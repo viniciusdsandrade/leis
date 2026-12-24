@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48158/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48158/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48158"
-sha256_texto: "f6708221d4c08884a7f6a0488eebda763076e2c04fd3423c322df89b025fb91d"
+sha256_texto: "a7678e00bf68c1bebdbf440fe06a674241a36f7ae8a19825febd5842a7deec82"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STM nº 35, de 26 de novembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM SANTA MARIA-RS, no uso da 
 
 **Art. 1º.** A nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, tendo em vista a constatação de duplicidade de inscrição para o mesmo estabelecimento perante o CNPJ, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>FORO SANTA    MARIA</p>    </td>    <td>    <p>90.611.971/0001-60</p>    </td>    <td>    <p>11060.724309/2013-23</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| FORO SANTA MARIA | 90.611.971/0001-60 | 11060.724309/2013-23 |
 
 **Art. 2º.** A anulação a que se refere este Ato Declaratório implicará o cancelamento da inscrição no CNPJ e será considerada como data de extinção a data em que a inscrição se tornou indevida.
 

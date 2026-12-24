@@ -63,7 +63,10 @@ VIII - escovas e pastas dentifrícias 9603.21 e 3306.
 
 "Cláusula quarta, inciso I - ao montante formado pelo preço praticado pelo remetente nas operações com o comércio varejista, neste preço incluídos o valor do Imposto sobre Produtos Industrializados, e frete e/ou carreto até o estabelecimento varejista e demais despesas debitadas ao destinatário, será adicionada a parcela resultante da aplicação sobre o referido montante, conforme o caso, dos seguintes percentuais:
 
-<table><tr><td>               <p>      ESTADOS DE DESTINAÇÃO     </p>     <p>            </p>     <p>      ESTADOS DE ORIGEM     </p>    </td>    <td>               <p>      PRÓPRIO ESTADO     </p>     <p>            </p>     <p>            </p>    </td>    <td>               <p>      OUTROS ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO     </p>     <p>      Alíquota 17%. interna18%     </p>    </td>    <td>               <p>      OUTROS ESTADOS DO NORTE, NORDESTE E CENTRO-OESTE INCLUSIVE O ESPÍRITO SANTO     </p>     <p>      Alíquota 18%interna17%     </p>    </td>   </tr><tr><td>               <p>      ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO     </p>    </td>    <td>               <p>      42,85%     </p>    </td>    <td>               <p>      51,46%           53,30%     </p>    </td>    <td>               <p>      60,07%           62,02%     </p>    </td>   </tr><tr><td>               <p>      ESTADOS DO NORTE, NORDESTE E CENTRO-OESTE, INCLUSIVE O ESPÍRITO SANTO     </p>    </td>    <td>               <p>            </p>     <p>            </p>     <p>      42,85%     </p>    </td>    <td>               <p>            </p>     <p>            </p>     <p>      51,46%           53,30%     </p>    </td>    <td>               <p>            </p>     <p>            </p>     <p>      51,46%          53,30%"     </p>    </td>   </tr></table>
+| ESTADOS DE DESTINAÇÃO<br>ESTADOS DE ORIGEM | PRÓPRIO ESTADO | OUTROS ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO<br>Alíquota 17%. interna18% | OUTROS ESTADOS DO NORTE, NORDESTE E CENTRO-OESTE INCLUSIVE O ESPÍRITO SANTO<br>Alíquota 18%interna17% |
+| --- | --- | --- | --- |
+| ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO | 42,85% | 51,46% 53,30% | 60,07% 62,02% |
+| ESTADOS DO NORTE, NORDESTE E CENTRO-OESTE, INCLUSIVE O ESPÍRITO SANTO | 42,85% | 51,46% 53,30% | 51,46% 53,30%" |
 
 **Cláusula segunda**
 

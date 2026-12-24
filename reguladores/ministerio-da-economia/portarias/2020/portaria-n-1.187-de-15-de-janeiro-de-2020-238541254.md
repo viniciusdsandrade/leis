@@ -23,7 +23,9 @@ Considerando a deliberação do Comitê Central de Alienação de Imóveis da Un
 
 **Art. 1º** Autorizar a alienação onerosa do bem a seguir discriminado, mediante venda precedida de licitação na modalidade concorrência pública, nos termos das Leis nos 8.666, de 21 de junho de 1993, e Lei nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Logradouro</p></td><td><p>Matrícula</p></td><td><p>Cartório</p></td><td><p>Descrição</p></td><td><p>Metragem</p></td></tr><tr><td><p>PR</p></td><td><p>Jandaia do Sul</p></td><td><p>Rodovia BR 376 - Rodovia Melo Peixoto, Km 4,5, s/n, Unif. Lotes 113 114B, 115 A- 1, 122 A- 1 -Jandaia II, Gleba Dourados.</p></td><td><p>4.222</p></td><td><p>2º Ofício de Registro de Imóveis</p></td><td><p>Imóvel do extinto IBC com 1 armazém, 1 escritório, 3 residências, casa de bomba, casa de força e poço artesiano.</p></td><td><p>96.800,00m² (área do terreno)</p><p>21.121,24m² (área construída)</p></td></tr></table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Metragem |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | Jandaia do Sul | Rodovia BR 376 - Rodovia Melo Peixoto, Km 4,5, s/n, Unif. Lotes 113 114B, 115 A- 1, 122 A- 1 -Jandaia II, Gleba Dourados. | 4.222 | 2º Ofício de Registro de Imóveis | Imóvel do extinto IBC com 1 armazém, 1 escritório, 3 residências, casa de bomba, casa de força e poço artesiano. | 96.800,00m² (área do terreno)<br>21.121,24m² (área construída) |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

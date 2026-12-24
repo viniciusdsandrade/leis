@@ -33,7 +33,9 @@ Considerando a Nota Técnica n° 116/2022-CGSNT/DAET/SAES/MS, constante no NUP/S
 
 **Art. 1º** Fica substituído o responsável técnico da equipe de transplante autorizada no art. 6º da Portaria SAES/MS nº 132, de 18 de abril de 2022, publicada no Diário Oficial da União nº 82, de 3 de maio de 2022, Seção 1, páginas 72 e 73, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 04 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rinaldo Luiz Wolker, cirurgião cardiovascular e cirurgião torácico e vascular, CRM 14714-PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 04 PR 01
+
+I - responsável técnico: Rinaldo Luiz Wolker, cirurgião cardiovascular e cirurgião torácico e vascular, CRM 14714-PR.
 
 **Parágrafo único.** Paulo Roberto Giublin, cirurgião cardiovascular, CRM 9449-PR, passa a atuar como membro da referida equipe de transplante.
 

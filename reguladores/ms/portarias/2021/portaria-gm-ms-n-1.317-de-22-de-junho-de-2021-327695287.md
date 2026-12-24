@@ -33,4 +33,8 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>IBGE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Arapoema</p></td>      <td rowspan="1" colspan="1"><p>1702307</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Bernardo Sayão</p></td>      <td rowspan="1" colspan="1"><p>1703206</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Peixe</p></td>      <td rowspan="1" colspan="1"><p>1716604</p></td>     </tr>    </tbody>   </table>
+| **UF** | **MUNICÍPIO** | **IBGE** |
+| --- | --- | --- |
+| TO | Arapoema | 1702307 |
+| TO | Bernardo Sayão | 1703206 |
+| TO | Peixe | 1716604 |

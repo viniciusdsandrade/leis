@@ -35,7 +35,9 @@ CONVÊNIO
 
 MÁQUINAS E IMPLEMENTOS AGRÍCOLAS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM/SH</p> </td> </tr><tr><td> <p>2.1</p> </td> <td> <p>Silos de matéria plástica artificial ou de lona plastificada, com capacidade superior a 300 litros</p> </td> <td> <p>3917.32.90</p> <p>3925.10.00</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NCM/SH |
+| --- | --- | --- |
+| 2.1 | Silos de matéria plástica artificial ou de lona plastificada, com capacidade superior a 300 litros | 3917.32.90<br>3925.10.00 |
 
 “
 

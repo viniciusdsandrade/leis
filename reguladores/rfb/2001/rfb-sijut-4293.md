@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4293/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4293/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4293"
-sha256_texto: "5cbf6d4df9ccb0893f3beb377d6ab42400f5787be224addbaa9c0e0e3bdc7c48"
+sha256_texto: "534feb6810cfcbcb8b975a813233a06307a2becf493d8abf577f26230981fee5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 29, de 9 de julho de 2001
@@ -31,6 +31,13 @@ Junho/2001
 
 ------------------------------------------------------------ Moeda Cotação Compra R$ Cotação Venda R$ ------------------------------------------------------------ Dólar dos Estados 2,30410 2,30490 Unidos Franco Francês 0,298595 0,299350 Franco Suíço 1,28319 1,28564 Iene Japonês 0,018443 0,018482 Libra Esterlina 3,26028 3,26699 Marco Alemão 1,00145 1,00398 ------------------------------------------------------------
 
-<table>   <tr>    <td>    <p>Moeda</p>    </td>    <td>    <p>Cotação Compra R$</p>    </td>    <td>    <p>Cotação Venda R$</p>    </td>   </tr>   <tr>    <td>Dólar dos Estados Unidos</td>    <td>2,30410</td>    <td>2,30490</td>   </tr>   <tr>    <td>Franco Francês</td>    <td>0,298595</td>    <td>0,299350</td>   </tr>   <tr>    <td>Franco Suíço</td>    <td>1,28319</td>    <td>1,28564</td>   </tr>   <tr>    <td>Iene Japonês</td>    <td>0,018443</td>    <td>0,018482</td>   </tr>   <tr>    <td>Libra Esterlina</td>    <td>3,26028</td>    <td>3,26699</td>   </tr>   <tr>    <td>    <p>Marco    Alemão</p>    </td>    <td>    <p>1,00145</p>    </td>    <td>    <p>1,00398</p>    </td>   </tr>  </table>
+| Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 2,30410 | 2,30490 |
+| Franco Francês | 0,298595 | 0,299350 |
+| Franco Suíço | 1,28319 | 1,28564 |
+| Iene Japonês | 0,018443 | 0,018482 |
+| Libra Esterlina | 3,26028 | 3,26699 |
+| Marco Alemão | 1,00145 | 1,00398 |
 
 JOSEFA MARIA COELHO MARQUES

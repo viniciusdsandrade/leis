@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61956/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61956/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61956"
-sha256_texto: "7213000a45a86580f212ea55c620bff707a62fcafff950991a772acf1f634d10"
+sha256_texto: "467ea22a72b98b1254fff9b251c6c24e3674d806d5afd25e609d99e78480d135"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 44, de 12 de março de 2015
@@ -43,4 +43,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<tr>  		<td>  			<p>25.528.282/0001-25  			JEANN AUGUSTO CONFECCOES LTDA  EPP</p>  		</td>  	</tr>  </table>
+25.528.282/0001-25 JEANN AUGUSTO CONFECCOES LTDA EPP

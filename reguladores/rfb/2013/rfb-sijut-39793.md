@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39793/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39793/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39793"
-sha256_texto: "4c7cf49abf5c7d158322b81a379fe9b5d7d654a749c252654911062d6cb7f096"
+sha256_texto: "bf9cd28831d8c0b03735226ab38ce1a7a8154f2951de92889fabb9dc83991b8c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 46, de 25 de fevereiro de 2013
@@ -37,6 +37,34 @@ INGRID FRANKLIN ARAUJO
 
 PROCESSO Nº 10074.721588/2012-71
 
-<table>   <tr>    <td>    <p>Nº DO CNPJ </p>    </td>    <td>    <p>CONTRATANTE </p>    </td>    <td>    <p>ÁREA DE CONCESSÃO </p>    </td>    <td>    <p>Nº DO CONTRATO </p>    </td>    <td>    <p>TERMO </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>(ANP) </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>FINAL </p>    </td>   </tr>   <tr>    <td>    <p>09.477.772/0001-93 </p>    </td>    <td>    <p>OGX Petróleo e Gás Ltda. </p>    </td>    <td>    <p>BM-C-39 a 43 e </p>    </td>    <td>    <p>OGXLT/2010/155 (contrato de    locação) vinculado ao </p>    </td>    <td>    <p>14/08/2014 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>BM-S-56 a 59 </p>    </td>    <td>    <p>OG X LT /2010/155A    (solicitação de equipamentos) </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>e </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>OGXLT/2010/156 (contrato de    prestação de serviço) vinculado ao </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>OGXLT/2010/156A (requisição    de trabalho) </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| Nº DO CNPJ | CONTRATANTE | ÁREA DE CONCESSÃO | Nº DO CONTRATO | TERMO |
+| --- | --- | --- | --- | --- |
+|  |  | (ANP) |  | FINAL |
+| 09.477.772/0001-93 | OGX Petróleo e Gás Ltda. | BM-C-39 a 43 e | OGXLT/2010/155 (contrato de locação) vinculado ao | 14/08/2014 |
+|  |  | BM-S-56 a 59 | OG X LT /2010/155A (solicitação de equipamentos) |  |
+|  |  |  | e |  |
+|  |  |  | OGXLT/2010/156 (contrato de prestação de serviço) vinculado ao |  |
+|  |  |  | OGXLT/2010/156A (requisição de trabalho) |  |
 
-<table>   <tr>    <td colspan="5">    <p>PROCESSO Nº    10074.721791/2012-47 </p>    </td>   </tr>   <tr>    <td>    <p>Nº DO CNPJ </p>    </td>    <td>    <p>CONTRATANTE </p>    </td>    <td>    <p>ÁREA DE CONCESSÃO </p>    </td>    <td>    <p>Nº DO CONTRATO </p>    </td>    <td>    <p>TERMO </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>(ANP) </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>FINAL </p>    </td>   </tr>   <tr>    <td>    <p>09.477.772/0001-93 </p>    </td>    <td>    <p>BP ENERGY DO </p>    </td>    <td>    <p>Campo em Produção: </p>    </td>    <td>    <p>Contrato Master BPRBRZ-20110521    </p>    </td>    <td>    <p>20.02.2016 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>BRASIL LTDA. </p>    </td>    <td>    <p>Bacia Sedimentar de Campos    BM-C-8 </p>    </td>    <td>    <p>Ordem de Serviços e    Equipamentos GWO ROV-01 </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>09.477.772/0001-93 </p>    </td>    <td>    <p>BP ENERGY DO </p>    </td>    <td>    <p>Campo em Exploração </p>    </td>    <td>    <p>Contrato Master BPRBRZ-20110521    </p>    </td>    <td>    <p>12.01.2014 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>BRASIL LTDA. </p>    </td>    <td>    <p>Bacia Sedimentar de Camamu </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>Bloco CAL-M-314 </p>    </td>    <td>    <p>Ordem de Serviços e    Equipamentos GWO ROV-01 </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>(BM-CAL-13) </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>09.477.772/0001-93</p>    </td>    <td>    <p>BP ENERGY DO </p>    </td>    <td>    <p>Campo em Exploração </p>    </td>    <td>    <p>Contrato Master BPRBRZ-20110521</p>    </td>    <td>    <p>30.12.2013 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>BRASIL LTDA. </p>    </td>    <td>    <p>Bacia Sedimentar de Campos:    </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>Ordem de Serviços e    Equipamentos </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>Bloco C-M-61 </p>    </td>    <td>    <p>GWO ROV-01 </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>(BM-C-32) </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>09.477.772/0001-93</p>    </td>    <td>    <p>BP ENERGY DO </p>    </td>    <td>    <p>Campo em Produção: </p>    </td>    <td>    <p>Contrato Master BPRBRZ-20110521</p>    </td>    <td>    <p>11.05.2013 </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>BRASIL LTDA. </p>    </td>    <td>    <p>Bacia Sedimentar de Campos </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>Blocos: </p>    </td>    <td>    <p>Ordem de Serviços e    Equipamentos </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>GWO ROV-01 </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>C-M-471 e C-M-473 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>(BM-C-34) </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">PROCESSO Nº 10074.721791/2012-47</td></tr>
+<tr><td>Nº DO CNPJ</td><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO</td><td>Nº DO CONTRATO</td><td>TERMO</td></tr>
+<tr><td></td><td></td><td>(ANP)</td><td></td><td>FINAL</td></tr>
+<tr><td>09.477.772/0001-93</td><td>BP ENERGY DO</td><td>Campo em Produção:</td><td>Contrato Master BPRBRZ-20110521</td><td>20.02.2016</td></tr>
+<tr><td></td><td>BRASIL LTDA.</td><td>Bacia Sedimentar de Campos BM-C-8</td><td>Ordem de Serviços e Equipamentos GWO ROV-01</td><td></td></tr>
+<tr><td>09.477.772/0001-93</td><td>BP ENERGY DO</td><td>Campo em Exploração</td><td>Contrato Master BPRBRZ-20110521</td><td>12.01.2014</td></tr>
+<tr><td></td><td>BRASIL LTDA.</td><td>Bacia Sedimentar de Camamu</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>Bloco CAL-M-314</td><td>Ordem de Serviços e Equipamentos GWO ROV-01</td><td></td></tr>
+<tr><td></td><td></td><td>(BM-CAL-13)</td><td></td><td></td></tr>
+<tr><td>09.477.772/0001-93</td><td>BP ENERGY DO</td><td>Campo em Exploração</td><td>Contrato Master BPRBRZ-20110521</td><td>30.12.2013</td></tr>
+<tr><td></td><td>BRASIL LTDA.</td><td>Bacia Sedimentar de Campos:</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td>Ordem de Serviços e Equipamentos</td><td></td></tr>
+<tr><td></td><td></td><td>Bloco C-M-61</td><td>GWO ROV-01</td><td></td></tr>
+<tr><td></td><td></td><td>(BM-C-32)</td><td></td><td></td></tr>
+<tr><td>09.477.772/0001-93</td><td>BP ENERGY DO</td><td>Campo em Produção:</td><td>Contrato Master BPRBRZ-20110521</td><td>11.05.2013</td></tr>
+<tr><td></td><td>BRASIL LTDA.</td><td>Bacia Sedimentar de Campos</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>Blocos:</td><td>Ordem de Serviços e Equipamentos</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>GWO ROV-01</td><td></td></tr>
+<tr><td></td><td></td><td>C-M-471 e C-M-473</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>(BM-C-34)</td><td></td><td></td></tr>
+</table>

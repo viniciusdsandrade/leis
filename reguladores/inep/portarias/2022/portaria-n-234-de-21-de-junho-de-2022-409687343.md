@@ -35,8 +35,18 @@ ALVARO LUIS KOHN PARISI
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.474.990-**</p></td>      <td rowspan="1" colspan="1"><p>Darci Odilio Paul Trebien</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.456.436-**</p></td>      <td rowspan="1" colspan="1"><p>Eduardo Penha Castro Fantini</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.360.246-**</p></td>      <td rowspan="1" colspan="1"><p>Patrícia Maria Fonseca Escalda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.024.242-**</p></td>      <td rowspan="1" colspan="1"><p>Réia Sílvia Lemos da Costa e Silva Gome</p></td>     </tr>    </tbody>   </table>
+| CPF | NOME |
+| --- | --- |
+| \*\*\*.474.990-\*\* | Darci Odilio Paul Trebien |
+| \*\*\*.456.436-\*\* | Eduardo Penha Castro Fantini |
+| \*\*\*.360.246-\*\* | Patrícia Maria Fonseca Escalda |
+| \*\*\*.024.242-\*\* | Réia Sílvia Lemos da Costa e Silva Gome |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.832.195-**</p></td>      <td rowspan="1" colspan="1"><p>Carlos Eduardo Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.447.078-**</p></td>      <td rowspan="1" colspan="1"><p>Marcos Lazaro Moreli</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.717.284-**</p></td>      <td rowspan="1" colspan="1"><p>José Arimates de Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.407.399-**</p></td>      <td rowspan="1" colspan="1"><p>Cristiane Alperstedt</p></td>     </tr>    </tbody>   </table>
+| CPF | NOME |
+| --- | --- |
+| \*\*\*.832.195-\*\* | Carlos Eduardo Silva |
+| \*\*\*.447.078-\*\* | Marcos Lazaro Moreli |
+| \*\*\*.717.284-\*\* | José Arimates de Oliveira |
+| \*\*\*.407.399-\*\* | Cristiane Alperstedt |

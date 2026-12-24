@@ -31,4 +31,8 @@ Maximiliano Salvadori Martinhão
 
 ANEXO I - RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>IMBÉ DE MINAS</p></td>      <td rowspan="1" colspan="1"><p>38 (trinta e oito)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R11388</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>NOVA BELÉM</p></td>      <td rowspan="1" colspan="1"><p>38 (trinta e oito)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R11410</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>VARGEM ALEGRE</p></td>      <td rowspan="1" colspan="1"><p>38 (trinta e oito)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R11445</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| MG | IMBÉ DE MINAS | 38 (trinta e oito) | Primário | SEQ-R11388 |
+| MG | NOVA BELÉM | 38 (trinta e oito) | Primário | SEQ-R11410 |
+| MG | VARGEM ALEGRE | 38 (trinta e oito) | Primário | SEQ-R11445 |

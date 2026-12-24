@@ -29,4 +29,6 @@ ANTONIO VLADIMIR MOURA LIMA
 
 ANEXOSELEÇÃO NOVO PAC - MOBILIDADE URBANA SUBEIXO RENOVAÇÃO DE FROTA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linhares</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>Via Norte Ltda</p></td>      <td rowspan="1" colspan="1"><p>36.355.030/0001-68</p></td>      <td rowspan="1" colspan="1"><p>Aquisição de Ônibus para Transporte Público Coletivo Urbano</p></td>      <td rowspan="1" colspan="1"><p>Banco Mercedes Benz do Brasil S/A</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.930.000,00</p></td>     </tr>    </tbody>   </table>
+| Município | UF | Empresa | CNPJ | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Linhares | ES | Via Norte Ltda | 36.355.030/0001-68 | Aquisição de Ônibus para Transporte Público Coletivo Urbano | Banco Mercedes Benz do Brasil S/A | R$ 8.930.000,00 |

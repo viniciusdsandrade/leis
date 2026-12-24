@@ -31,7 +31,12 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emenda Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>Reserva para Emendas Impositivas de Bancada</p></td><td><p>0</p></td><td><p>0</p></td><td><p>990.647.100</p></td><td><p>0</p></td><td><p>990.647.100</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>0</p></td><td><p>0</p></td><td><p>990.647.100</p></td><td><p>0</p></td><td><p>990.647.100</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emenda Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+|  | Reserva para Emendas Impositivas de Bancada | 0 | 0 | 990.647.100 | 0 | 990.647.100 |
+| TOTAL |  | 0 | 0 | 990.647.100 | 0 | 990.647.100 |
 
 ## ANEXO II — ACRÉSCIMO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
@@ -39,4 +44,16 @@ R$ 1,00
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>22000</p></td><td><p>Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>0</p></td><td><p>0</p></td><td><p>26.549.221</p></td><td><p>0</p></td><td><p>26.549.221</p></td></tr><tr><td><p>26000</p></td><td><p>Ministério da Educação</p></td><td><p>0</p></td><td><p>0</p></td><td><p>193.455.471</p></td><td><p>0</p></td><td><p>193.455.471</p></td></tr><tr><td><p>30000</p></td><td><p>Ministério da Justiça e Segurança Pública</p></td><td><p>0</p></td><td><p>0</p></td><td><p>121.213.815</p></td><td><p>0</p></td><td><p>121.213.815</p></td></tr><tr><td><p>36000</p></td><td><p>Ministério da Saúde</p></td><td><p>0</p></td><td><p>0</p></td><td><p>395.571.696</p></td><td><p>0</p></td><td><p>395.571.696</p></td></tr><tr><td><p>39000</p></td><td><p>Ministério da Infraestrutura</p></td><td><p>0</p></td><td><p>0</p></td><td><p>66.551.261</p></td><td><p>0</p></td><td><p>66.551.261</p></td></tr><tr><td><p>53000</p></td><td><p>Ministério do Desenvolvimento Regional</p></td><td><p>0</p></td><td><p>0</p></td><td><p>169.014.115</p></td><td><p>0</p></td><td><p>169.014.115</p></td></tr><tr><td><p>54000</p></td><td><p>Ministério do Turismo</p></td><td><p>0</p></td><td><p>0</p></td><td><p>16.128.521</p></td><td><p>0</p></td><td><p>16.128.521</p></td></tr><tr><td><p>81000</p></td><td><p>Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>0</p></td><td><p>0</p></td><td><p>2.163.000</p></td><td><p>0</p></td><td><p>2.163.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>0</p></td><td><p>0</p></td><td><p>990.647.100</p></td><td><p>0</p></td><td><p>990.647.100</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 22000 | Ministério da Agricultura, Pecuária e Abastecimento | 0 | 0 | 26.549.221 | 0 | 26.549.221 |
+| 26000 | Ministério da Educação | 0 | 0 | 193.455.471 | 0 | 193.455.471 |
+| 30000 | Ministério da Justiça e Segurança Pública | 0 | 0 | 121.213.815 | 0 | 121.213.815 |
+| 36000 | Ministério da Saúde | 0 | 0 | 395.571.696 | 0 | 395.571.696 |
+| 39000 | Ministério da Infraestrutura | 0 | 0 | 66.551.261 | 0 | 66.551.261 |
+| 53000 | Ministério do Desenvolvimento Regional | 0 | 0 | 169.014.115 | 0 | 169.014.115 |
+| 54000 | Ministério do Turismo | 0 | 0 | 16.128.521 | 0 | 16.128.521 |
+| 81000 | Ministério da Mulher, da Família e dos Direitos Humanos | 0 | 0 | 2.163.000 | 0 | 2.163.000 |
+| TOTAL |  | 0 | 0 | 990.647.100 | 0 | 990.647.100 |

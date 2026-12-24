@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2481/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2481/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2481"
-sha256_texto: "280632906a602e174dc696d124a778a3b1b401976fc7da2bd233752eb2cee3cb"
+sha256_texto: "da9381c7be75077b6c20b39398c3b94c94f65c512aff02b09b8baa951f14afea"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 91, de 29 de maio de 1998
@@ -27,6 +27,6 @@ Declara que os valores de ressarcimento dos selos de controle, por milheiro da u
 
 ------------------------------------------------------------ EMPRESA CLASSES VALOR - R$ VIGÊNCIA ------------------------------------------------------------ American Virginia Ind. A 30,30 11 de maio Com. Imp. Exp. de Tabacos de 1998 ------------------------------------------------------------ Cabofriense Ind.e Com. A 30,30 22 de maio de Cigarros Ltda. de 1998 ------------------------------------------------------------
 
-<table>          <tbody>            <tr>              <td>                ------------------------------------------------------------                EMPRESA                 CLASSES    VALOR - R$   VIGÊNCIA                ------------------------------------------------------------                American Virginia Ind.     A         30,30     11 de maio                Com. Imp. Exp. de Tabacos                        de 1998                ------------------------------------------------------------                Cabofriense Ind.e Com.     A         30,30     22 de maio                de Cigarros Ltda.                                de 1998                ------------------------------------------------------------              </td>            </tr>          </tbody>        </table>
+------------------------------------------------------------ EMPRESA CLASSES VALOR - R$ VIGÊNCIA ------------------------------------------------------------ American Virginia Ind. A 30,30 11 de maio Com. Imp. Exp. de Tabacos de 1998 ------------------------------------------------------------ Cabofriense Ind.e Com. A 30,30 22 de maio de Cigarros Ltda. de 1998 ------------------------------------------------------------
 
 EVERARDO MACIEL

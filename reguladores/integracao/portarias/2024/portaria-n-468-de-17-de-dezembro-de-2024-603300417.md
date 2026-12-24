@@ -33,7 +33,12 @@ Departamento Nacional de Obras Contra as Secas
 
 Plano Operativo Anual 2024/2025.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p><p>CEST/BA</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K2.1 (R$/1000m3)</p></td>      <td rowspan="1" colspan="1"><p>K2.2 (R$/ha/mês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Brumado</p></td>      <td rowspan="1" colspan="1"><p>8.69</p></td>      <td rowspan="1" colspan="1"><p>29,31</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria<br>CEST/BA</td><td>Projeto de Irrigação</td><td colspan="2">Tarifa d'água K2</td></tr>
+<tr><td></td><td></td><td>K2.1 (R$/1000m3)</td><td>K2.2 (R$/ha/mês)</td></tr>
+<tr><td></td><td>Brumado</td><td>8.69</td><td>29,31</td></tr>
+</table>
 
 Anexo II Previsão de Arrecadação da Tarifa k2 do Projeto Público de Irrigação do DNOCS
 
@@ -41,6 +46,10 @@ DEPARTAMENTO NACIONAL DE OBRAS CONTRA AS SECAS
 
 Plano Operativo de 2021/2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST/BA</p></td>      <td rowspan="1" colspan="1"><p>Brumado</p></td>      <td rowspan="1" colspan="1"><p>401.441,04</p></td>      <td rowspan="1" colspan="1"><p>2.018.085,83</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="2">Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$</td></tr>
+<tr><td>CEST/BA</td><td>Brumado</td><td>401.441,04</td><td>2.018.085,83</td></tr>
+</table>
 
 Assina: Fernandes Marcondes de Araújo Leão, Diretor Geral do DNOCS.

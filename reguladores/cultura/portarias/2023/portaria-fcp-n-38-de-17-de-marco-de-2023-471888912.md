@@ -21,7 +21,9 @@ O PRESIDENTE SUBSTITUTO DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuiçõe
 
 **Art.1º** Esta portaria certifica que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo nº 01420.101930/2022-15:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Comunidade</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Estado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAITITU</p></td>      <td rowspan="1" colspan="1"><p>JACARÉ DOS HOMENS</p></td>      <td rowspan="1" colspan="1"><p>AL</p></td>     </tr>    </tbody>   </table>
+| Comunidade | Município | Estado |
+| --- | --- | --- |
+| CAITITU | JACARÉ DOS HOMENS | AL |
 
 **Art.2º** Fica autorizado o registro da presente certificação no Livro de Cadastro Geral nº 20, sob o nº 2931, às fls.154.
 

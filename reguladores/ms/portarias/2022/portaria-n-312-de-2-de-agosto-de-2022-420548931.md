@@ -39,4 +39,6 @@ MAÍRA BATISTA BOTELHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO CIB/PA</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE CADASTROS DE DVMO/ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 59/2022</p></td>      <td rowspan="1" colspan="1"><p>BELÉM/PA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CENTRO DE HEMOTERAPIA E HEMATOLOGIA DO PARÁ - HEMOPA, CNES 2752697</p></td>      <td rowspan="1" colspan="1"><p>2.997</p></td>     </tr>    </tbody>   </table>
+| RESOLUÇÃO CIB/PA | MUNICÍPIO/UF | GESTÃO | LABORATÓRIO | NÚMERO DE CADASTROS DE DVMO/ANO |
+| --- | --- | --- | --- | --- |
+| Nº 59/2022 | BELÉM/PA | MUNICIPAL | CENTRO DE HEMOTERAPIA E HEMATOLOGIA DO PARÁ - HEMOPA, CNES 2752697 | 2.997 |

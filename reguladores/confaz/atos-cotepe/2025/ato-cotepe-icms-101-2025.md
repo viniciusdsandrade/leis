@@ -29,7 +29,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda e Planejamento do
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>SP</p> </td> <td> <p>09.038.088/0001-05</p> </td> <td> <p>149.793.361.116</p> </td> <td> <p>ASELCO INDUSTRIA, COMERCIO, IMPORTACAO E EXPORTACAO DE INSTRUMENTACAO LTDA</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>SP</p> </td> <td> <p>51.961.365/0001-13</p> </td> <td> <p>110.286.627.110</p> </td> <td> <p>BRONZE METAL INDUSTRIA E COMERCIO LTDA</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>SP</p> </td> <td> <p>04.580.657/0012-89</p> </td> <td> <p>335.725.680.117</p> </td> <td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>34</td><td>SP</td><td>09.038.088/0001-05</td><td>149.793.361.116</td><td>ASELCO INDUSTRIA, COMERCIO, IMPORTACAO E EXPORTACAO DE INSTRUMENTACAO LTDA</td></tr>
+<tr><td>35</td><td>SP</td><td>51.961.365/0001-13</td><td>110.286.627.110</td><td>BRONZE METAL INDUSTRIA E COMERCIO LTDA</td></tr>
+<tr><td>36</td><td>SP</td><td>04.580.657/0012-89</td><td>335.725.680.117</td><td>EQUINOR ENERGY DO BRASIL LTDA</td></tr>
+</table>
 
 ”.
 

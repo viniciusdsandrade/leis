@@ -21,7 +21,13 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>Desastre</p></td><td rowspan="1" colspan="1"><p>Decreto</p></td><td rowspan="1" colspan="1"><p>Data</p></td><td rowspan="1" colspan="1"><p>Processo</p></td></tr><tr><td rowspan="1" colspan="1"><p>PE</p></td><td rowspan="1" colspan="1"><p>Caetés</p></td><td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td><td rowspan="1" colspan="1"><p>042</p></td><td rowspan="1" colspan="1"><p>05/07/2022</p></td><td rowspan="1" colspan="1"><p>59051.017198/2022-21</p></td></tr><tr><td rowspan="1" colspan="1"><p>PI</p></td><td rowspan="1" colspan="1"><p>Francisco Macedo</p></td><td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>27/07/2022</p></td><td rowspan="1" colspan="1"><p>59051.017216/2022-75</p></td></tr><tr><td rowspan="1" colspan="1"><p>PI</p></td><td rowspan="1" colspan="1"><p>São Raimundo Nonato</p></td><td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td><td rowspan="1" colspan="1"><p>041</p></td><td rowspan="1" colspan="1"><p>04/08/2022</p></td><td rowspan="1" colspan="1"><p>59051.017157/2022-35</p></td></tr><tr><td rowspan="1" colspan="1"><p>RS</p></td><td rowspan="1" colspan="1"><p>Morrinhos do Sul</p></td><td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td><td rowspan="1" colspan="1"><p>3.313</p></td><td rowspan="1" colspan="1"><p>18/05/2022</p></td><td rowspan="1" colspan="1"><p>59051.017145/2022-19</p></td></tr><tr><td rowspan="1" colspan="1"><p>SC</p></td><td rowspan="1" colspan="1"><p>Monte Carlo</p></td><td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td><td rowspan="1" colspan="1"><p>66</p></td><td rowspan="1" colspan="1"><p>04/05/2022</p></td><td rowspan="1" colspan="1"><p>59051.017148/2022-44</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PE | Caetés | Chuvas Intensas - 1.3.2.1.4 | 042 | 05/07/2022 | 59051.017198/2022-21 |
+| PI | Francisco Macedo | Estiagem - 1.4.1.1.0 | 24 | 27/07/2022 | 59051.017216/2022-75 |
+| PI | São Raimundo Nonato | Seca - 1.4.1.2.0 | 041 | 04/08/2022 | 59051.017157/2022-35 |
+| RS | Morrinhos do Sul | Vendaval - 1.3.2.1.5 | 3.313 | 18/05/2022 | 59051.017145/2022-19 |
+| SC | Monte Carlo | Inundações - 1.2.1.0.0 | 66 | 04/05/2022 | 59051.017148/2022-44 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

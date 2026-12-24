@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72144/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72144/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72144"
-sha256_texto: "3ef217f7c4f5f51fd018f530063582d51ff6321604b9c05a3160b97003b20b25"
+sha256_texto: "3d41be81657a6f6789ab13daabd093c26c80285f208211c8424c27c0d79220be"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/OSA nº 19, de 7 de março de 2015
@@ -27,7 +27,22 @@ A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DRF/OSASCO no us
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ/CPF</p>  		</td>  		<td>  			<p>Nome  			Empresarial</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.792.687/0001-08  			e 01.895.345/0001-13</p>  		</td>  		<td>  			<p>Lana  			Informática Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.832.333/0001-40</p>  		</td>  		<td>  			<p>Lana  			Comércio de Frutas e Legumes Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.832.337/0001-28</p>  		</td>  		<td>  			<p>Lana  			Comércio de Aparas de Papel Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.832.343/0001-85</p>  		</td>  		<td>  			<p>Lana  			Comercial de Tapetes e Carpetes Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.832.347/0001-63</p>  		</td>  		<td>  			<p>Lana  			Comércio de Pneus Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.832.348/0001-08</p>  		</td>  		<td>  			<p>Lana  			Comércio de Rações Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.832.350/0001-87</p>  		</td>  		<td>  			<p>Lana  			Comércio de Brindes Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.832.353/0001-10</p>  		</td>  		<td>  			<p>Lana  			Comércio de Sucatas Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.895.344/0001-79</p>  		</td>  		<td>  			<p>Lana  			Papelaria e Livraria Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.895.346/0001-68</p>  		</td>  		<td>  			<p>Lana  			Comércio de Eletrodomésticos Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.895.347/0001-02</p>  		</td>  		<td>  			<p>Lana  			Comércio de Vidros Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.895.348/0001-57</p>  		</td>  		<td>  			<p>Lana  			Autopeças Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.895.349/0001-00</p>  		</td>  		<td>  			<p>Lana  			Refrigeração Ltda</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.832.340/0001-41</p>  		</td>  		<td>  			<p>Lana  			Cml. Móveis e Decorações Ltda</p>  		</td>  	</tr>  </table>
+| CNPJ/CPF | Nome Empresarial |
+| --- | --- |
+| 01.792.687/0001-08 e 01.895.345/0001-13 | Lana Informática Ltda |
+| 01.832.333/0001-40 | Lana Comércio de Frutas e Legumes Ltda |
+| 01.832.337/0001-28 | Lana Comércio de Aparas de Papel Ltda |
+| 01.832.343/0001-85 | Lana Comercial de Tapetes e Carpetes Ltda |
+| 01.832.347/0001-63 | Lana Comércio de Pneus Ltda |
+| 01.832.348/0001-08 | Lana Comércio de Rações Ltda |
+| 01.832.350/0001-87 | Lana Comércio de Brindes Ltda |
+| 01.832.353/0001-10 | Lana Comércio de Sucatas Ltda |
+| 01.895.344/0001-79 | Lana Papelaria e Livraria Ltda |
+| 01.895.346/0001-68 | Lana Comércio de Eletrodomésticos Ltda |
+| 01.895.347/0001-02 | Lana Comércio de Vidros Ltda |
+| 01.895.348/0001-57 | Lana Autopeças Ltda |
+| 01.895.349/0001-00 | Lana Refrigeração Ltda |
+| 01.832.340/0001-41 | Lana Cml. Móveis e Decorações Ltda |
 
 **Art. 2°** Inidôneos, não produzindo efeitos tributários em favor de terceiros interessados, os documentos emitidos pelas pessoas jurídicas, acima referidas, a partir da data da publicação deste Ato.
 

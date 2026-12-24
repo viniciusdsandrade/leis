@@ -39,7 +39,11 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 14 PR 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXXIV - membro: Marvin Durante Brunet, ortopedista e traumatologista, CRM 35265 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXXV - membro: Fernando Ribeiro de Oliveira, ortopedista e traumatologista, 16194 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 14 PR 02
+
+XXXIV - membro: Marvin Durante Brunet, ortopedista e traumatologista, CRM 35265 - PR;
+
+XXXV - membro: Fernando Ribeiro de Oliveira, ortopedista e traumatologista, 16194 - PR.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

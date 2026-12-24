@@ -37,7 +37,9 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética Instituto Estadual de Hematologia Arthur de Siqueira Cavalcanti - HEMORIO</p></td><td><p>CNPJ: 42.498.717/0010-46</p><p>CNES: 2295067</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética Instituto Estadual de Hematologia Arthur de Siqueira Cavalcanti - HEMORIO | CNPJ: 42.498.717/0010-46<br>CNES: 2295067 |
 
 **Art. 2º** Fica renovada a autorização do estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -45,7 +47,9 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética Instituto Estadual de Hematologia Arthur de Siqueira Cavalcanti - HEMORIO</p></td><td><p>CNPJ: 42.498.717/0010-46</p><p>CNES: 2295067</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética Instituto Estadual de Hematologia Arthur de Siqueira Cavalcanti - HEMORIO | CNPJ: 42.498.717/0010-46<br>CNES: 2295067 |
 
 **Art. 3º** As renovações e autorizações concedidas por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

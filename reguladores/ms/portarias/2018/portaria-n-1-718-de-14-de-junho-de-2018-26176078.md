@@ -37,4 +37,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Programa</p></td><td><p>Categoria</p></td><td><p>Porte</p></td><td><p>Proposta</p></td><td><p>NUP-SEI</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor da Proposta</p></td><td><p>Valor Repassado</p></td></tr><tr><td><p>GO</p></td><td><p>Rio Verde</p></td><td><p>2013</p><p>PAC 2</p></td><td><p>nova</p></td><td><p>I</p></td><td><p>06190.522000/1130-12</p></td><td><p>25000.105204/2013-90</p></td><td><p>Portaria nº 1.580/GM/MS</p><p>de 1º de agosto de 2013</p></td><td><p>R$ 2.200.000,00</p><p></p></td><td><p>R$ 220.000,00</p></td></tr></table>
+| UF | Município | Programa | Categoria | Porte | Proposta | NUP-SEI | Portaria de Habilitação | Valor da Proposta | Valor Repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Rio Verde | 2013<br>PAC 2 | nova | I | 06190.522000/1130-12 | 25000.105204/2013-90 | Portaria nº 1.580/GM/MS<br>de 1º de agosto de 2013 | R$ 2.200.000,00 | R$ 220.000,00 |

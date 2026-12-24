@@ -41,37 +41,103 @@ RUNO LIMA E SILVA FALCÃO
 
 Tabela 1 - Receita Teto por Passageiro (RT)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código ICAO</p></td>      <td rowspan="1" colspan="1"><p>Aeroporto</p></td>      <td rowspan="1" colspan="1"><p>RT (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBBE</p></td>      <td rowspan="1" colspan="1"><p>Belém</p></td>      <td rowspan="1" colspan="1"><p>R$ 44,2308</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBCG</p></td>      <td rowspan="1" colspan="1"><p>Campo Grande</p></td>      <td rowspan="1" colspan="1"><p>R$ 36,5573</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBRJ</p></td>      <td rowspan="1" colspan="1"><p>Santos-Dumont</p></td>      <td rowspan="1" colspan="1"><p>R$ 46,4661</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBSP</p></td>      <td rowspan="1" colspan="1"><p>Congonhas</p></td>      <td rowspan="1" colspan="1"><p>R$ 38,5243</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBUL</p></td>      <td rowspan="1" colspan="1"><p>Uberlândia</p></td>      <td rowspan="1" colspan="1"><p>R$ 37,5196</p></td>     </tr>    </tbody>   </table>
+| Código ICAO | Aeroporto | RT (R$) |
+| --- | --- | --- |
+| SBBE | Belém | R$ 44,2308 |
+| SBCG | Campo Grande | R$ 36,5573 |
+| SBRJ | Santos-Dumont | R$ 46,4661 |
+| SBSP | Congonhas | R$ 38,5243 |
+| SBUL | Uberlândia | R$ 37,5196 |
 
 ## ANEXO II — DAS TARIFAS DE ARMAZENAGEM E CAPATAZIA
 
 Tabela 1 - Preço relativo à tarifa aeroportuária de armazenagem de carga importada
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos de Armazenagem</p></td>      <td rowspan="1" colspan="1"><p>Percentual sobre o valor CIF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º - Até 02 dias úteis</p></td>      <td rowspan="1" colspan="1"><p>0,75%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º - De 3 a 5 dias úteis</p></td>      <td rowspan="1" colspan="1"><p>1,50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º - De 6 a 10 dias úteis</p></td>      <td rowspan="1" colspan="1"><p>2,25%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º - De 11 a 20 dias úteis</p></td>      <td rowspan="1" colspan="1"><p>4,50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Para cada 10 dias úteis ou fração, além do 4º período, até a retirada da mercadoria.</p></td>      <td rowspan="1" colspan="1"><p>+ 2,25%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observações:</p><p>1. A partir do 4º (quarto) período os percentuais são cumulativos;</p><p>2. Esta Tabela é aplicada cumulativamente com a Tabela 2.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Períodos de Armazenagem</td><td>Percentual sobre o valor CIF</td></tr>
+<tr><td>1º - Até 02 dias úteis</td><td>0,75%</td></tr>
+<tr><td>2º - De 3 a 5 dias úteis</td><td>1,50%</td></tr>
+<tr><td>3º - De 6 a 10 dias úteis</td><td>2,25%</td></tr>
+<tr><td>4º - De 11 a 20 dias úteis</td><td>4,50%</td></tr>
+<tr><td>Para cada 10 dias úteis ou fração, além do 4º período, até a retirada da mercadoria.</td><td>+ 2,25%</td></tr>
+<tr><td colspan="2">Observações:<br>1. A partir do 4º (quarto) período os percentuais são cumulativos;<br>2. Esta Tabela é aplicada cumulativamente com a Tabela 2.</td></tr>
+</table>
 
 Tabela 2 - Preço relativo à tarifa aeroportuária de capatazia de carga importada
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Sobre o Peso Bruto Verificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 0,0728 por quilograma</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações:</p><p>1. Esta tabela é aplicada cumulativamente com a Tabela 1;</p><p>2. O valor da tarifa aeroportuária de capatazia será cobrado uma única vez;</p><p>3. Cobrança mínima: R$ 16,19 (dezesseis reais e dezenove centavos).</p></td>     </tr>    </tbody>   </table>
+Valor Sobre o Peso Bruto Verificado
+
+R$ 0,0728 por quilograma
+
+Observações:
+
+1. Esta tabela é aplicada cumulativamente com a Tabela 1;
+
+2. O valor da tarifa aeroportuária de capatazia será cobrado uma única vez;
+
+3. Cobrança mínima: R$ 16,19 (dezesseis reais e dezenove centavos).
 
 Tabela 3 - Preço cumulativo relativo às tarifas aeroportuárias de armazenagem e de capatazia da carga importada ou em trânsito
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos de Armazenagem</p></td>      <td rowspan="1" colspan="1"><p>Sobre o Peso Bruto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º - Até 4 dias úteis</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,1940</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º - Para cada 2 dias úteis ou fração, além do 1º período, até a retirada da mercadoria</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,1940</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observações:</p><p>1. A tarifa mínima a ser cobrada será correspondente a R$ 16,19 (dezesseis reais e dezenove centavos).</p><p>2. Esta tabela se aplica aos seguintes casos:</p><p>a. trânsito de TECA para TECA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>b. trânsito internacional, inclusive para partes e peças para embarcações, aeronaves e outros veículos estrangeiros, quando em trânsito no país;</p><p>c. reimportação, redestinação e carga descarregada por engano;</p><p>d. bagagem desacompanhada e carga, consideradas pela Receita Federal como sem valor e destinação comercial;</p><p>e. moedas estrangeiras, importadas diretamente pela autoridade monetária brasileira;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>f. materiais de comissaria e de suprimentos de uso exclusivo das empresas de transporte aéreo, observado o disposto no inciso II do artigo 3º, da Portaria 219/GC-5/2001;</p><p>g. malas diplomáticas, quando devidamente caracterizadas e em reciprocidade de tratamento;</p><p>h. urnas contendo cadáveres ou cinzas;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>i. plantas, sementes, animais vivos, ovos férteis, sêmens e embriões, desde que liberados em prazo máximo de 6 (seis) horas, contadas a partir do ato de recebimento no TECA;</p><p>j. cargas que entrarem no país sob o regime de Admissão Temporária destinadas, comprovadamente, aos certames e outros eventos de natureza científica, esportiva, filantrópica ou cívico cultural; e</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>k. aparelhos, motores, reatores, peças, acessórios e demais partes, materiais de manutenção e reparo, importados ou admitidos temporariamente no País, por empresas nacionais concessionárias ou permissionárias dos serviços aéreos públicos, quando destinados a uso próprio.</p><p>3) Para as cargas constantes das letras "e", "g" e "h" inclusas na Tabela 3, deverá ser observado o disposto nos artigos 19 e 20 da Portaria 219/GC-5/2001.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Períodos de Armazenagem</td><td>Sobre o Peso Bruto</td></tr>
+<tr><td>1º - Até 4 dias úteis</td><td>R$ 0,1940</td></tr>
+<tr><td>2º - Para cada 2 dias úteis ou fração, além do 1º período, até a retirada da mercadoria</td><td>R$ 0,1940</td></tr>
+<tr><td colspan="2">Observações:<br>1. A tarifa mínima a ser cobrada será correspondente a R$ 16,19 (dezesseis reais e dezenove centavos).<br>2. Esta tabela se aplica aos seguintes casos:<br>a. trânsito de TECA para TECA;</td></tr>
+<tr><td colspan="2">b. trânsito internacional, inclusive para partes e peças para embarcações, aeronaves e outros veículos estrangeiros, quando em trânsito no país;<br>c. reimportação, redestinação e carga descarregada por engano;<br>d. bagagem desacompanhada e carga, consideradas pela Receita Federal como sem valor e destinação comercial;<br>e. moedas estrangeiras, importadas diretamente pela autoridade monetária brasileira;</td></tr>
+<tr><td colspan="2">f. materiais de comissaria e de suprimentos de uso exclusivo das empresas de transporte aéreo, observado o disposto no inciso II do artigo 3º, da Portaria 219/GC-5/2001;<br>g. malas diplomáticas, quando devidamente caracterizadas e em reciprocidade de tratamento;<br>h. urnas contendo cadáveres ou cinzas;</td></tr>
+<tr><td colspan="2">i. plantas, sementes, animais vivos, ovos férteis, sêmens e embriões, desde que liberados em prazo máximo de 6 (seis) horas, contadas a partir do ato de recebimento no TECA;<br>j. cargas que entrarem no país sob o regime de Admissão Temporária destinadas, comprovadamente, aos certames e outros eventos de natureza científica, esportiva, filantrópica ou cívico cultural; e</td></tr>
+<tr><td colspan="2">k. aparelhos, motores, reatores, peças, acessórios e demais partes, materiais de manutenção e reparo, importados ou admitidos temporariamente no País, por empresas nacionais concessionárias ou permissionárias dos serviços aéreos públicos, quando destinados a uso próprio.<br>3) Para as cargas constantes das letras "e", "g" e "h" inclusas na Tabela 3, deverá ser observado o disposto nos artigos 19 e 20 da Portaria 219/GC-5/2001.</td></tr>
+</table>
 
 Tabela 4 - Preço relativo à tarifa aeroportuária de capatazia de carga importada sob regime especial de trânsito aduaneiro simplificado destinado a recinto alfandegado localizado na zona secundária
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Sobre o Peso Bruto Verificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 1,2131</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações:</p><p>1. Cobrança mínima: R$ 80,94 (oitenta reais e noventa e quatro centavos);</p><p>2. Esta tabela aplica-se à carga com permanência máxima de 24 (vinte e quatro) horas no TECA;</p><p>3. Excedido o prazo de 24 (vinte e quatro) horas, após a entrada da carga no TECA, deverão ser aplicadas as Tabelas 1 e 2 ou a Tabela 5 desta Portaria.</p></td>     </tr>    </tbody>   </table>
+Valor Sobre o Peso Bruto Verificado
+
+R$ 1,2131
+
+Observações:
+
+1. Cobrança mínima: R$ 80,94 (oitenta reais e noventa e quatro centavos);
+
+2. Esta tabela aplica-se à carga com permanência máxima de 24 (vinte e quatro) horas no TECA;
+
+3. Excedido o prazo de 24 (vinte e quatro) horas, após a entrada da carga no TECA, deverão ser aplicadas as Tabelas 1 e 2 ou a Tabela 5 desta Portaria.
 
 Tabela 5 - Preço cumulativo das tarifas aeroportuárias de armazenagem e capatazia de carga importada de alto valor específico
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos de Armazenagem</p></td>      <td rowspan="1" colspan="1"><p>Faixa (R$)</p></td>      <td rowspan="1" colspan="1"><p>Percentual sobre o Valor CIF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 dias úteis ou fração, a contar da data do recebimento no TECA</p></td>      <td rowspan="1" colspan="1"><p>de 5.000,00 a 19.999,99/kg</p></td>      <td rowspan="1" colspan="1"><p>0,60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>de 20.000,00 a 79.999,99/kg</p></td>      <td rowspan="1" colspan="1"><p>0,30%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>acima de 80.000,00/kg</p></td>      <td rowspan="1" colspan="1"><p>0,15%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Observações:</p><p>1. O valor CIF por quilograma tem como referencial para cálculo o peso líquido da carga.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Períodos de Armazenagem</td><td>Faixa (R$)</td><td>Percentual sobre o Valor CIF</td></tr>
+<tr><td>3 dias úteis ou fração, a contar da data do recebimento no TECA</td><td>de 5.000,00 a 19.999,99/kg</td><td>0,60%</td></tr>
+<tr><td></td><td>de 20.000,00 a 79.999,99/kg</td><td>0,30%</td></tr>
+<tr><td></td><td>acima de 80.000,00/kg</td><td>0,15%</td></tr>
+<tr><td colspan="3">Observações:<br>1. O valor CIF por quilograma tem como referencial para cálculo o peso líquido da carga.</td></tr>
+</table>
 
 Tabela 6 - Preço cumulativo das tarifas aeroportuárias de armazenagem e capatazia de carga destinada à exportação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos de Armazenagem</p></td>      <td rowspan="1" colspan="1"><p>Valor Sobre o Peso Bruto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º - Até 4 dias úteis</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,0969</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º - Para cada 2 dias úteis ou fração, além do 1º período, até a retirada da mercadoria</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,0969</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observações:</p><p>1. Tarifa mínima de R$ 6,48 (seis reais e quarenta e oito centavos) no TECA de origem e R$ 3,24 (três reais e vinte e quatro centavos) no TECA de trânsito;</p><p>2. Os valores são cumulativos a partir do 2º período;</p><p>3. Redução de 50% (cinquenta por cento) nos casos de retorno de carga perecível ao TECA, decorrente de atraso ou cancelamento de transporte aéreo previsto.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Períodos de Armazenagem</td><td>Valor Sobre o Peso Bruto</td></tr>
+<tr><td>1º - Até 4 dias úteis</td><td>R$ 0,0969</td></tr>
+<tr><td>2º - Para cada 2 dias úteis ou fração, além do 1º período, até a retirada da mercadoria</td><td>R$ 0,0969</td></tr>
+<tr><td colspan="2">Observações:<br>1. Tarifa mínima de R$ 6,48 (seis reais e quarenta e oito centavos) no TECA de origem e R$ 3,24 (três reais e vinte e quatro centavos) no TECA de trânsito;<br>2. Os valores são cumulativos a partir do 2º período;<br>3. Redução de 50% (cinquenta por cento) nos casos de retorno de carga perecível ao TECA, decorrente de atraso ou cancelamento de transporte aéreo previsto.</td></tr>
+</table>
 
 Tabela 7 - Tarifa de armazenagem e de capatazia da carga sob pena de perdimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos de Armazenagem</p></td>      <td rowspan="1" colspan="1"><p>Percentual sobre o valor FOB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Até 45 dias</p></td>      <td rowspan="1" colspan="1"><p>1,50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º De mais de 45 dias a 90 dias</p></td>      <td rowspan="1" colspan="1"><p>3,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º De mais de 90 dias a 120 dias</p></td>      <td rowspan="1" colspan="1"><p>4,50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º De mais de 120 dias</p></td>      <td rowspan="1" colspan="1"><p>7,50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>(*) Os percentuais não são cumulativos.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Períodos de Armazenagem</td><td>Percentual sobre o valor FOB</td></tr>
+<tr><td>1º Até 45 dias</td><td>1,50%</td></tr>
+<tr><td>2º De mais de 45 dias a 90 dias</td><td>3,00%</td></tr>
+<tr><td>3º De mais de 90 dias a 120 dias</td><td>4,50%</td></tr>
+<tr><td>4º De mais de 120 dias</td><td>7,50%</td></tr>
+<tr><td colspan="2">(*) Os percentuais não são cumulativos.</td></tr>
+</table>
 
 ANEEXO III
 
@@ -117,4 +183,16 @@ Neste sentido, todos os dados de valores tarifários são armazenados com 4 casa
 
 A tabela adiante indica a quantidade de casas decimais da publicação e os percentuais de reajustes aplicados aos tetos tarifários e à Receita Teto.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Quantidade de casas decimais publicadas e reajuste aplicado ao teto tarifário - Anexo I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarifas</p></td>      <td rowspan="1" colspan="1"><p>Decimais</p></td>      <td rowspan="1" colspan="1"><p>Reajuste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo I - Tabela 1 - Receita Teto por Passageiro (RT)</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>10,7385%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo II - Tabela 1 - Preço relativo à tarifa aeroportuária de armazenagem de carga importada</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>0,0000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo II - Tabela 2 - Preço relativo à tarifa aeroportuária de capatazia de carga importada</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>10,7385%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo II - Tabela 3 - Preço cumulativo relativo às tarifas aeroportuárias de armazenagem e de capatazia da carga importada ou em trânsito</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>10,7385%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo II - Tabela 4 - Preço relativo à tarifa aeroportuária de capatazia de carga importada sob regime especial de trânsito aduaneiro simplificado destinado a recinto alfandegado localizado na zona secundária</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>10,7385%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo II - Tabela 5 - Preço cumulativo das tarifas aeroportuárias de armazenagem e capatazia de carga importada de alto valor específico</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>0,0000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo II - Tabela 6 - Preço cumulativo das tarifas aeroportuárias de armazenagem e capatazia de carga destinada à exportação</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>10,7385%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo II - Tabela 7 - Tarifa de armazenagem e de capatazia da carga sob pena de perdimento</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>0,0000%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Quantidade de casas decimais publicadas e reajuste aplicado ao teto tarifário - Anexo I</td></tr>
+<tr><td>Tarifas</td><td>Decimais</td><td>Reajuste</td></tr>
+<tr><td>Anexo I - Tabela 1 - Receita Teto por Passageiro (RT)</td><td>4</td><td>10,7385%</td></tr>
+<tr><td>Anexo II - Tabela 1 - Preço relativo à tarifa aeroportuária de armazenagem de carga importada</td><td>4</td><td>0,0000%</td></tr>
+<tr><td>Anexo II - Tabela 2 - Preço relativo à tarifa aeroportuária de capatazia de carga importada</td><td>4</td><td>10,7385%</td></tr>
+<tr><td>Anexo II - Tabela 3 - Preço cumulativo relativo às tarifas aeroportuárias de armazenagem e de capatazia da carga importada ou em trânsito</td><td>4</td><td>10,7385%</td></tr>
+<tr><td>Anexo II - Tabela 4 - Preço relativo à tarifa aeroportuária de capatazia de carga importada sob regime especial de trânsito aduaneiro simplificado destinado a recinto alfandegado localizado na zona secundária</td><td>4</td><td>10,7385%</td></tr>
+<tr><td>Anexo II - Tabela 5 - Preço cumulativo das tarifas aeroportuárias de armazenagem e capatazia de carga importada de alto valor específico</td><td>4</td><td>0,0000%</td></tr>
+<tr><td>Anexo II - Tabela 6 - Preço cumulativo das tarifas aeroportuárias de armazenagem e capatazia de carga destinada à exportação</td><td>4</td><td>10,7385%</td></tr>
+<tr><td>Anexo II - Tabela 7 - Tarifa de armazenagem e de capatazia da carga sob pena de perdimento</td><td>4</td><td>0,0000%</td></tr>
+</table>

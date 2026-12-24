@@ -27,40 +27,242 @@ RICARDO MOURA DE ARAUJO FARIA
 
 ## ANEXO I
 
-<table><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="6"><p>ANEXO I</p></td><td rowspan="1" colspan="2"><p>Outras Alterações Orçamentárias</p></td></tr><tr><td rowspan="1" colspan="6"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td rowspan="1" colspan="8"></td></tr><tr><td rowspan="1" colspan="8"><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td rowspan="1" colspan="7"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr><tr><td rowspan="1" colspan="7"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td rowspan="1" colspan="1"><p>168.921.507</p></td></tr><tr><td rowspan="1" colspan="7"><p>6.2.2.0.00.00 - Controladora</p></td><td rowspan="1" colspan="1"><p>168.921.507</p></td></tr><tr><td rowspan="1" colspan="7"><p>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</p></td><td rowspan="1" colspan="1"><p>25.823.888</p></td></tr><tr><td rowspan="1" colspan="7"><p>6.3.1.0.00.00 - Internas</p></td><td rowspan="1" colspan="1"><p>25.823.888</p></td></tr><tr><td rowspan="1" colspan="7"><p>TOTAL GERAL</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr></table>
+<table>
+<tr><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td></tr>
+<tr><td colspan="6">ANEXO I</td><td colspan="2">Outras Alterações Orçamentárias</td></tr>
+<tr><td colspan="6">PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="8">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="7">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>194.745.395</td></tr>
+<tr><td colspan="7">6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>168.921.507</td></tr>
+<tr><td colspan="7">6.2.2.0.00.00 - Controladora</td><td>168.921.507</td></tr>
+<tr><td colspan="7">6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</td><td>25.823.888</td></tr>
+<tr><td colspan="7">6.3.1.0.00.00 - Internas</td><td>25.823.888</td></tr>
+<tr><td colspan="7">TOTAL GERAL</td><td>194.745.395</td></tr>
+</table>
 
-<table><tr><td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
 
-<table><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>ANEXO I</p></td><td rowspan="1" colspan="2"><p>Outras Alterações Orçamentárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td rowspan="1" colspan="3"></td></tr><tr><td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td rowspan="1" colspan="1"><p>168.921.507</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.2.2.0.00.00 - Controladora</p></td><td rowspan="1" colspan="1"><p>168.921.507</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</p></td><td rowspan="1" colspan="1"><p>25.823.888</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.3.1.0.00.00 - Internas</p></td><td rowspan="1" colspan="1"><p>25.823.888</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr></table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>194.745.395</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td>ANEXO I</td><td colspan="2">Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>194.745.395</td></tr>
+<tr><td colspan="2">6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>168.921.507</td></tr>
+<tr><td colspan="2">6.2.2.0.00.00 - Controladora</td><td>168.921.507</td></tr>
+<tr><td colspan="2">6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</td><td>25.823.888</td></tr>
+<tr><td colspan="2">6.3.1.0.00.00 - Internas</td><td>25.823.888</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>194.745.395</td></tr>
+</table>
 
-<table><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS CORRENTES</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>UNIDADE: 32204 - Eletrobras Termonuclear S.A. - ELETRONUCLEAR</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>ANEXO I</p></td><td rowspan="1" colspan="2"><p>Outras Alterações Orçamentárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td rowspan="1" colspan="3"></td></tr><tr><td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td rowspan="1" colspan="1"><p>168.720.307</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td rowspan="1" colspan="1"><p>168.720.307</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.2.2.0.00.00 - Controladora</p></td><td rowspan="1" colspan="1"><p>168.720.307</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td><td rowspan="1" colspan="1"><p>168.720.307</p></td></tr></table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>194.745.395</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td colspan="2">UNIDADE: 32204 - Eletrobras Termonuclear S.A. - ELETRONUCLEAR</td><td></td></tr>
+<tr><td>ANEXO I</td><td colspan="2">Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>168.720.307</td></tr>
+<tr><td colspan="2">6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>168.720.307</td></tr>
+<tr><td colspan="2">6.2.2.0.00.00 - Controladora</td><td>168.720.307</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>168.720.307</td></tr>
+</table>
 
-<table><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS CORRENTES</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p>168.720.307</p></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>UNIDADE: 32376 - Brasil Ventos Energia S.A.</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>ANEXO I</p></td><td rowspan="1" colspan="2"><p>Outras Alterações Orçamentárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td rowspan="1" colspan="3"></td></tr><tr><td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td rowspan="1" colspan="1"><p>177.000</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td rowspan="1" colspan="1"><p>177.000</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.2.2.0.00.00 - Controladora</p></td><td rowspan="1" colspan="1"><p>177.000</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td><td rowspan="1" colspan="1"><p>177.000</p></td></tr></table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>168.720.307</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td colspan="2">UNIDADE: 32376 - Brasil Ventos Energia S.A.</td><td></td></tr>
+<tr><td>ANEXO I</td><td colspan="2">Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>177.000</td></tr>
+<tr><td colspan="2">6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>177.000</td></tr>
+<tr><td colspan="2">6.2.2.0.00.00 - Controladora</td><td>177.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>177.000</td></tr>
+</table>
 
-<table><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS CORRENTES</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p>177.000</p></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>UNIDADE: 32389 - Energia dos Ventos VIII S.A.</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>ANEXO I</p></td><td rowspan="1" colspan="2"><p>Outras Alterações Orçamentárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td rowspan="1" colspan="3"></td></tr><tr><td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td rowspan="1" colspan="1"><p>12.569.062</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</p></td><td rowspan="1" colspan="1"><p>12.569.062</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.3.1.0.00.00 - Internas</p></td><td rowspan="1" colspan="1"><p>12.569.062</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td><td rowspan="1" colspan="1"><p>12.569.062</p></td></tr></table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>177.000</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td colspan="2">UNIDADE: 32389 - Energia dos Ventos VIII S.A.</td><td></td></tr>
+<tr><td>ANEXO I</td><td colspan="2">Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>12.569.062</td></tr>
+<tr><td colspan="2">6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</td><td>12.569.062</td></tr>
+<tr><td colspan="2">6.3.1.0.00.00 - Internas</td><td>12.569.062</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>12.569.062</td></tr>
+</table>
 
-<table><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS CORRENTES</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p>12.569.062</p></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>UNIDADE: 32390 - Energia dos Ventos IX S.A.</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>ANEXO I</p></td><td rowspan="1" colspan="2"><p>Outras Alterações Orçamentárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td rowspan="1" colspan="3"></td></tr><tr><td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td rowspan="1" colspan="1"><p>13.254.826</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</p></td><td rowspan="1" colspan="1"><p>13.254.826</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.3.1.0.00.00 - Internas</p></td><td rowspan="1" colspan="1"><p>13.254.826</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td><td rowspan="1" colspan="1"><p>13.254.826</p></td></tr></table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>12.569.062</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td colspan="2">UNIDADE: 32390 - Energia dos Ventos IX S.A.</td><td></td></tr>
+<tr><td>ANEXO I</td><td colspan="2">Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>13.254.826</td></tr>
+<tr><td colspan="2">6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</td><td>13.254.826</td></tr>
+<tr><td colspan="2">6.3.1.0.00.00 - Internas</td><td>13.254.826</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>13.254.826</td></tr>
+</table>
 
-<table><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS CORRENTES</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p>13.254.826</p></td></tr><tr><td rowspan="1" colspan="2"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>UNIDADE: 32399 - Itaguaçu da Bahia Energias Renováveis S/A</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>ANEXO I</p></td><td rowspan="1" colspan="2"><p>Outras Alterações Orçamentárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td rowspan="1" colspan="3"></td></tr><tr><td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td rowspan="1" colspan="1"><p>24.200</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td rowspan="1" colspan="1"><p>24.200</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.2.2.0.00.00 - Controladora</p></td><td rowspan="1" colspan="1"><p>24.200</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td><td rowspan="1" colspan="1"><p>24.200</p></td></tr></table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>13.254.826</td></tr>
+<tr><td colspan="2">ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td colspan="2">UNIDADE: 32399 - Itaguaçu da Bahia Energias Renováveis S/A</td><td></td></tr>
+<tr><td>ANEXO I</td><td colspan="2">Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>24.200</td></tr>
+<tr><td colspan="2">6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>24.200</td></tr>
+<tr><td colspan="2">6.2.2.0.00.00 - Controladora</td><td>24.200</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>24.200</td></tr>
+</table>
 
-<table><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS CORRENTES</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p>24.200</p><p></p></td></tr></table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>24.200</td></tr>
+</table>
 
 ## ANEXO II
 
-<table><tr><td rowspan="1" colspan="1"><p>ANEXO II</p></td><td rowspan="1" colspan="2"><p>Outras Alterações Orçamentárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td rowspan="1" colspan="3"></td></tr><tr><td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.1.1.0.00.00 - Geração Própria</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr></table>
+<table>
+<tr><td>ANEXO II</td><td colspan="2">Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>194.745.395</td></tr>
+<tr><td colspan="2">6.1.0.0.00.00 - Recursos Próprios</td><td>194.745.395</td></tr>
+<tr><td colspan="2">6.1.1.0.00.00 - Geração Própria</td><td>194.745.395</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>194.745.395</td></tr>
+</table>
 
-<table><tr><td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 194.745.395 |
+| --- | --- |
 
-<table><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>ANEXO II</p></td><td rowspan="1" colspan="2"><p>Outras Alterações Orçamentárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td rowspan="1" colspan="3"></td></tr><tr><td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.1.1.0.00.00 - Geração Própria</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr></table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>0</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td>ANEXO II</td><td colspan="2">Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>194.745.395</td></tr>
+<tr><td colspan="2">6.1.0.0.00.00 - Recursos Próprios</td><td>194.745.395</td></tr>
+<tr><td colspan="2">6.1.1.0.00.00 - Geração Própria</td><td>194.745.395</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>194.745.395</td></tr>
+</table>
 
-<table><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS CORRENTES</p></td><td rowspan="1" colspan="1"><p>194.745.395</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>UNIDADE: 32204 - Eletrobras Termonuclear S.A. - ELETRONUCLEAR</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>ANEXO II</p></td><td rowspan="1" colspan="2"><p>Outras Alterações Orçamentárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td rowspan="1" colspan="3"></td></tr><tr><td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td rowspan="1" colspan="1"><p>168.720.307</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td rowspan="1" colspan="1"><p>168.720.307</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.1.1.0.00.00 - Geração Própria</p></td><td rowspan="1" colspan="1"><p>168.720.307</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td><td rowspan="1" colspan="1"><p>168.720.307</p></td></tr></table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS CORRENTES</td><td>194.745.395</td></tr>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>0</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td colspan="2">UNIDADE: 32204 - Eletrobras Termonuclear S.A. - ELETRONUCLEAR</td><td></td></tr>
+<tr><td>ANEXO II</td><td colspan="2">Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>168.720.307</td></tr>
+<tr><td colspan="2">6.1.0.0.00.00 - Recursos Próprios</td><td>168.720.307</td></tr>
+<tr><td colspan="2">6.1.1.0.00.00 - Geração Própria</td><td>168.720.307</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>168.720.307</td></tr>
+</table>
 
-<table><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS CORRENTES</p></td><td rowspan="1" colspan="1"><p>168.720.307</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>UNIDADE: 32376 - Brasil Ventos Energia S.A.</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>ANEXO II</p></td><td rowspan="1" colspan="2"><p>Outras Alterações Orçamentárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td rowspan="1" colspan="3"></td></tr><tr><td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td rowspan="1" colspan="1"><p>177.000</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td rowspan="1" colspan="1"><p>177.000</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.1.1.0.00.00 - Geração Própria</p></td><td rowspan="1" colspan="1"><p>177.000</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td><td rowspan="1" colspan="1"><p>177.000</p></td></tr></table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS CORRENTES</td><td>168.720.307</td></tr>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>0</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td colspan="2">UNIDADE: 32376 - Brasil Ventos Energia S.A.</td><td></td></tr>
+<tr><td>ANEXO II</td><td colspan="2">Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>177.000</td></tr>
+<tr><td colspan="2">6.1.0.0.00.00 - Recursos Próprios</td><td>177.000</td></tr>
+<tr><td colspan="2">6.1.1.0.00.00 - Geração Própria</td><td>177.000</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>177.000</td></tr>
+</table>
 
-<table><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS CORRENTES</p></td><td rowspan="1" colspan="1"><p>177.000</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>UNIDADE: 32389 - Energia dos Ventos VIII S.A.</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>ANEXO II</p></td><td rowspan="1" colspan="2"><p>Outras Alterações Orçamentárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td rowspan="1" colspan="3"></td></tr><tr><td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td rowspan="1" colspan="1"><p>12.569.062</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td rowspan="1" colspan="1"><p>12.569.062</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.1.1.0.00.00 - Geração Própria</p></td><td rowspan="1" colspan="1"><p>12.569.062</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td><td rowspan="1" colspan="1"><p>12.569.062</p></td></tr></table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS CORRENTES</td><td>177.000</td></tr>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>0</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td colspan="2">UNIDADE: 32389 - Energia dos Ventos VIII S.A.</td><td></td></tr>
+<tr><td>ANEXO II</td><td colspan="2">Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>12.569.062</td></tr>
+<tr><td colspan="2">6.1.0.0.00.00 - Recursos Próprios</td><td>12.569.062</td></tr>
+<tr><td colspan="2">6.1.1.0.00.00 - Geração Própria</td><td>12.569.062</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>12.569.062</td></tr>
+</table>
 
-<table><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS CORRENTES</p></td><td rowspan="1" colspan="1"><p>12.569.062</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>UNIDADE: 32390 - Energia dos Ventos IX S.A.</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>ANEXO II</p></td><td rowspan="1" colspan="2"><p>Outras Alterações Orçamentárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td rowspan="1" colspan="3"></td></tr><tr><td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td rowspan="1" colspan="1"><p>13.254.826</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td rowspan="1" colspan="1"><p>13.254.826</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.1.1.0.00.00 - Geração Própria</p></td><td rowspan="1" colspan="1"><p>13.254.826</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td><td rowspan="1" colspan="1"><p>13.254.826</p></td></tr></table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS CORRENTES</td><td>12.569.062</td></tr>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>0</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td colspan="2">UNIDADE: 32390 - Energia dos Ventos IX S.A.</td><td></td></tr>
+<tr><td>ANEXO II</td><td colspan="2">Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>13.254.826</td></tr>
+<tr><td colspan="2">6.1.0.0.00.00 - Recursos Próprios</td><td>13.254.826</td></tr>
+<tr><td colspan="2">6.1.1.0.00.00 - Geração Própria</td><td>13.254.826</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>13.254.826</td></tr>
+</table>
 
-<table><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS CORRENTES</p></td><td rowspan="1" colspan="1"><p>13.254.826</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="2"><p>UNIDADE: 32399 - Itaguaçu da Bahia Energias Renováveis S/A</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>ANEXO II</p></td><td rowspan="1" colspan="2"><p>Outras Alterações Orçamentárias</p></td></tr><tr><td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td rowspan="1" colspan="2"><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td rowspan="1" colspan="3"></td></tr><tr><td rowspan="1" colspan="3"><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td rowspan="1" colspan="1"><p>24.200</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td rowspan="1" colspan="1"><p>24.200</p></td></tr><tr><td rowspan="1" colspan="2"><p>6.1.1.0.00.00 - Geração Própria</p></td><td rowspan="1" colspan="1"><p>24.200</p></td></tr><tr><td rowspan="1" colspan="2"><p>TOTAL GERAL</p></td><td rowspan="1" colspan="1"><p>24.200</p></td></tr></table>
+<table>
+<tr><td colspan="2">TOTAL DE RECEITAS CORRENTES</td><td>13.254.826</td></tr>
+<tr><td colspan="2">TOTAL DE RECEITAS DE CAPITAL</td><td>0</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td colspan="2">UNIDADE: 32399 - Itaguaçu da Bahia Energias Renováveis S/A</td><td></td></tr>
+<tr><td>ANEXO II</td><td colspan="2">Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td colspan="2">Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td colspan="2">6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>24.200</td></tr>
+<tr><td colspan="2">6.1.0.0.00.00 - Recursos Próprios</td><td>24.200</td></tr>
+<tr><td colspan="2">6.1.1.0.00.00 - Geração Própria</td><td>24.200</td></tr>
+<tr><td colspan="2">TOTAL GERAL</td><td>24.200</td></tr>
+</table>
 
-<table><tr><td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td><td rowspan="1" colspan="1"><p>24.200</p></td></tr><tr><td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 24.200 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |

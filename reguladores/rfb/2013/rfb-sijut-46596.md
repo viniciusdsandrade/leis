@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46596/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46596/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46596"
-sha256_texto: "d6e6dc349832b6786c7cb773007cdd848e9febbd167a782a86a3b3d43841ffed"
+sha256_texto: "771a7da73226cbc00819c639ded6c9733a0c51a4b869face53dca3160afe721d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 211, de 26 de setembro de 2013
@@ -43,8 +43,10 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.401.981/0001-89 </p>    </td>    <td>    <p>00.508.057/0001-04 </p>    </td>    <td>    <p>01.048.752/0001-95 </p>    </td>   </tr>   <tr>    <td>    <p>03.080.551/0001-09 </p>    </td>    <td>    <p>79.652.012/0001-50 </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.401.981/0001-89 | 00.508.057/0001-04 | 01.048.752/0001-95 |
+| --- | --- | --- |
+| 03.080.551/0001-09 | 79.652.012/0001-50 |  |
 
 CPF da pessoa física excluída
 
-<table>   <tr>    <td>    <p>223.665.639-49 </p>    </td>   </tr>  </table>
+223.665.639-49

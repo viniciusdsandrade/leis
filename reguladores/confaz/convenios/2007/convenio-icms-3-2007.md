@@ -156,13 +156,20 @@ Brasília, DF, no dia 19 de janeiro de 2007.
 
 ANEXO ÚNICO DO CONVÊNIO ICMS 03, DE 19 DE JANEIRO DE 2007
 
-<table><tr><td>     <p>      IDENTIFICAÇÃO DO FISCO     </p>    </td>   </tr></table>
+IDENTIFICAÇÃO DO FISCO
 
-<table><tr><td>     <p>      AUTORIZAÇÃO PARA AQUISIÇÃO DE VEÍCULO COM ISENÇÃO DE    ICMS - PORTADOR DE DEFICIÊNCIA FÍSICA.     </p>    </td>   </tr><tr><td>     <p>             </p><p></p>         </td>   </tr></table>
+AUTORIZAÇÃO PARA AQUISIÇÃO DE VEÍCULO COM ISENÇÃO DE ICMS - PORTADOR DE DEFICIÊNCIA FÍSICA.
 
 Em \_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-<table><tr><td colspan="6">     <p>             </p><p></p>         </td>   </tr><tr><td colspan="4">     <p>      NOME                          DO(A)                          REQUERENTE     </p>     <p>             </p><p></p>         </td>    <td colspan="2">     <p>      CPF N°     </p>     <p>             </p><p></p>         </td>   </tr><tr><td colspan="3">     <p>      RUA, AVENIDA, PRAÇA, ETC.                         </p>     <p>             </p><p></p>         </td>    <td colspan="2">     <p>      NÚMERO     </p>     <p>             </p><p></p>         </td>    <td>     <p>      ANDAR, SALA, ETC.     </p>     <p>             </p><p></p>         </td>   </tr><tr><td rowspan="2">     <p>      BAIRRO/DISTRITO     </p>     <p>             </p><p></p>         </td>    <td rowspan="2">     <p>      MUNICÍPIO     </p>     <p>             </p><p></p>         </td>    <td rowspan="2">     <p>      UF     </p>    </td>    <td colspan="2" rowspan="2">     <p>      CEP     </p>    </td>    <td>     <p>      TELEFONE                         </p>    </td>   </tr><tr><td>     <p>      E-MAIL     </p>    </td>   </tr><tr><td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>   </tr></table>
+<table>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="4">NOME DO(A) REQUERENTE</td><td colspan="2">CPF N°</td></tr>
+<tr><td colspan="3">RUA, AVENIDA, PRAÇA, ETC.</td><td colspan="2">NÚMERO</td><td>ANDAR, SALA, ETC.</td></tr>
+<tr><td rowspan="2">BAIRRO/DISTRITO</td><td rowspan="2">MUNICÍPIO</td><td rowspan="2">UF</td><td colspan="2" rowspan="2">CEP</td><td>TELEFONE</td></tr>
+<tr><td>E-MAIL</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 TENDO EM VISTA O REQUERIMENTO APRESENTADO PELO(A) INTERESSADO(A) ACIMA IDENTIFICADO(A) E DOCUMENTOS ANEXOS
 
@@ -170,7 +177,7 @@ TENDO EM VISTA O REQUERIMENTO APRESENTADO PELO(A) INTERESSADO(A) ACIMA IDENTIFIC
 
 2\. AUTORIZO A AQUISIÇÃO DE VEÍCULO AUTOMOTOR NOVO COM CARACTERÍSTICAS ESPECÍFICAS PARA SER DIRIGIDO POR MOTORISTA PORTADOR DE DEFICIÊNCIA FÍSICA, DESDE QUE TAL AQUISIÇÃO SEJA AMPARADA POR ISENÇÃO DO IMPOSTO SOBRE PRODUTOS INDUSTRIALIZADOS – IPI E QUE O PREÇO DE VENDA DO VEÍCULO AO CONSUMIDOR SUGERIDO PELO FABRICANTE, INCLUÍDOS OS TRIBUTOS INCIDENTES, NÃO SEJA SUPERIOR A R$ 60.000,00 (sessenta mil reais).
 
-<table><tr><td>     <p>                    </p><p></p>               </td>    <td>     <p>             </p><p></p>          <p>             </p><p></p>          <p>             </p><p></p>          <p>             </p><p></p>          <p>             </p><p></p>          <p>      ASSINATURA / CARIMBO / DATA / MATRÍCULA DA    AUTORIDADE COMPETENTE             </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>   </tr></table>
+ASSINATURA / CARIMBO / DATA / MATRÍCULA DA AUTORIDADE COMPETENTE
 
 OBS: A OCORRÊNCIA DE QUAISQUER DAS HIPÓTESES PREVISTAS NA CLÁUSULA SEGUNDA DO CONVÊNIO ICMS 03, DE 19 DE JANEIRO DE 2007, ACARRETARÁ O RECOLHIMENTO DO IMPOSTO DISPENSADO, COM ATUALIZAÇÃO MONETÁRIA E ACRÉSCIMOS LEGAIS, SEM PREJUÍZO DAS SANÇÕES PENAIS CABÍVEIS.
 

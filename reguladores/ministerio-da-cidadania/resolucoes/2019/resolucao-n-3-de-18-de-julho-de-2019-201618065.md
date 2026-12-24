@@ -23,7 +23,21 @@ O SECRETÁRIO DE INCLUSÃO SOCIAL E PRODUTIVA RURAL, no uso das atribuições qu
 
 **Art. 1º** Tornar pública a adesão à Rede Brasileira de Bancos de Alimentos das unidades e da rede, indicadas abaixo:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CLASSIFICAÇÃO</p></td><td><p>REDE</p></td><td><p>CNPJ</p></td></tr><tr><td><p>GO</p></td><td><p>JATAI</p></td><td><p>PÚBLICO</p></td><td><p>-</p></td><td><p>13.843.029/0001-87</p></td></tr><tr><td><p>MG</p></td><td><p>BAMBUÍ</p></td><td><p>PÚBLICO</p></td><td><p>-</p></td><td><p>20.920.567/0001-93</p></td></tr><tr><td><p>MG</p></td><td><p>CIPOTANEA</p></td><td><p>PÚBLICO</p></td><td><p>-</p></td><td><p>18.094.805/0001-07</p></td></tr><tr><td><p>MG</p></td><td><p>CORONEL FABRICIANO</p></td><td><p>PÚBLICO</p></td><td><p>RELBA</p></td><td><p>19.875.046/0001-82</p></td></tr><tr><td><p>MG</p></td><td><p>ENGENHEIRO NAVARRO</p></td><td><p>PÚBLICO</p></td><td><p>-</p></td><td><p>17.697.152/0001-98</p></td></tr><tr><td><p>MG</p></td><td><p>FRANCISCO DUMONT</p></td><td><p>PÚBLICO</p></td><td><p>-</p></td><td><p>16.885.485/0001-88</p></td></tr><tr><td><p>MG</p></td><td><p>IMBÉ DE MINAS</p></td><td><p>PÚBLICO</p></td><td><p>RELBA</p></td><td><p>01.613.233/0001-22</p></td></tr><tr><td><p>MG</p></td><td><p>JOSÉ RAYDAN</p></td><td><p>PÚBLICO</p></td><td><p>-</p></td><td><p>01.613.072/0001-77</p></td></tr><tr><td><p>MG</p></td><td><p>SANTA BÁRBARA DO LESTE</p></td><td><p>PÚBLICO</p></td><td><p>RELBA</p></td><td><p>18.471.559/0001-64</p></td></tr><tr><td><p>MG</p></td><td><p>SANTA MARIA DO SUAÇUI</p></td><td><p>PÚBLICO</p></td><td><p>RELBA</p></td><td><p>18.409.219/0001-04</p></td></tr><tr><td><p>MG</p></td><td><p>TRES MARIAS</p></td><td><p>PÚBLICO</p></td><td><p>-</p></td><td><p>17.695.008/0001-12</p></td></tr><tr><td><p>PB</p></td><td><p>LUCENA</p></td><td><p>PÚBLICO</p></td><td><p>-</p></td><td><p>17.854.698/0001-05</p></td></tr><tr><td><p>RJ</p></td><td><p>MESQUITA</p></td><td><p>PÚBLICO</p></td><td><p>-</p></td><td><p>06.963.669/0001-65</p></td></tr></table>
+| UF | MUNICÍPIO | CLASSIFICAÇÃO | REDE | CNPJ |
+| --- | --- | --- | --- | --- |
+| GO | JATAI | PÚBLICO | - | 13.843.029/0001-87 |
+| MG | BAMBUÍ | PÚBLICO | - | 20.920.567/0001-93 |
+| MG | CIPOTANEA | PÚBLICO | - | 18.094.805/0001-07 |
+| MG | CORONEL FABRICIANO | PÚBLICO | RELBA | 19.875.046/0001-82 |
+| MG | ENGENHEIRO NAVARRO | PÚBLICO | - | 17.697.152/0001-98 |
+| MG | FRANCISCO DUMONT | PÚBLICO | - | 16.885.485/0001-88 |
+| MG | IMBÉ DE MINAS | PÚBLICO | RELBA | 01.613.233/0001-22 |
+| MG | JOSÉ RAYDAN | PÚBLICO | - | 01.613.072/0001-77 |
+| MG | SANTA BÁRBARA DO LESTE | PÚBLICO | RELBA | 18.471.559/0001-64 |
+| MG | SANTA MARIA DO SUAÇUI | PÚBLICO | RELBA | 18.409.219/0001-04 |
+| MG | TRES MARIAS | PÚBLICO | - | 17.695.008/0001-12 |
+| PB | LUCENA | PÚBLICO | - | 17.854.698/0001-05 |
+| RJ | MESQUITA | PÚBLICO | - | 06.963.669/0001-65 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

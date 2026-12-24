@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53232/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53232/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53232"
-sha256_texto: "5ebef8cf8e568968e9feb3a7833eab96b7bed173ad10a9fd834b77c82ca155dc"
+sha256_texto: "93c43359bca7dad2a78b00f2d08c23590c2f5e27aef4e6855464dfd6a8da94d3"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 231, de 6 de maio de 2014
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II e III do art. 5º da Lei nº 9.964, de 10 de abril de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DT.  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>60.987.245/0001-86</p>  		</td>  		<td>  			<p>CIRCULO  			ESPORTIVO ISRAELITA BRASILEIRO MACABI</p>  		</td>  		<td>  			<p>16152-720.164/  			2013-86</p>  		</td>  		<td>  			<p>01/07/2014</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 60.987.245/0001-86 | CIRCULO ESPORTIVO ISRAELITA BRASILEIRO MACABI | 16152-720.164/ 2013-86 | 01/07/2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

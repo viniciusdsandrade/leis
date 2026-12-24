@@ -57,7 +57,29 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 **§ 2º** Da fórmula do § 1º o remetente deve adotar, conforme o caso, as seguintes MVA’s ajustadas nas operações interestaduais:
 
-<table><tr><td>     <p>             MVA-ST original       </p><p></p>               </td>    <td>     <p>             ALQ inter       </p><p></p>               </td>    <td>     <p>             ALQ intra       </p><p></p>               </td>    <td>     <p>             MVA ajustada       </p><p></p>               </td>   </tr><tr><td rowspan="10">     <p>             39%       </p><p></p>               </td>    <td rowspan="5">     <p>             7%       </p><p></p>               </td>    <td>     <p>             12%       </p><p></p>               </td>    <td>     <p>             46,9%       </p><p></p>               </td>   </tr><tr><td>     <p>             17%       </p><p></p>               </td>    <td>     <p>             55,7%       </p><p></p>               </td>   </tr><tr><td>     <p>             18%       </p><p></p>               </td>    <td>     <p>             57,6%       </p><p></p>               </td>   </tr><tr><td>     <p>             19%       </p><p></p>               </td>    <td>     <p>             59,6%       </p><p></p>               </td>   </tr><tr><td>     <p>             25%       </p><p></p>               </td>    <td>     <p>             72,4%       </p><p></p>               </td>   </tr><tr><td rowspan="5">     <p>             12%       </p><p></p>               </td>    <td>     <p>             12%       </p><p></p>               </td>    <td>     <p>             39,0%       </p><p></p>               </td>   </tr><tr><td>     <p>             17%       </p><p></p>               </td>    <td>     <p>             47,4%       </p><p></p>               </td>   </tr><tr><td>     <p>             18%       </p><p></p>               </td>    <td>     <p>             49,2%       </p><p></p>               </td>   </tr><tr><td>     <p>             19%       </p><p></p>               </td>    <td>     <p>             51,0%       </p><p></p>               </td>   </tr><tr><td>     <p>             25%       </p><p></p>               </td>    <td>     <p>             63,1%       </p><p></p>               </td>   </tr><tr><td rowspan="10">     <p>             43%       </p><p></p>               </td>    <td rowspan="5">     <p>             7%       </p><p></p>               </td>    <td>     <p>             12%       </p><p></p>               </td>    <td>     <p>             51,1%       </p><p></p>               </td>   </tr><tr><td>     <p>             17%       </p><p></p>               </td>    <td>     <p>             60,2%       </p><p></p>               </td>   </tr><tr><td>     <p>             18%       </p><p></p>               </td>    <td>     <p>             62,2%       </p><p></p>               </td>   </tr><tr><td>     <p>             19%       </p><p></p>               </td>    <td>     <p>             64,2%       </p><p></p>               </td>   </tr><tr><td>     <p>             25%       </p><p></p>               </td>    <td>     <p>             77,3%       </p><p></p>               </td>   </tr><tr><td rowspan="5">     <p>             12%       </p><p></p>               </td>    <td>     <p>             12%       </p><p></p>               </td>    <td>     <p>             43,0%       </p><p></p>               </td>   </tr><tr><td>     <p>             17%       </p><p></p>               </td>    <td>     <p>             51,6%       </p><p></p>               </td>   </tr><tr><td>     <p>             18%       </p><p></p>               </td>    <td>     <p>             53,5%       </p><p></p>               </td>   </tr><tr><td>     <p>             19%       </p><p></p>               </td>    <td>     <p>             55,4%       </p><p></p>               </td>   </tr><tr><td>     <p>             25%       </p><p></p>               </td>    <td>     <p>             67,8%       </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td>MVA-ST original</td><td>ALQ inter</td><td>ALQ intra</td><td>MVA ajustada</td></tr>
+<tr><td rowspan="10">39%</td><td rowspan="5">7%</td><td>12%</td><td>46,9%</td></tr>
+<tr><td>17%</td><td>55,7%</td></tr>
+<tr><td>18%</td><td>57,6%</td></tr>
+<tr><td>19%</td><td>59,6%</td></tr>
+<tr><td>25%</td><td>72,4%</td></tr>
+<tr><td rowspan="5">12%</td><td>12%</td><td>39,0%</td></tr>
+<tr><td>17%</td><td>47,4%</td></tr>
+<tr><td>18%</td><td>49,2%</td></tr>
+<tr><td>19%</td><td>51,0%</td></tr>
+<tr><td>25%</td><td>63,1%</td></tr>
+<tr><td rowspan="10">43%</td><td rowspan="5">7%</td><td>12%</td><td>51,1%</td></tr>
+<tr><td>17%</td><td>60,2%</td></tr>
+<tr><td>18%</td><td>62,2%</td></tr>
+<tr><td>19%</td><td>64,2%</td></tr>
+<tr><td>25%</td><td>77,3%</td></tr>
+<tr><td rowspan="5">12%</td><td>12%</td><td>43,0%</td></tr>
+<tr><td>17%</td><td>51,6%</td></tr>
+<tr><td>18%</td><td>53,5%</td></tr>
+<tr><td>19%</td><td>55,4%</td></tr>
+<tr><td>25%</td><td>67,8%</td></tr>
+</table>
 
 ;
 
@@ -77,4 +99,7 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 ANEXO ÚNICO
 
-<table><tr><td>     <p>             Item       </p><p></p>               </td>    <td>     <p>             Código NCM/SH       </p><p></p>               </td>    <td>     <p>             Descrição       </p><p></p>               </td>    <td>     <p>             MVA-ST original       </p><p></p>               </td>   </tr><tr><td>     <p>             1       </p><p></p>               </td>    <td>     <p>             2009       </p><p></p>               </td>    <td>     <p>             Sucos de frutas (incluídos os    mostos de uvas) ou de produtos hortícolas, não fermentados, sem adição de    álcool, com ou sem adição de açúcar ou de outros edulcorantes.       </p><p></p>               </td>    <td>     <p>             39       </p><p></p>               </td>   </tr><tr><td>     <p>             2       </p><p></p>               </td>    <td>     <p>             2202        </p><p></p>               </td>    <td>     <p>             Bebida não alcoólica, gaseificada    ou não, não fermentada, pronta para consumo, adicionada de açúcar, ou de    outros edulcorantes ou aromatizantes, não alcançada pelo Protocolo ICMS 11/91       </p><p></p>               </td>    <td>     <p>             43       </p><p></p>               </td>   </tr></table>
+| Item | Código NCM/SH | Descrição | MVA-ST original |
+| --- | --- | --- | --- |
+| 1 | 2009 | Sucos de frutas (incluídos os mostos de uvas) ou de produtos hortícolas, não fermentados, sem adição de álcool, com ou sem adição de açúcar ou de outros edulcorantes. | 39 |
+| 2 | 2202 | Bebida não alcoólica, gaseificada ou não, não fermentada, pronta para consumo, adicionada de açúcar, ou de outros edulcorantes ou aromatizantes, não alcançada pelo Protocolo ICMS 11/91 | 43 |

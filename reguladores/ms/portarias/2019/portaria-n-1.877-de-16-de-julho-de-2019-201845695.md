@@ -45,4 +45,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>220770</p></td><td><p>PI</p></td><td><p>PARNAÍBA</p></td><td><p>HOSPITAL ESTADUAL DIRCEU ARCOVERDE</p></td><td><p>8015899</p></td><td><p>MUNICIPAL</p></td><td><p>88.680</p></td><td><p>UCINCo</p></td><td><p>28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO)</p></td><td><p>10</p></td><td><p>R$ 525.600,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>88.694</p></td><td><p>UCINCa</p></td><td><p>28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA)</p></td><td><p>04</p></td><td><p>R$ 197.100,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 722.700,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 220770 | PI | PARNAÍBA | HOSPITAL ESTADUAL DIRCEU ARCOVERDE | 8015899 | MUNICIPAL | 88.680 | UCINCo | 28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO) | 10 | R$ 525.600,00 |
+|  |  |  |  |  |  | 88.694 | UCINCa | 28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA) | 04 | R$ 197.100,00 |
+| TOTAL | R$ 722.700,00 |  |  |  |  |  |  |  |  |  |

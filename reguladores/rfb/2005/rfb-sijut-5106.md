@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5106/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5106/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5106"
-sha256_texto: "a026ad605d3d51815299ce179b528ba2c8eb5dca3ad9870bf246e7a12d7f9a5b"
+sha256_texto: "673bfd15631b5a4c696f1590f937d037f4136bc9da293848dac6a9e48d2b8acf"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 64, de 21 de novembro de 2005
@@ -27,6 +27,10 @@ Artigo único. Os produtos relacionados neste Ato Declaratório Executivo, para 
 
 CNPJ MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRAMENTO (letra) 2002 2003 2004 2005 32396236000185 Cachaça 3 Quedas (Não-Retornável)) De 671 a 1000 2208.40.00 G O P P
 
-<table>   <tbody><tr>    <td>    <p>CNPJ</p>     </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE</p>    <p>(mililitros)</p>     </td>    <td>    <p>CÓDIGO</p>    <p>TIPI</p>    </td>    <td colspan="4">    <p>ENQUADRAMENTO</p>     <p>(letra)</p>    </td>    </tr>   <tr>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>     <p>2002</p>    </td>    <td>    <p>2003</p>    </td>    <td>    <p>2004</p>     </td>    <td>    <p>2005</p>    </td>    </tr>   <tr>    <td>    <p>32396236000185</p>     </td>    <td>    <p>Cachaça 3 Quedas    (Não-Retornável))</p>    </td>    <td>    <p>De 671 a 1000</p>    </td>    <td>     <p>2208.40.00</p>    </td>    <td>    <p>G</p>    </td>    <td>    <p>O</p>     </td>    <td>    <p>P</p>    </td>    <td>    <p>P</p>    </td>    </tr>   </tbody></table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE<br>(mililitros)</td><td>CÓDIGO<br>TIPI</td><td colspan="4">ENQUADRAMENTO<br>(letra)</td></tr>
+<tr><td></td><td></td><td></td><td></td><td>2002</td><td>2003</td><td>2004</td><td>2005</td></tr>
+<tr><td>32396236000185</td><td>Cachaça 3 Quedas (Não-Retornável))</td><td>De 671 a 1000</td><td>2208.40.00</td><td>G</td><td>O</td><td>P</td><td>P</td></tr>
+</table>
 
 PAULO RICARDO DE SOUZA CARDOSO

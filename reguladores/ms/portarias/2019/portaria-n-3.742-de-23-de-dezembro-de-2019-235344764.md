@@ -41,4 +41,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td><td><p>Estabelecimento</p></td><td><p>Nº da proposta SAIPS</p></td><td><p>Valor (Parcela única)</p></td></tr><tr><td><p>MA</p></td><td><p>São Luis</p></td><td><p>211130</p></td><td><p>Municipal</p></td><td><p>UAI</p></td><td><p>11787</p></td><td><p>R$ 70.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>Cornélio Procópio</p></td><td><p>410640</p></td><td><p>Municipal</p></td><td><p>UAA</p></td><td><p>111595</p></td><td><p>R$ 70.000,00</p></td></tr></table>
+| UF | Município | IBGE | Gestão | Estabelecimento | Nº da proposta SAIPS | Valor (Parcela única) |
+| --- | --- | --- | --- | --- | --- | --- |
+| MA | São Luis | 211130 | Municipal | UAI | 11787 | R$ 70.000,00 |
+| PR | Cornélio Procópio | 410640 | Municipal | UAA | 111595 | R$ 70.000,00 |

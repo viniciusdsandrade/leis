@@ -73,51 +73,109 @@ Layout do arquivo XML
 
 Dados do Protocolo de Transferência de Carga
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td colspan="2"> <p>Caminho (tag)</p> </td> <td> <p>Descrição</p> </td> <td colspan="2"> <p>Tam <br> Max</p> </td> <td> <p>Tipo</p> </td> <td colspan="2"> <p>Obrig</p> </td> <td colspan="2"> <p>Observação</p> </td> </tr><tr><td> <p>A01</p> </td> <td> <p>versao</p> </td> <td colspan="2"> <p>PTC</p> </td> <td> <p>Versão do leiaute</p> </td> <td colspan="2"> <p>3</p> </td> <td> <p>N</p> </td> <td colspan="2"> <p>S</p> </td> <td colspan="2"> <p>Atributo. Formato X.XX</p> </td> </tr><tr><td> <p>A02</p> </td> <td> <p>TLayout</p> </td> <td colspan="2"> <p>PTC</p> </td> <td> <p>Tipo de documento de transporte</p> </td> <td colspan="2"> <p>3</p> </td> <td> <p>C</p> </td> <td colspan="2"> <p>S</p> </td> <td colspan="2"> <p>Atributo.</p> <p>“PTC” ou “PFI”</p> </td> </tr><tr><td> <p>A03</p> </td> <td> <p>chPTC</p> </td> <td colspan="2"> <p>PTC</p> </td> <td> <p>Chave do PTC ou número do Passe</p> </td> <td colspan="2"> <p>16</p> </td> <td> <p>N</p> </td> <td colspan="2"> <p>S</p> </td> <td colspan="2"> <p>- Composta por UF destino (código IBGE) (2) + UF origem (código IBGE) (2) + Data DDMMAA (6) + Sequencia (por data) (5) + Dígito verificador (1)</p> <p>- PTCs da mesma carga tem mesmo sequencial, alterando apenas UF destino e DV</p> </td> </tr><tr><td> <p>A04</p> </td> <td> <p>dtEmi</p> </td> <td colspan="2"> <p>PTC</p> </td> <td> <p>Data emissão</p> </td> <td colspan="2"> <p>10</p> </td> <td> <p>D</p> </td> <td colspan="2"> <p>S</p> </td> <td colspan="2"> <p>Formato “AAAA-MM-DD”</p> </td> </tr><tr><td> <p>A05</p> </td> <td> <p>hrEmi</p> </td> <td colspan="2"> <p>PTC</p> </td> <td> <p>Hora emissão</p> </td> <td colspan="2"> <p>6</p> </td> <td> <p>D</p> </td> <td colspan="2"> <p>S</p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td> <p>A06</p> </td> <td> <p>UFDest</p> </td> <td> <p>PTC</p> </td> <td colspan="3"> <p>Código da unidade federativa de destino</p> </td> <td colspan="3"> <p>2</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> <td> <p>Código do IBGE</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td>#</td><td>Campo</td><td colspan="2">Caminho (tag)</td><td>Descrição</td><td colspan="2">Tam<br>Max</td><td>Tipo</td><td colspan="2">Obrig</td><td colspan="2">Observação</td></tr>
+<tr><td>A01</td><td>versao</td><td colspan="2">PTC</td><td>Versão do leiaute</td><td colspan="2">3</td><td>N</td><td colspan="2">S</td><td colspan="2">Atributo. Formato X.XX</td></tr>
+<tr><td>A02</td><td>TLayout</td><td colspan="2">PTC</td><td>Tipo de documento de transporte</td><td colspan="2">3</td><td>C</td><td colspan="2">S</td><td colspan="2">Atributo.<br>“PTC” ou “PFI”</td></tr>
+<tr><td>A03</td><td>chPTC</td><td colspan="2">PTC</td><td>Chave do PTC ou número do Passe</td><td colspan="2">16</td><td>N</td><td colspan="2">S</td><td colspan="2">- Composta por UF destino (código IBGE) (2) + UF origem (código IBGE) (2) + Data DDMMAA (6) + Sequencia (por data) (5) + Dígito verificador (1)<br>- PTCs da mesma carga tem mesmo sequencial, alterando apenas UF destino e DV</td></tr>
+<tr><td>A04</td><td>dtEmi</td><td colspan="2">PTC</td><td>Data emissão</td><td colspan="2">10</td><td>D</td><td colspan="2">S</td><td colspan="2">Formato “AAAA-MM-DD”</td></tr>
+<tr><td>A05</td><td>hrEmi</td><td colspan="2">PTC</td><td>Hora emissão</td><td colspan="2">6</td><td>D</td><td colspan="2">S</td><td colspan="2"></td></tr>
+<tr><td>A06</td><td>UFDest</td><td>PTC</td><td colspan="3">Código da unidade federativa de destino</td><td colspan="3">2</td><td>N</td><td>S</td><td>Código do IBGE</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Subgrupo de Informações do Fisco Emissor
 
-<table><tbody><tr><td> <p> #</p> </td> <td> <p>Campo</p> </td> <td> <p>Caminho (tag)</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tam <br> Max</p> </td> <td> <p>Tipo</p> </td> <td> <p>Obrig</p> </td> <td> <p>Observação</p> </td> </tr><tr><td> <p>F01</p> </td> <td> <p>CPF</p> </td> <td> <p>dadosEmissor</p> </td> <td> <p>CPF do usuário responsável pela emissão</p> </td> <td> <p>11</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> <td> <p>Fiscal emissor</p> </td> </tr><tr><td> <p>F02</p> </td> <td> <p>xNome</p> </td> <td> <p>dadosEmissor</p> </td> <td> <p>Nome do usuário responsável pela emissão</p> </td> <td> <p>60</p> </td> <td> <p>C</p> </td> <td> <p>S</p> </td> <td> <p>Fiscal emissor</p> </td> </tr><tr><td> <p>F03</p> </td> <td> <p>codRepEmi</p> </td> <td> <p>dadosEmissor</p> </td> <td> <p>Código da unidade fiscal</p> </td> <td> <p>3</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> <td> <p>Padrão Carimbo</p> </td> </tr><tr><td> <p>F04</p> </td> <td> <p>xRepEmi</p> </td> <td> <p>dadosEmissor</p> </td> <td> <p>Nome da unidade fiscal</p> </td> <td> <p>60</p> </td> <td> <p>C</p> </td> <td> <p>S</p> </td> <td> <p>Padrão Carimbo ou sistema local</p> </td> </tr><tr><td> <p>F05</p> </td> <td> <p>UFEmi</p> </td> <td> <p>dadosEmissor</p> </td> <td> <p>Código da unidade federativa de emissão</p> </td> <td> <p>2</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> <td> <p>Código do IBGE</p> </td> </tr></tbody></table>
+| # | Campo | Caminho (tag) | Descrição | Tam<br>Max | Tipo | Obrig | Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| F01 | CPF | dadosEmissor | CPF do usuário responsável pela emissão | 11 | N | S | Fiscal emissor |
+| F02 | xNome | dadosEmissor | Nome do usuário responsável pela emissão | 60 | C | S | Fiscal emissor |
+| F03 | codRepEmi | dadosEmissor | Código da unidade fiscal | 3 | N | S | Padrão Carimbo |
+| F04 | xRepEmi | dadosEmissor | Nome da unidade fiscal | 60 | C | S | Padrão Carimbo ou sistema local |
+| F05 | UFEmi | dadosEmissor | Código da unidade federativa de emissão | 2 | N | S | Código do IBGE |
 
 Subgrupo de Informações do Transporte
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>Caminho (tag)</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tam <br> Max</p> </td> <td> <p>Tipo</p> </td> <td> <p>Obrig</p> </td> <td> <p>Observação</p> </td> </tr><tr><td> <p>T01</p> </td> <td> <p>tpTransp</p> </td> <td> <p>transp</p> </td> <td> <p>Tipo de transporte</p> </td> <td> <p>1</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> <td> <p>1 – terrestre; 2 – aéreo; 3 – aquático; 4 – ferroviário</p> </td> </tr><tr><td> <p>T02</p> </td> <td> <p>obs</p> </td> <td> <p>transp</p> </td> <td> <p>Observação</p> </td> <td> <p>50</p> </td> <td> <p>C</p> </td> <td> <p>N</p> </td> <td> <p>Para ser utilizado no caso de transportes não-terrestres</p> </td> </tr></tbody></table>
+| # | Campo | Caminho (tag) | Descrição | Tam<br>Max | Tipo | Obrig | Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T01 | tpTransp | transp | Tipo de transporte | 1 | N | S | 1 – terrestre; 2 – aéreo; 3 – aquático; 4 – ferroviário |
+| T02 | obs | transp | Observação | 50 | C | N | Para ser utilizado no caso de transportes não-terrestres |
 
 Informações do Transportador
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>Caminho (tag)</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tam <br> Max</p> </td> <td> <p>Tipo</p> </td> <td> <p>Obrig</p> </td> <td> <p>Observação</p> </td> </tr><tr><td> <p>T01</p> </td> <td> <p>CNPJ ou CPF</p> </td> <td> <p>transp/transporta</p> </td> <td> <p>Número do documento</p> </td> <td> <p>14</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> <td> <p>CNPJ/CPF do transportador</p> </td> </tr><tr><td> <p>T02</p> </td> <td> <p>xNome</p> </td> <td> <p>transp/transporta</p> </td> <td> <p>Razão Social ou nome</p> </td> <td> <p>60</p> </td> <td> <p>C</p> </td> <td> <p>N</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>T03</p> </td> <td> <p>UF</p> </td> <td> <p>transp/transporta</p> </td> <td> <p>UF do Transportador</p> </td> <td> <p>2</p> </td> <td> <p>C</p> </td> <td> <p>S</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| # | Campo | Caminho (tag) | Descrição | Tam<br>Max | Tipo | Obrig | Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T01 | CNPJ ou CPF | transp/transporta | Número do documento | 14 | N | S | CNPJ/CPF do transportador |
+| T02 | xNome | transp/transporta | Razão Social ou nome | 60 | C | N |  |
+| T03 | UF | transp/transporta | UF do Transportador | 2 | C | S |  |
 
 Informações do Veículo de Transporte
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>Caminho (tag)</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tam <br> Max</p> </td> <td> <p>Tipo</p> </td> <td> <p>Obrig</p> </td> <td> <p>Observação</p> </td> </tr><tr><td> <p>V01</p> </td> <td> <p>placa</p> </td> <td> <p>transp/veicTransp</p> </td> <td> <p>Placa principal do Veículo (cavalo)</p> </td> <td> <p>8</p> </td> <td> <p>C</p> </td> <td> <p>S/N</p> </td> <td> <p>Deve ser digitado quando for terrestre (verificar validação schema XML)</p> </td> </tr><tr><td> <p>V02</p> </td> <td> <p>UF</p> </td> <td> <p>transp/veicTransp</p> </td> <td> <p>UF da placa principal</p> </td> <td> <p>2</p> </td> <td> <p>C</p> </td> <td> <p>S</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>V03</p> </td> <td> <p>placa</p> </td> <td> <p>transp/reboque</p> </td> <td> <p>Placa do primeiro reboque</p> </td> <td> <p>8</p> </td> <td> <p>C</p> </td> <td> <p>N</p> </td> <td> <p>Deve ser digitado quando houver</p> </td> </tr><tr><td> <p>V04</p> </td> <td> <p>UF</p> </td> <td> <p>transp/reboque</p> </td> <td> <p>UF da placa do primeiro reboque</p> </td> <td> <p>2</p> </td> <td> <p>C</p> </td> <td> <p>N</p> </td> <td> <p>Deve ser digitado quando houver</p> </td> </tr><tr><td> <p>V05</p> </td> <td> <p>placa</p> </td> <td> <p>transp/reboque</p> </td> <td> <p>Placa do segundo reboque</p> </td> <td> <p>8</p> </td> <td> <p>C</p> </td> <td> <p>N</p> </td> <td> <p>Deve ser digitado quando houver</p> </td> </tr><tr><td> <p>V06</p> </td> <td> <p>UF</p> </td> <td> <p>transp/reboque</p> </td> <td> <p>UF da placa do segundo reboque</p> </td> <td> <p>2</p> </td> <td> <p>C</p> </td> <td> <p>N</p> </td> <td> <p>Deve ser digitado quando houver</p> </td> </tr></tbody></table>
+| # | Campo | Caminho (tag) | Descrição | Tam<br>Max | Tipo | Obrig | Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| V01 | placa | transp/veicTransp | Placa principal do Veículo (cavalo) | 8 | C | S/N | Deve ser digitado quando for terrestre (verificar validação schema XML) |
+| V02 | UF | transp/veicTransp | UF da placa principal | 2 | C | S |  |
+| V03 | placa | transp/reboque | Placa do primeiro reboque | 8 | C | N | Deve ser digitado quando houver |
+| V04 | UF | transp/reboque | UF da placa do primeiro reboque | 2 | C | N | Deve ser digitado quando houver |
+| V05 | placa | transp/reboque | Placa do segundo reboque | 8 | C | N | Deve ser digitado quando houver |
+| V06 | UF | transp/reboque | UF da placa do segundo reboque | 2 | C | N | Deve ser digitado quando houver |
 
 Informações do Condutor
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>Caminho (tag)</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tam <br> Max</p> </td> <td> <p>Tipo</p> </td> <td> <p>Obrig</p> </td> <td> <p>Observação</p> </td> </tr><tr><td> <p>C01</p> </td> <td> <p>cpfMot</p> </td> <td> <p>transp/condutor</p> </td> <td> <p>CPF do motorista</p> </td> <td> <p>11</p> </td> <td> <p>C</p> </td> <td> <p>S</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>C02</p> </td> <td> <p>nmMot</p> </td> <td> <p>transp/condutor</p> </td> <td> <p>Nome do Motorista</p> </td> <td> <p>60</p> </td> <td> <p>C</p> </td> <td> <p>S</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| # | Campo | Caminho (tag) | Descrição | Tam<br>Max | Tipo | Obrig | Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| C01 | cpfMot | transp/condutor | CPF do motorista | 11 | C | S |  |
+| C02 | nmMot | transp/condutor | Nome do Motorista | 60 | C | S |  |
 
 Subgrupo Identificação das Notas Fiscais
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>Caminho (tag)</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tam <br> Max</p> </td> <td> <p>Tipo</p> </td> <td> <p>Obrig</p> </td> <td> <p>Observação</p> </td> </tr><tr><td> <p>N01</p> </td> <td> <p>Id</p> </td> <td> <p>dadosNFs/infNFe</p> </td> <td> <p>Seqüência da nota no PTC</p> </td> <td> <p>5</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> <td> <p>Atributo. Formato IDXXX</p> </td> </tr><tr><td> <p>N02</p> </td> <td> <p>nNF</p> </td> <td> <p>dadosNFs/infNFe/ide</p> </td> <td> <p>Número do Documento Fiscal</p> </td> <td> <p>9</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> <td> <p>1 – 999999999</p> </td> </tr><tr><td> <p>N03</p> </td> <td> <p>dEmi</p> </td> <td> <p>dadosNFs/infNFe/ide</p> </td> <td> <p>Data de emissão do Documento Fiscal</p> </td> <td> <p>10</p> </td> <td> <p>D</p> </td> <td> <p>S</p> </td> <td> <p>Formato “AAAA-MM-DD”</p> </td> </tr></tbody></table>
+| # | Campo | Caminho (tag) | Descrição | Tam<br>Max | Tipo | Obrig | Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| N01 | Id | dadosNFs/infNFe | Seqüência da nota no PTC | 5 | N | S | Atributo. Formato IDXXX |
+| N02 | nNF | dadosNFs/infNFe/ide | Número do Documento Fiscal | 9 | N | S | 1 – 999999999 |
+| N03 | dEmi | dadosNFs/infNFe/ide | Data de emissão do Documento Fiscal | 10 | D | S | Formato “AAAA-MM-DD” |
 
 Identificação do Emitente
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>Caminho (tag)</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tam <br> Max</p> </td> <td> <p>Tipo</p> </td> <td> <p>Obrig</p> </td> <td> <p>Observação</p> </td> </tr><tr><td> <p>E01</p> </td> <td> <p>CNPJ ou CPF</p> </td> <td> <p>dadosNFs/infNFe/emit</p> </td> <td> <p>CPF/CNPJ do Emitente</p> </td> <td> <p>14</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>E02</p> </td> <td> <p>xNome</p> </td> <td> <p>dadosNFs/infNFe/emit</p> </td> <td> <p>Nome do Emitente</p> </td> <td> <p>60</p> </td> <td> <p>C</p> </td> <td> <p>N</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| # | Campo | Caminho (tag) | Descrição | Tam<br>Max | Tipo | Obrig | Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| E01 | CNPJ ou CPF | dadosNFs/infNFe/emit | CPF/CNPJ do Emitente | 14 | N | S |  |
+| E02 | xNome | dadosNFs/infNFe/emit | Nome do Emitente | 60 | C | N |  |
 
 Identificação do Destinatário
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>Caminho (tag)</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tam <br> Max</p> </td> <td> <p>Tipo</p> </td> <td> <p>Obrig</p> </td> <td> <p>Observação</p> </td> </tr><tr><td> <p>D01</p> </td> <td> <p>CNPJ ou CPF</p> </td> <td> <p>dadosNFs/infNFe/dest</p> </td> <td> <p>CPF/CNPJ do destinatário</p> </td> <td> <p>14</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>D02</p> </td> <td> <p>xNome</p> </td> <td> <p>dadosNFs/infNFe/dest</p> </td> <td> <p>Nome do Destinatário</p> </td> <td> <p>60</p> </td> <td> <p>C</p> </td> <td> <p>N</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| # | Campo | Caminho (tag) | Descrição | Tam<br>Max | Tipo | Obrig | Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| D01 | CNPJ ou CPF | dadosNFs/infNFe/dest | CPF/CNPJ do destinatário | 14 | N | S |  |
+| D02 | xNome | dadosNFs/infNFe/dest | Nome do Destinatário | 60 | C | N |  |
 
 Valores Totais
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>Caminho (tag)</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tam <br> Max</p> </td> <td> <p>Tipo</p> </td> <td> <p>Obrig</p> </td> <td> <p>Observação</p> </td> </tr><tr><td> <p>V01</p> </td> <td> <p>vBC</p> </td> <td> <p>dadosNFs/infNFe/ICMSTot/total</p> </td> <td> <p>Base de Cálculo do ICMS</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> <td rowspan="2"> <p>Padrão XXX.XX (dois dígitos decimais obrigatórios).</p> </td> </tr><tr><td> <p>V02</p> </td> <td> <p>vICMS</p> </td> <td> <p>dadosNFs/infNFe/ICMSTot/total</p> </td> <td> <p>Valor Total do ICMS</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> </tr><tr><td> <p>V03</p> </td> <td> <p>vBCST</p> </td> <td> <p>dadosNFs/infNFe/ICMSTot/total</p> </td> <td> <p>Base de Cálculo do ICMS ST</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> <td rowspan="2"> <p>Padrão XXX.XX (dois dígitos decimais obrigatórios).</p> <p>Quando houver, senão coloca 0.00</p> </td> </tr><tr><td> <p>V04</p> </td> <td> <p>vST</p> </td> <td> <p>dadosNFs/infNFe/ICMSTot/total</p> </td> <td> <p>Valor Total do ICMS ST</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> </tr><tr><td> <p>V05</p> </td> <td> <p>vProd</p> </td> <td> <p>dadosNFs/infNFe/ICMSTot/total</p> </td> <td> <p>Valor Total dos produtos e serviços</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> <td rowspan="2"> <p>Verificar qual será utilizado, ou os dois. Padrão XXX.XX (dois dígitos decimais obrigatórios).</p> </td> </tr><tr><td> <p>V05</p> </td> <td> <p>vNF</p> </td> <td> <p>dadosNFs/infNFe/ICMSTot/total</p> </td> <td> <p>Valor Total da Nota</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>S</p> </td> </tr></tbody></table>
+<table>
+<tr><td>#</td><td>Campo</td><td>Caminho (tag)</td><td>Descrição</td><td>Tam<br>Max</td><td>Tipo</td><td>Obrig</td><td>Observação</td></tr>
+<tr><td>V01</td><td>vBC</td><td>dadosNFs/infNFe/ICMSTot/total</td><td>Base de Cálculo do ICMS</td><td>15</td><td>N</td><td>S</td><td rowspan="2">Padrão XXX.XX (dois dígitos decimais obrigatórios).</td></tr>
+<tr><td>V02</td><td>vICMS</td><td>dadosNFs/infNFe/ICMSTot/total</td><td>Valor Total do ICMS</td><td>15</td><td>N</td><td>S</td></tr>
+<tr><td>V03</td><td>vBCST</td><td>dadosNFs/infNFe/ICMSTot/total</td><td>Base de Cálculo do ICMS ST</td><td>15</td><td>N</td><td>S</td><td rowspan="2">Padrão XXX.XX (dois dígitos decimais obrigatórios).<br>Quando houver, senão coloca 0.00</td></tr>
+<tr><td>V04</td><td>vST</td><td>dadosNFs/infNFe/ICMSTot/total</td><td>Valor Total do ICMS ST</td><td>15</td><td>N</td><td>S</td></tr>
+<tr><td>V05</td><td>vProd</td><td>dadosNFs/infNFe/ICMSTot/total</td><td>Valor Total dos produtos e serviços</td><td>15</td><td>N</td><td>S</td><td rowspan="2">Verificar qual será utilizado, ou os dois. Padrão XXX.XX (dois dígitos decimais obrigatórios).</td></tr>
+<tr><td>V05</td><td>vNF</td><td>dadosNFs/infNFe/ICMSTot/total</td><td>Valor Total da Nota</td><td>15</td><td>N</td><td>S</td></tr>
+</table>
 
 Outras informações
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>Caminho (tag)</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tam <br> Max</p> </td> <td> <p>Tipo</p> </td> <td> <p>Obrig</p> </td> <td> <p>Observação</p> </td> </tr><tr><td> <p>O01</p> </td> <td> <p>natOp</p> </td> <td> <p>dadosNFs/infNFe/ide</p> </td> <td> <p>Código do CFOP</p> </td> <td> <p>04</p> </td> <td> <p>N</p> </td> <td> <p>N</p> </td> <td> <p>Campo da NF-e referente à descrição da natureza da operação. Será utilizado no PTC para informação do código do CFOP para a nota</p> </td> </tr></tbody></table>
+| # | Campo | Caminho (tag) | Descrição | Tam<br>Max | Tipo | Obrig | Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| O01 | natOp | dadosNFs/infNFe/ide | Código do CFOP | 04 | N | N | Campo da NF-e referente à descrição da natureza da operação. Será utilizado no PTC para informação do código do CFOP para a nota |
 
 Grupo da Assinatura Digital (opcional)
 
-<table><tbody><tr><td rowspan="2"> <p>#</p> </td> <td colspan="2" rowspan="2"> <p>Campo</p> </td> <td rowspan="2"> <p>Descrição</p> </td> <td rowspan="2"> <p>Tipo</p> </td> <td colspan="2"> <p>Observação</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="7"> <p>Informação da Assinatura</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Signature</p> </td> <td colspan="2"> <p>Assinatura XML</p> </td> <td> <p>XML</p> </td> <td colspan="2"> <p>Padrão XML Digital Signature</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">#</td><td colspan="2" rowspan="2">Campo</td><td rowspan="2">Descrição</td><td rowspan="2">Tipo</td><td colspan="2">Observação</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="7">Informação da Assinatura</td></tr>
+<tr><td>1</td><td>Signature</td><td colspan="2">Assinatura XML</td><td>XML</td><td colspan="2">Padrão XML Digital Signature</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Observações:
 
@@ -125,7 +183,13 @@ Se o campo for opcional e a informação for zero ou vazio, a TAG deste campo n�
 
 A regra de formação do nome do arquivo do PTC será a sigla “PTC” concatenado com a chave de acesso completa.
 
-<table><tbody><tr><td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tam</p> </td> <td> <p>Tipo</p> </td> <td> <p>Observação</p> </td> </tr><tr><td> <p>UF destino</p> </td> <td> <p>Código da UF do destinatário do Documento Fiscal</p> </td> <td> <p>2</p> </td> <td> <p>N</p> </td> <td> <p>Utilizar a Tabela do IBGE</p> </td> </tr><tr><td> <p>UF origem</p> </td> <td> <p>Código da UF do emitente do Documento Fiscal</p> </td> <td> <p>2</p> </td> <td> <p>N</p> </td> <td> <p>Utilizar a Tabela do IBGE</p> </td> </tr><tr><td> <p>Data</p> </td> <td> <p>Data de registro no sistema da UF de origem</p> </td> <td> <p>6</p> </td> <td> <p>N</p> </td> <td> <p>AAMMDD</p> </td> </tr><tr><td> <p>Seqüencial</p> </td> <td> <p>Seqüência do PTC na unidade fiscal em uma data específica</p> </td> <td> <p>5</p> </td> <td> <p>N</p> </td> <td> <p>PTCs da mesma carga têm o mesmo número seqüencial, alterando apenas o código da UF e o dígito verificador</p> </td> </tr><tr><td> <p>DV</p> </td> <td> <p>Dígito verificador</p> </td> <td> <p>1</p> </td> <td> <p>N</p> </td> <td> <p>0 – 9. Calculado pelo Módulo 11, algoritmo do CPF, utilizando apenas 01 dígito</p> </td> </tr></tbody></table>
+| Campo | Descrição | Tam | Tipo | Observação |
+| --- | --- | --- | --- | --- |
+| UF destino | Código da UF do destinatário do Documento Fiscal | 2 | N | Utilizar a Tabela do IBGE |
+| UF origem | Código da UF do emitente do Documento Fiscal | 2 | N | Utilizar a Tabela do IBGE |
+| Data | Data de registro no sistema da UF de origem | 6 | N | AAMMDD |
+| Seqüencial | Seqüência do PTC na unidade fiscal em uma data específica | 5 | N | PTCs da mesma carga têm o mesmo número seqüencial, alterando apenas o código da UF e o dígito verificador |
+| DV | Dígito verificador | 1 | N | 0 – 9. Calculado pelo Módulo 11, algoritmo do CPF, utilizando apenas 01 dígito |
 
 A impressão do PTC deverá ser feita utilizando formatação XSL (XSLT/XPath). O arquivo XML deve ter uma referência ao arquivo XSL padrão (ptc\_v1.xsl) através da declaração &lt;?xml-stylesheet type="text/xsl" href="ptc\_v1.xsl"?>.
 
@@ -137,4 +201,16 @@ O código de barras será gerado a partir da chave do PTC.
 
 ## ANEXO II — REPRESENTAÇÃO GRÁFICA DO PROTOCOLO DE TRANSMISSÃO DE CARGA - PTC
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>GOVERNO DO ESTADO DE XXXXX  -</p> <p>SECRETARIA DA FAZENDA XXXXX<br><br> SISTEMA DE COMPARTILHAMENTO DE INFORMAÇÕES FISCAIS</p> </td> <td> <p>Nº XX.XX.XXXXXX.XXXXX-X</p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td colspan="3"> <p>PROTOCOLO DE TRANSFERÊNCIA DE CARGA<br> PROTOCOLO ICMS 40/07</p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td colspan="3"> <p><br> IDENTIFICAÇÃO DO TRANSPORTADOR</p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td colspan="2"> <p>NOME DO TRANSPORTADOR (MOTORISTA)<br> XXXXXXXX XXXXXX XX XXXX</p> </td> <td> <p>CPF<br> XXX.XXX.XXX-XX</p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td> <p>PLACA PRINCIPAL/UF<br> XXXXXXX / XX</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td> <p>CNPJ TRANSPORTADORA</p> </td> <td colspan="2"> <p>RAZÃO SOCIAL DA TRANSPORTADORA<br> XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXX XXXXXXXXXXXXXX</p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td colspan="3"> <p><br> IDENTIFICAÇÃO DO ESTADO EMITENTE</p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td> <p>UF EMITENTE</p> </td> <td> <p>REPARTIÇÃO FISCAL EMITENTE<br> XXX - XXXXXX</p> </td> <td> <p>DATA                              HORA<br> XX/XX/XXXX                    XX:XX:XX</p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td colspan="3"> <p><br> DOCUMENTAÇÃO FISCAL E MERCADORIAS</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>N. FISCAL</p> <p>EMITENTE</p> <p>DESTINATÁRIO</p> <p>VALOR ICMS<br> (BC ICMS)</p> <p>VALOR ICMS ST<br> (BC ICMS ST)</p> <p>VALOR DA NOTA</p> <p>XXX</p> <p>XX.XXX.XXX/XXXX-XX<br> XXXXXXXXXXX</p> <p>XXX.XXX.XXX-XX<br> XXXXXXXXX</p> <p>NaN<br> (NaN)</p> <p>NaN<br> (NaN)</p> <p>NaN</p> <p>Valores Totais do PTC:</p> <p>NaN</p> <p>NaN</p> <p>NaN</p> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p> </p> <p>IDENTIFICAÇÃO DO RESPONSÁVEL PELA EMISSÃO</p> <p>NOME OU CARIMBO DO SERVIDOR<br><br> XXXXXXXX XXXXX XXXXXX</p> <p>MATRÍCULA</p> <p>ASSINATURA</p> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td></td><td>GOVERNO DO ESTADO DE XXXXX -<br>SECRETARIA DA FAZENDA XXXXX<br>SISTEMA DE COMPARTILHAMENTO DE INFORMAÇÕES FISCAIS</td><td>Nº XX.XX.XXXXXX.XXXXX-X</td><td colspan="2"></td></tr>
+<tr><td colspan="3">PROTOCOLO DE TRANSFERÊNCIA DE CARGA<br>PROTOCOLO ICMS 40/07</td><td colspan="2"></td></tr>
+<tr><td colspan="3">IDENTIFICAÇÃO DO TRANSPORTADOR</td><td colspan="2"></td></tr>
+<tr><td colspan="2">NOME DO TRANSPORTADOR (MOTORISTA)<br>XXXXXXXX XXXXXX XX XXXX</td><td>CPF<br>XXX.XXX.XXX-XX</td><td colspan="2"></td></tr>
+<tr><td>PLACA PRINCIPAL/UF<br>XXXXXXX / XX</td><td></td><td></td><td colspan="2"></td></tr>
+<tr><td>CNPJ TRANSPORTADORA</td><td colspan="2">RAZÃO SOCIAL DA TRANSPORTADORA<br>XXXXXXXXXXXXXXX XXXXXXXXXXXXXXXX XXXXXXXXXXXXXX</td><td colspan="2"></td></tr>
+<tr><td colspan="3">IDENTIFICAÇÃO DO ESTADO EMITENTE</td><td colspan="2"></td></tr>
+<tr><td>UF EMITENTE</td><td>REPARTIÇÃO FISCAL EMITENTE<br>XXX - XXXXXX</td><td>DATA HORA<br>XX/XX/XXXX XX:XX:XX</td><td colspan="2"></td></tr>
+<tr><td colspan="3">DOCUMENTAÇÃO FISCAL E MERCADORIAS</td><td></td><td></td></tr>
+<tr><td colspan="3">N. FISCAL<br>EMITENTE<br>DESTINATÁRIO<br>VALOR ICMS<br>(BC ICMS)<br>VALOR ICMS ST<br>(BC ICMS ST)<br>VALOR DA NOTA<br>XXX<br>XX.XXX.XXX/XXXX-XX<br>XXXXXXXXXXX<br>XXX.XXX.XXX-XX<br>XXXXXXXXX<br>NaN<br>(NaN)<br>NaN<br>(NaN)<br>NaN<br>Valores Totais do PTC:<br>NaN<br>NaN<br>NaN</td><td></td><td></td></tr>
+<tr><td colspan="3">IDENTIFICAÇÃO DO RESPONSÁVEL PELA EMISSÃO<br>NOME OU CARIMBO DO SERVIDOR<br>XXXXXXXX XXXXX XXXXXX<br>MATRÍCULA<br>ASSINATURA</td><td></td><td></td></tr>
+</table>

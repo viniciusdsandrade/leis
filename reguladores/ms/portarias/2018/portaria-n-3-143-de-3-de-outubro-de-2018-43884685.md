@@ -49,4 +49,9 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="11"> 			<p>Unidade Móvel (SAMU 192)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>Município para a desabilitação</p> 			</td> 			<td> 			<p>Fundo de repasse</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>CNES</p> 			</td> 			<td> 			<p>Portaria de Habilitação</p> 			</td> 			<td> 			<p>Portaria de incremento</p> 			</td> 			<td> 			<p>Valor anual a ser deduzido</p> 			</td> 			<td> 			<p>Descrição</p> 			</td> 			<td> 			<p>Período referenciado:</p> 			</td> 			<td> 			<p>Valor mensal do repasse do incentivo de custeio a ser devolvido</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RS</p> 			</td> 			<td> 			<p>Balneário Pinhal</p> 			</td> 			<td> 			<p>Estadual</p> 			</td> 			<td> 			<p>430163</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>Portaria nº 2.957/GM/MS, de 25/11/2009</p> 			</td> 			<td> 			<p>Portaria Nº 1.473/GM/MS, de 18 de julho de 2013</p> 			</td> 			<td> 			<p>R$ 462.000,00</p> 			</td> 			<td> 			<p>USA</p> 			</td> 			<td> 			<p>de julho de 2016 (até a publicação da Portaria de desabilitação)</p> 			</td> 			<td> 			<p>R$ 38.500,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="11">Unidade Móvel (SAMU 192)</td></tr>
+<tr><td>UF</td><td>Município para a desabilitação</td><td>Fundo de repasse</td><td>IBGE</td><td>CNES</td><td>Portaria de Habilitação</td><td>Portaria de incremento</td><td>Valor anual a ser deduzido</td><td>Descrição</td><td>Período referenciado:</td><td>Valor mensal do repasse do incentivo de custeio a ser devolvido</td></tr>
+<tr><td>RS</td><td>Balneário Pinhal</td><td>Estadual</td><td>430163</td><td>-</td><td>Portaria nº 2.957/GM/MS, de 25/11/2009</td><td>Portaria Nº 1.473/GM/MS, de 18 de julho de 2013</td><td>R$ 462.000,00</td><td>USA</td><td>de julho de 2016 (até a publicação da Portaria de desabilitação)</td><td>R$ 38.500,00</td></tr>
+</table>

@@ -47,8 +47,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td></tr><tr><td><p>352940</p></td><td><p>SP</p></td><td><p>MAUÁ</p></td><td><p>HOSPITAL DE CLÍNICAS DR RADAMÉS NARDINI</p></td><td><p>2082349</p></td><td><p>MUNICIPAL</p></td><td><p>28.01 - CUIDADOS INTERMEDIÁRIOS</p></td><td><p>12</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS DESABILITADOS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 352940 | SP | MAUÁ | HOSPITAL DE CLÍNICAS DR RADAMÉS NARDINI | 2082349 | MUNICIPAL | 28.01 - CUIDADOS INTERMEDIÁRIOS | 12 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>352940</p></td><td><p>SP</p></td><td><p>MAUÁ</p></td><td><p>HOSPITAL DE CLÍNICAS DR RADAMÉS NARDINI</p></td><td><p>2082349</p></td><td><p>MUNICIPAL</p></td><td><p>46.173</p></td><td><p>UCINCo</p></td><td><p>28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO)</p></td><td><p>12</p></td><td><p>630.720,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 352940 | SP | MAUÁ | HOSPITAL DE CLÍNICAS DR RADAMÉS NARDINI | 2082349 | MUNICIPAL | 46.173 | UCINCo | 28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO) | 12 | 630.720,00 |

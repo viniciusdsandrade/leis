@@ -29,6 +29,11 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Trecho</p></td><td><p>TKU</p></td></tr><tr><td></td><td><p>2018</p></td><td><p>2019</p></td><td><p>2020</p></td><td><p>2021</p></td><td><p>2022</p></td></tr><tr><td><p>Cascavel - Guarapuava</p></td><td><p>197.673.452</p></td><td><p>201.152.044</p></td><td><p>204.598.807</p></td><td><p>206.683.293</p></td><td><p>207.746.654</p></td></tr></table>
+| Trecho | TKU |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 2018 | 2019 | 2020 | 2021 | 2022 |
+| Cascavel - Guarapuava | 197.673.452 | 201.152.044 | 204.598.807 | 206.683.293 | 207.746.654 |
 
-<table><tr></tr><tr><td><p>Trecho</p></td><td><p>Segmentos</p></td><td><p>Extensão (Km)</p></td></tr><tr><td><p>Cascavel - Guarapuava</p></td><td><p>Cascavel (SCA) - Guarapuava (LGP)</p></td><td><p>248,098</p></td></tr></table>
+| Trecho | Segmentos | Extensão (Km) |
+| --- | --- | --- |
+| Cascavel - Guarapuava | Cascavel (SCA) - Guarapuava (LGP) | 248,098 |

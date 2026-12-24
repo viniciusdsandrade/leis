@@ -51,4 +51,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Código e Descrição das Habilitações</p></td><td><p>Código e Descrição dos Incentivos</p></td><td><p>Custeio anual</p></td><td><p>Custeio mensal</p></td><td><p>CNPJ do Fundo de Saúde</p></td></tr><tr><td><p>RJ</p></td><td><p>Maricá</p></td><td><p>11527</p></td><td><p>APAE de Maricá</p></td><td><p>7685203</p></td><td><p>Municipal</p></td><td><p>22.08 - Física</p><p>22.09 - Intelectual</p><p>22.10 - Auditva</p></td><td><p>82.24 CER III</p></td><td><p>R$ 2.400.000,00</p></td><td><p>R$ 200.000,00</p></td><td><p>04.311.955/0001-10</p></td></tr></table>
+| UF | Município | Número da Proposta SAIPS | Estabelecimento | CNES | Gestão | Código e Descrição das Habilitações | Código e Descrição dos Incentivos | Custeio anual | Custeio mensal | CNPJ do Fundo de Saúde |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Maricá | 11527 | APAE de Maricá | 7685203 | Municipal | 22.08 - Física<br>22.09 - Intelectual<br>22.10 - Auditva | 82.24 CER III | R$ 2.400.000,00 | R$ 200.000,00 | 04.311.955/0001-10 |

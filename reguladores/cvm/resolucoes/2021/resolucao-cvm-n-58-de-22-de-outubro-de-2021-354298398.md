@@ -33,7 +33,7 @@ COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
 REVISÃO DE PRONUNCIAMENTOS TÉCNICOS N.º 19/2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Este documento de revisão apresenta alterações nos Pronunciamentos Técnicos: CPC 37 (R1), CPC 48, CPC 29, CPC 27, CPC 25 e CPC 15 (R1).</p></td>     </tr>    </tbody>   </table>
+Este documento de revisão apresenta alterações nos Pronunciamentos Técnicos: CPC 37 (R1), CPC 48, CPC 29, CPC 27, CPC 25 e CPC 15 (R1).
 
 Este documento estabelece alterações em Pronunciamentos Técnicos em decorrência das alterações anuais relativas ao ciclo de melhorias 2018-2020; Ativo Imobilizado - vendas antes do uso pretendido; Contrato Oneroso - custos de cumprimento de contrato; e Referências à Estrutura Conceitual. A vigência dessas alterações deve ser estabelecida pelos órgãos reguladores que o aprovarem, sendo que, para o pleno atendimento às normas internacionais de contabilidade, a entidade deve aplicar essas alterações nos períodos anuais com início em, ou após, 1º de janeiro de 2022.
 

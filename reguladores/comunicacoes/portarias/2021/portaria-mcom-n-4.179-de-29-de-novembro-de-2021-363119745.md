@@ -29,4 +29,23 @@ FÁBIO FARIA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Classe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Tefé</p></td>      <td rowspan="1" colspan="1"><p>233</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Tabatinga</p></td>      <td rowspan="1" colspan="1"><p>233</p></td>      <td rowspan="1" colspan="1"><p>B1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Silves</p></td>      <td rowspan="1" colspan="1"><p>208</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>São Gabriel da Cachoeira</p></td>      <td rowspan="1" colspan="1"><p>249</p></td>      <td rowspan="1" colspan="1"><p>B1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Rio Preto da Eva</p></td>      <td rowspan="1" colspan="1"><p>273</p></td>      <td rowspan="1" colspan="1"><p>B2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Manacapuru</p></td>      <td rowspan="1" colspan="1"><p>279</p></td>      <td rowspan="1" colspan="1"><p>B1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Lábrea</p></td>      <td rowspan="1" colspan="1"><p>208</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Itapiranga</p></td>      <td rowspan="1" colspan="1"><p>265</p></td>      <td rowspan="1" colspan="1"><p>B2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Eirunepé</p></td>      <td rowspan="1" colspan="1"><p>265</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Coari</p></td>      <td rowspan="1" colspan="1"><p>277</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Autazes</p></td>      <td rowspan="1" colspan="1"><p>218</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Boca do Acre</p></td>      <td rowspan="1" colspan="1"><p>277</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Presidente Figueiredo</p></td>      <td rowspan="1" colspan="1"><p>217</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Parintins</p></td>      <td rowspan="1" colspan="1"><p>240</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Novo Airão</p></td>      <td rowspan="1" colspan="1"><p>220</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Maués</p></td>      <td rowspan="1" colspan="1"><p>268</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Manaquiri</p></td>      <td rowspan="1" colspan="1"><p>262</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>São Cristóvão</p></td>      <td rowspan="1" colspan="1"><p>284</p></td>      <td rowspan="1" colspan="1"><p>A4</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Classe |
+| --- | --- | --- | --- |
+| AM | Tefé | 233 | A4 |
+| AM | Tabatinga | 233 | B1 |
+| AM | Silves | 208 | C |
+| AM | São Gabriel da Cachoeira | 249 | B1 |
+| AM | Rio Preto da Eva | 273 | B2 |
+| AM | Manacapuru | 279 | B1 |
+| AM | Lábrea | 208 | C |
+| AM | Itapiranga | 265 | B2 |
+| AM | Eirunepé | 265 | C |
+| AM | Coari | 277 | A4 |
+| AM | Autazes | 218 | A4 |
+| AM | Boca do Acre | 277 | C |
+| AM | Presidente Figueiredo | 217 | C |
+| AM | Parintins | 240 | A4 |
+| AM | Novo Airão | 220 | C |
+| AM | Maués | 268 | A4 |
+| AM | Manaquiri | 262 | C |
+| SE | São Cristóvão | 284 | A4 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52089/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52089/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52089"
-sha256_texto: "11a1bd9c0be4a5f662e90141ad1e48b67b274f8e749f47d3312f9e2583d063b3"
+sha256_texto: "164d7dcfc1d918f80a4a3fed3793c1952996484c14d06b76ce52d7c0aea99e2a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 8, de 13 de março de 2014
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL EM FRANCA, no uso da(s) atribuição(ões)
 
 **Art. 1º** Fica cancelada a inscrição da pessoa física a seguir identificada, no Cadastro de Pessoas Físicas (CPF), conforme incisos I e III, do artigo 30 da IN RFB nº 1042/2010, devido à multiplicidade de inscrição para um mesmo contribuinte.
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPFs CANCELADOS</p>    </td>   </tr>   <tr>    <td>    <p>CARINA RAFAEL DE PAULA VEIGA</p>    </td>    <td>    <p>473.504.038-28</p>    </td>   </tr>  </table>
+| Nome | CPFs CANCELADOS |
+| --- | --- |
+| CARINA RAFAEL DE PAULA VEIGA | 473.504.038-28 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57915/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57915/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57915"
-sha256_texto: "099a5c9bc10d05eb63bf99b911fdcad1a82140ba497d4aeeb4198a8b93abe37b"
+sha256_texto: "73e681f94614d48211ebef3f549b4cd2ca184f86eb08a4c3133c2b60ed590b4e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 65, de 5 de novembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionadas, por não terem sido localizadas no endereço informado no CNPJ.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Empresa  			- Nome Empresarial</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.828.331/0001-66  			  			</p>  		</td>  		<td>  			<p>VDF  			POLIPLASTIC INDUSTRIA DE PLASTICOS LTDA - ME   			</p>  		</td>  	</tr>  </table>
+| CNPJ | Empresa - Nome Empresarial |
+| --- | --- |
+| 13.828.331/0001-66 | VDF POLIPLASTIC INDUSTRIA DE PLASTICOS LTDA - ME |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

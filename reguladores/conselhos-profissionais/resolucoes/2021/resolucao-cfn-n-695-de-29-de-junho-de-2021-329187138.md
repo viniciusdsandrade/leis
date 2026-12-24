@@ -21,7 +21,11 @@ O Conselho Federal de Nutricionistas (CFN), no exercício das competências prev
 
 CRN-8 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RECEITAS - R$</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESPESAS - R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 2.885.861,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 3.585.861,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 1.160.600,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 460.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 4.046.461,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 4.046.461,00</p></td>     </tr>    </tbody>   </table>
+| **RECEITAS - R$** | **DESPESAS - R$** |
+| --- | --- |
+| Receita Corrente: 2.885.861,00 | Despesa Corrente: 3.585.861,00 |
+| Receita Capital: 1.160.600,00 | Despesa Capital: 460.600,00 |
+| TOTAL: 4.046.461,00 | TOTAL: 4.046.461,00 |
 
 RITA DE CÁSSIA FERREIRA FRUMENTO
 

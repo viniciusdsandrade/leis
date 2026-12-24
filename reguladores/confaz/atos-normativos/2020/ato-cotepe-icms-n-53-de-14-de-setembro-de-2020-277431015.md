@@ -27,7 +27,11 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Fazenda do Estado de
 
 **Art. 1º** Fica incluído no Anexo Único do Ato COTEPE/ICMS 67/19, de 3 de dezembro de 2019, o item 544, no campo referente ao Estado de São Paulo, com a seguinte redação:
 
-<table><tr></tr><tr><td rowspan="1" colspan="2"><p>SÃO PAULO</p></td></tr><tr><td rowspan="1" colspan="1"><p>544.</p></td><td rowspan="1" colspan="1"><p>SKYWINGS IMPORTAÇÃO E EXPORTAÇÃO EIRELI</p><p>CNPJ: 14.777.695/0001-27</p><p>I.E: 177.451.912.110</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>544.</td><td>SKYWINGS IMPORTAÇÃO E EXPORTAÇÃO EIRELI<br>CNPJ: 14.777.695/0001-27<br>I.E: 177.451.912.110</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

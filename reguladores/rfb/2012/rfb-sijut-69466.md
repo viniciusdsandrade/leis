@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69466/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69466/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69466"
-sha256_texto: "e6b71c4db40833b2981cce444ebdc270ee04516ce84a5cbadef562857ca94726"
+sha256_texto: "4b8c2ca32624549eca4f67941cff121474b1b274e6707bcc1641d67ca4561f02"
 baixado_em: "2026-10-21"
 ---
 # Portaria Derat/SPO nº 320, de 3 de setembro de 2012
@@ -31,7 +31,10 @@ II – inadimplência, por três meses consecutivos ou seis meses alternados, o 
 
 Novo segmento
 
-<table>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  		<td>  			<p>DT.  			EFEITO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>61.236.113/0001-85  			  			</p>  		</td>  		<td>  			<p>EDMOND  			NAIN E IRMÃO LIMITADA – ME   			</p>  		</td>  		<td>  			<p>19839.002051/2012-93  			  			</p>  		</td>  		<td>  			<p>01/10/2012  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>56.199.714/0001-25  			  			</p>  		</td>  		<td>  			<p>CONVENÇÃO  			SÃO PAULO INDÚSTRIA DE BEBIDAS E CONEXOS LTDA   			</p>  		</td>  		<td>  			<p>19839.002704/2012-34  			  			</p>  		</td>  		<td>  			<p>01/10/2012  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 61.236.113/0001-85 | EDMOND NAIN E IRMÃO LIMITADA – ME | 19839.002051/2012-93 | 01/10/2012 |
+| 56.199.714/0001-25 | CONVENÇÃO SÃO PAULO INDÚSTRIA DE BEBIDAS E CONEXOS LTDA | 19839.002704/2012-34 | 01/10/2012 |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

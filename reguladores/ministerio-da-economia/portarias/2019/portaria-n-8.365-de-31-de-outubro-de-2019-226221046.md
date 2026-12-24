@@ -29,8 +29,34 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional</p></td></tr><tr><td><p>UNIDADE: 53101 - Ministério do Desenvolvimento Regional - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( APLICAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2068</p></td><td><p>Saneamento Básico</p></td><td><p>28.400.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>17 512</p></td><td><p>2068 1N08</p></td><td><p>Apoio à Implantação, Ampliação ou Melhorias de Sistemas de Esgotamento Sanitário em Municípios com População Superior a 50 mil Habitantes ou Municípios Integrantes de Regiões Metropolitanas ou de Regiões Integradas de Desenvolvimento</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>28.400.000</p></td></tr><tr><td><p>17 512</p></td><td><p>2068 1N08 0010</p></td><td><p>Apoio à Implantação, Ampliação ou Melhorias de Sistemas de Esgotamento Sanitário em Municípios com População Superior a 50 mil Habitantes ou Municípios Integrantes de Regiões Metropolitanas ou de Regiões Integradas de Desenvolvimento - Na Região Norte</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>28.400.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>4</p></td><td><p>3</p></td><td><p>30</p></td><td><p>0</p></td><td><p>300</p></td><td><p>28.400.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>28.400.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>28.400.000</p></td></tr></table>
+| ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 53101 - Ministério do Desenvolvimento Regional - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( APLICAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2068 | Saneamento Básico | 28.400.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 17 512 | 2068 1N08 | Apoio à Implantação, Ampliação ou Melhorias de Sistemas de Esgotamento Sanitário em Municípios com População Superior a 50 mil Habitantes ou Municípios Integrantes de Regiões Metropolitanas ou de Regiões Integradas de Desenvolvimento |  |  |  |  |  |  | 28.400.000 |
+| 17 512 | 2068 1N08 0010 | Apoio à Implantação, Ampliação ou Melhorias de Sistemas de Esgotamento Sanitário em Municípios com População Superior a 50 mil Habitantes ou Municípios Integrantes de Regiões Metropolitanas ou de Regiões Integradas de Desenvolvimento - Na Região Norte |  |  |  |  |  |  | 28.400.000 |
+|  |  |  | S | 4 | 3 | 30 | 0 | 300 | 28.400.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 28.400.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 28.400.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional</p></td></tr><tr><td><p>UNIDADE: 53101 - Ministério do Desenvolvimento Regional - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2068</p></td><td><p>Saneamento Básico</p></td><td><p>28.400.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>17 512</p></td><td><p>2068 1N08</p></td><td><p>Apoio à Implantação, Ampliação ou Melhorias de Sistemas de Esgotamento Sanitário em Municípios com População Superior a 50 mil Habitantes ou Municípios Integrantes de Regiões Metropolitanas ou de Regiões Integradas de Desenvolvimento</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>28.400.000</p></td></tr><tr><td><p>17 512</p></td><td><p>2068 1N08 0010</p></td><td><p>Apoio à Implantação, Ampliação ou Melhorias de Sistemas de Esgotamento Sanitário em Municípios com População Superior a 50 mil Habitantes ou Municípios Integrantes de Regiões Metropolitanas ou de Regiões Integradas de Desenvolvimento - Na Região Norte</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>28.400.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>4</p></td><td><p>2</p></td><td><p>30</p></td><td><p>0</p></td><td><p>300</p></td><td><p>28.400.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>28.400.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>28.400.000</p></td></tr></table>
+| ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 53101 - Ministério do Desenvolvimento Regional - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2068 | Saneamento Básico | 28.400.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 17 512 | 2068 1N08 | Apoio à Implantação, Ampliação ou Melhorias de Sistemas de Esgotamento Sanitário em Municípios com População Superior a 50 mil Habitantes ou Municípios Integrantes de Regiões Metropolitanas ou de Regiões Integradas de Desenvolvimento |  |  |  |  |  |  | 28.400.000 |
+| 17 512 | 2068 1N08 0010 | Apoio à Implantação, Ampliação ou Melhorias de Sistemas de Esgotamento Sanitário em Municípios com População Superior a 50 mil Habitantes ou Municípios Integrantes de Regiões Metropolitanas ou de Regiões Integradas de Desenvolvimento - Na Região Norte |  |  |  |  |  |  | 28.400.000 |
+|  |  |  | S | 4 | 2 | 30 | 0 | 300 | 28.400.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 28.400.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 28.400.000 |  |  |  |  |  |  |  |  |

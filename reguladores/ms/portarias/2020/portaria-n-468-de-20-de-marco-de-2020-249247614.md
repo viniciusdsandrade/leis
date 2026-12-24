@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>290560</p></td><td><p>BA</p></td><td><p>CAMACAN</p></td><td><p>9855319</p></td><td><p>MUNICIPAL</p></td><td><p>102722</p></td><td><p>USB</p></td><td><p>NÃO</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 192</p></td><td><p>R$ 157.500,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 290560 | BA | CAMACAN | 9855319 | MUNICIPAL | 102722 | USB | NÃO | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 192 | R$ 157.500,00 |

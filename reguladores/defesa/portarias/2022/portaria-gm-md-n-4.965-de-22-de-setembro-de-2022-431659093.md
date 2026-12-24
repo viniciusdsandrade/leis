@@ -533,32 +533,64 @@ CRONOGRAMA DE ATIVIDADES DOS CURSOS PARA 2023
 
 CURSO DE ALTOS ESTUDOS DE POLÍTICA E ESTRATÉGIA (CAEPE)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>RESPONSABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPIAvE</p></td>      <td rowspan="1" colspan="1"><p>26SET2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento dos nomes dos militares das FFAA.</p></td>      <td rowspan="1" colspan="1"><p>Assistências Militares</p></td>      <td rowspan="1" colspan="1"><p>05NOV2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPIAvE</p></td>      <td rowspan="1" colspan="1"><p>a partir de 19DEZ2022</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | RESPONSABILIDADE | DATA-LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Seção de Seleção da ASPIAvE | 26SET2022 |
+| Recebimento dos nomes dos militares das FFAA. | Assistências Militares | 05NOV2022 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Seção de Seleção da ASPIAvE | a partir de 19DEZ2022 |
 
 CURSO DE ESTADO-MAIOR CONJUNTO (CEMC)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>RESPONSABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento dos nomes dos militares das FFAA.</p></td>      <td rowspan="1" colspan="1"><p>Assistências Militares</p></td>      <td rowspan="1" colspan="1"><p>10JAN2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPIAvE</p></td>      <td rowspan="1" colspan="1"><p>a partir de 28JAN2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | RESPONSABILIDADE | DATA-LIMITE |
+| --- | --- | --- |
+| Recebimento dos nomes dos militares das FFAA. | Assistências Militares | 10JAN2023 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Seção de Seleção da ASPIAvE | a partir de 28JAN2023 |
 
 CURSO SUPERIOR DE SEGURANÇA E DEFESA CIBERNÉTICA (CSSDC)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>RESPONSABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA- LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPIAvE</p></td>      <td rowspan="1" colspan="1"><p>24ABR2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento dos nomes dos militares das FFAA.</p></td>      <td rowspan="1" colspan="1"><p>Assistências Militares</p></td>      <td rowspan="1" colspan="1"><p>21MAI2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPIAvE</p></td>      <td rowspan="1" colspan="1"><p>30JUN2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | RESPONSABILIDADE | DATA- LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Seção de Seleção da ASPIAvE | 24ABR2023 |
+| Recebimento dos nomes dos militares das FFAA. | Assistências Militares | 21MAI2023 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Seção de Seleção da ASPIAvE | 30JUN2023 |
 
 CURSO DE GESTÃO DE RECURSOS DE DEFESA (CGERD-MG)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>RESPONSABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPIAvE</p></td>      <td rowspan="1" colspan="1"><p>21NOV2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento dos nomes dos militares das FFAA.</p></td>      <td rowspan="1" colspan="1"><p>Assistências Militares</p></td>      <td rowspan="1" colspan="1"><p>30DEZ2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPIAvE</p></td>      <td rowspan="1" colspan="1"><p>a partir de 13FEV2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | RESPONSABILIDADE | DATA-LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Seção de Seleção da ASPIAvE | 21NOV2022 |
+| Recebimento dos nomes dos militares das FFAA. | Assistências Militares | 30DEZ2022 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Seção de Seleção da ASPIAvE | a partir de 13FEV2023 |
 
 CURSO DE GESTÃO DE RECURSOS DE DEFESA (CGERD-RJ)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>RESPONSABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPIAvE</p></td>      <td rowspan="1" colspan="1"><p>31JAN2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento dos nomes dos militares das FFAA.</p></td>      <td rowspan="1" colspan="1"><p>Assistências Militares</p></td>      <td rowspan="1" colspan="1"><p>10MAR2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPIAvE</p></td>      <td rowspan="1" colspan="1"><p>a partir de 20ABR2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | RESPONSABILIDADE | DATA-LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Seção de Seleção da ASPIAvE | 31JAN2023 |
+| Recebimento dos nomes dos militares das FFAA. | Assistências Militares | 10MAR2023 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Seção de Seleção da ASPIAvE | a partir de 20ABR2023 |
 
 CURSO DE GESTÃO DE RECURSOS DE DEFESA (CGERD-SP)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>RESPONSABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPIAvE</p></td>      <td rowspan="1" colspan="1"><p>28ABR2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento dos nomes dos militares das FFAA.</p></td>      <td rowspan="1" colspan="1"><p>Assistências Militares</p></td>      <td rowspan="1" colspan="1"><p>22MAI2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPIAvE</p></td>      <td rowspan="1" colspan="1"><p>a partir de 01JUL2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | RESPONSABILIDADE | DATA-LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Seção de Seleção da ASPIAvE | 28ABR2023 |
+| Recebimento dos nomes dos militares das FFAA. | Assistências Militares | 22MAI2023 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Seção de Seleção da ASPIAvE | a partir de 01JUL2023 |
 
 CURSO DE GESTÃO DE RECURSOS DE DEFESA (CGERD-SC)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>RESPONSABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPIAvE</p></td>      <td rowspan="1" colspan="1"><p>16JUN2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento dos nomes dos militares das FFAA.</p></td>      <td rowspan="1" colspan="1"><p>Assistências Militares</p></td>      <td rowspan="1" colspan="1"><p>25JUL2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>Seção de Seleção da ASPIAvE</p></td>      <td rowspan="1" colspan="1"><p>a partir de 11SET2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | RESPONSABILIDADE | DATA-LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Seção de Seleção da ASPIAvE | 16JUN2023 |
+| Recebimento dos nomes dos militares das FFAA. | Assistências Militares | 25JUL2023 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Seção de Seleção da ASPIAvE | a partir de 11SET2023 |
 
 FLUXO DE DOCUMENTOS DE RESPONSABILIDADE DA ESG E DA AC/MD
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DOCUMENTOS</p></td>      <td rowspan="1" colspan="1"><p>RESPONSÁVEIS</p></td>      <td rowspan="1" colspan="1"><p>PRAZOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sugestões para os cursos/2024</p></td>      <td rowspan="1" colspan="1"><p>CHEC e AC/MD</p></td>      <td rowspan="1" colspan="1"><p>17ABR2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Proposta de Diretriz para 2024</p></td>      <td rowspan="1" colspan="1"><p>ESG</p></td>      <td rowspan="1" colspan="1"><p>30AGO2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedidos de Cooperação de Ensino/2024</p></td>      <td rowspan="1" colspan="1"><p>ESG</p></td>      <td rowspan="1" colspan="1"><p>31OUT2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calendários e Currículos dos Cursos/2024</p></td>      <td rowspan="1" colspan="1"><p>ESG</p></td>      <td rowspan="1" colspan="1"><p>22NOV2023</p></td>     </tr>    </tbody>   </table>
+| DOCUMENTOS | RESPONSÁVEIS | PRAZOS |
+| --- | --- | --- |
+| Sugestões para os cursos/2024 | CHEC e AC/MD | 17ABR2023 |
+| Proposta de Diretriz para 2024 | ESG | 30AGO2023 |
+| Pedidos de Cooperação de Ensino/2024 | ESG | 31OUT2023 |
+| Calendários e Currículos dos Cursos/2024 | ESG | 22NOV2023 |

@@ -23,7 +23,19 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Ficam alterados os códigos tarifários da Nomenclatura Comum do Mercosul, que compõem a Tarifa Externa Comum - TEC, de que trata o Anexo I da Resolução nº 125, de 15 de dezembro de 2016, da Câmara de Comércio Exterior, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>SITUAÇÃO ATUAL</p></td><td><p>MODIFICAÇÃO APROVADA</p></td></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>TEC %</p></td><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>TEC %</p></td></tr><tr><td><p>2941.90.81</p></td><td><p>Polimixinas e seus sais</p></td><td><p>2</p></td><td><p>2941.90.81</p></td><td><p>Polimixinas e seus sais, exceto sulfato de colistina</p></td><td><p>2</p></td></tr><tr><td><p>9021.90.19</p></td><td><p>Outros</p></td><td><p>0</p></td><td><p>9021.90.12</p></td><td><p>Implantes expansíveis (<em>stents</em>), mesmo montados sobre cateter do tipo balão</p></td><td><p>0</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>9021.90.13</p></td><td><p>Oclusores interauriculares constituídos por uma malha de fios de níquel e titânio preenchida com</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>tecido de poliéster, mesmo apresentados com seu respectivo cateter</p></td><td></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>9021.90.19</p></td><td><p>Outros</p></td><td><p>0</p></td></tr><tr><td><p>9021.90.8</p></td><td><p>Outros</p></td><td><p></p></td><td><p>9021.90.80</p></td><td><p>Outros</p></td><td><p>14</p></td></tr><tr><td><p>9021.90.81</p></td><td><p>Implantes expansíveis (<em>stents</em>), mesmo montados sobre cateter do tipo balão</p></td><td><p>0</p></td><td><p>9021.90.81</p></td><td><p>SUPRIMIDO</p></td><td><p></p></td></tr><tr><td><p>9021.90.82</p></td><td><p>Oclusores interauriculares constituídos por uma malha de fios de níquel e titânio preenchida com tecido de poliéster,</p></td><td><p>0</p></td><td><p>9021.90.82</p></td><td><p>SUPRIMIDO</p></td><td><p></p></td></tr><tr><td></td><td><p>mesmo apresentados com seu respectivo cateter</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>9021.90.89</p></td><td><p>Outros</p></td><td><p>14</p></td><td><p>9021.90.89</p></td><td><p>SUPRIMIDO</p></td><td><p></p></td></tr></table>
+| SITUAÇÃO ATUAL | MODIFICAÇÃO APROVADA |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| NCM | DESCRIÇÃO | TEC % | NCM | DESCRIÇÃO | TEC % |
+| 2941.90.81 | Polimixinas e seus sais | 2 | 2941.90.81 | Polimixinas e seus sais, exceto sulfato de colistina | 2 |
+| 9021.90.19 | Outros | 0 | 9021.90.12 | Implantes expansíveis (*stents*), mesmo montados sobre cateter do tipo balão | 0 |
+|  |  |  | 9021.90.13 | Oclusores interauriculares constituídos por uma malha de fios de níquel e titânio preenchida com | 0 |
+|  |  |  |  | tecido de poliéster, mesmo apresentados com seu respectivo cateter |  |
+|  |  |  | 9021.90.19 | Outros | 0 |
+| 9021.90.8 | Outros |  | 9021.90.80 | Outros | 14 |
+| 9021.90.81 | Implantes expansíveis (*stents*), mesmo montados sobre cateter do tipo balão | 0 | 9021.90.81 | SUPRIMIDO |  |
+| 9021.90.82 | Oclusores interauriculares constituídos por uma malha de fios de níquel e titânio preenchida com tecido de poliéster, | 0 | 9021.90.82 | SUPRIMIDO |  |
+|  | mesmo apresentados com seu respectivo cateter |  |  |  |  |
+| 9021.90.89 | Outros | 14 | 9021.90.89 | SUPRIMIDO |  |
 
 **Art. 2º** Esta Resolução entrará em vigor na data de sua publicação, produzindo efeitos no dia 1º de julho de 2020.
 

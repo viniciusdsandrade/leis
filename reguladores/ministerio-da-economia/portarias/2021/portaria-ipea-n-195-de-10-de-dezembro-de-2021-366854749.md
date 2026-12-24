@@ -31,15 +31,27 @@ CARLOS VON DOELLINGER
 
 ## ANEXO I
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>PLANO DE METAS DE DESEMPENHO INSTITUCIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metas Globais 2022</p></td>     </tr>    </tbody>   </table>
+PLANO DE METAS DE DESEMPENHO INSTITUCIONAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da Meta</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 1: Realização de avaliações de programas governamentais e proposições de políticas sob demanda de órgãos oficiais</p></td>      <td rowspan="1" colspan="1"><p>47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 2: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes</p></td>      <td rowspan="1" colspan="1"><p>520</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 3: Apresentação de estudos e pesquisas em eventos externos</p></td>      <td rowspan="1" colspan="1"><p>88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 4: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>     </tr>    </tbody>   </table>
+Metas Globais 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Metas Intermediárias 2022</p></td>     </tr>    </tbody>   </table>
+| Descrição da Meta | Quantidade |
+| --- | --- |
+| META 1: Realização de avaliações de programas governamentais e proposições de políticas sob demanda de órgãos oficiais | 47 |
+| META 2: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes | 520 |
+| META 3: Apresentação de estudos e pesquisas em eventos externos | 88 |
+| META 4: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros | 78 |
+
+Metas Intermediárias 2022
 
 Metas Finalísticas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>DIEST 1</p></td>      <td rowspan="1" colspan="1"><p>DIMAC 2</p></td>      <td rowspan="1" colspan="1"><p>DINTE 3</p></td>      <td rowspan="1" colspan="1"><p>DIRUR 4</p></td>      <td rowspan="1" colspan="1"><p>DISET 5</p></td>      <td rowspan="1" colspan="1"><p>DISOC 6</p></td>      <td rowspan="1" colspan="1"><p>PRESI 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 1: Realização de avaliações de programas governamentais e proposições de políticas sob demanda de órgãos oficiais</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 2: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 3: Apresentação de estudos e pesquisas em eventos externos</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 4: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| Descrição da meta | DIEST 1 | DIMAC 2 | DINTE 3 | DIRUR 4 | DISET 5 | DISOC 6 | PRESI 7 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| META 1: Realização de avaliações de programas governamentais e proposições de políticas sob demanda de órgãos oficiais | 05 | 02 | 18 | 08 | 02 | 10 | 02 |
+| META 2: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes | 60 | 130 | 90 | 80 | 60 | 100 | 0 |
+| META 3: Apresentação de estudos e pesquisas em eventos externos | 15 | 10 | 30 | 17 | 06 | 10 | 0 |
+| META 4: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros | 15 | 10 | 25 | 08 | 10 | 10 | 0 |
 
 1\. Diretoria de Estudos e Políticas do Estado, das Instituições e da Democracia.
 
@@ -55,4 +67,36 @@ Metas Finalísticas
 
 7\. Presidência.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>Metas de Gestão 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Assessoria de Planejamento e Articulação Institucional de Projetos e Pesquisas - ASPLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de proposta para um novo Ciclo de Planejamento Estratégico para a instituição</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estruturação e implementação da área organizacional de assessoramento parlamentar</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atualização dos riscos relacionados às diretorias finalísticas</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Assessoria de Imprensa e Comunicação - ASCOM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desenvolvimento de projeto de produção de conteúdo em formato de documentário audiovisual sobre o trabalho de pesquisa do Ipea</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Diretoria de Desenvolvimento Institucional - DIDES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adoção de 5 (cinco) procedimentos setoriais de modernização gerencial complementares ao modelo de gestão institucional</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Auditoria Interna - AUDIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Execução do Plano Anual de Atividades de Auditoria - PAINT/2022 aprovado pela Controladoria Geral da União - CGU</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Corregedoria - COREG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerenciamento, acompanhamento e supervisão das atividades correcionais, em atendimento a demandas do ano de 2022, consoante competências previstas no Decreto nº 5.480, de 30/06/2005, na Instrução Normativa CGU nº 14, de 14/11/2018, na Portaria Ipea nº 87, de 18/06/2020, e na legislação correlata</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Ouvidoria - OUVID</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apresentação de resposta conclusiva às manifestações recebidas, nos prazos estabelecidos pela Instrução Normativa nº 5, de 18 de junho de 2018, da Ouvidoria-Geral da União do Ministério da Transparência e Controladoria-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Unidade Descentralizada do IPEA no Rio de Janeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aperfeiçoamento do modelo de gestão institucional a partir das diretrizes estabelecidas pela Diretoria de Desenvolvimento Institucional</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">Metas de Gestão 2022</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Assessoria de Planejamento e Articulação Institucional de Projetos e Pesquisas - ASPLA</td></tr>
+<tr><td>Descrição da meta</td><td>Meta</td></tr>
+<tr><td>Elaboração de proposta para um novo Ciclo de Planejamento Estratégico para a instituição</td><td>100%</td></tr>
+<tr><td>Estruturação e implementação da área organizacional de assessoramento parlamentar</td><td>100%</td></tr>
+<tr><td>Atualização dos riscos relacionados às diretorias finalísticas</td><td>100%</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Assessoria de Imprensa e Comunicação - ASCOM</td></tr>
+<tr><td>Descrição da meta</td><td>Meta</td></tr>
+<tr><td>Desenvolvimento de projeto de produção de conteúdo em formato de documentário audiovisual sobre o trabalho de pesquisa do Ipea</td><td>100%</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Diretoria de Desenvolvimento Institucional - DIDES</td></tr>
+<tr><td>Descrição da meta</td><td>Meta</td></tr>
+<tr><td>Adoção de 5 (cinco) procedimentos setoriais de modernização gerencial complementares ao modelo de gestão institucional</td><td>100%</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Auditoria Interna - AUDIN</td></tr>
+<tr><td>Descrição da meta</td><td>Meta</td></tr>
+<tr><td>Execução do Plano Anual de Atividades de Auditoria - PAINT/2022 aprovado pela Controladoria Geral da União - CGU</td><td>100%</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Corregedoria - COREG</td></tr>
+<tr><td>Descrição da meta</td><td>Meta</td></tr>
+<tr><td>Gerenciamento, acompanhamento e supervisão das atividades correcionais, em atendimento a demandas do ano de 2022, consoante competências previstas no Decreto nº 5.480, de 30/06/2005, na Instrução Normativa CGU nº 14, de 14/11/2018, na Portaria Ipea nº 87, de 18/06/2020, e na legislação correlata</td><td>100%</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Ouvidoria - OUVID</td></tr>
+<tr><td>Descrição da meta</td><td>Meta</td></tr>
+<tr><td>Apresentação de resposta conclusiva às manifestações recebidas, nos prazos estabelecidos pela Instrução Normativa nº 5, de 18 de junho de 2018, da Ouvidoria-Geral da União do Ministério da Transparência e Controladoria-Geral da União</td><td>100%</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Unidade Descentralizada do IPEA no Rio de Janeiro</td></tr>
+<tr><td>Descrição da meta</td><td>Meta</td></tr>
+<tr><td>Aperfeiçoamento do modelo de gestão institucional a partir das diretrizes estabelecidas pela Diretoria de Desenvolvimento Institucional</td><td>100%</td></tr>
+</table>

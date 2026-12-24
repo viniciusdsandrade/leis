@@ -47,7 +47,9 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA DE INFRAESTRUTURA DE TRANSPORTE E DA MOBILIDADE URBANA (PRÓ-TRANSPORTE)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa/Área de aplicação</p></td>      <td rowspan="1" colspan="1"><p>Metas físicas**</p></td>      <td rowspan="1" colspan="1"><p>Empregos Gerados</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Transporte*</p></td>      <td rowspan="1" colspan="1"><p>4.972.800</p></td>      <td rowspan="1" colspan="1"><p>92.400</p></td>      <td rowspan="1" colspan="1"><p>4.000.000</p></td>     </tr>    </tbody>   </table>
+| Programa/Área de aplicação | Metas físicas\*\* | Empregos Gerados | Valor (R$ 1.000,00) |
+| --- | --- | --- | --- |
+| Pró-Transporte\* | 4.972.800 | 92.400 | 4.000.000 |
 
 \* Mutuários Público e Privado
 
@@ -61,4 +63,13 @@ DISTRIBUIÇÃO DE RECURSOS POR REGIÃO
 
 PROGRAMA DE INFRAESTRUTURA DE TRANSPORTE E DA MOBILIDADE URBANA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO GEOGRÁFICA</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE</p></td>      <td rowspan="1" colspan="1"><p>547.900</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE</p></td>      <td rowspan="1" colspan="1"><p>614.393</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>1.124.831</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUL</p></td>      <td rowspan="1" colspan="1"><p>1.284.051</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CENTRO-OESTE</p></td>      <td rowspan="1" colspan="1"><p>428.825</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRASIL</p></td>      <td rowspan="1" colspan="1"><p>4.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OPERAÇÕES DE MERCADO</p></td>      <td rowspan="1" colspan="1"><p>300.000</p></td>     </tr>    </tbody>   </table>
+| REGIÃO GEOGRÁFICA | VALOR |
+| --- | --- |
+|  | (R$ 1.000,00) |
+| NORTE | 547.900 |
+| NORDESTE | 614.393 |
+| SUDESTE | 1.124.831 |
+| SUL | 1.284.051 |
+| CENTRO-OESTE | 428.825 |
+| BRASIL | 4.000.000 |
+| OPERAÇÕES DE MERCADO | 300.000 |

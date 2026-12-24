@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3823/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3823/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3823"
-sha256_texto: "34477767214a4727f0375743f424a548787bc13dbcdce313dc88a87a64cbccc8"
+sha256_texto: "63569dec82e505270af38ae8e5487ce996fd8482af5fd4a9e28b50579fe12771"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Corat nº 16, de 24 de janeiro de 2002
@@ -27,7 +27,11 @@ O COORDENADOR-GERAL DE ADMINISTRAÇÃO TRIBUTÁRIA, no uso de suas atribuições
 
 ------------------------------------------------------------------------------------------------ DATA DE TRIBUTOS/ CÓDIGO PERÍODO DO VENCIMENTO CONTRIBUIÇÕES DARF FATO GERADOR ------------------------------------------------------------------------------------------------ 15 Imposto sobre Produtos Industrializados IPI - Cigarros dos códigos 2402.20.00 e 2402.90.00 1020 01 a 10/Fev/2002 IPI - Bebidas 0668 " ------------------------------------------------------------------------------------------------
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tbody>  		<tr>  			<td>  				<p>DATA DE  				VENCIMENTO</p>  			</td>  			<td>  				<p>TRIBUTOS/  				CONTRIBUIÇÕES</p>  			</td>  			<td>  				<p>CÓDIGO  				DARF</p>  			</td>  			<td>  				<p>PERÍODO DO  				FATO GERADOR</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>15</p>  			</td>  			<td>  				<p>Imposto sobre  				Produtos Industrializados</p>  			</td>  			<td>  				<p><br>  				</p>  			</td>  			<td>  				<p><br>  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p><br>  				</p>  			</td>  			<td>  				<p>IPI - Cigarros  				dos códigos 2402.20.00 e 2402.90.00</p>  			</td>  			<td>  				<p>1020</p>  			</td>  			<td>  				<p>01 a 10/Fev/2002</p>  			</td>  		</tr>  		<tr>  			<td>  				<p><br>  				</p>  			</td>  			<td>  				<p>IPI - Bebidas</p>  			</td>  			<td>  				<p>668</p>  			</td>  			<td>  				<p>"   				</p>  			</td>  		</tr>  	</tbody>  </table>
+| DATA DE VENCIMENTO | TRIBUTOS/ CONTRIBUIÇÕES | CÓDIGO DARF | PERÍODO DO FATO GERADOR |
+| --- | --- | --- | --- |
+| 15 | Imposto sobre Produtos Industrializados |  |  |
+|  | IPI - Cigarros dos códigos 2402.20.00 e 2402.90.00 | 1020 | 01 a 10/Fev/2002 |
+|  | IPI - Bebidas | 668 | " |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação.
 

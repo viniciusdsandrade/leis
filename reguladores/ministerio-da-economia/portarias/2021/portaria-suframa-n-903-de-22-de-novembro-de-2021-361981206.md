@@ -27,25 +27,16 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >Art. 1º Suspender, por 90 dias, com base na Portaria Interministerial MDIC/MCT nº 141, de 8 de maio de 2013, disciplinado pelo § 4º do art. 27 da Resolução SUFRAMA nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos à linha do produto de informática, abaixo listado, da empresa TODAYTEC INDUSTRIA DE FITAS PARA CÓDIGOS DE BARRA LTDA., beneficiária do incentivo previsto no art. 2° da Lei n° 8.387, de 30 de dezembro de 1991, que deixou de realizar investimentos em P&amp;D. Em concordância com o § 2°, Art. 3°, da Portaria nº 222, de 4 de julho de 2017, como não houve apresentação de Plano de P&amp;D até 31/01/2018, a empresa deveu aplicar o total de sua obrigação em favor dos programas considerados prioritários pelo Comitê das Atividades de Pesquisa e Desenvolvimento na Amazônia-CAPDA.</p>
   <p class="dou-paragraph" ></p>
   <p class="dou-paragraph" ></p>
-  <table class="dou-table" >
-   <tbody>
-    <tr></tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >NCM / CÓDIGO SUFRAMA / DESCRIÇÃO</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >DOCUMENTO APROBATÓRIO</p></td>
-    </tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >NCMs: 9612.10.11 e 9612.10.19/1257/FITA PARA IMPRESSÃO DE POLIESTER.TIPO: 010 - FITA DE IMPRESSÃO PARA IMPRESSORA, EM ROLO.</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >RESOLUÇÃO nº 161 de 14/12/2017</p></td>
-    </tr>
-   </tbody>
-  </table>
+
+| NCM / CÓDIGO SUFRAMA / DESCRIÇÃO | DOCUMENTO APROBATÓRIO |
+| --- | --- |
+| NCMs: 9612.10.11 e 9612.10.19/1257/FITA PARA IMPRESSÃO DE POLIESTER.TIPO: 010 - FITA DE IMPRESSÃO PARA IMPRESSORA, EM ROLO. | RESOLUÇÃO nº 161 de 14/12/2017 |
+
   <p class="dou-paragraph" >Art. 2º A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS, atendendo ao que determina o art. 24 da Resolução Suframa nº 71.</p>
   <p class="dou-paragraph" >Art. 3º Esta Portaria entra em vigor na data de sua publicação.</p>
   <p class="assina">ALGACIR ANTÔNIO POLSIN</p>
  </body>
 </html></div>
 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
-
 
 &#32;&#32;&#32;&#32;&#32;&#32;

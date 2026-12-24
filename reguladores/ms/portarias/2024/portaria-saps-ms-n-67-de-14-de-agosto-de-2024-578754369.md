@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.224773/2018-48</p></td>      <td rowspan="1" colspan="1"><p>ESTHÉPHANI CLIPPE ALVES</p></td>      <td rowspan="1" colspan="1"><p>1501436</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>URUARÁ</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.224773/2018-48 | ESTHÉPHANI CLIPPE ALVES | 1501436 | PA | URUARÁ |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.224773/2018-48</p></td>      <td rowspan="1" colspan="1"><p>ESTHÉPHANI CLIPPE ALVES</p></td>      <td rowspan="1" colspan="1"><p>3106548</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>CRISÓLITA</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.224773/2018-48 | ESTHÉPHANI CLIPPE ALVES | 3106548 | MG | CRISÓLITA |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

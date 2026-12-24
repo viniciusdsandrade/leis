@@ -29,8 +29,19 @@ Luis Hernani de Carvalho Junior
 
 ## Anexo I — Valor da Tarifa d água, parcela k2, para o Projeto Público de Irrigação do DNOCS - Plano Operativo de 2023/2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K2.1 (R$/1000m³)</p></td>      <td rowspan="1" colspan="1"><p>K2.2 (R$/ha/mês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Tabuleiros de Russas (pequenos produtores e técnicos)</p></td>      <td rowspan="1" colspan="1"><p>27,55</p></td>      <td rowspan="1" colspan="1"><p>20,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tabuleiros de Russas (empresa e propriedades adjacentes)</p></td>      <td rowspan="1" colspan="1"><p>43,45</p></td>      <td rowspan="1" colspan="1"><p>24,05</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="2">Tarifa d'água K2</td></tr>
+<tr><td></td><td></td><td>K2.1 (R$/1000m³)</td><td>K2.2 (R$/ha/mês)</td></tr>
+<tr><td>CEST-CE</td><td>Tabuleiros de Russas (pequenos produtores e técnicos)</td><td>27,55</td><td>20,02</td></tr>
+<tr><td></td><td>Tabuleiros de Russas (empresa e propriedades adjacentes)</td><td>43,45</td><td>24,05</td></tr>
+</table>
 
 ## Anexo II — Previsão de Arrecadamento da Tarifa k2 do Projeto Público de Irrigação do DNOCS - Plano Operativo de 2023/202
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Com K2.1 (R$)</p></td>      <td rowspan="1" colspan="1"><p>Com K2.2 (R$)</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Tabuleiros de Russas</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.144.947,39</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.573.212,37</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.718.159,76</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="3">Arrecadação</td></tr>
+<tr><td></td><td></td><td>Com K2.1 (R$)</td><td>Com K2.2 (R$)</td><td>Total (R$)</td></tr>
+<tr><td>CEST-CE</td><td>Tabuleiros de Russas</td><td>R$ 2.144.947,39</td><td>R$ 2.573.212,37</td><td>R$ 4.718.159,76</td></tr>
+</table>

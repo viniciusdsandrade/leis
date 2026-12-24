@@ -27,16 +27,27 @@ Publicado no DOU de 14.08.15
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>GGT Sistemas Ltda</p> </td> <td> <p> </p> <p> </p> <p>  07.694.270/0001-99</p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1682015, nome: Maxtec PAF-ECF, versão: 19.07ce, código MD-5:</p> <p>888E2B4E4416ACC541F503EFAA46DE03 *MAXTECECF</p> </td> </tr><tr><td> <p>RB Praciano - ME</p> </td> <td> <p> 07.440.402/0001-56</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1692015, nome: BERPPAFIRIS, versão: 5.5.0, código MD-5:</p> <p>D1ECEB5A11DEEE765BC302509CE2F7EF *BerpPafIris</p> </td> </tr><tr><td> <p>Pie Brasil Tecnologia e Informática LTDA</p> </td> <td> <p>04.206.418/0001-00</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1012015, nome:  PINGWIN FO, versão: 2015.1.7.1, código MD-5:</p> <p>C93AE099D008928B9554D71DE9E42CD1 *PINGWIN</p> </td> </tr><tr><td> <p>Tríade Soluções Inteligentes Informática Ltda</p> </td> <td> <p> 03.832.130/0001-89</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1512015, nome: : MULTIVENDAS PDV, versão:2.1, código MD-5:</p> <p>97ED6858EBB370A24DF083771D7D5A7E *MULTIVENDAS.POS.UI</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| GGT Sistemas Ltda | 07.694.270/0001-99 | Laudo de Análise Funcional de PAF-ECF número: POL1682015, nome: Maxtec PAF-ECF, versão: 19.07ce, código MD-5:<br>888E2B4E4416ACC541F503EFAA46DE03 \*MAXTECECF |
+| RB Praciano - ME | 07.440.402/0001-56 | Laudo de Análise Funcional de PAF-ECF número: POL1692015, nome: BERPPAFIRIS, versão: 5.5.0, código MD-5:<br>D1ECEB5A11DEEE765BC302509CE2F7EF \*BerpPafIris |
+| Pie Brasil Tecnologia e Informática LTDA | 04.206.418/0001-00 | Laudo de Análise Funcional de PAF-ECF número: POL1012015, nome: PINGWIN FO, versão: 2015.1.7.1, código MD-5:<br>C93AE099D008928B9554D71DE9E42CD1 \*PINGWIN |
+| Tríade Soluções Inteligentes Informática Ltda | 03.832.130/0001-89 | Laudo de Análise Funcional de PAF-ECF número: POL1512015, nome: : MULTIVENDAS PDV, versão:2.1, código MD-5:<br>97ED6858EBB370A24DF083771D7D5A7E \*MULTIVENDAS.POS.UI |
 
 2\. Instituto Filadélfia de Londrina – IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Consisanet Sistemas de Informação Ltda</p> </td> <td> <p> </p> <p>07.784.629/0001-19</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0282014Rn02, nome: PAFNET, versão: 3.2, código MD-5:</p> <p>3E80B07357AEE8A3C62E9A293C86E09C</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Consisanet Sistemas de Informação Ltda | 07.784.629/0001-19 | Laudo de Análise Funcional de PAF-ECF número: IFL0282014Rn02, nome: PAFNET, versão: 3.2, código MD-5:<br>3E80B07357AEE8A3C62E9A293C86E09C |
 
-<table><tbody><tr><td> <p> </p> <p>MERCODATA ENGENHARIA DE SISTEMAS LTDA</p> <p> </p> </td> <td> <p> </p> <p>00.606.458/0001-99</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0222015, nome: ECOPAF, versão:1.4, código MD-5:</p> <p>7771EB0697B4EFAC888987E50BC4F73E</p> </td> </tr><tr><td> <p> </p> <p>E. C. SISTEMAS DE INFORMÁTICA LTDA. – EPP</p> <p> </p> </td> <td> <p> </p> <p>00.464.720/0001-08</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0232015, nome: ECOPAF, versão:1.4, código MD-5:</p> <p>7771EB0697B4EFAC888987E50BC4F73E</p> </td> </tr></tbody></table>
+| MERCODATA ENGENHARIA DE SISTEMAS LTDA | 00.606.458/0001-99 | Laudo de Análise Funcional de PAF-ECF número: IFL0222015, nome: ECOPAF, versão:1.4, código MD-5:<br>7771EB0697B4EFAC888987E50BC4F73E |
+| --- | --- | --- |
+| E. C. SISTEMAS DE INFORMÁTICA LTDA. – EPP | 00.464.720/0001-08 | Laudo de Análise Funcional de PAF-ECF número: IFL0232015, nome: ECOPAF, versão:1.4, código MD-5:<br>7771EB0697B4EFAC888987E50BC4F73E |
 
 3\. Universidade do Sul de SC - UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>RG INFORMATICA LTDA</p> </td> <td> <p> </p> <p>07.825.455/0001-91</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNS0092015, nome: Getrix, versão: 6.0, código MD-5:</p> <p>731275966bba252537847c7c483c6d2a</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RG INFORMATICA LTDA | 07.825.455/0001-91 | Laudo de Análise Funcional de PAF-ECF número: UNS0092015, nome: Getrix, versão: 6.0, código MD-5:<br>731275966bba252537847c7c483c6d2a |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

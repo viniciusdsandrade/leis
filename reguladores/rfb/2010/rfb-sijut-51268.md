@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51268/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51268/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51268"
-sha256_texto: "c5f7dc8e4a56d45d9c24067a26874de44ed2d0901a7fb10d2c9ada7230904623"
+sha256_texto: "cb693749c2ca18faf746f0f003bcbd1ce3e7eb4bd746b70511406e07cd450467"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Sufis nº 20, de 10 de novembro de 2010
@@ -27,7 +27,11 @@ O SUBSECRETÁRIO DE FISCALIZAÇÃO SECRETARIA DA RECEITA FEDERAL DO BRASIL, no u
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 219, inciso III, do Decreto nº 7.212, de 2010.
 
-<table>   <tr>    <td>    <p>Classe Fiscal</p>    </td>    <td>    <p>Embalagem</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Versão</p>    </td>    <td>    <p>Vigência</p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>Maço</p>    </td>    <td>    <p>L&amp;M</p>    </td>    <td>    <p>Kretec Mint Menthol KS RSP</p>    </td>    <td>    <p>25/10/2010</p>    </td>   </tr>   <tr>    <td>    <p>II</p>    </td>    <td>    <p>Maço</p>    </td>    <td>    <p>Marlboro</p>    </td>    <td>    <p>Gold Advance SOF</p>    </td>    <td>    <p>25/10/2010</p>    </td>   </tr>   <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>Rígida</p>    </td>    <td>    <p>Marlboro</p>    </td>    <td>    <p>Gold Advance KS BOX</p>    </td>    <td>    <p>25/10/2010</p>    <p></p>    </td>   </tr>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| I | Maço | L&amp;M | Kretec Mint Menthol KS RSP | 25/10/2010 |
+| II | Maço | Marlboro | Gold Advance SOF | 25/10/2010 |
+| III-R | Rígida | Marlboro | Gold Advance KS BOX | 25/10/2010 |
 
 MARCOS VINICIUS NEDER DE LIMA
 

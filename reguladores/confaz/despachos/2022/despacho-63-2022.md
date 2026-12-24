@@ -27,7 +27,9 @@ I - Constatada “não conformidade”:
 
 a) Fundação Instituto Nacional de Telecomunicações - FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Quality Automação Ltda.</p> <p>Av. do Canal, 245, 8 andar, Praia da Costa</p> <p>Vila Velha/ES</p> <p>CEP: 29.101-340</p> </td> <td> <p>10.353.336/0001-91</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0012022</p> <p>Nome: QualityPDV</p> <p>Versão: 3.0.0.0</p> <p>Código MD5: F864A987F8B4163B1F2919C7E6BE093F</p> <p>Data do término da análise: 16/09/2022</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Quality Automação Ltda.<br>Av. do Canal, 245, 8 andar, Praia da Costa<br>Vila Velha/ES<br>CEP: 29.101-340 | 10.353.336/0001-91 | Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0012022<br>Nome: QualityPDV<br>Versão: 3.0.0.0<br>Código MD5: F864A987F8B4163B1F2919C7E6BE093F<br>Data do término da análise: 16/09/2022 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 

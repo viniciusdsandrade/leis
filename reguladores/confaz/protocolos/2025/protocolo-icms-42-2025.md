@@ -39,7 +39,11 @@ II – o Anexo I:
 
 ESTABELECIMENTO ENCOMENDANTE (MATO GROSSO)
 
-<table><tbody><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>I.E.</p> </td> <td> <p>C.N.P.J.</p> </td> </tr><tr><td> <p>CJ SELECTA S.A.</p> </td> <td> <p>Primavera do Leste – MT</p> </td> <td> <p>13.426.111-9</p> </td> <td> <p>00.969.790/0019-47</p> </td> </tr><tr><td colspan="4"> <p>Endereço: Av. Campo Grande, nº 998, Sala 09. Bairro Cidade Primavera I. CEP: 78.850‑000 – Primavera do Leste/MT.</p> </td> </tr></tbody></table>
+<table>
+<tr><td>RAZÃO SOCIAL</td><td>MUNICÍPIO</td><td>I.E.</td><td>C.N.P.J.</td></tr>
+<tr><td>CJ SELECTA S.A.</td><td>Primavera do Leste – MT</td><td>13.426.111-9</td><td>00.969.790/0019-47</td></tr>
+<tr><td colspan="4">Endereço: Av. Campo Grande, nº 998, Sala 09. Bairro Cidade Primavera I. CEP: 78.850‑000 – Primavera do Leste/MT.</td></tr>
+</table>
 
 ”.
 

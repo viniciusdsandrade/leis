@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Tratamento Intensivo, Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 75.234</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 9262407</p></td><td><p>Hospital Dom Tomas - Petrolina/PE</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>04</p></td></tr></table>
+| Proposta SAIPS: 75.234 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 9262407 | Hospital Dom Tomas - Petrolina/PE |  |
+| Leito: 26.01 Adulto |  | 04 |
 
 **Art. 2º** Fica determinado que as referidas unidades poderão ser submetidas à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

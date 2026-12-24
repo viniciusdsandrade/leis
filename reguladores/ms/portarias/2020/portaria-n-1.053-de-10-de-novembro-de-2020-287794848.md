@@ -37,7 +37,9 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 15 CE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Claudio Alan Oliveira da Rosa, oftalmologista, CRM 20823 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 15 CE 02
+
+IV - membro: Claudio Alan Oliveira da Rosa, oftalmologista, CRM 20823 - CE.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

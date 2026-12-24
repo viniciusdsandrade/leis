@@ -31,4 +31,30 @@ FERNANDO HENRIQUE KOHLMANN SCHWANKE
 
 (Safra 2017/2018)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td></tr><tr><td><p>AL</p></td><td><p>Belo Monte</p></td><td><p>2700904</p></td></tr><tr><td><p>AL</p></td><td><p>Canapi</p></td><td><p>2701605</p></td></tr><tr><td><p>AL</p></td><td><p>Dois Riachos</p></td><td><p>2702504</p></td></tr><tr><td><p>AL</p></td><td><p>Estrela De Alagoas</p></td><td><p>2702553</p></td></tr><tr><td><p>AL</p></td><td><p>Girau do Ponciano</p></td><td><p>2702900</p></td></tr><tr><td><p>AL</p></td><td><p>Igaci</p></td><td><p>2703106</p></td></tr><tr><td><p>AL</p></td><td><p>Inhapi</p></td><td><p>2703304</p></td></tr><tr><td><p>AL</p></td><td><p>Jaramataia</p></td><td><p>2703700</p></td></tr><tr><td><p>AL</p></td><td><p>Major Isidoro</p></td><td><p>2704401</p></td></tr><tr><td><p>AL</p></td><td><p>Olho D'Água das Flores</p></td><td><p>2705705</p></td></tr><tr><td><p>AL</p></td><td><p>Olivença</p></td><td><p>2706000</p></td></tr><tr><td><p>AL</p></td><td><p>Ouro Branco</p></td><td><p>2706109</p></td></tr><tr><td><p>AL</p></td><td><p>Pão de Açúcar</p></td><td><p>2706406</p></td></tr><tr><td><p>AL</p></td><td><p>Piranhas</p></td><td><p>2707107</p></td></tr><tr><td><p>AL</p></td><td><p>Poço das Trincheiras</p></td><td><p>2707206</p></td></tr><tr><td><p>AL</p></td><td><p>Santana do Ipanema</p></td><td><p>2708006</p></td></tr><tr><td><p>AL</p></td><td><p>São José da Tapera</p></td><td><p>2708402</p></td></tr><tr><td><p>AL</p></td><td><p>Senador Rui Palmeira</p></td><td><p>2708956</p></td></tr><tr><td><p>CE</p></td><td><p>Piquet Carneiro</p></td><td><p>2310902</p></td></tr><tr><td><p>CE</p></td><td><p>Ibicuitinga</p></td><td><p>2305332</p></td></tr><tr><td><p>PB</p></td><td><p>Poço Dantas</p></td><td><p>2512036</p></td></tr><tr><td><p>PB</p></td><td><p>Santo André</p></td><td><p>2513851</p></td></tr><tr><td><p>PB</p></td><td><p>São Bento</p></td><td><p>2513901</p></td></tr><tr><td><p>SE</p></td><td><p>São Miguel do Aleixo</p></td><td><p>2807006</p></td></tr><tr><td><p>SE</p></td><td><p>Simão Dias</p></td><td><p>2807105</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE |
+| --- | --- | --- |
+| AL | Belo Monte | 2700904 |
+| AL | Canapi | 2701605 |
+| AL | Dois Riachos | 2702504 |
+| AL | Estrela De Alagoas | 2702553 |
+| AL | Girau do Ponciano | 2702900 |
+| AL | Igaci | 2703106 |
+| AL | Inhapi | 2703304 |
+| AL | Jaramataia | 2703700 |
+| AL | Major Isidoro | 2704401 |
+| AL | Olho D'Água das Flores | 2705705 |
+| AL | Olivença | 2706000 |
+| AL | Ouro Branco | 2706109 |
+| AL | Pão de Açúcar | 2706406 |
+| AL | Piranhas | 2707107 |
+| AL | Poço das Trincheiras | 2707206 |
+| AL | Santana do Ipanema | 2708006 |
+| AL | São José da Tapera | 2708402 |
+| AL | Senador Rui Palmeira | 2708956 |
+| CE | Piquet Carneiro | 2310902 |
+| CE | Ibicuitinga | 2305332 |
+| PB | Poço Dantas | 2512036 |
+| PB | Santo André | 2513851 |
+| PB | São Bento | 2513901 |
+| SE | São Miguel do Aleixo | 2807006 |
+| SE | Simão Dias | 2807105 |

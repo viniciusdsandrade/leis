@@ -51,4 +51,9 @@ GILBERTO OCCHI
 
 UNIDADE MÓVEL (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td><td><p>Código</p></td><td><p>Valor anual a ser incorporado (R$)</p></td></tr><tr><td><p>BA</p></td><td><p>Ilhéus</p></td><td><p>2913606</p></td><td><p>9277439</p></td><td><p>01 USB</p></td><td><p>25000.491562/2017-38</p></td><td><p>Municipal</p></td><td><p>18367</p></td><td><p>82.50</p></td><td><p>157.500,00</p></td></tr><tr><td><p>BA</p></td><td><p>Ilhéus</p></td><td><p>2913606</p></td><td><p>6963099</p></td><td><p>01 MOTOLÂNCIA</p></td><td><p>25000.491562/2017-38</p></td><td><p>Municipal</p></td><td><p>14470</p></td><td><p>82.50</p></td><td><p>84.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>Ilhéus</p></td><td><p>2913606</p></td><td><p>9213015</p></td><td><p>01 USA</p></td><td><p>25000.491562/2017-38</p></td><td><p>Municipal</p></td><td><p>18358</p></td><td><p>82.50</p></td><td><p>462.000,00</p></td></tr><tr><td><p></p></td><td><p>TOTAL</p></td><td><p>703.500,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | NUP-SEI | Gestão | Proposta | Código | Valor anual a ser incorporado (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Ilhéus | 2913606 | 9277439 | 01 USB | 25000.491562/2017-38 | Municipal | 18367 | 82.50 | 157.500,00 |
+| BA | Ilhéus | 2913606 | 6963099 | 01 MOTOLÂNCIA | 25000.491562/2017-38 | Municipal | 14470 | 82.50 | 84.000,00 |
+| BA | Ilhéus | 2913606 | 9213015 | 01 USA | 25000.491562/2017-38 | Municipal | 18358 | 82.50 | 462.000,00 |
+|  | TOTAL | 703.500,00 |  |  |  |  |  |  |  |

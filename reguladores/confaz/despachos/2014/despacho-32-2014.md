@@ -27,14 +27,21 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     INDITEC INDICES TÉCNICOS E PROCESSAMENTO LTDA.    </p>   </td>   <td>    <p>     84.902.006/0001-44    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0252014, nome: SAF+PDV, versão: 1.0, código MD-5:  E5C2CC0201650215B84F3EEECE37576A *CAIXA    </p>   </td>  </tr><tr><td>    <p>     TRADE SOFT INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     65.102.584/0001-51    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL4902012, nome: TSI-SAC, versão: 6.0, código MD-5: 356D79A5290A7F99F057451EDE5B7B8F  *SAC0000    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INDITEC INDICES TÉCNICOS E PROCESSAMENTO LTDA. | 84.902.006/0001-44 | Laudo de Análise Funcional de PAF-ECF número: POL0252014, nome: SAF+PDV, versão: 1.0, código MD-5: E5C2CC0201650215B84F3EEECE37576A \*CAIXA |
+| TRADE SOFT INFORMÁTICA LTDA | 65.102.584/0001-51 | Laudo de Análise Funcional de PAF-ECF número: POL4902012, nome: TSI-SAC, versão: 6.0, código MD-5: 356D79A5290A7F99F057451EDE5B7B8F \*SAC0000 |
 
 2\. Fundação Universidade Regional de Blumenau - FURB
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     PROCEL INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     79.889.978/0001-06    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  URB0022014, nome:PROCEL CHECCKOUT - CHECWIN, versão: 4.3, código MD-5:  70f7587ce48cf40dfb3fe10fcfccf65e *checkout    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PROCEL INFORMÁTICA LTDA | 79.889.978/0001-06 | Laudo de Análise Funcional de PAF-ECF número URB0022014, nome:PROCEL CHECCKOUT - CHECWIN, versão: 4.3, código MD-5: 70f7587ce48cf40dfb3fe10fcfccf65e \*checkout |
 
 3\. Fundação Instituto Nacional de Telecomunicações -FINATEL
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     UNISYS BRASIL LTDA.           </p><p></p>            </td>   <td>    <p>     33.426.420/0009-40           </p><p></p>            </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  INA0022014, nome: TPLinux, versão: T.CA.04c00, código: MD-5:  0c9ba6b5ba5e53104787b532a88635ef    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| UNISYS BRASIL LTDA. | 33.426.420/0009-40 | Laudo de Análise Funcional de PAF-ECF número: INA0022014, nome: TPLinux, versão: T.CA.04c00, código: MD-5: 0c9ba6b5ba5e53104787b532a88635ef |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

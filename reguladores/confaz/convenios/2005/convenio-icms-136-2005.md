@@ -37,7 +37,11 @@ I) acrescido dos itens 102, 103 e 104:
 
 "
 
-<table><tr><td>            <p>     Item    </p>   </td>   <td>            <p>     Empresa    </p>   </td>   <td>            <p>     Sede    </p>   </td>   <td>            <p>     Área de Atuação    </p>   </td>  </tr><tr><td>            <p>     102    </p>   </td>   <td>            <p>     Telefree do Brasil Comércio e Importação, Exportação e Representação Ltda    </p>   </td>   <td>            <p>     São Paulo - SP    </p>   </td>   <td>            <p>     SP, RJ, MG, PR e DF (STFC Local, LDN e LDI)    </p>   </td>  </tr><tr><td>            <p>     103    </p>   </td>   <td>            <p>     Latcom Telecomunicações Ltda    </p>   </td>   <td>            <p>     São Paulo - SP    </p>   </td>   <td>            <p>     MG (STFC Local, LDN e LDI)    </p>   </td>  </tr><tr><td>            <p>     104    </p>   </td>   <td>            <p>     Stemar Telecomunicações S.A    </p>   </td>   <td>            <p>     Rio de Janeiro - RJ    </p>   </td>   <td>            <p>     SE, BA e MG (SMP)    </p>   </td>  </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 102 | Telefree do Brasil Comércio e Importação, Exportação e Representação Ltda | São Paulo - SP | SP, RJ, MG, PR e DF (STFC Local, LDN e LDI) |
+| 103 | Latcom Telecomunicações Ltda | São Paulo - SP | MG (STFC Local, LDN e LDI) |
+| 104 | Stemar Telecomunicações S.A | Rio de Janeiro - RJ | SE, BA e MG (SMP) |
 
 ";
 
@@ -45,7 +49,14 @@ II) com as seguintes alterações nos itens 34, 35, 36, 37, 38 e 39 abaixo lista
 
 "
 
-<table><tr><td>            <p>     Item    </p>   </td>   <td>            <p>     Empresa    </p>   </td>   <td>            <p>     Sede    </p>   </td>   <td>            <p>     Área de Atuação    </p>   </td>  </tr><tr><td>            <p>     34    </p>   </td>   <td>            <p>     Tim Nordeste Telecomunicações SA    </p>   </td>   <td>            <p>     Teresina - PI    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC, em LDN e LDI) e PI (SMP)    </p>   </td>  </tr><tr><td>            <p>     35    </p>   </td>   <td>            <p>     Tim Nordeste Telecomunicações SA    </p>   </td>   <td>            <p>     Fortaleza - CE    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC, em LDN e LDI) e CE (SMP)    </p>   </td>  </tr><tr><td>            <p>     36    </p>   </td>   <td>            <p>     Tim Nordeste Telecomunicações SA    </p>   </td>   <td>            <p>     Natal - RN    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC, em LDN e LDI) e RN (SMP)    </p>   </td>  </tr><tr><td>            <p>     37    </p>   </td>   <td>            <p>     Tim Nordeste Telecomunicações SA    </p>   </td>   <td>            <p>     João Pessoa - PB    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC, em LDN e LDI) e PB (SMP)    </p>   </td>  </tr><tr><td>            <p>     38    </p>   </td>   <td>            <p>     Tim Nordeste Telecomunicações SA    </p>   </td>   <td>            <p>     Recife - PE    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC, em LDN e LDI) e PE (SMP)    </p>   </td>  </tr><tr><td>            <p>     39    </p>   </td>   <td>            <p>     Tim Nordeste Telecomunicações SA    </p>   </td>   <td>            <p>     Maceió - AL    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC, em LDN e LDI) e AL (SMP)    </p>   </td>  </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 34 | Tim Nordeste Telecomunicações SA | Teresina - PI | Todo Território Nacional (STFC, em LDN e LDI) e PI (SMP) |
+| 35 | Tim Nordeste Telecomunicações SA | Fortaleza - CE | Todo Território Nacional (STFC, em LDN e LDI) e CE (SMP) |
+| 36 | Tim Nordeste Telecomunicações SA | Natal - RN | Todo Território Nacional (STFC, em LDN e LDI) e RN (SMP) |
+| 37 | Tim Nordeste Telecomunicações SA | João Pessoa - PB | Todo Território Nacional (STFC, em LDN e LDI) e PB (SMP) |
+| 38 | Tim Nordeste Telecomunicações SA | Recife - PE | Todo Território Nacional (STFC, em LDN e LDI) e PE (SMP) |
+| 39 | Tim Nordeste Telecomunicações SA | Maceió - AL | Todo Território Nacional (STFC, em LDN e LDI) e AL (SMP) |
 
 ".
 

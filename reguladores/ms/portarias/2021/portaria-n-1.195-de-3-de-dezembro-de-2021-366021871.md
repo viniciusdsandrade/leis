@@ -37,7 +37,17 @@ RETIRADA DE ÓRGÃOS E TECIDOS
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 71 16 RJ 52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Rafael Perez dos Santos, cirurgião geral, CRM 52927341 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Daniel Barbosa Nogueira, cirurgião geral, CRM 52739758 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Alain Marcel Ribeiro de Abreu Barbosa, cirurgião geral, CRM 52841439 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Thiago de Almeida Pinhel, cirurgião geral, CRM 52850098 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Victor Antonucci Fonseca, cirurgião geral, CRM 52909025 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 71 16 RJ 52
+
+III - membro: Rafael Perez dos Santos, cirurgião geral, CRM 52927341 - RJ;
+
+IV - membro: Daniel Barbosa Nogueira, cirurgião geral, CRM 52739758 - RJ;
+
+VI - membro: Alain Marcel Ribeiro de Abreu Barbosa, cirurgião geral, CRM 52841439 - RJ;
+
+VII - membro: Thiago de Almeida Pinhel, cirurgião geral, CRM 52850098 - RJ;
+
+IX - membro: Victor Antonucci Fonseca, cirurgião geral, CRM 52909025 - RJ.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada no art. 4° da Portaria SAES/MS nº 939, de 16 de setembro de 2021, publicada no Diário Oficial da União nº 179, de 21 de setembro de 2021, seção 1, página 86, o membro a seguir:
 
@@ -45,7 +55,9 @@ RETIRADA DE ÓRGÃOS E TECIDOS
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 71 16 RJ 52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: David Cunha Haiut, cirurgião geral, CRM 1083899 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 71 16 RJ 52
+
+X - membro: David Cunha Haiut, cirurgião geral, CRM 1083899 - RJ.
 
 **Art. 3º** Fica excluído da equipe de transplante habilitada no art. 7º da Portaria SAES/MS nº 735, de 12 de julho de 2021, publicada no Diário Oficial da União nº 133, de 16 de julho de 2021, seção 1, página 66, o membro a seguir:
 
@@ -53,7 +65,9 @@ CORAÇÃO: 24.11
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 21 PE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Deborah de Sá Pereira Belfort, cardiologista, CRM 23684 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 21 PE 01
+
+I - responsável técnico: Deborah de Sá Pereira Belfort, cardiologista, CRM 23684 - PE.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -35,7 +35,9 @@ Cláusula primeira
 
 O item do Anexo Único do Convênio ICMS 114/06 , de 6 de outubro de 2006, relativo à mercadoria abaixo relacionada passa a vigorar com a seguinte redação:
 
-<table><tr><td>            <p>     Descrição    </p>   </td>   <td>            <p>     Quantidade    </p>   </td>   <td>            <p>     Unidade    </p>   </td>   <td>            <p>     Posição ou Código NCM    </p>   </td>  </tr><tr><td>            <p>     "Barramento Bus Duct    </p>   </td>   <td>            <p>     1    </p>   </td>   <td>            <p>     conjunto    </p>   </td>   <td>            <p>     8544.70.10"    </p>   </td>  </tr></table>
+| Descrição | Quantidade | Unidade | Posição ou Código NCM |
+| --- | --- | --- | --- |
+| "Barramento Bus Duct | 1 | conjunto | 8544.70.10" |
 
 **Cláusula segunda**
 

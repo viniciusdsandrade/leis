@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49884/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49884/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49884"
-sha256_texto: "32210cab6754183fe2c699f58beecd53cc5b56bc99a15102f18168ef4fa23bee"
+sha256_texto: "904e854a0f29f350feebb1990455afb260ed427df77053ca67578e348184ff7a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 11, de 7 de fevereiro de 2014
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - TORNAR INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da sociedade abaixo, conforme os artigos 22 e 39, inciso I, da Instrução Normativa RFB nº 1.183, em virtude de não ter sido localizada em seu domicílio tributário:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO</p>    </td>    <td>    <p>INSCRIÇÃO CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>12448.729981/2013-23 </p>    </td>    <td>    <p>08.324.901/0001-40 </p>    </td>    <td>    <p>TETTO SPE 5 GESTÃO DE RECEBÍVEIS LTDA. </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 12448.729981/2013-23 | 08.324.901/0001-40 | TETTO SPE 5 GESTÃO DE RECEBÍVEIS LTDA. |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

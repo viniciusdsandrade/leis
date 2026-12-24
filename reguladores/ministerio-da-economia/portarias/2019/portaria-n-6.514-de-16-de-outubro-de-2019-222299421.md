@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa Taggen Sistemas de Informação Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 11.471.790/0001-00, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>DISPOSITIVO PARA TRANSMISSÃO DE DADOS DE IDENTIFICAÇÃO E LOCALIZAÇÃO VIA BLUETOOTH, BASEADO EM TÉCNICA DIGITAL</p></td><td><p>TaggenBeacon USB; TaggenBeacon BAT2032; TaggenBeacon BAT2477; TaggenBeacon Sensor; TaggenBeacon Cracha; TaggenBeacon Easy</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| DISPOSITIVO PARA TRANSMISSÃO DE DADOS DE IDENTIFICAÇÃO E LOCALIZAÇÃO VIA BLUETOOTH, BASEADO EM TÉCNICA DIGITAL | TaggenBeacon USB; TaggenBeacon BAT2032; TaggenBeacon BAT2477; TaggenBeacon Sensor; TaggenBeacon Cracha; TaggenBeacon Easy |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

@@ -25,7 +25,9 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, no Anexo da Portaria SOF nº 45, de 26 de agosto de 2015, a seguinte natureza de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.3.6.0.01.2.0</p></td><td><p>Cessão do Direito de Operacionalização de Pagamentos - Poder Judiciário</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.3.6.0.01.2.0 | Cessão do Direito de Operacionalização de Pagamentos - Poder Judiciário |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos a partir do exercício financeiro de 2020, inclusive no que se refere à elaboração do respectivo projeto de lei orçamentária.
 

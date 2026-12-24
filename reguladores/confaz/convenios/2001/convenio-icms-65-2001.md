@@ -39,7 +39,12 @@ Passa vigorar, com a seguinte redação, a Cláusula segunda do Convênio ICMS 0
 
 Os códigos da NBM/SH 9019.20.10 e 9019.20.90, constantes no Anexo do Convênio ICMS 01/99 , de 2 de março de 1999, ficam alterados conforme segue:
 
-<table><tr><td>               <p>      Código NBM/SH     </p>    </td>    <td>               <p>      PRODUTO     </p>    </td>   </tr><tr><td>               <p>      9018.90.10     </p>    </td>    <td>               <p>      Oxigenador de bolha com tubos para Circulação Extra Corpórea     </p>    </td>   </tr><tr><td>               <p>      9018.90.10     </p>    </td>    <td>               <p>      Oxigenador de membrana com tubos para Circulação Extra Corpórea     </p>    </td>   </tr><tr><td>               <p>      9018.90.10     </p>    </td>    <td>               <p>      Hemoconcentrador para circulação Extra Corpórea     </p>    </td>   </tr><tr><td>               <p>      9018.90.10     </p>    </td>    <td>               <p>      Reservatório para cardioplegia com tubo sem filtro     </p>    </td>   </tr></table>
+| Código NBM/SH | PRODUTO |
+| --- | --- |
+| 9018.90.10 | Oxigenador de bolha com tubos para Circulação Extra Corpórea |
+| 9018.90.10 | Oxigenador de membrana com tubos para Circulação Extra Corpórea |
+| 9018.90.10 | Hemoconcentrador para circulação Extra Corpórea |
+| 9018.90.10 | Reservatório para cardioplegia com tubo sem filtro |
 
 **Cláusula terceira**
 

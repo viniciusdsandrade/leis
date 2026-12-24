@@ -23,11 +23,14 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 191ª Reunião Ord
 
 **Art. 1º** O item 17 do anexo único do Ato COTEPE/ICMS nº 48, de 4 de setembro de 2019, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>GT47 - REFORMA TRIBUTÁRIA</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos e propor normas relacionadas à reforma tributária.</p></td>     </tr>    </tbody>   </table>
+| 17 | GT47 - REFORMA TRIBUTÁRIA | Debater, promover estudos e propor normas relacionadas à reforma tributária. |
+| --- | --- | --- |
 
 **Art. 2º** O item 36 fica acrescido ao anexo único do Ato COTEPE/ICMS nº 48/19, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>GT55 - ACOMPANHAMENTO E ESTUDOS LEGISLATIVOS</p></td>      <td rowspan="1" colspan="1"><p>Acompanhar e analisar projetos de alterações normativas em discussão no Congresso Nacional, relacionadas a temas tributários e financeiros.</p></td>     </tr>    </tbody>   </table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 36 | GT55 - ACOMPANHAMENTO E ESTUDOS LEGISLATIVOS | Acompanhar e analisar projetos de alterações normativas em discussão no Congresso Nacional, relacionadas a temas tributários e financeiros. |
 
 **Art. 3º** O item 17.1 do anexo único do Ato COTEPE/ICMS 48/19 fica revogado.
 

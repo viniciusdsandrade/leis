@@ -41,11 +41,27 @@ RIM: 24.08
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 17 PB 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Nossa Senhora das Neves S A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 01.817.749/0001-99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 7870930</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Etelvina Macedo de Mendonça, nº 531, Bairro: Torre, João Pessoa/PB, CEP: 58.040-530.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 17 PB 01
+
+I - denominação: Hospital Nossa Senhora das Neves S A
+
+II - CNPJ: 01.817.749/0001-99
+
+III - CNES: 7870930
+
+IV - endereço: Rua Etelvina Macedo de Mendonça, nº 531, Bairro: Torre, João Pessoa/PB, CEP: 58.040-530.
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 07 BA 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Ana Nery</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 02.466.144/0001-63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0003875</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Saldanha Marinho, s/n, Bairro: Caixa D'água, Salvador/BA, CEP: 40.320-010.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 07 BA 04
+
+I - denominação: Hospital Ana Nery
+
+II - CNPJ: 02.466.144/0001-63
+
+III - CNES: 0003875
+
+IV - endereço: Rua Saldanha Marinho, s/n, Bairro: Caixa D'água, Salvador/BA, CEP: 40.320-010.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano aos estabelecimentos de saúde a seguir identificados:
 
@@ -55,13 +71,37 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 11 MG 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Evangélica Beneficente de Minas Gerais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 17.214.743/0001-67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0026808</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Dr. Alípio Goulart, nº 25, Bairro: Serra, Belo Horizonte/MG, CEP: 30.220-330.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 11 MG 03
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 18 MG 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Mater Dei S A Unidade Contorno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 16.676.520/0005-82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 7684878</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida do Contorno, nº 9.090, Bairro: Barro Preto, Belo Horizonte/MG, CEP: 30.110-064.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Evangélica Beneficente de Minas Gerais
+
+II - CNPJ: 17.214.743/0001-67
+
+III - CNES: 0026808
+
+IV - endereço: Dr. Alípio Goulart, nº 25, Bairro: Serra, Belo Horizonte/MG, CEP: 30.220-330.
+
+Nº do SNT: 2 11 18 MG 08
+
+I - denominação: Hospital Mater Dei S A Unidade Contorno
+
+II - CNPJ: 16.676.520/0005-82
+
+III - CNES: 7684878
+
+IV - endereço: Avenida do Contorno, nº 9.090, Bairro: Barro Preto, Belo Horizonte/MG, CEP: 30.110-064.
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 17 PR 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital de Olhos do Sudoeste do Paraná LTDA - Hospital de Olhos Dr. Marco Antônio Pires</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.714.028/0001-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2659204</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Pedro Ramires de Mello, nº 330, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 17 PR 03
+
+I - denominação: Hospital de Olhos do Sudoeste do Paraná LTDA - Hospital de Olhos Dr. Marco Antônio Pires
+
+II - CNPJ: 00.714.028/0001-90
+
+III - CNES: 2659204
+
+IV - endereço: Rua Pedro Ramires de Mello, nº 330, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar retirada e transplante de rim às equipes de saúde a seguir identificadas:
 
@@ -69,13 +109,97 @@ RIM: 24.08
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 17 PB 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rafael Fabio Maciel, cirurgião geral, CRM 7230 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Marcelo Figueirêdo de Souza, urologista, CRM 4810 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Hermano de Carvalho Cavalcante, cirurgião geral e urologista, CRM 7565 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Rafael Mourato Inacio da Silva, cirurgião geral e urologista, CRM 8795 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Flávio Pessoa Ribeiro, cirurgião geral e urologista, CRM 6453 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Ana Maria Dias Pontes, nefrologista, CRM 5651 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Gleiko Yuri de Figueiredo Dantas, nefrologista, CRM 7293 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Juliana Santos de Santana, nefrologista, CRM 12231 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Jose Vildomar Belmiro Junior, urologista, CRM 10837 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Marcela Santos de Souza, infectologista, CRM 7629 - PB.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 17 PB 01
+
+I - responsável técnico: Rafael Fabio Maciel, cirurgião geral, CRM 7230 - PB;
+
+II - membro: Marcelo Figueirêdo de Souza, urologista, CRM 4810 - PB;
+
+III - membro: Hermano de Carvalho Cavalcante, cirurgião geral e urologista, CRM 7565 - PB;
+
+IV - membro: Rafael Mourato Inacio da Silva, cirurgião geral e urologista, CRM 8795 - PB;
+
+V - membro: Flávio Pessoa Ribeiro, cirurgião geral e urologista, CRM 6453 - PB;
+
+VI - membro: Ana Maria Dias Pontes, nefrologista, CRM 5651 - PB;
+
+VII - membro: Gleiko Yuri de Figueiredo Dantas, nefrologista, CRM 7293 - PB;
+
+VIII - membro: Juliana Santos de Santana, nefrologista, CRM 12231 - PB;
+
+IX - membro: Jose Vildomar Belmiro Junior, urologista, CRM 10837 - PB;
+
+X - membro: Marcela Santos de Souza, infectologista, CRM 7629 - PB.
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 07 BA 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável Técnico: Ricardo José Costa Mattoso, nefrologista, CRM 14847-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Augusto Cesar Paraiso Martins, urologista, CRM 24115-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Cassio Muniz David Pugas, urologista, CRM 12034-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Camila Rodrigues Durando, nefrologista, CRM 29438-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Claudia Velloso Baptista Heine Filha, cirurgiã vascular, CRM 25679-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Davi Seixas Silva, cirurgião vascular, CRM 23942-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Fernanda Pita Mendes Costa, nefrologista, CRM 16581-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: José Siqueira de Araújo Filho, cirurgião vascular, CRM 3646-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: João Jorge Góes de Codes, nefrologista, CRM 16551-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Manuela Lordelo Leite Caldas Pereira, nefrologista, CRM 35482-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Mariana Almeida Maynar, nefrologista, CRM 26735-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Maurício Fucs Machado da Silva, urologista, CRM 9594-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Nara Alves Vieira, nefrologista, CRM 18830-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Paulo Sampaio Furtado, urologista, CRM 13186-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Pedro Botelho de Alencar Ferreira Cruz, cirurgião vascular, CRM 27722-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Rodrigo Carvalho Santos, cirurgião vascular, CRM 20433-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Rodrigo de Sousa Mota, cirurgião vascular, CRM 20333-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVIII - membro: Sheila Nunes Freitas, nefrologista, CRM 16334-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX - membro: Sammara Azevedo Guedes, nefrologista, CRM 28159-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XX - membro: Verena Bárbara Lima Conceição Queiroz, nefrologista, CRM 16548-BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 07 BA 05
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 10 BA 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Cláudia Andrade Nunes, nefrologista pediátrica, CRM 14944-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Augusto Cesar Paraiso Martins, urologista, CRM 24115-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Cassio Muniz David Pugas, urologista, CRM 12034-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Claudia Velloso Baptista Heine Filha, cirurgiã vascular, CRM 25679-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Daniela Texeira Leal Braga, nefrologista, CRM 15218-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Davi Seixas Silva, cirurgião vascular, CRM 23942-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: José Siqueira de Araújo Filho, cirurgião vascular, CRM 3646-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Maurício Fucs Machado da Silva, urologista, CRM 9594-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Paulo Sampaio Furtado, urologista, CRM 13186-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Pedro Botelho de Alencar Ferreira Cruz, cirurgião vascular, CRM 27722-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Rodrigo de Sousa Mota, cirurgião vascular, CRM 20333-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Rodrigo Carvalho Santos, cirurgião vascular, CRM 20433-BA.</p></td>     </tr>    </tbody>   </table>
+I - responsável Técnico: Ricardo José Costa Mattoso, nefrologista, CRM 14847-BA;
+
+II - membro: Augusto Cesar Paraiso Martins, urologista, CRM 24115-BA;
+
+III - membro: Cassio Muniz David Pugas, urologista, CRM 12034-BA;
+
+IV - membro: Camila Rodrigues Durando, nefrologista, CRM 29438-BA;
+
+V - membro: Claudia Velloso Baptista Heine Filha, cirurgiã vascular, CRM 25679-BA;
+
+VI - membro: Davi Seixas Silva, cirurgião vascular, CRM 23942-BA;
+
+VII - membro: Fernanda Pita Mendes Costa, nefrologista, CRM 16581-BA;
+
+VIII - membro: José Siqueira de Araújo Filho, cirurgião vascular, CRM 3646-BA;
+
+IX - membro: João Jorge Góes de Codes, nefrologista, CRM 16551-BA;
+
+X - membro: Manuela Lordelo Leite Caldas Pereira, nefrologista, CRM 35482-BA;
+
+XI - membro: Mariana Almeida Maynar, nefrologista, CRM 26735-BA;
+
+XII - membro: Maurício Fucs Machado da Silva, urologista, CRM 9594-BA;
+
+XIII - membro: Nara Alves Vieira, nefrologista, CRM 18830-BA;
+
+XIV - membro: Paulo Sampaio Furtado, urologista, CRM 13186-BA;
+
+XV - membro: Pedro Botelho de Alencar Ferreira Cruz, cirurgião vascular, CRM 27722-BA;
+
+XVI - membro: Rodrigo Carvalho Santos, cirurgião vascular, CRM 20433-BA;
+
+XVII - membro: Rodrigo de Sousa Mota, cirurgião vascular, CRM 20333-BA;
+
+XVIII - membro: Sheila Nunes Freitas, nefrologista, CRM 16334-BA;
+
+XIX - membro: Sammara Azevedo Guedes, nefrologista, CRM 28159-BA;
+
+XX - membro: Verena Bárbara Lima Conceição Queiroz, nefrologista, CRM 16548-BA.
+
+Nº do SNT: 1 01 10 BA 03
+
+I - responsável técnico: Cláudia Andrade Nunes, nefrologista pediátrica, CRM 14944-BA;
+
+II - membro: Augusto Cesar Paraiso Martins, urologista, CRM 24115-BA;
+
+III - membro: Cassio Muniz David Pugas, urologista, CRM 12034-BA;
+
+IV - membro: Claudia Velloso Baptista Heine Filha, cirurgiã vascular, CRM 25679-BA;
+
+V - membro: Daniela Texeira Leal Braga, nefrologista, CRM 15218-BA;
+
+VI - membro: Davi Seixas Silva, cirurgião vascular, CRM 23942-BA;
+
+VII - membro: José Siqueira de Araújo Filho, cirurgião vascular, CRM 3646-BA;
+
+VIII - membro: Maurício Fucs Machado da Silva, urologista, CRM 9594-BA;
+
+IX - membro: Paulo Sampaio Furtado, urologista, CRM 13186-BA;
+
+X - membro: Pedro Botelho de Alencar Ferreira Cruz, cirurgião vascular, CRM 27722-BA;
+
+XI - membro: Rodrigo de Sousa Mota, cirurgião vascular, CRM 20333-BA;
+
+XII - membro: Rodrigo Carvalho Santos, cirurgião vascular, CRM 20433-BA.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -83,7 +207,19 @@ CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 18 SP 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rafael Otto Schneidewind, cirurgião cardiovascular, CRM 109252-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Antônio Carlos Batista Pereira, anestesiologista, CRM 78205-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Januário Manoel de Souza, cirurgião cardiovascular, CRM 34236-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Luís Paulo de Miranda Araújo Soares, cardiologista, CRM 159618-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Rodrigo Afonso da Silva Sardenberg, cirurgião torácico, CRM 84937-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Karoline Moura de Araújo, anestesiologista, CRM 153628-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 18 SP 33
+
+I - responsável técnico: Rafael Otto Schneidewind, cirurgião cardiovascular, CRM 109252-SP;
+
+II - membro: Antônio Carlos Batista Pereira, anestesiologista, CRM 78205-SP;
+
+III - membro: Januário Manoel de Souza, cirurgião cardiovascular, CRM 34236-SP;
+
+IV - membro: Luís Paulo de Miranda Araújo Soares, cardiologista, CRM 159618-SP;
+
+V - membro: Rodrigo Afonso da Silva Sardenberg, cirurgião torácico, CRM 84937-SP;
+
+VI - membro: Karoline Moura de Araújo, anestesiologista, CRM 153628-SP.
 
 **Art. 5º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -91,19 +227,45 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 11 MG 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Paulo Henrique de Lima Soares, oftalmologista, CRM 44183 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Renata Tavares Silva Souza, oftalmologista, CRM 58213 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 11 MG 02
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 18 MG 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Gustavo Ferreira Capanema de Almeida, oftalmologista, CRM 24783 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Bruno Lovaglio Cancado Trindade, oftalmologista, CRM 44725 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Bárbara Soeiro Monteiro, oftalmologista, CRM 65160 - MG.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Paulo Henrique de Lima Soares, oftalmologista, CRM 44183 - MG;
+
+II - membro: Renata Tavares Silva Souza, oftalmologista, CRM 58213 - MG.
+
+Nº do SNT: 1 11 18 MG 11
+
+I - responsável técnico: Gustavo Ferreira Capanema de Almeida, oftalmologista, CRM 24783 - MG;
+
+II - membro: Bruno Lovaglio Cancado Trindade, oftalmologista, CRM 44725 - MG;
+
+III - membro: Bárbara Soeiro Monteiro, oftalmologista, CRM 65160 - MG.
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 17 PR 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Eduardo Machado Estevao Pires, oftalmologista, CRM 24969 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 17 PR 02
+
+I - responsável técnico: Eduardo Machado Estevao Pires, oftalmologista, CRM 24969 - PR.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 11 SP 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Élcio Hideo Sato, oftalmologista, CRM 17082-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Albert Wilson Santos Machado Silva, oftalmologista, CRM 165514-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Danielle Lumi Miura, oftalmologista, CRM 116515-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 11 SP 05
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 09 SP 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Helaine Vinche Zampar Athaide, oftalmologista, CRM 93291-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Charles Marangoni Sampaio, oftalmologista, CRM 138402-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Vera Lucia Degaspare Monte Mascaro, oftalmologista, CRM 34520-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Maria Cristina Ventura Leoratti, oftalmologista, CRM 78215-SP.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Élcio Hideo Sato, oftalmologista, CRM 17082-SP;
+
+II - membro: Albert Wilson Santos Machado Silva, oftalmologista, CRM 165514-SP;
+
+III - membro: Danielle Lumi Miura, oftalmologista, CRM 116515-SP.
+
+Nº do SNT: 1 11 09 SP 02
+
+I - responsável técnico: Helaine Vinche Zampar Athaide, oftalmologista, CRM 93291-SP;
+
+II - membro: Charles Marangoni Sampaio, oftalmologista, CRM 138402-SP;
+
+III - membro: Vera Lucia Degaspare Monte Mascaro, oftalmologista, CRM 34520-SP;
+
+IV - membro: Maria Cristina Ventura Leoratti, oftalmologista, CRM 78215-SP.
 
 **Art. 6º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

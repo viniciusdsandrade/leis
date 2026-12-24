@@ -23,7 +23,10 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Art 1º Dar provimento, por unanimidade na votação, aos pedidos de revisão dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.002957/2019-14</p></td>      <td rowspan="1" colspan="1"><p>Elio Klein</p></td>      <td rowspan="1" colspan="1"><p>20181013542</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.005958/2020-54</p></td>      <td rowspan="1" colspan="1"><p>Odesio Antonio Kuiava</p></td>      <td rowspan="1" colspan="1"><p>20191081570</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.002957/2019-14 | Elio Klein | 20181013542 | Mais |
+| 2 | 21066.005958/2020-54 | Odesio Antonio Kuiava | 20191081570 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

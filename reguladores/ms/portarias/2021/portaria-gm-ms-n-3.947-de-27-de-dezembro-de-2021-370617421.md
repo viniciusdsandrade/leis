@@ -47,4 +47,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>TOTAL (ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>411520</p></td>      <td rowspan="1" colspan="1"><p>MARINGÁ</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL E MATERNIDADE SANTA RITA</p></td>      <td rowspan="1" colspan="1"><p>2743469</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>153449</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.312.046,78</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | PROPOSTA SAIPS | TOTAL (ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 411520 | MARINGÁ | HOSPITAL E MATERNIDADE SANTA RITA | 2743469 | MUNICIPAL | 153449 | R$ 1.312.046,78 |

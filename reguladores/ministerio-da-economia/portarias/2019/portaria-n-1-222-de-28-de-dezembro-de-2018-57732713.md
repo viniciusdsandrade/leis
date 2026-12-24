@@ -29,41 +29,146 @@ O MINISTRO DE ESTADO DO TRABALHO, no uso de suas atribuições e tendo em vista 
 
 CAIO VIEIRA DE MELLO
 
-<table><tr><td><p>ANEXO - I</p></td></tr><tr><td><p>RECEITA</p></td></tr><tr><td><p>Órgão: Ministério do Trabalho</p></td></tr><tr><td><p>Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte</p></td></tr></table>
+ANEXO - I
+
+RECEITA
+
+Órgão: Ministério do Trabalho
+
+Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Especificação</p></td><td><p>Valor</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>1000.00.00</p></td><td><p>Receitas Correntes</p></td><td><p>505.217.712,05</p></td></tr><tr><td><p>1200.00.00</p></td><td><p>Receitas de Contribuições</p></td><td><p>385.419.466,33</p></td></tr><tr><td><p>1210.00.00</p></td><td><p>Contribuições Sociais</p></td><td><p>385.419.466,33</p></td></tr><tr><td><p>1210.41.00</p></td><td><p>Contribuição para o Serviço Nacional de Aprendizagem do Transporte</p></td><td><p>385.419.466,33</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>1300.00.00</p></td><td><p>Receita Patrimonial</p></td><td><p>10.535.497,52</p></td></tr><tr><td><p>1310.00.00</p></td><td><p>Receitas Imobiliárias</p></td><td><p>10.535.497,52</p></td></tr><tr><td><p>1311.00.00</p></td><td><p>Aluguéis</p></td><td><p>2.605.419,75</p></td></tr><tr><td><p>1320.00.00</p></td><td><p>Receitas de Valores Mobiliários</p></td><td><p>-</p></td></tr><tr><td><p>1321.00.00</p></td><td><p>Juros de Título de Renda</p></td><td><p>7.930.077,77</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>1600.00.00</p></td><td><p>Receita de Serviços</p></td><td><p>108.665.390,30</p></td></tr><tr><td><p>1600.01.00</p></td><td><p>Serviços Comerciais</p></td><td><p>1.613.666,33</p></td></tr><tr><td><p>1600.99.00</p></td><td><p>Outros Serviços</p></td><td><p>107.051.723,97</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>1900.00.00</p></td><td><p>Outras Receitas Correntes</p></td><td><p>597.357,90</p></td></tr><tr><td><p>1910.00.00</p></td><td><p>Multas e Juros de Mora</p></td><td><p>226.897,92</p></td></tr><tr><td><p>1922.00.00</p></td><td><p>Restituições</p></td><td><p>-</p></td></tr><tr><td><p>1990.99.00</p></td><td><p>Outras Receitas</p></td><td><p>370.459,98</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>2000.00.00</p></td><td><p>Receitas de Capital</p></td><td><p>633.905.306,88</p></td></tr><tr><td><p>2100.00.00</p></td><td><p>Operações de Crédito</p></td><td><p>500.000.000,00</p></td></tr><tr><td><p>2200.00.00</p></td><td><p>Alienação de Bens</p></td><td><p>3.733.530,14</p></td></tr><tr><td><p>2210.00.00</p></td><td><p>Alienação de Bens Móveis</p></td><td><p>3.733.530,14</p></td></tr><tr><td><p>2219.00.00</p></td><td><p>Alienação de Outros Bens Móveis</p></td><td></td></tr><tr><td></td><td><p></p></td><td></td></tr><tr><td><p>2500.00.00</p></td><td><p>Outras Receitas de Capital</p></td><td><p>130.171.776,74</p></td></tr><tr><td><p>2590.00.00</p></td><td><p>Saldo de Exercícios Anteriores</p></td><td><p>130.171.776,74</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Total</p></td><td></td><td><p>1.139.123.018,93</p></td></tr></table>
+| Código | Especificação | Valor |
+| --- | --- | --- |
+| 1000.00.00 | Receitas Correntes | 505.217.712,05 |
+| 1200.00.00 | Receitas de Contribuições | 385.419.466,33 |
+| 1210.00.00 | Contribuições Sociais | 385.419.466,33 |
+| 1210.41.00 | Contribuição para o Serviço Nacional de Aprendizagem do Transporte | 385.419.466,33 |
+| 1300.00.00 | Receita Patrimonial | 10.535.497,52 |
+| 1310.00.00 | Receitas Imobiliárias | 10.535.497,52 |
+| 1311.00.00 | Aluguéis | 2.605.419,75 |
+| 1320.00.00 | Receitas de Valores Mobiliários | - |
+| 1321.00.00 | Juros de Título de Renda | 7.930.077,77 |
+| 1600.00.00 | Receita de Serviços | 108.665.390,30 |
+| 1600.01.00 | Serviços Comerciais | 1.613.666,33 |
+| 1600.99.00 | Outros Serviços | 107.051.723,97 |
+| 1900.00.00 | Outras Receitas Correntes | 597.357,90 |
+| 1910.00.00 | Multas e Juros de Mora | 226.897,92 |
+| 1922.00.00 | Restituições | - |
+| 1990.99.00 | Outras Receitas | 370.459,98 |
+| 2000.00.00 | Receitas de Capital | 633.905.306,88 |
+| 2100.00.00 | Operações de Crédito | 500.000.000,00 |
+| 2200.00.00 | Alienação de Bens | 3.733.530,14 |
+| 2210.00.00 | Alienação de Bens Móveis | 3.733.530,14 |
+| 2219.00.00 | Alienação de Outros Bens Móveis |  |
+| 2500.00.00 | Outras Receitas de Capital | 130.171.776,74 |
+| 2590.00.00 | Saldo de Exercícios Anteriores | 130.171.776,74 |
+| Total |  | 1.139.123.018,93 |
 
-<table><tr><td><p>ANEXO - II</p></td></tr><tr><td><p>PROGRAMAS</p></td></tr><tr><td><p>Órgão : Ministério do Trabalho</p></td></tr><tr><td><p>Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte</p></td></tr><tr><td></td></tr><tr><td><p>Programa: 0750 - APOIO ADMINISTRATIVO</p></td><td></td></tr><tr><td><p></p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Objetivo - Prover os meios administrativos para implementação e gestão das atividades-</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>fim da entidade.</p></td><td><p>Atingimento da meta estabelecida</p></td><td><p>345.192.049,16</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td></td></tr><tr><td><p>8501</p><p>8502</p></td><td><p>Manutenção de Serviços Administrativos</p><p>Pagamento de Pessoal, Encargos Sociais e Trabalhistas</p></td><td><p>Unidade Adm Mantida</p><p>Pessoa Remunerada</p></td><td><p>167</p><p>2478</p></td><td><p>226.351.283,87</p><p>118.840.765,29</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr></table>
-
-<table><tr><td><p>ANEXO - II</p></td></tr><tr><td><p>PROGRAMAS</p></td></tr><tr><td><p>Órgão : Ministério do Trabalho</p></td></tr><tr><td><p>Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte</p></td></tr></table>
-
-Programa: 0100 - AUXÍLIO AO TRABALHADOR
-
-<table><tr></tr><tr><td></td></tr></table>
-
-R$ 1,00
-
-<table><tr></tr><tr><td><p>Objetivo - Proporcionar ao trabalhador o recebimento do auxílio-alimentação, conforme</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>legislação vigente.</p></td><td><p>Atingimento da meta estabelecida</p></td><td><p>28.925.222,01</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td></td></tr><tr><td><p>8505</p></td><td><p>Auxílio-Alimentação a Servidores e Empregados</p></td><td><p>Servidor Beneficiado</p></td><td><p>2739</p></td><td><p>28.925.222,01</p></td></tr></table>
+| ANEXO - II |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| PROGRAMAS |  |  |  |  |
+| Órgão : Ministério do Trabalho |  |  |  |  |
+| Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte |  |  |  |  |
+| Programa: 0750 - APOIO ADMINISTRATIVO |  |  |  |  |
+|  | R$ 1,00 |  |  |  |
+| Objetivo - Prover os meios administrativos para implementação e gestão das atividades- | Indicador | Total |  |  |
+| fim da entidade. | Atingimento da meta estabelecida | 345.192.049,16 |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8501<br>8502 | Manutenção de Serviços Administrativos<br>Pagamento de Pessoal, Encargos Sociais e Trabalhistas | Unidade Adm Mantida<br>Pessoa Remunerada | 167<br>2478 | 226.351.283,87<br>118.840.765,29 |
 
 ANEXO - II
 
-<table><tr><td><p>PROGRAMAS</p></td></tr><tr><td><p>Órgão : Ministério do Trabalho</p></td></tr><tr><td><p>Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte</p></td></tr></table>
+PROGRAMAS
 
-<table><tr><td></td></tr><tr><td><p>Programa: 0100 - AUXÍLIO AO TRABALHADOR</p></td><td></td></tr><tr><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Objetivo - Proporcionar ao trabalhador o recebimento do auxílio-transporte, conforme</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>legislação vigente.</p></td><td><p>Atingimento da meta estabelecida</p></td><td><p>3.074.764,40</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td></td></tr><tr><td><p>8506</p></td><td><p>Auxílio-Transporte aos Servidores e Empregados</p></td><td><p>Servidor Beneficiado</p></td><td><p>557</p></td><td><p>3.074.764,40</p></td></tr></table>
+Órgão : Ministério do Trabalho
 
-<table><tr><td><p>ANEXO - II</p></td></tr><tr><td><p>PROGRAMAS</p></td></tr><tr><td><p>Órgão : Ministério do Trabalho</p></td></tr><tr><td><p>Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte</p></td></tr></table>
+Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte
 
-<table><tr><td></td></tr><tr><td><p>Programa: 0101 - QUALIFICAÇÃO PROFISSIONAL DO TRABALHADOR</p></td><td></td></tr><tr><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Objetivo - Qualificar o trabalhador, visando ampliar as oportunidades de emprego e a</p><p>melhoria da produtividade.</p></td><td><p>Indicador</p></td><td><p>Total</p></td></tr><tr><td><p>- Ampliar a infra-estrutura de atendimento ao público alvo.</p></td><td><p>Atingimento da meta estabelecida</p></td><td><p>761.930.983,35</p></td></tr><tr><td><p>Ação</p></td><td><p>Título</p></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td></td></tr><tr><td><p>8000</p></td><td><p>Ações Presenciais</p></td><td><p>Homem/Hora</p></td><td><p>30.800.000</p></td><td><p>469.958.714,88</p></td></tr><tr><td><p>8001</p></td><td><p>Educação à Distância</p></td><td><p>Homem/Hora</p></td><td><p>12.600.000</p></td><td><p>1.233.179,92</p></td></tr><tr><td><p>7502</p></td><td><p>Ampliação e Melhoria da Rede Física - Unidades de Atendimento</p></td><td><p>Unid Atend Ampl/Melh</p></td><td><p>152</p></td><td><p>290.739.088,55</p></td></tr></table>
+Programa: 0100 - AUXÍLIO AO TRABALHADOR
 
-<table><tr><td><p>ANEXO - III</p></td></tr><tr><td><p>QUADRO SÍNTESE:</p></td><td><p>FUNÇÃO, SUBFUNÇÃO E PROGRAMA</p></td></tr><tr><td><p>Órgão:</p></td><td><p>Ministério do Trabalho</p></td></tr><tr><td><p>Unidade:</p></td><td><p>SENAT - Serviço Nacional de Aprendizagem do Transporte</p></td></tr><tr><td></td></tr><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Total Órgão</p></td><td><p>Total Unidade</p></td><td><p>Função</p></td><td><p>Total</p></td><td><p>Subfunção</p></td><td><p>Total</p></td><td><p>Programa</p></td><td><p>Total</p></td></tr><tr><td><p>1.139.123.018,93</p></td><td><p>1.139.123.018,93</p></td><td><p>11</p></td><td><p>Trabalho</p></td><td><p>1.139.123.018,93</p></td><td><p>122</p></td><td><p>Administração Geral</p></td><td><p>345.192.049,16</p></td><td><p>0750</p></td><td><p>- Apoio Administrativo</p></td><td><p>345.192.049,16</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>306</p></td><td><p>Alimentação e Nutrição</p></td><td><p>28.925.222,01</p></td><td><p>0100</p></td><td><p>Auxílio ao Trabalhador</p></td><td><p>28.925.222,01</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>331</p></td><td><p>Proteção e Benefícios ao Trabalhador</p></td><td><p>3.074.764,40</p></td><td><p>0100</p></td><td><p>Auxílio ao Trabalhador</p></td><td><p>3.074.764,40</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>333</p></td><td><p>Empregabilidade</p></td><td><p>761.930.983,35</p></td><td><p>0101</p></td><td><p>Qualificação Profissional do Trabalhador</p></td><td><p>761.930.983,35</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>ANEXO - III</p></td></tr><tr><td><p>DETALHAMENTO DAS AÇÕES</p></td></tr><tr><td><p>Órgão : Ministério do Trabalho</p></td></tr><tr><td><p>Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte</p></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Funcional</p></td><td><p>Programática</p></td><td><p>Programa/Ação/Produto</p></td><td><p>Valor</p></td><td><p>Grupo de Despesa</p></td><td><p>Detalhamento do Valor</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11 - Trabalho</p></td><td></td><td><p>0750</p></td><td><p>8501</p></td><td></td><td><p>Apoio Administrativo/Manutenção de Serv Admin</p></td><td><p>226.351.283,87</p></td><td><p>3 - O.D.C.</p><p>4 - Investimentos</p></td><td><p>196.904.428,94</p><p>29.446.854,93</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td><p>8502</p></td><td></td><td><p>Apoio Administrativo/Pagto Pessoal,Enc Soc e Trab</p></td><td><p>118.840.765,29</p></td><td><p>1 - Pessoal e Encargos</p></td><td><p>118.840.765,29</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td><p>0100</p></td><td><p>8505</p></td><td></td><td><p>Auxílio ao Trabalhador/Aux-Alimentação a Servidores</p><p>e Empregados</p></td><td><p>28.925.222,01</p></td><td><p>3 - O.D.C.</p></td><td><p>28.925.222,01</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td><p>8506</p></td><td></td><td><p>Auxílio ao Trabalhador/Aux-Transporte a Servidores</p><p>e Empregados</p></td><td><p>3.074.764,40</p></td><td><p>3 - O.D.C.</p></td><td><p>3.074.764,40</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td><p>0101</p></td><td><p>8000</p></td><td></td><td><p>Ações Presenciais</p></td><td><p>469.958.714,88</p></td><td><p>1 - Pessoal e Encargos</p><p>3 - O.D.C.</p><p>4 - Investimentos</p></td><td><p>156.270.364,62</p><p>177.465.698,30</p><p>136.222.651,96</p></td></tr><tr><td></td><td></td><td></td><td><p>8001</p></td><td></td><td><p>Educação à Distância</p></td><td><p>1.233.179,92</p></td><td><p>1 - Pessoal e Encargos</p><p>3 - O.D.C.</p><p>4 - Investimentos</p></td><td><p>713.059,92</p><p>116.920,00</p><p>403.200,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7502</p></td><td></td><td><p>Qualificação Profissional do Trabalhador/Ampliação</p><p>e Melhoria da Rede Física - Unidades de Atendimento</p></td><td><p>290.739.088,55</p></td><td><p>1 - Pessoal e Encargos</p><p>3 - O.D.C.</p><p>4 - Investimentos</p></td><td><p>1.382.512,54</p><p>2.504.764,76</p><p>286.851.811,25</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Total</p></td><td><p>1.139.123.018,93</p></td><td></td><td><p>1.139.123.018,93</p></td></tr></table>
+R$ 1,00
 
-<table><tr><td><p>TOTAL POR GRUPO DE DESPESA</p></td></tr><tr><td><p>Órgão: Ministério do Trabalho</p></td></tr><tr><td><p>Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte</p></td></tr></table>
+| Objetivo - Proporcionar ao trabalhador o recebimento do auxílio-alimentação, conforme | Indicador | Total |  |  |
+| --- | --- | --- | --- | --- |
+| legislação vigente. | Atingimento da meta estabelecida | 28.925.222,01 |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8505 | Auxílio-Alimentação a Servidores e Empregados | Servidor Beneficiado | 2739 | 28.925.222,01 |
 
-<table><tr><td><p>R$ 1,00</p></td></tr><tr><td></td><td><p>Pessoal e</p></td><td><p>Juros e</p></td><td><p>Outras</p></td><td><p>Investimentos</p></td><td><p>Inversões</p></td><td><p>Amortização</p></td></tr><tr><td><p>Total</p></td><td><p>Encargos</p></td><td><p>Encargos</p></td><td><p>Despesas</p></td><td></td><td><p>Financeiras</p></td><td><p>da Dívida</p></td></tr><tr><td></td><td><p>Sociais</p></td><td><p>da Dívida</p></td><td><p>Correntes</p></td><td></td><td></td><td></td></tr><tr><td><p>1.139.123.018,93</p></td><td><p>277.206.702,38</p></td><td><p>-</p></td><td><p>408.991.798,41</p></td><td><p>452.924.518,14</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+ANEXO - II
 
-<table><tr><td><p>ANEXO - IV</p></td></tr></table>
+PROGRAMAS
+
+Órgão : Ministério do Trabalho
+
+Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte
+
+| Programa: 0100 - AUXÍLIO AO TRABALHADOR |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | R$ 1,00 |  |  |  |
+| Objetivo - Proporcionar ao trabalhador o recebimento do auxílio-transporte, conforme | Indicador | Total |  |  |
+| legislação vigente. | Atingimento da meta estabelecida | 3.074.764,40 |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8506 | Auxílio-Transporte aos Servidores e Empregados | Servidor Beneficiado | 557 | 3.074.764,40 |
+
+ANEXO - II
+
+PROGRAMAS
+
+Órgão : Ministério do Trabalho
+
+Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte
+
+| Programa: 0101 - QUALIFICAÇÃO PROFISSIONAL DO TRABALHADOR |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | R$ 1,00 |  |  |  |
+| Objetivo - Qualificar o trabalhador, visando ampliar as oportunidades de emprego e a<br>melhoria da produtividade. | Indicador | Total |  |  |
+| - Ampliar a infra-estrutura de atendimento ao público alvo. | Atingimento da meta estabelecida | 761.930.983,35 |  |  |
+| Ação | Título | Produto (Unidade) | Meta |  |
+| 8000 | Ações Presenciais | Homem/Hora | 30.800.000 | 469.958.714,88 |
+| 8001 | Educação à Distância | Homem/Hora | 12.600.000 | 1.233.179,92 |
+| 7502 | Ampliação e Melhoria da Rede Física - Unidades de Atendimento | Unid Atend Ampl/Melh | 152 | 290.739.088,55 |
+
+| ANEXO - III |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| QUADRO SÍNTESE: | FUNÇÃO, SUBFUNÇÃO E PROGRAMA |  |  |  |  |  |  |  |  |  |
+| Órgão: | Ministério do Trabalho |  |  |  |  |  |  |  |  |  |
+| Unidade: | SENAT - Serviço Nacional de Aprendizagem do Transporte |  |  |  |  |  |  |  |  |  |
+| R$ 1,00 |  |  |  |  |  |  |  |  |  |  |
+| Total Órgão | Total Unidade | Função | Total | Subfunção | Total | Programa | Total |  |  |  |
+| 1.139.123.018,93 | 1.139.123.018,93 | 11 | Trabalho | 1.139.123.018,93 | 122 | Administração Geral | 345.192.049,16 | 0750 | - Apoio Administrativo | 345.192.049,16 |
+|  |  |  |  |  | 306 | Alimentação e Nutrição | 28.925.222,01 | 0100 | Auxílio ao Trabalhador | 28.925.222,01 |
+|  |  |  |  |  | 331 | Proteção e Benefícios ao Trabalhador | 3.074.764,40 | 0100 | Auxílio ao Trabalhador | 3.074.764,40 |
+|  |  |  |  |  | 333 | Empregabilidade | 761.930.983,35 | 0101 | Qualificação Profissional do Trabalhador | 761.930.983,35 |
+| ANEXO - III |  |  |  |  |  |  |  |  |  |  |
+| DETALHAMENTO DAS AÇÕES |  |  |  |  |  |  |  |  |  |  |
+| Órgão : Ministério do Trabalho |  |  |  |  |  |  |  |  |  |  |
+| Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte |  |  | R$ 1,00 |  |  |  |  |  |  |  |
+| Funcional | Programática | Programa/Ação/Produto | Valor | Grupo de Despesa | Detalhamento do Valor |  |  |  |  |  |
+| 11 - Trabalho |  | 0750 | 8501 |  | Apoio Administrativo/Manutenção de Serv Admin | 226.351.283,87 | 3 - O.D.C.<br>4 - Investimentos | 196.904.428,94<br>29.446.854,93 |  |  |
+|  |  |  | 8502 |  | Apoio Administrativo/Pagto Pessoal,Enc Soc e Trab | 118.840.765,29 | 1 - Pessoal e Encargos | 118.840.765,29 |  |  |
+|  |  | 0100 | 8505 |  | Auxílio ao Trabalhador/Aux-Alimentação a Servidores<br>e Empregados | 28.925.222,01 | 3 - O.D.C. | 28.925.222,01 |  |  |
+|  |  |  | 8506 |  | Auxílio ao Trabalhador/Aux-Transporte a Servidores<br>e Empregados | 3.074.764,40 | 3 - O.D.C. | 3.074.764,40 |  |  |
+|  |  | 0101 | 8000 |  | Ações Presenciais | 469.958.714,88 | 1 - Pessoal e Encargos<br>3 - O.D.C.<br>4 - Investimentos | 156.270.364,62<br>177.465.698,30<br>136.222.651,96 |  |  |
+|  |  |  | 8001 |  | Educação à Distância | 1.233.179,92 | 1 - Pessoal e Encargos<br>3 - O.D.C.<br>4 - Investimentos | 713.059,92<br>116.920,00<br>403.200,00 |  |  |
+|  |  |  | 7502 |  | Qualificação Profissional do Trabalhador/Ampliação<br>e Melhoria da Rede Física - Unidades de Atendimento | 290.739.088,55 | 1 - Pessoal e Encargos<br>3 - O.D.C.<br>4 - Investimentos | 1.382.512,54<br>2.504.764,76<br>286.851.811,25 |  |  |
+| Total | 1.139.123.018,93 |  | 1.139.123.018,93 |  |  |  |  |  |  |  |
+
+TOTAL POR GRUPO DE DESPESA
+
+Órgão: Ministério do Trabalho
+
+Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte
+
+| R$ 1,00 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Pessoal e | Juros e | Outras | Investimentos | Inversões | Amortização |
+| Total | Encargos | Encargos | Despesas |  | Financeiras | da Dívida |
+|  | Sociais | da Dívida | Correntes |  |  |  |
+| 1.139.123.018,93 | 277.206.702,38 | - | 408.991.798,41 | 452.924.518,14 | - | - |
+
+ANEXO - IV
 
 DEMONSTRATIVO DA RECEITA E DA DESPESA SEGUNDO AS CATEGORIAS ECONÔMICAS
 
@@ -73,6 +178,22 @@ Unidade: SENAT - Serviço Nacional de Aprendizagem do Transporte
 
 R$1,00
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Despesa</p></td></tr><tr><td><p>Especificação</p></td><td><p>Parcial</p></td><td><p>Total</p></td><td><p>Especificação</p></td><td><p>Parcial</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td></td><td></td><td><p>DESPESAS CORRENTES</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Receita de Contribuições</p></td><td><p>385.419.466,33</p></td><td></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>277.206.702,38</p></td><td></td></tr><tr><td><p>Receita Patrimonial</p></td><td><p>10.535.497,52</p></td><td></td><td><p>Juros e Encargos da Dívida Interna</p></td><td><p>-</p></td><td></td></tr><tr><td><p>Receitas de Serviços</p></td><td><p>108.665.390,30</p></td><td></td><td><p>Outras Despesas Correntes</p></td><td><p>408.991.798,41</p></td><td></td></tr><tr><td><p>Outras Receitas Correntes</p></td><td><p>597.357,90</p></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td><p></p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>T O T A L</p></td><td></td><td><p>505.217.712,05</p></td><td><p>T O T A L</p></td><td></td><td><p>686.198.500,79</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td></td><td></td><td><p>DESPESAS DE CAPITAL</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Operações de Crédito</p></td><td><p>500.000.000,00</p></td><td></td><td><p>Investimentos</p></td><td><p>452.924.518,14</p></td><td></td></tr><tr><td><p>Alienação de Bens</p><p>Saldo de Exercícios Anteriores</p></td><td><p>3.733.530,14</p><p>130.171.776,74</p></td><td></td><td><p>Amortização da Dívida</p></td><td><p>-</p></td><td></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td><p>T O T A L</p></td><td></td><td><p>633.905.306,88</p></td><td><p>T O T A L</p></td><td></td><td><p>452.924.518,14</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| Receita | Despesa |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Especificação | Parcial | Total | Especificação | Parcial | Total |
+| RECEITAS CORRENTES |  |  | DESPESAS CORRENTES |  |  |
+| Receita de Contribuições | 385.419.466,33 |  | Pessoal e Encargos Sociais | 277.206.702,38 |  |
+| Receita Patrimonial | 10.535.497,52 |  | Juros e Encargos da Dívida Interna | - |  |
+| Receitas de Serviços | 108.665.390,30 |  | Outras Despesas Correntes | 408.991.798,41 |  |
+| Outras Receitas Correntes | 597.357,90 |  |  |  |  |
+| T O T A L |  | 505.217.712,05 | T O T A L |  | 686.198.500,79 |
+| RECEITAS DE CAPITAL |  |  | DESPESAS DE CAPITAL |  |  |
+| Operações de Crédito | 500.000.000,00 |  | Investimentos | 452.924.518,14 |  |
+| Alienação de Bens<br>Saldo de Exercícios Anteriores | 3.733.530,14<br>130.171.776,74 |  | Amortização da Dívida | - |  |
+| T O T A L |  | 633.905.306,88 | T O T A L |  | 452.924.518,14 |
 
-<table><tr><td><p>Resumo</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>505.217.712,05</p></td><td><p>Despesas Correntes</p></td><td><p>686.198.500,79</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>633.905.306,88</p></td><td><p>Despesas de Capital</p></td><td><p>452.924.518,14</p></td></tr><tr><td><p></p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Total</p></td><td><p>1.139.123.018,93</p></td><td></td><td><p>Total</p></td><td><p>1.139.123.018,93</p></td></tr></table>
+| Resumo |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Receitas Correntes | 505.217.712,05 | Despesas Correntes | 686.198.500,79 |  |
+| Receitas de Capital | 633.905.306,88 | Despesas de Capital | 452.924.518,14 |  |
+| Total | 1.139.123.018,93 |  | Total | 1.139.123.018,93 |

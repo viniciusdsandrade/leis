@@ -23,7 +23,12 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material biológico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Donna Dieperink</p></td>      <td rowspan="1" colspan="1"><p>Holandesa</p></td>      <td rowspan="1" colspan="1"><p>Vrije Universiteit Amsterdam</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juliette Faucher</p></td>      <td rowspan="1" colspan="1"><p>Holandesa</p></td>      <td rowspan="1" colspan="1"><p>Vrije Universiteit Brussel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jitse Alsemgeest</p></td>      <td rowspan="1" colspan="1"><p>Holandês</p></td>      <td rowspan="1" colspan="1"><p>Vrije Universiteit Amsterdam</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fraukje Brouwer</p></td>      <td rowspan="1" colspan="1"><p>Holandesa</p></td>      <td rowspan="1" colspan="1"><p>Vrije Universiteit Amsterdam</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Donna Dieperink | Holandesa | Vrije Universiteit Amsterdam |
+| Juliette Faucher | Holandesa | Vrije Universiteit Brussel |
+| Jitse Alsemgeest | Holandês | Vrije Universiteit Amsterdam |
+| Fraukje Brouwer | Holandesa | Vrije Universiteit Amsterdam |
 
 **Art. 3º** A remessa de material científico e seu destino ficam vinculados à estrita observância das normas do Decreto nº 98.830, de 15 de janeiro de 1990, da Portaria MCT nº 55, de 14 de março de 1990, e, quando for o caso, da Lei nº 13.123, de 20 de maio de 2015, e do Decreto nº 8.772, de 11 de maio de 2016, que a regulamenta.
 

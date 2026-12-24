@@ -29,7 +29,14 @@ Nº de Vagas: 02 (duas), sendo 01 (uma) destas, preferencialmente, reservada par
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Orestes Manuel Vega Orellana</p></td>      <td rowspan="1" colspan="1"><p>9,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Jaqueline da Rosa Coelho</p></td>      <td rowspan="1" colspan="1"><p>8,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Ane Felice Frâncio de Medeiros</p></td>      <td rowspan="1" colspan="1"><p>8,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Camila Lisarb Velasquez Bastolla</p></td>      <td rowspan="1" colspan="1"><p>8,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Kennia Brum Doncato</p></td>      <td rowspan="1" colspan="1"><p>8,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Thallis Felipe Boa Ventura</p></td>      <td rowspan="1" colspan="1"><p>7,59</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Orestes Manuel Vega Orellana | 9,07 |
+| 2º | Jaqueline da Rosa Coelho | 8,98 |
+| 3º | Ane Felice Frâncio de Medeiros | 8,97 |
+| 4º | Camila Lisarb Velasquez Bastolla | 8,92 |
+| 5º | Kennia Brum Doncato | 8,55 |
+| 6º | Thallis Felipe Boa Ventura | 7,59 |
 
 Lista de candidatos com deficiência:
 

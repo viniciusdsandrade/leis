@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67200/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67200/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67200"
-sha256_texto: "bc0c48ff9b1ab18a7afb4adf4f3c8d8e550745696d9d643e7aafa190656e4b1e"
+sha256_texto: "776e31bd969c7f2aa534fa7b991e67e4f44400ffc538167b2267584117dc7267"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 13, de 13 de agosto de 2015
@@ -25,7 +25,13 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FIORAVANTE  			DE CASTILHO MOREIRA</p>  		</td>  		<td>  			<p>639.441.899-49</p>  		</td>  		<td>  			<p>10909.721431/2015-28</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>INGRID  			MIRELLA BERTO</p>  		</td>  		<td>  			<p>078.310.579-78</p>  		</td>  		<td>  			<p>10909.721189/2015-92</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LAIS  			CRISTINA CAPPELLESSO</p>  		</td>  		<td>  			<p>081.670.279-96</p>  		</td>  		<td>  			<p>10909.721806/2015-50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TATIANE  			LEMOS DE LIMA DOS SANTOS</p>  		</td>  		<td>  			<p>025.813.939-04</p>  		</td>  		<td>  			<p>10909.721085/2015-88</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THONI  			AZEVEDO LEITE   			</p>  		</td>  		<td>  			<p>093.682.019-51</p>  		</td>  		<td>  			<p>10909.721531/2015-54</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo nº |
+| --- | --- | --- |
+| FIORAVANTE DE CASTILHO MOREIRA | 639.441.899-49 | 10909.721431/2015-28 |
+| INGRID MIRELLA BERTO | 078.310.579-78 | 10909.721189/2015-92 |
+| LAIS CRISTINA CAPPELLESSO | 081.670.279-96 | 10909.721806/2015-50 |
+| TATIANE LEMOS DE LIMA DOS SANTOS | 025.813.939-04 | 10909.721085/2015-88 |
+| THONI AZEVEDO LEITE | 093.682.019-51 | 10909.721531/2015-54 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados, também deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

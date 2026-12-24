@@ -23,7 +23,12 @@ O COORDENADOR-GERAL DE GESTÃO DE PESSOAS DA SUBSECRETARIA DE ADMINISTRAÇÃO DA
 
 **Art. 1º** Designar os servidores abaixo relacionados para compor a Comissão de Seleção para atuar no processo de chamamento público, de instituições de ensino públicas e privadas, regularmente instituídas, para viabilizar a concessão de estágio obrigatório não remunerado no Ministério da Justiça e Segurança Pública (MJSP):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>SIAPE</p></td>      <td rowspan="1" colspan="1"><p>LOTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aline Carneiro de Aguiar</p></td>      <td rowspan="1" colspan="1"><p>1795038</p></td>      <td rowspan="1" colspan="1"><p>CDHO/CGGP</p></td>      <td rowspan="1" colspan="1"><p>Presidente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sandra Maria Mendes Adjafre Sindeaux</p></td>      <td rowspan="1" colspan="1"><p>1808936</p></td>      <td rowspan="1" colspan="1"><p>DICAP/CDHO/CGGP</p></td>      <td rowspan="1" colspan="1"><p>Membro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Elisenda de Araújo Dias</p></td>      <td rowspan="1" colspan="1"><p>1263333</p></td>      <td rowspan="1" colspan="1"><p>DICAP/CDHO/CGGP</p></td>      <td rowspan="1" colspan="1"><p>Membro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alexandra Lacerda Ferreira Rios</p></td>      <td rowspan="1" colspan="1"><p>1723308</p></td>      <td rowspan="1" colspan="1"><p>DILIC/COPLI/CGL</p></td>      <td rowspan="1" colspan="1"><p>Membro</p></td>     </tr>    </tbody>   </table>
+| NOME | SIAPE | LOTAÇÃO | FUNÇÃO |
+| --- | --- | --- | --- |
+| Aline Carneiro de Aguiar | 1795038 | CDHO/CGGP | Presidente |
+| Sandra Maria Mendes Adjafre Sindeaux | 1808936 | DICAP/CDHO/CGGP | Membro |
+| Maria Elisenda de Araújo Dias | 1263333 | DICAP/CDHO/CGGP | Membro |
+| Alexandra Lacerda Ferreira Rios | 1723308 | DILIC/COPLI/CGL | Membro |
 
 **Art. 2º** Revogar a PORTARIA CGGP/SAA/SE/MJSP Nº 21, de 21 de março de 2022.
 

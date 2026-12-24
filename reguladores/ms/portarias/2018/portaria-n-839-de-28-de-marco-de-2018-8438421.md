@@ -51,4 +51,8 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>Leitos de enfermaria clínica de retaguarda</p></td><td><p>Valor anual</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Novos</p></td><td><p>Qualificados</p></td><td></td></tr><tr><td><p>PE</p></td><td><p>260300</p></td><td><p>Cabrobó</p></td><td><p>2639246</p></td><td><p>Hospital Dr Arnaldo Vasconcelos de Alencar</p></td><td><p>Municipal</p></td><td><p>8</p></td><td><p>0</p></td><td><p>R$ 744.600,00</p></td></tr><tr><td><p></p></td><td><p>Total</p></td><td><p>R$ 744.600,00</p></td><td><p>-</p></td><td></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | Leitos de enfermaria clínica de retaguarda | Valor anual |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Novos | Qualificados |  |
+| PE | 260300 | Cabrobó | 2639246 | Hospital Dr Arnaldo Vasconcelos de Alencar | Municipal | 8 | 0 | R$ 744.600,00 |
+|  | Total | R$ 744.600,00 | - |  |  |  |  |  |

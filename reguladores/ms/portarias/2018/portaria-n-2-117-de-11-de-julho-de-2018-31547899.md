@@ -159,11 +159,33 @@ Insuficiência Hepática Hiperaguda relacionada à Febre Amarela (IHHFA)
 
 1\. Dados Gerais
 
-<table><tr></tr><tr><td><p>*Nome: ____________________________________________________RGCT:________________</p></td></tr><tr><td><p>*Data de nascimento: _____/_____/_____ Cartão SUS:___________________________</p></td></tr><tr><td><p>*Sexo: ( ) Feminino ( ) Masculino *Raça/Cor: ______________*ABO: _______________</p></td></tr><tr><td><p>*Serviço de Transplante Hepático: ____________________________________________________</p></td></tr><tr><td><p>*Data de Início dos sintomas: _______/_______/20______</p></td></tr><tr><td><p>*Data da solicitação da priorização: _______/_______/20______</p></td></tr><tr><td><p>*Vacinação para febre amarela? ( ) Sim (Se sim, data da última dose): ____/____/20____ ( ) Não ( ) Desconhecido</p></td></tr><tr><td><p>* Local provável de infecção (LPI): Município __________________________________UF______</p></td></tr></table>
+\*Nome: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_RGCT:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+\*Data de nascimento: \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_ Cartão SUS:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+\*Sexo: ( ) Feminino ( ) Masculino \*Raça/Cor: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\*ABO: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+\*Serviço de Transplante Hepático: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+\*Data de Início dos sintomas: \_\_\_\_\_\_\_/\_\_\_\_\_\_\_/20\_\_\_\_\_\_
+
+\*Data da solicitação da priorização: \_\_\_\_\_\_\_/\_\_\_\_\_\_\_/20\_\_\_\_\_\_
+
+\*Vacinação para febre amarela? ( ) Sim (Se sim, data da última dose): \_\_\_\_/\_\_\_\_/20\_\_\_\_ ( ) Não ( ) Desconhecido
+
+\* Local provável de infecção (LPI): Município \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_UF\_\_\_\_\_\_
 
 2\. Exames laboratoriais
 
-<table><tr></tr><tr><td><p>Exame</p></td><td><p>Maior valor apresentado</p></td><td><p>Data</p></td><td><p>Último valor apresentado</p></td><td><p>Data</p></td></tr><tr><td><p>*TGO</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>*TGP</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>*Creatinina</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>*Fator V</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>RNI</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Amônia</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>*Lipase</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Exame | Maior valor apresentado | Data | Último valor apresentado | Data |
+| --- | --- | --- | --- | --- |
+| \*TGO |  |  |  |  |
+| \*TGP |  |  |  |  |
+| \*Creatinina |  |  |  |  |
+| \*Fator V |  |  |  |  |
+| RNI |  |  |  |  |
+| Amônia |  |  |  |  |
+| \*Lipase |  |  |  |  |
 
 Orientações:
 
@@ -177,7 +199,14 @@ Se convulsões ou encefalopatia (pelo critério West Haven) Graus III ou IV, pro
 
 3\. Exames para diagnóstico etiológico
 
-<table><tr></tr><tr><td><p>Exame</p></td><td><p>Método</p></td><td><p>Solicitado</p></td></tr><tr><td></td><td></td><td><p>Data</p></td><td><p>Positivo</p></td><td><p>Negativo</p></td><td><p>Em análise</p></td></tr><tr><td><p>PCR febre amarela</p></td><td><p></p></td><td><p>____/____/20___</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IgM febre amarela</p></td><td><p></p></td><td><p>____/____/20___</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IgM hepatite A</p></td><td><p></p></td><td><p>____/____/20___</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Sorologia leptospirose</p></td><td><p></p></td><td><p>____/____/20___</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PCR /sorologia Dengue</p></td><td><p></p></td><td><p>____/____/20___</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Exame | Método | Solicitado |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | Data | Positivo | Negativo | Em análise |
+| PCR febre amarela |  | \_\_\_\_/\_\_\_\_/20\_\_\_ |  |  |  |
+| IgM febre amarela |  | \_\_\_\_/\_\_\_\_/20\_\_\_ |  |  |  |
+| IgM hepatite A |  | \_\_\_\_/\_\_\_\_/20\_\_\_ |  |  |  |
+| Sorologia leptospirose |  | \_\_\_\_/\_\_\_\_/20\_\_\_ |  |  |  |
+| PCR /sorologia Dengue |  | \_\_\_\_/\_\_\_\_/20\_\_\_ |  |  |  |
 
 Nota: Informar NR no campo método caso não tenha sido realizado.
 
@@ -235,7 +264,9 @@ Data da Sessão mais recente:\_\_\_\_\_\_\_/\_\_\_\_\_\_\_/20\_\_\_\_\_
 
 5\. Outros exames pertinentes:
 
-<table><tr></tr><tr><td><p>Exame</p></td><td><p>Resultado</p></td><td><p>Data</p></td><td><p>Observação</p></td></tr><tr><td><p>Bicarbonato</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Exame | Resultado | Data | Observação |
+| --- | --- | --- | --- |
+| Bicarbonato |  |  |  |
 
 6\. Anexar relatório médico completo (com todas as informações possíveis e cabíveis).
 
@@ -273,22 +304,83 @@ Campo com cópia: snt@saude.gov.br
 
 ## ANEXO III — ESTABELECIMENTOS DE SAÚDE HABILITADOS COM O CÓDIGO 24.30 - TRANSPLANTE DE FÍGADO - IHH POR FEBRE AMARELA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td></tr><tr><td><p>MG</p></td><td><p>Belo Horizonte</p></td><td><p>0026859</p></td><td><p>Hospital Felicio Rocho</p></td></tr><tr><td><p>MG</p></td><td><p>Belo Horizonte</p></td><td><p>0027014</p></td><td><p>Santa Casa de Belo Horizonte</p></td></tr><tr><td><p>RJ</p></td><td><p>Rio de Janeiro</p></td><td><p>7065515</p></td><td><p>Hospital São Francisco Na Providência de Deus</p></td></tr><tr><td><p>RJ</p></td><td><p>Rio de Janeiro</p></td><td><p>7185081</p></td><td><p>SES - RJ Hospital Estadual Transplante Câncer e Cir Infantil</p></td></tr><tr><td><p>SP</p></td><td><p>São Paulo</p></td><td><p>2078015</p></td><td><p>HC da FMUSP Hospital das Clínicas São Paulo</p></td></tr><tr><td><p>SP</p></td><td><p>Campinas</p></td><td><p>2079798</p></td><td><p>Hospital das Clínicas da UNICAMP</p></td></tr><tr><td><p>SP</p></td><td><p>Sao José do Rio Preto</p></td><td><p>2077396</p></td><td><p>Hospital de Base de Sao José do Rio Preto</p></td></tr><tr><td><p>SP</p></td><td><p>São Paulo</p></td><td><p>2058391</p></td><td><p>Hospital Israelita Albert Einstein</p></td></tr><tr><td><p>SP</p></td><td><p>Ribeirão Preto</p></td><td><p>2082187</p></td><td><p>Hospital das Clínicas FAEPA Ribeirão Preto</p></td></tr></table>
+| UF | Município | CNES | Estabelecimento |
+| --- | --- | --- | --- |
+| MG | Belo Horizonte | 0026859 | Hospital Felicio Rocho |
+| MG | Belo Horizonte | 0027014 | Santa Casa de Belo Horizonte |
+| RJ | Rio de Janeiro | 7065515 | Hospital São Francisco Na Providência de Deus |
+| RJ | Rio de Janeiro | 7185081 | SES - RJ Hospital Estadual Transplante Câncer e Cir Infantil |
+| SP | São Paulo | 2078015 | HC da FMUSP Hospital das Clínicas São Paulo |
+| SP | Campinas | 2079798 | Hospital das Clínicas da UNICAMP |
+| SP | Sao José do Rio Preto | 2077396 | Hospital de Base de Sao José do Rio Preto |
+| SP | São Paulo | 2058391 | Hospital Israelita Albert Einstein |
+| SP | Ribeirão Preto | 2082187 | Hospital das Clínicas FAEPA Ribeirão Preto |
 
 \* A habilitação terá validade de 01 ano, a partir da data de publicação desta Portaria
 
 ## ANEXO IV — INCLUSÃO NA TABELA DE HABILITAÇÕES DO CADASTRO NACIONAL DE ESTABELECIMENTOS DE SAÚDE - CNES
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>24.30</p></td><td><p>TRANSPLANTE DE FÍGADO - IHH POR FEBRE AMARELA</p></td></tr></table>
+| CÓDIGO | DESCRIÇÃO |
+| --- | --- |
+| 24.30 | TRANSPLANTE DE FÍGADO - IHH POR FEBRE AMARELA |
 
 ## ANEXO V — INCLUSÃO NA TABELA DE PROCEDIMENTOS, MEDICAMENTOS, ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS DO SUS
 
 GRUPO 05 - TRANSPLANTES DE ÓRGÃOS, TECIDOS E CÉLULAS, SUBGRUPO 05 - TRANSPLANTES DE ÓRGÃOS, TECIDOS E CÉLULAS, FORMA DE ORGANIZAÇÃO 02 - TRANSPLANTES DE ÓRGÃOS
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>05.05.02.013-0 Transplante de Fígado em Febre Amarela</p></td></tr><tr><td><p>Descrição:</p></td><td><p>Consiste na substituição cirúrgica do fígado de receptor selecionado pela lista única de receptores, com diagnóstico de Insuficiência Hepática Hiperaguda por Febre Amarela (IHHFA), por fígado de doador falecido. Os valores incluem todos os procedimentos hospitalares e ambulatoriais. Excludente com o procedimento 05.05.02.005-0 - Transplante de fígado (órgão de doador falecido).</p></td></tr><tr><td><p>Modalidade de Atendimento:</p></td><td><p>02-Hospitalar</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>Alta Complexidade</p></td></tr><tr><td><p>Financiamento:</p></td><td><p>04 - Fundo de Ações Estratégicas e Compensações (FAEC)</p></td></tr><tr><td><p>Sub-Tipo de Financiamento:</p></td><td><p>Transplantes de órgãos, tecidos e células</p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>03-AIH (Proc. Principal)</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Média de Permanência:</p></td><td><p>15</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>1</p></td></tr><tr><td><p>Idade Mínima:</p></td><td><p>0 mês</p></td></tr><tr><td><p>Idade Máxima:</p></td><td><p>90 anos</p></td></tr><tr><td><p>Atributos Complementares:</p></td><td><p>001- Inclui valor da anestesia, 009 - Exige CNS</p></td></tr><tr><td><p>Serviço Ambulatorial:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Total Ambulatorial:</p></td><td><p>R$ 0,0</p></td></tr><tr><td><p>Serviço Hospitalar:</p></td><td><p>R$ 188.133,22</p></td></tr><tr><td><p>Serviço Profissional:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Total Hospitalar:</p></td><td><p>R$ 188.133,22</p></td></tr><tr><td><p>CID:</p></td><td><p>K72.9</p></td></tr><tr><td><p>CBO:</p></td><td><p>2252-03, 2252-20 2252-25 2252-30.</p></td></tr><tr><td><p>Leito:</p></td><td><p>01 cirúrgico 07 pediátrico</p></td></tr><tr><td><p>Habilitação:</p></td><td><p>24.09 e 24.30</p></td></tr><tr><td><p>Renases:</p></td><td><p>144 transplantes</p></td></tr></table>
+| Procedimento: | 05.05.02.013-0 Transplante de Fígado em Febre Amarela |
+| --- | --- |
+| Descrição: | Consiste na substituição cirúrgica do fígado de receptor selecionado pela lista única de receptores, com diagnóstico de Insuficiência Hepática Hiperaguda por Febre Amarela (IHHFA), por fígado de doador falecido. Os valores incluem todos os procedimentos hospitalares e ambulatoriais. Excludente com o procedimento 05.05.02.005-0 - Transplante de fígado (órgão de doador falecido). |
+| Modalidade de Atendimento: | 02-Hospitalar |
+| Complexidade: | Alta Complexidade |
+| Financiamento: | 04 - Fundo de Ações Estratégicas e Compensações (FAEC) |
+| Sub-Tipo de Financiamento: | Transplantes de órgãos, tecidos e células |
+| Instrumento de Registro: | 03-AIH (Proc. Principal) |
+| Sexo: | Ambos |
+| Média de Permanência: | 15 |
+| Quantidade Máxima: | 1 |
+| Idade Mínima: | 0 mês |
+| Idade Máxima: | 90 anos |
+| Atributos Complementares: | 001- Inclui valor da anestesia, 009 - Exige CNS |
+| Serviço Ambulatorial: | R$ 0,00 |
+| Total Ambulatorial: | R$ 0,0 |
+| Serviço Hospitalar: | R$ 188.133,22 |
+| Serviço Profissional: | R$ 0,00 |
+| Total Hospitalar: | R$ 188.133,22 |
+| CID: | K72.9 |
+| CBO: | 2252-03, 2252-20 2252-25 2252-30. |
+| Leito: | 01 cirúrgico 07 pediátrico |
+| Habilitação: | 24.09 e 24.30 |
+| Renases: | 144 transplantes |
 
 ## ANEXO VI — INCLUSÃO NA TABELA DE PROCEDIMENTOS, MEDICAMENTOS, ÓRTESES, PRÓTESES E MATERIAIS ESPECIAIS DO SUS
 
 GRUPO 05 - TRANSPLANTES DE ÓRGÃOS, TECIDOS E CÉLULAS, SUBGRUPO 05 - TRANSPLANTES DE ÓRGÃOS, TECIDOS E CÉLULAS, FORMA DE ORGANIZAÇÃO 02 - TRANSPLANTES DE ÓRGÃOS
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>05.06.02.012-6 Tratamento de Intercorrência Pós-Transplante de Fígado em Febre Amarela - Pós-Transplante Crítico</p></td></tr><tr><td><p>Descrição</p></td><td><p>Tratamento clínico de paciente internado por complicação relacionada ao Transplante de Fígado em Febre Amarela que demande tempo prolongado de internação na vigência de complicações. O valor deste procedimento não inclui diária de UTI nem medicação antifúngica e antiviral. Excludente com o procedimento com o procedimento 05.06.02.009-6 - Tratamento de intercorrência pós-transplante de fígado - pós-transplante crítico.</p></td></tr><tr><td><p>Grupo:</p></td><td><p>05 - Transplantes de órgãos, tecidos e células</p></td></tr><tr><td><p>Sub-Grupo:</p></td><td><p>06 - Acompanhamento e intercorrências no pré e pós-transplante</p></td></tr><tr><td><p>Forma de Organização:</p></td><td><p>02 - Intercorrência pós-transplante</p></td></tr><tr><td><p>Modalidade de Atendimento:</p></td><td><p>02-Hospitalar</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>Alta Complexidade</p></td></tr><tr><td><p>Financiamento:</p></td><td><p>04-Fundo de Ações Estratégicas e Compensações (FAEC)</p></td></tr><tr><td><p>Sub-Tipo de Financiamento:</p></td><td><p>Transplantes de órgãos, tecidos e células</p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>03-AIH (Proc. Principal)</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>30</p></td></tr><tr><td><p>Idade Mínima:</p></td><td><p>0 mês</p></td></tr><tr><td><p>Idade Máxima:</p></td><td><p>90 anos</p></td></tr><tr><td><p>Pontos:</p></td><td><p>200</p></td></tr><tr><td><p>Atributos Complementares:</p></td><td><p>007-Permanência por dia; 004-Admite permanência a maior.</p></td></tr><tr><td><p>Serviço Ambulatorial:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Total Ambulatorial:</p></td><td><p>R$ 0,0</p></td></tr><tr><td><p>Serviço Hospitalar:</p></td><td><p>R$ 267,67</p></td></tr><tr><td><p>Serviço Profissional:</p></td><td><p>R$ 114,77</p></td></tr><tr><td><p>Total Hospitalar:</p></td><td><p>R$ 382,44</p></td></tr><tr><td><p>CID:</p></td><td><p>I26.0, I61.9, I77.2, K25.0, K92.2, T86.4, A41.0, A41.5, A41.8, A41.9, B17.1, B25.8, R56.0, R56.8, G05,0, G05.1, G05.2, G05.8, Z94.4.</p></td></tr><tr><td><p>CBO:</p></td><td><p>2251-03 2251-12 2251-20 2251-21 2251-24 2251-25 2251-50 2251-65 2251-85 2252-20</p></td></tr><tr><td><p>Leito:</p></td><td><p>01 cirúrgico 03 Clínico 07 pediátrico</p></td></tr><tr><td><p>Habilitação:</p></td><td><p>24.09 e 24.30</p></td></tr><tr><td><p>Renases:</p></td><td><p>048 Acompanhamento e Tratamento de Doenças ou Condições Clínicas Crônicas</p></td></tr></table>
+| Procedimento: | 05.06.02.012-6 Tratamento de Intercorrência Pós-Transplante de Fígado em Febre Amarela - Pós-Transplante Crítico |
+| --- | --- |
+| Descrição | Tratamento clínico de paciente internado por complicação relacionada ao Transplante de Fígado em Febre Amarela que demande tempo prolongado de internação na vigência de complicações. O valor deste procedimento não inclui diária de UTI nem medicação antifúngica e antiviral. Excludente com o procedimento com o procedimento 05.06.02.009-6 - Tratamento de intercorrência pós-transplante de fígado - pós-transplante crítico. |
+| Grupo: | 05 - Transplantes de órgãos, tecidos e células |
+| Sub-Grupo: | 06 - Acompanhamento e intercorrências no pré e pós-transplante |
+| Forma de Organização: | 02 - Intercorrência pós-transplante |
+| Modalidade de Atendimento: | 02-Hospitalar |
+| Complexidade: | Alta Complexidade |
+| Financiamento: | 04-Fundo de Ações Estratégicas e Compensações (FAEC) |
+| Sub-Tipo de Financiamento: | Transplantes de órgãos, tecidos e células |
+| Instrumento de Registro: | 03-AIH (Proc. Principal) |
+| Sexo: | Ambos |
+| Quantidade Máxima: | 30 |
+| Idade Mínima: | 0 mês |
+| Idade Máxima: | 90 anos |
+| Pontos: | 200 |
+| Atributos Complementares: | 007-Permanência por dia; 004-Admite permanência a maior. |
+| Serviço Ambulatorial: | R$ 0,00 |
+| Total Ambulatorial: | R$ 0,0 |
+| Serviço Hospitalar: | R$ 267,67 |
+| Serviço Profissional: | R$ 114,77 |
+| Total Hospitalar: | R$ 382,44 |
+| CID: | I26.0, I61.9, I77.2, K25.0, K92.2, T86.4, A41.0, A41.5, A41.8, A41.9, B17.1, B25.8, R56.0, R56.8, G05,0, G05.1, G05.2, G05.8, Z94.4. |
+| CBO: | 2251-03 2251-12 2251-20 2251-21 2251-24 2251-25 2251-50 2251-65 2251-85 2252-20 |
+| Leito: | 01 cirúrgico 03 Clínico 07 pediátrico |
+| Habilitação: | 24.09 e 24.30 |
+| Renases: | 048 Acompanhamento e Tratamento de Doenças ou Condições Clínicas Crônicas |

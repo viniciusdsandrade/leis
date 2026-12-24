@@ -29,4 +29,6 @@ MAYRA ISABEL CORREIA PINHEIRO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.10918/2018-25</p></td><td><p>DELMA DE SOUZA MORAES</p></td><td><p>1501613</p></td><td><p>PA</p></td><td><p>VISEU</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.10918/2018-25 | DELMA DE SOUZA MORAES | 1501613 | PA | VISEU |

@@ -217,7 +217,22 @@ V - Agência Nacional de Águas - ANA.
 
 FORMULÁRIO DE APRESENTAÇÃO DE PROPOSTA DE PROJETO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>MINISTÉRIO DO DESENVOLVIMENTO REGIONAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NÚCLEO DE SEGURANÇA HÍDRICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Local, data.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Título do Projeto:</p> 			</td> 			<td> 			<p>Frase objetiva e esclarecedora sobre a proposta.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Unidade Administrativa proponente:</p> 			</td> 			<td> 			<p>Nome da instituição componente do NSH.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Responsável:</p> 			</td> 			<td> 			<p>Nome da pessoa que elaborou a proposta.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Descrição do Projeto:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Explicar de forma breve a ideia do projeto, para que os Membros do NSH entendam e possam avaliar a proposta.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Sugere-se a apresentação de justificativa e objetivo, forma de trabalho, tempo estimado de desenvolvimento, recursos envolvidos.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado(s):</p> 			</td> 			<td> 			<p>Benefícios esperados.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Meta(s):</p> 			</td> 			<td> 			<p>Uma ou mais metas com suas unidades de medida.</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Podem ser inseridas metas intermediárias, desde que identificadas.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Territorialização:</p> 			</td> 			<td> 			<p>Indicar se o projeto será aplicado a uma área específica, ou se terá recortes regionais.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Líder indicado:</p> 			</td> 			<td> 			<p>Nome de um Membro do NSH. (Nome/Unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Unidades Administrativas participantes e atores (parceiros) indicados para o grupo de trabalho:</p> 			</td> 			<td> 			<p>1. (Nome/Unidade)</p>  			<p>2. ...</p> 			</td> 		</tr> 	</tbody> </table>
+| MINISTÉRIO DO DESENVOLVIMENTO REGIONAL |  |
+| --- | --- |
+| NÚCLEO DE SEGURANÇA HÍDRICA |  |
+| Local, data. |  |
+| Título do Projeto: | Frase objetiva e esclarecedora sobre a proposta. |
+| Unidade Administrativa proponente: | Nome da instituição componente do NSH. |
+| Responsável: | Nome da pessoa que elaborou a proposta. |
+| Descrição do Projeto: |  |
+| Explicar de forma breve a ideia do projeto, para que os Membros do NSH entendam e possam avaliar a proposta. |  |
+| Sugere-se a apresentação de justificativa e objetivo, forma de trabalho, tempo estimado de desenvolvimento, recursos envolvidos. |  |
+| Resultado(s): | Benefícios esperados. |
+| Meta(s): | Uma ou mais metas com suas unidades de medida. |
+|  | Podem ser inseridas metas intermediárias, desde que identificadas. |
+| Territorialização: | Indicar se o projeto será aplicado a uma área específica, ou se terá recortes regionais. |
+| Líder indicado: | Nome de um Membro do NSH. (Nome/Unidade) |
+| Unidades Administrativas participantes e atores (parceiros) indicados para o grupo de trabalho: | 1. (Nome/Unidade)<br>2. ... |
 
 Limite: 2 páginas.
 
@@ -225,6 +240,21 @@ Limite: 2 páginas.
 
 MODELO DE RELATÓRIO DE CONCLUSÃO DE PROJETO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>MINISTÉRIO DO DESENVOLVIMENTO REGIONAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NÚCLEO DE SEGURANÇA HÍDRICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Local, data.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Título do Projeto:</p> 			</td> 			<td> 			<p>Manter o título original.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Unidade Administrativa proponente:</p> 			</td> 			<td> 			<p>Nome da instituição componente do NSH.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Responsável:</p> 			</td> 			<td> 			<p>Nome da pessoa que elaborou o relatório.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultados:</p> 			</td> 			<td> 			<p>Benefícios</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Meta:</p> 			</td> 			<td> 			<p>Quais metas foram alcançadas ou não?</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Territorialização:</p> 			</td> 			<td> 			<p>Indicar se o projeto foi aplicado a uma área específica, ou se teve recortes regionais.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Líder:</p> 			</td> 			<td> 			<p>Quem foi o líder do projeto? (Nome/Unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Equipe que participou do grupo de trabalho:</p> 			</td> 			<td> 			<p>1. Nome/Unidade</p>  			<p>2. ...</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Relato:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Relatar o trabalho desenvolvido, os objetivos alcançados, ou não, e as conclusões obtidas.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Relatar êxitos e dificuldades.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Sugere-se o relato sobre a forma de trabalho implementada, o tempo aplicado no desenvolvimento, os recursos despendidos.</p> 			</td> 		</tr> 	</tbody> </table>
+| MINISTÉRIO DO DESENVOLVIMENTO REGIONAL |  |
+| --- | --- |
+| NÚCLEO DE SEGURANÇA HÍDRICA |  |
+| Local, data. |  |
+| Título do Projeto: | Manter o título original. |
+| Unidade Administrativa proponente: | Nome da instituição componente do NSH. |
+| Responsável: | Nome da pessoa que elaborou o relatório. |
+| Resultados: | Benefícios |
+| Meta: | Quais metas foram alcançadas ou não? |
+| Territorialização: | Indicar se o projeto foi aplicado a uma área específica, ou se teve recortes regionais. |
+| Líder: | Quem foi o líder do projeto? (Nome/Unidade) |
+| Equipe que participou do grupo de trabalho: | 1. Nome/Unidade<br>2. ... |
+| Relato: |  |
+| Relatar o trabalho desenvolvido, os objetivos alcançados, ou não, e as conclusões obtidas. |  |
+| Relatar êxitos e dificuldades. |  |
+| Sugere-se o relato sobre a forma de trabalho implementada, o tempo aplicado no desenvolvimento, os recursos despendidos. |  |
 
 Limite: 4 páginas.

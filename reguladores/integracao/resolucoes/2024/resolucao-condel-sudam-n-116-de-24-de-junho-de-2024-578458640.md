@@ -47,7 +47,15 @@ Os limites de financiamento a serem observados nas operações de investimento c
 
 Quadro 3 - LIMITE FINANCIÁVEL NAS OPERAÇÕES DE INVESTIMENTO (1):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Porte do Beneficiário</p></td>      <td rowspan="1" colspan="3"><p>Prioridades Espaciais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Baixa Renda e Média Renda, Operações Florestais (2) Operaçoes de C, T &amp; I (3)</p></td>      <td rowspan="1" colspan="1"><p>Faixa de Fronteira</p></td>      <td rowspan="1" colspan="1"><p>Alta Renda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mini/Micro/Pequeno</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pequeno/Médio</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>90%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Médio I</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>95%</p></td>      <td rowspan="1" colspan="1"><p>85%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Médio II/Grande</p></td>      <td rowspan="1" colspan="1"><p>95%</p></td>      <td rowspan="1" colspan="1"><p>90%</p></td>      <td rowspan="1" colspan="1"><p>70%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Porte do Beneficiário</td><td colspan="3">Prioridades Espaciais</td></tr>
+<tr><td></td><td>Baixa Renda e Média Renda, Operações Florestais (2) Operaçoes de C, T &amp; I (3)</td><td>Faixa de Fronteira</td><td>Alta Renda</td></tr>
+<tr><td>Mini/Micro/Pequeno</td><td>100%</td><td>100%</td><td>100%</td></tr>
+<tr><td>Pequeno/Médio</td><td>100%</td><td>100%</td><td>90%</td></tr>
+<tr><td>Médio I</td><td>100%</td><td>95%</td><td>85%</td></tr>
+<tr><td>Médio II/Grande</td><td>95%</td><td>90%</td><td>70%</td></tr>
+</table>
 
 (1) Conforme critérios definidos pela Lei n. 14.227, de 20 de outubro de 2021.
 

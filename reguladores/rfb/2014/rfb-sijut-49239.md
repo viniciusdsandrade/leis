@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49239/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49239/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49239"
-sha256_texto: "15ad3d2b9dd11774bbb4fd7a3aedee3115238388d765026a3a0969fc4aae3f0a"
+sha256_texto: "c7423abcc2aa4f103c398d33202b52f54e5dae03cc6c6ec219a84beea7135712"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 8, de 14 de janeiro de 2014
@@ -25,6 +25,8 @@ DANIEL DE SOUZA TRIGUEIRO, Chefe Substituto da Seção de Programação, Avalia�
 
 1\. Autorizar o fornecimento de 40.176(quarenta mil, cento e setenta e seis) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidade </p>    </td>   </tr>   <tr>    <td>    <p>TEACHERS CLAN</p>    </td>    <td>    <p>Caixas de 12 garrafas de    1.000 ml, 40 GL, idade 3 anos</p>    </td>    <td>    <p>40.176</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| TEACHERS CLAN | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos | 40.176 |
 
 DANIEL DE SOUZA TRIGUEIRO

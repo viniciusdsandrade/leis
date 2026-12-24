@@ -25,7 +25,10 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art. 1º** Ficam acrescidos ao Anexo Único do Ato COTEPE/ICMS 50/13, de 21 de novembro 2013, as seguintes pessoas beneficiadas:
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>CONTINENTAL REIFEN DEUTSCHLAND GMBH</p> </td> <td> <p>19.941.040/0001-66</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>HELLENIC FOOTBALL FEDERATION</p> </td> <td> <p>20.009.779/0001-13</p> </td> </tr></tbody></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 34 | CONTINENTAL REIFEN DEUTSCHLAND GMBH | 19.941.040/0001-66 |
+| 35 | HELLENIC FOOTBALL FEDERATION | 20.009.779/0001-13 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

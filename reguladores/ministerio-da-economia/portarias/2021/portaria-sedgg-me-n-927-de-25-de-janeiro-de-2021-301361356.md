@@ -41,4 +41,12 @@ CAIO MARIO PAES DE ANDRADE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente Censitário Municipal (ACM)</p></td>      <td rowspan="1" colspan="1"><p>5.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente Censitário Supervisor (ACS)</p></td>      <td rowspan="1" colspan="1"><p>18.420</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente Censitário de Pesquisas por Telefone</p></td>      <td rowspan="1" colspan="1"><p>180</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisor Censitário de Pesquisas e Codificação</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recenseador</p></td>      <td rowspan="1" colspan="1"><p>183.100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Codificador Censitário</p></td>      <td rowspan="1" colspan="1"><p>120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>207.332</p></td>     </tr>    </tbody>   </table>
+| Função | Quantidade |
+| --- | --- |
+| Agente Censitário Municipal (ACM) | 5.500 |
+| Agente Censitário Supervisor (ACS) | 18.420 |
+| Agente Censitário de Pesquisas por Telefone | 180 |
+| Supervisor Censitário de Pesquisas e Codificação | 12 |
+| Recenseador | 183.100 |
+| Codificador Censitário | 120 |
+| Total | 207.332 |

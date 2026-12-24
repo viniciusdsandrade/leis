@@ -29,7 +29,9 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0121-18</p> </td> <td> <p>254.131.407.110</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0121-18 | 254.131.407.110 |
 
 ”.
 

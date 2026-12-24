@@ -25,11 +25,15 @@ CONSIDERANDO a cláusula 13.3 do Edital Funarte Rede das Artes - Bolsa Funarte d
 
 **Art. 1º** - Desclassificar o proponente da Região Nordeste abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ID</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>CONCORRENTE</p></td>      <td rowspan="1" colspan="1"><p>ORIGEM</p></td>      <td rowspan="1" colspan="1"><p>DESTINO</p></td>      <td rowspan="1" colspan="1"><p>MÓDULO FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>RESERVA DE RECURSOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>292650</p></td>      <td rowspan="1" colspan="1"><p>Campo de Passagem - Movimento Ondulatório</p></td>      <td rowspan="1" colspan="1"><p>Matheus Dias Aguiar</p></td>      <td rowspan="1" colspan="1"><p>Matheus Dias Aguiar</p></td>      <td rowspan="1" colspan="1"><p>Fortaleza - CE</p></td>      <td rowspan="1" colspan="1"><p>Recife - PE e Salvador - BA</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>Ampla concorrência</p></td>     </tr>    </tbody>   </table>
+| ID | PROPOSTA | PROPONENTE | CONCORRENTE | ORIGEM | DESTINO | MÓDULO FINANCEIRO | RESERVA DE RECURSOS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 292650 | Campo de Passagem - Movimento Ondulatório | Matheus Dias Aguiar | Matheus Dias Aguiar | Fortaleza - CE | Recife - PE e Salvador - BA | A | Ampla concorrência |
 
 **Art. 2º** - Convocar o suplente da Região Nordeste abaixo, que deverá seguir o item 13 do referido edital:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ID</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>CONCORRENTE</p></td>      <td rowspan="1" colspan="1"><p>ORIGEM</p></td>      <td rowspan="1" colspan="1"><p>DESTINO</p></td>      <td rowspan="1" colspan="1"><p>MÓDULO FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>RESERVA DE RECURSOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>292341</p></td>      <td rowspan="1" colspan="1"><p>Inventário Verde da Boa Esperança</p></td>      <td rowspan="1" colspan="1"><p>Maurício Soares Gomes de Oliveira 67139540306</p></td>      <td rowspan="1" colspan="1"><p>Maurício Soares Gomes de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Teresina - PI</p></td>      <td rowspan="1" colspan="1"><p>Recife - PE</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>Ampla concorrência</p></td>     </tr>    </tbody>   </table>
+| ID | PROPOSTA | PROPONENTE | CONCORRENTE | ORIGEM | DESTINO | MÓDULO FINANCEIRO | RESERVA DE RECURSOS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 292341 | Inventário Verde da Boa Esperança | Maurício Soares Gomes de Oliveira 67139540306 | Maurício Soares Gomes de Oliveira | Teresina - PI | Recife - PE | A | Ampla concorrência |
 
 Art 3º - Essa portaria entra em vigor na data da sua publicação.
 

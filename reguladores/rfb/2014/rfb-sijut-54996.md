@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54996/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54996/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54996"
-sha256_texto: "52583c40275ae70f9fc1ee405e69916c64de65cc105bd8a18aca624ddc982b20"
+sha256_texto: "d415822097839d1c70a7119aef9257026b578b02f57c79e60b29b607407fb592"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CPS nº 17, de 8 de agosto de 2014
@@ -25,7 +25,10 @@ A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DELEGACIA DA REC
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência de parcelas, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de , conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.543.296/0001-50</p>  		</td>  		<td>  			<p>SAPORITE  			ITALIAN FAST FOOD COM.DE ALIMENTOS LTDA - ME</p>  		</td>  		<td>  			<p>10830.724208/2014-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.481.619/0001-12</p>  		</td>  		<td>  			<p>ODONTODHAN  			OPERADORA ODONTOLOGICA LTDA - ME</p>  		</td>  		<td>  			<p>10830.724187/2014-25</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME | PROCESSO |
+| --- | --- | --- |
+| 01.543.296/0001-50 | SAPORITE ITALIAN FAST FOOD COM.DE ALIMENTOS LTDA - ME | 10830.724208/2014-11 |
+| 62.481.619/0001-12 | ODONTODHAN OPERADORA ODONTOLOGICA LTDA - ME | 10830.724187/2014-25 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -23,7 +23,18 @@ A REITORA DA UNIVERSIDADE FEDERAL DO RECÔNCAVO DA BAHIA - UFRB, no uso de suas 
 
 Incluir a tabela relativa à homologação de candidatos classificados para o cargo de Técnico em Tecnologia da Informação - Candidatos Negros, de acordo com o que segue abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>204 - TÉCNICO EM TECNOLOGIA DA INFORMAÇÃO CANDIDATOS NEGROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>WILAMIS MICAEL DE ARAUJO AVIZ</p></td>      <td rowspan="1" colspan="1"><p>8620000124</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLAUDSTON DA SILVA ALVES BRITO</p></td>      <td rowspan="1" colspan="1"><p>8620005240</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIOGO SANTOS DE JESUS</p></td>      <td rowspan="1" colspan="1"><p>8620030513</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FABIO DA SILVA NEVES</p></td>      <td rowspan="1" colspan="1"><p>8620031892</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JAN CARLOS GOMES DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8620037778</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALAN FADIGAS DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8620038658</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JEOVÁ COSME DE JESUS PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>8620035253</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">204 - TÉCNICO EM TECNOLOGIA DA INFORMAÇÃO CANDIDATOS NEGROS</td></tr>
+<tr><td>NOME</td><td>INSCRIÇÃO</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td>WILAMIS MICAEL DE ARAUJO AVIZ</td><td>8620000124</td><td>1</td></tr>
+<tr><td>CLAUDSTON DA SILVA ALVES BRITO</td><td>8620005240</td><td>2</td></tr>
+<tr><td>DIOGO SANTOS DE JESUS</td><td>8620030513</td><td>3</td></tr>
+<tr><td>FABIO DA SILVA NEVES</td><td>8620031892</td><td>4</td></tr>
+<tr><td>JAN CARLOS GOMES DOS SANTOS</td><td>8620037778</td><td>5</td></tr>
+<tr><td>ALAN FADIGAS DOS SANTOS</td><td>8620038658</td><td>6</td></tr>
+<tr><td>JEOVÁ COSME DE JESUS PINHEIRO</td><td>8620035253</td><td>7</td></tr>
+</table>
 
 **Art. 2º** Permanecem inalteradas todas as demais disposições contidas na Portaria nº 01, de 02 de janeiro de 2024.
 

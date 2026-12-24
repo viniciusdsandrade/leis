@@ -27,7 +27,8 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 “
 
-<table><tbody><tr><td> <p>18</p> </td> <td> <p>FCA FIAT CHRYSLER AUTOMÓVEIS BRASIL LTDA.</p> </td> <td> <p>Avenida do Contorno nº 3481, Betim - MG</p> </td> <td> <p>Inscrição Estadual: 067.123.354.0032</p> </td> <td> <p>CNPJ: 16.01.716/0001-56</p> </td> <td> <p>Cor dos “paletes” e “contentores”:</p> <p>Azul, Cinza, Laranja, Preta e Prata</p> <p> </p> </td> <td> <p>Marca Distintiva:</p> <p>FIAT, FIASA e FCA</p> </td> </tr></tbody></table>
+| 18 | FCA FIAT CHRYSLER AUTOMÓVEIS BRASIL LTDA. | Avenida do Contorno nº 3481, Betim - MG | Inscrição Estadual: 067.123.354.0032 | CNPJ: 16.01.716/0001-56 | Cor dos “paletes” e “contentores”:<br>Azul, Cinza, Laranja, Preta e Prata | Marca Distintiva:<br>FIAT, FIASA e FCA |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ”.
 

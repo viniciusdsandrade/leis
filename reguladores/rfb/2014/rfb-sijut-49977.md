@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49977/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49977/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49977"
-sha256_texto: "72dd4a912e51c2977b8ab764d5c35ac46a378e9c336dde7e61d8f1c0b352523c"
+sha256_texto: "913b6338d65194a3a9a475cfcb243827b172ba828b2db314526941fa0a7193b9"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 25, de 10 de fevereiro de 2014
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em vista a 
 
 Parágrafo Único. A exclusão de que trata este artigo produzirá efeitos a partir do mês seguinte à ciência deste ato, de acordo com § 2º, art. 5º da Lei 9964/2000.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DE EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>50.386.838/0001-33</p>    </td>    <td>    <p>FAZENDAS REUNIDAS SANTA MARIA LTDA - EPP</p>    </td>    <td>    <p>19651.720.007/2014-19</p>    </td>    <td>    <p>Parágrafo Único</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 50.386.838/0001-33 | FAZENDAS REUNIDAS SANTA MARIA LTDA - EPP | 19651.720.007/2014-19 | Parágrafo Único |
 
 **Art. 2º** É facultado ao sujeito passivo, no prazo de 15 (quinze) dias, contados da data da publicação desta portaria, apresentar recurso administrativo dirigido ao Delegado da Receita Federal do Brasil em Ribeirão Preto, na Av. Doutor Francisco Junqueira, 2625, Jardim Macedo, Ribeirão Preto/SP.
 

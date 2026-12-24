@@ -21,6 +21,18 @@ PORTARIA Nº 3.786, DE 26 DE DEZEMBRO DE 2019
 
 ANEXO (\*)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td><td><p>Estabelecimento</p></td><td><p>Nº da proposta SAIPS</p></td><td><p>Valor (Parcela única)</p></td></tr><tr><td><p>MG</p></td><td><p>Peçanha</p></td><td><p>314860</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>113634</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>Viçosa</p></td><td><p>317130</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>84634</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>Barra do Piraí</p></td><td><p>330030</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>102050</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>Porto Real</p></td><td><p>330411</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>102431</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Jaú</p></td><td><p>352530</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>100227</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Jaú</p></td><td><p>352530</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>114534</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Marília</p></td><td><p>352900</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>40713</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Santos</p></td><td><p>354850</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>3980</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Guaratinguetá</p></td><td><p>351840</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>111815</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Jaú</p></td><td><p>352530</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>114555</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>São Carlos</p></td><td><p>354890</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>111328</p></td><td><p>R$ 20.000,00</p></td></tr></table>
+| UF | Município | IBGE | Gestão | Estabelecimento | Nº da proposta SAIPS | Valor (Parcela única) |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | Peçanha | 314860 | Municipal | SRT II | 113634 | R$ 20.000,00 |
+| MG | Viçosa | 317130 | Municipal | SRT II | 84634 | R$ 20.000,00 |
+| RJ | Barra do Piraí | 330030 | Municipal | SRT II | 102050 | R$ 20.000,00 |
+| RJ | Porto Real | 330411 | Municipal | SRT II | 102431 | R$ 20.000,00 |
+| SP | Jaú | 352530 | Municipal | SRT II | 100227 | R$ 20.000,00 |
+| SP | Jaú | 352530 | Municipal | SRT II | 114534 | R$ 20.000,00 |
+| SP | Marília | 352900 | Municipal | SRT II | 40713 | R$ 20.000,00 |
+| SP | Santos | 354850 | Municipal | SRT II | 3980 | R$ 20.000,00 |
+| SP | Guaratinguetá | 351840 | Municipal | SRT II | 111815 | R$ 20.000,00 |
+| SP | Jaú | 352530 | Municipal | SRT II | 114555 | R$ 20.000,00 |
+| SP | São Carlos | 354890 | Municipal | SRT II | 111328 | R$ 20.000,00 |
 
 Republicado por ter saído no Diário Oficial da União nº 250, de 27 de dezembro de 2019, Seção 1, página 56, com incorreções no original.

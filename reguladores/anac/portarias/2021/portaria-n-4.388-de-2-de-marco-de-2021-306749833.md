@@ -21,7 +21,9 @@ O SUPERINTENDENTE DE INFRAESTRUTURA AEROPORTUÁRIA SUBSTITUTO, no uso da atribui
 
 **Art. 1º** Alterar o Anexo da Portaria nº 908/SIA, de 13 de abril de 2016, que define as aeronaves críticas e as respectivas frequências semanais de operação para aeródromos civis públicos brasileiros, para excluir o Aeroporto Presidente João Batista Figueiredo (Código OACI atual: SBSI; anteriormente designado SWSI), localizado em Sinop (MT), com as seguintes informações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Aeronave crítica</p></td>      <td rowspan="1" colspan="1"><p>Tipo de aproximação</p></td>      <td rowspan="1" colspan="1"><p>Frequência semanal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SWSI</p></td>      <td rowspan="1" colspan="1"><p>Presidente João Batista Figueiredo</p></td>      <td rowspan="1" colspan="1"><p>Sinop</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>4C</p></td>      <td rowspan="1" colspan="1"><p>NINST</p></td>      <td rowspan="1" colspan="1"><p>52</p></td>     </tr>    </tbody>   </table>
+| Código | Nome | Município | UF | Aeronave crítica | Tipo de aproximação | Frequência semanal |
+| --- | --- | --- | --- | --- | --- | --- |
+| SWSI | Presidente João Batista Figueiredo | Sinop | MT | 4C | NINST | 52 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

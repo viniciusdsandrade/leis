@@ -37,7 +37,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 20 SP 06</p></td></tr><tr><td rowspan="1" colspan="1"><p>XIII - membro: Gilberto Yoshinobu Nakama, ortopedista e traumatologista, CRM 104857.</p></td></tr></table>
+Nº do SNT: 1 12 20 SP 06
+
+XIII - membro: Gilberto Yoshinobu Nakama, ortopedista e traumatologista, CRM 104857.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 10 da Portaria nº 775/SAS/MS, de 29 de maio de 2018, publicada no Diário Oficial da União nº 109, de 8 de junho de 2018, Seção 1, páginas 153 e 154, o membro a seguir:
 
@@ -45,7 +47,9 @@ FÍGADO: 24.09
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 08 RS 01</p></td></tr><tr><td rowspan="1" colspan="1"><p>XXIV - membro: Isabela Spido Sirtoli, anestesiologista, CRM 39499.</p></td></tr></table>
+Nº do SNT: 1 02 08 RS 01
+
+XXIV - membro: Isabela Spido Sirtoli, anestesiologista, CRM 39499.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 5° da Portaria nº 1.485/SAS/MS, de 18 de setembro de 2018, publicada no Diário Oficial da União nº 184, de 24 de setembro de 2018, Seção 1, página 60, o membro a seguir:
 
@@ -53,7 +57,9 @@ FÍGADO: 24.09
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 02 RS 11</p></td></tr><tr><td rowspan="1" colspan="1"><p>XVIII - membro: Isabela Spido Sirtoli, anestesiologista, CRM 39499.</p></td></tr></table>
+Nº do SNT: 1 02 02 RS 11
+
+XVIII - membro: Isabela Spido Sirtoli, anestesiologista, CRM 39499.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

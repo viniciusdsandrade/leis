@@ -31,7 +31,9 @@ Considerando os elementos que integram o processo nº 10154.156730/2020-16, reso
 
 **Art. 1º** Declarar a nulidade da inscrição de ocupação do imóvel especificado na Tabela abaixo, inserido na área do Pirambu, em Fortaleza/Ceará, que se encontra cadastrado no Sistema de Gerenciamento dos Imóveis de Uso Especial da União sob o RIP 1389 00579.500-8 e registrada sob a matrícula 61.126 do Cartório de Registro de Imóveis do 3° Ofício, Comarca de Fortaleza/CE.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RIP SIAPA</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Localização do imóvel na área da matrícula 61.126</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1389 0009944-95</p></td>      <td rowspan="1" colspan="1"><p>Avenida Presidente Castelo Branco, 96, Cristo Redentor</p></td>      <td rowspan="1" colspan="1"><p>04988.001150/2004-67</p></td>      <td rowspan="1" colspan="1"><p>Quadra 95</p></td>     </tr>    </tbody>   </table>
+|  | RIP SIAPA | Endereço | Processo | Localização do imóvel na área da matrícula 61.126 |
+| --- | --- | --- | --- | --- |
+| 1 | 1389 0009944-95 | Avenida Presidente Castelo Branco, 96, Cristo Redentor | 04988.001150/2004-67 | Quadra 95 |
 
 **Parágrafo único.** A área do Pirambu foi declarada de interesse do serviço público para fins de regularização fundiária, através da portaria/MP nº 198, de 07/08/2006 (publicada no Diário Oficial da União em 08/08/2006, n° 151, seção 1, página 42) e se encontra atualmente destinada, através do instrumento de cessão, sob regime de CDRU, efetivado em 2017, para fins de implantação do projeto de regularização fundiária de interesse social, pelo Município de Fortaleza, tendo sido PRORROGADO pelo período de 5 (anos) anos, a contar de 02/06/2022 (dois de junho de dois mil e vinte e dois), o prazo para o Município de Fortaleza, como CESSIONÁRIO, concluir as obrigações estabelecidas no contrato, conforme processo 04988.201198/2015-26.
 

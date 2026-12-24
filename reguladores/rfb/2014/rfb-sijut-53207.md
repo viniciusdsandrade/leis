@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53207/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53207/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53207"
-sha256_texto: "50d9bf86a6c4f35d229593b58b76519d504540847651c2c3b0b7fd8d676b6d37"
+sha256_texto: "d669d6a54026c6f6dbca44ef7ac0b26c5a02557a5d4e9f2a4402c408479379a7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 9, de 9 de junho de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das atribuições
 
 **Art. 1º** Declarar NULO o CPF abaixo relacionado, em virtude de Sentença Judicial transitada em julgado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROC.  			ADMINISTRATIVO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>810.123.491-87</p>  		</td>  		<td>  			<p>ANKE  			LEONI LUDWIG</p>  		</td>  		<td>  			<p>13161.720467/2014-82</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 810.123.491-87 | ANKE LEONI LUDWIG | 13161.720467/2014-82 |
 
 ELVIS CAIÇARA DA SILVA

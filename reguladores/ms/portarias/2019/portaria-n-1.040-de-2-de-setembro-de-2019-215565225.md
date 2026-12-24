@@ -35,7 +35,11 @@ CÓRNEA: 24.07
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 17 PE 01</p></td></tr><tr><td><p>II - membro: Natalia Silva de Mesquita, oftalmologista, CRM 17993;</p></td></tr><tr><td><p>III - membro: Manuela Oliveira Gomes, oftalmologista, CRM 18866.</p></td></tr></table>
+I - Nº do SNT 1 11 17 PE 01
+
+II - membro: Natalia Silva de Mesquita, oftalmologista, CRM 17993;
+
+III - membro: Manuela Oliveira Gomes, oftalmologista, CRM 18866.
 
 **Art. 2º** Ficam incluídos nas equipes de transplante habilitadas pela Portaria nº 560/SAS/MS, de 8 de maio de 2019, publicada no Diário Oficial da União nº 89, de 10 de maio de 2019, Seção 1, páginas 47 e 48, os membros a seguir:
 
@@ -47,9 +51,29 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 21 19 MG 08</p></td></tr><tr><td><p>II - membro: Wellington Morais de Azevedo, hematologista e hemoterapeuta, CRM 13868;</p></td></tr><tr><td><p>III - membro: Simone Silva Magalhães, hematologista e hemoterapeuta, CRM 38296;</p></td></tr><tr><td><p>IV - membro: Andrea Wandalsen Arndt Almeida, hematologista e hemoterapeuta, CRM 25511;</p></td></tr><tr><td><p>V - membro: Maria Luiza Menezes Cortez, hematologista e hemoterapeuta, CRM 50719;</p></td></tr><tr><td><p>VI - membro: Evandro Maranhão Fagundes, hematologista e hemoterapeuta, CRM 21211.</p></td></tr></table>
+I - Nº do SNT 1 21 19 MG 08
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 21 19 MG 09</p></td></tr><tr><td><p>II - membro: Wellington Morais de Azevedo, hematologista e hemoterapeuta, CRM 13868;</p></td></tr><tr><td><p>III - membro: Simone Silva Magalhães, hematologista e hemoterapeuta, CRM 38296;</p></td></tr><tr><td><p>IV - membro: Andrea Wandalsen Arndt Almeida, hematologista e hemoterapeuta, CRM 25511;</p></td></tr><tr><td><p>V - membro: Maria Luiza Menezes Cortez, hematologista e hemoterapeuta, CRM 50719;</p></td></tr><tr><td><p>VI - membro: Evandro Maranhão Fagundes, hematologista e hemoterapeuta, CRM 21211.</p></td></tr></table>
+II - membro: Wellington Morais de Azevedo, hematologista e hemoterapeuta, CRM 13868;
+
+III - membro: Simone Silva Magalhães, hematologista e hemoterapeuta, CRM 38296;
+
+IV - membro: Andrea Wandalsen Arndt Almeida, hematologista e hemoterapeuta, CRM 25511;
+
+V - membro: Maria Luiza Menezes Cortez, hematologista e hemoterapeuta, CRM 50719;
+
+VI - membro: Evandro Maranhão Fagundes, hematologista e hemoterapeuta, CRM 21211.
+
+I - Nº do SNT 1 21 19 MG 09
+
+II - membro: Wellington Morais de Azevedo, hematologista e hemoterapeuta, CRM 13868;
+
+III - membro: Simone Silva Magalhães, hematologista e hemoterapeuta, CRM 38296;
+
+IV - membro: Andrea Wandalsen Arndt Almeida, hematologista e hemoterapeuta, CRM 25511;
+
+V - membro: Maria Luiza Menezes Cortez, hematologista e hemoterapeuta, CRM 50719;
+
+VI - membro: Evandro Maranhão Fagundes, hematologista e hemoterapeuta, CRM 21211.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

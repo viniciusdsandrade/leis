@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57641/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57641/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57641"
-sha256_texto: "1684305e78c5a9cfb414a581f2b15e008e4e657683adc338de9dbf96261a901a"
+sha256_texto: "eb7c4c1781c3a7ef4ac683d7e1af0f01c5e72fa8730af47c783b8d66d8400716"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 389, de 24 de outubro de 2014
@@ -31,7 +31,9 @@ DATA INÍCIO VIGÊNCIA: 30/09/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>YANN  			MIKAEL LEE CRAVEN   			</p>  		</td>  		<td>  			<p>062.945.317-99  			  			</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| YANN MIKAEL LEE CRAVEN | 062.945.317-99 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

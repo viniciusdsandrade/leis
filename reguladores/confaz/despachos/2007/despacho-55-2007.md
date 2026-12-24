@@ -32,31 +32,63 @@ Os representantes do Protocolo ICMS 41/06 na análisefuncional do equipamento ab
 
 1\. TERMO DESCRITIVO FUNCIONAL:
 
-<table><tr><td>    <p>     NÚMERO    </p>   </td>   <td>    <p>     DATA DA EMISSÃO    </p>   </td>   <td>    <p>     FINALIDADE (Análise Inicial ou de Revisão)    </p>   </td>   <td>    <p>     LEGISLAÇÃO APLICÁVEL    </p>   </td>   <td>    <p>     LAUDO DE HARDWARE, SE FOR O CASO (órgão técnico e  número)    </p>   </td>  </tr><tr><td>    <p>     012/2007           </p><p></p>            </td>   <td>    <p>     29/06/2007                  </p><p></p>                  </td>   <td>    <p>     Análise Inicial    </p>   </td>   <td>    <p>     Convênio ICMS 85/01    </p>   </td>   <td>    <p>     CenPRA-ECF 09/2006    </p>   </td>  </tr></table>
+| NÚMERO | DATA DA EMISSÃO | FINALIDADE (Análise Inicial ou de Revisão) | LEGISLAÇÃO APLICÁVEL | LAUDO DE HARDWARE, SE FOR O CASO (órgão técnico e número) |
+| --- | --- | --- | --- | --- |
+| 012/2007 | 29/06/2007 | Análise Inicial | Convênio ICMS 85/01 | CenPRA-ECF 09/2006 |
 
 2\. IDENTIFICAÇÃO DO EQUIPAMENTO E DO SOFTWARE BÁSICO:
 
-<table><tr><td colspan="4">    <p>     EQUIPAMENTO    </p>   </td>   <td colspan="3">    <p>     SOFTWARE BÁSICO    </p>   </td>  </tr><tr><td colspan="2">    <p>     TIPO    </p>   </td>   <td>    <p>     MARCA    </p>   </td>   <td>    <p>     MODELO    </p>   </td>   <td>    <p>     VERSÃO    </p>   </td>   <td>    <p>     CHECKSUM    </p>   </td>   <td>    <p>     DISPOSITIVO    </p>   </td>  </tr><tr><td colspan="2">    <p>           ECF-IF      </p><p></p>            </td>   <td>    <p>           TERMOPRINTER      </p><p></p>            </td>   <td>    <p>           TPF1002      </p><p></p>            </td>   <td>    <p>           01.00.15      </p><p></p>            </td>   <td>    <p>           DE00      </p><p></p>            </td>   <td>    <p>     UV EPROM, 27C040 ou 27C4001, com 512 KB                     </p>   </td>  </tr><tr><td colspan="7">    <p>     AUTENTICAÇÕES DO SOFTWARE BÁSICO ATRAVÉS DE  ALGORITMOS COM FUNÇÃO DE HASH OBTIDOS COM A UTILIZAÇÃO DO PROGRAMA HEX  WORKSHOP:           </p><p></p>            </td>  </tr><tr><td>    <p>     MD5           </p><p></p>            </td>   <td colspan="6">    <p>           F785322B9B4AE28CA1ACEDEA470B1F2B      </p><p></p>            </td>  </tr><tr><td>    <p>     SHA1           </p><p></p>            </td>   <td colspan="6">    <p>           B2C23DC030F38ED4F2B9E653B5C07303CC6F1CE9      </p><p></p>            </td>  </tr><tr><td colspan="7">    <p>     O CÓDIGO NACIONAL DE IDENTIFICAÇÃO DE EQUIPAMENTO  ECF (CNIEE) PARA ESTE MODELO E VERSÃO DE SOFTWARE BÁSICO É: 40.03.03    </p>   </td>  </tr><tr><td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>  </tr></table>
+<table>
+<tr><td colspan="4">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td colspan="2">TIPO</td><td>MARCA</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>DISPOSITIVO</td></tr>
+<tr><td colspan="2">ECF-IF</td><td>TERMOPRINTER</td><td>TPF1002</td><td>01.00.15</td><td>DE00</td><td>UV EPROM, 27C040 ou 27C4001, com 512 KB</td></tr>
+<tr><td colspan="7">AUTENTICAÇÕES DO SOFTWARE BÁSICO ATRAVÉS DE ALGORITMOS COM FUNÇÃO DE HASH OBTIDOS COM A UTILIZAÇÃO DO PROGRAMA HEX WORKSHOP:</td></tr>
+<tr><td>MD5</td><td colspan="6">F785322B9B4AE28CA1ACEDEA470B1F2B</td></tr>
+<tr><td>SHA1</td><td colspan="6">B2C23DC030F38ED4F2B9E653B5C07303CC6F1CE9</td></tr>
+<tr><td colspan="7">O CÓDIGO NACIONAL DE IDENTIFICAÇÃO DE EQUIPAMENTO ECF (CNIEE) PARA ESTE MODELO E VERSÃO DE SOFTWARE BÁSICO É: 40.03.03</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 2.1. IDENTIFICAÇÃO E CODIFICAÇÃO DO NÚMERO DE FABRICAÇÃODO EQUIPAMENTO:
 
-<table><tr><td>    <p>     FORMATAÇAO GERAL:    </p>    <p>     FFMMAALLLLLLLLLLLLLL    </p>   </td>   <td>    <p>     Vinte caracteres alfanuméricos    </p>   </td>  </tr><tr><td>    <p>           FF  (COD. FABRICANTE):      </p><p></p>            </td>   <td>    <p>           TP      </p><p></p>            </td>  </tr><tr><td>    <p>     MM (MODELO):    </p>   </td>   <td>    <p>     03 -                      DE  ACORDO COM o número definido pela COTEPE ICMS    </p>   </td>  </tr><tr><td>    <p>     AA    </p>   </td>   <td>    <p>     Ano de fabricação do equipamento    </p>   </td>  </tr><tr><td>    <p>     LLLLLLLLLLLLLL    </p>   </td>   <td>    <p>     Caracteres seqüenciais livres atribuídos pelo  fabricante    </p>   </td>  </tr></table>
+| FORMATAÇAO GERAL:<br>FFMMAALLLLLLLLLLLLLL | Vinte caracteres alfanuméricos |
+| --- | --- |
+| FF (COD. FABRICANTE): | TP |
+| MM (MODELO): | 03 - DE ACORDO COM o número definido pela COTEPE ICMS |
+| AA | Ano de fabricação do equipamento |
+| LLLLLLLLLLLLLL | Caracteres seqüenciais livres atribuídos pelo fabricante |
 
 3\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>    <p>     RAZÃO SOCIAL    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     INSCRIÇÃO ESTADUAL (NO ESTADO DE LOCALIZAÇÃO)    </p>   </td>  </tr><tr><td>    <p>     TERMOPRINTER INFORMATICA INDUSTRIA E COMERCIO  LTDA                     </p>   </td>   <td>    <p>     05.536.890/0001-74    </p>   </td>   <td>    <p>     149.619.399.110(SP)    </p>    <p>           </p><p></p>       </td>  </tr></table>
+| RAZÃO SOCIAL | CNPJ | INSCRIÇÃO ESTADUAL (NO ESTADO DE LOCALIZAÇÃO) |
+| --- | --- | --- |
+| TERMOPRINTER INFORMATICA INDUSTRIA E COMERCIO LTDA | 05.536.890/0001-74 | 149.619.399.110(SP) |
 
 4\. CARACTERISTICA DO EQUIPAMENTO CONFERIDA PELO SOFTWAREBÁSICO:
 
-<table><tr><td>    <p>           </p><p></p>        <p>     ITEM    </p>   </td>   <td>    <p>     CARACTERISTICAS    </p>   </td>   <td>    <p>     SITUAÇÃO    </p>   </td>  </tr><tr><td>    <p>     4.1.    </p>   </td>   <td>    <p>     Cupom Fiscal para registro de prestação de serviço  de transporte de passageiro    </p>   </td>   <td>    <p>     Não    </p>   </td>  </tr><tr><td>    <p>     4.2.    </p>   </td>   <td>    <p>     Autenticação    </p>   </td>   <td>    <p>     Não    </p>   </td>  </tr><tr><td>    <p>     4.3.    </p>   </td>   <td>    <p>     Impressão de cheque    </p>   </td>   <td>    <p>     Não    </p>   </td>  </tr></table>
+| ITEM | CARACTERISTICAS | SITUAÇÃO |
+| --- | --- | --- |
+| 4.1. | Cupom Fiscal para registro de prestação de serviço de transporte de passageiro | Não |
+| 4.2. | Autenticação | Não |
+| 4.3. | Impressão de cheque | Não |
 
 5\. OPERAÇÕES DE CANCELAMENTOS:
 
-<table><tr><td colspan="14">    <p>     CANCELAMENTOS    </p>   </td>  </tr><tr><td colspan="2">    <p>     ITEM    </p>   </td>   <td colspan="2">    <p>     CUPOM EMITIDO    </p>   </td>   <td colspan="2">    <p>     CUPOM EM EMISSÃO    </p>   </td>   <td colspan="2">    <p>     OPERAÇÃO ACRESC. ITEM    </p>   </td>   <td colspan="2">    <p>     OPERAÇAO DESCONTO ITEM    </p>   </td>   <td colspan="2">    <p>     OPERAÇÃO ACRESC. SUBTOTAL    </p>   </td>   <td colspan="2">    <p>     OPERAÇÃO DESCONTO SUBTOTAL    </p>   </td>  </tr><tr><td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>  </tr><tr><td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Não    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Não    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Não    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Não    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="14">CANCELAMENTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">CUPOM EMITIDO</td><td colspan="2">CUPOM EM EMISSÃO</td><td colspan="2">OPERAÇÃO ACRESC. ITEM</td><td colspan="2">OPERAÇAO DESCONTO ITEM</td><td colspan="2">OPERAÇÃO ACRESC. SUBTOTAL</td><td colspan="2">OPERAÇÃO DESCONTO SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Não</td><td>Sim</td><td>Não</td><td>Sim</td><td>Não</td><td>Sim</td><td>Não</td></tr>
+</table>
 
 6\. OPERAÇÕES DE ACRÉSCIMOS E DESCONTOS
 
-<table><tr><td colspan="4">    <p>     ACRÉSCIMOS    </p>   </td>   <td colspan="4">    <p>     DESCONTOS    </p>   </td>  </tr><tr><td colspan="2">    <p>     ITEM    </p>   </td>   <td colspan="2">    <p>           SUBTOTAL      </p><p></p>            </td>   <td colspan="2">    <p>           ITEM      </p><p></p>            </td>   <td colspan="2">    <p>           SUBTOTAL             </p><p></p>                  </td>  </tr><tr><td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>     ISSQN    </p>   </td>  </tr><tr><td>    <p>     Sim    </p>   </td>   <td>    <p>     Não    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Não           </p><p></p>            </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Não                  </p><p></p>                  </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Não                  </p><p></p>                  </td>  </tr></table>
+<table>
+<tr><td colspan="4">ACRÉSCIMOS</td><td colspan="4">DESCONTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Não</td><td>Sim</td><td>Não</td><td>Sim</td><td>Não</td><td>Sim</td><td>Não</td></tr>
+</table>
 
 7\. TOTALIZADORES:
 
@@ -72,35 +104,61 @@ As identificações textuais e siglas dos indicadores obedecemas disposições d
 
 10\. SIMBOLO INDICADOR DE ACUMULAÇÃO DE VALOR NO TOTALIZADORGERAL (GT):
 
-<table><tr><td>    <p>     SIMBOLO:    </p>   </td>   <td>    <p>          </p>   </td>   <td>    <p>     LOCAL DE IMPRESSÃO NO CUPOM FISCAL:    </p>   </td>   <td>    <p>     Junto e após o valor do item    </p>   </td>  </tr></table>
+| SIMBOLO: | LOCAL DE IMPRESSÃO NO CUPOM FISCAL: | Junto e após o valor do item |
+| --- | --- | --- |
 
 11\. CARACTERÍSTICAS DO EQUIPAMENTO CONFERIDAS PELOHARDWARE:
 
 11.1. SISTEMA DE LACRAÇÃO:
 
-<table><tr><td>    <p>     QTDE DE LACRES    </p>   </td>   <td>    <p>     LOCAL DE INSTALAÇÃO    </p>   </td>  </tr><tr><td>    <p>     01 EXTERNO    </p>    <p>           </p><p></p>       </td>   <td>    <p>           O  sistema de lacração externa é constituído por quatro elementos:      </p><p></p>             <p>           a) um  pino metálico, com furo transversal localizado na extremidade oposta à da  cabeça;      </p><p></p>             <p>           b) uma  bucha metálica, com furo transversal passante;      </p><p></p>             <p>           c) dois  furos, um deles localizado na lateral direita e o outro na lateral esquerda  da estrutura que acomoda o mecanismo impressor;      </p><p></p>             <p>           d) dois  furos, um deles localizado na lateral direita e o outro na lateral esquerda  do gabinete do ECF      </p><p></p>             <p>           Com o  fechamento do ECF ocorre o alinhamento dos furos descritos nos itens “c” e  “d” acima; o pino é introduzido num dos furos de uma das laterais do  gabinete, de modo a traspassar internamente o aparelho até o lado oposto,  através dos outros três furos mencionados no parágrafo anterior.      </p><p></p>             <p>           A bucha  é inserida na extremidade furada do pino, de modo a se sobreporem os furos da  bucha aos furos do pino.      </p><p></p>             <p>           Um fio  de lacre é traspassado nos furos coincidentes do pino e da bucha e um lacre é  instalado nesse fio.      </p><p></p>            </td>  </tr><tr><td>    <p>     01 INTERNO    </p>   </td>   <td>    <p>     Sobre a placa controladora fiscal unindo esta a  EPROM que contém o software básico.    </p>   </td>  </tr></table>
+| QTDE DE LACRES | LOCAL DE INSTALAÇÃO |
+| --- | --- |
+| 01 EXTERNO | O sistema de lacração externa é constituído por quatro elementos:<br>a) um pino metálico, com furo transversal localizado na extremidade oposta à da cabeça;<br>b) uma bucha metálica, com furo transversal passante;<br>c) dois furos, um deles localizado na lateral direita e o outro na lateral esquerda da estrutura que acomoda o mecanismo impressor;<br>d) dois furos, um deles localizado na lateral direita e o outro na lateral esquerda do gabinete do ECF<br>Com o fechamento do ECF ocorre o alinhamento dos furos descritos nos itens “c” e “d” acima; o pino é introduzido num dos furos de uma das laterais do gabinete, de modo a traspassar internamente o aparelho até o lado oposto, através dos outros três furos mencionados no parágrafo anterior.<br>A bucha é inserida na extremidade furada do pino, de modo a se sobreporem os furos da bucha aos furos do pino.<br>Um fio de lacre é traspassado nos furos coincidentes do pino e da bucha e um lacre é instalado nesse fio. |
+| 01 INTERNO | Sobre a placa controladora fiscal unindo esta a EPROM que contém o software básico. |
 
 11.2. PLAQUETA DE IDENTIFICAÇÃO:
 
-<table><tr><td>    <p>     MATERIAL    </p>   </td>   <td>    <p>     FIXAÇÃO    </p>   </td>   <td>    <p>     LOCALIZAÇÃO    </p>   </td>  </tr><tr><td>    <p>           Alumínio      </p><p></p>            </td>   <td>    <p>                                    Rebitada      </p><p></p>            </td>   <td>    <p>     Lateral esquerda do ECF    </p>   </td>  </tr></table>
+| MATERIAL | FIXAÇÃO | LOCALIZAÇÃO |
+| --- | --- | --- |
+| Alumínio | Rebitada | Lateral esquerda do ECF |
 
 11.3. MECANISMO IMPRESSOR:
 
-<table><tr><td>    <p>     MARCA    </p>   </td>   <td>    <p>     MODELO    </p>   </td>   <td>    <p>     TIPO    </p>   </td>   <td>    <p>     COLUNAS    </p>   </td>   <td>    <p>     ALIMENTAÇÃO DE PAPEL    </p>   </td>  </tr><tr><td>    <p>           DATAREGIS      </p><p></p>            </td>   <td>    <p>           QUICK      </p><p></p>            </td>   <td>    <p>           Térmico      </p><p></p>            </td>   <td>    <p>           48      </p><p></p>            </td>   <td>    <p>           Sensor  Ótico      </p><p></p>            </td>  </tr></table>
+| MARCA | MODELO | TIPO | COLUNAS | ALIMENTAÇÃO DE PAPEL |
+| --- | --- | --- | --- | --- |
+| DATAREGIS | QUICK | Térmico | 48 | Sensor Ótico |
 
 11.4. MEMÓRIA FISCAL:
 
-<table><tr><td>    <p>          </p>   </td>   <td>    <p>     TIPO    </p>   </td>   <td>    <p>     IDENTIFICAÇÃO    </p>   </td>   <td>    <p>     CAPACIDADE    </p>   </td>   <td>    <p>     RECEPTÁCULO ADICIONAL    </p>   </td>  </tr><tr><td>    <p>          </p>   </td>   <td>    <p>     OTP EPROM    </p>   </td>   <td>    <p>           27C8000,  27C080 OU 27C801      </p><p></p>            </td>   <td>    <p>     1 MB    </p>   </td>   <td>    <p>     3 (TRÊS)    </p>   </td>  </tr><tr><td colspan="5">    <p>     Observação: o fabricante disponibiliza placa com  MFD e MF juntas para substituição, ou apenas com MFD (sem MF) para acréscimo,  logo, o ECF não admite acréscimo de apenas uma nova MF, mantendo a MFD  original. A colocação de uma nova MF implica a implantação de uma nova MFD           </p><p></p>            </td>  </tr><tr><td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>  </tr></table>
+<table>
+<tr><td></td><td>TIPO</td><td>IDENTIFICAÇÃO</td><td>CAPACIDADE</td><td>RECEPTÁCULO ADICIONAL</td></tr>
+<tr><td></td><td>OTP EPROM</td><td>27C8000, 27C080 OU 27C801</td><td>1 MB</td><td>3 (TRÊS)</td></tr>
+<tr><td colspan="5">Observação: o fabricante disponibiliza placa com MFD e MF juntas para substituição, ou apenas com MFD (sem MF) para acréscimo, logo, o ECF não admite acréscimo de apenas uma nova MF, mantendo a MFD original. A colocação de uma nova MF implica a implantação de uma nova MFD</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 11.5. MEMÓRIA DE FITA DETALHE:
 
-<table><tr><td>    <p>     TIPO DE DISPOSITIVO    </p>   </td>   <td>    <p>     IDENTIFICAÇÃO    </p>   </td>   <td>    <p>     CAPACIDADE    </p>   </td>   <td>    <p>     RECEPTÁCULO ADICIONAL    </p>   </td>   <td>    <p>     TIPO DE FIXAÇÃO    </p>   </td>  </tr><tr><td>    <p>           NAND  FLASH      </p><p></p>            </td>   <td>    <p>           K9F1208      </p><p></p>            </td>   <td>    <p>           64  Mbytes      </p><p></p>            </td>   <td>    <p>           SIM(3)      </p><p></p>            </td>   <td>    <p>           RESINADA      </p><p></p>            </td>  </tr><tr><td colspan="5">    <p>     Observação:    </p>   </td>  </tr></table>
+<table>
+<tr><td>TIPO DE DISPOSITIVO</td><td>IDENTIFICAÇÃO</td><td>CAPACIDADE</td><td>RECEPTÁCULO ADICIONAL</td><td>TIPO DE FIXAÇÃO</td></tr>
+<tr><td>NAND FLASH</td><td>K9F1208</td><td>64 Mbytes</td><td>SIM(3)</td><td>RESINADA</td></tr>
+<tr><td colspan="5">Observação:</td></tr>
+</table>
 
 11.6. PORTAS:
 
 11.6.1. PLACA CONTROLADORA FISCAL:
 
-<table><tr><td>    <p>     LOCAL    </p>   </td>   <td>    <p>     IDENT.    </p>   </td>   <td>    <p>     FUNÇÃO    </p>   </td>  </tr><tr><td>    <p>     CM5 Interno - na PCF    </p>   </td>   <td>    <p>     Conector Macho, de Barra de pinos 2X13    </p>   </td>   <td>    <p>     Conexão com a(s) placa(s) de MFD    </p>   </td>  </tr><tr><td>    <p>     CF1 Interno - na PCF    </p>   </td>   <td>    <p>                      Conector  Fêmea, para Barra de pinos 2X5    </p>   </td>   <td>    <p>     Conexão de Dados com o mecanismo impressor    </p>   </td>  </tr><tr><td>    <p>     COM-PC - no painel traseiro    </p>   </td>   <td>    <p>     DB9 fêmea    </p>   </td>   <td>    <p>     Porta serial de comunicação com computador, padrão  RS232    </p>   </td>  </tr><tr><td>    <p>     FISCO - no painel traseiro    </p>   </td>   <td>    <p>     DB9 fêmea    </p>   </td>   <td>    <p>     Porta serial de comunicação, para uso exclusivo do  fisco, padrão RS232    </p>   </td>  </tr><tr><td>    <p>     USB-PC - no painel traseiro    </p>   </td>   <td>    <p>     Conector Padrão USB tipo B, fêmea    </p>   </td>   <td>    <p>     Porta de comunicação com computador, padrão USB  2.0.    </p>   </td>  </tr><tr><td>    <p>     Gaveta- no painel traseiro    </p>   </td>   <td>    <p>     Conector Padrão RJ11    </p>   </td>   <td>    <p>     Conexão com a gaveta    </p>   </td>  </tr><tr><td>    <p>     CM4 Interno - na PCF    </p>   </td>   <td>    <p>     Conector Fêmea, para Barra de pinos 2X5    </p>   </td>   <td>    <p>     Conexão coam as teclas CONFIRMA e SELEÇÃO    </p>   </td>  </tr><tr><td>    <p>     CF2 Interno - na PCF    </p>   </td>   <td>    <p>     Conector Fêmea Pinos 1X6    </p>   </td>   <td>    <p>     Alimentação PCF    </p>   </td>  </tr></table>
+| LOCAL | IDENT. | FUNÇÃO |
+| --- | --- | --- |
+| CM5 Interno - na PCF | Conector Macho, de Barra de pinos 2X13 | Conexão com a(s) placa(s) de MFD |
+| CF1 Interno - na PCF | Conector Fêmea, para Barra de pinos 2X5 | Conexão de Dados com o mecanismo impressor |
+| COM-PC - no painel traseiro | DB9 fêmea | Porta serial de comunicação com computador, padrão RS232 |
+| FISCO - no painel traseiro | DB9 fêmea | Porta serial de comunicação, para uso exclusivo do fisco, padrão RS232 |
+| USB-PC - no painel traseiro | Conector Padrão USB tipo B, fêmea | Porta de comunicação com computador, padrão USB 2.0. |
+| Gaveta- no painel traseiro | Conector Padrão RJ11 | Conexão com a gaveta |
+| CM4 Interno - na PCF | Conector Fêmea, para Barra de pinos 2X5 | Conexão coam as teclas CONFIRMA e SELEÇÃO |
+| CF2 Interno - na PCF | Conector Fêmea Pinos 1X6 | Alimentação PCF |
 
 12\. PROCEDIMENTOS PARA EMISSÃO DE LEITURAS:
 
@@ -222,6 +280,19 @@ As identificações textuais e siglas dos indicadores obedecemas disposições d
 
 12.4. Sempre que ocorrer alteração no software básico ouno hardware do equipamento, deverá ser solicitada revisão de homologação para oequipamento, no termos do Protocolo ICMS 41/06.
 
-<table><tr><td colspan="2">    <p>     REPRESENTANTES DO PROTOCOLO ICMS 16/04 NA ANÁLISE  FUNCIONAL    </p>   </td>  </tr><tr><td colspan="2">    <p>     COORDENADOR OPERACIONAL    </p>   </td>  </tr><tr><td>    <p>     NOME: Nelson Hernandes Junior    </p>   </td>   <td>    <p>     UF: SP    </p>   </td>  </tr><tr><td colspan="2">    <p>     ANALISADORES    </p>   </td>  </tr><tr><td>    <p>     NOME: Francisco Olimpio Dias Brochado    </p>   </td>   <td>    <p>     UF: MG    </p>   </td>  </tr><tr><td>    <p>     NOME: Marcos Antônio Araújo do Rio    </p>   </td>   <td>    <p>     UF: RS    </p>   </td>  </tr><tr><td>    <p>     NOME: Leandro Espartel Bohrer    </p>   </td>   <td>    <p>     UF: SC    </p>   </td>  </tr><tr><td>    <p>     NOME: Ricardo Yukio Techima Iwasaki    </p>   </td>   <td>    <p>     UF: SP    </p>   </td>  </tr><tr><td>    <p>     NOME: José Antonio Magalhães da Costa    </p>   </td>   <td>    <p>     UF: BA    </p>   </td>  </tr><tr><td colspan="2">    <p>     REPRESENTANTES DO FABRICANTE NA ANÁLISE FUNCIONAL    </p>   </td>  </tr><tr><td colspan="2">    <p>     NOME: João Mendes da Silva Neto    </p>    <p>     CPF: 034.021.338-81    </p>    <p>     CARGO OU FUNÇÃO: Diretor Técnico    </p>    <p>           </p><p></p>        <p>     NOME: Ulisses Campoi Martins Rosa    </p>    <p>     CPF: 075.662.238-79    </p>    <p>     CARGO OU FUNÇÃO: Engenheiro    </p>    <p>           </p><p></p>        <p>     NOME: Marlus Marconi da Silva Teixeira    </p>    <p>     CPF: 585.887.100-30    </p>    <p>     CARGO OU FUNÇÃO: Diretor Técnico    </p>    <p>           </p><p></p>       </td>  </tr><tr><td colspan="2">    <p>     Local e data da análise: São Paulo, 29 de junho de  2007.    </p>    <p>           </p><p></p>        <p>     Assinatura do Coordenador Operacional:    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="2">REPRESENTANTES DO PROTOCOLO ICMS 16/04 NA ANÁLISE FUNCIONAL</td></tr>
+<tr><td colspan="2">COORDENADOR OPERACIONAL</td></tr>
+<tr><td>NOME: Nelson Hernandes Junior</td><td>UF: SP</td></tr>
+<tr><td colspan="2">ANALISADORES</td></tr>
+<tr><td>NOME: Francisco Olimpio Dias Brochado</td><td>UF: MG</td></tr>
+<tr><td>NOME: Marcos Antônio Araújo do Rio</td><td>UF: RS</td></tr>
+<tr><td>NOME: Leandro Espartel Bohrer</td><td>UF: SC</td></tr>
+<tr><td>NOME: Ricardo Yukio Techima Iwasaki</td><td>UF: SP</td></tr>
+<tr><td>NOME: José Antonio Magalhães da Costa</td><td>UF: BA</td></tr>
+<tr><td colspan="2">REPRESENTANTES DO FABRICANTE NA ANÁLISE FUNCIONAL</td></tr>
+<tr><td colspan="2">NOME: João Mendes da Silva Neto<br>CPF: 034.021.338-81<br>CARGO OU FUNÇÃO: Diretor Técnico<br>NOME: Ulisses Campoi Martins Rosa<br>CPF: 075.662.238-79<br>CARGO OU FUNÇÃO: Engenheiro<br>NOME: Marlus Marconi da Silva Teixeira<br>CPF: 585.887.100-30<br>CARGO OU FUNÇÃO: Diretor Técnico</td></tr>
+<tr><td colspan="2">Local e data da análise: São Paulo, 29 de junho de 2007.<br>Assinatura do Coordenador Operacional:</td></tr>
+</table>
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

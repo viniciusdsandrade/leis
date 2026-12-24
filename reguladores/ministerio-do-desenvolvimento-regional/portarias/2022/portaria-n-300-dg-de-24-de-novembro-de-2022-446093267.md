@@ -25,8 +25,16 @@ FERNANDO MARCONDES DE ARAÚJO LEÃO
 
 ## ANEXO I — VALOR DA TARIFA DÁGUA, PARCELA K2, PARA O PROJETO IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2022/2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p><p>K2.1 (R$/1000m3) K2.2(R$/hamês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-BA</p></td>      <td rowspan="1" colspan="1"><p>Brumado</p></td>      <td rowspan="1" colspan="1"><p>9,57</p></td>      <td rowspan="1" colspan="1"><p>20,43</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="2">Tarifa d'água K2<br>K2.1 (R$/1000m3) K2.2(R$/hamês)</td></tr>
+<tr><td>CEST-BA</td><td>Brumado</td><td>9,57</td><td>20,43</td></tr>
+</table>
 
 ## ANEXO II — PREVISÃO DE ARRECADAÇÃO DA TARIFA K2 DO PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2022/2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-BA</p></td>      <td rowspan="1" colspan="1"><p>Brumado</p></td>      <td rowspan="1" colspan="1"><p>422.488,40</p></td>      <td rowspan="1" colspan="1"><p>1.005.350,80</p></td>      <td rowspan="1" colspan="1"><p>1.427.839,20</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="3">Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$</td></tr>
+<tr><td>CEST-BA</td><td>Brumado</td><td>422.488,40</td><td>1.005.350,80</td><td>1.427.839,20</td></tr>
+</table>

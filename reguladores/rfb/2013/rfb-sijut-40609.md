@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40609/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40609/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40609"
-sha256_texto: "79dbd9a4158f0b7c3277342d454c5c4261c12e78d9ed32f6f00a2d14f86791de"
+sha256_texto: "41b2a22783577d92b99a865993197330316dec8fc096d88bc6c3a23fe319c579"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 42, de 21 de março de 2013
@@ -27,6 +27,8 @@ MARTA AQUINO DE OLIVEIRA REGO, Chefe da Seção de Programação, Avaliação e 
 
 Marca Comercial Características do Produto Quantidade de Unidade BALLANTINES 12 YO Caixas de 12 garrafas de 1 litro, 40 GL, idade 12 anos 27000
 
-<table>   <tr>    <td>    Marca    Comercial    </td>    <td>    Características    do Produto    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    BALLANTINES     12 YO    </td>    <td>    Caixas de    12 garrafas de 1 litro, 40 GL, idade 12 anos     </td>    <td>    <p>27000</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| BALLANTINES 12 YO | Caixas de 12 garrafas de 1 litro, 40 GL, idade 12 anos | 27000 |
 
 MARTA AQUINO DE OLIVEIRA REGO

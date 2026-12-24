@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63941/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63941/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63941"
-sha256_texto: "8147fb57a7f8738123d4a7e109f14a6bc5ec77fb5002f6e8ff76aae2ef8dda79"
+sha256_texto: "2424afd5b32f2cd66c391a5cf77c0619ccba35510a41ece97f0d75078a24e33c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 22, de 8 de maio de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ/SP, no uso das atribuições
 
 **Artigo 1º** – Autorizar o fornecimento de 13.200 (treze mil e duzentos) selos de controle “Uísque importação amarelo”, para produto estrangeiro a ser selado no exterior, conforme pedido protocolado em 02/04/2015, ao contribuinte PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA, CNPJ nº 33.856.394/0018-81, inscrito no Registro Especial para atividade de Importador de bebidas alcoólicas, sob nº 08124/060 – ADE nº 22, de 14 de abril de 2011, conforme tabela abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  		<td>  			<p>Unidades</p>  		</td>  		<td>  			<p>Caixas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Whiskey  			Jameson</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 1 litro de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>13.200</p>  		</td>  		<td>  			<p>1.100</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do produto | Unidades | Caixas |
+| --- | --- | --- | --- |
+| Whiskey Jameson | Caixas com 12 garrafas de 1 litro de uísque, de graduação alcoólica de 40% | 13.200 | 1.100 |
 
 **Artigo 2º** – O importador terá o prazo de quinze dias, contados da publicação deste Ato Declaratório Executivo, para efetuar o pagamento dos selos e retirá-los nesta Delegacia da Receita Federal do Brasil.
 

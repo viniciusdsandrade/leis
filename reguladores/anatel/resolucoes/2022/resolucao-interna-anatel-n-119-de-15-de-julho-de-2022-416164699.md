@@ -35,7 +35,11 @@ CONSIDERANDO o constante dos autos do Processo nº 53500.177721/2022-56, resolve
 
 **Art. 3º** Em razão da transformação, o quantitativo final dos cargos comissionados citados no art. 1º estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto no Anexo I da Portaria nº 372, de 16 de maio de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Quantidade após a Resolução Interna nº 106/2022</p></td>      <td rowspan="1" colspan="1"><p>Quantidade proposta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-III</p></td>      <td rowspan="1" colspan="1"><p>93</p></td>      <td rowspan="1" colspan="1"><p>92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-IV</p></td>      <td rowspan="1" colspan="1"><p>273</p></td>      <td rowspan="1" colspan="1"><p>272</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-V</p></td>      <td rowspan="1" colspan="1"><p>74</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>     </tr>    </tbody>   </table>
+| Código | Quantidade após a Resolução Interna nº 106/2022 | Quantidade proposta |
+| --- | --- | --- |
+| CCT-III | 93 | 92 |
+| CCT-IV | 273 | 272 |
+| CCT-V | 74 | 75 |
 
 **Art. 4º** Esta Resolução Interna entrará em vigor na data da sua publicação, nos termos do art. 23 da Lei nº 9.986, de 18 de julho de 2000.
 

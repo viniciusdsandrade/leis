@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42667/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42667/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42667"
-sha256_texto: "da1abad2224b5aa60ea4bd1aab358d874495d66aacec44fc1e6c614a47dcbae0"
+sha256_texto: "b8d4502abfe3e09e80b9b3ab72604cf1ee159ae34bff79fb3a9bbdc9316ffc99"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/VCP nº 7, de 5 de junho de 2013
@@ -25,11 +25,15 @@ O Inspetor-Chefe da Alfândega da Receita Federal do Brasil no Aeroporto Interna
 
 1\. Suspensa, pelo prazo de doze meses no Registro de Despachantes Aduaneiros, para o exercício de atividades relacionadas com o despacho aduaneiro, em razão da sanção administrativa aplicada nos termos do art. 76, inciso II, alínea “e”, da Lei nº 10.833 de 29/12/2003, por decisão exarada no Processo Administrativo 19482.000018/2011-25, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>INSCR </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO Nº </p>    </td>   </tr>   <tr>    <td>    <p>8D-00.229 </p>    </td>    <td>    <p>SERGIO FIGUEIREDO </p>    </td>    <td>    <p>197.034.068-15 </p>    </td>    <td>    <p>19482.000018/2011-25 </p>    </td>   </tr>  </table>
+| INSCR | NOME | CPF | PROCESSO Nº |
+| --- | --- | --- | --- |
+| 8D-00.229 | SERGIO FIGUEIREDO | 197.034.068-15 | 19482.000018/2011-25 |
 
 2\. Suspensa, pelo prazo de doze meses no Registro de Despachantes Aduaneiros, para o exercício de atividades relacionadas com o despacho aduaneiro, em razão da sanção administrativa aplicada nos termos do art. 76, inciso II, alínea “e”, da Lei nº 10.833 de 29/12/2003, por decisão exarada no Processo Administrativo 19482.000017/2011-81, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>INSCR </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO Nº </p>    </td>   </tr>   <tr>    <td>    <p>8D-00.681</p>    </td>    <td>    <p>EDUARDO FIGUEIREDO</p>    </td>    <td>    <p>197.033.928-49</p>    </td>    <td>    <p>19482.000017/2011-81</p>    </td>   </tr>  </table>
+| INSCR | NOME | CPF | PROCESSO Nº |
+| --- | --- | --- | --- |
+| 8D-00.681 | EDUARDO FIGUEIREDO | 197.033.928-49 | 19482.000017/2011-81 |
 
 3\. Fica vedado aos sancionados o ingresso em local sob controle aduaneiro, sem autorização do titular da unidade jurisdicionante durante o prazo da suspensão, conforme previsão do art. 76, § 7º, da Lei nº 10.833 de 29/12/2003.
 

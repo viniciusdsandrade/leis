@@ -49,6 +49,10 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA DE DESENVOLVIMENTO URBANO - PRÓ-CIDADES
 
-<table><tr></tr><tr><td><p>Programa/Área de aplicação</p></td><td><p>Metas físicas**</p></td><td><p>Empregos Gerados</p></td><td><p>Valores (Em R$1.000,00)</p></td></tr><tr><td><p>Pró-Cidades - Setor Público</p></td><td><p>870.240</p></td><td><p>16.170</p></td><td><p>700.000</p></td></tr><tr><td><p>Pró-Cidades - Setor Privado</p></td><td><p>372.960</p></td><td><p>6.930</p></td><td><p>300.000</p></td></tr><tr><td><p>TOTAL - Pró-Cidades</p></td><td><p>1.243.200</p></td><td><p>23.100</p></td><td><p>1.000.000</p></td></tr></table>
+| Programa/Área de aplicação | Metas físicas\*\* | Empregos Gerados | Valores (Em R$1.000,00) |
+| --- | --- | --- | --- |
+| Pró-Cidades - Setor Público | 870.240 | 16.170 | 700.000 |
+| Pró-Cidades - Setor Privado | 372.960 | 6.930 | 300.000 |
+| TOTAL - Pró-Cidades | 1.243.200 | 23.100 | 1.000.000 |
 
 \*\*Metas Físicas: Unidade de medida - População Beneficiada

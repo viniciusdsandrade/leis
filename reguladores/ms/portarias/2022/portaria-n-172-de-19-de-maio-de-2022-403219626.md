@@ -41,7 +41,13 @@ NÍVEL B: 24.27
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Nossa Senhora das Neves S A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 01.817.749/0001-99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 7870930</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Etelvina Macedo de Mendonça, nº 531, Bairro: Torre, João Pessoa/PB, CEP: 58.040-530.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Nossa Senhora das Neves S A
+
+II - CNPJ: 01.817.749/0001-99
+
+III - CNES: 7870930
+
+IV - endereço: Rua Etelvina Macedo de Mendonça, nº 531, Bairro: Torre, João Pessoa/PB, CEP: 58.040-530.
 
 **Art. 2º** A renovação da classificação concedida ao estabelecimento de saúde, por meio desta Portaria, terá validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

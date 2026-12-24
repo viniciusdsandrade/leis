@@ -27,7 +27,12 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ – Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>134</p> </td> <td> <p>INFINITUS BRASIL TELECOMUNICAÇÕES LTDA - epp</p> </td> <td> <p>19.994.894/0001-00</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>SP</p> </td> </tr><tr><td> <p>135</p> </td> <td> <p>HORIZONS TELECOMUNICAÇÕES E TECNOLOGIA S/A</p> </td> <td> <p>11.960.585/0001-08</p> </td> <td> <p>Curitiba - PR</p> </td> <td> <p>PR, SP</p> </td> </tr><tr><td> <p>136</p> </td> <td> <p>UNIVERSO SERVIÇOS DE TELECOMUNICAÇÃO LTDA - ME</p> </td> <td> <p>13. 049.421/0001-59</p> </td> <td> <p>Ceará - CE</p> </td> <td> <p>CE</p> </td> </tr><tr><td> <p>137</p> </td> <td> <p>BMBB - SERVIÇOS DE COMUNICAÇÃO LTDA</p> </td> <td> <p>09.580.731/0001-28</p> </td> <td> <p>Chapecó - SC</p> </td> <td> <p>SC</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ – Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 134 | INFINITUS BRASIL TELECOMUNICAÇÕES LTDA - epp | 19.994.894/0001-00 | São Paulo - SP | SP |
+| 135 | HORIZONS TELECOMUNICAÇÕES E TECNOLOGIA S/A | 11.960.585/0001-08 | Curitiba - PR | PR, SP |
+| 136 | UNIVERSO SERVIÇOS DE TELECOMUNICAÇÃO LTDA - ME | 13. 049.421/0001-59 | Ceará - CE | CE |
+| 137 | BMBB - SERVIÇOS DE COMUNICAÇÃO LTDA | 09.580.731/0001-28 | Chapecó - SC | SC |
 
 ”.
 
@@ -35,7 +40,11 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ – Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>DATORA TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>39.495.486/0001-11</p> </td> <td> <p>Saquarema – RJ</p> </td> <td> <p>AM, AP, CE, DF, GO, MS, MT, PB, PE, RJ, RN, RO, RR, RS e SP</p> </td> </tr><tr><td> <p>97</p> </td> <td> <p>TPA TELECOMUNICAÇÕES LTDA.</p> </td> <td> <p>02.255.187/0001-08</p> </td> <td> <p>Timbó - SC</p> </td> <td> <p>AM, AP, MS, MT, PB, RO, RR , SC e SP</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>DATORA MOBILE TELECOMUNICAÇÕES LTDA.</p> </td> <td> <p>18.384.930/0001-51</p> </td> <td> <p>Belo Horizonte - MG</p> </td> <td> <p>MG, RJ, SP</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ – Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 22 | DATORA TELECOMUNICAÇÕES LTDA | 39.495.486/0001-11 | Saquarema – RJ | AM, AP, CE, DF, GO, MS, MT, PB, PE, RJ, RN, RO, RR, RS e SP |
+| 97 | TPA TELECOMUNICAÇÕES LTDA. | 02.255.187/0001-08 | Timbó - SC | AM, AP, MS, MT, PB, RO, RR , SC e SP |
+| 118 | DATORA MOBILE TELECOMUNICAÇÕES LTDA. | 18.384.930/0001-51 | Belo Horizonte - MG | MG, RJ, SP |
 
 ”.
 

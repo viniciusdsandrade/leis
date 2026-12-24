@@ -39,7 +39,9 @@ Considerando a manifestação da Secretaria de Saúde do Estado de Minas Gerais,
 
 **Art. 1º** Fica habilitado o estabelecimento descrito a seguir como Referência Hospitalar na Atenção à Saúde em Gestação de Alto Risco - Tipo 2.
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>313820</p></td><td><p>MG</p></td><td><p>LAVRAS</p></td><td><p>SANTA CASA DE MISERICÓRDIA DE LAVRAS</p></td><td><p>2111659</p></td><td><p>MUNICIPAL</p></td><td><p>GAR 2</p></td><td></td><td><p>14.14 - ATENÇÃO HOSPITALAR DE REFERÊNCIA À GESTAÇÃO DE ALTO RISCO TIPO II</p></td><td><p>3</p></td><td><p>3</p></td><td><p>446.760,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 313820 | MG | LAVRAS | SANTA CASA DE MISERICÓRDIA DE LAVRAS | 2111659 | MUNICIPAL | GAR 2 | 14.14 - ATENÇÃO HOSPITALAR DE REFERÊNCIA À GESTAÇÃO DE ALTO RISCO TIPO II | 3 | 3 | 446.760,00 |
 
 **Parágrafo único.** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Primária à Saúde - SAPS/MS e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas portarias, terão suspensos os efeitos de sua habilitação.
 

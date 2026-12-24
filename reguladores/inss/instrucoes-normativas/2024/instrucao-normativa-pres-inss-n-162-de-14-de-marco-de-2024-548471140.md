@@ -615,7 +615,8 @@ g) não possui entre seus dirigentes pessoa:
 
 **§ 2º** Não são considerados membros de Poder os integrantes de conselhos de direitos e de políticas públicas.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p>____________________________________</p><p>Cidade/UF</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p>______/_____/______.</p><p>Data</p></td>     </tr>    </tbody>   </table>
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Cidade/UF | \_\_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_\_.<br>Data |
+| --- | --- |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

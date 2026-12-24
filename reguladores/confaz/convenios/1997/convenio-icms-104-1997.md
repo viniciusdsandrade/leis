@@ -37,7 +37,37 @@ Passa a vigorar com a seguinte redação a cláusula primeira do Convênio ICMS 
 
 "Cláusula primeira Fica o Estado do Rio de Janeiro autorizado a conceder isenção do ICMS na entrada de máquinas e equipamentos a seguir relacionados, sem similar produzido no País, importados pela Guardian Internacional Corporation do exterior para integrar o seu ativo fixo, desde que contemplados com isenção ou com alíquota reduzida a zero dos Impostos de Importação ou sobre Produtos Industrializados:
 
-<table><tr><td>               <p>      		DESCRIÇÃO     </p>    </td>    <td>               <p>      NBM/SH     </p>    </td>   </tr><tr><td>               <p>      sub-estação elétrica     </p>    </td>    <td>               <p>      8537.20.00     </p>    </td>   </tr><tr><td>               <p>      sub-estação elétrica     </p>    </td>    <td>               <p>      8537.10.90     </p>    </td>   </tr><tr><td>               <p>      motor-gerador     </p>    </td>    <td>               <p>      8502.13.19     </p>    </td>   </tr><tr><td>               <p>      "no-break"     </p>    </td>    <td>               <p>      8504.40.40     </p>    </td>   </tr><tr><td>               <p>      controles de motores     </p>    </td>    <td>               <p>      8535.30.11     </p>    </td>   </tr><tr><td>               <p>      torre de resfriamento     </p>    </td>    <td>               <p>      8418.69.90     </p>    </td>   </tr><tr><td>               <p>      sistema de tratamento d’água     </p>    </td>    <td>               <p>      8418.69.90     </p>    </td>   </tr><tr><td>               <p>      sistema de recirculação d’água     </p>    </td>    <td>               <p>      8418.69.90     </p>    </td>   </tr><tr><td>               <p>      sistema de ar comprimido     </p>    </td>    <td>               <p>      8414.80.90     </p>    </td>   </tr><tr><td>               <p>      sistema de propano     </p>    </td>    <td>               <p>      8416.20.10     </p>    </td>   </tr><tr><td>               <p>      sistema contra incêndios     </p>    </td>    <td>               <p>      8424.89.00     </p>    </td>   </tr><tr><td>               <p>      telhado de aço com PVC     </p>    </td>    <td>               <p>      7212.40.20     </p>    </td>   </tr><tr><td>               <p>      telhado de aço galvanizado     </p>    </td>    <td>               <p>      7212.50.10     </p>    </td>   </tr><tr><td>               <p>      Ventiladores     </p>    </td>    <td>               <p>      8414.80.90     </p>    </td>   </tr><tr><td>               <p>      aço corrugado com PVC     </p>    </td>    <td>               <p>      7212.40.20     </p>    </td>   </tr><tr><td>               <p>      aço corrugado     </p>    </td>    <td>               <p>      7212.40.10     </p>    </td>   </tr><tr><td>               <p>      calhas de aço     </p>    </td>    <td>               <p>      7326.90.00     </p>    </td>   </tr><tr><td>               <p>      portas de aço     </p>    </td>    <td>               <p>      7212.40.10     </p>    </td>   </tr><tr><td>               <p>      cortina de alumínio extrudado     </p>    </td>    <td>               <p>      7616.91.00     </p>    </td>   </tr><tr><td>               <p>      unidade funcional para preparação de fornada     </p>    </td>    <td>               <p>      8474.80.90     </p>    </td>   </tr><tr><td>               <p>      forno industrial não elétrico     </p>    </td>    <td>               <p>      8417.80.20     </p>    </td>   </tr><tr><td>               <p>      unidade funcional para formação de lâmina de vidro     </p>    </td>    <td>               <p>      8475.29.90     </p>    </td>   </tr><tr><td>               <p>      unidade funcional para resfriamento controlado de lâmina     </p>    </td>    <td>               <p>      8475.29.90     </p>    </td>   </tr><tr><td>               <p>      unidade funcional para corte de lâmina     </p>    </td>    <td>               <p>      8464.90.19     </p>    </td>   </tr><tr><td>               <p>      máquina para quebra de vidro     </p>    </td>    <td>               <p>      9464.90.19     </p>    </td>   </tr><tr><td>               <p>      linha automática de retorno de refugo     </p>    </td>    <td>               <p>      8428.39.90     </p>    </td>   </tr><tr><td>               <p>      estação móvel de monitoramento da qualidade do ar     </p>    </td>    <td>               <p>      9031.80.90     </p>    </td>   </tr><tr><td>               <p>      Estabilizador de fornecimento de gás liqüefeito de petróleo     </p>    </td>    <td>               <p>      8479.89.12     </p>    </td>   </tr><tr><td>               <p>      unidade funcional de distribuição de energia elétrica     </p>    </td>    <td>               <p>      8479.89.99"     </p>    </td>   </tr></table>
+| DESCRIÇÃO | NBM/SH |
+| --- | --- |
+| sub-estação elétrica | 8537.20.00 |
+| sub-estação elétrica | 8537.10.90 |
+| motor-gerador | 8502.13.19 |
+| "no-break" | 8504.40.40 |
+| controles de motores | 8535.30.11 |
+| torre de resfriamento | 8418.69.90 |
+| sistema de tratamento d’água | 8418.69.90 |
+| sistema de recirculação d’água | 8418.69.90 |
+| sistema de ar comprimido | 8414.80.90 |
+| sistema de propano | 8416.20.10 |
+| sistema contra incêndios | 8424.89.00 |
+| telhado de aço com PVC | 7212.40.20 |
+| telhado de aço galvanizado | 7212.50.10 |
+| Ventiladores | 8414.80.90 |
+| aço corrugado com PVC | 7212.40.20 |
+| aço corrugado | 7212.40.10 |
+| calhas de aço | 7326.90.00 |
+| portas de aço | 7212.40.10 |
+| cortina de alumínio extrudado | 7616.91.00 |
+| unidade funcional para preparação de fornada | 8474.80.90 |
+| forno industrial não elétrico | 8417.80.20 |
+| unidade funcional para formação de lâmina de vidro | 8475.29.90 |
+| unidade funcional para resfriamento controlado de lâmina | 8475.29.90 |
+| unidade funcional para corte de lâmina | 8464.90.19 |
+| máquina para quebra de vidro | 9464.90.19 |
+| linha automática de retorno de refugo | 8428.39.90 |
+| estação móvel de monitoramento da qualidade do ar | 9031.80.90 |
+| Estabilizador de fornecimento de gás liqüefeito de petróleo | 8479.89.12 |
+| unidade funcional de distribuição de energia elétrica | 8479.89.99" |
 
 **Parágrafo único.** A comprovação da ausência de similaridade deverá ser feita por laudo emitido por órgão federal especializado.
 

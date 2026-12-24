@@ -445,7 +445,33 @@ Diretor-Geral
 
 Tabela: Siglas referentes aos tipos de análise
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>TECNOLOGIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ISOT</p></td>      <td rowspan="1" colspan="1"><p>Análise Isotópica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COTP</p></td>      <td rowspan="1" colspan="1"><p>COT_Pirólise</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ro</p></td>      <td rowspan="1" colspan="1"><p>Reflectância da Vitrinita</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICE</p></td>      <td rowspan="1" colspan="1"><p>Índice de coloração de esporos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IAT</p></td>      <td rowspan="1" colspan="1"><p>Índice de alteração térmica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CRL</p></td>      <td rowspan="1" colspan="1"><p>Cromatografia líquida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CG</p></td>      <td rowspan="1" colspan="1"><p>Cromatografia gasosa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGEM</p></td>      <td rowspan="1" colspan="1"><p>Cromatografia gasosa acoplada à espectrometria de massas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EMEM</p></td>      <td rowspan="1" colspan="1"><p>Cromatografia gasosa acoplada à espectrometria de massas em tandem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGCG</p></td>      <td rowspan="1" colspan="1"><p>Cromatografia gasosa bidimensional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PTLM</p></td>      <td rowspan="1" colspan="1"><p>Petroleômica (espectrometria de massas de alta e ultra alta resolução)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GL</p></td>      <td rowspan="1" colspan="1"><p>Gases Livres</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GAOC</p></td>      <td rowspan="1" colspan="1"><p>Gases Oclusos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GADS</p></td>      <td rowspan="1" colspan="1"><p>Gases Adsorvidos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TSF</p></td>      <td rowspan="1" colspan="1"><p>Análise de Fluorescência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MBIO</p></td>      <td rowspan="1" colspan="1"><p>Análises microbiológicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DNA</p></td>      <td rowspan="1" colspan="1"><p>Análise de DNA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIAM</p></td>      <td rowspan="1" colspan="1"><p>Análise de Diamantoides</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GANO</p></td>      <td rowspan="1" colspan="1"><p>Análise de Gases Nobres</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LITO</p></td>      <td rowspan="1" colspan="1"><p>Litogeoquímica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AIF</p></td>      <td rowspan="1" colspan="1"><p>Análise de inclusões fluidas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SARA</p></td>      <td rowspan="1" colspan="1"><p>Análise SARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAL</p></td>      <td rowspan="1" colspan="1"><p>Análise de Palinofáceis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENX</p></td>      <td rowspan="1" colspan="1"><p>Conteúdo de Enxofre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEUT</p></td>      <td rowspan="1" colspan="1"><p>Análise Deutério</p></td>     </tr>    </tbody>   </table>
+| SIGLA | TECNOLOGIA |
+| --- | --- |
+| ISOT | Análise Isotópica |
+| COTP | COT\_Pirólise |
+| Ro | Reflectância da Vitrinita |
+| ICE | Índice de coloração de esporos |
+| IAT | Índice de alteração térmica |
+| CRL | Cromatografia líquida |
+| CG | Cromatografia gasosa |
+| CGEM | Cromatografia gasosa acoplada à espectrometria de massas |
+| EMEM | Cromatografia gasosa acoplada à espectrometria de massas em tandem |
+| CGCG | Cromatografia gasosa bidimensional |
+| PTLM | Petroleômica (espectrometria de massas de alta e ultra alta resolução) |
+| GL | Gases Livres |
+| GAOC | Gases Oclusos |
+| GADS | Gases Adsorvidos |
+| TSF | Análise de Fluorescência |
+| MBIO | Análises microbiológicas |
+| DNA | Análise de DNA |
+| DIAM | Análise de Diamantoides |
+| GANO | Análise de Gases Nobres |
+| LITO | Litogeoquímica |
+| AIF | Análise de inclusões fluidas |
+| SARA | Análise SARA |
+| PAL | Análise de Palinofáceis |
+| ENX | Conteúdo de Enxofre |
+| DEUT | Análise Deutério |
 
 ## ANEXO II
 

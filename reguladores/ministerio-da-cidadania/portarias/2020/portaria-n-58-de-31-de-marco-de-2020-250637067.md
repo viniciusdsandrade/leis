@@ -29,4 +29,8 @@ AYRTON GALICIANI MARTINELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>148973</p></td><td><p>Livro Barraca do Bixiga</p></td><td><p>Manauara Convenções e Entretenimento LTDA</p></td><td><p>Livro comemorativo, contando a trajetória da Barraca. A venda dos livros será revertida para a APAE.</p></td><td><p>142.600,00</p></td></tr><tr><td><p>164399</p></td><td><p>Cinema e Reflexão</p></td><td><p>Associação do Audiovisual</p></td><td><p>72 sessões de mostra cinematográfica reunindo títulos brasileiros e internacionais, recentes e históricos, acompanhados de palestras.</p></td><td><p>600.000,00</p></td></tr><tr><td><p>163557</p></td><td><p>TV Caroço</p></td><td><p>Fundação Conscienciarte</p></td><td><p>Projeto sociocultural juvenil, que busca promover a circulação audiovisual, realizada de forma itinerante.</p></td><td><p>258.445,40</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 148973 | Livro Barraca do Bixiga | Manauara Convenções e Entretenimento LTDA | Livro comemorativo, contando a trajetória da Barraca. A venda dos livros será revertida para a APAE. | 142.600,00 |
+| 164399 | Cinema e Reflexão | Associação do Audiovisual | 72 sessões de mostra cinematográfica reunindo títulos brasileiros e internacionais, recentes e históricos, acompanhados de palestras. | 600.000,00 |
+| 163557 | TV Caroço | Fundação Conscienciarte | Projeto sociocultural juvenil, que busca promover a circulação audiovisual, realizada de forma itinerante. | 258.445,40 |

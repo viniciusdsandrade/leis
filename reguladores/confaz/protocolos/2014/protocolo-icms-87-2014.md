@@ -33,6 +33,9 @@ PROTOCOLO ICMS 87, DE 5 DE DEZEMBRO DE 2014
 
 ANEXO ÚNICO
 
-<table><thead><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO<br> NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr></thead><tbody><tr><td> <p>"9</p> </td> <td> <p>8206</p> </td> <td> <p>Ferramentas de pelo menos duas das posições 82.02 a 82.05, acondicionadas em sortidos para venda a retalho"</p> </td> </tr><tr><td> <p>"12</p> </td> <td> <p>8209</p> </td> <td> <p>Plaquetas, varetas, pontas e objetos semelhantes para ferramentas, não montados, de ceramais ("cermets")"</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "9 | 8206 | Ferramentas de pelo menos duas das posições 82.02 a 82.05, acondicionadas em sortidos para venda a retalho" |
+| "12 | 8209 | Plaquetas, varetas, pontas e objetos semelhantes para ferramentas, não montados, de ceramais ("cermets")" |
 
 **Cláusula terceira** Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir da data prevista em Decreto do Poder Executivo.

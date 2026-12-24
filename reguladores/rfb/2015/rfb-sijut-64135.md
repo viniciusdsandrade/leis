@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64135/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64135/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64135"
-sha256_texto: "2b28f1bc4fa4db215379ab120bb8a3f5c8a83624968de63b114a9018521c4ce2"
+sha256_texto: "aa70124e609041039daa4a67ab7bd4212c0bee2c995aea617d480e05343337e6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 119, de 14 de maio de 2015
@@ -39,4 +39,12 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td colspan="2">  			<p>ENQUADRAMENTO  			(letra/ nº recibo )</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.067.962/0001-32</p>  		</td>  		<td>  			<p>MEXICANA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90-EX01</p>  		</td>  		<td>  			<p>06563894748737</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.067.962/0001-32</p>  		</td>  		<td>  			<p>GOLDEN  			NOBLE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90-EX01</p>  		</td>  		<td>  			<p>06563900748738</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.067.962/0001-32</p>  		</td>  		<td>  			<p>LIMÃO  			CAIPIRA TUPIRA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00-09</p>  		</td>  		<td>  			<p>06564444748743</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.067.962/0001-32</p>  		</td>  		<td>  			<p>BEACH</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00-00</p>  		</td>  		<td>  			<p>06564551748744</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.067.962/0001-32</p>  		</td>  		<td>  			<p>ICE  			LIMÃO KALIPA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.90.00-00</p>  		</td>  		<td>  			<p>06570022748799</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.067.962/0001-32</p>  		</td>  		<td>  			<p>ICE  			DOM CASTELO T</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00-00</p>  		</td>  		<td>  			<p>06570127748800</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo )</td></tr>
+<tr><td>09.067.962/0001-32</td><td>MEXICANA</td><td>De 671ml até 1000ml</td><td>2206.00.90-EX01</td><td>06563894748737</td><td>H</td></tr>
+<tr><td>09.067.962/0001-32</td><td>GOLDEN NOBLE</td><td>De 671ml até 1000ml</td><td>2206.00.90-EX01</td><td>06563900748738</td><td>H</td></tr>
+<tr><td>09.067.962/0001-32</td><td>LIMÃO CAIPIRA TUPIRA</td><td>De 671ml até 1000ml</td><td>2208.90.00-09</td><td>06564444748743</td><td>J</td></tr>
+<tr><td>09.067.962/0001-32</td><td>BEACH</td><td>De 671ml até 1000ml</td><td>2208.60.00-00</td><td>06564551748744</td><td>L</td></tr>
+<tr><td>09.067.962/0001-32</td><td>ICE LIMÃO KALIPA</td><td>De 181ml até 375ml</td><td>2208.90.00-00</td><td>06570022748799</td><td>F</td></tr>
+<tr><td>09.067.962/0001-32</td><td>ICE DOM CASTELO T</td><td>De 671ml até 1000ml</td><td>2208.90.00-00</td><td>06570127748800</td><td>L</td></tr>
+</table>

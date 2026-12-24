@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>TOTVS S.A.</p> </td> <td> <p> </p> <p>53.113.791/0001-22</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL0852017,nome: PROTHEUS, versão: POL0852017, código MD-5:</p> <p>318022D007DF354542FC2977A32A476B</p> <p>*SIGAPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TOTVS S.A. | 53.113.791/0001-22 | Laudo de Análise Funcional de PAF-ECF número:POL0852017,nome: PROTHEUS, versão: POL0852017, código MD-5:<br>318022D007DF354542FC2977A32A476B<br>\*SIGAPAF |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

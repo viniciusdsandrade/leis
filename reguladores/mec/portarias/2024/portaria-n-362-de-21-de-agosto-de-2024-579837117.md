@@ -29,4 +29,10 @@ EROS SILVA SPALLA
 
 Área de Estudo/Disciplina: BIOLOGIA- 20 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Gregory Alves Dionor</p></td>      <td rowspan="1" colspan="1"><p>93,20</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>Monica Lima Rodrigues Botelho</p></td>      <td rowspan="1" colspan="1"><p>89,00</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>Cristiane Alves da Silva do Nascimento</p></td>      <td rowspan="1" colspan="1"><p>82,60</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>Juliana do Couto Vieira Carvalho dos Santos</p></td>      <td rowspan="1" colspan="1"><p>78,70</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>Marcos Góes Oliveira</p></td>      <td rowspan="1" colspan="1"><p>70,80</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 6 | Gregory Alves Dionor | 93,20 | 1° |
+| 37 | Monica Lima Rodrigues Botelho | 89,00 | 2° |
+| 41 | Cristiane Alves da Silva do Nascimento | 82,60 | 3º |
+| 33 | Juliana do Couto Vieira Carvalho dos Santos | 78,70 | 4º |
+| 30 | Marcos Góes Oliveira | 70,80 | 5º |

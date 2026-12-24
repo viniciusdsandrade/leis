@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56240/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56240/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56240"
-sha256_texto: "73d23e08fdb6c00368822e91569d29e88eb97a8d9ade8055354aeea59c91592e"
+sha256_texto: "e5ca797659e71b22dca8dd174088819ff3f742d92495163d9373f92233e03299"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 3, de 15 de setembro de 2014
@@ -25,7 +25,9 @@ O CHEFE DA SEÇÃO DE ADMINISTRAÇÃO ADUANEIRA DA DELEGACIA DA RECEITA FEDERAL 
 
 **Art. 1º** Incluído no Registro de Ajudante de Despachante Aduaneiro a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME:</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Welliton  			Mateus Ferreira</p>  		</td>  		<td>  			<p>094.570.406-27</p>  		</td>  		<td>  			<p>10640.722471/2014-02</p>  		</td>  	</tr>  </table>
+| NOME: | CPF | PROCESSO |
+| --- | --- | --- |
+| Welliton Mateus Ferreira | 094.570.406-27 | 10640.722471/2014-02 |
 
 **Art. 2º** O profissional ora nomeado deverá realizar os procedimentos de inclusão no sistema informatizado de que trata a Instrução Normativa RFB nº 1.273, de 6 de junho de 2012.
 

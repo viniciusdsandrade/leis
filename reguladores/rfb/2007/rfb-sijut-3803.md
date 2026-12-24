@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3803/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3803/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3803"
-sha256_texto: "cb93d5cc31cd056c895f7718c5f63fe0d96836862ee911e1c2d9d1138284ae40"
+sha256_texto: "4706f3b5154ada3c743cb056d9cec5ad7bde77d99878e3f6a377d5e10b7ad34d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 15, de 18 de abril de 2007
@@ -29,7 +29,11 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA I MARK 10 SV SP 05/03/2007 I FORTUNA FF SP 1º/04/2007 I FORTUNA SV SP 1º/04/2007
 
-<table>   <tbody><tr>    <td>    <p>CLASSE    FISCAL</p>      </td>    <td>    <p>MARCA    COMERCIAL</p>      </td>     <td>    <p>VERSÃO</p>      </td>    <td>    <p>VIGÊNCIA</p>      </td>    </tr>   <tr>     <td>    <p>I</p>      </td>    <td>    <p>MARK </p>      </td>    <td>    <p>10 SV SP</p>       </td>    <td>    <p>05/03/2007</p>      </td>    </tr>   <tr>    <td>    <p>I</p>       </td>    <td>    <p>FORTUNA </p>      </td>    <td>    <p>FF SP</p>      </td>    <td>     <p>1<del>º</del>/04/2007</p>      </td>    </tr>   <tr>    <td>    <p>I</p>      </td>     <td>    <p>FORTUNA</p>      </td>    <td>    <p>SV SP</p>      </td>    <td>    <p>1<del>º</del>/04/2007</p>            </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| I | MARK | 10 SV SP | 05/03/2007 |
+| I | FORTUNA | FF SP | 1~~º~~/04/2007 |
+| I | FORTUNA | SV SP | 1~~º~~/04/2007 |
 
 **Art. 2º** O enquadramento a que se refere o art. 1º foi comunicado à Secretaria da Receita Federal pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

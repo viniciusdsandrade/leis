@@ -41,4 +41,7 @@ MAÍRA BATISTA BOTELHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314800</p></td>      <td rowspan="1" colspan="1"><p>PATOS DE MINAS</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL VERA CRUZ</p></td>      <td rowspan="1" colspan="1"><p>2726734</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>08.01- UNIDADE DE ASSISTENCIA DE ALTA COMPLEXIDADE CARDIOVASCULAR</p><p>08.03 CIRURGIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CARDIOVASCULAR E PROCEDIMENTOS EM CARDIOLOGIA INTERVENCIONISTA</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | 314800 | PATOS DE MINAS | HOSPITAL VERA CRUZ | 2726734 | MUNICIPAL | 08.01- UNIDADE DE ASSISTENCIA DE ALTA COMPLEXIDADE CARDIOVASCULAR<br>08.03 CIRURGIA |
+|  |  |  |  |  |  | CARDIOVASCULAR E PROCEDIMENTOS EM CARDIOLOGIA INTERVENCIONISTA |

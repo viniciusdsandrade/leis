@@ -29,7 +29,9 @@ Considerando a documentação inserida Proposta SAIPS nº 99.985 e a corresponde
 
 **Art. 1º** Ficam habilitados leitos da Unidade Coronariana - UCO, Tipo II, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL LEITOS UCO HABILITADOS SUS</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>ES</p></td><td><p>320320</p></td><td><p>LINHARES</p></td><td><p>HOSPITAL RIO DOCE - FUNDAÇÃO BENEFICENTE RIO DOCE</p></td><td><p>2465833</p></td><td><p>MUNICIPAL</p></td><td><p>99.985</p></td><td><p>II</p></td><td><p>26.08 - UTI CORONARIANA</p></td><td><p>5</p></td><td><p>5</p></td><td><p>1.314.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL LEITOS UCO HABILITADOS SUS | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ES | 320320 | LINHARES | HOSPITAL RIO DOCE - FUNDAÇÃO BENEFICENTE RIO DOCE | 2465833 | MUNICIPAL | 99.985 | II | 26.08 - UTI CORONARIANA | 5 | 5 | 1.314.000,00 |
 
 **Parágrafo único.** Fica determinado que a referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título IX, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terá suspenso os efeitos de sua habilitação.
 

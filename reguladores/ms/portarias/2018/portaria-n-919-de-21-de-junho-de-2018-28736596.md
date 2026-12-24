@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 12 RS 01</p></td></tr><tr><td><p>II - Denominação: Hospital São Vicente de Paulo</p></td></tr><tr><td><p>III - CNPJ: 92.021.062/0001-06</p><p>IV - CNES: 2246988</p><p>V - Endereço: Avenida Teixeira Soares, n° 808, Bairro: Centro, Passo Fundo/RS, CEP: 99.010-080.</p></td></tr></table>
+I - Nº do SNT 3 51 12 RS 01
+
+II - Denominação: Hospital São Vicente de Paulo
+
+III - CNPJ: 92.021.062/0001-06
+
+IV - CNES: 2246988
+
+V - Endereço: Avenida Teixeira Soares, n° 808, Bairro: Centro, Passo Fundo/RS, CEP: 99.010-080.
 
 **Art. 2º** Fica concedida renovação de autorização ao Banco de Tecido Músculo Esquelético do estabelecimento de saúde a seguir identificado:
 
@@ -45,7 +53,15 @@ BANCO DE TECIDO MÚSCULO ESQUELÉTICO: 24.15
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 52 05 RS 07</p></td></tr><tr><td><p>II - Denominação: Associação Hospitalar Beneficente São Vicente de Paulo</p></td></tr><tr><td><p>III - CNPJ: 92.021.062/0001-06</p><p>IV - CNES: 2246988</p><p>V - Endereço: Rua Teixeira Soares, nº 808, Bairro: Centro, Passo Fundo/RS, CEP: 99.010-080.</p></td></tr></table>
+I - Nº do SNT 3 52 05 RS 07
+
+II - Denominação: Associação Hospitalar Beneficente São Vicente de Paulo
+
+III - CNPJ: 92.021.062/0001-06
+
+IV - CNES: 2246988
+
+V - Endereço: Rua Teixeira Soares, nº 808, Bairro: Centro, Passo Fundo/RS, CEP: 99.010-080.
 
 **Art. 3º** As renovações de autorização concedidas por meio desta Portaria terão validade de quatro anos a contar desta publicação.
 

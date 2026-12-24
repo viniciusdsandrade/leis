@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57273/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57273/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57273"
-sha256_texto: "6122c416cdee41200e355668fd08f5865abe2cee8f60a75643eb2b036f94e46b"
+sha256_texto: "dfbc410b05c2139962a2eb509ce440f5c243d9148593dc463b7628b9041eb947"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CVL nº 14, de 13 de outubro de 2014
@@ -37,4 +37,6 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.764.820/0001-00</p>  		</td>  		<td>  			<p>RH</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.10.10</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 13.764.820/0001-00 | RH | De 671ml até 1000ml | 2204.10.10 | Q |

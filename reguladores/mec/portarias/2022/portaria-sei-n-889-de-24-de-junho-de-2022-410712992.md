@@ -27,7 +27,12 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 30: Departamento de Ciência da Religião - Processo nº 23071.911675/2022-97 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TÂNIA DIAS JORDÃO</p></td>      <td rowspan="1" colspan="1"><p>8,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JULIO EDUARDO DOS SANTOS R. R. SIMOES</p></td>      <td rowspan="1" colspan="1"><p>8,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ANA LUÍZA GOUVÊA NETO</p></td>      <td rowspan="1" colspan="1"><p>7,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>GERSON LOURENÇO PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,42</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | TÂNIA DIAS JORDÃO | 8,68 |
+| 2º | JULIO EDUARDO DOS SANTOS R. R. SIMOES | 8,35 |
+| 3º | ANA LUÍZA GOUVÊA NETO | 7,86 |
+| 4º | GERSON LOURENÇO PEREIRA | 7,42 |
 
 2 - Edital nº 59/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +40,11 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 43: Departamento de Enfermagem Materno Infantil e Saúde Pública - Processo nº 23071.915944/2022-70 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TATIANE RIBEIRO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>7,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA MATOSO SIQUEIRA</p></td>      <td rowspan="1" colspan="1"><p>5,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>THAMARA PESSAMILIO CARNEIRO</p></td>      <td rowspan="1" colspan="1"><p>5,97</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | TATIANE RIBEIRO DA SILVA | 7,08 |
+| 2º | FERNANDA MATOSO SIQUEIRA | 5,99 |
+| 3º | THAMARA PESSAMILIO CARNEIRO | 5,97 |
 
 3 - Edital nº 64/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +52,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 48: Departamento de Engenharia Sanitária e Ambiental - Processo nº 23071.916853/2022-68 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>YASMINE COSTA MOREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>FELIPE CURY MAZZA</p></td>      <td rowspan="1" colspan="1"><p>7,72</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | YASMINE COSTA MOREIRA | 7,82 |
+| 2º | FELIPE CURY MAZZA | 7,72 |
 
 4 - Edital nº 65/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -51,7 +63,7 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 4.1.1 - Seleção nº 49: Departamento de Odontologia Restauradora - Processo nº 23071.913540/2022-85 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATOS APROVADOS</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATOS APROVADOS
 
 5 - Edital nº 66/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -59,7 +71,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 5.1.1 - Seleção nº 50: Departamento de Odontologia Restauradora - Processo nº 23071.913545/2022-47 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARIELLA AGOSTINHO GONÇALVES LOURENÇO</p></td>      <td rowspan="1" colspan="1"><p>9,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>VITÓRIA CELESTE FERNANDES TEIXEIRA DO CARMO</p></td>      <td rowspan="1" colspan="1"><p>8,52</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MARIELLA AGOSTINHO GONÇALVES LOURENÇO | 9,40 |
+| 2º | VITÓRIA CELESTE FERNANDES TEIXEIRA DO CARMO | 8,52 |
 
 6 - Edital nº 67/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -67,7 +82,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 6.1.1 - Seleção nº 51: Departamento de Internato - Processo nº 23071.916864/2022-62 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARIA CECÍLIA PORTUGAL BRAGA</p></td>      <td rowspan="1" colspan="1"><p>6,96</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MARIA CECÍLIA PORTUGAL BRAGA | 6,96 |
 
 7 - Edital nº 68/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -75,7 +92,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 7.1.1 - Seleção nº 52: Departamento de Internato - Processo nº 23071.916814/2022-54 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>VINÍCIUS NEVES MARCOS</p></td>      <td rowspan="1" colspan="1"><p>8,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA CUMANI TOLEDO CAMILO</p></td>      <td rowspan="1" colspan="1"><p>7,59</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | VINÍCIUS NEVES MARCOS | 8,05 |
+| 2º | GABRIELA CUMANI TOLEDO CAMILO | 7,59 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

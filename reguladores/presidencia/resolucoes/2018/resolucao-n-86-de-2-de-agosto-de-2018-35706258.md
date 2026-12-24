@@ -25,7 +25,38 @@ Aprovar o Anexo VIII, da Resolução/CDR/INCRA/SR04/Nº 01/2014, que relaciona o
 
 **Art. 1º** Os Projetos de Assentamento abaixo relacionados consideram-se incluídos na prerrogativa constante da presente Resolução:
 
-<table><tr></tr><tr><td></td><td><p>PROJETO DE ASSENTAMENTO</p></td><td><p>MUNICÍPIO</p></td><td><p>Nº DE FAMÍLIAS</p></td></tr><tr><td><p>01</p></td><td><p>IMPERATRIZ</p></td><td><p>AMARALINA</p></td><td><p>11</p></td></tr><tr><td><p>02</p></td><td><p>ANITA MANTUANO</p></td><td><p>BONÓPOLIS</p></td><td><p>21</p></td></tr><tr><td><p>03</p></td><td><p>SALETE STROZAK</p></td><td><p>BONÓPOLIS</p></td><td><p>36</p></td></tr><tr><td><p>04</p></td><td><p>GERALDO GARCIA</p></td><td><p>BONÓPOLIS</p></td><td><p>33</p></td></tr><tr><td><p>05</p></td><td><p>VALE DA BOA VISTA</p></td><td><p>CAIAPÔNIA</p></td><td><p>44</p></td></tr><tr><td><p>06</p></td><td><p>MONTE SINAI</p></td><td><p>DOVERLÂNDIA</p></td><td><p>29</p></td></tr><tr><td><p>07</p></td><td><p>MACAUBA</p></td><td><p>DOVERLÂNDIA</p></td><td><p>25</p></td></tr><tr><td><p>08</p></td><td><p>MADRE CRISTINA</p></td><td><p>GOIANDIRA</p></td><td><p>18</p></td></tr><tr><td><p>09</p></td><td><p>ARCO-ÍRIS</p></td><td><p>ITAPIRAPUÃ</p></td><td><p>10</p></td></tr><tr><td><p>10</p></td><td><p>BONANZA</p></td><td><p>ITAPURANGA</p></td><td><p>13</p></td></tr><tr><td><p>11</p></td><td><p>SANTO EXPEDITO</p></td><td><p>ITARUMÃ</p></td><td><p>25</p></td></tr><tr><td><p>12</p></td><td><p>OITO DE OUTUBRO</p></td><td><p>ITARUMÃ</p></td><td><p>19</p></td></tr><tr><td><p>13</p></td><td><p>JOSUÉ E CALEBE</p></td><td><p>MARA ROSA</p></td><td><p>30</p></td></tr><tr><td><p>14</p></td><td><p>DONA HILDA</p></td><td><p>MONTIVIDIU DO NORTE</p></td><td><p>34</p></td></tr><tr><td><p>15</p></td><td><p>ÁGUA LIMPA</p></td><td><p>NIQUELÂNDIA</p></td><td><p>23</p></td></tr><tr><td><p>16</p></td><td><p>SALTO PARA O FUTURO</p></td><td><p>NIQUELÂNDIA</p></td><td><p>37</p></td></tr><tr><td><p>17</p></td><td><p>JULIÃO RIBEIRO</p></td><td><p>NIQUELÂNDIA</p></td><td><p>17</p></td></tr><tr><td><p>18</p></td><td><p>TARUMÃ</p></td><td><p>NOVA CRIXÁS</p></td><td><p>26</p></td></tr><tr><td><p>18</p></td><td><p>ESMERALDA MARIA</p></td><td><p>NOVO BRASIL</p></td><td><p>15</p></td></tr><tr><td><p>20</p></td><td><p>MARIA DA CONCEIÇÃO</p></td><td><p>ORIZONA</p></td><td><p>16</p></td></tr><tr><td><p>21</p></td><td><p>PADRE JOSÉ</p></td><td><p>PALESTINA DE GOIÁS</p></td><td><p>21</p></td></tr><tr><td><p>22</p></td><td><p>JOAO PAULO II</p></td><td><p>PANAMÁ</p></td><td><p>24</p></td></tr><tr><td><p>23</p></td><td><p>JUCA ARANTES</p></td><td><p>PARANAIGUARA</p></td><td><p>24</p></td></tr><tr><td><p>24</p></td><td><p>JOSÉ CARLOS DA SILVA</p></td><td><p>PARAUNA</p></td><td><p>10</p></td></tr><tr><td><p>25</p></td><td><p>DEUS ME DEU</p></td><td><p>PORANGATU</p></td><td><p>27</p></td></tr><tr><td><p>26</p></td><td><p>JOSUÉ DE CASTRO</p></td><td><p>PORANGATU</p></td><td><p>29</p></td></tr><tr><td><p>27</p></td><td><p>FERNANDO SILVA</p></td><td><p>PORANGATU</p></td><td><p>94</p></td></tr><tr><td><p>28</p></td><td><p>DOIS SALTOS</p></td><td><p>ANTA RITA DO ARAGUAIA</p></td><td><p>19</p></td></tr><tr><td><p>29</p></td><td><p>MONTE MORIA</p></td><td><p>SÃO LUIZ DO NORTE</p></td><td><p>10</p></td></tr><tr><td><p>30</p></td><td><p>SÃO LOURENÇO</p></td><td><p>URUAÇU</p></td><td><p>20</p></td></tr></table>
+|  | PROJETO DE ASSENTAMENTO | MUNICÍPIO | Nº DE FAMÍLIAS |
+| --- | --- | --- | --- |
+| 01 | IMPERATRIZ | AMARALINA | 11 |
+| 02 | ANITA MANTUANO | BONÓPOLIS | 21 |
+| 03 | SALETE STROZAK | BONÓPOLIS | 36 |
+| 04 | GERALDO GARCIA | BONÓPOLIS | 33 |
+| 05 | VALE DA BOA VISTA | CAIAPÔNIA | 44 |
+| 06 | MONTE SINAI | DOVERLÂNDIA | 29 |
+| 07 | MACAUBA | DOVERLÂNDIA | 25 |
+| 08 | MADRE CRISTINA | GOIANDIRA | 18 |
+| 09 | ARCO-ÍRIS | ITAPIRAPUÃ | 10 |
+| 10 | BONANZA | ITAPURANGA | 13 |
+| 11 | SANTO EXPEDITO | ITARUMÃ | 25 |
+| 12 | OITO DE OUTUBRO | ITARUMÃ | 19 |
+| 13 | JOSUÉ E CALEBE | MARA ROSA | 30 |
+| 14 | DONA HILDA | MONTIVIDIU DO NORTE | 34 |
+| 15 | ÁGUA LIMPA | NIQUELÂNDIA | 23 |
+| 16 | SALTO PARA O FUTURO | NIQUELÂNDIA | 37 |
+| 17 | JULIÃO RIBEIRO | NIQUELÂNDIA | 17 |
+| 18 | TARUMÃ | NOVA CRIXÁS | 26 |
+| 18 | ESMERALDA MARIA | NOVO BRASIL | 15 |
+| 20 | MARIA DA CONCEIÇÃO | ORIZONA | 16 |
+| 21 | PADRE JOSÉ | PALESTINA DE GOIÁS | 21 |
+| 22 | JOAO PAULO II | PANAMÁ | 24 |
+| 23 | JUCA ARANTES | PARANAIGUARA | 24 |
+| 24 | JOSÉ CARLOS DA SILVA | PARAUNA | 10 |
+| 25 | DEUS ME DEU | PORANGATU | 27 |
+| 26 | JOSUÉ DE CASTRO | PORANGATU | 29 |
+| 27 | FERNANDO SILVA | PORANGATU | 94 |
+| 28 | DOIS SALTOS | ANTA RITA DO ARAGUAIA | 19 |
+| 29 | MONTE MORIA | SÃO LUIZ DO NORTE | 10 |
+| 30 | SÃO LOURENÇO | URUAÇU | 20 |
 
 **Art. 2º** O presente Anexo VIII passa a se considerar parte integrante da Resolução/CDR/INCRA/SR04/Nº 01/2014, sendo vinculado, em todos os efeitos, ao normativo principal.
 

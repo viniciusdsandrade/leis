@@ -39,11 +39,27 @@ RIM: 24.08
 
 SERGIPE
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 01 20 SE 01</p></td></tr><tr><td><p>I - denominação: Hospital Universitário de Sergipe HUSE</p></td></tr><tr><td><p>II - CNPJ: 15.126.437/0010-34</p></td></tr><tr><td><p>III - CNES: 0002534</p></td></tr><tr><td><p>IV - endereço: Rua Cláudio Batista, n° 505, Bairro: Palestina, Aracaju/SE, CEP: 49.060-025.</p></td></tr></table>
+Nº do SNT: 2 01 20 SE 01
+
+I - denominação: Hospital Universitário de Sergipe HUSE
+
+II - CNPJ: 15.126.437/0010-34
+
+III - CNES: 0002534
+
+IV - endereço: Rua Cláudio Batista, n° 505, Bairro: Palestina, Aracaju/SE, CEP: 49.060-025.
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 01 20 DF 04</p></td></tr><tr><td><p>I - denominação: Hospital Santa Lúcia</p></td></tr><tr><td><p>II - CNPJ: 00.025.841/0001-53</p></td></tr><tr><td><p>III - CNES: 2815966</p></td></tr><tr><td><p>IV - endereço: SHLS 716 Conjunto C, n° 716, Bairro: Asa Sul, Brasília/DF, CEP: 70.390-700.</p></td></tr></table>
+Nº do SNT: 2 01 20 DF 04
+
+I - denominação: Hospital Santa Lúcia
+
+II - CNPJ: 00.025.841/0001-53
+
+III - CNES: 2815966
+
+IV - endereço: SHLS 716 Conjunto C, n° 716, Bairro: Asa Sul, Brasília/DF, CEP: 70.390-700.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de fígado ao estabelecimento de saúde a seguir identificado:
 
@@ -53,7 +69,15 @@ FÍGADO: 24.09
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 02 20 DF 03</p></td></tr><tr><td><p>I - denominação: DF STAR/ Hospitais Integrados da Gávea SA</p></td></tr><tr><td><p>II - CNPJ: 31.635.857/0006-16</p></td></tr><tr><td><p>III - CNES: 9727353</p></td></tr><tr><td><p>IV - endereço: Q SGA Sul Quadra 914 Conjunto H Parte, S/N, Bairro, Asa Sul, CEP: 70.390-140.</p></td></tr></table>
+Nº do SNT: 2 02 20 DF 03
+
+I - denominação: DF STAR/ Hospitais Integrados da Gávea SA
+
+II - CNPJ: 31.635.857/0006-16
+
+III - CNES: 9727353
+
+IV - endereço: Q SGA Sul Quadra 914 Conjunto H Parte, S/N, Bairro, Asa Sul, CEP: 70.390-140.
 
 **Art. 3º** Fica concedida autorização para realizar transplante de tecido músculo esquelético ao estabelecimento de saúde a seguir identificado:
 
@@ -63,7 +87,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 12 20 DF 02</p></td></tr><tr><td><p>I - denominação: Home Hospital Ortopédico E Medicina Especializada</p></td></tr><tr><td><p>II - CNPJ: 37.108.388/0001-59</p></td></tr><tr><td><p>III - CNES: 6243495</p></td></tr><tr><td><p>IV - endereço: SGAS 613 CONJUNTO C, s/n, Bairro: Asa Sul, Brasília/DF, CEP: 70200-730.</p></td></tr></table>
+Nº do SNT: 2 12 20 DF 02
+
+I - denominação: Home Hospital Ortopédico E Medicina Especializada
+
+II - CNPJ: 37.108.388/0001-59
+
+III - CNES: 6243495
+
+IV - endereço: SGAS 613 CONJUNTO C, s/n, Bairro: Asa Sul, Brasília/DF, CEP: 70200-730.
 
 **Art. 4°** Fica concedida autorização para realizar retirada e transplante de rim as equipes de saúde a seguir identificadas:
 
@@ -71,11 +103,45 @@ RIM: 24.08
 
 SERGIPE
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 20 SE 01</p></td></tr><tr><td><p>I - responsável técnico: Antônio Alves Júnior, cirurgião do aparelho digestivo, CRM 1904;</p></td></tr><tr><td><p>II - membro: Mário Henrique Tavares Martins, urologista, CRM 3448;</p></td></tr><tr><td><p>III - membro: Ricardo José Viana de Bragança, urologista, CRM 794;</p></td></tr><tr><td><p>IV - membro: Douglas Rafanelle Moura de Santana Motta, nefrologista, C4RM 2723;</p></td></tr><tr><td><p>V - membro: Laurisson Albuquerque da Costa, nefrologista, CRM 5852;</p></td></tr><tr><td><p>VI - membro: Rísia Cristina Santos de Oliveira, infectologista, CRM 2004;</p></td></tr><tr><td><p>VII - membro: Paulo Roberto de Oliveira Costa, infectologista, CRM 2028;</p></td></tr><tr><td><p>VIII - membro: Lucas de Oliveira Santos, anestesiologista, CRM 3646;</p></td></tr><tr><td><p>IX - membro: Fabrício Dias Antunes, anestesiologista, CRM 3901;</p></td></tr><tr><td><p>X - membro: Lucas Wynne Cabral, anestesiologista, CRM 3505;</p></td></tr><tr><td><p>XI - membro: Thalyta Porto Fraga, patologista, CRM 3764;</p></td></tr><tr><td><p>XII - membro: André Luis Veiga de Oliveira, cardiologista e médico intensivista, CRM 2499.</p></td></tr></table>
+Nº do SNT: 1 01 20 SE 01
+
+I - responsável técnico: Antônio Alves Júnior, cirurgião do aparelho digestivo, CRM 1904;
+
+II - membro: Mário Henrique Tavares Martins, urologista, CRM 3448;
+
+III - membro: Ricardo José Viana de Bragança, urologista, CRM 794;
+
+IV - membro: Douglas Rafanelle Moura de Santana Motta, nefrologista, C4RM 2723;
+
+V - membro: Laurisson Albuquerque da Costa, nefrologista, CRM 5852;
+
+VI - membro: Rísia Cristina Santos de Oliveira, infectologista, CRM 2004;
+
+VII - membro: Paulo Roberto de Oliveira Costa, infectologista, CRM 2028;
+
+VIII - membro: Lucas de Oliveira Santos, anestesiologista, CRM 3646;
+
+IX - membro: Fabrício Dias Antunes, anestesiologista, CRM 3901;
+
+X - membro: Lucas Wynne Cabral, anestesiologista, CRM 3505;
+
+XI - membro: Thalyta Porto Fraga, patologista, CRM 3764;
+
+XII - membro: André Luis Veiga de Oliveira, cardiologista e médico intensivista, CRM 2499.
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 20 DF 04</p></td></tr><tr><td><p>I - responsável técnico: Antônio José de Almeida Inda Filho, nefrologista, CRM 8120;</p></td></tr><tr><td><p>II - membro: Elber Rocha Barbosa Júnior, nefrologista, CRM 13257;</p></td></tr><tr><td><p>III - membro: Pedro Rincon Cintra da Cruz, urologista, CRM 15035;</p></td></tr><tr><td><p>IV - membro: Germano Adelino Gallo, urologista, CRM 17287;</p></td></tr><tr><td><p>V - membro: Eduardo Carvalho Ribeiro, urologista, CRM 9662;</p></td></tr></table>
+Nº do SNT: 1 01 20 DF 04
+
+I - responsável técnico: Antônio José de Almeida Inda Filho, nefrologista, CRM 8120;
+
+II - membro: Elber Rocha Barbosa Júnior, nefrologista, CRM 13257;
+
+III - membro: Pedro Rincon Cintra da Cruz, urologista, CRM 15035;
+
+IV - membro: Germano Adelino Gallo, urologista, CRM 17287;
+
+V - membro: Eduardo Carvalho Ribeiro, urologista, CRM 9662;
 
 **Art. 5°** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -83,7 +149,19 @@ FÍGADO: 24.09
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 02 20 DF 03</p></td></tr><tr><td><p>I - responsável técnico: André Luis Conde Watanabe, cirurgião do aparelho digestivo, CRM 15596;</p></td></tr><tr><td><p>II - membro: Fernando Marcus Felippe Jorge, cirurgião geral, CRM 10395;</p></td></tr><tr><td><p>III - membro: Luiz Gustavo Guedes Diaz, cirurgião geral, CRM 23622;</p></td></tr><tr><td><p>IV - membro: Gabriel Oliveira Nunes Cajá, cirurgião do aparelho digestivo, CRM 20096;</p></td></tr><tr><td><p>V - membro: Natália de Carvalho Trevizolli, gastroenterologista, CRM 17269;</p></td></tr><tr><td><p>VI - membro: Priscila Brizolla de Campos, gastroenterologista, CRM 24372;</p></td></tr></table>
+Nº do SNT: 1 02 20 DF 03
+
+I - responsável técnico: André Luis Conde Watanabe, cirurgião do aparelho digestivo, CRM 15596;
+
+II - membro: Fernando Marcus Felippe Jorge, cirurgião geral, CRM 10395;
+
+III - membro: Luiz Gustavo Guedes Diaz, cirurgião geral, CRM 23622;
+
+IV - membro: Gabriel Oliveira Nunes Cajá, cirurgião do aparelho digestivo, CRM 20096;
+
+V - membro: Natália de Carvalho Trevizolli, gastroenterologista, CRM 17269;
+
+VI - membro: Priscila Brizolla de Campos, gastroenterologista, CRM 24372;
 
 **Art. 6°** Fica concedida autorização para realizar transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -91,7 +169,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 12 20 DF 02</p></td></tr><tr><td><p>I - responsável técnico: Anderson Freitas, ortopedista e traumatologista, CRM 15622</p></td></tr><tr><td><p>II - membro: Paulo Lobo Júnior, ortopedista e traumatologista, CRM 4290</p></td></tr><tr><td><p>III - membro: José Humberto de Souza Borges, ortopedista e traumatologista, CRM 16588</p></td></tr><tr><td><p>IV - membro: Thiago Medeiros Storti, ortopedista e traumatologista, CRM 17923</p></td></tr></table>
+Nº do SNT: 1 12 20 DF 02
+
+I - responsável técnico: Anderson Freitas, ortopedista e traumatologista, CRM 15622
+
+II - membro: Paulo Lobo Júnior, ortopedista e traumatologista, CRM 4290
+
+III - membro: José Humberto de Souza Borges, ortopedista e traumatologista, CRM 16588
+
+IV - membro: Thiago Medeiros Storti, ortopedista e traumatologista, CRM 17923
 
 **Art. 7º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

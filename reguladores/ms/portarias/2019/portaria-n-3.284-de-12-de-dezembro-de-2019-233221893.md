@@ -43,4 +43,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>250370</p></td><td><p>PB</p></td><td><p>Cajazeiras</p></td><td><p>7321775</p></td><td><p>Estadual</p></td><td><p>104190</p></td><td><p>Opção III</p></td><td><p>82.01 - QUALIFICAÇÃO UPA 24h - OPÇÃO III</p></td><td><p>NÃO</p></td><td><p>R$ 840.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CUSTEIO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | AMAZÔNIA LEGAL | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 250370 | PB | Cajazeiras | 7321775 | Estadual | 104190 | Opção III | 82.01 - QUALIFICAÇÃO UPA 24h - OPÇÃO III | NÃO | R$ 840.000,00 |

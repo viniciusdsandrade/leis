@@ -35,7 +35,9 @@ Considerando a manifestação favorável da respectiva Secretaria Estadual de Sa
 
 **Art. 1º** Fica substituído o responsável técnico da equipe de transplante autorizada pelo art. 10 da Portaria SAES/MS nº 1.066, de 27 de outubro de 2021, publicada no Diário Oficial da União nº 206, de 3 de novembro de 2021, seção 1, páginas 70 e 71, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 99 SP 52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Fabiola Traina, hematologista e hemoterapeuta, CRM 91428 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 99 SP 52
+
+I - responsável técnico: Fabiola Traina, hematologista e hemoterapeuta, CRM 91428 - SP.
 
 **Parágrafo único.** Renato Luiz Guerino Cunha, hematologista e hemoterapeuta, CRM 126454 - SP, será excluído da referida equipe de transplante.
 

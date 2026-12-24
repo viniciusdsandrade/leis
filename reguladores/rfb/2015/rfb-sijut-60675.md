@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60675/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60675/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60675"
-sha256_texto: "fa1265d127911569be987b9a263ac5c6d00b8078f594e2af0bab1028e6de2e53"
+sha256_texto: "8b42bfc67d247a694350945f1cf57b7a9353a706a01f71e7b033d2143aff559a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MCE nº 2, de 21 de janeiro de 2015
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM MACAÉ – RJ, no uso das atribuiçõ
 
 **Artigo 1º** Incluir no Registro de Ajudante de Despachante Aduaneiro, a seguinte inscrição:
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>Interessado</p>  				</td>  				<td>  					<p>CPF</p>  				</td>  				<td>  					<p>Processo</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>GERALDO  					BARBOSA PESSOA</p>  				</td>  				<td>  					<p>373.974.607/63</p>  				</td>  				<td>  					<p>12747.720214/2014-65</p>  				</td>  			</tr>  		</table>
+| Interessado | CPF | Processo |
+| --- | --- | --- |
+| GERALDO BARBOSA PESSOA | 373.974.607/63 | 12747.720214/2014-65 |
 
 **Artigo 2º** Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

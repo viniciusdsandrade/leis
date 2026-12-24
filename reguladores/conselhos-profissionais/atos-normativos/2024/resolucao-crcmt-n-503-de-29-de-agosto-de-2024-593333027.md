@@ -23,11 +23,33 @@ O Conselho Regional de Contabilidade de Mato Grosso, no exercício de suas atrib
 
 **Art. 1º** Aprovar a abertura de crédito adicional especial ao orçamento do Conselho Regional de Contabilidade para o exercício financeiro de 2024, suplementando em R$ 10.600,00 (dez mil e seiscentos reais), nas seguintes dotações:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>10.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>10.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>10.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.02</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO REPRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>5.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.02.001</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO REPRESENTAÇÃO - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.02.002</p></td>      <td rowspan="1" colspan="1"><p>AUXILIO REPRESENTAÇÃO - DELEGADOS</p></td>      <td rowspan="1" colspan="1"><p>1.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.02.003</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO REPRESENTAÇÃO - COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>1.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.06</p></td>      <td rowspan="1" colspan="1"><p>DESPESA COM LOCOMOÇÃO</p></td>      <td rowspan="1" colspan="1"><p>5.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.06.001</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO DESLOCAMENTO</p></td>      <td rowspan="1" colspan="1"><p>5.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL DA SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>10.600,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">SUPLEMENTAÇÃO</td><td></td></tr>
+<tr><td>CONTA</td><td>DESCRIÇÃO</td><td>VALOR</td></tr>
+<tr><td>6.3.1</td><td>DESPESAS CORRENTES</td><td>10.600,00</td></tr>
+<tr><td>6.3.1.3</td><td>USO DE BENS E SERVIÇOS</td><td>10.600,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>SERVIÇOS</td><td>10.600,00</td></tr>
+<tr><td>6.3.1.3.02.02</td><td>AUXÍLIO REPRESENTAÇÃO</td><td>5.400,00</td></tr>
+<tr><td>6.3.1.3.02.02.001</td><td>AUXÍLIO REPRESENTAÇÃO - CONSELHEIROS</td><td>3.000,00</td></tr>
+<tr><td>6.3.1.3.02.02.002</td><td>AUXILIO REPRESENTAÇÃO - DELEGADOS</td><td>1.200,00</td></tr>
+<tr><td>6.3.1.3.02.02.003</td><td>AUXÍLIO REPRESENTAÇÃO - COLABORADORES</td><td>1.200,00</td></tr>
+<tr><td>6.3.1.3.02.06</td><td>DESPESA COM LOCOMOÇÃO</td><td>5.200,00</td></tr>
+<tr><td>6.3.1.3.02.06.001</td><td>AUXÍLIO DESLOCAMENTO</td><td>5.200,00</td></tr>
+<tr><td></td><td>TOTAL DA SUPLEMENTAÇÃO</td><td>10.600,00</td></tr>
+</table>
 
 **Art. 2º** O recurso utilizado para a cobertura do crédito adicional especial será oriundo do superávit financeiro apurado no exercício anterior, em conformidade com o item III, do §1º, artigo 43 da Lei nº 4320/1964, conforme evidenciado no quadro a seguir:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="3"><p>ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="2"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="2"><p>10.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="2"><p>10.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS</p></td>      <td rowspan="1" colspan="2"><p>10.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS</p></td>      <td rowspan="1" colspan="2"><p>10.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="2"><p>10.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL DA ANULAÇÃO</p></td>      <td rowspan="1" colspan="2"><p>10.600,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="3">ANULAÇÃO</td><td></td></tr>
+<tr><td>CONTA</td><td>DESCRIÇÃO</td><td colspan="2">VALOR</td></tr>
+<tr><td>6.3.1</td><td>DESPESAS CORRENTES</td><td colspan="2">10.600,00</td></tr>
+<tr><td>6.3.1.3</td><td>USO DE BENS E SERVIÇOS</td><td colspan="2">10.600,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>SERVIÇOS</td><td colspan="2">10.600,00</td></tr>
+<tr><td>6.3.1.3.02.03</td><td>DIÁRIAS</td><td colspan="2">10.600,00</td></tr>
+<tr><td>6.3.1.3.02.03.002</td><td>DIÁRIAS - CONSELHEIROS</td><td colspan="2">10.600,00</td></tr>
+<tr><td></td><td>TOTAL DA ANULAÇÃO</td><td colspan="2">10.600,00</td></tr>
+</table>
 
 **Art. 3º** Esta Resolução entra em vigor na data da sua assinatura.
 

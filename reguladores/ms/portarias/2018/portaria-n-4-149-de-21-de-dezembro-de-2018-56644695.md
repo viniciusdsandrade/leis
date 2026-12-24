@@ -37,7 +37,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 2º** Os recursos financeiros estabelecidos no art. 1° desta Portaria referem-se à qualificação de 10 (dez) leitos de UTI, Adulto Tipo II, da Santa Casa de Misericórdia de Passos, CNES 2775999, localizado no Município de Passos (MG), previstos na Etapa I do PAR RAU do Estado do Minas Gerais e municípios, aprovada pela Portaria nº 3.039/GM/MS, de 27 de dezembro de 2016, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>N° de leitos</p></td><td><p>Impacto financeiro anual total</p></td><td><p>Impacto financeiro PT GM/MS nº 1.668/2015</p></td><td><p>Complemento de custeio RAU</p></td></tr><tr><td><p>MG</p></td><td><p>3147907</p></td><td><p>Passos</p></td><td><p>Santa Casa de Misericórdia de Passos</p></td><td><p>2775999</p></td><td><p>Estadual</p></td><td><p>10</p></td><td><p>R$ 2.628.000,00</p></td><td><p>R$ 1.397.862,40</p></td><td><p></p><p>R$ 1.230.137,60</p><p></p></td></tr></table>
+| UF | IBGE | Município | Estabelecimento | CNES | Gestão | N° de leitos | Impacto financeiro anual total | Impacto financeiro PT GM/MS nº 1.668/2015 | Complemento de custeio RAU |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 3147907 | Passos | Santa Casa de Misericórdia de Passos | 2775999 | Estadual | 10 | R$ 2.628.000,00 | R$ 1.397.862,40 | R$ 1.230.137,60 |
 
 **Art. 3º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência, regular e automática, dos recursos estabelecidos no art. 1º desta Portaria, em parcelas mensais, ao Fundo Estadual de Saúde de Minas Gerais.
 

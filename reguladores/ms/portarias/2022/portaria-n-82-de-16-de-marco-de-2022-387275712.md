@@ -43,4 +43,7 @@ MAIRA BATISTA BOTELHO
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO CIB/RS</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE CADASTROS DE DVMO/ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 049/2022</p></td>      <td rowspan="1" colspan="1"><p>PORTO ALEGRE/RS</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DE CLÍNICAS, CNES: 2237601</p></td>      <td rowspan="1" colspan="1"><p>4.540</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PORTO ALEGRE/RS</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE PORTO ALEGRE, CNES 2237253</p></td>      <td rowspan="1" colspan="1"><p>1.899</p></td>     </tr>    </tbody>   </table>
+| RESOLUÇÃO CIB/RS | MUNICÍPIO/UF | GESTÃO | LABORATÓRIO | NÚMERO DE CADASTROS DE DVMO/ANO |
+| --- | --- | --- | --- | --- |
+| Nº 049/2022 | PORTO ALEGRE/RS | MUNICIPAL | HOSPITAL DE CLÍNICAS, CNES: 2237601 | 4.540 |
+|  | PORTO ALEGRE/RS | MUNICIPAL | IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE PORTO ALEGRE, CNES 2237253 | 1.899 |

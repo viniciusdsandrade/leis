@@ -37,4 +37,7 @@ JOÃO GABBARDO DOS REIS
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>UNIDADE</p></td><td><p>GESTÃO</p></td><td><p>TOTAL DE ADOLESCENTES</p></td><td><p>VALOR MENSAL POR UNIDADE (R$)</p></td><td><p>VALOR TOTAL A SER REPASSADO MENSALMENTE (R$)</p></td></tr><tr><td><p>PE</p></td><td><p>Cabo de Santo Agostinho</p></td><td><p>CASE Cabo de Santo Agostinho 1</p></td><td><p>Municipal</p></td><td><p>421</p></td><td><p>10.695,00</p></td><td><p>19.251,00</p></td></tr><tr><td></td><td></td><td><p>CASE Cabo de Santo Agostinho 2</p></td><td></td><td><p>72</p></td><td><p>8.556,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | UNIDADE | GESTÃO | TOTAL DE ADOLESCENTES | VALOR MENSAL POR UNIDADE (R$) | VALOR TOTAL A SER REPASSADO MENSALMENTE (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| PE | Cabo de Santo Agostinho | CASE Cabo de Santo Agostinho 1 | Municipal | 421 | 10.695,00 | 19.251,00 |
+|  |  | CASE Cabo de Santo Agostinho 2 |  | 72 | 8.556,00 |  |

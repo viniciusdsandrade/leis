@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>Desastre</p></td><td rowspan="1" colspan="1"><p>Decreto</p></td><td rowspan="1" colspan="1"><p>Data</p></td><td rowspan="1" colspan="1"><p>Processo</p></td></tr><tr><td rowspan="1" colspan="1"><p>BA</p></td><td rowspan="1" colspan="1"><p>Curaçá</p></td><td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td><td rowspan="1" colspan="1"><p>089</p></td><td rowspan="1" colspan="1"><p>01/07/2020</p></td><td rowspan="1" colspan="1"><p>59051.009313/2020-22</p></td></tr><tr><td rowspan="1" colspan="1"><p>CE</p></td><td rowspan="1" colspan="1"><p>Quixeramobim</p></td><td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td><td rowspan="1" colspan="1"><p>4747</p></td><td rowspan="1" colspan="1"><p>08/07/2020</p></td><td rowspan="1" colspan="1"><p>59051.009444/2020-18</p></td></tr><tr><td rowspan="1" colspan="1"><p>SC</p></td><td rowspan="1" colspan="1"><p>Belmonte</p></td><td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td><td rowspan="1" colspan="1"><p>60</p></td><td rowspan="1" colspan="1"><p>11/06/2020</p></td><td rowspan="1" colspan="1"><p>59051.009427/2020-72</p></td></tr><tr><td rowspan="1" colspan="1"><p>SC</p></td><td rowspan="1" colspan="1"><p>Santiago do Sul</p></td><td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td><td rowspan="1" colspan="1"><p>140</p></td><td rowspan="1" colspan="1"><p>02/04/2020</p></td><td rowspan="1" colspan="1"><p>59051.009442/2020-11</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Curaçá | Estiagem - 1.4.1.1.0 | 089 | 01/07/2020 | 59051.009313/2020-22 |
+| CE | Quixeramobim | Estiagem - 1.4.1.1.0 | 4747 | 08/07/2020 | 59051.009444/2020-18 |
+| SC | Belmonte | Vendaval - 1.3.2.1.5 | 60 | 11/06/2020 | 59051.009427/2020-72 |
+| SC | Santiago do Sul | Estiagem - 1.4.1.1.0 | 140 | 02/04/2020 | 59051.009442/2020-11 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

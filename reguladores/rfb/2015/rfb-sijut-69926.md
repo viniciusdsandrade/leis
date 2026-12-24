@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69926/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69926/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69926"
-sha256_texto: "8c4890bb47d410e725d92561f68731eb52e9a375f17028caae3b1fea7b12a268"
+sha256_texto: "2df316f0c5fe29e053ce65257ca72a2760543928833f4f54e96998d70934c705"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 349, de 27 de novembro de 2015
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Unidade</p>  			</td>  			<td>  				<p>Caixa</p>  			</td>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Características  				do Produto</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>12.540</p>  			</td>  			<td>  				<p>1.045</p>  			</td>  			<td>  				<p>Jack  				Daniel´s   				</p>  			</td>  			<td>  				<p>Uísque  				americano, em caixas de 12 garrafas de 1000 ml, 40% GL idade até  				8 anos.</p>  			</td>  		</tr>  	</table>
+| Unidade | Caixa | Marca Comercial | Características do Produto |
+| --- | --- | --- | --- |
+| 12.540 | 1.045 | Jack Daniel´s | Uísque americano, em caixas de 12 garrafas de 1000 ml, 40% GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

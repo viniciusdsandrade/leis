@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51997/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51997/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51997"
-sha256_texto: "8d8fe064dc1e6dabf411052b0ea4a981ad72f51951c765f020824ea9c610ac89"
+sha256_texto: "1fa70a237293350c0934904771c1aecf72c058473d58594a0ba83ba391a3c1bd"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/FOZ nº 83, de 16 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU/PR tendo em vista a co
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art.5º, da Lei n° 9.964, de 10 de abril de 2000 – Inadimplência de parcelas REFIS (pagamento de parcelas irrisórias - Parecer PGFN/CDA 1026/2013), de obrigações tributárias e de contribuições previdenciárias, com efeitos a partir de 01 de maio de 2014, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME    EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>01.620.593/0001-51</p>    </td>    <td>    <p>CENTRO    CULTURAL E RECREATIVO CONCORDIA</p>    </td>    <td>    <p>10945.720482/2014-15</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 01.620.593/0001-51 | CENTRO CULTURAL E RECREATIVO CONCORDIA | 10945.720482/2014-15 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

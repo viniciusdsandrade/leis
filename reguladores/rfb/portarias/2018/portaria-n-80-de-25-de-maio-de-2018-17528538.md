@@ -23,7 +23,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA, usando da competência que 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II, art. 5º da Lei nº 9.964, de 10 de abril de 2000 - Inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000 - as pessoas jurídicas abaixo listadas, com efeitos a partir de julho/2018, conforme os fatos relatados e propostas exaradas nos respectivos processos administrativos:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME</p></td><td><p>Nº DO PROCESSO</p></td></tr><tr><td><p>77.976.934/0001-98</p></td><td><p>CONSPEL - CONSULTORIA E PROJETOS DE ENGENHARIA LTDA</p></td><td><p>14486.720030/2018-72</p></td></tr><tr><td><p>79.775.169/0001-73</p></td><td><p>LASTRO INDÚSTRIA METALÚRGICA LTDA</p></td><td><p>14486.720031/2018-17</p></td></tr></table>
+| CNPJ | NOME | Nº DO PROCESSO |
+| --- | --- | --- |
+| 77.976.934/0001-98 | CONSPEL - CONSULTORIA E PROJETOS DE ENGENHARIA LTDA | 14486.720030/2018-72 |
+| 79.775.169/0001-73 | LASTRO INDÚSTRIA METALÚRGICA LTDA | 14486.720031/2018-17 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -33,7 +33,15 @@ P R O T O C O L O
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>8504</p> </td> <td> <p>Transformadores, conversores, retificadores, bobinas de reatância e de auto-indução, exceto reatores para lâmpadas elétricas de descarga classificados na posição 8504.10.00 e os produtos de uso automotivo</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>8516</p> </td> <td> <p>Aquecedores elétricos de água, incluídos os de imersão, chuveiros ou duchas elétricos, torneiras elétricas, resistências de aquecimento, inclusive as de duchas e chuveiros elétricos e suas partes</p> </td> </tr><tr><td> <p>7  </p> </td> <td> <p>8517.18.99  </p> </td> <td> <p>Outros aparelhos telefônicos e videofones, exceto telefone celular  </p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>8529.10.19</p> </td> <td> <p>Outras antenas, exceto para telefones celulares Exceto as de uso automotivo</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>8536</p> </td> <td> <p>Aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, relés, corta-circuitos, eliminadores de onda, plugues e tomadas de corrente, suportes para lâmpadas e outros conectores, caixas de junção), para uma tensão não superior a 1.000V; conectores para fibras ópticas, feixes ou cabos de fibras ópticas - Exceto os de uso automotivo</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>8544, <br> 7605, 7614</p> </td> <td> <p>Fios, cabos (incluídos os cabos coaxiais) e outros condutores, isolados ou não, para usos elétricos (incluídos os de cobre ou alumínio, envernizados ou oxidados anodicamente), mesmo com peças de conexão, inclusive fios e cabos elétricos, para tensão não superior a 1000V, de uso na construção civil; fios e cabos telefônicos e para transmissão de dados; cabos de fibras ópticas, <br> constituídos de fibras embainhadas individualmente, mesmo com condutores elétricos ou munidos de peças de conexão; cordas, cabos, tranças e semelhantes, de alumínio, não isolados para uso elétricos - Exceto para uso automotivo</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>9032, <br> 9033.00.00</p> </td> <td> <p>Instrumentos e aparelhos para regulação ou controle, automáticos, suas partes e acessórios -exceto os classificados na posição 9032.89.2 e os de uso automotivo</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 2 | 8504 | Transformadores, conversores, retificadores, bobinas de reatância e de auto-indução, exceto reatores para lâmpadas elétricas de descarga classificados na posição 8504.10.00 e os produtos de uso automotivo |
+| 4 | 8516 | Aquecedores elétricos de água, incluídos os de imersão, chuveiros ou duchas elétricos, torneiras elétricas, resistências de aquecimento, inclusive as de duchas e chuveiros elétricos e suas partes |
+| 7 | 8517.18.99 | Outros aparelhos telefônicos e videofones, exceto telefone celular |
+| 10 | 8529.10.19 | Outras antenas, exceto para telefones celulares Exceto as de uso automotivo |
+| 17 | 8536 | Aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, relés, corta-circuitos, eliminadores de onda, plugues e tomadas de corrente, suportes para lâmpadas e outros conectores, caixas de junção), para uma tensão não superior a 1.000V; conectores para fibras ópticas, feixes ou cabos de fibras ópticas - Exceto os de uso automotivo |
+| 23 | 8544,<br>7605, 7614 | Fios, cabos (incluídos os cabos coaxiais) e outros condutores, isolados ou não, para usos elétricos (incluídos os de cobre ou alumínio, envernizados ou oxidados anodicamente), mesmo com peças de conexão, inclusive fios e cabos elétricos, para tensão não superior a 1000V, de uso na construção civil; fios e cabos telefônicos e para transmissão de dados; cabos de fibras ópticas,<br>constituídos de fibras embainhadas individualmente, mesmo com condutores elétricos ou munidos de peças de conexão; cordas, cabos, tranças e semelhantes, de alumínio, não isolados para uso elétricos - Exceto para uso automotivo |
+| 27 | 9032,<br>9033.00.00 | Instrumentos e aparelhos para regulação ou controle, automáticos, suas partes e acessórios -exceto os classificados na posição 9032.89.2 e os de uso automotivo |
 
 .”
 
@@ -41,7 +49,9 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>8532</p> </td> <td> <p>Condensadores elétricos, fixos, variáveis ou ajustáveis</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 35 | 8532 | Condensadores elétricos, fixos, variáveis ou ajustáveis |
 
 ”.
 
@@ -57,7 +67,9 @@ No Anexo do Único do Protocolo ICMS 13, de 21 de março de 2014, publicado no D
 
 “...ANEXO ÚN ICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>8517.19.99</p> </td> <td> <p>Outros aparelhos telefônicos e videofones, exceto telefone celular</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 7 | 8517.19.99 | Outros aparelhos telefônicos e videofones, exceto telefone celular |
 
 ...”,
 
@@ -65,7 +77,9 @@ No Anexo do Único do Protocolo ICMS 13, de 21 de março de 2014, publicado no D
 
 “...ANEXO ÚNICO
 
-<table><tbody><tr><td> <p><br> ITEM</p> </td> <td> <p><br> NCM/SH</p> </td> <td> <p><br> DESCRIÇÃO</p> </td> </tr><tr><td> <p>7  </p> </td> <td> <p>8517.18.99  </p> </td> <td> <p>Outros aparelhos telefônicos e videofones, exceto telefone celular  </p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 7 | 8517.18.99 | Outros aparelhos telefônicos e videofones, exceto telefone celular |
 
 ...”.
 

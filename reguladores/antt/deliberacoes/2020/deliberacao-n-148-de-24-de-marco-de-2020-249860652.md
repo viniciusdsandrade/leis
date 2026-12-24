@@ -31,4 +31,16 @@ Diretor-GeralEm Exercício
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>TAF</p></td><td><p>CNPJ</p></td></tr><tr><td><p>BOA VISTA CLASSE A LOCADORA E SERVIÇOS LTDA ME</p></td><td><p>35.1509</p></td><td><p>05.952.323/0001-07</p></td></tr><tr><td><p>CLASSE A LOCADORA DE VEÍCULOS LTDA - ME</p></td><td><p>32.8793</p></td><td><p>08.212.373/0001-38</p></td></tr><tr><td><p>EMPRESA BRAULINO F OLIVEIRA LTDA</p></td><td><p>31.0427</p></td><td><p>19.542.539/0001-09</p></td></tr><tr><td><p>GISELA DA SILVA SANTOS TISSI EIRELI-ME</p></td><td><p>41.2052</p></td><td><p>22.633.092/0001-80</p></td></tr><tr><td><p>KGA TURISMO EIRELI-ME</p></td><td><p>52.1298</p></td><td><p>26.649.131/0001-98</p></td></tr><tr><td><p>LUCAS D. CEZARO - EIRELI</p></td><td><p>31.2266</p></td><td><p>17.418.249/0001-14</p></td></tr><tr><td><p>MUNDIAL TURISMO E LOCAÇÃO LTDA - ME</p></td><td><p>31.2197</p></td><td><p>15.438.664/0001-04</p></td></tr><tr><td><p>OVANDE GABRIEL PICKCIUS EIRELI</p></td><td><p>42.2087</p></td><td><p>21.807.934/0001-00</p></td></tr><tr><td><p>PANTERA TURISMO LTDA - ME</p></td><td><p>31.1188</p></td><td><p>01.042.014/0001-30</p></td></tr><tr><td><p>SBS TUR TRANSPORTE DE PASSAGEIROS LTDA</p></td><td><p>42.7808</p></td><td><p>04.127.711/0001-82</p></td></tr><tr><td><p>TRANSPORTES CAPIVARI LTDA</p></td><td><p>42.4985</p></td><td><p>86.428.661/0001-38</p></td></tr></table>
+| RAZÃO SOCIAL | TAF | CNPJ |
+| --- | --- | --- |
+| BOA VISTA CLASSE A LOCADORA E SERVIÇOS LTDA ME | 35.1509 | 05.952.323/0001-07 |
+| CLASSE A LOCADORA DE VEÍCULOS LTDA - ME | 32.8793 | 08.212.373/0001-38 |
+| EMPRESA BRAULINO F OLIVEIRA LTDA | 31.0427 | 19.542.539/0001-09 |
+| GISELA DA SILVA SANTOS TISSI EIRELI-ME | 41.2052 | 22.633.092/0001-80 |
+| KGA TURISMO EIRELI-ME | 52.1298 | 26.649.131/0001-98 |
+| LUCAS D. CEZARO - EIRELI | 31.2266 | 17.418.249/0001-14 |
+| MUNDIAL TURISMO E LOCAÇÃO LTDA - ME | 31.2197 | 15.438.664/0001-04 |
+| OVANDE GABRIEL PICKCIUS EIRELI | 42.2087 | 21.807.934/0001-00 |
+| PANTERA TURISMO LTDA - ME | 31.1188 | 01.042.014/0001-30 |
+| SBS TUR TRANSPORTE DE PASSAGEIROS LTDA | 42.7808 | 04.127.711/0001-82 |
+| TRANSPORTES CAPIVARI LTDA | 42.4985 | 86.428.661/0001-38 |

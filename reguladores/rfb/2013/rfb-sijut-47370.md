@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47370/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47370/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47370"
-sha256_texto: "312c29973199dafaef0ff795083a9bb07cdb359f63d06c5e680168b72c5da060"
+sha256_texto: "e366e40168be262fa7dcf0676f519c7e987321bf0540f7c21086b6d4ad5591d4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOB nº 13, de 29 de outubro de 2013
@@ -39,11 +39,23 @@ A empresa FAZENDA AMWAY NUTRILITE DO BRASIL LTDA faz jus à redução do imposto
 
 1- Extrato seco de frutas
 
-<table>   <tr>    <td>    <p>Capacidade Instalada Atual    (anual) </p>    </td>    <td colspan="3">    <p>880.000 (quilograma) </p>    </td>   </tr>   <tr>    <td>    <p>Capacidade Incentivada    (anual) </p>    </td>    <td colspan="3">    <p>100% da capacidade instalada    </p>    </td>   </tr>   <tr>    <td>    <p>Descrição da Atividade </p>    </td>    <td colspan="3">    <p>Fabricação de conservas de    frutas </p>    </td>   </tr>   <tr>    <td>    <p>Enquadramento do Setor    Prioritário </p>    </td>    <td colspan="3">    <p>Indústria de transformação    alimentos (Decreto 4.213, Art.2º, Inciso VI, Alínea i) </p>    </td>   </tr>   <tr>    <td>    <p>Ano em que entrou em    operação </p>    </td>    <td>    <p>2008 </p>    </td>    <td>    <p>Prazo de vigência do    benefício </p>    </td>    <td>    <p>10 anos </p>    </td>   </tr>  </table>
+<table>
+<tr><td>Capacidade Instalada Atual (anual)</td><td colspan="3">880.000 (quilograma)</td></tr>
+<tr><td>Capacidade Incentivada (anual)</td><td colspan="3">100% da capacidade instalada</td></tr>
+<tr><td>Descrição da Atividade</td><td colspan="3">Fabricação de conservas de frutas</td></tr>
+<tr><td>Enquadramento do Setor Prioritário</td><td colspan="3">Indústria de transformação alimentos (Decreto 4.213, Art.2º, Inciso VI, Alínea i)</td></tr>
+<tr><td>Ano em que entrou em operação</td><td>2008</td><td>Prazo de vigência do benefício</td><td>10 anos</td></tr>
+</table>
 
 2 - Fibras de frutas desidratadas
 
-<table>   <tr>    <td>    <p>Capacidade Instalada Atual    (anual) </p>    </td>    <td colspan="3">    <p>33.000 (quilograma) </p>    </td>   </tr>   <tr>    <td>    <p>Capacidade Incentivada    (anual) </p>    </td>    <td colspan="3">    <p>100% da capacidade instalada    </p>    </td>   </tr>   <tr>    <td>    <p>Descrição da Atividade </p>    </td>    <td colspan="3">    <p>Fabricação de conservas de    frutas </p>    </td>   </tr>   <tr>    <td>    <p>Enquadramento do Setor    Prioritário </p>    </td>    <td colspan="3">    <p>Indústria de transformação    alimentos (Decreto 4.213, Art.2º, Inciso VI, Alínea i) </p>    </td>   </tr>   <tr>    <td>    <p>Ano em que entrou em    operação </p>    </td>    <td>    <p>2008 </p>    </td>    <td>    <p>Prazo de vigência do    benefício </p>    </td>    <td>    <p>10 anos </p>    </td>   </tr>  </table>
+<table>
+<tr><td>Capacidade Instalada Atual (anual)</td><td colspan="3">33.000 (quilograma)</td></tr>
+<tr><td>Capacidade Incentivada (anual)</td><td colspan="3">100% da capacidade instalada</td></tr>
+<tr><td>Descrição da Atividade</td><td colspan="3">Fabricação de conservas de frutas</td></tr>
+<tr><td>Enquadramento do Setor Prioritário</td><td colspan="3">Indústria de transformação alimentos (Decreto 4.213, Art.2º, Inciso VI, Alínea i)</td></tr>
+<tr><td>Ano em que entrou em operação</td><td>2008</td><td>Prazo de vigência do benefício</td><td>10 anos</td></tr>
+</table>
 
 7\. Período de fruição do benefício (ano calendário): 01/01/2011 a 31/12/2020;
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59578/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59578/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59578"
-sha256_texto: "5ca9124750b671459f1e5a34d9864d9a81fb56955e5b2af47e0932771290ba72"
+sha256_texto: "02ec26a002b05ac533e09f326c01e7fb3dfb156f81d39099707c25317cfee4d2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 369, de 18 de dezembro de 2014
@@ -27,7 +27,11 @@ Declarar BAIXADA a inscrição abaixo, omissa contumaz, no Cadastro Nacional de 
 
 A declaração de baixa baseia-se na falta de apresentação, por 5 (cinco) ou mais exercícios, das seguintes declarações e demonstrativos: DIPJ, DCTF e GFIP, de acordo com o artigo 28 da supracitada IN.
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º: 11634.720302/2014-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			PAULISTANA COMERCIO DE COUROS LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			09.459.879/0001-09</p>  		</td>  	</tr>  </table>
+PROCESSO N.º: 11634.720302/2014-71
+
+CONTRIBUINTE: PAULISTANA COMERCIO DE COUROS LTDA - ME
+
+CNPJ: 09.459.879/0001-09
 
 Data de efeito a partir da publicação deste.
 

@@ -43,4 +43,7 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Código</p></td><td><p>Proposta</p></td><td><p>Valor mensal de repasse</p></td><td><p>Valor anual de repasse</p></td></tr><tr><td><p>SP</p></td><td><p>Iacanga</p></td><td><p>351910</p></td><td><p>6953395</p></td><td><p>01 USB</p></td><td><p>25000.148469/2014-63</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>12914</p></td><td><p>R$ 8.794,00</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>TOTAL/ ANO</p></td><td><p>R$ 105.528,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | SIPAR | Gestão | Código | Proposta | Valor mensal de repasse | Valor anual de repasse |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Iacanga | 351910 | 6953395 | 01 USB | 25000.148469/2014-63 | Municipal | 82.51 | 12914 | R$ 8.794,00 | R$ 105.528,00 |
+| TOTAL/ ANO | R$ 105.528,00 |  |  |  |  |  |  |  |  |  |

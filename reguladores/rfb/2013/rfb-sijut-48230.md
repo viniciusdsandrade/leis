@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48230/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48230/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48230"
-sha256_texto: "3f044d9af2916ca13c41b6358f97aeda4c5759cf798d0132d3ab90ef55b0164b"
+sha256_texto: "caf3e180424da9698e75c92b16afad786b113d77acd2fb62ccdf28878c537b88"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 34, de 29 de novembro de 2013
@@ -25,6 +25,20 @@ O CHEFE DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO - SACAT - DE PONTA G
 
 Artigo único. Declarar o cancelamento no Cadastro de Pessoas Físicas (CPF) das inscrições abaixo identificadas, por constatar multiplicidade de inscrição apurada nos respectivos processos administrativos fiscais:
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>EDERSON LUIS UNREIN </p>    </td>    <td>    <p>098.739.389-01 </p>    </td>    <td>    <p>10940.721982/2013-33 </p>    </td>   </tr>   <tr>    <td>    <p>EMERSON CARLOS DE ALMEIDA    JUNIOR </p>    </td>    <td>    <p>079.458.869-73 </p>    </td>    <td>    <p>10940.721983/2013-88 </p>    </td>   </tr>   <tr>    <td>    <p>FABIO HENRIQUE INTIMA    MARCONDES </p>    </td>    <td>    <p>079.649.679-08 </p>    </td>    <td>    <p>10940.721984/2013-22 </p>    </td>   </tr>   <tr>    <td>    <p>OSMAIR FREITAS DE ANDRADE </p>    </td>    <td>    <p>097.993.989-59 </p>    </td>    <td>    <p>10940.721985/2013-77 </p>    </td>   </tr>   <tr>    <td>    <p>PAULO ROBERTO DREHER </p>    </td>    <td>    <p>093.422.689-00 </p>    </td>    <td>    <p>10940.721986/2013-11 </p>    </td>   </tr>   <tr>    <td>    <p>PAULO SERGIO CARNEIRO </p>    </td>    <td>    <p>090.987.149-35 </p>    </td>    <td>    <p>10940.721987/2013-66 </p>    </td>   </tr>   <tr>    <td>    <p>SERGIO LUIZ TULLIO </p>    </td>    <td>    <p>092.899.919-09 </p>    </td>    <td>    <p>10940.721988/2013-19 </p>    </td>   </tr>   <tr>    <td>    <p>RUAN PABLO KONDZELSKI </p>    </td>    <td>    <p>099.170.039-24 </p>    </td>    <td>    <p>10940.721989/2013-55 </p>    </td>   </tr>   <tr>    <td>    <p>SIMONE FERREIRA </p>    </td>    <td>    <p>096.060.199-69 </p>    </td>    <td>    <p>10940.721990/2013-80 </p>    </td>   </tr>   <tr>    <td>    <p>DAIRSON ALVES </p>    </td>    <td>    <p>099.755.129-17 </p>    </td>    <td>    <p>10940.722011/2013-19 </p>    </td>   </tr>   <tr>    <td>    <p>EURIPEDES RODRIGUES SANTOS </p>    </td>    <td>    <p>092.840.929-57 </p>    </td>    <td>    <p>10940.721510/2013-81 </p>    </td>   </tr>   <tr>    <td>    <p>BRUNA PAGANO </p>    </td>    <td>    <p>099.268.999-60 </p>    </td>    <td>    <p>10940.722010/2013-66 </p>    </td>   </tr>   <tr>    <td>    <p>FLAVIO DOS SANTOS JUNIOR </p>    </td>    <td>    <p>099.755.109-73 </p>    </td>    <td>    <p>10940.722012/2013-55 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| EDERSON LUIS UNREIN | 098.739.389-01 | 10940.721982/2013-33 |
+| EMERSON CARLOS DE ALMEIDA JUNIOR | 079.458.869-73 | 10940.721983/2013-88 |
+| FABIO HENRIQUE INTIMA MARCONDES | 079.649.679-08 | 10940.721984/2013-22 |
+| OSMAIR FREITAS DE ANDRADE | 097.993.989-59 | 10940.721985/2013-77 |
+| PAULO ROBERTO DREHER | 093.422.689-00 | 10940.721986/2013-11 |
+| PAULO SERGIO CARNEIRO | 090.987.149-35 | 10940.721987/2013-66 |
+| SERGIO LUIZ TULLIO | 092.899.919-09 | 10940.721988/2013-19 |
+| RUAN PABLO KONDZELSKI | 099.170.039-24 | 10940.721989/2013-55 |
+| SIMONE FERREIRA | 096.060.199-69 | 10940.721990/2013-80 |
+| DAIRSON ALVES | 099.755.129-17 | 10940.722011/2013-19 |
+| EURIPEDES RODRIGUES SANTOS | 092.840.929-57 | 10940.721510/2013-81 |
+| BRUNA PAGANO | 099.268.999-60 | 10940.722010/2013-66 |
+| FLAVIO DOS SANTOS JUNIOR | 099.755.109-73 | 10940.722012/2013-55 |
 
 LUIZA HELENA MACHADO DE SOUSA LESSA

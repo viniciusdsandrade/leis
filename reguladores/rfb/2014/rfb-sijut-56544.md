@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56544/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56544/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56544"
-sha256_texto: "183b9239bcfe47a6c2d581df96cc1150556f5ecf09b205eb99403ac81f48c61e"
+sha256_texto: "158ce897fdb6654911203960b0f84bf52845ee8960b9ebba931b4fbd67d15a23"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 231, de 26 de setembro de 2014
@@ -25,6 +25,8 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1\. Autorizar o fornecimento de 47.760 (quarenta e sete mil, setecentos e sessenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0003-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			Marca  			Comercial  		</td>  		<td>  			Características  			do Produto  		</td>  		<td>  			<p>Quantidade  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			W  			RED LABEL  		</td>  		<td>  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos  		</td>  		<td>  			<p>47.760</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| W RED LABEL | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 47.760 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

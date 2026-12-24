@@ -31,7 +31,12 @@ Considerando a Portaria nº 582, de 20 de setembro de 2021, que aprova o Regimen
 
 **Art. 2°** fica alterado o Anexo II da Portaria ICMBio n° 554, de 25 de maio de 2020, sendo incluso o item conforme abaixo discriminado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BASES AVANÇADAS (BAV)/CENTRO DE VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>LOCALIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>BAV/CEPSUL - Florianópolis</p></td>      <td rowspan="1" colspan="1"><p>Florianópolis/SC</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BASES AVANÇADAS (BAV)/CENTRO DE VINCULAÇÃO</td><td>LOCALIDADE</td></tr>
+<tr><td>...</td><td></td><td></td></tr>
+<tr><td>18</td><td>BAV/CEPSUL - Florianópolis</td><td>Florianópolis/SC</td></tr>
+</table>
 
 **Art. 3º** Permanecem inalteradas as demais disposições da Portaria ICMBio n° 554, de 25 de maio de 2020.
 

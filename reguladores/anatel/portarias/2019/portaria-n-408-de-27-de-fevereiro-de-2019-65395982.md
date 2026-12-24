@@ -29,7 +29,11 @@ O PRESIDENTE DO CONSELHO DIRETOR DA AGÊNCIA NACIONAL DE TELECOMUNICAÇÕES, no 
 
 **Art. 4º** Em razão da transformação, o quantitativo final de Cargos Comissionados Técnicos, códigos CCT-IV, CCT-III e CCT-II, estarão distribuídos conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Quantidade após a</p><p>Portaria nº 271/2019</p></td><td><p>Quantidade proposta</p></td></tr><tr><td><p>CCT-IV</p></td><td><p>278</p></td><td><p>277</p></td></tr><tr><td><p>CCT-III</p></td><td><p>98</p></td><td><p>101</p></td></tr><tr><td><p>CCT-II</p></td><td><p>2</p></td><td><p>1</p></td></tr></table>
+| Código | Quantidade após a<br>Portaria nº 271/2019 | Quantidade proposta |
+| --- | --- | --- |
+| CCT-IV | 278 | 277 |
+| CCT-III | 98 | 101 |
+| CCT-II | 2 | 1 |
 
 **Art. 5º** Esta Portaria entrará em vigor na data da sua publicação.
 

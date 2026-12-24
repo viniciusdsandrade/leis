@@ -21,6 +21,14 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 01/2024, publicado no Diário Oficial da União de 02/01/2024, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola de Belas Artes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Expressão Gráfica e Tridimensional</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Ergonomia / Design</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.033962/2024-61</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Arthur Thiago Thamay Medeiros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Kamyla Lemes Soares</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Escola de Belas Artes |
+| --- | --- |
+| Departamento: Expressão Gráfica e Tridimensional | Área de Conhecimento: Ergonomia / Design |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.033962/2024-61 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Arthur Thiago Thamay Medeiros |
+| 2º | Kamyla Lemes Soares |
 
 Jeilson Barreto Andrade

@@ -31,11 +31,23 @@ CONSIDERANDO o deliberado na 96ª Reunião Plenária do CREF8/AM-AC-RO-RR realiz
 
 SUPLEMENTAÇÃO DA RECEITA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.06.002</p></td>      <td rowspan="1" colspan="1"><p>Transferências</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Superávit Financeiro</p></td>      <td rowspan="1" colspan="1"><p>267.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>467.600,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>6.2.1.1.01.06.002</td><td>Transferências</td><td>200.000,00</td></tr>
+<tr><td>6.2.1.4.01.01.001</td><td>Superávit Financeiro</td><td>267.600,00</td></tr>
+<tr><td colspan="2">TOTAL</td><td>467.600,00</td></tr>
+</table>
 
 SUPLEMENTAÇÃO DA DESPESA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.049</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Instrutores</p></td>      <td rowspan="1" colspan="1"><p>160.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.063</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Publicidade Institucional</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.110</p></td>      <td rowspan="1" colspan="1"><p>Locação de Veículos</p></td>      <td rowspan="1" colspan="1"><p>37.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.115</p></td>      <td rowspan="1" colspan="1"><p>Fornecimento de Alimentação</p></td>      <td rowspan="1" colspan="1"><p>70.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>467.600,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>6.2.2.1.01.01.049</td><td>Serviços de Instrutores</td><td>160.000,00</td></tr>
+<tr><td>6.2.2.1.01.01.063</td><td>Serviços de Publicidade Institucional</td><td>200.000,00</td></tr>
+<tr><td>6.2.2.1.01.01.110</td><td>Locação de Veículos</td><td>37.600,00</td></tr>
+<tr><td>6.2.2.1.01.01.115</td><td>Fornecimento de Alimentação</td><td>70.000,00</td></tr>
+<tr><td colspan="2">TOTAL</td><td>467.600,00</td></tr>
+</table>
 
 **Art. 2º** - Esta Resolução entra em vigor na data de sua publicação.
 

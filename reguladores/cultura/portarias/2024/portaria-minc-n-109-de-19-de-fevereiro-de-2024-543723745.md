@@ -33,4 +33,9 @@ MÁRCIO TAVARES DOS SANTOS
 
 QUADRO DEMONSTRATIVO DAS ALTERAÇÕES DE CATEGORIA DE FUNÇÕES COMISSIONADAS EXECUTIVAS DA SUBSECRETARIA DE GESTÃO DE PRESTAÇÃO E TOMADA DE CONTAS (SGPTC) DA SECRETARIA-EXECUTIVA DO MINISTÉRIO DA CULTURA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da SGPTC</p></td>      <td rowspan="1" colspan="1"><p>Código/Nível da Função Atual</p></td>      <td rowspan="1" colspan="1"><p>Código/Nível da Função Alterado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATE</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.05</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGCON</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.05</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGCON</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.02</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SGPTC</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.03</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.03</p></td>     </tr>    </tbody>   </table>
+| Unidade da SGPTC | Código/Nível da Função Atual | Código/Nível da Função Alterado |
+| --- | --- | --- |
+| CATE | FCE 2.05 | FCE 1.05 |
+| CGCON | FCE 2.05 | FCE 1.05 |
+| CGCON | FCE 2.02 | FCE 1.02 |
+| SGPTC | FCE 2.03 | FCE 1.03 |

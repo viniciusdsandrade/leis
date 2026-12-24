@@ -27,8 +27,17 @@ Fernando Marcondes de Araújo Leão
 
 ## ANEXO I — VALOR DA TARIFA DÁGUA, PARCELA K2, PARA O PROJETO IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2022/2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p><p>K2.1 (R$/1000m3) K2.2(R$/hamês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Baixo Acaraú (pequenos produtores e técnicos)</p></td>      <td rowspan="1" colspan="1"><p>19,00</p></td>      <td rowspan="1" colspan="1"><p></p><p>35,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Baixo Acaraú (empresa e propriedade adjacente)</p></td>      <td rowspan="1" colspan="1"><p>22,00</p></td>      <td rowspan="1" colspan="1"><p>35,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="2">Tarifa d'água K2<br>K2.1 (R$/1000m3) K2.2(R$/hamês)</td></tr>
+<tr><td>CEST-CE</td><td>Baixo Acaraú (pequenos produtores e técnicos)</td><td>19,00</td><td>35,00</td></tr>
+<tr><td></td><td>Baixo Acaraú (empresa e propriedade adjacente)</td><td>22,00</td><td>35,00</td></tr>
+</table>
 
 ## ANEXO II — PREVISÃO DE ARRECADAÇÃO DA TARIFA K2 DO PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2022/2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Baixo Acaraú</p></td>      <td rowspan="1" colspan="1"><p>1.760.382,48</p></td>      <td rowspan="1" colspan="1"><p>3.749.621,82</p></td>      <td rowspan="1" colspan="1"><p>5.510.004,30</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="3">Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$</td></tr>
+<tr><td>CEST-CE</td><td>Baixo Acaraú</td><td>1.760.382,48</td><td>3.749.621,82</td><td>5.510.004,30</td></tr>
+</table>

@@ -21,7 +21,28 @@ O Conselho Universitário da Universidade Federal de Ouro Preto, em sua Reunião
 
 **Art. 1º** Homologar o resultado final do Concurso Público para o provimento de cargos da carreira Técnico-Administrativa em Educação, objeto do EDITAL PROGEP Nº 87, de 21 de dezembro de 2023, conforme disposto:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Cargo: 206 - Farmacêutico/Análises clínicas, Biologia molecular, Exames de DNA, Genética humana, Histopatologia, Histoquímica, Imunopatologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CAMPUS: OURO PRETO/MARIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101588</p></td>      <td rowspan="1" colspan="1"><p>TATIANE ROQUETE AMPARO</p></td>      <td rowspan="1" colspan="1"><p>91,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103668</p></td>      <td rowspan="1" colspan="1"><p>LORRANA CACHUITE MENDES ROCHA</p></td>      <td rowspan="1" colspan="1"><p>86,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100793</p></td>      <td rowspan="1" colspan="1"><p>SERGIO DE ASSIS BATISTA</p></td>      <td rowspan="1" colspan="1"><p>85,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100836</p></td>      <td rowspan="1" colspan="1"><p>NATALIA ROCHA BARBOZA</p></td>      <td rowspan="1" colspan="1"><p>83,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101552</p></td>      <td rowspan="1" colspan="1"><p>QUENIA JANAINA TOMAZ DE CASTRO</p></td>      <td rowspan="1" colspan="1"><p>81,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103925</p></td>      <td rowspan="1" colspan="1"><p>RAQUEL DE SAVIO MARTINS SILVA</p></td>      <td rowspan="1" colspan="1"><p>75,00</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: NEGROS (PRETOS E PARDOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101588</p></td>      <td rowspan="1" colspan="1"><p>TATIANE ROQUETE AMPARO</p></td>      <td rowspan="1" colspan="1"><p>91,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100836</p></td>      <td rowspan="1" colspan="1"><p>NATALIA ROCHA BARBOZA</p></td>      <td rowspan="1" colspan="1"><p>83,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101552</p></td>      <td rowspan="1" colspan="1"><p>QUENIA JANAINA TOMAZ DE CASTRO</p></td>      <td rowspan="1" colspan="1"><p>81,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102881</p></td>      <td rowspan="1" colspan="1"><p>AMANDA PATRICIA GONCALVES</p></td>      <td rowspan="1" colspan="1"><p>74,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: PcD (Pessoa com Deficiência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Cargo: 206 - Farmacêutico/Análises clínicas, Biologia molecular, Exames de DNA, Genética humana, Histopatologia, Histoquímica, Imunopatologia</td></tr>
+<tr><td colspan="4">CAMPUS: OURO PRETO/MARIANA</td></tr>
+<tr><td colspan="4">MODALIDADE: AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>INSCRIÇÃO</td><td>NOME</td><td>PONTUAÇÃO</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td>101588</td><td>TATIANE ROQUETE AMPARO</td><td>91,00</td><td>1º</td></tr>
+<tr><td>103668</td><td>LORRANA CACHUITE MENDES ROCHA</td><td>86,00</td><td>2º</td></tr>
+<tr><td>100793</td><td>SERGIO DE ASSIS BATISTA</td><td>85,00</td><td>3º</td></tr>
+<tr><td>100836</td><td>NATALIA ROCHA BARBOZA</td><td>83,00</td><td>4º</td></tr>
+<tr><td>101552</td><td>QUENIA JANAINA TOMAZ DE CASTRO</td><td>81,00</td><td>5º</td></tr>
+<tr><td>103925</td><td>RAQUEL DE SAVIO MARTINS SILVA</td><td>75,00</td><td>6º</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: NEGROS (PRETOS E PARDOS)</td></tr>
+<tr><td>101588</td><td>TATIANE ROQUETE AMPARO</td><td>91,00</td><td>1º</td></tr>
+<tr><td>100836</td><td>NATALIA ROCHA BARBOZA</td><td>83,00</td><td>2º</td></tr>
+<tr><td>101552</td><td>QUENIA JANAINA TOMAZ DE CASTRO</td><td>81,00</td><td>3º</td></tr>
+<tr><td>102881</td><td>AMANDA PATRICIA GONCALVES</td><td>74,00</td><td>4º</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: PcD (Pessoa com Deficiência)</td></tr>
+<tr><td colspan="4">Não houve candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** O prazo de validade do Concurso Público de Provas e Títulos, tratado nesta Resolução, será de dois anos, prorrogável por igual período, contado a partir da data de publicação da homologação do concurso no Diário Oficial da União, conforme o disposto no item 1.5 do Edital PROGEP 87/2023.
 

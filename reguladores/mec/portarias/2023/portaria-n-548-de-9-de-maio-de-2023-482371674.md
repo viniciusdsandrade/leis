@@ -23,79 +23,184 @@ O DIRETOR-GERAL DO CENTRO FEDERAL DE EDUCAÇÃO TECNOLÓGICA CELSO SUCKOW DA FON
 
 UNED ANGRA DOS REIS - ENGENHARIA ELÉTRICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HIGOR OLIVEIRA DA CUNHA</p></td>      <td rowspan="1" colspan="1"><p>4,77</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LAYS RODRIGUES REZENDE</p></td>      <td rowspan="1" colspan="1"><p>4,19</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLAUDIO ERNESTO PONCE SALDIAS</p></td>      <td rowspan="1" colspan="1"><p>3,58</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARLOS EDILSON SANTANA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>2,75</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| HIGOR OLIVEIRA DA CUNHA | 4,77 | 1º COLOCADO |
+| LAYS RODRIGUES REZENDE | 4,19 | 2º COLOCADO |
+| CLAUDIO ERNESTO PONCE SALDIAS | 3,58 | 3º COLOCADO |
+| CARLOS EDILSON SANTANA DOS SANTOS | 2,75 | 4º COLOCADO |
 
 UNED ANGRA DOS REIS - ENGENHARIA MECÂNICA (processos de fabricação/mecânica dos sólidos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCAS DE MENDONÇA NEUBA</p></td>      <td rowspan="1" colspan="1"><p>5,57</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUIS EDUARDO DA CUNHA FERRO</p></td>      <td rowspan="1" colspan="1"><p>5,50</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDRÉ VICTOR DA SILVA CASTILHO</p></td>      <td rowspan="1" colspan="1"><p>5,47</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DANIEL KIOSHI KAWASAKI CAVALCANTI</p></td>      <td rowspan="1" colspan="1"><p>5,37</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULIO CESAR DE CASTRO BASILIO</p></td>      <td rowspan="1" colspan="1"><p>5,20</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| LUCAS DE MENDONÇA NEUBA | 5,57 | 1º COLOCADO |
+| LUIS EDUARDO DA CUNHA FERRO | 5,50 | 2º COLOCADO |
+| ANDRÉ VICTOR DA SILVA CASTILHO | 5,47 | 3º COLOCADO |
+| DANIEL KIOSHI KAWASAKI CAVALCANTI | 5,37 | 4º COLOCADO |
+| JULIO CESAR DE CASTRO BASILIO | 5,20 | 5º COLOCADO |
 
 UNED ANGRA DOS REIS - ENGENHARIA METALÚRGICA (Metalurgia Extrativa: Processamento Mineral e Siderurgia)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FABÍOLA DE SOUZA VIANA</p></td>      <td rowspan="1" colspan="1"><p>6,33</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRISCILA SOUSA NILO MENDES</p></td>      <td rowspan="1" colspan="1"><p>6,03</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LÍVIO DE CARVALHO VALERIANO</p></td>      <td rowspan="1" colspan="1"><p>5,57</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GUSTAVO COQUI BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>4,67</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| FABÍOLA DE SOUZA VIANA | 6,33 | 1º COLOCADO |
+| PRISCILA SOUSA NILO MENDES | 6,03 | 2º COLOCADO |
+| LÍVIO DE CARVALHO VALERIANO | 5,57 | 3º COLOCADO |
+| GUSTAVO COQUI BARBOSA | 4,67 | 4º COLOCADO |
 
 UNED ITAGUAÍ - ADMINISTRAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JORGE VIEIRA DA ROCHA</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALEX SANTIAGO NINA</p></td>      <td rowspan="1" colspan="1"><p>8,86</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIEGO DE OLIVEIRA DA CUNHA</p></td>      <td rowspan="1" colspan="1"><p>7,42</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FRANCISCO CARLOS MARTINS</p></td>      <td rowspan="1" colspan="1"><p>7,12</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| JORGE VIEIRA DA ROCHA | 9,00 | 1º COLOCADO |
+| ALEX SANTIAGO NINA | 8,86 | 2º COLOCADO |
+| DIEGO DE OLIVEIRA DA CUNHA | 7,42 | 3º COLOCADO |
+| FRANCISCO CARLOS MARTINS | 7,12 | 4º COLOCADO |
 
 UNED ITAGUAÍ - ENGENHARIA DE PRODUÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>WALLACE DA SILVA CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAROLINA MAIA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>7,07</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUIS EDUARDO SANTOS FORTES</p></td>      <td rowspan="1" colspan="1"><p>6,90</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDRÉ LUÍS DE OLIVEIRA COUTINHO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,50</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAFAEL MAGALHÃES LYRA</p></td>      <td rowspan="1" colspan="1"><p>5,63</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EYKO MEDEIROS RIOS</p></td>      <td rowspan="1" colspan="1"><p>5,20</p></td>      <td rowspan="1" colspan="1"><p>6º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GUILHERME TEÓFILO</p></td>      <td rowspan="1" colspan="1"><p>4,33</p></td>      <td rowspan="1" colspan="1"><p>7º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| WALLACE DA SILVA CARVALHO | 8,33 | 1º COLOCADO |
+| CAROLINA MAIA DOS SANTOS | 7,07 | 2º COLOCADO |
+| LUIS EDUARDO SANTOS FORTES | 6,90 | 3º COLOCADO |
+| ANDRÉ LUÍS DE OLIVEIRA COUTINHO DA SILVA | 6,50 | 4º COLOCADO |
+| RAFAEL MAGALHÃES LYRA | 5,63 | 5º COLOCADO |
+| EYKO MEDEIROS RIOS | 5,20 | 6º COLOCADO |
+| GUILHERME TEÓFILO | 4,33 | 7º COLOCADO |
 
 UNED ITAGUAÍ - ENGENHARIA MECÂNICA (Ciências Térmicas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NELSON RODRIGUES BRAGA JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>7,20</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARLOS EVERSON DE OLIVEIRA TEIXEIRA</p></td>      <td rowspan="1" colspan="1"><p>3,37</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>WALLACE RAMOS ROSENDO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>3,15</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>WALLICE MEDEIROS DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>2,73</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| NELSON RODRIGUES BRAGA JUNIOR | 7,20 | 1º COLOCADO |
+| CARLOS EVERSON DE OLIVEIRA TEIXEIRA | 3,37 | 2º COLOCADO |
+| WALLACE RAMOS ROSENDO DA SILVA | 3,15 | 3º COLOCADO |
+| WALLICE MEDEIROS DE SOUZA | 2,73 | 4º COLOCADO |
 
 UNIDADE MARACANÃ - ADMINISTRAÇÃO FINANCEIRA/CONTABILIDADE/ADMINISTRAÇÃO GERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FABIO AQUINO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>9,33</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RICARDO NASCIMENTO FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>6,53</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FABIO DE SOUZA BRANDÃO</p></td>      <td rowspan="1" colspan="1"><p>6,33</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAFAEL MOREIRA GUIMARÃES</p></td>      <td rowspan="1" colspan="1"><p>6,07</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BARBARA MARIA CORREIA SOARES D'AFONSECA</p></td>      <td rowspan="1" colspan="1"><p>4,33</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOÃO LUIZ DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>3,67</p></td>      <td rowspan="1" colspan="1"><p>6º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| FABIO AQUINO DA SILVA | 9,33 | 1º COLOCADO |
+| RICARDO NASCIMENTO FERREIRA | 6,53 | 2º COLOCADO |
+| FABIO DE SOUZA BRANDÃO | 6,33 | 3º COLOCADO |
+| RAFAEL MOREIRA GUIMARÃES | 6,07 | 4º COLOCADO |
+| BARBARA MARIA CORREIA SOARES D'AFONSECA | 4,33 | 5º COLOCADO |
+| JOÃO LUIZ DA SILVA | 3,67 | 6º COLOCADO |
 
 UNIDADE MARACANÃ - ARTES (Artes visuais e/ou dança)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLAUDIA MELE</p></td>      <td rowspan="1" colspan="1"><p>9,83</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JESSICA GONÇALVES LIMA</p></td>      <td rowspan="1" colspan="1"><p>9,33</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MYLLENA ARAUJO GOMES</p></td>      <td rowspan="1" colspan="1"><p>8,20</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALINE DE OLIVEIRA BERNARDI</p></td>      <td rowspan="1" colspan="1"><p>8,03</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOANA DE FREITAS CERTO</p></td>      <td rowspan="1" colspan="1"><p>7,80</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| CLAUDIA MELE | 9,83 | 1º COLOCADO |
+| JESSICA GONÇALVES LIMA | 9,33 | 2º COLOCADO |
+| MYLLENA ARAUJO GOMES | 8,20 | 3º COLOCADO |
+| ALINE DE OLIVEIRA BERNARDI | 8,03 | 4º COLOCADO |
+| JOANA DE FREITAS CERTO | 7,80 | 5º COLOCADO |
 
 UNIDADE MARACANÃ - ENGENHARIA DE PRODUÇÃO (Perfil: Finanças)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LEONARDO SOARES FRANCISCO DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>8,77</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIEGO CESAR CAVALCANTI DE ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>4,17</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRENO DOS SANTOS DE ASSIS</p></td>      <td rowspan="1" colspan="1"><p>1,83</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCIO DE FREITAS SANTA ANA</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| LEONARDO SOARES FRANCISCO DE ALMEIDA | 8,77 | 1º COLOCADO |
+| DIEGO CESAR CAVALCANTI DE ANDRADE | 4,17 | 2º COLOCADO |
+| BRENO DOS SANTOS DE ASSIS | 1,83 | 3º COLOCADO |
+| MARCIO DE FREITAS SANTA ANA | 1,00 | 4º COLOCADO |
 
 UNIDADE MARACANÃ - HISTÓRIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAROLINA PAZOS PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>9,83</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ARIANE CARVALHO DA CRUZ</p></td>      <td rowspan="1" colspan="1"><p>9,53</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AGUIOMAR RODRIGUES BRUNO</p></td>      <td rowspan="1" colspan="1"><p>9,50</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRISCILA MUSQUIM ALCANTARA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>9,40</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARLOS EDUARDO DIAS SOUZA</p></td>      <td rowspan="1" colspan="1"><p>8,73</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| CAROLINA PAZOS PEREIRA | 9,83 | 1º COLOCADO |
+| ARIANE CARVALHO DA CRUZ | 9,53 | 2º COLOCADO |
+| AGUIOMAR RODRIGUES BRUNO | 9,50 | 3º COLOCADO |
+| PRISCILA MUSQUIM ALCANTARA DE OLIVEIRA | 9,40 | 4º COLOCADO |
+| CARLOS EDUARDO DIAS SOUZA | 8,73 | 5º COLOCADO |
 
 UNIDADE MARACANÃ - LINGUA PORTUGUESA E LITERATURA BRASILEIRA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANE CAROLINE SOUZA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>9,97</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DAYHANE ALVES ESCOBAR RIBEIRO PAES</p></td>      <td rowspan="1" colspan="1"><p>9,83</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PÂMELA FAGUNDES TRAVASSOS</p></td>      <td rowspan="1" colspan="1"><p>9,20</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>KARLA MENEZES LOPES NIELS</p></td>      <td rowspan="1" colspan="1"><p>9,07</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLAUDIA CRISTINA MENDES GIESEL</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| ANE CAROLINE SOUZA DOS SANTOS | 9,97 | 1º COLOCADO |
+| DAYHANE ALVES ESCOBAR RIBEIRO PAES | 9,83 | 2º COLOCADO |
+| PÂMELA FAGUNDES TRAVASSOS | 9,20 | 3º COLOCADO |
+| KARLA MENEZES LOPES NIELS | 9,07 | 4º COLOCADO |
+| CLAUDIA CRISTINA MENDES GIESEL | 9,00 | 5º COLOCADO |
 
 UNED NOVA FRIBURGO - HISTÓRIA DA ARTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA PAULA CHAVES MELLO</p></td>      <td rowspan="1" colspan="1"><p>9,63</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRUNA GOMES DA COSTA</p></td>      <td rowspan="1" colspan="1"><p>9,29</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARIA IZABEL ESCANO DUARTE DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>8,46</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA CARLA DE BRITO</p></td>      <td rowspan="1" colspan="1"><p>6,24</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| ANA PAULA CHAVES MELLO | 9,63 | 1º COLOCADO |
+| BRUNA GOMES DA COSTA | 9,29 | 2º COLOCADO |
+| MARIA IZABEL ESCANO DUARTE DE SOUZA | 8,46 | 3º COLOCADO |
+| ANA CARLA DE BRITO | 6,24 | 4º COLOCADO |
 
 UNED NOVA IGUAÇU - ENGENHARIA MECÂNICA (Perfil: Termofluidos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PEDRO ROBERTO BARBOSA ROCHA</p></td>      <td rowspan="1" colspan="1"><p>6,13</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DOUGLAS MONTEIRO ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>5,67</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LINCOLN CAMPELO DIAS</p></td>      <td rowspan="1" colspan="1"><p>5,44</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALEXANDRE HASTENREITER ASSUMPÇÃO</p></td>      <td rowspan="1" colspan="1"><p>5,29</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALESSANDER SÁ DO CARMO</p></td>      <td rowspan="1" colspan="1"><p>5,22</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| PEDRO ROBERTO BARBOSA ROCHA | 6,13 | 1º COLOCADO |
+| DOUGLAS MONTEIRO ANDRADE | 5,67 | 2º COLOCADO |
+| LINCOLN CAMPELO DIAS | 5,44 | 3º COLOCADO |
+| ALEXANDRE HASTENREITER ASSUMPÇÃO | 5,29 | 4º COLOCADO |
+| ALESSANDER SÁ DO CARMO | 5,22 | 5º COLOCADO |
 
 UNED PETRÓPOLIS - TURISMO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGINALDO LIMA DE MOURA MUNIZ</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>WALLACE ARAUJO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,90</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FERNANDA GOMES DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,10</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LEANDRO EUSTÁQUIO GOMES</p></td>      <td rowspan="1" colspan="1"><p>8,03</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENATA CAMARA BANDEIRA DE FIGUEIREDO</p></td>      <td rowspan="1" colspan="1"><p>7,60</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| REGINALDO LIMA DE MOURA MUNIZ | 9,00 | 1º COLOCADO |
+| WALLACE ARAUJO DE OLIVEIRA | 8,90 | 2º COLOCADO |
+| FERNANDA GOMES DE OLIVEIRA | 8,10 | 3º COLOCADO |
+| LEANDRO EUSTÁQUIO GOMES | 8,03 | 4º COLOCADO |
+| RENATA CAMARA BANDEIRA DE FIGUEIREDO | 7,60 | 5º COLOCADO |
 
 UNED VALENÇA - ADMINISTRAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RODRIGO VENTURA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>7,33</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SABRINA DOS SANTOS VIDIGAL MARTINS</p></td>      <td rowspan="1" colspan="1"><p>3,97</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUIZ ANTONIO DA SILVA JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>2,47</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADIVAL DE SOUSA MONTEIRO</p></td>      <td rowspan="1" colspan="1"><p>2,33</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| RODRIGO VENTURA DA SILVA | 7,33 | 1º COLOCADO |
+| SABRINA DOS SANTOS VIDIGAL MARTINS | 3,97 | 2º COLOCADO |
+| LUIZ ANTONIO DA SILVA JUNIOR | 2,47 | 3º COLOCADO |
+| ADIVAL DE SOUSA MONTEIRO | 2,33 | 4º COLOCADO |
 
 UNED VALENÇA - CIÊNCIA E TECNOLOGIA DE ALIMENTOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAULO CEZAR DA CUNHA JÚNIOR</p></td>      <td rowspan="1" colspan="1"><p>8,63</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FERNANDO ANTÔNIO ANJO</p></td>      <td rowspan="1" colspan="1"><p>8,53</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALYNE ALVES NUNES OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>6,73</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FABIANE FERREIRA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>6,00</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| PAULO CEZAR DA CUNHA JÚNIOR | 8,63 | 1º COLOCADO |
+| FERNANDO ANTÔNIO ANJO | 8,53 | 2º COLOCADO |
+| ALYNE ALVES NUNES OLIVEIRA | 6,73 | 3º COLOCADO |
+| FABIANE FERREIRA DOS SANTOS | 6,00 | 4º COLOCADO |
 
 UNED VALENÇA - CONTABILIDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUGUSTO BAADE ACCARINO YUNES ROCHA</p></td>      <td rowspan="1" colspan="1"><p>4,47</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JERONIMO TADEU FERNANDES DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>2,83</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| AUGUSTO BAADE ACCARINO YUNES ROCHA | 4,47 | 1º COLOCADO |
+| JERONIMO TADEU FERNANDES DOS SANTOS | 2,83 | 2º COLOCADO |
 
 UNED VALENÇA - DIREITO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCAS STEFANO RANGEL DE ARAÚJO</p></td>      <td rowspan="1" colspan="1"><p>7,97</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MYLENA DEVEZAS SOUZA</p></td>      <td rowspan="1" colspan="1"><p>7,07</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FERNANDA BRAGANÇA MOREIRA</p></td>      <td rowspan="1" colspan="1"><p>6,33</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAULO CUCONATO</p></td>      <td rowspan="1" colspan="1"><p>6,07</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMANDA MACHADO DE LIZ</p></td>      <td rowspan="1" colspan="1"><p>5,87</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| LUCAS STEFANO RANGEL DE ARAÚJO | 7,97 | 1º COLOCADO |
+| MYLENA DEVEZAS SOUZA | 7,07 | 2º COLOCADO |
+| FERNANDA BRAGANÇA MOREIRA | 6,33 | 3º COLOCADO |
+| PAULO CUCONATO | 6,07 | 4º COLOCADO |
+| AMANDA MACHADO DE LIZ | 5,87 | 5º COLOCADO |
 
 UNED VALENÇA - GEOGRAFIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ROBERTA PEREIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>9,70</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FLAVIANE DE FÁTIMA CÂNDIDA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>8,40</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RICARDO SIERPE VIDAL SILVA</p></td>      <td rowspan="1" colspan="1"><p>8,17</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FERNANDO MOREIRA DE SÁ BRITO</p></td>      <td rowspan="1" colspan="1"><p>7,20</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| ROBERTA PEREIRA DA SILVA | 9,70 | 1º COLOCADO |
+| FLAVIANE DE FÁTIMA CÂNDIDA DE SOUZA | 8,40 | 2º COLOCADO |
+| RICARDO SIERPE VIDAL SILVA | 8,17 | 3º COLOCADO |
+| FERNANDO MOREIRA DE SÁ BRITO | 7,20 | 4º COLOCADO |
 
 **Art. 2º.** Esta portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

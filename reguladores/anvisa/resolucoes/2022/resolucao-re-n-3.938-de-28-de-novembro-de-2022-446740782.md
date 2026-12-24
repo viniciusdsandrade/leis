@@ -29,4 +29,6 @@ CLAUDIOSVAM MARTINS ALVES DE SOUSA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº de Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da petição/Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Cancelamento</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09.011.459/0001-65</p></td>      <td rowspan="1" colspan="1"><p>25351.516886/2022-73</p></td>      <td rowspan="1" colspan="1"><p>2606029/22-9</p></td>      <td rowspan="1" colspan="1"><p><strong>4939494/22-5</strong></p></td>      <td rowspan="1" colspan="1"><p>10483 - ENSAIOS CLÍNICOS - Anuência em Processo de Pesquisa Clínica de ORPC's - Medicamentos Sintéticos</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº de Processo** | **Expediente da petição/Processo** | **Expediente do Pedido de Cancelamento** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| 09.011.459/0001-65 | 25351.516886/2022-73 | 2606029/22-9 | **4939494/22-5** | 10483 - ENSAIOS CLÍNICOS - Anuência em Processo de Pesquisa Clínica de ORPC's - Medicamentos Sintéticos |

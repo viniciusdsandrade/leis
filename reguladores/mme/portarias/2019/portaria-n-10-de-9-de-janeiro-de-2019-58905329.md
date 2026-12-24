@@ -119,14 +119,48 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Robert David Klein</p></td><td><p>CPF: 056.185.937-00</p></td></tr><tr><td><p>Representante legal: Nicolas Paul Antoine Thouverez</p></td><td><p>CPF: 233.971.118-54</p></td></tr><tr><td><p>Responsável técnico: Vitor Rodrigo Alves Emerenciano</p></td><td><p>CPF: 046.596.904-66</p></td></tr><tr><td><p>Contador: Olivia Raquel Vieira dos Santos</p></td><td><p>CPF: 118.055.627-54</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>82.877.670,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>2.220.170,00</p></td></tr><tr><td><p>Outros</p></td><td><p>5.129.670,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>90.227.510,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>75.211.480,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>2.014.800,00</p></td></tr><tr><td><p>Outros</p></td><td><p>4.655.170,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>81.881.450,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de fevereiro de 2023 a 1º de dezembro de 2023.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Robert David Klein | CPF: 056.185.937-00 |
+| Representante legal: Nicolas Paul Antoine Thouverez | CPF: 233.971.118-54 |
+| Responsável técnico: Vitor Rodrigo Alves Emerenciano | CPF: 046.596.904-66 |
+| Contador: Olivia Raquel Vieira dos Santos | CPF: 118.055.627-54 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 82.877.670,00 |
+| Serviços | 2.220.170,00 |
+| Outros | 5.129.670,00 |
+| Total (1) | 90.227.510,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 75.211.480,00 |
+| Serviços | 2.014.800,00 |
+| Outros | 4.655.170,00 |
+| Total (2) | 81.881.450,00 |
+| Período de execução do projeto: De 1º de fevereiro de 2023 a 1º de dezembro de 2023. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social - Voltalia Energia do Brasil Ltda.</p></td><td><p>CNPJ 08.351.042/0001-89</p></td><td><p>Participação 100 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social - Voltalia Energia do Brasil Ltda. | CNPJ 08.351.042/0001-89 | Participação 100 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Vila Ceará I</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td><p></p></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>716.399</p></td><td><p>9.438.403</p></td></tr><tr><td><p>2</p></td><td><p>716.399</p></td><td><p>9.438.175</p></td></tr><tr><td><p>3</p></td><td><p>716.399</p></td><td><p>9.437.947</p></td></tr><tr><td><p>4</p></td><td><p>716.399</p></td><td><p>9.437.719</p></td></tr><tr><td><p>5</p></td><td><p>716.399</p></td><td><p>9.437.491</p></td></tr><tr><td><p>6</p></td><td><p>716.399</p></td><td><p>9.437.263</p></td></tr><tr><td><p>7</p></td><td><p>716.399</p></td><td><p>9.437.035</p></td></tr><tr><td><p>8</p></td><td><p>716.399</p></td><td><p>9.436.807</p></td></tr><tr><td><p>9</p></td><td><p>717.735</p></td><td><p>9.435.678</p></td></tr><tr><td><p>10</p></td><td><p>717.735</p></td><td><p>9.435.450</p></td></tr><tr><td><p>11</p></td><td><p>717.735</p></td><td><p>9.435.222</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Vila Ceará I |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 716.399 | 9.438.403 |
+| 2 | 716.399 | 9.438.175 |
+| 3 | 716.399 | 9.437.947 |
+| 4 | 716.399 | 9.437.719 |
+| 5 | 716.399 | 9.437.491 |
+| 6 | 716.399 | 9.437.263 |
+| 7 | 716.399 | 9.437.035 |
+| 8 | 716.399 | 9.436.807 |
+| 9 | 717.735 | 9.435.678 |
+| 10 | 717.735 | 9.435.450 |
+| 11 | 717.735 | 9.435.222 |
 
 Fuso/Datum: 24S/SIRGAS2000.

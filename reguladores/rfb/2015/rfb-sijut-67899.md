@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67899/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67899/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67899"
-sha256_texto: "61f51928734b01fef887c3a2437fb9dd6393b5ebcdade510ece2ddba0efc2708"
+sha256_texto: "6cb3744c234adb2ded264f743dfab84ad22ae7da3057cdfece6a9a78d4e9c6a7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/BHE nº 14, de 17 de setembro de 2015
@@ -35,4 +35,7 @@ ORLANDO SOARES DOS SANTOS
 
 ANEXO ÚNCO
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>EXTRATO  				CONCESSÃO ANP / BLOCO / IDENTIFICAÇÃO</p>  			</td>  			<td>  				<p>44/2013,  				ES-T-496, ES-T-496_R11</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CONTRATO  				DE CONCESSÃO ANP   				</p>  			</td>  			<td>  				<p>48610.005457/2013-81  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>TERMO  				FINAL - EXPLORAÇÃO / PRODUÇÃO</p>  			</td>  			<td>  				<p>31  				de dezembro de 2020   				</p>  			</td>  		</tr>  	</table>
+| EXTRATO CONCESSÃO ANP / BLOCO / IDENTIFICAÇÃO | 44/2013, ES-T-496, ES-T-496\_R11 |
+| --- | --- |
+| CONTRATO DE CONCESSÃO ANP | 48610.005457/2013-81 |
+| TERMO FINAL - EXPLORAÇÃO / PRODUÇÃO | 31 de dezembro de 2020 |

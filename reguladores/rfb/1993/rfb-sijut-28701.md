@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/28701/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28701/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "28701"
-sha256_texto: "cd57f362dd4b6435bd17472f719dbbac3131fbcf8beeb8d6d9bd0d99a65fbd99"
+sha256_texto: "593f5523aae3ef41549729dc3eedc4dfc12487cdbb8d5c335df4fd5b39b11d45"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 564, de 26 de outubro de 1993
@@ -27,7 +27,9 @@ O MINISTRO DE ESTADO DA FAZENDA, no uso da atribuição que lhe é conferida pel
 
 CÓDIGO DA TAB MERCADORIA 8805.20.0000 "Ex" 001 - Aparelhos simuladores de vôo de aeronaves com peso superior a 20.000 Kg.
 
-<table>   <tr>    <td>    <p>CÓDIGO DA TAB</p>    </td>    <td>    <p>MERCADORIA</p>    </td>   </tr>   <tr>    <td>    <p>8805.20.0000</p>    </td>    <td>    <p>"Ex"    001 - Aparelhos simuladores de vôo de aeronaves com peso superior a 20.000    Kg.</p>    </td>   </tr>  </table>
+| CÓDIGO DA TAB | MERCADORIA |
+| --- | --- |
+| 8805.20.0000 | "Ex" 001 - Aparelhos simuladores de vôo de aeronaves com peso superior a 20.000 Kg. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União, podendo ser revogada, a qualquer tempo, se assim o recomendar o interesse nacional.
 

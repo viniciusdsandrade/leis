@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>YUNIEL CHIVAS MARCHECO</p></td><td><p>G011815-1</p></td><td><p>3501822</p></td><td><p>25000.068434/2014-41</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| YUNIEL CHIVAS MARCHECO | G011815-1 | 3501822 | 25000.068434/2014-41 |

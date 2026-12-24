@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4730/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4730/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4730"
-sha256_texto: "1153991fa5c149d76e4f841d4f5dd3fe32364a99a40882f3593dcfc94a7fd4a6"
+sha256_texto: "2b7d9e9bd706e13d185d7490f38f72220e02bf9a74879c6ed025f58e220dee06"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 44, de 16 de setembro de 2003
@@ -39,154 +39,289 @@ DTA - ENTRADA COMUM - NACIONAL
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO AEREA TODOS TODOS INTEGRIDADE DO TRANSITO AEREA REGULAR TODOS INFORMACAO DOS ELEMENTOS AEREA REGULAR TODOS DE SEGURANCA
 
-<table>   <tbody><tr>    <td>    <p> <strong>ETAPA DISPENSADA</strong></p>    </td>    <td>     <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>    <td>     <p>RECEPCAO</p>    </td>    <td>    <p>AEREA    TODOS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>INTEGRIDADE    DO TRANSITO</p>    </td>    <td>    <p>AEREA    REGULAR</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DOS ELEMENTOS</p>     </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>    <tr>    <td>    <p>DE    SEGURANCA</p>    </td>    <td>    <p> </p>    </td>    <td>     <p> </p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | AEREA TODOS | TODOS |
+| INTEGRIDADE DO TRANSITO | AEREA REGULAR | TODOS |
+| INFORMACAO DOS ELEMENTOS | AEREA REGULAR | TODOS |
+| DE SEGURANCA |  |  |
 
 DTA - ENTRADA ESPECIAL - BAGAGEM DESACOMPANHADA
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA INTEGRIDADE DO TRANSITO AEREA REGULAR TODOS INFORMACAO DOS ELEMENTOS DE SEGURANCA AEREA REGULAR TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>     <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>    <td>    <p>INTEGRIDADE    DO TRANSITO</p>    </td>     <td>    <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>     <td>    <p>INFORMACAO    DOS ELEMENTOS DE SEGURANCA</p>    </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| INTEGRIDADE DO TRANSITO | AEREA REGULAR | TODOS |
+| INFORMACAO DOS ELEMENTOS DE SEGURANCA | AEREA REGULAR | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTA - ENTRADA ESPECIAL - MALA DIPLOMÁTICA
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO AEREA REGULAR TODOS INTEGRIDADE DO TRANSITO AEREA REGULAR TODOS INFORMACAO DOS ELEMENTOS DE SEGURANCA AEREA REGULAR TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>     </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>    <tr>    <td>    <p>RECEPCAO</p>    </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INTEGRIDADE    DO TRANSITO</p>    </td>    <td>     <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>     <p>INFORMACAO    DOS ELEMENTOS DE SEGURANCA</p>    </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | AEREA REGULAR | TODOS |
+| INTEGRIDADE DO TRANSITO | AEREA REGULAR | TODOS |
+| INFORMACAO DOS ELEMENTOS DE SEGURANCA | AEREA REGULAR | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTA - ENTRADA ESPECIAL - URNA FUNERÁRIA
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO AEREA REGULAR TODOS INTEGRIDADE DO TRANSITO AEREA REGULAR TODOS INFORMACAO DOS ELEMENTOS DE SEGURANCA AEREA REGULAR TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>     </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>    <tr>    <td>    <p>RECEPCAO</p>    </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INTEGRIDADE    DO TRANSITO</p>    </td>    <td>     <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>     <p>INFORMACAO    DOS ELEMENTOS DE SEGURANCA</p>    </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | AEREA REGULAR | TODOS |
+| INTEGRIDADE DO TRANSITO | AEREA REGULAR | TODOS |
+| INFORMACAO DOS ELEMENTOS DE SEGURANCA | AEREA REGULAR | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTA - ENTRADA ESPECIAL - OUTRAS
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA INTEGRIDADE DO TRANSITO AEREA REGULAR TODOS INFORMACAO DOS ELEMENTOS DE SEGURANCA AEREA REGULAR TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>     <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>    <td>     <p>INTEGRIDADE    DO TRANSITO</p>    </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DOS ELEMENTOS DE SEGURANCA</p>    </td>    <td>    <p>AEREA    REGULAR</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>     </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| INTEGRIDADE DO TRANSITO | AEREA REGULAR | TODOS |
+| INFORMACAO DOS ELEMENTOS DE SEGURANCA | AEREA REGULAR | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTA - PASSAGEM COMUM
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO AEREA TODOS TODOS INTEGRIDADE DO TRANSITO AEREA REGULAR TODOS INFORMACAO DOS ELEMENTOS DE SEGURANCA AEREA REGULAR TODOS
 
-<table>   <tbody><tr>    <td>     <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>     </td>    </tr>   <tr>    <td>    <p>RECEPCAO</p>    </td>    <td>    <p>AEREA    TODOS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INTEGRIDADE    DO TRANSITO</p>     </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>    <tr>    <td>    <p>INFORMACAO    DOS ELEMENTOS DE SEGURANCA</p>    </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | AEREA TODOS | TODOS |
+| INTEGRIDADE DO TRANSITO | AEREA REGULAR | TODOS |
+| INFORMACAO DOS ELEMENTOS DE SEGURANCA | AEREA REGULAR | TODOS |
 
 DTA - PASSAGEM ESPECIAL - BAGAGEM DESACOMPANHADA
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA INTEGRIDADE DO TRANSITO AEREA REGULAR TODOS INFORMACAO DOS ELEMENTOS DE SEGURANCA AEREA REGULAR TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>     <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>    <td>    <p>INTEGRIDADE    DO TRANSITO</p>    </td>     <td>    <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>     <td>    <p>INFORMACAO    DOS ELEMENTOS DE SEGURANCA</p>    </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| INTEGRIDADE DO TRANSITO | AEREA REGULAR | TODOS |
+| INFORMACAO DOS ELEMENTOS DE SEGURANCA | AEREA REGULAR | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTA - PASSAGEM ESPECIAL - MALA DIPLOMÁTICA
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO AEREA REGULAR TODOS INTEGRIDADE DO TRANSITO AEREA REGULAR TODOS INFORMACAO DOS ELEMENTOS DE SEGURANCA AEREA REGULAR TODOS INFORMACAO DE FATURA AEREA REGULAR TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>     </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>    <tr>    <td>    <p>RECEPCAO</p>    </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INTEGRIDADE    DO TRANSITO</p>    </td>    <td>     <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>     <p>INFORMACAO    DOS ELEMENTOS DE SEGURANCA</p>    </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>    </td>    <td>    <p>AEREA    REGULAR</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | AEREA REGULAR | TODOS |
+| INTEGRIDADE DO TRANSITO | AEREA REGULAR | TODOS |
+| INFORMACAO DOS ELEMENTOS DE SEGURANCA | AEREA REGULAR | TODOS |
+| INFORMACAO DE FATURA | AEREA REGULAR | TODOS |
 
 DTA - PASSAGEM ESPECIAL - PARTES E PECAS
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA INTEGRIDADE DO TRANSITO AEREA REGULAR TODOS INFORMACAO DOS ELEMENTOS DE SEGURANCA AEREA REGULAR TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>     <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>    <td>     <p>INTEGRIDADE    DO TRANSITO</p>    </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DOS ELEMENTOS DE SEGURANCA</p>    </td>    <td>    <p>AEREA    REGULAR</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>     </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| INTEGRIDADE DO TRANSITO | AEREA REGULAR | TODOS |
+| INFORMACAO DOS ELEMENTOS DE SEGURANCA | AEREA REGULAR | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTA - PASSAGEM ESPECIAL - URNA FUNERÁRIA
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO AEREA REGULAR TODOS INTEGRIDADE DO TRANSITO AEREA REGULAR TODOS INFORMACAO DOS ELEMENTOS DE SEGURANCA AEREA REGULAR TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>     <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>    <td>    <p>RECEPCAO</p>    </td>     <td>    <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>     <td>    <p>INTEGRIDADE    DO TRANSITO</p>    </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DOS ELEMENTOS DE SEGURANCA</p>    </td>    <td>    <p>AEREA    REGULAR</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>     </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | AEREA REGULAR | TODOS |
+| INTEGRIDADE DO TRANSITO | AEREA REGULAR | TODOS |
+| INFORMACAO DOS ELEMENTOS DE SEGURANCA | AEREA REGULAR | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTA - PASSAGEM ESPECIAL - OUTRAS
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA INTEGRIDADE DO TRANSITO AEREA REGULAR TODOS INFORMACAO DOS ELEMENTOS DE SEGURANCA AEREA REGULAR TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>     <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>     </td>    </tr>   <tr>    <td>    <p>INTEGRIDADE    DO TRANSITO</p>    </td>    <td>    <p>AEREA    REGULAR</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DOS  ELEMENTOS DE SEGURANCA</p>     </td>    <td>    <p>AEREA    REGULAR</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>    <tr>    <td>    <p>INFORMACAO    DE FATURA</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| INTEGRIDADE DO TRANSITO | AEREA REGULAR | TODOS |
+| INFORMACAO DOS ELEMENTOS DE SEGURANCA | AEREA REGULAR | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTC - TRANSITO DE CONTÊINER
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO TODAS TODOS CONCESSAO TODAS TODOS ARMAZENAMENTO TODAS TODOS VISTORIA NO DESTINO TODAS TODOS CONCLUSAODO TRANSITO TODAS TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>     <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>    <td>    <p>RECEPCAO</p>    </td>     <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>     <td>    <p>CONCESSAO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>ARMAZENAMENTO</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>VISTORIA    NO DESTINO</p>     </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>    <tr>    <td>    <p>CONCLUSAODO    TRANSITO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>    </td>    <td>     <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | TODAS | TODOS |
+| CONCESSAO | TODAS | TODOS |
+| ARMAZENAMENTO | TODAS | TODOS |
+| VISTORIA NO DESTINO | TODAS | TODOS |
+| CONCLUSAODO TRANSITO | TODAS | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTI - TRANSBORDO/BALDEACAO INTERNACIONAL
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA CONCESSÃO AÉREA TODOS TODOS DESEMBARAÇO AÉREA TODOS TODOS CHEGADA DO TRANSITO TODAS TODOS INTEGRIDADE DO TRANSITO TODAS TODOS ARMAZENAMENTO TODAS TODOS VISTORIA NO DESTINO TODAS TODOS CONCLUSAODO TRANSITO TODAS TODOS INFORMACAO DOS ELEMENTOS DE SEGURANCA TODAS TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>     <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>     <td>    <p>CONCESSÃO</p>    </td>    <td>    <p>AÉREA    TODOS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>DESEMBARAÇO</p>    </td>    <td>    <p>AÉREA    TODOS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>CHEGADA    DO TRANSITO</p>     </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>    <tr>    <td>    <p>INTEGRIDADE    DO TRANSITO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>ARMAZENAMENTO</p>    </td>    <td>     <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>     <p>VISTORIA    NO DESTINO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>CONCLUSAODO    TRANSITO</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DOS ELEMENTOS DE SEGURANCA</p>     </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>    <tr>    <td>    <p>INFORMACAO    DE FATURA</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| CONCESSÃO | AÉREA TODOS | TODOS |
+| DESEMBARAÇO | AÉREA TODOS | TODOS |
+| CHEGADA DO TRANSITO | TODAS | TODOS |
+| INTEGRIDADE DO TRANSITO | TODAS | TODOS |
+| ARMAZENAMENTO | TODAS | TODOS |
+| VISTORIA NO DESTINO | TODAS | TODOS |
+| CONCLUSAODO TRANSITO | TODAS | TODOS |
+| INFORMACAO DOS ELEMENTOS DE SEGURANCA | TODAS | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTT - BAGAGEM ACOMPANHADA EXTRAVIADA
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO TODAS TODOS CHEGADA DO TRANSITO TODAS TODOS INTEGRIDADE DO TRANSITO TODAS TODOS ARMAZENAMENTO TODAS TODOS VISTORIA NO DESTINO TODAS TODOS CARREGAMENTO TODAS TODOS INFORMACAO DOS ELEMENTOS DE SEGURANCA TODAS TODOS INFORMACAO DE FATURA TODAS TODOS INFORMACAO DE VEICULO TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>     <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>    <td>    <p>RECEPCAO</p>    </td>     <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>     <td>    <p>CHEGADA    DO TRANSITO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>INTEGRIDADE    DO TRANSITO</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>ARMAZENAMENTO</p>     </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>    <tr>    <td>    <p>VISTORIA    NO DESTINO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>CARREGAMENTO</p>    </td>    <td>     <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>     <p>INFORMACAO    DOS ELEMENTOS DE SEGURANCA</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE VEICULO</p>     </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | TODAS | TODOS |
+| CHEGADA DO TRANSITO | TODAS | TODOS |
+| INTEGRIDADE DO TRANSITO | TODAS | TODOS |
+| ARMAZENAMENTO | TODAS | TODOS |
+| VISTORIA NO DESTINO | TODAS | TODOS |
+| CARREGAMENTO | TODAS | TODOS |
+| INFORMACAO DOS ELEMENTOS DE SEGURANCA | TODAS | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
+| INFORMACAO DE VEICULO | TODAS | TODOS |
 
 DTT - COMAT
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO TODAS TODOS ARMAZENAMENTO TODAS TODOS CARREGAMENTO TODAS TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>     <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>    <td>    <p>RECEPCAO</p>    </td>     <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>     <td>    <p>ARMAZENAMENTO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>CARREGAMENTO</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>     </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | TODAS | TODOS |
+| ARMAZENAMENTO | TODAS | TODOS |
+| CARREGAMENTO | TODAS | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTT - FEIRA EADI
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO TODAS TODOS ARMAZENAMENTO TODAS TODOS CARREGAMENTO TODAS TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>     <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>    <td>    <p>RECEPCAO</p>    </td>     <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>     <td>    <p>ARMAZENAMENTO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>CARREGAMENTO</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>     </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | TODAS | TODOS |
+| ARMAZENAMENTO | TODAS | TODOS |
+| CARREGAMENTO | TODAS | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTT - LOJA FRANCA
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO TODAS TODOS ARMAZENAMENTO TODAS TODOS CARREGAMENTO TODAS TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>     <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>    <td>    <p>RECEPCAO</p>    </td>     <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>     <td>    <p>ARMAZENAMENTO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>CARREGAMENTO</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>     </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | TODAS | TODOS |
+| ARMAZENAMENTO | TODAS | TODOS |
+| CARREGAMENTO | TODAS | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTT - ORIGEM EADI
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO TODAS TODOS ARMAZENAMENTO TODAS TODOS CARREGAMENTO TODAS TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>     <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>    <td>    <p>RECEPCAO</p>    </td>     <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>     <td>    <p>ARMAZENAMENTO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>CARREGAMENTO</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>     </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | TODAS | TODOS |
+| ARMAZENAMENTO | TODAS | TODOS |
+| CARREGAMENTO | TODAS | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTT - PARTES E PECAS
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO TODAS TODOS CHEGADA DO TRANSITO AEREA TODOS TODOS INTEGRIDADE DO TRANSITO AEREA TODOS TODOS ARMAZENAMENTO TODAS TODOS VISTORIA NO DESTINO AEREA TODOS TODOS CARREGAMENTO TODAS TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>     <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>    <td>    <p>RECEPCAO</p>    </td>     <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>     <td>    <p>CHEGADA    DO TRANSITO</p>    </td>    <td>    <p>AEREA    TODOS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>INTEGRIDADE    DO TRANSITO</p>    </td>    <td>    <p>AEREA    TODOS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>ARMAZENAMENTO</p>     </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>    <tr>    <td>    <p>VISTORIA    NO DESTINO</p>    </td>    <td>    <p>AEREA    TODOS</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>CARREGAMENTO</p>    </td>    <td>     <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>     <p>INFORMACAO    DE FATURA</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | TODAS | TODOS |
+| CHEGADA DO TRANSITO | AEREA TODOS | TODOS |
+| INTEGRIDADE DO TRANSITO | AEREA TODOS | TODOS |
+| ARMAZENAMENTO | TODAS | TODOS |
+| VISTORIA NO DESTINO | AEREA TODOS | TODOS |
+| CARREGAMENTO | TODAS | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTT - PASSAGEM PELO EXTERIOR
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO TODAS TODOS ARMAZENAMENTO TODAS TODOS CARREGAMENTO TODAS TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>     <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>    <td>     <p>RECEPCAO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>ARMAZENAMENTO</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>CARREGAMENTO</p>     </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>    <tr>    <td>    <p>INFORMACAO    DE FATURA</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | TODAS | TODOS |
+| ARMAZENAMENTO | TODAS | TODOS |
+| CARREGAMENTO | TODAS | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTT - BENS TRIP/PASSAG ORIG/DEST EXT, NAO CLAS COMO BAG
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO TODAS TODOS CHEGADA DO TRANSITO AEREA TODOS TODOS INTEGRIDADE DO TRANSITO AEREA TODOS TODOS ARMAZENAMENTO TODAS TODOS VISTORIA NO DESTINO AEREA TODOS TODOS CARREGAMENTO TODAS TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>     <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>     <td>    <p>RECEPCAO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>CHEGADA    DO TRANSITO</p>    </td>    <td>    <p>AEREA    TODOS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INTEGRIDADE    DO TRANSITO</p>     </td>    <td>    <p>AEREA    TODOS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>    <tr>    <td>    <p>ARMAZENAMENTO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>VISTORIA    NO DESTINO</p>    </td>    <td>     <p>AEREA    TODOS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>     <p>CARREGAMENTO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | TODAS | TODOS |
+| CHEGADA DO TRANSITO | AEREA TODOS | TODOS |
+| INTEGRIDADE DO TRANSITO | AEREA TODOS | TODOS |
+| ARMAZENAMENTO | TODAS | TODOS |
+| VISTORIA NO DESTINO | AEREA TODOS | TODOS |
+| CARREGAMENTO | TODAS | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 DTT - OUTROS
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA RECEPCAO TODAS TODOS CHEGADA DO TRANSITO AEREA TODOS TODOS INTEGRIDADE DO TRANSITO AEREA TODOS TODOS ARMAZENAMENTO TODAS TODOS VISTORIA NO DESTINO AEREA TODOS TODOS CARREGAMENTO TODAS TODOS INFORMACAO DE FATURA TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>     </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>    <tr>    <td>    <p>RECEPCAO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>CHEGADA    DO TRANSITO</p>    </td>    <td>     <p>AEREA    TODOS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>     <p>INTEGRIDADE    DO TRANSITO</p>    </td>    <td>    <p>AEREA    TODOS</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>ARMAZENAMENTO</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>VISTORIA    NO DESTINO</p>     </td>    <td>    <p>AEREA    TODOS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>    <tr>    <td>    <p>CARREGAMENTO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>    </td>    <td>     <p>TODAS</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| RECEPCAO | TODAS | TODOS |
+| CHEGADA DO TRANSITO | AEREA TODOS | TODOS |
+| INTEGRIDADE DO TRANSITO | AEREA TODOS | TODOS |
+| ARMAZENAMENTO | TODAS | TODOS |
+| VISTORIA NO DESTINO | AEREA TODOS | TODOS |
+| CARREGAMENTO | TODAS | TODOS |
+| INFORMACAO DE FATURA | TODAS | TODOS |
 
 MIC-DTA - ENTRADA
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA CARREGAMENTO TODAS TODOS
 
-<table>   <tbody><tr>    <td>     <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>     </td>    </tr>   <tr>    <td>    <p>CARREGAMENTO</p>    </td>    <td>    <p>TODAS</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| CARREGAMENTO | TODAS | TODOS |
 
 MIC-DTA - PASSAGEM
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA CARREGAMENTO TODAS TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>     </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>    <tr>    <td>    <p>CARREGAMENTO</p>    </td>    <td>    <p>TODAS</p>    </td>    <td>     <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| CARREGAMENTO | TODAS | TODOS |
 
 TIF-DTA - ENTRADA
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA CARREGAMENTO FERROVIÁRIA TODOS INFORMAÇÃO DE FATURA FERROVIÁRIA TODOS
 
-<table>   <tbody><tr>    <td>     <p><strong>ETAPA DISPENSADA</strong></p>    </td>    <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>     </td>    </tr>   <tr>    <td>    <p>CARREGAMENTO</p>    </td>    <td>    <p>FERROVIÁRIA</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>   <tr>    <td>    <p>INFORMAÇÃO    DE FATURA</p>     </td>    <td>    <p>FERROVIÁRIA</p>    </td>    <td>    <p>TODOS</p>    </td>    </tr>   </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| CARREGAMENTO | FERROVIÁRIA | TODOS |
+| INFORMAÇÃO DE FATURA | FERROVIÁRIA | TODOS |
 
 TIF-DTA - PASSAGEM
 
 ETAPA DISPENSADA VIA DE TRANSPORTE TRATAMENTO CARGA CARREGAMENTO FERROVIÁRIA TODOS INFORMACAO DE FATURA FERROVIÁRIA TODOS
 
-<table>   <tbody><tr>    <td>    <p><strong>ETAPA DISPENSADA</strong></p>    </td>     <td>    <p><strong>VIA DE TRANSPORTE</strong></p>    </td>    <td>    <p><strong>TRATAMENTO CARGA</strong></p>    </td>    </tr>   <tr>     <td>    <p>CARREGAMENTO</p>    </td>    <td>    <p>FERROVIÁRIA</p>    </td>    <td>    <p>TODOS</p>     </td>    </tr>   <tr>    <td>    <p>INFORMACAO    DE FATURA</p>    </td>    <td>    <p>FERROVIÁRIA</p>     </td>    <td>    <p>TODOS</p>    </td>    </tr>  </tbody></table>
+| **ETAPA DISPENSADA** | **VIA DE TRANSPORTE** | **TRATAMENTO CARGA** |
+| --- | --- | --- |
+| CARREGAMENTO | FERROVIÁRIA | TODOS |
+| INFORMACAO DE FATURA | FERROVIÁRIA | TODOS |

@@ -43,11 +43,24 @@ b) - Para o CRT-04 Conselho Regional dos Técnicos Industriais da 4ª Região fi
 
 Art 2º. O critério de representatividade para o CRT-01, se dará de forma que fique garantido o mínimo de 1 (um) Conselheiro Regional por Unidade da Federação, sendo as demais vagas distribuídas de forma proporcional ao número de profissionais adimplentes por Estado, conforme disposto na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p>Total de Conselheiros/UF</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| **UF** | Total de Conselheiros/UF | Total |
+| --- | --- | --- |
+| AC | 1 | 22 |
+| AM | 3 |  |
+| DF | 3 |  |
+| GO | 5 |  |
+| MS | 2 |  |
+| MT | 3 |  |
+| RO | 2 |  |
+| RR | 1 |  |
+| TO | 2 |  |
 
 Art 3º. O critério de representatividade para o CRT-04, se dará de forma que fique garantido a quantidade de Conselheiros para o Estado do Paraná e para o Estado de Santa Catarina, de forma proporcional à quantidade de profissionais adimplentes, com domicílio em cada uma das Unidades da Federação que compõem o CRT-04, conforme disposto na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Total de Conselheiros/UF</p></td>      <td rowspan="1" colspan="1"><p><strong>Total</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| UF | Total de Conselheiros/UF | **Total** |
+| --- | --- | --- |
+| PR | 12 | 24 |
+| SC | 12 |  |
 
 Art 4º. Esta Resolução entra em vigor na data de sua publicação.
 

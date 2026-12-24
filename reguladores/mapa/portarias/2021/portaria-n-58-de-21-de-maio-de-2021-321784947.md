@@ -23,6 +23,8 @@ Considerando o que determina o § 3º do art. 3º e o art. 4º, da Instrução N
 
 Habilitar o Médico Veterinário, listado abaixo, para realizar a identificação de animais, colheita e remessa de material para diagnóstico de mormo no âmbito do Estado do Pará, conforme prevê o Programa Nacional de Sanidade dos Equídeos, aprovado pela Instrução Normativa nº 06, de 16 de janeiro de 2018 e demais dispositivos complementares.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>Nº CRMV-Primário</p></td>      <td rowspan="1" colspan="1"><p>UF-VP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ILTON COIMBRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>03899-VP</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>    </tbody>   </table>
+| NOME | Nº CRMV-Primário | UF-VP |
+| --- | --- | --- |
+| ILTON COIMBRA DA SILVA | 03899-VP | PA |
 
 LUIZ PINTO DE OLIVEIRA

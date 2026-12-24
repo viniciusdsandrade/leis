@@ -53,13 +53,39 @@ MARCOS JORGE
 
 "a) ..........................................................................................
 
-<table><tr></tr><tr><td><p>Coordenação-Geral de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Administração de Pessoal</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Legislação de Pessoal</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Desenvolvimento e Assistência ao Servidor</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Cadastro</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Pagamento</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Serviço de Desenvolvimento de Pessoas</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Controle e Execução Orçamentária e Financeira de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Aposentadorias e Pensões</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Legislação de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Apoio Administrativo</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Atenção à Saúde do Servidor</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr></table>
+| Coordenação-Geral de Gestão de Pessoas | 1 | Coordenador-Geral | FCPE 101.4 |
+| --- | --- | --- | --- |
+| Coordenação de Administração de Pessoal | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Legislação de Pessoal | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Desenvolvimento e Assistência ao Servidor | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Cadastro | 1 | Chefe | FCPE 101.2 |
+| Divisão de Pagamento | 1 | Chefe | FCPE 101.2 |
+| Serviço de Desenvolvimento de Pessoas | 1 | Chefe | FCPE 101.1 |
+| Serviço de Controle e Execução Orçamentária e Financeira de Pessoal | 1 | Chefe | FCPE 101.1 |
+| Serviço de Aposentadorias e Pensões | 1 | Chefe | FCPE 101.1 |
+| Serviço de Legislação de Pessoal | 1 | Chefe | FCPE 101.1 |
+| Serviço de Apoio Administrativo | 1 | Chefe | FCPE 101.1 |
+| Serviço de Atenção à Saúde do Servidor | 1 | Chefe | DAS 101.1 |
 
 ......................................................................
 
 ....................................................................
 
-<table><tr></tr><tr><td><p>Coordenação-Geral de Recursos Logísticos</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação de Administração e Informação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Compras e Procedimentos Licitatórios</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Contratos e Convênios</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Execução Orçamentária e Financeira</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Material e Patrimônio</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Engenharia e Projetos de Engenharia e Arquitetura</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Divisão de Convênios</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Divisão de Diárias e Passagens</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Planejamento e Assuntos Estratégicos em Recursos Logísticos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Serviço de Documentação e Informação</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Administração Predial</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Compras</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p>Serviço de Contratos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr></table>
+| Coordenação-Geral de Recursos Logísticos | 1 | Coordenador-Geral | FCPE 101.4 |
+| --- | --- | --- | --- |
+| Coordenação de Administração e Informação | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Compras e Procedimentos Licitatórios | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Contratos e Convênios | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Execução Orçamentária e Financeira | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Material e Patrimônio | 1 | Chefe | FCPE 101.2 |
+| Divisão de Engenharia e Projetos de Engenharia e Arquitetura | 1 | Chefe | FCPE 101.2 |
+| Divisão de Convênios | 1 | Chefe | DAS 101.2 |
+| Divisão de Diárias e Passagens | 1 | Chefe | DAS 101.2 |
+| Serviço de Planejamento e Assuntos Estratégicos em Recursos Logísticos | 1 | Chefe | DAS 101.1 |
+| Serviço de Documentação e Informação | 1 | Chefe | FCPE 101.1 |
+| Serviço de Administração Predial | 1 | Chefe | FCPE 101.1 |
+| Serviço de Compras | 1 | Chefe | FCPE 101.1 |
+| Serviço de Contratos | 1 | Chefe | FCPE 101.1 |
 
 ...........................................................................
 

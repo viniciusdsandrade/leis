@@ -29,4 +29,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>NO_PROPOSTA</p></td><td><p>VALOR_PROPOSTA</p></td><td><p>CÓDIGO_EMENDA</p></td><td><p>VALOR_PARLAMENTAR</p></td><td><p>FUNCIONAL_PROGRAMÁTICA</p></td></tr><tr><td><p>PB</p></td><td><p>SÃO FRANCISCO</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000271622201900</p></td><td><p>400.000,00</p></td><td><p>PROGRAMA</p></td><td><p>400.000,00</p></td><td><p>1030120152E890001</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CÓDIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | SÃO FRANCISCO | FUNDO MUNICIPAL DE SAÚDE | 36000271622201900 | 400.000,00 | PROGRAMA | 400.000,00 | 1030120152E890001 |

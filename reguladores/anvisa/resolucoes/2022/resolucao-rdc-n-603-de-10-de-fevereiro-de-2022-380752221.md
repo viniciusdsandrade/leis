@@ -87,7 +87,26 @@ Diretor-Presidente
 
 MODELO DA CERTIDÃO DE VENDA LIVRE PARA EXPORTAÇÃO DE ALIMENTOS (CVLEA)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>CERTIDÃO DE VENDA LIVRE PARA EXPORTAÇÃO DE ALIMENTOS (CVLEA) -</strong>Nº1:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Exportador:</p></td>      <td rowspan="1" colspan="3"><p>Importador (nome e endereço):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>País de Origem:</p></td>      <td rowspan="1" colspan="3"><p>País de Destino:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Ponto de saída do país de origem:</p></td>      <td rowspan="1" colspan="3"><p>Ponto de entrada do país de destino:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Meio de transporte (aéreo, marítimo, rodoviário ou outro):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Condições de transporte/acondicionamento (umidade, temperatura etc.):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Identificação da carga (ex. contêineres, número dos selos, nº da fatura/INVOICE ou do pedido da transação comercial)2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Identificação do fabricante</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão social:</p></td>      <td rowspan="1" colspan="3"><p>Alvará/Licença Sanitária:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Endereço:</p></td>      <td rowspan="1" colspan="3"><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Identificação do(s) produto(s)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do produto:</p></td>      <td rowspan="1" colspan="1"><p>Finalidade (consumo imediato, matéria-prima etc.):</p></td>      <td rowspan="1" colspan="1"><p>Tipo de embalagem primária e secundária:</p></td>      <td rowspan="1" colspan="1"><p>Lote(s):</p></td>      <td rowspan="1" colspan="1"><p>Quantidade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Declarações3,4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Declaro que os produtos acima identificados são produzidos de acordo com as normas de Boas Práticas de Fabricação vigentes, atendem as condições legais brasileiras e estão aptos ao consumo humano.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome:</p></td>      <td rowspan="1" colspan="2"><p>Cargo/Função:5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Data de emissão:</p></td>      <td rowspan="1" colspan="1"><p>Data de validade:</p></td>      <td rowspan="1" colspan="1"><p>Assinatura e carimbo:6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Lista de anexos, quando existirem:7</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>CERTIDÃO DE VENDA LIVRE PARA EXPORTAÇÃO DE ALIMENTOS (CVLEA) -</strong>Nº1:</td></tr>
+<tr><td colspan="2">Exportador:</td><td colspan="3">Importador (nome e endereço):</td></tr>
+<tr><td colspan="2">País de Origem:</td><td colspan="3">País de Destino:</td></tr>
+<tr><td colspan="2">Ponto de saída do país de origem:</td><td colspan="3">Ponto de entrada do país de destino:</td></tr>
+<tr><td colspan="5">Meio de transporte (aéreo, marítimo, rodoviário ou outro):</td></tr>
+<tr><td colspan="5">Condições de transporte/acondicionamento (umidade, temperatura etc.):</td></tr>
+<tr><td colspan="5">Identificação da carga (ex. contêineres, número dos selos, nº da fatura/INVOICE ou do pedido da transação comercial)2</td></tr>
+<tr><td colspan="5"><strong>Identificação do fabricante</strong></td></tr>
+<tr><td colspan="2">Razão social:</td><td colspan="3">Alvará/Licença Sanitária:</td></tr>
+<tr><td colspan="2">Endereço:</td><td colspan="3">CNPJ:</td></tr>
+<tr><td colspan="5"><strong>Identificação do(s) produto(s)</strong></td></tr>
+<tr><td>Nome do produto:</td><td>Finalidade (consumo imediato, matéria-prima etc.):</td><td>Tipo de embalagem primária e secundária:</td><td>Lote(s):</td><td>Quantidade:</td></tr>
+<tr><td colspan="5"><strong>Declarações3,4</strong></td></tr>
+<tr><td colspan="5">Declaro que os produtos acima identificados são produzidos de acordo com as normas de Boas Práticas de Fabricação vigentes, atendem as condições legais brasileiras e estão aptos ao consumo humano.</td></tr>
+<tr><td colspan="3">Nome:</td><td colspan="2">Cargo/Função:5</td></tr>
+<tr><td colspan="3">Data de emissão:</td><td>Data de validade:</td><td>Assinatura e carimbo:6</td></tr>
+<tr><td colspan="5"><strong>Lista de anexos, quando existirem:7</strong></td></tr>
+</table>
 
 1Quando não emitido via sistema eletrônico previsto no §5º do art. 4º, o certificado deve possuir um número de controle atribuído localmente pela autoridade sanitária competente. É recomendado que além de número sequencial e ano de emissão, sejam incluídas letras que possibilitem a fácil identificação do estado e da cidade (exemplo: 0001-2017/SP-RP).
 

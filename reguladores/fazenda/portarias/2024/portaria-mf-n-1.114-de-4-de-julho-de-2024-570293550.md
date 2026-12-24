@@ -31,7 +31,12 @@ FERNANDO HADDAD
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40000 Ministério do Trabalho e Emprego</p></td>      <td rowspan="1" colspan="1"><p>14.683</p></td>      <td rowspan="1" colspan="1"><p>14.683</p></td>      <td rowspan="1" colspan="1"><p>14.683</p></td>      <td rowspan="1" colspan="1"><p>9.788</p></td>      <td rowspan="1" colspan="1"><p>4.894</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>40000 Ministério do Trabalho e Emprego</td><td>14.683</td><td>14.683</td><td>14.683</td><td>9.788</td><td>4.894</td><td>-</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 

@@ -27,7 +27,26 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art. 1º** Fica incluído no grupo 06 - Medicamentos, subgrupo 04 - Componente Especializado da Assistência Farmacêutica, Forma de Organização 63 - Produtos diversos para o trato alimentar e metabolismo da Tabela de Procedimentos do SUS, o medicamento a seguir especificado:
 
-<table><tr></tr><tr><td><p>PROCEDIMENTO:</p></td><td><p>06.04.63.007- 7 TRIENTINA 250 mg (POR CÁPSULA)</p></td></tr><tr><td><p>Origem:</p></td><td><p></p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>06 - APAC (Proc. Principal)</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>01 - Ambulatorial</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>T. de Financiamento:</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>248</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>0 ano</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CID:</p></td><td><p>E 83.0</p></td></tr><tr><td><p>CBO:</p></td><td><p></p></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td></tr></table>
+| PROCEDIMENTO: | 06.04.63.007- 7 TRIENTINA 250 mg (POR CÁPSULA) |
+| --- | --- |
+| Origem: |  |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Modalidade: | 01 - Ambulatorial |
+| Complexidade: | AC - Alta Complexidade |
+| T. de Financiamento: | 02- Assistência Farmacêutica |
+| Quantidade Máxima: | 248 |
+| Sexo: | Ambos |
+| Idade Mínima | 0 ano |
+| Idade Máxima | 130 anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID: | E 83.0 |
+| CBO: |  |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
 **Art.2º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS - SIGTAP, no Sistema de Informação Ambulatorial - SIA/SUS, a partir da competência Abril de 2020.
 

@@ -39,7 +39,41 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA SANEAMENTO PARA TODOS"
 
-<table><tr></tr><tr><td><p>UF Região Geográfica</p></td><td><p>Valor (R$ 1.000,00)</p></td></tr><tr><td><p>RO</p></td><td><p>11.738</p></td></tr><tr><td><p>AC</p></td><td><p>5.749</p></td></tr><tr><td><p>AM</p></td><td><p>12.370</p></td></tr><tr><td><p>RR</p></td><td><p>3.002</p></td></tr><tr><td><p>PA</p></td><td><p>209.200</p></td></tr><tr><td><p>AP</p></td><td><p>16.334</p></td></tr><tr><td><p>TO</p></td><td><p>37.265</p></td></tr><tr><td><p>NORTE</p></td><td><p>295.658</p></td></tr><tr><td><p>MA</p></td><td><p>23.438</p></td></tr><tr><td><p>PI</p></td><td><p>101.719</p></td></tr><tr><td><p>CE</p></td><td><p>287.355</p></td></tr><tr><td><p>RN</p></td><td><p>17.485</p></td></tr><tr><td><p>PB</p></td><td><p>69.046</p></td></tr><tr><td><p>PE</p></td><td><p>193.656</p></td></tr><tr><td><p>AL</p></td><td><p>22.215</p></td></tr><tr><td><p>SE</p></td><td><p>19.109</p></td></tr><tr><td><p>BA</p></td><td><p>76.495</p></td></tr><tr><td><p>NORDESTE</p></td><td><p>810.518</p></td></tr><tr><td><p>MG</p></td><td><p>453.417</p></td></tr><tr><td><p>ES</p></td><td><p>65.007</p></td></tr><tr><td><p>RJ</p></td><td><p>496.377</p></td></tr><tr><td><p>SP</p></td><td><p>715.194</p></td></tr><tr><td><p>SUDESTE</p></td><td><p>1.729.995</p></td></tr><tr><td><p>PR</p></td><td><p>86.143</p></td></tr><tr><td><p>SC</p></td><td><p>155.801</p></td></tr><tr><td><p>RS</p></td><td><p>405.973</p></td></tr><tr><td><p>SUL</p></td><td><p>647.917</p></td></tr><tr><td><p>MS</p></td><td><p>193.040</p></td></tr><tr><td><p>MT</p></td><td><p>162.476</p></td></tr><tr><td><p>GO</p></td><td><p>148.985</p></td></tr><tr><td><p>DF</p></td><td><p>11.411</p></td></tr><tr><td><p>CENTRO-OESTE</p></td><td><p>515.912</p></td></tr><tr><td><p>BRASIL</p></td><td><p>4.000.000</p></td></tr></table>
+| UF Região Geográfica | Valor (R$ 1.000,00) |
+| --- | --- |
+| RO | 11.738 |
+| AC | 5.749 |
+| AM | 12.370 |
+| RR | 3.002 |
+| PA | 209.200 |
+| AP | 16.334 |
+| TO | 37.265 |
+| NORTE | 295.658 |
+| MA | 23.438 |
+| PI | 101.719 |
+| CE | 287.355 |
+| RN | 17.485 |
+| PB | 69.046 |
+| PE | 193.656 |
+| AL | 22.215 |
+| SE | 19.109 |
+| BA | 76.495 |
+| NORDESTE | 810.518 |
+| MG | 453.417 |
+| ES | 65.007 |
+| RJ | 496.377 |
+| SP | 715.194 |
+| SUDESTE | 1.729.995 |
+| PR | 86.143 |
+| SC | 155.801 |
+| RS | 405.973 |
+| SUL | 647.917 |
+| MS | 193.040 |
+| MT | 162.476 |
+| GO | 148.985 |
+| DF | 11.411 |
+| CENTRO-OESTE | 515.912 |
+| BRASIL | 4.000.000 |
 
 **Art. 2º** Esta Instrução Normativa entra em vigor na data de sua publicação.
 

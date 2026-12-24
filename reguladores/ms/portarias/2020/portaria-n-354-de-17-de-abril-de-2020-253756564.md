@@ -29,13 +29,47 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art. 1º** Fica incluído no grupo 06 - Medicamentos, subgrupo 04 - Componente Especializado da Assistência Farmacêutica, Forma de Organização 69 - Inibidores de Interleucinas da Tabela de Procedimentos do SUS, o medicamento a seguir especificado:
 
-<table><tr></tr><tr><td><p>PROCEDIMENTO:</p></td><td><p>06.04.69.003-7 USTEQUINUMABE 45 mg/0,5mL SOLUÇÂO INJETÁVEL (POR SERINGA PREENCHIDA)</p></td></tr><tr><td><p>Instrumento de Registro</p></td><td><p>06- APAC (Proc.Principal)</p></td></tr><tr><td><p>Modalidade</p></td><td><p>01-Ambulatorial</p></td></tr><tr><td><p>Complexidade</p></td><td><p>AC- Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade máxima</p></td><td><p>4</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>0 mês (es)</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CID-10</p></td><td><p>L40.0; L40.1; L40.4;L40.8</p></td></tr><tr><td><p>Serviço/classificação</p></td><td><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farnacêutica.</p></td></tr><tr><td><p>Atributo Complementar</p></td><td><p>009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td></tr></table>
+| PROCEDIMENTO: | 06.04.69.003-7 USTEQUINUMABE 45 mg/0,5mL SOLUÇÂO INJETÁVEL (POR SERINGA PREENCHIDA) |
+| --- | --- |
+| Instrumento de Registro | 06- APAC (Proc.Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 4 |
+| Sexo | Ambos |
+| Idade Mínima | 0 mês (es) |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID-10 | L40.0; L40.1; L40.4;L40.8 |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farnacêutica. |
+| Atributo Complementar | 009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
 **Art.2º** Fica incluída no grupo 06 - Medicamentos, subgrupo 04 - Componente Especializado da Assistência Farmacêutica a forma de organização 81 - Outros Aminoglicosídeos na Tabela de Procedimentos do SUS.
 
 **Art.3º** Fica incluído no grupo 06 - Medicamentos, subgrupo 04 - Componente Especializado da Assistência Farmacêutica, forma de organização 81 - Outros Aminoglicosídeos na Tabela de Procedimentos do SUS o medicamento a seguir relacionado:
 
-<table><tr></tr><tr><td><p>PROCEDIMENTO:</p></td><td><p>06.04.81.001-6 TOBRAMICINA 300 mg/5mL SOLUÇÃO INALATÓRIA (POR AMPOLA)</p></td></tr><tr><td><p>Instrumento de Registro</p></td><td><p>06- APAC (Proc.Principal)</p></td></tr><tr><td><p>Modalidade</p></td><td><p>01-Ambulatorial</p></td></tr><tr><td><p>Complexidade</p></td><td><p>AC- Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade máxima</p></td><td><p>56</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>0 mês (es)</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CID-10</p></td><td><p>E84.0; E84.8</p></td></tr><tr><td><p>Serviço/classificação</p></td><td><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farnacêutica.</p></td></tr><tr><td><p>Atributo Complementar</p></td><td><p>009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td></tr></table>
+| PROCEDIMENTO: | 06.04.81.001-6 TOBRAMICINA 300 mg/5mL SOLUÇÃO INALATÓRIA (POR AMPOLA) |
+| --- | --- |
+| Instrumento de Registro | 06- APAC (Proc.Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 56 |
+| Sexo | Ambos |
+| Idade Mínima | 0 mês (es) |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID-10 | E84.0; E84.8 |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farnacêutica. |
+| Atributo Complementar | 009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
 **Art.4º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS - SIGTAP, na competência Maio de 2020.
 

@@ -27,11 +27,19 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE MATO GROSS
 
 I - Retificar a portaria IFMT nº 929/2021, publicada no DOU de 06.05.2021, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Edital de Abertura</p></td>      <td rowspan="1" colspan="2"><p>Cargos</p></td>      <td rowspan="1" colspan="3"><p>Publicação da homologação no DOU</p></td>      <td rowspan="1" colspan="2"><p>Publicação da Prorrogação no DOU</p></td>      <td rowspan="1" colspan="2"><p>Prazo de validade, contado da homologação</p></td>      <td rowspan="1" colspan="2"><p>Novo Vencimento, conforme LC nº 173/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Edital nº 57 de 29.05.2019</p></td>      <td rowspan="1" colspan="2"><p>Cargos de Técnico Administrativo em Educação</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 3.025/2019, publicada no D.O.U. de 03.12.2019</p></td>      <td rowspan="1" colspan="2"><p>-</p></td>      <td rowspan="1" colspan="2"><p>03.12.2020</p></td>      <td rowspan="1" colspan="3"><p>09.07.2021</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Edital de Abertura</td><td colspan="2">Cargos</td><td colspan="3">Publicação da homologação no DOU</td><td colspan="2">Publicação da Prorrogação no DOU</td><td colspan="2">Prazo de validade, contado da homologação</td><td colspan="2">Novo Vencimento, conforme LC nº 173/2020</td></tr>
+<tr><td colspan="2">Edital nº 57 de 29.05.2019</td><td colspan="2">Cargos de Técnico Administrativo em Educação</td><td>Portaria nº 3.025/2019, publicada no D.O.U. de 03.12.2019</td><td colspan="2">-</td><td colspan="2">03.12.2020</td><td colspan="3">09.07.2021</td></tr>
+</table>
 
 II - Retificar o prazo de validade do concurso público já homologado que teve seus prazos suspensos conforme a Portaria IFMT nº 1.567/2020, vigentes quando da alteração da LC nº 173/2020, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Edital de Abertura</p></td>      <td rowspan="1" colspan="2"><p>Cargos</p></td>      <td rowspan="1" colspan="3"><p>Publicação da homologação no DOU</p></td>      <td rowspan="1" colspan="2"><p>Publicação da Prorrogação no DOU</p></td>      <td rowspan="1" colspan="2"><p>Prazo de validade, contado da homologação</p></td>      <td rowspan="1" colspan="2"><p>Novo Vencimento, conforme LC nº 173/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Edital nº 57 de 29.05.2019</p></td>      <td rowspan="1" colspan="2"><p>Cargos de Técnico Administrativo em Educação</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 3.025/2019, publicada no D.O.U. de 03.12.2019</p></td>      <td rowspan="1" colspan="2"><p>08.06.2021</p></td>      <td rowspan="1" colspan="2"><p>03.12.2020</p></td>      <td rowspan="1" colspan="3"><p>09.07.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Edital de Abertura</td><td colspan="2">Cargos</td><td colspan="3">Publicação da homologação no DOU</td><td colspan="2">Publicação da Prorrogação no DOU</td><td colspan="2">Prazo de validade, contado da homologação</td><td colspan="2">Novo Vencimento, conforme LC nº 173/2020</td></tr>
+<tr><td colspan="2">Edital nº 57 de 29.05.2019</td><td colspan="2">Cargos de Técnico Administrativo em Educação</td><td>Portaria nº 3.025/2019, publicada no D.O.U. de 03.12.2019</td><td colspan="2">08.06.2021</td><td colspan="2">03.12.2020</td><td colspan="3">09.07.2023</td></tr>
+</table>
 
 III - Cientifiquem-se e cumpram-se.
 

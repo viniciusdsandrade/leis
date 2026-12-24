@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47803/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47803/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47803"
-sha256_texto: "1093b17a4f90a0ce25c19bb9c2059225b666116530cb9e34d0d72be577732179"
+sha256_texto: "9e69613f9cbfa1576fe898cc7f42010bc95b8305290f6acf699599a46cfab019"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 269, de 8 de novembro de 2013
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica - CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>INTERCÂMBIO DE METAIS INLAC    LTDA.</p>    </td>    <td>    <p>61.089.561/0001-01</p>    </td>    <td>    <p>19515.722489/2013-25</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| INTERCÂMBIO DE METAIS INLAC LTDA. | 61.089.561/0001-01 | 19515.722489/2013-25 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011 .
 

@@ -41,16 +41,59 @@ LUIZ OTAVIO FRANCO DUARTE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Procedimento:</p></td><td rowspan="1" colspan="1"><p>06.04.38.010-0 ETANERCEPTE 50 mg INJETÁVEL (POR FRASCO AMPOLA OU SERINGA PREENCHIDA) (BIOSSIMILAR A)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Origem</p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td><td rowspan="1" colspan="1"><p>06- APAC (Proc.Principal)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Modalidade</p></td><td rowspan="1" colspan="1"><p>01-Ambulatorial</p></td></tr><tr><td rowspan="1" colspan="1"><p>Complexidade</p></td><td rowspan="1" colspan="1"><p>AC- Alta Complexidade</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td><td rowspan="1" colspan="1"><p>02- Assistência Farmacêutica</p></td></tr><tr><td rowspan="1" colspan="1"><p>Quantidade máxima</p></td><td rowspan="1" colspan="1"><p>05</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sexo</p></td><td rowspan="1" colspan="1"><p>Ambos</p></td></tr><tr><td rowspan="1" colspan="1"><p>Idade Mínima</p></td><td rowspan="1" colspan="1"><p>0 mês (es)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Idade Máxima</p></td><td rowspan="1" colspan="1"><p>130 Anos</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor Ambulatorial SA:</p></td><td rowspan="1" colspan="1"><p>R$ 0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td><td rowspan="1" colspan="1"><p>R$ 0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor Hospitalar SP:</p></td><td rowspan="1" colspan="1"><p>R$ 0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor Hospitalar SH:</p></td><td rowspan="1" colspan="1"><p>R$ 0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor Hospitalar Total:</p></td><td rowspan="1" colspan="1"><p>R$ 0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>CID-10</p></td><td rowspan="1" colspan="1"><p>L40.0; L40.1; L40.4; L40.8; M05.0; M05.1; M05.2; M05.3; M05.8; M06.0; M06.8; M07.0; M07.2; M07.3; M08.0; M08.1; M08.2; M08.3; M08.4; M08.8; M08.9; M45; M48.6</p></td></tr><tr><td rowspan="1" colspan="1"><p>CBO</p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>Serviço/classificação</p></td><td rowspan="1" colspan="1"><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Atributo Complementar</p></td><td rowspan="1" colspan="1"><p>009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.38.010-0 ETANERCEPTE 50 mg INJETÁVEL (POR FRASCO AMPOLA OU SERINGA PREENCHIDA) (BIOSSIMILAR A) |
+| --- | --- |
+| Origem |  |
+| Instrumento de Registro | 06- APAC (Proc.Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 05 |
+| Sexo | Ambos |
+| Idade Mínima | 0 mês (es) |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID-10 | L40.0; L40.1; L40.4; L40.8; M05.0; M05.1; M05.2; M05.3; M05.8; M06.0; M06.8; M07.0; M07.2; M07.3; M08.0; M08.1; M08.2; M08.3; M08.4; M08.8; M08.9; M45; M48.6 |
+| CBO |  |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar | 009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Procedimento:</p></td><td rowspan="1" colspan="1"><p>06.04.68.003-1 RITUXIMABE 500 mg INJETÁVEL (POR FRASCO- AMPOLA DE 50 mL) (BIOSSIMILAR A)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Origem</p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td><td rowspan="1" colspan="1"><p>06- APAC (Proc.Principal)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Modalidade</p></td><td rowspan="1" colspan="1"><p>01-Ambulatorial</p></td></tr><tr><td rowspan="1" colspan="1"><p>Complexidade</p></td><td rowspan="1" colspan="1"><p>AC- Alta Complexidade</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td><td rowspan="1" colspan="1"><p>02- Assistência Farmacêutica</p></td></tr><tr><td rowspan="1" colspan="1"><p>Quantidade máxima</p></td><td rowspan="1" colspan="1"><p>04</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sexo</p></td><td rowspan="1" colspan="1"><p>Ambos</p></td></tr><tr><td rowspan="1" colspan="1"><p>Idade Mínima</p></td><td rowspan="1" colspan="1"><p>18 Anos</p></td></tr><tr><td rowspan="1" colspan="1"><p>Idade Máxima</p></td><td rowspan="1" colspan="1"><p>130 Anos</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor Ambulatorial SA:</p></td><td rowspan="1" colspan="1"><p>R$ 0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td><td rowspan="1" colspan="1"><p>R$ 0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor Hospitalar SP:</p></td><td rowspan="1" colspan="1"><p>R$ 0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor Hospitalar SH:</p></td><td rowspan="1" colspan="1"><p>R$ 0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor Hospitalar Total:</p></td><td rowspan="1" colspan="1"><p>R$ 0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>CID-10</p></td><td rowspan="1" colspan="1"><p>M05.0; M05.1; M05.2; M05.3; M05.8; M06.0; M06.8</p></td></tr><tr><td rowspan="1" colspan="1"><p>CBO</p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>Serviço/classificação</p></td><td rowspan="1" colspan="1"><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Atributo Complementar</p></td><td rowspan="1" colspan="1"><p>009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.68.003-1 RITUXIMABE 500 mg INJETÁVEL (POR FRASCO- AMPOLA DE 50 mL) (BIOSSIMILAR A) |
+| --- | --- |
+| Origem |  |
+| Instrumento de Registro | 06- APAC (Proc.Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 04 |
+| Sexo | Ambos |
+| Idade Mínima | 18 Anos |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID-10 | M05.0; M05.1; M05.2; M05.3; M05.8; M06.0; M06.8 |
+| CBO |  |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar | 009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Medicamentos- Códigos/Nome</p></td><td rowspan="1" colspan="1"><p>ALTERAÇÕES DE NOMES</p></td></tr><tr><td rowspan="1" colspan="1"><p>06.04.38.003-8 - ETANERCEPTE 50 mg INJETÁVEL (POR FRASCO-AMPOLA OU SERINGA PREENCHIDA)</p></td><td rowspan="1" colspan="1"><p>ETANERCEPTE 50 mg INJETÁVEL (POR FRASCO-AMPOLA OU SERINGA PREENCHIDA) (ORIGINADOR)</p></td></tr><tr><td rowspan="1" colspan="1"><p>06.04.68.002-3 - RITUXIMABE 500 mg INJETÁVEL (POR FRASCO-AMPOLA DE 50 mL)</p></td><td rowspan="1" colspan="1"><p>RITUXIMABE 500 mg INJETÁVEL (POR FRASCO-AMPOLA DE 50 mL)<strong>(</strong>ORIGINADOR)</p></td></tr></table>
+| Medicamentos- Códigos/Nome | ALTERAÇÕES DE NOMES |
+| --- | --- |
+| 06.04.38.003-8 - ETANERCEPTE 50 mg INJETÁVEL (POR FRASCO-AMPOLA OU SERINGA PREENCHIDA) | ETANERCEPTE 50 mg INJETÁVEL (POR FRASCO-AMPOLA OU SERINGA PREENCHIDA) (ORIGINADOR) |
+| 06.04.68.002-3 - RITUXIMABE 500 mg INJETÁVEL (POR FRASCO-AMPOLA DE 50 mL) | RITUXIMABE 500 mg INJETÁVEL (POR FRASCO-AMPOLA DE 50 mL)**(**ORIGINADOR) |
 
 ## ANEXO IV
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO/NOME</p></td><td rowspan="1" colspan="1"><p>ALTERAÇÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>06.04.61.38.009-7 ADALIMUMABE 40 mg (INJETÁVEL FRASCO-AMPOLA)</p></td><td rowspan="1" colspan="1"><p>De: 03 Para: 04</p></td></tr></table>
+| CÓDIGO/NOME | ALTERAÇÃO |
+| --- | --- |
+| 06.04.61.38.009-7 ADALIMUMABE 40 mg (INJETÁVEL FRASCO-AMPOLA) | De: 03 Para: 04 |

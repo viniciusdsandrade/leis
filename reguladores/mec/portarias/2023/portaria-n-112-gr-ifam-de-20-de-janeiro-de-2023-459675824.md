@@ -21,7 +21,10 @@ A REITORA SUBSTITUTA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 **Art. 1º** ALTERAR, na Estrutura Organizacional do Instituto Federal de Educação Ciência e Tecnologia do Amazonas - IFAM/Campus Itacoatiara, as Coordenações, conforme especificação a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOMENCLATURA</strong></p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>PARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Geral de Ensino - CGE</p></td>      <td rowspan="1" colspan="1"><p>DEPE</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Almoxarifado e Patrimônio - CAP</p></td>      <td rowspan="1" colspan="1"><p>DAP</p></td>      <td rowspan="1" colspan="1"><p>S/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>    </tbody>   </table>
+| **NOMENCLATURA** | VINCULAÇÃO | DE | PARA |
+| --- | --- | --- | --- |
+| Coordenação Geral de Ensino - CGE | DEPE | FG-02 | FG-01 |
+| Coordenação de Almoxarifado e Patrimônio - CAP | DAP | S/FUNÇÃO | FG-02 |
 
 **Art. 2º** A Coordenação Geral de Ensino - CGE é vinculada ao Departamento de Ensino, Pesquisa e Extensão - DEPE, é responsável por planejar, coordenar, executar e avaliar as ações de ensino desenvolvidas no âmbito do Campus e tem as seguintes competências:
 

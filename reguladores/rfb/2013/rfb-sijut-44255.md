@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44255/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44255/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44255"
-sha256_texto: "cdd52b131f0775366aa785cd5015a17e4929a3aa96b4e5d08bcc26d2f44e118d"
+sha256_texto: "e902bcc62cce26414afbbd75fe9dcee22fdf1aa9d136aa3e4ca414a1faadab41"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 35, de 26 de julho de 2013
@@ -41,4 +41,6 @@ Relação das pessoas jurídicas excluídas do Parcelamento Especial (Paes).
 
 Ocorrência de três meses consecutivos ou seis alternados sem recolhimento das parcelas do Paes de acordo com o art. 7º da Lei nº 10.684, de 30 de maio de 2003.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>Nº do Processo Adm.</p>    </td>   </tr>   <tr>    <td>    <p>MATIAS &amp; MATIAS LTDA</p>    </td>    <td>    <p>1.279.306/0001-91</p>    </td>    <td>    <p>10120016739/2008-96</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | Nº do Processo Adm. |
+| --- | --- | --- |
+| MATIAS &amp; MATIAS LTDA | 1.279.306/0001-91 | 10120016739/2008-96 |

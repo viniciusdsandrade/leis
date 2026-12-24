@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5444/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5444/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5444"
-sha256_texto: "56d22627c25d086e2f9d12a38325cbb4c3497f31eb7b688330b4e5e5e2e388b7"
+sha256_texto: "02731ddc27063d96c1ebe17d74c0052fd97f1fb227ac6984dfa2efed2be3e49b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 96, de 9 de dezembro de 2009
@@ -35,13 +35,19 @@ O COORDENADOR-GERAL DE ARRECADAÇÃO E COBRANÇA, no uso da atribuição que lhe
 
 Data de Apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 30 Fcont - Controle Fiscal Contábil de Transição Ano-calendário de 2008
 
-<table>   <tbody><tr>     <td>    <p>Data de Apresentação </p>      </td>    <td>    <p>Declarações, Demonstrativos e Documentos </p>      </td>    <td>    <p>Período de Apuração </p>       </td>    </tr>   <tr>    <td>    <p> </p>      </td>    <td>    <p>De Interesse Principal das Pessoas Jurídicas </p>       </td>    <td>    <p> </p>      </td>    </tr>   <tr>    <td>    <p>30 </p>       </td>    <td>    <p>Fcont - Controle Fiscal Contábil de Transição </p>      </td>    <td>    <p>Ano-calendário de 2008 </p>            </td>    </tr>  </tbody></table>
+| Data de Apresentação | Declarações, Demonstrativos e Documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 30 | Fcont - Controle Fiscal Contábil de Transição | Ano-calendário de 2008 |
 
 **Art. 3º** Fica incluída na Agenda Tributária do mês de dezembro de 2009, anexa ao Ato Declaratório Executivo Codac nº 91, de 2009, a seguinte disposição:
 
 Data de Apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 18 Fcont - Controle Fiscal Contábil de Transição Ano-calendário de 2008
 
-<table>   <tbody><tr>    <td>    <p>Data de    Apresentação </p>      </td>    <td>    <p>Declarações,    Demonstrativos e Documentos </p>      </td>     <td>    <p>Período de    Apuração </p>      </td>    </tr>   <tr>    <td>    <p> </p>      </td>     <td>    <p>De    Interesse Principal das Pessoas Jurídicas </p>      </td>    <td>    <p> </p>      </td>    </tr>   <tr>     <td>    <p>18 </p>      </td>    <td>    <p>Fcont - Controle Fiscal Contábil de Transição </p>      </td>    <td>    <p>Ano-calendário de 2008 </p>            </td>    </tr>  </tbody></table>
+| Data de Apresentação | Declarações, Demonstrativos e Documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 18 | Fcont - Controle Fiscal Contábil de Transição | Ano-calendário de 2008 |
 
 **Art. 4º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

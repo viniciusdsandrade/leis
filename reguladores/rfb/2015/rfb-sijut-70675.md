@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70675/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70675/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70675"
-sha256_texto: "c1e8411489a6294f0a30d608aae8bda0184696f5d78dd0b354f1c2abb2ba01cf"
+sha256_texto: "910dc072a67dca554d0bfcd824f20f22214f2d17a2ee764c9bfd78a0ba4d9fa8"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 50, de 28 de dezembro de 2015
@@ -35,4 +35,11 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.561.423/0001-60</p>  		</td>  		<td>  			<p>CHICO  			VALIM</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.561.423/0001-60</p>  		</td>  		<td>  			<p>CHICO  			VALIM OURO</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.561.423/0001-60</p>  		</td>  		<td>  			<p>CHICO  			VALIM</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.561.423/0001-60</p>  		</td>  		<td>  			<p>CHICO  			VALIM OURO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14.417.774/0001-27</p>  		</td>  		<td>  			<p>BEM  			ME QUER DIAMANTE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>21.585.068/0001-50</p>  		</td>  		<td>  			<p>CACHAÇA  			PALATO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 12.561.423/0001-60 | CHICO VALIM | Até 180ml | 2208.40.00 | G |
+| 12.561.423/0001-60 | CHICO VALIM OURO | Até 180ml | 2208.40.00 | G |
+| 12.561.423/0001-60 | CHICO VALIM | De 376ml até 670ml | 2208.40.00 | N |
+| 12.561.423/0001-60 | CHICO VALIM OURO | De 376ml até 670ml | 2208.40.00 | N |
+| 14.417.774/0001-27 | BEM ME QUER DIAMANTE | De 671ml até 1000ml | 2208.40.00 | Q |
+| 21.585.068/0001-50 | CACHAÇA PALATO | De 376ml até 670ml | 2208.40.00 | N |

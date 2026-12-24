@@ -29,7 +29,9 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM</p> </td> <td> <p>Descrição</p> </td> <td> <p>MVA ST</p> </td> </tr><tr><td> <p>5.</p> </td> <td> <p>09.005.00</p> </td> <td> <p>8539.52.00</p> </td> <td> <p>Lâmpadas de LED (Diodos Emissores de Luz)</p> </td> <td> <p>63,67</p> </td> </tr></tbody></table>
+| Item | CEST | NCM | Descrição | MVA ST |
+| --- | --- | --- | --- | --- |
+| 5. | 09.005.00 | 8539.52.00 | Lâmpadas de LED (Diodos Emissores de Luz) | 63,67 |
 
 ”.
 

@@ -37,7 +37,15 @@ INCREMENTO FINANCEIRO SNT CORAÇÃO NÍVEL A: 24.61
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Maternidade e Cirurgia Nossa Senhora do Rocio S A - Hospital do Rocio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Nº do SNT: 2 03 19 PR 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 75.802.348/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 0013846</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - endereço: Rua Maria Aparecida de Oliveira, Nº 599, Bairro: Loteamento São Jeron, Campo Largo/PR, CEP: 83606-177.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Maternidade e Cirurgia Nossa Senhora do Rocio S A - Hospital do Rocio
+
+II - Nº do SNT: 2 03 19 PR 03
+
+III - CNPJ: 75.802.348/0001-00
+
+IV - CNES: 0013846
+
+V - endereço: Rua Maria Aparecida de Oliveira, Nº 599, Bairro: Loteamento São Jeron, Campo Largo/PR, CEP: 83606-177.
 
 **Art. 2º** As reclassificações concedidas aos serviços de transplante por meio desta Portaria estão em conformidade com o art. 12, inciso II, da Portaria GM/MS nº 1.262, de 12 de setembro de 2023, e possuem validade por prazo indeterminado.
 

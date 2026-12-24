@@ -19,156 +19,582 @@ PORTARIA CPCIND/SENAJUS/MJSP Nº 1.405, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Filme: MUNIQUE: NO LIMITE DA GUERRA (MUNICH: THE EDGE OF WAR, Estados Unidos da América / Reino Unido - 2021)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Christian Schwochow</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): NETFLIX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Drama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 21 (vinte e uma) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Violência , Drogas Lícitas e Linguagem Imprópria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.000137/2022-19</p></td>     </tr>    </tbody>   </table>
+Filme: MUNIQUE: NO LIMITE DA GUERRA (MUNICH: THE EDGE OF WAR, Estados Unidos da América / Reino Unido - 2021)
+
+Diretor(es): Christian Schwochow
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Recomenda-se sua exibição a partir das 21 (vinte e uma) horas, quando apresentado em TV aberta
+
+Contém: Violência , Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08017.000137/2022-19
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.406, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Filme: O MUNDO DOS ESQUECIDOS (HIDE AND SEEK, Estados Unidos da América - 2021)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Joel David Moore</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): AMAZON PRIME VIDEO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Suspense/Terror</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 22 (vinte e duas) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Violência e Medo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.000294/2022-16</p></td>     </tr>    </tbody>   </table>
+Filme: O MUNDO DOS ESQUECIDOS (HIDE AND SEEK, Estados Unidos da América - 2021)
+
+Diretor(es): Joel David Moore
+
+Distribuidor(es): AMAZON PRIME VIDEO
+
+Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos
+
+Gênero: Suspense/Terror
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Recomenda-se sua exibição a partir das 22 (vinte e duas) horas, quando apresentado em TV aberta
+
+Contém: Violência e Medo
+
+Processo: 08017.000294/2022-16
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.407, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Série: JORNADA NAS ESTRELAS: PICARD - TEMPORADA 1 (STAR TREK: PICARD, Estados Unidos da América - 2020)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): AMAZON PRIME VIDEO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 18 (dezoito) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Ficção Científica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 22 (vinte e duas) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Drogas , Violência e Linguagem Imprópria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.000309/2021-65</p></td>     </tr>    </tbody>   </table>
+Série: JORNADA NAS ESTRELAS: PICARD - TEMPORADA 1 (STAR TREK: PICARD, Estados Unidos da América - 2020)
+
+Distribuidor(es): AMAZON PRIME VIDEO
+
+Classificação Pretendida: não recomendado para menores de 18 (dezoito) anos
+
+Gênero: Ficção Científica
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Recomenda-se sua exibição a partir das 22 (vinte e duas) horas, quando apresentado em TV aberta
+
+Contém: Drogas , Violência e Linguagem Imprópria
+
+Processo: 08017.000309/2021-65
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.408, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Filme: QUANDO ENCONTREI VOCÊ (FINDING YOU, Estados Unidos da América - 2021)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Brian Baugh</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): GLOBOPLAY</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Comédia/Romance</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Violência e Drogas Lícitas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.000850/2022-54</p></td>     </tr>    </tbody>   </table>
+Filme: QUANDO ENCONTREI VOCÊ (FINDING YOU, Estados Unidos da América - 2021)
+
+Diretor(es): Brian Baugh
+
+Distribuidor(es): GLOBOPLAY
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Comédia/Romance
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta
+
+Contém: Violência e Drogas Lícitas
+
+Processo: 08017.000850/2022-54
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.409, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Filme: AMOR &amp; GELATO (LOVE &amp; GELATO, Estados Unidos da América - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Brandon Camp</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): NETFLIX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Romance</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Drogas Lícitas e Linguagem Imprópria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001168/2022-89</p></td>     </tr>    </tbody>   </table>
+Filme: AMOR &amp; GELATO (LOVE &amp; GELATO, Estados Unidos da América - 2022)
+
+Diretor(es): Brandon Camp
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Romance
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta
+
+Contém: Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08017.001168/2022-89
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.410, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Filme: VIVEIRO (VIVARIUM, Bélgica / Dinamarca / Irlanda - 2020)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Lorcan Finnegan</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): AMAZON PRIME VIDEO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 18 (dezoito) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Suspense</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 22 (vinte e duas) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Violência , Medo e Conteúdo Sexual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001373/2022-44</p></td>     </tr>    </tbody>   </table>
+Filme: VIVEIRO (VIVARIUM, Bélgica / Dinamarca / Irlanda - 2020)
+
+Diretor(es): Lorcan Finnegan
+
+Distribuidor(es): AMAZON PRIME VIDEO
+
+Classificação Pretendida: não recomendado para menores de 18 (dezoito) anos
+
+Gênero: Suspense
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Recomenda-se sua exibição a partir das 22 (vinte e duas) horas, quando apresentado em TV aberta
+
+Contém: Violência , Medo e Conteúdo Sexual
+
+Processo: 08017.001373/2022-44
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.411, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Série: REBELDE - 2ª TEMPORADA (México - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Santiago Limón</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): NETFLIX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Drama/Romance</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 22 (vinte e duas) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Drogas , Violência e Conteúdo Sexual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001458/2022-22</p></td>     </tr>    </tbody>   </table>
+Série: REBELDE - 2ª TEMPORADA (México - 2022)
+
+Diretor(es): Santiago Limón
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos
+
+Gênero: Drama/Romance
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Recomenda-se sua exibição a partir das 22 (vinte e duas) horas, quando apresentado em TV aberta
+
+Contém: Drogas , Violência e Conteúdo Sexual
+
+Processo: 08017.001458/2022-22
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.412, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Programa: IRON CHEF BRASIL (Brasil / Estados Unidos da América - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): NETFLIX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Reality Show</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Linguagem Imprópria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001775/2022-49</p></td>     </tr>    </tbody>   </table>
+Programa: IRON CHEF BRASIL (Brasil / Estados Unidos da América - 2022)
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Reality Show
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta
+
+Contém: Linguagem Imprópria
+
+Processo: 08017.001775/2022-49
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.413, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Série: ESTRADEIRAS - TEMPORADA 1 (Brasil - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): TRAVEL BOX BRASIL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Documentário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Drogas Lícitas e Linguagem Imprópria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001777/2022-38</p></td>     </tr>    </tbody>   </table>
+Série: ESTRADEIRAS - TEMPORADA 1 (Brasil - 2022)
+
+Distribuidor(es): TRAVEL BOX BRASIL
+
+Classificação Pretendida: livre
+
+Gênero: Documentário
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta
+
+Contém: Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08017.001777/2022-38
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.414, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Trailer: ONE PIECE FILM RED (TRAILER 2) (ONE PIECE FILM RED, Japão - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): Eiichiro Oda/Tomoya Yoshida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Tsutomu Kuroiwa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): DIAMOND FILMS DO BRASIL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Animação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001931/2022-71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: DIAMOND FILMS DO BRASIL</p></td>     </tr>    </tbody>   </table>
+Trailer: ONE PIECE FILM RED (TRAILER 2) (ONE PIECE FILM RED, Japão - 2022)
+
+Produtor(es): Eiichiro Oda/Tomoya Yoshida
+
+Diretor(es): Tsutomu Kuroiwa
+
+Distribuidor(es): DIAMOND FILMS DO BRASIL
+
+Classificação Pretendida: livre
+
+Gênero: Animação
+
+Classificação Atribuída: livre
+
+Processo: 08017.001931/2022-71
+
+Requerente: DIAMOND FILMS DO BRASIL
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.415, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Trailer: LAVRA (Brasil - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): Eder San Júnior Cinematográfica e Arte Ltda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Lucas Bambozzi da Silveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): PANDORA FILMES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Documentário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Temas Sensíveis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001933/2022-61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: PROVIDENCE DISTRIBUIDORA DE FILMES LTDA.</p></td>     </tr>    </tbody>   </table>
+Trailer: LAVRA (Brasil - 2022)
+
+Produtor(es): Eder San Júnior Cinematográfica e Arte Ltda
+
+Diretor(es): Lucas Bambozzi da Silveira
+
+Distribuidor(es): PANDORA FILMES
+
+Classificação Pretendida: livre
+
+Gênero: Documentário
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Temas Sensíveis
+
+Processo: 08017.001933/2022-61
+
+Requerente: PROVIDENCE DISTRIBUIDORA DE FILMES LTDA.
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.416, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Trailer: CARVÃO (Argentina / Brasil - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): Cinematográfica Superfilmes Ltda/Ajimolido Films/Biônica Cinema e TV Ltda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Carolina Markowicz Bastos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): PANDORA FILMES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Drama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Drogas Lícitas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001934/2022-13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: PROVIDENCE DISTRIBUIDORA DE FILMES LTDA. EPP</p></td>     </tr>    </tbody>   </table>
+Trailer: CARVÃO (Argentina / Brasil - 2022)
+
+Produtor(es): Cinematográfica Superfilmes Ltda/Ajimolido Films/Biônica Cinema e TV Ltda
+
+Diretor(es): Carolina Markowicz Bastos
+
+Distribuidor(es): PANDORA FILMES
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta
+
+Contém: Drogas Lícitas
+
+Processo: 08017.001934/2022-13
+
+Requerente: PROVIDENCE DISTRIBUIDORA DE FILMES LTDA. EPP
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.417, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Teaser: ONE PIECE FILM RED (TEASER) (Japão - 2021)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): Eiichiro Oda/Tomoya Yoshida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Gorô Taniguchi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): DIAMOND FILMS DO BRASIL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Animação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001937/2022-49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: DIAMOND FILMS DO BRASIL</p></td>     </tr>    </tbody>   </table>
+Teaser: ONE PIECE FILM RED (TEASER) (Japão - 2021)
+
+Produtor(es): Eiichiro Oda/Tomoya Yoshida
+
+Diretor(es): Gorô Taniguchi
+
+Distribuidor(es): DIAMOND FILMS DO BRASIL
+
+Classificação Pretendida: livre
+
+Gênero: Animação
+
+Classificação Atribuída: livre
+
+Processo: 08017.001937/2022-49
+
+Requerente: DIAMOND FILMS DO BRASIL
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.418, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Trailer: PALOMA (Brasil - 2021)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): Carnaval Filmes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Marcelo Gomes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): PANDORA FILMES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Drama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 21 (vinte e uma) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Violência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001938/2022-93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: PROVIDENCE DISTRIBUIDORA DE FILMES LTDA.</p></td>     </tr>    </tbody>   </table>
+Trailer: PALOMA (Brasil - 2021)
+
+Produtor(es): Carnaval Filmes
+
+Diretor(es): Marcelo Gomes
+
+Distribuidor(es): PANDORA FILMES
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Recomenda-se sua exibição a partir das 21 (vinte e uma) horas, quando apresentado em TV aberta
+
+Contém: Violência
+
+Processo: 08017.001938/2022-93
+
+Requerente: PROVIDENCE DISTRIBUIDORA DE FILMES LTDA.
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.419, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Filme: OS ESCRAVOS DE JÓ (Brasil - 2020)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Rosemberg Cariry</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): SEREIA DISTRIBUIÇÃO DE FILMES LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Drama/Romance</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 21 (vinte e uma) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Drogas , Violência e Conteúdo Sexual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001939/2022-38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: SET SERVIÇOS EMPRESARIAIS LTDA</p></td>     </tr>    </tbody>   </table>
+Filme: OS ESCRAVOS DE JÓ (Brasil - 2020)
+
+Diretor(es): Rosemberg Cariry
+
+Distribuidor(es): SEREIA DISTRIBUIÇÃO DE FILMES LTDA
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Drama/Romance
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Recomenda-se sua exibição a partir das 21 (vinte e uma) horas, quando apresentado em TV aberta
+
+Contém: Drogas , Violência e Conteúdo Sexual
+
+Processo: 08017.001939/2022-38
+
+Requerente: SET SERVIÇOS EMPRESARIAIS LTDA
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.420, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Título: DEAD ISLAND 2 (Grã-Bretanha - 2023)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): PLAION</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): PLAION</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 18 (dezoito) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria: Ação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plataforma: Xbox ONE/PlayStation 4/Computador/PlayStation 5/Xbox Series X/S</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 18 (dezoito) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Drogas , Linguagem Imprópria e Violência Extrema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001743/2022-43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: LEON DERLIEN / PLAION</p></td>     </tr>    </tbody>   </table>
+Título: DEAD ISLAND 2 (Grã-Bretanha - 2023)
+
+Produtor(es): PLAION
+
+Distribuidor(es): PLAION
+
+Classificação Pretendida: não recomendado para menores de 18 (dezoito) anos
+
+Categoria: Ação
+
+Plataforma: Xbox ONE/PlayStation 4/Computador/PlayStation 5/Xbox Series X/S
+
+Classificação Atribuída: não recomendado para menores de 18 (dezoito) anos
+
+Contém: Drogas , Linguagem Imprópria e Violência Extrema
+
+Processo: 08017.001743/2022-43
+
+Requerente: LEON DERLIEN / PLAION
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.421, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Título: HELLO NEIGHBOR 2 (Países Baixos - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): GEARBOX PUBLISHING</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): 1080 PARTNERS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria: Stealth Horror</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plataforma: Xbox ONE/PlayStation 4/Nintendo Switch/PlayStation 5/Xbox Series X/S</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Violência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001753/2022-89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: GEARBOX PUBLISHING, LLC</p></td>     </tr>    </tbody>   </table>
+Título: HELLO NEIGHBOR 2 (Países Baixos - 2022)
+
+Produtor(es): GEARBOX PUBLISHING
+
+Distribuidor(es): 1080 PARTNERS
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Categoria: Stealth Horror
+
+Plataforma: Xbox ONE/PlayStation 4/Nintendo Switch/PlayStation 5/Xbox Series X/S
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência
+
+Processo: 08017.001753/2022-89
+
+Requerente: GEARBOX PUBLISHING, LLC
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.422, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Título: O QUE EU FAÇO (Brasil - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria: Educacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plataforma: Computador PC/Android</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001859/2022-82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>    </tbody>   </table>
+Título: O QUE EU FAÇO (Brasil - 2022)
+
+Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Classificação Pretendida: livre
+
+Categoria: Educacional
+
+Plataforma: Computador PC/Android
+
+Classificação Atribuída: livre
+
+Processo: 08017.001859/2022-82
+
+Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.423, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Título: PROTEJA O PINGUIM (Brasil - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria: Educacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plataforma: Computador PC/Android</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001860/2022-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>    </tbody>   </table>
+Título: PROTEJA O PINGUIM (Brasil - 2022)
+
+Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Classificação Pretendida: livre
+
+Categoria: Educacional
+
+Plataforma: Computador PC/Android
+
+Classificação Atribuída: livre
+
+Processo: 08017.001860/2022-15
+
+Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.424, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Título: DIREITOS E DEVERES DAS CRIANÇAS (Brasil - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria: Educacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plataforma: Computador PC/Android</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001861/2022-51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>    </tbody>   </table>
+Título: DIREITOS E DEVERES DAS CRIANÇAS (Brasil - 2022)
+
+Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Classificação Pretendida: livre
+
+Categoria: Educacional
+
+Plataforma: Computador PC/Android
+
+Classificação Atribuída: livre
+
+Processo: 08017.001861/2022-51
+
+Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.425, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Título: QUE ANIMAL É ESSE? (Brasil - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria: Educacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plataforma: Computador PC/Android</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001863/2022-41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>    </tbody>   </table>
+Título: QUE ANIMAL É ESSE? (Brasil - 2022)
+
+Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Classificação Pretendida: livre
+
+Categoria: Educacional
+
+Plataforma: Computador PC/Android
+
+Classificação Atribuída: livre
+
+Processo: 08017.001863/2022-41
+
+Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.426, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Título: É HORA DE RECICLAR (Brasil - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria: Educacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plataforma: Computador PC/Android</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001864/2022-95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>    </tbody>   </table>
+Título: É HORA DE RECICLAR (Brasil - 2022)
+
+Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Classificação Pretendida: livre
+
+Categoria: Educacional
+
+Plataforma: Computador PC/Android
+
+Classificação Atribuída: livre
+
+Processo: 08017.001864/2022-95
+
+Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.427, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Título: ESCREVENDO LETRAS (Brasil - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria: Educacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plataforma: Computador PC/Android</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001866/2022-84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>    </tbody>   </table>
+Título: ESCREVENDO LETRAS (Brasil - 2022)
+
+Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Classificação Pretendida: livre
+
+Categoria: Educacional
+
+Plataforma: Computador PC/Android
+
+Classificação Atribuída: livre
+
+Processo: 08017.001866/2022-84
+
+Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.428, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Título: SEQUÊNCIA LÓGICA (Brasil - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria: Educacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plataforma: Android/Computador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001876/2022-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>    </tbody>   </table>
+Título: SEQUÊNCIA LÓGICA (Brasil - 2022)
+
+Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Classificação Pretendida: livre
+
+Categoria: Educacional
+
+Plataforma: Android/Computador
+
+Classificação Atribuída: livre
+
+Processo: 08017.001876/2022-10
+
+Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.429, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Título: SONINHA SONHADORA (Brasil - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria: Educacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plataforma: Computador PC/Android</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001877/2022-64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>    </tbody>   </table>
+Título: SONINHA SONHADORA (Brasil - 2022)
+
+Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Classificação Pretendida: livre
+
+Categoria: Educacional
+
+Plataforma: Computador PC/Android
+
+Classificação Atribuída: livre
+
+Processo: 08017.001877/2022-64
+
+Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 1.430, DE 29 DE SETEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Título: ESCREVENDO OS NÚMEROS (Brasil - 2022)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria: Educacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plataforma: Computador PC/Android</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001879/2022-53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS</p></td>     </tr>    </tbody>   </table>
+Título: ESCREVENDO OS NÚMEROS (Brasil - 2022)
+
+Produtor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Distribuidor(es): CITTIUS INTEGRADORA DE TECNOLOGIAS
+
+Classificação Pretendida: livre
+
+Categoria: Educacional
+
+Plataforma: Computador PC/Android
+
+Classificação Atribuída: livre
+
+Processo: 08017.001879/2022-53
+
+Requerente: CITTIUS INTEGRADORA DE TECNOLOGIAS
 
 EDUARDO DE ARAÚJO NEPOMUCENO

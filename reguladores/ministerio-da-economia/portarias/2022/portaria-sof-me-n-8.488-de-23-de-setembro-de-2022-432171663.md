@@ -25,15 +25,23 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, na alínea "b" do Anexo I da Portaria SECAD/SOF nº 15.073, de 26 de dezembro de 2019, os seguintes Códigos de Fonte de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>Recursos para Aplicação em Despesas de Capital de Programas Habitacionais de Caráter Social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Recursos para Aplicação em Despesas de Capital do Programa de Administração Patrimonial Imobiliária da União - PROAP</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 09 | Recursos para Aplicação em Despesas de Capital de Programas Habitacionais de Caráter Social |
+| 10 | Recursos para Aplicação em Despesas de Capital do Programa de Administração Patrimonial Imobiliária da União - PROAP |
 
 **Art. 2º** Alterar, na alínea "a" do Anexo II da Portaria SOF/ME nº 14.956, de 21 de dezembro de 2021, a descrição do seguinte Código de Fonte/Destinação de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>085</p></td>      <td rowspan="1" colspan="1"><p>Recursos para Aplicação em Despesas de Capital de Programas Habitacionais de Caráter Social</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 085 | Recursos para Aplicação em Despesas de Capital de Programas Habitacionais de Caráter Social |
 
 **Art. 3º** Incluir, na alínea "a" do Anexo II da Portaria SOF/ME nº 14.956, de 21 de dezembro de 2021, os seguintes Códigos de Fonte/Destinação de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>127</p></td>      <td rowspan="1" colspan="1"><p>Remuneração da Empresa Pré-Sal Petróleo S.A. pela Gestão de Contratos de Partilha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>013</p></td>      <td rowspan="1" colspan="1"><p>Recursos para Aplicação em Despesas de Capital do Programa de Administração Patrimonial Imobiliária da União - PROAP</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 127 | Remuneração da Empresa Pré-Sal Petróleo S.A. pela Gestão de Contratos de Partilha |
+| 013 | Recursos para Aplicação em Despesas de Capital do Programa de Administração Patrimonial Imobiliária da União - PROAP |
 
 **Art. 4º** O art. 5º da Portaria SOF/ME nº 14.956, de 21 de dezembro de 2021, passa a vigorar com a seguinte redação:
 

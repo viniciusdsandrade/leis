@@ -31,7 +31,13 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Abr</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>36000 Ministério da Saúde</p></td><td><p>600.000</p></td><td><p>1.240.000</p></td><td><p>1.200.000</p></td><td><p>1.100.000</p></td><td><p>1.000.000</p></td><td><p>900.000</p></td><td><p>700.000</p></td><td><p>500.000</p></td><td><p>-</p></td></tr><tr><td><p>39000 Ministério dos Transportes, Portos e Aviação Civil</p></td><td><p>25.000</p></td><td><p>25.000</p></td><td><p>25.000</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>54000 Ministério do Turismo</p></td><td><p>115.000</p></td><td><p>105.000</p></td><td><p>65.000</p></td><td><p>55.000</p></td><td><p>50.000</p></td><td><p>45.000</p></td><td><p>30.000</p></td><td><p>10.000</p></td><td><p>-</p></td></tr><tr><td><p>63000 Advocacia-Geral da União</p></td><td><p>20.000</p></td><td><p>20.000</p></td><td><p>20.000</p></td><td><p>20.000</p></td><td><p>20.000</p></td><td><p>15.000</p></td><td><p>10.000</p></td><td><p>5.000</p></td><td><p>-</p></td></tr><tr><td><p>Total</p></td><td><p>760.000</p></td><td><p>1.390.000</p></td><td><p>1.310.000</p></td><td><p>1.175.000</p></td><td><p>1.070.000</p></td><td><p>960.000</p></td><td><p>740.000</p></td><td><p>515.000</p></td><td><p>-</p></td></tr></table>
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Abr | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 36000 Ministério da Saúde | 600.000 | 1.240.000 | 1.200.000 | 1.100.000 | 1.000.000 | 900.000 | 700.000 | 500.000 | - |
+| 39000 Ministério dos Transportes, Portos e Aviação Civil | 25.000 | 25.000 | 25.000 | - | - | - | - | - | - |
+| 54000 Ministério do Turismo | 115.000 | 105.000 | 65.000 | 55.000 | 50.000 | 45.000 | 30.000 | 10.000 | - |
+| 63000 Advocacia-Geral da União | 20.000 | 20.000 | 20.000 | 20.000 | 20.000 | 15.000 | 10.000 | 5.000 | - |
+| Total | 760.000 | 1.390.000 | 1.310.000 | 1.175.000 | 1.070.000 | 960.000 | 740.000 | 515.000 | - |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -43,6 +49,10 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Abr</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>32000 Ministério de Minas e Energia</p></td><td><p>11.689</p></td><td><p>7.871</p></td><td><p>3.229</p></td><td><p>116</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>53000 Ministério da Integração Nacional</p></td><td><p>120.000</p></td><td><p>120.000</p></td><td><p>120.000</p></td><td><p>120.000</p></td><td><p>120.000</p></td><td><p>90.000</p></td><td><p>60.000</p></td><td><p>30.000</p></td><td><p>-</p></td></tr><tr><td><p>Total</p></td><td><p>131.689</p></td><td><p>127.871</p></td><td><p>123.229</p></td><td><p>120.116</p></td><td><p>120.000</p></td><td><p>90.000</p></td><td><p>60.000</p></td><td><p>30.000</p></td><td><p>-</p></td></tr></table>
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Abr | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 32000 Ministério de Minas e Energia | 11.689 | 7.871 | 3.229 | 116 | - | - | - | - | - |
+| 53000 Ministério da Integração Nacional | 120.000 | 120.000 | 120.000 | 120.000 | 120.000 | 90.000 | 60.000 | 30.000 | - |
+| Total | 131.689 | 127.871 | 123.229 | 120.116 | 120.000 | 90.000 | 60.000 | 30.000 | - |
 
 1\. Não inclui emendas PAC.

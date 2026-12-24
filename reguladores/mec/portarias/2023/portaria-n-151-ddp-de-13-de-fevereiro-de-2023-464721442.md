@@ -29,7 +29,9 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para candidatos
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Julia da Silveira Salla</p></td>      <td rowspan="1" colspan="1"><p>8,62</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Julia da Silveira Salla | 8,62 |
 
 Lista de candidatos negros:
 

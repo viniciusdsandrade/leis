@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48353/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48353/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48353"
-sha256_texto: "ff62490cbeee6d0a4eb129c523ed4669a60780aa40194ca7901ed3de789fc6a3"
+sha256_texto: "f6c06ae9e1e87033f21159afc62d78d4a949c73bb80f54b306ba36b8fb2cae39"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FSA nº 55, de 5 de dezembro de 2013
@@ -43,4 +43,5 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>00.908.156/0001-75 </p>    </td>    <td>    <p>03.545.719/0001-04 </p>    </td>   </tr>  </table>
+| 00.908.156/0001-75 | 03.545.719/0001-04 |
+| --- | --- |

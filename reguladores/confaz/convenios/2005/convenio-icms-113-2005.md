@@ -33,7 +33,8 @@ C O N V Ê N I O
 
 O Anexo Único do Convênio ICMS 01/99 , de 2 de março de 1999, fica acrescido do seguinte item:
 
-<table><tr><td>            <p>     "191    </p>   </td>   <td>            <p>     90.21.90.81    </p>   </td>   <td>            <p>     Implantes expandíveis, de aço inoxidável, para dilatar artérias "Stents"".    </p>   </td>  </tr></table>
+| "191 | 90.21.90.81 | Implantes expandíveis, de aço inoxidável, para dilatar artérias "Stents"". |
+| --- | --- | --- |
 
 Cláusula segunda
 

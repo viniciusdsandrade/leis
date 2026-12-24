@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47022/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47022/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47022"
-sha256_texto: "508660f96b6fbf353e3def2bf6e7184570d1f7d177c26a7583c2f2dc3702b268"
+sha256_texto: "176662596cf50e084428954bbe300b60ed920d6ce1ba608e084230309b566724"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 42, de 17 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GOIÂNIA/GO, no uso das atribuições
 
 **Art. 1º** CANCELADA, por motivo de multiplicidade no Cadastro de Pessoas Físicas - CPF, a inscrição abaixo relacionada:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>Nome do contribuinte </p>    </td>   </tr>   <tr>    <td>    <p>324.351.691-91 </p>    </td>    <td>    <p>GESSE CABRAL GUIMARÃES </p>    </td>   </tr>  </table>
+| CPF | Nome do contribuinte |
+| --- | --- |
+| 324.351.691-91 | GESSE CABRAL GUIMARÃES |
 
 **Art. 2º** Permanece ativa para o contribuinte a inscrição do CPF nº 934.673.621-68.
 

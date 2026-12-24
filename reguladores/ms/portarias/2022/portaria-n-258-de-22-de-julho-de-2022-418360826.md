@@ -39,7 +39,11 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 20 SP 26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Bruno Piubelli Biluca, nefrologista, CRM 151041 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Patricia Maria Pereira de Albuquerque, nefrologista, CRM 93628 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 20 SP 26
+
+II - membro: Bruno Piubelli Biluca, nefrologista, CRM 151041 - SP;
+
+VIII - membro: Patricia Maria Pereira de Albuquerque, nefrologista, CRM 93628 - SP.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada pelo art. 10, da Portaria SAES/MS nº 220, de 7 de julho de 2022, publicada no Diário Oficial da União nº 133, de 15 de julho de 2022, seção 1, página 113, o membro a seguir:
 
@@ -47,7 +51,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 PR 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Priscila Ferreira Cunha, oftalmologista, CRM 41512 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 PR 12
+
+II - membro: Priscila Ferreira Cunha, oftalmologista, CRM 41512 - PR.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

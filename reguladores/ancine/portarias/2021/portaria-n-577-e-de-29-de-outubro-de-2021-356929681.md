@@ -23,7 +23,25 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 QUADRO DE DISTRIBUIÇÃO DOS QUANTITATIVOS DE CARGOS COMISSIONADOS DA ANCINE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>QTDE.</p></td>      <td rowspan="1" colspan="1"><p>DAS Unitário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD I</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD II</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>18,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE I</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>34,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE II</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>61,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE III</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>9,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE IV</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>51,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CA I</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>46,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CA III</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>12,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAS I</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAS II</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>4,4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>SUBTOTAL I</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>65</strong></p></td>      <td rowspan="1" colspan="1"><p><strong><em>248,01</em></strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT V</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>67,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT IV</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>40,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT III</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>1,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT II</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0,4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>SUBTOTAL II</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>104</strong></p></td>      <td rowspan="1" colspan="1"><p><strong><em>109,9</em></strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>TOTAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>169</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>357,91</strong></p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | QTDE. | DAS Unitário |
+| --- | --- | --- |
+| CD I | 1 | 6,45 |
+| CD II | 3 | 18,39 |
+| CGE I | 6 | 34,86 |
+| CGE II | 12 | 61,92 |
+| CGE III | 2 | 9,68 |
+| CGE IV | 16 | 51,68 |
+| CA I | 9 | 46,44 |
+| CA III | 9 | 12,15 |
+| CAS I | 2 | 2,04 |
+| CAS II | 5 | 4,4 |
+| **SUBTOTAL I** | **65** | ***248,01*** |
+| CCT V | 55 | 67,65 |
+| CCT IV | 45 | 40,5 |
+| CCT III | 3 | 1,35 |
+| CCT II | 1 | 0,4 |
+| **SUBTOTAL II** | **104** | ***109,9*** |
+| **TOTAL** | **169** | **357,91** |
 
 **Art. 2º** Esta alteração não resulta em aumento de despesa, permanecendo um saldo de 0,65 DAS-unitário em relação ao limite legal.
 

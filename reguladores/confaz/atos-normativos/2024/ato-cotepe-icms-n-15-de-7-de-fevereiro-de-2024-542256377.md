@@ -25,7 +25,12 @@ O Secretário-Executivo da Secretaria-Executiva do Conselho Nacional de Polític
 
 **Art. 1º** O item 12 fica acrescido ao campo referente ao Estado do Ceará do Anexo Único do Ato COTEPE/ICMS nº 2, de 3 de janeiro de 2020, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada:CEARÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>03.342.704/0004-83</p></td>      <td rowspan="1" colspan="1"><p>07.168.771-8</p></td>      <td rowspan="1" colspan="1"><p>PETRORECÔNCAVO S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada:CEARÁ</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>12</td><td>CE</td><td>03.342.704/0004-83</td><td>07.168.771-8</td><td>PETRORECÔNCAVO S.A.</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

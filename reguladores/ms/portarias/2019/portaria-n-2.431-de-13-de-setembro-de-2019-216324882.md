@@ -39,4 +39,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Gestão</p></td><td><p>Portaria de habilitação em Custeio</p></td><td><p>Total a ser suspenso</p></td></tr><tr><td><p>SP</p></td><td><p>353070</p></td><td><p>Mogi Guaçu</p></td><td><p>7144016</p></td><td><p>Opção V</p></td><td><p>Municipal</p></td><td><p>Portaria nº 550/GM/MS, de 11 de abril de 2014</p></td><td><p>R$ 2.100.000,00</p></td></tr></table>
+| UF | IBGE | Município | CNES | Custeio | Gestão | Portaria de habilitação em Custeio | Total a ser suspenso |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 353070 | Mogi Guaçu | 7144016 | Opção V | Municipal | Portaria nº 550/GM/MS, de 11 de abril de 2014 | R$ 2.100.000,00 |

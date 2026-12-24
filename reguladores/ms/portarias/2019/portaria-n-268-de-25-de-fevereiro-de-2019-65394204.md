@@ -37,7 +37,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 11 PR 04</p></td></tr><tr><td><p>II - denominação: Centro Oftalmológico de Guarapuava</p></td></tr><tr><td><p>III - CNPJ: 04.924.101/0001-00</p></td></tr><tr><td><p>IV - CNES: 3404005</p></td></tr><tr><td><p>V - endereço: Coronel Saldanha, nº 2351, Bairro: Centro, Guarapuava/PR, CEP: 85.010-130.</p></td></tr></table>
+I - Nº do SNT: 2 11 11 PR 04
+
+II - denominação: Centro Oftalmológico de Guarapuava
+
+III - CNPJ: 04.924.101/0001-00
+
+IV - CNES: 3404005
+
+V - endereço: Coronel Saldanha, nº 2351, Bairro: Centro, Guarapuava/PR, CEP: 85.010-130.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 11 PR 03</p></td></tr><tr><td><p>II - responsável técnico: Eliana de Fátima Pires, oftalmologista, CRM 13614.</p></td></tr></table>
+I - Nº do SNT: 1 11 11 PR 03
+
+II - responsável técnico: Eliana de Fátima Pires, oftalmologista, CRM 13614.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de um ano a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

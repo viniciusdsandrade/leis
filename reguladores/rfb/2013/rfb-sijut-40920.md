@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40920/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40920/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40920"
-sha256_texto: "c2bdb182d8bb1a22310ec0a76bbcae4999cb11f65d0810508f8366fcaab3b232"
+sha256_texto: "107cdc8db6196a06042a5e1652c69b9b43b24184f6c152313c4887c73e619c5e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 10, de 8 de abril de 2013
@@ -25,10 +25,16 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE VARGINHA, no uso das atribuições qu
 
 **Art. 1º** Ficam NULAS as inscrições no Cadastro Nacional da Pessoa Jurídica - CNPJ dos contribuintes abaixo discriminados.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>   </tr>   <tr>    <td>    <p>FERREIRA E CASTRO DISK ENTREGAS LTDA - ME </p>    </td>    <td>    <p>10.813.437/0001-06</p>    </td>   </tr>   <tr>    <td>    <p>DC FECHADURAS E ACESSORIOS LTDA - ME </p>    </td>    <td>    <p>16.607.014/0001-08 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ |
+| --- | --- |
+| FERREIRA E CASTRO DISK ENTREGAS LTDA - ME | 10.813.437/0001-06 |
+| DC FECHADURAS E ACESSORIOS LTDA - ME | 16.607.014/0001-08 |
 
 **Art. 2º** - São considerados inidôneos, não produzindo efeitos em favor de terceiros interessados, os documentos emitidos pelas pessoas jurídicas a partir das datas abaixo discriminadas.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>D ATA </p>    </td>   </tr>   <tr>    <td>    <p>FERREIRA E CASTRO DISK ENTREGAS LTDA -ME </p>    </td>    <td>    <p>10.813.437/0001-06 </p>    </td>    <td>    <p>11/05/2009 </p>    </td>   </tr>   <tr>    <td>    <p>DC FECHADURAS E ACESSORIOS LTDA - ME </p>    </td>    <td>    <p>16.607.014/0001-08 </p>    </td>    <td>    <p>26/07/2012 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | D ATA |
+| --- | --- | --- |
+| FERREIRA E CASTRO DISK ENTREGAS LTDA -ME | 10.813.437/0001-06 | 11/05/2009 |
+| DC FECHADURAS E ACESSORIOS LTDA - ME | 16.607.014/0001-08 | 26/07/2012 |
 
 RICARDO DE SOUZA MARTINS

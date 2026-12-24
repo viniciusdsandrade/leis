@@ -51,4 +51,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>MG</p></td><td><p>Passos</p></td><td><p>314790</p></td><td><p>4042751</p></td><td><p>17811</p></td><td><p>Opção VIII</p></td><td><p>82.43</p></td><td><p>25000.106067/2018-15</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | CÓD | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Passos | 314790 | 4042751 | 17811 | Opção VIII | 82.43 | 25000.106067/2018-15 | R$ 3.000.000,00 | Municipal |

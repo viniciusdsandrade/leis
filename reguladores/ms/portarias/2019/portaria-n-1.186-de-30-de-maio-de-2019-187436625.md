@@ -53,4 +53,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>NES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>Código de Incentivo</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>MMG</p></td><td><p>3316860</p></td><td><p>Teófilo Otoni</p></td><td><p>66875343</p></td><td><p>115513</p></td><td><p>Opção VIII</p></td><td><p>82.03</p></td><td><p>25000.111757/2014-62</p></td><td><p>R$ 2.400.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | IBGE | Município | NES | Proposta | Custeio | Código de Incentivo | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MMG | 3316860 | Teófilo Otoni | 66875343 | 115513 | Opção VIII | 82.03 | 25000.111757/2014-62 | R$ 2.400.000,00 | Municipal |

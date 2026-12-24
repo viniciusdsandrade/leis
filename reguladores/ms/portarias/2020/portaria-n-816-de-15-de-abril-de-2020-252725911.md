@@ -49,4 +49,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO DIARIA COVID-19 (MES)</p></td><td><p>PARCELA ÚNICA</p></td></tr><tr><td><p>SP</p></td><td><p>355410</p></td><td><p>TAUBATÉ</p></td><td><p>HOSPITAL MUNICIPAL UNIVERSITÁRIO DE TAUBATÉ</p></td><td><p>2749319</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>10</p></td><td><p>10</p></td><td><p>R$ 486.666,67</p></td><td><p>R$ 1.460.000,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>UTI PEDIÁTRICO II - COVID-19</p></td><td><p>26.13 - UTI PEDIÁTRICO II - COVID-19</p></td><td><p>4</p></td><td><p>4</p></td><td><p>R$ 194.666,67</p></td><td><p>R$ 584.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>14</p></td><td><p>14</p></td><td><p>R$ 681.333,34</p></td><td><p>R$ 2.044.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO DIARIA COVID-19 (MES) | PARCELA ÚNICA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 355410 | TAUBATÉ | HOSPITAL MUNICIPAL UNIVERSITÁRIO DE TAUBATÉ | 2749319 | MUNICIPAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 10 | 10 | R$ 486.666,67 | R$ 1.460.000,00 |
+|  |  |  |  |  |  | UTI PEDIÁTRICO II - COVID-19 | 26.13 - UTI PEDIÁTRICO II - COVID-19 | 4 | 4 | R$ 194.666,67 | R$ 584.000,00 |
+| TOTAL | 14 | 14 | R$ 681.333,34 | R$ 2.044.000,00 |  |  |  |  |  |  |  |

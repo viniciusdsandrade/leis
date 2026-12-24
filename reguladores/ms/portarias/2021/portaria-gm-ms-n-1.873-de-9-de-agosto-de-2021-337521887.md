@@ -45,7 +45,9 @@ Considerando a documentação apresentada pelo Município de Umuarama/PR na Prop
 
 **Art. 1º** Fica habilitado, como Unidade de Atenção Ambulatorial Especializada em DRC nos estágios 3, 4 e 5 - Pré-dialítico, o estabelecimento descrito a seguir.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412810</p></td>      <td rowspan="1" colspan="1"><p>UMUARAMA</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO DO RIM</p></td>      <td rowspan="1" colspan="1"><p>2594412</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>15.06 -ATENÇÃO AMBULATORIAL ESPECIALIZADA EM DRC NOS ESTÁGIOS 3, 4 e 5 - PRÉ-DIALÍTICO</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | 412810 | UMUARAMA | INSTITUTO DO RIM | 2594412 | MUNICIPAL | 15.06 -ATENÇÃO AMBULATORIAL ESPECIALIZADA EM DRC NOS ESTÁGIOS 3, 4 e 5 - PRÉ-DIALÍTICO |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência do recurso financeiro ao Fundo Municipal de Saúde de Umuarama, IBGE 412810, após a apuração da produção na Base de Dados dos Sistemas de Informações do SUS, mediante processo autorizativo encaminhado pela Secretaria de Atenção Especializada à Saúde.
 

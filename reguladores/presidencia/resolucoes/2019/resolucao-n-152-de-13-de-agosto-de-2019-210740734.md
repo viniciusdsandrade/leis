@@ -51,7 +51,10 @@ A AC Raiz não recebe solicitações de certificados para usuários finais, de a
 
 10.4 Os documentos referenciados no*WebTrust Principles and Criteria*[11] bem como os*Baseline Requirements*e*Extended Validation SSL*e*CodeSign Guidelines*[12] são publicados respectivamente pelo CPA -*Chartered Professional Accountants Canadá*e CA/Browser Forum. Esses documentos encontram-se disponibilizados nos endereços: https://www.cpacanada.ca/en/business-and-accounting-resources/audit-and-assurance/overview-of-webtrust-services/principles-and-criteria e https://cabforum.org.
 
-<table><tr></tr><tr><td><p><em>Ref.</em></p></td><td><p><em>Nome do documento</em></p></td><td><p><em>Endereço</em></p></td></tr><tr><td><p>[11]</p></td><td><p><em>WEBTRUST PRINCIPLES AND CRITERIA</em></p></td><td><p>https://www.cpacanada.ca/en/business-and-accounting-resources/audit-and-assurance/overview-of-webtrust-services/principles-and-criteria</p></td></tr><tr><td><p>[12]</p></td><td><p><em>BASELINE REQUIREMENTS,</em><em>EXTENDED VALIDATION SSL</em>e<em>CODESIGN GUIDELINES</em></p></td><td><p>https://cabforum.org</p></td></tr></table>
+| *Ref.* | *Nome do documento* | *Endereço* |
+| --- | --- | --- |
+| [11] | *WEBTRUST PRINCIPLES AND CRITERIA* | https://www.cpacanada.ca/en/business-and-accounting-resources/audit-and-assurance/overview-of-webtrust-services/principles-and-criteria |
+| [12] | *BASELINE REQUIREMENTS,EXTENDED VALIDATION SSL*e*CODESIGN GUIDELINES* | https://cabforum.org |
 
 " (NR)
 

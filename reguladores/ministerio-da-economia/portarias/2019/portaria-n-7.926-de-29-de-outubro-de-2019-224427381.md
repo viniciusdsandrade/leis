@@ -33,4 +33,10 @@ AMPLIAÇÃO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>24000</p></td><td><p>Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>156.957.523</p></td><td><p>156.957.523</p></td></tr><tr><td><p>55000</p></td><td><p>Ministério da Cidadania</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>75.000.000</p></td><td><p>75.000.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>231.957.523</p></td><td><p>231.957.523</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 24000 | Ministério da Ciência, Tecnologia, Inovações e Comunicações | 0 | 0 | 0 | 156.957.523 | 156.957.523 |
+| 55000 | Ministério da Cidadania | 0 | 0 | 0 | 75.000.000 | 75.000.000 |
+|  | TOTAL | 0 | 0 | 0 | 231.957.523 | 231.957.523 |

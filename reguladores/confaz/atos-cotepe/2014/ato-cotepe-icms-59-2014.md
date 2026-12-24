@@ -31,7 +31,11 @@ II - o tamanho (coluna Tam) do campo 11 – COD\_LST do registro 0200 – Tabela
 
 **Art. 2º** Ficam acrescidos os seguintes códigos na Tabela de Classificação de Itens de Energia Elétrica, Serviços de Comunicação e Telecomunicação, Grupo 11 Cessão de Meios de Rede, do Manual de Orientação do Leiaute da Escrituração Fiscal Digital – EFD, Anexo Único, do ATO COTEPE/ICMS 09/08, com a seguinte redação:
 
-<table><tbody><tr><td> <p>Código</p> </td> <td> <p>Descrição</p> </td> </tr><tr><td> <p>1105</p> </td> <td> <p>Lançamento de ICMS proporcional às saídas isentas, não tributadas ou com redução de base de cálculo</p> </td> </tr><tr><td> <p>1106</p> </td> <td> <p>Lançamento de ICMS proporcional às cessões de meios destinada a consumo próprio</p> </td> </tr><tr><td> <p>1107</p> </td> <td> <p>Lançamento de ICMS complementar, na condição de responsável tributário</p> </td> </tr></tbody></table>
+| Código | Descrição |
+| --- | --- |
+| 1105 | Lançamento de ICMS proporcional às saídas isentas, não tributadas ou com redução de base de cálculo |
+| 1106 | Lançamento de ICMS proporcional às cessões de meios destinada a consumo próprio |
+| 1107 | Lançamento de ICMS complementar, na condição de responsável tributário |
 
 **Art. 3º** Este ato entra em vigor na data de sua publicação, produzindo efeitos a partir de 1º de janeiro de 2015.
 

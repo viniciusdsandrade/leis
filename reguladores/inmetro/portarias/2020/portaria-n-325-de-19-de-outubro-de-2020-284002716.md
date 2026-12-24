@@ -23,7 +23,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a renovação de bolsa concedida a aluna matriculada em 2018.2, no curso de Doutorado do Programa de Pós-Graduação em Biotecnologia, mantido pelo Inmetro, conforme listado abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aluno Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível de Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Período de Renovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natália Mayumi Andrade Yoshihara</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>      <td rowspan="1" colspan="1"><p>01/10/2020 a 20/09/2021</p></td>     </tr>    </tbody>   </table>
+| Aluno Bolsista | Nível de Bolsa | Período de Renovação |
+| --- | --- | --- |
+| Natália Mayumi Andrade Yoshihara | DCT-5B 100% | 01/10/2020 a 20/09/2021 |
 
 **Art. 2º** A bolsa terá duração de 12 (doze) meses, de acordo com a disponibilidade orçamentária e financeira, para cumprimento do cronograma de atividades do curso.
 

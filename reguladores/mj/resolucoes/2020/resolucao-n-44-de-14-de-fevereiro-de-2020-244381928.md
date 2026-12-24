@@ -43,13 +43,22 @@ NEIDE ALVES DIAS DE SORDI
 
 LISTAGEM DE ELIMINAÇÃO DE DOCUMENTOS
 
-<table><tr></tr><tr><td><p>ÓRGÃO/ENTIDADE: (<em>indicar o nome do órgão/entidade, acompanhado das siglas respectivas</em>)UNIDADE/SETOR:<em>(indicar o nome da unidade/setor que eliminará os documentos relacionados na listagem, acompanhado das siglas respectivas</em>)No caso de eliminação de documentos de órgãos/entidades extintos, indicar o nome do produtor(a)/acumulador(a) dos documentos.</p></td><td><p>ÓRGÃO/SETOR: (indicar as siglas) Listagem nº: (indicar nº / ano da listagem)Folha nº: (indicar nº da folha / nº total de folhas)</p></td></tr><tr><td><p>CÓDIGO REFERENTE</p><p>À CLASSIFICAÇÃO</p></td><td><p>DESCRITOR</p><p>DO</p><p>CÓDIGO</p></td><td><p>DATAS-LIMITE</p></td><td><p>UNIDADE DE ARQUIVAMENTO</p></td><td><p>OBSERVAÇÕES E/OU JUSTIFICATIVAS</p></td></tr><tr><td></td><td></td><td></td><td><p>QUANTIFICAÇÃO (*)</p></td><td><p>ESPECIFICAÇÃO</p></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>MENSURAÇÃO TOTAL: (indicar, em metros lineares, unidades ou bytes, o total de documentos que serão eliminados)</p></td></tr><tr><td><p>DATAS-LIMITE GERAIS: (indicar, em anos, o período dos documentos que serão eliminados)</p></td></tr><tr><td><p>(*) PARA DOCUMENTOS DIGITAIS: (volume/quantificação) - indicar o volume total, medido em múltiplo de bytes, dos documentos a serem eliminados.</p></td></tr></table>
+| ÓRGÃO/ENTIDADE: (*indicar o nome do órgão/entidade, acompanhado das siglas respectivas*)UNIDADE/SETOR:*(indicar o nome da unidade/setor que eliminará os documentos relacionados na listagem, acompanhado das siglas respectivas*)No caso de eliminação de documentos de órgãos/entidades extintos, indicar o nome do produtor(a)/acumulador(a) dos documentos. | ÓRGÃO/SETOR: (indicar as siglas) Listagem nº: (indicar nº / ano da listagem)Folha nº: (indicar nº da folha / nº total de folhas) |  |  |  |
+| --- | --- | --- | --- | --- |
+| CÓDIGO REFERENTE<br>À CLASSIFICAÇÃO | DESCRITOR<br>DO<br>CÓDIGO | DATAS-LIMITE | UNIDADE DE ARQUIVAMENTO | OBSERVAÇÕES E/OU JUSTIFICATIVAS |
+|  |  |  | QUANTIFICAÇÃO (\*) | ESPECIFICAÇÃO |
+| MENSURAÇÃO TOTAL: (indicar, em metros lineares, unidades ou bytes, o total de documentos que serão eliminados) |  |  |  |  |
+| DATAS-LIMITE GERAIS: (indicar, em anos, o período dos documentos que serão eliminados) |  |  |  |  |
+| (\*) PARA DOCUMENTOS DIGITAIS: (volume/quantificação) - indicar o volume total, medido em múltiplo de bytes, dos documentos a serem eliminados. |  |  |  |  |
 
 (O quadro abaixo somente deverá ser preenchido se os documentos a serem eliminados necessitarem de comprovação de aprovação das contas pelos Tribunais de Contas).
 
-<table><tr></tr><tr><td><p>Conta(s) do(s) exercício(s) de:</p></td><td><p>Conta(s) aprovada(s) pelo Tribunal de Contas em:</p></td><td><p>Publicação no Diário Oficial (data, seção, página)</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table>
+| Conta(s) do(s) exercício(s) de: | Conta(s) aprovada(s) pelo Tribunal de Contas em: | Publicação no Diário Oficial (data, seção, página) |
+| --- | --- | --- |
 
-<table><tr></tr><tr><td><p>LOCAL/DATA RESPONSÁVEL PELA SELEÇÃO</p></td><td><p>LOCAL/DATAPRESIDENTE DA COMISSÃO PERMANENTE DE AVALIAÇÃO DE DOCUMENTOS</p></td><td><p>LOCAL/DATAAUTORIDADE DO ÓRGÃO/ENTIDADE A QUEM COMPETE APROVAR</p></td></tr><tr><td><p>LOCAL/DATAAUTORIZO:TITULAR DO ÓRGÃO/ENTIDADE PRODUTOR / ACUMULADOR DO ARQUIVO</p></td></tr></table>
+| LOCAL/DATA RESPONSÁVEL PELA SELEÇÃO | LOCAL/DATAPRESIDENTE DA COMISSÃO PERMANENTE DE AVALIAÇÃO DE DOCUMENTOS | LOCAL/DATAAUTORIDADE DO ÓRGÃO/ENTIDADE A QUEM COMPETE APROVAR |
+| --- | --- | --- |
+| LOCAL/DATAAUTORIZO:TITULAR DO ÓRGÃO/ENTIDADE PRODUTOR / ACUMULADOR DO ARQUIVO |  |  |
 
 ## ANEXO 2
 

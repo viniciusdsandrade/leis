@@ -27,7 +27,9 @@ Considerando o Capítulo IV, Seção III da Portaria de Consolidação nº 6/GM/
 
 **Art. 1º** Fica habilitada a Oficina Ortopédica Fixa a seguir descrita, como serviço de reabilitação previsto na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Nome do Estabelecimento </p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Tipo</p></td><td><p>Modalidades</p></td><td><p>Código de Incentivo</p></td></tr><tr><td><p>RN</p></td><td><p>Pau dos Ferros</p></td><td><p>17030</p></td><td><p>Associação Beneficente Nossa Senhora da Conceição </p></td><td><p> 9320547</p></td><td><p>Municipal</p></td><td><p>Oficina Ortopédica </p></td><td><p>Fixa</p></td><td><p>82.34</p></td></tr></table>
+| UF | Município | Número da Proposta SAIPS | Nome do Estabelecimento | CNES | Gestão | Tipo | Modalidades | Código de Incentivo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | Pau dos Ferros | 17030 | Associação Beneficente Nossa Senhora da Conceição | 9320547 | Municipal | Oficina Ortopédica | Fixa | 82.34 |
 
 **Art. 2º** Ficam estabelecidos recursos do Bloco da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar a ser incorporado ao Componente Limite Financeiro da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar do Estado do Rio Grande do Norte e Município de Pau dos Ferros no montante anual de R$ 648.000,00 (seiscentos e quarenta e oito mil reais).
 

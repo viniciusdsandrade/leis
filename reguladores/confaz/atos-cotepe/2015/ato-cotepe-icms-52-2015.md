@@ -68,7 +68,8 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 3.4. Identificação dos Arquivos  
 3.4.1. Os arquivos serão identificados no formato:
 
-<table><tbody><tr><td> <p>S</p> </td> <td> <p>C</p> </td> <td> <p>E</p> </td> <td> <p>E</p> </td> <td> <p>_</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>_</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> <td> <p>M</p> </td> <td> <p>M</p> </td> <td> <p>_</p> </td> <td> <p>T</p> </td> <td> <p>St</p> </td> <td> <p>V</p> </td> <td> <p>V</p> </td> <td> <p>.</p> </td> <td> <p>T</p> </td> <td> <p>X</p> </td> <td> <p>T</p> </td> </tr></tbody></table>
+| S | C | E | E | \_ | C | C | C | C | C | C | C | C | C | C | C | C | C | C | \_ | A | A | A | A | M | M | \_ | T | St | V | V | . | T | X | T |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 3.4.2. Observações:
 
@@ -142,7 +143,28 @@ d) Arquivo de Compensações, contendo as quantidades de energia que foram utili
 
 4.1.2. O Arquivo de Identificação deverá conter um único registro, com os seguintes campos:
 
-<table><tbody><tr><td> <p>n.º</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td> <p>Posição<br> Inicial</p> </td> <td> <p>Posição<br> Final</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Referência de Apuração (AAMM)</p> </td> <td> <p>4</p> </td> <td> <p>1</p> </td> <td> <p>4</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ</p> </td> <td> <p>14</p> </td> <td> <p>05</p> </td> <td> <p>18</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>IE</p> </td> <td> <p>14</p> </td> <td> <p>19</p> </td> <td> <p>32</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Razão Social</p> </td> <td> <p>50</p> </td> <td> <p>33</p> </td> <td> <p>82</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Endereço</p> </td> <td> <p>50</p> </td> <td> <p>83</p> </td> <td> <p>132</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>CEP</p> </td> <td> <p>9</p> </td> <td> <p>133</p> </td> <td> <p>141</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Bairro</p> </td> <td> <p>30</p> </td> <td> <p>142</p> </td> <td> <p>171</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Município</p> </td> <td> <p>30</p> </td> <td> <p>172</p> </td> <td> <p>201</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>UF</p> </td> <td> <p>2</p> </td> <td> <p>202</p> </td> <td> <p>203</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Responsável pela apresentação</p> </td> <td> <p>30</p> </td> <td> <p>204</p> </td> <td> <p>233</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Cargo</p> </td> <td> <p>20</p> </td> <td> <p>234</p> </td> <td> <p>253</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Telefone</p> </td> <td> <p>12</p> </td> <td> <p>254</p> </td> <td> <p>265</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>e-Mail</p> </td> <td> <p>40</p> </td> <td> <p>266</p> </td> <td> <p>305</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Qtde. Total de Unidades (Consumidoras + Injetoras)</p> </td> <td> <p>9</p> </td> <td> <p>306</p> </td> <td> <p>314</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Qtde. de Unidades Injetoras</p> </td> <td> <p>9</p> </td> <td> <p>315</p> </td> <td> <p>323</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Qtde. de energia injetada (kWh) (c/ 3 decimais)</p> </td> <td> <p>15</p> </td> <td> <p>324</p> </td> <td> <p>338</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Valor Total (com 2 decimais)</p> </td> <td> <p>15</p> </td> <td> <p>                              339</p> </td> <td> <p>353</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>BC ICMS (com 2 decimais)</p> </td> <td> <p>15</p> </td> <td> <p>354</p> </td> <td> <p>368</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>ICMS (com 2 decimais)</p> </td> <td> <p>15</p> </td> <td> <p>369</p> </td> <td> <p>383</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Qtde. de energia compensada (kWh) (c/ 3 dec.)</p> </td> <td> <p>15</p> </td> <td> <p>384</p> </td> <td> <p>398</p> </td> <td> <p>V</p> </td> </tr></tbody></table>
+| n.º | Conteúdo | Tamanho | Posição<br>Inicial | Posição<br>Final | Formato |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Referência de Apuração (AAMM) | 4 | 1 | 4 | N |
+| 02 | CNPJ | 14 | 05 | 18 | N |
+| 03 | IE | 14 | 19 | 32 | X |
+| 04 | Razão Social | 50 | 33 | 82 | X |
+| 05 | Endereço | 50 | 83 | 132 | X |
+| 06 | CEP | 9 | 133 | 141 | X |
+| 07 | Bairro | 30 | 142 | 171 | X |
+| 08 | Município | 30 | 172 | 201 | X |
+| 09 | UF | 2 | 202 | 203 | X |
+| 10 | Responsável pela apresentação | 30 | 204 | 233 | X |
+| 11 | Cargo | 20 | 234 | 253 | X |
+| 12 | Telefone | 12 | 254 | 265 | X |
+| 13 | e-Mail | 40 | 266 | 305 | X |
+| 14 | Qtde. Total de Unidades (Consumidoras + Injetoras) | 9 | 306 | 314 | N |
+| 15 | Qtde. de Unidades Injetoras | 9 | 315 | 323 | N |
+| 16 | Qtde. de energia injetada (kWh) (c/ 3 decimais) | 15 | 324 | 338 | V |
+| 17 | Valor Total (com 2 decimais) | 15 | 339 | 353 | V |
+| 18 | BC ICMS (com 2 decimais) | 15 | 354 | 368 | V |
+| 19 | ICMS (com 2 decimais) | 15 | 369 | 383 | V |
+| 20 | Qtde. de energia compensada (kWh) (c/ 3 dec.) | 15 | 384 | 398 | V |
 
 4.1.2.1. Informações contidas no “Registro de Identificação do Contribuinte”:
 
@@ -198,7 +220,43 @@ d) Arquivo de Compensações, contendo as quantidades de energia que foram utili
 
 4.1.3. O Arquivo de Unidades (Injetoras ou apenas Consumidoras) de Energia deverá conter um registro para cada unidade, classificados pelo Número de Instalação da Unidade, em ordem alfabética crescente, com os seguintes campos:
 
-<table><tbody><tr><td> <p>n.º</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td> <p>Posição<br> Inicial</p> </td> <td> <p>Posição<br> Final</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Referência de Apuração (AAMM)</p> </td> <td> <p>4</p> </td> <td> <p>1</p> </td> <td> <p>4</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número da Instalação da Unidade Cons.</p> </td> <td> <p>12</p> </td> <td> <p>5</p> </td> <td> <p>16</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Titular Pessoa Física ou Jurídica</p> </td> <td> <p>1</p> </td> <td> <p>17</p> </td> <td> <p>17</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>CPF ou CNPJ (da Unidade Consumidora)</p> </td> <td> <p>14</p> </td> <td> <p>18</p> </td> <td> <p>31</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>IE ( da Unidade Consumidora)</p> </td> <td> <p>14</p> </td> <td> <p>32</p> </td> <td> <p>45</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Nome ou Razão Social (da Unidade Consumidora)</p> </td> <td> <p>35</p> </td> <td> <p>46</p> </td> <td> <p>80</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Logradouro (da Unidade Consumidora)</p> </td> <td> <p>45</p> </td> <td> <p>81</p> </td> <td> <p>125</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Número</p> </td> <td> <p>5</p> </td> <td> <p>126</p> </td> <td> <p>130</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Complemento</p> </td> <td> <p>15</p> </td> <td> <p>131</p> </td> <td> <p>145</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>CEP  (da Unidade Consumidora)</p> </td> <td> <p>8</p> </td> <td> <p>146</p> </td> <td> <p>153</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Bairro  (da Unidade Consumidora)</p> </td> <td> <p>15</p> </td> <td> <p>154</p> </td> <td> <p>168</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Município  (da Unidade Consumidora)</p> </td> <td> <p>30</p> </td> <td> <p>169</p> </td> <td> <p>198</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>UF  (da Unidade Consumidora)</p> </td> <td> <p>2</p> </td> <td> <p>199</p> </td> <td> <p>200</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Tipo de Unidade (Injetora ou apenas Consumidora)</p> </td> <td> <p>1</p> </td> <td> <p>201</p> </td> <td> <p>201</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Código do Grupo do Titular</p> </td> <td> <p>14</p> </td> <td> <p>202</p> </td> <td> <p>215</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Ordem de Prioridade de Compensação</p> </td> <td> <p>7</p> </td> <td> <p>216</p> </td> <td> <p>222</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Referência de Entrada no Sistema de Compensação</p> </td> <td> <p>4</p> </td> <td> <p>223</p> </td> <td> <p>226</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Referência de Saída do Sistema de Compensação</p> </td> <td> <p>4</p> </td> <td> <p>227</p> </td> <td> <p>230</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Crédito Inicial do Período (kWh) (c/ 3 decimais)</p> </td> <td> <p>15</p> </td> <td> <p>231</p> </td> <td> <p>245</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Total de Injeção de Energia (kWh) (c/ 3 decimais)</p> </td> <td> <p>13</p> </td> <td> <p>246</p> </td> <td> <p>258</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Valor Total (R$) (com 2 decimais)</p> </td> <td> <p>13</p> </td> <td> <p>259</p> </td> <td> <p>271</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>BC ICMS (R$) (com 2 decimais)</p> </td> <td> <p>13</p> </td> <td> <p>272</p> </td> <td> <p>284</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>ICMS (R$) (com 2 decimais)</p> </td> <td> <p>13</p> </td> <td> <p>285</p> </td> <td> <p>297</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Alíquota ICMS da Energia Injetada (%) (c/ 2 dec.)</p> </td> <td> <p>4</p> </td> <td> <p>298</p> </td> <td> <p>301</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Total de Saídas de Energia (kWh) (c/ 3 dec.)</p> </td> <td> <p>13</p> </td> <td> <p>302</p> </td> <td> <p>314</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Crédito Final do Período (kWh) (c/ 3 decimais)</p> </td> <td> <p>15</p> </td> <td> <p>315</p> </td> <td> <p>329</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>Referência de emissão da Nota Fiscal (AAMM)</p> </td> <td> <p>4</p> </td> <td> <p>330</p> </td> <td> <p>333</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>Modelo da Nota Fiscal</p> </td> <td> <p>2</p> </td> <td> <p>334</p> </td> <td> <p>335</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>Série da Nota Fiscal</p> </td> <td> <p>3</p> </td> <td> <p>336</p> </td> <td> <p>338</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>Número da Nota Fiscal</p> </td> <td> <p>9</p> </td> <td> <p>339</p> </td> <td> <p>347</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Data de emissão da Nota Fiscal (AAAAMMDD)</p> </td> <td> <p>8</p> </td> <td> <p>348</p> </td> <td> <p>355</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>Total de Energia Consumida (kWh) (c/ 3 decimais)</p> </td> <td> <p>13</p> </td> <td> <p>356</p> </td> <td> <p>368</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>Alíquota ICMS da Energia Consumida (%) (c/ 2 decimais)</p> </td> <td> <p>4</p> </td> <td> <p>369</p> </td> <td> <p>372</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>Total de Energia Compensada (kWh)(c/ 3 dec.)</p> </td> <td> <p>13</p> </td> <td> <p>373</p> </td> <td> <p>385</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>Valor Total da Energia Compensada (R$) (c/ 2 decimais)</p> </td> <td> <p>13</p> </td> <td> <p>386</p> </td> <td> <p>398</p> </td> <td> <p>V</p> </td> </tr></tbody></table>
+| n.º | Conteúdo | Tamanho | Posição<br>Inicial | Posição<br>Final | Formato |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Referência de Apuração (AAMM) | 4 | 1 | 4 | N |
+| 02 | Número da Instalação da Unidade Cons. | 12 | 5 | 16 | X |
+| 03 | Titular Pessoa Física ou Jurídica | 1 | 17 | 17 | X |
+| 04 | CPF ou CNPJ (da Unidade Consumidora) | 14 | 18 | 31 | N |
+| 05 | IE ( da Unidade Consumidora) | 14 | 32 | 45 | X |
+| 06 | Nome ou Razão Social (da Unidade Consumidora) | 35 | 46 | 80 | X |
+| 07 | Logradouro (da Unidade Consumidora) | 45 | 81 | 125 | X |
+| 08 | Número | 5 | 126 | 130 | N |
+| 09 | Complemento | 15 | 131 | 145 | X |
+| 10 | CEP (da Unidade Consumidora) | 8 | 146 | 153 | N |
+| 11 | Bairro (da Unidade Consumidora) | 15 | 154 | 168 | X |
+| 12 | Município (da Unidade Consumidora) | 30 | 169 | 198 | X |
+| 13 | UF (da Unidade Consumidora) | 2 | 199 | 200 | X |
+| 14 | Tipo de Unidade (Injetora ou apenas Consumidora) | 1 | 201 | 201 | X |
+| 15 | Código do Grupo do Titular | 14 | 202 | 215 | X |
+| 16 | Ordem de Prioridade de Compensação | 7 | 216 | 222 | N |
+| 17 | Referência de Entrada no Sistema de Compensação | 4 | 223 | 226 | N |
+| 18 | Referência de Saída do Sistema de Compensação | 4 | 227 | 230 | N |
+| 19 | Crédito Inicial do Período (kWh) (c/ 3 decimais) | 15 | 231 | 245 | V |
+| 20 | Total de Injeção de Energia (kWh) (c/ 3 decimais) | 13 | 246 | 258 | V |
+| 21 | Valor Total (R$) (com 2 decimais) | 13 | 259 | 271 | V |
+| 22 | BC ICMS (R$) (com 2 decimais) | 13 | 272 | 284 | V |
+| 23 | ICMS (R$) (com 2 decimais) | 13 | 285 | 297 | V |
+| 24 | Alíquota ICMS da Energia Injetada (%) (c/ 2 dec.) | 4 | 298 | 301 | V |
+| 25 | Total de Saídas de Energia (kWh) (c/ 3 dec.) | 13 | 302 | 314 | V |
+| 26 | Crédito Final do Período (kWh) (c/ 3 decimais) | 15 | 315 | 329 | V |
+| 27 | Referência de emissão da Nota Fiscal (AAMM) | 4 | 330 | 333 | N |
+| 28 | Modelo da Nota Fiscal | 2 | 334 | 335 | N |
+| 29 | Série da Nota Fiscal | 3 | 336 | 338 | X |
+| 30 | Número da Nota Fiscal | 9 | 339 | 347 | N |
+| 31 | Data de emissão da Nota Fiscal (AAAAMMDD) | 8 | 348 | 355 | D |
+| 32 | Total de Energia Consumida (kWh) (c/ 3 decimais) | 13 | 356 | 368 | V |
+| 33 | Alíquota ICMS da Energia Consumida (%) (c/ 2 decimais) | 4 | 369 | 372 | V |
+| 34 | Total de Energia Compensada (kWh)(c/ 3 dec.) | 13 | 373 | 385 | V |
+| 35 | Valor Total da Energia Compensada (R$) (c/ 2 decimais) | 13 | 386 | 398 | V |
 
 4.1.3.1. Informações contidas no “Registro de Unidade Consumidora e/ou Injetora”:
 
@@ -280,7 +338,17 @@ d) Arquivo de Compensações, contendo as quantidades de energia que foram utili
 
 4.1.4. O Arquivo de Créditos de Energia deverá conter um registro para cada combinação diferente das seguintes informações: número de instalação da unidade injetora, referência de injeção e posto tarifário. Os registros devem ser classificados por: (I) Número de Instalação da Unidade Injetora, (II) Referência de Injeção e (III) Posto Tarifário, todos em ordem alfabética crescente, com os seguintes campos:
 
-<table><tbody><tr><td> <p>n.º</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td> <p>Posição<br> Inicial</p> </td> <td> <p>Posição<br> Final</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Referência de Apuração (AAMM)</p> </td> <td> <p>4</p> </td> <td> <p>1</p> </td> <td> <p>4</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número de Instalação da Unidade Injetora</p> </td> <td> <p>12</p> </td> <td> <p>5</p> </td> <td> <p>16</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Referência de Injeção</p> </td> <td> <p>4</p> </td> <td> <p>17</p> </td> <td> <p>20</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Posto Tarifário</p> </td> <td> <p>2</p> </td> <td> <p>21</p> </td> <td> <p>22</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Tarifa da Energia Injetada (c/ 6 decimais)</p> </td> <td> <p>11</p> </td> <td> <p>23</p> </td> <td> <p>33</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Qtde. Inicial de Energia (kWh) (c/ 3 decimais)</p> </td> <td> <p>13</p> </td> <td> <p>34</p> </td> <td> <p>46</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Injeção de Energia (kWh) (c/ 3 decimais)</p> </td> <td> <p>12</p> </td> <td> <p>47</p> </td> <td> <p>58</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Saídas de Energia (kWh) (c/ 3 decimais)</p> </td> <td> <p>12</p> </td> <td> <p>59</p> </td> <td> <p>70</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Qtde. Final de Energia (kWh) (c/ 3 decimais)</p> </td> <td> <p>13</p> </td> <td> <p>71</p> </td> <td> <p>83</p> </td> <td> <p>V</p> </td> </tr></tbody></table>
+| n.º | Conteúdo | Tamanho | Posição<br>Inicial | Posição<br>Final | Formato |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Referência de Apuração (AAMM) | 4 | 1 | 4 | N |
+| 02 | Número de Instalação da Unidade Injetora | 12 | 5 | 16 | X |
+| 03 | Referência de Injeção | 4 | 17 | 20 | N |
+| 04 | Posto Tarifário | 2 | 21 | 22 | X |
+| 05 | Tarifa da Energia Injetada (c/ 6 decimais) | 11 | 23 | 33 | V |
+| 06 | Qtde. Inicial de Energia (kWh) (c/ 3 decimais) | 13 | 34 | 46 | V |
+| 07 | Injeção de Energia (kWh) (c/ 3 decimais) | 12 | 47 | 58 | V |
+| 08 | Saídas de Energia (kWh) (c/ 3 decimais) | 12 | 59 | 70 | V |
+| 09 | Qtde. Final de Energia (kWh) (c/ 3 decimais) | 13 | 71 | 83 | V |
 
 4.1.4.1. Informações contidas no “Registro de Créditos de Energia”:
 
@@ -304,7 +372,19 @@ d) Arquivo de Compensações, contendo as quantidades de energia que foram utili
 
 4.1.5. O Arquivo de Compensação de Energia deverá conter um registro para cada combinação diferente das seguintes informações: número de instalação da unidade injetora, referência de injeção, posto tarifário de injeção, Número de Instalação da Unidade Consumidora, posto tarifário da energia compensada. Os registros devem ser classificados por: (I) número de instalação da unidade injetora, (II) referência de injeção, (III) posto tarifário de injeção, (IV) Número de Instalação da Unidade Consumidora, e (V) posto tarifário da energia compensada, todos em ordem alfabética crescente, com os seguintes campos:
 
-<table><tbody><tr><td> <p>n.º</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td> <p>Posição<br> Inicial</p> </td> <td> <p>Posição<br> Final</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Referência de Apuração (AAMM)</p> </td> <td> <p>4</p> </td> <td> <p>1</p> </td> <td> <p>4</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número de Instalação da Unidade Injetora</p> </td> <td> <p>12</p> </td> <td> <p>5</p> </td> <td> <p>16</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Referência de Injeção</p> </td> <td> <p>4</p> </td> <td> <p>17</p> </td> <td> <p>20</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Posto Tarifário da Energia Injetada</p> </td> <td> <p>2</p> </td> <td> <p>21</p> </td> <td> <p>22</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Tarifa da Energia Injetada (c/ 6 decimais)</p> </td> <td> <p>11</p> </td> <td> <p>23</p> </td> <td> <p>33</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Qtde. de Energia Debitada (kWh) (c/ 3 decimais)</p> </td> <td> <p>12</p> </td> <td> <p>34</p> </td> <td> <p>45</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Número de Instalação da Unidade Consumidora</p> </td> <td> <p>12</p> </td> <td> <p>46</p> </td> <td> <p>57</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Posto Tarifário da Energia Compensada</p> </td> <td> <p>2</p> </td> <td> <p>58</p> </td> <td> <p>59</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Tarifa da Energia Compensada (c/ 6 decimais)</p> </td> <td> <p>11</p> </td> <td> <p>60</p> </td> <td> <p>70</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Qtde. de Energia Compensada (kWh) (c/ 3 decimais)</p> </td> <td> <p>12</p> </td> <td> <p>71</p> </td> <td> <p>82</p> </td> <td> <p>V</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Fator de Ajuste (c/ 6 decimais)</p> </td> <td> <p>10</p> </td> <td> <p>83</p> </td> <td> <p>92</p> </td> <td> <p>V</p> </td> </tr></tbody></table>
+| n.º | Conteúdo | Tamanho | Posição<br>Inicial | Posição<br>Final | Formato |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Referência de Apuração (AAMM) | 4 | 1 | 4 | N |
+| 02 | Número de Instalação da Unidade Injetora | 12 | 5 | 16 | X |
+| 03 | Referência de Injeção | 4 | 17 | 20 | N |
+| 04 | Posto Tarifário da Energia Injetada | 2 | 21 | 22 | X |
+| 05 | Tarifa da Energia Injetada (c/ 6 decimais) | 11 | 23 | 33 | V |
+| 06 | Qtde. de Energia Debitada (kWh) (c/ 3 decimais) | 12 | 34 | 45 | V |
+| 07 | Número de Instalação da Unidade Consumidora | 12 | 46 | 57 | X |
+| 08 | Posto Tarifário da Energia Compensada | 2 | 58 | 59 | X |
+| 09 | Tarifa da Energia Compensada (c/ 6 decimais) | 11 | 60 | 70 | V |
+| 10 | Qtde. de Energia Compensada (kWh) (c/ 3 decimais) | 12 | 71 | 82 | V |
+| 11 | Fator de Ajuste (c/ 6 decimais) | 10 | 83 | 92 | V |
 
 4.1.5.1. Informações contidas no “Registro de Compensação de Energia”:
 

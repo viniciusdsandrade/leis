@@ -39,4 +39,9 @@ CAIO MÁRIO PAES DE ANDRADE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Escolaridade</p></td>      <td rowspan="1" colspan="1"><p>Vagas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analisa Ambiental</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista Administrativo</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico Ambiental</p></td>      <td rowspan="1" colspan="1"><p>Nível Intermediário</p></td>      <td rowspan="1" colspan="1"><p>432</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>568</p></td>     </tr>    </tbody>   </table>
+| Cargo | Escolaridade | Vagas |
+| --- | --- | --- |
+| Analisa Ambiental | Nível Superior | 96 |
+| Analista Administrativo | Nível Superior | 40 |
+| Técnico Ambiental | Nível Intermediário | 432 |
+| Total |  | 568 |

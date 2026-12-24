@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40170/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40170/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40170"
-sha256_texto: "5ee0f85bd02cd2f9eff10b9bc63b20053497555efc71a4d9452aed9a9eca950e"
+sha256_texto: "69fff4975201bccde94ad3d3548ee1a5fa0acf760b766845d70498be7446278b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 25, de 26 de fevereiro de 2013
@@ -25,6 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribui
 
 Art. Único. Baixar de Oficio, por cancelamento, as inscrições no CNPJ de número abaixo indicado, por estar o referido número cadastral CANCELADO na JUCEPE com base na Lei 8.934/1994.
 
-<table>   <tr>    <td>    <p>CNPJ BAIXADO / PROCESSO </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>09.027.970/0001-55</p>    </td>    <td>    <p>AUPESIL AUTO PEÇAS IPOJUCANA    LTDA</p>    </td>   </tr>   <tr>    <td>    <p>10235.001044/2003-16</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| CNPJ BAIXADO / PROCESSO | NOME EMPRESARIAL |
+| --- | --- |
+| 09.027.970/0001-55 | AUPESIL AUTO PEÇAS IPOJUCANA LTDA |
+| 10235.001044/2003-16 |  |
 
 PAULO JOSÉ ANTUNES DE LIRA

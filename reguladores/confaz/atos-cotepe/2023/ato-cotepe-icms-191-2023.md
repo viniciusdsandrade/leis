@@ -31,7 +31,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Esp�
 
 ESPÍRITO SANTO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>QUALIGRAOS LTDA</p> </td> <td> <p>07.686.043/0001-11</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 44 | QUALIGRAOS LTDA | 07.686.043/0001-11 |
 
 ”.
 

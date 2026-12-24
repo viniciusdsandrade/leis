@@ -43,4 +43,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>Código de incentivo</p></td><td><p>NUP SEI</p></td><td><p>Valor repassado anualmente R$</p></td></tr><tr><td><p>GO</p></td><td><p>Campos Belos</p></td><td><p>520490</p></td><td><p>Municipal</p></td><td><p>9426981</p></td><td><p>Opção III</p></td><td><p>4 (quatro)</p></td><td><p>82.41</p></td><td><p>25000.208853/2018-56</p></td><td><p>1.200.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>Iporá</p></td><td><p>521020</p></td><td><p>Municipal</p></td><td><p>9541004</p></td><td><p>Opção III</p></td><td><p>4 (quatro)</p></td><td><p>82.41</p></td><td><p>25000.217726/2018-48</p></td><td><p>1.200.000,00</p></td></tr><tr><td><p>TOTAL R$ 2.400.000,00</p></td></tr></table>
+| UF | Município | IBGE | Gestão | CNES | Custeio | Nº de Profissionais Médicos 24h | Código de incentivo | NUP SEI | Valor repassado anualmente R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Campos Belos | 520490 | Municipal | 9426981 | Opção III | 4 (quatro) | 82.41 | 25000.208853/2018-56 | 1.200.000,00 |
+| GO | Iporá | 521020 | Municipal | 9541004 | Opção III | 4 (quatro) | 82.41 | 25000.217726/2018-48 | 1.200.000,00 |
+| TOTAL R$ 2.400.000,00 |  |  |  |  |  |  |  |  |  |

@@ -31,7 +31,12 @@ I – os itens 231 e 232 ao campo referente ao Estado de São Paulo do Anexo II:
 
 “ANEXO II
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP,<br> Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA<br> /OPERAÇÃO INTERNA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>231</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</p> </td> <td> <p>10.265.949/0065-31</p> </td> <td> <p>193.026.637.116</p> </td> <td> <p>COPERSUCAR S/A</p> </td> <td> <p>22.10.25</p> </td> </tr><tr><td> <p>232</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</p> </td> <td> <p>61.149.589/0269-00</p> </td> <td> <p>422.049.186.118</p> </td> <td> <p>COOPERATIVA DE PRODUTORES DE CANA-DE-AÇÚCAR, AÇÚCAR E ÁLCOOL DO ESTADO DE SÃO PAULO</p> </td> <td> <p>24.10.25</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP,<br>Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA<br>/OPERAÇÃO INTERNA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>231</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</td><td>10.265.949/0065-31</td><td>193.026.637.116</td><td>COPERSUCAR S/A</td><td>22.10.25</td></tr>
+<tr><td>232</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</td><td>61.149.589/0269-00</td><td>422.049.186.118</td><td>COOPERATIVA DE PRODUTORES DE CANA-DE-AÇÚCAR, AÇÚCAR E ÁLCOOL DO ESTADO DE SÃO PAULO</td><td>24.10.25</td></tr>
+</table>
 
 ”;
 
@@ -39,7 +44,12 @@ II – os itens 7 e 8 ao campo referente ao Estado de Mato Grosso do Sul do Anex
 
 “ANEXO IV
 
-<table><tbody><tr><td colspan="8"> <p><strong>MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL</p> <p>(EAC)</p> </td> <td> <p>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</p> </td> <td> <p>07.903.169/0001-09</p> </td> <td> <p>28.338.917-6</p> </td> <td> <p>ADECOAGRO VALE DO IVINHEMA S/A</p> </td> <td> <p>28.10.2025</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</p> </td> <td> <p>07.903.169/0017-68</p> </td> <td> <p>28.337.553-1</p> </td> <td> <p>ADECOAGRO VALE DO IVINHEMA S/A</p> </td> <td> <p>27.10.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>MATO GROSSO DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(EAC)</td><td>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>7</td><td>MS</td><td>EAC</td><td>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</td><td>07.903.169/0001-09</td><td>28.338.917-6</td><td>ADECOAGRO VALE DO IVINHEMA S/A</td><td>28.10.2025</td></tr>
+<tr><td>8</td><td>MS</td><td>EAC</td><td>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</td><td>07.903.169/0017-68</td><td>28.337.553-1</td><td>ADECOAGRO VALE DO IVINHEMA S/A</td><td>27.10.2025</td></tr>
+</table>
 
 ”.
 

@@ -41,7 +41,15 @@ TRANSPLANTE RENAL: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 24 RJ 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Novo Hospital da Unimed/ Unimed de Macaé Cooperativa de Assistência à Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 35.830.868/0014-18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 4249216</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Estrada Heroína Lima Vieira Azevedo, nº 73, Bairro: Glória, Macaé/RJ, CEP:27933-030.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 24 RJ 10
+
+I - denominação: Novo Hospital da Unimed/ Unimed de Macaé Cooperativa de Assistência à Saúde
+
+II - CNPJ: 35.830.868/0014-18
+
+III - CNES: 4249216
+
+IV - endereço: Estrada Heroína Lima Vieira Azevedo, nº 73, Bairro: Glória, Macaé/RJ, CEP:27933-030.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -49,11 +57,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 PA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Giselle Maria Machado Sgrott, oftalmologista, CRM 9423 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 PA 02
+
+I - responsável técnico: Giselle Maria Machado Sgrott, oftalmologista, CRM 9423 - PA.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 SP 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Adalberto Oliveira Cantu, oftalmologista, CRM 56470-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 SP 19
+
+I - responsável técnico: Adalberto Oliveira Cantu, oftalmologista, CRM 56470-SP.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -61,7 +73,15 @@ TRANSPLANTE RENAL: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 24 RJ 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Thiago Félix Froede, cirurgião geral e urologista, CRM 987891 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Márcio Ximendes Espírito Santo, nefrologista, CRM 716987 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Daniel Fernandes Machado, urologista, CRM 1018310 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Simaria Amaral Ojeda, nefrologista, CRM 632210 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 24 RJ 10
+
+I - responsável técnico: Thiago Félix Froede, cirurgião geral e urologista, CRM 987891 - RJ;
+
+II - membro: Márcio Ximendes Espírito Santo, nefrologista, CRM 716987 - RJ;
+
+III - membro: Daniel Fernandes Machado, urologista, CRM 1018310 - RJ;
+
+IV - membro: Simaria Amaral Ojeda, nefrologista, CRM 632210 - RJ.
 
 **Art. 4º** As autorizações concedidas por meio desta Portaria para equipes especializadas e estabelecimentos de saúde - terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

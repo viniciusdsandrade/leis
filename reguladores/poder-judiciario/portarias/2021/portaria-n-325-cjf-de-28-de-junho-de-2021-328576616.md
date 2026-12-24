@@ -61,7 +61,21 @@ ATUALIZAÇÃO MONETÁRIA DOS PRECATÓRIOS NÃO-TRIBUTÁRIOS
 
 (variação mensal do IPCA, Série Especial)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>%VARIAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>FATOR DE CORREÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jul/20</p></td>      <td rowspan="1" colspan="1"><p>0,3000</p></td>      <td rowspan="1" colspan="1"><p>1,08134311430621</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ago/20</p></td>      <td rowspan="1" colspan="1"><p>0,2300</p></td>      <td rowspan="1" colspan="1"><p>1,07810878794239</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>set/20</p></td>      <td rowspan="1" colspan="1"><p>0,4500</p></td>      <td rowspan="1" colspan="1"><p>1,07563482783836</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>out/20</p></td>      <td rowspan="1" colspan="1"><p>0,9400</p></td>      <td rowspan="1" colspan="1"><p>1,07081615514023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>nov/20</p></td>      <td rowspan="1" colspan="1"><p>0,8100</p></td>      <td rowspan="1" colspan="1"><p>1,06084421947714</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/20</p></td>      <td rowspan="1" colspan="1"><p>1,0600</p></td>      <td rowspan="1" colspan="1"><p>1,05232042404240</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jan/21</p></td>      <td rowspan="1" colspan="1"><p>0,7800</p></td>      <td rowspan="1" colspan="1"><p>1,04128282608589</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>fev/21</p></td>      <td rowspan="1" colspan="1"><p>0,4800</p></td>      <td rowspan="1" colspan="1"><p>1,03322368137119</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mar/21</p></td>      <td rowspan="1" colspan="1"><p>0,9300</p></td>      <td rowspan="1" colspan="1"><p>1,02828789945382</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>abr/21</p></td>      <td rowspan="1" colspan="1"><p>0,6000</p></td>      <td rowspan="1" colspan="1"><p>1,01881293912000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mai/21</p></td>      <td rowspan="1" colspan="1"><p>0,4400</p></td>      <td rowspan="1" colspan="1"><p>1,01273652000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jun/21</p></td>      <td rowspan="1" colspan="1"><p>0,8300</p></td>      <td rowspan="1" colspan="1"><p>1,00830000000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jul/21</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,00000000000000</p></td>     </tr>    </tbody>   </table>
+| MÊS | %VARIAÇÃO | FATOR DE CORREÇÃO |
+| --- | --- | --- |
+| jul/20 | 0,3000 | 1,08134311430621 |
+| ago/20 | 0,2300 | 1,07810878794239 |
+| set/20 | 0,4500 | 1,07563482783836 |
+| out/20 | 0,9400 | 1,07081615514023 |
+| nov/20 | 0,8100 | 1,06084421947714 |
+| dez/20 | 1,0600 | 1,05232042404240 |
+| jan/21 | 0,7800 | 1,04128282608589 |
+| fev/21 | 0,4800 | 1,03322368137119 |
+| mar/21 | 0,9300 | 1,02828789945382 |
+| abr/21 | 0,6000 | 1,01881293912000 |
+| mai/21 | 0,4400 | 1,01273652000000 |
+| jun/21 | 0,8300 | 1,00830000000000 |
+| jul/21 | - | 1,00000000000000 |
 
 ## ANEXO II — Proposta Orçamentária para o Exercício de 2022
 

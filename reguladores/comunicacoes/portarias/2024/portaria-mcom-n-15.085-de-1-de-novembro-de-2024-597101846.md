@@ -21,7 +21,10 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observad
 
 **Art. 1º** Fica outorgada autorização ao FUNDAÇÃO TV MINAS CULTURAL E EDUCATIVA, pessoa jurídica inscrita no CNPJ sob o nº 21.229.281/0001-29, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, em caráter primário e com tecnologia digital, utilizando a capacidade ociosa no Programa Digitaliza Brasil, nas localidades indicadas na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CANAL DIGITAL</p></td>      <td rowspan="1" colspan="1"><p>MANIFESTAÇÃO DE INTERESSE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>ITAPECERICA</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>84401</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>MONTE SANTO DE MINAS</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>84410</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CANAL DIGITAL | MANIFESTAÇÃO DE INTERESSE |
+| --- | --- | --- | --- |
+| MG | ITAPECERICA | 17 | 84401 |
+| MG | MONTE SANTO DE MINAS | 17 | 84410 |
 
 **Art. 2º** A autorização ora outorgada tem caráter precário e tem por objetivo a retransmissão dos sinais provenientes da FUNDAÇÃO TV MINAS CULTURAL E EDUCATIVA, pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 21.229.281/0001-29, cuja outorga foi renovada por meio do Decreto s/n de 30 de julho de 1992, publicado no Diário Oficial da União de 30 de julho de 1992, e ratificado por meio do Decreto Legislativo nº 173, 6 de dezembro de 1995, publicado no Diário Oficial de 08 de dezembro de 1995, para execução do serviço no município de Belo Horizonte, estado de Minas Gerais.
 

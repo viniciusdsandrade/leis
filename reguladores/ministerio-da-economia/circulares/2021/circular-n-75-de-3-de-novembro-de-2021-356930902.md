@@ -91,7 +91,12 @@ Em relação às despesas de vendas, segundo a peticionária, as contas contábe
 
 Além disso, as despesas de vendas reportadas anteriormente englobavam de maneira incorreta os valores relativos ao frete nos mercados interno e externo, sendo necessário deduzir tais rubricas. As modificações em questão alteraram de forma significativa as despesas de venda no mercado interno, conforme tabela abaixo:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="11"><p>Tabela 1 - Variações despesas de vendas</p><p>[CONFIDENCIAL]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>P1</p></td>      <td rowspan="1" colspan="2"><p>P2</p></td>      <td rowspan="1" colspan="2"><p>P3</p></td>      <td rowspan="1" colspan="2"><p>P4</p></td>      <td rowspan="1" colspan="2"><p>P5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rubricas</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação (%)</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação (%)</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação (%)</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação (%)</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesas com Vendas (exceto frete sobre vendas)</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="11">Tabela 1 - Variações despesas de vendas<br>[CONFIDENCIAL]</td></tr>
+<tr><td></td><td colspan="2">P1</td><td colspan="2">P2</td><td colspan="2">P3</td><td colspan="2">P4</td><td colspan="2">P5</td></tr>
+<tr><td>Rubricas</td><td>Variação (R$)</td><td>Variação (%)</td><td>Variação (R$)</td><td>Variação (%)</td><td>Variação (R$)</td><td>Variação (%)</td><td>Variação (R$)</td><td>Variação (%)</td><td>Variação (R$)</td><td>Variação (%)</td></tr>
+<tr><td>Despesas com Vendas (exceto frete sobre vendas)</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td></tr>
+</table>
 
 3.1.2 Das despesas/receitas financeiras
 
@@ -103,13 +108,24 @@ Todavia, quando do levantamento das comprovações solicitadas por meio do ofici
 
 As referidas modificações impactaram de maneira relevante as despesas/receitas financeiras no mercado interno, consoante tabela abaixo:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="11"><p>Tabela 2 - Variações despesas/receitas financeiras</p><p>[CONFIDENCIAL]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>P1</p></td>      <td rowspan="1" colspan="2"><p>P2</p></td>      <td rowspan="1" colspan="2"><p>P3</p></td>      <td rowspan="1" colspan="2"><p>P4</p></td>      <td rowspan="1" colspan="2"><p>P5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rubricas</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação (%)</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação</p><p>(%)</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação</p><p>(%)</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação</p><p>(%)</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação</p><p>(%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesas Financeiras</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Financeiras</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="11">Tabela 2 - Variações despesas/receitas financeiras<br>[CONFIDENCIAL]</td></tr>
+<tr><td></td><td colspan="2">P1</td><td colspan="2">P2</td><td colspan="2">P3</td><td colspan="2">P4</td><td colspan="2">P5</td></tr>
+<tr><td>Rubricas</td><td>Variação (R$)</td><td>Variação (%)</td><td>Variação (R$)</td><td>Variação<br>(%)</td><td>Variação (R$)</td><td>Variação<br>(%)</td><td>Variação (R$)</td><td>Variação<br>(%)</td><td>Variação (R$)</td><td>Variação<br>(%)</td></tr>
+<tr><td>Despesas Financeiras</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>Receitas Financeiras</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td></tr>
+</table>
 
 3.1.3 Do resultado operacional e das margens
 
 Como resultado dos novos dados supra apresentados, as modificações citadas anteriormente impactaram as despesas/receitas operacionais no mercado interno, conforme observado na tabela a seguir:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="11"><p>Tabela 3 - Variações despesas/receitas operacionais</p><p>[CONFIDENCIAL]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>P1</p></td>      <td rowspan="1" colspan="2"><p>P2</p></td>      <td rowspan="1" colspan="2"><p>P3</p></td>      <td rowspan="1" colspan="2"><p>P4</p></td>      <td rowspan="1" colspan="2"><p>P5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rubricas</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação (%)</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação (%)</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação (%)</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação (%)</p></td>      <td rowspan="1" colspan="1"><p>Variação (R$)</p></td>      <td rowspan="1" colspan="1"><p>Variação (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesas/ Receitas Operacionais</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="11">Tabela 3 - Variações despesas/receitas operacionais<br>[CONFIDENCIAL]</td></tr>
+<tr><td></td><td colspan="2">P1</td><td colspan="2">P2</td><td colspan="2">P3</td><td colspan="2">P4</td><td colspan="2">P5</td></tr>
+<tr><td>Rubricas</td><td>Variação (R$)</td><td>Variação (%)</td><td>Variação (R$)</td><td>Variação (%)</td><td>Variação (R$)</td><td>Variação (%)</td><td>Variação (R$)</td><td>Variação (%)</td><td>Variação (R$)</td><td>Variação (%)</td></tr>
+<tr><td>Despesas/ Receitas Operacionais</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td><td>[CONF]</td></tr>
+</table>
 
 Tendo em vista as modificações nos valores reportados para as despesas/receitas operacionais, houve impacto nos resultados e margens da empresa no mercado interno:
 
@@ -143,7 +159,27 @@ Somente ao ser questionada acerca dessa divergência, foi que então a Aperam ap
 
 A Aperam apresentou, em sua resposta ao Ofício nº 00.313/2021/CGSA/SDCOM/SECEX, uma relação de 17 faturas (totalizando [CONFIDENCIAL] , variação de 0,3% em volume, em P5) que não haviam sido reportadas anteriormente, sendo que 15 dessas faturas referiam-se a vendas e outras duas referiam-se a notas complementares. Essas faturas estão relacionadas abaixo:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>Relação de faturas reportadas nos elementos de prova</p><p>[CONFIDENCIAL]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número da fatura</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>      <td rowspan="1" colspan="1"><p>[CONF]</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">Relação de faturas reportadas nos elementos de prova<br>[CONFIDENCIAL]</td></tr>
+<tr><td>Número da fatura</td><td>Data</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+<tr><td>[CONF]</td><td>[CONF]</td></tr>
+</table>
 
 A peticionária apresentou o Apêndice VII, contendo a relação das vendas do produto similar de fabricação própria no mercado interno, em três oportunidades: na petição, na resposta à primeira solicitação de informações complementares à petição e na resposta à segunda solicitação de informações complementares. Contudo, somente quando da apresentação dos elementos de prova, a empresa apresentou as novas faturas, e, ainda, sem explicações pormenorizadas do motivo de tais faturas não terem sido reportadas nas oportunidades anteriores.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70832/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70832/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70832"
-sha256_texto: "9c49cfcbf595f064a4a214f673f7b7c2e397dc523e2ae8c107ff0a2494e711e5"
+sha256_texto: "372efa556958ee70ea0fe8e04f418ed763483df7bd9080bd59c06ec144aa264e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/CAP nº 1, de 8 de janeiro de 2016
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM CAPANEMA-PR, no uso das atribui
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEANDRO  			JOSÉ KRAEMER</p>  		</td>  		<td>  			<p>033.808.479-76</p>  		</td>  		<td>  			<p>10935.723960/2015-49</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| LEANDRO JOSÉ KRAEMER | 033.808.479-76 | 10935.723960/2015-49 |
 
 **Art. 2º** - O número de registro do ajudante de despachante aduaneiro corresponderá ao mesmo número do seu Cadastro de Pessoas Físicas (CPF) na Receita Federal do Brasil, conforme prescreve o art. 9º da Instrução Normativa RFB nº 1.273, de 06 de junho de 2012.
 

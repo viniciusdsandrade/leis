@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2759/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2759/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2759"
-sha256_texto: "73f5bcacf2572b97c8eecc9f954641b274b22c604956fb24b6b01e917e09e142"
+sha256_texto: "c2c6486a49cde7e8100cadff9019219ea700474037f3b1d6e2aa0e596fd0c1f3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 132, de 1º de setembro de 1993
@@ -27,6 +27,6 @@ declara a expressão monetária da UFIR diária para os dias 6, 8 e 9 de setembr
 
 DIA CR$ 06/09/93 58,77 08/09/93 59,56 09/09/93 60,36
 
-<table>      <tbody>        <tr>          <td>            <div>                                DIA               CR$                06/09/93             58,77                08/09/93             59,56                09/09/93             60,36            </div>          </td>        </tr>      </tbody>    </table>
+DIA CR$ 06/09/93 58,77 08/09/93 59,56 09/09/93 60,36
 
 OSIRIS DE AZEVEDO LOPES FILHO

@@ -55,7 +55,14 @@ a) Condicionalidade do inciso I do § 1º do art. 14 da Lei nº 14.113/2020
 
 Regras de aferição da condicionalidade de gestão escolar nos estados e municípios para o exercício de 2023.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aspectos a serem analisados</p></td>      <td rowspan="1" colspan="1"><p>Registro</p></td>      <td rowspan="1" colspan="1"><p><em>Upload</em>do arquivo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lei, decreto, portaria, resolução (Número e data de publicação do ato na imprensa oficial do ente federado)</p></td>      <td rowspan="1" colspan="1"><p>Nº_____, de ___/___/____</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº(s) do(s) artigo(s) que indique(m) os critérios técnicos de mérito e desempenho</p><p>OU</p><p>Nº(s) do(s) artigo(s) que indique(m) a consulta pública à comunidade escolar, precedida de análise dos critérios técnicos de mérito e desempenho</p></td>      <td rowspan="1" colspan="2"><p>Nº Art.______</p><p></p><p></p><p>Nº Art.______</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declaração do dirigente máximo da Secretaria Estadual ou Municipal de Educação, atestando o atendimento da condicionalidade de que trata o inciso I do § 1º do art. 14 da Lei nº 14.113/2020 e a veracidade das informações prestadas.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Em sistema</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Aspectos a serem analisados</td><td>Registro</td><td><em>Upload</em>do arquivo</td></tr>
+<tr><td>Unidade da Federação</td><td></td><td></td></tr>
+<tr><td>Lei, decreto, portaria, resolução (Número e data de publicação do ato na imprensa oficial do ente federado)</td><td>Nº_____, de ___/___/____</td><td></td></tr>
+<tr><td>Nº(s) do(s) artigo(s) que indique(m) os critérios técnicos de mérito e desempenho<br>OU<br>Nº(s) do(s) artigo(s) que indique(m) a consulta pública à comunidade escolar, precedida de análise dos critérios técnicos de mérito e desempenho</td><td colspan="2">Nº Art.______<br>Nº Art.______</td></tr>
+<tr><td>Declaração do dirigente máximo da Secretaria Estadual ou Municipal de Educação, atestando o atendimento da condicionalidade de que trata o inciso I do § 1º do art. 14 da Lei nº 14.113/2020 e a veracidade das informações prestadas.</td><td></td><td>Em sistema</td></tr>
+</table>
 
 b) Condicionalidade do inciso IV do § 1º do art. 14 da Lei nº 14.113/2020
 
@@ -63,7 +70,17 @@ Regime de colaboração entre Estado e Município formalizado na legislação es
 
 Metodologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aspectos a serem analisados</p></td>      <td rowspan="1" colspan="1"><p>Registro</p></td>      <td rowspan="1" colspan="1"><p><em>Upload</em>do arquivo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lei (Número e data de publicação do ato na imprensa oficial do ente subnacional))</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Em sistema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº(s) do(s) artigo(s) que indique(m) o % final vinculado à educação</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>% vinculado à educação</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador de melhoria da aprendizagem</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A lei prevê que o indicador leva em conta a melhoria de aprendizagem entre dois ciclos de avaliação? (S/N)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A lei prevê que o indicador leva em conta o aumento da equidade na aprendizagem? (S/N)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A lei prevê que o indicador considera o nível socioeconômico dos educandos? (S/N)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declaração do dirigente máximo da Secretaria Estadual ou Municipal de Educação, atestando o atendimento da condicionalidade de que trata o inciso IV do § 1º do art. 14 da Lei nº 14.113/2020, a execução de regime de colaboração entre Estado e Municípios e a veracidade das informações prestadas.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Em sistema</p></td>     </tr>    </tbody>   </table>
+| Aspectos a serem analisados | Registro | *Upload*do arquivo |
+| --- | --- | --- |
+| Unidade da Federação |  |  |
+| Lei (Número e data de publicação do ato na imprensa oficial do ente subnacional)) |  | Em sistema |
+| Nº(s) do(s) artigo(s) que indique(m) o % final vinculado à educação |  |  |
+| % vinculado à educação |  |  |
+| Indicador de melhoria da aprendizagem |  |  |
+| A lei prevê que o indicador leva em conta a melhoria de aprendizagem entre dois ciclos de avaliação? (S/N) |  |  |
+| A lei prevê que o indicador leva em conta o aumento da equidade na aprendizagem? (S/N) |  |  |
+| A lei prevê que o indicador considera o nível socioeconômico dos educandos? (S/N) |  |  |
+| Declaração do dirigente máximo da Secretaria Estadual ou Municipal de Educação, atestando o atendimento da condicionalidade de que trata o inciso IV do § 1º do art. 14 da Lei nº 14.113/2020, a execução de regime de colaboração entre Estado e Municípios e a veracidade das informações prestadas. |  | Em sistema |
 
 c) Condicionalidade do inciso V do § 1º do art. 14 da Lei nº 14.113/2020
 
@@ -71,4 +88,11 @@ Referenciais curriculares alinhados à Base Nacional Comum Curricular, aprovados
 
 Metodologia:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Recebimento de documentos que indiquem que os referenciais curriculares estão alinhados à Base Nacional Comum Curricular, respaldados por uma Declaração de Veracidade assinada pelo dirigente da educação.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Documentos a serem encaminhados</p></td>      <td rowspan="1" colspan="1"><p>Registro</p></td>      <td rowspan="1" colspan="1"><p><em>Upload</em>do arquivo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Referencial Curricular alinhado à BNCC</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Em sistema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parecer de Homologação emitido pelo Conselho de Educação ou outro documento oficial válido, no caso de adesão do município ao currículo estadual</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Em sistema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declaração do dirigente máximo da Secretaria Estadual ou Municipal de Educação, atestando o atendimento da condicionalidade de que trata o inciso V do § 1º do art. 14 da Lei nº 14.113/2020 e a veracidade das informações prestadas.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Em sistema</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Recebimento de documentos que indiquem que os referenciais curriculares estão alinhados à Base Nacional Comum Curricular, respaldados por uma Declaração de Veracidade assinada pelo dirigente da educação.</td></tr>
+<tr><td>Documentos a serem encaminhados</td><td>Registro</td><td><em>Upload</em>do arquivo</td></tr>
+<tr><td>Referencial Curricular alinhado à BNCC</td><td></td><td>Em sistema</td></tr>
+<tr><td>Parecer de Homologação emitido pelo Conselho de Educação ou outro documento oficial válido, no caso de adesão do município ao currículo estadual</td><td></td><td>Em sistema</td></tr>
+<tr><td>Declaração do dirigente máximo da Secretaria Estadual ou Municipal de Educação, atestando o atendimento da condicionalidade de que trata o inciso V do § 1º do art. 14 da Lei nº 14.113/2020 e a veracidade das informações prestadas.</td><td></td><td>Em sistema</td></tr>
+</table>

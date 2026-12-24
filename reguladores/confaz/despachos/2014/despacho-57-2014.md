@@ -27,18 +27,29 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>GET4 SERVIÇOS DE INFORMÁTICA LTDA - ME</p> </td> <td> <p>07.216.249/0001-88</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0732014, nome: G - COM PDV, versão: 1.1, código MD-5: 5d680170d221056805d9c989b6ce9163 *G - COM PDV</p> </td> </tr><tr><td> <p>IDEIA TECNOLOGIA CONSULTORIA E DESENVOLVIMENTO DE SOFTWARE LTDA</p> </td> <td> <p>17.661.013/0001-04</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0162014, nome: Ideia PDV, versão: 1.0.3.0, código MD-5: 865A44170CE9BD4661862DF56C0C9262 *IDEIAPDV</p> </td> </tr><tr><td> <p>R.J. CONSULTORES &amp; INFORMÁTICA LTDA.</p> </td> <td> <p>00.073.778/0001-20</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0712014, nome: SRVP, versão: 7.4.8, código MD-5: 445FFDD4D3FF70D5C85DFA6FB4EC2CF1 *SRVP-_PV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| GET4 SERVIÇOS DE INFORMÁTICA LTDA - ME | 07.216.249/0001-88 | Laudo de Análise Funcional de PAF-ECF número: POL0732014, nome: G - COM PDV, versão: 1.1, código MD-5: 5d680170d221056805d9c989b6ce9163 \*G - COM PDV |
+| IDEIA TECNOLOGIA CONSULTORIA E DESENVOLVIMENTO DE SOFTWARE LTDA | 17.661.013/0001-04 | Laudo de Análise Funcional de PAF-ECF número: POL0162014, nome: Ideia PDV, versão: 1.0.3.0, código MD-5: 865A44170CE9BD4661862DF56C0C9262 \*IDEIAPDV |
+| R.J. CONSULTORES &amp; INFORMÁTICA LTDA. | 00.073.778/0001-20 | Laudo de Análise Funcional de PAF-ECF número: POL0712014, nome: SRVP, versão: 7.4.8, código MD-5: 445FFDD4D3FF70D5C85DFA6FB4EC2CF1 \*SRVP-\_PV |
 
 2\. Fundação Educacional Serra dos Órgãos - FSO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ALTERDATA TECNOLOGIA EM INFORMÁTICA LTDA</p> </td> <td> <p>36.462.778/0001-60</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número FSO 0042014, nome: PDV Alterdata versão: 6.1353.5 código MD-5: BB833E5F450FBF66587F41ADFF963436</p> </td> </tr><tr><td> <p>M.A.S TECNOLOGIA DA INFORMAÇÃO LTDA - ME</p> </td> <td> <p> </p> <p>17.927.175/0001-41</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número FSO 0062014, nome: MAS versão: 1.0.0 código MD-5: ebd3bef86b7c61aa3e9b683d68fa2299</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ALTERDATA TECNOLOGIA EM INFORMÁTICA LTDA | 36.462.778/0001-60 | Laudo de Análise Funcional de PAF-ECF número FSO 0042014, nome: PDV Alterdata versão: 6.1353.5 código MD-5: BB833E5F450FBF66587F41ADFF963436 |
+| M.A.S TECNOLOGIA DA INFORMAÇÃO LTDA - ME | 17.927.175/0001-41 | Laudo de Análise Funcional de PAF-ECF número FSO 0062014, nome: MAS versão: 1.0.0 código MD-5: ebd3bef86b7c61aa3e9b683d68fa2299 |
 
 3\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ZAMBROTI E DIAS LTDA</p> </td> <td> <p>11.702.377/0001-09</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0032014, nome: London PAF-ECF, versão: 1.0, código MD-5: 0C441512677F2F1C38E830A80DEDAD89</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ZAMBROTI E DIAS LTDA | 11.702.377/0001-09 | Laudo de Análise Funcional de PAF-ECF número: IFL0032014, nome: London PAF-ECF, versão: 1.0, código MD-5: 0C441512677F2F1C38E830A80DEDAD89 |
 
 4\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>C.G.M. INFORMÁTICA LTDA - ME</p> </td> <td> <p>03.258.414/0001-03</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0042014, nome: CGM PAF, versão: 3.1.001, código MD-5: 6BAFE07582944C8AF6175740C52FC0B8</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| C.G.M. INFORMÁTICA LTDA - ME | 03.258.414/0001-03 | Laudo de Análise Funcional de PAF-ECF número: TEC0042014, nome: CGM PAF, versão: 3.1.001, código MD-5: 6BAFE07582944C8AF6175740C52FC0B8 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

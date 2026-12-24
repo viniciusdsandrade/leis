@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70667/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70667/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70667"
-sha256_texto: "07ce22557227628dc33bc16b8204e9592ad73cee9a4b517e08b3cf7a80e82d75"
+sha256_texto: "9f059d3330917fd7ef56ba58a66ca8e66d1cd0ed941e4b3bfe28ce3389a184b6"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Cosit nº 34, de 23 de dezembro de 2015
@@ -27,7 +27,9 @@ DECLARA:
 
 Art. 1~~º~~ O documento relacionado na tabela abaixo, emitido pelo Comitê de Pronunciamentos Contábeis (CPC), não contempla modificação ou adoção de novos métodos ou critérios contábeis ou tal modificação ou adoção não tem efeito na apuração dos tributos federais:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>  			ASSUNTO</p>  		</td>  		<td>  			<p>  			Data  			de Divulgação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			Revisão  			de Pronunciamentos Técnicos n<del>º</del>  			08</p>  		</td>  		<td>  			<p>  			5/11/2015</p>  		</td>  	</tr>  </table>
+| ASSUNTO | Data de Divulgação |
+| --- | --- |
+| Revisão de Pronunciamentos Técnicos n~~º~~ 08 | 5/11/2015 |
 
 Art. 2~~º~~ O documento relacionado na tabela prevista no art. 1~~º~~, caso adotado pelas pessoas jurídicas, não provoca efeitos na apuração dos tributos federais, não necessitando de ajustes para a sua aplicação.
 

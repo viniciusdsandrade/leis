@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71044/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71044/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71044"
-sha256_texto: "c43b29afa7ffe9b781dabc57d8d10eb3341affeb2d0b420712d7018f7338432c"
+sha256_texto: "f57d07cfb49e685ddd86338e1e53815d3238a8c56d31a17aa3cf103629790512"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/COR nº 1, de 20 de janeiro de 2016
@@ -27,7 +27,11 @@ Art. 1~~º~~ - Autorizados os procedimentos diferenciados aplicados à admissão
 
 a
 
-<table>  		<tr>  			<td>  				<p>Piloto</p>  			</td>  			<td>  				<p>Dados  				do Veículo</p>  			</td>  			<td>  				<p>Data  				do Evento</p>  			</td>  			<td>  				<p>Local  				do Evento</p>  			</td>  		</tr>  		<tr>  			<td rowspan="2">  				<p>Agenor  				Blans Rodrigues</p>  			</td>  			<td>  				<p>Moto:  				KX 250F Chassi: JKAKXMZC2FA025424 Moto:  KX 250F</p>  			</td>  			<td rowspan="2">  				<p>23/01/2016  				a 24/01/2016</p>  			</td>  			<td rowspan="2">  				<p>Maracaju-MS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Chassi:  				JKAKXMZC3FA026100 Moto: KX 450F Chassi: JKAKXGFCOEA024695</p>  			</td>  		</tr>  	</table>
+<table>
+<tr><td>Piloto</td><td>Dados do Veículo</td><td>Data do Evento</td><td>Local do Evento</td></tr>
+<tr><td rowspan="2">Agenor Blans Rodrigues</td><td>Moto: KX 250F Chassi: JKAKXMZC2FA025424 Moto: KX 250F</td><td rowspan="2">23/01/2016 a 24/01/2016</td><td rowspan="2">Maracaju-MS</td></tr>
+<tr><td>Chassi: JKAKXMZC3FA026100 Moto: KX 450F Chassi: JKAKXGFCOEA024695</td></tr>
+</table>
 
 Art. 2~~º~~ - Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

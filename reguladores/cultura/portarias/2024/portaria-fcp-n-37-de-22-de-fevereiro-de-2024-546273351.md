@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art. 1º** Esta portaria certifica que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo nº 01420.102185/2023-11:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Comunidade</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Estado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARAÍBAS</p></td>      <td rowspan="1" colspan="1"><p>CÔNEGO MARINHO</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>     </tr>    </tbody>   </table>
+| Comunidade | Município | Estado |
+| --- | --- | --- |
+| CARAÍBAS | CÔNEGO MARINHO | BA |
 
 **Art. 2º** Fica autorizado o registro da presente certificação no Livro de Cadastro Geral nº 21, sob o n.º 3045, às fls. 069.
 

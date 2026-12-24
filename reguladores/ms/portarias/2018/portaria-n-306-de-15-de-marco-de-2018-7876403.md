@@ -39,4 +39,30 @@ Considerando a Portaria nº 163/GM/MS de 19 de janeiro de 2018, que prorroga, pa
 
 FRANCISCO DE ASSIS FIGUEIREDO
 
-<table><tr></tr><tr><td><p>ANEXO -CIB´s 72, 73, 74. 75 e 80 de 17/11/2017; 83 e 84 de 28/11/2017;85 de 05/12/2017; 86 de 06/12/2017 e 95 de 11/12/2017 - Estado de São Paulo</p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>GESTÃO</p></td><td><p>TETO ATUAL</p></td></tr><tr><td><p>350001</p></td><td><p>SÃO PAULO - GE</p></td><td><p>ESTADUAL</p></td><td><p>R$ 23.595.819,46</p></td></tr><tr><td><p>350190</p></td><td><p>Amparo</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 71.503,69</p></td></tr><tr><td><p>350280</p></td><td><p>Araçatuba</p></td><td><p>MUNICIPAL</p></td><td><p>R$ -</p></td></tr><tr><td><p>350420</p></td><td><p>Auriflama</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 4.163,29</p></td></tr><tr><td><p>350550</p></td><td><p>Barretos</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 186.340,64</p></td></tr><tr><td><p>350610</p></td><td><p>Bebedouro</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 133.505,49</p></td></tr><tr><td><p>350650</p></td><td><p>Birigui</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 186.519,30</p></td></tr><tr><td><p>350810</p></td><td><p>Buritama</p></td><td><p>MUNICIPAL</p></td><td><p>R$ -</p></td></tr><tr><td><p>351020</p></td><td><p>Capão Bonito</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 32.394,48</p></td></tr><tr><td><p>351740</p></td><td><p>Guaíra</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 48.581,12</p></td></tr><tr><td><p>351820</p></td><td><p>Guararapes</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 32.268,94</p></td></tr><tr><td><p>351860</p></td><td><p>Guariba</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 7.855,89</p></td></tr><tr><td><p>352230</p></td><td><p>Itapetininga</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 329.549,52</p></td></tr><tr><td><p>352340</p></td><td><p>Itatiba</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 155.253,20</p></td></tr><tr><td><p>352360</p></td><td><p>Itirapina</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 41.090,25</p></td></tr><tr><td><p>352590</p></td><td><p>Jundiaí</p></td><td><p>MUNICIPAL</p></td><td><p>R$ -</p></td></tr><tr><td><p>353390</p></td><td><p>Olímpia</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 157.868,88</p></td></tr><tr><td><p>353730</p></td><td><p>Penápolis</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 211.077,03</p></td></tr><tr><td><p>354340</p></td><td><p>Ribeirão Preto</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 406.233,20</p></td></tr><tr><td><p>354970</p></td><td><p>São Jose do Rio Pardo</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 2.652,02</p></td></tr><tr><td><p>355040</p></td><td><p>São Pedro</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 692.260,95</p></td></tr><tr><td><p>355060</p></td><td><p>São Roque</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 42.455,13</p></td></tr><tr><td><p>355210</p></td><td><p>Socorro</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 40.325,57</p></td></tr><tr><td><p>355220</p></td><td><p>Sorocaba</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 1.097.317,76</p></td></tr></table>
+| ANEXO -CIB´s 72, 73, 74. 75 e 80 de 17/11/2017; 83 e 84 de 28/11/2017;85 de 05/12/2017; 86 de 06/12/2017 e 95 de 11/12/2017 - Estado de São Paulo |  |  |  |
+| --- | --- | --- | --- |
+| IBGE | MUNICIPIO | GESTÃO | TETO ATUAL |
+| 350001 | SÃO PAULO - GE | ESTADUAL | R$ 23.595.819,46 |
+| 350190 | Amparo | MUNICIPAL | R$ 71.503,69 |
+| 350280 | Araçatuba | MUNICIPAL | R$ - |
+| 350420 | Auriflama | MUNICIPAL | R$ 4.163,29 |
+| 350550 | Barretos | MUNICIPAL | R$ 186.340,64 |
+| 350610 | Bebedouro | MUNICIPAL | R$ 133.505,49 |
+| 350650 | Birigui | MUNICIPAL | R$ 186.519,30 |
+| 350810 | Buritama | MUNICIPAL | R$ - |
+| 351020 | Capão Bonito | MUNICIPAL | R$ 32.394,48 |
+| 351740 | Guaíra | MUNICIPAL | R$ 48.581,12 |
+| 351820 | Guararapes | MUNICIPAL | R$ 32.268,94 |
+| 351860 | Guariba | MUNICIPAL | R$ 7.855,89 |
+| 352230 | Itapetininga | MUNICIPAL | R$ 329.549,52 |
+| 352340 | Itatiba | MUNICIPAL | R$ 155.253,20 |
+| 352360 | Itirapina | MUNICIPAL | R$ 41.090,25 |
+| 352590 | Jundiaí | MUNICIPAL | R$ - |
+| 353390 | Olímpia | MUNICIPAL | R$ 157.868,88 |
+| 353730 | Penápolis | MUNICIPAL | R$ 211.077,03 |
+| 354340 | Ribeirão Preto | MUNICIPAL | R$ 406.233,20 |
+| 354970 | São Jose do Rio Pardo | MUNICIPAL | R$ 2.652,02 |
+| 355040 | São Pedro | MUNICIPAL | R$ 692.260,95 |
+| 355060 | São Roque | MUNICIPAL | R$ 42.455,13 |
+| 355210 | Socorro | MUNICIPAL | R$ 40.325,57 |
+| 355220 | Sorocaba | MUNICIPAL | R$ 1.097.317,76 |

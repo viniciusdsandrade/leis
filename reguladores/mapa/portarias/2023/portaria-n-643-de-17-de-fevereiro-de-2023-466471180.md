@@ -23,7 +23,10 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 AVES E OVOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº da CDA - Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1244 - SP</p></td>      <td rowspan="1" colspan="1"><p>Carolina Geinsenhoff Winckler Bicudo</p></td>      <td rowspan="1" colspan="1"><p>43.607</p></td>      <td rowspan="1" colspan="1"><p>SAA-PRC-2022/14547 - Botucatu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1245 - SP</p></td>      <td rowspan="1" colspan="1"><p>Isabela de Mattos Ranghiere</p></td>      <td rowspan="1" colspan="1"><p>52.129</p></td>      <td rowspan="1" colspan="1"><p>SAA-PRC-2022/18086 - Rib Preto</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº | Nº da CDA - Regional |
+| --- | --- | --- | --- |
+| 1244 - SP | Carolina Geinsenhoff Winckler Bicudo | 43.607 | SAA-PRC-2022/14547 - Botucatu |
+| 1245 - SP | Isabela de Mattos Ranghiere | 52.129 | SAA-PRC-2022/18086 - Rib Preto |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8ª e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

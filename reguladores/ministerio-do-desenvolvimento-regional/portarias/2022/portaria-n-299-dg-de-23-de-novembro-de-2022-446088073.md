@@ -27,8 +27,17 @@ Fernando Marcondes de Araújo Leão
 
 ## ANEXO I — VALOR DA TARIFA DÁGUA, PARCELA K2, PARA O PROJETO IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2022/2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p><p>K2.1 (R$/1000m3) K2.2(R$/hamês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Tabuleiros de Russas (pequenos produtores e técnicos)</p></td>      <td rowspan="1" colspan="1"><p>25,02</p></td>      <td rowspan="1" colspan="1"><p>20,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Tabuleiros de Russas (empresa e propriedades adjacentes)</p></td>      <td rowspan="1" colspan="1"><p>39,46</p></td>      <td rowspan="1" colspan="1"><p>24,05</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="2">Tarifa d'água K2<br>K2.1 (R$/1000m3) K2.2(R$/hamês)</td></tr>
+<tr><td>CEST-CE</td><td>Tabuleiros de Russas (pequenos produtores e técnicos)</td><td>25,02</td><td>20,02</td></tr>
+<tr><td>CEST-CE</td><td>Tabuleiros de Russas (empresa e propriedades adjacentes)</td><td>39,46</td><td>24,05</td></tr>
+</table>
 
 ## ANEXO II — PREVISÃO DE ARRECADAÇÃO DA TARIFA K2 DO PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2022/2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Tabuleiros de Russas</p></td>      <td rowspan="1" colspan="1"><p>1.414.404,63</p></td>      <td rowspan="1" colspan="1"><p>2.005.049,56</p></td>      <td rowspan="1" colspan="1"><p>3.419.454,19</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="3">Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$</td></tr>
+<tr><td>CEST-CE</td><td>Tabuleiros de Russas</td><td>1.414.404,63</td><td>2.005.049,56</td><td>3.419.454,19</td></tr>
+</table>

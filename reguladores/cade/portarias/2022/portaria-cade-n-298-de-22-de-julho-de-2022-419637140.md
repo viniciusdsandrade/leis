@@ -35,4 +35,10 @@ Unidade de Avaliação: Conselho Administrativo de Defesa Econômica - Cade
 
 Ano Base: 2021/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>      <td rowspan="1" colspan="1"><p>Percentual (%)</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de horas de participação em ações de capacitação</p></td>      <td rowspan="1" colspan="1"><p>≥ 10.000</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>21.606</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Documentos hábeis avaliados pela UCG sem restrições</p></td>      <td rowspan="1" colspan="1"><p>≥ 95%</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>99,7%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de releases publicados no portal do Cade</p></td>      <td rowspan="1" colspan="1"><p>≥ 220</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>361</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tempo de Cadastramento de AC (em minutos)</p></td>      <td rowspan="1" colspan="1"><p>&lt; 60</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentual de execução do PDTIC</p></td>      <td rowspan="1" colspan="1"><p>≥ 90%</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>95%</p></td>     </tr>    </tbody>   </table>
+| Indicador | Meta | Percentual (%) | Resultado |
+| --- | --- | --- | --- |
+| Número de horas de participação em ações de capacitação | ≥ 10.000 | 20 | 21.606 |
+| Documentos hábeis avaliados pela UCG sem restrições | ≥ 95% | 20 | 99,7% |
+| Número de releases publicados no portal do Cade | ≥ 220 | 20 | 361 |
+| Tempo de Cadastramento de AC (em minutos) | &lt; 60 | 20 | 27 |
+| Percentual de execução do PDTIC | ≥ 90% | 20 | 95% |

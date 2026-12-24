@@ -27,6 +27,22 @@ Esta Portaria entra em vigor na data de sua publicação.
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS HABILITADOS PARA A EMISSÃO DE GUIA DE TRÂNSITO ANIMAL NO ESTADO DO RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV-RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.002885/2024-41</p></td>      <td rowspan="1" colspan="1"><p>HENRIQUE BASTOS DUARTE</p></td>      <td rowspan="1" colspan="1"><p>21898</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.002971/2024-53</p></td>      <td rowspan="1" colspan="1"><p>MARCELO VALENTE SELISTRE</p></td>      <td rowspan="1" colspan="1"><p>06741</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.002975/2024-31</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANO CESAR BALBUENO</p></td>      <td rowspan="1" colspan="1"><p>22426</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.002991/2024-24</p></td>      <td rowspan="1" colspan="1"><p>VITÓRIA MÜLLER</p></td>      <td rowspan="1" colspan="1"><p>15729</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.003006/2024-06</p></td>      <td rowspan="1" colspan="1"><p>ANTONY DECHAREI ROUBUSTE</p></td>      <td rowspan="1" colspan="1"><p>22062</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.003088/2024-81</p></td>      <td rowspan="1" colspan="1"><p>CATIA LETÍCIA CORRÊA SCHNEIDER</p></td>      <td rowspan="1" colspan="1"><p>13232</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.003391/2024-83</p></td>      <td rowspan="1" colspan="1"><p>FELIPE TERRES DE CAMPOS</p></td>      <td rowspan="1" colspan="1"><p>13381</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.003395/2024-61</p></td>      <td rowspan="1" colspan="1"><p>RAMAIÉLE TESSMANN DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>22714</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.003568/2024-41</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA MANFRO MAGALHÃES</p></td>      <td rowspan="1" colspan="1"><p>22286</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.003703/2024-59</p></td>      <td rowspan="1" colspan="1"><p>LUANNA MACHADO JAIME</p></td>      <td rowspan="1" colspan="1"><p>22762</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.003720/2024-96</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA MAROCCO RAPHAELLI</p></td>      <td rowspan="1" colspan="1"><p>21255</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.003819/2024-98</p></td>      <td rowspan="1" colspan="1"><p>MARIANA PAVÃO DE PAULA</p></td>      <td rowspan="1" colspan="1"><p>22423</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.003889/2024-46</p></td>      <td rowspan="1" colspan="1"><p>BIA PASA CONTE</p></td>      <td rowspan="1" colspan="1"><p>21515</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.003957/2024-77</p></td>      <td rowspan="1" colspan="1"><p>JÉSSICA LIONÇO CARRARO</p></td>      <td rowspan="1" colspan="1"><p>22689</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.003999/2024-16</p></td>      <td rowspan="1" colspan="1"><p>FERNANDO GUIMARÃES MUNHOZ</p></td>      <td rowspan="1" colspan="1"><p>13652</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | CRMV-RS |
+| --- | --- | --- |
+| 21042.002885/2024-41 | HENRIQUE BASTOS DUARTE | 21898 |
+| 21042.002971/2024-53 | MARCELO VALENTE SELISTRE | 06741 |
+| 21042.002975/2024-31 | CRISTIANO CESAR BALBUENO | 22426 |
+| 21042.002991/2024-24 | VITÓRIA MÜLLER | 15729 |
+| 21042.003006/2024-06 | ANTONY DECHAREI ROUBUSTE | 22062 |
+| 21042.003088/2024-81 | CATIA LETÍCIA CORRÊA SCHNEIDER | 13232 |
+| 21042.003391/2024-83 | FELIPE TERRES DE CAMPOS | 13381 |
+| 21042.003395/2024-61 | RAMAIÉLE TESSMANN DA SILVA | 22714 |
+| 21042.003568/2024-41 | GABRIELA MANFRO MAGALHÃES | 22286 |
+| 21042.003703/2024-59 | LUANNA MACHADO JAIME | 22762 |
+| 21042.003720/2024-96 | GABRIELA MAROCCO RAPHAELLI | 21255 |
+| 21042.003819/2024-98 | MARIANA PAVÃO DE PAULA | 22423 |
+| 21042.003889/2024-46 | BIA PASA CONTE | 21515 |
+| 21042.003957/2024-77 | JÉSSICA LIONÇO CARRARO | 22689 |
+| 21042.003999/2024-16 | FERNANDO GUIMARÃES MUNHOZ | 13652 |
 
 JOSÉ CLEBER DIAS DE SOUZA

@@ -45,6 +45,10 @@ Ministro de Estado do Desenvolvimento Regional
 
 Contratações autorizadas com fundamento nas alíneas "i" e "p" do inciso VI do art. 2º da Lei nº 8.745, de 9 de dezembro de 1993:
 
-<table><tr></tr><tr><td><p>Tipo de Atividade*</p></td><td><p>Função</p></td><td><p>Quantidade</p></td></tr><tr><td><p>Atividades específicas</p></td><td><p>Engenheiro</p></td><td><p>144</p></td></tr><tr><td><p>Atividades gerais</p></td><td><p>Analista Administrativo</p></td><td><p>105</p></td></tr><tr><td><p>Total</p></td><td><p></p></td><td><p>249</p></td></tr></table>
+| Tipo de Atividade\* | Função | Quantidade |
+| --- | --- | --- |
+| Atividades específicas | Engenheiro | 144 |
+| Atividades gerais | Analista Administrativo | 105 |
+| Total |  | 249 |
 
 \*Contratação § 3º do art. 3º-A da Lei nº 8.745, de 1993.

@@ -27,7 +27,12 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 1.1.1 - Seleção nº 12: Departamento de Nutrição - Processo nº 23071.940747/2022-88 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ELTON BICALHO DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>7,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANA CLAUDIA PELISSARI KRAVCHYCHYN</p></td>      <td rowspan="1" colspan="1"><p>7,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>LARISSA LOPES MACHADO</p></td>      <td rowspan="1" colspan="1"><p>6,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>MAÍRA SCHUCHTER FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>6,00</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ELTON BICALHO DE SOUZA | 7,71 |
+| 2º | ANA CLAUDIA PELISSARI KRAVCHYCHYN | 7,68 |
+| 3º | LARISSA LOPES MACHADO | 6,39 |
+| 4º | MAÍRA SCHUCHTER FERREIRA | 6,00 |
 
 2 - Edital nº 15/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +40,10 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 2.1.1 - Seleção nº 13: Departamento de Farmácia - Processo nº 23071.901291/2023-11 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>NAYARA TORRES CARDOSO MARQUES</p></td>      <td rowspan="1" colspan="1"><p>8,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>EMANUEL ALMEIDA MOREIRA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,45</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | NAYARA TORRES CARDOSO MARQUES | 8,01 |
+| 2º | EMANUEL ALMEIDA MOREIRA DE OLIVEIRA | 7,45 |
 
 3 - Edital nº 19/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +51,9 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 3.1.1 - Seleção nº 15: Departamento de Fisioterapia - Processo nº 23071.902542/2023-85 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>HÉLLIA CRISTINA DO NASCIMENTO MOREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | HÉLLIA CRISTINA DO NASCIMENTO MOREIRA | 7,60 |
 
 4 - Edital nº 20/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -51,7 +61,7 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 4.1.1 - Seleção nº 16: Departamento de Educação - Processo nº 23071.902099/2023-42 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATO APROVADO
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -61,7 +61,11 @@ II - Nível médio: R$ 271,53
 
 **§ 3º** - Se o pagamento da anuidade for efetuado após o vencimento, será acrescida multa de 20% (vinte por cento) e juros de mora de 12% (doze por cento) ao ano, nos termos do artigo 22 da Lei Federal nº 3.820/60.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NATUREZA</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA ANUIDADE</p><p>(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PESSOA FÍSICA NÍVEL SUPERIOR</p></td>      <td rowspan="1" colspan="1"><p>543,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PESSOA FÍSICA NÍVEL MÉDIO</p></td>      <td rowspan="1" colspan="1"><p>271,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PESSOA FÍSICA</p><p>RECÉM-INSCRITA</p><p>(1ª INSCRIÇÃO)</p></td>      <td rowspan="1" colspan="1"><p>50% dos respectivos valores para nível superior e para nível médio</p></td>     </tr>    </tbody>   </table>
+| NATUREZA | VALOR DA ANUIDADE<br>(R$) |
+| --- | --- |
+| PESSOA FÍSICA NÍVEL SUPERIOR | 543,08 |
+| PESSOA FÍSICA NÍVEL MÉDIO | 271,53 |
+| PESSOA FÍSICA<br>RECÉM-INSCRITA<br>(1ª INSCRIÇÃO) | 50% dos respectivos valores para nível superior e para nível médio |
 
 DO PARCELAMENTO
 
@@ -93,7 +97,12 @@ III - farmacêuticos que estiverem exercendo a profissão n condição de farmac
 
 **§ 1º** - A anuidade de pessoa jurídica para o exercício de 2021, seja matriz ou filial, com vencimento até o dia 31 de março de 2021, será cobrada de acordo com as seguintes classes de capital social, com desconto de 15% (quinze por cento) se efetivado até o 5º (quinto) dia útil de fevereiro, de 10% (dez por cento) se efetivado até o 5º (quinto) dia útil de março de, e sem desconto se pago até 31 de março de 2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FAIXA</p></td>      <td rowspan="1" colspan="4"><p>CAPITAL SOCIAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA ANUIDADE (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PESSOAS</p><p>JURÍDICA</p></td>      <td rowspan="1" colspan="1"><p>Até</p><p>Acima de</p><p>Acima de</p><p>Acima de</p><p>Acima de</p><p>Acima de</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p><p>50.000,00</p><p>200.000,00</p><p>500.000,00</p><p>1.000.000,00</p><p>2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>até</p><p>até</p><p>até</p><p>até</p><p>até</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p><p>500.000,00</p><p>1.000.000,00</p><p>2.000.000,00</p><p>10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>754,29</p><p>1.508,61</p><p>2.262,90</p><p>3.017,20</p><p>3.771,53</p><p>4.525,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de</p></td>      <td rowspan="1" colspan="1"><p>10.000.000,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6.034,41</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>FAIXA</td><td colspan="4">CAPITAL SOCIAL (R$)</td><td>VALOR DA ANUIDADE (R$)</td></tr>
+<tr><td>PESSOAS<br>JURÍDICA</td><td>Até<br>Acima de<br>Acima de<br>Acima de<br>Acima de<br>Acima de</td><td>50.000,00<br>50.000,00<br>200.000,00<br>500.000,00<br>1.000.000,00<br>2.000.000,00</td><td>até<br>até<br>até<br>até<br>até</td><td>200.000,00<br>500.000,00<br>1.000.000,00<br>2.000.000,00<br>10.000.000,00</td><td>754,29<br>1.508,61<br>2.262,90<br>3.017,20<br>3.771,53<br>4.525,82</td></tr>
+<tr><td></td><td>Acima de</td><td>10.000.000,00</td><td></td><td></td><td>6.034,41</td></tr>
+</table>
 
 **§ 2º** - Em 6 (seis) parcelas mensais, sem desconto, iniciando em janeiro com vencimento até o 5º (quinto) dia útil do mês subsequente.
 

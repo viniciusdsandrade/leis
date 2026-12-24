@@ -37,4 +37,6 @@ LUIZ OTAVIO FRANCO DUARTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>120000</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.468.862,59</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | GESTÃO | VALOR |
+| --- | --- | --- | --- |
+| AC | 120000 | ESTADUAL | R$ 1.468.862,59 |

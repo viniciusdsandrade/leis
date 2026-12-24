@@ -23,7 +23,17 @@ A PROCURADORA-CHEFE DA PROCURADORIA DA FAZENDA NACIONAL NO ESTADO DE SANTA CATAR
 
 **Art. 1º** Cancelar as certidões conjuntas, abaixo mencionadas, emitidas em favor de DIMAS ARNALDO DA SILVA, CPF Nº 002.680.549-91:
 
-<table><tr></tr><tr><td><p>Código de Controle</p></td><td><p>Tipo</p></td><td><p>Data de Emissão</p></td><td><p>Hora de Emissão</p></td><td><p>Data de Validade</p></td><td><p>Emissão</p></td></tr><tr><td><p>92A5.E1A4.95E5.A654</p></td><td><p>Pos/Neg</p></td><td><p>30/01/2019</p></td><td><p>13:36:12</p></td><td><p>29/07/2019</p></td><td><p>Internet</p></td></tr><tr><td><p>9074.5C31.82A3.6FAB</p></td><td><p>Pos/Neg</p></td><td><p>24/01/2019</p></td><td><p>10:59:00</p></td><td><p>23/07/2019</p></td><td><p>Internet</p></td></tr><tr><td><p>F372.E54B.8794.19D9</p></td><td><p>Pos/Neg</p></td><td><p>23/01/2019</p></td><td><p>08:36:39</p></td><td><p>22/07/2019</p></td><td><p>Internet</p></td></tr><tr><td><p>039B.CB53.5ECC.439D</p></td><td><p>Pos/Neg</p></td><td><p>22/01/2019</p></td><td><p>18:08:23</p></td><td><p>21/07/2019</p></td><td><p>Internet</p></td></tr><tr><td><p>A7EA.825C.18A1.96AA</p></td><td><p>Pos/Neg</p></td><td><p>10/12/2018</p></td><td><p>11:37:02</p></td><td><p>08/06/2019</p></td><td><p>Internet</p></td></tr><tr><td><p>35D6.7E79.6F30.C6AE</p></td><td><p>Pos/Neg</p></td><td><p>03/12/2018</p></td><td><p>10:48:17</p></td><td><p>01/06/2019</p></td><td><p>Internet</p></td></tr><tr><td><p>4F33.A5A8.A088.B6A7</p></td><td><p>Pos/Neg</p></td><td><p>05/11/2018</p></td><td><p>15:40:32</p></td><td><p>04/05/2019</p></td><td><p>Internet</p></td></tr><tr><td><p>1E11.90D7.83CB.04B3</p></td><td><p>Pos/Neg</p></td><td><p>29/10/2018</p></td><td><p>14:55:58</p></td><td><p>27/04/2019</p></td><td><p>Internet</p></td></tr><tr><td><p>98A3.6C6B.3A76.E352</p></td><td><p>Pos/Neg</p></td><td><p>27/08/2018</p></td><td><p>08:45:55</p></td><td><p>23/02/2019</p></td><td><p>Internet</p></td></tr></table>
+| Código de Controle | Tipo | Data de Emissão | Hora de Emissão | Data de Validade | Emissão |
+| --- | --- | --- | --- | --- | --- |
+| 92A5.E1A4.95E5.A654 | Pos/Neg | 30/01/2019 | 13:36:12 | 29/07/2019 | Internet |
+| 9074.5C31.82A3.6FAB | Pos/Neg | 24/01/2019 | 10:59:00 | 23/07/2019 | Internet |
+| F372.E54B.8794.19D9 | Pos/Neg | 23/01/2019 | 08:36:39 | 22/07/2019 | Internet |
+| 039B.CB53.5ECC.439D | Pos/Neg | 22/01/2019 | 18:08:23 | 21/07/2019 | Internet |
+| A7EA.825C.18A1.96AA | Pos/Neg | 10/12/2018 | 11:37:02 | 08/06/2019 | Internet |
+| 35D6.7E79.6F30.C6AE | Pos/Neg | 03/12/2018 | 10:48:17 | 01/06/2019 | Internet |
+| 4F33.A5A8.A088.B6A7 | Pos/Neg | 05/11/2018 | 15:40:32 | 04/05/2019 | Internet |
+| 1E11.90D7.83CB.04B3 | Pos/Neg | 29/10/2018 | 14:55:58 | 27/04/2019 | Internet |
+| 98A3.6C6B.3A76.E352 | Pos/Neg | 27/08/2018 | 08:45:55 | 23/02/2019 | Internet |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

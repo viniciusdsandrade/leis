@@ -23,7 +23,12 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Art 1º Não dar provimento, por unanimidade na votação, aos pedidos de revisão dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.010434/2021-66</p></td>      <td rowspan="1" colspan="1"><p>Alberto Martini</p></td>      <td rowspan="1" colspan="1"><p>20200430035</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.009542/2021-96</p></td>      <td rowspan="1" colspan="1"><p>Marlise Teresinha Haas</p></td>      <td rowspan="1" colspan="1"><p>20190865486</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.010552/2021-74</p></td>      <td rowspan="1" colspan="1"><p>Tiago Cesar Scariot</p></td>      <td rowspan="1" colspan="1"><p>20190713971</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.010548/2021-14</p></td>      <td rowspan="1" colspan="1"><p>Tiago Cesar Scariot</p></td>      <td rowspan="1" colspan="1"><p>20190713921</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.010434/2021-66 | Alberto Martini | 20200430035 | Tradicional |
+| 2 | 21066.009542/2021-96 | Marlise Teresinha Haas | 20190865486 | Mais |
+| 3 | 21066.010552/2021-74 | Tiago Cesar Scariot | 20190713971 | Mais |
+| 4 | 21066.010548/2021-14 | Tiago Cesar Scariot | 20190713921 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

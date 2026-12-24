@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54872/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54872/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54872"
-sha256_texto: "e1206a1102545dbf6d17f5e0b4239812c60968f40cce8fd9223a4db8b5ddfbc8"
+sha256_texto: "0190b222db4b058f5177f4e69a4cadd2af10623fa8c164b5ec7bc232265438f6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 135, de 4 de agosto de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU - PR, no uso das atrib
 
 **Art. 1º.** Baixada a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ abaixo identificada, por inexistência de fato, nos termos do art. 27, inciso II, alínea “b”, da IN RFB nº 1.470/2014 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROSPERMONT  			MONTAGENS INSTAL IND E ELETROMECANICAS LTDA</p>  		</td>  		<td>  			<p>95.374.997/0001-56</p>  		</td>  		<td>  			<p>10945.720743/2012-35</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | CNPJ | PROCESSO |
+| --- | --- | --- |
+| PROSPERMONT MONTAGENS INSTAL IND E ELETROMECANICAS LTDA | 95.374.997/0001-56 | 10945.720743/2012-35 |
 
 **Art. 2º.** O presente ADE entra em vigor na data de sua publicação.
 

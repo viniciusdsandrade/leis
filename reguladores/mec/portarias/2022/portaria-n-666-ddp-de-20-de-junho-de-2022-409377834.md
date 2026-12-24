@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>FABRÍCIO HERPICH</p></td>      <td rowspan="1" colspan="1"><p>8,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME CORREDATO GUERINO</p></td>      <td rowspan="1" colspan="1"><p>8,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MARINA CARRADORE SÉRGIO</p></td>      <td rowspan="1" colspan="1"><p>8,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>LIZETH ANDREA CASTELLANOS BELTRAN</p></td>      <td rowspan="1" colspan="1"><p>7,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANO FLORES DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>7,63</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | FABRÍCIO HERPICH | 8,85 |
+| 2º | GUILHERME CORREDATO GUERINO | 8,34 |
+| 3º | MARINA CARRADORE SÉRGIO | 8,09 |
+| 4º | LIZETH ANDREA CASTELLANOS BELTRAN | 7,64 |
+| 5º | CRISTIANO FLORES DOS SANTOS | 7,63 |
 
 Lista de Pessoas com Deficiência:
 

@@ -21,8 +21,24 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 01/2023, publicado no Diário Oficial da União de 04/07/2023, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Medicina da Bahia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Medicina Preventiva e Social</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: MEDE29 - Internato em Medicina Social I; MEDD80 - Medicina Social e Clínica I; MEDD86 - Módulo de Medicina Social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Assistente A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 40 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.009014/2024-13</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Fernando Donato Vasconcelos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Victor Rocha Santana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Elaine Nunes Pacheco</p></td>     </tr>    </tbody>   </table>
+| *Campus*: Salvador | Unidade Universitária: Faculdade de Medicina da Bahia |
+| --- | --- |
+| Departamento: Medicina Preventiva e Social | Área de Conhecimento: MEDE29 - Internato em Medicina Social I; MEDD80 - Medicina Social e Clínica I; MEDD86 - Módulo de Medicina Social |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Assistente A / A | Regime de Trabalho: 40 Horas Semanais |
+| Processo: 23066.009014/2024-13 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Fernando Donato Vasconcelos |
+| 2º | Victor Rocha Santana |
+| 3º | Elaine Nunes Pacheco |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Ciência da Informação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Fundamentos e Processos Informacionais</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Gestão da Informação e de Unidade de Informação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.014899/2024-64</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Luis Fernando Herbert Massoni</p></td>     </tr>    </tbody>   </table>
+| *Campus*: Salvador | Unidade Universitária: Instituto de Ciência da Informação |
+| --- | --- |
+| Departamento: Fundamentos e Processos Informacionais | Área de Conhecimento: Gestão da Informação e de Unidade de Informação |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A / A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.014899/2024-64 | Vagas: 2 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Luis Fernando Herbert Massoni |
 
 Jeilson Barreto Andrade

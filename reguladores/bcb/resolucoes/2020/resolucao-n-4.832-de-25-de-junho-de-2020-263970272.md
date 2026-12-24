@@ -171,7 +171,15 @@ II - taxa pós-fixada: composta de parte fixa de até 0,25% a.a. (vinte e cinco 
 
 "12 - ..............................................................................
 
-<table><tr></tr><tr><td><p>Tipo de Operação</p></td><td><p>Receita Bruta Anual</p></td><td><p>Fatores de Programa</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Investimento, inclusive com custeio ou capital de giro associado</p></td><td><p>Até R$16 milhões</p></td><td><p>0,3352245</p></td></tr><tr><td></td><td><p>de R$16 a R$90 milhões</p></td><td><p>0,4585643</p></td></tr><tr><td></td><td><p>Acima de R$90 milhões</p></td><td><p>0,5787417</p></td></tr><tr><td><p>Custeio ou capital de giro e comercialização</p></td><td><p>Até R$16 milhões</p></td><td><p>0,3731746</p></td></tr><tr><td></td><td><p>de R$16 a R$90 milhões</p></td><td><p>0,5091665</p></td></tr><tr><td></td><td><p>Acima de R$90 milhões</p></td><td><p>0,6419899</p></td></tr><tr><td><p>Operações florestais destinadas ao financiamento de projetos de conservação e proteção do meio ambiente, recuperação de áreas degradadas ou alteradas, recuperação de vegetação nativa e desenvolvimento de atividades sustentáveis, e no financiamento de projetos para inovação tecnológica nas propriedades rurais e para ampliação, modernização, reforma e construção de novos armazéns</p></td><td><p>Qualquer valor</p></td><td><p>0,1707757</p></td></tr></table>
+| Tipo de Operação | Receita Bruta Anual | Fatores de Programa |
+| --- | --- | --- |
+| Investimento, inclusive com custeio ou capital de giro associado | Até R$16 milhões | 0,3352245 |
+|  | de R$16 a R$90 milhões | 0,4585643 |
+|  | Acima de R$90 milhões | 0,5787417 |
+| Custeio ou capital de giro e comercialização | Até R$16 milhões | 0,3731746 |
+|  | de R$16 a R$90 milhões | 0,5091665 |
+|  | Acima de R$90 milhões | 0,6419899 |
+| Operações florestais destinadas ao financiamento de projetos de conservação e proteção do meio ambiente, recuperação de áreas degradadas ou alteradas, recuperação de vegetação nativa e desenvolvimento de atividades sustentáveis, e no financiamento de projetos para inovação tecnológica nas propriedades rurais e para ampliação, modernização, reforma e construção de novos armazéns | Qualquer valor | 0,1707757 |
 
 " (NR)
 

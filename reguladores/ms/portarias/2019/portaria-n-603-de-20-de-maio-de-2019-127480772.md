@@ -35,7 +35,23 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 12 09 PR 07</p></td></tr><tr><td><p>II - membro: Bernardo Damian Biegler, ortopedista e traumatologista, CRM 34826;</p></td></tr><tr><td><p>III - membro: Carolina Umeta Matsunaga, ortopedista e traumatologista, CRM 34851;</p></td></tr><tr><td><p>IV - membro: Daniel André Baldasso, ortopedista e traumatologista, CRM 34825;</p></td></tr><tr><td><p>V - membro: Felipe de Negreiros Nanni, ortopedista e traumatologista, CRM 31787;</p></td></tr><tr><td><p>VI - membro: Fernando Ferraz Faria, ortopedista e traumatologista, CRM 26600;</p></td></tr><tr><td><p>VII - membro: Francisco Guilherme de Paula Kozovits, ortopedista e traumatologista, CRM 32129;</p></td></tr><tr><td><p>VIII - membro: Guilherme Zandavalli Ramos, ortopedista e traumatologista, CRM 31731;</p></td></tr><tr><td><p>IX - membro: Rafaela Relonato Ferro, ortopedista e traumatologista, CRM 35572.</p></td></tr></table>
+I - Nº do SNT 1 12 09 PR 07
+
+II - membro: Bernardo Damian Biegler, ortopedista e traumatologista, CRM 34826;
+
+III - membro: Carolina Umeta Matsunaga, ortopedista e traumatologista, CRM 34851;
+
+IV - membro: Daniel André Baldasso, ortopedista e traumatologista, CRM 34825;
+
+V - membro: Felipe de Negreiros Nanni, ortopedista e traumatologista, CRM 31787;
+
+VI - membro: Fernando Ferraz Faria, ortopedista e traumatologista, CRM 26600;
+
+VII - membro: Francisco Guilherme de Paula Kozovits, ortopedista e traumatologista, CRM 32129;
+
+VIII - membro: Guilherme Zandavalli Ramos, ortopedista e traumatologista, CRM 31731;
+
+IX - membro: Rafaela Relonato Ferro, ortopedista e traumatologista, CRM 35572.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.364/SAS/MS, de 31 de agosto de 2018, publicada no Diário Oficial da União nº 171, de 4 de setembro de 2018, Seção 1, página 33, o membro a seguir:
 
@@ -43,7 +59,9 @@ CÓRNEA: 24.07
 
 TOCANTINS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 16 TO 02</p></td></tr><tr><td><p>II - membro: Maria Cláudia Schelini, oftalmologista, CRM 5066.</p></td></tr></table>
+I - Nº do SNT 1 11 16 TO 02
+
+II - membro: Maria Cláudia Schelini, oftalmologista, CRM 5066.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada pela Portaria nº 79 SAS/MS, de 22 de janeiro de 2019, publicada no Diário Oficial da União nº 18, de 25 de janeiro de 2019, Seção 1, página 34 os membros a seguir:
 
@@ -51,7 +69,13 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 09 PR 05</p></td></tr><tr><td><p>II - membro: Ana Maria Welp Cadenas Prado, cirurgiã geral, CRM 24633;</p></td></tr><tr><td><p>III - membro: José Eduardo Claros Mercado, nefrologista pediátrico, CRM 18614;</p></td></tr><tr><td><p>IV - membro: Ayrton Alves Aranha Júnior, urologista pediátrico, CRM 17763.</p></td></tr></table>
+I - Nº do SNT 1 02 09 PR 05
+
+II - membro: Ana Maria Welp Cadenas Prado, cirurgiã geral, CRM 24633;
+
+III - membro: José Eduardo Claros Mercado, nefrologista pediátrico, CRM 18614;
+
+IV - membro: Ayrton Alves Aranha Júnior, urologista pediátrico, CRM 17763.
 
 **Art. 4º** Ficam incluídos na equipe de transplante habilitada pela Portaria nº 2.023/SAS/MS, de 24 de dezembro de 2018, publicada no Diário Oficial da União nº 249, de 28 de dezembro de 2018, Seção 1, página 431, os membros a seguir:
 
@@ -59,7 +83,13 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 03 PR 09</p></td></tr><tr><td><p>II - membro: Ana Maria Welp Cadenas Prado, cirurgiã geral, CRM 24633;</p></td></tr><tr><td><p>III - membro: José Eduardo Claros Mercado, nefrologista pediátrico, CRM 18614;</p></td></tr><tr><td><p>IV - membro: Ayrton Alves Aranha Júnior, urologista pediátrico, CRM 17763.</p></td></tr></table>
+I - Nº do SNT 1 01 03 PR 09
+
+II - membro: Ana Maria Welp Cadenas Prado, cirurgiã geral, CRM 24633;
+
+III - membro: José Eduardo Claros Mercado, nefrologista pediátrico, CRM 18614;
+
+IV - membro: Ayrton Alves Aranha Júnior, urologista pediátrico, CRM 17763.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.913/SAS/MS, de 14 de dezembro de 2017, publicada no Diário Oficial da União nº 246, de 26 de dezembro de 2017, Seção 1, página 945 o membro a seguir:
 
@@ -67,7 +97,9 @@ CÓRNEA: 24.07
 
 BAHIA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 17 BA 03</p></td></tr><tr><td><p>II - membro: Fabiana Bernardes Ferreira da Silveira, oftalmologista, CRM 23945.</p></td></tr></table>
+I - Nº do SNT 1 11 17 BA 03
+
+II - membro: Fabiana Bernardes Ferreira da Silveira, oftalmologista, CRM 23945.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

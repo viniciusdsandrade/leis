@@ -21,7 +21,23 @@ A CORREGEDORA-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, in
 
 **Art. 1º.** Tornar público à alteração do seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table><tr></tr><tr><td><p>Unidades</p></td><td><p>Datas</p></td></tr><tr><td><p>São Paulo/SP</p></td><td><p>13 a 17 de janeiro 2020</p></td></tr><tr><td><p>Rio de Janeiro/RJ</p></td><td><p>27 a 31 de janeiro de 2020</p></td></tr><tr><td><p>Juiz de Fora/ MG</p></td><td><p>03 e 04 de fevereiro de 2020</p></td></tr><tr><td><p>Governador Valadares/MG</p></td><td><p>13 e 14 de fevereiro de 2020</p></td></tr><tr><td><p>Belo Horizonte/MG</p></td><td><p>17 a 21 de fevereiro de 2020</p></td></tr><tr><td><p>Montes Claros/MG</p></td><td><p>02 e 03 de março de 2020</p></td></tr><tr><td><p>Uberlândia/MG</p></td><td><p>05 e 06 de março de 2020</p></td></tr><tr><td><p>Porto Alegre/RS</p></td><td><p>16 a 20 de março de 2020</p></td></tr><tr><td><p>Canoas/RS</p></td><td><p>23 e 24 de março de 2020</p></td></tr><tr><td><p>Pelotas/RS</p></td><td><p>13 a 15 de abril de 2020</p></td></tr><tr><td><p>Rio Grande/RS</p></td><td><p>16 e 17 de abril de 2020</p></td></tr><tr><td><p>Bagé/RS</p></td><td><p>23 e 24 de abril de 2020</p></td></tr><tr><td><p>Uruguaiana/RS</p></td><td><p>04 e 05 de maio de 2020</p></td></tr><tr><td><p>Santa Maria/RS</p></td><td><p>07 e 08 de maio de 2020</p></td></tr><tr><td><p>Brasília/DF</p></td><td><p>18 a 26 de maio de 2020</p></td></tr></table>
+| Unidades | Datas |
+| --- | --- |
+| São Paulo/SP | 13 a 17 de janeiro 2020 |
+| Rio de Janeiro/RJ | 27 a 31 de janeiro de 2020 |
+| Juiz de Fora/ MG | 03 e 04 de fevereiro de 2020 |
+| Governador Valadares/MG | 13 e 14 de fevereiro de 2020 |
+| Belo Horizonte/MG | 17 a 21 de fevereiro de 2020 |
+| Montes Claros/MG | 02 e 03 de março de 2020 |
+| Uberlândia/MG | 05 e 06 de março de 2020 |
+| Porto Alegre/RS | 16 a 20 de março de 2020 |
+| Canoas/RS | 23 e 24 de março de 2020 |
+| Pelotas/RS | 13 a 15 de abril de 2020 |
+| Rio Grande/RS | 16 e 17 de abril de 2020 |
+| Bagé/RS | 23 e 24 de abril de 2020 |
+| Uruguaiana/RS | 04 e 05 de maio de 2020 |
+| Santa Maria/RS | 07 e 08 de maio de 2020 |
+| Brasília/DF | 18 a 26 de maio de 2020 |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

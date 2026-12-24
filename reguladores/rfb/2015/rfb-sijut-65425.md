@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65425/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65425/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65425"
-sha256_texto: "33d2e25a1a96b5be264fd896d6b0c60186abfa53b6a90454c6397eac3e3968ac"
+sha256_texto: "55998299060015ffddfc63d10327e0869b3e355e6f1ee72e2ee8817107f16a52"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 125, de 17 de junho de 2015
@@ -25,7 +25,18 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei no 9.964, de 10 de abril de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DT.  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.988.527/0001-76</p>  		</td>  		<td>  			<p>ENGEFORT-PROJETOS  			E CONSTRUCOES LTDA - EPP</p>  		</td>  		<td>  			<p>16152.720.205/2015-04</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>52.643.251/0001-98</p>  		</td>  		<td>  			<p>SOCIEDADE  			BRASILEIRA PARA PROGRESSO DA CIENCIA SBPC</p>  		</td>  		<td>  			<p>16152.720.227/2015-66</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>58.821.679/0001-60</p>  		</td>  		<td>  			<p>0  			MARKDATA INFORMATICA COMERCIO E SERVICOS LTDA. - EPP</p>  		</td>  		<td>  			<p>16152.720.223/2015-88</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>43.309.475/0001-77</p>  		</td>  		<td>  			<p>AVANTE  			ROUPAS PROFISSIONAIS LTDA - ME</p>  		</td>  		<td>  			<p>16152.720.221/2015-99</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>56.850.779/0001-99</p>  		</td>  		<td>  			<p>COMERCIAL  			DE BEBIDAS VENEZA LTDA - EPP</p>  		</td>  		<td>  			<p>16152.720.218/2015-75</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>60.809.449/0001-27</p>  		</td>  		<td>  			<p>IMAGE  			COM COMERCIO E SERV. MICROFILMAGEM LTDA - ME</p>  		</td>  		<td>  			<p>16152.720.217/2015-21</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>49.078.470/0001-67  			  			</p>  		</td>  		<td>  			<p>ESCOLA  			DE EDUCACAO INFANTIL E ENSINO FUNDAMENTAL PATOTINHA ALEGRE LTDA ME</p>  		</td>  		<td>  			<p>16152.720.213/2015-42</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>54.961.438/0001-65</p>  		</td>  		<td>  			<p>INSTITUTO  			DE BELEZA SANDRESSA LTDA - ME</p>  		</td>  		<td>  			<p>16152.720.209/2015-84</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>52.484.979/0001-14</p>  		</td>  		<td>  			<p>CARNEIRO  			RAMOS CONSULTORES LTDA - ME</p>  		</td>  		<td>  			<p>16152.720.209/2015-84</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>67.675.892/0001-00</p>  		</td>  		<td>  			<p>CARNEIRO  			RAMOS CONSULTORES LTDA - ME</p>  		</td>  		<td>  			<p>16152.720.208/2015-30</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 00.988.527/0001-76 | ENGEFORT-PROJETOS E CONSTRUCOES LTDA - EPP | 16152.720.205/2015-04 | 01/07/2015 |
+| 52.643.251/0001-98 | SOCIEDADE BRASILEIRA PARA PROGRESSO DA CIENCIA SBPC | 16152.720.227/2015-66 | 01/07/2015 |
+| 58.821.679/0001-60 | 0 MARKDATA INFORMATICA COMERCIO E SERVICOS LTDA. - EPP | 16152.720.223/2015-88 | 01/07/2015 |
+| 43.309.475/0001-77 | AVANTE ROUPAS PROFISSIONAIS LTDA - ME | 16152.720.221/2015-99 | 01/07/2015 |
+| 56.850.779/0001-99 | COMERCIAL DE BEBIDAS VENEZA LTDA - EPP | 16152.720.218/2015-75 | 01/07/2015 |
+| 60.809.449/0001-27 | IMAGE COM COMERCIO E SERV. MICROFILMAGEM LTDA - ME | 16152.720.217/2015-21 | 01/07/2015 |
+| 49.078.470/0001-67 | ESCOLA DE EDUCACAO INFANTIL E ENSINO FUNDAMENTAL PATOTINHA ALEGRE LTDA ME | 16152.720.213/2015-42 | 01/07/2015 |
+| 54.961.438/0001-65 | INSTITUTO DE BELEZA SANDRESSA LTDA - ME | 16152.720.209/2015-84 | 01/07/2015 |
+| 52.484.979/0001-14 | CARNEIRO RAMOS CONSULTORES LTDA - ME | 16152.720.209/2015-84 | 01/07/2015 |
+| 67.675.892/0001-00 | CARNEIRO RAMOS CONSULTORES LTDA - ME | 16152.720.208/2015-30 | 01/07/2015 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -107,8 +107,27 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Gustavo dos Reis Vajda</p></td><td><p>CPF: 223.519.538-51</p></td></tr><tr><td><p>Responsável técnico: Gustavo dos Reis Vajda</p></td><td><p>CPF: 223.519.538-51</p></td></tr><tr><td><p>Contador: Eduardo Coimbra Marciano</p></td><td><p>CPF: 989.458.587-68</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>111.750.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>37.250.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>149.000.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>105.045.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>35.015.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>140.060.000,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de abril de 2020 a 1º de janeiro de 2021.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Gustavo dos Reis Vajda | CPF: 223.519.538-51 |
+| Responsável técnico: Gustavo dos Reis Vajda | CPF: 223.519.538-51 |
+| Contador: Eduardo Coimbra Marciano | CPF: 989.458.587-68 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 111.750.000,00 |
+| Serviços | 37.250.000,00 |
+| Outros | 0,00 |
+| Total (1) | 149.000.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 105.045.000,00 |
+| Serviços | 35.015.000,00 |
+| Outros | 0,00 |
+| Total (2) | 140.060.000,00 |
+| Período de execução do projeto: De 1º de abril de 2020 a 1º de janeiro de 2021. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Lira Empreendimentos Ltda.</p><p>Canadian Solar Inc.</p></td><td><p>CNPJ</p><p>04.034.359/0001-30</p><p>16.968.044/0001-40</p></td><td><p>Participação</p><p>0,01 %</p><p>99,99 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Lira Empreendimentos Ltda.<br>Canadian Solar Inc. | CNPJ<br>04.034.359/0001-30<br>16.968.044/0001-40 | Participação<br>0,01 %<br>99,99 % |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49533/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49533/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49533"
-sha256_texto: "a882e10a3bc8cf0c986791557d9241e146403a4cab47eee2d0efd25ecba0d474"
+sha256_texto: "895f1bfe9a1245e42df4cb52df83e6b2d7a903382eee85b7b85f1b7f02996694"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 7, de 27 de janeiro de 2014
@@ -35,4 +35,6 @@ ANEXO ÚNICO
 
 Enquadramento de produto para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>01.618.895/0002-76</p>    </td>    <td>    <p>PINDAI (RECIPIENTE    NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 01.618.895/0002-76 | PINDAI (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | J |

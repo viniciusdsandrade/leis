@@ -23,7 +23,13 @@ O Conselho Deliberativo do Fundo de Amparo ao Trabalhador - CODEFAT, no uso das 
 
 **Art. 1º** Aprovar a distribuição dos recursos do orçamento anual do Fundo de Amparo ao Trabalhador para o exercício de 2022, alocados para a ação Qualificação Social e Profissional de Trabalhadores, entre as modalidades do Programa Brasileiro de Qualificação Social e Profissional - QUALIFICA BRASIL, conforme proposta elaborada pelo Ministério da Economia, a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>% dos recursos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Qualificação Presencial</p></td>      <td rowspan="1" colspan="1"><p>Até 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Qualificação à distância</p></td>      <td rowspan="1" colspan="1"><p>Até 50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passaporte qualificação</p></td>      <td rowspan="1" colspan="1"><p>0% (zero por cento)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Certificação profissional</p></td>      <td rowspan="1" colspan="1"><p>0% (zero por cento)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fomento a Estratégias de Empregabilidade</p></td>      <td rowspan="1" colspan="1"><p>Até 50%</p></td>     </tr>    </tbody>   </table>
+| Modalidade | % dos recursos |
+| --- | --- |
+| Qualificação Presencial | Até 100% |
+| Qualificação à distância | Até 50% |
+| Passaporte qualificação | 0% (zero por cento) |
+| Certificação profissional | 0% (zero por cento) |
+| Fomento a Estratégias de Empregabilidade | Até 50% |
 
 **§ 1º** Em caso de suplementação de recursos à ação orçamentária, aplicar-se-á, ao suplemento, a mesma proporção de que trata o caput deste artigo, de modo a preservar a distribuição percentual sobre o montante final disponível no exercício.
 

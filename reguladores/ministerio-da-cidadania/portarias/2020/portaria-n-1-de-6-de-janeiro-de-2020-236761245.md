@@ -39,4 +39,171 @@ LUANA KONZEN NUNES
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>DATA PREENCHIMENTO GESTÃO</p></td><td><p>QUANTIDADE MENSAL DE VAGAS ACEITAS</p></td></tr><tr><td><p>AL</p></td><td><p>Campestre</p></td><td><p>16/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>AL</p></td><td><p>Traipu</p></td><td><p>26/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>AM</p></td><td><p>Itapiranga</p></td><td><p>22/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>AM</p></td><td><p>Nova Olinda do Norte</p></td><td><p>30/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>AP</p></td><td><p>Oiapoque</p></td><td><p>09/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>BA</p></td><td><p>Apuarema</p></td><td><p>09/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Aratuípe</p></td><td><p>19/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Barra do Rocha</p></td><td><p>19/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>BA</p></td><td><p>Cícero Dantas</p></td><td><p>19/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>BA</p></td><td><p>Firmino Alves</p></td><td><p>27/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>BA</p></td><td><p>Ibirataia</p></td><td><p>18/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Inhambupe</p></td><td><p>12/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>BA</p></td><td><p>Itacaré</p></td><td><p>30/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>BA</p></td><td><p>Itaju do Colônia</p></td><td><p>23/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Jiquiriçá</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Luís Eduardo Magalhães</p></td><td><p>16/12/2019</p></td><td><p>200</p></td></tr><tr><td><p>BA</p></td><td><p>Piritiba</p></td><td><p>19/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>BA</p></td><td><p>Potiraguá</p></td><td><p>10/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Retirolândia</p></td><td><p>23/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Santa Inês</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Santa Rita de Cássia</p></td><td><p>19/12/2019</p></td><td><p>200</p></td></tr><tr><td><p>CE</p></td><td><p>Aiuaba</p></td><td><p>12/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>CE</p></td><td><p>Barreira</p></td><td><p>09/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>CE</p></td><td><p>Boa Viagem</p></td><td><p>10/12/2019</p></td><td><p>200</p></td></tr><tr><td><p>CE</p></td><td><p>Campos Sales</p></td><td><p>05/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>CE</p></td><td><p>Canindé</p></td><td><p>11/12/2019</p></td><td><p>400</p></td></tr><tr><td><p>CE</p></td><td><p>Granjeiro</p></td><td><p>11/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>CE</p></td><td><p>Icó</p></td><td><p>04/12/2019</p></td><td><p>600</p></td></tr><tr><td><p>CE</p></td><td><p>Madalena</p></td><td><p>11/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>CE</p></td><td><p>Missão Velha</p></td><td><p>10/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>CE</p></td><td><p>Pacoti</p></td><td><p>18/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>CE</p></td><td><p>Pindoretama</p></td><td><p>04/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>CE</p></td><td><p>Potengi</p></td><td><p>09/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>CE</p></td><td><p>Quixadá</p></td><td><p>16/12/2019</p></td><td><p>300</p></td></tr><tr><td><p>CE</p></td><td><p>Santana do Acaraú</p></td><td><p>06/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>CE</p></td><td><p>Tamboril</p></td><td><p>05/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>CE</p></td><td><p>Tarrafas</p></td><td><p>09/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>GO</p></td><td><p>Aragarças</p></td><td><p>18/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>GO</p></td><td><p>Iporá</p></td><td><p>18/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>Bacabeira</p></td><td><p>09/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>Bom Jesus das Selvas</p></td><td><p>11/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>MA</p></td><td><p>Governador Nunes Freire</p></td><td><p>12/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>MA</p></td><td><p>Graça Aranha</p></td><td><p>12/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>Itaipava do Grajaú</p></td><td><p>30/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>Nova Iorque</p></td><td><p>09/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>Primeira Cruz</p></td><td><p>12/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>Santa Quitéria do Maranhão</p></td><td><p>17/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>MA</p></td><td><p>Santa Rita</p></td><td><p>09/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>MA</p></td><td><p>São Benedito do Rio Preto</p></td><td><p>20/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>São Bento</p></td><td><p>12/12/2019</p></td><td><p>400</p></td></tr><tr><td><p>MA</p></td><td><p>São João do Soter</p></td><td><p>09/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>São Raimundo das Mangabeiras</p></td><td><p>11/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>São Vicente Ferrer</p></td><td><p>19/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>MA</p></td><td><p>Senador Alexandre Costa</p></td><td><p>24/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>Vitória do Mearim</p></td><td><p>17/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>MG</p></td><td><p>Astolfo Dutra</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Bugre</p></td><td><p>19/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>MG</p></td><td><p>Campo Azul</p></td><td><p>12/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>MG</p></td><td><p>Crisólita</p></td><td><p>23/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Felisburgo</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Itaipé</p></td><td><p>12/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Itajubá</p></td><td><p>06/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Ituiutaba</p></td><td><p>06/12/2019</p></td><td><p>700</p></td></tr><tr><td><p>MG</p></td><td><p>Iturama</p></td><td><p>06/12/2019</p></td><td><p>300</p></td></tr><tr><td><p>MG</p></td><td><p>Jaíba</p></td><td><p>06/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>MG</p></td><td><p>Lagoa dos Patos</p></td><td><p>11/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>MG</p></td><td><p>Machacalis</p></td><td><p>03/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Pintópolis</p></td><td><p>06/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Ponto Chique</p></td><td><p>19/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>MG</p></td><td><p>São Sebastião do Maranhão</p></td><td><p>09/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>PA</p></td><td><p>Aveiro</p></td><td><p>18/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PA</p></td><td><p>Bujaru</p></td><td><p>05/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>PA</p></td><td><p>Curuçá</p></td><td><p>30/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>PA</p></td><td><p>Itupiranga</p></td><td><p>03/12/2019</p></td><td><p>600</p></td></tr><tr><td><p>PA</p></td><td><p>Jacundá</p></td><td><p>05/12/2019</p></td><td><p>200</p></td></tr><tr><td><p>PA</p></td><td><p>Nova Timboteua</p></td><td><p>05/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PA</p></td><td><p>Portel</p></td><td><p>06/12/2019</p></td><td><p>400</p></td></tr><tr><td><p>PA</p></td><td><p>Rio Maria</p></td><td><p>20/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PA</p></td><td><p>Santa Maria do Pará</p></td><td><p>11/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>PA</p></td><td><p>São Geraldo do Araguaia</p></td><td><p>24/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PA</p></td><td><p>Vigia</p></td><td><p>26/12/2019</p></td><td><p>300</p></td></tr><tr><td><p>PB</p></td><td><p>Água Branca</p></td><td><p>04/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>Belém do Brejo do Cruz</p></td><td><p>04/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>Bom Sucesso</p></td><td><p>09/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>PB</p></td><td><p>Borborema</p></td><td><p>06/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>Caturité</p></td><td><p>20/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>Cuité de Mamanguape</p></td><td><p>16/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>Damião</p></td><td><p>09/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>PB</p></td><td><p>Diamante</p></td><td><p>20/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>Fagundes</p></td><td><p>16/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>Itatuba</p></td><td><p>26/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>Logradouro</p></td><td><p>19/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>PB</p></td><td><p>Mãe d'Água</p></td><td><p>10/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>PB</p></td><td><p>Monte Horebe</p></td><td><p>12/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>PB</p></td><td><p>Pedra Branca</p></td><td><p>05/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>PB</p></td><td><p>Pirpirituba</p></td><td><p>31/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>Princesa Isabel</p></td><td><p>16/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>PB</p></td><td><p>Riachão</p></td><td><p>11/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>PB</p></td><td><p>Riachão do Poço</p></td><td><p>05/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>São João do Rio do Peixe</p></td><td><p>18/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>Tavares</p></td><td><p>18/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PE</p></td><td><p>Brejão</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PE</p></td><td><p>Capoeiras</p></td><td><p>04/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PE</p></td><td><p>Catende</p></td><td><p>17/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>PE</p></td><td><p>Condado</p></td><td><p>17/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>PE</p></td><td><p>Ibimirim</p></td><td><p>05/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>PE</p></td><td><p>Ibirajuba</p></td><td><p>03/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PE</p></td><td><p>Jucati</p></td><td><p>04/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PE</p></td><td><p>Jupi</p></td><td><p>27/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PE</p></td><td><p>Lagoa do Itaenga</p></td><td><p>04/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>PE</p></td><td><p>Machados</p></td><td><p>04/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PE</p></td><td><p>Ouricuri</p></td><td><p>04/12/2019</p></td><td><p>200</p></td></tr><tr><td><p>PE</p></td><td><p>Riacho das Almas</p></td><td><p>30/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PE</p></td><td><p>Saloá</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PE</p></td><td><p>São José do Egito</p></td><td><p>23/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>PE</p></td><td><p>Sertânia</p></td><td><p>04/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>PE</p></td><td><p>Tacaratu</p></td><td><p>04/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>PE</p></td><td><p>Vitória de Santo Antão</p></td><td><p>16/12/2019</p></td><td><p>500</p></td></tr><tr><td><p>PI</p></td><td><p>Amarante</p></td><td><p>31/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Angical do Piauí</p></td><td><p>31/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Boa Hora</p></td><td><p>11/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Bom Princípio do Piauí</p></td><td><p>12/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Brejo do Piauí</p></td><td><p>11/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Cajueiro da Praia</p></td><td><p>24/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Caldeirão Grande do Piauí</p></td><td><p>12/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Caraúbas do Piauí</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Caridade do Piauí</p></td><td><p>23/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Caxingó</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Dom Expedito Lopes</p></td><td><p>04/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Dom Inocêncio</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Fartura do Piauí</p></td><td><p>31/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Juazeiro do Piauí</p></td><td><p>11/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>PI</p></td><td><p>Luzilândia</p></td><td><p>20/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>PI</p></td><td><p>Manoel Emídio</p></td><td><p>04/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>PI</p></td><td><p>Miguel Alves</p></td><td><p>12/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>PI</p></td><td><p>Nossa Senhora de Nazaré</p></td><td><p>17/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>PI</p></td><td><p>Paquetá</p></td><td><p>20/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>PI</p></td><td><p>Passagem Franca do Piauí</p></td><td><p>04/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Patos do Piauí</p></td><td><p>15/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>PI</p></td><td><p>Santa Rosa do Piauí</p></td><td><p>09/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>Simões</p></td><td><p>13/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>RJ</p></td><td><p>Engenheiro Paulo de Frontin</p></td><td><p>04/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>RN</p></td><td><p>Açu</p></td><td><p>20/12/2019</p></td><td><p>200</p></td></tr><tr><td><p>RN</p></td><td><p>Antônio Martins</p></td><td><p>27/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>RN</p></td><td><p>Arês</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>RN</p></td><td><p>Baía Formosa</p></td><td><p>26/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>RN</p></td><td><p>Ceará-Mirim</p></td><td><p>06/12/2019</p></td><td><p>600</p></td></tr><tr><td><p>RN</p></td><td><p>Coronel João Pessoa</p></td><td><p>17/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>RN</p></td><td><p>Frutuoso Gomes</p></td><td><p>31/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>RN</p></td><td><p>Jundiá</p></td><td><p>27/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>RN</p></td><td><p>Messias Targino</p></td><td><p>20/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>RN</p></td><td><p>Patu</p></td><td><p>27/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>RN</p></td><td><p>Poço Branco</p></td><td><p>27/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>RN</p></td><td><p>Presidente Juscelino</p></td><td><p>10/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>RN</p></td><td><p>São Bento do Norte</p></td><td><p>30/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>RN</p></td><td><p>Venha-Ver</p></td><td><p>13/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>SE</p></td><td><p>Areia Branca</p></td><td><p>26/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>SE</p></td><td><p>Canindé de São Francisco</p></td><td><p>16/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>SE</p></td><td><p>Cedro de São João</p></td><td><p>23/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>SE</p></td><td><p>Gracho Cardoso</p></td><td><p>04/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>SE</p></td><td><p>Itabi</p></td><td><p>04/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>SE</p></td><td><p>Macambira</p></td><td><p>10/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>SE</p></td><td><p>Santa Rosa de Lima</p></td><td><p>04/12/2019</p></td><td><p>50</p></td></tr><tr><td><p>SE</p></td><td><p>Umbaúba</p></td><td><p>17/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>SP</p></td><td><p>Jacupiranga</p></td><td><p>03/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>TO</p></td><td><p>Araguacema</p></td><td><p>16/12/2019</p></td><td><p>50</p></td></tr></table>
+| UF | MUNICÍPIO | DATA PREENCHIMENTO GESTÃO | QUANTIDADE MENSAL DE VAGAS ACEITAS |
+| --- | --- | --- | --- |
+| AL | Campestre | 16/12/2019 | 100 |
+| AL | Traipu | 26/12/2019 | 150 |
+| AM | Itapiranga | 22/12/2019 | 100 |
+| AM | Nova Olinda do Norte | 30/12/2019 | 150 |
+| AP | Oiapoque | 09/12/2019 | 150 |
+| BA | Apuarema | 09/12/2019 | 100 |
+| BA | Aratuípe | 19/12/2019 | 100 |
+| BA | Barra do Rocha | 19/12/2019 | 50 |
+| BA | Cícero Dantas | 19/12/2019 | 150 |
+| BA | Firmino Alves | 27/12/2019 | 50 |
+| BA | Ibirataia | 18/12/2019 | 100 |
+| BA | Inhambupe | 12/12/2019 | 150 |
+| BA | Itacaré | 30/12/2019 | 150 |
+| BA | Itaju do Colônia | 23/12/2019 | 100 |
+| BA | Jiquiriçá | 17/12/2019 | 100 |
+| BA | Luís Eduardo Magalhães | 16/12/2019 | 200 |
+| BA | Piritiba | 19/12/2019 | 150 |
+| BA | Potiraguá | 10/12/2019 | 100 |
+| BA | Retirolândia | 23/12/2019 | 100 |
+| BA | Santa Inês | 17/12/2019 | 100 |
+| BA | Santa Rita de Cássia | 19/12/2019 | 200 |
+| CE | Aiuaba | 12/12/2019 | 100 |
+| CE | Barreira | 09/12/2019 | 100 |
+| CE | Boa Viagem | 10/12/2019 | 200 |
+| CE | Campos Sales | 05/12/2019 | 150 |
+| CE | Canindé | 11/12/2019 | 400 |
+| CE | Granjeiro | 11/12/2019 | 100 |
+| CE | Icó | 04/12/2019 | 600 |
+| CE | Madalena | 11/12/2019 | 100 |
+| CE | Missão Velha | 10/12/2019 | 150 |
+| CE | Pacoti | 18/12/2019 | 100 |
+| CE | Pindoretama | 04/12/2019 | 100 |
+| CE | Potengi | 09/12/2019 | 100 |
+| CE | Quixadá | 16/12/2019 | 300 |
+| CE | Santana do Acaraú | 06/12/2019 | 150 |
+| CE | Tamboril | 05/12/2019 | 100 |
+| CE | Tarrafas | 09/12/2019 | 100 |
+| GO | Aragarças | 18/12/2019 | 100 |
+| GO | Iporá | 18/12/2019 | 100 |
+| MA | Bacabeira | 09/12/2019 | 100 |
+| MA | Bom Jesus das Selvas | 11/12/2019 | 150 |
+| MA | Governador Nunes Freire | 12/12/2019 | 150 |
+| MA | Graça Aranha | 12/12/2019 | 100 |
+| MA | Itaipava do Grajaú | 30/12/2019 | 100 |
+| MA | Nova Iorque | 09/12/2019 | 100 |
+| MA | Primeira Cruz | 12/12/2019 | 100 |
+| MA | Santa Quitéria do Maranhão | 17/12/2019 | 150 |
+| MA | Santa Rita | 09/12/2019 | 150 |
+| MA | São Benedito do Rio Preto | 20/12/2019 | 100 |
+| MA | São Bento | 12/12/2019 | 400 |
+| MA | São João do Soter | 09/12/2019 | 100 |
+| MA | São Raimundo das Mangabeiras | 11/12/2019 | 100 |
+| MA | São Vicente Ferrer | 19/12/2019 | 150 |
+| MA | Senador Alexandre Costa | 24/12/2019 | 100 |
+| MA | Vitória do Mearim | 17/12/2019 | 150 |
+| MG | Astolfo Dutra | 17/12/2019 | 100 |
+| MG | Bugre | 19/12/2019 | 50 |
+| MG | Campo Azul | 12/12/2019 | 50 |
+| MG | Crisólita | 23/12/2019 | 100 |
+| MG | Felisburgo | 17/12/2019 | 100 |
+| MG | Itaipé | 12/12/2019 | 100 |
+| MG | Itajubá | 06/12/2019 | 100 |
+| MG | Ituiutaba | 06/12/2019 | 700 |
+| MG | Iturama | 06/12/2019 | 300 |
+| MG | Jaíba | 06/12/2019 | 150 |
+| MG | Lagoa dos Patos | 11/12/2019 | 50 |
+| MG | Machacalis | 03/12/2019 | 100 |
+| MG | Pintópolis | 06/12/2019 | 100 |
+| MG | Ponto Chique | 19/12/2019 | 50 |
+| MG | São Sebastião do Maranhão | 09/12/2019 | 50 |
+| PA | Aveiro | 18/12/2019 | 100 |
+| PA | Bujaru | 05/12/2019 | 150 |
+| PA | Curuçá | 30/12/2019 | 150 |
+| PA | Itupiranga | 03/12/2019 | 600 |
+| PA | Jacundá | 05/12/2019 | 200 |
+| PA | Nova Timboteua | 05/12/2019 | 100 |
+| PA | Portel | 06/12/2019 | 400 |
+| PA | Rio Maria | 20/12/2019 | 100 |
+| PA | Santa Maria do Pará | 11/12/2019 | 150 |
+| PA | São Geraldo do Araguaia | 24/12/2019 | 100 |
+| PA | Vigia | 26/12/2019 | 300 |
+| PB | Água Branca | 04/12/2019 | 100 |
+| PB | Belém do Brejo do Cruz | 04/12/2019 | 100 |
+| PB | Bom Sucesso | 09/12/2019 | 50 |
+| PB | Borborema | 06/12/2019 | 100 |
+| PB | Caturité | 20/12/2019 | 100 |
+| PB | Cuité de Mamanguape | 16/12/2019 | 100 |
+| PB | Damião | 09/12/2019 | 50 |
+| PB | Diamante | 20/12/2019 | 100 |
+| PB | Fagundes | 16/12/2019 | 100 |
+| PB | Itatuba | 26/12/2019 | 100 |
+| PB | Logradouro | 19/12/2019 | 50 |
+| PB | Mãe d'Água | 10/12/2019 | 50 |
+| PB | Monte Horebe | 12/12/2019 | 50 |
+| PB | Pedra Branca | 05/12/2019 | 50 |
+| PB | Pirpirituba | 31/12/2019 | 100 |
+| PB | Princesa Isabel | 16/12/2019 | 150 |
+| PB | Riachão | 11/12/2019 | 50 |
+| PB | Riachão do Poço | 05/12/2019 | 100 |
+| PB | São João do Rio do Peixe | 18/12/2019 | 100 |
+| PB | Tavares | 18/12/2019 | 100 |
+| PE | Brejão | 17/12/2019 | 100 |
+| PE | Capoeiras | 04/12/2019 | 100 |
+| PE | Catende | 17/12/2019 | 150 |
+| PE | Condado | 17/12/2019 | 150 |
+| PE | Ibimirim | 05/12/2019 | 150 |
+| PE | Ibirajuba | 03/12/2019 | 100 |
+| PE | Jucati | 04/12/2019 | 100 |
+| PE | Jupi | 27/12/2019 | 100 |
+| PE | Lagoa do Itaenga | 04/12/2019 | 150 |
+| PE | Machados | 04/12/2019 | 100 |
+| PE | Ouricuri | 04/12/2019 | 200 |
+| PE | Riacho das Almas | 30/12/2019 | 100 |
+| PE | Saloá | 17/12/2019 | 100 |
+| PE | São José do Egito | 23/12/2019 | 150 |
+| PE | Sertânia | 04/12/2019 | 150 |
+| PE | Tacaratu | 04/12/2019 | 150 |
+| PE | Vitória de Santo Antão | 16/12/2019 | 500 |
+| PI | Amarante | 31/12/2019 | 100 |
+| PI | Angical do Piauí | 31/12/2019 | 100 |
+| PI | Boa Hora | 11/12/2019 | 100 |
+| PI | Bom Princípio do Piauí | 12/12/2019 | 100 |
+| PI | Brejo do Piauí | 11/12/2019 | 100 |
+| PI | Cajueiro da Praia | 24/12/2019 | 100 |
+| PI | Caldeirão Grande do Piauí | 12/12/2019 | 100 |
+| PI | Caraúbas do Piauí | 17/12/2019 | 100 |
+| PI | Caridade do Piauí | 23/12/2019 | 100 |
+| PI | Caxingó | 17/12/2019 | 100 |
+| PI | Dom Expedito Lopes | 04/12/2019 | 100 |
+| PI | Dom Inocêncio | 17/12/2019 | 100 |
+| PI | Fartura do Piauí | 31/12/2019 | 100 |
+| PI | Juazeiro do Piauí | 11/12/2019 | 50 |
+| PI | Luzilândia | 20/12/2019 | 150 |
+| PI | Manoel Emídio | 04/12/2019 | 50 |
+| PI | Miguel Alves | 12/12/2019 | 150 |
+| PI | Nossa Senhora de Nazaré | 17/12/2019 | 50 |
+| PI | Paquetá | 20/12/2019 | 50 |
+| PI | Passagem Franca do Piauí | 04/12/2019 | 100 |
+| PI | Patos do Piauí | 15/12/2019 | 50 |
+| PI | Santa Rosa do Piauí | 09/12/2019 | 100 |
+| PI | Simões | 13/12/2019 | 100 |
+| RJ | Engenheiro Paulo de Frontin | 04/12/2019 | 100 |
+| RN | Açu | 20/12/2019 | 200 |
+| RN | Antônio Martins | 27/12/2019 | 100 |
+| RN | Arês | 17/12/2019 | 100 |
+| RN | Baía Formosa | 26/12/2019 | 100 |
+| RN | Ceará-Mirim | 06/12/2019 | 600 |
+| RN | Coronel João Pessoa | 17/12/2019 | 50 |
+| RN | Frutuoso Gomes | 31/12/2019 | 50 |
+| RN | Jundiá | 27/12/2019 | 50 |
+| RN | Messias Targino | 20/12/2019 | 100 |
+| RN | Patu | 27/12/2019 | 100 |
+| RN | Poço Branco | 27/12/2019 | 100 |
+| RN | Presidente Juscelino | 10/12/2019 | 100 |
+| RN | São Bento do Norte | 30/12/2019 | 50 |
+| RN | Venha-Ver | 13/12/2019 | 50 |
+| SE | Areia Branca | 26/12/2019 | 100 |
+| SE | Canindé de São Francisco | 16/12/2019 | 150 |
+| SE | Cedro de São João | 23/12/2019 | 50 |
+| SE | Gracho Cardoso | 04/12/2019 | 100 |
+| SE | Itabi | 04/12/2019 | 50 |
+| SE | Macambira | 10/12/2019 | 100 |
+| SE | Santa Rosa de Lima | 04/12/2019 | 50 |
+| SE | Umbaúba | 17/12/2019 | 150 |
+| SP | Jacupiranga | 03/12/2019 | 100 |
+| TO | Araguacema | 16/12/2019 | 50 |

@@ -25,7 +25,11 @@ O CONSELHO FEDERAL DE BIOMEDICINA - CFBM, no uso de suas atribuições que lhe c
 
 CONSELHO REGIONAL DE BIOMEDICINA 6ª REGIÃO, ORÇAMENTO PROGRAMA - EXERCÍCIO 2020:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>RECEITA</p></td><td rowspan="1" colspan="1"><p>DESPESA</p></td></tr><tr><td rowspan="1" colspan="1"><p>Receitas e Despesas Correntes</p></td><td rowspan="1" colspan="1"><p>1.979.400,00</p></td><td rowspan="1" colspan="1"><p>1.859.400,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Receitas e Despesas de Capital</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>120.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Total</p></td><td rowspan="1" colspan="1"><p>1.979.400,00</p></td><td rowspan="1" colspan="1"><p>1.979.400,00</p></td></tr></table>
+|  | RECEITA | DESPESA |
+| --- | --- | --- |
+| Receitas e Despesas Correntes | 1.979.400,00 | 1.859.400,00 |
+| Receitas e Despesas de Capital |  | 120.000,00 |
+| Total | 1.979.400,00 | 1.979.400,00 |
 
 SILVIO JOSÉ CECCHI
 

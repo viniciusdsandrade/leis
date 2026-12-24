@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72297/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72297/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72297"
-sha256_texto: "5e508d0110f456481121a1e5e592897058293ac9ccb090abd3d768a5f3a26499"
+sha256_texto: "7de320ff030c6194bdfd517fbac31f02d2da01229bfdb44ff16209a9708b5cd2"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 10, de 15 de março de 2016
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE MANAUS/A
 
 **Art. 1º** - Com fundamento nos §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, ficam inscritos no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, os peticionários abaixo identificados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			   			</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Lucas  			Ferreira Tome   			</p>  		</td>  		<td>  			<p>985.687.602-87</p>  		</td>  		<td>  			<p> 12266.720.348/2016-51</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| Lucas Ferreira Tome | 985.687.602-87 | 12266.720.348/2016-51 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

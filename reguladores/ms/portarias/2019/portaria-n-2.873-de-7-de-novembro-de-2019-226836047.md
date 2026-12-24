@@ -57,4 +57,7 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CENTRO ESPECIALIZADO EM REABILITAÇÃO
 
-<table><tr></tr><tr><td><p><strong>UF</strong></p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA OR<strong>ÇAMENTÁRIO</strong></p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PB</p></td><td><p>CATOLE DO ROCHA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE CATOLE DO ROCHA</p></td><td><p>12784607000119002</p></td><td><p>1.399.979,00</p></td><td><p>0004</p></td><td><p>10302201585350001</p></td></tr><tr><td></td><td></td><td><p>TOTAL</p></td><td><p>1 PROPOSTA(S)</p></td><td><p>1.399.979,00</p></td><td></td><td></td></tr></table>
+| **UF** | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA OR**ÇAMENTÁRIO** | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| PB | CATOLE DO ROCHA | FUNDO MUNICIPAL DE SAUDE DE CATOLE DO ROCHA | 12784607000119002 | 1.399.979,00 | 0004 | 10302201585350001 |
+|  |  | TOTAL | 1 PROPOSTA(S) | 1.399.979,00 |  |  |

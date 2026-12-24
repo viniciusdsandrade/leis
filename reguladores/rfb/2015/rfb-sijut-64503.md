@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64503/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64503/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64503"
-sha256_texto: "9ea7cc4c95f3bd5913c40902714dcff65ea53ce978e6e69249becdadcd57e728"
+sha256_texto: "53b9b3e487470f3a9ed8416e0784623d4b4a357215edb6a23d816a76b52593ff"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/NIU nº 38, de 25 de maio de 2015
@@ -25,23 +25,91 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVA IGUAÇU, no uso das atribuiçõe
 
 **Art. 1º** - Considerar definitivamente inabilitados os candidatos abaixo listados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Área</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>AHMAD  			SALAH ALI</p>  		</td>  		<td>  			<p>338.970.548-17</p>  		</td>  		<td>  			<p>Têxtil</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALEXANDRE  			PINTO RIBEIRO</p>  		</td>  		<td>  			<p>547.985.237-04</p>  		</td>  		<td>  			<p>Têxtil</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRUNO  			GONCALVES DE ARAUJO</p>  		</td>  		<td>  			<p>095.695.267-42</p>  		</td>  		<td>  			<p>Eletrônica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLOS  			ALFREDO ORFAO MARTINS</p>  		</td>  		<td>  			<p>997.338.977-87</p>  		</td>  		<td>  			<p>Mecânica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLOS  			HENRIQUE ARAUJO NORTE</p>  		</td>  		<td>  			<p>012.514.007-01</p>  		</td>  		<td>  			<p>Mecânica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLOS  			RUBEM PEREIRA ANDRADE</p>  		</td>  		<td>  			<p>308.768.007-97</p>  		</td>  		<td>  			<p>Eletrônica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDUARDO  			PAES BARRETO</p>  		</td>  		<td>  			<p>100.101.027-28</p>  		</td>  		<td>  			<p>Eletrônica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FABIO  			CAMPOS FATALLA</p>  		</td>  		<td>  			<p>069.947.618-60</p>  		</td>  		<td>  			<p>Têxtil</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FABIO  			RODRIGUES PERALI</p>  		</td>  		<td>  			<p>018.494.297-74</p>  		</td>  		<td>  			<p>Gemologia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GUILHERME  			VENANCIO DE OLIVEIRA</p>  		</td>  		<td>  			<p>316.371.778-01</p>  		</td>  		<td>  			<p>Têxtil</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOAQUIM  			DA SILVA PEREIRA</p>  		</td>  		<td>  			<p>032.936.888-53</p>  		</td>  		<td>  			<p>Química</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSE  			RICARDO GUEDES FREI</p>  		</td>  		<td>  			<p>733.504.278-04</p>  		</td>  		<td>  			<p>Eletrônica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JULIANA  			ESPIRITO SANTO N. CHUERI</p>  		</td>  		<td>  			<p>103.636.177-28</p>  		</td>  		<td>  			<p>Mecânica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LILIANE  			FERRAZ DE CARVALHO</p>  		</td>  		<td>  			<p>088.409.687-41</p>  		</td>  		<td>  			<p>Mecânica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LIZANDER  			AUGUSTO DA COSTA LOPES</p>  		</td>  		<td>  			<p>950.730.947-00</p>  		</td>  		<td>  			<p>Têxtil</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUIZ  			CARLOS CYRICO</p>  		</td>  		<td>  			<p>266.934.297-34</p>  		</td>  		<td>  			<p>Eletrônica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCIA  			FREIRE DA SILVA</p>  		</td>  		<td>  			<p>010.772.507-03</p>  		</td>  		<td>  			<p>Petróleo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARIA  			CECY PEREIRA RODRIGUES</p>  		</td>  		<td>  			<p>802.799.027-00</p>  		</td>  		<td>  			<p>Têxtil</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NILTON  			PEDRO ELIAS RODRIGUES</p>  		</td>  		<td>  			<p>230.930.567-72</p>  		</td>  		<td>  			<p>Mecânica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAFAEL  			DA SILVA ARAUJO</p>  		</td>  		<td>  			<p>078.943.367-26</p>  		</td>  		<td>  			<p>Têxtil</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAFAEL  			DE ALMEIDA VASCONCELOS</p>  		</td>  		<td>  			<p>114.019.357-02</p>  		</td>  		<td>  			<p>Petróleo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>REINALDO  			FERREIRA DOS SANTOS</p>  		</td>  		<td>  			<p>091.012.037-46</p>  		</td>  		<td>  			<p>Eletrônica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THIAGO  			MOREIRA ROZA</p>  		</td>  		<td>  			<p>703.058.701-49</p>  		</td>  		<td>  			<p>Gemologia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VANIA  			FERREIRA DINIZ</p>  		</td>  		<td>  			<p>739.050.897-34</p>  		</td>  		<td>  			<p>Química</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WILSON  			JOSE SIQUEIRA</p>  		</td>  		<td>  			<p>900.201.387-68</p>  		</td>  		<td>  			<p>Eletrônica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WILTON  			DOS SANTOS DE FREITAS</p>  		</td>  		<td>  			<p>007.898.747-41</p>  		</td>  		<td>  			<p>Eletrônica</p>  		</td>  	</tr>  </table>
+| Candidato | CPF | Área |
+| --- | --- | --- |
+| AHMAD SALAH ALI | 338.970.548-17 | Têxtil |
+| ALEXANDRE PINTO RIBEIRO | 547.985.237-04 | Têxtil |
+| BRUNO GONCALVES DE ARAUJO | 095.695.267-42 | Eletrônica |
+| CARLOS ALFREDO ORFAO MARTINS | 997.338.977-87 | Mecânica |
+| CARLOS HENRIQUE ARAUJO NORTE | 012.514.007-01 | Mecânica |
+| CARLOS RUBEM PEREIRA ANDRADE | 308.768.007-97 | Eletrônica |
+| EDUARDO PAES BARRETO | 100.101.027-28 | Eletrônica |
+| FABIO CAMPOS FATALLA | 069.947.618-60 | Têxtil |
+| FABIO RODRIGUES PERALI | 018.494.297-74 | Gemologia |
+| GUILHERME VENANCIO DE OLIVEIRA | 316.371.778-01 | Têxtil |
+| JOAQUIM DA SILVA PEREIRA | 032.936.888-53 | Química |
+| JOSE RICARDO GUEDES FREI | 733.504.278-04 | Eletrônica |
+| JULIANA ESPIRITO SANTO N. CHUERI | 103.636.177-28 | Mecânica |
+| LILIANE FERRAZ DE CARVALHO | 088.409.687-41 | Mecânica |
+| LIZANDER AUGUSTO DA COSTA LOPES | 950.730.947-00 | Têxtil |
+| LUIZ CARLOS CYRICO | 266.934.297-34 | Eletrônica |
+| MARCIA FREIRE DA SILVA | 010.772.507-03 | Petróleo |
+| MARIA CECY PEREIRA RODRIGUES | 802.799.027-00 | Têxtil |
+| NILTON PEDRO ELIAS RODRIGUES | 230.930.567-72 | Mecânica |
+| RAFAEL DA SILVA ARAUJO | 078.943.367-26 | Têxtil |
+| RAFAEL DE ALMEIDA VASCONCELOS | 114.019.357-02 | Petróleo |
+| REINALDO FERREIRA DOS SANTOS | 091.012.037-46 | Eletrônica |
+| THIAGO MOREIRA ROZA | 703.058.701-49 | Gemologia |
+| VANIA FERREIRA DINIZ | 739.050.897-34 | Química |
+| WILSON JOSE SIQUEIRA | 900.201.387-68 | Eletrônica |
+| WILTON DOS SANTOS DE FREITAS | 007.898.747-41 | Eletrônica |
 
 **Art. 2º** - Divulgar o resultado final do processo seletivo de credenciamento e seleção de peritos:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="5">  			<p>ÁREA:  			ELETRÔNICA (04 VAGAS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Situação</p>  		</td>  		<td>  			<p>Classificação</p>  		</td>  		<td>  			<p>Pontuação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CELSO  			EDUARDO CASSIMIRO DE ARAUJO</p>  		</td>  		<td>  			<p>554.971.798-00</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>2º</p>  		</td>  		<td>  			<p>6,00*</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDSON  			ANTONIO DE OLIVEIRA</p>  		</td>  		<td>  			<p>226.519.694-00</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>Excedente</p>  		</td>  		<td>  			<p>6,00*</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSE  			ADEMAR DE FIGUEIREDO MAIA</p>  		</td>  		<td>  			<p>814.511.807-72</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>4º</p>  		</td>  		<td>  			<p>6,00*</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VALDIR  			AGUEDA LOPES FILHO</p>  		</td>  		<td>  			<p>331.871.187-04</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>1°</p>  		</td>  		<td>  			<p>11,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WILSON  			DE SANTIS JUNIOR</p>  		</td>  		<td>  			<p>266.083.087-87</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>3°</p>  		</td>  		<td>  			<p>6,00*</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="5">ÁREA: ELETRÔNICA (04 VAGAS)</td></tr>
+<tr><td>Candidato</td><td>CPF</td><td>Situação</td><td>Classificação</td><td>Pontuação</td></tr>
+<tr><td>CELSO EDUARDO CASSIMIRO DE ARAUJO</td><td>554.971.798-00</td><td>HABILITADO</td><td>2º</td><td>6,00*</td></tr>
+<tr><td>EDSON ANTONIO DE OLIVEIRA</td><td>226.519.694-00</td><td>HABILITADO</td><td>Excedente</td><td>6,00*</td></tr>
+<tr><td>JOSE ADEMAR DE FIGUEIREDO MAIA</td><td>814.511.807-72</td><td>HABILITADO</td><td>4º</td><td>6,00*</td></tr>
+<tr><td>VALDIR AGUEDA LOPES FILHO</td><td>331.871.187-04</td><td>HABILITADO</td><td>1°</td><td>11,00</td></tr>
+<tr><td>WILSON DE SANTIS JUNIOR</td><td>266.083.087-87</td><td>HABILITADO</td><td>3°</td><td>6,00*</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="5">  			<p>ÁREA:  			GEMOLOGIA (02 VAGAS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Situação</p>  		</td>  		<td>  			<p>Classificação</p>  		</td>  		<td>  			<p>Pontuação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLOS  			ALFREDO BECKER AMARAL</p>  		</td>  		<td>  			<p>002.083.700-30</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>2º</p>  		</td>  		<td>  			<p>6,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDUARDO  			GOMES DOS SANTOS</p>  		</td>  		<td>  			<p>537.671.367-91</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>1°</p>  		</td>  		<td>  			<p>7,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAFAEL  			PEREIRA DUARTE</p>  		</td>  		<td>  			<p>106.245.867-23</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>Excedente</p>  		</td>  		<td>  			<p>3,33</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="5">ÁREA: GEMOLOGIA (02 VAGAS)</td></tr>
+<tr><td>Candidato</td><td>CPF</td><td>Situação</td><td>Classificação</td><td>Pontuação</td></tr>
+<tr><td>CARLOS ALFREDO BECKER AMARAL</td><td>002.083.700-30</td><td>HABILITADO</td><td>2º</td><td>6,00</td></tr>
+<tr><td>EDUARDO GOMES DOS SANTOS</td><td>537.671.367-91</td><td>HABILITADO</td><td>1°</td><td>7,00</td></tr>
+<tr><td>RAFAEL PEREIRA DUARTE</td><td>106.245.867-23</td><td>HABILITADO</td><td>Excedente</td><td>3,33</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="5">  			<p>ÁREA:  			INFORMÁTICA (02 VAGAS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Situação</p>  		</td>  		<td>  			<p>Classificação</p>  		</td>  		<td>  			<p>Pontuação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DANIEL  			AFONSO F. DE ARAUJO ALVARO</p>  		</td>  		<td>  			<p>123.950.497-78</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>1º</p>  		</td>  		<td>  			<p>2,70</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="5">ÁREA: INFORMÁTICA (02 VAGAS)</td></tr>
+<tr><td>Candidato</td><td>CPF</td><td>Situação</td><td>Classificação</td><td>Pontuação</td></tr>
+<tr><td>DANIEL AFONSO F. DE ARAUJO ALVARO</td><td>123.950.497-78</td><td>HABILITADO</td><td>1º</td><td>2,70</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="5">  			<p>ÁREA:  			MECÂNICA (05 VAGAS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Situação</p>  		</td>  		<td>  			<p>Classificação</p>  		</td>  		<td>  			<p>Pontuação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALVARO  			ANTONIO DE FREITAS BRANDAO ELY</p>  		</td>  		<td>  			<p>543.622.457-15</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>3°</p>  		</td>  		<td>  			<p>11,00*</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ELCINO  			DEL PENHO JUNIOR</p>  		</td>  		<td>  			<p>262.159.426-34</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>1°</p>  		</td>  		<td>  			<p>12,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JUVENAL  			DE CARVALHO SAMPAIO</p>  		</td>  		<td>  			<p>387.379.737-20</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>2°</p>  		</td>  		<td>  			<p>11,00*</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RONALDO  			FERREIRA BOECKER</p>  		</td>  		<td>  			<p>130.306.207-00</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>4°</p>  		</td>  		<td>  			<p>9,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VALTER  			CHAVES LOPES</p>  		</td>  		<td>  			<p>313.382.167-91</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>5º</p>  		</td>  		<td>  			<p>6,00</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="5">ÁREA: MECÂNICA (05 VAGAS)</td></tr>
+<tr><td>Candidato</td><td>CPF</td><td>Situação</td><td>Classificação</td><td>Pontuação</td></tr>
+<tr><td>ALVARO ANTONIO DE FREITAS BRANDAO ELY</td><td>543.622.457-15</td><td>HABILITADO</td><td>3°</td><td>11,00*</td></tr>
+<tr><td>ELCINO DEL PENHO JUNIOR</td><td>262.159.426-34</td><td>HABILITADO</td><td>1°</td><td>12,00</td></tr>
+<tr><td>JUVENAL DE CARVALHO SAMPAIO</td><td>387.379.737-20</td><td>HABILITADO</td><td>2°</td><td>11,00*</td></tr>
+<tr><td>RONALDO FERREIRA BOECKER</td><td>130.306.207-00</td><td>HABILITADO</td><td>4°</td><td>9,00</td></tr>
+<tr><td>VALTER CHAVES LOPES</td><td>313.382.167-91</td><td>HABILITADO</td><td>5º</td><td>6,00</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="5">  			<p>ÁREA:  			PETRÓLEO (02 VAGAS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Situação</p>  		</td>  		<td>  			<p>Classificação</p>  		</td>  		<td>  			<p>Pontuação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSE  			MOUTINHO MOREIRA DA SILVA</p>  		</td>  		<td>  			<p>802.237.028-20</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>1º</p>  		</td>  		<td>  			<p>6,00</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="5">ÁREA: PETRÓLEO (02 VAGAS)</td></tr>
+<tr><td>Candidato</td><td>CPF</td><td>Situação</td><td>Classificação</td><td>Pontuação</td></tr>
+<tr><td>JOSE MOUTINHO MOREIRA DA SILVA</td><td>802.237.028-20</td><td>HABILITADO</td><td>1º</td><td>6,00</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="5">  			<p>ÁREA:  			QUÍMICA (02 VAGAS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Situação</p>  		</td>  		<td>  			<p>Classificação</p>  		</td>  		<td>  			<p>Pontuação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSE  			CARLOS SPERANDEO</p>  		</td>  		<td>  			<p>184.883.079-34</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>2°</p>  		</td>  		<td>  			<p>7,00*</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUIZ  			AURELIO ALONSO</p>  		</td>  		<td>  			<p>371.335.868-00</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>1°</p>  		</td>  		<td>  			<p>8,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCUS  			VINICIUS CAVALCANTE COELHO</p>  		</td>  		<td>  			<p>009.393.627-32</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>Excedente</p>  		</td>  		<td>  			<p>7,00*</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="5">ÁREA: QUÍMICA (02 VAGAS)</td></tr>
+<tr><td>Candidato</td><td>CPF</td><td>Situação</td><td>Classificação</td><td>Pontuação</td></tr>
+<tr><td>JOSE CARLOS SPERANDEO</td><td>184.883.079-34</td><td>HABILITADO</td><td>2°</td><td>7,00*</td></tr>
+<tr><td>LUIZ AURELIO ALONSO</td><td>371.335.868-00</td><td>HABILITADO</td><td>1°</td><td>8,00</td></tr>
+<tr><td>MARCUS VINICIUS CAVALCANTE COELHO</td><td>009.393.627-32</td><td>HABILITADO</td><td>Excedente</td><td>7,00*</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="5">  			<p>ÁREA:  			TÊXTIL (03 VAGAS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Situação</p>  		</td>  		<td>  			<p>Classificação</p>  		</td>  		<td>  			<p>Pontuação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLOS  			ALBERTO GOMES DE AZEVEDO</p>  		</td>  		<td>  			<p>197.462.448-09</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>2°</p>  		</td>  		<td>  			<p>7,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSE  			ANTONIO BAUAB FILHO</p>  		</td>  		<td>  			<p>093.263.728-04</p>  		</td>  		<td>  			<p>HABILITADO</p>  		</td>  		<td>  			<p>1°</p>  		</td>  		<td>  			<p>13,00</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="5">ÁREA: TÊXTIL (03 VAGAS)</td></tr>
+<tr><td>Candidato</td><td>CPF</td><td>Situação</td><td>Classificação</td><td>Pontuação</td></tr>
+<tr><td>CARLOS ALBERTO GOMES DE AZEVEDO</td><td>197.462.448-09</td><td>HABILITADO</td><td>2°</td><td>7,00</td></tr>
+<tr><td>JOSE ANTONIO BAUAB FILHO</td><td>093.263.728-04</td><td>HABILITADO</td><td>1°</td><td>13,00</td></tr>
+</table>
 
 \*Observação: Aplicado critério de desempate conforme Item 5 do Edital.
 

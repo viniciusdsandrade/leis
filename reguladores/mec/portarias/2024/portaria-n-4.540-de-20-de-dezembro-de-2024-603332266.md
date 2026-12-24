@@ -27,65 +27,142 @@ CENTRO DE CIÊNCIAS BIOLÓGICAS E DA NATUREZA (CCBN)
 
 Área 01 - Ensino de Ciências e Biologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5779</p></td>      <td rowspan="1" colspan="1"><p>Hellen Sandra Freires da Silva Azêvedo</p></td>      <td rowspan="1" colspan="1"><p>14,86</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5786</p></td>      <td rowspan="1" colspan="1"><p>Cristianni Antunes Leal</p></td>      <td rowspan="1" colspan="1"><p>10,43</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5771</p></td>      <td rowspan="1" colspan="1"><p>Davi Borges das Chagas</p></td>      <td rowspan="1" colspan="1"><p>9,55</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>*</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota Final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5779</td><td>Hellen Sandra Freires da Silva Azêvedo</td><td>14,86</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5786</td><td>Cristianni Antunes Leal</td><td>10,43</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+<tr><td>5771</td><td>Davi Borges das Chagas</td><td>9,55</td><td></td><td></td><td></td><td>2º</td><td></td><td>*</td></tr>
+</table>
 
 \*Candidato ausente no procedimento de heteroidentificação. Excluído da modalidade conforme item 5.9 do Edital PROGRAD n.º 04/2024.
 
 Área 02 - Geofísica
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="4"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="2"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5730</p></td>      <td rowspan="1" colspan="1"><p>Victor Ribeiro Carreira</p></td>      <td rowspan="1" colspan="1"><p>11,12</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="4">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td colspan="2">Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5730</td><td>Victor Ribeiro Carreira</td><td>11,12</td><td>1º</td><td></td><td></td><td colspan="2"></td><td></td><td></td></tr>
+</table>
 
 CENTRO DE CIÊNCIAS DA SAÚDE E DO DESPORTO (CCSD)
 
 Área 03 - Cirurgia Geral
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5965</p></td>      <td rowspan="1" colspan="1"><p>Igor Fecury Lima</p></td>      <td rowspan="1" colspan="1"><p>11,63</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5973</p></td>      <td rowspan="1" colspan="1"><p>Felipe Gomes de Oliveira Queiroga</p></td>      <td rowspan="1" colspan="1"><p>8,58</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5967</p></td>      <td rowspan="1" colspan="1"><p>Tammy Saboia de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>7,82</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5965</td><td>Igor Fecury Lima</td><td>11,63</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5973</td><td>Felipe Gomes de Oliveira Queiroga</td><td>8,58</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+<tr><td>5967</td><td>Tammy Saboia de Oliveira</td><td>7,82</td><td></td><td></td><td></td><td>2º</td><td></td><td></td></tr>
+</table>
 
 Área 04 - Clínica Médica
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5847</p></td>      <td rowspan="1" colspan="1"><p>Mardelson Nery de Souza</p></td>      <td rowspan="1" colspan="1"><p>11,33</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5971</p></td>      <td rowspan="1" colspan="1"><p>Christian Roberto Rodrigues Lopes Junior</p></td>      <td rowspan="1" colspan="1"><p>8,81</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5926</p></td>      <td rowspan="1" colspan="1"><p>Samila Machado Barbosa</p></td>      <td rowspan="1" colspan="1"><p>7,88</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5847</td><td>Mardelson Nery de Souza</td><td>11,33</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5971</td><td>Christian Roberto Rodrigues Lopes Junior</td><td>8,81</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+<tr><td>5926</td><td>Samila Machado Barbosa</td><td>7,88</td><td></td><td></td><td></td><td>2º</td><td></td><td></td></tr>
+</table>
 
 Área 05 - Conhecimentos das dimensões e implicações biológicas, psicológicas e socioculturais da relação homem/sociedade, motricidade humana/movimento humano/cultura do movimento corporal/atividade física
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5878</p></td>      <td rowspan="1" colspan="1"><p>Jhonatan Gomes Gadelha</p></td>      <td rowspan="1" colspan="1"><p>12,24</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5863</p></td>      <td rowspan="1" colspan="1"><p>Rayana Nascimento Matos da Silva</p></td>      <td rowspan="1" colspan="1"><p>10,41</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5868</p></td>      <td rowspan="1" colspan="1"><p>Paulo Felipe Barbosa da Silva</p></td>      <td rowspan="1" colspan="1"><p>9,10</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5878</td><td>Jhonatan Gomes Gadelha</td><td>12,24</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5863</td><td>Rayana Nascimento Matos da Silva</td><td>10,41</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+<tr><td>5868</td><td>Paulo Felipe Barbosa da Silva</td><td>9,10</td><td></td><td></td><td></td><td>2º</td><td></td><td></td></tr>
+</table>
 
 Área 06 - Exercício e Saúde
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5816</p></td>      <td rowspan="1" colspan="1"><p>Franciely Gomes Gonçalves</p></td>      <td rowspan="1" colspan="1"><p>15,73</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5823</p></td>      <td rowspan="1" colspan="1"><p>Fábio Nascimento da Silva</p></td>      <td rowspan="1" colspan="1"><p>14,77</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5735</p></td>      <td rowspan="1" colspan="1"><p>Ozeia Simões Franco</p></td>      <td rowspan="1" colspan="1"><p>12,12</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5793</p></td>      <td rowspan="1" colspan="1"><p>Luís Felipe Silio</p></td>      <td rowspan="1" colspan="1"><p>9,96</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5816</td><td>Franciely Gomes Gonçalves</td><td>15,73</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5823</td><td>Fábio Nascimento da Silva</td><td>14,77</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+<tr><td>5735</td><td>Ozeia Simões Franco</td><td>12,12</td><td></td><td></td><td></td><td>2º</td><td></td><td></td></tr>
+<tr><td>5793</td><td>Luís Felipe Silio</td><td>9,96</td><td></td><td></td><td></td><td>3º</td><td></td><td></td></tr>
+</table>
 
 Área 07 - Infectologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5854</p></td>      <td rowspan="1" colspan="1"><p>Irenilce Souza de Matos</p></td>      <td rowspan="1" colspan="1"><p>10,91</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5923</p></td>      <td rowspan="1" colspan="1"><p>Maryson da Silva Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>7,55</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5854</td><td>Irenilce Souza de Matos</td><td>10,91</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5923</td><td>Maryson da Silva Ribeiro</td><td>7,55</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+</table>
 
 Área 08 - Medicina de Família e Comunidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5937</p></td>      <td rowspan="1" colspan="1"><p>Pedro Luam da Silva Soares</p></td>      <td rowspan="1" colspan="1"><p>11,43</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5937</td><td>Pedro Luam da Silva Soares</td><td>11,43</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 CENTRO DE CIÊNCIAS EXATAS E TECNOLÓGICAS (CCET)
 
 Área 09 - Ciência da Computação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5912</p></td>      <td rowspan="1" colspan="1"><p>Cleuton de Menezes Almeida</p></td>      <td rowspan="1" colspan="1"><p>8,54</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5912</td><td>Cleuton de Menezes Almeida</td><td>8,54</td><td>1º</td><td></td><td>1º</td><td></td><td></td><td></td></tr>
+</table>
 
 Área 10 - Matemática
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>Não Houve Candidato Aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td colspan="9">Não Houve Candidato Aprovado</td></tr>
+</table>
 
 CENTRO DE EDUCAÇÃO, LETRAS E ARTES (CELA)
 
 Área 11 - Educação Especial
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>Área Cancelada</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td colspan="9">Área Cancelada</td></tr>
+</table>
 
 Área 12 - Fundamentos da Educação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>Não Houve Candidato Aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td colspan="9">Não Houve Candidato Aprovado</td></tr>
+</table>
 
 CENTRO DE FILOSOFIA E CIÊNCIAS HUMANAS (CFCH)
 
 Área 13 - Processos Clínicos e avaliativos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>Área Cancelada</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td colspan="9">Área Cancelada</td></tr>
+</table>
 
 CAMPUS DE CRUZEIRO DO SUL
 
@@ -93,19 +170,36 @@ CENTRO DE EDUCAÇÃO E LETRAS (CEL)
 
 Área 14 - Língua Inglesa e Respectivas Literaturas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5877</p></td>      <td rowspan="1" colspan="1"><p>Raelisson do Nascimento Walter</p></td>      <td rowspan="1" colspan="1"><p>7,92</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5896</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo Martins de Sousa</p></td>      <td rowspan="1" colspan="1"><p>5,79</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5877</td><td>Raelisson do Nascimento Walter</td><td>7,92</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5896</td><td>Rodrigo Martins de Sousa</td><td>5,79</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+</table>
 
 CENTRO MULTIDISCIPLINAR (CMULTI)
 
 Área 15 - Enfermagem Clínica e Cirúrgica
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros*</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5879</p></td>      <td rowspan="1" colspan="1"><p>Eliana Sombra de Farias</p></td>      <td rowspan="1" colspan="1"><p>8,72</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros*</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5879</td><td>Eliana Sombra de Farias</td><td>8,72</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 \*Não houve candidato negro classificado. A vaga foi revertida para a ampla concorrência.
 
 Área 16 - Fundamentos para o Processo do Trabalho na Enfermagem
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>      <td rowspan="1" colspan="3"><p>Aprovados para a(s) vaga(s)</p></td>      <td rowspan="1" colspan="3"><p>Cadastro de reserva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros*</p></td>      <td rowspan="1" colspan="1"><p>Geral</p></td>      <td rowspan="1" colspan="1"><p>PCD</p></td>      <td rowspan="1" colspan="1"><p>Negros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5908</p></td>      <td rowspan="1" colspan="1"><p>Thainara Adrielli Bezerra Lima</p></td>      <td rowspan="1" colspan="1"><p>9,56</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5891</p></td>      <td rowspan="1" colspan="1"><p>Tairine de Almeida Braz</p></td>      <td rowspan="1" colspan="1"><p>7,09</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Inscrição</td><td>Nome</td><td>Nota final</td><td colspan="3">Aprovados para a(s) vaga(s)</td><td colspan="3">Cadastro de reserva</td></tr>
+<tr><td></td><td></td><td></td><td>Geral</td><td>PCD</td><td>Negros*</td><td>Geral</td><td>PCD</td><td>Negros</td></tr>
+<tr><td>5908</td><td>Thainara Adrielli Bezerra Lima</td><td>9,56</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5891</td><td>Tairine de Almeida Braz</td><td>7,09</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+</table>
 
 \*Não houve candidato negro classificado. A vaga foi revertida para a ampla concorrência.
 

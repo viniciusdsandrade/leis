@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mina
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: MINAS GERAIS</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>MG</p> </td> <td> <p>00.331.788/0066-64</p> </td> <td> <p>186.240.888.0460</p> </td> <td> <p>AIR LIQUIDE BRASIL LTDA.</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: MINAS GERAIS</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>6</td><td>MG</td><td>00.331.788/0066-64</td><td>186.240.888.0460</td><td>AIR LIQUIDE BRASIL LTDA.</td></tr>
+</table>
 
 ”.
 

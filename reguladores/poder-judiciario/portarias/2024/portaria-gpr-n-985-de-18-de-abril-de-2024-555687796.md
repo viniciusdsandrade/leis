@@ -29,4 +29,10 @@ Des. WALDIR LEÔNCIO JÚNIOR
 
 ## Anexo I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>Localização</p></td>      <td rowspan="1" colspan="1"><p>Nível - CJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>GABINETE DA PRESIDÊNCIA (GPR)</p></td>      <td rowspan="1" colspan="1"><p>CJ-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>ASSESSORIA DE GESTÃO DE DESENVOLVIMENTO ORGANIZACIONAL DA SECRETARIA-GERAL - AGD</p></td>      <td rowspan="1" colspan="1"><p>CJ-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>ASSESSORIA DE GESTÃO DE DESENVOLVIMENTO ORGANIZACIONAL DA SECRETARIA-GERAL - AGD</p></td>      <td rowspan="1" colspan="1"><p>CJ-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>ASSESSORIA JURÍDICA DA PRESIDÊNCIA (AJP)</p></td>      <td rowspan="1" colspan="1"><p>CJ-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>GABINETE DA PRESIDÊNCIA (GPR)</p></td>      <td rowspan="1" colspan="1"><p>CJ-01</p></td>     </tr>    </tbody>   </table>
+| item | Localização | Nível - CJ |
+| --- | --- | --- |
+| 1 | GABINETE DA PRESIDÊNCIA (GPR) | CJ-01 |
+| 2 | ASSESSORIA DE GESTÃO DE DESENVOLVIMENTO ORGANIZACIONAL DA SECRETARIA-GERAL - AGD | CJ-01 |
+| 3 | ASSESSORIA DE GESTÃO DE DESENVOLVIMENTO ORGANIZACIONAL DA SECRETARIA-GERAL - AGD | CJ-01 |
+| 4 | ASSESSORIA JURÍDICA DA PRESIDÊNCIA (AJP) | CJ-01 |
+| 5 | GABINETE DA PRESIDÊNCIA (GPR) | CJ-01 |

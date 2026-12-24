@@ -35,7 +35,11 @@ I - relativamente à gasolina automotiva e álcool anidro:
 
 OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva e Álcool Anidro     </p>    </td>   </tr><tr><td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>   </tr><tr><td>               <p>      PB     </p>    </td>    <td>               <p>      45,00%     </p>    </td>    <td>               <p>      93,33%";     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva e Álcool Anidro</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>PB</td><td>45,00%</td><td>93,33%";</td></tr>
+</table>
 
 II - relativamente à gasolina automotiva:
 
@@ -43,7 +47,11 @@ II - relativamente à gasolina automotiva:
 
 OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva     </p>    </td>   </tr><tr><td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>   </tr><tr><td>               <p>      PB     </p>    </td>    <td>               <p>      87,12%     </p>    </td>    <td>               <p>      149,59%".     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>PB</td><td>87,12%</td><td>149,59%".</td></tr>
+</table>
 
 **Cláusula segunda**
 
@@ -53,7 +61,11 @@ Os percentuais constantes no Anexo II do Convênio ICMS 37/00 , de 26 de junho d
 
 OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva     </p>    </td>   </tr><tr><td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>   </tr><tr><td>               <p>      PB     </p>    </td>    <td>               <p>      58,78%     </p>    </td>    <td>               <p>      111,70%".     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>PB</td><td>58,78%</td><td>111,70%".</td></tr>
+</table>
 
 **Cláusula terceira**
 

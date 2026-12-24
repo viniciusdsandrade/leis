@@ -41,7 +41,22 @@ III - Parecer favorável do conselho municipal de assistência social.
 
 **Art. 3º** Estão aptos a receber os veículos padronizados no TIPO 2 - Veículo tipo micro-ônibus (zero quilômetro), conforme Unidade da Federação, os municípios especificados na tabela a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>TIPO DE VEÍCULO</p></td><td><p>QUANTIDADE</p></td></tr><tr><td><p>GO</p></td><td><p>ABADIA DE GOIÁS</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr><tr><td><p>GO</p></td><td><p>ÁGUA FRIA DE GOIÁS</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr><tr><td><p>GO</p></td><td><p>ALEXÂNIA</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr><tr><td><p>GO</p></td><td><p>ALTO PARAÍSO DE GOIÁS</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr><tr><td><p>GO</p></td><td><p>GOIÁS</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr><tr><td><p>GO</p></td><td><p>GUARANI DE GOIÁS</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr><tr><td><p>GO</p></td><td><p>INHUMAS</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr><tr><td><p>GO</p></td><td><p>MAMBAÍ</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr><tr><td><p>GO</p></td><td><p>MORRO AGUDO DE GOIÁS</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr><tr><td><p>GO</p></td><td><p>SANTA HELENA DE GOIÁS</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr><tr><td><p>GO</p></td><td><p>SÍTIO D' ABADIA</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr><tr><td><p>GO</p></td><td><p>TERESINA DE GOIÁS</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr><tr><td><p>GO</p></td><td><p>VILA PROPÍCIO</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr><tr><td><p>GO</p></td><td><p>TRÊS RANCHOS</p></td><td><p>MICRO-ÔNIBUS</p></td><td><p>1</p></td></tr></table>
+| UF | MUNICÍPIO | TIPO DE VEÍCULO | QUANTIDADE |
+| --- | --- | --- | --- |
+| GO | ABADIA DE GOIÁS | MICRO-ÔNIBUS | 1 |
+| GO | ÁGUA FRIA DE GOIÁS | MICRO-ÔNIBUS | 1 |
+| GO | ALEXÂNIA | MICRO-ÔNIBUS | 1 |
+| GO | ALTO PARAÍSO DE GOIÁS | MICRO-ÔNIBUS | 1 |
+| GO | GOIÁS | MICRO-ÔNIBUS | 1 |
+| GO | GUARANI DE GOIÁS | MICRO-ÔNIBUS | 1 |
+| GO | INHUMAS | MICRO-ÔNIBUS | 1 |
+| GO | MAMBAÍ | MICRO-ÔNIBUS | 1 |
+| GO | MORRO AGUDO DE GOIÁS | MICRO-ÔNIBUS | 1 |
+| GO | SANTA HELENA DE GOIÁS | MICRO-ÔNIBUS | 1 |
+| GO | SÍTIO D' ABADIA | MICRO-ÔNIBUS | 1 |
+| GO | TERESINA DE GOIÁS | MICRO-ÔNIBUS | 1 |
+| GO | VILA PROPÍCIO | MICRO-ÔNIBUS | 1 |
+| GO | TRÊS RANCHOS | MICRO-ÔNIBUS | 1 |
 
 **Art. 4º** A entrega e a doação dos veículos estão condicionadas à disponibilidade de recursos orçamentários.
 

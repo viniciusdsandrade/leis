@@ -29,13 +29,26 @@ CONSIDERANDO a análise da execução orçamentária, onde foi verificada a nece
 
 SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROJ.</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>EQUIPAMENTOS DE PROCESSAMENTO DE DADOS</p></td>      <td rowspan="1" colspan="1"><p>5010</p></td>      <td rowspan="1" colspan="1"><p>MODERNIZAÇÃO DO PARQUE DE INFORMÁTICA (HARDWARE E SOFTWARE)</p></td>      <td rowspan="1" colspan="1"><p>35.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.005</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE INFORMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>5002</p></td>      <td rowspan="1" colspan="1"><p>TECNOLOGIA DA INFORMAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.037</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE INTERNET</p></td>      <td rowspan="1" colspan="1"><p>5006</p></td>      <td rowspan="1" colspan="1"><p>COMUNICAÇÃO E TELECOMUNICAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>6.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.029</p></td>      <td rowspan="1" colspan="1"><p>MANUTENÇÃO E CONSERVAÇÃO BENS MÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>5008</p></td>      <td rowspan="1" colspan="1"><p>MODERNIZAÇÃO E MANUTENÇÃO DA ESTRUTURA FÍSICA</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4 7.700,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CONTA</td><td>DISCRIMINAÇÃO</td><td>PROJ.</td><td>DISCRIMINAÇÃO</td><td>SUPLEMENTAÇÃO</td></tr>
+<tr><td>6.3.2.1.03.01.006</td><td>EQUIPAMENTOS DE PROCESSAMENTO DE DADOS</td><td>5010</td><td>MODERNIZAÇÃO DO PARQUE DE INFORMÁTICA (HARDWARE E SOFTWARE)</td><td>35.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.005</td><td>SERVIÇOS DE INFORMÁTICA</td><td>5002</td><td>TECNOLOGIA DA INFORMAÇÃO</td><td>1.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.037</td><td>SERVIÇOS DE INTERNET</td><td>5006</td><td>COMUNICAÇÃO E TELECOMUNICAÇÕES</td><td>6.700,00</td></tr>
+<tr><td>6.3.1.3.02.01.029</td><td>MANUTENÇÃO E CONSERVAÇÃO BENS MÓVEIS</td><td>5008</td><td>MODERNIZAÇÃO E MANUTENÇÃO DA ESTRUTURA FÍSICA</td><td>5.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>4 7.700,00</td></tr>
+</table>
 
 Parágrafo Único - Os Recursos utilizados para a cobertura deste Crédito Adicional Suplementar será oriunda de utilização do Superávit Financeiro do Exercício Anterior.
 
 SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROJ.</p></td>      <td rowspan="1" colspan="1"><p>DISCRIMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>47.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>47.7 00,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CONTA</td><td>DISCRIMINAÇÃO</td><td>PROJ.</td><td>DISCRIMINAÇÃO</td><td>SUPLEMENTAÇÃO</td></tr>
+<tr><td>6.2.3.1.01.01.001</td><td>SUPERÁVIT FINANCEIRO</td><td></td><td></td><td>47.700,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>47.7 00,00</td></tr>
+</table>
 
 JOSENY GUSMÃO DA SILVA
 

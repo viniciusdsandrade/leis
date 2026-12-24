@@ -21,7 +21,22 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL - SUBSTITUTA, no uso da comp
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Canudos</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>668</p></td><td><p>16/12/2019</p></td><td><p>59051.007745/2019-65</p></td></tr><tr><td><p>BA</p></td><td><p>Oliveira dos Brejinhos</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>161</p></td><td><p>27/11/2019</p></td><td><p>59051.007739/2019-16</p></td></tr><tr><td><p>BA</p></td><td><p>Sítio do Mato</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>634</p></td><td><p>08/11/2019</p></td><td><p>59051.007672/2019-10</p></td></tr><tr><td><p>CE</p></td><td><p>Canindé</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>035</p></td><td><p>18/11/2019</p></td><td><p>59051.007736/2019-74</p></td></tr><tr><td><p>ES</p></td><td><p>Marechal Floriano</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>10.323</p></td><td><p>15/11/2019</p></td><td><p>59051.007656/2019-19</p></td></tr><tr><td><p>ES</p></td><td><p>Vitória</p></td><td><p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>17.921</p></td><td><p>22/11/2019</p></td><td><p>59051.007734/2019-85</p></td></tr><tr><td><p>MG</p></td><td><p>Catuti</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>124</p></td><td><p>02/12/2019</p></td><td><p>59051.007744/2019-11</p></td></tr><tr><td><p>MG</p></td><td><p>Córrego Novo</p></td><td><p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>34</p></td><td><p>20/11/2019</p></td><td><p>59051.007738/2019-63</p></td></tr><tr><td><p>MG</p></td><td><p>Francisco Sá</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>3.509</p></td><td><p>06/12/2019</p></td><td><p>59051.007742/2019-21</p></td></tr><tr><td><p>MG</p></td><td><p>Indaiabira</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>033</p></td><td><p>25/11/2019</p></td><td><p>59051.007740/2019-32</p></td></tr><tr><td><p>MG</p></td><td><p>Mamonas</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>037</p></td><td><p>04/12/2019</p></td><td><p>59051.007743/2019-76</p></td></tr><tr><td><p>MG</p></td><td><p>Manga</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>061</p></td><td><p>25/11/2019</p></td><td><p>59051.007761/2019-58</p></td></tr><tr><td><p>MG</p></td><td><p>Matias Cardoso</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>177</p></td><td><p>25/11/2019</p></td><td><p>59051.007757/2019-90</p></td></tr><tr><td><p>PI</p></td><td><p>Betânia do Piauí</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>024</p></td><td><p>09/12/2019</p></td><td><p>59051.007760/2019-11</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Canudos | Seca - 1.4.1.2.0 | 668 | 16/12/2019 | 59051.007745/2019-65 |
+| BA | Oliveira dos Brejinhos | Estiagem - 1.4.1.1.0 | 161 | 27/11/2019 | 59051.007739/2019-16 |
+| BA | Sítio do Mato | Estiagem - 1.4.1.1.0 | 634 | 08/11/2019 | 59051.007672/2019-10 |
+| CE | Canindé | Seca - 1.4.1.2.0 | 035 | 18/11/2019 | 59051.007736/2019-74 |
+| ES | Marechal Floriano | Inundações - 1.2.1.0.0 | 10.323 | 15/11/2019 | 59051.007656/2019-19 |
+| ES | Vitória | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 17.921 | 22/11/2019 | 59051.007734/2019-85 |
+| MG | Catuti | Seca - 1.4.1.2.0 | 124 | 02/12/2019 | 59051.007744/2019-11 |
+| MG | Córrego Novo | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 34 | 20/11/2019 | 59051.007738/2019-63 |
+| MG | Francisco Sá | Seca - 1.4.1.2.0 | 3.509 | 06/12/2019 | 59051.007742/2019-21 |
+| MG | Indaiabira | Seca - 1.4.1.2.0 | 033 | 25/11/2019 | 59051.007740/2019-32 |
+| MG | Mamonas | Seca - 1.4.1.2.0 | 037 | 04/12/2019 | 59051.007743/2019-76 |
+| MG | Manga | Estiagem - 1.4.1.1.0 | 061 | 25/11/2019 | 59051.007761/2019-58 |
+| MG | Matias Cardoso | Estiagem - 1.4.1.1.0 | 177 | 25/11/2019 | 59051.007757/2019-90 |
+| PI | Betânia do Piauí | Seca - 1.4.1.2.0 | 024 | 09/12/2019 | 59051.007760/2019-11 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

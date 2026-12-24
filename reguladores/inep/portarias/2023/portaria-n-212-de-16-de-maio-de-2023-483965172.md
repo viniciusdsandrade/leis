@@ -29,4 +29,8 @@ MANUEL FERNANDO PALACIOS DA CUNHA E MELO
 
 RESULTADOS FINAIS - PARTICIPANTES APROVADOS SUBJUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>222120210642110</p></td>      <td rowspan="1" colspan="1"><p>ALINE BOTELHO CAMERINI BATISTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>222120210651376</p></td>      <td rowspan="1" colspan="1"><p>GIOVANA FRANCISCO MEDEIROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>222120210653224</p></td>      <td rowspan="1" colspan="1"><p>HECTOR EMILIO DUVERGER CUEVAS</p></td>     </tr>    </tbody>   </table>
+| Nº | CÓDIGO INSCRIÇÃO | NOME |
+| --- | --- | --- |
+| 1 | 222120210642110 | ALINE BOTELHO CAMERINI BATISTA |
+| 2 | 222120210651376 | GIOVANA FRANCISCO MEDEIROS |
+| 3 | 222120210653224 | HECTOR EMILIO DUVERGER CUEVAS |

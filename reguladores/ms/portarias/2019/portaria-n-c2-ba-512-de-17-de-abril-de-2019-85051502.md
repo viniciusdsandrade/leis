@@ -35,7 +35,11 @@ CÓRNEA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 01 SP 24</p></td></tr><tr><td><p>II - membro: Henrique Silva Delloiagono, oftalmologista CRM 151831;</p></td></tr><tr><td><p>II - membro: Luciana Lopes Rocha, oftalmologista CRM 187313.</p></td></tr></table>
+I - Nº do SNT 1 11 01 SP 24
+
+II - membro: Henrique Silva Delloiagono, oftalmologista CRM 151831;
+
+II - membro: Luciana Lopes Rocha, oftalmologista CRM 187313.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 254/SAS/MS, de 20 de fevereiro de 2019, publicada no Diário Oficial da União nº 41, de 27 de fevereiro de 2019, Seção 1, página 41, o membro a seguir:
 
@@ -43,7 +47,9 @@ RIM: 24.08
 
 BAHIA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 10 BA 03</p></td></tr><tr><td><p>II - membro: Daniela Teixeira Leal Braga, nefrologista pediátrica, CRM 15218.</p></td></tr></table>
+I - Nº do SNT 1 01 10 BA 03
+
+II - membro: Daniela Teixeira Leal Braga, nefrologista pediátrica, CRM 15218.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada pela Portaria nº 1.190/SAS/MS, de 11 de julho de 2017, publicada no Diário Oficial da União nº 135, de 17 de julho de 2017, Seção 1, página 50, os membros a seguir:
 
@@ -51,7 +57,11 @@ RIM: 24.08
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 99 PE 08</p></td></tr><tr><td><p>II - membro: Luisa Queiroga de Oliveira Ferreira, nefrologista, CRM 18763;</p></td></tr><tr><td><p>III - membro: Luis Henrique de Sá Nunes, urologista, CRM 25358;</p></td></tr></table>
+I - Nº do SNT 1 01 99 PE 08
+
+II - membro: Luisa Queiroga de Oliveira Ferreira, nefrologista, CRM 18763;
+
+III - membro: Luis Henrique de Sá Nunes, urologista, CRM 25358;
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

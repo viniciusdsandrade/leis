@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41287/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41287/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41287"
-sha256_texto: "7759864f7a3c1dd05bbb6b4a9b1d3f5344ae697141d112805d04e18534da6aff"
+sha256_texto: "0c6148578a07bdd5d414ab2d0c5a689305b194903d2d1eaa1d5e3d21ef25eb11"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/MNS nº 48, de 23 de abril de 2013
@@ -25,6 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MANAUS-AM, no uso das atribuições q
 
 Artigo único. Fica autorizado o fornecimento de 9.648 (nove mil, seiscentos e quarenta e oito) selos de controle, para produto estrangeiro a ser selado no exterior, Código TIPI 9829-14, tipo Uísque, Cor Amarela, para os produtos e quantidades abaixo identificadas, a saber:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Característica</p>    </td>    <td>    <p>Quantidade de Caixas</p>    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>HIGHLAND    CHIEF BLENDED SCOTCH WHISKY </p>    </td>    <td>    <p>Uísque 08 anos; 12x1000ML</p>    </td>    <td>    <p>230</p>    </td>    <td>    <p>2.760</p>    </td>   </tr>   <tr>    <td>    <p>MCIVOR    FINEST BLENDED SCOTCH WHISKY </p>    </td>    <td>    <p>Uísque 08 anos; 12x1000ML</p>    </td>    <td>    <p>260</p>    </td>    <td>    <p>3.120</p>    </td>   </tr>   <tr>    <td>    <p>MCIVOR    17YO BLENDED SCOTCH WHISKY </p>    </td>    <td>    <p>Uísque 17 anos; 6x750ML</p>    </td>    <td>    <p>80</p>    </td>    <td>    <p>480</p>    </td>   </tr>   <tr>    <td>    <p>BARCLAYS    BLENDED SCOTCH WHISKY </p>    </td>    <td>    <p>Uísque 08 anos; 12x1000ML</p>    </td>    <td>    <p>260</p>    </td>    <td>    <p>3.120</p>    </td>   </tr>   <tr>    <td>    <p>GLEN    ROTHES 12YO MALT WHISKY </p>    </td>    <td>    <p>Uísque 12 anos; 6x750ML</p>    </td>    <td>    <p>8</p>    </td>    <td>    <p>48</p>    </td>   </tr>   <tr>    <td>    <p>MORTLACH    18YO MALT WHISKY </p>    </td>    <td>    <p>Uísque 18 anos; 6x750ML</p>    </td>    <td>    <p>10</p>    </td>    <td>    <p>60</p>    </td>   </tr>   <tr>    <td>    <p>GLEN    GRANT 13YO MALT WHISKY </p>    </td>    <td>    <p>Uísque 13 anos; 6x750ML</p>    </td>    <td>    <p>10</p>    </td>    <td>    <p>60</p>    </td>   </tr>   <tr>    <td>    <p>TOTAL </p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>9.648</p>    </td>   </tr>  </table>
+| Marca Comercial | Característica | Quantidade de Caixas | Quantidade de Unidade |
+| --- | --- | --- | --- |
+| HIGHLAND CHIEF BLENDED SCOTCH WHISKY | Uísque 08 anos; 12x1000ML | 230 | 2.760 |
+| MCIVOR FINEST BLENDED SCOTCH WHISKY | Uísque 08 anos; 12x1000ML | 260 | 3.120 |
+| MCIVOR 17YO BLENDED SCOTCH WHISKY | Uísque 17 anos; 6x750ML | 80 | 480 |
+| BARCLAYS BLENDED SCOTCH WHISKY | Uísque 08 anos; 12x1000ML | 260 | 3.120 |
+| GLEN ROTHES 12YO MALT WHISKY | Uísque 12 anos; 6x750ML | 8 | 48 |
+| MORTLACH 18YO MALT WHISKY | Uísque 18 anos; 6x750ML | 10 | 60 |
+| GLEN GRANT 13YO MALT WHISKY | Uísque 13 anos; 6x750ML | 10 | 60 |
+| TOTAL | - | - | 9.648 |
 
 LEONARDO BARBOSA FROTA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60893/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60893/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60893"
-sha256_texto: "07f84a0baa34e9871464bf63bef8e3662e11fe48e477dc8a5cf84174095e6a55"
+sha256_texto: "1f0e5df9fb1741e64e4735b15632a7716e8b4c18b57ca7780ef3803797262939"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 26, de 5 de fevereiro de 2015
@@ -25,6 +25,10 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 1\. Autorizar o fornecimento de 103.500(cento e três mil e quinhentos) selos de controle, tipo Uísque, cor amarelo, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Características  				do Produto</p>  			</td>  			<td>  				<p>Quantidade  				de Unidade</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CHIVAS  				REGAL 12 YEARS</p>  			</td>  			<td>  				<p>Caixas  				de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos</p>  			</td>  			<td>  				<p>43.200</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>BALLANTINES  				FINEST</p>  			</td>  			<td>  				<p>Caixas  				de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos</p>  			</td>  			<td>  				<p>57.600</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ROYAL  				SALUTE 21 YEARS</p>  			</td>  			<td>  				<p>Caixas  				de 6 garrafas de 700 ml, 40 GL, idade 21 anos</p>  			</td>  			<td>  				<p>2.700</p>  			</td>  		</tr>  	</table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| CHIVAS REGAL 12 YEARS | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos | 43.200 |
+| BALLANTINES FINEST | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos | 57.600 |
+| ROYAL SALUTE 21 YEARS | Caixas de 6 garrafas de 700 ml, 40 GL, idade 21 anos | 2.700 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

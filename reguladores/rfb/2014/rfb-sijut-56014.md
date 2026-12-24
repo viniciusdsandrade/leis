@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56014/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56014/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56014"
-sha256_texto: "eec30d38a97a1a3042ab2070e5685f8a133217917a7c1a3fe0d6415d5aa4130e"
+sha256_texto: "2f6d1a288e0d5d532cb56ff7c85571e2a035f57a6b4c68d3a56c505747f71267"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MCE nº 2, de 27 de julho de 2014
@@ -41,4 +41,6 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos I e II do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei 10.684 de 2003
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>39.706.734/0001-26</p>  			</td>  			<td>  				<p>03.904.507/0001-68</p>  			</td>  			<td>  				<p>04.369.022/0001-84</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>32.018.491/0001-94</p>  			</td>  			<td>  				<p>35.788.272/0001-82</p>  			</td>  			<td>  				<p> </p>  			</td>  		</tr>  	</table>
+| 39.706.734/0001-26 | 03.904.507/0001-68 | 04.369.022/0001-84 |
+| --- | --- | --- |
+| 32.018.491/0001-94 | 35.788.272/0001-82 |  |

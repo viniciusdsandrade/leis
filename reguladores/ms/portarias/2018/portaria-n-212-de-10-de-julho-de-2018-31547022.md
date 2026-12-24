@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.160798/2016-44</p></td><td><p>VIVIAN GIL LUIS</p></td><td><p>3101323</p></td><td><p>MG</p></td><td><p>VERÍSSIMO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.160798/2016-44 | VIVIAN GIL LUIS | 3101323 | MG | VERÍSSIMO |

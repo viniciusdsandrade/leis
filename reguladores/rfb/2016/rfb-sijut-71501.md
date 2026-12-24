@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71501/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71501/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71501"
-sha256_texto: "3dffaecc67c068ef555bc806a8230242b08ccaff55c253178905225883983146"
+sha256_texto: "8871dc83c66f5257f546b0bbce2eecd278178dd599c646f1d439f6953b7ea430"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 3, de 11 de fevereiro de 2016
@@ -27,7 +27,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribui�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.674.346/0001-75  			  			</p>  		</td>  		<td>  			<p>RODOVERBO  			TRANSPORTES LTDA - ME   			</p>  		</td>  		<td>  			<p>10580.729328/2015-76</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 00.674.346/0001-75 | RODOVERBO TRANSPORTES LTDA - ME | 10580.729328/2015-76 |
 
 **Art. 2º** Este Ato Declaratório Executivo produzirá efeitos a partir da data de sua publicação.
 

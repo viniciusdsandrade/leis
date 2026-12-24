@@ -25,7 +25,9 @@ e considerando a necessidade de atualização dos profissionais necessários par
 
 **Art. 1º** Fica atualizado, na Tabela de Serviços Especializados do Cadastro Nacional de Estabelecimentos de Saúde (CNES), o serviço: 105 - Serviço de Atenção em Neurologia/Neurocirurgia, conforme se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIÇO ESPECIALIZADO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROFISSIONAIS MÍNIMOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>105 - Atenção em Neurologia/Neurocirurgia</p></td>      <td rowspan="1" colspan="1"><p>009-Polissonografia</p></td>      <td rowspan="1" colspan="1"><p>2251-12 - Médico neurologista ou 2252-60 - Médico Neurocirurgião ou 2252-75 - Médico Otorrinolaringologista</p></td>     </tr>    </tbody>   </table>
+| SERVIÇO ESPECIALIZADO | CLASSIFICAÇÃO | PROFISSIONAIS MÍNIMOS |
+| --- | --- | --- |
+| 105 - Atenção em Neurologia/Neurocirurgia | 009-Polissonografia | 2251-12 - Médico neurologista ou 2252-60 - Médico Neurocirurgião ou 2252-75 - Médico Otorrinolaringologista |
 
 **Art. 2º** Caberá à Coordenação-Geral de Gestão de Sistemas de Informação em Saúde do Departamento de Regulação Assistencial e Controle (CGSI/DRAC/SAES) a adoção das providências necessárias no sentido de adequar o CNES, conforme o disposto nesta Portaria.
 

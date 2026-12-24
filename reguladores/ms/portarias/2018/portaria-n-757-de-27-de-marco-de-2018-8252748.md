@@ -51,4 +51,6 @@ RICARDO BARROS
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Tipo de medida socioeducativa</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p>SC</p></td><td><p>Rio do Sul</p></td><td><p>CASEP Rio do Sul</p></td><td><p>Internação provisória</p></td><td><p>Municipal</p></td><td><p>05</p></td><td><p>R$ 7.486,50</p></td></tr></table>
+| UF | Município | Unidade | Tipo de medida socioeducativa | Gestão | Total de Adolescentes | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| SC | Rio do Sul | CASEP Rio do Sul | Internação provisória | Municipal | 05 | R$ 7.486,50 |

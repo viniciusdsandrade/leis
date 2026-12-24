@@ -41,4 +41,10 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>COD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>CÓDIGO DA HABILITAÇÃO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO CEO TIPO</p></td><td><p>INCENTIVO FINANCEIRO DE CUSTEIO MENSAL</p></td></tr><tr><td><p>PE</p></td><td><p>261160</p></td><td><p>RECIFE</p></td><td><p>0000663</p></td><td><p>0405</p></td><td><p>Municipal</p></td><td><p>III</p></td><td><p>19.250,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330070</p></td><td><p>CABO FRIO</p></td><td><p>6404391</p></td><td><p>0404</p></td><td><p>Municipal</p></td><td><p>II</p></td><td><p>11.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330300</p></td><td><p>MIRACEMA</p></td><td><p>6827764</p></td><td><p>0403</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>8.250,00</p></td></tr><tr><td><p>RN</p></td><td><p>240320</p></td><td><p>DOUTOR SEVERIANO</p></td><td><p>9255540</p></td><td><p>0403</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>8.250,00</p></td></tr><tr><td><p>SP</p></td><td><p>350840</p></td><td><p>CABREÚVA</p></td><td><p>2825252</p></td><td><p>0403</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>8.250,00</p></td></tr></table>
+| UF | COD. M. | MUNICÍPIO | CÓDIGO NO CNES | CÓDIGO DA HABILITAÇÃO NO CNES | TIPO DE REPASSE | CLASSIFICAÇÃO CEO TIPO | INCENTIVO FINANCEIRO DE CUSTEIO MENSAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 261160 | RECIFE | 0000663 | 0405 | Municipal | III | 19.250,00 |
+| RJ | 330070 | CABO FRIO | 6404391 | 0404 | Municipal | II | 11.000,00 |
+| RJ | 330300 | MIRACEMA | 6827764 | 0403 | Municipal | I | 8.250,00 |
+| RN | 240320 | DOUTOR SEVERIANO | 9255540 | 0403 | Municipal | I | 8.250,00 |
+| SP | 350840 | CABREÚVA | 2825252 | 0403 | Municipal | I | 8.250,00 |

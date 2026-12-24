@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55174/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55174/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55174"
-sha256_texto: "8760995f9e902bbf53e4195bc70368db11a82459aa70c2b1d7cc91ffd3192ce1"
+sha256_texto: "a93d96899be355f05a3c15606a3c9113685fcc2caa4457511bfc67c3b9143747"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/JAG nº 2, de 13 de agosto de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM JAGUARÃO, no uso
 
 **Art. 1°** Incluir no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			DO PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11042.720302/2014-31</p>  		</td>  		<td>  			<p>LUIZ  			EGIDIO CORREA DE CORREA</p>  		</td>  		<td>  			<p>996.659.800-68</p>  		</td>  	</tr>  </table>
+| Nº DO PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11042.720302/2014-31 | LUIZ EGIDIO CORREA DE CORREA | 996.659.800-68 |
 
 **Art. 2°** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

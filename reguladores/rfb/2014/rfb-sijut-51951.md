@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51951/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51951/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51951"
-sha256_texto: "5e1604010b7d9667c98cf6d2801f3d3722954579587696f55e0616cc3525008a"
+sha256_texto: "f83677d765ad73862e254c768f896bb312431690c22077795347e8833d23dec0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 95, de 24 de abril de 2014
@@ -43,4 +43,9 @@ PAES Três parcelas consecutivas ou seis alternadas sem recolhimento ou com reco
 
 CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>00.075.593/0001-55</p>    </td>    <td>    <p>73.838.310/0001-53</p>    </td>    <td>    <p>79.309.449/0001-96</p>    </td>    <td>    <p>83.872.598/0001-36</p>    </td>   </tr>   <tr>    <td>    <p>00.452.655/0001-09</p>    </td>    <td>    <p>75.275.156/0001-84</p>    </td>    <td>    <p>82.712.100/0001-05</p>    </td>    <td>    <p>84.903.566/0001-13</p>    </td>   </tr>   <tr>    <td>    <p>00.944.338/0001-00</p>    </td>    <td>    <p>75.798.876/0001-24</p>    </td>    <td>    <p>82.840.638/0001-03</p>    </td>    <td>    <p>95.866.661/0001-00</p>    </td>   </tr>   <tr>    <td>    <p>01.765.285/0001-14</p>    </td>    <td>    <p>76.313.980/0001-44</p>    </td>    <td>    <p>83.289.884/0001-73</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>73.452.674/0001-09</p>    </td>    <td>    <p>78.359.866/0001-80</p>    </td>    <td>    <p>83.741.439/0001-00</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.075.593/0001-55 | 73.838.310/0001-53 | 79.309.449/0001-96 | 83.872.598/0001-36 |
+| --- | --- | --- | --- |
+| 00.452.655/0001-09 | 75.275.156/0001-84 | 82.712.100/0001-05 | 84.903.566/0001-13 |
+| 00.944.338/0001-00 | 75.798.876/0001-24 | 82.840.638/0001-03 | 95.866.661/0001-00 |
+| 01.765.285/0001-14 | 76.313.980/0001-44 | 83.289.884/0001-73 |  |
+| 73.452.674/0001-09 | 78.359.866/0001-80 | 83.741.439/0001-00 |  |

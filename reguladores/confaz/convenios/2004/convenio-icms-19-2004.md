@@ -35,7 +35,11 @@ I - o subitem 9.1.1:
 
 TABELA DE CÓDIGO DE IDENTIFICAÇÃO DA ESTRUTURA DO ARQUIVO MAGNÉTICO ENTREGUE
 
-<table><tr><td>                           <p>      Código     </p>    </td>    <td>                           <p>      Descrição do código de identificação da estrutura do arquivo     </p>    </td>   </tr><tr><td>               <p>      1     </p>    </td>    <td>               <p>      Estrutura conforme Convênio ICMS 57/95, na versão estabelecida pelo Convênio ICMS 31/99 e com as alterações promovidas até o Convênio ICMS 30/02.     </p>    </td>   </tr><tr><td>               <p>      2     </p>    </td>    <td>               <p>      Estrutura conforme Convênio ICMS 57/95, na versão estabelecida pelo Convênio ICMS 69/02 e com as alterações promovidas pelo Convênio ICMS 142/02.     </p>    </td>   </tr><tr><td>               <p>      3     </p>    </td>    <td>               <p>      Estrutura conforme Convênio ICMS 57/95, com as alterações promovidas pelo Convênio ICMS 76/03.     </p>    </td>   </tr></table>
+| Código | Descrição do código de identificação da estrutura do arquivo |
+| --- | --- |
+| 1 | Estrutura conforme Convênio ICMS 57/95, na versão estabelecida pelo Convênio ICMS 31/99 e com as alterações promovidas até o Convênio ICMS 30/02. |
+| 2 | Estrutura conforme Convênio ICMS 57/95, na versão estabelecida pelo Convênio ICMS 69/02 e com as alterações promovidas pelo Convênio ICMS 142/02. |
+| 3 | Estrutura conforme Convênio ICMS 57/95, com as alterações promovidas pelo Convênio ICMS 76/03. |
 
 **Cláusula segunda**
 

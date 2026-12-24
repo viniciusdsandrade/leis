@@ -23,6 +23,8 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das atribuições que lhe confer
 
 **Art. 1º** Dispensar a retransmissão do Programa "A Voz do Brasil", nos dias 8, 9, 10, 11 e 12 de julho de 2024, em virtude da transmissão da 54ª Exposição Agropecuária do Município de Imperatriz/MA, conforme indicado na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Evento</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Abrangência</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>54ª Exposição Agropecuária do Município de Imperatriz/MA</p><p></p></td>      <td rowspan="1" colspan="1"><p>8, 9, 10, 11 e 12/07/2024</p></td>      <td rowspan="1" colspan="1"><p>Dispensa</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>Imperatriz</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>     </tr>    </tbody>   </table>
+| Evento | Data | Modalidade | Abrangência | Município | UF |
+| --- | --- | --- | --- | --- | --- |
+| 54ª Exposição Agropecuária do Município de Imperatriz/MA | 8, 9, 10, 11 e 12/07/2024 | Dispensa | Municipal | Imperatriz | MA |
 
 JUSCELINO FILHO

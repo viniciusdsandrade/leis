@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66485/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66485/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66485"
-sha256_texto: "3db12ec50853e6ba4d1ea307961ee8c6b774efad6d1edf202c7493d406f3befc"
+sha256_texto: "ea03de26a409b09f28a46d2517badba203ae85d9f8ba280d9c4d05c0dfdcdfbc"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CTA nº 119, de 21 de julho de 2015
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA/PR, tendo em vista a compet�
 
 **Art. 1º** EXCLUIR do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – inadimplência, por três meses consecutivos ou seis meses alternados em relação aos tributos e contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, as pessoas jurídicas abaixo listadas, com efeitos a partir de 1º de agosto de 2015, conforme os fatos relatados e propostas exaradas nos respectivos processos administrativos.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>Nº  			DO PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>80.766.868/0001-36</p>  		</td>  		<td>  			<p>MOVELARIA  			SANTA BARBARA LTDA - EPP</p>  		</td>  		<td>  			<p>10980-722.284/2015-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>78.586.609/0001-81</p>  		</td>  		<td>  			<p>PARADA  			LANCHES LTDA - ME</p>  		</td>  		<td>  			<p>10980-722.320/2015-76</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>78.782.141/0001-09</p>  		</td>  		<td>  			<p>CANTHIE-INDUSTRIA  			DE PRODUTOS METALURGICOS LTDA</p>  		</td>  		<td>  			<p>10980-722.321/2015-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>76.682.665/0001-94</p>  		</td>  		<td>  			<p>TARCILIO  			COMERCIO DE CARNES E FRIOS LTDA - EPP</p>  		</td>  		<td>  			<p>10980-722.339/2015-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>75.102.764/0001-97</p>  		</td>  		<td>  			<p>RESTAURANTE  			CARRETAO LTDA - ME</p>  		</td>  		<td>  			<p>10980-723.678/2010-10</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME | Nº DO PROCESSO |
+| --- | --- | --- |
+| 80.766.868/0001-36 | MOVELARIA SANTA BARBARA LTDA - EPP | 10980-722.284/2015-41 |
+| 78.586.609/0001-81 | PARADA LANCHES LTDA - ME | 10980-722.320/2015-76 |
+| 78.782.141/0001-09 | CANTHIE-INDUSTRIA DE PRODUTOS METALURGICOS LTDA | 10980-722.321/2015-11 |
+| 76.682.665/0001-94 | TARCILIO COMERCIO DE CARNES E FRIOS LTDA - EPP | 10980-722.339/2015-12 |
+| 75.102.764/0001-97 | RESTAURANTE CARRETAO LTDA - ME | 10980-723.678/2010-10 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

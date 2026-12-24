@@ -37,7 +37,11 @@ ORIENTAÇÃO OCPC 04
 
 Aplicação da Interpretação Técnica ICPC 02 às Entidades de Incorporação Imobiliária Brasileiras
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Índice</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contexto, objetivo e alcance</p></td>      <td rowspan="1" colspan="1"><p>1 - 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Determinação sobre se um contrato se enquadra no alcance do Pronunciamento Técnico CPC 17 ou do Pronunciamento Técnico CPC 30 - Pontos principais de análise</p></td>      <td rowspan="1" colspan="1"><p>7 - 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Considerações finais - Contabilização da receita, custos e despesas da incorporação imobiliária</p></td>      <td rowspan="1" colspan="1"><p>33 - 37</p></td>     </tr>    </tbody>   </table>
+| Índice | Item |
+| --- | --- |
+| Contexto, objetivo e alcance | 1 - 6 |
+| Determinação sobre se um contrato se enquadra no alcance do Pronunciamento Técnico CPC 17 ou do Pronunciamento Técnico CPC 30 - Pontos principais de análise | 7 - 32 |
+| Considerações finais - Contabilização da receita, custos e despesas da incorporação imobiliária | 33 - 37 |
 
 Contexto, objetivo e alcance
 

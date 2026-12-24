@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art.1º** - Certificar que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo 01420.011206/2013-18:
 
-<table><tr></tr><tr><td><p>COMUNIDADE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTADO</p></td></tr><tr><td><p>BECO DO CAMINHO CURTO</p></td><td><p>JOINVILLE</p></td><td><p>SC</p></td></tr></table>
+| COMUNIDADE | MUNICÍPIO | ESTADO |
+| --- | --- | --- |
+| BECO DO CAMINHO CURTO | JOINVILLE | SC |
 
 **Art.2º** Autorizar o registro da presente certificação no Livro de Cadastro Geral nº 019, sob o nº 2.752, às fls. 174.
 

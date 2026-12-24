@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado, o número de leitos da Unidade de Terapia Intensiva (UTI) Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>PROPOSTA</p><p>SAIPS 17.919</p></td><td><p>HOSPITAL</p></td><td><p>Nº LEITOS</p></td></tr><tr><td><p>CNES: 2651610</p></td><td><p>Hospital Regional Dr. José de Simone Netto - Ponta Porã/MS</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>10</p></td></tr></table>
+| PROPOSTA<br>SAIPS 17.919 | HOSPITAL | Nº LEITOS |
+| --- | --- | --- |
+| CNES: 2651610 | Hospital Regional Dr. José de Simone Netto - Ponta Porã/MS |  |
+| Leito: 26.01 Adulto |  | 10 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 
@@ -47,4 +50,7 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA</p><p>SAIPS</p></td><td><p>LEITOS UTI ADULTO TIPO II- NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>MS</p></td><td><p>PONTA PORÃ</p></td><td><p>Hospital Regional Dr. José de Simone Netto</p></td><td><p>2651610</p></td><td><p>Estadual</p></td><td><p>17.919</p></td><td><p>10</p></td><td><p>1.397.862,40</p></td></tr><tr><td><p>TOTAL IMPACTO FINANCEIRO</p></td><td><p>10</p></td><td><p>1.397.862,40</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | PROPOSTA<br>SAIPS | LEITOS UTI ADULTO TIPO II- NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MS | PONTA PORÃ | Hospital Regional Dr. José de Simone Netto | 2651610 | Estadual | 17.919 | 10 | 1.397.862,40 |
+| TOTAL IMPACTO FINANCEIRO | 10 | 1.397.862,40 |  |  |  |  |  |

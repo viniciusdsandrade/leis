@@ -39,7 +39,42 @@ TRIBUTOS SOBRE O LUCRO
 
 Correlação às Normas Internacionais de Contabilidade - IAS 12
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>1 - 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>5 - 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Base fiscal</p></td>      <td rowspan="1" colspan="1"><p>7 - 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO DE PASSIVOS E ATIVOS FISCAIS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>12 - 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO DE PASSIVOS E ATIVOS FISCAIS DIFERIDOS</p></td>      <td rowspan="1" colspan="1"><p>15 - 45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diferença temporária tributável</p></td>      <td rowspan="1" colspan="1"><p>15 - 23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Combinação de negócios</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativo registrado contabilmente ao valor justo</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ágio derivado da expectativa de rentabilidade futura (<em>goodwill</em>)</p></td>      <td rowspan="1" colspan="1"><p>21 - 21B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecimento inicial de ativo ou passivo</p></td>      <td rowspan="1" colspan="1"><p>22 - 23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diferença temporária dedutível</p></td>      <td rowspan="1" colspan="1"><p>24 - 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ágio derivado da expectativa de rentabilidade futura (<em>goodwill</em>)</p></td>      <td rowspan="1" colspan="1"><p>32A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecimento inicial de ativo ou passivo</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prejuízos e créditos fiscais não utilizados</p></td>      <td rowspan="1" colspan="1"><p>34 - 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Remensuração de ativo fiscal diferido não reconhecido</p></td>      <td rowspan="1" colspan="1"><p>37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimento em controlada, filial e coligada e interesses em empreendimento sob controle conjunto (<em>joint ventures</em>)</p></td>      <td rowspan="1" colspan="1"><p>38 - 45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MENSURAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>46 - 56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO DE TRIBUTO DIFERIDO E CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>57 - 68C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itens reconhecidos no resultado</p></td>      <td rowspan="1" colspan="1"><p>58 - 60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itens reconhecidos fora da demonstração do resultado</p></td>      <td rowspan="1" colspan="1"><p>61 - 65A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributo diferido advindo de combinação de negócios</p></td>      <td rowspan="1" colspan="1"><p>66 - 68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributo corrente e diferido advindo de transação com pagamento baseado em ações</p></td>      <td rowspan="1" colspan="1"><p>68A - 68C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>69 - 78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos e passivos fiscais</p></td>      <td rowspan="1" colspan="1"><p>69 - 76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Compensação de saldos</p></td>      <td rowspan="1" colspan="1"><p>71 - 76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa tributária</p></td>      <td rowspan="1" colspan="1"><p>77 - 78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa (receita) tributária relacionada a resultado de atividades ordinárias (operacionais)</p></td>      <td rowspan="1" colspan="1"><p>77 - 77A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diferença de câmbio sobre ativo ou passivo diferido no exterior</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>79 - 94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apêndice A - Exemplos de diferença temporária</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apêndice B - Exemplos ilustrativos</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apêndice C - Recuperação de ativos reavaliados não depreciáveis</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apêndice D - Mudanças na situação fiscal de uma entidade ou de seus proprietários</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO |  |
+| ALCANCE | 1 - 4 |
+| DEFINIÇÕES | 5 - 11 |
+| Base fiscal | 7 - 11 |
+| RECONHECIMENTO DE PASSIVOS E ATIVOS FISCAIS CORRENTES | 12 - 14 |
+| RECONHECIMENTO DE PASSIVOS E ATIVOS FISCAIS DIFERIDOS | 15 - 45 |
+| Diferença temporária tributável | 15 - 23 |
+| Combinação de negócios | 19 |
+| Ativo registrado contabilmente ao valor justo | 20 |
+| Ágio derivado da expectativa de rentabilidade futura (*goodwill*) | 21 - 21B |
+| Reconhecimento inicial de ativo ou passivo | 22 - 23 |
+| Diferença temporária dedutível | 24 - 33 |
+| Ágio derivado da expectativa de rentabilidade futura (*goodwill*) | 32A |
+| Reconhecimento inicial de ativo ou passivo | 33 |
+| Prejuízos e créditos fiscais não utilizados | 34 - 36 |
+| Remensuração de ativo fiscal diferido não reconhecido | 37 |
+| Investimento em controlada, filial e coligada e interesses em empreendimento sob controle conjunto (*joint ventures*) | 38 - 45 |
+| MENSURAÇÃO | 46 - 56 |
+| RECONHECIMENTO DE TRIBUTO DIFERIDO E CORRENTE | 57 - 68C |
+| Itens reconhecidos no resultado | 58 - 60 |
+| Itens reconhecidos fora da demonstração do resultado | 61 - 65A |
+| Tributo diferido advindo de combinação de negócios | 66 - 68 |
+| Tributo corrente e diferido advindo de transação com pagamento baseado em ações | 68A - 68C |
+| APRESENTAÇÃO | 69 - 78 |
+| Ativos e passivos fiscais | 69 - 76 |
+| Compensação de saldos | 71 - 76 |
+| Despesa tributária | 77 - 78 |
+| Despesa (receita) tributária relacionada a resultado de atividades ordinárias (operacionais) | 77 - 77A |
+| Diferença de câmbio sobre ativo ou passivo diferido no exterior | 78 |
+| DIVULGAÇÃO | 79 - 94 |
+| Apêndice A - Exemplos de diferença temporária |  |
+| Apêndice B - Exemplos ilustrativos |  |
+| Apêndice C - Recuperação de ativos reavaliados não depreciáveis |  |
+| Apêndice D - Mudanças na situação fiscal de uma entidade ou de seus proprietários |  |
 
 Objetivo
 
@@ -423,7 +458,11 @@ Um item do imobilizado com custo de $ 100 e valor contábil de $ 80 é reavaliad
 
 A base fiscal do item é $ 70 e existe a diferença temporária tributável de $ 80. Se a entidade espera recuperar o valor contábil usando o item, ela deve gerar lucro tributável de $ 150, mas somente pode deduzir a depreciação de $ 70. Nessa base, existe o passivo fiscal diferido de $ 24 ($ 80 a 30%). Se a entidade espera recuperar o valor contábil vendendo o item imediatamente com receita de $ 150, o passivo fiscal diferido deve ser computado como segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Diferença Temporária Tributável</p></td>      <td rowspan="1" colspan="1"><p>Alíquota do Tributo</p></td>      <td rowspan="1" colspan="1"><p>Passivo Fiscal Diferido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação acumulada para fins fiscais</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>30%</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rendimentos excedentes ao custo</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>Zero</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>    </tbody>   </table>
+|  | Diferença Temporária Tributável | Alíquota do Tributo | Passivo Fiscal Diferido |
+| --- | --- | --- | --- |
+| Depreciação acumulada para fins fiscais | 30 | 30% | 9 |
+| Rendimentos excedentes ao custo | 50 | Zero | - |
+| Total | 80 |  | 9 |
 
 (Observação: de acordo com o item 61A, o tributo diferido adicional que surge da reavaliação deve ser reconhecido em outros resultados abrangentes).
 
@@ -453,7 +492,11 @@ A base fiscal do terreno, se for vendido, é $ 40 e existe a diferença temporá
 
 De acordo com o item 47, a alíquota fiscal é a alíquota que se espera aplicar ao período quando a propriedade para investimento for realizada. Dessa forma, o passivo fiscal diferido deve ser calculado conforme abaixo, se a entidade espera vender a propriedade após mantê-la por mais de dois anos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Diferença Temporária Tributável</p></td>      <td rowspan="1" colspan="1"><p>Alíquota do Tributo</p></td>      <td rowspan="1" colspan="1"><p>Passivo Fiscal Diferido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação acumulada para fins fiscais</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>30%</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rendimentos excedentes ao custo</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>    </tbody>   </table>
+|  | Diferença Temporária Tributável | Alíquota do Tributo | Passivo Fiscal Diferido |
+| --- | --- | --- | --- |
+| Depreciação acumulada para fins fiscais | 30 | 30% | 9 |
+| Rendimentos excedentes ao custo | 50 | 20% | 10 |
+| Total | 80 |  | 19 |
 
 Se a entidade espera vender a propriedade após mantê-la por menos de dois anos, o cálculo acima deve ser alterado para aplicar a alíquota fiscal de 25%, em vez de 20%, para os rendimentos superiores ao custo.
 
@@ -711,11 +754,22 @@ Em 19X2, a entidade tem lucro contábil na sua própria jurisdição (país A) d
 
 O que segue é um exemplo da conciliação para a alíquota do tributo doméstico.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>19X1 $</em></p></td>      <td rowspan="1" colspan="1"><p>19X2 $</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro contábil</p></td>      <td rowspan="1" colspan="1"><p>2.500</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributo na alíquota doméstica de 30%</p></td>      <td rowspan="1" colspan="1"><p>750</p></td>      <td rowspan="1" colspan="1"><p>900</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Efeito fiscal das despesas não dedutíveis para fins fiscais</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Efeito das alíquotas de tributos menores no País B</p></td>      <td rowspan="1" colspan="1"><p>(50)</p></td>      <td rowspan="1" colspan="1"><p>(150)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa tributária</p></td>      <td rowspan="1" colspan="1"><p>760</p></td>      <td rowspan="1" colspan="1"><p>780</p></td>     </tr>    </tbody>   </table>
+|  | *19X1 $* | 19X2 $ |
+| --- | --- | --- |
+| Lucro contábil | 2.500 | 3.000 |
+| Tributo na alíquota doméstica de 30% | 750 | 900 |
+| Efeito fiscal das despesas não dedutíveis para fins fiscais | 60 | 30 |
+| Efeito das alíquotas de tributos menores no País B | (50) | (150) |
+| Despesa tributária | 760 | 780 |
 
 O que segue é um exemplo da conciliação elaborada agregando conciliações separadas para cada jurisdição nacional. Por esse método, o efeito das diferenças entre a alíquota de tributação doméstica da própria entidade que apresenta o relatório e a alíquota doméstica em outras jurisdições não aparece como item separado na conciliação. A entidade pode necessitar discutir o efeito de mudanças significativas nas alíquotas, ou na composição dos lucros obtidos em diferentes jurisdições, a fim de explicar as mudanças nas alíquotas aplicáveis de tributo conforme exigido pelo item 81(d).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>19X1 $</p></td>      <td rowspan="1" colspan="1"><p>19X2 $</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro contábil</p></td>      <td rowspan="1" colspan="1"><p>2.500</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributo nas alíquotas domésticas aplicáveis aos lucros no país de interesse</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>750</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Efeito fiscal das despesas não dedutíveis para fins fiscais</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa tributária</p></td>      <td rowspan="1" colspan="1"><p>760</p></td>      <td rowspan="1" colspan="1"><p>780</p></td>     </tr>    </tbody>   </table>
+|  | 19X1 $ | 19X2 $ |
+| --- | --- | --- |
+| Lucro contábil | 2.500 | 3.000 |
+| Tributo nas alíquotas domésticas aplicáveis aos lucros no país de interesse | 700 | 750 |
+| Efeito fiscal das despesas não dedutíveis para fins fiscais | 60 | 30 |
+| Despesa tributária | 760 | 780 |
 
 86\. A alíquota média efetiva de tributos é a despesa (receita) tributária dividida pelo lucro contábil.
 
@@ -849,17 +903,43 @@ A entidade compra equipamento por $ 10.000 e deprecia-o em bases lineares durant
 
 A entidade recuperará o valor contábil do equipamento usando-o para fabricar mercadorias para revenda. Portanto, o cálculo do tributo atual da entidade é o seguinte:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="5"><p>Ano ($)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita tributável</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação para fins fiscais</p></td>      <td rowspan="1" colspan="1"><p>2.500</p></td>      <td rowspan="1" colspan="1"><p>2.500</p></td>      <td rowspan="1" colspan="1"><p>2.500</p></td>      <td rowspan="1" colspan="1"><p>2.500</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro tributável (perda fiscal)</p></td>      <td rowspan="1" colspan="1"><p>(500)</p></td>      <td rowspan="1" colspan="1"><p>(500)</p></td>      <td rowspan="1" colspan="1"><p>(500)</p></td>      <td rowspan="1" colspan="1"><p>(500)</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa (receita) tributária corrente a 40%</p></td>      <td rowspan="1" colspan="1"><p>(200)</p></td>      <td rowspan="1" colspan="1"><p>(200)</p></td>      <td rowspan="1" colspan="1"><p>(200)</p></td>      <td rowspan="1" colspan="1"><p>(200)</p></td>      <td rowspan="1" colspan="1"><p>800</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td colspan="5">Ano ($)</td></tr>
+<tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+<tr><td>Receita tributável</td><td>2.000</td><td>2.000</td><td>2.000</td><td>2.000</td><td>2.000</td></tr>
+<tr><td>Depreciação para fins fiscais</td><td>2.500</td><td>2.500</td><td>2.500</td><td>2.500</td><td>0</td></tr>
+<tr><td>Lucro tributável (perda fiscal)</td><td>(500)</td><td>(500)</td><td>(500)</td><td>(500)</td><td>2.000</td></tr>
+<tr><td>Despesa (receita) tributária corrente a 40%</td><td>(200)</td><td>(200)</td><td>(200)</td><td>(200)</td><td>800</td></tr>
+</table>
 
 A entidade reconhece o ativo fiscal corrente ao final dos anos 1 a 4 porque ela recupera o benefício do prejuízo fiscal contra o lucro tributável do ano 0.
 
 As diferenças temporárias associadas com o equipamento e o ativo e o passivo fiscal diferido resultante e a receita e a despesa tributária diferida são como segue:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="5"><p>Ano ($)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor contábil</p></td>      <td rowspan="1" colspan="1"><p>8.000</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>      <td rowspan="1" colspan="1"><p>4.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Base do tributo</p></td>      <td rowspan="1" colspan="1"><p>7.500</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>2.500</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diferença temporária tributável</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo fiscal diferido de abertura</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>400</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>      <td rowspan="1" colspan="1"><p>800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa (receita) tributária diferida</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>(800)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo fiscal diferido no fechamento</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>400</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>      <td rowspan="1" colspan="1"><p>800</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td colspan="5">Ano ($)</td></tr>
+<tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+<tr><td>Valor contábil</td><td>8.000</td><td>6.000</td><td>4.000</td><td>2.000</td><td>0</td></tr>
+<tr><td>Base do tributo</td><td>7.500</td><td>5.000</td><td>2.500</td><td>0</td><td>0</td></tr>
+<tr><td>Diferença temporária tributável</td><td>500</td><td>1.000</td><td>1.500</td><td>2.000</td><td>0</td></tr>
+<tr><td>Passivo fiscal diferido de abertura</td><td>0</td><td>200</td><td>400</td><td>600</td><td>800</td></tr>
+<tr><td>Despesa (receita) tributária diferida</td><td>200</td><td>200</td><td>200</td><td>200</td><td>(800)</td></tr>
+<tr><td>Passivo fiscal diferido no fechamento</td><td>200</td><td>400</td><td>600</td><td>800</td><td>0</td></tr>
+</table>
 
 A entidade reconhece o passivo fiscal diferido nos anos 1 a 4 porque a reversão da diferença temporária tributável cria uma receita tributável nos anos subsequentes. A demonstração do resultado da entidade é o seguinte:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="5"><p>Ano ($)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro antes do tributo</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa (receita) tributária corrente</p></td>      <td rowspan="1" colspan="1"><p>(200)</p></td>      <td rowspan="1" colspan="1"><p>(200)</p></td>      <td rowspan="1" colspan="1"><p>(200)</p></td>      <td rowspan="1" colspan="1"><p>(200)</p></td>      <td rowspan="1" colspan="1"><p>800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa (receita) tributária diferida</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>(800)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa (receita) tributária total</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro para o período</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td colspan="5">Ano ($)</td></tr>
+<tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+<tr><td>Receita</td><td>2.000</td><td>2.000</td><td>2.000</td><td>2.000</td><td>2.000</td></tr>
+<tr><td>Depreciação</td><td>2.000</td><td>2.000</td><td>2.000</td><td>2.000</td><td>2.000</td></tr>
+<tr><td>Lucro antes do tributo</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Despesa (receita) tributária corrente</td><td>(200)</td><td>(200)</td><td>(200)</td><td>(200)</td><td>800</td></tr>
+<tr><td>Despesa (receita) tributária diferida</td><td>200</td><td>200</td><td>200</td><td>200</td><td>(800)</td></tr>
+<tr><td>Despesa (receita) tributária total</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Lucro para o período</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+</table>
 
 Exemplo 2 - Ativos e passivos fiscais diferidos
 
@@ -879,31 +959,164 @@ Em 01/01/X6, o edifício foi reavaliado em $ 65.000 e a entidade estimou que a v
 
 Despesa tributária corrente
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>X5</p></td>      <td rowspan="1" colspan="1"><p><em>X6</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro contábil</p></td>      <td rowspan="1" colspan="1"><p>8.775</p></td>      <td rowspan="1" colspan="1"><p>8.740</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Adições</em></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação para fins contábeis</p></td>      <td rowspan="1" colspan="1"><p>4.800</p></td>      <td rowspan="1" colspan="1"><p>8.250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Doações para caridade</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>350</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa por poluição ambiental</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos de desenvolvimento de produto</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benefícios de plano de saúde</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>17.025</p></td>      <td rowspan="1" colspan="1"><p>18.590</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Exclusões</em></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação para fins fiscais</p></td>      <td rowspan="1" colspan="1"><p>(8.100)</p></td>      <td rowspan="1" colspan="1"><p>(11.850)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro tributável</p></td>      <td rowspan="1" colspan="1"><p>8.925</p></td>      <td rowspan="1" colspan="1"><p>6.740</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa fiscal corrente a 40%</p></td>      <td rowspan="1" colspan="1"><p>3.570</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa fiscal corrente a 35%</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2.359</p></td>     </tr>    </tbody>   </table>
+|  | $ | $ |
+| --- | --- | --- |
+|  | X5 | *X6* |
+| Lucro contábil | 8.775 | 8.740 |
+| *Adições* |  |  |
+| Depreciação para fins contábeis | 4.800 | 8.250 |
+| Doações para caridade | 500 | 350 |
+| Multa por poluição ambiental | 700 | - |
+| Custos de desenvolvimento de produto | 250 | 250 |
+| Benefícios de plano de saúde | 2.000 | 1.000 |
+|  | 17.025 | 18.590 |
+| *Exclusões* |  |  |
+| Depreciação para fins fiscais | (8.100) | (11.850) |
+| Lucro tributável | 8.925 | 6.740 |
+| Despesa fiscal corrente a 40% | 3.570 |  |
+| Despesa fiscal corrente a 35% |  | 2.359 |
 
 Valores contábeis do ativo imobilizado
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>$</em></p></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo</p></td>      <td rowspan="1" colspan="1"><p>Edifício</p></td>      <td rowspan="1" colspan="1"><p>Veículos</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo em 31/12/X4</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adições X5</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo em 31/12/X5</p></td>      <td rowspan="1" colspan="1"><p>56.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>66.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eliminação da depreciação acumulada na reavaliação em 01/01/X6</p></td>      <td rowspan="1" colspan="1"><p>(22.800)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>(22.800)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reavaliação em 01/01/X6</p></td>      <td rowspan="1" colspan="1"><p>31.800</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>31.800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo em 01/01/X6</p></td>      <td rowspan="1" colspan="1"><p>65.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>75.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adições X6</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>15.000</p></td>      <td rowspan="1" colspan="1"><p>15.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>65.000</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>      <td rowspan="1" colspan="1"><p>90.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação acumulada</p></td>      <td rowspan="1" colspan="1"><p>5%</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo em 31/12/X4</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>4.000</p></td>      <td rowspan="1" colspan="1"><p>24.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação X5</p></td>      <td rowspan="1" colspan="1"><p>2.800</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>4.800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo em 31/12/X5</p></td>      <td rowspan="1" colspan="1"><p>22.800</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>      <td rowspan="1" colspan="1"><p>28.800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reavaliação em 01/01/X6</p></td>      <td rowspan="1" colspan="1"><p>(22.800)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>(22.800)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo em 01/01/X6</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação X6</p></td>      <td rowspan="1" colspan="1"><p>3.250</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>8.250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo em 31/12/X6</p></td>      <td rowspan="1" colspan="1"><p>3.250</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>14.250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Saldo Contábil</em></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31/12/X4</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>      <td rowspan="1" colspan="1"><p>36.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31/12/X5</p></td>      <td rowspan="1" colspan="1"><p>33.200</p></td>      <td rowspan="1" colspan="1"><p>4.000</p></td>      <td rowspan="1" colspan="1"><p>37.200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31/12/X6</p></td>      <td rowspan="1" colspan="1"><p>61.750</p></td>      <td rowspan="1" colspan="1"><p>14.000</p></td>      <td rowspan="1" colspan="1"><p>75.750</p></td>     </tr>    </tbody>   </table>
+|  | *$* | $ | $ |
+| --- | --- | --- | --- |
+| Custo | Edifício | Veículos | Total |
+| Saldo em 31/12/X4 | 50.000 | 10.000 | 60.000 |
+| Adições X5 | 6.000 | - | 6.000 |
+| Saldo em 31/12/X5 | 56.000 | 10.000 | 66.000 |
+| Eliminação da depreciação acumulada na reavaliação em 01/01/X6 | (22.800) | - | (22.800) |
+| Reavaliação em 01/01/X6 | 31.800 | - | 31.800 |
+| Saldo em 01/01/X6 | 65.000 | 10.000 | 75.000 |
+| Adições X6 | - | 15.000 | 15.000 |
+|  | 65.000 | 25.000 | 90.000 |
+| Depreciação acumulada | 5% | 20% |  |
+| Saldo em 31/12/X4 | 20.000 | 4.000 | 24.000 |
+| Depreciação X5 | 2.800 | 2.000 | 4.800 |
+| Saldo em 31/12/X5 | 22.800 | 6.000 | 28.800 |
+| Reavaliação em 01/01/X6 | (22.800) | - | (22.800) |
+| Saldo em 01/01/X6 | - | 6.000 | 6.000 |
+| Depreciação X6 | 3.250 | 5.000 | 8.250 |
+| Saldo em 31/12/X6 | 3.250 | 11.000 | 14.250 |
+| *Saldo Contábil* |  |  |  |
+| 31/12/X4 | 30.000 | 6.000 | 36.000 |
+| 31/12/X5 | 33.200 | 4.000 | 37.200 |
+| 31/12/X6 | 61.750 | 14.000 | 75.750 |
 
 Base fiscal do ativo imobilizado
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo</p></td>      <td rowspan="1" colspan="1"><p>Edifício</p></td>      <td rowspan="1" colspan="1"><p>Veículos</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo em 1/12/X4</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adições X5</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo em 31/12/X5</p></td>      <td rowspan="1" colspan="1"><p>56.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>66.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adições X6</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>15.000</p></td>      <td rowspan="1" colspan="1"><p>15.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo em 31/12/X6</p></td>      <td rowspan="1" colspan="1"><p>56.000</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>      <td rowspan="1" colspan="1"><p>81.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação acumulada</p></td>      <td rowspan="1" colspan="1"><p>10%</p></td>      <td rowspan="1" colspan="1"><p>25%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo em 31/12/X4</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>45.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação X5</p></td>      <td rowspan="1" colspan="1"><p>5.600</p></td>      <td rowspan="1" colspan="1"><p>2.500</p></td>      <td rowspan="1" colspan="1"><p>8.100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo em 31/12/X5</p></td>      <td rowspan="1" colspan="1"><p>45.600</p></td>      <td rowspan="1" colspan="1"><p>7.500</p></td>      <td rowspan="1" colspan="1"><p>53.100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação X 6</p></td>      <td rowspan="1" colspan="1"><p>5.600</p></td>      <td rowspan="1" colspan="1"><p>6.250</p></td>      <td rowspan="1" colspan="1"><p>11.850</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo em 31/12/X6</p></td>      <td rowspan="1" colspan="1"><p>51.200</p></td>      <td rowspan="1" colspan="1"><p>13.750</p></td>      <td rowspan="1" colspan="1"><p>64.950</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Base Fiscal</em></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31/12/X4</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>15.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31/12/X5</p></td>      <td rowspan="1" colspan="1"><p>10.400</p></td>      <td rowspan="1" colspan="1"><p>2.500</p></td>      <td rowspan="1" colspan="1"><p>12.900</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31/12/X6</p></td>      <td rowspan="1" colspan="1"><p>4.800</p></td>      <td rowspan="1" colspan="1"><p>11.250</p></td>      <td rowspan="1" colspan="1"><p>16.050</p></td>     </tr>    </tbody>   </table>
+|  | $ | $ | $ |
+| --- | --- | --- | --- |
+| Custo | Edifício | Veículos | Total |
+| Saldo em 1/12/X4 | 50.000 | 10.000 | 60.000 |
+| Adições X5 | 6.000 | - | 6.000 |
+| Saldo em 31/12/X5 | 56.000 | 10.000 | 66.000 |
+| Adições X6 | - | 15.000 | 15.000 |
+| Saldo em 31/12/X6 | 56.000 | 25.000 | 81.000 |
+| Depreciação acumulada | 10% | 25% |  |
+| Saldo em 31/12/X4 | 40.000 | 5.000 | 45.000 |
+| Depreciação X5 | 5.600 | 2.500 | 8.100 |
+| Saldo em 31/12/X5 | 45.600 | 7.500 | 53.100 |
+| Depreciação X 6 | 5.600 | 6.250 | 11.850 |
+| Saldo em 31/12/X6 | 51.200 | 13.750 | 64.950 |
+| *Base Fiscal* |  |  |  |
+| 31/12/X4 | 10.000 | 5.000 | 15.000 |
+| 31/12/X5 | 10.400 | 2.500 | 12.900 |
+| 31/12/X6 | 4.800 | 11.250 | 16.050 |
 
 Ativos e passivos fiscais diferidos e despesas em 31/12/X4
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Saldo</p><p>Contábil</p></td>      <td rowspan="1" colspan="1"><p>Base Fiscal</p></td>      <td rowspan="1" colspan="1"><p>Diferenças</p><p>temporárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contas a receber</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estoque</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos de desenvolvimento de produto</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>33.000</p></td>      <td rowspan="1" colspan="1"><p>33.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Imobilizado</p></td>      <td rowspan="1" colspan="1"><p>36.000</p></td>      <td rowspan="1" colspan="1"><p>15.000</p></td>      <td rowspan="1" colspan="1"><p>21.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DO ATIVO</p></td>      <td rowspan="1" colspan="1"><p>72.000</p></td>      <td rowspan="1" colspan="1"><p>50.500</p></td>      <td rowspan="1" colspan="1"><p>21.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributo sobre o lucro corrente a pagar</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contas a pagar</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multas a pagar</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo por benefícios de plano de saúde</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dívidas a longo prazo</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributo sobre o lucro diferido</p></td>      <td rowspan="1" colspan="1"><p>8.600</p></td>      <td rowspan="1" colspan="1"><p>8.600</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DO PASSIVO</p></td>      <td rowspan="1" colspan="1"><p>32.100</p></td>      <td rowspan="1" colspan="1"><p>32.100</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital social</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reserva de reavaliação</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucros acumulados</p></td>      <td rowspan="1" colspan="1"><p>34.900</p></td>      <td rowspan="1" colspan="1"><p>13.400</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DO PASSIVO E DO PATRIMÔNIO LÍQUIDO</p></td>      <td rowspan="1" colspan="1"><p>72.000</p></td>      <td rowspan="1" colspan="1"><p>50.500</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIFERENÇAS TEMPORÁRIAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>21.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo fiscal diferido</p></td>      <td rowspan="1" colspan="2"><p>21.500 a 40%</p></td>      <td rowspan="1" colspan="1"><p>8.600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativo fiscal diferido</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo fiscal diferido líquido</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>8.600</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td>$</td><td>$</td><td>$</td></tr>
+<tr><td></td><td>Saldo<br>Contábil</td><td>Base Fiscal</td><td>Diferenças<br>temporárias</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>Contas a receber</td><td>500</td><td>500</td><td>-</td></tr>
+<tr><td>Estoque</td><td>2.000</td><td>2.000</td><td>-</td></tr>
+<tr><td>Custos de desenvolvimento de produto</td><td>500</td><td>-</td><td>500</td></tr>
+<tr><td>Investimentos</td><td>33.000</td><td>33.000</td><td>-</td></tr>
+<tr><td>Imobilizado</td><td>36.000</td><td>15.000</td><td>21.000</td></tr>
+<tr><td>TOTAL DO ATIVO</td><td>72.000</td><td>50.500</td><td>21.500</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>Tributo sobre o lucro corrente a pagar</td><td>3.000</td><td>3.000</td><td>-</td></tr>
+<tr><td>Contas a pagar</td><td>500</td><td>500</td><td>-</td></tr>
+<tr><td>Multas a pagar</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Passivo por benefícios de plano de saúde</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Dívidas a longo prazo</td><td>20.000</td><td>20.000</td><td>-</td></tr>
+<tr><td>Tributo sobre o lucro diferido</td><td>8.600</td><td>8.600</td><td>-</td></tr>
+<tr><td>TOTAL DO PASSIVO</td><td>32.100</td><td>32.100</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>Capital social</td><td>5.000</td><td>5.000</td><td>-</td></tr>
+<tr><td>Reserva de reavaliação</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Lucros acumulados</td><td>34.900</td><td>13.400</td><td>-</td></tr>
+<tr><td>TOTAL DO PASSIVO E DO PATRIMÔNIO LÍQUIDO</td><td>72.000</td><td>50.500</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>DIFERENÇAS TEMPORÁRIAS</td><td></td><td></td><td>21.500</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>Passivo fiscal diferido</td><td colspan="2">21.500 a 40%</td><td>8.600</td></tr>
+<tr><td>Ativo fiscal diferido</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Passivo fiscal diferido líquido</td><td></td><td></td><td>8.600</td></tr>
+</table>
 
 Ativos e passivos fiscais diferidos e despesas em 31/12/X5
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Saldo</p><p>Contábil</p></td>      <td rowspan="1" colspan="1"><p>Base Fiscal</p></td>      <td rowspan="1" colspan="1"><p>Diferenças temporárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contas a receber</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estoque</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos de desenvolvimento de produto</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>33.000</p></td>      <td rowspan="1" colspan="1"><p>33.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Imobilizado</p></td>      <td rowspan="1" colspan="1"><p>37.200</p></td>      <td rowspan="1" colspan="1"><p>12.900</p></td>      <td rowspan="1" colspan="1"><p>24.300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DO ATIVO</p></td>      <td rowspan="1" colspan="1"><p>72.950</p></td>      <td rowspan="1" colspan="1"><p>48.400</p></td>      <td rowspan="1" colspan="1"><p>24.550</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributo sobre o lucro corrente a pagar</p></td>      <td rowspan="1" colspan="1"><p>3.570</p></td>      <td rowspan="1" colspan="1"><p>3.570</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contas a pagar</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multas a pagar</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo por benefícios de plano de saúde</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>(2.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dívidas a longo prazo</p></td>      <td rowspan="1" colspan="1"><p>12.475</p></td>      <td rowspan="1" colspan="1"><p>12.475</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributo sobre o lucro diferido</p></td>      <td rowspan="1" colspan="1"><p>9.020</p></td>      <td rowspan="1" colspan="1"><p>9.020</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DO PASSIVO</p></td>      <td rowspan="1" colspan="1"><p>28.265</p></td>      <td rowspan="1" colspan="1"><p>26.265</p></td>      <td rowspan="1" colspan="1"><p>(2.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital Social</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reserva de reavaliação</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucros acumulados</p></td>      <td rowspan="1" colspan="1"><p>39.685</p></td>      <td rowspan="1" colspan="1"><p>17.135</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DO PASSIVO E DO PAT. LÍQUIDO</p></td>      <td rowspan="1" colspan="1"><p>72.950</p></td>      <td rowspan="1" colspan="1"><p>48.400</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+|  | Saldo<br>Contábil | Base Fiscal | Diferenças temporárias |
+| --- | --- | --- | --- |
+| Contas a receber | 500 | 500 | - |
+| Estoque | 2.000 | 2.000 | - |
+| Custos de desenvolvimento de produto | 250 | - | 250 |
+| Investimentos | 33.000 | 33.000 | - |
+| Imobilizado | 37.200 | 12.900 | 24.300 |
+| TOTAL DO ATIVO | 72.950 | 48.400 | 24.550 |
+| Tributo sobre o lucro corrente a pagar | 3.570 | 3.570 | - |
+| Contas a pagar | 500 | 500 | - |
+| Multas a pagar | 700 | 700 | - |
+| Passivo por benefícios de plano de saúde | 2.000 | - | (2.000) |
+| Dívidas a longo prazo | 12.475 | 12.475 | - |
+| Tributo sobre o lucro diferido | 9.020 | 9.020 | - |
+| TOTAL DO PASSIVO | 28.265 | 26.265 | (2.000) |
+| Capital Social | 5.000 | 5.000 | - |
+| Reserva de reavaliação | - | - | - |
+| Lucros acumulados | 39.685 | 17.135 | - |
+| TOTAL DO PASSIVO E DO PAT. LÍQUIDO | 72.950 | 48.400 |  |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>DIFERENÇAS TEMPORÁRIAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>22.550</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo fiscal diferido</p></td>      <td rowspan="1" colspan="1"><p>24.550 a 40%</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>9.820</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativo fiscal diferido</p></td>      <td rowspan="1" colspan="1"><p>(2.000 a 40%)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(800)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo fiscal diferido líquido</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>9.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Menos: Passivo fiscal diferido na abertura</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(8.600)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa (receita) fiscal diferida referente a origem e reversão de diferenças temporárias</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>420</p></td>     </tr>    </tbody>   </table>
+| DIFERENÇAS TEMPORÁRIAS |  | 22.550 |
+| --- | --- | --- |
+| Passivo fiscal diferido | 24.550 a 40% | 9.820 |
+| Ativo fiscal diferido | (2.000 a 40%) | (800) |
+| Passivo fiscal diferido líquido |  | 9.020 |
+| Menos: Passivo fiscal diferido na abertura |  | (8.600) |
+| Despesa (receita) fiscal diferida referente a origem e reversão de diferenças temporárias |  | 420 |
 
 Ativos, passivos fiscais diferidos e despesas em 31/12/X6
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Saldo Contábil</p></td>      <td rowspan="1" colspan="1"><p>Base Fiscal</p></td>      <td rowspan="1" colspan="1"><p>Diferenças temporárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contas a receber</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estoque</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos de desenvolvimento de produto</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>33.000</p></td>      <td rowspan="1" colspan="1"><p>33.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Imobilizado</p></td>      <td rowspan="1" colspan="1"><p>75.750</p></td>      <td rowspan="1" colspan="1"><p>16.050</p></td>      <td rowspan="1" colspan="1"><p>59.700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DO ATIVO</p></td>      <td rowspan="1" colspan="1"><p>111.250</p></td>      <td rowspan="1" colspan="1"><p>51.550</p></td>      <td rowspan="1" colspan="1"><p>59.700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributo sobre o lucro corrente a pagar</p></td>      <td rowspan="1" colspan="1"><p>2.359</p></td>      <td rowspan="1" colspan="1"><p>2.359</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contas a pagar</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multas a pagar</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo por benefícios de plano de saúde</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>(3.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dívidas a longo prazo</p></td>      <td rowspan="1" colspan="1"><p>12.805</p></td>      <td rowspan="1" colspan="1"><p>12.805</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributo sobre o lucro diferido</p></td>      <td rowspan="1" colspan="1"><p>19.845</p></td>      <td rowspan="1" colspan="1"><p>19.845</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DO PASSIVO</p></td>      <td rowspan="1" colspan="1"><p>39.209</p></td>      <td rowspan="1" colspan="1"><p>36.209</p></td>      <td rowspan="1" colspan="1"><p>(3.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital Social</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reserva de reavaliação</p></td>      <td rowspan="1" colspan="1"><p>19.637</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucros acumulados</p></td>      <td rowspan="1" colspan="1"><p>47.404</p></td>      <td rowspan="1" colspan="1"><p>19.341</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DO PASSIVO E DO PAT. LÍQUIDO</p></td>      <td rowspan="1" colspan="1"><p>111.250</p></td>      <td rowspan="1" colspan="1"><p>51.550</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+|  | Saldo Contábil | Base Fiscal | Diferenças temporárias |
+| --- | --- | --- | --- |
+| Contas a receber | 500 | 500 | - |
+| Estoque | 2.000 | 2.000 | - |
+| Custos de desenvolvimento de produto | - | - | - |
+| Investimentos | 33.000 | 33.000 | - |
+| Imobilizado | 75.750 | 16.050 | 59.700 |
+| TOTAL DO ATIVO | 111.250 | 51.550 | 59.700 |
+| Tributo sobre o lucro corrente a pagar | 2.359 | 2.359 | - |
+| Contas a pagar | 500 | 500 | - |
+| Multas a pagar | 700 | 700 | - |
+| Passivo por benefícios de plano de saúde | 3.000 | - | (3.000) |
+| Dívidas a longo prazo | 12.805 | 12.805 | - |
+| Tributo sobre o lucro diferido | 19.845 | 19.845 | - |
+| TOTAL DO PASSIVO | 39.209 | 36.209 | (3.000) |
+| Capital Social | 5.000 | 5.000 | - |
+| Reserva de reavaliação | 19.637 | - |  |
+| Lucros acumulados | 47.404 | 19.341 | - |
+| TOTAL DO PASSIVO E DO PAT. LÍQUIDO | 111.250 | 51.550 |  |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>DIFERENÇAS TEMPORÁRIAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>56.700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo fiscal diferido</p></td>      <td rowspan="1" colspan="1"><p>59.700 a 35%</p></td>      <td rowspan="1" colspan="1"><p>20.895</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativo fiscal diferido</p></td>      <td rowspan="1" colspan="1"><p>(3.000 a 35%)</p></td>      <td rowspan="1" colspan="1"><p>(1.050)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo fiscal diferido líquido</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>19.845</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Menos: Passivo fiscal diferido na abertura</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(9.020)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ajuste no passivo fiscal diferido de abertura resultante da redução na alíquota do tributo</p></td>      <td rowspan="1" colspan="1"><p>22.550 a 5%</p></td>      <td rowspan="1" colspan="1"><p>1.127</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributo diferido atribuível à reserva de reavaliação</p></td>      <td rowspan="1" colspan="1"><p>31.800 a 35%</p></td>      <td rowspan="1" colspan="1"><p>(11.130)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa (receita) fiscal diferida relacionada com a origem e reversão de diferenças temporárias</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>822</p></td>     </tr>    </tbody>   </table>
+| DIFERENÇAS TEMPORÁRIAS |  | 56.700 |
+| --- | --- | --- |
+| Passivo fiscal diferido | 59.700 a 35% | 20.895 |
+| Ativo fiscal diferido | (3.000 a 35%) | (1.050) |
+| Passivo fiscal diferido líquido |  | 19.845 |
+| Menos: Passivo fiscal diferido na abertura |  | (9.020) |
+| Ajuste no passivo fiscal diferido de abertura resultante da redução na alíquota do tributo | 22.550 a 5% | 1.127 |
+| Tributo diferido atribuível à reserva de reavaliação | 31.800 a 35% | (11.130) |
+| Despesa (receita) fiscal diferida relacionada com a origem e reversão de diferenças temporárias |  | 822 |
 
 Exemplo 3 - Combinação de negócios
 
@@ -911,7 +1124,14 @@ Em 1º de janeiro de X5, a entidade A adquiriu 100 por cento das ações da enti
 
 O valor justo dos ativos identificáveis adquiridos e os passivos assumidos (excluindo os ativos e passivos fiscais diferidos) por A são demonstrados na tabela a seguir, juntamente com suas bases fiscais na jurisdição fiscal de B e as diferenças temporárias resultantes.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Valores reconhecidos na aquisição</p></td>      <td rowspan="1" colspan="1"><p>Base Fiscal</p></td>      <td rowspan="1" colspan="1"><p>Diferenças Temporárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Imobilizado</p></td>      <td rowspan="1" colspan="1"><p>270</p></td>      <td rowspan="1" colspan="1"><p>155</p></td>      <td rowspan="1" colspan="1"><p>115</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contas a receber</p></td>      <td rowspan="1" colspan="1"><p>210</p></td>      <td rowspan="1" colspan="1"><p>210</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estoque</p></td>      <td rowspan="1" colspan="1"><p>174</p></td>      <td rowspan="1" colspan="1"><p>124</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obrigações por benefícios de aposentadoria</p></td>      <td rowspan="1" colspan="1"><p>(30)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>(30)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contas a pagar</p></td>      <td rowspan="1" colspan="1"><p>(120)</p></td>      <td rowspan="1" colspan="1"><p>(120)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos identificáveis adquiridos e passivos assumidos, excluindo tributo diferido</p></td>      <td rowspan="1" colspan="1"><p>504</p></td>      <td rowspan="1" colspan="1"><p>369</p></td>      <td rowspan="1" colspan="1"><p>135</p></td>     </tr>    </tbody>   </table>
+|  | Valores reconhecidos na aquisição | Base Fiscal | Diferenças Temporárias |
+| --- | --- | --- | --- |
+| Imobilizado | 270 | 155 | 115 |
+| Contas a receber | 210 | 210 | - |
+| Estoque | 174 | 124 | 50 |
+| Obrigações por benefícios de aposentadoria | (30) | - | (30) |
+| Contas a pagar | (120) | (120) | - |
+| Ativos identificáveis adquiridos e passivos assumidos, excluindo tributo diferido | 504 | 369 | 135 |
 
 O ativo fiscal diferido das obrigações por benefícios de aposentadoria é compensado contra os passivos fiscais diferidos advindos do imobilizado e estoque (consultar item 74 do Pronunciamento).
 
@@ -919,19 +1139,30 @@ Nenhuma dedução está disponível na jurisdição fiscal de B para o custo do 
 
 O valor contábil, nas demonstrações contábeis consolidadas de A, de seus investimentos em B é apurado como segue:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Valor justo de ativos identificáveis adquiridos e passivos assumidos, excluindo tributo diferido</p></td>      <td rowspan="1" colspan="1"><p>504</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo fiscal diferido (135 a 40%)</p></td>      <td rowspan="1" colspan="1"><p>(54)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor justo de bens identificáveis adquiridos e passivos assumidos</p></td>      <td rowspan="1" colspan="1"><p>450</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ágio derivado da expectativa de rentabilidade futura (goodwill)</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor contábil</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>    </tbody>   </table>
+| Valor justo de ativos identificáveis adquiridos e passivos assumidos, excluindo tributo diferido | 504 |
+| --- | --- |
+| Passivo fiscal diferido (135 a 40%) | (54) |
+| Valor justo de bens identificáveis adquiridos e passivos assumidos | 450 |
+| Ágio derivado da expectativa de rentabilidade futura (goodwill) | 150 |
+| Valor contábil | 600 |
 
 Porque, na data da aquisição, a base fiscal na jurisdição fiscal de A do investimento de A em B é $ 600, nenhuma diferença temporária está associada na jurisdição fiscal de A com o investimento.
 
 Durante X5, o patrimônio líquido de B (incorporando os ajustes do valor justo produzido como resultado das combinações de negócios) mudou como segue:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Em 1º de janeiro de X5</p></td>      <td rowspan="1" colspan="1"><p>450</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro retido em X5 (lucro líquido de $ 150, menos dividendo a</p><p>pagar de $ 80)</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Em 31 de dezembro de X5</p></td>      <td rowspan="1" colspan="1"><p>520</p></td>     </tr>    </tbody>   </table>
+| Em 1º de janeiro de X5 | 450 |
+| --- | --- |
+| Lucro retido em X5 (lucro líquido de $ 150, menos dividendo a<br>pagar de $ 80) | 70 |
+| Em 31 de dezembro de X5 | 520 |
 
 A reconhece um passivo para algum tributo retido na fonte ou outros tributos que irão incorrer nos dividendos a receber de $ 80.
 
 Em 31 de dezembro de X5, o valor contábil dos investimentos de A em B, excluindo dividendos a receber, é a seguinte:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Ativos Líquidos de<em>B</em></p></td>      <td rowspan="1" colspan="1"><p>520</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ágio derivado da expectativa de rentabilidade futura (<em>goodwill</em>)</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor contábil</p></td>      <td rowspan="1" colspan="1"><p>670</p></td>     </tr>    </tbody>   </table>
+| Ativos Líquidos de*B* | 520 |
+| --- | --- |
+| Ágio derivado da expectativa de rentabilidade futura (*goodwill*) | 150 |
+| Valor contábil | 670 |
 
 A diferença temporária associada com o correspondente investimento de A é $ 70. Esse valor é igual ao lucro retido acumulado desde a data da aquisição.
 
@@ -949,15 +1180,35 @@ A entidade recebe um empréstimo conversível sem juros de $ 1.000 em 31 de deze
 
 As diferenças temporárias associadas com o componente passivo, o passivo fiscal diferido resultante e a despesa e receita tributárias diferidas são como segue:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="4"><p><em>Ano ($)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>X4</p></td>      <td rowspan="1" colspan="1"><p>X5</p></td>      <td rowspan="1" colspan="1"><p>X6</p></td>      <td rowspan="1" colspan="1"><p>X7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor contábil do componente passivo</p></td>      <td rowspan="1" colspan="1"><p>751</p></td>      <td rowspan="1" colspan="1"><p>826</p></td>      <td rowspan="1" colspan="1"><p>909</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Base fiscal</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diferença temporária tributável</p></td>      <td rowspan="1" colspan="1"><p>249</p></td>      <td rowspan="1" colspan="1"><p>174</p></td>      <td rowspan="1" colspan="1"><p>91</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo fiscal diferido na abertura de 40%</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributo diferido debitado no patrimônio</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa (receita) tributária diferida</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>(30)</p></td>      <td rowspan="1" colspan="1"><p>(33)</p></td>      <td rowspan="1" colspan="1"><p>(37)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo fiscal diferido no fechamento a 40%</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td colspan="4"><em>Ano ($)</em></td></tr>
+<tr><td></td><td>X4</td><td>X5</td><td>X6</td><td>X7</td></tr>
+<tr><td>Valor contábil do componente passivo</td><td>751</td><td>826</td><td>909</td><td>1.000</td></tr>
+<tr><td>Base fiscal</td><td>1.000</td><td>1.000</td><td>1.000</td><td>1.000</td></tr>
+<tr><td>Diferença temporária tributável</td><td>249</td><td>174</td><td>91</td><td>-</td></tr>
+<tr><td>Passivo fiscal diferido na abertura de 40%</td><td>0</td><td>100</td><td>70</td><td>37</td></tr>
+<tr><td>Tributo diferido debitado no patrimônio</td><td>100</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Despesa (receita) tributária diferida</td><td>-</td><td>(30)</td><td>(33)</td><td>(37)</td></tr>
+<tr><td>Passivo fiscal diferido no fechamento a 40%</td><td>100</td><td>70</td><td>37</td><td>-</td></tr>
+</table>
 
 Conforme explicado no item 23 do Pronunciamento, em 31 de dezembro de X4 a entidade reconhece o passivo fiscal diferido resultante ajustando o valor contábil inicial do componente de patrimônio da dívida conversível. Portanto, os valores reconhecidos naquela data são os seguintes:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Componente passivo</p></td>      <td rowspan="1" colspan="1"><p>751</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo fiscal diferido</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Componente do patrimônio líquido ( 249 menos 100)</p></td>      <td rowspan="1" colspan="1"><p>149</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>     </tr>    </tbody>   </table>
+| Componente passivo | 751 |
+| --- | --- |
+| Passivo fiscal diferido | 100 |
+| Componente do patrimônio líquido ( 249 menos 100) | 149 |
+|  | 1.000 |
 
 Mudanças subsequentes no passivo fiscal diferido são reconhecidas no resultado como tributos sobre o lucro (consultar item 23 do Pronunciamento). Portanto, os lucros ou prejuízos da entidade incluem o seguinte:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="4"><p>Ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>X4</p></td>      <td rowspan="1" colspan="1"><p>X5</p></td>      <td rowspan="1" colspan="1"><p>X6</p></td>      <td rowspan="1" colspan="1"><p>X7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa de juros (desconto imputado)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>83</p></td>      <td rowspan="1" colspan="1"><p>91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa (receita) tributária diferida</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>(30)</p></td>      <td rowspan="1" colspan="1"><p>(33)</p></td>      <td rowspan="1" colspan="1"><p>(37)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>54</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td colspan="4">Ano</td></tr>
+<tr><td></td><td>X4</td><td>X5</td><td>X6</td><td>X7</td></tr>
+<tr><td>Despesa de juros (desconto imputado)</td><td>-</td><td>75</td><td>83</td><td>91</td></tr>
+<tr><td>Despesa (receita) tributária diferida</td><td>-</td><td>(30)</td><td>(33)</td><td>(37)</td></tr>
+<tr><td></td><td>-</td><td>45</td><td>50</td><td>54</td></tr>
+</table>
 
 Exemplo 5 - Transação de pagamento baseado em ações
 
@@ -969,41 +1220,90 @@ Conforme explicado no item 68C do Pronunciamento, se a dedução do tributo (ou 
 
 A alíquota de tributo da entidade é 40 por cento. As opções foram outorgadas no início do ano 1, conferidas ao final do ano 3 e foram exercidas ao final do ano 5. Detalhes da despesa reconhecida pelo consumo de serviços recebidos de empregados em cada período contábil, o número de opções consideráveis em cada ano findo e o valor intrínseco das opções em cada ano findo são os seguintes:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Despesa com serviços de empregados</p></td>      <td rowspan="1" colspan="1"><p>Número de opções ao final do ano</p></td>      <td rowspan="1" colspan="1"><p>Valor intrínseco por opção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano 1</p></td>      <td rowspan="1" colspan="1"><p>188.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano 2</p></td>      <td rowspan="1" colspan="1"><p>185.000</p></td>      <td rowspan="1" colspan="1"><p>45.000</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano 3</p></td>      <td rowspan="1" colspan="1"><p>190.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano 4</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano 5</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>    </tbody>   </table>
+|  | Despesa com serviços de empregados | Número de opções ao final do ano | Valor intrínseco por opção |
+| --- | --- | --- | --- |
+| Ano 1 | 188.000 | 50.000 | 5 |
+| Ano 2 | 185.000 | 45.000 | 8 |
+| Ano 3 | 190.000 | 40.000 | 13 |
+| Ano 4 | 0 | 40.000 | 17 |
+| Ano 5 | 0 | 40.000 | 20 |
 
 A entidade reconhece o ativo fiscal diferido e a receita tributária diferida nos anos 1 a 4 e a receita tributária corrente no ano 5, como segue. Nos anos 4 e 5, algumas das receitas tributárias corrente e diferida são reconhecidas diretamente no patrimônio, porque a dedução do tributo estimado (e atual) excede a despesa de remuneração acumulada.
 
 Ano 1
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Ativo fiscal diferido e receita tributária diferida:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>($ 50.000 x 5 x 1/3 <sup>(a)</sup> x 0,40) =</p></td>      <td rowspan="1" colspan="1"><p>33.333</p></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr> <td rowspan="1" colspan="1"><p>Ativo fiscal diferido e receita tributária diferida:</p></td> <td rowspan="1" colspan="1"></td> </tr> <tr> <td rowspan="1" colspan="1"><p>($ 50.000 x 5 x 1/3 <sup>(a)</sup> x 0,40) =</p></td> <td rowspan="1" colspan="1"><p>33.333</p></td> </tr> </tbody> </table>
 
 (a) a base fiscal dos serviços recebidos de empregados é baseada no valor intrínseco das opções, e aquelas opções foram concedidas para serviços de três anos. Considerando que somente os serviços de um ano foram recebidos até a data, é necessário multiplicar o valor intrínseco da opção por um terço para se chegar ao valor base dos serviços fornecidos pelos empregados no ano 1.
 
 A receita tributária diferida é reconhecida totalmente no resultado, porque a dedução de tributo futuro estimado de $ 83.333 (50.000 x 5 x 1/3) é menor do que a despesa de remuneração acumulada de $ 188.000.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Ano 2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativo fiscal diferido ao final do ano:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(45.000 x 8 x 2/3 x 0,40) =</p></td>      <td rowspan="1" colspan="1"><p>96.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Menos o ativo fiscal diferido no início do ano</p></td>      <td rowspan="1" colspan="1"><p>(33.333)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita tributária diferida para o ano</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>62.667*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*esse valor consiste do seguinte:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita tributária diferida pela diferença temporária entre a base fiscal dos serviços recebidos do empregado durante o ano e seu valor de compensação zero: (45.0000 x 8 x 1/3 x 0,40)</p></td>      <td rowspan="1" colspan="1"><p>48.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributo sobre o lucro, resultante de ajuste na base fiscal dos serviços recebidos do empregado nos anos anteriores:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(a) aumento no valor intrínseco:</p><p>(45.000 x 3 x 1/3 x 0,40)</p></td>      <td rowspan="1" colspan="1"><p>18.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(b) redução no número de opções:</p><p>(5.000 x 5 x 1/3 x 0,40)</p></td>      <td rowspan="1" colspan="1"><p>(3.333)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita tributária diferida para o ano</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>62.667</p></td>     </tr>    </tbody>   </table>
+| Ano 2 |  |  |
+| --- | --- | --- |
+| Ativo fiscal diferido ao final do ano: |  |  |
+| (45.000 x 8 x 2/3 x 0,40) = | 96.000 |  |
+| Menos o ativo fiscal diferido no início do ano | (33.333) |  |
+| Receita tributária diferida para o ano |  | 62.667\* |
+| \*esse valor consiste do seguinte: |  |  |
+| Receita tributária diferida pela diferença temporária entre a base fiscal dos serviços recebidos do empregado durante o ano e seu valor de compensação zero: (45.0000 x 8 x 1/3 x 0,40) | 48.000 |  |
+| Tributo sobre o lucro, resultante de ajuste na base fiscal dos serviços recebidos do empregado nos anos anteriores: |  |  |
+| (a) aumento no valor intrínseco:<br>(45.000 x 3 x 1/3 x 0,40) | 18.000 |  |
+| (b) redução no número de opções:<br>(5.000 x 5 x 1/3 x 0,40) | (3.333) |  |
+| Receita tributária diferida para o ano |  | 62.667 |
 
 A receita tributária diferida é reconhecida totalmente no resultado porque a dedução do tributo futuro estimado de $ 240.000 ($ 45.000 x 8 x 2/3) é menor do que a despesa de remuneração acumulada de $ 373.000 ($ 188.000 + $ 185.000).
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p><em>Ano 3</em></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativo fiscal diferido no final do ano:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(40.000 x 13 x 0,40) =</p></td>      <td rowspan="1" colspan="1"><p>208.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Menos o ativo fiscal diferido no início do ano</p></td>      <td rowspan="1" colspan="1"><p>(96.000)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita tributária diferida para o ano</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>112.000</p></td>     </tr>    </tbody>   </table>
+| *Ano 3* |  |  |
+| --- | --- | --- |
+| Ativo fiscal diferido no final do ano: |  |  |
+| (40.000 x 13 x 0,40) = | 208.000 |  |
+| Menos o ativo fiscal diferido no início do ano | (96.000) |  |
+| Receita tributária diferida para o ano |  | 112.000 |
 
 A receita tributária diferida é reconhecida totalmente no resultado porque a dedução do tributo futuro estimado de $ 520.000 ($ 40.000 x 13) é menor do que a despesa de remuneração acumulada de $ 563.000 ($ 188.000 + $ 185.000 + $ 190.000).
 
 Ano 4
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Ativo fiscal diferido no final do ano:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>($ 40.000 x 17 x 0,40) =</p></td>      <td rowspan="1" colspan="1"><p>272.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Menos o ativo fiscal diferido no início do ano</p></td>      <td rowspan="1" colspan="1"><p>(208.000)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita tributária diferida para o ano</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>64.000</p></td>     </tr>    </tbody>   </table>
+| Ativo fiscal diferido no final do ano: |  |  |
+| --- | --- | --- |
+| ($ 40.000 x 17 x 0,40) = | 272.000 |  |
+| Menos o ativo fiscal diferido no início do ano | (208.000) |  |
+| Receita tributária diferida para o ano |  | 64.000 |
 
 A receita tributária diferida é reconhecida parcialmente no resultado e parcialmente diretamente no patrimônio líquido, como segue:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Dedução do tributo futuro estimado ($ 40.000 x 17) =</p></td>      <td rowspan="1" colspan="1"><p>680.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa de remuneração acumulada</p></td>      <td rowspan="1" colspan="1"><p>563.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Excesso de dedução de tributo</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>117.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita tributária diferida para o ano</p></td>      <td rowspan="1" colspan="1"><p>64.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Excesso reconhecido diretamente no patrimônio ($ 117.000 x 0,40) =</p></td>      <td rowspan="1" colspan="1"><p>46.800</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecido no resultado</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>17.200</p></td>     </tr>    </tbody>   </table>
+| Dedução do tributo futuro estimado ($ 40.000 x 17) = | 680.000 |  |
+| --- | --- | --- |
+| Despesa de remuneração acumulada | 563.000 |  |
+| Excesso de dedução de tributo |  | 117.000 |
+| Receita tributária diferida para o ano | 64.000 |  |
+| Excesso reconhecido diretamente no patrimônio ($ 117.000 x 0,40) = | 46.800 |  |
+| Reconhecido no resultado |  | 17.200 |
 
 Ano 5
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Despesa tributária diferida (reversão do ativo fiscal diferido)</p></td>      <td rowspan="1" colspan="1"><p>272.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor reconhecido diretamente no patrimônio (reversão da receita tributária diferida acumulada, reconhecida diretamente no patrimônio)</p></td>      <td rowspan="1" colspan="1"><p>46.800</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor reconhecido no resultado</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225.200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita tributária corrente baseada no valor intrínseco das opções na data do exercício</p><p>($40.000 x 20 x 0,40) =</p></td>      <td rowspan="1" colspan="1"><p>320.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor reconhecido no resultado</p><p>($563.000 x 0,40) =</p></td>      <td rowspan="1" colspan="1"><p>225.200</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor reconhecido diretamente no patrimônio</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>94.800</p></td>     </tr>    </tbody>   </table>
+| Despesa tributária diferida (reversão do ativo fiscal diferido) | 272.000 |  |
+| --- | --- | --- |
+| Valor reconhecido diretamente no patrimônio (reversão da receita tributária diferida acumulada, reconhecida diretamente no patrimônio) | 46.800 |  |
+| Valor reconhecido no resultado |  | 225.200 |
+| Receita tributária corrente baseada no valor intrínseco das opções na data do exercício<br>($40.000 x 20 x 0,40) = | 320.000 |  |
+| Valor reconhecido no resultado<br>($563.000 x 0,40) = | 225.200 |  |
+| Valor reconhecido diretamente no patrimônio |  | 94.800 |
 
 Resumo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="4"><p>Demonstração do resultado</p></td>      <td rowspan="1" colspan="2"><p>Balanço Patrimonial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Despesas com serviços de empregados</p></td>      <td rowspan="1" colspan="1"><p>Despesa (receita) tributária corrente</p></td>      <td rowspan="1" colspan="1"><p>Despesa (receita) tributária diferida</p></td>      <td rowspan="1" colspan="1"><p>Despesa (receita) tributária total</p></td>      <td rowspan="1" colspan="1"><p>Patrimônio líquido</p></td>      <td rowspan="1" colspan="1"><p>Ativo fiscal diferido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano 1</p></td>      <td rowspan="1" colspan="1"><p>188.000</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>(33.333)</p></td>      <td rowspan="1" colspan="1"><p>(33.333)</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>33.333</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano 2</p></td>      <td rowspan="1" colspan="1"><p>185.000</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>(62.667)</p></td>      <td rowspan="1" colspan="1"><p>(62.667)</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>96.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano 3</p></td>      <td rowspan="1" colspan="1"><p>190.000</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>(112.000)</p></td>      <td rowspan="1" colspan="1"><p>(112.000)</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>208.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano 4</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>(17.200)</p></td>      <td rowspan="1" colspan="1"><p>(17.200)</p></td>      <td rowspan="1" colspan="1"><p>(46.800)</p></td>      <td rowspan="1" colspan="1"><p>272.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano 5</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>(225.200)</p></td>      <td rowspan="1" colspan="1"><p>225.200</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>46.800</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(94.800)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Totais</p></td>      <td rowspan="1" colspan="1"><p>563.000</p></td>      <td rowspan="1" colspan="1"><p>(225.200)</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>(225.200)</p></td>      <td rowspan="1" colspan="1"><p>(94.800)</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td colspan="4">Demonstração do resultado</td><td colspan="2">Balanço Patrimonial</td></tr>
+<tr><td></td><td>Despesas com serviços de empregados</td><td>Despesa (receita) tributária corrente</td><td>Despesa (receita) tributária diferida</td><td>Despesa (receita) tributária total</td><td>Patrimônio líquido</td><td>Ativo fiscal diferido</td></tr>
+<tr><td>Ano 1</td><td>188.000</td><td>0</td><td>(33.333)</td><td>(33.333)</td><td>0</td><td>33.333</td></tr>
+<tr><td>Ano 2</td><td>185.000</td><td>0</td><td>(62.667)</td><td>(62.667)</td><td>0</td><td>96.000</td></tr>
+<tr><td>Ano 3</td><td>190.000</td><td>0</td><td>(112.000)</td><td>(112.000)</td><td>0</td><td>208.000</td></tr>
+<tr><td>Ano 4</td><td>0</td><td>0</td><td>(17.200)</td><td>(17.200)</td><td>(46.800)</td><td>272.000</td></tr>
+<tr><td>Ano 5</td><td>0</td><td>(225.200)</td><td>225.200</td><td>0</td><td>46.800</td><td>0</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td>(94.800)</td><td></td></tr>
+<tr><td>Totais</td><td>563.000</td><td>(225.200)</td><td>0</td><td>(225.200)</td><td>(94.800)</td><td>0</td></tr>
+</table>
 
 Exemplo 6 - Planos de substituição em combinação de negócios
 
@@ -1015,17 +1315,34 @@ A Entidade A mensura os ativos líquidos identificáveis obtidos da combinação
 
 O ágio derivado da expectativa de rentabilidade futura (goodwill) é calculado como segue:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamento em dinheiro</p></td>      <td rowspan="1" colspan="1"><p>400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Planos de substituição mensurados ao valor de mercado</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do pagamento transferido</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos líquidos identificáveis, excluindo ativos e passivos fiscais diferidos</p></td>      <td rowspan="1" colspan="1"><p>(450)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativo fiscal diferido</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo fiscal diferido</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ágio derivado da expectativa de rentabilidade futura (goodwill)</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>     </tr>    </tbody>   </table>
+|  | $ |
+| --- | --- |
+| Pagamento em dinheiro | 400 |
+| Planos de substituição mensurados ao valor de mercado | 100 |
+| Total do pagamento transferido | 500 |
+| Ativos líquidos identificáveis, excluindo ativos e passivos fiscais diferidos | (450) |
+| Ativo fiscal diferido | 32 |
+| Passivo fiscal diferido | 60 |
+| Ágio derivado da expectativa de rentabilidade futura (goodwill) | 78 |
 
 As reduções no valor contábil do ágio derivado da expectativa de rentabilidade futura (goodwill) não são dedutíveis para fins fiscais. De acordo com o item 15(a) do Pronunciamento, a Entidade A não reconhece nenhum passivo fiscal diferido para diferença temporária tributável associada com o ágio derivado da expectativa de rentabilidade futura (goodwill) reconhecido na combinação de negócios.
 
 O lançamento contábil para a combinação de negócios é o seguinte:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p><em>Goodwill</em></p></td>      <td rowspan="1" colspan="1"><p>78</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Ativos líquidos identificáveis</p></td>      <td rowspan="1" colspan="1"><p>450</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Ativo fiscal diferido</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Caixa</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Patrimônio (plano de substituição)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Passivo fiscal diferido</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>    </tbody>   </table>
+|  |  | $ | $ |
+| --- | --- | --- | --- |
+| D | *Goodwill* | 78 |  |
+| D | Ativos líquidos identificáveis | 450 |  |
+| D | Ativo fiscal diferido | 32 |  |
+| C | Caixa |  | 400 |
+| C | Patrimônio (plano de substituição) |  | 100 |
+| C | Passivo fiscal diferido |  | 60 |
 
 Em 31 de dezembro de 20X1, o valor intrínseco dos planos de substituição é $ 120. A Entidade A reconhece o ativo fiscal diferido de $ 48 ($ 120 x 40%). A Entidade A reconhece a receita tributária diferida de $ 16 ($ 48 - 32) do aumento do valor intrínseco dos planos de substituição. O lançamento contábil é como segue:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Ativo fiscal diferido</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Receita tributária diferida</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>16</p></td>     </tr>    </tbody>   </table>
+| D | Ativo fiscal diferido | 16 |  |
+| --- | --- | --- | --- |
+| C | Receita tributária diferida |  | 16 |
 
 Se os planos de substituição não tivessem sido dedutíveis para fins fiscais sob a lei fiscal atual, a Entidade A não teria reconhecido o ativo de imposto diferido na data da aquisição. A Entidade A teria contabilizado quaisquer eventos subsequentes que resultassem na dedução do tributo relacionada com o plano de substituição na receita ou despesa de imposto diferido do período no qual o evento subsequente ocorreu.
 
@@ -1037,7 +1354,12 @@ Instrumentos de dívida
 
 Em 31 de dezembro de 20X1, a entidade Z detém uma carteira de três instrumentos de dívida:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de dívida</p></td>      <td rowspan="1" colspan="1"><p>Custo</p></td>      <td rowspan="1" colspan="1"><p>Valor justo</p></td>      <td rowspan="1" colspan="1"><p>Taxa de juros contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>2.000.000</p></td>      <td rowspan="1" colspan="1"><p>1.942.857</p></td>      <td rowspan="1" colspan="1"><p>2,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>750.000</p></td>      <td rowspan="1" colspan="1"><p>778.571</p></td>      <td rowspan="1" colspan="1"><p>9,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>2.000.000</p></td>      <td rowspan="1" colspan="1"><p>1.961.905</p></td>      <td rowspan="1" colspan="1"><p>3,00%</p></td>     </tr>    </tbody>   </table>
+| Instrumento de dívida | Custo | Valor justo | Taxa de juros contratual |
+| --- | --- | --- | --- |
+|  | $ | $ |  |
+| A | 2.000.000 | 1.942.857 | 2,00% |
+| B | 750.000 | 778.571 | 9,00% |
+| C | 2.000.000 | 1.961.905 | 3,00% |
 
 A entidade Z adquiriu todos os instrumentos de dívida em emissão pelo seu valor nominal. Os termos dos instrumentos de dívida exigem que o emitente pague o valor nominal dos títulos de dívida no seu vencimento, em 31 de dezembro de 20X2.
 
@@ -1071,7 +1393,13 @@ Diferença temporária
 
 No final de 20X1, a entidade Z identifica as seguintes diferenças temporárias:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Valor contábil</p></td>      <td rowspan="1" colspan="1"><p>Base tributária</p></td>      <td rowspan="1" colspan="1"><p>Diferenças temporárias tributáveis</p></td>      <td rowspan="1" colspan="1"><p>Diferenças temporárias dedutíveis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de dívida A</p></td>      <td rowspan="1" colspan="1"><p>1.942.857</p></td>      <td rowspan="1" colspan="1"><p>2.000.000</p></td>      <td rowspan="1" colspan="1"><p>-.-</p></td>      <td rowspan="1" colspan="1"><p>57.143</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de dívida B</p></td>      <td rowspan="1" colspan="1"><p>778.571</p></td>      <td rowspan="1" colspan="1"><p>750.000</p></td>      <td rowspan="1" colspan="1"><p>28.571</p></td>      <td rowspan="1" colspan="1"><p>-.-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de dívida C</p></td>      <td rowspan="1" colspan="1"><p>1.961.905</p></td>      <td rowspan="1" colspan="1"><p>2.000.000</p></td>      <td rowspan="1" colspan="1"><p>-.-</p></td>      <td rowspan="1" colspan="1"><p>38.095</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros recursos</p></td>      <td rowspan="1" colspan="1"><p>-.-</p></td>      <td rowspan="1" colspan="1"><p>-.-</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>430.000</p></td>     </tr>    </tbody>   </table>
+|  | Valor contábil | Base tributária | Diferenças temporárias tributáveis | Diferenças temporárias dedutíveis |
+| --- | --- | --- | --- | --- |
+|  | $ | $ | $ | $ |
+| Instrumento de dívida A | 1.942.857 | 2.000.000 | -.- | 57.143 |
+| Instrumento de dívida B | 778.571 | 750.000 | 28.571 | -.- |
+| Instrumento de dívida C | 1.961.905 | 2.000.000 | -.- | 38.095 |
+| Outros recursos | -.- | -.- | 50.000 | 430.000 |
 
 A diferença entre o valor contábil de ativo ou passivo e sua base fiscal dá origem à diferença temporária dedutível (tributável) (ver itens 20 e 26 (d)). Isso ocorre porque diferenças temporárias dedutíveis (tributáveis) são diferenças entre o valor contábil de ativo ou passivo no balanço patrimonial e a sua base fiscal, o que irá resultar em valores que são dedutíveis (passivo) na determinação do lucro tributável (prejuízo fiscal) de períodos futuros, quando o valor do ativo ou passivo for recuperado ou liquidado (ver item 5).
 
@@ -1101,7 +1429,20 @@ Passo 1: Utilização de diferenças temporárias dedutíveis devido à reversã
 
 A entidade Z deve avaliar primeiramente a existência de diferenças temporárias tributáveis, conforme é especificado a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Reversão esperada de diferenças temporárias dedutíveis em 20X2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>De instrumento de dívida A</p></td>      <td rowspan="1" colspan="1"><p>57.143</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>De outras fontes</p></td>      <td rowspan="1" colspan="1"><p>430.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Reversão total de diferenças temporárias dedutíveis</p></td>      <td rowspan="1" colspan="1"><p>487.143</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Reversão esperada de diferenças temporárias tributáveis em 20X2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>De instrumento de dívida B</p></td>      <td rowspan="1" colspan="1"><p>(28.571)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>De outras fontes</p></td>      <td rowspan="1" colspan="1"><p>(50.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Reversão total de diferenças temporárias tributáveis</p></td>      <td rowspan="1" colspan="1"><p>(78.571)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Utilização com base na reversão de diferenças temporárias tributáveis (Passo 1)</p></td>      <td rowspan="1" colspan="1"><p>78.571</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Diferenças temporárias dedutíveis restantes passíveis de serem avaliadas para utilização no Passo 2 (487.143 - 78.571)</p></td>      <td rowspan="1" colspan="1"><p>408.572</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td></td><td>$</td></tr>
+<tr><td colspan="3">Reversão esperada de diferenças temporárias dedutíveis em 20X2</td></tr>
+<tr><td></td><td>De instrumento de dívida A</td><td>57.143</td></tr>
+<tr><td></td><td>De outras fontes</td><td>430.000</td></tr>
+<tr><td colspan="2">Reversão total de diferenças temporárias dedutíveis</td><td>487.143</td></tr>
+<tr><td colspan="3">Reversão esperada de diferenças temporárias tributáveis em 20X2</td></tr>
+<tr><td></td><td>De instrumento de dívida B</td><td>(28.571)</td></tr>
+<tr><td></td><td>De outras fontes</td><td>(50.000)</td></tr>
+<tr><td colspan="2">Reversão total de diferenças temporárias tributáveis</td><td>(78.571)</td></tr>
+<tr><td colspan="2">Utilização com base na reversão de diferenças temporárias tributáveis (Passo 1)</td><td>78.571</td></tr>
+<tr><td colspan="2">Diferenças temporárias dedutíveis restantes passíveis de serem avaliadas para utilização no Passo 2 (487.143 - 78.571)</td><td>408.572</td></tr>
+</table>
 
 Na Etapa 1, a entidade Z pode reconhecer o ativo fiscal diferido em relação à diferença temporária dedutível de $ 78.571.
 
@@ -1109,7 +1450,16 @@ Passo 2: Utilização das diferenças temporárias dedutíveis com base no lucro
 
 Nessa etapa, a entidade Z deve avaliar a disponibilidade de lucro tributável futuro, conforme é especificado a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro fiscal futuro provável (prejuízo) em 20X2 (relativamente ao qual o tributo sobre o lucro é pago (ou recuperável))</p></td>      <td rowspan="1" colspan="1"><p>(200.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adicionar de volta: reversão de diferenças temporárias dedutíveis que se espera sejam revertidas em 20X2</p></td>      <td rowspan="1" colspan="1"><p>487.143</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Menos: reversão de diferenças temporárias tributáveis (utilizada no Passo 1)</p></td>      <td rowspan="1" colspan="1"><p>(78.571)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro tributável provável, excluindo as deduções fiscais, para avaliar a utilização de diferenças temporárias dedutíveis em 20X2</p></td>      <td rowspan="1" colspan="1"><p>208.572</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diferenças temporárias dedutíveis restantes que possam ser avaliadas para utilização a partir do Passo 1</p></td>      <td rowspan="1" colspan="1"><p>408.572</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Utilização com base no lucro tributável futuro (Passo 2)</p></td>      <td rowspan="1" colspan="1"><p>208.572</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Utilização com base na reversão de diferenças temporárias tributáveis (Passo 1)</p></td>      <td rowspan="1" colspan="1"><p>78.571</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Utilização total de diferenças temporárias dedutíveis</p></td>      <td rowspan="1" colspan="1"><p>287.143</p></td>     </tr>    </tbody>   </table>
+|  | $ |
+| --- | --- |
+| Lucro fiscal futuro provável (prejuízo) em 20X2 (relativamente ao qual o tributo sobre o lucro é pago (ou recuperável)) | (200.000) |
+| Adicionar de volta: reversão de diferenças temporárias dedutíveis que se espera sejam revertidas em 20X2 | 487.143 |
+| Menos: reversão de diferenças temporárias tributáveis (utilizada no Passo 1) | (78.571) |
+| Lucro tributável provável, excluindo as deduções fiscais, para avaliar a utilização de diferenças temporárias dedutíveis em 20X2 | 208.572 |
+| Diferenças temporárias dedutíveis restantes que possam ser avaliadas para utilização a partir do Passo 1 | 408.572 |
+| Utilização com base no lucro tributável futuro (Passo 2) | 208.572 |
+| Utilização com base na reversão de diferenças temporárias tributáveis (Passo 1) | 78.571 |
+| Utilização total de diferenças temporárias dedutíveis | 287.143 |
 
 O prejuízo fiscal de $ 200.000 inclui o benefício econômico tributável de $ 2 milhões, a partir da cobrança do principal do instrumento de dívida A e da dedução fiscal equivalente, porque é provável que a entidade Z irá recuperar o instrumento de dívida por valor superior ao seu valor contábil (ver item 29A).
 
@@ -1121,7 +1471,12 @@ Mensuração de ativo fiscal diferido e passivo fiscal diferido
 
 A entidade Z apresenta os seguintes impostos diferidos ativos e impostos diferidos passivos nas suas demonstrações contábeis em 31 de dezembro de 20X1:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total das diferenças temporárias tributáveis</p></td>      <td rowspan="1" colspan="1"><p>78.571</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Utilização total das diferenças temporárias dedutíveis</p></td>      <td rowspan="1" colspan="1"><p>287.143</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Impostos diferidos passivos (30% de 78.571)</p></td>      <td rowspan="1" colspan="1"><p>23.571</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos tributários diferidos (30% de 287.143)</p></td>      <td rowspan="1" colspan="1"><p>86.143</p></td>     </tr>    </tbody>   </table>
+|  | $ |
+| --- | --- |
+| Total das diferenças temporárias tributáveis | 78.571 |
+| Utilização total das diferenças temporárias dedutíveis | 287.143 |
+| Impostos diferidos passivos (30% de 78.571) | 23.571 |
+| Ativos tributários diferidos (30% de 287.143) | 86.143 |
 
 Os ativos fiscais diferidos e os passivos fiscais diferidos devem ser mensurados usando a taxa de imposto para ganhos ordinários de 30%, de acordo com a forma esperada de recuperação (liquidação) dos ativos subjacentes (passivos) (ver item 51).
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73467/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73467/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73467"
-sha256_texto: "2dd95523f06cecd7a6a0afa63621ea13a9ccb6384588c89638fd2f156d02f91b"
+sha256_texto: "cf332239dcb819ef9ff80da2983bd7fd305e2160834d965db86b9b603961a947"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 142, de 19 de abril de 2016
@@ -33,7 +33,11 @@ ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013.
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VICTORIA  			ROSE BROADUS</p>  		</td>  		<td>  			<p>855.674.005-78</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VERONICA  			MONTEALEGRE BASCIANO</p>  		</td>  		<td>  			<p>063.398.817-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSE  			IGNACIO ARIZNABARRETA FOSSATI</p>  		</td>  		<td>  			<p>063.492.797-35</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| VICTORIA ROSE BROADUS | 855.674.005-78 |
+| VERONICA MONTEALEGRE BASCIANO | 063.398.817-00 |
+| JOSE IGNACIO ARIZNABARRETA FOSSATI | 063.492.797-35 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, indicada acima e 31 de dezembro de 2017.
 

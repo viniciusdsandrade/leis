@@ -27,14 +27,20 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     VIA VAREJO S/A    </p>   </td>   <td>    <p>     33.041.260/0652-90    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0682014, nome: JPDV, versão: 2014.086, código MD-5:  6FF046BE452263E24BAB814496029FE6 *JPDV    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VIA VAREJO S/A | 33.041.260/0652-90 | Laudo de Análise Funcional de PAF-ECF número: POL0682014, nome: JPDV, versão: 2014.086, código MD-5: 6FF046BE452263E24BAB814496029FE6 \*JPDV |
 
 2\. Fundação Educacional Serra dos Órgãos - FSO
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     MEGA ARTS LTDA    </p>   </td>   <td>    <p>     00.494.133/0001-61    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  FSO0072014, nome: PROVENDAS-PAF-ECF, versão: 2.0, código MD-5:  ab67e25f02372495db475dbfd6dda501    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MEGA ARTS LTDA | 00.494.133/0001-61 | Laudo de Análise Funcional de PAF-ECF número: FSO0072014, nome: PROVENDAS-PAF-ECF, versão: 2.0, código MD-5: ab67e25f02372495db475dbfd6dda501 |
 
 3\. Pontifícia Universidade Católica de São Paulo -PUC-SP
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     PADRÃO INFORMÁTICA LTDA - ME    </p>   </td>   <td>    <p>     55.060.974/0001-52    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  PSP0032014, nome: SIP, versão: 7.07, código MD-5:  275435FB07A785799667E3DB7DD4ACBC    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PADRÃO INFORMÁTICA LTDA - ME | 55.060.974/0001-52 | Laudo de Análise Funcional de PAF-ECF número PSP0032014, nome: SIP, versão: 7.07, código MD-5: 275435FB07A785799667E3DB7DD4ACBC |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40560/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40560/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40560"
-sha256_texto: "9481dfef2d9090ad9993a4c33f3855927e6f9455df06de310a15f8d5f1b52058"
+sha256_texto: "d7fde6df875e91fd49d43a313f9e40dd92f0d18e5336af8356593dfc190a4dc2"
 baixado_em: "2026-10-21"
 ---
 # Portaria RFB nº 380, de 27 de março de 2013
@@ -29,7 +29,47 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL no uso da atribuição que lhe confer
 
 Agências da Receita Federal do Brasil
 
-<table>   <tr>    <td>    <p>Região    Fiscal</p>    </td>    <td>    <p>Unidades    Jurisdicionantes</p>    <p>Delegacias    da Receita Federal do Brasil</p>    </td>    <td>    <p>Localidades</p>    </td>    <td>    <p>Classes</p>    </td>   </tr>   <tr>    <td rowspan="38">    <p>10a.</p>    </td>    <td rowspan="5">    <p>Caxias do    Sul (RS)</p>    </td>    <td>    <p>Bento    Gonçalves (RS)</p>    </td>    <td>    <p>B</p>    </td>   </tr>   <tr>    <td>    <p>Canela    (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Guaporé    (RS)</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>Vacaria (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Veranópolis    (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td rowspan="4">    <p>Novo    Hamburgo (RS)</p>    </td>    <td>    <p>Canoas    (RS)</p>    </td>    <td>    <p>B</p>    </td>   </tr>   <tr>    <td>    <p>São    Leopoldo (RS)</p>    </td>    <td>    <p>B</p>    </td>   </tr>   <tr>    <td>    <p>São    Sebastião do Caí (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Taquara    (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td rowspan="3">    <p>Passo    Fundo (RS)</p>    </td>    <td>    <p>Carazinho    (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Erechim (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Lagoa    Vermelha (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td rowspan="5">    <p>Pelotas    (RS)</p>    </td>    <td>    <p>Camaquã    (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Canguçu    (RS)</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>Rio    Grande (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Santa    Vitoria do Palmar (RS)</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>São    Lourenço do Sul (RS)</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td rowspan="6">    <p>Porto    Alegre (RS)</p>    </td>    <td>    <p>Gravataí    (RS)</p>    </td>    <td>    <p>B</p>    </td>   </tr>   <tr>    <td>    <p>Guaíba    (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>São    Jerônimo (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Torres    (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Tramandaí    (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Viamão    (RS)</p>    </td>    <td>    <p>B</p>    </td>   </tr>   <tr>    <td rowspan="3">    <p>Santa    Cruz do Sul (RS)</p>    </td>    <td>    <p>Encantado    (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Lajeado    (RS)</p>    </td>    <td>    <p>B</p>    </td>   </tr>   <tr>    <td>    <p>Montenegro    (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td rowspan="6">    <p>Santa    Maria (RS)</p>    </td>    <td>    <p>Alegrete    (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Caçapava    do Sul (RS)</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>Cachoeira    do Sul (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Santana    do Livramento (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Santiago    (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>São    Gabriel (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td rowspan="6">    <p>Santo    Ângelo (RS)</p>    </td>    <td>    <p>Cruz Alta    (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Frederico Westphalen (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Ijuí (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>Palmeira    das Missões (RS)</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>Santa    Rosa (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>São Luiz    Gonzaga (RS)</p>    </td>    <td>    <p>C</p>    </td>   </tr>  </table>
+<table>
+<tr><td>Região Fiscal</td><td>Unidades Jurisdicionantes<br>Delegacias da Receita Federal do Brasil</td><td>Localidades</td><td>Classes</td></tr>
+<tr><td rowspan="38">10a.</td><td rowspan="5">Caxias do Sul (RS)</td><td>Bento Gonçalves (RS)</td><td>B</td></tr>
+<tr><td>Canela (RS)</td><td>C</td></tr>
+<tr><td>Guaporé (RS)</td><td>D</td></tr>
+<tr><td>Vacaria (RS)</td><td>C</td></tr>
+<tr><td>Veranópolis (RS)</td><td>C</td></tr>
+<tr><td rowspan="4">Novo Hamburgo (RS)</td><td>Canoas (RS)</td><td>B</td></tr>
+<tr><td>São Leopoldo (RS)</td><td>B</td></tr>
+<tr><td>São Sebastião do Caí (RS)</td><td>C</td></tr>
+<tr><td>Taquara (RS)</td><td>C</td></tr>
+<tr><td rowspan="3">Passo Fundo (RS)</td><td>Carazinho (RS)</td><td>C</td></tr>
+<tr><td>Erechim (RS)</td><td>C</td></tr>
+<tr><td>Lagoa Vermelha (RS)</td><td>C</td></tr>
+<tr><td rowspan="5">Pelotas (RS)</td><td>Camaquã (RS)</td><td>C</td></tr>
+<tr><td>Canguçu (RS)</td><td>D</td></tr>
+<tr><td>Rio Grande (RS)</td><td>C</td></tr>
+<tr><td>Santa Vitoria do Palmar (RS)</td><td>D</td></tr>
+<tr><td>São Lourenço do Sul (RS)</td><td>D</td></tr>
+<tr><td rowspan="6">Porto Alegre (RS)</td><td>Gravataí (RS)</td><td>B</td></tr>
+<tr><td>Guaíba (RS)</td><td>C</td></tr>
+<tr><td>São Jerônimo (RS)</td><td>C</td></tr>
+<tr><td>Torres (RS)</td><td>C</td></tr>
+<tr><td>Tramandaí (RS)</td><td>C</td></tr>
+<tr><td>Viamão (RS)</td><td>B</td></tr>
+<tr><td rowspan="3">Santa Cruz do Sul (RS)</td><td>Encantado (RS)</td><td>C</td></tr>
+<tr><td>Lajeado (RS)</td><td>B</td></tr>
+<tr><td>Montenegro (RS)</td><td>C</td></tr>
+<tr><td rowspan="6">Santa Maria (RS)</td><td>Alegrete (RS)</td><td>C</td></tr>
+<tr><td>Caçapava do Sul (RS)</td><td>D</td></tr>
+<tr><td>Cachoeira do Sul (RS)</td><td>C</td></tr>
+<tr><td>Santana do Livramento (RS)</td><td>C</td></tr>
+<tr><td>Santiago (RS)</td><td>C</td></tr>
+<tr><td>São Gabriel (RS)</td><td>C</td></tr>
+<tr><td rowspan="6">Santo Ângelo (RS)</td><td>Cruz Alta (RS)</td><td>C</td></tr>
+<tr><td>Frederico Westphalen (RS)</td><td>C</td></tr>
+<tr><td>Ijuí (RS)</td><td>C</td></tr>
+<tr><td>Palmeira das Missões (RS)</td><td>D</td></tr>
+<tr><td>Santa Rosa (RS)</td><td>C</td></tr>
+<tr><td>São Luiz Gonzaga (RS)</td><td>C</td></tr>
+</table>
 
 ## Anexo IX
 

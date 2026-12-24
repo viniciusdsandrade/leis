@@ -31,7 +31,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art.1º** Fica habilitada Equipe Multiprofissional de Apoio (EMAP) conforme município, proponente e quantitativo descritos conforme abaixo:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROPONENTE</p></td><td><p>Nº EMAD I</p></td><td><p>Nº EMAD II</p></td><td><p>Nº EMAP</p></td><td><p>VALOR ANUAL EMAD I</p></td><td><p>VALOR ANUAL EMAD II</p></td><td><p>VALOR ANUAL EMAP</p></td><td><p>VALOR ANUAL TOTAL</p></td><td><p>N SAIPS EMAD</p></td><td><p>N SAIPS EMAP</p></td></tr><tr><td><p>SP</p></td><td><p>SÃO JOSÉ DO RIO PRETO</p></td><td><p>54980</p></td><td><p>Municipal</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 72.000,00</p></td><td><p>0</p></td><td><p>10762</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROPONENTE | Nº EMAD I | Nº EMAD II | Nº EMAP | VALOR ANUAL EMAD I | VALOR ANUAL EMAD II | VALOR ANUAL EMAP | VALOR ANUAL TOTAL | N SAIPS EMAD | N SAIPS EMAP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | SÃO JOSÉ DO RIO PRETO | 54980 | Municipal | 0 | 0 | 1 | R$ 0,00 | R$ 0,00 | R$ 72.000,00 | R$ 72.000,00 | 0 | 10762 |
 
 **Parágrafo único.** A habilitação da equipe fica condicionada ao cadastro no Sistema Cadastro Nacional de Estabelecimentos de Saúde (SCNES) em até três competências, sob pena da habilitação tornar-se sem efeito.
 

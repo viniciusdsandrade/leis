@@ -51,4 +51,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL ESTIMADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>292740</p></td>      <td rowspan="1" colspan="1"><p>SALVADOR</p></td>      <td rowspan="1" colspan="1"><p>CEDAP - CENTRO ESTADUAL ESPECIALIZADO EM DIAGNÓSTICO, ASSISTÊNCIA E PESQUISA</p></td>      <td rowspan="1" colspan="1"><p>4031415</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>30.02 - ATENÇÃO ESPECIALIZADA NO PROCESSO TRANSEXUALIZADOR - MODALIDADE AMBULATORIAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 408.049,92</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL ESTIMADO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 292740 | SALVADOR | CEDAP - CENTRO ESTADUAL ESPECIALIZADO EM DIAGNÓSTICO, ASSISTÊNCIA E PESQUISA | 4031415 | ESTADUAL | 30.02 - ATENÇÃO ESPECIALIZADA NO PROCESSO TRANSEXUALIZADOR - MODALIDADE AMBULATORIAL | R$ 408.049,92 |

@@ -169,4 +169,42 @@ Brasília, DF, 5 de julho de 2002.
 
 **ANEXO ÚNICO**
 
-<table><tr><td>             <p>     1-FILIAL CUIABÁ - 341    </p>    <p>     Rua O nº 1804 - Distrito Industrial - Cuiabá - MT    </p>    <p>     Inscrição Estadual n. 13.067.137-1    </p>    <p>     CNPJ n. 84.046.101/0341-79    </p>   </td>  </tr><tr><td>             <p>     2-FILIAL CUIABÁ - 54    </p>    <p>     Rua O nº 1804 - Bloco A - Distrito Industrial - MT    </p>    <p>     Inscrição Estadual n. 13.057.877-0    </p>    <p>     CNPJ n. 84.046.101/0054-03    </p>   </td>  </tr><tr><td>             <p>     3-FILIAL RONDONÓPOLIS    </p>    <p>     Rodovia BR 364, Km 195 - Rondonópolis - MT    </p>    <p>     Inscrição Estadual n. 13.079.418-0    </p>    <p>     CNPJ n. 84.046.101/0247-00.    </p>   </td>  </tr><tr><td>             <p>     4-FILIAL SORRISO    </p>    <p>     Rodovia BR 163, Km 805 - Gleba Atlântica - Sorriso - MT    </p>    <p>     Inscrição Estadual n. 13.195.345-1    </p>    <p>     CNPJ n. 84.046.101/0348-45    </p>   </td>  </tr><tr><td>             <p>     5-FILIAL CAMPO VERDE    </p>    <p>     Rodovia BR 070, Km 382 - Centro - Campo Verde - MT    </p>    <p>     Inscrição Estadual n. 13.181.987-9    </p>    <p>     CNPJ n. 84.046.101/0331-05    </p>   </td>  </tr></table>
+1-FILIAL CUIABÁ - 341
+
+Rua O nº 1804 - Distrito Industrial - Cuiabá - MT
+
+Inscrição Estadual n. 13.067.137-1
+
+CNPJ n. 84.046.101/0341-79
+
+2-FILIAL CUIABÁ - 54
+
+Rua O nº 1804 - Bloco A - Distrito Industrial - MT
+
+Inscrição Estadual n. 13.057.877-0
+
+CNPJ n. 84.046.101/0054-03
+
+3-FILIAL RONDONÓPOLIS
+
+Rodovia BR 364, Km 195 - Rondonópolis - MT
+
+Inscrição Estadual n. 13.079.418-0
+
+CNPJ n. 84.046.101/0247-00.
+
+4-FILIAL SORRISO
+
+Rodovia BR 163, Km 805 - Gleba Atlântica - Sorriso - MT
+
+Inscrição Estadual n. 13.195.345-1
+
+CNPJ n. 84.046.101/0348-45
+
+5-FILIAL CAMPO VERDE
+
+Rodovia BR 070, Km 382 - Centro - Campo Verde - MT
+
+Inscrição Estadual n. 13.181.987-9
+
+CNPJ n. 84.046.101/0331-05

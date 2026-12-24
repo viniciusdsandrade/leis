@@ -49,4 +49,7 @@ ANEXO ÚNICO
 
 COORDENADORES DO GRUPO NACIONAL DE PARECERISTAS - GNP
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Exercício</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1537036</p></td>      <td rowspan="1" colspan="1"><p>AFRFB</p></td>      <td rowspan="1" colspan="1"><p>Cesar Luiz Canata Junior</p></td>      <td rowspan="1" colspan="1"><p>Escor04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1537891</p></td>      <td rowspan="1" colspan="1"><p>AFRFB</p></td>      <td rowspan="1" colspan="1"><p>Naylor Sardinha de Melo</p></td>      <td rowspan="1" colspan="1"><p>Escor10</p></td>     </tr>    </tbody>   </table>
+| Matrícula | Cargo | Nome | Exercício |
+| --- | --- | --- | --- |
+| 1537036 | AFRFB | Cesar Luiz Canata Junior | Escor04 |
+| 1537891 | AFRFB | Naylor Sardinha de Melo | Escor10 |

@@ -35,4 +35,15 @@ GLEISSON CARDOSO RUBIN
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Escolaridade</p> 			</td> 			<td> 			<p>Quantidade</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Administrador</p> 			</td> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Analista Técnico Administrativo</p> 			</td> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Arquivista</p> 			</td> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bibliotecário</p> 			</td> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Contador</p> 			</td> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Técnico em Assuntos Educacionais</p> 			</td> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Técnico em Comunicação Social</p> 			</td> 			<td> 			<p>NS</p> 			</td> 			<td> 			<p>5</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Total</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>Cargo</td><td>Escolaridade</td><td>Quantidade</td></tr>
+<tr><td>Administrador</td><td>NS</td><td>48</td></tr>
+<tr><td>Analista Técnico Administrativo</td><td>NS</td><td>10</td></tr>
+<tr><td>Arquivista</td><td>NS</td><td>2</td></tr>
+<tr><td>Bibliotecário</td><td>NS</td><td>1</td></tr>
+<tr><td>Contador</td><td>NS</td><td>32</td></tr>
+<tr><td>Técnico em Assuntos Educacionais</td><td>NS</td><td>2</td></tr>
+<tr><td>Técnico em Comunicação Social</td><td>NS</td><td>5</td></tr>
+<tr><td colspan="2">Total</td><td>100</td></tr>
+</table>

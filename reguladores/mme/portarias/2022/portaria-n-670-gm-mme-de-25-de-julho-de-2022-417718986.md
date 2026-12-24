@@ -37,8 +37,14 @@ I - Quadro demonstrativo das alocações e permuta dos cargos em comissão
 
 a) do Escritório de Representação no Rio de Janeiro:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UNIDADE</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CARGO/</strong></p><p><strong>FUNÇÃO/Nº</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DENOMINAÇÃO CARGO/FUNÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NE/DAS/ FCPE/FG</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Escritório de Representação no Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Escritório</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.3</p></td>     </tr>    </tbody>   </table>
+| **UNIDADE** | **CARGO/**<br>**FUNÇÃO/Nº** | **DENOMINAÇÃO CARGO/FUNÇÃO** | **NE/DAS/ FCPE/FG** |
+| --- | --- | --- | --- |
+| Escritório de Representação no Rio de Janeiro | 1 | Chefe de Escritório | DAS 101.4 |
+|  | 3 | Assessor Técnico | DAS 102.3 |
 
 b) para o Gabinete do Ministro:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UNIDADE</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CARGO/</strong></p><p><strong>FUNÇÃO/Nº</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DENOMINAÇÃO CARGO/FUNÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NE/DAS/ FCPE/FG</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Escritório de Representação no Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor (nova denominação)</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.3</p></td>     </tr>    </tbody>   </table>
+| **UNIDADE** | **CARGO/**<br>**FUNÇÃO/Nº** | **DENOMINAÇÃO CARGO/FUNÇÃO** | **NE/DAS/ FCPE/FG** |
+| --- | --- | --- | --- |
+| Escritório de Representação no Rio de Janeiro | 1 | Assessor (nova denominação) | DAS 102.4 |
+|  | 3 | Assessor Técnico | DAS 102.3 |

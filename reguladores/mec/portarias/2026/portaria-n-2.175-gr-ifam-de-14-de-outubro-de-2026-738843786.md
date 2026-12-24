@@ -23,9 +23,15 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO AMAZONAS (
 
 **Art. 1º** Alterar na estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas (IFAM) Campus Manacapuru, a Coordenação e o Núcleo, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Idiomas</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Pesquisa e Extensão</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARA</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Idiomas</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Extensão</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>    </tbody>   </table>
+|  | NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- | --- |
+| DE | Coordenação de Idiomas | Coordenação de Pesquisa e Extensão | FG-04 |
+| PARA | Núcleo de Idiomas | Coordenação de Extensão | S/F |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Estudos Afro-Brasileiros e Indígenas</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Ensino, Pesquisa e Extensão</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARA</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Estudos Afro-Brasileiros e Indígenas</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Ensino, Pesquisa e Extensão</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>     </tr>    </tbody>   </table>
+|  | NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- | --- |
+| DE | Núcleo de Estudos Afro-Brasileiros e Indígenas | Departamento de Ensino, Pesquisa e Extensão | S/F |
+| PARA | Coordenação de Estudos Afro-Brasileiros e Indígenas | Departamento de Ensino, Pesquisa e Extensão | FG-04 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

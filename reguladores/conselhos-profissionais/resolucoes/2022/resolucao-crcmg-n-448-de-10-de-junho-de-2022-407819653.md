@@ -29,7 +29,12 @@ Considerando a Proposição ao CRCMG apresentada pela Presidente Suely Maria Mar
 
 **Art. 1º** Fica alterado o anexo I da Resolução CRCMG n.º 395/2018, publicada no Diário Oficial da União em 28 de março de 2018, que passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>FUNÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NACIONAIS</strong></p><p>R$</p></td>      <td rowspan="1" colspan="1"><p><strong>DENTRO DO ESTADO DE MINAS GERAIS</strong></p><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiro</p></td>      <td rowspan="1" colspan="1"><p>Efetivo e suplente</p></td>      <td rowspan="1" colspan="1"><p>R$ 620,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Delegado representante e colaborador</p></td>      <td rowspan="1" colspan="1"><p>Delegado representante e colaborador</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>      <td rowspan="1" colspan="1"><p>Deslocamento para a capital: R$ 450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Deslocamento para o interior: R$ 290,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funcionários</p></td>      <td rowspan="1" colspan="1"><p>Todos os funcionários</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| **FUNÇÃO** | **CATEGORIA** | **NACIONAIS**<br>R$ | **DENTRO DO ESTADO DE MINAS GERAIS**<br>R$ |
+| --- | --- | --- | --- |
+| Conselheiro | Efetivo e suplente | R$ 620,00 | R$ 450,00 |
+| Delegado representante e colaborador | Delegado representante e colaborador | R$ 600,00 | Deslocamento para a capital: R$ 450,00 |
+|  |  |  | Deslocamento para o interior: R$ 290,00 |
+| Funcionários | Todos os funcionários | R$ 600,00 | - |
 
 **Art. 2º** Esta resolução entra em vigor na data da sua publicação.
 

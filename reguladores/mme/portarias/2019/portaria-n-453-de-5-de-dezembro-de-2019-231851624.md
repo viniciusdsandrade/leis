@@ -119,14 +119,42 @@ MARISETE FÁTIMA DADALD PEREIRA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Robert David Klein</p></td><td><p>CPF: 056.185.937-00</p></td></tr><tr><td><p>Representante legal: Amaury Rainho Neto</p></td><td><p>CPF: 053.743.579-48</p></td></tr><tr><td><p>Responsável técnico: Vitor Rodrigo Alves Emerenciano</p></td><td><p>CPF: 046.596.904-66</p></td></tr><tr><td><p>Contador: Olivia Raquel Vieira dos Santos</p></td><td><p>CPF: 118.055.627-54</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>79.110.500,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>2.119.250,00</p></td></tr><tr><td><p>Outros</p></td><td><p>4.896.500,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>86.126.250,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>71.792.780,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>1.923.220,00</p></td></tr><tr><td><p>Outros</p></td><td><p>4.443.570,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>78.159.570,00</p></td></tr><tr><td><p>Período de execução do projeto: De 18 de janeiro de 2022 a 18 de dezembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Robert David Klein | CPF: 056.185.937-00 |
+| Representante legal: Amaury Rainho Neto | CPF: 053.743.579-48 |
+| Responsável técnico: Vitor Rodrigo Alves Emerenciano | CPF: 046.596.904-66 |
+| Contador: Olivia Raquel Vieira dos Santos | CPF: 118.055.627-54 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 79.110.500,00 |
+| Serviços | 2.119.250,00 |
+| Outros | 4.896.500,00 |
+| Total (1) | 86.126.250,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 71.792.780,00 |
+| Serviços | 1.923.220,00 |
+| Outros | 4.443.570,00 |
+| Total (2) | 78.159.570,00 |
+| Período de execução do projeto: De 18 de janeiro de 2022 a 18 de dezembro de 2022. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Voltalia Energia do Brasil Ltda.</p></td><td><p>CNPJ</p><p>08.351.042/0001-89</p></td><td><p>Participação</p><p>100 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Voltalia Energia do Brasil Ltda. | CNPJ<br>08.351.042/0001-89 | Participação<br>100 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Vila Alagoas III</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>709700</p></td><td><p>9427992</p></td></tr><tr><td><p>2</p></td><td><p>709700</p></td><td><p>9427692</p></td></tr><tr><td><p>3</p></td><td><p>709700</p></td><td><p>9427392</p></td></tr><tr><td><p>4</p></td><td><p>709700</p></td><td><p>9427092</p></td></tr><tr><td><p>5</p></td><td><p>709700</p></td><td><p>9426792</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Vila Alagoas III |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 709700 | 9427992 |
+| 2 | 709700 | 9427692 |
+| 3 | 709700 | 9427392 |
+| 4 | 709700 | 9427092 |
+| 5 | 709700 | 9426792 |
 
 Fuso/Datum: 24S/SIRGAS2000.

@@ -29,6 +29,12 @@ C O N V Ê N I O
 
 **Cláusula primeira** O Anexo Único do Convênio ICMS 87/02 , de 28 de junho de 2002, fica acrescido dos itens 136 e 137, com a seguinte redação:
 
-<table><tr><td rowspan="2">      <p>       Item      </p>     </td>     <td rowspan="2">      <p>       Fármacos      </p>     </td>     <td>      <p>       NCM      </p>     </td>     <td rowspan="2">      <p>       Medicamentos      </p>     </td>     <td>      <p>       NCM      </p>     </td>    </tr><tr><td>      <p>       Fármacos      </p>     </td>     <td>      <p>       Medicamentos      </p>     </td>    </tr><tr><td>      <p>       136      </p>     </td>     <td>      <p>       Vacina meningocócica conjugada do Grupo “C”      </p>     </td>     <td>      <p>       3002.20.15      </p>     </td>     <td>      <p>       Vacina contra meningite C      </p>     </td>     <td>      <p>       3002.20.15      </p>     </td>    </tr><tr><td rowspan="2">      <p>       137      </p>     </td>     <td rowspan="2">      <p>       Entecavir      </p>     </td>     <td rowspan="2">      <p>       2933.5949      </p>     </td>     <td>      <p>       Baraclude 1mg - por comprimido      </p>     </td>     <td rowspan="2">      <p>       3004.9079      </p>     </td>    </tr><tr><td>      <p>       Baraclude 0.5mg - por comprimido      </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td>136</td><td>Vacina meningocócica conjugada do Grupo “C”</td><td>3002.20.15</td><td>Vacina contra meningite C</td><td>3002.20.15</td></tr>
+<tr><td rowspan="2">137</td><td rowspan="2">Entecavir</td><td rowspan="2">2933.5949</td><td>Baraclude 1mg - por comprimido</td><td rowspan="2">3004.9079</td></tr>
+<tr><td>Baraclude 0.5mg - por comprimido</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional.

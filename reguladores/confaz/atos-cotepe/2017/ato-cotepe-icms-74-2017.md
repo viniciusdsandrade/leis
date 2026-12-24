@@ -69,7 +69,11 @@ Identificação do Arquivo
 
 Os arquivos serão identificados no formato:
 
-<table><tbody><tr><td colspan="8"> <p>NOME DO ARQUIVO</p> </td> </tr><tr><td> <p>UU</p> </td> <td> <p>CCCCCCCCCCCCCC</p> </td> <td> <p>MM</p> </td> <td> <p>SSS</p> </td> <td> <p>ANO</p> </td> <td> <p>MM</p> </td> <td> <p>Snn</p> </td> <td> <p>T</p> </td> </tr><tr><td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>MODELO</p> </td> <td> <p>SÉRIE</p> </td> <td> <p>ANO</p> </td> <td> <p>MÊS</p> </td> <td> <p>STATUS</p> </td> <td> <p>TIPO</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8">NOME DO ARQUIVO</td></tr>
+<tr><td>UU</td><td>CCCCCCCCCCCCCC</td><td>MM</td><td>SSS</td><td>ANO</td><td>MM</td><td>Snn</td><td>T</td></tr>
+<tr><td>UF</td><td>CNPJ</td><td>MODELO</td><td>SÉRIE</td><td>ANO</td><td>MÊS</td><td>STATUS</td><td>TIPO</td></tr>
+</table>
 
 UF (UF) - sigla da unidade federada do emitente dos documentos fiscais;
 
@@ -109,7 +113,23 @@ O arquivo deve ser composto por registros que contenham as seguintes informaçõ
 
 INFORMAÇÃO DO ARQUIVO
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>TAM</p> </td> <td> <p>P</p> <p>INIC</p> </td> <td> <p>P FINAL</p> </td> <td> <p>FORMATO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>CNPJ DO EMITENTE</p> </td> <td> <p>14</p> </td> <td> <p>1</p> </td> <td> <p>14</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>CNPJ OU CPF</p> </td> <td> <p>14</p> </td> <td> <p>15</p> </td> <td> <p>28</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>IE</p> </td> <td> <p>14</p> </td> <td> <p>29</p> </td> <td> <p>42</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>35</p> </td> <td> <p>43</p> </td> <td> <p>77</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>UF</p> </td> <td> <p>2</p> </td> <td> <p>78</p> </td> <td> <p>79</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>DATA EMISSÃO</p> </td> <td> <p>8</p> </td> <td> <p>80</p> </td> <td> <p>87</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>MODELO NF</p> </td> <td> <p>2</p> </td> <td> <p>88</p> </td> <td> <p>89</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>SÉRIE</p> </td> <td> <p>3</p> </td> <td> <p>90</p> </td> <td> <p>92</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>NÚMERO NF</p> </td> <td> <p>9</p> </td> <td> <p>93</p> </td> <td> <p>101</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>CODIGO DE AUTENTICAÇÃO DIGITAL  DOCUMENTO FISCAL</p> </td> <td> <p>32</p> </td> <td> <p>102</p> </td> <td> <p>133</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>NÚMERO OU CÓDIGO DA FATURA COMERCIAL</p> </td> <td> <p>20</p> </td> <td> <p>134</p> </td> <td> <p>153</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>NÚMERO DO TERMINAL TELEFÔNICO PRINCIPAL</p> </td> <td> <p>12</p> </td> <td> <p>154</p> </td> <td> <p>165</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>NÚMERO DO TERMINAL TELEFÔNICO</p> </td> <td> <p>12</p> </td> <td> <p>166</p> </td> <td> <p>177</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>VALOR TOTAL DA FATURA</p> </td> <td> <p>12</p> </td> <td> <p>178</p> </td> <td> <p>189</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>TOTAL</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| Nº | CONTEÚDO | TAM | P<br>INIC | P FINAL | FORMATO |
+| --- | --- | --- | --- | --- | --- |
+| 1 | CNPJ DO EMITENTE | 14 | 1 | 14 | X |
+| 2 | CNPJ OU CPF | 14 | 15 | 28 | X |
+| 3 | IE | 14 | 29 | 42 | X |
+| 4 | RAZÃO SOCIAL | 35 | 43 | 77 | X |
+| 5 | UF | 2 | 78 | 79 | X |
+| 6 | DATA EMISSÃO | 8 | 80 | 87 | N |
+| 7 | MODELO NF | 2 | 88 | 89 | N |
+| 8 | SÉRIE | 3 | 90 | 92 | X |
+| 9 | NÚMERO NF | 9 | 93 | 101 | N |
+| 10 | CODIGO DE AUTENTICAÇÃO DIGITAL DOCUMENTO FISCAL | 32 | 102 | 133 | X |
+| 11 | NÚMERO OU CÓDIGO DA FATURA COMERCIAL | 20 | 134 | 153 | X |
+| 12 | NÚMERO DO TERMINAL TELEFÔNICO PRINCIPAL | 12 | 154 | 165 | X |
+| 13 | NÚMERO DO TERMINAL TELEFÔNICO | 12 | 166 | 177 | X |
+| 14 | VALOR TOTAL DA FATURA | 12 | 178 | 189 | N |
+| TOTAL |  |  |  |  |  |
 
 Preenchimento dos campos:
 

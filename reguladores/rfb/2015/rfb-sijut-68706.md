@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68706/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68706/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68706"
-sha256_texto: "f0914a83bdd545d7d7b26d45561fcd5859fcb03657e290861b43af4daad507e9"
+sha256_texto: "505d470a5f9b40cfe790736f9b497b11cf52d30841f9ac5c7f983f0d0466cb09"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/PGA nº 24, de 20 de outubro de 2015
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE PARANAGU
 
 **Art. 1º** A inclusão no Registro de Ajudantes de Despachante Aduaneiro das seguintes pessoas físicas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p> NOME</p>  		</td>  		<td>  			<p> PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>067.156.589-35</p>  		</td>  		<td>  			<p> RAFAELA  			SANTOS DAS DORES   			</p>  		</td>  		<td>  			<p>10907.721548/2015-21</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>068.014.979-10</p>  		</td>  		<td>  			<p>  CLEITON  			DOS SANTOS MELO MENOR</p>  		</td>  		<td>  			<p>  10907.721539/2015-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>098.396.529-31</p>  		</td>  		<td>  			<p> GHESIELLY  			VIANA DOS SANTOS</p>  		</td>  		<td>  			<p> 10907.721452/2015-63  			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 067.156.589-35 | RAFAELA SANTOS DAS DORES | 10907.721548/2015-21 |
+| 068.014.979-10 | CLEITON DOS SANTOS MELO MENOR | 10907.721539/2015-31 |
+| 098.396.529-31 | GHESIELLY VIANA DOS SANTOS | 10907.721452/2015-63 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro supramencionados deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - sistema CAD-ADUANA, para fins de efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

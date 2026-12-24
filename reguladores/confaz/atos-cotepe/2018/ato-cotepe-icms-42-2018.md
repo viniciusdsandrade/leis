@@ -27,13 +27,21 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art. 1º** Fica alterado o item 4 da “Relação dos contribuintes beneficiados” do Ato COTEPE/ICMS 23/18, de 27 de março de 2018, alusivo à unidade federada do Mato Grosso do Sul com a seguinte redação:
 
-<table><tbody><tr><td rowspan="2"> <p>ITEM</p> </td> <td rowspan="2"> <p>UF</p> </td> <td colspan="2"> <p>TIPO DE ETANOL</p> </td> <td rowspan="2"> <p>CNPJ</p> </td> <td rowspan="2"> <p>INSCRIÇÃO</p> <p>ESTADUAL</p> </td> <td rowspan="2"> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>EAC</p> </td> <td> <p>EHC</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>MS</p> </td> <td> <p>NÃO</p> </td> <td> <p>SIM</p> </td> <td> <p>00143381000168</p> </td> <td> <p>283412666</p> </td> <td> <p>MONTEVERDE AGRO-ENERGETICA S.A</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">ITEM</td><td rowspan="2">UF</td><td colspan="2">TIPO DE ETANOL</td><td rowspan="2">CNPJ</td><td rowspan="2">INSCRIÇÃO<br>ESTADUAL</td><td rowspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>EAC</td><td>EHC</td></tr>
+<tr><td>4</td><td>MS</td><td>NÃO</td><td>SIM</td><td>00143381000168</td><td>283412666</td><td>MONTEVERDE AGRO-ENERGETICA S.A</td></tr>
+</table>
 
 **Art. 2º** Fica acrescido o item 5 à “Relação dos contribuintes beneficiados” do Ato COTEPE/ICMS 23/18, alusivo à unidade federada do Mato Grosso do Sul com a seguinte redação:
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>ITEM</p> </td> <td rowspan="2"> <p>UF</p> </td> <td colspan="2"> <p>TIPO DE ETANOL</p> </td> <td rowspan="2"> <p>CNPJ</p> </td> <td rowspan="2"> <p>INSCRIÇÃO</p> <p>ESTADUAL</p> </td> <td rowspan="2"> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>EAC</p> </td> <td> <p>EHC</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>MS</p> </td> <td> <p>SIM</p> </td> <td> <p>SIM</p> </td> <td> <p>09538989000-66</p> </td> <td> <p>283474645</p> </td> <td> <p>RAÍZEN CAARAPÓ AÇÚCAR E ÁLCOOL LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">ITEM</td><td rowspan="2">UF</td><td colspan="2">TIPO DE ETANOL</td><td rowspan="2">CNPJ</td><td rowspan="2">INSCRIÇÃO<br>ESTADUAL</td><td rowspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>EAC</td><td>EHC</td></tr>
+<tr><td>5</td><td>MS</td><td>SIM</td><td>SIM</td><td>09538989000-66</td><td>283474645</td><td>RAÍZEN CAARAPÓ AÇÚCAR E ÁLCOOL LTDA</td></tr>
+</table>
 
 .”
 

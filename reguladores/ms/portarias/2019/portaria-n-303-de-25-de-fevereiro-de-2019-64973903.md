@@ -45,4 +45,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Proposta SAIPS</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Gestão</p></td><td><p>Leito</p></td><td><p>Nº Leitos Existentes</p></td><td><p>Nº de Leitos Novos</p></td><td><p>Total de Leitos</p></td><td><p>Valor Custeio Ano R$</p></td></tr><tr><td><p>77.594</p></td><td><p>SC</p></td><td><p>Mafra</p></td><td><p>2379333</p></td><td><p>Hospital São Vicente de Paulo</p></td><td><p>Estadual</p></td><td><p>26.01 Adulto</p></td><td><p>10</p></td><td><p>10</p></td><td><p>20</p></td><td><p>1.397.862,40</p></td></tr><tr><td><p>52.162</p></td><td><p>SC</p></td><td><p>Ibirama</p></td><td><p>2691884</p></td><td><p>Hospital Dr. Waldomiro Colautti</p></td><td><p>Estadual</p></td><td></td><td><p>0</p></td><td><p>10</p></td><td><p>10</p></td><td><p>1.397.862,40</p></td></tr><tr><td><p>TOTAL</p></td><td><p>10</p></td><td><p>20</p></td><td><p>30</p></td><td><p>2.795.724,80</p></td></tr></table>
+| Proposta SAIPS | UF | Município | CNES | Hospital | Gestão | Leito | Nº Leitos Existentes | Nº de Leitos Novos | Total de Leitos | Valor Custeio Ano R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 77.594 | SC | Mafra | 2379333 | Hospital São Vicente de Paulo | Estadual | 26.01 Adulto | 10 | 10 | 20 | 1.397.862,40 |
+| 52.162 | SC | Ibirama | 2691884 | Hospital Dr. Waldomiro Colautti | Estadual |  | 0 | 10 | 10 | 1.397.862,40 |
+| TOTAL | 10 | 20 | 30 | 2.795.724,80 |  |  |  |  |  |  |

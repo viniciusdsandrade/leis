@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50834/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50834/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50834"
-sha256_texto: "834c778a77fc1c9be3ea98474aa19c1f3a955001f2aca0fe26c226b9f06e295c"
+sha256_texto: "48ab8837d1af50e8c013a0af7eb914257822145bade846b6b4e224f79fe86cb1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 80, de 18 de março de 2014
@@ -43,8 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>00.540.451/0001-11 </p>    </td>    <td>    <p>01.488.101/0001-16 </p>    </td>    <td>    <p>85.117.265/0001-27 </p>    </td>    <td>    <p>85.411.247/0001-53 </p>    </td>   </tr>  </table>
+| 00.540.451/0001-11 | 01.488.101/0001-16 | 85.117.265/0001-27 | 85.411.247/0001-53 |
+| --- | --- | --- | --- |
 
 CPF das pessoas físicas excluídas:
 
-<table>   <tr>    <td>    <p>293.207.479-20</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+293.207.479-20

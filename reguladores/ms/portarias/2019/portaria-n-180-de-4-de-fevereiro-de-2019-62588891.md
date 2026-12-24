@@ -31,15 +31,41 @@ CÓRNEA: 24.07
 
 AMAZONAS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 02 AM 02</p></td></tr><tr><td><p>II - denominação: Instituto de Oftalmologia de Manaus</p></td></tr><tr><td><p>III - CNPJ: 04.424.552/0001-88</p></td></tr><tr><td><p>IV - CNES: 2018330</p></td></tr><tr><td><p>V - endereço: Avenida Sete de Setembro, nº 1.639, Bairro: Centro, Manaus/AM, CEP: 69.005-141.</p></td></tr></table>
+I - Nº do SNT: 2 11 02 AM 02
+
+II - denominação: Instituto de Oftalmologia de Manaus
+
+III - CNPJ: 04.424.552/0001-88
+
+IV - CNES: 2018330
+
+V - endereço: Avenida Sete de Setembro, nº 1.639, Bairro: Centro, Manaus/AM, CEP: 69.005-141.
 
 AMAZONAS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 02 AM 03</p></td></tr><tr><td><p>II - responsável técnico: Jacob Moysés Cohen, oftalmologista, CRM 611;</p></td></tr><tr><td><p>III - membro: Marcos Jacob Cohen, oftalmologista, CRM 6212;</p></td></tr><tr><td><p>IV - membro: Rose Mary Diniz Santim, oftalmologista, CRM 2593;</p></td></tr><tr><td><p>V - membro: Giselle Ferreira de Oliveira, oftalmologista, CRM 610.</p></td></tr></table>
+I - Nº do SNT: 1 11 02 AM 03
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 13 AM 01</p></td></tr><tr><td><p>II - responsável técnico: Cláudio do Carmo Chaves, oftalmologista, CRM 611;</p></td></tr><tr><td><p>III - membro: Cláudia Maria Osório Chaves, oftalmologista, CRM 3617;</p></td></tr><tr><td><p>IV - membro: Cláudio do Carmo Chaves Filho, oftalmologista, CRM 5271.</p></td></tr></table>
+II - responsável técnico: Jacob Moysés Cohen, oftalmologista, CRM 611;
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 15 AM 01</p></td></tr><tr><td><p>II - responsável técnico: Marcos Jacob Cohen, oftalmologista, CRM 6212;</p></td></tr><tr><td><p>III - membro: Sabrina Veloso Avi Cohen, oftalmologista, CRM 6003.</p></td></tr></table>
+III - membro: Marcos Jacob Cohen, oftalmologista, CRM 6212;
+
+IV - membro: Rose Mary Diniz Santim, oftalmologista, CRM 2593;
+
+V - membro: Giselle Ferreira de Oliveira, oftalmologista, CRM 610.
+
+I - Nº do SNT: 1 11 13 AM 01
+
+II - responsável técnico: Cláudio do Carmo Chaves, oftalmologista, CRM 611;
+
+III - membro: Cláudia Maria Osório Chaves, oftalmologista, CRM 3617;
+
+IV - membro: Cláudio do Carmo Chaves Filho, oftalmologista, CRM 5271.
+
+I - Nº do SNT: 1 11 15 AM 01
+
+II - responsável técnico: Marcos Jacob Cohen, oftalmologista, CRM 6212;
+
+III - membro: Sabrina Veloso Avi Cohen, oftalmologista, CRM 6003.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

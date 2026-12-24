@@ -399,23 +399,56 @@ Pedro Machado Mastrobuono
 
 ANEXO I.A - LISTA DE IDENTIFICAÇÃO DOS BENS DE CARÁTER MUSEOLÓGICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem</p></td>      <td rowspan="1" colspan="1"><p>Imagem</p></td>      <td rowspan="1" colspan="1"><p>Denominação:</p></td>      <td rowspan="1" colspan="1"><p>Nº de registro:</p></td>      <td rowspan="1" colspan="1"><p>Autor:</p></td>      <td rowspan="1" colspan="1"><p>Título:</p></td>      <td rowspan="1" colspan="1"><p>Valor para efeito de seguro:</p></td>      <td rowspan="1" colspan="1"><p>Material/Técnica:</p></td>      <td rowspan="1" colspan="5"><p>Dimensões</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Altura</p></td>      <td rowspan="1" colspan="1"><p>Largura</p></td>      <td rowspan="1" colspan="1"><p>Profundidade</p></td>      <td rowspan="1" colspan="1"><p>Peso</p></td>      <td rowspan="1" colspan="1"><p>Diâmetro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nº de ordem</td><td>Imagem</td><td>Denominação:</td><td>Nº de registro:</td><td>Autor:</td><td>Título:</td><td>Valor para efeito de seguro:</td><td>Material/Técnica:</td><td colspan="5">Dimensões</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Altura</td><td>Largura</td><td>Profundidade</td><td>Peso</td><td>Diâmetro</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ANEXO I.B - LISTA DE IDENTIFICAÇÃO DOS BENS DE CARÁTER ARQUIVÍSTICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem:</p></td>      <td rowspan="1" colspan="1"><p>Código de referência:</p></td>      <td rowspan="1" colspan="1"><p>Título:</p></td>      <td rowspan="1" colspan="1"><p>Data (s):</p></td>      <td rowspan="1" colspan="1"><p>Nível de descrição:</p></td>      <td rowspan="1" colspan="1"><p>Dimensão e suporte:</p></td>      <td rowspan="1" colspan="1"><p>Nome (s) do (s) produtor (es):</p></td>      <td rowspan="1" colspan="1"><p>Procedência:</p></td>      <td rowspan="1" colspan="1"><p>Condições de acesso:</p></td>      <td rowspan="1" colspan="1"><p>Valor para efeito de seguro:</p></td>      <td rowspan="1" colspan="1"><p>Imagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nº de ordem: | Código de referência: | Título: | Data (s): | Nível de descrição: | Dimensão e suporte: | Nome (s) do (s) produtor (es): | Procedência: | Condições de acesso: | Valor para efeito de seguro: | Imagem |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ANEXO I.C - LISTA DE IDENTIFICAÇÃO DOS BENS DE CARÁTER BIBLIOGRÁFICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem:</p></td>      <td rowspan="1" colspan="1"><p>Imagem:</p></td>      <td rowspan="1" colspan="1"><p>Nº de registro:</p></td>      <td rowspan="1" colspan="1"><p>Título:</p></td>      <td rowspan="1" colspan="1"><p>Tipo:</p></td>      <td rowspan="1" colspan="1"><p>Identificação de responsabilidade:</p></td>      <td rowspan="1" colspan="1"><p>Local de Produção:</p></td>      <td rowspan="1" colspan="1"><p>Editora:</p></td>      <td rowspan="1" colspan="1"><p>Data:</p></td>      <td rowspan="1" colspan="1"><p>Encadernação:</p></td>      <td rowspan="1" colspan="1"><p>Material/Técnica:</p></td>      <td rowspan="1" colspan="1"><p>Assunto principal:</p></td>      <td rowspan="1" colspan="1"><p>Assunto geográfico:</p></td>      <td rowspan="1" colspan="1"><p>Valor para efeito de seguro:</p></td>      <td rowspan="1" colspan="1"><p>Dimensões:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nº de ordem: | Imagem: | Nº de registro: | Título: | Tipo: | Identificação de responsabilidade: | Local de Produção: | Editora: | Data: | Encadernação: | Material/Técnica: | Assunto principal: | Assunto geográfico: | Valor para efeito de seguro: | Dimensões: |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ANEXO II.A - MINUTA LAUDO DO ESTADO DE CONSERVAÇÃO - CARÁTER MUSEOLÓGICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>LOGO Ibram</p></td>      <td rowspan="1" colspan="2"><p>MINISTÉRIO DO TURISMO</p><p>INSTITUTO BRASILEIRO DE MUSEUS</p><p>MUSEU XXX</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>LAUDO DE ESTADO DE CONSERVAÇÃO DE ACERVO - CARÁTER MUSEOLÓGICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>DADOS TÉCNICOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO:</p></td>      <td rowspan="1" colspan="1"><p>N.º DE REGISTRO:</p></td>      <td rowspan="1" colspan="1"><p>DATA DE PRODUÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TÍTULO:</p></td>      <td rowspan="1" colspan="2"><p>AUTOR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATERIAL/TÉCNICA:</p></td>      <td rowspan="1" colspan="2"><p>DIMENSÕES (medidas em cm):</p><p>BIDIMENSIONAIS (Altura x Largura)</p><p>TRIDIMENSIONAIS (Altura x Largura x Comprimento) CIRCULARES (Diâmetro x Espessura)</p><p>PESO (em Kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>ESTADO DE CONSERVAÇÃO: BOM ( ) REGULAR ( ) RUIM ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>RESTAURADO: SIM ( ) NÃO ( )</p><p>Em caso afirmativo, recomenda-se identificar em qual local da peça houve a intervenção (por meio de fotografia, desenho, exame científico, esquema ou outros, conforme o caso).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>FOTOGRAFIA FRENTE E VERSO</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Fotografia frente e verso da moldura (se houver)</p><p></p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>LOGO Ibram</td><td colspan="2">MINISTÉRIO DO TURISMO<br>INSTITUTO BRASILEIRO DE MUSEUS<br>MUSEU XXX</td></tr>
+<tr><td colspan="3">LAUDO DE ESTADO DE CONSERVAÇÃO DE ACERVO - CARÁTER MUSEOLÓGICO</td></tr>
+<tr><td colspan="3">DADOS TÉCNICOS</td></tr>
+<tr><td>DENOMINAÇÃO:</td><td>N.º DE REGISTRO:</td><td>DATA DE PRODUÇÃO:</td></tr>
+<tr><td>TÍTULO:</td><td colspan="2">AUTOR:</td></tr>
+<tr><td>MATERIAL/TÉCNICA:</td><td colspan="2">DIMENSÕES (medidas em cm):<br>BIDIMENSIONAIS (Altura x Largura)<br>TRIDIMENSIONAIS (Altura x Largura x Comprimento) CIRCULARES (Diâmetro x Espessura)<br>PESO (em Kg)</td></tr>
+<tr><td colspan="3">ESTADO DE CONSERVAÇÃO: BOM ( ) REGULAR ( ) RUIM ( )</td></tr>
+<tr><td colspan="3">RESTAURADO: SIM ( ) NÃO ( )<br>Em caso afirmativo, recomenda-se identificar em qual local da peça houve a intervenção (por meio de fotografia, desenho, exame científico, esquema ou outros, conforme o caso).</td></tr>
+<tr><td colspan="3">FOTOGRAFIA FRENTE E VERSO</td></tr>
+<tr><td colspan="3">Fotografia frente e verso da moldura (se houver)</td></tr>
+</table>
 
 O museu pode usar a legenda abaixo para indicação de patologias. Essa listagem não é exaustiva, cabendo ao museu alterar:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Perda da camada pictórica</p></td>      <td rowspan="1" colspan="1"><p>13. Mofo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Sujidades</p></td>      <td rowspan="1" colspan="1"><p>14. Proliferação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Perfurações</p></td>      <td rowspan="1" colspan="1"><p>15. Enfraquecimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Fissuras</p></td>      <td rowspan="1" colspan="1"><p>16. Corrosão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Rasgos</p></td>      <td rowspan="1" colspan="1"><p>17. Perdas de partes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Quebra,</p></td>      <td rowspan="1" colspan="1"><p>18. Descoloração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Deformações,</p></td>      <td rowspan="1" colspan="1"><p>19. Acidificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Ondulações</p></td>      <td rowspan="1" colspan="1"><p>20. Esmaecimento de cores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. Desgastes,</p></td>      <td rowspan="1" colspan="1"><p>21. Formação de resíduos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. Desintegração</p></td>      <td rowspan="1" colspan="1"><p>22. Ressecamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11. Dissolução</p></td>      <td rowspan="1" colspan="1"><p>23. Fraturas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12. Manchas</p></td>      <td rowspan="1" colspan="1"><p>24. Vincos</p></td>     </tr>    </tbody>   </table>
+| 1. Perda da camada pictórica | 13. Mofo |
+| --- | --- |
+| 2. Sujidades | 14. Proliferação |
+| 3. Perfurações | 15. Enfraquecimento |
+| 4. Fissuras | 16. Corrosão |
+| 5. Rasgos | 17. Perdas de partes |
+| 6. Quebra, | 18. Descoloração |
+| 7. Deformações, | 19. Acidificação |
+| 8. Ondulações | 20. Esmaecimento de cores |
+| 9. Desgastes, | 21. Formação de resíduos |
+| 10. Desintegração | 22. Ressecamento |
+| 11. Dissolução | 23. Fraturas |
+| 12. Manchas | 24. Vincos |
 
 Data: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -423,11 +456,36 @@ Técnico responsável: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ANEXO II.B - MINUTA DE LAUDO DO ESTADO DE CONSERVAÇÃO - CARÁTER ARQUIVÍSTICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>MINISTÉRIO DO TURISMO</p><p>LOGO DO Ibram INSTITUTO BRASILEIRO DE MUSEUS</p><p>MUSEU XXX</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>LAUDO DE ESTADO DE CONSERVAÇÃO DE ACERVO - CARÁTER ARQUIVÍSTICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>DADOS TÉCNICOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO DE REFERÊNCIA:</p></td>      <td rowspan="1" colspan="1"><p>TÍTULO:</p></td>      <td rowspan="1" colspan="1"><p>DATA (S):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NÍVEL DE DESCRIÇÃO:</p></td>      <td rowspan="1" colspan="2"><p>DIMENSÃO E SUPORTE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME (S) DO (S) PRODUTOR (ES):</p></td>      <td rowspan="1" colspan="2"><p>PROCEDÊNCIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CONDIÇÕES DE ACESSO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>ESTADO DE CONSERVAÇÃO: BOM ( ) REGULAR ( ) RUIM ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>RESTAURADO: SIM ( ) NÃO ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>FOTOGRAFIA FRENTE E VERSO</p><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Fotografia frente e verso da moldura (se houver)</p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">MINISTÉRIO DO TURISMO<br>LOGO DO Ibram INSTITUTO BRASILEIRO DE MUSEUS<br>MUSEU XXX</td></tr>
+<tr><td colspan="3">LAUDO DE ESTADO DE CONSERVAÇÃO DE ACERVO - CARÁTER ARQUIVÍSTICO</td></tr>
+<tr><td colspan="3">DADOS TÉCNICOS</td></tr>
+<tr><td>CÓDIGO DE REFERÊNCIA:</td><td>TÍTULO:</td><td>DATA (S):</td></tr>
+<tr><td>NÍVEL DE DESCRIÇÃO:</td><td colspan="2">DIMENSÃO E SUPORTE:</td></tr>
+<tr><td>NOME (S) DO (S) PRODUTOR (ES):</td><td colspan="2">PROCEDÊNCIA:</td></tr>
+<tr><td colspan="3">CONDIÇÕES DE ACESSO:</td></tr>
+<tr><td colspan="3">ESTADO DE CONSERVAÇÃO: BOM ( ) REGULAR ( ) RUIM ( )</td></tr>
+<tr><td colspan="3">RESTAURADO: SIM ( ) NÃO ( )</td></tr>
+<tr><td colspan="3">FOTOGRAFIA FRENTE E VERSO</td></tr>
+<tr><td colspan="3">Fotografia frente e verso da moldura (se houver)</td></tr>
+</table>
 
 O museu pode usar a legenda abaixo para indicação de patologias. Essa listagem não é exaustiva, cabendo ao museu alterar:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Perda da camada pictórica</p></td>      <td rowspan="1" colspan="1"><p>13. Mofo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Sujidades</p></td>      <td rowspan="1" colspan="1"><p>14. Proliferação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Perfurações</p></td>      <td rowspan="1" colspan="1"><p>15. Enfraquecimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Fissuras</p></td>      <td rowspan="1" colspan="1"><p>16. Corrosão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Rasgos</p></td>      <td rowspan="1" colspan="1"><p>17. Perdas de partes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Quebra,</p></td>      <td rowspan="1" colspan="1"><p>18. Descoloração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Deformações,</p></td>      <td rowspan="1" colspan="1"><p>19. Acidificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Ondulações</p></td>      <td rowspan="1" colspan="1"><p>20. Esmaecimento de cores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. Desgastes,</p></td>      <td rowspan="1" colspan="1"><p>21. Formação de resíduos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. Desintegração</p></td>      <td rowspan="1" colspan="1"><p>22. Ressecamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11. Dissolução</p></td>      <td rowspan="1" colspan="1"><p>23. Fraturas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12. Manchas</p></td>      <td rowspan="1" colspan="1"><p>24. Vincos</p></td>     </tr>    </tbody>   </table>
+| 1. Perda da camada pictórica | 13. Mofo |
+| --- | --- |
+| 2. Sujidades | 14. Proliferação |
+| 3. Perfurações | 15. Enfraquecimento |
+| 4. Fissuras | 16. Corrosão |
+| 5. Rasgos | 17. Perdas de partes |
+| 6. Quebra, | 18. Descoloração |
+| 7. Deformações, | 19. Acidificação |
+| 8. Ondulações | 20. Esmaecimento de cores |
+| 9. Desgastes, | 21. Formação de resíduos |
+| 10. Desintegração | 22. Ressecamento |
+| 11. Dissolução | 23. Fraturas |
+| 12. Manchas | 24. Vincos |
 
 Data: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -435,11 +493,35 @@ Técnico responsável: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ANEXO II.C - MINUTA DE LAUDO DO ESTADO DE CONSERVAÇÃO - CARÁTER BIBLIOGRÁFICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>LOGO DO Ibram</p></td>      <td rowspan="1" colspan="2"><p>MINISTÉRIO DO TURISMO</p><p>INSTITUTO BRASILEIRO DE MUSEUS</p><p>MUSEU XXX</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>LAUDO DE ESTADO DE CONSERVAÇÃO DE ACERVO - CARÁTER BIBLIOGRÁFICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>DADOS TÉCNICOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO:</p></td>      <td rowspan="1" colspan="1"><p>N.º DE REGISTRO:</p></td>      <td rowspan="1" colspan="1"><p>DATA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TÍTULO:</p></td>      <td rowspan="1" colspan="2"><p>IDENTIFICAÇÃO DE RESPONSABILIDADE: informação obrigatória de todos os responsáveis pela obra, tais como: autor, ilustrador, entidade responsável, editor e outros.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDITORA:</p></td>      <td rowspan="1" colspan="2"><p>ENCADERNAÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATERIAL/TÉCNICA:</p></td>      <td rowspan="1" colspan="2"><p>DIMENSÕES FÍSICAS (medidas em cm):</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>ESTADO DE CONSERVAÇÃO: BOM ( ) REGULAR ( ) RUIM ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>RESTAURADO: SIM ( ) NÃO ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>FOTOGRAFIA FRENTE E VERSO</p><p></p><p></p><p>Fotografia frente e verso da moldura (se houver)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>LOGO DO Ibram</td><td colspan="2">MINISTÉRIO DO TURISMO<br>INSTITUTO BRASILEIRO DE MUSEUS<br>MUSEU XXX</td></tr>
+<tr><td colspan="3">LAUDO DE ESTADO DE CONSERVAÇÃO DE ACERVO - CARÁTER BIBLIOGRÁFICO</td></tr>
+<tr><td colspan="3">DADOS TÉCNICOS</td></tr>
+<tr><td>TIPO:</td><td>N.º DE REGISTRO:</td><td>DATA:</td></tr>
+<tr><td>TÍTULO:</td><td colspan="2">IDENTIFICAÇÃO DE RESPONSABILIDADE: informação obrigatória de todos os responsáveis pela obra, tais como: autor, ilustrador, entidade responsável, editor e outros.</td></tr>
+<tr><td>EDITORA:</td><td colspan="2">ENCADERNAÇÃO:</td></tr>
+<tr><td>MATERIAL/TÉCNICA:</td><td colspan="2">DIMENSÕES FÍSICAS (medidas em cm):</td></tr>
+<tr><td colspan="3">ESTADO DE CONSERVAÇÃO: BOM ( ) REGULAR ( ) RUIM ( )</td></tr>
+<tr><td colspan="3">RESTAURADO: SIM ( ) NÃO ( )</td></tr>
+<tr><td colspan="3">FOTOGRAFIA FRENTE E VERSO<br>Fotografia frente e verso da moldura (se houver)</td></tr>
+</table>
 
 O museu pode usar a legenda abaixo para indicação de patologias. Essa listagem não é exaustiva, cabendo ao museu alterar:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Perda da camada pictórica</p></td>      <td rowspan="1" colspan="1"><p>13. Mofo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Sujidades</p></td>      <td rowspan="1" colspan="1"><p>14. Proliferação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Perfurações</p></td>      <td rowspan="1" colspan="1"><p>15. Enfraquecimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Fissuras</p></td>      <td rowspan="1" colspan="1"><p>16. Corrosão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Rasgos</p></td>      <td rowspan="1" colspan="1"><p>17. Perdas de partes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Quebra,</p></td>      <td rowspan="1" colspan="1"><p>18. Descoloração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Deformações,</p></td>      <td rowspan="1" colspan="1"><p>19. Acidificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Ondulações</p></td>      <td rowspan="1" colspan="1"><p>20. Esmaecimento de cores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. Desgastes,</p></td>      <td rowspan="1" colspan="1"><p>21. Formação de resíduos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. Desintegração</p></td>      <td rowspan="1" colspan="1"><p>22. Ressecamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11. Dissolução</p></td>      <td rowspan="1" colspan="1"><p>23. Fraturas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12. Manchas</p></td>      <td rowspan="1" colspan="1"><p>24. Vincos</p></td>     </tr>    </tbody>   </table>
+| 1. Perda da camada pictórica | 13. Mofo |
+| --- | --- |
+| 2. Sujidades | 14. Proliferação |
+| 3. Perfurações | 15. Enfraquecimento |
+| 4. Fissuras | 16. Corrosão |
+| 5. Rasgos | 17. Perdas de partes |
+| 6. Quebra, | 18. Descoloração |
+| 7. Deformações, | 19. Acidificação |
+| 8. Ondulações | 20. Esmaecimento de cores |
+| 9. Desgastes, | 21. Formação de resíduos |
+| 10. Desintegração | 22. Ressecamento |
+| 11. Dissolução | 23. Fraturas |
+| 12. Manchas | 24. Vincos |
 
 Data: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

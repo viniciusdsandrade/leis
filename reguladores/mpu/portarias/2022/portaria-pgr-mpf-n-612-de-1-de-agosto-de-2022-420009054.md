@@ -21,7 +21,17 @@ O PROCURADOR-GERAL DA REPÚBLICA, no uso de suas atribuições, com fundamento n
 
 **Art. 1º** Fixar o quantitativo de vagas de assentos dos Subprocuradores-Gerais da República junto aos órgãos julgadores do Superior Tribunal de Justiça, conforme área de atuação e tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I -</p></td>      <td rowspan="1" colspan="1"><p>CORTE ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II -</p></td>      <td rowspan="1" colspan="1"><p>1ª SEÇÃO (DIREITO PÚBLICO)</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III -</p></td>      <td rowspan="1" colspan="1"><p>2ª SEÇÃO (DIREITO PRIVADO)</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV -</p></td>      <td rowspan="1" colspan="1"><p>3ª SEÇÃO (DIREITO CRIMINAL)</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V -</p></td>      <td rowspan="1" colspan="1"><p>1ª TURMA (DIREITO PÚBLICO)</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI -</p></td>      <td rowspan="1" colspan="1"><p>2ª TURMA (DIREITO PÚBLICO)</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII -</p></td>      <td rowspan="1" colspan="1"><p>3ª TURMA (DIREITO PRIVADO)</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII -</p></td>      <td rowspan="1" colspan="1"><p>4ª TURMA (DIREITO PRIVADO)</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX -</p></td>      <td rowspan="1" colspan="1"><p>5ª TURMA (DIREITO CRIMINAL)</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X -</p></td>      <td rowspan="1" colspan="1"><p>6ª TURMA (DIREITO CRIMINAL)</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>    </tbody>   </table>
+| I - | CORTE ESPECIAL | 2 |
+| --- | --- | --- |
+| II - | 1ª SEÇÃO (DIREITO PÚBLICO) | 4 |
+| III - | 2ª SEÇÃO (DIREITO PRIVADO) | 4 |
+| IV - | 3ª SEÇÃO (DIREITO CRIMINAL) | 5 |
+| V - | 1ª TURMA (DIREITO PÚBLICO) | 8 |
+| VI - | 2ª TURMA (DIREITO PÚBLICO) | 8 |
+| VII - | 3ª TURMA (DIREITO PRIVADO) | 8 |
+| VIII - | 4ª TURMA (DIREITO PRIVADO) | 8 |
+| IX - | 5ª TURMA (DIREITO CRIMINAL) | 10 |
+| X - | 6ª TURMA (DIREITO CRIMINAL) | 10 |
 
 **Art. 2º** Será publicado edital para a escolha de assentos dos Subprocuradores-Gerais da República junto aos órgãos julgadores do Superior Tribunal de Justiça.
 

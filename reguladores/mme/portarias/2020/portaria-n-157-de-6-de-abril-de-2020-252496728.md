@@ -105,7 +105,12 @@ II - 5% (cinco por cento) do investimento estimado para implantação do empreen
 
 III - até 5% (cinco por cento) do investimento estimado para implantação de empreendimento, aplicada de forma progressiva, aumentando à medida que, de acordo com a fiscalização, ocorrerem atrasos injustificados superiores a 60 (sessenta) dias nos marcos do cronograma de implantação do empreendimento indicados no Quadro a seguir, e observado que:
 
-<table><tr></tr><tr><td><p>Marco do cronograma</p></td><td><p>Período de atraso</p></td><td><p>Multa editalícia/contratual</p></td></tr><tr><td></td><td></td><td><p>% do investimento</p></td><td><p>Valor (R$)</p></td></tr><tr><td><p>Início das Obras Civis das Estruturas*</p></td><td><p>&gt; 60 dias</p></td><td><p>1,25%</p></td><td><p>656.200,25</p></td></tr><tr><td><p>Início da Operação Comercial da Última Unidade Geradora</p></td><td></td><td><p>2,5% a 5,0%</p></td><td><p>1.312.400,50 a 2.624.801,00</p></td></tr><tr><td><p>Limite de Cumulação de Multas Editalícias/Contratuais</p></td><td><p>-</p></td><td><p>5,0%</p></td><td><p>2.624.801,00</p></td></tr></table>
+| Marco do cronograma | Período de atraso | Multa editalícia/contratual |  |
+| --- | --- | --- | --- |
+|  |  | % do investimento | Valor (R$) |
+| Início das Obras Civis das Estruturas\* | &gt; 60 dias | 1,25% | 656.200,25 |
+| Início da Operação Comercial da Última Unidade Geradora |  | 2,5% a 5,0% | 1.312.400,50 a 2.624.801,00 |
+| Limite de Cumulação de Multas Editalícias/Contratuais | - | 5,0% | 2.624.801,00 |
 
 \*Não se limita à infraestrutura de canteiro de obras e acessos.
 
@@ -185,8 +190,28 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Luis Gustavo Poli</p></td><td><p>CPF: 102.536.917-37</p></td></tr><tr><td><p>Representante legal: Oswaldo de Carvalho Barbosa Ramos</p></td><td><p>CPF: 533.943.137-15</p></td></tr><tr><td><p>Responsável técnico: Flavio Miguez de Mello</p></td><td><p>CPF: 030.921.517-04</p></td></tr><tr><td><p>Contador: Monique Alves Villela Lopes</p></td><td><p>CPF: 096.963.227-47</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>19.985.340,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>25.311.370,00</p></td></tr><tr><td><p>Outros</p></td><td><p>7.199.310,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>52.496.020,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>18.136.700,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>22.970.500,00</p></td></tr><tr><td><p>Outros</p></td><td><p>6.533.370,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>47.640.570,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de maio de 2023 a 1º de janeiro de 2025.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Luis Gustavo Poli | CPF: 102.536.917-37 |
+| Representante legal: Oswaldo de Carvalho Barbosa Ramos | CPF: 533.943.137-15 |
+| Responsável técnico: Flavio Miguez de Mello | CPF: 030.921.517-04 |
+| Contador: Monique Alves Villela Lopes | CPF: 096.963.227-47 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 19.985.340,00 |
+| Serviços | 25.311.370,00 |
+| Outros | 7.199.310,00 |
+| Total (1) | 52.496.020,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 18.136.700,00 |
+| Serviços | 22.970.500,00 |
+| Outros | 6.533.370,00 |
+| Total (2) | 47.640.570,00 |
+| Período de execução do projeto: De 1º de maio de 2023 a 1º de janeiro de 2025. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>RRF Participações e Administração de Empresas S.A.</p><p>Monex Consultoria e Participações Ltda.</p></td><td><p>CNPJ</p><p>11.024.483/0001-80</p><p>14.791.690/0002-30</p></td><td><p>Participação</p><p>55%</p><p>45%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>RRF Participações e Administração de Empresas S.A.<br>Monex Consultoria e Participações Ltda. | CNPJ<br>11.024.483/0001-80<br>14.791.690/0002-30 | Participação<br>55%<br>45% |

@@ -55,4 +55,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>330455</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL UNIVERSITARIO CLEMENTINO FRAGA FILHO</p></td>      <td rowspan="1" colspan="1"><p>2280167</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>157058</p></td>      <td rowspan="1" colspan="1"><p>03.05 - ATENCAO ESPECIALIZADA AS PESSOAS COM DEFICIÊNCIA AUDITIVA</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330455 | RIO DE JANEIRO | HOSPITAL UNIVERSITARIO CLEMENTINO FRAGA FILHO | 2280167 | MUNICIPAL | 157058 | 03.05 - ATENCAO ESPECIALIZADA AS PESSOAS COM DEFICIÊNCIA AUDITIVA |

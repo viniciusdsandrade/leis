@@ -33,7 +33,9 @@ MARCELLO DA COSTA VIEIRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: RIO GRANDE DO NORTE</p><p>Processo nº 50000.050725/2019-35</p></td></tr></table>
+Unidade da Federação: RIO GRANDE DO NORTE
+
+Processo nº 50000.050725/2019-35
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2020
 
@@ -43,20 +45,41 @@ Relação de Empreendimentos
 
 1.1 Conservação de rodovias
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>Malha rodoviária sob jurisdição do I - Distrito Rodoviário (Mossoró)</p></td><td><p>1.350.000,00</p></td></tr><tr><td><p>Malha rodoviária sob jurisdição do I - Distrito Rodoviário (Caicó)</p></td><td><p>1.448.000,00</p></td></tr><tr><td><p>Malha rodoviária sob jurisdição do I - Distrito Rodoviário (Nova Cruz)</p></td><td><p>1.350.000,00</p></td></tr><tr><td><p>Malha rodoviária sob jurisdição do I - Distrito Rodoviário (Natal)</p></td><td><p>1.565.000,00</p></td></tr><tr><td><p>Malha rodoviária sob jurisdição do I - Distrito Rodoviário (Pau dos Ferros)</p></td><td><p>1.565.000,00</p></td></tr><tr><td><p>Malha rodoviária sob jurisdição do I - Distrito Rodoviário (Nova Cruz)</p></td><td><p>1.399.280,15</p></td></tr><tr><td><p>Malha rodoviária sob jurisdição do I - Distrito Rodoviário (Santana do Matos)</p></td><td><p>1.360.903,90</p></td></tr><tr><td><p>TOTAL 1</p></td><td><p>10.038.184,05</p></td></tr></table>
+| DESCRIÇÃO | CUSTO (R$) |
+| --- | --- |
+| Malha rodoviária sob jurisdição do I - Distrito Rodoviário (Mossoró) | 1.350.000,00 |
+| Malha rodoviária sob jurisdição do I - Distrito Rodoviário (Caicó) | 1.448.000,00 |
+| Malha rodoviária sob jurisdição do I - Distrito Rodoviário (Nova Cruz) | 1.350.000,00 |
+| Malha rodoviária sob jurisdição do I - Distrito Rodoviário (Natal) | 1.565.000,00 |
+| Malha rodoviária sob jurisdição do I - Distrito Rodoviário (Pau dos Ferros) | 1.565.000,00 |
+| Malha rodoviária sob jurisdição do I - Distrito Rodoviário (Nova Cruz) | 1.399.280,15 |
+| Malha rodoviária sob jurisdição do I - Distrito Rodoviário (Santana do Matos) | 1.360.903,90 |
+| TOTAL 1 | 10.038.184,05 |
 
 2 - Elaboração de projeto executivo
 
 2.1 Elaboração de projeto executivo
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>Implantação e Pavimentação da Rodovia RN-221, sub trecho Reduto-Morros</p></td><td><p>102.256,00</p></td></tr><tr><td><p>TOTAL 2</p></td><td><p>102.256,00</p></td></tr></table>
+| DESCRIÇÃO | CUSTO (R$) |
+| --- | --- |
+| Implantação e Pavimentação da Rodovia RN-221, sub trecho Reduto-Morros | 102.256,00 |
+| TOTAL 2 | 102.256,00 |
 
 3 - Sistema integrado de logística e transportes
 
 3.1 Modernização da infraestrutura aeroportuária
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>Administração aeroportuária do aeroporto Governador Dix Sept Rosado</p></td><td><p>824.000,00</p></td></tr><tr><td><p>TOTAL 3</p></td><td><p>824.000,00</p></td></tr></table>
+| DESCRIÇÃO | CUSTO (R$) |
+| --- | --- |
+| Administração aeroportuária do aeroporto Governador Dix Sept Rosado | 824.000,00 |
+| TOTAL 3 | 824.000,00 |
 
 Cronograma Financeiro
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>TRIMESTRE</p></td><td><p>TOTAL (R$)</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td></td></tr><tr><td><p>1</p></td><td><p>2.355.184,05</p></td><td><p>2.800.000,00</p></td><td><p>2.989.096,10</p></td><td><p>1.893.903,90</p></td><td><p>10.038.184,05</p></td></tr><tr><td><p>2</p></td><td><p>0,0</p></td><td><p>102.256,00</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>102.256,00</p></td></tr><tr><td><p>3</p></td><td><p>0,0</p></td><td><p>206.000,00</p></td><td><p>309.000,00</p></td><td><p>0,0</p></td><td><p>824.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.355.184,05</p></td><td><p>3.108.256,00</p></td><td><p>3.298.096,10</p></td><td><p>2.202.903,90</p></td><td><p>10.964.440,05</p></td></tr></table>
+| ITEM | TRIMESTRE | TOTAL (R$) |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 2º | 3º | 4º |  |
+| 1 | 2.355.184,05 | 2.800.000,00 | 2.989.096,10 | 1.893.903,90 | 10.038.184,05 |
+| 2 | 0,0 | 102.256,00 | 0,0 | 0,0 | 102.256,00 |
+| 3 | 0,0 | 206.000,00 | 309.000,00 | 0,0 | 824.000,00 |
+| TOTAL | 2.355.184,05 | 3.108.256,00 | 3.298.096,10 | 2.202.903,90 | 10.964.440,05 |

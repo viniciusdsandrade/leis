@@ -27,10 +27,19 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ONE WAY SISTEMAS LTDA ME</p> </td> <td> <p>72.336.944/0001-45</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3302013, nome: OWPDV, versão: 3.00, código MD-5: 0d461970e3ed5628af05d5eef23c72c6 *owpdv</p> </td> </tr><tr><td> <p>Sifat Programas de Informática Ltda.</p> <p> </p> <p> </p> </td> <td> <p>00.689.700/0001-35</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3442013, nome: Sifat Waiter, versão: 1.0, código MD-5: 22B692C7794945D2141EA68BED6E1B3A *WAITERPAF</p> </td> </tr><tr><td> <p>Paikan Goldstein Otranto Informática ME</p> </td> <td> <p>01.204.709/0001-71</p> </td> <td> <p>Laudo de Análise Funiconal de PAF-ECF número: POL2602013, nome: CAIXALINK, versão: 1.03W, código MD5: 964493330EF5FB9FDF0D6DE9D29882F2 *CAIXALINK</p> <p> </p> </td> </tr><tr><td> <p>Datasoft Automação Ltda. ME</p> </td> <td> <p>10.613.428/0001-63</p> </td> <td> <p>Laudo de Análise Funiconal de PAF-ECF número: POL2852013, nome: SIGCupom versão: 3.0.0, código MD5: 9B40A9036A5ED6FED721508D09DFDC45 *SIGCupom</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ONE WAY SISTEMAS LTDA ME | 72.336.944/0001-45 | Laudo de Análise Funcional de PAF-ECF número: POL3302013, nome: OWPDV, versão: 3.00, código MD-5: 0d461970e3ed5628af05d5eef23c72c6 \*owpdv |
+| Sifat Programas de Informática Ltda. | 00.689.700/0001-35 | Laudo de Análise Funcional de PAF-ECF número: POL3442013, nome: Sifat Waiter, versão: 1.0, código MD-5: 22B692C7794945D2141EA68BED6E1B3A \*WAITERPAF |
+| Paikan Goldstein Otranto Informática ME | 01.204.709/0001-71 | Laudo de Análise Funiconal de PAF-ECF número: POL2602013, nome: CAIXALINK, versão: 1.03W, código MD5: 964493330EF5FB9FDF0D6DE9D29882F2 \*CAIXALINK |
+| Datasoft Automação Ltda. ME | 10.613.428/0001-63 | Laudo de Análise Funiconal de PAF-ECF número: POL2852013, nome: SIGCupom versão: 3.0.0, código MD5: 9B40A9036A5ED6FED721508D09DFDC45 \*SIGCupom |
 
 2\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p> </p> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CS Comercio de Informática Ltda</p> </td> <td> <p>07.841.532/0001-09</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL 0382013, nome: CES_PDV, versão: 3.3.0, código MD-5: 62741004A4539C8CAB26AB97C8BC3F51</p> </td> </tr><tr><td> <p>TWN Informática Ltda</p> </td> <td> <p>07.503.009/0001-64</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0392013, nome: AUTOMOCAO COMERCIAL INTEGRADA, versão: 1.10 código MD-5: f2f3550f8f6d255e3d27aceba6333163</p> </td> </tr><tr><td> <p>Infolution Comércio e Serviços Ltda.</p> </td> <td> <p>05.907.676/0001-87</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0412013, nome: InfoLoja, versão: 2.0 código MD-5: 6FFD435489CFECD15CF0732F5693BEB6</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CS Comercio de Informática Ltda | 07.841.532/0001-09 | Laudo de Análise Funcional de PAF-ECF número: IFL 0382013, nome: CES\_PDV, versão: 3.3.0, código MD-5: 62741004A4539C8CAB26AB97C8BC3F51 |
+| TWN Informática Ltda | 07.503.009/0001-64 | Laudo de Análise Funcional de PAF-ECF número: IFL0392013, nome: AUTOMOCAO COMERCIAL INTEGRADA, versão: 1.10 código MD-5: f2f3550f8f6d255e3d27aceba6333163 |
+| Infolution Comércio e Serviços Ltda. | 05.907.676/0001-87 | Laudo de Análise Funcional de PAF-ECF número: IFL0412013, nome: InfoLoja, versão: 2.0 código MD-5: 6FFD435489CFECD15CF0732F5693BEB6 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

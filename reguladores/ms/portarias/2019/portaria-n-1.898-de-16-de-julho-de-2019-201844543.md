@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>210000</p></td><td><p>MA</p></td><td><p>SÃO LUÍS</p></td><td><p>HOSPITAL DE REF EST DE ALTA COMPLEXIDADE DR CARLOS MACIEIRA</p></td><td><p>2464594</p></td><td><p>ESTADUAL</p></td><td><p>16.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEUROLOGIA/NEUROCIRURGIA</p></td><td><p>853.617,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 210000 | MA | SÃO LUÍS | HOSPITAL DE REF EST DE ALTA COMPLEXIDADE DR CARLOS MACIEIRA | 2464594 | ESTADUAL | 16.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEUROLOGIA/NEUROCIRURGIA | 853.617,00 |

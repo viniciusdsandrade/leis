@@ -21,7 +21,42 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de Incêndio Florestal, COBRADE: 1.4.1.3.2, a situação de emergência nos municípios relacionados abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N°</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Abel Figueiredo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Acará</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>Altamira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>Aurora do Pará</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>Bagre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>Bonito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>Bragança</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>Breu Branco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>Cachoeira do Piriá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Cametá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Capitão Poço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Concórdia do Pará</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Dom Eliseu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Eldorado dos Carajás</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Goianésia do Pará</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Itaituba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Jacareacanga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Maracanã</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Marapanim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Moju</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Muaná</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Nova Ipixuna</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Oriximiná</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Ourém</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>Pacajá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>Portel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>Redenção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>Rio Maria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>Rurópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>São Félix do Xingu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>Tucuruí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>Ulianópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>Vitória do Xingu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>Xinguara</p></td>     </tr>    </tbody>   </table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 01 | Abel Figueiredo |
+| 02 | Acará |
+| 03 | Altamira |
+| 04 | Aurora do Pará |
+| 05 | Bagre |
+| 06 | Bonito |
+| 07 | Bragança |
+| 08 | Breu Branco |
+| 09 | Cachoeira do Piriá |
+| 10 | Cametá |
+| 11 | Capitão Poço |
+| 12 | Concórdia do Pará |
+| 13 | Dom Eliseu |
+| 14 | Eldorado dos Carajás |
+| 15 | Goianésia do Pará |
+| 16 | Itaituba |
+| 17 | Jacareacanga |
+| 18 | Maracanã |
+| 19 | Marapanim |
+| 20 | Moju |
+| 21 | Muaná |
+| 22 | Nova Ipixuna |
+| 23 | Oriximiná |
+| 24 | Ourém |
+| 25 | Pacajá |
+| 26 | Portel |
+| 27 | Redenção |
+| 28 | Rio Maria |
+| 29 | Rurópolis |
+| 30 | São Félix do Xingu |
+| 31 | Tucuruí |
+| 32 | Ulianópolis |
+| 33 | Vitória do Xingu |
+| 34 | Xinguara |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

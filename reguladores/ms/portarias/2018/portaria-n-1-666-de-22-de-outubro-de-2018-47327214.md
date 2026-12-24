@@ -29,7 +29,11 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado o número de leitos da Unidade de Terapia Intensiva - UTI adulto tipo I, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2537788</p></td><td><p>Hospital Regional do Oeste - Associação Hospitalar Lenoir Vargas Ferreira</p></td><td><p></p></td></tr><tr><td><p>26.96 Adulto I</p></td><td><p></p></td><td><p>03</p></td></tr><tr><td><p>26.98 Pediátrico I</p></td><td><p></p></td><td><p>02</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2537788 | Hospital Regional do Oeste - Associação Hospitalar Lenoir Vargas Ferreira |  |
+| 26.96 Adulto I |  | 03 |
+| 26.98 Pediátrico I |  | 02 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

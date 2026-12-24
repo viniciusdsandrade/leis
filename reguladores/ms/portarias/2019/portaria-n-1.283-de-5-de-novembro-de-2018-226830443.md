@@ -33,7 +33,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica alterada a habilitação do estabelecimento a seguir descrito de Unidade de Alta Complexidade Cardiovascular para Centro de Referência em Alta Complexidade Cardiovascular (Cód. 08.02).
 
-<table><tr></tr><tr><td><p>Razão Social/Nome fantasia/Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Tipo de Habilitação</p></td><td><p>Código da Habilitação</p></td></tr><tr><td><p>SANTA CASA DE BELO HORIZONTE/SANTA CASA DE MISERICÓRDIA DE BELO HORIZONTE/ BELO HORIZONTE/MG</p></td><td><p>0027014</p></td><td><p>17.209.891/0001-93</p></td><td><p>CENTRO DE REFERENCIA EM ALTA COMPLEXIDADE CARDIOVASCULAR</p></td><td><p>08.02</p></td></tr></table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| SANTA CASA DE BELO HORIZONTE/SANTA CASA DE MISERICÓRDIA DE BELO HORIZONTE/ BELO HORIZONTE/MG | 0027014 | 17.209.891/0001-93 | CENTRO DE REFERENCIA EM ALTA COMPLEXIDADE CARDIOVASCULAR | 08.02 |
 
 **Art. 2º** Fica excluído o código de habilitação 08.01 - Unidade de Alta Complexidade Cardiovascular do referido estabelecimento.
 

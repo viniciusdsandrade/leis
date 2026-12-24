@@ -29,7 +29,13 @@ Classe/Nível: D I/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ALESSANDRA DE FREITAS</p></td>      <td rowspan="1" colspan="1"><p>8,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARIANA BARBOSA DE AMORIM</p></td>      <td rowspan="1" colspan="1"><p>8,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO CARVALHO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>LUÍSE BREUNIG</p></td>      <td rowspan="1" colspan="1"><p>8,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>SARAH KÖNIG</p></td>      <td rowspan="1" colspan="1"><p>7,71</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | ALESSANDRA DE FREITAS | 8,26 |
+| 2º | MARIANA BARBOSA DE AMORIM | 8,20 |
+| 3º | LEONARDO CARVALHO DOS SANTOS | 8,18 |
+| 4º | LUÍSE BREUNIG | 8,05 |
+| 5º | SARAH KÖNIG | 7,71 |
 
 Lista de Pessoas com Deficiência:
 

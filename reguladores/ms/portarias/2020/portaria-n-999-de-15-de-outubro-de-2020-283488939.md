@@ -39,7 +39,13 @@ NÍVEL A: 24.26
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Santa Casa de Misericórdia de Belo Horizonte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 17.209.891/0001-93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0027014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Francisco Sales, n° 1.111, Bairro: Santa Efigênia, Belo Horizonte/MG, CEP: 30.150-221.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Santa Casa de Misericórdia de Belo Horizonte
+
+II - CNPJ: 17.209.891/0001-93
+
+III - CNES: 0027014
+
+IV - endereço: Avenida Francisco Sales, n° 1.111, Bairro: Santa Efigênia, Belo Horizonte/MG, CEP: 30.150-221.
 
 **Art. 2º** A classificação concedida ao estabelecimento de saúde, por meio desta Portaria, terá validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

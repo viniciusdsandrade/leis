@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Código de Incentivo</p></td><td><p>SIPAR</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>MA</p></td><td><p>Coroatá</p></td><td><p>210360</p></td><td><p>6870805</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.217709/2012-15</p></td><td><p>R$ 1.950.000,00</p></td><td><p>Estadual</p></td><td><p>54333</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Código de Incentivo | SIPAR | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | Coroatá | 210360 | 6870805 | Opção V | 82.02 | 25000.217709/2012-15 | R$ 1.950.000,00 | Estadual | 54333 |

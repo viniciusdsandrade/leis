@@ -27,6 +27,7 @@ P R O T O C O L O
 
 **Cláusula primeira** Fica acrescentado o item 86 ao Anexo Único do Protocolo ICMS 196 , de 11 de dezembro de 2009:
 
-<table><tr><td>     <p>      86     </p>    </td>    <td>     <p>      44.07     </p>    </td>    <td>     <p>      Madeira serrada ou fendida longitudinalmente,    cortada em folhas ou desenrolada, mesmo aplainada, polida ou unida pelas    extremidades, de espessura superior a 6mm     </p>    </td>    <td>     <p>      36     </p>    </td>   </tr></table>
+| 86 | 44.07 | Madeira serrada ou fendida longitudinalmente, cortada em folhas ou desenrolada, mesmo aplainada, polida ou unida pelas extremidades, de espessura superior a 6mm | 36 |
+| --- | --- | --- | --- |
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos, em relação a cada unidade federada, a partir da data prevista em decreto do Poder Executivo.

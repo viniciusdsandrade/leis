@@ -31,7 +31,18 @@ Art. 1°- Aprovar a abertura de crédito adicional especial ao orçamento do Con
 
 Parágrafo Único - Para a abertura do presente Crédito Adicional Especial será utilizado recurso proveniente de anulação parcial de dotação orçamentária do exercício de 2021, conforme especificado abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>ANULAÇÃO PARCIAL DE DOTAÇÃO ORÇAMENTÁRIA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>CC</p></td>      <td rowspan="1" colspan="2"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.01.03.001</p></td>      <td rowspan="1" colspan="1"><p>Veículos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DA ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>SUPLEMENTAÇÃO DA DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>CC</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.01.05.002</p></td>      <td rowspan="1" colspan="1"><p>Softwares e Aquisição de Licenças</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DA SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>60.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>ANULAÇÃO PARCIAL DE DOTAÇÃO ORÇAMENTÁRIA</strong></td></tr>
+<tr><td>Conta</td><td>Descrição</td><td>CC</td><td colspan="2">Valor</td></tr>
+<tr><td>6.2.2.1.1.02.01.03.001</td><td>Veículos</td><td></td><td colspan="2">60.000,00</td></tr>
+<tr><td colspan="2">TOTAL DA ANULAÇÃO</td><td></td><td colspan="2">60.000,00</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">SUPLEMENTAÇÃO DA DESPESA</td></tr>
+<tr><td>Conta</td><td>Descrição</td><td>CC</td><td></td><td>Valor</td></tr>
+<tr><td>6.2.2.1.1.02.01.05.002</td><td>Softwares e Aquisição de Licenças</td><td>-</td><td></td><td>60.000,00</td></tr>
+<tr><td colspan="2">TOTAL DA SUPLEMENTAÇÃO</td><td></td><td colspan="2">60.000,00</td></tr>
+</table>
 
 **Art. 2º** - Esta Resolução entra em vigor nesta data.
 

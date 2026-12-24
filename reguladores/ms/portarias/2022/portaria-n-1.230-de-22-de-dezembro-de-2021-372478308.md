@@ -47,14 +47,69 @@ SERGIO YOSHIMASA OKANE
 
 ## ANEXO I — INCLUSÃO DE NOVOS PROCEDIMENTOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.84.002-0- MEPOLIZUMABE 100 MG/ML SOLUÇÃO INJETÁVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade:</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>06 - APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>02 - Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial SA:</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.756,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.756,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SP:</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SH:</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar Total:</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar:</p></td>      <td rowspan="1" colspan="1"><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>18 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID:</p></td>      <td rowspan="1" colspan="1"><p>J45.0 - Asma predominante alérgica</p><p>J45.1 - Asma não alérgica</p><p>J45.8 - Asma mista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço / Classificação:</p></td>      <td rowspan="1" colspan="1"><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.84.002-0- MEPOLIZUMABE 100 MG/ML SOLUÇÃO INJETÁVEL |
+| --- | --- |
+| Complexidade: | Alta Complexidade |
+| Modalidade: | 01 - Ambulatorial |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Tipo de Financiamento: | 02 - Assistência Farmacêutica |
+| Valor Ambulatorial SA: | R$ 4.756,28 |
+| Valor Ambulatorial Total: | R$ 4.756,28 |
+| Valor Hospitalar SP: | 0 |
+| Valor Hospitalar SH: | 0 |
+| Valor Hospitalar Total: | 0 |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
+| Sexo: | Ambos |
+| Idade Mínima: | 18 anos |
+| Idade Máxima: | 130 anos |
+| Quantidade Máxima: | 2 |
+| CID: | J45.0 - Asma predominante alérgica<br>J45.1 - Asma não alérgica<br>J45.8 - Asma mista |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.85.001-8-BROMETO DE UMECLIDÍNIO 62,5 MCG + TRIFENATATO DE VILANTEROL 25 MCG (PÓ INALANTE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade:</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>06 - APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>02 - Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial SA:</p></td>      <td rowspan="1" colspan="1"><p>R$ 210,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 210,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SP:</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SH:</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar Total:</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar:</p></td>      <td rowspan="1" colspan="1"><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>18 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID:</p></td>      <td rowspan="1" colspan="1"><p>J44.0 Doença pulmonar obstrutiva crônica com infecção respiratória aguda do trato respiratório inferior</p><p>J44.1 Doença pulmonar obstrutiva crônica com exacerbação aguda não especificada</p><p>J44.8 Outras formas especificadas de doença pulmonar obstrutiva crônica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço / Classificação:</p></td>      <td rowspan="1" colspan="1"><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.85.001-8-BROMETO DE UMECLIDÍNIO 62,5 MCG + TRIFENATATO DE VILANTEROL 25 MCG (PÓ INALANTE) |
+| --- | --- |
+| Complexidade: | Alta Complexidade |
+| Modalidade: | 01 - Ambulatorial |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Tipo de Financiamento: | 02 - Assistência Farmacêutica |
+| Valor Ambulatorial SA: | R$ 210,60 |
+| Valor Ambulatorial Total: | R$ 210,60 |
+| Valor Hospitalar SP: | 0 |
+| Valor Hospitalar SH: | 0 |
+| Valor Hospitalar Total: | 0 |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
+| Sexo: | Ambos |
+| Idade Mínima: | 18 anos |
+| Idade Máxima: | 130 anos |
+| Quantidade Máxima: | 1 |
+| CID: | J44.0 Doença pulmonar obstrutiva crônica com infecção respiratória aguda do trato respiratório inferior<br>J44.1 Doença pulmonar obstrutiva crônica com exacerbação aguda não especificada<br>J44.8 Outras formas especificadas de doença pulmonar obstrutiva crônica |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.85.002-6 -BROMETO DE TIOTRÓPIO MONOIDRATADO 2,5 MCG + CLORIDRATO DE OLODATEROL 2,5 MCG (PÓ INALANTE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade:</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>06 - APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>02 - Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial SA:</p></td>      <td rowspan="1" colspan="1"><p>R$ 242,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 242,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SP:</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SH:</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar Total:</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar:</p></td>      <td rowspan="1" colspan="1"><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>18 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID:</p></td>      <td rowspan="1" colspan="1"><p>J44.0 Doença pulmonar obstrutiva crônica com infecção respiratória aguda do trato respiratório inferior</p><p>J44.1 Doença pulmonar obstrutiva crônica com exacerbação aguda não especificada</p><p>J44.8 Outras formas especificadas de doença pulmonar obstrutiva crônica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço / Classificação:</p></td>      <td rowspan="1" colspan="1"><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.85.002-6 -BROMETO DE TIOTRÓPIO MONOIDRATADO 2,5 MCG + CLORIDRATO DE OLODATEROL 2,5 MCG (PÓ INALANTE) |
+| --- | --- |
+| Complexidade: | Alta Complexidade |
+| Modalidade: | 01 - Ambulatorial |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Tipo de Financiamento: | 02 - Assistência Farmacêutica |
+| Valor Ambulatorial SA: | R$ 242,10 |
+| Valor Ambulatorial Total: | R$ 242,10 |
+| Valor Hospitalar SP: | 0 |
+| Valor Hospitalar SH: | 0 |
+| Valor Hospitalar Total: | 0 |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
+| Sexo: | Ambos |
+| Idade Mínima: | 18 anos |
+| Idade Máxima: | 130 anos |
+| Quantidade Máxima: | 1 |
+| CID: | J44.0 Doença pulmonar obstrutiva crônica com infecção respiratória aguda do trato respiratório inferior<br>J44.1 Doença pulmonar obstrutiva crônica com exacerbação aguda não especificada<br>J44.8 Outras formas especificadas de doença pulmonar obstrutiva crônica |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica |
 
 ## ANEXO II — ALTERA ATRIBUTOS DE PROCEDIMENTOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código e Nome do procedimento</p></td>      <td rowspan="1" colspan="1"><p>Alterações de Atributos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.83.001-7 - SACUBITRIL 24 MG + VALSARTANA 26 MG (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"><p>Altera nome para:</p><p>SACUBITRIL VALSARTANA SÓDICA HIDRATADA 50 MG (POR COMPRIMIDO)</p><p>Altera idade máxima para: 130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.83.002-5 SACUBITRIL 49 MG + VALSARTANA 51 MG (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"><p>Altera nome para: SACUBITRIL VALSARTANA SÓDICA HIDRATADA 100 MG (POR COMPRIMIDO)</p><p>Altera idade máxima para: 130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.83.003-3 SACUBITRIL 97 MG + VALSARTANA 103 MG (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"><p>Altera nome para: SACUBITRIL VALSARTANA SÓDICA HIDRATADA 200 MG (POR COMPRIMIDO)</p><p>Altera idade máxima para: 130 anos</p></td>     </tr>    </tbody>   </table>
+| Código e Nome do procedimento | Alterações de Atributos |
+| --- | --- |
+| 06.04.83.001-7 - SACUBITRIL 24 MG + VALSARTANA 26 MG (POR COMPRIMIDO) | Altera nome para:<br>SACUBITRIL VALSARTANA SÓDICA HIDRATADA 50 MG (POR COMPRIMIDO)<br>Altera idade máxima para: 130 |
+| 06.04.83.002-5 SACUBITRIL 49 MG + VALSARTANA 51 MG (POR COMPRIMIDO) | Altera nome para: SACUBITRIL VALSARTANA SÓDICA HIDRATADA 100 MG (POR COMPRIMIDO)<br>Altera idade máxima para: 130 anos |
+| 06.04.83.003-3 SACUBITRIL 97 MG + VALSARTANA 103 MG (POR COMPRIMIDO) | Altera nome para: SACUBITRIL VALSARTANA SÓDICA HIDRATADA 200 MG (POR COMPRIMIDO)<br>Altera idade máxima para: 130 anos |
 
 Republicada por ter saído com incorreção no Diário Oficial da União (DOU) nº 242, de 24 de dezembro de 2021, Seção 1 , página nº 246 e 247 .

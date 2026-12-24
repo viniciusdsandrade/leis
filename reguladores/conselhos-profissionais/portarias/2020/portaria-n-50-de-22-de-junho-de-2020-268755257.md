@@ -23,11 +23,29 @@ O Presidente em Exercício do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE D
 
 **Art. 1º** Aprovar a abertura de crédito adicional suplementar ao orçamento do Conselho Regional de Contabilidade do Rio Grande do Norte para o exercício financeiro de 2020, no valor de R$ 16.000,00 (dezesseis mil reais) nas seguintes dotações: SUPLEMENTA:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO</p></td><td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td><td rowspan="1" colspan="1"><p>VALOR R$</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3</p></td><td rowspan="1" colspan="1"><p>Execução da Despesa</p></td><td rowspan="1" colspan="1"><p>16.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1</p></td><td rowspan="1" colspan="1"><p>Despesas Correntes</p></td><td rowspan="1" colspan="1"><p>16.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.1</p></td><td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td><td rowspan="1" colspan="1"><p>14.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.1.01</p></td><td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td><td rowspan="1" colspan="1"><p>14.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.1.01.01</p></td><td rowspan="1" colspan="1"><p>Remuneração Pessoal</p></td><td rowspan="1" colspan="1"><p>14.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.1.01.01.010</p></td><td rowspan="1" colspan="1"><p>Indenizações Trabalhistas</p></td><td rowspan="1" colspan="1"><p>14.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3</p></td><td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td><td rowspan="1" colspan="1"><p>2.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td><td rowspan="1" colspan="1"><p>Serviços</p></td><td rowspan="1" colspan="1"><p>2.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td><td rowspan="1" colspan="1"><p>Serviços</p></td><td rowspan="1" colspan="1"><p>2.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td><td rowspan="1" colspan="1"><p>Manutenção e Conserv. Dos Bens Imóveis</p></td><td rowspan="1" colspan="1"><p>2.000,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 16.000,00 |
+| 6.3.1 | Despesas Correntes | 16.000,00 |
+| 6.3.1.1 | Pessoal e Encargos | 14.000,00 |
+| 6.3.1.1.01 | Pessoal e Encargos | 14.000,00 |
+| 6.3.1.1.01.01 | Remuneração Pessoal | 14.000,00 |
+| 6.3.1.1.01.01.010 | Indenizações Trabalhistas | 14.000,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 2.000,00 |
+| 6.3.1.3.02 | Serviços | 2.000,00 |
+| 6.3.1.3.02.01 | Serviços | 2.000,00 |
+| 6.3.1.3.02.01.030 | Manutenção e Conserv. Dos Bens Imóveis | 2.000,00 |
 
 Parágrafo Único. Os Recursos para a cobertura do crédito serão provenientes da anulação parcial (total) das seguintes dotações: ANULA:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO</p></td><td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td><td rowspan="1" colspan="1"><p>VALOR R$</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3</p></td><td rowspan="1" colspan="1"><p>Execução da Despesa</p></td><td rowspan="1" colspan="1"><p>16.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1</p></td><td rowspan="1" colspan="1"><p>Despesas Correntes</p></td><td rowspan="1" colspan="1"><p>16.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.9</p></td><td rowspan="1" colspan="1"><p>Outras Despesas Correntes</p></td><td rowspan="1" colspan="1"><p>16.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.9.01</p></td><td rowspan="1" colspan="1"><p>Outras Despesas Correntes</p></td><td rowspan="1" colspan="1"><p>16.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.9.01.01</p></td><td rowspan="1" colspan="1"><p>Demais Despesas Judiciais</p></td><td rowspan="1" colspan="1"><p>16.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.1.9.01.01.001</p></td><td rowspan="1" colspan="1"><p>Sentenças Judiciais</p></td><td rowspan="1" colspan="1"><p>16.000,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 16.000,00 |
+| 6.3.1 | Despesas Correntes | 16.000,00 |
+| 6.3.1.9 | Outras Despesas Correntes | 16.000,00 |
+| 6.3.1.9.01 | Outras Despesas Correntes | 16.000,00 |
+| 6.3.1.9.01.01 | Demais Despesas Judiciais | 16.000,00 |
+| 6.3.1.9.01.01.001 | Sentenças Judiciais | 16.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua assinatura, revogando-se as disposições em contrário.
 

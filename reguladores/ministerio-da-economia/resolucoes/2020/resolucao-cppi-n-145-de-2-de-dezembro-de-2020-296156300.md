@@ -159,12 +159,27 @@ Secretária Especial do Programa de Parcerias de Investimentos
 
 ## ANEXO I — CRONOGRAMA DO SETOR RODOVIÁRIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de publicação de edital</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de leilão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BR-153/080/414/GO/TO</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre de 2020</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BR-116/101/RJ/SP</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre de 2021</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BR-116/465/493/MG/RJ</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre de 2021</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BR-040/495/MG/RJ</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre de 2021</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre de 2022</p></td>     </tr>    </tbody>   </table>
+| Empreendimento | Estimativa de publicação de edital | Estimativa de leilão |
+| --- | --- | --- |
+| BR-153/080/414/GO/TO | 4º trimestre de 2020 | 1º trimestre de 2021 |
+| BR-116/101/RJ/SP | 1º trimestre de 2021 | 3º trimestre de 2021 |
+| BR-116/465/493/MG/RJ | 3º trimestre de 2021 | 4º trimestre de 2021 |
+| BR-040/495/MG/RJ | 4º trimestre de 2021 | 1º trimestre de 2022 |
 
 ## ANEXO II — CRONOGRAMA DO SETOR PORTUÁRIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de Publicação do Edital</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de leilão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PEL01</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre de 2021</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VDC10A</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre de 2021</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAC14</p></td>      <td rowspan="1" colspan="1"><p>2º trimestre de 2021</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUA07</p></td>      <td rowspan="1" colspan="1"><p>2º trimestre de 2021</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>STS11</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre de 2021</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CODEBA E Portos Organizados de Salvador, Aratu-Candeias e Ilhéus</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre de 2022</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre de 2022</p></td>     </tr>    </tbody>   </table>
+| Empreendimento | Estimativa de Publicação do Edital | Estimativa de leilão |
+| --- | --- | --- |
+| PEL01 | 1º trimestre de 2021 | 1º trimestre de 2021 |
+| VDC10A | 1º trimestre de 2021 | 3º trimestre de 2021 |
+| MAC14 | 2º trimestre de 2021 | 3º trimestre de 2021 |
+| SUA07 | 2º trimestre de 2021 | 3º trimestre de 2021 |
+| STS11 | 3º trimestre de 2021 | 1º trimestre de 2022 |
+| CODEBA E Portos Organizados de Salvador, Aratu-Candeias e Ilhéus | 3º trimestre de 2022 | 4º trimestre de 2022 |
 
 ## ANEXO III — CRONOGRAMA DO SETOR AEROPORTUÁRIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de Publicação do Edital</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de leilão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16 Aeroportos da 7ª Rodada (art. 8º)</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre de 2022</p></td>      <td rowspan="1" colspan="1"><p>2º trimestre de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8 Aeroportos do Estado do Amazonas (art. 9º)</p></td>      <td rowspan="1" colspan="1"><p>2º trimestre de 2022</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre de 2022</p></td>     </tr>    </tbody>   </table>
+| Empreendimento | Estimativa de Publicação do Edital | Estimativa de leilão |
+| --- | --- | --- |
+| 16 Aeroportos da 7ª Rodada (art. 8º) | 1º trimestre de 2022 | 2º trimestre de 2022 |
+| 8 Aeroportos do Estado do Amazonas (art. 9º) | 2º trimestre de 2022 | 3º trimestre de 2022 |

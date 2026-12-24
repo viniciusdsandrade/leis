@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69269/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69269/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69269"
-sha256_texto: "3eaf781a51908f188ba9a8b3bf1a953b90d59baee3b3177460e575f6f32c44e9"
+sha256_texto: "a06426ab9344ec9cbfcc24b855732a2acc94b85ee180962d50209f78df6600bb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 63, de 6 de novembro de 2015
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribui�
 
 a
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>CNPJ</p>  							</td>  							<td>  								<p>NOME  								EMPRESARIAL</p>  							</td>  							<td>  								<p>PROCESSO</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>04.014.732/0001-91</p>  							</td>  							<td>  								<p>FUNDACAO  								ESCOLA DE ADMINISTRACAO DA UNIVERSIDADE FEDERAL DA BAHIA</p>  							</td>  							<td>  								<p>10580.727559/2015-45</p>  							</td>  						</tr>  					</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 04.014.732/0001-91 | FUNDACAO ESCOLA DE ADMINISTRACAO DA UNIVERSIDADE FEDERAL DA BAHIA | 10580.727559/2015-45 |
 
 Poderá a entidade, no prazo de 30 (trinta) dias, contados da ciência deste Ato Declaratório, apresentar impugnação ao Delegado da Receita Federal do Brasil de Julgamento em Salvador, de acordo com os parágrafos 6º, 7º e 8º, o artigo 32, da Lei nº 9.430/96, assegurados o contraditório e a ampla defesa.
 

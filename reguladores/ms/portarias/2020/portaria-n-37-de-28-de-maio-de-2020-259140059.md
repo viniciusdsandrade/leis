@@ -29,4 +29,6 @@ DANIELA DE CARVALHO RIBEIRO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.011407/2019-10</p></td><td><p>ROSICLEIDE PAULA DE MELO RENERO</p></td><td><p>1301061</p></td><td><p>AM</p></td><td><p>Nova Olinda do Norte/AM</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.011407/2019-10 | ROSICLEIDE PAULA DE MELO RENERO | 1301061 | AM | Nova Olinda do Norte/AM |

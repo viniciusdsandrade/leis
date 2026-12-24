@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67058/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67058/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67058"
-sha256_texto: "c41a074c9bf8a81f86f8eb33c80960ae578a7fe18672e29560e28a49db19b28a"
+sha256_texto: "163a4dd1e090843ad25ce8a4714cbae5eb7c697e27d0b3b2a583033aad764751"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 145, de 13 de agosto de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 **Art. 1º** Fica autorizado o fornecimento de 660 (seiscentos e sessenta) selos de controle de Uísque Amarelo ao estabelecimento importador Möet Hennessy do Brasil – Vinhos e Destilados Ltda, inscrito no CNPJ sob nº 43.993.591/0004-09 e Registro Especial de Importador nº 10106/067, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por MacDonald & Muir Ltd, localizado em The Alba Campus, Livingston, West Lothian EH547LW, Scotland, UK:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Glenmorangie  			Uísque Malte Puro Lasanta</p>  		</td>  		<td>  			<p>Glenmorangie</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>46%</p>  		</td>  		<td>  			<p>660</p>  		</td>  	</tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- |
+| Glenmorangie Uísque Malte Puro Lasanta | Glenmorangie | 750 ml | 46% | 660 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

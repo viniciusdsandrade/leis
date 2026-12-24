@@ -41,7 +41,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 16 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital Universitário Evangélico Mackenzie / Instituto Presbiteriano Mackenzie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.967.551/0021-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015245</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Alameda Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 16 PR 01
+
+I - Denominação: Hospital Universitário Evangélico Mackenzie / Instituto Presbiteriano Mackenzie
+
+II - CNPJ: 60.967.551/0021-02
+
+III - CNES: 0015245
+
+IV - Endereço: Alameda Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

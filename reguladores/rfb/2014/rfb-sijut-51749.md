@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51749/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51749/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51749"
-sha256_texto: "96085d60bbad75b5ece556bee9769b8d2d77fc957435fea7ee9db28b6a9415c2"
+sha256_texto: "af86dad21e28843910ed2ac017acfbcf417bc2fef7a82a55fb22b39a53b386a1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 12, de 15 de abril de 2014
@@ -27,7 +27,12 @@ DECLARA:
 
 **Art. 1º** Os produtos relacionados neste Ato Declaratório Executivo (ADE), para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI) de que trata o art. 1º da Lei nº 7.798, de 10 de julho de 1989, passam a ser classificados ou a ter suas classificações alteradas conforme Tabela abaixo:
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>13.201.388/0001-30</p>    </td>    <td>    <p>CACHAÇA CORTARELLI IPÊ (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>Até 180ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>13.201.388/0001-30</p>    </td>    <td>    <p>CACHAÇA CORTARELLI BÁLSAMO (RECIPIENTE    NAO-RETORNAVEL)</p>    </td>    <td>    <p>Até 180ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>13.201.388/0001-30</p>    </td>    <td>    <p>CACHAÇA CORTARELLI UMBURANA (RECIPIENTE    NAO-RETORNAVEL)</p>    </td>    <td>    <p>Até 180ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>13.201.388/0001-30</p>    </td>    <td>    <p>CACHAÇA CORTARELLI JEQUITIBÁ (RECIPIENTE    NAO-RETORNAVEL)</p>    </td>    <td>    <p>Até 180ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>G</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 13.201.388/0001-30 | CACHAÇA CORTARELLI IPÊ (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | G |
+| 13.201.388/0001-30 | CACHAÇA CORTARELLI BÁLSAMO (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | G |
+| 13.201.388/0001-30 | CACHAÇA CORTARELLI UMBURANA (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | G |
+| 13.201.388/0001-30 | CACHAÇA CORTARELLI JEQUITIBÁ (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | G |
 
 **Art. 2º** As classes de enquadramento previstas neste ADE, salvo nos casos expressamente definidos, referem-se a produtos comercializados em qualquer tipo de vasilhame.
 

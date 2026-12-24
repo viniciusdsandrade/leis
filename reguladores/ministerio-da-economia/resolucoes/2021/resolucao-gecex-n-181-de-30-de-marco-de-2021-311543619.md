@@ -25,7 +25,9 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 "Art. 1º Prorrogar o direito antidumping definitivo, por um prazo de até 5 (cinco) anos, aplicado às importações brasileiras de alhos frescos ou refrigerados, independentemente de quaisquer classificações em tipo, classe, grupo ou subgrupo, comumente classificadas nos itens 0703.20.10 e 0703.20.90 da Nomenclatura Comum do MERCOSUL - NCM, originárias da República Popular da China, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por tonelada, no montante abaixo especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>País</strong></p><p></p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping (US$/kg)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p><p></p></td>      <td rowspan="1" colspan="1"><p>0,78 (setenta e oito centavos de dólares estadunidenses)</p><p></p></td>     </tr>    </tbody>   </table>
+| **País** | Direito Antidumping (US$/kg) |
+| --- | --- |
+| China | 0,78 (setenta e oito centavos de dólares estadunidenses) |
 
 "
 
@@ -33,7 +35,9 @@ Leia-se:
 
 "Art. 1o Prorrogar a aplicação do direito antidumping definitivo, por um prazo de até 5 (cinco) anos, aplicado às importações brasileiras de alhos frescos ou refrigerados, independentemente de quaisquer classificações em tipo, classe, grupo ou subgrupo, comumente classificadas nos itens 0703.20.10 e 0703.20.90 da Nomenclatura Comum do MERCOSUL - NCM, originárias da República Popular da China, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por quilograma, nos montantes abaixo especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>País</p><p></p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p><p></p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping (US$/kg)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p><p></p></td>      <td rowspan="1" colspan="1"><p>Todas</p><p></p></td>      <td rowspan="1" colspan="1"><p>0,78 (setenta e oito centavos de dólares estadunidenses)</p><p></p></td>     </tr>    </tbody>   </table>
+| País | Produtor/Exportador | Direito Antidumping (US$/kg) |
+| --- | --- | --- |
+| China | Todas | 0,78 (setenta e oito centavos de dólares estadunidenses) |
 
 "
 

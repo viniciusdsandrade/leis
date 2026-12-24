@@ -23,7 +23,9 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta de dados científicos estão autorizadas para o pesquisador estrangeiro:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>William Russel Shepherd III</p></td>      <td rowspan="1" colspan="1"><p>Americano</p></td>      <td rowspan="1" colspan="1"><p>California Academy of Sciences, EUA</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| William Russel Shepherd III | Americano | California Academy of Sciences, EUA |
 
 **Art. 3º** As atividades de coleta com finalidade científica têm autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO nº 41327-44, para o Arquipélago de Fernando de Noronha, pertencente ao estado de Pernambuco nas coordenadas (3° 54' S / 32° 25' W).
 

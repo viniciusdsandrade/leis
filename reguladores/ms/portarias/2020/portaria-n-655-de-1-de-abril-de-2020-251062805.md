@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>MT</p></td><td><p>510510</p></td><td><p>JUARA</p></td><td><p>9848312</p></td><td><p>MUNICIPAL</p></td><td><p>102391</p></td><td><p>USB</p></td><td><p>SIM</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 192</p></td><td><p>R$ 204.750,00</p><p></p><p></p><p></p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | 510510 | JUARA | 9848312 | MUNICIPAL | 102391 | USB | SIM | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 192 | R$ 204.750,00 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44468/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44468/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44468"
-sha256_texto: "40e462bf0c060582e6b35acfc1b054107b6c8b13c334f1c910d81b388e7abf4f"
+sha256_texto: "cf8f7090562af5c0de357e432537d190563dbf05ba656c8d03835c9e4eacf013"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 27, de 1º de agosto de 2013
@@ -25,7 +25,10 @@ O Delegado da Receita Federal em Goiânia - GO, exercendo a atribuição contida
 
 **Art. 1º** Inscrito no Registro Especial, sob o nº DP-01201/255, o estabelecimento identificado abaixo, por realizar operações com papel destinado à impressão de livros, jornais e periódicos, na atividade de distribuidor (DP), enquadrando-o no art. 1º, § 1º, inciso IV, da mencionada Instrução Normativa.
 
-<table>   <tr>    <td>    <p>Estabelecimento: </p>    </td>    <td>    <p>MILENA IVERSEN TUCHAPSCKI BARCELOS ME</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>13.808.409/0001-80 </p>    </td>   </tr>   <tr>    <td>    <p>Endereço: </p>    </td>    <td>    <p>Rua C-17, 546, Qd 182, Lt 12, Setor Sudoeste,    Goiânia/GO, CEP 74303-280 </p>    </td>   </tr>  </table>
+| Estabelecimento: | MILENA IVERSEN TUCHAPSCKI BARCELOS ME |
+| --- | --- |
+| CNPJ nº: | 13.808.409/0001-80 |
+| Endereço: | Rua C-17, 546, Qd 182, Lt 12, Setor Sudoeste, Goiânia/GO, CEP 74303-280 |
 
 **Art. 2º** A pessoa jurídica fica obrigada a entregar a Declaração Especial de Informações Relativas ao Controle do Papel Imune (DIF - Papel Imune), instituída pelo art. 10 da já mencionada Instrução Normativa, nos prazos de que trata a legislação específica.
 

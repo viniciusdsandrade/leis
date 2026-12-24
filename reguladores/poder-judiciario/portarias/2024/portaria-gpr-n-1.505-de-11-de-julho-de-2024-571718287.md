@@ -21,7 +21,10 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar as Funções Comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6109</p></td>      <td rowspan="1" colspan="1"><p>FC-05 de Supervisor do Núcleo de Valorização e Inovação em Gestão de Pessoas - NUVIP</p></td>      <td rowspan="1" colspan="1"><p>FC-05 de Supervisor do Núcleo de Valorização e Integração em Gestão de Pessoas - NUVIP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>6108</p></td>      <td rowspan="1" colspan="1"><p>FC-02 do Núcleo de Valorização e Inovação em Gestão de Pessoas - NUVIP</p></td>      <td rowspan="1" colspan="1"><p>FC-02 do Núcleo de Valorização e Integração em Gestão de Pessoas - NUVIP</p></td>     </tr>    </tbody>   </table>
+| item | código FC | origem (nível, descrição e localização FC) | destino (nível, descrição e localização FC) |
+| --- | --- | --- | --- |
+| 1 | 6109 | FC-05 de Supervisor do Núcleo de Valorização e Inovação em Gestão de Pessoas - NUVIP | FC-05 de Supervisor do Núcleo de Valorização e Integração em Gestão de Pessoas - NUVIP |
+| 2 | 6108 | FC-02 do Núcleo de Valorização e Inovação em Gestão de Pessoas - NUVIP | FC-02 do Núcleo de Valorização e Integração em Gestão de Pessoas - NUVIP |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

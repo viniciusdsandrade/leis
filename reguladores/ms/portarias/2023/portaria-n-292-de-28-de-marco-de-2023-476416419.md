@@ -39,7 +39,9 @@ FÍGADO: 24.09
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 04 ES 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Priscila Viviani da Trindade de Ávila, cirurgiã geral e do aparelho digestivo, CRM 15336 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 04 ES 01
+
+XVII - membro: Priscila Viviani da Trindade de Ávila, cirurgiã geral e do aparelho digestivo, CRM 15336 - ES.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 2º, da Portaria SAES/MS nº 954, de 15 de dezembro de 2022, publicada no Diário Oficial da União (DOU) nº 245, de 29 de dezembro de 2022, seção 1, página 942, o membro a seguir:
 
@@ -47,7 +49,9 @@ FÍGADO: 24.09
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 22 ES 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Fabiano Braga Furlan, hepatologista, CRM 12154 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 22 ES 05
+
+VI - membro: Fabiano Braga Furlan, hepatologista, CRM 12154 - ES.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada pelo art. 11, da Portaria SAES/MS nº 256, de 22 de julho de 2022, publicada no Diário Oficial da União (DOU) nº 142, de 28 de julho de 2022, seção 1, páginas 117 e 118, os membros a seguir:
 
@@ -55,7 +59,11 @@ RIM: 24.08
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 08 RS 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXI - membro: Sávio Cavalcante Passos, anestesiologista, CRM 37636 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXII - membro: Fernanda Fischer Paniz, anestesiologista, CRM 36496 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 08 RS 03
+
+XXI - membro: Sávio Cavalcante Passos, anestesiologista, CRM 37636 - RS;
+
+XXII - membro: Fernanda Fischer Paniz, anestesiologista, CRM 36496 - RS.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação
 

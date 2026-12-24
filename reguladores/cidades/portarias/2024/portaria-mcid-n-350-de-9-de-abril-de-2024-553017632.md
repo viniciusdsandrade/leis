@@ -45,4 +45,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 PROPOSTAS DE EMPREENDIMENTOS HABITACIONAIS AUTORIZADAS À CONTRATAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>PROTOCOLO</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>CNPJ PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>NOME DO EMPREENDIMENTO</p></td>      <td rowspan="1" colspan="1"><p>META DO ART. 1º DA PORTARIA MCID Nº 727, DE 2023, CORRESPONDENTE</p></td>      <td rowspan="1" colspan="1"><p>UNIDADES HABITACIONAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Porto Nacional</p></td>      <td rowspan="1" colspan="1"><p>20230705142219</p></td>      <td rowspan="1" colspan="1"><p>Ente Público</p></td>      <td rowspan="1" colspan="1"><p>00299198000156</p></td>      <td rowspan="1" colspan="1"><p>Porto Mais Habitação Tropical</p></td>      <td rowspan="1" colspan="1"><p>incisos I e II</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | PROTOCOLO | TIPO DE PROPONENTE | CNPJ PROPONENTE | NOME DO EMPREENDIMENTO | META DO ART. 1º DA PORTARIA MCID Nº 727, DE 2023, CORRESPONDENTE | UNIDADES HABITACIONAIS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| TO | Porto Nacional | 20230705142219 | Ente Público | 00299198000156 | Porto Mais Habitação Tropical | incisos I e II | 100 |

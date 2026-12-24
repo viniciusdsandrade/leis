@@ -27,7 +27,22 @@ ROGÉRIO SCARABEL BARBOSA
 
 ANEXO: RELATÓRIO DE DIVULGAÇÃO DE RESULTADOS (RA/ANS nº 68, ART.13)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANEXO: RELATÓRIO DE DIVULGAÇÃO DE RESULTADOS (RA/ANS nº 68, ART.13)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA</p></td>      <td rowspan="1" colspan="3"><p>DIRETORIA DE NORMAS E HABILITAÇÃO DOS PRODUTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PERÍODO DO TELETRABALHO</p></td>      <td rowspan="1" colspan="3"><p>01/01/2021 A 31/03/2021 (*)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>GERÊNCIA - GERAL DE REGULAÇÃO ASSISTENCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DO PLANO DE TELETRABALHO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE ADMINISTRATIVA (**)</p></td>      <td rowspan="1" colspan="1"><p>Nº DE SERVIDORES PARTICIPANTES</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO ALCANÇADO (***)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>001/ 2018/ DIPRO</p></td>      <td rowspan="1" colspan="1"><p>GEAS</p></td>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>110 %</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>001/2018/DIPRO</p></td>      <td rowspan="1" colspan="1"><p>GEDIT</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>115,68 %</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>003/ 2019/ DIPRO</p></td>      <td rowspan="1" colspan="1"><p>GMOA</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>122,8 %</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>GERÊNCIA - GERAL REGULATÓRIA DA ESTRUTURA DOS PRODUTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DO PLANO DE TELETRABALHO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE ADMINISTRATIVA (**)</p></td>      <td rowspan="1" colspan="1"><p>Nº DE SERVIDORES PARTICIPANTES</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO ALCANÇADO (***)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>001/ 2018/ GEARA</p></td>      <td rowspan="1" colspan="1"><p>GEARA</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>114,80 %</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>001/ 2018/ GEFAP</p></td>      <td rowspan="1" colspan="1"><p>GEFAP</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>259,45 %</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>002/2018/GEMOP</p></td>      <td rowspan="1" colspan="1"><p>GEMOP</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>101,18 %</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANEXO: RELATÓRIO DE DIVULGAÇÃO DE RESULTADOS (RA/ANS nº 68, ART.13)</td></tr>
+<tr><td>DIRETORIA</td><td colspan="3">DIRETORIA DE NORMAS E HABILITAÇÃO DOS PRODUTOS</td></tr>
+<tr><td>PERÍODO DO TELETRABALHO</td><td colspan="3">01/01/2021 A 31/03/2021 (*)</td></tr>
+<tr><td colspan="4">GERÊNCIA - GERAL DE REGULAÇÃO ASSISTENCIAL</td></tr>
+<tr><td>Nº DO PLANO DE TELETRABALHO</td><td>UNIDADE ADMINISTRATIVA (**)</td><td>Nº DE SERVIDORES PARTICIPANTES</td><td>RESULTADO ALCANÇADO (***)</td></tr>
+<tr><td>001/ 2018/ DIPRO</td><td>GEAS</td><td>09</td><td>110 %</td></tr>
+<tr><td>001/2018/DIPRO</td><td>GEDIT</td><td>01</td><td>115,68 %</td></tr>
+<tr><td>003/ 2019/ DIPRO</td><td>GMOA</td><td>04</td><td>122,8 %</td></tr>
+<tr><td colspan="4">GERÊNCIA - GERAL REGULATÓRIA DA ESTRUTURA DOS PRODUTOS</td></tr>
+<tr><td>Nº DO PLANO DE TELETRABALHO</td><td>UNIDADE ADMINISTRATIVA (**)</td><td>Nº DE SERVIDORES PARTICIPANTES</td><td>RESULTADO ALCANÇADO (***)</td></tr>
+<tr><td>001/ 2018/ GEARA</td><td>GEARA</td><td>02</td><td>114,80 %</td></tr>
+<tr><td>001/ 2018/ GEFAP</td><td>GEFAP</td><td>01</td><td>259,45 %</td></tr>
+<tr><td>002/2018/GEMOP</td><td>GEMOP</td><td>01</td><td>101,18 %</td></tr>
+</table>
 
 \*) O período de teletrabalho varia de acordo com o início da atividade na unidade administrativa.
 

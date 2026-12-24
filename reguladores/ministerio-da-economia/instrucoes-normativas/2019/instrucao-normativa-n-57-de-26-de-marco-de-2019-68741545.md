@@ -53,15 +53,24 @@ c) quando em papel, digitalizados e apresentados com declaração de sua autenti
 
 **Art. 2º** O Anexo I à Instrução Normativa DREI nº 48, de 2018, passa a vigorar com as seguintes alterações:
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DA EXIGÊNCIA</p></td><td><p>FUNDAMENTO LEGAL</p></td></tr><tr><td><p>....</p></td><td><p>..................................................................................................</p></td><td><p>.....................................</p></td></tr><tr><td><p>1.4</p></td><td><p>"No processo digital, os documentos devem ser assinados com qualquer certificado digital emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil." (NR)</p></td><td><p>IN/DREI nº 52/2018, art. 5º, I.</p></td></tr></table>
+| DESCRIÇÃO DA EXIGÊNCIA | FUNDAMENTO LEGAL |  |
+| --- | --- | --- |
+| .... | .................................................................................................. | ..................................... |
+| 1.4 | "No processo digital, os documentos devem ser assinados com qualquer certificado digital emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil." (NR) | IN/DREI nº 52/2018, art. 5º, I. |
 
 **Art. 3º** O Anexo II à Instrução Normativa DREI nº 48, de 2018, passa a vigorar com as seguintes alterações:
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DA EXIGÊNCIA</p></td><td><p>FUNDAMENTO LEGAL</p></td></tr><tr><td><p>....</p></td><td><p>..................................................................................................</p></td><td><p>.....................................</p></td></tr><tr><td><p>1.4</p></td><td><p>"No processo digital, os documentos devem ser assinados com qualquer certificado digital emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil." (NR)</p></td><td><p>IN/DREI nº 52/2018, art. 5º, I.</p></td></tr></table>
+| DESCRIÇÃO DA EXIGÊNCIA | FUNDAMENTO LEGAL |  |
+| --- | --- | --- |
+| .... | .................................................................................................. | ..................................... |
+| 1.4 | "No processo digital, os documentos devem ser assinados com qualquer certificado digital emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil." (NR) | IN/DREI nº 52/2018, art. 5º, I. |
 
 **Art. 4º** O Anexo III à Instrução Normativa DREI nº 48, de 2018, passa a vigorar com as seguintes alterações:
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DA EXIGÊNCIA</p></td><td><p>FUNDAMENTO LEGAL</p></td></tr><tr><td><p>....</p></td><td><p>..................................................................................................</p></td><td><p>.....................................</p></td></tr><tr><td><p>1.4</p></td><td><p>"No processo digital, os documentos devem ser assinados com qualquer certificado digital emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil." (NR)</p></td><td><p>IN/DREI nº 52/2018, art. 5º, I.</p></td></tr></table>
+| DESCRIÇÃO DA EXIGÊNCIA | FUNDAMENTO LEGAL |  |
+| --- | --- | --- |
+| .... | .................................................................................................. | ..................................... |
+| 1.4 | "No processo digital, os documentos devem ser assinados com qualquer certificado digital emitido por entidade credenciada pela Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil." (NR) | IN/DREI nº 52/2018, art. 5º, I. |
 
 **Art. 5º** Fica revogado o parágrafo único do art. 8º da Instrução Normativa DREI nº 52, de 2018.
 

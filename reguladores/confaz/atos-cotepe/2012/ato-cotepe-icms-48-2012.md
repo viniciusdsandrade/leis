@@ -31,4 +31,7 @@ MANUEL DOS ANJOS MARQUES TEIXEIRA
 
 **ANEXO ÚNICO**
 
-<table><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>       <strong>        NOME        </strong></p><p></p>                  </td>     <td>      <p>       <strong>        CNPJ        </strong></p><p></p>                  </td>    </tr><tr><td>      <p>               01.        </p><p></p>                  </td>     <td>      <p>       <strong>        Match    Serviços de Eventos Ltda        </strong></p><p></p>                  </td>     <td>      <p>               10.696.657/0001-99        </p><p></p>                  </td>    </tr><tr><td>      <p>               02.        </p><p></p>                  </td>     <td>      <p>       <strong>        Match Hospitality Serviços Ltda        </strong></p><p></p>                  </td>     <td>      <p>               14.152.820/0001-03        </p><p></p>                  </td>    </tr></table>
+|  | **NOME** | **CNPJ** |
+| --- | --- | --- |
+| 01. | **Match Serviços de Eventos Ltda** | 10.696.657/0001-99 |
+| 02. | **Match Hospitality Serviços Ltda** | 14.152.820/0001-03 |

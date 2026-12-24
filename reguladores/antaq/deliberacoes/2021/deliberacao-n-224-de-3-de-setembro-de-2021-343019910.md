@@ -25,7 +25,9 @@ O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE TRANSPORTES AQUAVIÁRIOS, no uso da comp
 
 I - EMBARCAÇÕES DA FROTA AUTORIZADA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>POSSE (PRÓPRIA OU AFRETADA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CELEBRIDADE</p></td>      <td rowspan="1" colspan="1"><p>0001-144592-1</p></td>      <td rowspan="1" colspan="1"><p>PRÓPRIA</p></td>     </tr>    </tbody>   </table>
+| **NOME** | INSCRIÇÃO | POSSE (PRÓPRIA OU AFRETADA) |
+| --- | --- | --- |
+| CELEBRIDADE | 0001-144592-1 | PRÓPRIA |
 
 II - ESQUEMA OPERACIONAL
 
@@ -35,7 +37,22 @@ REGIÃO HIDROGRÁFICA: AMAZÔNICA
 
 EMBARCAÇÃO: CELEBRIDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>ESQUEMA OPERACIONAL - JANEIRO A AGOSTO (PERÍODO DE CHEIA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>PARTIDA</p></td>      <td rowspan="1" colspan="3"><p>CHEGADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LOCAL</p></td>      <td rowspan="1" colspan="1"><p>DIA DA SEMANA</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO</p></td>      <td rowspan="1" colspan="1"><p>LOCAL</p></td>      <td rowspan="1" colspan="1"><p>DIA DA SEMANA</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santarém/PA</p></td>      <td rowspan="1" colspan="1"><p>3ª feira</p></td>      <td rowspan="1" colspan="1"><p>4h00</p></td>      <td rowspan="1" colspan="1"><p>Óbidos/PA</p></td>      <td rowspan="1" colspan="1"><p>3ª feira</p></td>      <td rowspan="1" colspan="1"><p>7h00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Óbidos/PA</p></td>      <td rowspan="1" colspan="1"><p>3ª feira</p></td>      <td rowspan="1" colspan="1"><p>7h20</p></td>      <td rowspan="1" colspan="1"><p>Juruti/PA</p></td>      <td rowspan="1" colspan="1"><p>3ª feira</p></td>      <td rowspan="1" colspan="1"><p>9h00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juruti/PA</p></td>      <td rowspan="1" colspan="1"><p>3ª feira</p></td>      <td rowspan="1" colspan="1"><p>9h15</p></td>      <td rowspan="1" colspan="1"><p>Parintins/AM</p></td>      <td rowspan="1" colspan="1"><p>3ª feira</p></td>      <td rowspan="1" colspan="1"><p>10h30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parintins/AM</p></td>      <td rowspan="1" colspan="1"><p>3ª feira</p></td>      <td rowspan="1" colspan="1"><p>10h45</p></td>      <td rowspan="1" colspan="1"><p>Itacoatiara/AM</p></td>      <td rowspan="1" colspan="1"><p>3ª feira</p></td>      <td rowspan="1" colspan="1"><p>16h30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itacoatiara/AM</p></td>      <td rowspan="1" colspan="1"><p>3ª feira</p></td>      <td rowspan="1" colspan="1"><p>16h45</p></td>      <td rowspan="1" colspan="1"><p>Manaus/AM</p></td>      <td rowspan="1" colspan="1"><p>3ª feira</p></td>      <td rowspan="1" colspan="1"><p>22h00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manaus/AM</p></td>      <td rowspan="1" colspan="1"><p>5ª feira</p></td>      <td rowspan="1" colspan="1"><p>5h00</p></td>      <td rowspan="1" colspan="1"><p>Itacoatiara/AM</p></td>      <td rowspan="1" colspan="1"><p>5ª feira</p></td>      <td rowspan="1" colspan="1"><p>9h00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itacoatiara/AM</p></td>      <td rowspan="1" colspan="1"><p>5ª feira</p></td>      <td rowspan="1" colspan="1"><p>9h15</p></td>      <td rowspan="1" colspan="1"><p>Parintins/AM</p></td>      <td rowspan="1" colspan="1"><p>5ª feira</p></td>      <td rowspan="1" colspan="1"><p>13h00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parintins/AM</p></td>      <td rowspan="1" colspan="1"><p>5ª feira</p></td>      <td rowspan="1" colspan="1"><p>13h15</p></td>      <td rowspan="1" colspan="1"><p>Juruti/PA</p></td>      <td rowspan="1" colspan="1"><p>5ª feira</p></td>      <td rowspan="1" colspan="1"><p>16h20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juruti/PA</p></td>      <td rowspan="1" colspan="1"><p>5ª feira</p></td>      <td rowspan="1" colspan="1"><p>16h35</p></td>      <td rowspan="1" colspan="1"><p>Óbidos/PA</p></td>      <td rowspan="1" colspan="1"><p>5ª feira</p></td>      <td rowspan="1" colspan="1"><p>17h45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Óbidos/PA</p></td>      <td rowspan="1" colspan="1"><p>5ª feira</p></td>      <td rowspan="1" colspan="1"><p>18h00</p></td>      <td rowspan="1" colspan="1"><p>Santarém/PA</p></td>      <td rowspan="1" colspan="1"><p>5ª feira</p></td>      <td rowspan="1" colspan="1"><p>21h00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">ESQUEMA OPERACIONAL - JANEIRO A AGOSTO (PERÍODO DE CHEIA)</td></tr>
+<tr><td colspan="3">PARTIDA</td><td colspan="3">CHEGADA</td></tr>
+<tr><td>LOCAL</td><td>DIA DA SEMANA</td><td>HORÁRIO</td><td>LOCAL</td><td>DIA DA SEMANA</td><td>HORÁRIO</td></tr>
+<tr><td>Santarém/PA</td><td>3ª feira</td><td>4h00</td><td>Óbidos/PA</td><td>3ª feira</td><td>7h00</td></tr>
+<tr><td>Óbidos/PA</td><td>3ª feira</td><td>7h20</td><td>Juruti/PA</td><td>3ª feira</td><td>9h00</td></tr>
+<tr><td>Juruti/PA</td><td>3ª feira</td><td>9h15</td><td>Parintins/AM</td><td>3ª feira</td><td>10h30</td></tr>
+<tr><td>Parintins/AM</td><td>3ª feira</td><td>10h45</td><td>Itacoatiara/AM</td><td>3ª feira</td><td>16h30</td></tr>
+<tr><td>Itacoatiara/AM</td><td>3ª feira</td><td>16h45</td><td>Manaus/AM</td><td>3ª feira</td><td>22h00</td></tr>
+<tr><td>Manaus/AM</td><td>5ª feira</td><td>5h00</td><td>Itacoatiara/AM</td><td>5ª feira</td><td>9h00</td></tr>
+<tr><td>Itacoatiara/AM</td><td>5ª feira</td><td>9h15</td><td>Parintins/AM</td><td>5ª feira</td><td>13h00</td></tr>
+<tr><td>Parintins/AM</td><td>5ª feira</td><td>13h15</td><td>Juruti/PA</td><td>5ª feira</td><td>16h20</td></tr>
+<tr><td>Juruti/PA</td><td>5ª feira</td><td>16h35</td><td>Óbidos/PA</td><td>5ª feira</td><td>17h45</td></tr>
+<tr><td>Óbidos/PA</td><td>5ª feira</td><td>18h00</td><td>Santarém/PA</td><td>5ª feira</td><td>21h00</td></tr>
+</table>
 
 Obs.: Mediante solicitação da Autorizada, este Anexo poderá ser modificado por decisão da área de outorgas da ANTAQ, que o manterá atualizado no website da Agência (www.gov.br/antaq)."
 

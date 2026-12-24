@@ -29,13 +29,34 @@ CONSIDERANDO a análise da execução orçamentária, foi verificada a necessida
 
 SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.</p></td>      <td rowspan="1" colspan="1"><p>CONTROLES DO ORÇAMENTO - EXECUÇÃO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>EXECUÇÃO DA DESPESA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6</p></td>      <td rowspan="1" colspan="1"><p>TRIBUTÁRIAS E CONTRIBUTIVAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01</p></td>      <td rowspan="1" colspan="1"><p>TRIBUTÁRIAS E CONTRIBUTIVAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.02</p></td>      <td rowspan="1" colspan="1"><p>CONTRIBUIÇÕES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>Cota Parte</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>240.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>240.000,00</p></td>     </tr>    </tbody>   </table>
+| 6. | CONTROLES DO ORÇAMENTO - EXECUÇÃO |  |  |
+| --- | --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA |  |  |
+| 6.3.1 | DESPESAS CORRENTES |  |  |
+| 6.3.1.6 | TRIBUTÁRIAS E CONTRIBUTIVAS |  |  |
+| 6.3.1.6.01 | TRIBUTÁRIAS E CONTRIBUTIVAS |  |  |
+| 6.3.1.6.01.02 | CONTRIBUIÇÕES |  |  |
+| 6.3.1.6.01.02.001 | Cota Parte | R$ | 240.000,00 |
+|  |  | R$ | 240.000,00 |
 
 **Art. 2º** - Para a abertura do presente Crédito Adicional será utilizado recursos advindos do Provável Excesso de Arrecadação do exercício de 2024 no montante de R$ 240.000,00 (duzentos e quarenta mil reais), em conformidade com o item II do § 1º, art. 43, da Lei nº 4.320/64, conforme dotação descriminada abaixo.
 
 PROVÁVEL EXCESSO DE ARRECADAÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>CONTROLES DO ORÇAMENTO - EXECUÇÃO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2</p></td>      <td rowspan="1" colspan="1"><p>EXECUÇÃO DA RECEITA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1</p></td>      <td rowspan="1" colspan="1"><p>RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1</p></td>      <td rowspan="1" colspan="1"><p>CONTRIBUIÇÕES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>ANUIDADES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>ANUIDADES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Profissionais</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>70.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>Organizações Contábeis</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>70.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9.01</p></td>      <td rowspan="1" colspan="1"><p>MULTAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9.01.01</p></td>      <td rowspan="1" colspan="1"><p>MULTAS POR AUSÊNCIA ÀS ELEIÇÕES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Profissionais</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>CONTROLES DO ORÇAMENTO - EXECUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>240.000,00</p></td>     </tr>    </tbody>   </table>
+| 6 | CONTROLES DO ORÇAMENTO - EXECUÇÃO |  |  |
+| --- | --- | --- | --- |
+| 6.2 | EXECUÇÃO DA RECEITA |  |  |
+| 6.2.1 | RECEITAS CORRENTES |  |  |
+| 6.2.1.1 | CONTRIBUIÇÕES |  |  |
+| 6.2.1.1.01 | ANUIDADES |  |  |
+| 6.2.1.1.01.01 | ANUIDADES |  |  |
+| 6.2.1.1.01.01.001 | Profissionais | R$ | 70.000,00 |
+| 6.2.1.1.01.01.002 | Organizações Contábeis | R$ | 70.000,00 |
+| 6.2.1.9 | OUTRAS RECEITAS CORRENTES |  |  |
+| 6.2.1.9.01 | MULTAS |  |  |
+| 6.2.1.9.01.01 | MULTAS POR AUSÊNCIA ÀS ELEIÇÕES |  |  |
+| 6.2.1.9.01.01.001 | Profissionais | R$ | 100.000,00 |
+| 6 | CONTROLES DO ORÇAMENTO - EXECUÇÃO | R$ | 240.000,00 |
 
 **Art. 3º** - Esta Resolução entra em vigor na data de sua assinatura.
 

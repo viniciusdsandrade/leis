@@ -39,6 +39,36 @@ ANEXO ÚNICO
 
 “ANEXO III
 
-<table><tr><td colspan="7">      <p>       TERMO DE COMPROMISSO E RESPONSABILIDADE PARA    CONVERTEDOR DE PAPEL TÉRMICO PARA USO EM ECF      </p>     </td>     <td>      <p>       DATA EMISSÃO      </p>     </td>    </tr><tr><td colspan="8">      <p>       1- IDENTIFICAÇÃO DA EMPRESA CONVERTEDORA      </p>     </td>    </tr><tr><td colspan="8">      <p>       1.1- RAZÃO SOCIAL      </p>     </td>    </tr><tr><td colspan="8">      <p>              </p>     </td>    </tr><tr><td colspan="3">      <p>       1.2- INSCRIÇÃO ESTADUAL      </p>     </td>     <td colspan="5">      <p>       1.3- CNPJ      </p>     </td>    </tr><tr><td colspan="3">      <p>              </p>     </td>     <td colspan="5">      <p>              </p>     </td>    </tr><tr><td colspan="5">      <p>       1.4- RESPONSÁVEL      </p>     </td>     <td colspan="3">      <p>       1.5-CPF      </p>     </td>    </tr><tr><td colspan="5">      <p>              </p>     </td>     <td colspan="3">      <p>              </p>     </td>    </tr><tr><td colspan="5">      <p>       1.6- E-MAIL      </p>     </td>     <td colspan="3">      <p>       1.7- FONE      </p>     </td>    </tr><tr><td colspan="5">      <p>              </p>     </td>     <td colspan="3">      <p>              </p>     </td>    </tr><tr><td colspan="8">      <p>       2- ENDEREÇO DA EMPRESA CONVERTEDORA      </p>     </td>    </tr><tr><td colspan="6">      <p>       2.1- LOGRADOURO (Av., Rua, etc)      </p>     </td>     <td colspan="2">      <p>       2.2- Nº      </p>     </td>    </tr><tr><td colspan="6">      <p>              </p>     </td>     <td colspan="2">      <p>              </p>     </td>    </tr><tr><td colspan="4">      <p>       2.3- COMPLEMENTO      </p>     </td>     <td colspan="4">      <p>       2.4- BAIRRO      </p>     </td>    </tr><tr><td colspan="4">      <p>              </p>     </td>     <td colspan="4">      <p>              </p>     </td>    </tr><tr><td colspan="2">      <p>       2.5- MUNICÍPIO      </p>     </td>     <td colspan="4">      <p>       2.6- CEP      </p>     </td>     <td colspan="2">      <p>       2.7- UF      </p>     </td>    </tr><tr><td colspan="2">      <p>              </p>     </td>     <td colspan="4">      <p>              </p>     </td>     <td colspan="2">      <p>              </p>     </td>    </tr><tr><td colspan="8">      <p>       3- DECLARAÇÃO      </p>     </td>    </tr><tr><td colspan="8">      <p>       A empresa identificada no campo    1.1, vem, por intermédio de seu representante legal identificado no    item 1.4, declarar que está ciente das normas estabelecidas no Ato COTEPE    ICMS 4/10, de 11 de março de 2010, previsto na    cláusula quinquagésima sétima do Convênio ICMS 9, de 3 de abril de    2009, bem como da pena prevista no art. 299 do Código Penal.      </p>      <p>       Desta forma, compromete-se e responsabiliza-se    pelo uso exclusivo de papéis térmicos registrados na forma dos arts. 4º    e 9º do Ato COTEPE ICMS 4/10.      </p>     </td>    </tr><tr><td colspan="8">      <p>       4- DATA E ASSINATURAS      </p>     </td>    </tr><tr><td>      <p>       4.1- DATA      </p>     </td>     <td colspan="6">      <p>       4.2- REPRESENTANTE LEGAL DA EMPRESA    CONVERTEDORA      </p>     </td>     <td>      <p>       4.3- CPF      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="6">      <p>              </p>     </td>     <td>      <p>              </p>     </td>    </tr><tr><td colspan="8">      <p>       4.4- ESPAÇO RESERVADO PARA RECONHECIMENTO DE    FIRMA.      </p>      <p>              </p>      <p>              </p>      <p>              </p>      <p>              </p>     </td>    </tr><tr><td colspan="8">      <p>       5- ASSINATURAS DE TESTEMUNHAS      </p>     </td>    </tr><tr><td>      <p>       5.1- DATA      </p>     </td>     <td colspan="6">      <p>       5.2- 1ª TESTEMUNHA      </p>     </td>     <td>      <p>       5.3- CPF      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="6">      <p>              </p>     </td>     <td>      <p>              </p>     </td>    </tr><tr><td>      <p>       5.4- DATA      </p>     </td>     <td colspan="6">      <p>       5.5- 2ª TESTEMUNHA      </p>     </td>     <td>      <p>       5.6- CPF      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="6">      <p>              </p>     </td>     <td>      <p>              </p>     </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+<table>
+<tr><td colspan="7">TERMO DE COMPROMISSO E RESPONSABILIDADE PARA CONVERTEDOR DE PAPEL TÉRMICO PARA USO EM ECF</td><td>DATA EMISSÃO</td></tr>
+<tr><td colspan="8">1- IDENTIFICAÇÃO DA EMPRESA CONVERTEDORA</td></tr>
+<tr><td colspan="8">1.1- RAZÃO SOCIAL</td></tr>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="3">1.2- INSCRIÇÃO ESTADUAL</td><td colspan="5">1.3- CNPJ</td></tr>
+<tr><td colspan="3"></td><td colspan="5"></td></tr>
+<tr><td colspan="5">1.4- RESPONSÁVEL</td><td colspan="3">1.5-CPF</td></tr>
+<tr><td colspan="5"></td><td colspan="3"></td></tr>
+<tr><td colspan="5">1.6- E-MAIL</td><td colspan="3">1.7- FONE</td></tr>
+<tr><td colspan="5"></td><td colspan="3"></td></tr>
+<tr><td colspan="8">2- ENDEREÇO DA EMPRESA CONVERTEDORA</td></tr>
+<tr><td colspan="6">2.1- LOGRADOURO (Av., Rua, etc)</td><td colspan="2">2.2- Nº</td></tr>
+<tr><td colspan="6"></td><td colspan="2"></td></tr>
+<tr><td colspan="4">2.3- COMPLEMENTO</td><td colspan="4">2.4- BAIRRO</td></tr>
+<tr><td colspan="4"></td><td colspan="4"></td></tr>
+<tr><td colspan="2">2.5- MUNICÍPIO</td><td colspan="4">2.6- CEP</td><td colspan="2">2.7- UF</td></tr>
+<tr><td colspan="2"></td><td colspan="4"></td><td colspan="2"></td></tr>
+<tr><td colspan="8">3- DECLARAÇÃO</td></tr>
+<tr><td colspan="8">A empresa identificada no campo 1.1, vem, por intermédio de seu representante legal identificado no item 1.4, declarar que está ciente das normas estabelecidas no Ato COTEPE ICMS 4/10, de 11 de março de 2010, previsto na cláusula quinquagésima sétima do Convênio ICMS 9, de 3 de abril de 2009, bem como da pena prevista no art. 299 do Código Penal.<br>Desta forma, compromete-se e responsabiliza-se pelo uso exclusivo de papéis térmicos registrados na forma dos arts. 4º e 9º do Ato COTEPE ICMS 4/10.</td></tr>
+<tr><td colspan="8">4- DATA E ASSINATURAS</td></tr>
+<tr><td>4.1- DATA</td><td colspan="6">4.2- REPRESENTANTE LEGAL DA EMPRESA CONVERTEDORA</td><td>4.3- CPF</td></tr>
+<tr><td></td><td colspan="6"></td><td></td></tr>
+<tr><td colspan="8">4.4- ESPAÇO RESERVADO PARA RECONHECIMENTO DE FIRMA.</td></tr>
+<tr><td colspan="8">5- ASSINATURAS DE TESTEMUNHAS</td></tr>
+<tr><td>5.1- DATA</td><td colspan="6">5.2- 1ª TESTEMUNHA</td><td>5.3- CPF</td></tr>
+<tr><td></td><td colspan="6"></td><td></td></tr>
+<tr><td>5.4- DATA</td><td colspan="6">5.5- 2ª TESTEMUNHA</td><td>5.6- CPF</td></tr>
+<tr><td></td><td colspan="6"></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ”

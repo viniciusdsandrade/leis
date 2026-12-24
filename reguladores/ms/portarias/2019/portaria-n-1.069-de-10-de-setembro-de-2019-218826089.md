@@ -31,7 +31,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica habilitado, como Laboratório de Exame Citopatológico do Colo do Útero, Tipo I código de habilitação 32.02, o Laboratório a seguir descrito:
 
-<table><tr></tr><tr><td><p>Razão Social/Nome fantasia/Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Tipo de Habilitação</p></td><td><p>Código da Habilitação</p></td></tr><tr><td><p>LABORATÓRIO CITO ANALISES / PALMEIRA DAS MISSÕES/RS</p></td><td><p>9088113</p></td><td><p>23.827.221/0001-33</p></td><td><p>Laboratório de Exame Citopatológico do Colo do Útero, Tipo I</p></td><td><p>32.02</p></td></tr></table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| LABORATÓRIO CITO ANALISES / PALMEIRA DAS MISSÕES/RS | 9088113 | 23.827.221/0001-33 | Laboratório de Exame Citopatológico do Colo do Útero, Tipo I | 32.02 |
 
 **Art. 2º** O custeio do incentivo financeiro gerado por esta habilitação corra por conta de realocação do Teto de Média e Alta Complexidade - MAC do gestor Estadual.
 

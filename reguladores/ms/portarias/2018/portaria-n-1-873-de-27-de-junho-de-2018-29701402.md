@@ -45,8 +45,12 @@ GILBERTO OCCHI
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Processo SEI</p></td><td><p>UPA 24h</p><p>nova</p></td><td><p>Portaria de Incentivo</p><p>Financeiro de Investimento</p><p></p></td><td><p>Proposta</p></td><td><p>Valor da Proposta</p></td><td><p>Valor do incentivo do Investimento repassado</p></td></tr><tr><td><p>BA</p></td><td><p>Santo Antônio de Jesus</p></td><td><p>292740</p></td><td><p>25000.573102/2009-17</p></td><td><p>Porte II</p></td><td><p>nº 1.842, de 18/8/2009</p></td><td><p>13825.476000/1090-02</p></td><td><p>R$ 2.000.000,00</p></td><td><p>R$ 2.000.000,00</p></td></tr></table>
+| UF | Município | IBGE | Processo SEI | UPA 24h<br>nova | Portaria de Incentivo<br>Financeiro de Investimento | Proposta | Valor da Proposta | Valor do incentivo do Investimento repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Santo Antônio de Jesus | 292740 | 25000.573102/2009-17 | Porte II | nº 1.842, de 18/8/2009 | 13825.476000/1090-02 | R$ 2.000.000,00 | R$ 2.000.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Processo SEI</p></td><td><p>UPA 24h nova</p></td><td><p>Portaria aquisição material e equipamento</p><p></p></td><td><p>Proposta</p></td><td><p>Valor da Proposta</p></td><td><p>Valor do investimento repassado</p></td></tr><tr><td><p>BA</p></td><td><p>Santo Antônio de Jesus</p></td><td><p>292740</p></td><td><p>25000.573102/2009-17</p></td><td><p>Porte II</p></td><td><p>nº 3.146, de 19/12/2013</p></td><td><p>11795.661000/1130-22</p></td><td><p>R$ 50.876,00</p></td><td><p>R$ 50.876,00</p></td></tr></table>
+| UF | Município | IBGE | Processo SEI | UPA 24h nova | Portaria aquisição material e equipamento | Proposta | Valor da Proposta | Valor do investimento repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Santo Antônio de Jesus | 292740 | 25000.573102/2009-17 | Porte II | nº 3.146, de 19/12/2013 | 11795.661000/1130-22 | R$ 50.876,00 | R$ 50.876,00 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64269/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64269/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64269"
-sha256_texto: "66423cc139e4b8d44f172503f9cf778b4f8f1335fcd037f5a701c438785f2cee"
+sha256_texto: "528610ffefc5624bc117df8f03d1f89dc0cd3534000cf1e6e26d2a135025d735"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 39, de 14 de maio de 2015
@@ -31,4 +31,11 @@ MAURÍCIO SOUZA ARGOLLO
 
 ## ANEXO
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica Titular</p>  		</td>  		<td>  			<p>Parque  			Eólico Capoeiras I S.A.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>19.959.004/0001-20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI  			(Cadastro Específico do INSS)</p>  		</td>  		<td>  			<p>51.228.69317/73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Projeto  			  			</p>  		</td>  		<td>  			<p>Projeto  			da Central Geradora Eólica – EOL Capoeiras I.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Aprovação</p>  		</td>  		<td>  			<p>Portaria  			Nº 357, de 09 de dezembro de 2014, do Ministério de  			Minas e Energia, publicada no Diário Oficial da União  			em 10 de dezembro de 2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			Favorecido</p>  		</td>  		<td>  			<p>Geração  			de Energia Elétrica   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado para Execução da Obra</p>  		</td>  		<td>  			<p>30  			meses</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica Titular | Parque Eólico Capoeiras I S.A. |
+| --- | --- |
+| CNPJ | 19.959.004/0001-20 |
+| CEI (Cadastro Específico do INSS) | 51.228.69317/73 |
+| Projeto | Projeto da Central Geradora Eólica – EOL Capoeiras I. |
+| Nº da Portaria de Aprovação | Portaria Nº 357, de 09 de dezembro de 2014, do Ministério de Minas e Energia, publicada no Diário Oficial da União em 10 de dezembro de 2014. |
+| Setor Favorecido | Geração de Energia Elétrica |
+| Prazo Estimado para Execução da Obra | 30 meses |

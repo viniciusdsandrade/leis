@@ -159,13 +159,32 @@ Declaro que não me encontro em nenhuma das condições impeditivas previstas no
 
 Declaro, finalmente, estar ciente de que uma vez assinado o Termo de Adesão ao Programa de Demissão Voluntária - PDV, esta é irretratável e irrevogável.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro, ____/_________ de 2022.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Recebido no RH em: ____/_________ de 2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assinatura</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Assinatura e carimbo</p></td>     </tr>    </tbody>   </table>
+| Rio de Janeiro, \_\_\_\_/\_\_\_\_\_\_\_\_\_ de 2022. | Recebido no RH em: \_\_\_\_/\_\_\_\_\_\_\_\_\_ de 2022. |
+| --- | --- |
+| Assinatura | Assinatura e carimbo |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Parecer da área de Recursos Humanos:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro, ____/_________de 2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assinatura e carimbo</p></td>     </tr>    </tbody>   </table>
+**Parecer da área de Recursos Humanos:**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Parecer do Departamento Jurídico:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro, ____/_________de 2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assinatura e carimbo</p></td>     </tr>    </tbody>   </table>
+Rio de Janeiro, \_\_\_\_/\_\_\_\_\_\_\_\_\_de 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>DELIBERAÇÃO DA DIRETORIA:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Acatado Pedido de Adesão ( ) Não acatado Pedido de Adesão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Rescisão Contratual: Efetivar no dia ______/___________________________/ 2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Rio de Janeiro, _____/_____________/ 2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Assinatura e Carimbo</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Assinatura e carimbo
+
+**Parecer do Departamento Jurídico:**
+
+Rio de Janeiro, \_\_\_\_/\_\_\_\_\_\_\_\_\_de 2022.
+
+Assinatura e carimbo
+
+<table>
+<tr></tr>
+<tr><td colspan="3"><strong>DELIBERAÇÃO DA DIRETORIA:</strong></td></tr>
+<tr><td colspan="3">( ) Acatado Pedido de Adesão ( ) Não acatado Pedido de Adesão</td></tr>
+<tr><td colspan="3">Rescisão Contratual: Efetivar no dia ______/___________________________/ 2022.</td></tr>
+<tr><td colspan="3">Rio de Janeiro, _____/_____________/ 2022.</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td></td><td>Assinatura e Carimbo</td><td></td></tr>
+</table>
 
 FORMULÁRIO II
 

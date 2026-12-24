@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "LXXXIX - Resolução CAMEX nº 27,de 24 de abril de 2018, publicada no D.O.U. de 25 de abril de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>7502.10.10</p></td><td><p>Catodos</p></td><td><p>2%</p></td><td><p>7.200 toneladas</p></td><td><p>25/04/2018 a 24/04/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 7502.10.10 | Catodos | 2% | 7.200 toneladas | 25/04/2018 a 24/04/2019 |
 
 .................................
 

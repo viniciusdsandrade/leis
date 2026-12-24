@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40901/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40901/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40901"
-sha256_texto: "f4cf836d09bd04c9b7175717e4f650bd496801162c0243c100011fbc48a1a3e6"
+sha256_texto: "2f1b81c7a82524ccc61e62927b6aab240bbb2cb078983c94cee26815b3ad045e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 2, de 4 de abril de 2013
@@ -25,7 +25,23 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo nº</p>    </td>   </tr>   <tr>    <td>    <p>BRUNO MENDES    POLESE</p>    </td>    <td>    <p>013.232.250-13</p>    </td>    <td>    <p>10909.722942/2012-14</p>    </td>   </tr>   <tr>    <td>    <p>CRISTIANO DOS    SANTOS DA SILVA</p>    </td>    <td>    <p>897.066.762-87</p>    </td>    <td>    <p>10909.720999/2012-89</p>    </td>   </tr>   <tr>    <td>    <p>DANIEL LIMA DA    SILVA</p>    </td>    <td>    <p>065.715.699-06</p>    </td>    <td>    <p>10909.720906/2013-05</p>    </td>   </tr>   <tr>    <td>    <p>EDUARDO    DALCASTAGNE</p>    </td>    <td>    <p>062.384.959-36</p>    </td>    <td>    <p>10909.720187/2013-14</p>    </td>   </tr>   <tr>    <td>    <p>GABRIEL OSMAR DE    OLIVEIRA</p>    </td>    <td>    <p>092.307.209-84</p>    </td>    <td>    <p>10909.722941/2012-70</p>    </td>   </tr>   <tr>    <td>    <p>JAQUELINE ROBERTA    BURGONOVO</p>    </td>    <td>    <p>085.867.829-20</p>    </td>    <td>    <p>10909.722809/2012-68</p>    </td>   </tr>   <tr>    <td>    <p>KAIO VINICIUS DA    SILVA RUFINO</p>    </td>    <td>    <p>074.999.279-46</p>    </td>    <td>    <p>10909.720889/2013-06</p>    </td>   </tr>   <tr>    <td>    <p>KAMILLA DE JESUS    FERREIRA</p>    </td>    <td>    <p>119.417.107-94</p>    </td>    <td>    <p>10909.720888/2013-53</p>    </td>   </tr>   <tr>    <td>    <p>LUCIANO ANDERSON    MARTINS YANO</p>    </td>    <td>    <p>051.993.709-01</p>    </td>    <td>    <p>10909.722313/2012-94</p>    </td>   </tr>   <tr>    <td>    <p>LUCIANO DE SOUZA</p>    </td>    <td>    <p>807.191.559-91</p>    </td>    <td>    <p>10909.722959/2012-71</p>    </td>   </tr>   <tr>    <td>    <p>MARIO SERGIO DIAS    SILVA</p>    </td>    <td>    <p>076.746.209-21</p>    </td>    <td>    <p>10909.722943/2012-69</p>    </td>   </tr>   <tr>    <td>    <p>MYSAEL BENTA</p>    </td>    <td>    <p>078.689.179-38</p>    </td>    <td>    <p>10909.720611/2013-21</p>    </td>   </tr>   <tr>    <td>    <p>RAPHAEL DE PAULA    MITTERSTEINER</p>    </td>    <td>    <p>089.443.329-67</p>    </td>    <td>    <p>10909.720610/2013-86</p>    </td>   </tr>   <tr>    <td>    <p>THIAGO DA COSTA</p>    </td>    <td>    <p>083.239.939-63</p>    </td>    <td>    <p>10909.722940/2012-25</p>    </td>   </tr>   <tr>    <td>    <p>WAGNER CRUZ MOURA</p>    </td>    <td>    <p>033.897.949-21</p>    </td>    <td>    <p>10909.720592/2012-51</p>    </td>   </tr>  </table>
+| NOME | CPF | Processo nº |
+| --- | --- | --- |
+| BRUNO MENDES POLESE | 013.232.250-13 | 10909.722942/2012-14 |
+| CRISTIANO DOS SANTOS DA SILVA | 897.066.762-87 | 10909.720999/2012-89 |
+| DANIEL LIMA DA SILVA | 065.715.699-06 | 10909.720906/2013-05 |
+| EDUARDO DALCASTAGNE | 062.384.959-36 | 10909.720187/2013-14 |
+| GABRIEL OSMAR DE OLIVEIRA | 092.307.209-84 | 10909.722941/2012-70 |
+| JAQUELINE ROBERTA BURGONOVO | 085.867.829-20 | 10909.722809/2012-68 |
+| KAIO VINICIUS DA SILVA RUFINO | 074.999.279-46 | 10909.720889/2013-06 |
+| KAMILLA DE JESUS FERREIRA | 119.417.107-94 | 10909.720888/2013-53 |
+| LUCIANO ANDERSON MARTINS YANO | 051.993.709-01 | 10909.722313/2012-94 |
+| LUCIANO DE SOUZA | 807.191.559-91 | 10909.722959/2012-71 |
+| MARIO SERGIO DIAS SILVA | 076.746.209-21 | 10909.722943/2012-69 |
+| MYSAEL BENTA | 078.689.179-38 | 10909.720611/2013-21 |
+| RAPHAEL DE PAULA MITTERSTEINER | 089.443.329-67 | 10909.720610/2013-86 |
+| THIAGO DA COSTA | 083.239.939-63 | 10909.722940/2012-25 |
+| WAGNER CRUZ MOURA | 033.897.949-21 | 10909.720592/2012-51 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados, também deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

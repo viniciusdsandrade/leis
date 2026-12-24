@@ -23,7 +23,9 @@ O COMANDANTE DA AERONÁUTICA, de acordo com o parágrafo único do art. 7º da L
 
 **Art. 1º** O efetivo do Quadro Feminino de Graduados (QFG) do Corpo Feminino da Reserva da Aeronáutica, para o ano de 2020, fica assim distribuído:
 
-<table><tr></tr><tr><td><p>Graduação</p></td><td><p>Total</p></td></tr><tr><td><p>Suboficial</p></td><td><p>115</p></td></tr></table>
+| Graduação | Total |
+| --- | --- |
+| Suboficial | 115 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

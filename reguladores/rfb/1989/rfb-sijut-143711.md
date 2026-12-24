@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143711
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143711/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143711"
-sha256_texto: "3e99255c9b14c4c23f86a6aa2dbc72accc7ad13dacf016bceba9c101c432df5e"
+sha256_texto: "2f14d4e3802845b595b0e6ebc6d85f7ebad49ca4b15669b79f32196cbd05cd5d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 223, de 11 de dezembro de 1989
@@ -25,7 +25,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 05 a 11 de dezembro de 1989, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR    (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>05.12.89</p>    </td>    <td>    <p>7,3895</p>    </td>   </tr>   <tr>    <td>    <p>06.12.89</p>    </td>    <td>    <p>7,5215</p>    </td>   </tr>   <tr>    <td>    <p>07.12.89</p>    </td>    <td>    <p>7,6559</p>    </td>   </tr>   <tr>    <td>    <p>08.12.89</p>    </td>    <td>    <p>7,7927</p>    </td>   </tr>   <tr>    <td>    <p>09.12.89</p>    </td>    <td>    <p>7,9319</p>    </td>   </tr>   <tr>    <td>    <p>10.12.89</p>    </td>    <td>    <p>7,9319</p>    </td>   </tr>   <tr>    <td>    <p>11.12.89</p>    </td>    <td>    <p>7,9319</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 05.12.89 | 7,3895 |
+| 06.12.89 | 7,5215 |
+| 07.12.89 | 7,6559 |
+| 08.12.89 | 7,7927 |
+| 09.12.89 | 7,9319 |
+| 10.12.89 | 7,9319 |
+| 11.12.89 | 7,9319 |
 
 SANDRO MARTINS SILVA
 

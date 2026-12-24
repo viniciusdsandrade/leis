@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda e Planejamento do
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>SP</p> </td> <td> <p>00.150.046/0006-00</p> </td> <td> <p>138.619.300.116</p> </td> <td> <p>SHELL ENERGY DO BRASIL GAS LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>23</td><td>SP</td><td>00.150.046/0006-00</td><td>138.619.300.116</td><td>SHELL ENERGY DO BRASIL GAS LTDA</td></tr>
+</table>
 
 ”.
 

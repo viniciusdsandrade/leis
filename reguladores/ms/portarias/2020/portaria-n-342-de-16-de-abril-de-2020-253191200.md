@@ -39,7 +39,15 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 11 20 RJ 03</p></td></tr><tr><td><p>I - denominação: Oculistas Associados do Rio de Janeiro</p></td></tr><tr><td><p>II - CNPJ: 29.254.406/0001-82</p></td></tr><tr><td><p>III - CNES: 5686059</p></td></tr><tr><td><p>IV - endereço: Jornalista Orlando Dantas, nº 49, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22.231-010.</p></td></tr></table>
+Nº do SNT: 2 11 20 RJ 03
+
+I - denominação: Oculistas Associados do Rio de Janeiro
+
+II - CNPJ: 29.254.406/0001-82
+
+III - CNES: 5686059
+
+IV - endereço: Jornalista Orlando Dantas, nº 49, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22.231-010.
 
 **Art. 2°** Fica concedida autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -47,7 +55,11 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 20 RJ 08</p></td></tr><tr><td><p>I - responsável técnico: Luiz Alberto Molina Monica oftalmologista, CRM 5200257168;</p></td></tr><tr><td><p>II - membro: Paulo Phillipe do Valle Ricardo Moreira, oftalmologista, CRM 5200919780.</p></td></tr></table>
+Nº do SNT: 1 11 20 RJ 08
+
+I - responsável técnico: Luiz Alberto Molina Monica oftalmologista, CRM 5200257168;
+
+II - membro: Paulo Phillipe do Valle Ricardo Moreira, oftalmologista, CRM 5200919780.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

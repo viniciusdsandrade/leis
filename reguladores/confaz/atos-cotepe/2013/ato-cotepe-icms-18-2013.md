@@ -34,4 +34,8 @@ MANUEL DOS ANJOS MARQUES TEIXEIRA
 
 ANEXO ÚNICO
 
-<table><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>       <strong>        NOME        </strong></p><p></p>                  </td>     <td>      <p>       CNPJ      </p>     </td>    </tr><tr><td>      <p>               01        </p><p></p>                  </td>     <td>      <p>       <strong>        Match Services AG        </strong></p><p></p>                  </td>     <td>      <p>       10.672.347/0001-34      </p>     </td>    </tr><tr><td>      <p>               02        </p><p></p>                  </td>     <td>      <p>       <strong>        Match Hospitality AG        </strong></p><p></p>                  </td>     <td>      <p>       14.624.463/0001-39      </p>     </td>    </tr><tr><td>      <p>               03        </p><p></p>                  </td>     <td>      <p>       <strong>        SA GL Events Services        </strong></p><p></p>                  </td>     <td>      <p>       Identificação    Fiscal 378932354      </p>     </td>    </tr></table>
+|  | **NOME** | CNPJ |
+| --- | --- | --- |
+| 01 | **Match Services AG** | 10.672.347/0001-34 |
+| 02 | **Match Hospitality AG** | 14.624.463/0001-39 |
+| 03 | **SA GL Events Services** | Identificação Fiscal 378932354 |

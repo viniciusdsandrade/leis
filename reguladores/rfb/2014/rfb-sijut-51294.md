@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51294/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51294/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51294"
-sha256_texto: "aaab6fc85057cc19f7ba769316240f553f8e9aeaa545a2cdc99c01d7ce9d89e4"
+sha256_texto: "c8c508d1365f96d343e6a1e764c4c0f3e18042d9b2ee41181b38c643d85bebaf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 59, de 31 de março de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>V. S. AUTOMOTIVE COMÉRCIO DE AUTO PEÇAS LTDA.</p>    </td>    <td>    <p>12.134.668/0001-00</p>    </td>    <td>    <p>14098.720038/2014-89    </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| V. S. AUTOMOTIVE COMÉRCIO DE AUTO PEÇAS LTDA. | 12.134.668/0001-00 | 14098.720038/2014-89 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011.
 

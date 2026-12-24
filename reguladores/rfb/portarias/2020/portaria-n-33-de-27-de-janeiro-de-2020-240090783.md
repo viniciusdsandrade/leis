@@ -29,4 +29,19 @@ LUIZ FERNANDO LORENZI
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>ARF Suspensa Portaria RFB nº 34/2020</p></td><td><p>Município</p></td><td><p>Unidade Local</p></td><td><p>Unidade Jurisdicionante DRF</p></td></tr><tr><td><p>Vacaria</p></td><td><p>Vacaria</p></td><td><p>ARF/Lagoa Vermelha</p></td><td><p>DRF/Passo Fundo</p></td></tr><tr><td></td><td><p>Esmeralda</p></td><td><p>ARF/Lagoa Vermelha</p></td><td><p>DRF/Passo Fundo</p></td></tr><tr><td></td><td><p>Muitos Capões</p></td><td><p>ARF/Lagoa Vermelha</p></td><td><p>DRF/Passo Fundo</p></td></tr><tr><td></td><td><p>Pinhal da Serra</p></td><td><p>ARF/Lagoa Vermelha</p></td><td><p>DRF/Passo Fundo</p></td></tr><tr><td></td><td><p>Bom Jesus</p></td><td><p>DRF/Caxias do Sul</p></td><td><p>DRF/Caxias do Sul</p></td></tr><tr><td></td><td><p>Campestre da Serra</p></td><td><p>DRF/Caxias do Sul</p></td><td><p>DRF/Caxias do Sul</p></td></tr><tr><td></td><td><p>Monte Alegre dos Campos</p></td><td><p>DRF/Caxias do Sul</p></td><td><p>DRF/Caxias do Sul</p></td></tr><tr><td></td><td><p>São José dos Ausentes</p></td><td><p>DRF/Caxias do Sul</p></td><td><p>DRF/Caxias do Sul</p></td></tr><tr><td><p>Viamão</p></td><td><p>Viamão</p></td><td><p>DRF/Porto Alegre</p></td><td><p>DRF/Porto Alegre</p></td></tr><tr><td></td><td><p>Alvorada</p></td><td><p>DRF/Porto Alegre</p></td><td><p>DRF/Porto Alegre</p></td></tr><tr><td></td><td><p>Capivari do Sul</p></td><td><p>DRF/Porto Alegre</p></td><td><p>DRF/Porto Alegre</p></td></tr><tr><td></td><td><p>Mostardas</p></td><td><p>DRF/Porto Alegre</p></td><td><p>DRF/Porto Alegre</p></td></tr><tr><td></td><td><p>Palmares do Sul</p></td><td><p>DRF/Porto Alegre</p></td><td><p>DRF/Porto Alegre</p></td></tr><tr><td></td><td><p>Tavares</p></td><td><p>DRF/Porto Alegre</p></td><td><p>DRF/Porto Alegre</p></td></tr></table>
+| ARF Suspensa Portaria RFB nº 34/2020 | Município | Unidade Local | Unidade Jurisdicionante DRF |
+| --- | --- | --- | --- |
+| Vacaria | Vacaria | ARF/Lagoa Vermelha | DRF/Passo Fundo |
+|  | Esmeralda | ARF/Lagoa Vermelha | DRF/Passo Fundo |
+|  | Muitos Capões | ARF/Lagoa Vermelha | DRF/Passo Fundo |
+|  | Pinhal da Serra | ARF/Lagoa Vermelha | DRF/Passo Fundo |
+|  | Bom Jesus | DRF/Caxias do Sul | DRF/Caxias do Sul |
+|  | Campestre da Serra | DRF/Caxias do Sul | DRF/Caxias do Sul |
+|  | Monte Alegre dos Campos | DRF/Caxias do Sul | DRF/Caxias do Sul |
+|  | São José dos Ausentes | DRF/Caxias do Sul | DRF/Caxias do Sul |
+| Viamão | Viamão | DRF/Porto Alegre | DRF/Porto Alegre |
+|  | Alvorada | DRF/Porto Alegre | DRF/Porto Alegre |
+|  | Capivari do Sul | DRF/Porto Alegre | DRF/Porto Alegre |
+|  | Mostardas | DRF/Porto Alegre | DRF/Porto Alegre |
+|  | Palmares do Sul | DRF/Porto Alegre | DRF/Porto Alegre |
+|  | Tavares | DRF/Porto Alegre | DRF/Porto Alegre |

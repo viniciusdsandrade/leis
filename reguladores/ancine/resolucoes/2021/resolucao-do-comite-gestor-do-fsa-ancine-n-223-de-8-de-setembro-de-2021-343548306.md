@@ -21,6 +21,14 @@ O DIRETOR - PRESIDENTE SUBSTITUTO DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no us
 
 **Art. 1º** Tornar pública a aprovação pelo Comitê Gestor do FSA, em sua 59ª Reunião, realizada em 04 de agosto de 2021, do Plano Anual de Investimentos relacionado ao orçamento do exercício fiscal de 2021, com a distribuição dos recursos pelos programas definidos no art. 47 da Medida Provisória nº 2.228-1, de 2001:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMAS</p></td>      <td rowspan="1" colspan="2"><p>RECURSOS</p></td>      <td rowspan="1" colspan="3"><p>MODALIDADE ORÇAMENTÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>%</p></td>      <td rowspan="1" colspan="1"><p>Investimento</p></td>      <td rowspan="1" colspan="1"><p>Crédito</p></td>      <td rowspan="1" colspan="1"><p>Apoio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRODECINE</p></td>      <td rowspan="1" colspan="1"><p>150.000.000</p></td>      <td rowspan="1" colspan="1"><p>35,29%</p></td>      <td rowspan="1" colspan="1"><p>150.000.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRODAV</p></td>      <td rowspan="1" colspan="1"><p>150.000.000</p></td>      <td rowspan="1" colspan="1"><p>35,29%</p></td>      <td rowspan="1" colspan="1"><p>150.000.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROINFRA</p></td>      <td rowspan="1" colspan="1"><p>125.000.000</p></td>      <td rowspan="1" colspan="1"><p>29,41%</p></td>      <td rowspan="1" colspan="1"><p>50.000.000</p></td>      <td rowspan="1" colspan="1"><p>75.000.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>425.000.000</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>350.000.000</p></td>      <td rowspan="1" colspan="1"><p>75.000.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>PROGRAMAS</td><td colspan="2">RECURSOS</td><td colspan="3">MODALIDADE ORÇAMENTÁRIA</td></tr>
+<tr><td></td><td>R$</td><td>%</td><td>Investimento</td><td>Crédito</td><td>Apoio</td></tr>
+<tr><td>PRODECINE</td><td>150.000.000</td><td>35,29%</td><td>150.000.000</td><td>-</td><td>-</td></tr>
+<tr><td>PRODAV</td><td>150.000.000</td><td>35,29%</td><td>150.000.000</td><td>-</td><td>-</td></tr>
+<tr><td>PROINFRA</td><td>125.000.000</td><td>29,41%</td><td>50.000.000</td><td>75.000.000</td><td>-</td></tr>
+<tr><td>TOTAL</td><td>425.000.000</td><td>100%</td><td>350.000.000</td><td>75.000.000</td><td>-</td></tr>
+</table>
 
 MAURO GONÇALVES DE SOUZA

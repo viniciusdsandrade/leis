@@ -37,4 +37,6 @@ ROGÉRIO MARINHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 02) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Proponente</p></td><td rowspan="1" colspan="1"><p>Protocolo</p></td><td rowspan="1" colspan="1"><p>Objeto</p></td><td rowspan="1" colspan="1"><p>Agente Financeiro</p></td><td rowspan="1" colspan="1"><p>Valor de Financiamento</p></td></tr><tr><td rowspan="1" colspan="1"><p>Campo Grande-MS</p></td><td rowspan="1" colspan="1"><p>4007.2.1405/2019</p></td><td rowspan="1" colspan="1"><p>Corredores de Ônibus com Faixa Exclusiva</p></td><td rowspan="1" colspan="1"><p>Caixa Econômica Federal</p></td><td rowspan="1" colspan="1"><p>R$ 91.334.232,00</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Campo Grande-MS | 4007.2.1405/2019 | Corredores de Ônibus com Faixa Exclusiva | Caixa Econômica Federal | R$ 91.334.232,00 |

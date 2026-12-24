@@ -21,7 +21,10 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar os cargos em comissão abaixo relacionados, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código CJ</p></td>      <td rowspan="1" colspan="1"><p>nível, descrição e origem CJ</p></td>      <td rowspan="1" colspan="1"><p>nível, descrição e destino CJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6960</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 do Gabinete da Presidência - GPR</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 da Assessoria Jurídica da Presidência - AJP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5894</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 do Gabinete da Presidência - GPR</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 da Assessoria Jurídica da Presidência - AJP</p></td>     </tr>    </tbody>   </table>
+| item | código CJ | nível, descrição e origem CJ | nível, descrição e destino CJ |
+| --- | --- | --- | --- |
+| 1 | 6960 | CJ-01 do Gabinete da Presidência - GPR | CJ-01 da Assessoria Jurídica da Presidência - AJP |
+| 2 | 5894 | CJ-01 do Gabinete da Presidência - GPR | CJ-01 da Assessoria Jurídica da Presidência - AJP |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

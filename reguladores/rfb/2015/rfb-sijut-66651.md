@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66651/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66651/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66651"
-sha256_texto: "04a240c142296555759c838998629b6aff40fb8ba5dc61adb1a8f6511fb967f3"
+sha256_texto: "641a4de71880368639660ed194a710ec08a1189f70e0b80f8f888276103eba91"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 52, de 28 de julho de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 **Art. 1º** INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da empresa abaixo identificada, em virtude de não ter sido localizada no endereço constante do CNPJ.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.036.012/0001-40</p>  		</td>  		<td>  			<p>E  			L DE OLIVEIRA CONFECÇÕES – EPP</p>  		</td>  		<td>  			<p>10580.726238/2015-23</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 09.036.012/0001-40 | E L DE OLIVEIRA CONFECÇÕES – EPP | 10580.726238/2015-23 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

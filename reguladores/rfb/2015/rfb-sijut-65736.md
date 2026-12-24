@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65736/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65736/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65736"
-sha256_texto: "c764022cad6331de9cfcaffd34447058142fa67cdc21b5861e3fa00c1a888211"
+sha256_texto: "d8ff1c0317123242eeb37e1ecaebf34b9a899bcb46ff780430c3dc10664aa904"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 13, de 1º de julho de 2015
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DE PONTA GROSSA - PR, no uso das atribuições que
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, tendo em vista a duplicidade de inscrição, apurada no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE  			  			</p>  		</td>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> NOVACKI  			INDUSTRIAL S.A.</p>  		</td>  		<td>  			<p>13.284.642/0004-54  			  			</p>  		</td>  		<td>  			<p>13936.720129/2015-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> NOVACKI  			INDUSTRIAL S.A.</p>  		</td>  		<td>  			<p>13.284.642/0005-35  			  			</p>  		</td>  		<td>  			<p>13936.720129/2015-13</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO Nº |
+| --- | --- | --- |
+| NOVACKI INDUSTRIAL S.A. | 13.284.642/0004-54 | 13936.720129/2015-13 |
+| NOVACKI INDUSTRIAL S.A. | 13.284.642/0005-35 | 13936.720129/2015-13 |
 
 GUSTAVO LUIS HORN

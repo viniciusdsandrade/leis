@@ -41,7 +41,15 @@ RIM/PÂNCREAS: 24.05
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 31 09 SC 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Municipal São José</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 84.703.248/0001-09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2436469</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Getúlio Vargas, nº 238, Bairro: Centro, Joinville/SC, CEP: 89.202-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 31 09 SC 06
+
+I - denominação: Hospital Municipal São José
+
+II - CNPJ: 84.703.248/0001-09
+
+III - CNES: 2436469
+
+IV - endereço: Avenida Getúlio Vargas, nº 238, Bairro: Centro, Joinville/SC, CEP: 89.202-000.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim e pâncreas conjugado à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,31 @@ RIM/PÂNCREAS: 24.05
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 31 09 SC 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Luciane Monica Deboni, nefrologista, CRM 6828 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Artur Ricardo Wendhausen, nefrologista pediátrico, CRM 5027 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Carlos Alberto Rost, nefrologista, CRM 6738 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Franco Silveira da Mota Kruger, nefrologista, CRM 15126 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Hercilio Alexandre da Luz Filho, nefrologista, CRM 2297 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Jean Cristovao Pereira Guterres, urologista, CRM 7924 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Jose Aluisio Vieira, nefrologista, CRM 1423 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Marcos Alexandre Vieira, nefrologista, CRM 9581 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Marina de Almeida Abritta Hanauer, nefrologista, CRM 15178 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Andre Carminati Lima, cirurgião do aparelho digestivo, CRM 16831 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Gabriela Sevignani, nefrologista, CRM 25640 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Christian Evangelista Garcia, cirurgião do aparelho digestivo, CRM 12224 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 31 09 SC 04
+
+I - responsável técnico: Luciane Monica Deboni, nefrologista, CRM 6828 - SC;
+
+II - membro: Artur Ricardo Wendhausen, nefrologista pediátrico, CRM 5027 - SC;
+
+III - membro: Carlos Alberto Rost, nefrologista, CRM 6738 - SC;
+
+IV - membro: Franco Silveira da Mota Kruger, nefrologista, CRM 15126 - SC;
+
+V - membro: Hercilio Alexandre da Luz Filho, nefrologista, CRM 2297 - SC;
+
+VI - membro: Jean Cristovao Pereira Guterres, urologista, CRM 7924 - SC;
+
+VII - membro: Jose Aluisio Vieira, nefrologista, CRM 1423 - SC;
+
+VIII - membro: Marcos Alexandre Vieira, nefrologista, CRM 9581 - SC;
+
+IX - membro: Marina de Almeida Abritta Hanauer, nefrologista, CRM 15178 - SC;
+
+X - membro: Andre Carminati Lima, cirurgião do aparelho digestivo, CRM 16831 - SC;
+
+XI - membro: Gabriela Sevignani, nefrologista, CRM 25640 - SC;
+
+XII - membro: Christian Evangelista Garcia, cirurgião do aparelho digestivo, CRM 12224 - SC.
 
 **Art. 3°** As renovações de autorizações concedidas por meio desta Portaria - para estabelecimento de saúde e equipe especializada - terão validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

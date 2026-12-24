@@ -25,7 +25,11 @@ O MINISTRO DE ESTADO DO TRABALHO E PREVIDÊNCIA, no uso das atribuições que lh
 
 **Art. 2º** Determinar que a NR 17 e seus Anexos sejam interpretados com a tipificação disposta na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REGULAMENTO</p></td>      <td rowspan="1" colspan="1"><p>TIPIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NR 17</p></td>      <td rowspan="1" colspan="1"><p>NR GERAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="1"><p>TIPO 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO II</p></td>      <td rowspan="1" colspan="1"><p>TIPO 2</p></td>     </tr>    </tbody>   </table>
+| REGULAMENTO | TIPIFICAÇÃO |
+| --- | --- |
+| NR 17 | NR GERAL |
+| ANEXO I | TIPO 2 |
+| ANEXO II | TIPO 2 |
 
 **Art. 3º** Na data da entrada em vigor desta, ficam revogadas as seguintes Portarias:
 

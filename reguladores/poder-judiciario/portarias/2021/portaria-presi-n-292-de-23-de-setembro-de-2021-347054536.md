@@ -27,8 +27,42 @@ Des. MARIA DE LOURDES LEIRIA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIÃO - PODER JUDICIÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRIBUNAL REGIONAL DO TRABALHO DA 12ª REGIÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RELATÓRIO DE GESTÃO FISCAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEMONSTRATIVO DA DESPESA COM PESSOAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SETEMBRO/2020 A AGOSTO/2021</p></td>     </tr>    </tbody>   </table>
+UNIÃO - PODER JUDICIÁRIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIÃO - PODER JUDICIÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRIBUNAL REGIONAL DO TRABALHO DA 12ª REGIÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RELATÓRIO DE GESTÃO FISCAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEMONSTRATIVO DOS LIMITES DE DESPESA COM PESSOAL EM CUMPRIMENTO AO ACÓRDÃO 553/2017-TCU-PLENÁRIO. ITEM 9.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SETEMBRO/2020 A AGOSTO/2021</p></td>     </tr>    </tbody>   </table>
+TRIBUNAL REGIONAL DO TRABALHO DA 12ª REGIÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MARIA DE LOURDES LEIRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desembargadora do Trabalho-Presidente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DILCIONIR JOSÉ FURLAN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor-Geral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALÉCIO JOSÉ RIFFEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor da Secretaria de Orçamento e Finanças</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALEX CRISTIANO GRAMKOW HAMMES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor da Secretaria de Auditoria Interna</p></td>     </tr>    </tbody>   </table>
+RELATÓRIO DE GESTÃO FISCAL
+
+DEMONSTRATIVO DA DESPESA COM PESSOAL
+
+ORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL
+
+SETEMBRO/2020 A AGOSTO/2021
+
+UNIÃO - PODER JUDICIÁRIO
+
+TRIBUNAL REGIONAL DO TRABALHO DA 12ª REGIÃO
+
+RELATÓRIO DE GESTÃO FISCAL
+
+DEMONSTRATIVO DOS LIMITES DE DESPESA COM PESSOAL EM CUMPRIMENTO AO ACÓRDÃO 553/2017-TCU-PLENÁRIO. ITEM 9.4
+
+ORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL
+
+SETEMBRO/2020 A AGOSTO/2021
+
+MARIA DE LOURDES LEIRIA
+
+Desembargadora do Trabalho-Presidente
+
+DILCIONIR JOSÉ FURLAN
+
+Diretor-Geral
+
+ALÉCIO JOSÉ RIFFEL
+
+Diretor da Secretaria de Orçamento e Finanças
+
+ALEX CRISTIANO GRAMKOW HAMMES
+
+Diretor da Secretaria de Auditoria Interna

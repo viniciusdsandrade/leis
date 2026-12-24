@@ -29,8 +29,13 @@ ANGELO JOSÉ DE NEGREIROS GUERRA
 
 VALOR DA TARIFA D ÁGUA, PARCELA K2, PARA O PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2019.
 
-<table><tr></tr><tr><td><p>Coordenadoria</p><p>CEST/CE</p></td><td><p>Projeto de Irrigação</p></td><td><p>Tarifa d'água K2</p></td></tr><tr><td></td><td></td><td><p>K2.1 (R$/1000m3)</p></td><td><p>K2.2 (R$/ha/mês)</p></td></tr><tr><td></td><td><p>Morada Nova</p></td><td><p>11,19</p></td><td><p>22,18</p></td></tr></table>
+| Coordenadoria<br>CEST/CE | Projeto de Irrigação | Tarifa d'água K2 |  |
+| --- | --- | --- | --- |
+|  |  | K2.1 (R$/1000m3) | K2.2 (R$/ha/mês) |
+|  | Morada Nova | 11,19 | 22,18 |
 
 ## ANEXO II — PREVISÃO DE ARRECADAÇÃO DA TARIFA K2 DO PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2019
 
-<table><tr></tr><tr><td><p>Coordenadoria</p></td><td><p>Projeto de Irrigação</p></td><td><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td></tr><tr><td><p>CEST-CE</p></td><td><p>Morada Nova</p></td><td><p>503.529,12</p></td><td><p>1.190.549,59</p></td><td><p>1.694.078,71</p></td></tr></table>
+| Coordenadoria | Projeto de Irrigação | Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$ |  |  |
+| --- | --- | --- | --- | --- |
+| CEST-CE | Morada Nova | 503.529,12 | 1.190.549,59 | 1.694.078,71 |

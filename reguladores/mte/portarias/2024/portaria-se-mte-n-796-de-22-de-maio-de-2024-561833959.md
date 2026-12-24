@@ -25,29 +25,49 @@ CÓD 101 - ATIVIDADES TÉCNICAS DE COMPLEXIDADE INTELECTUAL - ADMINISTRAÇÃO, E
 
 Candidatos - vagas para PCD
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Pedro Henrique Arazine Godoy de Carvalho Costandrade</p></td>      <td rowspan="1" colspan="1"><p>*** .535.344 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 2º | Pedro Henrique Arazine Godoy de Carvalho Costandrade | \*\*\* .535.344 - \*\* |
 
 Candidatos - vagas para negros
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Nonato da Silva Araújo</p></td>      <td rowspan="1" colspan="1"><p>*** .273.041 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 2º | Lucas Nonato da Silva Araújo | \*\*\* .273.041 - \*\* |
 
 CÓD 102 - ATIVIDADES TÉCNICAS DE FORMAÇÃO ESPECÍFICA - NÍVEL INTERMEDIÁRIO - TÉCNICO EM ADMINISTRAÇÃO, CONTABILIDADE OU INFORMÁTICA
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43º</p></td>      <td rowspan="1" colspan="1"><p>Felipe Estrela Santos</p></td>      <td rowspan="1" colspan="1"><p>*** . 592.001 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44º</p></td>      <td rowspan="1" colspan="1"><p>Antonio Fernandes de Albuquerque Gomes</p></td>      <td rowspan="1" colspan="1"><p>*** . 083.391 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 43º | Felipe Estrela Santos | \*\*\* . 592.001 - \*\* |
+| 44º | Antonio Fernandes de Albuquerque Gomes | \*\*\* . 083.391 - \*\* |
 
 CÓD 103 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR I - NÍVEL SUPERIOR - QUALQUER ÁREA DE FORMAÇÃO I
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>135º</p></td>      <td rowspan="1" colspan="1"><p>Gustavo Nobre Dias</p></td>      <td rowspan="1" colspan="1"><p>*** . 892.691 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>136º</p></td>      <td rowspan="1" colspan="1"><p>Cecília de Lima Schlottfeldt</p></td>      <td rowspan="1" colspan="1"><p>*** . 435.311 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>138º</p></td>      <td rowspan="1" colspan="1"><p>Andrea Teresa Castro de Andrade</p></td>      <td rowspan="1" colspan="1"><p>*** . 640.421 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>139º</p></td>      <td rowspan="1" colspan="1"><p>Waldemar de Lima Silveira</p></td>      <td rowspan="1" colspan="1"><p>*** . 013.689 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>141º</p></td>      <td rowspan="1" colspan="1"><p>Ana Claudia Oliveira Santos</p></td>      <td rowspan="1" colspan="1"><p>*** . 832.216 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>142º</p></td>      <td rowspan="1" colspan="1"><p>Luciane de Sousa Amancio</p></td>      <td rowspan="1" colspan="1"><p>*** . 316.591 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>143º</p></td>      <td rowspan="1" colspan="1"><p>Paullo Kaique Moura Cronemberger</p></td>      <td rowspan="1" colspan="1"><p>*** . 331.693 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 135º | Gustavo Nobre Dias | \*\*\* . 892.691 - \*\* |
+| 136º | Cecília de Lima Schlottfeldt | \*\*\* . 435.311 - \*\* |
+| 138º | Andrea Teresa Castro de Andrade | \*\*\* . 640.421 - \*\* |
+| 139º | Waldemar de Lima Silveira | \*\*\* . 013.689 - \*\* |
+| 141º | Ana Claudia Oliveira Santos | \*\*\* . 832.216 - \*\* |
+| 142º | Luciane de Sousa Amancio | \*\*\* . 316.591 - \*\* |
+| 143º | Paullo Kaique Moura Cronemberger | \*\*\* . 331.693 - \*\* |
 
 CÓD 104 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR II - NÍVEL SUPERIOR - QUALQUER ÁREA DE FORMAÇÃO II
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>150º</p></td>      <td rowspan="1" colspan="1"><p>Victor Souza Martins e Verdú</p></td>      <td rowspan="1" colspan="1"><p>*** . 632.981 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>151º</p></td>      <td rowspan="1" colspan="1"><p>Raphael Ronan de Oliveira Silva</p></td>      <td rowspan="1" colspan="1"><p>*** . 107.161 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>152º</p></td>      <td rowspan="1" colspan="1"><p>Arlei Geovane Couto</p></td>      <td rowspan="1" colspan="1"><p>*** . 243.739 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>153º</p></td>      <td rowspan="1" colspan="1"><p>Rafael Mendes Haddad</p></td>      <td rowspan="1" colspan="1"><p>*** . 072.701 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 150º | Victor Souza Martins e Verdú | \*\*\* . 632.981 - \*\* |
+| 151º | Raphael Ronan de Oliveira Silva | \*\*\* . 107.161 - \*\* |
+| 152º | Arlei Geovane Couto | \*\*\* . 243.739 - \*\* |
+| 153º | Rafael Mendes Haddad | \*\*\* . 072.701 - \*\* |
 
 **Art. 2º** Os candidatos convocados substituirão aqueles relacionados a seguir, pelo período remanescente da vaga, em razão da desistência da vaga ou por motivo de rescisão contratual:
 
@@ -55,29 +75,49 @@ CÓD 101 - ATIVIDADES TÉCNICAS DE COMPLEXIDADE INTELECTUAL - ADMINISTRAÇÃO, E
 
 Candidatos - vagas para PCD
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Fernando Gastal Ripoll</p></td>      <td rowspan="1" colspan="1"><p>*** .504.979 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 1º | Fernando Gastal Ripoll | \*\*\* .504.979 - \*\* |
 
 Candidatos - vagas para negros
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Isabel César Ribeiro de Jesus</p></td>      <td rowspan="1" colspan="1"><p>*** .705.455 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 1º | Isabel César Ribeiro de Jesus | \*\*\* .705.455 - \*\* |
 
 CÓD 102 - ATIVIDADES TÉCNICAS DE FORMAÇÃO ESPECÍFICA - NÍVEL INTERMEDIÁRIO - TÉCNICO EM ADMINISTRAÇÃO, CONTABILIDADE OU INFORMÁTICA
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38º</p></td>      <td rowspan="1" colspan="1"><p>Bruno Bacelar</p></td>      <td rowspan="1" colspan="1"><p>*** . 334.201 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39º</p></td>      <td rowspan="1" colspan="1"><p>Adler de Oliveira Figueiredo</p></td>      <td rowspan="1" colspan="1"><p>*** . 520.261 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 38º | Bruno Bacelar | \*\*\* . 334.201 - \*\* |
+| 39º | Adler de Oliveira Figueiredo | \*\*\* . 520.261 - \*\* |
 
 CÓD 103 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR I - NÍVEL SUPERIOR - QUALQUER ÁREA DE FORMAÇÃO I
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23º</p></td>      <td rowspan="1" colspan="1"><p>Izabella Bezerra Sousa</p></td>      <td rowspan="1" colspan="1"><p>*** . 863.421 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29º</p></td>      <td rowspan="1" colspan="1"><p>Joisiane Barros de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>*** . 345.161 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61º</p></td>      <td rowspan="1" colspan="1"><p>Raphaella Gurgel Pinheiro Arruda</p></td>      <td rowspan="1" colspan="1"><p>*** . 510.572 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75º</p></td>      <td rowspan="1" colspan="1"><p>José Alves Martins</p></td>      <td rowspan="1" colspan="1"><p>*** . 477.161 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>94º</p></td>      <td rowspan="1" colspan="1"><p>Antônio Cecílio Barboni Júnior</p></td>      <td rowspan="1" colspan="1"><p>*** . 141.496 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>112º</p></td>      <td rowspan="1" colspan="1"><p>Ana Carolina da Silva</p></td>      <td rowspan="1" colspan="1"><p>*** . 066.281 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>132º</p></td>      <td rowspan="1" colspan="1"><p>Clara Beatriz Dantas de Medeiros</p></td>      <td rowspan="1" colspan="1"><p>*** . 209.972 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 23º | Izabella Bezerra Sousa | \*\*\* . 863.421 - \*\* |
+| 29º | Joisiane Barros de Oliveira | \*\*\* . 345.161 - \*\* |
+| 61º | Raphaella Gurgel Pinheiro Arruda | \*\*\* . 510.572 - \*\* |
+| 75º | José Alves Martins | \*\*\* . 477.161 - \*\* |
+| 94º | Antônio Cecílio Barboni Júnior | \*\*\* . 141.496 - \*\* |
+| 112º | Ana Carolina da Silva | \*\*\* . 066.281 - \*\* |
+| 132º | Clara Beatriz Dantas de Medeiros | \*\*\* . 209.972 - \*\* |
 
 CÓD 104 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR II - NÍVEL SUPERIOR - QUALQUER ÁREA DE FORMAÇÃO II
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>144º</p></td>      <td rowspan="1" colspan="1"><p>Deise Hikari Inakura</p></td>      <td rowspan="1" colspan="1"><p>*** . 368.608 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>147º</p></td>      <td rowspan="1" colspan="1"><p>Mariana Aguiar Vieira</p></td>      <td rowspan="1" colspan="1"><p>*** . 615.876 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>148º</p></td>      <td rowspan="1" colspan="1"><p>Robson Hiroaki Akimura</p></td>      <td rowspan="1" colspan="1"><p>*** . 184.069 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>149º</p></td>      <td rowspan="1" colspan="1"><p>Eduardo Martins Pereira Vasco</p></td>      <td rowspan="1" colspan="1"><p>*** . 019.091 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 144º | Deise Hikari Inakura | \*\*\* . 368.608 - \*\* |
+| 147º | Mariana Aguiar Vieira | \*\*\* . 615.876 - \*\* |
+| 148º | Robson Hiroaki Akimura | \*\*\* . 184.069 - \*\* |
+| 149º | Eduardo Martins Pereira Vasco | \*\*\* . 019.091 - \*\* |
 
 **Art. 3º** Os candidatos convocados deverão entrar em contato com o Departamento de Gestão de Pessoas, por meio do telefone (61) 2021-5243 ou do endereço eletrônico codef.cgcpq@mte.gov.br, para orientações acerca do agendamento de perícia médica e para assinatura do contrato.
 
@@ -95,4 +135,24 @@ FRANCISCO MACENA DA SILVA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RELAÇÃO DE EXAMES ADMISSIONAIS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hemograma completo;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lipidograma completo;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorologia para LUES;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorologia para Chagas;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicose;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triglicerídeos;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Urina: EAS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ureia, creatinina e ácido úrico;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transaminases (TGO e TGP);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Raio X de tórax em PA e perfil;</p></td>     </tr>    </tbody>   </table>
+RELAÇÃO DE EXAMES ADMISSIONAIS:
+
+Hemograma completo;
+
+Lipidograma completo;
+
+Sorologia para LUES;
+
+Sorologia para Chagas;
+
+Glicose;
+
+Triglicerídeos;
+
+Urina: EAS;
+
+Ureia, creatinina e ácido úrico;
+
+Transaminases (TGO e TGP);
+
+Raio X de tórax em PA e perfil;

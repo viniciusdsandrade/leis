@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41242/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41242/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41242"
-sha256_texto: "31fddd1f9ece918c9843646097125941bf0443c817272b70062ac017c045a9cb"
+sha256_texto: "95d4bb605bcdf1a07553904fe36e84938ffc3eca8b0ab3beb55328f7e221926c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/BHE nº 13, de 17 de abril de 2013
@@ -25,7 +25,10 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL EM BELO HORIZONTE, no uso das atri
 
 **Art. 1º** Incluídas no Registro de Ajudante de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME: </p>    </td>    <td>    <p>CPF/Nº REGISTRO: </p>    </td>    <td>    <p>Nº PROCESSO: </p>    </td>   </tr>   <tr>    <td>    <p>BIANCA DO CARMO DAMASO </p>    </td>    <td>    <p>012.874.766-86 </p>    </td>    <td>    <p>10665.721.260/2013-85 </p>    </td>   </tr>   <tr>    <td>    <p>BIANCA STEPHANE FRANCO </p>    </td>    <td>    <p>106.190.836-46 </p>    </td>    <td>    <p>13609.720.678/2013-38 </p>    </td>   </tr>  </table>
+| NOME: | CPF/Nº REGISTRO: | Nº PROCESSO: |
+| --- | --- | --- |
+| BIANCA DO CARMO DAMASO | 012.874.766-86 | 10665.721.260/2013-85 |
+| BIANCA STEPHANE FRANCO | 106.190.836-46 | 13609.720.678/2013-38 |
 
 **Art. 2º** Os interessados relacionados no art. 1º deverão se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudantes de Despachante Aduaneiro, por meio do Sistema CADADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º e 2º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

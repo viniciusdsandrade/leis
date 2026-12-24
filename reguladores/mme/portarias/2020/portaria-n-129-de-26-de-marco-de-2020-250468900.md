@@ -133,4 +133,21 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Gilson Pereira Júnior</p></td><td><p>CPF: 788.037.647-04</p></td></tr><tr><td><p>Representante legal: Giuliano Guastti Favalessa</p></td><td><p>CPF: 076.402.287-35</p></td></tr><tr><td><p>Responsável técnico: Gil Mesquita De Oliveira Rabello Queiroz</p></td><td><p>CPF: 278.662.458-43</p></td></tr><tr><td><p>Contador: Saulo Boa Vieira</p></td><td><p>CPF: 098.551.707-76</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>100.042.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>19.086.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>2.723.000,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>121.851.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>95.415.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>17.320.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>2.471.000,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>115.206.000,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de julho de 2022 a 1º de julho de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Gilson Pereira Júnior | CPF: 788.037.647-04 |
+| Representante legal: Giuliano Guastti Favalessa | CPF: 076.402.287-35 |
+| Responsável técnico: Gil Mesquita De Oliveira Rabello Queiroz | CPF: 278.662.458-43 |
+| Contador: Saulo Boa Vieira | CPF: 098.551.707-76 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 100.042.000,00 |
+| Serviços | 19.086.000,00 |
+| Outros | 2.723.000,00 |
+| Total (1) | 121.851.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 95.415.000,00 |
+| Serviços | 17.320.000,00 |
+| Outros | 2.471.000,00 |
+| Total (2) | 115.206.000,00 |
+| Período de execução do projeto: De 1º de julho de 2022 a 1º de julho de 2024. |  |

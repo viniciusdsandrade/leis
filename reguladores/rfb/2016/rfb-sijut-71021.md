@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71021/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71021/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71021"
-sha256_texto: "83ced0d45dff339433b7eccab93ad36aa4e563b2ccd358370c43e4dbdb739db9"
+sha256_texto: "ec9194b383d60dfb708d3ed4074fe0f47b63895c769541a0d73093cd952a1bd1"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 7, de 18 de janeiro de 2016
@@ -25,7 +25,10 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - PROMOVER A NULIDADE DO ATO CADASTRAL das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme artigo 33, II (constatação de vício no ato cadastral) e parágrafos, da Instrução Normativa RFB nº 1.470:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			CNPJ</p>  		</td>  		<td>  			  			NOME  			EMPRESARIAL  		</td>  	</tr>  	<tr>  		<td>  			<p>12448.729550/2015-29</p>  		</td>  		<td>  			<p>15.313.365/0001-43</p>  		</td>  		<td>  			<p>MAURA  			LUCIA VIEIRA 66589053715</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12448.727234/2015-12</p>  		</td>  		<td>  			<p>14.542.428/0001-70</p>  		</td>  		<td>  			<p>MAITE  			TORRES JAUREGUI EGUIA CARVALHINHO 00856020788</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 12448.729550/2015-29 | 15.313.365/0001-43 | MAURA LUCIA VIEIRA 66589053715 |
+| 12448.727234/2015-12 | 14.542.428/0001-70 | MAITE TORRES JAUREGUI EGUIA CARVALHINHO 00856020788 |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entra em vigor na data de sua publicação.
 

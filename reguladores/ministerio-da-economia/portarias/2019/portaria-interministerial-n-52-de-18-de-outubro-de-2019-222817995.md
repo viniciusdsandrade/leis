@@ -41,7 +41,10 @@ I - O desenvolvimento do projeto do MÓDULO OU COMPONENTE SEMICONDUTOR DEDICADO 
 
 I - O desenvolvimento do projeto do MÓDULO OU COMPONENTE SEMICONDUTOR DEDICADO DE ALTA INTEGRAÇÃO E DESEMPENHO (SiP - System-in-Package), atendendo aos critérios estabelecidos pela Portaria MCTIC nº 356, de 19 de janeiro de 2018, e suas atualizações, observado o maior limite estabelecido pelo cronograma abaixo:
 
-<table><tr></tr><tr><td><p>Ano</p></td><td><p>2018</p></td><td><p>2019</p></td><td><p>2020</p></td></tr><tr><td><p>(1) Percentual máximo do total de vendas de telefone celular convencional do fabricante</p></td><td><p>15%</p></td><td><p>25%</p></td><td><p>30%</p></td></tr><tr><td><p>(2) Máximo de unidades por fabricante (milhão de unidades)</p></td><td><p>1,5</p></td><td><p>4</p></td><td><p>8</p></td></tr></table>
+| Ano | 2018 | 2019 | 2020 |
+| --- | --- | --- | --- |
+| (1) Percentual máximo do total de vendas de telefone celular convencional do fabricante | 15% | 25% | 30% |
+| (2) Máximo de unidades por fabricante (milhão de unidades) | 1,5 | 4 | 8 |
 
 II - Sempre que as etapas listadas nos incisos de I a V do art. 1º sejam realizadas no país." (NR)
 

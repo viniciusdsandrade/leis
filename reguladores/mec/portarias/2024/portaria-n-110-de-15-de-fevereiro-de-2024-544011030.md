@@ -21,12 +21,43 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado dos Concursos Públicos para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 01/2023, publicado no Diário Oficial da União de 04/07/2023, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Camaçari</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Ciência, Tecnologia e Inovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Ciência, Tecnologia e Inovação</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Engenharia do Produto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.003883/2024-26</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Paulo Henrique Rodrigues Guilherme Reis</p></td>     </tr>    </tbody>   </table>
+| *Campus*: Camaçari | Unidade Universitária: Instituto de Ciência, Tecnologia e Inovação |
+| --- | --- |
+| Departamento: Ciência, Tecnologia e Inovação | Área de Conhecimento: Engenharia do Produto |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A / A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.003883/2024-26 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Paulo Henrique Rodrigues Guilherme Reis |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Física Geral</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: História e Filosofia da Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.000436/2024-15</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Carla Rodrigues Almeida</p></td>     </tr>    </tbody>   </table>
+| *Campus*: Salvador | Unidade Universitária: Instituto de Física |
+| --- | --- |
+| Departamento: Física Geral | Área de Conhecimento: História e Filosofia da Física |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A / A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.000436/2024-15 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Carla Rodrigues Almeida |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola de Música</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Música</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Áudio e Tecnologias Aplicadas à Música</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Assistente A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 40 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.082424/2023-10</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Zangirolami Bonetti</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>João Milet Meirelles</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Kedson Silva de Jesus</p></td>     </tr>    </tbody>   </table>
+| *Campus*: Salvador | Unidade Universitária: Escola de Música |
+| --- | --- |
+| Departamento: Música | Área de Conhecimento: Áudio e Tecnologias Aplicadas à Música |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Assistente A / A | Regime de Trabalho: 40 Horas Semanais |
+| Processo: 23066.082424/2023-10 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Lucas Zangirolami Bonetti |
+| 2º | João Milet Meirelles |
+| 3º | Kedson Silva de Jesus |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola de Música</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Música</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Educação Musical Especial/Inclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Assistente A / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 40 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.082397/2023-85</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Elisama da Silva Gonçalves Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Rosângela Silva do Carmo</p></td>     </tr>    </tbody>   </table>
+| *Campus*: Salvador | Unidade Universitária: Escola de Música |
+| --- | --- |
+| Departamento: Música | Área de Conhecimento: Educação Musical Especial/Inclusiva |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Assistente A / A | Regime de Trabalho: 40 Horas Semanais |
+| Processo: 23066.082397/2023-85 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Elisama da Silva Gonçalves Santos |
+| 2º | Rosângela Silva do Carmo |
 
 Jeilson Barreto Andrade

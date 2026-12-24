@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48050/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48050/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48050"
-sha256_texto: "9a5db3dc2bbf40bf5323bc9bd0da940a341886ba3f38b13f8cc01afa92c979b8"
+sha256_texto: "5a6acc675592476dfd83351147d16ab5eb77ed7e1171adb4eb23b6eb2c8a4cc8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 33, de 21 de novembro de 2013
@@ -25,6 +25,14 @@ CHEFE DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO – SACAT - DE PONTA G
 
 Artigo único. Declarar o cancelamento no Cadastro de Pessoas Físicas (CPF) das inscrições abaixo identificadas, por constatar multiplicidade de inscrição apurada nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>Diego    Ronaldo Rocha Silveira</p>    </td>    <td>    <p>097.970.639-41</p>    </td>    <td>    <p>10940.721908/2013-17</p>    </td>   </tr>   <tr>    <td>    <p>Cristiano    Felix da Costa</p>    </td>    <td>    <p>097.787.269-65</p>    </td>    <td>    <p>10940.721909/2013-61</p>    </td>   </tr>   <tr>    <td>    <p>Gelson de    Almeida</p>    </td>    <td>    <p>097.077.229-75</p>    </td>    <td>    <p>10940.721910/2013-96</p>    </td>   </tr>   <tr>    <td>    <p>Joicy Mary    da Luz</p>    </td>    <td>    <p>099.329.919-96</p>    </td>    <td>    <p>10940.721911/2013-31</p>    </td>   </tr>   <tr>    <td>    <p>Getulio    Feliz de Paula</p>    </td>    <td>    <p>097.123.169-98</p>    </td>    <td>    <p>10940.721912/2013-85</p>    </td>   </tr>   <tr>    <td>    <p>Jorandir    de Jesus Pereira</p>    </td>    <td>    <p>080.587.859-97</p>    </td>    <td>    <p>10940.721913/2013-20</p>    </td>   </tr>   <tr>    <td>    <p>Marlucy    Vaz dos Santos</p>    </td>    <td>    <p>098.698.829-43</p>    </td>    <td>    <p>10940.721914/2013-74</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| Diego Ronaldo Rocha Silveira | 097.970.639-41 | 10940.721908/2013-17 |
+| Cristiano Felix da Costa | 097.787.269-65 | 10940.721909/2013-61 |
+| Gelson de Almeida | 097.077.229-75 | 10940.721910/2013-96 |
+| Joicy Mary da Luz | 099.329.919-96 | 10940.721911/2013-31 |
+| Getulio Feliz de Paula | 097.123.169-98 | 10940.721912/2013-85 |
+| Jorandir de Jesus Pereira | 080.587.859-97 | 10940.721913/2013-20 |
+| Marlucy Vaz dos Santos | 098.698.829-43 | 10940.721914/2013-74 |
 
 LUIZA HELENA MACHADO DE SOUSA LESSA

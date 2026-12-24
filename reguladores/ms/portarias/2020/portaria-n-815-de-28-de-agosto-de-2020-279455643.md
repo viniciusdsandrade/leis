@@ -39,7 +39,13 @@ HOSPITAL DIA: 12.04
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital do Câncer de Muriaé / Fundação Cristiano Varella</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 00.961.315/0001-03</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2195453</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Avenida Cristiano Ferreira Varella, n° 555, Bairro: Universitário, Muriaé/MG, CEP: 36.888-233.</p></td></tr></table>
+I - denominação: Hospital do Câncer de Muriaé / Fundação Cristiano Varella
+
+II - CNPJ: 00.961.315/0001-03
+
+III - CNES: 2195453
+
+IV - endereço: Avenida Cristiano Ferreira Varella, n° 555, Bairro: Universitário, Muriaé/MG, CEP: 36.888-233.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

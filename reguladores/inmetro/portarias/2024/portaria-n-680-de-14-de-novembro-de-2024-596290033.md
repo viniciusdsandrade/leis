@@ -23,7 +23,15 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a renovação de bolsas concedidas no âmbito dos Editais 2/2022 e 3/2022, aos pesquisadores e técnicos listados no quadro abaixo, por um período de até 12 (doze) meses, a contar de 01 de novembro de 2024, condicionada à disponibilidade orçamentária e financeira, objetivando a continuidade das atividades de pesquisa e desenvolvimento em Infraestrutura da Qualidade, no Inmetro.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>BOLSISTA</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL DA BOLSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alessandra Sbano da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-3C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniel Figueiredo Hammes de Souza</p></td>      <td rowspan="1" colspan="1"><p>DCT-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eving da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ivo Antônio Ázara de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>DCT-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Lafaiete Palles Ramos Junior</p></td>      <td rowspan="1" colspan="1"><p>DCT-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Noemi Alice Oliveira Bonina Costa</p></td>      <td rowspan="1" colspan="1"><p>DCT-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Raquel Ferreira da Costa Corrêa</p></td>      <td rowspan="1" colspan="1"><p>DCT-4</p></td>     </tr>    </tbody>   </table>
+| BOLSISTA | NÍVEL DA BOLSA |
+| --- | --- |
+| Alessandra Sbano da Silva | DCT-3C |
+| Daniel Figueiredo Hammes de Souza | DCT-4 |
+| Eving da Silva | DCT-4 |
+| Ivo Antônio Ázara de Oliveira | DCT-3 |
+| José Lafaiete Palles Ramos Junior | DCT-4 |
+| Noemi Alice Oliveira Bonina Costa | DCT-3 |
+| Raquel Ferreira da Costa Corrêa | DCT-4 |
 
 **Art. 2º** Aplica-se o nível de bolsa aprovado na seleção do Edital 2/2022, conforme quadro acima, para a bolsista Alessandra Sbano da Silva, tendo em vista o encerramento de matrícula em virtude de conclusão de curso do Programa de Pós-Graduação em Biotecnologia, ministrado pelo Inmetro.
 

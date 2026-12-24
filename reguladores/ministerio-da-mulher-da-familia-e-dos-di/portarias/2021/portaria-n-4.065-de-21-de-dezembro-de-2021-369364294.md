@@ -25,4 +25,8 @@ DAMARES REGINA ALVES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REQUERENTE</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO SEI/MMFDH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E.R.G.</p></td>      <td rowspan="1" colspan="1"><p> 00135.220502/2021-62 </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F.M.S.</p></td>      <td rowspan="1" colspan="1"><p> 00135.206123/2020-89 </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>S.O.C.</p></td>      <td rowspan="1" colspan="1"><p> 00135.226790/2021-69 </p></td>     </tr>    </tbody>   </table>
+| REQUERENTE | PROCESSO SEI/MMFDH |
+| --- | --- |
+| E.R.G. | 00135.220502/2021-62 |
+| F.M.S. | 00135.206123/2020-89 |
+| S.O.C. | 00135.226790/2021-69 |

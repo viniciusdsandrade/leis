@@ -31,4 +31,9 @@ Wilson Diniz Wellisch
 
 ANEXO I RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>AVEIRO</p></td>      <td rowspan="1" colspan="1"><p>41 (quarenta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R08148</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>BAGRE</p></td>      <td rowspan="1" colspan="1"><p>42 (quarenta e dois)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R08149</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>GURUPÁ</p></td>      <td rowspan="1" colspan="1"><p>40 (quarenta)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R08130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>MUANÁ</p></td>      <td rowspan="1" colspan="1"><p>41 (quarenta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R08107</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| PA | AVEIRO | 41 (quarenta e um) | Primário | SEQ-R08148 |
+| PA | BAGRE | 42 (quarenta e dois) | Primário | SEQ-R08149 |
+| PA | GURUPÁ | 40 (quarenta) | Primário | SEQ-R08130 |
+| PA | MUANÁ | 41 (quarenta e um) | Primário | SEQ-R08107 |

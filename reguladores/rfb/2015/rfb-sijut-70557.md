@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70557/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70557/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70557"
-sha256_texto: "4c3715ac07c2628290220987da574c66d166f7c27fb3daeb3574157daa3b22ed"
+sha256_texto: "f52783148e964ba5f7b4c20a19158d534cf3963b2f33d4045e7c55d4381d09c5"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 17, de 21 de dezembro de 2015
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso da compe
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>Nome</p>  			</td>  			<td>  				<p>e-Processo</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>056.475.199-54</p>  			</td>  			<td>  				<p>Rafael  				Assis da Silva</p>  			</td>  			<td>  				<p>12719.720960/2015-77</p>  			</td>  		</tr>  	</table>
+| CPF | Nome | e-Processo |
+| --- | --- | --- |
+| 056.475.199-54 | Rafael Assis da Silva | 12719.720960/2015-77 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

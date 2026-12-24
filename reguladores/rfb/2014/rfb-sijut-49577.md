@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49577/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49577/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49577"
-sha256_texto: "d06c5f3c32a457070a39dff4db371b21e005d5faf1597ea950bf52162aee16b9"
+sha256_texto: "a17c5276c483a7dc7312fcced3382d39be0bb9c44210c0cf25050e000a320563"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 22, de 30 de janeiro de 2014
@@ -25,6 +25,8 @@ DANIEL DE SOUZA TRIGUEIRO, Chefe Substituto da Seção de Programação, Avalia�
 
 1\. Autorizar o fornecimento de 11.088(onze nil e oitenta e oito) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa JAGUAR TRADING COMPANY IMPORTAÇÃO E EXPORTAÇÃO LTDA., CNPJ nº 08.836.136/0001-48, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/066, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidade </p>    </td>   </tr>   <tr>    <td>    <p>BLENDED SCOTCH WHISKY </p>    </td>    <td>    <p>Caixas de 12 garrafas de    1.000 ml </p>    </td>    <td>    <p>11.088 </p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| BLENDED SCOTCH WHISKY | Caixas de 12 garrafas de 1.000 ml | 11.088 |
 
 DANIEL DE SOUZA TRIGUEIRO

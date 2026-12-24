@@ -43,4 +43,7 @@ SERGIO YOSHIMASA OKANE
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO CIB/BA</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE CADASTROS DE DVMO/ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 266/2021</p><p></p></td>      <td rowspan="1" colspan="1"><p>SALVADOR/BA</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO DE IMUNOGENÉTICA DE TRANSPLANTES DE ÓRGÃOS DO HOSPITAL UNIVERSITÁRIO PROFESSOR EDGARD</p><p>SANTOS CNES: 0003816</p></td>      <td rowspan="1" colspan="1"><p>924</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SALVADOR/BA</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO DE IMUNOGENÉTICA E TRANSPLANTES DO GRUPO DE APOIO A CRIANÇA COM CÂNCER BAHIA CNES 3966445</p></td>      <td rowspan="1" colspan="1"><p>8.320</p></td>     </tr>    </tbody>   </table>
+| RESOLUÇÃO CIB/BA | MUNICÍPIO/UF | GESTÃO | LABORATÓRIO | NÚMERO DE CADASTROS DE DVMO/ANO |
+| --- | --- | --- | --- | --- |
+| Nº 266/2021 | SALVADOR/BA | ESTADUAL | LABORATÓRIO DE IMUNOGENÉTICA DE TRANSPLANTES DE ÓRGÃOS DO HOSPITAL UNIVERSITÁRIO PROFESSOR EDGARD<br>SANTOS CNES: 0003816 | 924 |
+|  | SALVADOR/BA | ESTADUAL | LABORATÓRIO DE IMUNOGENÉTICA E TRANSPLANTES DO GRUPO DE APOIO A CRIANÇA COM CÂNCER BAHIA CNES 3966445 | 8.320 |

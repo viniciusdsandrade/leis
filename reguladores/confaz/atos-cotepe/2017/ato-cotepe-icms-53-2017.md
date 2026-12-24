@@ -27,7 +27,9 @@ Altera o Anexo Único do Ato COTEPE/ICMS 13/13, que relaciona as empresas presta
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ – Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>137</p> </td> <td> <p>BMBB - SERVIÇOS DE COMUNICAÇÃO LTDA</p> </td> <td> <p>09.580.731/0001-28</p> </td> <td> <p>Chapecó - SC</p> </td> <td> <p>SC, RS  </p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ – Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 137 | BMBB - SERVIÇOS DE COMUNICAÇÃO LTDA | 09.580.731/0001-28 | Chapecó - SC | SC, RS |
 
 ”.
 

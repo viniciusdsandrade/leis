@@ -29,10 +29,14 @@ Cláusula primeira O item 54 do Anexo Único do Protocolo ICMS 196/09 , de 11 de
 
 ANEXO ÚNICO
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO DAS MERCADORIAS     </p>    </td>   </tr><tr><td>     <p>      "54     </p>     <p>             </p><p></p>         </td>    <td>     <p>      7308.40.00      <br>      7308.90             </p><p></p>               </td>    <td>     <p>      Material para andaimes, para armações    (cofragens) e para escoramentos, (inclusive armações prontas, para estruturas    de concreto armado ou argamassa armada), eletrocalhas e perfilados de ferro    fundido, ferro ou aço, próprios para construção, exceto treliças de aço"     </p>    </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO DAS MERCADORIAS |
+| --- | --- | --- |
+| "54 | 7308.40.00<br>7308.90 | Material para andaimes, para armações (cofragens) e para escoramentos, (inclusive armações prontas, para estruturas de concreto armado ou argamassa armada), eletrocalhas e perfilados de ferro fundido, ferro ou aço, próprios para construção, exceto treliças de aço" |
 
 **Cláusula segunda** Fica acrescentado o item 54.1ao Anexo Único do Protocolo ICMS 196 /09, de 11 de dezembro de 2009:
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO DAS MERCADORIAS     </p>    </td>   </tr><tr><td>     <p>      "54.1     </p>    </td>    <td>     <p>      7308.40.00     </p>    </td>    <td>     <p>      Treliças de aço"     </p>    </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO DAS MERCADORIAS |
+| --- | --- | --- |
+| "54.1 | 7308.40.00 | Treliças de aço" |
 
 **Cláusula terceira** Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir da data prevista em Decreto do Poder Executivo.

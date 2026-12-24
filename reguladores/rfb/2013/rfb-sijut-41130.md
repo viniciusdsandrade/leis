@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41130/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41130/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41130"
-sha256_texto: "d2dc6ad82faecf950a4b72abb2ff078881eefb3b53b6afc084b4271d30d7d320"
+sha256_texto: "ac0cd4f1db7789d41d281d72c6e6dfdaa120e35399dbaf377b041690a8c33c19"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 129, de 15 de abril de 2013
@@ -25,7 +25,19 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações posteriores. nos exatos termos da Portaria nº 430, de 17 de julho de 2012, do Ministério das Minas e Energia, publicada no D.O.U de 19 de julho de 2012.
 
-<table>   <tr>    <td>    <p>EMPRESA:    GEONERGY SOLUÇOES DE SISTEMAS DE ENERGIA LTDA</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ :    09.014.782/0001-92</p>    </td>   </tr>   <tr>    <td>    <p>CEI:    70.009.30768/72</p>    </td>   </tr>   <tr>    <td>    <p>NOME DO    PROJETO: Projeto de Transmissão de Energia Elétrica, aprovado pela Portaria    MME Nº 430, de 17 de julho de 2012, de titularidade da empresa CAIUÁ    TRANSMISSORA DE ENERGIA S.A., CNPJ 14.832.534/0001-99, no qual está incluído    a instalação da subestação Santa Quitéria, 230/138-13,8 kv, habilitada ao    REIDI pelo Ato Declaratório Executivo do Serviço de Orientação e Análise    Tributária (SEORT) da Delegacia da Receita Federal do Brasil em Curitiba nº    301, de 12 de novembro de 2012, publicado no DOU de 14 de novembro de 2012.</p>    </td>   </tr>   <tr>    <td>    <p>ATO    AUTORIZATIVO: Decreto de 16 de abril de 2012 e Contrato de Concessão ANELL nº    007/2012, de 10 de maio de 2012.</p>    </td>   </tr>   <tr>    <td>    <p>PRAZO    ESTIMADO DE EXECUÇÃO: até 01/2014</p>    </td>   </tr>   <tr>    <td>    <p>SETOR DE    INFRAESTRUTURA: Energia Elétrica.</p>    </td>   </tr>  </table>
+EMPRESA: GEONERGY SOLUÇOES DE SISTEMAS DE ENERGIA LTDA
+
+CNPJ : 09.014.782/0001-92
+
+CEI: 70.009.30768/72
+
+NOME DO PROJETO: Projeto de Transmissão de Energia Elétrica, aprovado pela Portaria MME Nº 430, de 17 de julho de 2012, de titularidade da empresa CAIUÁ TRANSMISSORA DE ENERGIA S.A., CNPJ 14.832.534/0001-99, no qual está incluído a instalação da subestação Santa Quitéria, 230/138-13,8 kv, habilitada ao REIDI pelo Ato Declaratório Executivo do Serviço de Orientação e Análise Tributária (SEORT) da Delegacia da Receita Federal do Brasil em Curitiba nº 301, de 12 de novembro de 2012, publicado no DOU de 14 de novembro de 2012.
+
+ATO AUTORIZATIVO: Decreto de 16 de abril de 2012 e Contrato de Concessão ANELL nº 007/2012, de 10 de maio de 2012.
+
+PRAZO ESTIMADO DE EXECUÇÃO: até 01/2014
+
+SETOR DE INFRAESTRUTURA: Energia Elétrica.
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

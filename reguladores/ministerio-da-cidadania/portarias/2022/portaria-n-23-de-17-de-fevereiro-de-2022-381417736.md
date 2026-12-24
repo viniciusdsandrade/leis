@@ -89,48 +89,352 @@ MARIA YVELÔNIA DOS SANTOS ARAÚJO BARBOSA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Kit CRAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Computador</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Notebook</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Tablet</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Roteador Wi-Fi</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Impressora</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Smartphone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Projetor Multimídia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Tela de Projeção</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Televisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Aparelho de Som</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Microfone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Geladeira</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Fogão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Forno Microondas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Poltrona de Amamentação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Cadeira Veicular Infantil</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Brinquedoteca sem acessibilidade</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total estimado</p></td>      <td rowspan="1" colspan="2"><p>R$ 55.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Kit CRAS</td></tr>
+<tr><td>Nº</td><td>Item</td><td>Quantidade</td></tr>
+<tr><td>1</td><td>Computador</td><td>2</td></tr>
+<tr><td>2</td><td>Notebook</td><td>2</td></tr>
+<tr><td>3</td><td>Tablet</td><td>2</td></tr>
+<tr><td>4</td><td>Roteador Wi-Fi</td><td>1</td></tr>
+<tr><td>5</td><td>Impressora</td><td>1</td></tr>
+<tr><td>6</td><td>Smartphone</td><td>2</td></tr>
+<tr><td>7</td><td>Projetor Multimídia</td><td>1</td></tr>
+<tr><td>8</td><td>Tela de Projeção</td><td>1</td></tr>
+<tr><td>9</td><td>Televisão</td><td>1</td></tr>
+<tr><td>10</td><td>Aparelho de Som</td><td>1</td></tr>
+<tr><td>11</td><td>Microfone</td><td>2</td></tr>
+<tr><td>12</td><td>Geladeira</td><td>1</td></tr>
+<tr><td>13</td><td>Fogão</td><td>1</td></tr>
+<tr><td>14</td><td>Forno Microondas</td><td>1</td></tr>
+<tr><td>15</td><td>Poltrona de Amamentação</td><td>1</td></tr>
+<tr><td>16</td><td>Cadeira Veicular Infantil</td><td>1</td></tr>
+<tr><td>17</td><td>Brinquedoteca sem acessibilidade</td><td>1</td></tr>
+<tr><td>Total</td><td colspan="2">22</td></tr>
+<tr><td>Valor total estimado</td><td colspan="2">R$ 55.000,00</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Kit Centro Convivência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Computador</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Notebook</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Tablet</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Roteador Wi-Fi</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Impressora</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Smartphone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Projetor Multimídia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Tela de Projeção</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Televisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Aparelho de Som</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Microfone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Geladeira</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Fogão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Forno Microondas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Poltrona de Amamentação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Cadeira Veicular Infantil</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Brinquedoteca sem acessibilidade</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total estimado</p></td>      <td rowspan="1" colspan="2"><p>R$ 55.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Kit Centro Convivência</td></tr>
+<tr><td>Nº</td><td>Item</td><td>Quantidade</td></tr>
+<tr><td>1</td><td>Computador</td><td>2</td></tr>
+<tr><td>2</td><td>Notebook</td><td>2</td></tr>
+<tr><td>3</td><td>Tablet</td><td>2</td></tr>
+<tr><td>4</td><td>Roteador Wi-Fi</td><td>1</td></tr>
+<tr><td>5</td><td>Impressora</td><td>1</td></tr>
+<tr><td>6</td><td>Smartphone</td><td>2</td></tr>
+<tr><td>7</td><td>Projetor Multimídia</td><td>1</td></tr>
+<tr><td>8</td><td>Tela de Projeção</td><td>1</td></tr>
+<tr><td>9</td><td>Televisão</td><td>1</td></tr>
+<tr><td>10</td><td>Aparelho de Som</td><td>1</td></tr>
+<tr><td>11</td><td>Microfone</td><td>2</td></tr>
+<tr><td>12</td><td>Geladeira</td><td>1</td></tr>
+<tr><td>13</td><td>Fogão</td><td>1</td></tr>
+<tr><td>14</td><td>Forno Microondas</td><td>1</td></tr>
+<tr><td>15</td><td>Poltrona de Amamentação</td><td>1</td></tr>
+<tr><td>16</td><td>Cadeira Veicular Infantil</td><td>1</td></tr>
+<tr><td>17</td><td>Brinquedoteca sem acessibilidade</td><td>1</td></tr>
+<tr><td>Total</td><td colspan="2">22</td></tr>
+<tr><td>Valor total estimado</td><td colspan="2">R$ 55.000,00</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Kit CREAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Computador</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Notebook</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Tablet</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Roteador Wi-Fi</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Impressora</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Smartphone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Projetor Multimídia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Tela de Projeção</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Televisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Aparelho de Som</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Microfone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Geladeira</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Fogão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Forno Microondas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Poltrona de amamentação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Cadeira Veicular Infantil</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Brinquedoteca sem acessibilidade</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total estimado</p></td>      <td rowspan="1" colspan="2"><p>R$ 55.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Kit CREAS</td></tr>
+<tr><td>Nº</td><td>Item</td><td>Quantidade</td></tr>
+<tr><td>1</td><td>Computador</td><td>2</td></tr>
+<tr><td>2</td><td>Notebook</td><td>2</td></tr>
+<tr><td>3</td><td>Tablet</td><td>2</td></tr>
+<tr><td>4</td><td>Roteador Wi-Fi</td><td>1</td></tr>
+<tr><td>5</td><td>Impressora</td><td>1</td></tr>
+<tr><td>6</td><td>Smartphone</td><td>2</td></tr>
+<tr><td>7</td><td>Projetor Multimídia</td><td>1</td></tr>
+<tr><td>8</td><td>Tela de Projeção</td><td>1</td></tr>
+<tr><td>9</td><td>Televisão</td><td>1</td></tr>
+<tr><td>10</td><td>Aparelho de Som</td><td>1</td></tr>
+<tr><td>11</td><td>Microfone</td><td>2</td></tr>
+<tr><td>12</td><td>Geladeira</td><td>1</td></tr>
+<tr><td>13</td><td>Fogão</td><td>1</td></tr>
+<tr><td>14</td><td>Forno Microondas</td><td>1</td></tr>
+<tr><td>15</td><td>Poltrona de amamentação</td><td>1</td></tr>
+<tr><td>16</td><td>Cadeira Veicular Infantil</td><td>1</td></tr>
+<tr><td>17</td><td>Brinquedoteca sem acessibilidade</td><td>1</td></tr>
+<tr><td>Total</td><td colspan="2">22</td></tr>
+<tr><td>Valor total estimado</td><td colspan="2">R$ 55.000,00</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Kit Centro-Dia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Equipamento</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Computador</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Notebook</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Tablet</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Roteador Wi-Fi</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Impressora</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Smartphone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Projetor Multimídia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Tela de Projeção</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Televisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Aparelho de Som</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Microfone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Geladeira</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Fogão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Forno Microondas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Poltrona de amamentação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Cadeira Veicular Infantil</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Cama</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Colchão</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Cadeira de rodas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Cadeira de banho</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total estimado</p></td>      <td rowspan="1" colspan="2"><p>R$ 50.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Kit Centro-Dia</td></tr>
+<tr><td>Nº</td><td>Equipamento</td><td>Quantidade</td></tr>
+<tr><td>1</td><td>Computador</td><td>2</td></tr>
+<tr><td>2</td><td>Notebook</td><td>2</td></tr>
+<tr><td>3</td><td>Tablet</td><td>2</td></tr>
+<tr><td>4</td><td>Roteador Wi-Fi</td><td>1</td></tr>
+<tr><td>5</td><td>Impressora</td><td>1</td></tr>
+<tr><td>6</td><td>Smartphone</td><td>2</td></tr>
+<tr><td>7</td><td>Projetor Multimídia</td><td>1</td></tr>
+<tr><td>8</td><td>Tela de Projeção</td><td>1</td></tr>
+<tr><td>9</td><td>Televisão</td><td>1</td></tr>
+<tr><td>10</td><td>Aparelho de Som</td><td>1</td></tr>
+<tr><td>11</td><td>Microfone</td><td>2</td></tr>
+<tr><td>12</td><td>Geladeira</td><td>1</td></tr>
+<tr><td>13</td><td>Fogão</td><td>1</td></tr>
+<tr><td>14</td><td>Forno Microondas</td><td>1</td></tr>
+<tr><td>15</td><td>Poltrona de amamentação</td><td>1</td></tr>
+<tr><td>16</td><td>Cadeira Veicular Infantil</td><td>1</td></tr>
+<tr><td>17</td><td>Cama</td><td>4</td></tr>
+<tr><td>18</td><td>Colchão</td><td>4</td></tr>
+<tr><td>19</td><td>Cadeira de rodas</td><td>1</td></tr>
+<tr><td>20</td><td>Cadeira de banho</td><td>1</td></tr>
+<tr><td>Total</td><td colspan="2">31</td></tr>
+<tr><td>Valor total estimado</td><td colspan="2">R$ 50.000,00</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Kit Centro Pop Rua</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Equipamento</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Computador</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Notebook</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Tablet</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Roteador Wi-Fi</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Impressora</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Smartphone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Projetor Multimídia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Tela de Projeção</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Televisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Aparelho de Som</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Microfone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Geladeira</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Fogão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Forno Microondas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Poltrona de amamentação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Cadeira Veicular Infantil</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Máquina de lavar roupa (lava e seca)</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Armário</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total estimado</p></td>      <td rowspan="1" colspan="2"><p>R$ 60.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Kit Centro Pop Rua</td></tr>
+<tr><td>Nº</td><td>Equipamento</td><td>Quantidade</td></tr>
+<tr><td>1</td><td>Computador</td><td>2</td></tr>
+<tr><td>2</td><td>Notebook</td><td>2</td></tr>
+<tr><td>3</td><td>Tablet</td><td>2</td></tr>
+<tr><td>4</td><td>Roteador Wi-Fi</td><td>1</td></tr>
+<tr><td>5</td><td>Impressora</td><td>1</td></tr>
+<tr><td>6</td><td>Smartphone</td><td>2</td></tr>
+<tr><td>7</td><td>Projetor Multimídia</td><td>1</td></tr>
+<tr><td>8</td><td>Tela de Projeção</td><td>1</td></tr>
+<tr><td>9</td><td>Televisão</td><td>1</td></tr>
+<tr><td>10</td><td>Aparelho de Som</td><td>1</td></tr>
+<tr><td>11</td><td>Microfone</td><td>2</td></tr>
+<tr><td>12</td><td>Geladeira</td><td>1</td></tr>
+<tr><td>13</td><td>Fogão</td><td>1</td></tr>
+<tr><td>14</td><td>Forno Microondas</td><td>1</td></tr>
+<tr><td>15</td><td>Poltrona de amamentação</td><td>1</td></tr>
+<tr><td>16</td><td>Cadeira Veicular Infantil</td><td>1</td></tr>
+<tr><td>17</td><td>Máquina de lavar roupa (lava e seca)</td><td>3</td></tr>
+<tr><td>18</td><td>Armário</td><td>1</td></tr>
+<tr><td>Total</td><td colspan="2">25</td></tr>
+<tr><td>Valor total estimado</td><td colspan="2">R$ 60.000,00</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Kit Família Acolhedora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Equipamento</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Computador</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Notebook</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Tablet</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Roteador Wi-Fi</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Impressora</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Smartphone</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Projetor Multimídia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Tela de Projeção</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Televisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Aparelho de Som</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Microfone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Geladeira</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Fogão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Forno Microondas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Poltrona de amamentação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Cadeira Veicular Infantil</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total estimado</p></td>      <td rowspan="1" colspan="2"><p>R$ 50.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Kit Família Acolhedora</td></tr>
+<tr><td>Nº</td><td>Equipamento</td><td>Quantidade</td></tr>
+<tr><td>1</td><td>Computador</td><td>2</td></tr>
+<tr><td>2</td><td>Notebook</td><td>2</td></tr>
+<tr><td>3</td><td>Tablet</td><td>3</td></tr>
+<tr><td>4</td><td>Roteador Wi-Fi</td><td>1</td></tr>
+<tr><td>5</td><td>Impressora</td><td>1</td></tr>
+<tr><td>6</td><td>Smartphone</td><td>3</td></tr>
+<tr><td>7</td><td>Projetor Multimídia</td><td>1</td></tr>
+<tr><td>8</td><td>Tela de Projeção</td><td>1</td></tr>
+<tr><td>9</td><td>Televisão</td><td>1</td></tr>
+<tr><td>10</td><td>Aparelho de Som</td><td>1</td></tr>
+<tr><td>11</td><td>Microfone</td><td>2</td></tr>
+<tr><td>12</td><td>Geladeira</td><td>1</td></tr>
+<tr><td>13</td><td>Fogão</td><td>1</td></tr>
+<tr><td>14</td><td>Forno Microondas</td><td>1</td></tr>
+<tr><td>15</td><td>Poltrona de amamentação</td><td>1</td></tr>
+<tr><td>16</td><td>Cadeira Veicular Infantil</td><td>1</td></tr>
+<tr><td>Total</td><td colspan="2">23</td></tr>
+<tr><td>Valor total estimado</td><td colspan="2">R$ 50.000,00</td></tr>
+</table>
 
 ## ANEXO VII
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Kit Abrigo Criança e Adolescente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Equipamento</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Computador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Notebook</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Tablet</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Roteador Wi-Fi</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Impressora</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Projetor Multimídia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Tela de Projeção</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Televisão</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Aparelho de Som</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Microfone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Geladeira</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Freezer</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Fogão Industrial</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Forno Microondas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Máquina de lavar roupa (lava e seca)</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Armário</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Cama</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Colchão</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Poltrona de amamentação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Cadeira Veicular Infantil</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>104</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total estimado</p></td>      <td rowspan="1" colspan="2"><p>R$ 120.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Kit Abrigo Criança e Adolescente</td></tr>
+<tr><td>Nº</td><td>Equipamento</td><td>Quantidade</td></tr>
+<tr><td>1</td><td>Computador</td><td>1</td></tr>
+<tr><td>2</td><td>Notebook</td><td>5</td></tr>
+<tr><td>3</td><td>Tablet</td><td>20</td></tr>
+<tr><td>4</td><td>Roteador Wi-Fi</td><td>1</td></tr>
+<tr><td>5</td><td>Impressora</td><td>1</td></tr>
+<tr><td>6</td><td>Projetor Multimídia</td><td>1</td></tr>
+<tr><td>7</td><td>Tela de Projeção</td><td>1</td></tr>
+<tr><td>8</td><td>Televisão</td><td>3</td></tr>
+<tr><td>9</td><td>Aparelho de Som</td><td>1</td></tr>
+<tr><td>10</td><td>Microfone</td><td>2</td></tr>
+<tr><td>11</td><td>Geladeira</td><td>1</td></tr>
+<tr><td>12</td><td>Freezer</td><td>1</td></tr>
+<tr><td>13</td><td>Fogão Industrial</td><td>1</td></tr>
+<tr><td>14</td><td>Forno Microondas</td><td>1</td></tr>
+<tr><td>15</td><td>Máquina de lavar roupa (lava e seca)</td><td>2</td></tr>
+<tr><td>16</td><td>Armário</td><td>20</td></tr>
+<tr><td>17</td><td>Cama</td><td>20</td></tr>
+<tr><td>18</td><td>Colchão</td><td>20</td></tr>
+<tr><td>19</td><td>Poltrona de amamentação</td><td>1</td></tr>
+<tr><td>20</td><td>Cadeira Veicular Infantil</td><td>1</td></tr>
+<tr><td>Total</td><td colspan="2">104</td></tr>
+<tr><td>Valor total estimado</td><td colspan="2">R$ 120.000,00</td></tr>
+</table>
 
 ## ANEXO VIII
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Kit Casa-Lar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Equipamento</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Computador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Notebook</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Tablet</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Roteador Wi-Fi</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Impressora</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Projetor Multimídia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Tela de Projeção</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Televisão</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Aparelho de Som</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Microfone</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Geladeira</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Freezer</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Fogão Industrial</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Forno Microondas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Máquina de lavar roupa (lava e seca)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Armário</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Cama</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Colchão</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Poltrona de amamentação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Cadeira Veicular Infantil</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total estimado</p></td>      <td rowspan="1" colspan="2"><p>R$ 80.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Kit Casa-Lar</td></tr>
+<tr><td>Nº</td><td>Equipamento</td><td>Quantidade</td></tr>
+<tr><td>1</td><td>Computador</td><td>1</td></tr>
+<tr><td>2</td><td>Notebook</td><td>3</td></tr>
+<tr><td>3</td><td>Tablet</td><td>10</td></tr>
+<tr><td>4</td><td>Roteador Wi-Fi</td><td>1</td></tr>
+<tr><td>5</td><td>Impressora</td><td>1</td></tr>
+<tr><td>6</td><td>Projetor Multimídia</td><td>1</td></tr>
+<tr><td>7</td><td>Tela de Projeção</td><td>1</td></tr>
+<tr><td>8</td><td>Televisão</td><td>2</td></tr>
+<tr><td>9</td><td>Aparelho de Som</td><td>1</td></tr>
+<tr><td>10</td><td>Microfone</td><td>1</td></tr>
+<tr><td>11</td><td>Geladeira</td><td>1</td></tr>
+<tr><td>12</td><td>Freezer</td><td>1</td></tr>
+<tr><td>13</td><td>Fogão Industrial</td><td>1</td></tr>
+<tr><td>14</td><td>Forno Microondas</td><td>1</td></tr>
+<tr><td>15</td><td>Máquina de lavar roupa (lava e seca)</td><td>1</td></tr>
+<tr><td>16</td><td>Armário</td><td>10</td></tr>
+<tr><td>17</td><td>Cama</td><td>10</td></tr>
+<tr><td>18</td><td>Colchão</td><td>10</td></tr>
+<tr><td>19</td><td>Poltrona de amamentação</td><td>1</td></tr>
+<tr><td>20</td><td>Cadeira Veicular Infantil</td><td>1</td></tr>
+<tr><td>Total</td><td colspan="2">59</td></tr>
+<tr><td>Valor total estimado</td><td colspan="2">R$ 80.000,00</td></tr>
+</table>
 
 ## ANEXO IX
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Kit Abrigo Idoso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Equipamento</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Computador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Notebook</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Roteador Wi-Fi</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Impressora</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Projetor Multimídia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Tela de Projeção</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Televisão</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Aparelho de Som</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Microfone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Geladeira</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Freezer</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Fogão Industrial</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Forno Microondas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Máquina de lavar roupa (lava e seca)</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Armário</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Cama</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Cama Reclinável com Proteção Lateral</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Colchão</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Colchão Pneumático</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Motor para Colchão Pneumático</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Andador para Adultos e Idosos sem assento</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Andador para Adultos e Idosos com Assento</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Cadeira de Rodas</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Cadeira de Banho</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>196</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total estimado</p></td>      <td rowspan="1" colspan="2"><p>R$ 175.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Kit Abrigo Idoso</td></tr>
+<tr><td>Nº</td><td>Equipamento</td><td>Quantidade</td></tr>
+<tr><td>1</td><td>Computador</td><td>1</td></tr>
+<tr><td>2</td><td>Notebook</td><td>2</td></tr>
+<tr><td>3</td><td>Roteador Wi-Fi</td><td>1</td></tr>
+<tr><td>4</td><td>Impressora</td><td>1</td></tr>
+<tr><td>5</td><td>Projetor Multimídia</td><td>1</td></tr>
+<tr><td>6</td><td>Tela de Projeção</td><td>1</td></tr>
+<tr><td>7</td><td>Televisão</td><td>4</td></tr>
+<tr><td>8</td><td>Aparelho de Som</td><td>1</td></tr>
+<tr><td>9</td><td>Microfone</td><td>2</td></tr>
+<tr><td>10</td><td>Geladeira</td><td>1</td></tr>
+<tr><td>11</td><td>Freezer</td><td>1</td></tr>
+<tr><td>12</td><td>Fogão Industrial</td><td>1</td></tr>
+<tr><td>13</td><td>Forno Microondas</td><td>1</td></tr>
+<tr><td>14</td><td>Máquina de lavar roupa (lava e seca)</td><td>3</td></tr>
+<tr><td>15</td><td>Armário</td><td>30</td></tr>
+<tr><td>16</td><td>Cama</td><td>30</td></tr>
+<tr><td>17</td><td>Cama Reclinável com Proteção Lateral</td><td>15</td></tr>
+<tr><td>18</td><td>Colchão</td><td>45</td></tr>
+<tr><td>19</td><td>Colchão Pneumático</td><td>15</td></tr>
+<tr><td>20</td><td>Motor para Colchão Pneumático</td><td>15</td></tr>
+<tr><td>21</td><td>Andador para Adultos e Idosos sem assento</td><td>5</td></tr>
+<tr><td>22</td><td>Andador para Adultos e Idosos com Assento</td><td>5</td></tr>
+<tr><td>23</td><td>Cadeira de Rodas</td><td>10</td></tr>
+<tr><td>24</td><td>Cadeira de Banho</td><td>5</td></tr>
+<tr><td>Total</td><td colspan="2">196</td></tr>
+<tr><td>Valor total estimado</td><td colspan="2">R$ 175.000,00</td></tr>
+</table>
 
 ## ANEXO X
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Kit Abrigo Adulto e Família Pop Rua</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Equipamento</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Computador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Notebook</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Roteador Wi-Fi</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Impressora</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Projetor Multimídia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Tela de Projeção</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Televisão</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Aparelho de Som</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Microfone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Geladeira</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Freezer</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Fogão Industrial</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Forno Microondas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Máquina de lavar roupa (lava e seca)</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Armário</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Cama</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Colchão</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Poltrona de amamentação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Cadeira Veicular Infantil</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>173</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total estimado</p></td>      <td rowspan="1" colspan="2"><p>R$ 115.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Kit Abrigo Adulto e Família Pop Rua</td></tr>
+<tr><td>Nº</td><td>Equipamento</td><td>Quantidade</td></tr>
+<tr><td>1</td><td>Computador</td><td>1</td></tr>
+<tr><td>2</td><td>Notebook</td><td>2</td></tr>
+<tr><td>3</td><td>Roteador Wi-Fi</td><td>1</td></tr>
+<tr><td>4</td><td>Impressora</td><td>1</td></tr>
+<tr><td>5</td><td>Projetor Multimídia</td><td>1</td></tr>
+<tr><td>6</td><td>Tela de Projeção</td><td>1</td></tr>
+<tr><td>7</td><td>Televisão</td><td>4</td></tr>
+<tr><td>8</td><td>Aparelho de Som</td><td>1</td></tr>
+<tr><td>9</td><td>Microfone</td><td>2</td></tr>
+<tr><td>10</td><td>Geladeira</td><td>1</td></tr>
+<tr><td>11</td><td>Freezer</td><td>1</td></tr>
+<tr><td>12</td><td>Fogão Industrial</td><td>1</td></tr>
+<tr><td>13</td><td>Forno Microondas</td><td>1</td></tr>
+<tr><td>14</td><td>Máquina de lavar roupa (lava e seca)</td><td>3</td></tr>
+<tr><td>15</td><td>Armário</td><td>50</td></tr>
+<tr><td>16</td><td>Cama</td><td>50</td></tr>
+<tr><td>17</td><td>Colchão</td><td>50</td></tr>
+<tr><td>18</td><td>Poltrona de amamentação</td><td>1</td></tr>
+<tr><td>19</td><td>Cadeira Veicular Infantil</td><td>1</td></tr>
+<tr><td>Total</td><td colspan="2">173</td></tr>
+<tr><td>Valor total estimado</td><td colspan="2">R$ 115.000,00</td></tr>
+</table>
 
 ## ANEXO XI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Kit Abrigo Mulher Vítima Violência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Equipamento</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Computador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Notebook</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Tablet</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Roteador Wi-Fi</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Impressora</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Projetor Multimídia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Tela de Projeção</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Televisão</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Aparelho de Som</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Microfone</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Geladeira</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Freezer</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Fogão Industrial</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Forno Microondas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Máquina de lavar roupa (lava e seca)</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Armário</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Cama</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Colchão</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Poltrona de amamentação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Cadeira Veicular Infantil</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total estimado</p></td>      <td rowspan="1" colspan="2"><p>95.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Kit Abrigo Mulher Vítima Violência</td></tr>
+<tr><td>Nº</td><td>Equipamento</td><td>Quantidade</td></tr>
+<tr><td>1</td><td>Computador</td><td>1</td></tr>
+<tr><td>2</td><td>Notebook</td><td>3</td></tr>
+<tr><td>3</td><td>Tablet</td><td>10</td></tr>
+<tr><td>4</td><td>Roteador Wi-Fi</td><td>1</td></tr>
+<tr><td>5</td><td>Impressora</td><td>1</td></tr>
+<tr><td>6</td><td>Projetor Multimídia</td><td>1</td></tr>
+<tr><td>7</td><td>Tela de Projeção</td><td>1</td></tr>
+<tr><td>8</td><td>Televisão</td><td>3</td></tr>
+<tr><td>9</td><td>Aparelho de Som</td><td>1</td></tr>
+<tr><td>10</td><td>Microfone</td><td>2</td></tr>
+<tr><td>11</td><td>Geladeira</td><td>1</td></tr>
+<tr><td>12</td><td>Freezer</td><td>1</td></tr>
+<tr><td>13</td><td>Fogão Industrial</td><td>1</td></tr>
+<tr><td>14</td><td>Forno Microondas</td><td>1</td></tr>
+<tr><td>15</td><td>Máquina de lavar roupa (lava e seca)</td><td>2</td></tr>
+<tr><td>16</td><td>Armário</td><td>20</td></tr>
+<tr><td>17</td><td>Cama</td><td>20</td></tr>
+<tr><td>18</td><td>Colchão</td><td>20</td></tr>
+<tr><td>19</td><td>Poltrona de amamentação</td><td>1</td></tr>
+<tr><td>20</td><td>Cadeira Veicular Infantil</td><td>1</td></tr>
+<tr><td>Total</td><td colspan="2">92</td></tr>
+<tr><td>Valor total estimado</td><td colspan="2">95.000,00</td></tr>
+</table>
 
 ## ANEXO XII
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Kit Residência Inclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Equipamento</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Computador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Notebook</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Roteador Wi-Fi</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Impressora</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Projetor Multimídia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Tela de Projeção</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Televisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Aparelho de Som</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Microfone</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Geladeira</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Freezer</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Fogão Industrial</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Forno Microondas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Máquina de lavar roupa (lava e seca)</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Armário</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Cama</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Cama Reclinável com Proteção Lateral</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Colchão</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Colchão Pneumático</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Motor para Colchão Pneumático</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Andador para Adultos e Idosos sem assento</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Andador para Adultos e Idosos com Assento</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Cadeira de Rodas</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Cadeira de Banho</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>107</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total estimado</p></td>      <td rowspan="1" colspan="2"><p>R$ 115.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Kit Residência Inclusiva</td></tr>
+<tr><td>Nº</td><td>Equipamento</td><td>Quantidade</td></tr>
+<tr><td>1</td><td>Computador</td><td>1</td></tr>
+<tr><td>2</td><td>Notebook</td><td>2</td></tr>
+<tr><td>3</td><td>Roteador Wi-Fi</td><td>1</td></tr>
+<tr><td>4</td><td>Impressora</td><td>1</td></tr>
+<tr><td>5</td><td>Projetor Multimídia</td><td>1</td></tr>
+<tr><td>6</td><td>Tela de Projeção</td><td>1</td></tr>
+<tr><td>7</td><td>Televisão</td><td>1</td></tr>
+<tr><td>8</td><td>Aparelho de Som</td><td>1</td></tr>
+<tr><td>9</td><td>Microfone</td><td>1</td></tr>
+<tr><td>10</td><td>Geladeira</td><td>1</td></tr>
+<tr><td>11</td><td>Freezer</td><td>1</td></tr>
+<tr><td>12</td><td>Fogão Industrial</td><td>1</td></tr>
+<tr><td>13</td><td>Forno Microondas</td><td>1</td></tr>
+<tr><td>14</td><td>Máquina de lavar roupa (lava e seca)</td><td>3</td></tr>
+<tr><td>15</td><td>Armário</td><td>10</td></tr>
+<tr><td>16</td><td>Cama</td><td>10</td></tr>
+<tr><td>17</td><td>Cama Reclinável com Proteção Lateral</td><td>10</td></tr>
+<tr><td>18</td><td>Colchão</td><td>20</td></tr>
+<tr><td>19</td><td>Colchão Pneumático</td><td>10</td></tr>
+<tr><td>20</td><td>Motor para Colchão Pneumático</td><td>10</td></tr>
+<tr><td>21</td><td>Andador para Adultos e Idosos sem assento</td><td>5</td></tr>
+<tr><td>22</td><td>Andador para Adultos e Idosos com Assento</td><td>5</td></tr>
+<tr><td>23</td><td>Cadeira de Rodas</td><td>5</td></tr>
+<tr><td>24</td><td>Cadeira de Banho</td><td>5</td></tr>
+<tr><td>Total</td><td colspan="2">107</td></tr>
+<tr><td>Valor total estimado</td><td colspan="2">R$ 115.000,00</td></tr>
+</table>

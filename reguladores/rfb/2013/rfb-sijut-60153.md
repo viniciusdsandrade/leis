@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60153/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60153/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60153"
-sha256_texto: "ffade16e87eb67812b647547e86868cbc21fc81ddf52f7586c1cf5b86e780c42"
+sha256_texto: "08f9daa3b2a1f8a5492e583720ee3174ffcd966ec0c87f34b8a6d30b4c5b961d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cosit nº 33, de 5 de dezembro de 2013
@@ -31,6 +31,12 @@ DECLARA:
 
 Novembro/2013
 
-<table>  	<tr>  		<td>  			<p><strong>Código</strong></p>  		</td>  		<td>  			<p><strong>Moeda</strong></p>  		</td>  		<td>  			<p><strong>Cotação  			Compra R$</strong></p>  		</td>  		<td>  			<p><strong>Cotação  			Venda R$</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p>220</p>  		</td>  		<td>  			<p>Dólar  			dos Estados Unidos</p>  		</td>  		<td>  			<p>2,3243</p>  		</td>  		<td>  			<p>2,3249</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>978</p>  		</td>  		<td>  			<p>Euro</p>  		</td>  		<td>  			<p>3,1610</p>  		</td>  		<td>  			<p>3,1626</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>425</p>  		</td>  		<td>  			<p>Franco  			Suíço</p>  		</td>  		<td>  			<p>2,5708</p>  		</td>  		<td>  			<p>2,  			5718</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>470</p>  		</td>  		<td>  			<p>Iene  			Japonês</p>  		</td>  		<td>  			<p>0,02272</p>  		</td>  		<td>  			<p>0,02273</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>540</p>  		</td>  		<td>  			<p>Libra  			Esterlina</p>  		</td>  		<td>  			<p>3,7953</p>  		</td>  		<td>  			<p>3,7970</p>  		</td>  	</tr>  </table>
+| **Código** | **Moeda** | **Cotação Compra R$** | **Cotação Venda R$** |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,3243 | 2,3249 |
+| 978 | Euro | 3,1610 | 3,1626 |
+| 425 | Franco Suíço | 2,5708 | 2, 5718 |
+| 470 | Iene Japonês | 0,02272 | 0,02273 |
+| 540 | Libra Esterlina | 3,7953 | 3,7970 |
 
 CLÁUDIA LÚCIA PIMENTEL MARTINS DA SILVA

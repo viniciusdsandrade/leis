@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42512/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42512/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42512"
-sha256_texto: "2224c29f733f868093edfd194e6a73a1490e94db150f6a4dd8a5b7dac2f46d90"
+sha256_texto: "df0d1d9f0df0abb0d8fb9ab1639ed9ba059a94f89de12b23325d0c93fc56c332"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 9, de 29 de maio de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso da compe
 
 **Art. 1º** Incluir no Regime de Ajudantes de Despachante Aduaneiro, a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>079.018.469-92 </p>    </td>    <td>    <p>FELIPE NUNES ANGULSKI </p>    </td>    <td>    <p>12719.720402/2013-40 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 079.018.469-92 | FELIPE NUNES ANGULSKI | 12719.720402/2013-40 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

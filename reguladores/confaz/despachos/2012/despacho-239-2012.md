@@ -23,7 +23,19 @@ DATAREGIS - Identificação eletrônica de arquivos do eECFc
 
 **Nº 239 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ** ,no uso de suas atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho e em conformidade com o disposto no inciso I do art.3º do Ato COTEPE/ICMS nº 10/09 ,de19 de março de 2009, divulga a identificação eletrônica por meio do código MD-5(Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demais arquivosauxiliares necessários ao funcionamento do programa eECFc com os equipamentosECF da marca DARUMA, fabricados pela Dataregis S/A, CNPJ nº 54.268.438/0001-84,ficando cancelado o Despacho 169, de 15 desetembro de 2011 :
 
-<table><tr><td>     <p>      NOME     </p>    </td>    <td>     <p>      DATA     </p>    </td>    <td>     <p>      AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5)     </p>    </td>   </tr><tr><td>     <p>      Mfd.bin     </p>    </td>    <td>     <p>      20/01/2004     </p>    </td>    <td>     <p>      86575BB96114E26C6FFE670276801110     </p>    </td>   </tr><tr><td>     <p>      Mfisc01.bin     </p>    </td>    <td>     <p>      15/03/2011     </p>    </td>    <td>     <p>      85766558A13987E8CBBCE5D4FDBAF527     </p>    </td>   </tr><tr><td>     <p>      Nand.bin     </p>    </td>    <td>     <p>      05/06/2011     </p>    </td>    <td>     <p>      87E40CF8980AF632BF1447E8A694E573     </p>    </td>   </tr><tr><td>     <p>      Nand01.bin     </p>    </td>    <td>     <p>      15/03/2011     </p>    </td>    <td>     <p>      DB49AEB16B57C245A9257295E3E73C95     </p>    </td>   </tr><tr><td>     <p>      Rasc00.bin     </p>    </td>    <td>     <p>      22/10/2001     </p>    </td>    <td>     <p>      20137B8CC2A9A2FB3F143168378E72F5     </p>    </td>   </tr><tr><td>     <p>      Bmp.exe     </p>    </td>    <td>     <p>      10/12/2008     </p>    </td>    <td>     <p>      38BFEBE1676683633034399125D36259     </p>    </td>   </tr><tr><td>     <p>      Dataregis.dll     </p>    </td>    <td>     <p>      07/02/2012     </p>    </td>    <td>     <p>      7069B0171A8B8A6E9257978C7D0D4167     </p>    </td>   </tr><tr><td>     <p>      DLLG2.dll     </p>    </td>    <td>     <p>      11/09/2010     </p>    </td>    <td>     <p>      1AA50F2D1ED8BA7E3269A9D4E960BBC8     </p>    </td>   </tr><tr><td>     <p>      HIME.dll     </p>    </td>    <td>     <p>      25/01/2007     </p>    </td>    <td>     <p>      6AC3223DFF160F7A32AC66DF363CC69A     </p>    </td>   </tr><tr><td>     <p>      Lemfg2.exe     </p>    </td>    <td>     <p>      01/07/2008     </p>    </td>    <td>     <p>      9AFC0ABC0370DC2916EEF06398FEA1C0     </p>    </td>   </tr><tr><td>     <p>      Logg2.exe     </p>    </td>    <td>     <p>      17/06/2012     </p>    </td>    <td>     <p>      A0FDBCCF9FA091F1793135966AC47ACA     </p>    </td>   </tr></table>
+| NOME | DATA | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- | --- |
+| Mfd.bin | 20/01/2004 | 86575BB96114E26C6FFE670276801110 |
+| Mfisc01.bin | 15/03/2011 | 85766558A13987E8CBBCE5D4FDBAF527 |
+| Nand.bin | 05/06/2011 | 87E40CF8980AF632BF1447E8A694E573 |
+| Nand01.bin | 15/03/2011 | DB49AEB16B57C245A9257295E3E73C95 |
+| Rasc00.bin | 22/10/2001 | 20137B8CC2A9A2FB3F143168378E72F5 |
+| Bmp.exe | 10/12/2008 | 38BFEBE1676683633034399125D36259 |
+| Dataregis.dll | 07/02/2012 | 7069B0171A8B8A6E9257978C7D0D4167 |
+| DLLG2.dll | 11/09/2010 | 1AA50F2D1ED8BA7E3269A9D4E960BBC8 |
+| HIME.dll | 25/01/2007 | 6AC3223DFF160F7A32AC66DF363CC69A |
+| Lemfg2.exe | 01/07/2008 | 9AFC0ABC0370DC2916EEF06398FEA1C0 |
+| Logg2.exe | 17/06/2012 | A0FDBCCF9FA091F1793135966AC47ACA |
 
 Informa, também, a chave pública correspondente a chaveprivada de assinatura dos arquivos eletrônicos gerados pelo programa eECFc e osmodelos dos equipamentos a que se aplica, conforme especificado abaixo:
 

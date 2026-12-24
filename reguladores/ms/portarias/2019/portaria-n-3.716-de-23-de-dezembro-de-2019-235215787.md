@@ -49,8 +49,35 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Instituição Vencedora</p></td><td><p>Valor (R$):</p></td></tr><tr><td><p>AM</p></td><td><p>130000</p></td><td><p>SES/AM</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290000</p></td><td><p>SES/BA</p></td><td><p>40.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>SES/MG</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MT</p></td><td><p>510000</p></td><td><p>SES/MT</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260000</p></td><td><p>SES/PE</p></td><td><p>50.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410000</p></td><td><p>SES/PR</p></td><td><p>80.000,00</p></td></tr><tr><td><p>RN</p></td><td><p>240000</p></td><td><p>SES/RN</p></td><td><p>50.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>430000</p></td><td><p>SES/RS</p></td><td><p>20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>SES/SP</p></td><td><p>70.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>400.000,00</p></td></tr></table>
+| UF | IBGE | Instituição Vencedora | Valor (R$): |
+| --- | --- | --- | --- |
+| AM | 130000 | SES/AM | 30.000,00 |
+| BA | 290000 | SES/BA | 40.000,00 |
+| MG | 310000 | SES/MG | 30.000,00 |
+| MT | 510000 | SES/MT | 30.000,00 |
+| PE | 260000 | SES/PE | 50.000,00 |
+| PR | 410000 | SES/PR | 80.000,00 |
+| RN | 240000 | SES/RN | 50.000,00 |
+| RS | 430000 | SES/RS | 20.000,00 |
+| SP | 350000 | SES/SP | 70.000,00 |
+| TOTAL | 400.000,00 |  |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Instituição Vencedora</p></td><td><p>Valor (R$):</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>SMS de Palmeira dos Índios</p></td><td><p>50.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>SMS de Manaus</p></td><td><p>120.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291080</p></td><td><p>SMS de Feira de Santana</p></td><td><p>20.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230420</p></td><td><p>SMS de Crato</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210300</p></td><td><p>SMS de Caxias</p></td><td><p>50.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310670</p></td><td><p>SMS de Betim</p></td><td><p>50.000,00</p></td></tr><tr><td><p>MT</p></td><td><p>510515</p></td><td><p>SMS de Juína</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MT</p></td><td><p>510800</p></td><td><p>SMS de Tapurah</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260010</p></td><td><p>SMS de Afogados da Ingazeira</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>SMS de Curitiba</p></td><td><p>50.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411020</p></td><td><p>SMS de Inácio Martins</p></td><td><p>20.000,00</p></td></tr><tr><td><p>RN</p></td><td><p>240810</p></td><td><p>SMS de Natal</p></td><td><p>20.000,00</p></td></tr><tr><td><p>SE</p></td><td><p>280030</p></td><td><p>SMS de Aracaju</p></td><td><p>30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354980</p></td><td><p>SMS de São José do Rio Preto</p></td><td><p>70.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>600.000,00</p></td></tr></table>
+| UF | IBGE | Instituição Vencedora | Valor (R$): |
+| --- | --- | --- | --- |
+| AL | 270630 | SMS de Palmeira dos Índios | 50.000,00 |
+| AM | 130260 | SMS de Manaus | 120.000,00 |
+| BA | 291080 | SMS de Feira de Santana | 20.000,00 |
+| CE | 230420 | SMS de Crato | 30.000,00 |
+| MA | 210300 | SMS de Caxias | 50.000,00 |
+| MG | 310670 | SMS de Betim | 50.000,00 |
+| MT | 510515 | SMS de Juína | 30.000,00 |
+| MT | 510800 | SMS de Tapurah | 30.000,00 |
+| PE | 260010 | SMS de Afogados da Ingazeira | 30.000,00 |
+| PR | 410690 | SMS de Curitiba | 50.000,00 |
+| PR | 411020 | SMS de Inácio Martins | 20.000,00 |
+| RN | 240810 | SMS de Natal | 20.000,00 |
+| SE | 280030 | SMS de Aracaju | 30.000,00 |
+| SP | 354980 | SMS de São José do Rio Preto | 70.000,00 |
+| TOTAL | 600.000,00 |  |  |

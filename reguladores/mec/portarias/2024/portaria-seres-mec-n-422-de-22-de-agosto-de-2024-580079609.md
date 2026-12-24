@@ -31,4 +31,6 @@ MARTA ABRAMO
 
 ANEXO (Reconhecimento de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202204979</p></td>      <td rowspan="1" colspan="1"><p>COMÉRCIO EXTERIOR (Tecnológico)</p></td>      <td rowspan="1" colspan="1"><p>200 (duzentas)</p></td>      <td rowspan="1" colspan="1"><p>UNIVERSIDADE CRUZEIRO DO SUL</p></td>      <td rowspan="1" colspan="1"><p>CRUZEIRO DO SUL EDUCACIONAL S.A.</p></td>      <td rowspan="1" colspan="1"><p>AVENIDA SALGADO FILHO, 100, CRUZEIRO - CAMPUS GUARULHOS, CENTRO, GUARULHOS/SP</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202204979 | COMÉRCIO EXTERIOR (Tecnológico) | 200 (duzentas) | UNIVERSIDADE CRUZEIRO DO SUL | CRUZEIRO DO SUL EDUCACIONAL S.A. | AVENIDA SALGADO FILHO, 100, CRUZEIRO - CAMPUS GUARULHOS, CENTRO, GUARULHOS/SP |

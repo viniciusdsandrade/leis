@@ -37,12 +37,25 @@ RELATÓRIO DE ACOMPANHAMENTO DO 5º TRIMESTRE DE TELETRABALHO
 
 1.1. Avaliação dos servidores por área
 
-<table><tr></tr><tr><td><p>Unidade</p></td><td><p>Total de servidores aptos à experiência</p></td><td><p>Quantidade de servidores que participaram da experiência (a)*</p></td><td><p>Quantidade de servidores que participaram e atenderam aos requisitos exigidos nas demandas (b)*</p></td><td><p>% que atenderam os requisitos exigidos nas demandas (b/a)* 100</p></td></tr><tr><td><p></p><p>AUDINT</p></td><td><p></p><p>09</p></td><td><p></p><p>08</p></td><td><p></p><p>08</p></td><td><p></p><p></p><p>100</p><p></p></td></tr><tr><td><p>TOTAL DE HORAS ACUMULADAS EM REGIME DE TELETRABALHO NO 5º TRIMESTRE</p></td><td><p></p><p>232</p></td></tr></table>
+| Unidade | Total de servidores aptos à experiência | Quantidade de servidores que participaram da experiência (a)\* | Quantidade de servidores que participaram e atenderam aos requisitos exigidos nas demandas (b)\* | % que atenderam os requisitos exigidos nas demandas (b/a)\* 100 |
+| --- | --- | --- | --- | --- |
+| AUDINT | 09 | 08 | 08 | 100 |
+| TOTAL DE HORAS ACUMULADAS EM REGIME DE TELETRABALHO NO 5º TRIMESTRE | 232 |  |  |  |
 
 \* Respeitou-se o limite de 30% dos servidores em regime de Teletrabalho simultâneo
 
 2\. Avaliação das atividades
 
-<table><tr></tr><tr><td><p>Unidade</p></td><td><p>Atividade</p></td><td><p>Ganho de produtividade esperado na atividade</p></td><td><p>Total de ocorrências em teletrabalho</p></td><td><p>Total de ocorrências que atenderam aos requisitos</p><p>exigidos nas demandas</p><p></p></td></tr><tr><td><p></p><p></p><p></p><p></p><p></p><p>AUDINT</p></td><td><p>Parecer em Tomada de Contas Especial</p></td><td><p>15%</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td></td><td><p>Nota Técnica de baixa complexidade</p></td><td><p>15%</p></td><td><p>7</p></td><td><p>7</p></td></tr><tr><td></td><td><p>Nota Técnica de média complexidade</p></td><td><p>15%</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Parecer em Reconhecimento de Dívida</p></td><td><p>15%</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Informação em processos de CADIN</p></td><td><p>15%</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Relatório Final de Auditoria-R.F.A</p></td><td><p>15%</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td></td><td><p>Despacho</p></td><td><p>15%</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Análise de Processos (elaboração de R.P.A.)</p></td><td><p>15%</p></td><td><p>8</p></td><td><p>8</p></td></tr><tr><td></td><td><p>Relatório Preliminar de Auditoria</p></td><td><p>15%</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Unidade | Atividade | Ganho de produtividade esperado na atividade | Total de ocorrências em teletrabalho | Total de ocorrências que atenderam aos requisitos<br>exigidos nas demandas |
+| --- | --- | --- | --- | --- |
+| AUDINT | Parecer em Tomada de Contas Especial | 15% | - | - |
+|  | Nota Técnica de baixa complexidade | 15% | 7 | 7 |
+|  | Nota Técnica de média complexidade | 15% | 2 | 2 |
+|  | Parecer em Reconhecimento de Dívida | 15% | 1 | 1 |
+|  | Informação em processos de CADIN | 15% | 1 | 1 |
+|  | Relatório Final de Auditoria-R.F.A | 15% | 4 | 4 |
+|  | Despacho | 15% | 1 | 1 |
+|  | Análise de Processos (elaboração de R.P.A.) | 15% | 8 | 8 |
+|  | Relatório Preliminar de Auditoria | 15% | - | - |
 
 ANDRE KUHN

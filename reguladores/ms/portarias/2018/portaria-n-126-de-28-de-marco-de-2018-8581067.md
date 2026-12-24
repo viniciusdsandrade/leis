@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.436747/2017-80</p></td><td><p>VALERIO ARAUJO DA SILVEIRA</p></td><td><p>1400238</p></td><td><p>RR</p></td><td><p>RORAINOPOLIS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.436747/2017-80 | VALERIO ARAUJO DA SILVEIRA | 1400238 | RR | RORAINOPOLIS |

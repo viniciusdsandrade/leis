@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56162/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56162/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56162"
-sha256_texto: "bbb4dd4c1a1cc09d63a5e86ce10b1d75a4046a0d6f02cf24b9863274e5bcdf9e"
+sha256_texto: "ace52f25b5adc3eec29c7c48690d671bd32cbf994ca4e4f48568438e0bb0b427"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF07 nº 22, de 10 de setembro de 2014
@@ -27,11 +27,19 @@ A SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 7ª REGIÃO FISCAL, no uso da 
 
 Quadro “A” - Produtos a adquirir com suspensão do IPI do contribuinte substituído:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Descrição  				do Produto:</p>  			</td>  			<td>  				<p>Código  				Tipi:   				</p>  			</td>  			<td>  				<p>Alíquota:</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Aço  				laminado plano</p>  			</td>  			<td>  				<p>7209.18.00</p>  			</td>  			<td>  				<p>5%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Aço  				revestido de estanho   				</p>  			</td>  			<td>  				<p>7210.12.00  				  				</p>  			</td>  			<td>  				<p>5%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Aço  				cromado   				</p>  			</td>  			<td>  				<p>7210.50.00  				  				</p>  			</td>  			<td>  				<p>5%  				  				</p>  			</td>  		</tr>  	</table>
+| Descrição do Produto: | Código Tipi: | Alíquota: |
+| --- | --- | --- |
+| Aço laminado plano | 7209.18.00 | 5% |
+| Aço revestido de estanho | 7210.12.00 | 5% |
+| Aço cromado | 7210.50.00 | 5% |
 
 Quadro “B” - Produtos fabricados pelo contribuinte substituto:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Descrição  				do Produto:</p>  			</td>  			<td>  				<p>Código  				Tipi:   				</p>  			</td>  			<td>  				<p>Alíquota:</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Embalagem  				metálica - Latas</p>  			</td>  			<td>  				<p>7310.21.10</p>  			</td>  			<td>  				<p>10%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Embalagem  				metálica - Baldes de capacidade inferior a 50 litros</p>  			</td>  			<td>  				<p>7310.21.90</p>  			</td>  			<td>  				<p>10%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Tampas  				metálicas para Embalagens metálicas</p>  			</td>  			<td>  				<p>8309.90.00</p>  			</td>  			<td>  				<p>0%</p>  			</td>  		</tr>  	</table>
+| Descrição do Produto: | Código Tipi: | Alíquota: |
+| --- | --- | --- |
+| Embalagem metálica - Latas | 7310.21.10 | 10% |
+| Embalagem metálica - Baldes de capacidade inferior a 50 litros | 7310.21.90 | 10% |
+| Tampas metálicas para Embalagens metálicas | 8309.90.00 | 0% |
 
 **§ 1º.** Este Regime Especial será exercido sob os termos e condições estabelecidos no Parecer SRRF07/Disit nº. 28, de 09 de setembro de 2014, a seguir explicitadas:
 

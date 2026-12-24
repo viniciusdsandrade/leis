@@ -51,8 +51,14 @@ RICARDO BARROS
 
 ## ANEXO I — 1. HABILITAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Portaria de Habilitação</p></td><td><p>Classificação anterior da Habilitação</p></td><td><p>Nova</p><p>Classificação da Habilitação</p></td><td><p></p><p>Valor do acréscimo anual no Teto MAC</p><p></p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Nº Proposta</p><p>SAIPS</p></td></tr><tr><td><p>SP</p></td><td><p>São José do Rio Preto</p></td><td><p>354980</p></td><td><p>6270131</p></td><td><p>Nº 838 de 14/05/2013</p></td><td><p>UPA 24h</p><p>Porte II</p></td><td><p>UPA 24h</p><p>Opção VIII</p></td><td><p>R$ 900.000,00</p></td><td><p>25000.034812/2013-11</p></td><td><p>Municipal</p></td><td><p>17090</p></td></tr><tr><td><p></p></td><td><p>TOTAL IMPACTO ANUAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 900.000,00</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| UF | Município | IBGE | CNES | Portaria de Habilitação | Classificação anterior da Habilitação | Nova<br>Classificação da Habilitação | Valor do acréscimo anual no Teto MAC | SIPAR | Gestão | Nº Proposta<br>SAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | São José do Rio Preto | 354980 | 6270131 | Nº 838 de 14/05/2013 | UPA 24h<br>Porte II | UPA 24h<br>Opção VIII | R$ 900.000,00 | 25000.034812/2013-11 | Municipal | 17090 |
+|  | TOTAL IMPACTO ANUAL |  |  |  | R$ 900.000,00 |  |  |  |  |  |
 
 ## ANEXO II — 2. QUALIFICAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Portaria de Qualificação</p></td><td><p>Classificação anterior da Qualificação</p></td><td><p>Nova</p><p>Classificação da Qualificação</p></td><td><p>Valor do acréscimo anual no Teto MAC</p><p></p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Nº</p><p>Proposta</p><p>SAIPS</p></td></tr><tr><td><p>SP</p></td><td><p>São José do Rio Preto</p></td><td><p>354980</p></td><td><p>6270131</p></td><td><p>Nº 555 de 11/04/2014</p></td><td><p>UPA 24h</p><p>Porte II</p></td><td><p>UPA 24h Opção VIII</p></td><td><p>R$ 1.500.000,00</p></td><td><p>25000.220168/2013-93</p></td><td><p>Municipal</p></td><td><p>17982</p></td></tr><tr><td><p></p></td><td><p>TOTAL IMPACTO ANUAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 1.500.000,00</p></td><td><p></p></td><td><p></p></td><td></td></tr></table>
+| UF | Município | IBGE | CNES | Portaria de Qualificação | Classificação anterior da Qualificação | Nova<br>Classificação da Qualificação | Valor do acréscimo anual no Teto MAC | SIPAR | Gestão | Nº<br>Proposta<br>SAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | São José do Rio Preto | 354980 | 6270131 | Nº 555 de 11/04/2014 | UPA 24h<br>Porte II | UPA 24h Opção VIII | R$ 1.500.000,00 | 25000.220168/2013-93 | Municipal | 17982 |
+|  | TOTAL IMPACTO ANUAL |  |  |  | R$ 1.500.000,00 |  |  |  |  |  |

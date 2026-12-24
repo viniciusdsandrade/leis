@@ -37,7 +37,12 @@ Ampliação de empenho e movimentação financeira
 
 Em Reais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Projeto/Atividade</p></td>      <td rowspan="1" colspan="1"><p>Natureza de Despesa</p></td>      <td rowspan="1" colspan="1"><p>Fonte</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.032.0550.4018.0001 - Fiscalização da Aplicação dos Recursos Públicos Federais- PO 0000 (Fiscalização da Aplicação dos Recursos Públicos Federais)</p></td>      <td rowspan="1" colspan="1"><p>3.3.90.00</p></td>      <td rowspan="1" colspan="1"><p>0100</p></td>      <td rowspan="1" colspan="1"><p>3.552,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>3.552,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Projeto/Atividade</td><td>Natureza de Despesa</td><td>Fonte</td><td>Valor</td></tr>
+<tr><td>01.032.0550.4018.0001 - Fiscalização da Aplicação dos Recursos Públicos Federais- PO 0000 (Fiscalização da Aplicação dos Recursos Públicos Federais)</td><td>3.3.90.00</td><td>0100</td><td>3.552,00</td></tr>
+<tr><td colspan="2">Total</td><td colspan="2">3.552,00</td></tr>
+</table>
 
 ## ANEXO II — 03000 - TRIBUNAL DE CONTAS DA UNIÃO
 
@@ -45,7 +50,15 @@ Demonstrativo da dotação orçamentária aprovada na LOA 2024 e limitação de 
 
 Em Reais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação</p></td>      <td rowspan="1" colspan="2"><p>Natureza de Despesa</p></td>      <td rowspan="1" colspan="2"><p>Dotação Autorizada</p></td>      <td rowspan="1" colspan="1"><p>Limitação de Empenho e Movimentação Financeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.032.0550.4018.0001- Fiscalização da Aplicação dos Recursos Públicos Federais- PO 0000 (Fiscalização da Aplicação dos Recursos Públicos Federais)</p></td>      <td rowspan="1" colspan="2"><p>3.3.90.00</p></td>      <td rowspan="1" colspan="2"><p>425.515.127,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>425.515.127,00</p></td>      <td rowspan="1" colspan="2"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>UNIDADE ORÇAMENTÁRIA</p></td>      <td rowspan="1" colspan="2"><p>Dotação Total Autorizada</p></td>      <td rowspan="1" colspan="2"><p>Limitação de Empenho e Movimentação Financeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TRIBUNAL DE CONTAS DA UNIÃO</p></td>      <td rowspan="1" colspan="2"><p>2.850.088.964,00</p></td>      <td rowspan="1" colspan="2"><p>0,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Ação</td><td colspan="2">Natureza de Despesa</td><td colspan="2">Dotação Autorizada</td><td>Limitação de Empenho e Movimentação Financeira</td></tr>
+<tr><td>01.032.0550.4018.0001- Fiscalização da Aplicação dos Recursos Públicos Federais- PO 0000 (Fiscalização da Aplicação dos Recursos Públicos Federais)</td><td colspan="2">3.3.90.00</td><td colspan="2">425.515.127,00</td><td>0,00</td></tr>
+<tr><td colspan="2">TOTAL</td><td colspan="2">425.515.127,00</td><td colspan="2">0,00</td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2">UNIDADE ORÇAMENTÁRIA</td><td colspan="2">Dotação Total Autorizada</td><td colspan="2">Limitação de Empenho e Movimentação Financeira</td></tr>
+<tr><td colspan="2">TRIBUNAL DE CONTAS DA UNIÃO</td><td colspan="2">2.850.088.964,00</td><td colspan="2">0,00</td></tr>
+</table>
 
 ## ANEXO III
 
@@ -55,4 +68,21 @@ Em Reais
 
 Em Reais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Cronograma Anual de Desembolso Mensal para 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos Sociais</p></td>      <td rowspan="1" colspan="1"><p>Outras Despesas Correntes e Capital</p></td>      <td rowspan="1" colspan="1"><p>Total Mensal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro</p></td>      <td rowspan="1" colspan="1"><p>180.492.246,00</p></td>      <td rowspan="1" colspan="1"><p>34.503.071,00</p></td>      <td rowspan="1" colspan="1"><p>214.995.317,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fevereiro</p></td>      <td rowspan="1" colspan="1"><p>185.839.567,67</p></td>      <td rowspan="1" colspan="1"><p>55.300.862,00</p></td>      <td rowspan="1" colspan="1"><p>241.140.429,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março</p></td>      <td rowspan="1" colspan="1"><p>180.053.667,00</p></td>      <td rowspan="1" colspan="1"><p>54.452.493,67</p></td>      <td rowspan="1" colspan="1"><p>234.506.160,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abril</p></td>      <td rowspan="1" colspan="1"><p>180.047.686,94</p></td>      <td rowspan="1" colspan="1"><p>55.300.860,00</p></td>      <td rowspan="1" colspan="1"><p>235.348.546,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio</p></td>      <td rowspan="1" colspan="1"><p>176.377.702,39</p></td>      <td rowspan="1" colspan="1"><p>55.314.226,33</p></td>      <td rowspan="1" colspan="1"><p>231.691.928,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"><p>180.053.664,00</p></td>      <td rowspan="1" colspan="1"><p>55.300.859,00</p></td>      <td rowspan="1" colspan="1"><p>235.354.523,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julho</p></td>      <td rowspan="1" colspan="1"><p>180.053.664,00</p></td>      <td rowspan="1" colspan="1"><p>55.300.859,00</p></td>      <td rowspan="1" colspan="1"><p>235.354.523,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agosto</p></td>      <td rowspan="1" colspan="1"><p>180.790.053,00</p></td>      <td rowspan="1" colspan="1"><p>55.133.149,00</p></td>      <td rowspan="1" colspan="1"><p>235.923.202,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro</p></td>      <td rowspan="1" colspan="1"><p>180.790.053,00</p></td>      <td rowspan="1" colspan="1"><p>55.133.148,00</p></td>      <td rowspan="1" colspan="1"><p>235.923.201,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outubro</p></td>      <td rowspan="1" colspan="1"><p>200.790.052,94</p></td>      <td rowspan="1" colspan="1"><p>58.676.194,00</p></td>      <td rowspan="1" colspan="1"><p>259.466.246,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro</p></td>      <td rowspan="1" colspan="1"><p>175.040.051,00</p></td>      <td rowspan="1" colspan="1"><p>58.676.194,00</p></td>      <td rowspan="1" colspan="1"><p>233.716.245,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro</p></td>      <td rowspan="1" colspan="1"><p>175.040.050,06</p></td>      <td rowspan="1" colspan="1"><p>58.676.194,00</p></td>      <td rowspan="1" colspan="1"><p>233.716.244,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>2.175.368.458,00</p></td>      <td rowspan="1" colspan="1"><p>651.768.110,00</p></td>      <td rowspan="1" colspan="1"><p>2.827.136.568,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Cronograma Anual de Desembolso Mensal para 2024</td></tr>
+<tr><td>Mês</td><td>Pessoal e Encargos Sociais</td><td>Outras Despesas Correntes e Capital</td><td>Total Mensal</td></tr>
+<tr><td>Janeiro</td><td>180.492.246,00</td><td>34.503.071,00</td><td>214.995.317,00</td></tr>
+<tr><td>Fevereiro</td><td>185.839.567,67</td><td>55.300.862,00</td><td>241.140.429,67</td></tr>
+<tr><td>Março</td><td>180.053.667,00</td><td>54.452.493,67</td><td>234.506.160,67</td></tr>
+<tr><td>Abril</td><td>180.047.686,94</td><td>55.300.860,00</td><td>235.348.546,94</td></tr>
+<tr><td>Maio</td><td>176.377.702,39</td><td>55.314.226,33</td><td>231.691.928,72</td></tr>
+<tr><td>Junho</td><td>180.053.664,00</td><td>55.300.859,00</td><td>235.354.523,00</td></tr>
+<tr><td>Julho</td><td>180.053.664,00</td><td>55.300.859,00</td><td>235.354.523,00</td></tr>
+<tr><td>Agosto</td><td>180.790.053,00</td><td>55.133.149,00</td><td>235.923.202,00</td></tr>
+<tr><td>Setembro</td><td>180.790.053,00</td><td>55.133.148,00</td><td>235.923.201,00</td></tr>
+<tr><td>Outubro</td><td>200.790.052,94</td><td>58.676.194,00</td><td>259.466.246,94</td></tr>
+<tr><td>Novembro</td><td>175.040.051,00</td><td>58.676.194,00</td><td>233.716.245,00</td></tr>
+<tr><td>Dezembro</td><td>175.040.050,06</td><td>58.676.194,00</td><td>233.716.244,06</td></tr>
+<tr><td>Total</td><td>2.175.368.458,00</td><td>651.768.110,00</td><td>2.827.136.568,00</td></tr>
+</table>

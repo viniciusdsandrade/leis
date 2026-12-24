@@ -37,7 +37,9 @@ RIM: 24.08
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 20 GO 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Rafael da Rosa Ergang, urologista e cirurgião geral, CRM 21923 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 20 GO 03
+
+IX - membro: Rafael da Rosa Ergang, urologista e cirurgião geral, CRM 21923 - GO.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 11 da Portaria SAS/MS nº 368, de 28 de março de 2018, publicada no Diário Oficial da União nº 63, de 3 de abril de 2018, Seção 1, páginas 53 e 54, o membro a seguir:
 
@@ -45,7 +47,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 00 MG 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Leonardo Coelho Gontijo, oftalmologista, CRM 66420 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 00 MG 01
+
+XII - membro: Leonardo Coelho Gontijo, oftalmologista, CRM 66420 - MG.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 8º da Portaria SAES/MS nº 1.158, de 7 de outubro de 2019, publicada no Diário Oficial da União nº 197, de 10 de outubro de 2019, seção 1, páginas 108 e 109, o membro a seguir:
 
@@ -53,7 +57,9 @@ RETIRADA DE ÓRGÃOS E TECIDOS
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 71 16 RJ 52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Ana Ventorini Salomon, cirurgiã geral, CRM 1097326 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 71 16 RJ 52
+
+X - membro: Ana Ventorini Salomon, cirurgiã geral, CRM 1097326 - RJ.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -155,14 +155,54 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Fernando Mano da Silva</p> 			</td> 			<td> 			<p>CPF: 690.436.121-20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representante legal: Alessandro Gregori Filho</p> 			</td> 			<td> 			<p>CPF: 286.054.178-03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Responsável técnico: Júlio Cezar Lemes Pinto</p> 			</td> 			<td> 			<p>CPF: 725.211.126-15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Contador: Daniela Ribeiro Mendes</p> 			</td> 			<td> 			<p>CPF: 189.024.198-94</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>132.703.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>27.624.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>10.418.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (1)</p> 			</td> 			<td> 			<p>170.745.000,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bens</p> 			</td> 			<td> 			<p>120.428.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviços</p> 			</td> 			<td> 			<p>25.069.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>9.454.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (2)</p> 			</td> 			<td> 			<p>154.951.000,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Período de execução do projeto: De 29 de julho de 2022 a 29 de dezembro de 2023.</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</td></tr>
+<tr><td>Representante legal: Fernando Mano da Silva</td><td>CPF: 690.436.121-20</td></tr>
+<tr><td>Representante legal: Alessandro Gregori Filho</td><td>CPF: 286.054.178-03</td></tr>
+<tr><td>Responsável técnico: Júlio Cezar Lemes Pinto</td><td>CPF: 725.211.126-15</td></tr>
+<tr><td>Contador: Daniela Ribeiro Mendes</td><td>CPF: 189.024.198-94</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>132.703.000,00</td></tr>
+<tr><td>Serviços</td><td>27.624.000,00</td></tr>
+<tr><td>Outros</td><td>10.418.000,00</td></tr>
+<tr><td>Total (1)</td><td>170.745.000,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>120.428.000,00</td></tr>
+<tr><td>Serviços</td><td>25.069.000,00</td></tr>
+<tr><td>Outros</td><td>9.454.000,00</td></tr>
+<tr><td>Total (2)</td><td>154.951.000,00</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 29 de julho de 2022 a 29 de dezembro de 2023.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Razão Social ou Nome de Pessoa Física</p>  			<p>CPFL Energias Renováveis S.A.</p>  			<p>Nilton Leite da Fonseca Filho</p> 			</td> 			<td> 			<p>CNPJ ou CPF</p>  			<p>08.439.659/0001-50</p>  			<p>406.494.314-72</p> 			</td> 			<td> 			<p>Participação</p>  			<p>90 %</p>  			<p>10 %</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</td></tr>
+<tr><td>Razão Social ou Nome de Pessoa Física<br>CPFL Energias Renováveis S.A.<br>Nilton Leite da Fonseca Filho</td><td>CNPJ ou CPF<br>08.439.659/0001-50<br>406.494.314-72</td><td>Participação<br>90 %<br>10 %</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Costa das Dunas</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>Aerogerador</p> 			</td> 			<td colspan="2"> 			<p>Coordenadas UTM</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>224.151</p> 			</td> 			<td> 			<p>9.420.991</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>224.442</p> 			</td> 			<td> 			<p>9.421.204</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>224.638</p> 			</td> 			<td> 			<p>9.421.464</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>224.663</p> 			</td> 			<td> 			<p>9.419.284</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>224.550</p> 			</td> 			<td> 			<p>9.418.994</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>224.424</p> 			</td> 			<td> 			<p>9.418.710</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>224.119</p> 			</td> 			<td> 			<p>9.418.163</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>225.118</p> 			</td> 			<td> 			<p>9.417.052</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>225.009</p> 			</td> 			<td> 			<p>9.416.758</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>224.963</p> 			</td> 			<td> 			<p>9.416.444</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>224.274</p> 			</td> 			<td> 			<p>9.418.436</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Costa das Dunas</td></tr>
+<tr><td rowspan="2">Aerogerador</td><td colspan="2">Coordenadas UTM</td></tr>
+<tr><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>224.151</td><td>9.420.991</td></tr>
+<tr><td>2</td><td>224.442</td><td>9.421.204</td></tr>
+<tr><td>3</td><td>224.638</td><td>9.421.464</td></tr>
+<tr><td>4</td><td>224.663</td><td>9.419.284</td></tr>
+<tr><td>5</td><td>224.550</td><td>9.418.994</td></tr>
+<tr><td>6</td><td>224.424</td><td>9.418.710</td></tr>
+<tr><td>7</td><td>224.119</td><td>9.418.163</td></tr>
+<tr><td>8</td><td>225.118</td><td>9.417.052</td></tr>
+<tr><td>9</td><td>225.009</td><td>9.416.758</td></tr>
+<tr><td>10</td><td>224.963</td><td>9.416.444</td></tr>
+<tr><td>11</td><td>224.274</td><td>9.418.436</td></tr>
+</table>
 
 Fuso/Datum: 25S/SIRGAS2000.

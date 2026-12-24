@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47945/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47945/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47945"
-sha256_texto: "51a8cd94b29eafad50cd21ad7feed99810084648cc7c11629ef174fc8ed4c4ce"
+sha256_texto: "198378efab6a1df8108b936011b1f3cf032f479c6046b36f0f5b257552f82862"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 298, de 20 de novembro de 2013
@@ -25,6 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso da atribuição
 
 Artigo único. Canceladas as inscrições no Cadastro de Pessoa Física (CPF) abaixo identificadas, tendo em vista a constatação de multiplicidade de inscrição, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>REGINALDO FELICIO DE SATIS </p>    </td>    <td>    <p>014.561.399-24 </p>    </td>    <td>    <p>11089.720060/2013-69 </p>    </td>   </tr>   <tr>    <td>    <p>MANOEL ADEMIR DUARTE </p>    </td>    <td>    <p>028.100.887-64 </p>    </td>    <td>    <p>11089.720061/2013-11 </p>    </td>   </tr>   <tr>    <td>    <p>MANOEL ADEMIR DUARTE </p>    </td>    <td>    <p>034.120.177-44 </p>    </td>    <td>    <p>11089.720061/2013-11 </p>    </td>   </tr>   <tr>    <td>    <p>MANOEL ADEMIR DUARTE </p>    </td>    <td>    <p>139.252.937-95 </p>    </td>    <td>    <p>11089.720061/2013-11 </p>    </td>   </tr>   <tr>    <td>    <p>MANOEL ADEMIR DUARTE </p>    </td>    <td>    <p>083.269.669-24 </p>    </td>    <td>    <p>11089.720061/2013-11 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| REGINALDO FELICIO DE SATIS | 014.561.399-24 | 11089.720060/2013-69 |
+| MANOEL ADEMIR DUARTE | 028.100.887-64 | 11089.720061/2013-11 |
+| MANOEL ADEMIR DUARTE | 034.120.177-44 | 11089.720061/2013-11 |
+| MANOEL ADEMIR DUARTE | 139.252.937-95 | 11089.720061/2013-11 |
+| MANOEL ADEMIR DUARTE | 083.269.669-24 | 11089.720061/2013-11 |
 
 ARTHUR CEZAR ROCHA CAZELLA

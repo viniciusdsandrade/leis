@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROPONENTE</p></td><td><p>Nº EMAD I</p></td><td><p>Nº EMAD II</p></td><td><p>Nº EMAP</p></td><td><p>VALOR ANUAL EMAD I</p></td><td><p>VALOR ANUAL EMAD II</p></td><td><p>VALOR ANUAL EMAP</p></td><td><p>VALOR ANUAL TOTAL</p></td><td><p>SAIPS EMAD</p></td><td><p>SAIPS EMAP</p></td></tr><tr><td><p></p><p>PI</p></td><td><p>Esperantina</p></td><td><p>220370</p></td><td><p>Municipal</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>R$ 0,00</p></td><td><p>R$ 408.000,00</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 480.000,00</p></td><td><p>13231</p></td><td><p>13264</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROPONENTE | Nº EMAD I | Nº EMAD II | Nº EMAP | VALOR ANUAL EMAD I | VALOR ANUAL EMAD II | VALOR ANUAL EMAP | VALOR ANUAL TOTAL | SAIPS EMAD | SAIPS EMAP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | Esperantina | 220370 | Municipal | 0 | 1 | 1 | R$ 0,00 | R$ 408.000,00 | R$ 72.000,00 | R$ 480.000,00 | 13231 | 13264 |

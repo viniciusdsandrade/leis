@@ -23,11 +23,18 @@ O Presidente do Conselho Regional de Contabilidade do Ceará, no uso de suas atr
 
 **Art. 1º** - Abrir crédito adicional suplementar no valor de R$ 60.000,00 (sessenta mil reais) conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.012</p></td>      <td rowspan="1" colspan="1"><p>MATERIAIS MANUT. DE BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>27.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.007</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE COPA E COZINHA</p></td>      <td rowspan="1" colspan="1"><p>33.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.01.01.012 | MATERIAIS MANUT. DE BENS IMÓVEIS | 27.000,00 |
+| 6.3.1.3.02.01.007 | SERVIÇOS DE COPA E COZINHA | 33.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 60.000,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito especial é com fonte de recursos proveniente da anulação parcial de dotação orçamentária:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SALÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | ANULAÇÃO |
+| --- | --- | --- |
+| 6.3.1.1.01.01.001 | SALÁRIOS | 60.000,00 |
+|  | TOTAL ANULAÇÃO | 60.000,00 |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua assinatura.
 

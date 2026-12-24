@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69437/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69437/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69437"
-sha256_texto: "7a7c8fca30f08c55bde74612f29a81eff75a96f9d8adb85df7063833a4d8c767"
+sha256_texto: "17e9cb08a139c01cf4c6b5d4072146b0c04eb80a329e13d0598f2e5393af5130"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/CPS nº 37, de 13 de dezembro de 2012
@@ -27,7 +27,13 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CAMPINAS/SP, tendo em vista a compet
 
 Novo segmento
 
-<table>  							<tr>  								<td>  									<p><strong>PROCESSO</strong></p>  								</td>  								<td>  									<p><strong>NOME</strong></p>  								</td>  								<td>  									<p><strong>CNPJ</strong></p>  								</td>  							</tr>  							<tr>  								<td>  									<p>10830.007405/2012-00</p>  								</td>  								<td>  									<p>PANTHEON  									RESTAURANTE LTDA - ME</p>  								</td>  								<td>  									<p>68.244.607/0001-50</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>10830.007406/2012-46</p>  								</td>  								<td>  									<p>BACIC  									&amp; CIA LTDA - ME</p>  								</td>  								<td>  									<p>59.225.862/0001-65</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>10830.007407/2012-91</p>  								</td>  								<td>  									<p>SERGIO  									TADAO SATO - ME</p>  								</td>  								<td>  									<p>58.790.965/0001-05</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>10830.007409/2012-80</p>  								</td>  								<td>  									<p>E.R.I.  									SERVICOS E CONSULTORIA EM TELECOMUNICACOES LTDA - ME</p>  								</td>  								<td>  									<p>65.612.053/0001-09</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>10830.007410/2012-12</p>  								</td>  								<td>  									<p>COMERCIAL  									EQPEL LTDA - ME</p>  								</td>  								<td>  									<p>58.378.290/0001-91</p>  								</td>  							</tr>  						</table>
+| **PROCESSO** | **NOME** | **CNPJ** |
+| --- | --- | --- |
+| 10830.007405/2012-00 | PANTHEON RESTAURANTE LTDA - ME | 68.244.607/0001-50 |
+| 10830.007406/2012-46 | BACIC &amp; CIA LTDA - ME | 59.225.862/0001-65 |
+| 10830.007407/2012-91 | SERGIO TADAO SATO - ME | 58.790.965/0001-05 |
+| 10830.007409/2012-80 | E.R.I. SERVICOS E CONSULTORIA EM TELECOMUNICACOES LTDA - ME | 65.612.053/0001-09 |
+| 10830.007410/2012-12 | COMERCIAL EQPEL LTDA - ME | 58.378.290/0001-91 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

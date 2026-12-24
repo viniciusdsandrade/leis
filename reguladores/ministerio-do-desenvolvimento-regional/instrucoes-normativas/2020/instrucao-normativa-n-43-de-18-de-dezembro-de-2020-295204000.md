@@ -49,7 +49,9 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA DE INFRAESTRUTURA DE TRANSPORTE E DA MOBILIDADE URBANA - PRÓ-TRANSPORTE
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Programa/Área de aplicação</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Metas físicas**</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Empregos Gerados</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Valor (R$ 1.000,00)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Pró-Transporte*</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>4.972.800</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>92.400</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>4.000.000</p> 			</td> 		</tr> 	</tbody> </table>
+| Programa/Área de aplicação | Metas físicas\*\* | Empregos Gerados | Valor (R$ 1.000,00) |
+| --- | --- | --- | --- |
+| Pró-Transporte\* | 4.972.800 | 92.400 | 4.000.000 |
 
 \* Mutuários Público e Privado
 
@@ -63,4 +65,12 @@ DISTRIBUIÇÃO DE RECURSOS POR UNIDADES DA FEDERAÇÃO
 
 PROGRAMA DE INFRAESTRUTURA DE TRANSPORTE E DA MOBILIDADE URBANA - PRÓ-TRANSPORTE
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>UF/REGIÕES</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>VALOR</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>(R$ 1.000,00)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>NORTE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>479.223</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>NORDESTE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>598.434</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>SUDESTE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1.230.984</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>SUL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1.116.730</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>CENTRO-OESTE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>574.629</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>BRASIL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>4.000.000</p> 			</td> 		</tr> 	</tbody> </table>
+| UF/REGIÕES | VALOR |
+| --- | --- |
+|  | (R$ 1.000,00) |
+| NORTE | 479.223 |
+| NORDESTE | 598.434 |
+| SUDESTE | 1.230.984 |
+| SUL | 1.116.730 |
+| CENTRO-OESTE | 574.629 |
+| BRASIL | 4.000.000 |

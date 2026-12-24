@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Campo Mourão</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>8869</p></td>      <td rowspan="1" colspan="1"><p>08/02/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011453/2021-41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>São João</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>2.798</p></td>      <td rowspan="1" colspan="1"><p>07/04/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011479/2021-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>São José da Boa Vista</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>368</p></td>      <td rowspan="1" colspan="1"><p>19/02/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011444/2021-51</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Campo Mourão | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 8869 | 08/02/2021 | 59051.011453/2021-41 |
+| PR | São João | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 2.798 | 07/04/2021 | 59051.011479/2021-90 |
+| PR | São José da Boa Vista | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 368 | 19/02/2021 | 59051.011444/2021-51 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

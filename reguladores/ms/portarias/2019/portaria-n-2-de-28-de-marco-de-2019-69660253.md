@@ -31,15 +31,40 @@ Considerando o constante dos autos do processo nº 25000.038788/2019-76, resolve
 
 Unimed de Presidente Prudente - Cooerativa de Trabalho Médico - ANS 31.579-6
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Lino Boin Junior</p></td><td><p>037.366.188-67</p></td><td><p>CRM-SP 33690</p></td></tr><tr><td><p>Márcio Antônio Lemos</p></td><td><p>281.922.146-72</p></td><td><p>CRM-SP 49595</p></td></tr><tr><td><p>Oswaldo Silvestrini Tiezzi</p></td><td><p>794.001.677-68</p></td><td><p>CRM-SP 53701</p></td></tr><tr><td><p>Ricardo Beneti</p></td><td><p>566.987.121-91</p></td><td><p>CRM-SP 88008</p></td></tr><tr><td><p>Caio Delorenzo Barreto</p></td><td><p>439.012.806-00</p></td><td><p>CRM-SP 47807</p></td></tr><tr><td><p>Armelim Utino</p></td><td><p>302.331.439-04</p></td><td><p>CRM-SP 29723</p></td></tr><tr><td><p>Carlos Roberto Alves Pimentel</p></td><td><p>052.204.188-40</p></td><td><p>CRM-SP 57871</p></td></tr><tr><td><p>Daniela Martins Luizari Sant Anna</p></td><td><p>248.005.988-00</p></td><td><p>CRM-SP 79887</p></td></tr><tr><td><p>Diego Garcia Muchon</p></td><td><p>315.769.448-08</p></td><td><p>CRM-SP 138515</p></td></tr><tr><td><p>Ed Wilson Garcia Ferraz</p></td><td><p>114.695.708-40</p></td><td><p>CRM-SP 89933</p></td></tr><tr><td><p>Fernando Buzatto Mantovan</p></td><td><p>264.736.008-17</p></td><td><p>CRM-SP 112261</p></td></tr><tr><td><p>José Maria Muchon Filho</p></td><td><p>017.701.558-64</p></td><td><p>CRM-SP 44084</p></td></tr><tr><td><p>Péricles Taqueshi Otani</p></td><td><p>006.580.508-93</p></td><td><p>CRM-SP 32101</p></td></tr><tr><td><p>Solange Fernandes Massaferro Balbo</p></td><td><p>005.177.938-22</p></td><td><p>CRM-SP 48143</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Lino Boin Junior | 037.366.188-67 | CRM-SP 33690 |
+| Márcio Antônio Lemos | 281.922.146-72 | CRM-SP 49595 |
+| Oswaldo Silvestrini Tiezzi | 794.001.677-68 | CRM-SP 53701 |
+| Ricardo Beneti | 566.987.121-91 | CRM-SP 88008 |
+| Caio Delorenzo Barreto | 439.012.806-00 | CRM-SP 47807 |
+| Armelim Utino | 302.331.439-04 | CRM-SP 29723 |
+| Carlos Roberto Alves Pimentel | 052.204.188-40 | CRM-SP 57871 |
+| Daniela Martins Luizari Sant Anna | 248.005.988-00 | CRM-SP 79887 |
+| Diego Garcia Muchon | 315.769.448-08 | CRM-SP 138515 |
+| Ed Wilson Garcia Ferraz | 114.695.708-40 | CRM-SP 89933 |
+| Fernando Buzatto Mantovan | 264.736.008-17 | CRM-SP 112261 |
+| José Maria Muchon Filho | 017.701.558-64 | CRM-SP 44084 |
+| Péricles Taqueshi Otani | 006.580.508-93 | CRM-SP 32101 |
+| Solange Fernandes Massaferro Balbo | 005.177.938-22 | CRM-SP 48143 |
 
 Unimed-Rio Cooperativa de Trabalho Médido do Rio de Janeiro - ANS 39.332-1
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Frederico Araújo de Lucena</p></td><td><p>338.635.474-20</p></td><td><p>CRM-RJ 52.0039959-5</p></td></tr><tr><td><p>Susana Helena Paes de Oliveira</p></td><td><p>233.943.404-10</p></td><td><p>CRM-RJ 52.39516-6</p></td></tr><tr><td><p>Solange Couto Luiz</p></td><td><p>008.509.327-00</p></td><td><p>CRM-RJ 52.52097-9</p></td></tr><tr><td><p>Lia Rodrigues Pereira</p></td><td><p>779.075.237-53</p></td><td><p>CRM-RJ 52.42717-1</p></td></tr><tr><td><p>Márcia Menezes da Silva</p></td><td><p>199.620.962-00</p></td><td><p>CRM-RJ 52.0053611-8</p></td></tr><tr><td><p>Simone dos Santos Menezes</p></td><td><p>006.615.197-08</p></td><td><p>COREN-RJ 081.251</p></td></tr><tr><td><p>Simone Leal de Almeida Salles</p></td><td><p>046.369.117-25</p></td><td><p>COREN-RJ 000.361.715</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Frederico Araújo de Lucena | 338.635.474-20 | CRM-RJ 52.0039959-5 |
+| Susana Helena Paes de Oliveira | 233.943.404-10 | CRM-RJ 52.39516-6 |
+| Solange Couto Luiz | 008.509.327-00 | CRM-RJ 52.52097-9 |
+| Lia Rodrigues Pereira | 779.075.237-53 | CRM-RJ 52.42717-1 |
+| Márcia Menezes da Silva | 199.620.962-00 | CRM-RJ 52.0053611-8 |
+| Simone dos Santos Menezes | 006.615.197-08 | COREN-RJ 081.251 |
+| Simone Leal de Almeida Salles | 046.369.117-25 | COREN-RJ 000.361.715 |
 
 Unimed-Maceió - Cooperativa de Trabalho Médico - ANS 32.768-9
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Paulo Victor Diegues de Arecippo Junior</p></td><td><p>133.375.484-15</p></td><td><p>CRM-AL 1952</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Paulo Victor Diegues de Arecippo Junior | 133.375.484-15 | CRM-AL 1952 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

@@ -21,7 +21,18 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidades</p></td>      <td rowspan="1" colspan="1"><p>Datas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipe Vertical de Atuação (EVA, NAVE etc) Brasília/DF</p></td>      <td rowspan="1" colspan="1"><p>02 e 03 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cascavel/PR</p></td>      <td rowspan="1" colspan="1"><p>04 e 05 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Teresina/PI</p></td>      <td rowspan="1" colspan="1"><p>08 e 09 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Luís/MA</p></td>      <td rowspan="1" colspan="1"><p>11 e 12 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Londrina/PR</p></td>      <td rowspan="1" colspan="1"><p>22 e 23 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natal/RN</p></td>      <td rowspan="1" colspan="1"><p>05 e 06 de junho de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linhares/ES</p></td>      <td rowspan="1" colspan="1"><p>19 e 20 de junho de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vitoria/ES</p></td>      <td rowspan="1" colspan="1"><p>21 a 23 de junho de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aracajú/SE</p></td>      <td rowspan="1" colspan="1"><p>10 e 11 de julho de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recife/PE</p></td>      <td rowspan="1" colspan="1"><p>12 a 14 de julho de 2023</p></td>     </tr>    </tbody>   </table>
+| Unidades | Datas |
+| --- | --- |
+| Equipe Vertical de Atuação (EVA, NAVE etc) Brasília/DF | 02 e 03 de maio de 2023 |
+| Cascavel/PR | 04 e 05 de maio de 2023 |
+| Teresina/PI | 08 e 09 de maio de 2023 |
+| São Luís/MA | 11 e 12 de maio de 2023 |
+| Londrina/PR | 22 e 23 de maio de 2023 |
+| Natal/RN | 05 e 06 de junho de 2023 |
+| Linhares/ES | 19 e 20 de junho de 2023 |
+| Vitoria/ES | 21 a 23 de junho de 2023 |
+| Aracajú/SE | 10 e 11 de julho de 2023 |
+| Recife/PE | 12 a 14 de julho de 2023 |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

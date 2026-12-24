@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65242/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65242/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65242"
-sha256_texto: "5cb9cae207cd54e5be46bd87d573cd5e58fab0294e8767ec5b539a06233eeb6c"
+sha256_texto: "73912e01de8fd8bc641a9afc855e09c3dff3824eb26847f2551b8f6d677657ca"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 56, de 15 de junho de 2015
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PATRICK  			TOSTES DIAS MONTEIRO</p>  		</td>  		<td>  			<p>123.302.677-11</p>  		</td>  		<td>  			<p>10074.720279/2015-26</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WANLLER  			BRAGA DE SOUZA</p>  		</td>  		<td>  			<p>168.122.707-09</p>  		</td>  		<td>  			<p>10074.720224/2015-16</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| PATRICK TOSTES DIAS MONTEIRO | 123.302.677-11 | 10074.720279/2015-26 |
+| WANLLER BRAGA DE SOUZA | 168.122.707-09 | 10074.720224/2015-16 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -21,6 +21,16 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 01/2021, publicado no DOU de 04/08/2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Escola de Medicina Veterinária e Zootecnia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Anatomia, Patologia e Clínicas Veterinária</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Toxicologia Veterinária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.014211/2022-84</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 01/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Ord Classif Negro</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1°</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mucio Fernando Ferraro de Mendonça</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2°</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Nathalia dos Santos Wicpolt</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Emanuel Felipe de Oliveira Filho</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Campus: Salvador</td><td>Unidade: Escola de Medicina Veterinária e Zootecnia</td></tr>
+<tr><td colspan="2">Departamento: Anatomia, Patologia e Clínicas Veterinária</td><td>Área de Conhecimento: Toxicologia Veterinária</td></tr>
+<tr><td colspan="2">Classe: Adjunto A</td><td>Regime de Trabalho: DE</td></tr>
+<tr><td colspan="2">Processo: 23066.014211/2022-84</td><td>Vagas: 01, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 01/2021</td></tr>
+<tr><td>Ord Classif Geral</td><td>Ord Classif Negro</td><td>Nome</td></tr>
+<tr><td>1°</td><td></td><td>Mucio Fernando Ferraro de Mendonça</td></tr>
+<tr><td>2°</td><td>1º</td><td>Nathalia dos Santos Wicpolt</td></tr>
+<tr><td>3º</td><td></td><td>Emanuel Felipe de Oliveira Filho</td></tr>
+</table>
 
 DENISE VIEIRA DA SILVA

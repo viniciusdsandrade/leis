@@ -29,4 +29,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>NO_PROPOSTA</p></td><td><p>VALOR_PROPOSTA</p></td><td><p>CÓDIGO_EMENDA</p></td><td><p>VALOR_PARLAMENTAR</p></td><td><p>FUNCIONAL_PROGRAMÁTICA</p></td></tr><tr><td><p>MG</p></td><td><p>BARAO DE MONTE ALTO</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000281731201900</p></td><td><p>250.000,00</p></td><td><p>37310002</p></td><td><p>250.000,00</p></td><td><p>1030120152E890031</p></td></tr><tr><td><p>TO</p></td><td><p>CRIXAS DO TOCANTINS</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE CRIXAS-TO</p></td><td><p>36000281773201900</p></td><td><p>50.000,00</p></td><td><p>37750009</p></td><td><p>50.000,00</p></td><td><p>1030120152E890017</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CÓDIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | BARAO DE MONTE ALTO | FUNDO MUNICIPAL DE SAÚDE | 36000281731201900 | 250.000,00 | 37310002 | 250.000,00 | 1030120152E890031 |
+| TO | CRIXAS DO TOCANTINS | FUNDO MUNICIPAL DE SAÚDE DE CRIXAS-TO | 36000281773201900 | 50.000,00 | 37750009 | 50.000,00 | 1030120152E890017 |

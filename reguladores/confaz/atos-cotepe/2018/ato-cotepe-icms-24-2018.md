@@ -27,7 +27,9 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 ## ANEXO IV — BAHIA
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>BLENDCOFFEE COMERCIO EXPORTACAO E IMPORTACAO LTDA </p> </td> <td> <p>13.527.082/0002-50</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 4 | BLENDCOFFEE COMERCIO EXPORTACAO E IMPORTACAO LTDA | 13.527.082/0002-50 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

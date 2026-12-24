@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64793/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64793/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64793"
-sha256_texto: "37b72d49036501ade875d707df7094870184459a2c4e378777bf39e0cf7fa57d"
+sha256_texto: "27822fcff2048bf4cca85686ed05111fb4d9da54e191f2405e5b0742c938d89d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 33, de 2 de junho de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO-SP, no uso da atribui
 
 **Art.1º.** Declarar cancelada de ofício a Certidão Negativa de Débitos Relativos às Contribuições Previdenciárias e às de Terceiros nº 001172015-88888014, expedida em 08 de abril de 2015, abaixo relacionada, em conformidade com os dados constantes do respectivo dossiê administrativo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CEI  			Nº</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>DOSSIÊ  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>51.214.28014/76</p>  		</td>  		<td>  			<p>ZPP  			CONSTRUÇÕES E EMPREENDIMENTOS LTDA</p>  		</td>  		<td>  			<p>10010.002343/0615-15</p>  		</td>  	</tr>  </table>
+| CEI Nº | CONTRIBUINTE | DOSSIÊ Nº |
+| --- | --- | --- |
+| 51.214.28014/76 | ZPP CONSTRUÇÕES E EMPREENDIMENTOS LTDA | 10010.002343/0615-15 |
 
 **Art. 2º.** Este Ato Declaratório entra em vigor na data de sua publicação.
 

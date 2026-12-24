@@ -29,4 +29,7 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>PROCESSO</p></td><td rowspan="1" colspan="1"><p>NOME</p></td><td rowspan="1" colspan="1"><p>RMS</p></td><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td></tr><tr><td rowspan="1" colspan="1"><p>25000.008669/2019-99</p></td><td rowspan="1" colspan="1"><p>Leonardo Lamartine de Sousa</p></td><td rowspan="1" colspan="1"><p>1301036</p></td><td rowspan="1" colspan="1"><p>AM</p></td><td rowspan="1" colspan="1"><p>Manaus</p></td></tr><tr><td rowspan="1" colspan="1"><p>25000.010113/2018-81</p></td><td rowspan="1" colspan="1"><p>Sirleide Fernandes Coelho Macedo</p></td><td rowspan="1" colspan="1"><p>1300867</p></td><td rowspan="1" colspan="1"><p>AM</p></td><td rowspan="1" colspan="1"><p>Jutaí</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.008669/2019-99 | Leonardo Lamartine de Sousa | 1301036 | AM | Manaus |
+| 25000.010113/2018-81 | Sirleide Fernandes Coelho Macedo | 1300867 | AM | Jutaí |

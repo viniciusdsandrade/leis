@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UUF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>Nº DE LEITOS QUALIFICADOS</p></td><td><p>VALOR CUSTEIO</p><p>(R$ ANO)</p></td></tr><tr><td><p>500000</p></td><td><p>MMS</p></td><td><p>PONTA PORÃ</p></td><td><p>HOSPITAL REGIONAL</p><p>DR. JOSÉ SIMONE NETTO</p></td><td><p>2651610</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO TIPO II</p></td><td><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>10</p></td><td><p>1.230.137,60</p></td></tr></table>
+| IBGE | UUF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | Nº DE LEITOS QUALIFICADOS | VALOR CUSTEIO<br>(R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 500000 | MMS | PONTA PORÃ | HOSPITAL REGIONAL<br>DR. JOSÉ SIMONE NETTO | 2651610 | ESTADUAL | UTI ADULTO TIPO II | 82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA | 10 | 1.230.137,60 |

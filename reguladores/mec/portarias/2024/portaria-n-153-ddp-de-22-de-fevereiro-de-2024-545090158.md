@@ -29,7 +29,11 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Bárbara Santos Ventura</p></td>      <td rowspan="1" colspan="1"><p>8,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Alessandra Zaleski</p></td>      <td rowspan="1" colspan="1"><p>8,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3°</p></td>      <td rowspan="1" colspan="1"><p>Cassiane Jrayj de Melo</p></td>      <td rowspan="1" colspan="1"><p>8,00</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Bárbara Santos Ventura | 8,50 |
+| 2º | Alessandra Zaleski | 8,26 |
+| 3° | Cassiane Jrayj de Melo | 8,00 |
 
 Lista de pessoas candidatas com deficiência:
 

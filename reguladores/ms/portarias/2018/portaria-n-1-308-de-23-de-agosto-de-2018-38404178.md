@@ -39,7 +39,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 07 SP 08</p></td></tr><tr><td><p>II - Denominação: Hospital das Clínicas da Faculdade de Medicina de Marília</p></td></tr><tr><td><p>III - CNPJ: 24.082.016/0001-59</p></td></tr><tr><td><p>IV - CNES: 2025507</p></td></tr><tr><td><p>V - Endereço: Rua Aziz Atalhah, s/n°, Bairro: Fragata, Marília/SP, CEP: 17.519-101.</p></td></tr></table>
+I - Nº do SNT 3 51 07 SP 08
+
+II - Denominação: Hospital das Clínicas da Faculdade de Medicina de Marília
+
+III - CNPJ: 24.082.016/0001-59
+
+IV - CNES: 2025507
+
+V - Endereço: Rua Aziz Atalhah, s/n°, Bairro: Fragata, Marília/SP, CEP: 17.519-101.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

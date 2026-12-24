@@ -51,4 +51,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>241220</p></td><td><p>RN</p></td><td><p>SÃO JOSÉ DE MIPIBU</p></td><td><p>9383174</p></td><td><p>MUNICIPAL</p></td><td><p>37.216</p></td><td><p>Opção III</p></td><td><p>82.01 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO III</p></td><td><p>840.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 241220 | RN | SÃO JOSÉ DE MIPIBU | 9383174 | MUNICIPAL | 37.216 | Opção III | 82.01 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO III | 840.000,00 |

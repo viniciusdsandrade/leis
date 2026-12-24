@@ -29,7 +29,15 @@ PROTOCOLO
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>EXXONMOBIL EXPLORAÇÃO BRASIL LTDA.</p> </td> <td> <p>04.033.958/0018-88</p> </td> <td> <p>133.812.399.116</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA. – FPSO -Alexandre Gusmão</p> </td> <td> <p>10.456.016/0055-50</p> <p> </p> </td> <td> <p>87.333.248 (IE “centralizadora”)</p> </td> </tr><tr><td> <p>TOTALENERGIES EP BRASIL</p> <p>LTDA. - FPSO-Alexandre Gusmão</p> </td> <td> <p>02.461.767/0020-06</p> </td> <td> <p>87.430.72-3 (IE “centralizadora”).</p> </td> </tr><tr><td> <p>PRIO FORTE S/A. - FPSO-Frade – Campo de Frade</p> </td> <td> <p>08.926.302/0018-45</p> </td> <td> <p>14.474.60-9</p> </td> </tr><tr><td> <p>PRIO FORTE S/A. - FPSO-Forte – Campo de Albacora Leste</p> </td> <td> <p>08.926.302/0015-00</p> </td> <td> <p>14.474.17-0</p> </td> </tr><tr><td> <p>PRIO FORTE S/A.</p> </td> <td> <p>08.926.302/0001-05</p> </td> <td> <p>78.412.05-4</p> </td> </tr><tr><td> <p>GALP ENERGIA BRASIL S/A.</p> </td> <td> <p>16.974.249/0001-38</p> </td> <td> <p>11.052.819</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| EXXONMOBIL EXPLORAÇÃO BRASIL LTDA. | 04.033.958/0018-88 | 133.812.399.116 |
+| SHELL BRASIL PETRÓLEO LTDA. – FPSO -Alexandre Gusmão | 10.456.016/0055-50 | 87.333.248 (IE “centralizadora”) |
+| TOTALENERGIES EP BRASIL<br>LTDA. - FPSO-Alexandre Gusmão | 02.461.767/0020-06 | 87.430.72-3 (IE “centralizadora”). |
+| PRIO FORTE S/A. - FPSO-Frade – Campo de Frade | 08.926.302/0018-45 | 14.474.60-9 |
+| PRIO FORTE S/A. - FPSO-Forte – Campo de Albacora Leste | 08.926.302/0015-00 | 14.474.17-0 |
+| PRIO FORTE S/A. | 08.926.302/0001-05 | 78.412.05-4 |
+| GALP ENERGIA BRASIL S/A. | 16.974.249/0001-38 | 11.052.819 |
 
 ”.
 

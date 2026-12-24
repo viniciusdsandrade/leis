@@ -25,6 +25,8 @@ baixado_em: 2026-11-28
 
 **Nº 199 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento da empresa fabricante - convertedora a seguir identificadas para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p><strong>DENOMINAÇÃO</strong></p> </td> <td> <p><strong>ENDEREÇO</strong></p> </td> <td> <p><strong>CNPJ</strong></p> <p> </p> </td> <td> <p><strong>INSCRIÇÃO ESTADUAL</strong></p> </td> </tr><tr><td> <p>DUARTE &amp; SOUZA IND DE BOBINAS LTDA-ME</p> </td> <td> <p>RUA TUPINANCY, Nº 67</p> </td> <td> <p>20.051.465/0001-89</p> </td> <td> <p>0572589-53</p> </td> </tr></tbody></table>
+| **DENOMINAÇÃO** | **ENDEREÇO** | **CNPJ** | **INSCRIÇÃO ESTADUAL** |
+| --- | --- | --- | --- |
+| DUARTE &amp; SOUZA IND DE BOBINAS LTDA-ME | RUA TUPINANCY, Nº 67 | 20.051.465/0001-89 | 0572589-53 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

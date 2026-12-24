@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40050/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40050/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40050"
-sha256_texto: "3cf0b200c38bc5578ec8d9824d0017dd58a58cc38f52e5a18bab3a6c0e66256d"
+sha256_texto: "5d88d33aeff74aca22b589d0e6de409dbdc311d4fe97bf66bb30d11962a4211d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 24, de 7 de março de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** Autorizado o fornecimento de 7.500 (sete mil e quinhentos) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9822-13, Tipo vinho, cor amarelo, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>MARCA</p>    <p>COMERCIAL</p>    </td>    <td>    <p>QUANTIDADE</p>    <p>CAIXAS</p>    </td>    <td>    <p>QUANTIDADE</p>    <p>UNIDADES</p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO</p>    </td>   </tr>   <tr>    <td>    <p>SANTA ANA SELECCION </p>    </td>    <td>    <p>1.000</p>    </td>    <td>    <p>6.000</p>    </td>    <td>    <p>Vinho tinto de mesa seco, argentino, safra 2012, com graduação    alcoólica de 12,5º GL, em caixas com 06 garrafas de 1 L cada.</p>    </td>   </tr>   <tr>    <td>    <p>SANTA ANA SELECCION</p>    </td>    <td>    <p>250</p>    </td>    <td>    <p>1.500</p>    </td>    <td>    <p>Vinho branco de mesa seco, argentino, , safra 2012,    com graduação alcoólica de 12,5º GL, em caixas com 06 garrafas de 1L cada.</p>    </td>   </tr>  </table>
+| MARCA<br>COMERCIAL | QUANTIDADE<br>CAIXAS | QUANTIDADE<br>UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| SANTA ANA SELECCION | 1.000 | 6.000 | Vinho tinto de mesa seco, argentino, safra 2012, com graduação alcoólica de 12,5º GL, em caixas com 06 garrafas de 1 L cada. |
+| SANTA ANA SELECCION | 250 | 1.500 | Vinho branco de mesa seco, argentino, , safra 2012, com graduação alcoólica de 12,5º GL, em caixas com 06 garrafas de 1L cada. |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44743/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44743/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44743"
-sha256_texto: "e6cb3349a5637e4a7e95e1d5f5741e6583be96446050ce5cc200deb25093dbaa"
+sha256_texto: "471e1b125c3260e353f16f1cace8e7dc4229e69b06a8c11ea8d5223fb4789eaf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 141, de 12 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL NO RECIFE - PE, no uso das atribuições
 
 **Art. 1º** - Declarar, com fundamento no artigo 3º da Instrução Normativa SRF nº 504, de 03 de fevereiro de 2005, publicada no Diário Oficial da União de 09/02/2005, e alterações, CONCEDIDO o Registro Especial nº 04101/078 para a atividade de ENGARRAFADOR de bebidas alcoólicas ao estabelecimento de CNPJ nº 11.839.379/0001-44 da pessoa jurídica SERRA GRANDE INDÚSTRIA E COMÉRCIO DE BEBIDAS LTDA., situado na Rua Eurico Valois, 121, Livramento, Vitória de Santo Antão, PE - CEP 55.602-270. Tendo como linha de produtos fabricados:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade (ml) </p>    </td>   </tr>   <tr>    <td>    <p>SERRA GRANDE </p>    </td>    <td>    <p>600 e 965 </p>    </td>   </tr>  </table>
+| Marca Comercial | Capacidade (ml) |
+| --- | --- |
+| SERRA GRANDE | 600 e 965 |
 
 **Art. 2º** - Este ato entra em vigor na data de sua publicação.
 

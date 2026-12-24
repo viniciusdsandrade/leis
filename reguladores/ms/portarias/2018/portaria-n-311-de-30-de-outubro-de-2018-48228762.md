@@ -29,4 +29,7 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.086724/2017-10</p></td><td><p>DARIEL EVELIO DARIAS CASANOVA</p></td><td><p>5200678</p></td><td><p>GO</p></td><td><p>Aparecida de Goiânia</p></td></tr><tr><td><p>25000.088510/2017-88</p></td><td><p>DUNIA PAZ DELFIN</p></td><td><p>5200679</p></td><td><p>GO</p></td><td><p>Aparecida de Goiânia</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.086724/2017-10 | DARIEL EVELIO DARIAS CASANOVA | 5200678 | GO | Aparecida de Goiânia |
+| 25000.088510/2017-88 | DUNIA PAZ DELFIN | 5200679 | GO | Aparecida de Goiânia |

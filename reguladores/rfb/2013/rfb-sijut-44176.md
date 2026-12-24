@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44176/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44176/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44176"
-sha256_texto: "c771f5202049ede34d4f4573d341c2c6cc7ce42a267a19c8ef946619477f4911"
+sha256_texto: "a86ebee703b663b90e79449d140138e98acbd3dbc36c8a17e07870173bdd45e1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 10, de 25 de julho de 2013
@@ -25,7 +25,9 @@ O Inspetor - Chefe Substituto da Alfândega da Receita Federal do Brasil do Port
 
 **Art. 1º** Incluído no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME    </p>    </td>    <td>    <p>CPF    </p>    </td>    <td>    <p>PROCESSO    </p>    </td>   </tr>   <tr>    <td>    <p>DAVI    LAVAREDA KARBAGE </p>    </td>    <td>    <p>010.588.643-27    </p>    </td>    <td>    <p>11131.720900/2013-21    </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| DAVI LAVAREDA KARBAGE | 010.588.643-27 | 11131.720900/2013-21 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro retromencionado deverá, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - CAD-ADUANA, para fins da sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012.
 

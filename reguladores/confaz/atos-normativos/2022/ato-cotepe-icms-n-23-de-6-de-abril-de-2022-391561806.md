@@ -31,7 +31,9 @@ I - o item 38, ao Anexo II:
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>COMPANHIA CACIQUE DE CAFÉ SOLÚVEL</p></td>      <td rowspan="1" colspan="1"><p>78.588.415/0029-16</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 38 | COMPANHIA CACIQUE DE CAFÉ SOLÚVEL | 78.588.415/0029-16 |
 
 II - o item 11, ao Anexo IV:
 
@@ -39,7 +41,9 @@ II - o item 11, ao Anexo IV:
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>VOLCAFE LTDA</p></td>      <td rowspan="1" colspan="1"><p>61.100.772/0010-80</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 11 | VOLCAFE LTDA | 61.100.772/0010-80 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

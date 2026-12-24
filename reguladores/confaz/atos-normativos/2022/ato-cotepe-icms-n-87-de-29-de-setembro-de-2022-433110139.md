@@ -25,7 +25,12 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda e Planejamento do
 
 **Art. 1º** O campo referente ao Estado de São Paulo fica acrescido, com o item 1, ao Anexo Único do Ato COTEPE/ICMS nº 5, de 10 de janeiro de 2020, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>47.868.716/0001-79</p></td>      <td rowspan="1" colspan="1"><p>206.017.193.114</p></td>      <td rowspan="1" colspan="1"><p>VEDAX EQUIPAMENTOS HIDRAULICOS LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SÃO PAULO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>1</td><td>SP</td><td>47.868.716/0001-79</td><td>206.017.193.114</td><td>VEDAX EQUIPAMENTOS HIDRAULICOS LTDA</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

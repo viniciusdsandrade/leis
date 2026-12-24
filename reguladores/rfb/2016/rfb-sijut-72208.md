@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72208/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72208/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72208"
-sha256_texto: "8e3259eaeb80c8a5a80a7bc5aa40c97f907e22b170ed85b12cfca50cb033fa74"
+sha256_texto: "6b82a2928322f10b98f2d6e3175c49f098aa43a59081c19f7f8c8bab64d5b883"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo SRRF07 nº 8, de 10 de março de 2016
@@ -27,9 +27,17 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 7ª REGIÃO FISCAL, no uso da 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="3">  			<p>Quadro  			“A” - Produto a adquirir com suspensão do IPI  			do contribuinte substituído:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Descrição  			do Produto:    			</p>  		</td>  		<td>  			<p>Código  			Tipi</p>  		</td>  		<td>  			<p>Alíquota</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Folha  			de alumínio em bobina, liga    			</p>  		</td>  		<td>  			<p>7607.19.90</p>  		</td>  		<td>  			<p>5%</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="3">Quadro “A” - Produto a adquirir com suspensão do IPI do contribuinte substituído:</td></tr>
+<tr><td>Descrição do Produto:</td><td>Código Tipi</td><td>Alíquota</td></tr>
+<tr><td>Folha de alumínio em bobina, liga</td><td>7607.19.90</td><td>5%</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="3">  			<p>Quadro  			“B” - Produto a fabricar pelo contribuinte substituto:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Descrição  			do Produto:    			</p>  		</td>  		<td>  			<p>Código  			Tipi</p>  		</td>  		<td>  			<p>Alíquota</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Embalagens  			de alumínio descartáveis para produtos alimentícios  			  			</p>  		</td>  		<td>  			<p>7612.90.90</p>  		</td>  		<td>  			<p>10%</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="3">Quadro “B” - Produto a fabricar pelo contribuinte substituto:</td></tr>
+<tr><td>Descrição do Produto:</td><td>Código Tipi</td><td>Alíquota</td></tr>
+<tr><td>Embalagens de alumínio descartáveis para produtos alimentícios</td><td>7612.90.90</td><td>10%</td></tr>
+</table>
 
 **§ 1º** Este Regime Especial será exercido sob os termos e condições estabelecidos no Parecer SRRF07/Disit nº 3, de 10 de março de 2016, a seguir explicitados:
 

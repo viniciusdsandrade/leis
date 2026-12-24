@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5234/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5234/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5234"
-sha256_texto: "be42d92f308a0d189bb54bdb1651caf0b3532a1911b334b80884802427916d40"
+sha256_texto: "a3b7f446ee12255b31ad74191002175674c763c8000737a7f8c7530e92aee88c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 73, de 14 de outubro de 2010
@@ -27,7 +27,19 @@ Artigo único. Dar publicidade ao número total de parcelamentos deferidos e o r
 
 RF PARCELAMENTO DEFERIDO VALOR PARCELADO (R$) 1 2.126 68.655.901 2 1.613 50.150.954 3 1.153 26.607.021 4 1.929 46.848.775 5 1.570 28.867.874 6 2.552 56.942.373 7 3.143 73.190.283 8 7.572 228.843.972 9 2.659 226.194.911 10 1.632 28.475.474 TOTAL 25.949 834.777.538
 
-<table>   <tbody><tr>    <td>    <p>RF</p>     </td>    <td>    <p>PARCELAMENTO DEFERIDO</p>    </td>    <td>    <p>VALOR PARCELADO (R$)</p>    </td>    </tr>    <tr>    <td>    <p>1</p>    </td>    <td>    <p>2.126</p>    </td>    <td>     <p>68.655.901</p>    </td>    </tr>   <tr>    <td>    <p>2</p>    </td>    <td>     <p>1.613</p>    </td>    <td>    <p>50.150.954</p>    </td>    </tr>   <tr>    <td>     <p>3</p>    </td>    <td>    <p>1.153</p>    </td>    <td>    <p>26.607.021</p>     </td>    </tr>   <tr>    <td>    <p>4</p>    </td>    <td>    <p>1.929</p>     </td>    <td>    <p>46.848.775</p>    </td>    </tr>   <tr>    <td>    <p>5</p>     </td>    <td>    <p>1.570</p>    </td>    <td>    <p>28.867.874</p>    </td>    </tr>    <tr>    <td>    <p>6</p>    </td>    <td>    <p>2.552</p>    </td>    <td>     <p>56.942.373</p>    </td>    </tr>   <tr>    <td>    <p>7</p>    </td>    <td>     <p>3.143</p>    </td>    <td>    <p>73.190.283</p>    </td>    </tr>   <tr>    <td>     <p>8</p>    </td>    <td>    <p>7.572</p>    </td>    <td>    <p>228.843.972</p>     </td>    </tr>   <tr>    <td>    <p>9</p>    </td>    <td>    <p>2.659</p>     </td>    <td>    <p>226.194.911</p>    </td>    </tr>   <tr>    <td>    <p>10</p>     </td>    <td>    <p>1.632</p>    </td>    <td>    <p>28.475.474</p>    </td>    </tr>    <tr>    <td>    <p>TOTAL</p>    </td>    <td>    <p>25.949</p>    </td>    <td>     <p>834.777.538</p>    </td>    </tr>  </tbody></table>
+| RF | PARCELAMENTO DEFERIDO | VALOR PARCELADO (R$) |
+| --- | --- | --- |
+| 1 | 2.126 | 68.655.901 |
+| 2 | 1.613 | 50.150.954 |
+| 3 | 1.153 | 26.607.021 |
+| 4 | 1.929 | 46.848.775 |
+| 5 | 1.570 | 28.867.874 |
+| 6 | 2.552 | 56.942.373 |
+| 7 | 3.143 | 73.190.283 |
+| 8 | 7.572 | 228.843.972 |
+| 9 | 2.659 | 226.194.911 |
+| 10 | 1.632 | 28.475.474 |
+| TOTAL | 25.949 | 834.777.538 |
 
 **Parágrafo único.** O demonstrativo dos parcelamentos deferidos pela RFB encontra-se disponível na página da Secretaria da Receita Federal do Brasil na Internet no endereço eletrônico .
 

@@ -45,6 +45,11 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Código de incentivo</p></td><td><p>NUP SEI</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td><td><p>Valor repassado anualmente</p></td></tr><tr><td><p>SC</p></td><td><p>Caçador</p></td><td><p>420300</p></td><td><p>9417036</p></td><td><p>Opção III</p></td><td><p>82.41</p></td><td><p>25000.012110/2019-63</p></td><td><p>Municipal</p></td><td><p>60973</p></td><td><p>R$ 1.200.000,00</p></td></tr><tr><td></td><td><p>Criciúma</p></td><td><p>420460</p></td><td><p>9550348</p></td><td><p>Opção V</p></td><td><p>82.42</p></td><td><p>25000.203402/2018-22</p></td><td><p>Municipal</p></td><td><p>60293</p></td><td><p>R$ 2.100.000,00</p></td></tr><tr><td></td><td><p>Videira</p></td><td><p>421930</p></td><td><p>9649735</p></td><td><p>Opção III</p></td><td><p>82.41</p></td><td><p>25000.013140/2019-97</p></td><td><p>Municipal</p></td><td><p>90836</p></td><td><p>R$ 1.200.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 4.500.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Código de incentivo | NUP SEI | Gestão | Proposta | Valor repassado anualmente |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Caçador | 420300 | 9417036 | Opção III | 82.41 | 25000.012110/2019-63 | Municipal | 60973 | R$ 1.200.000,00 |
+|  | Criciúma | 420460 | 9550348 | Opção V | 82.42 | 25000.203402/2018-22 | Municipal | 60293 | R$ 2.100.000,00 |
+|  | Videira | 421930 | 9649735 | Opção III | 82.41 | 25000.013140/2019-97 | Municipal | 90836 | R$ 1.200.000,00 |
+| TOTAL | R$ 4.500.000,00 |  |  |  |  |  |  |  |  |
 
 KLEY DAPO 25000.031479/2019-75

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43591/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43591/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43591"
-sha256_texto: "38d8f7e4644ecc56f52910c1acc265d10f412fec7c4eb67d04bbceecaf8aec5a"
+sha256_texto: "26af8e536bbff234a63f3716d51d4bd7924cdf5747c5e94c24fa7c378e32e820"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/IMP nº 10, de 4 de julho de 2013
@@ -41,4 +41,9 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>13.517.132/0001-37 </p>    </td>    <td>    <p>CACHAÇA JACOBINA OURO (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>13.517.132/0001-37 </p>    </td>    <td>    <p>CACHAÇA JACOBINA OURO (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>   <tr>    <td>    <p>13.517.132/0001-37 </p>    </td>    <td>    <p>CACHAÇA JACOBINA PRATA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>13.517.132/0001-37 </p>    </td>    <td>    <p>CACHAÇA JACOBINA PRATA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 13.517.132/0001-37 | CACHAÇA JACOBINA OURO (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 13.517.132/0001-37 | CACHAÇA JACOBINA OURO (RECIPIENTE NAO-RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | K |
+| 13.517.132/0001-37 | CACHAÇA JACOBINA PRATA (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 13.517.132/0001-37 | CACHAÇA JACOBINA PRATA (RECIPIENTE NAO-RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | K |

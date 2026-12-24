@@ -23,7 +23,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de Incêndio Florestal, COBRADE: 1.4.1.3.1, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>N°</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td></tr><tr><td rowspan="1" colspan="1"><p>01</p></td><td rowspan="1" colspan="1"><p>Corumbá</p></td></tr><tr><td rowspan="1" colspan="1"><p>02</p></td><td rowspan="1" colspan="1"><p>Ladário</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 01 | Corumbá |
+| 02 | Ladário |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

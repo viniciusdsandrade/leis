@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4196/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4196/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4196"
-sha256_texto: "e33672b3c800305163e5e499fae61523b1761cf6ee103eb7aafe988ed9cc0826"
+sha256_texto: "fef74c2702a7cf0ca9058f4d3c01bd06acbcc7817a5ddfcfbf13a018c4e65257"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 26, de 30 de abril de 2003
@@ -35,4 +35,6 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL EMPRESA FABRICANTE MARCA COMERCIAL VIGÊNCIA III-R SAMPOERNA TABACOS AMÉRICA LATINA LTDA. SAMPOERNA X-TRA SLIMS 29/01/2003
 
-<table>   <tbody><tr>    <td>    <p><strong>CLASSE FISCAL</strong></p>    </td>    <td>    <p><strong>EMPRESA FABRICANTE</strong></p>     </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>    </td>    <td>    <p><strong>VIGÊNCIA</strong></p>    </td>    </tr>    <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>SAMPOERNA    TABACOS AMÉRICA LATINA LTDA.</p>    </td>    <td>     <p>SAMPOERNA    X-TRA SLIMS</p>    </td>    <td>    <p>29/01/2003</p>    </td>    </tr>  </tbody></table>
+| **CLASSE FISCAL** | **EMPRESA FABRICANTE** | **MARCA COMERCIAL** | **VIGÊNCIA** |
+| --- | --- | --- | --- |
+| III-R | SAMPOERNA TABACOS AMÉRICA LATINA LTDA. | SAMPOERNA X-TRA SLIMS | 29/01/2003 |

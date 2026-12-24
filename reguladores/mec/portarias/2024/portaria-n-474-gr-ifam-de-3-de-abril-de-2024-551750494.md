@@ -21,19 +21,36 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO AMAZONAS -
 
 **Art. 1º** ALTERAR, na Estrutura Organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Presidente Figueiredo, as Funções Gratificadas das Coordenações, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>PARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão da Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão de Contratos</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>      <td rowspan="1" colspan="1"><p>FG-05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Assistência ao Estudante</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Estágio</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Extensão</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação do Curso Técnico em Eletrotécnica</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | DE | PARA |
+| --- | --- | --- |
+| Coordenação de Gestão da Tecnologia da Informação | FG-01 | FG-02 |
+| Coordenação de Gestão de Contratos | S/F | FG-05 |
+| Coordenação de Assistência ao Estudante | FG-02 | FG-01 |
+| Coordenação de Estágio | S/F | FG-04 |
+| Coordenação de Extensão | S/F | FG-04 |
+| Coordenação do Curso Técnico em Eletrotécnica | FCC | S/F |
 
 **Art. 2º** ALTERAR, na Estrutura Organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Presidente Figueiredo, a Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Biblioteca</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARA</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Biblioteca</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>     </tr>    </tbody>   </table>
+|  | NOMENCLATURA | CÓDIGO |
+| --- | --- | --- |
+| DE | Biblioteca | S/F |
+| PARA | Coordenação de Biblioteca | FG-04 |
 
 **Art. 3º** ALTERAR, na Estrutura Organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Presidente Figueiredo, a nomenclatura da Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Pesquisa - COPESQ</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARA</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Pesquisa, Pós-Graduação e Inovação - CPPI</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+|  | NOMENCLATURA | CÓDIGO |
+| --- | --- | --- |
+| DE | Coordenação de Pesquisa - COPESQ | FG-02 |
+| PARA | Coordenação de Pesquisa, Pós-Graduação e Inovação - CPPI |  |
 
 **Art. 4º** CRIAR, na Estrutura Organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Presidente Figueiredo, as Coordenações, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Administração, Logística e Manutenção</p></td>      <td rowspan="1" colspan="1"><p>DAP</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação EJA-EPT Agroindústria</p></td>      <td rowspan="1" colspan="1"><p>DEPE</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Unidades Educacionais de Produção</p></td>      <td rowspan="1" colspan="1"><p>DEPE</p></td>      <td rowspan="1" colspan="1"><p>FG-05</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação de Administração, Logística e Manutenção | DAP | FG-04 |
+| Coordenação EJA-EPT Agroindústria | DEPE | FCC |
+| Coordenação de Unidades Educacionais de Produção | DEPE | FG-05 |
 
 **Art. 5º** Esta Portaria entra em vigor, retroativamente, a partir de 1º/04/2024.
 

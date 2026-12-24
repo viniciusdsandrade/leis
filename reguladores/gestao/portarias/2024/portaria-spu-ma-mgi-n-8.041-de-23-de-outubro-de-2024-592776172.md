@@ -21,7 +21,9 @@ O SUPERINTENDENTE DO PATRIMÔNIO DA UNIÃO NO ESTADO DO MARANHÃO, no uso das at
 
 **Art. 1º** Autorizar a realização dos procedimentos para remição de aforamento, do bem a seguir discriminado, nos termos das Leis nº 9.636, de 15 de maio de 1998, e nº 13.240, de 30 de dezembro de 2015, e da Instrução Normativa nº 03, de 9 de novembro de 2016, e nas demais normas aplicáveis.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RIP</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0921.0104790-07</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>São Luís</p></td>      <td rowspan="1" colspan="1"><p>BR 135, KM 03, Nº 03, Bairro Tibiri, São Luís/MA</p></td>      <td rowspan="1" colspan="1"><p>Terreno</p></td>      <td rowspan="1" colspan="1"><p>6.667,00 m²</p></td>     </tr>    </tbody>   </table>
+| RIP | UF | Município | Logradouro | Descrição | Área |
+| --- | --- | --- | --- | --- | --- |
+| 0921.0104790-07 | MA | São Luís | BR 135, KM 03, Nº 03, Bairro Tibiri, São Luís/MA | Terreno | 6.667,00 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -29,4 +29,7 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>N° DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RJ</p></td><td><p>VASSOURAS</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000304567202000</p></td><td><p>30390006</p></td><td><p>600.000,00</p></td><td><p>700.000,00</p></td><td><p>1030150192E890033</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>39420008</p></td><td><p>100.000,00</p></td><td></td><td><p>1030150192E890033</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | N° DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | VASSOURAS | FUNDO MUNICIPAL DE SAÚDE | 36000304567202000 | 30390006 | 600.000,00 | 700.000,00 | 1030150192E890033 |
+|  |  |  |  | 39420008 | 100.000,00 |  | 1030150192E890033 |

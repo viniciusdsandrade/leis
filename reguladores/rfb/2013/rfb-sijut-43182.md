@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43182/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43182/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43182"
-sha256_texto: "2a3a7121cea896a22e1eb35cc83b0b31fdd67e2235d67378d4753fd419442ab1"
+sha256_texto: "5651b48a6ac17ec32081df953c9d4d375066eb50b9c69649f19782e4f0fdd17d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 15, de 24 de maio de 2013
@@ -31,4 +31,18 @@ DARIO DA SILVA BRAYNER FILHO
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Nome do veículo: Ford Transit 350 L Bus </p>    </td>   </tr>   <tr>    <td>    <p>Versão: 350L Bus </p>    </td>   </tr>   <tr>    <td>    <p>Capacidade de transporte: 14 (quatorze) pessoas,    incluindo o motorista </p>    </td>   </tr>   <tr>    <td>    <p>Tipo de ignição: por compressão (diesel) </p>    </td>   </tr>   <tr>    <td>    <p>Cilindradas: 2.198 cm3 </p>    </td>   </tr>   <tr>    <td>    <p>Marca: Ford Motor Company </p>    </td>   </tr>   <tr>    <td>    <p>Fabricante: Ford Motor Company</p>    </td>   </tr>   <tr>    <td>    <p>Ano/modelo: 2013/2014</p>    </td>   </tr>  </table>
+Nome do veículo: Ford Transit 350 L Bus
+
+Versão: 350L Bus
+
+Capacidade de transporte: 14 (quatorze) pessoas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 2.198 cm3
+
+Marca: Ford Motor Company
+
+Fabricante: Ford Motor Company
+
+Ano/modelo: 2013/2014

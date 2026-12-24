@@ -29,7 +29,9 @@ PROTOCOLO
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM / SUBITEM</p> </td> <td> <p></p> <p>DESCRIÇÃO DAS MERCADORIAS</p> <p></p> </td> <td> <p></p> <p>NCM/SH</p> <p></p> </td> <td> <p></p> <p>MVA-ST ORIGINAL (%)</p> <p></p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>Material para andaimes, para armações (cofragens) e para escoramentos, (inclusive armações prontas, para estruturas de concreto armado ou argamassa armada), eletrocalhas e perfilados de ferro fundido, ferro ou aço, próprios para construção, exceto treliças de aço</p> </td> <td> <p>7308.40.00,</p> <p>7308.90</p> </td> <td> <p>39</p> </td> </tr></tbody></table>
+| ITEM / SUBITEM | DESCRIÇÃO DAS MERCADORIAS | NCM/SH | MVA-ST ORIGINAL (%) |
+| --- | --- | --- | --- |
+| 59 | Material para andaimes, para armações (cofragens) e para escoramentos, (inclusive armações prontas, para estruturas de concreto armado ou argamassa armada), eletrocalhas e perfilados de ferro fundido, ferro ou aço, próprios para construção, exceto treliças de aço | 7308.40.00,<br>7308.90 | 39 |
 
 ”.
 

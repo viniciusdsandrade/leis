@@ -37,4 +37,7 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>PFVS Mensal (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430000</p></td>      <td rowspan="1" colspan="1"><p>SES/RS</p></td>      <td rowspan="1" colspan="1"><p>322.849,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431140</p></td>      <td rowspan="1" colspan="1"><p>Lajeado</p></td>      <td rowspan="1" colspan="1"><p>313.392,69</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | Município | PFVS Mensal (R$) |
+| --- | --- | --- | --- |
+| RS | 430000 | SES/RS | 322.849,08 |
+| RS | 431140 | Lajeado | 313.392,69 |

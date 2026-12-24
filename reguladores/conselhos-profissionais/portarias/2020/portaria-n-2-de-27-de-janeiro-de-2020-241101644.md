@@ -31,7 +31,14 @@ Considerando o disposto no artigo 468, §2º, da Consolidação das Lei do Traba
 
 **Art. 1º.** Reduzir a Gratificação das Funções de Confiança do CRF-SP relativas aos cargos de Coordenador, Assessor Técnico, Gerência Tática, Gerência Estratégica, Gerência Geral e Superintendência nas seguintes proporções:
 
-<table><tr></tr><tr><td><p>FUNÇÃO DE CONFIANÇA</p></td><td><p>PERCENTUAL DE REDUÇÃO</p></td></tr><tr><td><p>COORDENADOR</p></td><td><p>10% (dez por cento)</p></td></tr><tr><td><p>ASSESSOR TÉCNICO</p></td><td><p>15% (quinze por cento)</p></td></tr><tr><td><p>GERÊNCIA TÁTICA</p></td><td><p>15% (quinze por cento)</p></td></tr><tr><td><p>GERÊNCIA ESTRATÉGICA</p></td><td><p>20% (vinte por cento)</p></td></tr><tr><td><p>GERÊNCIA GERAL</p></td><td><p>20% (vinte por cento)</p></td></tr><tr><td><p>SUPERINTENDÊNCIA</p></td><td><p>25% (vinte e cinco por cento)</p></td></tr></table>
+| FUNÇÃO DE CONFIANÇA | PERCENTUAL DE REDUÇÃO |
+| --- | --- |
+| COORDENADOR | 10% (dez por cento) |
+| ASSESSOR TÉCNICO | 15% (quinze por cento) |
+| GERÊNCIA TÁTICA | 15% (quinze por cento) |
+| GERÊNCIA ESTRATÉGICA | 20% (vinte por cento) |
+| GERÊNCIA GERAL | 20% (vinte por cento) |
+| SUPERINTENDÊNCIA | 25% (vinte e cinco por cento) |
 
 **Art. 2º.** As alterações dispostas nesta Portaria serão implementadas a partir da folha de pagamento da competência de março de 2020 (01/03/2020).
 

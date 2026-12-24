@@ -45,6 +45,13 @@ CRONOGRAMA DOS EVENTOS
 
 3.3 Incorporação Especial
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>INCORPORAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>LOCAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(1 a Turma) - MN-RC</p><p>7 de março</p></td>      <td rowspan="1" colspan="1"><p>Centro de Instrução Almirante Alexandrino (CIAA) do Comando do 1º Distrito Naval.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(2 a Turma) - MN-RC</p><p>4 de julho</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">2022</td></tr>
+<tr><td colspan="2">INCORPORAÇÃO</td></tr>
+<tr><td>DATA</td><td>LOCAL</td></tr>
+<tr><td>(1 a Turma) - MN-RC<br>7 de março</td><td>Centro de Instrução Almirante Alexandrino (CIAA) do Comando do 1º Distrito Naval.</td></tr>
+<tr><td>(2 a Turma) - MN-RC<br>4 de julho</td><td></td></tr>
+</table>
 
 " (NR)

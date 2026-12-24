@@ -21,7 +21,34 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, consider
 
 **Art. 1º** Fica declarada extinta, em razão do pedido de desistência, as autorizações conferidas à Fundação Nazaré de Comunicação, inscrita no CNPJ nº 83.369.470/0001-54, por meio da Portaria nº 63, de 20 de janeiro de 2004, publicada no Diário Oficial da União de 26/01/2004, para a execução do serviço de retransmissão de televisão nas seguintes localidades e canais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Localidade</p></td>      <td rowspan="1" colspan="1"><p>Canal Analógico</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Almeirim/PA</p></td>      <td rowspan="1" colspan="1"><p>21 analógico</p></td>      <td rowspan="1" colspan="1"><p>30 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Almeirim (Monte Dourado)/PA</p></td>      <td rowspan="1" colspan="1"><p>27 analógico</p></td>      <td rowspan="1" colspan="1"><p>31 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá/AP</p></td>      <td rowspan="1" colspan="1"><p>7 analógico</p></td>      <td rowspan="1" colspan="1"><p>51 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Borba/AM</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>27 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Codajás/AM</p></td>      <td rowspan="1" colspan="1"><p>27 analógico</p></td>      <td rowspan="1" colspan="1"><p>28 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conceição do Araguaia/PA</p></td>      <td rowspan="1" colspan="1"><p>30 analógico</p></td>      <td rowspan="1" colspan="1"><p>31 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dom Eliseu/PA</p></td>      <td rowspan="1" colspan="1"><p>2+ analógico</p></td>      <td rowspan="1" colspan="1"><p>31 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guajará-Mirim/RO</p></td>      <td rowspan="1" colspan="1"><p>13 analógico</p></td>      <td rowspan="1" colspan="1"><p>32 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Humaitá/AM</p></td>      <td rowspan="1" colspan="1"><p>31 analógico</p></td>      <td rowspan="1" colspan="1"><p>28 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itacoatiara/AM</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>27 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manacapuru/AM</p></td>      <td rowspan="1" colspan="1"><p>14 analógico</p></td>      <td rowspan="1" colspan="1"><p>27 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maués/AM</p></td>      <td rowspan="1" colspan="1"><p>7 analógico</p></td>      <td rowspan="1" colspan="1"><p>27 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Monte Alegre/PA</p></td>      <td rowspan="1" colspan="1"><p>42 analógico</p></td>      <td rowspan="1" colspan="1"><p>30 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novo Repartimento/PA</p></td>      <td rowspan="1" colspan="1"><p>13+ analógico</p></td>      <td rowspan="1" colspan="1"><p>30 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Oiapoque/AP</p></td>      <td rowspan="1" colspan="1"><p>9+ analógico</p></td>      <td rowspan="1" colspan="1"><p>51 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parintins/AM</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>27 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pinheiro/MA</p></td>      <td rowspan="1" colspan="1"><p>25 analógico</p></td>      <td rowspan="1" colspan="1"><p>43 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ponta de Pedras/PA</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>31 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Redenção/PA</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>31 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salvaterra/PA</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>31 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santana/AP</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>51 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Soure/PA</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>31 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantinópolis/TO</p></td>      <td rowspan="1" colspan="1"><p>9 analógico</p></td>      <td rowspan="1" colspan="1"><p>14 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tomé-Açu/PA</p></td>      <td rowspan="1" colspan="1"><p>23 analógico</p></td>      <td rowspan="1" colspan="1"><p>31 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tucuruí/PA</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>38 digital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Viseu/PA</p></td>      <td rowspan="1" colspan="1"><p>11 analógico</p></td>      <td rowspan="1" colspan="1"><p>30 digital</p></td>     </tr>    </tbody>   </table>
+| Localidade | Canal Analógico | Canal Digital |
+| --- | --- | --- |
+| Almeirim/PA | 21 analógico | 30 digital |
+| Almeirim (Monte Dourado)/PA | 27 analógico | 31 digital |
+| Amapá/AP | 7 analógico | 51 digital |
+| Borba/AM |  | 27 digital |
+| Codajás/AM | 27 analógico | 28 digital |
+| Conceição do Araguaia/PA | 30 analógico | 31 digital |
+| Dom Eliseu/PA | 2+ analógico | 31 digital |
+| Guajará-Mirim/RO | 13 analógico | 32 digital |
+| Humaitá/AM | 31 analógico | 28 digital |
+| Itacoatiara/AM |  | 27 digital |
+| Manacapuru/AM | 14 analógico | 27 digital |
+| Maués/AM | 7 analógico | 27 digital |
+| Monte Alegre/PA | 42 analógico | 30 digital |
+| Novo Repartimento/PA | 13+ analógico | 30 digital |
+| Oiapoque/AP | 9+ analógico | 51 digital |
+| Parintins/AM |  | 27 digital |
+| Pinheiro/MA | 25 analógico | 43 digital |
+| Ponta de Pedras/PA |  | 31 digital |
+| Redenção/PA |  | 31 digital |
+| Salvaterra/PA |  | 31 digital |
+| Santana/AP |  | 51 digital |
+| Soure/PA |  | 31 digital |
+| Tocantinópolis/TO | 9 analógico | 14 digital |
+| Tomé-Açu/PA | 23 analógico | 31 digital |
+| Tucuruí/PA |  | 38 digital |
+| Viseu/PA | 11 analógico | 30 digital |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

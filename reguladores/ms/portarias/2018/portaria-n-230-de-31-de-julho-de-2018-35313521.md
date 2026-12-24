@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.436121/2017-73</p></td><td><p>ALANNA PAULA MARQUE SIMÃO</p></td><td><p>5200594</p></td><td><p>GO</p></td><td><p>APARECIDA DE GOIÂNIA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.436121/2017-73 | ALANNA PAULA MARQUE SIMÃO | 5200594 | GO | APARECIDA DE GOIÂNIA |

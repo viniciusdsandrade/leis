@@ -77,11 +77,21 @@ Cláusula vigésima quinta A distribuidora a que se refere a alínea "c" do inci
 
 OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS
 
-<table><tr><td>      <p>               UF             </p>     </td>     <td colspan="3">      <p>               Álcool Hidratado             </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td>      <p>               Internas             </p>     </td>     <td colspan="2">      <p>               Interestaduais             </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td>      <p>               Alíquota 25%             </p>     </td>     <td>      <p>               Alíquota 7%             </p>     </td>     <td>      <p>               Alíquota 12%             </p>     </td>    </tr><tr><td>      <p>               MS             </p>     </td>     <td>      <p>               53,80%             </p>     </td>     <td>      <p>               90,71%             </p>     </td>     <td>      <p>               80,46%             </p>     </td>    </tr></table>
+<table>
+<tr><td>UF</td><td colspan="3">Álcool Hidratado</td></tr>
+<tr><td></td><td>Internas</td><td colspan="2">Interestaduais</td></tr>
+<tr><td></td><td>Alíquota 25%</td><td>Alíquota 7%</td><td>Alíquota 12%</td></tr>
+<tr><td>MS</td><td>53,80%</td><td>90,71%</td><td>80,46%</td></tr>
+</table>
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">      <p>               UF             </p>     </td>     <td colspan="2">      <p>               Gasolina Automotiva             </p>     </td>    </tr><tr><td>      <p>               Internas             </p>     </td>     <td>      <p>               Interestaduais             </p>     </td>    </tr><tr><td>      <p>               MS             </p>     </td>     <td>      <p>               130,05%             </p>     </td>     <td>      <p>               206,73%             </p>     </td>    </tr><tr><td>      <p>               RN             </p>     </td>     <td>      <p>               104,82%             </p>     </td>     <td>      <p>               173,09%"             </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>MS</td><td>130,05%</td><td>206,73%</td></tr>
+<tr><td>RN</td><td>104,82%</td><td>173,09%"</td></tr>
+</table>
 
 **Cláusula quarta** Fica revogado o inciso I da cláusula primeira do Convênio ICMS 72/99, de 22 de outubro de 1999.
 

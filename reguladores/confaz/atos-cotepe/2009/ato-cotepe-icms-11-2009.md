@@ -27,7 +27,8 @@ Altera o Anexo Único do ATO COTEPE/ICMS nº 19/07, que divulga relação dos co
 
 “
 
-<table><tr><td>      <p>                        18         </p><p></p>                          </td>               <td>      <p>                                  ALL -    AMÉRICA LATINA LOGÍSTICA MALHA NORTE S.                                                A         </p><p></p>                          </td>               <td>      <p>                                  FERRONORTE                                                </p><p></p>                          </td>               <td>      <p>                        Mato Grosso, Mato Grosso do Sul e São Paulo                     </p>                  <p>                       </p><p></p>                  </td>              </tr></table>
+| 18 | ALL - AMÉRICA LATINA LOGÍSTICA MALHA NORTE S. A | FERRONORTE | Mato Grosso, Mato Grosso do Sul e São Paulo |
+| --- | --- | --- | --- |
 
 ”.
 

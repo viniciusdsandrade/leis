@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANO TOLFO</p></td>      <td rowspan="1" colspan="1"><p>8,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANDERSON SASAKI VASQUES PACHECO</p></td>      <td rowspan="1" colspan="1"><p>8,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ALESSANDRA CASSOL</p></td>      <td rowspan="1" colspan="1"><p>8,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>ALESSANDRA KNOLL</p></td>      <td rowspan="1" colspan="1"><p>8,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>ANA PAULA KIELING</p></td>      <td rowspan="1" colspan="1"><p>8,01</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | CRISTIANO TOLFO | 8,58 |
+| 2º | ANDERSON SASAKI VASQUES PACHECO | 8,51 |
+| 3º | ALESSANDRA CASSOL | 8,46 |
+| 4º | ALESSANDRA KNOLL | 8,03 |
+| 5º | ANA PAULA KIELING | 8,01 |
 
 Lista de Pessoas com Deficiência:
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53422/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53422/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53422"
-sha256_texto: "43aff1067a86fb296c8eb8674147886a34242937ea1ca91b61d0a9c6868581e0"
+sha256_texto: "144e4c043ec95e9d66a924b8fe3e4248155b39fb0223104fffb8823de69c5712"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 26, de 17 de junho de 2014
@@ -31,4 +31,9 @@ JOSÉ HONORATO SOUSA
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(ml)</p>  		</td>  		<td>  			<p>TIPO  			DE VASILHAME</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6.048.256/0001-55</p>  		</td>  		<td>  			<p>TURMALINA  			DA SERRA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>RETORNÁVEL</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06.048.256/0001-55</p>  		</td>  		<td>  			<p>TURMALINA  			DA SERRA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>RETORNÁVEL</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06.048.256/0001-55</p>  		</td>  		<td>  			<p>TURMALINA  			DA SERRA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>NÃO  			RETORNÁVEL</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06.048.256/0001-55</p>  		</td>  		<td>  			<p>TURMALINA  			DA SERRA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>RETORNÁVEL</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (ml) | TIPO DE VASILHAME | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- | --- |
+| 6.048.256/0001-55 | TURMALINA DA SERRA | De 671ml até 1000ml | RETORNÁVEL | 2208.40.00 | L |
+| 06.048.256/0001-55 | TURMALINA DA SERRA | De 181ml até 375ml | RETORNÁVEL | 2208.40.00 | I |
+| 06.048.256/0001-55 | TURMALINA DA SERRA | De 181ml até 375ml | NÃO RETORNÁVEL | 2208.40.00 | H |
+| 06.048.256/0001-55 | TURMALINA DA SERRA | De 376ml até 670ml | RETORNÁVEL | 2208.40.00 | K |

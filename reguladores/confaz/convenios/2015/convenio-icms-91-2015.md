@@ -99,7 +99,15 @@ II - outras condições não previstas nesta cláusula para concessão da anisti
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td colspan="2"> <p>Contribuinte com faturamento anual até R$ 2,52 milhões</p> </td> <td colspan="2"> <p>Contribuinte com faturamento anual acima de R$ 2,52 milhões</p> </td> </tr><tr><td> <p>Valor total do débito</p> </td> <td> <p>N º máximo de parcelas</p> </td> <td> <p>Valor total do débito</p> </td> <td> <p>N º máximo de parcelas</p> </td> </tr><tr><td> <p>De 400 a 10.000                </p> </td> <td> <p>15</p> </td> <td> <p>De 400 a 10.000</p> </td> <td> <p>10</p> </td> </tr><tr><td> <p>De 10.001 a 20.000</p> </td> <td> <p>18</p> </td> <td> <p>De 10.001 a 20.000</p> </td> <td> <p>15</p> </td> </tr><tr><td> <p>De 20.001 a 40.000</p> </td> <td> <p>20</p> </td> <td> <p>De 20.001 a 40.000</p> </td> <td> <p>18</p> </td> </tr><tr><td> <p>A partir de 40.001</p> </td> <td> <p>30</p> </td> <td> <p>De 40.001 a 60.000</p> </td> <td> <p>20</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p>A partir de 60.001              </p> </td> <td> <p>30</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Contribuinte com faturamento anual até R$ 2,52 milhões</td><td colspan="2">Contribuinte com faturamento anual acima de R$ 2,52 milhões</td></tr>
+<tr><td>Valor total do débito</td><td>N º máximo de parcelas</td><td>Valor total do débito</td><td>N º máximo de parcelas</td></tr>
+<tr><td>De 400 a 10.000</td><td>15</td><td>De 400 a 10.000</td><td>10</td></tr>
+<tr><td>De 10.001 a 20.000</td><td>18</td><td>De 10.001 a 20.000</td><td>15</td></tr>
+<tr><td>De 20.001 a 40.000</td><td>20</td><td>De 20.001 a 40.000</td><td>18</td></tr>
+<tr><td>A partir de 40.001</td><td>30</td><td>De 40.001 a 60.000</td><td>20</td></tr>
+<tr><td></td><td></td><td>A partir de 60.001</td><td>30</td></tr>
+</table>
 
 RETIFICAÇÃO
 

@@ -23,7 +23,9 @@ A MINISTRA DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica sem efeito a seguinte proposta, constante do Anexo da Portaria GM/MS nº 4.963, publicada no Diário Oficial da União nº 152, de 8 de agosto de 2024, Seção 1, páginas 58 a 62.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR EMENDA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>GOIANIA</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE</p></td>      <td rowspan="1" colspan="1"><p>36000632294202400</p></td>      <td rowspan="1" colspan="1"><p>1.600.000,00</p></td>      <td rowspan="1" colspan="1"><p>41020006</p></td>      <td rowspan="1" colspan="1"><p>1.600.000,00</p></td>      <td rowspan="1" colspan="1"><p>1030251182E900001</p></td>      <td rowspan="1" colspan="1"><p>6449409</p></td>      <td rowspan="1" colspan="1"><p>1.600.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR EMENDA (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | GOIANIA | FUNDO MUNICIPAL DE SAUDE | 36000632294202400 | 1.600.000,00 | 41020006 | 1.600.000,00 | 1030251182E900001 | 6449409 | 1.600.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

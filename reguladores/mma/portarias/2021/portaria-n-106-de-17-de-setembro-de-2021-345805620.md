@@ -75,63 +75,102 @@ TABELA DE PREÇOS
 
 CENTRO DE VISITANTES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ESPAÇO</strong></p></td>      <td rowspan="1" colspan="1"><p>Diária</p><p>(8h as 17h)</p></td>      <td rowspan="1" colspan="1"><p>Período</p><p>(até 6 horas)</p></td>      <td rowspan="1" colspan="1"><p>Hora Extra</p></td>      <td rowspan="1" colspan="1"><p>Hora Extra</p><p>(Após 17h)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interior</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gramado</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.000,00</p></td>      <td rowspan="1" colspan="1"><p>---------</p></td>      <td rowspan="1" colspan="1"><p>--------</p></td>      <td rowspan="1" colspan="1"><p>R$ 240,00</p></td>     </tr>    </tbody>   </table>
+| **ESPAÇO** | Diária<br>(8h as 17h) | Período<br>(até 6 horas) | Hora Extra | Hora Extra<br>(Após 17h) |
+| --- | --- | --- | --- | --- |
+| Interior | R$ 10.000,00 | R$ 8.000,00 | R$ 1.400,00 | R$ 1.450,00 |
+| Gramado | R$ 8.000,00 | --------- | -------- | R$ 240,00 |
 
 MUSEU DO AMBIENTE - LOCAÇÃO DO ESPAÇO INTERNO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ESPAÇO</strong></p></td>      <td rowspan="1" colspan="1"><p>Diária</p><p>(8h às 17h)</p></td>      <td rowspan="1" colspan="1"><p>Período</p><p>até 6h</p></td>      <td rowspan="1" colspan="1"><p>Hora Extra</p></td>      <td rowspan="1" colspan="1"><p>Hora extra (após 17h)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Térreo - salas de multimídia (Norte)</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.100,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.570,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 440,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 655,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Térreo - sala de exposição (Sul/6)</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.046,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.697,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 440,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 655,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Térreo - sala de exposição (Sul/7)</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.054,00</p></td>      <td rowspan="1" colspan="1"><p>R$873,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 440,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 655,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Térreo - Hall e salas laterais</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.600,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.470,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 930,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.395,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º andar - salas exposição Norte</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.100,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.570,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 440,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 655,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º andar - salas exposição Sul</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.100,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.570,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 440,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 655,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ºandar - Hall e salas laterais (fundos)</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.100,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.570,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 440,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 655,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ºandar - Salas laterais (frente)</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.131,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.766,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 440,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 655,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL TERREO</p></td>      <td rowspan="1" colspan="1"><p>R$ 11.520,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.549,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.250,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.360,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL 1º ANDAR</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.288,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.528,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.760,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.620,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL TÉRREO + 1º ANDAR</p></td>      <td rowspan="1" colspan="1"><p>R$ 19.385,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 16.069,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.010,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.980,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSOLO</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 440,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 655,00</p></td>     </tr>    </tbody>   </table>
+| **ESPAÇO** | Diária<br>(8h às 17h) | Período<br>até 6h | Hora Extra | Hora extra (após 17h) |
+| --- | --- | --- | --- | --- |
+| Térreo - salas de multimídia (Norte) | R$ 3.100,00 | R$ 2.570,00 | R$ 440,00 | R$ 655,00 |
+| Térreo - sala de exposição (Sul/6) | R$ 2.046,00 | R$ 1.697,00 | R$ 440,00 | R$ 655,00 |
+| Térreo - sala de exposição (Sul/7) | R$ 1.054,00 | R$873,00 | R$ 440,00 | R$ 655,00 |
+| Térreo - Hall e salas laterais | R$ 6.600,00 | R$ 5.470,00 | R$ 930,00 | R$ 1.395,00 |
+| 1º andar - salas exposição Norte | R$ 3.100,00 | R$ 2.570,00 | R$ 440,00 | R$ 655,00 |
+| 1º andar - salas exposição Sul | R$ 3.100,00 | R$ 2.570,00 | R$ 440,00 | R$ 655,00 |
+| 1ºandar - Hall e salas laterais (fundos) | R$ 3.100,00 | R$ 2.570,00 | R$ 440,00 | R$ 655,00 |
+| 1ºandar - Salas laterais (frente) | R$ 2.131,00 | R$ 1.766,00 | R$ 440,00 | R$ 655,00 |
+| TOTAL TERREO | R$ 11.520,00 | R$ 9.549,00 | R$ 2.250,00 | R$ 3.360,00 |
+| TOTAL 1º ANDAR | R$ 10.288,00 | R$ 8.528,00 | R$ 1.760,00 | R$ 2.620,00 |
+| TOTAL TÉRREO + 1º ANDAR | R$ 19.385,00 | R$ 16.069,00 | R$ 4.010,00 | R$ 5.980,00 |
+| SUBSOLO | R$ 1.500,00 | R$ 1.500,00 | R$ 440,00 | R$ 655,00 |
 
 MUSEU DO MEIO AMBIENTE - ENTORNO (ÁREA EXTERNA - TOTAL 400m²)
 
 Mínimo de 100 m²
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Diária por m²</strong></p><p>(8h às 17h)</p></td>      <td rowspan="1" colspan="1"><p>Hora Extra por m²</p><p>(Após 17h)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 20,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 14,00</p></td>     </tr>    </tbody>   </table>
+| **Diária por m²**<br>(8h às 17h) | Hora Extra por m²<br>(Após 17h) |
+| --- | --- |
+| R$ 20,00 | R$ 14,00 |
 
 CORREDOR CULTURAL - CALÇADA - TOTAL 634 m²
 
 Mínimo de 40m²
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Diária por m²</strong></p><p>(8h às 17h)</p></td>      <td rowspan="1" colspan="1"><p>Hora Extra por m²</p><p>(Após 17h)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 12,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 14,00</p></td>     </tr>    </tbody>   </table>
+| **Diária por m²**<br>(8h às 17h) | Hora Extra por m²<br>(Após 17h) |
+| --- | --- |
+| R$ 12,00 | R$ 14,00 |
 
 HALL DO TEATRO - TOTAL 25 m²
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Diária por m²</strong></p><p>(8h às 17h)</p></td>      <td rowspan="1" colspan="1"><p>Hora Extra por m²</p><p>(Após 17h)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 14,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 16,00</p></td>     </tr>    </tbody>   </table>
+| **Diária por m²**<br>(8h às 17h) | Hora Extra por m²<br>(Após 17h) |
+| --- | --- |
+| R$ 14,00 | R$ 16,00 |
 
 GALPÃO DAS ARTES - TOTAL 790 m²
 
 Mínimo de 25m²
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Diária por m²</strong></p><p>(8h às 17h)</p></td>      <td rowspan="1" colspan="1"><p>Hora Extra por m²</p><p>(Após 17h)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 13,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3,00</p></td>     </tr>    </tbody>   </table>
+| **Diária por m²**<br>(8h às 17h) | Hora Extra por m²<br>(Após 17h) |
+| --- | --- |
+| R$ 13,00 | R$ 3,00 |
 
 ESPAÇO EMPREENDEDOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>LOCAL</strong></p></td>      <td rowspan="1" colspan="1"><p>Diária</p><p>(8h as 17h)</p></td>      <td rowspan="1" colspan="1"><p>Hora Extra por m² (após 17h)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corredor Cultural</p></td>      <td rowspan="1" colspan="1"><p>R$ 80,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 16,00</p></td>     </tr>    </tbody>   </table>
+| **LOCAL** | Diária<br>(8h as 17h) | Hora Extra por m² (após 17h) |
+| --- | --- | --- |
+| Corredor Cultural | R$ 80,00 | R$ 16,00 |
 
 Espaço limitado e demarcado. Não permitida colocação de mesas e cadeiras
 
 PORTAL DE BELAS ARTES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>LOCAL</strong></p></td>      <td rowspan="1" colspan="1"><p>Diária (8h as 17h)</p></td>      <td rowspan="1" colspan="1"><p>Diária por m²</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Portal de Belas Artes</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.000,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Aléia</p></td>      <td rowspan="1" colspan="1"><p>------------</p></td>      <td rowspan="1" colspan="1"><p>R$ 38,00</p></td>     </tr>    </tbody>   </table>
+| **LOCAL** | Diária (8h as 17h) | Diária por m² |
+| --- | --- | --- |
+| - Portal de Belas Artes | R$ 10.000,00 | - |
+| - Aléia | ------------ | R$ 38,00 |
 
 NOTA: Ao valor total de locação desta Aléia deve ser somada a diária do Portal
 
 ALÉIAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>LOCAL</strong></p></td>      <td rowspan="1" colspan="1"><p>Diária por m² (8h as 17h)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Aléias</p></td>      <td rowspan="1" colspan="1"><p>R$ 38,00</p></td>     </tr>    </tbody>   </table>
+| **LOCAL** | Diária por m² (8h as 17h) |
+| --- | --- |
+| - Aléias | R$ 38,00 |
 
 ESCOLA NACIONAL DE BOTÂNICA TROPICAL - SOLAR DA IMPERATRIZ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Espaço</strong></p></td>      <td rowspan="1" colspan="1"><p>Diária</p><p>(8h às 17h)</p></td>      <td rowspan="1" colspan="1"><p>Período</p><p>até 6 horas</p></td>      <td rowspan="1" colspan="1"><p>Hora Extra</p></td>      <td rowspan="1" colspan="1"><p>Hora Extra</p><p>(Após 17h)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sala de Treinamento</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.200,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 800,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 120,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 150,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auditório</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.570,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 440,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 655,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salão Multiuso, deck e copa</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.100,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.740,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 460,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 690,00</p></td>     </tr>    </tbody>   </table>
+| **Espaço** | Diária<br>(8h às 17h) | Período<br>até 6 horas | Hora Extra | Hora Extra<br>(Após 17h) |
+| --- | --- | --- | --- | --- |
+| Sala de Treinamento | R$ 1.200,00 | R$ 800,00 | R$ 120,00 | R$ 150,00 |
+| Auditório | R$ 4.000,00 | R$ 2.570,00 | R$ 440,00 | R$ 655,00 |
+| Salão Multiuso, deck e copa | R$ 4.100,00 | R$ 2.740,00 | R$ 460,00 | R$ 690,00 |
 
 POUSADA DO PESQUISADOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Diária</strong></p></td>      <td rowspan="1" colspan="1"><p>R$ 100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Taxa de Manutenção</strong></p></td>      <td rowspan="1" colspan="1"><p>R$ 50,00</p></td>     </tr>    </tbody>   </table>
+| **Diária** | R$ 100,00 |
+| --- | --- |
+| **Taxa de Manutenção** | R$ 50,00 |
 
 AUTORIZAÇÃO PARA FOTOS e/ou FILMAGENS PUBLICITÁRIAS
 
 (por hora ou fração)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>No interior do Arboreto</strong></p></td>      <td rowspan="1" colspan="1"><p>Atividade de baixo impacto (b)</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>No interior do Arboreto</strong></p></td>      <td rowspan="1" colspan="1"><p>Atividade de alto impacto (a)</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.000,00</p></td>     </tr>    </tbody>   </table>
+| **No interior do Arboreto** | Atividade de baixo impacto (b) | R$ 1.500,00 |
+| --- | --- | --- |
+| **No interior do Arboreto** | Atividade de alto impacto (a) | R$ 3.000,00 |
 
 (a) Atividade de alto impacto: uso de cenografia, disposição de equipamentos em tripé e similares, restrição temporária de acesso dos demais visitantes no local.
 

@@ -27,6 +27,9 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Carlos Odilon da Costa</p></td>      <td rowspan="1" colspan="1"><p>8,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Carla Lavarda Concentino Caetano</p></td>      <td rowspan="1" colspan="1"><p>8,08</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Carlos Odilon da Costa | 8,24 |
+| 2º | Carla Lavarda Concentino Caetano | 8,08 |
 
 NILTON JORGE DE QUADRA

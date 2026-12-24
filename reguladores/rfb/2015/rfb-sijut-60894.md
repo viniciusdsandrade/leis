@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60894/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60894/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60894"
-sha256_texto: "fbd805d5eede766e70dc2c584223df4ba92508b7678c43280af45de425073028"
+sha256_texto: "f84826eec764d322b92e5ee93baa944e57a9b9766d40c645a67be17d62caf51a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 27, de 5 de fevereiro de 2015
@@ -25,6 +25,8 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 1\. Autorizar o fornecimento de 55.200(cinqüenta e cinco mil e duzentos) selos de controle, tipo Bebida Alcoólica, cor vermelha, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Características  				do Produto</p>  			</td>  			<td>  				<p>Quantidade  				de Unidade</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>VODKA  				ABSOLUT</p>  			</td>  			<td>  				<p>Caixas  				de 12 garrafas de 1.000 ml, 40 GL</p>  			</td>  			<td>  				<p>55.200</p>  			</td>  		</tr>  	</table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| VODKA ABSOLUT | Caixas de 12 garrafas de 1.000 ml, 40 GL | 55.200 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

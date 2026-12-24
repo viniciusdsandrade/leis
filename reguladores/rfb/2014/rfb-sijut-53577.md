@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53577/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53577/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53577"
-sha256_texto: "d5298ca91749a53f1dcf789b630bbb7a219dcafaff270c9364114acdbd1a7a46"
+sha256_texto: "11f23adf92676f340c0658d81cb11ebaa829c2227899b584636459521e2be157"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 42, de 24 de junho de 2014
@@ -43,4 +43,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>66.645.813/0001-47</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+66.645.813/0001-47

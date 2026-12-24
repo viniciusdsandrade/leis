@@ -119,14 +119,46 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Robert David Klein</p></td><td><p>CPF: 056.185.937-00</p></td></tr><tr><td><p>Representante legal: Nicolas Paul Antoine Thouverez</p></td><td><p>CPF: 233.971.118-54</p></td></tr><tr><td><p>Responsável técnico: Vitor Rodrigo Alves Emerenciano</p></td><td><p>CPF: 046.596.904-66</p></td></tr><tr><td><p>Contador: Olivia Raquel Vieira dos Santos</p></td><td><p>CPF: 118.055.627-54</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>117.479.090,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>3.147.090,00</p></td></tr><tr><td><p>Outros</p></td><td><p>7.271.330,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>127.897.510,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>106.612.280,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>2.855.980,00</p></td></tr><tr><td><p>Outros</p></td><td><p>6.598.710,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>116.066.970,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de fevereiro de 2023 a 1º de dezembro de 2023.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Robert David Klein | CPF: 056.185.937-00 |
+| Representante legal: Nicolas Paul Antoine Thouverez | CPF: 233.971.118-54 |
+| Responsável técnico: Vitor Rodrigo Alves Emerenciano | CPF: 046.596.904-66 |
+| Contador: Olivia Raquel Vieira dos Santos | CPF: 118.055.627-54 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 117.479.090,00 |
+| Serviços | 3.147.090,00 |
+| Outros | 7.271.330,00 |
+| Total (1) | 127.897.510,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 106.612.280,00 |
+| Serviços | 2.855.980,00 |
+| Outros | 6.598.710,00 |
+| Total (2) | 116.066.970,00 |
+| Período de execução do projeto: De 1º de fevereiro de 2023 a 1º de dezembro de 2023. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social - Voltalia Energia do Brasil Ltda.</p></td><td><p>CNPJ 08.351.042/0001-89</p></td><td><p>Participação 100 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social - Voltalia Energia do Brasil Ltda. | CNPJ 08.351.042/0001-89 | Participação 100 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Vila Maranhão II</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>724.240</p></td><td><p>9.441.145</p></td></tr><tr><td><p>2</p></td><td><p>724.240</p></td><td><p>9.441.433</p></td></tr><tr><td><p>3</p></td><td><p>724.240</p></td><td><p>9.441.722</p></td></tr><tr><td><p>4</p></td><td><p>724.240</p></td><td><p>9.442.010</p></td></tr><tr><td><p>5</p></td><td><p>724.240</p></td><td><p>9.442.299</p></td></tr><tr><td><p>6</p></td><td><p>724.240</p></td><td><p>9.442.563</p></td></tr><tr><td><p>7</p></td><td><p>724.240</p></td><td><p>9.442.871</p></td></tr><tr><td><p>8</p></td><td><p>724.240</p></td><td><p>9.443.180</p></td></tr><tr><td><p>9</p></td><td><p>724.240</p></td><td><p>9.443.489</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Vila Maranhão II |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 724.240 | 9.441.145 |
+| 2 | 724.240 | 9.441.433 |
+| 3 | 724.240 | 9.441.722 |
+| 4 | 724.240 | 9.442.010 |
+| 5 | 724.240 | 9.442.299 |
+| 6 | 724.240 | 9.442.563 |
+| 7 | 724.240 | 9.442.871 |
+| 8 | 724.240 | 9.443.180 |
+| 9 | 724.240 | 9.443.489 |
 
 Fuso/Datum: 24S/SIRGAS2000.

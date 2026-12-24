@@ -29,11 +29,19 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>WELLINGTON OLIVEIRA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>9,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MÔNICA TERESINHA MARÇAL</p></td>      <td rowspan="1" colspan="1"><p>8,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>GISELE GONÇALVES</p></td>      <td rowspan="1" colspan="1"><p>8,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>ROSILENE DE FÁTIMA KOSCIANSKI DA SILVEIR</p></td>      <td rowspan="1" colspan="1"><p>8,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>THAIANE DE GÓIS DOMINGUES</p></td>      <td rowspan="1" colspan="1"><p>8,64</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | WELLINGTON OLIVEIRA DOS SANTOS | 9,07 |
+| 2º | MÔNICA TERESINHA MARÇAL | 8,98 |
+| 3º | GISELE GONÇALVES | 8,69 |
+| 4º | ROSILENE DE FÁTIMA KOSCIANSKI DA SILVEIR | 8,67 |
+| 5º | THAIANE DE GÓIS DOMINGUES | 8,64 |
 
 Lista de Pessoas com Deficiência:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>WELLINGTON OLIVEIRA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>9,07</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | WELLINGTON OLIVEIRA DOS SANTOS | 9,07 |
 
 Lista de Pessoas Negras:
 

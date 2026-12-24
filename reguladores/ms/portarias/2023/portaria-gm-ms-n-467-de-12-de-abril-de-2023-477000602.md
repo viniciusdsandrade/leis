@@ -55,4 +55,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>510790</p></td>      <td rowspan="1" colspan="1"><p>SINOP</p></td>      <td rowspan="1" colspan="1"><p>CENTRO DE ATENÇÃO PSICOSSOCIAL (CAPS) I SINOP</p></td>      <td rowspan="1" colspan="1"><p>2768089</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>81.04 - IAE - PI</p></td>      <td rowspan="1" colspan="1"><p>R$ 64.535,40</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | 510790 | SINOP | CENTRO DE ATENÇÃO PSICOSSOCIAL (CAPS) I SINOP | 2768089 | MUNICIPAL | 81.04 - IAE - PI | R$ 64.535,40 |

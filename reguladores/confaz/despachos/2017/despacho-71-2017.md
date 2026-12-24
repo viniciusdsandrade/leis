@@ -27,14 +27,22 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SYSLINK INFORMÁTICA LTDA</p> </td> <td> <p>04.705.234/0001-95</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0342017, nome: Syslink Gestão Empresarial, versão: 3.30, código MD5:</p> <p>C45787E230D59D771312EB13D4ECA631 *SYSLECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SYSLINK INFORMÁTICA LTDA | 04.705.234/0001-95 | Laudo de Análise Funcional PAF-ECF número: POL0342017, nome: Syslink Gestão Empresarial, versão: 3.30, código MD5:<br>C45787E230D59D771312EB13D4ECA631 \*SYSLECF |
 
 2\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CFI CONSULTORIA FINANCEIRA INTELIGENTE LTDA</p> </td> <td> <p>02.422.270/0001-16</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0132017, nome: FLI - Frente de Loja Inteligente, versão: 5.0.0  , código MD5:</p> <p>4AABB7CF935124A4B097F9355CA6F046</p> <p>FLI</p> </td> </tr><tr><td> <p>TOQ SYS SOLUÇOES LTDA ME</p> </td> <td> <p>16.939.422/0001-67</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0332017, nome: BR PDV, versão: 3.0, código MD5: 5423de8e76cf4f90dd80156f20afd3c3</p> <p>BR PDV</p> </td> </tr><tr><td> <p>PROEXPERTS SOLUÇÕES EM TI LTDA</p> </td> <td> <p>07.395.695/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0262017, nome: MaxPDV, versão: 1.97H, código MD5: 785fba1fa38ff5f38bbab7ff7fcdfba3</p> <p>MaxPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CFI CONSULTORIA FINANCEIRA INTELIGENTE LTDA | 02.422.270/0001-16 | Laudo de Análise Funcional PAF-ECF número:FVC0132017, nome: FLI - Frente de Loja Inteligente, versão: 5.0.0 , código MD5:<br>4AABB7CF935124A4B097F9355CA6F046<br>FLI |
+| TOQ SYS SOLUÇOES LTDA ME | 16.939.422/0001-67 | Laudo de Análise Funcional PAF-ECF número:FVC0332017, nome: BR PDV, versão: 3.0, código MD5: 5423de8e76cf4f90dd80156f20afd3c3<br>BR PDV |
+| PROEXPERTS SOLUÇÕES EM TI LTDA | 07.395.695/0001-05 | Laudo de Análise Funcional PAF-ECF número:FVC0262017, nome: MaxPDV, versão: 1.97H, código MD5: 785fba1fa38ff5f38bbab7ff7fcdfba3<br>MaxPDV |
 
 3\. Fundação Educacional da Serra dos Órgãos - FSO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ANALISA CONSULTORIA EM INFORMÁTICA LTDA.</p> </td> <td> <p>40.288.763/0001-02</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número FSO0012017, nome:MULTIPDV 2 WINDOWS, versão: 2.27, código MD5:</p> <p>b255a766133998aa92ccd3097c62d073</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ANALISA CONSULTORIA EM INFORMÁTICA LTDA. | 40.288.763/0001-02 | Laudo de Análise Funcional PAF-ECF número FSO0012017, nome:MULTIPDV 2 WINDOWS, versão: 2.27, código MD5:<br>b255a766133998aa92ccd3097c62d073 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

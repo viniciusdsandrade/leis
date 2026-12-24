@@ -25,7 +25,11 @@ O CONSELHO DE ARQUITETURA E URBANISMO DO BRASIL (CAU/BR), no exercício das comp
 
 CAU/MA - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.148.553,86</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.135.024,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>13.529,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.148.553,86</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.148.553,86</p></td>     </tr>    </tbody>   </table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | 1.148.553,86 | Despesa Corrente | 1.135.024,86 |
+| Receita de Capital | 0,00 | Despesa de Capital | 13.529,00 |
+| Total | 1.148.553,86 | Total | 1.148.553,86 |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação, contados seus efeitos a partir da Deliberação Plenária Ampliada Extraordinária DPAEBR n° 0006-01/2020, de 23 de outubro de 2020.
 

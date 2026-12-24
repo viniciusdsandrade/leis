@@ -33,4 +33,12 @@ ANTONIO RAMIREZ LORENZO
 
 QUANTITATIVO DE GSISTE DISTRIBUÍDAS AOS ÓRGÃOS DO SISTEMA DE GESTÃO DE DOCUMENTOS E ARQUIVOS DA ADMINISTRAÇÃO PÚBLICA FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO</p></td>      <td rowspan="1" colspan="1"><p>NS</p></td>      <td rowspan="1" colspan="1"><p>NI</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão Central</p></td>      <td rowspan="1" colspan="1"><p>192</p></td>      <td rowspan="1" colspan="1"><p>316</p></td>      <td rowspan="1" colspan="1"><p>504</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos Setoriais</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>129</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>...........................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>....................................................................</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ÓRGÃO</td><td>NS</td><td>NI</td><td>Total</td></tr>
+<tr><td>Órgão Central</td><td>192</td><td>316</td><td>504</td></tr>
+<tr><td>Órgãos Setoriais</td><td>78</td><td>47</td><td>129</td></tr>
+<tr><td colspan="4">...........................................................</td></tr>
+<tr><td>Ministério da Justiça e Segurança Pública</td><td>23</td><td>6</td><td>29</td></tr>
+<tr><td colspan="4">....................................................................</td></tr>
+</table>

@@ -37,4 +37,7 @@ ROGÉRIO MARINHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>UF</p></td><td><p>Protocolo SELEMOB</p></td><td><p>Objeto da Proposta</p></td><td><p>Agente Financeiro</p></td><td><p>Valor do Financiamento (R$)</p></td></tr><tr><td><p>Horizonte</p></td><td><p>CE</p></td><td><p>1305.2.1412/2017</p></td><td><p>Obras de Qualificação Viária</p></td><td><p>Caixa Econômica Federal - CAIXA</p></td><td><p>18.998.423,00</p></td></tr><tr><td><p>Unaí</p></td><td><p>MG</p></td><td><p>248.2.2408/2017</p></td><td><p>Obras de Qualificação Viária</p></td><td><p>Caixa Econômica Federal - CAIXA</p></td><td><p>20.000.000,00</p></td></tr></table>
+| Município | UF | Protocolo SELEMOB | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- |
+| Horizonte | CE | 1305.2.1412/2017 | Obras de Qualificação Viária | Caixa Econômica Federal - CAIXA | 18.998.423,00 |
+| Unaí | MG | 248.2.2408/2017 | Obras de Qualificação Viária | Caixa Econômica Federal - CAIXA | 20.000.000,00 |

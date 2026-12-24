@@ -31,7 +31,95 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MEDICAMENTO</p> </td> </tr><tr><td> <p>83</p> </td> <td> <p>Abemaciclibe</p> </td> </tr><tr><td> <p>84</p> </td> <td> <p>Acalabrutinibe</p> </td> </tr><tr><td> <p>85</p> </td> <td> <p>Acetato de abiraterona</p> </td> </tr><tr><td> <p>86</p> </td> <td> <p>Acetato de degarelix </p> </td> </tr><tr><td> <p>87</p> </td> <td> <p>Aflibercepte</p> </td> </tr><tr><td> <p>88</p> </td> <td> <p>Alfaepoetina</p> </td> </tr><tr><td> <p>89</p> </td> <td> <p>Alfatirotropina</p> </td> </tr><tr><td> <p>90</p> </td> <td> <p>Alpelisibe</p> </td> </tr><tr><td> <p>91</p> </td> <td> <p>Apalutamida</p> </td> </tr><tr><td> <p>92</p> </td> <td> <p>Aprepitanto</p> </td> </tr><tr><td> <p>93</p> </td> <td> <p>Atezolizumabe</p> </td> </tr><tr><td> <p>94</p> </td> <td> <p>Avelumabe</p> </td> </tr><tr><td> <p>95</p> </td> <td> <p>Axitinibe</p> </td> </tr><tr><td> <p>96</p> </td> <td> <p>Blinatumomabe</p> </td> </tr><tr><td> <p>97</p> </td> <td> <p>Brentuximabe vedotina</p> </td> </tr><tr><td> <p>98</p> </td> <td> <p>Brigatinibe</p> </td> </tr><tr><td> <p>99</p> </td> <td> <p>Cabazitaxel</p> </td> </tr><tr><td> <p>100</p> </td> <td> <p>Carfilzomibe</p> </td> </tr><tr><td> <p>101</p> </td> <td> <p>Cisplatinum</p> </td> </tr><tr><td> <p>102</p> </td> <td> <p>Citrato de ixazomibe</p> </td> </tr><tr><td> <p>103</p> </td> <td> <p>Cladribina</p> </td> </tr><tr><td> <p>104</p> </td> <td> <p>Cloreto de rádio (223 RA)</p> </td> </tr><tr><td> <p>105</p> </td> <td> <p>Cloridrato de aminolevulinato de metila</p> </td> </tr><tr><td> <p>106</p> </td> <td> <p>Cloridrato de alectinibe</p> </td> </tr><tr><td> <p>107</p> </td> <td> <p>Cloridrato de daunorubicina</p> </td> </tr><tr><td> <p>108</p> </td> <td> <p>Cloridrato de doxorubicina</p> </td> </tr><tr><td> <p>109</p> </td> <td> <p>Cloridrato de epirrubicina</p> </td> </tr><tr><td> <p>110</p> </td> <td> <p>Cloridrato de idarubicina</p> </td> </tr><tr><td> <p>111</p> </td> <td> <p>Cloridrato de irinotecana</p> </td> </tr><tr><td> <p>112</p> </td> <td> <p>Cloridrato de irinotecano tri-hidratado</p> </td> </tr><tr><td> <p>113</p> </td> <td> <p>Cloridrato de ondansetrona di-hidratado</p> </td> </tr><tr><td> <p>114</p> </td> <td> <p>Cloridrato de palonosetrona</p> </td> </tr><tr><td> <p>115</p> </td> <td> <p>Cloridrato de ponatinibe</p> </td> </tr><tr><td> <p>116</p> </td> <td> <p>Crizanlizumabe</p> </td> </tr><tr><td> <p>117</p> </td> <td> <p>Crizotinibe</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>Daratumumabe</p> </td> </tr><tr><td> <p>119</p> </td> <td> <p>Darolutamida</p> </td> </tr><tr><td> <p>120</p> </td> <td> <p>Degarrelix</p> </td> </tr><tr><td> <p>121</p> </td> <td> <p>Denosumabe</p> </td> </tr><tr><td> <p>122</p> </td> <td> <p>Mesilato de desferroxamina </p> </td> </tr><tr><td> <p>123</p> </td> <td> <p>Diaspartato de pasireotida</p> </td> </tr><tr><td> <p>124</p> </td> <td> <p>Dimaleato de afatinibe</p> </td> </tr><tr><td> <p>125</p> </td> <td> <p>Dimetilsulfóxido de trametinibe</p> </td> </tr><tr><td> <p>126</p> </td> <td> <p>Ditartarato de vinflunina</p> </td> </tr><tr><td> <p>127</p> </td> <td> <p>Ditartarato de vinorelbina</p> </td> </tr><tr><td> <p>128</p> </td> <td> <p>Docetaxel</p> </td> </tr><tr><td> <p>129</p> </td> <td> <p>Docetaxel anidro</p> </td> </tr><tr><td> <p>130</p> </td> <td> <p>Durvalumabe</p> </td> </tr><tr><td> <p>131</p> </td> <td> <p>Elotuzumabe</p> </td> </tr><tr><td> <p>132</p> </td> <td> <p>Eltrombopague olamina</p> </td> </tr><tr><td> <p>133</p> </td> <td> <p>Enzalutamida</p> </td> </tr><tr><td> <p>134</p> </td> <td> <p>Erdafitinibe</p> </td> </tr><tr><td> <p>135</p> </td> <td> <p>Esilato de nintedanibe</p> </td> </tr><tr><td> <p>136</p> </td> <td> <p>Exemestano</p> </td> </tr><tr><td> <p>137</p> </td> <td> <p>Filgrastim</p> </td> </tr><tr><td> <p>138</p> </td> <td> <p>Fluconazol</p> </td> </tr><tr><td> <p>139</p> </td> <td> <p>Folinato de cálcio</p> </td> </tr><tr><td> <p>140</p> </td> <td> <p>Fosaprepitanto dimeglumina</p> </td> </tr><tr><td> <p>141</p> </td> <td> <p>Fosfato de ruxolitinibe</p> </td> </tr><tr><td> <p>142</p> </td> <td> <p>Hemitartarato de vinorelbina</p> </td> </tr><tr><td> <p>143</p> </td> <td> <p>Ibrutinibe</p> </td> </tr><tr><td> <p>144</p> </td> <td> <p>Ipilimumabe</p> </td> </tr><tr><td> <p>145</p> </td> <td> <p>Sulfato de larotrectinibe</p> </td> </tr><tr><td> <p>146</p> </td> <td> <p>Lipegfilgrastim</p> </td> </tr><tr><td> <p>147</p> </td> <td> <p>Mesilato de dabrafenibe</p> </td> </tr><tr><td> <p>148</p> </td> <td> <p>Mesilato de desferroxamina</p> </td> </tr><tr><td> <p>149</p> </td> <td> <p>Mesilato de osimertinibe</p> </td> </tr><tr><td> <p>150</p> </td> <td> <p>Metotrexate</p> </td> </tr><tr><td> <p>151</p> </td> <td> <p>Midostaurina</p> </td> </tr><tr><td> <p>152</p> </td> <td> <p>Mifamurtida</p> </td> </tr><tr><td> <p>153</p> </td> <td> <p>Nimotuzumabe</p> </td> </tr><tr><td> <p>154</p> </td> <td> <p>Nivolumabe</p> </td> </tr><tr><td> <p>155</p> </td> <td> <p>Olaparibe</p> </td> </tr><tr><td> <p>156</p> </td> <td> <p>Olaratumabe</p> </td> </tr><tr><td> <p>157</p> </td> <td> <p>Palbociclibe</p> </td> </tr><tr><td> <p>158</p> </td> <td> <p>Panitumumabe</p> </td> </tr><tr><td> <p>159</p> </td> <td> <p>Pegfilgrastim</p> </td> </tr><tr><td> <p>160</p> </td> <td> <p>Pemetrexede dissódico di-hidratado</p> </td> </tr><tr><td> <p>161</p> </td> <td> <p>Plerixafor</p> </td> </tr><tr><td> <p>162</p> </td> <td> <p>Ramucirumabe</p> </td> </tr><tr><td> <p>163</p> </td> <td> <p>Rasburicase</p> </td> </tr><tr><td> <p>164</p> </td> <td> <p>Regorafenibe</p> </td> </tr><tr><td> <p>165</p> </td> <td> <p>Succinato de ribociclibe</p> </td> </tr><tr><td> <p>166</p> </td> <td> <p>Vincristina</p> </td> </tr><tr><td> <p>167</p> </td> <td> <p>Tensirolimo</p> </td> </tr><tr><td> <p>168</p> </td> <td> <p>Vandetanibe</p> </td> </tr><tr><td> <p>169</p> </td> <td> <p>Vinorelbina</p> </td> </tr></tbody></table>
+| ITEM | MEDICAMENTO |
+| --- | --- |
+| 83 | Abemaciclibe |
+| 84 | Acalabrutinibe |
+| 85 | Acetato de abiraterona |
+| 86 | Acetato de degarelix |
+| 87 | Aflibercepte |
+| 88 | Alfaepoetina |
+| 89 | Alfatirotropina |
+| 90 | Alpelisibe |
+| 91 | Apalutamida |
+| 92 | Aprepitanto |
+| 93 | Atezolizumabe |
+| 94 | Avelumabe |
+| 95 | Axitinibe |
+| 96 | Blinatumomabe |
+| 97 | Brentuximabe vedotina |
+| 98 | Brigatinibe |
+| 99 | Cabazitaxel |
+| 100 | Carfilzomibe |
+| 101 | Cisplatinum |
+| 102 | Citrato de ixazomibe |
+| 103 | Cladribina |
+| 104 | Cloreto de rádio (223 RA) |
+| 105 | Cloridrato de aminolevulinato de metila |
+| 106 | Cloridrato de alectinibe |
+| 107 | Cloridrato de daunorubicina |
+| 108 | Cloridrato de doxorubicina |
+| 109 | Cloridrato de epirrubicina |
+| 110 | Cloridrato de idarubicina |
+| 111 | Cloridrato de irinotecana |
+| 112 | Cloridrato de irinotecano tri-hidratado |
+| 113 | Cloridrato de ondansetrona di-hidratado |
+| 114 | Cloridrato de palonosetrona |
+| 115 | Cloridrato de ponatinibe |
+| 116 | Crizanlizumabe |
+| 117 | Crizotinibe |
+| 118 | Daratumumabe |
+| 119 | Darolutamida |
+| 120 | Degarrelix |
+| 121 | Denosumabe |
+| 122 | Mesilato de desferroxamina |
+| 123 | Diaspartato de pasireotida |
+| 124 | Dimaleato de afatinibe |
+| 125 | Dimetilsulfóxido de trametinibe |
+| 126 | Ditartarato de vinflunina |
+| 127 | Ditartarato de vinorelbina |
+| 128 | Docetaxel |
+| 129 | Docetaxel anidro |
+| 130 | Durvalumabe |
+| 131 | Elotuzumabe |
+| 132 | Eltrombopague olamina |
+| 133 | Enzalutamida |
+| 134 | Erdafitinibe |
+| 135 | Esilato de nintedanibe |
+| 136 | Exemestano |
+| 137 | Filgrastim |
+| 138 | Fluconazol |
+| 139 | Folinato de cálcio |
+| 140 | Fosaprepitanto dimeglumina |
+| 141 | Fosfato de ruxolitinibe |
+| 142 | Hemitartarato de vinorelbina |
+| 143 | Ibrutinibe |
+| 144 | Ipilimumabe |
+| 145 | Sulfato de larotrectinibe |
+| 146 | Lipegfilgrastim |
+| 147 | Mesilato de dabrafenibe |
+| 148 | Mesilato de desferroxamina |
+| 149 | Mesilato de osimertinibe |
+| 150 | Metotrexate |
+| 151 | Midostaurina |
+| 152 | Mifamurtida |
+| 153 | Nimotuzumabe |
+| 154 | Nivolumabe |
+| 155 | Olaparibe |
+| 156 | Olaratumabe |
+| 157 | Palbociclibe |
+| 158 | Panitumumabe |
+| 159 | Pegfilgrastim |
+| 160 | Pemetrexede dissódico di-hidratado |
+| 161 | Plerixafor |
+| 162 | Ramucirumabe |
+| 163 | Rasburicase |
+| 164 | Regorafenibe |
+| 165 | Succinato de ribociclibe |
+| 166 | Vincristina |
+| 167 | Tensirolimo |
+| 168 | Vandetanibe |
+| 169 | Vinorelbina |
 
 ”.
 

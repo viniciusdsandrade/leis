@@ -27,7 +27,12 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 1.1.1 - Seleção nº 76: Departamento de Artes e Design - Processo nº 23071.933022/2024-03 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GILTON MONTEIRO DOS SANTOS JR.</p></td>      <td rowspan="1" colspan="1"><p>8,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>HAMILTON DE PAULO FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>8,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MANOELA FARIAS NOGUEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>VRNDAVANA VILASINE LAUNE CORREIA</p></td>      <td rowspan="1" colspan="1"><p>6,48</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | GILTON MONTEIRO DOS SANTOS JR. | 8,99 |
+| 2º | HAMILTON DE PAULO FERREIRA | 8,42 |
+| 3º | MANOELA FARIAS NOGUEIRA | 7,60 |
+| 4º | VRNDAVANA VILASINE LAUNE CORREIA | 6,48 |
 
 2 - Edital nº 101/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +40,10 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 2.1.1 - Seleção nº 86: Departamento de Educação - Processo nº 23071.940650/2024-37 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>BRUNO VENANCIO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>9,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>FELIPE VIEIRA FREITAS</p></td>      <td rowspan="1" colspan="1"><p>7,29</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | BRUNO VENANCIO DE OLIVEIRA | 9,08 |
+| 2º | FELIPE VIEIRA FREITAS | 7,29 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -31,7 +31,10 @@ III - de Monitoramento e Controle de Benefícios para Coordenação-Geral de Con
 
 ANEXO I - ADMINISTRAÇÃO CENTRAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>(...)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.500.6</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Conformidade e Combate a Fraudes</p></td>      <td rowspan="1" colspan="1"><p>CGCCF</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | DENOMINAÇÃO | SIGLA |
+| --- | --- | --- |
+|  | (...) |  |
+| 01.500.6 | Coordenação-Geral de Conformidade e Combate a Fraudes | CGCCF |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

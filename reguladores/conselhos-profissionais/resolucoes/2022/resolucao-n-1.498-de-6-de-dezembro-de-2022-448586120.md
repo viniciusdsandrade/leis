@@ -27,27 +27,63 @@ Considerando a deliberação tomada pelo Plenário do CFMV durante a sua CCCLXIV
 
 I - 1ª Reformulação do CRMV - MS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>8.372.000,00</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>7.873.150,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>5.392.064,00</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>5.890.914,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>13.764.064,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>13.764.064,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>8.372.000,00</td><td>CORRENTES</td><td>7.873.150,00</td></tr>
+<tr><td>DE CAPITAL</td><td>5.392.064,00</td><td>DE CAPITAL</td><td>5.890.914,00</td></tr>
+<tr><td>TOTAL</td><td>13.764.064,00</td><td>TOTAL</td><td>13.764.064,00</td></tr>
+</table>
 
 II - 2ª Reformulação do CFMV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>49.075.733,54</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>45.375.733,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>41.803.200,00</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>45.503.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>90.878.933,54</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>90.878.933,54</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>49.075.733,54</td><td>CORRENTES</td><td>45.375.733,54</td></tr>
+<tr><td>DE CAPITAL</td><td>41.803.200,00</td><td>DE CAPITAL</td><td>45.503.200,00</td></tr>
+<tr><td>TOTAL</td><td>90.878.933,54</td><td>TOTAL</td><td>90.878.933,54</td></tr>
+</table>
 
 III - 2ª Reformulação do CRMV - AP
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>462.839,00</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>462.839,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>423.760,00</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>423.760,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>886.599,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>886.599,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>462.839,00</td><td>CORRENTES</td><td>462.839,00</td></tr>
+<tr><td>DE CAPITAL</td><td>423.760,00</td><td>DE CAPITAL</td><td>423.760,00</td></tr>
+<tr><td>TOTAL</td><td>886.599,00</td><td>TOTAL</td><td>886.599,00</td></tr>
+</table>
 
 IV - 2ª Reformulação do CRMV - MT
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>5.756.230,00</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>5.844.230,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>1.340.000,00</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>1.252.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>7.096.230,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>7.096.230,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>5.756.230,00</td><td>CORRENTES</td><td>5.844.230,00</td></tr>
+<tr><td>DE CAPITAL</td><td>1.340.000,00</td><td>DE CAPITAL</td><td>1.252.000,00</td></tr>
+<tr><td>TOTAL</td><td>7.096.230,00</td><td>TOTAL</td><td>7.096.230,00</td></tr>
+</table>
 
 V - 2ª Reformulação do CRMV - PI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>2.486.000,00</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>2.426.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>14.000,00</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>74.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.500.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.500.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>2.486.000,00</td><td>CORRENTES</td><td>2.426.000,00</td></tr>
+<tr><td>DE CAPITAL</td><td>14.000,00</td><td>DE CAPITAL</td><td>74.000,00</td></tr>
+<tr><td>TOTAL</td><td>2.500.000,00</td><td>TOTAL</td><td>2.500.000,00</td></tr>
+</table>
 
 VI - 3ª Reformulação do CRMV - RN
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>2.190.000,00</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>1.979.999,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>720.000,00</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>930.001,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.910.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.910.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>2.190.000,00</td><td>CORRENTES</td><td>1.979.999,00</td></tr>
+<tr><td>DE CAPITAL</td><td>720.000,00</td><td>DE CAPITAL</td><td>930.001,00</td></tr>
+<tr><td>TOTAL</td><td>2.910.000,00</td><td>TOTAL</td><td>2.910.000,00</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

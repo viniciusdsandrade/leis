@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56528/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56528/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56528"
-sha256_texto: "79f06ef53f9ad29e03650422807d23e1c0ad276739d160c9c36806794b2910c1"
+sha256_texto: "7c5063ac30a543c571b4f45b4b1e6de41d932d5157bcca6c8629d04ad804db84"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 56, de 12 de setembro de 2014
@@ -25,7 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE-RS, no uso da atribuiç�
 
 **Art. 1º** Conceder à pessoa jurídica a seguir identificada a HABILITAÇÃO no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura – REIDI, em conformidade com o disposto na Lei nº 11.488, de 15 de junho de 2007, regulamentada pelo Decreto nº 6.144, de 03 de julho de 2007, e Instrução Normativa RFB nº 758, de 25 de julho de 2007, e alterações posteriores.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial</p>  		</td>  		<td>  			<p>BIOTÉRMICA  			ENERGIA S.A.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>09.618.374/0001-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			da Matrícula CEI    			</p>  		</td>  		<td>  			<p>Não  			se aplica   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do projeto   			</p>  		</td>  		<td>  			<p>UTE  			Biotérmica Recreio</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			da portaria de aprovação do projeto   			</p>  		</td>  		<td>  			<p>Portaria  			SPE/MME nº 200, de 05/08/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido   			</p>  		</td>  		<td>  			<p>Energia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			estimado para execução do projeto</p>  		</td>  		<td>  			<p>01/06/2014  			a 01/08/2015</p>  		</td>  	</tr>  </table>
+| Nome empresarial | BIOTÉRMICA ENERGIA S.A. |
+| --- | --- |
+| CNPJ | 09.618.374/0001-40 |
+| Número da Matrícula CEI | Não se aplica |
+| Nome do projeto | UTE Biotérmica Recreio |
+| Número da portaria de aprovação do projeto | Portaria SPE/MME nº 200, de 05/08/2014 |
+| Setor de infraestrutura favorecido | Energia |
+| Prazo estimado para execução do projeto | 01/06/2014 a 01/08/2015 |
 
 **Art. 2º** A habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do regime.
 

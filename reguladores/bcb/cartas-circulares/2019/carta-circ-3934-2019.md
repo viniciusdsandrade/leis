@@ -17,4 +17,4 @@ baixado_em: 2026-11-20
 ---
 # Carta Circular nº 3.934, de 21 de fevereiro de 2019
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>OBS:  O inteiro teor deste ato está disponível no endereço eletrônico https://www.bcb.gov.br/estabilidadefinanceira/especialnor.</p> 			</td> 		</tr> 	</tbody> </table>
+OBS: O inteiro teor deste ato está disponível no endereço eletrônico https://www.bcb.gov.br/estabilidadefinanceira/especialnor.

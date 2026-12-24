@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55326/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55326/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55326"
-sha256_texto: "174d954f138e46d97cd3d8d2d3981cbfebe9e985946ae66d9ec3a538b4f4c23d"
+sha256_texto: "1bca836e88c35e37f710a01e68980168135b080ca989f1d76209446cff552d14"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 129, de 19 de agosto de 2014
@@ -27,7 +27,10 @@ DECLARA:
 
 **Art. 1º** Fica autorizado o fornecimento de 1.800 (mil e oitocentos) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Sylvestra S.A, localizado em Cartagena 1188 – Godoy Cruz, Mendoza , Argentina.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Malbec</p>  		</td>  		<td>  			<p>Sylvestra</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>14,6%</p>  		</td>  		<td>  			<p>600</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Pinot Noir</p>  		</td>  		<td>  			<p>Sylvestra</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>12,3%</p>  		</td>  		<td>  			<p>1.200</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Tinto Seco Fino Malbec | Sylvestra | 750 ml | 2013 | 14,6% | 600 |
+| Vinho Tinto Seco Fino Pinot Noir | Sylvestra | 750 ml | 2014 | 12,3% | 1.200 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

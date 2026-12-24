@@ -21,7 +21,18 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observad
 
 **Art. 1º** Fica outorgada autorização à TV DIÁRIO LTDA, pessoa jurídica inscrita no CNPJ sob o nº 23.493.364/0001-56, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, em caráter primário e com tecnologia digital, utilizando a capacidade ociosa no Programa Digitaliza Brasil, nas localidades indicadas na tabela abaixo.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CANAL DIGITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>CATARINA</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>FARIAS BRITO</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>IBIAPINA</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>INDEPENDÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>ITATIRA</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>NOVO ORIENTE</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>OCARA</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>ORÓS</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>PARAMBU</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>PEDRA BRANCA</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CANAL DIGITAL |
+| --- | --- | --- |
+| CE | CATARINA | 23 |
+| CE | FARIAS BRITO | 23 |
+| CE | IBIAPINA | 23 |
+| CE | INDEPENDÊNCIA | 22 |
+| CE | ITATIRA | 23 |
+| CE | NOVO ORIENTE | 23 |
+| CE | OCARA | 23 |
+| CE | ORÓS | 22 |
+| CE | PARAMBU | 22 |
+| CE | PEDRA BRANCA | 23 |
 
 **Art. 2º** A autorização ora outorgada tem caráter precário e tem por objetivo a retransmissão dos sinais provenientes da TV DIÁRIO LTDA, pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 23.493.364/0001-56, cuja outorga foi deferida por meio do Decreto nº 98.142, de 14 de setembro de 1989, publicado no Diário Oficial da União de 15 de setembro de 1989, aprovado pelo Decreto Legislativo nº 69, de 1990, publicado no Diário Oficial da União de 31 de janeiro de 1991, para execução do serviço no município de Fortaleza, estado do Ceará.
 

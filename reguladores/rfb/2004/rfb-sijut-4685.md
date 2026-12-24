@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4685/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4685/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4685"
-sha256_texto: "7f47b2ee300ae1a59cf2c561e2d78e870dfd2c25a761be1ae2ec020a5999251c"
+sha256_texto: "efe278a2b4d771d7ba3fe13be37b21ce83ecfd983fa3104e21a44c8689a60423"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 42, de 17 de setembro de 2004
@@ -29,7 +29,9 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VIGÊNCIA PREÇO I PORTO BELO 04/08/2004 R$ 1,00
 
-<table>    <tbody><tr>    <td>    <p>CLASSE FISCAL </p>      </td>    <td>    <p>MARCA    COMERCIAL </p>      </td>    <td>     <p>VIGÊNCIA </p>      </td>    <td>    <p>PREÇO </p>      </td>    </tr>   <tr>    <td>     <p>I </p>      </td>    <td>    <p>PORTO    BELO </p>      </td>    <td>    <p>04/08/2004    </p>       </td>    <td>    <p>R$ 1,00 </p>      </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VIGÊNCIA | PREÇO |
+| --- | --- | --- | --- |
+| I | PORTO BELO | 04/08/2004 | R$ 1,00 |
 
 **Parágrafo único.** O enquadramento a que se refere este artigo foi comunicado à Secretaria da Receita Federal pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

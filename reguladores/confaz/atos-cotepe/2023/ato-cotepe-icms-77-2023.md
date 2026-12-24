@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda do Estado da Bahi
 
 “ANEXO II
 
-<table><tbody><tr><td colspan="8"> <p><strong>BAHIA</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL <br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>BA</p> </td> <td> <p>DIESEL, GLP E GASOLINA</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>33.000.167/0236-67</p> </td> <td> <p>002604576</p> </td> <td> <p>PETROLEO BRASILEIRO S. A.</p> </td> <td> <p>1º.05.2023</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>BA</p> </td> <td> <p>DIESEL, GLP E GASOLINA</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>33.000.167/0699-00</p> </td> <td> <p>122848546</p> </td> <td> <p>PETROLEO BRASILEIRO S. A.</p> </td> <td> <p>1º.05.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>BAHIA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>1</td><td>BA</td><td>DIESEL, GLP E GASOLINA</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>33.000.167/0236-67</td><td>002604576</td><td>PETROLEO BRASILEIRO S. A.</td><td>1º.05.2023</td></tr>
+<tr><td>2</td><td>BA</td><td>DIESEL, GLP E GASOLINA</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>33.000.167/0699-00</td><td>122848546</td><td>PETROLEO BRASILEIRO S. A.</td><td>1º.05.2023</td></tr>
+</table>
 
 ”.
 

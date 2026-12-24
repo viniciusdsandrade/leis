@@ -37,7 +37,15 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 01 00 PR 04</p></td></tr><tr><td><p>II - denominação: Irmandade da Santa Casa de Londrina</p></td></tr><tr><td><p>III - CNPJ: 78.614.971/0001-19</p></td></tr><tr><td><p>IV - CNES: 2580055</p></td></tr><tr><td><p>V - endereço: Rua Espirito Santo, nº 523, Bairro: Centro, Londrina/PR, CEP: 86010-510.</p></td></tr></table>
+I - Nº do SNT: 2 01 00 PR 04
+
+II - denominação: Irmandade da Santa Casa de Londrina
+
+III - CNPJ: 78.614.971/0001-19
+
+IV - CNES: 2580055
+
+V - endereço: Rua Espirito Santo, nº 523, Bairro: Centro, Londrina/PR, CEP: 86010-510.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,33 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 99 PR 10</p></td></tr><tr><td><p>II - responsável técnico: Getúlio José Mattos do Amaral, nefrologista, CRM 5954;</p><p>III - membro: Assako Utsumi Okada, nefrologista, CRM</p></td></tr><tr><td><p>8774;</p><p>IV - membro: João Soitiro Yokoyama, nefrologista, CRM 7114;</p><p>V - membro: Getúlio José Mattos do Amaral Filho,</p></td></tr><tr><td><p>nefrologista, CRM 21876;</p><p>VI - membro: Tatiane Cavalcante Trindade, nefrologista, CRM 24092;</p><p>VII - membro: Danilo Ramos Cunha, nefrologista, CRM</p></td></tr><tr><td><p>21875;</p><p>VIII - membro: Marco Aurélio de Freitas Rodrigues, urologista, CRM 7702;</p><p>IX - membro: Horácio Alvarenga Moreira, urologista, CRM 12085;</p></td></tr><tr><td><p>X - membro: Luciano da Fonseca Pinto, anestesiologista, CRM 21635;</p><p>XI - membro: Marcos Abel Lopes de Menezes, anestesiologista, CRM 11276.</p></td></tr></table>
+I - Nº do SNT 1 01 99 PR 10
+
+II - responsável técnico: Getúlio José Mattos do Amaral, nefrologista, CRM 5954;
+
+III - membro: Assako Utsumi Okada, nefrologista, CRM
+
+8774;
+
+IV - membro: João Soitiro Yokoyama, nefrologista, CRM 7114;
+
+V - membro: Getúlio José Mattos do Amaral Filho,
+
+nefrologista, CRM 21876;
+
+VI - membro: Tatiane Cavalcante Trindade, nefrologista, CRM 24092;
+
+VII - membro: Danilo Ramos Cunha, nefrologista, CRM
+
+21875;
+
+VIII - membro: Marco Aurélio de Freitas Rodrigues, urologista, CRM 7702;
+
+IX - membro: Horácio Alvarenga Moreira, urologista, CRM 12085;
+
+X - membro: Luciano da Fonseca Pinto, anestesiologista, CRM 21635;
+
+XI - membro: Marcos Abel Lopes de Menezes, anestesiologista, CRM 11276.
 
 **Art. 3°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de um ano a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

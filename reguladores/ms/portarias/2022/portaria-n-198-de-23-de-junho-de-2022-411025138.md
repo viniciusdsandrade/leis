@@ -37,7 +37,9 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 99 MG 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVIII - membro: Gabriel Almeida Silqueira Rocha, nefrologista, CRM 71642 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 99 MG 02
+
+XVIII - membro: Gabriel Almeida Silqueira Rocha, nefrologista, CRM 71642 - MG.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 11 da Portaria SAS/MS nº 139, de 28 de janeiro de 2019, publicada no Diário Oficial da União nº 23, de 1º de fevereiro de 2019, seção 1, página 61, o membro a seguir:
 
@@ -45,7 +47,9 @@ RIM/PÂNCREAS: 24.05
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 31 01 MG 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Gabriel Almeida Silqueira Rocha, nefrologista, CRM 71642 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 31 01 MG 05
+
+XVI - membro: Gabriel Almeida Silqueira Rocha, nefrologista, CRM 71642 - MG.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 12 da Portaria SAS/MS nº 1.188, de 31 de julho de 2018, publicada no Diário Oficial da União nº 148, de 2 de agosto de 2018, seção 1, página 57, o membro a seguir:
 
@@ -53,7 +57,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MATO GROSSO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 10 MT 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Maria Carolina Marquezan da Silva, oftalmologista, CRM 6017 - MT.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 10 MT 01
+
+VI - membro: Maria Carolina Marquezan da Silva, oftalmologista, CRM 6017 - MT.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada no art. 8º da Portaria SAES/MS nº 750, de 11 de julho de 2019, publicada no Diário Oficial da União nº 114, de 14 de junho de 2019, seção 1, página 89, o membro a seguir:
 
@@ -61,7 +67,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 12 PB 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Vinicius Diniz Arcelino do Ceará, oftalmologista, CRM 15181 - PB.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 12 PB 05
+
+VII - membro: Vinicius Diniz Arcelino do Ceará, oftalmologista, CRM 15181 - PB.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada no art. 6º da Portaria SAS/MS nº 681, de 6 de junho de 2019, publicada no Diário Oficial da União nº 111, de 11 de junho de 2019, seção 1, página 61, o membro a seguir:
 
@@ -69,7 +77,9 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 11 SP 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Carolina de Carvalho Serres da Silva, nefrologista, CRM 182920 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 11 SP 08
+
+XVI - membro: Carolina de Carvalho Serres da Silva, nefrologista, CRM 182920 - SP.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada no art. 8º da Portaria SAES/MS nº 1.364, de 31 de agosto de 2018, publicada no Diário Oficial da União nº 171, de 4 de setembro de 2018, seção 1, página 32, o membro a seguir:
 
@@ -77,7 +87,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 18 PA 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Alan Souza Costa, oftalmologista, CRM 8620 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 18 PA 15
+
+III - membro: Alan Souza Costa, oftalmologista, CRM 8620 - PA.
 
 **Art. 7º** Esta Portaria entra em vigor na data de sua publicação.
 

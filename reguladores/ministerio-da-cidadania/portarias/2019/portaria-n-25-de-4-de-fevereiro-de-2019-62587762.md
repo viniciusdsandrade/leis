@@ -25,7 +25,11 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso de suas atribuições confe
 
 **Art.2º** Para efeito de parcela institucional da avaliação de desempenho, calculada de acordo com a Portaria nº 252/2018, consideram-se os seguintes percentuais:
 
-<table><tr></tr><tr><td><p>Descrição das Metas</p></td><td><p>% de Alcance</p></td><td><p>Peso</p></td><td><p>Resultado em %</p></td></tr><tr><td><p>Metas Globais</p></td><td><p>203,77</p></td><td><p>0,6</p></td><td><p>122,26</p></td></tr><tr><td><p>Metas Intermediárias</p></td><td><p>140,83</p></td><td><p>0,4</p></td><td><p>56,34</p></td></tr><tr><td><p>Grau de Desempenho = £ ( Metas Globais + Metas Intermediárias)</p></td><td><p>178,60</p></td></tr></table>
+| Descrição das Metas | % de Alcance | Peso | Resultado em % |
+| --- | --- | --- | --- |
+| Metas Globais | 203,77 | 0,6 | 122,26 |
+| Metas Intermediárias | 140,83 | 0,4 | 56,34 |
+| Grau de Desempenho = £ ( Metas Globais + Metas Intermediárias) | 178,60 |  |  |
 
 **Parágrafo único.** Considerando que a avaliação de desempenho institucional da Fundação Cultural Palmares superou e percentual estimado no Grau de Desempenho "F", entre 90,1 % e 100,0% (cem por cento), conforme Anexo II da Portaria nº 183/2012, a pontuação total obtida foi de 80 pontos, que é o máximo neste quesito.
 

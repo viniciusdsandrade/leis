@@ -75,7 +75,12 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 6.1 - O arquivo deverá ser composto pelos seguintes conjuntos de registros, na seqüência indicada e classificados em ordem ascendente de acordo com o campo de classificação abaixo:
 
-<table><tr><td>      <p>       Tipo de Registro      </p>     </td>     <td>      <p>       Nome do Registro      </p>     </td>     <td>      <p>       Denominação dos Campos de Classificação      </p>     </td>     <td>      <p>       A/D*      </p>     </td>    </tr><tr><td>      <p>       N1      </p>     </td>     <td>      <p>       Identificação do desenvolvedor do PAF-ECF      </p>     </td>     <td>      <p>       1º registro (único)      </p>     </td>     <td>      <p>       ------      </p>     </td>    </tr><tr><td>      <p>       N2      </p>     </td>     <td>      <p>       Identificação do PAF-ECF      </p>     </td>     <td>      <p>       2º registro (único)      </p>     </td>     <td>      <p>       ------      </p>     </td>    </tr><tr><td>      <p>       N3      </p>     </td>     <td>      <p>       Relação dos arquivos executáveis e seus códigos de    autenticação (MD5)      </p>     </td>     <td>      <p>       Nome e extensão do arquivo executável      </p>      <p>       Código de autenticação (MD5)      </p>     </td>     <td>      <p>       A      </p>     </td>    </tr><tr><td>      <p>       N9      </p>     </td>     <td>      <p>       Totalização de registros      </p>     </td>     <td>      <p>       Penúltimo registro (único)      </p>     </td>     <td>      <p>       ------      </p>     </td>    </tr></table>
+| Tipo de Registro | Nome do Registro | Denominação dos Campos de Classificação | A/D\* |
+| --- | --- | --- | --- |
+| N1 | Identificação do desenvolvedor do PAF-ECF | 1º registro (único) | ------ |
+| N2 | Identificação do PAF-ECF | 2º registro (único) | ------ |
+| N3 | Relação dos arquivos executáveis e seus códigos de autenticação (MD5) | Nome e extensão do arquivo executável<br>Código de autenticação (MD5) | A |
+| N9 | Totalização de registros | Penúltimo registro (único) | ------ |
 
 \* A indicação “A/D” significa ascendente/descendente
 
@@ -83,7 +88,14 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 7.1 - REGISTRO TIPO N1 - IDENTIFICAÇÃO DO DESENVOLVEDOR DO PAF-ECF:
 
-<table><tr><td>      <p>       Nº      </p>     </td>     <td>      <p>       Denominação do Campo      </p>     </td>     <td>      <p>       Conteúdo      </p>     </td>     <td>      <p>       Tamanho      </p>     </td>     <td colspan="2">      <p>       Posição      </p>     </td>     <td>      <p>       Formato      </p>     </td>    </tr><tr><td>      <p>       01      </p>     </td>     <td>      <p>       Tipo de registro      </p>     </td>     <td>      <p>       “N1”      </p>     </td>     <td>      <p>       02      </p>     </td>     <td>      <p>       1      </p>     </td>     <td>      <p>       2      </p>     </td>     <td>      <p>       X      </p>     </td>    </tr><tr><td>      <p>       02      </p>     </td>     <td>      <p>       CNPJ      </p>     </td>     <td>      <p>       CNPJ do desenvolvedor do PAF-ECF      </p>     </td>     <td>      <p>       14      </p>     </td>     <td>      <p>       3      </p>     </td>     <td>      <p>       16      </p>     </td>     <td>      <p>       N      </p>     </td>    </tr><tr><td>      <p>       03      </p>     </td>     <td>      <p>       Inscrição Estadual      </p>     </td>     <td>      <p>       Inscrição Estadual do desenvolvedor      </p>     </td>     <td>      <p>       14      </p>     </td>     <td>      <p>       17      </p>     </td>     <td>      <p>       30      </p>     </td>     <td>      <p>       X      </p>     </td>    </tr><tr><td>      <p>       04      </p>     </td>     <td>      <p>       Inscrição Municipal      </p>     </td>     <td>      <p>       Inscrição Municipal do desenvolvedor      </p>     </td>     <td>      <p>       14      </p>     </td>     <td>      <p>       31      </p>     </td>     <td>      <p>       44      </p>     </td>     <td>      <p>       X      </p>     </td>    </tr><tr><td>      <p>       05      </p>     </td>     <td>      <p>       Razão Social      </p>     </td>     <td>      <p>       Razão Social do estabelecimento      </p>     </td>     <td>      <p>       50      </p>     </td>     <td>      <p>       45      </p>     </td>     <td>      <p>       94      </p>     </td>     <td>      <p>       X      </p>     </td>    </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“N1”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ do desenvolvedor do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Inscrição Estadual</td><td>Inscrição Estadual do desenvolvedor</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Inscrição Municipal</td><td>Inscrição Municipal do desenvolvedor</td><td>14</td><td>31</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Razão Social</td><td>Razão Social do estabelecimento</td><td>50</td><td>45</td><td>94</td><td>X</td></tr>
+</table>
 
 7.1.1 - OBSERVAÇÕES:
 
@@ -95,7 +107,13 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 7.2 - REGISTRO TIPO N2 - IDENTIFICAÇÃO DO PAF-ECF:
 
-<table><tr><td>      <p>       Nº      </p>     </td>     <td>      <p>       Denominação do Campo      </p>     </td>     <td>      <p>       Conteúdo      </p>     </td>     <td>      <p>       Tamanho      </p>     </td>     <td colspan="2">      <p>       Posição      </p>     </td>     <td>      <p>       Formato      </p>     </td>    </tr><tr><td>      <p>       01      </p>     </td>     <td>      <p>       Tipo de registro      </p>     </td>     <td>      <p>       “N2”      </p>     </td>     <td>      <p>       02      </p>     </td>     <td>      <p>       1      </p>     </td>     <td>      <p>       2      </p>     </td>     <td>      <p>       X      </p>     </td>    </tr><tr><td>      <p>       02      </p>     </td>     <td>      <p>       Laudo do PAF-ECF      </p>     </td>     <td>      <p>       Número do Laudo de Análise Funcional      </p>     </td>     <td>      <p>       10      </p>     </td>     <td>      <p>       3      </p>     </td>     <td>      <p>       12      </p>     </td>     <td>      <p>       X      </p>     </td>    </tr><tr><td>      <p>       03      </p>     </td>     <td>      <p>       Nome do PAF-ECF      </p>     </td>     <td>      <p>       Nome do aplicativo indicado no Laudo de Análise    Técnica      </p>     </td>     <td>      <p>       50      </p>     </td>     <td>      <p>       13      </p>     </td>     <td>      <p>       62      </p>     </td>     <td>      <p>       X      </p>     </td>    </tr><tr><td>      <p>       04      </p>     </td>     <td>      <p>       Versão do PAF-ECF      </p>     </td>     <td>      <p>       Versão atual do aplicativo indicado no Laudo de    Análise Técnica      </p>     </td>     <td>      <p>       10      </p>     </td>     <td>      <p>       63      </p>     </td>     <td>      <p>       72      </p>     </td>     <td>      <p>       X      </p>     </td>    </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“N2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>Laudo do PAF-ECF</td><td>Número do Laudo de Análise Funcional</td><td>10</td><td>3</td><td>12</td><td>X</td></tr>
+<tr><td>03</td><td>Nome do PAF-ECF</td><td>Nome do aplicativo indicado no Laudo de Análise Técnica</td><td>50</td><td>13</td><td>62</td><td>X</td></tr>
+<tr><td>04</td><td>Versão do PAF-ECF</td><td>Versão atual do aplicativo indicado no Laudo de Análise Técnica</td><td>10</td><td>63</td><td>72</td><td>X</td></tr>
+</table>
 
 7.2.1 - OBSERVAÇÕES:
 
@@ -103,7 +121,12 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 7.3 - REGISTRO TIPO N3 - RELAÇÃO DOS EXECUTÁVEIS E SEUS CÓDIGOS DE AUTENTICAÇÃO (MD5):
 
-<table><tr><td>      <p>       Nº      </p>     </td>     <td>      <p>       Denominação do Campo      </p>     </td>     <td>      <p>       Conteúdo      </p>     </td>     <td>      <p>       Tamanho      </p>     </td>     <td colspan="2">      <p>       Posição      </p>     </td>     <td>      <p>       Formato      </p>     </td>    </tr><tr><td>      <p>       01      </p>     </td>     <td>      <p>       Tipo de registro      </p>     </td>     <td>      <p>       “N3”      </p>     </td>     <td>      <p>       02      </p>     </td>     <td>      <p>       1      </p>     </td>     <td>      <p>       2      </p>     </td>     <td>      <p>       X      </p>     </td>    </tr><tr><td>      <p>       02      </p>     </td>     <td>      <p>       Nome do arquivo      </p>     </td>     <td>      <p>       Nome do arquivo executável      </p>     </td>     <td>      <p>       50      </p>     </td>     <td>      <p>       3      </p>     </td>     <td>      <p>       52      </p>     </td>     <td>      <p>       X      </p>     </td>    </tr><tr><td>      <p>       03      </p>     </td>     <td>      <p>       Código de autenticação (MD-5)      </p>     </td>     <td>      <p>       Código de autenticação (MD-5)      </p>     </td>     <td>      <p>       32      </p>     </td>     <td>      <p>       53      </p>     </td>     <td>      <p>       84      </p>     </td>     <td>      <p>       X      </p>     </td>    </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“N3”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>Nome do arquivo</td><td>Nome do arquivo executável</td><td>50</td><td>3</td><td>52</td><td>X</td></tr>
+<tr><td>03</td><td>Código de autenticação (MD-5)</td><td>Código de autenticação (MD-5)</td><td>32</td><td>53</td><td>84</td><td>X</td></tr>
+</table>
 
 7.3.1 - OBSERVAÇÕES:
 
@@ -115,7 +138,13 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 7.4. REGISTRO TIPO N9 - TOTALIZAÇÃO DO ARQUIVO
 
-<table><tr><td>      <p>       Nº      </p>     </td>     <td>      <p>       Denominação do campo      </p>     </td>     <td>      <p>       Conteúdo      </p>     </td>     <td>      <p>       Tamanho      </p>     </td>     <td colspan="2">      <p>       Posição      </p>     </td>     <td>      <p>       Formato      </p>     </td>    </tr><tr><td>      <p>       01      </p>     </td>     <td>      <p>       Tipo      </p>     </td>     <td>      <p>       “N9”      </p>     </td>     <td>      <p>       02      </p>     </td>     <td>      <p>       01      </p>     </td>     <td>      <p>       02      </p>     </td>     <td>      <p>       N      </p>     </td>    </tr><tr><td>      <p>       02      </p>     </td>     <td>      <p>       CNPJ/MF      </p>     </td>     <td>      <p>       CNPJ do desenvolvedor do PAF-ECF      </p>     </td>     <td>      <p>       14      </p>     </td>     <td>      <p>       03      </p>     </td>     <td>      <p>       16      </p>     </td>     <td>      <p>       N      </p>     </td>    </tr><tr><td>      <p>       03      </p>     </td>     <td>      <p>       Inscrição Estadual      </p>     </td>     <td>      <p>       Inscrição Estadual do desenvolvedor do PAF-ECF      </p>     </td>     <td>      <p>       14      </p>     </td>     <td>      <p>       17      </p>     </td>     <td>      <p>       30      </p>     </td>     <td>      <p>       X      </p>     </td>    </tr><tr><td>      <p>       04      </p>     </td>     <td>      <p>       Total de registros tipo N3      </p>     </td>     <td>      <p>       Quantidade de registros tipo N3 informados no arquivo      </p>     </td>     <td>      <p>       06      </p>     </td>     <td>      <p>       31      </p>     </td>     <td>      <p>       36      </p>     </td>     <td>      <p>       N      </p>     </td>    </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>“N9”</td><td>02</td><td>01</td><td>02</td><td>N</td></tr>
+<tr><td>02</td><td>CNPJ/MF</td><td>CNPJ do desenvolvedor do PAF-ECF</td><td>14</td><td>03</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Inscrição Estadual</td><td>Inscrição Estadual do desenvolvedor do PAF-ECF</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Total de registros tipo N3</td><td>Quantidade de registros tipo N3 informados no arquivo</td><td>06</td><td>31</td><td>36</td><td>N</td></tr>
+</table>
 
 7.4.1 - OBSERVAÇÕES:
 

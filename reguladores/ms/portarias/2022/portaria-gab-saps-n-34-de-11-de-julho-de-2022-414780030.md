@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PROCESSO RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CPF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.010466/2019-62</p></td>      <td rowspan="1" colspan="1"><p>XXX.422.501-XX</p></td>      <td rowspan="1" colspan="1"><p>LUIZ PAULO BONFIM SILVA</p></td>      <td rowspan="1" colspan="1"><p>4101821</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>FOZ DO IGUAÇU</p></td>     </tr>    </tbody>   </table>
+| **PROCESSO RMS** | **CPF** | **NOME** | **RMS** | **UF** | **MUNICÍPIO** |
+| --- | --- | --- | --- | --- | --- |
+| 25000.010466/2019-62 | XXX.422.501-XX | LUIZ PAULO BONFIM SILVA | 4101821 | PR | FOZ DO IGUAÇU |

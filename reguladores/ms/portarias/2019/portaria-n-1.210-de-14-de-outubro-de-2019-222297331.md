@@ -37,7 +37,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 12 19 SP 23</p></td></tr><tr><td><p>II - denominação: Unidade Referenciada Oswaldo Cruz Vergueiro / Hospital Alemão Oswaldo Cruz</p></td></tr><tr><td><p>III - CNPJ: 60.726.502/0007-11</p></td></tr><tr><td><p>IV - CNES: 2078597</p></td></tr><tr><td><p>V - endereço: Rua Vergueiro, Bairro: Liberdade nº17, São Paulo/SP, CEP: 01504-000.</p></td></tr></table>
+I - Nº do SNT: 2 12 19 SP 23
+
+II - denominação: Unidade Referenciada Oswaldo Cruz Vergueiro / Hospital Alemão Oswaldo Cruz
+
+III - CNPJ: 60.726.502/0007-11
+
+IV - CNES: 2078597
+
+V - endereço: Rua Vergueiro, Bairro: Liberdade nº17, São Paulo/SP, CEP: 01504-000.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de tecido músculo esquelético às equipes de saúde a seguir identificadas:
 
@@ -45,19 +53,33 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 09 SP 61</p></td></tr><tr><td><p>II - responsável técnico: José Alberto Angeli, ortopedista e traumatologista, CRM 54463;</p></td></tr><tr><td><p>III - membro: Marcos Aurelius Araújo Nunes, ortopedista e traumatologista, CRM 131392.</p></td></tr></table>
+I - Nº do SNT: 1 12 09 SP 61
+
+II - responsável técnico: José Alberto Angeli, ortopedista e traumatologista, CRM 54463;
+
+III - membro: Marcos Aurelius Araújo Nunes, ortopedista e traumatologista, CRM 131392.
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 19 RJ 33</p></td></tr><tr><td><p>II - responsável técnico: Ana Martins da Silva, ortopedista e traumatologista, CRM 5201033093.</p></td></tr></table>
+I - Nº do SNT: 1 12 19 RJ 33
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 19 RJ 34</p></td></tr><tr><td><p>II - responsável técnico: Leandro Vieira da Rosa, ortopedista e traumatologista, CRM 5200713260.</p></td></tr></table>
+II - responsável técnico: Ana Martins da Silva, ortopedista e traumatologista, CRM 5201033093.
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 19 RJ 35</p></td></tr><tr><td><p>II - responsável técnico: Lucas Ascensão Barros, ortopedista e traumatologista, CRM 5200936367.</p></td></tr></table>
+I - Nº do SNT: 1 12 19 RJ 34
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 19 RJ 36</p></td></tr><tr><td><p>II - responsável técnico: Rodrigo Araújo Goes dos Santos, ortopedista e traumatologista, CRM 5200736880.</p></td></tr></table>
+II - responsável técnico: Leandro Vieira da Rosa, ortopedista e traumatologista, CRM 5200713260.
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 19 RJ 37</p></td></tr><tr><td><p>II - responsável técnico: Roni Serra Campos, ortopedista e traumatologista, CRM 5200970409.</p></td></tr></table>
+I - Nº do SNT: 1 12 19 RJ 35
+
+II - responsável técnico: Lucas Ascensão Barros, ortopedista e traumatologista, CRM 5200936367.
+
+I - Nº do SNT: 1 12 19 RJ 36
+
+II - responsável técnico: Rodrigo Araújo Goes dos Santos, ortopedista e traumatologista, CRM 5200736880.
+
+I - Nº do SNT: 1 12 19 RJ 37
+
+II - responsável técnico: Roni Serra Campos, ortopedista e traumatologista, CRM 5200970409.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano ao estabelecimento de saúde a seguir identificado:
 
@@ -65,7 +87,15 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 10 RJ 10</p></td></tr><tr><td><p>II - denominação: Clinica de Olhos Dra. Maria Lucia Figueiredo/ Medicina Oftalmológica Dra. Maria Lucia Figueiredo LTDA</p></td></tr><tr><td><p>III - CNPJ: 31.848.203/0001-66</p></td></tr><tr><td><p>IV - CNES: 2815117</p></td></tr><tr><td><p>V - endereço: Rua 18 B, nº 61, Bairro: Vila Santa Cecilia, Volta Redonda /RJ, CEP: 27.255-000.</p></td></tr></table>
+I - Nº do SNT: 2 11 10 RJ 10
+
+II - denominação: Clinica de Olhos Dra. Maria Lucia Figueiredo/ Medicina Oftalmológica Dra. Maria Lucia Figueiredo LTDA
+
+III - CNPJ: 31.848.203/0001-66
+
+IV - CNES: 2815117
+
+V - endereço: Rua 18 B, nº 61, Bairro: Vila Santa Cecilia, Volta Redonda /RJ, CEP: 27.255-000.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -73,7 +103,15 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 16 RJ 02</p></td></tr><tr><td><p>II - responsável técnico: Thiago Padilha Velasco de Magalhaes, oftalmologista, CRM 52774162;</p></td></tr><tr><td><p>III - membro: Maria Lucia Mendes Moraes Figueiredo, oftalmologista, CRM 52237734;</p></td></tr><tr><td><p>IV - membro: Leila Monteiro Auler, oftalmologista, CRM 52462552;</p></td></tr><tr><td><p>V - membro: André Pedrote de Carvalho, anestesiologista, CRM 52665983.</p></td></tr></table>
+I - Nº do SNT: 1 11 16 RJ 02
+
+II - responsável técnico: Thiago Padilha Velasco de Magalhaes, oftalmologista, CRM 52774162;
+
+III - membro: Maria Lucia Mendes Moraes Figueiredo, oftalmologista, CRM 52237734;
+
+IV - membro: Leila Monteiro Auler, oftalmologista, CRM 52462552;
+
+V - membro: André Pedrote de Carvalho, anestesiologista, CRM 52665983.
 
 **Art. 5°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -81,7 +119,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 11 RJ 03</p></td></tr><tr><td><p>II - responsável técnico: Tito Henrique de Noranha Rocha, ortopedista e traumatologista, CRM 52564758.</p></td></tr></table>
+I - Nº do SNT: 1 12 11 RJ 03
+
+II - responsável técnico: Tito Henrique de Noranha Rocha, ortopedista e traumatologista, CRM 52564758.
 
 **Art. 6°** Fica concedida renovação de autorização para realizar retirada de órgãos e tecidos à equipe de saúde a seguir identificada:
 
@@ -89,7 +129,13 @@ RETIRADA DE ÓRGÃOS E TECIDOS
 
 SERGIPE
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 71 15 SE 01</p></td></tr><tr><td><p>II - responsável técnico: Antônio Alves Junior, cirurgião do aparelho digestivo, CRM 1904;</p></td></tr><tr><td><p>III - membro: Luiz Alberto Cancio Bulhões, cirurgião geral, CRM 1477;</p></td></tr><tr><td><p>IV - membro: Marco Antônio Fontes Sarmento da Silva, cirurgião geral, CRM 1600.</p></td></tr></table>
+I - Nº do SNT: 1 71 15 SE 01
+
+II - responsável técnico: Antônio Alves Junior, cirurgião do aparelho digestivo, CRM 1904;
+
+III - membro: Luiz Alberto Cancio Bulhões, cirurgião geral, CRM 1477;
+
+IV - membro: Marco Antônio Fontes Sarmento da Silva, cirurgião geral, CRM 1600.
 
 **Art. 7º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

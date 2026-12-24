@@ -37,4 +37,21 @@ JOAO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>GO</p></td><td><p>5208400</p></td><td><p>Goianápolis</p></td></tr><tr><td><p>MA</p></td><td><p>2114007</p></td><td><p>Zé Doca</p></td></tr><tr><td><p>MG</p></td><td><p>3113404</p></td><td><p>Caratinga</p></td></tr><tr><td><p>MG</p></td><td><p>3114303</p></td><td><p>Carmo do Paranaíba</p></td></tr><tr><td><p>MS</p></td><td><p>5000906</p></td><td><p>Antônio João</p></td></tr><tr><td><p>MS</p></td><td><p>5002001</p></td><td><p>Batayporã</p></td></tr><tr><td><p>MS</p></td><td><p>5003454</p></td><td><p>Deodápolis</p></td></tr><tr><td><p>MS</p></td><td><p>5003801</p></td><td><p>Fátima do Sul</p></td></tr><tr><td><p>MS</p></td><td><p>5004502</p></td><td><p>Itaporã</p></td></tr><tr><td><p>MS</p></td><td><p>5008008</p></td><td><p>Terenos</p></td></tr><tr><td><p>PA</p></td><td><p>1505502</p></td><td><p>Paragominas</p></td></tr><tr><td><p>PB</p></td><td><p>2501906</p></td><td><p>Belém</p></td></tr><tr><td><p>PB</p></td><td><p>2504009</p></td><td><p>Campina Grande</p></td></tr><tr><td><p>PB</p></td><td><p>2506004</p></td><td><p>Esperança</p></td></tr><tr><td><p>RS</p></td><td><p>4318002</p></td><td><p>São Borja</p></td></tr><tr><td><p>RO</p></td><td><p>1100155</p></td><td><p>Ouro Preto do Oeste</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| GO | 5208400 | Goianápolis |
+| MA | 2114007 | Zé Doca |
+| MG | 3113404 | Caratinga |
+| MG | 3114303 | Carmo do Paranaíba |
+| MS | 5000906 | Antônio João |
+| MS | 5002001 | Batayporã |
+| MS | 5003454 | Deodápolis |
+| MS | 5003801 | Fátima do Sul |
+| MS | 5004502 | Itaporã |
+| MS | 5008008 | Terenos |
+| PA | 1505502 | Paragominas |
+| PB | 2501906 | Belém |
+| PB | 2504009 | Campina Grande |
+| PB | 2506004 | Esperança |
+| RS | 4318002 | São Borja |
+| RO | 1100155 | Ouro Preto do Oeste |

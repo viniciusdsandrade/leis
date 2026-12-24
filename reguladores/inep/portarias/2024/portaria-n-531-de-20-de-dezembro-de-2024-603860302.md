@@ -21,7 +21,10 @@ O PRESIDENTE SUBSTITUTO DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAI
 
 **Art. 1º** Credenciar como Posto Aplicador do exame para obtenção do Certificado de Proficiência em Língua Portuguesa para Estrangeiros - Celpe-Bras, as seguintes instituições:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo SEI</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Responsável</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23036.009570/2024-39</p></td>      <td rowspan="1" colspan="1"><p>Universidade Estatal Linguística de Moscou</p></td>      <td rowspan="1" colspan="1"><p>Ksenia Nechaeva</p></td>      <td rowspan="1" colspan="1"><p>Rua Ostozhenka, 38, prédio 1, Moscou, Rússia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23036.010022/2024-51</p></td>      <td rowspan="1" colspan="1"><p>Universidade Estatal de Relações Internacionais de Moscou</p></td>      <td rowspan="1" colspan="1"><p>Nikolai Víktorovitch Ivanov</p></td>      <td rowspan="1" colspan="1"><p>Avenida Prospekt Vernadskogo, 76 - Moscou</p></td>     </tr>    </tbody>   </table>
+| Processo SEI | Instituição | Responsável | Endereço |
+| --- | --- | --- | --- |
+| 23036.009570/2024-39 | Universidade Estatal Linguística de Moscou | Ksenia Nechaeva | Rua Ostozhenka, 38, prédio 1, Moscou, Rússia |
+| 23036.010022/2024-51 | Universidade Estatal de Relações Internacionais de Moscou | Nikolai Víktorovitch Ivanov | Avenida Prospekt Vernadskogo, 76 - Moscou |
 
 **Art. 2º** O prazo de credenciamento como posto aplicador não expira, desde que o posto atue em pelo menos uma edição do Celpe-Bras a cada 01 (um) ano.
 

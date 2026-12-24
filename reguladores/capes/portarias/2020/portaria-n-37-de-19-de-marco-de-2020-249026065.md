@@ -29,7 +29,12 @@ CONSIDERANDO a necessidade de compatibilizar as atividades relacionadas à avali
 
 **Art. 1º** Estabelecer o calendário de atividades da Diretoria de Avaliação para o ano de 2020.
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>DATA</p></td></tr><tr><td><p>Prazo Final do COLETA - ano base 2019</p><p>Envio dos dados pelo coordenador de programa</p></td><td><p>23 de abril</p></td></tr><tr><td><p>Prazo Final do COLETA - ano base 2019</p><p>Chancela pela Pró-reitoria</p></td><td><p>30 de abril</p></td></tr><tr><td><p>Submissão de Propostas de Cursos Novos (APCN)</p></td><td><p>04 de maio a 05 de junho</p></td></tr><tr><td><p>Mudança de Área Básica/Área de Avaliação/Modalidade</p></td><td><p>5 de outubro a 30 de outubro</p></td></tr></table>
+| ATIVIDADE | DATA |
+| --- | --- |
+| Prazo Final do COLETA - ano base 2019<br>Envio dos dados pelo coordenador de programa | 23 de abril |
+| Prazo Final do COLETA - ano base 2019<br>Chancela pela Pró-reitoria | 30 de abril |
+| Submissão de Propostas de Cursos Novos (APCN) | 04 de maio a 05 de junho |
+| Mudança de Área Básica/Área de Avaliação/Modalidade | 5 de outubro a 30 de outubro |
 
 Art 2º Fica revogada a Portaria nº 252, de 25 de novembro de 2019, publicada no Diário Oficial da União de 27 de novembro de 2019.
 

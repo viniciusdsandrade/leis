@@ -23,7 +23,11 @@ SWEDA - Identificação eletrônica de arquivos do eECFc
 
 **Nº 250 -O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ ,no uso de suas atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho e em conformidade com o disposto no inciso I do art.3º do Ato COTEPE/ICMS nº 10/09 ,de19 de março de 2009, divulga a identificação eletrônica por meio do código MD-5(Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demais arquivosauxiliares necessários ao funcionamento do programa eECFc com os equipamentosECF da marca SWEDA, fabricados pela Sweda Informática Ltda, CNPJ nº53.485.215/0001-06, ficando cancelado o Despacho75, de 19 de março de 2009 :**
 
-<table><tr><td>     <p>      NOME     </p>    </td>    <td>     <p>      DATA     </p>    </td>    <td>     <p>      AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5)     </p>    </td>   </tr><tr><td>     <p>      eECF.dll     </p>    </td>    <td>     <p>      14/10/2010     </p>    </td>    <td>     <p>      813606245A212DC7630B6BD64AA40218     </p>    </td>   </tr><tr><td>     <p>      Swmfd.dll     </p>    </td>    <td>     <p>      14/06/2012     </p>    </td>    <td>     <p>      79AD6CA601706C3234CDABF7173F6C2B     </p>    </td>   </tr><tr><td>     <p>      eECF2.dll     </p>    </td>    <td>     <p>      14/10/2010     </p>    </td>    <td>     <p>      135CC7AC791E2A28D4753BDA0DD58F14     </p>    </td>   </tr></table>
+| NOME | DATA | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- | --- |
+| eECF.dll | 14/10/2010 | 813606245A212DC7630B6BD64AA40218 |
+| Swmfd.dll | 14/06/2012 | 79AD6CA601706C3234CDABF7173F6C2B |
+| eECF2.dll | 14/10/2010 | 135CC7AC791E2A28D4753BDA0DD58F14 |
 
 **Informa, também,a chave pública correspondente a chave privada de assinatura dos arquivoseletrônicos gerados pelo programa eECFc e os modelos dos equipamentos a que seaplica, conforme especificado abaixo:**
 

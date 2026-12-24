@@ -77,11 +77,25 @@ OSMAR GASPARINI TERRA
 
 ## ANEXO I — QUADRO RESUMO - RECURSOS ARRECADADOS ORIUNDOS DA LEI Nº 13.756, DE 12 DE DEZEMBRO DE 2018
 
-<table><tr></tr><tr><td><p>MÊS</p></td><td><p>VALOR</p></td></tr><tr><td><p>JANEIRO</p></td><td></td></tr><tr><td><p>FEVEREIRO</p></td><td></td></tr><tr><td><p>MARÇO</p></td><td></td></tr><tr><td><p>ABRIL</p></td><td></td></tr><tr><td><p>MAIO</p></td><td></td></tr><tr><td><p>JUNHO</p></td><td></td></tr><tr><td><p>JULHO</p></td><td></td></tr><tr><td><p>AGOSTO</p></td><td></td></tr><tr><td><p>SETEMBRO</p></td><td></td></tr><tr><td><p>OUTUBRO</p></td><td></td></tr><tr><td><p>NOVEMBRO</p></td><td></td></tr><tr><td><p>DEZEMBRO</p></td><td></td></tr></table>
+| MÊS | VALOR |
+| --- | --- |
+| JANEIRO |  |
+| FEVEREIRO |  |
+| MARÇO |  |
+| ABRIL |  |
+| MAIO |  |
+| JUNHO |  |
+| JULHO |  |
+| AGOSTO |  |
+| SETEMBRO |  |
+| OUTUBRO |  |
+| NOVEMBRO |  |
+| DEZEMBRO |  |
 
 ## ANEXO II — DA UTILIZAÇÃO DOS RECURSOS (Quadro Geral)
 
-<table><tr></tr><tr><td><p>PROGRAMA [1]</p></td><td><p>PROJETO [2]</p></td><td><p>TIPO DE APLICAÇÃO [3]</p></td><td><p>CATEGORIA DE DESTINAÇÃO</p><p>(ART. 2º, II) [4]</p></td><td><p>VALOR DO PROJETO [5]</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr></table>
+| PROGRAMA [1] | PROJETO [2] | TIPO DE APLICAÇÃO [3] | CATEGORIA DE DESTINAÇÃO<br>(ART. 2º, II) [4] | VALOR DO PROJETO [5] |
+| --- | --- | --- | --- | --- |
 
 [1] Preenchimento a ser realizado com o nome do Programa desenvolvido pela entidade, se existente.
 
@@ -107,7 +121,8 @@ f) para fomento de eventos e competições esportivas, realização de treinamen
 
 ## ANEXO III — DOS PROGRAMAS E PROJETOS DE DESENVOLVIMENTO E MANUTENÇÃO DO DESPORTO
 
-<table><tr></tr><tr><td><p>PROGRAMA [6]</p></td><td><p>PROJETO [7]</p></td><td><p>TIPO DE APLICAÇÃO [8]</p></td><td><p>OBJETO [9]</p></td><td><p>ENTIDADE BENEFICIADA [10]</p></td><td><p>CRITÉRIO DE ESCOLHA DA ENTIDADE [11]</p></td><td><p>VALOR PACTUADO DO OBJETO [12]</p></td><td><p>VALOR DESPENDIDO NO ANO [13]</p></td><td><p>STATUS DA PRESTAÇÃO DE CONTAS [14]</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| PROGRAMA [6] | PROJETO [7] | TIPO DE APLICAÇÃO [8] | OBJETO [9] | ENTIDADE BENEFICIADA [10] | CRITÉRIO DE ESCOLHA DA ENTIDADE [11] | VALOR PACTUADO DO OBJETO [12] | VALOR DESPENDIDO NO ANO [13] | STATUS DA PRESTAÇÃO DE CONTAS [14] |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 [6] Preenchimento a ser realizado com o nome do Programa desenvolvido pela entidade, se existente.
 
@@ -129,7 +144,8 @@ f) para fomento de eventos e competições esportivas, realização de treinamen
 
 ## ANEXO IV — DOS PROGRAMAS E PROJETOS DE FORMAÇÃO DE RECURSOS HUMANOS
 
-<table><tr></tr><tr><td><p>PROGRAMA [15]</p></td><td><p>PROJETO [16]</p></td><td><p>TIPO DE APLICAÇÃO [17]</p></td><td><p>OBJETO [18]</p></td><td><p>ENTIDADE BENEFICIADA [19]</p></td><td><p>CRITÉRIO DE ESCOLHA DA ENTIDADE [20]</p></td><td><p>VALOR PACTUADO DO OBJETO [21]</p></td><td><p>VALOR DESPENDIDO NO ANO [22]</p></td><td><p>STATUS DA PRESTAÇÃO DE CONTAS [23]</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| PROGRAMA [15] | PROJETO [16] | TIPO DE APLICAÇÃO [17] | OBJETO [18] | ENTIDADE BENEFICIADA [19] | CRITÉRIO DE ESCOLHA DA ENTIDADE [20] | VALOR PACTUADO DO OBJETO [21] | VALOR DESPENDIDO NO ANO [22] | STATUS DA PRESTAÇÃO DE CONTAS [23] |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 [15] Preenchimento a ser realizado com o nome do Programa desenvolvido pela entidade, se existente.
 
@@ -151,7 +167,8 @@ f) para fomento de eventos e competições esportivas, realização de treinamen
 
 ## ANEXO V — DOS PROGRAMAS E PROJETOS DE PREPARAÇÃO TÉCNICA, MANUTENÇÃO E LOCOMOÇÃO DE ATLETAS
 
-<table><tr></tr><tr><td><p>PROGRAMA [24]</p></td><td><p>PROJETO [25]</p></td><td><p>TIPO DE APLICAÇÃO [26]</p></td><td><p>OBJETO [27]</p></td><td><p>ENTIDADE BENEFICIADA [28]</p></td><td><p>CRITÉRIO DE ESCOLHA DA ENTIDADE [29]</p></td><td><p>VALOR PACTUADO DO OBJETO [30]</p></td><td><p>VALOR DESPENDIDO NO ANO [31]</p></td><td><p>STATUS DA PRESTAÇÃO DE CONTAS [32]</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| PROGRAMA [24] | PROJETO [25] | TIPO DE APLICAÇÃO [26] | OBJETO [27] | ENTIDADE BENEFICIADA [28] | CRITÉRIO DE ESCOLHA DA ENTIDADE [29] | VALOR PACTUADO DO OBJETO [30] | VALOR DESPENDIDO NO ANO [31] | STATUS DA PRESTAÇÃO DE CONTAS [32] |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 [24] Preenchimento a ser realizado com o nome do Programa desenvolvido pela entidade, se existente.
 
@@ -173,7 +190,8 @@ f) para fomento de eventos e competições esportivas, realização de treinamen
 
 ## ANEXO VI — DOS PROGRAMAS E PROJETOS DE PARTICIPAÇÃO EM EVENTOS ESPORTIVOS
 
-<table><tr></tr><tr><td><p>PROGRAMA [33]</p></td><td><p>PROJETO [34]</p></td><td><p>TIPO DE APLICAÇÃO [35]</p></td><td><p>OBJETO [36]</p></td><td><p>ENTIDADE BENEFICIADA [37]</p></td><td><p>CRITÉRIO DE ESCOLHA DA ENTIDADE [38]</p></td><td><p>VALOR PACTUADO DO OBJETO [39]</p></td><td><p>VALOR DESPENDIDO NO ANO [40]</p></td><td><p>STATUS DA PRESTAÇÃO DE CONTAS [41]</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| PROGRAMA [33] | PROJETO [34] | TIPO DE APLICAÇÃO [35] | OBJETO [36] | ENTIDADE BENEFICIADA [37] | CRITÉRIO DE ESCOLHA DA ENTIDADE [38] | VALOR PACTUADO DO OBJETO [39] | VALOR DESPENDIDO NO ANO [40] | STATUS DA PRESTAÇÃO DE CONTAS [41] |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 [33] Preenchimento a ser realizado com o nome do Programa desenvolvido pela entidade, se existente.
 
@@ -199,7 +217,8 @@ f) para fomento de eventos e competições esportivas, realização de treinamen
 
 DA UTILIZAÇÃO DE RECURSOS PARA FOMENTO DE EVENTOS E COMPETIÇÕES ESPORTIVAS, REALIZAÇÃO DE TREINAMENTOS, MANUTENÇÃO, CUSTEIO, ADEQUAÇÃO E APERFEIÇOAMENTO DE INFRAESTRUTURA FÍSICA NAS INSTALAÇÕES ESPORTIVAS OLÍMPICAS E PARAOLÍMPICAS INCLUSIVE NAQUELAS SOB SUA GESTÃO.
 
-<table><tr></tr><tr><td><p>INSTALAÇÃO</p><p>ESPORTIVA [42]</p></td><td><p>CATEGORIA DE APLICAÇÃO [43]</p></td><td><p>OBJETO [44]</p></td><td><p>VALOR [45]</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></table>
+| INSTALAÇÃO<br>ESPORTIVA [42] | CATEGORIA DE APLICAÇÃO [43] | OBJETO [44] | VALOR [45] |
+| --- | --- | --- | --- |
 
 [42] Preencher com o nome da instalação esportiva olímpica e/ou paraolímpica.
 

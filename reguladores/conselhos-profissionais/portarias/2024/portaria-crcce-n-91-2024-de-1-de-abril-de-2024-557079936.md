@@ -23,11 +23,27 @@ CONSIDERANDO a necessidade de suprir dotações orçamentárias, resolve:
 
 **Art. 1º** - Fica aberto o crédito adicional suplementar no valor de R$ 119.600,00 (cento e dezenove mil e seiscentos reais) para as seguintes dotações orçamentárias em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.010</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS MEDICINA DO TRABALHO</p></td>      <td rowspan="1" colspan="1"><p>6.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.001</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - FUNCIONÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>12.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>5.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.003</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>6.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.001</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - FUNCIONÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>12.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.002</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>26.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.003</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>IMPOSTOS E TAXAS</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.05.01.002</p></td>      <td rowspan="1" colspan="1"><p>SOFTWARES</p></td>      <td rowspan="1" colspan="1"><p>20.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>119.600,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.02.01.010 | SERVIÇOS MEDICINA DO TRABALHO | 6.500,00 |
+| 6.3.1.3.02.03.001 | DIÁRIAS - FUNCIONÁRIOS | 12.500,00 |
+| 6.3.1.3.02.03.002 | DIÁRIAS - CONSELHEIROS | 5.200,00 |
+| 6.3.1.3.02.03.003 | DIÁRIAS - COLABORADORES | 6.500,00 |
+| 6.3.1.3.02.04.001 | PASSAGENS - FUNCIONÁRIOS | 12.300,00 |
+| 6.3.1.3.02.04.002 | PASSAGENS - CONSELHEIROS | 26.000,00 |
+| 6.3.1.3.02.04.003 | PASSAGENS - COLABORADORES | 30.000,00 |
+| 6.3.1.6.01.01.002 | IMPOSTOS E TAXAS | 600,00 |
+| 6.3.2.1.05.01.002 | SOFTWARES | 20.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 119.600,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação parcial da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.003</p></td>      <td rowspan="1" colspan="1"><p>PLANO DE SAÚDE</p></td>      <td rowspan="1" colspan="1"><p>4.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.011</p></td>      <td rowspan="1" colspan="1"><p>SELEÇÃO,TREIN.ORG/APLIC. EXAMES</p></td>      <td rowspan="1" colspan="1"><p>2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>COTA PARTE</p></td>      <td rowspan="1" colspan="1"><p>113100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>119.600,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | ANULAÇÃO |
+| --- | --- | --- |
+| 6.3.1.1.01.03.003 | PLANO DE SAÚDE | 4.000,00 |
+| 6.3.1.3.02.01.011 | SELEÇÃO,TREIN.ORG/APLIC. EXAMES | 2.500,00 |
+| 6.3.1.6.01.02.001 | COTA PARTE | 113100,00 |
+|  | TOTAL ANULAÇÃO | 119.600,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

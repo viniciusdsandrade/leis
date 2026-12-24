@@ -35,4 +35,6 @@ CAROLINE MARTINS JOSÉ DOS SANTOS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.183791/2016-09</p></td><td><p>ZAILIS MUSTELIER MONTES DE OCA</p></td><td><p>2300981</p></td><td><p>CE</p></td><td><p>SÃO BENEDITO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.183791/2016-09 | ZAILIS MUSTELIER MONTES DE OCA | 2300981 | CE | SÃO BENEDITO |

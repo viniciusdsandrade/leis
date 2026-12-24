@@ -45,6 +45,7 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 Nº \_\_ - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento das empresas fabricantes - convertedoras a seguir identificadas para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> <p> </p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
 
 ....................................................................................................................................................................“

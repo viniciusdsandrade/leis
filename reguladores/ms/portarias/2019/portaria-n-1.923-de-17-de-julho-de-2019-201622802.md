@@ -39,4 +39,6 @@ LUIZ HENRIQUE MADETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>RN</p></td><td><p>240250</p></td><td><p>Carnaubais</p></td></tr></table>
+| UF | CÓDIGO IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| RN | 240250 | Carnaubais |

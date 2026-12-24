@@ -31,7 +31,13 @@ FERNANDO HADDAD
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="5"><p><strong>R$ mil</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51000 Ministério do Esporte</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério da Integração e do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>150.000</p></td>      <td rowspan="1" colspan="1"><p>150.000</p></td>      <td rowspan="1" colspan="1"><p>150.000</p></td>      <td rowspan="1" colspan="1"><p>150.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>180.000</p></td>      <td rowspan="1" colspan="1"><p>180.000</p></td>      <td rowspan="1" colspan="1"><p>180.000</p></td>      <td rowspan="1" colspan="1"><p>180.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="5"><strong>R$ mil</strong></td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>51000 Ministério do Esporte</td><td>30.000</td><td>30.000</td><td>30.000</td><td>30.000</td></tr>
+<tr><td>53000 Ministério da Integração e do Desenvolvimento Regional</td><td>150.000</td><td>150.000</td><td>150.000</td><td>150.000</td></tr>
+<tr><td>Total</td><td>180.000</td><td>180.000</td><td>180.000</td><td>180.000</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -45,7 +51,11 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 Redução no Anexo V do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DE EMENDAS DE COMISSÃO (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 8), NAS FONTES TESOURO ESPECIFICADAS (1)(2)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="5"><p><strong>R$ mil</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emendas de Comissão</p></td>      <td rowspan="1" colspan="1"><p>180.000</p></td>      <td rowspan="1" colspan="1"><p>180.000</p></td>      <td rowspan="1" colspan="1"><p>180.000</p></td>      <td rowspan="1" colspan="1"><p>180.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="5"><strong>R$ mil</strong></td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>Emendas de Comissão</td><td>180.000</td><td>180.000</td><td>180.000</td><td>180.000</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 

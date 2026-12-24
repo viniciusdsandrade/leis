@@ -31,7 +31,28 @@ C O N V Ê N I O
 
 “ANEXO I - BENS NACIONAIS
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>EQUIPAMENTOS</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Galeria metalic</p> </td> <td> <p>73.08.9090</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Pilares metalic</p> </td> <td> <p>7308.9090</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Tulha metalic</p> </td> <td> <p>8479.89.40</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Torre metalic</p> </td> <td> <p>7308.90.90</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Tripper</p> </td> <td> <p>7308.90.90</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Silos metálicos</p> </td> <td> <p>8479.89.40</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Canalização</p> </td> <td> <p>7308.90.90</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Registros</p> </td> <td> <p>7308.90.90</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Amostradores Cross Belt</p> </td> <td> <p>8474.10.00</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Defensas Pneumáticas</p> </td> <td> <p>4016.94.00</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Bóias para Fundeio</p> </td> <td> <p>8907.10.00</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Painéis de Remota</p> </td> <td> <p>8538.10.00</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Sistema de Abatimento de Pó</p> </td> <td> <p>8474.10.00</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Motores Elétricos</p> </td> <td> <p>8501.53.10</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Acoplamentos (Alta e Baixa)</p> </td> <td> <p>8483.60.90</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Redutores com contra recuo</p> </td> <td> <p>8483.40.10</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Componentes mecânicos (Tambores, roletes)</p> </td> <td> <p>8431.39.00</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Caldeiraria e estruturas</p> </td> <td> <p>8431.39.00</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Cobertura Metálica</p> </td> <td> <p>8431.39.00</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Cabos Elétricos</p> </td> <td> <p>8544.49.00</p> </td> </tr></tbody></table>
+| Item | EQUIPAMENTOS | NCM |
+| --- | --- | --- |
+| 01 | Galeria metalic | 73.08.9090 |
+| 02 | Pilares metalic | 7308.9090 |
+| 03 | Tulha metalic | 8479.89.40 |
+| 04 | Torre metalic | 7308.90.90 |
+| 05 | Tripper | 7308.90.90 |
+| 06 | Silos metálicos | 8479.89.40 |
+| 07 | Canalização | 7308.90.90 |
+| 08 | Registros | 7308.90.90 |
+| 09 | Amostradores Cross Belt | 8474.10.00 |
+| 10 | Defensas Pneumáticas | 4016.94.00 |
+| 11 | Bóias para Fundeio | 8907.10.00 |
+| 12 | Painéis de Remota | 8538.10.00 |
+| 13 | Sistema de Abatimento de Pó | 8474.10.00 |
+| 14 | Motores Elétricos | 8501.53.10 |
+| 15 | Acoplamentos (Alta e Baixa) | 8483.60.90 |
+| 16 | Redutores com contra recuo | 8483.40.10 |
+| 17 | Componentes mecânicos (Tambores, roletes) | 8431.39.00 |
+| 18 | Caldeiraria e estruturas | 8431.39.00 |
+| 19 | Cobertura Metálica | 8431.39.00 |
+| 20 | Cabos Elétricos | 8544.49.00 |
 
 ”.
 

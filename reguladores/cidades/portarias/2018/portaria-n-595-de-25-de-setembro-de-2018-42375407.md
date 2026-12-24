@@ -57,8 +57,93 @@ PROGRAMA MINHA CASA, MINHA VIDA - ENTIDADES
 
 RELAÇÃO DE PROPOSTAS SELECIONADAS
 
-<table><tr></tr><tr><td><p>Região</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do Empreendimento</p></td><td><p>CNPJ_Entidade</p></td><td><p>Qtde de UH</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43185995</p></td><td><p>7182891000193</p></td><td><p>20</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43194420</p></td><td><p>5434230000182</p></td><td><p>20</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43194535</p></td><td><p>7382122000139</p></td><td><p>34</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43195125</p></td><td><p>7800381000132</p></td><td><p>22</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43195458</p></td><td><p>1946386000191</p></td><td><p>20</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43215940</p></td><td><p>6215509000138</p></td><td><p>20</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43216633</p></td><td><p>4119131000143</p></td><td><p>32</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43217439</p></td><td><p>4103314000170</p></td><td><p>22</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43217877</p></td><td><p>8144307000178</p></td><td><p>20</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43218560</p></td><td><p>7840757000132</p></td><td><p>20</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43246770</p></td><td><p>3269295000275</p></td><td><p>20</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43248373</p></td><td><p>3803703000146</p></td><td><p>20</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43249734</p></td><td><p>3842971000177</p></td><td><p>22</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43250198</p></td><td><p>8094562000153</p></td><td><p>22</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43251444</p></td><td><p>7754155000162</p></td><td><p>20</p></td></tr></table>
+| Região | UF | Município | Código do Empreendimento | CNPJ\_Entidade | Qtde de UH |
+| --- | --- | --- | --- | --- | --- |
+| Centro-Oeste | DF | BRASÍLIA | 43185995 | 7182891000193 | 20 |
+| Centro-Oeste | DF | BRASÍLIA | 43194420 | 5434230000182 | 20 |
+| Centro-Oeste | DF | BRASÍLIA | 43194535 | 7382122000139 | 34 |
+| Centro-Oeste | DF | BRASÍLIA | 43195125 | 7800381000132 | 22 |
+| Centro-Oeste | DF | BRASÍLIA | 43195458 | 1946386000191 | 20 |
+| Centro-Oeste | DF | BRASÍLIA | 43215940 | 6215509000138 | 20 |
+| Centro-Oeste | DF | BRASÍLIA | 43216633 | 4119131000143 | 32 |
+| Centro-Oeste | DF | BRASÍLIA | 43217439 | 4103314000170 | 22 |
+| Centro-Oeste | DF | BRASÍLIA | 43217877 | 8144307000178 | 20 |
+| Centro-Oeste | DF | BRASÍLIA | 43218560 | 7840757000132 | 20 |
+| Centro-Oeste | DF | BRASÍLIA | 43246770 | 3269295000275 | 20 |
+| Centro-Oeste | DF | BRASÍLIA | 43248373 | 3803703000146 | 20 |
+| Centro-Oeste | DF | BRASÍLIA | 43249734 | 3842971000177 | 22 |
+| Centro-Oeste | DF | BRASÍLIA | 43250198 | 8094562000153 | 22 |
+| Centro-Oeste | DF | BRASÍLIA | 43251444 | 7754155000162 | 20 |
 
-<table><tr></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43256899</p></td><td><p>2196049000197</p></td><td><p>20</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43182696</p></td><td><p>4169438000159</p></td><td><p>20</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43195781</p></td><td><p>4075600000170</p></td><td><p>20</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43218788</p></td><td><p>6207580000179</p></td><td><p>20</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43246332</p></td><td><p>7061586000143</p></td><td><p>22</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43248040</p></td><td><p>1008430000112</p></td><td><p>28</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43248605</p></td><td><p>3894570000160</p></td><td><p>26</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43251112</p></td><td><p>4922595000193</p></td><td><p>20</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>43249848</p></td><td><p>7275762000140</p></td><td><p>22</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>GO</p></td><td><p>LUZIANIA</p></td><td><p>49403106</p></td><td><p>8529206000115</p></td><td><p>432</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>GO</p></td><td><p>LUZIÂNIA</p></td><td><p>47644205</p></td><td><p>8529206000115</p></td><td><p>300</p></td></tr><tr><td><p>Nordeste</p></td><td><p>BA</p></td><td><p>JOÃO DOURADO</p></td><td><p>49460658</p></td><td><p>13758081000135</p></td><td><p>100</p></td></tr><tr><td><p>Nordeste</p></td><td><p>CE</p></td><td><p>FORTALEZA</p></td><td><p>41168463</p></td><td><p>5068766000121</p></td><td><p>352</p></td></tr><tr><td><p>Nordeste</p></td><td><p>CE</p></td><td><p>FORTALEZA</p></td><td><p>42819720</p></td><td><p>12299963000117</p></td><td><p>272</p></td></tr><tr><td><p>Nordeste</p></td><td><p>CE</p></td><td><p>FORTALEZA</p></td><td><p>51649399</p></td><td><p>63476055000192</p></td><td><p>352</p></td></tr><tr><td><p>Nordeste</p></td><td><p>PB</p></td><td><p>JOÃO PESSOA</p></td><td><p>37683649</p></td><td><p>9369414000167</p></td><td><p>40</p></td></tr><tr><td><p>Nordeste</p></td><td><p>PB</p></td><td><p>SAPÉ</p></td><td><p>48833990</p></td><td><p>12916953000183</p></td><td><p>300</p></td></tr><tr><td><p>Nordeste</p></td><td><p>PE</p></td><td><p>IPOJUCA</p></td><td><p>51842832</p></td><td><p>5859096000161</p></td><td><p>288</p></td></tr><tr><td><p>Nordeste</p></td><td><p>PE</p></td><td><p>RECIFE</p></td><td><p>47099897</p></td><td><p>5859096000161</p></td><td><p>64</p></td></tr><tr><td><p>Nordeste</p></td><td><p>PE</p></td><td><p>SANTA MARIA DA BOA VISTA</p></td><td><p>49257546</p></td><td><p>8387941000131</p></td><td><p>100</p></td></tr><tr><td><p>Nordeste</p></td><td><p>PE</p></td><td><p>SANTA MARIA DA BOA VISTA</p></td><td><p>49262210</p></td><td><p>8387941000131</p></td><td><p>100</p></td></tr><tr><td><p>Nordeste</p></td><td><p>PE</p></td><td><p>SANTA MARIA DA BOA VISTA</p></td><td><p>49372354</p></td><td><p>10820764000187</p></td><td><p>100</p></td></tr><tr><td><p>Nordeste</p></td><td><p>PE</p></td><td><p>SANTA MARIA DA BOA VISTA</p></td><td><p>49373265</p></td><td><p>10820764000187</p></td><td><p>100</p></td></tr><tr><td><p>Nordeste</p></td><td><p>PI</p></td><td><p>OEIRAS</p></td><td><p>49307288</p></td><td><p>10274688000151</p></td><td><p>100</p></td></tr><tr><td><p>Nordeste</p></td><td><p>RN</p></td><td><p>CAICÓ</p></td><td><p>49218742</p></td><td><p>4262829000113</p></td><td><p>272</p></td></tr><tr><td><p>Nordeste</p></td><td><p>RN</p></td><td><p>CAICÓ</p></td><td><p>49222160</p></td><td><p>4262829000113</p></td><td><p>160</p></td></tr><tr><td><p>Nordeste</p></td><td><p>SE</p></td><td><p>NOSSA SENHORA DO SOCORRO</p></td><td><p>48925284</p></td><td><p>4820880000101</p></td><td><p>387</p></td></tr><tr><td><p>Norte</p></td><td><p>TO</p></td><td><p>BOM JESUS DO TOCANTINS</p></td><td><p>48552041</p></td><td><p>9424791000151</p></td><td><p>50</p></td></tr><tr><td><p>Norte</p></td><td><p>TO</p></td><td><p>CARRASCO BONITO</p></td><td><p>48754468</p></td><td><p>3875549000118</p></td><td><p>50</p></td></tr><tr><td><p>Norte</p></td><td><p>TO</p></td><td><p>CARRASCO BONITO</p></td><td><p>48754573</p></td><td><p>3875549000118</p></td><td><p>50</p></td></tr><tr><td><p>Norte</p></td><td><p>TO</p></td><td><p>PORTO NACIONAL</p></td><td><p>46933113</p></td><td><p>25062779000109</p></td><td><p>100</p></td></tr><tr><td><p>Norte</p></td><td><p>TO</p></td><td><p>PORTO NACIONAL</p></td><td><p>48759707</p></td><td><p>13154433000143</p></td><td><p>200</p></td></tr><tr><td><p>Norte</p></td><td><p>TO</p></td><td><p>PORTO NACIONAL</p></td><td><p>46924238</p></td><td><p>25062779000109</p></td><td><p>300</p></td></tr><tr><td><p>Norte</p></td><td><p>TO</p></td><td><p>XAMBIOÁ</p></td><td><p>45814182</p></td><td><p>25062779000109</p></td><td><p>50</p></td></tr><tr><td><p>Norte</p></td><td><p>TO</p></td><td><p>XAMBIOÁ</p></td><td><p>48591845</p></td><td><p>25062779000109</p></td><td><p>50</p></td></tr><tr><td><p>Norte</p></td><td><p>TO</p></td><td><p>XAMBIOÁ</p></td><td><p>48752646</p></td><td><p>11733857000137</p></td><td><p>50</p></td></tr><tr><td><p>Norte</p></td><td><p>TO</p></td><td><p>XAMBIOÁ</p></td><td><p>48753224</p></td><td><p>11733857000137</p></td><td><p>50</p></td></tr><tr><td><p>Sudeste</p></td><td><p>ES</p></td><td><p>VILA VELHA</p></td><td><p>49183457</p></td><td><p>36041341000152</p></td><td><p>448</p></td></tr><tr><td><p>Sudeste</p></td><td><p>MG</p></td><td><p>MARIPÁ DE MINAS</p></td><td><p>48680277</p></td><td><p>8976422000109</p></td><td><p>50</p></td></tr></table>
+| Centro-Oeste | DF | BRASÍLIA | 43256899 | 2196049000197 | 20 |
+| --- | --- | --- | --- | --- | --- |
+| Centro-Oeste | DF | BRASÍLIA | 43182696 | 4169438000159 | 20 |
+| Centro-Oeste | DF | BRASÍLIA | 43195781 | 4075600000170 | 20 |
+| Centro-Oeste | DF | BRASÍLIA | 43218788 | 6207580000179 | 20 |
+| Centro-Oeste | DF | BRASÍLIA | 43246332 | 7061586000143 | 22 |
+| Centro-Oeste | DF | BRASÍLIA | 43248040 | 1008430000112 | 28 |
+| Centro-Oeste | DF | BRASÍLIA | 43248605 | 3894570000160 | 26 |
+| Centro-Oeste | DF | BRASÍLIA | 43251112 | 4922595000193 | 20 |
+| Centro-Oeste | DF | BRASÍLIA | 43249848 | 7275762000140 | 22 |
+| Centro-Oeste | GO | LUZIANIA | 49403106 | 8529206000115 | 432 |
+| Centro-Oeste | GO | LUZIÂNIA | 47644205 | 8529206000115 | 300 |
+| Nordeste | BA | JOÃO DOURADO | 49460658 | 13758081000135 | 100 |
+| Nordeste | CE | FORTALEZA | 41168463 | 5068766000121 | 352 |
+| Nordeste | CE | FORTALEZA | 42819720 | 12299963000117 | 272 |
+| Nordeste | CE | FORTALEZA | 51649399 | 63476055000192 | 352 |
+| Nordeste | PB | JOÃO PESSOA | 37683649 | 9369414000167 | 40 |
+| Nordeste | PB | SAPÉ | 48833990 | 12916953000183 | 300 |
+| Nordeste | PE | IPOJUCA | 51842832 | 5859096000161 | 288 |
+| Nordeste | PE | RECIFE | 47099897 | 5859096000161 | 64 |
+| Nordeste | PE | SANTA MARIA DA BOA VISTA | 49257546 | 8387941000131 | 100 |
+| Nordeste | PE | SANTA MARIA DA BOA VISTA | 49262210 | 8387941000131 | 100 |
+| Nordeste | PE | SANTA MARIA DA BOA VISTA | 49372354 | 10820764000187 | 100 |
+| Nordeste | PE | SANTA MARIA DA BOA VISTA | 49373265 | 10820764000187 | 100 |
+| Nordeste | PI | OEIRAS | 49307288 | 10274688000151 | 100 |
+| Nordeste | RN | CAICÓ | 49218742 | 4262829000113 | 272 |
+| Nordeste | RN | CAICÓ | 49222160 | 4262829000113 | 160 |
+| Nordeste | SE | NOSSA SENHORA DO SOCORRO | 48925284 | 4820880000101 | 387 |
+| Norte | TO | BOM JESUS DO TOCANTINS | 48552041 | 9424791000151 | 50 |
+| Norte | TO | CARRASCO BONITO | 48754468 | 3875549000118 | 50 |
+| Norte | TO | CARRASCO BONITO | 48754573 | 3875549000118 | 50 |
+| Norte | TO | PORTO NACIONAL | 46933113 | 25062779000109 | 100 |
+| Norte | TO | PORTO NACIONAL | 48759707 | 13154433000143 | 200 |
+| Norte | TO | PORTO NACIONAL | 46924238 | 25062779000109 | 300 |
+| Norte | TO | XAMBIOÁ | 45814182 | 25062779000109 | 50 |
+| Norte | TO | XAMBIOÁ | 48591845 | 25062779000109 | 50 |
+| Norte | TO | XAMBIOÁ | 48752646 | 11733857000137 | 50 |
+| Norte | TO | XAMBIOÁ | 48753224 | 11733857000137 | 50 |
+| Sudeste | ES | VILA VELHA | 49183457 | 36041341000152 | 448 |
+| Sudeste | MG | MARIPÁ DE MINAS | 48680277 | 8976422000109 | 50 |
 
-<table><tr></tr><tr><td><p>Sudeste</p></td><td><p>MG</p></td><td><p>PALMA</p></td><td><p>46043463</p></td><td><p>11288882000159</p></td><td><p>50</p></td></tr><tr><td><p>Sudeste</p></td><td><p>SP</p></td><td><p>IGARAPAVA</p></td><td><p>49021656</p></td><td><p>7582907000155</p></td><td><p>61</p></td></tr><tr><td><p>Sudeste</p></td><td><p>SP</p></td><td><p>IGARAPAVA</p></td><td><p>49020963</p></td><td><p>7582907000155</p></td><td><p>100</p></td></tr><tr><td><p>Sudeste</p></td><td><p>SP</p></td><td><p>IGARAPAVA</p></td><td><p>49020076</p></td><td><p>7582907000155</p></td><td><p>100</p></td></tr><tr><td><p>Sudeste</p></td><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>49048734</p></td><td><p>19602510000167</p></td><td><p>160</p></td></tr><tr><td><p>Sudeste</p></td><td><p>SP</p></td><td><p>SAO PAULO</p></td><td><p>46398268</p></td><td><p>1237904000106</p></td><td><p>142</p></td></tr><tr><td><p>Sudeste</p></td><td><p>SP</p></td><td><p>SAO PAULO</p></td><td><p>49204078</p></td><td><p>2180865000102</p></td><td><p>131</p></td></tr><tr><td><p>Sudeste</p></td><td><p>SP</p></td><td><p>SAO PAULO</p></td><td><p>46339883</p></td><td><p>2180865000102</p></td><td><p>166</p></td></tr><tr><td><p>Sudeste</p></td><td><p>SP</p></td><td><p>SAO PAULO</p></td><td><p>46940613</p></td><td><p>66856683000191</p></td><td><p>61</p></td></tr><tr><td><p>Sudeste</p></td><td><p>SP</p></td><td><p>SÃO PAULO</p></td><td><p>46221996</p></td><td><p>6035650000159</p></td><td><p>227</p></td></tr><tr><td><p>Sudeste</p></td><td><p>SP</p></td><td><p>SÃO PAULO</p></td><td><p>46374143</p></td><td><p>7367387000168</p></td><td><p>117</p></td></tr><tr><td><p>Sudeste</p></td><td><p>SP</p></td><td><p>SERRANA</p></td><td><p>49083431</p></td><td><p>1798292000112</p></td><td><p>100</p></td></tr><tr><td><p>Sudeste</p></td><td><p>SP</p></td><td><p>TABOÃO DA SERRA</p></td><td><p>41879990</p></td><td><p>7367387000168</p></td><td><p>152</p></td></tr><tr><td><p>Sudeste</p></td><td><p>SP</p></td><td><p>TABOÃO DA SERRA</p></td><td><p>46041087</p></td><td><p>7367387000168</p></td><td><p>152</p></td></tr><tr><td><p>Sul</p></td><td><p>PR</p></td><td><p>SÃO JOSÉ DOS PINHAIS</p></td><td><p>31657145</p></td><td><p>7491671000141</p></td><td><p>32</p></td></tr><tr><td><p>Sul</p></td><td><p>PR</p></td><td><p>SÃO JOSÉ DOS PINHAIS</p></td><td><p>35816660</p></td><td><p>7491671000141</p></td><td><p>32</p></td></tr><tr><td><p>Sul</p></td><td><p>PR</p></td><td><p>SÃO JOSÉ DOS PINHAIS</p></td><td><p>51657364</p></td><td><p>7491671000141</p></td><td><p>32</p></td></tr><tr><td><p>Sul</p></td><td><p>PR</p></td><td><p>SÃO JOSÉ DOS PINHAIS</p></td><td><p>51657583</p></td><td><p>7491671000141</p></td><td><p>80</p></td></tr><tr><td><p>Sul</p></td><td><p>RS</p></td><td><p>CACHOEIRINHA</p></td><td><p>49322749</p></td><td><p>93240315000197</p></td><td><p>300</p></td></tr><tr><td><p>Sul</p></td><td><p>RS</p></td><td><p>CAMPO BOM</p></td><td><p>46462446</p></td><td><p>4943952000108</p></td><td><p>300</p></td></tr><tr><td><p>Sul</p></td><td><p>RS</p></td><td><p>CAXIAS DO SUL</p></td><td><p>48795212</p></td><td><p>6877014000174</p></td><td><p>32</p></td></tr><tr><td><p>Sul</p></td><td><p>RS</p></td><td><p>DOIS IRMÃOS</p></td><td><p>42254050</p></td><td><p>8294561000152</p></td><td><p>48</p></td></tr><tr><td><p>Sul</p></td><td><p>RS</p></td><td><p>IRAÍ</p></td><td><p>49062949</p></td><td><p>1876055000122</p></td><td><p>50</p></td></tr><tr><td><p>Sul</p></td><td><p>RS</p></td><td><p>PALMEIRA DAS MISSÕES</p></td><td><p>49081056</p></td><td><p>1876055000122</p></td><td><p>100</p></td></tr><tr><td><p>Sul</p></td><td><p>RS</p></td><td><p>PALMEIRA DAS MISSÕES</p></td><td><p>49054089</p></td><td><p>1876055000122</p></td><td><p>100</p></td></tr><tr><td><p>Sul</p></td><td><p>RS</p></td><td><p>SANT'ANA DO LIVRAMENTO</p></td><td><p>44524677</p></td><td><p>3902421000104</p></td><td><p>12</p></td></tr><tr><td><p>Sul</p></td><td><p>RS</p></td><td><p>SANT'ANA DO LIVRAMENTO</p></td><td><p>44525590</p></td><td><p>3902421000104</p></td><td><p>16</p></td></tr><tr><td><p>Sul</p></td><td><p>RS</p></td><td><p>SANT'ANA DO LIVRAMENTO</p></td><td><p>49058968</p></td><td><p>93849529000165</p></td><td><p>197</p></td></tr><tr><td><p>Sul</p></td><td><p>RS</p></td><td><p>SÃO MIGUEL DAS MISSÕES</p></td><td><p>49054193</p></td><td><p>1876055000122</p></td><td><p>50</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>8.889</p></td></tr></table>
+| Sudeste | MG | PALMA | 46043463 | 11288882000159 | 50 |
+| --- | --- | --- | --- | --- | --- |
+| Sudeste | SP | IGARAPAVA | 49021656 | 7582907000155 | 61 |
+| Sudeste | SP | IGARAPAVA | 49020963 | 7582907000155 | 100 |
+| Sudeste | SP | IGARAPAVA | 49020076 | 7582907000155 | 100 |
+| Sudeste | SP | RIBEIRÃO PRETO | 49048734 | 19602510000167 | 160 |
+| Sudeste | SP | SAO PAULO | 46398268 | 1237904000106 | 142 |
+| Sudeste | SP | SAO PAULO | 49204078 | 2180865000102 | 131 |
+| Sudeste | SP | SAO PAULO | 46339883 | 2180865000102 | 166 |
+| Sudeste | SP | SAO PAULO | 46940613 | 66856683000191 | 61 |
+| Sudeste | SP | SÃO PAULO | 46221996 | 6035650000159 | 227 |
+| Sudeste | SP | SÃO PAULO | 46374143 | 7367387000168 | 117 |
+| Sudeste | SP | SERRANA | 49083431 | 1798292000112 | 100 |
+| Sudeste | SP | TABOÃO DA SERRA | 41879990 | 7367387000168 | 152 |
+| Sudeste | SP | TABOÃO DA SERRA | 46041087 | 7367387000168 | 152 |
+| Sul | PR | SÃO JOSÉ DOS PINHAIS | 31657145 | 7491671000141 | 32 |
+| Sul | PR | SÃO JOSÉ DOS PINHAIS | 35816660 | 7491671000141 | 32 |
+| Sul | PR | SÃO JOSÉ DOS PINHAIS | 51657364 | 7491671000141 | 32 |
+| Sul | PR | SÃO JOSÉ DOS PINHAIS | 51657583 | 7491671000141 | 80 |
+| Sul | RS | CACHOEIRINHA | 49322749 | 93240315000197 | 300 |
+| Sul | RS | CAMPO BOM | 46462446 | 4943952000108 | 300 |
+| Sul | RS | CAXIAS DO SUL | 48795212 | 6877014000174 | 32 |
+| Sul | RS | DOIS IRMÃOS | 42254050 | 8294561000152 | 48 |
+| Sul | RS | IRAÍ | 49062949 | 1876055000122 | 50 |
+| Sul | RS | PALMEIRA DAS MISSÕES | 49081056 | 1876055000122 | 100 |
+| Sul | RS | PALMEIRA DAS MISSÕES | 49054089 | 1876055000122 | 100 |
+| Sul | RS | SANT'ANA DO LIVRAMENTO | 44524677 | 3902421000104 | 12 |
+| Sul | RS | SANT'ANA DO LIVRAMENTO | 44525590 | 3902421000104 | 16 |
+| Sul | RS | SANT'ANA DO LIVRAMENTO | 49058968 | 93849529000165 | 197 |
+| Sul | RS | SÃO MIGUEL DAS MISSÕES | 49054193 | 1876055000122 | 50 |
+|  |  |  |  |  | 8.889 |

@@ -35,4 +35,19 @@ JOSÉ GUILHERME DE LARA RESENDE
 
 GARANTIA FÍSICA DE ENERGIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Usina</p></td>      <td rowspan="1" colspan="1"><p>CEG</p></td>      <td rowspan="1" colspan="1"><p>GFrevisada (MWmed)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lins 03</p></td>      <td rowspan="1" colspan="1"><p>UFV.RS.SP.049928-5.01</p></td>      <td rowspan="1" colspan="1"><p>29,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lins 04</p></td>      <td rowspan="1" colspan="1"><p>UFV.RS.SP.049929-3.01</p></td>      <td rowspan="1" colspan="1"><p>29,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lins 05</p></td>      <td rowspan="1" colspan="1"><p>UFV.RS.SP.049930-7.01</p></td>      <td rowspan="1" colspan="1"><p>29,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lins 06</p></td>      <td rowspan="1" colspan="1"><p>UFV.RS.SP.049931-5.01</p></td>      <td rowspan="1" colspan="1"><p>29,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lins 07</p></td>      <td rowspan="1" colspan="1"><p>UFV.RS.SP.049932-3.01</p></td>      <td rowspan="1" colspan="1"><p>29,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lins 08</p></td>      <td rowspan="1" colspan="1"><p>UFV.RS.SP.049933-1.01</p></td>      <td rowspan="1" colspan="1"><p>29,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Panorama 01</p></td>      <td rowspan="1" colspan="1"><p>UFV.RS.SP.049401-1.01</p></td>      <td rowspan="1" colspan="1"><p>28,8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Panorama 02</p></td>      <td rowspan="1" colspan="1"><p>UFV.RS.SP.049402-0.01</p></td>      <td rowspan="1" colspan="1"><p>28,8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Panorama 03</p></td>      <td rowspan="1" colspan="1"><p>UFV.RS.SP.049403-8.01</p></td>      <td rowspan="1" colspan="1"><p>28,8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Panorama 04</p></td>      <td rowspan="1" colspan="1"><p>UFV.RS.SP.049404-6.01</p></td>      <td rowspan="1" colspan="1"><p>22,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Panorama 05</p></td>      <td rowspan="1" colspan="1"><p>UFV.RS.SP.049405-4.01</p></td>      <td rowspan="1" colspan="1"><p>22,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Panorama 06</p></td>      <td rowspan="1" colspan="1"><p>UFV.RS.SP.049406-2.01</p></td>      <td rowspan="1" colspan="1"><p>22,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Panorama 07</p></td>      <td rowspan="1" colspan="1"><p>UFV.RS.SP.049407-0.01</p></td>      <td rowspan="1" colspan="1"><p>22,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Panorama 08</p></td>      <td rowspan="1" colspan="1"><p>UFV.RS.SP.049408-9.01</p></td>      <td rowspan="1" colspan="1"><p>22,2</p></td>     </tr>    </tbody>   </table>
+| Usina | CEG | GFrevisada (MWmed) |
+| --- | --- | --- |
+| Lins 03 | UFV.RS.SP.049928-5.01 | 29,0 |
+| Lins 04 | UFV.RS.SP.049929-3.01 | 29,0 |
+| Lins 05 | UFV.RS.SP.049930-7.01 | 29,0 |
+| Lins 06 | UFV.RS.SP.049931-5.01 | 29,0 |
+| Lins 07 | UFV.RS.SP.049932-3.01 | 29,0 |
+| Lins 08 | UFV.RS.SP.049933-1.01 | 29,0 |
+| Panorama 01 | UFV.RS.SP.049401-1.01 | 28,8 |
+| Panorama 02 | UFV.RS.SP.049402-0.01 | 28,8 |
+| Panorama 03 | UFV.RS.SP.049403-8.01 | 28,8 |
+| Panorama 04 | UFV.RS.SP.049404-6.01 | 22,2 |
+| Panorama 05 | UFV.RS.SP.049405-4.01 | 22,2 |
+| Panorama 06 | UFV.RS.SP.049406-2.01 | 22,2 |
+| Panorama 07 | UFV.RS.SP.049407-0.01 | 22,2 |
+| Panorama 08 | UFV.RS.SP.049408-9.01 | 22,2 |

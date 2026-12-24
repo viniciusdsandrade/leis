@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72711/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72711/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72711"
-sha256_texto: "7c32fb80cb02e0090742ba85a820b7f899cada8da7e1228943b71d58fd112c37"
+sha256_texto: "70d804f3549744b4984a37b3ac8728399b26524d6413616ba5ac4294b283eadb"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 41, de 30 de março de 2016
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU - PR, no uso das atrib
 
 **Art. 1º** BAIXADA a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ abaixo identificada, nos termos do art. 27, inciso III, da IN RFB nº 1.470/2014 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VANDERLEI  			EVANDRO DOMANSKI – ME</p>  		</td>  		<td>  			<p>09.007.083/0001-15</p>  		</td>  		<td>  			<p>10945.720378/2016-92</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | CNPJ | PROCESSO |
+| --- | --- | --- |
+| VANDERLEI EVANDRO DOMANSKI – ME | 09.007.083/0001-15 | 10945.720378/2016-92 |
 
 **Art. 2º** O presente ADE entra em vigor na data de sua publicação.
 

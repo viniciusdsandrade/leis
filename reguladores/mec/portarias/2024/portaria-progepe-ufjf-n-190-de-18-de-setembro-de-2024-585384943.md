@@ -27,7 +27,7 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 60: Departamento de Estruturas - Processo nº 23071.925652/2024-04 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATOS APROVADOS</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATOS APROVADOS
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

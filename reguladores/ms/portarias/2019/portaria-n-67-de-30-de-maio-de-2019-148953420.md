@@ -21,7 +21,12 @@ A SECRETÁRIA DE GESTÃO DO TRABALHO E DA EDUCAÇÃO NA SAÚDE, no uso das atrib
 
 **Art. 1º** Fica alterado o Anexo da Portaria SGTES/MS nº 53, de 12 de abril de 2019, publicada no D.O.U nº 72, de 15 de abril de 2019, Seção 1, págs. 154 e 155 para excluir os profissionais relacionados abaixo:
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RMS</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>Viviane Bispo da Silva</p></td><td><p>2200596</p></td><td><p>25000.011117/2018-87</p></td></tr><tr><td><p>Juan Luis Perez Jorge</p></td><td><p>2700232</p></td><td><p>25000.008605/2019-98</p></td></tr><tr><td><p>Lisbeth Sanchez Carrera</p></td><td><p>2703231</p></td><td><p>25000.006593/2019-67</p></td></tr><tr><td><p>Samylla de Barros Pereira</p></td><td><p>1501594</p></td><td><p>25000.008101/2019-78</p></td></tr></table>
+| NOME | RMS | PROCESSO |
+| --- | --- | --- |
+| Viviane Bispo da Silva | 2200596 | 25000.011117/2018-87 |
+| Juan Luis Perez Jorge | 2700232 | 25000.008605/2019-98 |
+| Lisbeth Sanchez Carrera | 2703231 | 25000.006593/2019-67 |
+| Samylla de Barros Pereira | 1501594 | 25000.008101/2019-78 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

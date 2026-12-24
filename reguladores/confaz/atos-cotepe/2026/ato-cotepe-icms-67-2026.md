@@ -27,7 +27,9 @@ Altera o Anexo Único do Ato COTEPE/ICMS nº 13, de 13 de março de 2013, que di
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ - Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UF’s onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>162</p> </td> <td> <p>NEXT LEVEL TELECOM LTDA</p> </td> <td> <p>20.877.748/0001-84</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>PB</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF’s onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 162 | NEXT LEVEL TELECOM LTDA | 20.877.748/0001-84 | São Paulo - SP | PB |
 
 .”.
 

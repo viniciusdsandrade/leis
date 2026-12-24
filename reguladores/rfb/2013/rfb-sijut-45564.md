@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45564/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45564/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45564"
-sha256_texto: "8f4401380ebc3e400c944db96395b79b8515d4d118dea0149dad1d04220a683c"
+sha256_texto: "b0216620b8679fd8e89d4c920ef0259372d87933bfd701aa24981f8b3e3c393b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 235, de 3 de setembro de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>79.470.738/0001-72 </p>    </td>    <td>    <p>80.049.307/0001-16 </p>    </td>   </tr>  </table>
+| 79.470.738/0001-72 | 80.049.307/0001-16 |
+| --- | --- |

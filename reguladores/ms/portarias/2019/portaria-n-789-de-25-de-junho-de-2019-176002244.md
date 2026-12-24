@@ -35,7 +35,9 @@ RIM: 24.08
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 16 DF 08</p></td></tr><tr><td><p>II - membro: Ruytemberg Oliveira Rodrigues, urologista, CRM 19938.</p></td></tr></table>
+I - Nº do SNT 1 01 16 DF 08
+
+II - membro: Ruytemberg Oliveira Rodrigues, urologista, CRM 19938.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

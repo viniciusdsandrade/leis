@@ -23,7 +23,10 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Art 1º Dar provimento, por unanimidade na votação, ao pedido de revisão dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.010880/2021-71</p></td>      <td rowspan="1" colspan="1"><p>Evandro Joao Toss</p></td>      <td rowspan="1" colspan="1"><p>20201000347</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.010602/2021-13</p></td>      <td rowspan="1" colspan="1"><p>Vanderlei Leonardo Dalpiaz</p></td>      <td rowspan="1" colspan="1"><p>20200655727</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.010880/2021-71 | Evandro Joao Toss | 20201000347 | Mais |
+| 2 | 21066.010602/2021-13 | Vanderlei Leonardo Dalpiaz | 20200655727 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

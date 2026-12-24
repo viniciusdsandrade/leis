@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71186/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71186/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71186"
-sha256_texto: "6d7d4f998fec3db4c6d553becd07db07abea7f607058a2497458bf88fad01175"
+sha256_texto: "59d6cdf979a2e345ff17ea991c254068997c18f9276235f2c57b155c62944ee4"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 1, de 21 de janeiro de 2016
@@ -27,7 +27,11 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SÃO FRA
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MICHELE  			APARECIDA DE SOUZA</p>  		</td>  		<td>  			<p>087.931.919-44</p>  		</td>  		<td>  			<p>10921.720029/2016-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANA  			CAROLINA RAITZ DOS REIS</p>  		</td>  		<td>  			<p>099.998.989-80</p>  		</td>  		<td>  			<p>10921.720030/2016-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOHNY  			ROBERTO COELHO</p>  		</td>  		<td>  			<p>049.777.259-05</p>  		</td>  		<td>  			<p>10921.720031/2016-18</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| MICHELE APARECIDA DE SOUZA | 087.931.919-44 | 10921.720029/2016-49 |
+| ANA CAROLINA RAITZ DOS REIS | 099.998.989-80 | 10921.720030/2016-73 |
+| JOHNY ROBERTO COELHO | 049.777.259-05 | 10921.720031/2016-18 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro acima mencionados, deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

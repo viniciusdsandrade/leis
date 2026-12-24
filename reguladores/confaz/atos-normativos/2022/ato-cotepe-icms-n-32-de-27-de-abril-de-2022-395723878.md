@@ -29,7 +29,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Economia de Goi
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>Unidade Federada: GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="2"><p>TIPO DE ETANOL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>EHC</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>08322396000103</p></td>      <td rowspan="1" colspan="1"><p>104533390</p></td>      <td rowspan="1" colspan="1"><p>CERRADINHO BIONERGIA S.A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">Unidade Federada: GOIÁS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td colspan="2">TIPO DE ETANOL</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td></td><td></td><td>EAC</td><td>EHC</td><td></td><td></td><td></td></tr>
+<tr><td>10</td><td>GO</td><td>NÃO</td><td>SIM</td><td>08322396000103</td><td>104533390</td><td>CERRADINHO BIONERGIA S.A</td></tr>
+</table>
 
 ".
 

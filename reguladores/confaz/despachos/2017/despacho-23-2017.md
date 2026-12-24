@@ -27,14 +27,23 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VDG SISTEMAS INFORMÁTICA LTDA</p> </td> <td> <p>10.208.526/0001-15</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0062017, nome:</p> <p>Prosys, versão: 5.1.3.9, código MD5: DD4FC1F531FDC48DF0A7711EF5454A1A * PROPISTA</p> </td> </tr><tr><td> <p>GCOM - GESTÃO EM TECNOLOGIA DE INFORMAÇÃO LTDA</p> </td> <td> <p>03.057.390/0001-24</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0072017, nome:</p> <p>GCOMCLIENT, versão: 3.0.0, código MD5: A02BC569CC89C2F9B75356CAA12EA1DF *GCOMCLIENT</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VDG SISTEMAS INFORMÁTICA LTDA | 10.208.526/0001-15 | Laudo de Análise Funcional PAF-ECF número: POL0062017, nome:<br>Prosys, versão: 5.1.3.9, código MD5: DD4FC1F531FDC48DF0A7711EF5454A1A \* PROPISTA |
+| GCOM - GESTÃO EM TECNOLOGIA DE INFORMAÇÃO LTDA | 03.057.390/0001-24 | Laudo de Análise Funcional PAF-ECF número: POL0072017, nome:<br>GCOMCLIENT, versão: 3.0.0, código MD5: A02BC569CC89C2F9B75356CAA12EA1DF \*GCOMCLIENT |
 
 2\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VIRTUAL AGE SOLUÇÕES EM TECNOLOGIA LTDA</p> <p> </p> </td> <td> <p>14.934.661/0001-07</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0332016Rn01, nome: VIRTUAL NOSTOP PDV, versão: 1.2, código MD5:</p> <p>2272cbefe8118d72afd1ac93bcb912db</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VIRTUAL AGE SOLUÇÕES EM TECNOLOGIA LTDA | 14.934.661/0001-07 | Laudo de Análise Funcional PAF-ECF número: IFL0332016Rn01, nome: VIRTUAL NOSTOP PDV, versão: 1.2, código MD5:<br>2272cbefe8118d72afd1ac93bcb912db |
 
 3\. Fundação Visconde De Cairu -FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MONTEIRO BRAGA INFORMÁTICA LTDA.</p> </td> <td> <p>63.356.000/0001-49</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0022017, nome: DealerNet/FiatNet, versão: 6.4, código MD5: 0dbf262affe093d005a505f63da39bca</p> <p>ecf</p> </td> </tr><tr><td> <p>IMPERIUM SOLUCOES DE ALTA TECNOLOGIA LTDA - ME</p> </td> <td> <p>07.112.869/0001-77</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0032017, nome: IMPERIUM FRONT BOX, versão: 2.0, código MD5:</p> <p>6f6111b565fac6a9a86538264b1125e6</p> </td> </tr><tr><td> <p>WVA INFORMATICA LTDA - ME</p> </td> <td> <p>01.965.166/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0672016R2, nome: SAC FOR WINDOWS, versão: 5.5.0.0, código MD5:</p> <p>4883A883F1DBC3A1C2BE5E2FBBA0FCB5 WVAPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MONTEIRO BRAGA INFORMÁTICA LTDA. | 63.356.000/0001-49 | Laudo de Análise Funcional PAF-ECF número: FVC0022017, nome: DealerNet/FiatNet, versão: 6.4, código MD5: 0dbf262affe093d005a505f63da39bca<br>ecf |
+| IMPERIUM SOLUCOES DE ALTA TECNOLOGIA LTDA - ME | 07.112.869/0001-77 | Laudo de Análise Funcional PAF-ECF número: FVC0032017, nome: IMPERIUM FRONT BOX, versão: 2.0, código MD5:<br>6f6111b565fac6a9a86538264b1125e6 |
+| WVA INFORMATICA LTDA - ME | 01.965.166/0001-05 | Laudo de Análise Funcional PAF-ECF número: FVC0672016R2, nome: SAC FOR WINDOWS, versão: 5.5.0.0, código MD5:<br>4883A883F1DBC3A1C2BE5E2FBBA0FCB5 WVAPAF |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

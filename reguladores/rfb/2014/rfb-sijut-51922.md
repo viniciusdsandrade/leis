@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51922/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51922/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51922"
-sha256_texto: "80e44b920be2678ea8be64aea60d33bd658a2ebdeb4b2510edb4194f204cf3ab"
+sha256_texto: "898975417ee5e6b8640d27363eaffee9bddb2a2d7a4963b4527910a6a926f247"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 16, de 22 de abril de 2014
@@ -39,4 +39,6 @@ ANEXO ÚNICO
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.829.851/0001-04</p>    </td>    <td>    <p>03.340.807/0001-61</p>    </td>   </tr>   <tr>    <td>    <p>57.507.881/0001-59</p>    </td>    <td>    <p>59.275.479/0001-11</p>    </td>   </tr>  </table>
+| 01.829.851/0001-04 | 03.340.807/0001-61 |
+| --- | --- |
+| 57.507.881/0001-59 | 59.275.479/0001-11 |

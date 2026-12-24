@@ -29,7 +29,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Esp�
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>POLEZ CAFÉ LTDA</p></td>      <td rowspan="1" colspan="1"><p>09.602.453/0001-62</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 36 | POLEZ CAFÉ LTDA | 09.602.453/0001-62 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

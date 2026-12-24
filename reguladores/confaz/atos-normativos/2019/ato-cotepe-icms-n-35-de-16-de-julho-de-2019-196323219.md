@@ -33,4 +33,6 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>RIO DE JANEIRO</p></td></tr><tr><td><p>82.</p></td><td><p>HELICÓPTEROS DO BRASIL S/A - HELIBRAS</p><p>CNPJ: 20.367.629/0008-58</p><p>I.E: 77.004.343</p></td></tr></table>
+| RIO DE JANEIRO |  |
+| --- | --- |
+| 82. | HELICÓPTEROS DO BRASIL S/A - HELIBRAS<br>CNPJ: 20.367.629/0008-58<br>I.E: 77.004.343 |

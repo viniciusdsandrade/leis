@@ -37,4 +37,34 @@ ELY HARASAWA
 
 ## ANEXO
 
-<table><tr></tr><tr><td></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>QUANTIDADE DE METAS ACEITAS</p></td><td><p>DATA DE</p><p>ADESÃO</p></td></tr><tr><td><p>1</p></td><td><p>AP</p></td><td><p>Mazagão</p></td><td><p>100</p></td><td><p>03/05/2018</p></td></tr><tr><td><p>2</p></td><td><p>AP</p></td><td><p>Porto Grande</p></td><td><p>100</p></td><td><p>07/05/2018</p></td></tr><tr><td><p>3</p></td><td><p>AP</p></td><td><p>Santana</p></td><td><p>200</p></td><td><p>30/05/2018</p></td></tr><tr><td><p>4</p></td><td><p>BA</p></td><td><p>Boquira</p></td><td><p>150</p></td><td><p>07/05/2018</p></td></tr><tr><td><p>5</p></td><td><p>BA</p></td><td><p>Jaguaripe</p></td><td><p>100</p></td><td><p>17/05/2018</p></td></tr><tr><td><p>6</p></td><td><p>BA</p></td><td><p>Santa Maria da Vitória</p></td><td><p>300</p></td><td><p>16/05/2018</p></td></tr><tr><td><p>7</p></td><td><p>BA</p></td><td><p>Santa Rita de Cássia</p></td><td><p>100</p></td><td><p>28/05/2018</p></td></tr><tr><td><p>8</p></td><td><p>ES</p></td><td><p>Irupi</p></td><td><p>100</p></td><td><p>30/05/2018</p></td></tr><tr><td><p>9</p></td><td><p>GO</p></td><td><p>Cidade Ocidental</p></td><td><p>200</p></td><td><p>08/05/2018</p></td></tr><tr><td><p>10</p></td><td><p>GO</p></td><td><p>Flores de Goiás</p></td><td><p>100</p></td><td><p>14/05/2018</p></td></tr><tr><td><p>11</p></td><td><p>GO</p></td><td><p>Goianésia</p></td><td><p>200</p></td><td><p>21/05/2018</p></td></tr><tr><td><p>12</p></td><td><p>GO</p></td><td><p>Goianira</p></td><td><p>150</p></td><td><p>22/05/2018</p></td></tr><tr><td><p>13</p></td><td><p>GO</p></td><td><p>São Francisco de Goiás</p></td><td><p>100</p></td><td><p>11/05/2018</p></td></tr><tr><td><p>14</p></td><td><p>GO</p></td><td><p>Simolândia</p></td><td><p>100</p></td><td><p>14/05/2018</p></td></tr><tr><td><p>15</p></td><td><p>MA</p></td><td><p>Itinga do Maranhão</p></td><td><p>150</p></td><td><p>22/05/2018</p></td></tr><tr><td><p>16</p></td><td><p>MG</p></td><td><p>Arinos</p></td><td><p>200</p></td><td><p>09/05/2018</p></td></tr><tr><td><p>17</p></td><td><p>MG</p></td><td><p>Ponte Nova</p></td><td><p>200</p></td><td><p>08/05/2018</p></td></tr><tr><td><p>18</p></td><td><p>MG</p></td><td><p>Salinas</p></td><td><p>300</p></td><td><p>10/05/2018</p></td></tr><tr><td><p>19</p></td><td><p>MG</p></td><td><p>São José do Divino</p></td><td><p>100</p></td><td><p>25/05/2018</p></td></tr><tr><td><p>20</p></td><td><p>MG</p></td><td><p>Sardoá</p></td><td><p>100</p></td><td><p>15/05/2018</p></td></tr><tr><td><p>21</p></td><td><p>MS</p></td><td><p>Amambaí</p></td><td><p>150</p></td><td><p>08/05/2018</p></td></tr><tr><td><p>22</p></td><td><p>MS</p></td><td><p>Bataguassu</p></td><td><p>100</p></td><td><p>30/05/2018</p></td></tr><tr><td><p>23</p></td><td><p>MS</p></td><td><p>Batayporã</p></td><td><p>100</p></td><td><p>03/05/2018</p></td></tr><tr><td><p>24</p></td><td><p>PB</p></td><td><p>Cuité de Mamanguape</p></td><td><p>100</p></td><td><p>04/05/2018</p></td></tr><tr><td><p>25</p></td><td><p>PE</p></td><td><p>Custódia</p></td><td><p>300</p></td><td><p>07/05/2018</p></td></tr><tr><td><p>26</p></td><td><p>PI</p></td><td><p>Canto do Buriti</p></td><td><p>150</p></td><td><p>10/05/2018</p></td></tr><tr><td><p>27</p></td><td><p>RN</p></td><td><p>Caiçara do Norte</p></td><td><p>100</p></td><td><p>22/05/2018</p></td></tr><tr><td><p>28</p></td><td><p>RS</p></td><td><p>Bagé</p></td><td><p>600</p></td><td><p>08/05/2018</p></td></tr><tr><td><p>29</p></td><td><p>RS</p></td><td><p>Sant'Ana do Livramento</p></td><td><p>400</p></td><td><p>02/05/2018</p></td></tr></table>
+|  | UF | MUNICÍPIO | QUANTIDADE DE METAS ACEITAS | DATA DE<br>ADESÃO |
+| --- | --- | --- | --- | --- |
+| 1 | AP | Mazagão | 100 | 03/05/2018 |
+| 2 | AP | Porto Grande | 100 | 07/05/2018 |
+| 3 | AP | Santana | 200 | 30/05/2018 |
+| 4 | BA | Boquira | 150 | 07/05/2018 |
+| 5 | BA | Jaguaripe | 100 | 17/05/2018 |
+| 6 | BA | Santa Maria da Vitória | 300 | 16/05/2018 |
+| 7 | BA | Santa Rita de Cássia | 100 | 28/05/2018 |
+| 8 | ES | Irupi | 100 | 30/05/2018 |
+| 9 | GO | Cidade Ocidental | 200 | 08/05/2018 |
+| 10 | GO | Flores de Goiás | 100 | 14/05/2018 |
+| 11 | GO | Goianésia | 200 | 21/05/2018 |
+| 12 | GO | Goianira | 150 | 22/05/2018 |
+| 13 | GO | São Francisco de Goiás | 100 | 11/05/2018 |
+| 14 | GO | Simolândia | 100 | 14/05/2018 |
+| 15 | MA | Itinga do Maranhão | 150 | 22/05/2018 |
+| 16 | MG | Arinos | 200 | 09/05/2018 |
+| 17 | MG | Ponte Nova | 200 | 08/05/2018 |
+| 18 | MG | Salinas | 300 | 10/05/2018 |
+| 19 | MG | São José do Divino | 100 | 25/05/2018 |
+| 20 | MG | Sardoá | 100 | 15/05/2018 |
+| 21 | MS | Amambaí | 150 | 08/05/2018 |
+| 22 | MS | Bataguassu | 100 | 30/05/2018 |
+| 23 | MS | Batayporã | 100 | 03/05/2018 |
+| 24 | PB | Cuité de Mamanguape | 100 | 04/05/2018 |
+| 25 | PE | Custódia | 300 | 07/05/2018 |
+| 26 | PI | Canto do Buriti | 150 | 10/05/2018 |
+| 27 | RN | Caiçara do Norte | 100 | 22/05/2018 |
+| 28 | RS | Bagé | 600 | 08/05/2018 |
+| 29 | RS | Sant'Ana do Livramento | 400 | 02/05/2018 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41552/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41552/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41552"
-sha256_texto: "52dc6d8013b2e93abf506c695d479faf5dd4d461ae1c763edba41b370af040f6"
+sha256_texto: "13c8e241203f3f56b727af04f9d6fec3bd2cd8767f200b55e2eb19b55391acd0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 133, de 25 de abril de 2013
@@ -41,4 +41,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>Nome </p>    </td>   </tr>   <tr>    <td>    <p>20.800.371/0001-65    </p>    </td>    <td>    <p>Sistema    de Ensino Êxito Ltda </p>    </td>   </tr>  </table>
+| CNPJ | Nome |
+| --- | --- |
+| 20.800.371/0001-65 | Sistema de Ensino Êxito Ltda |

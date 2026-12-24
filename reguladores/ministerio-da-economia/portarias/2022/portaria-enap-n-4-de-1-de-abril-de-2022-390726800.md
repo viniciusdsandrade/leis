@@ -171,7 +171,25 @@ PAULO MARQUES
 
 Requerimento de Parcelamento de Débitos - RPD
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Requerente:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>CNPJ/CPF:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Endereço completo (logradouro/ nº/ bairro/ cidade/ UF/ CEP):</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Telefone:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>E-mail:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Representante legal:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>CPF do representante legal:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Endereço completo do representante legal (logradouro/ nº/ bairro/ cidade/ UF/ CEP):</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Telefone do representante legal:</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>E-mail do representante legal:</p> 			</td> 		</tr> 	</tbody> </table>
+Requerente:
+
+CNPJ/CPF:
+
+Endereço completo (logradouro/ nº/ bairro/ cidade/ UF/ CEP):
+
+Telefone:
+
+E-mail:
+
+Representante legal:
+
+CPF do representante legal:
+
+Endereço completo do representante legal (logradouro/ nº/ bairro/ cidade/ UF/ CEP):
+
+Telefone do representante legal:
+
+E-mail do representante legal:
 
 Em atenção à notificação constante no ................., enviada pela Fundação Escola Nacional de Administração Pública - Enap, o (a) ....................................................................................... requer, com fundamento na Portaria Enap nº 4, de 1º de abril de 2022, o parcelamento da dívida constituída dos débitos relativos à........................... em ...........parcelas.
 

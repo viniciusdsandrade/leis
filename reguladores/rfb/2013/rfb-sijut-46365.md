@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46365/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46365/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46365"
-sha256_texto: "a8e13291bbef804919220c11ae98126e01c7617254368eb384dd11861ef57f00"
+sha256_texto: "202cd9b3ef5936754a6001ca292e5b55afa284ad3348c75f2f310b99a9928383"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 15, de 24 de setembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no 
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>003.458.960-09 </p>    </td>    <td>    <p>PAOLA DUGATTO MENEZES </p>    </td>    <td>    <p>10521.720904/2013-52 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 003.458.960-09 | PAOLA DUGATTO MENEZES | 10521.720904/2013-52 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

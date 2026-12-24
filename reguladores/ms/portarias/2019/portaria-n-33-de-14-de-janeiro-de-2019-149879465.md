@@ -33,7 +33,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>Valor anual</p></td></tr><tr><td><p>260190</p></td><td><p>Bezerros</p></td><td><p>Municipal</p></td><td><p>738.783,36</p></td></tr><tr><td><p>260410</p></td><td><p>Caruaru</p></td><td><p>Estadual</p></td><td><p>4.972.026,24</p></td></tr><tr><td><p>260600</p></td><td><p>Garanhuns</p></td><td><p>Estadual</p></td><td><p>1.583.107,20</p></td></tr><tr><td><p>Total</p></td><td><p>7.293.916,80</p></td></tr></table>
+| IBGE | Município | Gestão | Valor anual |
+| --- | --- | --- | --- |
+| 260190 | Bezerros | Municipal | 738.783,36 |
+| 260410 | Caruaru | Estadual | 4.972.026,24 |
+| 260600 | Garanhuns | Estadual | 1.583.107,20 |
+| Total | 7.293.916,80 |  |  |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -23,11 +23,18 @@ O Presidente do Conselho Regional de Contabilidade do Ceará, no uso de suas atr
 
 **Art. 1º** - Abrir crédito adicional suplementar no valor de R$ 250.000,00 (duzentos e cinquenta mil reais) conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>EQUIP. PROCESSAMENTO DE DADOS</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.05.01.002</p></td>      <td rowspan="1" colspan="1"><p>SOFTWARES</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>250.000,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.2.1.03.01.006 | EQUIP. PROCESSAMENTO DE DADOS | 200.000,00 |
+| 6.3.2.1.05.01.002 | SOFTWARES | 50.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 250.000,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é com fonte de recursos proveniente do superávit financeiro de exercícios anteriores.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>250.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>250.000,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.2.3.1.01.01.001 | SUPERÁVIT FINANCEIRO | 250.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 250.000,00 |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua assinatura.
 

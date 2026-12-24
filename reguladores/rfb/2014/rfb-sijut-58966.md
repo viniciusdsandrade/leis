@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58966/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58966/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58966"
-sha256_texto: "825eeb642024582f69f26ea1f6792d1049004bdb625a161a71280d7aeba8f6d5"
+sha256_texto: "9fab44cd0e25b864ab641e304828eed21b0461a42eb5c2c76e411768d65bcf0b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 445, de 2 de dezembro de 2014
@@ -29,7 +29,9 @@ com base na Lei nº 9.430, de 1996, na Lei nº 11.941, de 2009, e nas disposiç�
 
 **Art.1º** - PROMOVER A BAIXA DE OFÍCIO da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da sociedade abaixo, conforme artigos 27 - inciso IV (com registro cancelado no respectivo órgão de registro) e 31 da Instrução Normativa RFB nº 1.470:
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>10010.036038/1014-13</p>  			</td>  			<td>  				<p>13.639.896/0001-03</p>  			</td>  			<td>  				<p>A2R  				CONFECÇÕES LTDA. - ME</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 10010.036038/1014-13 | 13.639.896/0001-03 | A2R CONFECÇÕES LTDA. - ME |
 
 A presente baixa de ofício baseia-se em informação do órgão de registro competente, Junta Comercial do Estado do Rio de Janeiro, no qual a sociedade encontra-se inativa, conforme o artigo 60 da Lei nº 8934/94.
 

@@ -39,6 +39,29 @@ II - seja destinada ao Governo de Minas Gerais, Defesa Civil do Estado de Minas 
 
 **Ponto de Coleta: Anexo I – Declaração de Conteúdo**
 
-<table><tbody><tr><td colspan="6"> <p><strong>DECLARAÇÃO DE CONTEÚDO</strong></p> </td> </tr><tr><td colspan="3"> <p>REMETENTE:</p> </td> <td colspan="3"> <p>DESTINATÁRIO</p> </td> </tr><tr><td colspan="3"> <p>NOME:</p> </td> <td colspan="3"> <p>NOME:</p> </td> </tr><tr><td colspan="3"> <p>ENDEREÇO:</p> </td> <td colspan="3"> <p>ENDEREÇO:</p> </td> </tr><tr><td colspan="2"> <p>CIDADE:</p> </td> <td> <p>UF:</p> </td> <td colspan="2"> <p>CIDADE:</p> </td> <td> <p>UF:</p> </td> </tr><tr><td> <p>CEP:</p> </td> <td colspan="2"> <p>CPF/CNPJ/DOC.ESTRANGEIRO:</p> </td> <td> <p>CEP:</p> </td> <td colspan="2"> <p>CPF/CNPJ/DOC.ESTRANGEIRO:</p> </td> </tr><tr><td colspan="6"> <p> </p> </td> </tr><tr><td colspan="6"> <p>IDENTIFICAÇÃO DOS BENS</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td colspan="2"> <p>CONTEÚDO</p> </td> <td> <p>QUANT. (ESTIMADA)</p> </td> <td colspan="2"> <p>VALOR (ESTIMADO)</p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td colspan="3"> <p>TOTAIS</p> </td> <td> <p> </p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td colspan="3"> <p>PESO TOTAL (kg)</p> </td> <td colspan="3"> <p> </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> </tr><tr><td colspan="6"> <p>DECLARAÇÃO</p> </td> </tr><tr><td colspan="6"> <p>Declaro que se trata de remessa para doações conforme Ajuste SINIEF XX/2026.</p> </td> </tr><tr><td colspan="6"> <p> </p> </td> </tr><tr><td colspan="4"> <p> </p> </td> <td colspan="2"> <p>Assinatura do Declarante/Remetente</p> </td> </tr><tr><td colspan="6"> <p> </p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="6"><strong>DECLARAÇÃO DE CONTEÚDO</strong></td></tr>
+<tr><td colspan="3">REMETENTE:</td><td colspan="3">DESTINATÁRIO</td></tr>
+<tr><td colspan="3">NOME:</td><td colspan="3">NOME:</td></tr>
+<tr><td colspan="3">ENDEREÇO:</td><td colspan="3">ENDEREÇO:</td></tr>
+<tr><td colspan="2">CIDADE:</td><td>UF:</td><td colspan="2">CIDADE:</td><td>UF:</td></tr>
+<tr><td>CEP:</td><td colspan="2">CPF/CNPJ/DOC.ESTRANGEIRO:</td><td>CEP:</td><td colspan="2">CPF/CNPJ/DOC.ESTRANGEIRO:</td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="6">IDENTIFICAÇÃO DOS BENS</td></tr>
+<tr><td>ITEM</td><td colspan="2">CONTEÚDO</td><td>QUANT. (ESTIMADA)</td><td colspan="2">VALOR (ESTIMADO)</td></tr>
+<tr><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="3">TOTAIS</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="3">PESO TOTAL (kg)</td><td colspan="3"></td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="6">DECLARAÇÃO</td></tr>
+<tr><td colspan="6">Declaro que se trata de remessa para doações conforme Ajuste SINIEF XX/2026.</td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="4"></td><td colspan="2">Assinatura do Declarante/Remetente</td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **Pontos de Entrega (Lista de Destinatários):**

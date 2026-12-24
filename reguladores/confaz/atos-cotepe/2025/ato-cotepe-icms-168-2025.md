@@ -25,7 +25,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Pern
 
 “ANEXO II
 
-<table><tbody><tr><td colspan="8"> <p><strong>PERNAMBUCO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA/ OPERAÇÃO INTERNA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>PE</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/<br> OPERAÇÃO INTERNA</p> </td> <td> <p>50.878.908/0006-85</p> </td> <td> <p>1277361-15</p> </td> <td> <p>FS COMERCIALIZAÇÃO DE ETANOL LTDA</p> </td> <td> <p>1º.01.2026</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>PERNAMBUCO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA/ OPERAÇÃO INTERNA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>12</td><td>PE</td><td>EAC</td><td>IMPORTAÇÃO/<br>OPERAÇÃO INTERNA</td><td>50.878.908/0006-85</td><td>1277361-15</td><td>FS COMERCIALIZAÇÃO DE ETANOL LTDA</td><td>1º.01.2026</td></tr>
+</table>
 
 ”.
 

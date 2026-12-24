@@ -43,9 +43,19 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 08 SP 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital das Clínicas da UNICAMP de Campinas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 46.068.425/0001-33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2079798</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Vital Brasil, n° 251, Bairro: Barão Geraldo, Campinas/SP, CEP: 13.024-500.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 08 SP 04
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável Técnico: Denise Fornazari de Oliveira, oftalmologista, CRM 65058 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Responsável Técnico Substituto: Carlos Eduardo Leite Arieta, oftalmologista, CRM 42785 - SP.</p></td>     </tr>    </tbody>   </table>
+I - Denominação: Hospital das Clínicas da UNICAMP de Campinas
+
+II - CNPJ: 46.068.425/0001-33
+
+III - CNES: 2079798
+
+IV - Endereço: Rua Vital Brasil, n° 251, Bairro: Barão Geraldo, Campinas/SP, CEP: 13.024-500.
+
+I - Responsável Técnico: Denise Fornazari de Oliveira, oftalmologista, CRM 65058 - SP;
+
+II - Responsável Técnico Substituto: Carlos Eduardo Leite Arieta, oftalmologista, CRM 42785 - SP.
 
 **Art. 2º** A renovação de autorização concedida por meio desta portaria terá validade de 4 (quatro) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

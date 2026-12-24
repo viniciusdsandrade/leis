@@ -39,7 +39,8 @@ II - a que a operação esteja contemplada com a desoneração das contribuiçõ
 
 “
 
-<table><tbody><tr><td> <p>73</p> </td> <td> <p>9021.39.80</p> </td> <td> <p> Prótese de silicone</p> </td> </tr></tbody></table>
+| 73 | 9021.39.80 | Prótese de silicone |
+| --- | --- | --- |
 
 ”.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70761/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70761/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70761"
-sha256_texto: "b7012a8cb6ca489210c114c4304f0ab9e207a17b96e94e47ed67e95158dfba58"
+sha256_texto: "c5b3de0f807ed9717368db7a354f1230506877eab4af7c37a2eea12587046ad6"
 baixado_em: "2026-10-16"
 ---
 # Portaria Sutri nº 1, de 5 de janeiro de 2016
@@ -35,4 +35,13 @@ ANEXO ÚNICO
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td rowspan="2">  			<p>Delegacia  			de Julgamento</p>  		</td>  		<td rowspan="2">  			<p>Ganho  			de produtividade alcançado pelos julgadores que se  			encontram em Teletrabalho - 3º trimestre de 2015</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p><br>  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Brasília</p>  		</td>  		<td>  			<p>(40,95%)</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Fortaleza</p>  		</td>  		<td>  			<p>(81,08%)</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Rio  			de Janeiro</p>  		</td>  		<td>  			<p>(67,55%)</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Salvador</p>  		</td>  		<td>  			<p>(55,78%)</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>São  			Paulo</p>  		</td>  		<td>  			<p>(41,61%)</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nacional</p>  		</td>  		<td>  			<p>(56,12%)</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+<table>
+<tr><td rowspan="2">Delegacia de Julgamento</td><td rowspan="2">Ganho de produtividade alcançado pelos julgadores que se encontram em Teletrabalho - 3º trimestre de 2015</td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>Brasília</td><td>(40,95%)</td><td></td></tr>
+<tr><td>Fortaleza</td><td>(81,08%)</td><td></td></tr>
+<tr><td>Rio de Janeiro</td><td>(67,55%)</td><td></td></tr>
+<tr><td>Salvador</td><td>(55,78%)</td><td></td></tr>
+<tr><td>São Paulo</td><td>(41,61%)</td><td></td></tr>
+<tr><td>Nacional</td><td>(56,12%)</td><td></td></tr>
+</table>

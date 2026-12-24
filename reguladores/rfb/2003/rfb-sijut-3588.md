@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3588/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3588/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3588"
-sha256_texto: "b2e76846b3212062634ceae7585c1481c73333386a3780d14531374e97a9432b"
+sha256_texto: "3aed2df48b1a0e69c94921735abdb72aeb7069d2e6d404c30be7dc3895b029cc"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 10, de 7 de abril de 2003
@@ -31,4 +31,22 @@ ANEXO ÚNICO
 
 Nome do veículo: Daily 40.12 - Maxivan S Capacidade de transporte: 22 (vinte e duas), 24 (vinte e quatro), 26 (vinte e seis), 27 (vinte e sete) e 32 (trinta e duas) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.800cm³ Marca: Iveco Modelo: Daily Versão: Ônibus Fabricante: Iveco Fiat Brasil Ltda - Brasil Ano/modelo: 2003
 
-<table>   <tbody><tr>    <td>    <p>Nome do    veículo: Daily 40.12 - Maxivan S</p>    <p>Capacidade de    transporte: 22 (vinte e duas), 24 (vinte e quatro), 26 (vinte e seis),</p>     <p>27 (vinte e    sete) e 32 (trinta e duas) pessoas sentadas, incluindo o motorista</p>    <p>Tipo de    Ignição: por compressão a diesel</p>    <p>Cilindradas:    2.800cm³</p>    <p>Marca: Iveco</p>    <p>Modelo: Daily</p>    <p>Versão:    Ônibus</p>     <p>Fabricante:    Iveco Fiat Brasil Ltda - Brasil</p>    <p>Ano/modelo:    2003 </p>    </td>    </tr>  </tbody></table>
+Nome do veículo: Daily 40.12 - Maxivan S
+
+Capacidade de transporte: 22 (vinte e duas), 24 (vinte e quatro), 26 (vinte e seis),
+
+27 (vinte e sete) e 32 (trinta e duas) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800cm³
+
+Marca: Iveco
+
+Modelo: Daily
+
+Versão: Ônibus
+
+Fabricante: Iveco Fiat Brasil Ltda - Brasil
+
+Ano/modelo: 2003

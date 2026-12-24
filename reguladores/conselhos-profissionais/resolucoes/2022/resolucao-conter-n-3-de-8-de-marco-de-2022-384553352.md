@@ -61,18 +61,52 @@ ANEXO TABELAS CORRESPONDENTES AOS VALORES PARA PAGAMENTO PARCELADO
 
 1\. TECNÓLOGO EM RADIOLOGIA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>N° da parcela</strong></p></td>      <td rowspan="1" colspan="1"><p>Data de vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/04/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 85,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/05/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 85,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/06/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 85,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/07/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 85,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/08/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 85,47</p></td>     </tr>    </tbody>   </table>
+| **N° da parcela** | Data de vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/04/2022 | R$ 85,50 |
+| 2ª parcela | 10/05/2022 | R$ 85,47 |
+| 3ª parcela | 10/06/2022 | R$ 85,47 |
+| 4ª parcela | 10/07/2022 | R$ 85,47 |
+| 5ª parcela | 10/08/2022 | R$ 85,47 |
 
 2\. TÉCNICO EM RADIOLOGIA/TÉCNICO EM RADIOLOGIA INDUSTRIAL/OPERADOR DE RADIOGRAFIA INDUSTRIAL:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° da parcela</p></td>      <td rowspan="1" colspan="1"><p>Data de vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/04/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 68,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/05/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 68,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/06/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 68,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/07/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 68,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/08/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 68,43</p></td>     </tr>    </tbody>   </table>
+| N° da parcela | Data de vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/04/2022 | R$ 68,43 |
+| 2ª parcela | 10/05/2022 | R$ 68,43 |
+| 3ª parcela | 10/06/2022 | R$ 68,43 |
+| 4ª parcela | 10/07/2022 | R$ 68,43 |
+| 5ª parcela | 10/08/2022 | R$ 68,43 |
 
 3\. AUXILIAR EM RADIOLOGIA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° da parcela</p></td>      <td rowspan="1" colspan="1"><p>Data de vencimento</p></td>      <td rowspan="1" colspan="1"><p>Total a Pagar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/04/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 23,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/05/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 23,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/06/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 23,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/07/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 23,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª parcela</p></td>      <td rowspan="1" colspan="1"><p>10/08/2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 23,05</p></td>     </tr>    </tbody>   </table>
+| N° da parcela | Data de vencimento | Total a Pagar |
+| --- | --- | --- |
+| 1ª parcela | 10/04/2022 | R$ 23,05 |
+| 2ª parcela | 10/05/2022 | R$ 23,05 |
+| 3ª parcela | 10/06/2022 | R$ 23,05 |
+| 4ª parcela | 10/07/2022 | R$ 23,05 |
+| 5ª parcela | 10/08/2022 | R$ 23,05 |
 
 4\. PESSOA JURÍDICA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa</p></td>      <td rowspan="1" colspan="1"><p><strong>Capital social</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 50.000,00 até R$ 200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 200.000,00 até R$ 500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 500.000,00 até R$ 1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 1.000.000,00 até R$ 2.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 2.000.000,00 até R$ 10.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 10.000.000,00</p></td>     </tr>    </tbody>   </table>
+| Faixa | **Capital social** |
+| --- | --- |
+| 1ª | Até R$ 50.000,00 |
+| 2ª | Acima de R$ 50.000,00 até R$ 200.000,00 |
+| 3ª | Acima de R$ 200.000,00 até R$ 500.000,00 |
+| 4ª | Acima de R$ 500.000,00 até R$ 1.000.000,00 |
+| 5ª | Acima de R$ 1.000.000,00 até R$ 2.000.000,00 |
+| 6ª | Acima de R$ 2.000.000,00 até R$ 10.000.000,00 |
+| 7ª | Acima de R$ 10.000.000,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Faixa</strong></p></td>      <td rowspan="1" colspan="1"><p>1ª parcela</p><p>10/04/2022</p></td>      <td rowspan="1" colspan="1"><p>2ª parcela</p><p>10/05/2022</p></td>      <td rowspan="1" colspan="1"><p>3ª parcela</p><p>10/06/2022</p></td>      <td rowspan="1" colspan="1"><p>4ª parcela</p><p>10/07/2022</p></td>      <td rowspan="1" colspan="1"><p>5ª parcela</p><p>10/08/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª</p></td>      <td rowspan="1" colspan="1"><p>R$ 142,63</p></td>      <td rowspan="1" colspan="1"><p>R$ 142,62</p></td>      <td rowspan="1" colspan="1"><p>R$ 142,62</p></td>      <td rowspan="1" colspan="1"><p>R$ 142,62</p></td>      <td rowspan="1" colspan="1"><p>R$ 142,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="1"><p>R$ 285,26</p></td>      <td rowspan="1" colspan="1"><p>R$ 285,24</p></td>      <td rowspan="1" colspan="1"><p>R$ 285,24</p></td>      <td rowspan="1" colspan="1"><p>R$ 285,24</p></td>      <td rowspan="1" colspan="1"><p>R$ 285,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>R$ 427,87</p></td>      <td rowspan="1" colspan="1"><p>R$ 427,87</p></td>      <td rowspan="1" colspan="1"><p>R$ 427,87</p></td>      <td rowspan="1" colspan="1"><p>R$ 427,87</p></td>      <td rowspan="1" colspan="1"><p>R$ 427,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª</p></td>      <td rowspan="1" colspan="1"><p>R$ 570,49</p></td>      <td rowspan="1" colspan="1"><p>R$ 570,47</p></td>      <td rowspan="1" colspan="1"><p>R$ 570,47</p></td>      <td rowspan="1" colspan="1"><p>R$ 570,47</p></td>      <td rowspan="1" colspan="1"><p>R$ 570,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª</p></td>      <td rowspan="1" colspan="1"><p>R$ 713,10</p></td>      <td rowspan="1" colspan="1"><p>R$ 713,09</p></td>      <td rowspan="1" colspan="1"><p>R$ 713,09</p></td>      <td rowspan="1" colspan="1"><p>R$ 713,09</p></td>      <td rowspan="1" colspan="1"><p>R$ 713,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>R$ 855,71</p></td>      <td rowspan="1" colspan="1"><p>R$ 855,71</p></td>      <td rowspan="1" colspan="1"><p>R$ 855,71</p></td>      <td rowspan="1" colspan="1"><p>R$ 855,71</p></td>      <td rowspan="1" colspan="1"><p>R$ 855,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.140,92</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.140,92</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.140,92</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.140,92</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.140,91</p></td>     </tr>    </tbody>   </table>
+| **Faixa** | 1ª parcela<br>10/04/2022 | 2ª parcela<br>10/05/2022 | 3ª parcela<br>10/06/2022 | 4ª parcela<br>10/07/2022 | 5ª parcela<br>10/08/2022 |
+| --- | --- | --- | --- | --- | --- |
+| 1ª | R$ 142,63 | R$ 142,62 | R$ 142,62 | R$ 142,62 | R$ 142,62 |
+| 2ª | R$ 285,26 | R$ 285,24 | R$ 285,24 | R$ 285,24 | R$ 285,24 |
+| 3ª | R$ 427,87 | R$ 427,87 | R$ 427,87 | R$ 427,87 | R$ 427,85 |
+| 4ª | R$ 570,49 | R$ 570,47 | R$ 570,47 | R$ 570,47 | R$ 570,47 |
+| 5ª | R$ 713,10 | R$ 713,09 | R$ 713,09 | R$ 713,09 | R$ 713,09 |
+| 6ª | R$ 855,71 | R$ 855,71 | R$ 855,71 | R$ 855,71 | R$ 855,71 |
+| 7ª | R$ 1.140,92 | R$ 1.140,92 | R$ 1.140,92 | R$ 1.140,92 | R$ 1.140,91 |

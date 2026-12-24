@@ -33,4 +33,6 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>RIO DE JANEIRO</p></td></tr><tr><td><p>85.</p></td><td><p>COSAN LUBRIFICANTES E ESPECIALIDADES S/A</p><p>CNPJ: 33.000.092/0038-50</p><p>I.E: 81.873.879</p></td></tr></table>
+| RIO DE JANEIRO |  |
+| --- | --- |
+| 85. | COSAN LUBRIFICANTES E ESPECIALIDADES S/A<br>CNPJ: 33.000.092/0038-50<br>I.E: 81.873.879 |

@@ -35,7 +35,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 17 SP 21</p></td></tr><tr><td><p>II - membro: Tiago Rodrigues Batista, oftalmologista, CRM 144444.</p></td></tr></table>
+I - Nº do SNT: 1 11 17 SP 21
+
+II - membro: Tiago Rodrigues Batista, oftalmologista, CRM 144444.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

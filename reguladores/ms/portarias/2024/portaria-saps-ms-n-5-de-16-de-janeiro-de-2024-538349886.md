@@ -29,4 +29,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.053821/2017-26</p></td>      <td rowspan="1" colspan="1"><p>XXX.617.902-XX</p></td>      <td rowspan="1" colspan="1"><p>ALBERTO DE CARVALHO WAGNER NETO</p></td>      <td rowspan="1" colspan="1"><p>2905833</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Utinga</p></td>      <td rowspan="1" colspan="1"><p>29/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.053821/2017-26 | XXX.617.902-XX | ALBERTO DE CARVALHO WAGNER NETO | 2905833 | BA | Utinga | 29/12/2023 |

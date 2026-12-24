@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52375/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52375/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52375"
-sha256_texto: "80f75fbea9ea29f069d2fd7dddb8b7c5c03ecf34cb0b261f545d04c0f42cb5a5"
+sha256_texto: "a29093a35eafbf8dc7b6fa1e5e2fb5dec4050d7415e2cb57187a691b9d4fe77e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 1, de 9 de maio de 2014
@@ -25,7 +25,12 @@ O CHEFE DA SEÇÃO DE ADMINISTRAÇÃO ADUANEIRA DA DELEGACIA DA RECEITA FEDERAL 
 
 **Art. 1º** Incluídas no Registro de Ajudante de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>NOME:</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>Charles Ferreira Nunes</p>    </td>    <td>    <p>043.598.236-22</p>    </td>    <td>    <p>10640.720809/2014-83</p>    </td>   </tr>   <tr>    <td>    <p>Vinicius Ribeiro Junqueira</p>    </td>    <td>    <p>080.734.976-38</p>    </td>    <td>    <p>10640.720810/2014-16</p>    </td>   </tr>   <tr>    <td>    <p>Rodrigo Xavier Hespanhol Saar</p>    </td>    <td>    <p>079.484.476-60</p>    </td>    <td>    <p>10640.720811/2014-52</p>    </td>   </tr>   <tr>    <td>    <p>Rafael Teixeira de Carvalho</p>    </td>    <td>    <p>119.289.947-41</p>    </td>    <td>    <p>10640.720841/2014-69</p>    </td>   </tr>  </table>
+| NOME: | CPF | PROCESSO |
+| --- | --- | --- |
+| Charles Ferreira Nunes | 043.598.236-22 | 10640.720809/2014-83 |
+| Vinicius Ribeiro Junqueira | 080.734.976-38 | 10640.720810/2014-16 |
+| Rodrigo Xavier Hespanhol Saar | 079.484.476-60 | 10640.720811/2014-52 |
+| Rafael Teixeira de Carvalho | 119.289.947-41 | 10640.720841/2014-69 |
 
 **Art. 2º** Os profissionais ora nomeados deverão realizar os procedimentos de inclusão no sistema informatizado de que trata a Instrução Normativa RFB nº 1.273, de 6 de junho de 2012.
 

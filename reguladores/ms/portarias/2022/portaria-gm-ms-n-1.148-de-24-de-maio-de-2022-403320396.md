@@ -35,7 +35,9 @@ Considerando o Parecer Técnico nº 155/2022-CGSPD/DAET/SAES/MS, constante no NU
 
 **Art. 1º** Fica desabilitada a proposta de construção da Oficina Ortopédica localizada no Município de Palmas (TO), conforme descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Código IBGE</p></td>      <td rowspan="1" colspan="1"><p>Componente</p></td>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Nº Proposta FAF</p></td>      <td rowspan="1" colspan="1"><p>Portaria de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Valor da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Valor Empenhado</p></td>      <td rowspan="1" colspan="1"><p>Valor Pago</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Palmas</p></td>      <td rowspan="1" colspan="1"><p>172100</p></td>      <td rowspan="1" colspan="1"><p>Oficina Ortopédica</p></td>      <td rowspan="1" colspan="1"><p>Construção</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>13849028000120013</p></td>      <td rowspan="1" colspan="1"><p>Portaria GM/MS n° 2.756, de 13 de outubro de 2020</p></td>      <td rowspan="1" colspan="1"><p>R$ 796.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 796.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Código IBGE | Componente | Objeto | Gestão | Nº Proposta FAF | Portaria de Habilitação | Valor da Proposta | Valor Empenhado | Valor Pago |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TO | Palmas | 172100 | Oficina Ortopédica | Construção | Estadual | 13849028000120013 | Portaria GM/MS n° 2.756, de 13 de outubro de 2020 | R$ 796.000,00 | R$ 796.000,00 | R$ 0,00 |
 
 **Parágrafo único.** A desabilitação decorre do não atendimento de condicionantes ou exigências da Rede de Cuidados à Pessoa com Deficiência
 

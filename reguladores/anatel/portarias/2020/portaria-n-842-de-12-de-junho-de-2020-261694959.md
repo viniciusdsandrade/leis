@@ -31,7 +31,10 @@ CONSIDERANDO o constante dos autos do processo nº 53500.026078/2020-31, resolve
 
 **Art. 4º** Em razão da transformação, o quantitativo final dos cargos comissionados citados no art. 1º estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Quantidade após a</p><p>Portaria nº 195/2020</p></td><td><p>Quantidade proposta</p></td></tr><tr><td><p>CGE-III</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>CA-II</p></td><td><p>18</p></td><td><p>19</p></td></tr></table>
+| Código | Quantidade após a<br>Portaria nº 195/2020 | Quantidade proposta |
+| --- | --- | --- |
+| CGE-III | 1 | 0 |
+| CA-II | 18 | 19 |
 
 **Art. 5º** Esta Portaria entrará em vigor na data da sua publicação.
 

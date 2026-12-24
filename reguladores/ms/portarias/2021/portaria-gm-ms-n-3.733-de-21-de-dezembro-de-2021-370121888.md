@@ -45,4 +45,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p><p>(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431830</p></td>      <td rowspan="1" colspan="1"><p>SÃO GABRIEL</p></td>      <td rowspan="1" colspan="1"><p>SANTA CASA DE SÃO GABRIEL</p></td>      <td rowspan="1" colspan="1"><p>2248204</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>134003</p></td>      <td rowspan="1" colspan="1"><p>17.06 - UNACON</p></td>      <td rowspan="1" colspan="1"><p>4.783.383,29</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL<br>(R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 431830 | SÃO GABRIEL | SANTA CASA DE SÃO GABRIEL | 2248204 | ESTADUAL | 134003 | 17.06 - UNACON | 4.783.383,29 |

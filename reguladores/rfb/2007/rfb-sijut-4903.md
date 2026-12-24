@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4903/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4903/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4903"
-sha256_texto: "83d35d5a798fdecd3f517fc729fb0e3f3d1a8a1d3350f9dd2c9e0ad6ff50ad49"
+sha256_texto: "b7b94738a4acbf2a37f5789fc674bef607c07b4cb9bb49726e83607d88f6bffe"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 52, de 27 de julho de 2007
@@ -27,4 +27,10 @@ Onde se lê:
 
 Data de Vencimento Tributos Código Darf Código GPS Período de Apuração do Fato Gerador (FG) 10 Imposto sobre Produtos Industrializados (IPI) Posição na TIPI Produto 84.29 "Bulldozers", "angledozers", niveladores, raspo-transportadores ("scrapers"), pás mecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolos ou cilindros compressores, autopropulsados; 1097 21 a 30/julho/2007 Leia-se: Data de Vencimento Tributos Código Darf Código GPS Período de Apuração do Fato Gerador (FG) 10 Imposto sobre Produtos Industrializados (IPI) Posição na TIPI Produto 84.29 "Bulldozers", "angledozers", niveladores, raspo-transportadores ("scrapers"), pás mecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolos ou cilindros compressores, autopropulsados; 1097 21 a 31/julho/2007
 
-<table>    <tbody><tr>    <td>    <p>Data de</p>    <p>Vencimento</p>    </td>    <td>    <p>Tributos</p>     </td>    <td>    <p>Código</p>    <p>Darf</p>    </td>    <td>    <p>Código</p>     <p>GPS</p>    </td>    <td>    <p>Período de    Apuração do Fato Gerador (FG)</p>    </td>    </tr>   <tr>     <td>    <p>10</p>    </td>    <td>    <p>Imposto sobre Produtos    Industrializados (IPI) </p>    <p>Posição na TIPI Produto </p>    <p>84.29 "Bulldozers",    "angledozers", niveladores, raspo-transportadores    ("scrapers"), pás mecânicas, escavadores, carregadoras e pás carregadoras,    compactadores e rolos ou cilindros compressores, autopropulsados; </p>     </td>    <td>    <p>1097</p>    </td>    <td>    <p> </p>    </td>    <td>     <p>21 a    30/julho/2007</p>    </td>    </tr>   <tr>    <td colspan="5">    <p>Leia-se: </p>    </td>    </tr>    <tr>    <td>    <p>Data de</p>    <p>Vencimento</p>    </td>    <td>    <p>Tributos</p>     </td>    <td>    <p>Código</p>    <p>Darf</p>    </td>    <td>    <p>Código</p>     <p>GPS</p>    </td>    <td>    <p>Período de    Apuração do Fato Gerador (FG)</p>    </td>    </tr>   <tr>     <td>    <p>10</p>    </td>    <td>    <p>Imposto sobre Produtos    Industrializados (IPI) </p>    <p>Posição na TIPI Produto </p>    <p>84.29 "Bulldozers",    "angledozers", niveladores, raspo-transportadores    ("scrapers"), pás mecânicas, escavadores, carregadoras e pás carregadoras,    compactadores e rolos ou cilindros compressores, autopropulsados; </p>     </td>    <td>    <p>1097</p>    </td>    <td>    <p> </p>    </td>    <td>     <p>21 a    31/julho/2007</p>    </td>    </tr>  </tbody></table>
+<table>
+<tr><td>Data de<br>Vencimento</td><td>Tributos</td><td>Código<br>Darf</td><td>Código<br>GPS</td><td>Período de Apuração do Fato Gerador (FG)</td></tr>
+<tr><td>10</td><td>Imposto sobre Produtos Industrializados (IPI)<br>Posição na TIPI Produto<br>84.29 "Bulldozers", "angledozers", niveladores, raspo-transportadores ("scrapers"), pás mecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolos ou cilindros compressores, autopropulsados;</td><td>1097</td><td></td><td>21 a 30/julho/2007</td></tr>
+<tr><td colspan="5">Leia-se:</td></tr>
+<tr><td>Data de<br>Vencimento</td><td>Tributos</td><td>Código<br>Darf</td><td>Código<br>GPS</td><td>Período de Apuração do Fato Gerador (FG)</td></tr>
+<tr><td>10</td><td>Imposto sobre Produtos Industrializados (IPI)<br>Posição na TIPI Produto<br>84.29 "Bulldozers", "angledozers", niveladores, raspo-transportadores ("scrapers"), pás mecânicas, escavadores, carregadoras e pás carregadoras, compactadores e rolos ou cilindros compressores, autopropulsados;</td><td>1097</td><td></td><td>21 a 31/julho/2007</td></tr>
+</table>

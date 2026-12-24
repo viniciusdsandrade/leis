@@ -39,7 +39,9 @@ RETIRADA DE ÓRGÃOS E TECIDOS
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 71 14 GO 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Thiago Pires Leite, cirurgião geral, CRM 10938-GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 71 14 GO 03
+
+XIII - membro: Thiago Pires Leite, cirurgião geral, CRM 10938-GO.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -27,7 +27,19 @@ O CONSELHO FEDERAL DE ECONOMIA, no uso de suas atribuições legais e regulament
 
 I - Quadro 3: Quadro resumo dos cargos e funções de livre provimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo em Comissão</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendente</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procurador Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procurador Chefe</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor I</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor II</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor III</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor IV</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Subtotal</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Função Gratificada</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>    </tbody>   </table>
+| Cargo em Comissão | Quantidade |
+| --- | --- |
+| Superintendente | 1 |
+| Procurador Geral | 1 |
+| Procurador Chefe | 1 |
+| Coordenador | 2 |
+| Assessor I | 2 |
+| Assessor II | 1 |
+| Assessor III | 2 |
+| Assessor IV | 2 |
+| Subtotal | 13 |
+| Função Gratificada | 7 |
+| Total | 20 |
 
 **Art. 2º** A presente Deliberação entra em vigor na data de sua publicação.
 

@@ -23,7 +23,10 @@ O COMITÊ EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam excluídos do Anexo I da Resolução nº 102, de 17 de dezembro de 2018, da Câmara de Comércio Exterior, os seguintes Ex-tarifários, incluídos pelos respectivos atos legais indicados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Ato Legal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4009.41.00</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>Resolução Camex nº 102, de 2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4009.41.00</p></td>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>Resolução Camex nº 102, de 2018</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Ato Legal |
+| --- | --- | --- |
+| 4009.41.00 | 001 | Resolução Camex nº 102, de 2018 |
+| 4009.41.00 | 002 | Resolução Camex nº 102, de 2018 |
 
 **Art. 2º** Esta resolução entrará em vigor sete dias após a data de sua publicação.
 

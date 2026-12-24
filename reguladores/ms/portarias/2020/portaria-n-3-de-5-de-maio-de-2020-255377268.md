@@ -29,11 +29,16 @@ Considerando o constante dos autos do processo nº 25000.027565/2020-17, resolve
 
 Unimed Santa Maria/RS - Cooperativa de Assistência à Saúde Ltda - ANS nº 31970/8
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Miguel Tonoli</p></td><td><p>932.763.890-53</p></td><td><p>CRM - RS 29656</p></td></tr><tr><td><p>Liese Alves da Silveira</p></td><td><p>958.812.390-91</p></td><td><p>COREN - RS</p><p>105549</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Miguel Tonoli | 932.763.890-53 | CRM - RS 29656 |
+| Liese Alves da Silveira | 958.812.390-91 | COREN - RS<br>105549 |
 
 Unimed de Catanduva - Cooperativa de Trabalho Médico - ANS nº 35.140-7
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Adriana Mancini de Castro Nardi</p></td><td><p>110.972.468-33</p></td><td><p>CRM - SP 56284</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Adriana Mancini de Castro Nardi | 110.972.468-33 | CRM - SP 56284 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

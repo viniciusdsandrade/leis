@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73639/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73639/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73639"
-sha256_texto: "c69910b6d45e23df866e832161398cb950301e3d39f7f95ff52512566c290e06"
+sha256_texto: "64866291ecbfd8287d6e127f975b7db84e9b2d2aa94de2669a2217f34ff58807"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 221, de 19 de abril de 2016
@@ -33,7 +33,10 @@ ENQUADRAMENTO: art. 11, da Lei n~~º~~ 12.780/2013
 
 A
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARGARET  			ANNE LALEUNE</p>  		</td>  		<td>  			<p>062.843.057-45</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MATTHIJS  			PIETER  WIERSMA</p>  		</td>  		<td>  			<p>871.716.940-20</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| MARGARET ANNE LALEUNE | 062.843.057-45 |
+| MATTHIJS PIETER WIERSMA | 871.716.940-20 |
 
 Art. 2~~º~~ - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, indicada acima e 31 de dezembro de 2017.
 

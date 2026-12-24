@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67474/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67474/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67474"
-sha256_texto: "f87d25e76a389a39faf6ae7ddfb2b083062358e299aa1811d3f4cd47d270749e"
+sha256_texto: "8412a5cef2743557f537bd0c51fe535321c4ade72e9fd46fceedc9d6c3ee540c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 231, de 31 de agosto de 2015
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 9.816 (nove mil, oitocentos e dezesseis) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			Comercial    			</p>  		</td>  		<td>  			<p>Características  			do Produto    			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3.300</p>  		</td>  		<td>  			<p>275</p>  		</td>  		<td>  			<p>Jack  			Daniel´s Black LB</p>  		</td>  		<td>  			<p>Uísque  			americano, em caixas de 12 garrafas de 1000  ml,  40% GL  			idade até 8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>900</p>  		</td>  		<td>  			<p>150</p>  		</td>  		<td>  			<p>Jack  			Daniel´s Single Barrel BTB</p>  		</td>  		<td>  			<p>Uísque  			americano, em caixas de 6 garrafas de 750 ml,  40% GL idade  			até 8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5.616</p>  		</td>  		<td>  			<p>936</p>  		</td>  		<td>  			<p>Jack  			Daniel´s Single Barrel   			</p>  		</td>  		<td>  			<p>Uísque  			americano, em caixas de 6 garrafas de 750  ml,  40% GL  			idade até 8 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca Comercial | Características do Produto |
+| --- | --- | --- | --- |
+| 3.300 | 275 | Jack Daniel´s Black LB | Uísque americano, em caixas de 12 garrafas de 1000 ml, 40% GL idade até 8 anos. |
+| 900 | 150 | Jack Daniel´s Single Barrel BTB | Uísque americano, em caixas de 6 garrafas de 750 ml, 40% GL idade até 8 anos. |
+| 5.616 | 936 | Jack Daniel´s Single Barrel | Uísque americano, em caixas de 6 garrafas de 750 ml, 40% GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

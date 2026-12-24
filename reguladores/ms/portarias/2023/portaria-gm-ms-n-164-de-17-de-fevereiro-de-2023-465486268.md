@@ -43,4 +43,9 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>AMAZÔNIA LEGAL</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE INCENTIVO HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>INCENTIVO FINANCEIRO TOTAL ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>160060</p></td>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>SANTANA</p></td>      <td rowspan="1" colspan="1"><p>6935044</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 192</p></td>      <td rowspan="1" colspan="1"><p>204.750,00</p></td>      <td rowspan="1" colspan="1"><p>204.750,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>TOTAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>204.750,00</p></td>      <td rowspan="1" colspan="1"><p>204.750,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>IBGE</td><td>UF</td><td>MUNICÍPIO</td><td>CNES</td><td>DESCRIÇÃO</td><td>GESTÃO</td><td>AMAZÔNIA LEGAL</td><td>CÓDIGO DE INCENTIVO HABILITAÇÃO</td><td>INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL (R$)</td><td>INCENTIVO FINANCEIRO TOTAL ANUAL (R$)</td></tr>
+<tr><td>160060</td><td>AP</td><td>SANTANA</td><td>6935044</td><td>USB</td><td>MUNICIPAL</td><td>SIM</td><td>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 192</td><td>204.750,00</td><td>204.750,00</td></tr>
+<tr><td colspan="8">TOTAL (R$)</td><td>204.750,00</td><td>204.750,00</td></tr>
+</table>

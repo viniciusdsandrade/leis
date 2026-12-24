@@ -33,33 +33,75 @@ NÍVEL A: 24.26
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - denominação: HOSPITAL UNIVERSITÁRIO WALTER CANTIDIO.</p></td></tr><tr><td><p>II - CNPJ: 07.272.636/0002-12</p></td></tr><tr><td><p>III - CNES: 2561492</p></td></tr><tr><td><p>IV - endereço: Rua Capitão Francisco Pedro, nº 1290, Bairro: Rodolfo Teófilo, Fortaleza/CE. CEP: 60430-380.</p></td></tr></table>
+I - denominação: HOSPITAL UNIVERSITÁRIO WALTER CANTIDIO.
+
+II - CNPJ: 07.272.636/0002-12
+
+III - CNES: 2561492
+
+IV - endereço: Rua Capitão Francisco Pedro, nº 1290, Bairro: Rodolfo Teófilo, Fortaleza/CE. CEP: 60430-380.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: FUNDAÇÃO FACULDADE REGIONAL DE MEDICINA DE SÃO JOSE DO RIO PRETO - HOSPITAL DE BASE.</p></td></tr><tr><td><p>II - CNPJ: 60.003.761/0001-29</p></td></tr><tr><td><p>III - CNES: 2077396</p></td></tr><tr><td><p>IV - endereço: Av. Brigadeiro Faria Lima, 5544, Bairro: São Pedro. São José do Rio Preto - SP. CEP: 15090-000.</p></td></tr></table>
+I - denominação: FUNDAÇÃO FACULDADE REGIONAL DE MEDICINA DE SÃO JOSE DO RIO PRETO - HOSPITAL DE BASE.
 
-<table><tr></tr><tr><td><p>I - denominação: HC DA FMUSP HOSPITAL DAS CLINICAS SAO PAULO.</p></td></tr><tr><td><p>II - CNPJ: 56.577.059/0001-00</p></td></tr><tr><td><p>III - CNES: 2078015</p></td></tr><tr><td><p>IV - endereço: Av. Rebouças, nº 381, Bairro: Jardim Paulista, São Paulo/SP. CEP: 05401-000.</p></td></tr></table>
+II - CNPJ: 60.003.761/0001-29
+
+III - CNES: 2077396
+
+IV - endereço: Av. Brigadeiro Faria Lima, 5544, Bairro: São Pedro. São José do Rio Preto - SP. CEP: 15090-000.
+
+I - denominação: HC DA FMUSP HOSPITAL DAS CLINICAS SAO PAULO.
+
+II - CNPJ: 56.577.059/0001-00
+
+III - CNES: 2078015
+
+IV - endereço: Av. Rebouças, nº 381, Bairro: Jardim Paulista, São Paulo/SP. CEP: 05401-000.
 
 NÍVEL B: 24.27
 
 ESPÍRITO SANTO
 
-<table><tr></tr><tr><td><p>I - denominação: HOSPITAL MERIDIONAL</p></td></tr><tr><td><p>II - CNPJ: 00.625.711/0001-51</p></td></tr><tr><td><p>III - CNES: 2494450</p></td></tr><tr><td><p>IV - endereço: Av. Meridional, Nº 200, Bairro: Alto Lage - Cariacica/ES - CEP: 29151-920.</p></td></tr></table>
+I - denominação: HOSPITAL MERIDIONAL
+
+II - CNPJ: 00.625.711/0001-51
+
+III - CNES: 2494450
+
+IV - endereço: Av. Meridional, Nº 200, Bairro: Alto Lage - Cariacica/ES - CEP: 29151-920.
 
 NÍVEL D: 24.29
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - denominação: HOSPITAL MARCIO CUNHA - FUNDACAO SAO FRANCISCO XAVIER.</p></td></tr><tr><td><p>II - CNPJ: 19.878.404/0001-00</p></td></tr><tr><td><p>III - CNES: 2205440</p></td></tr><tr><td><p>IV - endereço: Rua Kiyoshi Tsunawaki, Nº 41, Bairro: Águas - Ipatinga/MG - CEP: 35160-158.</p></td></tr></table>
+I - denominação: HOSPITAL MARCIO CUNHA - FUNDACAO SAO FRANCISCO XAVIER.
+
+II - CNPJ: 19.878.404/0001-00
+
+III - CNES: 2205440
+
+IV - endereço: Rua Kiyoshi Tsunawaki, Nº 41, Bairro: Águas - Ipatinga/MG - CEP: 35160-158.
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - denominação: HOSPITAL POMPÉIA</p></td></tr><tr><td><p>II - CNPJ: 88.633.227/0001-15</p></td></tr><tr><td><p>III - CNES: 2223546</p></td></tr><tr><td><p>IV - endereço: Av. Julio de Castilhos, nº 2163, Bairro: Centro - Caxias do Sul/RS - CEP: 95010-005.</p></td></tr></table>
+I - denominação: HOSPITAL POMPÉIA
+
+II - CNPJ: 88.633.227/0001-15
+
+III - CNES: 2223546
+
+IV - endereço: Av. Julio de Castilhos, nº 2163, Bairro: Centro - Caxias do Sul/RS - CEP: 95010-005.
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - denominação: HOSPITAL REGIONAL DO OESTE</p></td></tr><tr><td><p>II - CNPJ: 02.122.913/0001-06</p></td></tr><tr><td><p>III - CNES: 2537788</p></td></tr><tr><td><p>IV - endereço: Rua Florianópolis, 1448, Bairro: Santa Maria - Chapecó/SC - CEP: 89812-505.</p></td></tr></table>
+I - denominação: HOSPITAL REGIONAL DO OESTE
+
+II - CNPJ: 02.122.913/0001-06
+
+III - CNES: 2537788
+
+IV - endereço: Rua Florianópolis, 1448, Bairro: Santa Maria - Chapecó/SC - CEP: 89812-505.
 
 **Art. 2º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, em conformidade com o art. 228 e § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

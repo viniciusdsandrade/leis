@@ -39,7 +39,9 @@ TRANSPLANTE RENAL: 24.08
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 08 RS 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Mônica Moraes Ferreira, anestesiologista, CRM 20419-RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 08 RS 03
+
+XV - membro: Mônica Moraes Ferreira, anestesiologista, CRM 20419-RS.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada pelo art. 5º da Portaria SAES/MS nº 601, de 20 de maio de 2019, publicada no Diário Oficial da União nº 99, de 24 de maio de 2019, seção 1, páginas 57 a 59, o membro a seguir:
 
@@ -47,7 +49,9 @@ TRANSPLANTE RENAL: 24.08
 
 RIO GRANDE DO NORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 19 RN 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Artur Quintiliano Bezerra da Silva, nefrologista, CRM 5869-RN.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 19 RN 02
+
+VI - membro: Artur Quintiliano Bezerra da Silva, nefrologista, CRM 5869-RN.
 
 **Art. 3º** Ficam excluídos da equipe de transplante constante no art. 1º da Portaria SAS/MS nº 584, de 16 de maio de 2019, publicada no Diário Oficial da União nº 99, de 24 de maio de 2019, Seção I, página 56, os membros a seguir:
 
@@ -55,7 +59,11 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 19 RJ 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Bianca Guaraldi Couto, hepatologista, CRM 52739677;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Lívia Barroso Victor, hepatologista, CRM 52920452.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 19 RJ 02
+
+V - membro: Bianca Guaraldi Couto, hepatologista, CRM 52739677;
+
+VII - membro: Lívia Barroso Victor, hepatologista, CRM 52920452.
 
 Parágrafo Único. A equipe de transplante foi habilitada pelo art. 9º da Portaria SAS/MS nº 560, de 8 de maio de 2019, publicada no Diário Oficial da União nº 89, de 10 de maio de 2019, Seção 1, página 47.
 

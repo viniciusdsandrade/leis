@@ -49,4 +49,9 @@ Secretário Especial do Programa de Parcerias de Investimentos do Ministério da
 
 CRONOGRAMA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Empreendimento</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Estimativa de Publicação do Edital</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Estimativa do Leilão</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SFS201</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre/2022</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>POA11</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre/2022</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VDC04</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre/2022</p></td>      <td rowspan="1" colspan="1"><p>4º trimestre/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TGS02</p></td>      <td rowspan="1" colspan="1"><p>1º trimestre/2023</p></td>      <td rowspan="1" colspan="1"><p>2º trimestre/2023</p></td>     </tr>    </tbody>   </table>
+| **Empreendimento** | **Estimativa de Publicação do Edital** | **Estimativa do Leilão** |
+| --- | --- | --- |
+| SFS201 | 3º trimestre/2022 | 4º trimestre/2022 |
+| POA11 | 3º trimestre/2022 | 4º trimestre/2022 |
+| VDC04 | 3º trimestre/2022 | 4º trimestre/2022 |
+| TGS02 | 1º trimestre/2023 | 2º trimestre/2023 |

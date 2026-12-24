@@ -29,7 +29,8 @@ CONSIDERANDO que a empresa abaixo relacionada recebeu manifestação favorável 
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA: ON - HIGHWAY BRASIL LTDA</p><p>CNPJ: 36.519.422/0001-15 IE: 003.681945.00-95</p><p>END: RODOVIA MG-238, S/N, KM 735</p><p>SETE LAGOAS - MG, CEP: 35.703-138</p></td>     </tr>    </tbody>   </table>
+| 4 | EMPRESA: ON - HIGHWAY BRASIL LTDA<br>CNPJ: 36.519.422/0001-15 IE: 003.681945.00-95<br>END: RODOVIA MG-238, S/N, KM 735<br>SETE LAGOAS - MG, CEP: 35.703-138 |
+| --- | --- |
 
 **Art.2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

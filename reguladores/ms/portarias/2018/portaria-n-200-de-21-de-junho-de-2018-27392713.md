@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.436644/2017-10</p></td><td><p>JOAO PAULO MORAES</p></td><td><p>4200729</p></td><td><p>SC</p></td><td><p>CAMPOS NOVOS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.436644/2017-10 | JOAO PAULO MORAES | 4200729 | SC | CAMPOS NOVOS |

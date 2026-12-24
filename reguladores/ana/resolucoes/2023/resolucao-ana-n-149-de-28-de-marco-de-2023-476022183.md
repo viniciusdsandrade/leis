@@ -23,7 +23,39 @@ A Diretoria Colegiada da Agência Nacional de Águas e Saneamento Básico - ANA,
 
 Art 1º Estabelecer a supervisão técnica de áreas pelos Diretores, nos termos a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DAS ÁREAS DE SUPERVISÃO TÉCNICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I. Gestão de Recursos Hídricos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendência de Apoio ao SINGREH e às Agências Infranacionais de Saneamento (SAS)</p><p>Superintendência de Planos, Programas e Projetos (SPP)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II. Dados Hidrológicos e Estudos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendência de Tecnologia da Informação (STI)</p><p>Superintendência de Gestão da Rede Hidrometeorológica (SGH)</p><p>Superintendência de Estudos Hídricos e Socioeconômicos (SHE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III. Regulação de Usos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendência de Fiscalização (SFI)</p><p>Superintendência de Operações e Eventos Críticos (SOE)</p><p>Superintendência de Regulação de Usos de Recursos Hídricos (SRE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV. Saneamento e Serviços Hídricos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendência de Regulação de Saneamento Básico (SSB)</p><p>Superintendência de Regulação de Serviços Hídricos e de Segurança de Barragens (SRB)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V. Administração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendência de Administração, Finanças e Gestão de Pessoas (SAF)</p></td>     </tr>    </tbody>   </table>
+NOME DAS ÁREAS DE SUPERVISÃO TÉCNICA
+
+I. Gestão de Recursos Hídricos
+
+Superintendência de Apoio ao SINGREH e às Agências Infranacionais de Saneamento (SAS)
+
+Superintendência de Planos, Programas e Projetos (SPP)
+
+II. Dados Hidrológicos e Estudos
+
+Superintendência de Tecnologia da Informação (STI)
+
+Superintendência de Gestão da Rede Hidrometeorológica (SGH)
+
+Superintendência de Estudos Hídricos e Socioeconômicos (SHE)
+
+III. Regulação de Usos
+
+Superintendência de Fiscalização (SFI)
+
+Superintendência de Operações e Eventos Críticos (SOE)
+
+Superintendência de Regulação de Usos de Recursos Hídricos (SRE)
+
+IV. Saneamento e Serviços Hídricos
+
+Superintendência de Regulação de Saneamento Básico (SSB)
+
+Superintendência de Regulação de Serviços Hídricos e de Segurança de Barragens (SRB)
+
+V. Administração
+
+Superintendência de Administração, Finanças e Gestão de Pessoas (SAF)
 
 **Art. 2º** A supervisão técnica de áreas possui a finalidade de orientar a atuação das Unidades Administrativas e facilitar o processo decisório da ANA.
 

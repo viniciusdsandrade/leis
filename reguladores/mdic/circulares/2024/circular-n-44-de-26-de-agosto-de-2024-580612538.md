@@ -21,6 +21,10 @@ A SECRETÁRIA DE COMÉRCIO EXTERIOR, DO MINISTÉRIO DESENVOLVIMENTO, INDÚSTRIA,
 
 Tornar públicos os novos prazos que servirão de parâmetro para o restante da referida redeterminação, iniciada por intermédio da Circular SECEX nº 16, de 29 de abril de 2024, publicada no Diário Oficial da União - D.O.U. de 30 de abril de 2024, alterando o cronograma divulgado por intermédio da Circular SECEX nº 24, de 7 de junho de 2024, publicada no Diário Oficial da União - D.O.U. de 10 de junho de 2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="1"><p>Datas previstas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Encerramento da fase probatória da redeterminação</p></td>      <td rowspan="1" colspan="1"><p>17 de setembro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fim da fase de manifestações e encerramento da instrução processual</p></td>      <td rowspan="1" colspan="1"><p>23 de setembro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expedição, pelo DECOM, do parecer de redeterminação final</p></td>      <td rowspan="1" colspan="1"><p>7 de outubro de 2024</p></td>     </tr>    </tbody>   </table>
+| Prazos | Datas previstas |
+| --- | --- |
+| Encerramento da fase probatória da redeterminação | 17 de setembro de 2024 |
+| Fim da fase de manifestações e encerramento da instrução processual | 23 de setembro de 2024 |
+| Expedição, pelo DECOM, do parecer de redeterminação final | 7 de outubro de 2024 |
 
 TATIANA PRAZERES

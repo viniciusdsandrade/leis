@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55907/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55907/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55907"
-sha256_texto: "15c519c96daad61e54f867b9cebf55e06333154e5a16d7f8beb217016ae3c509"
+sha256_texto: "8f9183e9d00aad94ca6c762120b76fbe58cb3dd026bed968076fb011b9d97f3e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 261, de 5 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 18.480 (dezoito mil, quatrocentos e oitenta) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9822-13, Tipo vinho, cor amarelo, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  			<col>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>MARCA</p>  					<p>COMERCIAL</p>  				</td>  				<td>  					<p>QUANTIDADE</p>  					<p>CAIXAS</p>  				</td>  				<td>  					<p>QUANTIDADE</p>  					<p>UNIDADES</p>  				</td>  				<td>  					<p>CARACTERÍSTICA</p>  					<p>DO  					PRODUTO</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>HORNERO</p>  				</td>  				<td>  					<p>3.080</p>  				</td>  				<td>  					<p>18.480</p>  				</td>  				<td>  					<p>Vinho  					tinto meio seco, uruguaio, composto de uva Cabernet Sauvignon,  					safra 2013, com graduação alcoólica 12º  					GL, em caixas com 06 garrafas de 750 ml cada.Vinho tinto meio  					seco, uruguaio, composto de uva Cabernet Sauvignon, safra 2013,  					com graduação alcoólica 12º GL, em  					caixas com 06 garrafas de 750 ml cada.   					</p>  				</td>  			</tr>  		</table>
+| MARCA<br>COMERCIAL | QUANTIDADE<br>CAIXAS | QUANTIDADE<br>UNIDADES | CARACTERÍSTICA<br>DO PRODUTO |
+| --- | --- | --- | --- |
+| HORNERO | 3.080 | 18.480 | Vinho tinto meio seco, uruguaio, composto de uva Cabernet Sauvignon, safra 2013, com graduação alcoólica 12º GL, em caixas com 06 garrafas de 750 ml cada.Vinho tinto meio seco, uruguaio, composto de uva Cabernet Sauvignon, safra 2013, com graduação alcoólica 12º GL, em caixas com 06 garrafas de 750 ml cada. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

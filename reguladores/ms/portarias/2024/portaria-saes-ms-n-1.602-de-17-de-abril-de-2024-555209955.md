@@ -41,7 +41,15 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 03 20 PB 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Metropolitano Dom José Maria Pires/Fundação Paraibana De Gestão Em Saúde PB Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 38.111.778/0001-40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 9467718</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Roberto Santos Correia, s/n, Bairro: Varzea Nova, Santa Rita/ PB, CEP: 58.303-000</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 03 20 PB 02
+
+I - denominação: Hospital Metropolitano Dom José Maria Pires/Fundação Paraibana De Gestão Em Saúde PB Saúde
+
+II - CNPJ: 38.111.778/0001-40
+
+III - CNES: 9467718
+
+IV - endereço: Rua Roberto Santos Correia, s/n, Bairro: Varzea Nova, Santa Rita/ PB, CEP: 58.303-000
 
 **Art. 2°** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano ao estabelecimento de saúde a seguir identificados:
 
@@ -49,7 +57,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 10 SC 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Clínica de Olhos São José/FC Clínica de Olhos LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 05.699.158/0002-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3251411</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Caetano Lummertz, nº 456, Bairro: Centro, Araranguá/SC, CEP: 88.900-900</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 10 SC 02
+
+I - denominação: Clínica de Olhos São José/FC Clínica de Olhos LTDA
+
+II - CNPJ: 05.699.158/0002-04
+
+III - CNES: 3251411
+
+IV - endereço: Rua Caetano Lummertz, nº 456, Bairro: Centro, Araranguá/SC, CEP: 88.900-900
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de rim ao estabelecimento de saúde a seguir identificado:
 
@@ -59,7 +75,15 @@ TRANSPLANTE RIM: 24.08
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 99 GO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Santa Casa de Misericórdia de Goiânia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 01.619.790/0001-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2338351</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Campinas, nº 1.135, Bairro: Americano do Brasil, Goiânia/GO, CEP: 74.470-010</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 99 GO 01
+
+I - denominação: Santa Casa de Misericórdia de Goiânia
+
+II - CNPJ: 01.619.790/0001-50
+
+III - CNES: 2338351
+
+IV - endereço: Rua Campinas, nº 1.135, Bairro: Americano do Brasil, Goiânia/GO, CEP: 74.470-010
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico e alogênico aparentado ao estabelecimento de saúde a seguir identificado:
 
@@ -71,7 +95,15 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 12 PE 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospitais Associados de Pernambuco LTDA - Hospital Santa Joana Recife</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 10.839.561/0001-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2517132</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Joaquim Nabuco, nº 200, Bairro: Graças, Recife/PE, CEP: 52.011-005</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 12 PE 10
+
+I - denominação: Hospitais Associados de Pernambuco LTDA - Hospital Santa Joana Recife
+
+II - CNPJ: 10.839.561/0001-32
+
+III - CNES: 2517132
+
+IV - endereço: Rua Joaquim Nabuco, nº 200, Bairro: Graças, Recife/PE, CEP: 52.011-005
 
 **Art. 5°** Fica concedida renovação de autorização para realizar retirada e transplante de coração a equipes de saúde a seguir identificada:
 
@@ -81,7 +113,33 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 20 PB 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Antônio Cavalcanti Pedrosa Sobrinho, cirurgião cardiovascular, CRM 5084-PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Thiago Cavalcanti Vila Nova de Araújo, cirurgião cardiovascular, CRM 7254-PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Otavio Penna Braga, cirurgião cardiovascular, CRM 9706-PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Maurilio Onofre Deininger, cirurgião cardiovascular, CRM 3854-PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Orlando Gomes de Oliveira, cirurgião cardiovascular, CRM 2340-PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Daniel Marcelo Silva Magalhâes, cirurgião cardiovascular, CRM 5663-PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Tauanny Stephane Frazão e Silva, cardiologista, CRM 8909-PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Roberta Tavares Barreto Teixeira, cardiologista, CRM 6461-PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Artur Salgado de Azevedo, anestesiologista, CRM: 13027-PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Gustavo de Albuquerque Cavalcanti Mendes, anestesiologista, CRM: 7273-PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Regis Costa Bomfim, anestesiologista, CRM 5880-PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Salvatore Lucena Parisi, anestesiologista, CRM 11719-PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Rafael Lucas Costa de Carvalho,cirurgião geral, CRM 8678-PB.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 20 PB 02
+
+I - responsável técnico: Antônio Cavalcanti Pedrosa Sobrinho, cirurgião cardiovascular, CRM 5084-PB;
+
+II - membro: Thiago Cavalcanti Vila Nova de Araújo, cirurgião cardiovascular, CRM 7254-PB;
+
+III - membro: Otavio Penna Braga, cirurgião cardiovascular, CRM 9706-PB;
+
+IV - membro: Maurilio Onofre Deininger, cirurgião cardiovascular, CRM 3854-PB;
+
+V - membro: Orlando Gomes de Oliveira, cirurgião cardiovascular, CRM 2340-PB;
+
+VI - membro: Daniel Marcelo Silva Magalhâes, cirurgião cardiovascular, CRM 5663-PB;
+
+VII - membro: Tauanny Stephane Frazão e Silva, cardiologista, CRM 8909-PB;
+
+VIII - membro: Roberta Tavares Barreto Teixeira, cardiologista, CRM 6461-PB;
+
+IX - membro: Artur Salgado de Azevedo, anestesiologista, CRM: 13027-PB;
+
+X - membro: Gustavo de Albuquerque Cavalcanti Mendes, anestesiologista, CRM: 7273-PB;
+
+XI - membro: Regis Costa Bomfim, anestesiologista, CRM 5880-PB;
+
+XII - membro: Salvatore Lucena Parisi, anestesiologista, CRM 11719-PB;
+
+XIII - membro: Rafael Lucas Costa de Carvalho,cirurgião geral, CRM 8678-PB.
 
 **Art. 6°** Fica concedida renovação de autorização para realizar retirada e transplante de rim a equipe de saúde a seguir identificada:
 
@@ -91,7 +149,21 @@ TRANSPLANTE DE RIM: 24.08
 
 GOIÂNIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 10 GO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: José Dias Neto, urologista, CRM 2620-GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Leandro Carvalho Vitorino, cirurgião geral e urologista, CRM 11838 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Octávio Antonio Dias Neto, cirurgião geral e urologista, CRM 19225 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Wagner Galvão Kono, cirurgião geral e urologista, CRM 17088 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Gabriel Amorim de Brito, cirurgião geral e urologista, CRM 22927 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Rhafael Vinícius Gonçalves Gomes Sousa, cirurgião geral e urologista, CRM 22681 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Caio Augusto Santana Lopes, cirurgião geral e urologista, CRM 27476-GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 10 GO 01
+
+I - responsável técnico: José Dias Neto, urologista, CRM 2620-GO;
+
+II - membro: Leandro Carvalho Vitorino, cirurgião geral e urologista, CRM 11838 - GO;
+
+III - membro: Octávio Antonio Dias Neto, cirurgião geral e urologista, CRM 19225 - GO;
+
+IV - membro: Wagner Galvão Kono, cirurgião geral e urologista, CRM 17088 - GO;
+
+V - membro: Gabriel Amorim de Brito, cirurgião geral e urologista, CRM 22927 - GO;
+
+VI - membro: Rhafael Vinícius Gonçalves Gomes Sousa, cirurgião geral e urologista, CRM 22681 - GO;
+
+VII - membro: Caio Augusto Santana Lopes, cirurgião geral e urologista, CRM 27476-GO.
 
 **Art. 7** ° Fica concedida renovação de autorização para realizar transplante de tecido ocular humano a equipe de saúde a seguir identificada:
 
@@ -99,7 +171,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 10 SC 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Carlos Alberto Simões Tremoço Filho, oftalmologista, CRM 10178</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 10 SC 04
+
+I - responsável técnico: Carlos Alberto Simões Tremoço Filho, oftalmologista, CRM 10178
 
 **Art. 8°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado a equipe de saúde a seguir identificada:
 
@@ -113,7 +187,11 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 12 PE 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Erika Oliveira de Miranda Coelho, hematologista e hemoterapeuta, CRM 9500 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Rosa Arcuri Vasconcelos, hematologista e hemoterapeuta, CRM 5059 -PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 12 PE 06
+
+I - responsável técnico: Erika Oliveira de Miranda Coelho, hematologista e hemoterapeuta, CRM 9500 - PE;
+
+II - membro: Rosa Arcuri Vasconcelos, hematologista e hemoterapeuta, CRM 5059 -PE.
 
 **Art. 9°** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

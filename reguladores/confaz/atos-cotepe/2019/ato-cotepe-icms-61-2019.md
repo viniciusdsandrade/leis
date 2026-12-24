@@ -111,39 +111,70 @@ Nota (3): informar o termo inicial de produção de efeitos da versão do arquiv
 
 APÊNDICE I - OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS E DEMAIS REMETENTES DE OUTRAS UNIDADES DA FEDERAÇÃO
 
-<table><tbody><tr><td colspan="2"> <p>Gasolina Automotiva e Álcool Anidro</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium e Álcool Anidro</p> </td> <td colspan="4"> <p>Álcool Hidratado</p> </td> <td colspan="2"> <p>Óleo Combustível</p> </td> <td colspan="2"> <p>Gás Natural Veicular</p> </td> </tr><tr><td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Interestaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Interestaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td colspan="3"> <p>Interestaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Interestaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Interestaduais</p> </td> </tr><tr><td> <p>7%</p> </td> <td> <p>12%</p> </td> <td> <p>Importação 4%</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Gasolina Automotiva e Álcool Anidro</td><td colspan="2">Gasolina Automotiva Premium e Álcool Anidro</td><td colspan="4">Álcool Hidratado</td><td colspan="2">Óleo Combustível</td><td colspan="2">Gás Natural Veicular</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td><td rowspan="2">Internas</td><td colspan="3">Interestaduais</td><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td></tr>
+<tr><td>7%</td><td>12%</td><td>Importação 4%</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Nova redação do apêndice II dada pelo Ato Cotepe/ICMS 37/21, efeitos a partir de 01.08.21
 
 APÊNDICE II - OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS
 
-<table><tbody><tr><td rowspan="3"> <p>UF</p> </td> <td colspan="2"> <p>Gasolina Automotiva Comum</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium</p> </td> <td colspan="2"> <p>Óleo Diesel</p> </td> <td colspan="2"> <p>Óleo Diesel S10</p> </td> <td colspan="2"> <p>GLP (P13)</p> </td> <td colspan="2"> <p>GLP</p> </td> <td colspan="2"> <p>Óleo Combustível</p> </td> <td colspan="2"> <p>Gás Natural Veicular</p> </td> <td colspan="4"> <p>Álcool Hidratado</p> </td> </tr><tr><td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Interestaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Interestaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Interestaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Interestaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Interestaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td colspan="3"> <p>Interestaduais</p> </td> </tr><tr><td> <p>7,00%</p> </td> <td> <p>12%</p> </td> <td> <p>Originado de Importação 4%</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="2">Gasolina Automotiva Comum</td><td colspan="2">Gasolina Automotiva Premium</td><td colspan="2">Óleo Diesel</td><td colspan="2">Óleo Diesel S10</td><td colspan="2">GLP (P13)</td><td colspan="2">GLP</td><td colspan="2">Óleo Combustível</td><td colspan="2">Gás Natural Veicular</td><td colspan="4">Álcool Hidratado</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-estaduais</td><td rowspan="2">Internas</td><td colspan="3">Interestaduais</td></tr>
+<tr><td>7,00%</td><td>12%</td><td>Originado de Importação 4%</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Redação original do Apêndice II, efeitos de 16.02.20 até 31.07.21
 
 **APÊNDICE II - OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS**
 
-<table><tbody><tr><td colspan="2"> <p>Gasolina Automotiva Comum</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium</p> </td> <td colspan="2"> <p>Óleo Diesel</p> </td> <td colspan="2"> <p>Óleo Diesel S10</p> </td> <td colspan="2"> <p>GLP (P13)</p> </td> <td colspan="2"> <p>GLP</p> </td> <td colspan="2"> <p>Óleo Combustível</p> </td> <td colspan="2"> <p>Gás Natural Veicular</p> </td> </tr><tr><td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Gasolina Automotiva Comum</td><td colspan="2">Gasolina Automotiva Premium</td><td colspan="2">Óleo Diesel</td><td colspan="2">Óleo Diesel S10</td><td colspan="2">GLP (P13)</td><td colspan="2">GLP</td><td colspan="2">Óleo Combustível</td><td colspan="2">Gás Natural Veicular</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 APÊNDICE III - OPERAÇÕES REALIZADAS POR IMPORTADORES DE COMBUSTÍVEIS
 
-<table><tbody><tr><td colspan="2"> <p>Gasolina Automotiva Comum</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium</p> </td> <td colspan="2"> <p>Óleo Diesel</p> </td> <td colspan="2"> <p>Óleo Diesel S10</p> </td> <td colspan="2"> <p>GLP (P13)</p> </td> <td colspan="2"> <p>GLP</p> </td> <td colspan="2"> <p>QAV</p> </td> <td colspan="2"> <p>Álcool Hidratado</p> </td> </tr><tr><td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Gasolina Automotiva Comum</td><td colspan="2">Gasolina Automotiva Premium</td><td colspan="2">Óleo Diesel</td><td colspan="2">Óleo Diesel S10</td><td colspan="2">GLP (P13)</td><td colspan="2">GLP</td><td colspan="2">QAV</td><td colspan="2">Álcool Hidratado</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 APÊNDICE IV - OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS E DEMAIS REMETENTES DE OUTRAS UNIDADES DA FEDERAÇÃO SEM COMPUTAR NO PREÇO O VALOR DA CIDE
 
-<table><tbody><tr><td colspan="2"> <p>Gasolina Automotiva Comum e Álcool Anidro</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium e Álcool Anidro</p> </td> <td colspan="2"> <p>Óleo Combustível</p> </td> </tr><tr><td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Gasolina Automotiva Comum e Álcool Anidro</td><td colspan="2">Gasolina Automotiva Premium e Álcool Anidro</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Nova redação do Apêndice V dada pelo Ato Cotepe/ICMS 37/21, efeitos a partir de 01.08.21
 
 APÊNDICE V - OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS SEM COMPUTAR NO PREÇO O VALOR DA CIDE
 
-<table><tbody><tr><td rowspan="3"> <p>UF</p> </td> <td colspan="2"> <p>Gasolina Automotiva Comum</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium</p> </td> <td colspan="2"> <p>Óleo Diesel</p> </td> <td colspan="2"> <p>Óleo Diesel S10</p> </td> <td colspan="2"> <p>GLP (P13)</p> </td> <td colspan="2"> <p>GLP</p> </td> <td colspan="2"> <p>Óleo Combustível</p> </td> <td colspan="4"> <p>Álcool Hidratado</p> </td> </tr><tr><td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-</p> <p>estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-</p> <p>estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-</p> <p>Estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-</p> <p>estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-</p> <p>estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-</p> <p>estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-</p> <p>estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td colspan="3"> <p>Interestaduais</p> </td> </tr><tr><td> <p>7,00%</p> </td> <td> <p>12%</p> </td> <td> <p>Originado de Importação 4%</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="2">Gasolina Automotiva Comum</td><td colspan="2">Gasolina Automotiva Premium</td><td colspan="2">Óleo Diesel</td><td colspan="2">Óleo Diesel S10</td><td colspan="2">GLP (P13)</td><td colspan="2">GLP</td><td colspan="2">Óleo Combustível</td><td colspan="4">Álcool Hidratado</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Inter-<br>estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-<br>estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-<br>Estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-<br>estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-<br>estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-<br>estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-<br>estaduais</td><td rowspan="2">Internas</td><td colspan="3">Interestaduais</td></tr>
+<tr><td>7,00%</td><td>12%</td><td>Originado de Importação 4%</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Redação original do Apêndice V, efeitos de 16.02.20 até 31.07.21
 
 **APÊNDICE V - OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS SEM COMPUTAR NO PREÇO O VALOR DA CIDE**
 
-<table><tbody><tr><td colspan="2"> <p>Gasolina Automotiva Comum</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium</p> </td> <td colspan="2"> <p>Óleo Diesel</p> </td> <td colspan="2"> <p>Óleo Diesel S10</p> </td> <td colspan="2"> <p>GLP (P13)</p> </td> <td colspan="2"> <p>GLP</p> </td> <td colspan="2"> <p>Óleo Combustível</p> </td> </tr><tr><td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Gasolina Automotiva Comum</td><td colspan="2">Gasolina Automotiva Premium</td><td colspan="2">Óleo Diesel</td><td colspan="2">Óleo Diesel S10</td><td colspan="2">GLP (P13)</td><td colspan="2">GLP</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Nova redação do título do Apêndice VI dada pelo Ato Cotepe/ICMS 37/21, efeitos a partir de 01.08.21
 
@@ -153,19 +184,32 @@ Redação original do título do Apêndice VI, efeitos de 16.02.20 a 31.07.21
 
 **APÊNDICE VI** - **OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS E DEMAIS REMETENTES DE OUTRAS UNIDADES DA FEDERAÇÃO SEM COMPUTAR NO PREÇO O VALOR DA CONTRIBUIÇÃO PARA O PIS/PASEP E DA CONFINS**
 
-<table><tbody><tr><td colspan="2"> <p>Gasolina Automotiva Comum e Álcool Anidro</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium e Álcool Anidro</p> </td> <td colspan="2"> <p>Óleo Combustível</p> </td> </tr><tr><td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Gasolina Automotiva Comum e Álcool Anidro</td><td colspan="2">Gasolina Automotiva Premium e Álcool Anidro</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Nova redação do apêndice VII dada pelo Ato Cotepe/ICMS 37/21, efeitos a partir de 01.08.21
 
 **APÊNDICE VII - OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS SEM CUPUTAR NO PREÇO O VALOR DA CONTRIBUIÇÃO PARA O PIS/PASEP E DA COFINS**
 
-<table><tbody><tr><td rowspan="3"> <p>UF</p> </td> <td colspan="2"> <p>Gasolina Automotiva Comum</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium</p> </td> <td colspan="2"> <p>Óleo Diesel</p> </td> <td colspan="2"> <p>Óleo Diesel S10</p> </td> <td colspan="2"> <p>GLP (P13)</p> </td> <td colspan="2"> <p>GLP</p> </td> <td colspan="2"> <p>Óleo Combustível</p> </td> <td colspan="4"> <p>Álcool Hidratado</p> </td> </tr><tr><td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td colspan="3"> <p>Interestaduais</p> </td> </tr><tr><td> <p>7,00%</p> </td> <td> <p>12%</p> </td> <td> <p>Originado de Importação 4%</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="2">Gasolina Automotiva Comum</td><td colspan="2">Gasolina Automotiva Premium</td><td colspan="2">Óleo Diesel</td><td colspan="2">Óleo Diesel S10</td><td colspan="2">GLP (P13)</td><td colspan="2">GLP</td><td colspan="2">Óleo Combustível</td><td colspan="4">Álcool Hidratado</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Inter-estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-estaduais</td><td rowspan="2">Internas</td><td colspan="3">Interestaduais</td></tr>
+<tr><td>7,00%</td><td>12%</td><td>Originado de Importação 4%</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Redação original do Apêndice VII, efeitos de 16.02.20 até 31.07.21
 
 **APÊNDICE VII - OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS SEM CUPUTAR NO PREÇO O VALOR DA CONTRIBUIÇÃO PARA O PIS/PASEP E DA CONFINS**
 
-<table><tbody><tr><td colspan="2"> <p>Gasolina Automotiva Comum</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium</p> </td> <td colspan="2"> <p>Óleo Diesel</p> </td> <td colspan="2"> <p>Óleo Diesel S10</p> </td> <td colspan="2"> <p>GLP (P13)</p> </td> <td colspan="2"> <p>GLP</p> </td> <td colspan="2"> <p>Óleo Combustível</p> </td> </tr><tr><td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Gasolina Automotiva Comum</td><td colspan="2">Gasolina Automotiva Premium</td><td colspan="2">Óleo Diesel</td><td colspan="2">Óleo Diesel S10</td><td colspan="2">GLP (P13)</td><td colspan="2">GLP</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Nova redação do título do Apêndice VIII dada pelo Ato Cotepe/ICMS 37/21, efeitos a partir de 01.08.21
 
@@ -175,23 +219,40 @@ Redação original do título do Apêndice VIII, efeitos de 16.02.20 a 31.07.21
 
 **APÊNDICE VIII - OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS E DEMAIS REMETENTES DE OUTRAS UNIDADES DA FEDERAÇÃO SEM COMPUTAR NO PREÇO O VALOR DA CONTRIBUIÇÃO PARA O PIS/PASEP, DA CONFINS E DA CIDE**
 
-<table><tbody><tr><td colspan="2"> <p>Gasolina Automotiva Comum e Álcool Anidro</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium e Álcool Anidro</p> </td> <td colspan="2"> <p>Óleo Combustível</p> </td> </tr><tr><td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Gasolina Automotiva Comum e Álcool Anidro</td><td colspan="2">Gasolina Automotiva Premium e Álcool Anidro</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Nova redação do apêndice IX dada pelo Ato Cotepe/ICMS 37/21, efeitos a partir de 01.08.21
 
 APÊNDICE IX - OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS SEM COMPUTAR NO PREÇO O VALOR DA CONTRIBUIÇÃO PARA O PIS/PASEP, DA COFINS E DA CIDE
 
-<table><tbody><tr><td rowspan="3"> <p>UF</p> </td> <td colspan="2"> <p>Gasolina Automotiva Comum</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium</p> </td> <td colspan="2"> <p>Óleo Diesel</p> </td> <td colspan="2"> <p>Óleo Diesel S10</p> </td> <td colspan="2"> <p>GLP (P13)</p> </td> <td colspan="2"> <p>GLP</p> </td> <td colspan="2"> <p>Óleo Combustível</p> </td> <td colspan="4"> <p>Álcool Hidratado</p> </td> </tr><tr><td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-</p> <p>estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-</p> <p>estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-</p> <p>Estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-</p> <p>estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-</p> <p>estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-</p> <p>estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Inter-</p> <p>estaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td colspan="3"> <p>Interestaduais</p> </td> </tr><tr><td> <p>7,00%</p> </td> <td> <p>12%</p> </td> <td> <p>Originado de Importação 4%</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="2">Gasolina Automotiva Comum</td><td colspan="2">Gasolina Automotiva Premium</td><td colspan="2">Óleo Diesel</td><td colspan="2">Óleo Diesel S10</td><td colspan="2">GLP (P13)</td><td colspan="2">GLP</td><td colspan="2">Óleo Combustível</td><td colspan="4">Álcool Hidratado</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Inter-<br>estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-<br>estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-<br>Estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-<br>estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-<br>estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-<br>estaduais</td><td rowspan="2">Internas</td><td rowspan="2">Inter-<br>estaduais</td><td rowspan="2">Internas</td><td colspan="3">Interestaduais</td></tr>
+<tr><td>7,00%</td><td>12%</td><td>Originado de Importação 4%</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Redação original do Apêndice IX, efeitos de 16.02.20 até 31.07.21
 
 **APÊNDICE IX - OPERAÇÕES REALIZADAS POR PRODUTOR NACIONAL DE COMBUSTÍVEIS SEM COMPUTAR NO PREÇO O VALOR DA CONTRIBUIÇÃO PARA O PIS/PASEP, DA CONFINS E DA CIDE**
 
-<table><tbody><tr><td colspan="2"> <p>Gasolina Automotiva Comum</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium</p> </td> <td colspan="2"> <p>Óleo Diesel</p> </td> <td colspan="2"> <p>Óleo Diesel S10</p> </td> <td colspan="2"> <p>GLP (P13)</p> </td> <td colspan="2"> <p>GLP</p> </td> <td colspan="2"> <p>Óleo Combustível</p> </td> </tr><tr><td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Gasolina Automotiva Comum</td><td colspan="2">Gasolina Automotiva Premium</td><td colspan="2">Óleo Diesel</td><td colspan="2">Óleo Diesel S10</td><td colspan="2">GLP (P13)</td><td colspan="2">GLP</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 APÊNDICE X - OPERAÇÕES REALIZADAS POR IMPORTADORES DE COMBUSTÍVEIS SEM O PAGAMENTO DO VALOR DA CIDE
 
-<table><tbody><tr><td colspan="2"> <p>Gasolina Automotiva Comum</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium</p> </td> <td colspan="2"> <p>Óleo Diesel</p> </td> <td colspan="2"> <p>Óleo Diesel S10</p> </td> <td colspan="2"> <p>GLP (P13)</p> </td> <td colspan="2"> <p>GLP</p> </td> <td colspan="2"> <p>QAV</p> </td> <td colspan="2"> <p>Álcool Hidratado</p> </td> </tr><tr><td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Gasolina Automotiva Comum</td><td colspan="2">Gasolina Automotiva Premium</td><td colspan="2">Óleo Diesel</td><td colspan="2">Óleo Diesel S10</td><td colspan="2">GLP (P13)</td><td colspan="2">GLP</td><td colspan="2">QAV</td><td colspan="2">Álcool Hidratado</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Nova redação do título do Apêndice XI dada pelo Ato Cotepe/ICMS 37/21, efeitos a partir de 01.08.21
 
@@ -201,7 +262,11 @@ Redação original do título do Apêndice XI, efeitos de 16.02.20 a 31.07.21
 
 **APÊNDICE XI - OPERAÇÕES REALIZADAS POR IMPORTADORES DE COMBUSTÍVEIS SEM O PAGAMENTO DA CONTRIBUIÇÃO PARA PIS/PASEP E DA CONFINS**
 
-<table><tbody><tr><td colspan="2"> <p>Gasolina Automotiva Comum</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium</p> </td> <td colspan="2"> <p>Óleo Diesel</p> </td> <td colspan="2"> <p>Óleo Diesel S10</p> </td> <td colspan="2"> <p>GLP (P13)</p> </td> <td colspan="2"> <p>GLP</p> </td> <td colspan="2"> <p>QAV</p> </td> <td colspan="2"> <p>Álcool Hidratado</p> </td> </tr><tr><td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Gasolina Automotiva Comum</td><td colspan="2">Gasolina Automotiva Premium</td><td colspan="2">Óleo Diesel</td><td colspan="2">Óleo Diesel S10</td><td colspan="2">GLP (P13)</td><td colspan="2">GLP</td><td colspan="2">QAV</td><td colspan="2">Álcool Hidratado</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Nova redação do título do Apêndice XII dada pelo Ato Cotepe/ICMS 37/21, efeitos a partir de 01.08.21
 
@@ -211,7 +276,11 @@ Redação original do título do Apêndice XII, efeitos de 16.02.20 a 31.07.21
 
 **APÊNDICE XII - OPERAÇÕES REALIZADAS POR IMPORTADORES DE COMBUSTÍVEIS SEM O PAGAMENTO DA CONTRIBUIÇÃO PARA PIS/PASEP, DA CONFINS E DA CIDE**
 
-<table><tbody><tr><td colspan="2"> <p>Gasolina Automotiva Comum</p> </td> <td colspan="2"> <p>Gasolina Automotiva Premium</p> </td> <td colspan="2"> <p>Óleo Diesel</p> </td> <td colspan="2"> <p>Óleo Diesel S10</p> </td> <td colspan="2"> <p>GLP (P13)</p> </td> <td colspan="2"> <p>GLP</p> </td> <td colspan="2"> <p>QAV</p> </td> <td colspan="2"> <p>Álcool Hidratado</p> </td> </tr><tr><td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> <td> <p>Internas</p> </td> <td> <p>Interestaduais</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Gasolina Automotiva Comum</td><td colspan="2">Gasolina Automotiva Premium</td><td colspan="2">Óleo Diesel</td><td colspan="2">Óleo Diesel S10</td><td colspan="2">GLP (P13)</td><td colspan="2">GLP</td><td colspan="2">QAV</td><td colspan="2">Álcool Hidratado</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Nova redação do título do Apêndice XIII dada pelo Ato Cotepe/ICMS 37/21, efeitos a partir de 01.08.21
 
@@ -221,8 +290,18 @@ Redação original do título do Apêndice XIII, efeitos de 16.02.20 a 31.07.21
 
 **APÊNDICE XIII - OPERAÇÕES REALIZADAS PELAS DISTRIBUIDORAS E DEMAIS REMETENTES DE OUTRAS UNIDADES DA FEDERAÇÃO SEM O PAGAMENTO DA CONTRIBUIÇÃO PARA PIS/PASEP E DA CONFINS**
 
-<table><tbody><tr><td colspan="4"> <p>Álcool Hidratado</p> </td> </tr><tr><td rowspan="2"> <p>Internas</p> </td> <td colspan="3"> <p>Interestaduais</p> </td> </tr><tr><td> <p>7%</p> </td> <td> <p>12%</p> </td> <td> <p>Importação 4%</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="4">Álcool Hidratado</td></tr>
+<tr><td rowspan="2">Internas</td><td colspan="3">Interestaduais</td></tr>
+<tr><td>7%</td><td>12%</td><td>Importação 4%</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
 APÊNDICE XIV - OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS DE COMBUSTÍVEIS, PRODUTOR NACIONAL DE LUBRIFICANTES, IMPORTADOR DE LUBRIFICANTES E DEMAIS REMETENTES DE OUTRAS UNIDADES DA FEDERAÇÃO
 
-<table><tbody><tr><td colspan="2"> <p>Lubrificantes Derivados de Petróleo</p> </td> <td colspan="4"> <p>Lubrificantes Não Derivados de Petróleo</p> </td> </tr><tr><td rowspan="2"> <p>Internas</p> </td> <td rowspan="2"> <p>Interestaduais</p> </td> <td rowspan="2"> <p>Internas</p> </td> <td colspan="3"> <p>Interestaduais</p> </td> </tr><tr><td> <p>7%</p> </td> <td> <p>12%</p> </td> <td> <p>Importação 4%</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Lubrificantes Derivados de Petróleo</td><td colspan="4">Lubrificantes Não Derivados de Petróleo</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td><td rowspan="2">Internas</td><td colspan="3">Interestaduais</td></tr>
+<tr><td>7%</td><td>12%</td><td>Importação 4%</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

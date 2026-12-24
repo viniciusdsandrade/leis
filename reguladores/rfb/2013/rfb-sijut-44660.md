@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44660/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44660/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44660"
-sha256_texto: "419fe2fe23284cfb29f14b229cf8807fba91c50744a920ef1be5e3031863f29e"
+sha256_texto: "6b68ae5ebd389ccd8f611612e21703802fcf8c033d6b3aed07ab45b4fa8de368"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 150, de 8 de agosto de 2013
@@ -35,4 +35,11 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO (letra/ nº recibo) </p>    </td>   </tr>   <tr>    <td>    <p>08.175.533/0001-16 </p>    </td>    <td>    <p>DREMY </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90-EX01 </p>    </td>    <td>    <p>H </p>    </td>    <td>    <p>05923114742330 </p>    </td>   </tr>   <tr>    <td>    <p>08.175.533/0001-16 </p>    </td>    <td>    <p>DA ERVA </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90-EX01 </p>    </td>    <td>    <p>H </p>    </td>    <td>    <p>05923339742332 </p>    </td>   </tr>   <tr>    <td>    <p>08.175.533/0001-16 </p>    </td>    <td>    <p>PINA COLADA 64 </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00-00 </p>    </td>    <td>    <p>L </p>    </td>    <td>    <p>05928509742384 </p>    </td>   </tr>   <tr>    <td>    <p>08.175.533/0001-16 </p>    </td>    <td>    <p>JOHN WAYNE </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00-00 </p>    </td>    <td>    <p>L </p>    </td>    <td>    <p>05928616742385 </p>    </td>   </tr>   <tr>    <td>    <p>08.175.533/0001-16 </p>    </td>    <td>    <p>DA ERVA  (APERITIVOS    E AMARGOS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00-11 </p>    </td>    <td>    <p>K </p>    </td>    <td>    <p>05928723742386 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo)</td></tr>
+<tr><td>08.175.533/0001-16</td><td>DREMY</td><td>De 671ml até 1000ml</td><td>2206.00.90-EX01</td><td>H</td><td>05923114742330</td></tr>
+<tr><td>08.175.533/0001-16</td><td>DA ERVA</td><td>De 671ml até 1000ml</td><td>2206.00.90-EX01</td><td>H</td><td>05923339742332</td></tr>
+<tr><td>08.175.533/0001-16</td><td>PINA COLADA 64</td><td>De 671ml até 1000ml</td><td>2208.90.00-00</td><td>L</td><td>05928509742384</td></tr>
+<tr><td>08.175.533/0001-16</td><td>JOHN WAYNE</td><td>De 671ml até 1000ml</td><td>2208.90.00-00</td><td>L</td><td>05928616742385</td></tr>
+<tr><td>08.175.533/0001-16</td><td>DA ERVA (APERITIVOS E AMARGOS)</td><td>De 671ml até 1000ml</td><td>2208.90.00-11</td><td>K</td><td>05928723742386</td></tr>
+</table>

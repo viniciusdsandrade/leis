@@ -109,7 +109,10 @@ Cláusula Primeira - O montante da dívida reconhecida pelo(a) devedor(a), nela 
 
 Cláusula Segunda - Fica estabelecido que o valor constante na Cláusula Primeira será solvido em ............................. (............................................................................................) parcela(s), conforme abaixo discriminado e obedecendo o disposto nos arts. 6º e 8º da Resolução Normativa nº 275/2018:
 
-<table><tr></tr><tr><td><p>Parcela</p></td><td><p>Valor</p></td></tr><tr><td><p>Primeira parcela</p></td><td></td></tr><tr><td><p>Demais parcelas</p></td><td></td></tr></table>
+| Parcela | Valor |
+| --- | --- |
+| Primeira parcela |  |
+| Demais parcelas |  |
 
 Cláusula Terceira - A assinatura deste instrumento pelo(a) DEVEDOR(A) importa em confissão irrevogável e irretratável do(s) débito(s); renúncia expressa ao direito de ação sobre débitos objeto do acordo, inclusive desistência de ações judiciais eventualmente ajuizadas e lides administrativas; e aceitação plena e irretratável de todas as condições estabelecidas na Resolução Normativa nº 275/2018 do CFQ.
 

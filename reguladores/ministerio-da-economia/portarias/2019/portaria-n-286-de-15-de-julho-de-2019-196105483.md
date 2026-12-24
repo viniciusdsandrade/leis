@@ -23,7 +23,11 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria MDIC/SDCI nº 101, de 09 de novembro de 2018, os respectivos modelos de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Aparelho para medição e registro de velocidade de veículos automotores, em vias públicas, por meio de sensores indutivos, baseado em técnica digital</p></td><td><p>VSISVCAP01 - FIXO LACO 1 GER v.3.0 1FX/ZS/J/</p><p>VSISVCAP01 - FIXO LACO 1 GER v.3.0 2FX/ZS/J/</p><p>VSISVCAP01 - FIXO LACO 1 GER v.3.0 2FX/ZS/J/2S/</p><p>VSISVCAP01 - FIXO LACO 1 GER v.3.0 4FX/ZS/J/2S/</p><p>VSISVCAP01 - FIXO LACO 1 GER v.3.0 3FX/ZS/J/2S/</p></td></tr><tr><td></td><td><p>VSISVCAP01 - FIXO LACO 1 GER v.3.0 1FX/ZS/J/ADV/</p><p>VSISVCAP01 - FIXO LACO 1 GER v.3.0 2FX/ZS/J/ADV/</p><p>VSISVCAP01 - FIXO LACO 1 GER v.3.0 2FX/ZS/J/2S/ADV/</p><p>VSISVCAP01 - FIXO LACO 1 GER v.3.0 4FX/ZS/J/2S/ADV/</p><p>VSISVCAP01 - FIXO LACO 1 GER v.3.0 3FX/ZS/J/2S/ADV/</p></td></tr><tr><td><p>Aparelho de medição e registro da velocidade de veículos automotores, com princípio de funcionamento óptico (laser)</p></td><td><p>VSIS01 - FIXO LASER 1 GER v.1.0 1FX/ZS/J/</p><p>VSIS01 - FIXO LASER 1 GER v.1.0 2FX/ZS/J/</p><p>VSIS01 - FIXO LASER 1 GER v.1.0 2FX/ZS/J/2S/</p><p>VSIS01 - FIXO LASER 1 GER v.1.0 4FX/ZS/J/2S/</p><p>VSIS01 - FIXO LASER 1 GER v.1.0 3FX/ZS/J/2S/</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Aparelho para medição e registro de velocidade de veículos automotores, em vias públicas, por meio de sensores indutivos, baseado em técnica digital | VSISVCAP01 - FIXO LACO 1 GER v.3.0 1FX/ZS/J/<br>VSISVCAP01 - FIXO LACO 1 GER v.3.0 2FX/ZS/J/<br>VSISVCAP01 - FIXO LACO 1 GER v.3.0 2FX/ZS/J/2S/<br>VSISVCAP01 - FIXO LACO 1 GER v.3.0 4FX/ZS/J/2S/<br>VSISVCAP01 - FIXO LACO 1 GER v.3.0 3FX/ZS/J/2S/ |
+|  | VSISVCAP01 - FIXO LACO 1 GER v.3.0 1FX/ZS/J/ADV/<br>VSISVCAP01 - FIXO LACO 1 GER v.3.0 2FX/ZS/J/ADV/<br>VSISVCAP01 - FIXO LACO 1 GER v.3.0 2FX/ZS/J/2S/ADV/<br>VSISVCAP01 - FIXO LACO 1 GER v.3.0 4FX/ZS/J/2S/ADV/<br>VSISVCAP01 - FIXO LACO 1 GER v.3.0 3FX/ZS/J/2S/ADV/ |
+| Aparelho de medição e registro da velocidade de veículos automotores, com princípio de funcionamento óptico (laser) | VSIS01 - FIXO LASER 1 GER v.1.0 1FX/ZS/J/<br>VSIS01 - FIXO LASER 1 GER v.1.0 2FX/ZS/J/<br>VSIS01 - FIXO LASER 1 GER v.1.0 2FX/ZS/J/2S/<br>VSIS01 - FIXO LASER 1 GER v.1.0 4FX/ZS/J/2S/<br>VSIS01 - FIXO LASER 1 GER v.1.0 3FX/ZS/J/2S/ |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

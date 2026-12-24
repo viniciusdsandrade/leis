@@ -31,7 +31,28 @@ Considerando a Resolução nº 76, de 2 de abril de 2018 da Comissão Intergesto
 
 **Art. 1º** Fica redefinido recurso do limite financeiro anual do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação- FAEC, do Estado da Bahia, destinado ao custeio da Nefrologia, conforme discriminado no quadro a seguir:
 
-<table><tr></tr><tr><td><p>Código IBGE</p></td><td><p>Município/Estado</p></td><td><p>Valor anual (R$)</p></td></tr><tr><td><p>290070</p></td><td><p>Alagoinhas</p></td><td><p>5.256.819,72</p></td></tr><tr><td><p>290320</p></td><td><p>Barreiras</p></td><td><p>2.448.612,72</p></td></tr><tr><td><p>290460</p></td><td><p>Brumado</p></td><td><p>6.617.658,72</p></td></tr><tr><td><p>290570</p></td><td><p>Camaçari</p></td><td><p>7.026.149,04</p></td></tr><tr><td><p>291072</p></td><td><p>Eunápolis</p></td><td><p>7.091.026,92</p></td></tr><tr><td><p>291080</p></td><td><p>Feira de Santana</p></td><td><p>24.887.095,68</p></td></tr><tr><td><p>291170</p></td><td><p>Guanambi</p></td><td><p>7.163.703,48</p></td></tr><tr><td><p>291360</p></td><td><p>Ilhéus</p></td><td><p>6.334.443,36</p></td></tr><tr><td><p>291480</p></td><td><p>Itabuna</p></td><td><p>7.922.568,12</p></td></tr><tr><td><p>291750</p></td><td><p>Jacobina</p></td><td><p>3.619.758,00</p></td></tr><tr><td><p>291800</p></td><td><p>Jequié</p></td><td><p>9.328.233,96</p></td></tr><tr><td><p>291840</p></td><td><p>Juazeiro</p></td><td><p>10.228.393,20</p></td></tr><tr><td><p>292400</p></td><td><p>Paulo Afonso</p></td><td><p>8.309.939,16</p></td></tr><tr><td><p>292740</p></td><td><p>Salvador</p></td><td><p>37.335.984,84</p></td></tr><tr><td><p>292870</p></td><td><p>Santo Antônio de Jesus</p></td><td><p>6.648.226,08</p></td></tr><tr><td><p>293010</p></td><td><p>Senhor do Bonfim</p></td><td><p>6.593.145,60</p></td></tr><tr><td><p>293330</p></td><td><p>Vitória da Conquista</p></td><td><p>13.693.671,36</p></td></tr><tr><td><p>Total Gestão Municipal</p></td><td><p>170.505.429,96</p></td></tr><tr><td><p>290000</p></td><td><p>Gestão Estadual</p></td><td><p>31.101.275,88</p></td></tr><tr><td><p>Total Geral</p></td><td><p>201.606.705,84</p></td></tr></table>
+| Código IBGE | Município/Estado | Valor anual (R$) |
+| --- | --- | --- |
+| 290070 | Alagoinhas | 5.256.819,72 |
+| 290320 | Barreiras | 2.448.612,72 |
+| 290460 | Brumado | 6.617.658,72 |
+| 290570 | Camaçari | 7.026.149,04 |
+| 291072 | Eunápolis | 7.091.026,92 |
+| 291080 | Feira de Santana | 24.887.095,68 |
+| 291170 | Guanambi | 7.163.703,48 |
+| 291360 | Ilhéus | 6.334.443,36 |
+| 291480 | Itabuna | 7.922.568,12 |
+| 291750 | Jacobina | 3.619.758,00 |
+| 291800 | Jequié | 9.328.233,96 |
+| 291840 | Juazeiro | 10.228.393,20 |
+| 292400 | Paulo Afonso | 8.309.939,16 |
+| 292740 | Salvador | 37.335.984,84 |
+| 292870 | Santo Antônio de Jesus | 6.648.226,08 |
+| 293010 | Senhor do Bonfim | 6.593.145,60 |
+| 293330 | Vitória da Conquista | 13.693.671,36 |
+| Total Gestão Municipal | 170.505.429,96 |  |
+| 290000 | Gestão Estadual | 31.101.275,88 |
+| Total Geral | 201.606.705,84 |  |
 
 **Art. 2º** A redefinição não acarretará impacto financeiro para o Ministério da Saúde.
 

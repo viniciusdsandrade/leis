@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica excluída, do anexo da Portaria nº 2.611/GM/MS, de 22 de agosto de 2018, a proposta do Município descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RJ</p></td><td><p>RIO CLARO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE RIO CLARO</p></td><td><p>36000205640201800</p></td><td><p>32680006</p></td><td><p>250.000,00</p></td><td><p>250.000,00</p></td><td><p>10122201545253364</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | RIO CLARO | FUNDO MUNICIPAL DE SAUDE DE RIO CLARO | 36000205640201800 | 32680006 | 250.000,00 | 250.000,00 | 10122201545253364 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

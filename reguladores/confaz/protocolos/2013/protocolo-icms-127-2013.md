@@ -101,8 +101,12 @@ b) Nota Fiscal para o ENCOMENDANTE, sem destaque do valor do ICMS, na qual dever
 
 ## ANEXO I — ESTABELECIMENTO ENCOMENDANTE (MATO GROSSO)
 
-<table><tr><td>      <p>       RAZÃO SOCIAL      </p>     </td>     <td>      <p>       MUNICÍPIO      </p>     </td>     <td>      <p>       I.E.      </p>     </td>     <td>      <p>       C.N.P.J.      </p>     </td>    </tr><tr><td>      <p>       Cooperativa Agrária Agroindustrial      </p>     </td>     <td>      <p>       Lucas do Rio Verde - MT      </p>     </td>     <td>      <p>       13.509.961-7      </p>     </td>     <td>      <p>       77.890.846/0048-32      </p>     </td>    </tr></table>
+| RAZÃO SOCIAL | MUNICÍPIO | I.E. | C.N.P.J. |
+| --- | --- | --- | --- |
+| Cooperativa Agrária Agroindustrial | Lucas do Rio Verde - MT | 13.509.961-7 | 77.890.846/0048-32 |
 
 ## ANEXO II — ESTABELECIMENTO INDUSTRIALIZADOR (PARANÁ)
 
-<table><tr><td>      <p>       RAZÃO SOCIAL      </p>     </td>     <td>      <p>       MUNICÍPIO      </p>     </td>     <td>      <p>       I.E.      </p>     </td>     <td>      <p>       C.N.P.J.      </p>     </td>    </tr><tr><td>      <p>       Cooperativa Agrária Agroindustrial      </p>     </td>     <td>      <p>       Guarapuava - PR      </p>     </td>     <td>      <p>       90581526-14      </p>     </td>     <td>      <p>       77.890.846/0042-47      </p>     </td>    </tr></table>
+| RAZÃO SOCIAL | MUNICÍPIO | I.E. | C.N.P.J. |
+| --- | --- | --- | --- |
+| Cooperativa Agrária Agroindustrial | Guarapuava - PR | 90581526-14 | 77.890.846/0042-47 |

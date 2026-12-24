@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50428/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50428/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50428"
-sha256_texto: "6e21e173db0b0f619baac00791b5c4db253e94af87eda5d2f6ded9746dd25b75"
+sha256_texto: "f5b48fa6d489e37a0c2b41a25258e158852e2abe9ae4b5efbbca0d0d48aceeb3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 37, de 5 de março de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso das atribuiçõ
 
 **Artigo 1º.** Baixada a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por inexistência de fato conforme disposto no artigo 27, inciso II, letra a da IN RFB nº 1.183/2011 e de acordo com o apurado nos respectivos processos administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>ÁTILA PNEUS S/A </p>    </td>    <td>    <p>10.730.338/0001-52 </p>    </td>    <td>    <p>10907.720988/2012-19 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| ÁTILA PNEUS S/A | 10.730.338/0001-52 | 10907.720988/2012-19 |
 
 ARTHUR CEZAR ROCHA CAZELLA

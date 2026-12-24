@@ -23,7 +23,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a renovação da bolsa concedida à aluna matriculada na Turma 2017, do curso de Doutorado Acadêmico do Programa de Pós-Graduação em Biotecnologia, mantido pelo Inmetro, conforme descrito abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Aluno</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renata Akemi Morais Matsui</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>     </tr>    </tbody>   </table>
+| Nome do Aluno | Nível da Bolsa |
+| --- | --- |
+| Renata Akemi Morais Matsui | DCT-5B 100% |
 
 **Art. 2º** A bolsa terá vigência de até 6 (seis) meses, a contar de Agosto/2021, para cumprimento do cronograma de atividades do curso, condicionada à disponibilidade orçamentária e financeira.
 

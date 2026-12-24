@@ -21,7 +21,16 @@ A DIRETORA-GERAL SUBSTITUTA DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, c
 
 **Art. 1º** Fixar a distribuição dos quantitativos de cargos comissionados da ANEEL, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO DEMONSTRATIVO DOS CARGOS COMISSIONADOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO COMISSIONADO DE</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>QUANTITATIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIREÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CD I</p><p>CD II</p></td>      <td rowspan="1" colspan="1"><p>01</p><p>04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GERÊNCIA EXECUTIVA</p></td>      <td rowspan="1" colspan="1"><p>CGE I</p><p>CGE II</p><p>CGE III</p><p>CGE IV</p></td>      <td rowspan="1" colspan="1"><p>14</p><p>03</p><p>14</p><p>34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA</p></td>      <td rowspan="1" colspan="1"><p>CA I</p><p>CA II</p><p>CA III</p></td>      <td rowspan="1" colspan="1"><p>06</p><p>04</p><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TÉCNICO</p></td>      <td rowspan="1" colspan="1"><p>CCT V</p><p>CCT IV</p><p>CCT III</p><p>CCT II</p><p>CCT I</p></td>      <td rowspan="1" colspan="1"><p>14</p><p>96</p><p>13</p><p>7</p><p>76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>296</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">QUADRO DEMONSTRATIVO DOS CARGOS COMISSIONADOS</td></tr>
+<tr><td>CARGO COMISSIONADO DE</td><td>CÓDIGO</td><td>QUANTITATIVO</td></tr>
+<tr><td>DIREÇÃO</td><td>CD I<br>CD II</td><td>01<br>04</td></tr>
+<tr><td>GERÊNCIA EXECUTIVA</td><td>CGE I<br>CGE II<br>CGE III<br>CGE IV</td><td>14<br>03<br>14<br>34</td></tr>
+<tr><td>ASSESSORIA</td><td>CA I<br>CA II<br>CA III</td><td>06<br>04<br>10</td></tr>
+<tr><td>TÉCNICO</td><td>CCT V<br>CCT IV<br>CCT III<br>CCT II<br>CCT I</td><td>14<br>96<br>13<br>7<br>76</td></tr>
+<tr><td colspan="2">TOTAL</td><td>296</td></tr>
+</table>
 
 **Art. 2º** O custo total dos cargos comissionados, com as alterações, passa a ser de R$ 1.495.789,32 (um milhão, quatrocentos e noventa e cinco mil, setecentos e oitenta e nove reais e trinta e dois centavos), inferior ao valor de R$ 1.501.560,99 (um milhão, quinhentos e um mil, quinhentos e sessenta reais e noventa e nove centavos) definido pela Lei nº 9.986/2000.
 

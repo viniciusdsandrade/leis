@@ -29,4 +29,6 @@ JOÃO PAULO RIBEIRO CAPOBIANCO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>CENTRAL DE CUSTÓDIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>43.287.015/0001-95</p></td>      <td rowspan="1" colspan="1"><p>02000.011857/2024-66</p></td>     </tr>    </tbody>   </table>
+| Nº DA HABILITAÇÃO | RAZÃO SOCIAL | CNPJ | PROCESSO |
+| --- | --- | --- | --- |
+| 001 | CENTRAL DE CUSTÓDIA LTDA | 43.287.015/0001-95 | 02000.011857/2024-66 |

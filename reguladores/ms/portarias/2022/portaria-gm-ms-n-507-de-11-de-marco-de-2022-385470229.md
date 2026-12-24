@@ -33,4 +33,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>IBGE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Goianira</p></td>      <td rowspan="1" colspan="1"><p>5208806</p></td>     </tr>    </tbody>   </table>
+| **UF** | **MUNICÍPIO** | **IBGE** |
+| --- | --- | --- |
+| GO | Goianira | 5208806 |

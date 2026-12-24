@@ -23,39 +23,87 @@ O DIRETOR-GERAL DO CENTRO FEDERAL DE EDUCAÇÃO TECNOLÓGICA CELSO SUCKOW DA FON
 
 ITAGUAÍ - BIOLOGIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCIANA NAHAR DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8,63</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUGUSTO ALVES MACHADO</p></td>      <td rowspan="1" colspan="1"><p>8,07</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALINE MENEGUCI DA CUNHA</p></td>      <td rowspan="1" colspan="1"><p>7,97</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ELAINE ALVES DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>6,37</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LIDIANE MARIA DA SILVA DE CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>5,63</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| LUCIANA NAHAR DOS SANTOS | 8,63 | 1º COLOCADO |
+| AUGUSTO ALVES MACHADO | 8,07 | 2º COLOCADO |
+| ALINE MENEGUCI DA CUNHA | 7,97 | 3º COLOCADO |
+| ELAINE ALVES DOS SANTOS | 6,37 | 4º COLOCADO |
+| LIDIANE MARIA DA SILVA DE CARVALHO | 5,63 | 5º COLOCADO |
 
 MARACANÃ - CIÊNCIA DA COMPUTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HERALDO PIMENTA BORGES FILHO</p></td>      <td rowspan="1" colspan="1"><p>6,00</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IRAN DE ALVARENGA CIDADE</p></td>      <td rowspan="1" colspan="1"><p>4,87</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FELIPE HUGO BRAGA BITTAR</p></td>      <td rowspan="1" colspan="1"><p>3,73</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUIZ PAULO DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>3,60</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| HERALDO PIMENTA BORGES FILHO | 6,00 | 1º COLOCADO |
+| IRAN DE ALVARENGA CIDADE | 4,87 | 2º COLOCADO |
+| FELIPE HUGO BRAGA BITTAR | 3,73 | 3º COLOCADO |
+| LUIZ PAULO DO NASCIMENTO | 3,60 | 4º COLOCADO |
 
 MARACANÃ - ENGENHARIA AMBIENTAL (PERFIL 1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEZAR LUIZ FRANÇA PIRES</p></td>      <td rowspan="1" colspan="1"><p>9,50</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAROLINA DE SOUZA MAUES</p></td>      <td rowspan="1" colspan="1"><p>9,17</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RACHEL SAMPAIO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>5,50</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GUSTAVO VINAGRE PINTO DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>5,30</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDREZA GARCIA DE GOUVEIA</p></td>      <td rowspan="1" colspan="1"><p>4,67</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| CEZAR LUIZ FRANÇA PIRES | 9,50 | 1º COLOCADO |
+| CAROLINA DE SOUZA MAUES | 9,17 | 2º COLOCADO |
+| RACHEL SAMPAIO DE OLIVEIRA | 5,50 | 3º COLOCADO |
+| GUSTAVO VINAGRE PINTO DE SOUZA | 5,30 | 4º COLOCADO |
+| ANDREZA GARCIA DE GOUVEIA | 4,67 | 5º COLOCADO |
 
 MARACANÃ - ENGENHARIA AMBIENTAL (PERFIL 2)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDRÉ LEONE RIGUETTI</p></td>      <td rowspan="1" colspan="1"><p>9,67</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOSE HENRIQUE DA SILVA CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>9,63</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENATA LORENZONI</p></td>      <td rowspan="1" colspan="1"><p>6,27</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALDEVINO JOSÉ DOS SANTOS JÚNIOR</p></td>      <td rowspan="1" colspan="1"><p>5,90</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MICHELLE SOUZA OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>5,67</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| ANDRÉ LEONE RIGUETTI | 9,67 | 1º COLOCADO |
+| JOSE HENRIQUE DA SILVA CARVALHO | 9,63 | 2º COLOCADO |
+| RENATA LORENZONI | 6,27 | 3º COLOCADO |
+| VALDEVINO JOSÉ DOS SANTOS JÚNIOR | 5,90 | 4º COLOCADO |
+| MICHELLE SOUZA OLIVEIRA | 5,67 | 5º COLOCADO |
 
 MARACANÃ - ENGENHARIA AMBIENTAL (PERFIL 3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAULO PINHEIRO CASTANHEIRA NETO</p></td>      <td rowspan="1" colspan="1"><p>9,53</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FERNANDA VALINHO IGNACIO</p></td>      <td rowspan="1" colspan="1"><p>8,20</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JUAN FELIPPE SANTIAGO DE VASCONCELLOS</p></td>      <td rowspan="1" colspan="1"><p>6,10</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| PAULO PINHEIRO CASTANHEIRA NETO | 9,53 | 1º COLOCADO |
+| FERNANDA VALINHO IGNACIO | 8,20 | 2º COLOCADO |
+| JUAN FELIPPE SANTIAGO DE VASCONCELLOS | 6,10 | 3º COLOCADO |
 
 MARACANÃ - GEOGRAFIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>WASHINGTON DRUMMOND DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>8,20</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TAMIRIS BATISTA DINIZ</p></td>      <td rowspan="1" colspan="1"><p>6,50</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORBINIANO SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,42</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FABRIZIO DA COSTA BARROS</p></td>      <td rowspan="1" colspan="1"><p>6,34</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>KARINA FERREIRA CHUENG</p></td>      <td rowspan="1" colspan="1"><p>5,98</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| WASHINGTON DRUMMOND DA SILVA | 8,20 | 1º COLOCADO |
+| TAMIRIS BATISTA DINIZ | 6,50 | 2º COLOCADO |
+| CORBINIANO SILVA | 6,42 | 3º COLOCADO |
+| FABRIZIO DA COSTA BARROS | 6,34 | 4º COLOCADO |
+| KARINA FERREIRA CHUENG | 5,98 | 5º COLOCADO |
 
 MARACANÃ - INGLÊS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAULA FERNANDES TEIXEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,37</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JAQUELINE CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>7,13</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARTHA CARVALHO COUTO</p></td>      <td rowspan="1" colspan="1"><p>4,23</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| PAULA FERNANDES TEIXEIRA | 8,37 | 1º COLOCADO |
+| JAQUELINE CARVALHO | 7,13 | 2º COLOCADO |
+| MARTHA CARVALHO COUTO | 4,23 | 3º COLOCADO |
 
 NOVA FRIBURGO - EDUCAÇÃO FÍSICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HUGO LEONARDO PRATA</p></td>      <td rowspan="1" colspan="1"><p>7,60</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOANATHAN SANTOS GARRIDO</p></td>      <td rowspan="1" colspan="1"><p>7,43</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULIA NATIVIDADE TAVARES DE PINHO</p></td>      <td rowspan="1" colspan="1"><p>5,47</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GIOVANI MADURO ALVES</p></td>      <td rowspan="1" colspan="1"><p>5,17</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| HUGO LEONARDO PRATA | 7,60 | 1º COLOCADO |
+| JOANATHAN SANTOS GARRIDO | 7,43 | 2º COLOCADO |
+| JULIA NATIVIDADE TAVARES DE PINHO | 5,47 | 3º COLOCADO |
+| GIOVANI MADURO ALVES | 5,17 | 4º COLOCADO |
 
 VALENÇA - SOCIOLOGIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULIANE ROCHA LARA</p></td>      <td rowspan="1" colspan="1"><p>8,13</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESIA DE SOUZA FRANCISCO</p></td>      <td rowspan="1" colspan="1"><p>7,73</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADRIANO IBIAPINA FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,73</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NATÁLIA ADRIELE PEREIRA DE SOUSA</p></td>      <td rowspan="1" colspan="1"><p>6,07</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIELA SIRACUSA NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>5,87</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| JULIANE ROCHA LARA | 8,13 | 1º COLOCADO |
+| QUESIA DE SOUZA FRANCISCO | 7,73 | 2º COLOCADO |
+| ADRIANO IBIAPINA FERREIRA | 7,73 | 3º COLOCADO |
+| NATÁLIA ADRIELE PEREIRA DE SOUSA | 6,07 | 4º COLOCADO |
+| GABRIELA SIRACUSA NASCIMENTO | 5,87 | 5º COLOCADO |
 
 **Art. 2º.** Esta portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

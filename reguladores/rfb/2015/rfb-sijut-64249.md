@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64249/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64249/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64249"
-sha256_texto: "64912f599dc28be0738392e8b88cd87679ce19bc4545d162b801573b21e871bc"
+sha256_texto: "1d00d66d5e4aa3ad3e1329dda8f51017ba4e2c166ecb92020d8e0b80d7698748"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 62, de 18 de maio de 2015
@@ -25,7 +25,18 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 **Art. 1º** Fica autorizado o fornecimento de 8.280 ( oito mil duzentos e oitenta) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Bodega Y Viñedos San Polo SA, localizado em Mitre 2818 5500, Mendoza – Argentina
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			de Mesa Branco  Fino Seco Chardonnay</p>  		</td>  		<td>  			<p>Zentas</p>  		</td>  		<td>  			<p>375  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>600</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			de Mesa Branco  Fino Seco Chardonnay</p>  		</td>  		<td>  			<p>Zentas</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>13,7%</p>  		</td>  		<td>  			<p>300</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			de Mesa Branco  Fino Seco Torrontes</p>  		</td>  		<td>  			<p>Zentas</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>300</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			de Mesa Tinto Fino Seco Gran Reserva</p>  		</td>  		<td>  			<p>Zentas</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2012</p>  		</td>  		<td>  			<p>14,3%</p>  		</td>  		<td>  			<p>420</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			de Mesa Tinto Fino Seco Bonarda</p>  		</td>  		<td>  			<p>Zentas</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>240</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			de Mesa Tinto Fino Seco Cabernet Sauvignon</p>  		</td>  		<td>  			<p>Zentas</p>  		</td>  		<td>  			<p>375  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>600</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			de Mesa Tinto Fino Seco Malbec   			</p>  		</td>  		<td>  			<p>Zentas</p>  		</td>  		<td>  			<p>375  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>1.920</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			de Mesa Tinto Fino Seco Malbec   			</p>  		</td>  		<td>  			<p>Zentas</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>13,5  			%</p>  		</td>  		<td>  			<p>3.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			de Mesa Tinto Fino Seco Malbec Reserva</p>  		</td>  		<td>  			<p>Zentas</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>13,9%</p>  		</td>  		<td>  			<p>600</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			de Mesa Tinto Seco Fino Merlot</p>  		</td>  		<td>  			<p>Zentas</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>300</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho de Mesa Branco Fino Seco Chardonnay | Zentas | 375 ml | 2014 | 13,5% | 600 |
+| Vinho de Mesa Branco Fino Seco Chardonnay | Zentas | 750 ml | 2014 | 13,7% | 300 |
+| Vinho de Mesa Branco Fino Seco Torrontes | Zentas | 750 ml | 2014 | 13,5% | 300 |
+| Vinho de Mesa Tinto Fino Seco Gran Reserva | Zentas | 750 ml | 2012 | 14,3% | 420 |
+| Vinho de Mesa Tinto Fino Seco Bonarda | Zentas | 750 ml | 2014 | 13,5% | 240 |
+| Vinho de Mesa Tinto Fino Seco Cabernet Sauvignon | Zentas | 375 ml | 2014 | 13,5% | 600 |
+| Vinho de Mesa Tinto Fino Seco Malbec | Zentas | 375 ml | 2014 | 13,5% | 1.920 |
+| Vinho de Mesa Tinto Fino Seco Malbec | Zentas | 750 ml | 2014 | 13,5 % | 3.000 |
+| Vinho de Mesa Tinto Fino Seco Malbec Reserva | Zentas | 750 ml | 2013 | 13,9% | 600 |
+| Vinho de Mesa Tinto Seco Fino Merlot | Zentas | 750 ml | 2014 | 13,5% | 300 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

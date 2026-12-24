@@ -73,7 +73,9 @@ Cláusula nona Este protocolo entra em vigor na data da sua publicação no Diá
 
 **ANEXO ÚNICO**
 
-<table><tr><td>      <p>               <strong>         ENCOMENDANTE         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         INDUSTRIALIZADOR         </strong></p><p></p>                          </td>    </tr><tr><td>      <p>               <strong>         J. MACEDO S.A        </strong>                      .        </p><p></p>                   <p>               IE: 001037974.04.43        </p><p></p>                   <p>               ENDEREÇO: Rua Antonio Scodeler nº 387, Pouso Alegre, MG        </p><p></p>                  </td>     <td>      <p>               <strong>         BUNGE ALIMENTOS S.A.         </strong></p><p></p>                           <p>               IE: 77.197.311        </p><p></p>                   <p>               ENDEREÇO: Rua Sacadura Cabral nº 280/290, Gamboa, RJ        </p><p></p>                  </td>    </tr></table>
+| **ENCOMENDANTE** | **INDUSTRIALIZADOR** |
+| --- | --- |
+| **J. MACEDO S.A** .<br>IE: 001037974.04.43<br>ENDEREÇO: Rua Antonio Scodeler nº 387, Pouso Alegre, MG | **BUNGE ALIMENTOS S.A.**<br>IE: 77.197.311<br>ENDEREÇO: Rua Sacadura Cabral nº 280/290, Gamboa, RJ |
 
 **RETIFICAÇÃO**
 

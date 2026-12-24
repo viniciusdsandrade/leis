@@ -179,4 +179,69 @@ II – na hipótese de utilização de margem de valor adicionado para determina
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>PRODUTO/DESCRIÇÃO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td colspan="3"> <p>Item I revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>REVOGADO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item I pelo Prot. ICMS 88/08, efeitos de 01.11.08 até 31.07.26.</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>Ventiladores de mesa, de pé, de parede, de teto ou de janela, com motor elétrico incorporado de potência não superior a 125W</p> </td> <td> <p>8414.5</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos de 01.05.08 a 31.10.08.</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>Ventiladores de mesa, de pé, de parede, de teto ou de janela, com motor elétrico incorporado de potência não superior a 125W</p> </td> <td> <p>8414.51</p> </td> </tr><tr><td colspan="3"> <p>Item II revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>REVOGADO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 31.07.26.</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>Coifas (exaustores*) com dimensão horizontal máxima não superior a 120cm</p> </td> <td> <p>8414.60.00</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item III pelo Prot. ICMS 88/08, efeitos a partir de 01.11.08.</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>Máquinas e aparelhos de ar-condicionado e depuradores</p> </td> <td> <p>8415.10</p> <p>8415.81.10</p> <p>8415.82.10</p> <p>8418.69.40</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos de 01.05.08 a 31.10.08.</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>Máquinas e aparelhos de ar-condicionado e depuradores</p> </td> <td> <p>8415.10</p> </td> </tr><tr><td colspan="3"> <p>Item IV revogado pelo Prot. ICMS 98/26, efeitos a partir de 01.10.26.</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>REVOGADO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 30.09.26.</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>Refrigeradores de tipo doméstico e Freezers</p> </td> <td> <p>8418.10</p> <p>8418.2</p> <p>8418.30</p> <p>8418.40</p> </td> </tr><tr><td colspan="3"> <p>Item V revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</p> </td> </tr><tr><td> <p>V</p> </td> <td> <p>REVOGADO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 31.07.26.</p> </td> </tr><tr><td> <p>V</p> </td> <td> <p>Secadores de roupa , aparelhos para filtrar ou depurar água</p> </td> <td> <p>8421.12</p> <p>8421.21.00</p> <p>8421.22.00</p> </td> </tr><tr><td colspan="3"> <p>Item VI revogado pelo Prot. ICMS 98/26, efeitos a partir de 01.10.26.</p> </td> </tr><tr><td> <p>VI</p> </td> <td> <p>REVOGADO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 30.09.26.</p> </td> </tr><tr><td> <p>VI</p> </td> <td> <p>Máquinas de lavar louça</p> </td> <td><p>8422.11.00</p></td> </tr><tr><td colspan="3"> <p>Item VII revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</p> </td> </tr><tr><td> <p>VII</p> </td> <td> <p>REVOGADO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 31.07.26.</p> </td> </tr><tr><td> <p>VII</p> </td> <td> <p>Balanças para pessoas</p> </td> <td> <p>8423.10.00</p> </td> </tr><tr><td colspan="3"> <p>Item VIII revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</p> </td> </tr><tr><td> <p>VIII</p> </td> <td> <p>REVOGADO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 31.07.26.</p> </td> </tr><tr><td> <p>VIII</p> </td> <td> <p>Máquinas de lavar roupa</p> </td> <td> <p>84.50.11.00</p> <p>8450.12.00</p> <p>84.50.19.00</p> </td> </tr><tr><td colspan="3"> <p>Item IX revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</p> </td> </tr><tr><td> <p>IX</p> </td> <td> <p>REVOGADO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 31.07.26.</p> </td> </tr><tr><td> <p>IX</p> </td> <td> <p>Máquinas de secar</p> </td> <td> <p>8451.21.00</p> </td> </tr><tr><td colspan="3"> <p>Item X revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</p> </td> </tr><tr><td> <p>X</p> </td> <td> <p>REVOGADO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 31.07.26.</p> </td> </tr><tr><td> <p>X</p> </td> <td> <p>Máquinas de costura</p> </td> <td> <p>8452.10.00</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Item XI revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</p> </td> </tr><tr><td> <p>XI</p> </td> <td> <p>REVOGADO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 31.07.26.</p> </td> </tr><tr><td> <p>XI</p> </td> <td> <p>Aparelhos eletromecânicos de motor elétrico incorporado</p> </td> <td> <p>8509</p> </td> </tr><tr><td> <p>XII</p> </td> <td> <p>Aparelhos de barbear, cortar cabelo ou tosquiar, depilar</p> </td> <td> <p>8510.10.00</p> <p>8510.20.00</p> <p>8510.30.00</p> </td> </tr><tr><td colspan="3"> <p>Item XIII revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</p> </td> </tr><tr><td> <p>XIII</p> </td> <td> <p>REVOGADO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 31.07.26.</p> </td> </tr><tr><td> <p>XIII</p> </td> <td> <p>Aparelhos eletrotérmicos</p> </td> <td> <p>8516.3</p> <p>8516.40.00</p> <p>8516.50.00</p> <p>8516.60.00</p> <p>8516.7</p> </td> </tr><tr><td> <p>XIV</p> </td> <td> <p>Aparelho de reprodução de som</p> </td> <td> <p>8519.81.10</p> </td> </tr><tr><td> <p>XV</p> </td> <td> <p>Aparelhos videofônicos de gravação ou reprodução</p> </td> <td> <p>8521.90.10</p> <p>8521.90.90</p> <p>8527</p> </td> </tr><tr><td> <p>XVI</p> </td> <td> <p>Aparelhos receptores de televisão, monitores e projetores de vídeo</p> </td> <td> <p>8528</p> </td> </tr><tr><td> <p>XVII</p> </td> <td> <p>Máquinas automáticas para processamento de dados</p> </td> <td> <p>8471</p> </td> </tr><tr><td> <p>XVIII</p> </td> <td> <p>Impressoras</p> </td> <td> <p>8443.3</p> </td> </tr><tr><td> <p>XIX</p> </td> <td> <p>Câmeras fotográficas digitais e câmeras de vídeo</p> </td> <td> <p>8525.80.2</p> </td> </tr><tr><td> <p>XX</p> </td> <td> <p>Aparelhos para cozinhar e aquecedores de pratos, a gás</p> </td> <td> <p>7321.11.00</p> </td> </tr><tr><td colspan="3"> <p>Itens XXI, XXII e XXIII inseridos pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</p> </td> </tr><tr><td> <p>XXI</p> </td> <td> <p>Fornos de micro-ondas</p> </td> <td> <p>8516.50.00</p> </td> </tr><tr><td> <p>XXII</p> </td> <td> <p>Secadores de cabelo</p> </td> <td> <p>8516.31.00</p> </td> </tr><tr><td> <p>XXIII</p> </td> <td> <p>Outros aparelhos para arranjos do cabelo</p> </td> <td> <p>8516.32.00</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>PRODUTO/DESCRIÇÃO</td><td>NCM</td></tr>
+<tr><td colspan="3">Item I revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</td></tr>
+<tr><td>I</td><td>REVOGADO</td><td></td></tr>
+<tr><td colspan="3">Redação anterior dada ao item I pelo Prot. ICMS 88/08, efeitos de 01.11.08 até 31.07.26.</td></tr>
+<tr><td>I</td><td>Ventiladores de mesa, de pé, de parede, de teto ou de janela, com motor elétrico incorporado de potência não superior a 125W</td><td>8414.5</td></tr>
+<tr><td colspan="3">Redação original, efeitos de 01.05.08 a 31.10.08.</td></tr>
+<tr><td>I</td><td>Ventiladores de mesa, de pé, de parede, de teto ou de janela, com motor elétrico incorporado de potência não superior a 125W</td><td>8414.51</td></tr>
+<tr><td colspan="3">Item II revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</td></tr>
+<tr><td>II</td><td>REVOGADO</td><td></td></tr>
+<tr><td colspan="3">Redação original, efeitos até 31.07.26.</td></tr>
+<tr><td>II</td><td>Coifas (exaustores*) com dimensão horizontal máxima não superior a 120cm</td><td>8414.60.00</td></tr>
+<tr><td colspan="3">Nova redação dada ao item III pelo Prot. ICMS 88/08, efeitos a partir de 01.11.08.</td></tr>
+<tr><td>III</td><td>Máquinas e aparelhos de ar-condicionado e depuradores</td><td>8415.10<br>8415.81.10<br>8415.82.10<br>8418.69.40</td></tr>
+<tr><td colspan="3">Redação original, efeitos de 01.05.08 a 31.10.08.</td></tr>
+<tr><td>III</td><td>Máquinas e aparelhos de ar-condicionado e depuradores</td><td>8415.10</td></tr>
+<tr><td colspan="3">Item IV revogado pelo Prot. ICMS 98/26, efeitos a partir de 01.10.26.</td></tr>
+<tr><td>IV</td><td>REVOGADO</td><td></td></tr>
+<tr><td colspan="3">Redação original, efeitos até 30.09.26.</td></tr>
+<tr><td>IV</td><td>Refrigeradores de tipo doméstico e Freezers</td><td>8418.10<br>8418.2<br>8418.30<br>8418.40</td></tr>
+<tr><td colspan="3">Item V revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</td></tr>
+<tr><td>V</td><td>REVOGADO</td><td></td></tr>
+<tr><td colspan="3">Redação original, efeitos até 31.07.26.</td></tr>
+<tr><td>V</td><td>Secadores de roupa , aparelhos para filtrar ou depurar água</td><td>8421.12<br>8421.21.00<br>8421.22.00</td></tr>
+<tr><td colspan="3">Item VI revogado pelo Prot. ICMS 98/26, efeitos a partir de 01.10.26.</td></tr>
+<tr><td>VI</td><td>REVOGADO</td><td></td></tr>
+<tr><td colspan="3">Redação original, efeitos até 30.09.26.</td></tr>
+<tr><td>VI</td><td>Máquinas de lavar louça</td><td>8422.11.00</td></tr>
+<tr><td colspan="3">Item VII revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</td></tr>
+<tr><td>VII</td><td>REVOGADO</td><td></td></tr>
+<tr><td colspan="3">Redação original, efeitos até 31.07.26.</td></tr>
+<tr><td>VII</td><td>Balanças para pessoas</td><td>8423.10.00</td></tr>
+<tr><td colspan="3">Item VIII revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</td></tr>
+<tr><td>VIII</td><td>REVOGADO</td><td></td></tr>
+<tr><td colspan="3">Redação original, efeitos até 31.07.26.</td></tr>
+<tr><td>VIII</td><td>Máquinas de lavar roupa</td><td>84.50.11.00<br>8450.12.00<br>84.50.19.00</td></tr>
+<tr><td colspan="3">Item IX revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</td></tr>
+<tr><td>IX</td><td>REVOGADO</td><td></td></tr>
+<tr><td colspan="3">Redação original, efeitos até 31.07.26.</td></tr>
+<tr><td>IX</td><td>Máquinas de secar</td><td>8451.21.00</td></tr>
+<tr><td colspan="3">Item X revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</td></tr>
+<tr><td>X</td><td>REVOGADO</td><td></td></tr>
+<tr><td colspan="3">Redação original, efeitos até 31.07.26.</td></tr>
+<tr><td>X</td><td>Máquinas de costura</td><td>8452.10.00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Item XI revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</td></tr>
+<tr><td>XI</td><td>REVOGADO</td><td></td></tr>
+<tr><td colspan="3">Redação original, efeitos até 31.07.26.</td></tr>
+<tr><td>XI</td><td>Aparelhos eletromecânicos de motor elétrico incorporado</td><td>8509</td></tr>
+<tr><td>XII</td><td>Aparelhos de barbear, cortar cabelo ou tosquiar, depilar</td><td>8510.10.00<br>8510.20.00<br>8510.30.00</td></tr>
+<tr><td colspan="3">Item XIII revogado pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</td></tr>
+<tr><td>XIII</td><td>REVOGADO</td><td></td></tr>
+<tr><td colspan="3">Redação original, efeitos até 31.07.26.</td></tr>
+<tr><td>XIII</td><td>Aparelhos eletrotérmicos</td><td>8516.3<br>8516.40.00<br>8516.50.00<br>8516.60.00<br>8516.7</td></tr>
+<tr><td>XIV</td><td>Aparelho de reprodução de som</td><td>8519.81.10</td></tr>
+<tr><td>XV</td><td>Aparelhos videofônicos de gravação ou reprodução</td><td>8521.90.10<br>8521.90.90<br>8527</td></tr>
+<tr><td>XVI</td><td>Aparelhos receptores de televisão, monitores e projetores de vídeo</td><td>8528</td></tr>
+<tr><td>XVII</td><td>Máquinas automáticas para processamento de dados</td><td>8471</td></tr>
+<tr><td>XVIII</td><td>Impressoras</td><td>8443.3</td></tr>
+<tr><td>XIX</td><td>Câmeras fotográficas digitais e câmeras de vídeo</td><td>8525.80.2</td></tr>
+<tr><td>XX</td><td>Aparelhos para cozinhar e aquecedores de pratos, a gás</td><td>7321.11.00</td></tr>
+<tr><td colspan="3">Itens XXI, XXII e XXIII inseridos pelo Prot. ICMS 59/26, efeitos a partir de 01.08.26.</td></tr>
+<tr><td>XXI</td><td>Fornos de micro-ondas</td><td>8516.50.00</td></tr>
+<tr><td>XXII</td><td>Secadores de cabelo</td><td>8516.31.00</td></tr>
+<tr><td>XXIII</td><td>Outros aparelhos para arranjos do cabelo</td><td>8516.32.00</td></tr>
+</table>

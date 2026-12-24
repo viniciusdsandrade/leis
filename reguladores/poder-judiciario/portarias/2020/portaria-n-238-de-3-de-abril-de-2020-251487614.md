@@ -29,4 +29,30 @@ A PRESIDENTE DO TRIBUNAL SUPERIOR ELEITORAL, no uso de suas atribuições e tend
 
 Ministra ROSA WEBER
 
-<table><tr><td><p><em>ÓRGÃO: 14000 - Justiça Eleitoral</em></p></td></tr><tr><td><p>UNIDADE: 14117 - Tribunal Regional Eleitoral de Pernambuco</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Reabertura de Crédito Especial</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( APLICAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0033</p></td><td><p>Programa de Gestão e Manutenção do Poder Judiciário</p></td><td><p>800.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>02 122</p></td><td><p>0033 15SO</p></td><td><p>Instalação de Cartório Eleitoral no Município de Camaragibe - PE</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>800.000</p></td></tr><tr><td><p>02 122</p></td><td><p>0033 15SO 1600</p></td><td><p>Instalação de Cartório Eleitoral no Município de Camaragibe - PE - No Município de Camaragibe - PE</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>800.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>800.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>800.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>800.000</p></td></tr><tr><td><p></p><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 14000 - Justiça Eleitoral</p></td></tr><tr><td><p>UNIDADE: 14117 - Tribunal Regional Eleitoral de Pernambuco</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Reabertura de Crédito Especial</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0033</p></td><td><p>Programa de Gestão e Manutenção do Poder Judiciário</p></td><td><p>800.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>02 122</p></td><td><p>0033 20GP</p></td><td><p>Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>800.000</p></td></tr><tr><td><p>02 122</p></td><td><p>0033 20GP 0026</p></td><td><p>Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral - No Estado de Pernambuco</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>800.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>800.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>800.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>800.000</p></td></tr></table>
+| *ÓRGÃO: 14000 - Justiça Eleitoral* |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 14117 - Tribunal Regional Eleitoral de Pernambuco |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Reabertura de Crédito Especial |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( APLICAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0033 | Programa de Gestão e Manutenção do Poder Judiciário | 800.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 02 122 | 0033 15SO | Instalação de Cartório Eleitoral no Município de Camaragibe - PE |  |  |  |  |  |  | 800.000 |
+| 02 122 | 0033 15SO 1600 | Instalação de Cartório Eleitoral no Município de Camaragibe - PE - No Município de Camaragibe - PE |  |  |  |  |  |  | 800.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 300 | 800.000 |
+| TOTAL - FISCAL | 800.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 800.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 14000 - Justiça Eleitoral |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 14117 - Tribunal Regional Eleitoral de Pernambuco |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Reabertura de Crédito Especial |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0033 | Programa de Gestão e Manutenção do Poder Judiciário | 800.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 02 122 | 0033 20GP | Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral |  |  |  |  |  |  | 800.000 |
+| 02 122 | 0033 20GP 0026 | Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral - No Estado de Pernambuco |  |  |  |  |  |  | 800.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 800.000 |
+| TOTAL - FISCAL | 800.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 800.000 |  |  |  |  |  |  |  |  |

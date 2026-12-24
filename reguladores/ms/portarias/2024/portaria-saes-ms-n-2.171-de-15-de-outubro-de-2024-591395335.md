@@ -39,9 +39,13 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 MG 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Sabrina Cavaglieri Silva, oftalmologista, CRM 45931-MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 MG 03
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 MG 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Juliana da cunha Pimentel Ulhôa, oftalmologista, CRM 63374-MG.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Sabrina Cavaglieri Silva, oftalmologista, CRM 45931-MG.
+
+Nº do SNT: 1 11 24 MG 04
+
+I - responsável técnico: Juliana da cunha Pimentel Ulhôa, oftalmologista, CRM 63374-MG.
 
 **Art. 2º** As autorizações concedidas por meio desta Portaria para equipes especializadas e estabelecimentos de saúde terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

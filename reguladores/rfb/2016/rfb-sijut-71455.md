@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71455/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71455/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71455"
-sha256_texto: "7f1b75167995f59b21ea7f8b7bd1eb3346f3ced68c93a1bfb51f6dd1f58a8076"
+sha256_texto: "2ece4484e078a7bcc538ecd722e700e8bf00a02406d35733804a302e2377d9bb"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 1, de 12 de janeiro de 2016
@@ -43,4 +43,5 @@ Duas parcelas alternadas sem recolhimento.
 
 Relação do CNPJ da pessoa jurídica excluída
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>80.661.655/0001-40 </p>  		</td>  		<td>  			<p>COMERCIO  			E REPRESENTACOES BORNHOLDT LTDA</p>  		</td>  	</tr>  </table>
+| 80.661.655/0001-40 | COMERCIO E REPRESENTACOES BORNHOLDT LTDA |
+| --- | --- |

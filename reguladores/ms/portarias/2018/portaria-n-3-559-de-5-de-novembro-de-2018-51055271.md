@@ -39,4 +39,9 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO DE GESTÃO</p></td><td><p>PORTARIA DE CREDENCIAMENTO</p></td><td><p>TIPO DE CEO</p></td></tr><tr><td><p>260890</p></td><td><p>PE</p></td><td><p>LIMOEIRO</p></td><td><p>6240429</p></td><td><p>MUNICIPAL</p></td><td><p>Portaria nº 227/GM/MS, de 12 de fevereiro de 2008</p></td><td><p>ALTERAÇÃO DE TIPO CEO II PARA CEO III</p></td></tr><tr><td><p>411520</p></td><td><p>PR</p></td><td><p>MARINGÁ</p></td><td><p>4054059</p></td><td><p>MUNICIPAL</p></td><td><p>Portaria nº 770, de 23 de dezembro de 2004</p><p>Portaria nº 411/GM/MS, de 04 de março de 2008</p></td><td><p>ALTERAÇÃO DE TIPO CEO II PARA CEO III</p></td></tr><tr><td><p>410690</p></td><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>2639483</p></td><td><p>MUNICIPAL</p></td><td><p>Portaria nº 132/SAS/MS, de 08 de março de 2005</p></td><td><p>ALTERAÇÃO DE TIPO CEO II PARA CEO III</p></td></tr><tr><td><p>421580</p></td><td><p>SC</p></td><td><p>SÃO BENTO DO SUL</p></td><td><p>6532187</p></td><td><p>MUNICIPAL</p></td><td><p>Portaria nº 174/GM/MS, de 29 de janeiro de 2008</p></td><td><p>ALTERAÇÃO DE TIPO CEO I PARA CEO II</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO DE GESTÃO | PORTARIA DE CREDENCIAMENTO | TIPO DE CEO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 260890 | PE | LIMOEIRO | 6240429 | MUNICIPAL | Portaria nº 227/GM/MS, de 12 de fevereiro de 2008 | ALTERAÇÃO DE TIPO CEO II PARA CEO III |
+| 411520 | PR | MARINGÁ | 4054059 | MUNICIPAL | Portaria nº 770, de 23 de dezembro de 2004<br>Portaria nº 411/GM/MS, de 04 de março de 2008 | ALTERAÇÃO DE TIPO CEO II PARA CEO III |
+| 410690 | PR | CURITIBA | 2639483 | MUNICIPAL | Portaria nº 132/SAS/MS, de 08 de março de 2005 | ALTERAÇÃO DE TIPO CEO II PARA CEO III |
+| 421580 | SC | SÃO BENTO DO SUL | 6532187 | MUNICIPAL | Portaria nº 174/GM/MS, de 29 de janeiro de 2008 | ALTERAÇÃO DE TIPO CEO I PARA CEO II |

@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "LXXVI - Portaria SECINT nº 512, de 29 de julho de 2019, publicada no D.O.U. de 1 de agosto de 2019:
 
-<table><tr></tr><tr><td><p><strong>CÓDIGO NCM</strong></p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3804.00.20</p></td><td><p>Lignossulfonatos</p></td><td><p>2%</p></td><td><p>72.000 toneladas</p></td><td><p>05/08/2019 a 04/08/2020</p></td></tr></table>
+| **CÓDIGO NCM** | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3804.00.20 | Lignossulfonatos | 2% | 72.000 toneladas | 05/08/2019 a 04/08/2020 |
 
 ...............................................................................
 
@@ -33,7 +35,9 @@ b) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CIII - Portaria SECINT nº 512, de 29 de julho de 2019, publicada no D.O.U. de 1 de agosto de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2933.69.91</p></td><td><p>Ametrina</p></td><td><p>2%</p></td><td><p>3.750 toneladas</p></td><td><p>05/08/2019 a 21/01/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2933.69.91 | Ametrina | 2% | 3.750 toneladas | 05/08/2019 a 21/01/2020 |
 
 ...............................................................................
 
@@ -43,7 +47,10 @@ b) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CXXXV - Portaria SECINT nº 512, de 29 de julho de 2019, publicada no D.O.U. de 1 de agosto de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3907.20.39</p></td><td><p>Outros</p></td><td><p>2%</p></td><td><p>2.000 toneladas</p></td><td><p>05/08/2019 a 04/08/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Poliacetal poliéter (Pape), em solução aquosa</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3907.20.39 | Outros | 2% | 2.000 toneladas | 05/08/2019 a 04/08/2020 |
+|  | Ex 001 - Poliacetal poliéter (Pape), em solução aquosa |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66031/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66031/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66031"
-sha256_texto: "bba3cb5e63bc92f9975bd2e819cca4509dd0c1cd5c8c6ceb88fbb3b2c9ad08c7"
+sha256_texto: "5d8ce5b8373d911948c2121ea05b2532d92a716e2cd303c093d87b5ae57f981f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 67, de 8 de julho de 2015
@@ -25,7 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA, no uso das atribuições qu
 
 **Art. 1º** Autorizar o fornecimento de 17.820 selos de controle tipo Vinho, cor amarela, para selagem pelo fabricante no exterior, à empresa ALL WINE COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO DE BEBIDAS LTDA, CNPJ nº 08.284.076/0001-06, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 09101/0101, na categoria de Importador, conforme discriminado abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto(em  			garrafas de vidro Características Físicas   			físicas</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>Qtd. </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Garrafas  			de 750 ml vinho tinto seco 2014</p>  		</td>  		<td>  			<p>Dos  			Fincas Cabernet Sauvignon Malbec 2014</p>  		</td>  		<td>  			<p>4.200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Garrafas  			de 750 ml vinho tinto seco 2014</p>  		</td>  		<td>  			<p>Dos  			Fincas Cabernet Sauvignon Merlot 2014</p>  		</td>  		<td>  			<p>4.200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Garrafas  			de 750 ml vinho tinto seco 2014</p>  		</td>  		<td>  			<p>Dos  			Fincas Malbec 2014</p>  		</td>  		<td>  			<p>4.200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Garrafas  			de 750 ml vinho branco seco 2013</p>  		</td>  		<td>  			<p>Dos  			Fincas Chardonnay 2013</p>  		</td>  		<td>  			<p>1.200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Garrafas  			de 750 ml vinho tinto seco 2013</p>  		</td>  		<td>  			<p>Viña  			Amália Reserva single Vineyard Caber Sauvignon   			</p>  		</td>  		<td>  			<p>1.920</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Garrafas  			de 750 ml vinho tinto seco 2012</p>  		</td>  		<td>  			<p>Viña  			Amália Gran Reserva Single Vineyard Malbec   			</p>  		</td>  		<td>  			<p>1.200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Garrafas  			de 750 ml vinho tinto seco 2010</p>  		</td>  		<td>  			<p>Carlos  			Basso Signature Blend 2010</p>  		</td>  		<td>  			<p>900</p>  		</td>  	</tr>  </table>
+| Produto(em garrafas de vidro Características Físicas físicas | MARCA COMERCIAL | Qtd. |
+| --- | --- | --- |
+| Garrafas de 750 ml vinho tinto seco 2014 | Dos Fincas Cabernet Sauvignon Malbec 2014 | 4.200 |
+| Garrafas de 750 ml vinho tinto seco 2014 | Dos Fincas Cabernet Sauvignon Merlot 2014 | 4.200 |
+| Garrafas de 750 ml vinho tinto seco 2014 | Dos Fincas Malbec 2014 | 4.200 |
+| Garrafas de 750 ml vinho branco seco 2013 | Dos Fincas Chardonnay 2013 | 1.200 |
+| Garrafas de 750 ml vinho tinto seco 2013 | Viña Amália Reserva single Vineyard Caber Sauvignon | 1.920 |
+| Garrafas de 750 ml vinho tinto seco 2012 | Viña Amália Gran Reserva Single Vineyard Malbec | 1.200 |
+| Garrafas de 750 ml vinho tinto seco 2010 | Carlos Basso Signature Blend 2010 | 900 |
 
 **Art. 2º** O presente Ato Declaratório entra em vigor na data de sua publicação no Diário Oficial da União.
 

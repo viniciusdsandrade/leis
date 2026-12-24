@@ -23,7 +23,22 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL - SUBSTITUTO, no uso da comp
 
 **Art. 1º** Reconhecer, em decorrência de Estiagem, COBRADE: 1.4.1.1.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Amapá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Calçoene</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>Ferreira Gomes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>Itaubal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>Laranjal do Jari</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>Macapá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>Mazagão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>Oiapoque</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>Pedra Branca do Amapari</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Porto Grande</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Pracuúba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Santana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Serra do Navio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Vitória do Jari</p></td>     </tr>    </tbody>   </table>
+| Nº | MUNICÍPIOS |
+| --- | --- |
+| 01 | Amapá |
+| 02 | Calçoene |
+| 03 | Ferreira Gomes |
+| 04 | Itaubal |
+| 05 | Laranjal do Jari |
+| 06 | Macapá |
+| 07 | Mazagão |
+| 08 | Oiapoque |
+| 09 | Pedra Branca do Amapari |
+| 10 | Porto Grande |
+| 11 | Pracuúba |
+| 12 | Santana |
+| 13 | Serra do Navio |
+| 14 | Vitória do Jari |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

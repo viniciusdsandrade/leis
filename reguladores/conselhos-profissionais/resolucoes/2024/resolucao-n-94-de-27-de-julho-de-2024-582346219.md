@@ -57,7 +57,22 @@ Parágrafo Único - Passado o prazo de 60 (sessenta) dias referido no caput dest
 
 **§ 1º** - O valor referido no caput deste artigo poderá ser pago conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>PESSOA FÍSICA PROPORCIONAL - REINSCRIÇÃO E NOVOS REGISTROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Em até 3 (três) vezes, de acordo com o mês da solicitação e nos seguintes valores:</p></td>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 603,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 552,81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MARÇO</p></td>      <td rowspan="1" colspan="1"><p>R$ 502,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ABRIL</p></td>      <td rowspan="1" colspan="1"><p>R$ 452,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Em até 2 (duas) vezes, de acordo com o mês da solicitação e nos seguintes valores:</p></td>      <td rowspan="1" colspan="1"><p>MAIO</p></td>      <td rowspan="1" colspan="1"><p>R$ 402,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>JUNHO</p></td>      <td rowspan="1" colspan="1"><p>R$ 351,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>JULHO</p></td>      <td rowspan="1" colspan="1"><p>R$ 301,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>      <td rowspan="1" colspan="1"><p>R$ 251,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>À vista, em parcela única, de acordo com o mês da solicitação e nos seguintes valores:</p></td>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 201,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 150,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 100,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 50,26</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">PESSOA FÍSICA PROPORCIONAL - REINSCRIÇÃO E NOVOS REGISTROS</td></tr>
+<tr><td>Em até 3 (três) vezes, de acordo com o mês da solicitação e nos seguintes valores:</td><td>JANEIRO</td><td>R$ 603,07</td></tr>
+<tr><td></td><td>FEVEREIRO</td><td>R$ 552,81</td></tr>
+<tr><td></td><td>MARÇO</td><td>R$ 502,56</td></tr>
+<tr><td></td><td>ABRIL</td><td>R$ 452,30</td></tr>
+<tr><td>Em até 2 (duas) vezes, de acordo com o mês da solicitação e nos seguintes valores:</td><td>MAIO</td><td>R$ 402,05</td></tr>
+<tr><td></td><td>JUNHO</td><td>R$ 351,79</td></tr>
+<tr><td></td><td>JULHO</td><td>R$ 301,54</td></tr>
+<tr><td></td><td>AGOSTO</td><td>R$ 251,28</td></tr>
+<tr><td>À vista, em parcela única, de acordo com o mês da solicitação e nos seguintes valores:</td><td>SETEMBRO</td><td>R$ 201,02</td></tr>
+<tr><td></td><td>OUTUBRO</td><td>R$ 150,77</td></tr>
+<tr><td></td><td>NOVEMBRO</td><td>R$ 100,51</td></tr>
+<tr><td></td><td>DEZEMBRO</td><td>R$ 50,26</td></tr>
+</table>
 
 **§ 2º** - A reativação de registro estará condicionada ao cumprimento das obrigações legais e regimentais, e ainda ao pagamento da anuidade proporcional ao ano vigente, levando-se em conta a data do requerimento.
 

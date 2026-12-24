@@ -23,6 +23,9 @@ Homologar o resultado do Processo Seletivo Simplificado destinado à contrataç�
 
 ## ANEXO I — CURSO/DISCIPLINA: MATEMÁTICA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº. INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>016</p></td>      <td rowspan="1" colspan="1"><p>ADALTO SPEROTO</p></td>      <td rowspan="1" colspan="1"><p>60,90</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>012</p></td>      <td rowspan="1" colspan="1"><p>JOANNA D'ARC NOGUEIRA VELOSO</p></td>      <td rowspan="1" colspan="1"><p>46,10</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Nº. INSCRIÇÃO | NOME | PONTUAÇÃO | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 016 | ADALTO SPEROTO | 60,90 | 1º |
+| 012 | JOANNA D'ARC NOGUEIRA VELOSO | 46,10 | 2º |
 
 ANDERSON ROZENO BOZETTI BATISTA

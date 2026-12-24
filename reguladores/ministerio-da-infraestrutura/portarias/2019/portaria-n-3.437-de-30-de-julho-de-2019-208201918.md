@@ -33,7 +33,9 @@ JAMIL MEGID JUNIOR
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: AMAPÁ</p><p>Processo nº 50000.037720/2018-36</p></td></tr></table>
+Unidade da Federação: AMAPÁ
+
+Processo nº 50000.037720/2018-36
 
 PROGRAMA DE TRABALHO PARA 2019 - 1ª alteração
 
@@ -45,24 +47,44 @@ Relação de Empreendimentos
 
 A - Programa de Obras de Artes Especiais
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Extensão/m</p></td><td><p>Custo</p><p>(R$1,00)</p></td></tr><tr><td><p>Diversas</p></td><td><p>Reforma/Reconstrução de Pontes em Madeira de Lei</p><p>Malha rodoviária do Estado do Amapá</p></td><td><p>153,00</p></td><td><p>2.753.444,61</p></td></tr><tr><td><p>AP-020</p></td><td><p>Execução de Obra de Arte Especial sobre a Lagoa dos Índios.</p><p>Cidade de Macapá - Cidade de Santana</p></td><td><p></p><p>50,00</p></td><td><p></p><p>5.848.157,12</p></td></tr><tr><td><p>Total Geral do Programa:</p></td><td><p>203,00</p></td><td><p>8.601.601,73</p></td></tr></table>
+| Rodovia | Trecho | Extensão/m | Custo<br>(R$1,00) |
+| --- | --- | --- | --- |
+| Diversas | Reforma/Reconstrução de Pontes em Madeira de Lei<br>Malha rodoviária do Estado do Amapá | 153,00 | 2.753.444,61 |
+| AP-020 | Execução de Obra de Arte Especial sobre a Lagoa dos Índios.<br>Cidade de Macapá - Cidade de Santana | 50,00 | 5.848.157,12 |
+| Total Geral do Programa: | 203,00 | 8.601.601,73 |  |
 
 B - Programa de Elaboração de Estudos e Projetos
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Extensão/ k m</p></td><td><p>Custo</p><p>(R$1,00)</p></td></tr><tr><td><p>AP-010.</p></td><td><p>Elaboração de Projeto Executivo de Engenharia para Restauração do Pavimento e Melhoramentos Marco Zero do Equador - Igarapé da Fortaleza</p></td><td><p>11,04</p></td><td><p>1.300.232,52</p></td></tr><tr><td><p>Total do Programa:</p></td><td><p>11,04</p></td><td><p>1.300.232,52</p></td></tr></table>
+| Rodovia | Trecho | Extensão/ k m | Custo<br>(R$1,00) |
+| --- | --- | --- | --- |
+| AP-010. | Elaboração de Projeto Executivo de Engenharia para Restauração do Pavimento e Melhoramentos Marco Zero do Equador - Igarapé da Fortaleza | 11,04 | 1.300.232,52 |
+| Total do Programa: | 11,04 | 1.300.232,52 |  |
 
 C - Programa de Aquisição de Insumos
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Extensão/ k m</p></td><td><p>Custo</p><p>(R$1,00)</p></td></tr><tr><td><p>AP-020</p></td><td><p>Aquisição de insumos para execução das obras de</p><p>alargamento da Rodovia</p><p>Entroncamento da Rodovia AP-440 - Entroncamento</p><p>da Av. Santana</p></td><td><p>11,56</p></td><td><p>2.299.831,50</p></td></tr><tr><td><p>Total do Programa :</p></td><td><p>11,56</p></td><td><p>2.299.831,50</p></td></tr></table>
+| Rodovia | Trecho | Extensão/ k m | Custo<br>(R$1,00) |
+| --- | --- | --- | --- |
+| AP-020 | Aquisição de insumos para execução das obras de<br>alargamento da Rodovia<br>Entroncamento da Rodovia AP-440 - Entroncamento<br>da Av. Santana | 11,56 | 2.299.831,50 |
+| Total do Programa : | 11,56 | 2.299.831,50 |  |
 
 D - Programa de Aquisição de Equipamentos
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Extensão</p></td><td><p>Custo</p><p>(R$1,00)</p></td></tr><tr><td><p>Diversos</p></td><td><p>Aquisição de Equipamentos para produção e aplicação de Massa Asfáltica em Rodovias Estaduais.</p><p>Malha rodoviária do Estado do Amapá</p></td><td><p>---</p></td><td><p>3.820.000,00</p></td></tr><tr><td><p>Total do Programa:</p></td><td><p>3.820.000,00</p></td></tr></table>
+| Rodovia | Trecho | Extensão | Custo<br>(R$1,00) |
+| --- | --- | --- | --- |
+| Diversos | Aquisição de Equipamentos para produção e aplicação de Massa Asfáltica em Rodovias Estaduais.<br>Malha rodoviária do Estado do Amapá | --- | 3.820.000,00 |
+| Total do Programa: | 3.820.000,00 |  |  |
 
-<table><tr></tr><tr><td><p>Total Geral do Programa de Trabalho: 16.021.665,75</p></td></tr></table>
+Total Geral do Programa de Trabalho: 16.021.665,75
 
 CRONOGRAMA FINANCEIRO
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>Discriminação</p></td><td><p>Trimestre</p></td><td><p>Total</p><p>Programa</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td><p></p></td></tr><tr><td><p>A - Programa</p><p>Obras de Artes</p><p>Especiais</p></td><td><p>689.187,19</p></td><td><p>688.085,82</p></td><td><p>3.611.579,56</p></td><td><p>3.612.749,19</p></td><td><p>8.601.601,73</p></td></tr><tr><td><p>B - Programa</p><p>Elaboração de</p><p>Estudos e</p><p>Projetos</p></td><td><p>0,00</p></td><td><p>0,00</p></td><td><p>649.986,24</p></td><td><p>650.246,28</p></td><td><p>1.300.232,52</p></td></tr><tr><td><p>C - Programa</p><p>Aquisição de</p><p>Insumos</p></td><td><p>0,00</p></td><td><p>0,00</p></td><td><p>1.149.915,75</p></td><td><p>1.149.915,75</p></td><td><p>2.299.831,50</p></td></tr><tr><td><p>C - Programa</p><p>Programa de</p><p>Aquisição de</p><p>Equipamentos</p></td><td><p>0,00</p></td><td><p>0,00</p></td><td><p>3.820.000,00</p></td><td><p>0,00</p></td><td><p>3.820.000,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>689.187,19</p></td><td><p>688.085,82</p></td><td><p>9.231.481,55</p></td><td><p>5.412.911,22</p></td><td><p>16.021.665,75</p></td></tr></table>
+| Discriminação | Trimestre | Total<br>Programa |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 2º | 3º | 4º |  |
+| A - Programa<br>Obras de Artes<br>Especiais | 689.187,19 | 688.085,82 | 3.611.579,56 | 3.612.749,19 | 8.601.601,73 |
+| B - Programa<br>Elaboração de<br>Estudos e<br>Projetos | 0,00 | 0,00 | 649.986,24 | 650.246,28 | 1.300.232,52 |
+| C - Programa<br>Aquisição de<br>Insumos | 0,00 | 0,00 | 1.149.915,75 | 1.149.915,75 | 2.299.831,50 |
+| C - Programa<br>Programa de<br>Aquisição de<br>Equipamentos | 0,00 | 0,00 | 3.820.000,00 | 0,00 | 3.820.000,00 |
+| Total Geral | 689.187,19 | 688.085,82 | 9.231.481,55 | 5.412.911,22 | 16.021.665,75 |

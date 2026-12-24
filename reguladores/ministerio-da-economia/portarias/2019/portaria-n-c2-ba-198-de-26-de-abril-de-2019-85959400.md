@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa Fiscal Tecnologia e Automação Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 00.113.691/0001-30, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguinte produto e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Aparelho para medição e registro de velocidade de veículos automotores, em vias públicas, baseado em técnica digital</p></td><td><p>FSC110-12V-XXX; FSC110-12V-XXX-POSTE; FSC110-12V-XXX-PÓRTICO; FSC110-220V-XXX; FSC110-220V-XXX-POSTE; FSC110-220V-XXX-PÓRTICO; FSCII-12V-XXX; FSCII-12V-XXX-POSTE; FSCII-12V-XXX-PÓRTICO;</p></td></tr><tr><td></td><td><p>FSCII-220V-XXX; FSCII-220V-XXX-POSTE; FSCII-220V--XXX-PÓRTICO; FSC-12V-XXX; FSC-12V-XXX-POSTE; FSC-12V-XXX-PÓRTICO; FSC-220V-XXX; FSC-220V-XXX-POSTE; FSC-220V-XXX-PÓRTICO</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Aparelho para medição e registro de velocidade de veículos automotores, em vias públicas, baseado em técnica digital | FSC110-12V-XXX; FSC110-12V-XXX-POSTE; FSC110-12V-XXX-PÓRTICO; FSC110-220V-XXX; FSC110-220V-XXX-POSTE; FSC110-220V-XXX-PÓRTICO; FSCII-12V-XXX; FSCII-12V-XXX-POSTE; FSCII-12V-XXX-PÓRTICO; |
+|  | FSCII-220V-XXX; FSCII-220V-XXX-POSTE; FSCII-220V--XXX-PÓRTICO; FSC-12V-XXX; FSC-12V-XXX-POSTE; FSC-12V-XXX-PÓRTICO; FSC-220V-XXX; FSC-220V-XXX-POSTE; FSC-220V-XXX-PÓRTICO |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

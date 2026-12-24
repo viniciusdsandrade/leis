@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46296/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46296/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46296"
-sha256_texto: "4e8e9eb482f36b655c0c652f1833dbbd9dfacb142b1ca2ead536176a5d8e6f26"
+sha256_texto: "a26e02f20f052a7faeaab0bbcf6ec5cbd844219f2e1e2f5bcc3196e6297ddb78"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 105, de 20 de setembro de 2013
@@ -25,7 +25,10 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 37-inciso II e 39-inciso II da Instrução Normativa RFB nº 1183, em virtude de não terem sido localizadas no endereço informado, após diligência realizada:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO </p>    </td>    <td>    <p>INSCRIÇÃO CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>11773.720001/2013-72 </p>    </td>    <td>    <p>01.530.845/0001-51 </p>    </td>    <td>    <p>4 PONTOS ESTUDIO GRAFICO E    PAPEIS LTDA. -ME </p>    </td>   </tr>   <tr>    <td>    <p>11773.720002/2013-17 </p>    </td>    <td>    <p>06.923.123/0001-80 </p>    </td>    <td>    <p>GOLDPEL COMERCIO DE PAPEIS    LTDA. </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 11773.720001/2013-72 | 01.530.845/0001-51 | 4 PONTOS ESTUDIO GRAFICO E PAPEIS LTDA. -ME |
+| 11773.720002/2013-17 | 06.923.123/0001-80 | GOLDPEL COMERCIO DE PAPEIS LTDA. |
 
 **Art. 2º** Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

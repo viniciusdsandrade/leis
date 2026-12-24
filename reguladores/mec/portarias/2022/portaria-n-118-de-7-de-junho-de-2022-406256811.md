@@ -25,6 +25,8 @@ Homologar o Resultado Final do Processo Seletivo Simplificado destinado à contr
 
 Área de Estudo/Disciplina: GESTÃO - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>INSC.</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL DE PONTOS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CLASSIFICAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>G-34</p></td>      <td rowspan="1" colspan="1"><p>Marcelo de Oliveira Garcia</p></td>      <td rowspan="1" colspan="1"><p>67,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| **INSC.** | **NOME** | **TOTAL DE PONTOS** | **CLASSIFICAÇÃO** |
+| --- | --- | --- | --- |
+| G-34 | Marcelo de Oliveira Garcia | 67,20 | 1º |
 
 FABIO LYRIO SANTOS

@@ -59,4 +59,7 @@ ADEILSON CAVALCANTE
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MG</p></td><td><p>RIBEIRAO DAS NEVES</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE RIBEIRAO DAS NEVES</p></td><td><p>01122377000118001</p></td><td><p>3.100.000,00</p></td><td><p>0000</p></td><td><p>10302201585350001</p></td></tr><tr><td></td><td></td><td><p>TOTAL</p></td><td><p>1 PROPOSTA(S)</p></td><td><p>3.100.000,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | RIBEIRAO DAS NEVES | FUNDO MUNICIPAL DE SAUDE DE RIBEIRAO DAS NEVES | 01122377000118001 | 3.100.000,00 | 0000 | 10302201585350001 |
+|  |  | TOTAL | 1 PROPOSTA(S) | 3.100.000,00 |  |  |

@@ -25,7 +25,10 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atribuição que l
 
 I - 2ª Reformulação do CFMV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>40.502.299,29</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>39.685.364,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>34.506.700,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>35.323.634,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>75.008.999,29</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>75.008.999,29</p></td>     </tr>    </tbody>   </table>
+| Receitas Correntes | 40.502.299,29 | Despesas Correntes | 39.685.364,54 |
+| --- | --- | --- | --- |
+| Receitas de Capital | 34.506.700,00 | Despesas de Capital | 35.323.634,75 |
+| TOTAL | 75.008.999,29 | TOTAL | 75.008.999,29 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

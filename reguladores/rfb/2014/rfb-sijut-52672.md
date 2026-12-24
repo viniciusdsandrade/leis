@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52672/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52672/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52672"
-sha256_texto: "05f69c97fac54da3a57f8b90861cd2b7de8e21b66c5e8e429994fa63d7f92128"
+sha256_texto: "baeee521b5933ee32d47071eaed8f1abcef0c25e18413ffc222ab32488c27673"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 28, de 20 de maio de 2014
@@ -29,6 +29,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA - SANTA CATARINA, no uso das
 
 **Art. 3º** Este ato entra em vigor na data de sua publicação.
 
-<table>   <tr>    <td>    <p>Pessoa Jurídica</p>    </td>    <td>    <p>CNPJ N.º</p>    </td>   </tr>   <tr>    <td>    <p>GENUTRI COMERCIO DE SEMEN LTDA</p>    </td>    <td>    <p>20.106.637/0001-74</p>    </td>   </tr>  </table>
+| Pessoa Jurídica | CNPJ N.º |
+| --- | --- |
+| GENUTRI COMERCIO DE SEMEN LTDA | 20.106.637/0001-74 |
 
 OTTO MARESCH

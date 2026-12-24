@@ -33,7 +33,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde do Departamento 
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir descrito, como Unidade Especializada em DRC com TRS/Diálise tipo IV com hemodiálise e como Unidade Especializada em DRC com TRS/Diálise tipo IV com diálise peritoneal, códigos 15.13 e 15.14:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>44.782.779/0001-10</p></td><td><p>2092611</p></td><td><p>SANTA CASA DE MISERICÓRDIA DE BARRETOS/BARRETOS/ SP</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 44.782.779/0001-10 | 2092611 | SANTA CASA DE MISERICÓRDIA DE BARRETOS/BARRETOS/ SP |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação-FAEC no montante anual de R$ 794.678,04 (setecentos e noventa e quatro mil, seiscentos e setenta e oito reais e quatro centavos), ao Estado de São Paulo e Município de Barretos (SP), destinado ao custeio da Nefrologia.
 

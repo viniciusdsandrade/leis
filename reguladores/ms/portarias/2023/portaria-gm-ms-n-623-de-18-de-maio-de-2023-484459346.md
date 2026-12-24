@@ -49,4 +49,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Estabelecimento</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>Valor Incentivo Financeiro 100% SUS ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>231340</p></td>      <td rowspan="1" colspan="1"><p>TIANGUA</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MATERNIDADE MADALENA NUNES</p></td>      <td rowspan="1" colspan="1"><p>2560852</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>160204</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.412.379,37</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | Município | Estabelecimento | CNES | GESTÃO | PROPOSTA SAIPS | Valor Incentivo Financeiro 100% SUS ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | 231340 | TIANGUA | HOSPITAL MATERNIDADE MADALENA NUNES | 2560852 | MUNICIPAL | 160204 | R$ 1.412.379,37 |

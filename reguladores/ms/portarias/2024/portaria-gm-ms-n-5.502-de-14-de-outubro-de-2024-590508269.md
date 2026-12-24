@@ -37,12 +37,31 @@ NÍSIA TRINDADE LIMA
 
 Parâmetro para aplicação do recurso
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Moradores</p></td>      <td rowspan="1" colspan="3"><p>SRT tipo I</p></td>      <td rowspan="1" colspan="3"><p>SRT tipo II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Serviço (R$)</p></td>      <td rowspan="1" colspan="1"><p>Profissional (R$)</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>      <td rowspan="1" colspan="1"><p>Serviço (R$)</p></td>      <td rowspan="1" colspan="1"><p>Profissional (R$)</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nº de Moradores</td><td colspan="3">SRT tipo I</td><td colspan="3">SRT tipo II</td></tr>
+<tr><td></td><td>Serviço (R$)</td><td>Profissional (R$)</td><td>Total (R$)</td><td>Serviço (R$)</td><td>Profissional (R$)</td><td>Total (R$)</td></tr>
+<tr><td>X</td><td>80%</td><td>20%</td><td>100%</td><td>80%</td><td>20%</td><td>100%</td></tr>
+</table>
 
 ## ANEXO II — Tabela 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SRT I</p></td>      <td rowspan="1" colspan="1"><p>Número de Moradores</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.626,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.533,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>R$ 11.439,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.346,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.253,20</p></td>     </tr>    </tbody>   </table>
+| SRT I | Número de Moradores | Valor |
+| --- | --- | --- |
+|  | 4 | R$ 7.626,60 |
+|  | 5 | R$ 9.533,25 |
+|  | 6 | R$ 11.439,90 |
+|  | 7 | R$ 13.346,55 |
+|  | 8 | R$ 15.253,20 |
 
 Tabela 3
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SRT II</p></td>      <td rowspan="1" colspan="1"><p>Número de Moradores</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.202,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.253,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>R$ 18.303,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>R$ 21.354,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>R$ 24.405,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>R$ 27.455,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>R$ 30.506,40</p></td>     </tr>    </tbody>   </table>
+| SRT II | Número de Moradores | Valor |
+| --- | --- | --- |
+|  | 4 | R$ 12.202,56 |
+|  | 5 | R$ 15.253,20 |
+|  | 6 | R$ 18.303,84 |
+|  | 7 | R$ 21.354,48 |
+|  | 8 | R$ 24.405,12 |
+|  | 9 | R$ 27.455,76 |
+|  | 10 | R$ 30.506,40 |

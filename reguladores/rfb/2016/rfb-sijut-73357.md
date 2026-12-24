@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73357/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73357/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73357"
-sha256_texto: "1f6c36bdecac88ce54b550f049c1ab6cc2cd4889b9a5fdf3878026f4fd26fe19"
+sha256_texto: "950b2c8df97d1d9ce13dca016371444ca56ee711c0cebc3ce5142a8ee8cf7b98"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JNE nº 6, de 27 de abril de 2016
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUAZAEIRO DO NORTE – CE, no uso das
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Preço  			de Venda-R$</p>  		</td>  		<td>  			<p>Tipo  			Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA  			COM 40º GL</p>  		</td>  		<td>  			<p>22084000</p>  		</td>  		<td>  			<p>CHORO  			DA MOENDA</p>  		</td>  		<td>  			<p>7,30</p>  		</td>  		<td>  			<p>GARRAFAS  			DE VIDRO</p>  		</td>  		<td>  			<p>960  			ml</p>  		</td>  	</tr>  </table>
+| Produto | Classificação Fiscal | Marca Comercial | Preço de Venda-R$ | Tipo Recipiente | Capacidade Recipiente |
+| --- | --- | --- | --- | --- | --- |
+| CACHAÇA COM 40º GL | 22084000 | CHORO DA MOENDA | 7,30 | GARRAFAS DE VIDRO | 960 ml |
 
 **Art. 2.º** O Registro Especial conferido por este ato se refere somente ao estabelecimento matriz. Sua extensão a outros estabelecimentos industriais da empresa dependerá de novo ato concessivo, junto à Delegacia ou Inspetoria da Receita Federal de jurisdição correspondente;
 

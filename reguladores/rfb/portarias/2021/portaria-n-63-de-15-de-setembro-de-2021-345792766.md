@@ -73,4 +73,7 @@ JOSÉ BARROSO TOSTES NETO
 
 ## ANEXO I — COORDENADORES DO GRUPO NACIONAL DE INVESTIGAÇÃO - GNI
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Matrícula</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Cargo</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Nome</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Exercício</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1537665</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>AFRFB</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Valdonel Lopes de Almeida Junior</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Codis/Coger</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1539986</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>AFRFB</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Luciano Almeida Carinhanha</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Escor07</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Cargo | Nome | Exercício |
+| --- | --- | --- | --- |
+| 1537665 | AFRFB | Valdonel Lopes de Almeida Junior | Codis/Coger |
+| 1539986 | AFRFB | Luciano Almeida Carinhanha | Escor07 |

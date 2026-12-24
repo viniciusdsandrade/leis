@@ -27,4 +27,31 @@ Helena Pan Rugeri
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcides Luis Marchesan</p></td>      <td rowspan="1" colspan="1"><p>17431</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alisson Medeiros</p></td>      <td rowspan="1" colspan="1"><p>18284</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Andrieli Bernardi Balansin</p></td>      <td rowspan="1" colspan="1"><p>18123</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bruno Prates Soares</p></td>      <td rowspan="1" colspan="1"><p>17532</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cássio da Rosa</p></td>      <td rowspan="1" colspan="1"><p>16628</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cícero Conceição Kern</p></td>      <td rowspan="1" colspan="1"><p>17962</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cristiano Zaparoli</p></td>      <td rowspan="1" colspan="1"><p>17614</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eduarda de Freitas Conceição</p></td>      <td rowspan="1" colspan="1"><p>17772</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eduardo Alves Fardin</p></td>      <td rowspan="1" colspan="1"><p>17956</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eliton Joel Biselo de Souza</p></td>      <td rowspan="1" colspan="1"><p>18185</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estela Marx Maier</p></td>      <td rowspan="1" colspan="1"><p>10987</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Euclides Caieron Moreira</p></td>      <td rowspan="1" colspan="1"><p>18310</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernanda Sanhudo Palmezan</p></td>      <td rowspan="1" colspan="1"><p>17898</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernanda Sophia Schöfer</p></td>      <td rowspan="1" colspan="1"><p>18154</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Geovani da Silva</p></td>      <td rowspan="1" colspan="1"><p>14333</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Helen Di Franco Lemos</p></td>      <td rowspan="1" colspan="1"><p>17397</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ilde Bonetti</p></td>      <td rowspan="1" colspan="1"><p>9751</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jeann Rischard Soares Acunha</p></td>      <td rowspan="1" colspan="1"><p>17605</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Joana Paludo</p></td>      <td rowspan="1" colspan="1"><p>14251</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Júlia Somavilla Lignon</p></td>      <td rowspan="1" colspan="1"><p>17451</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luiza Pires Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>17522</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marlize Araújo Garcia</p></td>      <td rowspan="1" colspan="1"><p>18400</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mateus da Silva Bevilacqua</p></td>      <td rowspan="1" colspan="1"><p>18230</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nereu Ferreira da Silva</p></td>      <td rowspan="1" colspan="1"><p>18622</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paola Juchem</p></td>      <td rowspan="1" colspan="1"><p>17713</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paulo Artur Konrad</p></td>      <td rowspan="1" colspan="1"><p>8805</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| Alcides Luis Marchesan | 17431 | RS |
+| Alisson Medeiros | 18284 | RS |
+| Andrieli Bernardi Balansin | 18123 | RS |
+| Bruno Prates Soares | 17532 | RS |
+| Cássio da Rosa | 16628 | RS |
+| Cícero Conceição Kern | 17962 | RS |
+| Cristiano Zaparoli | 17614 | RS |
+| Eduarda de Freitas Conceição | 17772 | RS |
+| Eduardo Alves Fardin | 17956 | RS |
+| Eliton Joel Biselo de Souza | 18185 | RS |
+| Estela Marx Maier | 10987 | RS |
+| Euclides Caieron Moreira | 18310 | RS |
+| Fernanda Sanhudo Palmezan | 17898 | RS |
+| Fernanda Sophia Schöfer | 18154 | RS |
+| Geovani da Silva | 14333 | RS |
+| Helen Di Franco Lemos | 17397 | RS |
+| Ilde Bonetti | 9751 | RS |
+| Jeann Rischard Soares Acunha | 17605 | RS |
+| Joana Paludo | 14251 | RS |
+| Júlia Somavilla Lignon | 17451 | RS |
+| Luiza Pires Ribeiro | 17522 | RS |
+| Marlize Araújo Garcia | 18400 | RS |
+| Mateus da Silva Bevilacqua | 18230 | RS |
+| Nereu Ferreira da Silva | 18622 | RS |
+| Paola Juchem | 17713 | RS |
+| Paulo Artur Konrad | 8805 | RS |

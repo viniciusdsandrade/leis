@@ -185,10 +185,244 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 61/25, efeitos a partir de 0
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>POSIÇÃO (NCM)</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>32149000</p> </td> <td> <p>ARGAMASSA /REJUNTAMENTO/GRAUTH</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>3917</p> </td> <td> <p>TUBOS, MANGUEIRAS EM GERAL, REGISTROS, BOLSAS, SPUDS, GRELHAS, TORNEIRAS e CONDUÍTES (ELETRODUTOS), TODOS DE PLÁSTICO.</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>3917</p> </td> <td> <p>CONEXÕES, SIFÕES (INCLUSIVE CAIXAS SIFONADAS), VÁLVULAS, ADAPTADORES, BUCHAS, CAPS, COLARES, CONECTORES, CURVAS, FLANGES, JOELHOS, JUNÇÕES, LUVAS, JUNTAS, NIPLES, VÁLVULAS, PLUGUES, PONTEIRAS, PROLONGAMENTOS, REDUÇÕES, TES, CACHIMBOS, CRUZETAS, UNIÕES, ENGATES e KIT'S CAVALETES, TODOS DE PLÁSTICO (ACESSÓRIOS)</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>39201000</p> </td> <td> <p>TIRA E PELICULA, DE PLASTICOS NÃO ALVEOLARES LONA PLASTICA</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>39211900</p> </td> <td> <p>MANTA PARA ISOLACAO TERMICA</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>3922</p> </td> <td> <p>BIDÊS, BANHEIRAS, SANITÁRIOS, BACIAS SANITÁRIAS, LAVATÓRIOS, ASSENTOS, TAMPAS, MICTÓRIOS, COLUNAS, CAIXAS DE DESCARGA, TANQUES, TODOS DE PLÁSTICO</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>39249000</p> </td> <td> <p>CAIXA TERMICA/GARRAFA TERMICA</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>39259000</p> </td> <td> <p>CONEXOES P/CANALETA DE FIO, BOCAL P/ PVC P/ CALHA D'AGUA, CABECEIRA PVC P/ CALHA D'AGUA, EMENDA PVC P/ CALHA D'AGUA, SUPORTE PVC P/ CALHA D'AGUA E COTOVELO PVC P/ CALHA D'AGUA</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>39269090</p> </td> <td> <p>PLACA P/ INTERRUPTOR LUZ ESPACADOR PLASTICO P/ BLOCO VIDRO BANDEJA PLASTICA</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>6910</p> </td> <td> <p>PIAS, LAVATÓRIOS, BACIAS, CUBAS, COLUNAS, BANHEIRAS, BIDÊS, SANITÁRIOS, TAMPAS, CAIXAS DE DESCARGA, MICTÓRIOS, CONJUNTOS, PAPELEIRAS, SABONETEIRAS e TANQUES, TODOS DE CERÂMICA</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>6912</p> </td> <td> <p>LOUÇAS e OUTROS ARTIGOS DE USO DOMÉSTICO E ARTIGOS DE HIGIENE OU DE TOUCADOR (ACESSÓRIOS, CABIDES, LAVATÓRIOS, PAPELEIRAS), TODOS DE CERÂMICA</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>70169000</p> </td> <td> <p>BLOCO VIDRO/TIJOLO DE VIDRO/TELHA DE VIDRO</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>72142000</p> </td> <td> <p>FERRO C-60, CA-50 VER OUTROS</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>72171090</p> </td> <td> <p>ARAME RECOZIDO</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>72172090</p> </td> <td> <p>ARAME GALVANIZADO</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>73063000</p> </td> <td> <p>TUBO GALVANIZADO</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>73071910</p> </td> <td> <p>CONEXOES GALVANIZADAS</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>73102190</p> </td> <td> <p>CUBAS INOX</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>73241000</p> </td> <td> <p>CUBAS INOX, MICTORIO INOX, PIAS INOX, TANQUES INOX</p> </td> </tr><tr><td colspan="3"> <p>Revogado o item 20 pelo Prot. ICMS 78/26, efeitos a partir de 01.08.26.</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>REVOGADO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada pelo Prot. ICMS 61/25, efeitos de 01.01.26 até 31.07.26.</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>74111010</p> </td> <td> <p>TUBO DE COBRE</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>74111090</p> </td> <td> <p>TUBO LIGAÇAO DE METAL</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>74112110</p> </td> <td> <p>TUBO LIGACAO P/ BACIA AJUST'AVEL</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>7308</p> </td> <td> <p>PORTAS, PORTAIS, POSTIGOS, JANELAS, VITRÔS, VENEZIANAS e ARCOS, TODOS DE FERRO OU AÇO</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>74122000</p> </td> <td> <p>VALVULA P/ LAVATORIO, P/ PIA, P/ TANQUE, SIFAO METALICO, ANEL BORRACHA P/ SIFAO ECONEXOES DE COBRE</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>74153200</p> </td> <td> <p>PARAFUSOS P/ FIXAÇAO</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>74182000</p> </td> <td> <p>SOBONETEIRAS METAL, PAPELEIRAS DE METAL, PRATELEIRAS DE METAL, TOALHEIROS DE METAL, ALÇA APOIO DE METAL, CHUVEIRO DUCHA DE METAL, DUCHA DE METAL C/ REGISTRO, DUCHA METAL S/ REGISTRO KIT ACESSORIOS</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>83011000</p> </td> <td> <p>CADEADOS</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>83014000</p> </td> <td> <p>FECHADURAS E TRAVAS</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>83016000</p> </td> <td> <p>MAÇANETAS</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>83021000</p> </td> <td> <p>DOBRADIÇAS FIXADOR P/ PORTA</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>8307900</p> </td> <td> <p>TUBO LIGAÇÃO FLEXIVEL</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>8481</p> </td> <td> <p>METAIS HIDRO-SANITÁRIOS: TORNEIRAS, SIFÕES, VÁLVULAS, REGISTROS, MISTURADORES, ENGATES, DUCHAS FRIAS E CUBAS</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>73089090</p> </td> <td> <p>OUTROS</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>73262000</p> </td> <td> <p>ALÇAS / LAÇOS / EMENDAS SECCIONADORAS</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>76090000</p> </td> <td> <p>CAIXA S/ ROSCA / TAMPA / REDUÇÃO</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>7616909999</p> </td> <td> <p>CAIXA</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>73071920</p> </td> <td> <p>LUVA FERRO ZINCADA E CURVAS</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>76169900</p> </td> <td> <p>ESCADA RESIDENCIAL</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>39173229</p> </td> <td> <p>DUTO FLEX - MANGUEIRAS</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>39173300</p> </td> <td> <p>DUTO FLEX</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>39174010</p> </td> <td> <p>DUTO FLEX</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>39174090</p> </td> <td> <p>DUTO FLEX</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>39269090</p> </td> <td> <p>TSO ABRAÇADEIRA</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>POSIÇÃO (NCM)</td><td>DESCRIÇÃO</td></tr>
+<tr><td>1</td><td>32149000</td><td>ARGAMASSA /REJUNTAMENTO/GRAUTH</td></tr>
+<tr><td>2</td><td>3917</td><td>TUBOS, MANGUEIRAS EM GERAL, REGISTROS, BOLSAS, SPUDS, GRELHAS, TORNEIRAS e CONDUÍTES (ELETRODUTOS), TODOS DE PLÁSTICO.</td></tr>
+<tr><td>3</td><td>3917</td><td>CONEXÕES, SIFÕES (INCLUSIVE CAIXAS SIFONADAS), VÁLVULAS, ADAPTADORES, BUCHAS, CAPS, COLARES, CONECTORES, CURVAS, FLANGES, JOELHOS, JUNÇÕES, LUVAS, JUNTAS, NIPLES, VÁLVULAS, PLUGUES, PONTEIRAS, PROLONGAMENTOS, REDUÇÕES, TES, CACHIMBOS, CRUZETAS, UNIÕES, ENGATES e KIT'S CAVALETES, TODOS DE PLÁSTICO (ACESSÓRIOS)</td></tr>
+<tr><td>4</td><td>39201000</td><td>TIRA E PELICULA, DE PLASTICOS NÃO ALVEOLARES LONA PLASTICA</td></tr>
+<tr><td>5</td><td>39211900</td><td>MANTA PARA ISOLACAO TERMICA</td></tr>
+<tr><td>6</td><td>3922</td><td>BIDÊS, BANHEIRAS, SANITÁRIOS, BACIAS SANITÁRIAS, LAVATÓRIOS, ASSENTOS, TAMPAS, MICTÓRIOS, COLUNAS, CAIXAS DE DESCARGA, TANQUES, TODOS DE PLÁSTICO</td></tr>
+<tr><td>7</td><td>39249000</td><td>CAIXA TERMICA/GARRAFA TERMICA</td></tr>
+<tr><td>8</td><td>39259000</td><td>CONEXOES P/CANALETA DE FIO, BOCAL P/ PVC P/ CALHA D'AGUA, CABECEIRA PVC P/ CALHA D'AGUA, EMENDA PVC P/ CALHA D'AGUA, SUPORTE PVC P/ CALHA D'AGUA E COTOVELO PVC P/ CALHA D'AGUA</td></tr>
+<tr><td>9</td><td>39269090</td><td>PLACA P/ INTERRUPTOR LUZ ESPACADOR PLASTICO P/ BLOCO VIDRO BANDEJA PLASTICA</td></tr>
+<tr><td>10</td><td>6910</td><td>PIAS, LAVATÓRIOS, BACIAS, CUBAS, COLUNAS, BANHEIRAS, BIDÊS, SANITÁRIOS, TAMPAS, CAIXAS DE DESCARGA, MICTÓRIOS, CONJUNTOS, PAPELEIRAS, SABONETEIRAS e TANQUES, TODOS DE CERÂMICA</td></tr>
+<tr><td>11</td><td>6912</td><td>LOUÇAS e OUTROS ARTIGOS DE USO DOMÉSTICO E ARTIGOS DE HIGIENE OU DE TOUCADOR (ACESSÓRIOS, CABIDES, LAVATÓRIOS, PAPELEIRAS), TODOS DE CERÂMICA</td></tr>
+<tr><td>12</td><td>70169000</td><td>BLOCO VIDRO/TIJOLO DE VIDRO/TELHA DE VIDRO</td></tr>
+<tr><td>13</td><td>72142000</td><td>FERRO C-60, CA-50 VER OUTROS</td></tr>
+<tr><td>14</td><td>72171090</td><td>ARAME RECOZIDO</td></tr>
+<tr><td>15</td><td>72172090</td><td>ARAME GALVANIZADO</td></tr>
+<tr><td>16</td><td>73063000</td><td>TUBO GALVANIZADO</td></tr>
+<tr><td>17</td><td>73071910</td><td>CONEXOES GALVANIZADAS</td></tr>
+<tr><td>18</td><td>73102190</td><td>CUBAS INOX</td></tr>
+<tr><td>19</td><td>73241000</td><td>CUBAS INOX, MICTORIO INOX, PIAS INOX, TANQUES INOX</td></tr>
+<tr><td colspan="3">Revogado o item 20 pelo Prot. ICMS 78/26, efeitos a partir de 01.08.26.</td></tr>
+<tr><td>20</td><td>REVOGADO</td><td></td></tr>
+<tr><td colspan="3">Redação anterior dada pelo Prot. ICMS 61/25, efeitos de 01.01.26 até 31.07.26.</td></tr>
+<tr><td>20</td><td>74111010</td><td>TUBO DE COBRE</td></tr>
+<tr><td>21</td><td>74111090</td><td>TUBO LIGAÇAO DE METAL</td></tr>
+<tr><td>22</td><td>74112110</td><td>TUBO LIGACAO P/ BACIA AJUST'AVEL</td></tr>
+<tr><td>23</td><td>7308</td><td>PORTAS, PORTAIS, POSTIGOS, JANELAS, VITRÔS, VENEZIANAS e ARCOS, TODOS DE FERRO OU AÇO</td></tr>
+<tr><td>24</td><td>74122000</td><td>VALVULA P/ LAVATORIO, P/ PIA, P/ TANQUE, SIFAO METALICO, ANEL BORRACHA P/ SIFAO ECONEXOES DE COBRE</td></tr>
+<tr><td>25</td><td>74153200</td><td>PARAFUSOS P/ FIXAÇAO</td></tr>
+<tr><td>26</td><td>74182000</td><td>SOBONETEIRAS METAL, PAPELEIRAS DE METAL, PRATELEIRAS DE METAL, TOALHEIROS DE METAL, ALÇA APOIO DE METAL, CHUVEIRO DUCHA DE METAL, DUCHA DE METAL C/ REGISTRO, DUCHA METAL S/ REGISTRO KIT ACESSORIOS</td></tr>
+<tr><td>27</td><td>83011000</td><td>CADEADOS</td></tr>
+<tr><td>28</td><td>83014000</td><td>FECHADURAS E TRAVAS</td></tr>
+<tr><td>29</td><td>83016000</td><td>MAÇANETAS</td></tr>
+<tr><td>30</td><td>83021000</td><td>DOBRADIÇAS FIXADOR P/ PORTA</td></tr>
+<tr><td>31</td><td>8307900</td><td>TUBO LIGAÇÃO FLEXIVEL</td></tr>
+<tr><td>32</td><td>8481</td><td>METAIS HIDRO-SANITÁRIOS: TORNEIRAS, SIFÕES, VÁLVULAS, REGISTROS, MISTURADORES, ENGATES, DUCHAS FRIAS E CUBAS</td></tr>
+<tr><td>33</td><td>73089090</td><td>OUTROS</td></tr>
+<tr><td>34</td><td>73262000</td><td>ALÇAS / LAÇOS / EMENDAS SECCIONADORAS</td></tr>
+<tr><td>35</td><td>76090000</td><td>CAIXA S/ ROSCA / TAMPA / REDUÇÃO</td></tr>
+<tr><td>36</td><td>7616909999</td><td>CAIXA</td></tr>
+<tr><td>37</td><td>73071920</td><td>LUVA FERRO ZINCADA E CURVAS</td></tr>
+<tr><td>38</td><td>76169900</td><td>ESCADA RESIDENCIAL</td></tr>
+<tr><td>39</td><td>39173229</td><td>DUTO FLEX - MANGUEIRAS</td></tr>
+<tr><td>40</td><td>39173300</td><td>DUTO FLEX</td></tr>
+<tr><td>41</td><td>39174010</td><td>DUTO FLEX</td></tr>
+<tr><td>42</td><td>39174090</td><td>DUTO FLEX</td></tr>
+<tr><td>43</td><td>39269090</td><td>TSO ABRAÇADEIRA</td></tr>
+</table>
 
 Redação original, efeitos até 31.12.25.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>POSIÇÃO (NCM)</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>25202000</p> </td> <td> <p>GESSO</p> </td> </tr><tr><td> <p>27150000</p> </td> <td> <p>CIMENTO ASFALTICO</p> </td> </tr><tr><td> <p>27100092</p> </td> <td> <p>AGUA RAZ</p> </td> </tr><tr><td> <p>32149000</p> </td> <td> <p>ARGAMASSA /REJUNTAMENTO/GRAUTH</p> </td> </tr><tr><td> <p>34012090</p> </td> <td> <p>PASTA LUBRIFICANTE</p> </td> </tr><tr><td> <p>35069900</p> </td> <td> <p>ESPUMA DE PULIURETANO</p> </td> </tr><tr><td> <p>38081010</p> </td> <td> <p>PENETROL CONTRA CUPIM</p> </td> </tr><tr><td> <p>39073019</p> </td> <td> <p>ARGAMASSA REJUNTE EPOXI</p> </td> </tr><tr><td> <p>39091000</p> </td> <td> <p>RESINA DE POLIURETANO P/ ASSOALHO (SYNTEKO)</p> </td> </tr><tr><td> <p>3917</p> </td> <td> <p>TUBOS, MANGUEIRAS EM GERAL, REGISTROS, BOLSAS, SPUDS, GRELHAS, TORNEIRAS e CONDUÍTES (ELETRODUTOS), TODOS DE PLÁSTICO.</p> </td> </tr><tr><td> <p>3917</p> </td> <td> <p>CONEXÕES, SIFÕES (INCLUSIVE CAIXAS SIFONADAS), VÁLVULAS, ADAPTADORES, BUCHAS, CAPS, COLARES, CONECTORES, CURVAS, FLANGES, JOELHOS, JUNÇÕES, LUVAS, JUNTAS, NIPLES, VÁLVULAS, PLUGUES, PONTEIRAS, PROLONGAMENTOS, REDUÇÕES, TES, CACHIMBOS, CRUZETAS, UNIÕES, ENGATES e KIT'S CAVALETES, TODOS DE PLÁSTICO (ACESSÓRIOS)</p> </td> </tr><tr><td> <p>39201000</p> </td> <td> <p>TIRA E PELICULA, DE PLASTICOS NÃO ALVEOLARES LONA PLASTICA</p> </td> </tr><tr><td> <p>39211900</p> </td> <td> <p>MANTA PARA ISOLACAO TERMICA</p> </td> </tr><tr><td> <p>3922</p> </td> <td> <p>BIDÊS, BANHEIRAS, SANITÁRIOS, BACIAS SANITÁRIAS, LAVATÓRIOS, ASSENTOS, , TAMPAS, MICTÓRIOS, COLUNAS, CAIXAS DE DESCARGA, TANQUES, TODOS DE PLÁSTICO</p> </td> </tr><tr><td> <p>39249000</p> </td> <td> <p>CAIXA TERMICA/GARRAFA TERMICA</p> </td> </tr><tr><td> <p>39259000</p> </td> <td> <p>CONEXOES P/CANALETA DE FIO, BOCAL P/ PVC P/ CALHA D'AGUA, CABECEIRA PVC P/ CALHA D'AGUA, EMENDA PVC P/ CALHA D'AGUA, SUPORTE PVC P/ CALHA D'AGUA E COTOVELO PVC P/ CALHA D'AGUA</p> </td> </tr><tr><td> <p>39269090</p> </td> <td> <p>PLACA P/ INTERRUPTOR LUZ ESPACADOR PLASTICO P/ BLOCO VIDRO BANDEJA PLASTICA</p> </td> </tr><tr><td> <p>40091000</p> </td> <td> <p>LIGACAO FLEXIVEL</p> </td> </tr><tr><td> <p>4418</p> </td> <td> <p>PORTAS, PORTAIS, POSTIGOS, JANELAS, VENEZIANAS e ARCOS, TODOS DE MADEIRA</p> </td> </tr><tr><td> <p>68042119</p> </td> <td> <p>DISCO DIAMANTADO</p> </td> </tr><tr><td> <p>68041000</p> </td> <td> <p>DISCO DE CORTE</p> </td> </tr><tr><td> <p>68051000</p> </td> <td> <p>LIXA FERRO</p> </td> </tr><tr><td> <p>68052000</p> </td> <td> <p>LIXA D'AGUA /LIXA MASSA /LIXA FRECUT</p> </td> </tr><tr><td> <p>68053010</p> </td> <td> <p>LIXA RESINITE</p> </td> </tr><tr><td> <p>68053020</p> </td> <td> <p>LIXA DISCO</p> </td> </tr><tr><td> <p>68053090</p> </td> <td> <p>LIXA ACABAMENTO ANTI-DERRAPANTE ESPONJA ABRASIVA</p> </td> </tr><tr><td> <p>68071000</p> </td> <td> <p>MANTA ASFALTICA</p> </td> </tr><tr><td> <p>6908</p> </td> <td> <p>PISOS, AZULEJOS, FAIXAS, RODAPÉS E OUTROS REVESTIMENTOS, TODOS DE CERÂMICA</p> </td> </tr><tr><td> <p>6910</p> </td> <td> <p>PIAS, LAVATÓRIOS, BACIAS, CUBAS, COLUNAS, BANHEIRAS, BIDÊS, SANITÁRIOS, TAMPAS, CAIXAS DE DESCARGA, MICTÓRIOS, CONJUNTOS, PAPELEIRAS, SABONETEIRAS e TANQUES, TODOS DE CERÂMICA</p> </td> </tr><tr><td> <p>6912</p> </td> <td> <p>LOUÇAS e OUTROS ARTIGOS DE USO DOMÉSTICO E ARTIGOS DE HIGIENE OU DE TOUCADOR (ACESSÓRIOS, CABIDES, LAVATÓRIOS, PAPELEIRAS), TODOS DE CERÂMICA</p> </td> </tr><tr><td> <p>7005</p> </td> <td> <p>VIDROS</p> </td> </tr><tr><td> <p>70169000</p> </td> <td> <p>BLOCO VIDRO/TIJOLO DE VIDRO/TELHA DE VIDRO</p> </td> </tr><tr><td> <p>72104190</p> </td> <td> <p>BOBINA ZINCADA</p> </td> </tr><tr><td> <p>72123000</p> </td> <td> <p>BOBINA GALVANIZADA</p> </td> </tr><tr><td> <p>72142000</p> </td> <td> <p>FERRO C-60, CA-50 VER OUTROS</p> </td> </tr><tr><td> <p>72171090</p> </td> <td> <p>ARAME RECOZIDO</p> </td> </tr><tr><td> <p>72172090</p> </td> <td> <p>ARAME GALVANIZADO</p> </td> </tr><tr><td> <p>73063000</p> </td> <td> <p>TUBO GALVANIZADO</p> </td> </tr><tr><td> <p>73066000</p> </td> <td> <p>TUBO ELETRODUTO GALVANIZADO</p> </td> </tr><tr><td> <p>73071910</p> </td> <td> <p>CONEXOES GALVANIZADAS</p> </td> </tr><tr><td> <p>73089090</p> </td> <td> <p>ABRAÇADEIRAS</p> </td> </tr><tr><td> <p>73102190</p> </td> <td> <p>CUBAS INOX</p> </td> </tr><tr><td> <p>73239300</p> </td> <td> <p>GRELHAS INOX</p> </td> </tr><tr><td> <p>73241000</p> </td> <td> <p>CUBAS INOX, MICTORIO INOX, PIAS INOX, TANQUES INOX</p> </td> </tr><tr><td> <p>73261900</p> </td> <td> <p>RALOS INOX, CAIXA DE LUZ ESMALTADA P/ INTERRUPTORES</p> </td> </tr><tr><td> <p>73269000</p> </td> <td> <p>CAIXA PADRAO LUZ, HASTE TERRA~</p> </td> </tr><tr><td> <p>73269000</p> </td> <td> <p>SUPORTE ZINCADO P/ CALHA, EXTENSOR P/ ROLO</p> </td> </tr><tr><td> <p>73269002</p> </td> <td> <p>CALHA PROTETORA INOX</p> </td> </tr><tr><td> <p>74111010</p> </td> <td> <p>TUBO DE COBRE</p> </td> </tr><tr><td> <p>74111090</p> </td> <td> <p>TUBO LIGAÇAO DE METAL</p> </td> </tr><tr><td> <p>74112110</p> </td> <td> <p>TUBO LIGACAO P/ BACIA AJUST'AVEL</p> </td> </tr><tr><td> <p>7308</p> </td> <td> <p>PORTAS, PORTAIS, POSTIGOS, JANELAS, VITRÔS, VENEZIANAS e ARCOS, TODOS DE FERRO OU AÇO</p> </td> </tr><tr><td> <p>74122000</p> </td> <td> <p>VALVULA P/ LAVATORIO, P/ PIA, P/ TANQUE, SIFAO METALICO, ANEL BORRACHA P/ SIFAO ECONEXOES DE COBRE</p> </td> </tr><tr><td> <p>74153200</p> </td> <td> <p>PARAFUSOS P/ FIXAÇAO</p> </td> </tr><tr><td> <p>74182000</p> </td> <td> <p>SOBONETEIRAS METAL, PAPELEIRAS DE METAL, PRATELEIRAS DE METAL, TOALHEIROS DE METAL, ALÇA APOIO DE METAL, CHUVEIRO DUCHA DE METAL, DUCHA DE METAL C/ REGISTRO, DUCHA METAL S/ REGISTRO KIT ACESSORIOS</p> </td> </tr><tr><td> <p>83011000</p> </td> <td> <p>CADEADOS</p> </td> </tr><tr><td> <p>83014000</p> </td> <td> <p>FECHADURAS E TRAVAS</p> </td> </tr><tr><td> <p>83016000</p> </td> <td> <p>MAÇANETAS</p> </td> </tr><tr><td> <p>83021000</p> </td> <td> <p>DOBRADIÇAS FIXADOR P/ PORTA</p> </td> </tr><tr><td> <p>8307900</p> </td> <td> <p>TUBO LIGAÇÃO FLEXIVEL</p> </td> </tr><tr><td> <p>84191100</p> </td> <td> <p>AQUECEDOR A GAS</p> </td> </tr><tr><td> <p>8481</p> </td> <td> <p>METAIS HIDRO-SANITÁRIOS: TORNEIRAS, SIFÕES, VÁLVULAS, REGISTROS, MISTURADORES, ENGATES, DUCHAS FRIAS E CUBAS</p> </td> </tr><tr><td> <p>85041000</p> </td> <td> <p>REATOR</p> </td> </tr><tr><td> <p>85161000</p> </td> <td> <p>AQUECEDOR ELETRICO</p> </td> </tr><tr><td> <p>85167990</p> </td> <td> <p>CHUVEIRO ELETRICO, DUCHA ELETRICA E TORNEIRA ELETRICA</p> </td> </tr><tr><td> <p>85168010</p> </td> <td> <p>RESISTENCIA P/ CHUVEIRO, RESISITENCIA P/ DUCHA E RESISTECIA P/ TORNEIRA</p> </td> </tr><tr><td> <p>85359000</p> </td> <td> <p>CONECTORES E TERMINAIS</p> </td> </tr><tr><td> <p>8536</p> </td> <td> <p>APARELHOS PARA INTERRUPÇÃO, SECCIONAMENTO, PROTEÇÃ O, DERIVAÇÃO, LIGAÇÃO OU CONEXÃO DE CIRCUITOS ELÉTRICOS, INCLUSIVE FUSÍVEIS E RELÉS, PARA TENSÃO INFERIOR A 1.000 VOLTS: INTERRUPTORES, DISJUNTORES, TOMADAS, PINOS, CHAVES, PLUGS, SOQUETES, RECEPTÁCULOS, CONECTORES E COMUTADORES</p> </td> </tr><tr><td> <p>85389090</p> </td> <td> <p>SUPORTE P/ INTERRUPTOR LUZ, MODULO CEGO P/ INTERRUPTOR LUZ E PLACA P/ INTERRUPTOR LUZ</p> </td> </tr><tr><td> <p>8544</p> </td> <td> <p>FIOS, CABOS (INCLUSIVE COAXIAIS) E OUTROS CONDUTORES, ISOLADOS PARA USO ELÉTRICO; CABOS DE FIBRA ÓTICA; FIOS E CABOS PARA TELEFONE E REDES DE DADOS</p> </td> </tr><tr><td> <p>90010329</p> </td> <td> <p>FECHADURA ELETRICA</p> </td> </tr><tr><td> <p>90191000</p> </td> <td> <p>BANHEIRAS C/ HIDROMASSAGEM</p> </td> </tr><tr><td> <p>76051110</p> </td> <td> <p>FIOS DE ALUMINIO 7MM</p> </td> </tr><tr><td> <p>76051190</p> </td> <td> <p>FIOS DE ALUMINIO</p> </td> </tr><tr><td> <p>76051910</p> </td> <td> <p>OUTROS FIOS DE ALUMINIO</p> </td> </tr><tr><td> <p>76051990</p> </td> <td> <p>OUTROS FIOS DE ALUMINIO</p> </td> </tr><tr><td> <p>76141010</p> </td> <td> <p>CORDAS/ C ABOS DE ALUMINIO C/ ALMA DE AÇO PARA E LET</p> </td> </tr><tr><td> <p>76141090</p> </td> <td> <p>TRANCAS DE ALUMINIO C/ ALMA DE AÇO P/ ELET</p> </td> </tr><tr><td> <p>76149010</p> </td> <td> <p>OUTROS CABOS DE ALUMINIO ELET</p> </td> </tr><tr><td> <p>76149090</p> </td> <td> <p>OUTROS CABOS DE ALUMINIO ELET</p> </td> </tr><tr><td> <p>85024010</p> </td> <td> <p>CONVERSORES ROTATIVO ELETRICOS, DE FREQUENCIA</p> </td> </tr><tr><td> <p>85024090</p> </td> <td> <p>OUTROS CONVERSORES ROTATIVOS ELÉTRICOS</p> </td> </tr><tr><td> <p>85041000</p> </td> <td> <p>REATORES PARA LAMPADAS TUBOS DE DESCARGAS</p> </td> </tr><tr><td> <p>85042100</p> </td> <td> <p>TRANSFORMADOR DE DIELETRICO LIQUIDO , POT &lt;= 650 KVA</p> </td> </tr><tr><td> <p>85042200</p> </td> <td> <p>TRANSFORMADOR DE DIELETRICO LIQUIDO , 650 &lt; POT &lt;= 10000 KVA</p> </td> </tr><tr><td> <p>85042300</p> </td> <td> <p>TRANSFORMADOR DE DIELETRICO LIQUIDO , POT &gt;10000 KVA</p> </td> </tr><tr><td> <p>85043111</p> </td> <td> <p>TRANSFORMADOR ELETR POT &lt; =1 KVA P/ FREQ &lt; = 60 HZ DE CORRENTE</p> </td> </tr><tr><td> <p>85043119</p> </td> <td> <p>OUTROS TRANSFORMADOR ELETR POT &lt;=1 KVA P/ FREQ &lt;= 60 H Z DE CORRENTE</p> </td> </tr><tr><td> <p>85043191</p> </td> <td> <p>TRANSFORMADOR ELETR POT &lt; =1 KVA SAIDA HORIZ T&gt; 18 KV , ETC</p> </td> </tr><tr><td> <p>85043192</p> </td> <td> <p>TRANSFORMADOR ELETR POT &lt; =1 KVA DE FI , DETECÇÃO , FOCO , ETC</p> </td> </tr><tr><td> <p>85043199</p> </td> <td> <p>OUTROS TRANSFORMADORES ELETR POT &lt; =1 KVA</p> </td> </tr><tr><td> <p>85043211</p> </td> <td> <p>TRANSFORMADOR ELETR 1 KVA &lt; POT&lt;= 3 KVA P/ FREQ &lt;= 60 H Z</p> </td> </tr><tr><td> <p>85043219</p> </td> <td> <p>OUTROS TRANSFORMADORES ELETR POT 1 KVA &lt; POT &lt;= 3 KVA</p> </td> </tr><tr><td> <p>85043221</p> </td> <td> <p>TRANSFORMADOR ELETR 3 KVA &lt; POT &lt;= 16 KVA P/ FREQ &lt;=60 H Z</p> </td> </tr><tr><td> <p>85043229</p> </td> <td> <p>OUTROS TRANSFORMADORES ELETR 3 KVA POT 16 KVA</p> </td> </tr><tr><td> <p>85043300</p> </td> <td> <p>TRANSFORMADOR ELETR 16 KVA POT 500 KVA</p> </td> </tr><tr><td> <p>85043400</p> </td> <td> <p>TRANSF ELETR POT 500 KVA</p> </td> </tr><tr><td> <p>85351000</p> </td> <td> <p>FUSIVEIS CORTA CIRCUITO DE FUSIVEIS P/ TENSÃO 1000 VOLTS</p> </td> </tr><tr><td> <p>85352100</p> </td> <td> <p>DISJUNTORES P/ T ENSÃO SUP 1 KV E INFERIOR A 72,5 KV</p> </td> </tr><tr><td> <p>85352900</p> </td> <td> <p>OUTS DISJUNTORES P/ TENSÃO IGUAL OU SUPERIOR A 72,5 KV</p> </td> </tr><tr><td> <p>85353011</p> </td> <td> <p>SECCIONADORES INTERRUPT 1 KV CORRENTE 1600 A , NÀO AUTOM</p> </td> </tr><tr><td> <p>85353012</p> </td> <td> <p>SECCIONADORES INTERRUPT 1 KV CORRENTE 1600 A , AUTOM</p> </td> </tr><tr><td> <p>85353019</p> </td> <td> <p>OUTS SECCIONADORES INTERRUPTORES T 1 KV , CORRENTE 1600 A</p> </td> </tr><tr><td> <p>85353021</p> </td> <td> <p>SECCIONADORES INTERR T 1 KV CORRENTE 1600 A , NÃO AUT</p> </td> </tr><tr><td> <p>85353022</p> </td> <td> <p>SECCIONADORES INTERR T 1 KV CORRENTE 1600 A , AUT</p> </td> </tr><tr><td> <p>85353029</p> </td> <td> <p>OUTS SECCIONADORES INTERRUPTORES T 1 KV , CORRENTE 1600 A</p> </td> </tr><tr><td> <p>85354010</p> </td> <td> <p>PARA RAIOS P/P ROT LINHAS TRANSMISS ELETRICIDADE T MAIOR 1 KV</p> </td> </tr><tr><td> <p>85354090</p> </td> <td> <p>LIMITADORES DE TENSÃO ELIMINADORES DE ONDA ELETR T MAIOR 1 KV</p> </td> </tr><tr><td> <p>85359000</p> </td> <td> <p>OUTS APARS P/INTERRUPÇÃO DE CIRCUITOS ELETR T MAIOR 1 K V</p> </td> </tr><tr><td> <p>85361000</p> </td> <td> <p>FUSIVEIS E CORTA CIRCUITOS DE FUSIVEIS P/ TENSÃO &lt;= 1 KV</p> </td> </tr><tr><td> <p>85362000</p> </td> <td> <p>DISJUNTORES P/ TENSÃO &lt; = 1 KV</p> </td> </tr><tr><td> <p>85364100</p> </td> <td> <p>RELES P/ TENSÃO &lt;=60 VOLTS</p> </td> </tr><tr><td> <p>85364900</p> </td> <td> <p>OUTROS RELES 60 VOLTS A &lt; TENSAO &lt;= 1000 VOLTS</p> </td> </tr><tr><td> <p>85365090</p> </td> <td> <p>OUTS INTERRUPTORES, E TC DE CIRCUITOS ELETR P/ TENSÃO &lt;= 1 KV</p> </td> </tr><tr><td> <p>85366910</p> </td> <td> <p>TOMADA POLARIZADA E TOMADA BLINDADA , P/ TENSÃO &lt;= 1 KV</p> </td> </tr><tr><td> <p>85366990</p> </td> <td> <p>OUTROS TOMADAS DE CORRENTE P/ TENSÃO &lt;= 1 KV</p> </td> </tr><tr><td> <p>85369010</p> </td> <td> <p>CONECTORES P/ CABOS PLANOS DE CONDUTOR PARARELO T &lt;= 1 KV</p> </td> </tr><tr><td> <p>85369020</p> </td> <td> <p>TOMADAS DE CONTATO DESLIZANTE EM CONDUTOR AEREO T &lt;= 1 KV</p> </td> </tr><tr><td> <p>85371090</p> </td> <td> <p>OUTS QUADROS E TC C/ APARS INTERR CIRCUITO ELETR &lt;= 1 KV</p> </td> </tr><tr><td> <p>85372000</p> </td> <td> <p>QUADROS ETC C/ APARS INTERRUP CIRCUITO ELETR T &gt;1KV</p> </td> </tr><tr><td> <p>85381000</p> </td> <td> <p>QUADROS PAINEIS ETC S/APARS INTERRUP CIRCUITO ELETR</p> </td> </tr><tr><td> <p>85434000</p> </td> <td> <p>ELETRIFICADORES DE CERCAS</p> </td> </tr><tr><td> <p>85441100</p> </td> <td> <p>FIOS DE COBRE P/ BOBINAR ISOLADOS P/ USO ELETR</p> </td> </tr><tr><td> <p>85441910</p> </td> <td> <p>FIOS DE ALUMINIO P/ BOBINAR ISOLADOS P/ USO ELETR</p> </td> </tr><tr><td> <p>85441990</p> </td> <td> <p>OUTROS FIOS P/ BOBINAR ISOLADOS P/ USO E LETR</p> </td> </tr><tr><td> <p>85461000</p> </td> <td> <p>ISOLADORES DE VIDRO P/ USP ELÉTRICO</p> </td> </tr><tr><td> <p>85462000</p> </td> <td> <p>ISOLADORES DE CERAMICA P/ USO ELÉTRICOS</p> </td> </tr><tr><td> <p>85469000</p> </td> <td> <p>ISOLADORES DE OUTS MATERIAIS P/ USO ELETRICO</p> </td> </tr><tr><td> <p>85471000</p> </td> <td> <p>PEÇAS ISOLANTES DSE CERAMICA P/ MAQS APARS E INSTAL ELETR</p> </td> </tr><tr><td> <p>85472000</p> </td> <td> <p>PEÇAS ISOLANTES DE PLASTICOS P/ MAQS APARS E INSTAL ELETR</p> </td> </tr><tr><td> <p>85479000</p> </td> <td> <p>OUTS PEÇAS TUBOS ISOLANTES P/ MAQS APARS E INSTAL ELETR</p> </td> </tr><tr><td> <p>85365090</p> </td> <td> <p>CHAVE SECCIONADORA BLINDADA</p> </td> </tr><tr><td> <p>73089090</p> </td> <td> <p>OUTROS</p> </td> </tr><tr><td> <p>73262000</p> </td> <td> <p>ALÇAS / LAÇOS / EMENDAS SECCIONADORAS</p> </td> </tr><tr><td> <p>85479000</p> </td> <td> <p>ISOLADOR PARALELO</p> </td> </tr><tr><td> <p>85353011</p> </td> <td> <p>INTERRUPTORES AS</p> </td> </tr><tr><td> <p>85353012</p> </td> <td> <p>CHAVE FUSIVEIS</p> </td> </tr><tr><td> <p>76090000</p> </td> <td> <p>CAIXA S/ ROSCA / TAMPA / REDUÇÃO</p> </td> </tr><tr><td> <p>7616909999</p> </td> <td> <p>CAIXA</p> </td> </tr><tr><td> <p>7409290000</p> </td> <td> <p>CAIXA BLINDADA</p> </td> </tr><tr><td> <p>38109000</p> </td> <td> <p>PO DE SOLDA</p> </td> </tr><tr><td> <p>85351000</p> </td> <td> <p>ELO FUSÍVEL</p> </td> </tr><tr><td> <p>85363000</p> </td> <td> <p>PARA RAIO</p> </td> </tr><tr><td> <p>90303100</p> </td> <td> <p>MULTIMETRO DIGITAL</p> </td> </tr><tr><td> <p>90308940</p> </td> <td> <p>MULTIMETRO</p> </td> </tr><tr><td> <p>90303990</p> </td> <td> <p>TESTE RESISTENCIA TERRA</p> </td> </tr><tr><td> <p>85359000</p> </td> <td> <p>AMPACT</p> </td> </tr><tr><td> <p>76141010</p> </td> <td> <p>CABO DE ALUMÍNIO C/ ALMA</p> </td> </tr><tr><td> <p>76149010</p> </td> <td> <p>CABO DE ALUMÍNIO S/ ALMA</p> </td> </tr><tr><td> <p>73063000</p> </td> <td> <p>ELETRODUTO FERRO ZINCADO</p> </td> </tr><tr><td> <p>73071920</p> </td> <td> <p>LUVA FERRO ZINCADA E CURVAS</p> </td> </tr><tr><td> <p>6810910400</p> </td> <td> <p>POSTE CONCRETO DUPLO T E CIRCULAR</p> </td> </tr><tr><td> <p>85362000</p> </td> <td> <p>DISJUNTOR</p> </td> </tr><tr><td> <p>76169900</p> </td> <td> <p>ESCADA RESIDENCIAL</p> </td> </tr><tr><td> <p>94054010</p> </td> <td> <p>LUMINÁRIAS</p> </td> </tr><tr><td> <p>85043300</p> </td> <td> <p>CHAVE COMPENSADORA</p> </td> </tr><tr><td> <p>91070090</p> </td> <td> <p>HORIMETRO</p> </td> </tr><tr><td> <p>39173229</p> </td> <td> <p>DUTO FLEX - MANGUEIRAS</p> </td> </tr><tr><td> <p>39173300</p> </td> <td> <p>DUTO FLEX</p> </td> </tr><tr><td> <p>39174010</p> </td> <td> <p>DUTO FLEX</p> </td> </tr><tr><td> <p>39174090</p> </td> <td> <p>DUTO FLEX</p> </td> </tr><tr><td> <p>6903100101</p> </td> <td> <p>MOLDE</p> </td> </tr><tr><td> <p>8203200100</p> </td> <td> <p>ALICATE Z200</p> </td> </tr><tr><td> <p>3610900101</p> </td> <td> <p>CARTUCHO</p> </td> </tr><tr><td> <p>85043111</p> </td> <td> <p>TRANSFORMADORES DE CORRENTE</p> </td> </tr><tr><td> <p>90303929</p> </td> <td> <p>VOLTÍMETRO</p> </td> </tr><tr><td> <p>90308930</p> </td> <td> <p>VOLTIMETRO OUTROS</p> </td> </tr><tr><td> <p>90308940</p> </td> <td> <p>VOLTIMETRO OUTROS</p> </td> </tr><tr><td> <p>9033000</p> </td> <td> <p>VOLTIMETRO OUTROS</p> </td> </tr><tr><td> <p>85365090</p> </td> <td> <p>VOLTIMETRO OUTROS</p> </td> </tr><tr><td> <p>39269090</p> </td> <td> <p>TSO ABRAÇADEIRA</p> </td> </tr><tr><td> <p>34031900</p> </td> <td> <p>FOS PDO</p> </td> </tr><tr><td> <p>85389090</p> </td> <td> <p>BASE NEOZED / TAMPA / ANEL / PARAFUSO/ TAMPA/BOBINA/ANEL</p> </td> </tr><tr><td> <p>85389010</p> </td> <td> <p>QUADRO 1 TAB</p> </td> </tr><tr><td> <p>85364900</p> </td> <td> <p>CONTATOR / RELE FALTA DE FASE / RELE TEMPO</p> </td> </tr><tr><td> <p>85043111</p> </td> <td> <p>TRANSF. CORRENTE</p> </td> </tr><tr><td> <p>90303929</p> </td> <td> <p>AMPERÍMETRO / ESCADA</p> </td> </tr><tr><td> <p>90308930</p> </td> <td> <p>FREQUENCÍMETRO</p> </td> </tr><tr><td> <p>85361000</p> </td> <td> <p>FUSÍVEL NEOZED / DIAZED</p> </td> </tr><tr><td> <p>85389018</p> </td> <td> <p>QUADRO STAR</p> </td> </tr><tr><td> <p>85365010</p> </td> <td> <p>BOTÃO COMANDO</p> </td> </tr><tr><td> <p>85365020</p> </td> <td> <p>FRONTAL / ELEMENTO CENT. E SOQUETE SECC FUZ. 1</p> </td> </tr><tr><td> <p>85371090</p> </td> <td> <p>CHAVE PARTIDA</p> </td> </tr><tr><td> <p>85362000</p> </td> <td> <p>BOTÃO COMANDO / DISJUNTOR</p> </td> </tr><tr><td> <p>85043111</p> </td> <td> <p>TRANSF. COM.</p> </td> </tr></tbody></table>
+| POSIÇÃO (NCM) | DESCRIÇÃO |
+| --- | --- |
+| 25202000 | GESSO |
+| 27150000 | CIMENTO ASFALTICO |
+| 27100092 | AGUA RAZ |
+| 32149000 | ARGAMASSA /REJUNTAMENTO/GRAUTH |
+| 34012090 | PASTA LUBRIFICANTE |
+| 35069900 | ESPUMA DE PULIURETANO |
+| 38081010 | PENETROL CONTRA CUPIM |
+| 39073019 | ARGAMASSA REJUNTE EPOXI |
+| 39091000 | RESINA DE POLIURETANO P/ ASSOALHO (SYNTEKO) |
+| 3917 | TUBOS, MANGUEIRAS EM GERAL, REGISTROS, BOLSAS, SPUDS, GRELHAS, TORNEIRAS e CONDUÍTES (ELETRODUTOS), TODOS DE PLÁSTICO. |
+| 3917 | CONEXÕES, SIFÕES (INCLUSIVE CAIXAS SIFONADAS), VÁLVULAS, ADAPTADORES, BUCHAS, CAPS, COLARES, CONECTORES, CURVAS, FLANGES, JOELHOS, JUNÇÕES, LUVAS, JUNTAS, NIPLES, VÁLVULAS, PLUGUES, PONTEIRAS, PROLONGAMENTOS, REDUÇÕES, TES, CACHIMBOS, CRUZETAS, UNIÕES, ENGATES e KIT'S CAVALETES, TODOS DE PLÁSTICO (ACESSÓRIOS) |
+| 39201000 | TIRA E PELICULA, DE PLASTICOS NÃO ALVEOLARES LONA PLASTICA |
+| 39211900 | MANTA PARA ISOLACAO TERMICA |
+| 3922 | BIDÊS, BANHEIRAS, SANITÁRIOS, BACIAS SANITÁRIAS, LAVATÓRIOS, ASSENTOS, , TAMPAS, MICTÓRIOS, COLUNAS, CAIXAS DE DESCARGA, TANQUES, TODOS DE PLÁSTICO |
+| 39249000 | CAIXA TERMICA/GARRAFA TERMICA |
+| 39259000 | CONEXOES P/CANALETA DE FIO, BOCAL P/ PVC P/ CALHA D'AGUA, CABECEIRA PVC P/ CALHA D'AGUA, EMENDA PVC P/ CALHA D'AGUA, SUPORTE PVC P/ CALHA D'AGUA E COTOVELO PVC P/ CALHA D'AGUA |
+| 39269090 | PLACA P/ INTERRUPTOR LUZ ESPACADOR PLASTICO P/ BLOCO VIDRO BANDEJA PLASTICA |
+| 40091000 | LIGACAO FLEXIVEL |
+| 4418 | PORTAS, PORTAIS, POSTIGOS, JANELAS, VENEZIANAS e ARCOS, TODOS DE MADEIRA |
+| 68042119 | DISCO DIAMANTADO |
+| 68041000 | DISCO DE CORTE |
+| 68051000 | LIXA FERRO |
+| 68052000 | LIXA D'AGUA /LIXA MASSA /LIXA FRECUT |
+| 68053010 | LIXA RESINITE |
+| 68053020 | LIXA DISCO |
+| 68053090 | LIXA ACABAMENTO ANTI-DERRAPANTE ESPONJA ABRASIVA |
+| 68071000 | MANTA ASFALTICA |
+| 6908 | PISOS, AZULEJOS, FAIXAS, RODAPÉS E OUTROS REVESTIMENTOS, TODOS DE CERÂMICA |
+| 6910 | PIAS, LAVATÓRIOS, BACIAS, CUBAS, COLUNAS, BANHEIRAS, BIDÊS, SANITÁRIOS, TAMPAS, CAIXAS DE DESCARGA, MICTÓRIOS, CONJUNTOS, PAPELEIRAS, SABONETEIRAS e TANQUES, TODOS DE CERÂMICA |
+| 6912 | LOUÇAS e OUTROS ARTIGOS DE USO DOMÉSTICO E ARTIGOS DE HIGIENE OU DE TOUCADOR (ACESSÓRIOS, CABIDES, LAVATÓRIOS, PAPELEIRAS), TODOS DE CERÂMICA |
+| 7005 | VIDROS |
+| 70169000 | BLOCO VIDRO/TIJOLO DE VIDRO/TELHA DE VIDRO |
+| 72104190 | BOBINA ZINCADA |
+| 72123000 | BOBINA GALVANIZADA |
+| 72142000 | FERRO C-60, CA-50 VER OUTROS |
+| 72171090 | ARAME RECOZIDO |
+| 72172090 | ARAME GALVANIZADO |
+| 73063000 | TUBO GALVANIZADO |
+| 73066000 | TUBO ELETRODUTO GALVANIZADO |
+| 73071910 | CONEXOES GALVANIZADAS |
+| 73089090 | ABRAÇADEIRAS |
+| 73102190 | CUBAS INOX |
+| 73239300 | GRELHAS INOX |
+| 73241000 | CUBAS INOX, MICTORIO INOX, PIAS INOX, TANQUES INOX |
+| 73261900 | RALOS INOX, CAIXA DE LUZ ESMALTADA P/ INTERRUPTORES |
+| 73269000 | CAIXA PADRAO LUZ, HASTE TERRA\~ |
+| 73269000 | SUPORTE ZINCADO P/ CALHA, EXTENSOR P/ ROLO |
+| 73269002 | CALHA PROTETORA INOX |
+| 74111010 | TUBO DE COBRE |
+| 74111090 | TUBO LIGAÇAO DE METAL |
+| 74112110 | TUBO LIGACAO P/ BACIA AJUST'AVEL |
+| 7308 | PORTAS, PORTAIS, POSTIGOS, JANELAS, VITRÔS, VENEZIANAS e ARCOS, TODOS DE FERRO OU AÇO |
+| 74122000 | VALVULA P/ LAVATORIO, P/ PIA, P/ TANQUE, SIFAO METALICO, ANEL BORRACHA P/ SIFAO ECONEXOES DE COBRE |
+| 74153200 | PARAFUSOS P/ FIXAÇAO |
+| 74182000 | SOBONETEIRAS METAL, PAPELEIRAS DE METAL, PRATELEIRAS DE METAL, TOALHEIROS DE METAL, ALÇA APOIO DE METAL, CHUVEIRO DUCHA DE METAL, DUCHA DE METAL C/ REGISTRO, DUCHA METAL S/ REGISTRO KIT ACESSORIOS |
+| 83011000 | CADEADOS |
+| 83014000 | FECHADURAS E TRAVAS |
+| 83016000 | MAÇANETAS |
+| 83021000 | DOBRADIÇAS FIXADOR P/ PORTA |
+| 8307900 | TUBO LIGAÇÃO FLEXIVEL |
+| 84191100 | AQUECEDOR A GAS |
+| 8481 | METAIS HIDRO-SANITÁRIOS: TORNEIRAS, SIFÕES, VÁLVULAS, REGISTROS, MISTURADORES, ENGATES, DUCHAS FRIAS E CUBAS |
+| 85041000 | REATOR |
+| 85161000 | AQUECEDOR ELETRICO |
+| 85167990 | CHUVEIRO ELETRICO, DUCHA ELETRICA E TORNEIRA ELETRICA |
+| 85168010 | RESISTENCIA P/ CHUVEIRO, RESISITENCIA P/ DUCHA E RESISTECIA P/ TORNEIRA |
+| 85359000 | CONECTORES E TERMINAIS |
+| 8536 | APARELHOS PARA INTERRUPÇÃO, SECCIONAMENTO, PROTEÇÃ O, DERIVAÇÃO, LIGAÇÃO OU CONEXÃO DE CIRCUITOS ELÉTRICOS, INCLUSIVE FUSÍVEIS E RELÉS, PARA TENSÃO INFERIOR A 1.000 VOLTS: INTERRUPTORES, DISJUNTORES, TOMADAS, PINOS, CHAVES, PLUGS, SOQUETES, RECEPTÁCULOS, CONECTORES E COMUTADORES |
+| 85389090 | SUPORTE P/ INTERRUPTOR LUZ, MODULO CEGO P/ INTERRUPTOR LUZ E PLACA P/ INTERRUPTOR LUZ |
+| 8544 | FIOS, CABOS (INCLUSIVE COAXIAIS) E OUTROS CONDUTORES, ISOLADOS PARA USO ELÉTRICO; CABOS DE FIBRA ÓTICA; FIOS E CABOS PARA TELEFONE E REDES DE DADOS |
+| 90010329 | FECHADURA ELETRICA |
+| 90191000 | BANHEIRAS C/ HIDROMASSAGEM |
+| 76051110 | FIOS DE ALUMINIO 7MM |
+| 76051190 | FIOS DE ALUMINIO |
+| 76051910 | OUTROS FIOS DE ALUMINIO |
+| 76051990 | OUTROS FIOS DE ALUMINIO |
+| 76141010 | CORDAS/ C ABOS DE ALUMINIO C/ ALMA DE AÇO PARA E LET |
+| 76141090 | TRANCAS DE ALUMINIO C/ ALMA DE AÇO P/ ELET |
+| 76149010 | OUTROS CABOS DE ALUMINIO ELET |
+| 76149090 | OUTROS CABOS DE ALUMINIO ELET |
+| 85024010 | CONVERSORES ROTATIVO ELETRICOS, DE FREQUENCIA |
+| 85024090 | OUTROS CONVERSORES ROTATIVOS ELÉTRICOS |
+| 85041000 | REATORES PARA LAMPADAS TUBOS DE DESCARGAS |
+| 85042100 | TRANSFORMADOR DE DIELETRICO LIQUIDO , POT &lt;= 650 KVA |
+| 85042200 | TRANSFORMADOR DE DIELETRICO LIQUIDO , 650 &lt; POT &lt;= 10000 KVA |
+| 85042300 | TRANSFORMADOR DE DIELETRICO LIQUIDO , POT &gt;10000 KVA |
+| 85043111 | TRANSFORMADOR ELETR POT &lt; =1 KVA P/ FREQ &lt; = 60 HZ DE CORRENTE |
+| 85043119 | OUTROS TRANSFORMADOR ELETR POT &lt;=1 KVA P/ FREQ &lt;= 60 H Z DE CORRENTE |
+| 85043191 | TRANSFORMADOR ELETR POT &lt; =1 KVA SAIDA HORIZ T&gt; 18 KV , ETC |
+| 85043192 | TRANSFORMADOR ELETR POT &lt; =1 KVA DE FI , DETECÇÃO , FOCO , ETC |
+| 85043199 | OUTROS TRANSFORMADORES ELETR POT &lt; =1 KVA |
+| 85043211 | TRANSFORMADOR ELETR 1 KVA &lt; POT&lt;= 3 KVA P/ FREQ &lt;= 60 H Z |
+| 85043219 | OUTROS TRANSFORMADORES ELETR POT 1 KVA &lt; POT &lt;= 3 KVA |
+| 85043221 | TRANSFORMADOR ELETR 3 KVA &lt; POT &lt;= 16 KVA P/ FREQ &lt;=60 H Z |
+| 85043229 | OUTROS TRANSFORMADORES ELETR 3 KVA POT 16 KVA |
+| 85043300 | TRANSFORMADOR ELETR 16 KVA POT 500 KVA |
+| 85043400 | TRANSF ELETR POT 500 KVA |
+| 85351000 | FUSIVEIS CORTA CIRCUITO DE FUSIVEIS P/ TENSÃO 1000 VOLTS |
+| 85352100 | DISJUNTORES P/ T ENSÃO SUP 1 KV E INFERIOR A 72,5 KV |
+| 85352900 | OUTS DISJUNTORES P/ TENSÃO IGUAL OU SUPERIOR A 72,5 KV |
+| 85353011 | SECCIONADORES INTERRUPT 1 KV CORRENTE 1600 A , NÀO AUTOM |
+| 85353012 | SECCIONADORES INTERRUPT 1 KV CORRENTE 1600 A , AUTOM |
+| 85353019 | OUTS SECCIONADORES INTERRUPTORES T 1 KV , CORRENTE 1600 A |
+| 85353021 | SECCIONADORES INTERR T 1 KV CORRENTE 1600 A , NÃO AUT |
+| 85353022 | SECCIONADORES INTERR T 1 KV CORRENTE 1600 A , AUT |
+| 85353029 | OUTS SECCIONADORES INTERRUPTORES T 1 KV , CORRENTE 1600 A |
+| 85354010 | PARA RAIOS P/P ROT LINHAS TRANSMISS ELETRICIDADE T MAIOR 1 KV |
+| 85354090 | LIMITADORES DE TENSÃO ELIMINADORES DE ONDA ELETR T MAIOR 1 KV |
+| 85359000 | OUTS APARS P/INTERRUPÇÃO DE CIRCUITOS ELETR T MAIOR 1 K V |
+| 85361000 | FUSIVEIS E CORTA CIRCUITOS DE FUSIVEIS P/ TENSÃO &lt;= 1 KV |
+| 85362000 | DISJUNTORES P/ TENSÃO &lt; = 1 KV |
+| 85364100 | RELES P/ TENSÃO &lt;=60 VOLTS |
+| 85364900 | OUTROS RELES 60 VOLTS A &lt; TENSAO &lt;= 1000 VOLTS |
+| 85365090 | OUTS INTERRUPTORES, E TC DE CIRCUITOS ELETR P/ TENSÃO &lt;= 1 KV |
+| 85366910 | TOMADA POLARIZADA E TOMADA BLINDADA , P/ TENSÃO &lt;= 1 KV |
+| 85366990 | OUTROS TOMADAS DE CORRENTE P/ TENSÃO &lt;= 1 KV |
+| 85369010 | CONECTORES P/ CABOS PLANOS DE CONDUTOR PARARELO T &lt;= 1 KV |
+| 85369020 | TOMADAS DE CONTATO DESLIZANTE EM CONDUTOR AEREO T &lt;= 1 KV |
+| 85371090 | OUTS QUADROS E TC C/ APARS INTERR CIRCUITO ELETR &lt;= 1 KV |
+| 85372000 | QUADROS ETC C/ APARS INTERRUP CIRCUITO ELETR T &gt;1KV |
+| 85381000 | QUADROS PAINEIS ETC S/APARS INTERRUP CIRCUITO ELETR |
+| 85434000 | ELETRIFICADORES DE CERCAS |
+| 85441100 | FIOS DE COBRE P/ BOBINAR ISOLADOS P/ USO ELETR |
+| 85441910 | FIOS DE ALUMINIO P/ BOBINAR ISOLADOS P/ USO ELETR |
+| 85441990 | OUTROS FIOS P/ BOBINAR ISOLADOS P/ USO E LETR |
+| 85461000 | ISOLADORES DE VIDRO P/ USP ELÉTRICO |
+| 85462000 | ISOLADORES DE CERAMICA P/ USO ELÉTRICOS |
+| 85469000 | ISOLADORES DE OUTS MATERIAIS P/ USO ELETRICO |
+| 85471000 | PEÇAS ISOLANTES DSE CERAMICA P/ MAQS APARS E INSTAL ELETR |
+| 85472000 | PEÇAS ISOLANTES DE PLASTICOS P/ MAQS APARS E INSTAL ELETR |
+| 85479000 | OUTS PEÇAS TUBOS ISOLANTES P/ MAQS APARS E INSTAL ELETR |
+| 85365090 | CHAVE SECCIONADORA BLINDADA |
+| 73089090 | OUTROS |
+| 73262000 | ALÇAS / LAÇOS / EMENDAS SECCIONADORAS |
+| 85479000 | ISOLADOR PARALELO |
+| 85353011 | INTERRUPTORES AS |
+| 85353012 | CHAVE FUSIVEIS |
+| 76090000 | CAIXA S/ ROSCA / TAMPA / REDUÇÃO |
+| 7616909999 | CAIXA |
+| 7409290000 | CAIXA BLINDADA |
+| 38109000 | PO DE SOLDA |
+| 85351000 | ELO FUSÍVEL |
+| 85363000 | PARA RAIO |
+| 90303100 | MULTIMETRO DIGITAL |
+| 90308940 | MULTIMETRO |
+| 90303990 | TESTE RESISTENCIA TERRA |
+| 85359000 | AMPACT |
+| 76141010 | CABO DE ALUMÍNIO C/ ALMA |
+| 76149010 | CABO DE ALUMÍNIO S/ ALMA |
+| 73063000 | ELETRODUTO FERRO ZINCADO |
+| 73071920 | LUVA FERRO ZINCADA E CURVAS |
+| 6810910400 | POSTE CONCRETO DUPLO T E CIRCULAR |
+| 85362000 | DISJUNTOR |
+| 76169900 | ESCADA RESIDENCIAL |
+| 94054010 | LUMINÁRIAS |
+| 85043300 | CHAVE COMPENSADORA |
+| 91070090 | HORIMETRO |
+| 39173229 | DUTO FLEX - MANGUEIRAS |
+| 39173300 | DUTO FLEX |
+| 39174010 | DUTO FLEX |
+| 39174090 | DUTO FLEX |
+| 6903100101 | MOLDE |
+| 8203200100 | ALICATE Z200 |
+| 3610900101 | CARTUCHO |
+| 85043111 | TRANSFORMADORES DE CORRENTE |
+| 90303929 | VOLTÍMETRO |
+| 90308930 | VOLTIMETRO OUTROS |
+| 90308940 | VOLTIMETRO OUTROS |
+| 9033000 | VOLTIMETRO OUTROS |
+| 85365090 | VOLTIMETRO OUTROS |
+| 39269090 | TSO ABRAÇADEIRA |
+| 34031900 | FOS PDO |
+| 85389090 | BASE NEOZED / TAMPA / ANEL / PARAFUSO/ TAMPA/BOBINA/ANEL |
+| 85389010 | QUADRO 1 TAB |
+| 85364900 | CONTATOR / RELE FALTA DE FASE / RELE TEMPO |
+| 85043111 | TRANSF. CORRENTE |
+| 90303929 | AMPERÍMETRO / ESCADA |
+| 90308930 | FREQUENCÍMETRO |
+| 85361000 | FUSÍVEL NEOZED / DIAZED |
+| 85389018 | QUADRO STAR |
+| 85365010 | BOTÃO COMANDO |
+| 85365020 | FRONTAL / ELEMENTO CENT. E SOQUETE SECC FUZ. 1 |
+| 85371090 | CHAVE PARTIDA |
+| 85362000 | BOTÃO COMANDO / DISJUNTOR |
+| 85043111 | TRANSF. COM. |

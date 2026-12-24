@@ -57,4 +57,40 @@ RODRIGO SERGIO DIAS
 
 Municípios selecionados conforme Portaria Funasa nº 147, de 17 de janeiro de 2018.
 
-<table><tr></tr><tr><td><p>Classificação</p></td><td><p>Município</p></td><td><p>Pontuação</p></td></tr><tr><td><p>1</p></td><td><p>Iporã</p></td><td><p>7,42</p></td></tr><tr><td><p>2</p></td><td><p>Wenceslau Braz</p></td><td><p>6,87</p></td></tr><tr><td><p>3</p></td><td><p>Altamira do Paraná</p></td><td><p>6,55</p></td></tr><tr><td><p>4</p></td><td><p>Reserva do Iguaçu</p></td><td><p>6,52</p></td></tr><tr><td><p>5</p></td><td><p>Corumbataí do Sul</p></td><td><p>6,51</p></td></tr><tr><td><p>6</p></td><td><p>Nova Esperança do Sudoeste</p></td><td><p>6,48</p></td></tr><tr><td><p>7</p></td><td><p>Assis Chateaubriand</p></td><td><p>6,43</p></td></tr><tr><td><p>8</p></td><td><p>Capanema</p></td><td><p>6,36</p></td></tr><tr><td><p>9</p></td><td><p>Teixeira Soares</p></td><td><p>6,31</p></td></tr><tr><td><p>10</p></td><td><p>Mandirituba</p></td><td><p>6,22</p></td></tr><tr><td><p>11</p></td><td><p>Primeiro de Maio</p></td><td><p>5,59</p></td></tr><tr><td><p>12</p></td><td><p>Salto do Lontra</p></td><td><p>5,44</p></td></tr><tr><td><p>13</p></td><td><p>Assaí</p></td><td><p>5,44</p></td></tr><tr><td><p>14</p></td><td><p>Inajá</p></td><td><p>5,40</p></td></tr><tr><td><p>15</p></td><td><p>Paraíso do Norte</p></td><td><p>5,38</p></td></tr><tr><td><p>16</p></td><td><p>Tamboara</p></td><td><p>5,37</p></td></tr><tr><td><p>17</p></td><td><p>São Manoel do Paraná</p></td><td><p>5,33</p></td></tr><tr><td><p>18</p></td><td><p>Nossa Senhora das Graças</p></td><td><p>5,32</p></td></tr><tr><td><p>19</p></td><td><p>Bom Jesus do Sul</p></td><td><p>4,77</p></td></tr><tr><td><p>20</p></td><td><p>Virmond</p></td><td><p>4,65</p></td></tr><tr><td><p>21</p></td><td><p>Prudentópolis</p></td><td><p>4,55</p></td></tr><tr><td><p>22</p></td><td><p>Cantagalo</p></td><td><p>4,52</p></td></tr><tr><td><p>23</p></td><td><p>Barracão</p></td><td><p>4,48</p></td></tr><tr><td><p>24</p></td><td><p>Porto Barreiro</p></td><td><p>4,45</p></td></tr><tr><td><p>25</p></td><td><p>Coronel Vivida</p></td><td><p>4,44</p></td></tr><tr><td><p>26</p></td><td><p>Doutor Ulysses</p></td><td><p>4,41</p></td></tr><tr><td><p>27</p></td><td><p>Ibema</p></td><td><p>4,41</p></td></tr><tr><td><p>28</p></td><td><p>Renascença</p></td><td><p>4,40</p></td></tr><tr><td><p>29</p></td><td><p>Goioerê</p></td><td><p>4,35</p></td></tr><tr><td><p>30</p></td><td><p>Nova Aliança do Ivaí</p></td><td><p>4,33</p></td></tr><tr><td><p>31</p></td><td><p>Cruz Machado</p></td><td><p>3,72</p></td></tr><tr><td><p>32</p></td><td><p>Santa Lúcia</p></td><td><p>3,64</p></td></tr><tr><td><p>33</p></td><td><p>Reserva</p></td><td><p>3,57</p></td></tr><tr><td><p>34</p></td><td><p>Pinhão</p></td><td><p>3,57</p></td></tr><tr><td><p>35</p></td><td><p>Ivaí</p></td><td><p>3,51</p></td></tr></table>
+| Classificação | Município | Pontuação |
+| --- | --- | --- |
+| 1 | Iporã | 7,42 |
+| 2 | Wenceslau Braz | 6,87 |
+| 3 | Altamira do Paraná | 6,55 |
+| 4 | Reserva do Iguaçu | 6,52 |
+| 5 | Corumbataí do Sul | 6,51 |
+| 6 | Nova Esperança do Sudoeste | 6,48 |
+| 7 | Assis Chateaubriand | 6,43 |
+| 8 | Capanema | 6,36 |
+| 9 | Teixeira Soares | 6,31 |
+| 10 | Mandirituba | 6,22 |
+| 11 | Primeiro de Maio | 5,59 |
+| 12 | Salto do Lontra | 5,44 |
+| 13 | Assaí | 5,44 |
+| 14 | Inajá | 5,40 |
+| 15 | Paraíso do Norte | 5,38 |
+| 16 | Tamboara | 5,37 |
+| 17 | São Manoel do Paraná | 5,33 |
+| 18 | Nossa Senhora das Graças | 5,32 |
+| 19 | Bom Jesus do Sul | 4,77 |
+| 20 | Virmond | 4,65 |
+| 21 | Prudentópolis | 4,55 |
+| 22 | Cantagalo | 4,52 |
+| 23 | Barracão | 4,48 |
+| 24 | Porto Barreiro | 4,45 |
+| 25 | Coronel Vivida | 4,44 |
+| 26 | Doutor Ulysses | 4,41 |
+| 27 | Ibema | 4,41 |
+| 28 | Renascença | 4,40 |
+| 29 | Goioerê | 4,35 |
+| 30 | Nova Aliança do Ivaí | 4,33 |
+| 31 | Cruz Machado | 3,72 |
+| 32 | Santa Lúcia | 3,64 |
+| 33 | Reserva | 3,57 |
+| 34 | Pinhão | 3,57 |
+| 35 | Ivaí | 3,51 |

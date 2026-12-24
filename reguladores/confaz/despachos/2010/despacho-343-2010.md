@@ -25,6 +25,11 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 343 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** nouso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS09/09 , de 3 de abril de 2009, torna público que estão habilitados a exercera atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal(ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     GUATEL INFORMATICA E TELECOMUNICAÇÕES LTDA    </p>   </td>   <td>    <p>     66.336.652/0001-00    </p>   </td>   <td>    <p>     Rua Dr. Odilon Behrens, 279 - Centro    </p>    <p>     Guanhães - MG    </p>    <p>     CEP: 39.740-000    </p>   </td>  </tr><tr><td>    <p>     ABC INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     01.158.945/0001-07    </p>   </td>   <td>    <p>     Rua 26, nº 131- Centro    </p>    <p>     Campina Verde - MG    </p>    <p>     CEP: 38.270-000    </p>   </td>  </tr><tr><td>    <p>     SONDA DO BRASIL S/A    </p>   </td>   <td>    <p>     64.641.327/0001-25    </p>   </td>   <td>    <p>     Avenida Andrômeda, 2000 - Bloco 19 -    </p>    <p>     Alphaville    </p>    <p>     Barueri -SP    </p>    <p>     CEP: 06.473-000    </p>   </td>  </tr><tr><td>    <p>     ALIEVI E SAUTHIER LTDA    </p>   </td>   <td>    <p>     08.313.989/0001-03    </p>   </td>   <td>    <p>     AV. EXPEDICIONÁRIO, 909, SALA 02, -    </p>    <p>     CENTRO, SARANDI    </p>    <p>     RIO GRANDE DO SUL    </p>    <p>     CEP: 99.560-000    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| GUATEL INFORMATICA E TELECOMUNICAÇÕES LTDA | 66.336.652/0001-00 | Rua Dr. Odilon Behrens, 279 - Centro<br>Guanhães - MG<br>CEP: 39.740-000 |
+| ABC INFORMÁTICA LTDA | 01.158.945/0001-07 | Rua 26, nº 131- Centro<br>Campina Verde - MG<br>CEP: 38.270-000 |
+| SONDA DO BRASIL S/A | 64.641.327/0001-25 | Avenida Andrômeda, 2000 - Bloco 19 -<br>Alphaville<br>Barueri -SP<br>CEP: 06.473-000 |
+| ALIEVI E SAUTHIER LTDA | 08.313.989/0001-03 | AV. EXPEDICIONÁRIO, 909, SALA 02, -<br>CENTRO, SARANDI<br>RIO GRANDE DO SUL<br>CEP: 99.560-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

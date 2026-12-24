@@ -33,7 +33,9 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 XCV - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 129, de 24 de dezembro de 2020, publicada no D.O.U. de 29 de dezembro de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1107.10.10</p></td>      <td rowspan="1" colspan="1"><p>Inteiro ou partido</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>300.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>30/12/2020 a 31/12/2021</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 1107.10.10 | Inteiro ou partido | 0% | 300.000 toneladas | 30/12/2020 a 31/12/2021 |
 
 .....................................................................................
 

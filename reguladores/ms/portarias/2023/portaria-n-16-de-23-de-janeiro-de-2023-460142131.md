@@ -33,13 +33,17 @@ Considerando a Nota Técnica n° 5/2023-CGSNT/DAET/SAES/MS, constante no NUP/SEI
 
 **Art. 1º** Fica substituído o responsável técnico da equipe de transplante autorizada no art. 9º da Portaria SAES/MS nº 788, de 25 de outubro de 2022, publicada no Diário Oficial da União nº 216, de 17 de novembro de 2022, seção 1, páginas 185 a 187, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 RS 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Cláudia Leite Kronbauer, oftalmologista, CRM 31026 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 RS 27
+
+I - responsável técnico: Cláudia Leite Kronbauer, oftalmologista, CRM 31026 - RS.
 
 **Parágrafo único.** Roberto Freda, oftalmologista, CRM 20410 - RS, será excluído da referida equipe de transplante.
 
 2º Fica substituído o responsável técnico da equipe de transplante autorizada no art. 10 da Portaria SAES/MS nº 196, de 23 de junho de 2022, publicada no Diário Oficial da União nº 121, de 29 de junho de 2022, seção 1, páginas 126 a 128, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 99 PE 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Pedro Leonardo Soriano da Silva, oftalmologista, CRM 13714 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 99 PE 06
+
+I - responsável técnico: Pedro Leonardo Soriano da Silva, oftalmologista, CRM 13714 - PE.
 
 **Parágrafo único.** Bernardo Menelau Cavalcanti, oftalmologista, CRM 16348 - PE, será excluído da referida equipe de transplante.
 

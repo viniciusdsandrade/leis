@@ -31,7 +31,7 @@ A - CAMPUS JUIZ DE FORA
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATO APROVADO
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

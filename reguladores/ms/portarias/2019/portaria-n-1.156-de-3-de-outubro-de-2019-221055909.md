@@ -37,7 +37,12 @@ Considerando a solicitação de redistribuição da cota anual para cadastro de 
 
 **Art. 1º** Fica redistribuída a cota anual para cadastro de novos doadores voluntários de medula óssea do Estado da Paraíba, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Resolução CIB/PB</p></td><td><p>Município/UF</p></td><td><p>Gestão</p></td><td><p>Laboratório</p></td><td><p>Número de Cadastros de DVMO/ano</p></td></tr><tr><td><p>Nº 98/2019</p></td><td><p>Paraíba</p></td><td><p>Estadual</p></td><td><p>-</p></td><td><p>-13.044</p></td></tr><tr><td></td><td><p>Recife/PE</p></td><td><p>Estadual</p></td><td><p>HLA Diagnóstico LTDA</p><p>CNES: 2711842</p></td><td><p>6.522</p></td></tr><tr><td></td><td><p>Barretos/SP</p></td><td><p>Estadual</p></td><td><p>Fundação Pio XII Barretos</p><p>CNES: 2090236</p></td><td><p>3.261</p></td></tr><tr><td></td><td><p>Porto Velho/RO</p></td><td><p>Estadual</p></td><td><p>Nativida - Núcleo de Atendimento em Triagem Neonatal LTDA</p><p>CNES: 2807203</p></td><td><p>3.261</p></td></tr></table>
+| Resolução CIB/PB | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 98/2019 | Paraíba | Estadual | - | -13.044 |
+|  | Recife/PE | Estadual | HLA Diagnóstico LTDA<br>CNES: 2711842 | 6.522 |
+|  | Barretos/SP | Estadual | Fundação Pio XII Barretos<br>CNES: 2090236 | 3.261 |
+|  | Porto Velho/RO | Estadual | Nativida - Núcleo de Atendimento em Triagem Neonatal LTDA<br>CNES: 2807203 | 3.261 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

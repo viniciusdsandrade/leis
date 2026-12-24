@@ -37,4 +37,13 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td></tr><tr><td><p>MG</p></td><td><p>314340</p></td><td><p>Monte Sião</p></td></tr><tr><td><p>PR</p></td><td><p>412120</p></td><td><p>Quitandinha</p></td></tr><tr><td><p>MT</p></td><td><p>510185</p></td><td><p>Bom Jesus do Araguaia</p></td></tr><tr><td><p>SP</p></td><td><p>350390</p></td><td><p>Arujá</p></td></tr><tr><td><p>SP</p></td><td><p>353860</p></td><td><p>Piracaia</p></td></tr><tr><td><p>SP</p></td><td><p>354330</p></td><td><p>Ribeirão Pires</p></td></tr><tr><td><p>SP</p></td><td><p>354500</p></td><td><p>Salesópolis</p></td></tr><tr><td><p>SP</p></td><td><p>355495</p></td><td><p>Tuiuti</p></td></tr></table>
+| UF | IBGE | Município |
+| --- | --- | --- |
+| MG | 314340 | Monte Sião |
+| PR | 412120 | Quitandinha |
+| MT | 510185 | Bom Jesus do Araguaia |
+| SP | 350390 | Arujá |
+| SP | 353860 | Piracaia |
+| SP | 354330 | Ribeirão Pires |
+| SP | 354500 | Salesópolis |
+| SP | 355495 | Tuiuti |

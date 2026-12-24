@@ -27,8 +27,12 @@ JOSÉ PAULO SOARES MARTINS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td></tr><tr><td><p>11-1149</p></td><td><p>Trecho 2.8 - Turma II</p></td><td><p>Instituto Brasis Estudos e Ações</p></td><td><p>Realização de uma oficina de fotografia, para moradores de rua.</p></td><td><p>R$ 200.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO |
+| --- | --- | --- | --- | --- |
+| 11-1149 | Trecho 2.8 - Turma II | Instituto Brasis Estudos e Ações | Realização de uma oficina de fotografia, para moradores de rua. | R$ 200.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td></tr><tr><td><p>12-2498</p></td><td><p>www.idanca.net - manutenção 2012-2013</p></td><td><p>Jerimum Ideias e Editoração Ltda.</p></td><td><p>Continuidade das atividades do projeto sobre dança contemporânea que desde 2006 se tornou referência na documentação e divulgação da dança no Brasil. O projeto mapeia a atividade profissional, estimula o pensamento crítico e a formação e novos autores, além de expandir a visão da dança.</p></td><td><p>R$ 100.000,02</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO |
+| --- | --- | --- | --- | --- |
+| 12-2498 | www.idanca.net - manutenção 2012-2013 | Jerimum Ideias e Editoração Ltda. | Continuidade das atividades do projeto sobre dança contemporânea que desde 2006 se tornou referência na documentação e divulgação da dança no Brasil. O projeto mapeia a atividade profissional, estimula o pensamento crítico e a formação e novos autores, além de expandir a visão da dança. | R$ 100.000,02 |

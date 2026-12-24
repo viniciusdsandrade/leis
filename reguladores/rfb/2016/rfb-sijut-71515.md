@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71515/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71515/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71515"
-sha256_texto: "f72ad207e58994522f62c02924161f4d614978ce2818aeef8e4482e074e66767"
+sha256_texto: "b393ee98155e5e91daeb804bb49788ad6fcfa02bbdb5cd86f860e94160c34aa9"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 8, de 3 de fevereiro de 2016
@@ -27,7 +27,19 @@ Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			FASTTEL ENGENHARIA LTDA   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			: 80.527.104/0001-98</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:   			51.233.67637/77   SE BIGUAÇU</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENQUADRAMENTO  			AO REIDI: Portaria SPDE/MME nº 19, de 22 de Janeiro de 2015,  			publicada no DOU de 23 de Janeiro de 2015, de titularidade da  			empresa ELETROSUL CENTRAIS ELETRICAS S/A, CNPJ 00.073.957/0001-68,  			habilitada ao REIDI pelo ADE da Delegacia da Receita Federal do  			Brasil em   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Florianópolis  			nº 19,de 12 de fevereiro de 2015, publicado no DOU de 19 de  			fevereiro de 2015, no tocante ao item IV do Anexo da referida  			Portaria – Reforços e Instalações de  			Transmissão de Energia Elétrica  da Subestação  			Biguaçu.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: conforme contrato seria de   			420(quatrocentos e vinte) dias  a contar da data de emissão   			das ordens de execução, e conforme consta no ADE da  			Delegacia da Receita Federal do Brasil em Florianópolis nº  			919/2015, tem estimativa até 01/09/2016.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA: Energia</p>  		</td>  	</tr>  </table>
+EMPRESA: FASTTEL ENGENHARIA LTDA
+
+CNPJ : 80.527.104/0001-98
+
+CEI: 51.233.67637/77 SE BIGUAÇU
+
+ENQUADRAMENTO AO REIDI: Portaria SPDE/MME nº 19, de 22 de Janeiro de 2015, publicada no DOU de 23 de Janeiro de 2015, de titularidade da empresa ELETROSUL CENTRAIS ELETRICAS S/A, CNPJ 00.073.957/0001-68, habilitada ao REIDI pelo ADE da Delegacia da Receita Federal do Brasil em
+
+Florianópolis nº 19,de 12 de fevereiro de 2015, publicado no DOU de 19 de fevereiro de 2015, no tocante ao item IV do Anexo da referida Portaria – Reforços e Instalações de Transmissão de Energia Elétrica da Subestação Biguaçu.
+
+PRAZO ESTIMADO DE EXECUÇÃO: conforme contrato seria de 420(quatrocentos e vinte) dias a contar da data de emissão das ordens de execução, e conforme consta no ADE da Delegacia da Receita Federal do Brasil em Florianópolis nº 919/2015, tem estimativa até 01/09/2016.
+
+SETOR DE INFRAESTRUTURA: Energia
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

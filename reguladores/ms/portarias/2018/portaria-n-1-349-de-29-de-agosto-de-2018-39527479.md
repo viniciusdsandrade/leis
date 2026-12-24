@@ -35,11 +35,20 @@ Considerando a avaliação da Coordenação Geral de Atenção Especializada do 
 
 **Art. 1º** Fica habilitado como Atenção Especializada em DRC com Hemodiálise, código 15.04, o estabelecimento de saúde a seguir relacionado:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>CNPJ</p> 			</td> 			<td> 			<p>CNES</p> 			</td> 			<td> 			<p>NOME/RAZÃO SOCIAL/MUNICÍPIO/UF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>00972098000149</p> 			</td> 			<td> 			<p>7288239</p> 			</td> 			<td> 			<p>PRÓ RENAL SAPUCAIA CLÍNICA DE DOENÇAS RENAIS LTDA/ SAPUCAIA DO SUL/RS</p> 			</td> 		</tr> 	</tbody> </table>
+| CNPJ | CNES | NOME/RAZÃO SOCIAL/MUNICÍPIO/UF |
+| --- | --- | --- |
+| 00972098000149 | 7288239 | PRÓ RENAL SAPUCAIA CLÍNICA DE DOENÇAS RENAIS LTDA/ SAPUCAIA DO SUL/RS |
 
 **Art. 2º** Fica remanejado recurso do limite financeiro anual do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação (FAEC), destinado ao custeio da habilitação estabelecida no Art. 1º, do Serviço de Nefrologia, conforme descrito a seguir:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO</p> 			</td> 			<td> 			<p>MUNICÍPIO/ESTADO</p> 			</td> 			<td> 			<p>VALOR ALTERADO ANUAL (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>430000</p> 			</td> 			<td> 			<p>Gestão Estadual</p> 			</td> 			<td> 			<p>(34.744,20)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>430460</p> 			</td> 			<td> 			<p>Canoas</p> 			</td> 			<td> 			<p>(1.223.453,28)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>430770</p> 			</td> 			<td> 			<p>Esteio</p> 			</td> 			<td> 			<p>(981.181,80)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>431870</p> 			</td> 			<td> 			<p>São Leopoldo</p> 			</td> 			<td> 			<p>(41.403,96)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>431490</p> 			</td> 			<td> 			<p>Porto Alegre</p> 			</td> 			<td> 			<p>(104.444,23)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>432000</p> 			</td> 			<td> 			<p>Sapucaia do Sul</p> 			</td> 			<td> 			<p>2.385.227,52</p> 			</td> 		</tr> 	</tbody> </table>
+| CÓDIGO | MUNICÍPIO/ESTADO | VALOR ALTERADO ANUAL (R$) |
+| --- | --- | --- |
+| 430000 | Gestão Estadual | (34.744,20) |
+| 430460 | Canoas | (1.223.453,28) |
+| 430770 | Esteio | (981.181,80) |
+| 431870 | São Leopoldo | (41.403,96) |
+| 431490 | Porto Alegre | (104.444,23) |
+| 432000 | Sapucaia do Sul | 2.385.227,52 |
 
 **Art. 3º** Fica estabelecido que o custeio da habilitação de que trata esta Portaria não acarretará impacto financeiro para o Ministério da Saúde, conforme aprovação por meio da Resolução nº 185, de 15 de junho de 2018, da Comissão Intergestores Bipartite do Estado do Rio Grande do Sul.
 

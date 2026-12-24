@@ -31,7 +31,15 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 16 CE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Escola Cearense de Oftalmologia LTDA / Instituto Lucena de Oftalmologia Oftalmoamigo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 07.050.353/0001-45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 5121957</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Oliveira Paiva, nº 1.599, Bairro: Cidade dos Funcionar, Fortaleza/CE, CEP: 60.822-131.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 16 CE 02
+
+I - denominação: Escola Cearense de Oftalmologia LTDA / Instituto Lucena de Oftalmologia Oftalmoamigo
+
+II - CNPJ: 07.050.353/0001-45
+
+III - CNES: 5121957
+
+IV - endereço: Avenida Oliveira Paiva, nº 1.599, Bairro: Cidade dos Funcionar, Fortaleza/CE, CEP: 60.822-131.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -41,4 +41,83 @@ FOLHA JULHO 2020
 
 (Safra 2018/2019)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td></tr><tr><td><p>AL</p></td><td><p>OLHO D'ÁGUA DAS FLORES</p></td><td><p>2705705</p></td></tr><tr><td><p>BA</p></td><td><p>ABARÉ</p></td><td><p>2900207</p></td></tr><tr><td><p>BA</p></td><td><p>ANDORINHA</p></td><td><p>2901353</p></td></tr><tr><td><p>BA</p></td><td><p>CAFARNAUM</p></td><td><p>2905305</p></td></tr><tr><td><p>BA</p></td><td><p>CANARANA</p></td><td><p>2906204</p></td></tr><tr><td><p>BA</p></td><td><p>CÂNDIDO SALES</p></td><td><p>2906709</p></td></tr><tr><td><p>BA</p></td><td><p>CORIBE</p></td><td><p>2909109</p></td></tr><tr><td><p>BA</p></td><td><p>ÉRICO CARDOSO</p></td><td><p>2900504</p></td></tr><tr><td><p>BA</p></td><td><p>GENTIO DO OURO</p></td><td><p>2911303</p></td></tr><tr><td><p>BA</p></td><td><p>IBIPEBA</p></td><td><p>2912400</p></td></tr><tr><td><p>BA</p></td><td><p>ITATIM</p></td><td><p>2916856</p></td></tr><tr><td><p>BA</p></td><td><p>JEREMOABO</p></td><td><p>2918100</p></td></tr><tr><td><p>BA</p></td><td><p>MANOEL VITORINO</p></td><td><p>2920403</p></td></tr><tr><td><p>BA</p></td><td><p>MARACÁS</p></td><td><p>2920502</p></td></tr><tr><td><p>BA</p></td><td><p>RIO DE CONTAS</p></td><td><p>2926707</p></td></tr><tr><td><p>BA</p></td><td><p>SANTALUZ</p></td><td><p>2928000</p></td></tr><tr><td><p>BA</p></td><td><p>SEBASTIÃO LARANJEIRAS</p></td><td><p>2930006</p></td></tr><tr><td><p>BA</p></td><td><p>SOUTO SOARES</p></td><td><p>2930808</p></td></tr><tr><td><p>BA</p></td><td><p>VALENTE</p></td><td><p>2933000</p></td></tr><tr><td><p>CE</p></td><td><p>LIMOEIRO DO NORTE</p></td><td><p>2307601</p></td></tr><tr><td><p>MG</p></td><td><p>ARICANDUVA</p></td><td><p>3104452</p></td></tr><tr><td><p>MG</p></td><td><p>BOCAIÚVA</p></td><td><p>3107307</p></td></tr><tr><td><p>MG</p></td><td><p>BOTUMIRIM</p></td><td><p>3108503</p></td></tr><tr><td><p>MG</p></td><td><p>BRASÍLIA DE MINAS</p></td><td><p>3108602</p></td></tr><tr><td><p>MG</p></td><td><p>CAMPO AZUL</p></td><td><p>3111150</p></td></tr><tr><td><p>MG</p></td><td><p>COMERCINHO</p></td><td><p>3117009</p></td></tr><tr><td><p>MG</p></td><td><p>CÔNEGO MARINHO</p></td><td><p>3117836</p></td></tr><tr><td><p>MG</p></td><td><p>CORAÇÃO DE JESUS</p></td><td><p>3118809</p></td></tr><tr><td><p>MG</p></td><td><p>CRISTÁLIA</p></td><td><p>3120300</p></td></tr><tr><td><p>MG</p></td><td><p>CURRAL DE DENTRO</p></td><td><p>3120870</p></td></tr><tr><td><p>MG</p></td><td><p>DIVISA ALEGRE</p></td><td><p>3122355</p></td></tr><tr><td><p>MG</p></td><td><p>ESPINOSA</p></td><td><p>3124302</p></td></tr><tr><td><p>MG</p></td><td><p>FRANCISCO DUMONT</p></td><td><p>3126604</p></td></tr><tr><td><p>MG</p></td><td><p>FRANCISCO SÁ</p></td><td><p>3126703</p></td></tr><tr><td><p>MG</p></td><td><p>FRUTA DE LEITE</p></td><td><p>3127073</p></td></tr><tr><td><p>MG</p></td><td><p>GAMELEIRAS</p></td><td><p>3127339</p></td></tr><tr><td><p>MG</p></td><td><p>GUARACIAMA</p></td><td><p>3128253</p></td></tr><tr><td><p>MG</p></td><td><p>ICARAÍ DE MINAS</p></td><td><p>3130051</p></td></tr><tr><td><p>MG</p></td><td><p>ITACAMBIRA</p></td><td><p>3132008</p></td></tr><tr><td><p>MG</p></td><td><p>ITAMARANDIBA</p></td><td><p>3132503</p></td></tr><tr><td><p>MG</p></td><td><p>JACINTO</p></td><td><p>3134707</p></td></tr><tr><td><p>MG</p></td><td><p>JAPONVAR</p></td><td><p>3135357</p></td></tr><tr><td><p>MG</p></td><td><p>JOSENÓPOLIS</p></td><td><p>3136579</p></td></tr><tr><td><p>MG</p></td><td><p>LEME DO PRADO</p></td><td><p>3138351</p></td></tr><tr><td><p>MG</p></td><td><p>MAMONAS</p></td><td><p>3139250</p></td></tr><tr><td><p>MG</p></td><td><p>MATO VERDE</p></td><td><p>3141009</p></td></tr><tr><td><p>MG</p></td><td><p>MEDINA</p></td><td><p>3141405</p></td></tr><tr><td><p>MG</p></td><td><p>MONTEZUMA</p></td><td><p>3143450</p></td></tr><tr><td><p>MG</p></td><td><p>NINHEIRA</p></td><td><p>3144656</p></td></tr><tr><td><p>MG</p></td><td><p>NOVA PORTEIRINHA</p></td><td><p>3145059</p></td></tr><tr><td><p>MG</p></td><td><p>NOVORIZONTE</p></td><td><p>3145372</p></td></tr><tr><td><p>MG</p></td><td><p>PEDRA AZUL</p></td><td><p>3148707</p></td></tr><tr><td><p>MG</p></td><td><p>PINTÓPOLIS</p></td><td><p>3150570</p></td></tr><tr><td><p>MG</p></td><td><p>RIACHO DOS MACHADOS</p></td><td><p>3154507</p></td></tr><tr><td><p>MG</p></td><td><p>SALINAS</p></td><td><p>3157005</p></td></tr><tr><td><p>MG</p></td><td><p>SÃO JOÃO DA PONTE</p></td><td><p>3162401</p></td></tr><tr><td><p>MG</p></td><td><p>SÃO JOÃO DO PACUÍ</p></td><td><p>3162658</p></td></tr><tr><td><p>MG</p></td><td><p>SÃO JOÃO DO PARAÍSO</p></td><td><p>3162708</p></td></tr><tr><td><p>MG</p></td><td><p>SENADOR MODESTINO GONÇALVES</p></td><td><p>3165909</p></td></tr><tr><td><p>MG</p></td><td><p>SERRANÓPOLIS DE MINAS</p></td><td><p>3166956</p></td></tr><tr><td><p>MG</p></td><td><p>UBAÍ</p></td><td><p>3170008</p></td></tr><tr><td><p>MG</p></td><td><p>VARGEM GRANDE DO RIO PARDO</p></td><td><p>3170651</p></td></tr><tr><td><p>MG</p></td><td><p>VEREDINHA</p></td><td><p>3171071</p></td></tr><tr><td><p>PB</p></td><td><p>CABACEIRAS</p></td><td><p>2503100</p></td></tr><tr><td><p>PB</p></td><td><p>CARAÚBAS</p></td><td><p>2504074</p></td></tr><tr><td><p>PB</p></td><td><p>PRATA</p></td><td><p>2512200</p></td></tr><tr><td><p>PB</p></td><td><p>SÃO SEBASTIÃO DE LAGOA DE ROÇA</p></td><td><p>2515104</p></td></tr><tr><td><p>PE</p></td><td><p>DORMENTES</p></td><td><p>2605152</p></td></tr><tr><td><p>PE</p></td><td><p>GRANITO</p></td><td><p>2606309</p></td></tr><tr><td><p>PE</p></td><td><p>IPUBI</p></td><td><p>2607307</p></td></tr><tr><td><p>PE</p></td><td><p>OROCÓ</p></td><td><p>2609808</p></td></tr><tr><td><p>PE</p></td><td><p>OURICURI</p></td><td><p>2609907</p></td></tr><tr><td><p>PE</p></td><td><p>PARNAMIRIM</p></td><td><p>2610400</p></td></tr><tr><td><p>PE</p></td><td><p>SANTA CRUZ</p></td><td><p>2612455</p></td></tr><tr><td><p>PE</p></td><td><p>TRINDADE</p></td><td><p>2615607</p></td></tr><tr><td><p>PE</p></td><td><p>TUPANATINGA</p></td><td><p>2615805</p></td></tr><tr><td><p>RN</p></td><td><p>CARNAUBAIS</p></td><td><p>2402501</p></td></tr><tr><td><p>RN</p></td><td><p>PORTO DO MANGUE</p></td><td><p>2410256</p></td></tr></table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| AL | OLHO D'ÁGUA DAS FLORES | 2705705 |
+| BA | ABARÉ | 2900207 |
+| BA | ANDORINHA | 2901353 |
+| BA | CAFARNAUM | 2905305 |
+| BA | CANARANA | 2906204 |
+| BA | CÂNDIDO SALES | 2906709 |
+| BA | CORIBE | 2909109 |
+| BA | ÉRICO CARDOSO | 2900504 |
+| BA | GENTIO DO OURO | 2911303 |
+| BA | IBIPEBA | 2912400 |
+| BA | ITATIM | 2916856 |
+| BA | JEREMOABO | 2918100 |
+| BA | MANOEL VITORINO | 2920403 |
+| BA | MARACÁS | 2920502 |
+| BA | RIO DE CONTAS | 2926707 |
+| BA | SANTALUZ | 2928000 |
+| BA | SEBASTIÃO LARANJEIRAS | 2930006 |
+| BA | SOUTO SOARES | 2930808 |
+| BA | VALENTE | 2933000 |
+| CE | LIMOEIRO DO NORTE | 2307601 |
+| MG | ARICANDUVA | 3104452 |
+| MG | BOCAIÚVA | 3107307 |
+| MG | BOTUMIRIM | 3108503 |
+| MG | BRASÍLIA DE MINAS | 3108602 |
+| MG | CAMPO AZUL | 3111150 |
+| MG | COMERCINHO | 3117009 |
+| MG | CÔNEGO MARINHO | 3117836 |
+| MG | CORAÇÃO DE JESUS | 3118809 |
+| MG | CRISTÁLIA | 3120300 |
+| MG | CURRAL DE DENTRO | 3120870 |
+| MG | DIVISA ALEGRE | 3122355 |
+| MG | ESPINOSA | 3124302 |
+| MG | FRANCISCO DUMONT | 3126604 |
+| MG | FRANCISCO SÁ | 3126703 |
+| MG | FRUTA DE LEITE | 3127073 |
+| MG | GAMELEIRAS | 3127339 |
+| MG | GUARACIAMA | 3128253 |
+| MG | ICARAÍ DE MINAS | 3130051 |
+| MG | ITACAMBIRA | 3132008 |
+| MG | ITAMARANDIBA | 3132503 |
+| MG | JACINTO | 3134707 |
+| MG | JAPONVAR | 3135357 |
+| MG | JOSENÓPOLIS | 3136579 |
+| MG | LEME DO PRADO | 3138351 |
+| MG | MAMONAS | 3139250 |
+| MG | MATO VERDE | 3141009 |
+| MG | MEDINA | 3141405 |
+| MG | MONTEZUMA | 3143450 |
+| MG | NINHEIRA | 3144656 |
+| MG | NOVA PORTEIRINHA | 3145059 |
+| MG | NOVORIZONTE | 3145372 |
+| MG | PEDRA AZUL | 3148707 |
+| MG | PINTÓPOLIS | 3150570 |
+| MG | RIACHO DOS MACHADOS | 3154507 |
+| MG | SALINAS | 3157005 |
+| MG | SÃO JOÃO DA PONTE | 3162401 |
+| MG | SÃO JOÃO DO PACUÍ | 3162658 |
+| MG | SÃO JOÃO DO PARAÍSO | 3162708 |
+| MG | SENADOR MODESTINO GONÇALVES | 3165909 |
+| MG | SERRANÓPOLIS DE MINAS | 3166956 |
+| MG | UBAÍ | 3170008 |
+| MG | VARGEM GRANDE DO RIO PARDO | 3170651 |
+| MG | VEREDINHA | 3171071 |
+| PB | CABACEIRAS | 2503100 |
+| PB | CARAÚBAS | 2504074 |
+| PB | PRATA | 2512200 |
+| PB | SÃO SEBASTIÃO DE LAGOA DE ROÇA | 2515104 |
+| PE | DORMENTES | 2605152 |
+| PE | GRANITO | 2606309 |
+| PE | IPUBI | 2607307 |
+| PE | OROCÓ | 2609808 |
+| PE | OURICURI | 2609907 |
+| PE | PARNAMIRIM | 2610400 |
+| PE | SANTA CRUZ | 2612455 |
+| PE | TRINDADE | 2615607 |
+| PE | TUPANATINGA | 2615805 |
+| RN | CARNAUBAIS | 2402501 |
+| RN | PORTO DO MANGUE | 2410256 |

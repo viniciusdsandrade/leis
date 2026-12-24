@@ -29,7 +29,10 @@ Considerando a Resolução da CIB n°171/2017, de 09 de outubro de 2017, que apr
 
 **Art. 1º** Fica desabilitado o Centro de Especialidades Odontológicas (CEO) a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNI-CÍPIO</p></td><td><p>NOME FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSI-FICAÇÃO</p></td><td><p></p></td><td><p>INCENTIVO (R$)</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>PORTARIA DE AUMENTO DO RECURSO DE CUSTEIO MENSAL</p></td><td><p>PORTARIA DE HOMOLOGAÇÃO DA CERTIFICAÇÃO DO PMAQ-CEO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td><td><p>CUSTEIO MENSAL</p></td><td><p>PMAQ-CEO _ HOMOLOGAÇÃO</p></td><td></td><td></td><td></td></tr><tr><td><p>ES</p></td><td><p>320230</p></td><td><p>GUAÇUÍ</p></td><td><p>CEO DR IZA VIDAL FERREIRA LEAL</p></td><td><p>5503787</p></td><td><p>MUNICIPAL</p></td><td><p>I</p></td><td><p>8.250,00</p></td><td><p>1.650,00</p></td><td><p>Portaria nº 227/GM/MS, de 12 de fevereio de 2012</p></td><td><p>Portaria nº 1.341/GM/MS, de 13 de junho de 2012</p></td><td><p>Portaria n°677/GM/MS, de 03 junho de 2015</p></td></tr></table>
+| UF | CÓD. M. | MUNI-CÍPIO | NOME FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSI-FICAÇÃO |  | INCENTIVO (R$) | PORTARIA DE HABILITAÇÃO | PORTARIA DE AUMENTO DO RECURSO DE CUSTEIO MENSAL | PORTARIA DE HOMOLOGAÇÃO DA CERTIFICAÇÃO DO PMAQ-CEO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO | CUSTEIO MENSAL | PMAQ-CEO \_ HOMOLOGAÇÃO |  |  |  |
+| ES | 320230 | GUAÇUÍ | CEO DR IZA VIDAL FERREIRA LEAL | 5503787 | MUNICIPAL | I | 8.250,00 | 1.650,00 | Portaria nº 227/GM/MS, de 12 de fevereio de 2012 | Portaria nº 1.341/GM/MS, de 13 de junho de 2012 | Portaria n°677/GM/MS, de 03 junho de 2015 |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para interromper a transferência, regular e automática, dos incentivos, dos respectivos valores do art. 1º, para o Fundo Municipal de Saúde, correspondente.
 

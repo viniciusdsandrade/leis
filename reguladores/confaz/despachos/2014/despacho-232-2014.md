@@ -25,6 +25,10 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 232 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p> </p> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>SBITEC AUTOMAÇÃO LTDA.</p> </td> <td> <p>53.643.938/0001-96</p> </td> <td> <p>Rua Martim de Sá, 66/122 - Vila Mariana</p> <p>São Paulo - SP</p> <p>CEP: 04.128-070</p> </td> </tr><tr><td> <p>MARIA AMANDA ARAUJO DE OLIVEIRA - ME</p> </td> <td> <p>18.344.723/0001-73</p> </td> <td> <p>R III (LOT ALFA PARK), 247 - Lagoa Redonda</p> <p> Fortaleza-CE</p> <p>CEP: 60.832-017</p> </td> </tr><tr><td> <p>MIRC INFORMATICA LTDA</p> </td> <td> <p>02.142.459/0001-55</p> </td> <td> <p>Rua Torres Camara, 760 - Aldeota</p> <p>Fortaleza-CE</p> <p>CEP: 60.150-060</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| SBITEC AUTOMAÇÃO LTDA. | 53.643.938/0001-96 | Rua Martim de Sá, 66/122 - Vila Mariana<br>São Paulo - SP<br>CEP: 04.128-070 |
+| MARIA AMANDA ARAUJO DE OLIVEIRA - ME | 18.344.723/0001-73 | R III (LOT ALFA PARK), 247 - Lagoa Redonda<br>Fortaleza-CE<br>CEP: 60.832-017 |
+| MIRC INFORMATICA LTDA | 02.142.459/0001-55 | Rua Torres Camara, 760 - Aldeota<br>Fortaleza-CE<br>CEP: 60.150-060 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

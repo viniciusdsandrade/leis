@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59411/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59411/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59411"
-sha256_texto: "165532558a1c3b2c9c859ebe3db6559389734a3cd0fd77d0349c69f60fd1e724"
+sha256_texto: "eb31132e048c2dc8264571fc71bd89dbd818b4ac94f83ec8d777b4d9e5168f83"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MAC nº 24, de 24 de novembro de 2014
@@ -35,4 +35,8 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.659.600/0001-04</p>  		</td>  		<td>  			<p>CACHAÇA  			MARAGOGI OURO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.659.600/0001-04</p>  		</td>  		<td>  			<p>MARAGOGI  			CACHACA PRATA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.659.600/0001-04</p>  		</td>  		<td>  			<p>CACHAÇA  			MARAGOGI CLASSICA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 16.659.600/0001-04 | CACHAÇA MARAGOGI OURO | De 671ml até 1000ml | 2208.40.00 | Q |
+| 16.659.600/0001-04 | MARAGOGI CACHACA PRATA | De 671ml até 1000ml | 2208.40.00 | Q |
+| 16.659.600/0001-04 | CACHAÇA MARAGOGI CLASSICA | De 671ml até 1000ml | 2208.40.00 | P |

@@ -27,7 +27,11 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 16: Departamento de Fundamentos do Serviço Social - Processo nº 23071.908672/2024-11 - Nº Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JÉSSICA RIBEIRO DUBOC</p></td>      <td rowspan="1" colspan="1"><p>6,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA PICININ MOREIRA</p></td>      <td rowspan="1" colspan="1"><p>6,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MICHELLE NEVES CAPUCHINHO</p></td>      <td rowspan="1" colspan="1"><p>6,28</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | JÉSSICA RIBEIRO DUBOC | 6,91 |
+| 2º | FERNANDA PICININ MOREIRA | 6,32 |
+| 3º | MICHELLE NEVES CAPUCHINHO | 6,28 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

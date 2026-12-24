@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56274/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56274/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56274"
-sha256_texto: "5b2688a811f93d60336dca204f627e922321025831cd47f1947626e1c4db3749"
+sha256_texto: "a6dc8fa2ba508e18c8ced18c1a468b8c1b54311914322f6281b4d1e32acdbebd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/REC nº 9, de 3 de setembro de 2014
@@ -25,7 +25,11 @@ O Inspetor da Receita Federal do Brasil no Recife, no uso da competência que lh
 
 INCLUIR no Registro de Ajudantes de Despachantes Aduaneiros as pessoa físicas:
 
-<table>  			<col>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>INSCRIÇÃO  					Nº</p>  				</td>  				<td>  					<p>NOME</p>  				</td>  				<td>  					<p>CPF</p>  				</td>  				<td>  					<p>PROCESSO  					Nº</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>4A.0.603</p>  				</td>  				<td>  					<p>Ana  					Carolina Azevedo Coelho   					</p>  				</td>  				<td>  					<p>899.484.324-87</p>  				</td>  				<td>  					<p>10480.727414/2014-91</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>4A.0.604</p>  				</td>  				<td>  					<p>Alexsandro  					Mauricio Ribeiro   					</p>  				</td>  				<td>  					<p>043.569.254-24</p>  				</td>  				<td>  					<p>10480.728288/2014-92</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>4A.0.605</p>  				</td>  				<td>  					<p>Eduardo  					Henrique Lima</p>  				</td>  				<td>  					<p>089.557.614-73</p>  				</td>  				<td>  					<p>10480.728121/2014-21</p>  				</td>  			</tr>  		</table>
+| INSCRIÇÃO Nº | NOME | CPF | PROCESSO Nº |
+| --- | --- | --- | --- |
+| 4A.0.603 | Ana Carolina Azevedo Coelho | 899.484.324-87 | 10480.727414/2014-91 |
+| 4A.0.604 | Alexsandro Mauricio Ribeiro | 043.569.254-24 | 10480.728288/2014-92 |
+| 4A.0.605 | Eduardo Henrique Lima | 089.557.614-73 | 10480.728121/2014-21 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

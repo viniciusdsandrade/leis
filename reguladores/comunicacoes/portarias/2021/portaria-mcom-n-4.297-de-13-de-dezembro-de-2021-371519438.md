@@ -33,4 +33,8 @@ FÁBIO FARIA
 
 ANEXO I - Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° Lugar (Empate)</p></td>      <td rowspan="1" colspan="1"><p>SOCIEDADE DE TELEVISÃO MANAUARA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° Lugar (Empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO BARÉ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3° Lugar</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO BOAS NOVAS</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° Lugar (Empate) | SOCIEDADE DE TELEVISÃO MANAUARA LTDA. | HABILITADA |
+| 1° Lugar (Empate) | RÁDIO BARÉ LTDA. | HABILITADA |
+| 3° Lugar | FUNDAÇÃO BOAS NOVAS | HABILITADA |

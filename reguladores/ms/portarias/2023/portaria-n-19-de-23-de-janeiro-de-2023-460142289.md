@@ -39,7 +39,9 @@ CORAÇÃO: 24.11
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 15 ES 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Assad Miguel Sassine, cirurgião cardiovascular, CRM 7106 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 15 ES 03
+
+III - membro: Assad Miguel Sassine, cirurgião cardiovascular, CRM 7106 - ES.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada no art. 5° da Portaria SAES/MS nº 739, de 13 de outubro de 2022, publicada no Diário Oficial da União nº 202, de 24 de outubro de 2022, seção 1, páginas 119 e 120, o membro a seguir:
 
@@ -47,7 +49,9 @@ FÍGADO: 24.09
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 08 RS 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Leonardo Pelafsky, cirurgião do aparelho digestivo, CRM 53160 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 08 RS 01
+
+XIV - membro: Leonardo Pelafsky, cirurgião do aparelho digestivo, CRM 53160 - RS.
 
 **Art. 3º** Ficam excluídos da equipe de transplante habilitada no art. 8° da Portaria SAES/MS nº 220, de 7 de julho de 2022, publicada no Diário Oficial da União nº 133, de 15 de julho de 2022, seção 1, páginas 110 a 114, os membros a seguir:
 
@@ -55,7 +59,11 @@ RIM: 24.08
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 99 PE 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: José Alberto Nogueira Guerra, cirurgião vascular, CRM 7098 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Francisco de Paula Pereira Moura, cirurgião vascular, CRM 11520 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 99 PE 04
+
+VI - membro: José Alberto Nogueira Guerra, cirurgião vascular, CRM 7098 - PE;
+
+X - membro: Francisco de Paula Pereira Moura, cirurgião vascular, CRM 11520 - PE.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

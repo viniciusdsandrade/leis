@@ -33,7 +33,10 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Ficam alteradas as habilitações dos estabelecimentos de saúde conforme a seguir especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Novo Tipo de Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hospital da Criança de Brasília José Alencar- HCB</p></td>      <td rowspan="1" colspan="1"><p>6876617</p></td>      <td rowspan="1" colspan="1"><p>00.394.700/0028-28</p></td>      <td rowspan="1" colspan="1"><p>17.11</p></td>      <td rowspan="1" colspan="1"><p>UNACON Exclusiva de Oncologia Pediátrica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hospital de Base do Distrito Federal- HB</p></td>      <td rowspan="1" colspan="1"><p>0010456</p></td>      <td rowspan="1" colspan="1"><p>28.481.233/0001-72</p></td>      <td rowspan="1" colspan="1"><p>17.12</p></td>      <td rowspan="1" colspan="1"><p>CACON</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Município/UF | CNES | CNPJ | Código da Habilitação | Novo Tipo de Habilitação |
+| --- | --- | --- | --- | --- |
+| Hospital da Criança de Brasília José Alencar- HCB | 6876617 | 00.394.700/0028-28 | 17.11 | UNACON Exclusiva de Oncologia Pediátrica |
+| Hospital de Base do Distrito Federal- HB | 0010456 | 28.481.233/0001-72 | 17.12 | CACON |
 
 **Art. 2º** O estabelecido por esta Portaria não acarretará ônus ao Ministério da Saúde, uma vez que se trata de alteração de tipos de habilitação na alta complexidade em oncologia de estabelecimentos de saúde já integrantes do SUS.
 

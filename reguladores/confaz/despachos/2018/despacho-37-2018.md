@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td><br><p>Mestre Sistemas LTDA</p> </td> <td> <p>72.105.794/0001-69</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0022018, nome: MestrePDV, versão: 6.0.0.0, código</p> <p> MD-5:</p> <p>fa927cfa5d262f10a524c6d680893691</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Mestre Sistemas LTDA | 72.105.794/0001-69 | Laudo de Análise Funcional de PAF-ECF número: TEC0022018, nome: MestrePDV, versão: 6.0.0.0, código<br>MD-5:<br>fa927cfa5d262f10a524c6d680893691 |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul – PUC/RS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Lion Informática Ltda</p> </td> <td> <p>02.236.914/0001-81</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0012018, nome: Sicre – Sistema de Crediário, versão: 6.00, código</p> <p> MD-5:</p> <p>b66814033521b63cf31cdfcbe3b4d230</p> <p>*NFC-e</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Lion Informática Ltda | 02.236.914/0001-81 | Laudo de Análise Funcional de PAF-ECF número: PRS0012018, nome: Sicre – Sistema de Crediário, versão: 6.00, código<br>MD-5:<br>b66814033521b63cf31cdfcbe3b4d230<br>\*NFC-e |
 
 BRUNO PESSANHA NEGRIS

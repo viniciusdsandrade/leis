@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>NUP - SEI</p></td><td><p>Portaria de Incentivo Financeiro de Custeio</p></td><td><p>Valor mensal de custeio repassado</p></td><td><p>Período referenciado para devolução</p></td><td><p>Valor anual de custeio repassado</p></td></tr><tr><td><p>SP</p></td><td><p>Guarujá</p></td><td><p>355030</p></td><td><p>6950655</p></td><td><p>Municipal</p></td><td><p>25000.473052/2017-89</p></td><td><p>Nº 2.150/GM/MS,de 25 de setembro de 2012</p></td><td><p>R$ 175.000,00</p></td><td><p>De novembro de 2016 até a data de publicação da portaria</p></td><td><p>R$ 2.100.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Gestão | NUP - SEI | Portaria de Incentivo Financeiro de Custeio | Valor mensal de custeio repassado | Período referenciado para devolução | Valor anual de custeio repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Guarujá | 355030 | 6950655 | Municipal | 25000.473052/2017-89 | Nº 2.150/GM/MS,de 25 de setembro de 2012 | R$ 175.000,00 | De novembro de 2016 até a data de publicação da portaria | R$ 2.100.000,00 |

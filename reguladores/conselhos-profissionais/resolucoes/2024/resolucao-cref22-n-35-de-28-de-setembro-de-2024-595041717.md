@@ -65,60 +65,158 @@ Tabelas de parcelamento das anuidades de pessoa física e pessoa jurídica - 202
 
 ## Anexo I — Tabela I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANUIDADE DE PF 2025 ATÉ 31 DE MARÇO - R$ 351,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>VENCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>31/01/2025</p></td>      <td rowspan="1" colspan="1"><p>R$ 31,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>28/02/2025</p></td>      <td rowspan="1" colspan="1"><p>R$ 35,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARÇO</p></td>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>31/03/2025</p></td>      <td rowspan="1" colspan="1"><p>R$ 39,10</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANUIDADE DE PF 2025 ATÉ 31 DE MARÇO - R$ 351,90</td></tr>
+<tr><td>MÊS</td><td>PARCELAS</td><td>VENCIMENTO</td><td>VALOR</td></tr>
+<tr><td>JANEIRO</td><td>11</td><td>31/01/2025</td><td>R$ 31,99</td></tr>
+<tr><td>FEVEREIRO</td><td>10</td><td>28/02/2025</td><td>R$ 35,19</td></tr>
+<tr><td>MARÇO</td><td>09</td><td>31/03/2025</td><td>R$ 39,10</td></tr>
+</table>
 
 Tabela II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANUIDADE DE PF 2025 - R$ 603,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>VENCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ABRIL</p></td>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>30/04/2025</p></td>      <td rowspan="1" colspan="1"><p>R$ 75,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAIO</p></td>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>31/05/2025</p></td>      <td rowspan="1" colspan="1"><p>R$ 86,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JUNHO</p></td>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>30/06/2025</p></td>      <td rowspan="1" colspan="1"><p>R$ 100,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULHO</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>31/07/2025</p></td>      <td rowspan="1" colspan="1"><p>R$ 120,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>31/08/2025</p></td>      <td rowspan="1" colspan="1"><p>R$ 150,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>30/09/2025</p></td>      <td rowspan="1" colspan="1"><p>R$ 201,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>31/10/2025</p></td>      <td rowspan="1" colspan="1"><p>R$ 301,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>30/11/2025</p></td>      <td rowspan="1" colspan="1"><p>R$ 603,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>      <td rowspan="1" colspan="1"><p>À VISTA*</p></td>      <td rowspan="1" colspan="1"><p>31/12/2025</p></td>      <td rowspan="1" colspan="1"><p>R$ 603,07</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANUIDADE DE PF 2025 - R$ 603,07</td></tr>
+<tr><td>MÊS</td><td>PARCELAS</td><td>VENCIMENTO</td><td>VALOR</td></tr>
+<tr><td>ABRIL</td><td>08</td><td>30/04/2025</td><td>R$ 75,38</td></tr>
+<tr><td>MAIO</td><td>07</td><td>31/05/2025</td><td>R$ 86,15</td></tr>
+<tr><td>JUNHO</td><td>06</td><td>30/06/2025</td><td>R$ 100,51</td></tr>
+<tr><td>JULHO</td><td>05</td><td>31/07/2025</td><td>R$ 120,61</td></tr>
+<tr><td>AGOSTO</td><td>04</td><td>31/08/2025</td><td>R$ 150,76</td></tr>
+<tr><td>SETEMBRO</td><td>03</td><td>30/09/2025</td><td>R$ 201,02</td></tr>
+<tr><td>OUTUBRO</td><td>02</td><td>31/10/2025</td><td>R$ 301,53</td></tr>
+<tr><td>NOVEMBRO</td><td>01</td><td>30/11/2025</td><td>R$ 603,07</td></tr>
+<tr><td>DEZEMBRO</td><td>À VISTA*</td><td>31/12/2025</td><td>R$ 603,07</td></tr>
+</table>
 
 \*boleto, pix ou débito
 
 ## Anexo II — Tabela I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANUIDADE PJ 2025 - JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO I</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>R$ 27,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO II</p></td>      <td rowspan="1" colspan="1"><p>R$ 400,00</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>R$ 36,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO III</p></td>      <td rowspan="1" colspan="1"><p>R$ 500,00</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>R$ 45,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO IV</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>R$ 54,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO V</p></td>      <td rowspan="1" colspan="1"><p>R$ 700,00</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>R$ 63,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO VI</p></td>      <td rowspan="1" colspan="1"><p>R$ 800,00</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>R$ 72,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO VII</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.450,00</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>R$ 131,81</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANUIDADE PJ 2025 - JANEIRO</td></tr>
+<tr><td>GRUPOS</td><td>VALOR</td><td>PARCELAS</td><td>VALOR</td></tr>
+<tr><td>GRUPO I</td><td>R$ 300,00</td><td>11</td><td>R$ 27,27</td></tr>
+<tr><td>GRUPO II</td><td>R$ 400,00</td><td>11</td><td>R$ 36,36</td></tr>
+<tr><td>GRUPO III</td><td>R$ 500,00</td><td>11</td><td>R$ 45,45</td></tr>
+<tr><td>GRUPO IV</td><td>R$ 600,00</td><td>11</td><td>R$ 54,54</td></tr>
+<tr><td>GRUPO V</td><td>R$ 700,00</td><td>11</td><td>R$ 63,63</td></tr>
+<tr><td>GRUPO VI</td><td>R$ 800,00</td><td>11</td><td>R$ 72,72</td></tr>
+<tr><td>GRUPO VII</td><td>R$ 1.450,00</td><td>11</td><td>R$ 131,81</td></tr>
+</table>
 
 Tabela II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANUIDADE PJ 2025 - FEVEREIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO I</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>R$ 30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO II</p></td>      <td rowspan="1" colspan="1"><p>R$ 400,00</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>R$ 40,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO III</p></td>      <td rowspan="1" colspan="1"><p>R$ 500,00</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>R$ 50,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO IV</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>R$ 60,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO V</p></td>      <td rowspan="1" colspan="1"><p>R$ 700,00</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>R$ 70,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO VI</p></td>      <td rowspan="1" colspan="1"><p>R$ 800,00</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>R$ 80,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO VII</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.450,00</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>R$ 145,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANUIDADE PJ 2025 - FEVEREIRO</td></tr>
+<tr><td>GRUPOS</td><td>VALOR</td><td>PARCELAS</td><td>VALOR</td></tr>
+<tr><td>GRUPO I</td><td>R$ 300,00</td><td>10</td><td>R$ 30,00</td></tr>
+<tr><td>GRUPO II</td><td>R$ 400,00</td><td>10</td><td>R$ 40,00</td></tr>
+<tr><td>GRUPO III</td><td>R$ 500,00</td><td>10</td><td>R$ 50,00</td></tr>
+<tr><td>GRUPO IV</td><td>R$ 600,00</td><td>10</td><td>R$ 60,00</td></tr>
+<tr><td>GRUPO V</td><td>R$ 700,00</td><td>10</td><td>R$ 70,00</td></tr>
+<tr><td>GRUPO VI</td><td>R$ 800,00</td><td>10</td><td>R$ 80,00</td></tr>
+<tr><td>GRUPO VII</td><td>R$ 1.450,00</td><td>10</td><td>R$ 145,00</td></tr>
+</table>
 
 Tabela III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANUIDADE PJ 2025 - ATÉ 31 DE MARÇO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO I</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>R$ 33,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO II</p></td>      <td rowspan="1" colspan="1"><p>R$ 400,00</p></td>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>R$ 44,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO III</p></td>      <td rowspan="1" colspan="1"><p>R$ 500,00</p></td>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>R$ 55,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO IV</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>R$ 66,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO V</p></td>      <td rowspan="1" colspan="1"><p>R$ 700,00</p></td>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>R$ 77,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO VI</p></td>      <td rowspan="1" colspan="1"><p>R$ 800,00</p></td>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>R$ 88,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO VII</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.450,00</p></td>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>R$ 161,11</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANUIDADE PJ 2025 - ATÉ 31 DE MARÇO</td></tr>
+<tr><td>GRUPOS</td><td>VALOR</td><td>PARCELAS</td><td>VALOR</td></tr>
+<tr><td>GRUPO I</td><td>R$ 300,00</td><td>09</td><td>R$ 33,33</td></tr>
+<tr><td>GRUPO II</td><td>R$ 400,00</td><td>09</td><td>R$ 44,44</td></tr>
+<tr><td>GRUPO III</td><td>R$ 500,00</td><td>09</td><td>R$ 55,55</td></tr>
+<tr><td>GRUPO IV</td><td>R$ 600,00</td><td>09</td><td>R$ 66,66</td></tr>
+<tr><td>GRUPO V</td><td>R$ 700,00</td><td>09</td><td>R$ 77,77</td></tr>
+<tr><td>GRUPO VI</td><td>R$ 800,00</td><td>09</td><td>R$ 88,88</td></tr>
+<tr><td>GRUPO VII</td><td>R$ 1.450,00</td><td>09</td><td>R$ 161,11</td></tr>
+</table>
 
 Tabela IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANUIDADE PJ 2025 - ABRIL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TODOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>R$ 186,30</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANUIDADE PJ 2025 - ABRIL</td></tr>
+<tr><td>GRUPOS</td><td>VALOR</td><td>PARCELAS</td><td>VALOR</td></tr>
+<tr><td>TODOS</td><td>R$ 1.490,40</td><td>08</td><td>R$ 186,30</td></tr>
+</table>
 
 Tabela V
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANUIDADE PJ 2025 - MAIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TODOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>R$ 212,91</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANUIDADE PJ 2025 - MAIO</td></tr>
+<tr><td>GRUPOS</td><td>VALOR</td><td>PARCELAS</td><td>VALOR</td></tr>
+<tr><td>TODOS</td><td>R$ 1.490,40</td><td>07</td><td>R$ 212,91</td></tr>
+</table>
 
 Tabela VI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANUIDADE PJ 2025 - JUNHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TODOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>R$ 248,40</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANUIDADE PJ 2025 - JUNHO</td></tr>
+<tr><td>GRUPOS</td><td>VALOR</td><td>PARCELAS</td><td>VALOR</td></tr>
+<tr><td>TODOS</td><td>R$ 1.490,40</td><td>06</td><td>R$ 248,40</td></tr>
+</table>
 
 Tabela VII
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANUIDADE PJ 2025 - JULHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TODOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>R$ 298,08</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANUIDADE PJ 2025 - JULHO</td></tr>
+<tr><td>GRUPOS</td><td>VALOR</td><td>PARCELAS</td><td>VALOR</td></tr>
+<tr><td>TODOS</td><td>R$ 1.490,40</td><td>05</td><td>R$ 298,08</td></tr>
+</table>
 
 Tabela VIII
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANUIDADE PJ 2025 - AGOSTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TODOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>R$ 372,60</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANUIDADE PJ 2025 - AGOSTO</td></tr>
+<tr><td>GRUPOS</td><td>VALOR</td><td>PARCELAS</td><td>VALOR</td></tr>
+<tr><td>TODOS</td><td>R$ 1.490,40</td><td>04</td><td>R$ 372,60</td></tr>
+</table>
 
 Tabela IX
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANUIDADE PJ 2025 - SETEMBRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TODOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>R$ 496,80</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANUIDADE PJ 2025 - SETEMBRO</td></tr>
+<tr><td>GRUPOS</td><td>VALOR</td><td>PARCELAS</td><td>VALOR</td></tr>
+<tr><td>TODOS</td><td>R$ 1.490,40</td><td>03</td><td>R$ 496,80</td></tr>
+</table>
 
 Tabela X
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANUIDADE PJ 2025 - OUTUBRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TODOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>R$ 745,20</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANUIDADE PJ 2025 - OUTUBRO</td></tr>
+<tr><td>GRUPOS</td><td>VALOR</td><td>PARCELAS</td><td>VALOR</td></tr>
+<tr><td>TODOS</td><td>R$ 1.490,40</td><td>02</td><td>R$ 745,20</td></tr>
+</table>
 
 Tabela XI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANUIDADE PJ 2025 - NOVEMBRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TODOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1490,40</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANUIDADE PJ 2025 - NOVEMBRO</td></tr>
+<tr><td>GRUPOS</td><td>VALOR</td><td>PARCELAS</td><td>VALOR</td></tr>
+<tr><td>TODOS</td><td>R$ 1.490,40</td><td>01</td><td>R$ 1490,40</td></tr>
+</table>
 
 Tabela XII
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANUIDADE PJ 2025 - DEZEMBRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TODOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>      <td rowspan="1" colspan="1"><p>À VISTA*</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANUIDADE PJ 2025 - DEZEMBRO</td></tr>
+<tr><td>GRUPOS</td><td>VALOR</td><td>PARCELAS</td><td>VALOR</td></tr>
+<tr><td>TODOS</td><td>R$ 1.490,40</td><td>À VISTA*</td><td>R$ 1.490,40</td></tr>
+</table>
 
 \*boleto, pix ou débito

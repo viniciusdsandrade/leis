@@ -27,7 +27,9 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria da Fazenda do Estado do
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>ENDEREÇO</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>C.N.P.J.</p></td>      <td rowspan="1" colspan="1"><p>COR DOS "PALETES" E "CONTENTORES"</p></td>      <td rowspan="1" colspan="1"><p>MARCA DISTINTIVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22.</p></td>      <td rowspan="1" colspan="1"><p>JOHN DEERE BRASIL LTDA</p></td>      <td rowspan="1" colspan="1"><p>AV ENG.JORGE A.D.LOGEMANN Nº 600 - DISTRITO INDUSTRIAL CEP: 98.920-000 - HORIZONTINA - RS</p></td>      <td rowspan="1" colspan="1"><p>062/0007826</p></td>      <td rowspan="1" colspan="1"><p>89.674.782/0001-58</p></td>      <td rowspan="1" colspan="1"><p>Amarelo</p><p>Cinza</p><p>Azul</p><p>Preto</p><p>Verde</p></td>      <td rowspan="1" colspan="1"><p>"JOHN DEERE"</p></td>     </tr>    </tbody>   </table>
+|  | EMPRESA | ENDEREÇO | INSCRIÇÃO ESTADUAL | C.N.P.J. | COR DOS "PALETES" E "CONTENTORES" | MARCA DISTINTIVA |
+| --- | --- | --- | --- | --- | --- | --- |
+| 22. | JOHN DEERE BRASIL LTDA | AV ENG.JORGE A.D.LOGEMANN Nº 600 - DISTRITO INDUSTRIAL CEP: 98.920-000 - HORIZONTINA - RS | 062/0007826 | 89.674.782/0001-58 | Amarelo<br>Cinza<br>Azul<br>Preto<br>Verde | "JOHN DEERE" |
 
 ".
 

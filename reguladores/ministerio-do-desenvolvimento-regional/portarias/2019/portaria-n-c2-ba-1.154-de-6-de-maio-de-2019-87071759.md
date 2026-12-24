@@ -33,4 +33,16 @@ GUSTAVO H. RIGODANZO CANUTO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Ttular do Projeto</p></td><td><p>Tubarão Saneamento S/A</p></td></tr><tr><td><p>CNPJ</p></td><td><p>15.012.434/0001-89</p></td></tr><tr><td><p>Nome do Projeto</p></td><td><p>Projeto de abastecimento de água e esgotamento sanitário para o município de Tubarão-SC</p></td></tr><tr><td><p>Descrição do Projeto</p></td><td><p>Ampliação e melhorias dos sistemas de abastecimento de água e de esgotamento sanitário no município de Tubarão-SC envolvendo as seguintes ações:</p></td></tr><tr><td><p></p></td><td><p>ABASTECIMENTO DE ÁGUA - Construção da fase sólida da ETA (Estação de Desaguamento de Lodo EDL); Ampliação da ETA; Implantação de uma adutora para abastecimento do novo reservatório de água;</p></td></tr><tr><td><p></p></td><td><p>Implantação de adutoras e barriletes; Implantação de redes de distribuição; Implantação de novas ligações; Reforma de boosters e estações elevatórias; Renovação da rede e ligações de água.</p></td></tr><tr><td><p></p></td><td><p>ESGOTAMENTO SANITÁRIO - Instalação da 1ª etapa da ETE Figueira; Instalação de estações elevatórias de esgoto (EEE); Execução de linha de recalque; Execução de interceptores; Execução de emissário; Execução</p></td></tr><tr><td><p></p></td><td><p>de redes coletoras; Instalação de poços de visita; Implantação de novas ligações.</p></td></tr><tr><td><p>Setor</p></td><td><p>Saneamento Básico</p></td></tr><tr><td><p>Modalidade</p></td><td><p>Abastecimento de Água e Esgotamento Sanitário</p></td></tr><tr><td><p>Local de Implantação do Projeto</p></td><td><p>Tubarão-SC</p></td></tr><tr><td><p>Processo Administrativo</p></td><td><p>59000.003736/2019-09</p></td></tr></table>
+| Ttular do Projeto | Tubarão Saneamento S/A |
+| --- | --- |
+| CNPJ | 15.012.434/0001-89 |
+| Nome do Projeto | Projeto de abastecimento de água e esgotamento sanitário para o município de Tubarão-SC |
+| Descrição do Projeto | Ampliação e melhorias dos sistemas de abastecimento de água e de esgotamento sanitário no município de Tubarão-SC envolvendo as seguintes ações: |
+|  | ABASTECIMENTO DE ÁGUA - Construção da fase sólida da ETA (Estação de Desaguamento de Lodo EDL); Ampliação da ETA; Implantação de uma adutora para abastecimento do novo reservatório de água; |
+|  | Implantação de adutoras e barriletes; Implantação de redes de distribuição; Implantação de novas ligações; Reforma de boosters e estações elevatórias; Renovação da rede e ligações de água. |
+|  | ESGOTAMENTO SANITÁRIO - Instalação da 1ª etapa da ETE Figueira; Instalação de estações elevatórias de esgoto (EEE); Execução de linha de recalque; Execução de interceptores; Execução de emissário; Execução |
+|  | de redes coletoras; Instalação de poços de visita; Implantação de novas ligações. |
+| Setor | Saneamento Básico |
+| Modalidade | Abastecimento de Água e Esgotamento Sanitário |
+| Local de Implantação do Projeto | Tubarão-SC |
+| Processo Administrativo | 59000.003736/2019-09 |

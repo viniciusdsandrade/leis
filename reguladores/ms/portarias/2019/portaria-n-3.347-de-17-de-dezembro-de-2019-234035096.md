@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>ES</p></td><td><p>320530</p></td><td><p>VITÓRIA</p></td><td><p>INSTITUTO DE DOENÇAS RENAIS- IDR</p></td><td><p>7838425</p></td><td><p>ESTADUAL</p></td><td><p>15.04 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM HEMODIÁLISE</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| ES | 320530 | VITÓRIA | INSTITUTO DE DOENÇAS RENAIS- IDR | 7838425 | ESTADUAL | 15.04 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM HEMODIÁLISE |

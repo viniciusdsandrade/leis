@@ -29,7 +29,18 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Tabela</p></td><td><p>Parcela Fixa</p></td><td><p>Parcela Variável</p></td></tr><tr><td></td><td><p>Valor</p></td><td><p>Unidade</p></td><td><p>Faixa 1</p></td><td><p>Faixa 2</p></td><td><p>Faixa 3</p></td><td><p>Faixa 4</p></td><td><p>Unidade</p></td></tr><tr><td></td><td></td><td></td><td><p>0-400 km</p></td><td><p>401-800 km</p></td><td><p>801-1600 km</p></td><td><p>Acima 1600 km</p></td><td></td></tr><tr><td><p>Adubos e fertilizantes</p></td><td><p>14,65</p></td><td><p>R$/t</p></td><td><p>0,0981</p></td><td><p>0,0883</p></td><td><p>0,0785</p></td><td><p>0,0589</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Álcool</p></td><td><p>18,30</p></td><td><p>R$/m3</p></td><td><p>0,1282</p></td><td><p>0,1154</p></td><td><p>0,1025</p></td><td><p>0,0769</p></td><td><p>R$/m3.km</p></td></tr><tr><td><p>Contêiner cheio de 40 pés</p></td><td><p>1.368,82</p></td><td><p>R$/con</p></td><td><p>2,0144</p></td><td><p>1,8130</p></td><td><p>1,6115</p></td><td><p>1,2085</p></td><td><p>R$/con.km</p></td></tr><tr><td><p>Contêiner vazio de 40 pés</p></td><td><p>677,55</p></td><td><p>R$/con</p></td><td><p>0,6547</p></td><td><p>0,5893</p></td><td><p>0,5238</p></td><td><p>0,3929</p></td><td><p>R$/con.km</p></td></tr><tr><td><p>Demais produtos</p></td><td><p>21,00</p></td><td><p>R$/t</p></td><td><p>0,1922</p></td><td><p>0,1730</p></td><td><p>0,1539</p></td><td><p>0,1154</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Farelo de soja</p></td><td><p>14,65</p></td><td><p>R$/t</p></td><td><p>0,1383</p></td><td><p>0,1244</p></td><td><p>0,1105</p></td><td><p>0,0829</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Milho</p></td><td><p>14,65</p></td><td><p>R$/t</p></td><td><p>0,1323</p></td><td><p>0,1191</p></td><td><p>0,1058</p></td><td><p>0,0794</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Soja</p></td><td><p>14,65</p></td><td><p>R$/t</p></td><td><p>0,1379</p></td><td><p>0,1241</p></td><td><p>0,1104</p></td><td><p>0,0827</p></td><td><p>R$/t.km</p></td></tr></table>
+| Tabela | Parcela Fixa | Parcela Variável |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Valor | Unidade | Faixa 1 | Faixa 2 | Faixa 3 | Faixa 4 | Unidade |
+|  |  |  | 0-400 km | 401-800 km | 801-1600 km | Acima 1600 km |  |
+| Adubos e fertilizantes | 14,65 | R$/t | 0,0981 | 0,0883 | 0,0785 | 0,0589 | R$/t.km |
+| Álcool | 18,30 | R$/m3 | 0,1282 | 0,1154 | 0,1025 | 0,0769 | R$/m3.km |
+| Contêiner cheio de 40 pés | 1.368,82 | R$/con | 2,0144 | 1,8130 | 1,6115 | 1,2085 | R$/con.km |
+| Contêiner vazio de 40 pés | 677,55 | R$/con | 0,6547 | 0,5893 | 0,5238 | 0,3929 | R$/con.km |
+| Demais produtos | 21,00 | R$/t | 0,1922 | 0,1730 | 0,1539 | 0,1154 | R$/t.km |
+| Farelo de soja | 14,65 | R$/t | 0,1383 | 0,1244 | 0,1105 | 0,0829 | R$/t.km |
+| Milho | 14,65 | R$/t | 0,1323 | 0,1191 | 0,1058 | 0,0794 | R$/t.km |
+| Soja | 14,65 | R$/t | 0,1379 | 0,1241 | 0,1104 | 0,0827 | R$/t.km |
 
 Fórmula de Cálculo:
 

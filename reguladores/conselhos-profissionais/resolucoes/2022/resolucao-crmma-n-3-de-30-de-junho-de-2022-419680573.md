@@ -201,7 +201,8 @@ OBS: A Entidade/Instituição supracitada é responsável pelo recebimento dos r
 
 Composição da Diretoria da Entidade/Instituição:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CRM-MA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CARGO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| **CRM-MA** | **NOME** | **CARGO** |
+| --- | --- | --- |
 
 Dados do Representante Legal da Entidade/Instituição:
 
@@ -259,7 +260,8 @@ OBS: Caso haja programa impresso, encaminhá-lo anexado a este Projeto.
 
 Palestrantes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CRM</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>FORMAÇÃO ACADÊMICA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| **CRM** | **NOME** | **FORMAÇÃO ACADÊMICA** |
+| --- | --- | --- |
 
 OBS: Formação acadêmica diz respeito à graduação do palestrante (médico). A Coluna CRM refere-se ao Estado onde o palestrante tem sua inscrição profissional, por exemplo, CRM-MA, CRM-SP etc.
 
@@ -279,7 +281,17 @@ Previsão de Participantes (quantidade): \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
 
 3\. QUALIFICAÇÃO FINANCEIRA DO EVENTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p><strong>PREVISÃO ORÇAMENTÁRIA DE DESPESAS PARA O EVENTO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>Patrocinador da Despesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Material Gráfico</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Transporte terrestre</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Transporte aéreo</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Honorários</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Material de Consumo</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Outro (especificar)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4"><strong>PREVISÃO ORÇAMENTÁRIA DE DESPESAS PARA O EVENTO</strong></td></tr>
+<tr><td>Nº</td><td>ESPECIFICAÇÃO</td><td>VALOR TOTAL (R$)</td><td>Patrocinador da Despesa</td></tr>
+<tr><td>1</td><td>Material Gráfico</td><td></td><td></td></tr>
+<tr><td>2</td><td>Transporte terrestre</td><td></td><td></td></tr>
+<tr><td>3</td><td>Transporte aéreo</td><td></td><td></td></tr>
+<tr><td>4</td><td>Honorários</td><td></td><td></td></tr>
+<tr><td>5</td><td>Material de Consumo</td><td></td><td></td></tr>
+<tr><td>6</td><td>Outro (especificar)</td><td></td><td></td></tr>
+</table>
 
 Observações:
 
@@ -289,7 +301,15 @@ Observações:
 
 3) Os diversos tipos de matéria gráficos devem ser especificados individualmente (com descrição e valor de cada material a ser utilizado).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p><strong>VALORES REQUERIDOS AO CRM-MA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº</strong></p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>      <td rowspan="1" colspan="1"><p>Valor Total (R$)</p></td>      <td rowspan="1" colspan="1"><p>Valor Requerido ao CRM-MA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Material Gráfico</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Transporte aéreo</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Material de expediente</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Outros (especificar)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4"><strong>VALORES REQUERIDOS AO CRM-MA</strong></td></tr>
+<tr><td><strong>Nº</strong></td><td>Especificação</td><td>Valor Total (R$)</td><td>Valor Requerido ao CRM-MA</td></tr>
+<tr><td>1</td><td>Material Gráfico</td><td></td><td></td></tr>
+<tr><td>2</td><td>Transporte aéreo</td><td></td><td></td></tr>
+<tr><td>3</td><td>Material de expediente</td><td></td><td></td></tr>
+<tr><td>4</td><td>Outros (especificar)</td><td></td><td></td></tr>
+</table>
 
 Observações:
 

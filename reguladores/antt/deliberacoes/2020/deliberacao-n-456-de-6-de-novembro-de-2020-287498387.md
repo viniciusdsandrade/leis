@@ -31,4 +31,11 @@ Diretor-Geral Substituto
 
 Valores de Metas Ajustados para 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Meta (TKU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal de Itaqui</p></td>      <td rowspan="1" colspan="1"><p>52.632.237</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal de Mucuripe</p></td>      <td rowspan="1" colspan="1"><p>15.630.133</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal de Pecem</p></td>      <td rowspan="1" colspan="1"><p>2.372.565</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tronco Norte Fortaleza</p></td>      <td rowspan="1" colspan="1"><p>203.101.486</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tronco São Luis</p></td>      <td rowspan="1" colspan="1"><p>338.957.731</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>612.694.152</p></td>     </tr>    </tbody>   </table>
+| Trecho | Meta (TKU) |
+| --- | --- |
+| Ramal de Itaqui | 52.632.237 |
+| Ramal de Mucuripe | 15.630.133 |
+| Ramal de Pecem | 2.372.565 |
+| Tronco Norte Fortaleza | 203.101.486 |
+| Tronco São Luis | 338.957.731 |
+| Total | 612.694.152 |

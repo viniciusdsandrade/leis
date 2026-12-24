@@ -49,4 +49,26 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIOS</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>VALOR (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Alenquer</p> 			</td> 			<td> 			<p>150040</p> 			</td> 			<td> 			<p>10.133,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Almeirim</p> 			</td> 			<td> 			<p>150050</p> 			</td> 			<td> 			<p>7.432,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Aveiro</p> 			</td> 			<td> 			<p>150100</p> 			</td> 			<td> 			<p>5.582,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Belterra</p> 			</td> 			<td> 			<p>150145</p> 			</td> 			<td> 			<p>4.787,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Curuá</p> 			</td> 			<td> 			<p>150285</p> 			</td> 			<td> 			<p>4.271,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Faro</p> 			</td> 			<td> 			<p>150300</p> 			</td> 			<td> 			<p>3.397,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Itaituba</p> 			</td> 			<td> 			<p>150360</p> 			</td> 			<td> 			<p>23.317,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Jacareacanga</p> 			</td> 			<td> 			<p>150375</p> 			</td> 			<td> 			<p>8.646,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Juruti</p> 			</td> 			<td> 			<p>150390</p> 			</td> 			<td> 			<p>9.013,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Mojuí dos Campos</p> 			</td> 			<td> 			<p>150475</p> 			</td> 			<td> 			<p>4.991,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Monte Alegre</p> 			</td> 			<td> 			<p>150480</p> 			</td> 			<td> 			<p>9.148,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Novo Progresso</p> 			</td> 			<td> 			<p>150503</p> 			</td> 			<td> 			<p>8.839,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Óbidos</p> 			</td> 			<td> 			<p>150510</p> 			</td> 			<td> 			<p>12.200,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Oriximiná</p> 			</td> 			<td> 			<p>150530</p> 			</td> 			<td> 			<p>14.358,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Placas</p> 			</td> 			<td> 			<p>150565</p> 			</td> 			<td> 			<p>10.840,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Prainha</p> 			</td> 			<td> 			<p>150600</p> 			</td> 			<td> 			<p>4.694,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Rurópolis</p> 			</td> 			<td> 			<p>150619</p> 			</td> 			<td> 			<p>7.853,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Santarém</p> 			</td> 			<td> 			<p>150680</p> 			</td> 			<td> 			<p>25.289,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Terra Santa</p> 			</td> 			<td> 			<p>150797</p> 			</td> 			<td> 			<p>4.934,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Trairão</p> 			</td> 			<td> 			<p>150805</p> 			</td> 			<td> 			<p>4.956,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>184.691,34</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | MUNICÍPIOS | IBGE | VALOR (R$) |
+| --- | --- | --- | --- |
+| PA | Alenquer | 150040 | 10.133,77 |
+| PA | Almeirim | 150050 | 7.432,47 |
+| PA | Aveiro | 150100 | 5.582,69 |
+| PA | Belterra | 150145 | 4.787,42 |
+| PA | Curuá | 150285 | 4.271,16 |
+| PA | Faro | 150300 | 3.397,73 |
+| PA | Itaituba | 150360 | 23.317,80 |
+| PA | Jacareacanga | 150375 | 8.646,49 |
+| PA | Juruti | 150390 | 9.013,78 |
+| PA | Mojuí dos Campos | 150475 | 4.991,51 |
+| PA | Monte Alegre | 150480 | 9.148,65 |
+| PA | Novo Progresso | 150503 | 8.839,51 |
+| PA | Óbidos | 150510 | 12.200,37 |
+| PA | Oriximiná | 150530 | 14.358,75 |
+| PA | Placas | 150565 | 10.840,80 |
+| PA | Prainha | 150600 | 4.694,07 |
+| PA | Rurópolis | 150619 | 7.853,56 |
+| PA | Santarém | 150680 | 25.289,90 |
+| PA | Terra Santa | 150797 | 4.934,88 |
+| PA | Trairão | 150805 | 4.956,03 |
+|  | Total |  | 184.691,34 |

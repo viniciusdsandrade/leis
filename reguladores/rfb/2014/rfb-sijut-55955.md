@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55955/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55955/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55955"
-sha256_texto: "2e1eaf69c66e3cb14d430fae07409939e3ecb5c27b004d7b6b54650f9b219dd1"
+sha256_texto: "8716d60a06237ddd1f668cc5850b623336f73e2060b1c2304f2d58879419bf46"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 58, de 4 de setembro de 2014
@@ -25,7 +25,9 @@ O CHEFE DA SEÇÃO DE ADMINISTRAÇÃO ADUANEIRA DA DELEGACIA DA RECEITA FEDERAL 
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte inscrição:
 
-<table>  					<col>  					<col>  					<col>  					<tr>  						<td>  							<p>NOME</p>  						</td>  						<td>  							<p>CPF</p>  						</td>  						<td>  							<p>PROCESSO  							Nº</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>ANA  							PAULA SERRICCHIO VARGAS</p>  						</td>  						<td>  							<p>215.933.998-98</p>  						</td>  						<td>  							<p>13895.720352/2014-11</p>  						</td>  					</tr>  				</table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| ANA PAULA SERRICCHIO VARGAS | 215.933.998-98 | 13895.720352/2014-11 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

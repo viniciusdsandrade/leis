@@ -105,7 +105,13 @@ n) Timbó-SC.
 
 I - ficam incluídos na relação de Postos de Atendimento da Receita Federal do Brasil (Postos) as seguintes unidades:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RF</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Sigla</p></td>      <td rowspan="1" colspan="1"><p>Unidade Subordinante</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="1"><p>Parintins</p></td>      <td rowspan="1" colspan="1"><p>POSTO/PTS</p></td>      <td rowspan="1" colspan="1"><p>DRF - Manaus</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>Piripiri</p></td>      <td rowspan="1" colspan="1"><p>POSTO/PIR</p></td>      <td rowspan="1" colspan="1"><p>DRF - Teresina</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>Manhuaçu</p></td>      <td rowspan="1" colspan="1"><p>POSTO/MAN</p></td>      <td rowspan="1" colspan="1"><p>DRF - Governador Valadares</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>Muriaé</p></td>      <td rowspan="1" colspan="1"><p>POSTO/MRE</p></td>      <td rowspan="1" colspan="1"><p>DRF - Juiz de Fora</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>Ubá</p></td>      <td rowspan="1" colspan="1"><p>POSTO/UBA</p></td>      <td rowspan="1" colspan="1"><p>DRF - Juiz de Fora</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>     </tr>    </tbody>   </table>
+| RF | Nome | Sigla | Unidade Subordinante | UF |
+| --- | --- | --- | --- | --- |
+| 2ª | Parintins | POSTO/PTS | DRF - Manaus | AM |
+| 3ª | Piripiri | POSTO/PIR | DRF - Teresina | PI |
+| 6ª | Manhuaçu | POSTO/MAN | DRF - Governador Valadares | MG |
+| 6ª | Muriaé | POSTO/MRE | DRF - Juiz de Fora | MG |
+| 6ª | Ubá | POSTO/UBA | DRF - Juiz de Fora | MG |
 
 II - fica incluída 1 (uma) função FG-3 na estrutura dos Postos localizados nos seguintes municípios:
 

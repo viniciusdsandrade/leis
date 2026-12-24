@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/633/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/633/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "633"
-sha256_texto: "b008771961efa98d8dca7c413afbbf5ded346bb131d32014a4b413041452236f"
+sha256_texto: "c933f4ce87c51877e4da4af6caf8cf49cc2f3c2be5ac68aa839677c0db290e69"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 7, de 11 de março de 1996
@@ -27,6 +27,6 @@ Declara que fica acrescido à Tabela anexa ao Ato Declaratório nº 30, de 20 de
 
 CóDIGO TIPI DESCRIÇÃO DO IPI-R$ UNIDADE PRODUTO/RECIPIENTE 2202.10 Refrigerantes e Refrescos V - Embalagens plásticas 29a. De 261 a 360 ml 0,68 24
 
-<table>        <tbody>          <tr>            <td>                CóDIGO TIPI          DESCRIÇÃO DO         IPI-R$    UNIDADE                                PRODUTO/RECIPIENTE                 2202.10      Refrigerantes e Refrescos                              V - Embalagens plásticas                                  29a. De 261 a 360 ml     0,68       24            </td>          </tr>        </tbody>      </table>
+CóDIGO TIPI DESCRIÇÃO DO IPI-R$ UNIDADE PRODUTO/RECIPIENTE 2202.10 Refrigerantes e Refrescos V - Embalagens plásticas 29a. De 261 a 360 ml 0,68 24
 
 EVERARDO MACIEL

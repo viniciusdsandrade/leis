@@ -29,4 +29,8 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Tipo de Obra</p></td><td><p>Nº da Proposta</p></td><td><p>Portaria de Habilitação</p></td><td><p>Tipo de Recurso</p></td><td><p>Motivo da Desabilitação</p></td><td><p>Valor da Proposta (R$)</p></td><td><p>Valor Pago (R$)</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>SP</p></td><td><p>Serra Negra</p></td><td><p>Ampliação</p></td><td><p>35516020571589744</p></td><td><p>1.170/2012</p></td><td><p>PROGRAMA</p></td><td><p>Devolução de Recurso Solicitada pelo Gestor</p></td><td><p></p><p>67.845,00</p></td><td><p></p><p>67.845,00</p></td></tr><tr><td><p>SP</p></td><td><p>Serra Negra</p></td><td><p>Ampliação</p></td><td><p>35516027499558954</p></td><td><p>1.170/2012</p></td><td><p>PROGRAMA</p></td><td><p>Devolução de Recurso Solicitada pelo Gestor</p></td><td><p></p><p>84.930,00</p></td><td><p></p><p>84.930,00</p></td></tr><tr><td><p>SP</p></td><td><p>Serra Negra</p></td><td><p>Ampliação</p></td><td><p>35516027500239753</p></td><td><p>1.170/2012</p></td><td><p>PROGRAMA</p></td><td><p>Devolução de Recurso Solicitada pelo Gestor</p></td><td><p></p><p>73.890,00</p></td><td><p></p><p>73.890,00</p></td></tr></table>
+| UF | Município | Tipo de Obra | Nº da Proposta | Portaria de Habilitação | Tipo de Recurso | Motivo da Desabilitação | Valor da Proposta (R$) | Valor Pago (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Serra Negra | Ampliação | 35516020571589744 | 1.170/2012 | PROGRAMA | Devolução de Recurso Solicitada pelo Gestor | 67.845,00 | 67.845,00 |
+| SP | Serra Negra | Ampliação | 35516027499558954 | 1.170/2012 | PROGRAMA | Devolução de Recurso Solicitada pelo Gestor | 84.930,00 | 84.930,00 |
+| SP | Serra Negra | Ampliação | 35516027500239753 | 1.170/2012 | PROGRAMA | Devolução de Recurso Solicitada pelo Gestor | 73.890,00 | 73.890,00 |

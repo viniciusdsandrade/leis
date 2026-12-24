@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52154/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52154/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52154"
-sha256_texto: "3732a89a4b46fcfa1e11b258898171282355d4831a5147eb734f05e88d6aab50"
+sha256_texto: "dd6a4b9f4d5f8dbfe85def780d56ad4ce03f0adb59e517aef941295f63f3e122"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BVT nº 2, de 2 de maio de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BOA VISTA, no uso das atribuições q
 
 **Art. 1º** CONCEDER Registro Especial nº 26010/06 para atividade de PRODUTOR, a pessoa jurídica ASSIS & BORGES LTDA, CNPJ 02.847.540/0002-11, requerido e deferido em processo administrativo, formalizado sob nº 10245-720.812/2013-89, para o produto de sua própria fabricação, abaixo relacionado:
 
-<table>   <tr>    <td>    <p>LINHA DO PRODUTO</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE DO RECIPIENTE</p>    </td>    <td>    <p>EMBALAGEM</p>    </td>   </tr>   <tr>    <td>    <p>CACHAÇA – MOSTO FERMENTADO DO CALDO DE    CANA-DE-AÇUCAR</p>    </td>    <td>    <p>CACHAÇA 86</p>    </td>    <td>    <p>590 ML</p>    </td>    <td>    <p>GARRAFA NÃO RETORNÁVEL</p>    </td>   </tr>  </table>
+| LINHA DO PRODUTO | MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE | EMBALAGEM |
+| --- | --- | --- | --- |
+| CACHAÇA – MOSTO FERMENTADO DO CALDO DE CANA-DE-AÇUCAR | CACHAÇA 86 | 590 ML | GARRAFA NÃO RETORNÁVEL |
 
 **Art. 2º** Este registro especial poderá ser cancelado, a qualquer tempo, pela autoridade concedente se, posteriormente a essa concessão, ocorrer qualquer dos fatos dispostos no art. 8º da IN SRF 1.432/2013.
 

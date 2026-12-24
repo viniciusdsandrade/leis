@@ -21,7 +21,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Transformar o Cargo em Comissão abaixo relacionado, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código CJ</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização CJ)</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização CJ)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6864</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 da Secretaria-Geral da Corregedoria - SGC</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 de Coordenador do Centro Especializado de Atenção às Vítimas - CEAV</p></td>     </tr>    </tbody>   </table>
+| item | código CJ | origem (nível, descrição e localização CJ) | destino (nível, descrição e localização CJ) |
+| --- | --- | --- | --- |
+| 1 | 6864 | CJ-01 da Secretaria-Geral da Corregedoria - SGC | CJ-01 de Coordenador do Centro Especializado de Atenção às Vítimas - CEAV |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

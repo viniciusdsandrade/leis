@@ -23,6 +23,11 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 150 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que está habilitado a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) oseguinte estabelecimento:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     PATRICIA BARBOSA MESSORA    </p>   </td>   <td>    <p>     08.914.127/0001-28    </p>   </td>   <td>    <p>     Rua Erico Cipriano Freire, 1200    </p>    <p>     Boa Esperança - MG    </p>    <p>     CEP: 37.170-000    </p>   </td>  </tr><tr><td>    <p>     BHD COMÉRCIO DE EQUIPAMENTOS E SUPRIMENTOS DE INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     13.625.394/0001-15    </p>   </td>   <td>    <p>     Rua São Nicolau, 54 Anchieta    </p>    <p>     Rio de Janeiro - RJ    </p>    <p>     CEP: 21.645-530    </p>   </td>  </tr><tr><td>    <p>     JRA INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     05.551.618/0001-63    </p>   </td>   <td>    <p>     Rua Com. Antonio Alves, 1.118 – Centro    </p>    <p>     Pedro Leopoldo - MG    </p>    <p>     CEP: 33.600-000    </p>   </td>  </tr><tr><td>    <p>     EAN AUTOMAÇÃO COMERCIAL LTDA ME    </p>   </td>   <td>    <p>     07.876.169/0001-59    </p>   </td>   <td>    <p>     Avenida Jacaraipe nº 25, Serradourada II    </p>    <p>     Serra - ES    </p>    <p>     CEP: 29.171-236    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| PATRICIA BARBOSA MESSORA | 08.914.127/0001-28 | Rua Erico Cipriano Freire, 1200<br>Boa Esperança - MG<br>CEP: 37.170-000 |
+| BHD COMÉRCIO DE EQUIPAMENTOS E SUPRIMENTOS DE INFORMÁTICA LTDA | 13.625.394/0001-15 | Rua São Nicolau, 54 Anchieta<br>Rio de Janeiro - RJ<br>CEP: 21.645-530 |
+| JRA INFORMÁTICA LTDA | 05.551.618/0001-63 | Rua Com. Antonio Alves, 1.118 – Centro<br>Pedro Leopoldo - MG<br>CEP: 33.600-000 |
+| EAN AUTOMAÇÃO COMERCIAL LTDA ME | 07.876.169/0001-59 | Avenida Jacaraipe nº 25, Serradourada II<br>Serra - ES<br>CEP: 29.171-236 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -33,4 +33,14 @@ LUIZ BERNARDI
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Período da Compensação declarada em GFIP</p></td><td><p>CNPJ básico do sujeito passivo</p></td><td><p>Delegacia de Competência Originária</p></td><td><p>Delegacia destino da transferência de Competência</p></td></tr><tr><td><p>2014</p></td><td><p>75.014.258</p></td><td><p>DRF/Florianópolis/SC</p></td><td><p>DRF/Ponta Grossa/PR</p></td></tr><tr><td><p>2015</p></td><td></td><td></td><td></td></tr><tr><td><p>2016</p></td><td><p>82.892.308</p></td><td></td><td></td></tr><tr><td><p>2015</p></td><td><p>82.928.706</p></td><td></td><td></td></tr><tr><td><p>2016</p></td><td></td><td></td><td></td></tr><tr><td><p>2016</p></td><td><p>82.956.160</p></td><td></td><td><p>DRF/Cascavel/PR</p></td></tr><tr><td><p>2016</p></td><td><p>79.379.491</p></td><td><p>DRF/Blumenau/SC</p></td><td><p>DRF/Londrina/PR</p></td></tr><tr><td><p>2014</p></td><td><p>82.636.986</p></td><td></td><td></td></tr><tr><td><p>2015</p></td><td></td><td></td><td></td></tr></table>
+| Período da Compensação declarada em GFIP | CNPJ básico do sujeito passivo | Delegacia de Competência Originária | Delegacia destino da transferência de Competência |
+| --- | --- | --- | --- |
+| 2014 | 75.014.258 | DRF/Florianópolis/SC | DRF/Ponta Grossa/PR |
+| 2015 |  |  |  |
+| 2016 | 82.892.308 |  |  |
+| 2015 | 82.928.706 |  |  |
+| 2016 |  |  |  |
+| 2016 | 82.956.160 |  | DRF/Cascavel/PR |
+| 2016 | 79.379.491 | DRF/Blumenau/SC | DRF/Londrina/PR |
+| 2014 | 82.636.986 |  |  |
+| 2015 |  |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63605/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63605/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63605"
-sha256_texto: "e1e7f4b6d7626ec608a98189702e71804cb18b35ae28b8c9d58a0ed2eb3a46eb"
+sha256_texto: "ff0765f3ff9fb17105347cf53e039654645d781a1242e3e8c2dbb1ad06f6f2f0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 16, de 29 de abril de 2015
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SOROCABA-SP, no uso da atribuição q
 
 **Art. 1º** Os produtos comercializados pela empresa VINHOS QUINTA DO NINO LTDA, CNPJ 48.727.804/0001-13, relacionadas neste Ato Declaratório Executivo (ADE), para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI) de que trata o art. 1º da Lei nº 7.798, de 10 de julho de 1989, passam a ser classificados ou a ter sua classificação alterada conforme o enquadramento ora estabelecido.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>48.727.804/0001-13</p>  		</td>  		<td>  			<p>BLACK  			CAMEL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>48.727.804/0001-13</p>  		</td>  		<td>  			<p>MONROE  			- TINTO DE MESA SECO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>48.727.804/0001-13</p>  		</td>  		<td>  			<p>MONROE  			- TINTO DE MESA SUAVE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>48.727.804/0001-13</p>  		</td>  		<td>  			<p>MARAVILHA  			- BRANCO DE MESA SECO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>48.727.804/0001-13</p>  		</td>  		<td>  			<p>MARAVILHA  			-  BRANCO DE MESA SUAVE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 48.727.804/0001-13 | BLACK CAMEL | De 671ml até 1000ml | 2208.90.00 | K |
+| 48.727.804/0001-13 | MONROE - TINTO DE MESA SECO | De 671ml até 1000ml | 2204.21.00 | D |
+| 48.727.804/0001-13 | MONROE - TINTO DE MESA SUAVE | De 671ml até 1000ml | 2204.21.00 | D |
+| 48.727.804/0001-13 | MARAVILHA - BRANCO DE MESA SECO | De 671ml até 1000ml | 2204.21.00 | D |
+| 48.727.804/0001-13 | MARAVILHA - BRANCO DE MESA SUAVE | De 671ml até 1000ml | 2204.21.00 | D |
 
 **Art. 2º** Os produtos acondicionados em recipientes de capacidade superior a mil mililitros, relacionados neste ADE, estão sujeitos ao imposto proporcionalmente ao que for estabelecido no enquadramento para o recipiente de capacidade de mil mililitros, arredondando-se para mil mililitros a fração residual, se houver, conforme o § 9º do art. 210 do Decreto n° 7.212/2010 – RIPI.
 

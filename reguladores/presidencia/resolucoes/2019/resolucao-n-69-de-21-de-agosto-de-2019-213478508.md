@@ -105,14 +105,22 @@ Secretária Especial do Programa de Parcerias de Investimentos da Casa Civil da 
 
 Qualificação de empreendimentos
 
-<table><tr></tr><tr><td><p>Empreendimento</p></td><td><p>Estudos</p></td><td><p>Consulta pública</p></td><td><p>Conclusão no TCU</p></td><td><p>Edital</p></td><td><p>Leilão</p></td><td><p>Contrato</p></td></tr><tr><td><p>Terminal ATU 12</p></td><td><p>09/2019</p></td><td><p>12/2019</p></td><td><p>03/2020</p></td><td><p>04/2020</p></td><td><p>07/2020</p></td><td><p>09/2020</p></td></tr><tr><td><p>Terminal STS 14</p></td><td><p>07/2019</p></td><td><p>10/2019</p></td><td><p>12/2019</p></td><td><p>01/2020</p></td><td><p>04/2020</p></td><td><p>06/2020</p></td></tr><tr><td><p>Terminal STS 14A</p></td><td><p>07/2019</p></td><td><p>10/2019</p></td><td><p>12/2019</p></td><td><p>01/2020</p></td><td><p>04/2020</p></td><td><p>06/2020</p></td></tr></table>
+| Empreendimento | Estudos | Consulta pública | Conclusão no TCU | Edital | Leilão | Contrato |
+| --- | --- | --- | --- | --- | --- | --- |
+| Terminal ATU 12 | 09/2019 | 12/2019 | 03/2020 | 04/2020 | 07/2020 | 09/2020 |
+| Terminal STS 14 | 07/2019 | 10/2019 | 12/2019 | 01/2020 | 04/2020 | 06/2020 |
+| Terminal STS 14A | 07/2019 | 10/2019 | 12/2019 | 01/2020 | 04/2020 | 06/2020 |
 
 Qualificação de estudos
 
-<table><tr></tr><tr><td><p>Empreendimento</p></td><td><p>Estimativa de entrega dos estudos</p></td></tr><tr><td><p>Desestatização Porto Organizado de Santos/SP</p></td><td><p>4º trimestre de 2020</p></td></tr></table>
+| Empreendimento | Estimativa de entrega dos estudos |
+| --- | --- |
+| Desestatização Porto Organizado de Santos/SP | 4º trimestre de 2020 |
 
 ## ANEXO II — Cronograma estimado do setor rodoviário
 
 Qualificação de empreendimentos para apoio ao licenciamento ambiental
 
-<table><tr></tr><tr><td><p>Empreendimento</p></td><td><p>Licença de instalação</p></td></tr><tr><td><p>Rodovia BR-158/MT</p></td><td><p>2º semestre de 2020</p></td></tr></table>
+| Empreendimento | Licença de instalação |
+| --- | --- |
+| Rodovia BR-158/MT | 2º semestre de 2020 |

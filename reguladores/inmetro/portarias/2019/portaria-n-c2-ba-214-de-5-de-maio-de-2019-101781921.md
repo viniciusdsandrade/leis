@@ -23,7 +23,11 @@ A PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMET
 
 TABELA 1 - DOUTORADO EM BIOTECNOLOGIA - TURMA 2018.2
 
-<table><tr></tr><tr><td><p>Alunos Selecionados</p></td><td><p>Nível de Bolsa Concedida</p></td></tr><tr><td><p>Alessandra Sbano da Silva</p></td><td><p>DCT-5B 100%</p></td></tr><tr><td><p>Henrique Rudolf Tutumi</p></td><td><p>DCT-5B 100%</p></td></tr><tr><td><p>Paula Cristina Dias da Silva</p></td><td><p>DCT-5B 100%</p></td></tr></table>
+| Alunos Selecionados | Nível de Bolsa Concedida |
+| --- | --- |
+| Alessandra Sbano da Silva | DCT-5B 100% |
+| Henrique Rudolf Tutumi | DCT-5B 100% |
+| Paula Cristina Dias da Silva | DCT-5B 100% |
 
 **Art. 2º** As bolsas terão duração inicial de 12 (doze) meses, a contar de 01/05/2019, admitindo-se renovação, de acordo com a disponibilidade orçamentária e financeira, para cumprimento do cronograma de atividades do curso.
 

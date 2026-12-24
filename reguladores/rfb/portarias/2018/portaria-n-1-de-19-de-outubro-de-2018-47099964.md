@@ -23,7 +23,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM LONDRINA/PR, tendo em vista a compet�
 
 Art. 1oEXCLUIR do Programa de Recuperação Fiscal - REFIS por estar configurada a hipótese de exclusão do Refis prevista no art. 3º, inciso VI, c/c art. 5º, inciso II, da Lei nº 9.964 de 2000 (inadimplência das prestações mensais do Refis por três meses consecutivos ou seis meses alternados), as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados..
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>DT. EFEITO</p></td></tr><tr><td><p>78.600.095/0001-71</p></td><td><p>ERWIN HEINZ WOLLMERSHEISER</p></td><td><p>10930.722618/2017-33</p></td><td><p>01/11/2018</p></td></tr><tr><td><p>78.590.254/0001-02</p></td><td><p>CARPEL EMBALAGENS PAPEL LTDA</p></td><td><p>10930.722619/2017-88</p></td><td><p>01/11/2018</p></td></tr><tr><td><p>01.635.932/0001-73</p></td><td><p>MORIA GRÁFICA &amp; EDITORA LTDA</p></td><td><p>10930.722620/2017-11</p></td><td><p>01/11/2018</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 78.600.095/0001-71 | ERWIN HEINZ WOLLMERSHEISER | 10930.722618/2017-33 | 01/11/2018 |
+| 78.590.254/0001-02 | CARPEL EMBALAGENS PAPEL LTDA | 10930.722619/2017-88 | 01/11/2018 |
+| 01.635.932/0001-73 | MORIA GRÁFICA &amp; EDITORA LTDA | 10930.722620/2017-11 | 01/11/2018 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

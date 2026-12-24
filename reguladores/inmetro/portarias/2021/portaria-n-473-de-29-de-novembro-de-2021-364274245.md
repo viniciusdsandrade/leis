@@ -45,4 +45,8 @@ MARCOS HELENO GUERSON DE OLIVEIRA JUNIOR
 
 Tabela I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tamanho do lote</p></td>      <td rowspan="1" colspan="1"><p>Tamanho da amostra</p></td>      <td rowspan="1" colspan="1"><p>Critério de aceitação individual ( c )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50 a 149</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>150 a 4.000</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.001 a 10.000</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>    </tbody>   </table>
+| Tamanho do lote | Tamanho da amostra | Critério de aceitação individual ( c ) |
+| --- | --- | --- |
+| 50 a 149 | 20 | 1 |
+| 150 a 4.000 | 32 | 2 |
+| 4.001 a 10.000 | 80 | 5 |

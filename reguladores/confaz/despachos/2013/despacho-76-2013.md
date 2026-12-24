@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Ap3 Tecnologia de Sistemas Ltda</p> </td> <td> <p>05.393.833/0001-83</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0752013, nome: CAIXAPAFGO2, versão: 2.3, código: MD-5: 447DEC3F80AB3E7AED2FDD9B961486E5*CAIXAPAFGO2</p> </td> </tr><tr><td> <p>Directa Comercio e Serviço de Informatica Ltda</p> </td> <td> <p>06.933.314/0001-23</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0482013, nome: APLPAF, versão: 1.6.0.5, código: MD-5: EF64E1374C7B0BCB1092480017658EFA*APLPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Ap3 Tecnologia de Sistemas Ltda | 05.393.833/0001-83 | Laudo de Análise Funcional de PAF-ECF número: POL0752013, nome: CAIXAPAFGO2, versão: 2.3, código: MD-5: 447DEC3F80AB3E7AED2FDD9B961486E5\*CAIXAPAFGO2 |
+| Directa Comercio e Serviço de Informatica Ltda | 06.933.314/0001-23 | Laudo de Análise Funcional de PAF-ECF número: POL0482013, nome: APLPAF, versão: 1.6.0.5, código: MD-5: EF64E1374C7B0BCB1092480017658EFA\*APLPAF |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

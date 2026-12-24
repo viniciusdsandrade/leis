@@ -33,7 +33,13 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 **Art. 1º** Fica atualizada a habilitação do estabelecimento de Saúde a seguir descrito como Referência Hospitalar na Atenção à Saúde em Gestação de Alto Risco Tipo II.
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>Recife/PE</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Hospital Agamenon Magalhães</p></td></tr><tr><td><p>CNES</p></td><td><p>0000418</p></td></tr><tr><td><p>Nível de Referência</p></td><td><p>Tipo II</p></td></tr><tr><td><p>Código da Habilitação</p></td><td><p>14.14</p></td></tr><tr><td><p>Nº de leitos</p></td><td><p>72</p></td></tr></table>
+| Município | Recife/PE |
+| --- | --- |
+| Estabelecimento de Saúde | Hospital Agamenon Magalhães |
+| CNES | 0000418 |
+| Nível de Referência | Tipo II |
+| Código da Habilitação | 14.14 |
+| Nº de leitos | 72 |
 
 **Parágrafo único.** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, terão suspensos os efeitos de sua habilitação.
 

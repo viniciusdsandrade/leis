@@ -29,4 +29,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Embu das Artes, Taboão da Serra, São Paulo e Osasco</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Viação Pirajuçara LTDA</p></td>      <td rowspan="1" colspan="1"><p>59.661.199/0001-41</p></td>      <td rowspan="1" colspan="1"><p>Aquisição de Ônibus para Transporte Público Coletivo Urbano</p></td>      <td rowspan="1" colspan="1"><p>Banco Mercedes Benz do Brasil S/A</p></td>      <td rowspan="1" colspan="1"><p>R$ 44.602.500,00</p></td>     </tr>    </tbody>   </table>
+| Municípios | UF | Empresa | CNPJ | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Embu das Artes, Taboão da Serra, São Paulo e Osasco | SP | Viação Pirajuçara LTDA | 59.661.199/0001-41 | Aquisição de Ônibus para Transporte Público Coletivo Urbano | Banco Mercedes Benz do Brasil S/A | R$ 44.602.500,00 |

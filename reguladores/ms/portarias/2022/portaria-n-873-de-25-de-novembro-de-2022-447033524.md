@@ -37,7 +37,13 @@ QUALIDOT NÍVEL A: 24.31
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital e Maternidade Santa Rita / Associação Beneficente Bom Samaritano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 04.792.670/0001-49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2743469</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Rio Branco, nº 101, Térreo, Bairro: Zona 04, Maringá/PR, CEP: 87.014-140.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital e Maternidade Santa Rita / Associação Beneficente Bom Samaritano
+
+II - CNPJ: 04.792.670/0001-49
+
+III - CNES: 2743469
+
+IV - endereço: Avenida Rio Branco, nº 101, Térreo, Bairro: Zona 04, Maringá/PR, CEP: 87.014-140.
 
 **Art. 2º** Fica classificado, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), o estabelecimento de saúde a seguir identificado:
 
@@ -45,7 +51,13 @@ QUALIDOT NÍVEL B: 24.32
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Londrina - ISCAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 78.614.971/0001-19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2580055</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Espírito Santo, n° 523, Bairro: Centro, Londrina/PR, CEP: 86.010-510.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade da Santa Casa de Londrina - ISCAL
+
+II - CNPJ: 78.614.971/0001-19
+
+III - CNES: 2580055
+
+IV - endereço: Rua Espírito Santo, n° 523, Bairro: Centro, Londrina/PR, CEP: 86.010-510.
 
 **Art. 3º** Ficam classificados, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), os estabelecimentos de saúde a seguir identificados:
 
@@ -53,9 +65,21 @@ QUALIDOT NÍVEL C: 24.33
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade Santa Casa de Misericórdia de Maringá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 79.115.762/0001-93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2594714</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Santos Dumont, nº 555, Bairro: Vila Operária Z 03, Maringá/PR, CEP: 87.050-100.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade Santa Casa de Misericórdia de Maringá
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Evangélica Beneficente de Londrina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 78.613.841/0001-61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2550792</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Bandeirantes, nº 618, Bairro: Jardim Londrilar, Londrina/PR, CEP: 86.015-900.</p></td>     </tr>    </tbody>   </table>
+II - CNPJ: 79.115.762/0001-93
+
+III - CNES: 2594714
+
+IV - endereço: Rua Santos Dumont, nº 555, Bairro: Vila Operária Z 03, Maringá/PR, CEP: 87.050-100.
+
+I - denominação: Associação Evangélica Beneficente de Londrina
+
+II - CNPJ: 78.613.841/0001-61
+
+III - CNES: 2550792
+
+IV - endereço: Avenida Bandeirantes, nº 618, Bairro: Jardim Londrilar, Londrina/PR, CEP: 86.015-900.
 
 **Art. 4º** As adesões e classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 4º, § 2º da Portaria GM/MS nº 3.265, de 11 de agosto de 2022, terão duração de 2 (dois) anos.
 

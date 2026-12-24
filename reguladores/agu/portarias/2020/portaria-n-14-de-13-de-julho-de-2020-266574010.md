@@ -389,45 +389,153 @@ VINÍCIUS TORQUETTI DOMINGOS ROCHA
 
 1\. QUALIFICAÇÃO COMPLETA DO DEVEDOR
 
-<table><tr></tr><tr><td><p>Nome completo/Razão social:</p></td><td></td></tr><tr><td><p>Nacionalidade:</p></td><td></td></tr><tr><td><p>Estado civil:</p></td><td></td></tr><tr><td></td><td><p>Cônjuge:</p></td><td></td></tr><tr><td></td><td><p>CPF do cônjuge:</p></td><td></td></tr><tr><td><p>Profissão:</p></td><td></td></tr><tr><td><p>Identidade:</p></td><td></td><td><p>CPF/CNPJ:</p></td><td></td></tr><tr><td><p>Endereço completo:</p></td><td></td></tr><tr><td><p>E-mail:</p></td><td></td></tr></table>
+| Nome completo/Razão social: |  |  |
+| --- | --- | --- |
+| Nacionalidade: |  |  |
+| Estado civil: |  |  |
+|  | Cônjuge: |  |
+|  | CPF do cônjuge: |  |
+| Profissão: |  |  |
+| Identidade: |  | CPF/CNPJ: |
+| Endereço completo: |  |  |
+| E-mail: |  |  |
 
 2\. RELAÇÃO DE TODOS OS CRÉDITOS EM COBRANÇA PELA PGU, PGFN E PGF RELACIONADOS AO DEVEDOR
 
-<table><tr></tr><tr><td><p>#</p></td><td><p>VALOR ORIGINAL</p><p>DA DÍVIDA</p></td><td><p>ÓRGÃO DE</p><p>COBRANÇA</p></td><td><p>PROCESSO JUDICIAL OU</p><p>ADMINISTRATIVO</p><p>DE COBRANÇA</p></td><td><p>ACORDO</p><p>(SIM/NÃO)</p></td></tr><tr><td><p>1</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>STATUS DA DÍVIDA 1:</p></td></tr><tr><td><p>2</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>STATUS DA DÍVIDA 2:</p></td></tr><tr><td><p>3</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>STATUS DA DÍVIDA 3:</p></td></tr><tr><td><p>4</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>STATUS DA DÍVIDA 4:</p></td></tr><tr><td><p>5</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>STATUS DA DÍVIDA 5:</p></td></tr><tr><td><p>6</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>STATUS DA DÍVIDA 6:</p></td></tr><tr><td><p>7</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>STATUS DA DÍVIDA 7:</p></td></tr><tr><td><p>8</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>STATUS DA DÍVIDA 8:</p></td></tr><tr><td><p>9</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>STATUS DA DÍVIDA 9:</p></td></tr><tr><td><p>10</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>STATUS DA DÍVIDA 10:</p></td></tr></table>
+| # | VALOR ORIGINAL<br>DA DÍVIDA | ÓRGÃO DE<br>COBRANÇA | PROCESSO JUDICIAL OU<br>ADMINISTRATIVO<br>DE COBRANÇA | ACORDO<br>(SIM/NÃO) |
+| --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |
+| STATUS DA DÍVIDA 1: |  |  |  |  |
+| 2 |  |  |  |  |
+| STATUS DA DÍVIDA 2: |  |  |  |  |
+| 3 |  |  |  |  |
+| STATUS DA DÍVIDA 3: |  |  |  |  |
+| 4 |  |  |  |  |
+| STATUS DA DÍVIDA 4: |  |  |  |  |
+| 5 |  |  |  |  |
+| STATUS DA DÍVIDA 5: |  |  |  |  |
+| 6 |  |  |  |  |
+| STATUS DA DÍVIDA 6: |  |  |  |  |
+| 7 |  |  |  |  |
+| STATUS DA DÍVIDA 7: |  |  |  |  |
+| 8 |  |  |  |  |
+| STATUS DA DÍVIDA 8: |  |  |  |  |
+| 9 |  |  |  |  |
+| STATUS DA DÍVIDA 9: |  |  |  |  |
+| 10 |  |  |  |  |
+| STATUS DA DÍVIDA 10: |  |  |  |  |
 
-<table><tr></tr><tr><td><p>CRÉDITO SOBRE O QUAL RECAI A PROPOSTA DE TRANSAÇÃO (indicar o(s) número(s) da tabela acima):</p></td></tr></table>
+CRÉDITO SOBRE O QUAL RECAI A PROPOSTA DE TRANSAÇÃO (indicar o(s) número(s) da tabela acima):
 
 3\. RELAÇÃO DE TODAS AS AÇÕES JUDICIAIS EM QUE O DEVEDOR É PARTE, COM ESTIMATIVA DOS VALORES DEMANDADOS (inclusive trabalhistas)
 
-<table><tr></tr><tr><td><p>#</p></td><td><p>AÇÃO JUDICIAL Nº</p></td><td><p>JUÍZO/TRIBUNAL</p></td><td><p>AUTOR OU RÉU</p></td><td><p>VALOR ESTIMADO</p></td></tr><tr><td><p>1</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>BEM PENHORADO NA AÇÃO 1:</p></td></tr><tr><td><p>2</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>BEM PENHORADO NA AÇÃO 2:</p></td></tr><tr><td><p>3</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>BEM PENHORADO NA AÇÃO 3:</p></td></tr><tr><td><p>4</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>BEM PENHORADO NA AÇÃO 4:</p></td></tr><tr><td><p>5</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>BEM PENHORADO NA AÇÃO 5:</p></td></tr><tr><td><p>6</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>BEM PENHORADO NA AÇÃO 6:</p></td></tr><tr><td><p>7</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>BEM PENHORADO NA AÇÃO 7:</p></td></tr><tr><td><p>8</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>BEM PENHORADO NA AÇÃO 8:</p></td></tr><tr><td><p>9</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>BEM PENHORADO NA AÇÃO 9:</p></td></tr><tr><td><p>10</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>BEM PENHORADO NA AÇÃO 10:</p></td></tr></table>
+| # | AÇÃO JUDICIAL Nº | JUÍZO/TRIBUNAL | AUTOR OU RÉU | VALOR ESTIMADO |
+| --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |
+| BEM PENHORADO NA AÇÃO 1: |  |  |  |  |
+| 2 |  |  |  |  |
+| BEM PENHORADO NA AÇÃO 2: |  |  |  |  |
+| 3 |  |  |  |  |
+| BEM PENHORADO NA AÇÃO 3: |  |  |  |  |
+| 4 |  |  |  |  |
+| BEM PENHORADO NA AÇÃO 4: |  |  |  |  |
+| 5 |  |  |  |  |
+| BEM PENHORADO NA AÇÃO 5: |  |  |  |  |
+| 6 |  |  |  |  |
+| BEM PENHORADO NA AÇÃO 6: |  |  |  |  |
+| 7 |  |  |  |  |
+| BEM PENHORADO NA AÇÃO 7: |  |  |  |  |
+| 8 |  |  |  |  |
+| BEM PENHORADO NA AÇÃO 8: |  |  |  |  |
+| 9 |  |  |  |  |
+| BEM PENHORADO NA AÇÃO 9: |  |  |  |  |
+| 10 |  |  |  |  |
+| BEM PENHORADO NA AÇÃO 10: |  |  |  |  |
 
-<table><tr></tr><tr><td><p>AÇÃO SOBRE A QUAL RECAIRÁ A RENÚNCIA do art. 27, V, da Portaria AGU nº 249/2020</p><p>(indicar o(s) número(s) da tabela acima):</p></td></tr></table>
+AÇÃO SOBRE A QUAL RECAIRÁ A RENÚNCIA do art. 27, V, da Portaria AGU nº 249/2020
+
+(indicar o(s) número(s) da tabela acima):
 
 3.1 CERTIDÕES DE OBJETO E SITUAÇÃO PROCESSUAL DE TODAS AS AÇÕES JUDICIAIS DO DEVEDOR (juntar em anexo)
 
 4\. PARÂMETROS DA TRANSAÇÃO ESCOLHIDOS PELO DEVEDOR (de acordo com os arts. 22, 23 ou 24 da Portaria AGU nº 249/2020, com prova do enquadramento na hipótese dos arts. 23, § 2º, e 24)
 
-<table><tr></tr><tr><td><p>ENQUADRAMENTO</p></td><td><p>Nº DE PARCELAS MENSAIS</p></td><td><p>DIFERIMENTO</p><p>(apenas para o art. 24, § 1º)</p></td></tr><tr><td></td><td></td><td></td></tr></table>
+| ENQUADRAMENTO | Nº DE PARCELAS MENSAIS | DIFERIMENTO<br>(apenas para o art. 24, § 1º) |
+| --- | --- | --- |
 
 5\. EXPOSIÇÃO DAS CAUSAS CONCRETAS DA SITUAÇÃO ECONÔMICA E PATRIMONIAL QUE JUSTIFICAM A PROPOSTA DE TRANSAÇÃO (juntar documentos se necessário)
 
-<table><tr></tr><tr><td></td></tr></table>
-
 6\. DECLARAÇÃO DE QUE O DEVEDOR, DURANTE O CUMPRIMENTO DA TRANSAÇÃO, NÃO ALIENARÁ BENS OU DIREITOS SEM PROCEDER À DEVIDA COMUNICAÇÃO PRÉVIA À PGU
 
-<table><tr></tr><tr><td><p>Declaro expressamente, para os fins do art. 15, V, da Portaria AGU nº 249/2020, que, durante o cumprimento da transação que vier a ser celebrada a partir desta proposta que ora apresento, não alienarei quaisquer bens, direitos ou ativos sem proceder à prévia comunicação ao órgão da Procuradoria-Geral da União responsável pela transação.</p><p>Cidade (sigla do Estado), data.</p></td></tr></table>
+Declaro expressamente, para os fins do art. 15, V, da Portaria AGU nº 249/2020, que, durante o cumprimento da transação que vier a ser celebrada a partir desta proposta que ora apresento, não alienarei quaisquer bens, direitos ou ativos sem proceder à prévia comunicação ao órgão da Procuradoria-Geral da União responsável pela transação.
+
+Cidade (sigla do Estado), data.
 
 7\. RELAÇÃO DE BENS E DIREITOS, NO PAÍS E NO EXTERIOR, DE PROPRIEDADE DO DEVEDOR, DOS SEUS SÓCIOS ADMINISTRADORES E DAS SOCIEDADES EMPRESARIAIS NAS QUAIS ESTES TENHAM QUALQUER TIPO DE PARTICIPAÇÃO SOCIETÁRIA, COM A RESPECTIVA LOCALIZAÇÃO E DESTINAÇÃO (juntar laudo de avaliação atualizada dos bens e direitos, subscrito por profissional legalmente habilitado ou empresa especializada, no caso de o crédito relativo à proposta de transação ser superior a R$ 1.000.000,00)
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>BEM/DIREITO:</p></td><td></td></tr><tr><td></td><td><p>PROPRIETÁRIO:</p></td><td></td></tr><tr><td></td><td><p>LOCALIZAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>DESTINAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>VALOR:</p></td><td></td></tr><tr><td><p>2</p></td><td><p>BEM/DIREITO:</p></td><td></td></tr><tr><td></td><td><p>PROPRIETÁRIO:</p></td><td></td></tr><tr><td></td><td><p>LOCALIZAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>DESTINAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>VALOR:</p></td><td></td></tr><tr><td><p>3</p></td><td><p>BEM/DIREITO:</p></td><td></td></tr><tr><td></td><td><p>PROPRIETÁRIO:</p></td><td></td></tr><tr><td></td><td><p>LOCALIZAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>DESTINAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>VALOR:</p></td><td></td></tr><tr><td><p>4</p></td><td><p>BEM/DIREITO:</p></td><td></td></tr><tr><td></td><td><p>PROPRIETÁRIO:</p></td><td></td></tr><tr><td></td><td><p>LOCALIZAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>DESTINAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>VALOR:</p></td><td></td></tr><tr><td><p>5</p></td><td><p>BEM/DIREITO:</p></td><td></td></tr><tr><td></td><td><p>PROPRIETÁRIO:</p></td><td></td></tr><tr><td></td><td><p>LOCALIZAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>DESTINAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>VALOR:</p></td><td></td></tr><tr><td><p>6</p></td><td><p>BEM/DIREITO:</p></td><td></td></tr><tr><td></td><td><p>PROPRIETÁRIO:</p></td><td></td></tr><tr><td></td><td><p>LOCALIZAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>DESTINAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>VALOR:</p></td><td></td></tr><tr><td><p>7</p></td><td><p>BEM/DIREITO:</p></td><td></td></tr><tr><td></td><td><p>PROPRIETÁRIO:</p></td><td></td></tr><tr><td></td><td><p>LOCALIZAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>DESTINAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>VALOR:</p></td><td></td></tr><tr><td><p>8</p></td><td><p>BEM/DIREITO:</p></td><td></td></tr><tr><td></td><td><p>PROPRIETÁRIO:</p></td><td></td></tr><tr><td></td><td><p>LOCALIZAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>DESTINAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>VALOR:</p></td><td></td></tr><tr><td><p>9</p></td><td><p>BEM/DIREITO:</p></td><td></td></tr><tr><td></td><td><p>PROPRIETÁRIO:</p></td><td></td></tr><tr><td></td><td><p>LOCALIZAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>DESTINAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>VALOR:</p></td><td></td></tr><tr><td><p>10</p></td><td><p>BEM/DIREITO:</p></td><td></td></tr><tr><td></td><td><p>PROPRIETÁRIO:</p></td><td></td></tr><tr><td></td><td><p>LOCALIZAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>DESTINAÇÃO:</p></td><td></td></tr><tr><td></td><td><p>VALOR:</p></td><td></td></tr></table>
+| 1 | BEM/DIREITO: |
+| --- | --- |
+|  | PROPRIETÁRIO: |
+|  | LOCALIZAÇÃO: |
+|  | DESTINAÇÃO: |
+|  | VALOR: |
+| 2 | BEM/DIREITO: |
+|  | PROPRIETÁRIO: |
+|  | LOCALIZAÇÃO: |
+|  | DESTINAÇÃO: |
+|  | VALOR: |
+| 3 | BEM/DIREITO: |
+|  | PROPRIETÁRIO: |
+|  | LOCALIZAÇÃO: |
+|  | DESTINAÇÃO: |
+|  | VALOR: |
+| 4 | BEM/DIREITO: |
+|  | PROPRIETÁRIO: |
+|  | LOCALIZAÇÃO: |
+|  | DESTINAÇÃO: |
+|  | VALOR: |
+| 5 | BEM/DIREITO: |
+|  | PROPRIETÁRIO: |
+|  | LOCALIZAÇÃO: |
+|  | DESTINAÇÃO: |
+|  | VALOR: |
+| 6 | BEM/DIREITO: |
+|  | PROPRIETÁRIO: |
+|  | LOCALIZAÇÃO: |
+|  | DESTINAÇÃO: |
+|  | VALOR: |
+| 7 | BEM/DIREITO: |
+|  | PROPRIETÁRIO: |
+|  | LOCALIZAÇÃO: |
+|  | DESTINAÇÃO: |
+|  | VALOR: |
+| 8 | BEM/DIREITO: |
+|  | PROPRIETÁRIO: |
+|  | LOCALIZAÇÃO: |
+|  | DESTINAÇÃO: |
+|  | VALOR: |
+| 9 | BEM/DIREITO: |
+|  | PROPRIETÁRIO: |
+|  | LOCALIZAÇÃO: |
+|  | DESTINAÇÃO: |
+|  | VALOR: |
+| 10 | BEM/DIREITO: |
+|  | PROPRIETÁRIO: |
+|  | LOCALIZAÇÃO: |
+|  | DESTINAÇÃO: |
+|  | VALOR: |
 
 8\. DECLARAÇÕES DE IMPOSTO DE RENDA DOS ÚLTIMOS 3 (TRÊS) ANOS, NA FORMA DOS INCISOS VII E VIII DO ART. 15 DA PORTARIA AGU Nº 249/2020 (juntar em anexo todas as declarações necessárias) OU A DECLARAÇÃO ABAIXO DE QUE NÃO DISPÕE DE BENS NO PAÍS E NO EXTERIOR
 
-<table><tr></tr><tr><td><p>Declaro expressamente, para os fins do art. 15, VII, da Portaria AGU nº 249/2020, que não disponho de quaisquer bens no Brasil ou no exterior, deixando, por isso, de juntar neste ato as minhas declarações de Imposto de Renda dos 3 (três) últimos anos às quais se referem os dispositivos citados.</p><p>Cidade (sigla do Estado), data.</p></td></tr></table>
+Declaro expressamente, para os fins do art. 15, VII, da Portaria AGU nº 249/2020, que não disponho de quaisquer bens no Brasil ou no exterior, deixando, por isso, de juntar neste ato as minhas declarações de Imposto de Renda dos 3 (três) últimos anos às quais se referem os dispositivos citados.
+
+Cidade (sigla do Estado), data.
 
 9\. RENÚNCIA EXPRESSA AOS SIGILOS FISCAL E BANCÁRIO
 
-<table><tr></tr><tr><td><p>Renuncio expressamente, para os fins do art. 15, § 1º, da Portaria AGU nº 249/2020, aos meus sigilos fiscal e bancário, a fim de que a Procuradoria-Geral da União - PGU possa averiguar a veracidade das informações prestadas por mim nesta proposta de transação.</p><p>Cidade (sigla do Estado), data.</p></td></tr></table>
+Renuncio expressamente, para os fins do art. 15, § 1º, da Portaria AGU nº 249/2020, aos meus sigilos fiscal e bancário, a fim de que a Procuradoria-Geral da União - PGU possa averiguar a veracidade das informações prestadas por mim nesta proposta de transação.
+
+Cidade (sigla do Estado), data.
 
 10\. PROCURAÇÃO COM PODERES PARA TRANSIGIR QUANTO AO CRÉDITO A SER TRANSACIONADO (juntar em anexo se a proposta for apresentada pelo advogado do devedor).
 
@@ -445,7 +553,13 @@ CPF 000.000.000-00
 
 ## ANEXO II — MODELO DE TERMO DE TRANSAÇÃO - LEI 13.988/2020
 
-<table><tr></tr><tr><td><p>NUP:</p></td><td></td></tr><tr><td><p>CREDORA:</p></td><td></td></tr><tr><td><p>DEVEDOR:</p></td><td></td></tr><tr><td><p>CPF/CNPJ:</p></td><td></td></tr></table>
+NUP:
+
+CREDORA:
+
+DEVEDOR:
+
+CPF/CNPJ:
 
 UNIÃO, pessoa jurídica de direito público interno, representada pelo Advogado da União ao final firmado, integrante do Grupo de Atuação Proativa - GRAP da Procuradoria-Geral da União - PGU, doravante denominada CREDORA; e
 
@@ -521,7 +635,8 @@ CLÁUSULA X. O DEVEDOR renuncia a quaisquer alegações de direito, atuais ou fu
 
 Parágrafo primeiro. A renúncia de que trata esta cláusula alcança as seguintes ações judiciais e os correlatos recursos e/ou incidentes:
 
-<table><tr></tr><tr><td><p>NÚMERO DA AÇÃO/RECURSO</p></td><td><p>VARA/TRIBUNAL</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr></table>
+| NÚMERO DA AÇÃO/RECURSO | VARA/TRIBUNAL |
+| --- | --- |
 
 Parágrafo segundo. A renúncia de que trata esta cláusula deverá ser protocolada no prazo de 30 (trinta) dias a contar da formalização da transação, em todas as ações e/ou recursos mencionados no parágrafo primeiro, e não exime o DEVEDOR quanto à obrigação de pagar ônus sucumbenciais eventualmente fixados em decisão judicial.
 
@@ -569,4 +684,7 @@ Por estarem justos e acordados, CREDORA e DEVEDOR subscrevem o presente TERMO DE
 
 [cidade], [data]
 
-<table><tr></tr><tr><td><p>UNIÃO (CREDORA)</p></td><td><p>[NOME COMPLETO DO DEVEDOR]</p></td></tr><tr><td><p>[NOME DO AU RESPONSÁVEL]</p></td><td><p>DEVEDOR</p></td></tr><tr><td><p>ADVOGADO DA UNIÃO</p></td><td><p>CPF/CNPJ 000.000.000-00</p></td></tr></table>
+| UNIÃO (CREDORA) | [NOME COMPLETO DO DEVEDOR] |
+| --- | --- |
+| [NOME DO AU RESPONSÁVEL] | DEVEDOR |
+| ADVOGADO DA UNIÃO | CPF/CNPJ 000.000.000-00 |

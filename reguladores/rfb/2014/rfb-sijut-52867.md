@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52867/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52867/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52867"
-sha256_texto: "d3a8501304f2f891a1efb07142b62b9d33ff23ac1325b4bc2eba45c6e4d19661"
+sha256_texto: "9c098bb33024cd8e85c778da5768e13f9c9642a3a3baa98c6c9c8590649c2bab"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 120, de 26 de maio de 2014
@@ -25,6 +25,8 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1\. Autorizar o fornecimento de 27.144 (vinte e sete mil, cento e quarenta e quatro) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>BALLANTINES 12 YEARS</p>    </td>    <td>    <p>Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 12    anos.</p>    </td>    <td>    <p>27.144</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| BALLANTINES 12 YEARS | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos. | 27.144 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

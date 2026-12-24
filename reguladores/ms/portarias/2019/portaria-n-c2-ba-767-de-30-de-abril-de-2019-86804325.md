@@ -35,7 +35,9 @@ Considerando a proposta aprovada no SAIPS nº 54313 pela Coordenação-Geral de 
 
 **Art. 1º** Fica renovada a qualificação da Unidade de Pronto Atendimento (UPA 24h Timon), localizada em Timon (MA) e mantida a transferência de incentivo financeiro de custeio, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Código de Incentivo</p></td><td><p>SIPAR</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>MA</p></td><td><p>Timon</p></td><td><p>211220</p></td><td><p>6928331</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.212765/2012-63</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Estadual</p></td><td><p>54313</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Código de Incentivo | SIPAR | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | Timon | 211220 | 6928331 | Opção V | 82.02 | 25000.212765/2012-63 | R$ 1.500.000,00 | Estadual | 54313 |
 
 **Parágrafo único.** A qualificação será válida por três anos, podendo ser renovada mediante novo processo de avaliação pela CGUE/DAHU/SAS/MS, conforme § 1º do Inciso V do Art. 83, do Capitulo V, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 

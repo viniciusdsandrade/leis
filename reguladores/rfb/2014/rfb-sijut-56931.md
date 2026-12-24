@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56931/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56931/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56931"
-sha256_texto: "aede941d2cc18e2fdd1392d69a5c702196eeff3972bf4c5fe6cd99aae5be3305"
+sha256_texto: "aac224ff1cd63d52895e944c3cb5a9551960bd5d967f761dbf70ccc7f6802b58"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 20, de 6 de outubro de 2014
@@ -25,11 +25,17 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO/RS, no uso das atribui�
 
 **Art. 1º** Incluídas no Registro de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CRISTIANE  			SANTINON</p>  		</td>  		<td>  			<p>013.720.850-25</p>  		</td>  		<td>  			<p>11065.723009/2014-68</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TIAGO  			MORAES AMBROSIO</p>  		</td>  		<td>  			<p>003.962.500-17</p>  		</td>  		<td>  			<p>11065.723472/2014-18</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| CRISTIANE SANTINON | 013.720.850-25 | 11065.723009/2014-68 |
+| TIAGO MORAES AMBROSIO | 003.962.500-17 | 11065.723472/2014-18 |
 
 **Art. 2º** Cancelada a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, das seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nº.  			REGISTRO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CRISTIANE  			SANTINON</p>  		</td>  		<td>  			<p>013.720.850-25</p>  		</td>  		<td>  			<p>10A.04.209</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TIAGO  			MORAES AMBROSIO</p>  		</td>  		<td>  			<p>003.962.500-17</p>  		</td>  		<td>  			<p>10A.03.722</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Nº. REGISTRO |
+| --- | --- | --- |
+| CRISTIANE SANTINON | 013.720.850-25 | 10A.04.209 |
+| TIAGO MORAES AMBROSIO | 003.962.500-17 | 10A.03.722 |
 
 **Art. 3º** Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

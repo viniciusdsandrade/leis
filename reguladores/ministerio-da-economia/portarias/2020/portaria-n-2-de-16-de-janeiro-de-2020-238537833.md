@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "X - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 32, de 30 de dezembro de 2019, publicada no D.O.U. de 10 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2902.43.00</p></td><td><p>-- P-xileno</p></td><td><p>0%</p></td><td><p>145.000 toneladas</p></td><td><p>17/01/2020 a 30/06/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2902.43.00 | -- P-xileno | 0% | 145.000 toneladas | 17/01/2020 a 30/06/2020 |
 
 ..................................
 
@@ -33,13 +35,19 @@ b) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "LI - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 32, de 30 de dezembro de 2019, publicada no D.O.U. de 10 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>7601.10.00</p></td><td><p>- Alumínio não ligado</p></td><td><p>0%</p></td><td><p>150.000 toneladas</p></td><td><p>17/01/2020 a 30/06/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Alumínio não ligado, na forma de lingotes padrão, sow ou T-bar</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 7601.10.00 | - Alumínio não ligado | 0% | 150.000 toneladas | 17/01/2020 a 30/06/2020 |
+|  | Ex 001 - Alumínio não ligado, na forma de lingotes padrão, sow ou T-bar |  |  |  |
 
 ..................................." (NR)
 
 "XCIX - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 32, de 30 de dezembro de 2019, publicada no D.O.U. de 10 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3908.10.24</p></td><td><p>Poliamida 6 ou poliamida-6,6, sem carga</p></td><td><p>2%</p></td><td><p>3.600 toneladas</p></td><td><p>17/01/2020 a 30/06/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Poliamida 6, sem carga, com viscosidade relativa superior ou igual a 2,38 e inferior ou igual a 2,46.</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3908.10.24 | Poliamida 6 ou poliamida-6,6, sem carga | 2% | 3.600 toneladas | 17/01/2020 a 30/06/2020 |
+|  | Ex 001 - Poliamida 6, sem carga, com viscosidade relativa superior ou igual a 2,38 e inferior ou igual a 2,46. |  |  |  |
 
 ...................................
 
@@ -51,7 +59,10 @@ e) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CV - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 32, de 30 de dezembro de 2019, publicada no D.O.U. de 10 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3908.10.24</p></td><td><p>Poliamida 6 ou poliamida-6,6, sem carga</p></td><td><p>2%</p></td><td><p>3.500 toneladas</p></td><td><p>17/01/2020 a 30/06/2020</p></td></tr><tr><td></td><td><p>Ex 002 - Poliamida-6, com viscosidade, em ácido sulfúrico, superior ou igual a 128 cm3/g e inferior ou igual a 154 cm3/g.</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3908.10.24 | Poliamida 6 ou poliamida-6,6, sem carga | 2% | 3.500 toneladas | 17/01/2020 a 30/06/2020 |
+|  | Ex 002 - Poliamida-6, com viscosidade, em ácido sulfúrico, superior ou igual a 128 cm3/g e inferior ou igual a 154 cm3/g. |  |  |  |
 
 ...................................
 
@@ -63,13 +74,18 @@ e) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CXXIV - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 32, de 30 de dezembro de 2019, publicada no D.O.U. de 10 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>4805.92.90</p></td><td><p>Outros</p></td><td><p>2%</p></td><td><p>15.993 toneladas</p></td><td><p>17/01/2020 a 30/06/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Papéis próprios para fabricação de placas de gesso acartonado, em rolo</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 4805.92.90 | Outros | 2% | 15.993 toneladas | 17/01/2020 a 30/06/2020 |
+|  | Ex 001 - Papéis próprios para fabricação de placas de gesso acartonado, em rolo |  |  |  |
 
 ..................................." (NR)
 
 "CXXVIII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 32, de 30 de dezembro de 2019, publicada no D.O.U. de 10 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3206.11.10</p></td><td><p>Pigmentos tipo rutilo</p></td><td><p>6%</p></td><td><p>50.000 toneladas</p></td><td><p>17/01/2020 a 30/06/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3206.11.10 | Pigmentos tipo rutilo | 6% | 50.000 toneladas | 17/01/2020 a 30/06/2020 |
 
 b) a distribuição da cota entre as empresas observará os seguintes critérios:
 
@@ -89,7 +105,10 @@ f) as licenças emitidas ao amparo da Resolução do Comitê-Executivo de Gestã
 
 "CXXIX - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 32, de 30 de dezembro de 2019, publicada no D.O.U. de 10 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3206.11.10</p></td><td><p>Pigmentos tipo rutilo</p></td><td><p>2%</p></td><td><p>4.836 toneladas</p></td><td><p>17/01/2020 a 30/06/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Pigmento do tipo rutilo, que contenha, em peso, 82% ou mais de dióxido de titânio, tratado superficialmente, a base única ou combinada, com alumina (Al2O3), pentóxido de difósforo (P2O5), óxido de potássio (K2O), sílica (SiO2) e/ou compostos orgânicos, apresentando ponto isoelétrico de pH igual ou superior a 6,5 e inferior ou igual a 8,1</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3206.11.10 | Pigmentos tipo rutilo | 2% | 4.836 toneladas | 17/01/2020 a 30/06/2020 |
+|  | Ex 001 - Pigmento do tipo rutilo, que contenha, em peso, 82% ou mais de dióxido de titânio, tratado superficialmente, a base única ou combinada, com alumina (Al2O3), pentóxido de difósforo (P2O5), óxido de potássio (K2O), sílica (SiO2) e/ou compostos orgânicos, apresentando ponto isoelétrico de pH igual ou superior a 6,5 e inferior ou igual a 8,1 |  |  |  |
 
 ................................................
 
@@ -105,7 +124,9 @@ b) ............................................
 
 "CXXXII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 32, de 30 de dezembro de 2019, publicada no D.O.U. de 10 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2833.29.60</p></td><td><p>De cromo</p></td><td><p>2%</p></td><td><p>25.000 toneladas</p></td><td><p>17/01/2020 a 30/06/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2833.29.60 | De cromo | 2% | 25.000 toneladas | 17/01/2020 a 30/06/2020 |
 
 ...................................
 

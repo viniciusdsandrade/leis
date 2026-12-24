@@ -61,8 +61,14 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL Nº DE LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>RS</p></td><td><p>430000</p></td><td><p>RIO GRANDE</p></td><td><p>HOSPITAL UNIVERSITÁRIO DR. MIGUEL RIET CORRÊA JÚNIOR</p></td><td><p>2707675</p></td><td><p>ESTADUAL</p></td><td><p>LEITOS GAR TIPO 2</p></td><td><p>14.14 - ATENÇÃO HOSPITALAR DE REFERÊNCIA À GESTAÇÃO DE ALTO RISCO TIPO II</p></td><td><p>7</p></td><td><p>7</p></td><td><p>1.042.440,00</p></td></tr><tr><td><p>RS</p></td><td><p>430460</p></td><td><p>CANOAS</p></td><td><p>HOSPITAL UNIVERSITÁRIO</p></td><td><p>3508528</p></td><td><p>MUNICIPAL</p></td><td><p>LEITOS GAR TIPO 1</p></td><td><p>14.13 - ATENÇÃO HOSPITALAR DE REFERÊNCIA À GESTAÇÃO DE ALTO RISCO TIPO 1</p></td><td><p>6</p></td><td><p>6</p></td><td><p>893.520,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL Nº DE LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 430000 | RIO GRANDE | HOSPITAL UNIVERSITÁRIO DR. MIGUEL RIET CORRÊA JÚNIOR | 2707675 | ESTADUAL | LEITOS GAR TIPO 2 | 14.14 - ATENÇÃO HOSPITALAR DE REFERÊNCIA À GESTAÇÃO DE ALTO RISCO TIPO II | 7 | 7 | 1.042.440,00 |
+| RS | 430460 | CANOAS | HOSPITAL UNIVERSITÁRIO | 3508528 | MUNICIPAL | LEITOS GAR TIPO 1 | 14.13 - ATENÇÃO HOSPITALAR DE REFERÊNCIA À GESTAÇÃO DE ALTO RISCO TIPO 1 | 6 | 6 | 893.520,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL Nº DE LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>RS</p></td><td><p>430780</p></td><td><p>ESTRELA</p></td><td><p>HOSPITAL ESTRELA</p></td><td><p>2252260</p></td><td><p>MUNICIPAL</p></td><td><p>LEITOS GAR TIPO 2</p></td><td><p>14.13 - ATENÇÃO HOSPITALAR DE REFERÊNCIA À GESTAÇÃO DE ALTO RISCO TIPO 2</p></td><td><p>8</p></td><td><p>8</p></td><td><p>1.191.360,00</p></td></tr><tr><td><p>RS</p></td><td><p>430780</p></td><td><p>ESTRELA</p></td><td><p>HOSPITAL ESTRELA</p></td><td><p>2252260</p></td><td><p>MUNICIPAL</p></td><td><p>1 (UMA) CGBP - 10 CAMAS</p></td><td><p>14.15 - CASA DA GESTANTE, BEBE E PUÉRPERA</p></td><td><p>-</p></td><td><p>-</p></td><td><p>240.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL Nº DE LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 430780 | ESTRELA | HOSPITAL ESTRELA | 2252260 | MUNICIPAL | LEITOS GAR TIPO 2 | 14.13 - ATENÇÃO HOSPITALAR DE REFERÊNCIA À GESTAÇÃO DE ALTO RISCO TIPO 2 | 8 | 8 | 1.191.360,00 |
+| RS | 430780 | ESTRELA | HOSPITAL ESTRELA | 2252260 | MUNICIPAL | 1 (UMA) CGBP - 10 CAMAS | 14.15 - CASA DA GESTANTE, BEBE E PUÉRPERA | - | - | 240.000,00 |

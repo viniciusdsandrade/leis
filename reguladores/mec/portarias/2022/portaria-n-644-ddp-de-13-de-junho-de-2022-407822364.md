@@ -33,7 +33,9 @@ Classe/Denominação/Nível: A/Auxiliar/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>SULIANE MOTTA DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>8,47</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | SULIANE MOTTA DO NASCIMENTO | 8,47 |
 
 Lista de Pessoas com Deficiência:
 
@@ -41,6 +43,8 @@ NÃO HOUVE CANDIDATO INSCRITO
 
 Lista de Pessoas Negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>SULIANE MOTTA DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>8,47</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | SULIANE MOTTA DO NASCIMENTO | 8,47 |
 
 ELIETE WARQUEN BAHIA COSTA

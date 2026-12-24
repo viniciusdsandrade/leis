@@ -29,4 +29,9 @@ EDUARDO REFINETTI GUARDIA
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR - EMENDAS INDIVIDUAIS E EMENDAS IMPOSITIVAS - ANEXO V DO DECRETO Nº 9.276, DE 2 DE FEVEREIRO DE 2018
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Fev</p></td><td><p>Até Mar</p></td><td><p>Até Abr</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>Emendas Impositivas Individuais</p></td><td><p>1.319.491</p></td><td><p>2.000.000</p></td><td><p>2.000.000</p></td><td><p>2.000.000</p></td><td><p>2.000.000</p></td><td><p>1.500.000</p></td><td><p>1.000.000</p></td><td><p>500.000</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Emendas Impositivas de Bancada</p></td><td><p>448.627</p></td><td><p>680.000</p></td><td><p>680.000</p></td><td><p>680.000</p></td><td><p>680.000</p></td><td><p>510.000</p></td><td><p>340.000</p></td><td><p>170.000</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.768.118</p></td><td><p>2.680.000</p></td><td><p>2.680.000</p></td><td><p>2.680.000</p></td><td><p>2.680.000</p></td><td><p>2.010.000</p></td><td><p>1.340.000</p></td><td><p>670.000</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| R$ mil |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Fev | Até Mar | Até Abr | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| Emendas Impositivas Individuais | 1.319.491 | 2.000.000 | 2.000.000 | 2.000.000 | 2.000.000 | 1.500.000 | 1.000.000 | 500.000 | - | - | - |
+| Emendas Impositivas de Bancada | 448.627 | 680.000 | 680.000 | 680.000 | 680.000 | 510.000 | 340.000 | 170.000 | - | - | - |
+| TOTAL | 1.768.118 | 2.680.000 | 2.680.000 | 2.680.000 | 2.680.000 | 2.010.000 | 1.340.000 | 670.000 | - | - | - |

@@ -63,8 +63,41 @@ HOMERO DE GIORGE CERQUEIRA
 
 ## ANEXO I — Sedes dos Centros Nacionais de Pesquisa e Conservação
 
-<table><tr></tr><tr><td><p>CENTROS NACIONAIS DE PESQUISA E CONSERVAÇÃO - CNPC</p></td><td><p>SEDE</p></td></tr><tr><td><p>1</p></td><td><p>Centro Nacional de Avaliação da Biodiversidade e de Pesquisa e Conservação do Cerrado - CBC</p></td><td><p>Brasília/DF</p></td></tr><tr><td><p>2</p></td><td><p>Centro Nacional de Pesquisa e Conservação de Aves Silvestres - CEMAVE</p></td><td><p>Cabedelo/PB</p></td></tr><tr><td><p>3</p></td><td><p>Centro Nacional de Pesquisa e Conservação de Primatas Brasileiros - CPB</p></td><td><p>Cabedelo/PB</p></td></tr><tr><td><p>4</p></td><td><p>Centro Nacional de Pesquisa e Conservação de Mamíferos Aquáticos - CMA</p></td><td><p>Santos/SP</p></td></tr><tr><td><p>5</p></td><td><p>Centro Nacional de Pesquisa e Conservação de Mamíferos Carnívoros - CENAP</p></td><td><p>Atibaia/SP</p></td></tr><tr><td><p>6</p></td><td><p>Centro Nacional de Pesquisa e Conservação da Biodiversidade Aquática Continental - CEPTA</p></td><td><p>Pirassununga/SP</p></td></tr><tr><td><p>7</p></td><td><p>Centro Nacional de Pesquisa e Conservação de Tartarugas Marinhas e da Biodiversidade Marinha do Leste - TAMAR</p></td><td><p>Vitória/ES</p></td></tr><tr><td><p>8</p></td><td><p>Centro Nacional de Pesquisa e Conservação de Répteis e Anfíbios - RAN</p></td><td><p>Goiânia/GO</p></td></tr><tr><td><p>9</p></td><td><p>Centro Nacional de Pesquisa e Conservação da Biodiversidade Amazônica - CEPAM</p></td><td><p>Manaus/AM</p></td></tr><tr><td><p>10</p></td><td><p>Centro Nacional de Pesquisa e Conservação de Cavernas - CECAV</p></td><td><p>Brasília/DF</p></td></tr><tr><td><p>11</p></td><td><p>Centro Nacional de Pesquisa e Conservação da Biodiversidade Marinha do Nordeste - CEPENE</p></td><td><p>Tamandaré/PE</p></td></tr><tr><td><p>12</p></td><td><p>Centro Nacional de Pesquisa e Conservação da Biodiversidade Marinha do Norte - CEPNOR</p></td><td><p>Belém/PA</p></td></tr><tr><td><p>13</p></td><td><p>Centro Nacional de Pesquisa e Conservação da Biodiversidade Marinha do Sudeste e Sul - CEPSUL</p></td><td><p>Itajaí/SC</p></td></tr><tr><td><p>14</p></td><td><p>Centro Nacional de Pesquisa e Conservação da Sociobiodiversidade Associada a Povos e Comunidades Tradicionais - CNPT</p></td><td><p>São Luís/MA</p></td></tr></table>
+| CENTROS NACIONAIS DE PESQUISA E CONSERVAÇÃO - CNPC | SEDE |  |
+| --- | --- | --- |
+| 1 | Centro Nacional de Avaliação da Biodiversidade e de Pesquisa e Conservação do Cerrado - CBC | Brasília/DF |
+| 2 | Centro Nacional de Pesquisa e Conservação de Aves Silvestres - CEMAVE | Cabedelo/PB |
+| 3 | Centro Nacional de Pesquisa e Conservação de Primatas Brasileiros - CPB | Cabedelo/PB |
+| 4 | Centro Nacional de Pesquisa e Conservação de Mamíferos Aquáticos - CMA | Santos/SP |
+| 5 | Centro Nacional de Pesquisa e Conservação de Mamíferos Carnívoros - CENAP | Atibaia/SP |
+| 6 | Centro Nacional de Pesquisa e Conservação da Biodiversidade Aquática Continental - CEPTA | Pirassununga/SP |
+| 7 | Centro Nacional de Pesquisa e Conservação de Tartarugas Marinhas e da Biodiversidade Marinha do Leste - TAMAR | Vitória/ES |
+| 8 | Centro Nacional de Pesquisa e Conservação de Répteis e Anfíbios - RAN | Goiânia/GO |
+| 9 | Centro Nacional de Pesquisa e Conservação da Biodiversidade Amazônica - CEPAM | Manaus/AM |
+| 10 | Centro Nacional de Pesquisa e Conservação de Cavernas - CECAV | Brasília/DF |
+| 11 | Centro Nacional de Pesquisa e Conservação da Biodiversidade Marinha do Nordeste - CEPENE | Tamandaré/PE |
+| 12 | Centro Nacional de Pesquisa e Conservação da Biodiversidade Marinha do Norte - CEPNOR | Belém/PA |
+| 13 | Centro Nacional de Pesquisa e Conservação da Biodiversidade Marinha do Sudeste e Sul - CEPSUL | Itajaí/SC |
+| 14 | Centro Nacional de Pesquisa e Conservação da Sociobiodiversidade Associada a Povos e Comunidades Tradicionais - CNPT | São Luís/MA |
 
 ## ANEXO II — Localidades das Bases Avançadas dos Centros Nacionais de Pesquisa e Conservação
 
-<table><tr></tr><tr><td><p>BASES AVANÇADAS (BAV)/CENTRO DE VINCULAÇÃO</p></td><td><p>LOCALIDADE</p></td></tr><tr><td><p>1</p></td><td><p>BAV/CEMAVE - Distrito Federal</p></td><td><p>Brasília/DF</p></td></tr><tr><td><p>2</p></td><td><p>BAV/CEMAVE - Santa Catarina</p></td><td><p>Florianópolis/SC</p></td></tr><tr><td><p>3</p></td><td><p>BAV/TAMAR - Pernambuco</p></td><td><p>Fernando de Noronha/PE</p></td></tr><tr><td><p>4</p></td><td><p>BAV/TAMAR - Sergipe</p></td><td><p>Aracaju/SE</p></td></tr><tr><td><p>5</p></td><td><p>BAV/TAMAR - Regência</p></td><td><p>Linhares/ES</p></td></tr><tr><td><p>6</p></td><td><p>BAV/TAMAR - Guriri</p></td><td><p>São Mateus/ES</p></td></tr><tr><td><p>7</p></td><td><p>BAV/TAMAR - Bahia</p></td><td><p>Salvador/BA</p></td></tr><tr><td><p>8</p></td><td><p>BAV/TAMAR - Bahia</p></td><td><p>Caravelas/BA</p></td></tr><tr><td><p>9</p></td><td><p>BAV/TAMAR - Santa Catarina</p></td><td><p>Florianópolis/SC</p></td></tr><tr><td><p>10</p></td><td><p>BAV/CECAV - Rio Grande do Norte</p></td><td><p>Natal/RN</p></td></tr><tr><td><p>11</p></td><td><p>BAV/CECAV - Minas Gerais</p></td><td><p>Nova Lima/MG</p></td></tr><tr><td><p>12</p></td><td><p>BAV/CMA - Pernambuco</p></td><td><p>Itamaracá/PE</p></td></tr><tr><td><p>13</p></td><td><p>BAV/RAN - Minas Gerais</p></td><td><p>Lagoa Santa/MG</p></td></tr><tr><td><p>14</p></td><td><p>BAV/CEPSUL - Rio Grande do Sul</p></td><td><p>Rio Grande/RS</p></td></tr><tr><td><p>15</p></td><td><p>BAV/CNPT - SC</p></td><td><p>Florianópolis/SC</p></td></tr><tr><td><p>16</p></td><td><p>BAV/CNPT - GO</p></td><td><p>Goiânia/GO</p></td></tr><tr><td><p>17</p></td><td><p>BAV/CNPT - AC</p></td><td><p>Rio Branco/AC</p></td></tr></table>
+| BASES AVANÇADAS (BAV)/CENTRO DE VINCULAÇÃO | LOCALIDADE |  |
+| --- | --- | --- |
+| 1 | BAV/CEMAVE - Distrito Federal | Brasília/DF |
+| 2 | BAV/CEMAVE - Santa Catarina | Florianópolis/SC |
+| 3 | BAV/TAMAR - Pernambuco | Fernando de Noronha/PE |
+| 4 | BAV/TAMAR - Sergipe | Aracaju/SE |
+| 5 | BAV/TAMAR - Regência | Linhares/ES |
+| 6 | BAV/TAMAR - Guriri | São Mateus/ES |
+| 7 | BAV/TAMAR - Bahia | Salvador/BA |
+| 8 | BAV/TAMAR - Bahia | Caravelas/BA |
+| 9 | BAV/TAMAR - Santa Catarina | Florianópolis/SC |
+| 10 | BAV/CECAV - Rio Grande do Norte | Natal/RN |
+| 11 | BAV/CECAV - Minas Gerais | Nova Lima/MG |
+| 12 | BAV/CMA - Pernambuco | Itamaracá/PE |
+| 13 | BAV/RAN - Minas Gerais | Lagoa Santa/MG |
+| 14 | BAV/CEPSUL - Rio Grande do Sul | Rio Grande/RS |
+| 15 | BAV/CNPT - SC | Florianópolis/SC |
+| 16 | BAV/CNPT - GO | Goiânia/GO |
+| 17 | BAV/CNPT - AC | Rio Branco/AC |

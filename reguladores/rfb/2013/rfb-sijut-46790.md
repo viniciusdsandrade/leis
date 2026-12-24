@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46790/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46790/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46790"
-sha256_texto: "b1de5b71df6367e6769ccffea792b63cfecb2767ffdd36837a9721891e5d0118"
+sha256_texto: "d3cd2fc49ccb11b114d36b801384486461e26329422397418efb3ac1174820bc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 71, de 9 de outubro de 2013
@@ -25,7 +25,28 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOINVILLE, no uso da atribuição que
 
 **Art. 1º** O cancelamento dos inscrições no Cadastro Pessoa Física (CPF), por haver multiplicidade de inscrições, conforme disposto no inciso no inciso I do art. 30 e no art. 31 da Instrução Normativa RFB nº 1.042 de 10 de junho de 2010, com vigência a partir da publicação deste Ato, conforme abaixo:
 
-<table>   <tr>    <td>    <p>Nome do Contribuinte</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo    Administrativo</p>    </td>   </tr>   <tr>    <td>    <p>ALCEU MOREIRA DE    SOUZA JUNIOR</p>    </td>    <td>    <p>097.701.919-57</p>    </td>    <td>    <p>10920.723174/2013-49</p>    </td>   </tr>   <tr>    <td>    <p>ALEXANDRA GITTLER</p>    </td>    <td>    <p>097.195.119-58</p>    </td>    <td>    <p>10920.723186/2013-73</p>    </td>   </tr>   <tr>    <td>    <p>CESSIAN ROANITO DOS    SANTOS</p>    </td>    <td>    <p>089.099.139-16</p>    </td>    <td>    <p>10920.723189/2013-15</p>    </td>   </tr>   <tr>    <td>    <p>CESSIAN ROANITO DOS    SANTOS</p>    </td>    <td>    <p>095.282.169-94</p>    </td>    <td>    <p>10920.723189/2013-15</p>    </td>   </tr>   <tr>    <td>    <p>DIEGO ANDRÉ DA SILVA</p>    </td>    <td>    <p>098.432.979-03</p>    </td>    <td>    <p>10920.723192/2013-21</p>    </td>   </tr>   <tr>    <td>    <p>FERNANDA RAMOS DOS    SANTOS</p>    </td>    <td>    <p>097.676.019-37</p>    </td>    <td>    <p>10920.723203/2013-72</p>    </td>   </tr>   <tr>    <td>    <p>FERNANDO BARBOSA</p>    </td>    <td>    <p>096.393.469-42</p>    </td>    <td>    <p>10920.723204/2013-17</p>    </td>   </tr>   <tr>    <td>    <p>GIOVANI LUIGUI    DOLZAN</p>    </td>    <td>    <p>096.194.219-30</p>    </td>    <td>    <p>10920.723205/2013-61</p>    </td>   </tr>   <tr>    <td>    <p>HAMILTON VIEIRA</p>    </td>    <td>    <p>096.904.499-23</p>    </td>    <td>    <p>10920.723211/2013-19</p>    </td>   </tr>   <tr>    <td>    <p>HELTON PATRICIO    ANZINI</p>    </td>    <td>    <p>096.589.409-60</p>    </td>    <td>    <p>10920.723212/2013-63</p>    </td>   </tr>   <tr>    <td>    <p>JOSÉ OSNI GOIS</p>    </td>    <td>    <p>097.674.949-10</p>    </td>    <td>    <p>10920.723250/2013-16</p>    </td>   </tr>   <tr>    <td>    <p>MAICON CESAR MONDO</p>    </td>    <td>    <p>096.195.169-90</p>    </td>    <td>    <p>10920.723252/2013-13</p>    </td>   </tr>   <tr>    <td>    <p>MARILENE BORGES</p>    </td>    <td>    <p>097.815.689-76</p>    </td>    <td>    <p>10920.723257/2013-38</p>    </td>   </tr>   <tr>    <td>    <p>PAULO ROBERTO DOS    SANTOS</p>    </td>    <td>    <p>097.409.269-08</p>    </td>    <td>    <p>10920.723258/2013-82</p>    </td>   </tr>   <tr>    <td>    <p>RODRIGO VANALI</p>    </td>    <td>    <p>097.675.039-27</p>    </td>    <td>    <p>10920.723260/2013-51</p>    </td>   </tr>   <tr>    <td>    <p>RULIAN COLOSSI</p>    </td>    <td>    <p>097.292.529-55</p>    </td>    <td>    <p>10920.723261/2013-04</p>    </td>   </tr>   <tr>    <td>    <p>SÉRGIO CAMPOS    MAZOCOLI</p>    </td>    <td>    <p>093.686.259-99</p>    </td>    <td>    <p>10920.723266/2013-29</p>    </td>   </tr>   <tr>    <td>    <p>TEOTRI DIZ ACOSTA</p>    </td>    <td>    <p>096.807.539-80</p>    </td>    <td>    <p>10920.723268/2013-18</p>    </td>   </tr>   <tr>    <td>    <p>TERESINHA DA SILVA</p>    </td>    <td>    <p>095.907.569-05</p>    </td>    <td>    <p>10920.723279/2013-06</p>    </td>   </tr>   <tr>    <td>    <p>WILSON MOREIRA</p>    </td>    <td>    <p>096.393.459-70</p>    </td>    <td>    <p>10920.723281/2013-77</p>    </td>   </tr>  </table>
+| Nome do Contribuinte | CPF | Processo Administrativo |
+| --- | --- | --- |
+| ALCEU MOREIRA DE SOUZA JUNIOR | 097.701.919-57 | 10920.723174/2013-49 |
+| ALEXANDRA GITTLER | 097.195.119-58 | 10920.723186/2013-73 |
+| CESSIAN ROANITO DOS SANTOS | 089.099.139-16 | 10920.723189/2013-15 |
+| CESSIAN ROANITO DOS SANTOS | 095.282.169-94 | 10920.723189/2013-15 |
+| DIEGO ANDRÉ DA SILVA | 098.432.979-03 | 10920.723192/2013-21 |
+| FERNANDA RAMOS DOS SANTOS | 097.676.019-37 | 10920.723203/2013-72 |
+| FERNANDO BARBOSA | 096.393.469-42 | 10920.723204/2013-17 |
+| GIOVANI LUIGUI DOLZAN | 096.194.219-30 | 10920.723205/2013-61 |
+| HAMILTON VIEIRA | 096.904.499-23 | 10920.723211/2013-19 |
+| HELTON PATRICIO ANZINI | 096.589.409-60 | 10920.723212/2013-63 |
+| JOSÉ OSNI GOIS | 097.674.949-10 | 10920.723250/2013-16 |
+| MAICON CESAR MONDO | 096.195.169-90 | 10920.723252/2013-13 |
+| MARILENE BORGES | 097.815.689-76 | 10920.723257/2013-38 |
+| PAULO ROBERTO DOS SANTOS | 097.409.269-08 | 10920.723258/2013-82 |
+| RODRIGO VANALI | 097.675.039-27 | 10920.723260/2013-51 |
+| RULIAN COLOSSI | 097.292.529-55 | 10920.723261/2013-04 |
+| SÉRGIO CAMPOS MAZOCOLI | 093.686.259-99 | 10920.723266/2013-29 |
+| TEOTRI DIZ ACOSTA | 096.807.539-80 | 10920.723268/2013-18 |
+| TERESINHA DA SILVA | 095.907.569-05 | 10920.723279/2013-06 |
+| WILSON MOREIRA | 096.393.459-70 | 10920.723281/2013-77 |
 
 **Art. 2º** Este Ato declaratório Executivo entra em vigor na data de sua publicação.
 

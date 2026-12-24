@@ -25,11 +25,13 @@ A SECRETÁRIA DE EDUCAÇÃO BÁSICA, no uso das atribuições que lhe foram conf
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>207</p></td>      <td rowspan="1" colspan="1"><p>0041 P24 03 02 000 000</p></td>      <td rowspan="1" colspan="1"><p>Categoria 1</p></td>      <td rowspan="1" colspan="1"><p>Reprovada</p></td>     </tr>    </tbody>   </table>
+| 207 | 0041 P24 03 02 000 000 | Categoria 1 | Reprovada |
+| --- | --- | --- | --- |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>207</p></td>      <td rowspan="1" colspan="1"><p>0041 P24 03 02 000 000</p></td>      <td rowspan="1" colspan="1"><p>Categoria 1</p></td>      <td rowspan="1" colspan="1"><p>Aprovada sub júdice</p></td>     </tr>    </tbody>   </table>
+| 207 | 0041 P24 03 02 000 000 | Categoria 1 | Aprovada sub júdice |
+| --- | --- | --- | --- |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

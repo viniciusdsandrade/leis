@@ -27,15 +27,33 @@ Considerando a deliberação do Plenário do CFMV, durante a sua 385ª Sessão P
 
 I - 1ª Reformulação do CRMV - MS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>13.256.000,00</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>11.387.945,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>4.131.250,00</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>5.999.304,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>17.387.250,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>17.387.250,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>13.256.000,00</td><td>CORRENTES</td><td>11.387.945,94</td></tr>
+<tr><td>DE CAPITAL</td><td>4.131.250,00</td><td>DE CAPITAL</td><td>5.999.304,06</td></tr>
+<tr><td>TOTAL</td><td>17.387.250,00</td><td>TOTAL</td><td>17.387.250,00</td></tr>
+</table>
 
 II - 2ª Reformulação do CRMV - CE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="3"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>4.762.247,56</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>4.762.247,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>5.965.000,00</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>5.965.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>10.727.247,56</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>10.727.247,56</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RECEITAS</td><td colspan="3">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>4.762.247,56</td><td>CORRENTES</td><td>4.762.247,56</td></tr>
+<tr><td>DE CAPITAL</td><td>5.965.000,00</td><td>DE CAPITAL</td><td>5.965.000,00</td></tr>
+<tr><td>TOTAL</td><td>10.727.247,56</td><td>TOTAL</td><td>10.727.247,56</td></tr>
+</table>
 
 III - 2ª Reformulação do CRMV - SE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="3"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>1.648.725,30</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>1.643.527,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>5.198,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.648.725,30</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.648.725,30</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RECEITAS</td><td colspan="3">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>1.648.725,30</td><td>CORRENTES</td><td>1.643.527,30</td></tr>
+<tr><td>DE CAPITAL</td><td>0,00</td><td>DE CAPITAL</td><td>5.198,00</td></tr>
+<tr><td>TOTAL</td><td>1.648.725,30</td><td>TOTAL</td><td>1.648.725,30</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

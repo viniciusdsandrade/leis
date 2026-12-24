@@ -59,4 +59,8 @@ EDUARDO PAZUELLO
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PE</p></td><td><p>CORRENTES</p></td><td><p>CORRENTES FUNDO MUNICIPAL DE SAUDE</p></td><td><p>10280122000120002</p></td><td><p>16900005</p></td><td><p>138.000,00</p></td><td><p>138.000,00</p></td><td><p>10301501920YL0026</p></td></tr><tr><td><p>RS</p></td><td><p>IPIRANGA DO SUL</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>12398363000120001</p></td><td><p>30770001</p></td><td><p>90.000,00</p></td><td><p>90.000,00</p></td><td><p>10301501920YL0043</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>228.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | CORRENTES | CORRENTES FUNDO MUNICIPAL DE SAUDE | 10280122000120002 | 16900005 | 138.000,00 | 138.000,00 | 10301501920YL0026 |
+| RS | IPIRANGA DO SUL | FUNDO MUNICIPAL DE SAUDE | 12398363000120001 | 30770001 | 90.000,00 | 90.000,00 | 10301501920YL0043 |
+| TOTAL | 2 PROPOSTAS |  | 228.000,00 |  |  |  |  |

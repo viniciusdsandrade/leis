@@ -47,4 +47,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>CODIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR A SER DEDUZIDO (R$ ANO)</p></td></tr><tr><td><p>GO</p></td><td><p>520025</p></td><td><p>AGUAS LINDAS DE GOIÁS</p></td><td><p>9114246</p></td><td><p>MUNICIPAL</p></td><td><p>MOTO</p></td><td><p>82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLANCIA 192</p></td><td><p>84.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520025</p></td><td><p>AGUAS LINDAS DE GOIÁS</p></td><td><p>9114238</p></td><td><p>MUNICIPAL</p></td><td><p>MOTO</p></td><td><p>82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLANCIA 192</p></td><td><p>84.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>168.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | CODIGO E DESCRIÇÃO DO INCENTIVO | VALOR A SER DEDUZIDO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | 520025 | AGUAS LINDAS DE GOIÁS | 9114246 | MUNICIPAL | MOTO | 82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLANCIA 192 | 84.000,00 |
+| GO | 520025 | AGUAS LINDAS DE GOIÁS | 9114238 | MUNICIPAL | MOTO | 82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLANCIA 192 | 84.000,00 |
+| TOTAL |  | 168.000,00 |  |  |  |  |  |

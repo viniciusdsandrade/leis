@@ -25,11 +25,41 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 SITUAÇÃO ATUAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO DO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE/ NÍVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Presidente</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerente de Projeto</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Gerente</p></td>      <td rowspan="1" colspan="1"><p>CCE 3.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>[...]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE AVALIAÇÃO DA CONFORMIDADE</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p><p>(Coordenação Executiva e de Gestão - CEXEC)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão</p><p>(Divisão de Qualidade Regulatória - DIQRE)</p><p>(Divisão de Verificação e Estudos Técnicos-Científicos - DIVET)</p><p>(Divisão de Vigilância de Mercado - DIVIG)</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo/DIVIG</p><p>(Núcleo de Segurança de Produtos - NUSEP)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>[...]</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UNIDADE</td><td>CARGO/ FUNÇÃO</td><td>DENOMINAÇÃO DO CARGO/FUNÇÃO</td><td>CCE/FCE/ NÍVEL</td></tr>
+<tr><td></td><td>1</td><td>Presidente</td><td>CCE 1.17</td></tr>
+<tr><td></td><td>2</td><td>Assessor</td><td>CCE 2.13</td></tr>
+<tr><td>Gerente de Projeto</td><td>1</td><td>Gerente</td><td>CCE 3.13</td></tr>
+<tr><td>Coordenação-Geral</td><td>1</td><td>Coordenador</td><td>CCE 1.13</td></tr>
+<tr><td colspan="4">[...]</td></tr>
+<tr><td>DIRETORIA DE AVALIAÇÃO DA CONFORMIDADE</td><td>1</td><td>Diretor</td><td>CCE 1.15</td></tr>
+<tr><td></td><td>2</td><td>Assistente</td><td>FCE 2.07</td></tr>
+<tr><td></td><td>1</td><td>Assistente Técnico</td><td>FCE 2.05</td></tr>
+<tr><td>Coordenação<br>(Coordenação Executiva e de Gestão - CEXEC)</td><td>1</td><td>Coordenador</td><td>FCE 1.10</td></tr>
+<tr><td>Divisão<br>(Divisão de Qualidade Regulatória - DIQRE)<br>(Divisão de Verificação e Estudos Técnicos-Científicos - DIVET)<br>(Divisão de Vigilância de Mercado - DIVIG)</td><td>3</td><td>Chefe</td><td>FCE 1.07</td></tr>
+<tr><td>Núcleo/DIVIG<br>(Núcleo de Segurança de Produtos - NUSEP)</td><td>1</td><td>Chefe</td><td>FCE 1.01</td></tr>
+<tr><td colspan="4">[...]</td></tr>
+</table>
 
 SITUAÇÃO NOVA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO DO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE/ NÍVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Presidente</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerente de Projeto</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Gerente</p></td>      <td rowspan="1" colspan="1"><p>CCE 3.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>[...]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE AVALIAÇÃO DA CONFORMIDADE</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p><p>Coordenação de Regulação e Avaliação da Conformidade (Corac)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão</p><p>Divisão de Regulamentação e Qualidade Regulatória (Direq)</p><p>Divisão de Controle Pré-Mercado (Dipre)</p><p>Divisão de Fiscalização (Dfisc)</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo/Dfisc</p><p>(Núcleo de Segurança de Produtos - NUSEP)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>[...]</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UNIDADE</td><td>CARGO/ FUNÇÃO</td><td>DENOMINAÇÃO DO CARGO/FUNÇÃO</td><td>CCE/FCE/ NÍVEL</td></tr>
+<tr><td></td><td>1</td><td>Presidente</td><td>CCE 1.17</td></tr>
+<tr><td></td><td>2</td><td>Assessor</td><td>CCE 2.13</td></tr>
+<tr><td>Gerente de Projeto</td><td>1</td><td>Gerente</td><td>CCE 3.13</td></tr>
+<tr><td>Coordenação-Geral</td><td>1</td><td>Coordenador</td><td>CCE 1.13</td></tr>
+<tr><td colspan="4">[...]</td></tr>
+<tr><td>DIRETORIA DE AVALIAÇÃO DA CONFORMIDADE</td><td>1</td><td>Diretor</td><td>CCE 1.15</td></tr>
+<tr><td></td><td>2</td><td>Assistente</td><td>FCE 2.07</td></tr>
+<tr><td>Coordenação<br>Coordenação de Regulação e Avaliação da Conformidade (Corac)</td><td>1</td><td>Coordenador</td><td>FCE 1.10</td></tr>
+<tr><td></td><td>1</td><td>Assistente Técnico</td><td>FCE 2.05</td></tr>
+<tr><td>Divisão<br>Divisão de Regulamentação e Qualidade Regulatória (Direq)<br>Divisão de Controle Pré-Mercado (Dipre)<br>Divisão de Fiscalização (Dfisc)</td><td>3</td><td>Chefe</td><td>FCE 1.07</td></tr>
+<tr><td>Núcleo/Dfisc<br>(Núcleo de Segurança de Produtos - NUSEP)</td><td>1</td><td>Chefe</td><td>FCE 1.01</td></tr>
+<tr><td colspan="4">[...]</td></tr>
+</table>
 
 **Art. 2º** Realocar Funções Comissionadas Executivas (FCE) e Cargo Comissionado Executivo (CCE) dentro do Quadro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Instituto Nacional de Metrologia, Qualidade e Tecnologia - INMETRO.
 
@@ -47,6 +77,21 @@ SITUAÇÃO NOVA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO DO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE/ NÍVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Presidente</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Gerente de Projeto</p></td>      <td rowspan="1" colspan="1"><p>CCE 3.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>[...]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE AVALIAÇÃO DA CONFORMIDADE</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>[...]</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UNIDADE</td><td>CARGO/ FUNÇÃO</td><td>DENOMINAÇÃO DO CARGO/FUNÇÃO</td><td>CCE/FCE/ NÍVEL</td></tr>
+<tr><td></td><td>1</td><td>Presidente</td><td>CCE 1.17</td></tr>
+<tr><td>Coordenação-Geral</td><td>1</td><td>Coordenador-Geral</td><td>CCE 1.13</td></tr>
+<tr><td></td><td>2</td><td>Assessor</td><td>CCE 2.13</td></tr>
+<tr><td></td><td>1</td><td>Gerente de Projeto</td><td>CCE 3.13</td></tr>
+<tr><td colspan="4">[...]</td></tr>
+<tr><td>DIRETORIA DE AVALIAÇÃO DA CONFORMIDADE</td><td>1</td><td>Diretor</td><td>CCE 1.15</td></tr>
+<tr><td></td><td>2</td><td>Assistente</td><td>FCE 2.07</td></tr>
+<tr><td>Coordenação</td><td>1</td><td>Coordenador</td><td>FCE 1.10</td></tr>
+<tr><td></td><td>1</td><td>Assistente Técnico</td><td>FCE 2.05</td></tr>
+<tr><td>Divisão</td><td>3</td><td>Chefe</td><td>FCE 1.07</td></tr>
+<tr><td>Núcleo</td><td>1</td><td>Chefe</td><td>FCE 1.01</td></tr>
+<tr><td colspan="4">[...]</td></tr>
+</table>
 
 MARCIO ANDRE OLIVEIRA BRITO

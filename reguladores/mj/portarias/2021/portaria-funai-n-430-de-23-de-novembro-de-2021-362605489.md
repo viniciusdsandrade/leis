@@ -37,10 +37,18 @@ MARCELO AUGUSTO XAVIER DA SILVA
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Promoção ao Etnodesenvolvimento</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador Geral</p></td>      <td rowspan="1" colspan="1"><p>DAS101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.1</p></td>     </tr>    </tbody>   </table>
+| Coordenação-Geral de Promoção ao Etnodesenvolvimento | 1 | Coordenador Geral | DAS101.4 |
+| --- | --- | --- | --- |
+| Coordenador | 3 | Coordenador | DAS 101.3 |
+| Serviço | 3 | Chefe | FCPE 101.1 |
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Assuntos Fundiários</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador Geral</p></td>      <td rowspan="1" colspan="1"><p>FCPE101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102 1</p></td>     </tr>    </tbody>   </table>
+| Coordenação-Geral de Assuntos Fundiários | 1 | Coordenador Geral | FCPE101.4 |
+| --- | --- | --- | --- |
+| Coordenador | 3 | Coordenador | DAS 101.3 |
+| Serviço | 1 | Chefe | DAS 101.1 |
+| Serviço | 2 | Chefe | FCPE 101.1 |
+| Assistente Técnico | 1 | Assistente Técnico | DAS 102 1 |
 
 ........................................................................................................................" (NR)

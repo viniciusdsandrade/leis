@@ -23,7 +23,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM TERESINA/PI, tendo em vista a compet
 
 **Art.1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis alternados, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>EFEITOS</p></td></tr><tr><td><p>06.984.819/0001-17</p></td><td><p>FRANCISCO DAS CHAGAS DE CASTRO</p></td><td><p>10384.001612/2001-03</p></td><td><p>01/08/2018</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | EFEITOS |
+| --- | --- | --- | --- |
+| 06.984.819/0001-17 | FRANCISCO DAS CHAGAS DE CASTRO | 10384.001612/2001-03 | 01/08/2018 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

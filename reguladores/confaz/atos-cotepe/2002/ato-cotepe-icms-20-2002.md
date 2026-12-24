@@ -52,11 +52,22 @@ NORMAS GERAIS
 
 1.8. No campo período deverá ser indicado o mês de referência do relatório por extenso e o ano com 4 dígitos (XXXX).
 
-<table><tr><td>     <p>      PERÍODO:     </p>    </td>    <td>     <p>      JUNHO DE 2002     </p>    </td>    <td>     <p>             </p><p></p>         </td>    <td>     <p>      UF DE DESTINO:     </p>    </td>    <td>     <p>      AC     </p>    </td>    <td>     <p>             </p><p></p>         </td>    <td>     <p>      FLS.     </p>    </td>    <td>     <p>      1/8     </p>    </td>   </tr></table>
+| PERÍODO: | JUNHO DE 2002 | UF DE DESTINO: | AC | FLS. | 1/8 |
+| --- | --- | --- | --- | --- | --- |
 
 1.9. O quadro relativo aos “DADOS DO EMITENTE DO RELATÓRIO”, deverá ser preenchido com os dados cadastrais do contribuinte emitente do relatório, devendo no campo destinado a “INSCRIÇÃO ESTADUAL” ser indicado o número de inscrição do emitente no cadastro de contribuintes da unidade federada destinatária do relatório. Na hipótese do emitente não ser inscrito nessa unidade federada, esse campo deverá ficar em branco.
 
-<table><tr><td colspan="15">     <p>      DADOS DO EMITENTE DO RELATÓRIO     </p>    </td>   </tr><tr><td colspan="4">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td colspan="4">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td>     <p>             </p><p></p>         </td>   </tr><tr><td>     <p>      CNPJ     </p>    </td>    <td colspan="3">     <p>      99.999.999/0001-99     </p>    </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>      INSCRIÇÃO ESTADUAL     </p>    </td>    <td colspan="7">     <p>      999.999.999.999     </p>    </td>   </tr><tr><td colspan="4">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td colspan="4">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td>     <p>             </p><p></p>         </td>   </tr><tr><td colspan="3">     <p>      RAZÃO SOCIAL:     </p>    </td>    <td colspan="12">     <p>      DISTRIBUIDORA DE COMBUSTÍVEIS EXEMPLO LTDA.     </p>    </td>   </tr><tr><td colspan="5">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>   </tr><tr><td colspan="2">     <p>      ENDEREÇO:     </p>    </td>    <td colspan="7">     <p>      Av. dos Expedicionários, 1200 - Centro - Rio    Branco     </p>    </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>      UF:     </p>    </td>    <td colspan="2">     <p>      AC     </p>    </td>   </tr><tr><td colspan="5">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>    <td colspan="2">     <p>             </p><p></p>         </td>   </tr><tr><td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>   </tr></table>
+<table>
+<tr><td colspan="15">DADOS DO EMITENTE DO RELATÓRIO</td></tr>
+<tr><td colspan="4"></td><td colspan="2"></td><td colspan="4"></td><td colspan="2"></td><td colspan="2"></td><td></td></tr>
+<tr><td>CNPJ</td><td colspan="3">99.999.999/0001-99</td><td colspan="2"></td><td colspan="2">INSCRIÇÃO ESTADUAL</td><td colspan="7">999.999.999.999</td></tr>
+<tr><td colspan="4"></td><td colspan="2"></td><td colspan="4"></td><td colspan="2"></td><td colspan="2"></td><td></td></tr>
+<tr><td colspan="3">RAZÃO SOCIAL:</td><td colspan="12">DISTRIBUIDORA DE COMBUSTÍVEIS EXEMPLO LTDA.</td></tr>
+<tr><td colspan="5"></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td colspan="2">ENDEREÇO:</td><td colspan="7">Av. dos Expedicionários, 1200 - Centro - Rio Branco</td><td colspan="2"></td><td colspan="2">UF:</td><td colspan="2">AC</td></tr>
+<tr><td colspan="5"></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 2 - ANEXO I - RELATÓRIO DA MOVIMENTAÇÃO DE COMBUSTÍVEL DERIVADO DE PETRÓLEO
 
@@ -124,13 +135,23 @@ Redação original, efeitos até 30.06.07.
 
 QUADRO 2 - APURAÇÃO DA PROPORCIONALIDADE POR FORNECEDOR
 
-<table><tr><td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESTOQUE INICIAL     </p>    </td>    <td>     <p>      RECEBIMENTOS     </p>    </td>    <td>     <p>      TOTAL DISPONÍVEL     </p>    </td>   </tr><tr><td>     <p>      999.999.999/9999-99     </p>    </td>    <td>     <p>      10000     </p>    </td>    <td>     <p>      0     </p>    </td>    <td>     <p>      10000     </p>    </td>   </tr><tr><td>     <p>      888.888.888/8888-88     </p>    </td>    <td>     <p>      0     </p>    </td>    <td>     <p>      20000     </p>    </td>    <td>     <p>      20000     </p>    </td>   </tr><tr><td>     <p>      777.777.777/7777-77     </p>    </td>    <td>     <p>      40000     </p>    </td>    <td>     <p>      50000     </p>    </td>    <td>     <p>      90000     </p>    </td>   </tr><tr><td>     <p>      SOMA     </p>    </td>    <td>     <p>      50000     </p>    </td>    <td>     <p>      70000     </p>    </td>    <td>     <p>      120000     </p>    </td>   </tr></table>
+| CNPJ | ESTOQUE INICIAL | RECEBIMENTOS | TOTAL DISPONÍVEL |
+| --- | --- | --- | --- |
+| 999.999.999/9999-99 | 10000 | 0 | 10000 |
+| 888.888.888/8888-88 | 0 | 20000 | 20000 |
+| 777.777.777/7777-77 | 40000 | 50000 | 90000 |
+| SOMA | 50000 | 70000 | 120000 |
 
 2.8.3.8. As duas últimas colunas somente serão preenchidas com base na soma anterior, apurando a proporção de participação de cada fornecedor nas operações do contribuinte e, conseqüentemente em seu estoque final.
 
 2.8.3.9. Para concluir o exemplo supra, como a soma dos totais disponíveis é 120.000, calcula-se a proporção da participação de cada um dos fornecedores e, distribui-se o estoque final apurado no quadro 1 de acordo com esta proporção. Assim, considerando que o estoque final apurado no quadro 1 seja de 60.000, teremos as últimas colunas, do quadro 2, assim preenchidas:
 
-<table><tr><td>     <p>             </p><p></p>         </td>    <td>     <p>      PROPORÇÃO     </p>    </td>    <td>     <p>      ESTOQUE FINAL     </p>    </td>   </tr><tr><td>     <p>                                                                       </p><p></p>               </td>    <td>     <p>             8,33           </p>    </td>    <td>     <p>      5000     </p>    </td>   </tr><tr><td>     <p>      10.000/120.000                                  </p><p></p>               </td>    <td>     <p>             16,66           </p>    </td>    <td>     <p>      10000     </p>    </td>   </tr><tr><td>     <p>      60.000 X 8,33%             </p><p></p>               </td>    <td>     <p>             75,00           </p>    </td>    <td>     <p>      45000     </p>    </td>   </tr><tr><td>     <p>                    </p><p></p>               </td>    <td>     <p>             100%           </p>    </td>    <td>     <p>      60000     </p>    </td>   </tr></table>
+|  | PROPORÇÃO | ESTOQUE FINAL |
+| --- | --- | --- |
+|  | 8,33 | 5000 |
+| 10.000/120.000 | 16,66 | 10000 |
+| 60.000 X 8,33% | 75,00 | 45000 |
+|  | 100% | 60000 |
 
 2.8.3.10. Quando a participação percentual de determinado fornecedor for inferior a 1%, as quantidades relativas a este fornecedor deverão ser incorporadas ao fornecedor com maior percentual de participação no estoque.
 
@@ -326,11 +347,24 @@ Redação original, efeitos até 30.06.08.
 
 4.4. A título de exemplo, se utilizarmos os dados apresentados no relatório Anexo I, o contribuinte deveria preencher 3 (três) Anexos III para cada UF destino de seus produtos, utilizando em cada um deles a mesma proporção da participação dos seus fornecedores no estoque apurado. Também em relação às operações interestaduais subseqüentes efetuadas pelos clientes do emitente o mesmo critério deverá ser utilizado, apurando, em relação aos volumes declarados nos Anexos III dos clientes, uma proporção compatível com a origem do estoque do emitente do relatório em questão.
 
-<table><tr><td>     <p>      CNPJ     </p>    </td>    <td>     <p>      PROPORÇÃO     </p>    </td>   </tr><tr><td>     <p>      999.999.999/9999-99     </p>    </td>    <td>     <p>             8,33       </p><p></p>               </td>   </tr><tr><td>     <p>      888.888.888/8888-88     </p>    </td>    <td>     <p>             16,66       </p><p></p>               </td>   </tr><tr><td>     <p>      777.777.777/7777-77     </p>    </td>    <td>     <p>             75,00       </p><p></p>               </td>   </tr><tr><td>     <p>      SOMA     </p>    </td>    <td>     <p>             100%       </p><p></p>               </td>   </tr></table>
+| CNPJ | PROPORÇÃO |
+| --- | --- |
+| 999.999.999/9999-99 | 8,33 |
+| 888.888.888/8888-88 | 16,66 |
+| 777.777.777/7777-77 | 75,00 |
+| SOMA | 100% |
 
 4.5. Neste caso, se considerarmos, por exemplo, que determinado TRR comprou desta distribuidora e remeteu 30.000 litros deste produto para outra UF, serão preenchidos 3 (três) anexos III, em relação a esta operação, cada um deles relativo a um dos fornecedores da distribuidora, informando uma remessa compatível com a participação destes fornecedores no estoque da distribuidora ou seja, um Anexo III informando 8,33% de 30.000 L., e assim sucessivamente:
 
-<table><tr><td>     <p>      VOLUMES DOS ANEXOS III     </p>    </td>   </tr><tr><td>     <p>      2500     </p>    </td>   </tr><tr><td>     <p>      5000     </p>    </td>   </tr><tr><td>     <p>      22500     </p>    </td>   </tr><tr><td>     <p>      30000     </p>    </td>   </tr></table>
+VOLUMES DOS ANEXOS III
+
+2500
+
+5000
+
+22500
+
+30000
 
 4.6. O relatório deverá ser apresentado na unidade federada de localização do contribuinte, em 4 (quatro) vias, que serão protocoladas, e, posteriormente, o contribuinte deverá remeter uma via protocolada para a UF de destino e outra via protocolada para o contribuinte substituído fornecedor (TRR e distribuidora) ou a refinaria de petróleo ou suas bases (distribuidora e importador). A última via destina-se ao arquivo do contribuinte como comprovante de entrega.
 

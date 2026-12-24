@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49921/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49921/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49921"
-sha256_texto: "8fd6fe4ed77358702e4b1bed052cc9da4a3646d12e2d39f51bd1f970df6b4bef"
+sha256_texto: "0eb7103cf9e7d3a44d0945c55d005b598008a27db64661aefcae758193ddca33"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 38, de 10 de fevereiro de 2014
@@ -25,6 +25,8 @@ DANIEL DE SOUZA TRIGUEIRO, Chefe Substituto da Seção de Programação, Avalia�
 
 1\. Autorizar o fornecimento de 726(setecentos e vinte e seis) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidades </p>    </td>   </tr>   <tr>    <td>    <p>CHIVAS REGAL 18 YEARS</p>    </td>    <td>    <p>Caixas de 6 garrafas de 750 ml, 40 GL, idade 18 anos</p>    </td>    <td>    <p>726</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| CHIVAS REGAL 18 YEARS | Caixas de 6 garrafas de 750 ml, 40 GL, idade 18 anos | 726 |
 
 DANIEL DE SOUZA TRIGUEIRO

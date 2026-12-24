@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41927/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41927/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41927"
-sha256_texto: "6733154c9d77acbf7b479c9a84b36d1e70a30cb7cab22f890f7d85b58c2ef9ea"
+sha256_texto: "e3cd81e9e883fec9f1c8321ab60f89b26515e1539d5270bc90b1c1cf8f31ab1c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 31, de 13 de maio de 2013
@@ -37,4 +37,6 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra)  </p>    </td>   </tr>   <tr>    <td>    <p>03.408.722/0001-78 </p>    </td>    <td>    <p>KISLLA BIG APPLE GOLD </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.408.722/0001-78 | KISLLA BIG APPLE GOLD | De 671ml até 1000ml | 2208.90.00 | L |

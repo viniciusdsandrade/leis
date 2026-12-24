@@ -21,7 +21,20 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público à alteração do seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UNIDADES</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DATAS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campina Grande / PB</p></td>      <td rowspan="1" colspan="1"><p>07 e 08 de fevereiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Pessoa / PB</p></td>      <td rowspan="1" colspan="1"><p>09 a 11 de fevereiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sobral / CE</p></td>      <td rowspan="1" colspan="1"><p>14 e 15 de fevereiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fortaleza / CE</p></td>      <td rowspan="1" colspan="1"><p>16 a 18 de fevereiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de janeiro / RJ</p></td>      <td rowspan="1" colspan="1"><p>14 a 18 de março</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curitiba / PR</p></td>      <td rowspan="1" colspan="1"><p>21 a 23 de março</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Foz do Iguaçu / PR</p></td>      <td rowspan="1" colspan="1"><p>24 e 25 de março</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juiz de Fora / MG</p></td>      <td rowspan="1" colspan="1"><p>28 e 29 de março</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Petrolina / PE e Juazeiro / BA</p></td>      <td rowspan="1" colspan="1"><p>11 e 12 de abril</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vitoria da Conquista / BA</p></td>      <td rowspan="1" colspan="1"><p>18 e 19 de abril</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Feira de Santana / BA</p></td>      <td rowspan="1" colspan="1"><p>25 e 26 de abril</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salvador / BA</p></td>      <td rowspan="1" colspan="1"><p>27 a 29 de abril</p></td>     </tr>    </tbody>   </table>
+| **UNIDADES** | **DATAS** |
+| --- | --- |
+| Campina Grande / PB | 07 e 08 de fevereiro |
+| João Pessoa / PB | 09 a 11 de fevereiro |
+| Sobral / CE | 14 e 15 de fevereiro |
+| Fortaleza / CE | 16 a 18 de fevereiro |
+| Rio de janeiro / RJ | 14 a 18 de março |
+| Curitiba / PR | 21 a 23 de março |
+| Foz do Iguaçu / PR | 24 e 25 de março |
+| Juiz de Fora / MG | 28 e 29 de março |
+| Petrolina / PE e Juazeiro / BA | 11 e 12 de abril |
+| Vitoria da Conquista / BA | 18 e 19 de abril |
+| Feira de Santana / BA | 25 e 26 de abril |
+| Salvador / BA | 27 a 29 de abril |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

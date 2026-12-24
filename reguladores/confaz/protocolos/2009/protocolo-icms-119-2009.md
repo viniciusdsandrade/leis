@@ -35,6 +35,11 @@ II – a partir de 1° de dezembro de 2009, relativamente às remessas destinada
 
 **Cláusula segunda** No período compreendido entre 1º de setembro de 2009 e 30 de novembro de 2009, relativamente às remessas de **cosméticos, perfumaria, artigos de higiene pessoal e toucador** ao Estado do Rio Grande do Sul, aplicar-se-ão as disposições do Protocolo ICMS 101, de 14 de dezembro de 2007 , exceto em relação às remessas dos produtos a seguir indicados, hipótese em que se aplicarão as Margens de Valor Agregado (MVA) da tabela:
 
-<table><tr><td>      <p>               Descrição        </p><p></p>                  </td>     <td>      <p>               NCM        </p><p></p>                  </td>     <td>      <p>               MVA        </p><p></p>                  </td>    </tr><tr><td>      <p>               Dentifrício        </p><p></p>                  </td>     <td>      <p>               3306.10.00        </p><p></p>                  </td>     <td>      <p>               41,99%        </p><p></p>                  </td>    </tr><tr><td>      <p>               Outras preparações    para higiene bucal ou dentária        </p><p></p>                  </td>     <td>      <p>               3306.90.00        </p><p></p>                  </td>     <td>      <p>               43,68%        </p><p></p>                  </td>    </tr><tr><td>      <p>               Sabões de    toucador em barras, pedaços ou figuras moldados        </p><p></p>                  </td>     <td>      <p>               3401.11.90        </p><p></p>                  </td>     <td>      <p>               52,21%        </p><p></p>                  </td>    </tr><tr><td>      <p>               Fraldas        </p><p></p>                  </td>     <td>      <p>               4818.40.10        </p><p></p>                  </td>     <td>      <p>               38,55%        </p><p></p>                  </td>    </tr></table>
+| Descrição | NCM | MVA |
+| --- | --- | --- |
+| Dentifrício | 3306.10.00 | 41,99% |
+| Outras preparações para higiene bucal ou dentária | 3306.90.00 | 43,68% |
+| Sabões de toucador em barras, pedaços ou figuras moldados | 3401.11.90 | 52,21% |
+| Fraldas | 4818.40.10 | 38,55% |
 
 **Cláusula terceira** Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União.

@@ -21,11 +21,33 @@ O SUBSECRETÁRIO DE RELAÇÕES FINANCEIRAS INTERGOVERNAMENTAIS DO TESOURO NACION
 
 **Art. 1º** Os valores da Receita Líquida Real - RLR dos entes que não assinaram o aditivo contratual referente ao art. 1º da Lei Complementar nº 156, de 28 de dezembro de 2016, e dos Municípios a serem utilizados como base de cálculo dos pagamentos a serem efetuados no mês de dezembro de 2020.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTADOS</p></td>      <td rowspan="1" colspan="1"><p>RLR 12 MESES</p></td>      <td rowspan="1" colspan="1"><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMAZONAS</p></td>      <td rowspan="1" colspan="1"><p>15.207.724.487,04</p></td>      <td rowspan="1" colspan="1"><p>1.267.310.373,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAHIA</p></td>      <td rowspan="1" colspan="1"><p>34.131.095.361,96</p></td>      <td rowspan="1" colspan="1"><p>2.844.257.946,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISTRITO FEDERAL</p></td>      <td rowspan="1" colspan="1"><p>19.755.988.241,16</p></td>      <td rowspan="1" colspan="1"><p>1.646.332.353,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARANHÃO</p></td>      <td rowspan="1" colspan="1"><p>15.532.988.893,68</p></td>      <td rowspan="1" colspan="1"><p>1.294.415.741,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RORAIMA</p></td>      <td rowspan="1" colspan="1"><p>3.873.849.963,96</p></td>      <td rowspan="1" colspan="1"><p>322.820.830,33</p></td>     </tr>    </tbody>   </table>
+|  |  | R$ 1,00 |
+| --- | --- | --- |
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| AMAZONAS | 15.207.724.487,04 | 1.267.310.373,92 |
+| BAHIA | 34.131.095.361,96 | 2.844.257.946,83 |
+| DISTRITO FEDERAL | 19.755.988.241,16 | 1.646.332.353,43 |
+| MARANHÃO | 15.532.988.893,68 | 1.294.415.741,14 |
+| RORAIMA | 3.873.849.963,96 | 322.820.830,33 |
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>RLR 12 MESES</p></td>      <td rowspan="1" colspan="1"><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apucarana/PR</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bauru/SP</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Blumenau/SC</p></td>      <td rowspan="1" colspan="1"><p>856.625.006,28</p></td>      <td rowspan="1" colspan="1"><p>71.385.417,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campina Grande/PB</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caxias/MA</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coelho Neto/MA</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cristalina/GO</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diadema/SP</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guarapuava/PR</p></td>      <td rowspan="1" colspan="1"><p>339.814.632,96</p></td>      <td rowspan="1" colspan="1"><p>28.317.886,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juazeiro/BA</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maringá/PR</p></td>      <td rowspan="1" colspan="1"><p>1.227.585.558,00</p></td>      <td rowspan="1" colspan="1"><p>102.298.796,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mirador/PR</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serra/ES</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valinhos/SP</p></td>      <td rowspan="1" colspan="1"><p>460.403.794,08</p></td>      <td rowspan="1" colspan="1"><p>38.366.982,84</p></td>     </tr>    </tbody>   </table>
+| MUNICÍPIOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| --- | --- | --- |
+| Apucarana/PR | Faltam Dados | Faltam Dados |
+| Bauru/SP | Faltam Dados | Faltam Dados |
+| Blumenau/SC | 856.625.006,28 | 71.385.417,19 |
+| Campina Grande/PB | Faltam Dados | Faltam Dados |
+| Caxias/MA | Faltam Dados | Faltam Dados |
+| Coelho Neto/MA | Faltam Dados | Faltam Dados |
+| Cristalina/GO | Faltam Dados | Faltam Dados |
+| Diadema/SP | Faltam Dados | Faltam Dados |
+| Guarapuava/PR | 339.814.632,96 | 28.317.886,08 |
+| Juazeiro/BA | Faltam Dados | Faltam Dados |
+| Maringá/PR | 1.227.585.558,00 | 102.298.796,50 |
+| Mirador/PR | Faltam Dados | Faltam Dados |
+| Serra/ES | Faltam Dados | Faltam Dados |
+| Valinhos/SP | 460.403.794,08 | 38.366.982,84 |
 
 **§ 1º** A apuração da RLR dos Municípios se restringe àqueles que não foram relacionados no Anexo I ou no Anexo II da Portaria STN nº 738, de 23 de outubro de 2018, e que possuem contrato de refinanciamento de dívidas firmado com a União, ao amparo da Medida Provisória nº 2.185-35, de 24 de agosto de 2001, e/ou da Lei nº 8.727, de 5 de novembro de 1993.
 
@@ -33,13 +55,34 @@ R$ 1,00
 
 **Art. 2º** As retificações dos valores da RLR da unidade da Federação abaixo, tendo em vista alterações nas apurações, são as seguintes:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>AMAZONAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="3"><p>DIVULGAÇÃO ANTERIOR</p></td>      <td rowspan="1" colspan="2"><p>VALOR ATUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAGTº</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº</p></td>      <td rowspan="1" colspan="1"><p>RLR 12 MESES</p></td>      <td rowspan="1" colspan="1"><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td>      <td rowspan="1" colspan="1"><p>RLR 12 MESES</p></td>      <td rowspan="1" colspan="1"><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>nov/20</p></td>      <td rowspan="1" colspan="1"><p>557 de 29/10/20</p></td>      <td rowspan="1" colspan="1"><p>14.796.865.982,64</p></td>      <td rowspan="1" colspan="1"><p>1.233.072.165,22</p></td>      <td rowspan="1" colspan="1"><p>14.796.720.897,96</p></td>      <td rowspan="1" colspan="1"><p>1.233.060.074,83</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td></td><td></td><td></td><td></td><td>R$ 1,00</td></tr>
+<tr><td colspan="6">AMAZONAS</td></tr>
+<tr><td>MÊS</td><td colspan="3">DIVULGAÇÃO ANTERIOR</td><td colspan="2">VALOR ATUAL</td></tr>
+<tr><td>PAGTº</td><td>PORTARIA Nº</td><td>RLR 12 MESES</td><td>RLR MÉDIA MENSAL (1/12 AVOS)</td><td>RLR 12 MESES</td><td>RLR MÉDIA MENSAL (1/12 AVOS)</td></tr>
+<tr><td>nov/20</td><td>557 de 29/10/20</td><td>14.796.865.982,64</td><td>1.233.072.165,22</td><td>14.796.720.897,96</td><td>1.233.060.074,83</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Blumenau/SC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="3"><p>DIVULGAÇÃO ANTERIOR</p></td>      <td rowspan="1" colspan="2"><p>VALOR ATUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAGTº</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº</p></td>      <td rowspan="1" colspan="1"><p>RLR 12 MESES</p></td>      <td rowspan="1" colspan="1"><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td>      <td rowspan="1" colspan="1"><p>RLR 12 MESES</p></td>      <td rowspan="1" colspan="1"><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>nov/20</p></td>      <td rowspan="1" colspan="1"><p>557 de 29/10/20</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>859.733.009,04</p></td>      <td rowspan="1" colspan="1"><p>71.644.417,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Guarapuava/PR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="3"><p>DIVULGAÇÃO ANTERIOR</p></td>      <td rowspan="1" colspan="2"><p>VALOR ATUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAGTº</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº</p></td>      <td rowspan="1" colspan="1"><p>RLR 12 MESES</p></td>      <td rowspan="1" colspan="1"><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td>      <td rowspan="1" colspan="1"><p>RLR 12 MESES</p></td>      <td rowspan="1" colspan="1"><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>nov/20</p></td>      <td rowspan="1" colspan="1"><p>557 de 29/10/20</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>337.939.708,80</p></td>      <td rowspan="1" colspan="1"><p>28.161.642,40</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td></td><td></td><td></td><td></td><td>R$ 1,00</td></tr>
+<tr><td colspan="6">Blumenau/SC</td></tr>
+<tr><td>MÊS</td><td colspan="3">DIVULGAÇÃO ANTERIOR</td><td colspan="2">VALOR ATUAL</td></tr>
+<tr><td>PAGTº</td><td>PORTARIA Nº</td><td>RLR 12 MESES</td><td>RLR MÉDIA MENSAL (1/12 AVOS)</td><td>RLR 12 MESES</td><td>RLR MÉDIA MENSAL (1/12 AVOS)</td></tr>
+<tr><td>nov/20</td><td>557 de 29/10/20</td><td>Faltam Dados</td><td>Faltam Dados</td><td>859.733.009,04</td><td>71.644.417,42</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td>R$ 1,00</td></tr>
+<tr><td colspan="6">Guarapuava/PR</td></tr>
+<tr><td>MÊS</td><td colspan="3">DIVULGAÇÃO ANTERIOR</td><td colspan="2">VALOR ATUAL</td></tr>
+<tr><td>PAGTº</td><td>PORTARIA Nº</td><td>RLR 12 MESES</td><td>RLR MÉDIA MENSAL (1/12 AVOS)</td><td>RLR 12 MESES</td><td>RLR MÉDIA MENSAL (1/12 AVOS)</td></tr>
+<tr><td>nov/20</td><td>557 de 29/10/20</td><td>Faltam Dados</td><td>Faltam Dados</td><td>337.939.708,80</td><td>28.161.642,40</td></tr>
+</table>
 
 **Art. 3º** O valor da RLR calculado em decorrência de medida liminar obtida pelo Estado a ser utilizado como base de cálculo dos pagamentos efetuados no mês de dezembro de 2020, é:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTADOS</p></td>      <td rowspan="1" colspan="1"><p>RLR 12 MESES</p></td>      <td rowspan="1" colspan="1"><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAHIA</p></td>      <td rowspan="1" colspan="1"><p>33.220.992.170,28</p></td>      <td rowspan="1" colspan="1"><p>2.768.416.014,19</p></td>     </tr>    </tbody>   </table>
+|  |  | R$ 1,00 |
+| --- | --- | --- |
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| BAHIA | 33.220.992.170,28 | 2.768.416.014,19 |
 
 **Art. 4º** A RLR é calculada a partir da receita realizada nos doze meses anteriores ao mês imediatamente anterior àquele que se está apurando. A RLR MÉDIA MENSAL corresponde à média aritmética simples dos doze meses usados no cálculo.
 

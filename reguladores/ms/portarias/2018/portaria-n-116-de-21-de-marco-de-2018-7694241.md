@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.082404/2015-29</p></td><td><p>ROSIVANIO DE LIMA PEREIRA KAXINAWA</p></td><td><p>1200279</p></td><td><p>AC</p></td><td><p>DSEI ALTO RIO JURUÁ/AC</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.082404/2015-29 | ROSIVANIO DE LIMA PEREIRA KAXINAWA | 1200279 | AC | DSEI ALTO RIO JURUÁ/AC |

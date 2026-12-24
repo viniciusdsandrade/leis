@@ -39,7 +39,29 @@ Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Cont�
 
 Correlação às Normas Internacionais de Contabilidade - IAS 21 (BV2010)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1 - 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>3 - 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>8 - 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Detalhamento das definições</p></td>      <td rowspan="1" colspan="1"><p>9 - 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Moeda funcional</p></td>      <td rowspan="1" colspan="1"><p>9 - 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimento líquido em entidade no exterior</p></td>      <td rowspan="1" colspan="1"><p>15 - 15A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Item monetário</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESUMO DA ABORDAGEM REQUERIDA POR ESTE PRONUNCIAMENTO</p></td>      <td rowspan="1" colspan="1"><p>17 - 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APRESENTAÇÃO DE TRANSAÇÃO EM MOEDA ESTRANGEIRA NA MOEDA FUNCIONAL</p></td>      <td rowspan="1" colspan="1"><p>20 - 37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecimento inicial</p></td>      <td rowspan="1" colspan="1"><p>20 - 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apresentação ao término de períodos de reporte subsequentes</p></td>      <td rowspan="1" colspan="1"><p>23 - 26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecimento de variação cambial</p></td>      <td rowspan="1" colspan="1"><p>27 - 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alteração na moeda funcional</p></td>      <td rowspan="1" colspan="1"><p>35 - 37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>USO DE MOEDA DE APRESENTAÇÃO DIFERENTE DA MOEDA FUNCIONAL</p></td>      <td rowspan="1" colspan="1"><p>38 - 49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conversão para a moeda de apresentação</p></td>      <td rowspan="1" colspan="1"><p>38 - 43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conversão de entidade no exterior</p></td>      <td rowspan="1" colspan="1"><p>44 - 47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Baixa total ou parcial de entidade no exterior</p></td>      <td rowspan="1" colspan="1"><p>48 - 49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EFEITOS FISCAIS DE TODAS AS VARIAÇÕES CAMBIAIS</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>51 - 57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISPOSIÇÕES TRANSITÓRIAS</p></td>      <td rowspan="1" colspan="1"><p>58 - 60C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REVOGAÇÃO DE OUTRO PRONUNCIAMENTO</p></td>      <td rowspan="1" colspan="1"><p>61 - 62</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 - 2 |
+| ALCANCE | 3 - 7 |
+| DEFINIÇÕES | 8 - 16 |
+| Detalhamento das definições | 9 - 16 |
+| Moeda funcional | 9 - 14 |
+| Investimento líquido em entidade no exterior | 15 - 15A |
+| Item monetário | 16 |
+| RESUMO DA ABORDAGEM REQUERIDA POR ESTE PRONUNCIAMENTO | 17 - 19 |
+| APRESENTAÇÃO DE TRANSAÇÃO EM MOEDA ESTRANGEIRA NA MOEDA FUNCIONAL | 20 - 37 |
+| Reconhecimento inicial | 20 - 22 |
+| Apresentação ao término de períodos de reporte subsequentes | 23 - 26 |
+| Reconhecimento de variação cambial | 27 - 34 |
+| Alteração na moeda funcional | 35 - 37 |
+| USO DE MOEDA DE APRESENTAÇÃO DIFERENTE DA MOEDA FUNCIONAL | 38 - 49 |
+| Conversão para a moeda de apresentação | 38 - 43 |
+| Conversão de entidade no exterior | 44 - 47 |
+| Baixa total ou parcial de entidade no exterior | 48 - 49 |
+| EFEITOS FISCAIS DE TODAS AS VARIAÇÕES CAMBIAIS | 50 |
+| DIVULGAÇÃO | 51 - 57 |
+| DISPOSIÇÕES TRANSITÓRIAS | 58 - 60C |
+| REVOGAÇÃO DE OUTRO PRONUNCIAMENTO | 61 - 62 |
 
 Objetivo
 

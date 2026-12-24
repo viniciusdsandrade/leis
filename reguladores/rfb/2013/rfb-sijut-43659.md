@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43659/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43659/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43659"
-sha256_texto: "ac7585151b6702b9daeffa7bad53424463446c8c6ca23b4fd1b4da6f2dd558d5"
+sha256_texto: "39b114bdd84b76a1220f38ce2e01cfd5c3675f99604569e795467a57b92ead07"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 122, de 8 de julho de 2013
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 18.480 (dezoito mil, quatrocentos e oitenta) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9822-13, Tipo vinho, cor amarelo, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL    </p>    </td>    <td>    <p>QUANTIDADE    CAIXAS </p>    </td>    <td>    <p>QUANTIDADE    UNIDADES </p>    </td>    <td>    <p>CARACTERÍSTICA </p>    <p>DO PRODUTO </p>    </td>   </tr>   <tr>    <td>    <p>HORNERO </p>    </td>    <td>    <p>1.480 </p>    </td>    <td>    <p>8.880 </p>    </td>    <td>    <p>Vinho tinto meio seco, uruguaio, composto de uva    Cabernet Sauvignon, safra 2012, com graduação alcoólica de 12º GL, em caixas    com 6 garrafas de 750 ml cada. </p>    </td>   </tr>   <tr>    <td>    <p>HORNERO </p>    </td>    <td>    <p>900 </p>    </td>    <td>    <p>5.400 </p>    </td>    <td>    <p>Vinho tinto meio seco, uruguaio, composto de uva    Merlot, safra 2012, com graduação alcoólica de 12º GL, em caixas com 6    garrafas de 750 ml cada. </p>    </td>   </tr>   <tr>    <td>    <p>HORNERO </p>    </td>    <td>    <p>400 </p>    </td>    <td>    <p>2.400 </p>    </td>    <td>    <p>Vinho tinto meio seco, uruguaio, composto de uva    Tannat, Reserva Privada, safra 2012, com graduação alcoólica de 12º GL, em    caixas com 6 garrafas de 750 ml cada. </p>    </td>   </tr>   <tr>    <td>    <p>HORNERO </p>    </td>    <td>    <p>300 </p>    </td>    <td>    <p>1.800 </p>    </td>    <td>    <p>Vinho branco meio seco, uruguaio, composto de uva    Chardonnay, safra 2011, com graduação alcoólica de 12º GL, em caixas com 6    garrafas de 750 ml cada. </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | QUANTIDADE CAIXAS | QUANTIDADE UNIDADES | CARACTERÍSTICA<br>DO PRODUTO |
+| --- | --- | --- | --- |
+| HORNERO | 1.480 | 8.880 | Vinho tinto meio seco, uruguaio, composto de uva Cabernet Sauvignon, safra 2012, com graduação alcoólica de 12º GL, em caixas com 6 garrafas de 750 ml cada. |
+| HORNERO | 900 | 5.400 | Vinho tinto meio seco, uruguaio, composto de uva Merlot, safra 2012, com graduação alcoólica de 12º GL, em caixas com 6 garrafas de 750 ml cada. |
+| HORNERO | 400 | 2.400 | Vinho tinto meio seco, uruguaio, composto de uva Tannat, Reserva Privada, safra 2012, com graduação alcoólica de 12º GL, em caixas com 6 garrafas de 750 ml cada. |
+| HORNERO | 300 | 1.800 | Vinho branco meio seco, uruguaio, composto de uva Chardonnay, safra 2011, com graduação alcoólica de 12º GL, em caixas com 6 garrafas de 750 ml cada. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

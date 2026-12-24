@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57160/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57160/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57160"
-sha256_texto: "61791d698d3eef9e801c8fa5497c7313f30ab876532f5364d8c0b1c9b6ec06c5"
+sha256_texto: "a5a19770373f9a4ba3722a6c52465dc70009ec9b43e183c5ce0879d1074a44e9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 125, de 7 de outubro de 2014
@@ -25,7 +25,17 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANÁLISE TRIBUTÁRIA (SEORT) DA DELEGACIA 
 
 Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações, nos exatos termos da Portaria nº SPDEMME nº 104, de 14 de setembro de 2012, da Secretaria de Planejamento e Desenvolvimento Energético do Ministério das Minas e Energia, publicada no D.O.U de 17 de setembro de 2012.
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			EMPO EMPRESA CURITIBANA DE SANEAMENTO E CONSTRUÇÃO  			CIVIL LTDA.   			</p>  		</td>  	</tr>  	<tr>  		<td>  			CNPJ:      			76.024.876/0001-30  		</td>  	</tr>  	<tr>  		<td>  			CEI:         			51.222.14161/75   			  		</td>  	</tr>  	<tr>  		<td>  			<p>PROJETO:  			Projetos de TRANSMISSÃO DE ENERGIA ELÉTRICA  			relativos à construção dos empreendimentos  			objeto do Contrato GTE-SE 040/2013 e descritos na Portaria nº  			SPDEMME nº 104, de 14 de setembro de 2012, de titularidade da  			empresa Guaraciaba Transmissora de Energia (TP Sul) S.A., CNPJ  			15.286.437/0001-00, habilitada ao REIDI pelo Ato Declaratório  			Executivo da Delegacia da Receita Federal do Brasil no Rio de  			Janeiro, nº 69, de 15 de julho de 2013,publicado no DOU de 26  			de julho de 2013.   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: término previsto para  			janeiro/2015, conforme ADE Executivo nº 69, de 15 de julho de  			2013, da Delegacia da Receita Federal do Brasil no Rio de Janeiro  			I, ato este de habilitação da obra ao REIDI.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA: Transmissão de Energia Elétrica.</p>  		</td>  	</tr>  </table>
+EMPRESA: EMPO EMPRESA CURITIBANA DE SANEAMENTO E CONSTRUÇÃO CIVIL LTDA.
+
+CNPJ: 76.024.876/0001-30
+
+CEI: 51.222.14161/75
+
+PROJETO: Projetos de TRANSMISSÃO DE ENERGIA ELÉTRICA relativos à construção dos empreendimentos objeto do Contrato GTE-SE 040/2013 e descritos na Portaria nº SPDEMME nº 104, de 14 de setembro de 2012, de titularidade da empresa Guaraciaba Transmissora de Energia (TP Sul) S.A., CNPJ 15.286.437/0001-00, habilitada ao REIDI pelo Ato Declaratório Executivo da Delegacia da Receita Federal do Brasil no Rio de Janeiro, nº 69, de 15 de julho de 2013,publicado no DOU de 26 de julho de 2013.
+
+PRAZO ESTIMADO DE EXECUÇÃO: término previsto para janeiro/2015, conforme ADE Executivo nº 69, de 15 de julho de 2013, da Delegacia da Receita Federal do Brasil no Rio de Janeiro I, ato este de habilitação da obra ao REIDI.
+
+SETOR DE INFRAESTRUTURA: Transmissão de Energia Elétrica.
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

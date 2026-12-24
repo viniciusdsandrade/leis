@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73908/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73908/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73908"
-sha256_texto: "66a946acbe814f9670feb4b33a76937402b4064054188f1d21da6930f3bc5c3a"
+sha256_texto: "be614a4088fa8bdec4d9f20d5b54b05c5696c3e006d63d230595529629e07939"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/POA nº 6, de 12 de maio de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguint
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>993.240.750-04</p>  		</td>  		<td>  			<p>LUIS  			FERNANDO ALVES VARGAS</p>  		</td>  		<td>  			<p>10521.720103/2016-30</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 993.240.750-04 | LUIS FERNANDO ALVES VARGAS | 10521.720103/2016-30 |
 
 Art. 2~~º~~ O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior- sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB n~~º~~ 1.273, de 06 de junho de 2012 e ADE COANA n~~º~~ 27, de 17 de setembro de 2013.
 

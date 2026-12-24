@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54403/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54403/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54403"
-sha256_texto: "aaac3114ce0d3a733b587501658d430ead598bb27ce6fa87dc2b8cbaea92ba64"
+sha256_texto: "cf587ecc36bef03ae75b154866dc20131b01ac0e38eb7030955a81b607f07f25"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CBA nº 127, de 22 de julho de 2014
@@ -25,7 +25,9 @@ A Delegada da Receita Federal em Cuiabá-MT, no uso da atribuição que lhe conf
 
 **Art. 1º** Incluído no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEANDRO  			MASCARENHAS FERNANDES   			</p>  		</td>  		<td>  			<p>012.044.941-26  			  			</p>  		</td>  		<td>  			<p>10183.720817/2014-64  			  			</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| LEANDRO MASCARENHAS FERNANDES | 012.044.941-26 | 10183.720817/2014-64 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

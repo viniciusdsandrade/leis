@@ -33,7 +33,11 @@ Considerando a necessidade em dar celeridade aos processos internos no âmbito d
 
 **Art. 1º** Delegar as competências na qualidade de Ordenador de Despesas Secundário no âmbito do Coren-SC, observada a legislação aplicável e as normas em vigor, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Responsável</p></td>      <td rowspan="1" colspan="1"><p>Limites de atuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assinar nota de empenho, reforço e anulação.</p></td>      <td rowspan="1" colspan="1"><p>Primeira-Secretária.</p></td>      <td rowspan="1" colspan="1"><p>Em conjunto com o Contador, além da Primeira Tesoureira.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autorizar pagamento de diárias e passagens.</p></td>      <td rowspan="1" colspan="1"><p>Primeira-Secretária.</p></td>      <td rowspan="1" colspan="1"><p>Em conjunto com Primeira Tesoureira.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autorizar pagamento de auxílios e jetons.</p></td>      <td rowspan="1" colspan="1"><p>Primeira-Secretária.</p></td>      <td rowspan="1" colspan="1"><p>Em conjunto com Primeira Tesoureira.</p></td>     </tr>    </tbody>   </table>
+| Função | Responsável | Limites de atuação |
+| --- | --- | --- |
+| Assinar nota de empenho, reforço e anulação. | Primeira-Secretária. | Em conjunto com o Contador, além da Primeira Tesoureira. |
+| Autorizar pagamento de diárias e passagens. | Primeira-Secretária. | Em conjunto com Primeira Tesoureira. |
+| Autorizar pagamento de auxílios e jetons. | Primeira-Secretária. | Em conjunto com Primeira Tesoureira. |
 
 **Art. 2º.** Fica vedada a subdelegação das competências conferidas por meio desta Portaria.
 

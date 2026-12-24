@@ -49,4 +49,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>PROPONENTE</p></td><td><p>Nº EMAD 1</p></td><td><p>Nº EMAD 2</p></td><td><p>Nº EMAP</p></td><td><p>VALOR ANUAL EMAD 1</p></td><td><p>VALOR ANUAL EMAD 2</p></td><td><p>VALOR ANUAL EMAP</p></td><td><p>VALOR ANUAL TOTAL</p></td><td><p>N SAIPS EMAD</p></td><td><p>N SAIPS EMAP</p></td></tr><tr><td><p>SE</p></td><td><p>Nossa Senhora do Socorro</p></td><td><p>280480</p></td><td><p>Municipal</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>R$ 1.200.000,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 1.272.000,00</p></td><td><p>14082</p></td><td><p>14118</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | PROPONENTE | Nº EMAD 1 | Nº EMAD 2 | Nº EMAP | VALOR ANUAL EMAD 1 | VALOR ANUAL EMAD 2 | VALOR ANUAL EMAP | VALOR ANUAL TOTAL | N SAIPS EMAD | N SAIPS EMAP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SE | Nossa Senhora do Socorro | 280480 | Municipal | 2 | 0 | 1 | R$ 1.200.000,00 | R$ 0,00 | R$ 72.000,00 | R$ 1.272.000,00 | 14082 | 14118 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41053/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41053/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41053"
-sha256_texto: "ab0b4c306630b52bb7d7febdbf26323a6bee6bc183a0e2dedf107462d803991e"
+sha256_texto: "3812fabf51cb2c07c4c42ea4b84fc65eb938d57a1855fcc26bda622ee3eb3be2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 20, de 11 de abril de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA – ESTADO DE SANTA CATARINA
 
 **Artigo 1º** Com fundamento no art. 810 do Decreto n°6.759, de 2.009, fica inscrita no Registro de Ajudante de Despachantes Aduaneiros a seguinte pessoa física:
 
-<table>   <tr>    <td>    <p>CPF</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>066.075.689-71</p>    </td>    <td>    <p>JUCLEIDE    FATIMA DOS SANTOS FIUZA</p>    </td>    <td>    <p>10926.720262/2013-39</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 066.075.689-71 | JUCLEIDE FATIMA DOS SANTOS FIUZA | 10926.720262/2013-39 |
 
 OTTO MARESCH
 

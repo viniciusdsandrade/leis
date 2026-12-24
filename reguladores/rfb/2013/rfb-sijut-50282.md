@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50282/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50282/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50282"
-sha256_texto: "f4944139707308a3fc0ac1bfcb1e846f54e6c7aa0d41e220ecdc02c9c2c6e76c"
+sha256_texto: "a0eeec035200485eb1ff35b7aab652ff20dc36d6dc3c5c531112640ca8d52f60"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 8, de 17 de fevereiro de 2013
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NITERÓI, no uso da competência que 
 
 **Art. 1°** Incluir no Registro de Ajudantes de Despachante Aduaneiro, as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>WELLINGTON DELATORRE BORGES </p>    </td>    <td>    <p>022.493.257-82 </p>    </td>    <td>    <p>10074.723533/2013-86 </p>    </td>   </tr>   <tr>    <td>    <p>JORGE LUIS PACHECO AUGUSTO    JÚNIOR </p>    </td>    <td>    <p>110.454.157-23 </p>    </td>    <td>    <p>10730.729148/2013-61 </p>    </td>   </tr>   <tr>    <td>    <p>CLAUDIO DA SILVA </p>    </td>    <td>    <p>133.244.197-19 </p>    </td>    <td>    <p>10730.729182/2013-36 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| WELLINGTON DELATORRE BORGES | 022.493.257-82 | 10074.723533/2013-86 |
+| JORGE LUIS PACHECO AUGUSTO JÚNIOR | 110.454.157-23 | 10730.729148/2013-61 |
+| CLAUDIO DA SILVA | 133.244.197-19 | 10730.729182/2013-36 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

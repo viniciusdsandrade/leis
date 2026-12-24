@@ -33,4 +33,36 @@ PAULO GUSTAVO GONET BRANCO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>SITUAÇÃO ANTERIOR</p></td><td><p>SITUAÇÃO ATUAL</p></td></tr><tr><td><p>Nº de Cargos/ Funções</p></td><td><p>Denominação</p></td><td><p>Código</p></td><td><p>Nº de Cargos/ Funções</p></td><td><p>Denominação</p></td><td><p>Código</p></td></tr><tr><td><p></p></td><td><p>ESCOLA SUPERIOR DO MINISTÉRIO PÚBLICO DA UNIÃO</p></td><td><p></p></td><td><p></p></td><td><p>ESCOLA SUPERIOR DO MINISTÉRIO PÚBLICO DA UNIÃO</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>DIRETORIA-GERAL</p></td><td><p></p></td><td><p></p></td><td><p>DIRETORIA-GERAL</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>GABINETE</p></td><td><p></p></td><td><p></p></td><td><p>GABINETE</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>...</p></td><td><p></p></td><td><p></p></td><td><p>...</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>ASSESSORIA TÉCNICA</p></td><td><p></p></td><td><p></p></td><td><p>ASSESSORIA TÉCNICA</p></td><td><p></p></td></tr><tr><td><p>2</p></td><td><p>Assessor Nível II</p></td><td><p>CC-2</p></td><td><p>4</p></td><td><p>Assessor Nível II</p></td><td><p>CC-2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>ASSESSORIA ESPECIAL</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>1</p></td><td><p>Assessor-Chefe Nível IV</p></td><td><p>CC-4</p></td></tr><tr><td><p></p></td><td><p>..</p></td><td><p></p></td><td><p></p></td><td><p>...</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>SECRETARIA DE INFRAESTRUTURA E LOGÍSTICA ACADÊMICA</p></td><td><p></p></td><td><p></p></td><td><p>SECRETARIA DE INFRAESTRUTURA E LOGÍSTICA EDUCACIONAL</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>...</p></td><td><p></p></td><td><p></p></td><td><p>...</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>DIVISÃO DE APOIO AOS POLOS DA ESMPU</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>CC-2</p></td></tr><tr><td><p></p></td><td><p>...</p></td><td><p></p></td><td><p></p></td><td><p>...</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>SECRETARIA DE ADMINISTRAÇÃO</p></td><td><p></p></td><td><p></p></td><td><p>SECRETARIA DE ADMINISTRAÇÃO</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>...</p></td><td><p></p></td><td><p></p></td><td><p>...</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>NÚCLEO DE CADASTRO E LOTAÇÃO DE PESSOAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1</p></td><td><p>Chefe</p></td><td><p>FC-3</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>SEÇÃO DE GERÊNCIA LOCAL DO PLAN-ASSISTE</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1</p></td><td><p>Chefe</p></td><td><p>FC-2</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>NÚCLEO DE ACOMPANHAMENTO FUNCIONAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1</p></td><td><p>Chefe</p></td><td><p>FC-3</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>DIVISÃO DE GESTÃO DE PESSOAS</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>CC-2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>NÚCLEO DE CADASTRO E LOTAÇÃO DE PESSOAL</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FC-3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>SEÇÃO DE GERÊNCIA LOCAL DO PLAN-ASSISTE</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FC-2</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>NÚCLEO DE ACOMPANHAMENTO FUNCIONAL</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FC-3</p></td></tr></table>
+| SITUAÇÃO ANTERIOR | SITUAÇÃO ATUAL |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Nº de Cargos/ Funções | Denominação | Código | Nº de Cargos/ Funções | Denominação | Código |
+|  | ESCOLA SUPERIOR DO MINISTÉRIO PÚBLICO DA UNIÃO |  |  | ESCOLA SUPERIOR DO MINISTÉRIO PÚBLICO DA UNIÃO |  |
+|  | DIRETORIA-GERAL |  |  | DIRETORIA-GERAL |  |
+|  | GABINETE |  |  | GABINETE |  |
+|  | ... |  |  | ... |  |
+|  | ASSESSORIA TÉCNICA |  |  | ASSESSORIA TÉCNICA |  |
+| 2 | Assessor Nível II | CC-2 | 4 | Assessor Nível II | CC-2 |
+|  |  |  |  | ASSESSORIA ESPECIAL |  |
+|  |  |  | 1 | Assessor-Chefe Nível IV | CC-4 |
+|  | .. |  |  | ... |  |
+|  | SECRETARIA DE INFRAESTRUTURA E LOGÍSTICA ACADÊMICA |  |  | SECRETARIA DE INFRAESTRUTURA E LOGÍSTICA EDUCACIONAL |  |
+|  | ... |  |  | ... |  |
+|  |  |  |  | DIVISÃO DE APOIO AOS POLOS DA ESMPU |  |
+|  |  |  | 1 | Chefe | CC-2 |
+|  | ... |  |  | ... |  |
+|  | SECRETARIA DE ADMINISTRAÇÃO |  |  | SECRETARIA DE ADMINISTRAÇÃO |  |
+|  | ... |  |  | ... |  |
+|  | NÚCLEO DE CADASTRO E LOTAÇÃO DE PESSOAL |  |  |  |  |
+| 1 | Chefe | FC-3 |  |  |  |
+|  | SEÇÃO DE GERÊNCIA LOCAL DO PLAN-ASSISTE |  |  |  |  |
+| 1 | Chefe | FC-2 |  |  |  |
+|  | NÚCLEO DE ACOMPANHAMENTO FUNCIONAL |  |  |  |  |
+| 1 | Chefe | FC-3 |  |  |  |
+|  |  |  |  | DIVISÃO DE GESTÃO DE PESSOAS |  |
+|  |  |  | 1 | Chefe | CC-2 |
+|  |  |  |  | NÚCLEO DE CADASTRO E LOTAÇÃO DE PESSOAL |  |
+|  |  |  | 1 | Chefe | FC-3 |
+|  |  |  |  | SEÇÃO DE GERÊNCIA LOCAL DO PLAN-ASSISTE |  |
+|  |  |  | 1 | Chefe | FC-2 |
+|  |  |  |  | NÚCLEO DE ACOMPANHAMENTO FUNCIONAL |  |
+|  |  |  | 1 | Chefe | FC-3 |

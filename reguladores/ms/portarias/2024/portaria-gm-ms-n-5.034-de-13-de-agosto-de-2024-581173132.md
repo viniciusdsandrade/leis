@@ -51,4 +51,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>IMPACTO ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>240800</p></td>      <td rowspan="1" colspan="1"><p>MOSSORÓ</p></td>      <td rowspan="1" colspan="1"><p>SAMU 192 USA 01</p></td>      <td rowspan="1" colspan="1"><p>9086625</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>199401</p></td>      <td rowspan="1" colspan="1"><p>27.11 - ADMINISTRAÇÃO PRÉ-HOSPITALAR TENECTEPLASE - SAMU 192</p></td>      <td rowspan="1" colspan="1"><p>102.081,90</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | IMPACTO ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | 240800 | MOSSORÓ | SAMU 192 USA 01 | 9086625 | MUNICIPAL | 199401 | 27.11 - ADMINISTRAÇÃO PRÉ-HOSPITALAR TENECTEPLASE - SAMU 192 | 102.081,90 |

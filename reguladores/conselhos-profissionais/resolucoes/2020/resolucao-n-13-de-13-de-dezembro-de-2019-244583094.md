@@ -39,7 +39,14 @@ b) Documentação comprobatória da realização da viagem e do desempenho das a
 
 **Art. 2º.** Alterar, conforme autorização do § 3º do Art. 8º da Resolução nº 12/2019 do CREFITO-14, o Anexo I daquela resolução, em específico a tabela de valores máximos de referência para o pagamento de diárias, passando o valor das diárias a ser os seguintes:
 
-<table><tr></tr><tr><td></td><td><p>Presidentes</p><p>Diretores</p><p>Conselheiros</p><p>(em R$)</p></td><td><p>Funções de</p><p>Nível Superior</p><p>(em R$)</p></td><td><p>Funções de</p><p>Nível Médio</p><p>(em R$)</p></td><td><p>Funções de</p><p>Nível Fundamental</p><p>(em R$)</p></td></tr><tr><td><p>COM PERNOITE</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ESTADO SEDE DO CONSELHO</p><p>(outro município)</p></td><td><p>400,00</p></td><td><p>344,00</p></td><td><p>280,00</p></td><td><p>183,29</p></td></tr><tr><td><p>OUTRAS UNIDADES FEDERATIVAS</p><p>(outro estado)</p></td><td><p>580,00</p></td><td><p>430,00</p></td><td><p>370,00</p></td><td><p>238,17</p></td></tr><tr><td><p>SEM PERNOITE</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ESTADO SEDE DO CONSELHO</p><p>(outro município)</p></td><td><p>200,00</p></td><td><p>172,00</p></td><td><p>140,00</p></td><td><p>91,65</p></td></tr><tr><td><p>OUTRAS UNIDADES FEDERATIVAS</p><p>(outro estado)</p></td><td><p>290,00</p></td><td><p>177,50</p></td><td><p>185,00</p></td><td><p>119,09</p></td></tr></table>
+|  | Presidentes<br>Diretores<br>Conselheiros<br>(em R$) | Funções de<br>Nível Superior<br>(em R$) | Funções de<br>Nível Médio<br>(em R$) | Funções de<br>Nível Fundamental<br>(em R$) |
+| --- | --- | --- | --- | --- |
+| COM PERNOITE |  |  |  |  |
+| ESTADO SEDE DO CONSELHO<br>(outro município) | 400,00 | 344,00 | 280,00 | 183,29 |
+| OUTRAS UNIDADES FEDERATIVAS<br>(outro estado) | 580,00 | 430,00 | 370,00 | 238,17 |
+| SEM PERNOITE |  |  |  |  |
+| ESTADO SEDE DO CONSELHO<br>(outro município) | 200,00 | 172,00 | 140,00 | 91,65 |
+| OUTRAS UNIDADES FEDERATIVAS<br>(outro estado) | 290,00 | 177,50 | 185,00 | 119,09 |
 
 **Art. 3º.** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73566/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73566/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73566"
-sha256_texto: "03592ef02f3cef3fb88076b2ad9302680397cc5f796050604cc1e64327e04d0d"
+sha256_texto: "8ccdadfde4cc42bd7ac8ce8fe7ba494251fdf45f819b27e4f39baf641bd58992"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 183, de 19 de abril de 2016
@@ -33,7 +33,12 @@ ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EVGENIYA  			RUBTSOVA</p>  		</td>  		<td>  			<p>063.195.927-02</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HYONG  			JIN KIM</p>  		</td>  		<td>  			<p>063.196.007-48</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SEBASTIAN  			FRIEDRICH WILHEM GRACERT</p>  		</td>  		<td>  			<p>063.255.007-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VICTOR  			RICARDO CAMPOS LIMARDO</p>  		</td>  		<td>  			<p>063.452.267-18</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| EVGENIYA RUBTSOVA | 063.195.927-02 |
+| HYONG JIN KIM | 063.196.007-48 |
+| SEBASTIAN FRIEDRICH WILHEM GRACERT | 063.255.007-41 |
+| VICTOR RICARDO CAMPOS LIMARDO | 063.452.267-18 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, indicada acima e 31 de dezembro de 2017.
 

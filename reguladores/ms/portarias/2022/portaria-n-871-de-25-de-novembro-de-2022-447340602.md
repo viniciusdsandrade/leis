@@ -39,7 +39,9 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 02 MG 52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: José David Alvarado Escudero, cirurgião geral, CRM 30078136 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 02 MG 52
+
+IX - membro: José David Alvarado Escudero, cirurgião geral, CRM 30078136 - MG.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada no art. 10 da Portaria SAES/MS nº 735, de 12 de julho de 2021, publicada no Diário Oficial da União nº 133, de 16 de julho de 2021, seção 1, página 66 a 67, os membros a seguir:
 
@@ -47,7 +49,11 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 19 MG 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Luiz Filipe Diniz Pinto, ortopedista e traumatologista, CRM 45794 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Raphael Candido Brandão, ortopedista e traumatologista, CRM 50296 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 19 MG 16
+
+V - membro: Luiz Filipe Diniz Pinto, ortopedista e traumatologista, CRM 45794 - MG;
+
+VI - membro: Raphael Candido Brandão, ortopedista e traumatologista, CRM 50296 - MG.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada no art. 15 da Portaria SAS/MS nº 78, de 22 de janeiro de 2019, publicada no Diário Oficial da União nº 18, de 25 de janeiro de 2019, seção 1, página 32 a 34, os membros a seguir:
 
@@ -55,7 +61,13 @@ RIM: 24.08
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 12 PA 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Ana Paula de Sousa Monteiro, nefrologista, CRM 8577 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Sidney Antônio Cruz, urologista, CRM 4792 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Viviane de Paiva Rego, nefrologista, CRM 9117 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 12 PA 05
+
+XII - membro: Ana Paula de Sousa Monteiro, nefrologista, CRM 8577 - PA;
+
+XIII - membro: Sidney Antônio Cruz, urologista, CRM 4792 - PA;
+
+XIV - membro: Viviane de Paiva Rego, nefrologista, CRM 9117 - PA.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada no art. 6º da Portaria SAES/MS nº 1.225, de 21 de outubro 2019, publicada no Diário Oficial da União nº 215, de 6 de novembro de 2019, seção 1, página 197 a 198, o membro a seguir:
 
@@ -63,7 +75,9 @@ PULMÃO: 24.10
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 17 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Daniel Bruno Takizawa, clínica médica e pneumologista, CRM 32334 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 17 PR 05
+
+XIV - membro: Daniel Bruno Takizawa, clínica médica e pneumologista, CRM 32334 - PR.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada no art. 11 da Portaria SAES/MS nº 90, de 18 de março de 2022, publicada no Diário Oficial da União nº 57, de 24 de março de 2022, seção 1, página 150 a 152, o membro a seguir:
 
@@ -71,7 +85,9 @@ RIM: 24.08
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 00 SC 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Marina Oliboni Moschetta, clínica médica e nefrologista, CRM 32408 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 00 SC 02
+
+X - membro: Marina Oliboni Moschetta, clínica médica e nefrologista, CRM 32408 - SC.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada no art. 10 da Portaria SAES/MS nº 220, de 7 de julho de 2022, publicada no Diário Oficial da União nº 133, de 15 de julho de 2022, seção 1, página 110 a 114, o membro a seguir:
 
@@ -79,7 +95,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 99 SP 37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Regina Sayuri Yamashiro Shiotuki, oftalmologista, CRM 182036 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 99 SP 37
+
+XI - membro: Regina Sayuri Yamashiro Shiotuki, oftalmologista, CRM 182036 - SP.
 
 **Art. 7º** Ficam incluídos na equipe de transplante habilitada no art. 5º da Portaria SAES/MS nº 6, de 4 de janeiro de 2022, publicada no Diário Oficial da União nº 4, de 6 de janeiro de 2022, seção 1, página 53, os membros a seguir:
 
@@ -87,7 +105,11 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 15 SP 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Heloisa Moraes do Nascimento Salomão, oftalmologista, CRM 132047 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Alexandre Xavier da Costa, oftalmologista, CRM 148674 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 15 SP 40
+
+V - membro: Heloisa Moraes do Nascimento Salomão, oftalmologista, CRM 132047 - SP;
+
+VI - membro: Alexandre Xavier da Costa, oftalmologista, CRM 148674 - SP.
 
 **Art. 8º** Esta Portaria entra em vigor na data de sua publicação.
 

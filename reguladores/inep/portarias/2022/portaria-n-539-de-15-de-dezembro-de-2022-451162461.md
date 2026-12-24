@@ -31,8 +31,22 @@ LEONARDO MONTEIRO DE SOUZA TOSTES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.931.709-**</p></td>      <td rowspan="1" colspan="1"><p>Juarez Perfeito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.889.031-**</p></td>      <td rowspan="1" colspan="1"><p>Fernando Faleiros de Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.508.056-**</p></td>      <td rowspan="1" colspan="1"><p>Jefte Moraes Souza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.926.228-**</p></td>      <td rowspan="1" colspan="1"><p>Raquel Ferreira Ferraz do Lago Doria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.797.818-**</p></td>      <td rowspan="1" colspan="1"><p>Daltro Santana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.791.753-**</p></td>      <td rowspan="1" colspan="1"><p>Ivan Abreu Figueiredo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.002.504-**</p></td>      <td rowspan="1" colspan="1"><p>Jairo simião dornelas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.379.380-**</p></td>      <td rowspan="1" colspan="1"><p>Agnes Ludwig Neutzling</p></td>     </tr>    </tbody>   </table>
+| CPF | NOME |
+| --- | --- |
+| \*\*\*.931.709-\*\* | Juarez Perfeito |
+| \*\*\*.889.031-\*\* | Fernando Faleiros de Oliveira |
+| \*\*\*.508.056-\*\* | Jefte Moraes Souza |
+| \*\*\*.926.228-\*\* | Raquel Ferreira Ferraz do Lago Doria |
+| \*\*\*.797.818-\*\* | Daltro Santana |
+| \*\*\*.791.753-\*\* | Ivan Abreu Figueiredo |
+| \*\*\*.002.504-\*\* | Jairo simião dornelas |
+| \*\*\*.379.380-\*\* | Agnes Ludwig Neutzling |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.416.298-**</p></td>      <td rowspan="1" colspan="1"><p>Clausia Mara Antoneli</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.865.368-**</p></td>      <td rowspan="1" colspan="1"><p>Marcio Roberto Gonçalves de Vazzi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.795.677-**</p></td>      <td rowspan="1" colspan="1"><p>Deneval Siqueira de Azevedo Filho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.534.420-**</p></td>      <td rowspan="1" colspan="1"><p>Marlene Bieger</p></td>     </tr>    </tbody>   </table>
+| CPF | NOME |
+| --- | --- |
+| \*\*\*.416.298-\*\* | Clausia Mara Antoneli |
+| \*\*\*.865.368-\*\* | Marcio Roberto Gonçalves de Vazzi |
+| \*\*\*.795.677-\*\* | Deneval Siqueira de Azevedo Filho |
+| \*\*\*.534.420-\*\* | Marlene Bieger |

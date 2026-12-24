@@ -27,4 +27,6 @@ LEANDRO RODRIGUES PEREIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p> </p><p>Razão Social - CNPJ</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente do Pedido de Desistência</p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente da Petição</p><p></p></td>      <td rowspan="1" colspan="1"><p>Assunto</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Penumbra Latin America Distribuidora de Equipamentos e Produtos Médicos Ltda - 21.873.761/0001-28</p><p></p></td>      <td rowspan="1" colspan="1"><p>25351.324824/2020-75</p><p></p></td>      <td rowspan="1" colspan="1"><p>0271841/21-3</p><p></p></td>      <td rowspan="1" colspan="1"><p>3759140/20-1</p><p></p></td>      <td rowspan="1" colspan="1"><p>80088 - MATERIAL - Registro de Conjunto de Materiais de Uso Médico</p><p></p></td>     </tr>    </tbody>   </table>
+| Razão Social - CNPJ | Nº do Processo | Expediente do Pedido de Desistência | Expediente da Petição | Assunto |
+| --- | --- | --- | --- | --- |
+| Penumbra Latin America Distribuidora de Equipamentos e Produtos Médicos Ltda - 21.873.761/0001-28 | 25351.324824/2020-75 | 0271841/21-3 | 3759140/20-1 | 80088 - MATERIAL - Registro de Conjunto de Materiais de Uso Médico |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51068/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51068/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51068"
-sha256_texto: "33e95f33261b27e882e11b6dc53276c9d5a2593521b83943f8d875ecbfee0431"
+sha256_texto: "d5c28a96cdbabbf8a06d7ac14691d7f4feb49d726e029afdbb9d7ae2195c0d66"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 78, de 18 de março de 2014
@@ -25,6 +25,8 @@ DANIEL DE SOUZA TRIGUEIRO, Chefe Substituto da Seção de Programação, Avalia�
 
 1\. Autorizar o fornecimento de 59.040(cinquenta e nove mil e quarenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, à empresa BACARDI-MARTINI DO BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ n.º 59.104.737/0009-54, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob o n.º 04101/045, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>WILLIAM LAWSON'S</p>    </td>    <td>    <p>Caixas de 12 garrafas de 1.000 ml, 40GL, idade até 4 anos</p>    </td>    <td>    <p>59040</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| WILLIAM LAWSON'S | Caixas de 12 garrafas de 1.000 ml, 40GL, idade até 4 anos | 59040 |
 
 DANIEL DE SOUZA TRIGUEIRO

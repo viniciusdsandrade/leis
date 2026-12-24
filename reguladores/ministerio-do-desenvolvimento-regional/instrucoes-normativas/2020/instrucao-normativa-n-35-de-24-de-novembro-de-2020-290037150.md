@@ -43,7 +43,17 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 EXERCÍCIO 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMAS/DESCONTOS</p></td>      <td rowspan="1" colspan="1"><p>Metas físicas</p></td>      <td rowspan="1" colspan="1"><p>Empregos gerados</p></td>      <td rowspan="1" colspan="1"><p>Valores em (R$ 1.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(1) (2)</p></td>      <td rowspan="1" colspan="1"><p>(2)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1) Pró-Moradia</p></td>      <td rowspan="1" colspan="1"><p>21.413</p></td>      <td rowspan="1" colspan="1"><p>23.100</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2) Carta de Crédito Individual</p></td>      <td rowspan="1" colspan="1"><p>204.293</p></td>      <td rowspan="1" colspan="1"><p>496.034</p></td>      <td rowspan="1" colspan="1"><p>21.473.341</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3) Carta de Crédito Associativo</p></td>      <td rowspan="1" colspan="1"><p>6.804</p></td>      <td rowspan="1" colspan="1"><p>11.550</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4) Apoio à Produção de Habitações</p></td>      <td rowspan="1" colspan="1"><p>344.366</p></td>      <td rowspan="1" colspan="1"><p>884.477</p></td>      <td rowspan="1" colspan="1"><p>38.289.027</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5) Pró-Cotista</p></td>      <td rowspan="1" colspan="1"><p>1.591</p></td>      <td rowspan="1" colspan="1"><p>6.930</p></td>      <td rowspan="1" colspan="1"><p>300.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6) Demais operações habitacionais com pessoas físicas e jurídicas</p></td>      <td rowspan="1" colspan="1"><p>3.402</p></td>      <td rowspan="1" colspan="1"><p>11.550</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7) Descontos nos financiamentos a pessoas físicas</p></td>      <td rowspan="1" colspan="1"><p>-x-</p></td>      <td rowspan="1" colspan="1"><p>-x-</p></td>      <td rowspan="1" colspan="1"><p>9.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>581.869</p></td>      <td rowspan="1" colspan="1"><p>1.433.641</p></td>      <td rowspan="1" colspan="1"><p>71.062.368</p></td>     </tr>    </tbody>   </table>
+| PROGRAMAS/DESCONTOS | Metas físicas | Empregos gerados | Valores em (R$ 1.000) |
+| --- | --- | --- | --- |
+|  | (1) (2) | (2) |  |
+| 1) Pró-Moradia | 21.413 | 23.100 | 1.000.000 |
+| 2) Carta de Crédito Individual | 204.293 | 496.034 | 21.473.341 |
+| 3) Carta de Crédito Associativo | 6.804 | 11.550 | 500.000 |
+| 4) Apoio à Produção de Habitações | 344.366 | 884.477 | 38.289.027 |
+| 5) Pró-Cotista | 1.591 | 6.930 | 300.000 |
+| 6) Demais operações habitacionais com pessoas físicas e jurídicas | 3.402 | 11.550 | 500.000 |
+| 7) Descontos nos financiamentos a pessoas físicas | -x- | -x- | 9.000.000 |
+| TOTAL GERAL | 581.869 | 1.433.641 | 71.062.368 |
 
 ..........................................................................." (NR).
 
@@ -59,7 +69,41 @@ EXERCÍCIO 2020
 
 (Valores em R$ 1.000,00)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF/REGIÕES</p></td>      <td rowspan="1" colspan="1"><p>PRÓ-MORADIA</p></td>      <td rowspan="1" colspan="1"><p>CARTA DE CRÉDITO INDIVIDUAL</p></td>      <td rowspan="1" colspan="1"><p>CARTA DE CRÉDITO ASSOCIATIVO</p></td>      <td rowspan="1" colspan="1"><p>APOIO À PRODUÇÃO DE HABITAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>7.622</p></td>      <td rowspan="1" colspan="1"><p>253.394</p></td>      <td rowspan="1" colspan="1"><p>3.811</p></td>      <td rowspan="1" colspan="1"><p>177.954</p></td>      <td rowspan="1" colspan="1"><p>442.781</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>3.488</p></td>      <td rowspan="1" colspan="1"><p>20.699</p></td>      <td rowspan="1" colspan="1"><p>1.744</p></td>      <td rowspan="1" colspan="1"><p>90.699</p></td>      <td rowspan="1" colspan="1"><p>116.630</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>27.677</p></td>      <td rowspan="1" colspan="1"><p>200.000</p></td>      <td rowspan="1" colspan="1"><p>13.838</p></td>      <td rowspan="1" colspan="1"><p>519.007</p></td>      <td rowspan="1" colspan="1"><p>760.522</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>3.453</p></td>      <td rowspan="1" colspan="1"><p>69.785</p></td>      <td rowspan="1" colspan="1"><p>1.727</p></td>      <td rowspan="1" colspan="1"><p>89.785</p></td>      <td rowspan="1" colspan="1"><p>164.750</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>44.369</p></td>      <td rowspan="1" colspan="1"><p>600.000</p></td>      <td rowspan="1" colspan="1"><p>22.185</p></td>      <td rowspan="1" colspan="1"><p>700.000</p></td>      <td rowspan="1" colspan="1"><p>1.366.554</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>6.571</p></td>      <td rowspan="1" colspan="1"><p>15.853</p></td>      <td rowspan="1" colspan="1"><p>3.286</p></td>      <td rowspan="1" colspan="1"><p>170.853</p></td>      <td rowspan="1" colspan="1"><p>196.563</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>6.198</p></td>      <td rowspan="1" colspan="1"><p>121.155</p></td>      <td rowspan="1" colspan="1"><p>20.009</p></td>      <td rowspan="1" colspan="1"><p>161.155</p></td>      <td rowspan="1" colspan="1"><p>308.517</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE</p></td>      <td rowspan="1" colspan="1"><p>99.378</p></td>      <td rowspan="1" colspan="1"><p>1.280.886</p></td>      <td rowspan="1" colspan="1"><p>66.600</p></td>      <td rowspan="1" colspan="1"><p>1.909.453</p></td>      <td rowspan="1" colspan="1"><p>3.356.317</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>25.147</p></td>      <td rowspan="1" colspan="1"><p>303.831</p></td>      <td rowspan="1" colspan="1"><p>12.574</p></td>      <td rowspan="1" colspan="1"><p>508.831</p></td>      <td rowspan="1" colspan="1"><p>850.383</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>17.176</p></td>      <td rowspan="1" colspan="1"><p>186.564</p></td>      <td rowspan="1" colspan="1"><p>8.588</p></td>      <td rowspan="1" colspan="1"><p>236.564</p></td>      <td rowspan="1" colspan="1"><p>448.892</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>34.396</p></td>      <td rowspan="1" colspan="1"><p>664.302</p></td>      <td rowspan="1" colspan="1"><p>17.198</p></td>      <td rowspan="1" colspan="1"><p>1.074.302</p></td>      <td rowspan="1" colspan="1"><p>1.790.198</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>49.197</p></td>      <td rowspan="1" colspan="1"><p>489.973</p></td>      <td rowspan="1" colspan="1"><p>8.942</p></td>      <td rowspan="1" colspan="1"><p>349.973</p></td>      <td rowspan="1" colspan="1"><p>898.085</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>18.023</p></td>      <td rowspan="1" colspan="1"><p>701.738</p></td>      <td rowspan="1" colspan="1"><p>9.011</p></td>      <td rowspan="1" colspan="1"><p>335.436</p></td>      <td rowspan="1" colspan="1"><p>1.064.208</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>36.104</p></td>      <td rowspan="1" colspan="1"><p>588.694</p></td>      <td rowspan="1" colspan="1"><p>18.052</p></td>      <td rowspan="1" colspan="1"><p>1.033.694</p></td>      <td rowspan="1" colspan="1"><p>1.676.544</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>13.038</p></td>      <td rowspan="1" colspan="1"><p>238.985</p></td>      <td rowspan="1" colspan="1"><p>6.519</p></td>      <td rowspan="1" colspan="1"><p>338.985</p></td>      <td rowspan="1" colspan="1"><p>597.527</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>12.503</p></td>      <td rowspan="1" colspan="1"><p>297.275</p></td>      <td rowspan="1" colspan="1"><p>6.252</p></td>      <td rowspan="1" colspan="1"><p>402.899</p></td>      <td rowspan="1" colspan="1"><p>718.929</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>34.160</p></td>      <td rowspan="1" colspan="1"><p>1.114.546</p></td>      <td rowspan="1" colspan="1"><p>32.736</p></td>      <td rowspan="1" colspan="1"><p>1.483.563</p></td>      <td rowspan="1" colspan="1"><p>2.665.005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE</p></td>      <td rowspan="1" colspan="1"><p>239.744</p></td>      <td rowspan="1" colspan="1"><p>4.585.908</p></td>      <td rowspan="1" colspan="1"><p>119.872</p></td>      <td rowspan="1" colspan="1"><p>5.764.247</p></td>      <td rowspan="1" colspan="1"><p>10.709.771</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>105.747</p></td>      <td rowspan="1" colspan="1"><p>2.662.608</p></td>      <td rowspan="1" colspan="1"><p>52.873</p></td>      <td rowspan="1" colspan="1"><p>3.206.847</p></td>      <td rowspan="1" colspan="1"><p>6.028.075</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>15.904</p></td>      <td rowspan="1" colspan="1"><p>174.232</p></td>      <td rowspan="1" colspan="1"><p>7.952</p></td>      <td rowspan="1" colspan="1"><p>418.671</p></td>      <td rowspan="1" colspan="1"><p>616.759</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>72.128</p></td>      <td rowspan="1" colspan="1"><p>502.689</p></td>      <td rowspan="1" colspan="1"><p>36.064</p></td>      <td rowspan="1" colspan="1"><p>3.023.964</p></td>      <td rowspan="1" colspan="1"><p>3.634.845</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>243.943</p></td>      <td rowspan="1" colspan="1"><p>4.301.949</p></td>      <td rowspan="1" colspan="1"><p>68.569</p></td>      <td rowspan="1" colspan="1"><p>15.553.225</p></td>      <td rowspan="1" colspan="1"><p>20.167.686</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>437.722</p></td>      <td rowspan="1" colspan="1"><p>7.641.478</p></td>      <td rowspan="1" colspan="1"><p>165.458</p></td>      <td rowspan="1" colspan="1"><p>22.202.707</p></td>      <td rowspan="1" colspan="1"><p>30.447.365</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>33.548</p></td>      <td rowspan="1" colspan="1"><p>2.270.461</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>2.344.090</p></td>      <td rowspan="1" colspan="1"><p>4.683.099</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>34.674</p></td>      <td rowspan="1" colspan="1"><p>1.201.656</p></td>      <td rowspan="1" colspan="1"><p>17.337</p></td>      <td rowspan="1" colspan="1"><p>859.881</p></td>      <td rowspan="1" colspan="1"><p>2.113.548</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>69.672</p></td>      <td rowspan="1" colspan="1"><p>1.283.270</p></td>      <td rowspan="1" colspan="1"><p>26.882</p></td>      <td rowspan="1" colspan="1"><p>2.138.261</p></td>      <td rowspan="1" colspan="1"><p>3.518.085</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUL</p></td>      <td rowspan="1" colspan="1"><p>137.894</p></td>      <td rowspan="1" colspan="1"><p>4.755.387</p></td>      <td rowspan="1" colspan="1"><p>79.219</p></td>      <td rowspan="1" colspan="1"><p>5.342.232</p></td>      <td rowspan="1" colspan="1"><p>10.314.732</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>17.559</p></td>      <td rowspan="1" colspan="1"><p>428.204</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>343.093</p></td>      <td rowspan="1" colspan="1"><p>823.856</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>15.801</p></td>      <td rowspan="1" colspan="1"><p>403.825</p></td>      <td rowspan="1" colspan="1"><p>7.900</p></td>      <td rowspan="1" colspan="1"><p>605.459</p></td>      <td rowspan="1" colspan="1"><p>1.032.985</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>33.932</p></td>      <td rowspan="1" colspan="1"><p>2.220.496</p></td>      <td rowspan="1" colspan="1"><p>16.966</p></td>      <td rowspan="1" colspan="1"><p>1.574.981</p></td>      <td rowspan="1" colspan="1"><p>3.846.375</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>17.970</p></td>      <td rowspan="1" colspan="1"><p>157.157</p></td>      <td rowspan="1" colspan="1"><p>8.985</p></td>      <td rowspan="1" colspan="1"><p>546.855</p></td>      <td rowspan="1" colspan="1"><p>730.967</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C.OESTE</p></td>      <td rowspan="1" colspan="1"><p>85.262</p></td>      <td rowspan="1" colspan="1"><p>3.209.682</p></td>      <td rowspan="1" colspan="1"><p>68.851</p></td>      <td rowspan="1" colspan="1"><p>3.070.388</p></td>      <td rowspan="1" colspan="1"><p>6.434.183</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>21.473.341</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>      <td rowspan="1" colspan="1"><p>38.289.027</p></td>      <td rowspan="1" colspan="1"><p>61.262.368</p></td>     </tr>    </tbody>   </table>
+| UF/REGIÕES | PRÓ-MORADIA | CARTA DE CRÉDITO INDIVIDUAL | CARTA DE CRÉDITO ASSOCIATIVO | APOIO À PRODUÇÃO DE HABITAÇÕES | TOTAL |
+| --- | --- | --- | --- | --- | --- |
+| RO | 7.622 | 253.394 | 3.811 | 177.954 | 442.781 |
+| AC | 3.488 | 20.699 | 1.744 | 90.699 | 116.630 |
+| AM | 27.677 | 200.000 | 13.838 | 519.007 | 760.522 |
+| RR | 3.453 | 69.785 | 1.727 | 89.785 | 164.750 |
+| PA | 44.369 | 600.000 | 22.185 | 700.000 | 1.366.554 |
+| AP | 6.571 | 15.853 | 3.286 | 170.853 | 196.563 |
+| TO | 6.198 | 121.155 | 20.009 | 161.155 | 308.517 |
+| NORTE | 99.378 | 1.280.886 | 66.600 | 1.909.453 | 3.356.317 |
+| MA | 25.147 | 303.831 | 12.574 | 508.831 | 850.383 |
+| PI | 17.176 | 186.564 | 8.588 | 236.564 | 448.892 |
+| CE | 34.396 | 664.302 | 17.198 | 1.074.302 | 1.790.198 |
+| RN | 49.197 | 489.973 | 8.942 | 349.973 | 898.085 |
+| PB | 18.023 | 701.738 | 9.011 | 335.436 | 1.064.208 |
+| PE | 36.104 | 588.694 | 18.052 | 1.033.694 | 1.676.544 |
+| AL | 13.038 | 238.985 | 6.519 | 338.985 | 597.527 |
+| SE | 12.503 | 297.275 | 6.252 | 402.899 | 718.929 |
+| BA | 34.160 | 1.114.546 | 32.736 | 1.483.563 | 2.665.005 |
+| NORDESTE | 239.744 | 4.585.908 | 119.872 | 5.764.247 | 10.709.771 |
+| MG | 105.747 | 2.662.608 | 52.873 | 3.206.847 | 6.028.075 |
+| ES | 15.904 | 174.232 | 7.952 | 418.671 | 616.759 |
+| RJ | 72.128 | 502.689 | 36.064 | 3.023.964 | 3.634.845 |
+| SP | 243.943 | 4.301.949 | 68.569 | 15.553.225 | 20.167.686 |
+| SUDESTE | 437.722 | 7.641.478 | 165.458 | 22.202.707 | 30.447.365 |
+| PR | 33.548 | 2.270.461 | 35.000 | 2.344.090 | 4.683.099 |
+| SC | 34.674 | 1.201.656 | 17.337 | 859.881 | 2.113.548 |
+| RS | 69.672 | 1.283.270 | 26.882 | 2.138.261 | 3.518.085 |
+| SUL | 137.894 | 4.755.387 | 79.219 | 5.342.232 | 10.314.732 |
+| MS | 17.559 | 428.204 | 35.000 | 343.093 | 823.856 |
+| MT | 15.801 | 403.825 | 7.900 | 605.459 | 1.032.985 |
+| GO | 33.932 | 2.220.496 | 16.966 | 1.574.981 | 3.846.375 |
+| DF | 17.970 | 157.157 | 8.985 | 546.855 | 730.967 |
+| C.OESTE | 85.262 | 3.209.682 | 68.851 | 3.070.388 | 6.434.183 |
+| TOTAL | 1.000.000 | 21.473.341 | 500.000 | 38.289.027 | 61.262.368 |
 
 ..........................................................................." (NR).
 
@@ -79,7 +123,9 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA SANEAMENTO PARA TODOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa/ Área de Aplicação</p></td>      <td rowspan="1" colspan="1"><p>Metas Físicas**</p></td>      <td rowspan="1" colspan="1"><p>Empregos Gerados</p></td>      <td rowspan="1" colspan="1"><p>Valores (Em R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saneamento para Todos*</p></td>      <td rowspan="1" colspan="1"><p>4.705.512</p></td>      <td rowspan="1" colspan="1"><p>87.434</p></td>      <td rowspan="1" colspan="1"><p>3.785.000</p></td>     </tr>    </tbody>   </table>
+| Programa/ Área de Aplicação | Metas Físicas\*\* | Empregos Gerados | Valores (Em R$ 1.000,00) |
+| --- | --- | --- | --- |
+| Saneamento para Todos\* | 4.705.512 | 87.434 | 3.785.000 |
 
 \*Mutuários Público e Privado
 
@@ -97,7 +143,42 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA SANEAMENTO PARA TODOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Geográfica</p></td>      <td rowspan="1" colspan="1"><p>(R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>11.738</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>5.749</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>12.370</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>3.002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>209.200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>16.334</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>37.265</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE</p></td>      <td rowspan="1" colspan="1"><p>295.658</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>23.438</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>101.719</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>287.355</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>17.485</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>69.046</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>133.656</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>22.215</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>19.109</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>76.495</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE</p></td>      <td rowspan="1" colspan="1"><p>750.518</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>453.417</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>65.007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>496.377</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>715.194</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>1.729.995</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>86.143</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>105.801</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>300.973</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUL</p></td>      <td rowspan="1" colspan="1"><p>492.917</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>193.040</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>162.476</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>148.985</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>11.411</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CENTRO-OESTE</p></td>      <td rowspan="1" colspan="1"><p>515.912</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRASIL</p></td>      <td rowspan="1" colspan="1"><p>3.785.000</p></td>     </tr>    </tbody>   </table>
+| UF | Valor |
+| --- | --- |
+| Região Geográfica | (R$ 1.000,00) |
+| RO | 11.738 |
+| AC | 5.749 |
+| AM | 12.370 |
+| RR | 3.002 |
+| PA | 209.200 |
+| AP | 16.334 |
+| TO | 37.265 |
+| NORTE | 295.658 |
+| MA | 23.438 |
+| PI | 101.719 |
+| CE | 287.355 |
+| RN | 17.485 |
+| PB | 69.046 |
+| PE | 133.656 |
+| AL | 22.215 |
+| SE | 19.109 |
+| BA | 76.495 |
+| NORDESTE | 750.518 |
+| MG | 453.417 |
+| ES | 65.007 |
+| RJ | 496.377 |
+| SP | 715.194 |
+| SUDESTE | 1.729.995 |
+| PR | 86.143 |
+| SC | 105.801 |
+| RS | 300.973 |
+| SUL | 492.917 |
+| MS | 193.040 |
+| MT | 162.476 |
+| GO | 148.985 |
+| DF | 11.411 |
+| CENTRO-OESTE | 515.912 |
+| BRASIL | 3.785.000 |
 
 ..........................................................................." (NR).
 
@@ -121,7 +202,11 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA DE DESENVOLVIMENTO URBANO - PRÓ-CIDADES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa/Área de aplicação</p></td>      <td rowspan="1" colspan="1"><p>Metas físicas**</p></td>      <td rowspan="1" colspan="1"><p>Empregos Gerados</p></td>      <td rowspan="1" colspan="1"><p>Valores (Em R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Cidades - Setor Público</p></td>      <td rowspan="1" colspan="1"><p>497.280</p></td>      <td rowspan="1" colspan="1"><p>9.240</p></td>      <td rowspan="1" colspan="1"><p>400.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Cidades - Setor Privado</p></td>      <td rowspan="1" colspan="1"><p>124.320</p></td>      <td rowspan="1" colspan="1"><p>2310</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL - Pró-Cidades</p></td>      <td rowspan="1" colspan="1"><p>621.600</p></td>      <td rowspan="1" colspan="1"><p>11.550</p></td>      <td rowspan="1" colspan="1"><p>500.000</p></td>     </tr>    </tbody>   </table>
+| Programa/Área de aplicação | Metas físicas\*\* | Empregos Gerados | Valores (Em R$ 1.000,00) |
+| --- | --- | --- | --- |
+| Pró-Cidades - Setor Público | 497.280 | 9.240 | 400.000 |
+| Pró-Cidades - Setor Privado | 124.320 | 2310 | 100.000 |
+| TOTAL - Pró-Cidades | 621.600 | 11.550 | 500.000 |
 
 \*\*Metas Físicas: Unidade de medida - Habitantes beneficiados
 
@@ -143,7 +228,9 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA DE INFRAESTRUTURA DE TRANSPORTE E DA MOBILIDADE URBANA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa/ Área de Aplicação</p></td>      <td rowspan="1" colspan="1"><p>Metas Físicas**</p></td>      <td rowspan="1" colspan="1"><p>Empregos Gerados</p></td>      <td rowspan="1" colspan="1"><p>Valores (Em R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Transporte*</p></td>      <td rowspan="1" colspan="1"><p>1.989.120</p></td>      <td rowspan="1" colspan="1"><p>36.960</p></td>      <td rowspan="1" colspan="1"><p>1.600.000</p></td>     </tr>    </tbody>   </table>
+| Programa/ Área de Aplicação | Metas Físicas\*\* | Empregos Gerados | Valores (Em R$ 1.000,00) |
+| --- | --- | --- | --- |
+| Pró-Transporte\* | 1.989.120 | 36.960 | 1.600.000 |
 
 \*Mutuários Público e Privado
 
@@ -161,7 +248,41 @@ DISTRIBUIÇÃO DE RECURSOS POR UNIDADES DA FEDERAÇÃO
 
 PROGRAMA DE INFRAESTRUTURA DE TRANSPORTE E DA MOBILIDADE URBANA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF/REGIÕES</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>154.232</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>33.126</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE</p></td>      <td rowspan="1" colspan="1"><p>187.358</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>85.091</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>38.998</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>52.305</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>10.618</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>64.845</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE</p></td>      <td rowspan="1" colspan="1"><p>251.857</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>54.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>246.058</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>301.183</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>601.241</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>42.129</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>116.716</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>99.275</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUL</p></td>      <td rowspan="1" colspan="1"><p>258.120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>52.101</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>85.039</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>164.284</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CENTRO-OESTE</p></td>      <td rowspan="1" colspan="1"><p>301.424</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRASIL</p></td>      <td rowspan="1" colspan="1"><p>1.600.000</p></td>     </tr>    </tbody>   </table>
+| UF/REGIÕES | Valor (R$ 1.000,00) |
+| --- | --- |
+| AC | - |
+| AP | - |
+| AM | - |
+| PA | 154.232 |
+| RO | 33.126 |
+| RR | - |
+| TO | - |
+| NORTE | 187.358 |
+| AL | - |
+| BA | 85.091 |
+| CE | 38.998 |
+| MA | - |
+| PB | 52.305 |
+| PE | 10.618 |
+| PI | 64.845 |
+| RN | - |
+| SE | - |
+| NORDESTE | 251.857 |
+| ES | 54.000 |
+| MG | 246.058 |
+| RJ | - |
+| SP | 301.183 |
+| SUDESTE | 601.241 |
+| PR | 42.129 |
+| RS | 116.716 |
+| SC | 99.275 |
+| SUL | 258.120 |
+| DF | - |
+| GO | 52.101 |
+| MT | 85.039 |
+| MS | 164.284 |
+| CENTRO-OESTE | 301.424 |
+| BRASIL | 1.600.000 |
 
 ..........................................................................." (NR).
 

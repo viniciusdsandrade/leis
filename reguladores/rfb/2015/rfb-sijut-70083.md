@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70083/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70083/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70083"
-sha256_texto: "119d0356d37d96a9f93a774d3a2476e133b6564e24a667ef4b27a33cab359522"
+sha256_texto: "7535a1535cbb370bd1813bf17b93fc34c1db54ae66ff0e8f5dff073af1a9a067"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Cosit nº 33, de 4 de dezembro de 2015
@@ -31,7 +31,13 @@ DECLARA:
 
 Novembro /2015
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Código</p>  			</td>  			<td>  				<p>Moeda</p>  			</td>  			<td>  				<p>Cotação  				Compra R$</p>  			</td>  			<td>  				<p>Cotação  				Venda R$</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>220</p>  			</td>  			<td>  				<p>Dólar  				dos Estados Unidos</p>  			</td>  			<td>  				<p>3,8499</p>  			</td>  			<td>  				<p>3,8506</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>978</p>  			</td>  			<td>  				<p>Euro</p>  			</td>  			<td>  				<p>4,0713</p>  			</td>  			<td>  				<p>4,0735</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>425</p>  			</td>  			<td>  				<p>Franco  				Suíço</p>  			</td>  			<td>  				<p>3,7392</p>  			</td>  			<td>  				<p>3,7417</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>470</p>  			</td>  			<td>  				<p>Iene  				Japonês</p>  			</td>  			<td>  				<p>0,03128</p>  			</td>  			<td>  				<p>0,03129</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>540</p>  			</td>  			<td>  				<p>Libra  				Esterlina</p>  			</td>  			<td>  				<p>5,7914</p>  			</td>  			<td>  				<p>5,7940</p>  			</td>  		</tr>  	</table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 3,8499 | 3,8506 |
+| 978 | Euro | 4,0713 | 4,0735 |
+| 425 | Franco Suíço | 3,7392 | 3,7417 |
+| 470 | Iene Japonês | 0,03128 | 0,03129 |
+| 540 | Libra Esterlina | 5,7914 | 5,7940 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação na internet.
 

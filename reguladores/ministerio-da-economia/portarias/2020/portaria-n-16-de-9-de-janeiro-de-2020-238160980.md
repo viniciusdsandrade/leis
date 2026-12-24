@@ -25,7 +25,9 @@ CONSIDERANDO esgotado o prazo estabelecido pelo art. 24, § 1º da Resolução n
 
 **Art. 1º** Suspender, por 90 dias, com base no § 2º do art. 33 do Decreto n° 6.008, de 2006, disciplinado pelo § 4º do art. 27 da Resolução SUFRAMA nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos às linhas do produto de informática, abaixo listado, da empresa QUALITECH IND. COMÉRCIO E REPRESENTAÇÃO LTDA., beneficiária do incentivo previsto no art. 2° da Lei n° 8.387, de 30 de dezembro de 1991, em face da não regularização quanto à implantação do Programa de Participação dos Trabalhadores nos Lucros e Resultados da Empresa - PPLR conforme dispõe o inciso II do art. 25 do Decreto nº 6.008/2006.
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DO PRODUTO/CÓDIGO SUFRAMA</p></td><td><p>DOCUMENTO APROBATÓRIO</p></td></tr><tr><td><p>Placa de circuito impresso montada (de uso em informática)/0361</p></td><td><p>Resolução nº 119 de 29/04/2008</p></td></tr></table>
+| DESCRIÇÃO DO PRODUTO/CÓDIGO SUFRAMA | DOCUMENTO APROBATÓRIO |
+| --- | --- |
+| Placa de circuito impresso montada (de uso em informática)/0361 | Resolução nº 119 de 29/04/2008 |
 
 **Art. 2º** A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS, com ressarcimento previsto no art. 33 do Decreto nº 6.008, de 2006, relativo aos tributos do período de inadimplemento.
 

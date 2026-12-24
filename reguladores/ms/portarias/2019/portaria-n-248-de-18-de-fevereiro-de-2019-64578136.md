@@ -35,13 +35,45 @@ Considerando a manifestação favorável da respectiva Secretaria Estadual de Sa
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 72 16 SP 05</p></td></tr><tr><td><p>II - denominação: Hospital Sírio Libanês</p></td></tr><tr><td><p>III - CNPJ: 61.590.410/0001-24</p></td></tr><tr><td><p>IV - CNES: 2079127</p></td></tr><tr><td><p>V - endereço: Rua Dona Adma Jafet, nº 91, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.308-050.</p></td></tr></table>
+I - Nº do SNT: 2 72 16 SP 05
+
+II - denominação: Hospital Sírio Libanês
+
+III - CNPJ: 61.590.410/0001-24
+
+IV - CNES: 2079127
+
+V - endereço: Rua Dona Adma Jafet, nº 91, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.308-050.
 
 **Art. 2º** Fica redefinida a autorização para realizar retirada e transplante de intestino delgado e multivisceral à equipe de saúde a seguir identificada:
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 72 16 SP 13</p></td></tr><tr><td><p>II - responsável técnico: João Seda Neto, cirurgião geral, CRM 82280;</p></td></tr><tr><td><p>III - membro: Paulo Chapchap, cirurgião geral, CRM 34774;</p></td></tr><tr><td><p>IV - membro: Eduardo Antunes da Fonseca, cirurgião geral, CRM 62226 ;</p></td></tr><tr><td><p>V - membro: Marcel Albeiro Luiz Benavides, cirurgião geral, CRM 103433;</p></td></tr><tr><td><p>VI - membro: Karina Moreira de Oliveira Roda, cirurgiã geral, CRM 133977;</p></td></tr><tr><td><p>VII - membro: Rodrigo Vincenzi, cirurgião geral, CRM 104586;</p></td></tr><tr><td><p>VIII - membro: Gilda Porta, hepatologista, CRM 20466;</p></td></tr><tr><td><p>IX - membro: Mario Kondo, gastroenterologista, CRM 47175;</p></td></tr><tr><td><p>X - membro: Plínio Turine Neto, cirurgião geral, CRM 152219;</p></td></tr><tr><td><p>XI - membro: Amanda Castelo Branco Contente, cirurgiã geral, CRM 174572;</p></td></tr><tr><td><p>XII - membro: Enis Donizetti Silva, anestesiologista, CRM 58650;</p></td></tr><tr><td><p>XIII - membro: Fernando David Goehler, anestesiologista, CRM 66291.</p></td></tr></table>
+I - Nº do SNT: 1 72 16 SP 13
+
+II - responsável técnico: João Seda Neto, cirurgião geral, CRM 82280;
+
+III - membro: Paulo Chapchap, cirurgião geral, CRM 34774;
+
+IV - membro: Eduardo Antunes da Fonseca, cirurgião geral, CRM 62226 ;
+
+V - membro: Marcel Albeiro Luiz Benavides, cirurgião geral, CRM 103433;
+
+VI - membro: Karina Moreira de Oliveira Roda, cirurgiã geral, CRM 133977;
+
+VII - membro: Rodrigo Vincenzi, cirurgião geral, CRM 104586;
+
+VIII - membro: Gilda Porta, hepatologista, CRM 20466;
+
+IX - membro: Mario Kondo, gastroenterologista, CRM 47175;
+
+X - membro: Plínio Turine Neto, cirurgião geral, CRM 152219;
+
+XI - membro: Amanda Castelo Branco Contente, cirurgiã geral, CRM 174572;
+
+XII - membro: Enis Donizetti Silva, anestesiologista, CRM 58650;
+
+XIII - membro: Fernando David Goehler, anestesiologista, CRM 66291.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido no § 5º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

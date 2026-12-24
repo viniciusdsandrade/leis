@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59735/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59735/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59735"
-sha256_texto: "4162afde9bcc59f354dbd0988ef55f6646937a55734b5a8ff9dd901d9d23bf20"
+sha256_texto: "75ce8cfa476474e0c79e6128a759d9dd81eb9781fcd653ec6834e17867006448"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 164, de 23 de dezembro de 2014
@@ -43,8 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ de pessoa jurídica excluída
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>82.490.327/0001-53</p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  		</tr>  	</table>
+82.490.327/0001-53
 
 CPF de pessoas físicas excluídas
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>021.472.849-80</p>  			</td>  			<td>  				<p>875.503.269-91</p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  		</tr>  	</table>
+| 021.472.849-80 | 875.503.269-91 |
+| --- | --- |

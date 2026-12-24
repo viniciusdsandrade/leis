@@ -21,6 +21,9 @@ O MINISTRO DE ESTADO DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art.
 
 Conceder passaporte diplomático, com base no art. 6.º, § 3.º, do Decreto 5.978, de 4 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Orgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eros Roberto Grau</p></td>      <td rowspan="1" colspan="1"><p>Ministro Aposentado do STF</p></td>      <td rowspan="1" colspan="1"><p>Supremo Tribunal Federal</p></td>      <td rowspan="1" colspan="1"><p>2 (dois) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tania Marina Stolle Jalowski Grau</p></td>      <td rowspan="1" colspan="1"><p>Cônjuge</p></td>      <td rowspan="1" colspan="1"><p>Supremo Tribunal</p><p>Federal</p></td>      <td rowspan="1" colspan="1"><p>2 (dois) anos</p></td>     </tr>    </tbody>   </table>
+| Nomes | Função | Orgão | Validade do passaporte |
+| --- | --- | --- | --- |
+| Eros Roberto Grau | Ministro Aposentado do STF | Supremo Tribunal Federal | 2 (dois) anos |
+| Tania Marina Stolle Jalowski Grau | Cônjuge | Supremo Tribunal<br>Federal | 2 (dois) anos |
 
 CARLOS ALBERTO FRANCO FRANÇA

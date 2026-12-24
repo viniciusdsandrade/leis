@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>290000</p></td><td><p>BA</p></td><td><p>Brumado</p></td><td><p>Hospital Municipal Prof. Magalhães Neto</p></td><td><p>2386569</p></td><td><p>Municipal</p></td><td><p>19.016</p></td><td><p>26.01 - UTI II Adulto</p></td><td><p>10</p></td><td><p>1.397.862,40</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 290000 | BA | Brumado | Hospital Municipal Prof. Magalhães Neto | 2386569 | Municipal | 19.016 | 26.01 - UTI II Adulto | 10 | 1.397.862,40 |

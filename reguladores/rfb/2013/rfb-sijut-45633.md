@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45633/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45633/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45633"
-sha256_texto: "a26823c529716a15c470798d50b6c56747a5797640e35a18fdcea3e8b4adc1a9"
+sha256_texto: "85698f4090a672341421537d6159d61b8b0af1f458c36b2c736fe29128048211"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 299, de 2 de setembro de 2013
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>Vanderlei Ferreira Margato </p>    </td>    <td>    <p>116.824.517-63 </p>    </td>    <td>    <p>10074.721023/2012-63 </p>    </td>   </tr>   <tr>    <td>    <p>Débora da Silva Diniz    Marques </p>    </td>    <td>    <p>083.588.927-05 </p>    </td>    <td>    <p>10074.721753/2013-75 </p>    </td>   </tr>   <tr>    <td>    <p>Bruno Cardoso Lemos </p>    </td>    <td>    <p>054.715.157-81 </p>    </td>    <td>    <p>10074.721860/2013-01 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| Vanderlei Ferreira Margato | 116.824.517-63 | 10074.721023/2012-63 |
+| Débora da Silva Diniz Marques | 083.588.927-05 | 10074.721753/2013-75 |
+| Bruno Cardoso Lemos | 054.715.157-81 | 10074.721860/2013-01 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

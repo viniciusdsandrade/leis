@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45963/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45963/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45963"
-sha256_texto: "111ebf46ae3c1144380851f1d1cd79238e7a4e7685bd71481c44bd0872432b89"
+sha256_texto: "9f006125126e4e1cf6cd962f0ffb59d29d7fdea64c14a0e5dafe3002dfa922a5"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 379, de 11 de setembro de 2013
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos incisos II e XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME    EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DT. EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>61.076.030/0001-76</p>    </td>    <td>    <p>DIAS MARTINS    S/A MERCANTIL E INDUSTRIAL</p>    </td>    <td>    <p>16152-002.117/2012-76</p>    </td>    <td>    <p>01/10/2013</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 61.076.030/0001-76 | DIAS MARTINS S/A MERCANTIL E INDUSTRIAL | 16152-002.117/2012-76 | 01/10/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

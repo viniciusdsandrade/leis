@@ -21,7 +21,10 @@ A SECRETÁRIA DE GESTÃO DO TRABALHO E DA EDUCAÇÃO NA SAÚDE, no uso das atrib
 
 **Art. 1º** Fica alterado o Anexo da Portaria SGTES/MS nº 5, de 15 de janeiro de 2019, publicada no D.O.U nº 17, de 24 de janeiro de 2019, Seção 1, págs. 64 e 65, para excluir os profissionais relacionados abaixo:
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>Lazaro Freire Guillen</p></td><td><p>G008818-3</p></td><td><p>3200191</p></td><td><p>25000.079180/2014-97</p></td></tr><tr><td><p>Yodelkys Paz Silva</p></td><td><p>G010493-2</p></td><td><p>3501378</p></td><td><p>25000.068701/2014-81</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| Lazaro Freire Guillen | G008818-3 | 3200191 | 25000.079180/2014-97 |
+| Yodelkys Paz Silva | G010493-2 | 3501378 | 25000.068701/2014-81 |
 
 **Art. 2º** Ficam restabelecidos os efeitos e a validade do registro único para o exercício da medicina, concedido aos profissionais LAZARO FREIRE GUILLEN E YODELKYS PAZ SILVA, para fins de atuação no Projeto Mais Médicos para o Brasil, por meio da Portaria SGTES/MS nº 111/SGTES/MS, de 6 de maio de 2014, publicada no D.O.U nº 85, de 7 de maio de 2014, Seção 1, p. 56 e Portaria SGTES/MS nº 103, de 29 de abril de 2014, publicada no D.O.U nº 81, de 30 de abril de 2014, Seção 1, p. 88.
 

@@ -161,17 +161,39 @@ Presidente do Conselho
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 14ª REGIÃO - CREFITO-14</p><p>RELATÓRIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>1. Nome:</p></td>      <td rowspan="1" colspan="3"><p>2. Função / Nº do Crefito / Nº matrícula:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>3. Mês / Ano de referência:</p></td>      <td rowspan="1" colspan="3"><p>4. Nº do CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>5. Local de origem da atividade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>6. Dados bancários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>7. Descrição e comprovação das atividades desenvolvidas (caso haja mais de um dia de representação no mesmo relatório, inserir data e descrição para todas as atividades relacionadas):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data:</p></td>      <td rowspan="1" colspan="3"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>Tipo de representação:</p><p>AR ( )</p><p>Diária ( )</p><p>Jeton ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data:</p></td>      <td rowspan="1" colspan="3"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>Tipo de representação:</p><p>AR ( )</p><p>Diária ( )</p><p>Jeton ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data:</p></td>      <td rowspan="1" colspan="3"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>Tipo de representação:</p><p>AR ( )</p><p>Diária ( )</p><p>Jeton ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data:</p></td>      <td rowspan="1" colspan="3"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>Tipo de representação:</p><p>AR ( )</p><p>Diária ( )</p><p>Jeton ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data:</p></td>      <td rowspan="1" colspan="3"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>Tipo de representação:</p><p>AR ( )</p><p>Diária ( )</p><p>Jeton ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>8. Declaro que não recebi verba de Auxílio Representação, Jeton ou Diária de outro órgão público na(s) data(s) aqui referida(s).</p><p>Assinatura:</p></td>      <td rowspan="1" colspan="2"><p>9. Análise de Conformidade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>10. VISTO DA TESOURARIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>11. VISTO DA PRESIDÊNCIA:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 14ª REGIÃO - CREFITO-14<br>RELATÓRIO DE ATIVIDADES</td></tr>
+<tr><td colspan="2">1. Nome:</td><td colspan="3">2. Função / Nº do Crefito / Nº matrícula:</td></tr>
+<tr><td colspan="2">3. Mês / Ano de referência:</td><td colspan="3">4. Nº do CPF:</td></tr>
+<tr><td colspan="5">5. Local de origem da atividade:</td></tr>
+<tr><td colspan="5">6. Dados bancários:</td></tr>
+<tr><td colspan="5">7. Descrição e comprovação das atividades desenvolvidas (caso haja mais de um dia de representação no mesmo relatório, inserir data e descrição para todas as atividades relacionadas):</td></tr>
+<tr><td>Data:</td><td colspan="3">Descrição:</td><td>Tipo de representação:<br>AR ( )<br>Diária ( )<br>Jeton ( )</td></tr>
+<tr><td>Data:</td><td colspan="3">Descrição:</td><td>Tipo de representação:<br>AR ( )<br>Diária ( )<br>Jeton ( )</td></tr>
+<tr><td>Data:</td><td colspan="3">Descrição:</td><td>Tipo de representação:<br>AR ( )<br>Diária ( )<br>Jeton ( )</td></tr>
+<tr><td>Data:</td><td colspan="3">Descrição:</td><td>Tipo de representação:<br>AR ( )<br>Diária ( )<br>Jeton ( )</td></tr>
+<tr><td>Data:</td><td colspan="3">Descrição:</td><td>Tipo de representação:<br>AR ( )<br>Diária ( )<br>Jeton ( )</td></tr>
+<tr><td colspan="3">8. Declaro que não recebi verba de Auxílio Representação, Jeton ou Diária de outro órgão público na(s) data(s) aqui referida(s).<br>Assinatura:</td><td colspan="2">9. Análise de Conformidade:</td></tr>
+<tr><td colspan="5">10. VISTO DA TESOURARIA:</td></tr>
+<tr><td colspan="5">11. VISTO DA PRESIDÊNCIA:</td></tr>
+</table>
 
 ANEXO IITABELA DE VALORES MÁXIMOS DE REFERÊNCIA(observados os limites estabelecidos pela Resolução COFFITO nº 592/2024)
 
 I) DIÁRIAS INTERESTADUAIS (PARA OUTRAS UNIDADES DA FEDERAÇÃO)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Presidentes</p><p>Diretores</p><p>Conselheiros</p><p>(em R$)</p></td>      <td rowspan="1" colspan="1"><p>Colaboradores (empregados e colaboradores eventuais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diária (R$)</p></td>      <td rowspan="1" colspan="1"><p>794,00</p></td>      <td rowspan="1" colspan="1"><p>694,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meia Diária - Sem pernoite (R$)</p></td>      <td rowspan="1" colspan="1"><p>397,00</p></td>      <td rowspan="1" colspan="1"><p>347,00</p></td>     </tr>    </tbody>   </table>
+|  | Presidentes<br>Diretores<br>Conselheiros<br>(em R$) | Colaboradores (empregados e colaboradores eventuais |
+| --- | --- | --- |
+| Diária (R$) | 794,00 | 694,00 |
+| Meia Diária - Sem pernoite (R$) | 397,00 | 347,00 |
 
 II)DIÁRIAS INTRAESTADUAIS (DENTRO DO ESTADO DO PIAUÍ)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Presidentes</p><p>Diretores</p><p>Conselheiros</p><p>(em R$)</p></td>      <td rowspan="1" colspan="1"><p>Colaboradores (empregados e colaboradores eventuais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diária (R$)</p></td>      <td rowspan="1" colspan="1"><p>580,00</p></td>      <td rowspan="1" colspan="1"><p>480,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meia Diária - Sem pernoite (R$)</p></td>      <td rowspan="1" colspan="1"><p>290,00</p></td>      <td rowspan="1" colspan="1"><p>240,00</p></td>     </tr>    </tbody>   </table>
+|  | Presidentes<br>Diretores<br>Conselheiros<br>(em R$) | Colaboradores (empregados e colaboradores eventuais |
+| --- | --- | --- |
+| Diária (R$) | 580,00 | 480,00 |
+| Meia Diária - Sem pernoite (R$) | 290,00 | 240,00 |
 
 III) AUXÍLIO DE REPRESENTAÇÃO
 

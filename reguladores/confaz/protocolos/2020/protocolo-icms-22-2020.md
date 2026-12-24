@@ -55,4 +55,12 @@ IV – vinculação de toda a composição ao transporte dedicado das cargas rel
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>LOCALIZAÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Ferrovia Norte-Sul S/A (FNS)</p> </td> <td> <p> 09.257.877/0001-37</p> </td> <td> <p>12.242.628-2</p> </td> <td> <p>Maranhão</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Ferrovia Norte-Sul S/A (FNS)</p> </td> <td> <p>09.257.877/0002-18</p> </td> <td> <p>29.413.743-2</p> </td> <td> <p> Tocantins</p> </td> </tr><tr><td colspan="5"> <p>Inserido o item 3 pelo Prot. ICMS, efeitos a partir de 01.09.21.</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Rumo Malha Central S.A</p> </td> <td> <p>33.572.408/0004-30</p> </td> <td> <p>29.499.240-5</p> </td> <td> <p>Tocantins</p> </td> </tr><tr><td colspan="5"> <p>Inserido o item 4 pelo Prot. ICMS 98/22, efeitos a partir de 01.02.22.</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Ferrovia Norte Sul S/A</p> </td> <td> <p>09.257.877/0003-07</p> </td> <td> <p>29.511.658-7</p> </td> <td> <p>Tocantins</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>EMPRESA</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>LOCALIZAÇÃO</td></tr>
+<tr><td>1</td><td>Ferrovia Norte-Sul S/A (FNS)</td><td>09.257.877/0001-37</td><td>12.242.628-2</td><td>Maranhão</td></tr>
+<tr><td>2</td><td>Ferrovia Norte-Sul S/A (FNS)</td><td>09.257.877/0002-18</td><td>29.413.743-2</td><td>Tocantins</td></tr>
+<tr><td colspan="5">Inserido o item 3 pelo Prot. ICMS, efeitos a partir de 01.09.21.</td></tr>
+<tr><td>3</td><td>Rumo Malha Central S.A</td><td>33.572.408/0004-30</td><td>29.499.240-5</td><td>Tocantins</td></tr>
+<tr><td colspan="5">Inserido o item 4 pelo Prot. ICMS 98/22, efeitos a partir de 01.02.22.</td></tr>
+<tr><td>4</td><td>Ferrovia Norte Sul S/A</td><td>09.257.877/0003-07</td><td>29.511.658-7</td><td>Tocantins</td></tr>
+</table>

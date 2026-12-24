@@ -37,63 +37,102 @@ TABELA DE PREÇOS
 
 CENTRO DE VISITANTES
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>ESPAÇO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Diária (das 8h às 17h)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Período (até 6 horas)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra (após 17h)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Interior</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 10.000,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 8.000,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 1.400,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 1.450,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Gramado</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 8.000,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>---------</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>--------</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 240,00</p> 			</td> 		</tr> 	</tbody> </table>
+| ESPAÇO | Diária (das 8h às 17h) | Período (até 6 horas) | Hora Extra | Hora Extra (após 17h) |
+| --- | --- | --- | --- | --- |
+| Interior | R$ 10.000,00 | R$ 8.000,00 | R$ 1.400,00 | R$ 1.450,00 |
+| Gramado | R$ 8.000,00 | --------- | -------- | R$ 240,00 |
 
 MUSEU DO AMBIENTE - LOCAÇÃO DO ESPAÇO INTERNO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>ESPAÇO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Diária</p>  			<p>(das 8h às 17h)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Período</p>  			<p>até 6h</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora extra (após 17h)</p>  			<p>(até 2 horas)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra (após 17h)</p>  			<p>(de 3h a 4 horas)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra (após 17h)</p>  			<p>(após 4 horas)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Térreo - salas de multimídia (Norte)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 3.100,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 2.570,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 440,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 655,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Térreo - sala de exposição (Sul/6)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 2.046,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 1.697,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 440,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 655,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Térreo - sala de exposição (Sul/7)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 1.054,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 873,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 440,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 655,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Térreo - Hall e salas laterais (frente)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 6.600,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 5.470,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 930,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 1.395,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1º andar - salas de exposição Norte</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 3.100,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 2.570,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 440,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 655,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1º andar - salas de exposição Sul</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 3.100,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 2.570,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 440,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 655,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1º andar - Hall</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 2.287,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 1.896,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 325,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 484,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1º andar - Salas laterais ao hall (frente)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 2.131,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 1.766,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 440,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 655,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TOTAL TERREO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 11.520,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 9.549,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 2.250,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 3.360,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TOTAL 1º ANDAR</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 9.557,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 7.922,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 1.481,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 2.205,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TOTAL TÉRREO + 1º ANDAR (PRÉDIO)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 18.735,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 15.530,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 3.116,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 4.648,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>SUBSOLO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 1.500,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 1.500,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 440,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 655,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 	</tbody> </table>
+| ESPAÇO | Diária<br>(das 8h às 17h) | Período<br>até 6h | Hora Extra | Hora extra (após 17h)<br>(até 2 horas) | Hora Extra (após 17h)<br>(de 3h a 4 horas) | Hora Extra (após 17h)<br>(após 4 horas) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Térreo - salas de multimídia (Norte) | R$ 3.100,00 | R$ 2.570,00 | R$ 440,00 | R$ 655,00 | equivalente à meia diária | equivalente à diária inteira |
+| Térreo - sala de exposição (Sul/6) | R$ 2.046,00 | R$ 1.697,00 | R$ 440,00 | R$ 655,00 | equivalente à meia diária | equivalente à diária inteira |
+| Térreo - sala de exposição (Sul/7) | R$ 1.054,00 | R$ 873,00 | R$ 440,00 | R$ 655,00 | equivalente à meia diária | equivalente à diária inteira |
+| Térreo - Hall e salas laterais (frente) | R$ 6.600,00 | R$ 5.470,00 | R$ 930,00 | R$ 1.395,00 | equivalente à meia diária | equivalente à diária inteira |
+| 1º andar - salas de exposição Norte | R$ 3.100,00 | R$ 2.570,00 | R$ 440,00 | R$ 655,00 | equivalente à meia diária | equivalente à diária inteira |
+| 1º andar - salas de exposição Sul | R$ 3.100,00 | R$ 2.570,00 | R$ 440,00 | R$ 655,00 | equivalente à meia diária | equivalente à diária inteira |
+| 1º andar - Hall | R$ 2.287,00 | R$ 1.896,00 | R$ 325,00 | R$ 484,00 | equivalente à meia diária | equivalente à diária inteira |
+| 1º andar - Salas laterais ao hall (frente) | R$ 2.131,00 | R$ 1.766,00 | R$ 440,00 | R$ 655,00 | equivalente à meia diária | equivalente à diária inteira |
+| TOTAL TERREO | R$ 11.520,00 | R$ 9.549,00 | R$ 2.250,00 | R$ 3.360,00 | equivalente à meia diária | equivalente à diária inteira |
+| TOTAL 1º ANDAR | R$ 9.557,00 | R$ 7.922,00 | R$ 1.481,00 | R$ 2.205,00 | equivalente à meia diária | equivalente à diária inteira |
+| TOTAL TÉRREO + 1º ANDAR (PRÉDIO) | R$ 18.735,00 | R$ 15.530,00 | R$ 3.116,00 | R$ 4.648,00 | equivalente à meia diária | equivalente à diária inteira |
+| SUBSOLO | R$ 1.500,00 | R$ 1.500,00 | R$ 440,00 | R$ 655,00 | equivalente à meia diária | equivalente à diária inteira |
 
 MUSEU DO MEIO AMBIENTE - ENTORNO (ÁREA EXTERNA - TOTAL 400m²)
 
 Mínimo de 100 m²
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Diária por m²</p>  			<p>(das 8h às 17h)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra por m² (Após 17h)</p>  			<p>(até 4 horas)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra (após 17h)</p>  			<p>(após 4 horas)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>R$ 20,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 	</tbody> </table>
+| Diária por m²<br>(das 8h às 17h) | Hora Extra por m² (Após 17h)<br>(até 4 horas) | Hora Extra (após 17h)<br>(após 4 horas) |
+| --- | --- | --- |
+| R$ 20,00 | equivalente à meia diária | equivalente à diária inteira |
 
 CORREDOR CULTURAL - CALÇADA - TOTAL 634 m²
 
 Mínimo de 40m²
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Diária por m²</p>  			<p>(das 8h às 17h)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra por m² (Após 17h)</p>  			<p>(até 4 horas)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra (após 17h)</p>  			<p>(após 4 horas)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>R$ 12,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 	</tbody> </table>
+| Diária por m²<br>(das 8h às 17h) | Hora Extra por m² (Após 17h)<br>(até 4 horas) | Hora Extra (após 17h)<br>(após 4 horas) |
+| --- | --- | --- |
+| R$ 12,00 | equivalente à meia diária | equivalente à diária inteira |
 
 HALL DO TEATRO - TOTAL 25 m²
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Diária por m²</p>  			<p>(das 8h às 17h)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra por m² (Após 17h)</p>  			<p>(até 4 horas)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra (após 17h)</p>  			<p>(após 4 horas)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>R$ 14,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 	</tbody> </table>
+| Diária por m²<br>(das 8h às 17h) | Hora Extra por m² (Após 17h)<br>(até 4 horas) | Hora Extra (após 17h)<br>(após 4 horas) |
+| --- | --- | --- |
+| R$ 14,00 | equivalente à meia diária | equivalente à diária inteira |
 
 GALPÃO DAS ARTES - TOTAL 790 m²
 
 Mínimo de 25m²
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Diária por m²</p>  			<p>(das 8h às 17h)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra por m² (Após 17h)</p>  			<p>(até 2 horas)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra por m² (Após 17h)</p>  			<p>(de 3h a 4 horas)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra (após 17h)</p>  			<p>(após 4 horas)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>R$ 13,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 3,00 a hora</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 	</tbody> </table>
+| Diária por m²<br>(das 8h às 17h) | Hora Extra por m² (Após 17h)<br>(até 2 horas) | Hora Extra por m² (Após 17h)<br>(de 3h a 4 horas) | Hora Extra (após 17h)<br>(após 4 horas) |
+| --- | --- | --- | --- |
+| R$ 13,00 | R$ 3,00 a hora | equivalente à meia diária | equivalente à diária inteira |
 
 ESPAÇO EMPREENDEDOR
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>LOCAL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Diária</p>  			<p>(das 8h às 17h)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra por m² (Após 17h)</p>  			<p>(até 2 horas)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra por m² (Após 17h)</p>  			<p>(de 3h a 4 horas)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra (após 17h)</p>  			<p>(após 4 horas)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Corredor Cultural</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 80,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 16,00 a hora</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 	</tbody> </table>
+| LOCAL | Diária<br>(das 8h às 17h) | Hora Extra por m² (Após 17h)<br>(até 2 horas) | Hora Extra por m² (Após 17h)<br>(de 3h a 4 horas) | Hora Extra (após 17h)<br>(após 4 horas) |
+| --- | --- | --- | --- | --- |
+| Corredor Cultural | R$ 80,00 | R$ 16,00 a hora | equivalente à meia diária | equivalente à diária inteira |
 
 Espaço limitado e demarcado. Não permitida colocação de mesas e cadeiras.
 
 PORTAL DE BELAS ARTES
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>LOCAL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Diária (das 8h às 17h)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Diária por m²</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Portal de Belas Artes</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 10.000,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Aléia</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>------------</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 38,00</p> 			</td> 		</tr> 	</tbody> </table>
+| LOCAL | Diária (das 8h às 17h) | Diária por m² |
+| --- | --- | --- |
+| Portal de Belas Artes | R$ 10.000,00 | - |
+| Aléia | ------------ | R$ 38,00 |
 
 NOTA: Ao valor total de locação desta Aléia deve ser somada a diária do Portal.
 
 ALÉIAS
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>LOCAL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Diária por m² (das 8h às 17h)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Aléias</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 38,00</p> 			</td> 		</tr> 	</tbody> </table>
+| LOCAL | Diária por m² (das 8h às 17h) |
+| --- | --- |
+| Aléias | R$ 38,00 |
 
 ESCOLA NACIONAL DE BOTÂNICA TROPICAL - SOLAR DA IMPERATRIZ
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Espaço</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Diária</p>  			<p>(das 8h às 17h)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Período</p>  			<p>até 6 horas</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora extra (após 17h)</p>  			<p>(até 2 horas)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra (após 17h)</p>  			<p>(de 3h a 4 horas)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Hora Extra (após 17h)</p>  			<p>(após 4 horas)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Sala de Treinamento</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 1.200,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 800,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 120,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 150,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Auditório</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 4.000,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 2.570,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 440,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 655,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Salão Multiuso, deck e copa</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 4.100,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 2.740,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 460,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 690,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à meia diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>equivalente à diária inteira</p> 			</td> 		</tr> 	</tbody> </table>
+| Espaço | Diária<br>(das 8h às 17h) | Período<br>até 6 horas | Hora Extra | Hora extra (após 17h)<br>(até 2 horas) | Hora Extra (após 17h)<br>(de 3h a 4 horas) | Hora Extra (após 17h)<br>(após 4 horas) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Sala de Treinamento | R$ 1.200,00 | R$ 800,00 | R$ 120,00 | R$ 150,00 | equivalente à meia diária | equivalente à diária inteira |
+| Auditório | R$ 4.000,00 | R$ 2.570,00 | R$ 440,00 | R$ 655,00 | equivalente à meia diária | equivalente à diária inteira |
+| Salão Multiuso, deck e copa | R$ 4.100,00 | R$ 2.740,00 | R$ 460,00 | R$ 690,00 | equivalente à meia diária | equivalente à diária inteira |
 
 POUSADA DO PESQUISADOR
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Diária</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 100,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Taxa de Manutenção</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 50,00</p> 			</td> 		</tr> 	</tbody> </table>
+| Diária | R$ 100,00 |
+| --- | --- |
+| Taxa de Manutenção | R$ 50,00 |
 
 AUTORIZAÇÃO PARA FOTOS e/ou FILMAGENS PUBLICITÁRIAS
 
 (por hora ou fração)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>No interior do Arboreto</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Atividade de baixo impacto (a)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 1.500,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>No interior do Arboreto</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Atividade de alto impacto (b)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 3.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+| No interior do Arboreto | Atividade de baixo impacto (a) | R$ 1.500,00 |
+| --- | --- | --- |
+| No interior do Arboreto | Atividade de alto impacto (b) | R$ 3.000,00 |
 
 (a) Atividade de baixo impacto: evento envolvendo apenas as pessoas com equipamentos móveis - fotografados/filmados e fotógrafos/cinegrafistas.
 

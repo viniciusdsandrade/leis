@@ -21,11 +21,15 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL, substituta, no uso da compe
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Canoinhas</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>149</p></td>      <td rowspan="1" colspan="1"><p>08/07/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.012179/2021-28</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| SC | Canoinhas | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 149 | 08/07/2021 | 59051.012179/2021-28 |
 
 **Art. 2º** Reconhecer a Situação de Emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Muricilândia</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>08/06/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.012289/2021-90</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| TO | Muricilândia | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 90 | 08/06/2021 | 59051.012289/2021-90 |
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação.
 

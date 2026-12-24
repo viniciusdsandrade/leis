@@ -49,7 +49,18 @@ MURILO ROSA
 
 ## ANEXO II — QUADRO DE CARGOS EM COMISSÃO
 
-<table><tr></tr><tr><td><p>CARGO</p></td><td><p>VAGAS</p></td><td><p>SALÁRIO</p></td></tr><tr><td><p>ASSESSOR DA DIRETORIA</p></td><td><p>02</p></td><td><p>R$ 9.400,00</p></td></tr><tr><td><p>ASSESSOR JURÍDICO DA DIRETORIA</p></td><td><p>01</p></td><td><p>R$ 5.809,83</p></td></tr><tr><td><p>ASSESSOR DO SECRETÁRIO</p></td><td><p>01</p></td><td><p>R$ 4.700,00</p></td></tr><tr><td><p>GERENTE DO SETOR ECONÔMICO E FINANCEIRO</p></td><td><p>01</p></td><td><p>R$ 6.870,60</p></td></tr><tr><td><p>GERENTE DA PROCURADORIA JURÍDICA</p></td><td><p>01</p></td><td><p>R$ 5.809,83</p></td></tr><tr><td><p>GERENTE DO SETOR DE LICITAÇÕES E CONTRATOS ADMINISTRATIVOS</p></td><td><p>01</p></td><td><p>R$ 5.809,83</p></td></tr><tr><td><p>GERENTE DO SETOR DE FISCALIZAÇÃO</p></td><td><p>01</p></td><td><p>R$ 4.700,00</p></td></tr><tr><td><p>GERENTE DO SETOR DE ATENDIMENTO E INSCRIÇÃO</p></td><td><p>01</p></td><td><p>R$ 4.700,00</p></td></tr><tr><td><p>COORDENADOR DA COBRANÇA</p></td><td><p>01</p></td><td><p>R$ 2.754,08</p></td></tr><tr><td><p>TOTAL:</p></td><td><p>10</p></td></tr></table>
+| CARGO | VAGAS | SALÁRIO |
+| --- | --- | --- |
+| ASSESSOR DA DIRETORIA | 02 | R$ 9.400,00 |
+| ASSESSOR JURÍDICO DA DIRETORIA | 01 | R$ 5.809,83 |
+| ASSESSOR DO SECRETÁRIO | 01 | R$ 4.700,00 |
+| GERENTE DO SETOR ECONÔMICO E FINANCEIRO | 01 | R$ 6.870,60 |
+| GERENTE DA PROCURADORIA JURÍDICA | 01 | R$ 5.809,83 |
+| GERENTE DO SETOR DE LICITAÇÕES E CONTRATOS ADMINISTRATIVOS | 01 | R$ 5.809,83 |
+| GERENTE DO SETOR DE FISCALIZAÇÃO | 01 | R$ 4.700,00 |
+| GERENTE DO SETOR DE ATENDIMENTO E INSCRIÇÃO | 01 | R$ 4.700,00 |
+| COORDENADOR DA COBRANÇA | 01 | R$ 2.754,08 |
+| TOTAL: | 10 |  |
 
 ## ANEXO IV — DESCRIÇÕES DAS ATRIBUIÇÕES, ESPECIFICAÇÕES FUNCIONAIS E REQUISITOS DE INESTIDURA DOS CARGOS
 

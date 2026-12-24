@@ -21,7 +21,14 @@ O REITOR SUBSTITUTO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE
 
 **Art. 1º** Fica homologada a atualização da estrutura organizacional do Campus Ariquemes e da Reitoria, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Setor - Estrutura Organizacional</p></td>      <td rowspan="1" colspan="1"><p>Código Função</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus Ariquemes</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Assistência ao Educando (CAED)</p></td>      <td rowspan="1" colspan="1"><p>FG-1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Departamento de Apoio ao Ensino (DAPE)</p></td>      <td rowspan="1" colspan="1"><p>CD-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Coordenação de Registros Acadêmicos (CRA)</p></td>      <td rowspan="1" colspan="1"><p>FG-1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Departamento de Integração Ensino, Pesquisa e Extensão (DIEPE)</p></td>      <td rowspan="1" colspan="1"><p>CD-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Diretoria de Planejamento e Administração (DPLAD)</p></td>      <td rowspan="1" colspan="1"><p>CD-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reitoria</p></td>      <td rowspan="1" colspan="1"><p>Assessor Especial</p></td>      <td rowspan="1" colspan="1"><p>CD-3</p></td>     </tr>    </tbody>   </table>
+| Unidade | Setor - Estrutura Organizacional | Código Função |
+| --- | --- | --- |
+| Campus Ariquemes | Coordenação de Assistência ao Educando (CAED) | FG-1 |
+|  | Departamento de Apoio ao Ensino (DAPE) | CD-4 |
+|  | Coordenação de Registros Acadêmicos (CRA) | FG-1 |
+|  | Departamento de Integração Ensino, Pesquisa e Extensão (DIEPE) | CD-4 |
+|  | Diretoria de Planejamento e Administração (DPLAD) | CD-3 |
+| Reitoria | Assessor Especial | CD-3 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

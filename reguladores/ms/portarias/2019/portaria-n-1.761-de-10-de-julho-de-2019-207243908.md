@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>MOGI DAS CRUZES</p></td><td><p>HOSPITAL DAS CLÍNICAS LUZIA DE PINHO MELO</p></td><td><p>2080680</p></td><td><p>ESTADUAL</p></td><td><p>14.841</p></td><td><p>26.08 - UTI CORONARIANA TIPO II</p></td><td><p>10</p></td><td><p>2.628.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | MOGI DAS CRUZES | HOSPITAL DAS CLÍNICAS LUZIA DE PINHO MELO | 2080680 | ESTADUAL | 14.841 | 26.08 - UTI CORONARIANA TIPO II | 10 | 2.628.000,00 |

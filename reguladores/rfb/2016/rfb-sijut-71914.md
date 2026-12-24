@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71914/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71914/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71914"
-sha256_texto: "88bd8556cc5878efe28d2d8b70eec756a9180c670db0f8e885187ad359570f90"
+sha256_texto: "a56229a8d1bb1f9f0ba84ba0797200601188ef56342b979789c8d638e3dd175b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 23, de 1º de março de 2016
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 11.220 (onze mil, duzentos e vinte) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			Comercial    			</p>  		</td>  		<td>  			<p>Características  			do Produto    			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.220</p>  		</td>  		<td>  			<p>935</p>  		</td>  		<td>  			<p>Jack  			Daniel´s</p>  		</td>  		<td>  			<p>Uísque  			americano, em caixas de 12 garrafas de 1.000 ml, 40% GL idade até  			8 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca Comercial | Características do Produto |
+| --- | --- | --- | --- |
+| 11.220 | 935 | Jack Daniel´s | Uísque americano, em caixas de 12 garrafas de 1.000 ml, 40% GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

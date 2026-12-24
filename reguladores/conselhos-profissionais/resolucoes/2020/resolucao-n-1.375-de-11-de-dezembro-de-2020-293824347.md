@@ -25,7 +25,10 @@ Art. 1º-Homologar a 1ª Reformulação Orçamentária do exercício 2020, do CR
 
 I - 1ª Reformulação do CRMV - RN
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.357.800,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.361.894,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>22.200,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>18.106,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.380.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.380.000,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 1.357.800,00 | Despesas Corrente | 1.361.894,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 22.200,00 | Despesas de Capital | 18.106,00 |
+| TOTAL | 1.380.000,00 | TOTAL | 1.380.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58256/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58256/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58256"
-sha256_texto: "1a996f9d4ad753b7e9a4e3eb1a270bf404911a1254a8548bff7db885f7bff5df"
+sha256_texto: "68eb7f98900f864d5946e8a48e06bbd8bbde318d10b56222365e5aff9f211209"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 95, de 10 de novembro de 2014
@@ -31,4 +31,8 @@ JOÃO BATISTA BARROS DA SILVA FILHO
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.209.980/0001-04</p>  		</td>  		<td>  			<p>SMIRNOFF  			CAIPIROSKA LIMAO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.209.980/0001-04</p>  		</td>  		<td>  			<p>SMIRNOFF  			CAIPIROSKA FRUTAS VERMELHAS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.209.980/0001-04</p>  		</td>  		<td>  			<p>SMIRNOFF  			CAIPIROSKA MARACUJA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 15.209.980/0001-04 | SMIRNOFF CAIPIROSKA LIMAO | De 671ml até 1000ml | 2208.90.00 | L |
+| 15.209.980/0001-04 | SMIRNOFF CAIPIROSKA FRUTAS VERMELHAS | De 671ml até 1000ml | 2208.90.00 | M |
+| 15.209.980/0001-04 | SMIRNOFF CAIPIROSKA MARACUJA | De 671ml até 1000ml | 2208.90.00 | M |

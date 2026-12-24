@@ -65,7 +65,20 @@ Parágrafo segundo: Passado o prazo de 60 (sessenta) dias referido no caput, ser
 
 Parágrafo primeiro: O valor referido no caput deste artigo poderá ser pago conforme tabela abaixo:
 
-<table><tr></tr><tr><td><p>PESSOA FÍSICA PROPORCIONAL - REINSCRIÇÃO E NOVOS REGISTROS</p></td></tr><tr><td><p>Em até 3 (três) vezes, de acordo com o mês da solicitação e nos seguintes valores:</p></td><td><p>JANEIRO</p></td><td><p>R$ 603,07</p></td></tr><tr><td></td><td><p>FEVEREIRO</p></td><td><p>R$ 552,81</p></td></tr><tr><td></td><td><p>MARÇO</p></td><td><p>R$ 502,56</p></td></tr><tr><td></td><td><p>ABRIL</p></td><td><p>R$ 452,30</p></td></tr><tr><td><p>Em até 2 (duas) vezes, de acordo com o mês da solicitação e nos seguintes valores:</p></td><td><p>MAIO</p></td><td><p>R$ 402,05</p></td></tr><tr><td></td><td><p>JUNHO</p></td><td><p>R$ 351,79</p></td></tr><tr><td></td><td><p>JULHO</p></td><td><p>R$ 301,54</p></td></tr><tr><td></td><td><p>AGOSTO</p></td><td><p>R$ 251,28</p></td></tr><tr><td><p>À vista, em parcela única, de acordo com o mês da solicitação e nos seguintes valores:</p></td><td><p>SETEMBRO</p></td><td><p>R$ 201,02</p></td></tr><tr><td></td><td><p>OUTUBRO</p></td><td><p>R$ 150,77</p></td></tr><tr><td></td><td><p>NOVEMBRO</p></td><td><p>R$ 100,51</p></td></tr><tr><td></td><td><p>DEZEMBRO</p></td><td><p>R$ 50,26</p></td></tr></table>
+| PESSOA FÍSICA PROPORCIONAL - REINSCRIÇÃO E NOVOS REGISTROS |  |  |
+| --- | --- | --- |
+| Em até 3 (três) vezes, de acordo com o mês da solicitação e nos seguintes valores: | JANEIRO | R$ 603,07 |
+|  | FEVEREIRO | R$ 552,81 |
+|  | MARÇO | R$ 502,56 |
+|  | ABRIL | R$ 452,30 |
+| Em até 2 (duas) vezes, de acordo com o mês da solicitação e nos seguintes valores: | MAIO | R$ 402,05 |
+|  | JUNHO | R$ 351,79 |
+|  | JULHO | R$ 301,54 |
+|  | AGOSTO | R$ 251,28 |
+| À vista, em parcela única, de acordo com o mês da solicitação e nos seguintes valores: | SETEMBRO | R$ 201,02 |
+|  | OUTUBRO | R$ 150,77 |
+|  | NOVEMBRO | R$ 100,51 |
+|  | DEZEMBRO | R$ 50,26 |
 
 Parágrafo segundo: A reativação de registro estará condicionada ao cumprimento das obrigações estatutárias e ao pagamento da anuidade (mês/ano) do ano vigente, levando-se em conta a data do requerimento.
 
@@ -99,7 +112,19 @@ IV - Pagamento do valor mencionado no art. 1º, alínea b, em 04 (quatro) vezes,
 
 Parágrafo único: O valor referido no caput deste artigo poderá ser pago conforme tabela abaixo:
 
-<table><tr></tr><tr><td><p>PESSOA JURÍDICA PROPORCIONAL - REINSCRIÇÃO E NOVOS REGISTROS</p></td></tr><tr><td><p>Em até 3 (três) vezes, de acordo com o mês da solicitação e nos seguintes valores:</p></td><td><p>JANEIRO</p></td><td><p>R$ 1.490,40</p></td></tr><tr><td></td><td><p>FEVEREIRO</p></td><td><p>R$ 1.366,20</p></td></tr><tr><td></td><td><p>ABRIL</p></td><td><p>R$ 1.117,80</p></td></tr><tr><td><p>Em até 2 (duas) vezes, de acordo com o mês da solicitação e nos seguintes valores:</p></td><td><p>MAIO</p></td><td><p>R$ 993,60</p></td></tr><tr><td></td><td><p>JUNHO</p></td><td><p>R$ 869,40</p></td></tr><tr><td></td><td><p>JULHO</p></td><td><p>R$ 745,20</p></td></tr><tr><td></td><td><p>AGOSTO</p></td><td><p>R$ 621,00</p></td></tr><tr><td><p>À vista, em parcela única, de acordo com o mês da solicitação e nos seguintes valores:</p></td><td><p>SETEMBRO</p></td><td><p>R$ 496,80</p></td></tr><tr><td></td><td><p>OUTUBRO</p></td><td><p>R$ 372,60</p></td></tr><tr><td></td><td><p>NOVEMBRO</p></td><td><p>R$ 248,40</p></td></tr><tr><td></td><td><p>DEZEMBRO</p></td><td><p>R$ 124,20</p></td></tr></table>
+| PESSOA JURÍDICA PROPORCIONAL - REINSCRIÇÃO E NOVOS REGISTROS |  |  |
+| --- | --- | --- |
+| Em até 3 (três) vezes, de acordo com o mês da solicitação e nos seguintes valores: | JANEIRO | R$ 1.490,40 |
+|  | FEVEREIRO | R$ 1.366,20 |
+|  | ABRIL | R$ 1.117,80 |
+| Em até 2 (duas) vezes, de acordo com o mês da solicitação e nos seguintes valores: | MAIO | R$ 993,60 |
+|  | JUNHO | R$ 869,40 |
+|  | JULHO | R$ 745,20 |
+|  | AGOSTO | R$ 621,00 |
+| À vista, em parcela única, de acordo com o mês da solicitação e nos seguintes valores: | SETEMBRO | R$ 496,80 |
+|  | OUTUBRO | R$ 372,60 |
+|  | NOVEMBRO | R$ 248,40 |
+|  | DEZEMBRO | R$ 124,20 |
 
 **Art. 13** - A Pessoa Jurídica que se registar em até 60 (sessenta) dias após a sua constituição como empresa na Receita Federal, na primeira anuidade, terá desconto de 70% (setenta por cento) sobre o valor integral previsto no art. 1º, alínea b, pago em parcela única.
 

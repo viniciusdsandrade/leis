@@ -33,8 +33,30 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — QUADRO DEMOSTRATIVO DE CARGOS E FUNÇÕES ATUAL
 
-<table><tr></tr><tr><td><p>ÓRGÃO / UNIDADE</p></td><td><p>SIGLA</p></td><td><p>DAS/FCPE/FG</p></td><td><p>DENOMINAÇÃO</p></td><td><p>CÓDIGO</p></td></tr><tr><td><p>10</p></td><td><p>SECRETARIA ESPECIAL DE SAÚDE INDÍGENA</p></td><td><p>SESAI</p></td><td><p>DAS-101.6</p></td><td><p>Secretário</p></td><td><p>35.0001</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>SESAI</p></td><td><p>FG-01</p></td><td><p>Assistente I</p></td><td><p>35.0002</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>SESAI</p></td><td><p>FG-01</p></td><td><p>Assistente I</p></td><td><p>35.0003</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>SESAI</p></td><td><p>FG-01</p></td><td><p>Assistente I</p></td><td><p>35.0004</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>SESAI</p></td><td><p>FG-01</p></td><td><p>Assistente I</p></td><td><p>35.0005</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>SESAI</p></td><td><p>FG-01</p></td><td><p>Assistente I</p></td><td><p>35.0006</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>SESAI</p></td><td><p>DAS-101.4</p></td><td><p>Gerente de Projeto</p></td><td><p>35.0007</p></td></tr><tr><td><p>10.1</p></td><td><p>Gabinete</p></td><td><p>GAB/SESAI</p></td><td><p>FCPE-101.4</p></td><td><p>Chefe de Gabinete</p></td><td><p>35.0008</p></td></tr><tr><td><p>10.1.1</p></td><td><p>Serviço de Apoio Administrativo</p></td><td><p>SEAD/SESAI</p></td><td><p>FCPE-101.1</p></td><td><p>Chefe</p></td><td><p>35.0009</p></td></tr><tr><td><p>10.2</p></td><td><p>Coordenação-Geral de Planejamento e Orçamento</p></td><td><p>CGPO/SESAI</p></td><td><p>DAS-101.4</p></td><td><p>Coordenador-Geral</p></td><td><p>35.0010</p></td></tr></table>
+| ÓRGÃO / UNIDADE | SIGLA | DAS/FCPE/FG | DENOMINAÇÃO | CÓDIGO |  |
+| --- | --- | --- | --- | --- | --- |
+| 10 | SECRETARIA ESPECIAL DE SAÚDE INDÍGENA | SESAI | DAS-101.6 | Secretário | 35.0001 |
+|  |  | SESAI | FG-01 | Assistente I | 35.0002 |
+|  |  | SESAI | FG-01 | Assistente I | 35.0003 |
+|  |  | SESAI | FG-01 | Assistente I | 35.0004 |
+|  |  | SESAI | FG-01 | Assistente I | 35.0005 |
+|  |  | SESAI | FG-01 | Assistente I | 35.0006 |
+|  |  | SESAI | DAS-101.4 | Gerente de Projeto | 35.0007 |
+| 10.1 | Gabinete | GAB/SESAI | FCPE-101.4 | Chefe de Gabinete | 35.0008 |
+| 10.1.1 | Serviço de Apoio Administrativo | SEAD/SESAI | FCPE-101.1 | Chefe | 35.0009 |
+| 10.2 | Coordenação-Geral de Planejamento e Orçamento | CGPO/SESAI | DAS-101.4 | Coordenador-Geral | 35.0010 |
 
 ## ANEXO II — NOVO QUADRO DEMOSTRATIVO DE CARGOS E FUNÇÕES
 
-<table><tr></tr><tr><td><p>ÓRGÃO / UNIDADE</p></td><td><p>SIGLA</p></td><td><p>DAS/FCPE/FG</p></td><td><p>DENOMINAÇÃO</p></td><td><p>CÓDIGO</p></td></tr><tr><td><p>10</p></td><td><p>SECRETARIA ESPECIAL DE SAÚDE INDÍGENA</p></td><td><p>SESAI</p></td><td><p>DAS-101.6</p></td><td><p>Secretário</p></td><td><p>35.0001</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>SESAI</p></td><td><p>FG-01</p></td><td><p>Assistente I</p></td><td><p>35.0002</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>SESAI</p></td><td><p>FG-01</p></td><td><p>Assistente I</p></td><td><p>35.0003</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>SESAI</p></td><td><p>FG-01</p></td><td><p>Assistente I</p></td><td><p>35.0004</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>SESAI</p></td><td><p>FG-01</p></td><td><p>Assistente I</p></td><td><p>35.0005</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>SESAI</p></td><td><p>FG-01</p></td><td><p>Assistente I</p></td><td><p>35.0006</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>SESAI</p></td><td><p>FCPE-101.4</p></td><td><p>Gerente de Projeto</p></td><td><p>35.0007</p></td></tr><tr><td><p>10.1</p></td><td><p>Gabinete</p></td><td><p>GAB/SESAI</p></td><td><p>DAS-101.4</p></td><td><p>Chefe de Gabinete</p></td><td><p>35.0008</p></td></tr><tr><td><p>10.1.1</p></td><td><p>Serviço de Apoio Administrativo</p></td><td><p>SEAD/SESAI</p></td><td><p>FCPE-101.1</p></td><td><p>Chefe</p></td><td><p>35.0009</p></td></tr><tr><td><p>10.2</p></td><td><p>Coordenação-Geral de Planejamento e Orçamento</p></td><td><p>CGPO/SESAI</p></td><td><p>DAS-101.4</p></td><td><p>Coordenador-Geral</p></td><td><p>35.0010</p></td></tr></table>
+| ÓRGÃO / UNIDADE | SIGLA | DAS/FCPE/FG | DENOMINAÇÃO | CÓDIGO |  |
+| --- | --- | --- | --- | --- | --- |
+| 10 | SECRETARIA ESPECIAL DE SAÚDE INDÍGENA | SESAI | DAS-101.6 | Secretário | 35.0001 |
+|  |  | SESAI | FG-01 | Assistente I | 35.0002 |
+|  |  | SESAI | FG-01 | Assistente I | 35.0003 |
+|  |  | SESAI | FG-01 | Assistente I | 35.0004 |
+|  |  | SESAI | FG-01 | Assistente I | 35.0005 |
+|  |  | SESAI | FG-01 | Assistente I | 35.0006 |
+|  |  | SESAI | FCPE-101.4 | Gerente de Projeto | 35.0007 |
+| 10.1 | Gabinete | GAB/SESAI | DAS-101.4 | Chefe de Gabinete | 35.0008 |
+| 10.1.1 | Serviço de Apoio Administrativo | SEAD/SESAI | FCPE-101.1 | Chefe | 35.0009 |
+| 10.2 | Coordenação-Geral de Planejamento e Orçamento | CGPO/SESAI | DAS-101.4 | Coordenador-Geral | 35.0010 |

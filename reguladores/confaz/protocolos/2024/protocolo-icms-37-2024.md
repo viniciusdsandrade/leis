@@ -33,7 +33,8 @@ P R O T O C O L O
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>32</p> </td> <td> <p>LD Celulose S.A</p> </td> <td> <p>29.627.430/0002-09</p> </td> <td> <p>003.496993.0040</p> </td> <td> <p>MG</p> </td> </tr></tbody></table>
+| 32 | LD Celulose S.A | 29.627.430/0002-09 | 003.496993.0040 | MG |
+| --- | --- | --- | --- | --- |
 
 ”.
 

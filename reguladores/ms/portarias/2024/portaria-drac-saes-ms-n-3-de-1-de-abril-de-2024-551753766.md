@@ -27,17 +27,49 @@ Considerando o constante dos autos do processo nº 25000.037814/2024-14, resolve
 
 Unimed Belo Horizonte Cooperativa de Trabalho Médico (Unimed-BH) - ANS 34.388-9
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaine Cristina de Carvalho</p></td>      <td rowspan="1" colspan="1"><p>COREN - MG 113.987</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Elaine Cristina de Carvalho | COREN - MG 113.987 |
 
 GEAP Autogestão em Saúde - ANS 32308-0
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alexandre Pereira da Sila</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 000.293.027</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amanda Martildes de Figueiredo Gomes</p></td>      <td rowspan="1" colspan="1"><p>COREN - PB 000.319.349</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Camila Garcia Perini</p></td>      <td rowspan="1" colspan="1"><p>CRM - SC 020732</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Camila Pereira de Sousa</p></td>      <td rowspan="1" colspan="1"><p>COREN - DF 000.794.784</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Clara Myrla de Oliveira Wanderley Moura</p></td>      <td rowspan="1" colspan="1"><p>COREN - CE 000.420.789</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Clarissa Dantas Godoy</p></td>      <td rowspan="1" colspan="1"><p>CRM - DF 28222</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dayana da Silva Pereira</p></td>      <td rowspan="1" colspan="1"><p>COREN - DF 000.557.928</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernando Sales Filho</p></td>      <td rowspan="1" colspan="1"><p>CRM - RJ 52-89884-8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Francisco Thiago Andrade Barros</p></td>      <td rowspan="1" colspan="1"><p>CRM - CE 12129</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gustavo Tanus Simionatto</p></td>      <td rowspan="1" colspan="1"><p>CRM - DF 015655</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lindsay de Freitas Moura Bueno</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.518.153</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciana Tavares Lourenço Siva</p></td>      <td rowspan="1" colspan="1"><p>CRM - AM 10788</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ludimyla Mariá Ramos Costa</p></td>      <td rowspan="1" colspan="1"><p>CRM - MG 70254</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcos Rafael Campos Lopes</p></td>      <td rowspan="1" colspan="1"><p>COREN - AM 000.599.882</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mariana Guimaraes Teles Franco</p></td>      <td rowspan="1" colspan="1"><p>CRM - DF 26792</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Michelle Amaral Gehrke</p></td>      <td rowspan="1" colspan="1"><p>CRM - PA 19298</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Naiana Queiroz de Freitas</p></td>      <td rowspan="1" colspan="1"><p>COREN - CE 000.346-994</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Patricia Lyana Cardoso dos Santos</p></td>      <td rowspan="1" colspan="1"><p>COREN - AL 000.389.231</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paula Jucihellen de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>COREN - AC 000.642.642</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sabrina Lima Cardoso</p></td>      <td rowspan="1" colspan="1"><p>COREN - DF 000.800.507</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Thamillis Alves da Silva</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.536.596</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Victor Andre Vargas Gonçalves</p></td>      <td rowspan="1" colspan="1"><p>CRM - AC 0002786</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Alexandre Pereira da Sila | COREN - RJ 000.293.027 |
+| Amanda Martildes de Figueiredo Gomes | COREN - PB 000.319.349 |
+| Camila Garcia Perini | CRM - SC 020732 |
+| Camila Pereira de Sousa | COREN - DF 000.794.784 |
+| Clara Myrla de Oliveira Wanderley Moura | COREN - CE 000.420.789 |
+| Clarissa Dantas Godoy | CRM - DF 28222 |
+| Dayana da Silva Pereira | COREN - DF 000.557.928 |
+| Fernando Sales Filho | CRM - RJ 52-89884-8 |
+| Francisco Thiago Andrade Barros | CRM - CE 12129 |
+| Gustavo Tanus Simionatto | CRM - DF 015655 |
+| Lindsay de Freitas Moura Bueno | COREN - SP 000.518.153 |
+| Luciana Tavares Lourenço Siva | CRM - AM 10788 |
+| Ludimyla Mariá Ramos Costa | CRM - MG 70254 |
+| Marcos Rafael Campos Lopes | COREN - AM 000.599.882 |
+| Mariana Guimaraes Teles Franco | CRM - DF 26792 |
+| Michelle Amaral Gehrke | CRM - PA 19298 |
+| Naiana Queiroz de Freitas | COREN - CE 000.346-994 |
+| Patricia Lyana Cardoso dos Santos | COREN - AL 000.389.231 |
+| Paula Jucihellen de Oliveira | COREN - AC 000.642.642 |
+| Sabrina Lima Cardoso | COREN - DF 000.800.507 |
+| Thamillis Alves da Silva | COREN - SP 000.536.596 |
+| Victor Andre Vargas Gonçalves | CRM - AC 0002786 |
 
 2º - Descadastrar os profissionais de saúde, da atribuição de auditores da Operadora de Plano e Seguro de Saúde abaixo relacionados:
 
 GEAP - Auto Gestão em Saúde - ANS 32308-0
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Camila Brito Rocha</p></td>      <td rowspan="1" colspan="1"><p>COREN - DF 000.688.238</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniel Piragibe Murai</p></td>      <td rowspan="1" colspan="1"><p>CRM - RR 1987</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edyla Cavalcanti Dourado</p></td>      <td rowspan="1" colspan="1"><p>COREN - PE 000.288.428</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hilton da Cruz Bueno</p></td>      <td rowspan="1" colspan="1"><p>COREN - PR 000.238.265</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janaina Figueira Senra</p></td>      <td rowspan="1" colspan="1"><p>COREN - RJ 368.799</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucas Dutra Leite</p></td>      <td rowspan="1" colspan="1"><p>CRM - RR 2152</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Camila Brito Rocha | COREN - DF 000.688.238 |
+| Daniel Piragibe Murai | CRM - RR 1987 |
+| Edyla Cavalcanti Dourado | COREN - PE 000.288.428 |
+| Hilton da Cruz Bueno | COREN - PR 000.238.265 |
+| Janaina Figueira Senra | COREN - RJ 368.799 |
+| Lucas Dutra Leite | CRM - RR 2152 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

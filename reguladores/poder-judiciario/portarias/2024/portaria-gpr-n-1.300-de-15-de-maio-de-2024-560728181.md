@@ -23,7 +23,10 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, em 
 
 **Art. 1º** Remanejar as funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5893</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Secretaria Judiciária- SEJU</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Secretaria de Gestão de Pessoas - SEGP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5883</p></td>      <td rowspan="1" colspan="1"><p>FC-03 do Gabinete da Presidência -GPR</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Secretaria de Gestão de Pessoas - SEGP</p></td>     </tr>    </tbody>   </table>
+| item | código FC | origem (nível, descrição e localização FC) | destino (nível, descrição e localização FC) |
+| --- | --- | --- | --- |
+| 1 | 5893 | FC-05 da Secretaria Judiciária- SEJU | FC-05 da Secretaria de Gestão de Pessoas - SEGP |
+| 2 | 5883 | FC-03 do Gabinete da Presidência -GPR | FC-03 da Secretaria de Gestão de Pessoas - SEGP |
 
 **Art. 2º** A destinação de funções comissionadas não implica aumento da lotação das unidades.
 

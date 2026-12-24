@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64343/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64343/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64343"
-sha256_texto: "6e9cb0e2374b3a64a2b01171e4b89e6ae35dc1809720ec6977a34f5fab8b2899"
+sha256_texto: "865d6fd3261c84a761b2caca250a98ccae86b574960cda74fd0292cf8426b593"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 27, de 20 de maio de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ, no uso da atribuição que 
 
 1\. Incluir no Registro de Ajudante de Despachante Aduaneiro a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SERGIO  			LUIZ SIMÕES</p>  		</td>  		<td>  			<p>011.558.878-85</p>  		</td>  		<td>  			<p>13839.720627/2015-64</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| SERGIO LUIZ SIMÕES | 011.558.878-85 | 13839.720627/2015-64 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

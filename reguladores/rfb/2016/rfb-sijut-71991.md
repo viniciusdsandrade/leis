@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71991/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71991/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71991"
-sha256_texto: "7860456eb431cd21693ca7c1a9f58ed29d53ccd8b80e1783a55dff7dde9b46b6"
+sha256_texto: "84c0986075e2f8dad1b2fe1035381bed21b1fe7cb5067f1a0ce52f0bce87546c"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/STS nº 7, de 4 de março de 2016
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuições que 
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>M.A.  			DE FREITAS ANDRADE - ESTRUTURAS - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>13.705.605/0001-20</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | M.A. DE FREITAS ANDRADE - ESTRUTURAS - ME |
+| --- | --- |
+| CNPJ | 13.705.605/0001-20 |
 
 Art. 2~~º~~ - Os efeitos da exclusão dar-se-ão a partir de dia 01/01/2012, impedindo nova opção pelo Simples Nacional pelos 3 (três) anos-calendário subsequentes, conforme disposto § 1~~º~~ do artigo 29 da Lei Complementar n~~º~~ 123/2006.
 

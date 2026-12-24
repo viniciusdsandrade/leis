@@ -21,7 +21,15 @@ O MINISTRO DE ESTADO DO TRABALHO, no uso das atribuições que lhe conferem o ar
 
 **Art. 1º** Autorizar a alteração de dados cadastrais para o Cadastro Nacional de Pessoas Jurídicas - CNPJ do Ministério do Trabalho, em sua filial Superintendência Regional do Trabalho no Estado do Pará, tendo em vista a alteração do endereço comercial.
 
-<table><tr></tr><tr><td><p>CNPJ: 23.612.685/0037-33</p><p>ENDEREÇO: TRAVESSA NOVE DE JANEIRO, Nº.1569</p><p>BAIRRO: SÃO BRÁS</p><p>CEP: 66.060-575</p><p>BELÉM/PA</p></td></tr></table>
+CNPJ: 23.612.685/0037-33
+
+ENDEREÇO: TRAVESSA NOVE DE JANEIRO, Nº.1569
+
+BAIRRO: SÃO BRÁS
+
+CEP: 66.060-575
+
+BELÉM/PA
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

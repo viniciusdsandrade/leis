@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56492/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56492/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56492"
-sha256_texto: "9bf15ba1c5db2a161d08af3525d5fea644964755213f47a4dcb9cd1ffc5b82b7"
+sha256_texto: "bb7f2e59373ac552139a422fbcaa92f1e0e129be463bb615a0b4b358e7eb0037"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STM nº 46, de 22 de setembro de 2014
@@ -27,6 +27,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTA MARIA - RS, no uso da atribuiç
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Inscrição:</p>  		</td>  		<td>  			<p>Pessoa  			Jurídica:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.680.554/0001-40</p>  		</td>  		<td>  			<p>DARCI  			DE OLIVEIRA – BAZAR ME</p>  		</td>  	</tr>  </table>
+| Inscrição: | Pessoa Jurídica: |
+| --- | --- |
+| 01.680.554/0001-40 | DARCI DE OLIVEIRA – BAZAR ME |
 
 ARAQUÉM FERREIRA BRUM

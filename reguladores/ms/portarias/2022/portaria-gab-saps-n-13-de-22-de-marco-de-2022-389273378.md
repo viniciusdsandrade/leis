@@ -151,7 +151,11 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Especialistas/Pesquisadores</p></td>      <td rowspan="1" colspan="1"><p>Formação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Keiko Miyasaki Teruya</p></td>      <td rowspan="1" colspan="1"><p>Medicina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elsa Regina Justo Giugliani</p></td>      <td rowspan="1" colspan="1"><p>Medicina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vilneide Maria Santos Braga Diegues Serva</p></td>      <td rowspan="1" colspan="1"><p>Medicina</p></td>     </tr>    </tbody>   </table>
+| Especialistas/Pesquisadores | Formação |
+| --- | --- |
+| Keiko Miyasaki Teruya | Medicina |
+| Elsa Regina Justo Giugliani | Medicina |
+| Vilneide Maria Santos Braga Diegues Serva | Medicina |
 
 ## ANEXO II — DECLARAÇÃO DE AUSÊNCIA DE CONFLITO INTERESSES
 

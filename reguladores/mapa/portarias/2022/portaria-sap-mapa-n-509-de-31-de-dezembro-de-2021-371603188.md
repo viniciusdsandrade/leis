@@ -23,7 +23,13 @@ O SECRETÁRIO DE AQUICULTURA E PESCA DO MINISTÉRIO AGRICULTURA, PECUÁRIA E ABA
 
 **Art. 1º** Ficam proibidos no estado do Amazonas a captura, o transporte e a comercialização de indivíduos das espécies abaixo relacionadas cujos comprimentos totais sejam inferiores a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME VULGAR</p></td>      <td rowspan="1" colspan="1"><p>NOME CIENTÍFICO</p></td>      <td rowspan="1" colspan="1"><p>TAMANHO MÍNIMO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aruanã branca</p><p>Aruanã preta</p></td>      <td rowspan="1" colspan="1"><p><em>Osteoglossum bicirrhosum</em></p><p><em>Osteoglossum ferreirai</em></p></td>      <td rowspan="1" colspan="1"><p>50 cm</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curimatã</p></td>      <td rowspan="1" colspan="1"><p><em>Prochilodus nigricans</em></p></td>      <td rowspan="1" colspan="1"><p>25 cm</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jaraqui-escama-grossa</p><p>Jaraqui-escama-fina</p></td>      <td rowspan="1" colspan="1"><p><em>Semaprochilodus insignis</em></p><p><em>Semaprochilodus taeniurus</em></p></td>      <td rowspan="1" colspan="1"><p>20 cm</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pacu</p></td>      <td rowspan="1" colspan="1"><p><em>Mylossoma spp.</em></p></td>      <td rowspan="1" colspan="1"><p>15 cm</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tucunaré</p></td>      <td rowspan="1" colspan="1"><p><em>Cichla spp.</em></p></td>      <td rowspan="1" colspan="1"><p>25 cm</p></td>     </tr>    </tbody>   </table>
+| NOME VULGAR | NOME CIENTÍFICO | TAMANHO MÍNIMO |
+| --- | --- | --- |
+| Aruanã branca<br>Aruanã preta | *Osteoglossum bicirrhosum*<br>*Osteoglossum ferreirai* | 50 cm |
+| Curimatã | *Prochilodus nigricans* | 25 cm |
+| Jaraqui-escama-grossa<br>Jaraqui-escama-fina | *Semaprochilodus insignis*<br>*Semaprochilodus taeniurus* | 20 cm |
+| Pacu | *Mylossoma spp.* | 15 cm |
+| Tucunaré | *Cichla spp.* | 25 cm |
 
 **§1º** Para efeito de mensuração, define-se como o comprimento total - CT, a distância tomada entre a ponta do focinho e a extremidade da nadadeira caudal, em centímetros.
 

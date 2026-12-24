@@ -271,7 +271,8 @@ Matrícula SIAPE: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 1\. Identificação dos responsáveis pelo transporte:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>ASSINATURA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| NOME | CPF | ATIVIDADE | ASSINATURA |
+| --- | --- | --- | --- |
 
 2\. Identificação do material sigiloso e ateste de integridade do invólucro na expedição:
 
@@ -287,13 +288,15 @@ Lacre Nº: \_\_\_\_\_\_\_\_\_\_\_
 
 Responsável pela expedição:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>ASSINATURA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| NOME | CPF | ASSINATURA |
+| --- | --- | --- |
 
 Material sigiloso entregue para transporte às \_\_\_h e \_\_\_ min. do dia \_\_\_\_ / \_\_\_\_ / \_\_\_\_
 
 Testemunhas que atestam a integridade do invólucro, a data e horário da RETIRADA do material sigiloso entregue à equipe responsável pelo transporte cujos selo de segurança e lacres, caso seja malote de segurança, têm exatamente a numeração supracitada.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>ASSINATURA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| NOME | CPF | ASSINATURA |
+| --- | --- | --- |
 
 3\. Atesto de integridade de invólucro na entrega:
 
@@ -303,7 +306,8 @@ Assinatura do responsável pelo recebimento: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
 
 Testemunhas que atestam a integridade do invólucro, a data e horário da ENTREGA e a lacração do material sigiloso entregue ao responsável pelo recebimento cujos lacres têm exatamente a numeração supracitada item "2" desse Termo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>Assinatura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| NOME | CPF | Assinatura |
+| --- | --- | --- |
 
 Atesta-se que o material foi retirado nas dependências do Ambiente Físico Integrado de Segurança - AFIS do Inep, no SIG Quadra 04 Lote 327 - Zona Industrial, CEP: 70610-908, Brasília - DF, lacrado e entregue nas dependências da XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX, integro e inviolado.
 

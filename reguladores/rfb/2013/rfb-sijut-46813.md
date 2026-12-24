@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46813/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46813/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46813"
-sha256_texto: "aa3a4421b4b065f63d5c77af22acfd51e4b85b39b8a607bec1d301788c217ddd"
+sha256_texto: "b1370d8f291721fe5b09c0f038fe67d0d4663692f1f9cac12442ed67e6136673"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 346, de 9 de outubro de 2013
@@ -25,7 +25,9 @@ A INSPETORA-CHEFE ADJUNTA DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEI
 
 **Art. 1º** Incluído como Ajudante de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>LEANDRO DA SILVA VITAL</p>    </td>    <td>    <p>099.620.047-99</p>    </td>    <td>    <p>10074.722855/2013-16</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| LEANDRO DA SILVA VITAL | 099.620.047-99 | 10074.722855/2013-16 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

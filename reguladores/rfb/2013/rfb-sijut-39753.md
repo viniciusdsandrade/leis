@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39753/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39753/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39753"
-sha256_texto: "22fc37377e77ddb3581cdbac909b545dc70cd8e645bf664a29519008e0cf155e"
+sha256_texto: "c56362c0ca6973d11cb8dff269f8a6aa4b3aac4ae8edaf45d015230099c2a71b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 28, de 22 de fevereiro de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU-PR, no uso da competê
 
 **Art. 1º** Com fundamento no artigo 810 do Decreto nº 6.759, de 2009, alterado pelo Decreto nº 7.213, de 2010, ficam inscritas no Registro de Despachante Aduaneiro, com sua automática exclusão do Registro de Ajudante as seguintes pessoas físicas:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>MARJORIE DE SOUZA ALVES    CORDEIRO </p>    </td>    <td>    <p>005.613.099-65 </p>    </td>    <td>    <p>12457.737.060/2012-44 </p>    </td>   </tr>   <tr>    <td>    <p>ONOFRE SOUZA DA SILVA </p>    </td>    <td>    <p>008.397.759-70 </p>    </td>    <td>    <p>12457.737.063/2012-88 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| MARJORIE DE SOUZA ALVES CORDEIRO | 005.613.099-65 | 12457.737.060/2012-44 |
+| ONOFRE SOUZA DA SILVA | 008.397.759-70 | 12457.737.063/2012-88 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

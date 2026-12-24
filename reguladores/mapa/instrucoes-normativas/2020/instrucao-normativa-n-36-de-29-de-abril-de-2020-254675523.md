@@ -35,20 +35,115 @@ TEREZA CRISTINA CORREA DA COSTA DIAS
 
 Região do Estado do Amazonas compreende: Os municípios de Apuí, Boca do Acre, Canutama, Eirunepé, Envira, Guajará, Humaitá, Itamarati, Ipixuna, Lábrea, Manicoré, Novo Aripuanã, Pauini e parte do município de Tapauá, definida pelos polígonos cujos vértices têm as coordenadas georreferenciadas discriminadas abaixo, referenciadas no sistema SIRGAS 2000:
 
-<table><tr></tr><tr><td><p>Município de Tapauá</p></td></tr><tr><td><p>Ponto</p></td><td><p>Latitude</p></td><td><p>Longitude</p></td></tr><tr><td><p>P01</p></td><td><p>-5,27623886388889</p></td><td><p>-62,291755475</p></td></tr><tr><td><p>P02</p></td><td><p>-5,45993149235797</p></td><td><p>-62,102819697</p></td></tr><tr><td><p>P03</p></td><td><p>-5,7173219785726</p></td><td><p>-62,266294945829</p></td></tr><tr><td><p>P04</p></td><td><p>-5,81783530238107</p></td><td><p>-62,332066308</p></td></tr><tr><td><p>P05</p></td><td><p>-5,97263566639104</p></td><td><p>-62,4926291639999</p></td></tr><tr><td><p>P06</p></td><td><p>-5,9290738766043</p></td><td><p>-62,4369518600906</p></td></tr><tr><td><p>P07</p></td><td><p>-6,18810614140488</p></td><td><p>-62,644985662</p></td></tr><tr><td><p>P08</p></td><td><p>-6,09505038439893</p></td><td><p>-62,5674637719999</p></td></tr><tr><td><p>P09</p></td><td><p>-6,27512987841053</p></td><td><p>-62,741545411</p></td></tr><tr><td><p>P10</p></td><td><p>-6,54445835242793</p></td><td><p>-62,9416136959999</p></td></tr><tr><td><p>P11</p></td><td><p>-6,51509213989242</p></td><td><p>-62,9213142985773</p></td></tr><tr><td><p>P12</p></td><td><p>-6,42882074242048</p></td><td><p>-62,862737991</p></td></tr><tr><td><p>P13</p></td><td><p>-6,69351977407341</p></td><td><p>-62,973642427203</p></td></tr><tr><td><p>P14</p></td><td><p>-6,84401326444709</p></td><td><p>-63,049680531</p></td></tr><tr><td><p>P15</p></td><td><p>-6,6622371673584</p></td><td><p>-63,4004821777344</p></td></tr><tr><td><p>P16</p></td><td><p>-5,94640827178955</p></td><td><p>-62,8293724060059</p></td></tr></table>
+| Município de Tapauá |  |  |
+| --- | --- | --- |
+| Ponto | Latitude | Longitude |
+| P01 | -5,27623886388889 | -62,291755475 |
+| P02 | -5,45993149235797 | -62,102819697 |
+| P03 | -5,7173219785726 | -62,266294945829 |
+| P04 | -5,81783530238107 | -62,332066308 |
+| P05 | -5,97263566639104 | -62,4926291639999 |
+| P06 | -5,9290738766043 | -62,4369518600906 |
+| P07 | -6,18810614140488 | -62,644985662 |
+| P08 | -6,09505038439893 | -62,5674637719999 |
+| P09 | -6,27512987841053 | -62,741545411 |
+| P10 | -6,54445835242793 | -62,9416136959999 |
+| P11 | -6,51509213989242 | -62,9213142985773 |
+| P12 | -6,42882074242048 | -62,862737991 |
+| P13 | -6,69351977407341 | -62,973642427203 |
+| P14 | -6,84401326444709 | -63,049680531 |
+| P15 | -6,6622371673584 | -63,4004821777344 |
+| P16 | -5,94640827178955 | -62,8293724060059 |
 
 ## ANEXO II
 
 Região do Estado do Mato Grosso compreende: Os municípios de Rondolândia e partes dos municípios de Aripuanã, Colniza, Comodoro e Juína definidas pelos polígonos cujos vértices têm as coordenadas georreferenciadas discriminadas abaixo, referenciadas no sistema SIRGAS 2000.
 
-<table><tr></tr><tr><td><p>Município de Aripuanã</p></td></tr><tr><td><p>Ponto</p></td><td><p>Latitude</p></td><td><p>Longitude</p></td></tr><tr><td><p>P01</p></td><td><p>-10,33103</p></td><td><p>-60,60122</p></td></tr><tr><td><p>P02</p></td><td><p>-10,29175</p></td><td><p>-60,59999</p></td></tr><tr><td><p>P03</p></td><td><p>-10,26107</p></td><td><p>-60,54476</p></td></tr><tr><td><p>P04</p></td><td><p>-10,21688</p></td><td><p>-60,55826</p></td></tr><tr><td><p>P05</p></td><td><p>-10,21443</p></td><td><p>-60,52021</p></td></tr><tr><td><p>P06</p></td><td><p>-10,25984</p></td><td><p>-60,49812</p></td></tr><tr><td><p>P07</p></td><td><p>-10,25616</p></td><td><p>-60,29068</p></td></tr><tr><td><p>P08</p></td><td><p>-10,62193</p></td><td><p>-60,19126</p></td></tr><tr><td><p>P09</p></td><td><p>-10,65875</p></td><td><p>-60,44656</p></td></tr><tr><td><p>P10</p></td><td><p>-10,71522</p></td><td><p>-60,46989</p></td></tr></table>
+| Município de Aripuanã |  |  |
+| --- | --- | --- |
+| Ponto | Latitude | Longitude |
+| P01 | -10,33103 | -60,60122 |
+| P02 | -10,29175 | -60,59999 |
+| P03 | -10,26107 | -60,54476 |
+| P04 | -10,21688 | -60,55826 |
+| P05 | -10,21443 | -60,52021 |
+| P06 | -10,25984 | -60,49812 |
+| P07 | -10,25616 | -60,29068 |
+| P08 | -10,62193 | -60,19126 |
+| P09 | -10,65875 | -60,44656 |
+| P10 | -10,71522 | -60,46989 |
 
-<table><tr></tr><tr><td><p>Município de Colniza:</p></td></tr><tr><td><p>Ponto</p></td><td><p>Latitude</p></td><td><p>Longitude</p></td></tr><tr><td><p>P01</p></td><td><p>-8,80167</p></td><td><p>-61,57579</p></td></tr><tr><td><p>P02</p></td><td><p>-8,79921</p></td><td><p>-60,85161</p></td></tr><tr><td><p>P03</p></td><td><p>-8,87777</p></td><td><p>-60,81234</p></td></tr><tr><td><p>P04</p></td><td><p>-8,91459</p></td><td><p>-60,82093</p></td></tr><tr><td><p>P05</p></td><td><p>-8,96859</p></td><td><p>-60,76201</p></td></tr><tr><td><p>P06</p></td><td><p>-9,02628</p></td><td><p>-60,75833</p></td></tr><tr><td><p>P07</p></td><td><p>-9,00664</p></td><td><p>-60,72519</p></td></tr><tr><td><p>P08</p></td><td><p>-9,11343</p></td><td><p>-60,68714</p></td></tr><tr><td><p>P09</p></td><td><p>-9,1613</p></td><td><p>-60,74237</p></td></tr><tr><td><p>P10</p></td><td><p>-9,35032</p></td><td><p>-60,63436</p></td></tr><tr><td><p>P11</p></td><td><p>-9,49516</p></td><td><p>-60,58772</p></td></tr><tr><td><p>P12</p></td><td><p>-9,55898</p></td><td><p>-60,59999</p></td></tr><tr><td><p>P13</p></td><td><p>-9,63631</p></td><td><p>-60,65523</p></td></tr><tr><td><p>P14</p></td><td><p>-9,69646</p></td><td><p>-60,75342</p></td></tr><tr><td><p>P15</p></td><td><p>-9,83393</p></td><td><p>-60,92066</p></td></tr><tr><td><p>P16</p></td><td><p>-9,9714</p></td><td><p>-61,07408</p></td></tr><tr><td><p>P17</p></td><td><p>-10,05486</p></td><td><p>-61,12686</p></td></tr><tr><td><p>P18</p></td><td><p>-9,95176</p></td><td><p>-61,29134</p></td></tr><tr><td><p>P19</p></td><td><p>-10,02663</p></td><td><p>-61,25697</p></td></tr><tr><td><p>P20</p></td><td><p>-10,04259</p></td><td><p>-61,36744</p></td></tr><tr><td><p>P21</p></td><td><p>-9,9984</p></td><td><p>-61,5405</p></td></tr></table>
+| Município de Colniza: |  |  |
+| --- | --- | --- |
+| Ponto | Latitude | Longitude |
+| P01 | -8,80167 | -61,57579 |
+| P02 | -8,79921 | -60,85161 |
+| P03 | -8,87777 | -60,81234 |
+| P04 | -8,91459 | -60,82093 |
+| P05 | -8,96859 | -60,76201 |
+| P06 | -9,02628 | -60,75833 |
+| P07 | -9,00664 | -60,72519 |
+| P08 | -9,11343 | -60,68714 |
+| P09 | -9,1613 | -60,74237 |
+| P10 | -9,35032 | -60,63436 |
+| P11 | -9,49516 | -60,58772 |
+| P12 | -9,55898 | -60,59999 |
+| P13 | -9,63631 | -60,65523 |
+| P14 | -9,69646 | -60,75342 |
+| P15 | -9,83393 | -60,92066 |
+| P16 | -9,9714 | -61,07408 |
+| P17 | -10,05486 | -61,12686 |
+| P18 | -9,95176 | -61,29134 |
+| P19 | -10,02663 | -61,25697 |
+| P20 | -10,04259 | -61,36744 |
+| P21 | -9,9984 | -61,5405 |
 
-<table><tr></tr><tr><td><p>Município de Comorodo (região 1):</p></td></tr><tr><td><p>Ponto</p></td><td><p>Latitude</p></td><td><p>Longitude</p></td></tr><tr><td><p>P01</p></td><td><p>-12,33953</p></td><td><p>-59,76694</p></td></tr><tr><td><p>P02</p></td><td><p>-12,35267</p></td><td><p>-59,71505</p></td></tr><tr><td><p>P03</p></td><td><p>-12,48405</p></td><td><p>-59,75972</p></td></tr><tr><td><p>P04</p></td><td><p>-12,7028</p></td><td><p>-59,90292</p></td></tr><tr><td><p>P05</p></td><td><p>-12,76258</p></td><td><p>-60,00803</p></td></tr><tr><td><p>P06</p></td><td><p>-12,77112</p></td><td><p>-60,02971</p></td></tr><tr><td><p>P07</p></td><td><p>-12,79198</p></td><td><p>-60,05533</p></td></tr><tr><td><p>P08</p></td><td><p>-12,79329</p></td><td><p>-60,07454</p></td></tr></table>
+| Município de Comorodo (região 1): |  |  |
+| --- | --- | --- |
+| Ponto | Latitude | Longitude |
+| P01 | -12,33953 | -59,76694 |
+| P02 | -12,35267 | -59,71505 |
+| P03 | -12,48405 | -59,75972 |
+| P04 | -12,7028 | -59,90292 |
+| P05 | -12,76258 | -60,00803 |
+| P06 | -12,77112 | -60,02971 |
+| P07 | -12,79198 | -60,05533 |
+| P08 | -12,79329 | -60,07454 |
 
-<table><tr></tr><tr><td><p>Município de Comorodo (região 2):</p></td></tr><tr><td><p>Ponto</p></td><td><p>Latitude</p></td><td><p>Longitude</p></td></tr><tr><td><p>P01</p></td><td><p>-13,04752</p></td><td><p>-60,24287</p></td></tr><tr><td><p>P02</p></td><td><p>-13,0664</p></td><td><p>-60,20658</p></td></tr><tr><td><p>P03</p></td><td><p>-13,10303</p></td><td><p>-60,1624</p></td></tr><tr><td><p>P04</p></td><td><p>-13,1339</p></td><td><p>-60,22465</p></td></tr><tr><td><p>P05</p></td><td><p>-13,11863</p></td><td><p>-60,27966</p></td></tr></table>
+| Município de Comorodo (região 2): |  |  |
+| --- | --- | --- |
+| Ponto | Latitude | Longitude |
+| P01 | -13,04752 | -60,24287 |
+| P02 | -13,0664 | -60,20658 |
+| P03 | -13,10303 | -60,1624 |
+| P04 | -13,1339 | -60,22465 |
+| P05 | -13,11863 | -60,27966 |
 
-<table><tr></tr><tr><td><p>Município de Comorodo (região 3):</p></td></tr><tr><td><p>Ponto</p></td><td><p>Latitude</p></td><td><p>Longitude</p></td></tr><tr><td><p>P01</p></td><td><p>-13,21733</p></td><td><p>-60,3199</p></td></tr><tr><td><p>P02</p></td><td><p>-13,24541</p></td><td><p>-60,23943</p></td></tr><tr><td><p>P03</p></td><td><p>-13,30256</p></td><td><p>-60,2391</p></td></tr><tr><td><p>P04</p></td><td><p>-13,3001</p></td><td><p>-60,28245</p></td></tr><tr><td><p>P05</p></td><td><p>-13,29616</p></td><td><p>-60,29313</p></td></tr><tr><td><p>P06</p></td><td><p>-13,28138</p></td><td><p>-60,30889</p></td></tr><tr><td><p>P07</p></td><td><p>-13,34313</p></td><td><p>-60,34273</p></td></tr><tr><td><p>P08</p></td><td><p>-13,34707</p></td><td><p>-60,35439</p></td></tr><tr><td><p>P09</p></td><td><p>-13,33639</p></td><td><p>-60,36391</p></td></tr><tr><td><p>P10</p></td><td><p>-13,32457</p></td><td><p>-60,37229</p></td></tr></table>
+| Município de Comorodo (região 3): |  |  |
+| --- | --- | --- |
+| Ponto | Latitude | Longitude |
+| P01 | -13,21733 | -60,3199 |
+| P02 | -13,24541 | -60,23943 |
+| P03 | -13,30256 | -60,2391 |
+| P04 | -13,3001 | -60,28245 |
+| P05 | -13,29616 | -60,29313 |
+| P06 | -13,28138 | -60,30889 |
+| P07 | -13,34313 | -60,34273 |
+| P08 | -13,34707 | -60,35439 |
+| P09 | -13,33639 | -60,36391 |
+| P10 | -13,32457 | -60,37229 |
 
-<table><tr></tr><tr><td><p>Município de Juína:</p></td></tr><tr><td><p>Ponto</p></td><td><p>Latitude</p></td><td><p>Longitude</p></td></tr><tr><td><p>P01</p></td><td><p>-12,09944</p></td><td><p>-59,91018</p></td></tr><tr><td><p>P02</p></td><td><p>-12,08901</p></td><td><p>-59,85341</p></td></tr><tr><td><p>P03</p></td><td><p>-12,10036</p></td><td><p>-59,77915</p></td></tr><tr><td><p>P04</p></td><td><p>-12,14669</p></td><td><p>-59,72638</p></td></tr><tr><td><p>P05</p></td><td><p>-12,11969</p></td><td><p>-59,69569</p></td></tr><tr><td><p>P06</p></td><td><p>-12,12982</p></td><td><p>-59,69538</p></td></tr><tr><td><p>P07</p></td><td><p>-12,20929</p></td><td><p>-59,75369</p></td></tr><tr><td><p>P08</p></td><td><p>-12,22402</p></td><td><p>-59,73773</p></td></tr><tr><td><p>P09</p></td><td><p>-12,25287</p></td><td><p>-59,74571</p></td></tr><tr><td><p>P10</p></td><td><p>-12,30994</p></td><td><p>-59,70981</p></td></tr><tr><td><p>P11</p></td><td><p>-12,34216</p></td><td><p>-59,77332</p></td></tr></table>
+| Município de Juína: |  |  |
+| --- | --- | --- |
+| Ponto | Latitude | Longitude |
+| P01 | -12,09944 | -59,91018 |
+| P02 | -12,08901 | -59,85341 |
+| P03 | -12,10036 | -59,77915 |
+| P04 | -12,14669 | -59,72638 |
+| P05 | -12,11969 | -59,69569 |
+| P06 | -12,12982 | -59,69538 |
+| P07 | -12,20929 | -59,75369 |
+| P08 | -12,22402 | -59,73773 |
+| P09 | -12,25287 | -59,74571 |
+| P10 | -12,30994 | -59,70981 |
+| P11 | -12,34216 | -59,77332 |

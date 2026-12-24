@@ -25,6 +25,9 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 **Nº 160 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE/ICMS 04/10, de 11 de março de 2010, publica o credenciamento das empresas fabricantes - convertedoras a seguir identificadas para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>EXPRESS ETIQUETAS EIRELI - ME</p> </td> <td> <p>Rua 263, nº 30, Setor Coimbra, Goiânia - GO</p> </td> <td> <p>22.197.613/0001-01</p> </td> <td> <p>10.629.137-8</p> </td> </tr><tr><td> <p>MAQPROL INDÚSTRIA E COMÉRCIO EIRELI – ME</p> </td> <td> <p>Rua R 4, Qd 02, Lt 23, S/N, Goiânia-GO</p> </td> <td> <p>13.286.130/0001-84</p> </td> <td> <p>10.615.952-6</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| EXPRESS ETIQUETAS EIRELI - ME | Rua 263, nº 30, Setor Coimbra, Goiânia - GO | 22.197.613/0001-01 | 10.629.137-8 |
+| MAQPROL INDÚSTRIA E COMÉRCIO EIRELI – ME | Rua R 4, Qd 02, Lt 23, S/N, Goiânia-GO | 13.286.130/0001-84 | 10.615.952-6 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

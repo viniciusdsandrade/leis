@@ -45,13 +45,49 @@ Considerando a manifestação favorável das respectivas Secretarias Estaduais d
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 72 14 SP 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Israelita Albert Einstein</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.765.823/0001-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2058391</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Albert Einstein, s/nº, Bairro: Morumbi, São Paulo/SP, CEP: 05.652-900.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 72 14 SP 01
+
+I - denominação: Hospital Israelita Albert Einstein
+
+II - CNPJ: 60.765.823/0001-30
+
+III - CNES: 2058391
+
+IV - endereço: Avenida Albert Einstein, s/nº, Bairro: Morumbi, São Paulo/SP, CEP: 05.652-900.
 
 **Art. 2°** Fica redefinida a autorização para realizar retirada e transplante de intestino delgado e multivisceral à equipe de saúde a seguir identificada:
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 72 14 SP 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rafael Antonio Arruda Pecora, cirurgião do aparelho digestivo, CRM 93933 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Rodrigo Andrey Rocco, gastroenterologista, CRM 127629 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Bianca Della Guardia, gastroenterologista, CRM 82774 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Celso Eduardo Lourenco Matielo, gastroenterologista, CRM 87423 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Guilherme Eduardo Gonçalves Felga, gastroenterologista, CRM 122055 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Lilian Amorim Curvelo, gastroenterologista, CRM 78526 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Marcio Dias de Almeida, gastroenterologista, CRM 75701 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Flávio Takaoka, anestesiologista, CRM 31745 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Rogerio Povoa Barbosa, anestesiologista, CRM 108354 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Igor Lepski Calil, cirurgião do aparelho digestivo, CRM 130079 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Amanda Pinter Carvalheiro da Silva Boteon, cirurgiã do aparelho digestivo, CRM 144598 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Marcelo Bruno de Rezende, cirurgião do aparelho digestivo, CRM 81302 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Patricia Holanda Almeida, gastroenterologista, CRM 159821 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Yuri Longatto Boteon, cirurgião do aparelho digestivo, CRM 144829 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 72 14 SP 05
+
+I - responsável técnico: Rafael Antonio Arruda Pecora, cirurgião do aparelho digestivo, CRM 93933 - SP;
+
+II - membro: Rodrigo Andrey Rocco, gastroenterologista, CRM 127629 - SP;
+
+III - membro: Bianca Della Guardia, gastroenterologista, CRM 82774 - SP;
+
+IV - membro: Celso Eduardo Lourenco Matielo, gastroenterologista, CRM 87423 - SP;
+
+V - membro: Guilherme Eduardo Gonçalves Felga, gastroenterologista, CRM 122055 - SP;
+
+VI - membro: Lilian Amorim Curvelo, gastroenterologista, CRM 78526 - SP;
+
+VII - membro: Marcio Dias de Almeida, gastroenterologista, CRM 75701 - SP;
+
+VIII - membro: Flávio Takaoka, anestesiologista, CRM 31745 - SP;
+
+IX - membro: Rogerio Povoa Barbosa, anestesiologista, CRM 108354 - SP;
+
+X - membro: Igor Lepski Calil, cirurgião do aparelho digestivo, CRM 130079 - SP;
+
+XI - membro: Amanda Pinter Carvalheiro da Silva Boteon, cirurgiã do aparelho digestivo, CRM 144598 - SP;
+
+XII - membro: Marcelo Bruno de Rezende, cirurgião do aparelho digestivo, CRM 81302 - SP;
+
+XIII - membro: Patricia Holanda Almeida, gastroenterologista, CRM 159821 - SP;
+
+XIV - membro: Yuri Longatto Boteon, cirurgião do aparelho digestivo, CRM 144829 - SP.
 
 **Art. 3°** As autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de quatro anos, em conformidade com o estabelecido no § 5º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

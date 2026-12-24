@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.169869/2016-74</p></td>      <td rowspan="1" colspan="1"><p>XXX.155.311-XX</p></td>      <td rowspan="1" colspan="1"><p>KEILA VIVIANE TEIXEIRA</p></td>      <td rowspan="1" colspan="1"><p>4305594</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>SANTO ÂNGELO</p></td>      <td rowspan="1" colspan="1"><p>25/08/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.169869/2016-74 | XXX.155.311-XX | KEILA VIVIANE TEIXEIRA | 4305594 | RS | SANTO ÂNGELO | 25/08/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.169869/2016-74</p></td>      <td rowspan="1" colspan="1"><p>XXX.155.311-XX</p></td>      <td rowspan="1" colspan="1"><p>KEILA VIVIANE TEIXEIRA</p></td>      <td rowspan="1" colspan="1"><p>4305594</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>MAQUINÉ</p></td>      <td rowspan="1" colspan="1"><p>11/112024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.169869/2016-74 | XXX.155.311-XX | KEILA VIVIANE TEIXEIRA | 4305594 | RS | MAQUINÉ | 11/112024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

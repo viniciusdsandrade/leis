@@ -33,11 +33,77 @@ Considerando a avaliação técnica do Departamento de Gestão da Incorporação
 
 **Art. 1º** Ficam incluídos na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS os procedimentos a seguir especificados:
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.03.08.027-8 EVEROLIMO 0,5 MG PARA TRANSPLANTE (POR COMPRIMIDO)</p></td></tr><tr><td><p>Definição:</p></td><td><p>Para uso hospitalar na imunossupressão de paciente transplantado. Excludente com procedimento correspondente a sirolimo.</p></td></tr><tr><td><p>Origem:</p></td><td><p>06.03.08.024-3</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Modalidade de Atendimento:</p></td><td><p>02 - Hospitalar</p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>AIH (Procedimento Especial)</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>04 - Fundo de Ações Estratégicas e Compensações (FAEC)</p></td></tr><tr><td><p>Sub-Tipo de Financiamento:</p></td><td><p>0033 - Medicamentos para transplante</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$ 5,92</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>R$ 5,92</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p></p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima:</p></td><td><p>0</p></td></tr><tr><td><p>Idade Máxima:</p></td><td><p>130</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>840</p></td></tr><tr><td><p>CBO:</p></td><td><p>2234-05</p></td></tr><tr><td><p>CID:</p></td><td><p>Z94.0, Z94.4, T86.1,T86.4.</p></td></tr><tr><td><p>Habilitação:</p></td><td><p></p></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125/006 -Farmácia Hospitalar (Serviço de Farmácia)</p></td></tr></table>
+| Procedimento: | 06.03.08.027-8 EVEROLIMO 0,5 MG PARA TRANSPLANTE (POR COMPRIMIDO) |
+| --- | --- |
+| Definição: | Para uso hospitalar na imunossupressão de paciente transplantado. Excludente com procedimento correspondente a sirolimo. |
+| Origem: | 06.03.08.024-3 |
+| Complexidade: | AC - Alta Complexidade |
+| Modalidade de Atendimento: | 02 - Hospitalar |
+| Instrumento de Registro: | AIH (Procedimento Especial) |
+| Tipo de Financiamento: | 04 - Fundo de Ações Estratégicas e Compensações (FAEC) |
+| Sub-Tipo de Financiamento: | 0033 - Medicamentos para transplante |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 5,92 |
+| Valor Hospitalar Total: | R$ 5,92 |
+| Atributo Complementar: |  |
+| Sexo: | Ambos |
+| Idade Mínima: | 0 |
+| Idade Máxima: | 130 |
+| Quantidade Máxima: | 840 |
+| CBO: | 2234-05 |
+| CID: | Z94.0, Z94.4, T86.1,T86.4. |
+| Habilitação: |  |
+| Serviço / Classificação: | 125/006 -Farmácia Hospitalar (Serviço de Farmácia) |
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.03.08.028-6 EVEROLIMO 0,75 MG PARA TRANSPLANTE (POR COMPRIMIDO)</p></td></tr><tr><td><p>Definição:</p></td><td><p>Para uso hospitalar na imunossupressão de paciente transplantado. Excludente com procedimento correspondente a sirolimo.</p></td></tr><tr><td><p>Origem:</p></td><td><p>06.03.08.26-0</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Modalidade de Atendimento:</p></td><td><p>02 - Hospitalar</p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>AIH (Procedimento Especial)</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>04 - Fundo de Ações Estratégicas e Compensações (FAEC)</p></td></tr><tr><td><p>Sub-Tipo de Financiamento:</p></td><td><p>0033 - Medicamentos para transplante</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$ 8,88</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>R$ 8,88</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p></p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima:</p></td><td><p>0</p></td></tr><tr><td><p>Idade Máxima:</p></td><td><p>130</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>560</p></td></tr><tr><td><p>CBO:</p></td><td><p>2234-05</p></td></tr><tr><td><p>CID:</p></td><td><p>Z94.0, Z94.4, T86.1, T86.4.</p></td></tr><tr><td><p>Habilitação:</p></td><td><p></p></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125/006 -Farmácia Hospitalar (Serviço de Farmácia)</p></td></tr></table>
+| Procedimento: | 06.03.08.028-6 EVEROLIMO 0,75 MG PARA TRANSPLANTE (POR COMPRIMIDO) |
+| --- | --- |
+| Definição: | Para uso hospitalar na imunossupressão de paciente transplantado. Excludente com procedimento correspondente a sirolimo. |
+| Origem: | 06.03.08.26-0 |
+| Complexidade: | AC - Alta Complexidade |
+| Modalidade de Atendimento: | 02 - Hospitalar |
+| Instrumento de Registro: | AIH (Procedimento Especial) |
+| Tipo de Financiamento: | 04 - Fundo de Ações Estratégicas e Compensações (FAEC) |
+| Sub-Tipo de Financiamento: | 0033 - Medicamentos para transplante |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 8,88 |
+| Valor Hospitalar Total: | R$ 8,88 |
+| Atributo Complementar: |  |
+| Sexo: | Ambos |
+| Idade Mínima: | 0 |
+| Idade Máxima: | 130 |
+| Quantidade Máxima: | 560 |
+| CBO: | 2234-05 |
+| CID: | Z94.0, Z94.4, T86.1, T86.4. |
+| Habilitação: |  |
+| Serviço / Classificação: | 125/006 -Farmácia Hospitalar (Serviço de Farmácia) |
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.03.08.029-4- EVEROLIMO 1 MG PARA TRANSPLANTE (POR COMPRIMIDO)</p></td></tr><tr><td><p>Definição:</p></td><td><p>Para uso hospitalar na imunossupressão de paciente transplantado. Excludente com procedimento correspondente a sirolimo.</p></td></tr><tr><td><p>Origem:</p></td><td><p>06.03.08.025-1</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Modalidade de Atendimento:</p></td><td><p>02 - Hospitalar</p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>AIH (Procedimento Especial)</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>04 - Fundo de Ações Estratégicas e Compensações (FAEC)</p></td></tr><tr><td><p>Sub-Tipo de Financiamento:</p></td><td><p>0033 - Medicamentos para transplante</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$ 11,84</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>R$ 11,84</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p></p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima:</p></td><td><p>0</p></td></tr><tr><td><p>Idade Máxima:</p></td><td><p>130</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>420</p></td></tr><tr><td><p>CBO:</p></td><td><p>2234-05</p></td></tr><tr><td><p>CID:</p></td><td><p>Z94.0, Z94.4, T86.1, T86.4.</p></td></tr><tr><td><p>Habilitação:</p></td><td><p></p></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125/006 -Farmácia Hospitalar (Serviço de Farmácia)</p></td></tr></table>
+| Procedimento: | 06.03.08.029-4- EVEROLIMO 1 MG PARA TRANSPLANTE (POR COMPRIMIDO) |
+| --- | --- |
+| Definição: | Para uso hospitalar na imunossupressão de paciente transplantado. Excludente com procedimento correspondente a sirolimo. |
+| Origem: | 06.03.08.025-1 |
+| Complexidade: | AC - Alta Complexidade |
+| Modalidade de Atendimento: | 02 - Hospitalar |
+| Instrumento de Registro: | AIH (Procedimento Especial) |
+| Tipo de Financiamento: | 04 - Fundo de Ações Estratégicas e Compensações (FAEC) |
+| Sub-Tipo de Financiamento: | 0033 - Medicamentos para transplante |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 11,84 |
+| Valor Hospitalar Total: | R$ 11,84 |
+| Atributo Complementar: |  |
+| Sexo: | Ambos |
+| Idade Mínima: | 0 |
+| Idade Máxima: | 130 |
+| Quantidade Máxima: | 420 |
+| CBO: | 2234-05 |
+| CID: | Z94.0, Z94.4, T86.1, T86.4. |
+| Habilitação: |  |
+| Serviço / Classificação: | 125/006 -Farmácia Hospitalar (Serviço de Farmácia) |
 
 **Parágrafo único.** A utilização dos procedimentos incluídos por esta Portaria dar-se-á conforme Protocolo Clínico e Diretrizes Terapêuticas estabelecidos pelo Ministério da Saúde.
 

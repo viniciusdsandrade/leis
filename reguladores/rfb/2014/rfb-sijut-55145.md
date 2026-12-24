@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55145/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55145/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55145"
-sha256_texto: "df880411de5c9426ed32d93971857ca4114ad6b86b516c5318b41c4604ba79b8"
+sha256_texto: "e10551a1171105ac67a70014f6fa8ce9dcc21ec53c383ea8cbbcc8343a086638"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 126, de 13 de agosto de 2014
@@ -41,4 +41,8 @@ Relação das pessoas jurídicas excluídas do Parcelamento Especial (Paex)
 
 Inadimplência de parcelas - duas ou mais parcelas devedoras, consecutivas ou não:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.524.079/0001-85</p>  		</td>  		<td>  			<p>CHASE  			DO BRASIL ENTERPRISES LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>30.526.909/0001-49</p>  		</td>  		<td>  			<p>COLEGIO  			GAUDIUM ET SPES LTDA - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>33.774.746/0001-01</p>  		</td>  		<td>  			<p>LIVRARIA  			INTERCIENCIA LTDA</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME |
+| --- | --- |
+| 02.524.079/0001-85 | CHASE DO BRASIL ENTERPRISES LTDA |
+| 30.526.909/0001-49 | COLEGIO GAUDIUM ET SPES LTDA - EPP |
+| 33.774.746/0001-01 | LIVRARIA INTERCIENCIA LTDA |

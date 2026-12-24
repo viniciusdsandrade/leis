@@ -23,7 +23,9 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 AVES E OVOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1047 - SP</p></td>      <td rowspan="1" colspan="1"><p>Júlio André do Nascimento</p></td>      <td rowspan="1" colspan="1"><p>27.542</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1047 - SP | Júlio André do Nascimento | 27.542 |
 
 **Artigo 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66422/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66422/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66422"
-sha256_texto: "af417779c8ee3ca6bd78ba5bdb9a8a70f50e8655147779cc42af172e8dc64bdd"
+sha256_texto: "ada9f72db9d8457f851229da78673ddac925106934bf94288e792983429ee203"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 127, de 13 de julho de 2015
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU-PR, no uso da competê
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALDA  			OTTILIA FRIEDRICH</p>  		</td>  		<td>  			<p>390.041.129-87</p>  		</td>  		<td>  			<p>12457.722598/2015-05</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CASSILA  			REGINA DE OLIVEIRA  PERES</p>  		</td>  		<td>  			<p>010.390.749-10</p>  		</td>  		<td>  			<p>12457.727096/2015-62</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FLAVIO  			OLIVEIRA DA SILVA</p>  		</td>  		<td>  			<p>067.730.939-29</p>  		</td>  		<td>  			<p>12457.723427/2015-95</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCELO  			VITORASSI PAREDES</p>  		</td>  		<td>  			<p>092.195.229-50</p>  		</td>  		<td>  			<p>12457.723424/2015-51</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PAULO  			PIEKARZEWICZ JUNIOR</p>  		</td>  		<td>  			<p>085.096.879-86</p>  		</td>  		<td>  			<p>12457.723425/2015-04</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Nº PROCESSO |
+| --- | --- | --- |
+| ALDA OTTILIA FRIEDRICH | 390.041.129-87 | 12457.722598/2015-05 |
+| CASSILA REGINA DE OLIVEIRA PERES | 010.390.749-10 | 12457.727096/2015-62 |
+| FLAVIO OLIVEIRA DA SILVA | 067.730.939-29 | 12457.723427/2015-95 |
+| MARCELO VITORASSI PAREDES | 092.195.229-50 | 12457.723424/2015-51 |
+| PAULO PIEKARZEWICZ JUNIOR | 085.096.879-86 | 12457.723425/2015-04 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

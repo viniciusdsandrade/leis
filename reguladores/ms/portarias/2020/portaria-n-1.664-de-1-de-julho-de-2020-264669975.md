@@ -45,4 +45,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p><p>R$</p></td></tr><tr><td><p>MG</p></td><td><p>310540</p></td><td><p>BARÃO DE COCAIS</p></td><td><p>9993908</p></td><td><p>MUNICIPAL</p></td><td><p>117214</p></td><td><p>OPÇÃO III</p></td><td><p>NÃO</p></td><td><p>82.41 - UPA 24H NOVA OPCÃO III</p></td><td><p>1.200.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 310540 | BARÃO DE COCAIS | 9993908 | MUNICIPAL | 117214 | OPÇÃO III | NÃO | 82.41 - UPA 24H NOVA OPCÃO III | 1.200.000,00 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64930/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64930/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64930"
-sha256_texto: "48532cc4d933d804e69eaeae581fe2c6528514042a8102f6f5b2e7e31c913441"
+sha256_texto: "c3996e59b11cdd8de3557b0bc3187077c189405348eede938f719f63955ca6d7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 18, de 8 de junho de 2015
@@ -25,11 +25,17 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE MANAUS/A
 
 I- Com fundamento no § 1º do artigo 810 do decreto 6759/2009 (Regulamento Aduaneiro) ficam inscritos no Registro de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, os peticionários abaixo identificados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF  			(REGISTRO)</p>  		</td>  		<td>  			<p>N.º  			DO PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SANDRO  			MANGINI DE SOUZA</p>  		</td>  		<td>  			<p>513.517.732-91</p>  		</td>  		<td>  			<p>12266.720532/2015-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FERNANDO  			MANGINI DE SOUZA</p>  		</td>  		<td>  			<p>850.193.482-87</p>  		</td>  		<td>  			<p>12266.720531/2015-75</p>  		</td>  	</tr>  </table>
+| NOME | CPF (REGISTRO) | N.º DO PROCESSO |
+| --- | --- | --- |
+| SANDRO MANGINI DE SOUZA | 513.517.732-91 | 12266.720532/2015-10 |
+| FERNANDO MANGINI DE SOUZA | 850.193.482-87 | 12266.720531/2015-75 |
 
 II- Com fundamento no § 1º do artigo 810 do decreto 6759/2009 (Regulamento Aduaneiro), ficam excluídos do Registro de Ajudante de Despachante Aduaneiros, em razão da inclusão no registro de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF  			(REGISTRO)</p>  		</td>  		<td>  			<p>N.º  			DO PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SANDRO  			MANGINI DE SOUZA</p>  		</td>  		<td>  			<p>513.517.732-91</p>  		</td>  		<td>  			<p>12266.720532/2015-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FERNANDO  			MANGINI DE SOUZA</p>  		</td>  		<td>  			<p>850.193.482-87</p>  		</td>  		<td>  			<p>12266.720531/2015-75</p>  		</td>  	</tr>  </table>
+| NOME | CPF (REGISTRO) | N.º DO PROCESSO |
+| --- | --- | --- |
+| SANDRO MANGINI DE SOUZA | 513.517.732-91 | 12266.720532/2015-10 |
+| FERNANDO MANGINI DE SOUZA | 850.193.482-87 | 12266.720531/2015-75 |
 
 III- Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -33,12 +33,195 @@ WAGNER LENHART
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Espécie</p></td><td><p>Número do Ato</p></td></tr><tr><td><p>Instrução Normativa</p></td><td><p>166-1984</p></td></tr><tr><td><p>Instrução Normativa</p></td><td><p>120-1981</p></td></tr><tr><td><p>Instrução Normativa</p></td><td><p>4-1989</p></td></tr><tr><td><p>Instrução Normativa</p></td><td><p>2-1989</p></td></tr><tr><td><p>Instrução Normativa</p></td><td><p>30-1974</p></td></tr><tr><td><p>Instrução Normativa</p></td><td><p>1-1999</p></td></tr><tr><td><p>Portaria</p></td><td><p>10.960-2018</p></td></tr><tr><td><p>Portaria</p></td><td><p>3.208-2009</p></td></tr><tr><td><p>Portaria</p></td><td><p>102-2011</p></td></tr><tr><td><p>Portaria</p></td><td><p>77-1976</p></td></tr><tr><td><p>Portaria</p></td><td><p>375-2010</p></td></tr><tr><td><p>Portaria</p></td><td><p>1.547-2011</p></td></tr><tr><td><p>Portaria</p></td><td><p>333-2015</p></td></tr><tr><td><p>Portaria</p></td><td><p>763-2005</p></td></tr><tr><td><p>Portaria</p></td><td><p>2.568-2009</p></td></tr><tr><td><p>Portaria</p></td><td><p>222-2008</p></td></tr><tr><td><p>Portaria</p></td><td><p>24-2017</p></td></tr><tr><td><p>Portaria</p></td><td><p>3.409-2019</p></td></tr><tr><td><p>Portaria Normativa</p></td><td><p>1-1998</p></td></tr><tr><td><p>Portaria Normativa</p></td><td><p>2-2013</p></td></tr><tr><td><p>Portaria Normativa</p></td><td><p>3-2005</p></td></tr><tr><td><p>Portaria Normativa</p></td><td><p>1-2014</p></td></tr></table>
+| Espécie | Número do Ato |
+| --- | --- |
+| Instrução Normativa | 166-1984 |
+| Instrução Normativa | 120-1981 |
+| Instrução Normativa | 4-1989 |
+| Instrução Normativa | 2-1989 |
+| Instrução Normativa | 30-1974 |
+| Instrução Normativa | 1-1999 |
+| Portaria | 10.960-2018 |
+| Portaria | 3.208-2009 |
+| Portaria | 102-2011 |
+| Portaria | 77-1976 |
+| Portaria | 375-2010 |
+| Portaria | 1.547-2011 |
+| Portaria | 333-2015 |
+| Portaria | 763-2005 |
+| Portaria | 2.568-2009 |
+| Portaria | 222-2008 |
+| Portaria | 24-2017 |
+| Portaria | 3.409-2019 |
+| Portaria Normativa | 1-1998 |
+| Portaria Normativa | 2-2013 |
+| Portaria Normativa | 3-2005 |
+| Portaria Normativa | 1-2014 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Espécie</p></td><td><p>Número do Ato</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>355-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>39-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>453-2016</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>3-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>35-2013</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>35-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>73-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>94-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>2-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>89-2017</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>144-2013</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>18-2011</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>72-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>241-2011</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>6.015-2016</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>30-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>51-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>7.409-2016</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>13.550-2016</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>8.458-2017</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>7-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>166-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>285-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>55-2013</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>126-2013</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>153-2013</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>80-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>84-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>87-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>137-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>259-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>74-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>75-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>80-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>99-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>9-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>28-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>75-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>5.472-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>277-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>1.279-2017</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>6.764-2017</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>1.363-2017</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>137-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>9-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>1.055-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>535-2011</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>9-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>46-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>97-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>50-2013</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>66-2013</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>2-2013</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>49-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>56-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>84-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>111-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>54-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>124-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>134-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>1-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>8-2015</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>195-2015</p></td></tr></table>
+| Espécie | Número do Ato |
+| --- | --- |
+| Nota Técnica | 355-2012 |
+| Nota Técnica | 39-2014 |
+| Nota Técnica | 453-2016 |
+| Nota Técnica | 3-2012 |
+| Nota Técnica | 35-2013 |
+| Nota Técnica | 35-2015 |
+| Nota Técnica | 73-2015 |
+| Nota Técnica | 94-2015 |
+| Nota Técnica | 2-2014 |
+| Nota Técnica | 89-2017 |
+| Nota Técnica | 144-2013 |
+| Nota Técnica | 18-2011 |
+| Nota Técnica | 72-2014 |
+| Nota Técnica | 241-2011 |
+| Nota Técnica | 6.015-2016 |
+| Nota Técnica | 30-2015 |
+| Nota Técnica | 51-2015 |
+| Nota Técnica | 7.409-2016 |
+| Nota Técnica | 13.550-2016 |
+| Nota Técnica | 8.458-2017 |
+| Nota Técnica | 7-2012 |
+| Nota Técnica | 166-2012 |
+| Nota Técnica | 285-2012 |
+| Nota Técnica | 55-2013 |
+| Nota Técnica | 126-2013 |
+| Nota Técnica | 153-2013 |
+| Nota Técnica | 80-2014 |
+| Nota Técnica | 84-2014 |
+| Nota Técnica | 87-2010 |
+| Nota Técnica | 137-2014 |
+| Nota Técnica | 259-2012 |
+| Nota Técnica | 74-2015 |
+| Nota Técnica | 75-2015 |
+| Nota Técnica | 80-2015 |
+| Nota Técnica | 99-2015 |
+| Nota Técnica | 9-2015 |
+| Nota Técnica | 28-2015 |
+| Nota Técnica | 75-2015 |
+| Nota Técnica | 5.472-2015 |
+| Nota Técnica | 277-2010 |
+| Nota Técnica | 1.279-2017 |
+| Nota Técnica | 6.764-2017 |
+| Nota Técnica | 1.363-2017 |
+| Nota Técnica | 137-2010 |
+| Nota Técnica | 9-2015 |
+| Nota Técnica | 1.055-2010 |
+| Nota Técnica | 535-2011 |
+| Nota Técnica | 9-2012 |
+| Nota Técnica | 46-2012 |
+| Nota Técnica | 97-2012 |
+| Nota Técnica | 50-2013 |
+| Nota Técnica | 66-2013 |
+| Nota Técnica | 2-2013 |
+| Nota Técnica | 49-2014 |
+| Nota Técnica | 56-2014 |
+| Nota Técnica | 84-2014 |
+| Nota Técnica | 111-2014 |
+| Nota Técnica | 54-2014 |
+| Nota Técnica | 124-2014 |
+| Nota Técnica | 134-2014 |
+| Nota Técnica | 1-2014 |
+| Nota Técnica | 8-2015 |
+| Nota Técnica | 195-2015 |
 
-<table><tr></tr><tr><td><p>Nota Técnica</p></td><td><p>760-2010</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>90-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>100-2012</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>24-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>108-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>112-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>108-2014</p></td></tr><tr><td><p>Nota Técnica</p></td><td><p>155-2014</p></td></tr><tr><td><p>Ofício</p></td><td><p>405-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>272-2003</p></td></tr><tr><td><p>Ofício</p></td><td><p>54-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>1.387-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>199-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>252-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>284-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>1-2007</p></td></tr><tr><td><p>Ofício</p></td><td><p>15-2007</p></td></tr><tr><td><p>Ofício</p></td><td><p>549-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>561-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>567-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>273-2003</p></td></tr><tr><td><p>Ofício</p></td><td><p>331-2003</p></td></tr><tr><td><p>Ofício</p></td><td><p>62-2004</p></td></tr><tr><td><p>Ofício</p></td><td><p>16-2003</p></td></tr><tr><td><p>Ofício</p></td><td><p>303-1997</p></td></tr><tr><td><p>Ofício</p></td><td><p>39-2006</p></td></tr><tr><td><p>Ofício</p></td><td><p>234-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>240-1997</p></td></tr><tr><td><p>Ofício</p></td><td><p>248-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>576-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>595-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>429-1999</p></td></tr><tr><td><p>Ofício</p></td><td><p>555-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>556-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>359-2000</p></td></tr><tr><td><p>Ofício</p></td><td><p>362-2000</p></td></tr><tr><td><p>Ofício</p></td><td><p>371-2000</p></td></tr><tr><td><p>Ofício</p></td><td><p>389-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>103-2000</p></td></tr><tr><td><p>Ofício</p></td><td><p>120-2000</p></td></tr><tr><td><p>Ofício</p></td><td><p>128-1997</p></td></tr><tr><td><p>Ofício</p></td><td><p>158-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>165-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>175-1997</p></td></tr><tr><td><p>Ofício</p></td><td><p>189-1997</p></td></tr><tr><td><p>Ofício</p></td><td><p>195-1997</p></td></tr><tr><td><p>Ofício</p></td><td><p>203-2000</p></td></tr><tr><td><p>Ofício</p></td><td><p>205-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>215-1999</p></td></tr><tr><td><p>Ofício</p></td><td><p>221-1994</p></td></tr><tr><td><p>Ofício</p></td><td><p>58-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>45-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>48-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>1.386-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>111-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>12-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>173-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>183-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>195-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>225-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>254-2000</p></td></tr><tr><td><p>Ofício</p></td><td><p>271-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>279-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>285-2002</p></td></tr></table>
+| Nota Técnica | 760-2010 |
+| --- | --- |
+| Nota Técnica | 90-2012 |
+| Nota Técnica | 100-2012 |
+| Nota Técnica | 24-2014 |
+| Nota Técnica | 108-2014 |
+| Nota Técnica | 112-2014 |
+| Nota Técnica | 108-2014 |
+| Nota Técnica | 155-2014 |
+| Ofício | 405-1998 |
+| Ofício | 272-2003 |
+| Ofício | 54-2001 |
+| Ofício | 1.387-2001 |
+| Ofício | 199-2002 |
+| Ofício | 252-2001 |
+| Ofício | 284-2002 |
+| Ofício | 1-2007 |
+| Ofício | 15-2007 |
+| Ofício | 549-1998 |
+| Ofício | 561-1998 |
+| Ofício | 567-1998 |
+| Ofício | 273-2003 |
+| Ofício | 331-2003 |
+| Ofício | 62-2004 |
+| Ofício | 16-2003 |
+| Ofício | 303-1997 |
+| Ofício | 39-2006 |
+| Ofício | 234-1998 |
+| Ofício | 240-1997 |
+| Ofício | 248-1998 |
+| Ofício | 576-1998 |
+| Ofício | 595-1998 |
+| Ofício | 429-1999 |
+| Ofício | 555-1998 |
+| Ofício | 556-1998 |
+| Ofício | 359-2000 |
+| Ofício | 362-2000 |
+| Ofício | 371-2000 |
+| Ofício | 389-1998 |
+| Ofício | 103-2000 |
+| Ofício | 120-2000 |
+| Ofício | 128-1997 |
+| Ofício | 158-1998 |
+| Ofício | 165-1998 |
+| Ofício | 175-1997 |
+| Ofício | 189-1997 |
+| Ofício | 195-1997 |
+| Ofício | 203-2000 |
+| Ofício | 205-1998 |
+| Ofício | 215-1999 |
+| Ofício | 221-1994 |
+| Ofício | 58-2001 |
+| Ofício | 45-2001 |
+| Ofício | 48-2001 |
+| Ofício | 1.386-2001 |
+| Ofício | 111-2002 |
+| Ofício | 12-2002 |
+| Ofício | 173-2002 |
+| Ofício | 183-2001 |
+| Ofício | 195-2001 |
+| Ofício | 225-2001 |
+| Ofício | 254-2000 |
+| Ofício | 271-2001 |
+| Ofício | 279-2001 |
+| Ofício | 285-2002 |
 
-<table><tr></tr><tr><td><p>Ofício</p></td><td><p>335-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>66-2000</p></td></tr><tr><td><p>Ofício</p></td><td><p>94-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>46-1997</p></td></tr><tr><td><p>Ofício</p></td><td><p>2-2003</p></td></tr><tr><td><p>Ofício</p></td><td><p>17-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>351-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>351-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>233-2003</p></td></tr><tr><td><p>Ofício</p></td><td><p>283-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>312-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>34-2000</p></td></tr><tr><td><p>Ofício</p></td><td><p>91-2003</p></td></tr><tr><td><p>Ofício</p></td><td><p>156-2003</p></td></tr><tr><td><p>Ofício</p></td><td><p>726-2003</p></td></tr><tr><td><p>Ofício</p></td><td><p>64-2006</p></td></tr><tr><td><p>Ofício</p></td><td><p>288-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>305-1997</p></td></tr><tr><td><p>Ofício</p></td><td><p>319-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>329-1997</p></td></tr><tr><td><p>Ofício</p></td><td><p>479-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>116-2000</p></td></tr><tr><td><p>Ofício</p></td><td><p>169-1998</p></td></tr><tr><td><p>Ofício</p></td><td><p>62-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>6-2003</p></td></tr><tr><td><p>Ofício</p></td><td><p>270-2000</p></td></tr><tr><td><p>Ofício</p></td><td><p>313-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>328-2002</p></td></tr><tr><td><p>Ofício</p></td><td><p>32-2000</p></td></tr><tr><td><p>Ofício</p></td><td><p>343-2001</p></td></tr><tr><td><p>Ofício</p></td><td><p>406-1999</p></td></tr><tr><td><p>Ofício</p></td><td><p>94-2004</p></td></tr></table>
+| Ofício | 335-2001 |
+| --- | --- |
+| Ofício | 66-2000 |
+| Ofício | 94-1998 |
+| Ofício | 46-1997 |
+| Ofício | 2-2003 |
+| Ofício | 17-2001 |
+| Ofício | 351-2001 |
+| Ofício | 351-2002 |
+| Ofício | 233-2003 |
+| Ofício | 283-1998 |
+| Ofício | 312-1998 |
+| Ofício | 34-2000 |
+| Ofício | 91-2003 |
+| Ofício | 156-2003 |
+| Ofício | 726-2003 |
+| Ofício | 64-2006 |
+| Ofício | 288-1998 |
+| Ofício | 305-1997 |
+| Ofício | 319-1998 |
+| Ofício | 329-1997 |
+| Ofício | 479-1998 |
+| Ofício | 116-2000 |
+| Ofício | 169-1998 |
+| Ofício | 62-2002 |
+| Ofício | 6-2003 |
+| Ofício | 270-2000 |
+| Ofício | 313-2002 |
+| Ofício | 328-2002 |
+| Ofício | 32-2000 |
+| Ofício | 343-2001 |
+| Ofício | 406-1999 |
+| Ofício | 94-2004 |

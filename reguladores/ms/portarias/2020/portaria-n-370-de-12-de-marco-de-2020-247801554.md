@@ -47,4 +47,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS) R$</p></td></tr><tr><td><p>PE</p></td><td><p>260000</p></td><td><p>RECIFE</p></td><td><p>REAL HOSPITAL PORTUGUÊS</p></td><td><p>0001120</p></td><td><p>ESTADUAL</p></td><td><p>117822</p></td><td><p>TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>6</p></td><td><p>30</p></td><td><p>838.717,44</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 260000 | RECIFE | REAL HOSPITAL PORTUGUÊS | 0001120 | ESTADUAL | 117822 | TIPO II | 26.01 - UTI II ADULTO | 6 | 30 | 838.717,44 |

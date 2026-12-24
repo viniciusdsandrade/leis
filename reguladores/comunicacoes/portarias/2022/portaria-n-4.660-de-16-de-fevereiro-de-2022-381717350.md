@@ -21,15 +21,21 @@ O SECRETÁRIO DE RADIODIFUSÃO, no uso de suas atribuições, e observado o disp
 
 **Art. 1º** Tornar sem efeito as consignações dos canais digitais 36, de Presidente Dutra/MA; 31, de Soledade/PB e 15, de Joselândia/MA, do serviço de Retransmissão de Televisão, em tecnologia digital, ao suprimir do Anexo da Portaria MCom nº 3.549, de 8 de setembro de 2021, publicada no DOU em 10/09/2021, Edição 172, Seção 1, página 9, as seguintes linhas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Consignada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Consignada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Sequencial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Presidente Dutra</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>Secundário</p></td>      <td rowspan="1" colspan="1"><p>PREFEITURA MUNICIPAL DE PRESIDENTE DUTRA</p></td>      <td rowspan="1" colspan="1"><p>06.138.366/0001-08</p></td>      <td rowspan="1" colspan="1"><p>1.2</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R06750</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Consignada | CNPJ Consignada | Fase | Sequencial |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | Presidente Dutra | 36 | Secundário | PREFEITURA MUNICIPAL DE PRESIDENTE DUTRA | 06.138.366/0001-08 | 1.2 | SEQ-R06750 |
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Consignada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Consignada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Sequencial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Soledade</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>Secundário</p></td>      <td rowspan="1" colspan="1"><p>PREFEITURA MUNICIPAL DE SOLEDADE</p></td>      <td rowspan="1" colspan="1"><p>08.919.425/0001-00</p></td>      <td rowspan="1" colspan="1"><p>1.2</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R10872</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Consignada | CNPJ Consignada | Fase | Sequencial |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | Soledade | 31 | Secundário | PREFEITURA MUNICIPAL DE SOLEDADE | 08.919.425/0001-00 | 1.2 | SEQ-R10872 |
 
 (...)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Consignada</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Consignada</p></td>      <td rowspan="1" colspan="1"><p>Fase</p></td>      <td rowspan="1" colspan="1"><p>Sequencial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Joselândia</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Secundário</p></td>      <td rowspan="1" colspan="1"><p>PREFEITURA MUNICIPAL DE JOSELANDIA</p></td>      <td rowspan="1" colspan="1"><p>06.376.974/0001-50</p></td>      <td rowspan="1" colspan="1"><p>1.2</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R11994</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Consignada | CNPJ Consignada | Fase | Sequencial |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | Joselândia | 15 | Secundário | PREFEITURA MUNICIPAL DE JOSELANDIA | 06.376.974/0001-50 | 1.2 | SEQ-R11994 |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de sua publicação.
 

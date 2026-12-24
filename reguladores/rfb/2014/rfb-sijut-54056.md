@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54056/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54056/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54056"
-sha256_texto: "9ca9d69307ec93fcdad9af4cf11f8976a4309424cd031ad967f8f0a0bf1b7c67"
+sha256_texto: "ecd981598a03b90a60fbcbc40770f5f7818e695b73e6e68b5de1cb40a9505c53"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 112, de 7 de julho de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluídos como Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEONARDO  			LUIS DOS SANTOS</p>  		</td>  		<td>  			<p>571.906.752-53</p>  		</td>  		<td>  			<p>10074.720534/2014-50</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| LEONARDO LUIS DOS SANTOS | 571.906.752-53 | 10074.720534/2014-50 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

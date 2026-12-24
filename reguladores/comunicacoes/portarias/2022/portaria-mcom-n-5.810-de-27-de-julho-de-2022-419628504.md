@@ -31,4 +31,8 @@ Maximiliano Salvadori Martinhão
 
 ANEXO I - RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>MUCURI (Itabata)</p></td>      <td rowspan="1" colspan="1"><p>40 (quarenta)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R11061</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>MUCURI (Taquarinha)</p></td>      <td rowspan="1" colspan="1"><p>40 (quarenta)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R11058</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>NOVA VIÇOSA (Posto da Mata)</p></td>      <td rowspan="1" colspan="1"><p>40 (quarenta)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R11080</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| BA | MUCURI (Itabata) | 40 (quarenta) | Primário | SEQ-R11061 |
+| BA | MUCURI (Taquarinha) | 40 (quarenta) | Primário | SEQ-R11058 |
+| BA | NOVA VIÇOSA (Posto da Mata) | 40 (quarenta) | Primário | SEQ-R11080 |

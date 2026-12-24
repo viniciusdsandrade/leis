@@ -49,7 +49,13 @@ I - parcelados até o número máximo de 24 (vinte e quatro) parcelas mensais e 
 
 II - reduzidos progressivamente os encargos moratórios de acordo com o número de parcelas na seguinte proporção:
 
-<table><tr></tr><tr><td><p>Quantidade de Parcelas</p></td><td><p>Desconto Multa</p></td><td><p>Desconto Juros</p></td></tr><tr><td><p>ÚNICA</p></td><td><p>100%</p></td><td><p>100%</p></td></tr><tr><td><p>2 a 3</p></td><td><p>90%</p></td><td><p>90%</p></td></tr><tr><td><p>4 a 6</p></td><td><p>80%</p></td><td><p>80%</p></td></tr><tr><td><p>7 a 12</p></td><td><p>60%</p></td><td><p>60%</p></td></tr><tr><td><p>13 a 24</p></td><td><p>50%</p></td><td><p>50%</p></td></tr></table>
+| Quantidade de Parcelas | Desconto Multa | Desconto Juros |
+| --- | --- | --- |
+| ÚNICA | 100% | 100% |
+| 2 a 3 | 90% | 90% |
+| 4 a 6 | 80% | 80% |
+| 7 a 12 | 60% | 60% |
+| 13 a 24 | 50% | 50% |
 
 **§3º** O valor do débito será atualiza monetariamente nos termos da Resolução Cofen nº 535/2017;
 

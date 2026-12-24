@@ -29,29 +29,41 @@ Considerando o constante dos autos do processo nº 25000.126742/2020-47, resolve
 
 Unimed Nordeste RS - Sociedade Cooperativa de Serviços Médicos Ltda. - ANS nº 325571
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NOME</p></td><td rowspan="1" colspan="1"><p>CPF</p></td><td rowspan="1" colspan="1"><p>REGISTRO</p></td></tr><tr><td rowspan="1" colspan="1"><p>Raquel Camargo da Silva</p></td><td rowspan="1" colspan="1"><p>575.921.360-15</p></td><td rowspan="1" colspan="1"><p>COREM - RS 060.199</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Raquel Camargo da Silva | 575.921.360-15 | COREM - RS 060.199 |
 
 Unimed Blumenau Cooperativa de Trabalho Médico - ANS nº 33456-1
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NOME</p></td><td rowspan="1" colspan="1"><p>CPF</p></td><td rowspan="1" colspan="1"><p>REGISTRO</p></td></tr><tr><td rowspan="1" colspan="1"><p>Alessandra Lange</p></td><td rowspan="1" colspan="1"><p>014.929.797-16</p></td><td rowspan="1" colspan="1"><p>CRM - SC 13726</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Alessandra Lange | 014.929.797-16 | CRM - SC 13726 |
 
 Unimed de Sorocaba - Cooperativa de Trabalho Médico - ANS nº 34829-5
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NOME</p></td><td rowspan="1" colspan="1"><p>CPF</p></td><td rowspan="1" colspan="1"><p>REGISTRO</p></td></tr><tr><td rowspan="1" colspan="1"><p>Cláudia Nanias de Aro Bonvino</p></td><td rowspan="1" colspan="1"><p>071.947.848-07</p></td><td rowspan="1" colspan="1"><p>CRM - SP 73678</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Cláudia Nanias de Aro Bonvino | 071.947.848-07 | CRM - SP 73678 |
 
 Unimed Extremo Oeste Catarinense Cooperativa de Trabalho Médico - ANS nº 340251
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NOME</p></td><td rowspan="1" colspan="1"><p>CPF</p></td><td rowspan="1" colspan="1"><p>REGISTRO</p></td></tr><tr><td rowspan="1" colspan="1"><p>Adair Schneider</p></td><td rowspan="1" colspan="1"><p>304.788.209-68</p></td><td rowspan="1" colspan="1"><p>CRM - SC 6232</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Adair Schneider | 304.788.209-68 | CRM - SC 6232 |
 
 Associação Auxiliadora das Classes Laboriosas - ANS nº 34.014-6
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NOME</p></td><td rowspan="1" colspan="1"><p>CPF</p></td><td rowspan="1" colspan="1"><p>REGISTRO</p></td></tr><tr><td rowspan="1" colspan="1"><p>Betina Vofchuk Markus</p></td><td rowspan="1" colspan="1"><p>192.499.934-04</p></td><td rowspan="1" colspan="1"><p>CRM - SP 46867</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Betina Vofchuk Markus | 192.499.934-04 | CRM - SP 46867 |
 
 **Art. 2º** - Descadastrar o profissional de saúde, da atribuição de auditor da Operadora de Planos e Seguros de Saúde abaixo relacionado:
 
 Unimed Blumenau Cooperativa de Trabalho Médico - ANS nº 33456-1
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NOME</p></td><td rowspan="1" colspan="1"><p>CPF</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sidney Duarte Magalhães</p></td><td rowspan="1" colspan="1"><p>345.640.047-00</p></td></tr></table>
+| NOME | CPF |
+| --- | --- |
+| Sidney Duarte Magalhães | 345.640.047-00 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

@@ -29,4 +29,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.126192/2019-22</p></td>      <td rowspan="1" colspan="1"><p>XXX.209.735.XX</p></td>      <td rowspan="1" colspan="1"><p>RITA VIVIANE BRANCO BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>2902451</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>BARREIRAS</p></td>      <td rowspan="1" colspan="1"><p>24/04/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.126192/2019-22 | XXX.209.735.XX | RITA VIVIANE BRANCO BARBOSA | 2902451 | BA | BARREIRAS | 24/04/2023 |

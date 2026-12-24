@@ -35,7 +35,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica habilitado, como Unidade de Atenção Especializada em DRC com Hemodiálise, código 15.04, e como Unidade de Atenção ambulatorial Especializada em DRC nos estágios 4 e 5 - pré-dialítico, código 15.06, o estabelecimento de saúde a seguir:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>NOME /RAZÃO SOCIAL/MUNICÍPIO/UF</p></td></tr><tr><td><p>25.299.893/0001-49</p></td><td><p>9438653</p></td><td><p>Clínica do Rim e Hipertensão/Clínica do Rim e Hipertensão Eireli/Lages/SC</p></td></tr></table>
+| CNPJ | CNES | NOME /RAZÃO SOCIAL/MUNICÍPIO/UF |
+| --- | --- | --- |
+| 25.299.893/0001-49 | 9438653 | Clínica do Rim e Hipertensão/Clínica do Rim e Hipertensão Eireli/Lages/SC |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação (FAEC), no montante anual de R$ 1.585.233,95 (um milhão, quinhentos e oitenta e cinco mil duzentos e trinta e três reais e noventa e cinco centavos), ao Estado de Santa Catarina e Município de Lages, destinado ao custeio da Nefrologia.
 

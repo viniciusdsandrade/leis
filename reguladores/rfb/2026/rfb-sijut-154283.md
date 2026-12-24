@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154283
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154283/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154283"
-sha256_texto: "63e1a3eb93721131b7fe7a49b3b57779556334201b007b566b53d6670535fb3c"
+sha256_texto: "a68a7edf53828ef661f727b21ab29c3c909dae191aea2adc056439da820c3117"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo ALF/BHE nº 65, de 21 de outubro de 2026
@@ -27,7 +27,9 @@ O DELEGADO DA Alfândega da Receita Federal do Brasil em Belo Horizonte, uso da 
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>NOME DO    INTERESSADO</p>    </td>    <td>    <p>Nº do CPF</p>    </td>    <td>    <p>Nº DO    PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>BRUNA    BATISTA DE LIMA</p>    </td>    <td>    <p>***.011.***-**</p>    </td>    <td>    <p>13031.481501/2026-15</p>    </td>   </tr>  </table>
+| NOME DO INTERESSADO | Nº do CPF | Nº DO PROCESSO |
+| --- | --- | --- |
+| BRUNA BATISTA DE LIMA | \*\*\*.011.\*\*\*-\*\* | 13031.481501/2026-15 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro de Intervenientes do Portal Único do Comércio Exterior (Cadint/Pucomex), para fins de sua efetivação no Registro Informatizado de Ajudantes Despachantes Aduaneiros.
 

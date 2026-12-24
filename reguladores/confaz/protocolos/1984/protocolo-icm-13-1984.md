@@ -50,7 +50,38 @@ INSTRUÇÕES PARA APRESENTAÇÃO DE INFORMAÇÕES EM MEIO MAGNÉTICO E EM FORMUL
 
 ÍNDICE
 
-<table><tbody><tr><td> </td> <td>    <p>PÁG.</p> </td> </tr><tr><td>  <p>APRESENTAÇÃO.</p> </td> <td> </td> </tr><tr><td>  <p>DEFINIÇÃO DOS TERMOS UTILIZADOS NO MANUAL</p> </td> <td> </td> </tr><tr><td>  <p>QUEM ESTÁ SUJEITO A APRESENTAR INFORMAÇÕES</p> </td> <td> </td> </tr><tr><td>  <p>CRITÉRIOS BÁSICOS</p> </td> <td> </td> </tr><tr><td>  <p>INSTRUÇÕES GERAIS</p> </td> <td> </td> </tr><tr><td>  <p>PEDIDO DE UTILIZAÇÃO DE PROCESSAMENTO – MODELO E INSTRUÇÕES</p> </td> <td> </td> </tr><tr><td>  <p>DE PREENCHIMENTO</p> </td> <td> </td> </tr><tr><td>  <p>DADOS TÉCNICOS DE GERAÇÃO DO ARQUIVO</p> </td> <td> </td> </tr><tr><td>  <p>ETIQUETA DE IDENTIFICAÇÃO DO ARQUIVO</p> </td> <td> </td> </tr><tr><td>  <p>ESTRUTURA DO ARQUIVO MAGNÉTICO</p> </td> <td> </td> </tr><tr><td>  <p>DESCRIÇÃO E MODELO DE GABARITO DO REGISTRO TIPO 1 - MESTRE</p> </td> <td> </td> </tr><tr><td>  <p>DO ESTABELECIMENTO</p> </td> <td> </td> </tr><tr><td>  <p>DESCRIÇÃO E MODELO DE GABARITO DO REGISTRO TIPO 2 - TABELA DE</p> </td> <td> </td> </tr><tr><td>  <p>CÓDIGOS EMITENTES</p> </td> <td> </td> </tr><tr><td>  <p>DESCRIÇÃO E MODELO DE GABARITO DO REGISTRO TIPO 3 - TABELA DE</p> </td> <td> </td> </tr><tr><td>  <p>CÓDIGOS DE MERCADORIAS</p> </td> <td> </td> </tr><tr><td>  <p>DESCRIÇÃO E MODELO DE GABARITO DO REGISTRO TIPO 4 - ITEM DE NOTA</p> </td> <td> </td> </tr><tr><td>  <p>FISCAL</p> </td> <td> </td> </tr><tr><td>  <p>DESCRIÇÃO E MODELO DE GABARITO DO REGISTRO TIPO 5 - TOTAL DE</p> </td> <td> </td> </tr><tr><td>  <p>NOTA FISCAL</p> </td> <td> </td> </tr><tr><td>  <p>DESCRIÇÃO E MODELO DE GABARITO DO REGISTRO TIPO 6 - NOTA FISCAL</p> </td> <td> </td> </tr><tr><td>  <p>DE VENDA A CONSUMIDOR E SUBSTITUIÇÃO LEGAL</p> </td> <td> </td> </tr><tr><td>  <p>DESCRIÇÃO E MODELO DE GABARITO DO REGISTRO TIPO 9 - TOTALIZAÇÃO</p> </td> <td> </td> </tr><tr><td>  <p>DO ARQUIVO</p> </td> <td> </td> </tr><tr><td>  <p>RELATÓRIO DE ACOMPANHAMENTO</p> </td> <td> </td> </tr><tr><td>  <p>MODELO DE LISTAGEM DE ACOMPANHAMENTO</p> </td> <td> </td> </tr><tr><td>  <p>RECIBO DE ENTREGA</p> </td> <td> </td> </tr><tr><td>  <p>FORMA, LOCAL E PRAZO DE APRESENTAÇÃO</p> </td> <td> </td> </tr><tr><td>  <p>DEVOLUÇÃO DO ARQUIVO MAGNÉTICO</p> </td> <td> </td> </tr><tr><td>  <p>MODELOS DOS LIVROS FISCAIS EM FORMULÁRIO CONTINUO</p> </td> <td> </td> </tr></tbody></table>
+|  | PÁG. |
+| --- | --- |
+| APRESENTAÇÃO. |  |
+| DEFINIÇÃO DOS TERMOS UTILIZADOS NO MANUAL |  |
+| QUEM ESTÁ SUJEITO A APRESENTAR INFORMAÇÕES |  |
+| CRITÉRIOS BÁSICOS |  |
+| INSTRUÇÕES GERAIS |  |
+| PEDIDO DE UTILIZAÇÃO DE PROCESSAMENTO – MODELO E INSTRUÇÕES |  |
+| DE PREENCHIMENTO |  |
+| DADOS TÉCNICOS DE GERAÇÃO DO ARQUIVO |  |
+| ETIQUETA DE IDENTIFICAÇÃO DO ARQUIVO |  |
+| ESTRUTURA DO ARQUIVO MAGNÉTICO |  |
+| DESCRIÇÃO E MODELO DE GABARITO DO REGISTRO TIPO 1 - MESTRE |  |
+| DO ESTABELECIMENTO |  |
+| DESCRIÇÃO E MODELO DE GABARITO DO REGISTRO TIPO 2 - TABELA DE |  |
+| CÓDIGOS EMITENTES |  |
+| DESCRIÇÃO E MODELO DE GABARITO DO REGISTRO TIPO 3 - TABELA DE |  |
+| CÓDIGOS DE MERCADORIAS |  |
+| DESCRIÇÃO E MODELO DE GABARITO DO REGISTRO TIPO 4 - ITEM DE NOTA |  |
+| FISCAL |  |
+| DESCRIÇÃO E MODELO DE GABARITO DO REGISTRO TIPO 5 - TOTAL DE |  |
+| NOTA FISCAL |  |
+| DESCRIÇÃO E MODELO DE GABARITO DO REGISTRO TIPO 6 - NOTA FISCAL |  |
+| DE VENDA A CONSUMIDOR E SUBSTITUIÇÃO LEGAL |  |
+| DESCRIÇÃO E MODELO DE GABARITO DO REGISTRO TIPO 9 - TOTALIZAÇÃO |  |
+| DO ARQUIVO |  |
+| RELATÓRIO DE ACOMPANHAMENTO |  |
+| MODELO DE LISTAGEM DE ACOMPANHAMENTO |  |
+| RECIBO DE ENTREGA |  |
+| FORMA, LOCAL E PRAZO DE APRESENTAÇÃO |  |
+| DEVOLUÇÃO DO ARQUIVO MAGNÉTICO |  |
+| MODELOS DOS LIVROS FISCAIS EM FORMULÁRIO CONTINUO |  |
 
 APRESENTAÇÃO
 
@@ -258,17 +289,25 @@ DADOS TÉCNICOS DE GERAÇÃO DO ARQUIVO
 
 A - FITA MAGNÉTICA
 
-<table><tbody><tr><td>  <p>- Organização</p> <p>- Fator de Bloco</p> <p>- Tamanho do Registro</p> <p>- Tamanho do Bloco</p> <p>- Densidade de Gravação</p> <p>- Nº de trilhas</p> <p>- Label</p> </td> <td>  <p>Seqüencial</p> <p>8 registros</p> <p>126 bytes</p> <p>1008 bytes</p> <p>800 ou 1600 bpi (ver instruções gerais)</p> <p>9 trilhas</p> <p>No Label - c/ 1 TAPEMARK no início e outro fim do volume</p> </td> </tr></tbody></table>
+| - Organização<br>- Fator de Bloco<br>- Tamanho do Registro<br>- Tamanho do Bloco<br>- Densidade de Gravação<br>- Nº de trilhas<br>- Label | Seqüencial<br>8 registros<br>126 bytes<br>1008 bytes<br>800 ou 1600 bpi (ver instruções gerais)<br>9 trilhas<br>No Label - c/ 1 TAPEMARK no início e outro fim do volume |
+| --- | --- |
 
 B - DISCO FLEXÍVEL
 
 1\. Formato Físico
 
-<table><tbody><tr><td>  <p>- Dimensão</p> </td> <td>  <p>8 polegadas (protocolo SERPRO x ABICOMP</p> </td> </tr><tr><td>  <p>- Face</p> </td> <td>  <p>Simples</p> </td> </tr><tr><td>  <p>- Densidade</p> </td> <td>  <p>Simples</p> </td> </tr></tbody></table>
+| - Dimensão | 8 polegadas (protocolo SERPRO x ABICOMP |
+| --- | --- |
+| - Face | Simples |
+| - Densidade | Simples |
 
 2\. Formato Lógico CP/M
 
-<table><tbody><tr><td>  <p>- Diretório</p> </td> <td>  <p>- Na trilha 02 com 64 entradas</p> </td> </tr><tr><td>  <p>- Tamanho do Bloco</p> </td> <td>  <p>- 1024 bytes</p> </td> </tr><tr><td>  <p>- Fator de Entrelaçamento</p> </td> <td>  <p>- 6</p> </td> </tr><tr><td>  <p>- 77 trilhas de 26 setores</p> </td> <td> </td> </tr></tbody></table>
+| - Diretório | - Na trilha 02 com 64 entradas |
+| --- | --- |
+| - Tamanho do Bloco | - 1024 bytes |
+| - Fator de Entrelaçamento | - 6 |
+| - 77 trilhas de 26 setores |  |
 
 3\. Arquivos
 
@@ -278,7 +317,9 @@ B - DISCO FLEXÍVEL
 
 C - DADOS TÉCNICOS COMUNS À FITA MAGNÉTICA E DISCO
 
-<table><tbody><tr><td>  <p>- Bytes</p> </td> <td>  <p>Na configuração de 8 BITS em EBCDIC</p> </td> </tr><tr><td>  <p>- Características dos campos</p> </td> <td>  <p>Zonado (Z), alinhado à direita, sem sinal,</p> <p>Caráter (C), alinhado à esquerda</p> <p>Alfanumérica (X), alinhado à esquerda</p> </td> </tr></tbody></table>
+| - Bytes | Na configuração de 8 BITS em EBCDIC |
+| --- | --- |
+| - Características dos campos | Zonado (Z), alinhado à direita, sem sinal,<br>Caráter (C), alinhado à esquerda<br>Alfanumérica (X), alinhado à esquerda |
 
 ETIQUETA DE IDENTIFICAÇÃO DO ARQUIVO
 
@@ -298,25 +339,55 @@ Abrangência das Informações - Datas inicial e final que delimita o período a
 
 Densidade de Gravação (ver instruções gerais) - indica em que densidade foi gravado o arquivo, podendo ser:
 
-<table><tbody><tr><td>  <p>. 800 ou 1600 bpi</p> </td> <td>  <p>para fita magnética;</p> </td> </tr><tr><td>  <p>. Simples</p> </td> <td>  <p>para disco flexível padrão (SERPRO x ABICOMP), informando se é ASCII ou EBCDIC;</p> </td> </tr><tr><td>  <p>. Simples ou Dupla</p> </td> <td>  <p>para disco flexível fora do padrão, informando se é ASCII ou EBCDIC.</p> </td> </tr></tbody></table>
+| . 800 ou 1600 bpi | para fita magnética; |
+| --- | --- |
+| . Simples | para disco flexível padrão (SERPRO x ABICOMP), informando se é ASCII ou EBCDIC; |
+| . Simples ou Dupla | para disco flexível fora do padrão, informando se é ASCII ou EBCDIC. |
 
 ESTRUTURA DO ARQUIVO MAGNÉTICO
 
 O arquivo magnético compõe-se dos seguintes tipos de registros:
 
-<table><tbody><tr><td>  <p>TIPO 1 -</p> </td> <td>  <p>Registro Mestre de Estabelecimento, destinado à identificação do estabelecimento informante.</p> </td> </tr><tr><td>  <p>TIPO 2 -</p> </td> <td>  <p>Registro da Tabela de Códigos de Emitentes, destinado a informar todos os estabelecimentos que negociam com o prestador das informações</p> </td> </tr><tr><td>  <p>TIPO 3 -</p> </td> <td>  <p>Registro da Tabela de Códigos de Mercadorias, destinado a informar todas as mercadorias movimentadas pelo estabelecimento.</p> </td> </tr><tr><td>  <p>TIPO 4 -</p> </td> <td>  <p>Registro de Item de Nota Fiscal, destinado a especificar todas as características da mercadoria e sua operação.</p> </td> </tr><tr><td>  <p>TIPO 5 -</p> </td> <td>  <p>Registro de Total de Nota Fiscal, destinado a especificar as informações de totalização da Nota Fiscal.</p> </td> </tr><tr><td>  <p>TIPO 6 -</p> </td> <td>  <p>Registro de Nota Fiscal de Venda a Consumidor, modelo 2, ou de máquina registradora, quando lançado no livro Registro de Saídas, destinado a informar, a nível de totais diários, as operações realizadas com consumidor final.</p> </td> </tr><tr><td>  <p>TIPO 9 -</p> </td> <td>  <p>Registro de Totalização de Arquivo, destinado a fornecer dados que permitam validar as informações contidas no arquivo.</p> </td> </tr></tbody></table>
+| TIPO 1 - | Registro Mestre de Estabelecimento, destinado à identificação do estabelecimento informante. |
+| --- | --- |
+| TIPO 2 - | Registro da Tabela de Códigos de Emitentes, destinado a informar todos os estabelecimentos que negociam com o prestador das informações |
+| TIPO 3 - | Registro da Tabela de Códigos de Mercadorias, destinado a informar todas as mercadorias movimentadas pelo estabelecimento. |
+| TIPO 4 - | Registro de Item de Nota Fiscal, destinado a especificar todas as características da mercadoria e sua operação. |
+| TIPO 5 - | Registro de Total de Nota Fiscal, destinado a especificar as informações de totalização da Nota Fiscal. |
+| TIPO 6 - | Registro de Nota Fiscal de Venda a Consumidor, modelo 2, ou de máquina registradora, quando lançado no livro Registro de Saídas, destinado a informar, a nível de totais diários, as operações realizadas com consumidor final. |
+| TIPO 9 - | Registro de Totalização de Arquivo, destinado a fornecer dados que permitam validar as informações contidas no arquivo. |
 
 MONTAGEM DO ARQUIVO MAGNÉTICO DE DOCUMENTOS FISCAIS
 
 O arquivo deverá ser composto pelos seguintes conjuntos de registros, na ordem abaixo apresentada:
 
-<table><tbody><tr><td>  <p>TIPOS DE REGISTROS</p> </td> <td>  <p>POSIÇÕES DE CLASSIFICAÇÃO</p> </td> <td>  <p>A/D</p> </td> <td>  <p>DENOMINAÇÃO DOS CAMPOS DE CLASSIFICAÇÃO</p> </td> <td>  <p>OBSERVAÇÕES</p> </td> </tr><tr><td>  <p>1</p> </td> <td> </td> <td> </td> <td> </td> <td>  <p>1 só registro</p> </td> </tr><tr><td>  <p>2</p> </td> <td>  <p>3 a 20</p> </td> <td>  <p>A</p> </td> <td>  <p>Ref. Interna emitente</p> </td> <td> </td> </tr><tr><td>  <p>3</p> </td> <td>  <p>3 a 20</p> </td> <td>  <p>A</p> </td> <td>  <p>Ref. Interna Mercadoria</p> </td> <td> </td> </tr><tr><td>  <p>4, 5 e 6</p> </td> <td>  <p>3 a 8</p> </td> <td>  <p>A</p> </td> <td>  <p>Data</p> </td> <td> </td> </tr><tr><td> </td> <td>  <p>118 a 126</p> </td> <td>  <p>A</p> </td> <td>  <p>Numeração do documento</p> </td> <td> </td> </tr><tr><td> </td> <td>  <p>9 a 22</p> </td> <td>  <p>A</p> </td> <td>  <p>CGC</p> </td> <td> </td> </tr><tr><td> </td> <td>  <p>1</p> </td> <td>  <p>A</p> </td> <td>  <p>Tipo</p> </td> <td> </td> </tr><tr><td> </td> <td>  <p>2</p> </td> <td>  <p>A</p> </td> <td>  <p>Situação</p> </td> <td> </td> </tr><tr><td>  <p>9</p> </td> <td> </td> <td> </td> <td> </td> <td>  <p>1 só registro</p> </td> </tr></tbody></table>
+| TIPOS DE REGISTROS | POSIÇÕES DE CLASSIFICAÇÃO | A/D | DENOMINAÇÃO DOS CAMPOS DE CLASSIFICAÇÃO | OBSERVAÇÕES |
+| --- | --- | --- | --- | --- |
+| 1 |  |  |  | 1 só registro |
+| 2 | 3 a 20 | A | Ref. Interna emitente |  |
+| 3 | 3 a 20 | A | Ref. Interna Mercadoria |  |
+| 4, 5 e 6 | 3 a 8 | A | Data |  |
+|  | 118 a 126 | A | Numeração do documento |  |
+|  | 9 a 22 | A | CGC |  |
+|  | 1 | A | Tipo |  |
+|  | 2 | A | Situação |  |
+| 9 |  |  |  | 1 só registro |
 
 REGISTRO TIPO= 1
 
 MESTRE DO ESTABELECIMENTO
 
-<table><tbody><tr><td>  <p>DENOMINAÇÃO DO CAMPO-</p> </td> <td>  <p>CONTEÚDO</p> </td> <td>  <p>POSIÇÃO</p> </td> <td>  <p>FORM.</p> </td> <td>  <p>OBSERVAÇÕES</p> </td> </tr><tr><td>  <p>Tipo</p> </td> <td>  <p>Será "1"</p> </td> <td>  <p>1 a 1</p> </td> <td>  <p>Z</p> </td> <td>  <p>Será sempre o primeiro do arquivo</p> </td> </tr><tr><td>  <p>Situação</p> </td> <td>  <p>Será "0" (zero) se o sistema processar somente os documentos fiscais de entrada;</p> <p>Será "1" (um) se o sistema processar somente os documentos fiscais de saída e será "2"(dois) se o sistema processar os documentos fiscais de entrada e saída</p> </td> <td>  <p>2 a 2</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>CGC do Estabelecimento informante</p> </td> <td>  <p>Posições 3 a 10 - Nº Básico</p> <p>Posições 11 a 14 - Nº de Ordem</p> <p>Posições 15 a 16 - DV</p> </td> <td>  <p>3 a 16</p> </td> <td>  <p>Z</p> </td> <td>  <p>Deve estar completo com 14 dígitos</p> </td> </tr><tr><td>  <p>Inscrição Estadual do Estabelecimento Informante</p> </td> <td> </td> <td>  <p>17 a 34</p> </td> <td>  <p>X</p> </td> <td>  <p>Deverá estar completo com 18 dígitos</p> </td> </tr><tr><td>  <p>Nome do Estabelecimento informante</p> </td> <td>  <p>Firma ou Razão Social/Denominação Comercial</p> </td> <td>  <p>35 a 84</p> </td> <td>  <p>X</p> </td> <td>  <p>Abreviar, se necessário</p> </td> </tr><tr><td>  <p>Unidade da Federação do Estabelecimento informante</p> </td> <td>  <p>Sigla da unidade da Federação onde se localiza o estabelecimento</p> </td> <td>  <p>85 a 86</p> </td> <td>  <p>C</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Abrangência das Informações</p> </td> <td>  <p>Data final do período coberto pelas informações</p> </td> <td>  <p>87 a 92</p> </td> <td>  <p>Z</p> </td> <td>  <p> </p> <p>Colocar no formato</p> </td> </tr><tr><td> </td> <td>  <p>Data inicial do período coberto pelas informações</p> </td> <td>  <p>93 a 98</p> </td> <td>  <p>Z</p> </td> <td>  <p>AAMMDD</p> </td> </tr><tr><td>  <p>Filler</p> </td> <td>  <p>Deixar em branco</p> </td> <td>  <p>99 a 126</p> </td> <td>  <p>-</p> </td> <td>  <p>-</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO DO CAMPO- | CONTEÚDO | POSIÇÃO | FORM. | OBSERVAÇÕES |
+| --- | --- | --- | --- | --- |
+| Tipo | Será "1" | 1 a 1 | Z | Será sempre o primeiro do arquivo |
+| Situação | Será "0" (zero) se o sistema processar somente os documentos fiscais de entrada;<br>Será "1" (um) se o sistema processar somente os documentos fiscais de saída e será "2"(dois) se o sistema processar os documentos fiscais de entrada e saída | 2 a 2 | Z | - |
+| CGC do Estabelecimento informante | Posições 3 a 10 - Nº Básico<br>Posições 11 a 14 - Nº de Ordem<br>Posições 15 a 16 - DV | 3 a 16 | Z | Deve estar completo com 14 dígitos |
+| Inscrição Estadual do Estabelecimento Informante |  | 17 a 34 | X | Deverá estar completo com 18 dígitos |
+| Nome do Estabelecimento informante | Firma ou Razão Social/Denominação Comercial | 35 a 84 | X | Abreviar, se necessário |
+| Unidade da Federação do Estabelecimento informante | Sigla da unidade da Federação onde se localiza o estabelecimento | 85 a 86 | C | - |
+| Abrangência das Informações | Data final do período coberto pelas informações | 87 a 92 | Z | Colocar no formato |
+|  | Data inicial do período coberto pelas informações | 93 a 98 | Z | AAMMDD |
+| Filler | Deixar em branco | 99 a 126 | - | - |
 
 MODELO DE GABARITO DE REGISTRO/SERPRO
 
@@ -324,7 +395,16 @@ REGISTRO TIPO = 2.
 
 TABELA DE CÓDlGOS DE EMITENTES
 
-<table><tbody><tr><td>  <p>DENOMINAÇÃO DO CAMPO</p> </td> <td>  <p>CONTEÚDO</p> </td> <td>  <p>POSIÇÃO</p> </td> <td>  <p>FORM.</p> </td> <td>  <p>OBSERVAÇÕES</p> </td> </tr><tr><td>  <p>Tipo</p> </td> <td>  <p>Será "2"</p> </td> <td>  <p>1 a 1</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Situação</p> </td> <td>  <p>Será "0"</p> </td> <td>  <p>2 a 2</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Código emitente</p> </td> <td>  <p>Código de referência interna do emitente</p> </td> <td>  <p>3 a 20</p> </td> <td>  <p>X</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Inscrição no CGC</p> </td> <td>  <p>Posições 21 a 28 - Nº Básico</p> <p>Posições 29 a 32 - Nº de Ordem</p> <p>Posições 33 a 34 - DV</p> </td> <td>  <p>21 a 34</p> </td> <td>  <p>Z</p> </td> <td>  <p>Deve estar completo com 14 dígitos</p> </td> </tr><tr><td>  <p>Inscrição Estadual</p> </td> <td>  <p>-</p> </td> <td>  <p>35 a 52</p> </td> <td>  <p>X</p> </td> <td>  <p>Deve estar completo com 18 dígitos</p> </td> </tr><tr><td>  <p>Emitente do Documento Fiscal</p> </td> <td>  <p>Firma ou Razão Social/Denominação Comercial</p> </td> <td>  <p>53 a 102</p> </td> <td>  <p>X</p> </td> <td>  <p>Abreviar, se necessário</p> </td> </tr><tr><td>  <p>Unidade da Federação</p> </td> <td>  <p>Sigla da unidade da Federação onde se localiza o emitente</p> </td> <td>  <p>103 a 104</p> </td> <td> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Filler</p> </td> <td>  <p>Deixar em branco</p> </td> <td>  <p>105 a 126</p> </td> <td>  <p>-</p> </td> <td>  <p>-</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORM. | OBSERVAÇÕES |
+| --- | --- | --- | --- | --- |
+| Tipo | Será "2" | 1 a 1 | Z | - |
+| Situação | Será "0" | 2 a 2 | Z | - |
+| Código emitente | Código de referência interna do emitente | 3 a 20 | X | - |
+| Inscrição no CGC | Posições 21 a 28 - Nº Básico<br>Posições 29 a 32 - Nº de Ordem<br>Posições 33 a 34 - DV | 21 a 34 | Z | Deve estar completo com 14 dígitos |
+| Inscrição Estadual | - | 35 a 52 | X | Deve estar completo com 18 dígitos |
+| Emitente do Documento Fiscal | Firma ou Razão Social/Denominação Comercial | 53 a 102 | X | Abreviar, se necessário |
+| Unidade da Federação | Sigla da unidade da Federação onde se localiza o emitente | 103 a 104 |  | - |
+| Filler | Deixar em branco | 105 a 126 | - | - |
 
 MODELO DE GABARITO DE REGISTRO/SERPRO
 
@@ -332,7 +412,15 @@ REGISTRO TIPO= 3
 
 TABELA DE CÓDlGOS DE MERCADORIAS
 
-<table><tbody><tr><td>  <p>DENOMINAÇÃO DO CAMPO</p> </td> <td>  <p>CONTEÚDO</p> </td> <td>  <p>POSIÇÃO</p> </td> <td>  <p>FORM.</p> </td> <td>  <p>OBSERVAÇÕES</p> </td> </tr><tr><td>  <p>Tipo</p> </td> <td>  <p>Será "3"</p> </td> <td>  <p>1 a 1</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Situação</p> </td> <td>  <p>Será "0"</p> </td> <td>  <p>2 a 2</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Referência</p> </td> <td>  <p>Código de referência interna da mercadoria</p> </td> <td>  <p>3 a 20</p> </td> <td>  <p>X</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Código de Classificação da Mercadoria</p> </td> <td>  <p>Código de Classificação fiscal da mercadoria segundo a TIPI</p> </td> <td>  <p>21 a 28</p> </td> <td>  <p>Z</p> </td> <td>  <p>Preenchimento exclusivo para contribuintes de IPI</p> </td> </tr><tr><td>  <p>Unidade de Medida</p> </td> <td>  <p>Unidade padrão de medida de acordo com classificação fiscal da TIPI</p> </td> <td>  <p>29 a 30</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Descrição da Mercadoria</p> </td> <td>  <p>Descrição com informações que caracterizem com precisão a mercadoria como (marca, modelo, tipo, etc...)</p> </td> <td>  <p>31 a100</p> </td> <td>  <p>X</p> </td> <td>  <p>O conteúdo será alfanumérico com letras, dígitos e caracteres especiais</p> </td> </tr><tr><td>  <p>Filler</p> </td> <td>  <p>Deixar em branco</p> </td> <td>  <p>101 a126</p> </td> <td>  <p>-</p> </td> <td>  <p>-</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORM. | OBSERVAÇÕES |
+| --- | --- | --- | --- | --- |
+| Tipo | Será "3" | 1 a 1 | Z | - |
+| Situação | Será "0" | 2 a 2 | Z | - |
+| Referência | Código de referência interna da mercadoria | 3 a 20 | X | - |
+| Código de Classificação da Mercadoria | Código de Classificação fiscal da mercadoria segundo a TIPI | 21 a 28 | Z | Preenchimento exclusivo para contribuintes de IPI |
+| Unidade de Medida | Unidade padrão de medida de acordo com classificação fiscal da TIPI | 29 a 30 | Z | - |
+| Descrição da Mercadoria | Descrição com informações que caracterizem com precisão a mercadoria como (marca, modelo, tipo, etc...) | 31 a100 | X | O conteúdo será alfanumérico com letras, dígitos e caracteres especiais |
+| Filler | Deixar em branco | 101 a126 | - | - |
 
 MODELO DE GABARITO DE REGISTRO/SERPRO
 
@@ -340,19 +428,44 @@ REGISTRO TIPO = 4
 
 ITEM DA NOTA FISCAL
 
-<table><tbody><tr><td>  <p>DENOMINAÇÃO DO CAMPO</p> </td> <td>  <p>CONTEÚDO</p> </td> <td>  <p>POSIÇÃO</p> </td> <td>  <p>FORM.</p> </td> <td>  <p>OBSERVAÇÕES</p> </td> </tr><tr><td>  <p>Tipo</p> </td> <td>  <p>Será "4"</p> </td> <td>  <p>1 a 1</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Situação</p> </td> <td>  <p>Será " 1 " para NF MOD 1 para registrar a entrada de mercadoria, será "2" para cancelamento da situação 1, será "3" para NF MOD 1 para registrar saídas de mercadoria, será "4" para cancelamento da situação 3, será "5" para NF MOD 3 e "6" para cancelamento da situação 5.</p> </td> <td>  <p>2 a 2</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Data</p> </td> <td>  <p>Será a data do recebimento da mercadoria no caso de entrada e a data de emissão no caso de saída.</p> </td> <td>  <p>3 a 8</p> </td> <td>  <p>Z</p> </td> <td>  <p>Colocar no formato AAMMDD</p> </td> </tr><tr><td>  <p>CGC do Emitente/ Destinatário</p> </td> <td>  <p>Posições 9 a 16 - Nº Básico</p> <p>Posições 17 a 20 - Nº de Ordem</p> <p>Posições 21 a 22 - DV</p> <p>Se operação de entrada, constará o CGC do emitente; se operação de saída, constará o CGC do destinatário</p> </td> <td>  <p>9 a 22</p> </td> <td>  <p>Z</p> </td> <td>  <p>Deve estar completo com 14 dígitos.</p> </td> </tr><tr><td>  <p>Substituição Tributária</p> </td> <td>  <p>Base de Cálculo da responsabilidade</p> </td> <td>  <p>23 a 33</p> </td> <td>  <p>Z</p> </td> <td> </td> </tr><tr><td> </td> <td>  <p>ICM retido pelo contribuinte substituto e destinado à UF do contribuinte substituído</p> </td> <td>  <p>34 a 44</p> </td> <td>  <p>Z</p> </td> <td> </td> </tr><tr><td> </td> <td>  <p>Unidade da Federação do Contribuinte substituído</p> </td> <td>  <p>45 a 46</p> </td> <td>  <p>C</p> </td> <td> </td> </tr><tr><td>  <p>Unidade da Federação do Estabelecimento Emitente/</p> <p>Destinatário</p> </td> <td>  <p>Se operação de entrada, constará a UF do emitente;</p> <p>Se operação de saída, constará a UF do destinatário</p> </td> <td>  <p>47 a 48</p> </td> <td>  <p>C</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Código Fiscal da Operação</p> </td> <td>  <p>Código Fiscal da operação, distinto para cada Nota Fiscal, como consta do Livro Registro de Apuração do IPI/ICM</p> </td> <td>  <p>49 a 51</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORM. | OBSERVAÇÕES |
+| --- | --- | --- | --- | --- |
+| Tipo | Será "4" | 1 a 1 | Z | - |
+| Situação | Será " 1 " para NF MOD 1 para registrar a entrada de mercadoria, será "2" para cancelamento da situação 1, será "3" para NF MOD 1 para registrar saídas de mercadoria, será "4" para cancelamento da situação 3, será "5" para NF MOD 3 e "6" para cancelamento da situação 5. | 2 a 2 | Z | - |
+| Data | Será a data do recebimento da mercadoria no caso de entrada e a data de emissão no caso de saída. | 3 a 8 | Z | Colocar no formato AAMMDD |
+| CGC do Emitente/ Destinatário | Posições 9 a 16 - Nº Básico<br>Posições 17 a 20 - Nº de Ordem<br>Posições 21 a 22 - DV<br>Se operação de entrada, constará o CGC do emitente; se operação de saída, constará o CGC do destinatário | 9 a 22 | Z | Deve estar completo com 14 dígitos. |
+| Substituição Tributária | Base de Cálculo da responsabilidade | 23 a 33 | Z |  |
+|  | ICM retido pelo contribuinte substituto e destinado à UF do contribuinte substituído | 34 a 44 | Z |  |
+|  | Unidade da Federação do Contribuinte substituído | 45 a 46 | C |  |
+| Unidade da Federação do Estabelecimento Emitente/<br>Destinatário | Se operação de entrada, constará a UF do emitente;<br>Se operação de saída, constará a UF do destinatário | 47 a 48 | C | - |
+| Código Fiscal da Operação | Código Fiscal da operação, distinto para cada Nota Fiscal, como consta do Livro Registro de Apuração do IPI/ICM | 49 a 51 | Z | - |
 
 REGISTRO TIPO = 4
 
 ITEM DA NOTA FISCAL
 
-<table><tbody><tr><td>  <p>DENOMINAÇÃO DO CAMPO</p> </td> <td>  <p>CONTEÚDO</p> </td> <td>  <p>POSIÇÃO</p> </td> <td>  <p>FORM.</p> </td> <td>  <p>OBSERVAÇÕES</p> </td> </tr><tr><td>  <p>Código da Situação Tributária Federal</p> </td> <td>  <p>Indica a situação tributária na qual a mercadoria/operação se enquadra</p> </td> <td>  <p>52 a 53</p> </td> <td>  <p>Z</p> </td> <td>  <p> </p> <p>Conforme tabela a ser publicada através de Ato</p> </td> </tr><tr><td>  <p>Caracterização da Operação</p> </td> <td>  <p>Destina-se a caracterizar a operação dentro da situação tributária na qual a mercadoria/operação se enquadra</p> </td> <td>  <p>54 a 56</p> </td> <td>  <p>Z</p> </td> <td>  <p>Normativo da Secretaria da Receita Federal</p> </td> </tr><tr><td>  <p>Código de Classificação da Mercadoria</p> </td> <td>  <p>Código de classificação fiscal de mercadoria segundo a TIPI</p> </td> <td>  <p>57 a 64</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Referência Interna</p> </td> <td>  <p>Código de referência interna da mercadoria</p> </td> <td>  <p>65 a 82</p> </td> <td>  <p>X</p> </td> <td>  <p>O código de referência informado deverá, obrigatoriamente, constar da Tabela de Código de Mercadorias.</p> </td> </tr><tr><td>  <p>Quantidade de Mercadoria</p> </td> <td>  <p>Indicar a quantidade na unidade-padrão estabelecida pelo RIPI.</p> <p>Utilizar somente números inteiros, desprezando as frações inferiores a 0,5 (cinco décimos) e arredondando para maior as frações iguais ou superiores a 0,5 (cinco décimos).</p> </td> <td>  <p>83 a 90</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Código de Unidade de Medida</p> </td> <td>  <p>Código de unidade padrão de medida de acordo com a classificação fiscal da TIPI</p> </td> <td>  <p>91 a 92</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Valor da Mercadoria</p> </td> <td>  <p>Valor total do item mercadoria como informado na N.F.</p> </td> <td>  <p>93 a 103</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Valor do IPI</p> </td> <td>  <p>Valor do IPI obtido pela aplicação da alíquota respectiva segundo o RIPI</p> </td> <td>  <p>104 a 114</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORM. | OBSERVAÇÕES |
+| --- | --- | --- | --- | --- |
+| Código da Situação Tributária Federal | Indica a situação tributária na qual a mercadoria/operação se enquadra | 52 a 53 | Z | Conforme tabela a ser publicada através de Ato |
+| Caracterização da Operação | Destina-se a caracterizar a operação dentro da situação tributária na qual a mercadoria/operação se enquadra | 54 a 56 | Z | Normativo da Secretaria da Receita Federal |
+| Código de Classificação da Mercadoria | Código de classificação fiscal de mercadoria segundo a TIPI | 57 a 64 | Z | - |
+| Referência Interna | Código de referência interna da mercadoria | 65 a 82 | X | O código de referência informado deverá, obrigatoriamente, constar da Tabela de Código de Mercadorias. |
+| Quantidade de Mercadoria | Indicar a quantidade na unidade-padrão estabelecida pelo RIPI.<br>Utilizar somente números inteiros, desprezando as frações inferiores a 0,5 (cinco décimos) e arredondando para maior as frações iguais ou superiores a 0,5 (cinco décimos). | 83 a 90 | Z | - |
+| Código de Unidade de Medida | Código de unidade padrão de medida de acordo com a classificação fiscal da TIPI | 91 a 92 | Z | - |
+| Valor da Mercadoria | Valor total do item mercadoria como informado na N.F. | 93 a 103 | Z | - |
+| Valor do IPI | Valor do IPI obtido pela aplicação da alíquota respectiva segundo o RIPI | 104 a 114 | Z | - |
 
 REGISTRO TIPO = 4
 
 ITEM DA NOTA FISCAL
 
-<table><tbody><tr><td>  <p>DENOMINAÇÃO DO CAMPO</p> </td> <td>  <p>CONTEÚDO</p> </td> <td>  <p>POSIÇÃO</p> </td> <td>  <p>FORM.</p> </td> <td>  <p>OBSERVAÇÕES</p> </td> </tr><tr><td>  <p>Código da Situação Tributária Estadual</p> </td> <td>  <p>Indica a situação tributária na qual a mercadoria/operação se enquadra</p> </td> <td>  <p>115 a 117</p> </td> <td>  <p>-</p> </td> <td>  <p>Conforme Tabela a ser publicada pelas Secretarias de Fazenda ou Finanças dos Estados ou Distrito Federal.</p> </td> </tr><tr><td> </td> <td>  <p>Número da NF incluídos série, subsérie e seqüencial</p> </td> <td> </td> <td>  <p>-</p> </td> <td> </td> </tr><tr><td>  <p>Série e número da Nota</p> </td> <td>  <p>Série - 1 posição</p> </td> <td>  <p>118 a 118</p> </td> <td>  <p>X</p> </td> <td>  <p>No caso de série única colocar "U".</p> </td> </tr><tr><td>  <p>Fiscal</p> </td> <td>  <p>Subsérie - 2 posições</p> </td> <td>  <p>119 a 120</p> </td> <td>  <p>Z</p> </td> <td>  <p>No caso de subséries únicas A, B, C, D e E, colocar "99"</p> </td> </tr><tr><td> </td> <td>  <p>Número - 6 posições</p> </td> <td>  <p>121 a 126</p> </td> <td>  <p>Z</p> </td> <td> </td> </tr></tbody></table>
+| DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORM. | OBSERVAÇÕES |
+| --- | --- | --- | --- | --- |
+| Código da Situação Tributária Estadual | Indica a situação tributária na qual a mercadoria/operação se enquadra | 115 a 117 | - | Conforme Tabela a ser publicada pelas Secretarias de Fazenda ou Finanças dos Estados ou Distrito Federal. |
+|  | Número da NF incluídos série, subsérie e seqüencial |  | - |  |
+| Série e número da Nota | Série - 1 posição | 118 a 118 | X | No caso de série única colocar "U". |
+| Fiscal | Subsérie - 2 posições | 119 a 120 | Z | No caso de subséries únicas A, B, C, D e E, colocar "99" |
+|  | Número - 6 posições | 121 a 126 | Z |  |
 
 MODELO DE GABARITO DE REGISTRO/SERPRO
 
@@ -360,11 +473,34 @@ REGISTRO TIPO = 5
 
 TOTAL DA NOTA FISCAL
 
-<table><tbody><tr><td>  <p>DENOMINAÇÃO DO CAMPO</p> </td> <td>  <p>CONTEÚDO</p> </td> <td>  <p>POSIÇÃO</p> </td> <td colspan="2">  <p>FORM</p> </td> <td>  <p>OBSERVAÇÕES</p> </td> </tr><tr><td>  <p>Tipo</p> </td> <td>  <p>Será "5"</p> </td> <td colspan="2">  <p>1 a 1</p> </td> <td>  <p>Z</p> </td> <td> </td> </tr><tr><td>  <p>Situação</p> </td> <td>  <p>Será " 1 " para NF MOD 1 para registrar a entrada de Mercadoria; Será "2" para cancelamento da situação 1; Será "3" para NF MOD 1 para registrar saídas de Mercadorias; Será "4" para cancelamento da situação 3; Será "5 " para NF E MOD 3 e Será "6" para cancelamentos da situação 5</p> </td> <td colspan="2">  <p>2 a 2</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Data da Operação</p> </td> <td>  <p>Será a data do recebimento da Mercadoria no caso de operação de entrada e ficará zerada no caso de operação de saída</p> </td> <td colspan="2">  <p>3 a 8</p> </td> <td>  <p>Z</p> </td> <td>  <p>Colocar no formato AAMMDD</p> </td> </tr><tr><td>  <p>CGC do Emitente/</p> <p>Destinatário</p> </td> <td>  <p>Posições 9 a 16 - Nº Básico</p> <p>Posições 17 a 20 - Nº de Ordem</p> <p>Posições 21 a 22 - DV</p> <p>Se operação de entrada, constará o CGC do emitente; se operação de saída, constará o CGC do destinatário</p> </td> <td colspan="2">  <p>9 a 22</p> </td> <td>  <p>Z</p> </td> <td>  <p>Deve estar completo com 14 dígitos.</p> </td> </tr><tr><td>  <p>Inscrição Estadual do Emitente/</p> <p>Destinatário</p> </td> <td>  <p>Se operação de entrada, constará a Inscrição Estadual do emitente; se operação de saída constará a Inscrição Estadual do destinatário</p> </td> <td colspan="2">  <p>23 a 40</p> </td> <td>  <p>X</p> </td> <td>  <p>Deve estar completo com 18 dígitos</p> </td> </tr><tr><td>  <p>Unidade da Federação do Estabelecimento Emitente/</p> <p>Destinatário</p> </td> <td>  <p>Se operação de entrada, constará a UF do emitente; se operação de saída, constará a UF do destinatário</p> </td> <td colspan="2">  <p>41 a 42</p> </td> <td>  <p>C</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Data de Emissão</p> </td> <td>  <p>Data da emissão constante da NF</p> </td> <td colspan="2">  <p>43 a 48</p> </td> <td>  <p>Z</p> </td> <td>  <p>Colocar no formulário AAMMDD</p> </td> </tr></tbody></table>
+<table>
+<tr><td>DENOMINAÇÃO DO CAMPO</td><td>CONTEÚDO</td><td>POSIÇÃO</td><td colspan="2">FORM</td><td>OBSERVAÇÕES</td></tr>
+<tr><td>Tipo</td><td>Será "5"</td><td colspan="2">1 a 1</td><td>Z</td><td></td></tr>
+<tr><td>Situação</td><td>Será " 1 " para NF MOD 1 para registrar a entrada de Mercadoria; Será "2" para cancelamento da situação 1; Será "3" para NF MOD 1 para registrar saídas de Mercadorias; Será "4" para cancelamento da situação 3; Será "5 " para NF E MOD 3 e Será "6" para cancelamentos da situação 5</td><td colspan="2">2 a 2</td><td>Z</td><td>-</td></tr>
+<tr><td>Data da Operação</td><td>Será a data do recebimento da Mercadoria no caso de operação de entrada e ficará zerada no caso de operação de saída</td><td colspan="2">3 a 8</td><td>Z</td><td>Colocar no formato AAMMDD</td></tr>
+<tr><td>CGC do Emitente/<br>Destinatário</td><td>Posições 9 a 16 - Nº Básico<br>Posições 17 a 20 - Nº de Ordem<br>Posições 21 a 22 - DV<br>Se operação de entrada, constará o CGC do emitente; se operação de saída, constará o CGC do destinatário</td><td colspan="2">9 a 22</td><td>Z</td><td>Deve estar completo com 14 dígitos.</td></tr>
+<tr><td>Inscrição Estadual do Emitente/<br>Destinatário</td><td>Se operação de entrada, constará a Inscrição Estadual do emitente; se operação de saída constará a Inscrição Estadual do destinatário</td><td colspan="2">23 a 40</td><td>X</td><td>Deve estar completo com 18 dígitos</td></tr>
+<tr><td>Unidade da Federação do Estabelecimento Emitente/<br>Destinatário</td><td>Se operação de entrada, constará a UF do emitente; se operação de saída, constará a UF do destinatário</td><td colspan="2">41 a 42</td><td>C</td><td>-</td></tr>
+<tr><td>Data de Emissão</td><td>Data da emissão constante da NF</td><td colspan="2">43 a 48</td><td>Z</td><td>Colocar no formulário AAMMDD</td></tr>
+</table>
 
 REGISTRO TIPO - 5 TOTAL DA NOTA FISCAL
 
-<table><tbody><tr><td>  <p>DENOMINAÇÃO DO CAMPO</p> </td> <td>  <p>CONTEÚDO</p> </td> <td>  <p>POSIÇÃO</p> </td> <td colspan="2">  <p>FORM.</p> </td> <td>  <p>OBSERVAÇÕES</p> </td> </tr><tr><td>  <p>Código Fiscal da Operação</p> </td> <td>  <p>Código Fiscal de operação, distinto para cada nota fiscal, como consta do Livro Registro de Apuração do IPI/ICM</p> </td> <td colspan="2">  <p>49 a 51</p> </td> <td>  <p>Z</p> </td> <td>  <p>Quando for contribuinte de IPI esta especificação, somente constará dos registros tipo 4.</p> <p>Nesse caso o conteúdo desse campo ficará zerado</p> </td> </tr><tr><td>  <p>Filler</p> </td> <td>  <p>Deixar em branco</p> </td> <td colspan="2">  <p>52 a 62</p> </td> <td>  <p>-</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Outros Valores:</p> </td> <td>  <p>Conforme especificação dos dois campos seguintes:</p> </td> <td colspan="2">  <p>63 a 84</p> </td> <td>  <p>-</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Base de Cálculo do ICM</p> </td> <td>  <p>-</p> </td> <td colspan="2">  <p>63 a 73</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Despesas Acessórias</p> </td> <td>  <p>-</p> </td> <td colspan="2">  <p>74 a 84</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Valor total da Nota</p> </td> <td>  <p>Valor total da Nota como informada na NF.</p> </td> <td colspan="2">  <p>85 a 95</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Valor do IPI</p> </td> <td>  <p>Valor do IPI obtido pela aplicação da alíquota respectiva segundo o RIPI</p> </td> <td colspan="2">  <p>96 a 106</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Valor do ICM</p> </td> <td>  <p>Valor do ICM obtido pela aplicação da alíquota respectiva</p> </td> <td colspan="2">  <p>107 a 117</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td> </td> <td>  <p>Número da NF incluídas série, subsérie e seqüencial</p> </td> <td colspan="2">  <p>-</p> </td> <td> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Série e Número da</p> </td> <td>  <p>Série - 1 posição</p> </td> <td colspan="2">  <p>118 a 118</p> </td> <td>  <p>X</p> </td> <td>  <p>No caso de série única colocar "U"</p> </td> </tr><tr><td>  <p>Nota Fiscal</p> </td> <td>  <p>Subsérie - 2 posições</p> </td> <td colspan="2">  <p>119 a 120</p> </td> <td>  <p>Z</p> </td> <td>  <p>No caso de subséries únicas A, B, C, D e E colocar "99"</p> </td> </tr><tr><td> </td> <td>  <p>Sequencial - 6 posições</p> </td> <td colspan="2">  <p>121 a 126</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr></tbody></table>
+<table>
+<tr><td>DENOMINAÇÃO DO CAMPO</td><td>CONTEÚDO</td><td>POSIÇÃO</td><td colspan="2">FORM.</td><td>OBSERVAÇÕES</td></tr>
+<tr><td>Código Fiscal da Operação</td><td>Código Fiscal de operação, distinto para cada nota fiscal, como consta do Livro Registro de Apuração do IPI/ICM</td><td colspan="2">49 a 51</td><td>Z</td><td>Quando for contribuinte de IPI esta especificação, somente constará dos registros tipo 4.<br>Nesse caso o conteúdo desse campo ficará zerado</td></tr>
+<tr><td>Filler</td><td>Deixar em branco</td><td colspan="2">52 a 62</td><td>-</td><td>-</td></tr>
+<tr><td>Outros Valores:</td><td>Conforme especificação dos dois campos seguintes:</td><td colspan="2">63 a 84</td><td>-</td><td>-</td></tr>
+<tr><td>Base de Cálculo do ICM</td><td>-</td><td colspan="2">63 a 73</td><td>Z</td><td>-</td></tr>
+<tr><td>Despesas Acessórias</td><td>-</td><td colspan="2">74 a 84</td><td>Z</td><td>-</td></tr>
+<tr><td>Valor total da Nota</td><td>Valor total da Nota como informada na NF.</td><td colspan="2">85 a 95</td><td>Z</td><td>-</td></tr>
+<tr><td>Valor do IPI</td><td>Valor do IPI obtido pela aplicação da alíquota respectiva segundo o RIPI</td><td colspan="2">96 a 106</td><td>Z</td><td>-</td></tr>
+<tr><td>Valor do ICM</td><td>Valor do ICM obtido pela aplicação da alíquota respectiva</td><td colspan="2">107 a 117</td><td>Z</td><td>-</td></tr>
+<tr><td></td><td>Número da NF incluídas série, subsérie e seqüencial</td><td colspan="2">-</td><td></td><td>-</td></tr>
+<tr><td>Série e Número da</td><td>Série - 1 posição</td><td colspan="2">118 a 118</td><td>X</td><td>No caso de série única colocar "U"</td></tr>
+<tr><td>Nota Fiscal</td><td>Subsérie - 2 posições</td><td colspan="2">119 a 120</td><td>Z</td><td>No caso de subséries únicas A, B, C, D e E colocar "99"</td></tr>
+<tr><td></td><td>Sequencial - 6 posições</td><td colspan="2">121 a 126</td><td>Z</td><td>-</td></tr>
+</table>
 
 MODELO DE GABARITO DE REGISTRO/SERPRO
 
@@ -372,13 +508,27 @@ REGISTRO TIPO = 6
 
 NOTA FISCAL DE VENDA A CONSUMIDOR E SUBSTITUÇÃO LEGAL
 
-<table><tbody><tr><td>  <p>DENOMINAÇÃO DO CAMPO</p> </td> <td>  <p>CONTEÚDO</p> </td> <td>  <p>POSIÇÃO</p> </td> <td>  <p>FORM.</p> </td> <td>  <p>OBSERVAÇÕES</p> </td> </tr><tr><td>  <p>Tipo</p> </td> <td>  <p>Será "6"</p> </td> <td>  <p>1 a 1</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Situação</p> </td> <td>  <p>Será " 1 " para Nota Fiscal de Venda a Consumidor, Modelo 2, será "2" para cancelamento da situação "1", será "3" para máquina registradora; será "4" para cancelamento de situação "3"</p> </td> <td>  <p>2 a 2</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Data da Emissão</p> </td> <td>  <p>Será a data da operação</p> </td> <td>  <p>3 a 8</p> </td> <td>  <p>Z</p> </td> <td>  <p>Colocar no formato AAMMDD</p> </td> </tr><tr><td>  <p>CGC do Emitente</p> </td> <td> </td> <td>  <p>9 a 22</p> </td> <td>  <p>Z</p> </td> <td>  <p>Deverá estar completo com 14 dígitos.</p> </td> </tr><tr><td>  <p>Inscrição Estadual do Emitente</p> </td> <td> </td> <td>  <p>23 a 40</p> </td> <td>  <p>X</p> </td> <td>  <p>Deverá estar completo com 18 dígitos</p> </td> </tr><tr><td>  <p>Unidade da Federação do Emitente</p> </td> <td> </td> <td>  <p>41 a 42</p> </td> <td>  <p>C</p> </td> <td> </td> </tr><tr><td>  <p>Filler</p> </td> <td> </td> <td>  <p>43 a 100</p> </td> <td> </td> <td> </td> </tr><tr><td>  <p>Valor</p> </td> <td> </td> <td>  <p>101 a 111</p> </td> <td>  <p>Z</p> </td> <td>  <p>Situação 1: Será o somatório das Notas Fiscais, Modelo 2, cujos números constituem uma seqüência contínua do dia.</p> <p>Situação 3: Será o total das operações do dia de cada máquina registradora</p> </td> </tr><tr><td>  <p>Nº Inicial da Nota/</p> <p>Nº Inicial de Ordem</p> </td> <td> </td> <td>  <p>112 a 117</p> </td> <td>  <p>Z</p> </td> <td>  <p>Situação 1: Será o nº da Nota Fiscal que inicia a seqüência contínua considerada.</p> <p>Situação 3: Será o número inicial de ordem dos cupons emitidos em cada máquina registradora</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORM. | OBSERVAÇÕES |
+| --- | --- | --- | --- | --- |
+| Tipo | Será "6" | 1 a 1 | Z | - |
+| Situação | Será " 1 " para Nota Fiscal de Venda a Consumidor, Modelo 2, será "2" para cancelamento da situação "1", será "3" para máquina registradora; será "4" para cancelamento de situação "3" | 2 a 2 | Z | - |
+| Data da Emissão | Será a data da operação | 3 a 8 | Z | Colocar no formato AAMMDD |
+| CGC do Emitente |  | 9 a 22 | Z | Deverá estar completo com 14 dígitos. |
+| Inscrição Estadual do Emitente |  | 23 a 40 | X | Deverá estar completo com 18 dígitos |
+| Unidade da Federação do Emitente |  | 41 a 42 | C |  |
+| Filler |  | 43 a 100 |  |  |
+| Valor |  | 101 a 111 | Z | Situação 1: Será o somatório das Notas Fiscais, Modelo 2, cujos números constituem uma seqüência contínua do dia.<br>Situação 3: Será o total das operações do dia de cada máquina registradora |
+| Nº Inicial da Nota/<br>Nº Inicial de Ordem |  | 112 a 117 | Z | Situação 1: Será o nº da Nota Fiscal que inicia a seqüência contínua considerada.<br>Situação 3: Será o número inicial de ordem dos cupons emitidos em cada máquina registradora |
 
 REGISTRO TIPO = 6
 
 NOTA FISCAL DE VENDA A CONSUMIDOR E SUBSTITUÇÃO LEGAL
 
-<table><tbody><tr><td>  <p>DENOMINAÇÃO DO CAMPO</p> </td> <td>  <p>CONTEÚDO</p> </td> <td>  <p>POSIÇÃO</p> </td> <td colspan="2">  <p>FORM.</p> </td> <td>  <p>OBSERVAÇÕES</p> </td> </tr><tr><td>  <p>Série-Subsérie/Nº Máquina Registradora</p> </td> <td> </td> <td>  <p>118 a 120</p> </td> <td>  <p>X</p> </td> <td colspan="2">  <p>Situação 1: Para série, será sempre "D", caso não haja subsérie, colocar "99"</p> <p>Situação 3: Será o nº atribuído à Máquina Registradora pelo estabelecimento</p> </td> </tr><tr><td>  <p>Nº Final da Nota/</p> <p>Nº Final de Ordem</p> </td> <td> </td> <td>  <p>121 a 126</p> </td> <td>  <p>Z</p> </td> <td colspan="2">  <p>Situação 1: Será o número da Nota Fiscal que encerra a seqüência contínua considerada.</p> <p>Situação 3: Será o número final de ordem dos cupons emitidos em cada máquina registradora</p> </td> </tr></tbody></table>
+<table>
+<tr><td>DENOMINAÇÃO DO CAMPO</td><td>CONTEÚDO</td><td>POSIÇÃO</td><td colspan="2">FORM.</td><td>OBSERVAÇÕES</td></tr>
+<tr><td>Série-Subsérie/Nº Máquina Registradora</td><td></td><td>118 a 120</td><td>X</td><td colspan="2">Situação 1: Para série, será sempre "D", caso não haja subsérie, colocar "99"<br>Situação 3: Será o nº atribuído à Máquina Registradora pelo estabelecimento</td></tr>
+<tr><td>Nº Final da Nota/<br>Nº Final de Ordem</td><td></td><td>121 a 126</td><td>Z</td><td colspan="2">Situação 1: Será o número da Nota Fiscal que encerra a seqüência contínua considerada.<br>Situação 3: Será o número final de ordem dos cupons emitidos em cada máquina registradora</td></tr>
+</table>
 
 MODELO DE GABARITO DE REGISTRO/SERPRO
 
@@ -386,7 +536,19 @@ REGISTRO TIPO=9
 
 TOTALIZAÇÃO DO ARQUIVO
 
-<table><tbody><tr><td>  <p>DENOMINAÇÃO DO CAMPO</p> </td> <td>  <p>CONTEÚDO</p> </td> <td>  <p>POSIÇÃO</p> </td> <td>  <p>FORM.</p> </td> <td>  <p>OBSERVAÇÕES</p> </td> </tr><tr><td>  <p>Tipo</p> </td> <td>  <p>Será "9"</p> </td> <td>  <p>1 a 1</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Situação</p> </td> <td>  <p>Será "9"</p> </td> <td>  <p>2 a 2</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>CGC do Estabelecimento informante</p> </td> <td>  <p>Posições 3 a 10 - Nº Básico</p> <p>Posições 11 a 14 - Nº de Ordem</p> <p>Posições 15 a 16 - DV</p> </td> <td>  <p> </p> <p>3 a 16</p> </td> <td>  <p> </p> <p>Z</p> </td> <td>  <p>Deve estar completo com 14 dígitos</p> </td> </tr><tr><td>  <p>Inscrição Estadual do Estabelecimento Informante</p> </td> <td>  <p>-</p> </td> <td>  <p> </p> <p> </p> <p>17 a 34</p> </td> <td>  <p> </p> <p> </p> <p>X</p> </td> <td>  <p>Deverá estar completo com 18 dígitos</p> </td> </tr><tr><td>  <p>Total de registro Tipo = 2</p> </td> <td>  <p>Quantificação dos registros Tipo = 2 contidos no arquivo</p> </td> <td>  <p>35 a 41</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Total de Registros</p> <p>Tipo = 3</p> </td> <td>  <p>Quantificação dos Registros</p> <p>Tipo = 3 contidos no arquivo</p> </td> <td>  <p>42 a 48</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Total de Registros</p> <p>Tipo = 4</p> </td> <td>  <p>Quantificação dos Registros</p> <p>Tipo = 4 contidos no arquivo</p> </td> <td>  <p>49 a 58</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Total de Registros</p> <p>Tipo = 5</p> </td> <td>  <p>Quantificação dos Registros</p> <p>Tipo = 5 contidos no arquivo</p> </td> <td>  <p>59 a 68</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Total de Registros</p> <p>Tipo = 6</p> </td> <td>  <p>Quantificação dos Registros</p> <p>Tipo = 6 contidos no arquivo</p> </td> <td>  <p>69 a 78</p> </td> <td>  <p>Z</p> </td> <td>  <p>-</p> </td> </tr><tr><td>  <p>Total Geral dos Registros</p> </td> <td>  <p>Quantificação dos Registros Tipo = 1+ 2 + 3 + 4 + 5 + 6 + 9 contidos no arquivo</p> </td> <td>  <p>79 a 88</p> </td> <td>  <p>Z</p> </td> <td> </td> </tr><tr><td>  <p>Filler</p> </td> <td>  <p>Deixar em branco</p> </td> <td>  <p>89 a 126</p> </td> <td>  <p>-</p> </td> <td>  <p>-</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORM. | OBSERVAÇÕES |
+| --- | --- | --- | --- | --- |
+| Tipo | Será "9" | 1 a 1 | Z | - |
+| Situação | Será "9" | 2 a 2 | Z | - |
+| CGC do Estabelecimento informante | Posições 3 a 10 - Nº Básico<br>Posições 11 a 14 - Nº de Ordem<br>Posições 15 a 16 - DV | 3 a 16 | Z | Deve estar completo com 14 dígitos |
+| Inscrição Estadual do Estabelecimento Informante | - | 17 a 34 | X | Deverá estar completo com 18 dígitos |
+| Total de registro Tipo = 2 | Quantificação dos registros Tipo = 2 contidos no arquivo | 35 a 41 | Z | - |
+| Total de Registros<br>Tipo = 3 | Quantificação dos Registros<br>Tipo = 3 contidos no arquivo | 42 a 48 | Z | - |
+| Total de Registros<br>Tipo = 4 | Quantificação dos Registros<br>Tipo = 4 contidos no arquivo | 49 a 58 | Z | - |
+| Total de Registros<br>Tipo = 5 | Quantificação dos Registros<br>Tipo = 5 contidos no arquivo | 59 a 68 | Z | - |
+| Total de Registros<br>Tipo = 6 | Quantificação dos Registros<br>Tipo = 6 contidos no arquivo | 69 a 78 | Z | - |
+| Total Geral dos Registros | Quantificação dos Registros Tipo = 1+ 2 + 3 + 4 + 5 + 6 + 9 contidos no arquivo | 79 a 88 | Z |  |
+| Filler | Deixar em branco | 89 a 126 | - | - |
 
 MODELO DE GABARITO DE REGISTRO/SERPRO
 

@@ -31,7 +31,11 @@ A - CAMPUS GOVERNADOR VALADARES
 
 Classe A, Professor Auxiliar, Nível 1 - Regime de Trabalho: 20 horas semanais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PAULA RAVENNA SAMPAIO BASTOS</p></td>      <td rowspan="1" colspan="1"><p>9,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MATEUS NADER CUNHA</p></td>      <td rowspan="1" colspan="1"><p>8,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>KALENDRA VILETE OLIVEIRA DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>6,96</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | PAULA RAVENNA SAMPAIO BASTOS | 9,31 |
+| 2º | MATEUS NADER CUNHA | 8,83 |
+| 3º | KALENDRA VILETE OLIVEIRA DE ALMEIDA | 6,96 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

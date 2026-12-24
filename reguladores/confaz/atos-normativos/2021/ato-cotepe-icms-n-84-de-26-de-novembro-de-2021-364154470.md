@@ -23,7 +23,9 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 186ª Reunião Ord
 
 **Art. 1º** O item 23 fica acrescido ao Anexo Único do Ato COTEPE/ICMS nº 2, de 14 de abril de 2008, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>ENDEREÇO</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>C.N.P.J.</p></td>      <td rowspan="1" colspan="1"><p>COR DOS "PALETES" E "CONTENTORES"</p></td>      <td rowspan="1" colspan="1"><p>MARCA DISTINTIVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>PACK LESS SERVICE ASSISTÊNCIA TÉCNICA &amp; COMERCIAL LTDA.</p></td>      <td rowspan="1" colspan="1"><p>Estrada do Capuava, 3635-Fundos, Chácara Ondas Verdes em Cotia/SP-CEP. 06.715-725</p></td>      <td rowspan="1" colspan="1"><p>278.317.714.110</p></td>      <td rowspan="1" colspan="1"><p>29.293.645/0001-41</p></td>      <td rowspan="1" colspan="1"><p>Branca</p></td>      <td rowspan="1" colspan="1"><p>PACK LESS</p></td>     </tr>    </tbody>   </table>
+|  | EMPRESA | ENDEREÇO | INSCRIÇÃO ESTADUAL | C.N.P.J. | COR DOS "PALETES" E "CONTENTORES" | MARCA DISTINTIVA |
+| --- | --- | --- | --- | --- | --- | --- |
+| 23 | PACK LESS SERVICE ASSISTÊNCIA TÉCNICA &amp; COMERCIAL LTDA. | Estrada do Capuava, 3635-Fundos, Chácara Ondas Verdes em Cotia/SP-CEP. 06.715-725 | 278.317.714.110 | 29.293.645/0001-41 | Branca | PACK LESS |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do mês subsequente ao da publicação.
 

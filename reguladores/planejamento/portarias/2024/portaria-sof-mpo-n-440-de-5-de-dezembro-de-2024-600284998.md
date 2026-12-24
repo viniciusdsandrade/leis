@@ -23,11 +23,16 @@ O SECRETÁRIO DE ORÇAMENTO FEDERAL, no uso das atribuições estabelecidas no i
 
 **Art. 1º** Incluir, no Anexo da Portaria SOF/ME nº 5.118, de 4 de maio de 2021, a seguinte natureza de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.6.1.1.06.0.0</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Operação, Manutenção e Fornecimento de Água</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 1.6.1.1.06.0.0 | Serviços de Operação, Manutenção e Fornecimento de Água |
 
 **Art. 2º** Excluir, no Anexo da Portaria SOF/ME nº 5.118, de 2021, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.1.7.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Convênios da União e de Suas Entidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.1.4.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Convênios da União e de Suas Entidades</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 1.7.1.7.01.0.0 | Transferências de Convênios da União e de Suas Entidades |
+| 2.4.1.4.01.0.0 | Transferências de Convênios da União e de Suas Entidades |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

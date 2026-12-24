@@ -47,4 +47,6 @@ EDUARDO PAZUELLO
 
 Centro Especializado em Reabilitação - CER IV
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO DE INCENTIVO</p></td><td><p>Código de Incentivo</p></td><td><p>Modalidades</p></td><td><p>CUSTEIO ANUAL</p></td><td><p>CUSTEIO MENSAL</p></td><td><p>CNPJ DO FUNDO</p></td><td><p>Portaria de habilitação</p></td></tr><tr><td><p>SP</p></td><td><p>Bauru</p></td><td><p>APAE DE BAURU</p></td><td><p>7924186</p></td><td><p>Municipal</p></td><td><p>Oficina Ortopédica Itinerante Terrestre</p></td><td><p>8235</p></td><td><p>Oficina Ortopédica Itinerante Terrestre</p></td><td><p>R$ 216.000,00</p></td><td><p>R$ 18.000,00</p></td><td><p>11.046.759/0001-21</p></td><td><p>Portaria nº 1.357/SAS/MS, de 4 de outubro de 2016, e a Portaria nº 2.084/GM/MS, de 24 de outubro de 2016.</p></td></tr></table>
+| UF | Município | Estabelecimento | CNES | GESTÃO | TIPO DE INCENTIVO | Código de Incentivo | Modalidades | CUSTEIO ANUAL | CUSTEIO MENSAL | CNPJ DO FUNDO | Portaria de habilitação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Bauru | APAE DE BAURU | 7924186 | Municipal | Oficina Ortopédica Itinerante Terrestre | 8235 | Oficina Ortopédica Itinerante Terrestre | R$ 216.000,00 | R$ 18.000,00 | 11.046.759/0001-21 | Portaria nº 1.357/SAS/MS, de 4 de outubro de 2016, e a Portaria nº 2.084/GM/MS, de 24 de outubro de 2016. |

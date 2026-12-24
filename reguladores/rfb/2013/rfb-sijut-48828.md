@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48828/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48828/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48828"
-sha256_texto: "1cd079478154175baf470bbba8458fca8664c13c8faf4ffd97848f794ef8afc2"
+sha256_texto: "6951e6baeacde87496cdeaa4b7ad6296a17872e68e5747135b2be3cc00addb76"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 82, de 18 de dezembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO - ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribu
 
 \- Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>14.815.534/0001-80</p>    </td>    <td>    <p>ECONTEP-EMPRESA DE    CONSULTORIA E PROJETOS LTDA</p>    </td>    <td>    <p>10580.730545/2013-47</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 14.815.534/0001-80 | ECONTEP-EMPRESA DE CONSULTORIA E PROJETOS LTDA | 10580.730545/2013-47 |
 
 CRISTIANO RIBEIRO SAMPAIO
 

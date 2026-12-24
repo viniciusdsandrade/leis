@@ -31,11 +31,15 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitado como Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia o estabelecimento de saúde descrito a seguir:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>CNPJ</p></td><td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO</p></td><td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td><td rowspan="1" colspan="1"><p>SERVIÇO/ CLASSIFICAÇÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>ASSOCIAÇÃO MARIO PENNA/ BELO HORIZONTE /MG</p></td><td rowspan="1" colspan="1"><p>2200457</p></td><td rowspan="1" colspan="1"><p>17.513.235/0001-80</p></td><td rowspan="1" colspan="1"><p>Unidades de Assistência de Alta Complexidade em Traumatologia e Ortopedia.</p></td><td rowspan="1" colspan="1"><p>25.01</p></td><td rowspan="1" colspan="1"><p>155-01 Serviço de Traumatologia e Ortopedia</p></td></tr></table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO DA HABILITAÇÃO | SERVIÇO/ CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| ASSOCIAÇÃO MARIO PENNA/ BELO HORIZONTE /MG | 2200457 | 17.513.235/0001-80 | Unidades de Assistência de Alta Complexidade em Traumatologia e Ortopedia. | 25.01 | 155-01 Serviço de Traumatologia e Ortopedia |
 
 **Art. 2º** Fica habilitado como Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia o estabelecimento de saúde descrito a seguir:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>CNPJ</p></td><td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO</p></td><td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td><td rowspan="1" colspan="1"><p>SERVIÇO/ CLASSIFICAÇÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>SANTA CASA DE CAMPO BELO/ SANTA CASA DE MISERICÓRDIA SÃO VICENTE DE PAULO / CAMPO BELO / MG</p></td><td rowspan="1" colspan="1"><p>2192020</p></td><td rowspan="1" colspan="1"><p>19.128.248/0001-60</p></td><td rowspan="1" colspan="1"><p>Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia.</p></td><td rowspan="1" colspan="1"><p>25.01</p></td><td rowspan="1" colspan="1"><p>155-01 Serviço de Traumatologia e Ortopedia; 155-03 Serviço de Traumatologia e Ortopedia de Urgência</p></td></tr></table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO DA HABILITAÇÃO | SERVIÇO/ CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| SANTA CASA DE CAMPO BELO/ SANTA CASA DE MISERICÓRDIA SÃO VICENTE DE PAULO / CAMPO BELO / MG | 2192020 | 19.128.248/0001-60 | Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia. | 25.01 | 155-01 Serviço de Traumatologia e Ortopedia; 155-03 Serviço de Traumatologia e Ortopedia de Urgência |
 
 **Art. 3º** Fica excluído o código de habilitação 25.01 - Unidades de Assistência de Alta Complexidade em Traumatologia e Ortopedia da Associação Mário Penna.
 

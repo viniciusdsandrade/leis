@@ -75,11 +75,20 @@ Não são indicadas para o cultivo:
 
 3\. TABELA DE PERÍODOS DE SEMEADURA
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td><td><p>9</p></td><td><p>10</p></td><td><p>11</p></td><td><p>12</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>28</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td></tr><tr><td><p>Meses</p></td><td><p>Janeiro</p></td><td><p>Fevereiro</p></td><td><p>Março</p></td><td><p>Abril</p></td></tr></table>
+| Períodos | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>28 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 |
+| Meses | Janeiro | Fevereiro | Março | Abril |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>13</p></td><td><p>14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>18</p></td><td><p>19</p></td><td><p>20</p></td><td><p>21</p></td><td><p>22</p></td><td><p>23</p></td><td><p>24</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Maio</p></td><td><p>Junho</p></td><td><p>Julho</p></td><td><p>Agosto</p></td></tr></table>
+| Períodos | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Maio | Junho | Julho | Agosto |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>25</p></td><td><p>26</p></td><td><p>27</p></td><td><p>28</p></td><td><p>29</p></td><td><p>30</p></td><td><p>31</p></td><td><p>32</p></td><td><p>33</p></td><td><p>34</p></td><td><p>35</p></td><td><p>36</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Setembro</p></td><td><p>Outubro</p></td><td><p>Novembro</p></td><td><p>Dezembro</p></td></tr></table>
+| Períodos | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Setembro | Outubro | Novembro | Dezembro |  |  |  |  |  |  |  |  |
 
 4\. CULTIVARES INDICADAS
 
@@ -109,10 +118,454 @@ Notas:
 
 5\. RELAÇÃO DOS MUNICÍPIOS APTOS AO CULTIVO E PERÍODOS INDICADOS PARA SEMEADURA
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Água Branca</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Aguiar</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Alagoa Grande</p></td><td><p>9 a 11</p></td><td><p>3 a 14</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Alagoa Nova</p></td><td><p>9 a 11</p></td><td><p>3 a 14</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Alagoinha</p></td><td></td><td><p>7 a 13</p></td><td><p>3 a 15</p></td></tr><tr><td><p>Alhandra</p></td><td><p>5 a 14</p></td><td><p>3 a 15</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Aparecida</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Araçagi</p></td><td></td><td><p>8 a 11</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Arara</p></td><td></td><td><p>3 a 14</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Areia</p></td><td><p>7 a 11</p></td><td><p>3 a 14</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Baía da Traição</p></td><td><p>5 a 14</p></td><td><p>3 a 15</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Bananeiras</p></td><td></td><td><p>6 a 12</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Bayeux</p></td><td><p>10 a 14</p></td><td><p>7 a 14</p></td><td><p>3 a 15</p></td></tr><tr><td><p>Belém</p></td><td><p>8 a 9</p></td><td><p>3 a 13</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Belém do Brejo do Cruz</p></td><td></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>Bernardino Batista</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Boa Ventura</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Bom Jesus</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Bom Sucesso</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Bonito de Santa Fé</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Borborema</p></td><td><p>8 a 10</p></td><td><p>3 a 13</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Brejo do Cruz</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Brejo dos Santos</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Caaporã</p></td><td><p>5 a 14</p></td><td><p>3 a 15</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Cabedelo</p></td><td><p>10 a 14</p></td><td><p>7 a 14</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Cachoeira dos Índios</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Cacimba de Areia</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Caiçara</p></td><td></td><td><p>9 a 10</p></td><td><p>7 a 12</p></td></tr><tr><td><p>Cajazeiras</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Cajazeirinhas</p></td><td></td><td><p>1 a 4</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Caldas Brandão</p></td><td></td><td><p>8 a 9</p></td><td><p>6 a 14</p></td></tr><tr><td><p>Campo de Santana</p></td><td></td><td></td><td><p>8 a 11</p></td></tr><tr><td><p>Capim</p></td><td></td><td><p>8 a 13</p></td><td><p>5 a 15</p></td></tr><tr><td><p>Carrapateira</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Catingueira</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Catolé do Rocha</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Conceição</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Condado</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Conde</p></td><td><p>7 a 14</p></td><td><p>3 a 15</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Coremas</p></td><td></td><td><p>1 a 4</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Cruz do Espírito Santo</p></td><td></td><td><p>7 a 13</p></td><td><p>3 a 15</p></td></tr><tr><td><p>Cuité de Mamanguape</p></td><td></td><td><p>8 a 11</p></td><td><p>6 a 15</p></td></tr><tr><td><p>Cuitegi</p></td><td></td><td><p>6 a 13</p></td><td><p>3 a 15</p></td></tr><tr><td><p>Curral de Cima</p></td><td></td><td><p>8 a 11</p></td><td><p>5 a 14</p></td></tr><tr><td><p>Curral Velho</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Diamante</p></td><td></td><td><p>1 a 4</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Dona Inês</p></td><td></td><td></td><td><p>9 a 10</p></td></tr><tr><td><p>Duas Estradas</p></td><td></td><td><p>8 a 10</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Emas</p></td><td></td><td><p>1 a 4</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Guarabira</p></td><td></td><td><p>6 a 13</p></td><td><p>3 a 15</p></td></tr><tr><td><p>Gurinhém</p></td><td></td><td><p>8 a 10</p></td><td><p>6 a 14</p></td></tr><tr><td><p>Ibiara</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Igaracy</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Imaculada</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Ingá</p></td><td></td><td></td><td><p>9 a 12</p></td></tr><tr><td><p>Itabaiana</p></td><td></td><td></td><td><p>9 a 14</p></td></tr><tr><td><p>Itaporanga</p></td><td></td><td><p>2 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Itapororoca</p></td><td></td><td><p>8 a 11</p></td><td><p>6 a 14</p></td></tr><tr><td><p>Jacaraú</p></td><td></td><td><p>9 a 11</p></td><td><p>5 a 14</p></td></tr><tr><td><p>Jericó</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>João Pessoa</p></td><td><p>10 a 14</p></td><td><p>7 a 15</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Juarez Távora</p></td><td></td><td><p>9 a 11</p></td><td><p>6 a 14</p></td></tr><tr><td><p>Juripiranga</p></td><td></td><td><p>13 a 15</p></td><td><p>5 a 15</p></td></tr><tr><td><p>Juru</p></td><td></td><td><p>2 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Lagoa</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Lagoa de Dentro</p></td><td></td><td><p>9 a 10</p></td><td><p>5 a 14</p></td></tr><tr><td><p>Lastro</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Logradouro</p></td><td></td><td></td><td><p>9 a 11</p></td></tr><tr><td><p>Lucena</p></td><td><p>9 a 10</p></td><td><p>7 a 14</p></td><td><p>3 a 15</p></td></tr><tr><td><p>Mãe d'Água</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Malta</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Mamanguape</p></td><td><p>9 a 10</p></td><td><p>5 a 13</p></td><td><p>4 a 15</p></td></tr><tr><td><p>Manaíra</p></td><td></td><td><p>2 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Marcação</p></td><td><p>9 a 14</p></td><td><p>6 a 14</p></td><td><p>3 a 15</p></td></tr><tr><td><p>Mari</p></td><td></td><td><p>8 a 11</p></td><td><p>6 a 14</p></td></tr><tr><td><p>Marizópolis</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Massaranduba</p></td><td></td><td></td><td><p>8 a 11</p></td></tr><tr><td><p>Mataraca</p></td><td><p>5 a 14</p></td><td><p>3 a 15</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Matinhas</p></td><td></td><td><p>8 a 11</p></td><td><p>2 a 13</p></td></tr><tr><td><p>Mato Grosso</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Maturéia</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Mogeiro</p></td><td></td><td></td><td><p>9 a 13</p></td></tr><tr><td><p>Monte Horebe</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Mulungu</p></td><td></td><td><p>8 a 11</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Natuba</p></td><td></td><td></td><td><p>9 a 14</p></td></tr><tr><td><p>Nazarezinho</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Nova Olinda</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Olho d'Água</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Patos</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Paulista</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Pedra Branca</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Pedras de Fogo</p></td><td></td><td><p>7 a 15</p></td><td><p>4 a 15</p></td></tr><tr><td><p>Pedro Régis</p></td><td></td><td><p>9 a 10</p></td><td><p>6 a 14</p></td></tr><tr><td><p>Piancó</p></td><td></td><td><p>1 a 4</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Pilar</p></td><td></td><td></td><td><p>6 a 15</p></td></tr><tr><td><p>Pilões</p></td><td><p>9 a 10</p></td><td><p>3 a 14</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Pilõezinhos</p></td><td><p>7 a 10</p></td><td><p>3 a 14</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Pirpirituba</p></td><td><p>7 a 10</p></td><td><p>3 a 14</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Pitimbu</p></td><td><p>5 a 14</p></td><td><p>3 a 15</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Poço Dantas</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Poço de José de Moura</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Pombal</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Princesa Isabel</p></td><td></td><td><p>2 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Quixabá</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Remígio</p></td><td></td><td></td><td><p>4 a 13</p></td></tr><tr><td><p>Riachão do Bacamarte</p></td><td></td><td></td><td><p>9 a 12</p></td></tr><tr><td><p>Riachão do Poço</p></td><td></td><td><p>9 a 10</p></td><td><p>6 a 14</p></td></tr><tr><td><p>Riacho dos Cavalos</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Rio Tinto</p></td><td><p>9 a 10</p></td><td><p>6 a 14</p></td><td><p>3 a 15</p></td></tr><tr><td><p>Salgado de São Félix</p></td><td></td><td></td><td><p>9 a 14</p></td></tr><tr><td><p>Santa Cruz</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Santa Helena</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Santa Inês</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Santa Luzia</p></td><td></td><td></td><td><p>2 a 3</p></td></tr><tr><td><p>Santa Rita</p></td><td><p>10 a 14</p></td><td><p>7 a 14</p></td><td><p>3 a 15</p></td></tr><tr><td><p>Santa Teresinha</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Santana de Mangueira</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Santana dos Garrotes</p></td><td></td><td><p>2 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Santarém</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>São Bentinho</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>São Bento</p></td><td></td><td></td><td><p>1 a 4</p></td></tr><tr><td><p>São Domingos de Pombal</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>São Francisco</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>São João do Rio do Peixe</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>São José da Lagoa Tapada</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>São José de Caiana</p></td><td></td><td><p>1 a 4</p></td><td><p>1 a 5</p></td></tr><tr><td><p>São José de Espinharas</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>São José de Piranhas</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>São José de Princesa</p></td><td></td><td><p>2 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>São José do Bonfim</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr><tr><td><p>São José do Brejo do Cruz</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>São José do Sabugi</p></td><td></td><td></td><td><p>2 a 3</p></td></tr><tr><td><p>São José dos Ramos</p></td><td></td><td></td><td><p>9 a 14</p></td></tr><tr><td><p>São Mamede</p></td><td></td><td></td><td><p>2 a 3</p></td></tr><tr><td><p>São Miguel de Taipu</p></td><td></td><td></td><td><p>6 a 15</p></td></tr><tr><td><p>Sapé</p></td><td></td><td><p>7 a 13</p></td><td><p>5 a 15</p></td></tr><tr><td><p>Serra da Raiz</p></td><td></td><td><p>3 a 13</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Serra Grande</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 5</p></td></tr><tr><td><p>Serra Redonda</p></td><td></td><td><p>9 a 10</p></td><td><p>6 a 13</p></td></tr><tr><td><p>Serraria</p></td><td><p>9 a 10</p></td><td><p>3 a 14</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Sertãozinho</p></td><td></td><td><p>7 a 11</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Sobrado</p></td><td></td><td><p>9 a 10</p></td><td><p>6 a 15</p></td></tr><tr><td><p>Solânea</p></td><td></td><td></td><td><p>8 a 11</p></td></tr><tr><td><p>Sousa</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Tavares</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Teixeira</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Triunfo</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Uiraúna</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Várzea</p></td><td></td><td></td><td><p>2 a 3</p></td></tr><tr><td><p>Vieirópolis</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Vista Serrana</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 4</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Água Branca |  |  | 1 a 2 |
+| Aguiar |  | 1 a 3 | 1 a 5 |
+| Alagoa Grande | 9 a 11 | 3 a 14 | 2 a 15 |
+| Alagoa Nova | 9 a 11 | 3 a 14 | 1 a 15 |
+| Alagoinha |  | 7 a 13 | 3 a 15 |
+| Alhandra | 5 a 14 | 3 a 15 | 2 a 15 |
+| Aparecida |  | 1 a 2 | 1 a 4 |
+| Araçagi |  | 8 a 11 | 3 a 14 |
+| Arara |  | 3 a 14 | 2 a 15 |
+| Areia | 7 a 11 | 3 a 14 | 2 a 15 |
+| Baía da Traição | 5 a 14 | 3 a 15 | 2 a 15 |
+| Bananeiras |  | 6 a 12 | 3 a 14 |
+| Bayeux | 10 a 14 | 7 a 14 | 3 a 15 |
+| Belém | 8 a 9 | 3 a 13 | 2 a 15 |
+| Belém do Brejo do Cruz |  |  | 1 a 4 |
+| Bernardino Batista |  |  | 1 a 3 |
+| Boa Ventura |  | 1 a 3 | 1 a 4 |
+| Bom Jesus |  | 1 a 3 | 1 a 3 |
+| Bom Sucesso |  |  | 1 a 2 |
+| Bonito de Santa Fé |  | 1 a 3 | 1 a 5 |
+| Borborema | 8 a 10 | 3 a 13 | 2 a 15 |
+| Brejo do Cruz |  | 1 a 2 | 1 a 4 |
+| Brejo dos Santos |  |  | 1 a 3 |
+| Caaporã | 5 a 14 | 3 a 15 | 2 a 15 |
+| Cabedelo | 10 a 14 | 7 a 14 | 2 a 15 |
+| Cachoeira dos Índios |  | 1 a 3 | 1 a 3 |
+| Cacimba de Areia |  |  | 1 a 2 |
+| Caiçara |  | 9 a 10 | 7 a 12 |
+| Cajazeiras |  | 1 a 2 | 1 a 3 |
+| Cajazeirinhas |  | 1 a 4 | 1 a 5 |
+| Caldas Brandão |  | 8 a 9 | 6 a 14 |
+| Campo de Santana |  |  | 8 a 11 |
+| Capim |  | 8 a 13 | 5 a 15 |
+| Carrapateira |  | 1 a 2 | 1 a 4 |
+| Catingueira |  | 1 a 3 | 1 a 4 |
+| Catolé do Rocha |  | 1 a 2 | 1 a 4 |
+| Conceição |  | 1 a 3 | 1 a 4 |
+| Condado |  | 1 a 2 | 1 a 4 |
+| Conde | 7 a 14 | 3 a 15 | 2 a 15 |
+| Coremas |  | 1 a 4 | 1 a 5 |
+| Cruz do Espírito Santo |  | 7 a 13 | 3 a 15 |
+| Cuité de Mamanguape |  | 8 a 11 | 6 a 15 |
+| Cuitegi |  | 6 a 13 | 3 a 15 |
+| Curral de Cima |  | 8 a 11 | 5 a 14 |
+| Curral Velho |  | 1 a 3 | 1 a 4 |
+| Diamante |  | 1 a 4 | 1 a 5 |
+| Dona Inês |  |  | 9 a 10 |
+| Duas Estradas |  | 8 a 10 | 3 a 14 |
+| Emas |  | 1 a 4 | 1 a 5 |
+| Guarabira |  | 6 a 13 | 3 a 15 |
+| Gurinhém |  | 8 a 10 | 6 a 14 |
+| Ibiara |  | 1 a 3 | 1 a 5 |
+| Igaracy |  | 1 a 3 | 1 a 4 |
+| Imaculada |  |  | 1 a 2 |
+| Ingá |  |  | 9 a 12 |
+| Itabaiana |  |  | 9 a 14 |
+| Itaporanga |  | 2 a 3 | 1 a 4 |
+| Itapororoca |  | 8 a 11 | 6 a 14 |
+| Jacaraú |  | 9 a 11 | 5 a 14 |
+| Jericó |  |  | 1 a 2 |
+| João Pessoa | 10 a 14 | 7 a 15 | 2 a 15 |
+| Juarez Távora |  | 9 a 11 | 6 a 14 |
+| Juripiranga |  | 13 a 15 | 5 a 15 |
+| Juru |  | 2 a 3 | 1 a 4 |
+| Lagoa |  |  | 1 a 3 |
+| Lagoa de Dentro |  | 9 a 10 | 5 a 14 |
+| Lastro |  |  | 1 a 3 |
+| Logradouro |  |  | 9 a 11 |
+| Lucena | 9 a 10 | 7 a 14 | 3 a 15 |
+| Mãe d'Água |  |  | 1 a 3 |
+| Malta |  | 1 a 2 | 1 a 4 |
+| Mamanguape | 9 a 10 | 5 a 13 | 4 a 15 |
+| Manaíra |  | 2 a 3 | 1 a 4 |
+| Marcação | 9 a 14 | 6 a 14 | 3 a 15 |
+| Mari |  | 8 a 11 | 6 a 14 |
+| Marizópolis |  | 1 a 2 | 1 a 3 |
+| Massaranduba |  |  | 8 a 11 |
+| Mataraca | 5 a 14 | 3 a 15 | 2 a 15 |
+| Matinhas |  | 8 a 11 | 2 a 13 |
+| Mato Grosso |  |  | 1 a 2 |
+| Maturéia |  |  | 1 a 2 |
+| Mogeiro |  |  | 9 a 13 |
+| Monte Horebe |  | 1 a 3 | 1 a 4 |
+| Mulungu |  | 8 a 11 | 3 a 14 |
+| Natuba |  |  | 9 a 14 |
+| Nazarezinho |  | 1 a 2 | 1 a 3 |
+| Nova Olinda |  | 1 a 3 | 1 a 4 |
+| Olho d'Água |  | 1 a 3 | 1 a 4 |
+| Patos |  | 1 a 2 | 1 a 4 |
+| Paulista |  |  | 1 a 3 |
+| Pedra Branca |  | 1 a 3 | 1 a 4 |
+| Pedras de Fogo |  | 7 a 15 | 4 a 15 |
+| Pedro Régis |  | 9 a 10 | 6 a 14 |
+| Piancó |  | 1 a 4 | 1 a 4 |
+| Pilar |  |  | 6 a 15 |
+| Pilões | 9 a 10 | 3 a 14 | 2 a 15 |
+| Pilõezinhos | 7 a 10 | 3 a 14 | 2 a 15 |
+| Pirpirituba | 7 a 10 | 3 a 14 | 2 a 15 |
+| Pitimbu | 5 a 14 | 3 a 15 | 2 a 15 |
+| Poço Dantas |  |  | 1 a 3 |
+| Poço de José de Moura |  | 1 a 2 | 1 a 3 |
+| Pombal |  | 1 a 2 | 1 a 4 |
+| Princesa Isabel |  | 2 a 3 | 1 a 4 |
+| Quixabá |  |  | 1 a 2 |
+| Remígio |  |  | 4 a 13 |
+| Riachão do Bacamarte |  |  | 9 a 12 |
+| Riachão do Poço |  | 9 a 10 | 6 a 14 |
+| Riacho dos Cavalos |  |  | 1 a 3 |
+| Rio Tinto | 9 a 10 | 6 a 14 | 3 a 15 |
+| Salgado de São Félix |  |  | 9 a 14 |
+| Santa Cruz |  |  | 1 a 2 |
+| Santa Helena |  | 1 a 3 | 1 a 3 |
+| Santa Inês |  | 1 a 3 | 1 a 4 |
+| Santa Luzia |  |  | 2 a 3 |
+| Santa Rita | 10 a 14 | 7 a 14 | 3 a 15 |
+| Santa Teresinha |  | 1 a 2 | 1 a 4 |
+| Santana de Mangueira |  | 1 a 3 | 1 a 4 |
+| Santana dos Garrotes |  | 2 a 3 | 1 a 4 |
+| Santarém |  |  | 1 a 3 |
+| São Bentinho |  | 1 a 2 | 1 a 4 |
+| São Bento |  |  | 1 a 4 |
+| São Domingos de Pombal |  | 1 a 2 | 1 a 4 |
+| São Francisco |  |  | 1 a 2 |
+| São João do Rio do Peixe |  | 1 a 2 | 1 a 3 |
+| São José da Lagoa Tapada |  | 1 a 3 | 1 a 4 |
+| São José de Caiana |  | 1 a 4 | 1 a 5 |
+| São José de Espinharas |  | 1 a 2 | 1 a 4 |
+| São José de Piranhas |  | 1 a 3 | 1 a 4 |
+| São José de Princesa |  | 2 a 3 | 1 a 4 |
+| São José do Bonfim |  | 1 a 2 | 1 a 4 |
+| São José do Brejo do Cruz |  |  | 1 a 3 |
+| São José do Sabugi |  |  | 2 a 3 |
+| São José dos Ramos |  |  | 9 a 14 |
+| São Mamede |  |  | 2 a 3 |
+| São Miguel de Taipu |  |  | 6 a 15 |
+| Sapé |  | 7 a 13 | 5 a 15 |
+| Serra da Raiz |  | 3 a 13 | 2 a 14 |
+| Serra Grande |  | 1 a 3 | 1 a 5 |
+| Serra Redonda |  | 9 a 10 | 6 a 13 |
+| Serraria | 9 a 10 | 3 a 14 | 2 a 15 |
+| Sertãozinho |  | 7 a 11 | 3 a 14 |
+| Sobrado |  | 9 a 10 | 6 a 15 |
+| Solânea |  |  | 8 a 11 |
+| Sousa |  | 1 a 2 | 1 a 3 |
+| Tavares |  | 1 a 3 | 1 a 4 |
+| Teixeira |  |  | 1 a 2 |
+| Triunfo |  | 1 a 3 | 1 a 3 |
+| Uiraúna |  |  | 1 a 3 |
+| Várzea |  |  | 2 a 3 |
+| Vieirópolis |  | 1 a 2 | 1 a 3 |
+| Vista Serrana |  | 1 a 2 | 1 a 4 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO II</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Água Branca</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Aguiar</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Alagoa Grande</p></td><td><p>8 a 10</p></td><td><p>1 a 13</p></td><td><p>1 a 14</p></td></tr><tr><td><p>Alagoa Nova</p></td><td><p>8 a 12</p></td><td><p>1 a 13</p></td><td><p>1 a 14</p></td></tr><tr><td><p>Alagoinha</p></td><td></td><td><p>6 a 12</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Alhandra</p></td><td><p>4 a 12</p></td><td><p>2 a 14</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Aparecida</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Araçagi</p></td><td></td><td><p>8 a 9</p></td><td><p>6 a 13</p></td></tr><tr><td><p>Arara</p></td><td></td><td><p>6 a 13</p></td><td><p>1 a 14</p></td></tr><tr><td><p>Areia</p></td><td><p>7 a 12</p></td><td><p>1 a 13</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Baía da Traição</p></td><td><p>4 a 11</p></td><td><p>2 a 14</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Bananeiras</p></td><td></td><td><p>5 a 10</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Bayeux</p></td><td><p>9 a 11</p></td><td><p>2 a 14</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Belém</p></td><td></td><td><p>2 a 12</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Belém do Brejo do Cruz</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Bernardino Batista</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Boa Ventura</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Bom Jesus</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Bom Sucesso</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Bonito de Santa Fé</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Borborema</p></td><td></td><td><p>2 a 12</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Brejo do Cruz</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Brejo dos Santos</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Caaporã</p></td><td><p>4 a 12</p></td><td><p>2 a 14</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Cabedelo</p></td><td><p>9 a 11</p></td><td><p>6 a 14</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Cachoeira dos Índios</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Cacimba de Areia</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Caiçara</p></td><td></td><td><p>8 a 9</p></td><td><p>7 a 11</p></td></tr><tr><td><p>Cajazeiras</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Cajazeirinhas</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Caldas Brandão</p></td><td></td><td><p>7 a 8</p></td><td><p>6 a 13</p></td></tr><tr><td><p>Campo de Santana</p></td><td></td><td></td><td><p>8 a 10</p></td></tr><tr><td><p>Capim</p></td><td></td><td><p>7 a 12</p></td><td><p>5 a 14</p></td></tr><tr><td><p>Carrapateira</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Catingueira</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Catolé do Rocha</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Conceição</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Condado</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Conde</p></td><td><p>6 a 12</p></td><td><p>2 a 14</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Coremas</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Cruz do Espírito Santo</p></td><td></td><td><p>2 a 13</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Cuité de Mamanguape</p></td><td></td><td><p>8 a 10</p></td><td><p>5 a 14</p></td></tr><tr><td><p>Cuitegi</p></td><td></td><td><p>5 a 12</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Curral de Cima</p></td><td></td><td><p>8 a 10</p></td><td><p>5 a 13</p></td></tr><tr><td><p>Curral Velho</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Diamante</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Duas Estradas</p></td><td></td><td><p>7 a 10</p></td><td><p>4 a 13</p></td></tr><tr><td><p>Emas</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Guarabira</p></td><td></td><td><p>5 a 12</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Gurinhém</p></td><td></td><td><p>8 a 9</p></td><td><p>6 a 13</p></td></tr><tr><td><p>Ibiara</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Igaracy</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Imaculada</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Ingá</p></td><td></td><td></td><td><p>8 a 10</p></td></tr><tr><td><p>Itabaiana</p></td><td></td><td></td><td><p>8 a 12</p></td></tr><tr><td><p>Itaporanga</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Itapororoca</p></td><td></td><td><p>8 a 10</p></td><td><p>5 a 13</p></td></tr><tr><td><p>Jacaraú</p></td><td></td><td><p>8 a 10</p></td><td><p>4 a 12</p></td></tr><tr><td><p>Jericó</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>João Pessoa</p></td><td><p>9 a 11</p></td><td><p>5 a 14</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Juarez Távora</p></td><td></td><td><p>8 a 10</p></td><td><p>5 a 12</p></td></tr><tr><td><p>Juripiranga</p></td><td></td><td><p>12 a 14</p></td><td><p>8 a 15</p></td></tr><tr><td><p>Juru</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Lagoa</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Lagoa de Dentro</p></td><td></td><td><p>8 a 9</p></td><td><p>6 a 11</p></td></tr><tr><td><p>Lastro</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Logradouro</p></td><td></td><td></td><td><p>8 a 10</p></td></tr><tr><td><p>Lucena</p></td><td><p>9 a 10</p></td><td><p>5 a 13</p></td><td><p>3 a 15</p></td></tr><tr><td><p>Mãe d'Água</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Malta</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Mamanguape</p></td><td><p>8 a 9</p></td><td><p>6 a 12</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Manaíra</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Marcação</p></td><td><p>8 a 10</p></td><td><p>5 a 13</p></td><td><p>4 a 14</p></td></tr><tr><td><p>Mari</p></td><td></td><td><p>7 a 10</p></td><td><p>5 a 13</p></td></tr><tr><td><p>Marizópolis</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Massaranduba</p></td><td></td><td></td><td><p>7 a 10</p></td></tr><tr><td><p>Mataraca</p></td><td><p>4 a 11</p></td><td><p>2 a 14</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Matinhas</p></td><td></td><td><p>7 a 10</p></td><td><p>1 a 12</p></td></tr><tr><td><p>Mato Grosso</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Maturéia</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Mogeiro</p></td><td></td><td></td><td><p>8 a 11</p></td></tr><tr><td><p>Monte Horebe</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Mulungu</p></td><td></td><td><p>7 a 10</p></td><td><p>2 a 13</p></td></tr><tr><td><p>Natuba</p></td><td></td><td></td><td><p>8 a 12</p></td></tr><tr><td><p>Nazarezinho</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Nova Olinda</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Olho d'Água</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Patos</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Paulista</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Pedra Branca</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Pedras de Fogo</p></td><td></td><td><p>6 a 14</p></td><td><p>4 a 15</p></td></tr><tr><td><p>Pedro Régis</p></td><td></td><td><p>8 a 9</p></td><td><p>6 a 11</p></td></tr><tr><td><p>Piancó</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Pilar</p></td><td></td><td></td><td><p>8 a 13</p></td></tr><tr><td><p>Pilões</p></td><td><p>8 a 10</p></td><td><p>2 a 13</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Pilõezinhos</p></td><td><p>7 a 9</p></td><td><p>2 a 13</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Pirpirituba</p></td><td><p>7 a 9</p></td><td><p>2 a 13</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Pitimbu</p></td><td><p>4 a 12</p></td><td><p>2 a 14</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Poço Dantas</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Poço de José de Moura</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Pombal</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Princesa Isabel</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Quixabá</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Remígio</p></td><td></td><td></td><td><p>7 a 12</p></td></tr><tr><td><p>Riachão do Bacamarte</p></td><td></td><td></td><td><p>8 a 10</p></td></tr><tr><td><p>Riachão do Poço</p></td><td></td><td><p>8 a 9</p></td><td><p>6 a 13</p></td></tr><tr><td><p>Riacho dos Cavalos</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Rio Tinto</p></td><td><p>8 a 10</p></td><td><p>5 a 13</p></td><td><p>4 a 14</p></td></tr><tr><td><p>Salgado de São Félix</p></td><td></td><td></td><td><p>8 a 12</p></td></tr><tr><td><p>Santa Cruz</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Santa Helena</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Santa Inês</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Santa Luzia</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Santa Rita</p></td><td><p>9 a 11</p></td><td><p>2 a 13</p></td><td><p>2 a 15</p></td></tr><tr><td><p>Santa Teresinha</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Santana de Mangueira</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Santana dos Garrotes</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Santarém</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>São Bentinho</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>São Bento</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>São Domingos de Pombal</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>São Francisco</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>São João do Rio do Peixe</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>São José da Lagoa Tapada</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>São José de Caiana</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>São José de Espinharas</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>São José de Piranhas</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>São José de Princesa</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>São José do Bonfim</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>São José do Brejo do Cruz</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>São José do Sabugi</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>São José dos Ramos</p></td><td></td><td></td><td><p>8 a 12</p></td></tr><tr><td><p>São Mamede</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>São Miguel de Taipu</p></td><td></td><td></td><td><p>5 a 14</p></td></tr><tr><td><p>Sapé</p></td><td><p>9 a 10</p></td><td><p>5 a 13</p></td><td><p>5 a 15</p></td></tr><tr><td><p>Serra da Raiz</p></td><td></td><td><p>2 a 10</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Serra Grande</p></td><td></td><td><p>1 a 3</p></td><td><p>1 a 4</p></td></tr><tr><td><p>Serra Redonda</p></td><td></td><td><p>8 a 10</p></td><td><p>5 a 12</p></td></tr><tr><td><p>Serraria</p></td><td></td><td><p>2 a 13</p></td><td><p>1 a 14</p></td></tr><tr><td><p>Sertãozinho</p></td><td></td><td><p>6 a 10</p></td><td><p>2 a 13</p></td></tr><tr><td><p>Sobrado</p></td><td></td><td><p>8 a 9</p></td><td><p>5 a 14</p></td></tr><tr><td><p>Solânea</p></td><td></td><td></td><td><p>7 a 10</p></td></tr><tr><td><p>Sousa</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Tavares</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Teixeira</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Triunfo</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Uiraúna</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Várzea</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Vieirópolis</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Vista Serrana</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO II |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Água Branca |  |  | 1 a 2 |
+| Aguiar |  | 1 a 3 | 1 a 4 |
+| Alagoa Grande | 8 a 10 | 1 a 13 | 1 a 14 |
+| Alagoa Nova | 8 a 12 | 1 a 13 | 1 a 14 |
+| Alagoinha |  | 6 a 12 | 2 a 14 |
+| Alhandra | 4 a 12 | 2 a 14 | 1 a 15 |
+| Aparecida |  | 1 a 2 | 1 a 3 |
+| Araçagi |  | 8 a 9 | 6 a 13 |
+| Arara |  | 6 a 13 | 1 a 14 |
+| Areia | 7 a 12 | 1 a 13 | 1 a 15 |
+| Baía da Traição | 4 a 11 | 2 a 14 | 2 a 15 |
+| Bananeiras |  | 5 a 10 | 2 a 14 |
+| Bayeux | 9 a 11 | 2 a 14 | 2 a 15 |
+| Belém |  | 2 a 12 | 2 a 14 |
+| Belém do Brejo do Cruz |  | 1 a 2 | 1 a 3 |
+| Bernardino Batista |  |  | 1 a 3 |
+| Boa Ventura |  | 1 a 3 | 1 a 4 |
+| Bom Jesus |  | 1 a 2 | 1 a 3 |
+| Bom Sucesso |  |  | 1 a 2 |
+| Bonito de Santa Fé |  | 1 a 3 | 1 a 4 |
+| Borborema |  | 2 a 12 | 2 a 14 |
+| Brejo do Cruz |  | 1 a 2 | 1 a 3 |
+| Brejo dos Santos |  |  | 1 a 3 |
+| Caaporã | 4 a 12 | 2 a 14 | 1 a 15 |
+| Cabedelo | 9 a 11 | 6 a 14 | 2 a 15 |
+| Cachoeira dos Índios |  | 1 a 2 | 1 a 3 |
+| Cacimba de Areia |  |  | 1 a 2 |
+| Caiçara |  | 8 a 9 | 7 a 11 |
+| Cajazeiras |  | 1 a 2 | 1 a 2 |
+| Cajazeirinhas |  | 1 a 3 | 1 a 4 |
+| Caldas Brandão |  | 7 a 8 | 6 a 13 |
+| Campo de Santana |  |  | 8 a 10 |
+| Capim |  | 7 a 12 | 5 a 14 |
+| Carrapateira |  | 1 a 2 | 1 a 3 |
+| Catingueira |  | 1 a 2 | 1 a 3 |
+| Catolé do Rocha |  | 1 a 2 | 1 a 3 |
+| Conceição |  | 1 a 3 | 1 a 4 |
+| Condado |  | 1 a 2 | 1 a 3 |
+| Conde | 6 a 12 | 2 a 14 | 1 a 15 |
+| Coremas |  | 1 a 3 | 1 a 4 |
+| Cruz do Espírito Santo |  | 2 a 13 | 2 a 15 |
+| Cuité de Mamanguape |  | 8 a 10 | 5 a 14 |
+| Cuitegi |  | 5 a 12 | 2 a 14 |
+| Curral de Cima |  | 8 a 10 | 5 a 13 |
+| Curral Velho |  | 1 a 2 | 1 a 3 |
+| Diamante |  | 1 a 3 | 1 a 4 |
+| Duas Estradas |  | 7 a 10 | 4 a 13 |
+| Emas |  | 1 a 3 | 1 a 4 |
+| Guarabira |  | 5 a 12 | 2 a 14 |
+| Gurinhém |  | 8 a 9 | 6 a 13 |
+| Ibiara |  | 1 a 3 | 1 a 4 |
+| Igaracy |  | 1 a 2 | 1 a 3 |
+| Imaculada |  |  | 1 a 2 |
+| Ingá |  |  | 8 a 10 |
+| Itabaiana |  |  | 8 a 12 |
+| Itaporanga |  | 1 a 2 | 1 a 3 |
+| Itapororoca |  | 8 a 10 | 5 a 13 |
+| Jacaraú |  | 8 a 10 | 4 a 12 |
+| Jericó |  |  | 1 a 2 |
+| João Pessoa | 9 a 11 | 5 a 14 | 2 a 15 |
+| Juarez Távora |  | 8 a 10 | 5 a 12 |
+| Juripiranga |  | 12 a 14 | 8 a 15 |
+| Juru |  | 1 a 3 | 1 a 3 |
+| Lagoa |  |  | 1 a 2 |
+| Lagoa de Dentro |  | 8 a 9 | 6 a 11 |
+| Lastro |  |  | 1 a 3 |
+| Logradouro |  |  | 8 a 10 |
+| Lucena | 9 a 10 | 5 a 13 | 3 a 15 |
+| Mãe d'Água |  |  | 1 a 3 |
+| Malta |  | 1 a 2 | 1 a 3 |
+| Mamanguape | 8 a 9 | 6 a 12 | 3 a 14 |
+| Manaíra |  | 1 a 2 | 1 a 3 |
+| Marcação | 8 a 10 | 5 a 13 | 4 a 14 |
+| Mari |  | 7 a 10 | 5 a 13 |
+| Marizópolis |  | 1 a 2 | 1 a 2 |
+| Massaranduba |  |  | 7 a 10 |
+| Mataraca | 4 a 11 | 2 a 14 | 1 a 15 |
+| Matinhas |  | 7 a 10 | 1 a 12 |
+| Mato Grosso |  |  | 1 a 2 |
+| Maturéia |  |  | 1 a 2 |
+| Mogeiro |  |  | 8 a 11 |
+| Monte Horebe |  | 1 a 2 | 1 a 3 |
+| Mulungu |  | 7 a 10 | 2 a 13 |
+| Natuba |  |  | 8 a 12 |
+| Nazarezinho |  | 1 a 2 | 1 a 2 |
+| Nova Olinda |  | 1 a 3 | 1 a 3 |
+| Olho d'Água |  | 1 a 3 | 1 a 3 |
+| Patos |  | 1 a 2 | 1 a 3 |
+| Paulista |  |  | 1 a 2 |
+| Pedra Branca |  | 1 a 2 | 1 a 3 |
+| Pedras de Fogo |  | 6 a 14 | 4 a 15 |
+| Pedro Régis |  | 8 a 9 | 6 a 11 |
+| Piancó |  | 1 a 3 | 1 a 3 |
+| Pilar |  |  | 8 a 13 |
+| Pilões | 8 a 10 | 2 a 13 | 1 a 15 |
+| Pilõezinhos | 7 a 9 | 2 a 13 | 2 a 15 |
+| Pirpirituba | 7 a 9 | 2 a 13 | 2 a 15 |
+| Pitimbu | 4 a 12 | 2 a 14 | 1 a 15 |
+| Poço Dantas |  |  | 1 a 3 |
+| Poço de José de Moura |  | 1 a 2 | 1 a 3 |
+| Pombal |  | 1 a 2 | 1 a 3 |
+| Princesa Isabel |  | 1 a 2 | 1 a 3 |
+| Quixabá |  |  | 1 a 2 |
+| Remígio |  |  | 7 a 12 |
+| Riachão do Bacamarte |  |  | 8 a 10 |
+| Riachão do Poço |  | 8 a 9 | 6 a 13 |
+| Riacho dos Cavalos |  |  | 1 a 3 |
+| Rio Tinto | 8 a 10 | 5 a 13 | 4 a 14 |
+| Salgado de São Félix |  |  | 8 a 12 |
+| Santa Cruz |  |  | 1 a 2 |
+| Santa Helena |  | 1 a 2 | 1 a 3 |
+| Santa Inês |  | 1 a 2 | 1 a 3 |
+| Santa Luzia |  |  | 1 a 2 |
+| Santa Rita | 9 a 11 | 2 a 13 | 2 a 15 |
+| Santa Teresinha |  | 1 a 2 | 1 a 3 |
+| Santana de Mangueira |  | 1 a 2 | 1 a 3 |
+| Santana dos Garrotes |  | 1 a 2 | 1 a 3 |
+| Santarém |  |  | 1 a 3 |
+| São Bentinho |  | 1 a 2 | 1 a 3 |
+| São Bento |  |  | 1 a 3 |
+| São Domingos de Pombal |  | 1 a 2 | 1 a 3 |
+| São Francisco |  |  | 1 a 2 |
+| São João do Rio do Peixe |  | 1 a 2 | 1 a 2 |
+| São José da Lagoa Tapada |  | 1 a 2 | 1 a 3 |
+| São José de Caiana |  | 1 a 3 | 1 a 4 |
+| São José de Espinharas |  | 1 a 2 | 1 a 3 |
+| São José de Piranhas |  | 1 a 2 | 1 a 3 |
+| São José de Princesa |  | 1 a 2 | 1 a 3 |
+| São José do Bonfim |  | 1 a 2 | 1 a 3 |
+| São José do Brejo do Cruz |  |  | 1 a 3 |
+| São José do Sabugi |  |  | 1 a 2 |
+| São José dos Ramos |  |  | 8 a 12 |
+| São Mamede |  |  | 1 a 2 |
+| São Miguel de Taipu |  |  | 5 a 14 |
+| Sapé | 9 a 10 | 5 a 13 | 5 a 15 |
+| Serra da Raiz |  | 2 a 10 | 2 a 14 |
+| Serra Grande |  | 1 a 3 | 1 a 4 |
+| Serra Redonda |  | 8 a 10 | 5 a 12 |
+| Serraria |  | 2 a 13 | 1 a 14 |
+| Sertãozinho |  | 6 a 10 | 2 a 13 |
+| Sobrado |  | 8 a 9 | 5 a 14 |
+| Solânea |  |  | 7 a 10 |
+| Sousa |  | 1 a 2 | 1 a 2 |
+| Tavares |  | 1 a 2 | 1 a 3 |
+| Teixeira |  |  | 1 a 2 |
+| Triunfo |  | 1 a 2 | 1 a 3 |
+| Uiraúna |  |  | 1 a 3 |
+| Várzea |  |  | 1 a 2 |
+| Vieirópolis |  |  | 1 a 3 |
+| Vista Serrana |  | 1 a 2 | 1 a 3 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Aguiar</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Alagoa Grande</p></td><td><p>7 a 9</p></td><td><p>5 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Alagoa Nova</p></td><td><p>7 a 11</p></td><td><p>4 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Alagoinha</p></td><td></td><td><p>6 a 11</p></td><td><p>2 a 13</p></td></tr><tr><td><p>Alhandra</p></td><td><p>4 a 13</p></td><td><p>1 a 15</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Aparecida</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Araçagi</p></td><td></td><td><p>7 a 9</p></td><td><p>5 a 12</p></td></tr><tr><td><p>Arara</p></td><td></td><td><p>5 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Areia</p></td><td><p>7 a 11</p></td><td><p>3 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Baía da Traição</p></td><td><p>4 a 11</p></td><td><p>1 a 13</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Bananeiras</p></td><td></td><td><p>4 a 10</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Bayeux</p></td><td><p>7 a 11</p></td><td><p>5 a 14</p></td><td><p>1 a 15</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Aguiar |  | 1 a 2 | 1 a 3 |
+| Alagoa Grande | 7 a 9 | 5 a 12 | 1 a 13 |
+| Alagoa Nova | 7 a 11 | 4 a 12 | 1 a 13 |
+| Alagoinha |  | 6 a 11 | 2 a 13 |
+| Alhandra | 4 a 13 | 1 a 15 | 1 a 15 |
+| Aparecida |  | 1 a 2 | 1 a 2 |
+| Araçagi |  | 7 a 9 | 5 a 12 |
+| Arara |  | 5 a 12 | 1 a 13 |
+| Areia | 7 a 11 | 3 a 12 | 1 a 13 |
+| Baía da Traição | 4 a 11 | 1 a 13 | 1 a 15 |
+| Bananeiras |  | 4 a 10 | 1 a 13 |
+| Bayeux | 7 a 11 | 5 a 14 | 1 a 15 |
 
-<table><tr></tr><tr><td><p>Belém</p></td><td></td><td><p>3 a 11</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Belém do Brejo do Cruz</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Bernardino Batista</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Boa Ventura</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Bom Jesus</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Bom Sucesso</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Bonito de Santa Fé</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Borborema</p></td><td><p>6 a 7</p></td><td><p>4 a 11</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Brejo do Cruz</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Brejo dos Santos</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Caaporã</p></td><td><p>4 a 13</p></td><td><p>2 a 15</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Cabedelo</p></td><td><p>7 a 11</p></td><td><p>1 + 5 a 14</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Cachoeira dos Índios</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Caiçara</p></td><td></td><td></td><td><p>6 a 9</p></td></tr><tr><td><p>Cajazeiras</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Cajazeirinhas</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Caldas Brandão</p></td><td></td><td></td><td><p>5 a 11</p></td></tr><tr><td><p>Campo de Santana</p></td><td></td><td></td><td><p>8 a 9</p></td></tr><tr><td><p>Capim</p></td><td></td><td><p>6 a 11</p></td><td><p>4 a 13</p></td></tr><tr><td><p>Carrapateira</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Catingueira</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Catolé do Rocha</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Conceição</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Condado</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Conde</p></td><td><p>5 a 13</p></td><td><p>1 a 15</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Coremas</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Cruz do Espírito Santo</p></td><td></td><td><p>6 a 12</p></td><td><p>2 a 14</p></td></tr><tr><td><p>Cuité de Mamanguape</p></td><td></td><td><p>7 a 10</p></td><td><p>5 a 12</p></td></tr><tr><td><p>Cuitegi</p></td><td></td><td><p>5 a 11</p></td><td><p>2 a 13</p></td></tr><tr><td><p>Curral de Cima</p></td><td></td><td><p>7 a 9</p></td><td><p>5 a 11</p></td></tr><tr><td><p>Curral Velho</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Diamante</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Duas Estradas</p></td><td></td><td><p>6 a 9</p></td><td><p>4 a 12</p></td></tr><tr><td><p>Emas</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Guarabira</p></td><td></td><td><p>4 a 10</p></td><td><p>2 a 13</p></td></tr><tr><td><p>Gurinhém</p></td><td></td><td></td><td><p>5 a 11</p></td></tr><tr><td><p>Ibiara</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Igaracy</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Ingá</p></td><td></td><td></td><td><p>8 a 9</p></td></tr><tr><td><p>Itaporanga</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Itapororoca</p></td><td></td><td><p>7 a 9</p></td><td><p>5 a 12</p></td></tr><tr><td><p>Jacaraú</p></td><td></td><td><p>7 a 9</p></td><td><p>4 a 11</p></td></tr><tr><td><p>Jericó</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>João Pessoa</p></td><td><p>7 a 11</p></td><td><p>5 a 14</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Juarez Távora</p></td><td></td><td><p>7 a 8</p></td><td><p>5 a 11</p></td></tr><tr><td><p>Juripiranga</p></td><td></td><td><p>11 a 12</p></td><td><p>11 a 15</p></td></tr><tr><td><p>Juru</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Lagoa</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Lagoa de Dentro</p></td><td></td><td><p>7 a 8</p></td><td><p>6 a 10</p></td></tr><tr><td><p>Lastro</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Logradouro</p></td><td></td><td></td><td><p>8 a 9</p></td></tr><tr><td><p>Lucena</p></td><td><p>7 a 9</p></td><td><p>5 a 12</p></td><td><p>3 a 14</p></td></tr><tr><td><p>Mãe d'Água</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Malta</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Mamanguape</p></td><td></td><td><p>4 a 11</p></td><td><p>3 a 13</p></td></tr><tr><td><p>Manaíra</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Marcação</p></td><td><p>7 a 9</p></td><td><p>4 a 12</p></td><td><p>3 a 13</p></td></tr><tr><td><p>Mari</p></td><td></td><td><p>7 a 8</p></td><td><p>5 a 12</p></td></tr><tr><td><p>Marizópolis</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Massaranduba</p></td><td></td><td></td><td><p>7 a 8</p></td></tr><tr><td><p>Mataraca</p></td><td><p>4 a 11</p></td><td><p>1 a 13</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Matinhas</p></td><td></td><td><p>6 a 9</p></td><td><p>2 a 11</p></td></tr><tr><td><p>Mato Grosso</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Mogeiro</p></td><td></td><td></td><td><p>8 a 10</p></td></tr><tr><td><p>Monte Horebe</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Mulungu</p></td><td></td><td><p>6 a 9</p></td><td><p>2 + 5 a 12</p></td></tr><tr><td><p>Nazarezinho</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Nova Olinda</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Olho d'Água</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Patos</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Paulista</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Pedra Branca</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Pedras de Fogo</p></td><td></td><td><p>6 a 12</p></td><td><p>4 a 15</p></td></tr><tr><td><p>Pedro Régis</p></td><td></td><td><p>7 a 8</p></td><td><p>6 a 10</p></td></tr><tr><td><p>Piancó</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Pilões</p></td><td></td><td><p>3 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Pilõezinhos</p></td><td><p>6 a 7</p></td><td><p>3 a 11</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Pirpirituba</p></td><td><p>6 a 7</p></td><td><p>3 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Pitimbu</p></td><td><p>4 a 13</p></td><td><p>1 a 15</p></td><td><p>1 a 15</p></td></tr><tr><td><p>Poço Dantas</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Poço de José de Moura</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Pombal</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Princesa Isabel</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>Remígio</p></td><td></td><td></td><td><p>6 a 10</p></td></tr><tr><td><p>Riachão do Bacamarte</p></td><td></td><td></td><td><p>8 a 9</p></td></tr><tr><td><p>Riachão do Poço</p></td><td></td><td></td><td><p>5 a 12</p></td></tr><tr><td><p>Riacho dos Cavalos</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Rio Tinto</p></td><td><p>7 a 9</p></td><td><p>4 a 12</p></td><td><p>3 a 13</p></td></tr><tr><td><p>Santa Cruz</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Santa Helena</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Santa Inês</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Santa Rita</p></td><td><p>7 a 10</p></td><td><p>5 a 12</p></td><td><p>1 a 14</p></td></tr><tr><td><p>Santa Teresinha</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Santana de Mangueira</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Santana dos Garrotes</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Santarém</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>São Bentinho</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>São Bento</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>São Domingos de Pombal</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>São Francisco</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>São João do Rio do Peixe</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>São José da Lagoa Tapada</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>São José de Caiana</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>São José de Espinharas</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>São José de Piranhas</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>São José de Princesa</p></td><td></td><td></td><td><p>1 a 3</p></td></tr><tr><td><p>São José do Bonfim</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>São José do Brejo do Cruz</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>São Mamede</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>São Miguel de Taipu</p></td><td></td><td></td><td><p>5 a 6</p></td></tr><tr><td><p>Sapé</p></td><td></td><td><p>5 a 12</p></td><td><p>4 a 14</p></td></tr><tr><td><p>Serra da Raiz</p></td><td></td><td><p>4 a 10</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Serra Grande</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 3</p></td></tr><tr><td><p>Serra Redonda</p></td><td></td><td></td><td><p>5 a 11</p></td></tr><tr><td><p>Serraria</p></td><td></td><td><p>4 a 12</p></td><td><p>1 a 13</p></td></tr><tr><td><p>Sertãozinho</p></td><td></td><td><p>5 a 10</p></td><td><p>2 a 12</p></td></tr><tr><td><p>Sobrado</p></td><td></td><td></td><td><p>5 a 12</p></td></tr><tr><td><p>Solânea</p></td><td></td><td></td><td><p>6 a 9</p></td></tr><tr><td><p>Sousa</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Tavares</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Triunfo</p></td><td></td><td><p>1 a 2</p></td><td><p>1 a 2</p></td></tr><tr><td><p>Uiraúna</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Várzea</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Vieirópolis</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Vista Serrana</p></td><td></td><td></td><td><p>1 a 2</p></td></tr></table>
+| Belém |  | 3 a 11 | 1 a 13 |
+| --- | --- | --- | --- |
+| Belém do Brejo do Cruz |  |  | 1 a 2 |
+| Bernardino Batista |  |  | 1 a 2 |
+| Boa Ventura |  | 1 a 2 | 1 a 3 |
+| Bom Jesus |  | 1 a 2 | 1 a 2 |
+| Bom Sucesso |  |  | 1 a 2 |
+| Bonito de Santa Fé |  | 1 a 2 | 1 a 3 |
+| Borborema | 6 a 7 | 4 a 11 | 1 a 13 |
+| Brejo do Cruz |  |  | 1 a 2 |
+| Brejo dos Santos |  |  | 1 a 2 |
+| Caaporã | 4 a 13 | 2 a 15 | 1 a 15 |
+| Cabedelo | 7 a 11 | 1 + 5 a 14 | 1 a 15 |
+| Cachoeira dos Índios |  | 1 a 2 | 1 a 2 |
+| Caiçara |  |  | 6 a 9 |
+| Cajazeiras |  |  | 1 a 2 |
+| Cajazeirinhas |  | 1 a 2 | 1 a 3 |
+| Caldas Brandão |  |  | 5 a 11 |
+| Campo de Santana |  |  | 8 a 9 |
+| Capim |  | 6 a 11 | 4 a 13 |
+| Carrapateira |  |  | 1 a 2 |
+| Catingueira |  | 1 a 2 | 1 a 2 |
+| Catolé do Rocha |  |  | 1 a 2 |
+| Conceição |  | 1 a 2 | 1 a 3 |
+| Condado |  | 1 a 2 | 1 a 2 |
+| Conde | 5 a 13 | 1 a 15 | 1 a 15 |
+| Coremas |  | 1 a 2 | 1 a 3 |
+| Cruz do Espírito Santo |  | 6 a 12 | 2 a 14 |
+| Cuité de Mamanguape |  | 7 a 10 | 5 a 12 |
+| Cuitegi |  | 5 a 11 | 2 a 13 |
+| Curral de Cima |  | 7 a 9 | 5 a 11 |
+| Curral Velho |  | 1 a 2 | 1 a 3 |
+| Diamante |  | 1 a 2 | 1 a 3 |
+| Duas Estradas |  | 6 a 9 | 4 a 12 |
+| Emas |  | 1 a 2 | 1 a 3 |
+| Guarabira |  | 4 a 10 | 2 a 13 |
+| Gurinhém |  |  | 5 a 11 |
+| Ibiara |  | 1 a 2 | 1 a 3 |
+| Igaracy |  | 1 a 2 | 1 a 3 |
+| Ingá |  |  | 8 a 9 |
+| Itaporanga |  | 1 a 2 | 1 a 3 |
+| Itapororoca |  | 7 a 9 | 5 a 12 |
+| Jacaraú |  | 7 a 9 | 4 a 11 |
+| Jericó |  |  | 1 a 2 |
+| João Pessoa | 7 a 11 | 5 a 14 | 1 a 15 |
+| Juarez Távora |  | 7 a 8 | 5 a 11 |
+| Juripiranga |  | 11 a 12 | 11 a 15 |
+| Juru |  | 1 a 2 | 1 a 2 |
+| Lagoa |  |  | 1 a 2 |
+| Lagoa de Dentro |  | 7 a 8 | 6 a 10 |
+| Lastro |  |  | 1 a 2 |
+| Logradouro |  |  | 8 a 9 |
+| Lucena | 7 a 9 | 5 a 12 | 3 a 14 |
+| Mãe d'Água |  |  | 1 a 2 |
+| Malta |  |  | 1 a 2 |
+| Mamanguape |  | 4 a 11 | 3 a 13 |
+| Manaíra |  | 1 a 2 | 1 a 3 |
+| Marcação | 7 a 9 | 4 a 12 | 3 a 13 |
+| Mari |  | 7 a 8 | 5 a 12 |
+| Marizópolis |  |  | 1 a 2 |
+| Massaranduba |  |  | 7 a 8 |
+| Mataraca | 4 a 11 | 1 a 13 | 1 a 15 |
+| Matinhas |  | 6 a 9 | 2 a 11 |
+| Mato Grosso |  |  | 1 a 2 |
+| Mogeiro |  |  | 8 a 10 |
+| Monte Horebe |  | 1 a 2 | 1 a 3 |
+| Mulungu |  | 6 a 9 | 2 + 5 a 12 |
+| Nazarezinho |  |  | 1 a 2 |
+| Nova Olinda |  | 1 a 2 | 1 a 3 |
+| Olho d'Água |  | 1 a 2 | 1 a 3 |
+| Patos |  |  | 1 a 2 |
+| Paulista |  |  | 1 a 2 |
+| Pedra Branca |  | 1 a 2 | 1 a 3 |
+| Pedras de Fogo |  | 6 a 12 | 4 a 15 |
+| Pedro Régis |  | 7 a 8 | 6 a 10 |
+| Piancó |  | 1 a 2 | 1 a 3 |
+| Pilões |  | 3 a 12 | 1 a 13 |
+| Pilõezinhos | 6 a 7 | 3 a 11 | 1 a 13 |
+| Pirpirituba | 6 a 7 | 3 a 12 | 1 a 13 |
+| Pitimbu | 4 a 13 | 1 a 15 | 1 a 15 |
+| Poço Dantas |  |  | 1 a 2 |
+| Poço de José de Moura |  | 1 a 2 | 1 a 2 |
+| Pombal |  | 1 a 2 | 1 a 2 |
+| Princesa Isabel |  |  | 1 a 3 |
+| Remígio |  |  | 6 a 10 |
+| Riachão do Bacamarte |  |  | 8 a 9 |
+| Riachão do Poço |  |  | 5 a 12 |
+| Riacho dos Cavalos |  |  | 1 a 2 |
+| Rio Tinto | 7 a 9 | 4 a 12 | 3 a 13 |
+| Santa Cruz |  |  | 1 a 2 |
+| Santa Helena |  | 1 a 2 | 1 a 2 |
+| Santa Inês |  | 1 a 2 | 1 a 2 |
+| Santa Rita | 7 a 10 | 5 a 12 | 1 a 14 |
+| Santa Teresinha |  | 1 a 2 | 1 a 2 |
+| Santana de Mangueira |  | 1 a 2 | 1 a 3 |
+| Santana dos Garrotes |  | 1 a 2 | 1 a 3 |
+| Santarém |  |  | 1 a 2 |
+| São Bentinho |  | 1 a 2 | 1 a 2 |
+| São Bento |  |  | 1 a 2 |
+| São Domingos de Pombal |  | 1 a 2 | 1 a 2 |
+| São Francisco |  |  | 1 a 2 |
+| São João do Rio do Peixe |  |  | 1 a 2 |
+| São José da Lagoa Tapada |  | 1 a 2 | 1 a 2 |
+| São José de Caiana |  | 1 a 2 | 1 a 3 |
+| São José de Espinharas |  |  | 1 a 2 |
+| São José de Piranhas |  | 1 a 2 | 1 a 2 |
+| São José de Princesa |  |  | 1 a 3 |
+| São José do Bonfim |  |  | 1 a 2 |
+| São José do Brejo do Cruz |  |  | 1 a 2 |
+| São Mamede |  |  | 1 a 2 |
+| São Miguel de Taipu |  |  | 5 a 6 |
+| Sapé |  | 5 a 12 | 4 a 14 |
+| Serra da Raiz |  | 4 a 10 | 1 a 13 |
+| Serra Grande |  | 1 a 2 | 1 a 3 |
+| Serra Redonda |  |  | 5 a 11 |
+| Serraria |  | 4 a 12 | 1 a 13 |
+| Sertãozinho |  | 5 a 10 | 2 a 12 |
+| Sobrado |  |  | 5 a 12 |
+| Solânea |  |  | 6 a 9 |
+| Sousa |  |  | 1 a 2 |
+| Tavares |  |  | 1 a 2 |
+| Triunfo |  | 1 a 2 | 1 a 2 |
+| Uiraúna |  |  | 1 a 2 |
+| Várzea |  |  | 1 a 2 |
+| Vieirópolis |  |  | 1 a 2 |
+| Vista Serrana |  |  | 1 a 2 |

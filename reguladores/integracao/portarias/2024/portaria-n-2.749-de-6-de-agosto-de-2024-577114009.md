@@ -23,7 +23,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de Estiagem, COBRADE: 1.4.1.1.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Envira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Juruá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>Tabatinga</p></td>     </tr>    </tbody>   </table>
+| Nº | MUNICÍPIOS |
+| --- | --- |
+| 01 | Envira |
+| 02 | Juruá |
+| 03 | Tabatinga |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

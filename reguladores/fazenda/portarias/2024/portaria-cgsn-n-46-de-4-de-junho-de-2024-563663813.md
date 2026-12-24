@@ -37,4 +37,7 @@ ROBINSON SAKIYAMA BARREIRINHAS
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Arambaré</p></td>      <td rowspan="1" colspan="1"><p>São Lourenço do Sul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Doutor Ricardo</p></td>      <td rowspan="1" colspan="1"><p>São Valentim do Sul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande</p></td>      <td rowspan="1" colspan="1"><p>Triunfo</p></td>     </tr>    </tbody>   </table>
+| Arambaré | São Lourenço do Sul |
+| --- | --- |
+| Doutor Ricardo | São Valentim do Sul |
+| Rio Grande | Triunfo |

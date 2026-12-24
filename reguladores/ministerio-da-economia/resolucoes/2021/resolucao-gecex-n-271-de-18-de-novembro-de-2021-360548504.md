@@ -25,7 +25,10 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 2º** Ficam incluídos no Anexo III da Resolução da Câmara de Comércio Exterior nº 125, de 2016, os produtos conforme descrições e alíquotas a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8541.40.17</p></td>      <td rowspan="1" colspan="1"><p>Células solares orgânicas</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8541.40.32</p></td>      <td rowspan="1" colspan="1"><p>Células solares</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | ALÍQUOTA (%) |
+| --- | --- | --- |
+| 8541.40.17 | Células solares orgânicas | 0 |
+| 8541.40.32 | Células solares | 6 |
 
 **Art. 3º** No Anexo I da Resolução da Câmara de Comercio Exterior nº 125, de 2016, a alíquota correspondente ao código 8541.40.16 da Nomenclatura Comum do Mercosul deixa de ser assinalada com o sinal gráfico "§".
 

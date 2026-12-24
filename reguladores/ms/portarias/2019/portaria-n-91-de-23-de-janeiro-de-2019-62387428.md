@@ -31,7 +31,9 @@ Considerando a avaliação das áreas técnicas do Departamento de Atenção Esp
 
 Grupo 03 - Procedimentos clínicos
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOME</p></td><td><p>ALTERAÇÕES</p></td></tr><tr><td><p>0304010073</p></td><td><p>BRAQUITERAPIA DE ALTA TAXA DE DOSE (POR INSERÇÃO).</p></td><td><p>Altera Idade Mínima para: 12 ANOS;</p></td></tr></table>
+| CÓDIGO | NOME | ALTERAÇÕES |
+| --- | --- | --- |
+| 0304010073 | BRAQUITERAPIA DE ALTA TAXA DE DOSE (POR INSERÇÃO). | Altera Idade Mínima para: 12 ANOS; |
 
 **Art. 2º** Caberá à Coordenação-Geral de Sistemas de Informação do Departamento de Regulação, Avaliação e Controle de Sistemas (CGSI/DRAC) da Secretaria de Atenção à Saúde a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS (SIGTAP) com vistas a implantar as alterações definidas por esta Portaria.
 

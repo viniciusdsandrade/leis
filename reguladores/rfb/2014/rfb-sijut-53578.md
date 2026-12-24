@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53578/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53578/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53578"
-sha256_texto: "d7ad8bdfe008995804c5991987a47d1a4879222a70d094437e41763cb0a4c686"
+sha256_texto: "57c48a74e06498c1709fb525b9c6eeca1de80d54e21cf623a81caa1b2c3de214"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 43, de 24 de junho de 2014
@@ -45,4 +45,4 @@ uma parcela devedora há mais de dois meses, inexistindo parcelas a vencer
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>46.482.832/0001-92  			  			</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+46.482.832/0001-92

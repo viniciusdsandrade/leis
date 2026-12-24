@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50257/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50257/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50257"
-sha256_texto: "aad2f46d9e87b5f79fb065f8488c7d8e2e16309f14fd6adfd642024d22f3f29b"
+sha256_texto: "aea762f16833108786a55faf28307b7b8bc84162010823e8536f8ccbef36b2e6"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/SAO nº 13, de 24 de fevereiro de 2014
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTO ÂNGELO/RS, tendo em vista a co
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5o da Lei no 9.964, de 10 de abril de 2000 - “inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000”, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme os processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DT. EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>87.656.872/0001-90 </p>    </td>    <td>    <p>TRANSPORTADORA QUATRO RODAS    LTDA </p>    </td>    <td>    <p>14984.001434/2013-38 </p>    </td>    <td>    <p>01/03/2014 </p>    </td>   </tr>   <tr>    <td>    <p>86.725.546/0001-25 </p>    </td>    <td>    <p>TP EMPRESA JORNALISTICA LTDA    - ME </p>    </td>    <td>    <p>11070.720295/2014-31 </p>    </td>    <td>    <p>01/03/2014 </p>    </td>   </tr>   <tr>    <td>    <p>00.174.150/0001-11 </p>    </td>    <td>    <p>ODINEL TRANSPORTES RODOVIARIOS    LTDA - ME</p>    </td>    <td>    <p>11070.720260/2014-00 </p>    </td>    <td>    <p>01/03/2014 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 87.656.872/0001-90 | TRANSPORTADORA QUATRO RODAS LTDA | 14984.001434/2013-38 | 01/03/2014 |
+| 86.725.546/0001-25 | TP EMPRESA JORNALISTICA LTDA - ME | 11070.720295/2014-31 | 01/03/2014 |
+| 00.174.150/0001-11 | ODINEL TRANSPORTES RODOVIARIOS LTDA - ME | 11070.720260/2014-00 | 01/03/2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

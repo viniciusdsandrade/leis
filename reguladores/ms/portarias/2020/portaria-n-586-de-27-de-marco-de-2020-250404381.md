@@ -43,4 +43,13 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>260210</p></td><td><p>PE</p></td><td><p>BOM CONSELHO</p></td><td><p>7253613</p></td><td><p>MUNICIPAL</p></td><td><p>114436</p></td><td><p>USB</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>105.528,00</p></td></tr><tr><td><p>260830</p></td><td></td><td><p>JUPI</p></td><td><p>7261489</p></td><td></td><td><p>110638</p></td><td></td><td></td><td><p>105.528,00</p></td></tr><tr><td><p>260860</p></td><td></td><td><p>LAGOA DO OURO</p></td><td><p>7243944</p></td><td></td><td><p>114435</p></td><td></td><td></td><td><p>105.528,00</p></td></tr><tr><td><p>261020</p></td><td></td><td><p>PANELAS</p></td><td><p>7262434</p></td><td></td><td><p>110814</p></td><td></td><td></td><td><p>105.528,00</p></td></tr><tr><td><p>261030</p></td><td></td><td><p>PARANATAMA</p></td><td><p>7260474</p></td><td></td><td><p>110737</p></td><td></td><td></td><td><p>105.528,00</p></td></tr><tr><td><p>261230</p></td><td></td><td><p>SALOÁ</p></td><td><p>7262213</p></td><td></td><td><p>110636</p></td><td></td><td></td><td><p>105.528,00</p></td></tr><tr><td><p>261320</p></td><td></td><td><p>SÃO JOÃO</p></td><td><p>7257430</p></td><td></td><td><p>111015</p></td><td></td><td></td><td><p>105.528,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>738.696,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | PROPOSTA | DESCRIÇÃO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 260210 | PE | BOM CONSELHO | 7253613 | MUNICIPAL | 114436 | USB | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | 105.528,00 |
+| 260830 |  | JUPI | 7261489 |  | 110638 |  |  | 105.528,00 |
+| 260860 |  | LAGOA DO OURO | 7243944 |  | 114435 |  |  | 105.528,00 |
+| 261020 |  | PANELAS | 7262434 |  | 110814 |  |  | 105.528,00 |
+| 261030 |  | PARANATAMA | 7260474 |  | 110737 |  |  | 105.528,00 |
+| 261230 |  | SALOÁ | 7262213 |  | 110636 |  |  | 105.528,00 |
+| 261320 |  | SÃO JOÃO | 7257430 |  | 111015 |  |  | 105.528,00 |
+| TOTAL | 738.696,00 |  |  |  |  |  |  |  |

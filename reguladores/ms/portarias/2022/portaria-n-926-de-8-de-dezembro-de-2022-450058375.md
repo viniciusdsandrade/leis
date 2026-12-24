@@ -41,7 +41,15 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 02 00 SP 24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Sociedade Beneficente de Senhoras Hospital Sírio Libanês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 61.590.410/0001-24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2079127</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dona Adma Jafet, nº 91, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.308-050.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 02 00 SP 24
+
+I - denominação: Sociedade Beneficente de Senhoras Hospital Sírio Libanês
+
+II - CNPJ: 61.590.410/0001-24
+
+III - CNES: 2079127
+
+IV - endereço: Rua Dona Adma Jafet, nº 91, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.308-050.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,41 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 08 SP 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Eduardo Antunes da Fonseca, cirurgião do aparelho digestivo, CRM 62226 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Paulo Chapchap, cirurgião pediátrico, CRM 34774 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Joao Seda Neto, cirurgião pediátrico, CRM 82280 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Rodrigo Vincenzi, cirurgião geral, CRM 104586 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Caio Marcio Vieira de Oliveira, cirurgião geral, CRM 195179 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Marcel Albeiro Ruiz Benavides, cirurgião geral, CRM 103433 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Karina Moreira de Oliveira Roda, cirurgiã geral, CRM 133977 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Mario Kondo, gastroenterologista, CRM 47175 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Gilda Porta, pediatra, CRM 20466 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Vera Lucia Baggio Danesi, gastroenterologista pediátrica, CRM 66505 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Renata Pereira Sustovich Pugliese, gastroenterologista pediátrica, CRM 48218 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Cristian Barbieri Victoria Borges, gastroenterologista pediátrica, CRM 136388 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Adriana Porta Miche Hirschfeld, pediatra, CRM 115609 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Irene Kazue Miura, gastroenterologista pediátrica, CRM 41808 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Eliene Novais Oliveira, gastroenterologista pediátrica, CRM 161925 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Enis Donizetti Silva, anestesiologista, CRM 58650 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Fernando David Goehler, anestesiologista, CRM 66291 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 08 SP 27
+
+I - responsável técnico: Eduardo Antunes da Fonseca, cirurgião do aparelho digestivo, CRM 62226 - SP;
+
+II - membro: Paulo Chapchap, cirurgião pediátrico, CRM 34774 - SP;
+
+III - membro: Joao Seda Neto, cirurgião pediátrico, CRM 82280 - SP;
+
+IV - membro: Rodrigo Vincenzi, cirurgião geral, CRM 104586 - SP;
+
+V - membro: Caio Marcio Vieira de Oliveira, cirurgião geral, CRM 195179 - SP;
+
+VI - membro: Marcel Albeiro Ruiz Benavides, cirurgião geral, CRM 103433 - SP;
+
+VII - membro: Karina Moreira de Oliveira Roda, cirurgiã geral, CRM 133977 - SP;
+
+VIII - membro: Mario Kondo, gastroenterologista, CRM 47175 - SP;
+
+IX - membro: Gilda Porta, pediatra, CRM 20466 - SP;
+
+X - membro: Vera Lucia Baggio Danesi, gastroenterologista pediátrica, CRM 66505 - SP;
+
+XI - membro: Renata Pereira Sustovich Pugliese, gastroenterologista pediátrica, CRM 48218 - SP;
+
+XII - membro: Cristian Barbieri Victoria Borges, gastroenterologista pediátrica, CRM 136388 - SP;
+
+XIII - membro: Adriana Porta Miche Hirschfeld, pediatra, CRM 115609 - SP;
+
+XIV - membro: Irene Kazue Miura, gastroenterologista pediátrica, CRM 41808 - SP;
+
+XV - membro: Eliene Novais Oliveira, gastroenterologista pediátrica, CRM 161925 - SP;
+
+XVI - membro: Enis Donizetti Silva, anestesiologista, CRM 58650 - SP;
+
+XVII - membro: Fernando David Goehler, anestesiologista, CRM 66291 - SP.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

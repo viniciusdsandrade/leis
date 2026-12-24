@@ -209,7 +209,15 @@ Em decorrência do Ofício nº (Nº DO OFÍCIO/CAMINHO), de (DATA), emitido pelo
 
 Em decorrência do Ofício nº (Nº DO OFÍCIO/CAMINHO), de (DATA), emitido pelo (a) (NOME DA UNIDADE RESPONSÁVEL), a(o) (NOME DA PESSOA FÍSICA), portador do documento de Identidade nº (EMISSOR) e inscrito no CPF/MF sob o nº, residente e domiciliado na, nº, Complemento - Cidade/UF, vem, com fundamento na Portaria FCP nº xx/ano, de forma expressa, irrevogável e irretratável, reconhecer e confessar a dívida do parcelamento solicitado, constituída dos débitos discriminados no Ofício nº (Nº DO OFÍCIO/CAMINHO), de (DATA), emitido pelo (a) (NOME DA UNIDADE RESPONSÁVEL).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Especificação do débito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p><p>Processo n°01420.XXXXX/20XX-XX</p></td>      <td rowspan="1" colspan="1"><p>Detalhamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Convênios e instrumentos congêneres</p></td>      <td rowspan="1" colspan="1"><p>(Número do Instrumento/Ano)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor original do débito</p></td>      <td rowspan="1" colspan="1"><p>R$ XXXXX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor atualizado do débito</p></td>      <td rowspan="1" colspan="1"><p>R$ XXXXX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>(Especificar)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Especificação do débito</td></tr>
+<tr><td>Origem<br>Processo n°01420.XXXXX/20XX-XX</td><td>Detalhamento</td></tr>
+<tr><td>Convênios e instrumentos congêneres</td><td>(Número do Instrumento/Ano)</td></tr>
+<tr><td>Valor original do débito</td><td>R$ XXXXX</td></tr>
+<tr><td>Valor atualizado do débito</td><td>R$ XXXXX</td></tr>
+<tr><td>Outros</td><td>(Especificar)</td></tr>
+</table>
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -231,7 +239,15 @@ CLÁUSULA PRIMEIRA. DO OBJETO
 
 Constitui objeto do presente Termo o parcelamento do débito apurado no montante de R$ xxxxx, atualizado até (data da atualização), correspondente à dívida constituída do débito a seguir especificado, nos termos da Portaria n° xxx, de XX de XXX 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Especificação do débito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p><p>Processo n°01420.XXXXX/20XX-XX</p></td>      <td rowspan="1" colspan="1"><p>Detalhamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Convênios e instrumentos congêneres</p></td>      <td rowspan="1" colspan="1"><p>(Número do Instrumento/Ano)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor original do débito</p></td>      <td rowspan="1" colspan="1"><p>R$ XXXXX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor atualizado do débito</p></td>      <td rowspan="1" colspan="1"><p>R$ XXXXX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>(Especificar)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Especificação do débito</td></tr>
+<tr><td>Origem<br>Processo n°01420.XXXXX/20XX-XX</td><td>Detalhamento</td></tr>
+<tr><td>Convênios e instrumentos congêneres</td><td>(Número do Instrumento/Ano)</td></tr>
+<tr><td>Valor original do débito</td><td>R$ XXXXX</td></tr>
+<tr><td>Valor atualizado do débito</td><td>R$ XXXXX</td></tr>
+<tr><td>Outros</td><td>(Especificar)</td></tr>
+</table>
 
 CLÁUSULA SEGUNDA - DO PAGAMENTO
 
@@ -279,7 +295,8 @@ Concedente
 
 Testemunhas
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p><p>CPF:</p></td>     </tr>    </tbody>   </table>
+| Nome:<br>CPF: | Nome:<br>CPF: |
+| --- | --- |
 
 ## ANEXO IV — MODELO DE NOTIFICAÇÃO DO ESPÓLIO OU HERDEIROS
 

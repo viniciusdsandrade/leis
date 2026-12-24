@@ -29,17 +29,53 @@ PUBLIQUE-SE. REGISTRE-SE. CUMPRA-SE.
 
 Des. VICTOR LUIZ DOS SANTOS LAUS
 
-<table><tr><td><p>PODER JUDICIÁRIO</p></td></tr><tr><td><p>JUSTIÇA FEDERAL DE 1º E 2º GRAUS DA 4ª REGIÃO</p></td></tr><tr><td><p>RELATÓRIO DE GESTÃO FISCAL</p></td></tr><tr><td><p>DEMONSTRATIVO DA DESPESA COM PESSOAL</p></td></tr><tr><td><p>ORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL</p></td></tr><tr><td><p>MAIO DE 2019 A ABRIL DE 20 20</p></td></tr></table>
+PODER JUDICIÁRIO
 
-<table><tr><td><p>RGF - ANEXO 1 (LRF, art. 55, inciso I, alínea "a")</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$1,00</p></td></tr></table>
+JUSTIÇA FEDERAL DE 1º E 2º GRAUS DA 4ª REGIÃO
 
-<table><tr></tr><tr><td><p>DESPESA COM PESSOAL</p></td><td><p>DESPESAS EXECUTADAS</p><p>(Últimos 12 Meses)</p></td></tr></table>
+RELATÓRIO DE GESTÃO FISCAL
 
-<table><tr></tr><tr><td><p>LIQUIDADAS</p></td></tr></table>
+DEMONSTRATIVO DA DESPESA COM PESSOAL
 
-<table><tr></tr><tr><td><p></p></td><td><p>Mai/19</p></td><td><p>Jun/19</p></td><td><p>Jul/19</p></td><td><p>Ago/19</p></td><td><p>Set /1 9</p></td><td><p>Out /1 9</p></td><td><p>Nov /1 9</p></td><td><p>Dez /1 9</p></td><td><p>Jan/20</p></td><td><p>Fev/20</p></td><td><p>Mar/20</p></td><td><p>Abr/20</p></td><td><p>TOTAL ÚLTIMOS 12 MESES (A)</p></td><td><p>INSCRITAS RESTOS A PAGAR NÃO PROCESS (B)</p></td><td><p>TOTAL EXECUTADO</p><p>(C) = (A) + (B)</p></td></tr><tr><td><p>DESPESA BRUTA COM PESSOAL (I)</p></td><td><p>150.811.676,54</p></td><td><p>154.815.708,66</p></td><td><p>151.739.600,32</p></td><td><p>151.290.018,54</p></td><td><p>150.176.672,97</p></td><td><p>150.984.030,55</p></td><td><p>234.646.749,69</p></td><td><p>156.856.584,89</p></td><td><p>217.857.496,85</p></td><td><p>150.129.745,01</p></td><td><p>154.749.037,74</p></td><td><p>153.373.496,70</p></td><td><p>1.977.430.818,46</p></td><td><p>2.116.770,86</p></td><td><p>1.979.547.589,32</p></td></tr><tr><td><p>Pessoal Ativo</p></td><td><p>127.767.347,17</p></td><td><p>131.524.262,83</p></td><td><p>127.936.542,61</p></td><td><p>127.421.432,88</p></td><td><p>126.048.301,26</p></td><td><p>126.677.255,38</p></td><td><p>199.293.542,71</p></td><td><p>131.855.787,43</p></td><td><p>181.270.996,56</p></td><td><p>125.381.740,13</p></td><td><p>130.066.184,92</p></td><td><p>128.811.831,14</p></td><td><p>1.664.055.225,02</p></td><td><p>1.956.770,86</p></td><td><p>1.666.011.995,88</p></td></tr><tr><td><p>Vencim. Vantagens Outras Desp. Variáveis</p></td><td><p>109.519.230,76</p></td><td><p>113.056.038,06</p></td><td><p>109.746.993,81</p></td><td><p>109.282.227,83</p></td><td><p>108.029.552,21</p></td><td><p>108.535.036,95</p></td><td><p>163.094.545,18</p></td><td><p>114.025.247,20</p></td><td><p>162.744.306,22</p></td><td><p>107.534.516,76</p></td><td><p>107.076.217,91</p></td><td><p>105.839.098,04</p></td><td><p>1.418.483.010,93</p></td><td><p>1.956.770,86</p></td><td><p>1.420.439.781,79</p></td></tr><tr><td><p>Obrigações Patronais</p></td><td><p>18.248.116,41</p></td><td><p>18.468.224,77</p></td><td><p>18.189.548,80</p></td><td><p>18.139.205,05</p></td><td><p>18.018.749,05</p></td><td><p>18.142.218,43</p></td><td><p>36.198.997,53</p></td><td><p>17.830.540,23</p></td><td><p>18.526.690,34</p></td><td><p>17.847.223,37</p></td><td><p>22.989.967,01</p></td><td><p>22.972.733,10</p></td><td><p>245.572.214,09</p></td><td><p>-</p></td><td><p>245.572.214,09</p></td></tr><tr><td><p>Benefícios Previd.</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>-</p></td><td><p></p></td></tr><tr><td><p>Pessoal Inativo e Pensionistas</p></td><td><p>23.044.329,37</p></td><td><p>23.291.445.83</p></td><td><p>23.803.057,71</p></td><td><p>23.868.585,66</p></td><td><p>24.128.371,71</p></td><td><p>24.306.775,17</p></td><td><p>35.353.206,98</p></td><td><p>25.000.797,46</p></td><td><p>36.586.500,29</p></td><td><p>24.748.004,88</p></td><td><p>24.682.852,82</p></td><td><p>24.561.665,56</p></td><td><p>313.375.593,44</p></td><td><p>160.000,00</p></td><td><p>313.535.593,44</p></td></tr><tr><td><p>Aposentad, Reserva Reformas</p></td><td><p>19.819.931,41</p></td><td><p>20.065.979,49</p></td><td><p>20.574.791,97</p></td><td><p>20.672.295,97</p></td><td><p>20.910.672,18</p></td><td><p>20.995.038,53</p></td><td><p>30.400.008,48</p></td><td><p>21.727.238,87</p></td><td><p>31.734.391,65</p></td><td><p>21.355.960,32</p></td><td><p>21.370.643,80</p></td><td><p>21.237.154,16</p></td><td><p>270.864.106,83</p></td><td><p>80.000,00</p></td><td><p>270.944.106,83</p></td></tr><tr><td><p>Pensões</p></td><td><p>3.224.397,96</p></td><td><p>3.225.466,34</p></td><td><p>3.228.265,74</p></td><td><p>3.196.289,69</p></td><td><p>3.217.699,53</p></td><td><p>3.311.736,64</p></td><td><p>4.953.198,50</p></td><td><p>3.273.558,59</p></td><td><p>4.852.108,64</p></td><td><p>3.392.044,56</p></td><td><p>3.312.209,02</p></td><td><p>3.324.511,40</p></td><td><p>42.511.486,61</p></td><td><p>80.000,00</p></td><td><p>42.591.486,61</p></td></tr><tr><td><p>Outros</p><p>Benefícios Previdenciários</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p></p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p></p></td><td><p></p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Out. Desp. Pessoal decorr. contratos de t erc ou de</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>contrat. de forma indireta § 1º art. 18 LRF</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>DESPESAS NÃO COMPUT (§ 1º art. 19 LRF) (II)</p></td><td><p>23.410.132,64</p></td><td><p>23.477.354,98</p></td><td><p>24.191.959,19</p></td><td><p>24.133.574,53</p></td><td><p>24.602.447,33</p></td><td><p>24.683.986,83</p></td><td><p>5.359.003,62</p></td><td><p>8.811.311,70</p></td><td><p>36.757.455,67</p></td><td><p>24.893.552,45</p></td><td><p>24.762.562,75</p></td><td><p>24.561.665,56</p></td><td><p>269.645.007,25</p></td><td><p>80.000,00</p></td><td><p>269.725.007,25</p></td></tr><tr><td><p>Indeniz. por Dem. Incen. à Demissão Volunt.</p></td><td><p>365.803,27</p></td><td><p>185.909,15</p></td><td><p>388.901,48</p></td><td><p>264.988,87</p></td><td><p>474.075,62</p></td><td><p>377.211,66</p></td><td><p>93.515,28</p></td><td><p>920.211,69</p></td><td><p>170.955,38</p></td><td><p>145.547,57</p></td><td><p>79.709,93</p></td><td><p>-</p></td><td><p>3.466.829,90</p></td><td><p>80.000,00</p></td><td><p>3.546.829,90</p></td></tr><tr><td><p>Dec de Decisão Jud Período Ant. ao da Apur.</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>-</p></td><td><p></p></td></tr><tr><td><p>Despesas de Exercícios Ant. Período Ant. ao da Apur</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Inativos e Pensionistas com Recursos Vinculados</p></td><td><p>23.044.329,37</p></td><td><p>23.291.445,83</p></td><td><p>23.803.057,71</p></td><td><p>23.868.585,66</p></td><td><p>24.128.371,71</p></td><td><p>24.306.775,17</p></td><td><p>5.265.488,34</p></td><td><p>7.891.100,01</p></td><td><p>36.586.500,29</p></td><td><p>24.748.004,88</p></td><td><p>24.682.852,82</p></td><td><p>24.561.665,56</p></td><td><p>266.178.177,35</p></td><td><p></p></td><td><p>266.178.177,35</p></td></tr><tr><td><p>DESPESA LÍQUIDA COM PESSOAL (III) = (I - II)</p></td><td><p>127.401.543,90</p></td><td><p>131.338.353,68</p></td><td><p>127.547.641,13</p></td><td><p>127.156.444,01</p></td><td><p>125.574.225,64</p></td><td><p>126.300.043,72</p></td><td><p>229.287.746,07</p></td><td><p>148.045.273,19</p></td><td><p>181.100.041,18</p></td><td><p>125.236.192,56</p></td><td><p>129.986.474,99</p></td><td><p>128.811.831,14</p></td><td><p>1.707.785.811,21</p></td><td><p>2.036.770,86</p></td><td><p>1.709.822.582,07</p></td></tr></table>
+ORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL
 
-<table><tr></tr><tr><td><p>APURAÇÃO DO CUMPRIMENTO DO LIMITE LEGAL</p></td><td><p>VALOR</p></td><td><p>% SOBRE A RCL</p></td></tr><tr><td><p>RECEITA CORRENTE LÍQUIDA (IV)</p></td><td><p>879.152.902.004,53</p></td><td><p></p></td></tr><tr><td><p>DESPESA LÍQUIDA COM PESSOAL (III C)</p></td><td><p>1.709.822.582,07</p></td><td><p>0,194485%</p></td></tr><tr><td><p>LIMITE MÁXIMO (V) (incisos I, II e III, art. 20 da LRF)</p></td><td><p>2.688.739.694,79</p></td><td><p>0,305833%</p></td></tr><tr><td><p>LIMITE PRUDENCIAL (VI) = (0,95 x V) (parágrafo único do art. 22 da LRF)</p></td><td><p>2.554.302.710,05</p></td><td><p>0,290541%</p></td></tr><tr><td><p>LIMITE DE ALERTA (VII) = (0,90 x V) (inciso II do §1º do art. 59 da LRF)</p></td><td><p>2.419.865.725,31</p></td><td><p>0,275250%</p></td></tr></table>
+MAIO DE 2019 A ABRIL DE 20 20
+
+| RGF - ANEXO 1 (LRF, art. 55, inciso I, alínea "a") | R$1,00 |
+| --- | --- |
+
+| DESPESA COM PESSOAL | DESPESAS EXECUTADAS<br>(Últimos 12 Meses) |
+| --- | --- |
+
+LIQUIDADAS
+
+|  | Mai/19 | Jun/19 | Jul/19 | Ago/19 | Set /1 9 | Out /1 9 | Nov /1 9 | Dez /1 9 | Jan/20 | Fev/20 | Mar/20 | Abr/20 | TOTAL ÚLTIMOS 12 MESES (A) | INSCRITAS RESTOS A PAGAR NÃO PROCESS (B) | TOTAL EXECUTADO<br>(C) = (A) + (B) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DESPESA BRUTA COM PESSOAL (I) | 150.811.676,54 | 154.815.708,66 | 151.739.600,32 | 151.290.018,54 | 150.176.672,97 | 150.984.030,55 | 234.646.749,69 | 156.856.584,89 | 217.857.496,85 | 150.129.745,01 | 154.749.037,74 | 153.373.496,70 | 1.977.430.818,46 | 2.116.770,86 | 1.979.547.589,32 |
+| Pessoal Ativo | 127.767.347,17 | 131.524.262,83 | 127.936.542,61 | 127.421.432,88 | 126.048.301,26 | 126.677.255,38 | 199.293.542,71 | 131.855.787,43 | 181.270.996,56 | 125.381.740,13 | 130.066.184,92 | 128.811.831,14 | 1.664.055.225,02 | 1.956.770,86 | 1.666.011.995,88 |
+| Vencim. Vantagens Outras Desp. Variáveis | 109.519.230,76 | 113.056.038,06 | 109.746.993,81 | 109.282.227,83 | 108.029.552,21 | 108.535.036,95 | 163.094.545,18 | 114.025.247,20 | 162.744.306,22 | 107.534.516,76 | 107.076.217,91 | 105.839.098,04 | 1.418.483.010,93 | 1.956.770,86 | 1.420.439.781,79 |
+| Obrigações Patronais | 18.248.116,41 | 18.468.224,77 | 18.189.548,80 | 18.139.205,05 | 18.018.749,05 | 18.142.218,43 | 36.198.997,53 | 17.830.540,23 | 18.526.690,34 | 17.847.223,37 | 22.989.967,01 | 22.972.733,10 | 245.572.214,09 | - | 245.572.214,09 |
+| Benefícios Previd. | - | - | - | - | - | - | - | - |  |  |  |  |  | - |  |
+| Pessoal Inativo e Pensionistas | 23.044.329,37 | 23.291.445.83 | 23.803.057,71 | 23.868.585,66 | 24.128.371,71 | 24.306.775,17 | 35.353.206,98 | 25.000.797,46 | 36.586.500,29 | 24.748.004,88 | 24.682.852,82 | 24.561.665,56 | 313.375.593,44 | 160.000,00 | 313.535.593,44 |
+| Aposentad, Reserva Reformas | 19.819.931,41 | 20.065.979,49 | 20.574.791,97 | 20.672.295,97 | 20.910.672,18 | 20.995.038,53 | 30.400.008,48 | 21.727.238,87 | 31.734.391,65 | 21.355.960,32 | 21.370.643,80 | 21.237.154,16 | 270.864.106,83 | 80.000,00 | 270.944.106,83 |
+| Pensões | 3.224.397,96 | 3.225.466,34 | 3.228.265,74 | 3.196.289,69 | 3.217.699,53 | 3.311.736,64 | 4.953.198,50 | 3.273.558,59 | 4.852.108,64 | 3.392.044,56 | 3.312.209,02 | 3.324.511,40 | 42.511.486,61 | 80.000,00 | 42.591.486,61 |
+| Outros<br>Benefícios Previdenciários | - | - | - | - | - | - | - |  | - | - | - |  |  | - | - |
+| Out. Desp. Pessoal decorr. contratos de t erc ou de |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| contrat. de forma indireta § 1º art. 18 LRF | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| DESPESAS NÃO COMPUT (§ 1º art. 19 LRF) (II) | 23.410.132,64 | 23.477.354,98 | 24.191.959,19 | 24.133.574,53 | 24.602.447,33 | 24.683.986,83 | 5.359.003,62 | 8.811.311,70 | 36.757.455,67 | 24.893.552,45 | 24.762.562,75 | 24.561.665,56 | 269.645.007,25 | 80.000,00 | 269.725.007,25 |
+| Indeniz. por Dem. Incen. à Demissão Volunt. | 365.803,27 | 185.909,15 | 388.901,48 | 264.988,87 | 474.075,62 | 377.211,66 | 93.515,28 | 920.211,69 | 170.955,38 | 145.547,57 | 79.709,93 | - | 3.466.829,90 | 80.000,00 | 3.546.829,90 |
+| Dec de Decisão Jud Período Ant. ao da Apur. | - | - | - | - | - | - | - | - |  |  |  |  |  | - |  |
+| Despesas de Exercícios Ant. Período Ant. ao da Apur | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Inativos e Pensionistas com Recursos Vinculados | 23.044.329,37 | 23.291.445,83 | 23.803.057,71 | 23.868.585,66 | 24.128.371,71 | 24.306.775,17 | 5.265.488,34 | 7.891.100,01 | 36.586.500,29 | 24.748.004,88 | 24.682.852,82 | 24.561.665,56 | 266.178.177,35 |  | 266.178.177,35 |
+| DESPESA LÍQUIDA COM PESSOAL (III) = (I - II) | 127.401.543,90 | 131.338.353,68 | 127.547.641,13 | 127.156.444,01 | 125.574.225,64 | 126.300.043,72 | 229.287.746,07 | 148.045.273,19 | 181.100.041,18 | 125.236.192,56 | 129.986.474,99 | 128.811.831,14 | 1.707.785.811,21 | 2.036.770,86 | 1.709.822.582,07 |
+
+| APURAÇÃO DO CUMPRIMENTO DO LIMITE LEGAL | VALOR | % SOBRE A RCL |
+| --- | --- | --- |
+| RECEITA CORRENTE LÍQUIDA (IV) | 879.152.902.004,53 |  |
+| DESPESA LÍQUIDA COM PESSOAL (III C) | 1.709.822.582,07 | 0,194485% |
+| LIMITE MÁXIMO (V) (incisos I, II e III, art. 20 da LRF) | 2.688.739.694,79 | 0,305833% |
+| LIMITE PRUDENCIAL (VI) = (0,95 x V) (parágrafo único do art. 22 da LRF) | 2.554.302.710,05 | 0,290541% |
+| LIMITE DE ALERTA (VII) = (0,90 x V) (inciso II do §1º do art. 59 da LRF) | 2.419.865.725,31 | 0,275250% |
 
 FONTE: TESOURO GERENCIAL, SAIN/DIRFIC, 15//05/2020 16:00h
 
@@ -61,19 +97,31 @@ ORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL
 
 MAIO DE 2019 A ABRIL DE 2020 (R$1,00)
 
-<table><tr></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>DESPESAS EXECUTADAS</p></td></tr><tr><td><p>DESPESA BRUTA COM PESSOAL (I)</p></td><td><p></p></td><td><p>1.979.547.589,32</p></td><td><p></p></td></tr><tr><td><p>DESPESAS NÃO COMPUTADAS (§ 1º do art. 19 da LRF) (II) 269.725.007,25</p></td><td><p></p></td></tr><tr><td><p>DESPESA LÍQUIDA COM PESSOAL (III) = (I - II)</p></td><td><p>1.709.822.582,07</p></td><td><p></p></td></tr></table>
+|  |  |  | DESPESAS EXECUTADAS |
+| --- | --- | --- | --- |
+| DESPESA BRUTA COM PESSOAL (I) |  | 1.979.547.589,32 |  |
+| DESPESAS NÃO COMPUTADAS (§ 1º do art. 19 da LRF) (II) 269.725.007,25 |  |  |  |
+| DESPESA LÍQUIDA COM PESSOAL (III) = (I - II) | 1.709.822.582,07 |  |  |
 
-<table><tr></tr><tr><td><p>APURAÇÃO DO CUMPRIMENTO DO LIMITE LEGAL</p></td></tr><tr><td><p></p></td></tr></table>
+APURAÇÃO DO CUMPRIMENTO DO LIMITE LEGAL
 
-<table><tr></tr><tr><td><p>RECEITA CORRENTE LÍQUIDA - RCL (IV)</p></td><td><p></p></td><td><p>879.152.902.004,53</p></td></tr></table>
+| RECEITA CORRENTE LÍQUIDA - RCL (IV) | 879.152.902.004,53 |
+| --- | --- |
 
-<table><tr></tr><tr><td><p>% da DESPESA TOTAL COM PESSOAL DTP sobre a RCL (V) = (III / IV)*100 0,194485 %</p></td><td><p></p></td></tr></table>
+% da DESPESA TOTAL COM PESSOAL DTP sobre a RCL (V) = (III / IV)\*100 0,194485 %
 
-<table><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>% DA RCL</p></td><td><p>VALOR</p></td></tr><tr><td><p>LIMITE MÁXIMO/1</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>LRF, art. 20, incisos I, II e III</p></td><td><p></p></td><td><p>0,224524%</p></td><td><p>1.973.909.261,70</p></td></tr><tr><td><p>Resol CNJ 5/2005</p></td><td><p>Ato decorrente \2:</p></td><td><p>Proc. Adm. SIGED n. 2001160727</p></td><td><p>0,224305%</p></td><td><p>1.971.983.916,84</p></td></tr><tr><td><p>Resol CNJ 26/2006</p></td><td><p>Ato decorrente \2:</p></td><td><p>Resolução CJF 2012/00184</p></td><td><p>0 , 306402%</p></td><td><p>2.693.742.074,80</p></td></tr><tr><td><p>Resol CNJ 177/2013</p></td><td><p>Ato decorrente \2:</p></td><td><p>Resolução CJF 2013/00250</p></td><td><p>0,305833%</p></td><td><p>2.688.739.694,79</p></td></tr></table>
+|  |  |  |  |  | % DA RCL | VALOR |
+| --- | --- | --- | --- | --- | --- | --- |
+| LIMITE MÁXIMO/1 |  |  |  |  |  |  |
+| LRF, art. 20, incisos I, II e III |  | 0,224524% | 1.973.909.261,70 |  |  |  |
+| Resol CNJ 5/2005 | Ato decorrente \2: | Proc. Adm. SIGED n. 2001160727 | 0,224305% | 1.971.983.916,84 |  |  |
+| Resol CNJ 26/2006 | Ato decorrente \2: | Resolução CJF 2012/00184 | 0 , 306402% | 2.693.742.074,80 |  |  |
+| Resol CNJ 177/2013 | Ato decorrente \2: | Resolução CJF 2013/00250 | 0,305833% | 2.688.739.694,79 |  |  |
 
 --
 
-<table><tr></tr><tr><td><p>Justiça do Trabalho / Ato Conjunto TST.CSJT/2015 \3</p></td><td><p></p></td><td><p>-</p></td></tr></table>
+| Justiça do Trabalho / Ato Conjunto TST.CSJT/2015 \3 | - |
+| --- | --- |
 
 Nota¹: A partir de 3º Quadrimestre de 2011 por força do Acórdão Nº 3244/2011 - TCU - Plenário, cada Tribunal Regional Federal passou a publicar o seu Relatório de Gestão Fiscal e os limites foram individualizados por Tribunal, sendo que, em período anterior, o Conselho da Justiça Federal - CJF publicava o Relatório de Gestão Fiscal da Justiça Federal, consolidando todos os Tribunais Regionais Federais e CJF com limite único para toda a Justiça Federal.
 

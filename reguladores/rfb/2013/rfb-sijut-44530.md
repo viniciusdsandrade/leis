@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44530/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44530/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44530"
-sha256_texto: "db5531c4c7db331a0de5b8fdc865dab1ab63782268cc6a18305e0c523b9db0e9"
+sha256_texto: "015cda2ca5ad0d1727dc0f919c68453a5624555d8658af73b19c5e39392657b0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 149, de 6 de agosto de 2013
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Prorrogo por 90 dias o prazo para registro de declaração de importação relativo aos produtos constantes do Ato Declaratório Executivo nº 58, de 13 de maio de 2013, publicado no Diário Oficial da União Nº 91, do dia 14 de maio de 2013, Seção 1, página 29, a saber:
 
-<table>   <tr>    <td>    <p>Unidade </p>    </td>    <td>    <p>Caixa </p>    </td>    <td>    <p>Marca comercial </p>    </td>    <td>    <p>Características do produto </p>    </td>   </tr>   <tr>    <td>    <p>742.920 </p>    </td>    <td>    <p>61.910 </p>    </td>    <td>    <p>Uísque Johnnie Walker Red Label </p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40 GL idade até    8 anos. </p>    </td>   </tr>   <tr>    <td>    <p>79.584 </p>    </td>    <td>    <p>6.632 </p>    </td>    <td>    <p>Uísque Johnnie Walker Black Label </p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40 GL idade    entre 8 e 12 anos. </p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 742.920 | 61.910 | Uísque Johnnie Walker Red Label | Em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 79.584 | 6.632 | Uísque Johnnie Walker Black Label | Em caixas de 12 garrafas de 1000 ml 40 GL idade entre 8 e 12 anos. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

@@ -49,4 +49,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR R$ ANUAL</p></td></tr><tr><td><p>MG</p></td><td><p>313130</p></td><td><p>IPATINGA</p></td><td><p>HOSPITAL MUNICIPAL DE IPATINGA</p></td><td><p>2193310</p></td><td><p>MUNICIPAL</p></td><td><p>23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL</p></td><td><p>264.210,60</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.03 - ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL ENTERAL</p></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR R$ ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 313130 | IPATINGA | HOSPITAL MUNICIPAL DE IPATINGA | 2193310 | MUNICIPAL | 23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL | 264.210,60 |
+|  |  |  |  |  |  | 23.03 - ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL ENTERAL |  |

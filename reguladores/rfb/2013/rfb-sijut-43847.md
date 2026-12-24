@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43847/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43847/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43847"
-sha256_texto: "089d4d750ef99ddb63e5023d8521cfa0b3e2921f58a9d97ebe41d128e62638ed"
+sha256_texto: "7ce379f6b844c5711fbab11d60e41efdaadb1b6e6c22aa88756ead15f4a6f866"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 129, de 12 de julho de 2013
@@ -37,4 +37,11 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO    (letra/ nº recibo)</p>    </td>   </tr>   <tr>    <td>    <p>05.933.102/0001-83</p>    </td>    <td>    <p>TOMIO (SANGRIA)</p>    </td>    <td>    <p>Acima de 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>    <td>    <p>05899079742089</p>    </td>   </tr>   <tr>    <td>    <p>05.933.102/0001-83</p>    </td>    <td>    <p>NONO TOMASI    (COOLER)</p>    </td>    <td>    <p>Acima de 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>G</p>    </td>    <td>    <p>05899246742091</p>    </td>   </tr>   <tr>    <td>    <p>05.933.102/0001-83</p>    </td>    <td>    <p>NONO TOMASI    (COOLER)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>G</p>    </td>    <td>    <p>05899353742092</p>    </td>   </tr>   <tr>    <td>    <p>05.933.102/0001-83</p>    </td>    <td>    <p>NONO TOMASI (VINHO    COMUM)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>E</p>    </td>    <td>    <p>05899460742093</p>    </td>   </tr>   <tr>    <td>    <p>05.933.102/0001-83</p>    </td>    <td>    <p>NONO TOMASI (VINHO    COMUM)</p>    </td>    <td>    <p>Acima de 2000ml</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>C</p>    </td>    <td>    <p>05899578742094</p>    </td>   </tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo)</td></tr>
+<tr><td>05.933.102/0001-83</td><td>TOMIO (SANGRIA)</td><td>Acima de 1000ml</td><td>2206.00.90</td><td>D</td><td>05899079742089</td></tr>
+<tr><td>05.933.102/0001-83</td><td>NONO TOMASI (COOLER)</td><td>Acima de 1000ml</td><td>2206.00.90</td><td>G</td><td>05899246742091</td></tr>
+<tr><td>05.933.102/0001-83</td><td>NONO TOMASI (COOLER)</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>G</td><td>05899353742092</td></tr>
+<tr><td>05.933.102/0001-83</td><td>NONO TOMASI (VINHO COMUM)</td><td>De 671ml até 1000ml</td><td>2204.21.00</td><td>E</td><td>05899460742093</td></tr>
+<tr><td>05.933.102/0001-83</td><td>NONO TOMASI (VINHO COMUM)</td><td>Acima de 2000ml</td><td>2204.29.00</td><td>C</td><td>05899578742094</td></tr>
+</table>

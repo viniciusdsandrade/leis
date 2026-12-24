@@ -21,7 +21,25 @@ O REITOR EM EXERCÍCIO DA UNIVERSIDADE FEDERAL DE LAVRAS, no uso de suas atribui
 
 **Art. 1º** Declarar a revogação expressa dos atos normativos inferiores a Decreto, emitidos no âmbito da Universidade Federal de Lavras, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Ato Normativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Recursos Hídricos</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 1/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Recursos Hídricos</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 2/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Recursos Hídricos</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 3/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Administração</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 69/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Ciências da Saúde</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 1/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Ciência e Tecnologia da Madeira</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 2/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Engenharia de Biomateriais</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 1/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Fitotecnia</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 11/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Engenharia de Alimentos</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 1/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Genética e Melhoramento de Plantas (Acadêmico)</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 5/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Genética e Melhoramento de Plantas (Acadêmico)</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 6/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Microbiologia Agrícola</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 2/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Microbiologia Agrícola</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 3/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Microbiologia Agrícola</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 2/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Tecnologias e Inovações Ambientais</p></td>      <td rowspan="1" colspan="1"><p>Resolução s/n de 2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Tecnologias e Inovações Ambientais</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 2/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Engenharia de Sistemas e Automação</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº de 1/2019</p></td>     </tr>    </tbody>   </table>
+| Órgão | Ato Normativo |
+| --- | --- |
+| Programa de Pós-Graduação em Recursos Hídricos | Resolução nº 1/2017 |
+| Programa de Pós-Graduação em Recursos Hídricos | Resolução nº 2/2017 |
+| Programa de Pós-Graduação em Recursos Hídricos | Resolução nº 3/2017 |
+| Programa de Pós-Graduação em Administração | Resolução nº 69/2017 |
+| Programa de Pós-Graduação em Ciências da Saúde | Resolução nº 1/2016 |
+| Programa de Pós-Graduação em Ciência e Tecnologia da Madeira | Resolução nº 2/2019 |
+| Programa de Pós-Graduação em Engenharia de Biomateriais | Resolução nº 1/2016 |
+| Programa de Pós-Graduação em Fitotecnia | Resolução nº 11/2017 |
+| Programa de Pós-Graduação em Engenharia de Alimentos | Resolução nº 1/2019 |
+| Programa de Pós-Graduação em Genética e Melhoramento de Plantas (Acadêmico) | Resolução nº 5/2019 |
+| Programa de Pós-Graduação em Genética e Melhoramento de Plantas (Acadêmico) | Resolução nº 6/2019 |
+| Programa de Pós-Graduação em Microbiologia Agrícola | Resolução nº 2/2016 |
+| Programa de Pós-Graduação em Microbiologia Agrícola | Resolução nº 3/2017 |
+| Programa de Pós-Graduação em Microbiologia Agrícola | Resolução nº 2/2018 |
+| Programa de Pós-Graduação em Tecnologias e Inovações Ambientais | Resolução s/n de 2016 |
+| Programa de Pós-Graduação em Tecnologias e Inovações Ambientais | Resolução nº 2/2019 |
+| Programa de Pós-Graduação em Engenharia de Sistemas e Automação | Resolução nº de 1/2019 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

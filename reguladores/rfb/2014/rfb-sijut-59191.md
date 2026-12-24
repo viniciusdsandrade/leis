@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59191/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59191/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59191"
-sha256_texto: "b268140e986ba4e8b1e0ae905fea8d78fee9ab0ba7bbcac540e31f9521f5b989"
+sha256_texto: "ec0b880f526b1fa1bed2bb3cac87e781bfcee82ac65f28bad52c51790a6aacbe"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 34, de 5 de dezembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM FRANCA/SP, no uso das at
 
 1\. Incluir no Registro de Ajudantes de Despachante Aduaneiro, com fundamento no artigo 810 do Regulamento Aduaneiro, Decreto nº 6.759, de 5 de fevereiro de 2009, com a redação dada pelo Decreto nº 7.213, de 15 de junho de 2010, a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DANIELLA  			CRISTINA RAMALHO</p>  		</td>  		<td>  			<p>229.746.438-09</p>  		</td>  		<td>  			<p>10831.724021/2014-07</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| DANIELLA CRISTINA RAMALHO | 229.746.438-09 | 10831.724021/2014-07 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

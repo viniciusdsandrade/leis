@@ -27,7 +27,10 @@ A DIRETORIA COLEGIADA DA AGÊNCIA NACIONAL DE ÁGUAS E SANEAMENTO BÁSICO - ANA,
 
 ...
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>NOME DA ÁREA DE SUPERVISÃO TÉCNICA</em></p></td>      <td rowspan="1" colspan="1"><p><em>NOME DA ÁREA DE SUPERVISÃO TÉCNICA</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>II - Dados Hidrológicos e Estudos</em></p></td>      <td rowspan="1" colspan="1"><p><em>Nazareno Marques de Araújo</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Superintendência de Tecnologia da Informação (STI)</p><p>b) Superintendência de Gestão da Rede Hidrometeorológica (SGH)</p><p>c) Superintendência de Estudos Hídricos e Socioeconômicos (SHE)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| *NOME DA ÁREA DE SUPERVISÃO TÉCNICA* | *NOME DA ÁREA DE SUPERVISÃO TÉCNICA* |
+| --- | --- |
+| *II - Dados Hidrológicos e Estudos* | *Nazareno Marques de Araújo* |
+| a) Superintendência de Tecnologia da Informação (STI)<br>b) Superintendência de Gestão da Rede Hidrometeorológica (SGH)<br>c) Superintendência de Estudos Hídricos e Socioeconômicos (SHE) |  |
 
 ..."
 

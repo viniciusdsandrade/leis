@@ -37,7 +37,9 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 10 RJ 11</p></td></tr><tr><td><p>VII - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral, CRM 52597798.</p></td></tr></table>
+Nº do SNT 1 01 10 RJ 11
+
+VII - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral, CRM 52597798.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -33,7 +33,9 @@ CONVÊNIO
 
 O item 5 do Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vigorar com a seguinte redação:
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      5     </p>    </td>    <td>               <p>      TRANSIT DO BRASIL LTDA     </p>    </td>    <td>               <p>      São Paulo - SP     </p>    </td>    <td>               <p>      PR, SC, SP e RS     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 5 | TRANSIT DO BRASIL LTDA | São Paulo - SP | PR, SC, SP e RS |
 
 **Cláusula segunda**
 

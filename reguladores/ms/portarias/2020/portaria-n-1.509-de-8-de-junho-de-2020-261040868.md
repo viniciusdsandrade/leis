@@ -41,4 +41,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td><td><p>TOTAL Nº DE LEITOS</p></td><td><p>VALOR A SER DEDUZIDO (R$ ANO)</p></td></tr><tr><td><p>RJ</p></td><td><p>330000</p></td><td><p>RIO DE JANEIRO</p></td><td><p>HOSPITAL ESTADUAL CARLOS CHAGAS</p></td><td><p>2273411</p></td><td><p>ESTADUAL</p></td><td><p>UTI II PEDIÁTRICA</p></td><td><p>26.03 - UTI II PEDIÁTRICA</p></td><td><p>8</p></td><td><p>0</p></td><td><p>R$ 1.118.289,92</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS DESABILITADOS | TOTAL Nº DE LEITOS | VALOR A SER DEDUZIDO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330000 | RIO DE JANEIRO | HOSPITAL ESTADUAL CARLOS CHAGAS | 2273411 | ESTADUAL | UTI II PEDIÁTRICA | 26.03 - UTI II PEDIÁTRICA | 8 | 0 | R$ 1.118.289,92 |

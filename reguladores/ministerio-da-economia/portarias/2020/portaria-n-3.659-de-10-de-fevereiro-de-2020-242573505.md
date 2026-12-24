@@ -117,16 +117,38 @@ BRUNO BIANCO LEAL
 
 ## ANEXO I — FATOR DE REAJUSTE DOS BENEFÍCIOS CONCEDIDOS DE ACORDO COM AS RESPECTIVAS DATAS DE INÍCIO, APLICÁVEL A PARTIR DE JANEIRO DE 2020
 
-<table><tr></tr><tr><td><p>DATA DE INÍCIO DO BENEFÍCIO</p></td><td><p>REAJUSTE (%)</p></td></tr><tr><td><p>Até janeiro de 2019</p></td><td><p>4,48</p></td></tr><tr><td><p>em fevereiro de 2019</p></td><td><p>4,11</p></td></tr><tr><td><p>em março de 2019</p></td><td><p>3,55</p></td></tr><tr><td><p>em abril de 2019</p></td><td><p>2,76</p></td></tr><tr><td><p>em maio de 2019</p></td><td><p>2,14</p></td></tr><tr><td><p>em junho de 2019</p></td><td><p>1,99</p></td></tr><tr><td><p>em julho de 2019</p></td><td><p>1,98</p></td></tr><tr><td><p>em agosto de 2019</p></td><td><p>1,88</p></td></tr><tr><td><p>em setembro de 2019</p></td><td><p>1,76</p></td></tr><tr><td><p>em outubro de 2019</p></td><td><p>1,81</p></td></tr><tr><td><p>em novembro de 2019</p></td><td><p>1,77</p></td></tr><tr><td><p>em dezembro de 2019</p></td><td><p>1,22</p></td></tr></table>
+| DATA DE INÍCIO DO BENEFÍCIO | REAJUSTE (%) |
+| --- | --- |
+| Até janeiro de 2019 | 4,48 |
+| em fevereiro de 2019 | 4,11 |
+| em março de 2019 | 3,55 |
+| em abril de 2019 | 2,76 |
+| em maio de 2019 | 2,14 |
+| em junho de 2019 | 1,99 |
+| em julho de 2019 | 1,98 |
+| em agosto de 2019 | 1,88 |
+| em setembro de 2019 | 1,76 |
+| em outubro de 2019 | 1,81 |
+| em novembro de 2019 | 1,77 |
+| em dezembro de 2019 | 1,22 |
 
 ## ANEXO II
 
 TABELA DE CONTRIBUIÇÃO DOS SEGURADOS EMPREGADO, EMPREGADO DOMÉSTICO E TRABALHADOR AVULSO, PARA PAGAMENTO DE REMUNERAÇÃO DE 1º DE JANEIRO DE 2020 A 29 DE FEVEREIRO DE 2020.
 
-<table><tr></tr><tr><td><p>SALÁRIO-DE-CONTRIBUIÇÃO (R$)</p></td><td><p>ALÍQUOTA NÃO CUMULATIVA PARA FINS DE RECOLHIMENTO AO INSS</p></td></tr><tr><td><p>até 1.830,29</p></td><td><p>8%</p></td></tr><tr><td><p>de 1.830,30 até 3.050,52</p></td><td><p>9%</p></td></tr><tr><td><p>de 3.050,53 até 6.101,06</p></td><td><p>11 %</p></td></tr></table>
+| SALÁRIO-DE-CONTRIBUIÇÃO (R$) | ALÍQUOTA NÃO CUMULATIVA PARA FINS DE RECOLHIMENTO AO INSS |
+| --- | --- |
+| até 1.830,29 | 8% |
+| de 1.830,30 até 3.050,52 | 9% |
+| de 3.050,53 até 6.101,06 | 11 % |
 
 ## ANEXO III
 
 TABELA DE CONTRIBUIÇÃO DOS SEGURADOS EMPREGADO, EMPREGADO DOMÉSTICO E TRABALHADOR AVULSO, PARA PAGAMENTO DE REMUNERAÇÃO A PARTIR DE 1º DE MARÇO DE 2020.
 
-<table><tr></tr><tr><td><p>SALÁRIO-DE-CONTRIBUIÇÃO (R$)</p></td><td><p>ALÍQUOTA PROGRESSIVA PARA FINS DE RECOLHIMENTO AO INSS</p></td></tr><tr><td><p>até 1.045,00</p></td><td><p>7,5%</p></td></tr><tr><td><p>de 1.045,01 até 2.089,60</p></td><td><p>9%</p></td></tr><tr><td><p>de 2.089,61 até 3.134,40</p></td><td><p>12 %</p></td></tr><tr><td><p>de 3.134,41 até 6.101,06</p></td><td><p>14%</p></td></tr></table>
+| SALÁRIO-DE-CONTRIBUIÇÃO (R$) | ALÍQUOTA PROGRESSIVA PARA FINS DE RECOLHIMENTO AO INSS |
+| --- | --- |
+| até 1.045,00 | 7,5% |
+| de 1.045,01 até 2.089,60 | 9% |
+| de 2.089,61 até 3.134,40 | 12 % |
+| de 3.134,41 até 6.101,06 | 14% |

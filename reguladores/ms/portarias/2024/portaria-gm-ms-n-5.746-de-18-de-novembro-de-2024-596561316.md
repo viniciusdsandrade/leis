@@ -43,4 +43,14 @@ NÍSIA TRINDADE DE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO SOLICITANTE</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130068</p></td>      <td rowspan="1" colspan="1"><p>BOA VISTA DO RAMOS</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>742.866,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130083</p></td>      <td rowspan="1" colspan="1"><p>CAAPIRANGA</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>605.909,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130180</p></td>      <td rowspan="1" colspan="1"><p>IPIXUNA</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>917.156,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130270</p></td>      <td rowspan="1" colspan="1"><p>MANICORÉ</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>1.601.548,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130406</p></td>      <td rowspan="1" colspan="1"><p>TABATINGA</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>250.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130426</p></td>      <td rowspan="1" colspan="1"><p>UARINI</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>644.261,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.761.741,98</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO SOLICITANTE</td><td>GESTÃO</td><td>VALOR R$</td></tr>
+<tr><td>AM</td><td>130068</td><td>BOA VISTA DO RAMOS</td><td>M</td><td>742.866,00</td></tr>
+<tr><td>AM</td><td>130083</td><td>CAAPIRANGA</td><td>M</td><td>605.909,74</td></tr>
+<tr><td>AM</td><td>130180</td><td>IPIXUNA</td><td>M</td><td>917.156,54</td></tr>
+<tr><td>AM</td><td>130270</td><td>MANICORÉ</td><td>M</td><td>1.601.548,23</td></tr>
+<tr><td>AM</td><td>130406</td><td>TABATINGA</td><td>M</td><td>250.000,00</td></tr>
+<tr><td>AM</td><td>130426</td><td>UARINI</td><td>M</td><td>644.261,47</td></tr>
+<tr><td colspan="4">TOTAL</td><td>4.761.741,98</td></tr>
+</table>

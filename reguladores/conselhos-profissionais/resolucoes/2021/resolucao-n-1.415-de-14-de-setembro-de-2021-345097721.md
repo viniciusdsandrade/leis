@@ -27,7 +27,10 @@ Considerando a deliberação tomada pelo Plenário do CFMV durante a sua CCCXLIX
 
 I - 1ª Reformulação do CRMV-SP
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>34.387.502,49</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>36.255.313,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>9.720.667,51</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>7.852.886,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>44.108.200,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>44.108.200,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 34.387.502,49 | Despesa Corrente | 36.255.313,52 |
+| --- | --- | --- | --- |
+| Receita de Capital | 9.720.667,51 | Despesa de Capital | 7.852.886,48 |
+| TOTAL | 44.108.200,00 | TOTAL | 44.108.200,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

@@ -37,7 +37,9 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 PIAUÍ
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética e Biologia Molecular da Universidade Federal do Piauí (LIB/UFPI)</p></td><td><p>CNPJ: 07.501.328/0001-30</p><p>CNES: 2406748</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética e Biologia Molecular da Universidade Federal do Piauí (LIB/UFPI) | CNPJ: 07.501.328/0001-30<br>CNES: 2406748 |
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -45,7 +47,9 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 PIAUÍ
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética e Biologia Molecular da Universidade Federal do Piauí (LIB/UFPI)</p></td><td><p>CNPJ: 07.501.328/0001-30</p><p>CNES: 2406748</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética e Biologia Molecular da Universidade Federal do Piauí (LIB/UFPI) | CNPJ: 07.501.328/0001-30<br>CNES: 2406748 |
 
 **Art. 3º** A renovação de autorização e o recadastramento concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

@@ -421,7 +421,9 @@ III - operações aéreas canceladas e slots cancelados.
 
 **Art. 40.** O índice de regularidade da série de slots (IRs) será calculado por meio da divisão do número de slots utilizados pelo número de slots alocados na base de referência (BDR) daquela série de slots:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>IRs =</p></td>      <td rowspan="1" colspan="1"><p>Número de<em>slots</em>utilizados</p></td>      <td rowspan="1" colspan="1"><p>(%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Número de<em>slots</em>alocados na BDR</p></td>     </tr>    </tbody>   </table>
+| IRs = | Número de*slots*utilizados | (%) |
+| --- | --- | --- |
+|  | Número de*slots*alocados na BDR |  |
 
 **§ 1º** O índice de regularidade será calculado para cada série de slots para fins de determinação do histórico de slots.
 
@@ -489,12 +491,23 @@ TABELA DE INFRAÇÕES
 
 (VALOR DAS MULTAS PESSOA FÍSICA, EXPRESSO EM REAL)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - INFRAÇÕES IMPUTÁVEIS AO OPERADOR AÉREO</p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Intermediário</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>      <td rowspan="1" colspan="1"><p>Incidência da sanção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Manter intencionalmente<em>slot</em>alocado na base de<em>slots</em>vigentes que não pretenda operar.</p></td>      <td rowspan="1" colspan="1"><p>7.000</p></td>      <td rowspan="1" colspan="1"><p>14.000</p></td>      <td rowspan="1" colspan="1"><p>21.000</p></td>      <td rowspan="1" colspan="1"><p>1 por<em>slot</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Realizar intencionalmente operação aérea em desacordo com as características do<em>slot</em>alocado na base de<em>slots</em>vigentes.</p></td>      <td rowspan="1" colspan="1"><p>21.000</p></td>      <td rowspan="1" colspan="1"><p>31.500</p></td>      <td rowspan="1" colspan="1"><p>42.000</p></td>      <td rowspan="1" colspan="1"><p>1 por operação aérea</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Realizar intencionalmente operação aérea sem prévia alocação do<em>slot</em>na base de<em>slots</em>vigentes.</p></td>      <td rowspan="1" colspan="1"><p>21.000</p></td>      <td rowspan="1" colspan="1"><p>42.000</p></td>      <td rowspan="1" colspan="1"><p>63.000</p></td>      <td rowspan="1" colspan="1"><p>1 por operação aérea</p></td>     </tr>    </tbody>   </table>
+| I - INFRAÇÕES IMPUTÁVEIS AO OPERADOR AÉREO | Mínimo | Intermediário | Máximo | Incidência da sanção |
+| --- | --- | --- | --- | --- |
+| a) Manter intencionalmente*slot*alocado na base de*slots*vigentes que não pretenda operar. | 7.000 | 14.000 | 21.000 | 1 por*slot* |
+| b) Realizar intencionalmente operação aérea em desacordo com as características do*slot*alocado na base de*slots*vigentes. | 21.000 | 31.500 | 42.000 | 1 por operação aérea |
+| c) Realizar intencionalmente operação aérea sem prévia alocação do*slot*na base de*slots*vigentes. | 21.000 | 42.000 | 63.000 | 1 por operação aérea |
 
 TABELAS DE INFRAÇÕES
 
 (VALOR DAS MULTAS PESSOA JURÍDICA, EXPRESSO EM REAL)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>II - INFRAÇÕES IMPUTÁVEIS A EMPRESA DE TRANSPORTE AÉREO OU OPERADOR AÉREO</p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Intermediário</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>      <td rowspan="1" colspan="1"><p>Incidência da sanção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Manter intencionalmente<em>slot</em>alocado na base de<em>slots</em>vigentes que não pretenda operar.</p></td>      <td rowspan="1" colspan="1"><p>12.000</p></td>      <td rowspan="1" colspan="1"><p>21.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>1 por<em>slot</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Realizar intencionalmente operação aérea em desacordo com as características do<em>slot</em>alocado na base de<em>slots</em>vigentes.</p></td>      <td rowspan="1" colspan="1"><p>24.000</p></td>      <td rowspan="1" colspan="1"><p>42.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>1 por operação aérea</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Realizar intencionalmente operação aérea sem prévia alocação do<em>slot</em>na base de<em>slots</em>vigentes.</p></td>      <td rowspan="1" colspan="1"><p>36.000</p></td>      <td rowspan="1" colspan="1"><p>63.000</p></td>      <td rowspan="1" colspan="1"><p>90.000</p></td>      <td rowspan="1" colspan="1"><p>1 por operação aérea</p></td>     </tr>    </tbody>   </table>
+| II - INFRAÇÕES IMPUTÁVEIS A EMPRESA DE TRANSPORTE AÉREO OU OPERADOR AÉREO | Mínimo | Intermediário | Máximo | Incidência da sanção |
+| --- | --- | --- | --- | --- |
+| a) Manter intencionalmente*slot*alocado na base de*slots*vigentes que não pretenda operar. | 12.000 | 21.000 | 30.000 | 1 por*slot* |
+| b) Realizar intencionalmente operação aérea em desacordo com as características do*slot*alocado na base de*slots*vigentes. | 24.000 | 42.000 | 60.000 | 1 por operação aérea |
+| c) Realizar intencionalmente operação aérea sem prévia alocação do*slot*na base de*slots*vigentes. | 36.000 | 63.000 | 90.000 | 1 por operação aérea |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>III - INFRAÇÕES IMPUTÁVEIS AO AEROPORTO</p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Intermediário</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>      <td rowspan="1" colspan="1"><p>Incidência da sanção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aeroporto Facilitado (nível 2) ou Aeroporto Coordenado (nível 3)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Descumprir as suas obrigações elencadas nesta Resolução.</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>52.500</p></td>      <td rowspan="1" colspan="1"><p>75.000</p></td>      <td rowspan="1" colspan="1"><p>1 por descumprimento de obrigação</p></td>     </tr>    </tbody>   </table>
+| III - INFRAÇÕES IMPUTÁVEIS AO AEROPORTO | Mínimo | Intermediário | Máximo | Incidência da sanção |
+| --- | --- | --- | --- | --- |
+| Aeroporto Facilitado (nível 2) ou Aeroporto Coordenado (nível 3) |  |  |  |  |
+| a) Descumprir as suas obrigações elencadas nesta Resolução. | 30.000 | 52.500 | 75.000 | 1 por descumprimento de obrigação |

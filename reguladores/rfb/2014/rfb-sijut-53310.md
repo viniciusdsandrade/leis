@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53310/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53310/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53310"
-sha256_texto: "61fbe065f0c9234f8cd54d642fca115af79cb7c9669bd2550d52a2215a4b391e"
+sha256_texto: "72a4c05b9d82737f3e7efd24c397aa33a77216b7ca87c0ff69b7b16162581ebf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 17, de 13 de junho de 2014
@@ -37,4 +37,5 @@ ROSIMEIRE APARECIDA DA SILVA CASTILHOS
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>17.138.868/0001-55</p>  		</td>  		<td>  			<p>26.384.024/0001-85</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+| 17.138.868/0001-55 | 26.384.024/0001-85 |
+| --- | --- |

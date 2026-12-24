@@ -29,4 +29,11 @@ ROGÉRIO MARINHO
 
 Modelos de Registradores Eletrônicos de Ponto
 
-<table><tr></tr><tr><td><p>Número de Registro MTE</p></td><td><p>Modelo</p></td></tr><tr><td><p>547</p></td><td><p>G3 - BC</p></td></tr><tr><td><p>548</p></td><td><p>G3 - BP</p></td></tr><tr><td><p>549</p></td><td><p>G3 - B</p></td></tr><tr><td><p>550</p></td><td><p>G3 - P</p></td></tr><tr><td><p>551</p></td><td><p>G3 - C</p></td></tr><tr><td><p>552</p></td><td><p>G3 - F</p></td></tr></table>
+| Número de Registro MTE | Modelo |
+| --- | --- |
+| 547 | G3 - BC |
+| 548 | G3 - BP |
+| 549 | G3 - B |
+| 550 | G3 - P |
+| 551 | G3 - C |
+| 552 | G3 - F |

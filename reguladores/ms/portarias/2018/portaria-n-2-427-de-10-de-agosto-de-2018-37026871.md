@@ -31,7 +31,10 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica alterada a habilitação da Santa Casa de Misericórdia, localizada em Ribeirão Preto (SP), para Unidade de Alta Complexidade em Oncologia - UNACON com Serviço de Radioterapia de Complexo Hospitalar, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p></p><p>Estabelecimento - Município/UF</p></td><td><p>CNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Santa Casa de Misericórdia de Ribeirão Preto</p></td><td><p>2084414</p></td><td><p>UNACON</p></td><td><p>49.150.352/0001-12</p><p></p></td></tr><tr><td><p>CTR</p></td><td><p>7361289</p></td><td><p>Serviço de Radioterapia de Complexo Hospitalar</p></td><td><p>14.836.568/0001-51</p></td></tr></table>
+| Estabelecimento - Município/UF | CNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Santa Casa de Misericórdia de Ribeirão Preto | 2084414 | UNACON | 49.150.352/0001-12 |
+| CTR | 7361289 | Serviço de Radioterapia de Complexo Hospitalar | 14.836.568/0001-51 |
 
 **Art. 2º** Fica excluído o código 17.09, da habilitação descrita no art. 1º.
 

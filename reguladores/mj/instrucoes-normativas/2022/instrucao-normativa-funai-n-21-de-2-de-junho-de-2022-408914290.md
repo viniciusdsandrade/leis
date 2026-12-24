@@ -223,4 +223,27 @@ RODRIGO DE SOUSA ALVES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>FORMULÁRIO DE CADASTRO DE PROCESSOS IN XX/XXX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional:</p></td>      <td rowspan="1" colspan="3"><p>Data de recebimento do processo na CR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>INFORMAÇÕES SOBRE O PROCESSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Número do processo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fase de tramitação:</p></td>      <td rowspan="1" colspan="3"><p>Qual o delito imputado:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Existe informação sobre prisão:</p></td>      <td rowspan="1" colspan="3"><p>Se sim, qual a instituição prisional:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Houve imposição de medida cautelar alternativa à prisão: ( ) sim ( ) não</p></td>      <td rowspan="1" colspan="3"><p>O delito ocorreu em Terra indígena: ( ) sim ( ) não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A vítima é indígena: ( ) sim ( ) não</p></td>      <td rowspan="1" colspan="3"><p>Há defensor constituído: ( ) sim ( ) não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>INFORMAÇÕES SOBRE A PESSOA INDÍGENA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo:</p></td>      <td rowspan="1" colspan="3"><p>Nome tradicional:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="3"><p>Data de nascimento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado civil:</p></td>      <td rowspan="1" colspan="3"><p>Município de nascimento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Estado:</p></td>      <td rowspan="1" colspan="1"><p>País:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="3"><p>Nome completo da mãe:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RG/CI:</p></td>      <td rowspan="1" colspan="1"><p>Órgão expedidor:</p></td>      <td rowspan="1" colspan="1"><p>UF:</p></td>      <td rowspan="1" colspan="1"><p>Data de expedição:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Povo indígena:</p></td>      <td rowspan="1" colspan="2"><p>Línguas faladas:</p></td>      <td rowspan="1" colspan="1"><p>Fala e compreende bem português:</p><p>( ) sim ( ) não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Local de residência:</p><p>( ) meio urbano</p><p>( ) acampamento ou comunidade fora de Terra Indígena</p><p>( ) terra indígena</p><p>( ) local desconhecido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da Terra Indígena/Comunidade Indígena (sem abreviação):</p></td>      <td rowspan="1" colspan="3"><p>Nome da Aldeia (sem abreviação):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CR/CTL de jurisdição:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Endereço da pessoa indígena: (se não houver, será registrada a inexistência):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Outras informações relevantes:</p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">FORMULÁRIO DE CADASTRO DE PROCESSOS IN XX/XXX</td></tr>
+<tr><td>Coordenação Regional:</td><td colspan="3">Data de recebimento do processo na CR:</td></tr>
+<tr><td colspan="4">INFORMAÇÕES SOBRE O PROCESSO</td></tr>
+<tr><td colspan="4">Número do processo:</td></tr>
+<tr><td>Fase de tramitação:</td><td colspan="3">Qual o delito imputado:</td></tr>
+<tr><td>Existe informação sobre prisão:</td><td colspan="3">Se sim, qual a instituição prisional:</td></tr>
+<tr><td>Houve imposição de medida cautelar alternativa à prisão: ( ) sim ( ) não</td><td colspan="3">O delito ocorreu em Terra indígena: ( ) sim ( ) não</td></tr>
+<tr><td>A vítima é indígena: ( ) sim ( ) não</td><td colspan="3">Há defensor constituído: ( ) sim ( ) não</td></tr>
+<tr><td colspan="4">INFORMAÇÕES SOBRE A PESSOA INDÍGENA</td></tr>
+<tr><td>Nome completo:</td><td colspan="3">Nome tradicional:</td></tr>
+<tr><td>Sexo:</td><td colspan="3">Data de nascimento:</td></tr>
+<tr><td>Estado civil:</td><td colspan="3">Município de nascimento:</td></tr>
+<tr><td></td><td colspan="2">Estado:</td><td>País:</td></tr>
+<tr><td>CPF:</td><td colspan="3">Nome completo da mãe:</td></tr>
+<tr><td>RG/CI:</td><td>Órgão expedidor:</td><td>UF:</td><td>Data de expedição:</td></tr>
+<tr><td>Povo indígena:</td><td colspan="2">Línguas faladas:</td><td>Fala e compreende bem português:<br>( ) sim ( ) não</td></tr>
+<tr><td colspan="4">Local de residência:<br>( ) meio urbano<br>( ) acampamento ou comunidade fora de Terra Indígena<br>( ) terra indígena<br>( ) local desconhecido</td></tr>
+<tr><td>Nome da Terra Indígena/Comunidade Indígena (sem abreviação):</td><td colspan="3">Nome da Aldeia (sem abreviação):</td></tr>
+<tr><td colspan="4">CR/CTL de jurisdição:</td></tr>
+<tr><td colspan="4">Endereço da pessoa indígena: (se não houver, será registrada a inexistência):</td></tr>
+<tr><td colspan="4">Outras informações relevantes:</td></tr>
+</table>

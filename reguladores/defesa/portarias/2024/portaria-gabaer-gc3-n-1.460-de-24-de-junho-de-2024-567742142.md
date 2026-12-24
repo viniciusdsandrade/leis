@@ -37,4 +37,7 @@ ALTERAÇÃO DO QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE C
 
 (Anexo II, alínea "a", do Decreto nº 11.237, de 18 de outubro de 2023, alterado pela Portaria GABAER nº 526/GC3, de 27 de junho de 2023, pela Portaria GABAER nº 617/GC3, de 9 de novembro de 2023, pela Portaria GABAER/GC3 n° 710, de 11 de março de 2024, pela Portaria GABAER/GC3 nº 1.430, de 15 de abril de 2024 e pela Portaria GABAER/GC3 nº 1.447, de 17 de maio de 2024).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/</p><p>FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p><p>CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COMANDO-GERAL DO PESSOAL</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLÉGIO BRIGADEIRO NEWTON BRAGA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.07</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | CARGO/<br>FUNÇÃO | DENOMINAÇÃO<br>CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- |
+| COMANDO-GERAL DO PESSOAL | 2 | Assistente | FCE 2.07 |
+| COLÉGIO BRIGADEIRO NEWTON BRAGA | 1 | Assistente | FCE 2.07 |

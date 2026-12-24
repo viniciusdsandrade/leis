@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66524/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66524/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66524"
-sha256_texto: "1a3c1e3613c43876758048c6dbab0ab74ae32a7c27cd7ece4fa03aed14982c78"
+sha256_texto: "37fca069efe74b1f2bb6edf483baad2f8637c9722b2ad7155281229a09d6a61a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 57, de 23 de julho de 2015
@@ -37,7 +37,12 @@ Anexo Único
 
 Relação dos Contibuintes excluídos do Parcelamento Especial(PAES)
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF/CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>INDUSTRIAS  			GRAFICAS PALOMO LTDA – ME</p>  		</td>  		<td>  			<p>33.810.987/0001-69</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SD  			SUPORTE DIAGNOSTICO EMOFTALMOLOGIA LTDA – EPP</p>  		</td>  		<td>  			<p>40.212.219/0001-79</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARCONTEL  			INDUSTRIA COMERCIO E REPRESENTACOES LIMIT</p>  		</td>  		<td>  			<p>42.480.285/0001-55</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CELESTE  			DA CUNHA</p>  		</td>  		<td>  			<p>865.913.207-68</p>  		</td>  	</tr>  </table>
+| NOME | CPF/CNPJ |
+| --- | --- |
+| INDUSTRIAS GRAFICAS PALOMO LTDA – ME | 33.810.987/0001-69 |
+| SD SUPORTE DIAGNOSTICO EMOFTALMOLOGIA LTDA – EPP | 40.212.219/0001-79 |
+| ARCONTEL INDUSTRIA COMERCIO E REPRESENTACOES LIMIT | 42.480.285/0001-55 |
+| CELESTE DA CUNHA | 865.913.207-68 |
 
 ALFREDO LUIZ VALLE DO NASCIMENTO
 

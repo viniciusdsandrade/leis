@@ -23,7 +23,37 @@ O CONSELHO FEDERAL DE ADMINISTRAÇÃO, no uso da competência que lhe é conferi
 
 Por unanimidade, conhecer dos processos de que tratam das propostas orçamentárias dos Conselhos Federal e Regionais de Administração para aprovar os respectivos orçamentos, a saber:
 
-<table><tr></tr><tr><td><p>CRA</p></td><td><p>NOME</p></td><td><p>VALOR</p></td></tr><tr><td><p>CFA</p></td><td><p>Conselho Federal de Administração</p></td><td><p>36.438.577,77</p></td></tr><tr><td><p>AC</p></td><td><p>Conselho Regional de Administração do Acre</p></td><td><p>686.670,00</p></td></tr><tr><td><p>AL</p></td><td><p>Conselho Regional de Administração de Alagoas</p></td><td><p>854.669,70</p></td></tr><tr><td><p>AP</p></td><td><p>Conselho Regional de Administração do Amapá</p></td><td><p>586.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>Conselho Regional de Administração de Amazonas</p></td><td><p>3.836.234,92</p></td></tr><tr><td><p>BA</p></td><td><p>Conselho Regional de Administração da Bahia</p></td><td><p>10.680.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>Conselho Regional de Administração do Ceará</p></td><td><p>3.700.000,00</p></td></tr><tr><td><p>DF</p></td><td><p>Conselho Regional de Administração do Distrito Federal</p></td><td><p>6.800.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>Conselho Regional de Administração do Espirito Santo</p></td><td><p>8.794.200,00</p></td></tr><tr><td><p>GO</p></td><td><p>Conselho Regional de Administração de Goiás</p></td><td><p>4.380.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>Conselho Regional de Administração do Maranhão</p></td><td><p>1.700.000,00</p></td></tr><tr><td><p>MT</p></td><td><p>Conselho Regional de Administração de Mato Grosso</p></td><td><p>2.488.320,00</p></td></tr><tr><td><p>MS</p></td><td><p>Conselho Regional de Administração de Mato Grosso Sul</p></td><td><p>2.113.600,00</p></td></tr><tr><td><p>MG</p></td><td><p>Conselho Regional de Administração de Minas Gerais</p></td><td><p>14.353.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>Conselho Regional de Administração do Pará</p></td><td><p>3.840.564,00</p></td></tr><tr><td><p>PB</p></td><td><p>Conselho Regional de Administração da Paraíba</p></td><td><p>1.306.330,00</p></td></tr><tr><td><p>PR</p></td><td><p>Conselho Regional de Administração do Paraná</p></td><td><p>7.800.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>Conselho Regional de Administração de Pernambuco</p></td><td><p>2.033.320,00</p></td></tr><tr><td><p>PI</p></td><td><p>Conselho Regional de Administração do Piauí</p></td><td><p>1.700.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>Conselho Regional de Administração do Rio de Janeiro</p></td><td><p>19.294.700,00</p></td></tr><tr><td><p>RN</p></td><td><p>Conselho Regional de Administração do Rio Grande do Norte</p></td><td><p>1.750.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>Conselho Regional de Administração do Rio Grande do Sul</p></td><td><p>12.411.683,00</p></td></tr><tr><td><p>RO</p></td><td><p>Conselho Regional de Administração de Rondônia</p></td><td><p>1.405.000,00</p></td></tr><tr><td><p>RR</p></td><td><p>Conselho Regional de Administração de Roraima</p></td><td><p>748.602,22</p></td></tr><tr><td><p>SC</p></td><td><p>Conselho Regional de Administração de Santa Catarina</p></td><td><p>8.384.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>Conselho Regional de Administração de São Paulo</p></td><td><p>24.200.00000</p></td></tr><tr><td><p>SE</p></td><td><p>Conselho Regional de Administração de Sergipe</p></td><td><p>1.200.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>Conselho Regional de Administração de Tocantins</p></td><td><p>2.059.260,42</p></td></tr><tr><td><p>TOTAL......................................................................................</p></td><td><p>185.545.232,03</p></td></tr></table>
+| CRA | NOME | VALOR |
+| --- | --- | --- |
+| CFA | Conselho Federal de Administração | 36.438.577,77 |
+| AC | Conselho Regional de Administração do Acre | 686.670,00 |
+| AL | Conselho Regional de Administração de Alagoas | 854.669,70 |
+| AP | Conselho Regional de Administração do Amapá | 586.000,00 |
+| AM | Conselho Regional de Administração de Amazonas | 3.836.234,92 |
+| BA | Conselho Regional de Administração da Bahia | 10.680.000,00 |
+| CE | Conselho Regional de Administração do Ceará | 3.700.000,00 |
+| DF | Conselho Regional de Administração do Distrito Federal | 6.800.000,00 |
+| ES | Conselho Regional de Administração do Espirito Santo | 8.794.200,00 |
+| GO | Conselho Regional de Administração de Goiás | 4.380.000,00 |
+| MA | Conselho Regional de Administração do Maranhão | 1.700.000,00 |
+| MT | Conselho Regional de Administração de Mato Grosso | 2.488.320,00 |
+| MS | Conselho Regional de Administração de Mato Grosso Sul | 2.113.600,00 |
+| MG | Conselho Regional de Administração de Minas Gerais | 14.353.000,00 |
+| PA | Conselho Regional de Administração do Pará | 3.840.564,00 |
+| PB | Conselho Regional de Administração da Paraíba | 1.306.330,00 |
+| PR | Conselho Regional de Administração do Paraná | 7.800.000,00 |
+| PE | Conselho Regional de Administração de Pernambuco | 2.033.320,00 |
+| PI | Conselho Regional de Administração do Piauí | 1.700.000,00 |
+| RJ | Conselho Regional de Administração do Rio de Janeiro | 19.294.700,00 |
+| RN | Conselho Regional de Administração do Rio Grande do Norte | 1.750.000,00 |
+| RS | Conselho Regional de Administração do Rio Grande do Sul | 12.411.683,00 |
+| RO | Conselho Regional de Administração de Rondônia | 1.405.000,00 |
+| RR | Conselho Regional de Administração de Roraima | 748.602,22 |
+| SC | Conselho Regional de Administração de Santa Catarina | 8.384.500,00 |
+| SP | Conselho Regional de Administração de São Paulo | 24.200.00000 |
+| SE | Conselho Regional de Administração de Sergipe | 1.200.000,00 |
+| TO | Conselho Regional de Administração de Tocantins | 2.059.260,42 |
+| TOTAL...................................................................................... | 185.545.232,03 |  |
 
 Os efeitos desta Deliberação tem vigência a partir de 1º de janeiro de 2019.
 

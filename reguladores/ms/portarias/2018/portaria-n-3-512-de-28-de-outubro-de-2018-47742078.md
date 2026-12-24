@@ -33,7 +33,16 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 **Art. 1º** Fica habilitado, como Referência Hospitalar na Atenção à Saúde em Gestação de Alto Risco (GAR), com Casa de Gestante, Bebê e Puérpera (CGBP) vinculada, Tipo 2, o estabelecimento de saúde a seguir descrito:
 
-<table><tr></tr><tr><td><p>Nº Proposta SAIPS</p></td><td><p>17403</p></td></tr><tr><td><p>Estado</p></td><td><p>SP</p></td></tr><tr><td><p>Município</p></td><td><p>Matão</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Hospital Carlos Fernando Malzoni Matão</p></td></tr><tr><td><p>CNES</p></td><td><p>2090961</p></td></tr><tr><td><p>Nível de Referência</p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Código da Habilitação</p></td><td><p>14.14</p></td></tr><tr><td><p>Nº de Leitos GAR</p></td><td><p>4</p></td></tr><tr><td><p>CGBP (1 com 20 camas)</p></td><td><p>Código da Habilitação 14.15</p></td></tr></table>
+| Nº Proposta SAIPS | 17403 |
+| --- | --- |
+| Estado | SP |
+| Município | Matão |
+| Estabelecimento de Saúde | Hospital Carlos Fernando Malzoni Matão |
+| CNES | 2090961 |
+| Nível de Referência | Tipo 2 |
+| Código da Habilitação | 14.14 |
+| Nº de Leitos GAR | 4 |
+| CGBP (1 com 20 camas) | Código da Habilitação 14.15 |
 
 **Parágrafo único.** A referida unidade poderá ser submetida a avaliação por técnicos da Secretaria de Atenção à Saúde - SAS/MS e, no caso de descumprimento dos requisitos, terão suspensos os efeitos de sua habilitação.
 

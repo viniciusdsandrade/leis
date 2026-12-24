@@ -29,4 +29,15 @@ LEONARDO MONTEIRO DE SOUZA TOSTES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CPF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nome</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.593.307-**</p></td>      <td rowspan="1" colspan="1"><p>Afranio Simoes Pessanha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.552.214-**</p></td>      <td rowspan="1" colspan="1"><p>Alexandre Cesar Vieira de Sales</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.967.648-**</p></td>      <td rowspan="1" colspan="1"><p>Carla Campos Petean Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.131.807-**</p></td>      <td rowspan="1" colspan="1"><p>Cristina Maria Ganns Chaves Dias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.242.997-**</p></td>      <td rowspan="1" colspan="1"><p>Fatima Aparecida Henrique Lotufo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.439.894-**</p></td>      <td rowspan="1" colspan="1"><p>Jilielisson Oliveira de Sousa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.618.047-**</p></td>      <td rowspan="1" colspan="1"><p>Luciane Santiago Tavares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.014.918-**</p></td>      <td rowspan="1" colspan="1"><p>Paola Zucchi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.182.238-**</p></td>      <td rowspan="1" colspan="1"><p>Paulo Cesar Massucatto Colbachini</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.017.719-**</p></td>      <td rowspan="1" colspan="1"><p>Pedro Henrique de Almeida</p></td>     </tr>    </tbody>   </table>
+| **CPF** | **Nome** |
+| --- | --- |
+| \*\*\*.593.307-\*\* | Afranio Simoes Pessanha |
+| \*\*\*.552.214-\*\* | Alexandre Cesar Vieira de Sales |
+| \*\*\*.967.648-\*\* | Carla Campos Petean Silva |
+| \*\*\*.131.807-\*\* | Cristina Maria Ganns Chaves Dias |
+| \*\*\*.242.997-\*\* | Fatima Aparecida Henrique Lotufo |
+| \*\*\*.439.894-\*\* | Jilielisson Oliveira de Sousa |
+| \*\*\*.618.047-\*\* | Luciane Santiago Tavares |
+| \*\*\*.014.918-\*\* | Paola Zucchi |
+| \*\*\*.182.238-\*\* | Paulo Cesar Massucatto Colbachini |
+| \*\*\*.017.719-\*\* | Pedro Henrique de Almeida |

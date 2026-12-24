@@ -21,6 +21,10 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Volta Redonda / RJ</p></td>      <td rowspan="1" colspan="1"><p>13 e 14 de setembro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Niterói / RJ</p></td>      <td rowspan="1" colspan="1"><p>16 e 17 de setembro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vitoria / ES</p></td>      <td rowspan="1" colspan="1"><p>27 e 28 de setembro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linhares / ES</p></td>      <td rowspan="1" colspan="1"><p>20 e 30 de setembro de 2021</p></td>     </tr>    </tbody>   </table>
+| Volta Redonda / RJ | 13 e 14 de setembro de 2021 |
+| --- | --- |
+| Niterói / RJ | 16 e 17 de setembro de 2021 |
+| Vitoria / ES | 27 e 28 de setembro de 2021 |
+| Linhares / ES | 20 e 30 de setembro de 2021 |
 
 Fabiano Caetano Prestes

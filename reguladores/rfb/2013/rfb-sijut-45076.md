@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45076/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45076/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45076"
-sha256_texto: "9c562e8a137c12ad268e1b6a63593948629c00e546d00fd69a3a0fdc04951183"
+sha256_texto: "0510aa7c46e14234188377efe0d7a5675c43bccc3347d5d320bb32aa6249763c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 5, de 19 de agosto de 2013
@@ -43,4 +43,5 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>82.172.537/0001-01</p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>   </tr>  </table>
+| 82.172.537/0001-01 | - | - |
+| --- | --- | --- |

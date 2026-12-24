@@ -45,4 +45,8 @@ CHRISTIANE MARANHÃO DE OLIVEIRA
 
 Prazos para a Subsecretaria de Planejamento e Orçamento - SPO receber as solicitações de ampliação de limite de pagamento:
 
-<table><tr></tr><tr><td><p>Rodadas de Solicitação de Ajustes e Análise</p></td><td><p>Período para Recebimento de Solicitações</p></td></tr><tr><td><p>1ª Rodada</p></td><td><p>De 01/ago a 21/ago</p></td></tr><tr><td><p>2ª Rodada</p></td><td><p>De 01/out a 22/out</p></td></tr><tr><td><p>3ª Rodada</p></td><td><p>Até 03/dez</p></td></tr></table>
+| Rodadas de Solicitação de Ajustes e Análise | Período para Recebimento de Solicitações |
+| --- | --- |
+| 1ª Rodada | De 01/ago a 21/ago |
+| 2ª Rodada | De 01/out a 22/out |
+| 3ª Rodada | Até 03/dez |

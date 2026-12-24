@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39677/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39677/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39677"
-sha256_texto: "14da7e31fb6e939815fe779a0b11acb8de80deecdc0edf155350c0fadfa72ada"
+sha256_texto: "8fae329e97ed88511b26386c1e99f878c60fe3aa60357bb0e4137337deeb0005"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/AJU nº 5, de 20 de fevereiro de 2013
@@ -43,8 +43,11 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>267.161.275-34 </p>    </td>   </tr>  </table>
+267.161.275-34
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.072.456/0001-20 </p>    </td>    <td>    <p>03.373.564/0001-68 </p>    </td>    <td>    <p>13.373.113/0001-84 </p>    </td>   </tr>   <tr>    <td>    <p>14.589.261/0001-01 </p>    </td>    <td>    <p>32.859.779/0001-91 </p>    </td>    <td>    <p>32.890.246/0001-72 </p>    </td>   </tr>   <tr>    <td>    <p>32.892.267/0001-27 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 01.072.456/0001-20 | 03.373.564/0001-68 | 13.373.113/0001-84 |
+| --- | --- | --- |
+| 14.589.261/0001-01 | 32.859.779/0001-91 | 32.890.246/0001-72 |
+| 32.892.267/0001-27 |  |  |

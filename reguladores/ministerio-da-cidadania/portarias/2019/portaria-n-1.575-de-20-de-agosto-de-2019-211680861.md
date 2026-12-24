@@ -25,4 +25,9 @@ OSMAR GASPARINI TERRA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td></tr><tr><td><p>06-9280</p></td><td><p>Orquestra Escola</p></td><td><p>Fundação Cultural de Florianópolis Franklin Cascaes</p></td><td><p>Dar continuidade à programação da Orquestra Escola, realizando audições didáticas e concertos,</p></td><td><p>R$ 150.000,00</p></td></tr><tr><td></td><td></td><td></td><td><p>além de oficinas de ensino instrumental e de prática de orquestra voltadas</p></td><td></td></tr><tr><td></td><td></td><td></td><td><p>preferencialmente para crianças e jovens estudantes da rede pública de ensino,</p></td><td></td></tr><tr><td></td><td></td><td></td><td><p>contratando professores e adquirindo instrumentos e material didático específicos.</p></td><td></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO |
+| --- | --- | --- | --- | --- |
+| 06-9280 | Orquestra Escola | Fundação Cultural de Florianópolis Franklin Cascaes | Dar continuidade à programação da Orquestra Escola, realizando audições didáticas e concertos, | R$ 150.000,00 |
+|  |  |  | além de oficinas de ensino instrumental e de prática de orquestra voltadas |  |
+|  |  |  | preferencialmente para crianças e jovens estudantes da rede pública de ensino, |  |
+|  |  |  | contratando professores e adquirindo instrumentos e material didático específicos. |  |

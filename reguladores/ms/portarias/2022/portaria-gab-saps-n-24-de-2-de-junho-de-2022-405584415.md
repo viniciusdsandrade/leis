@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PROCESSO RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CPF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.43717/2017-78</p></td>      <td rowspan="1" colspan="1"><p>XXX.367.912-XX</p></td>      <td rowspan="1" colspan="1"><p>VANESSA KELLIS GROSSKLANS</p></td>      <td rowspan="1" colspan="1"><p>2101607</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>BREJO DE AREIA/MA</p></td>     </tr>    </tbody>   </table>
+| **PROCESSO RMS** | **CPF** | **NOME** | **RMS** | **UF** | **MUNICÍPIO** |
+| --- | --- | --- | --- | --- | --- |
+| 25000.43717/2017-78 | XXX.367.912-XX | VANESSA KELLIS GROSSKLANS | 2101607 | MA | BREJO DE AREIA/MA |

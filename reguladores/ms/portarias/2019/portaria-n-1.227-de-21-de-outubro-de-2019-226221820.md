@@ -35,7 +35,13 @@ NÍVEL C: 24.28
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - denominação: Irmandade da Santa Casa de Londrina - ISCAL</p></td></tr><tr><td><p>II - CNPJ: 78.614.971/0001-19</p></td></tr><tr><td><p>III - CNES: 2580055</p></td></tr><tr><td><p>IV - endereço: Rua Espírito Santo , n° 523, Bairro: Centro, Londrina/PR, CEP: 86.010-510.</p></td></tr></table>
+I - denominação: Irmandade da Santa Casa de Londrina - ISCAL
+
+II - CNPJ: 78.614.971/0001-19
+
+III - CNES: 2580055
+
+IV - endereço: Rua Espírito Santo , n° 523, Bairro: Centro, Londrina/PR, CEP: 86.010-510.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

@@ -35,4 +35,20 @@ CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL
 
 (LDO/2020 - Lei nº. 13.898/2019, art. 59. LOA/2020 - Lei nº. 13.978/2020)
 
-<table><tr></tr><tr><td><p>MESES</p></td><td><p>Outros Custeios e Capital*</p></td><td><p>Pessoal e Encargos Sociais</p></td></tr><tr><td></td><td><p>Mensal</p></td><td><p>RPV / Precatório</p></td><td><p>Acumulado</p></td><td><p>Mensal</p></td><td><p>RPV / Precatório</p></td><td><p>Acumulado</p></td></tr><tr><td><p>JANEIRO (1)</p></td><td><p>28.050.000</p></td><td><p></p></td><td><p>28.050.000</p></td><td><p>79.150.000</p></td><td><p></p></td><td><p>79.150.000</p></td></tr><tr><td><p>FEVEREIRO</p></td><td><p>15.298.678</p></td><td><p>272.764</p></td><td><p>43.348.678</p></td><td><p>37.384.925</p></td><td><p>124.839</p></td><td><p>116.534.925</p></td></tr><tr><td><p>MARÇO</p></td><td><p>15.298.678</p></td><td><p></p></td><td><p>58.647.356</p></td><td><p>37.384.925</p></td><td><p></p></td><td><p>153.919.849</p></td></tr><tr><td><p>ABRIL</p></td><td><p>15.298.678</p></td><td><p></p></td><td><p>73.946.035</p></td><td><p>37.384.925</p></td><td><p></p></td><td><p>191.304.774</p></td></tr><tr><td><p>MAIO</p></td><td><p>15.298.678</p></td><td><p></p></td><td><p>89.244.713</p></td><td><p>37.384.925</p></td><td><p></p></td><td><p>228.689.698</p></td></tr><tr><td><p>JUNHO</p></td><td><p>15.298.678</p></td><td><p></p></td><td><p>104.543.391</p></td><td><p>37.384.925</p></td><td><p></p></td><td><p>266.074.623</p></td></tr><tr><td><p>JULHO</p></td><td><p>15.298.678</p></td><td><p></p></td><td><p>119.842.069</p></td><td><p>37.384.925</p></td><td><p></p></td><td><p>303.459.547</p></td></tr><tr><td><p>AGOSTO</p></td><td><p>15.298.678</p></td><td><p></p></td><td><p>135.140.747</p></td><td><p>37.384.925</p></td><td><p></p></td><td><p>340.844.472</p></td></tr><tr><td><p>SETEMBRO</p></td><td><p>15.298.678</p></td><td><p></p></td><td><p>150.439.425</p></td><td><p>37.384.925</p></td><td><p></p></td><td><p>378.229.396</p></td></tr><tr><td><p>OUTUBRO</p></td><td><p>15.298.678</p></td><td><p></p></td><td><p>165.738.104</p></td><td><p>37.384.925</p></td><td><p></p></td><td><p>415.614.321</p></td></tr><tr><td><p>NOVEMBRO</p></td><td><p>15.298.678</p></td><td><p></p></td><td><p>181.036.782</p></td><td><p>37.384.925</p></td><td><p></p></td><td><p>452.999.246</p></td></tr><tr><td><p>DEZEMBRO</p></td><td><p>15.298.678</p></td><td><p></p></td><td><p>196.335.460</p></td><td><p>37.384.925</p></td><td><p></p></td><td><p>490.384.170</p></td></tr><tr><td><p>* Não inclui a Receita Própria (fonte 150)</p></td></tr><tr><td><p>(1) Valores liberados pela STN</p></td></tr></table>
+| MESES | Outros Custeios e Capital\* | Pessoal e Encargos Sociais |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Mensal | RPV / Precatório | Acumulado | Mensal | RPV / Precatório | Acumulado |
+| JANEIRO (1) | 28.050.000 |  | 28.050.000 | 79.150.000 |  | 79.150.000 |
+| FEVEREIRO | 15.298.678 | 272.764 | 43.348.678 | 37.384.925 | 124.839 | 116.534.925 |
+| MARÇO | 15.298.678 |  | 58.647.356 | 37.384.925 |  | 153.919.849 |
+| ABRIL | 15.298.678 |  | 73.946.035 | 37.384.925 |  | 191.304.774 |
+| MAIO | 15.298.678 |  | 89.244.713 | 37.384.925 |  | 228.689.698 |
+| JUNHO | 15.298.678 |  | 104.543.391 | 37.384.925 |  | 266.074.623 |
+| JULHO | 15.298.678 |  | 119.842.069 | 37.384.925 |  | 303.459.547 |
+| AGOSTO | 15.298.678 |  | 135.140.747 | 37.384.925 |  | 340.844.472 |
+| SETEMBRO | 15.298.678 |  | 150.439.425 | 37.384.925 |  | 378.229.396 |
+| OUTUBRO | 15.298.678 |  | 165.738.104 | 37.384.925 |  | 415.614.321 |
+| NOVEMBRO | 15.298.678 |  | 181.036.782 | 37.384.925 |  | 452.999.246 |
+| DEZEMBRO | 15.298.678 |  | 196.335.460 | 37.384.925 |  | 490.384.170 |
+| \* Não inclui a Receita Própria (fonte 150) |  |  |  |  |  |  |
+| (1) Valores liberados pela STN |  |  |  |  |  |  |

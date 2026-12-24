@@ -39,9 +39,45 @@ CORAÇÃO: 24.11
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT: 2 03 19 MS 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - denominação: Associação Beneficente Santa Casa de Campo Grande</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 03.276.524/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 0009717</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - endereço: Rua Eduardo Santos Pereira, nº 88, Bairro: Centro, Campo Grande/MS, CEP: 79.002-250.</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT: 2 03 19 MS 02
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT: 1 03 19 MS 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - responsável técnico: Cláudio Albernaz César, cirurgião cardiovascular, CRM 2778;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: João Jazbik Neto, cirurgião cardiovascular, CRM 795;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Marcus Vinícius Reggiori Pereira Caldas, cirurgião cardiovascular, CRM 2787;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Eduardo Nunes Toniasso, cirurgião cardiovascular, CRM 6406;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Evandro Carlos Ribeiro Lopes, cirurgião cardiovascular, CRM 3947;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Marco Antônio Araújo de Mello, cirurgião cardiovascular, CRM 3753;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Eduardo Lopes Valentim, cirurgião cardiovascular, CRM 6970;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Carlos Idelmar de Campos Barbosa, cirurgião cardiovascular, CRM 2574;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Diogo Gomes Augusto, cirurgião torácico, CRM 6421;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Carolina Figueiroa de Brito, cardiologista, CRM 5544;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Mauro Rogério de Barros Wanderley Junior, cardiologista, CRM 9534;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Marina Franzim Munhoz, anestesiologista, CRM 6848;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Tiago Torminato Moreira, anestesiologista, CRM 7171;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Gustavo Barone Perez, anestesiologista, CRM 5536.</p></td>     </tr>    </tbody>   </table>
+II - denominação: Associação Beneficente Santa Casa de Campo Grande
+
+III - CNPJ: 03.276.524/0001-06
+
+IV - CNES: 0009717
+
+V - endereço: Rua Eduardo Santos Pereira, nº 88, Bairro: Centro, Campo Grande/MS, CEP: 79.002-250.
+
+I - Nº do SNT: 1 03 19 MS 03
+
+II - responsável técnico: Cláudio Albernaz César, cirurgião cardiovascular, CRM 2778;
+
+III - membro: João Jazbik Neto, cirurgião cardiovascular, CRM 795;
+
+IV - membro: Marcus Vinícius Reggiori Pereira Caldas, cirurgião cardiovascular, CRM 2787;
+
+V - membro: Eduardo Nunes Toniasso, cirurgião cardiovascular, CRM 6406;
+
+VI - membro: Evandro Carlos Ribeiro Lopes, cirurgião cardiovascular, CRM 3947;
+
+VII - membro: Marco Antônio Araújo de Mello, cirurgião cardiovascular, CRM 3753;
+
+VIII - membro: Eduardo Lopes Valentim, cirurgião cardiovascular, CRM 6970;
+
+IX - membro: Carlos Idelmar de Campos Barbosa, cirurgião cardiovascular, CRM 2574;
+
+X - membro: Diogo Gomes Augusto, cirurgião torácico, CRM 6421;
+
+XI - membro: Carolina Figueiroa de Brito, cardiologista, CRM 5544;
+
+XII - membro: Mauro Rogério de Barros Wanderley Junior, cardiologista, CRM 9534;
+
+XIII - membro: Marina Franzim Munhoz, anestesiologista, CRM 6848;
+
+XIV - membro: Tiago Torminato Moreira, anestesiologista, CRM 7171;
+
+XV - membro: Gustavo Barone Perez, anestesiologista, CRM 5536.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

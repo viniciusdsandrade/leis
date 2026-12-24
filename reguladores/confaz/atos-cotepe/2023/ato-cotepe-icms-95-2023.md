@@ -29,7 +29,11 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>ESPÍRITO SANTO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>ES</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO E SAÍDAS</p> </td> <td> <p>30.974.737/0001-76</p> </td> <td> <p>080.835.35-0</p> </td> <td> <p>ALCON – COMPANHIA DE ÀLCOOL DE CONCEIÇÃO DA BARRA</p> </td> <td> <p>1º/06/2023<br>  para EAC.</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>ESPÍRITO SANTO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>5</td><td>ES</td><td>EAC</td><td>IMPORTAÇÃO E SAÍDAS</td><td>30.974.737/0001-76</td><td>080.835.35-0</td><td>ALCON – COMPANHIA DE ÀLCOOL DE CONCEIÇÃO DA BARRA</td><td>1º/06/2023<br>para EAC.</td></tr>
+</table>
 
 ”.
 
@@ -37,7 +41,11 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>AMAZONAS</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>AM</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO</p> </td> <td> <p>03.987.364/0001-03</p> </td> <td> <p>04.145.537-1</p> </td> <td> <p>ATEM S DISTRIBUIDORA DE PETROLEO S.A.</p> </td> <td> <p>1º.06.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>AMAZONAS</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>2</td><td>AM</td><td>EAC</td><td>IMPORTAÇÃO</td><td>03.987.364/0001-03</td><td>04.145.537-1</td><td>ATEM S DISTRIBUIDORA DE PETROLEO S.A.</td><td>1º.06.2023</td></tr>
+</table>
 
 ”.
 

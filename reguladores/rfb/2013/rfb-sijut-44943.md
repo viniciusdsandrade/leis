@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44943/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44943/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44943"
-sha256_texto: "03876fd6c9111077d9a5e0508f6431406e2fd1ede4584a61f50a85dde03a7f13"
+sha256_texto: "757cea81c95244c9165199c2943718266e84b8e56d2571a4e89c37f1ec652af1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MNS nº 88, de 16 de agosto de 2013
@@ -43,4 +43,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ da pessoa jurídica excluída
 
-<table>   <tr>    <td>    <p>03.248.912/0001-75</p>    </td>   </tr>  </table>
+03.248.912/0001-75

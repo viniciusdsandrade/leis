@@ -53,4 +53,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>Nº DE LEITOS QUALIFICADOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>3304904</p></td><td><p>RJ</p></td><td><p>SÃO GONÇALO</p></td><td><p>HOSPITAL ESTADUAL ALBERTO TORRES GERAL SAO GONCALO</p></td><td><p>2298031</p></td><td><p>ESTADUAL</p></td><td><p>UTI II</p></td><td><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>30</p></td><td><p>3.690.412,80</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | Nº DE LEITOS QUALIFICADOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 3304904 | RJ | SÃO GONÇALO | HOSPITAL ESTADUAL ALBERTO TORRES GERAL SAO GONCALO | 2298031 | ESTADUAL | UTI II | 82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA | 30 | 3.690.412,80 |

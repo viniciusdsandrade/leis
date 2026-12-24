@@ -25,7 +25,27 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art. 1º** Ficam incluídas, no anexo único do Ato COTEPE/ICMS 27/18, de 27 de abril de 2018, no campo referente ao Estado do Rio de Janeiro, as seguintes empresas:
 
-<table><tbody><tr><td> <p>RIO DE JANEIRO</p> </td> </tr><tr><td> <p>GOL LINHAS AÉREAS S.A.</p> <p>CNPJ: 07.575.651/0002-30 I.E: 78.183.101</p> <p>AVENIDA VINTE DE JANEIRO, S/Nº - TERMINAL 02 – LOJA</p> <p>BAIRRO: ILHA DO GOVERNADOR</p> <p>CEP: 21941-570 Rio de Janeiro (RJ)</p> </td> </tr><tr><td> <p>RSA ENGENHARIA LTDA.</p> <p>CNPJ: 04.407.640/0001-71 I.E: 77.461.930</p> <p>AVENIDA MARECHAL CÂMARA, 160 – SALA 1123</p> <p>BAIRRO: CENTRO</p> <p>CEP: 20020-080 Rio de Janeiro (RJ)</p> </td> </tr></tbody></table>
+RIO DE JANEIRO
+
+GOL LINHAS AÉREAS S.A.
+
+CNPJ: 07.575.651/0002-30 I.E: 78.183.101
+
+AVENIDA VINTE DE JANEIRO, S/Nº - TERMINAL 02 – LOJA
+
+BAIRRO: ILHA DO GOVERNADOR
+
+CEP: 21941-570 Rio de Janeiro (RJ)
+
+RSA ENGENHARIA LTDA.
+
+CNPJ: 04.407.640/0001-71 I.E: 77.461.930
+
+AVENIDA MARECHAL CÂMARA, 160 – SALA 1123
+
+BAIRRO: CENTRO
+
+CEP: 20020-080 Rio de Janeiro (RJ)
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

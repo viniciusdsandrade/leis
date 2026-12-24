@@ -41,11 +41,27 @@ CÓRNEA/ESCLERA: 24.07
 
 MARANHÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 21 MA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Centro de Olhos Maranhense Eireli</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 06.176.599/0001-03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 6649270</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Rio Branco, nº 66, Bairro: Centro, São Luís/MA, CEP: 65.020-490.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 21 MA 02
+
+I - denominação: Centro de Olhos Maranhense Eireli
+
+II - CNPJ: 06.176.599/0001-03
+
+III - CNES: 6649270
+
+IV - endereço: Rua Rio Branco, nº 66, Bairro: Centro, São Luís/MA, CEP: 65.020-490.
 
 RIO GRANDE DO NORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 21 RN 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital de Olhos de Parnamirim LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 13.406.615/0001-64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 7459882</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Carlos Matheus, nº 59, Bairro: Monte Castelo, Parnamirim/RN, CEP: 59.146-210.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 21 RN 01
+
+I - denominação: Hospital de Olhos de Parnamirim LTDA
+
+II - CNPJ: 13.406.615/0001-64
+
+III - CNES: 7459882
+
+IV - endereço: Rua Carlos Matheus, nº 59, Bairro: Monte Castelo, Parnamirim/RN, CEP: 59.146-210.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +71,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 15 CE 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Cura Dars / Sociedade Beneficente São Camilo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.975.737/0035-09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2611686</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Costa Barros, nº 833, Bairro: Centro, Fortaleza/CE, CEP: 60.160-280.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 15 CE 03
+
+I - denominação: Hospital Cura Dars / Sociedade Beneficente São Camilo
+
+II - CNPJ: 60.975.737/0035-09
+
+III - CNES: 2611686
+
+IV - endereço: Rua Costa Barros, nº 833, Bairro: Centro, Fortaleza/CE, CEP: 60.160-280.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -63,31 +87,57 @@ CÓRNEA/ESCLERA: 24.07
 
 MARANHÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 MA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Luma Pinheiro e Pinho, oftalmologista, CRM 7323 - MA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Germano Leitao de Andrade, oftalmologista, CRM 4312 - MA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Isa Maria Bastos Mendes Silva Jordão, oftalmologista, CRM 9879 - MA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Natália Barbosa Lopes Bastos, oftalmologista, CRM 8302.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 21 MA 02
+
+I - responsável técnico: Luma Pinheiro e Pinho, oftalmologista, CRM 7323 - MA;
+
+II - membro: Germano Leitao de Andrade, oftalmologista, CRM 4312 - MA;
+
+III - membro: Isa Maria Bastos Mendes Silva Jordão, oftalmologista, CRM 9879 - MA;
+
+IV - membro: Natália Barbosa Lopes Bastos, oftalmologista, CRM 8302.
 
 RIO GRANDE DO NORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 RN 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Anderson de Lima Martins, oftalmologista, CRM 6994 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Flavia Pelinsari Lana, oftalmologista, CRM 6727 - RN;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Uchoandro Bezerra Costa Uchôa, oftalmologista, CRM 3870 - RN.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 21 RN 01
+
+I - responsável técnico: Anderson de Lima Martins, oftalmologista, CRM 6994 - RN;
+
+II - membro: Flavia Pelinsari Lana, oftalmologista, CRM 6727 - RN;
+
+III - membro: Uchoandro Bezerra Costa Uchôa, oftalmologista, CRM 3870 - RN.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 SP 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ricardo Pelegrino, oftalmologista, CRM 77578 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 21 SP 13
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 SP 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rafaela Cesario Pereira Maluf, oftalmologista, CRM 188478 - SP.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Ricardo Pelegrino, oftalmologista, CRM 77578 - SP.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 SP 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Henrique Silva Delloiagono, oftalmologista, CRM 151831 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 21 SP 14
+
+I - responsável técnico: Rafaela Cesario Pereira Maluf, oftalmologista, CRM 188478 - SP.
+
+Nº do SNT: 1 11 21 SP 15
+
+I - responsável técnico: Henrique Silva Delloiagono, oftalmologista, CRM 151831 - SP.
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 ES 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Priscila Toledo Caten, oftalmologista, CRM 12682 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 21 ES 01
+
+I - responsável técnico: Priscila Toledo Caten, oftalmologista, CRM 12682 - ES.
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 MS 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Gustavo Souza Goncalves, oftalmologista, CRM 10549 - MS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 21 MS 02
+
+I - responsável técnico: Gustavo Souza Goncalves, oftalmologista, CRM 10549 - MS.
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 PA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Thiago Barbosa Gonçalves, oftalmologista, CRM 12870 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 21 PA 01
+
+I - responsável técnico: Thiago Barbosa Gonçalves, oftalmologista, CRM 12870 - PA.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -95,7 +145,13 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 15 CE 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Edilson Diogenes Pinheiro Junior, hematologista e hemoterapeuta, CRM 11329 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Ronald Feitosa Pinheiro, hematologista e hemoterapeuta, CRM 7558 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Sabrina Pinheiro Santiago, hematologista e hemoterapeuta, CRM 10333 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 15 CE 04
+
+I - responsável técnico: Edilson Diogenes Pinheiro Junior, hematologista e hemoterapeuta, CRM 11329 - CE;
+
+II - membro: Ronald Feitosa Pinheiro, hematologista e hemoterapeuta, CRM 7558 - CE;
+
+III - membro: Sabrina Pinheiro Santiago, hematologista e hemoterapeuta, CRM 10333 - CE.
 
 **Art. 5º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para estabelecimentos de saúde e equipes especializadas - terão validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

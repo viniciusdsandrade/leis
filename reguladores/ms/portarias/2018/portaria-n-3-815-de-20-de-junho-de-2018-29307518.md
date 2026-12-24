@@ -39,4 +39,11 @@ Rodrigo Sergio Dias
 
 MUNICÍPIOS SELECIONADOS CONFORME PORTARIA FUNASA Nº 2315/2018.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>Nota Geral</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Pinhal Grande</p> 			</td> 			<td> 			<p>2,6952</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Humaitá</p> 			</td> 			<td> 			<p>2,6145</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Novo Machado</p> 			</td> 			<td> 			<p>2,3192</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Jaquirana</p> 			</td> 			<td> 			<p>1,8073</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Herveiras</p> 			</td> 			<td> 			<p>1,7588</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>São Vicente do Sul</p> 			</td> 			<td> 			<p>1,6080</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | Município | Nota Geral |
+| --- | --- | --- |
+| 1 | Pinhal Grande | 2,6952 |
+| 2 | Humaitá | 2,6145 |
+| 3 | Novo Machado | 2,3192 |
+| 4 | Jaquirana | 1,8073 |
+| 5 | Herveiras | 1,7588 |
+| 6 | São Vicente do Sul | 1,6080 |

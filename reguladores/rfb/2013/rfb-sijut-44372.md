@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44372/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44372/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44372"
-sha256_texto: "f90ae2a0fef1d19e18c8aa24ae3fbbf92d1a913669a6a6d658017861d6214e0a"
+sha256_texto: "f7e4418d4b04c494e64f303782130d35b97cb617b1d4ebd83ccc641d4d5e3a08"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/REC nº 9, de 30 de julho de 2013
@@ -25,7 +25,10 @@ A Inspetora da Receita Federal do Brasil no Recife, no uso da competência que l
 
 INCLUIR no Registro de Ajudante de Despachantes Aduaneiros as pessoas físicas:
 
-<table>   <tr>    <td>    <p>INSCRIÇÃO    Nº </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO    Nº</p>    </td>   </tr>   <tr>    <td>    <p>4 A.0.578    </p>    </td>    <td>    <p>Fernando    José Monteiro da Silva </p>    </td>    <td>    <p>337.242.104-34    </p>    </td>    <td>    <p>10480.727566/2013-11</p>    </td>   </tr>   <tr>    <td>    <p>4 A.0.579    </p>    </td>    <td>    <p>Luiz    Carlos Guilherme dos Santos </p>    </td>    <td>    <p>052.127.644-67    </p>    </td>    <td>    <p>10480.728252/2013-28</p>    </td>   </tr>  </table>
+| INSCRIÇÃO Nº | NOME | CPF | PROCESSO Nº |
+| --- | --- | --- | --- |
+| 4 A.0.578 | Fernando José Monteiro da Silva | 337.242.104-34 | 10480.727566/2013-11 |
+| 4 A.0.579 | Luiz Carlos Guilherme dos Santos | 052.127.644-67 | 10480.728252/2013-28 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

@@ -27,7 +27,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 71: Departamento de Artes e Design - Processo nº 23071.945804/2022-15 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUÍZA COSTA MANHAES DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,75</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LUÍZA COSTA MANHAES DE OLIVEIRA | 7,75 |
 
 2 - Edital nº 01/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +37,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 01: Departamento de Artes e Design - Processo nº 23071.945842/2022-78 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PEDRO FELIPE LEITE CARCERERI</p></td>      <td rowspan="1" colspan="1"><p>8,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>PAULA MERMELSTEIN COSTA</p></td>      <td rowspan="1" colspan="1"><p>7,12</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | PEDRO FELIPE LEITE CARCERERI | 8,67 |
+| 2º | PAULA MERMELSTEIN COSTA | 7,12 |
 
 3 - Edital nº 06/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +48,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 05: Departamento de Odontologia - Processo nº 23071.947410/2022-00 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TATIANE MIRANDA MANZOLI</p></td>      <td rowspan="1" colspan="1"><p>8,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ISMENIA EDWIRGES BERNARDES MARÇAL</p></td>      <td rowspan="1" colspan="1"><p>6,04</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | TATIANE MIRANDA MANZOLI | 8,24 |
+| 2º | ISMENIA EDWIRGES BERNARDES MARÇAL | 6,04 |
 
 4 - Edital nº 10/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -51,7 +59,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 4.1.1 - Seleção nº 09: Departamento de Medicina - Processo nº 23071.946263/2022-42 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CRISTIAN FERREIRA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>8,50</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | CRISTIAN FERREIRA DE SOUZA | 8,50 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

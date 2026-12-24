@@ -33,7 +33,10 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 II - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 158, de 11 de fevereiro de 2021, publicada no D.O.U. de 17 de fevereiro de 2021:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2833.11.10</p></td>      <td rowspan="1" colspan="1"><p>Anidro</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>910.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>19/02/2021 a 31/12/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001<em>-</em>Para fabricação de detergentes em pó por secagem em torre spray e por dry mix</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2833.11.10 | Anidro | 0% | 910.000 toneladas | 19/02/2021 a 31/12/2021 |
+|  | Ex 001*-*Para fabricação de detergentes em pó por secagem em torre spray e por dry mix |  |  |  |
 
 ......................................................" (NR)
 

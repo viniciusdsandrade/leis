@@ -53,16 +53,53 @@ GILBERTO OCCHI
 
 Municípios com mudança de tipo de ESF para ESFR.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1300680</p></td><td><p>Boa Vista do Ramos</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1300680</p></td><td><p>Boa Vista do Ramos</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301100</p></td><td><p>Careiro</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1302108</p></td><td><p>Japurá</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td><p></p></td><td><p>5</p></td><td><p>11</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| AM | 1300300 | Autazes | 1 |
+| AM | 1300300 | Autazes | 1 |
+| AM | 1300680 | Boa Vista do Ramos | 1 |
+| AM | 1300680 | Boa Vista do Ramos | 1 |
+| AM | 1301100 | Careiro | 1 |
+| AM | 1301159 | Careiro da Várzea | 1 |
+| AM | 1301159 | Careiro da Várzea | 1 |
+| AM | 1301159 | Careiro da Várzea | 1 |
+| AM | 1301159 | Careiro da Várzea | 1 |
+| AM | 1301159 | Careiro da Várzea | 1 |
+| AM | 1302108 | Japurá | 1 |
+| Total |  | 5 | 11 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Número de Unidade de Apoio</p></td><td><p>Número de Embarcação</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td><td><p>0001516302</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td><td><p>0001650483</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1300680</p></td><td><p>Boa Vista do Ramos</p></td><td><p>1</p></td><td><p>0000007595</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1300680</p></td><td><p>Boa Vista do Ramos</p></td><td><p>1</p></td><td><p>0000007625</p></td><td><p>4</p></td><td><p>1 porte diferenciado*</p></td></tr><tr><td><p>AM</p></td><td><p>1301100</p></td><td><p>Careiro</p></td><td><p>1</p></td><td><p>0000008192</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td><td><p>0001537709</p></td><td><p>-</p></td><td><p>1 porte diferenciado*</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td><td><p>0001500600</p></td><td><p>3</p></td><td><p>1 porte diferenciado*</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td><td><p>0000008230</p></td><td><p>1</p></td><td><p>1 porte diferenciado*</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td><td><p>0000008249</p></td><td><p>4</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td><td><p>0000008257</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1302108</p></td><td><p>Japurá</p></td><td><p>1</p></td><td><p>0000009784</p></td><td><p>4</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Número de Unidade de Apoio | Número de Embarcação |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | 1300300 | Autazes | 1 | 0001516302 | 4 | 4 |
+| AM | 1300300 | Autazes | 1 | 0001650483 | 4 | 4 |
+| AM | 1300680 | Boa Vista do Ramos | 1 | 0000007595 | 4 | 4 |
+| AM | 1300680 | Boa Vista do Ramos | 1 | 0000007625 | 4 | 1 porte diferenciado\* |
+| AM | 1301100 | Careiro | 1 | 0000008192 | 4 | 4 |
+| AM | 1301159 | Careiro da Várzea | 1 | 0001537709 | - | 1 porte diferenciado\* |
+| AM | 1301159 | Careiro da Várzea | 1 | 0001500600 | 3 | 1 porte diferenciado\* |
+| AM | 1301159 | Careiro da Várzea | 1 | 0000008230 | 1 | 1 porte diferenciado\* |
+| AM | 1301159 | Careiro da Várzea | 1 | 0000008249 | 4 | 1 |
+| AM | 1301159 | Careiro da Várzea | 1 | 0000008257 | 2 | 1 |
+| AM | 1302108 | Japurá | 1 | 0000009784 | 4 | 2 |
 
 (\*) Conforme estabelece os §§ 1º e 2º do art. 72 da Seção IX da Portaria de Consolidação nº 6 de 28 de setembro de 2017.
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td><td><p>0001516302</p></td><td><p>10*</p></td><td><p>-</p></td><td><p>11</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td><td><p>0001650483</p></td><td><p>8*</p></td><td><p>-</p></td><td><p>8</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1300680</p></td><td><p>Boa Vista do Ramos</p></td><td><p>1</p></td><td><p>0000007595</p></td><td><p>10*</p></td><td><p>-</p></td><td><p>2</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1300680</p></td><td><p>Boa Vista do Ramos</p></td><td><p>1</p></td><td><p>0000007625</p></td><td><p>10*</p></td><td><p>-</p></td><td><p>2</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301100</p></td><td><p>Careiro</p></td><td><p>1</p></td><td><p>0000008192</p></td><td><p>-</p></td><td><p>-</p></td><td><p>10</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td><td><p>0001537709</p></td><td><p>9*</p></td><td><p>-</p></td><td><p>8</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td><td><p>0001500600</p></td><td><p>2</p></td><td><p>-</p></td><td><p>8</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td><td><p>0000008230</p></td><td><p>10*</p></td><td><p>-</p></td><td><p>8</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td><td><p>0000008249</p></td><td><p>2</p></td><td><p>2</p></td><td><p>9</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td><td><p>0000008257</p></td><td><p>2</p></td><td><p>2</p></td><td><p>8</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1302108</p></td><td><p>Japurá</p></td><td><p>1</p></td><td><p>0000009784</p></td><td><p>7*</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1300300 | Autazes | 1 | 0001516302 | 10\* | - | 11 | - | 2 |
+| AM | 1300300 | Autazes | 1 | 0001650483 | 8\* | - | 8 | - | 2 |
+| AM | 1300680 | Boa Vista do Ramos | 1 | 0000007595 | 10\* | - | 2 | - | 1 |
+| AM | 1300680 | Boa Vista do Ramos | 1 | 0000007625 | 10\* | - | 2 | - | 1 |
+| AM | 1301100 | Careiro | 1 | 0000008192 | - | - | 10 | - | 2 |
+| AM | 1301159 | Careiro da Várzea | 1 | 0001537709 | 9\* | - | 8 | - | 2 |
+| AM | 1301159 | Careiro da Várzea | 1 | 0001500600 | 2 | - | 8 | - | 2 |
+| AM | 1301159 | Careiro da Várzea | 1 | 0000008230 | 10\* | - | 8 | - | 2 |
+| AM | 1301159 | Careiro da Várzea | 1 | 0000008249 | 2 | 2 | 9 | - | 2 |
+| AM | 1301159 | Careiro da Várzea | 1 | 0000008257 | 2 | 2 | 8 | - | 2 |
+| AM | 1302108 | Japurá | 1 | 0000009784 | 7\* | - | 1 | 1 | 2 |
 
 (\*) Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFR já se encontram credenciados para o respectivo município.

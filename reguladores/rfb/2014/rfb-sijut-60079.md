@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60079/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60079/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60079"
-sha256_texto: "d79dd45f032012bf17f289e2b5c774c42d618a4fd3d79787926b0be97cbd344f"
+sha256_texto: "c3f5ba894cc8f58a85d3b97e153bfd348f25f8ea2d0c22bf15fdc04208096446"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cosit nº 4, de 13 de fevereiro de 2014
@@ -31,6 +31,12 @@ DECLARA:
 
 Janeiro/2014
 
-<table>  	<tr>  		<td>  			<p>Código</p>  		</td>  		<td>  			<p>Moeda</p>  		</td>  		<td>  			<p>Cotação  			Compra R$</p>  		</td>  		<td>  			<p>Cotação  			Venda R$</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>220</p>  		</td>  		<td>  			<p>Dólar  			dos Estados Unidos</p>  		</td>  		<td>  			<p>2,4257</p>  		</td>  		<td>  			<p>2,4263</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>978</p>  		</td>  		<td>  			<p>Euro</p>  		</td>  		<td>  			<p>3,2711</p>  		</td>  		<td>  			<p>3,2726</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>425</p>  		</td>  		<td>  			<p>Franco  			Suíço</p>  		</td>  		<td>  			<p>2,6759</p>  		</td>  		<td>  			<p>2,6771</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>470</p>  		</td>  		<td>  			<p>Iene  			Japonês</p>  		</td>  		<td>  			<p>0,02371</p>  		</td>  		<td>  			<p>0,02372</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>540</p>  		</td>  		<td>  			<p>Libra  			Esterlina</p>  		</td>  		<td>  			<p>3,9939</p>  		</td>  		<td>  			<p>3,9954</p>  		</td>  	</tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,4257 | 2,4263 |
+| 978 | Euro | 3,2711 | 3,2726 |
+| 425 | Franco Suíço | 2,6759 | 2,6771 |
+| 470 | Iene Japonês | 0,02371 | 0,02372 |
+| 540 | Libra Esterlina | 3,9939 | 3,9954 |
 
 CLÁUDIA LÚCIA PIMENTEL MARTINS DA SILVA

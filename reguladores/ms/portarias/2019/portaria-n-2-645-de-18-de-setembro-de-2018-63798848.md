@@ -21,7 +21,10 @@ PORTARIA Nº 2.645, DE 18 DE SETEMBRO DE 2018
 
 ANEXO(\*)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Cód</p></td><td><p>NUP-SEI</p></td><td><p>Valor anual</p><p>de renovação de qualificação</p></td><td><p>Valor anual de custeio Amazônia legal</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>RO</p></td><td><p>Porto Velho</p></td><td><p>110020</p></td><td><p>2680017</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.218963/2012-31</p></td><td><p>R$ 1.950.000,00</p></td><td><p>-</p></td><td><p>Municipal</p></td><td><p>43534</p></td></tr><tr><td><p>RO</p></td><td><p>Porto Velho</p></td><td><p>110020</p></td><td><p>2680017</p></td><td><p>Opção V</p></td><td><p>82.42</p></td><td><p>25000.218963/2012-31</p></td><td><p>-</p></td><td><p>R$630.000,00</p></td><td><p>Municipal</p></td><td><p>43534</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Cód | NUP-SEI | Valor anual<br>de renovação de qualificação | Valor anual de custeio Amazônia legal | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RO | Porto Velho | 110020 | 2680017 | Opção V | 82.02 | 25000.218963/2012-31 | R$ 1.950.000,00 | - | Municipal | 43534 |
+| RO | Porto Velho | 110020 | 2680017 | Opção V | 82.42 | 25000.218963/2012-31 | - | R$630.000,00 | Municipal | 43534 |
 
 DAPO.VALÉRIA. 25000.218963/2012-31
 

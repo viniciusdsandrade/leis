@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73884/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73884/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73884"
-sha256_texto: "48a942d8e4b2a4d41be46d9bfb35356100f38ea867fd5abae3765f4650a1d5f0"
+sha256_texto: "5202293ec3cb1931d5ecfea5a91ab32d83aff533ebea64957004f80946f69055"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 69, de 11 de maio de 2016
@@ -45,4 +45,13 @@ Relação dos CNPJ das pessoas jurídicas excluídas
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>01.840.442/0001-09</p>  		</td>  		<td>  			<p>MINI  			MERCADO JOIA MAIOR DE GUAPI LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>28.865.889/0001-99</p>  		</td>  		<td>  			<p>CASA  			GENIR LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>29.672.599/0001-91</p>  		</td>  		<td>  			<p>SANTANNA  			INDUSTRIA E COMERCIO DE USINAGEM LIMITADA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>30.645.782/0001-87</p>  		</td>  		<td>  			<p>MESISCOM  			INF COMERCIO REPRESENTACAO E SERVICOS LTD</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>31.391.378/0001-97</p>  		</td>  		<td>  			<p>PADARIA  			E LANCHONETE MICRO DE TRES RIOS LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>33.068.313/0001-30</p>  		</td>  		<td>  			<p>BORRELLI  			GRAFICA E EDITORA LTDA - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39.411.129/0001-28</p>  		</td>  		<td>  			<p>S  			C NASCIMENTO FILHO CONFECCOES - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>40.455.206/0001-20</p>  		</td>  		<td>  			<p>J  			C CORREA PADARIA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.051.972/0001-16</p>  		</td>  		<td>  			<p>KITCHEN  			669 BAR E RESTAURANTE LTDA - ME</p>  		</td>  	</tr>  </table>
+| 01.840.442/0001-09 | MINI MERCADO JOIA MAIOR DE GUAPI LTDA - ME |
+| --- | --- |
+| 28.865.889/0001-99 | CASA GENIR LTDA - ME |
+| 29.672.599/0001-91 | SANTANNA INDUSTRIA E COMERCIO DE USINAGEM LIMITADA |
+| 30.645.782/0001-87 | MESISCOM INF COMERCIO REPRESENTACAO E SERVICOS LTD |
+| 31.391.378/0001-97 | PADARIA E LANCHONETE MICRO DE TRES RIOS LTDA - ME |
+| 33.068.313/0001-30 | BORRELLI GRAFICA E EDITORA LTDA - EPP |
+| 39.411.129/0001-28 | S C NASCIMENTO FILHO CONFECCOES - ME |
+| 40.455.206/0001-20 | J C CORREA PADARIA - ME |
+| 72.051.972/0001-16 | KITCHEN 669 BAR E RESTAURANTE LTDA - ME |

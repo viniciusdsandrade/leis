@@ -21,7 +21,17 @@ A REITORA DA UNIVERSIDADE FEDERAL DO ACRE, no uso de suas atribuições conferid
 
 **Art. 1º** HOMOLOGAR o resultado final da Área 12 - Bioquímica, do Concurso Público de Provas e Títulos para o Cargo Efetivo de Professor da Carreira de Magistério Superior, regulado pelo Edital Prograd nº 53/2018, conforme Quadro abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p><strong>Área 12 - Bioquímica</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Inscrição</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Candidato</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NF</strong></p></td>      <td rowspan="1" colspan="3"><p><strong>Classificação</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Geral</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>PCD</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Negro</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Vagne de Melo Oliveira</p></td>      <td rowspan="1" colspan="1"><p>14,37</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>182</p></td>      <td rowspan="1" colspan="1"><p>Leila Priscila Peters</p></td>      <td rowspan="1" colspan="1"><p>13,99</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>629</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo Santos Aquino de Araújo</p></td>      <td rowspan="1" colspan="1"><p>13,57</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>Mario da Silva Garrote Filho</p></td>      <td rowspan="1" colspan="1"><p>11,52</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>290</p></td>      <td rowspan="1" colspan="1"><p>Rafaela Diniz Sousa</p></td>      <td rowspan="1" colspan="1"><p>11,34</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6"><strong>Área 12 - Bioquímica</strong></td></tr>
+<tr><td><strong>Inscrição</strong></td><td><strong>Candidato</strong></td><td><strong>NF</strong></td><td colspan="3"><strong>Classificação</strong></td></tr>
+<tr><td></td><td></td><td></td><td><strong>Geral</strong></td><td><strong>PCD</strong></td><td><strong>Negro</strong></td></tr>
+<tr><td>23</td><td>Vagne de Melo Oliveira</td><td>14,37</td><td>1º</td><td>-</td><td>-</td></tr>
+<tr><td>182</td><td>Leila Priscila Peters</td><td>13,99</td><td>2º</td><td>-</td><td>-</td></tr>
+<tr><td>629</td><td>Rodrigo Santos Aquino de Araújo</td><td>13,57</td><td>3º</td><td>-</td><td>-</td></tr>
+<tr><td>43</td><td>Mario da Silva Garrote Filho</td><td>11,52</td><td>4º</td><td>-</td><td>-</td></tr>
+<tr><td>290</td><td>Rafaela Diniz Sousa</td><td>11,34</td><td>5º</td><td>-</td><td>-</td></tr>
+</table>
 
 **Art. 2º** Esta portaria entra em vigor na data de publicação no DOU.
 

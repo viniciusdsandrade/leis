@@ -267,7 +267,10 @@ Descrever a execução do projeto, por meio da quantificação e qualificação 
 
 Quadro 1: Plano de Ação
 
-<table><tr></tr><tr><td><p><strong>Atividade</strong></p></td><td><p><strong>Início</strong></p></td><td><p><strong>Fim</strong></p></td></tr><tr><td><p>(Nome da Atividade)</p></td><td><p>Data de início</p></td><td><p>Data da conclusão</p></td></tr><tr><td><p>- (Nome da Etapa)</p></td><td><p>Data de início</p></td><td><p>Data da conclusão</p></td></tr></table>
+| **Atividade** | **Início** | **Fim** |
+| --- | --- | --- |
+| (Nome da Atividade) | Data de início | Data da conclusão |
+| - (Nome da Etapa) | Data de início | Data da conclusão |
 
 3.8. Recursos Humanos
 
@@ -275,7 +278,9 @@ Descrever a equipe que irá executar o projeto, considerando a estratégia de ex
 
 Quadro 2: Recursos Humanos
 
-<table><tr></tr><tr><td><p><strong>Nome</strong></p></td><td><p><strong>Formação</strong></p></td><td><p><strong>Atividade a realizar</strong></p></td><td><p><strong>Horas dedicadas ao projeto</strong></p></td></tr><tr><td><p>(Nome do profissional)</p></td><td><p>(formação escolar / acadêmica. Ex: mestre em engenharia da computação, graduado em engenharia elétrica, técnico em informática)</p></td><td><p>(atividade a ser realizada pelo profissional no projeto)</p></td><td><p>(quantidade de horas previstas de dedicação pelo profissional no projeto)</p></td></tr></table>
+| **Nome** | **Formação** | **Atividade a realizar** | **Horas dedicadas ao projeto** |
+| --- | --- | --- | --- |
+| (Nome do profissional) | (formação escolar / acadêmica. Ex: mestre em engenharia da computação, graduado em engenharia elétrica, técnico em informática) | (atividade a ser realizada pelo profissional no projeto) | (quantidade de horas previstas de dedicação pelo profissional no projeto) |
 
 3.9. Orçamento
 
@@ -283,7 +288,21 @@ Previsão orçamentária do projeto conforme dispêndios estabelecidos no art. 1
 
 Quadro 3: Dispêndios
 
-<table><tr></tr><tr><td><p><strong>Item</strong></p></td><td><p><strong>Valor previsto (R$)</strong></p></td></tr><tr><td><p>Recursos Humanos Diretos.</p></td><td></td></tr><tr><td><p>Recursos Humanos Indiretos.</p></td><td></td></tr><tr><td><p>Uso de programas de computador, máquinas, equipamentos, aparelhos e instrumentos, seus acessórios, sobressalentes e ferramentas, assim como serviços de instalação dessas máquinas e equipamentos.</p></td><td></td></tr><tr><td><p>Implantação, ampliação ou modernização de laboratório de pesquisa e desenvolvimento.</p></td><td></td></tr><tr><td><p>Aquisição de livros e periódicos técnicos.</p></td><td></td></tr><tr><td><p>Materiais de consumo.</p></td><td><p></p></td></tr><tr><td><p>Viagens do pessoal participante do projeto e em sua função.</p></td><td><p></p></td></tr><tr><td><p>Treinamento do pessoal participante do projeto.</p></td><td><p></p></td></tr><tr><td><p>Serviços técnicos de terceiros.</p></td><td><p></p></td></tr><tr><td><p>Outros Correlatos</p></td><td><p></p></td></tr><tr><td><p>SUBTOTAL</p></td><td><p></p></td></tr><tr><td><p>Custos Incorridos e Constituição de Reserva (somente para projetos executados por ICTs credenciadas no CAPDA)</p></td><td><p></p></td></tr><tr><td><p><strong>TOTAL</strong></p></td><td><p></p></td></tr></table>
+| **Item** | **Valor previsto (R$)** |
+| --- | --- |
+| Recursos Humanos Diretos. |  |
+| Recursos Humanos Indiretos. |  |
+| Uso de programas de computador, máquinas, equipamentos, aparelhos e instrumentos, seus acessórios, sobressalentes e ferramentas, assim como serviços de instalação dessas máquinas e equipamentos. |  |
+| Implantação, ampliação ou modernização de laboratório de pesquisa e desenvolvimento. |  |
+| Aquisição de livros e periódicos técnicos. |  |
+| Materiais de consumo. |  |
+| Viagens do pessoal participante do projeto e em sua função. |  |
+| Treinamento do pessoal participante do projeto. |  |
+| Serviços técnicos de terceiros. |  |
+| Outros Correlatos |  |
+| SUBTOTAL |  |
+| Custos Incorridos e Constituição de Reserva (somente para projetos executados por ICTs credenciadas no CAPDA) |  |
+| **TOTAL** |  |
 
 3.10. Cronograma de Desembolso
 
@@ -291,7 +310,11 @@ Apresentar o cronograma de desembolso do recurso aplicado no projeto, caso haja 
 
 Quadro 4: Previsão de Desembolsos
 
-<table><tr></tr><tr><td><p><strong>Parcela</strong></p></td><td><p><strong>Data Prevista</strong></p></td><td><p><strong>Valor</strong></p></td><td><p><strong>%</strong></p></td></tr><tr><td><p>Parcela 1</p></td><td></td><td></td><td></td></tr><tr><td><p>Parcela n</p></td><td></td><td></td><td></td></tr><tr><td><p><strong>TOTAL</strong></p></td><td></td><td></td></tr></table>
+| **Parcela** | **Data Prevista** | **Valor** | **%** |
+| --- | --- | --- | --- |
+| Parcela 1 |  |  |  |
+| Parcela n |  |  |  |
+| **TOTAL** |  |  |  |
 
 3.11. Características Inovadoras
 

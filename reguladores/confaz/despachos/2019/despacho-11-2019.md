@@ -26,10 +26,14 @@ I - Não constatado “não conformidade”
 
 a) Fundação Universitária do Desenvolvimento do Oeste – FUNDESTE
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Carlos Alberto Senczkowski Creative</p> <p>Rua João Pessoa , 2080, Centro</p> <p>Pinhalzinho/SC</p> <p>CEP: 89.870-000</p> </td> <td> <p>18.400.839/0001-82</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UN03102019</p> <p>Nome: SIGEUP PDV</p> <p>Versão: 1.0</p> <p>Código MD5: 3A3C0BC3BC05C864128B65E1FAC36AE3</p> <p>Data do término da análise: 13/03/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Carlos Alberto Senczkowski Creative<br>Rua João Pessoa , 2080, Centro<br>Pinhalzinho/SC<br>CEP: 89.870-000 | 18.400.839/0001-82 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UN03102019<br>Nome: SIGEUP PDV<br>Versão: 1.0<br>Código MD5: 3A3C0BC3BC05C864128B65E1FAC36AE3<br>Data do término da análise: 13/03/2019 |
 
 b) Pontíficia Universidade Católica de São Paulo – PUC/SP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> <p>Avenida Doutora Ruth Cardoso, 7221, Cj 401, bl.A, Dep.17, Cj.501, bl.A, Dep 18, Cj 601, Bl.A, Dep 19, Cj.701, Bl.A, Dep.20 e Cj 1501, Bl.A, Dep.06 Edfício Birmann 21</p> <p>Pineiros/SP</p> <p>CEP: 05.425-902</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0012019</p> <p>Nome: LINX POSTOS POS PAF</p> <p>Versão: 1.0.0.80</p> <p>Código MD5: D5F1B60C304E54EC2930B92F3A1DD7BA</p> <p>Data do término da análise: 02/03/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA<br>Avenida Doutora Ruth Cardoso, 7221, Cj 401, bl.A, Dep.17, Cj.501, bl.A, Dep 18, Cj 601, Bl.A, Dep 19, Cj.701, Bl.A, Dep.20 e Cj 1501, Bl.A, Dep.06 Edfício Birmann 21<br>Pineiros/SP<br>CEP: 05.425-902 | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0012019<br>Nome: LINX POSTOS POS PAF<br>Versão: 1.0.0.80<br>Código MD5: D5F1B60C304E54EC2930B92F3A1DD7BA<br>Data do término da análise: 02/03/2019 |
 
 BRUNO PESSANHA NEGRIS

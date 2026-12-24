@@ -41,4 +41,26 @@ Presidente do Conselho
 
 CALENDÁRIO ELEITORAL
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>FASE</p></td><td><p>AGENTE</p></td><td><p>PRAZO</p></td><td><p>DATA</p></td></tr><tr><td><p>1</p></td><td><p>Publicação dos Editais</p></td><td><p>CFT/ art.8º</p></td><td><p>----------------</p></td><td><p>31/10/2018</p></td></tr><tr><td><p>2</p></td><td><p>Registro de Chapas</p></td><td><p>E-mail da CER</p></td><td><p>Vinte dias úteis</p></td><td><p>01 a 30/11/2018</p></td></tr><tr><td><p>3</p></td><td><p>Edital das CER</p></td><td><p>CFT/ art.13º</p></td><td><p>Dois dias</p></td><td><p>31/10, 01 e 05/11/2018</p></td></tr><tr><td><p>4</p></td><td><p>Campanha Eleitoral</p></td><td><p>CER/ art.34º</p></td><td><p>Após prazo de registro das chapas</p></td><td><p>01/12/2018</p></td></tr><tr><td><p>5</p></td><td><p>Edital das Chapas</p></td><td><p>CER/ art.27º</p></td><td><p>Um dia</p></td><td><p>03/12/2018</p></td></tr><tr><td><p>6</p></td><td><p>Impugnações</p></td><td><p>CER/ art.28º</p></td><td><p>Um dia</p></td><td><p>04/12/2018</p></td></tr><tr><td><p>7</p></td><td><p>Publicação/ Impugnações</p></td><td><p>CER/ art.28º</p></td><td><p>Um dia</p></td><td><p>05/12/2018</p></td></tr><tr><td><p>8</p></td><td><p>Contra Razões</p></td><td><p>CER/ art.29º</p></td><td><p>Um dia</p></td><td><p>06/12/2018</p></td></tr><tr><td><p>9</p></td><td><p>Julgamento CER</p></td><td><p>CER/ art.30º</p></td><td><p>Um dia</p></td><td><p>07/12/2018</p></td></tr><tr><td><p>10</p></td><td><p>Publicação Decisão</p></td><td><p>CEN/ art.31º</p></td><td><p>Um dia</p></td><td><p>10/12/2018</p></td></tr><tr><td><p>11</p></td><td><p>Recurso na CER</p></td><td><p>CER/ art.33º</p></td><td><p>Um dia</p></td><td><p>11/12/2018</p></td></tr><tr><td><p>12</p></td><td><p>Encaminhar Recurso CEN</p></td><td><p>CEN/ art.33º</p></td><td><p>Dois dias</p></td><td><p>12 e 13/12/2018</p></td></tr><tr><td><p>13</p></td><td><p>Edital do DEF/IND</p></td><td><p>CEN/ art.33º</p></td><td><p>Um dia</p></td><td><p>14/12/2018</p></td></tr><tr><td><p>14</p></td><td><p>ELEIÇÃO</p></td><td><p>Regionais</p></td><td><p>Um dia</p></td><td><p>09/01/2019</p></td></tr><tr><td><p>15</p></td><td><p>Apuração/ Impugnação</p></td><td><p>CER/ art.68º</p></td><td><p>Mesmo dia</p></td><td><p>09/01/2019</p></td></tr><tr><td><p>16</p></td><td><p>Recurso para CEN</p></td><td><p>CEN/ art.69º</p></td><td><p>Mesmo dia</p></td><td><p>09/01/2019</p></td></tr><tr><td><p>17</p></td><td><p>Julgamento Recursos</p></td><td><p>CEN/ art.69º</p></td><td><p>Um dia</p></td><td><p>10/01/2019</p></td></tr><tr><td><p>18</p></td><td><p>Elaboração Rel. Final</p></td><td><p>CEN/ art. 70º</p></td><td><p>Dois dias</p></td><td><p>11 e 12/01/2019</p></td></tr><tr><td><p>19</p></td><td><p>Impug. Supervenientes</p></td><td><p>CEN/ art.76º</p></td><td><p></p></td><td><p>Até 2(dois) dias antes da homologação das eleições.</p></td></tr><tr><td><p>20</p></td><td><p>Edital para defesa</p></td><td><p>CEN/ art.77º</p></td><td><p></p></td><td><p>Até 1(um) dia antes da homologação das eleições.</p></td></tr><tr><td><p>21</p></td><td><p>Homologação Eleição CFT</p></td><td><p>CFT/ Plenário</p></td><td><p>Dois dias</p></td><td><p>16 e 17/01/19</p></td></tr></table>
+| ITEM | FASE | AGENTE | PRAZO | DATA |
+| --- | --- | --- | --- | --- |
+| 1 | Publicação dos Editais | CFT/ art.8º | ---------------- | 31/10/2018 |
+| 2 | Registro de Chapas | E-mail da CER | Vinte dias úteis | 01 a 30/11/2018 |
+| 3 | Edital das CER | CFT/ art.13º | Dois dias | 31/10, 01 e 05/11/2018 |
+| 4 | Campanha Eleitoral | CER/ art.34º | Após prazo de registro das chapas | 01/12/2018 |
+| 5 | Edital das Chapas | CER/ art.27º | Um dia | 03/12/2018 |
+| 6 | Impugnações | CER/ art.28º | Um dia | 04/12/2018 |
+| 7 | Publicação/ Impugnações | CER/ art.28º | Um dia | 05/12/2018 |
+| 8 | Contra Razões | CER/ art.29º | Um dia | 06/12/2018 |
+| 9 | Julgamento CER | CER/ art.30º | Um dia | 07/12/2018 |
+| 10 | Publicação Decisão | CEN/ art.31º | Um dia | 10/12/2018 |
+| 11 | Recurso na CER | CER/ art.33º | Um dia | 11/12/2018 |
+| 12 | Encaminhar Recurso CEN | CEN/ art.33º | Dois dias | 12 e 13/12/2018 |
+| 13 | Edital do DEF/IND | CEN/ art.33º | Um dia | 14/12/2018 |
+| 14 | ELEIÇÃO | Regionais | Um dia | 09/01/2019 |
+| 15 | Apuração/ Impugnação | CER/ art.68º | Mesmo dia | 09/01/2019 |
+| 16 | Recurso para CEN | CEN/ art.69º | Mesmo dia | 09/01/2019 |
+| 17 | Julgamento Recursos | CEN/ art.69º | Um dia | 10/01/2019 |
+| 18 | Elaboração Rel. Final | CEN/ art. 70º | Dois dias | 11 e 12/01/2019 |
+| 19 | Impug. Supervenientes | CEN/ art.76º |  | Até 2(dois) dias antes da homologação das eleições. |
+| 20 | Edital para defesa | CEN/ art.77º |  | Até 1(um) dia antes da homologação das eleições. |
+| 21 | Homologação Eleição CFT | CFT/ Plenário | Dois dias | 16 e 17/01/19 |

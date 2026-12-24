@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52175/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52175/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52175"
-sha256_texto: "1deb4021c40b11c424bd114292a2a943c61340085fbbc638bb7772f93be30ed2"
+sha256_texto: "d8c61c9daaf50bffd011cb491e44858a615f9ed5e20d19d59d6110810b5e9280"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 68, de 17 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>STAR WORK    SERVIÇOS LTDA.</p>    </td>    <td>    <p>02.471.609/0001-74</p>    </td>    <td>    <p>19515.722091/2013-99</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| STAR WORK SERVIÇOS LTDA. | 02.471.609/0001-74 | 19515.722091/2013-99 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 8, de 14 de fevereiro de 2014, publicado no DOU nº 38, de 24 de fevereiro de 2014, pág. 104, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

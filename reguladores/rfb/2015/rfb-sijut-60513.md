@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60513/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60513/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60513"
-sha256_texto: "57b53095b9e83dca4568eb14de7188e747bb4e5df1bbb5d76830b78e19ec3c95"
+sha256_texto: "8f3e3b0ae64e6e623a34ff7bebdd4a85e6073b4ec1df0045837fbb33aa67d817"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 9, de 26 de janeiro de 2015
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIRO, no us
 
 **Art. 1º** Excluída a seguinte inscrição do registro de Ajudantes de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RUY  			JOSE DOS SANTOS</p>  		</td>  		<td>  			<p>051.120.877-49</p>  		</td>  		<td>  			<p>10074.720254/2014-41</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| RUY JOSE DOS SANTOS | 051.120.877-49 | 10074.720254/2014-41 |
 
 **Art. 2º** Incluída a seguinte inscrição no registro de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RUY  			JOSE DOS SANTOS</p>  		</td>  		<td>  			<p>051.120.877-49</p>  		</td>  		<td>  			<p>10074.720254/2014-41</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| RUY JOSE DOS SANTOS | 051.120.877-49 | 10074.720254/2014-41 |
 
 Art 3º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

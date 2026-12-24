@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71401/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71401/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71401"
-sha256_texto: "c91adb266125156eea6118c18b1002e5ef51e04bfb52088f391faaa243594b47"
+sha256_texto: "197cc6a53409243a46bc52e4390dae405ccef62c9ecdb791f2c9a4aaa5a14773"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 2, de 2 de fevereiro de 2016
@@ -27,7 +27,11 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>KAMILA  			NICHIO CERDEIRO</p>  		</td>  		<td>  			<p>108.793.327-78</p>  		</td>  		<td>  			<p>12466.720975/2015-54</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALEX  			SANDRO MERLO</p>  		</td>  		<td>  			<p>017.136.787-13</p>  		</td>  		<td>  			<p>12466.720847/2015-19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCIO  			RODRIGUES DE FREITAS</p>  		</td>  		<td>  			<p>073.263.127-02</p>  		</td>  		<td>  			<p>12466.720054/2016-72</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| KAMILA NICHIO CERDEIRO | 108.793.327-78 | 12466.720975/2015-54 |
+| ALEX SANDRO MERLO | 017.136.787-13 | 12466.720847/2015-19 |
+| MARCIO RODRIGUES DE FREITAS | 073.263.127-02 | 12466.720054/2016-72 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

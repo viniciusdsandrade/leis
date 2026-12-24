@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64163/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64163/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64163"
-sha256_texto: "55ea4cd96679cf160efa384d2a4060b0122dc9d5ded4b05720d1e5f14d926874"
+sha256_texto: "04f2311f28ffc7c57141c872a2b91040d07d746dc1f7caafddae1b32ffbabe79"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 78, de 13 de maio de 2015
@@ -25,6 +25,11 @@ O Chefe Substituto da Seção de Programação, Avaliação e Controle da Ativid
 
 1\. Autorizar o fornecimento de 155.028(cento e cinqüenta e cinco mil e vinte e oito) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GLENLIVET  			18 YEARS F OAK CAN CORK</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 1.000 ml, 40 GL, idade 18 anos</p>  		</td>  		<td>  			<p>48</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROYAL  			SALUTE 21YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 700 ml, 40 GL, idade 21 anos</p>  		</td>  		<td>  			<p>2.700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHIVAS  			REGAL 18 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 750 ml, 40 GL, idade 18 anos</p>  		</td>  		<td>  			<p>14.040</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHIVAS  			REGAL 12 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos</p>  		</td>  		<td>  			<p>138.240</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| GLENLIVET 18 YEARS F OAK CAN CORK | Caixas de 6 garrafas de 1.000 ml, 40 GL, idade 18 anos | 48 |
+| ROYAL SALUTE 21YEARS | Caixas de 6 garrafas de 700 ml, 40 GL, idade 21 anos | 2.700 |
+| CHIVAS REGAL 18 YEARS | Caixas de 6 garrafas de 750 ml, 40 GL, idade 18 anos | 14.040 |
+| CHIVAS REGAL 12 YEARS | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos | 138.240 |
 
 DANIEL DE SOUZA TRIGUEIRO

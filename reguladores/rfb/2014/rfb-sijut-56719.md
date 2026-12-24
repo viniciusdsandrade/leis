@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56719/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56719/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56719"
-sha256_texto: "8ec494aae6c159e7279ae5222c056ad20a677eafcd138bbb1be8e17a3aa57913"
+sha256_texto: "c1670a2fc37a42fbd3504c7a3ac32a079608b12d24a5d54d15b85ef707fa4865"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 157, de 30 de setembro de 2014
@@ -27,7 +27,13 @@ DECLARA:
 
 **Art. 1º** Fica autorizado o fornecimento de 630 (seiscentos e trinta) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Sociedade Agrícola Quinta de Baldias, localizado em Quinta de Baldias – 5100-821, Valdigem – Porto – Portugal.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			do Porto Branco</p>  		</td>  		<td>  			<p>Quinta  			de Baldias White</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2011</p>  		</td>  		<td>  			<p>20%</p>  		</td>  		<td>  			<p>240</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			do Porto Tinto</p>  		</td>  		<td>  			<p>Quinta  			de Baldias Tawny</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2010</p>  		</td>  		<td>  			<p>20%</p>  		</td>  		<td>  			<p>240</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			do Porto Tinto</p>  		</td>  		<td>  			<p>Quinta  			de Baldias 10 Anos</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2000</p>  		</td>  		<td>  			<p>30%</p>  		</td>  		<td>  			<p>30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			do Porto Tinto</p>  		</td>  		<td>  			<p>Quinta  			de Baldias LBV</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2008</p>  		</td>  		<td>  			<p>30%</p>  		</td>  		<td>  			<p>60</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			do Porto Tinto</p>  		</td>  		<td>  			<p>Quinta  			de Baldias Fine Ruby</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2010</p>  		</td>  		<td>  			<p>20%</p>  		</td>  		<td>  			<p>60</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho do Porto Branco | Quinta de Baldias White | 750 ml | 2011 | 20% | 240 |
+| Vinho do Porto Tinto | Quinta de Baldias Tawny | 750 ml | 2010 | 20% | 240 |
+| Vinho do Porto Tinto | Quinta de Baldias 10 Anos | 750 ml | 2000 | 30% | 30 |
+| Vinho do Porto Tinto | Quinta de Baldias LBV | 750 ml | 2008 | 30% | 60 |
+| Vinho do Porto Tinto | Quinta de Baldias Fine Ruby | 750 ml | 2010 | 20% | 60 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

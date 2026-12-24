@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46433/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46433/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46433"
-sha256_texto: "0e02791e5c65f01a9bf89cb29c41bfbd096921d4a9e797f4aca7dd1d6a34c03c"
+sha256_texto: "cba95dd797437d8270cc27a0af0539f9992a47f969aad08ec7ba0a40e881b907"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FSA nº 47, de 26 de setembro de 2013
@@ -41,4 +41,7 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes)
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684/2003
 
-<table>   <tr>    <td>    <p>CNPJ nº </p>    </td>    <td>    <p>Nome Empresarial </p>    </td>   </tr>   <tr>    <td>    <p>34.339.135/0001-06 </p>    </td>    <td>    <p>ANTONIA BAYLAO DINIZ &amp;    CIA LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>34.419.994/0001-05 </p>    </td>    <td>    <p>JOAQUIM ALVES AZEVEDO - ME </p>    </td>   </tr>  </table>
+| CNPJ nº | Nome Empresarial |
+| --- | --- |
+| 34.339.135/0001-06 | ANTONIA BAYLAO DINIZ &amp; CIA LTDA - ME |
+| 34.419.994/0001-05 | JOAQUIM ALVES AZEVEDO - ME |

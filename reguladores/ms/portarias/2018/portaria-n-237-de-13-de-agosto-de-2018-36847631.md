@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.187755/2013-63</p></td><td><p>CESARINA SOLEDAD LOPEZ FERNANDEZ</p></td><td><p>2301285</p></td><td><p>CE</p></td><td><p>FORTALEZA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.187755/2013-63 | CESARINA SOLEDAD LOPEZ FERNANDEZ | 2301285 | CE | FORTALEZA |

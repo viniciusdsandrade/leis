@@ -31,4 +31,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 SELEÇÃO NOVO PAC - MOBILIDADE URBANA EIXO RENOVAÇÃO DE FROTA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Belo Horizonte</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Coletivos São Lucas LTDA</p></td>      <td rowspan="1" colspan="1"><p>16.669.681/0001-15</p></td>      <td rowspan="1" colspan="1"><p>Aquisição de Ônibus para Transporte Público Coletivo Urbano</p></td>      <td rowspan="1" colspan="1"><p>Banco Mercedes Benz do Brasil S/A</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.390.000,00</p></td>     </tr>    </tbody>   </table>
+| Municípios | UF | Empresa | CNPJ | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Belo Horizonte | MG | Coletivos São Lucas LTDA | 16.669.681/0001-15 | Aquisição de Ônibus para Transporte Público Coletivo Urbano | Banco Mercedes Benz do Brasil S/A | R$ 15.390.000,00 |

@@ -35,7 +35,9 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 01 SP 98</p></td></tr><tr><td><p>II - membro: Aline Coelho Rocha Candolo, gastroenterologista, CRM 143531.</p></td></tr></table>
+I - Nº do SNT 1 02 01 SP 98
+
+II - membro: Aline Coelho Rocha Candolo, gastroenterologista, CRM 143531.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.869/SAS/MS, de 06 de dezembro de 2017, publicada no Diário Oficial da União nº 246, de 26 de dezembro de 2017, Seção 1, páginas 905, 906 e 907 o membro a seguir:
 
@@ -43,7 +45,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO NORTE
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 15 RN 02</p></td></tr><tr><td><p>II - membro: Anderson de Lima Martins, oftalmologista, CRM 6994.</p></td></tr></table>
+I - Nº do SNT 1 11 15 RN 02
+
+II - membro: Anderson de Lima Martins, oftalmologista, CRM 6994.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 267/SAS/MS, de 25 de fevereiro de 2019, publicada no Diário Oficial da União nº 42, de 28 de fevereiro de 2019, seção 1, página 158 os membros a seguir:
 
@@ -51,7 +55,11 @@ RIM: 24.08
 
 PARAÍBA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 17 PB 01</p></td></tr><tr><td><p>II - membro: Marcela Santos de Souza, infectologista, CRM 7629;</p></td></tr><tr><td><p>III - membro: Rafael Mourato Inácio da Silva, urologista, CRM 8795.</p></td></tr></table>
+I - Nº do SNT 1 01 17 PB 01
+
+II - membro: Marcela Santos de Souza, infectologista, CRM 7629;
+
+III - membro: Rafael Mourato Inácio da Silva, urologista, CRM 8795.
 
 **Art. 4º** Ficam incluídos na equipe de transplante habilitada pela Portaria nº 456/SAS/MS, de 3 de abril de 2019, publicada no Diário Oficial da União nº 70, de 11 de abril de 2019, seção 1, página 253 os membros a seguir:
 
@@ -59,7 +67,13 @@ PELE: 24.24
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 13 09 SP 49</p></td></tr><tr><td><p>II - membro: Pedro Soler Coltro, cirurgião plástico, CRM 112445;</p></td></tr><tr><td><p>III - membro: João Luís Gil Jorge, cirurgião plástico, CRM 134182;</p></td></tr><tr><td><p>IV - membro: Fernanda Bianco Correa, cirurgião plástica, CRM 164399.</p></td></tr></table>
+I - Nº do SNT 1 13 09 SP 49
+
+II - membro: Pedro Soler Coltro, cirurgião plástico, CRM 112445;
+
+III - membro: João Luís Gil Jorge, cirurgião plástico, CRM 134182;
+
+IV - membro: Fernanda Bianco Correa, cirurgião plástica, CRM 164399.
 
 **Art. 5º** Ficam incluídos na equipe de transplante habilitada pela Portaria nº 918/SAS/MS, de 21 de junho de 2018, publicada no Diário Oficial da União nº 128, de 05 de julho de 2018, seção 1, página 65 os membros a seguir:
 
@@ -67,7 +81,15 @@ RIM/PÂNCREAS: 24.05
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 31 18 RJ 20</p></td></tr><tr><td><p>II - membro: Camilla Cesar, cirurgiã geral, CRM 521064886;</p></td></tr><tr><td><p>III - membro: Camila Liberato Girão, cirurgiã geral, CRM 52977730;</p></td></tr><tr><td><p>III - membro: Leandro Savattone Pimentel, cirurgião geral, CRM 52892831;</p></td></tr><tr><td><p>IV - membro: Ronaldo Oliveira Andrade, cirurgião geral, CRM 52908525.</p></td></tr></table>
+I - Nº do SNT 1 31 18 RJ 20
+
+II - membro: Camilla Cesar, cirurgiã geral, CRM 521064886;
+
+III - membro: Camila Liberato Girão, cirurgiã geral, CRM 52977730;
+
+III - membro: Leandro Savattone Pimentel, cirurgião geral, CRM 52892831;
+
+IV - membro: Ronaldo Oliveira Andrade, cirurgião geral, CRM 52908525.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

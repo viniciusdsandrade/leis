@@ -23,11 +23,33 @@ O PRESIDENTE DO CONSELHO FEDERAL DE CONTABILIDADE, no uso de suas atribuições 
 
 **Art. 1º** Fica aprovado crédito adicional suplementar no orçamento do CFC para o exercício financeiro de 2024, no valor de R$ 950.000,00 (novecentos e cinquenta mil reais) para as seguintes rubricas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>950.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>950.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>950.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>950.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.010</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Medicina do Trabalho</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03</p></td>      <td rowspan="1" colspan="1"><p>Diárias</p></td>      <td rowspan="1" colspan="1"><p>800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.003</p></td>      <td rowspan="1" colspan="1"><p>Colaboradores - Diárias</p></td>      <td rowspan="1" colspan="1"><p>800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>950.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>950.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas Correntes</td><td>950.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>950.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>950.000,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>Serviços</td><td>150.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.010</td><td>Serviços de Medicina do Trabalho</td><td>150.000,00</td></tr>
+<tr><td>6.3.1.3.02.03</td><td>Diárias</td><td>800.000,00</td></tr>
+<tr><td>6.3.1.3.02.03.003</td><td>Colaboradores - Diárias</td><td>800.000,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>950.000,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>950.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>950.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>950.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>950.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>950.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.048</p></td>      <td rowspan="1" colspan="1"><p>Serviços Decorrentes de Contratos de Terceirização</p></td>      <td rowspan="1" colspan="1"><p>950.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das anulações</p></td>      <td rowspan="1" colspan="1"><p>950.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>950.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>950.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de Bens e Serviços</td><td>950.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>950.000,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>Serviços</td><td>950.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.048</td><td>Serviços Decorrentes de Contratos de Terceirização</td><td>950.000,00</td></tr>
+<tr><td colspan="2">Total das anulações</td><td>950.000,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor em 06 de junho de 2024.
 

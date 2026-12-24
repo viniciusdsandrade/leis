@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47770/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47770/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47770"
-sha256_texto: "804edaf18c2e00258ace3ea5929e51f7acd2097a8bb3cfdf1a89270160edb1e6"
+sha256_texto: "dbeb6dd752790ee5fab38f0129d4a48ed907a204f982e41636f1541768df4c44"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 293, de 8 de novembro de 2013
@@ -25,6 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso da atribuição
 
 Artigo único. Canceladas as inscrições no Cadastro de Pessoa Física (CPF) abaixo identificadas, tendo em vista a constatação de multiplicidade de inscrição, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td colspan="2">    <p>CONTRIBUINTE </p>    </td>    <td colspan="2">    <p>CPF </p>    </td>    <td colspan="2">    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td colspan="2">    <p>IVANILDO SITORSKI </p>    </td>    <td colspan="2">    <p>875.073.239-00 </p>    </td>    <td colspan="2">    <p>11089.720054/2013-10 </p>    </td>   </tr>   <tr>    <td colspan="2">    <p>IVANILDO SITORSKI </p>    </td>    <td colspan="2">    <p>875.225.869-68 </p>    </td>    <td colspan="2">    <p>11089.720054/2013-10 </p>    </td>   </tr>   <tr>    <td colspan="2">    <p>BENEDITO DE ASSIS LAURINDO </p>    </td>    <td colspan="2">    <p>468.735.389-49 </p>    </td>    <td colspan="2">    <p>11089.720056/2013-09 </p>    </td>   </tr>   <tr>    <td>    <p>PEDRO GARCIA DO NASCIMENTO </p>    </td>    <td colspan="2">    <p>725.465.659-15 </p>    </td>    <td colspan="2">    <p>11089.720057/2013-45 </p>    </td>    <td><p> </p></td>   </tr>   <tr>    <td>    <p>PEDRO GARCIA DO NASCIMENTO </p>    </td>    <td colspan="2">    <p>161.120.218-38 </p>    </td>    <td colspan="2">    <p>11089.720058/2013-90 </p>    </td>    <td><p> </p></td>   </tr>      <tr>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>   </tr>     </table>
+<table>
+<tr><td colspan="2">CONTRIBUINTE</td><td colspan="2">CPF</td><td colspan="2">PROCESSO</td></tr>
+<tr><td colspan="2">IVANILDO SITORSKI</td><td colspan="2">875.073.239-00</td><td colspan="2">11089.720054/2013-10</td></tr>
+<tr><td colspan="2">IVANILDO SITORSKI</td><td colspan="2">875.225.869-68</td><td colspan="2">11089.720054/2013-10</td></tr>
+<tr><td colspan="2">BENEDITO DE ASSIS LAURINDO</td><td colspan="2">468.735.389-49</td><td colspan="2">11089.720056/2013-09</td></tr>
+<tr><td>PEDRO GARCIA DO NASCIMENTO</td><td colspan="2">725.465.659-15</td><td colspan="2">11089.720057/2013-45</td><td></td></tr>
+<tr><td>PEDRO GARCIA DO NASCIMENTO</td><td colspan="2">161.120.218-38</td><td colspan="2">11089.720058/2013-90</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ARTHUR CEZAR ROCHA CAZELLA

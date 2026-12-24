@@ -29,6 +29,8 @@ P R O T O C O L O
 
 “ANEXO ÚNICO
 
-<table><tr><td>      <p>                              ITEM      </p>     </td>     <td>      <p>       CÓDIGO NCM/SH      </p>     </td>     <td>      <p>       DESCRIÇÃO      </p>     </td>     <td>      <p>       MVA-ST ORIGINAL (%)      </p>     </td>    </tr><tr><td>      <p>       1      </p>     </td>     <td>      <p>       9503.00      </p>     </td>     <td>      <p>       Triciclos, patinetes, carros de pedais e outros    brinquedos semelhantes de rodas; carrinhos para bonecos, bonecos, outros    brinquedos, modelos reduzidos e modelos semelhantes para divertimento, mesmo    animados, e quebra-cabeças (“puzzles”) de qualquer tipo.      </p>     </td>     <td>      <p>               75,89        </p><p></p>                  </td>    </tr></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO | MVA-ST ORIGINAL (%) |
+| --- | --- | --- | --- |
+| 1 | 9503.00 | Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos, bonecos, outros brinquedos, modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e quebra-cabeças (“puzzles”) de qualquer tipo. | 75,89 |
 
 **Cláusula segunda** Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.

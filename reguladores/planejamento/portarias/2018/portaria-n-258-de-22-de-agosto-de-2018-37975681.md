@@ -33,4 +33,9 @@ AMPLIAÇÃO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>24000</p></td><td><p>Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>100.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>100.000.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>100.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>100.000.000</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 24000 | Ministério da Ciência, Tecnologia, Inovações e Comunicações | 100.000.000 | 0 | 0 | 0 | 100.000.000 |
+|  | TOTAL | 100.000.000 | 0 | 0 | 0 | 100.000.000 |

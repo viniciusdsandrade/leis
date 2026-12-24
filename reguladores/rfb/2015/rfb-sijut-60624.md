@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60624/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60624/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60624"
-sha256_texto: "d84f5c205f9f32d703dd24cc7bb45e1eb9928095c53691a9b81e079b36a510ff"
+sha256_texto: "3547591595914468f7b4388ce404c295d726259f7bfd0e9fa393cfad9d4a9042"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BAU nº 4, de 26 de janeiro de 2015
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM BAURU/SP, no uso das atrib
 
 Art. 1º- Declarar nula a inscrição no CPF do Ministério da Fazenda do contribuinte indicado abaixo por constatação de fraude na sua obtenção:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Contribuinte</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>Processo  				Administrativo</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>MAURÍCIO  				FARIAS DOS SANTOS</p>  			</td>  			<td>  				<p>479.050.518-97</p>  			</td>  			<td>  				<p>10845.726053/2014-80</p>  			</td>  		</tr>  	</table>
+| Contribuinte | CPF | Processo Administrativo |
+| --- | --- | --- |
+| MAURÍCIO FARIAS DOS SANTOS | 479.050.518-97 | 10845.726053/2014-80 |
 
 **Art. 2º** - Este Ato Declaratório entra em vigor na data da sua publicação.
 

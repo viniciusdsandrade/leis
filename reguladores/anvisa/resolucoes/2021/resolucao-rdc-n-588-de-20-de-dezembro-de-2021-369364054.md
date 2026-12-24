@@ -119,13 +119,30 @@ Diretora-Presidente Substituta
 
 ALTERAÇÕES NA AUTORIZAÇÃO DE USO DO ADITIVO GLICOSÍDEOS DE ESTEVIOL NO ANEXO I DA RESOLUÇÃO DE DIRETORIA COLEGIADA - RDC Nº 239, DE 2018.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>14.1 SUPLEMENTOS ALIMENTARES LÍQUIDOS (INCLUSIVE SUSPENSÕES, SOLUÇÕES, XAROPES, EMULSÕES E CONTEÚDO LÍQUIDO DE CÁPSULAS GELATINOSAS)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Função</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>INS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nome</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Limite máximo (g/100ml)</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Notas</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorantes</p></td>      <td rowspan="1" colspan="1"><p>960</p></td>      <td rowspan="1" colspan="1"><p>Glicosídeos de esteviol</p></td>      <td rowspan="1" colspan="1"><p>0,024</p></td>      <td rowspan="1" colspan="1"><p>Não permitido para conteúdo líquido de cápsulas.</p><p>Como esteviol, equivalente a 0,06 g/100 ml de glicosídeos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>14.2.1 SUPLEMENTOS ALIMENTARES SÓLIDOS E SEMISSÓLIDOS (INCLUSIVE COMPRIMIDOS, GOMAS, DRÁGEAS, TABLETES, CÁPSULAS, CÁPSULAS GELATINOSAS, GÉIS, CREMES, PÓS, GRANULADOS, PASTILHAS E FORMAS MASTIGÁVEIS)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Função</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>INS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nome</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Limite máximo (g/100g)</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Notas</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorantes</p></td>      <td rowspan="1" colspan="1"><p>960</p></td>      <td rowspan="1" colspan="1"><p>Glicosídeos de Esteviol</p></td>      <td rowspan="1" colspan="1"><p>0,024</p></td>      <td rowspan="1" colspan="1"><p>Não permitido em cápsulas, cápsulas gelatinosas, comprimidos e drágeas, com exceção das formas mastigáveis ou sublinguais.</p><p>Como esteviol, equivalente a 0,06 g/100 g de glicosídeos.</p><p>Para suplementos nas formas mastigáveis e sublinguais, aplica-se o limite máximo de 0,25 g/100 g de esteviol, equivalente a 0,625 g/100 g de glicosídeos.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>14.1 SUPLEMENTOS ALIMENTARES LÍQUIDOS (INCLUSIVE SUSPENSÕES, SOLUÇÕES, XAROPES, EMULSÕES E CONTEÚDO LÍQUIDO DE CÁPSULAS GELATINOSAS)</strong></td></tr>
+<tr><td><strong>Função</strong></td><td><strong>INS</strong></td><td><strong>Nome</strong></td><td><strong>Limite máximo (g/100ml)</strong></td><td><strong>Notas</strong></td></tr>
+<tr><td>Edulcorantes</td><td>960</td><td>Glicosídeos de esteviol</td><td>0,024</td><td>Não permitido para conteúdo líquido de cápsulas.<br>Como esteviol, equivalente a 0,06 g/100 ml de glicosídeos.</td></tr>
+<tr><td colspan="5"><strong>14.2.1 SUPLEMENTOS ALIMENTARES SÓLIDOS E SEMISSÓLIDOS (INCLUSIVE COMPRIMIDOS, GOMAS, DRÁGEAS, TABLETES, CÁPSULAS, CÁPSULAS GELATINOSAS, GÉIS, CREMES, PÓS, GRANULADOS, PASTILHAS E FORMAS MASTIGÁVEIS)</strong></td></tr>
+<tr><td><strong>Função</strong></td><td><strong>INS</strong></td><td><strong>Nome</strong></td><td><strong>Limite máximo (g/100g)</strong></td><td><strong>Notas</strong></td></tr>
+<tr><td>Edulcorantes</td><td>960</td><td>Glicosídeos de Esteviol</td><td>0,024</td><td>Não permitido em cápsulas, cápsulas gelatinosas, comprimidos e drágeas, com exceção das formas mastigáveis ou sublinguais.<br>Como esteviol, equivalente a 0,06 g/100 g de glicosídeos.<br>Para suplementos nas formas mastigáveis e sublinguais, aplica-se o limite máximo de 0,25 g/100 g de esteviol, equivalente a 0,625 g/100 g de glicosídeos.</td></tr>
+</table>
 
 ## ANEXO II
 
 ALTERAÇÕES NA AUTORIZAÇÃO DE USO DO ADITIVO GLICOSÍDEOS DE ESTEVIOL NO ANEXO DA RESOLUÇÃO DE DIRETORIA COLEGIADA - RDC Nº 18, DE 2008.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>INS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Aditivo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Alimento</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Limite máximo g/100g ou g/100mL</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>960</p></td>      <td rowspan="1" colspan="1"><p>Glicosídeos de esteviol</p></td>      <td rowspan="1" colspan="1"><p>Alimentos e bebidas para controle de peso</p></td>      <td rowspan="1" colspan="1"><p>0,024 (10)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Alimentos e bebidas para dietas com ingestão controlada de açúcares</p></td>      <td rowspan="1" colspan="1"><p>0,024 (10)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Alimentos e bebidas para dietas com restrição de açúcares</p></td>      <td rowspan="1" colspan="1"><p>0,024 (10)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Alimentos e bebidas com informação nutricional complementar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Com substituição total de açúcares</p></td>      <td rowspan="1" colspan="1"><p>0,024 (7) (10)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Com substituição parcial de açúcares</p></td>      <td rowspan="1" colspan="1"><p>0,0180 (11)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>INS</strong></td><td><strong>Aditivo</strong></td><td><strong>Alimento</strong></td><td><strong>Limite máximo g/100g ou g/100mL</strong></td></tr>
+<tr><td>960</td><td>Glicosídeos de esteviol</td><td>Alimentos e bebidas para controle de peso</td><td>0,024 (10)</td></tr>
+<tr><td></td><td></td><td>Alimentos e bebidas para dietas com ingestão controlada de açúcares</td><td>0,024 (10)</td></tr>
+<tr><td></td><td></td><td>Alimentos e bebidas para dietas com restrição de açúcares</td><td>0,024 (10)</td></tr>
+<tr><td></td><td></td><td colspan="2">Alimentos e bebidas com informação nutricional complementar</td></tr>
+<tr><td></td><td></td><td>Com substituição total de açúcares</td><td>0,024 (7) (10)</td></tr>
+<tr><td></td><td></td><td>Com substituição parcial de açúcares</td><td>0,0180 (11)</td></tr>
+</table>
 
 (7) Para gomas de mascar, aplica-se o limite máximo de 0,35 g/100 g de esteviol, correspondente a 0,875 g/100 g de glicosídeos, e, para micro pastilhas de sabor intenso, aplica-se o limite máximo de 0,6 g/100 g de esteviol, correspondente a 1,5 g/ 100 g de glicosídeos, respectivamente.
 
@@ -137,10 +154,41 @@ ALTERAÇÕES NA AUTORIZAÇÃO DE USO DO ADITIVO GLICOSÍDEOS DE ESTEVIOL NO ANEX
 
 INCLUSÃO DE ADITIVOS ALIMENTARES NAS SUBCATEGORIAS I, II E III DO ANEXO DA RESOLUÇÃO DE DIRETORIA COLEGIADA - RDC Nº 8, DE 2013.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>I. Frutas in natura (embaladas e com tratamento de superfície)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>INS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Aditivo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Limite máximo (g/100g ou g/100ml) (1)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>ACIDULANTE/ REGULADOR DE ACIDEZ</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>330</p></td>      <td rowspan="1" colspan="1"><p>Ácido cítrico</p></td>      <td rowspan="1" colspan="1"><p>0,00002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>CONSERVADOR</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>202</p></td>      <td rowspan="1" colspan="1"><p>Sorbato de potássio</p></td>      <td rowspan="1" colspan="1"><p>0,00006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>211</p></td>      <td rowspan="1" colspan="1"><p>Benzoato de sódio</p></td>      <td rowspan="1" colspan="1"><p>0,00002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>ESPESSANTE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>422</p></td>      <td rowspan="1" colspan="1"><p>Glicerina</p></td>      <td rowspan="1" colspan="1"><p>0,0004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>GLACEANTE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1203</p></td>      <td rowspan="1" colspan="1"><p>Álcool polivinílico</p></td>      <td rowspan="1" colspan="1"><p>0,0035</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>II. Geleia de fruta e geleia de mocotó</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>INS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Aditivo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Limite máximo (g/100g ou g/100ml)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>CORANTE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>160a</p></td>      <td rowspan="1" colspan="1"><p>Betacaroteno derivado de<strong>Blakeslea trispora</strong></p></td>      <td rowspan="1" colspan="1"><p>0,008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>III. Doces de frutas e ou de vegetais</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>INS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Aditivo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Limite máximo (g/100g ou g/100ml)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>CORANTE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>160a</p></td>      <td rowspan="1" colspan="1"><p>Betacaroteno derivado de<strong>Blakeslea trispora</strong></p></td>      <td rowspan="1" colspan="1"><p>0,008</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3"><strong>I. Frutas in natura (embaladas e com tratamento de superfície)</strong></td></tr>
+<tr><td><strong>INS</strong></td><td><strong>Aditivo</strong></td><td><strong>Limite máximo (g/100g ou g/100ml) (1)</strong></td></tr>
+<tr><td colspan="3"><strong>ACIDULANTE/ REGULADOR DE ACIDEZ</strong></td></tr>
+<tr><td>330</td><td>Ácido cítrico</td><td>0,00002</td></tr>
+<tr><td colspan="3"><strong>CONSERVADOR</strong></td></tr>
+<tr><td>202</td><td>Sorbato de potássio</td><td>0,00006</td></tr>
+<tr><td>211</td><td>Benzoato de sódio</td><td>0,00002</td></tr>
+<tr><td colspan="3"><strong>ESPESSANTE</strong></td></tr>
+<tr><td>422</td><td>Glicerina</td><td>0,0004</td></tr>
+<tr><td colspan="3"><strong>GLACEANTE</strong></td></tr>
+<tr><td>1203</td><td>Álcool polivinílico</td><td>0,0035</td></tr>
+<tr><td colspan="3"><strong>II. Geleia de fruta e geleia de mocotó</strong></td></tr>
+<tr><td><strong>INS</strong></td><td><strong>Aditivo</strong></td><td><strong>Limite máximo (g/100g ou g/100ml)</strong></td></tr>
+<tr><td colspan="3"><strong>CORANTE</strong></td></tr>
+<tr><td>160a</td><td>Betacaroteno derivado de<strong>Blakeslea trispora</strong></td><td>0,008</td></tr>
+<tr><td colspan="3"><strong>III. Doces de frutas e ou de vegetais</strong></td></tr>
+<tr><td><strong>INS</strong></td><td><strong>Aditivo</strong></td><td><strong>Limite máximo (g/100g ou g/100ml)</strong></td></tr>
+<tr><td colspan="3"><strong>CORANTE</strong></td></tr>
+<tr><td>160a</td><td>Betacaroteno derivado de<strong>Blakeslea trispora</strong></td><td>0,008</td></tr>
+</table>
 
 ## ANEXO IV
 
 ALTERAÇÕES NA AUTORIZAÇÃO DE USO DOS ADITIVOS CARBONATO DE CÁLCIO E BICARBONATO DE SÓDIO NA TABELA I DO ANEXO DA RESOLUÇÃO DE DIRETORIA COLEGIADA - RDC Nº 45, DE 2010.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>Aditivos autorizados para uso segundo as Boas Práticas de Fabricação (BPF), com suas respectivas classes funcionais (em ordem de INS)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>INS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nome do aditivo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Classes funcionais (*)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>170i</p></td>      <td rowspan="1" colspan="1"><p>Carbonato de cálcio</p></td>      <td rowspan="1" colspan="1"><p>ANAH/COL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>500ii</p></td>      <td rowspan="1" colspan="1"><p>Bicarbonato de sódio, carbonato ácido de sódio</p></td>      <td rowspan="1" colspan="1"><p>ACREG/RAI/ANAH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>Aditivos autorizados para uso segundo as Boas Práticas de Fabricação (BPF), com suas respectivas classes funcionais (em ordem alfabética)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>INS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nome do aditivo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Classes funcionais (*)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>500ii</p></td>      <td rowspan="1" colspan="1"><p>Bicarbonato de sódio, carbonato ácido de sódio</p></td>      <td rowspan="1" colspan="1"><p>ACREG/RAI/ANAH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>170i</p></td>      <td rowspan="1" colspan="1"><p>Carbonato de cálcio</p></td>      <td rowspan="1" colspan="1"><p>ANAH/COL</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3"><strong>Aditivos autorizados para uso segundo as Boas Práticas de Fabricação (BPF), com suas respectivas classes funcionais (em ordem de INS)</strong></td></tr>
+<tr><td><strong>INS</strong></td><td><strong>Nome do aditivo</strong></td><td><strong>Classes funcionais (*)</strong></td></tr>
+<tr><td>170i</td><td>Carbonato de cálcio</td><td>ANAH/COL</td></tr>
+<tr><td>500ii</td><td>Bicarbonato de sódio, carbonato ácido de sódio</td><td>ACREG/RAI/ANAH</td></tr>
+<tr><td colspan="3"><strong>Aditivos autorizados para uso segundo as Boas Práticas de Fabricação (BPF), com suas respectivas classes funcionais (em ordem alfabética)</strong></td></tr>
+<tr><td><strong>INS</strong></td><td><strong>Nome do aditivo</strong></td><td><strong>Classes funcionais (*)</strong></td></tr>
+<tr><td>500ii</td><td>Bicarbonato de sódio, carbonato ácido de sódio</td><td>ACREG/RAI/ANAH</td></tr>
+<tr><td>170i</td><td>Carbonato de cálcio</td><td>ANAH/COL</td></tr>
+</table>

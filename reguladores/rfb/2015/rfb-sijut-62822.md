@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62822/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62822/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62822"
-sha256_texto: "ce89f6ecdff167a8c0e67799ed16a9d5450ec5275d5851a41f8ab17e91218bd2"
+sha256_texto: "a0b96fa6d5bb8b6f42f2afe60f0f9edf5bfe59edc9312319626138345ac6445a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LAG nº 2, de 27 de março de 2015
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM LAGES, no uso das suas atribuições 
 
 Artigo Único. Declarar, com fundamento no art. 3º da IN SRF Nº 1.432, de 26 de dezembro de 2013, CONCEDIDO o REQUERIMENTO DE INCLUSÃO DE NOVOS PRODUTOS AO REGISTRO ESPECIAL DE PRODUTOR, sob o número 09205/008, referente ao estabelecimento da empresa SANJO – COOPERATIVA AGRÍCOLA DE SÃO JOAQUIM, CNPJ nº 01.587.541/0001-20, situado à Av. Irineu Bornhausen, 677, São Joaquim (SC).
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PRODUTO</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			DO RECIPIENTE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Fino Tinto Seco Malbec</p>  		</td>  		<td>  			<p>HELIADES</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Moscatel Espumante</p>  		</td>  		<td>  			<p>HELIOS</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  </table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE |
+| --- | --- | --- |
+| Vinho Fino Tinto Seco Malbec | HELIADES | 750 ml |
+| Vinho Moscatel Espumante | HELIOS | 750 ml |
 
 CARLOS ALBERTO PADLIPSKAS

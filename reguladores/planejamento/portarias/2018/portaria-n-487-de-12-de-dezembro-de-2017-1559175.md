@@ -29,7 +29,12 @@ AMPLIAÇÃO DOS VALORES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Demais</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas </p></td><td><p>Outras</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p> </p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais </p></td><td><p>Bancada </p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>22000</p></td><td><p>Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>17.079.000</p></td><td><p>17.079.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p> TOTAL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>17.079.000</p></td><td><p>17.079.000</p></td></tr></table>
+| Órgão | Demais |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Outras | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 22000 | Ministério da Agricultura, Pecuária e Abastecimento | 0 | 0 | 0 | 17.079.000 | 17.079.000 |
+|  | TOTAL | 0 | 0 | 0 | 17.079.000 | 17.079.000 |
 
 ESTEVES PEDRO COLNAGO JUNIOR
 

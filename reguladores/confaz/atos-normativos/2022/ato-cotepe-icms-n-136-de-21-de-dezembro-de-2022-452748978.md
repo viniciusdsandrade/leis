@@ -27,7 +27,12 @@ Art. O item 19 fica acrescido ao campo referente ao Estado do Rio de Janeiro do 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Unidade Federada: RIO DE JANEIRO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>19.246.634/0004-08</p></td>      <td rowspan="1" colspan="1"><p>12.123.710</p></td>      <td rowspan="1" colspan="1"><p>CNOCC PETROLEUM BRASIL LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>19</td><td>RJ</td><td>19.246.634/0004-08</td><td>12.123.710</td><td>CNOCC PETROLEUM BRASIL LTDA</td></tr>
+</table>
 
 ".
 

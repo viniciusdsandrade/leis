@@ -37,11 +37,15 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética e Histocompatibilidade do Departamento de Genética da UFPR - LIGH</p></td><td><p>CNPJ: 75.095.679/001-49</p><p>CNES: 0016586</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética e Histocompatibilidade do Departamento de Genética da UFPR - LIGH | CNPJ: 75.095.679/001-49<br>CNES: 0016586 |
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética - Equipe Técnica de Imunologia -</p><p>Instituto Lauro de Souza Lima Bauru</p></td><td><p>CNPJ: 46.374.500/0017-51</p><p>CNES: 2790734</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética - Equipe Técnica de Imunologia -<br>Instituto Lauro de Souza Lima Bauru | CNPJ: 46.374.500/0017-51<br>CNES: 2790734 |
 
 **Art. 2º** Ficam recadastrados os estabelecimentos de saúde a seguir relacionados, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -49,11 +53,15 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética e Histocompatibilidade do Departamento de Genética da UFPR - LIGH</p></td><td><p>CNPJ: 75.095.679/001-49</p><p>CNES: 0016586</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética e Histocompatibilidade do Departamento de Genética da UFPR - LIGH | CNPJ: 75.095.679/001-49<br>CNES: 0016586 |
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética - Equipe Técnica de Imunologia -</p><p>Instituto Lauro de Souza Lima Bauru</p></td><td><p>CNPJ: 46.374.500/0017-51</p><p>CNES: 2790734</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética - Equipe Técnica de Imunologia -<br>Instituto Lauro de Souza Lima Bauru | CNPJ: 46.374.500/0017-51<br>CNES: 2790734 |
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

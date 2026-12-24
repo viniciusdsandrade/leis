@@ -63,4 +63,8 @@ ADEILSON CAVALCANTE
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>CONCEICAO DO COITE</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000221454201800</p></td><td><p>28710007</p></td><td><p>360.601,00</p></td><td><p>360.601,00</p></td><td><p>10122201545250029</p></td></tr><tr><td><p>RN</p></td><td><p>SERRA DE SAO BENTO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE SERRA DE SAO BENTO/RN</p></td><td><p>36000221534201800</p></td><td><p>38060011</p></td><td><p>150.000,00</p></td><td><p>150.000,00</p></td><td><p>10122201545250024</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>510.601,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | CONCEICAO DO COITE | FUNDO MUNICIPAL DE SAUDE | 36000221454201800 | 28710007 | 360.601,00 | 360.601,00 | 10122201545250029 |
+| RN | SERRA DE SAO BENTO | FUNDO MUNICIPAL DE SAUDE DE SERRA DE SAO BENTO/RN | 36000221534201800 | 38060011 | 150.000,00 | 150.000,00 | 10122201545250024 |
+| TOTAL | 2 PROPOSTAS |  | 510.601,00 |  |  |  |  |

@@ -33,13 +33,37 @@ Considerando o que consta do Processo nº 0052600.005824/2020-62, resolve:
 
 Tabela 1
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Ato público de liberação</p></td><td rowspan="1" colspan="1"><p>Prazo máximo (dias)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Anuência para importação</p></td><td rowspan="1" colspan="1"><p>30</p></td></tr><tr><td rowspan="1" colspan="1"><p>Registro de objetos</p></td><td rowspan="1" colspan="1"><p>55</p></td></tr><tr><td rowspan="1" colspan="1"><p>Registro de declaração do fornecedor - Serviço</p></td><td rowspan="1" colspan="1"><p>100</p></td></tr><tr><td rowspan="1" colspan="1"><p>Aprovação de modelo de instrumento de medição</p></td><td rowspan="1" colspan="1"><p>150</p></td></tr><tr><td rowspan="1" colspan="1"><p>Autorização para fins de reparo e manutenção de instrumentos de medição regulamentados</p></td><td rowspan="1" colspan="1"><p>60</p></td></tr></table>
+| Ato público de liberação | Prazo máximo (dias) |
+| --- | --- |
+| Anuência para importação | 30 |
+| Registro de objetos | 55 |
+| Registro de declaração do fornecedor - Serviço | 100 |
+| Aprovação de modelo de instrumento de medição | 150 |
+| Autorização para fins de reparo e manutenção de instrumentos de medição regulamentados | 60 |
 
 **Art. 2º** Dar nova redação à tabela 2 da Portaria Inmetro n.º 35, de 29 de janeiro de 2020, que passa a vigorar com a seguinte redação:
 
 Tabela 2
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Atos</p></td></tr><tr><td rowspan="1" colspan="1"><p>Acreditação</p></td></tr><tr><td rowspan="1" colspan="1"><p>Calibração de Instrumento de Medição</p></td></tr><tr><td rowspan="1" colspan="1"><p>Desenvolvimento, Preparação e Certificação de Materiais de Referência</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ensaio de Produto</p></td></tr><tr><td rowspan="1" colspan="1"><p>Organização de Ensaio de Proficiência e Comparações Interlaboratoriais</p></td></tr><tr><td rowspan="1" colspan="1"><p>Verificação Inicial de Instrumento de Medição</p></td></tr><tr><td rowspan="1" colspan="1"><p>Verificação Subsequente de Instrumento de Medição</p></td></tr><tr><td rowspan="1" colspan="1"><p>Autorização para Declaração de Conformidade em Substituição à Verificação Inicial pelo Fabricante</p></td></tr><tr><td rowspan="1" colspan="1"><p>Autorização para Declaração de Conformidade em Substituição à Verificação Inicial pelo Importador ou Reparador</p></td></tr></table>
+Atos
+
+Acreditação
+
+Calibração de Instrumento de Medição
+
+Desenvolvimento, Preparação e Certificação de Materiais de Referência
+
+Ensaio de Produto
+
+Organização de Ensaio de Proficiência e Comparações Interlaboratoriais
+
+Verificação Inicial de Instrumento de Medição
+
+Verificação Subsequente de Instrumento de Medição
+
+Autorização para Declaração de Conformidade em Substituição à Verificação Inicial pelo Fabricante
+
+Autorização para Declaração de Conformidade em Substituição à Verificação Inicial pelo Importador ou Reparador
 
 **Art. 3º** Esta portaria entra em vigor na data de publicação no Diário Oficial da União.
 

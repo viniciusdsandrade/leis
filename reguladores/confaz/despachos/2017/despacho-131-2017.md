@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais-POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Instituto Adventista de Ensino</p> </td> <td> <p> </p> <p>43.586.056/0024-79</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0972017, nome: ACS - Adventist Commercial System - PAF, versão: 3.0.0.0  , código MD-5: C7835682F7E32418E2AE62BCE0038187 *WINACSPAF</p> </td> </tr><tr><td> <p> </p> <p>SHX Informática Ltda</p> </td> <td> <p> </p> <p>71.827.349.0001.40</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0942017, nome: GIX, versão: 2.270   , código MD-5:</p> <p>DC3433A5DE1C2738ABCA46B5A79C4631 *PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Instituto Adventista de Ensino | 43.586.056/0024-79 | Laudo de Análise Funcional de PAF-ECF número: POL0972017, nome: ACS - Adventist Commercial System - PAF, versão: 3.0.0.0 , código MD-5: C7835682F7E32418E2AE62BCE0038187 \*WINACSPAF |
+| SHX Informática Ltda | 71.827.349.0001.40 | Laudo de Análise Funcional de PAF-ECF número: POL0942017, nome: GIX, versão: 2.270 , código MD-5:<br>DC3433A5DE1C2738ABCA46B5A79C4631 \*PDV |
 
 2.Pontifícia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>LINX SISTEMAS E CONSULTORIA  LTDA</p> </td> <td> <p> </p> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0052017, nome:</p> <p>PRISMA, versão: 4028, código MD-5:</p> <p>F77A869D7AAC73A6A1A48A64E7BB9A15</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: PSP0052017, nome:<br>PRISMA, versão: 4028, código MD-5:<br>F77A869D7AAC73A6A1A48A64E7BB9A15 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA.

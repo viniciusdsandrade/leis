@@ -23,7 +23,10 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Ficam excluídos do Anexo da Portaria nº 416/GM/MS, de 23 de fevereiro de 2018, os seguintes municípios:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td><td><p>CNES</p></td><td><p>Estabelecimentos de Saúde</p></td><td><p>(IAE-PI) Valor anual a ser deduzido do Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar</p></td><td><p>Portaria Contratualização</p></td></tr><tr><td><p>BA</p></td><td><p>ILHÉUS</p></td><td><p>291360</p></td><td><p>MUNICIPAL</p></td><td><p>2802112</p></td><td><p>HOSPITAL SÃO JOSE MATERNIDADE SANTA HELENA</p></td><td><p>33.600,00</p></td><td><p>PRT nº 2.486/GM/MS, 02/10/2007</p></td></tr><tr><td><p>BA</p></td><td><p>SALVADOR</p></td><td><p>292740</p></td><td><p>MUNICIPAL</p></td><td><p>0003808</p></td><td><p>HOSPITAL SÃO RAFAEL</p></td><td><p>124.332,00</p></td><td><p>PRT nº 2.345/GM/MS, 10/10/2012</p></td></tr></table>
+| UF | Município | IBGE | Gestão | CNES | Estabelecimentos de Saúde | (IAE-PI) Valor anual a ser deduzido do Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar | Portaria Contratualização |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | ILHÉUS | 291360 | MUNICIPAL | 2802112 | HOSPITAL SÃO JOSE MATERNIDADE SANTA HELENA | 33.600,00 | PRT nº 2.486/GM/MS, 02/10/2007 |
+| BA | SALVADOR | 292740 | MUNICIPAL | 0003808 | HOSPITAL SÃO RAFAEL | 124.332,00 | PRT nº 2.345/GM/MS, 10/10/2012 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos financeiros a partir da 3ª (terceira) parcela de 2018.
 

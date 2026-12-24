@@ -21,7 +21,18 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA-ANCINE, no uso das atribuiç
 
 **Art. 1º** Divulgar a relação das empresas selecionadas, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Sunny Side of the Doc", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE nº27-E de 15 de janeiro de 2019, conforme abaixo discriminado, na ordem de pontuação conferida segundo os critérios do regulamento do Programa de Apoio à Participação Brasileira em Eventos Internacionais 2019:
 
-<table><tr></tr><tr><td><p></p><p>PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA</p><p>EM EVENTOS INTERNACIONAIS 2019</p><p></p><p>SUNNY SIDE OF THE DOC</p></td></tr><tr><td><p></p><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p><p></p></td></tr><tr><td><p>1</p></td><td><p>Prosperidade Comunicação e Filmes Ltda.</p></td></tr><tr><td><p>2</p></td><td><p>Eder San Júnior Cinematográfica e Arte Ltda.</p></td></tr><tr><td><p>3</p></td><td><p>Duo2.TV Ltda.</p></td></tr><tr><td><p>4</p></td><td><p>Filmart Produções Artísticas Ltda.</p></td></tr><tr><td><p>5</p></td><td><p>Terra Firma Produções Cinematográficas Ltda. - ME</p></td></tr><tr><td><p>6</p></td><td><p>Salamanca Filmes Ltda.</p></td></tr><tr><td><p>7</p></td><td><p>Centelha Filmes e Produções Culturais Ltda. - ME</p></td></tr><tr><td><p>8</p></td><td><p>Feel Filmes e Produções Ltda.</p></td></tr><tr><td><p>9</p></td><td><p>RJ Serviços Cine Group Ltda.</p></td></tr></table>
+| PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS INTERNACIONAIS 2019<br>SUNNY SIDE OF THE DOC |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Prosperidade Comunicação e Filmes Ltda. |
+| 2 | Eder San Júnior Cinematográfica e Arte Ltda. |
+| 3 | Duo2.TV Ltda. |
+| 4 | Filmart Produções Artísticas Ltda. |
+| 5 | Terra Firma Produções Cinematográficas Ltda. - ME |
+| 6 | Salamanca Filmes Ltda. |
+| 7 | Centelha Filmes e Produções Culturais Ltda. - ME |
+| 8 | Feel Filmes e Produções Ltda. |
+| 9 | RJ Serviços Cine Group Ltda. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

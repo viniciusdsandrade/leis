@@ -27,4 +27,6 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>PROCESSO</p> 			</td> 			<td> 			<p>NOME</p> 			</td> 			<td> 			<p>RMS</p> 			</td> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25000.183284/2016-67</p> 			</td> 			<td> 			<p>ARISLEY MACHADO RICART</p> 			</td> 			<td> 			<p>3300865</p> 			</td> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>TERESÓPOLIS/RJ</p> 			</td> 		</tr> 	</tbody> </table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.183284/2016-67 | ARISLEY MACHADO RICART | 3300865 | RJ | TERESÓPOLIS/RJ |

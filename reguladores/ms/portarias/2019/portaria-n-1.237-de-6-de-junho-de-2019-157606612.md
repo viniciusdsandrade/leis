@@ -31,7 +31,13 @@ Considerando as documentações apresentadas pelo Estado da Bahia no SAIPS nº 1
 
 **Art. 1º** Fica habilitado o Hospital Universitário Professor Edgard Santos - CNES 0003816, localizado no Município de Salvador (BA), nos seguintes códigos:
 
-<table><tr></tr><tr><td><p>35.07</p></td><td><p>Serviço de Referência em Doenças Raras - Eixo I Doença Rara de Origem Genética: 1 - Anomalias congênitas ou de manifestação tardia;</p></td></tr><tr><td><p>35.08</p></td><td><p>Serviço de Referência em Doenças Raras - Eixo I - Doença Rara de Origem Genética: 2 - Deficiência intelectual associada a Doenças Raras;</p></td></tr><tr><td><p>35.09</p></td><td><p>Serviço de Referência em Doenças Raras - Eixo I - Doença Rara de Origem Genética: 3 - Erro Inato do Metabolismo;</p></td></tr><tr><td><p>35.10</p></td><td><p>Serviço de Referencia - Eixo II - Doença Rara de origem não Genética 3 - Doenças Raras Autoimune</p></td></tr><tr><td><p>35.11</p></td><td><p>Serviço de Referencia - Eixo II - Doença Rara de origem não Genética 2 - Doenças Raras Inflamatórias;</p></td></tr><tr><td><p>35.12</p></td><td><p>Serviço de Referencia - Eixo II - Doença Rara de origem não Genética 1 - Deficiência Intelectual.</p></td></tr></table>
+| 35.07 | Serviço de Referência em Doenças Raras - Eixo I Doença Rara de Origem Genética: 1 - Anomalias congênitas ou de manifestação tardia; |
+| --- | --- |
+| 35.08 | Serviço de Referência em Doenças Raras - Eixo I - Doença Rara de Origem Genética: 2 - Deficiência intelectual associada a Doenças Raras; |
+| 35.09 | Serviço de Referência em Doenças Raras - Eixo I - Doença Rara de Origem Genética: 3 - Erro Inato do Metabolismo; |
+| 35.10 | Serviço de Referencia - Eixo II - Doença Rara de origem não Genética 3 - Doenças Raras Autoimune |
+| 35.11 | Serviço de Referencia - Eixo II - Doença Rara de origem não Genética 2 - Doenças Raras Inflamatórias; |
+| 35.12 | Serviço de Referencia - Eixo II - Doença Rara de origem não Genética 1 - Deficiência Intelectual. |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 497.760,00 (quatrocentos e noventa e sete mil, setecentos e sessenta reais) a serem disponibilizados ao Estado da Bahia, por meio do Fundo de Ações Estratégicas e Compensação-FAEC, no valor mensal correspondente a 1/12 (um doze avos).
 

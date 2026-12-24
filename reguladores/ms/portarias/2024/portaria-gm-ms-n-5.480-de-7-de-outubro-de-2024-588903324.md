@@ -39,4 +39,12 @@ SWEDENBERGER DO NASCIMENTO BARBOSA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Anori</p></td>      <td rowspan="1" colspan="1"><p>130010</p></td>      <td rowspan="1" colspan="1"><p>R$ 77.709,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Benjamin Constant</p></td>      <td rowspan="1" colspan="1"><p>130060</p></td>      <td rowspan="1" colspan="1"><p>R$ 128.401,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Beruri</p></td>      <td rowspan="1" colspan="1"><p>130063</p></td>      <td rowspan="1" colspan="1"><p>R$ 51.403,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Itapiranga</p></td>      <td rowspan="1" colspan="1"><p>130200</p></td>      <td rowspan="1" colspan="1"><p>R$ 39.267,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Maraã</p></td>      <td rowspan="1" colspan="1"><p>130280</p></td>      <td rowspan="1" colspan="1"><p>R$ 62.486,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>São Sebastião do Uatumã</p></td>      <td rowspan="1" colspan="1"><p>130395</p></td>      <td rowspan="1" colspan="1"><p>R$ 63.586,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Silves</p></td>      <td rowspan="1" colspan="1"><p>130400</p></td>      <td rowspan="1" colspan="1"><p>R$ 62.783,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | Total |
+| --- | --- | --- | --- |
+| AM | Anori | 130010 | R$ 77.709,00 |
+| AM | Benjamin Constant | 130060 | R$ 128.401,00 |
+| AM | Beruri | 130063 | R$ 51.403,00 |
+| AM | Itapiranga | 130200 | R$ 39.267,00 |
+| AM | Maraã | 130280 | R$ 62.486,00 |
+| AM | São Sebastião do Uatumã | 130395 | R$ 63.586,00 |
+| AM | Silves | 130400 | R$ 62.783,00 |

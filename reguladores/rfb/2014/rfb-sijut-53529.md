@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53529/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53529/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53529"
-sha256_texto: "0953acffab930cf2ecef37dd29822262fcc4a51f4a50a897ca85e036b074d482"
+sha256_texto: "a04cd3fe66b52e84453df85b1c5eb84e400f7bb39f93535de89e803176d47c65"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 85, de 24 de junho de 2014
@@ -27,7 +27,14 @@ DECLARA:
 
 **Art. 1º** Fica autorizado o fornecimento de 1.668 (mil seiscentos e sessenta e oito) selos de controle de Vinho Amarelo ao estabelecimento importador Layoanny Importadora Ltda, inscrito no CNPJ sob nº 15.803.934/0001-39 e Registro Especial de Importador nº 10106/417, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Agrícola Santa Elena S. A. Giro Agrícola Importador e Exportador, localizado em Francisco Bulnes Correa 2803, Las Condes, Santiago, Chile:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Fino Sauvignon Chardonnoir Bodega RE</p>  		</td>  		<td>  			<p>RE</p>  		</td>  		<td>  			<p>750ml</p>  		</td>  		<td>  			<p>2012</p>  		</td>  		<td>  			<p>12,5%</p>  		</td>  		<td>  			<p>60</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Rosado Seco Fino Pinotel Bodega RE   			</p>  		</td>  		<td>  			<p>RE</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>12,5%</p>  		</td>  		<td>  			<p>120</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Carbegnon Bodega RE</p>  		</td>  		<td>  			<p>RE</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2009</p>  		</td>  		<td>  			<p>14,5%</p>  		</td>  		<td>  			<p>540</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho   			Tinto Seco Fino Syragnan Bodega RE   			</p>  		</td>  		<td>  			<p>RE</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>15%</p>  		</td>  		<td>  			<p>420</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Syranoir Bodega RE   			</p>  		</td>  		<td>  			<p>RE</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>13%</p>  		</td>  		<td>  			<p>480</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Nace Bodega RE</p>  		</td>  		<td>  			<p>RE</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2011</p>  		</td>  		<td>  			<p>15,5%</p>  		</td>  		<td>  			<p>48</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco Fino Sauvignon Chardonnoir Bodega RE | RE | 750ml | 2012 | 12,5% | 60 |
+| Vinho Rosado Seco Fino Pinotel Bodega RE | RE | 750 ml | 2013 | 12,5% | 120 |
+| Vinho Tinto Seco Fino Carbegnon Bodega RE | RE | 750 ml | 2009 | 14,5% | 540 |
+| Vinho Tinto Seco Fino Syragnan Bodega RE | RE | 750 ml | 2013 | 15% | 420 |
+| Vinho Tinto Seco Fino Syranoir Bodega RE | RE | 750 ml | 2013 | 13% | 480 |
+| Vinho Tinto Seco Fino Nace Bodega RE | RE | 750 ml | 2011 | 15,5% | 48 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

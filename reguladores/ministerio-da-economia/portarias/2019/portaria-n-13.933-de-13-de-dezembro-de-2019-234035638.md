@@ -31,4 +31,14 @@ DANIELLE SANTOS DE SOUZA CALAZANS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Unidade Orçamentária</p></td><td><p>Detalhamento limite</p><p>Portaria 106/2019</p></td></tr><tr><td><p>25101 - MINISTÉRIO DA ECONOMIA</p></td><td><p>R$ 431.335.700,00</p></td></tr><tr><td><p>25203 - COMISSÃO DE VALORES MOBILIÁRIOS - CVM</p></td><td><p>R$ 31.413.700,00</p></td></tr><tr><td><p>25206 - SUPERINTENDÊNCIA DE PREVIDÊNCIA COMPLEMENTAR - PREVIC</p></td><td><p>R$ 460.000,00</p></td></tr><tr><td><p>25208 - SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP</p></td><td><p>R$ 12.744.600,00</p></td></tr><tr><td><p>25300 - INSTITUTO DE PESQUISA ECONÔMICA APLICADA - IPEA</p></td><td><p>R$ 880.000,00</p></td></tr><tr><td><p>25301 - INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA - IBGE</p></td><td><p>R$ 275.000,00</p></td></tr><tr><td><p>25303 - INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS</p></td><td><p>R$ 4.491.000,00</p></td></tr><tr><td><p>BACEN - UNIDADE DE INTELIGÊNCIA FINANCEIRA - UIF</p></td><td><p>R$ 6.400.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 488.000.000,00</p></td></tr></table>
+| Unidade Orçamentária | Detalhamento limite<br>Portaria 106/2019 |
+| --- | --- |
+| 25101 - MINISTÉRIO DA ECONOMIA | R$ 431.335.700,00 |
+| 25203 - COMISSÃO DE VALORES MOBILIÁRIOS - CVM | R$ 31.413.700,00 |
+| 25206 - SUPERINTENDÊNCIA DE PREVIDÊNCIA COMPLEMENTAR - PREVIC | R$ 460.000,00 |
+| 25208 - SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP | R$ 12.744.600,00 |
+| 25300 - INSTITUTO DE PESQUISA ECONÔMICA APLICADA - IPEA | R$ 880.000,00 |
+| 25301 - INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA - IBGE | R$ 275.000,00 |
+| 25303 - INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS | R$ 4.491.000,00 |
+| BACEN - UNIDADE DE INTELIGÊNCIA FINANCEIRA - UIF | R$ 6.400.000,00 |
+| TOTAL | R$ 488.000.000,00 |

@@ -147,7 +147,38 @@ ANEXO ÚNICO
 
 Convênio ICMS 84/09, cláusula quarta
 
-<table><tbody><tr><td colspan="10"> <p>MEMORANDO EXPORTAÇÃO N.º _______</p> </td> </tr><tr><td colspan="10"> <p>EXPORTADOR</p> <p> </p> </td> </tr><tr><td colspan="10"> <p>RAZÃO SOCIAL: </p> <p><br></p> </td> </tr><tr><td colspan="10"> <p>ENDEREÇO: </p> <p><br></p> </td> </tr><tr><td colspan="7"> <p>INSC. ESTADUAL:</p> <p> </p> </td> <td colspan="3"> <p>CNPJ: </p> </td> </tr><tr><td colspan="10"> <p>DADOS DA EXPORTAÇÃO</p> </td> </tr><tr><td colspan="6"> <p>CHAVE DE ACESSO DA NOTA FISCAL</p> <p> </p> </td> <td colspan="3"> <p>NOTA FISCAL N.º</p> </td> <td> <p>DATA DE EMISSÃO:</p> </td> </tr><tr><td colspan="10"> <p>DECLARAÇÃO DE EXPORTAÇÃO N.º</p> <p> </p> </td> </tr><tr><td colspan="10"> <p>REGISTRO DE EXPORTAÇÃO N.º</p> <p> </p> </td> </tr><tr><td colspan="6"> <p>CONHECIMENTO DE EMBARQUE N.º</p> <p> </p> </td> <td colspan="4"> <p>DATA DE EMBARQUE:</p> </td> </tr><tr><td colspan="10"> <p>DISCRIMINAÇÃO DOS PRODUTOS EXPORTADOS</p> </td> </tr><tr><td colspan="2"> <p>QUANT.</p> </td> <td> <p>UND.</p> </td> <td> <p>NCM</p> </td> <td colspan="6"> <p>DESCRIÇÃO</p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td colspan="6"> <p> </p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td colspan="6"> <p> </p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td colspan="6"> <p> </p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td colspan="6"> <p> </p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td colspan="6"> <p> </p> </td> </tr><tr><td colspan="10"> <p>REMETENTE COM FIM ESPECÍFICO DE EXPORTAÇÃO</p> </td> </tr><tr><td colspan="10"> <p>RAZÃO SOCIAL:</p> <p> </p> </td> </tr><tr><td colspan="10"> <p>ENDEREÇO:</p> <p> </p> </td> </tr><tr><td colspan="7"> <p>INSC. ESTADUAL:</p> <p> </p> </td> <td colspan="3"> <p>CNPJ:</p> </td> </tr><tr><td colspan="10"> <p>DADOS DOS DOCUMENTOS FISCAIS DE REMESSA</p> <p> </p> </td> </tr><tr><td colspan="6"> <p>CHAVE DE ACESSO DA NOTA FISCAL</p> </td> <td colspan="3"> <p>NOTA FISCAL N.º</p> </td> <td> <p>DATA DE EMISSÃO:</p> </td> </tr><tr><td colspan="6"> <p> </p> </td> <td colspan="3"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> <td colspan="3"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> <td colspan="3"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> <td colspan="3"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="6"> <p> </p> </td> <td colspan="3"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="10"> <p>REPRESENTANTE LEGAL DO EXPORTADOR/RESPONSÁVEL</p> </td> </tr><tr><td colspan="5"> <p>NOME</p> </td> <td colspan="3"> <p>DATA DA EMISSÃO</p> </td> <td colspan="2"> <p>ASSINATURA</p> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="10">MEMORANDO EXPORTAÇÃO N.º _______</td></tr>
+<tr><td colspan="10">EXPORTADOR</td></tr>
+<tr><td colspan="10">RAZÃO SOCIAL:</td></tr>
+<tr><td colspan="10">ENDEREÇO:</td></tr>
+<tr><td colspan="7">INSC. ESTADUAL:</td><td colspan="3">CNPJ:</td></tr>
+<tr><td colspan="10">DADOS DA EXPORTAÇÃO</td></tr>
+<tr><td colspan="6">CHAVE DE ACESSO DA NOTA FISCAL</td><td colspan="3">NOTA FISCAL N.º</td><td>DATA DE EMISSÃO:</td></tr>
+<tr><td colspan="10">DECLARAÇÃO DE EXPORTAÇÃO N.º</td></tr>
+<tr><td colspan="10">REGISTRO DE EXPORTAÇÃO N.º</td></tr>
+<tr><td colspan="6">CONHECIMENTO DE EMBARQUE N.º</td><td colspan="4">DATA DE EMBARQUE:</td></tr>
+<tr><td colspan="10">DISCRIMINAÇÃO DOS PRODUTOS EXPORTADOS</td></tr>
+<tr><td colspan="2">QUANT.</td><td>UND.</td><td>NCM</td><td colspan="6">DESCRIÇÃO</td></tr>
+<tr><td colspan="2"></td><td></td><td></td><td colspan="6"></td></tr>
+<tr><td colspan="2"></td><td></td><td></td><td colspan="6"></td></tr>
+<tr><td colspan="2"></td><td></td><td></td><td colspan="6"></td></tr>
+<tr><td colspan="2"></td><td></td><td></td><td colspan="6"></td></tr>
+<tr><td colspan="2"></td><td></td><td></td><td colspan="6"></td></tr>
+<tr><td colspan="10">REMETENTE COM FIM ESPECÍFICO DE EXPORTAÇÃO</td></tr>
+<tr><td colspan="10">RAZÃO SOCIAL:</td></tr>
+<tr><td colspan="10">ENDEREÇO:</td></tr>
+<tr><td colspan="7">INSC. ESTADUAL:</td><td colspan="3">CNPJ:</td></tr>
+<tr><td colspan="10">DADOS DOS DOCUMENTOS FISCAIS DE REMESSA</td></tr>
+<tr><td colspan="6">CHAVE DE ACESSO DA NOTA FISCAL</td><td colspan="3">NOTA FISCAL N.º</td><td>DATA DE EMISSÃO:</td></tr>
+<tr><td colspan="6"></td><td colspan="3"></td><td></td></tr>
+<tr><td colspan="6"></td><td colspan="3"></td><td></td></tr>
+<tr><td colspan="6"></td><td colspan="3"></td><td></td></tr>
+<tr><td colspan="6"></td><td colspan="3"></td><td></td></tr>
+<tr><td colspan="6"></td><td colspan="3"></td><td></td></tr>
+<tr><td colspan="10">REPRESENTANTE LEGAL DO EXPORTADOR/RESPONSÁVEL</td></tr>
+<tr><td colspan="5">NOME</td><td colspan="3">DATA DA EMISSÃO</td><td colspan="2">ASSINATURA</td></tr>
+</table>
 
 ”
 

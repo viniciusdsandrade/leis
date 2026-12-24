@@ -25,11 +25,15 @@ Considerando a necessidade de organizar a classificação orçamentária por fon
 
 Art. 1oAlterar a especificação da seguinte fonte de recursos no item "b" do Anexo I da Portaria SOF nº 15.073, de 26 de dezembro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>21</p></td><td><p>Aplicações Definidas na ADPF nº 568</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 21 | Aplicações Definidas na ADPF nº 568 |
 
 Art. 2oIncluir a seguinte fonte de recursos no item "b" do Anexo I da Portaria SOF nº 15.073, de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>22</p></td><td><p>Recursos Destinados ao Enfrentamento da Covid-19</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 22 | Recursos Destinados ao Enfrentamento da Covid-19 |
 
 Art. 3oEsta Portaria entra em vigor na data de sua publicação, operando efeitos retroativos às receitas arrecadadas a partir de 1º de janeiro de 2020.
 

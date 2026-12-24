@@ -37,7 +37,21 @@ Considerando a manifestação favorável da respectiva Secretaria Estadual de Sa
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 72 14 SP 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Rodrigo Andrey Rocco, gastroenterologista, CRM 127629 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Celso Eduardo Lourenco Matielo, gastroenterologista, CRM 87423 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Guilherme Eduardo Gonçalves Felga, gastroenterologista, CRM 122055 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Lilian Amorim Curvelo, gastroenterologista, CRM 78526 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Marcio Dias de Almeida, gastroenterologista, CRM 75701 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Marcelo Bruno de Rezende, cirurgião do aparelho digestivo, CRM 81302 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Patricia Holanda Almeida, gastroenterologista, CRM 159821 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 72 14 SP 05
+
+II - membro: Rodrigo Andrey Rocco, gastroenterologista, CRM 127629 - SP;
+
+IV - membro: Celso Eduardo Lourenco Matielo, gastroenterologista, CRM 87423 - SP;
+
+V - membro: Guilherme Eduardo Gonçalves Felga, gastroenterologista, CRM 122055 - SP;
+
+VI - membro: Lilian Amorim Curvelo, gastroenterologista, CRM 78526 - SP;
+
+VII - membro: Marcio Dias de Almeida, gastroenterologista, CRM 75701 - SP;
+
+XII - membro: Marcelo Bruno de Rezende, cirurgião do aparelho digestivo, CRM 81302 - SP;
+
+XIII - membro: Patricia Holanda Almeida, gastroenterologista, CRM 159821 - SP.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

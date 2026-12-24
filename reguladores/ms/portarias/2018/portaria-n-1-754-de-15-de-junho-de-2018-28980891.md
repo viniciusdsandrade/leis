@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Terapia Intensivo - UTI Adulto, Tipo II do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS 17.535</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 3906787</p></td><td><p>Hospital de Ilhéus - Hospital de Ilhéus LTDA - Ilhéus/BA</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>02</p></td></tr></table>
+| Proposta SAIPS 17.535 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 3906787 | Hospital de Ilhéus - Hospital de Ilhéus LTDA - Ilhéus/BA |  |
+| Leito: 26.01 Adulto |  | 02 |
 
 **Art. 2º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde e, no caso de descumprimento dos requisitos estabelecidos no Título X da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 
@@ -47,4 +50,7 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td></td><td><p>CNES</p></td><td><p>Proposta SAIPS</p></td><td><p>GESTÃO</p></td><td><p>LEITOS UTI ADULTO TIPO II - NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>BA</p></td><td><p>ILHEUS</p></td><td><p>HOSPITAL DE ILHEUS</p></td><td></td><td><p>3906787</p></td><td><p>17.535</p></td><td><p>ESTADUAL</p></td><td><p>2</p></td><td><p>279.572,48</p></td></tr><tr><td></td><td><p>TOTAL IMPACTO FINANCEIRO</p></td><td><p>2</p></td><td><p>R$ 279.572,48</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO |  | CNES | Proposta SAIPS | GESTÃO | LEITOS UTI ADULTO TIPO II - NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | ILHEUS | HOSPITAL DE ILHEUS |  | 3906787 | 17.535 | ESTADUAL | 2 | 279.572,48 |
+|  | TOTAL IMPACTO FINANCEIRO | 2 | R$ 279.572,48 |  |  |  |  |  |

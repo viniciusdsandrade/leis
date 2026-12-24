@@ -37,7 +37,9 @@ Considerando o monitoramento realizado pela Coordenação-Geral de Saúde da Pes
 
 **Art. 1º** Fica restabelecida a transferência de recurso do Bloco de Atenção de Média e Alta Complexidade referente ao incentivo financeiro de custeio do Centro Especializado em Reabilitação (CER), aderido à Rede de Cuidados à Pessoa com Deficiência, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Código e Descrição das Habilitações</p></td><td><p>Código e Descrição dos Incentivos</p></td><td><p>Custeio anual</p></td><td><p>Custeio mensal</p></td><td><p>CNPJ do Fundo de Saúde</p></td></tr><tr><td><p>RJ</p></td><td><p>Rio de Janeiro</p></td><td><p>Policlínica Manoel Guilherme da Silveira Filho</p></td><td><p>2270048</p></td><td><p>Municipal</p></td><td><p></p><p>22.08 - Física 22.09 - Intelectual 22.10 - Auditiva</p><p></p></td><td><p>82.24 CER III</p></td><td><p>R$ 1.240.000,00</p></td><td><p>R$ 200.000,00</p></td><td><p>11.715.094/0001-00</p></td></tr></table>
+| UF | Município | Estabelecimento | CNES | Gestão | Código e Descrição das Habilitações | Código e Descrição dos Incentivos | Custeio anual | Custeio mensal | CNPJ do Fundo de Saúde |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Rio de Janeiro | Policlínica Manoel Guilherme da Silveira Filho | 2270048 | Municipal | 22.08 - Física 22.09 - Intelectual 22.10 - Auditiva | 82.24 CER III | R$ 1.240.000,00 | R$ 200.000,00 | 11.715.094/0001-00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos financeiros a partir da 10ª (décima) parcela de 2018.
 

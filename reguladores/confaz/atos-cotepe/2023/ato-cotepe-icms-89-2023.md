@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO GRANDE DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>RS</p> </td> <td> <p>42.150.391/0038-62</p> </td> <td> <p>149/0040835</p> </td> <td> <p>BRASKEN S/A</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO GRANDE DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>5</td><td>RS</td><td>42.150.391/0038-62</td><td>149/0040835</td><td>BRASKEN S/A</td></tr>
+</table>
 
 ”.
 

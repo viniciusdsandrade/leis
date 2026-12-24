@@ -25,11 +25,18 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 Quadro 1. Mestrado Profissional em Metrologia e Qualidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aluno(a) Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Turma</p></td>      <td rowspan="1" colspan="1"><p>Período de Renovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Felipe Nascimento dos Santos</p></td>      <td rowspan="1" colspan="1"><p>2020</p></td>      <td rowspan="1" colspan="1"><p>Maio a Setembro/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isabelle da Silva Cavalcante</p></td>      <td rowspan="1" colspan="1"><p>2020</p></td>      <td rowspan="1" colspan="1"><p>Maio a Setembro/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suiane Moraes Machado</p></td>      <td rowspan="1" colspan="1"><p>2020</p></td>      <td rowspan="1" colspan="1"><p>Maio a Setembro/2022</p></td>     </tr>    </tbody>   </table>
+| Aluno(a) Bolsista | Turma | Período de Renovação |
+| --- | --- | --- |
+| Felipe Nascimento dos Santos | 2020 | Maio a Setembro/2022 |
+| Isabelle da Silva Cavalcante | 2020 | Maio a Setembro/2022 |
+| Suiane Moraes Machado | 2020 | Maio a Setembro/2022 |
 
 Quadro 2. Mestrado Acadêmico em Metrologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aluno(a) Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Turma</p></td>      <td rowspan="1" colspan="1"><p>Período de Renovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isabela de Melo Monstranges Alves</p></td>      <td rowspan="1" colspan="1"><p>2021</p></td>      <td rowspan="1" colspan="1"><p>Maio/2022 a Março/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nádia Cristina da Silva Pedro</p></td>      <td rowspan="1" colspan="1"><p>2021</p></td>      <td rowspan="1" colspan="1"><p>Maio/2022 a Março/2023</p></td>     </tr>    </tbody>   </table>
+| Aluno(a) Bolsista | Turma | Período de Renovação |
+| --- | --- | --- |
+| Isabela de Melo Monstranges Alves | 2021 | Maio/2022 a Março/2023 |
+| Nádia Cristina da Silva Pedro | 2021 | Maio/2022 a Março/2023 |
 
 **Art. 2º** A vigência da bolsa terá duração de acordo com o prazo final regulamentar dos cursos, bem como estará condicionada à disponibilidade orçamentária e financeira do Inmetro.
 

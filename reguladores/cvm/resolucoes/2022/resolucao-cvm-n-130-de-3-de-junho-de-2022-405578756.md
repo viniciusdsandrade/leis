@@ -39,7 +39,14 @@ TRANSAÇÃO EM MOEDA ESTRANGEIRA E ADIANTAMENTO
 
 Correlação às Normas Internacionais de Contabilidade - IFRIC 22
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REFERÊNCIAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTEXTO</p></td>      <td rowspan="1" colspan="1"><p>1 - 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>4 - 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESTÃO</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSENSO</p></td>      <td rowspan="1" colspan="1"><p>8 - 9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apêndice A - Data de vigência e transição</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| CONTEXTO | 1 - 3 |
+| ALCANCE | 4 - 6 |
+| QUESTÃO | 7 |
+| CONSENSO | 8 - 9 |
+| Apêndice A - Data de vigência e transição |  |
 
 Referências
 

@@ -23,6 +23,10 @@ Homologar a Proposta Orçamentária do Conselho Regional de Nutricionistas da 6�
 
 CRN-6 - PROPOSTA ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 9.193.135,71</p></td><td><p>Despesa Corrente: 7.126.435,71</p></td></tr><tr><td><p>Receita Capital: 1.000.000,00</p></td><td><p>Despesa Capital: 3.066.700,00</p></td></tr><tr><td><p>TOTAL: 10.193.135,71</p></td><td><p>TOTAL: 10.193.135,71</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 9.193.135,71 | Despesa Corrente: 7.126.435,71 |
+| Receita Capital: 1.000.000,00 | Despesa Capital: 3.066.700,00 |
+| TOTAL: 10.193.135,71 | TOTAL: 10.193.135,71 |
 
 RITA DE CÁSSIA FERREIRA FRUMENTO

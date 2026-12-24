@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53699/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53699/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53699"
-sha256_texto: "e89e3079ca9ef06520235831298c6591b44723e617eb9aa941e6236727126f09"
+sha256_texto: "9c373603c71cc3f6f0d04d122f78e3c3923a108b29893e35a1a6189d6a041373"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 24, de 30 de junho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO-SP, no uso da atribui
 
 Art.1º: Declarar o cancelamento da inscrição do Cadastro da Pessoa Física, abaixo relacionada, de Ofício, em conformidade com os dados constantes do respectivo processo administrativo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF  			Nº</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>312.077.198-89</p>  		</td>  		<td>  			<p>RICARDO  			DONIZETI SILVA MIYAMOTO</p>  		</td>  		<td>  			<p>10840.721124/2013-17</p>  		</td>  	</tr>  </table>
+| CPF Nº | CONTRIBUINTE | PROCESSO Nº |
+| --- | --- | --- |
+| 312.077.198-89 | RICARDO DONIZETI SILVA MIYAMOTO | 10840.721124/2013-17 |
 
 Art. 2º: Este Ato Declaratório entra em vigor na data de sua publicação.
 

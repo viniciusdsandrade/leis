@@ -31,4 +31,8 @@ ANEXO - IV
 
 a)Cargos do grupo - Direção e Assessoramento Superiores - DAS
 
-<table><tr></tr><tr><td><p>Cargos</p></td><td><p>Nível</p></td></tr><tr><td><p>Assessor Contábil</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Gerente de Administração, Arrecadação e Fiscalização</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Procurador Jurídico Autárquico</p></td><td><p>DAS 102.3</p></td></tr></table>
+| Cargos | Nível |
+| --- | --- |
+| Assessor Contábil | DAS 102.1 |
+| Gerente de Administração, Arrecadação e Fiscalização | DAS 101.4 |
+| Procurador Jurídico Autárquico | DAS 102.3 |

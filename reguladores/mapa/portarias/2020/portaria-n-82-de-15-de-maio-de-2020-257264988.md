@@ -71,11 +71,26 @@ Não são indicadas para o cultivo:
 
 3\. TABELA DE PERÍODOS DE SEMEADURA
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Períodos</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Datas</p> 			</td> 			<td> 			<p>1º a 10</p> 			</td> 			<td> 			<p>11 a 20</p> 			</td> 			<td> 			<p>21 a 31</p> 			</td> 			<td> 			<p>1º a 10</p> 			</td> 			<td> 			<p>11 a 20</p> 			</td> 			<td> 			<p>21 a 28</p> 			</td> 			<td> 			<p>1º a 10</p> 			</td> 			<td> 			<p>11 a 20</p> 			</td> 			<td> 			<p>21 a 31</p> 			</td> 			<td> 			<p>1º a 10</p> 			</td> 			<td> 			<p>11 a 20</p> 			</td> 			<td> 			<p>21 a 30</p> 			</td> 		</tr> 		<tr> 			<td colspan="1"> 			<p>Meses</p> 			</td> 			<td colspan="3"> 			<p>Janeiro</p> 			</td> 			<td colspan="3"> 			<p>Fevereiro</p> 			</td> 			<td colspan="3"> 			<p>Março</p> 			</td> 			<td colspan="3"> 			<p>Abril</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>Períodos</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>
+<tr><td>Datas</td><td>1º a 10</td><td>11 a 20</td><td>21 a 31</td><td>1º a 10</td><td>11 a 20</td><td>21 a 28</td><td>1º a 10</td><td>11 a 20</td><td>21 a 31</td><td>1º a 10</td><td>11 a 20</td><td>21 a 30</td></tr>
+<tr><td>Meses</td><td colspan="3">Janeiro</td><td colspan="3">Fevereiro</td><td colspan="3">Março</td><td colspan="3">Abril</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Períodos</p> 			</td> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Datas</p> 			</td> 			<td> 			<p>1º a 10</p> 			</td> 			<td> 			<p>11 a 20</p> 			</td> 			<td> 			<p>21 a 31</p> 			</td> 			<td> 			<p>1º a 10</p> 			</td> 			<td> 			<p>11 a 20</p> 			</td> 			<td> 			<p>21 a 30</p> 			</td> 			<td> 			<p>1º a 10</p> 			</td> 			<td> 			<p>11 a 20</p> 			</td> 			<td> 			<p>21 a 31</p> 			</td> 			<td> 			<p>1º a 10</p> 			</td> 			<td> 			<p>11 a 20</p> 			</td> 			<td> 			<p>21 a 31</p> 			</td> 		</tr> 		<tr> 			<td colspan="1"> 			<p>Meses</p> 			</td> 			<td colspan="3"> 			<p>Maio</p> 			</td> 			<td colspan="3"> 			<p>Junho</p> 			</td> 			<td colspan="3"> 			<p>Julho</p> 			</td> 			<td colspan="3"> 			<p>Agosto</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>Períodos</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td></tr>
+<tr><td>Datas</td><td>1º a 10</td><td>11 a 20</td><td>21 a 31</td><td>1º a 10</td><td>11 a 20</td><td>21 a 30</td><td>1º a 10</td><td>11 a 20</td><td>21 a 31</td><td>1º a 10</td><td>11 a 20</td><td>21 a 31</td></tr>
+<tr><td>Meses</td><td colspan="3">Maio</td><td colspan="3">Junho</td><td colspan="3">Julho</td><td colspan="3">Agosto</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Períodos</p> 			</td> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>26</p> 			</td> 			<td> 			<p>27</p> 			</td> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>30</p> 			</td> 			<td> 			<p>31</p> 			</td> 			<td> 			<p>32</p> 			</td> 			<td> 			<p>33</p> 			</td> 			<td> 			<p>34</p> 			</td> 			<td> 			<p>35</p> 			</td> 			<td> 			<p>36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Datas</p> 			</td> 			<td> 			<p>1º a 10</p> 			</td> 			<td> 			<p>11 a 20</p> 			</td> 			<td> 			<p>21 a 30</p> 			</td> 			<td> 			<p>1º a 10</p> 			</td> 			<td> 			<p>11 a 20</p> 			</td> 			<td> 			<p>21 a 31</p> 			</td> 			<td> 			<p>1º a 10</p> 			</td> 			<td> 			<p>11 a 20</p> 			</td> 			<td> 			<p>21 a 30</p> 			</td> 			<td> 			<p>1º a 10</p> 			</td> 			<td> 			<p>11 a 20</p> 			</td> 			<td> 			<p>21 a 31</p> 			</td> 		</tr> 		<tr> 			<td colspan="1"> 			<p>Meses</p> 			</td> 			<td colspan="3"> 			<p>Setembro</p> 			</td> 			<td colspan="3"> 			<p>Outubro</p> 			</td> 			<td colspan="3"> 			<p>Novembro</p> 			</td> 			<td colspan="3"> 			<p>Dezembro</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>Períodos</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td><td>32</td><td>33</td><td>34</td><td>35</td><td>36</td></tr>
+<tr><td>Datas</td><td>1º a 10</td><td>11 a 20</td><td>21 a 30</td><td>1º a 10</td><td>11 a 20</td><td>21 a 31</td><td>1º a 10</td><td>11 a 20</td><td>21 a 30</td><td>1º a 10</td><td>11 a 20</td><td>21 a 31</td></tr>
+<tr><td>Meses</td><td colspan="3">Setembro</td><td colspan="3">Outubro</td><td colspan="3">Novembro</td><td colspan="3">Dezembro</td></tr>
+</table>
 
 4\. CULTIVARES INDICADAS
 
@@ -89,8 +104,26 @@ Notas:
 
 5\. PERÍODOS INDICADOS PARA SEMEADURA
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="9"> 			<p><strong>PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO I</strong></p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>SOLO 1</p> 			</td> 			<td colspan="3"> 			<p>SOLO 2</p> 			</td> 			<td colspan="3"> 			<p>SOLO 3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RISCO DE 20%</p> 			</td> 			<td> 			<p>RISCO DE 30%</p> 			</td> 			<td> 			<p>RISCO DE 40%</p> 			</td> 			<td> 			<p>RISCO DE 20%</p> 			</td> 			<td> 			<p>RISCO DE 30%</p> 			</td> 			<td> 			<p>RISCO DE 40%</p> 			</td> 			<td> 			<p>RISCO DE 20%</p> 			</td> 			<td> 			<p>RISCO DE 30%</p> 			</td> 			<td> 			<p>RISCO DE 40%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30 a 4</p> 			</td> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>30 a 4</p> 			</td> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>30 a 4</p> 			</td> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>28</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="9"><strong>PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO I</strong></td></tr>
+<tr><td colspan="3">SOLO 1</td><td colspan="3">SOLO 2</td><td colspan="3">SOLO 3</td></tr>
+<tr><td>RISCO DE 20%</td><td>RISCO DE 30%</td><td>RISCO DE 40%</td><td>RISCO DE 20%</td><td>RISCO DE 30%</td><td>RISCO DE 40%</td><td>RISCO DE 20%</td><td>RISCO DE 30%</td><td>RISCO DE 40%</td></tr>
+<tr><td>30 a 4</td><td>29</td><td>28</td><td>30 a 4</td><td>29</td><td>28</td><td>30 a 4</td><td>29</td><td>28</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="9"> 			<p>PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO II</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>SOLO 1</p> 			</td> 			<td colspan="3"> 			<p>SOLO 2</p> 			</td> 			<td colspan="3"> 			<p>SOLO 3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RISCO DE 20%</p> 			</td> 			<td> 			<p>RISCO DE 30%</p> 			</td> 			<td> 			<p>RISCO DE 40%</p> 			</td> 			<td> 			<p>RISCO DE 20%</p> 			</td> 			<td> 			<p>RISCO DE 30%</p> 			</td> 			<td> 			<p>RISCO DE 40%</p> 			</td> 			<td> 			<p>RISCO DE 20%</p> 			</td> 			<td> 			<p>RISCO DE 30%</p> 			</td> 			<td> 			<p>RISCO DE 40%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30 a 2</p> 			</td> 			<td> 			<p>29 + 3</p> 			</td> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>29 a 3</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>4 + 28</p> 			</td> 			<td> 			<p>29 a 3</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>28</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO II</td></tr>
+<tr><td colspan="3">SOLO 1</td><td colspan="3">SOLO 2</td><td colspan="3">SOLO 3</td></tr>
+<tr><td>RISCO DE 20%</td><td>RISCO DE 30%</td><td>RISCO DE 40%</td><td>RISCO DE 20%</td><td>RISCO DE 30%</td><td>RISCO DE 40%</td><td>RISCO DE 20%</td><td>RISCO DE 30%</td><td>RISCO DE 40%</td></tr>
+<tr><td>30 a 2</td><td>29 + 3</td><td>28</td><td>29 a 3</td><td></td><td>4 + 28</td><td>29 a 3</td><td>4</td><td>28</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="9"> 			<p>PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO III</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>SOLO 1</p> 			</td> 			<td colspan="3"> 			<p>SOLO 2</p> 			</td> 			<td colspan="3"> 			<p>SOLO 3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RISCO DE 20%</p> 			</td> 			<td> 			<p>RISCO DE 30%</p> 			</td> 			<td> 			<p>RISCO DE 40%</p> 			</td> 			<td> 			<p>RISCO DE 20%</p> 			</td> 			<td> 			<p>RISCO DE 30%</p> 			</td> 			<td> 			<p>RISCO DE 40%</p> 			</td> 			<td> 			<p>RISCO DE 20%</p> 			</td> 			<td> 			<p>RISCO DE 30%</p> 			</td> 			<td> 			<p>RISCO DE 40%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29 a 3</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>4 + 28</p> 			</td> 			<td> 			<p>29 a 2</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>29 a 3</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>4 + 28</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">PERÍODOS DE SEMEADURAS PARA CULTIVARES DO GRUPO III</td></tr>
+<tr><td colspan="3">SOLO 1</td><td colspan="3">SOLO 2</td><td colspan="3">SOLO 3</td></tr>
+<tr><td>RISCO DE 20%</td><td>RISCO DE 30%</td><td>RISCO DE 40%</td><td>RISCO DE 20%</td><td>RISCO DE 30%</td><td>RISCO DE 40%</td><td>RISCO DE 20%</td><td>RISCO DE 30%</td><td>RISCO DE 40%</td></tr>
+<tr><td>29 a 3</td><td></td><td>4 + 28</td><td>29 a 2</td><td>3</td><td>28</td><td>29 a 3</td><td></td><td>4 + 28</td></tr>
+</table>

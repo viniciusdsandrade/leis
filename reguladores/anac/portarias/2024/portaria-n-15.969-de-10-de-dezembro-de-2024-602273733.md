@@ -25,11 +25,29 @@ O GERENTE DE REGULAÇÃO ECONÔMICA, no uso da atribuição que lhe confere o ar
 
 Receitas Teto
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Quantidade de casas decimais publicadas e reajuste aplicado ao teto tarifário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Aeroporto</p></td>      <td rowspan="1" colspan="1"><p>RT (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBRF</p></td>      <td rowspan="1" colspan="1"><p>Recife / Guararapes - Gilberto Freyre</p></td>      <td rowspan="1" colspan="1"><p>51,0050</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBMO</p></td>      <td rowspan="1" colspan="1"><p>Maceió / Zumbi dos Palmares</p></td>      <td rowspan="1" colspan="1"><p>50,9791</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBJP</p></td>      <td rowspan="1" colspan="1"><p>João Pessoa / Presidente Castro Pinto</p></td>      <td rowspan="1" colspan="1"><p>50,0426</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBAR</p></td>      <td rowspan="1" colspan="1"><p>Aracaju / Santa Maria</p></td>      <td rowspan="1" colspan="1"><p>50,0914</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Quantidade de casas decimais publicadas e reajuste aplicado ao teto tarifário</td></tr>
+<tr><td>Indicador</td><td>Aeroporto</td><td>RT (R$)</td></tr>
+<tr><td>SBRF</td><td>Recife / Guararapes - Gilberto Freyre</td><td>51,0050</td></tr>
+<tr><td>SBMO</td><td>Maceió / Zumbi dos Palmares</td><td>50,9791</td></tr>
+<tr><td>SBJP</td><td>João Pessoa / Presidente Castro Pinto</td><td>50,0426</td></tr>
+<tr><td>SBAR</td><td>Aracaju / Santa Maria</td><td>50,0914</td></tr>
+</table>
 
 Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor sobre o peso bruto verificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 1,4103</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações:</p><p>1. Cobrança mínima: R$ 97,63 (noventa e sete reais e sessenta e três centavos)</p><p>2. Esta tabela aplica-se à carga com permanência máxima de 24 (vinte e quatro) horas no TECA;</p><p>3. Excedido o prazo de 24 (vinte e quatro) horas após a entrada da carga no TECA, deverão ser aplicadas as tarifas de armazenagem e capatazia vigentes no aeroporto.</p></td>     </tr>    </tbody>   </table>
+Valor sobre o peso bruto verificado
+
+R$ 1,4103
+
+Observações:
+
+1. Cobrança mínima: R$ 97,63 (noventa e sete reais e sessenta e três centavos)
+
+2. Esta tabela aplica-se à carga com permanência máxima de 24 (vinte e quatro) horas no TECA;
+
+3. Excedido o prazo de 24 (vinte e quatro) horas após a entrada da carga no TECA, deverão ser aplicadas as tarifas de armazenagem e capatazia vigentes no aeroporto.
 
 **Art. 2º** Os novos valores de Teto Tarifário e Receita Teto passam a vigorar em 1º de Janeiro de 2025.
 
@@ -107,7 +125,7 @@ X 2024= - 0,56% , para o Aeroporto de Aracaju (SE), incrementando o reajuste
 
 Com relação ao fator Q, incidirá apenas sobre a Receita Teto do Aeroporto de Recife, por se tratar de aeroporto com movimentação anual igual ou superior a 5 milhões de passageiros, nos termos do Anexo 2 do Contrato de Concessão. Conforme informado pelo Memorando nº 12/2024/GIOS/SRA (SEI 10745298), o valor para fins de aplicação na fórmula do Reajuste Tarifário de 2024 do Aeroporto de Recife é de -1,5745 % (bonificação). Já o fator Q de 2023, teve o valor de -1,5442 % (bonificação) (SEI 9460296). Assim, a relação entre os fatores Q de 2023 e 2024 resultou no incremento de 0,0298% do reajuste.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aeroporto</p></td>      <td rowspan="1" colspan="1"><p>Fator Q 2024</p></td>      <td rowspan="1" colspan="1"><p>Fator Q 2023</p></td>      <td rowspan="1" colspan="1"><p>(1-Q <sub>2024</sub> )/(1-Q <sub>2023</sub> )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recife - SBRF</p></td>      <td rowspan="1" colspan="1"><p>-1,5745%</p></td>      <td rowspan="1" colspan="1"><p>-1,5442%</p></td>      <td rowspan="1" colspan="1"><p>+0,0298%</p></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr></tr> <tr> <td rowspan="1" colspan="1"><p>Aeroporto</p></td> <td rowspan="1" colspan="1"><p>Fator Q 2024</p></td> <td rowspan="1" colspan="1"><p>Fator Q 2023</p></td> <td rowspan="1" colspan="1"><p>(1-Q <sub>2024</sub> )/(1-Q <sub>2023</sub> )</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Recife - SBRF</p></td> <td rowspan="1" colspan="1"><p>-1,5745%</p></td> <td rowspan="1" colspan="1"><p>-1,5442%</p></td> <td rowspan="1" colspan="1"><p>+0,0298%</p></td> </tr> </tbody> </table>
 
 A partir das informações acima, resulta-se em um reajuste de 4,8730% sobre o Teto Tarifário da Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito constante da Portaria nº 13.369, de 14 de dezembro de 2023. Por sua vez, sobre as Receitas Tetos constantes da referida portaria, resulta-se em um reajuste de:
 
@@ -127,4 +145,12 @@ Neste sentido, todos os dados são armazenados com 4 casas decimais (até o cent
 
 A tabela adiante indica a quantidade de casas decimais da publicação e os percentuais de reajustes aplicados de acordo com as cláusulas 6.4 e 6.5 do Contrato.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Quantidade de casas decimais publicadas e reajuste aplicado ao teto tarifário</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Todos os Aeroportos</p></td>      <td rowspan="1" colspan="1"><p>Aeroporto de Recife</p></td>      <td rowspan="1" colspan="1"><p>Aeroporto de Maceió</p></td>      <td rowspan="1" colspan="1"><p>Aeroporto de João Pessoa</p></td>      <td rowspan="1" colspan="1"><p>Aeroporto de Aracaju</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarifas</p></td>      <td rowspan="1" colspan="1"><p>Decimais</p></td>      <td rowspan="1" colspan="1"><p>Reajuste</p></td>      <td rowspan="1" colspan="1"><p>Reajuste</p></td>      <td rowspan="1" colspan="1"><p>Reajuste</p></td>      <td rowspan="1" colspan="1"><p>Reajuste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Teto</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5,1141%</p></td>      <td rowspan="1" colspan="1"><p>5,1457%</p></td>      <td rowspan="1" colspan="1"><p>5,4183%</p></td>      <td rowspan="1" colspan="1"><p>5,4603%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Teto Tarifário - Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobrança mínima - Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Quantidade de casas decimais publicadas e reajuste aplicado ao teto tarifário</td><td></td><td></td></tr>
+<tr><td></td><td>Todos os Aeroportos</td><td>Aeroporto de Recife</td><td>Aeroporto de Maceió</td><td>Aeroporto de João Pessoa</td><td>Aeroporto de Aracaju</td></tr>
+<tr><td>Tarifas</td><td>Decimais</td><td>Reajuste</td><td>Reajuste</td><td>Reajuste</td><td>Reajuste</td></tr>
+<tr><td>Receita Teto</td><td>4</td><td>5,1141%</td><td>5,1457%</td><td>5,4183%</td><td>5,4603%</td></tr>
+<tr><td>Teto Tarifário - Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito</td><td>4</td><td>4,8730%</td><td>4,8730%</td><td>4,8730%</td><td>4,8730%</td></tr>
+<tr><td>Cobrança mínima - Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito</td><td>2</td><td>4,8730%</td><td>4,8730%</td><td>4,8730%</td><td>4,8730%</td></tr>
+</table>

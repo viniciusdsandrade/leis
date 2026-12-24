@@ -29,7 +29,16 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>SP</p></td></tr><tr><td><p>Município</p></td><td><p>São Paulo</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>Hospital Geral de São Mateus São Paulo - Secretaria de Estado da Saúde de São Paulo</p></td></tr><tr><td><p>Gestão</p></td><td><p>Estadual</p></td></tr><tr><td><p>CNES</p></td><td><p>2077493</p></td></tr><tr><td><p>Proposta SAIPS</p></td><td><p>12.323</p></td></tr><tr><td><p>Tipo de Leito e Código de Habilitação</p></td><td><p>UCINCo - Cód 28.02</p></td></tr><tr><td><p>Leitos Novos SUS</p></td><td><p>10</p></td></tr><tr><td><p>Total leitos Habilitados SUS</p></td><td><p>10</p></td></tr></table>
+| UF | SP |
+| --- | --- |
+| Município | São Paulo |
+| Estabelecimento | Hospital Geral de São Mateus São Paulo - Secretaria de Estado da Saúde de São Paulo |
+| Gestão | Estadual |
+| CNES | 2077493 |
+| Proposta SAIPS | 12.323 |
+| Tipo de Leito e Código de Habilitação | UCINCo - Cód 28.02 |
+| Leitos Novos SUS | 10 |
+| Total leitos Habilitados SUS | 10 |
 
 **Art. 2º** Os efeitos financeiros de que trata o art. 1º estão contemplados na Portaria nº 1.668/GM/MS, de 05 de agosto de 2014, que aprova o Componente Parto e Nascimento da Etapa X do Plano de Ação da Rede Cegonha do Estado de São Paulo e Municípios e aloca recursos financeiros para sua implementação.
 

@@ -29,7 +29,9 @@ Considerando o Título VIII, Capítulo IV, Seção III da Portaria de Consolida�
 
 **Art. 1º** Fica desabilitada a proposta de construção do Centro Especializado em Reabilitação (CER II), nas modalidades Física e Visual, do Município de Avaré (SP), em razão do não atendimento de condicionantes ou exigências da Rede de Cuidados à Pessoa com Deficiência, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código IBGE</p></td><td><p>Componente</p></td><td><p>Objeto</p></td><td><p>Gestão</p></td><td><p>Nº Proposta FNS</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor da Proposta</p></td><td><p>Valor Pago</p></td></tr><tr><td><p>SP</p></td><td><p>Avaré</p></td><td><p>350450</p></td><td><p>Centro Especializado em Reabilitação</p></td><td><p>Construção</p></td><td><p>Municipal</p></td><td><p>11308.2950001/13-007</p></td><td><p>Nº 3183 de 24/12/2013</p></td><td><p>R$ 2.500.000,00</p></td><td><p>R$ 2.500.000,00</p></td></tr></table>
+| UF | Município | Código IBGE | Componente | Objeto | Gestão | Nº Proposta FNS | Portaria de Habilitação | Valor da Proposta | Valor Pago |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Avaré | 350450 | Centro Especializado em Reabilitação | Construção | Municipal | 11308.2950001/13-007 | Nº 3183 de 24/12/2013 | R$ 2.500.000,00 | R$ 2.500.000,00 |
 
 **Art. 2º** Nos termos do art. 1066, § 4º, inciso II da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, Título VIII, Capítulo IV, Seção I, os entes federativos que tiveram sua proposta de Construção, Ampliação e/ou Reforma da Rede de Cuidados à Pessoa com Deficiência inabilitadas, conforme determinação do art. 1º desta Portaria, estarão sujeitos à devolução imediata dos recursos financeiros repassados para o respectivo Fundo de Saúde e não executados no âmbito do programa, ou executados parcial ou totalmente em objeto diverso do originalmente pactuado, acrescidos da correção monetária prevista em lei, observado o regular processo administrativo.
 

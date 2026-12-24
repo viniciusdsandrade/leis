@@ -31,17 +31,32 @@ CONSIDERANDO o comunicado ao Ministério da Economia, em cumprimento à Portaria
 
 I - Alteração da Tarifa Básica de Pedágio - TBP conforme quadro a seguir, com efeito econômico-financeiro a partir da data-base de reequilíbrio contratual de 1º de janeiro de 2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>QUADRO DE TARIFA BÁSICA (TB)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categorias</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/21</p></td>      <td rowspan="1" colspan="1"><p>3,41004</p></td>      <td rowspan="1" colspan="1"><p>6,82007</p></td>      <td rowspan="1" colspan="1"><p>10,23011</p></td>      <td rowspan="1" colspan="1"><p>13,64014</p></td>      <td rowspan="1" colspan="1"><p>17,05018</p></td>      <td rowspan="1" colspan="1"><p>20,46021</p></td>      <td rowspan="1" colspan="1"><p>5,11505</p></td>      <td rowspan="1" colspan="1"><p>6,82007</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">QUADRO DE TARIFA BÁSICA (TB)</td></tr>
+<tr><td>Categorias</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+<tr><td>dez/21</td><td>3,41004</td><td>6,82007</td><td>10,23011</td><td>13,64014</td><td>17,05018</td><td>20,46021</td><td>5,11505</td><td>6,82007</td></tr>
+</table>
 
 **Art. 2º** Atualizar os valores das tarifas de pedágio, aplicando a variação ponderada dos índices relativos aos principais componentes de custos considerados na formação dos valores das Tarifas Básicas de Pedágio, nas praças de Pedágio do Polo de Concessão Rodoviária Pelotas/RS em 17,70% (dezessete inteiros e setenta centésimos por cento), na forma prevista no 5º Termo Aditivo ao contrato Nº 013/00-MT (PJ/CD/215/98).
 
 **Art. 3º** Alterar, em consequência, as Tarifas Básicas de Pedágio reajustadas, antes do arredondamento, segundo o quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>QUADRO DE TARIFA BÁSICA (TB) REAJUSTADAS (Categoria Estadual)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categorias</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/21</p></td>      <td rowspan="1" colspan="1"><p>15,23277</p></td>      <td rowspan="1" colspan="1"><p>30,46554</p></td>      <td rowspan="1" colspan="1"><p>45,69830</p></td>      <td rowspan="1" colspan="1"><p>60,93107</p></td>      <td rowspan="1" colspan="1"><p>76,16384</p></td>      <td rowspan="1" colspan="1"><p>91,39661</p></td>      <td rowspan="1" colspan="1"><p>22,84915</p></td>      <td rowspan="1" colspan="1"><p>30,46554</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">QUADRO DE TARIFA BÁSICA (TB) REAJUSTADAS (Categoria Estadual)</td></tr>
+<tr><td>Categorias</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+<tr><td>dez/21</td><td>15,23277</td><td>30,46554</td><td>45,69830</td><td>60,93107</td><td>76,16384</td><td>91,39661</td><td>22,84915</td><td>30,46554</td></tr>
+</table>
 
 **Art. 4º** Alterar, em consequência, as Tarifas Básicas de Pedágio reajustadas, após o arredondamento, segundo o quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>QUADRO DE TARIFA BÁSICA (TB) REAJUSTADAS (Categoria Estadual)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categorias</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/21</p></td>      <td rowspan="1" colspan="1"><p>15,20</p></td>      <td rowspan="1" colspan="1"><p>30,50</p></td>      <td rowspan="1" colspan="1"><p>45,70</p></td>      <td rowspan="1" colspan="1"><p>60,90</p></td>      <td rowspan="1" colspan="1"><p>76,20</p></td>      <td rowspan="1" colspan="1"><p>91,40</p></td>      <td rowspan="1" colspan="1"><p>22,80</p></td>      <td rowspan="1" colspan="1"><p>30,50</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">QUADRO DE TARIFA BÁSICA (TB) REAJUSTADAS (Categoria Estadual)</td></tr>
+<tr><td>Categorias</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+<tr><td>dez/21</td><td>15,20</td><td>30,50</td><td>45,70</td><td>60,90</td><td>76,20</td><td>91,40</td><td>22,80</td><td>30,50</td></tr>
+</table>
 
 **Art. 5º** Alterar, na forma da tabela anexa, a Tarifa Básica de Pedágio reajustada, para a categoria 1, após arredondamento, de R$ 12,90 (doze reais e noventa centavos), para R$ 15,20 (quinze reais e vinte centavos) nas praças de pedágio.
 
@@ -59,4 +74,13 @@ TABELA DE TARIFAS
 
 Praças Retiro (P1), Capão Seco (P2), Glória (P3), Pavão (P4) e Cristal (P5)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Categoria de Veículo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Tipo de Veículo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Número de Eixos</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Rodagem</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Valores a serem Praticados (R$)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Automóvel, caminhonete e furgão</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Simples</p></td>      <td rowspan="1" colspan="1"><p>15,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Caminhão leve, ônibus, caminhão-trator e furgão</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Dupla</p></td>      <td rowspan="1" colspan="1"><p>30,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Caminhão, caminhão-trator, caminhão-trator com semi-reboque e ônibus</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Dupla</p></td>      <td rowspan="1" colspan="1"><p>45,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Dupla</p></td>      <td rowspan="1" colspan="1"><p>60,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Dupla</p></td>      <td rowspan="1" colspan="1"><p>76,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Dupla</p></td>      <td rowspan="1" colspan="1"><p>91,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Automóvel e caminhonete com semi-reboque</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Simples</p></td>      <td rowspan="1" colspan="1"><p>22,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Automóvel e caminhonete com reboque</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Simples</p></td>      <td rowspan="1" colspan="1"><p>30,50</p></td>     </tr>    </tbody>   </table>
+| **Categoria de Veículo** | **Tipo de Veículo** | **Número de Eixos** | **Rodagem** | **Valores a serem Praticados (R$)** |
+| --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | Simples | 15,20 |
+| 2 | Caminhão leve, ônibus, caminhão-trator e furgão | 2 | Dupla | 30,50 |
+| 3 | Caminhão, caminhão-trator, caminhão-trator com semi-reboque e ônibus | 3 | Dupla | 45,70 |
+| 4 | Caminhão com reboque e caminhão-trator com semi-reboque | 4 | Dupla | 60,90 |
+| 5 | Caminhão com reboque e caminhão-trator com semi-reboque | 5 | Dupla | 76,20 |
+| 6 | Caminhão com reboque e caminhão-trator com semi-reboque | 6 | Dupla | 91,40 |
+| 7 | Automóvel e caminhonete com semi-reboque | 3 | Simples | 22,80 |
+| 8 | Automóvel e caminhonete com reboque | 4 | Simples | 30,50 |

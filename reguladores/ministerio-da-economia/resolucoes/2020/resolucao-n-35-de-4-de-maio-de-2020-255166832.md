@@ -191,11 +191,44 @@ Nos termos do Parecer DECOM nº 26/2014, foram verificados indícios suficientes
 
 A Resolução CAMEX nº 96, de 29/10/2014, determinou aplicação de direitos antidumping provisórios, recolhidos sob a forma de alíquota específica fixa, nos montantes especificados a seguir:
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping (US$/t)</p></td></tr><tr><td><p>China</p></td><td><p>Hengdian Group Dmegc Magnetics Co., Ltd</p></td><td><p>599,02</p></td></tr><tr><td></td><td><p>Sinomag Technology Co Ltd</p></td><td><p>3.044,34</p></td></tr><tr><td></td><td><p>Arnold Magnetics (Shenzhen) Ltd.</p></td><td><p>599,02</p></td></tr><tr><td></td><td><p>Ferro Resources Limited</p></td><td><p>599,02</p></td></tr><tr><td></td><td><p>Hunan Aerospace Magnet and Magneto Co., Ltd</p></td><td><p>599,02</p></td></tr><tr><td></td><td><p>Jpmf Guangdong Co., Ltd.</p></td><td><p>599,02</p></td></tr><tr><td></td><td><p>Ningbo Tongchuang Strong Magnet Material Co., Ltd</p></td><td><p>599,02</p></td></tr><tr><td></td><td><p>Sun Magnetic Sys-Tech Co., Ltd.</p></td><td><p>599,02</p></td></tr><tr><td></td><td><p>Tianjin Nibboh Magnets Co., Ltd.</p></td><td><p>599,02</p></td></tr><tr><td></td><td><p>United Magnetics Co., Ltd.</p></td><td><p>599,02</p></td></tr><tr><td></td><td><p>Zhejiang Zhongke Magnetic Industry Co., Ltd.</p></td><td><p>599,02</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>3.044,34</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Ssangyong Materials Corporation</p></td><td><p>0,00</p></td></tr><tr><td></td><td><p>Ugimag Korea Co., Ltd.</p></td><td><p>2.214,90</p></td></tr><tr><td></td><td><p>Dong-A Electric Co., Ltd. Pacific Metals Co., Ltd.</p></td><td><p>190,64</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>2.214,90</p></td></tr></table>
+| País | Produtor/Exportador | Direito Antidumping (US$/t) |
+| --- | --- | --- |
+| China | Hengdian Group Dmegc Magnetics Co., Ltd | 599,02 |
+|  | Sinomag Technology Co Ltd | 3.044,34 |
+|  | Arnold Magnetics (Shenzhen) Ltd. | 599,02 |
+|  | Ferro Resources Limited | 599,02 |
+|  | Hunan Aerospace Magnet and Magneto Co., Ltd | 599,02 |
+|  | Jpmf Guangdong Co., Ltd. | 599,02 |
+|  | Ningbo Tongchuang Strong Magnet Material Co., Ltd | 599,02 |
+|  | Sun Magnetic Sys-Tech Co., Ltd. | 599,02 |
+|  | Tianjin Nibboh Magnets Co., Ltd. | 599,02 |
+|  | United Magnetics Co., Ltd. | 599,02 |
+|  | Zhejiang Zhongke Magnetic Industry Co., Ltd. | 599,02 |
+|  | Demais empresas | 3.044,34 |
+| Coreia do Sul | Ssangyong Materials Corporation | 0,00 |
+|  | Ugimag Korea Co., Ltd. | 2.214,90 |
+|  | Dong-A Electric Co., Ltd. Pacific Metals Co., Ltd. | 190,64 |
+|  | Demais empresas | 2.214,90 |
 
 Ao fim da investigação, foi constatada a existência de dumping nas exportações de ímãs de ferrite em formato de segmento (arco) da China e da Coreia do Sul para o Brasil e de dano à indústria doméstica decorrente de tal prática. A Resolução CAMEX nº 31, de 29/04/2015, então, determinou a aplicação de medida antidumping definitiva, por um período de até 5 anos, na forma de alíquotas específicas, fixadas em dólares estadunidenses por tonelada, nos montantes a seguir especificados:
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping (US$/t)</p></td><td><p>Direito Antidumping (%)</p></td></tr><tr><td><p>China</p></td><td><p>Hengdian Group Dmegc Magnetics Co., Ltd</p></td><td><p>1.987,45</p></td><td><p>66,9%</p></td></tr><tr><td></td><td><p>Sinomag Technology Co., Ltd, Chongqing Lingda Magnetic Technology Co., Ltd.</p></td><td><p>3.382,60</p></td><td><p>104,7%</p></td></tr><tr><td></td><td><p>Arnold Magnetics (Shenzhen) Ltd.</p></td><td><p>2.466,69</p></td><td><p>131,0%</p></td></tr><tr><td></td><td><p>Ferro Resources Limited</p></td><td><p>2.466,69</p></td><td><p>131,0%</p></td></tr><tr><td></td><td><p>Hunan Aerospace Magnet and Magneto Co Ltd.</p></td><td><p>2.466,69</p></td><td><p>131,0%</p></td></tr><tr><td></td><td><p>Jpmf Guangdong Co., Ltd.</p></td><td><p>2.466,69</p></td><td><p>131,0%</p></td></tr><tr><td></td><td><p>Ningbo Tongchuang Strong Magnet Material Co., Ltd.</p></td><td><p>2.466,69</p></td><td><p>131,0%</p></td></tr><tr><td></td><td><p>Sun Magnetic Sys-Tech Co., Ltd.</p></td><td><p>2.466,69</p></td><td><p>131,0%</p></td></tr><tr><td></td><td><p>Tianjin Nibboh Magnets Co., Ltd.</p></td><td><p>2.466,69</p></td><td><p>131,0%</p></td></tr><tr><td></td><td><p>United Magnetics Co., Ltd.</p></td><td><p>2.466,69</p></td><td><p>131,0%</p></td></tr><tr><td></td><td><p>Zhejiang Zhongke Magnetic Industry Co., Ltd.</p></td><td><p>2.466,69</p></td><td><p>131,0%</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>3.382,60</p></td><td><p>95,5%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Ugimag Korea Co., Ltd</p></td><td><p>2.461,00</p></td><td><p>59,2%</p></td></tr><tr><td></td><td><p>Dong-A Electric Co., Ltd. Pacific Metals Co., Ltd.</p></td><td><p>117,38</p></td><td><p>2,8%</p></td></tr><tr><td></td><td><p>Demais, exceto a SSangyong Material Corporation</p></td><td><p>2.461,00</p></td><td><p>59,2%</p></td></tr></table>
+| País | Produtor/Exportador | Direito Antidumping (US$/t) | Direito Antidumping (%) |
+| --- | --- | --- | --- |
+| China | Hengdian Group Dmegc Magnetics Co., Ltd | 1.987,45 | 66,9% |
+|  | Sinomag Technology Co., Ltd, Chongqing Lingda Magnetic Technology Co., Ltd. | 3.382,60 | 104,7% |
+|  | Arnold Magnetics (Shenzhen) Ltd. | 2.466,69 | 131,0% |
+|  | Ferro Resources Limited | 2.466,69 | 131,0% |
+|  | Hunan Aerospace Magnet and Magneto Co Ltd. | 2.466,69 | 131,0% |
+|  | Jpmf Guangdong Co., Ltd. | 2.466,69 | 131,0% |
+|  | Ningbo Tongchuang Strong Magnet Material Co., Ltd. | 2.466,69 | 131,0% |
+|  | Sun Magnetic Sys-Tech Co., Ltd. | 2.466,69 | 131,0% |
+|  | Tianjin Nibboh Magnets Co., Ltd. | 2.466,69 | 131,0% |
+|  | United Magnetics Co., Ltd. | 2.466,69 | 131,0% |
+|  | Zhejiang Zhongke Magnetic Industry Co., Ltd. | 2.466,69 | 131,0% |
+|  | Demais | 3.382,60 | 95,5% |
+| Coreia do Sul | Ugimag Korea Co., Ltd | 2.461,00 | 59,2% |
+|  | Dong-A Electric Co., Ltd. Pacific Metals Co., Ltd. | 117,38 | 2,8% |
+|  | Demais, exceto a SSangyong Material Corporation | 2.461,00 | 59,2% |
 
 Deve ser ressaltado nesta avaliação que a empresa Ssangyong Materials participou da instrução realizada na investigação original e chegou-se à conclusão de que ela não praticou dumping. Assim, para fins das análises listadas neste documento, tal empresa será relacionada como Coreia do Sul (não investigada), como forma de manutenção do paralelismo de tratamento das conclusões alçadas em sede da investigação original.
 
@@ -287,9 +320,34 @@ De acordo com o Guia de Análise de Atos de Concentração Horizontal, emitido p
 
 No caso em análise, o índice HHI foi calculado de forma mais ampla, em relação à origem China foi realizada a abertura por produtor/exportador, dada a fragmentação das exportações dessa origem. No caso da Coreia do Sul, foi realizada a abertura por produtores/exportadores investigados e não investigado (Ssangyong). Para os demais países, não se observou a necessidade de abertura por produtor/exportador, dada [CONFIDENCIAL] , conforme abaixo:
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Ugimag</p></td><td><p>Supergauss</p></td><td><p>China</p></td><td><p>Coreia do Sul (investigadas)</p></td><td><p>Coreia do Sul (não investigada)</p></td></tr><tr><td></td><td></td><td></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td></td><td></td></tr><tr><td><p>P1</p></td><td><p>60-70%</p></td><td><p>0-5%</p></td><td><p>10-20%</p></td><td><p>0-10%</p></td><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-10%</p></td></tr><tr><td><p>P2</p></td><td><p>60-70%</p></td><td><p>0-5%</p></td><td><p>10-20%</p></td><td><p>0-10%</p></td><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-10%</p></td></tr><tr><td><p>P3</p></td><td><p>60-70%</p></td><td><p>0-5%</p></td><td><p>0-10%</p></td><td><p>0-10%</p></td><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-10%</p></td></tr><tr><td><p>P4</p></td><td><p>50-60%</p></td><td><p>0-5%</p></td><td><p>10-20%</p></td><td><p>0-10%</p></td><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-10%</p></td></tr><tr><td><p>P5</p></td><td><p>50-60%</p></td><td><p>0-5%</p></td><td><p>20-30%</p></td><td><p>0-10%</p></td><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-10%</p></td></tr><tr><td><p>P6</p></td><td><p>40-50%</p></td><td><p>0-5%</p></td><td><p>20-30%</p></td><td><p>0-10%</p></td><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-10%</p></td></tr><tr><td><p>P7</p></td><td><p>50-60%</p></td><td><p>0-5%</p></td><td><p>20-30%</p></td><td><p>0-10%</p></td><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-10%</p></td></tr><tr><td><p>P8</p></td><td><p>50-60%</p></td><td><p>0-5%</p></td><td><p>20-30%</p></td><td><p>0-10%</p></td><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-10%</p></td></tr><tr><td><p>P9</p></td><td><p>60-70%</p></td><td><p>0-5%</p></td><td><p>10-20%</p></td><td><p>0-10%</p></td><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-10%</p></td></tr><tr><td><p>P10</p></td><td><p>50-60%</p></td><td><p>0-5%</p></td><td><p>[CONF]</p></td><td><p>0-10%</p></td><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-10%</p></td></tr><tr><td><p>P11</p></td><td><p>30-40%</p></td><td><p>20-30%</p></td><td><p>0-10%</p></td><td><p>0-10%</p></td><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>10-20%</p></td><td><p>0-5%</p></td></tr></table>
+| Período | Ugimag | Supergauss | China | Coreia do Sul (investigadas) | Coreia do Sul (não investigada) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | [CONF] | [CONF] | [CONF] | [CONF] | [CONF] | [CONF] |  |  |
+| P1 | 60-70% | 0-5% | 10-20% | 0-10% | 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-10% |
+| P2 | 60-70% | 0-5% | 10-20% | 0-10% | 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-10% |
+| P3 | 60-70% | 0-5% | 0-10% | 0-10% | 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-10% |
+| P4 | 50-60% | 0-5% | 10-20% | 0-10% | 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-10% |
+| P5 | 50-60% | 0-5% | 20-30% | 0-10% | 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-10% |
+| P6 | 40-50% | 0-5% | 20-30% | 0-10% | 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-10% |
+| P7 | 50-60% | 0-5% | 20-30% | 0-10% | 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-10% |
+| P8 | 50-60% | 0-5% | 20-30% | 0-10% | 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-10% |
+| P9 | 60-70% | 0-5% | 10-20% | 0-10% | 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-10% |
+| P10 | 50-60% | 0-5% | [CONF] | 0-10% | 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-10% |
+| P11 | 30-40% | 20-30% | 0-10% | 0-10% | 0-10% | 0-5% | 0-5% | 0-5% | 10-20% | 0-5% |
 
-<table><tr></tr><tr><td><p>Coreia do Sul (não investigada)</p></td><td><p>Alemanha</p></td><td><p>EUA</p></td><td><p>Indonésia</p></td><td><p>Japão</p></td><td><p>DemaisPaíses</p></td><td><p>HHI</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>4.879</p></td></tr><tr><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>4.267</p></td></tr><tr><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>4.463</p></td></tr><tr><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>3.482</p></td></tr><tr><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>3.424</p></td></tr><tr><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>3.353</p></td></tr><tr><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>3.297</p></td></tr><tr><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>3.483</p></td></tr><tr><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>4.303</p></td></tr><tr><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-10%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>3.571</p></td></tr><tr><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>0-5%</p></td><td><p>1.780</p></td></tr></table>
+| Coreia do Sul (não investigada) | Alemanha | EUA | Indonésia | Japão | DemaisPaíses | HHI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-5% | 4.879 |
+| 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-5% | 4.267 |
+| 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-5% | 4.463 |
+| 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-5% | 3.482 |
+| 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-5% | 3.424 |
+| 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-5% | 3.353 |
+| 0-10% | 0-5% | 0-5% | 0-5% | 0-5% | 0-5% | 3.297 |
+| 0-10% | 0-5% | 0-10% | 0-5% | 0-5% | 0-5% | 3.483 |
+| 0-10% | 0-5% | 0-10% | 0-5% | 0-5% | 0-5% | 4.303 |
+| 0-10% | 0-5% | 0-10% | 0-5% | 0-5% | 0-5% | 3.571 |
+| 0-5% | 0-5% | 0-5% | 0-5% | 0-5% | 0-5% | 1.780 |
 
 Como é possível se verificar ao longo de P1 a P10, o mercado é altamente concentrado, mantendo níveis superiores a 2.500 pontos.
 
@@ -325,7 +383,24 @@ Por fim, as demais partes interessadas respondentes ao Questionário também nã
 
 Não tendo sido apresentadas informações sobre a produção mundial de ímãs de ferrite ao longo da presente avaliação, iniciou-se a avaliação acerca da existência de origens alternativas a partir dos dados disponíveis de exportação. Assim, buscou-se, primeiramente, observar os maiores exportadores mundiais do produto SH 850519, conforme tabela abaixo.
 
-<table><tr></tr><tr><td><p>Exportadores</p></td><td><p>Valor Exportado em 2018 (Milhares de US$)</p></td><td><p>Participação nas exportações mundiais (%)</p></td></tr><tr><td><p>China</p></td><td><p>420.735</p></td><td><p>28,1%</p></td></tr><tr><td><p>Alemanha</p></td><td><p>154.559</p></td><td><p>10,3%</p></td></tr><tr><td><p>Hong Kong</p></td><td><p>141.765</p></td><td><p>9,5%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>134.145</p></td><td><p>9,0%</p></td></tr><tr><td><p>Japão</p></td><td><p>95.843</p></td><td><p>6,4%</p></td></tr><tr><td><p>Estados Unidos da América</p></td><td><p>63.326</p></td><td><p>4,2%</p></td></tr><tr><td><p>Filipinas</p></td><td><p>58.253</p></td><td><p>3,9%</p></td></tr><tr><td><p>França</p></td><td><p>53.609</p></td><td><p>3,6%</p></td></tr><tr><td><p>Malásia</p></td><td><p>43.682</p></td><td><p>2,9%</p></td></tr><tr><td><p>Itália</p></td><td><p>41.644</p></td><td><p>2,8%</p></td></tr><tr><td><p>Holanda</p></td><td><p>30.342</p></td><td><p>2,0%</p></td></tr><tr><td><p>Turquia</p></td><td><p>27.097</p></td><td><p>1,8%</p></td></tr><tr><td><p>Tailândia</p></td><td><p>25.893</p></td><td><p>1,7%</p></td></tr><tr><td><p>Israel</p></td><td><p>24.293</p></td><td><p>1,6%</p></td></tr><tr><td><p>Reino Unido</p></td><td><p>21.129</p></td><td><p>1,4%</p></td></tr><tr><td><p>República Tcheca</p></td><td><p>21.121</p></td><td><p>1,4%</p></td></tr></table>
+| Exportadores | Valor Exportado em 2018 (Milhares de US$) | Participação nas exportações mundiais (%) |
+| --- | --- | --- |
+| China | 420.735 | 28,1% |
+| Alemanha | 154.559 | 10,3% |
+| Hong Kong | 141.765 | 9,5% |
+| Coreia do Sul | 134.145 | 9,0% |
+| Japão | 95.843 | 6,4% |
+| Estados Unidos da América | 63.326 | 4,2% |
+| Filipinas | 58.253 | 3,9% |
+| França | 53.609 | 3,6% |
+| Malásia | 43.682 | 2,9% |
+| Itália | 41.644 | 2,8% |
+| Holanda | 30.342 | 2,0% |
+| Turquia | 27.097 | 1,8% |
+| Tailândia | 25.893 | 1,7% |
+| Israel | 24.293 | 1,6% |
+| Reino Unido | 21.129 | 1,4% |
+| República Tcheca | 21.121 | 1,4% |
 
 A tabela acima mostra que, entre as origens gravadas, está o principal exportador global, a China. Além disso, percebe-se que, do ponto de vista do valor exportado mundialmente, há outras origens que podem ser consideradas alternativas, tais como: Alemanha, Hong Kong, Japão ou Estados Unidos.
 
@@ -333,7 +408,25 @@ Em relação à Hong Kong, os produtores nacionais alegaram que, apesar de ser i
 
 O cenário internacional pode ser analisado também a partir da perspectiva do preço médio praticado por origem. Considerando as principais origens que reportaram suas exportações em 2018, elaborou-se a seguinte tabela, ordenando-se de forma decrescente os preços de exportação mundial de imãs de ferrite com base nas seguintes origens:
 
-<table><tr></tr><tr><td><p>Exportadores</p></td><td><p>Preço (USD/t)</p></td></tr><tr><td><p>China</p></td><td><p>2.520,82</p></td></tr><tr><td><p>Malásia</p></td><td><p>3.730,32</p></td></tr><tr><td><p>República Tcheca</p></td><td><p>3.759,94</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>4.484,80</p></td></tr><tr><td><p>Itália</p></td><td><p>4.495,68</p></td></tr><tr><td><p>Holanda</p></td><td><p>4.558,96</p></td></tr><tr><td><p>Média</p></td><td><p>4.808,70</p></td></tr><tr><td><p>EUA</p></td><td><p>7.557,09</p></td></tr><tr><td><p>Hong Kong</p></td><td><p>9.379,09</p></td></tr><tr><td><p>Japão</p></td><td><p>11.885,29</p></td></tr><tr><td><p>França</p></td><td><p>12.739,78</p></td></tr><tr><td><p>Alemanha</p></td><td><p>13.593,82</p></td></tr><tr><td><p>Reino Unido</p></td><td><p>15.433,89</p></td></tr><tr><td><p>Israel</p></td><td><p>28.885,85</p></td></tr><tr><td><p>Filipinas</p></td><td><p>28.895,34</p></td></tr><tr><td><p>Tailândia</p></td><td><p>38.134,02</p></td></tr><tr><td><p>Turquia</p></td><td><p>53.443,79</p></td></tr></table>
+| Exportadores | Preço (USD/t) |
+| --- | --- |
+| China | 2.520,82 |
+| Malásia | 3.730,32 |
+| República Tcheca | 3.759,94 |
+| Coreia do Sul | 4.484,80 |
+| Itália | 4.495,68 |
+| Holanda | 4.558,96 |
+| Média | 4.808,70 |
+| EUA | 7.557,09 |
+| Hong Kong | 9.379,09 |
+| Japão | 11.885,29 |
+| França | 12.739,78 |
+| Alemanha | 13.593,82 |
+| Reino Unido | 15.433,89 |
+| Israel | 28.885,85 |
+| Filipinas | 28.895,34 |
+| Tailândia | 38.134,02 |
+| Turquia | 53.443,79 |
 
 Observa-se que os preços médios de exportação da China e Coreia do Sul são respectivamente 47,6% e 6,7% inferiores à média mundial. Destaca-se a presença de outras origens não gravadas com preços inferiores à média mundial, tais como: Malásia (22,4%), República Tcheca (21,8%), Itália e Holanda. Observa-se que origens relevantes na exportação mundial se apresentam com preços superiores ao preço médio mundial, como: Alemanha (182,7%), Estados Unidos (57,2%), Hong Kong (95,0%) e Japão.
 
@@ -341,7 +434,24 @@ Observa-se que os preços médios de exportação da China e Coreia do Sul são 
 
 Adicionalmente, com o intuito de avaliar o perfil dos maiores exportadores listados acima, buscou-se referenciar as importações de tais origens com base em suas exportações líquidas (saldo de exportações menos importações) de ímãs de ferrite - em dólares estadunidenses, no nível do produto (SH6) -, conforme tabela a seguir:
 
-<table><tr></tr><tr><td><p>Exportadores</p></td><td><p>Valor (Milhares de US$)</p></td></tr><tr><td><p>China</p></td><td><p>-17.062</p></td></tr><tr><td><p>Alemanha</p></td><td><p>-299.931</p></td></tr><tr><td><p>Hong Kong</p></td><td><p>-49.051</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>-69.019</p></td></tr><tr><td><p>Japão</p></td><td><p>61.988</p></td></tr><tr><td><p>Estados Unidos da América</p></td><td><p>269.504</p></td></tr><tr><td><p>Filipinas</p></td><td><p>-18.693</p></td></tr><tr><td><p>França</p></td><td><p>36.369</p></td></tr><tr><td><p>Malásia</p></td><td><p>-42.910</p></td></tr><tr><td><p>Itália</p></td><td><p>-94.629</p></td></tr><tr><td><p>Holanda</p></td><td><p>-39.082</p></td></tr><tr><td><p>Turquia</p></td><td><p>753</p></td></tr><tr><td><p>Tailândia</p></td><td><p>-61.165</p></td></tr><tr><td><p>Israel</p></td><td><p>-3.912</p></td></tr><tr><td><p>Reino Unido</p></td><td><p>-13.538</p></td></tr><tr><td><p>República Tcheca</p></td><td><p>-8.227</p></td></tr></table>
+| Exportadores | Valor (Milhares de US$) |
+| --- | --- |
+| China | -17.062 |
+| Alemanha | -299.931 |
+| Hong Kong | -49.051 |
+| Coreia do Sul | -69.019 |
+| Japão | 61.988 |
+| Estados Unidos da América | 269.504 |
+| Filipinas | -18.693 |
+| França | 36.369 |
+| Malásia | -42.910 |
+| Itália | -94.629 |
+| Holanda | -39.082 |
+| Turquia | 753 |
+| Tailândia | -61.165 |
+| Israel | -3.912 |
+| Reino Unido | -13.538 |
+| República Tcheca | -8.227 |
 
 Com base na tabela acima, constatou-se que as origens gravadas (China e Coreia do Sul) possuem saldo negativo entre exportações e importações, como também outras origens identificadas como grandes exportadoras (Alemanha e Hong Kong). No entanto, Estados Unidos e Japão apresentam perfis exportadores superavitários no período de 2018.
 
@@ -353,9 +463,35 @@ Convém ressaltar novamente que o período mais recente de P11 abarca somente da
 
 Destaque-se também que não há direito antidumping aplicado à empresa Ssangyong Materials Corporation, razão pela qual a Coreia do Sul aparece nas tabelas tanto como parte das origens investigadas quanto como parte das origens não investigada, conforme a seguir:
 
-<table><tr></tr><tr><td><p>Origens</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td></tr><tr><td><p>China</p></td><td><p>100</p></td><td><p>50-60</p></td><td><p>130,4</p></td><td><p>50-60</p></td><td><p>144,2</p></td><td><p>50-60</p></td><td><p>218,2</p></td><td><p>60-70</p></td><td><p>221,7</p></td><td><p>60-70</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100</p></td><td><p>0-5</p></td><td><p>0,0</p></td><td><p>0-5</p></td><td><p>8,9</p></td><td><p>50-60</p></td><td><p>84,1</p></td><td><p>0-5</p></td><td><p>145,9</p></td><td><p>0-5</p></td></tr><tr><td><p>Total (investigado)</p></td><td><p>100</p></td><td><p>60-70</p></td><td><p>121,6</p></td><td><p>0-60</p></td><td><p>135,1</p></td><td><p>50-60</p></td><td><p>209,1</p></td><td><p>60-70</p></td><td><p>216,5</p></td><td><p>70-80</p></td></tr><tr><td><p>Coreia do Sul (não investigada)</p></td><td><p>100</p></td><td><p>20-30</p></td><td><p>132,4</p></td><td><p>20-30</p></td><td><p>138,4</p></td><td><p>20-30</p></td><td><p>112,6</p></td><td><p>10-20</p></td><td><p>122,5</p></td><td><p>10-20</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100</p></td><td><p>10-20</p></td><td><p>127,7</p></td><td><p>10-20</p></td><td><p>63,2</p></td><td><p>0-10</p></td><td><p>36,4</p></td><td><p>0-5</p></td><td><p>35,3</p></td><td><p>0-5</p></td></tr><tr><td><p>EUA</p></td><td><p>100</p></td><td><p>0-5</p></td><td><p>55,0</p></td><td><p>0-5</p></td><td><p>3.710,0</p></td><td><p>0-10</p></td><td><p>6.055,0</p></td><td><p>0-10</p></td><td><p>5.325,0</p></td><td><p>0-10</p></td></tr><tr><td><p>Indonésia</p></td><td><p>0</p></td><td><p>0-5</p></td><td><p>100</p></td><td><p>0-5</p></td><td><p>221,9</p></td><td><p>0-5</p></td><td><p>296,6</p></td><td><p>0-5</p></td><td><p>256,2</p></td><td><p>0-5</p></td></tr><tr><td><p>Japão</p></td><td><p>100</p></td><td><p>0-5</p></td><td><p>0</p></td><td><p>0-5</p></td><td><p>271,4</p></td><td><p>0-5</p></td><td><p>942,9</p></td><td><p>0-5</p></td><td><p>671,4</p></td><td><p>0-5</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>0</p></td><td><p>0-5</p></td><td><p>100,0</p></td><td><p>0-10</p></td><td><p>0,0</p></td><td><p>0-5</p></td><td><p>0,1</p></td><td><p>0-5</p></td><td><p>0,4</p></td><td><p>0-5</p></td></tr><tr><td><p>Total (exceto investigado)</p></td><td><p>100</p></td><td><p>30-40</p></td><td><p>113,8</p></td><td><p>40-50</p></td><td><p>103,3</p></td><td><p>40-50</p></td><td><p>99,4</p></td><td><p>30-40</p></td><td><p>98,4</p></td><td><p>20-30</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100</p></td><td><p>100</p></td><td><p>137,7</p></td><td><p>100</p></td><td><p>139,9</p></td><td><p>100</p></td><td><p>182,6</p></td><td><p>100</p></td><td><p>186,4</p></td><td><p>100</p></td></tr></table>
+| Origens | P1 | P2 | P3 | P4 | P5 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | ton | % | ton | % | ton | % | ton | % | ton | % |
+| China | 100 | 50-60 | 130,4 | 50-60 | 144,2 | 50-60 | 218,2 | 60-70 | 221,7 | 60-70 |
+| Coreia do Sul | 100 | 0-5 | 0,0 | 0-5 | 8,9 | 50-60 | 84,1 | 0-5 | 145,9 | 0-5 |
+| Total (investigado) | 100 | 60-70 | 121,6 | 0-60 | 135,1 | 50-60 | 209,1 | 60-70 | 216,5 | 70-80 |
+| Coreia do Sul (não investigada) | 100 | 20-30 | 132,4 | 20-30 | 138,4 | 20-30 | 112,6 | 10-20 | 122,5 | 10-20 |
+| Alemanha | 100 | 10-20 | 127,7 | 10-20 | 63,2 | 0-10 | 36,4 | 0-5 | 35,3 | 0-5 |
+| EUA | 100 | 0-5 | 55,0 | 0-5 | 3.710,0 | 0-10 | 6.055,0 | 0-10 | 5.325,0 | 0-10 |
+| Indonésia | 0 | 0-5 | 100 | 0-5 | 221,9 | 0-5 | 296,6 | 0-5 | 256,2 | 0-5 |
+| Japão | 100 | 0-5 | 0 | 0-5 | 271,4 | 0-5 | 942,9 | 0-5 | 671,4 | 0-5 |
+| Demais Países\* | 0 | 0-5 | 100,0 | 0-10 | 0,0 | 0-5 | 0,1 | 0-5 | 0,4 | 0-5 |
+| Total (exceto investigado) | 100 | 30-40 | 113,8 | 40-50 | 103,3 | 40-50 | 99,4 | 30-40 | 98,4 | 20-30 |
+| Total Geral | 100 | 100 | 137,7 | 100 | 139,9 | 100 | 182,6 | 100 | 186,4 | 100 |
 
-<table><tr></tr><tr><td><p>P6</p></td><td><p>P7</p></td><td><p>P8</p></td><td><p>P9</p></td><td><p>P10</p></td><td><p>P11</p></td></tr><tr><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td></tr><tr><td><p>200,8</p></td><td><p>60-70</p></td><td><p>121,4</p></td><td><p>60-70</p></td><td><p>116,5</p></td><td><p>50-60</p></td><td><p>73,3</p></td><td><p>60-70</p></td><td><p>475,4</p></td><td><p>60-70</p></td><td><p>46,0</p></td><td><p>50-60</p></td></tr><tr><td><p>109,9</p></td><td><p>0-5</p></td><td><p>63,1</p></td><td><p>0-5</p></td><td><p>59,2</p></td><td><p>0-5</p></td><td><p>4,8</p></td><td><p>0-5</p></td><td><p>63</p></td><td><p>0-10</p></td><td><p>350,0</p></td><td><p>20-30</p></td></tr><tr><td><p>194,6</p></td><td><p>60-70</p></td><td><p>117,3</p></td><td><p>60-70</p></td><td><p>112,6</p></td><td><p>60-70</p></td><td><p>68,6</p></td><td><p>70-80</p></td><td><p>538</p></td><td><p>70-80</p></td><td><p>66,5</p></td><td><p>70-80</p></td></tr><tr><td><p>96,6</p></td><td><p>10-20</p></td><td><p>73,9</p></td><td><p>10-20</p></td><td><p>72,2</p></td><td><p>10-20</p></td><td><p>24,7</p></td><td><p>0-10</p></td><td><p>10,7</p></td><td><p>0-5</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>45,9</p></td><td><p>0-5</p></td><td><p>38,9</p></td><td><p>0-5</p></td><td><p>34,5</p></td><td><p>0-5</p></td><td><p>17,0</p></td><td><p>0-5</p></td><td><p>22,3</p></td><td><p>0-5</p></td><td><p>16,9</p></td><td><p>0-5</p></td></tr><tr><td><p>6.005,0</p></td><td><p>0-10</p></td><td><p>4.130,0</p></td><td><p>0-10</p></td><td><p>4.945,0</p></td><td><p>10-20</p></td><td><p>3.785,0</p></td><td><p>10-20</p></td><td><p>116</p></td><td><p>10-20</p></td><td><p>1.785,0</p></td><td><p>0-10</p></td></tr><tr><td><p>224,0</p></td><td><p>30-40</p></td><td><p>173,3</p></td><td><p>30-40</p></td><td><p>251,4</p></td><td><p>30-40</p></td><td><p>224,7</p></td><td><p>0-10</p></td><td><p>54,7</p></td><td><p>0-10</p></td><td><p>124,7</p></td><td><p>0-5</p></td></tr><tr><td><p>785,7</p></td><td><p>0-10</p></td><td><p>142,9</p></td><td><p>0-10</p></td><td><p>428,6</p></td><td><p>0-10</p></td><td><p>1.571,4</p></td><td><p>0-10</p></td><td><p>8,4</p></td><td><p>0-5</p></td><td><p>871,4</p></td><td><p>0-5</p></td></tr><tr><td><p>0,2</p></td><td><p>0-5</p></td><td><p>0,1</p></td><td><p>0-5</p></td><td><p>3,6</p></td><td><p>0-5</p></td><td><p>0,0</p></td><td><p>0</p></td><td><p>0,7</p></td><td><p>0-5</p></td><td><p>8,9</p></td><td><p>0-5</p></td></tr><tr><td><p>91,5</p></td><td><p>30-40</p></td><td><p>68,1</p></td><td><p>30-40</p></td><td><p>73,8</p></td><td><p>30-40</p></td><td><p>42,6</p></td><td><p>30-40</p></td><td><p>213</p></td><td><p>20-30</p></td><td><p>19,5</p></td><td><p>20-30</p></td></tr><tr><td><p>169,3</p></td><td><p>100</p></td><td><p>109,4</p></td><td><p>100</p></td><td><p>109,7</p></td><td><p>100</p></td><td><p>65,6</p></td><td><p>100</p></td><td><p>97,0</p></td><td><p>100</p></td><td><p>51,2</p></td><td><p>100</p></td></tr></table>
+| P6 | P7 | P8 | P9 | P10 | P11 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ton | % | ton | % | ton | % | ton | % | ton | % | ton | % |
+| 200,8 | 60-70 | 121,4 | 60-70 | 116,5 | 50-60 | 73,3 | 60-70 | 475,4 | 60-70 | 46,0 | 50-60 |
+| 109,9 | 0-5 | 63,1 | 0-5 | 59,2 | 0-5 | 4,8 | 0-5 | 63 | 0-10 | 350,0 | 20-30 |
+| 194,6 | 60-70 | 117,3 | 60-70 | 112,6 | 60-70 | 68,6 | 70-80 | 538 | 70-80 | 66,5 | 70-80 |
+| 96,6 | 10-20 | 73,9 | 10-20 | 72,2 | 10-20 | 24,7 | 0-10 | 10,7 | 0-5 | 0 | 0 |
+| 45,9 | 0-5 | 38,9 | 0-5 | 34,5 | 0-5 | 17,0 | 0-5 | 22,3 | 0-5 | 16,9 | 0-5 |
+| 6.005,0 | 0-10 | 4.130,0 | 0-10 | 4.945,0 | 10-20 | 3.785,0 | 10-20 | 116 | 10-20 | 1.785,0 | 0-10 |
+| 224,0 | 30-40 | 173,3 | 30-40 | 251,4 | 30-40 | 224,7 | 0-10 | 54,7 | 0-10 | 124,7 | 0-5 |
+| 785,7 | 0-10 | 142,9 | 0-10 | 428,6 | 0-10 | 1.571,4 | 0-10 | 8,4 | 0-5 | 871,4 | 0-5 |
+| 0,2 | 0-5 | 0,1 | 0-5 | 3,6 | 0-5 | 0,0 | 0 | 0,7 | 0-5 | 8,9 | 0-5 |
+| 91,5 | 30-40 | 68,1 | 30-40 | 73,8 | 30-40 | 42,6 | 30-40 | 213 | 20-30 | 19,5 | 20-30 |
+| 169,3 | 100 | 109,4 | 100 | 109,7 | 100 | 65,6 | 100 | 97,0 | 100 | 51,2 | 100 |
 
 Nos termos da tabela , mesmo com a aplicação de medidas de defesa comercial, a China permanece como a principal fonte das importações brasileiras, representando [CONFIDENCIAL] 60-70% e [CONFIDENCIAL] 50-60% do total das importações nos períodos mais recentes da análise (P10 e P11), enquanto Coreia do Sul (investigada) se apresenta com trajetória de crescimento em P10 e P11, com participação nas importações brasileiras de [CONFIDENCIAL]0-10% e [CONFIDENCIAL]20-30%.
 
@@ -375,9 +511,33 @@ Para aprofundar o exame da existência de possíveis fontes alternativas do prod
 
 Conforme descrito na tabela abaixo, observa-se que os preços das origens gravadas foram inferiores às origens não gravadas em todo o período de análise (P1 a P11). Destaca-se que China, a principal fonte das importações brasileiras, pratica os menores preços de importação de imãs de ferrite, conforme tabela e gráfico que seguem:
 
-<table><tr></tr><tr><td><p>Origens</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>74,2</p></td><td><p>114,8</p></td><td><p>73,5</p></td><td><p>82,5</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100,0</p></td><td><p>0,0</p></td><td><p>240,3</p></td><td><p>138,5</p></td><td><p>114,7</p></td></tr><tr><td><p>Total (investigado)</p></td><td><p>100,0</p></td><td><p>75,6</p></td><td><p>117,2</p></td><td><p>75,6</p></td><td><p>84,1</p></td></tr><tr><td><p>Coreia do Sul (não investigada)</p></td><td><p>100,0</p></td><td><p>85,8</p></td><td><p>85,2</p></td><td><p>77,8</p></td><td><p>77,4</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>119,9</p></td><td><p>157,3</p></td><td><p>167,6</p></td><td><p>127,2</p></td></tr><tr><td><p>Estados Unidos da América</p></td><td><p>100,0</p></td><td><p>167,6</p></td><td><p>71,2</p></td><td><p>72,8</p></td><td><p>72,1</p></td></tr><tr><td><p>Indonésia</p></td><td><p>0</p></td><td><p>100,0</p></td><td><p>45,4</p></td><td><p>45,0</p></td><td><p>56,3</p></td></tr><tr><td><p>Japão</p></td><td><p>100,0</p></td><td><p>0</p></td><td><p>129,3</p></td><td><p>146,8</p></td><td><p>133,3</p></td></tr><tr><td><p>Demais Países</p></td><td><p>100,0</p></td><td><p>2,6</p></td><td><p>63,0</p></td><td><p>17,5</p></td><td><p>18,3</p></td></tr><tr><td><p>Total (não investigado)</p></td><td><p>100,0</p></td><td><p>93,7</p></td><td><p>97,4</p></td><td><p>93,4</p></td><td><p>89,2</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>87,3</p></td><td><p>108,2</p></td><td><p>80,0</p></td><td><p>83,3</p></td></tr></table>
+| Origens | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| China | 100,0 | 74,2 | 114,8 | 73,5 | 82,5 |
+| Coreia do Sul | 100,0 | 0,0 | 240,3 | 138,5 | 114,7 |
+| Total (investigado) | 100,0 | 75,6 | 117,2 | 75,6 | 84,1 |
+| Coreia do Sul (não investigada) | 100,0 | 85,8 | 85,2 | 77,8 | 77,4 |
+| Alemanha | 100,0 | 119,9 | 157,3 | 167,6 | 127,2 |
+| Estados Unidos da América | 100,0 | 167,6 | 71,2 | 72,8 | 72,1 |
+| Indonésia | 0 | 100,0 | 45,4 | 45,0 | 56,3 |
+| Japão | 100,0 | 0 | 129,3 | 146,8 | 133,3 |
+| Demais Países | 100,0 | 2,6 | 63,0 | 17,5 | 18,3 |
+| Total (não investigado) | 100,0 | 93,7 | 97,4 | 93,4 | 89,2 |
+| Total Geral | 100,0 | 87,3 | 108,2 | 80,0 | 83,3 |
 
-<table><tr></tr><tr><td><p>P6</p></td><td><p>P7</p></td><td><p>P8</p></td><td><p>P9</p></td><td><p>P10</p></td><td><p>P11</p></td></tr><tr><td><p>68,5</p></td><td><p>76,1</p></td><td><p>77,4</p></td><td><p>100,1</p></td><td><p>94,2</p></td><td><p>105,6</p></td></tr><tr><td><p>109,9</p></td><td><p>122,6</p></td><td><p>239,4</p></td><td><p>236,4</p></td><td><p>210,9</p></td><td><p>151,3</p></td></tr><tr><td><p>70,2</p></td><td><p>78,0</p></td><td><p>82,4</p></td><td><p>102,3</p></td><td><p>103,0</p></td><td><p>109,2</p></td></tr><tr><td><p>74,3</p></td><td><p>73,5</p></td><td><p>68,5</p></td><td><p>72,5</p></td><td><p>86,9</p></td><td><p>0</p></td></tr><tr><td><p>109,5</p></td><td><p>88,8</p></td><td><p>87,7</p></td><td><p>92,2</p></td><td><p>113,3</p></td><td><p>96,6</p></td></tr><tr><td><p>71,0</p></td><td><p>62,0</p></td><td><p>55,5</p></td><td><p>61,4</p></td><td><p>71,2</p></td><td><p>78,3</p></td></tr><tr><td><p>63,4</p></td><td><p>69,4</p></td><td><p>46,8</p></td><td><p>42,6</p></td><td><p>46,1</p></td><td><p>45,5</p></td></tr><tr><td><p>86,4</p></td><td><p>94,6</p></td><td><p>63,9</p></td><td><p>58,1</p></td><td><p>62,9</p></td><td><p>62,1</p></td></tr><tr><td><p>6,9</p></td><td><p>7,9</p></td><td><p>4,9</p></td><td><p>4,6</p></td><td><p>5,0</p></td><td><p>6,1</p></td></tr><tr><td><p>102,4</p></td><td><p>116,7</p></td><td><p>90,1</p></td><td><p>83,9</p></td><td><p>76,1</p></td><td><p>88,8</p></td></tr><tr><td><p>99,1</p></td><td><p>104,9</p></td><td><p>75,4</p></td><td><p>79,4</p></td><td><p>79,1</p></td><td><p>95,5</p></td></tr></table>
+| P6 | P7 | P8 | P9 | P10 | P11 |
+| --- | --- | --- | --- | --- | --- |
+| 68,5 | 76,1 | 77,4 | 100,1 | 94,2 | 105,6 |
+| 109,9 | 122,6 | 239,4 | 236,4 | 210,9 | 151,3 |
+| 70,2 | 78,0 | 82,4 | 102,3 | 103,0 | 109,2 |
+| 74,3 | 73,5 | 68,5 | 72,5 | 86,9 | 0 |
+| 109,5 | 88,8 | 87,7 | 92,2 | 113,3 | 96,6 |
+| 71,0 | 62,0 | 55,5 | 61,4 | 71,2 | 78,3 |
+| 63,4 | 69,4 | 46,8 | 42,6 | 46,1 | 45,5 |
+| 86,4 | 94,6 | 63,9 | 58,1 | 62,9 | 62,1 |
+| 6,9 | 7,9 | 4,9 | 4,6 | 5,0 | 6,1 |
+| 102,4 | 116,7 | 90,1 | 83,9 | 76,1 | 88,8 |
+| 99,1 | 104,9 | 75,4 | 79,4 | 79,1 | 95,5 |
 
 [CONFIDENCIAL]
 
@@ -437,7 +597,21 @@ Nesse sentido, a Bosch argumentou que o fato de o produto Ex-001 do item 8505.19
 
 O subitem referente ao produto em análise é objeto das seguintes preferências tarifárias, concedidas pelo Brasil/Mercosul, que reduzem a alíquota do Imposto de Importação incidente sobre o produto:
 
-<table><tr></tr><tr><td><p>País/Bloco</p></td><td><p>Base Legal</p></td><td><p>Preferência Tarifária</p></td></tr><tr><td><p>Mercosul</p></td><td><p>ACE-18: Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Argentina</p></td><td><p>ACE 14: Brasil-Argentina</p></td><td><p>100%</p></td></tr><tr><td><p>Bolívia</p></td><td><p>ACE36: Mercosul-Bolívia</p></td><td><p>100%</p></td></tr><tr><td><p>Chile</p></td><td><p>ACE35: Mercosul-Chile</p></td><td><p>100%</p></td></tr><tr><td><p>Colômbia</p></td><td><p>ACE59: Mercosul-Colômbia</p></td><td><p>100%</p></td></tr><tr><td><p>Cuba</p></td><td><p>APTR04: Cuba-Brasil</p></td><td><p>28%</p></td></tr><tr><td><p>Equador</p></td><td><p>ACE 59: Mercosul-Equador</p></td><td><p>100%</p></td></tr><tr><td><p>Israel</p></td><td><p>ALC: Mercosul-Israel</p></td><td><p>100%</p></td></tr><tr><td><p>México</p></td><td><p>APTR04: México-Brasil</p></td><td><p>20%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>APTR04: Paraguai-Brasil</p></td><td><p>48%</p></td></tr><tr><td><p>Peru</p></td><td><p>ACE 58: Mercosul-Peru</p></td><td><p>100%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE 02: Brasil-Uruguai</p></td><td><p>100%</p></td></tr><tr><td><p>Venezuela</p></td><td><p>ACE 59: Mercosul-Venezuela</p></td><td><p>100%</p></td></tr></table>
+| País/Bloco | Base Legal | Preferência Tarifária |
+| --- | --- | --- |
+| Mercosul | ACE-18: Mercosul | 100% |
+| Argentina | ACE 14: Brasil-Argentina | 100% |
+| Bolívia | ACE36: Mercosul-Bolívia | 100% |
+| Chile | ACE35: Mercosul-Chile | 100% |
+| Colômbia | ACE59: Mercosul-Colômbia | 100% |
+| Cuba | APTR04: Cuba-Brasil | 28% |
+| Equador | ACE 59: Mercosul-Equador | 100% |
+| Israel | ALC: Mercosul-Israel | 100% |
+| México | APTR04: México-Brasil | 20% |
+| Paraguai | APTR04: Paraguai-Brasil | 48% |
+| Peru | ACE 58: Mercosul-Peru | 100% |
+| Uruguai | ACE 02: Brasil-Uruguai | 100% |
+| Venezuela | ACE 59: Mercosul-Venezuela | 100% |
 
 Dentre os países aos quais foram concedidas preferências tarifárias, nenhum é fonte relevante para as importações de ímãs de ferrite em formato de segmento (arco).
 
@@ -467,9 +641,35 @@ os dados utilizados na investigação original e das informações atualizadas e
 
 Haja vista não ter sido identificado consumo cativo do produto sob análise em ambos ofertantes nacionais, considerou-se que o mercado brasileiro e o consumo nacional aparente como equivalentes.
 
-<table><tr></tr><tr><td><p></p></td><td><p>Ugimag</p></td><td><p>Supergauss</p></td><td><p>China</p></td><td><p>Coreia do Sul</p></td><td><p>Coreia do Sul (não investigada)</p></td></tr><tr><td><p>Períodos</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td></tr><tr><td><p>P1</p></td><td><p>100</p></td><td><p>60-70</p></td><td><p>100</p></td><td><p>0-5</p></td><td><p>100</p></td><td><p>10-20</p></td><td><p>100</p></td><td><p>0-5</p></td><td><p>100</p></td><td><p>0-10</p></td></tr><tr><td><p>P2</p></td><td><p>105,9</p></td><td><p>60-70</p></td><td><p>92,2</p></td><td><p>0-5</p></td><td><p>130,4</p></td><td><p>10-20</p></td><td><p>0,0</p></td><td><p>0-5</p></td><td><p>132,4</p></td><td><p>0-10</p></td></tr><tr><td><p>P3</p></td><td><p>106,1</p></td><td><p>60-70</p></td><td><p>6,4</p></td><td><p>0-5</p></td><td><p>144,2</p></td><td><p>10-20</p></td><td><p>8,9</p></td><td><p>0-5</p></td><td><p>138,4</p></td><td><p>0-10</p></td></tr><tr><td><p>P4</p></td><td><p>93,6</p></td><td><p>50-60</p></td><td><p>7,7</p></td><td><p>0-5</p></td><td><p>218,2</p></td><td><p>20-30</p></td><td><p>84,1</p></td><td><p>0-5</p></td><td><p>112,6</p></td><td><p>0-10</p></td></tr><tr><td><p>P5</p></td><td><p>88,1</p></td><td><p>50-60</p></td><td><p>12,5</p></td><td><p>0-5</p></td><td><p>221,7</p></td><td><p>30-40</p></td><td><p>145,9</p></td><td><p>0-5</p></td><td><p>122,5</p></td><td><p>0-10</p></td></tr><tr><td><p>P6</p></td><td><p>65,0</p></td><td><p>40-50</p></td><td><p>14,8</p></td><td><p>0-5</p></td><td><p>200,8</p></td><td><p>30-40</p></td><td><p>109,9</p></td><td><p>0-5</p></td><td><p>96,6</p></td><td><p>0-10</p></td></tr><tr><td><p>P7</p></td><td><p>46,5</p></td><td><p>50-60</p></td><td><p>7,8</p></td><td><p>0-5</p></td><td><p>121,4</p></td><td><p>30-40</p></td><td><p>63,1</p></td><td><p>0-5</p></td><td><p>73,9</p></td><td><p>0-10</p></td></tr><tr><td><p>P8</p></td><td><p>53,5</p></td><td><p>50-60</p></td><td><p>15,6</p></td><td><p>0-5</p></td><td><p>116,5</p></td><td><p>20-30</p></td><td><p>59,2</p></td><td><p>0-5</p></td><td><p>72,2</p></td><td><p>0-10</p></td></tr><tr><td><p>P9</p></td><td><p>48,2</p></td><td><p>60-70</p></td><td><p>16,4</p></td><td><p>0-5</p></td><td><p>73,3</p></td><td><p>20-30</p></td><td><p>4,8</p></td><td><p>0-5</p></td><td><p>24,7</p></td><td><p>0-10</p></td></tr><tr><td><p>P10</p></td><td><p>56,8</p></td><td><p>50-60</p></td><td><p>38,3</p></td><td><p>0-5</p></td><td><p>108,9</p></td><td><p>20-30</p></td><td><p>200,6</p></td><td><p>0-5</p></td><td><p>5,4</p></td><td><p>0-10</p></td></tr><tr><td><p>P11</p></td><td><p>13,3</p></td><td><p>30-40</p></td><td><p>128,1</p></td><td><p>20-30</p></td><td><p>46,0</p></td><td><p>20-30</p></td><td><p>350,3</p></td><td><p>10-20</p></td><td><p>0,0</p></td><td><p>0-5</p></td></tr></table>
+|  | Ugimag | Supergauss | China | Coreia do Sul | Coreia do Sul (não investigada) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Períodos | ton | % | ton | % | ton | % | ton | % | ton | % |
+| P1 | 100 | 60-70 | 100 | 0-5 | 100 | 10-20 | 100 | 0-5 | 100 | 0-10 |
+| P2 | 105,9 | 60-70 | 92,2 | 0-5 | 130,4 | 10-20 | 0,0 | 0-5 | 132,4 | 0-10 |
+| P3 | 106,1 | 60-70 | 6,4 | 0-5 | 144,2 | 10-20 | 8,9 | 0-5 | 138,4 | 0-10 |
+| P4 | 93,6 | 50-60 | 7,7 | 0-5 | 218,2 | 20-30 | 84,1 | 0-5 | 112,6 | 0-10 |
+| P5 | 88,1 | 50-60 | 12,5 | 0-5 | 221,7 | 30-40 | 145,9 | 0-5 | 122,5 | 0-10 |
+| P6 | 65,0 | 40-50 | 14,8 | 0-5 | 200,8 | 30-40 | 109,9 | 0-5 | 96,6 | 0-10 |
+| P7 | 46,5 | 50-60 | 7,8 | 0-5 | 121,4 | 30-40 | 63,1 | 0-5 | 73,9 | 0-10 |
+| P8 | 53,5 | 50-60 | 15,6 | 0-5 | 116,5 | 20-30 | 59,2 | 0-5 | 72,2 | 0-10 |
+| P9 | 48,2 | 60-70 | 16,4 | 0-5 | 73,3 | 20-30 | 4,8 | 0-5 | 24,7 | 0-10 |
+| P10 | 56,8 | 50-60 | 38,3 | 0-5 | 108,9 | 20-30 | 200,6 | 0-5 | 5,4 | 0-10 |
+| P11 | 13,3 | 30-40 | 128,1 | 20-30 | 46,0 | 20-30 | 350,3 | 10-20 | 0,0 | 0-5 |
 
-<table><tr></tr><tr><td><p>Alemanha</p></td><td><p>EUA</p></td><td><p>Indonésia</p></td><td><p>Japão</p></td><td><p>Demais Países*</p></td><td><p>Mercado Brasileiro</p></td></tr><tr><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td><td><p>ton</p></td><td><p>%</p></td></tr><tr><td><p>100</p></td><td><p>0-5</p></td><td><p>100</p></td><td><p>0-5</p></td><td><p>100</p></td><td><p>0-5</p></td><td><p>100</p></td><td><p>0-5</p></td><td><p>0</p></td><td><p>0-5</p></td><td><p>100</p></td><td><p>100</p></td></tr><tr><td><p>127,7</p></td><td><p>0-5</p></td><td><p>50,0</p></td><td><p>0-5</p></td><td><p>0,0</p></td><td><p>0-5</p></td><td><p>0,0</p></td><td><p>0-5</p></td><td><p>100</p></td><td><p>0-5</p></td><td><p>114,0</p></td><td><p>100</p></td></tr><tr><td><p>63,2</p></td><td><p>0-5</p></td><td><p>3.700,0</p></td><td><p>0-5</p></td><td><p>213,3</p></td><td><p>0-5</p></td><td><p>271,4</p></td><td><p>0-5</p></td><td><p>-</p></td><td><p>0-5</p></td><td><p>110,9</p></td><td><p>100</p></td></tr><tr><td><p>36,4</p></td><td><p>0-5</p></td><td><p>6.050,0</p></td><td><p>0-5</p></td><td><p>286,7</p></td><td><p>0-5</p></td><td><p>942,9</p></td><td><p>0-5</p></td><td><p>0,1</p></td><td><p>0-5</p></td><td><p>114,0</p></td><td><p>100</p></td></tr><tr><td><p>35,3</p></td><td><p>0-5</p></td><td><p>5.300,0</p></td><td><p>0-5</p></td><td><p>246,7</p></td><td><p>0-5</p></td><td><p>671,4</p></td><td><p>0-5</p></td><td><p>0,4</p></td><td><p>0-5</p></td><td><p>111,6</p></td><td><p>100</p></td></tr><tr><td><p>45,9</p></td><td><p>0-5</p></td><td><p>6.000,0</p></td><td><p>5-10</p></td><td><p>220,0</p></td><td><p>0-5</p></td><td><p>785,7</p></td><td><p>0-5</p></td><td><p>0,2</p></td><td><p>0-5</p></td><td><p>91,2</p></td><td><p>100</p></td></tr><tr><td><p>38,9</p></td><td><p>0-5</p></td><td><p>4.150,0</p></td><td><p>5-10</p></td><td><p>166,7</p></td><td><p>0-5</p></td><td><p>142,9</p></td><td><p>0-5</p></td><td><p>0,1</p></td><td><p>0-5</p></td><td><p>61,9</p></td><td><p>100</p></td></tr><tr><td><p>34,5</p></td><td><p>0-5</p></td><td><p>4.950,0</p></td><td><p>5-10</p></td><td><p>246,7</p></td><td><p>0-5</p></td><td><p>428,6</p></td><td><p>0-5</p></td><td><p>3,6</p></td><td><p>0-5</p></td><td><p>67,1</p></td><td><p>100</p></td></tr><tr><td><p>17,0</p></td><td><p>0-5</p></td><td><p>3.800,0</p></td><td><p>5-10</p></td><td><p>220,0</p></td><td><p>0-5</p></td><td><p>1.571,4</p></td><td><p>0-5</p></td><td><p>0,0</p></td><td><p>0-5</p></td><td><p>51,6</p></td><td><p>100</p></td></tr><tr><td><p>21,3</p></td><td><p>0-5</p></td><td><p>5.800,0</p></td><td><p>5-10</p></td><td><p>366,7</p></td><td><p>0-5</p></td><td><p>1.200,0</p></td><td><p>0-5</p></td><td><p>0,8</p></td><td><p>0-5</p></td><td><p>67,0</p></td><td><p>100</p></td></tr><tr><td><p>16,9</p></td><td><p>0-5</p></td><td><p>1.800,0</p></td><td><p>0-5</p></td><td><p>120,0</p></td><td><p>0-5</p></td><td><p>871,4</p></td><td><p>0-5</p></td><td><p>8,8</p></td><td><p>0-5</p></td><td><p>28,8</p></td><td><p>100</p></td></tr></table>
+| Alemanha | EUA | Indonésia | Japão | Demais Países\* | Mercado Brasileiro |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ton | % | ton | % | ton | % | ton | % | ton | % | ton | % |
+| 100 | 0-5 | 100 | 0-5 | 100 | 0-5 | 100 | 0-5 | 0 | 0-5 | 100 | 100 |
+| 127,7 | 0-5 | 50,0 | 0-5 | 0,0 | 0-5 | 0,0 | 0-5 | 100 | 0-5 | 114,0 | 100 |
+| 63,2 | 0-5 | 3.700,0 | 0-5 | 213,3 | 0-5 | 271,4 | 0-5 | - | 0-5 | 110,9 | 100 |
+| 36,4 | 0-5 | 6.050,0 | 0-5 | 286,7 | 0-5 | 942,9 | 0-5 | 0,1 | 0-5 | 114,0 | 100 |
+| 35,3 | 0-5 | 5.300,0 | 0-5 | 246,7 | 0-5 | 671,4 | 0-5 | 0,4 | 0-5 | 111,6 | 100 |
+| 45,9 | 0-5 | 6.000,0 | 5-10 | 220,0 | 0-5 | 785,7 | 0-5 | 0,2 | 0-5 | 91,2 | 100 |
+| 38,9 | 0-5 | 4.150,0 | 5-10 | 166,7 | 0-5 | 142,9 | 0-5 | 0,1 | 0-5 | 61,9 | 100 |
+| 34,5 | 0-5 | 4.950,0 | 5-10 | 246,7 | 0-5 | 428,6 | 0-5 | 3,6 | 0-5 | 67,1 | 100 |
+| 17,0 | 0-5 | 3.800,0 | 5-10 | 220,0 | 0-5 | 1.571,4 | 0-5 | 0,0 | 0-5 | 51,6 | 100 |
+| 21,3 | 0-5 | 5.800,0 | 5-10 | 366,7 | 0-5 | 1.200,0 | 0-5 | 0,8 | 0-5 | 67,0 | 100 |
+| 16,9 | 0-5 | 1.800,0 | 0-5 | 120,0 | 0-5 | 871,4 | 0-5 | 8,8 | 0-5 | 28,8 | 100 |
 
 [CONFIDENCIAL]
 
@@ -487,7 +687,19 @@ Na avaliação final de interesse público, foram aprofundados os elementos atin
 
 Inicialmente, com o intuito de avaliar o risco de desabastecimento e de interrupção do fornecimento pelos produtores nacionais (indústria doméstica Ugimag e o outro produtor nacional Supergauss), é necessário analisar os dados da produção nacional em relação à capacidade instalada da oferta nacional, à capacidade ociosa e aos estoques ímãs de ferrite para que possam ser comparados com os dados do mercado brasileiro do produto. Cabe novamente ressaltar que não houve consumo cativo por parte dos ofertantes nacionais, como já indicado anteriormente.
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Capacidade Instalada Efetiva</p></td><td><p>Produção</p></td><td><p>Estoques</p></td><td><p>Vendas</p></td><td><p>Mercado Brasileiro</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>100,0</p></td><td><p>116,3</p></td><td><p>24,5</p></td><td><p>105,0</p></td><td><p>114,0</p></td></tr><tr><td><p>P3</p></td><td><p>108,3</p></td><td><p>106,8</p></td><td><p>78,8</p></td><td><p>100,0</p></td><td><p>110,9</p></td></tr><tr><td><p>P4</p></td><td><p>93,7</p></td><td><p>93,3</p></td><td><p>48,6</p></td><td><p>88,3</p></td><td><p>114,0</p></td></tr><tr><td><p>P5</p></td><td><p>103,5</p></td><td><p>94,1</p></td><td><p>12,7</p></td><td><p>83,5</p></td><td><p>111,5</p></td></tr><tr><td><p>P6</p></td><td><p>109,5</p></td><td><p>69,2</p></td><td><p>43,4</p></td><td><p>61,9</p></td><td><p>91,2</p></td></tr><tr><td><p>P7</p></td><td><p>109,5</p></td><td><p>48,0</p></td><td><p>45,8</p></td><td><p>44,2</p></td><td><p>61,9</p></td></tr><tr><td><p>P8</p></td><td><p>109,5</p></td><td><p>57,0</p></td><td><p>30,7</p></td><td><p>51,2</p></td><td><p>67,1</p></td></tr><tr><td><p>P9</p></td><td><p>109,5</p></td><td><p>50,1</p></td><td><p>20,8</p></td><td><p>46,3</p></td><td><p>51,6</p></td></tr><tr><td><p>P10</p></td><td><p>109,5</p></td><td><p>62,3</p></td><td><p>13,2</p></td><td><p>55,7</p></td><td><p>67,0</p></td></tr><tr><td><p>P11</p></td><td><p>54,8</p></td><td><p>22,3</p></td><td><p>9,9</p></td><td><p>20,4</p></td><td><p>28,8</p></td></tr></table>
+| Período | Capacidade Instalada Efetiva | Produção | Estoques | Vendas | Mercado Brasileiro |
+| --- | --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 100,0 | 116,3 | 24,5 | 105,0 | 114,0 |
+| P3 | 108,3 | 106,8 | 78,8 | 100,0 | 110,9 |
+| P4 | 93,7 | 93,3 | 48,6 | 88,3 | 114,0 |
+| P5 | 103,5 | 94,1 | 12,7 | 83,5 | 111,5 |
+| P6 | 109,5 | 69,2 | 43,4 | 61,9 | 91,2 |
+| P7 | 109,5 | 48,0 | 45,8 | 44,2 | 61,9 |
+| P8 | 109,5 | 57,0 | 30,7 | 51,2 | 67,1 |
+| P9 | 109,5 | 50,1 | 20,8 | 46,3 | 51,6 |
+| P10 | 109,5 | 62,3 | 13,2 | 55,7 | 67,0 |
+| P11 | 54,8 | 22,3 | 9,9 | 20,4 | 28,8 |
 
 [CONFIDENCIAL]
 
@@ -499,7 +711,19 @@ Na análise de P6 a P10, período posterior à investigação de dano à indúst
 
 Além disso, cabe ressaltar que há outros produtos produzidos na mesma linha de produção, como [CONFIDENCIAL]. Dessa forma, para avaliar o grau de ocupação da capacidade instalada da produção nacional, é necessário considerar o volume fabricado de outros produtos nessa mesma linha de produção. Esses dados foram compilados de P1 a P11, conforme abaixo:
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Capacidade Instalada Efetiva</p></td><td><p>Produção (produto sob análise)</p></td><td><p>Outros Produtos</p></td><td><p>Grau de Ocupação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>60-70</p></td></tr><tr><td><p>P2</p></td><td><p>100,0</p></td><td><p>116,3</p></td><td><p>163,1</p></td><td><p>100-105</p></td></tr><tr><td><p>P3</p></td><td><p>108,3</p></td><td><p>106,8</p></td><td><p>168,4</p></td><td><p>90-100</p></td></tr><tr><td><p>P4</p></td><td><p>93,7</p></td><td><p>93,3</p></td><td><p>152,0</p></td><td><p>90-100</p></td></tr><tr><td><p>P5</p></td><td><p>103,5</p></td><td><p>94,1</p></td><td><p>101,7</p></td><td><p>70-80</p></td></tr><tr><td><p>P6</p></td><td><p>109,5</p></td><td><p>69,2</p></td><td><p>12,3</p></td><td><p>30-40</p></td></tr><tr><td><p>P7</p></td><td><p>109,5</p></td><td><p>48,0</p></td><td><p>117,0</p></td><td><p>50-60</p></td></tr><tr><td><p>P8</p></td><td><p>109,5</p></td><td><p>57,0</p></td><td><p>140,4</p></td><td><p>60-70</p></td></tr><tr><td><p>P9</p></td><td><p>109,5</p></td><td><p>50,1</p></td><td><p>183,5</p></td><td><p>70-80</p></td></tr><tr><td><p>P10</p></td><td><p>109,5</p></td><td><p>62,3</p></td><td><p>85,9</p></td><td><p>40-50</p></td></tr><tr><td><p>P11*</p></td><td><p>54,8</p></td><td><p>22,3</p></td><td><p>6,3</p></td><td><p>20-30</p></td></tr></table>
+| Período | Capacidade Instalada Efetiva | Produção (produto sob análise) | Outros Produtos | Grau de Ocupação (%) |
+| --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 | 60-70 |
+| P2 | 100,0 | 116,3 | 163,1 | 100-105 |
+| P3 | 108,3 | 106,8 | 168,4 | 90-100 |
+| P4 | 93,7 | 93,3 | 152,0 | 90-100 |
+| P5 | 103,5 | 94,1 | 101,7 | 70-80 |
+| P6 | 109,5 | 69,2 | 12,3 | 30-40 |
+| P7 | 109,5 | 48,0 | 117,0 | 50-60 |
+| P8 | 109,5 | 57,0 | 140,4 | 60-70 |
+| P9 | 109,5 | 50,1 | 183,5 | 70-80 |
+| P10 | 109,5 | 62,3 | 85,9 | 40-50 |
+| P11\* | 54,8 | 22,3 | 6,3 | 20-30 |
 
 [CONFIDENCIAL]
 
@@ -557,7 +781,13 @@ Para avaliar o eventual risco de restrições à oferta nacional, faz-se necess�
 
 Deve-se ressaltar que os dados para composição de preço e custo foram balizados somente de P1 a P5 com base nos preços da indústria doméstica tomada como a Ugimag - responsável por 98% da produção nacional naquele período, uma vez que somente se fazem presentes nos autos informações de custo de produção neste período:
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Custo de produção (a)</p></td><td><p>Preço (b)</p></td><td><p>a/b (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,00</p></td><td><p>100,00</p></td><td><p>[CONF]</p></td></tr><tr><td><p>P2</p></td><td><p>79,62</p></td><td><p>89,63</p></td><td><p>[CONF]</p></td></tr><tr><td><p>P3</p></td><td><p>67,49</p></td><td><p>75,67</p></td><td><p>[CONF]</p></td></tr><tr><td><p>P4</p></td><td><p>74,78</p></td><td><p>73,81</p></td><td><p>[CONF]</p></td></tr><tr><td><p>P5</p></td><td><p>72,84</p></td><td><p>69,33</p></td><td><p>[CONF]</p></td></tr></table>
+| Período | Custo de produção (a) | Preço (b) | a/b (%) |
+| --- | --- | --- | --- |
+| P1 | 100,00 | 100,00 | [CONF] |
+| P2 | 79,62 | 89,63 | [CONF] |
+| P3 | 67,49 | 75,67 | [CONF] |
+| P4 | 74,78 | 73,81 | [CONF] |
+| P5 | 72,84 | 69,33 | [CONF] |
 
 Nota-se que o custo de produção foi superior ao preço da indústria doméstica em P1, P4 e P5 da investigação original, demonstrando o cenário de deterioração desses indicadores. Ademais, observou-se que a relação custo de produção/preço elevou-se [CONFIDENCIAL]p.p., [CONFIDENCIAL] p.p. e [CONFIDENCIAL] p.p. de P2 para P3, de P3 para P4 e de P4 para P5, respectivamente. Ao considerar os extremos do período (P1 a P5), a relação custo de produção/preço aumentou [CONFIDENCIAL] p.p.
 
@@ -565,7 +795,19 @@ Complementa-se a análise anterior com a comparação entre o comportamento do p
 
 Ressalte-se que, no período de P1 a P5, tais preços referem-se somente aos dados da indústria doméstica delimitada para fins da determinação na investigação original (Ugimag) e, a partir de P6, os preços listados referem-se ao preço consolidado de forma ponderada de Ugimag e Supergauss.
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Índice de preços médio do setor</p></td><td><p>Preço dos produtores nacionais</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>94,6</p></td><td><p>102,2</p></td></tr><tr><td><p>P3</p></td><td><p>86,7</p></td><td><p>105,1</p></td></tr><tr><td><p>P4</p></td><td><p>89,6</p></td><td><p>106,6</p></td></tr><tr><td><p>P5</p></td><td><p>89,3</p></td><td><p>110,5</p></td></tr><tr><td><p>P6</p></td><td><p>94,6</p></td><td><p>116,9</p></td></tr><tr><td><p>P7</p></td><td><p>105,4</p></td><td><p>125,5</p></td></tr><tr><td><p>P8</p></td><td><p>123,9</p></td><td><p>133,4</p></td></tr><tr><td><p>P9</p></td><td><p>133,1</p></td><td><p>138,3</p></td></tr><tr><td><p>P10</p></td><td><p>138,9</p></td><td><p>146,5</p></td></tr><tr><td><p>P11</p></td><td><p>178,1</p></td><td><p>155,7</p></td></tr></table>
+| Período | Índice de preços médio do setor | Preço dos produtores nacionais |
+| --- | --- | --- |
+| P1 | 100,0 | 100,0 |
+| P2 | 94,6 | 102,2 |
+| P3 | 86,7 | 105,1 |
+| P4 | 89,6 | 106,6 |
+| P5 | 89,3 | 110,5 |
+| P6 | 94,6 | 116,9 |
+| P7 | 105,4 | 125,5 |
+| P8 | 123,9 | 133,4 |
+| P9 | 133,1 | 138,3 |
+| P10 | 138,9 | 146,5 |
+| P11 | 178,1 | 155,7 |
 
 Observa-se, de P1 a P10, que o preço médio do setor correspondente apresentou aumentos sucessivos em todo o período analisado, com destaque para evolução de P6 para P7. A partir de P6, os produtores nacionais apresentaram elevações sucessivas do seu preço em comparação ao seu setor, muito embora sempre abaixo à evolução do setor no período de P1 a P10.
 
@@ -613,7 +855,12 @@ Ressalte-se que não foram trazidas informações quantitativas ou outras inform
 
 Como forma de entender o impacto sobre a indústria doméstica de uma eventual retirada da medida de defesa comercial, a simulação realizada, nos termos do Anexo 1, indicou o cenário de variações no excedente dos produtores domésticos, como também do consumidor, da arrecadação e do bem-estar, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Componente</p></td><td><p>Variação em US$ Milhões</p></td></tr><tr><td><p>Excedente do Consumidor</p></td><td><p>4,63</p></td></tr><tr><td><p>Excedente do Produtor</p></td><td><p>-0,20</p></td></tr><tr><td><p>Arrecadação</p></td><td><p>-2,18</p></td></tr><tr><td><p>Bem-estar líquido</p></td><td><p>2,25</p></td></tr></table>
+| Componente | Variação em US$ Milhões |
+| --- | --- |
+| Excedente do Consumidor | 4,63 |
+| Excedente do Produtor | -0,20 |
+| Arrecadação | -2,18 |
+| Bem-estar líquido | 2,25 |
 
 A estimativa realizada apurou que, com a queda de preços dos ofertantes nacionais nas vendas de ímãs de ferrite com variações entre -14,3% e -1,7%, associada a perda de participação dos ofertantes nacionais no mercado brasileiro, os produtores nacionais teriam perda de excedente de, aproximadamente, US$ 200 mil, sendo a perda em arrecadação tarifária de US$ 2,18 milhões.
 
@@ -637,7 +884,10 @@ Em suas respostas ao Questionário de Interesse Público, foram apresentadas as 
 
 • Segundo o consumidor Denso, foram estimados os seguintes percentuais com base nas pastilhas de ferrite utilizadas em seus processos produtivos em seus produtos acabados.
 
-<table><tr></tr><tr><td><p>Imãs de Ferrite</p></td><td><p>2014</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td><td><p>2018</p></td><td><p>2019</p></td><td><p>Média</p></td></tr><tr><td><p>Nacional</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Importado</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr></table>
+| Imãs de Ferrite | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Média |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nacional | [CONF] | [CONF] | [CONF] | [CONF] | [CONF] | [CONF] | [CONF] |
+| Importado | [CONF] | [CONF] | [CONF] | [CONF] | [CONF] | [CONF] | [CONF] |
 
 •Em relação ao consumidor Embraco, os dados de evolução de custos produção corroborariam a magnitude do impacto da medida antidumping para a produção de compressores. O aumento do custo unitário de aquisição de imã foi de [CONFIDENCIAL] % entre 2012 (R$ [CONFIDENCIAL]) e 2019 (R$ [CONFIDENCIAL]). Com isso, a participação do custo de ímã na composição total do custo de produção de compressores em 2019 mais que dobrou no período - de [CONFIDENCIAL]% para [CONFIDENCIAL] %.
 
@@ -667,7 +917,14 @@ Em relação aos resultados da simulação, frente à estimada distribuição da
 
 Os produtores nacionais reduziriam sua participação no mercado brasileiro ([CONFIDENCIAL]60-70%) para o intervalo de [CONFIDENCIAL]20-30% a [CONFIDENCIAL]40-50%, efeito esperado pela evolução das importações da origem China.
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Participação Inicial (%)</p></td><td><p>Simulação</p></td></tr><tr><td></td><td></td><td><p>Participação Mínima (%)</p></td><td><p>Participação Máxima (%)</p></td></tr><tr><td><p>Produtores Nacionais</p></td><td><p>60-70</p></td><td><p>20-30</p></td><td><p>40-50</p></td></tr><tr><td><p>China</p></td><td><p>20-30</p></td><td><p>46,1</p></td><td><p>72,3</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>0-5</p></td><td><p>0-5</p></td><td><p>0-5</p></td></tr><tr><td><p>Coreia do Sul (não investigada)</p></td><td><p>0-5</p></td><td><p>0-5</p></td><td><p>0-5</p></td></tr><tr><td><p>Resto do Mundo</p></td><td><p>10-20</p></td><td><p>0-5</p></td><td><p>5-10</p></td></tr></table>
+| Origem | Participação Inicial (%) | Simulação |  |
+| --- | --- | --- | --- |
+|  |  | Participação Mínima (%) | Participação Máxima (%) |
+| Produtores Nacionais | 60-70 | 20-30 | 40-50 |
+| China | 20-30 | 46,1 | 72,3 |
+| Coreia do Sul | 0-5 | 0-5 | 0-5 |
+| Coreia do Sul (não investigada) | 0-5 | 0-5 | 0-5 |
+| Resto do Mundo | 10-20 | 0-5 | 5-10 |
 
 Em relação ao preço do produto ofertado, as simulações revelaram que o índice de preço total para ímãs de ferrite, com base nas importações e nas operações nacionais, apresentaria queda estimada entre 35,3% a 26,0%. Já em relação ao preço dos produtores nacionais (incluindo indústria doméstica e outro produtor nacional) de imãs de ferrite podem apresentar variações estimadas, em termos de preço, entre -14,3% e -1,7% em suas vendas ao elo seguinte da cadeia, ou seja, para os consumidores diretamente afetados.
 

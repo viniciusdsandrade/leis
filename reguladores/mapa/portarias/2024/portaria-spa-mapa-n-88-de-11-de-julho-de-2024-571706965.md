@@ -49,7 +49,14 @@ Secretário
 
 Em atenção ao disposto no art. 1º da Portaria MAPA nº (preencher com o nº desta Portaria), publicada no Diário Oficial da União em (preencher com a data da publicação desta Portaria no Diário Oficial da União), apresentamos a proposta de demanda desta instituição financeira por recursos do Fundo de Defesa da Economia Cafeeira - Funcafé para a Safra 2024/2025:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>LINHA DE CRÉDITO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR (R$)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Operações de custeio</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Operações de comercialização</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento para Aquisição de Café - FAC</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento de capital de giro para cooperativas de produção e para indústrias de café solúvel e de torrefação de café</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento para recuperação de cafezais danificados</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Total</strong></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| **LINHA DE CRÉDITO** | **VALOR (R$)** |
+| --- | --- |
+| Operações de custeio |  |
+| Operações de comercialização |  |
+| Financiamento para Aquisição de Café - FAC |  |
+| Financiamento de capital de giro para cooperativas de produção e para indústrias de café solúvel e de torrefação de café |  |
+| Financiamento para recuperação de cafezais danificados |  |
+| **Total** |  |
 
 Para o processo de habilitação, anexamos os seguintes documentos:
 

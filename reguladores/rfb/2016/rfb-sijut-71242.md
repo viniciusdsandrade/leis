@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71242/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71242/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71242"
-sha256_texto: "0beca4d4b071a43325916eccdadc444c3e30de99e4106cd8e05fd0fe6f9b5bae"
+sha256_texto: "f1f80b13e6e1572bcffe7370e97c1266ed83c29a3ec258ef0bed4d065c2a88c0"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SJR nº 5, de 25 de janeiro de 2016
@@ -37,8 +37,23 @@ SERGIO LUIZ ALVES
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p><strong>MINISTÉRIO  			DA FAZENDA</strong>  			  			</p>  		</td>  		<td rowspan="3">  			<p><br><br>  			</p>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p><strong>SECRETARIA  			DA RECEITA FEDERAL DO BRASIL</strong>  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p><strong>IPI  			Solicitação de Enquadramento de Bebida</strong>  			  			</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Atendimento  			- Relação de ADE - Detalhes                 			Data: 25/01/2016</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td><strong>MINISTÉRIO DA FAZENDA</strong></td><td rowspan="3"></td></tr>
+<tr><td><strong>SECRETARIA DA RECEITA FEDERAL DO BRASIL</strong></td></tr>
+<tr><td><strong>IPI Solicitação de Enquadramento de Bebida</strong></td></tr>
+<tr><td colspan="2">Atendimento - Relação de ADE - Detalhes Data: 25/01/2016</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="6">  			<p>08107  			- DRF-SAO JOSE DO RIO PRETO</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Número  			ADE:   			</p>  		</td>  		<td colspan="4">  			<p> 000005</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Ano:  			  			</p>  		</td>  		<td colspan="4">  			<p> 2016</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p> Data  			de Criação do ADE:   			</p>  		</td>  		<td colspan="4">  			<p> 25/01/2016</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Número  			ADE de Publicação no DOU:   			</p>  		</td>  		<td colspan="4">  			<p> 0</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Data  			de Publicação no DOU:   			</p>  		</td>  		<td colspan="4">  			<p> 0</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td colspan="2">  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.001.671/0001-03</p>  		</td>  		<td colspan="2">  			<p>BRDS  			RIBEIRO DA SILVA CLASSICA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td></td>  		<td></td>  		<td></td>  		<td></td>  		<td></td>  		<td></td>  	</tr>  </table>
+<table>
+<tr><td colspan="6">08107 - DRF-SAO JOSE DO RIO PRETO</td></tr>
+<tr><td colspan="2">Número ADE:</td><td colspan="4">000005</td></tr>
+<tr><td colspan="2">Ano:</td><td colspan="4">2016</td></tr>
+<tr><td colspan="2">Data de Criação do ADE:</td><td colspan="4">25/01/2016</td></tr>
+<tr><td colspan="2">Número ADE de Publicação no DOU:</td><td colspan="4">0</td></tr>
+<tr><td colspan="2">Data de Publicação no DOU:</td><td colspan="4">0</td></tr>
+<tr><td>CNPJ</td><td colspan="2">MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>19.001.671/0001-03</td><td colspan="2">BRDS RIBEIRO DA SILVA CLASSICA</td><td>De 671ml até 1000ml</td><td>2208.40.00</td><td>Q</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 .

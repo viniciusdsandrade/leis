@@ -51,8 +51,53 @@ GILNEU FRANCISCO ASTOLFI VIVAN
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas de Patrimônio Líquido (PL)</p></td>      <td rowspan="1" colspan="1"><p>Contribuição por instituição/conglomerado (por % da Despesa Total)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PL&lt;=500.000</p></td>      <td rowspan="1" colspan="1"><p>0,0010%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>500.000&lt;PL&lt;=1.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,0020%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.000.000&lt;PL&lt;=2.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,0040%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.000.000&lt;PL&lt;=3.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,0050%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.000.000&lt;PL&lt;=5.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,0100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.000.000&lt;PL&lt;=10.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,0150%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10.000.000&lt;PL&lt;=20.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,0200%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20.000.000&lt;PL&lt;=40.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,0250%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40.000.000&lt;PL&lt;=100.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,0300%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100.000.000&lt;PL&lt;=150.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,0400%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>150.000.000&lt;PL&lt;=200.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,0600%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>200.000.000&lt;PL&lt;=300.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,1000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>300.000.000&lt;PL&lt;=400.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,1500%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>400.000.000&lt;PL&lt;=600.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,2000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>600.000.000&lt;PL&lt;=800.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,3000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>800.000.000&lt;PL&lt;=1.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,3500%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.000.000.000&lt;PL&lt;=1.200.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,4000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.200.000.000&lt;PL&lt;=1.500.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,5000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.500.000.000&lt;PL&lt;=1.800.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,6000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.800.000.000&lt;PL&lt;=2.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,7000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.000.000.000&lt;PL&lt;=2.500.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,8000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.500.000.000&lt;PL&lt;=3.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>0,9000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.000.000.000&lt;PL&lt;=4.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>1,0000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.000.000.000&lt;PL&lt;=5.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>1,2000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.000.000.000&lt;PL&lt;=6.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>1,4000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.000.000.000&lt;PL&lt;=7.500.000.000</p></td>      <td rowspan="1" colspan="1"><p>1,6000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.500.000.000&lt;PL&lt;=9.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>1,8000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.000.000.000&lt;PL&lt;=10.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>2,0000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10.000.000.000&lt;PL&lt;=15.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>2,4000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15.000.000.000&lt;PL&lt;=25.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>3,0000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25.000.000.000&lt;PL&lt;=50.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>3,5000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50.000.000.000&lt;PL&lt;=75.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>4,0000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75.000.000.000&lt;PL&lt;=100.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>5,0000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100.000.000.000&lt;PL&lt;=150.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>5,5000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PL&gt;150.000.000.000</p></td>      <td rowspan="1" colspan="1"><p>7,0000%</p></td>     </tr>    </tbody>   </table>
+| Faixas de Patrimônio Líquido (PL) | Contribuição por instituição/conglomerado (por % da Despesa Total) |
+| --- | --- |
+| PL&lt;=500.000 | 0,0010% |
+| 500.000&lt;PL&lt;=1.000.000 | 0,0020% |
+| 1.000.000&lt;PL&lt;=2.000.000 | 0,0040% |
+| 2.000.000&lt;PL&lt;=3.000.000 | 0,0050% |
+| 3.000.000&lt;PL&lt;=5.000.000 | 0,0100% |
+| 5.000.000&lt;PL&lt;=10.000.000 | 0,0150% |
+| 10.000.000&lt;PL&lt;=20.000.000 | 0,0200% |
+| 20.000.000&lt;PL&lt;=40.000.000 | 0,0250% |
+| 40.000.000&lt;PL&lt;=100.000.000 | 0,0300% |
+| 100.000.000&lt;PL&lt;=150.000.000 | 0,0400% |
+| 150.000.000&lt;PL&lt;=200.000.000 | 0,0600% |
+| 200.000.000&lt;PL&lt;=300.000.000 | 0,1000% |
+| 300.000.000&lt;PL&lt;=400.000.000 | 0,1500% |
+| 400.000.000&lt;PL&lt;=600.000.000 | 0,2000% |
+| 600.000.000&lt;PL&lt;=800.000.000 | 0,3000% |
+| 800.000.000&lt;PL&lt;=1.000.000.000 | 0,3500% |
+| 1.000.000.000&lt;PL&lt;=1.200.000.000 | 0,4000% |
+| 1.200.000.000&lt;PL&lt;=1.500.000.000 | 0,5000% |
+| 1.500.000.000&lt;PL&lt;=1.800.000.000 | 0,6000% |
+| 1.800.000.000&lt;PL&lt;=2.000.000.000 | 0,7000% |
+| 2.000.000.000&lt;PL&lt;=2.500.000.000 | 0,8000% |
+| 2.500.000.000&lt;PL&lt;=3.000.000.000 | 0,9000% |
+| 3.000.000.000&lt;PL&lt;=4.000.000.000 | 1,0000% |
+| 4.000.000.000&lt;PL&lt;=5.000.000.000 | 1,2000% |
+| 5.000.000.000&lt;PL&lt;=6.000.000.000 | 1,4000% |
+| 6.000.000.000&lt;PL&lt;=7.500.000.000 | 1,6000% |
+| 7.500.000.000&lt;PL&lt;=9.000.000.000 | 1,8000% |
+| 9.000.000.000&lt;PL&lt;=10.000.000.000 | 2,0000% |
+| 10.000.000.000&lt;PL&lt;=15.000.000.000 | 2,4000% |
+| 15.000.000.000&lt;PL&lt;=25.000.000.000 | 3,0000% |
+| 25.000.000.000&lt;PL&lt;=50.000.000.000 | 3,5000% |
+| 50.000.000.000&lt;PL&lt;=75.000.000.000 | 4,0000% |
+| 75.000.000.000&lt;PL&lt;=100.000.000.000 | 5,0000% |
+| 100.000.000.000&lt;PL&lt;=150.000.000.000 | 5,5000% |
+| PL&gt;150.000.000.000 | 7,0000% |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria</p></td>      <td rowspan="1" colspan="1"><p>Entidade representativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segmentos 1 (S1) e 2 (S2)</p></td>      <td rowspan="1" colspan="1"><p>Federação Brasileira dos Bancos (Febraban)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segmentos 3 (S3), 4 (S4) e 5 (S5), à exceção das cooperativas de crédito, das instituições de pagamento, das sociedades de crédito direto (SCD) e das sociedades de empréstimo entre pessoas (SEP)</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira de bancos (ABBC) e Associação Nacional das Instituições de Crédito, Financiamento e Investimento (ACREFI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cooperativas de crédito</p></td>      <td rowspan="1" colspan="1"><p>Organização das Cooperativas Brasileiras (OCB)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituições de pagamento credenciadoras enquadradas no S1 ou S2 ou controladas por instituições enquadradas no S1 ou S2</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira de Empresas de Cartões de Crédito e Serviços (ABECS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituições de pagamento credenciadoras que não estão enquadradas como S1 ou S2</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira de Instituições de Pagamentos (ABIPAG), Associação Brasileira de Internet (ABRANET) e Câmara Brasileira da Economia Digital (Câmara-e.net)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituições de pagamento iniciadoras de transação de pagamento</p></td>      <td rowspan="1" colspan="1"><p>Associação dos Iniciadores de Transição de Pagamentos (INIT)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituições de pagamento detentoras de conta</p></td>      <td rowspan="1" colspan="1"><p>Associação de Fintechs Zetta (ZETTA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SCD e SEP</p></td>      <td rowspan="1" colspan="1"><p>Associação Brasileira de Crédito Digital (ABCD) e Associação Brasileira de Fintechs (ABFintechs)</p></td>     </tr>    </tbody>   </table>
+| Categoria | Entidade representativa |
+| --- | --- |
+| Segmentos 1 (S1) e 2 (S2) | Federação Brasileira dos Bancos (Febraban) |
+| Segmentos 3 (S3), 4 (S4) e 5 (S5), à exceção das cooperativas de crédito, das instituições de pagamento, das sociedades de crédito direto (SCD) e das sociedades de empréstimo entre pessoas (SEP) | Associação Brasileira de bancos (ABBC) e Associação Nacional das Instituições de Crédito, Financiamento e Investimento (ACREFI) |
+| Cooperativas de crédito | Organização das Cooperativas Brasileiras (OCB) |
+| Instituições de pagamento credenciadoras enquadradas no S1 ou S2 ou controladas por instituições enquadradas no S1 ou S2 | Associação Brasileira de Empresas de Cartões de Crédito e Serviços (ABECS) |
+| Instituições de pagamento credenciadoras que não estão enquadradas como S1 ou S2 | Associação Brasileira de Instituições de Pagamentos (ABIPAG), Associação Brasileira de Internet (ABRANET) e Câmara Brasileira da Economia Digital (Câmara-e.net) |
+| Instituições de pagamento iniciadoras de transação de pagamento | Associação dos Iniciadores de Transição de Pagamentos (INIT) |
+| Instituições de pagamento detentoras de conta | Associação de Fintechs Zetta (ZETTA) |
+| SCD e SEP | Associação Brasileira de Crédito Digital (ABCD) e Associação Brasileira de Fintechs (ABFintechs) |

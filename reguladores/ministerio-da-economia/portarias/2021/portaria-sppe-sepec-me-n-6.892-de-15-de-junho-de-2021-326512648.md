@@ -63,31 +63,17 @@ IMPORTANTE: Na Plataforma + Brasil, é possível anexar documentos que comprovam
 
 i. ENTE RECEBEDOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
-
 ii. INÍCIO DE VIGÊNCIA
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 iii. FIM DE VIGÊNCIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
-
 iv. FUNDO RECEBEDOR
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 v. ÓRGÃO REPASSADOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
-
 vi. PROGRAMA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
-
 vii. FUNDO REPASSADOR
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 Nesta subseção, os campos devem ser preenchidos com as seguintes informações:
 
@@ -108,8 +94,6 @@ Nesta subseção, os campos devem ser preenchidos com as seguintes informações
 Na Plataforma +Brasil, alguns campos desta subseção são preenchidos automaticamente ou contém listas de opções de preenchimento pré-definidas com base nas seções "Cadastro Administração Federal" e "Cadastro Administração Estadual/Municipal". O preenchimento dos campos da seção "Cadastro Administração Federal" será feito pela Secretaria de Políticas Públicas de Emprego - SPPE do Ministério da Economia. Já o preenchimento da seção "Cadastro Administração Estadual/Municipal", pelo ente parceiro do SINE.
 
 viii. DIAGNÓSTICO
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 Este campo deve conter as seguintes informações:
 
@@ -132,8 +116,6 @@ Este campo deve conter ainda as seguintes informações sobre as ações e servi
 \- Caracterização do público alvo (breve caracterização do perfil do público alvo para as quais a proposta se destina - pessoas físicas e/ou jurídicas).
 
 ix. OBJETIVOS A SEREM ALCANÇADOS
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 Este campo deve incluir o seguinte texto como objetivo geral:
 
@@ -175,7 +157,19 @@ Para fins do PAS do Bloco de Fomento, um risco é definido como um evento que, a
 
 x. APLICAÇÃO DE RECURSOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECURSOS DE EMENDA PARLAMENTAR</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECURSOS ESPECÍFICOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECURSOS PRÓPRIOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECURSOS VOLUNTÁRIOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECURSOS OUTROS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DO REPASSE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DO PLANO DE AÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+RECURSOS DE EMENDA PARLAMENTAR
+
+RECURSOS ESPECÍFICOS
+
+RECURSOS PRÓPRIOS
+
+RECURSOS VOLUNTÁRIOS
+
+RECURSOS OUTROS
+
+VALOR TOTAL DO REPASSE
+
+VALOR TOTAL DO PLANO DE AÇÃO
 
 Os campos desta subseção dizem respeito às fontes dos recursos que compõem o PAS. Os recursos podem ser oriundos de repasses "De Emenda Parlamentar" ou "Específico" (o repasse do tipo "Voluntário" não se aplica a PAS do Bloco de Fomento), do próprio ente parceiro do SINE ("Recursos Próprios") ou de outras fontes não especificadas ("Outros"):
 
@@ -197,7 +191,9 @@ Na Plataforma +Brasil, alguns campos da subseção "Aplicação de Recursos" sã
 
 2\. METAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DO PLANO DE AÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR DISPONÍVEL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+VALOR TOTAL DO PLANO DE AÇÃO
+
+VALOR DISPONÍVEL
 
 \- Valor Total do Plano de Ação: mesmo valor apresentado no campo "Valor Total do Plano de Ação" da subseção "Aplicação de Recursos" da seção "Dados Básicos"; e
 
@@ -207,31 +203,22 @@ Esses campos são automaticamente preenchidos com informações de outras subse�
 
 i. NOME DA META
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
-
 ii. DESCRIÇÃO DA META
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 iii. METAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
-
 iv. NOME DA AÇÃO
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 v. DESCRIÇÃO DA AÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
-
 vi. VALOR DA AÇÃO
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 Meta de Plano de Ação Cadastradas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meta 1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de recursos aplicados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Nº | NOME | DESCRIÇÃO | VALOR (R$) |
+| --- | --- | --- | --- |
+| Meta 1 |  |  |  |
+| Total de recursos aplicados |  |  |  |
 
 Nesta subseção, deve-se incluir uma única meta para compor a "Lista de Metas de Plano de Ação Cadastradas" e preencher os campos com as seguintes informações:
 
@@ -259,17 +246,21 @@ vii. METAS DO PROGRAMA VINCULADAS
 
 Metas do Programa ainda não vinculadas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
-
 Lista de Metas do Programa Cadastradas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+DESCRIÇÃO
 
 No campo "Metas do Programa ainda não vinculadas", o ente parceiro deve selecionar a Meta do Programa disponível, que é pré-definida pela SPPE do Ministério da Economia, para que seja vinculada ao PAS do Sine e, assim, passar a compor a "Lista de Metas do Programa Cadastradas".
 
 3\. DESTINAÇÃO DE RECURSOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DO PLANO DE AÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DE CUSTEIO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR TOAL DE INVESTIMENTO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SALDO DISPONÍVEL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+VALOR TOTAL DO PLANO DE AÇÃO
+
+VALOR TOTAL DE CUSTEIO
+
+VALOR TOAL DE INVESTIMENTO
+
+SALDO DISPONÍVEL
 
 \- Valor Total do Plano de Ação: mesmo valor apresentado no campo "Valor Total do Plano de Ação" da subseção "Aplicação de Recursos" da seção "Dados Básicos";
 
@@ -285,7 +276,8 @@ i. ITENS DE DESPESA
 
 Lista de Itens de Despesa Cadastrados
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>NATUREZA DE DESPESA</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DESPESA</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO | NATUREZA DE DESPESA | TIPO DE DESPESA | VALOR |
+| --- | --- | --- | --- |
 
 Os campos desta subseção dizem respeito à destinação dos recursos que compõem o PAS do Bloco de Fomento:
 
@@ -309,19 +301,14 @@ IMPORTANTE: para realizar a análise dos aspectos técnicos-financeiros do PAS, 
 
 i. TIPO DE ANÁLISE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
-
 ii. RESULTADO DA ANÁLISE
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 iii. PARECER
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
-
 Responsáveis pela Análise
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ATRIBUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CPF | NOME | CARGO/ATRIBUIÇÃO |
+| --- | --- | --- |
 
 Os campos desta subseção tratam da análise do PAS do Bloco de Fomento realizada pelo CTER ("Conselho Local") do ente parceiro do SINE. Os campos devem ser preenchidos da seguinte forma:
 
@@ -383,4 +370,11 @@ PRESIDENTE DO CTER"
 
 A aplicação dos recursos que compõem o PAS, transferidos pela União, deve limitar-se à relação de naturezas de despesas apresentada no quadro abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza da Despesa</p></td>      <td rowspan="1" colspan="1"><p>Descrição da Despesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3.90.20</p></td>      <td rowspan="1" colspan="1"><p>Auxílio Financeiro a Pesquisa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3.90.30</p></td>      <td rowspan="1" colspan="1"><p>Material de Consumo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3.90.36</p></td>      <td rowspan="1" colspan="1"><p>Outros Serviços de Terceiros - Pessoa Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3.90.35</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Consultoria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3.90.37</p></td>      <td rowspan="1" colspan="1"><p>Locação de Mão de Obra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3.90.39</p></td>      <td rowspan="1" colspan="1"><p>Outros Serviços de Terceiros - Pessoa Jurídica</p></td>     </tr>    </tbody>   </table>
+| Natureza da Despesa | Descrição da Despesa |
+| --- | --- |
+| 3.3.90.20 | Auxílio Financeiro a Pesquisa |
+| 3.3.90.30 | Material de Consumo |
+| 3.3.90.36 | Outros Serviços de Terceiros - Pessoa Física |
+| 3.3.90.35 | Serviços de Consultoria |
+| 3.3.90.37 | Locação de Mão de Obra |
+| 3.3.90.39 | Outros Serviços de Terceiros - Pessoa Jurídica |

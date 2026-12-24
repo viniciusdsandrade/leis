@@ -29,7 +29,9 @@ Considerando a documentação apresentada pelo Estado do Espirito Santo na Propo
 
 **Art. 1º** Ficam habilitados leitos da Unidade de Terapia Intensiva - UTI Adulto Tipo II do estabelecimento a seguir descrito:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS EXISTENTES</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº DE LEITOS</p></td><td><p>VALOR CUSTEIO LEITOS NOVOS (R$ ANO)</p></td></tr><tr><td><p>320000</p></td><td><p>ES</p></td><td><p>VILA VELHA</p></td><td><p>HOSPITAL EVANGÉLICO DE VILA VELHA</p></td><td><p>2494442</p></td><td><p>ESTADUAL</p></td><td><p>82.574</p></td><td><p>UTI II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>16</p></td><td><p>04</p></td><td><p>20</p></td><td><p>R$ 559.144,96</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS EXISTENTES | Nº DE LEITOS NOVOS | TOTAL DE Nº DE LEITOS | VALOR CUSTEIO LEITOS NOVOS (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 320000 | ES | VILA VELHA | HOSPITAL EVANGÉLICO DE VILA VELHA | 2494442 | ESTADUAL | 82.574 | UTI II | 26.01 - UTI II ADULTO | 16 | 04 | 20 | R$ 559.144,96 |
 
 **Parágrafo único.** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

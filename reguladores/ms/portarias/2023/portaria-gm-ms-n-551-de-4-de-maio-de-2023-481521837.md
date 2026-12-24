@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>240810</p></td>      <td rowspan="1" colspan="1"><p>NATAL</p></td>      <td rowspan="1" colspan="1"><p>RENAL CLINICA</p></td>      <td rowspan="1" colspan="1"><p>2893002</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>162403</p></td>      <td rowspan="1" colspan="1"><p>15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | 240810 | NATAL | RENAL CLINICA | 2893002 | MUNICIPAL | 162403 | 15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE |

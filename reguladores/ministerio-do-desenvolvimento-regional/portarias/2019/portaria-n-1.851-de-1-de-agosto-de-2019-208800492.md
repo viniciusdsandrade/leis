@@ -21,7 +21,15 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AM</p></td><td><p>Alvarães</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>043</p></td><td><p>10/06/2019</p></td><td><p>59051.007230/2019-65</p></td></tr><tr><td><p>AM</p></td><td><p>Jutaí</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>004</p></td><td><p>24/05/2019</p></td><td><p>59051.007207/2019-71</p></td></tr><tr><td><p>AM</p></td><td><p>Manaus</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>4.440</p></td><td><p>05/06/2019</p></td><td><p>59051.007131/2019-83</p></td></tr><tr><td><p>AM</p></td><td><p>Urucurituba</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>92</p></td><td><p>04/06/2019</p></td><td><p>59051.007236/2019-32</p></td></tr><tr><td><p>CE</p></td><td><p>Itatira</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>014</p></td><td><p>18/07/2019</p></td><td><p>59051.007177/2019-01</p></td></tr><tr><td><p>SC</p></td><td><p>Laguna</p></td><td><p>Alagamentos - 1.2.3.0.0</p></td><td><p>6.060</p></td><td><p>25/05/2019</p></td><td><p>59051.007196/2019-29</p></td></tr><tr><td><p>SC</p></td><td><p>Mafra</p></td><td><p>Tempestade Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>4.198</p></td><td><p>03/06/2019</p></td><td><p>59051.007036/2019-80</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Alvarães | Inundações - 1.2.1.0.0 | 043 | 10/06/2019 | 59051.007230/2019-65 |
+| AM | Jutaí | Inundações - 1.2.1.0.0 | 004 | 24/05/2019 | 59051.007207/2019-71 |
+| AM | Manaus | Inundações - 1.2.1.0.0 | 4.440 | 05/06/2019 | 59051.007131/2019-83 |
+| AM | Urucurituba | Inundações - 1.2.1.0.0 | 92 | 04/06/2019 | 59051.007236/2019-32 |
+| CE | Itatira | Seca - 1.4.1.2.0 | 014 | 18/07/2019 | 59051.007177/2019-01 |
+| SC | Laguna | Alagamentos - 1.2.3.0.0 | 6.060 | 25/05/2019 | 59051.007196/2019-29 |
+| SC | Mafra | Tempestade Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 4.198 | 03/06/2019 | 59051.007036/2019-80 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

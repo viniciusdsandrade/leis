@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43072/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43072/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43072"
-sha256_texto: "b8629f85520d82eb3a1a911bfc9e8ebaa1fa9ebce1229b65c00f218178d68b09"
+sha256_texto: "c1d1123158de9c03015ecc918c0ee0f11895facd60bb0503012cce89f4c2dd78"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 20, de 17 de junho de 2013
@@ -41,4 +41,6 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes). Três parcelas
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>01.637.163/0001-42 </p>    </td>    <td>    <p>09.284.902/0001-71 </p>    </td>    <td>    <p>10.768.570/0001-80 </p>    </td>   </tr>   <tr>    <td>    <p>40.962.045/0001-61 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 01.637.163/0001-42 | 09.284.902/0001-71 | 10.768.570/0001-80 |
+| --- | --- | --- |
+| 40.962.045/0001-61 |  |  |

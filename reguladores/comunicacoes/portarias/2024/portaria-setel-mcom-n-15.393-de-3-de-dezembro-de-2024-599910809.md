@@ -209,4 +209,9 @@ VIII - auxiliar na preparação da documentação solicitada pelo BID sobre o Pr
 
 **Art. 1º** A equipe da UGP terá como membros os servidores a seguir indicados:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Atribuição na UGP</p></td>      <td rowspan="1" colspan="1"><p>Nome do Servidor</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>Renato Gomes Alves de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral de Acompanhamento Regulatório de Telecomunicações</p></td>      <td rowspan="1" colspan="1"><p>***.846.451-**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especialista Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Luiz Henrique de Andrade Gadelha</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>***.033.691-**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especialista em Aquisições</p></td>      <td rowspan="1" colspan="1"><p>Liza Fernanda Fernandes Ribeiro Villas-Bôas Agra</p></td>      <td rowspan="1" colspan="1"><p>Assessora Técnica</p></td>      <td rowspan="1" colspan="1"><p>***.830.373-**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especialista Técnico</p></td>      <td rowspan="1" colspan="1"><p>Amanda Raposo Marques</p></td>      <td rowspan="1" colspan="1"><p>Assessora</p></td>      <td rowspan="1" colspan="1"><p>***.757.603-**</p></td>     </tr>    </tbody>   </table>
+| Atribuição na UGP | Nome do Servidor | Cargo | CPF |
+| --- | --- | --- | --- |
+| Coordenador | Renato Gomes Alves de Oliveira | Coordenador-Geral de Acompanhamento Regulatório de Telecomunicações | \*\*\*.846.451-\*\* |
+| Especialista Financeiro | Luiz Henrique de Andrade Gadelha | Assessor Técnico | \*\*\*.033.691-\*\* |
+| Especialista em Aquisições | Liza Fernanda Fernandes Ribeiro Villas-Bôas Agra | Assessora Técnica | \*\*\*.830.373-\*\* |
+| Especialista Técnico | Amanda Raposo Marques | Assessora | \*\*\*.757.603-\*\* |

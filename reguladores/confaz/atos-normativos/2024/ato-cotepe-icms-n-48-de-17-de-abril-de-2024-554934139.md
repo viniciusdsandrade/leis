@@ -31,7 +31,12 @@ I - o item 14 ao campo referente ao Estado da Bahia:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>23.018.639/0005-23</p></td>      <td rowspan="1" colspan="1"><p>196.596.847</p></td>      <td rowspan="1" colspan="1"><p>3R BAHIA S/A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>14</td><td>BA</td><td>23.018.639/0005-23</td><td>196.596.847</td><td>3R BAHIA S/A.</td></tr>
+</table>
 
 ";
 
@@ -39,7 +44,12 @@ II - o item 18 ao campo referente ao Estado do Espírito Santo:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: ESPÍRITO SANTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>11.200.595/0001-45</p></td>      <td rowspan="1" colspan="1"><p>082.673.43-8</p></td>      <td rowspan="1" colspan="1"><p>ESTALEIRO JURONG ARACRUZ LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: ESPÍRITO SANTO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>18</td><td>ES</td><td>11.200.595/0001-45</td><td>082.673.43-8</td><td>ESTALEIRO JURONG ARACRUZ LTDA</td></tr>
+</table>
 
 ".
 

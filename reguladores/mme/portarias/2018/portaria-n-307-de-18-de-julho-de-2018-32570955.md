@@ -33,4 +33,13 @@ MARCIO FELIX CARVALHO BEZERRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Usina termelétrica</p></td><td><p>Código Único de Empreendimentos de Geração (CEG)</p></td><td><p>Potência (kW)</p></td></tr><tr><td><p>Santa Terezinha</p></td><td><p>UTE.PE.MT.026734-1.01</p></td><td><p>1.500</p></td></tr><tr><td><p>Gaúcha do Norte</p></td><td><p>UTE.PE.MT.001023-5.01</p></td><td><p>1.970</p></td></tr><tr><td><p>Tapurah</p></td><td><p>UTE.PE.MT.002814-2.01</p></td><td><p>2.281</p></td></tr><tr><td><p>Pontes e Lacerda</p></td><td><p>UTE.PE.MT.002107-5.01</p></td><td><p>2.304</p></td></tr><tr><td><p>Porto Alegre do Norte</p></td><td><p>UTE.PE.MT.002115-6.01</p></td><td><p>2.406</p></td></tr><tr><td><p>Apiacás</p></td><td><p>UTE.PE.MT.000114-7.01</p></td><td><p>3.148</p></td></tr><tr><td><p>Querência</p></td><td><p>UTE.PE.MT.002179-2.01</p></td><td><p>3.626</p></td></tr><tr><td><p>Juruena</p></td><td><p>UTE.PE.MT.001284-0.01</p></td><td><p>3.826</p></td></tr></table>
+| Usina termelétrica | Código Único de Empreendimentos de Geração (CEG) | Potência (kW) |
+| --- | --- | --- |
+| Santa Terezinha | UTE.PE.MT.026734-1.01 | 1.500 |
+| Gaúcha do Norte | UTE.PE.MT.001023-5.01 | 1.970 |
+| Tapurah | UTE.PE.MT.002814-2.01 | 2.281 |
+| Pontes e Lacerda | UTE.PE.MT.002107-5.01 | 2.304 |
+| Porto Alegre do Norte | UTE.PE.MT.002115-6.01 | 2.406 |
+| Apiacás | UTE.PE.MT.000114-7.01 | 3.148 |
+| Querência | UTE.PE.MT.002179-2.01 | 3.626 |
+| Juruena | UTE.PE.MT.001284-0.01 | 3.826 |

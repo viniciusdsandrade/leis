@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42241/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42241/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42241"
-sha256_texto: "70aede4d9180e651b4ef8385f8d77fa78b41581fa6e067e3d9084493725de9b4"
+sha256_texto: "5edc529495ff97617c25f85201949a8f9f1d036439842d075ad9ca5246da2cd0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 133, de 22 de maio de 2013
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica - CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>GIOBRU    COMÉRCIO DE PRESENTES EM GERAL LTDA. ME                </p>    </td>    <td>    <p>08.351.562/0001-91</p>    </td>    <td>    <p>19515.721044/2013-28</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| GIOBRU COMÉRCIO DE PRESENTES EM GERAL LTDA. ME | 08.351.562/0001-91 | 19515.721044/2013-28 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011.
 

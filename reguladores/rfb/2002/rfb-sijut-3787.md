@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3787/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3787/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3787"
-sha256_texto: "ea04fcd343b7f41958e9bb3efd8296f928c109b5bd5d97e4d85cf91b0403f037"
+sha256_texto: "f1dea8c12e7928ce9e3aabb4be67cf17932fa22b5a927c23d4faa9369e4438bb"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 15, de 26 de março de 2002
@@ -31,4 +31,20 @@ ANEXO ÚNICO
 
 Nome do veículo: Daily 40.12 - Maxivan Versão: 40.12 - Maxivan Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.800cm³ Marca: Iveco Modelo: Daily Fabricante: Iveco Fiat Brasil Ltda - Brasil Ano/modelo: 2002
 
-<table>   <tbody><tr>    <td>     <p>Nome do veículo: Daily 40.12 - Maxivan <br>    Versão: 40.12 - Maxivan <br>    Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o    motorista <br>    Tipo de Ignição: por compressão a diesel <br>    Cilindradas: 2.800cm³ <br>    Marca: Iveco <br>     Modelo: Daily <br>    Fabricante: Iveco Fiat Brasil Ltda - Brasil <br>    Ano/modelo: 2002</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: Daily 40.12 - Maxivan
+
+Versão: 40.12 - Maxivan
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800cm³
+
+Marca: Iveco
+
+Modelo: Daily
+
+Fabricante: Iveco Fiat Brasil Ltda - Brasil
+
+Ano/modelo: 2002

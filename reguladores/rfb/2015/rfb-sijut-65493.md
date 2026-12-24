@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65493/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65493/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65493"
-sha256_texto: "885750132c95f7fbabd8c2b7c46deb6bbf98005484688e9cd24994fe7b8471fc"
+sha256_texto: "294783ad9a654b818b8ec3c9b84614db48007966fcd8292688e9fe8956364587"
 baixado_em: "2026-10-20"
 ---
 # Portaria RFB nº 859, de 24 de junho de 2015
@@ -31,11 +31,23 @@ Chefes de Equipe
 
 Onde se lê:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td rowspan="5">  			<p>DRF  			– Rio de Janeiro II (RJ)</p>  		</td>  		<td rowspan="2">  			<p>EAC</p>  		</td>  		<td>  			<p>DAS-1</p>  		</td>  		<td>  			<p>2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FG-1</p>  		</td>  		<td>  			<p>12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EAT</p>  		</td>  		<td>  			<p>FG-1</p>  		</td>  		<td>  			<p>4</p>  		</td>  	</tr>  	<tr>  		<td rowspan="2">  			<p>EFI</p>  		</td>  		<td>  			<p>DAS-1</p>  		</td>  		<td>  			<p>7</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FG-1</p>  		</td>  		<td>  			<p>3</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td rowspan="5">DRF – Rio de Janeiro II (RJ)</td><td rowspan="2">EAC</td><td>DAS-1</td><td>2</td></tr>
+<tr><td>FG-1</td><td>12</td></tr>
+<tr><td>EAT</td><td>FG-1</td><td>4</td></tr>
+<tr><td rowspan="2">EFI</td><td>DAS-1</td><td>7</td></tr>
+<tr><td>FG-1</td><td>3</td></tr>
+</table>
 
 Leia-se:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td rowspan="5">  			<p>DRF  			– Rio de Janeiro II (RJ)</p>  		</td>  		<td rowspan="2">  			<p>EAC</p>  		</td>  		<td>  			<p>DAS-1</p>  		</td>  		<td>  			<p>1</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FG-1</p>  		</td>  		<td>  			<p>13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EAT</p>  		</td>  		<td>  			<p>FG-1</p>  		</td>  		<td>  			<p>4</p>  		</td>  	</tr>  	<tr>  		<td rowspan="2">  			<p>EFI</p>  		</td>  		<td>  			<p>DAS-1</p>  		</td>  		<td>  			<p>8</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FG-1</p>  		</td>  		<td>  			<p>2</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td rowspan="5">DRF – Rio de Janeiro II (RJ)</td><td rowspan="2">EAC</td><td>DAS-1</td><td>1</td></tr>
+<tr><td>FG-1</td><td>13</td></tr>
+<tr><td>EAT</td><td>FG-1</td><td>4</td></tr>
+<tr><td rowspan="2">EFI</td><td>DAS-1</td><td>8</td></tr>
+<tr><td>FG-1</td><td>2</td></tr>
+</table>
 
 **Art. 2º.** Esta Portaria entra em vigor 45 dias após a data de sua publicação.
 

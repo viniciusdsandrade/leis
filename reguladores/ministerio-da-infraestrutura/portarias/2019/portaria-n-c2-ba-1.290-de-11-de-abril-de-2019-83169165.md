@@ -33,7 +33,9 @@ JAMIL MEGID JUNIOR
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: MINAS GERAIS</p><p>Processo nº: 50000.037736/2018-49</p></td></tr></table>
+Unidade da Federação: MINAS GERAIS
+
+Processo nº: 50000.037736/2018-49
 
 PROGRAMA DE TRABALHO PARA 2019 - 1ª alteração
 
@@ -41,10 +43,17 @@ Programa de Trabalho contendo as alterações propostas pela Unidade da Federaç
 
 A - Programa de conservação e manutenção de rodovias pavimentadas e não pavimentadas
 
-<table><tr></tr><tr><td></td><td><p>Rodovia</p></td><td><p>Região</p></td><td><p>Extensão</p><p>(km)</p></td><td><p>Custo</p><p>(R$1,00)</p></td></tr><tr><td><p>01. Diversas</p></td><td><p>Todas as CRGs</p></td><td><p>26.118,0</p></td><td><p>84.875.483,00</p></td></tr><tr><td><p>Total do Programa</p></td><td><p>84.875.483,00</p></td></tr></table>
+|  | Rodovia | Região | Extensão<br>(km) | Custo<br>(R$1,00) |
+| --- | --- | --- | --- | --- |
+| 01. Diversas | Todas as CRGs | 26.118,0 | 84.875.483,00 |  |
+| Total do Programa | 84.875.483,00 |  |  |  |
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>Discriminação</p></td><td><p>Trimestre</p></td><td><p>Total</p><p>Programa</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td></td></tr><tr><td><p>- Programa de conservação e manutenção de rodovias pavimentadas e não pavimentadas</p></td><td><p>17.795.988,00</p></td><td><p>22.359.832,00</p></td><td><p>22.359.832,00</p></td><td><p>22.359.831,00</p></td><td><p>84.875,483,00</p></td></tr><tr><td><p>Total da Unidade da Federação</p></td><td><p>17.795.988,00</p></td><td><p>22.359.832,00</p></td><td><p>22.359.832,00</p></td><td><p>22.359.831,00</p></td><td><p>84.875,483,00</p></td></tr></table>
+| Discriminação | Trimestre | Total<br>Programa |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 2º | 3º | 4º |  |
+| - Programa de conservação e manutenção de rodovias pavimentadas e não pavimentadas | 17.795.988,00 | 22.359.832,00 | 22.359.832,00 | 22.359.831,00 | 84.875,483,00 |
+| Total da Unidade da Federação | 17.795.988,00 | 22.359.832,00 | 22.359.832,00 | 22.359.831,00 | 84.875,483,00 |

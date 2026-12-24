@@ -41,7 +41,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 12 20 SC 01</p></td></tr><tr><td><p>I - denominação: Hospital São José/Sociedade Literária e Caritativa Santo Agostinho</p></td></tr><tr><td><p>II - CNPJ: 92.736.040/0008-90</p></td></tr><tr><td><p>III - CNES: 2758164</p></td></tr><tr><td><p>IV - endereço: Rua Coronel Pedro Benedet, nº 630, Bairro: Centro, Criciúma/SC, CEP: 88.811-508.</p></td></tr></table>
+Nº do SNT: 2 12 20 SC 01
+
+I - denominação: Hospital São José/Sociedade Literária e Caritativa Santo Agostinho
+
+II - CNPJ: 92.736.040/0008-90
+
+III - CNES: 2758164
+
+IV - endereço: Rua Coronel Pedro Benedet, nº 630, Bairro: Centro, Criciúma/SC, CEP: 88.811-508.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +63,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 21 20 SP 07</p></td></tr><tr><td><p>I - denominação: Hospital Vila Nova Star - Onco Star SP Oncologia LTDA</p></td></tr><tr><td><p>II - CNPJ: 28.290.788/0001-37</p></td></tr><tr><td><p>III - CNES: 9735372</p></td></tr><tr><td><p>IV - endereço: Doutor Alceu de Campos Rodrigues, nº 126, Bairro: Vila Nova Conceição, São Paulo/SP, CEP: 04.544-000.</p></td></tr></table>
+Nº do SNT: 2 21 20 SP 07
+
+I - denominação: Hospital Vila Nova Star - Onco Star SP Oncologia LTDA
+
+II - CNPJ: 28.290.788/0001-37
+
+III - CNES: 9735372
+
+IV - endereço: Doutor Alceu de Campos Rodrigues, nº 126, Bairro: Vila Nova Conceição, São Paulo/SP, CEP: 04.544-000.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano ao estabelecimento de saúde a seguir identificado:
 
@@ -63,7 +79,15 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 11 10 CE 02</p></td></tr><tr><td><p>I - denominação: Clínica Provision Especialidades Médicas - Clínica Oftalmológica Hyder Carneiro LTDA ME</p></td></tr><tr><td><p>II - CNPJ: 07.192.123/0001-10</p></td></tr><tr><td><p>III - CNES: 2561239</p></td></tr><tr><td><p>IV - endereço: Rua Tibúrcio Cavalcante, nº 1904, Bairro: Aldeota, Fortaleza/CE, CEP: 60.125-100.</p></td></tr></table>
+Nº do SNT: 2 11 10 CE 02
+
+I - denominação: Clínica Provision Especialidades Médicas - Clínica Oftalmológica Hyder Carneiro LTDA ME
+
+II - CNPJ: 07.192.123/0001-10
+
+III - CNES: 2561239
+
+IV - endereço: Rua Tibúrcio Cavalcante, nº 1904, Bairro: Aldeota, Fortaleza/CE, CEP: 60.125-100.
 
 **Art. 4°** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -71,7 +95,21 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 20 MG 10</p></td></tr><tr><td><p>I - responsável técnico: Lais Eliane Loures Peralva, nefrologista, CRM 18573;</p></td></tr><tr><td><p>II - membro: Adriana de Almeida Pascini Brega, nefrologista, CRM 26989;</p></td></tr><tr><td><p>III - membro: Humberto Elias Lopes, urologista, CRM 25598;</p></td></tr><tr><td><p>IV - membro: Salim Anderson Khouri Ferreira, urologista, CRM 61761;</p></td></tr><tr><td><p>V - membro: Andre Luiz Lima Diniz, urologista, CRM 54519;</p></td></tr><tr><td><p>VI - membro: Antonio Carlos Tonelli de Toledo, urologista, CRM 39288;</p></td></tr><tr><td><p>VII - membro: Antonio José Alves Souza Junior, urologista, CRM 37204.</p></td></tr></table>
+Nº do SNT: 1 01 20 MG 10
+
+I - responsável técnico: Lais Eliane Loures Peralva, nefrologista, CRM 18573;
+
+II - membro: Adriana de Almeida Pascini Brega, nefrologista, CRM 26989;
+
+III - membro: Humberto Elias Lopes, urologista, CRM 25598;
+
+IV - membro: Salim Anderson Khouri Ferreira, urologista, CRM 61761;
+
+V - membro: Andre Luiz Lima Diniz, urologista, CRM 54519;
+
+VI - membro: Antonio Carlos Tonelli de Toledo, urologista, CRM 39288;
+
+VII - membro: Antonio José Alves Souza Junior, urologista, CRM 37204.
 
 **Art. 5°** Fica concedida autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -79,11 +117,17 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 20 RJ 11</p></td></tr><tr><td><p>I - responsável técnico: Paulo Phillipe do Valle Ricardo Moreira, oftalmologista, CRM 52919780.</p></td></tr></table>
+Nº do SNT: 1 11 20 RJ 11
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 20 RJ 12</p></td></tr><tr><td><p>I - responsável técnico: Paulo Phillipe do Valle Ricardo Moreira, oftalmologista, CRM 52919780.</p></td></tr></table>
+I - responsável técnico: Paulo Phillipe do Valle Ricardo Moreira, oftalmologista, CRM 52919780.
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 20 RJ 13</p></td></tr><tr><td><p>I - responsável técnico: Paulo Phillipe do Valle Ricardo Moreira, oftalmologista, CRM 52919780.</p></td></tr></table>
+Nº do SNT: 1 11 20 RJ 12
+
+I - responsável técnico: Paulo Phillipe do Valle Ricardo Moreira, oftalmologista, CRM 52919780.
+
+Nº do SNT: 1 11 20 RJ 13
+
+I - responsável técnico: Paulo Phillipe do Valle Ricardo Moreira, oftalmologista, CRM 52919780.
 
 **Art. 6°** Fica concedida autorização para realizar transplante de tecido músculo esquelético as equipes de saúde a seguir identificadas:
 
@@ -91,11 +135,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 12 20 SC 01</p></td></tr><tr><td><p>I - responsável técnico: Fernando Silva Lupselo, ortopedista e traumatologista, CRM 17718.</p></td></tr></table>
+Nº do SNT: 1 12 20 SC 01
+
+I - responsável técnico: Fernando Silva Lupselo, ortopedista e traumatologista, CRM 17718.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 12 20 SP 18</p></td></tr><tr><td><p>I - responsável técnico: Edno de Oliveira Giriboni Junior, ortopedista e traumatologista, CRM 155489.</p></td></tr></table>
+Nº do SNT: 1 12 20 SP 18
+
+I - responsável técnico: Edno de Oliveira Giriboni Junior, ortopedista e traumatologista, CRM 155489.
 
 **Art. 7°** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -107,7 +155,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 21 20 SP 17</p></td></tr><tr><td><p>I - responsável técnico: Vanderson Geraldo Rocha, hematologista e hemoterapeuta, CRM 144445;</p></td></tr><tr><td><p>II - membro: Giancarlo Fatobene, hematologista e hemoterapeuta, CRM 139617;</p></td></tr><tr><td><p>III - membro: Guilherme Brasil Duffles Amarante, hematologista e hemoterapeuta, CRM 170767;</p></td></tr><tr><td><p>IV - membro: Abel da Costa Neto, hematologista e hemoterapeuta, CRM 177639.</p></td></tr></table>
+Nº do SNT: 1 21 20 SP 17
+
+I - responsável técnico: Vanderson Geraldo Rocha, hematologista e hemoterapeuta, CRM 144445;
+
+II - membro: Giancarlo Fatobene, hematologista e hemoterapeuta, CRM 139617;
+
+III - membro: Guilherme Brasil Duffles Amarante, hematologista e hemoterapeuta, CRM 170767;
+
+IV - membro: Abel da Costa Neto, hematologista e hemoterapeuta, CRM 177639.
 
 **Art. 8°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -115,7 +171,15 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 10 CE 02</p></td></tr><tr><td><p>I - responsável técnico: Dacio Carvalho Costa, oftalmologista, CRM 8699;</p></td></tr><tr><td><p>II - membro: Francisco Edison Andrade Costa, oftalmologista, CRM 2214;</p></td></tr><tr><td><p>III - membro: Francisco Nepomuceno Neto, oftalmologista, CRM 12652;</p></td></tr><tr><td><p>IV - membro: Isa Ferreira Gomes Barreto, oftalmologista, CRM 15107.</p></td></tr></table>
+Nº do SNT: 1 11 10 CE 02
+
+I - responsável técnico: Dacio Carvalho Costa, oftalmologista, CRM 8699;
+
+II - membro: Francisco Edison Andrade Costa, oftalmologista, CRM 2214;
+
+III - membro: Francisco Nepomuceno Neto, oftalmologista, CRM 12652;
+
+IV - membro: Isa Ferreira Gomes Barreto, oftalmologista, CRM 15107.
 
 **Art. 9º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

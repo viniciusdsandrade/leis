@@ -31,4 +31,54 @@ João Jorge Santos Rodrigues
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>COLEGIADOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHO CURADOR</p></td>      <td rowspan="1" colspan="1"><p>CCUR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA</p></td>      <td rowspan="1" colspan="1"><p>DIR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COMITÊ INTERNO DE GOVERNANÇA</p></td>      <td rowspan="1" colspan="1"><p>CIG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>UNIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO DE COMUNICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCOM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVISÃO DE COMUNICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DCOM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE</p></td>      <td rowspan="1" colspan="1"><p>GAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO TÉCNICA ADMINISTRATIVA</p></td>      <td rowspan="1" colspan="1"><p>CTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVISÃO TÉCNICA ADMINISTRATIVA</p></td>      <td rowspan="1" colspan="1"><p>DTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCURADORIA FEDERAL</p></td>      <td rowspan="1" colspan="1"><p>PF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUDITORIA</p></td>      <td rowspan="1" colspan="1"><p>AUDIIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OUVIDORIA</p></td>      <td rowspan="1" colspan="1"><p>OUV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORREGEDORIA</p></td>      <td rowspan="1" colspan="1"><p>CORREG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO-GERAL DE GESTÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p>CGI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVISÃO DE APOIO ADMINISTRATIVO</p></td>      <td rowspan="1" colspan="1"><p>DIAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO DE CONTABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>CCONT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO DE CONVÊNIOS</p></td>      <td rowspan="1" colspan="1"><p>CCONV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVISÃO DE ANÁLISE DE PRESTAÇÃO DE CONTAS</p></td>      <td rowspan="1" colspan="1"><p>DPCONT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO DE EXECUÇÃO ORÇAMENTÁRIA E FINANCEIRA</p></td>      <td rowspan="1" colspan="1"><p>CEOF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVISÃO DE APOIO ÀS ATIVIDADES DE EXECUÇÃO ORÇAMENTÁRIA E FINANCEIRA</p></td>      <td rowspan="1" colspan="1"><p>DEOF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO DE GESTÃO DE PESSOAS</p></td>      <td rowspan="1" colspan="1"><p>COGEP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVISÃO DE APOIO ÀS ATIVIDADES DE ADMINISTRAÇÃO DE PESSOAS</p></td>      <td rowspan="1" colspan="1"><p>DAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO DE LOGÍSTICA</p></td>      <td rowspan="1" colspan="1"><p>CLOG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVISÃO DE GESTÃO DE ALMOXARIFADO E PATRIMÔNIO</p></td>      <td rowspan="1" colspan="1"><p>DGAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVISÃO DE GESTÃO DE DIÁRIA E PASSAGENS</p></td>      <td rowspan="1" colspan="1"><p>DGDP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVISÃO DE GESTÃO DE SERVIÇOS GERAIS</p></td>      <td rowspan="1" colspan="1"><p>DGSG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE CONTRATOS</p></td>      <td rowspan="1" colspan="1"><p>SGC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO DE TECNOLOGIA DE INFORMAÇÃO E COMUNICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CTIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVISÃO DE APOIO ÀS ATIVIDADES DE TECNOLOGIA DE INFORMAÇÃO E COMUNICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DTIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO-GERAL DE GESTÃO ESTRATÉGICA</p></td>      <td rowspan="1" colspan="1"><p>CGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO DE GESTÃO DE INTEGRIDADE</p></td>      <td rowspan="1" colspan="1"><p>COGI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO DE MODERNIZAÇÃO E INOVAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CMI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVISÃO DE MODERNIZAÇÃO E INOVAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DMI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO DE PLANEJAMENTO, ORÇAMENTO E FINANÇAS</p></td>      <td rowspan="1" colspan="1"><p>CPOF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVISÃO DE PLANEJAMENTO, ORÇAMENTO E FINANÇAS</p></td>      <td rowspan="1" colspan="1"><p>DPOF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE PROTEÇÃO AO PATRIMÔNIO AFRO-BRASILEIRO</p></td>      <td rowspan="1" colspan="1"><p>DPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE FOMENTO E PROMOÇÃO DA CULTURA AFRO-BRASILEIRA</p></td>      <td rowspan="1" colspan="1"><p>DFP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CENTRO DE INFORMAÇÃO E ACERVO DA MEMORIA E DA CULTURA AFRO-BRASILEIRAR</p></td>      <td rowspan="1" colspan="1"><p>CIAM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO REGIONAL EM ALAGOAS</p></td>      <td rowspan="1" colspan="1"><p>RR - AL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO REGIONAL NA BAHIA</p></td>      <td rowspan="1" colspan="1"><p>RR - BA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO REGIONAL NO MARANHÃO</p></td>      <td rowspan="1" colspan="1"><p>RR - MA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO REGIONAL NO RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>RR - RJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO REGIONAL RIO GRANDE DO SUL</p></td>      <td rowspan="1" colspan="1"><p>RR - RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REPRESENTAÇÃO REGIONAL SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>RR - SP</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">COLEGIADOS</td></tr>
+<tr><td>DENOMINAÇÃO</td><td>SIGLA</td></tr>
+<tr><td>CONSELHO CURADOR</td><td>CCUR</td></tr>
+<tr><td>DIRETORIA</td><td>DIR</td></tr>
+<tr><td>COMITÊ INTERNO DE GOVERNANÇA</td><td>CIG</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2">UNIDADES</td></tr>
+<tr><td>DENOMINAÇÃO</td><td>SIGLA</td></tr>
+<tr><td>COORDENAÇÃO DE COMUNICAÇÃO</td><td>CCOM</td></tr>
+<tr><td>DIVISÃO DE COMUNICAÇÃO</td><td>DCOM</td></tr>
+<tr><td>GABINETE</td><td>GAB</td></tr>
+<tr><td>COORDENAÇÃO TÉCNICA ADMINISTRATIVA</td><td>CTA</td></tr>
+<tr><td>DIVISÃO TÉCNICA ADMINISTRATIVA</td><td>DTA</td></tr>
+<tr><td>PROCURADORIA FEDERAL</td><td>PF</td></tr>
+<tr><td>AUDITORIA</td><td>AUDIIN</td></tr>
+<tr><td>OUVIDORIA</td><td>OUV</td></tr>
+<tr><td>CORREGEDORIA</td><td>CORREG</td></tr>
+<tr><td>COORDENAÇÃO-GERAL DE GESTÃO INTERNA</td><td>CGI</td></tr>
+<tr><td>DIVISÃO DE APOIO ADMINISTRATIVO</td><td>DIAP</td></tr>
+<tr><td>COORDENAÇÃO DE CONTABILIDADE</td><td>CCONT</td></tr>
+<tr><td>COORDENAÇÃO DE CONVÊNIOS</td><td>CCONV</td></tr>
+<tr><td>DIVISÃO DE ANÁLISE DE PRESTAÇÃO DE CONTAS</td><td>DPCONT</td></tr>
+<tr><td>COORDENAÇÃO DE EXECUÇÃO ORÇAMENTÁRIA E FINANCEIRA</td><td>CEOF</td></tr>
+<tr><td>DIVISÃO DE APOIO ÀS ATIVIDADES DE EXECUÇÃO ORÇAMENTÁRIA E FINANCEIRA</td><td>DEOF</td></tr>
+<tr><td>COORDENAÇÃO DE GESTÃO DE PESSOAS</td><td>COGEP</td></tr>
+<tr><td>DIVISÃO DE APOIO ÀS ATIVIDADES DE ADMINISTRAÇÃO DE PESSOAS</td><td>DAP</td></tr>
+<tr><td>COORDENAÇÃO DE LOGÍSTICA</td><td>CLOG</td></tr>
+<tr><td>DIVISÃO DE GESTÃO DE ALMOXARIFADO E PATRIMÔNIO</td><td>DGAP</td></tr>
+<tr><td>DIVISÃO DE GESTÃO DE DIÁRIA E PASSAGENS</td><td>DGDP</td></tr>
+<tr><td>DIVISÃO DE GESTÃO DE SERVIÇOS GERAIS</td><td>DGSG</td></tr>
+<tr><td>SERVIÇOS DE CONTRATOS</td><td>SGC</td></tr>
+<tr><td>COORDENAÇÃO DE TECNOLOGIA DE INFORMAÇÃO E COMUNICAÇÃO</td><td>CTIC</td></tr>
+<tr><td>DIVISÃO DE APOIO ÀS ATIVIDADES DE TECNOLOGIA DE INFORMAÇÃO E COMUNICAÇÃO</td><td>DTIC</td></tr>
+<tr><td>COORDENAÇÃO-GERAL DE GESTÃO ESTRATÉGICA</td><td>CGE</td></tr>
+<tr><td>COORDENAÇÃO DE GESTÃO DE INTEGRIDADE</td><td>COGI</td></tr>
+<tr><td>COORDENAÇÃO DE MODERNIZAÇÃO E INOVAÇÃO</td><td>CMI</td></tr>
+<tr><td>DIVISÃO DE MODERNIZAÇÃO E INOVAÇÃO</td><td>DMI</td></tr>
+<tr><td>COORDENAÇÃO DE PLANEJAMENTO, ORÇAMENTO E FINANÇAS</td><td>CPOF</td></tr>
+<tr><td>DIVISÃO DE PLANEJAMENTO, ORÇAMENTO E FINANÇAS</td><td>DPOF</td></tr>
+<tr><td>DEPARTAMENTO DE PROTEÇÃO AO PATRIMÔNIO AFRO-BRASILEIRO</td><td>DPA</td></tr>
+<tr><td>DEPARTAMENTO DE FOMENTO E PROMOÇÃO DA CULTURA AFRO-BRASILEIRA</td><td>DFP</td></tr>
+<tr><td>CENTRO DE INFORMAÇÃO E ACERVO DA MEMORIA E DA CULTURA AFRO-BRASILEIRAR</td><td>CIAM</td></tr>
+<tr><td>REPRESENTAÇÃO REGIONAL EM ALAGOAS</td><td>RR - AL</td></tr>
+<tr><td>REPRESENTAÇÃO REGIONAL NA BAHIA</td><td>RR - BA</td></tr>
+<tr><td>REPRESENTAÇÃO REGIONAL NO MARANHÃO</td><td>RR - MA</td></tr>
+<tr><td>REPRESENTAÇÃO REGIONAL NO RIO DE JANEIRO</td><td>RR - RJ</td></tr>
+<tr><td>REPRESENTAÇÃO REGIONAL RIO GRANDE DO SUL</td><td>RR - RS</td></tr>
+<tr><td>REPRESENTAÇÃO REGIONAL SÃO PAULO</td><td>RR - SP</td></tr>
+</table>

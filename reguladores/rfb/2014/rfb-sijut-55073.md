@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55073/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55073/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55073"
-sha256_texto: "8748376560171c0b55d2bc4d36920d22122e9c9333991ebd27f7e53feab4b598"
+sha256_texto: "13349bd3a7f4aa8478f6abc22f968e9c93a34ece3389a413ac36b17ee7b86c3f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 49, de 12 de agosto de 2014
@@ -27,11 +27,23 @@ O Delegado da Receita Federal do Brasil em Piracicaba, no uso da atribuição qu
 
 **Artigo 2º** – A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais serão remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código/TIPI  			  			</p>  		</td>  		<td>  			<p>Alíquota</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cartucho  			sabões de toucador em barras</p>  		</td>  		<td>  			<p>4819.20.00</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cartucho  			sabões de toucador em barras</p>  		</td>  		<td>  			<p>4819.40.00</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Box  			EDC água-de-colônia desodorantes líquidos</p>  		</td>  		<td>  			<p>4819.20.00</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Box  			EDC água-de-colônia desodorantes líquidos</p>  		</td>  		<td>  			<p>4819.40.00</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Berco  			sabões de toucador em barras</p>  		</td>  		<td>  			<p>4819.20.00</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Berco  			sabões de toucador em barras</p>  		</td>  		<td>  			<p>4819.40.00</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Luva  			sabões de toucador</p>  		</td>  		<td>  			<p>4819.20.00</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Luva  			sabões de toucador</p>  		</td>  		<td>  			<p>4819.40.00</p>  		</td>  		<td>  			<p>15%</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| Cartucho sabões de toucador em barras | 4819.20.00 | 15% |
+| Cartucho sabões de toucador em barras | 4819.40.00 | 15% |
+| Box EDC água-de-colônia desodorantes líquidos | 4819.20.00 | 15% |
+| Box EDC água-de-colônia desodorantes líquidos | 4819.40.00 | 15% |
+| Berco sabões de toucador em barras | 4819.20.00 | 15% |
+| Berco sabões de toucador em barras | 4819.40.00 | 15% |
+| Luva sabões de toucador | 4819.20.00 | 15% |
+| Luva sabões de toucador | 4819.40.00 | 15% |
 
 **Artigo 3º** – Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizado para a industrialização dos produtos a seguir relacionados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Finalidade</p>  		</td>  		<td>  			<p>Código/TIPI</p>  		</td>  		<td>  			<p>Alíquota</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Estojo  			sabões toucador em barra</p>  		</td>  		<td>  			<p>Industrialização</p>  		</td>  		<td>  			<p>3401.11.90  			EX 01</p>  		</td>  		<td>  			<p>0%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Água-de-colônia  			desodorantes líquidos</p>  		</td>  		<td>  			<p>Industrialização</p>  		</td>  		<td>  			<p>3307.20.10</p>  		</td>  		<td>  			<p>7%</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Finalidade | Código/TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Estojo sabões toucador em barra | Industrialização | 3401.11.90 EX 01 | 0% |
+| Água-de-colônia desodorantes líquidos | Industrialização | 3307.20.10 | 7% |
 
 **Artigo 4º** - Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

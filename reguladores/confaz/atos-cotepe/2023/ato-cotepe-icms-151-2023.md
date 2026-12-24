@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda e Planejamento do Estado 
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>669.</p> </td> <td> <p>VMF AERONAUTICA LTDA</p> <p>CNPJ: 19.395.389/0002-20</p> <p>IE: 717.221.632.110</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>669.</td><td>VMF AERONAUTICA LTDA<br>CNPJ: 19.395.389/0002-20<br>IE: 717.221.632.110</td></tr>
+</table>
 
 ”.
 

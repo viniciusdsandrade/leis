@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Horizontina</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>5.558</p></td>      <td rowspan="1" colspan="1"><p>07/06/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033114/2024-69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Balneário Gaivota</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>032</p></td>      <td rowspan="1" colspan="1"><p>15/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.035647/2024-85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Rio do Oeste</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>3188</p></td>      <td rowspan="1" colspan="1"><p>20/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.035788/2024-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Sombrio</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>094</p></td>      <td rowspan="1" colspan="1"><p>13/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.035650/2024-07</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Horizontina | Chuvas Intensas - 1.3.2.1.4 | 5.558 | 07/06/2024 | 59051.033114/2024-69 |
+| SC | Balneário Gaivota | Chuvas Intensas - 1.3.2.1.4 | 032 | 15/05/2024 | 59051.035647/2024-85 |
+| SC | Rio do Oeste | Chuvas Intensas - 1.3.2.1.4 | 3188 | 20/05/2024 | 59051.035788/2024-06 |
+| SC | Sombrio | Chuvas Intensas - 1.3.2.1.4 | 094 | 13/05/2024 | 59051.035650/2024-07 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

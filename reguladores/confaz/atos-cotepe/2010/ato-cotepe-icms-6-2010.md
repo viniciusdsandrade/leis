@@ -80,13 +80,29 @@ Nova redação do parágrafo único dada pelo Ato COTEPE/ICMS 36/25, efeitos a p
 
 **Parágrafo único.** O FS-DA será impresso com base nas seguintes particularidades:
 
-<table><tbody><tr><td> <p>Característica</p> </td> <td> <p>FS-DA</p> </td> </tr><tr><td> <p>cor da imagem latente: pantone nº</p> </td> <td> <p>Vinho 222</p> </td> </tr><tr><td> <p>cores do fundo geométrico: pantone nº</p> </td> <td> <p>Vinho 222</p> </td> </tr><tr><td> <p>cor do fundo numismático: pantone nº</p> </td> <td> <p>Salmão 155</p> </td> </tr><tr><td> <p>Identificação</p> </td> <td> <p>Ilustração (Anexo VIII)</p> </td> </tr><tr><td> <p>cores do efeito íris</p> </td> <td> <p>Amarelo/Rosa/Amarelo</p> </td> </tr><tr><td> <p>tonalidades do efeito íris: tênues pantone nº</p> </td> <td> <p>115, 196 e 115</p> </td> </tr><tr><td> <p>Leiaute</p> </td> <td> <p>Anexo II</p> </td> </tr></tbody></table>
+| Característica | FS-DA |
+| --- | --- |
+| cor da imagem latente: pantone nº | Vinho 222 |
+| cores do fundo geométrico: pantone nº | Vinho 222 |
+| cor do fundo numismático: pantone nº | Salmão 155 |
+| Identificação | Ilustração (Anexo VIII) |
+| cores do efeito íris | Amarelo/Rosa/Amarelo |
+| tonalidades do efeito íris: tênues pantone nº | 115, 196 e 115 |
+| Leiaute | Anexo II |
 
 Redação original do parágrafo único, efeitos de 1º.07.10 a 24.08.26
 
 **Parágrafo único.** A diferenciação entre FS-IA e FS-DA será feita com base nas seguintes particularidades:
 
-<table><tbody><tr><td> <p>Característica</p> </td> <td> <p>FS-IA</p> </td> <td> <p>FS-DA</p> </td> </tr><tr><td> <p>cor da imagem latente: pantone nº</p> </td> <td> <p>Azul 301</p> </td> <td> <p>Vinho 222</p> </td> </tr><tr><td> <p>cores do fundo geométrico: pantone nº</p> </td> <td> <p>Azul 301</p> </td> <td> <p>Vinho 222</p> </td> </tr><tr><td> <p>cor do fundo numismático: pantone nº</p> </td> <td> <p>Cinza 420</p> </td> <td> <p>Salmão 155</p> </td> </tr><tr><td> <p>Identificação</p> </td> <td> <p>nenhuma</p> </td> <td> <p>Ilustração (Anexo VIII)</p> </td> </tr><tr><td> <p>cores do efeito íris</p> </td> <td> <p>Verde/Ocre/Verde</p> </td> <td> <p>Amarelo/Rosa/Amarelo</p> </td> </tr><tr><td> <p>tonalidades do efeito íris: tênues pantone nº</p> </td> <td> <p>317, 143 e 317</p> </td> <td> <p>115, 196 e 115</p> </td> </tr><tr><td> <p>Leiaute</p> </td> <td> <p>Anexo I</p> </td> <td> <p>Anexo II</p> </td> </tr></tbody></table>
+| Característica | FS-IA | FS-DA |
+| --- | --- | --- |
+| cor da imagem latente: pantone nº | Azul 301 | Vinho 222 |
+| cores do fundo geométrico: pantone nº | Azul 301 | Vinho 222 |
+| cor do fundo numismático: pantone nº | Cinza 420 | Salmão 155 |
+| Identificação | nenhuma | Ilustração (Anexo VIII) |
+| cores do efeito íris | Verde/Ocre/Verde | Amarelo/Rosa/Amarelo |
+| tonalidades do efeito íris: tênues pantone nº | 317, 143 e 317 | 115, 196 e 115 |
+| Leiaute | Anexo I | Anexo II |
 
 **Art. 2º** O formulário de segurança fabricado em papel de segurança com filigrana, referido na cláusula segunda do Convênio ICMS 96/09, deverá obedecer às seguintes especificações:
 
@@ -184,13 +200,34 @@ Redação anterior dada ao art. 3º pelo ato COTEPE/ICMS 11/10, efeitos de 1º.0
 
 **Art. 3º** A seriação de que trata a cláusula terceira do Convênio ICMS 96/09, deverá ser observada pelas empresas credenciadas a fabricar o Formulário de Segurança - Impressor Autônomo (FS-IA), conforme abaixo:
 
-<table><tbody><tr><td colspan="2"> <p>Seriação</p> </td> <td rowspan="2"> <p>Empresa</p> </td> <td rowspan="2"> <p>CNPJ</p> </td> </tr><tr><td> <p>Inicial</p> </td> <td> <p>Final</p> </td> </tr><tr><td> <p>BA</p> </td> <td> <p>BZ</p> </td> <td> <p>Casa da Moeda do Brasil</p> </td> <td> <p>34.164.319/0005-06</p> </td> </tr><tr><td> <p>CA</p> </td> <td> <p>CZ</p> </td> <td> <p>American Banknote S.A.</p> </td> <td> <p>33.113.309/0001-47</p> </td> </tr><tr><td> <p>DA</p> </td> <td> <p>DZ</p> </td> <td> <p>Interprint Ltda.</p> </td> <td> <p>42.123.091/0001-00</p> </td> </tr><tr><td> <p>EA</p> </td> <td> <p>EZ</p> </td> <td> <p>Thomas Greg &amp; Sons Ltda.</p> </td> <td> <p>03.514.896/0001-15</p> </td> </tr><tr><td> <p>FA</p> </td> <td> <p>FZ</p> </td> <td> <p>Arjo Wiggins Ltda.</p> </td> <td> <p>45.943.370/0001-09</p> </td> </tr><tr><td> <p>GA</p> </td> <td> <p>GZ</p> </td> <td> <p>J. Andrade's Indústria e Comércio Gráfico Ltda.</p> </td> <td> <p>62.115.217/0001-02</p> </td> </tr><tr><td> <p>HÁ</p> </td> <td> <p>HZ</p> </td> <td> <p>ICE Cartões Especiais Ltda.</p> </td> <td> <p>01.175.647/0001-17</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Seriação</td><td rowspan="2">Empresa</td><td rowspan="2">CNPJ</td></tr>
+<tr><td>Inicial</td><td>Final</td></tr>
+<tr><td>BA</td><td>BZ</td><td>Casa da Moeda do Brasil</td><td>34.164.319/0005-06</td></tr>
+<tr><td>CA</td><td>CZ</td><td>American Banknote S.A.</td><td>33.113.309/0001-47</td></tr>
+<tr><td>DA</td><td>DZ</td><td>Interprint Ltda.</td><td>42.123.091/0001-00</td></tr>
+<tr><td>EA</td><td>EZ</td><td>Thomas Greg &amp; Sons Ltda.</td><td>03.514.896/0001-15</td></tr>
+<tr><td>FA</td><td>FZ</td><td>Arjo Wiggins Ltda.</td><td>45.943.370/0001-09</td></tr>
+<tr><td>GA</td><td>GZ</td><td>J. Andrade's Indústria e Comércio Gráfico Ltda.</td><td>62.115.217/0001-02</td></tr>
+<tr><td>HÁ</td><td>HZ</td><td>ICE Cartões Especiais Ltda.</td><td>01.175.647/0001-17</td></tr>
+</table>
 
 Redação original do art. 3º, sem efeitos
 
 **Art. 3º** A seriação de que trata a cláusula terceira do Convênio ICMS 96/09, deverá ser observada pelas empresas credenciadas a fabricar o Formulário de Segurança - Impressor Autônomo (FS-IA), conforme abaixo:
 
-<table><tbody><tr><td colspan="2"> <p>Seriação</p> </td> <td rowspan="2"> <p>Empresa</p> </td> <td rowspan="2"> <p>CNPJ</p> </td> </tr><tr><td> <p>Inicial</p> </td> <td> <p>Final</p> </td> </tr><tr><td> <p>AA</p> </td> <td> <p>AZ</p> </td> <td> <p>Calcografia Cheques de Luxo Banknote Ltda.</p> </td> <td> <p>33.376.237/0001-20</p> </td> </tr><tr><td> <p>BA</p> </td> <td> <p>BZ</p> </td> <td> <p>Casa da Moeda do Brasil</p> </td> <td> <p>34.164.319/0005-06</p> </td> </tr><tr><td> <p>CA</p> </td> <td> <p>CZ</p> </td> <td> <p>American Banknote S.A.</p> </td> <td> <p>33.113.309/0001-47</p> </td> </tr><tr><td> <p>DA</p> </td> <td> <p>DZ</p> </td> <td> <p>Interprint Ltda.</p> </td> <td> <p>42.123.091/0001-00</p> </td> </tr><tr><td> <p>EA</p> </td> <td> <p>EZ</p> </td> <td> <p>Thomas Greg &amp; Sons Ltda.</p> </td> <td> <p>03.514.896/0001-15</p> </td> </tr><tr><td> <p>FA</p> </td> <td> <p>FZ</p> </td> <td> <p>Arjo Wiggins Ltda.</p> </td> <td> <p>45.943.370/0001-09</p> </td> </tr><tr><td> <p>GA</p> </td> <td> <p>GZ</p> </td> <td> <p>J. Andrade’s Indústria e Comércio Gráfico Ltda.</p> </td> <td> <p>62.115.217/0001-02</p> </td> </tr><tr><td> <p>HÁ</p> </td> <td> <p>HZ</p> </td> <td> <p>ICE Cartões Especiais Ltda.</p> </td> <td> <p>01.175.647/0001-17</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Seriação</td><td rowspan="2">Empresa</td><td rowspan="2">CNPJ</td></tr>
+<tr><td>Inicial</td><td>Final</td></tr>
+<tr><td>AA</td><td>AZ</td><td>Calcografia Cheques de Luxo Banknote Ltda.</td><td>33.376.237/0001-20</td></tr>
+<tr><td>BA</td><td>BZ</td><td>Casa da Moeda do Brasil</td><td>34.164.319/0005-06</td></tr>
+<tr><td>CA</td><td>CZ</td><td>American Banknote S.A.</td><td>33.113.309/0001-47</td></tr>
+<tr><td>DA</td><td>DZ</td><td>Interprint Ltda.</td><td>42.123.091/0001-00</td></tr>
+<tr><td>EA</td><td>EZ</td><td>Thomas Greg &amp; Sons Ltda.</td><td>03.514.896/0001-15</td></tr>
+<tr><td>FA</td><td>FZ</td><td>Arjo Wiggins Ltda.</td><td>45.943.370/0001-09</td></tr>
+<tr><td>GA</td><td>GZ</td><td>J. Andrade’s Indústria e Comércio Gráfico Ltda.</td><td>62.115.217/0001-02</td></tr>
+<tr><td>HÁ</td><td>HZ</td><td>ICE Cartões Especiais Ltda.</td><td>01.175.647/0001-17</td></tr>
+</table>
 
 Revogado o art. 4º pelo Ato COTEPE/ICMS 37/13, efeitos a partir de 1º.10.13
 
@@ -200,13 +237,34 @@ Redação anterior dada ao art. 4º pelo ato COTEPE/ICMS 11/10, efeitos de 01.07
 
 **Art. 4º** A seriação de que trata a cláusula terceira do Convênio ICMS 96/09, deverá ser observada pelas empresas credenciadas a fabricar o Formulário de Segurança - Documento Auxiliar (FS-DA), a seguir:
 
-<table><tbody><tr><td colspan="2"> <p>Seriação</p> </td> <td rowspan="2"> <p>Empresa</p> </td> <td rowspan="2"> <p>CNPJ</p> </td> </tr><tr><td> <p>Inicial</p> </td> <td> <p>Final</p> </td> </tr><tr><td> <p>BA</p> </td> <td> <p>BZ</p> </td> <td> <p>Casa da Moeda do Brasil</p> </td> <td> <p>34.164.319/0005-06</p> </td> </tr><tr><td> <p>CA</p> </td> <td> <p>CZ</p> </td> <td> <p>American Banknote S.A.</p> </td> <td> <p>33.113.309/0001-47</p> </td> </tr><tr><td> <p>DA</p> </td> <td> <p>DZ</p> </td> <td> <p>Interprint Ltda.</p> </td> <td> <p>42.123.091/0001-00</p> </td> </tr><tr><td> <p>EA</p> </td> <td> <p>EZ</p> </td> <td> <p>Thomas Greg &amp; Sons Ltda.</p> </td> <td> <p>03.514.896/0001-15</p> </td> </tr><tr><td> <p>FA</p> </td> <td> <p>FZ</p> </td> <td> <p>Arjo Wiggins Ltda.</p> </td> <td> <p>45.943.370/0001-09</p> </td> </tr><tr><td> <p>GA</p> </td> <td> <p>GZ</p> </td> <td> <p>J. Andrade's Indústria e Comércio Gráfico Ltda.</p> </td> <td> <p>62.115.217/0001-02</p> </td> </tr><tr><td> <p>HA</p> </td> <td> <p>HZ</p> </td> <td> <p>ICE Cartões Especiais Ltda.</p> </td> <td> <p>01.175.647/0001-17</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Seriação</td><td rowspan="2">Empresa</td><td rowspan="2">CNPJ</td></tr>
+<tr><td>Inicial</td><td>Final</td></tr>
+<tr><td>BA</td><td>BZ</td><td>Casa da Moeda do Brasil</td><td>34.164.319/0005-06</td></tr>
+<tr><td>CA</td><td>CZ</td><td>American Banknote S.A.</td><td>33.113.309/0001-47</td></tr>
+<tr><td>DA</td><td>DZ</td><td>Interprint Ltda.</td><td>42.123.091/0001-00</td></tr>
+<tr><td>EA</td><td>EZ</td><td>Thomas Greg &amp; Sons Ltda.</td><td>03.514.896/0001-15</td></tr>
+<tr><td>FA</td><td>FZ</td><td>Arjo Wiggins Ltda.</td><td>45.943.370/0001-09</td></tr>
+<tr><td>GA</td><td>GZ</td><td>J. Andrade's Indústria e Comércio Gráfico Ltda.</td><td>62.115.217/0001-02</td></tr>
+<tr><td>HA</td><td>HZ</td><td>ICE Cartões Especiais Ltda.</td><td>01.175.647/0001-17</td></tr>
+</table>
 
 Redação original, sem efeitos
 
 **Art. 4º** A seriação de que trata a cláusula terceira do Convênio ICMS 96/09, deverá ser observada pelas empresas credenciadas a fabricar o Formulário de Segurança - Documento Auxiliar (FS-DA), conforme abaixo:
 
-<table><tbody><tr><td colspan="2"> <p>Seriação</p> </td> <td rowspan="2"> <p>Empresa</p> </td> <td rowspan="2"> <p>CNPJ</p> </td> </tr><tr><td> <p>Inicial</p> </td> <td> <p>Final</p> </td> </tr><tr><td> <p>AA</p> </td> <td> <p>AZ</p> </td> <td> <p>Calcografia Cheques de Luxo Banknote Ltda.</p> </td> <td> <p>33.376.237/0001-20</p> </td> </tr><tr><td> <p>BA</p> </td> <td> <p>BZ</p> </td> <td> <p>Casa da Moeda do Brasil</p> </td> <td> <p>34.164.319/0005-06</p> </td> </tr><tr><td> <p>CA</p> </td> <td> <p>CZ</p> </td> <td> <p>American Banknote S.A.</p> </td> <td> <p>33.113.309/0001-47</p> </td> </tr><tr><td> <p>DA</p> </td> <td> <p>DZ</p> </td> <td> <p>Interprint Ltda.</p> </td> <td> <p>42.123.091/0001-00</p> </td> </tr><tr><td> <p>EA</p> </td> <td> <p>EZ</p> </td> <td> <p>Thomas Greg &amp; Sons Ltda.</p> </td> <td> <p>03.514.896/0001-15</p> </td> </tr><tr><td> <p>FA</p> </td> <td> <p>FZ</p> </td> <td> <p>Arjo Wiggins Ltda.</p> </td> <td> <p>45.943.370/0001-09</p> </td> </tr><tr><td> <p>GA</p> </td> <td> <p>GZ</p> </td> <td> <p>J. Andrade’s Indústria e Comércio Gráfico Ltda.</p> </td> <td> <p>62.115.217/0001-02</p> </td> </tr><tr><td> <p>HÁ</p> </td> <td> <p>HZ</p> </td> <td> <p>ICE Cartões Especiais Ltda.</p> </td> <td> <p>01.175.647/0001-17</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Seriação</td><td rowspan="2">Empresa</td><td rowspan="2">CNPJ</td></tr>
+<tr><td>Inicial</td><td>Final</td></tr>
+<tr><td>AA</td><td>AZ</td><td>Calcografia Cheques de Luxo Banknote Ltda.</td><td>33.376.237/0001-20</td></tr>
+<tr><td>BA</td><td>BZ</td><td>Casa da Moeda do Brasil</td><td>34.164.319/0005-06</td></tr>
+<tr><td>CA</td><td>CZ</td><td>American Banknote S.A.</td><td>33.113.309/0001-47</td></tr>
+<tr><td>DA</td><td>DZ</td><td>Interprint Ltda.</td><td>42.123.091/0001-00</td></tr>
+<tr><td>EA</td><td>EZ</td><td>Thomas Greg &amp; Sons Ltda.</td><td>03.514.896/0001-15</td></tr>
+<tr><td>FA</td><td>FZ</td><td>Arjo Wiggins Ltda.</td><td>45.943.370/0001-09</td></tr>
+<tr><td>GA</td><td>GZ</td><td>J. Andrade’s Indústria e Comércio Gráfico Ltda.</td><td>62.115.217/0001-02</td></tr>
+<tr><td>HÁ</td><td>HZ</td><td>ICE Cartões Especiais Ltda.</td><td>01.175.647/0001-17</td></tr>
+</table>
 
 Nova redação do art. 5º dada pelo ato COTEPE/ICMS 36/25, efeitos a partir de 25.08.26
 

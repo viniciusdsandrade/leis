@@ -35,7 +35,13 @@ NÍVEL D: 24.29
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Universitário/Universidade Federal de Santa Catarina</p></td></tr><tr><td><p>II - CNPJ: 83.899.526/0004-25</p></td></tr><tr><td><p>III - CNES: 3157245</p></td></tr><tr><td><p>IV - endereço: Campus Universitário, nº 000, Bairro Trindade, Florianópolis/SC, CEP: 88.040-900.</p></td></tr></table>
+I - denominação: Hospital Universitário/Universidade Federal de Santa Catarina
+
+II - CNPJ: 83.899.526/0004-25
+
+III - CNES: 3157245
+
+IV - endereço: Campus Universitário, nº 000, Bairro Trindade, Florianópolis/SC, CEP: 88.040-900.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica, ao estabelecimento de saúde a seguir identificado:
 
@@ -43,7 +49,13 @@ NÍVEL D: 24.29
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: Santa Casa de Misericórdia de Presidente Prudente</p></td></tr><tr><td><p>II - CNPJ: 55.344.337/0001-08</p></td></tr><tr><td><p>III - CNES: 2080532</p></td></tr><tr><td><p>IV - endereço: Rua Venceslau Braz, nº 05, Bairro Vila Euclides, Presidente Prudente/SP, CEP: 19.014-030.</p></td></tr></table>
+I - denominação: Santa Casa de Misericórdia de Presidente Prudente
+
+II - CNPJ: 55.344.337/0001-08
+
+III - CNES: 2080532
+
+IV - endereço: Rua Venceslau Braz, nº 05, Bairro Vila Euclides, Presidente Prudente/SP, CEP: 19.014-030.
 
 **Art. 3º** As classificações concedidas para aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

@@ -31,7 +31,10 @@ CONSIDERANDO o constante dos autos do Processo nº 53500.030025/2021-04, resolve
 
 **Art. 2º** Em razão da transformação, o quantitativo final dos cargos comissionados citados no art. 1º estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto no Anexo I da Portaria nº 372, de 16 de maio de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Quantidade após a</p><p>Portaria nº 1968/2021</p></td>      <td rowspan="1" colspan="1"><p>Quantidade proposta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CA-III</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-V</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>67</p></td>     </tr>    </tbody>   </table>
+| Código | Quantidade após a<br>Portaria nº 1968/2021 | Quantidade proposta |
+| --- | --- | --- |
+| CA-III | 4 | 3 |
+| CCT-V | 66 | 67 |
 
 **Art. 3º** Esta Resolução Interna entra em vigor na data de sua publicação.
 

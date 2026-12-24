@@ -25,7 +25,9 @@ O SECRETÁRIO NACIONAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL DO MINISTÉRIO DO D
 
 b) Consórcios Públicos Municipais:
 
-<table><tr></tr><tr><td><p>Consórcios Públicos Municipais Convenentes</p></td><td><p>Nº Convênio</p></td><td><p>Nº SICONV</p></td><td><p>Processo</p></td><td><p>Valor OBTV para Convenente</p></td></tr><tr><td><p>Consórcio Público Bacia do Jacuípe</p></td><td><p>022/2013</p></td><td><p>795194</p></td><td><p>71000.024415/2013-40</p></td><td><p>R$ 267.039,61</p></td></tr></table>
+| Consórcios Públicos Municipais Convenentes | Nº Convênio | Nº SICONV | Processo | Valor OBTV para Convenente |
+| --- | --- | --- | --- | --- |
+| Consórcio Público Bacia do Jacuípe | 022/2013 | 795194 | 71000.024415/2013-40 | R$ 267.039,61 |
 
 **Art. 2.** Esta Portaria entra em vigor na data de sua publicação.
 

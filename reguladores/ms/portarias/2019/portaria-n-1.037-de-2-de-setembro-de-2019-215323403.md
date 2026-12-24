@@ -35,7 +35,15 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 2 01 01 PR 10</p></td></tr><tr><td><p>II - denominação: Hospital Santa Casa de Curitiba/Irmandade da Santa Casa de Misericórdia de Curitiba</p></td></tr><tr><td><p>III - CNPJ: 76.613.835/0001-89</p></td></tr><tr><td><p>IV - CNES: 0015334</p></td></tr><tr><td><p>V - endereço: Praça Rui Barbosa, nº 694, Bairro: Centro, Curitiba/PR, CEP: 80.010-030.</p></td></tr></table>
+I - Nº do SNT 2 01 01 PR 10
+
+II - denominação: Hospital Santa Casa de Curitiba/Irmandade da Santa Casa de Misericórdia de Curitiba
+
+III - CNPJ: 76.613.835/0001-89
+
+IV - CNES: 0015334
+
+V - endereço: Praça Rui Barbosa, nº 694, Bairro: Centro, Curitiba/PR, CEP: 80.010-030.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de rim a equipe de saúde a seguir identificada:
 
@@ -43,7 +51,25 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 01 PR 20</p></td></tr><tr><td><p>II - responsável técnico: Roberto Flávio Silva Pecoits Filho, nefrologista, CRM 13607;</p></td></tr><tr><td><p>III - membro: Rafael de Souza Pine, nefrologista, CRM 34555;</p></td></tr><tr><td><p>IV - membro: Ana Cláudia Dambiski, nefrologista, CRM 14767;</p></td></tr><tr><td><p>V - membro: Vitor Angelo Radunz, nefrologista, CRM 23765;</p></td></tr><tr><td><p>VI - membro: Anibal Wood Branco, urologista, CRM 16710;</p></td></tr><tr><td><p>VII - membro: José Sampaio Neto, cirurgião geral, CRM 24905;</p></td></tr><tr><td><p>VIII - membro: Lucas Tha Nassif, cirurgião geral, CRM 30994;</p></td></tr><tr><td><p>IX - membro: Leandro Billo, cirurgião geral, CRM 1223474;</p></td></tr><tr><td><p>X - membro: Marcelo Martins Baviera, anestesiologista, CRM 28346.</p></td></tr></table>
+I - Nº do SNT: 1 01 01 PR 20
+
+II - responsável técnico: Roberto Flávio Silva Pecoits Filho, nefrologista, CRM 13607;
+
+III - membro: Rafael de Souza Pine, nefrologista, CRM 34555;
+
+IV - membro: Ana Cláudia Dambiski, nefrologista, CRM 14767;
+
+V - membro: Vitor Angelo Radunz, nefrologista, CRM 23765;
+
+VI - membro: Anibal Wood Branco, urologista, CRM 16710;
+
+VII - membro: José Sampaio Neto, cirurgião geral, CRM 24905;
+
+VIII - membro: Lucas Tha Nassif, cirurgião geral, CRM 30994;
+
+IX - membro: Leandro Billo, cirurgião geral, CRM 1223474;
+
+X - membro: Marcelo Martins Baviera, anestesiologista, CRM 28346.
 
 **Art. 3º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

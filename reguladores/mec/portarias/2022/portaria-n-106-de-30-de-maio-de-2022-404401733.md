@@ -25,8 +25,16 @@ FABIO LYRIO SANTOS
 
 ## ANEXO I — Área de Estudo/Disciplina: LETRAS-PORTUGUÊS - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>INSC.</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL DE PONTOS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CLASSIFICAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P-006</p></td>      <td rowspan="1" colspan="1"><p>Lorena Silva Teixeira</p></td>      <td rowspan="1" colspan="1"><p>78,40</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P-005</p></td>      <td rowspan="1" colspan="1"><p>Camila Souza Neris</p></td>      <td rowspan="1" colspan="1"><p>74,40</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P-012</p></td>      <td rowspan="1" colspan="1"><p>Eller dos Santos Moraes</p></td>      <td rowspan="1" colspan="1"><p>46,80</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| **INSC.** | **NOME** | **TOTAL DE PONTOS** | **CLASSIFICAÇÃO** |
+| --- | --- | --- | --- |
+| P-006 | Lorena Silva Teixeira | 78,40 | 1º |
+| P-005 | Camila Souza Neris | 74,40 | 2º |
+| P-012 | Eller dos Santos Moraes | 46,80 | 3º |
 
 Área de Estudo/Disciplina: ATENDIMENTO EDUCACIONAL ESPECIALIZADO - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>INSC.</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL DE PONTOS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CLASSIFICAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>NÃO HOUVE CANDIDATOS HABILITADOS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>INSC.</strong></td><td><strong>NOME</strong></td><td><strong>TOTAL DE PONTOS</strong></td><td><strong>CLASSIFICAÇÃO</strong></td></tr>
+<tr><td colspan="4">NÃO HOUVE CANDIDATOS HABILITADOS</td></tr>
+</table>

@@ -28,15 +28,24 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ESO SISTEMAS DE INFORMÁTICA LTDA - ME</p> </td> <td> <p>12.366.924/0001-95</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0082015, nome: MAXPDV, versão: 4.0.0.0, código MD-5: 1DDCDD066EB49BC6434A9FF7B9907B3F *MAXPDV</p> </td> </tr><tr><td> <p>FABIO RODRIGUES GONÇALVES ME</p> </td> <td> <p>02.118.705/0001-33</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0032015, nome: FRG PDV, versão: 15.01.01.01, código MD-5: 70D5A76574A3408D03C04AD6C02FE966 *FRGPAF.TERMINAL.UI</p> </td> </tr><tr><td> <p>VDG SISTEMAS INFORMÁTICA LTDA</p> </td> <td> <p>10.208.526/0001-15</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0052015, nome: Prosys, versão: 4.5.1.0, código MD-5: 7F0DFBB06F9743ED5EB951D7B8464487</p> <p>* PROPISTA</p> </td> </tr><tr><td> <p>INTECH SISTEMAS DE INFORMÁTICA LTDA</p> </td> <td> <p>12.892.836/0001-27</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0192015, nome: INTECH PAF-ECF, versão: 7.0.0.1, código MD-5: 8C46631F3E4C11FE892032443745D976</p> <p>* ISPAFECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ESO SISTEMAS DE INFORMÁTICA LTDA - ME | 12.366.924/0001-95 | Laudo de Análise Funcional de PAF-ECF número: POL0082015, nome: MAXPDV, versão: 4.0.0.0, código MD-5: 1DDCDD066EB49BC6434A9FF7B9907B3F \*MAXPDV |
+| FABIO RODRIGUES GONÇALVES ME | 02.118.705/0001-33 | Laudo de Análise Funcional de PAF-ECF número: POL0032015, nome: FRG PDV, versão: 15.01.01.01, código MD-5: 70D5A76574A3408D03C04AD6C02FE966 \*FRGPAF.TERMINAL.UI |
+| VDG SISTEMAS INFORMÁTICA LTDA | 10.208.526/0001-15 | Laudo de Análise Funcional de PAF-ECF número: POL0052015, nome: Prosys, versão: 4.5.1.0, código MD-5: 7F0DFBB06F9743ED5EB951D7B8464487<br>\* PROPISTA |
+| INTECH SISTEMAS DE INFORMÁTICA LTDA | 12.892.836/0001-27 | Laudo de Análise Funcional de PAF-ECF número: POL0192015, nome: INTECH PAF-ECF, versão: 7.0.0.1, código MD-5: 8C46631F3E4C11FE892032443745D976<br>\* ISPAFECF |
 
 2\. Universidade Comunitária da Região de Chapecó - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>IGEST SOFTWARE LTDA ME</p> </td> <td> <p>02.312.501/0001-39</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNO1812015, nome: Gênesis PDV, versão: 3.4, código MD-5: 8825C609A32225B5CA432318C4EC3A7D</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| IGEST SOFTWARE LTDA ME | 02.312.501/0001-39 | Laudo de Análise Funcional de PAF-ECF número: UNO1812015, nome: Gênesis PDV, versão: 3.4, código MD-5: 8825C609A32225B5CA432318C4EC3A7D |
 
 3\. Fundação Visconde de Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MMA Acessório e Serviços de Informática LTDA.</p> </td> <td> <p>00.655.339./0001-26</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0032015, nome: SIV-NG, versão: 15.01.001, código MD-5: 24c31b04f389bccf987202b6d07878e</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MMA Acessório e Serviços de Informática LTDA. | 00.655.339./0001-26 | Laudo de Análise Funcional PAF-ECF número: FVC0032015, nome: SIV-NG, versão: 15.01.001, código MD-5: 24c31b04f389bccf987202b6d07878e |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60074/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60074/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60074"
-sha256_texto: "2d0820b65e06d5a8a812d51cfa972de65c31c7fbd23e1213ae72f48f2f06f9ea"
+sha256_texto: "f73a8f13b7c9751487ed19f934a5dea0a199f7ff5a7e9e6f741feb7fb850f9de"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STM nº 4, de 8 de janeiro de 2015
@@ -29,6 +29,8 @@ DECLARA:
 
 **Art. 2º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Inscrição:</p>  		</td>  		<td>  			<p>Pessoa  			Jurídica:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.430.679/0001-14</p>  		</td>  		<td>  			<p>EDER  			RODRIGO LA ROQUE GUERRA - ME   			</p>  		</td>  	</tr>  </table>
+| Inscrição: | Pessoa Jurídica: |
+| --- | --- |
+| 18.430.679/0001-14 | EDER RODRIGO LA ROQUE GUERRA - ME |
 
 VERA MARIA BRONDANI ANTONIAZZI

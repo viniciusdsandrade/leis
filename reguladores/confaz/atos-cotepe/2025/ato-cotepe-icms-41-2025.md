@@ -27,7 +27,9 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ - Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>159</p> </td> <td> <p>BRISANET SERVICOS DE TELECOMUNICACOES S.A.</p> </td> <td> <p>04.601.397/0001-28</p> </td> <td> <p>Pereiro - CE</p> </td> <td> <p>CE e RN</p> </td> </tr></tbody></table>
+| ITEM | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 159 | BRISANET SERVICOS DE TELECOMUNICACOES S.A. | 04.601.397/0001-28 | Pereiro - CE | CE e RN |
 
 ”.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56801/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56801/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56801"
-sha256_texto: "9ab2b3970edc9b47af8847236e87621a5a808574a2e9908e5c77fa81eeefba78"
+sha256_texto: "9252b5f5529a345c30711918ae4e517a00e8cbb6d40e5ccc6283449ebef050cb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 245, de 29 de setembro de 2014
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LIDO´S  			CAR COMÉRCIO DE VEÍCULOS LTDA - ME</p>  		</td>  		<td>  			<p>00.029.274/0001-03</p>  		</td>  		<td>  			<p>19515.720620/2014-09</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| LIDO´S CAR COMÉRCIO DE VEÍCULOS LTDA - ME | 00.029.274/0001-03 | 19515.720620/2014-09 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 32, de 29 de julho de 2014, publicado no DOU nº 145, de 31 de julho de 2014, pág. 97, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

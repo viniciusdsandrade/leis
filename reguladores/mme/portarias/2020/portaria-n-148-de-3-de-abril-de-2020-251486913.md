@@ -131,4 +131,21 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Ivan Nogueira Magalhães Júnior</p></td><td><p>CPF: 277.250.128-00</p></td></tr><tr><td><p>Representante legal: Mauro Sergio Nardo</p></td><td><p>CPF: 269.915.808-99</p></td></tr><tr><td><p>Responsável técnico: Diaime de Jesus Martimiano da Silva</p></td><td><p>CPF: 191.621.718-44</p></td></tr><tr><td><p>Contador: Cícero Coelho de Luna</p></td><td><p>CPF: 278.345.608-75</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>142.205.510,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>14.400.440,00</p></td></tr><tr><td><p>Outros</p></td><td><p>725.040,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>157.330.990,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>129.051.500,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>13.068.400,00</p></td></tr><tr><td><p>Outros</p></td><td><p>725.030,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>142.844.930,00</p></td></tr><tr><td><p>Período de execução do projeto: De 31 de março de 2022 a 31 de dezembro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Ivan Nogueira Magalhães Júnior | CPF: 277.250.128-00 |
+| Representante legal: Mauro Sergio Nardo | CPF: 269.915.808-99 |
+| Responsável técnico: Diaime de Jesus Martimiano da Silva | CPF: 191.621.718-44 |
+| Contador: Cícero Coelho de Luna | CPF: 278.345.608-75 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 142.205.510,00 |
+| Serviços | 14.400.440,00 |
+| Outros | 725.040,00 |
+| Total (1) | 157.330.990,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 129.051.500,00 |
+| Serviços | 13.068.400,00 |
+| Outros | 725.030,00 |
+| Total (2) | 142.844.930,00 |
+| Período de execução do projeto: De 31 de março de 2022 a 31 de dezembro de 2024. |  |

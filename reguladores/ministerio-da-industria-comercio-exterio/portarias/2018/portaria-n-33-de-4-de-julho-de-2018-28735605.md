@@ -373,7 +373,13 @@ iv) Em relação aos fios ATY - PA 6.6 e DTY PA - 6.6, observou-se a inexistênc
 
 v) A seguir, apresenta-se a relação da origem dos fios utilizados como insumo pela ITALON:
 
-<table><tr></tr><tr><td><p>INSUMO</p></td><td><p>ORIGEM</p></td></tr><tr><td><p>HOY</p></td><td><p>Importação de Taiwan ao longo do período investigado</p></td></tr><tr><td><p>FDY - PA 6</p></td><td><p>Vietnã com casos de importação de Taiwan ao longo do período investigado</p></td></tr><tr><td><p>FDY - PA 6.6</p></td><td><p>Importado de Taiwan, China, Tailândia e Estados Unidos</p></td></tr><tr><td><p>POY - PA 6</p></td><td><p>Vietnã com casos de importação de Taiwan ao longo do período investigado</p></td></tr><tr><td><p>POY - PA 6.6</p></td><td><p>Importado de Taiwan, China, Tailândia e Estados Unidos</p></td></tr></table>
+| INSUMO | ORIGEM |
+| --- | --- |
+| HOY | Importação de Taiwan ao longo do período investigado |
+| FDY - PA 6 | Vietnã com casos de importação de Taiwan ao longo do período investigado |
+| FDY - PA 6.6 | Importado de Taiwan, China, Tailândia e Estados Unidos |
+| POY - PA 6 | Vietnã com casos de importação de Taiwan ao longo do período investigado |
+| POY - PA 6.6 | Importado de Taiwan, China, Tailândia e Estados Unidos |
 
 b) Para a análise quanto ao cumprimento do critério previsto no § 2odo art. 31 da supracitada Lei, é necessário comprovar se houve processo de transformação, caracterizado pelo fato de todos os insumos não originários estarem classificados em uma posição tarifária (primeiros quatro dígitos do SH) diferente da posição do produto. Neste caso, devem ser consideradas as explicações que seguem:
 
@@ -381,7 +387,13 @@ I) A ITALON produz, dentre os produtos investigados, os seguintes tipos de fios:
 
 II) Para a produção dos fios texturizados citados acima, é necessária a utilização de "fios básicos" como insumo. Abaixo segue a relação dos fios que são insumos necessários:
 
-<table><tr></tr><tr><td><p>FIO</p></td><td><p>INSUMO</p></td></tr><tr><td><p>Náilon ATY - PA 6</p></td><td><p>HOY ou FDY - PA 6</p></td></tr><tr><td><p>Náilon ATY - PA 6.6</p></td><td><p>HOY ou FDY - PA 6.6</p></td></tr><tr><td><p>Náilon DTY - PA 6</p></td><td><p>POY - PA 6</p></td></tr><tr><td><p>Náilon DTY - PA 6.6</p></td><td><p>POY - PA 6.6</p></td></tr><tr><td><p>Náilon ATY<em>Melange</em></p></td><td><p>HOY ou POY Preto + HOY Branco ou FDY Branco</p></td></tr></table>
+| FIO | INSUMO |
+| --- | --- |
+| Náilon ATY - PA 6 | HOY ou FDY - PA 6 |
+| Náilon ATY - PA 6.6 | HOY ou FDY - PA 6.6 |
+| Náilon DTY - PA 6 | POY - PA 6 |
+| Náilon DTY - PA 6.6 | POY - PA 6.6 |
+| Náilon ATY*Melange* | HOY ou POY Preto + HOY Branco ou FDY Branco |
 
 III) Todos os fios relacionados como insumo dos fios texturizados que a ITALON produz se classificam na mesma posição tarifária dos produtos finais, qual seja, a posição "5402 - Fios de filamentos sintéticos (exceto linhas para costurar), não acondicionados para venda a retalho".
 

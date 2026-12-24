@@ -29,4 +29,7 @@ JUSCELINO FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Classe do Canal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.022808/2023-11</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>Nossa Senhora da Glória</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.000894/2024-92</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Barreiras</p></td>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>    </tbody>   </table>
+| Processo | UF | Município | Canal Digital | Classe do Canal |
+| --- | --- | --- | --- | --- |
+| 53115.022808/2023-11 | SE | Nossa Senhora da Glória | 49 | C |
+| 53115.000894/2024-92 | BA | Barreiras | 39 | B |

@@ -93,4 +93,21 @@ W. MOREIRA FRANCO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representantes Legais, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Jeferson Degaspari.</p></td><td><p>CPF: 107.317.818-80.</p></td></tr><tr><td><p>Representante legal: Celso Cardoso de Oliveira.</p></td><td><p>CPF: 040.823.738-45.</p></td></tr><tr><td><p>Responsável técnico: Orlando Benetti Neto.</p></td><td><p>CPF: 276.674.508-46.</p></td></tr><tr><td><p>Contador: Anderson Cesar Augusto Alves.</p></td><td><p>CPF: 159.908.488-03.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>37.350.000,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>11.300.000,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>2.700.000,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>51.350.000,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>33.895.125,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>10.254.750,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>2.450.250,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>46.600.125,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de maio de 2021 a 1º de novembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representantes Legais, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Jeferson Degaspari. | CPF: 107.317.818-80. |
+| Representante legal: Celso Cardoso de Oliveira. | CPF: 040.823.738-45. |
+| Responsável técnico: Orlando Benetti Neto. | CPF: 276.674.508-46. |
+| Contador: Anderson Cesar Augusto Alves. | CPF: 159.908.488-03. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 37.350.000,00. |
+| Serviços | 11.300.000,00. |
+| Outros | 2.700.000,00. |
+| Total (1) | 51.350.000,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 33.895.125,00. |
+| Serviços | 10.254.750,00. |
+| Outros | 2.450.250,00. |
+| Total (2) | 46.600.125,00. |
+| Período de execução do projeto: De 1º de maio de 2021 a 1º de novembro de 2022. |  |

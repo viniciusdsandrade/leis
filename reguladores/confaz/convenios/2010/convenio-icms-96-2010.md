@@ -31,7 +31,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>160</p> </td> <td> <p>9021.39.30</p> </td> <td> <p>Enxerto arterial tubular inorgânico</p> </td> </tr></tbody></table>
+| 160 | 9021.39.30 | Enxerto arterial tubular inorgânico |
+| --- | --- | --- |
 
 ”.
 

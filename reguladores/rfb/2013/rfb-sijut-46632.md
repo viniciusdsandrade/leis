@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46632/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46632/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46632"
-sha256_texto: "21c6dec2e9ff69344296cc94ca8689108f281cd12f7aba1a00383a36268ac312"
+sha256_texto: "044ac348d8cb3f77677ef4a445efbdf56b4901ecfe61423acdbc25a8007fa03c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LON nº 93, de 30 de setembro de 2013
@@ -25,7 +25,10 @@ O Delegado da Receita Federal do Brasil em Londrina-PR, no uso de suas atribuiç
 
 **Art.1º.** Para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI) de que trata o artigo 1º. da Lei nº. 7.798, de 10 de julho de 1989, os produtos a seguir passam a ser classificados ou a ter sua classificação alterada nos seguintes termos:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>03.485.089/0001-11 </p>    </td>    <td>    <p>CACHAÇA TELECO TECO    (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>965 </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>   <tr>    <td>    <p>03.485.089/0001-11 </p>    </td>    <td>    <p>CARVALHO ONCINHA (AGUARDENTE    COMPOSTA -RECIPIENTE RETORNAVEL</p>    </td>    <td>    <p>965 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.485.089/0001-11 | CACHAÇA TELECO TECO (RECIPIENTE NAO-RETORNAVEL) | 965 | 2208.40.00 | J |
+| 03.485.089/0001-11 | CARVALHO ONCINHA (AGUARDENTE COMPOSTA -RECIPIENTE RETORNAVEL | 965 | 2208.90.00 | J |
 
 **Parágrafo único.** A presente classificação não convalida a Classificação Fiscal informada pelo contribuinte, tampouco produz os efeitos de Solução de Consulta sobre Classificação de Mercadorias.
 

@@ -31,4 +31,15 @@ SIMONE TEBET
 
 Limites para empenho de despesas com diária, passagens e outros gastos correlacionados
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Valor Total (R$ 1.00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete da Ministra</p></td>      <td rowspan="1" colspan="1"><p>885.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria-Executiva</p></td>      <td rowspan="1" colspan="1"><p>400.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Articulação Institucional</p></td>      <td rowspan="1" colspan="1"><p>380.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Planejamento</p></td>      <td rowspan="1" colspan="1"><p>280.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Orçamento Federal</p></td>      <td rowspan="1" colspan="1"><p>205.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Assuntos Internacionais e Desenvolvimento</p></td>      <td rowspan="1" colspan="1"><p>800.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Monitoramento e Avaliação de Políticas Públicas e Assuntos Econômicos</p></td>      <td rowspan="1" colspan="1"><p>55.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto de Pesquisa Econômica Aplicada - IPEA</p></td>      <td rowspan="1" colspan="1"><p>1.650.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Instituto Brasileiro de Geografia e Estatística - IBGE</p></td>      <td rowspan="1" colspan="1"><p>21.930.785</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>26.585.785</p></td>     </tr>    </tbody>   </table>
+| Unidade | Valor Total (R$ 1.00) |
+| --- | --- |
+| Gabinete da Ministra | 885.000 |
+| Secretaria-Executiva | 400.000 |
+| Secretaria de Articulação Institucional | 380.000 |
+| Secretaria Nacional de Planejamento | 280.000 |
+| Secretaria de Orçamento Federal | 205.000 |
+| Secretaria de Assuntos Internacionais e Desenvolvimento | 800.000 |
+| Secretaria de Monitoramento e Avaliação de Políticas Públicas e Assuntos Econômicos | 55.000 |
+| Instituto de Pesquisa Econômica Aplicada - IPEA | 1.650.000 |
+| Fundação Instituto Brasileiro de Geografia e Estatística - IBGE | 21.930.785 |
+| TOTAL | 26.585.785 |

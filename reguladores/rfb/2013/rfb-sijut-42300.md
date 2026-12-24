@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42300/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42300/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42300"
-sha256_texto: "8c0412bc6e5801413a0a06379bb55a37334ba06aa261a8ac6d0549d4809da85a"
+sha256_texto: "26e99016c20abb676e7c68e900e4bee9e427ffb8fa9b3a2d2dc19302855189ac"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 12, de 23 de maio de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das 
 
 **Art. 1º** Declarar NULO o CPF abaixo relacionado por ter sido constatada fraude na inscrição:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROC. ADMINISTRATIVO    </p>    </td>   </tr>   <tr>    <td>    <p>030.910.051-86    </p>    </td>    <td>    <p>JOANA    CANTOS TORRES </p>    </td>    <td>    <p>13161.7201732012-99    </p>    </td>   </tr>  </table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 030.910.051-86 | JOANA CANTOS TORRES | 13161.7201732012-99 |
 
 ELVIS CAIÇARA DA SILVA
 

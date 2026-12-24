@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60582/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60582/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60582"
-sha256_texto: "8beae9b29f2359d6ae3c231750027ce2865e2f12dc7a8bc8219c5abe11e60acf"
+sha256_texto: "88718d3f4a78d20334349578ad32723b574124a05356706c3aaa27fe3e77e45e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 11, de 28 de janeiro de 2015
@@ -27,7 +27,13 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das atribuições
 
 **Art. 2º** Vincular a concessão ao projeto descrito abaixo:
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>Projeto</p>  			</td>  			<td>  				<p>EOL  				Acácia</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Pessoa  				Jurídica Titular</p>  			</td>  			<td>  				<p>Centrais  				Eólicas Acácia S.A.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				nº</p>  			</td>  			<td>  				<p>18.919.425/0001-64</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nº  				da Portaria de aprovação</p>  			</td>  			<td>  				<p>MME  				nº 236, de 1º de setembro de 2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Setor  				de infraestrutura favorecido</p>  			</td>  			<td>  				<p>Energia  				elétrica</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Prazo  				estimado para execução da obra</p>  			</td>  			<td>  				<p>De  				01/08/2014 a 01/08/2015</p>  			</td>  		</tr>  	</table>
+| Projeto | EOL Acácia |
+| --- | --- |
+| Pessoa Jurídica Titular | Centrais Eólicas Acácia S.A. |
+| CNPJ nº | 18.919.425/0001-64 |
+| Nº da Portaria de aprovação | MME nº 236, de 1º de setembro de 2014 |
+| Setor de infraestrutura favorecido | Energia elétrica |
+| Prazo estimado para execução da obra | De 01/08/2014 a 01/08/2015 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

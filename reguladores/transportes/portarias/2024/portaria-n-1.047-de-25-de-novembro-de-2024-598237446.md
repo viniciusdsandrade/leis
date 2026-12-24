@@ -35,7 +35,9 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação:RIO GRANDE DO NORTE</p><p>Processo nº 50000.033572/2023-48</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação:RIO GRANDE DO NORTE
+
+Processo nº 50000.033572/2023-48
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
@@ -43,8 +45,26 @@ Relação de Empreendimentos
 
 Programa de Conservação e Melhoramento da Malha Rodoviária Básica
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empren.</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Adequação da RN 086, localizado no trecho: Parelhas - Equador - Divisa RN / PB</p></td>      <td rowspan="1" colspan="1"><p>1.984.075,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Adequação da RN 288, localizado no trecho: Entrada BR 427 - Jardim de Piranhas - Divisa RN / PB</p></td>      <td rowspan="1" colspan="1"><p>2.395.188,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Adequação da RN 288, localizado no trecho: Caicó - São José do Seridó - Cruzeta - Acari</p></td>      <td rowspan="1" colspan="1"><p>1.276.179,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Adequação da RN 003, localizado no trecho: Entrada BR 101 (Goianinha) - Tibau do Sul</p></td>      <td rowspan="1" colspan="1"><p>8.550.725,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Adequação da RN 093, localizado no trecho: Entrada RN 003 - Passa e Fica / Divisa RN / PB</p></td>      <td rowspan="1" colspan="1"><p>2.124.644,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Adequação da RN 023, localizado no trecho: Entrada BR 226 (Santa Cruz) - Cel. Ezequiel - Jaçanã - Divisa RN / PB</p></td>      <td rowspan="1" colspan="1"><p>1.756.916,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Adequação da RN 092, localizado no trecho: Entrada BR 226 - Japi</p></td>      <td rowspan="1" colspan="1"><p>1.966.209,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Adequação da RN 063, localizado no trecho: Nísia Floresta - Tabatinga</p></td>      <td rowspan="1" colspan="1"><p>938.291,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>20.992.232,06</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Empren.</td><td>Trecho</td><td>Valor (R$)</td></tr>
+<tr><td>1</td><td>Adequação da RN 086, localizado no trecho: Parelhas - Equador - Divisa RN / PB</td><td>1.984.075,49</td></tr>
+<tr><td>2</td><td>Adequação da RN 288, localizado no trecho: Entrada BR 427 - Jardim de Piranhas - Divisa RN / PB</td><td>2.395.188,93</td></tr>
+<tr><td>3</td><td>Adequação da RN 288, localizado no trecho: Caicó - São José do Seridó - Cruzeta - Acari</td><td>1.276.179,50</td></tr>
+<tr><td>4</td><td>Adequação da RN 003, localizado no trecho: Entrada BR 101 (Goianinha) - Tibau do Sul</td><td>8.550.725,41</td></tr>
+<tr><td>5</td><td>Adequação da RN 093, localizado no trecho: Entrada RN 003 - Passa e Fica / Divisa RN / PB</td><td>2.124.644,08</td></tr>
+<tr><td>6</td><td>Adequação da RN 023, localizado no trecho: Entrada BR 226 (Santa Cruz) - Cel. Ezequiel - Jaçanã - Divisa RN / PB</td><td>1.756.916,99</td></tr>
+<tr><td>7</td><td>Adequação da RN 092, localizado no trecho: Entrada BR 226 - Japi</td><td>1.966.209,83</td></tr>
+<tr><td>8</td><td>Adequação da RN 063, localizado no trecho: Nísia Floresta - Tabatinga</td><td>938.291,83</td></tr>
+<tr><td colspan="2">Total do Programa</td><td>20.992.232,06</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conservação e Melhoramento da Malha Rodoviária Básica - Extensão 234,70 km</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>20.992.232,06</p></td>      <td rowspan="1" colspan="1"><p>20.992.232,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total da Unidade da Federação</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>20.992.232,06</p></td>      <td rowspan="1" colspan="1"><p>20.992.232,06</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Discriminação</td><td colspan="4">Trimestre</td><td>Total (R$)</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Conservação e Melhoramento da Malha Rodoviária Básica - Extensão 234,70 km</td><td>0,00</td><td>0,00</td><td>0,00</td><td>20.992.232,06</td><td>20.992.232,06</td></tr>
+<tr><td>Total da Unidade da Federação</td><td>0,00</td><td>0,00</td><td>0,00</td><td>20.992.232,06</td><td>20.992.232,06</td></tr>
+</table>

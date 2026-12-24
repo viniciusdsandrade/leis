@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65583/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65583/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65583"
-sha256_texto: "70697bc3b2a838534c6e5d9e3090ee21a84af93eddebab7a8818159e1c661185"
+sha256_texto: "8e69705a2a26d2bd8b6e75fa38bc064109aa9425e1c08ef89b2c50440fcac574"
 baixado_em: "2026-10-20"
 ---
 # Portaria IRF/COR nº 71, de 25 de junho de 2015
@@ -37,40 +37,170 @@ HAROLDO DE SOUZA IDEHARA
 
 Listas de candidatos habilitados DENTRO das vagas oferecidas
 
-<table>  	<col>  	<col>  	<tr>  		<td colspan="2">  			<p>Área  			de Especialização: 1.1 – Minas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Class.</p>  		</td>  		<td>  			<p>Candidato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>JOSE  			MOUTINHO MOREIRA DA SILVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2</p>  		</td>  		<td>  			<p>HELIO  			DE SA LEAL</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="2">Área de Especialização: 1.1 – Minas</td></tr>
+<tr><td>Class.</td><td>Candidato</td></tr>
+<tr><td>1</td><td>JOSE MOUTINHO MOREIRA DA SILVA</td></tr>
+<tr><td>2</td><td>HELIO DE SA LEAL</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<tr>  		<td colspan="2">  			<p>Área  			de Especialização: 1.2 – Mecânica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Class.</p>  		</td>  		<td>  			<p>Candidato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>JOSE  			EDUARDO NETO SANTIAGO MONACO</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="2">Área de Especialização: 1.2 – Mecânica</td></tr>
+<tr><td>Class.</td><td>Candidato</td></tr>
+<tr><td>1</td><td>JOSE EDUARDO NETO SANTIAGO MONACO</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<tr>  		<td colspan="2">  			<p>Área  			de Especialização: 1.3 – Eletrônica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Class.</p>  		</td>  		<td>  			<p>Candidato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>ANTONIO  			CARLOS RAMIRES DOS SANTOS</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="2">Área de Especialização: 1.3 – Eletrônica</td></tr>
+<tr><td>Class.</td><td>Candidato</td></tr>
+<tr><td>1</td><td>ANTONIO CARLOS RAMIRES DOS SANTOS</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<tr>  		<td colspan="2">  			<p>Área  			de Especialização: 1.5 – Agronomia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Class.</p>  		</td>  		<td>  			<p>Candidato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>VANIA  			DE OLIVEIRA SABATEL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2</p>  		</td>  		<td>  			<p>PAULO  			CESAR CESTARI JUNIOR</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="2">Área de Especialização: 1.5 – Agronomia</td></tr>
+<tr><td>Class.</td><td>Candidato</td></tr>
+<tr><td>1</td><td>VANIA DE OLIVEIRA SABATEL</td></tr>
+<tr><td>2</td><td>PAULO CESAR CESTARI JUNIOR</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<tr>  		<td colspan="2">  			<p>Área  			de Especialização: 1.6 – Engenheiros de  			diversas áreas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Class.</p>  		</td>  		<td>  			<p>Candidato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>JOSE  			EDUARDO CARDOSO LOPES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2</p>  		</td>  		<td>  			<p>RENATO  			EBOLI GONÇALVES FERREIRA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3</p>  		</td>  		<td>  			<p>NEY  			PINTO VIANNA FILHO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4</p>  		</td>  		<td>  			<p>GERSON  			DA COSTA MELO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5</p>  		</td>  		<td>  			<p>FELISBERTO  			GERALDO SANTIAGO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6</p>  		</td>  		<td>  			<p>JOELSON  			PEREIRA DIB</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7</p>  		</td>  		<td>  			<p>WILSON  			RODRIGUES DOS SANTOS</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="2">Área de Especialização: 1.6 – Engenheiros de diversas áreas</td></tr>
+<tr><td>Class.</td><td>Candidato</td></tr>
+<tr><td>1</td><td>JOSE EDUARDO CARDOSO LOPES</td></tr>
+<tr><td>2</td><td>RENATO EBOLI GONÇALVES FERREIRA</td></tr>
+<tr><td>3</td><td>NEY PINTO VIANNA FILHO</td></tr>
+<tr><td>4</td><td>GERSON DA COSTA MELO</td></tr>
+<tr><td>5</td><td>FELISBERTO GERALDO SANTIAGO</td></tr>
+<tr><td>6</td><td>JOELSON PEREIRA DIB</td></tr>
+<tr><td>7</td><td>WILSON RODRIGUES DOS SANTOS</td></tr>
+</table>
 
 ## ANEXO II
 
 Listas de candidatos habilitados FORA das vagas oferecidas
 
-<table>  	<col>  	<tr>  		<td>  			<p>Área  			de Especialização: 1.1 – Minas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FELISBERTO  			GERALDO SANTIAGO</p>  		</td>  	</tr>  </table>
+Área de Especialização: 1.1 – Minas
 
-<table>  	<col>  	<tr>  		<td>  			<p>Área  			de Especialização: 1.5 – Agronomia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUCIO  			GABRIEL NASCIMENTO E SA</p>  		</td>  	</tr>  </table>
+Candidato
 
-<table>  	<col>  	<tr>  		<td>  			<p>Área  			de Especialização: 1.6 – Engenheiros de  			diversas áreas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EMILIO  			VELASQUEZ NETO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FERNANDA  			LISBOA RAMOS COSTA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FLAVIA  			DE ARRUDA FERREIRA MAZZI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALVARO  			RODRIGUES DE JESUS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ISABELLA  			GRUBERT CHAVES ROJAS</p>  		</td>  	</tr>  </table>
+FELISBERTO GERALDO SANTIAGO
+
+Área de Especialização: 1.5 – Agronomia
+
+Candidato
+
+LUCIO GABRIEL NASCIMENTO E SA
+
+Área de Especialização: 1.6 – Engenheiros de diversas áreas
+
+Candidato
+
+EMILIO VELASQUEZ NETO
+
+FERNANDA LISBOA RAMOS COSTA
+
+FLAVIA DE ARRUDA FERREIRA MAZZI
+
+ALVARO RODRIGUES DE JESUS
+
+ISABELLA GRUBERT CHAVES ROJAS
 
 ## ANEXO III
 
 Listas de candidatos NÃO habilitados
 
-<table>  	<col>  	<tr>  		<td>  			<p>Área  			de Especialização: 1.1 – Minas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADRIANO  			GOMES MACEDO</p>  		</td>  	</tr>  </table>
+Área de Especialização: 1.1 – Minas
 
-<table>  	<col>  	<tr>  		<td>  			<p>Área  			de Especialização: 1.2 – Mecânica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANDRE  			GONCALVES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DIEGO  			FERRA URQUIDI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FABIO  			CAMPOS FATALLA</p>  		</td>  	</tr>  </table>
+Candidato
 
-<table>  	<col>  	<tr>  		<td>  			<p>Área  			de Especialização: 1.3 – Eletrônica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANACLETO  			PEREIRA BUENO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUIS  			ANDRE COUTO DE BARROS FILHO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NIDAL  			MOHAMAD SAID OMAR</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TACIANE  			ESCOBAR PEREIRA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TATIANE  			DE OLIVEIRA CARVALHO</p>  		</td>  	</tr>  </table>
+ADRIANO GOMES MACEDO
 
-<table>  	<col>  	<tr>  		<td>  			<p>Área  			de Especialização: 1.4 – Química</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUIZ  			AURELIO ALONSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PAMELLA  			GLAJCHMAN</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TANIA  			VANESSA SLUGOVIESKI</p>  		</td>  	</tr>  </table>
+Área de Especialização: 1.2 – Mecânica
 
-<table>  	<col>  	<tr>  		<td>  			<p>Área  			de Especialização: 1.5 – Agronomia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALEXANDRE  			DIVINO AGUILERA DE PAULA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RITA  			HELENA DE OLIVEIRA LOPES</p>  		</td>  	</tr>  </table>
+Candidato
 
-<table>  	<col>  	<tr>  		<td>  			<p>Área  			de Especialização: 1.6 – Engenheiros de  			diversas áreas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Candidato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANA  			CARLA RIBEIRO DE SOUZA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANACLETO  			PEREIRA BUENO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANTONIO  			HONORIO DE LIMA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BENEDITO  			DA COSTA ALVES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CAROLINA  			MENDONCA FERREIRA LACERDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLOS  			ALBERTO MONACO NETO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CRISTINA  			PEREIRA ALCHIMOWICH ANTON</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DANIEL  			BERNARDINO DIAS DA COSTA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDMILSON  			DOS SANTOS SILVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EVENY  			DA CRUZ ACACIO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FELIPE  			MAGNO DA COSTA DE SOUZA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GRACIELA  			NOEMI CARDOZO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JEFFERSON  			BUENO PINTO JUNIOR</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PAULO  			HENRIQUE CEBALHO SOBRINHO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PAULO  			ROBERTO BARROS DA COSTA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PAULO  			ROBERTO QUINTAS CARNEIRO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RODRIGO  			GOUVEIA IBANEZ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SERGIO  			EDUARDO MARISCO DUARTE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SIDNEY  			SANTOS PEREIRA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THIAGO  			NASCIMENTO DE MORAES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WILLIAN  			BITENCOURT OKUMOTO</p>  		</td>  	</tr>  </table>
+ANDRE GONCALVES
+
+DIEGO FERRA URQUIDI
+
+FABIO CAMPOS FATALLA
+
+Área de Especialização: 1.3 – Eletrônica
+
+Candidato
+
+ANACLETO PEREIRA BUENO
+
+LUIS ANDRE COUTO DE BARROS FILHO
+
+NIDAL MOHAMAD SAID OMAR
+
+TACIANE ESCOBAR PEREIRA
+
+TATIANE DE OLIVEIRA CARVALHO
+
+Área de Especialização: 1.4 – Química
+
+Candidato
+
+LUIZ AURELIO ALONSO
+
+PAMELLA GLAJCHMAN
+
+TANIA VANESSA SLUGOVIESKI
+
+Área de Especialização: 1.5 – Agronomia
+
+Candidato
+
+ALEXANDRE DIVINO AGUILERA DE PAULA
+
+RITA HELENA DE OLIVEIRA LOPES
+
+Área de Especialização: 1.6 – Engenheiros de diversas áreas
+
+Candidato
+
+ANA CARLA RIBEIRO DE SOUZA
+
+ANACLETO PEREIRA BUENO
+
+ANTONIO HONORIO DE LIMA
+
+BENEDITO DA COSTA ALVES
+
+CAROLINA MENDONCA FERREIRA LACERDA
+
+CARLOS ALBERTO MONACO NETO
+
+CRISTINA PEREIRA ALCHIMOWICH ANTON
+
+DANIEL BERNARDINO DIAS DA COSTA
+
+EDMILSON DOS SANTOS SILVA
+
+EVENY DA CRUZ ACACIO
+
+FELIPE MAGNO DA COSTA DE SOUZA
+
+GRACIELA NOEMI CARDOZO
+
+JEFFERSON BUENO PINTO JUNIOR
+
+PAULO HENRIQUE CEBALHO SOBRINHO
+
+PAULO ROBERTO BARROS DA COSTA
+
+PAULO ROBERTO QUINTAS CARNEIRO
+
+RODRIGO GOUVEIA IBANEZ
+
+SERGIO EDUARDO MARISCO DUARTE
+
+SIDNEY SANTOS PEREIRA
+
+THIAGO NASCIMENTO DE MORAES
+
+WILLIAN BITENCOURT OKUMOTO
 
 Nota Normas: Este ato foi originalmente publicado sem a ementa.

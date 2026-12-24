@@ -785,9 +785,37 @@ PARA FINS DE UTILIZAÇÃO DO CRÉDITO EM PRECATÓRIO (CVLD)
 
 CERTIFICO o Valor Líquido Disponível para fins de Utilização do Crédito em Precatório (CVLD), na forma prevista nos termos do § 11 do art. 100 da Constituição Federal e art. 46-A da Resolução CNJ n. 303, de 18 de dezembro de 2019, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS DO PRECATÓRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Credor Principal</p></td>      <td rowspan="1" colspan="1"><p>CPF/CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Honorário contratual, se houver:</p></td>      <td rowspan="1" colspan="1"><p>CPF/CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cessionário, se houver:</p></td>      <td rowspan="1" colspan="1"><p>CPF/CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Nominal do Precatório: R$</p></td>      <td rowspan="1" colspan="1"><p>Data-Base Valor Nominal:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo de Origem:</p></td>      <td rowspan="1" colspan="1"><p>Processo de Execução:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número da requisição:</p></td>      <td rowspan="1" colspan="1"><p>Juízo/Vara:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DADOS DO PRECATÓRIO</td></tr>
+<tr><td>Credor Principal</td><td>CPF/CNPJ:</td></tr>
+<tr><td>Honorário contratual, se houver:</td><td>CPF/CNPJ:</td></tr>
+<tr><td>Cessionário, se houver:</td><td>CPF/CNPJ:</td></tr>
+<tr><td>Valor Nominal do Precatório: R$</td><td>Data-Base Valor Nominal:</td></tr>
+<tr><td>Processo de Origem:</td><td>Processo de Execução:</td></tr>
+<tr><td>Número da requisição:</td><td>Juízo/Vara:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CÁLCULO DO VALOR LÍQUIDO DISPONÍVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Credor Solicitante da CVLD (NOME/CPF/CNPJ):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DO VALOR ATUALIZADO</p></td>      <td rowspan="1" colspan="1"><p>MM/AAAA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR ATUALIZADO</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Honorários contratuais, se houver</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cessão de crédito, se houver</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Penhora/Arresto, se houver</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Provisão de IR:</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) 3% a titulo de antecipação (art. 27 da Lei 10.833/2003)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Tributação exclusiva pela regra do RRA (artigo 12-A da Lei 7.713/88 e IN RFB 1.500/2014)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor de FGTS, se houver</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PSS, se houver</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros impostos/tributos, se houver</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parcela paga</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Crédito utilizado</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras deduções (identificar)</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR LIQUIDO DISPONÍVEL</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CÁLCULO DO VALOR LÍQUIDO DISPONÍVEL</td></tr>
+<tr><td colspan="2">Credor Solicitante da CVLD (NOME/CPF/CNPJ):</td></tr>
+<tr><td>DATA DO VALOR ATUALIZADO</td><td>MM/AAAA</td></tr>
+<tr><td>VALOR ATUALIZADO</td><td>R$</td></tr>
+<tr><td>Honorários contratuais, se houver</td><td>R$</td></tr>
+<tr><td>Cessão de crédito, se houver</td><td>R$</td></tr>
+<tr><td>Penhora/Arresto, se houver</td><td>R$</td></tr>
+<tr><td>Provisão de IR:</td><td>R$</td></tr>
+<tr><td>( ) 3% a titulo de antecipação (art. 27 da Lei 10.833/2003)</td><td></td></tr>
+<tr><td>( ) Tributação exclusiva pela regra do RRA (artigo 12-A da Lei 7.713/88 e IN RFB 1.500/2014)</td><td></td></tr>
+<tr><td>Valor de FGTS, se houver</td><td>R$</td></tr>
+<tr><td>PSS, se houver</td><td>R$</td></tr>
+<tr><td>Outros impostos/tributos, se houver</td><td>R$</td></tr>
+<tr><td>Parcela paga</td><td>R$</td></tr>
+<tr><td>Crédito utilizado</td><td>R$</td></tr>
+<tr><td>Outras deduções (identificar)</td><td>R$</td></tr>
+<tr><td>VALOR LIQUIDO DISPONÍVEL</td><td>R$</td></tr>
+</table>
 
 CERTIFICO que o Valor Líquido Disponível para fins de Utilização do Crédito em Precatório perfaz, até (data por extenso), o montante de R$ NNN.NNN.NNN,NN (valor por extenso).
 

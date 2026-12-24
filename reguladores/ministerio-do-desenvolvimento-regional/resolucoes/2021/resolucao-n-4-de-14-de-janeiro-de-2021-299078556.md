@@ -33,7 +33,13 @@ Considerando, ainda, os fatos e fundamentos constantes do Processo nº CUP: 5900
 
 **Art. 1º** - Homologar o resultado do desempenho institucional relativo ao exercício de 2020, detalhado nas metas intermediárias, constantes no Anexo I (SEI 0313600), para fins de pagamento da parcela institucional da Gratificação de Desempenho do Plano Geral de Cargos do Poder Executivo-GDPGPE e Gratificação de Desempenho de Atividades de Cargos Específicos-GDACE, devida aos servidores ocupantes de cargo efetivo que se encontrem nas situações descritas no iniciso I do artigo 1° do Decreto n° 7.133/2010, conforme abaixo: .
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>META GLOBAL</p></td>      <td rowspan="1" colspan="1"><p>PESO DA META GLOBAL</p></td>      <td rowspan="1" colspan="1"><p>ÍNDICE DE DESEMPENHO DA META GLOBAL*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desenvolver ações que elevem os resultados institucionais da Sudam para a sociedade</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>0,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aprimorar os processos internos</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>0,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ampliar o aprendizado e crescimento do capital humano</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modernizar a infraestrutura física e tecnológica</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>0,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>0,80</p></td>     </tr>    </tbody>   </table>
+| META GLOBAL | PESO DA META GLOBAL | ÍNDICE DE DESEMPENHO DA META GLOBAL\* |
+| --- | --- | --- |
+| Desenvolver ações que elevem os resultados institucionais da Sudam para a sociedade | 60 | 0,54 |
+| Aprimorar os processos internos | 20 | 0,17 |
+| Ampliar o aprendizado e crescimento do capital humano | 10 | 0,00 |
+| Modernizar a infraestrutura física e tecnológica | 10 | 0,10 |
+| TOTAL | 100 | 0,80 |
 
 \*Valores arredondados em planilha eletrônica para duas casas decimais.
 

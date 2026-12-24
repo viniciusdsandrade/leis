@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55582/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55582/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55582"
-sha256_texto: "fb3ecb992a792ae2d5cc17434a5523645f4985139023fdf3903f6a8005026d10"
+sha256_texto: "bc3f8d7db27ab150719899e9681dbf71d55002cb41f5d88365b25b96ff675833"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 145, de 26 de agosto de 2014
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso 
 
 **Art. 1º** - Considerando que a pessoa jurídica abaixo identificada não comprovou a origem, a disponibilidade e a efetiva transferência de recursos empregados em operações de comércio exterior, nos termos do artigo 37, inciso III da IN RFB nº 1.470/2014, DECLARA INAPTA a sua inscrição no Cadastro Nacional de Pessoa Jurídica do Ministério da Fazenda – CNPJ/MF, não produzindo efeitos tributários em favor de terceiros interessados os documentos por ela emitidos a partir de 17/03/2010.
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			PREMIUM FOODS COMÉRCIO E DISTRIBUIÇÃO DE  			ALIMENTOS LTDA.   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			09.021.246/0001-14   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PROCESSO:  			11762.720038/2014-19   			</p>  		</td>  	</tr>  </table>
+EMPRESA: PREMIUM FOODS COMÉRCIO E DISTRIBUIÇÃO DE ALIMENTOS LTDA.
+
+CNPJ: 09.021.246/0001-14
+
+PROCESSO: 11762.720038/2014-19
 
 **Art. 2º** - Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

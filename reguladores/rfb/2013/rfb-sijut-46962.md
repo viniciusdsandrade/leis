@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46962/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46962/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46962"
-sha256_texto: "8c49f0f0ebe8c86667be9d2e541e19a725b03eecb36cec48c0226ed688aaa5d9"
+sha256_texto: "160a8a1f2274b7391dfa688a16ad10c5433a9490410ee0012bbc547e3e4a3ead"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 269, de 11 de outubro de 2013
@@ -25,7 +25,19 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 **Art. 1°** - Coabilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações posteriores. nos exatos termos da Portaria nº 379, de 28 de junho de 2011, do Ministério de Minas e Energia , publicada no D.O.U de 29 de junho de 2011.
 
-<table>   <tr>    <td>    <p>EMPRESA: GEO ENERGIA    SOLUÇÕES DE SISTEMAS DE ENERGIA LTDA, empresa participante do CONSORCIO ABB    LTDA/GEOENERGY (CNPJ 17.797.100/0001-93). </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ: 09.014.782/0001-92 </p>    </td>   </tr>   <tr>    <td>    <p>CEI: 70.010.30854/70 </p>    </td>   </tr>   <tr>    <td>    <p>PRAZO ESTIMADO PARA EXECUÇÃO    DA OBRA: 12 meses a partir da data da assinatura do contrato com a empresa    Centrais Elétricas do Norte do Brasil S/A- ELETRONORTE, em 01 de novembro de    2012. </p>    </td>   </tr>   <tr>    <td>    <p>NOME DO PROJETO: projetos de reforços e melhorais em instalações de    transmissão de energia elétrica conforme descrito na Portaria do Ministério    de Minas e Energia nº 379, de 28 de junho de 2011, de titularidade da empresa    Centrais Elétricas do Norte do Brasil S/A -ELETRONORTE, CNPJ    00.357.038/0001-16, habilitada ao REIDI pelo Ato Declaratório Executivo da    Delegacia da Receita Federal do Brasil em Brasília - DF, nº67, de 24 de    outubro de 2011, publicado no DOU de 27 de outubro de 2011. </p>    </td>   </tr>   <tr>    <td>    <p>ATO AUTORIZATIVO: Resolução    Autorizativa ANEELL nº 2.911, de 24 de maio de 2011. </p>    </td>   </tr>   <tr>    <td>    <p>SETOR DE INFRAESTRUTURA:    Reforço e Melhorias em Instalações de Transmissão de Energia Eletrica </p>    </td>   </tr>  </table>
+EMPRESA: GEO ENERGIA SOLUÇÕES DE SISTEMAS DE ENERGIA LTDA, empresa participante do CONSORCIO ABB LTDA/GEOENERGY (CNPJ 17.797.100/0001-93).
+
+CNPJ: 09.014.782/0001-92
+
+CEI: 70.010.30854/70
+
+PRAZO ESTIMADO PARA EXECUÇÃO DA OBRA: 12 meses a partir da data da assinatura do contrato com a empresa Centrais Elétricas do Norte do Brasil S/A- ELETRONORTE, em 01 de novembro de 2012.
+
+NOME DO PROJETO: projetos de reforços e melhorais em instalações de transmissão de energia elétrica conforme descrito na Portaria do Ministério de Minas e Energia nº 379, de 28 de junho de 2011, de titularidade da empresa Centrais Elétricas do Norte do Brasil S/A -ELETRONORTE, CNPJ 00.357.038/0001-16, habilitada ao REIDI pelo Ato Declaratório Executivo da Delegacia da Receita Federal do Brasil em Brasília - DF, nº67, de 24 de outubro de 2011, publicado no DOU de 27 de outubro de 2011.
+
+ATO AUTORIZATIVO: Resolução Autorizativa ANEELL nº 2.911, de 24 de maio de 2011.
+
+SETOR DE INFRAESTRUTURA: Reforço e Melhorias em Instalações de Transmissão de Energia Eletrica
 
 **Art. 2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

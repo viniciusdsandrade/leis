@@ -27,4 +27,30 @@ Art. 2oEsta Portaria entra em vigor na data de sua publicação.
 
 GEORGE SOARES
 
-<table><tr><td><p>ÓRGÃO: 36000 - Ministério da Saúde</p></td></tr><tr><td><p>UNIDADE: 36901 - Fundo Nacional de Saúde</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2015</p></td><td><p>Fortalecimento do Sistema Único de Saúde (SUS)</p></td><td><p>392.776.595</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>10 302</p></td><td><p>2015 8585</p></td><td><p>Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>392.776.595</p></td></tr><tr><td><p>10 302</p></td><td><p>2015 8585 0001</p></td><td><p>Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>392.776.595</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>41</p></td><td><p>6</p></td><td><p>142</p></td><td><p>392.776.595</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>392.776.595</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>392.776.595</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 36000 - Ministério da Saúde</p></td></tr><tr><td><p>UNIDADE: 36901 - Fundo Nacional de Saúde</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2015</p></td><td><p>Fortalecimento do Sistema Único de Saúde (SUS)</p></td><td><p>392.776.595</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>10 302</p></td><td><p>2015 8585</p></td><td><p>Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>392.776.595</p></td></tr><tr><td><p>10 302</p></td><td><p>2015 8585 0001</p></td><td><p>Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>392.776.595</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>41</p></td><td><p>0</p></td><td><p>142</p></td><td><p>392.776.595</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>392.776.595</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>392.776.595</p></td></tr></table>
+| ÓRGÃO: 36000 - Ministério da Saúde |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 36901 - Fundo Nacional de Saúde |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2015 | Fortalecimento do Sistema Único de Saúde (SUS) | 392.776.595 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 10 302 | 2015 8585 | Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade |  |  |  |  |  |  | 392.776.595 |
+| 10 302 | 2015 8585 0001 | Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade - Nacional |  |  |  |  |  |  | 392.776.595 |
+|  |  |  | S | 3 | 1 | 41 | 6 | 142 | 392.776.595 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 392.776.595 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 392.776.595 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 36000 - Ministério da Saúde |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 36901 - Fundo Nacional de Saúde |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2015 | Fortalecimento do Sistema Único de Saúde (SUS) | 392.776.595 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 10 302 | 2015 8585 | Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade |  |  |  |  |  |  | 392.776.595 |
+| 10 302 | 2015 8585 0001 | Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade - Nacional |  |  |  |  |  |  | 392.776.595 |
+|  |  |  | S | 3 | 1 | 41 | 0 | 142 | 392.776.595 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 392.776.595 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 392.776.595 |  |  |  |  |  |  |  |  |

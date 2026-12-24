@@ -23,7 +23,51 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, sumariamente, a Situação de Emergência em municípios do Estado de Minas Gerais/MG, conforme quadro abaixo, em decorrência de Tempestade Local/Convectiva - Chuvas Intensas, COBRADE - 1.3.2.1.4, Decreto Estadual nº 767, de 06 de dezembro de 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO<strong>S</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Açucena</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Almenara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>Arapuá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>Bandeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>Barbacena</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>Bom Jesus do Galho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>Campestre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>Capelinha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>Carlos Chagas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Cataguases</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Coimbra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Córrego Novo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Divisópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Dom Joaquim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Felisburgo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Ferros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Frei Gaspar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Galiléia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Jacinto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>João Monlevade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Jordânia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Juramento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Ladainha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Luisburgo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>Munhoz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>Muzambinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>Naque</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>Ouro Verde de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>Paraopeba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>Pavão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>Peçanha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>Pescador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>Piranguinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>Rio do Prado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>Rio Piracicaba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>Salinas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>Santo Antônio do Jacinto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>São Domingos do Prata</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>São Francisco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>Teófilo Otoni</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>Timóteo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>Ubaporanga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>Urucuia</p></td>     </tr>    </tbody>   </table>
+| Nº | MUNICÍPIO**S** |
+| --- | --- |
+| 01 | Açucena |
+| 02 | Almenara |
+| 03 | Arapuá |
+| 04 | Bandeira |
+| 05 | Barbacena |
+| 06 | Bom Jesus do Galho |
+| 07 | Campestre |
+| 08 | Capelinha |
+| 09 | Carlos Chagas |
+| 10 | Cataguases |
+| 11 | Coimbra |
+| 12 | Córrego Novo |
+| 13 | Divisópolis |
+| 14 | Dom Joaquim |
+| 15 | Felisburgo |
+| 16 | Ferros |
+| 17 | Frei Gaspar |
+| 18 | Galiléia |
+| 19 | Jacinto |
+| 20 | João Monlevade |
+| 21 | Jordânia |
+| 22 | Juramento |
+| 23 | Ladainha |
+| 24 | Luisburgo |
+| 25 | Munhoz |
+| 26 | Muzambinho |
+| 27 | Naque |
+| 28 | Ouro Verde de Minas |
+| 29 | Paraopeba |
+| 30 | Pavão |
+| 31 | Peçanha |
+| 32 | Pescador |
+| 33 | Piranguinho |
+| 34 | Rio do Prado |
+| 35 | Rio Piracicaba |
+| 36 | Salinas |
+| 37 | Santo Antônio do Jacinto |
+| 38 | São Domingos do Prata |
+| 39 | São Francisco |
+| 40 | Teófilo Otoni |
+| 41 | Timóteo |
+| 42 | Ubaporanga |
+| 43 | Urucuia |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

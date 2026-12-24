@@ -27,18 +27,29 @@ Publicado no DOU de 13.11.15
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Casa de Software S/A</p> <p> </p> </td> <td> <p>23.326.549/0001-76</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2112015, nome: Sistema de Venda de Passagens, versão:16, código</p> <p>MD-5:</p> <p>CC5B3BA09B8DA54DDB27E120D975FEC0 *VPECF</p> </td> </tr><tr><td> <p>Dismobras Importação, Exportação e Distribuição de Moveis e Eletrodomésticos S/A</p> <p> </p> </td> <td> <p>01.008.073/0001-92</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1982015, nome: PDV-CITY, versão: 7.0.0.32 , código</p> <p>MD-5:</p> <p>1A8DB975D466C82CAFEAD28908762118 *PDV-CITY</p> </td> </tr><tr><td> <p>WG Eletro S/A</p> <p> </p> </td> <td> <p>01.120.364/0001-78</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1992015, nome: PDV-CITYWG, versão: 7.0.0.32 , código</p> <p>MD-5:</p> <p>ADB457C3A5BF0F2ED7912F88E98C6CAE *PDV-CITYWG</p> </td> </tr><tr><td> <p>Nordeste Participações S/A</p> <p> </p> </td> <td> <p>10.331.096/0001-24</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2002015, nome: PDV-CITYND, versão: 7.0.0.32 , código</p> <p>MD-5:</p> <p>4B87DCC36E00C140CA6FB572715190DF *PDV-CITYND</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Casa de Software S/A | 23.326.549/0001-76 | Laudo de Análise Funcional de PAF-ECF número: POL2112015, nome: Sistema de Venda de Passagens, versão:16, código<br>MD-5:<br>CC5B3BA09B8DA54DDB27E120D975FEC0 \*VPECF |
+| Dismobras Importação, Exportação e Distribuição de Moveis e Eletrodomésticos S/A | 01.008.073/0001-92 | Laudo de Análise Funcional de PAF-ECF número: POL1982015, nome: PDV-CITY, versão: 7.0.0.32 , código<br>MD-5:<br>1A8DB975D466C82CAFEAD28908762118 \*PDV-CITY |
+| WG Eletro S/A | 01.120.364/0001-78 | Laudo de Análise Funcional de PAF-ECF número: POL1992015, nome: PDV-CITYWG, versão: 7.0.0.32 , código<br>MD-5:<br>ADB457C3A5BF0F2ED7912F88E98C6CAE \*PDV-CITYWG |
+| Nordeste Participações S/A | 10.331.096/0001-24 | Laudo de Análise Funcional de PAF-ECF número: POL2002015, nome: PDV-CITYND, versão: 7.0.0.32 , código<br>MD-5:<br>4B87DCC36E00C140CA6FB572715190DF \*PDV-CITYND |
 
 2\. Instituto Filadélfia de Londrina – IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>MERCODATA ENGENHARIA DE SISTEMAS LTDA</p> </td> <td> <p> </p> <p>00.606.458/0001-99</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0222015Rn01, nome: ECOPAF, versão: 1.4, código MD-5:</p> <p>7771EB0697B4EFAC888987E50BC4F73E</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MERCODATA ENGENHARIA DE SISTEMAS LTDA | 00.606.458/0001-99 | Laudo de Análise Funcional de PAF-ECF número: IFL0222015Rn01, nome: ECOPAF, versão: 1.4, código MD-5:<br>7771EB0697B4EFAC888987E50BC4F73E |
 
 3\. Fundação Instituto Nacional de Telecomunicações – INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Unisys Brasil Ltda.</p> <p> </p> </td> <td> <p> </p> <p>33.426.420/0009-40</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0142015, nome:</p> <p>Calypso_CA, versão: CA.23.c00, código</p> <p>MD-5:</p> <p>513F5656DB4160B47BFED529810875EE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Unisys Brasil Ltda. | 33.426.420/0009-40 | Laudo de Análise Funcional de PAF-ECF número: INA0142015, nome:<br>Calypso\_CA, versão: CA.23.c00, código<br>MD-5:<br>513F5656DB4160B47BFED529810875EE |
 
 4\. Instituto de Tecnologia do Paraná – Tecpar – TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SILVIA REDON - ME</p> </td> <td> <p> </p> <p>07.784.174/0001-31</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0162015, nome: Manager Control, versão: 8.0, código MD-5:</p> <p>3D93B15174B2185CAFECA3D0206F2293</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SILVIA REDON - ME | 07.784.174/0001-31 | Laudo de Análise Funcional de PAF-ECF número: TEC0162015, nome: Manager Control, versão: 8.0, código MD-5:<br>3D93B15174B2185CAFECA3D0206F2293 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

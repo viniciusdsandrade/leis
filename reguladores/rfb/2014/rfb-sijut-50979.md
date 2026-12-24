@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50979/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50979/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50979"
-sha256_texto: "60b32bbcad49d1178db28112b5287fbe5736fd22b48641bb711106f2e10383ea"
+sha256_texto: "aa98060d6ee091d6915a809829df442ad00bddb3df94b5290ef1a3d7e4b66ba5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 6, de 20 de março de 2014
@@ -33,4 +33,6 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (MILILITROS)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (LETRA)</p>    </td>   </tr>   <tr>    <td>    <p>59.104.737/0001-05 </p>    </td>    <td>    <p>BACARDI FLAVOR - BIG PINEAP- PLE</p>    </td>    <td>    <p>750 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>R </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (MILILITROS) | CÓDIGO TIPI | ENQUADRAMENTO (LETRA) |
+| --- | --- | --- | --- | --- |
+| 59.104.737/0001-05 | BACARDI FLAVOR - BIG PINEAP- PLE | 750 | 2208.90.00 | R |

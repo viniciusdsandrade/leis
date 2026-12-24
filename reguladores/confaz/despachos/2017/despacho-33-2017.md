@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DANIEL BREDA SANTOS ME</p> </td> <td> <p>14.398.133/0001-72</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0112017, nome: Advanced - PDV, versão: 2.3, código MD-5:</p> <p>3796C6B2153BBD843AC0EFB03F435F3E</p> <p>*PDV</p> </td> </tr><tr><td> <p>SETADIGITAL SISTEMAS GERENCIAIS LTDA ME</p> </td> <td> <p>07.615.950/0001-70</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0142017, nome: SETAPAF, versão: 5.0, código MD-5:</p> <p>92C2A1BCF7166656F31AA4B37FB9694E *SETAPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DANIEL BREDA SANTOS ME | 14.398.133/0001-72 | Laudo de Análise Funcional de PAF-ECF número: POL0112017, nome: Advanced - PDV, versão: 2.3, código MD-5:<br>3796C6B2153BBD843AC0EFB03F435F3E<br>\*PDV |
+| SETADIGITAL SISTEMAS GERENCIAIS LTDA ME | 07.615.950/0001-70 | Laudo de Análise Funcional de PAF-ECF número: POL0142017, nome: SETAPAF, versão: 5.0, código MD-5:<br>92C2A1BCF7166656F31AA4B37FB9694E \*SETAPAF |
 
 2\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p> ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SISTERRA SOLUÇÕES CORPORATIVAS LTDA - ME</p> </td> <td> <p>11.084.314/0001-36</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número IFL0022017, nome:</p> <p>SisTerraPAF , versão: 3.1, código MD-5:</p> <p>9e3badeacaefc7416f56d380577b4cc3</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SISTERRA SOLUÇÕES CORPORATIVAS LTDA - ME | 11.084.314/0001-36 | Laudo de Análise Funcional de PAF-ECF número IFL0022017, nome:<br>SisTerraPAF , versão: 3.1, código MD-5:<br>9e3badeacaefc7416f56d380577b4cc3 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

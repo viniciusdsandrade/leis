@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50281/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50281/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50281"
-sha256_texto: "ee8feb949608739a3129a9c3dc5ae6a1fd106c96e50274303c0ab4c1403fca70"
+sha256_texto: "8b285409ea5eadc90c94fadfed3e65277cf19ed2e4ddb4c5bca517d98cce0f1b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 2, de 24 de fevereiro de 2014
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1º** Cancelar no Registro de Despachantes, EM RAZÃO DE FALECIMENTO, as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>7D/01.077 </p>    </td>    <td>    <p>CARLOS EDUARDO DA SILVA    BARCELOS </p>    </td>    <td>    <p>022.590.907-37 </p>    </td>    <td>    <p>12466.720517/2014-34 </p>    </td>   </tr>   <tr>    <td>    <p>7D/01.851 </p>    </td>    <td>    <p>MARCUSE DE ASSIS MOREIRA </p>    </td>    <td>    <p>987.067.135-72 </p>    </td>    <td>    <p>12466.720515/2014-45 </p>    </td>   </tr>   <tr>    <td>    <p>7D/02.707 </p>    </td>    <td>    <p>GIZELE ROSSI DOS SANTOS </p>    </td>    <td>    <p>098.882.657-76 </p>    </td>    <td>    <p>12466.720516/2014-90 </p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7D/01.077 | CARLOS EDUARDO DA SILVA BARCELOS | 022.590.907-37 | 12466.720517/2014-34 |
+| 7D/01.851 | MARCUSE DE ASSIS MOREIRA | 987.067.135-72 | 12466.720515/2014-45 |
+| 7D/02.707 | GIZELE ROSSI DOS SANTOS | 098.882.657-76 | 12466.720516/2014-90 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

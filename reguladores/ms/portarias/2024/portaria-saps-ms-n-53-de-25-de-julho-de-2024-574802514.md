@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.171332/2016-74</p></td>      <td rowspan="1" colspan="1"><p>XXX.659.507-XX</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>3305680</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>18/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.171332/2016-74 | XXX.659.507-XX | RAFAEL VIEIRA | 3305680 | RJ | RIO DE JANEIRO | 18/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.171332/2016-74</p></td>      <td rowspan="1" colspan="1"><p>XXX.659.507-XX</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>3106547</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>BOM SUCESSO</p></td>      <td rowspan="1" colspan="1"><p>22/07/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.171332/2016-74 | XXX.659.507-XX | RAFAEL VIEIRA | 3106547 | MG | BOM SUCESSO | 22/07/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

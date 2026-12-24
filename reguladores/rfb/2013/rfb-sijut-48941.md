@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48941/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48941/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48941"
-sha256_texto: "38956cc545d841b16b9612b09093d2f482e9ccfba4111e117a33306ae2af3241"
+sha256_texto: "8a6fa5a4ee20e7a9a44104341b3cf25ebc4069c75145901a540b4fca74ddcf26"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 77, de 31 de dezembro de 2013
@@ -25,7 +25,9 @@ O Delegado da Receita Federal do Brasil em Sorocaba/SP, no uso das atribuições
 
 **Art. 1º** - Autorizado o fornecimento de 7.920 (sete mil, novecentas e vinte) unidades de selos de controle, para produto estrangeiro a ser selado no exterior, código da TIPI 2208.30.20, tipo Uísque, cor Amarelo, para o produto e quantidade abaixo identificado:
 
-<table>   <tr>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CARACTERÍSTICA    DO  PRODUTO</p>    </td>    <td>    <p>QUANT.    DE  CAIXAS</p>    </td>    <td>    <p>QUANT.    DE  UNIDADES</p>    </td>   </tr>   <tr>    <td>    <p>WHISKY WILD TURKEY</p>    </td>    <td>    <p>CAIXA    CONTENDO 12 UNIDADES DE 1 L</p>    </td>    <td>    <p>660</p>    </td>    <td>    <p>7.920</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICA DO PRODUTO | QUANT. DE CAIXAS | QUANT. DE UNIDADES |
+| --- | --- | --- | --- |
+| WHISKY WILD TURKEY | CAIXA CONTENDO 12 UNIDADES DE 1 L | 660 | 7.920 |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

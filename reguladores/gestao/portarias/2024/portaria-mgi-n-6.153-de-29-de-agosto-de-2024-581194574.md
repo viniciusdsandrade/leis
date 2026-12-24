@@ -53,4 +53,8 @@ ESTHER DWECK
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Escolaridade</p></td>      <td rowspan="1" colspan="1"><p>Vagas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista Administrativo</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista Ambiental</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>230</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p><strong>-</strong></p></td>      <td rowspan="1" colspan="1"><p>350</p></td>     </tr>    </tbody>   </table>
+| Cargo | Escolaridade | Vagas |
+| --- | --- | --- |
+| Analista Administrativo | Nível Superior | 120 |
+| Analista Ambiental | Nível Superior | 230 |
+| Total | **-** | 350 |

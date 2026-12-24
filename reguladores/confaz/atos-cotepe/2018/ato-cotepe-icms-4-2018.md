@@ -28,7 +28,9 @@ Altera o Ato COTEPE/ICMS 26/16, que divulga a relação dos contribuintes creden
 
 PARANÁ
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Cocamar Cooperativa Agroindustrial</p> </td> <td> <p>79.114.450/0001-65</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 1 | Cocamar Cooperativa Agroindustrial | 79.114.450/0001-65 |
 
 **Art. 2º.** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

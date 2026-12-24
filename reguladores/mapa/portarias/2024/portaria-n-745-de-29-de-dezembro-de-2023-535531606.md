@@ -23,7 +23,9 @@ Artigo. 1º - CANCELAR A HABILITAÇÃO, do Médico Veterinário abaixo relaciona
 
 AVES E OVOS FÉRTEIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV - SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº do processo SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>664 - SP</p></td>      <td rowspan="1" colspan="1"><p>Jeronimo Kempe Junior</p></td>      <td rowspan="1" colspan="1"><p>3.855</p></td>      <td rowspan="1" colspan="1"><p>21052.016347/2023-33</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV - SP nº | Nº do processo SEI |
+| --- | --- | --- | --- |
+| 664 - SP | Jeronimo Kempe Junior | 3.855 | 21052.016347/2023-33 |
 
 **Artigo 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

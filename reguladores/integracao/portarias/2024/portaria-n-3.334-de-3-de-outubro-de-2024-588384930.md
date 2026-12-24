@@ -21,7 +21,9 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, SUBSTITUTO, no uso da compe
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>Alta Floresta</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>271</p></td>      <td rowspan="1" colspan="1"><p>10/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037821/2024-24</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MT | Alta Floresta | Seca - 1.4.1.2.0 | 271 | 10/09/2024 | 59051.037821/2024-24 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

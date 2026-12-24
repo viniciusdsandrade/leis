@@ -41,7 +41,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 13 RJ 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Centro Avançado de Oftalmologia / Clínica Oftalmológica Ricardo Reis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 04.592.953/0001-47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3344169</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Francisco Sá, nº 23, Sl 1206 1207 1307, Bairro: Copacabana, Rio de Janeiro/RJ. CEP: 22080-010.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 13 RJ 11
+
+I - denominação: Centro Avançado de Oftalmologia / Clínica Oftalmológica Ricardo Reis
+
+II - CNPJ: 04.592.953/0001-47
+
+III - CNES: 3344169
+
+IV - endereço: Rua Francisco Sá, nº 23, Sl 1206 1207 1307, Bairro: Copacabana, Rio de Janeiro/RJ. CEP: 22080-010.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de fígado aos estabelecimentos de saúde a seguir identificados:
 
@@ -51,7 +59,15 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 02 16 CE 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Monte Klinikum - Esho Empresa de Serviços Hospitalares S A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 29.435.005/0074-84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3055426</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua República do Líbano, nº 747, Bairro: Meireles, Fortaleza/CE, CEP: 60.160-140.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 02 16 CE 04
+
+I - denominação: Hospital Monte Klinikum - Esho Empresa de Serviços Hospitalares S A
+
+II - CNPJ: 29.435.005/0074-84
+
+III - CNES: 3055426
+
+IV - endereço: Rua República do Líbano, nº 747, Bairro: Meireles, Fortaleza/CE, CEP: 60.160-140.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar retirada e transplante de rim ao estabelecimento de saúde a seguir identificado:
 
@@ -61,7 +77,15 @@ TRANSPLANTE DE RIM: 24.08
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 12 CE 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Monte Klinikum - Esho Empresa de Serviços Hospitalares S A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 29.435.005/0074-84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3055426</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua República do Libanio, nº 747, Bairro: Meireles, Fortaleza/CE, CEP: 60.160-140.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 12 CE 04
+
+I - denominação: Hospital Monte Klinikum - Esho Empresa de Serviços Hospitalares S A
+
+II - CNPJ: 29.435.005/0074-84
+
+III - CNES: 3055426
+
+IV - endereço: Rua República do Libanio, nº 747, Bairro: Meireles, Fortaleza/CE, CEP: 60.160-140.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -69,13 +93,19 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 16 RJ 43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ricardo Siqueira Mendes dos Reis, oftalmologista, CRM 629430-RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 16 RJ 43
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 18 RJ 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Lauro Augusto Costa Rebello, oftalmologista, CRM 627976-RJ.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Ricardo Siqueira Mendes dos Reis, oftalmologista, CRM 629430-RJ.
+
+Nº do SNT: 1 11 18 RJ 15
+
+I - responsável técnico: Lauro Augusto Costa Rebello, oftalmologista, CRM 627976-RJ.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 SP 98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Silmar Ângelo Carazzatto, oftalmologista, CRM 50711-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 SP 98
+
+I - responsável técnico: Silmar Ângelo Carazzatto, oftalmologista, CRM 50711-SP.
 
 **Art. 5º** Fica concedida renovação de autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -83,7 +113,31 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 16 CE 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Francisco André Macêdo Fernandes, cirurgião geral, CRM 12630 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Ivelise Regina Canito Brasil, cirurgião geral, CRM 6205 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: David Silveira Marinho, anestesiologista, CRM 10942 - CE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: José Carlos Rodrigues Nascimento, anestesiologista, CRM 8579 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Cayo Cesar de Gois Teixeira, cirurgião geral e do aparelho digestivo, CRM 15915 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Francisco Alan Barbosa Leal, cirurgião geral e do aparelho digestivo, CRM 11435</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: José Airton Lopes Filho, cirurgião geral e do aparelho digestivo, CRM 9877 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Ana de Lourdes Sousa Teotonio de Oliveira, gastroenterologista, CRM 7568 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Camilla Monteiro Veras, gastroenterologista, CRM 16127-CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Camilla Bezerra Bastos, gastroenterologista, CRM 15037-CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Renata de Almeida Leitão, gastroenterologista, CRM 16808-CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Themistocles Mesquita Teles de Carvalho, gastroenterologista, CRM 10791-CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 16 CE 04
+
+I - responsável técnico: Francisco André Macêdo Fernandes, cirurgião geral, CRM 12630 - CE;
+
+II - membro: Ivelise Regina Canito Brasil, cirurgião geral, CRM 6205 - CE;
+
+III - membro: David Silveira Marinho, anestesiologista, CRM 10942 - CE
+
+IV - membro: José Carlos Rodrigues Nascimento, anestesiologista, CRM 8579 - CE;
+
+V - membro: Cayo Cesar de Gois Teixeira, cirurgião geral e do aparelho digestivo, CRM 15915 - CE;
+
+VI - membro: Francisco Alan Barbosa Leal, cirurgião geral e do aparelho digestivo, CRM 11435
+
+VII - membro: José Airton Lopes Filho, cirurgião geral e do aparelho digestivo, CRM 9877 - CE;
+
+VIII - membro: Ana de Lourdes Sousa Teotonio de Oliveira, gastroenterologista, CRM 7568 - CE;
+
+IX - membro: Camilla Monteiro Veras, gastroenterologista, CRM 16127-CE;
+
+X - membro: Camilla Bezerra Bastos, gastroenterologista, CRM 15037-CE;
+
+XI - membro: Renata de Almeida Leitão, gastroenterologista, CRM 16808-CE;
+
+XII - membro: Themistocles Mesquita Teles de Carvalho, gastroenterologista, CRM 10791-CE.
 
 **Art. 6º** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -91,7 +145,17 @@ TRANSPLANTE CONJUGADO RIM: 24.08
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 12 CE 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: José Anastácio Dias Neto, urologista, CRM 6926 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Maria Luíza de Mattos Brito Oliveira Sales, nefrologista, CRM 4182 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Cláudia Maria Costa de Oliveira, nefrologista, CRM 4172 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Ronaldo de Matos Esmeraldo, cirurgião geral e urologista, CRM 4102 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Fernando José Villar Nogueira Paes, nefrologista, CRM 6410 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 12 CE 04
+
+I - responsável técnico: José Anastácio Dias Neto, urologista, CRM 6926 - CE;
+
+II - membro: Maria Luíza de Mattos Brito Oliveira Sales, nefrologista, CRM 4182 - CE;
+
+III - membro: Cláudia Maria Costa de Oliveira, nefrologista, CRM 4172 - CE;
+
+IV - membro: Ronaldo de Matos Esmeraldo, cirurgião geral e urologista, CRM 4102 - CE;
+
+V - membro: Fernando José Villar Nogueira Paes, nefrologista, CRM 6410 - CE.
 
 **Art. 7º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

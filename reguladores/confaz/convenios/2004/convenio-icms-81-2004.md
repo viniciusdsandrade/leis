@@ -36,11 +36,17 @@ O Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vig
 
 I) acrescido dos itens:
 
-<table><tr><td>               <p>       Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      94     </p>    </td>    <td>               <p>      Empresa de Telefonia Multiusuário Ltda - ETML     </p>    </td>    <td>               <p>      Rio de Janeiro-RJ     </p>    </td>    <td>               <p>      RJ  (STFC Local)     </p>    </td>   </tr><tr><td>               <p>      95     </p>    </td>    <td>               <p>      Novação Telecomunicações Ltda     </p>    </td>    <td>               <p>      Campinas-SP     </p>    </td>    <td>               <p>      RJ, PR, SC, RS, DF, GO, BA, PE, CE, SP (STFC Local, LDN e LDI)     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 94 | Empresa de Telefonia Multiusuário Ltda - ETML | Rio de Janeiro-RJ | RJ (STFC Local) |
+| 95 | Novação Telecomunicações Ltda | Campinas-SP | RJ, PR, SC, RS, DF, GO, BA, PE, CE, SP (STFC Local, LDN e LDI) |
 
 II) com as seguintes alterações nos itens abaixo listados:
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      75     </p>    </td>    <td>               <p>      GVT Global Village Telecom Ltda     </p>    </td>    <td>               <p>      Maringá-PR     </p>    </td>    <td>               <p>      SC, PR, MS, MT, TO, GO, DF, RO, AC, RS, SP, RJ e MG (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>               <p>      80     </p>    </td>    <td>               <p>      Telmex do Brasil Ltda     </p>    </td>    <td>               <p>      São Paulo-SP     </p>    </td>    <td>               <p>      DF, MG, PR, RJ, RS e SP     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 75 | GVT Global Village Telecom Ltda | Maringá-PR | SC, PR, MS, MT, TO, GO, DF, RO, AC, RS, SP, RJ e MG (STFC Local, LDN e LDI) |
+| 80 | Telmex do Brasil Ltda | São Paulo-SP | DF, MG, PR, RJ, RS e SP |
 
 **Cláusula segunda**
 

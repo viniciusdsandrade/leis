@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICIPIO</p></td></tr><tr><td><p>25000.438125/2017-96</p></td><td><p>MIRLA DA SILVA SALDANHA</p></td><td><p>2601078</p></td><td><p>PE</p></td><td><p>GAMELEIRA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICIPIO |
+| --- | --- | --- | --- | --- |
+| 25000.438125/2017-96 | MIRLA DA SILVA SALDANHA | 2601078 | PE | GAMELEIRA |

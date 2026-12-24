@@ -39,7 +39,11 @@ CÓRNEA/ESCLERA: 24.07
 
 ALAGOAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 05 AL 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Giovanna Quintella Juca Duarte Oiticica, oftalmologista, CRM 6835 - AL;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Vitor Leão de Carvalho, oftalmologista, CRM 6019 - AL.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 05 AL 02
+
+III - membro: Giovanna Quintella Juca Duarte Oiticica, oftalmologista, CRM 6835 - AL;
+
+IV - membro: Vitor Leão de Carvalho, oftalmologista, CRM 6019 - AL.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 13, Portaria SAES/MS nº 791, de 25 de junho de 2019, publicada no Diário Oficial da União nº 122, de 27 de junho de 2019, seção 1, página 78, o membro a seguir:
 
@@ -47,7 +51,9 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 17 SP 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Marisa Rafaela Damasceno Lima, cirurgiã geral, CRM 171635 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 17 SP 15
+
+X - membro: Marisa Rafaela Damasceno Lima, cirurgiã geral, CRM 171635 - SP.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

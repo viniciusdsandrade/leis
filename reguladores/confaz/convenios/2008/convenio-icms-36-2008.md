@@ -35,7 +35,12 @@ C O N V Ê N I O
 
 “
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Fármacos     </p>    </td>    <td>     <p>      NBM/SH-NCM      <br>      Fármacos     </p>    </td>    <td>     <p>      Medicamentos     </p>    </td>    <td>     <p>      NBM/SH-NCM      <br>      Medicamentos     </p>    </td>   </tr><tr><td>     <p>      124     </p>    </td>    <td>     <p>      Fumarato de Formoterol Diidratado     </p>     <p>      + Budesonida     </p>    </td>    <td>     <p>      2924.29.99/     </p>     <p>      2937.29.90     </p>    </td>    <td>     <p>      Fumarato de Formoterol Diidratado 12 mcg + Budesonida    400 mcg - pó inalatório - 60 doses     </p>    </td>    <td>     <p>      3003.90.99/     </p>     <p>      3004.90.99     </p>    </td>   </tr><tr><td>     <p>      125     </p>    </td>    <td>     <p>      Fumarato de Formoterol Diidratado     </p>     <p>      + Budesonida     </p>    </td>    <td>     <p>      2924.29.99/     </p>     <p>      2937.29.90     </p>    </td>    <td>     <p>      Fumarato de Formoterol Diidratado 12 mcg + Budesonida    200 mcg - pó inalatório - 60 doses     </p>    </td>    <td>     <p>      3003.90.99/     </p>     <p>      3004.90.99     </p>    </td>   </tr><tr><td>     <p>      126     </p>    </td>    <td>     <p>      Ciclosporina     </p>    </td>    <td>     <p>      2941.90.99     </p>    </td>    <td>     <p>      Ciclosporina 50 mg/ml     </p>    </td>    <td>     <p>      3003.90.78/     </p>     <p>      3004.90.68     </p>    </td>   </tr><tr><td>     <p>      127     </p>    </td>    <td>     <p>      Alendronato de sódio     </p>    </td>    <td>     <p>      3004.90.59     </p>    </td>    <td>     <p>      Alendronato de sódio 70 mg - por comprimido     </p>    </td>    <td>     <p>      3004.90.59     </p>    </td>   </tr></table>
+| Item | Fármacos | NBM/SH-NCM<br>Fármacos | Medicamentos | NBM/SH-NCM<br>Medicamentos |
+| --- | --- | --- | --- | --- |
+| 124 | Fumarato de Formoterol Diidratado<br>+ Budesonida | 2924.29.99/<br>2937.29.90 | Fumarato de Formoterol Diidratado 12 mcg + Budesonida 400 mcg - pó inalatório - 60 doses | 3003.90.99/<br>3004.90.99 |
+| 125 | Fumarato de Formoterol Diidratado<br>+ Budesonida | 2924.29.99/<br>2937.29.90 | Fumarato de Formoterol Diidratado 12 mcg + Budesonida 200 mcg - pó inalatório - 60 doses | 3003.90.99/<br>3004.90.99 |
+| 126 | Ciclosporina | 2941.90.99 | Ciclosporina 50 mg/ml | 3003.90.78/<br>3004.90.68 |
+| 127 | Alendronato de sódio | 3004.90.59 | Alendronato de sódio 70 mg - por comprimido | 3004.90.59 |
 
 ”.
 

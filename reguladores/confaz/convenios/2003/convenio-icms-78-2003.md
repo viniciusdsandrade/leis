@@ -31,15 +31,18 @@ Passa a vigorar com as seguintes redações os dispositivos a seguir indicados d
 
 I - o percentual previsto para as operações internas nas unidades federadas cuja carga tributária na origem seja de 18% no item 2 do § 1º da cláusula segunda: "
 
-<table><tr><td>               <p>      Operação interna     </p>    </td>    <td>               <p>      38,24%     </p>    </td>    <td>               <p>      38,24%     </p>    </td>    <td>               <p>      38,24%     </p>    </td>   </tr></table>
+| Operação interna | 38,24% | 38,24% | 38,24% |
+| --- | --- | --- | --- |
 
 "
 
 II - os incisos VI e XIII do Anexo Único: "
 
-<table><tr><td>               <p>      VI     </p>    </td>    <td>               <p>      Absorventes higiênicos, de uso interno ou externo     </p>    </td>    <td>               <p>      5601.10.00     </p>     <p>      4818.40     </p>    </td>   </tr></table>
+| VI | Absorventes higiênicos, de uso interno ou externo | 5601.10.00<br>4818.40 |
+| --- | --- | --- |
 
-<table><tr><td>               <p>      XIII     </p>    </td>    <td>               <p>      Contraceptivos (dispositivos intra-uterinos - DIU)     </p>    </td>    <td>               <p>      9018.90.9     </p>    </td>   </tr></table>
+| XIII | Contraceptivos (dispositivos intra-uterinos - DIU) | 9018.90.9 |
+| --- | --- | --- |
 
 "
 

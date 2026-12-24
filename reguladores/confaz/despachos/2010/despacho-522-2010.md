@@ -25,6 +25,9 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Nacional  Processamento de Dados Ltda      </p><p></p>            </td>   <td>    <p>           28.420.933/0001-57      </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número FAE0482010, nome: GESTOR PDV, versão: 1.0.0,  código MD-5: 052D8E782263B44C3DEFAF0B31870650      </p><p></p>            </td>  </tr><tr><td>    <p>           Exata Consultoria e  Projetos Ltda      </p><p></p>            </td>   <td>    <p>           35.980.952-0001/01      </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número FAE0502010, nome: Automação - Exata, versão:  4.4.2_055, código MD-5: 074BD0CC2523B28A70B26E412CF135D2      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Nacional Processamento de Dados Ltda | 28.420.933/0001-57 | Laudo de Análise Funcional de PAF-ECF número FAE0482010, nome: GESTOR PDV, versão: 1.0.0, código MD-5: 052D8E782263B44C3DEFAF0B31870650 |
+| Exata Consultoria e Projetos Ltda | 35.980.952-0001/01 | Laudo de Análise Funcional de PAF-ECF número FAE0502010, nome: Automação - Exata, versão: 4.4.2\_055, código MD-5: 074BD0CC2523B28A70B26E412CF135D2 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

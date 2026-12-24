@@ -27,6 +27,10 @@ Regime de Trabalho: Dedicação Exclusiva
 
 Nº de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Fabiana Brito Silva</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Laura Cecilia Lopez</p></td>      <td rowspan="1" colspan="1"><p>8,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Elaine Cristina Marqueze</p></td>      <td rowspan="1" colspan="1"><p>7,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Fabiana Brito Silva | 10 |
+| 2º | Laura Cecilia Lopez | 8,10 |
+| 3º | Elaine Cristina Marqueze | 7,60 |
 
 CARLA CERDOTE DA SILVA

@@ -35,7 +35,9 @@ RAFAEL INÁCIO MARQUES VELOSO LEMES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: ALAGOAS</p><p>Processo nº 50000.032717/2023-93</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: ALAGOAS
+
+Processo nº 50000.032717/2023-93
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2023
 
@@ -43,8 +45,19 @@ Relação de Empreendimentos
 
 Programa de Conservação Rotineira Rodoviária
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Rodovias</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Al-110/205/430/440</p></td>      <td rowspan="1" colspan="1"><p>União Palmares</p></td>      <td rowspan="1" colspan="1"><p>2.753.811,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>2.753.811,99</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Rodovias</td><td>Trecho</td><td>Valor (R$)</td></tr>
+<tr><td>1</td><td>Al-110/205/430/440</td><td>União Palmares</td><td>2.753.811,99</td></tr>
+<tr><td colspan="3">Total do Programa</td><td>2.753.811,99</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trecho - União Palmares</p></td>      <td rowspan="1" colspan="1"><p>437.114,51</p></td>      <td rowspan="1" colspan="1"><p>772.232,49</p></td>      <td rowspan="1" colspan="1"><p>772.232,49</p></td>      <td rowspan="1" colspan="1"><p>772.232,50</p></td>      <td rowspan="1" colspan="1"><p>2.753.811,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total da Unidade da Federação</p></td>      <td rowspan="1" colspan="1"><p>437.114,51</p></td>      <td rowspan="1" colspan="1"><p>772.232,49</p></td>      <td rowspan="1" colspan="1"><p>772.232,49</p></td>      <td rowspan="1" colspan="1"><p>772.232,50</p></td>      <td rowspan="1" colspan="1"><p>2.753.811,99</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Discriminação</td><td colspan="4">Trimestre</td><td>Total (R$)</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Trecho - União Palmares</td><td>437.114,51</td><td>772.232,49</td><td>772.232,49</td><td>772.232,50</td><td>2.753.811,99</td></tr>
+<tr><td>Total da Unidade da Federação</td><td>437.114,51</td><td>772.232,49</td><td>772.232,49</td><td>772.232,50</td><td>2.753.811,99</td></tr>
+</table>

@@ -27,26 +27,43 @@ Publicado no DOU em 06.11.15
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p> EC5 Informática Ltda.</p> <p> </p> </td> <td> <p> </p> <p>09.178.730/0001-51</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1712014R1, nome: EC5, versão: 11.020101L , código MD-5:</p> <p>B3B2EEFADEF75D079E59AEF2E32AC211 */EC5</p> </td> </tr><tr><td> <p> </p> <p>EC5 Informática Ltda</p> </td> <td> <p> </p> <p>09.178.730/0001-51</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1722014R2, nome: EC5, versão: 11.020101W , código MD-5:</p> <p>509FEDF90149B611D5561073C2960688 *EC5APP</p> </td> </tr><tr><td> <p> </p> <p>Jetro Serviços de Informática Ltda - EPP</p> <p> </p> </td> <td> <p> </p> <p>23.455.355/0001-70</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1272015R1, nome: TAYLOR CAIXA, versão: 6.0.0, código MD-5:</p> <p>D1087566CC09D8D6D4164FF379BB26F3 *TaylorCaixa</p> </td> </tr><tr><td> <p> </p> <p>Alisson Marques de Souza - ME</p> <p> </p> </td> <td> <p> </p> <p>13.046.991/0001-95</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0822015, nome: Softwin, versão: 8, código MD-5:</p> <p>8AE42C8C9772333AD8035813A3FB29B1</p> <p>* ECFSOFT</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EC5 Informática Ltda. | 09.178.730/0001-51 | Laudo de Análise Funcional PAF-ECF número: POL1712014R1, nome: EC5, versão: 11.020101L , código MD-5:<br>B3B2EEFADEF75D079E59AEF2E32AC211 \*/EC5 |
+| EC5 Informática Ltda | 09.178.730/0001-51 | Laudo de Análise Funcional PAF-ECF número: POL1722014R2, nome: EC5, versão: 11.020101W , código MD-5:<br>509FEDF90149B611D5561073C2960688 \*EC5APP |
+| Jetro Serviços de Informática Ltda - EPP | 23.455.355/0001-70 | Laudo de Análise Funcional PAF-ECF número: POL1272015R1, nome: TAYLOR CAIXA, versão: 6.0.0, código MD-5:<br>D1087566CC09D8D6D4164FF379BB26F3 \*TaylorCaixa |
+| Alisson Marques de Souza - ME | 13.046.991/0001-95 | Laudo de Análise Funcional PAF-ECF número: POL0822015, nome: Softwin, versão: 8, código MD-5:<br>8AE42C8C9772333AD8035813A3FB29B1<br>\* ECFSOFT |
 
 2\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>TGA SISTEMAS DE INFORMÁTICA EIRELI ME</p> </td> <td> <p> </p> <p>06.949.316/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0742015, nome: TGA PAFECF, versão: 2.0 , código MD-5:</p> <p>de292d2f2f224bd08913d0401cdaf3ca</p> </td> </tr><tr><td> <p> </p> <p>CG SISTEMAS LTDA</p> <p> </p> </td> <td> <p> </p> <p>03.361.256/0001-12</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0172015, nome: INTEGRA/MODULOFISCAL, versão: 7.0 , código MD-5:</p> <p>77689A448BF807D553D8307C97AF62EA PAF-ECFISCAL</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TGA SISTEMAS DE INFORMÁTICA EIRELI ME | 06.949.316/0001-00 | Laudo de Análise Funcional PAF-ECF número: FVC0742015, nome: TGA PAFECF, versão: 2.0 , código MD-5:<br>de292d2f2f224bd08913d0401cdaf3ca |
+| CG SISTEMAS LTDA | 03.361.256/0001-12 | Laudo de Análise Funcional PAF-ECF número: FVC0172015, nome: INTEGRA/MODULOFISCAL, versão: 7.0 , código MD-5:<br>77689A448BF807D553D8307C97AF62EA PAF-ECFISCAL |
 
 3\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>M.A.N Cardoso Internet - EPP</p> </td> <td> <p> </p> <p>06.780.989/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0302015, nome: WM10, versão:  7.0 , código MD-5:</p> <p>B94AC37EED5EA2A9C3EF4B2FC4972A86</p> </td> </tr><tr><td> <p> </p> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p> </p> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0282015, nome: SOFTPHARMA, versão:  3.0 , código</p> <p>MD-5:</p> <p>30CDCDA5B925D649A72387F0BD8B9E19</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| M.A.N Cardoso Internet - EPP | 06.780.989/0001-80 | Laudo de Análise Funcional PAF-ECF número: IFL0302015, nome: WM10, versão: 7.0 , código MD-5:<br>B94AC37EED5EA2A9C3EF4B2FC4972A86 |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF número: IFL0282015, nome: SOFTPHARMA, versão: 3.0 , código<br>MD-5:<br>30CDCDA5B925D649A72387F0BD8B9E19 |
 
 4\. Pontífia Universidade Católica de São Paulo – PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>LINX SISTEMAS E CONSULTORIA LTDA.</p> <p> </p> </td> <td> <p> </p> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0182015, nome: P2K-ELETRO, versão: 08.00.00 , código MD-5:</p> <p>75F427D98F6BF28EF1D7AEA2DC4D4DAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA. | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF número: PSP0182015, nome: P2K-ELETRO, versão: 08.00.00 , código MD-5:<br>75F427D98F6BF28EF1D7AEA2DC4D4DAF |
 
 5\. Fundação Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SGBR Sistemas Ltda EPP</p> <p> </p> </td> <td> <p> </p> <p>17.089.484/0001-90</p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO1992015, nome: SG MasterPDV, versão: X3, código MD-5:</p> <p>AF958AAAE033FCF1FE3AF4D09B140826</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SGBR Sistemas Ltda EPP | 17.089.484/0001-90 | Laudo de Análise Funcional PAF-ECF número: UNO1992015, nome: SG MasterPDV, versão: X3, código MD-5:<br>AF958AAAE033FCF1FE3AF4D09B140826 |
 
 6\. Universidade Potiguar – UNP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>MAKEUP TECNOLOGIA LTDA</p> <p> </p> </td> <td> <p> </p> <p>03.118.119/0001-51</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNP1572015, nome: Cash, versão: 2.00.00, código MD-5:</p> <p>A712B76C5EB4FA455859F9EFE1CF7B5F</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MAKEUP TECNOLOGIA LTDA | 03.118.119/0001-51 | Laudo de Análise Funcional PAF-ECF número: UNP1572015, nome: Cash, versão: 2.00.00, código MD-5:<br>A712B76C5EB4FA455859F9EFE1CF7B5F |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

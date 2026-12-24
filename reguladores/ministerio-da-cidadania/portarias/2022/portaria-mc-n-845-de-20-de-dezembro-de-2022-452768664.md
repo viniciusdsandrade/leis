@@ -29,6 +29,9 @@ RONALDO VIEIRA BENTO
 
 META GLOBAL - 4º CICLO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Período</p></td>      <td rowspan="1" colspan="1"><p>Autorizado</p><p>(Lei + Créditos)</p><p>Liberado para Empenho</p></td>      <td rowspan="1" colspan="1"><p>Empenhado</p></td>      <td rowspan="1" colspan="1"><p>Meta Prevista</p></td>      <td rowspan="1" colspan="1"><p>Meta Atingida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2021 - jan a dez</p></td>      <td rowspan="1" colspan="1"><p>R$ 98,6</p></td>      <td rowspan="1" colspan="1"><p>R$ 98,4</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2022 - jan a nov</p></td>      <td rowspan="1" colspan="1"><p>R$ 171,3</p></td>      <td rowspan="1" colspan="1"><p>R$ 170,9</p></td>      <td rowspan="1" colspan="1"><p>*92%</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>    </tbody>   </table>
+| Período | Autorizado<br>(Lei + Créditos)<br>Liberado para Empenho | Empenhado | Meta Prevista | Meta Atingida |
+| --- | --- | --- | --- | --- |
+| 2021 - jan a dez | R$ 98,6 | R$ 98,4 | 100% | 100% |
+| 2022 - jan a nov | R$ 171,3 | R$ 170,9 | \*92% | 100% |
 
 \* Metodologia: o cálculo da meta de 92% para o período de janeiro a novembro de 2022 decorre da proporção de 8% (8%\*11) ao mês, considerando finalizar o exercício com 100% do valor autorizado empenhado.

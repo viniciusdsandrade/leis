@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA INFRAESTRUTURA, no uso das atribuições que lhe confere
 
 **Art. 1º** Fica aprovada a incorporação ao Sistema Federal de Viação do segmento da rodovia estadual MA-006, existente e coincidente com a rodovia federal BR-330/MA, com extensão de 143 km, discriminado a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGOS</p></td>      <td rowspan="1" colspan="1"><p>LOCAL DE INÍCIO</p></td>      <td rowspan="1" colspan="1"><p>LOCAL DE FIM</p></td>      <td rowspan="1" colspan="1"><p>KM INICIAL</p></td>      <td rowspan="1" colspan="1"><p>KM FINAL</p></td>      <td rowspan="1" colspan="1"><p>EXTENSÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL COINCIDENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>330BMA0010, 330BMA0015</p></td>      <td rowspan="1" colspan="1"><p>Entr. BR-230/324 (Balsas)</p></td>      <td rowspan="1" colspan="1"><p>Entr. MA-006 (Tasso Fragoso)</p></td>      <td rowspan="1" colspan="1"><p>0,0</p></td>      <td rowspan="1" colspan="1"><p>143,0</p></td>      <td rowspan="1" colspan="1"><p>143,0</p></td>      <td rowspan="1" colspan="1"><p>MA-006</p></td>     </tr>    </tbody>   </table>
+| CÓDIGOS | LOCAL DE INÍCIO | LOCAL DE FIM | KM INICIAL | KM FINAL | EXTENSÃO | ESTADUAL COINCIDENTE |
+| --- | --- | --- | --- | --- | --- | --- |
+| 330BMA0010, 330BMA0015 | Entr. BR-230/324 (Balsas) | Entr. MA-006 (Tasso Fragoso) | 0,0 | 143,0 | 143,0 | MA-006 |
 
 **Art. 2º** A incorporação só se efetivará após a assinatura do Termo de Transferência do Patrimônio, pelo órgão ou entidade Estadual competente e pelo Departamento Nacional de Infraestrutura de Transportes - DNIT, concluído inventário conjunto, o qual deverá incluir benfeitorias e acessórios do segmento de rodovia absorvido, nos termos do artigo 2º da Portaria MT nº 69, de 25 de abril de 2006.
 

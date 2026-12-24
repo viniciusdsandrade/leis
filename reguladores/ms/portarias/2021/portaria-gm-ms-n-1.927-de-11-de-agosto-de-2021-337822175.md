@@ -43,4 +43,9 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>AMAZÔNIA LEGAL</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE INCENTIVO FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO (ANUAL R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>280030</p></td>      <td rowspan="1" colspan="1"><p>ARACAJU</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>5445515</p></td>      <td rowspan="1" colspan="1"><p>CRU</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>133028</p></td>      <td rowspan="1" colspan="1"><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td>      <td rowspan="1" colspan="1"><p>398.748,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>398.748,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>CNES</td><td>DESCRIÇÃO</td><td>AMAZÔNIA LEGAL</td><td>Nº PROPOSTA SAIPS</td><td>CÓDIGO DE INCENTIVO FINANCEIRO</td><td>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO (ANUAL R$)</td></tr>
+<tr><td>SE</td><td>280030</td><td>ARACAJU</td><td>ESTADUAL</td><td>5445515</td><td>CRU</td><td>NÃO</td><td>133028</td><td>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</td><td>398.748,00</td></tr>
+<tr><td colspan="9">TOTAL</td><td>398.748,00</td></tr>
+</table>

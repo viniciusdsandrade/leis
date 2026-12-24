@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde do Departamento 
 
 **Art. 1º** Fica habilitada a NEPHRON Cajazeiras Serviço de Nefrologia LTDA como Unidade de Assistência de Alta Complexidade em Nefrologia com hemodiálise e como Unidade de Assistência de Alta Complexidade em Nefrologia com diálise peritoneal, códigos 15.04 e 15.05:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>23.400.109/0001-11</p></td><td><p>7939906</p></td><td><p>NEPHRON CAJAZEIRAS/ NEPHRON CAJAZEIRAS SERVICO DE NEFROLOGIA LTDA EPP/ CAJAZEIRAS/ PB</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 23.400.109/0001-11 | 7939906 | NEPHRON CAJAZEIRAS/ NEPHRON CAJAZEIRAS SERVICO DE NEFROLOGIA LTDA EPP/ CAJAZEIRAS/ PB |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 2.520.941,95 (dois milhões, quinhentos e vinte mil, novecentos e quarenta e um reais e noventa e cinco centavos), ao Estado da Paraíba, destinado ao custeio da Nefrologia, da seguinte forma:
 

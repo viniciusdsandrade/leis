@@ -37,7 +37,9 @@ CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 16 SP 57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Marcia Cristina Rodrigues de Matos, cardiologista pediátrica, CRM 111029 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 16 SP 57
+
+XI - membro: Marcia Cristina Rodrigues de Matos, cardiologista pediátrica, CRM 111029 - SP.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada no art. 9º da Portaria nº 571/SAS/MS, de 13 de maio de 2019, publicada no Diário Oficial da União nº 94, de 17 de maio de 2019, Seção 1, páginas 123 e 124, os membros a seguir:
 
@@ -45,7 +47,11 @@ CÓRNEA/ESCLERA: 24.07
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 11 PA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Raissa Tereza Casseb Oliveira, oftalmologista, CRM 11685 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Olga Ten Caten Pies, oftalmologista, CRM 12358 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 11 PA 02
+
+VII - membro: Raissa Tereza Casseb Oliveira, oftalmologista, CRM 11685 - PA;
+
+VIII - membro: Olga Ten Caten Pies, oftalmologista, CRM 12358 - PA.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 12 da Portaria nº 1.188/SAS/MS, de 31 de julho de 2018, publicada no Diário Oficial da União nº 148, de 2 de agosto de 2018, Seção 1, página 55, 56 e 57, o membro a seguir:
 
@@ -53,7 +59,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MATO GROSSO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 10 MT 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Ariane Alessio, oftalmologista, CRM 7012 - MT.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 10 MT 01
+
+VI - membro: Ariane Alessio, oftalmologista, CRM 7012 - MT.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada no art. 9º da Portaria nº 1.261/SAS/MS, de 9 de agosto de 2018, publicada no Diário Oficial da União nº 154, de 10 de agosto de 2018, Seção 1, página 119, o membro a seguir:
 
@@ -61,7 +69,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 18 MG 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Bárbara Soeiro Monteiro, oftalmologista, CRM 65160 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 18 MG 11
+
+IV - membro: Bárbara Soeiro Monteiro, oftalmologista, CRM 65160 - MG.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada no art. 7º da Portaria nº 1.026/SAES/MS, de 28 de outubro de 2020, publicada no Diário Oficial da União nº 223, de 23 de novembro de 2020, Seção 1, página 93, o membro a seguir:
 
@@ -69,7 +79,9 @@ RIM: 24.08
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 20 GO 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Waldir de Sousa, nefrologista, CRM 5608 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 20 GO 03
+
+IX - membro: Waldir de Sousa, nefrologista, CRM 5608 - GO.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

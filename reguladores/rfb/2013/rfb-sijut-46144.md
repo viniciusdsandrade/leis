@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46144/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46144/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46144"
-sha256_texto: "4a11d7b87f45142802ea958fb11ba2cf185a5c6d7d29555573f18ac2b9ff5708"
+sha256_texto: "8b5f6204617c44b2ab9b1655764a05a27de59e8a3927f5c491420284c481e3d1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VCP nº 11, de 18 de setembro de 2013
@@ -25,19 +25,72 @@ O Inspetor Chefe da Alfândega da Receita Federal do Brasil no Aeroporto Interna
 
 1\. Canceladas, no Registro de Ajudantes de Despachante Aduaneiro, em razão de inclusão no Registro de Despachantes Aduaneiros, as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>REGISTRO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO (PG) </p>    </td>   </tr>   <tr>    <td>    <p>08A-09.410 </p>    </td>    <td>    <p>ADRIANA SANTANA MARTIN DA SILVA </p>    </td>    <td>    <p>269.118.318-14 </p>    </td>    <td>    <p>10831.002754/2002-45 </p>    </td>   </tr>   <tr>    <td>    <p>08A-13.397 </p>    </td>    <td>    <p>ALESSANDRA TAMIE TANAKA AGUIAR </p>    </td>    <td>    <p>153.302.928-83 </p>    </td>    <td>    <p>19675.000344/2008-70 </p>    </td>   </tr>   <tr>    <td>    <p>08A-09.001 </p>    </td>    <td>    <p>ANA PAULA DOS ANJOS PADOVANI FANTINI </p>    </td>    <td>    <p>282.572.488-27 </p>    </td>    <td>    <p>10831.011805/2001-49 </p>    </td>   </tr>   <tr>    <td>    <p>08A-06.693 </p>    </td>    <td>    <p>ANDRE CARREIRO </p>    </td>    <td>    <p>284.125.508-54 </p>    </td>    <td>    <p>10831.003316/98-10 </p>    </td>   </tr>   <tr>    <td>    <p>08A-07.864 </p>    </td>    <td>    <p>ANDREA MARTINS CARREIRO </p>    </td>    <td>    <p>258.550.688-62 </p>    </td>    <td>    <p>10831.003583/2000-84 </p>    </td>   </tr>   <tr>    <td>    <p>08A-10.593 </p>    </td>    <td>    <p>DANIEL DE OLIVEIRA LEONARDO </p>    </td>    <td>    <p>188.070.158-89 </p>    </td>    <td>    <p>10831.006641/2004-81 </p>    </td>   </tr>   <tr>    <td>    <p>08A-10.338 </p>    </td>    <td>    <p>DIANA CRISTINA DA CRUZ DOS SANTOS </p>    </td>    <td>    <p>322.735.298-21 </p>    </td>    <td>    <p>10831.001403/2004-89 </p>    </td>   </tr>   <tr>    <td>    <p>08A-12.277 </p>    </td>    <td>    <p>GISLAYNE CRISTINA SILVA </p>    </td>    <td>    <p>360.140.848-19 </p>    </td>    <td>    <p>10831.000548/2007-13 </p>    </td>   </tr>   <tr>    <td>    <p>08A-02.116 </p>    </td>    <td>    <p>IVAN CARLOS DINAMARCO GUIMARAES </p>    </td>    <td>    <p>010.085.848-19 </p>    </td>    <td>    <p>10814.004019/94-02 </p>    </td>   </tr>   <tr>    <td>    <p>08A-14.323 </p>    </td>    <td>    <p>JULIANA ANDREZA FERNANDES MOREIRA </p>    </td>    <td>    <p>216.464.978-80 </p>    </td>    <td>    <p>10831.002277/2009-94 </p>    </td>   </tr>   <tr>    <td>    <p>08A-13.403 </p>    </td>    <td>    <p>LEANDRO PEDRO </p>    </td>    <td>    <p>328.213.828-80 </p>    </td>    <td>    <p>10831.004315/2008-62 </p>    </td>   </tr>   <tr>    <td>    <p>08A-14.096 </p>    </td>    <td>    <p>LEILA RIBEIRO SOARES </p>    </td>    <td>    <p>213.133.118-55 </p>    </td>    <td>    <p>10831.001328/2009-61 </p>    </td>   </tr>   <tr>    <td>    <p>08A-01.667 </p>    </td>    <td>    <p>LUIZ CARLOS FABIANI </p>    </td>    <td>    <p>150.336.968-40 </p>    </td>    <td>    <p>10831.000607/94-14 </p>    </td>   </tr>   <tr>    <td>    <p>08A-08.736 </p>    </td>    <td>    <p>MIQUEIAS DA SILVA BERTO </p>    </td>    <td>    <p>273.889.768-17 </p>    </td>    <td>    <p>10831.010046/2000-45 </p>    </td>   </tr>   <tr>    <td>    <p>08A-14.255 </p>    </td>    <td>    <p>THIAGO SOUZA JOAZEIRO </p>    </td>    <td>    <p>351.702.648-44 </p>    </td>    <td>    <p>10831.002191/2009-61 </p>    </td>   </tr>   <tr>    <td>    <p>08A-10.494 </p>    </td>    <td>    <p>VLAKSON MAURICIO DA SILVA SOUZA </p>    </td>    <td>    <p>268.629.848-02 </p>    </td>    <td>    <p>10814.001069/2004-71 </p>    </td>   </tr>   <tr>    <td>    <p>08A-13.417 </p>    </td>    <td>    <p>WELMAN RICARDO DE GOES </p>    </td>    <td>    <p>100.279.698-94 </p>    </td>    <td>    <p>10831.011967/2007-72 </p>    </td>   </tr>  </table>
+| REGISTRO | NOME | CPF | PROCESSO (PG) |
+| --- | --- | --- | --- |
+| 08A-09.410 | ADRIANA SANTANA MARTIN DA SILVA | 269.118.318-14 | 10831.002754/2002-45 |
+| 08A-13.397 | ALESSANDRA TAMIE TANAKA AGUIAR | 153.302.928-83 | 19675.000344/2008-70 |
+| 08A-09.001 | ANA PAULA DOS ANJOS PADOVANI FANTINI | 282.572.488-27 | 10831.011805/2001-49 |
+| 08A-06.693 | ANDRE CARREIRO | 284.125.508-54 | 10831.003316/98-10 |
+| 08A-07.864 | ANDREA MARTINS CARREIRO | 258.550.688-62 | 10831.003583/2000-84 |
+| 08A-10.593 | DANIEL DE OLIVEIRA LEONARDO | 188.070.158-89 | 10831.006641/2004-81 |
+| 08A-10.338 | DIANA CRISTINA DA CRUZ DOS SANTOS | 322.735.298-21 | 10831.001403/2004-89 |
+| 08A-12.277 | GISLAYNE CRISTINA SILVA | 360.140.848-19 | 10831.000548/2007-13 |
+| 08A-02.116 | IVAN CARLOS DINAMARCO GUIMARAES | 010.085.848-19 | 10814.004019/94-02 |
+| 08A-14.323 | JULIANA ANDREZA FERNANDES MOREIRA | 216.464.978-80 | 10831.002277/2009-94 |
+| 08A-13.403 | LEANDRO PEDRO | 328.213.828-80 | 10831.004315/2008-62 |
+| 08A-14.096 | LEILA RIBEIRO SOARES | 213.133.118-55 | 10831.001328/2009-61 |
+| 08A-01.667 | LUIZ CARLOS FABIANI | 150.336.968-40 | 10831.000607/94-14 |
+| 08A-08.736 | MIQUEIAS DA SILVA BERTO | 273.889.768-17 | 10831.010046/2000-45 |
+| 08A-14.255 | THIAGO SOUZA JOAZEIRO | 351.702.648-44 | 10831.002191/2009-61 |
+| 08A-10.494 | VLAKSON MAURICIO DA SILVA SOUZA | 268.629.848-02 | 10814.001069/2004-71 |
+| 08A-13.417 | WELMAN RICARDO DE GOES | 100.279.698-94 | 10831.011967/2007-72 |
 
 2\. Incluídas, no Registro de Despachantes Aduaneiros, Regulamento Aduaneiro baixado com o Decreto 6759/2009, com fundamento no artigo 810 do com a redação dada pelo Decreto 7213/2010, as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO (PG) </p>    </td>   </tr>   <tr>    <td>    <p>ADRIANA SANTANA MARTIN DA SILVA </p>    </td>    <td>    <p>269.118.318-14 </p>    </td>    <td>    <p>15924.720681/2011-42 </p>    </td>   </tr>   <tr>    <td>    <p>ALESSANDRA TAMIE TANAKA AGUIAR </p>    </td>    <td>    <p>153.302.928-83 </p>    </td>    <td>    <p>15924.720239/2011-16 </p>    </td>   </tr>   <tr>    <td>    <p>ANA PAULA DOS ANJOS PADOVANI FANTINI </p>    </td>    <td>    <p>282.572.488-27 </p>    </td>    <td>    <p>15924.720522/2011-48 </p>    </td>   </tr>   <tr>    <td>    <p>ANDRE CARREIRO </p>    </td>    <td>    <p>284.125.508-54 </p>    </td>    <td>    <p>15924.720569/2011-10 </p>    </td>   </tr>   <tr>    <td>    <p>ANDREA MARTINS CARREIRO </p>    </td>    <td>    <p>258.550.688-62 </p>    </td>    <td>    <p>15924.720557/2011-87 </p>    </td>   </tr>   <tr>    <td>    <p>DANIEL DE OLIVEIRA LEONARDO </p>    </td>    <td>    <p>188.070.158-89 </p>    </td>    <td>    <p>15924.720100/2012-53 </p>    </td>   </tr>   <tr>    <td>    <p>DIANA CRISTINA DA CRUZ DOS SANTOS </p>    </td>    <td>    <p>322.735.298-21 </p>    </td>    <td>    <p>15924.720212/2012-12 </p>    </td>   </tr>   <tr>    <td>    <p>GISLAYNE CRISTINA SILVA </p>    </td>    <td>    <p>360.140.848-19 </p>    </td>    <td>    <p>15924.720123/2012-68 </p>    </td>   </tr>   <tr>    <td>    <p>IVAN CARLOS DINAMARCO GUIMARAES </p>    </td>    <td>    <p>010.085.848-19 </p>    </td>    <td>    <p>15924.720134/2012-48 </p>    </td>   </tr>   <tr>    <td>    <p>JULIANA ANDREZA FERNANDES MOREIRA </p>    </td>    <td>    <p>216.464.978-80 </p>    </td>    <td>    <p>15924.720550/2011-65 </p>    </td>   </tr>   <tr>    <td>    <p>LEANDRO PEDRO </p>    </td>    <td>    <p>328.213.828-80 </p>    </td>    <td>    <p>15924.720197/2012-02 </p>    </td>   </tr>   <tr>    <td>    <p>LEILA RIBEIRO SOARES </p>    </td>    <td>    <p>213.133.118-55 </p>    </td>    <td>    <p>15924.720483/2011-89 </p>    </td>   </tr>   <tr>    <td>    <p>LUIZ CARLOS FABIANI </p>    </td>    <td>    <p>150.336.968-40 </p>    </td>    <td>    <p>10831.720288/2012-55 </p>    </td>   </tr>   <tr>    <td>    <p>MIQUEIAS DA SILVA BERTO </p>    </td>    <td>    <p>273.889.768-17 </p>    </td>    <td>    <p>15924.720122/2012-13 </p>    </td>   </tr>   <tr>    <td>    <p>THIAGO SOUZA JOAZEIRO </p>    </td>    <td>    <p>351.702.648-44 </p>    </td>    <td>    <p>15924.720498/2011-47 </p>    </td>   </tr>   <tr>    <td>    <p>VLAKSON MAURICIO DA SILVA SOUZA </p>    </td>    <td>    <p>268.629.848-02 </p>    </td>    <td>    <p>15924.720603/2011-48 </p>    </td>   </tr>   <tr>    <td>    <p>WELMAN RICARDO DE GOES </p>    </td>    <td>    <p>100.279.698-94 </p>    </td>    <td>    <p>15924.720256/2012-34 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO (PG) |
+| --- | --- | --- |
+| ADRIANA SANTANA MARTIN DA SILVA | 269.118.318-14 | 15924.720681/2011-42 |
+| ALESSANDRA TAMIE TANAKA AGUIAR | 153.302.928-83 | 15924.720239/2011-16 |
+| ANA PAULA DOS ANJOS PADOVANI FANTINI | 282.572.488-27 | 15924.720522/2011-48 |
+| ANDRE CARREIRO | 284.125.508-54 | 15924.720569/2011-10 |
+| ANDREA MARTINS CARREIRO | 258.550.688-62 | 15924.720557/2011-87 |
+| DANIEL DE OLIVEIRA LEONARDO | 188.070.158-89 | 15924.720100/2012-53 |
+| DIANA CRISTINA DA CRUZ DOS SANTOS | 322.735.298-21 | 15924.720212/2012-12 |
+| GISLAYNE CRISTINA SILVA | 360.140.848-19 | 15924.720123/2012-68 |
+| IVAN CARLOS DINAMARCO GUIMARAES | 010.085.848-19 | 15924.720134/2012-48 |
+| JULIANA ANDREZA FERNANDES MOREIRA | 216.464.978-80 | 15924.720550/2011-65 |
+| LEANDRO PEDRO | 328.213.828-80 | 15924.720197/2012-02 |
+| LEILA RIBEIRO SOARES | 213.133.118-55 | 15924.720483/2011-89 |
+| LUIZ CARLOS FABIANI | 150.336.968-40 | 10831.720288/2012-55 |
+| MIQUEIAS DA SILVA BERTO | 273.889.768-17 | 15924.720122/2012-13 |
+| THIAGO SOUZA JOAZEIRO | 351.702.648-44 | 15924.720498/2011-47 |
+| VLAKSON MAURICIO DA SILVA SOUZA | 268.629.848-02 | 15924.720603/2011-48 |
+| WELMAN RICARDO DE GOES | 100.279.698-94 | 15924.720256/2012-34 |
 
 3\. Incluídas, no Registro de Ajudantes de Despachante Aduaneiro, com fundamento no artigo 810 do Regulamento Aduaneiro baixado com o Decreto 6759/2009, com a redação dada pelo Decreto 7213/2010, as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO (PG) </p>    </td>   </tr>   <tr>    <td>    <p>ADRIANO ILEK </p>    </td>    <td>    <p>282.924.608-02 </p>    </td>    <td>    <p>15924.720551/2011-18 </p>    </td>   </tr>   <tr>    <td>    <p>BRUNO LILLA BARROSO </p>    </td>    <td>    <p>321.737.008-20 </p>    </td>    <td>    <p>15924.720529/2011-60 </p>    </td>   </tr>   <tr>    <td>    <p>CARLOS RODRIGUES MACHADO </p>    </td>    <td>    <p>280.178.688-80 </p>    </td>    <td>    <p>10831.720140/2012-11 </p>    </td>   </tr>   <tr>    <td>    <p>DRIELLY PRIETO DE MORAIS </p>    </td>    <td>    <p>372.877.478-20 </p>    </td>    <td>    <p>10831.720139/2012-96 </p>    </td>   </tr>   <tr>    <td>    <p>EVELINE REGIANE CANDIDO DIAS </p>    </td>    <td>    <p>380.953.368-82 </p>    </td>    <td>    <p>10831.720137/2012-05 </p>    </td>   </tr>   <tr>    <td>    <p>EVERTON LUIZ BRAGANTI </p>    </td>    <td>    <p>310.284.618-10 </p>    </td>    <td>    <p>10831.720142/2012-18 </p>    </td>   </tr>   <tr>    <td>    <p>FABIANA GOMES CANDIDO </p>    </td>    <td>    <p>341.869.078-54 </p>    </td>    <td>    <p>10831.720248/2012-11 </p>    </td>   </tr>   <tr>    <td>    <p>FABIANO GOMES DE MENDONCA </p>    </td>    <td>    <p>288.949.088-28 </p>    </td>    <td>    <p>10831.720143/2012-54 </p>    </td>   </tr>   <tr>    <td>    <p>LEANDRO BRANDT </p>    </td>    <td>    <p>356.320.958-86 </p>    </td>    <td>    <p>10831.720307/2012-43</p>    </td>   </tr>   <tr>    <td>    <p>MARCOS VINÍCIUS MARTINS </p>    </td>    <td>    <p>407.694.168-37 </p>    </td>    <td>    <p>10831.720144/2012-07 </p>    </td>   </tr>   <tr>    <td>    <p>PAULO CESAR DO VALE PONCIANO </p>    </td>    <td>    <p>338.596.118-10 </p>    </td>    <td>    <p>10831.720398/2012-17 </p>    </td>   </tr>   <tr>    <td>    <p>RODRIGO ANTONIO BRESSAM </p>    </td>    <td>    <p>407.800.508-00 </p>    </td>    <td>    <p>15924.720558/2011-21 </p>    </td>   </tr>   <tr>    <td>    <p>SERGIO APARECIDO EUFLAUSINO JUNIOR </p>    </td>    <td>    <p>216.140.808-95 </p>    </td>    <td>    <p>10831.720178/2012-93 </p>    </td>   </tr>   <tr>    <td>    <p>SONIA CRISTINE FAGUNDES DA SILVA </p>    </td>    <td>    <p>256.301.518-94 </p>    </td>    <td>    <p>10831.720249/2012-58 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO (PG) |
+| --- | --- | --- |
+| ADRIANO ILEK | 282.924.608-02 | 15924.720551/2011-18 |
+| BRUNO LILLA BARROSO | 321.737.008-20 | 15924.720529/2011-60 |
+| CARLOS RODRIGUES MACHADO | 280.178.688-80 | 10831.720140/2012-11 |
+| DRIELLY PRIETO DE MORAIS | 372.877.478-20 | 10831.720139/2012-96 |
+| EVELINE REGIANE CANDIDO DIAS | 380.953.368-82 | 10831.720137/2012-05 |
+| EVERTON LUIZ BRAGANTI | 310.284.618-10 | 10831.720142/2012-18 |
+| FABIANA GOMES CANDIDO | 341.869.078-54 | 10831.720248/2012-11 |
+| FABIANO GOMES DE MENDONCA | 288.949.088-28 | 10831.720143/2012-54 |
+| LEANDRO BRANDT | 356.320.958-86 | 10831.720307/2012-43 |
+| MARCOS VINÍCIUS MARTINS | 407.694.168-37 | 10831.720144/2012-07 |
+| PAULO CESAR DO VALE PONCIANO | 338.596.118-10 | 10831.720398/2012-17 |
+| RODRIGO ANTONIO BRESSAM | 407.800.508-00 | 15924.720558/2011-21 |
+| SERGIO APARECIDO EUFLAUSINO JUNIOR | 216.140.808-95 | 10831.720178/2012-93 |
+| SONIA CRISTINE FAGUNDES DA SILVA | 256.301.518-94 | 10831.720249/2012-58 |
 
 4\. Excluída, no Registro de Despachantes Aduaneiros, a pedido do interessado, conforme processo 10831.720698/2013-87, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>REGISTRO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO (PG) </p>    </td>   </tr>   <tr>    <td>    <p>08D-01.894 </p>    </td>    <td>    <p>SIDNEI BRAGA DE ARAÚJO </p>    </td>    <td>    <p>516.032.098-91 </p>    </td>    <td>    <p>10831.001096/92-41 </p>    </td>   </tr>  </table>
+| REGISTRO | NOME | CPF | PROCESSO (PG) |
+| --- | --- | --- | --- |
+| 08D-01.894 | SIDNEI BRAGA DE ARAÚJO | 516.032.098-91 | 10831.001096/92-41 |
 
 5\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União. Os profissionais ora nomeados deverão realizar os procedimentos de inclusão no sistema informatizado de que trata a IN/SRF 1273/2012, publicada no DOU de 08/06/2012.
 

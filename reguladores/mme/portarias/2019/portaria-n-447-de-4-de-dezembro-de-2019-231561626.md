@@ -115,4 +115,20 @@ MARISETE FÁTIMA DADALD PEREIRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: José Roberto Montenegro Faro</p></td><td><p>CPF: 308.353.484-15</p></td></tr><tr><td><p>Responsável técnico: Manoel Vieira Sobrinho</p></td><td><p>CPF: 166.248.744-49</p></td></tr><tr><td><p>Contador: Albérico D'Able Silva</p></td><td><p>CPF: 031.317.614-07</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>59.348.290,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>99.792.820,00</p></td></tr><tr><td><p>Outros</p></td><td><p>19.564.810,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>178.705.920,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>53.858.580,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>96.150.380,00</p></td></tr><tr><td><p>Outros</p></td><td><p>19.564.810,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>169.573.770,00</p></td></tr><tr><td><p>Período de execução do projeto: De 29 de junho de 2021 a 29 de dezembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: José Roberto Montenegro Faro | CPF: 308.353.484-15 |
+| Responsável técnico: Manoel Vieira Sobrinho | CPF: 166.248.744-49 |
+| Contador: Albérico D'Able Silva | CPF: 031.317.614-07 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 59.348.290,00 |
+| Serviços | 99.792.820,00 |
+| Outros | 19.564.810,00 |
+| Total (1) | 178.705.920,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 53.858.580,00 |
+| Serviços | 96.150.380,00 |
+| Outros | 19.564.810,00 |
+| Total (2) | 169.573.770,00 |
+| Período de execução do projeto: De 29 de junho de 2021 a 29 de dezembro de 2022. |  |

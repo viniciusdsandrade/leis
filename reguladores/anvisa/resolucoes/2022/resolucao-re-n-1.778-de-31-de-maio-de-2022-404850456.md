@@ -27,4 +27,6 @@ PATRICIA KOTT TOMAZETT
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº de Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da petição/Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Exclusão</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08.190.722/0001-68</p></td>      <td rowspan="1" colspan="1"><p>25351.311572/2021-03</p></td>      <td rowspan="1" colspan="1"><p>3649717/21-7</p></td>      <td rowspan="1" colspan="1"><p><strong>2730797/22-0</strong></p></td>      <td rowspan="1" colspan="1"><p>10818 - ENSAIOS CLÍNICOS - Modificação de DDCM - Inclusão de protocolo de ensaio clínico não previsto no plano inicial de desenvolvimento</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº de Processo** | **Expediente da petição/Processo** | **Expediente do Pedido de Exclusão** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| 08.190.722/0001-68 | 25351.311572/2021-03 | 3649717/21-7 | **2730797/22-0** | 10818 - ENSAIOS CLÍNICOS - Modificação de DDCM - Inclusão de protocolo de ensaio clínico não previsto no plano inicial de desenvolvimento |

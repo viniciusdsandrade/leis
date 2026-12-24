@@ -61,11 +61,56 @@ Versão 5.0
 
 CONTROLE DE ALTERAÇÕES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ato que aprovou a alteração</p></td>      <td rowspan="1" colspan="1"><p>Item alterado</p></td>      <td rowspan="1" colspan="1"><p>Descrição da alteração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN ITI nº 22, de 23.03.2022</p><p>Versão 5.0</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Revisão e consolidação conforme o Decreto nº 10.139, de 28 de novembro de 2019.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN nº 08, de 31.10.2019.</p><p>Versão 4.2</p></td>      <td rowspan="1" colspan="1"><p>Item 2 (tabelas)</p></td>      <td rowspan="1" colspan="1"><p>Retira dos Algoritmos e Suítes de Assinatura a função hash SHA-1 e os algoritmos criptográficos RSA 1024 bits para certificados de usuário final e RSA 2048 bits para certificados de AC.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN nº 15, de 26.11.2018.</p><p>Versão 4.1</p></td>      <td rowspan="1" colspan="1"><p>Item 2 (tabelas)</p></td>      <td rowspan="1" colspan="1"><p>Atualização dos Algoritmos e das Suítes de Assinatura e define parâmetros para a curva E521.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN nº 14, de 09.11. 2018.</p><p>Versão 4.0</p></td>      <td rowspan="1" colspan="1"><p>Item 2 (tabelas)</p></td>      <td rowspan="1" colspan="1"><p>Regulamenta novas curvas elípticas e algoritmos de resumo (hash).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução nº 123, de 06.07.2017</p><p>Versão 3.2</p></td>      <td rowspan="1" colspan="1"><p>Item 3 (tabela)</p></td>      <td rowspan="1" colspan="1"><p>Atualiza tabela com padrões mínimos a serem empregados nos hardwares criptográficos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN nº 01, de 31.03.2016.</p><p>Versão 3.1</p></td>      <td rowspan="1" colspan="1"><p>Tabela - Geração de Chaves Simétricas de AC.</p></td>      <td rowspan="1" colspan="1"><p>Gerenciamento de IDN - PSBio.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução nº 115, de 11.11.2015.</p><p>Versão 3.0</p></td>      <td rowspan="1" colspan="1"><p>Tabela - Geração de Chaves Assimétricas de Usuário Final</p></td>      <td rowspan="1" colspan="1"><p>Criação de Política de Certificado A CF - e - SAT.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN nº 03, de 25.08.2015</p><p>Versão 2.6</p></td>      <td rowspan="1" colspan="1"><p>Item 2, tabela Padrões de Assinatura ICP-Brasil.</p><p>Item 2, tabela Geração de Chaves Assimétricas</p></td>      <td rowspan="1" colspan="1"><p>Regulamentação PAdES.</p><p>Ajuste no texto de algoritmos obrigatórios.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN nº 03, de 10.07.2014</p><p>Versão 2.5</p></td>      <td rowspan="1" colspan="1"><p>Acrescenta NOTA (1) às tabelas referentes a geração de chaves assimétricas, do item 2, do DOC-ICP-01.01, versão 2.4.</p></td>      <td rowspan="1" colspan="1"><p>Esclarece a manutenção de SHA1 e tamanho de chaves RSA para preservar compatibilidade de certificados anteriores a 2012.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN nº 01, de 04.06.2014</p><p>Versão 2.4</p></td>      <td rowspan="1" colspan="1"><p>Tabelas de Geração de Chaves Assimétricas de AC e de usuário final (pág. 4).</p></td>      <td rowspan="1" colspan="1"><p>Substituição das Curvas Elípticas NIST pelo ECC<em>Brainpool</em>.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução nº 89, de 05.07.2012</p><p>Versão 2.3</p></td>      <td rowspan="1" colspan="1"><p>Substitui s NOTA (4) e acrescenta-se a NOTA (5) ao item 3, do DOC-ICP-01.01, versão 2.2</p></td>      <td rowspan="1" colspan="1"><p>Estabelece condição transitória para o requisito de obrigatoriedade de homologação ICP-BRASIL para equipamentos de certificação digital.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução nº 85, de 09.11.2011</p><p>Versão 2.2</p></td>      <td rowspan="1" colspan="1"><p>Acrescenta as NOTAS (3) e (4) ao item 3, do DOC-ICP-01.01, versão 2.1</p></td>      <td rowspan="1" colspan="1"><p>Estabelece condição transitória para o requisito de obrigatoriedade de homologação ICP-BRASIL para equipamentos de certificação digital.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN nº 08, de 01.10.2010</p><p>Versão 2.1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Aprova e autoriza a disponibilização no sítio do ITI, os documentos DOC-ICP-01.01 em sua Versão 2.1; DOC-ICP-10.02 em sua Versão 3.0; DOC-ICP-10.07 em sua Versão 1.0.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução nº 65, de 09.06.2009</p><p>Versão 2.0</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Aprova a versão 2.0 do documento Padrões e Algorítimos Criptografados da ICP-BRASIL, e o plano de migração relacionado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN nº 3, de 22.10.2008</p><p>Versão 1.1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Altera o documento Padrões e Algorítimos Criptografados da ICP-BRASIL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN nº 4, de 18.05.2006</p><p>Versão 1.0</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Aprova a versão 1.0 do documento Padrões e Algorítimos Criptografados da ICP-BRASIL</p></td>     </tr>    </tbody>   </table>
+| Ato que aprovou a alteração | Item alterado | Descrição da alteração |
+| --- | --- | --- |
+| IN ITI nº 22, de 23.03.2022<br>Versão 5.0 |  | Revisão e consolidação conforme o Decreto nº 10.139, de 28 de novembro de 2019. |
+| IN nº 08, de 31.10.2019.<br>Versão 4.2 | Item 2 (tabelas) | Retira dos Algoritmos e Suítes de Assinatura a função hash SHA-1 e os algoritmos criptográficos RSA 1024 bits para certificados de usuário final e RSA 2048 bits para certificados de AC. |
+| IN nº 15, de 26.11.2018.<br>Versão 4.1 | Item 2 (tabelas) | Atualização dos Algoritmos e das Suítes de Assinatura e define parâmetros para a curva E521. |
+| IN nº 14, de 09.11. 2018.<br>Versão 4.0 | Item 2 (tabelas) | Regulamenta novas curvas elípticas e algoritmos de resumo (hash). |
+| Resolução nº 123, de 06.07.2017<br>Versão 3.2 | Item 3 (tabela) | Atualiza tabela com padrões mínimos a serem empregados nos hardwares criptográficos. |
+| IN nº 01, de 31.03.2016.<br>Versão 3.1 | Tabela - Geração de Chaves Simétricas de AC. | Gerenciamento de IDN - PSBio. |
+| Resolução nº 115, de 11.11.2015.<br>Versão 3.0 | Tabela - Geração de Chaves Assimétricas de Usuário Final | Criação de Política de Certificado A CF - e - SAT. |
+| IN nº 03, de 25.08.2015<br>Versão 2.6 | Item 2, tabela Padrões de Assinatura ICP-Brasil.<br>Item 2, tabela Geração de Chaves Assimétricas | Regulamentação PAdES.<br>Ajuste no texto de algoritmos obrigatórios. |
+| IN nº 03, de 10.07.2014<br>Versão 2.5 | Acrescenta NOTA (1) às tabelas referentes a geração de chaves assimétricas, do item 2, do DOC-ICP-01.01, versão 2.4. | Esclarece a manutenção de SHA1 e tamanho de chaves RSA para preservar compatibilidade de certificados anteriores a 2012. |
+| IN nº 01, de 04.06.2014<br>Versão 2.4 | Tabelas de Geração de Chaves Assimétricas de AC e de usuário final (pág. 4). | Substituição das Curvas Elípticas NIST pelo ECC*Brainpool*. |
+| Resolução nº 89, de 05.07.2012<br>Versão 2.3 | Substitui s NOTA (4) e acrescenta-se a NOTA (5) ao item 3, do DOC-ICP-01.01, versão 2.2 | Estabelece condição transitória para o requisito de obrigatoriedade de homologação ICP-BRASIL para equipamentos de certificação digital. |
+| Resolução nº 85, de 09.11.2011<br>Versão 2.2 | Acrescenta as NOTAS (3) e (4) ao item 3, do DOC-ICP-01.01, versão 2.1 | Estabelece condição transitória para o requisito de obrigatoriedade de homologação ICP-BRASIL para equipamentos de certificação digital. |
+| IN nº 08, de 01.10.2010<br>Versão 2.1 |  | Aprova e autoriza a disponibilização no sítio do ITI, os documentos DOC-ICP-01.01 em sua Versão 2.1; DOC-ICP-10.02 em sua Versão 3.0; DOC-ICP-10.07 em sua Versão 1.0. |
+| Resolução nº 65, de 09.06.2009<br>Versão 2.0 |  | Aprova a versão 2.0 do documento Padrões e Algorítimos Criptografados da ICP-BRASIL, e o plano de migração relacionado. |
+| IN nº 3, de 22.10.2008<br>Versão 1.1 |  | Altera o documento Padrões e Algorítimos Criptografados da ICP-BRASIL |
+| IN nº 4, de 18.05.2006<br>Versão 1.0 |  | Aprova a versão 1.0 do documento Padrões e Algorítimos Criptografados da ICP-BRASIL |
 
 LISTA DE SIGLAS E ACRÔNIMOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>Autoridade Certificadora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC Raiz</p></td>      <td rowspan="1" colspan="1"><p>Autoridade Certificadora Raiz da ICP-Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AR</p></td>      <td rowspan="1" colspan="1"><p>Autoridade de Registro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAdES</p></td>      <td rowspan="1" colspan="1"><p><em>CMS Advanced Eletronic Signature</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBC</p></td>      <td rowspan="1" colspan="1"><p>Cipher Block Chaining</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CF-e</p></td>      <td rowspan="1" colspan="1"><p>Cupom Fiscal Eletrônico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DOC-ICP</p></td>      <td rowspan="1" colspan="1"><p>Documentos Principais da ICP-Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ECC</p></td>      <td rowspan="1" colspan="1"><p>Elliptic Curve Cryptography</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ECDH</p></td>      <td rowspan="1" colspan="1"><p>Elliptic Curve Diffie-Hellman</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ECMQV</p></td>      <td rowspan="1" colspan="1"><p>Elliptic Curve Menezes-Qu-Vanstone</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GCM</p></td>      <td rowspan="1" colspan="1"><p>Galois/Counter Mode</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>Infraestrutura de Chaves Públicas Brasileira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IDN</p></td>      <td rowspan="1" colspan="1"><p>Identificador de Registro Biométrico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INMETRO</p></td>      <td rowspan="1" colspan="1"><p>Instituto Nacional de Metrologia, Qualidade e Tecnologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LEA</p></td>      <td rowspan="1" colspan="1"><p>Laboratórios de Ensaios e Auditoria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NIST</p></td>      <td rowspan="1" colspan="1"><p>National Institute of Standards and Technology</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NSH</p></td>      <td rowspan="1" colspan="1"><p>Níveis de Segurança e Homologação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OCSP</p></td>      <td rowspan="1" colspan="1"><p>On-line Certificate Status Protocol</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAdES</p></td>      <td rowspan="1" colspan="1"><p>PDF Advanced Eletronic Signature</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PKCS</p></td>      <td rowspan="1" colspan="1"><p>Public Key Cryptgraphy Standards</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PSS</p></td>      <td rowspan="1" colspan="1"><p>Prestador de Serviço de Suporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RFC</p></td>      <td rowspan="1" colspan="1"><p>Request For Comments</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RSA</p></td>      <td rowspan="1" colspan="1"><p>Rivest, Shamir and Adleman Algorithm</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SAT</p></td>      <td rowspan="1" colspan="1"><p>Sistema de Autenticação e Transmissão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SHA</p></td>      <td rowspan="1" colspan="1"><p>Secure Hash Algorithm</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SHAKE</p></td>      <td rowspan="1" colspan="1"><p>Secure Hash Algorithm and Keccak</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XAdES</p></td>      <td rowspan="1" colspan="1"><p>XML Advanced Eletronic Signature</p></td>     </tr>    </tbody>   </table>
+| SIGLA | DESCRIÇÃO |
+| --- | --- |
+| AC | Autoridade Certificadora |
+| AC Raiz | Autoridade Certificadora Raiz da ICP-Brasil |
+| AR | Autoridade de Registro |
+| CAdES | *CMS Advanced Eletronic Signature* |
+| CBC | Cipher Block Chaining |
+| CF-e | Cupom Fiscal Eletrônico |
+| DOC-ICP | Documentos Principais da ICP-Brasil |
+| ECC | Elliptic Curve Cryptography |
+| ECDH | Elliptic Curve Diffie-Hellman |
+| ECMQV | Elliptic Curve Menezes-Qu-Vanstone |
+| GCM | Galois/Counter Mode |
+| ICP-Brasil | Infraestrutura de Chaves Públicas Brasileira |
+| IDN | Identificador de Registro Biométrico |
+| INMETRO | Instituto Nacional de Metrologia, Qualidade e Tecnologia |
+| LEA | Laboratórios de Ensaios e Auditoria |
+| NIST | National Institute of Standards and Technology |
+| NSH | Níveis de Segurança e Homologação |
+| OCSP | On-line Certificate Status Protocol |
+| PAdES | PDF Advanced Eletronic Signature |
+| PKCS | Public Key Cryptgraphy Standards |
+| PSS | Prestador de Serviço de Suporte |
+| RFC | Request For Comments |
+| RSA | Rivest, Shamir and Adleman Algorithm |
+| SAT | Sistema de Autenticação e Transmissão |
+| SHA | Secure Hash Algorithm |
+| SHAKE | Secure Hash Algorithm and Keccak |
+| XAdES | XML Advanced Eletronic Signature |
 
 1 INTRODUÇÃO
 
@@ -87,33 +132,141 @@ e) autenticação com certificados digitais.
 
 2.1 Este item relaciona os principais procedimentos que envolvem criptografia, no âmbito da ICP-Brasil, com os algoritmos e parâmetros que devem ser utilizados, obrigatoriamente, para sua execução e também com os documentos normativos que tratam desses procedimentos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Solicitação de Certificados à AC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Normativo ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-01 - item 4.2.1.2</p><p>DOC-ICP-01 - item 6.1.3.1</p><p>DOC-ICP-04 - item 6.1.3</p><p>DOC-ICP-05 - item 4.1.1.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Formato</p></td>      <td rowspan="1" colspan="1"><p>Padrão PKCS#10</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Solicitação de Certificados à AC</td></tr>
+<tr><td>Normativo ICP-Brasil</td><td>DOC-ICP-01 - item 4.2.1.2<br>DOC-ICP-01 - item 6.1.3.1<br>DOC-ICP-04 - item 6.1.3<br>DOC-ICP-05 - item 4.1.1.3</td></tr>
+<tr><td>Formato</td><td>Padrão PKCS#10</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Entrega de Certificados Emitidos pela AC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Normativo ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-01 - item 4.3.1.7</p><p>DOC-ICP-01 - item 6.1.4.1</p><p>DOC-ICP-04 - item 6.1.4</p><p>DOC-ICP-05 - item 6.1.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Formato</p></td>      <td rowspan="1" colspan="1"><p>Padrão PKCS#7</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Entrega de Certificados Emitidos pela AC</td></tr>
+<tr><td>Normativo ICP-Brasil</td><td>DOC-ICP-01 - item 4.3.1.7<br>DOC-ICP-01 - item 6.1.4.1<br>DOC-ICP-04 - item 6.1.4<br>DOC-ICP-05 - item 6.1.4</td></tr>
+<tr><td>Formato</td><td>Padrão PKCS#7</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Geração de Chaves Assimétricas de AC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Normativo ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-01 - item 6.1.1.3</p><p>DOC-ICP-04 - item 6.1.1.3</p><p>DOC-ICP-01 - item 6.1.5</p><p>DOC-ICP-05 - item 6.1.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Algoritmo</p></td>      <td rowspan="1" colspan="1"><p>RSA ou ECC-Brainpool (conforme RFC 5639) ou Ed448-Goldilocks (PureEdDSA e HashEdDSA, conforme RFC 8032) ou E-521 (Conforme parâmetros da curva estabelecidos neste DOC-ICP-01.01, PureEdDSA e HashEdDSA, conforme RFC 8032).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tamanho de chave</p></td>      <td rowspan="1" colspan="1"><p>RSA 4096 ou brainpoolP512r1 ou Ed448 (448 bits) ou E-521 (521 bits).</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Geração de Chaves Assimétricas de AC</td></tr>
+<tr><td>Normativo ICP-Brasil</td><td>DOC-ICP-01 - item 6.1.1.3<br>DOC-ICP-04 - item 6.1.1.3<br>DOC-ICP-01 - item 6.1.5<br>DOC-ICP-05 - item 6.1.5</td></tr>
+<tr><td>Algoritmo</td><td>RSA ou ECC-Brainpool (conforme RFC 5639) ou Ed448-Goldilocks (PureEdDSA e HashEdDSA, conforme RFC 8032) ou E-521 (Conforme parâmetros da curva estabelecidos neste DOC-ICP-01.01, PureEdDSA e HashEdDSA, conforme RFC 8032).</td></tr>
+<tr><td>Tamanho de chave</td><td>RSA 4096 ou brainpoolP512r1 ou Ed448 (448 bits) ou E-521 (521 bits).</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Geração de Chaves Assimétricas de Usuário Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Normativo ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-04 - item 6.1.5.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Algoritmo</p></td>      <td rowspan="1" colspan="1"><p>RSA ou ECC-Brainpool (conforme RFC 5639) ou Curve25519 (Conforme RFC 7748) ou Ed25519 (PureEdDSA e HashEdDSA, conforme RFC 8032) ou Ed448-Goldilocks (PureEdDSA e HashEdDSA, conforme RFC 8032) ou E-521 (Conforme parâmetros da curva estabelecidos neste DOC-ICP-01.01, PureEdDSA e HashEdDSA, conforme RFC 8032).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tamanho de chave A1, A2, A3, A CF-e-SAT, S1, S2, S3, T3, OM-BR</p></td>      <td rowspan="1" colspan="1"><p>RSA 2048 ou brainpoolP256r1 ou Curve25519 (256 bits) ou Ed25519 (256 bits) ou Ed448 (448 bits) ou E-521 (521 bits)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tamanho da chave A4, S4, T4</p></td>      <td rowspan="1" colspan="1"><p>RSA 2048 ou RSA 4096 ou brainpoolP512r1 ou Curve25519 (256 bits) ou Ed25519 (256 bits) ou Ed448 (448 bits) ou E-521 (521 bits)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Geração de Chaves Assimétricas de Usuário Final</td></tr>
+<tr><td>Normativo ICP-Brasil</td><td>DOC-ICP-04 - item 6.1.5.2</td></tr>
+<tr><td>Algoritmo</td><td>RSA ou ECC-Brainpool (conforme RFC 5639) ou Curve25519 (Conforme RFC 7748) ou Ed25519 (PureEdDSA e HashEdDSA, conforme RFC 8032) ou Ed448-Goldilocks (PureEdDSA e HashEdDSA, conforme RFC 8032) ou E-521 (Conforme parâmetros da curva estabelecidos neste DOC-ICP-01.01, PureEdDSA e HashEdDSA, conforme RFC 8032).</td></tr>
+<tr><td>Tamanho de chave A1, A2, A3, A CF-e-SAT, S1, S2, S3, T3, OM-BR</td><td>RSA 2048 ou brainpoolP256r1 ou Curve25519 (256 bits) ou Ed25519 (256 bits) ou Ed448 (448 bits) ou E-521 (521 bits)</td></tr>
+<tr><td>Tamanho da chave A4, S4, T4</td><td>RSA 2048 ou RSA 4096 ou brainpoolP512r1 ou Curve25519 (256 bits) ou Ed25519 (256 bits) ou Ed448 (448 bits) ou E-521 (521 bits)</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Assinatura de Certificados de AC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Normativo ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-01 - item 7.1.3</p><p>DOC-ICP-05 - item 7.1.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suíte de Assinatura</p></td>      <td rowspan="1" colspan="1"><p>sha512WithRSAEncryption</p><p>sha512WithECDSAEncryption</p><p>id-Ed448, id-Ed521</p><p>id-Ed448ph, id-Ed521ph</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Assinatura de Certificados de AC</td></tr>
+<tr><td>Normativo ICP-Brasil</td><td>DOC-ICP-01 - item 7.1.3<br>DOC-ICP-05 - item 7.1.3</td></tr>
+<tr><td>Suíte de Assinatura</td><td>sha512WithRSAEncryption<br>sha512WithECDSAEncryption<br>id-Ed448, id-Ed521<br>id-Ed448ph, id-Ed521ph</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Assinatura de Certificados de Usuário Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Normativo ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-04 - item 7.1.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>sha256WithRSAEncryption</p><p>sha256WithECDSAEncryptin</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suíte de Assinatura</p></td>      <td rowspan="1" colspan="1"><p>sha512WithRSAEncryption</p><p>sha512WithECDSAEncryption</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>id-Ed25519, id-Ed448, id-Ed521</p><p>id-Ed25519ph, id-Ed448ph, id-Ed521ph</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Assinatura de Certificados de Usuário Final</td></tr>
+<tr><td>Normativo ICP-Brasil</td><td>DOC-ICP-04 - item 7.1.3</td></tr>
+<tr><td></td><td>sha256WithRSAEncryption<br>sha256WithECDSAEncryptin</td></tr>
+<tr><td>Suíte de Assinatura</td><td>sha512WithRSAEncryption<br>sha512WithECDSAEncryption</td></tr>
+<tr><td></td><td>id-Ed25519, id-Ed448, id-Ed521<br>id-Ed25519ph, id-Ed448ph, id-Ed521ph</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Assinatura de Listas de Certificados Revogados e Respostas OCSP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Normativo ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-01 - item 7.3</p><p>DOC-ICP-04 - item 7.3</p><p>DOC-ICP-05 - item 7.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>sha256WithRSAEncryption</p><p>sha256WithECDSAEncryption</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Algoritmo de Assinatura</p></td>      <td rowspan="1" colspan="1"><p>sha512WithRSAEncryption</p><p>sha512WithECDSAEncryption</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>id-Ed448, id-Ed521</p><p>id-Ed448ph, id-Ed521ph</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Assinatura de Listas de Certificados Revogados e Respostas OCSP</td></tr>
+<tr><td>Normativo ICP-Brasil</td><td>DOC-ICP-01 - item 7.3<br>DOC-ICP-04 - item 7.3<br>DOC-ICP-05 - item 7.3</td></tr>
+<tr><td></td><td>sha256WithRSAEncryption<br>sha256WithECDSAEncryption</td></tr>
+<tr><td>Algoritmo de Assinatura</td><td>sha512WithRSAEncryption<br>sha512WithECDSAEncryption</td></tr>
+<tr><td></td><td>id-Ed448, id-Ed521<br>id-Ed448ph, id-Ed521ph</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Guarda da Chave Privada da Entidade Titular e de seu Backup</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Normativo ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-04 - item 6.1.1.4</p><p>DOC-ICP-04 - item 6.2.4.3</p><p>DOC-ICP-05 - item 6.2.4.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Algoritmo e Tamanho de chave</p></td>      <td rowspan="1" colspan="1"><p>3DES - 112 bits</p><p>AES - 128 ou 256 bits</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modo de operação</p></td>      <td rowspan="1" colspan="1"><p>CBC ou GCM</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Guarda da Chave Privada da Entidade Titular e de seu Backup</td></tr>
+<tr><td>Normativo ICP-Brasil</td><td>DOC-ICP-04 - item 6.1.1.4<br>DOC-ICP-04 - item 6.2.4.3<br>DOC-ICP-05 - item 6.2.4.4</td></tr>
+<tr><td>Algoritmo e Tamanho de chave</td><td>3DES - 112 bits<br>AES - 128 ou 256 bits</td></tr>
+<tr><td>Modo de operação</td><td>CBC ou GCM</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Assinaturas Digitais ICP-Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Normativo ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-15, item 6.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Função resumo</p></td>      <td rowspan="1" colspan="1"><p>SHA - 1</p><p>SHA - 256</p><p>SHA - 512</p><p>SHAKE - 256</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>sha256WithRSAEncryption</p><p>sha256WithECDSAEncryption</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suíte de Assinatura</p></td>      <td rowspan="1" colspan="1"><p>sha512WithRSAEncryption</p><p>sha512WithECDSAEncryption</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>id-Ed25519, id-Ed448, id-Ed521</p><p>id-Ed25519ph, id-Ed448ph, id-Ed521ph</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Assinaturas Digitais ICP-Brasil</td></tr>
+<tr><td>Normativo ICP-Brasil</td><td>DOC-ICP-15, item 6.1</td></tr>
+<tr><td>Função resumo</td><td>SHA - 1<br>SHA - 256<br>SHA - 512<br>SHAKE - 256</td></tr>
+<tr><td></td><td>sha256WithRSAEncryption<br>sha256WithECDSAEncryption</td></tr>
+<tr><td>Suíte de Assinatura</td><td>sha512WithRSAEncryption<br>sha512WithECDSAEncryption</td></tr>
+<tr><td></td><td>id-Ed25519, id-Ed448, id-Ed521<br>id-Ed25519ph, id-Ed448ph, id-Ed521ph</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Assinatura de Pedidos e Respostas de Carimbos do Tempo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Normativo ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-12, item 7.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Função resumo</p></td>      <td rowspan="1" colspan="1"><p>SHA - 1</p><p>SHA - 256</p><p>SHA - 512</p><p>SHAKE - 256</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>sha256WithRSAEncryption</p><p>sha256WithECDSAEncryption</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suíte de Assinatura</p></td>      <td rowspan="1" colspan="1"><p>sha512WithRSAEncryption</p><p>sha512WithECDSAEncryption</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>id-Ed25519, id-Ed448, id-Ed521</p><p>id-Ed25519ph, id-Ed448ph, id-Ed521ph</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Assinatura de Pedidos e Respostas de Carimbos do Tempo</td></tr>
+<tr><td>Normativo ICP-Brasil</td><td>DOC-ICP-12, item 7.2</td></tr>
+<tr><td>Função resumo</td><td>SHA - 1<br>SHA - 256<br>SHA - 512<br>SHAKE - 256</td></tr>
+<tr><td></td><td>sha256WithRSAEncryption<br>sha256WithECDSAEncryption</td></tr>
+<tr><td>Suíte de Assinatura</td><td>sha512WithRSAEncryption<br>sha512WithECDSAEncryption</td></tr>
+<tr><td></td><td>id-Ed25519, id-Ed448, id-Ed521<br>id-Ed25519ph, id-Ed448ph, id-Ed521ph</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Esquemas de Acordos de Chaves</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ECDH256 ou ECMQV256</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ECDH512 ou ECMQV512</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ECDHE X25519</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ECDHE X448</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RSA 2048</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RSA 4096</p></td>     </tr>    </tbody>   </table>
+Esquemas de Acordos de Chaves
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Esquema de Envelopes Criptográficos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3desWithRSA2048Encryption</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>aes128WithRSA2048Encryption</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>aes256WithRSA4096Encryption</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>aes128WithECIES256Encryption</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>aes256WithECIES512Encryption</p></td>     </tr>    </tbody>   </table>
+ECDH256 ou ECMQV256
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Geração de Chaves Simétricas para IDN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Normativo ICP-Brasil</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-05-04 - item 1.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Algoritmo e Tamanho de chave</p></td>      <td rowspan="1" colspan="1"><p>AES - 256 bits</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modo de operação</p></td>      <td rowspan="1" colspan="1"><p>CBC</p></td>     </tr>    </tbody>   </table>
+ECDH512 ou ECMQV512
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Parâmetros para a curva E521</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parâmetros</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>p</p></td>      <td rowspan="1" colspan="1"><p>p da E-521 (i.e., 2^521 - 1)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b</p></td>      <td rowspan="1" colspan="1"><p>528</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Codificação do GF(p)</p></td>      <td rowspan="1" colspan="1"><p>527-bit codificação little-endian de {0, 1, ..., p-1}</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>H(x)</p></td>      <td rowspan="1" colspan="1"><p>SHAKE256(dom5(phflag,context)||x, 132)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>phflag</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c</p></td>      <td rowspan="1" colspan="1"><p>logaritmo base 2 do cofator da E-521 (i.e., 2)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n</p></td>      <td rowspan="1" colspan="1"><p>520</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d</p></td>      <td rowspan="1" colspan="1"><p>d da E-521(i.e., -376014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>(X(P),Y(P)) da E-521 (i.e., (15710548 9418499538753593974</p><p>9894317568645297350402905821437625 1811523049943811</p><p>8852963259119606760410077267392791511 426719338990</p><p>5003276673749012051148356041324, 12))</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>L</p></td>      <td rowspan="1" colspan="1"><p>ordem da E-521 (i.e., 171619941503265242874 5475199770</p><p>3483043173588250358263523486158647963857958 49413</p><p>675475876651663657849636693659065234142604319282 948702542317993421293670108523)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PH(x)</p></td>      <td rowspan="1" colspan="1"><p>x (i.e., a função identidade)</p></td>     </tr>    </tbody>   </table>
+ECDHE X25519
+
+ECDHE X448
+
+RSA 2048
+
+RSA 4096
+
+Esquema de Envelopes Criptográficos
+
+3desWithRSA2048Encryption
+
+aes128WithRSA2048Encryption
+
+aes256WithRSA4096Encryption
+
+aes128WithECIES256Encryption
+
+aes256WithECIES512Encryption
+
+<table>
+<tr></tr>
+<tr><td colspan="2">Geração de Chaves Simétricas para IDN</td></tr>
+<tr><td>Normativo ICP-Brasil</td><td>DOC-ICP-05-04 - item 1.1</td></tr>
+<tr><td>Algoritmo e Tamanho de chave</td><td>AES - 256 bits</td></tr>
+<tr><td>Modo de operação</td><td>CBC</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td colspan="2">Parâmetros para a curva E521</td></tr>
+<tr><td>Parâmetros</td><td>Valor</td></tr>
+<tr><td>p</td><td>p da E-521 (i.e., 2^521 - 1)</td></tr>
+<tr><td>b</td><td>528</td></tr>
+<tr><td>Codificação do GF(p)</td><td>527-bit codificação little-endian de {0, 1, ..., p-1}</td></tr>
+<tr><td>H(x)</td><td>SHAKE256(dom5(phflag,context)||x, 132)</td></tr>
+<tr><td>phflag</td><td>0</td></tr>
+<tr><td>c</td><td>logaritmo base 2 do cofator da E-521 (i.e., 2)</td></tr>
+<tr><td>n</td><td>520</td></tr>
+<tr><td>d</td><td>d da E-521(i.e., -376014)</td></tr>
+<tr><td>a</td><td>1</td></tr>
+<tr><td>B</td><td>(X(P),Y(P)) da E-521 (i.e., (15710548 9418499538753593974<br>9894317568645297350402905821437625 1811523049943811<br>8852963259119606760410077267392791511 426719338990<br>5003276673749012051148356041324, 12))</td></tr>
+<tr><td>L</td><td>ordem da E-521 (i.e., 171619941503265242874 5475199770<br>3483043173588250358263523486158647963857958 49413<br>675475876651663657849636693659065234142604319282 948702542317993421293670108523)</td></tr>
+<tr><td>PH(x)</td><td>x (i.e., a função identidade)</td></tr>
+</table>
 
 2.2 Ed521ph é o mesmo, mas com PH sendo SHA-3 (512 bits) ou SHAKE256(x, 64) e phflag sendo 1, i.e., é feito um hash antes da assinatura com Ed521, com a constante*hash*modificada.
 
@@ -123,14 +276,33 @@ e) autenticação com certificados digitais.
 
 3.1 A tabela a seguir relaciona os padrões mínimos a serem empregados nos*hardwares*criptográficos com sua utilização na ICP-Brasil e com os documentos normativos que tratam dessa utilização.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Utilização</p></td>      <td rowspan="1" colspan="1"><p>Padrões Obrigatórios</p></td>      <td rowspan="1" colspan="1"><p>Normativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Módulo criptográfico de geração de chaves assimétricas de usuário final</p></td>      <td rowspan="1" colspan="1"><p>Homologação da ICP-Brasil ou Certificação INMETR</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-04 item 6.2.1</p><p>DOC-ICP-05 item 6.2.1.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Módulo criptográfico para armazenamento da chave privada de titular do certificado</p></td>      <td rowspan="1" colspan="1"><p>Homologação da ICP-Brasil ou Certificação INMETRO</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-04 item 6.2.1.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parâmetros de geração de chaves assimétricas de usuário final</p></td>      <td rowspan="1" colspan="1"><p>Homologação da ICP-Brasil ou Certificação INMETRO</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-04 item 6.1.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Módulo criptográfico de geração de chaves assimétricas de AC</p></td>      <td rowspan="1" colspan="1"><p>Com NSH-2, Homologação da ICP-Brasil ou Certificação INMETRO</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-05 item 6.2.1.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Módulo criptográfico para armazenamento da chave privada de AC</p></td>      <td rowspan="1" colspan="1"><p>Com NSH-2, Homologação da ICP-Brasil ou Certificação INMETRO</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-05 item 6.1.1.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parâmetros de geração de chaves assimétricas de AC</p></td>      <td rowspan="1" colspan="1"><p>Com NSH-2, Homologação da ICP-Brasil ou Certificação INMETRO</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-05 item 6.1.6.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Módulo criptográfico de geração de chaves Assimétricas da AC Raiz</p></td>      <td rowspan="1" colspan="1"><p>Com NSH-3, Homologação da ICP-Brasil ou Certificação INMETRO</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-01 item 6.2.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Módulo criptográfico para armazenamento da chave privada da AC Raiz</p></td>      <td rowspan="1" colspan="1"><p>Com NSH-3, Homologação da ICP-Brasil ou Certificação INMETRO</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-01 item 6.2.7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parâmetros de geração de chaves assimétricas da AC Raiz</p></td>      <td rowspan="1" colspan="1"><p>Com NSH-3, Homologação da ICP-Brasil ou Certificação INMETRO</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-01 item 6.1.6.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo para verificação de parâmetros de geração de chaves assimétricas da AC Raiz</p></td>      <td rowspan="1" colspan="1"><p>Com NSH-3, Homologação da ICP-Brasil ou Certificação INMETRO</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-01 item 6.1.6.2</p><p>DOC-ICP-04 item 6.1.6</p><p>DOC-ICP-05 item 6.1.6.2</p></td>     </tr>    </tbody>   </table>
+| Utilização | Padrões Obrigatórios | Normativo |
+| --- | --- | --- |
+| Módulo criptográfico de geração de chaves assimétricas de usuário final | Homologação da ICP-Brasil ou Certificação INMETR | DOC-ICP-04 item 6.2.1<br>DOC-ICP-05 item 6.2.1.2 |
+| Módulo criptográfico para armazenamento da chave privada de titular do certificado | Homologação da ICP-Brasil ou Certificação INMETRO | DOC-ICP-04 item 6.2.1.2 |
+| Parâmetros de geração de chaves assimétricas de usuário final | Homologação da ICP-Brasil ou Certificação INMETRO | DOC-ICP-04 item 6.1.6 |
+| Módulo criptográfico de geração de chaves assimétricas de AC | Com NSH-2, Homologação da ICP-Brasil ou Certificação INMETRO | DOC-ICP-05 item 6.2.1.1 |
+| Módulo criptográfico para armazenamento da chave privada de AC | Com NSH-2, Homologação da ICP-Brasil ou Certificação INMETRO | DOC-ICP-05 item 6.1.1.6 |
+| Parâmetros de geração de chaves assimétricas de AC | Com NSH-2, Homologação da ICP-Brasil ou Certificação INMETRO | DOC-ICP-05 item 6.1.6.1 |
+| Módulo criptográfico de geração de chaves Assimétricas da AC Raiz | Com NSH-3, Homologação da ICP-Brasil ou Certificação INMETRO | DOC-ICP-01 item 6.2.1 |
+| Módulo criptográfico para armazenamento da chave privada da AC Raiz | Com NSH-3, Homologação da ICP-Brasil ou Certificação INMETRO | DOC-ICP-01 item 6.2.7 |
+| Parâmetros de geração de chaves assimétricas da AC Raiz | Com NSH-3, Homologação da ICP-Brasil ou Certificação INMETRO | DOC-ICP-01 item 6.1.6.1 |
+| Processo para verificação de parâmetros de geração de chaves assimétricas da AC Raiz | Com NSH-3, Homologação da ICP-Brasil ou Certificação INMETRO | DOC-ICP-01 item 6.1.6.2<br>DOC-ICP-04 item 6.1.6<br>DOC-ICP-05 item 6.1.6.2 |
 
 4 DOCUMENTOS REFERENCIADOS
 
 4.1 Os documentos abaixo são aprovados por Resoluções do Comitê Gestor da ICP-Brasil, podendo ser alterado, quando necessário, pelo mesmo tipo de dispositivo legal. O sítio http://www.iti.gov.br publica a versão mais atualizada desses documentos e as resoluções que os aprovaram.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REF.</p></td>      <td rowspan="1" colspan="1"><p>NOME DO DOCUMENTO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[1]</p></td>      <td rowspan="1" colspan="1"><p>DECLARAÇÃO DE PRÁTICAS DE CERTIFICAÇÃO DA AUTORIDADE CERTIFICADORA RAIZ DA ICP-BRASIL</p><p>Aprovado pela Resolução nº 01, de 25 de setembro de 2001</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[2]</p></td>      <td rowspan="1" colspan="1"><p>REQUISITOS MÍNIMOS PARA AS POLÍTICAS DE CERTIFICADO NA ICP-BRASIL</p><p>Aprovado pela Resolução nº 07, de 12 de dezembro de 2001</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[3]</p></td>      <td rowspan="1" colspan="1"><p>REQUISITOS MÍNIMOS PARA AS DECLARAÇÕES DE PRÁTICAS DE CERTIFICAÇÃO DAS AUTORIDADES CERTIFICADORAS DA ICP-BRASIL</p><p>Aprovado pela Resolução nº 08, de 12 de dezembro de 2001</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[4]</p></td>      <td rowspan="1" colspan="1"><p>REQUISITOS MÍNIMOS PARA AS DECLARAÇÕES DE PRÁTICAS DAS AUTORIDADES DE CARIMBO DO TEMPO DA ICP-BRASIL</p><p>Aprovado pela Resolução nº 59, de 28 de novembro de 2008</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[5]</p></td>      <td rowspan="1" colspan="1"><p>VISÃO GERAL SOBRE ASSINATURAS DIGITAIS NA ICP-BRASIL</p><p>Aprovado pela Resolução nº 62, de 09 de janeiro de 2009</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-15</p></td>     </tr>    </tbody>   </table>
+| REF. | NOME DO DOCUMENTO | CÓDIGO |
+| --- | --- | --- |
+| [1] | DECLARAÇÃO DE PRÁTICAS DE CERTIFICAÇÃO DA AUTORIDADE CERTIFICADORA RAIZ DA ICP-BRASIL<br>Aprovado pela Resolução nº 01, de 25 de setembro de 2001 | DOC-ICP-01 |
+| [2] | REQUISITOS MÍNIMOS PARA AS POLÍTICAS DE CERTIFICADO NA ICP-BRASIL<br>Aprovado pela Resolução nº 07, de 12 de dezembro de 2001 | DOC-ICP-04 |
+| [3] | REQUISITOS MÍNIMOS PARA AS DECLARAÇÕES DE PRÁTICAS DE CERTIFICAÇÃO DAS AUTORIDADES CERTIFICADORAS DA ICP-BRASIL<br>Aprovado pela Resolução nº 08, de 12 de dezembro de 2001 | DOC-ICP-05 |
+| [4] | REQUISITOS MÍNIMOS PARA AS DECLARAÇÕES DE PRÁTICAS DAS AUTORIDADES DE CARIMBO DO TEMPO DA ICP-BRASIL<br>Aprovado pela Resolução nº 59, de 28 de novembro de 2008 | DOC-ICP-12 |
+| [5] | VISÃO GERAL SOBRE ASSINATURAS DIGITAIS NA ICP-BRASIL<br>Aprovado pela Resolução nº 62, de 09 de janeiro de 2009 | DOC-ICP-15 |
 
 4.1 Os documentos abaixo são aprovados por Instrução Normativa da AC Raiz, podendo ser alterados, quando necessário, pelo mesmo tipo de dispositivo legal. O sítio http://www.iti.gov.br publica a versão mais atualizada desses documentos e as instruções normativas que os aprovaram.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REF.</p></td>      <td rowspan="1" colspan="1"><p>NOME DO DOCUMENTO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[6]</p></td>      <td rowspan="1" colspan="1"><p>PROCEDIMENTOS PARA GERENCIAMENTO DA CHAVE SIMÉTRICA PARA GERAÇÃO DO IDN</p><p>Aprovado pela Instrução Normativa nº 08, de 10 de dezembro de 2015</p></td>      <td rowspan="1" colspan="1"><p>DOC-ICP-05.04</p></td>     </tr>    </tbody>   </table>
+| REF. | NOME DO DOCUMENTO | CÓDIGO |
+| --- | --- | --- |
+| [6] | PROCEDIMENTOS PARA GERENCIAMENTO DA CHAVE SIMÉTRICA PARA GERAÇÃO DO IDN<br>Aprovado pela Instrução Normativa nº 08, de 10 de dezembro de 2015 | DOC-ICP-05.04 |

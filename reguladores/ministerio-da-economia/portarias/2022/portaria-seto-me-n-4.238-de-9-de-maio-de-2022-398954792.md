@@ -31,7 +31,12 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 REDUÇÃO NO ANEXO II DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>23.724</p></td>      <td rowspan="1" colspan="1"><p>27.603</p></td>      <td rowspan="1" colspan="1"><p>31.923</p></td>      <td rowspan="1" colspan="1"><p>39.698</p></td>      <td rowspan="1" colspan="1"><p>46.713</p></td>      <td rowspan="1" colspan="1"><p>51.953</p></td>      <td rowspan="1" colspan="1"><p>57.004</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>-</td><td>23.724</td><td>27.603</td><td>31.923</td><td>39.698</td><td>46.713</td><td>51.953</td><td>57.004</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -41,7 +46,14 @@ REDUÇÃO NO ANEXO II DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORE
 
 ACRÉSCIMO AO ANEXO II DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>257.538</p></td>      <td rowspan="1" colspan="1"><p>257.538</p></td>      <td rowspan="1" colspan="1"><p>257.538</p></td>      <td rowspan="1" colspan="1"><p>220.000</p></td>      <td rowspan="1" colspan="1"><p>90.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>17.500</p></td>      <td rowspan="1" colspan="1"><p>15.000</p></td>      <td rowspan="1" colspan="1"><p>12.500</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>7.000</p></td>      <td rowspan="1" colspan="1"><p>3.500</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>277.538</p></td>      <td rowspan="1" colspan="1"><p>275.038</p></td>      <td rowspan="1" colspan="1"><p>272.538</p></td>      <td rowspan="1" colspan="1"><p>232.500</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>      <td rowspan="1" colspan="1"><p>67.000</p></td>      <td rowspan="1" colspan="1"><p>33.500</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>25000 Ministério da Economia</td><td>257.538</td><td>257.538</td><td>257.538</td><td>220.000</td><td>90.000</td><td>60.000</td><td>30.000</td><td>-</td></tr>
+<tr><td>44000 Ministério do Meio Ambiente</td><td>20.000</td><td>17.500</td><td>15.000</td><td>12.500</td><td>10.000</td><td>7.000</td><td>3.500</td><td>-</td></tr>
+<tr><td>Total</td><td>277.538</td><td>275.038</td><td>272.538</td><td>232.500</td><td>100.000</td><td>67.000</td><td>33.500</td><td>-</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -51,7 +63,14 @@ ACRÉSCIMO AO ANEXO II DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALOR
 
 ACRÉSCIMO AO ANEXO IV DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>23.724</p></td>      <td rowspan="1" colspan="1"><p>27.603</p></td>      <td rowspan="1" colspan="1"><p>31.923</p></td>      <td rowspan="1" colspan="1"><p>39.698</p></td>      <td rowspan="1" colspan="1"><p>46.713</p></td>      <td rowspan="1" colspan="1"><p>51.953</p></td>      <td rowspan="1" colspan="1"><p>57.004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente</p></td>      <td rowspan="1" colspan="1"><p>8.000</p></td>      <td rowspan="1" colspan="1"><p>6.858</p></td>      <td rowspan="1" colspan="1"><p>5.715</p></td>      <td rowspan="1" colspan="1"><p>4.572</p></td>      <td rowspan="1" colspan="1"><p>3.429</p></td>      <td rowspan="1" colspan="1"><p>2.286</p></td>      <td rowspan="1" colspan="1"><p>1.143</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>8.000</p></td>      <td rowspan="1" colspan="1"><p>30.582</p></td>      <td rowspan="1" colspan="1"><p>33.318</p></td>      <td rowspan="1" colspan="1"><p>36.495</p></td>      <td rowspan="1" colspan="1"><p>43.127</p></td>      <td rowspan="1" colspan="1"><p>48.999</p></td>      <td rowspan="1" colspan="1"><p>53.096</p></td>      <td rowspan="1" colspan="1"><p>57.004</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>-</td><td>23.724</td><td>27.603</td><td>31.923</td><td>39.698</td><td>46.713</td><td>51.953</td><td>57.004</td></tr>
+<tr><td>44000 Ministério do Meio Ambiente</td><td>8.000</td><td>6.858</td><td>5.715</td><td>4.572</td><td>3.429</td><td>2.286</td><td>1.143</td><td>-</td></tr>
+<tr><td>Total</td><td>8.000</td><td>30.582</td><td>33.318</td><td>36.495</td><td>43.127</td><td>48.999</td><td>53.096</td><td>57.004</td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -61,7 +80,12 @@ ACRÉSCIMO AO ANEXO IV DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALOR
 
 REDUÇÃO NO ANEXO X DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 9) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3.803</p></td>      <td rowspan="1" colspan="1"><p>3.803</p></td>      <td rowspan="1" colspan="1"><p>3.803</p></td>      <td rowspan="1" colspan="1"><p>3.803</p></td>      <td rowspan="1" colspan="1"><p>3.803</p></td>      <td rowspan="1" colspan="1"><p>3.803</p></td>      <td rowspan="1" colspan="1"><p>3.803</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>-</td><td>3.803</td><td>3.803</td><td>3.803</td><td>3.803</td><td>3.803</td><td>3.803</td><td>3.803</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -69,6 +93,11 @@ REDUÇÃO NO ANEXO X DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES
 
 ACRÉSCIMO AO ANEXO XII DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 9) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3.803</p></td>      <td rowspan="1" colspan="1"><p>3.803</p></td>      <td rowspan="1" colspan="1"><p>3.803</p></td>      <td rowspan="1" colspan="1"><p>3.803</p></td>      <td rowspan="1" colspan="1"><p>3.803</p></td>      <td rowspan="1" colspan="1"><p>3.803</p></td>      <td rowspan="1" colspan="1"><p>3.803</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>-</td><td>3.803</td><td>3.803</td><td>3.803</td><td>3.803</td><td>3.803</td><td>3.803</td><td>3.803</td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

@@ -33,7 +33,13 @@ NÍVEL D: 24.29
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital das Clínicas Samuel Libânio Pouso Alegre</p></td></tr><tr><td><p>II - CNPJ: 23.951.916/0004-75</p></td></tr><tr><td><p>III - CNES: 2127989</p></td></tr><tr><td><p>IV - endereço: Rua Comendador José Garcia, n° 777, Bairro: Centro, Pouso Alegre/MG, CEP: 37.553-079.</p></td></tr></table>
+I - denominação: Hospital das Clínicas Samuel Libânio Pouso Alegre
+
+II - CNPJ: 23.951.916/0004-75
+
+III - CNES: 2127989
+
+IV - endereço: Rua Comendador José Garcia, n° 777, Bairro: Centro, Pouso Alegre/MG, CEP: 37.553-079.
 
 **Art. 2º** A classificação concedida para estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de 2 (dois) anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

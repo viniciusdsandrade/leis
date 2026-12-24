@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/112660
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/112660/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "112660"
-sha256_texto: "3c3ddd9e1a5753698158904f4fea20fb8a01c7fdf91c444a0dafc0778a977ee2"
+sha256_texto: "c0a4d8136b19e180814cde14852a1927f046dfe7f0787343884e5a5622f241cc"
 baixado_em: "2026-10-21"
 ---
 # Instrução Normativa SRF nº 50, de 4 de maio de 2001
@@ -25,7 +25,7 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso da atribuição que lhe confere o incis
 
 **Art. 1°** A restituição do imposto de renda da pessoa física do exercício 2001, ano-calendário de 2000, será efetuada em sete lotes e o recurso financeiro será colocado nas agências bancárias, à disposição do contribuinte, nas seguintes datas:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Lote</p>  		</td>  		<td>  			<p>Data</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1<sup>°</sup></p>  		</td>  		<td>  			<p>15/06/2001</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2<sup>°</sup></p>  		</td>  		<td>  			<p>16/07/2001</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3<sup>°</sup></p>  		</td>  		<td>  			<p>15/08/2001</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4°</p>  		</td>  		<td>  			<p>17/09/2001</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5<sup>°</sup></p>  		</td>  		<td>  			<p>15/10/2001</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6<sup>°</sup></p>  		</td>  		<td>  			<p>16/11/2001</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7<sup>°</sup></p>  		</td>  		<td>  			<p>17/12/2001</p>  		</td>  	</tr>  </table>
+<table> <tr> <td> <p>Lote</p> </td> <td> <p>Data</p> </td> </tr> <tr> <td> <p>1<sup>°</sup></p> </td> <td> <p>15/06/2001</p> </td> </tr> <tr> <td> <p>2<sup>°</sup></p> </td> <td> <p>16/07/2001</p> </td> </tr> <tr> <td> <p>3<sup>°</sup></p> </td> <td> <p>15/08/2001</p> </td> </tr> <tr> <td> <p>4°</p> </td> <td> <p>17/09/2001</p> </td> </tr> <tr> <td> <p>5<sup>°</sup></p> </td> <td> <p>15/10/2001</p> </td> </tr> <tr> <td> <p>6<sup>°</sup></p> </td> <td> <p>16/11/2001</p> </td> </tr> <tr> <td> <p>7<sup>°</sup></p> </td> <td> <p>17/12/2001</p> </td> </tr> </table>
 
 **Art. 2°** Para fins-do-disposto no artigo .anterior, as restituições serão priorizadas, em função da forma de apresentação da Declaração do Imposto de Renda Pessoa Física obedecendo-se à seguinte ordem:
 

@@ -39,7 +39,24 @@ II – o item 18 e seus subitens ao Anexo II:
 
 "18. SOLVENTES:
 
-<table><tr><td>            </td>     <td>                                <p>       NCM      </p>     </td>     <td>                                <p>       PRODUTO      </p>     </td>    </tr><tr><td>                  <p>       18.1.      </p>     </td>     <td>                  <p>       2707.10.00      </p>     </td>     <td>                  <p>       Benzol (benzenos);      </p>     </td>    </tr><tr><td>                  <p>       18.2      </p>     </td>     <td>                  <p>       2707.20.00      </p>     </td>     <td>                  <p>       Tolenol (tolueno);      </p>     </td>    </tr><tr><td>                  <p>       18.3.      </p>     </td>     <td>                  <p>       2707.30.00      </p>     </td>     <td>                  <p>       Xilol (xilenos);      </p>     </td>    </tr><tr><td>                  <p>       18.4      </p>     </td>     <td>                  <p>       2707.40.00      </p>     </td>     <td>                  <p>       Naftaleno;      </p>     </td>    </tr><tr><td>                  <p>       18.5      </p>     </td>     <td>                  <p>       2707.50.00      </p>     </td>     <td>                  <p>       Outras misturas de hidrocarbonetos aromáticos que destilam, incluídas as perdas, uma fração superior ou igual a 65% , em volume, a 250°C, segundo o método ASTM D 86;      </p>     </td>    </tr><tr><td>                  <p>       18.6      </p>     </td>     <td>                  <p>       2710.11.10      </p>     </td>     <td>                  <p>       Hexano comercial;      </p>     </td>    </tr><tr><td>                  <p>       18.7      </p>     </td>     <td>                  <p>       2710.11.30      </p>     </td>     <td>                  <p>       Aguarrás mineral ("white spirit");      </p>     </td>    </tr><tr><td>                  <p>       18.8      </p>     </td>     <td>                  <p>       2710.11.49      </p>     </td>     <td>                  <p>       Outras naftas;      </p>     </td>    </tr><tr><td>                  <p>       18.9      </p>     </td>     <td>                  <p>       2710.19.19      </p>     </td>     <td>                  <p>       Outros querosenes;      </p>     </td>    </tr><tr><td>                  <p>       18.10      </p>     </td>     <td>                  <p>       2901.10.00      </p>     </td>     <td>                  <p>       Hidrocarbonetos acíclicos saturados;      </p>     </td>    </tr><tr><td>                  <p>       18.11      </p>     </td>     <td>                  <p>       2902.11.00      </p>     </td>     <td>                  <p>       Cicloexano;      </p>     </td>    </tr><tr><td>                  <p>       18.12      </p>     </td>     <td>                  <p>       2902.19      </p>     </td>     <td>                  <p>       Outros hidrocarbonetos cíclicos, ciclânicos, ciclênicos, cicloterpênicos;      </p>     </td>    </tr><tr><td>                  <p>       18.13      </p>     </td>     <td>                  <p>       2902.20.00      </p>     </td>     <td>                  <p>       Benzeno;      </p>     </td>    </tr><tr><td>                  <p>       18.14      </p>     </td>     <td>                  <p>       2902.30.00      </p>     </td>     <td>                  <p>       Tolueno;      </p>     </td>    </tr><tr><td>                  <p>       18.15      </p>     </td>     <td>                  <p>       2902.4      </p>     </td>     <td>                  <p>       Xilenos;      </p>     </td>    </tr><tr><td>                  <p>       18.16      </p>     </td>     <td>                  <p>       3814.00.00      </p>     </td>     <td>                  <p>       Solventes e diluentes orgânicos compostos, não especificados nem compreendidos em outras posições.      </p>     </td>    </tr></table>
+|  | NCM | PRODUTO |
+| --- | --- | --- |
+| 18.1. | 2707.10.00 | Benzol (benzenos); |
+| 18.2 | 2707.20.00 | Tolenol (tolueno); |
+| 18.3. | 2707.30.00 | Xilol (xilenos); |
+| 18.4 | 2707.40.00 | Naftaleno; |
+| 18.5 | 2707.50.00 | Outras misturas de hidrocarbonetos aromáticos que destilam, incluídas as perdas, uma fração superior ou igual a 65% , em volume, a 250°C, segundo o método ASTM D 86; |
+| 18.6 | 2710.11.10 | Hexano comercial; |
+| 18.7 | 2710.11.30 | Aguarrás mineral ("white spirit"); |
+| 18.8 | 2710.11.49 | Outras naftas; |
+| 18.9 | 2710.19.19 | Outros querosenes; |
+| 18.10 | 2901.10.00 | Hidrocarbonetos acíclicos saturados; |
+| 18.11 | 2902.11.00 | Cicloexano; |
+| 18.12 | 2902.19 | Outros hidrocarbonetos cíclicos, ciclânicos, ciclênicos, cicloterpênicos; |
+| 18.13 | 2902.20.00 | Benzeno; |
+| 18.14 | 2902.30.00 | Tolueno; |
+| 18.15 | 2902.4 | Xilenos; |
+| 18.16 | 3814.00.00 | Solventes e diluentes orgânicos compostos, não especificados nem compreendidos em outras posições. |
 
 ".
 

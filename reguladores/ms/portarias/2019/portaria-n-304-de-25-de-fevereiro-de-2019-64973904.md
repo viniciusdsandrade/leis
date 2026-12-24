@@ -45,4 +45,9 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>CNES</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNPJ</p></td><td><p>GESTÃO</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>SC</p></td><td><p>420240</p></td><td><p>BLUMENAU</p></td><td><p>2558254</p></td><td><p>HOSPITAL SANTO ANTÔNIO</p></td><td><p>82.654.088/0001-20</p></td><td><p>MUNICIPAL</p></td><td><p>132.118,98</p></td></tr><tr><td><p>SC</p></td><td><p>4205407</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>0019283</p></td><td><p>MATERNIDADE CARMELA DUTRA</p></td><td><p>82.951.245/0013-00</p></td><td><p>ESTADUAL</p></td><td><p>4.333,35</p></td></tr><tr><td><p>SC</p></td><td><p>4205407</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>3157245</p></td><td><p>HOSPITAL UNIVERSITÁRIO</p></td><td><p>83.899.526/0004-25</p></td><td><p>ESTADUAL</p></td><td><p>24.484,95</p></td></tr><tr><td><p>TOTAL</p></td><td><p>160.937,28</p></td></tr></table>
+| UF | IBGE | MUNICIPIO | CNES | ESTABELECIMENTO | CNPJ | GESTÃO | Valor Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | 420240 | BLUMENAU | 2558254 | HOSPITAL SANTO ANTÔNIO | 82.654.088/0001-20 | MUNICIPAL | 132.118,98 |
+| SC | 4205407 | FLORIANÓPOLIS | 0019283 | MATERNIDADE CARMELA DUTRA | 82.951.245/0013-00 | ESTADUAL | 4.333,35 |
+| SC | 4205407 | FLORIANÓPOLIS | 3157245 | HOSPITAL UNIVERSITÁRIO | 83.899.526/0004-25 | ESTADUAL | 24.484,95 |
+| TOTAL | 160.937,28 |  |  |  |  |  |  |

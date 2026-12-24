@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44901/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44901/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44901"
-sha256_texto: "647793572c04d4c4ec6e43dbeeac5b38709c21c8e3c0807ec0e558576d0845fb"
+sha256_texto: "e733ab76e4e9249da28b42c093f650f2218891dc624597f58d79bcc30a4c5418"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 51, de 14 de agosto de 2013
@@ -43,4 +43,7 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.403.116/0001-34 </p>    </td>    <td>    <p>02.261.276/0001-59 </p>    </td>    <td>    <p>39.038.328/0001-32 </p>    </td>   </tr>   <tr>    <td>    <p>44.287.530/0001-38 </p>    </td>    <td>    <p>60.646.791/0001-53 </p>    </td>    <td>    <p>68.434.968/0001-60 </p>    </td>   </tr>   <tr>    <td>    <p>74.444.944/0001-94 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 01.403.116/0001-34 | 02.261.276/0001-59 | 39.038.328/0001-32 |
+| --- | --- | --- |
+| 44.287.530/0001-38 | 60.646.791/0001-53 | 68.434.968/0001-60 |
+| 74.444.944/0001-94 |  |  |

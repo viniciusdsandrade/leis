@@ -25,7 +25,21 @@ O PRESIDENTE DO CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SANTA CATARINA -
 
 Parágrafo Único - Para a abertura do presente Crédito Adicional serão utilizados recursos provenientes da redução/anulação de igual importância das dotações conforme abaixo.
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>RUBRICAS</p></td><td><p>SUPLEMENTA</p></td><td><p>ANULA</p></td></tr><tr><td><p>6.3.2.1.01.01.002</p></td><td><p>REFORMAS</p></td><td><p>75.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.01.01.002</p></td><td><p>IMPRESSOS, FORMULÁRIOS E PAPÉIS</p></td><td><p>5.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.01.01.001</p></td><td><p>MATERIAIS DE EXPEDIENTE</p></td><td><p>5.000,00</p></td><td></td></tr><tr><td><p>6.3.1.4.01.02.001</p></td><td><p>TAXA SOBRE SERVIÇOS BANCÁRIOS</p></td><td><p>5.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.06.005</p></td><td><p>FRETES E TRANSPORTES DE ENCOMENDAS</p></td><td><p>2.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.03.003</p></td><td><p>DIÁRIAS - COLABORADORES</p></td><td><p>20.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.03.002</p></td><td><p>DIÁRIAS - CONSELHEIROS</p></td><td><p>20.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.06.001</p></td><td><p>AUXÍLIO DESLOCAMENTO</p></td><td><p>8.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.03.001</p></td><td><p>DIÁRIAS - FUNCIONÁRIOS</p></td><td><p>3.000,00</p></td><td></td></tr><tr><td><p>6.3.1.4.01.02.002</p></td><td><p>DESPESAS COM COBRANÇA</p></td><td></td><td><p>48.000,00</p></td></tr><tr><td><p>6.3.2.1.01.01.001</p></td><td><p>OBRAS E INSTALAÇÕES</p></td><td></td><td><p>75.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01.019</p></td><td><p>PRÊMIOS, DIPLOMAS E MEDALHAS</p></td><td></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.6.01.01.001</p></td><td><p>INSS SOBRE SERVIÇOS PRESTADOS</p></td><td></td><td><p>10.000,00</p></td></tr></table>
+| CÓDIGO | RUBRICAS | SUPLEMENTA | ANULA |
+| --- | --- | --- | --- |
+| 6.3.2.1.01.01.002 | REFORMAS | 75.000,00 |  |
+| 6.3.1.3.01.01.002 | IMPRESSOS, FORMULÁRIOS E PAPÉIS | 5.000,00 |  |
+| 6.3.1.3.01.01.001 | MATERIAIS DE EXPEDIENTE | 5.000,00 |  |
+| 6.3.1.4.01.02.001 | TAXA SOBRE SERVIÇOS BANCÁRIOS | 5.000,00 |  |
+| 6.3.1.3.02.06.005 | FRETES E TRANSPORTES DE ENCOMENDAS | 2.000,00 |  |
+| 6.3.1.3.02.03.003 | DIÁRIAS - COLABORADORES | 20.000,00 |  |
+| 6.3.1.3.02.03.002 | DIÁRIAS - CONSELHEIROS | 20.000,00 |  |
+| 6.3.1.3.02.06.001 | AUXÍLIO DESLOCAMENTO | 8.000,00 |  |
+| 6.3.1.3.02.03.001 | DIÁRIAS - FUNCIONÁRIOS | 3.000,00 |  |
+| 6.3.1.4.01.02.002 | DESPESAS COM COBRANÇA |  | 48.000,00 |
+| 6.3.2.1.01.01.001 | OBRAS E INSTALAÇÕES |  | 75.000,00 |
+| 6.3.1.3.01.01.019 | PRÊMIOS, DIPLOMAS E MEDALHAS |  | 10.000,00 |
+| 6.3.1.6.01.01.001 | INSS SOBRE SERVIÇOS PRESTADOS |  | 10.000,00 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua assinatura.
 

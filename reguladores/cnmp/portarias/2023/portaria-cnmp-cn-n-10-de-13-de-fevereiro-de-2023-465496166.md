@@ -45,7 +45,18 @@ CONSIDERANDO, por fim, que o planejamento das atividades correicionais visa, sob
 
 Art 1° - ESTABELECER o calendário de Correição Ordinária de Fomento à Resolutividade nas Unidades do Ministério Público brasileiro, com o intuito de fomentar as boas práticas resolutivas, para o primeiro semestre de 2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Periodo</p></td>      <td rowspan="1" colspan="1"><p>Unidade/Ramo ministerial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06 a 10 de março de 2023</p></td>      <td rowspan="1" colspan="1"><p>concomitante no MPPE e MPPB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20 a 24 de março de 2023</p></td>      <td rowspan="1" colspan="1"><p>MPSC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12 a 14 de abril de 2023</p></td>      <td rowspan="1" colspan="1"><p>MPT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17 a 20 de abril de 2023</p></td>      <td rowspan="1" colspan="1"><p>concomitante no MPRS e MPPR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02 a 05 de maio de 2023</p></td>      <td rowspan="1" colspan="1"><p>concomitante no MPAL e MPSE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10 a 12 de maio de 2023</p></td>      <td rowspan="1" colspan="1"><p>MPDFT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15 a 19 de maio de 2023</p></td>      <td rowspan="1" colspan="1"><p>MPMG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22 a 26 de maio de 2023</p></td>      <td rowspan="1" colspan="1"><p>concomitante no MPRJ e MPES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14 a 16 de junho de 2023</p></td>      <td rowspan="1" colspan="1"><p>MPM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28 a 30 de junho de 2023</p></td>      <td rowspan="1" colspan="1"><p>MPF</p></td>     </tr>    </tbody>   </table>
+| Periodo | Unidade/Ramo ministerial |
+| --- | --- |
+| 06 a 10 de março de 2023 | concomitante no MPPE e MPPB |
+| 20 a 24 de março de 2023 | MPSC |
+| 12 a 14 de abril de 2023 | MPT |
+| 17 a 20 de abril de 2023 | concomitante no MPRS e MPPR |
+| 02 a 05 de maio de 2023 | concomitante no MPAL e MPSE |
+| 10 a 12 de maio de 2023 | MPDFT |
+| 15 a 19 de maio de 2023 | MPMG |
+| 22 a 26 de maio de 2023 | concomitante no MPRJ e MPES |
+| 14 a 16 de junho de 2023 | MPM |
+| 28 a 30 de junho de 2023 | MPF |
 
 Art 2° - DETERMINAR, ainda, as seguintes providências:
 

@@ -41,4 +41,11 @@ ADESÕES HOMOLOGADAS, POR MUNICÍPIO, PARA RECEBIMENTO DO INCENTIVO FINANCEIRO D
 
 PRIMEIRA PARCELA DA ETAPA 1: PLANEJAMENTO REFERENTE AO PROGRAMA SUS DIGITAL E VALOR DA PARCELA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código Macro</p></td>      <td rowspan="1" colspan="1"><p>Macrorregião de Saúde</p></td>      <td rowspan="1" colspan="1"><p>Código IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>1ª parcela para município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>5104</p></td>      <td rowspan="1" colspan="1"><p>MACRORREGIAO LESTE</p></td>      <td rowspan="1" colspan="1"><p>510860</p></td>      <td rowspan="1" colspan="1"><p>Vila Rica</p></td>      <td rowspan="1" colspan="1"><p>R$ 32.573,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>5106</p></td>      <td rowspan="1" colspan="1"><p>MACRORREGIÃO CENTRO-NOROESTE</p></td>      <td rowspan="1" colspan="1"><p>510890</p></td>      <td rowspan="1" colspan="1"><p>Nova Maringá</p></td>      <td rowspan="1" colspan="1"><p>R$ 29.393,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>3518</p></td>      <td rowspan="1" colspan="1"><p>RRAS9</p></td>      <td rowspan="1" colspan="1"><p>351230</p></td>      <td rowspan="1" colspan="1"><p>Conchas</p></td>      <td rowspan="1" colspan="1"><p>R$ 18.008,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 79.975,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>Código Macro</td><td>Macrorregião de Saúde</td><td>Código IBGE</td><td>Município</td><td>1ª parcela para município</td></tr>
+<tr><td>MT</td><td>5104</td><td>MACRORREGIAO LESTE</td><td>510860</td><td>Vila Rica</td><td>R$ 32.573,10</td></tr>
+<tr><td>MT</td><td>5106</td><td>MACRORREGIÃO CENTRO-NOROESTE</td><td>510890</td><td>Nova Maringá</td><td>R$ 29.393,00</td></tr>
+<tr><td>SP</td><td>3518</td><td>RRAS9</td><td>351230</td><td>Conchas</td><td>R$ 18.008,90</td></tr>
+<tr><td colspan="5">Total</td><td>R$ 79.975,00</td></tr>
+</table>

@@ -63,4 +63,9 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMPLIAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>SP</p></td><td><p>ELIAS FAUSTO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>12446783000118002</p></td><td><p>23660012</p></td><td><p>99.974,00</p></td><td><p>99.974,00</p></td><td><p>10301201585810035</p></td></tr><tr><td><p>SP</p></td><td><p>SABINO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE SABINO</p></td><td><p>13930678000118015</p></td><td><p>37610001</p></td><td><p>148.411,00</p></td><td><p>148.411,00</p></td><td><p>10301201585810035</p></td></tr><tr><td><p>SP</p></td><td><p>SAO JOSE DOS CAMPOS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE SAO JOSE DOS CAMPOS</p></td><td><p>12998458000118012</p></td><td><p>25380004</p></td><td><p>299.914,00</p></td><td><p>299.914,00</p></td><td><p>10301201585810035</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>548.299,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | ELIAS FAUSTO | FUNDO MUNICIPAL DE SAUDE | 12446783000118002 | 23660012 | 99.974,00 | 99.974,00 | 10301201585810035 |
+| SP | SABINO | FUNDO MUNICIPAL DE SAUDE DE SABINO | 13930678000118015 | 37610001 | 148.411,00 | 148.411,00 | 10301201585810035 |
+| SP | SAO JOSE DOS CAMPOS | FUNDO MUNICIPAL DE SAUDE DE SAO JOSE DOS CAMPOS | 12998458000118012 | 25380004 | 299.914,00 | 299.914,00 | 10301201585810035 |
+| TOTAL | 3 PROPOSTAS |  | 548.299,00 |  |  |  |  |

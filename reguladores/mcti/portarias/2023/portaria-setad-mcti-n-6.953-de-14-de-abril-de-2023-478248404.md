@@ -23,13 +23,19 @@ O SECRETÁRIO DE CIÊNCIA E TECNOLOGIA PARA TRANSFORMAÇÃO DIGITAL DO MINISTÉR
 
 Considerando que a empresa PHILIPS LIGHTING ILUMINACAO LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ/MF sob o nº 22.555.787/0003-52, é titular dos direitos e obrigações decorrentes das seguintes Portarias Interministeriais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria Interministerial MCTIC/MDIC nº</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no D.O.U.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.374</p></td>      <td rowspan="1" colspan="1"><p>19/08/2016</p></td>      <td rowspan="1" colspan="1"><p>22/08/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.927</p></td>      <td rowspan="1" colspan="1"><p>17/07/2017</p></td>      <td rowspan="1" colspan="1"><p>18/07/2017</p></td>     </tr>    </tbody>   </table>
+| Portaria Interministerial MCTIC/MDIC nº | Data | Publicação no D.O.U. |
+| --- | --- | --- |
+| 3.374 | 19/08/2016 | 22/08/2016 |
+| 3.927 | 17/07/2017 | 18/07/2017 |
 
 Considerando que a empresa PHILIPS LIGHTING ILUMINACAO LTDA. alterou sua denominação social para SIGNIFY ILUMINACAO BRASIL LTDA., mantido o CNPJ/MF sob o nº 22.555.787/0003-52, sem que tal alteração tenha acarretado solução de continuidade da sociedade ou das suas atividades, ou qualquer alteração nos seus direitos e obrigações sociais, inclusive os decorrentes das Portarias Interministeriais MCTIC/MDIC acima indicadas, conforme consta da documentação juntada ao Processo acima referido, já devidamente registrada nos órgãos próprios, resolve:
 
 **Art. 1º** Fica alterada a denominação social de PHILIPS LIGHTING ILUMINACAO LTDA. para SIGNIFY ILUMINACAO BRASIL LTDA., CNPJ/MF nº 22.555.787/0003-52, a partir da data em que se efetivou a alteração da denominação social da empresa, nas seguintes Portarias Interministeriais MCTIC/MDIC:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria Interministerial MCTIC/MDIC nº</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no D.O.U.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.374</p></td>      <td rowspan="1" colspan="1"><p>19/08/2016</p></td>      <td rowspan="1" colspan="1"><p>22/08/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.927</p></td>      <td rowspan="1" colspan="1"><p>17/07/2017</p></td>      <td rowspan="1" colspan="1"><p>18/07/2017</p></td>     </tr>    </tbody>   </table>
+| Portaria Interministerial MCTIC/MDIC nº | Data | Publicação no D.O.U. |
+| --- | --- | --- |
+| 3.374 | 19/08/2016 | 22/08/2016 |
+| 3.927 | 17/07/2017 | 18/07/2017 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, ficando convalidados todos os atos praticados pela empresa SIGNIFY ILUMINACAO BRASIL LTDA., CNPJ/MF nº 22.555.787/0003-52, em decorrência da alteração da denominação social, desde a data em que esta se operou.
 

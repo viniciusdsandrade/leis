@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62242/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62242/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62242"
-sha256_texto: "335351f4913cbd8ea3571d35e8cdf2bbdec7eb1c722628b9f31625c55bf690c0"
+sha256_texto: "94654647bb7b659b4221800a1cb0492da281ecf7c1a75569875bed72488da480"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 309, de 6 de março de 2015
@@ -27,9 +27,17 @@ Anular as inscrições, no Cadastro Nacional de Pessoa Jurídica (CNPJ), dos con
 
 A anulação das inscrições é motivada pela constatação de mais de um número de inscrição para a mesma pessoa jurídica (multiplicidade de inscrição), conforme previsto no inciso I do art. 33 da supracitada IN.
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			Nº: 13069.721191/2014-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			LUCIO AMARANTE EMPREENDIMENTO IMOBILIARIO SPE LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			12.667.710/0002-30</p>  		</td>  	</tr>  </table>
+PROCESSO Nº: 13069.721191/2014-16
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO:  			18186.720534/2015-85</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			VALORES CORPORATIVOS SOFTTEK SOCIEDAD ANONIMA DE CAPITAL VARIABLE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			09.163.158/0001-57</p>  		</td>  	</tr>  </table>
+CONTRIBUINTE: LUCIO AMARANTE EMPREENDIMENTO IMOBILIARIO SPE LTDA
+
+CNPJ: 12.667.710/0002-30
+
+PROCESSO: 18186.720534/2015-85
+
+CONTRIBUINTE: VALORES CORPORATIVOS SOFTTEK SOCIEDAD ANONIMA DE CAPITAL VARIABLE
+
+CNPJ: 09.163.158/0001-57
 
 Data de cancelamento: efeitos a partir da data de inscrição.
 

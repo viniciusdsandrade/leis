@@ -35,4 +35,10 @@ Substituta
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada:BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DO TTD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>10.144.628/0003-86</p></td>      <td rowspan="1" colspan="1"><p>Petrobras Biocombustíveis S/A</p></td>      <td rowspan="1" colspan="1"><p>1º.01.2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>13.463.913/0003-58</p></td>      <td rowspan="1" colspan="1"><p>Oleoplan Nordeste Indústria de Biocombustível LTDA</p></td>      <td rowspan="1" colspan="1"><p>1º.01.2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada:BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DO TTD</td></tr>
+<tr><td>1</td><td>BA</td><td>10.144.628/0003-86</td><td>Petrobras Biocombustíveis S/A</td><td>1º.01.2022</td></tr>
+<tr><td>2</td><td>BA</td><td>13.463.913/0003-58</td><td>Oleoplan Nordeste Indústria de Biocombustível LTDA</td><td>1º.01.2022</td></tr>
+</table>

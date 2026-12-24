@@ -31,15 +31,33 @@ ERNESTO LOZARDO
 
 \*Republicada por ter saído com incorreções no DOU do dia 19/12/2018, seção 1, paginas 165 e 166.
 
-## ANEXO l — <table><tr><td><p>PLANO DE METAS DE DESEMPENHO INSTITUCIONAL</p></td></tr><tr><td></td></tr><tr><td><p>Metas Globais 2019</p></td></tr></table>
+## ANEXO l —
 
-<table><tr></tr><tr><td><p>Descrição da Meta</p></td><td><p>Quantidade</p></td></tr><tr><td><p>META 1: Realização de avaliações de programas governamentais no âmbito do CMAP</p></td><td><p>9</p></td></tr><tr><td><p>META 2: Realização de avaliações e proposições de programas governamentais no âmbito do Plano Plurianual - PPA</p></td><td><p>26</p></td></tr><tr><td><p>META 3: Realização de avaliações de programas governamentais e elaboração de estudos e relatórios técnicos no âmbito dos Objetivos do Desenvolvimento Sustentável - ODS</p></td><td><p>17</p></td></tr><tr><td><p>META 4: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes</p></td><td><p>439</p></td></tr><tr><td><p>META 5: Apresentação de estudos e pesquisas em eventos externos</p></td><td><p>86</p></td></tr><tr><td><p>META 6: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros</p></td><td><p>128</p></td></tr></table>
+PLANO DE METAS DE DESEMPENHO INSTITUCIONAL
 
-<table><tr></tr><tr><td><p>Metas Intermediárias 2019</p></td></tr></table>
+Metas Globais 2019
+
+| Descrição da Meta | Quantidade |
+| --- | --- |
+| META 1: Realização de avaliações de programas governamentais no âmbito do CMAP | 9 |
+| META 2: Realização de avaliações e proposições de programas governamentais no âmbito do Plano Plurianual - PPA | 26 |
+| META 3: Realização de avaliações de programas governamentais e elaboração de estudos e relatórios técnicos no âmbito dos Objetivos do Desenvolvimento Sustentável - ODS | 17 |
+| META 4: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes | 439 |
+| META 5: Apresentação de estudos e pesquisas em eventos externos | 86 |
+| META 6: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros | 128 |
+
+Metas Intermediárias 2019
 
 Metas Finalísticas
 
-<table><tr></tr><tr><td><p>Descrição da meta</p></td><td><p>DIEST1</p></td><td><p>DIMAC2</p></td><td><p>DINTE3</p></td><td><p>DIRUR4</p></td><td><p>DISET5</p></td><td><p>DISOC6</p></td><td><p>ASTEC7</p></td></tr><tr><td><p>META 1: Realização de avaliações de programas governamentais no âmbito do CMAP</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>2</p></td><td><p>2</p></td><td><p>5</p></td><td><p>0</p></td></tr><tr><td><p>META 2: Realização de avaliações e proposições de programas governamentais no âmbito do Plano Plurianual - PPA</p></td><td><p>5</p></td><td><p>2</p></td><td><p>1</p></td><td><p>7</p></td><td><p>1</p></td><td><p>10</p></td><td><p>0</p></td></tr><tr><td><p>META 3: Realização de avaliações de programas governamentais e elaboração de estudos e relatórios técnicos no âmbito dos Objetivos do Desenvolvimento Sustentável - ODS</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>4</p></td><td><p>3</p></td><td><p>6</p></td><td><p>0</p></td></tr><tr><td><p>META 4: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes</p></td><td><p>80</p></td><td><p>85</p></td><td><p>37</p></td><td><p>102</p></td><td><p>60</p></td><td><p>70</p></td><td><p>5</p></td></tr><tr><td><p>META 5: Apresentação de estudos e pesquisas em eventos externos</p></td><td><p>10</p></td><td><p>10</p></td><td><p>12</p></td><td><p>16</p></td><td><p>7</p></td><td><p>30</p></td><td><p>1</p></td></tr><tr><td><p>META 6: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros</p></td><td><p>25</p></td><td><p>20</p></td><td><p>15</p></td><td><p>13</p></td><td><p>15</p></td><td><p>40</p></td><td><p>0</p></td></tr></table>
+| Descrição da meta | DIEST1 | DIMAC2 | DINTE3 | DIRUR4 | DISET5 | DISOC6 | ASTEC7 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| META 1: Realização de avaliações de programas governamentais no âmbito do CMAP | 0 | 0 | 0 | 2 | 2 | 5 | 0 |
+| META 2: Realização de avaliações e proposições de programas governamentais no âmbito do Plano Plurianual - PPA | 5 | 2 | 1 | 7 | 1 | 10 | 0 |
+| META 3: Realização de avaliações de programas governamentais e elaboração de estudos e relatórios técnicos no âmbito dos Objetivos do Desenvolvimento Sustentável - ODS | 1 | 1 | 2 | 4 | 3 | 6 | 0 |
+| META 4: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes | 80 | 85 | 37 | 102 | 60 | 70 | 5 |
+| META 5: Apresentação de estudos e pesquisas em eventos externos | 10 | 10 | 12 | 16 | 7 | 30 | 1 |
+| META 6: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros | 25 | 20 | 15 | 13 | 15 | 40 | 0 |
 
 1\. Diretoria de Estudos e Políticas do Estado, das Instituições e da Democracia.
 
@@ -55,4 +73,27 @@ Metas Finalísticas
 
 7\. Assessoria Técnica da Presidência.
 
-<table><tr><td><p>Metas de Gestão 2019</p></td></tr><tr><td></td></tr><tr><td><p>Assessoria de Planejamento e Articulação Institucional de Projetos e Pesquisas - ASPLA</p></td></tr><tr><td><p>Descrição da meta</p></td><td><p>Meta</p></td></tr><tr><td><p>Definição de prioridade de monitoramento em 100% das Unidade Organizacionais</p></td><td><p>100%</p></td></tr><tr><td></td></tr><tr><td><p>Assessoria de Imprensa e Comunicação - ASCOM</p></td></tr><tr><td><p>Descrição da meta</p></td><td><p>Meta</p></td></tr><tr><td><p>Implementação de uma Política de Comunicação</p></td><td><p>100%</p></td></tr><tr><td></td></tr><tr><td><p>Diretoria de Desenvolvimento Institucional - DIDES</p></td></tr><tr><td><p>Descrição da meta</p></td><td><p>Meta</p></td></tr><tr><td><p>Redução de 5% no tempo ajustado de processamento de processos críticos</p></td><td><p>100%</p></td></tr><tr><td><p>Construção de cenários prospectivos para a Biblioteca</p></td><td><p>100%</p></td></tr><tr><td></td></tr><tr><td><p>Auditoria Interna - AUDIN</p></td></tr><tr><td><p>Descrição da meta</p></td><td><p>Meta</p></td></tr><tr><td><p>Execução do Plano Anual de Atividades de Auditoria - PAIN/2019 aprovado pelo Ministério da Transparência e Controladoria Geral da União - CGU</p></td><td><p>100%</p></td></tr><tr><td></td></tr><tr><td><p>Corregedoria - COREG</p></td></tr><tr><td><p>Descrição da meta</p></td><td><p>Meta</p></td></tr><tr><td><p>Atendimento das demandas correcionais do ano de 2019, conforme disposto na Portaria Ipea nº 374, de 24/11/2017 e alterações posteriores.</p></td><td><p>100%</p></td></tr><tr><td></td></tr><tr><td><p>Ouvidoria - OUVID</p></td></tr><tr><td><p>Descrição da meta</p></td><td><p>Meta</p></td></tr><tr><td><p>Apresentação de resposta conclusiva às manifestações recebidas, nos prazos estabelecidos pela Instrução Normativa nº 5, de 18 de junho de 2018, da Ouvidoria-Geral da União do Ministério da Transparência e Controladoria-Geral da União - CGU</p></td><td><p>100%</p></td></tr><tr><td></td></tr><tr><td><p>Unidade Descentralizada do IPEA no Rio de Janeiro</p></td></tr><tr><td><p>Descrição da meta</p></td><td><p>Meta</p></td></tr><tr><td><p>Redução de 5% no tempo ajustado de processamento de processos críticos</p></td><td><p>100%</p></td></tr></table>
+| Metas de Gestão 2019 |  |
+| --- | --- |
+| Assessoria de Planejamento e Articulação Institucional de Projetos e Pesquisas - ASPLA |  |
+| Descrição da meta | Meta |
+| Definição de prioridade de monitoramento em 100% das Unidade Organizacionais | 100% |
+| Assessoria de Imprensa e Comunicação - ASCOM |  |
+| Descrição da meta | Meta |
+| Implementação de uma Política de Comunicação | 100% |
+| Diretoria de Desenvolvimento Institucional - DIDES |  |
+| Descrição da meta | Meta |
+| Redução de 5% no tempo ajustado de processamento de processos críticos | 100% |
+| Construção de cenários prospectivos para a Biblioteca | 100% |
+| Auditoria Interna - AUDIN |  |
+| Descrição da meta | Meta |
+| Execução do Plano Anual de Atividades de Auditoria - PAIN/2019 aprovado pelo Ministério da Transparência e Controladoria Geral da União - CGU | 100% |
+| Corregedoria - COREG |  |
+| Descrição da meta | Meta |
+| Atendimento das demandas correcionais do ano de 2019, conforme disposto na Portaria Ipea nº 374, de 24/11/2017 e alterações posteriores. | 100% |
+| Ouvidoria - OUVID |  |
+| Descrição da meta | Meta |
+| Apresentação de resposta conclusiva às manifestações recebidas, nos prazos estabelecidos pela Instrução Normativa nº 5, de 18 de junho de 2018, da Ouvidoria-Geral da União do Ministério da Transparência e Controladoria-Geral da União - CGU | 100% |
+| Unidade Descentralizada do IPEA no Rio de Janeiro |  |
+| Descrição da meta | Meta |
+| Redução de 5% no tempo ajustado de processamento de processos críticos | 100% |

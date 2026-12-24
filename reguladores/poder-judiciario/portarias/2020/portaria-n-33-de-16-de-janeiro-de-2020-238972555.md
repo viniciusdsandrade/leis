@@ -47,7 +47,40 @@ Min. ROSA WEBER
 
 ## ANEXO I
 
-<table><tr><td><p></p><p>AUTORIZAÇÕES INCISO IV, § 1º DO ART. 1º PORTARIA TSE Nº 671/2017</p></td></tr><tr><td></td><td></td><td></td><td><p>Unidade</p></td></tr><tr><td><p>UNIDADE ORÇAMENTÁRIA</p></td><td><p>QTDE CARGOS EFETIVOS VAGOS AUTORIZADOS PARA PROVIMENTO</p></td></tr><tr><td></td><td><p>ANALISTA JUDICIÁRIO</p></td><td><p>TÉCNICO JUDICIÁRIO</p></td><td><p>TOTAL</p></td></tr><tr><td><p>TSE</p></td><td><p>8</p></td><td><p>13</p></td><td><p>21</p></td></tr><tr><td><p>TRE - AC</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>TRE - AL</p></td><td><p>1</p></td><td><p>4</p></td><td><p>5</p></td></tr><tr><td><p>TRE - AM</p></td><td><p>3</p></td><td><p>3</p></td><td><p>6</p></td></tr><tr><td><p>TRE - BA</p></td><td><p>4</p></td><td><p>9</p></td><td><p>13</p></td></tr><tr><td><p>TRE - CE</p></td><td><p>9</p></td><td><p>9</p></td><td><p>18</p></td></tr><tr><td><p>TRE - DF</p></td><td><p>2</p></td><td><p>4</p></td><td><p>6</p></td></tr><tr><td><p>TRE - ES</p></td><td><p>2</p></td><td><p>2</p></td><td><p>4</p></td></tr><tr><td><p>TRE - GO</p></td><td><p>2</p></td><td><p>4</p></td><td><p>6</p></td></tr><tr><td><p>TRE - MA</p></td><td><p>3</p></td><td><p>3</p></td><td><p>6</p></td></tr><tr><td><p>TRE - MT</p></td><td><p>5</p></td><td><p>3</p></td><td><p>8</p></td></tr><tr><td><p>TRE - MS</p></td><td><p>2</p></td><td><p>7</p></td><td><p>9</p></td></tr><tr><td><p>TRE - MG</p></td><td><p>9</p></td><td><p>22</p></td><td><p>31</p></td></tr><tr><td><p>TRE - PA</p></td><td><p>4</p></td><td><p>5</p></td><td><p>9</p></td></tr><tr><td><p>TRE - PB</p></td><td><p>5</p></td><td><p>4</p></td><td><p>9</p></td></tr><tr><td><p>TRE - PR</p></td><td><p>9</p></td><td><p>27</p></td><td><p>36</p></td></tr><tr><td><p>TRE - PE</p></td><td><p>4</p></td><td><p>14</p></td><td><p>18</p></td></tr><tr><td><p>TRE - PI</p></td><td><p>1</p></td><td><p>7</p></td><td><p>8</p></td></tr><tr><td><p>TRE - RJ</p></td><td><p>12</p></td><td><p>26</p></td><td><p>38</p></td></tr><tr><td><p>TRE - RN</p></td><td><p>1</p></td><td><p>3</p></td><td><p>4</p></td></tr><tr><td><p>TRE - RS</p></td><td><p>8</p></td><td><p>12</p></td><td><p>20</p></td></tr><tr><td><p>TRE - RO</p></td><td><p>2</p></td><td><p>4</p></td><td><p>6</p></td></tr><tr><td><p>TRE - SC</p></td><td><p>5</p></td><td><p>10</p></td><td><p>15</p></td></tr><tr><td><p>TRE - SP</p></td><td><p>23</p></td><td><p>38</p></td><td><p>61</p></td></tr><tr><td><p>TRE - SE</p></td><td><p>2</p></td><td><p>1</p></td><td><p>3</p></td></tr><tr><td><p>TRE - TO</p></td><td><p>3</p></td><td><p>3</p></td><td><p>6</p></td></tr><tr><td><p>TRE - RR</p></td><td><p>-</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>TRE - AP</p></td><td><p>-</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>TOTAL</p></td><td><p>130</p></td><td><p>244</p></td><td><p>374</p></td></tr></table>
+| AUTORIZAÇÕES INCISO IV, § 1º DO ART. 1º PORTARIA TSE Nº 671/2017 |  |  |  |
+| --- | --- | --- | --- |
+|  |  |  | Unidade |
+| UNIDADE ORÇAMENTÁRIA | QTDE CARGOS EFETIVOS VAGOS AUTORIZADOS PARA PROVIMENTO |  |  |
+|  | ANALISTA JUDICIÁRIO | TÉCNICO JUDICIÁRIO | TOTAL |
+| TSE | 8 | 13 | 21 |
+| TRE - AC | 1 | 1 | 2 |
+| TRE - AL | 1 | 4 | 5 |
+| TRE - AM | 3 | 3 | 6 |
+| TRE - BA | 4 | 9 | 13 |
+| TRE - CE | 9 | 9 | 18 |
+| TRE - DF | 2 | 4 | 6 |
+| TRE - ES | 2 | 2 | 4 |
+| TRE - GO | 2 | 4 | 6 |
+| TRE - MA | 3 | 3 | 6 |
+| TRE - MT | 5 | 3 | 8 |
+| TRE - MS | 2 | 7 | 9 |
+| TRE - MG | 9 | 22 | 31 |
+| TRE - PA | 4 | 5 | 9 |
+| TRE - PB | 5 | 4 | 9 |
+| TRE - PR | 9 | 27 | 36 |
+| TRE - PE | 4 | 14 | 18 |
+| TRE - PI | 1 | 7 | 8 |
+| TRE - RJ | 12 | 26 | 38 |
+| TRE - RN | 1 | 3 | 4 |
+| TRE - RS | 8 | 12 | 20 |
+| TRE - RO | 2 | 4 | 6 |
+| TRE - SC | 5 | 10 | 15 |
+| TRE - SP | 23 | 38 | 61 |
+| TRE - SE | 2 | 1 | 3 |
+| TRE - TO | 3 | 3 | 6 |
+| TRE - RR | - | 4 | 4 |
+| TRE - AP | - | 2 | 2 |
+| TOTAL | 130 | 244 | 374 |
 
 Nota(s):
 

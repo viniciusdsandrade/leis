@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40023/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40023/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40023"
-sha256_texto: "1c44366fb9ed81567a8fff0639e49eafe27b8812ebb4a73e465f9414e12f0fe2"
+sha256_texto: "31850793d7a5c8f1b197b8533b09c37b564ef4506df33ce4fb85b810a2d11dae"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 2, de 28 de fevereiro de 2013
@@ -25,15 +25,26 @@ O Inspetor Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortalez
 
 **Art. 1º** Incluídos no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    NOME    </td>    <td>    CPF    </td>    <td>    PROCESSO    </td>   </tr>   <tr>    <td>    Hayan Moraes Negreiros    </td>    <td>    <p>658.745.873-49</p>    </td>    <td>    <p>11131.720141/2013-04</p>    </td>   </tr>   <tr>    <td>    Josimary Pereira Duarte Negreiros    </td>    <td>    <p>634.998.783-72</p>    </td>    <td>    <p>11131.720214/2013-50</p>    </td>   </tr>   <tr>    <td>    Pedro Jorge Cabral Tavares Filho    </td>    <td>    <p>042.263.103-57</p>    </td>    <td>    <p>11131.720081/2013-11</p>    </td>   </tr>   <tr>    <td>    José de Paulo do Nascimento Júnior    </td>    <td>    <p>726.256.354-87</p>    </td>    <td>    <p>11131.720247/2013-08</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| Hayan Moraes Negreiros | 658.745.873-49 | 11131.720141/2013-04 |
+| Josimary Pereira Duarte Negreiros | 634.998.783-72 | 11131.720214/2013-50 |
+| Pedro Jorge Cabral Tavares Filho | 042.263.103-57 | 11131.720081/2013-11 |
+| José de Paulo do Nascimento Júnior | 726.256.354-87 | 11131.720247/2013-08 |
 
 **Art. 2º** Incluídos no Registro de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    NOME    </td>    <td>    CPF    </td>    <td>    PROCESSO    </td>   </tr>   <tr>    <td>    Luciano Holanda Montinegro    </td>    <td>    <p>011.363.364-51</p>    </td>    <td>    <p>11131.720195/2012-81</p>    </td>   </tr>   <tr>    <td>    Etiene Antoine Alencar Sales    </td>    <td>    <p>892.915.223-68</p>    </td>    <td>    <p>11131.720415/2012-76</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| Luciano Holanda Montinegro | 011.363.364-51 | 11131.720195/2012-81 |
+| Etiene Antoine Alencar Sales | 892.915.223-68 | 11131.720415/2012-76 |
 
 **Art. 3º** Excluídos do Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    NOME (Inscrição)    </td>    <td>    CPF    </td>    <td>    PROCESSO    </td>   </tr>   <tr>    <td>    Luciano Holanda Montinegro (4A.0.385)    </td>    <td>    <p>011.363.364-51</p>    </td>    <td>    <p>11131.720195/2012-81</p>    </td>   </tr>   <tr>    <td>    Etiene Antoine Alencar Sales    (3A.0.200)    </td>    <td>    <p>892.915.223-68</p>    </td>    <td>    <p>11131.720415/2012-76</p>    </td>   </tr>  </table>
+| NOME (Inscrição) | CPF | PROCESSO |
+| --- | --- | --- |
+| Luciano Holanda Montinegro (4A.0.385) | 011.363.364-51 | 11131.720195/2012-81 |
+| Etiene Antoine Alencar Sales (3A.0.200) | 892.915.223-68 | 11131.720415/2012-76 |
 
 **Art. 4º** Os Despachantes Aduaneiros e Ajudantes de Despachante Aduaneiro retromencionados deverão, também, incluir seus dados cadastrais até o dia 28/03/2013 - mediante utilização de certificado digital - no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins da sua efetivação no Registro Informatizado de Despachantes Aduaneiros e Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012, dentro dos prazos fixados pelo ADE-COANA nº 38, de 11/12/2012, publicado no DOU de 12/12/2012.
 

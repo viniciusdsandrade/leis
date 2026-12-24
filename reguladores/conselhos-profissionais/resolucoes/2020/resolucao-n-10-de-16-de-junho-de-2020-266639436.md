@@ -23,7 +23,17 @@ A Presidente do CONSELHO REGIONAL DE SERVIÇO SOCIAL - 22ª REGIÃO, no uso de s
 
 **Art. 1º** Cancelar a Inscrição Principal dos/as profissionais de Serviço Social listados abaixo:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>NOME</p></td><td><p>Nº CRESS</p></td><td><p>IES</p></td></tr><tr><td><p>01</p></td><td><p>ALCIENE RABELO SANTOS CORREIA</p></td><td><p>3529</p></td><td><p>Faculdade de Mantena (FAMA)</p></td></tr><tr><td><p>02</p></td><td><p>ADAILDO TEIXEIRA RIBEIRO</p></td><td><p>5028</p></td><td><p>Faculdade de Mantena (FAMA)</p></td></tr><tr><td><p>03</p></td><td><p>ADEQUILDA JARDIM BELO</p></td><td><p>3482</p></td><td><p>Faculdade Cidade de Ganhães (FACIG)</p></td></tr><tr><td><p>04</p></td><td><p>CORTESLANGIA FERREIRA CORTEZ</p></td><td><p>3480</p></td><td><p>Faculdade Cidade de Ganhães (FACIG)</p></td></tr><tr><td><p>05</p></td><td><p>DAYANE SOUZA SANTOS</p></td><td><p>3481</p></td><td><p>Faculdade Cidade de Ganhães (FACIG)</p></td></tr><tr><td><p>06</p></td><td><p>EMANUELLY MASCARENHAS E SILVA</p></td><td><p>3336</p></td><td><p>Faculdade Cidade de Ganhães (FACIG)</p></td></tr><tr><td><p>07</p></td><td><p>FRANCISCO LEITE DA SILVA</p></td><td><p>3103</p></td><td><p>Faculdade de Mantena (FAMA)</p></td></tr><tr><td><p>08</p></td><td><p>NAILDES SOARES DE SOUSA</p></td><td><p>5099</p></td><td><p>Faculdade de Mantena (FAMA)</p></td></tr><tr><td><p>09</p></td><td><p>RITA DE CASSIA RODRIGUES DE CASTRO</p></td><td><p>3525</p></td><td><p>Faculdade Cidade de Ganhães (FACIG)</p></td></tr></table>
+| Nº | NOME | Nº CRESS | IES |
+| --- | --- | --- | --- |
+| 01 | ALCIENE RABELO SANTOS CORREIA | 3529 | Faculdade de Mantena (FAMA) |
+| 02 | ADAILDO TEIXEIRA RIBEIRO | 5028 | Faculdade de Mantena (FAMA) |
+| 03 | ADEQUILDA JARDIM BELO | 3482 | Faculdade Cidade de Ganhães (FACIG) |
+| 04 | CORTESLANGIA FERREIRA CORTEZ | 3480 | Faculdade Cidade de Ganhães (FACIG) |
+| 05 | DAYANE SOUZA SANTOS | 3481 | Faculdade Cidade de Ganhães (FACIG) |
+| 06 | EMANUELLY MASCARENHAS E SILVA | 3336 | Faculdade Cidade de Ganhães (FACIG) |
+| 07 | FRANCISCO LEITE DA SILVA | 3103 | Faculdade de Mantena (FAMA) |
+| 08 | NAILDES SOARES DE SOUSA | 5099 | Faculdade de Mantena (FAMA) |
+| 09 | RITA DE CASSIA RODRIGUES DE CASTRO | 3525 | Faculdade Cidade de Ganhães (FACIG) |
 
 **Art. 2º** - Esta resolução entrará em vigor a partir de sua publicação.
 

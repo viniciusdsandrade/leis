@@ -51,4 +51,7 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Total de Adolescentes</p></td>      <td rowspan="1" colspan="1"><p>Valor mensal por Unidade</p></td>      <td rowspan="1" colspan="1"><p>Valor total a ser repassado mensalmente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Caicó</p></td>      <td rowspan="1" colspan="1"><p>CASE Caicó</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>7.486,50</p></td>      <td rowspan="1" colspan="1"><p>R$ 14.973,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Casep Seridó</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>7.486,50</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| RN | Caicó | CASE Caicó | Municipal | 33 | 7.486,50 | R$ 14.973,00 |
+|  |  | Casep Seridó |  | 12 | 7.486,50 |  |

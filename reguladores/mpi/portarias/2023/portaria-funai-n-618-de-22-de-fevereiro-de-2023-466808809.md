@@ -37,6 +37,11 @@ JOENIA BATISTA DE CARVALHO
 
 ..................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE PROMOÇÃO AO DESENVOLVIMENTO SUSTENTAVEL</p></td>      <td rowspan="1" colspan="1"><p>DPDS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-----------------------------------------------------</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Gestão Ambiental</p></td>      <td rowspan="1" colspan="1"><p>CGGam</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-----------------------------------------------------</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Promoção dos Direitos Sociais</p></td>      <td rowspan="1" colspan="1"><p>CGPDS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>    </tbody>   </table>
+| DIRETORIA DE PROMOÇÃO AO DESENVOLVIMENTO SUSTENTAVEL | DPDS | 1 | Diretor | CCE 1.15 |
+| --- | --- | --- | --- | --- |
+| ----------------------------------------------------- |  |  |  |  |
+| Coordenação-Geral de Gestão Ambiental | CGGam | 1 | Coordenador-Geral | CCE 1.13 |
+| ----------------------------------------------------- |  |  |  |  |
+| Coordenação-Geral de Promoção dos Direitos Sociais | CGPDS | 1 | Coordenador-Geral | FCE 1.13 |
 
 ................................................................................................................................" (NR)

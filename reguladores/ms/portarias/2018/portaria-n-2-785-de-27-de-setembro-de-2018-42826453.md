@@ -31,4 +31,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DE EMENDAS PARLAMENTARES DESTINADOS AO INCREMENTO TEMPORÁRIO DO TETO DA MÉDIA E ALTA COMPLEXIDADE - MAC.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>CNES</p></td><td><p>VALOR</p></td></tr><tr><td><p>MG</p></td><td><p>TEOFILO OTONI</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000203238201800</p></td><td><p>340.000,00</p></td><td><p>81785125</p></td><td><p>340.000,00</p></td><td><p>10122201545250001</p></td><td><p>2220164</p></td><td><p>340.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | TEOFILO OTONI | FUNDO MUNICIPAL DE SAUDE | 36000203238201800 | 340.000,00 | 81785125 | 340.000,00 | 10122201545250001 | 2220164 | 340.000,00 |

@@ -29,4 +29,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CÓD. DA EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR EMENDA (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROSPOTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>SENADOR MODESTINO GONCALVES</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE</p></td>      <td rowspan="1" colspan="1"><p>36000580775202400</p></td>      <td rowspan="1" colspan="1"><p>4315000439910011</p></td>      <td rowspan="1" colspan="1"><p>R$ 450.000,00R$ 300.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 750.000,00</p></td>      <td rowspan="1" colspan="1"><p>10.301.5119.2E89.003010.301.5119.2E89.0031</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. DA EMENDA | VALOR POR EMENDA (R$) | VALOR TOTAL DA PROSPOTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | SENADOR MODESTINO GONCALVES | FUNDO MUNICIPAL DE SAUDE | 36000580775202400 | 4315000439910011 | R$ 450.000,00R$ 300.000,00 | R$ 750.000,00 | 10.301.5119.2E89.003010.301.5119.2E89.0031 |

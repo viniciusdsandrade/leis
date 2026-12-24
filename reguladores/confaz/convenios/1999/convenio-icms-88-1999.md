@@ -29,7 +29,9 @@ CONVÊNIO
 
 Ficam alterados os itens 74 e 75 do Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, para:
 
-<table><tr><td>            <p>     74    </p>   </td>   <td>            <p>     VÉSPER S.A.    </p>   </td>   <td>            <p>     Rio de Janeiro - RJ    </p>   </td>   <td>            <p>     RJ, MG, ES, SE, AL, BA, PE, CE, PB, RN, PI, MA, PA, AM, AP e RO    </p>   </td>  </tr><tr><td>            <p>     75    </p>   </td>   <td>            <p>     INTELIG Telecomunicações Ltda.    </p>   </td>   <td>            <p>     Rio de Janeiro - RJ    </p>   </td>   <td>            <p>     LONGA DISTÄNCIA    </p>   </td>  </tr></table>
+| 74 | VÉSPER S.A. | Rio de Janeiro - RJ | RJ, MG, ES, SE, AL, BA, PE, CE, PB, RN, PI, MA, PA, AM, AP e RO |
+| --- | --- | --- | --- |
+| 75 | INTELIG Telecomunicações Ltda. | Rio de Janeiro - RJ | LONGA DISTÄNCIA |
 
 **Cláusula segunda**
 

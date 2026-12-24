@@ -29,7 +29,9 @@ Considerando as informações da Secretaria Estadual de Saúde do Pará - SES/PA
 
 **Art. 1º** Fica desabilitado o Hospital a seguir relacionado do Cadastro Nacional de Estabelecimentos de Saúde (CNES), como Hospital Amigo da Criança.
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>CNPJ/CGC</p></td><td><p>Razão Social</p></td><td><p>Fantasia</p></td><td><p>Município</p></td><td><p>UF</p></td><td><p>Código/Descrição da Habilitação</p></td></tr><tr><td><p>2329891</p></td><td><p>60.975.737/0026-00</p></td><td><p>Sociedade Beneficente São Camilo</p></td><td><p>Hospital Sagrada Família</p></td><td><p>Santarém</p></td><td><p>PA</p></td><td><p>1404 - HOSPITAL AMIGO DA CRIANCA</p></td></tr></table>
+| CNES | CNPJ/CGC | Razão Social | Fantasia | Município | UF | Código/Descrição da Habilitação |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2329891 | 60.975.737/0026-00 | Sociedade Beneficente São Camilo | Hospital Sagrada Família | Santarém | PA | 1404 - HOSPITAL AMIGO DA CRIANCA |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

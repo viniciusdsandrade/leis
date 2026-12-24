@@ -37,4 +37,6 @@ GUSTAVO H. RIGODANZO CANUTO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 02) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Curitiba/PR</p></td><td><p>3182.4.2205/2018</p></td><td><p>Projeto Executivo de engenharia para a requalificação da rua Francisco Mota Machado e outras e Projeto Executivo para a construção do novo terminal Capão da Imbuia.</p></td><td><p>Caixa Econômica Federal</p></td><td><p>R$1.088.158,71</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Curitiba/PR | 3182.4.2205/2018 | Projeto Executivo de engenharia para a requalificação da rua Francisco Mota Machado e outras e Projeto Executivo para a construção do novo terminal Capão da Imbuia. | Caixa Econômica Federal | R$1.088.158,71 |

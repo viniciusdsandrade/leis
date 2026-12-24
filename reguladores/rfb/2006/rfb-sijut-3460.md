@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3460/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3460/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3460"
-sha256_texto: "bd9746a6d6a96a261c35545a2cd5146bf5f576e3da9a9b5d88ff6b84bf64c474"
+sha256_texto: "9f3692379ff8e215acd19c61beb6ad960ac2454f10e2146eff00b5cdd04563f0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 7, de 26 de janeiro de 2006
@@ -35,4 +35,9 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA II DERBY AZUL SLIMS SOFT CUP 29/09/2005 I HOLLYWOOD ALPS PACK BLEND KS/SC SOFT 17/10/2005 III-B KENT ION BLUE KS 09/ 11/ 2005 III-B KENT ION WHITE KS 09/ 11/ 2005
 
-<table>   <tbody><tr>    <td>    <p>CLASSE</p>     <p>FISCAL</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>VERSÃO</p>     </td>    <td>    <p>VIGÊNCIA</p>    </td>    </tr>   <tr>    <td>    <p>II</p>     </td>    <td>    <p>DERBY</p>    </td>    <td>    <p>AZUL    SLIMS SOFT CUP</p>    </td>    <td>     <p>29/09/2005</p>    </td>    </tr>   <tr>    <td>    <p>I</p>    </td>    <td>     <p>HOLLYWOOD</p>    </td>    <td>    <p>              ALPS</p>    <p>PACK</p>    <p>BLEND</p>     <p>KS/SC</p>    <p>              SOFT</p>    </td>    <td>    <p>17/10/2005</p>    </td>    </tr>    <tr>    <td>    <p>III-B</p>    </td>    <td>    <p>KENT</p>    </td>    <td>     <p>ION BLUE    KS</p>    </td>    <td>    <p>09/ 11/    2005</p>    </td>    </tr>   <tr>    <td>     <p>III-B</p>    </td>    <td>    <p>KENT</p>    </td>    <td>    <p>ION WHITE    KS</p>     </td>    <td>    <p>09/ 11/ 2005</p>    </td>    </tr>  </tbody></table>
+| CLASSE<br>FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| II | DERBY | AZUL SLIMS SOFT CUP | 29/09/2005 |
+| I | HOLLYWOOD | ALPS<br>PACK<br>BLEND<br>KS/SC<br>SOFT | 17/10/2005 |
+| III-B | KENT | ION BLUE KS | 09/ 11/ 2005 |
+| III-B | KENT | ION WHITE KS | 09/ 11/ 2005 |

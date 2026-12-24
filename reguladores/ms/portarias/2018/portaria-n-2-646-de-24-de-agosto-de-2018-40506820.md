@@ -35,7 +35,11 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Especial
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir relacionado como Centro de Atendimento de Urgência Tipo III aos Pacientes com AVC - código 16.17:
 
-<table><tr></tr><tr><td><p>Estabelecimento/ Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital Pronto Socorro Mário Pinotti</p></td><td><p>2337339</p></td><td><p>07.917.818/0001-12</p></td></tr><tr><td><p>Número de Leitos</p></td><td><p>20 leitos (5 agudos e 15 integrais)</p></td></tr><tr><td><p>Código da habilitação</p></td><td><p>16.17 - Centro de Atendimento de Urgência Tipo III aos Pacientes com AVC</p></td></tr></table>
+| Estabelecimento/ Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| Hospital Pronto Socorro Mário Pinotti | 2337339 | 07.917.818/0001-12 |
+| Número de Leitos | 20 leitos (5 agudos e 15 integrais) |  |
+| Código da habilitação | 16.17 - Centro de Atendimento de Urgência Tipo III aos Pacientes com AVC |  |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 2/GM/MS, de 28 de setembro de 2017, que consolida as Normas sobre as Políticas Nacionais de Saúde do Sistema Único de Saúde, terão suspensos os efeitos de seu cadastramento.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67854/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67854/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67854"
-sha256_texto: "5e81a35786012d2a3d2ffd241cd45f82733963b867f8f0fe3bf641c18c88b0c1"
+sha256_texto: "e11ec90649448446097f439eac62a455a4bd8bef7e23b49e24ff3ac7e9e0be38"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 146, de 16 de setembro de 2015
@@ -25,7 +25,12 @@ O CHEFE DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVIDADE FISCAL
 
 **Artigo 1º** – Autorizar o fornecimento de 270 (duzentos e setenta) selos de controle de IPI, cor amarelo, tipo Uísque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa INTERFOOD IMPORTAÇÃO LTDA, CNPJ 36.357.994/0002-26, para os produtos e quantidades abaixo informados:
 
-<table>  		<col>  		<col>  		<col>  		<thead>  			<tr>  				<td>  					<p>Marca  					Comercial   					</p>  				</td>  				<td>  					<p>Características  					do Produto</p>  				</td>  				<td>  					<p>Total  					de Unidades</p>  				</td>  			</tr>  		</thead>  		<tbody>  			<tr>  				<td>  					<p>WHISKY  					DALMORE 15 ANOS</p>  				</td>  				<td>  					<p>12  					cx. com 6 garrafas de 750 ml</p>  				</td>  				<td>  					<p>72</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>WHISKY  					DALMORE 18 ANOS</p>  				</td>  				<td>  					<p>11  					cx. com 6 garrafas de 750 ml</p>  				</td>  				<td>  					<p>66</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>WHISKY  					JURA DIURACH’S OWN 16 ANOS</p>  				</td>  				<td>  					<p>11  					cx. com 6 garrafas de 750 ml</p>  				</td>  				<td>  					<p>66</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>WHISKY  					JURA PROPHECY   					</p>  				</td>  				<td>  					<p>11  					cx. com 6 garrafas de 750 ml</p>  				</td>  				<td>  					<p>66</p>  				</td>  			</tr>  		</tbody>  	</table>
+| Marca Comercial | Características do Produto | Total de Unidades |
+| --- | --- | --- |
+| WHISKY DALMORE 15 ANOS | 12 cx. com 6 garrafas de 750 ml | 72 |
+| WHISKY DALMORE 18 ANOS | 11 cx. com 6 garrafas de 750 ml | 66 |
+| WHISKY JURA DIURACH’S OWN 16 ANOS | 11 cx. com 6 garrafas de 750 ml | 66 |
+| WHISKY JURA PROPHECY | 11 cx. com 6 garrafas de 750 ml | 66 |
 
 **Artigo 2º** – O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

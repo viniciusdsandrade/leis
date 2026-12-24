@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>SP</p></td><td><p>350590</p></td><td><p>BATATAIS</p></td><td><p>HOSPITAL MAJOR ANTÔNIO CÂNDIDO BATATAIS/SANTA CASA DE MISERICÓRDIA E ASILO DOS POBRES DE BATATAIS/SP</p></td><td><p>2082853</p></td><td><p>MUNICIPAL</p></td><td><p>15.06 - UNIDADE ESPECIALIZADA EM DRC</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | 350590 | BATATAIS | HOSPITAL MAJOR ANTÔNIO CÂNDIDO BATATAIS/SANTA CASA DE MISERICÓRDIA E ASILO DOS POBRES DE BATATAIS/SP | 2082853 | MUNICIPAL | 15.06 - UNIDADE ESPECIALIZADA EM DRC |

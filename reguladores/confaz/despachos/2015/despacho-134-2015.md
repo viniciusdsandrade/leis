@@ -27,6 +27,9 @@ Em 16 de julho de 2015
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p> </p> <p>Sifat Programas de Informática Ltda</p> <p>   </p> </td> <td> <p> 00.689.700/0001-35</p> <p> </p> <p> </p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1392015, nome: SIFAT WAITER, versão: 2.00, código MD-5:</p> <p>ACF2ABA247883E68C7C6826332E0DE77 *WAITERPAF</p> </td> </tr><tr><td> <p>Prodados Informática EIRELI ME</p> <p> </p> </td> <td> <p> </p> <p>31.769.821/0001-10</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1162015, nome: VULCANO PDV 3.0, versão: PAF_ECF_3.exe, código</p> <p> MD-5:</p> <p>AAA099708F048E7487A1F99741DA2575 *PAF_ECF_3</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Sifat Programas de Informática Ltda | 00.689.700/0001-35 | Laudo de Análise Funcional de PAF-ECF número: POL1392015, nome: SIFAT WAITER, versão: 2.00, código MD-5:<br>ACF2ABA247883E68C7C6826332E0DE77 \*WAITERPAF |
+| Prodados Informática EIRELI ME | 31.769.821/0001-10 | Laudo de Análise Funcional de PAF-ECF número: POL1162015, nome: VULCANO PDV 3.0, versão: PAF\_ECF\_3.exe, código<br>MD-5:<br>AAA099708F048E7487A1F99741DA2575 \*PAF\_ECF\_3 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -225,7 +225,11 @@ Certificado N° \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (repetir em todas as páginas) Nº 
 
 Data de emissão \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_\_
 
-<table><tr></tr><tr><td><p>País Exportador:</p></td><td><p></p></td></tr><tr><td><p>Autoridade Veterinária</p></td><td><p></p></td></tr><tr><td><p>Número de Autorização de Importação*</p></td><td><p></p></td></tr></table>
+País Exportador:
+
+Autoridade Veterinária
+
+Número de Autorização de Importação\*
 
 \*caso necessário
 
@@ -233,29 +237,30 @@ I - Identificação dos animais
 
 Quantidade total de animais:
 
-<table><tr></tr><tr><td><p>Nº de Ordem</p></td><td><p>Identificação</p></td><td><p>Espécie</p></td><td><p>Raça</p></td><td><p>Sexo</p></td><td><p>Idade</p></td><td><p>Observações</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Nº de Ordem | Identificação | Espécie | Raça | Sexo | Idade | Observações |
+| --- | --- | --- | --- | --- | --- | --- |
 
 II - Origem dos animais
 
-<table><tr></tr><tr><td><p>Nome do Exportador:</p></td><td><p></p></td></tr></table>
+Nome do Exportador:
 
-<table><tr></tr><tr><td><p>Endereço:</p></td><td><p></p></td></tr></table>
+Endereço:
 
-<table><tr></tr><tr><td><p>Nome do Estabelecimento de Origem/Procedência:</p></td><td><p></p></td></tr></table>
+Nome do Estabelecimento de Origem/Procedência:
 
-<table><tr></tr><tr><td><p>Endereço:</p></td><td><p></p></td></tr></table>
+Endereço:
 
-<table><tr></tr><tr><td><p>Local de egresso:</p></td><td><p></p></td></tr></table>
+Local de egresso:
 
-<table><tr></tr><tr><td><p>País de trânsito (caso aplicável)</p></td><td><p></p></td></tr></table>
+País de trânsito (caso aplicável)
 
 III - Destino dos animais
 
-<table><tr></tr><tr><td><p>Nome do Importador:</p></td><td><p></p></td></tr></table>
+Nome do Importador:
 
-<table><tr></tr><tr><td><p>Endereço:</p></td><td><p></p></td></tr></table>
+Endereço:
 
-<table><tr></tr><tr><td><p>Meio de transporte:</p></td><td><p></p></td></tr></table>
+Meio de transporte:
 
 IV - Informações Sanitárias
 
@@ -291,7 +296,8 @@ b) Os animais procedem de um compartimento livre de Febre Aftosa de acordo com o
 
 c) Resultaram negativos à prova diagnóstica que foi realizada a partir de amostras coletadas durante o período de quarentena,
 
-<table><tr></tr><tr><td><p>Prova</p></td><td><p>Data</p></td></tr><tr><td><p></p></td><td><p></p></td></tr></table>
+| Prova | Data |
+| --- | --- |
 
 Nota 1. No caso de que os animais estejam destinados a um Estado Parte ou zona de um Estado Parte ou compartimento de um Estado Parte livre de Febre Aftosa sem vacinação, deverão proceder de países ou zonas reconhecidas como livres de Febre Aftosa sem vacinação pela OIE.
 
@@ -315,7 +321,9 @@ I - Procedem de um rebanho no qual não se notificaram oficialmente casos de Mae
 
 II - Foram submetidos durante o período de quarentena a uma prova diagnóstica de Imunodifusão em Agar Gel (IDGA) ou ELISA, apresentando resultado negativo.
 
-<table><tr></tr><tr><td><p>Doença</p></td><td><p>Prova</p></td><td><p>Data</p></td></tr><tr><td><p>Maedi visna</p></td><td><p>Imunodifusão em Agar Gel (IDGA)/ELISA</p></td><td><p></p></td></tr></table>
+| Doença | Prova | Data |
+| --- | --- | --- |
+| Maedi visna | Imunodifusão em Agar Gel (IDGA)/ELISA |  |
 
 b) Para o caso de caprinos:
 
@@ -323,7 +331,10 @@ I - Procedem de um rebanho no qual não se notificaram oficialmente casos nem de
 
 II - Foram submetidos durante o período de quarentena a uma prova diagnóstica de Imunodifusão em Agar Gel (IDGA) ou ELISA para Maedi-visna e para Artrite Encefalite Caprina, apresentando resultados negativos.
 
-<table><tr></tr><tr><td><p>Doença</p></td><td><p>Prova</p></td><td><p>Data</p></td></tr><tr><td><p>Maedi visna</p></td><td><p>Imunodifusão em Agar Gel (IDGA)/ELISA</p></td><td><p></p></td></tr><tr><td><p>Artrite Encefalite Caprina</p></td><td><p>Imunodifusão em Agar Gel (IDGA)/ELISA</p></td><td><p></p></td></tr></table>
+| Doença | Prova | Data |
+| --- | --- | --- |
+| Maedi visna | Imunodifusão em Agar Gel (IDGA)/ELISA |  |
+| Artrite Encefalite Caprina | Imunodifusão em Agar Gel (IDGA)/ELISA |  |
 
 10\. Com relação à Adenomatose pulmonar ovina, os ovinos e caprinos procedem de um rebanho no qual não se notificaram oficialmente casos dessa doença durante os três (3) anos anteriores ao embarque.
 
@@ -333,7 +344,9 @@ a) Os ovinos e caprinos procedem de um rebanho no qual não se notificaram ofici
 
 b) Para o caso do Aborto enzoótico, os caprinos e ovinos foram submetidos durante o período de quarentena a uma prova diagnóstica de Fixação de complemento ou ELISA, apresentando resultado negativo.
 
-<table><tr></tr><tr><td><p>Doença</p></td><td><p>Prova</p></td><td><p>Data</p></td></tr><tr><td><p>Aborto enzoótico</p></td><td><p>Fixação de complemento ou ELISA.</p></td><td><p></p></td></tr></table>
+| Doença | Prova | Data |
+| --- | --- | --- |
+| Aborto enzoótico | Fixação de complemento ou ELISA. |  |
 
 (Tachar o que não corresponder)
 
@@ -341,13 +354,17 @@ b) Para o caso do Aborto enzoótico, os caprinos e ovinos foram submetidos duran
 
 a) Os ovinos procedem de um rebanho considerado livre de acordo com as recomendações do Código Terrestre, são maiores de seis (6) meses de idade e foram submetidos, durante a quarentena, a uma (1) prova de Fixação de Complemento, Imunodifusão em Agar Gel (IDGA) ou ELISA, apresentando resultado negativo.
 
-<table><tr></tr><tr><td><p>Prova</p></td><td><p>Data</p></td></tr><tr><td><p>Fixação de complemento ou ELISA ou IDGA</p></td><td><p></p></td></tr></table>
+| Prova | Data |
+| --- | --- |
+| Fixação de complemento ou ELISA ou IDGA |  |
 
 ou,
 
 b) Os ovinos são maiores de seis (6) meses e foram submetidos durante a quarentena a duas (2) provas de Fixação de Complemento, Imunodifusão em Agar Gel (IDGA) ou ELISA, com um intervalo de trinta (30) a sessenta (60) dias entre elas, apresentando resultado negativo.
 
-<table><tr></tr><tr><td><p>Prova</p></td><td><p>Data</p></td><td><p>Data</p></td></tr><tr><td><p>Fixação de complemento ou ELISA ou IDGA</p></td><td><p></p></td><td><p></p></td></tr></table>
+| Prova | Data | Data |
+| --- | --- | --- |
+| Fixação de complemento ou ELISA ou IDGA |  |  |
 
 ou
 
@@ -363,7 +380,9 @@ c) Os ovinos são castrados ou são menores de seis (6) meses de idade.
 
 13.4 Os ovinos e caprinos procedem de um rebanho no qual não se notificaram oficialmente casos dessa doença durante os seis (6) meses anteriores ao embarque e foram submetidos, durante o período de quarentena, a uma prova diagnóstica de Tuberculinização intradérmica com tuberculina PPD, apresentando reação negativa.
 
-<table><tr></tr><tr><td><p>Prova</p></td><td><p>Data</p></td></tr><tr><td><p>Tuberculinização PPD bovina</p></td><td><p></p></td></tr></table>
+| Prova | Data |
+| --- | --- |
+| Tuberculinização PPD bovina |  |
 
 14\. Com relação à Brucelose (Brucella abortus e B. melitensis) (Tachar o que não corresponda).
 
@@ -377,7 +396,10 @@ c) Os ovinos são castrados ou são menores de seis (6) meses de idade.
 
 ou
 
-<table><tr></tr><tr><td><p>Prova</p></td><td><p>Data</p></td><td><p>Data</p></td></tr><tr><td><p>BBAT ELISA</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>FC 2- Mercaptoetanol</p></td><td><p></p></td><td><p></p></td></tr></table>
+| Prova | Data | Data |
+| --- | --- | --- |
+| BBAT ELISA |  |  |
+| FC 2- Mercaptoetanol |  |  |
 
 14.5 Os ovinos e caprinos são castrados.
 
@@ -387,19 +409,24 @@ ou
 
 15.2 Durante o período de quarentena resultaram negativo a uma prova diagnóstica de Imunodifusão em Agar Gel (IDGA), ELISA ou Polymerase Chain Reaction (PCR).
 
-<table><tr></tr><tr><td><p>Prova</p></td><td><p>Data</p></td></tr><tr><td><p>IDGA - ELISA - PCR</p></td><td><p></p></td></tr></table>
+| Prova | Data |
+| --- | --- |
+| IDGA - ELISA - PCR |  |
 
 16\. Com relação à Leptospirose
 
 16.1 Os ovinos e caprinos, durante o período de quarentena, foram submetidos a uma Prova de Microaglutinação para os sorotipos L. pomona e L. icterohaemorrhagiae, apresentando resultados negativos.
 
-<table><tr></tr><tr><td><p>Prova</p></td><td><p>Data</p></td></tr><tr><td><p>MAT</p></td><td><p></p></td></tr></table>
+| Prova | Data |
+| --- | --- |
+| MAT |  |
 
 ou,
 
 16.2 Os ovinos e caprinos foram tratados com antibióticos específicos de reconhecida eficácia e com a dose recomendada internacionalmente.
 
-<table><tr></tr><tr><td><p>Droga</p></td><td><p>Data</p></td></tr><tr><td><p></p></td><td><p></p></td></tr></table>
+| Droga | Data |
+| --- | --- |
 
 17\. Os ovinos e caprinos procedem de estabelecimentos onde não foram notificados oficialmente casos de Estomatite vesicular durante os últimos vinte e um (21) dias prévios ao embarque.
 
@@ -411,13 +438,18 @@ ou,
 
 19.2 Foram submetidos, durante o período de quarentena, a uma prova diagnóstica de ELISA e a um tratamento acaricida e estão livres de carrapatos.
 
-<table><tr></tr><tr><td><p>Prova</p></td><td><p>Data</p></td></tr><tr><td><p>Elisa</p></td><td><p></p></td></tr></table>
+| Prova | Data |
+| --- | --- |
+| Elisa |  |
 
-<table><tr></tr><tr><td><p>Princípio ativo</p></td><td><p>Data</p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td></tr></table>
+| Princípio ativo | Data |
+| --- | --- |
 
 20\. Com relação a Paratuberculose, os ovinos e caprinos foram submetidos, durante o período de quarentena, a uma prova diagnóstica de Fixação de Complemento, Imunodifusão em Gel de Agar (IDGA) ou ELISA, apresentando resultado negativo.
 
-<table><tr></tr><tr><td><p>Prova</p></td><td><p>Data</p></td></tr><tr><td><p>Fixação de complemento/ IDGA / ELISA</p></td><td><p></p></td></tr></table>
+| Prova | Data |
+| --- | --- |
+| Fixação de complemento/ IDGA / ELISA |  |
 
 (Tachar o que não corresponda)
 
@@ -425,7 +457,10 @@ ou,
 
 22\. Os animais foram submetidos a tratamentos antiparasitários internos e externos com produtos autorizados pelos Organismos oficiais competentes do país exportador.
 
-<table><tr></tr><tr><td><p></p></td><td><p>Princípio ativo</p></td><td><p>Data</p></td></tr><tr><td><p>Internos</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Externos</p></td><td><p></p></td><td><p></p></td></tr></table>
+|  | Princípio ativo | Data |
+| --- | --- | --- |
+| Internos |  |  |
+| Externos |  |  |
 
 23\. Os animais foram transportados diretamente do local de isolamento até o local de embarque em meios de transporte de estrutura fechada, lacrados, com adequada proteção contra vetores, previamente limpos, desinfetados e desinsetizados com produtos autorizados pelos Organismos Oficiais competentes do país exportador, e não mantiveram contato com animais de condição sanitária inferior.
 

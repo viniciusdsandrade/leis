@@ -35,7 +35,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 01 SP 67</p></td></tr><tr><td><p>II - membro: Renata Cristina Ferreira do Prado, oftalmologista, CRM 148646.</p></td></tr></table>
+I - Nº do SNT: 1 11 01 SP 67
+
+II - membro: Renata Cristina Ferreira do Prado, oftalmologista, CRM 148646.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada pela Portaria n° 1.763/SAS/MS, de 20 de novembro de 2017, publicada no Diário Oficial da União nº 224, de 23 de novembro de 2017, Seção 1, página 67 e 68, os membros a seguir:
 
@@ -43,7 +45,11 @@ CORAÇÃO: 24.11
 
 ESPÍRITO SANTO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 03 01 ES 03</p></td></tr><tr><td><p>II - membro: Fábio José dos Reis, cirurgião cardiovascular, CRM 5423;</p><p>III - membro: Fabrício Otávio Gaburro Teixeira, cirurgião cardiovascular, CRM 5819.</p></td></tr></table>
+I - Nº do SNT: 1 03 01 ES 03
+
+II - membro: Fábio José dos Reis, cirurgião cardiovascular, CRM 5423;
+
+III - membro: Fabrício Otávio Gaburro Teixeira, cirurgião cardiovascular, CRM 5819.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

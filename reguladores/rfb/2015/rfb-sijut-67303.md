@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67303/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67303/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67303"
-sha256_texto: "31957a37eab88631a18b52acc7e04aaa6e9c6d63746f5254557247338579de24"
+sha256_texto: "fd164cac5b1b0da7cb492a63642948bb93c5f670881485416137031589d8db60"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 128, de 19 de agosto de 2015
@@ -25,6 +25,10 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 Autorizar o fornecimento de 227.028 (duzentos e vinte e sete mil e vinte e oito) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0003-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JW  			BLACK LABEL</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade acima de 12 anos</p>  		</td>  		<td>  			<p>31.356</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GRAND  			OLD PARR</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>150.516</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHITE  			HORSE</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>45.156</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| JW BLACK LABEL | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade acima de 12 anos | 31.356 |
+| GRAND OLD PARR | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 150.516 |
+| WHITE HORSE | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 45.156 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

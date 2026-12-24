@@ -385,22 +385,63 @@ Diretor de Regulação
 
 Códigos de classificação de operações relativos a viagens internacionais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NATUREZA DA OPERAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Gastos em viagens internacionais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>No País</p></td>      <td rowspan="1" colspan="1"><p>32009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>No exterior - turismo</p></td>      <td rowspan="1" colspan="1"><p>32016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>No exterior - outras finalidades</p></td>      <td rowspan="1" colspan="1"><p>32023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>NATUREZA DA OPERAÇÃO</td><td>Nº CÓDIGO</td></tr>
+<tr><td colspan="2">Gastos em viagens internacionais</td></tr>
+<tr><td>No País</td><td>32009</td></tr>
+<tr><td>No exterior - turismo</td><td>32016</td></tr>
+<tr><td>No exterior - outras finalidades</td><td>32023</td></tr>
+</table>
 
 ## ANEXO II — ANEXO XVII À CIRCULAR Nº 3.690, DE 16 DE DEZEMBRO DE 2013
 
 Códigos de grupos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO</p></td>      <td rowspan="1" colspan="1"><p>Nº CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Drawback</strong></p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exportação em consignação</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Utilização de seguro de crédito à exportação</p></td>      <td rowspan="1" colspan="1"><p>42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conversões e transferências entre modalidades de capitais estrangeiros</p></td>      <td rowspan="1" colspan="1"><p>46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capitais estrangeiros - alterações de características</p></td>      <td rowspan="1" colspan="1"><p>47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Devolução de valores</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento/pagamento antecipado - exportação/importação - importador</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento/pagamento antecipado - exportação/importação - terceiros</p></td>      <td rowspan="1" colspan="1"><p>51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento antecipado - exportação - operações com prazo superior a 360 (trezentos e sessenta) dias</p></td>      <td rowspan="1" colspan="1"><p>52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento à exportação (Res. 3.622)</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordens de pagamento em reais - terceiros</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>     </tr>    </tbody>   </table>
+| GRUPO | Nº CÓDIGO |
+| --- | --- |
+| **Drawback** | 30 |
+| Exportação em consignação | 40 |
+| Utilização de seguro de crédito à exportação | 42 |
+| Conversões e transferências entre modalidades de capitais estrangeiros | 46 |
+| Capitais estrangeiros - alterações de características | 47 |
+| Devolução de valores | 49 |
+| Recebimento/pagamento antecipado - exportação/importação - importador | 50 |
+| Recebimento/pagamento antecipado - exportação/importação - terceiros | 51 |
+| Recebimento antecipado - exportação - operações com prazo superior a 360 (trezentos e sessenta) dias | 52 |
+| Financiamento à exportação (Res. 3.622) | 57 |
+| Ordens de pagamento em reais - terceiros | 60 |
+| Outros | 90 |
 
 ## ANEXO III — ANEXO XIX À CIRCULAR Nº 3.690, DE 16 DE DEZEMBRO DE 2013
 
 Códigos relativos a formas de entrega da moeda estrangeira
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FORMA DE ENTREGA</p></td>      <td rowspan="1" colspan="1"><p>Nº CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de crédito - à vista</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de crédito - a prazo</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta de depósito</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta de depósito ou de pagamento do exportador mantida em instituição financeira no exterior</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Convênio de Pagamentos e Créditos Recíprocos (CCR)</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cheque</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Em espécie e/ou cheques de viagem</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cartão pré-pago</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Teletransmissão</p></td>      <td rowspan="1" colspan="1"><p>65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Títulos e valores</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Simbólica</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>     </tr>    </tbody>   </table>
+| FORMA DE ENTREGA | Nº CÓDIGO |
+| --- | --- |
+| Carta de crédito - à vista | 10 |
+| Carta de crédito - a prazo | 15 |
+| Conta de depósito | 20 |
+| Conta de depósito ou de pagamento do exportador mantida em instituição financeira no exterior | 22 |
+| Convênio de Pagamentos e Créditos Recíprocos (CCR) | 25 |
+| Cheque | 30 |
+| Em espécie e/ou cheques de viagem | 50 |
+| Cartão pré-pago | 55 |
+| Teletransmissão | 65 |
+| Títulos e valores | 75 |
+| Simbólica | 90 |
 
 ## ANEXO IV — ANEXO XX À CIRCULAR Nº 3.690, DE 16 DE DEZEMBRO DE 2013
 
 Códigos de classificação de operações relativos à prestação de serviço de pagamento ou transferência internacional (eFX)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NATUREZA DA OPERAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Aquisição de bens e de serviços</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cartão de uso internacional</p></td>      <td rowspan="1" colspan="1"><p>34014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais soluções de pagamento digital</p></td>      <td rowspan="1" colspan="1"><p>34021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transferências unilaterais correntes</p></td>      <td rowspan="1" colspan="1"><p>34117</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transferência entre conta no País e conta no exterior de mesma titularidade</p></td>      <td rowspan="1" colspan="1"><p>34124</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saques</p></td>      <td rowspan="1" colspan="1"><p>34131</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>NATUREZA DA OPERAÇÃO</td><td>Nº CÓDIGO</td></tr>
+<tr><td colspan="2">Aquisição de bens e de serviços</td></tr>
+<tr><td>Cartão de uso internacional</td><td>34014</td></tr>
+<tr><td>Demais soluções de pagamento digital</td><td>34021</td></tr>
+<tr><td>Transferências unilaterais correntes</td><td>34117</td></tr>
+<tr><td>Transferência entre conta no País e conta no exterior de mesma titularidade</td><td>34124</td></tr>
+<tr><td>Saques</td><td>34131</td></tr>
+</table>

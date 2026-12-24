@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41721/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41721/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41721"
-sha256_texto: "d695927d5b72b933000cae7f4940ae6ac5d9fdabd76c17e4ee6fbd53372a90ba"
+sha256_texto: "846b1ee9399fa9cefadbc67ad4b1d95f851d4f1a3b517d1a1f9db36b0e42b9b2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 62, de 6 de maio de 2013
@@ -25,6 +25,8 @@ MARTA AQUINO DE OLIVEIRA REGO, Chefe da Seção de Programação, Avaliação e 
 
 1\. Autorizar o fornecimento de 76.800 (setenta e seis mil e oitocentos) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, à empresa BACARDI-MARTINI DO BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ n.º 59.104.737/0009-54, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob o n.º 04101/045, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>GRANT'S FAMILY RESERVE </p>    </td>    <td>    <p>Caixa de 12 garrafas de 1 litro, 40GL, idade até 8    anos </p>    </td>    <td>    <p>76.800 </p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GRANT'S FAMILY RESERVE | Caixa de 12 garrafas de 1 litro, 40GL, idade até 8 anos | 76.800 |
 
 MARTA AQUINO DE OLIVEIRA REGO

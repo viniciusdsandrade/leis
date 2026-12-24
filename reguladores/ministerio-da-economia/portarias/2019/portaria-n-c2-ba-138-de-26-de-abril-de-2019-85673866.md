@@ -31,7 +31,12 @@ WALDERY RODRIGUES JÚNIOR
 
 REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2019 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - ANEXO II DO DECRETO Nº 9.711, DE 15 DE FEVEREIRO DE 2019
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Abr</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>255.601</p></td><td><p>293.418</p></td><td><p>331.221</p></td><td><p>364.025</p></td><td><p>394.294</p></td><td><p>424.562</p></td><td><p>454.831</p></td><td><p>485.100</p></td><td><p>515.369</p></td></tr><tr><td><p>55000 Ministério da Cidadania</p></td><td><p>8.200</p></td><td><p>24.600</p></td><td><p>41.000</p></td><td><p>57.400</p></td><td><p>73.800</p></td><td><p>90.200</p></td><td><p>106.600</p></td><td><p>123.000</p></td><td><p>139.400</p></td></tr><tr><td><p>Total</p></td><td><p>263.801</p></td><td><p>318.018</p></td><td><p>372.221</p></td><td><p>421.425</p></td><td><p>468.094</p></td><td><p>514.762</p></td><td><p>561.431</p></td><td><p>608.100</p></td><td><p>654.769</p></td></tr></table>
+| R$ mil |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS | Até Abr | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 52000 Ministério da Defesa | 255.601 | 293.418 | 331.221 | 364.025 | 394.294 | 424.562 | 454.831 | 485.100 | 515.369 |
+| 55000 Ministério da Cidadania | 8.200 | 24.600 | 41.000 | 57.400 | 73.800 | 90.200 | 106.600 | 123.000 | 139.400 |
+| Total | 263.801 | 318.018 | 372.221 | 421.425 | 468.094 | 514.762 | 561.431 | 608.100 | 654.769 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -41,7 +46,10 @@ REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇ
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2019 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - ANEXO II DO DECRETO Nº 9.711, DE 15 DE FEVEREIRO DE 2019
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Abr</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>30000 Ministério da Justiça e Segurança Pública</p></td><td><p>8.200</p></td><td><p>24.600</p></td><td><p>41.000</p></td><td><p>57.400</p></td><td><p>73.800</p></td><td><p>90.200</p></td><td><p>106.600</p></td><td><p>123.000</p></td><td><p>139.400</p></td></tr></table>
+| R$ mil |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS | Até Abr | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 30000 Ministério da Justiça e Segurança Pública | 8.200 | 24.600 | 41.000 | 57.400 | 73.800 | 90.200 | 106.600 | 123.000 | 139.400 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -51,7 +59,10 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2019 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - ANEXO III DO DECRETO Nº 9.711, DE 15 DE FEVEREIRO DE 2019
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Abr</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>55000 Ministério da Cidadania</p></td><td><p>1.800</p></td><td><p>5.400</p></td><td><p>9.000</p></td><td><p>12.600</p></td><td><p>16.200</p></td><td><p>19.800</p></td><td><p>23.400</p></td><td><p>27.000</p></td><td><p>30.600</p></td></tr></table>
+| R$ mil |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS | Até Abr | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 55000 Ministério da Cidadania | 1.800 | 5.400 | 9.000 | 12.600 | 16.200 | 19.800 | 23.400 | 27.000 | 30.600 |
 
 1\. Fontes: 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -61,7 +72,12 @@ REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇ
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2019 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - ANEXO III DO DECRETO Nº 9.711, DE 15 DE FEVEREIRO DE 2019
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Abr</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>30000 Ministério da Justiça e Segurança Pública</p></td><td><p>1.800</p></td><td><p>5.400</p></td><td><p>9.000</p></td><td><p>12.600</p></td><td><p>16.200</p></td><td><p>19.800</p></td><td><p>23.400</p></td><td><p>27.000</p></td><td><p>30.600</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>255.601</p></td><td><p>293.418</p></td><td><p>331.221</p></td><td><p>364.025</p></td><td><p>394.294</p></td><td><p>424.562</p></td><td><p>454.831</p></td><td><p>485.100</p></td><td><p>515.369</p></td></tr><tr><td><p>Total</p></td><td><p>257.401</p></td><td><p>298.818</p></td><td><p>340.221</p></td><td><p>376.625</p></td><td><p>410.494</p></td><td><p>444.362</p></td><td><p>478.231</p></td><td><p>512.100</p></td><td><p>545.969</p></td></tr></table>
+|  |  |  |  |  |  |  |  |  | R$ mil |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS | Até Abr | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 30000 Ministério da Justiça e Segurança Pública | 1.800 | 5.400 | 9.000 | 12.600 | 16.200 | 19.800 | 23.400 | 27.000 | 30.600 |
+| 52000 Ministério da Defesa | 255.601 | 293.418 | 331.221 | 364.025 | 394.294 | 424.562 | 454.831 | 485.100 | 515.369 |
+| Total | 257.401 | 298.818 | 340.221 | 376.625 | 410.494 | 444.362 | 478.231 | 512.100 | 545.969 |
 
 1\. Fontes: 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

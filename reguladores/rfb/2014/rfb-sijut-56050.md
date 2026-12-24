@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56050/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56050/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56050"
-sha256_texto: "3d4cec7b8383c9bbe1b8e62e182835d630ad94264611ca44d77ba6ceab9707ff"
+sha256_texto: "2c6872d694e35fdaade5276ae3642136d3bd9b58eaaaf2889f384b5895e56185"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 15, de 8 de setembro de 2014
@@ -25,7 +25,9 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competên
 
 **Art. 1º.** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11075.721126/2014-78</p>  		</td>  		<td>  			<p>VÍVIAN  			ROLAND NERY</p>  		</td>  		<td>  			<p>011.352.430-77</p>  		</td>  	</tr>  </table>
+| PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.721126/2014-78 | VÍVIAN ROLAND NERY | 011.352.430-77 |
 
 **Art. 2º.** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

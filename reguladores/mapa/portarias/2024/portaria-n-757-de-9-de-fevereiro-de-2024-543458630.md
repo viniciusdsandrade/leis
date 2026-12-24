@@ -21,7 +21,18 @@ O SUPERINTENDENTE DE AGRICULTURA E PECUÁRIA NO ESTADO DE SÃO PAULO, no uso de 
 
 **Art. 1º** - HABILITAR os Médicos Veterinários abaixo discriminados para a colheita de material e envio de amostras aos laboratórios credenciados para o diagnóstico de Mormo, observando as normas e dispositivos legais em vigor:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ORDEM</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>FILIPE CAMARGO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>42515</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>ISABELLA PEREIRA AZOIA</p></td>      <td rowspan="1" colspan="1"><p>64041</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>JOAO PAULO MASTIGUIN FABRE</p></td>      <td rowspan="1" colspan="1"><p>54304</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>LAURA BANHATO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>55948</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>LUCAS FERNANDES COSTA</p></td>      <td rowspan="1" colspan="1"><p>61133</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>LUCAS URBANO PITON</p></td>      <td rowspan="1" colspan="1"><p>62901</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>LUIZ FELIPE CABRIOTI MACEDO</p></td>      <td rowspan="1" colspan="1"><p>62310</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>SABRINA MOLLER</p></td>      <td rowspan="1" colspan="1"><p>54518</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>SAMUEL PARIZOTTO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>13348</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>SERGIO APARECIDO DE LAZARI</p></td>      <td rowspan="1" colspan="1"><p>4558</p></td>     </tr>    </tbody>   </table>
+| ORDEM | NOME | CRMV-SP |
+| --- | --- | --- |
+| 01 | FILIPE CAMARGO DE OLIVEIRA | 42515 |
+| 02 | ISABELLA PEREIRA AZOIA | 64041 |
+| 03 | JOAO PAULO MASTIGUIN FABRE | 54304 |
+| 04 | LAURA BANHATO DA SILVA | 55948 |
+| 05 | LUCAS FERNANDES COSTA | 61133 |
+| 06 | LUCAS URBANO PITON | 62901 |
+| 07 | LUIZ FELIPE CABRIOTI MACEDO | 62310 |
+| 08 | SABRINA MOLLER | 54518 |
+| 09 | SAMUEL PARIZOTTO DE OLIVEIRA | 13348 |
+| 10 | SERGIO APARECIDO DE LAZARI | 4558 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente.
 

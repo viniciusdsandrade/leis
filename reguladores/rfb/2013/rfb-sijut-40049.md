@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40049/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40049/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40049"
-sha256_texto: "8eae2bf380c80971cd79b868776d8fb01832cc6fa0a85910b23226bac462059d"
+sha256_texto: "af71d9c8166753958e63d1a49f39851f9df06d42bea1f98d8c2925b20ef70dba"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 23, de 7 de março de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** Autorizado o fornecimento de 22.800 (vinte dois mil e oitocentos) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9822-13, Tipo vinho, cor amarelo, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>MARCA</p>    <p>COMERCIAL</p>    </td>    <td>    <p>QUANTIDADE</p>    <p>CAIXAS</p>    </td>    <td>    <p>QUANTIDADE</p>    <p>UNIDADES</p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO</p>    </td>   </tr>   <tr>    <td>    <p>SANTA ANA SELECCION </p>    </td>    <td>    <p>3.400</p>    </td>    <td>    <p>20.400</p>    </td>    <td>    <p>Vinho tinto de mesa seco, argentino, safra 2012, com graduação    alcoólica de 12,5º GL, em caixas com 06 garrafas de 700 ml cada.</p>    </td>   </tr>   <tr>    <td>    <p>SANTA ANA SELECCION</p>    </td>    <td>    <p>400</p>    </td>    <td>    <p>2.400</p>    </td>    <td>    <p>Vinho branco de mesa seco, argentino, composto de    uva Malbec, safra 2012, com graduação alcoólica de 12,5º GL, em caixas com 06    garrafas de 700 ml cada.</p>    </td>   </tr>  </table>
+| MARCA<br>COMERCIAL | QUANTIDADE<br>CAIXAS | QUANTIDADE<br>UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| SANTA ANA SELECCION | 3.400 | 20.400 | Vinho tinto de mesa seco, argentino, safra 2012, com graduação alcoólica de 12,5º GL, em caixas com 06 garrafas de 700 ml cada. |
+| SANTA ANA SELECCION | 400 | 2.400 | Vinho branco de mesa seco, argentino, composto de uva Malbec, safra 2012, com graduação alcoólica de 12,5º GL, em caixas com 06 garrafas de 700 ml cada. |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

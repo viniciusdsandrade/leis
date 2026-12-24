@@ -37,7 +37,11 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Especial
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir relacionado, como Centro de Atendimento de Urgência Tipo II aos Pacientes com AVC - código 16.16:
 
-<table><tr></tr><tr><td><p>Estabelecimento/ Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>HOSPITAL SÃO VICENTE DE PAULO-INSTITUTO WALFREDO GUEDES PEREIRA</p></td><td><p>2399776</p></td><td><p>09.124.165/0001-40</p></td></tr><tr><td><p>Número de Leitos</p></td><td><p>10 leitos (agudos)</p></td></tr><tr><td><p>Código da habilitação</p></td><td><p>16.16 - Centro de Atendimento de Urgência Tipo II aos Pacientes com AVC</p></td></tr></table>
+| Estabelecimento/ Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| HOSPITAL SÃO VICENTE DE PAULO-INSTITUTO WALFREDO GUEDES PEREIRA | 2399776 | 09.124.165/0001-40 |
+| Número de Leitos | 10 leitos (agudos) |  |
+| Código da habilitação | 16.16 - Centro de Atendimento de Urgência Tipo II aos Pacientes com AVC |  |
 
 **Art. 2º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 2/GM/MS, de 28 de setembro de 2017, que consolida as Normas sobre as Políticas Nacionais de Saúde do Sistema Único de Saúde, terão suspensos os efeitos de seu cadastramento.
 

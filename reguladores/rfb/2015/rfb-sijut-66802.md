@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66802/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66802/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66802"
-sha256_texto: "cd4791256d0687afee572cbfbc725e01ee4eff7c51f7d65f2269cb874604f6d6"
+sha256_texto: "7ee4ca1fba59685b6a0b1eda56b3b44717bda67c5c39e024708a0774b86e72b4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 68, de 31 de julho de 2015
@@ -25,11 +25,15 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Excluída a seguinte inscrição do registro de Ajudantes de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUCIANA  			DE OLIVEIRA FURTADO SILVA</p>  		</td>  		<td>  			<p>069.429.047-59</p>  		</td>  		<td>  			<p>10074.720276/2015-92</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| LUCIANA DE OLIVEIRA FURTADO SILVA | 069.429.047-59 | 10074.720276/2015-92 |
 
 **Art. 2º** Incluída a seguinte inscrição no registro de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUCIANA  			DE OLIVEIRA FURTADO SILVA</p>  		</td>  		<td>  			<p>069.429.047-59</p>  		</td>  		<td>  			<p>10074.720276/2015-92</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| LUCIANA DE OLIVEIRA FURTADO SILVA | 069.429.047-59 | 10074.720276/2015-92 |
 
 Art 3º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

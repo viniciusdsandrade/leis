@@ -65,4 +65,34 @@ Belém, PA, 6 de outubro de 2006.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>DESCRIÇÃO DE MATERIAL</p> </td> <td> <p>NBM</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Apontador de lápis</p> </td> <td> <p>4820.20.00</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Borracha de apagar</p> </td> <td> <p>4016.92.00</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Cadernos escolares</p> </td> <td> <p>4820.20.00</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Álbuns para desenhar ou colorir</p> </td> <td> <p>4903.00.00</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Canetas esferográficas</p> </td> <td> <p>9608.10.00</p> <p>9608.60.00</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Cartolina escolar branca ou colorida</p> </td> <td> <p>4802.56.99</p> <p>4802.57.99</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Cola de Isopor</p> </td> <td> <p>3506.10.90</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Colas escolares branca e colorida em bastão ou líquida</p> </td> <td> <p>3506.10.90</p> <p>3506.91.90</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Dicionário da língua portuguesa</p> </td> <td> <p>4901.91.00</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Giz de cera</p> </td> <td> <p>9609.90.00</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Lápis de cor</p> </td> <td> <p>9609.10.00</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Massas ou pastas para modelar próprias para recreação de crianças</p> </td> <td> <p>3407.00.10</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Papel 40 Kg</p> </td> <td> <p>4802.57.99</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Papel camurça</p> <p> </p> </td> <td> <p>7326.90.00</p> <p>5210.59.00</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Papel cartão</p> </td> <td> <p>4811.90.90</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Papel celofone</p> </td> <td> <p>3920.20.19</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Papel crepon</p> </td> <td> <p>4808.10.00</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Papel laminado</p> </td> <td> <p>7607.11.90</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Papel sulfite A4</p> </td> <td> <p>4802.56.10</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Papel seda</p> </td> <td> <p>4202.54.90</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Maletas e pastas para documentos de estudantes</p> </td> <td> <p>4202.10.00</p> <p> </p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Pincel de escrever e desenhar</p> </td> <td> <p>9603.30.00</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Instrumento de desenho de traçado ou de cálculo</p> </td> <td> <p>9017.20.00</p> <p> </p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Tinta guache</p> </td> <td> <p>3213.10.00</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Corretivo</p> </td> <td> <p>3824.90.29</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Lapiseira</p> </td> <td> <p>9608.40.00</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>Minas para lápis ou lapiseira</p> </td> <td> <p>9609.20.00</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>Canetas e marcadores com ponta de feltro ou com outras pontas porosas</p> </td> <td> <p>9608.20.00</p> <p>9608.99.81</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>Gizes para escrever ou desenhar</p> </td> <td> <p>9609.90.00</p> </td> </tr></tbody></table>
+| Nº | DESCRIÇÃO DE MATERIAL | NBM |
+| --- | --- | --- |
+| 01 | Apontador de lápis | 4820.20.00 |
+| 02 | Borracha de apagar | 4016.92.00 |
+| 03 | Cadernos escolares | 4820.20.00 |
+| 04 | Álbuns para desenhar ou colorir | 4903.00.00 |
+| 05 | Canetas esferográficas | 9608.10.00<br>9608.60.00 |
+| 06 | Cartolina escolar branca ou colorida | 4802.56.99<br>4802.57.99 |
+| 07 | Cola de Isopor | 3506.10.90 |
+| 08 | Colas escolares branca e colorida em bastão ou líquida | 3506.10.90<br>3506.91.90 |
+| 09 | Dicionário da língua portuguesa | 4901.91.00 |
+| 10 | Giz de cera | 9609.90.00 |
+| 11 | Lápis de cor | 9609.10.00 |
+| 12 | Massas ou pastas para modelar próprias para recreação de crianças | 3407.00.10 |
+| 13 | Papel 40 Kg | 4802.57.99 |
+| 14 | Papel camurça | 7326.90.00<br>5210.59.00 |
+| 15 | Papel cartão | 4811.90.90 |
+| 16 | Papel celofone | 3920.20.19 |
+| 17 | Papel crepon | 4808.10.00 |
+| 18 | Papel laminado | 7607.11.90 |
+| 19 | Papel sulfite A4 | 4802.56.10 |
+| 20 | Papel seda | 4202.54.90 |
+| 21 | Maletas e pastas para documentos de estudantes | 4202.10.00 |
+| 22 | Pincel de escrever e desenhar | 9603.30.00 |
+| 23 | Instrumento de desenho de traçado ou de cálculo | 9017.20.00 |
+| 24 | Tinta guache | 3213.10.00 |
+| 25 | Corretivo | 3824.90.29 |
+| 26 | Lapiseira | 9608.40.00 |
+| 27 | Minas para lápis ou lapiseira | 9609.20.00 |
+| 28 | Canetas e marcadores com ponta de feltro ou com outras pontas porosas | 9608.20.00<br>9608.99.81 |
+| 29 | Gizes para escrever ou desenhar | 9609.90.00 |

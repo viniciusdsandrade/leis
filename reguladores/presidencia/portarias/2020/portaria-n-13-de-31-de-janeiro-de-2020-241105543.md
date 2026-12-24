@@ -35,4 +35,14 @@ ALTERAÇÕES DO QUADRO DEMONSTRATIVO DE CARGOS EM COMISSÃO E DAS FUNÇÕES DE C
 
 (Anexo II, alínea "a" do Decreto nº 9.697, de 31 de janeiro de 2019)
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO /</p><p>FUNÇÃO Nº</p></td><td><p>DENOMINAÇÃO</p><p>CARGO / FUNÇÃO</p></td><td><p>NE/DAS/FCPE/</p><p>FG/GR/RMP</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>--------------------------------</p></td><td><p>---------------</p></td><td><p>---------------</p></td><td><p>---------------</p></td></tr><tr><td><p>ASSESSORIA JURÍDICA</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>3</p></td><td><p>ASSESSOR</p></td><td><p>FCPE 102.4</p></td></tr><tr><td></td><td><p>1</p></td><td><p>ASSESSOR</p></td><td><p>DAS 102.4</p></td></tr><tr><td><p>--------------------------------</p></td><td><p>---------------</p></td><td><p>---------------</p></td><td><p>---------------</p></td></tr><tr><td><p>ASSESSORIA DE COMUNICAÇÃO SOCIAL</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>1</p></td><td><p>ASSESSOR</p></td><td><p>DAS 102.4</p></td></tr><tr><td></td><td><p>1</p></td><td><p>ASSESSOR</p></td><td><p>FCPE 102.4</p></td></tr><tr><td><p>-------------------------------</p></td><td><p>---------------</p></td><td><p>---------------</p></td><td><p>---------------</p></td></tr></table>
+| UNIDADE | CARGO /<br>FUNÇÃO Nº | DENOMINAÇÃO<br>CARGO / FUNÇÃO | NE/DAS/FCPE/<br>FG/GR/RMP |
+| --- | --- | --- | --- |
+| -------------------------------- | --------------- | --------------- | --------------- |
+| ASSESSORIA JURÍDICA |  |  |  |
+|  | 3 | ASSESSOR | FCPE 102.4 |
+|  | 1 | ASSESSOR | DAS 102.4 |
+| -------------------------------- | --------------- | --------------- | --------------- |
+| ASSESSORIA DE COMUNICAÇÃO SOCIAL |  |  |  |
+|  | 1 | ASSESSOR | DAS 102.4 |
+|  | 1 | ASSESSOR | FCPE 102.4 |
+| ------------------------------- | --------------- | --------------- | --------------- |

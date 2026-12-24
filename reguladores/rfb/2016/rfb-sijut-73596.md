@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73596/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73596/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73596"
-sha256_texto: "1fd0ec2c8c035c7ec19a4c639739c5d348f9155f1b5ac290d4456e4637b97c85"
+sha256_texto: "bfc228f693aebc32babbdae9a729a05fbc95d908586af170271297e9dbba1561"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/SCS nº 41, de 5 de maio de 2016
@@ -27,7 +27,12 @@ O DELEGADO ADJUNTO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM SANTA CRUZ DO SU
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  		<td>  			<p>DT.EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>93.078.368/0001-53</p>  		</td>  		<td>  			<p>SERGIO  			WIETHOLTER ME</p>  		</td>  		<td>  			<p>13052.720013/2016-19</p>  		</td>  		<td>  			<p>01/06/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>91.863.720/0001-36</p>  		</td>  		<td>  			<p>INDUSTRIA  			DE ARTEFATOS DE PEDRAS TEUTONIA LTDA</p>  		</td>  		<td>  			<p>13052.720014/2016-55</p>  		</td>  		<td>  			<p>01/06/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>91.156.802/0001-40</p>  		</td>  		<td>  			<p>HEXSEL  			SA COMERCIAL E IMPORTADORA   			</p>  		</td>  		<td>  			<p>13005.720666/2016-55</p>  		</td>  		<td>  			<p>01/06/2016</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.635.464/0001-37</p>  		</td>  		<td>  			<p>STRAPA  			FLORICULTURA E AGROPECIARIA LTDA</p>  		</td>  		<td>  			<p>13005.720654/2016-21</p>  		</td>  		<td>  			<p>01/06/2016</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO Nº | DT.EFEITO |
+| --- | --- | --- | --- |
+| 93.078.368/0001-53 | SERGIO WIETHOLTER ME | 13052.720013/2016-19 | 01/06/2016 |
+| 91.863.720/0001-36 | INDUSTRIA DE ARTEFATOS DE PEDRAS TEUTONIA LTDA | 13052.720014/2016-55 | 01/06/2016 |
+| 91.156.802/0001-40 | HEXSEL SA COMERCIAL E IMPORTADORA | 13005.720666/2016-55 | 01/06/2016 |
+| 01.635.464/0001-37 | STRAPA FLORICULTURA E AGROPECIARIA LTDA | 13005.720654/2016-21 | 01/06/2016 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -21,7 +21,8 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL substituta, no uso da compet
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Maripá</p></td>      <td rowspan="1" colspan="1"><p>Granizo - 1.3.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>27/04/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.015695/2022-95</p></td>     </tr>    </tbody>   </table>
+| PR | Maripá | Granizo - 1.3.2.1.3 | 70 | 27/04/2022 | 59051.015695/2022-95 |
+| --- | --- | --- | --- | --- | --- |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

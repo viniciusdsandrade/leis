@@ -213,14 +213,74 @@ VALTER CASIMIRO SILVEIRA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td></td><td><p>TELETRABALHO DNIT</p><p>DECLARAÇÃO DE SOLICITAÇÃO E CONFORMIDADE AO TELETRABALHO</p></td><td><p>N. /</p></td></tr><tr><td><p>1. IDENTIFICAÇÃO DO SERVIDOR</p></td></tr><tr><td><p>Nome:</p></td></tr><tr><td><p>Telefone fixo do servidor:</p></td><td><p>Telefone móvel do servidor:</p></td></tr><tr><td><p>Matrícula SIAPE:</p></td><td><p>Unidade de Exercício:</p></td></tr><tr><td><p>2. DECLARAÇÃO SOBRE ATENDIMENTO ÀS VEDAÇÕES E DISPONIBILIDADES DE RECURSOS</p></td></tr><tr><td><p>Declaro não estar enquadrado em nenhuma das situações abaixo relacionadas:</p><p>I - ser ocupante de cargo em comissão do Grupo-Direção e Assessoramento Superiores - DAS ou de Natureza Especial, ou de função gratificada;</p><p>II - figurar como acusado em procedimento disciplinar ou ter sido apenado nos dois anos anteriores à data de solicitação para participar da experiência-piloto; e</p><p>III - estar ciente do prazo estabelecido;</p><p>IV - que os números de telefone listados neste formulário estão ativos.</p></td></tr><tr><td><p>Autorizo:</p><p>I - o fornecimento do número de telefone pessoal a pessoas que façam chamadas telefônicas para a sua unidade de exercício no DNIT, sem necessidade de avaliação, pelo atendente, a respeito da pertinência do fornecimento; e</p><p>II - o fornecimento do número de telefone pessoal a servidores em exercício no DNIT que indiquem necessidade de contato telefônico relacionado às suas atividades profissionais.</p><p>Local e data:</p></td></tr><tr><td><p></p><p>Assinatura do Servidor</p></td><td><p></p><p>Assinatura da Chefia imediata</p></td></tr><tr><td><p>3. SOLICITAÇÃO DE CANCELAMENTO</p></td></tr><tr><td><p>Justificativa:</p><p></p></td></tr><tr><td><p>Local e data:</p></td></tr><tr><td><p></p><p>Assinatura do Servidor</p></td><td><p></p><p>Assinatura da Chefia</p></td></tr></table>
+|  | TELETRABALHO DNIT<br>DECLARAÇÃO DE SOLICITAÇÃO E CONFORMIDADE AO TELETRABALHO | N. / |
+| --- | --- | --- |
+| 1. IDENTIFICAÇÃO DO SERVIDOR |  |  |
+| Nome: |  |  |
+| Telefone fixo do servidor: | Telefone móvel do servidor: |  |
+| Matrícula SIAPE: | Unidade de Exercício: |  |
+| 2. DECLARAÇÃO SOBRE ATENDIMENTO ÀS VEDAÇÕES E DISPONIBILIDADES DE RECURSOS |  |  |
+| Declaro não estar enquadrado em nenhuma das situações abaixo relacionadas:<br>I - ser ocupante de cargo em comissão do Grupo-Direção e Assessoramento Superiores - DAS ou de Natureza Especial, ou de função gratificada;<br>II - figurar como acusado em procedimento disciplinar ou ter sido apenado nos dois anos anteriores à data de solicitação para participar da experiência-piloto; e<br>III - estar ciente do prazo estabelecido;<br>IV - que os números de telefone listados neste formulário estão ativos. |  |  |
+| Autorizo:<br>I - o fornecimento do número de telefone pessoal a pessoas que façam chamadas telefônicas para a sua unidade de exercício no DNIT, sem necessidade de avaliação, pelo atendente, a respeito da pertinência do fornecimento; e<br>II - o fornecimento do número de telefone pessoal a servidores em exercício no DNIT que indiquem necessidade de contato telefônico relacionado às suas atividades profissionais.<br>Local e data: |  |  |
+| Assinatura do Servidor | Assinatura da Chefia imediata |  |
+| 3. SOLICITAÇÃO DE CANCELAMENTO |  |  |
+| Justificativa: |  |  |
+| Local e data: |  |  |
+| Assinatura do Servidor | Assinatura da Chefia |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td></td><td><p>TELETRABALHO DNIT</p><p>FORMULÁRIO DE PACTUAÇÃO DE ATIVIDADES E METAS</p></td><td><p>Ref. nº /</p><p>Referência da Unidade</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>1. IDENTIFICAÇÃO DO SERVIDOR</p></td></tr><tr><td><p>Nome:</p></td><td></td><td></td></tr><tr><td><p>Telefone Fixo do servidor:</p></td><td><p>Telefone móvel do servidor:</p></td><td></td><td></td></tr><tr><td><p>Matrícula SIAPE:</p></td><td><p>Unidade de exercício:</p></td><td></td><td></td></tr><tr><td><p>2. DESCRIÇÃO DA(S) ATIVIDADE(S) E PRODUTO(S)</p></td></tr><tr><td><p>Atividade(s) acordada(s) com a chefia imediata:</p></td></tr><tr><td><p></p></td></tr></table>
+|  | TELETRABALHO DNIT<br>FORMULÁRIO DE PACTUAÇÃO DE ATIVIDADES E METAS | Ref. nº /<br>Referência da Unidade |
+| --- | --- | --- |
+| 1. IDENTIFICAÇÃO DO SERVIDOR |  |  |
+| Nome: |  |  |
+| Telefone Fixo do servidor: | Telefone móvel do servidor: |  |
+| Matrícula SIAPE: | Unidade de exercício: |  |
+| 2. DESCRIÇÃO DA(S) ATIVIDADE(S) E PRODUTO(S) |  |  |
+| Atividade(s) acordada(s) com a chefia imediata: |  |  |
 
-<table><tr></tr><tr><td><p>Produto(s) a ser(em) entregue(s):</p></td><td><p>Data de Entrega:</p></td></tr><tr><td><p>P1</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P2</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P3</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P4</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P5</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P6</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P7</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P8</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P9</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P10</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3. RESPONSABILIDADE DO SERVIDOR</p></td></tr><tr><td><p>DECLARO, pelo presente termo, estar ciente e de pleno acordo com o conteúdo da Portaria DG nº , de de de 2018, publicada no Diário Oficial da União de de de 2018, assumindo, em seus termos, a responsabilidade pelo cumprimento do pactuado, ficando sujeito à responsabilização administrativa, civil e penal pelo descumprimento das obrigações nela previstas.</p></td></tr><tr><td><p>3. AUTORIZAÇÃO PARA EXECUÇÃO DE ATIVIDADES EM TELETRABALHO</p></td></tr><tr><td><p>Autorizo a realização das atividades listadas acima mediante teletrabalho, ressalvando que o servidor pode ser convocado, a qualquer tempo, para reuniões de acompanhamento ou participar de outras atividades conforme necessidade do serviço.</p></td></tr><tr><td><p></p><p></p><p></p><p>Assinatura da Chefia imediata</p></td><td><p></p><p></p><p></p><p>Assinatura do Servidor</p></td></tr></table>
+| Produto(s) a ser(em) entregue(s): | Data de Entrega: |
+| --- | --- |
+| P1 |  |
+| P2 |  |
+| P3 |  |
+| P4 |  |
+| P5 |  |
+| P6 |  |
+| P7 |  |
+| P8 |  |
+| P9 |  |
+| P10 |  |
+| 3. RESPONSABILIDADE DO SERVIDOR |  |
+| DECLARO, pelo presente termo, estar ciente e de pleno acordo com o conteúdo da Portaria DG nº , de de de 2018, publicada no Diário Oficial da União de de de 2018, assumindo, em seus termos, a responsabilidade pelo cumprimento do pactuado, ficando sujeito à responsabilização administrativa, civil e penal pelo descumprimento das obrigações nela previstas. |  |
+| 3. AUTORIZAÇÃO PARA EXECUÇÃO DE ATIVIDADES EM TELETRABALHO |  |
+| Autorizo a realização das atividades listadas acima mediante teletrabalho, ressalvando que o servidor pode ser convocado, a qualquer tempo, para reuniões de acompanhamento ou participar de outras atividades conforme necessidade do serviço. |  |
+| Assinatura da Chefia imediata | Assinatura do Servidor |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p></p></td><td><p>TELETRABALHO - DNIT</p><p>FORMULÁRIO DE ACEITE DE PRODUTO E CUMPRIMENTO DE METAS</p></td><td><p>Ref. n. /</p><p>Referência da Unidade</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>1. IDENTIFICAÇÃO DO SERVIDOR</p></td></tr><tr><td><p>Nome:</p></td><td></td></tr><tr><td><p>Telefone Fixo do Servidor:</p></td><td><p>Telefone Móvel do Servidor:</p></td></tr><tr><td><p>Matrícula SIAPE:</p></td><td><p>Unidade de Exercício:</p></td></tr><tr><td><p>2. DESCRIÇÃO DA(S) ATIVIDADE(S) E PRODUTO(S)</p></td></tr><tr><td><p>Atividade(s) acordada(s) com a chefia imediata:</p></td></tr><tr><td><p></p></td></tr><tr><td><p>Produto(s) a ser(em) entregue(s):</p></td><td><p>Data de Entrega:</p></td></tr><tr><td><p>P1</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P2</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P3</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P4</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P5</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P6</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P7</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P8</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P9</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>P10</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3. AVALIAÇÃO DO(S) PRODUTO(S) ENTREGUE(S):</p></td></tr><tr><td><p>A(s) atividade(s) foi(foram) executada(s) no prazo?</p></td></tr><tr><td><p>O(s) produto(s) atendeu(atenderam) aos requisitos pactuados?</p></td></tr><tr><td><p>Observações adicionais:</p><p></p></td></tr><tr><td><p>Local e data:</p></td><td><p>Local e data:</p></td></tr><tr><td><p></p><p></p><p></p><p>Assinatura da Chefia imediata</p></td><td><p></p><p></p><p></p><p>Assinatura do Servidor</p></td></tr></table>
+|  | TELETRABALHO - DNIT<br>FORMULÁRIO DE ACEITE DE PRODUTO E CUMPRIMENTO DE METAS | Ref. n. /<br>Referência da Unidade |
+| --- | --- | --- |
+| 1. IDENTIFICAÇÃO DO SERVIDOR |  |  |
+| Nome: |  |  |
+| Telefone Fixo do Servidor: | Telefone Móvel do Servidor: |  |
+| Matrícula SIAPE: | Unidade de Exercício: |  |
+| 2. DESCRIÇÃO DA(S) ATIVIDADE(S) E PRODUTO(S) |  |  |
+| Atividade(s) acordada(s) com a chefia imediata: |  |  |
+| Produto(s) a ser(em) entregue(s): | Data de Entrega: |  |
+| P1 |  |  |
+| P2 |  |  |
+| P3 |  |  |
+| P4 |  |  |
+| P5 |  |  |
+| P6 |  |  |
+| P7 |  |  |
+| P8 |  |  |
+| P9 |  |  |
+| P10 |  |  |
+| 3. AVALIAÇÃO DO(S) PRODUTO(S) ENTREGUE(S): |  |  |
+| A(s) atividade(s) foi(foram) executada(s) no prazo? |  |  |
+| O(s) produto(s) atendeu(atenderam) aos requisitos pactuados? |  |  |
+| Observações adicionais: |  |  |
+| Local e data: | Local e data: |  |
+| Assinatura da Chefia imediata | Assinatura do Servidor |  |

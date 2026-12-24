@@ -21,7 +21,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar a Função Comissionada abaixo relacionada, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>sequencial FC</p></td>      <td rowspan="1" colspan="1"><p>descrição e origem FC</p></td>      <td rowspan="1" colspan="1"><p>descrição e destino FC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>3944</p></td>      <td rowspan="1" colspan="1"><p>FC-02 Centro Judiciário de Solução de Conflitos e de Cidadania do Trânsito - CEJUSC-TRAN</p></td>      <td rowspan="1" colspan="1"><p>FC-02 Centro Judiciário de Solução de Conflitos e de Cidadania de Ceilândia - CEJUSC-CEI</p></td>     </tr>    </tbody>   </table>
+| item | sequencial FC | descrição e origem FC | descrição e destino FC |
+| --- | --- | --- | --- |
+| 1 | 3944 | FC-02 Centro Judiciário de Solução de Conflitos e de Cidadania do Trânsito - CEJUSC-TRAN | FC-02 Centro Judiciário de Solução de Conflitos e de Cidadania de Ceilândia - CEJUSC-CEI |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

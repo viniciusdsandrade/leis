@@ -27,7 +27,9 @@ Considerando os pareceres favoráveis dos respectivos gestores locais do SUS, re
 
 **Art. 1º** Fica habilitada a unidade de saúde a seguir relacionada, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 02 leitos, em regime de Hospital Dia:
 
-<table><tr></tr><tr><td><p><strong>UF</strong></p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>SP</p></td><td><p>Amparo</p></td><td><p>9232141</p></td><td><p>46.374.500/0259-36</p></td><td><p>AME Francesco Leonardo Beira de Amparo</p></td><td><p>Estadual</p></td></tr></table>
+| **UF** | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| SP | Amparo | 9232141 | 46.374.500/0259-36 | AME Francesco Leonardo Beira de Amparo | Estadual |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará alteração no teto financeiro do Estado e/ou Município.
 

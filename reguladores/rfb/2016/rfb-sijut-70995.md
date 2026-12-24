@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70995/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70995/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70995"
-sha256_texto: "3f7e76c52e73eee3a9279a5b7f24ddc136b1e6bb29b7d0d44ca305df4934b70e"
+sha256_texto: "2cdbea093f07fca733332778f3f5000b9c78e5ff9aeb7f35f91d4fb075a34c9b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 4, de 18 de janeiro de 2016
@@ -27,6 +27,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuições que 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GLENLIVET  			18 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 750 ml, 40 GL, idade 18 anos</p>  		</td>  		<td>  			<p>600</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BALLANTINES  			12 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 750 ml, 40 GL, idade 12 anos</p>  		</td>  		<td>  			<p>14.400</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BALLANTINES  			FINEST</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos</p>  		</td>  		<td>  			<p>3.840</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GLENLIVET 18 YEARS | Caixas de 6 garrafas de 750 ml, 40 GL, idade 18 anos | 600 |
+| BALLANTINES 12 YEARS | Caixas de 12 garrafas de 750 ml, 40 GL, idade 12 anos | 14.400 |
+| BALLANTINES FINEST | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos | 3.840 |
 
 DARCI MENDES DE CARVALHO FILHO

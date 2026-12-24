@@ -31,4 +31,6 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS A AQUISIÇÃO DE EQUIPAMENTOS E MATERIAIS PERMANENTES
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MG</p></td><td><p>MARIA DA FÉ</p></td><td><p>FUNDO MUNICPAL DE SAUDE</p></td><td><p>11923567000118014</p></td><td><p>27650005</p></td><td><p>170.000,00</p></td><td><p>170.000,00</p></td><td><p>10302201585350031</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | MARIA DA FÉ | FUNDO MUNICPAL DE SAUDE | 11923567000118014 | 27650005 | 170.000,00 | 170.000,00 | 10302201585350031 |

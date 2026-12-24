@@ -35,7 +35,11 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 02 08 SP 27</p></td></tr><tr><td><p>VI - membro: Plinio Turine Neto, cirurgião geral, CRM 152219;</p></td></tr><tr><td><p>IX - membro: Amanda Castelo Branco Contente, cirurgião geral, CRM 174572.</p></td></tr></table>
+Nº do SNT 1 02 08 SP 27
+
+VI - membro: Plinio Turine Neto, cirurgião geral, CRM 152219;
+
+IX - membro: Amanda Castelo Branco Contente, cirurgião geral, CRM 174572.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

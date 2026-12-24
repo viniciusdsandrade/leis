@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69297/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69297/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69297"
-sha256_texto: "87d98bd48d75f8689c825ba4426deb3346aed4c5796f0844607d517bf8d6495c"
+sha256_texto: "19c7439be87e9710c446ab7471fa09529bbc8147e3bdc4bc5dc840352d08e94c"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/REC nº 8, de 5 de janeiro de 2012
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL EM RECIFE/PE , tendo em vista a competência deleg
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada as hipóteses de exclusão previstas no art. 5º, inciso I e II da pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de 01 de fevereiro de 2012, conforme proposta de exclusão da PGFN exarada no processos administrativos a seguir indicados.
 
-<table>  											<col>  											<col>  											<col>  											<tr>  												<td>  													<p>CNPJ  													  													</p>  												</td>  												<td>  													<p>NOME  													EMPRESARIAL   													</p>  												</td>  												<td>  													<p>PROCESSO  													  													</p>  												</td>  											</tr>  											<tr>  												<td>  													<p>09.512.591/0001-50  													  													</p>  												</td>  												<td>  													<p>ENCOM  													– ENGENHARIA E COMÉRCIO LTDA   													</p>  												</td>  												<td>  													<p>12883.003097/2011-64  													  													</p>  												</td>  											</tr>  										</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 09.512.591/0001-50 | ENCOM – ENGENHARIA E COMÉRCIO LTDA | 12883.003097/2011-64 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

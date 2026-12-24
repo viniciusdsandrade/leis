@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OPROCESSO RMS</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.059631/2017-12</p></td>      <td rowspan="1" colspan="1"><p>00737.013579/2021-07</p></td>      <td rowspan="1" colspan="1"><p>WELITON GOMES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>1100348</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>JI-PARANA</p></td>      <td rowspan="1" colspan="1"><p>28/06/2022</p></td>     </tr>    </tbody>   </table>
+| OPROCESSO RMS | PROCESSO | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.059631/2017-12 | 00737.013579/2021-07 | WELITON GOMES DA SILVA | 1100348 | RO | JI-PARANA | 28/06/2022 |

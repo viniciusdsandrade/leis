@@ -61,6 +61,13 @@ Substituto
 
 A aplicação dos recursos que compõem o PAS, transferidos pela União, deve limitar-se à relação de naturezas de despesas apresentada no quadro abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza da Despesa</p></td>      <td rowspan="1" colspan="1"><p>Descrição da Despesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3.90.30</p></td>      <td rowspan="1" colspan="1"><p>Material de Consumo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3.90.36</p></td>      <td rowspan="1" colspan="1"><p>Outros Serviços de Terceiros - Pessoa Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3.90.39</p></td>      <td rowspan="1" colspan="1"><p>Outros Serviços de Terceiros - Pessoa Jurídica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3.90.46</p></td>      <td rowspan="1" colspan="1"><p>Auxílio-Alimentação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3.90.49</p></td>      <td rowspan="1" colspan="1"><p>Auxílio-Transporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3.50.41</p></td>      <td rowspan="1" colspan="1"><p>Contribuições</p></td>     </tr>    </tbody>   </table>
+| Natureza da Despesa | Descrição da Despesa |
+| --- | --- |
+| 3.3.90.30 | Material de Consumo |
+| 3.3.90.36 | Outros Serviços de Terceiros - Pessoa Física |
+| 3.3.90.39 | Outros Serviços de Terceiros - Pessoa Jurídica |
+| 3.3.90.46 | Auxílio-Alimentação |
+| 3.3.90.49 | Auxílio-Transporte |
+| 3.3.50.41 | Contribuições |
 
 Republicada para atualização do Anexo II, conforme previsto no art. 6º da Portaria publicada no Diário Oficial da União de 23 de setembro de 2020, Seção 1, página 43.

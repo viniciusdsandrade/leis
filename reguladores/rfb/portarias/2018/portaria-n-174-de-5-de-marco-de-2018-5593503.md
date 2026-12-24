@@ -35,4 +35,13 @@ MARCUS VINICIUS VIDAL PONTES
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>DRF/Rio de Janeiro I</p></td><td><p>DRF/Vitória</p></td></tr><tr><td><p>CAC-Tijuca</p></td><td><p>ARF/Colatina</p></td></tr><tr><td><p>CAC-Laranjeiras</p></td><td><p>ARF/Linhares</p></td></tr><tr><td><p>CAC-Ipanema</p></td><td><p>ARF/São Mateus</p></td></tr><tr><td><p>CAC-Centro</p></td><td><p>ARF/Vila Velha</p></td></tr><tr><td><p>DRF/Campos dos Goytacazes</p></td><td><p>ARF/Serra</p></td></tr><tr><td><p>ARF/Santo Antônio de Pádua</p></td><td><p>ARF/Cachoeiro do Itapemirim</p></td></tr><tr><td><p>ARF/Itaperuna</p></td><td><p>DRF/Niterói</p></td></tr><tr><td></td><td><p>ARF/Rio Bonito</p></td></tr></table>
+| DRF/Rio de Janeiro I | DRF/Vitória |
+| --- | --- |
+| CAC-Tijuca | ARF/Colatina |
+| CAC-Laranjeiras | ARF/Linhares |
+| CAC-Ipanema | ARF/São Mateus |
+| CAC-Centro | ARF/Vila Velha |
+| DRF/Campos dos Goytacazes | ARF/Serra |
+| ARF/Santo Antônio de Pádua | ARF/Cachoeiro do Itapemirim |
+| ARF/Itaperuna | DRF/Niterói |
+|  | ARF/Rio Bonito |

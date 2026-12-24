@@ -25,7 +25,14 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Esp�
 
 **Art. 1º** Os itens 8 ao 10 ficam acrescidos no campo referente ao Estado do Espírito Santo do Anexo Único do Ato COTEPE/ICMS nº 5, de 10 de janeiro de 2020, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: ESPÍRITO SANTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>31.790.710/0001-96</p></td>      <td rowspan="1" colspan="1"><p>081.248.91-1</p></td>      <td rowspan="1" colspan="1"><p>IMETAME METALMECÂNICA LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>61.150.751/0035-28</p></td>      <td rowspan="1" colspan="1"><p>083.184.86-4</p></td>      <td rowspan="1" colspan="1"><p>PRYSMIAN CABOS E SISTEMAS DO BRASIL S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>61.150.751/0031-02</p></td>      <td rowspan="1" colspan="1"><p>082.869.24-3</p></td>      <td rowspan="1" colspan="1"><p>PRYSMIAN CABOS E SISTEMAS DO BRASIL S/A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: ESPÍRITO SANTO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>8</td><td>ES</td><td>31.790.710/0001-96</td><td>081.248.91-1</td><td>IMETAME METALMECÂNICA LTDA</td></tr>
+<tr><td>9</td><td>ES</td><td>61.150.751/0035-28</td><td>083.184.86-4</td><td>PRYSMIAN CABOS E SISTEMAS DO BRASIL S/A</td></tr>
+<tr><td>10</td><td>ES</td><td>61.150.751/0031-02</td><td>082.869.24-3</td><td>PRYSMIAN CABOS E SISTEMAS DO BRASIL S/A</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154264
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154264/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154264"
-sha256_texto: "5d10a1c2196fd36f7a3b9225de0e136a5d05964e9fb449ea8d04d9cfca2a9961"
+sha256_texto: "c7c45d06d12d569747893a8bb250dab4286345c02b3ba1e2db02eb705034edf9"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo ALF/REC nº 29, de 21 de setembro de 2026
@@ -27,7 +27,9 @@ O DELEGADO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso da atrib
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO Nº</p>    </td>   </tr>   <tr>    <td>    <p>JULIO CESAR FERREIRA DE CASTRO</p>    </td>    <td>    <p>XXX.059.844-XX</p>    </td>    <td>    <p>13083.111117/2026-34</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| JULIO CESAR FERREIRA DE CASTRO | XXX.059.844-XX | 13083.111117/2026-34 |
 
 **Art. 2º** O Despachante Aduaneiro supramencionado deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro de Despachantes Aduaneiros do Portal Único de Comércio Exterior (Pucomex), para fins de efetivação no Registro Informatizado de Despachantes Aduaneiros, cujo número de registro corresponderá ao mesmo número do Cadastro de Pessoa Física (CPF), na Receita Federal do Brasil, de acordo com o parágrafo 2º do art. 9º da IN-RFB nº 1.273, de 06 de junho de 2012.
 

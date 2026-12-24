@@ -21,7 +21,9 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO AMAZONAS -
 
 **Art. 1º** CRIAR, na Estrutura Organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Manaus Centro, o núcleo, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Assessoramento ao Programa de Mestrado Profissional em Educação Inclusiva em Rede Nacional</p></td>      <td rowspan="1" colspan="1"><p>Diretoria de Pesquisa, Pós-Graduação e Inovação</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Núcleo de Assessoramento ao Programa de Mestrado Profissional em Educação Inclusiva em Rede Nacional | Diretoria de Pesquisa, Pós-Graduação e Inovação | S/F |
 
 **Art. 2º** Esta Portaria entra em vigor a partir da data de sua publicação.
 

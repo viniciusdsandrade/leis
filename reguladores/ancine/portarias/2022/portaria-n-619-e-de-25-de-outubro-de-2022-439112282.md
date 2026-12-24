@@ -25,7 +25,25 @@ QUADRO DE DISTRIBUIÇÃO DOS QUANTITATIVOS
 
 DE CARGOS COMISSIONADOS DA ANCINE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>QTDE.</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>      <td rowspan="1" colspan="1"><p>CCE Unitário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD I</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>17.432,15</p></td>      <td rowspan="1" colspan="1"><p>6,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD II</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>49.951,62</p></td>      <td rowspan="1" colspan="1"><p>18,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE I</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>62.755,68</p></td>      <td rowspan="1" colspan="1"><p>23,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE II</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>209.185,65</p></td>      <td rowspan="1" colspan="1"><p>77,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE III</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>26.148,20</p></td>      <td rowspan="1" colspan="1"><p>9,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE IV</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>148.173,02</p></td>      <td rowspan="1" colspan="1"><p>54,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CA I</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>111.565,68</p></td>      <td rowspan="1" colspan="1"><p>41,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CA III</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>32.758,56</p></td>      <td rowspan="1" colspan="1"><p>12,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAS I</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5.506,84</p></td>      <td rowspan="1" colspan="1"><p>2,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAS II</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>11.931,45</p></td>      <td rowspan="1" colspan="1"><p>4,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBTOTAL I</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>675.408,85</p></td>      <td rowspan="1" colspan="1"><p>249,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT V</p></td>      <td rowspan="1" colspan="1"><p>54</p></td>      <td rowspan="1" colspan="1"><p>178.972,20</p></td>      <td rowspan="1" colspan="1"><p>66,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT IV</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>108.988,20</p></td>      <td rowspan="1" colspan="1"><p>40,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT III</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>3.686,82</p></td>      <td rowspan="1" colspan="1"><p>1,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT II</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1.083,38</p></td>      <td rowspan="1" colspan="1"><p>0,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBTOTAL II</p></td>      <td rowspan="1" colspan="1"><p>103</p></td>      <td rowspan="1" colspan="1"><p>292,730,60</p></td>      <td rowspan="1" colspan="1"><p>108,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>169</p></td>      <td rowspan="1" colspan="1"><p>968,139,45</p></td>      <td rowspan="1" colspan="1"><p>358,61</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | QTDE. | Valor (R$) | CCE Unitário |
+| --- | --- | --- | --- |
+| CD I | 1 | 17.432,15 | 6,45 |
+| CD II | 3 | 49.951,62 | 18,39 |
+| CGE I | 4 | 62.755,68 | 23,24 |
+| CGE II | 15 | 209.185,65 | 77,40 |
+| CGE III | 2 | 26.148,20 | 9,68 |
+| CGE IV | 17 | 148.173,02 | 54,91 |
+| CA I | 8 | 111.565,68 | 41,28 |
+| CA III | 9 | 32.758,56 | 12,15 |
+| CAS I | 2 | 5.506,84 | 2,04 |
+| CAS II | 5 | 11.931,45 | 4,40 |
+| SUBTOTAL I | 66 | 675.408,85 | 249,94 |
+| CCT V | 54 | 178.972,20 | 66,42 |
+| CCT IV | 45 | 108.988,20 | 40,50 |
+| CCT III | 3 | 3.686,82 | 1,35 |
+| CCT II | 1 | 1.083,38 | 0,40 |
+| SUBTOTAL II | 103 | 292,730,60 | 108,67 |
+| TOTAL | 169 | 968,139,45 | 358,61 |
 
 **Art. 2º** Esta alteração não resulta em aumento de despesa, permanecendo um saldo de R$ 514,54 (quinhentos e catorze reais e cinquenta e quatro centavos) em relação ao limite legal.
 

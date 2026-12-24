@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>JOSE DO CARMO DE MEDEIROS ME</p> </td> <td> <p>06.034.470/0001-25</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2212015, nome: NATALSys, versão: 3.35, código MD-5: BE337AAB679AEB4FF6F2EAE7620356BE *NATALSYS</p> </td> </tr><tr><td> <p>CARSOFT SISTEMAS LTDA EPP</p> </td> <td> <p>10.592.434/0001-81</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2252015, nome: CTC - ContaCerta, versão: 9.0.0.0, código MD-5:</p> <p>ABB4BBF4164FC72CF1FB4F09BD7C5462 *CTC_PAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JOSE DO CARMO DE MEDEIROS ME | 06.034.470/0001-25 | Laudo de Análise Funcional de PAF-ECF número: POL2212015, nome: NATALSys, versão: 3.35, código MD-5: BE337AAB679AEB4FF6F2EAE7620356BE \*NATALSYS |
+| CARSOFT SISTEMAS LTDA EPP | 10.592.434/0001-81 | Laudo de Análise Funcional de PAF-ECF número: POL2252015, nome: CTC - ContaCerta, versão: 9.0.0.0, código MD-5:<br>ABB4BBF4164FC72CF1FB4F09BD7C5462 \*CTC\_PAF |
 
 2\. Instituto de Tecnologia do Paraná - TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SISAND SOLUÇÕES EM SISTEMAS DE GESTÃO LTDA - ME</p> </td> <td> <p>07.722.850/0001-42</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0172015, nome: VISION PAF, versão: 3.0.0.0, código MD-5:</p> <p>B6859B1C482194AEBA1BD9A28B23C675</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SISAND SOLUÇÕES EM SISTEMAS DE GESTÃO LTDA - ME | 07.722.850/0001-42 | Laudo de Análise Funcional de PAF-ECF número: TEC0172015, nome: VISION PAF, versão: 3.0.0.0, código MD-5:<br>B6859B1C482194AEBA1BD9A28B23C675 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

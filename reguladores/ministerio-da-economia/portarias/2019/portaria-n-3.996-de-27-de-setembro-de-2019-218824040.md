@@ -59,7 +59,24 @@ Relatório de Execução Orçamentária referente ao 4º bimestre
 
 5\. Na Tabela 01 a seguir, está demonstrado o movimento que resultou na Dotação Autorizada de R$ 120.564.065.728,00 (Cento e vinte bilhões, quinhentos e sessenta e quatro milhões, sessenta e cinco mil, setecentos e vinte e oito reais), o que significou redução de 8,3% sobre o valor da dotação final aprovada para os investimentos das empresas estatais em 2018. Comparando o volume executado no quarto bimestre com o do ano anterior, houve também uma queda de 49,0%. Como consequência, o Orçamento de Investimento de 2019 passou a agregar dotações para a execução de obras e serviços em 241 projetos e 254 atividades.
 
-<table><tr><td><p>TABELA 01 - Demonstrativo da evolução da dotação - até 4º bimestre</p></td></tr><tr><td></td></tr><tr><td></td><td></td><td></td><td><p>Valores em R$ 1,00</p></td></tr><tr><td><p>Especificação</p></td><td><p>Créditos</p></td><td><p>Créditos</p></td><td><p>Movimento</p></td></tr><tr><td></td><td><p>Suplementação</p></td><td><p>Cancelamento</p></td><td><p>Líquido</p></td></tr><tr><td><p>Dotação Inicial (Lei nº 13.808, de 15 de janeiro de 2019)</p></td><td></td><td></td><td><p>120.014.717.996</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Portaria/Ato/Resolução 130 de 01.04.2019 (Transposição de dotações orçamentárias de uma Unidade Orçamentária para outra, no caso de reestruturação organizacional do Poder Executivo)</p></td><td><p>67.950.950</p></td><td><p>67.950.950</p></td><td><p>0</p></td></tr><tr><td><p>Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. - ABGF</p></td><td><p>1.778.000</p></td><td><p>1.778.000</p></td><td><p>0</p></td></tr><tr><td><p>Banco Nacional de Desenvolvimento Econômico e Social - BNDES</p></td><td><p>66.172.950</p></td><td><p>66.172.950</p></td><td><p>0</p></td></tr><tr><td><p>Portaria/Ato/Resolução 305 de 19.06.2019 (Suplementação de subtítulos de projetos ou atividades até o</p><p>limite de 30% do respectivo valor constante da Lei nº</p><p>13.587 de 02 de janeiro de 2018 (LOA-2018).)</p></td><td><p>1.725.482.200</p></td><td><p>1.725.482.200</p></td><td><p>0</p></td></tr><tr><td><p>Petróleo Brasileiro S.A. - PETROBRAS</p></td><td><p>1.725.482.200</p></td><td><p>1.725.482.200</p></td><td><p>0</p></td></tr><tr><td><p>Portaria/Ato/Resolução 305 de 19.06.2019 (Suplementação de subtítulos constantes da LOA-2014 identificados com RP 3 ou 5 (PAC) por anulação de dotações ou geração adicional de recursos)</p></td><td><p>434.347.732</p></td><td><p>0</p></td><td><p>434.347.732</p></td></tr><tr><td><p>Petrobras Netherlands B.V. - PNBV</p></td><td><p>434.347.732</p></td><td><p>0</p></td><td><p>434.347.732</p></td></tr><tr><td><p>Portaria/Ato/Resolução P278 de 06.06.2019 (Reabertura de Crédito Especial DEST)</p></td><td><p>115.000.000</p></td><td><p>0</p></td><td><p>115.000.000</p></td></tr><tr><td><p>Empresa Gerencial de Projetos Navais - EMGEPRON</p></td><td><p>100.000.000</p></td><td><p>0</p></td><td><p>100.000.000</p></td></tr><tr><td><p>FURNAS - Centrais Elétricas S.A.</p></td><td><p>15.000.000</p></td><td><p>0</p></td><td><p>15.000.000</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Resumo dos Créditos</p></td><td><p>2.342.780.882</p></td><td><p>1.793.433.150</p></td><td><p>549.347.732</p></td></tr><tr><td><p>Dotação Total Autorizada</p></td><td></td><td></td><td><p>120.564.065.728</p></td></tr></table>
+| TABELA 01 - Demonstrativo da evolução da dotação - até 4º bimestre |  |  |  |
+| --- | --- | --- | --- |
+|  |  |  | Valores em R$ 1,00 |
+| Especificação | Créditos | Créditos | Movimento |
+|  | Suplementação | Cancelamento | Líquido |
+| Dotação Inicial (Lei nº 13.808, de 15 de janeiro de 2019) |  |  | 120.014.717.996 |
+| Portaria/Ato/Resolução 130 de 01.04.2019 (Transposição de dotações orçamentárias de uma Unidade Orçamentária para outra, no caso de reestruturação organizacional do Poder Executivo) | 67.950.950 | 67.950.950 | 0 |
+| Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. - ABGF | 1.778.000 | 1.778.000 | 0 |
+| Banco Nacional de Desenvolvimento Econômico e Social - BNDES | 66.172.950 | 66.172.950 | 0 |
+| Portaria/Ato/Resolução 305 de 19.06.2019 (Suplementação de subtítulos de projetos ou atividades até o<br>limite de 30% do respectivo valor constante da Lei nº<br>13.587 de 02 de janeiro de 2018 (LOA-2018).) | 1.725.482.200 | 1.725.482.200 | 0 |
+| Petróleo Brasileiro S.A. - PETROBRAS | 1.725.482.200 | 1.725.482.200 | 0 |
+| Portaria/Ato/Resolução 305 de 19.06.2019 (Suplementação de subtítulos constantes da LOA-2014 identificados com RP 3 ou 5 (PAC) por anulação de dotações ou geração adicional de recursos) | 434.347.732 | 0 | 434.347.732 |
+| Petrobras Netherlands B.V. - PNBV | 434.347.732 | 0 | 434.347.732 |
+| Portaria/Ato/Resolução P278 de 06.06.2019 (Reabertura de Crédito Especial DEST) | 115.000.000 | 0 | 115.000.000 |
+| Empresa Gerencial de Projetos Navais - EMGEPRON | 100.000.000 | 0 | 100.000.000 |
+| FURNAS - Centrais Elétricas S.A. | 15.000.000 | 0 | 15.000.000 |
+| Resumo dos Créditos | 2.342.780.882 | 1.793.433.150 | 549.347.732 |
+| Dotação Total Autorizada |  |  | 120.564.065.728 |
 
 6\. O Orçamento de Investimento, conforme estabelecido na Lei de Diretrizes Orçamentárias - LDO para 2019 (Lei nº 13.707, de 14 de agosto de 2018), contempla os dispêndios de capital destinados à aquisição ou manutenção de bens do ativo imobilizado, excetuados os que envolvam arrendamento mercantil para uso próprio da empresa ou de terceiros e os valores do custo dos empréstimos contabilizados no ativo imobilizado, benfeitorias realizadas em bens da União por empresas estatais e benfeitorias necessárias à infraestrutura de serviços públicos concedidos pela União.
 
@@ -69,13 +86,45 @@ Despesa por Órgão
 
 8\. A Tabela 02 apresenta o demonstrativo dos investimentos consolidados por Órgão, informando a dotação autorizada de cada ministério setorial para o exercício de 2019 e os valores já realizados no período de janeiro a agosto deste ano.
 
-<table><tr><td><p>TABELA 02 - Execução OI - por Órgão</p></td></tr><tr><td></td></tr><tr><td><p>Valores em R$ 1,00</p></td></tr><tr><td></td><td><p>Dotação Atual</p></td><td><p>Realizado no</p></td><td><p>Realizado até</p></td><td><p>% Realizado</p></td></tr><tr><td><p>Descritores</p></td><td></td><td><p>4° Bimestre</p></td><td><p>4° Bimestre</p></td><td><p></p></td></tr><tr><td></td><td><p>(a)</p></td><td><p>(b)</p></td><td><p>(c)</p></td><td><p>(c/a)</p></td></tr><tr><td><p>Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>61.935.700</p></td><td><p>108.925</p></td><td><p>722.242</p></td><td><p>1,2</p></td></tr><tr><td><p>Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>2.032.651.894</p></td><td><p>80.484.037</p></td><td><p>243.263.790</p></td><td><p>12,0</p></td></tr><tr><td><p>Ministério da Economia</p></td><td><p>6.228.806.108</p></td><td><p>358.261.444</p></td><td><p>1.377.642.343</p></td><td><p>22,1</p></td></tr><tr><td><p>Ministério de Minas e Energia</p></td><td><p>109.473.975.634</p></td><td><p>6.077.988.945</p></td><td><p>21.184.911.347</p></td><td><p>19,4</p></td></tr><tr><td><p>Ministério da Saúde</p></td><td><p>485.982.560</p></td><td><p>1.958.914</p></td><td><p>11.351.130</p></td><td><p>2,3</p></td></tr><tr><td><p>Ministério da Infraestrutura</p></td><td><p>980.563.832</p></td><td><p>63.121.524</p></td><td><p>176.981.050</p></td><td><p>18,0</p></td></tr><tr><td><p>Ministério da Defesa</p></td><td><p>1.300.150.000</p></td><td><p>23.052</p></td><td><p>109.859</p></td><td><p>0,0</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Total</p></td><td><p>120.564.065.728</p></td><td><p>6.581.946.841</p></td><td><p>22.994.981.761</p></td><td><p>19,1</p></td></tr></table>
+| TABELA 02 - Execução OI - por Órgão |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Valores em R$ 1,00 |  |  |  |  |
+|  | Dotação Atual | Realizado no | Realizado até | % Realizado |
+| Descritores |  | 4° Bimestre | 4° Bimestre |  |
+|  | (a) | (b) | (c) | (c/a) |
+| Ministério da Agricultura, Pecuária e Abastecimento | 61.935.700 | 108.925 | 722.242 | 1,2 |
+| Ministério da Ciência, Tecnologia, Inovações e Comunicações | 2.032.651.894 | 80.484.037 | 243.263.790 | 12,0 |
+| Ministério da Economia | 6.228.806.108 | 358.261.444 | 1.377.642.343 | 22,1 |
+| Ministério de Minas e Energia | 109.473.975.634 | 6.077.988.945 | 21.184.911.347 | 19,4 |
+| Ministério da Saúde | 485.982.560 | 1.958.914 | 11.351.130 | 2,3 |
+| Ministério da Infraestrutura | 980.563.832 | 63.121.524 | 176.981.050 | 18,0 |
+| Ministério da Defesa | 1.300.150.000 | 23.052 | 109.859 | 0,0 |
+| Total | 120.564.065.728 | 6.581.946.841 | 22.994.981.761 | 19,1 |
 
 Fontes de financiamento dos investimentos
 
 9\. A Tabela 03 apresenta o demonstrativo das fontes de financiamento dos investimentos agregadas por natureza.
 
-<table><tr><td><p>TABELA 03 - Fontes de Financiamento dos Investimentos - OI</p></td></tr><tr><td></td></tr><tr><td><p>Valores em R$ 1,00</p></td></tr><tr><td></td><td><p>Dotação Atual</p></td><td><p>Realizado no</p></td><td><p>%</p></td><td><p>Realizado até</p></td><td><p>%</p></td></tr><tr><td><p>Descritores</p></td><td></td><td><p>4° Bimestre</p></td><td></td><td><p>4° Bimestre</p></td><td></td></tr><tr><td></td><td><p>(a)</p></td><td><p>(b)</p></td><td><p>(b/tb)</p></td><td><p>(c)</p></td><td><p>(c/tc)</p></td></tr><tr><td><p>Recursos Próprios</p></td><td><p>114.525.441.745</p></td><td><p>6.495.474.870</p></td><td><p>98,7</p></td><td><p>22.223.659.121</p></td><td><p>96,6</p></td></tr><tr><td><p>Geração Própria</p></td><td><p>114.525.441.745</p></td><td><p>6.495.474.870</p></td><td><p>98,7</p></td><td><p>22.223.659.121</p></td><td><p>96,6</p></td></tr><tr><td><p>Recursos Para Aumento Do Patrimônio Líquido</p></td><td><p>4.095.767.851</p></td><td><p>86.471.971</p></td><td><p>1,3</p></td><td><p>271.870.512</p></td><td><p>1,2</p></td></tr><tr><td><p>Controladora</p></td><td><p>191.098.210</p></td><td><p>7.133.955</p></td><td><p>0,1</p></td><td><p>22.615.422</p></td><td><p>0,1</p></td></tr><tr><td><p>Outras Fontes</p></td><td><p>278.446.395</p></td><td><p>0</p></td><td><p>0,0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Tesouro</p></td><td><p>3.626.223.246</p></td><td><p>79.338.016</p></td><td><p>1,2</p></td><td><p>249.255.090</p></td><td><p>1,1</p></td></tr><tr><td><p>Direto</p></td><td><p>3.302.539.161</p></td><td><p>75.725.829</p></td><td><p>1,2</p></td><td><p>230.770.985</p></td><td><p>1,0</p></td></tr><tr><td><p>Saldos de Exercícios Anteriores</p></td><td><p>323.684.085</p></td><td><p>3.612.187</p></td><td><p>0,1</p></td><td><p>18.484.105</p></td><td><p>0,1</p></td></tr><tr><td><p>Operações De Crédito De Longo Prazo</p></td><td><p>1.872.856.132</p></td><td><p>0</p></td><td><p>0,0</p></td><td><p>499.452.128</p></td><td><p>2,2</p></td></tr><tr><td><p>Externas</p></td><td><p>94.360.000</p></td><td><p>0</p></td><td><p>0,0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Internas</p></td><td><p>1.778.496.132</p></td><td><p>0</p></td><td><p>0,0</p></td><td><p>499.452.128</p></td><td><p>2,2</p></td></tr><tr><td><p>Outros Recursos De Longo Prazo</p></td><td><p>70.000.000</p></td><td><p>0</p></td><td><p>0,0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Outras Fontes</p></td><td><p>70.000.000</p></td><td><p>0</p></td><td><p>0,0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Total</p></td><td><p>120.564.065.728</p></td><td><p>6.581.946.841</p></td><td><p>100,0</p></td><td><p>22.994.981.761</p></td><td><p>100,0</p></td></tr></table>
+| TABELA 03 - Fontes de Financiamento dos Investimentos - OI |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Valores em R$ 1,00 |  |  |  |  |  |
+|  | Dotação Atual | Realizado no | % | Realizado até | % |
+| Descritores |  | 4° Bimestre |  | 4° Bimestre |  |
+|  | (a) | (b) | (b/tb) | (c) | (c/tc) |
+| Recursos Próprios | 114.525.441.745 | 6.495.474.870 | 98,7 | 22.223.659.121 | 96,6 |
+| Geração Própria | 114.525.441.745 | 6.495.474.870 | 98,7 | 22.223.659.121 | 96,6 |
+| Recursos Para Aumento Do Patrimônio Líquido | 4.095.767.851 | 86.471.971 | 1,3 | 271.870.512 | 1,2 |
+| Controladora | 191.098.210 | 7.133.955 | 0,1 | 22.615.422 | 0,1 |
+| Outras Fontes | 278.446.395 | 0 | 0,0 | 0 | 0,0 |
+| Tesouro | 3.626.223.246 | 79.338.016 | 1,2 | 249.255.090 | 1,1 |
+| Direto | 3.302.539.161 | 75.725.829 | 1,2 | 230.770.985 | 1,0 |
+| Saldos de Exercícios Anteriores | 323.684.085 | 3.612.187 | 0,1 | 18.484.105 | 0,1 |
+| Operações De Crédito De Longo Prazo | 1.872.856.132 | 0 | 0,0 | 499.452.128 | 2,2 |
+| Externas | 94.360.000 | 0 | 0,0 | 0 | 0,0 |
+| Internas | 1.778.496.132 | 0 | 0,0 | 499.452.128 | 2,2 |
+| Outros Recursos De Longo Prazo | 70.000.000 | 0 | 0,0 | 0 | 0,0 |
+| Outras Fontes | 70.000.000 | 0 | 0,0 | 0 | 0,0 |
+| Total | 120.564.065.728 | 6.581.946.841 | 100,0 | 22.994.981.761 | 100,0 |
 
 10\. Dos gastos realizados com investimentos no quarto bimestre de 2019, a significativa parcela, equivalente a 96,6% do total, foi financiada com recursos de geração própria. A parcela restante foi paga, em parte, com recursos do Tesouro Direto (1,0%), Saldos de Exercícios Anteriores (0,08%), e também através de operações de crédito de longo prazo, Internas, com 2,2%. Em relação à dotação atual total, os recursos de geração própria previstos equivalem a 95,0%, em seguida vêm os grupamentos: Tesouro (2,7%), Operações de Crédito de Longo Prazo (1,5%), e Outros Recursos de Longo Prazo, com 0,1%. Destaca-se a capacidade das empresas estatais em financiarem as despesas de investimentos com recursos próprios.
 
@@ -85,15 +134,66 @@ Despesa por Funções e Subfunções
 
 12\. As tabelas 04 e 05 demonstram os valores realizados do Orçamento de Investimento no quarto bimestre de 2019 e no acumulado do exercício, agrupados, respectivamente, por funções e subfunções.
 
-<table><tr><td><p>TABELA 04 - Execução OI - por Função</p></td></tr><tr><td></td></tr><tr><td><p>Valores em R$ 1,00</p></td></tr><tr><td></td><td><p>Dotação Atual</p></td><td><p>Realizado no</p></td><td><p>Realizado até</p></td><td><p>% Realizado</p></td></tr><tr><td><p>Descritores</p></td><td></td><td><p>4° Bimestre</p></td><td><p>4° Bimestre</p></td><td><p></p></td></tr><tr><td></td><td><p>(a)</p></td><td><p>(b)</p></td><td><p>(c)</p></td><td><p>(c/a)</p></td></tr><tr><td><p>Defesa Nacional</p></td><td><p>1.300.150.000</p></td><td><p>23.052</p></td><td><p>109.859</p></td><td><p>0,0</p></td></tr><tr><td><p>Agricultura</p></td><td><p>61.935.700</p></td><td><p>108.925</p></td><td><p>722.242</p></td><td><p>1,2</p></td></tr><tr><td><p>Indústria</p></td><td><p>146.164.651</p></td><td><p>220.562</p></td><td><p>2.305.083</p></td><td><p>1,6</p></td></tr><tr><td><p>Saúde</p></td><td><p>485.982.560</p></td><td><p>1.958.914</p></td><td><p>11.351.130</p></td><td><p>2,3</p></td></tr><tr><td><p>Previdência Social</p></td><td><p>200.000.000</p></td><td><p>3.781.515</p></td><td><p>17.940.649</p></td><td><p>9,0</p></td></tr><tr><td><p>Comunicações</p></td><td><p>1.939.226.744</p></td><td><p>80.026.671</p></td><td><p>242.491.751</p></td><td><p>12,5</p></td></tr><tr><td><p>Transporte</p></td><td><p>999.929.832</p></td><td><p>63.121.524</p></td><td><p>177.135.338</p></td><td><p>17,7</p></td></tr><tr><td><p>Energia</p></td><td><p>109.455.036.634</p></td><td><p>6.077.988.945</p></td><td><p>21.184.760.732</p></td><td><p>19,4</p></td></tr><tr><td><p>Comércio e Serviços</p></td><td><p>5.975.639.607</p></td><td><p>354.716.733</p></td><td><p>1.358.164.977</p></td><td><p>22,7</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Total</p></td><td><p>120.564.065.728</p></td><td><p>6.581.946.841</p></td><td><p>22.994.981.761</p></td><td><p>19,1</p></td></tr></table>
+| TABELA 04 - Execução OI - por Função |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Valores em R$ 1,00 |  |  |  |  |
+|  | Dotação Atual | Realizado no | Realizado até | % Realizado |
+| Descritores |  | 4° Bimestre | 4° Bimestre |  |
+|  | (a) | (b) | (c) | (c/a) |
+| Defesa Nacional | 1.300.150.000 | 23.052 | 109.859 | 0,0 |
+| Agricultura | 61.935.700 | 108.925 | 722.242 | 1,2 |
+| Indústria | 146.164.651 | 220.562 | 2.305.083 | 1,6 |
+| Saúde | 485.982.560 | 1.958.914 | 11.351.130 | 2,3 |
+| Previdência Social | 200.000.000 | 3.781.515 | 17.940.649 | 9,0 |
+| Comunicações | 1.939.226.744 | 80.026.671 | 242.491.751 | 12,5 |
+| Transporte | 999.929.832 | 63.121.524 | 177.135.338 | 17,7 |
+| Energia | 109.455.036.634 | 6.077.988.945 | 21.184.760.732 | 19,4 |
+| Comércio e Serviços | 5.975.639.607 | 354.716.733 | 1.358.164.977 | 22,7 |
+| Total | 120.564.065.728 | 6.581.946.841 | 22.994.981.761 | 19,1 |
 
-<table><tr><td><p>TABELA 05 - Execução OI - por SubFunção</p></td></tr><tr><td></td></tr><tr><td><p>Valores em R$ 1,00</p></td></tr><tr><td></td><td><p>Dotação Atual</p></td><td><p>Realizado no</p></td><td><p>Realizado até</p></td><td><p>% Realizado</p></td></tr><tr><td><p>Descritores</p></td><td></td><td><p>4° Bimestre</p></td><td><p>4° Bimestre</p></td><td><p></p></td></tr><tr><td></td><td><p>(a)</p></td><td><p>(b)</p></td><td><p>(c)</p></td><td><p>(c/a)</p></td></tr><tr><td><p>Administração Geral</p></td><td><p>3.439.814.870</p></td><td><p>125.464.939</p></td><td><p>398.246.197</p></td><td><p>11,6</p></td></tr><tr><td><p>Tecnologia da Informação</p></td><td><p>3.142.189.866</p></td><td><p>192.461.778</p></td><td><p>704.388.269</p></td><td><p>22,4</p></td></tr><tr><td><p>Suporte Profilático e Terapêutico</p></td><td><p>482.318.660</p></td><td><p>1.860.676</p></td><td><p>9.032.547</p></td><td><p>1,9</p></td></tr><tr><td><p>Produção Industrial</p></td><td><p>126.286.046</p></td><td><p>28.278</p></td><td><p>517.694</p></td><td><p>0,4</p></td></tr><tr><td><p>Comercialização</p></td><td><p>674.792.000</p></td><td><p>0</p></td><td><p>225.451.218</p></td><td><p>33,4</p></td></tr><tr><td><p>Serviços Financeiros</p></td><td><p>2.393.708.587</p></td><td><p>169.181.298</p></td><td><p>580.137.390</p></td><td><p>24,2</p></td></tr><tr><td><p>Comunicações Postais</p></td><td><p>444.285.049</p></td><td><p>25.607.822</p></td><td><p>89.692.543</p></td><td><p>20,2</p></td></tr><tr><td><p>Telecomunicações</p></td><td><p>1.000.000.000</p></td><td><p>16.387.158</p></td><td><p>77.703.659</p></td><td><p>7,8</p></td></tr><tr><td><p>Energia Elétrica</p></td><td><p>5.466.941.123</p></td><td><p>481.611.643</p></td><td><p>1.631.853.134</p></td><td><p>29,8</p></td></tr><tr><td><p>Combustíveis Minerais</p></td><td><p>97.958.014.732</p></td><td><p>5.273.560.897</p></td><td><p>17.875.304.265</p></td><td><p>18,2</p></td></tr><tr><td><p>Biocombustíveis</p></td><td><p>10.275.000</p></td><td><p>417.870</p></td><td><p>3.188.074</p></td><td><p>31,0</p></td></tr><tr><td><p>Transporte Aéreo</p></td><td><p>540.260.000</p></td><td><p>56.882.299</p></td><td><p>141.969.535</p></td><td><p>26,3</p></td></tr><tr><td><p>Transporte Hidroviário</p></td><td><p>1.912.239.795</p></td><td><p>29.083.654</p></td><td><p>674.355.003</p></td><td><p>35,3</p></td></tr><tr><td><p>Transportes Especiais</p></td><td><p>2.972.940.000</p></td><td><p>209.398.529</p></td><td><p>583.142.233</p></td><td><p>19,6</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Total</p></td><td><p>120.564.065.728</p></td><td><p>6.581.946.841</p></td><td><p>22.994.981.761</p></td><td><p>19,1</p></td></tr></table>
+| TABELA 05 - Execução OI - por SubFunção |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Valores em R$ 1,00 |  |  |  |  |
+|  | Dotação Atual | Realizado no | Realizado até | % Realizado |
+| Descritores |  | 4° Bimestre | 4° Bimestre |  |
+|  | (a) | (b) | (c) | (c/a) |
+| Administração Geral | 3.439.814.870 | 125.464.939 | 398.246.197 | 11,6 |
+| Tecnologia da Informação | 3.142.189.866 | 192.461.778 | 704.388.269 | 22,4 |
+| Suporte Profilático e Terapêutico | 482.318.660 | 1.860.676 | 9.032.547 | 1,9 |
+| Produção Industrial | 126.286.046 | 28.278 | 517.694 | 0,4 |
+| Comercialização | 674.792.000 | 0 | 225.451.218 | 33,4 |
+| Serviços Financeiros | 2.393.708.587 | 169.181.298 | 580.137.390 | 24,2 |
+| Comunicações Postais | 444.285.049 | 25.607.822 | 89.692.543 | 20,2 |
+| Telecomunicações | 1.000.000.000 | 16.387.158 | 77.703.659 | 7,8 |
+| Energia Elétrica | 5.466.941.123 | 481.611.643 | 1.631.853.134 | 29,8 |
+| Combustíveis Minerais | 97.958.014.732 | 5.273.560.897 | 17.875.304.265 | 18,2 |
+| Biocombustíveis | 10.275.000 | 417.870 | 3.188.074 | 31,0 |
+| Transporte Aéreo | 540.260.000 | 56.882.299 | 141.969.535 | 26,3 |
+| Transporte Hidroviário | 1.912.239.795 | 29.083.654 | 674.355.003 | 35,3 |
+| Transportes Especiais | 2.972.940.000 | 209.398.529 | 583.142.233 | 19,6 |
+| Total | 120.564.065.728 | 6.581.946.841 | 22.994.981.761 | 19,1 |
 
 Despesa por Programa
 
 13\. Os programas constituem-se instrumentos de organização da ação governamental, voltados para a concretização dos objetivos pretendidos. O objetivo de cada programa é atingido por meio da execução, pelas unidades orçamentárias, dos projetos e atividades constantes das ações que o compõem.
 
-<table><tr><td><p>TABELA 06 - Execução OI - por Programa</p></td></tr><tr><td></td></tr><tr><td><p>Valores em R$ 1,00</p></td></tr><tr><td></td><td><p>Dotação Atual</p></td><td><p>Realizado no</p></td><td><p>Realizado até</p></td><td><p>% Realizado</p></td></tr><tr><td><p>Descritores</p></td><td></td><td><p>4° Bimestre</p></td><td><p>4° Bimestre</p></td><td></td></tr><tr><td></td><td><p>(a)</p></td><td><p>(b)</p></td><td><p>(c)</p></td><td><p>(c/a)</p></td></tr><tr><td><p>Programa de Gestão e Manutenção de Infraestrutura de Instituições Financeiras Oficiais Federais</p></td><td><p>2.393.708.587</p></td><td><p>169.181.298</p></td><td><p>580.137.390</p></td><td><p>24,2</p></td></tr><tr><td><p>Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>7.478.451.933</p></td><td><p>348.240.070</p></td><td><p>1.231.254.859</p></td><td><p>16,5</p></td></tr><tr><td><p>Fortalecimento do Sistema Único de Saúde (SUS)</p></td><td><p>482.318.660</p></td><td><p>1.860.676</p></td><td><p>9.032.547</p></td><td><p>1,9</p></td></tr><tr><td><p>Aviação Civil</p></td><td><p>540.260.000</p></td><td><p>56.882.299</p></td><td><p>141.969.535</p></td><td><p>26,3</p></td></tr><tr><td><p>Combustíveis</p></td><td><p>9.302.961.000</p></td><td><p>1.363.935.280</p></td><td><p>3.441.326.787</p></td><td><p>37,0</p></td></tr><tr><td><p>Comunicações para o Desenvolvimento, a Inclusão e a Democracia</p></td><td><p>1.085.336.390</p></td><td><p>30.896.969</p></td><td><p>93.212.029</p></td><td><p>8,6</p></td></tr><tr><td><p>Energia Elétrica</p></td><td><p>5.271.427.549</p></td><td><p>470.735.746</p></td><td><p>1.590.403.309</p></td><td><p>30,2</p></td></tr><tr><td><p>Petróleo e Gás</p></td><td><p>93.497.570.732</p></td><td><p>4.126.510.264</p></td><td><p>15.844.864.619</p></td><td><p>16,9</p></td></tr><tr><td><p>Transporte Aquaviário</p></td><td><p>404.449.795</p></td><td><p>5.442.963</p></td><td><p>29.963.137</p></td><td><p>7,4</p></td></tr><tr><td><p>Programa de Gestão e Manutenção do Ministério de Minas e Energia</p></td><td><p>107.581.082</p></td><td><p>8.261.276</p></td><td><p>32.817.549</p></td><td><p>30,5</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Total</p></td><td><p>120.564.065.728</p></td><td><p>6.581.946.841</p></td><td><p>22.994.981.761</p></td><td><p>19,1</p></td></tr></table>
+| TABELA 06 - Execução OI - por Programa |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Valores em R$ 1,00 |  |  |  |  |
+|  | Dotação Atual | Realizado no | Realizado até | % Realizado |
+| Descritores |  | 4° Bimestre | 4° Bimestre |  |
+|  | (a) | (b) | (c) | (c/a) |
+| Programa de Gestão e Manutenção de Infraestrutura de Instituições Financeiras Oficiais Federais | 2.393.708.587 | 169.181.298 | 580.137.390 | 24,2 |
+| Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 7.478.451.933 | 348.240.070 | 1.231.254.859 | 16,5 |
+| Fortalecimento do Sistema Único de Saúde (SUS) | 482.318.660 | 1.860.676 | 9.032.547 | 1,9 |
+| Aviação Civil | 540.260.000 | 56.882.299 | 141.969.535 | 26,3 |
+| Combustíveis | 9.302.961.000 | 1.363.935.280 | 3.441.326.787 | 37,0 |
+| Comunicações para o Desenvolvimento, a Inclusão e a Democracia | 1.085.336.390 | 30.896.969 | 93.212.029 | 8,6 |
+| Energia Elétrica | 5.271.427.549 | 470.735.746 | 1.590.403.309 | 30,2 |
+| Petróleo e Gás | 93.497.570.732 | 4.126.510.264 | 15.844.864.619 | 16,9 |
+| Transporte Aquaviário | 404.449.795 | 5.442.963 | 29.963.137 | 7,4 |
+| Programa de Gestão e Manutenção do Ministério de Minas e Energia | 107.581.082 | 8.261.276 | 32.817.549 | 30,5 |
+| Total | 120.564.065.728 | 6.581.946.841 | 22.994.981.761 | 19,1 |
 
 14\. Alguns programas, principalmente no âmbito do setor de Petróleo e Gás, destacam-se em comparação aos demais, não apenas pelo vulto dos recursos que lhes são destinados como, também, pelo empenho das empresas. São apresentados em seguida os programas com os 5 maiores valores realizados e a participação de cada um no total realizado pelas empresas estatais nos 10 programas:
 
@@ -111,7 +211,104 @@ Despesa por Órgão/Unidade
 
 15\. A Tabela 07 apresenta o demonstrativo dos investimentos consolidados para cada Órgão e Unidade, discriminado os valores da respectiva dotação autorizada para 2019, do realizado no 4º bimestre, e o acumulado no exercício, bem como o coeficiente de desempenho observado no período.
 
-<table><tr><td><p>TABELA 07 - Execução OI - por Órgão/Unidade</p></td></tr><tr><td></td></tr><tr><td><p>Valores em R$ 1,00</p></td></tr><tr><td></td><td><p>Dotação Atual</p></td><td><p>Realizado no</p></td><td><p>Realizado até</p></td><td><p>% Realizado</p></td></tr><tr><td><p>Descritores</p></td><td></td><td><p>4° Bimestre</p></td><td><p>4° Bimestre</p></td><td><p></p></td></tr><tr><td></td><td><p>(a)</p></td><td><p>(b)</p></td><td><p>(c)</p></td><td><p>(c/a)</p></td></tr><tr><td><p>MINISTÉRIO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO</p></td><td><p>61.935.700</p></td><td><p>108.925</p></td><td><p>722.242</p></td><td><p>1,2</p></td></tr><tr><td><p>Centrais de Abastecimento de Minas Gerais S.A. - CEASAMINAS</p></td><td><p>1.750.000</p></td><td><p>16.000</p></td><td><p>432.528</p></td><td><p>24,7</p></td></tr><tr><td><p>Companhia de Armazéns e Silos do Estado de Minas Gerais</p></td><td><p>966.700</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Ceagesp - Companhia de Entrepostos e Armazéns Gerais de São Paulo</p></td><td><p>59.219.000</p></td><td><p>92.925</p></td><td><p>289.714</p></td><td><p>0,5</p></td></tr><tr><td><p>MINISTÉRIO DA CIÊNCIA, TECNOLOGIA, INOVAÇÕES E COMUNICAÇÕES</p></td><td><p>2.032.651.894</p></td><td><p>80.484.037</p></td><td><p>243.263.790</p></td><td><p>12,0</p></td></tr><tr><td><p>Financiadora de Estudos e Projetos - FINEP</p></td><td><p>92.998.150</p></td><td><p>457.366</p></td><td><p>768.366</p></td><td><p>0,8</p></td></tr><tr><td><p>Empresa Brasileira de Correios e Telégrafos - ECT</p></td><td><p>921.920.244</p></td><td><p>62.769.831</p></td><td><p>161.660.236</p></td><td><p>17,5</p></td></tr><tr><td><p>Telecomunicações Brasileiras S.A.</p></td><td><p>1.017.733.500</p></td><td><p>17.256.840</p></td><td><p>80.835.188</p></td><td><p>7,9</p></td></tr><tr><td><p>MINISTÉRIO DA ECONOMIA</p></td><td><p>6.228.806.108</p></td><td><p>358.261.444</p></td><td><p>1.377.642.343</p></td><td><p>22,1</p></td></tr><tr><td><p>Banco da Amazônia S.A.</p></td><td><p>64.740.828</p></td><td><p>294.966</p></td><td><p>3.329.963</p></td><td><p>5,1</p></td></tr><tr><td><p>Serviço Federal de Processamento de Dados - SERPRO</p></td><td><p>198.000.000</p></td><td><p>9.681.496</p></td><td><p>19.868.656</p></td><td><p>10,0</p></td></tr><tr><td><p>Banco do Nordeste do Brasil S.A.</p></td><td><p>144.379.728</p></td><td><p>2.797.383</p></td><td><p>14.073.815</p></td><td><p>9,7</p></td></tr><tr><td><p>Casa da Moeda do Brasil - CMB</p></td><td><p>146.164.651</p></td><td><p>220.562</p></td><td><p>2.305.083</p></td><td><p>1,6</p></td></tr><tr><td><p>Caixa Econômica Federal - CAIXA</p></td><td><p>2.603.818.911</p></td><td><p>136.259.029</p></td><td><p>454.777.344</p></td><td><p>17,5</p></td></tr><tr><td><p>Bb Tecnologia e Serviços S.A.</p></td><td><p>56.762.507</p></td><td><p>2.362.159</p></td><td><p>21.039.303</p></td><td><p>37,1</p></td></tr><tr><td><p>Banco do Brasil S.A.</p></td><td><p>2.742.459.550</p></td><td><p>197.891.399</p></td><td><p>826.042.254</p></td><td><p>30,1</p></td></tr><tr><td><p>Empresa Gestora de Ativos - EMGEA</p></td><td><p>2.528.983</p></td><td><p>119.000</p></td><td><p>165.124</p></td><td><p>6,5</p></td></tr><tr><td><p>Ativos S.A. - SECURITIZADORA DE CRÉDITOS FINANCEIROS</p></td><td><p>2.000.000</p></td><td><p>31.983</p></td><td><p>665.686</p></td><td><p>33,3</p></td></tr><tr><td><p>Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A.</p></td><td><p>1.778.000</p></td><td><p>22.208</p></td><td><p>221.880</p></td><td><p>12,5</p></td></tr><tr><td><p>Empresa de Tecnologia e Informações da Previdência Social - DATAPREV</p></td><td><p>200.000.000</p></td><td><p>3.781.515</p></td><td><p>17.940.649</p></td><td><p>9,0</p></td></tr><tr><td><p>Banco Nacional de Desenvolvimento Econômico e Social - BNDES</p></td><td><p>66.172.950</p></td><td><p>4.799.744</p></td><td><p>17.212.586</p></td><td><p>26,0</p></td></tr><tr><td><p>MINISTÉRIO DE MINAS E ENERGIA</p></td><td><p>109.473.975.634</p></td><td><p>6.077.988.945</p></td><td><p>21.184.911.347</p></td><td><p>19,4</p></td></tr><tr><td><p>Centro de Pesquisas de Energia Elétrica - CEPEL</p></td><td><p>11.820.000</p></td><td><p>691.933</p></td><td><p>2.289.700</p></td><td><p>19,4</p></td></tr><tr><td><p>Eletrobras Termonuclear S.A. - ELETRONUCLEAR</p></td><td><p>623.693.192</p></td><td><p>92.678.945</p></td><td><p>293.156.153</p></td><td><p>47,0</p></td></tr><tr><td><p>Centrais Elétricas Brasileiras S.A. - ELETROBRAS</p></td><td><p>38.958.210</p></td><td><p>16.130</p></td><td><p>197.494</p></td><td><p>0,5</p></td></tr><tr><td><p>Centrais Elétricas do Norte do Brasil S.A. - ELETRONORTE</p></td><td><p>756.058.706</p></td><td><p>20.960.698</p></td><td><p>71.054.969</p></td><td><p>9,4</p></td></tr><tr><td><p>Eletrosul Centrais Elétricas S.A.</p></td><td><p>191.585.000</p></td><td><p>7.046.662</p></td><td><p>31.415.505</p></td><td><p>16,4</p></td></tr><tr><td><p>Companhia Hidro Elétrica do São Francisco - CHESF</p></td><td><p>1.602.668.160</p></td><td><p>68.975.809</p></td><td><p>268.557.721</p></td><td><p>16,8</p></td></tr><tr><td><p>Furnas - CENTRAIS ELÉTRICAS S.A.</p></td><td><p>1.137.856.364</p></td><td><p>76.813.042</p></td><td><p>285.484.765</p></td><td><p>25,1</p></td></tr><tr><td><p>Petróleo Brasileiro S.A. - PETROBRAS</p></td><td><p>98.839.786.000</p></td><td><p>5.486.672.900</p></td><td><p>17.920.629.836</p></td><td><p>18,1</p></td></tr><tr><td><p>Petrobras Distribuidora S.A.</p></td><td><p>697.890.000</p></td><td><p>0</p></td><td><p>229.646.249</p></td><td><p>32,9</p></td></tr><tr><td><p>Petrobras Gás S.A. - GASPETRO</p></td><td><p>50.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Eletrobras Participações S.A. - ELETROPAR</p></td><td><p>115.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Companhia de Eletricidade do Acre - ELETROACRE</p></td><td><p>7.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Companhia Energética de Alagoas - CEAL</p></td><td><p>7.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Centrais Elétricas de Rondônia S.A. - CERON</p></td><td><p>7.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Transportadora Brasileira Gasoduto Bolívia-brasil S.A. - TBG</p></td><td><p>73.186.000</p></td><td><p>2.904.093</p></td><td><p>19.224.488</p></td><td><p>26,3</p></td></tr><tr><td><p>Boa Vista Energia S.A. - BVENERGIA</p></td><td><p>7.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Amazonas Distribuidora de Energia S.A. - AME</p></td><td><p>9.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Petrobras Transporte S.A. - TRANSPETRO</p></td><td><p>1.421.040.000</p></td><td><p>48.420.433</p></td><td><p>705.198.992</p></td><td><p>49,6</p></td></tr><tr><td><p>Companhia de Geração Térmica de Energia Elétrica - CGTEE</p></td><td><p>191.838.677</p></td><td><p>21.300.682</p></td><td><p>197.303.596</p></td><td><p>102,8</p></td></tr><tr><td><p>Petrobras Logística de Exploração e Produção S.A. - PB-LOG</p></td><td><p>200.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Petrobras Netherlands B.v. - PNBV</p></td><td><p>845.451.732</p></td><td><p>71.091.054</p></td><td><p>464.945.531</p></td><td><p>55,0</p></td></tr><tr><td><p>Petrobras International Braspetro B.v. - PIB BV</p></td><td><p>1.219.160.000</p></td><td><p>41.482.831</p></td><td><p>274.607.384</p></td><td><p>22,5</p></td></tr><tr><td><p>Transportadora Associada de Gás S.A. - TAG</p></td><td><p>267.616.000</p></td><td><p>0</p></td><td><p>7.169.575</p></td><td><p>2,7</p></td></tr><tr><td><p>Liquigás Distribuidora S.A.</p></td><td><p>81.553.000</p></td><td><p>18.473.416</p></td><td><p>62.748.115</p></td><td><p>76,9</p></td></tr><tr><td><p>Stratura Asfaltos S.A.</p></td><td><p>4.275.000</p></td><td><p>0</p></td><td><p>556.263</p></td><td><p>13,0</p></td></tr><tr><td><p>Petrobras Biocombustível S.A. - PBIO</p></td><td><p>12.275.000</p></td><td><p>573.436</p></td><td><p>3.630.316</p></td><td><p>29,6</p></td></tr><tr><td><p>Eólica Mangue Seco 2 - GERADORA E COMERCIALIZADORA DE ENERGIA ELÉTRICA S.A.</p></td><td><p>62.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Gás Brasiliano Distribuidora S.A.</p></td><td><p>1.563.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Uirapuru Transmissora de Energia S.A.</p></td><td><p>2.104.534</p></td><td><p>0</p></td><td><p>597.323</p></td><td><p>28,4</p></td></tr><tr><td><p>Transmissora Sul Brasileira de Energia S.A. - TSBE</p></td><td><p>200.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Transmissora Sul Litorânea de Energia S.A. - TSLE</p></td><td><p>6.172.000</p></td><td><p>0</p></td><td><p>4.057.445</p></td><td><p>65,7</p></td></tr><tr><td><p>Amazonas Geração e Transmissão de Energia S.A. - AMGT</p></td><td><p>53.799.364</p></td><td><p>551.830</p></td><td><p>11.038.282</p></td><td><p>20,5</p></td></tr><tr><td><p>Araucária Nitrogenados S.A.</p></td><td><p>130.034.000</p></td><td><p>7.336.844</p></td><td><p>11.474.147</p></td><td><p>8,8</p></td></tr><tr><td><p>Empresa Brasileira de Administração de Petróleo e Gás Natural S.A. - PRÉ-SAL PETRÓLEO S.A.</p></td><td><p>13.149.100</p></td><td><p>46.980</p></td><td><p>159.813</p></td><td><p>1,2</p></td></tr><tr><td><p>Transpetro International B.v.</p></td><td><p>629.200.000</p></td><td><p>1.310.178</p></td><td><p>35.959.359</p></td><td><p>5,7</p></td></tr><tr><td><p>Petrobras Logística de Gás S.A.</p></td><td><p>215.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Brasil Ventos Energia S/a</p></td><td><p>180.000</p></td><td><p>5.945</p></td><td><p>33.691</p></td><td><p>18,7</p></td></tr><tr><td><p>Transenergia Goiás S.A.</p></td><td><p>13.994.516</p></td><td><p>90.411</p></td><td><p>423.050</p></td><td><p>3,0</p></td></tr><tr><td><p>Geradora Eólica Ventos de Angelim S.A.</p></td><td><p>1.457.061</p></td><td><p>3.200</p></td><td><p>1.438.061</p></td><td><p>98,7</p></td></tr><tr><td><p>Geradora Eólica Ventos de Santa Rosa S.A.</p></td><td><p>1.242.218</p></td><td><p>4.575</p></td><td><p>1.216.341</p></td><td><p>97,9</p></td></tr><tr><td><p>Geradora Eólica Ventos de Uirapuru S.A.</p></td><td><p>1.655.105</p></td><td><p>0</p></td><td><p>1.652.105</p></td><td><p>99,8</p></td></tr><tr><td><p>Geradora Eólica Arara Azul S.A.</p></td><td><p>1.371.623</p></td><td><p>5.746</p></td><td><p>1.256.466</p></td><td><p>91,6</p></td></tr><tr><td><p>Geradora Eólica Bentevi S.A.</p></td><td><p>732.885</p></td><td><p>4.000</p></td><td><p>679.006</p></td><td><p>92,6</p></td></tr><tr><td><p>Geradora Eólica Ouro Verde I S.A.</p></td><td><p>1.365.623</p></td><td><p>4.857</p></td><td><p>1.251.439</p></td><td><p>91,6</p></td></tr><tr><td><p>Geradora Eólica Ouro Verde Ii S.A.</p></td><td><p>1.471.770</p></td><td><p>4.124</p></td><td><p>1.355.996</p></td><td><p>92,1</p></td></tr><tr><td><p>Geradora Eólica Ouro Verde Iii S.A.</p></td><td><p>1.211.475</p></td><td><p>2.455</p></td><td><p>1.122.331</p></td><td><p>92,6</p></td></tr><tr><td><p>Energia dos Ventos V S.A.</p></td><td><p>91.489.920</p></td><td><p>14.494.251</p></td><td><p>38.415.443</p></td><td><p>42,0</p></td></tr><tr><td><p>Energia dos Ventos Vi S.A.</p></td><td><p>130.699.886</p></td><td><p>41.434.246</p></td><td><p>74.944.058</p></td><td><p>57,3</p></td></tr><tr><td><p>Energia dos Ventos Vii S.A.</p></td><td><p>117.629.898</p></td><td><p>8.368.929</p></td><td><p>39.383.681</p></td><td><p>33,5</p></td></tr><tr><td><p>Energia dos Ventos Viii S.A.</p></td><td><p>91.489.920</p></td><td><p>2.009.475</p></td><td><p>25.336.717</p></td><td><p>27,7</p></td></tr><tr><td><p>Energia dos Ventos Ix S.A.</p></td><td><p>104.559.909</p></td><td><p>37.109.782</p></td><td><p>63.774.577</p></td><td><p>61,0</p></td></tr><tr><td><p>Fronteira Oeste Transmissora de Energia S.A.</p></td><td><p>58.911.786</p></td><td><p>7.099.053</p></td><td><p>31.522.919</p></td><td><p>53,5</p></td></tr><tr><td><p>Eólica Hermenegildo I S.A.</p></td><td><p>300.000</p></td><td><p>0</p></td><td><p>2.445</p></td><td><p>0,8</p></td></tr><tr><td><p>Eólica Hermenegildo Ii S.A.</p></td><td><p>300.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Eólica Hermenegildo Iii S.A.</p></td><td><p>200.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>Eólica Chuí Ix S.A.</p></td><td><p>100.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0,0</p></td></tr><tr><td><p>MINISTÉRIO DA SAÚDE</p></td><td><p>485.982.560</p></td><td><p>1.958.914</p></td><td><p>11.351.130</p></td><td><p>2,3</p></td></tr><tr><td><p>Empresa Brasileira de Hemoderivados e Biotecnologia - HEMOBRÁS</p></td><td><p>485.982.560</p></td><td><p>1.958.914</p></td><td><p>11.351.130</p></td><td><p>2,3</p></td></tr><tr><td><p>MINISTÉRIO DA INFRAESTRUTURA</p></td><td><p>980.563.832</p></td><td><p>63.121.524</p></td><td><p>176.981.050</p></td><td><p>18,0</p></td></tr><tr><td><p>Companhia Docas do Ceará - CDC</p></td><td><p>16.762.764</p></td><td><p>253.148</p></td><td><p>2.185.331</p></td><td><p>13,0</p></td></tr><tr><td><p>Companhia Docas do Espírito Santo - CODESA</p></td><td><p>36.647.998</p></td><td><p>2.292.701</p></td><td><p>8.250.051</p></td><td><p>22,5</p></td></tr><tr><td><p>Companhia das Docas do Estado da Bahia - Codeba</p></td><td><p>44.497.667</p></td><td><p>1.203.124</p></td><td><p>3.046.056</p></td><td><p>6,8</p></td></tr><tr><td><p>Companhia Docas do Estado de São Paulo - CODESP</p></td><td><p>178.349.090</p></td><td><p>808.619</p></td><td><p>5.070.501</p></td><td><p>2,8</p></td></tr><tr><td><p>Companhia Docas do Pará - CDP</p></td><td><p>29.421.968</p></td><td><p>633.357</p></td><td><p>2.077.916</p></td><td><p>7,1</p></td></tr><tr><td><p>Companhia Docas do Rio de Janeiro - CDRJ</p></td><td><p>70.146.147</p></td><td><p>513.246</p></td><td><p>12.897.986</p></td><td><p>18,4</p></td></tr><tr><td><p>Companhia Docas do Rio Grande do Norte - CODERN</p></td><td><p>64.438.198</p></td><td><p>535.030</p></td><td><p>1.483.674</p></td><td><p>2,3</p></td></tr><tr><td><p>Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td><td><p>540.300.000</p></td><td><p>56.882.299</p></td><td><p>141.969.535</p></td><td><p>26,3</p></td></tr><tr><td><p>MINISTÉRIO DA DEFESA</p></td><td><p>1.300.150.000</p></td><td><p>23.052</p></td><td><p>109.859</p></td><td><p>0,0</p></td></tr><tr><td><p>Empresa Gerencial de Projetos Navais - EMGEPRON</p></td><td><p>1.300.150.000</p></td><td><p>23.052</p></td><td><p>109.859</p></td><td><p>0,0</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Total</p></td><td><p>120.564.065.728</p></td><td><p>6.581.946.841</p></td><td><p>22.994.981.761</p></td><td><p>19,1</p></td></tr></table>
+| TABELA 07 - Execução OI - por Órgão/Unidade |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Valores em R$ 1,00 |  |  |  |  |
+|  | Dotação Atual | Realizado no | Realizado até | % Realizado |
+| Descritores |  | 4° Bimestre | 4° Bimestre |  |
+|  | (a) | (b) | (c) | (c/a) |
+| MINISTÉRIO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO | 61.935.700 | 108.925 | 722.242 | 1,2 |
+| Centrais de Abastecimento de Minas Gerais S.A. - CEASAMINAS | 1.750.000 | 16.000 | 432.528 | 24,7 |
+| Companhia de Armazéns e Silos do Estado de Minas Gerais | 966.700 | 0 | 0 | 0,0 |
+| Ceagesp - Companhia de Entrepostos e Armazéns Gerais de São Paulo | 59.219.000 | 92.925 | 289.714 | 0,5 |
+| MINISTÉRIO DA CIÊNCIA, TECNOLOGIA, INOVAÇÕES E COMUNICAÇÕES | 2.032.651.894 | 80.484.037 | 243.263.790 | 12,0 |
+| Financiadora de Estudos e Projetos - FINEP | 92.998.150 | 457.366 | 768.366 | 0,8 |
+| Empresa Brasileira de Correios e Telégrafos - ECT | 921.920.244 | 62.769.831 | 161.660.236 | 17,5 |
+| Telecomunicações Brasileiras S.A. | 1.017.733.500 | 17.256.840 | 80.835.188 | 7,9 |
+| MINISTÉRIO DA ECONOMIA | 6.228.806.108 | 358.261.444 | 1.377.642.343 | 22,1 |
+| Banco da Amazônia S.A. | 64.740.828 | 294.966 | 3.329.963 | 5,1 |
+| Serviço Federal de Processamento de Dados - SERPRO | 198.000.000 | 9.681.496 | 19.868.656 | 10,0 |
+| Banco do Nordeste do Brasil S.A. | 144.379.728 | 2.797.383 | 14.073.815 | 9,7 |
+| Casa da Moeda do Brasil - CMB | 146.164.651 | 220.562 | 2.305.083 | 1,6 |
+| Caixa Econômica Federal - CAIXA | 2.603.818.911 | 136.259.029 | 454.777.344 | 17,5 |
+| Bb Tecnologia e Serviços S.A. | 56.762.507 | 2.362.159 | 21.039.303 | 37,1 |
+| Banco do Brasil S.A. | 2.742.459.550 | 197.891.399 | 826.042.254 | 30,1 |
+| Empresa Gestora de Ativos - EMGEA | 2.528.983 | 119.000 | 165.124 | 6,5 |
+| Ativos S.A. - SECURITIZADORA DE CRÉDITOS FINANCEIROS | 2.000.000 | 31.983 | 665.686 | 33,3 |
+| Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. | 1.778.000 | 22.208 | 221.880 | 12,5 |
+| Empresa de Tecnologia e Informações da Previdência Social - DATAPREV | 200.000.000 | 3.781.515 | 17.940.649 | 9,0 |
+| Banco Nacional de Desenvolvimento Econômico e Social - BNDES | 66.172.950 | 4.799.744 | 17.212.586 | 26,0 |
+| MINISTÉRIO DE MINAS E ENERGIA | 109.473.975.634 | 6.077.988.945 | 21.184.911.347 | 19,4 |
+| Centro de Pesquisas de Energia Elétrica - CEPEL | 11.820.000 | 691.933 | 2.289.700 | 19,4 |
+| Eletrobras Termonuclear S.A. - ELETRONUCLEAR | 623.693.192 | 92.678.945 | 293.156.153 | 47,0 |
+| Centrais Elétricas Brasileiras S.A. - ELETROBRAS | 38.958.210 | 16.130 | 197.494 | 0,5 |
+| Centrais Elétricas do Norte do Brasil S.A. - ELETRONORTE | 756.058.706 | 20.960.698 | 71.054.969 | 9,4 |
+| Eletrosul Centrais Elétricas S.A. | 191.585.000 | 7.046.662 | 31.415.505 | 16,4 |
+| Companhia Hidro Elétrica do São Francisco - CHESF | 1.602.668.160 | 68.975.809 | 268.557.721 | 16,8 |
+| Furnas - CENTRAIS ELÉTRICAS S.A. | 1.137.856.364 | 76.813.042 | 285.484.765 | 25,1 |
+| Petróleo Brasileiro S.A. - PETROBRAS | 98.839.786.000 | 5.486.672.900 | 17.920.629.836 | 18,1 |
+| Petrobras Distribuidora S.A. | 697.890.000 | 0 | 229.646.249 | 32,9 |
+| Petrobras Gás S.A. - GASPETRO | 50.000 | 0 | 0 | 0,0 |
+| Eletrobras Participações S.A. - ELETROPAR | 115.000 | 0 | 0 | 0,0 |
+| Companhia de Eletricidade do Acre - ELETROACRE | 7.000 | 0 | 0 | 0,0 |
+| Companhia Energética de Alagoas - CEAL | 7.000 | 0 | 0 | 0,0 |
+| Centrais Elétricas de Rondônia S.A. - CERON | 7.000 | 0 | 0 | 0,0 |
+| Transportadora Brasileira Gasoduto Bolívia-brasil S.A. - TBG | 73.186.000 | 2.904.093 | 19.224.488 | 26,3 |
+| Boa Vista Energia S.A. - BVENERGIA | 7.000 | 0 | 0 | 0,0 |
+| Amazonas Distribuidora de Energia S.A. - AME | 9.000 | 0 | 0 | 0,0 |
+| Petrobras Transporte S.A. - TRANSPETRO | 1.421.040.000 | 48.420.433 | 705.198.992 | 49,6 |
+| Companhia de Geração Térmica de Energia Elétrica - CGTEE | 191.838.677 | 21.300.682 | 197.303.596 | 102,8 |
+| Petrobras Logística de Exploração e Produção S.A. - PB-LOG | 200.000 | 0 | 0 | 0,0 |
+| Petrobras Netherlands B.v. - PNBV | 845.451.732 | 71.091.054 | 464.945.531 | 55,0 |
+| Petrobras International Braspetro B.v. - PIB BV | 1.219.160.000 | 41.482.831 | 274.607.384 | 22,5 |
+| Transportadora Associada de Gás S.A. - TAG | 267.616.000 | 0 | 7.169.575 | 2,7 |
+| Liquigás Distribuidora S.A. | 81.553.000 | 18.473.416 | 62.748.115 | 76,9 |
+| Stratura Asfaltos S.A. | 4.275.000 | 0 | 556.263 | 13,0 |
+| Petrobras Biocombustível S.A. - PBIO | 12.275.000 | 573.436 | 3.630.316 | 29,6 |
+| Eólica Mangue Seco 2 - GERADORA E COMERCIALIZADORA DE ENERGIA ELÉTRICA S.A. | 62.000 | 0 | 0 | 0,0 |
+| Gás Brasiliano Distribuidora S.A. | 1.563.000 | 0 | 0 | 0,0 |
+| Uirapuru Transmissora de Energia S.A. | 2.104.534 | 0 | 597.323 | 28,4 |
+| Transmissora Sul Brasileira de Energia S.A. - TSBE | 200.000 | 0 | 0 | 0,0 |
+| Transmissora Sul Litorânea de Energia S.A. - TSLE | 6.172.000 | 0 | 4.057.445 | 65,7 |
+| Amazonas Geração e Transmissão de Energia S.A. - AMGT | 53.799.364 | 551.830 | 11.038.282 | 20,5 |
+| Araucária Nitrogenados S.A. | 130.034.000 | 7.336.844 | 11.474.147 | 8,8 |
+| Empresa Brasileira de Administração de Petróleo e Gás Natural S.A. - PRÉ-SAL PETRÓLEO S.A. | 13.149.100 | 46.980 | 159.813 | 1,2 |
+| Transpetro International B.v. | 629.200.000 | 1.310.178 | 35.959.359 | 5,7 |
+| Petrobras Logística de Gás S.A. | 215.000 | 0 | 0 | 0,0 |
+| Brasil Ventos Energia S/a | 180.000 | 5.945 | 33.691 | 18,7 |
+| Transenergia Goiás S.A. | 13.994.516 | 90.411 | 423.050 | 3,0 |
+| Geradora Eólica Ventos de Angelim S.A. | 1.457.061 | 3.200 | 1.438.061 | 98,7 |
+| Geradora Eólica Ventos de Santa Rosa S.A. | 1.242.218 | 4.575 | 1.216.341 | 97,9 |
+| Geradora Eólica Ventos de Uirapuru S.A. | 1.655.105 | 0 | 1.652.105 | 99,8 |
+| Geradora Eólica Arara Azul S.A. | 1.371.623 | 5.746 | 1.256.466 | 91,6 |
+| Geradora Eólica Bentevi S.A. | 732.885 | 4.000 | 679.006 | 92,6 |
+| Geradora Eólica Ouro Verde I S.A. | 1.365.623 | 4.857 | 1.251.439 | 91,6 |
+| Geradora Eólica Ouro Verde Ii S.A. | 1.471.770 | 4.124 | 1.355.996 | 92,1 |
+| Geradora Eólica Ouro Verde Iii S.A. | 1.211.475 | 2.455 | 1.122.331 | 92,6 |
+| Energia dos Ventos V S.A. | 91.489.920 | 14.494.251 | 38.415.443 | 42,0 |
+| Energia dos Ventos Vi S.A. | 130.699.886 | 41.434.246 | 74.944.058 | 57,3 |
+| Energia dos Ventos Vii S.A. | 117.629.898 | 8.368.929 | 39.383.681 | 33,5 |
+| Energia dos Ventos Viii S.A. | 91.489.920 | 2.009.475 | 25.336.717 | 27,7 |
+| Energia dos Ventos Ix S.A. | 104.559.909 | 37.109.782 | 63.774.577 | 61,0 |
+| Fronteira Oeste Transmissora de Energia S.A. | 58.911.786 | 7.099.053 | 31.522.919 | 53,5 |
+| Eólica Hermenegildo I S.A. | 300.000 | 0 | 2.445 | 0,8 |
+| Eólica Hermenegildo Ii S.A. | 300.000 | 0 | 0 | 0,0 |
+| Eólica Hermenegildo Iii S.A. | 200.000 | 0 | 0 | 0,0 |
+| Eólica Chuí Ix S.A. | 100.000 | 0 | 0 | 0,0 |
+| MINISTÉRIO DA SAÚDE | 485.982.560 | 1.958.914 | 11.351.130 | 2,3 |
+| Empresa Brasileira de Hemoderivados e Biotecnologia - HEMOBRÁS | 485.982.560 | 1.958.914 | 11.351.130 | 2,3 |
+| MINISTÉRIO DA INFRAESTRUTURA | 980.563.832 | 63.121.524 | 176.981.050 | 18,0 |
+| Companhia Docas do Ceará - CDC | 16.762.764 | 253.148 | 2.185.331 | 13,0 |
+| Companhia Docas do Espírito Santo - CODESA | 36.647.998 | 2.292.701 | 8.250.051 | 22,5 |
+| Companhia das Docas do Estado da Bahia - Codeba | 44.497.667 | 1.203.124 | 3.046.056 | 6,8 |
+| Companhia Docas do Estado de São Paulo - CODESP | 178.349.090 | 808.619 | 5.070.501 | 2,8 |
+| Companhia Docas do Pará - CDP | 29.421.968 | 633.357 | 2.077.916 | 7,1 |
+| Companhia Docas do Rio de Janeiro - CDRJ | 70.146.147 | 513.246 | 12.897.986 | 18,4 |
+| Companhia Docas do Rio Grande do Norte - CODERN | 64.438.198 | 535.030 | 1.483.674 | 2,3 |
+| Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO | 540.300.000 | 56.882.299 | 141.969.535 | 26,3 |
+| MINISTÉRIO DA DEFESA | 1.300.150.000 | 23.052 | 109.859 | 0,0 |
+| Empresa Gerencial de Projetos Navais - EMGEPRON | 1.300.150.000 | 23.052 | 109.859 | 0,0 |
+| Total | 120.564.065.728 | 6.581.946.841 | 22.994.981.761 | 19,1 |
 
 16\. Ressalta-se que as empresas Boa Vista Energia S.A. (BVEnergia), Centrais Elétricas de Rondônia (Ceron), Companhia de Eletricidade do Acre (Eletroacre), Companhia Energética de Alagoas (Ceal), e Uirapuru Transmissora de Energia S.A. (Uirapuru), porém, foram privatizadas em leilão realizado na Bolsa de Valores. Entretanto, por normas legais, deve constar, na portaria bimestral de execução orçamentária, o realizado do último mês anterior a sua privatização.
 
@@ -125,7 +322,20 @@ Distribuição geográfica da despesa
 
 20\. A Tabela 08 apresenta quadro consolidado da despesa por macrorregião geográfica, informando as respectivas dotações, os valores realizados no bimestre e até o bimestre, bem como a participação percentual de cada uma nos grandes agregados. Os subtítulos cuja localização transcende os limites de uma ou mais regiões e que, devido às suas características físicas e técnicas, não podem ser desmembrados, foram classificados no tópico Nacional e representaram 67,3% do montante realizado até o bimestre. Os investimentos implementados no exterior participaram com 1,4% até o bimestre.
 
-<table><tr><td><p>TABELA 08 - Execução OI - por Macrorregião</p></td></tr><tr><td></td></tr><tr><td><p>Valores em R$ 1,00</p></td></tr><tr><td></td><td><p>Dotação Atual</p></td><td><p>Realizado no</p></td><td><p>Realizado até</p></td><td><p>Composição %</p></td></tr><tr><td><p>Descritores</p></td><td></td><td><p>4° Bimestre</p></td><td><p>4° Bimestre</p></td><td><p>de(a)</p></td><td><p>de(c)</p></td></tr><tr><td></td><td><p>(a)</p></td><td><p>(b)</p></td><td><p>(c)</p></td><td><p>a/Ta</p></td><td><p>c/Tc</p></td></tr><tr><td><p>Exterior</p></td><td><p>1.876.098.270</p></td><td><p>44.770.932</p></td><td><p>317.819.889</p></td><td><p>1,6</p></td><td><p>1,4</p></td></tr><tr><td><p>Nacional</p></td><td><p>83.187.082.410</p></td><td><p>3.863.496.800</p></td><td><p>15.472.153.589</p></td><td><p>69,0</p></td><td><p>67,3</p></td></tr><tr><td><p>Região Centro-Oeste</p></td><td><p>332.011.985</p></td><td><p>1.263.136</p></td><td><p>5.702.876</p></td><td><p>0,3</p></td><td><p>0,0</p></td></tr><tr><td><p>Região Nordeste</p></td><td><p>5.671.076.260</p></td><td><p>486.976.179</p></td><td><p>1.738.641.998</p></td><td><p>4,7</p></td><td><p>7,6</p></td></tr><tr><td><p>Região Norte</p></td><td><p>1.104.429.303</p></td><td><p>38.174.541</p></td><td><p>167.268.022</p></td><td><p>0,9</p></td><td><p>0,7</p></td></tr><tr><td><p>Região Sudeste</p></td><td><p>27.640.928.373</p></td><td><p>2.095.730.723</p></td><td><p>5.012.512.265</p></td><td><p>22,9</p></td><td><p>21,8</p></td></tr><tr><td><p>Região Sul</p></td><td><p>752.439.127</p></td><td><p>51.534.530</p></td><td><p>280.883.122</p></td><td><p>0,6</p></td><td><p>1,2</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Total</p></td><td><p>120.564.065.728</p></td><td><p>6.581.946.841</p></td><td><p>22.994.981.761</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr></table>
+| TABELA 08 - Execução OI - por Macrorregião |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Valores em R$ 1,00 |  |  |  |  |  |
+|  | Dotação Atual | Realizado no | Realizado até | Composição % |  |
+| Descritores |  | 4° Bimestre | 4° Bimestre | de(a) | de(c) |
+|  | (a) | (b) | (c) | a/Ta | c/Tc |
+| Exterior | 1.876.098.270 | 44.770.932 | 317.819.889 | 1,6 | 1,4 |
+| Nacional | 83.187.082.410 | 3.863.496.800 | 15.472.153.589 | 69,0 | 67,3 |
+| Região Centro-Oeste | 332.011.985 | 1.263.136 | 5.702.876 | 0,3 | 0,0 |
+| Região Nordeste | 5.671.076.260 | 486.976.179 | 1.738.641.998 | 4,7 | 7,6 |
+| Região Norte | 1.104.429.303 | 38.174.541 | 167.268.022 | 0,9 | 0,7 |
+| Região Sudeste | 27.640.928.373 | 2.095.730.723 | 5.012.512.265 | 22,9 | 21,8 |
+| Região Sul | 752.439.127 | 51.534.530 | 280.883.122 | 0,6 | 1,2 |
+| Total | 120.564.065.728 | 6.581.946.841 | 22.994.981.761 | 100,0 | 100,0 |
 
 21\. Da relação percentual entre gasto efetivo até o bimestre e Dotação Autorizada de cada região, resultam os seguintes coeficientes de desempenho: Nacional, 18,6%; Exterior, 16,9%; Região Norte, 15,1%; Região Nordeste, 30,7%; Região Sudeste, 18,1%; Região Sul, 37,3%; e Região Centro-Oeste, 1,7%.
 

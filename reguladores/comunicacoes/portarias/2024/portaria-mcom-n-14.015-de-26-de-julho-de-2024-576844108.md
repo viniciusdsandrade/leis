@@ -29,4 +29,7 @@ JUSCELINO FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal</p></td>      <td rowspan="1" colspan="1"><p>Classe do Canal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.026653/2023-92</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Catalão</p></td>      <td rowspan="1" colspan="1"><p>196</p></td>      <td rowspan="1" colspan="1"><p>A3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.028860/2023-81</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>Cuiabá</p></td>      <td rowspan="1" colspan="1"><p>196</p></td>      <td rowspan="1" colspan="1"><p>A3</p></td>     </tr>    </tbody>   </table>
+| Processo | UF | Município | Canal | Classe do Canal |
+| --- | --- | --- | --- | --- |
+| 53115.026653/2023-92 | GO | Catalão | 196 | A3 |
+| 53115.028860/2023-81 | MT | Cuiabá | 196 | A3 |

@@ -23,7 +23,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BELO HORIZONTE - MG, tendo em vista a
 
 **Art. 1º** Tornar insubsistente a exclusão da pessoa jurídica relacionada no quadro abaixo, conforme despacho exarado no processo administrativo a seguir indicado:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>Nome empresarial</p></td><td><p>Processo</p></td><td><p>Portaria de exclusão</p></td></tr><tr><td><p>17.311.432/0001-16</p></td><td><p>Jaraguá Country Club</p></td><td><p>10695.000546/2019-61</p></td><td><p>DRF/BHE nº 308/2019</p></td></tr></table>
+| CNPJ | Nome empresarial | Processo | Portaria de exclusão |
+| --- | --- | --- | --- |
+| 17.311.432/0001-16 | Jaraguá Country Club | 10695.000546/2019-61 | DRF/BHE nº 308/2019 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

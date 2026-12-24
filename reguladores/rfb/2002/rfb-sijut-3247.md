@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3247/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3247/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3247"
-sha256_texto: "3268ac05c4baec6e29e128b58e44ba98378f62c0f87aaa5c9470aebf478bfede"
+sha256_texto: "f82622092066b63338963ab85c1f25123ec637220c10f6ab122f64894eb1bd21"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 3, de 9 de janeiro de 2002
@@ -31,6 +31,13 @@ Dezembro/2001
 
 Moeda Cotação Compra R$ Cotação Venda R$ Dólar dos Estados Unidos 2,31960 2,32040 Franco Francês 0,313823 0,314599 Franco Suíço 1,38846 1,39115 Iene Japonês 0,017670 0,017707 Libra Esterlina 3,36683 3,37370 Marco Alemão 1,05252 1,05512
 
-<table>    <tbody><tr>     <td>     <p><strong>Moeda</strong></p>        </td>          <td>     <p><strong>Cotação Compra R$</strong></p>        </td>            <td>     <p><strong>Cotação Venda R$</strong></p>        </td>         </tr>    <tr>     <td>     <p>Dólar dos Estados Unidos</p>        </td>            <td>     <p>2,31960</p>        </td>          <td>     <p>2,32040</p>        </td>         </tr>    <tr>       <td>     <p>Franco Francês</p>        </td>          <td>     <p>0,313823</p>        </td>          <td>     <p>0,314599</p>          </td>         </tr>    <tr>     <td>     <p>Franco Suíço</p>        </td>          <td>     <p>1,38846</p>          </td>          <td>     <p>1,39115</p>        </td>         </tr>    <tr>     <td>     <p>Iene Japonês</p>          </td>          <td>     <p>0,017670</p>        </td>          <td>     <p>0,017707</p>        </td>         </tr>      <tr>     <td>     <p>Libra Esterlina</p>        </td>          <td>     <p>3,36683</p>        </td>          <td>       <p>3,37370</p>        </td>         </tr>    <tr>     <td>     <p>Marco Alemão</p>        </td>          <td>       <p>1,05252</p>        </td>          <td>     <p>1,05512</p>        </td>         </tr>   </tbody></table>
+| **Moeda** | **Cotação Compra R$** | **Cotação Venda R$** |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 2,31960 | 2,32040 |
+| Franco Francês | 0,313823 | 0,314599 |
+| Franco Suíço | 1,38846 | 1,39115 |
+| Iene Japonês | 0,017670 | 0,017707 |
+| Libra Esterlina | 3,36683 | 3,37370 |
+| Marco Alemão | 1,05252 | 1,05512 |
 
 JOSEFA MARIA COELHO MARQUES

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52924/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52924/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52924"
-sha256_texto: "9251757acd7c16e08ba6fd0b48c81b06e4a34196e8837bf684eee64099d0210d"
+sha256_texto: "8fc420c9c1fdc1dd96beeba58a789217b7a5141af8355c85221407bb8837d66e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 22, de 26 de maio de 2014
@@ -35,4 +35,7 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  				<col>  				<col>  				<col>  				<col>  				<col>  				<tr>  					<td>  						<p>CNPJ</p>  					</td>  					<td>  						<p>MARCA  						COMERCIAL</p>  					</td>  					<td>  						<p>CAPACIDADE  						(mililitros)</p>  					</td>  					<td>  						<p>CÓDIGO  						TIPI</p>  					</td>  					<td>  						<p>ENQUADRAMENTO  						(letra)</p>  					</td>  				</tr>  				<tr>  					<td>  						<p>08.824.965/0001-00</p>  					</td>  					<td>  						<p>OURO  						MINEIRO</p>  					</td>  					<td>  						<p>De  						376ml até 670ml</p>  					</td>  					<td>  						<p>2208.40.00</p>  					</td>  					<td>  						<p>L</p>  					</td>  				</tr>  				<tr>  					<td>  						<p>08.824.965/0001-00</p>  					</td>  					<td>  						<p>VIDA  						BOA MA VERDE</p>  					</td>  					<td>  						<p>De  						376ml até 670ml</p>  					</td>  					<td>  						<p>2208.90.00</p>  					</td>  					<td>  						<p>L</p>  					</td>  				</tr>  			</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 08.824.965/0001-00 | OURO MINEIRO | De 376ml até 670ml | 2208.40.00 | L |
+| 08.824.965/0001-00 | VIDA BOA MA VERDE | De 376ml até 670ml | 2208.90.00 | L |

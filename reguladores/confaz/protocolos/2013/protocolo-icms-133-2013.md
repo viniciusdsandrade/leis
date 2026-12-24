@@ -88,10 +88,14 @@ Nova redação dada pelo Prot. ICMS 58/14, efeitos a partir de 01.10.14 e para o
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> Item </p> </td> <td> <p> Descrição das mercadorias </p> </td> <td> <p> NCM </p> </td> <td> <p> MVA - ST </p> </td> </tr><tr><td> <p> <br> 1 </p> </td> <td> <p> Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas, carrinhos para bonecos, bonecos, outros brinquedos, modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e quebra-cabeças (“puzzles”) de qualquer tipo. </p> </td> <td> <p> <br> 9503.00 </p> </td> <td> <p> <br> 73,22% </p> </td> </tr></tbody></table>
+| Item | Descrição das mercadorias | NCM | MVA - ST |
+| --- | --- | --- | --- |
+| 1 | Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas, carrinhos para bonecos, bonecos, outros brinquedos, modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e quebra-cabeças (“puzzles”) de qualquer tipo. | 9503.00 | 73,22% |
 
 Redação original em vigor na data e forma definida no Decreto do Poder Executivo.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Código NCM/SH</p> </td> <td> <p>Descrição</p> </td> <td> <p>MVA-ST</p> </td> </tr><tr><td> <p>9503.00</p> </td> <td> <p>Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo.</p> </td> <td> <p>75,89</p> </td> </tr></tbody></table>
+| Código NCM/SH | Descrição | MVA-ST |
+| --- | --- | --- |
+| 9503.00 | Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo. | 75,89 |

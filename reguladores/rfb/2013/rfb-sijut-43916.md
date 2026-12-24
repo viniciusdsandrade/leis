@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43916/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43916/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43916"
-sha256_texto: "781f255ff306803ad5d7b7698adf27c341279ff5cee655563822a36ce67d5838"
+sha256_texto: "7e48abdf8621440158be72a5e92b103ec8ac0dd8ce446f0a31b2ae9b1d57870c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 157, de 16 de julho de 2013
@@ -27,7 +27,25 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso da atribui
 
 **Art. 2º.** O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Classificação Fiscal </p>    </td>    <td>    <p>Tipo do Recipiente </p>    </td>    <td>    <p>Capacidade do Recipiente </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Lorena </p>    </td>    <td>    <p>Carlesso </p>    </td>    <td>    <p>2204.29.11 </p>    </td>    <td>    <p>retornável </p>    </td>    <td>    <p>4.600 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Lorena </p>    </td>    <td>    <p>Carlesso </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>1.480 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Niágara </p>    </td>    <td>    <p>Carlesso </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>1.480 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Suave Niágara </p>    </td>    <td>    <p>Carlesso </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>1.480 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Fino Moscato </p>    </td>    <td>    <p>Carlesso </p>    </td>    <td>    <p>2204.29.11 </p>    </td>    <td>    <p>retornável </p>    </td>    <td>    <p>4.600 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Rosado Suave </p>    </td>    <td>    <p>Carlesso </p>    </td>    <td>    <p>2204.29.11 </p>    </td>    <td>    <p>retornável </p>    </td>    <td>    <p>4.600 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Rosado Suave </p>    </td>    <td>    <p>Carlesso </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>1.480 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Isabel </p>    </td>    <td>    <p>Carlesso </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>1.480 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Suave Isabel </p>    </td>    <td>    <p>Carlesso </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>1.480 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Cabernet Sauvignon </p>    </td>    <td>    <p>Carlesso </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Malbec </p>    </td>    <td>    <p>Carlesso </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Merlot </p>    </td>    <td>    <p>Carlesso </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Espumante Natural Brut </p>    </td>    <td>    <p>Carlesso - Cham-penoise </p>    </td>    <td>    <p>2204.10.10 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>750 ml </p>    </td>   </tr>   <tr>    <td colspan="5">    <p>Produto produzido e engarrafado sob encomenda por Domno do    Brasil Indústria e Comércio de Bebidas Ltda, </p>    </td>   </tr>   <tr>    <td colspan="5">    <p>CNPJ 09.276.690/0001-80 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Moscatel Espumante </p>    </td>    <td>    <p>Carlesso </p>    </td>    <td>    <p>2204.10.90 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>750 ml </p>    </td>   </tr>  </table>
+<table>
+<tr><td>Produto</td><td>Marca Comercial</td><td>Classificação Fiscal</td><td>Tipo do Recipiente</td><td>Capacidade do Recipiente</td></tr>
+<tr><td>Vinho Branco Seco Lorena</td><td>Carlesso</td><td>2204.29.11</td><td>retornável</td><td>4.600 ml</td></tr>
+<tr><td>Vinho Branco Seco Lorena</td><td>Carlesso</td><td>2204.21.00</td><td>não retornável</td><td>1.480 ml</td></tr>
+<tr><td>Vinho Branco Seco Niágara</td><td>Carlesso</td><td>2204.21.00</td><td>não retornável</td><td>1.480 ml</td></tr>
+<tr><td>Vinho Branco Suave Niágara</td><td>Carlesso</td><td>2204.21.00</td><td>não retornável</td><td>1.480 ml</td></tr>
+<tr><td>Vinho Branco Seco Fino Moscato</td><td>Carlesso</td><td>2204.29.11</td><td>retornável</td><td>4.600 ml</td></tr>
+<tr><td>Vinho Rosado Suave</td><td>Carlesso</td><td>2204.29.11</td><td>retornável</td><td>4.600 ml</td></tr>
+<tr><td>Vinho Rosado Suave</td><td>Carlesso</td><td>2204.21.00</td><td>não retornável</td><td>1.480 ml</td></tr>
+<tr><td>Vinho Tinto Seco Isabel</td><td>Carlesso</td><td>2204.21.00</td><td>não retornável</td><td>1.480 ml</td></tr>
+<tr><td>Vinho Tinto Suave Isabel</td><td>Carlesso</td><td>2204.21.00</td><td>não retornável</td><td>1.480 ml</td></tr>
+<tr><td>Vinho Tinto Seco Fino Cabernet Sauvignon</td><td>Carlesso</td><td>2204.21.00</td><td>não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Tinto Seco Fino Malbec</td><td>Carlesso</td><td>2204.21.00</td><td>não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Tinto Seco Fino Merlot</td><td>Carlesso</td><td>2204.21.00</td><td>não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Branco Espumante Natural Brut</td><td>Carlesso - Cham-penoise</td><td>2204.10.10</td><td>não retornável</td><td>750 ml</td></tr>
+<tr><td colspan="5">Produto produzido e engarrafado sob encomenda por Domno do Brasil Indústria e Comércio de Bebidas Ltda,</td></tr>
+<tr><td colspan="5">CNPJ 09.276.690/0001-80</td></tr>
+<tr><td>Vinho Moscatel Espumante</td><td>Carlesso</td><td>2204.10.90</td><td>não retornável</td><td>750 ml</td></tr>
+</table>
 
 **Art. 3º.** Fica revogado o artigo 2º do Ato Declaratório Executivo DRF/CXL nº 211, de 03 de outubro de 2012, publicado no DOU nº 194, de 05 de oututbro de 2012.
 

@@ -51,4 +51,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>GO</p></td><td><p>Mineiros</p></td><td><p>521310</p></td><td><p>7813767</p></td><td><p>17271</p></td><td><p>Opção V</p></td><td><p>6 (seis)</p></td><td><p>82.02</p></td><td><p>25000.053749/2018-18</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | Nº de Profissionais Médicos 24h | CÓD | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Mineiros | 521310 | 7813767 | 17271 | Opção V | 6 (seis) | 82.02 | 25000.053749/2018-18 | R$ 1.500.000,00 | Municipal |

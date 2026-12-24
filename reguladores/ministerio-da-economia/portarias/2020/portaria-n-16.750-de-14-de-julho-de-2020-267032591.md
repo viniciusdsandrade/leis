@@ -33,6 +33,424 @@ GLEIDE GOIS
 
 ## ANEXO I — Circunscrições administrativas SRTB 2020
 
-<table><tr></tr><tr><td><p>NOME DO MUNICIPIO</p></td><td><p>UORG</p></td><td><p>Nome da UORG</p></td></tr><tr><td><p>ABAIRA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ABARE</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>ACAJUTIBA</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>ADUSTINA</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>AGUA FRIA</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>ERICO CARDOSO</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>AIQUARA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ALAGOINHAS</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>ALCOBACA</p></td><td><p>29906000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>ALMADINA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>AMARGOSA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>AMELIA RODRIGUES</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>AMERICA DOURADA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>ANAGE</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ANDARAI</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>ANDORINHA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>ANGICAL</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>ANGUERA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>ANTAS</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>ANTONIO CARDOSO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>ANTONIO GONCALVES</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>APORA</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>APUAREMA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ARACATU</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ARACAS</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>ARACI</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>ARAMARI</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>ARATACA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>ARATUIPE</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>AURELINO LEAL</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>BAIANOPOLIS</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>BAIXA GRANDE</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>BANZAE</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>BARRA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>BARRA DA ESTIVA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>BARRA DO CHOCA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>BARRA DO MENDES</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>BARRA DO ROCHA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>BARREIRAS</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>BARRO ALTO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>BARROCAS</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>BARRO PRETO</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>BELMONTE</p></td><td><p>29908000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>BELO CAMPO</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>BIRITINGA</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>BOA NOVA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>BOA VISTA DO TUPIM</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>BOM JESUS DA LAPA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>BOM JESUS DA SERRA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>BONINAL</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>BONITO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>BOQUIRA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>BOTUPORA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>BREJOES</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>BREJOLANDIA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>BROTAS DE MACAUBAS</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>BRUMADO</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>BUERAREMA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>BURITIRAMA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>CAATIBA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>CABACEIRAS DO PARAGUACU</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>CACHOEIRA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>CACULE</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>CAEM</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>CAETANOS</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>CAETITE</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>CAFARNAUM</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>CAIRU</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>CALDEIRAO GRANDE</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>CAMACAN</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>CAMACARI</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>CAMAMU</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>CAMPO ALEGRE DE LOURDES</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>CAMPO FORMOSO</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>CANAPOLIS</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>CANARANA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>CANAVIEIRAS</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>CANDEAL</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>CANDEIAS</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>CANDIBA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>CANDIDO SALES</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>CANSANCAO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>CANUDOS</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>CAPELA DO ALTO ALEGRE</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>CAPIM GROSSO</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>CARAIBAS</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>CARAVELAS</p></td><td><p>29906000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>CARDEAL DA SILVA</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>CARINHANHA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>CASA NOVA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>CASTRO ALVES</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>CATOLANDIA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>CATU</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>CATURAMA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>CENTRAL</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>CHORROCHO</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>CICERO DANTAS</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>CIPO</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>COARACI</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>COCOS</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>CONCEICAO DA FEIRA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>CONCEICAO DO ALMEIDA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>CONCEICAO DO COITE</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>CONCEICAO DO JACUIPE</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>CONDE</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>CONDEUBA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>CONTENDAS DO SINCORA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>CORACAO DE MARIA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>CORDEIROS</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>CORIBE</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>CORONEL JOAO SA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>CORRENTINA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>COTEGIPE</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>CRAVOLANDIA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>CRISOPOLIS</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>CRISTOPOLIS</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>CRUZ DAS ALMAS</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>CURACA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>DARIO MEIRA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>DIAS D'AVILA</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>DOM BASILIO</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>DOM MACEDO COSTA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>ELISIO MEDRADO</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>ENCRUZILHADA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ENTRE RIOS</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>ESPLANADA</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>EUCLIDES DA CUNHA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>EUNAPOLIS</p></td><td><p>29908000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>FATIMA</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>FEIRA DA MATA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>FEIRA DE SANTANA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>FILADELFIA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>FIRMINO ALVES</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>FLORESTA AZUL</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>FORMOSA DO RIO PRETO</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>GANDU</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>GAVIAO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>GENTIO DO OURO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>GLORIA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>GONGOGI</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>GOVERNADOR MANGABEIRA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>GUAJERU</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>GUANAMBI</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>GUARATINGA</p></td><td><p>29908000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>HELIOPOLIS</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>IACU</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>IBIASSUCE</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>IBICARAI</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>IBICOARA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>IBICUI</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>IBIPEBA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>IBIPITANGA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>IBIQUERA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>IBIRAPITANGA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>IBIRAPUA</p></td><td><p>29906000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>IBIRATAIA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>IBITIARA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>IBITITA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>IBOTIRAMA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>ICHU</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>IGAPORA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>IGRAPIUNA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>IGUAI</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ILHEUS</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>INHAMBUPE</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>IPECAETA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>IPIAU</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>IPIRA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>IPUPIARA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>IRAJUBA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>IRAMAIA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>IRAQUARA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>IRARA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>IRECE</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>ITABELA</p></td><td><p>29908000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>ITABERABA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>ITABUNA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>ITACARE</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>ITAETE</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>ITAGI</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ITAGIBA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>ITAGIMIRIM</p></td><td><p>29908000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>ITAGUACU DA BAHIA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>ITAJU DO COLONIA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>ITAJUIPE</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>ITAMARAJU</p></td><td><p>29908000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>ITAMARI</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>ITAMBE</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ITANAGRA</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>ITANHEM</p></td><td><p>29906000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>ITAPARICA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>ITAPE</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>ITAPEBI</p></td><td><p>29908000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>ITAPETINGA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ITAPICURU</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>ITAPITANGA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>ITAQUARA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ITARANTIM</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ITATIM</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>ITIRUCU</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ITIUBA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>ITORORO</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ITUACU</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>ITUBERA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>IUIU</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>JABORANDI</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>JACARACI</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>JACOBINA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>JAGUAQUARA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>JAGUARARI</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>JAGUARIPE</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>JANDAIRA</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>JEQUIE</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>JEREMOABO</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>JIQUIRICA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>JITAUNA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>JOAO DOURADO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>JUAZEIRO</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>JUCURUCU</p></td><td><p>29908000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>JUSSARA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>JUSSARI</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>JUSSIAPE</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>LAFAIETE COUTINHO</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr></table>
+| NOME DO MUNICIPIO | UORG | Nome da UORG |
+| --- | --- | --- |
+| ABAIRA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ABARE | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| ACAJUTIBA | 29901000 | GERENCIA REG. EM CAMACARI |
+| ADUSTINA | 29901000 | GERENCIA REG. EM CAMACARI |
+| AGUA FRIA | 29901000 | GERENCIA REG. EM CAMACARI |
+| ERICO CARDOSO | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| AIQUARA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ALAGOINHAS | 29901000 | GERENCIA REG. EM CAMACARI |
+| ALCOBACA | 29906000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| ALMADINA | 29903000 | GERENCIA REG. EM ILHEUS |
+| AMARGOSA | 29000000 | SUPERINT. REG. DA BAHIA |
+| AMELIA RODRIGUES | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| AMERICA DOURADA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| ANAGE | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ANDARAI | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| ANDORINHA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| ANGICAL | 29907000 | GERENCIA REG. EM BARREIRAS |
+| ANGUERA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| ANTAS | 29901000 | GERENCIA REG. EM CAMACARI |
+| ANTONIO CARDOSO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| ANTONIO GONCALVES | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| APORA | 29901000 | GERENCIA REG. EM CAMACARI |
+| APUAREMA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ARACATU | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ARACAS | 29901000 | GERENCIA REG. EM CAMACARI |
+| ARACI | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| ARAMARI | 29901000 | GERENCIA REG. EM CAMACARI |
+| ARATACA | 29903000 | GERENCIA REG. EM ILHEUS |
+| ARATUIPE | 29000000 | SUPERINT. REG. DA BAHIA |
+| AURELINO LEAL | 29903000 | GERENCIA REG. EM ILHEUS |
+| BAIANOPOLIS | 29907000 | GERENCIA REG. EM BARREIRAS |
+| BAIXA GRANDE | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| BANZAE | 29901000 | GERENCIA REG. EM CAMACARI |
+| BARRA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| BARRA DA ESTIVA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| BARRA DO CHOCA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| BARRA DO MENDES | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| BARRA DO ROCHA | 29903000 | GERENCIA REG. EM ILHEUS |
+| BARREIRAS | 29907000 | GERENCIA REG. EM BARREIRAS |
+| BARRO ALTO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| BARROCAS | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| BARRO PRETO | 29903000 | GERENCIA REG. EM ILHEUS |
+| BELMONTE | 29908000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| BELO CAMPO | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| BIRITINGA | 29901000 | GERENCIA REG. EM CAMACARI |
+| BOA NOVA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| BOA VISTA DO TUPIM | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| BOM JESUS DA LAPA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| BOM JESUS DA SERRA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| BONINAL | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| BONITO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| BOQUIRA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| BOTUPORA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| BREJOES | 29000000 | SUPERINT. REG. DA BAHIA |
+| BREJOLANDIA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| BROTAS DE MACAUBAS | 29907000 | GERENCIA REG. EM BARREIRAS |
+| BRUMADO | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| BUERAREMA | 29903000 | GERENCIA REG. EM ILHEUS |
+| BURITIRAMA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| CAATIBA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| CABACEIRAS DO PARAGUACU | 29000000 | SUPERINT. REG. DA BAHIA |
+| CACHOEIRA | 29000000 | SUPERINT. REG. DA BAHIA |
+| CACULE | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| CAEM | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| CAETANOS | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| CAETITE | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| CAFARNAUM | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| CAIRU | 29000000 | SUPERINT. REG. DA BAHIA |
+| CALDEIRAO GRANDE | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| CAMACAN | 29903000 | GERENCIA REG. EM ILHEUS |
+| CAMACARI | 29901000 | GERENCIA REG. EM CAMACARI |
+| CAMAMU | 29000000 | SUPERINT. REG. DA BAHIA |
+| CAMPO ALEGRE DE LOURDES | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| CAMPO FORMOSO | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| CANAPOLIS | 29907000 | GERENCIA REG. EM BARREIRAS |
+| CANARANA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| CANAVIEIRAS | 29903000 | GERENCIA REG. EM ILHEUS |
+| CANDEAL | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| CANDEIAS | 29901000 | GERENCIA REG. EM CAMACARI |
+| CANDIBA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| CANDIDO SALES | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| CANSANCAO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| CANUDOS | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| CAPELA DO ALTO ALEGRE | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| CAPIM GROSSO | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| CARAIBAS | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| CARAVELAS | 29906000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| CARDEAL DA SILVA | 29901000 | GERENCIA REG. EM CAMACARI |
+| CARINHANHA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| CASA NOVA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| CASTRO ALVES | 29000000 | SUPERINT. REG. DA BAHIA |
+| CATOLANDIA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| CATU | 29901000 | GERENCIA REG. EM CAMACARI |
+| CATURAMA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| CENTRAL | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| CHORROCHO | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| CICERO DANTAS | 29901000 | GERENCIA REG. EM CAMACARI |
+| CIPO | 29901000 | GERENCIA REG. EM CAMACARI |
+| COARACI | 29903000 | GERENCIA REG. EM ILHEUS |
+| COCOS | 29907000 | GERENCIA REG. EM BARREIRAS |
+| CONCEICAO DA FEIRA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| CONCEICAO DO ALMEIDA | 29000000 | SUPERINT. REG. DA BAHIA |
+| CONCEICAO DO COITE | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| CONCEICAO DO JACUIPE | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| CONDE | 29901000 | GERENCIA REG. EM CAMACARI |
+| CONDEUBA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| CONTENDAS DO SINCORA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| CORACAO DE MARIA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| CORDEIROS | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| CORIBE | 29907000 | GERENCIA REG. EM BARREIRAS |
+| CORONEL JOAO SA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| CORRENTINA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| COTEGIPE | 29907000 | GERENCIA REG. EM BARREIRAS |
+| CRAVOLANDIA | 29000000 | SUPERINT. REG. DA BAHIA |
+| CRISOPOLIS | 29901000 | GERENCIA REG. EM CAMACARI |
+| CRISTOPOLIS | 29907000 | GERENCIA REG. EM BARREIRAS |
+| CRUZ DAS ALMAS | 29000000 | SUPERINT. REG. DA BAHIA |
+| CURACA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| DARIO MEIRA | 29903000 | GERENCIA REG. EM ILHEUS |
+| DIAS D'AVILA | 29901000 | GERENCIA REG. EM CAMACARI |
+| DOM BASILIO | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| DOM MACEDO COSTA | 29000000 | SUPERINT. REG. DA BAHIA |
+| ELISIO MEDRADO | 29000000 | SUPERINT. REG. DA BAHIA |
+| ENCRUZILHADA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ENTRE RIOS | 29901000 | GERENCIA REG. EM CAMACARI |
+| ESPLANADA | 29901000 | GERENCIA REG. EM CAMACARI |
+| EUCLIDES DA CUNHA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| EUNAPOLIS | 29908000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| FATIMA | 29901000 | GERENCIA REG. EM CAMACARI |
+| FEIRA DA MATA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| FEIRA DE SANTANA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| FILADELFIA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| FIRMINO ALVES | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| FLORESTA AZUL | 29903000 | GERENCIA REG. EM ILHEUS |
+| FORMOSA DO RIO PRETO | 29907000 | GERENCIA REG. EM BARREIRAS |
+| GANDU | 29903000 | GERENCIA REG. EM ILHEUS |
+| GAVIAO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| GENTIO DO OURO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| GLORIA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| GONGOGI | 29903000 | GERENCIA REG. EM ILHEUS |
+| GOVERNADOR MANGABEIRA | 29000000 | SUPERINT. REG. DA BAHIA |
+| GUAJERU | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| GUANAMBI | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| GUARATINGA | 29908000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| HELIOPOLIS | 29901000 | GERENCIA REG. EM CAMACARI |
+| IACU | 29000000 | SUPERINT. REG. DA BAHIA |
+| IBIASSUCE | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| IBICARAI | 29903000 | GERENCIA REG. EM ILHEUS |
+| IBICOARA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| IBICUI | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| IBIPEBA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| IBIPITANGA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| IBIQUERA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| IBIRAPITANGA | 29903000 | GERENCIA REG. EM ILHEUS |
+| IBIRAPUA | 29906000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| IBIRATAIA | 29903000 | GERENCIA REG. EM ILHEUS |
+| IBITIARA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| IBITITA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| IBOTIRAMA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| ICHU | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| IGAPORA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| IGRAPIUNA | 29000000 | SUPERINT. REG. DA BAHIA |
+| IGUAI | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ILHEUS | 29903000 | GERENCIA REG. EM ILHEUS |
+| INHAMBUPE | 29901000 | GERENCIA REG. EM CAMACARI |
+| IPECAETA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| IPIAU | 29903000 | GERENCIA REG. EM ILHEUS |
+| IPIRA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| IPUPIARA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| IRAJUBA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| IRAMAIA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| IRAQUARA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| IRARA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| IRECE | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| ITABELA | 29908000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| ITABERABA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| ITABUNA | 29903000 | GERENCIA REG. EM ILHEUS |
+| ITACARE | 29903000 | GERENCIA REG. EM ILHEUS |
+| ITAETE | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| ITAGI | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ITAGIBA | 29903000 | GERENCIA REG. EM ILHEUS |
+| ITAGIMIRIM | 29908000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| ITAGUACU DA BAHIA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| ITAJU DO COLONIA | 29903000 | GERENCIA REG. EM ILHEUS |
+| ITAJUIPE | 29903000 | GERENCIA REG. EM ILHEUS |
+| ITAMARAJU | 29908000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| ITAMARI | 29903000 | GERENCIA REG. EM ILHEUS |
+| ITAMBE | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ITANAGRA | 29901000 | GERENCIA REG. EM CAMACARI |
+| ITANHEM | 29906000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| ITAPARICA | 29000000 | SUPERINT. REG. DA BAHIA |
+| ITAPE | 29903000 | GERENCIA REG. EM ILHEUS |
+| ITAPEBI | 29908000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| ITAPETINGA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ITAPICURU | 29901000 | GERENCIA REG. EM CAMACARI |
+| ITAPITANGA | 29903000 | GERENCIA REG. EM ILHEUS |
+| ITAQUARA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ITARANTIM | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ITATIM | 29000000 | SUPERINT. REG. DA BAHIA |
+| ITIRUCU | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ITIUBA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| ITORORO | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ITUACU | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| ITUBERA | 29000000 | SUPERINT. REG. DA BAHIA |
+| IUIU | 29907000 | GERENCIA REG. EM BARREIRAS |
+| JABORANDI | 29907000 | GERENCIA REG. EM BARREIRAS |
+| JACARACI | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| JACOBINA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| JAGUAQUARA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| JAGUARARI | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| JAGUARIPE | 29000000 | SUPERINT. REG. DA BAHIA |
+| JANDAIRA | 29901000 | GERENCIA REG. EM CAMACARI |
+| JEQUIE | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| JEREMOABO | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| JIQUIRICA | 29000000 | SUPERINT. REG. DA BAHIA |
+| JITAUNA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| JOAO DOURADO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| JUAZEIRO | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| JUCURUCU | 29908000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| JUSSARA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| JUSSARI | 29903000 | GERENCIA REG. EM ILHEUS |
+| JUSSIAPE | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| LAFAIETE COUTINHO | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
 
-<table><tr></tr><tr><td><p>LAGOA REAL</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>LAJE</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>LAJEDAO</p></td><td><p>29906000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>LAJEDINHO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>LAJEDO DO TABOCAL</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>LAMARAO</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>LAPAO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>LAURO DE FREITAS</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>LENCOIS</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>LICINIO DE ALMEIDA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>LIVRAMENTO DE NOSSA SENHORA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>LUIS EDUARDO MAGALHAES</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>MACAJUBA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>MACARANI</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>MACAUBAS</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>MACURURE</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>MADRE DE DEUS</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>MAETINGA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>MAIQUINIQUE</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>MAIRI</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>MALHADA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>MALHADA DE PEDRAS</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>MANOEL VITORINO</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>MANSIDAO</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>MARACAS</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>MARAGOGIPE</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>MARAU</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>MARCIONILIO SOUZA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>MASCOTE</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>MATA DE SAO JOAO</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>MATINA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>MEDEIROS NETO</p></td><td><p>29906000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>MIGUEL CALMON</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>MILAGRES</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>MIRANGABA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>MIRANTE</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>MONTE SANTO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>MORPARA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>MORRO DO CHAPEU</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>MORTUGABA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>MUCUGE</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>MUCURI</p></td><td><p>29906000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>MULUNGU DO MORRO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>MUNDO NOVO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>MUNIZ FERREIRA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>MUQUEM DE SAO FRANCISCO</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>MURITIBA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>MUTUIPE</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>NAZARE</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>NILO PECANHA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>NORDESTINA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>NOVA CANAA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>NOVA FATIMA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>NOVA IBIA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>NOVA ITARANA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>NOVA REDENCAO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>NOVA SOURE</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>NOVA VICOSA</p></td><td><p>29906000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>NOVO HORIZONTE</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>NOVO TRIUNFO</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>OLINDINA</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>OLIVEIRA DOS BREJINHOS</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>OURICANGAS</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>OUROLANDIA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>PALMAS DE MONTE ALTO</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>PALMEIRAS</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>PARAMIRIM</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>PARATINGA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>PARIPIRANGA</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>PAU BRASIL</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>PAULO AFONSO</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>PE DE SERRA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>PEDRAO</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>PEDRO ALEXANDRE</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>PIATA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>PILAO ARCADO</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>PINDAI</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>PINDOBACU</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>PINTADAS</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>PIRAI DO NORTE</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>PIRIPA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>PIRITIBA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>PLANALTINO</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>PLANALTO</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>POCOES</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>POJUCA</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>PONTO NOVO</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>PORTO SEGURO</p></td><td><p>29908000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>POTIRAGUA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>PRADO</p></td><td><p>29906000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>PRESIDENTE DUTRA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>PRESIDENTE JANIO QUADROS</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>PRESIDENTE TANCREDO NEVES</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>QUEIMADAS</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>QUIJINGUE</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>QUIXABEIRA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>RAFAEL JAMBEIRO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>REMANSO</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>RETIROLANDIA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>RIACHAO DAS NEVES</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>RIACHAO DO JACUIPE</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>RIACHO DE SANTANA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>RIBEIRA DO AMPARO</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>RIBEIRA DO POMBAL</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>RIBEIRAO DO LARGO</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>RIO DE CONTAS</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>RIO DO ANTONIO</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>RIO DO PIRES</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>RIO REAL</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>RODELAS</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>RUY BARBOSA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>SALINAS DA MARGARIDA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>SALVADOR</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>SANTA BARBARA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>SANTA BRIGIDA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>SANTA CRUZ CABRALIA</p></td><td><p>29908000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>SANTA CRUZ DA VITORIA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>SANTA INES</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>SANTALUZ</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>SANTA LUZIA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>SANTA MARIA DA VITORIA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>SANTANA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>SANTANOPOLIS</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>SANTA RITA DE CASSIA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>SANTA TERESINHA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>SANTO AMARO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>SANTO ANTONIO DE JESUS</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>SANTO ESTEVAO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>SAO DESIDERIO</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>SAO DOMINGOS</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>SAO FELIX</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>SAO FELIX DO CORIBE</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>SAO FELIPE</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>SAO FRANCISCO DO CONDE</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>SAO GABRIEL</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>SAO GONCALO DOS CAMPOS</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>SAO JOSE DA VITORIA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>SAO JOSE DO JACUIPE</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>SAO MIGUEL DAS MATAS</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>SAO SEBASTIAO DO PASSE</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>SAPEACU</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>SATIRO DIAS</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>SAUBARA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>SAUDE</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>SEABRA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>SEBASTIAO LARANJEIRAS</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>SENHOR DO BONFIM</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>SERRA DO RAMALHO</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>SENTO SE</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>SERRA DOURADA</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>SERRA PRETA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>SERRINHA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>SERROLANDIA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>SIMOES FILHO</p></td><td><p>29901000</p></td><td><p>GERENCIA REG. EM CAMACARI</p></td></tr><tr><td><p>SITIO DO MATO</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>SITIO DO QUINTO</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>SOBRADINHO</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>SOUTO SOARES</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>TABOCAS DO BREJO VELHO</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>TANHACU</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>TANQUE NOVO</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>TANQUINHO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>TAPEROA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>TAPIRAMUTA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>TEIXEIRA DE FREITAS</p></td><td><p>29906000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>TEODORO SAMPAIO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>TEOFILANDIA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>TEOLANDIA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>TERRA NOVA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>TREMEDAL</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>TUCANO</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>UAUA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>UBAIRA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>UBAITABA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>UBATA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>UIBAI</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>UMBURANAS</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>UNA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>URANDI</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>URUÇUCA</p></td><td><p>29903000</p></td><td><p>GERENCIA REG. EM ILHEUS</p></td></tr><tr><td><p>UTINGA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>VALENCA</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>VALENTE</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>VARZEA DA ROCA</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>VARZEA DO POCO</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>VARZEA NOVA</p></td><td><p>29904000</p></td><td><p>GERENCIA REG. EM JUAZEIRO</p></td></tr><tr><td><p>VARZEDO</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>VERA CRUZ</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>VEREDA</p></td><td><p>29906000</p></td><td><p>GERENCIA REGIONAL EM EUNAPOLIS</p></td></tr><tr><td><p>VITORIA DA CONQUISTA</p></td><td><p>29905000</p></td><td><p>GERENCIA REG. EM VITORIA DA CONQUISTA</p></td></tr><tr><td><p>WAGNER</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr><tr><td><p>WANDERLEY</p></td><td><p>29907000</p></td><td><p>GERENCIA REG. EM BARREIRAS</p></td></tr><tr><td><p>WENCESLAU GUIMARAES</p></td><td><p>29000000</p></td><td><p>SUPERINT. REG. DA BAHIA</p></td></tr><tr><td><p>XIQUE-XIQUE</p></td><td><p>29902000</p></td><td><p>GERENCIA REG. EM FEIRA DE SANTANA</p></td></tr></table>
+| LAGOA REAL | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| --- | --- | --- |
+| LAJE | 29000000 | SUPERINT. REG. DA BAHIA |
+| LAJEDAO | 29906000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| LAJEDINHO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| LAJEDO DO TABOCAL | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| LAMARAO | 29901000 | GERENCIA REG. EM CAMACARI |
+| LAPAO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| LAURO DE FREITAS | 29000000 | SUPERINT. REG. DA BAHIA |
+| LENCOIS | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| LICINIO DE ALMEIDA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| LIVRAMENTO DE NOSSA SENHORA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| LUIS EDUARDO MAGALHAES | 29907000 | GERENCIA REG. EM BARREIRAS |
+| MACAJUBA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| MACARANI | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| MACAUBAS | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| MACURURE | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| MADRE DE DEUS | 29901000 | GERENCIA REG. EM CAMACARI |
+| MAETINGA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| MAIQUINIQUE | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| MAIRI | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| MALHADA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| MALHADA DE PEDRAS | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| MANOEL VITORINO | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| MANSIDAO | 29907000 | GERENCIA REG. EM BARREIRAS |
+| MARACAS | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| MARAGOGIPE | 29000000 | SUPERINT. REG. DA BAHIA |
+| MARAU | 29903000 | GERENCIA REG. EM ILHEUS |
+| MARCIONILIO SOUZA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| MASCOTE | 29903000 | GERENCIA REG. EM ILHEUS |
+| MATA DE SAO JOAO | 29901000 | GERENCIA REG. EM CAMACARI |
+| MATINA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| MEDEIROS NETO | 29906000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| MIGUEL CALMON | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| MILAGRES | 29000000 | SUPERINT. REG. DA BAHIA |
+| MIRANGABA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| MIRANTE | 29903000 | GERENCIA REG. EM ILHEUS |
+| MONTE SANTO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| MORPARA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| MORRO DO CHAPEU | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| MORTUGABA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| MUCUGE | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| MUCURI | 29906000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| MULUNGU DO MORRO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| MUNDO NOVO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| MUNIZ FERREIRA | 29000000 | SUPERINT. REG. DA BAHIA |
+| MUQUEM DE SAO FRANCISCO | 29907000 | GERENCIA REG. EM BARREIRAS |
+| MURITIBA | 29000000 | SUPERINT. REG. DA BAHIA |
+| MUTUIPE | 29000000 | SUPERINT. REG. DA BAHIA |
+| NAZARE | 29000000 | SUPERINT. REG. DA BAHIA |
+| NILO PECANHA | 29000000 | SUPERINT. REG. DA BAHIA |
+| NORDESTINA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| NOVA CANAA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| NOVA FATIMA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| NOVA IBIA | 29903000 | GERENCIA REG. EM ILHEUS |
+| NOVA ITARANA | 29000000 | SUPERINT. REG. DA BAHIA |
+| NOVA REDENCAO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| NOVA SOURE | 29901000 | GERENCIA REG. EM CAMACARI |
+| NOVA VICOSA | 29906000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| NOVO HORIZONTE | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| NOVO TRIUNFO | 29901000 | GERENCIA REG. EM CAMACARI |
+| OLINDINA | 29901000 | GERENCIA REG. EM CAMACARI |
+| OLIVEIRA DOS BREJINHOS | 29907000 | GERENCIA REG. EM BARREIRAS |
+| OURICANGAS | 29901000 | GERENCIA REG. EM CAMACARI |
+| OUROLANDIA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| PALMAS DE MONTE ALTO | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| PALMEIRAS | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| PARAMIRIM | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| PARATINGA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| PARIPIRANGA | 29901000 | GERENCIA REG. EM CAMACARI |
+| PAU BRASIL | 29903000 | GERENCIA REG. EM ILHEUS |
+| PAULO AFONSO | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| PE DE SERRA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| PEDRAO | 29901000 | GERENCIA REG. EM CAMACARI |
+| PEDRO ALEXANDRE | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| PIATA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| PILAO ARCADO | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| PINDAI | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| PINDOBACU | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| PINTADAS | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| PIRAI DO NORTE | 29000000 | SUPERINT. REG. DA BAHIA |
+| PIRIPA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| PIRITIBA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| PLANALTINO | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| PLANALTO | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| POCOES | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| POJUCA | 29901000 | GERENCIA REG. EM CAMACARI |
+| PONTO NOVO | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| PORTO SEGURO | 29908000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| POTIRAGUA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| PRADO | 29906000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| PRESIDENTE DUTRA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| PRESIDENTE JANIO QUADROS | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| PRESIDENTE TANCREDO NEVES | 29000000 | SUPERINT. REG. DA BAHIA |
+| QUEIMADAS | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| QUIJINGUE | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| QUIXABEIRA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| RAFAEL JAMBEIRO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| REMANSO | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| RETIROLANDIA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| RIACHAO DAS NEVES | 29907000 | GERENCIA REG. EM BARREIRAS |
+| RIACHAO DO JACUIPE | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| RIACHO DE SANTANA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| RIBEIRA DO AMPARO | 29901000 | GERENCIA REG. EM CAMACARI |
+| RIBEIRA DO POMBAL | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| RIBEIRAO DO LARGO | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| RIO DE CONTAS | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| RIO DO ANTONIO | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| RIO DO PIRES | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| RIO REAL | 29901000 | GERENCIA REG. EM CAMACARI |
+| RODELAS | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| RUY BARBOSA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| SALINAS DA MARGARIDA | 29000000 | SUPERINT. REG. DA BAHIA |
+| SALVADOR | 29000000 | SUPERINT. REG. DA BAHIA |
+| SANTA BARBARA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| SANTA BRIGIDA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| SANTA CRUZ CABRALIA | 29908000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| SANTA CRUZ DA VITORIA | 29903000 | GERENCIA REG. EM ILHEUS |
+| SANTA INES | 29000000 | SUPERINT. REG. DA BAHIA |
+| SANTALUZ | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| SANTA LUZIA | 29903000 | GERENCIA REG. EM ILHEUS |
+| SANTA MARIA DA VITORIA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| SANTANA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| SANTANOPOLIS | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| SANTA RITA DE CASSIA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| SANTA TERESINHA | 29000000 | SUPERINT. REG. DA BAHIA |
+| SANTO AMARO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| SANTO ANTONIO DE JESUS | 29000000 | SUPERINT. REG. DA BAHIA |
+| SANTO ESTEVAO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| SAO DESIDERIO | 29907000 | GERENCIA REG. EM BARREIRAS |
+| SAO DOMINGOS | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| SAO FELIX | 29000000 | SUPERINT. REG. DA BAHIA |
+| SAO FELIX DO CORIBE | 29907000 | GERENCIA REG. EM BARREIRAS |
+| SAO FELIPE | 29000000 | SUPERINT. REG. DA BAHIA |
+| SAO FRANCISCO DO CONDE | 29901000 | GERENCIA REG. EM CAMACARI |
+| SAO GABRIEL | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| SAO GONCALO DOS CAMPOS | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| SAO JOSE DA VITORIA | 29903000 | GERENCIA REG. EM ILHEUS |
+| SAO JOSE DO JACUIPE | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| SAO MIGUEL DAS MATAS | 29000000 | SUPERINT. REG. DA BAHIA |
+| SAO SEBASTIAO DO PASSE | 29901000 | GERENCIA REG. EM CAMACARI |
+| SAPEACU | 29000000 | SUPERINT. REG. DA BAHIA |
+| SATIRO DIAS | 29901000 | GERENCIA REG. EM CAMACARI |
+| SAUBARA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| SAUDE | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| SEABRA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| SEBASTIAO LARANJEIRAS | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| SENHOR DO BONFIM | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| SERRA DO RAMALHO | 29907000 | GERENCIA REG. EM BARREIRAS |
+| SENTO SE | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| SERRA DOURADA | 29907000 | GERENCIA REG. EM BARREIRAS |
+| SERRA PRETA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| SERRINHA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| SERROLANDIA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| SIMOES FILHO | 29901000 | GERENCIA REG. EM CAMACARI |
+| SITIO DO MATO | 29907000 | GERENCIA REG. EM BARREIRAS |
+| SITIO DO QUINTO | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| SOBRADINHO | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| SOUTO SOARES | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| TABOCAS DO BREJO VELHO | 29907000 | GERENCIA REG. EM BARREIRAS |
+| TANHACU | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| TANQUE NOVO | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| TANQUINHO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| TAPEROA | 29000000 | SUPERINT. REG. DA BAHIA |
+| TAPIRAMUTA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| TEIXEIRA DE FREITAS | 29906000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| TEODORO SAMPAIO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| TEOFILANDIA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| TEOLANDIA | 29000000 | SUPERINT. REG. DA BAHIA |
+| TERRA NOVA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| TREMEDAL | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| TUCANO | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| UAUA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| UBAIRA | 29000000 | SUPERINT. REG. DA BAHIA |
+| UBAITABA | 29903000 | GERENCIA REG. EM ILHEUS |
+| UBATA | 29903000 | GERENCIA REG. EM ILHEUS |
+| UIBAI | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| UMBURANAS | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| UNA | 29903000 | GERENCIA REG. EM ILHEUS |
+| URANDI | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| URUÇUCA | 29903000 | GERENCIA REG. EM ILHEUS |
+| UTINGA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| VALENCA | 29000000 | SUPERINT. REG. DA BAHIA |
+| VALENTE | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| VARZEA DA ROCA | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| VARZEA DO POCO | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| VARZEA NOVA | 29904000 | GERENCIA REG. EM JUAZEIRO |
+| VARZEDO | 29000000 | SUPERINT. REG. DA BAHIA |
+| VERA CRUZ | 29000000 | SUPERINT. REG. DA BAHIA |
+| VEREDA | 29906000 | GERENCIA REGIONAL EM EUNAPOLIS |
+| VITORIA DA CONQUISTA | 29905000 | GERENCIA REG. EM VITORIA DA CONQUISTA |
+| WAGNER | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |
+| WANDERLEY | 29907000 | GERENCIA REG. EM BARREIRAS |
+| WENCESLAU GUIMARAES | 29000000 | SUPERINT. REG. DA BAHIA |
+| XIQUE-XIQUE | 29902000 | GERENCIA REG. EM FEIRA DE SANTANA |

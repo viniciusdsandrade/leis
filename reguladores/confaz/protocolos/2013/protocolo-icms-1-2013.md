@@ -373,27 +373,194 @@ III – os §§ 1º, 2º e 5º da cláusula décima oitava.
 
 ## ANEXO I — VALE-EQUIPAMENTO EMISSOR DE CUPOM FISCAL
 
-<table><tr><td colspan="7">      <p>       Identificação do Fabricante ou Importador      </p>     </td>    </tr><tr><td colspan="7">      <p>       Razão social:      </p>     </td>    </tr><tr><td colspan="3">      <p>       CNPJ:      </p>     </td>     <td colspan="4">      <p>       Inscrição Estadual:      </p>     </td>    </tr><tr><td colspan="5">      <p>       Endereço:      </p>     </td>     <td colspan="2">      <p>       Nº:      </p>     </td>    </tr><tr><td colspan="2">      <p>       Bairro:      </p>     </td>     <td colspan="4">      <p>       Município:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Representante Legal do    Fabricante ou Importador      </p>     </td>    </tr><tr><td colspan="7">      <p>       Nome:      </p>     </td>    </tr><tr><td colspan="3">      <p>       CPF:      </p>     </td>     <td colspan="4">      <p>       Cargo:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Equipamento ECF      </p>     </td>    </tr><tr><td>      <p>       Tipo:      </p>     </td>     <td colspan="3">      <p>       Marca:      </p>     </td>     <td colspan="3">      <p>       Modelo:      </p>     </td>    </tr><tr><td colspan="7">      <p>       O fabricante ou importador acima identificado    autoriza a Secretaria de Estado da Fazenda do Estado    ......................................................, a trocar este    Vale-equipamento por um equipamento ECF de marca e modelo acima identificados    nos termos do disposto na cláusula quinta do                        Protocolo ICMS 41/06                      e obriga-se    a entregar outro equipamento ECF novo de mesma marca e modelo ao    estabelecimento onde a troca foi efetuada ou a ressarci-lo financeiramente,    caso a troca tenha sido efetuada junto a estabelecimento revendedor.      </p>     </td>    </tr><tr><td colspan="7">      <p>               </p><p></p>            <p>       Local e data:      </p>      <p>               </p><p></p>            <p>       Assinatura:      </p>      <p>               </p><p></p>           </td>    </tr><tr><td colspan="7">      <p>       Identificação do estabelecimento onde a troca    foi efetuada      </p>     </td>    </tr><tr><td colspan="7">      <p>       Razão social:      </p>     </td>    </tr><tr><td colspan="2">      <p>       CNPJ:      </p>     </td>     <td colspan="5">      <p>       Inscrição Estadual:      </p>     </td>    </tr><tr><td colspan="5">      <p>       Endereço:      </p>     </td>     <td colspan="2">      <p>       Nº:      </p>     </td>    </tr><tr><td colspan="2">      <p>       Bairro:      </p>     </td>     <td colspan="4">      <p>       Município:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="7">      <p>       A autoridade fiscal abaixo identificada declara    que recebeu o equipamento de mesmo tipo, marca e modelo a que se refere este    Vale-equipamento, com o seguinte número de fabricação:    ...............................      </p>     </td>    </tr><tr><td colspan="7">      <p>       Nome:      </p>     </td>    </tr><tr><td colspan="3">      <p>       Matrícula:      </p>     </td>     <td colspan="4">      <p>       CPF:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Cargo:      </p>     </td>    </tr><tr><td colspan="7">      <p>               </p><p></p>            <p>       Local e data:      </p>      <p>               </p><p></p>            <p>       Assinatura:      </p>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+<table>
+<tr><td colspan="7">Identificação do Fabricante ou Importador</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="3">CNPJ:</td><td colspan="4">Inscrição Estadual:</td></tr>
+<tr><td colspan="5">Endereço:</td><td colspan="2">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">Identificação do Representante Legal do Fabricante ou Importador</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo:</td></tr>
+<tr><td colspan="7">Identificação do Equipamento ECF</td></tr>
+<tr><td>Tipo:</td><td colspan="3">Marca:</td><td colspan="3">Modelo:</td></tr>
+<tr><td colspan="7">O fabricante ou importador acima identificado autoriza a Secretaria de Estado da Fazenda do Estado ......................................................, a trocar este Vale-equipamento por um equipamento ECF de marca e modelo acima identificados nos termos do disposto na cláusula quinta do Protocolo ICMS 41/06 e obriga-se a entregar outro equipamento ECF novo de mesma marca e modelo ao estabelecimento onde a troca foi efetuada ou a ressarci-lo financeiramente, caso a troca tenha sido efetuada junto a estabelecimento revendedor.</td></tr>
+<tr><td colspan="7">Local e data:<br>Assinatura:</td></tr>
+<tr><td colspan="7">Identificação do estabelecimento onde a troca foi efetuada</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="2">CNPJ:</td><td colspan="5">Inscrição Estadual:</td></tr>
+<tr><td colspan="5">Endereço:</td><td colspan="2">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">A autoridade fiscal abaixo identificada declara que recebeu o equipamento de mesmo tipo, marca e modelo a que se refere este Vale-equipamento, com o seguinte número de fabricação: ...............................</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">Matrícula:</td><td colspan="4">CPF:</td></tr>
+<tr><td colspan="7">Cargo:</td></tr>
+<tr><td colspan="7">Local e data:<br>Assinatura:</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO II — DECLARAÇÃO DO FABRICANTE OU IMPORTADOR
 
-<table><tr><td>      <p>              </p>     </td>     <td colspan="14">      <p>       Identificação do Fabricante ou Importador      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="14">      <p>       Razão social:      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="6">      <p>       CNPJ:      </p>     </td>     <td colspan="8">      <p>       Inscrição Estadual:      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="10">      <p>       Endereço:      </p>     </td>     <td colspan="4">      <p>       Nº:      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="5">      <p>       Bairro:      </p>     </td>     <td colspan="7">      <p>       Município:      </p>     </td>     <td colspan="2">      <p>       UF:      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="14">      <p>       Identificação do Representante Legal do    Fabricante ou Importador      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="14">      <p>       Nome:      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="6">      <p>       CPF:      </p>     </td>     <td colspan="8">      <p>       Cargo:      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="14">      <p>       Identificação do Equipamento ECF Analisado      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="2">      <p>       Tipo:      </p>     </td>     <td colspan="4">      <p>       Marca:      </p>     </td>     <td colspan="5">      <p>       Modelo:      </p>     </td>     <td colspan="3">      <p>       Versão:      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="14">      <p>       Identificação do Equipamento ECF de mesmo    Software e Hardware (OEM)      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="2">      <p>       Tipo:      </p>     </td>     <td colspan="4">      <p>       Marca:      </p>     </td>     <td colspan="5">      <p>       Modelo:      </p>     </td>     <td colspan="3">      <p>       Versão:      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="14">      <p>       Identificação do Órgão Técnico Credenciado que    emitiu o Certificado de Conformidade de Hardware, quando for o caso      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="14">      <p>       Denominação:      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="14">      <p>       CNPJ:      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="10">      <p>       Endereço:      </p>     </td>     <td colspan="4">      <p>       Nº:      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="5">      <p>       Bairro:      </p>     </td>     <td colspan="7">      <p>       Município:      </p>     </td>     <td colspan="2">      <p>       UF:      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="14">      <p>       Chave Pública da DLL do programa aplicativo    eECFc previsto no                        Ato COTEPE/ICMS 17/04                      (preencher    somente no caso de ECF sob                              a égide    dos                        Convênios ICMS 156/94                      ou                        85/01                      ):      </p>      <p>               </p><p></p>            <p>               </p><p></p>           </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="14">      <p>       O fabricante ou importador declara, para todos    os fins de direito e sob as penas da lei: a) que o equipamento acima    identificado foi fabricado observando as regras previstas na legislação    pertinente; b) que o ECF não possui recursos ou funções que possibilitem seu    funcionamento em desacordo com a legislação tributária; c) que os    programas-fonte e as rotinas a que se referem a alínea “a” e o item 7 da    alínea “b”, ambas do inciso III do “       <em>        caput       </em>       ”    da cláusula sétima e os programas-fonte a que se refere a alínea “a” do    inciso III do “       <em>        caput       </em>       ” da cláusula    vigésima terceira, ambas do                        Protocolo ICMS 41/06                      ,    correspondem com fidelidade ao software básico do ECF apresentado para    análise; d) que as informações prestadas são a expressão da verdade, que    dispõe dos elementos comprobatórios, e que assume o compromisso de mantê-los    à disposição das autoridades competentes enquanto houver equipamento em uso    no mercado.                                        </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="14">      <p>               </p><p></p>            <p>       Local e data:      </p>      <p>               </p><p></p>            <p>       Assinatura:      </p>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="14">      <p>       Reconhecimento da firma.      </p>     </td>    </tr><tr><td>      <p>              </p>     </td>     <td colspan="2">      <p>               </p><p></p>           </td>     <td colspan="3">      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td colspan="4">      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td colspan="2">      <p>               </p><p></p>           </td>    </tr><tr><td colspan="2">      <p>                       </p><p></p>                  </td>     <td colspan="2">      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>     <td colspan="3">      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>     <td colspan="4">      <p>                       </p><p></p>                  </td>     <td>      <p>              </p>     </td>    </tr><tr><td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>    </tr></table>
+<table>
+<tr><td></td><td colspan="14">Identificação do Fabricante ou Importador</td></tr>
+<tr><td></td><td colspan="14">Razão social:</td></tr>
+<tr><td></td><td colspan="6">CNPJ:</td><td colspan="8">Inscrição Estadual:</td></tr>
+<tr><td></td><td colspan="10">Endereço:</td><td colspan="4">Nº:</td></tr>
+<tr><td></td><td colspan="5">Bairro:</td><td colspan="7">Município:</td><td colspan="2">UF:</td></tr>
+<tr><td></td><td colspan="14">Identificação do Representante Legal do Fabricante ou Importador</td></tr>
+<tr><td></td><td colspan="14">Nome:</td></tr>
+<tr><td></td><td colspan="6">CPF:</td><td colspan="8">Cargo:</td></tr>
+<tr><td></td><td colspan="14">Identificação do Equipamento ECF Analisado</td></tr>
+<tr><td></td><td colspan="2">Tipo:</td><td colspan="4">Marca:</td><td colspan="5">Modelo:</td><td colspan="3">Versão:</td></tr>
+<tr><td></td><td colspan="14">Identificação do Equipamento ECF de mesmo Software e Hardware (OEM)</td></tr>
+<tr><td></td><td colspan="2">Tipo:</td><td colspan="4">Marca:</td><td colspan="5">Modelo:</td><td colspan="3">Versão:</td></tr>
+<tr><td></td><td colspan="14">Identificação do Órgão Técnico Credenciado que emitiu o Certificado de Conformidade de Hardware, quando for o caso</td></tr>
+<tr><td></td><td colspan="14">Denominação:</td></tr>
+<tr><td></td><td colspan="14">CNPJ:</td></tr>
+<tr><td></td><td colspan="10">Endereço:</td><td colspan="4">Nº:</td></tr>
+<tr><td></td><td colspan="5">Bairro:</td><td colspan="7">Município:</td><td colspan="2">UF:</td></tr>
+<tr><td></td><td colspan="14">Chave Pública da DLL do programa aplicativo eECFc previsto no Ato COTEPE/ICMS 17/04 (preencher somente no caso de ECF sob a égide dos Convênios ICMS 156/94 ou 85/01 ):</td></tr>
+<tr><td></td><td colspan="14">O fabricante ou importador declara, para todos os fins de direito e sob as penas da lei: a) que o equipamento acima identificado foi fabricado observando as regras previstas na legislação pertinente; b) que o ECF não possui recursos ou funções que possibilitem seu funcionamento em desacordo com a legislação tributária; c) que os programas-fonte e as rotinas a que se referem a alínea “a” e o item 7 da alínea “b”, ambas do inciso III do “ <em>caput</em> ” da cláusula sétima e os programas-fonte a que se refere a alínea “a” do inciso III do “ <em>caput</em> ” da cláusula vigésima terceira, ambas do Protocolo ICMS 41/06 , correspondem com fidelidade ao software básico do ECF apresentado para análise; d) que as informações prestadas são a expressão da verdade, que dispõe dos elementos comprobatórios, e que assume o compromisso de mantê-los à disposição das autoridades competentes enquanto houver equipamento em uso no mercado.</td></tr>
+<tr><td></td><td colspan="14">Local e data:<br>Assinatura:</td></tr>
+<tr><td></td><td colspan="14">Reconhecimento da firma.</td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="3"></td><td></td><td colspan="4"></td><td></td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2"></td><td colspan="2"></td><td></td><td colspan="3"></td><td></td><td></td><td colspan="4"></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO III — TERMO DE AUTENTICAÇÃO DE ARQUIVOS ELETRÔNICOS
 
-<table><tr><td colspan="7">      <p>       Identificação do Fabricante ou Importador      </p>     </td>    </tr><tr><td colspan="7">      <p>       Razão social:      </p>     </td>    </tr><tr><td colspan="3">      <p>       CNPJ:      </p>     </td>     <td colspan="4">      <p>       Inscrição Estadual:      </p>     </td>    </tr><tr><td colspan="4">      <p>       Endereço:      </p>     </td>     <td colspan="3">      <p>       Nº:      </p>     </td>    </tr><tr><td colspan="2">      <p>       Bairro:      </p>     </td>     <td colspan="4">      <p>       Município:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Representante Legal do    Fabricante ou Importador      </p>     </td>    </tr><tr><td colspan="7">      <p>       Nome:      </p>     </td>    </tr><tr><td colspan="3">      <p>       CPF:      </p>     </td>     <td colspan="4">      <p>       Cargo:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Equipamento ECF Analisado      </p>     </td>    </tr><tr><td>      <p>       Tipo:      </p>     </td>     <td colspan="2">      <p>       Marca:      </p>     </td>     <td colspan="2">      <p>       Modelo:      </p>     </td>     <td colspan="2">      <p>       Versão:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Equipamento ECF de mesmo    Software e Hardware (OEM)      </p>     </td>    </tr><tr><td>      <p>       Tipo:      </p>     </td>     <td colspan="2">      <p>       Marca:      </p>     </td>     <td colspan="2">      <p>       Modelo:      </p>     </td>     <td colspan="2">      <p>       Versão:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Órgão Técnico Credenciado que    emitiu o Certificado de Conformidade de Hardware, quando for o caso      </p>     </td>    </tr><tr><td colspan="7">      <p>       Denominação:      </p>     </td>    </tr><tr><td colspan="7">      <p>       CNPJ:      </p>     </td>    </tr><tr><td colspan="4">      <p>       Endereço:      </p>     </td>     <td colspan="3">      <p>       Nº:      </p>     </td>    </tr><tr><td colspan="2">      <p>       Bairro:      </p>     </td>     <td colspan="4">      <p>       Município:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="7">      <p>       O fabricante ou importador declara que efetuou a    autenticação eletrônica utilizando algoritmo com função hash de padrão    internacional, denominado MD5 (Message Digest-5) em conformidade com o    disposto no § 3º das cláusulas sétima e vigésima terceira do                        Protocolo ICMS 41/06                      , dos    arquivos eletrônicos apresentados para a análise, previstos nas alíneas “a” e    “b” do inciso III do       <em>        caput       </em>       da    cláusula sétima do                        Protocolo ICMS 41/06                      , no caso de    análise funcional inicial, ou dos arquivos eletrônicos previstos nas alíneas    “a” e “b” do inciso III e no inciso IV do       <em>        caput       </em>       da cláusula vigésima terceira do                        Protocolo ICMS 41/06                      , no caso de    análise funcional de revisão de software, e que a referida autenticação gerou    uma chave de 32 caracteres para cada arquivo autenticado, conforme abaixo    relacionado:      </p>      <p>               </p><p></p>            <p>       </p>      <p>               </p><p></p>            <p>               </p><p></p>            <p>                                           </p>     </td>    </tr><tr><td colspan="7">      <p>               </p><p></p>            <p>       Local e data:      </p>      <p>               </p><p></p>            <p>       Assinatura:      </p>      <p>               </p><p></p>           </td>    </tr><tr><td colspan="7">      <p>       Reconhecimento da firma.      </p>      <p>               </p><p></p>            <p>               </p><p></p>            <p>               </p><p></p>           </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+<table>
+<tr><td colspan="7">Identificação do Fabricante ou Importador</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="3">CNPJ:</td><td colspan="4">Inscrição Estadual:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">Identificação do Representante Legal do Fabricante ou Importador</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo:</td></tr>
+<tr><td colspan="7">Identificação do Equipamento ECF Analisado</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do Equipamento ECF de mesmo Software e Hardware (OEM)</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do Órgão Técnico Credenciado que emitiu o Certificado de Conformidade de Hardware, quando for o caso</td></tr>
+<tr><td colspan="7">Denominação:</td></tr>
+<tr><td colspan="7">CNPJ:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">O fabricante ou importador declara que efetuou a autenticação eletrônica utilizando algoritmo com função hash de padrão internacional, denominado MD5 (Message Digest-5) em conformidade com o disposto no § 3º das cláusulas sétima e vigésima terceira do Protocolo ICMS 41/06 , dos arquivos eletrônicos apresentados para a análise, previstos nas alíneas “a” e “b” do inciso III do <em>caput</em> da cláusula sétima do Protocolo ICMS 41/06 , no caso de análise funcional inicial, ou dos arquivos eletrônicos previstos nas alíneas “a” e “b” do inciso III e no inciso IV do <em>caput</em> da cláusula vigésima terceira do Protocolo ICMS 41/06 , no caso de análise funcional de revisão de software, e que a referida autenticação gerou uma chave de 32 caracteres para cada arquivo autenticado, conforme abaixo relacionado:</td></tr>
+<tr><td colspan="7">Local e data:<br>Assinatura:</td></tr>
+<tr><td colspan="7">Reconhecimento da firma.</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO IV — TERMO DE ENTREGA DE ECF PELO ÓRGÃO TÉCNICO CREDENCIADO
 
-<table><tr><td colspan="7">      <p>       Identificação do Fabricante ou Importador      </p>     </td>    </tr><tr><td colspan="7">      <p>       Razão social:      </p>     </td>    </tr><tr><td colspan="3">      <p>       CNPJ:      </p>     </td>     <td colspan="4">      <p>       Inscrição Estadual:      </p>     </td>    </tr><tr><td colspan="4">      <p>       Endereço:      </p>     </td>     <td colspan="3">      <p>       Nº:      </p>     </td>    </tr><tr><td colspan="2">      <p>       Bairro:      </p>     </td>     <td colspan="4">      <p>       Município:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Representante Legal do    Fabricante ou Importador      </p>     </td>    </tr><tr><td colspan="7">      <p>       Nome:      </p>     </td>    </tr><tr><td colspan="3">      <p>       CPF:      </p>     </td>     <td colspan="4">      <p>       Cargo:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Equipamento ECF Analisado      </p>     </td>    </tr><tr><td>      <p>       Tipo:      </p>     </td>     <td colspan="2">      <p>       Marca:      </p>     </td>     <td colspan="2">      <p>       Modelo:      </p>     </td>     <td colspan="2">      <p>       Versão:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Equipamento ECF de mesmo    Software e Hardware (OEM)      </p>     </td>    </tr><tr><td>      <p>       Tipo:      </p>     </td>     <td colspan="2">      <p>       Marca:      </p>     </td>     <td colspan="2">      <p>       Modelo:      </p>     </td>     <td colspan="2">      <p>       Versão:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Órgão Técnico Credenciado      </p>     </td>    </tr><tr><td colspan="7">      <p>       Denominação:      </p>     </td>    </tr><tr><td colspan="7">      <p>       CNPJ:      </p>     </td>    </tr><tr><td colspan="4">      <p>       Endereço:      </p>     </td>     <td colspan="3">      <p>       Nº:      </p>     </td>    </tr><tr><td colspan="2">      <p>       Bairro:      </p>     </td>     <td colspan="4">      <p>       Município:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do (s) Representante (s) Legal    (is) do Órgão Técnico Credenciado      </p>     </td>    </tr><tr><td colspan="7">      <p>       Nome:      </p>     </td>    </tr><tr><td colspan="3">      <p>       CPF:      </p>     </td>     <td colspan="4">      <p>       Cargo:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Nome:      </p>     </td>    </tr><tr><td colspan="3">      <p>       CPF:      </p>     </td>     <td colspan="4">      <p>       Cargo      </p>     </td>    </tr><tr><td colspan="7">      <p>       O Órgão Técnico Credenciado acima identificado,    de acordo com o disposto na alínea “f” do inciso II da cláusula oitava e na    alínea “i” do inciso II da cláusula décima do                        Protocolo ICMS 41/06                      , entrega ao    fabricante ou importador acima identificado os equipamentos ECF abaixo    relacionados devidamente lacrados, se for o caso.      </p>     </td>    </tr><tr><td colspan="7">      <p>       Assinaturas:      </p>      <p>               </p><p></p>           </td>    </tr><tr><td colspan="7">      <p>       Descrição dos Equipamentos ECF Entregues ao    Fabricante ou Importador      </p>     </td>    </tr><tr><td colspan="7">      <p>       Marca: .........................................    Modelo: ......................................... Versão:    ................................... Nº de    fabricação:....................................... Nºs dos lacres aplicados    no ECF (preencher somente no caso de ECF sob                              a égide dos Convênios ICMS 156/94 ou 85/01)                              : ...............................................      </p>     </td>    </tr><tr><td colspan="7">      <p>       Marca: .........................................    Modelo: ......................................... Versão:    ................................... Nº de    fabricação:....................................... Nºs dos lacres aplicados    no ECF (preencher somente no caso de ECF sob                              a égide dos Convênios ICMS 156/94 ou 85/01):    .................................................      </p>     </td>    </tr><tr><td colspan="7">      <p>       Marca: .........................................    Modelo: ......................................... Versão:    ................................... Nº de    fabricação:....................................... Nºs dos lacres aplicados    no ECF (preencher somente no caso de ECF sob                              a égide dos Convênios ICMS 156/94 ou 85/01):    .....................................................      </p>     </td>    </tr><tr><td colspan="7">      <p>       O fabricante ou importador declara que recebeu    do Órgão Técnico Credenciado os equipamentos ECF acima identificados e que os    encaminhará devidamente lacrados, se for o caso, com os lacres acima    relacionados, para realização de análise funcional nos termos do disposto no                        Protocolo ICMS 41/06                      .      </p>     </td>    </tr><tr><td colspan="7">      <p>       Local e data:      </p>      <p>               </p><p></p>            <p>       Assinatura:      </p>     </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+<table>
+<tr><td colspan="7">Identificação do Fabricante ou Importador</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="3">CNPJ:</td><td colspan="4">Inscrição Estadual:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">Identificação do Representante Legal do Fabricante ou Importador</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo:</td></tr>
+<tr><td colspan="7">Identificação do Equipamento ECF Analisado</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do Equipamento ECF de mesmo Software e Hardware (OEM)</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do Órgão Técnico Credenciado</td></tr>
+<tr><td colspan="7">Denominação:</td></tr>
+<tr><td colspan="7">CNPJ:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">Identificação do (s) Representante (s) Legal (is) do Órgão Técnico Credenciado</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo:</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo</td></tr>
+<tr><td colspan="7">O Órgão Técnico Credenciado acima identificado, de acordo com o disposto na alínea “f” do inciso II da cláusula oitava e na alínea “i” do inciso II da cláusula décima do Protocolo ICMS 41/06 , entrega ao fabricante ou importador acima identificado os equipamentos ECF abaixo relacionados devidamente lacrados, se for o caso.</td></tr>
+<tr><td colspan="7">Assinaturas:</td></tr>
+<tr><td colspan="7">Descrição dos Equipamentos ECF Entregues ao Fabricante ou Importador</td></tr>
+<tr><td colspan="7">Marca: ......................................... Modelo: ......................................... Versão: ................................... Nº de fabricação:....................................... Nºs dos lacres aplicados no ECF (preencher somente no caso de ECF sob a égide dos Convênios ICMS 156/94 ou 85/01) : ...............................................</td></tr>
+<tr><td colspan="7">Marca: ......................................... Modelo: ......................................... Versão: ................................... Nº de fabricação:....................................... Nºs dos lacres aplicados no ECF (preencher somente no caso de ECF sob a égide dos Convênios ICMS 156/94 ou 85/01): .................................................</td></tr>
+<tr><td colspan="7">Marca: ......................................... Modelo: ......................................... Versão: ................................... Nº de fabricação:....................................... Nºs dos lacres aplicados no ECF (preencher somente no caso de ECF sob a égide dos Convênios ICMS 156/94 ou 85/01): .....................................................</td></tr>
+<tr><td colspan="7">O fabricante ou importador declara que recebeu do Órgão Técnico Credenciado os equipamentos ECF acima identificados e que os encaminhará devidamente lacrados, se for o caso, com os lacres acima relacionados, para realização de análise funcional nos termos do disposto no Protocolo ICMS 41/06 .</td></tr>
+<tr><td colspan="7">Local e data:<br>Assinatura:</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO V — TERMO DE ENTREGA DE DOCUMENTOS PELO ÓRGÃO TÉCNICO CREDENCIADO
 
-<table><tr><td colspan="7">      <p>       Identificação do Fabricante ou Importador      </p>     </td>    </tr><tr><td colspan="7">      <p>       Razão social:      </p>     </td>    </tr><tr><td colspan="3">      <p>       CNPJ:      </p>     </td>     <td colspan="4">      <p>       Inscrição Estadual:      </p>     </td>    </tr><tr><td colspan="4">      <p>       Endereço:      </p>     </td>     <td colspan="3">      <p>       Nº:      </p>     </td>    </tr><tr><td colspan="2">      <p>       Bairro:      </p>     </td>     <td colspan="4">      <p>       Município:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Representante Legal do    Fabricante ou Importador      </p>     </td>    </tr><tr><td colspan="7">      <p>       Nome:      </p>     </td>    </tr><tr><td colspan="3">      <p>       CPF:      </p>     </td>     <td colspan="4">      <p>       Cargo:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Equipamento ECF Analisado      </p>     </td>    </tr><tr><td>      <p>       Tipo:      </p>     </td>     <td colspan="2">      <p>       Marca:      </p>     </td>     <td colspan="2">      <p>       Modelo:      </p>     </td>     <td colspan="2">      <p>       Versão:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Equipamento ECF de mesmo    Software e Hardware (OEM)      </p>     </td>    </tr><tr><td>      <p>       Tipo:      </p>     </td>     <td colspan="2">      <p>       Marca:      </p>     </td>     <td colspan="2">      <p>       Modelo:      </p>     </td>     <td colspan="2">      <p>       Versão:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Órgão Técnico Credenciado      </p>     </td>    </tr><tr><td colspan="7">      <p>       Denominação:      </p>     </td>    </tr><tr><td colspan="7">      <p>       CNPJ:      </p>     </td>    </tr><tr><td colspan="4">      <p>       Endereço:      </p>     </td>     <td colspan="3">      <p>       Nº:      </p>     </td>    </tr><tr><td colspan="2">      <p>       Bairro:      </p>     </td>     <td colspan="4">      <p>       Município:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do (s) Representante (s) Legal    (is) do Órgão Técnico Credenciado      </p>     </td>    </tr><tr><td colspan="7">      <p>       Nome:      </p>     </td>    </tr><tr><td colspan="3">      <p>       CPF:      </p>     </td>     <td colspan="4">      <p>       Cargo:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Nome:      </p>     </td>    </tr><tr><td colspan="3">      <p>       CPF:      </p>     </td>     <td colspan="4">      <p>       Cargo      </p>     </td>    </tr><tr><td colspan="7">      <p>       O Órgão Técnico Credenciado acima identificado,    de acordo com o disposto na alínea “g” do inciso II da cláusula oitava e na    alínea “j” do inciso II da cláusula décima do                        Protocolo ICMS 41/06                      , entrega ao    fabricante ou importador acima identificado os envelopes de segurança abaixo    relacionados devidamente lacrados.      </p>     </td>    </tr><tr><td colspan="7">      <p>               </p><p></p>            <p>       Assinaturas:      </p>      <p>               </p><p></p>           </td>    </tr><tr><td colspan="7">      <p>       Descrição dos Envelopes de Segurança Entregues    ao Fabricante ou Importador      </p>     </td>    </tr><tr><td colspan="7">      <p>       Envelope de segurança identificado como Env.(A) de    número .........................., contendo TODA a documentação relacionada    no inciso III da cláusula sétima do                        Protocolo ICMS 41/06                      .      </p>     </td>    </tr><tr><td colspan="7">      <p>       Envelope de segurança identificado como Env.(B)    de número .........................., contendo TODA a documentação    relacionada no inciso IV da cláusula sétima do                        Protocolo ICMS 41/06                      .      </p>     </td>    </tr><tr><td colspan="7">      <p>       O fabricante ou importador declara que recebeu    do Órgão Técnico Credenciado os envelopes de segurança acima identificados e    que os encaminhará devidamente lacrados para realização de análise funcional    nos termos do disposto no                        Protocolo ICMS 41/06                      .      </p>     </td>    </tr><tr><td colspan="7">      <p>       Local e data:      </p>      <p>               </p><p></p>            <p>       Assinatura:      </p>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>            <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+<table>
+<tr><td colspan="7">Identificação do Fabricante ou Importador</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="3">CNPJ:</td><td colspan="4">Inscrição Estadual:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">Identificação do Representante Legal do Fabricante ou Importador</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo:</td></tr>
+<tr><td colspan="7">Identificação do Equipamento ECF Analisado</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do Equipamento ECF de mesmo Software e Hardware (OEM)</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do Órgão Técnico Credenciado</td></tr>
+<tr><td colspan="7">Denominação:</td></tr>
+<tr><td colspan="7">CNPJ:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">Identificação do (s) Representante (s) Legal (is) do Órgão Técnico Credenciado</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo:</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo</td></tr>
+<tr><td colspan="7">O Órgão Técnico Credenciado acima identificado, de acordo com o disposto na alínea “g” do inciso II da cláusula oitava e na alínea “j” do inciso II da cláusula décima do Protocolo ICMS 41/06 , entrega ao fabricante ou importador acima identificado os envelopes de segurança abaixo relacionados devidamente lacrados.</td></tr>
+<tr><td colspan="7">Assinaturas:</td></tr>
+<tr><td colspan="7">Descrição dos Envelopes de Segurança Entregues ao Fabricante ou Importador</td></tr>
+<tr><td colspan="7">Envelope de segurança identificado como Env.(A) de número .........................., contendo TODA a documentação relacionada no inciso III da cláusula sétima do Protocolo ICMS 41/06 .</td></tr>
+<tr><td colspan="7">Envelope de segurança identificado como Env.(B) de número .........................., contendo TODA a documentação relacionada no inciso IV da cláusula sétima do Protocolo ICMS 41/06 .</td></tr>
+<tr><td colspan="7">O fabricante ou importador declara que recebeu do Órgão Técnico Credenciado os envelopes de segurança acima identificados e que os encaminhará devidamente lacrados para realização de análise funcional nos termos do disposto no Protocolo ICMS 41/06 .</td></tr>
+<tr><td colspan="7">Local e data:<br>Assinatura:</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO VII — DECLARAÇÃO DO FABRICANTE OU IMPORTADOR
 
-<table><tr><td colspan="7">      <p>       Identificação do Fabricante ou Importador      </p>     </td>    </tr><tr><td colspan="7">      <p>       Razão social:      </p>     </td>    </tr><tr><td colspan="3">      <p>       CNPJ:      </p>     </td>     <td colspan="4">      <p>       Inscrição Estadual:      </p>     </td>    </tr><tr><td colspan="4">      <p>       Endereço:      </p>     </td>     <td colspan="3">      <p>       Nº:      </p>     </td>    </tr><tr><td colspan="2">      <p>       Bairro:      </p>     </td>     <td colspan="4">      <p>       Município:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Representante Legal do    Fabricante ou Importador      </p>     </td>    </tr><tr><td colspan="7">      <p>       Nome:      </p>     </td>    </tr><tr><td colspan="3">      <p>       CPF:      </p>     </td>     <td colspan="4">      <p>       Cargo:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Equipamento ECF Analisado      </p>     </td>    </tr><tr><td>      <p>       Tipo:      </p>     </td>     <td colspan="2">      <p>       Marca:      </p>     </td>     <td colspan="2">      <p>       Modelo:      </p>     </td>     <td colspan="2">      <p>       Versão:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Equipamento ECF de mesmo    Software e Hardware (OEM)      </p>     </td>    </tr><tr><td>      <p>       Tipo:      </p>     </td>     <td colspan="2">      <p>       Marca:      </p>     </td>     <td colspan="2">      <p>       Modelo:      </p>     </td>     <td colspan="2">      <p>       Versão:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Identificação do Órgão Técnico Credenciado      </p>     </td>    </tr><tr><td colspan="7">      <p>       Denominação:      </p>     </td>    </tr><tr><td colspan="7">      <p>       CNPJ:      </p>     </td>    </tr><tr><td colspan="4">      <p>       Endereço:      </p>     </td>     <td colspan="3">      <p>       Nº:      </p>     </td>    </tr><tr><td colspan="2">      <p>       Bairro:      </p>     </td>     <td colspan="4">      <p>       Município:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="7">      <p>       O fabricante ou importador acima identificado    declara, nos termos do § 2º da cláusula décima sexta do                        Protocolo ICMS 41/06                      , que durante    os procedimentos de análise funcional foi constatado erro ou desconformidade    cujo ajuste implicará em modificação no hardware do ECF.      </p>     </td>    </tr><tr><td colspan="7">      <p>               </p><p></p>            <p>       Assinatura:      </p>      <p>               </p><p></p>           </td>    </tr><tr><td colspan="7">      <p>       Representantes do                        Protocolo ICMS 41/06                      na Análise    Funcional      </p>     </td>    </tr><tr><td colspan="7">      <p>       Coordenador Operacional      </p>     </td>    </tr><tr><td colspan="6">      <p>       Nome:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Analisadores      </p>     </td>    </tr><tr><td colspan="6">      <p>       Nome:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="6">      <p>       Nome:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="6">      <p>       Nome:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="6">      <p>       Nome:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="6">      <p>       Nome:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="7">      <p>       Ajuste necessário      </p>     </td>    </tr><tr><td colspan="7">      <p>               </p><p></p>            <p>               </p><p></p>            <p>               </p><p></p>            <p>               </p><p></p>           </td>    </tr><tr><td colspan="7">      <p>       Local e data da análise:      </p>      <p>               </p><p></p>            <p>       Assinatura do Coordenador Operacional:      </p>     </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+<table>
+<tr><td colspan="7">Identificação do Fabricante ou Importador</td></tr>
+<tr><td colspan="7">Razão social:</td></tr>
+<tr><td colspan="3">CNPJ:</td><td colspan="4">Inscrição Estadual:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">Identificação do Representante Legal do Fabricante ou Importador</td></tr>
+<tr><td colspan="7">Nome:</td></tr>
+<tr><td colspan="3">CPF:</td><td colspan="4">Cargo:</td></tr>
+<tr><td colspan="7">Identificação do Equipamento ECF Analisado</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do Equipamento ECF de mesmo Software e Hardware (OEM)</td></tr>
+<tr><td>Tipo:</td><td colspan="2">Marca:</td><td colspan="2">Modelo:</td><td colspan="2">Versão:</td></tr>
+<tr><td colspan="7">Identificação do Órgão Técnico Credenciado</td></tr>
+<tr><td colspan="7">Denominação:</td></tr>
+<tr><td colspan="7">CNPJ:</td></tr>
+<tr><td colspan="4">Endereço:</td><td colspan="3">Nº:</td></tr>
+<tr><td colspan="2">Bairro:</td><td colspan="4">Município:</td><td>UF:</td></tr>
+<tr><td colspan="7">O fabricante ou importador acima identificado declara, nos termos do § 2º da cláusula décima sexta do Protocolo ICMS 41/06 , que durante os procedimentos de análise funcional foi constatado erro ou desconformidade cujo ajuste implicará em modificação no hardware do ECF.</td></tr>
+<tr><td colspan="7">Assinatura:</td></tr>
+<tr><td colspan="7">Representantes do Protocolo ICMS 41/06 na Análise Funcional</td></tr>
+<tr><td colspan="7">Coordenador Operacional</td></tr>
+<tr><td colspan="6">Nome:</td><td>UF:</td></tr>
+<tr><td colspan="7">Analisadores</td></tr>
+<tr><td colspan="6">Nome:</td><td>UF:</td></tr>
+<tr><td colspan="6">Nome:</td><td>UF:</td></tr>
+<tr><td colspan="6">Nome:</td><td>UF:</td></tr>
+<tr><td colspan="6">Nome:</td><td>UF:</td></tr>
+<tr><td colspan="6">Nome:</td><td>UF:</td></tr>
+<tr><td colspan="7">Ajuste necessário</td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="7">Local e data da análise:<br>Assinatura do Coordenador Operacional:</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO VIII — TERMO DESCRITIVO FUNCIONAL
 
@@ -401,83 +568,191 @@ Os representantes das unidades federadas signatárias do Protocolo ICMS 41/06 me
 
 1\. TERMO DESCRITIVO FUNCIONAL:
 
-<table><tr><td>      <p>       NÚMERO      </p>     </td>     <td>      <p>       DATA DA EMISSÃO      </p>     </td>     <td>      <p>       FINALIDADE (Análise Inicial ou de Revisão)      </p>     </td>     <td>      <p>       LEGISLAÇÃO APLICÁVEL      </p>     </td>     <td>      <p>       LAUDO DA ANÁLISE ESTRUTURAL (quando exigível)    (número e órgão técnico emitente)      </p>     </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+| NÚMERO | DATA DA EMISSÃO | FINALIDADE (Análise Inicial ou de Revisão) | LEGISLAÇÃO APLICÁVEL | LAUDO DA ANÁLISE ESTRUTURAL (quando exigível) (número e órgão técnico emitente) |
+| --- | --- | --- | --- | --- |
 
 2\. IDENTIFICAÇÃO DO EQUIPAMENTO E DO SOFTWARE BÁSICO:
 
-<table><tr><td colspan="3">      <p>       EQUIPAMENTO      </p>     </td>     <td colspan="3">      <p>       SOFTWARE BÁSICO      </p>     </td>    </tr><tr><td>      <p>       TIPO      </p>     </td>     <td>      <p>       MARCA      </p>     </td>     <td>      <p>       MODELO      </p>     </td>     <td>      <p>       VERSÃO      </p>     </td>     <td>      <p>       CHECKSUM      </p>     </td>     <td>      <p>       DISPOSITIVO      </p>     </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td colspan="6">      <p>       O CÓDIGO NACIONAL DE IDENTIFICAÇÃO DE    EQUIPAMENTO ECF (CNIEE) PARA ESTE MODELO E VERSÃO DE SOFTWARE BÁSICO É:    XX.XX.XX      </p>     </td>    </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>TIPO</td><td>MARCA</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>DISPOSITIVO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="6">O CÓDIGO NACIONAL DE IDENTIFICAÇÃO DE EQUIPAMENTO ECF (CNIEE) PARA ESTE MODELO E VERSÃO DE SOFTWARE BÁSICO É: XX.XX.XX</td></tr>
+</table>
 
 2.1. IDENTIFICAÇÃO E CODIFICAÇÃO DO NÚMERO DE FABRICAÇÃO DO EQUIPAMENTO:
 
-<table><tr><td>      <p>       FORMATAÇAO GERAL:      </p>      <p>       FFMMAALLLLLLLLLLLLLL      </p>     </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>               FF (COD. FABRICANTE):        </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>    </tr><tr><td>      <p>               MM (MODELO):        </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>    </tr><tr><td>      <p>       AA      </p>     </td>     <td>      <p>       ANO DE FABRICAÇÃO DO EQUIPAMENTO      </p>     </td>    </tr><tr><td>      <p>       LLLLLLLLLLLLLL      </p>     </td>     <td>      <p>       Caracteres seqüenciais livres atribuídos pelo    fabricante      </p>     </td>    </tr></table>
+| FORMATAÇAO GERAL:<br>FFMMAALLLLLLLLLLLLLL |  |
+| --- | --- |
+| FF (COD. FABRICANTE): |  |
+| MM (MODELO): |  |
+| AA | ANO DE FABRICAÇÃO DO EQUIPAMENTO |
+| LLLLLLLLLLLLLL | Caracteres seqüenciais livres atribuídos pelo fabricante |
 
 3\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>      <p>       RAZÃO SOCIAL      </p>     </td>     <td>      <p>       CNPJ      </p>     </td>     <td>      <p>       INSCRIÇÃO ESTADUAL (NO ESTADO DE LOCALIZAÇÃO)      </p>     </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+| RAZÃO SOCIAL | CNPJ | INSCRIÇÃO ESTADUAL (NO ESTADO DE LOCALIZAÇÃO) |
+| --- | --- | --- |
 
 4\. OPERAÇÕES DE CANCELAMENTOS:
 
-<table><tr><td colspan="14">      <p>       CANCELAMENTOS      </p>     </td>    </tr><tr><td colspan="2">      <p>       ITEM      </p>     </td>     <td colspan="2">      <p>       CUPOM EMITIDO      </p>     </td>     <td colspan="2">      <p>       CUPOM EM EMISSÃO      </p>     </td>     <td colspan="2">      <p>       OPERAÇÃO ACRESC. ITEM      </p>     </td>     <td colspan="2">      <p>       OPERAÇAO DESCONTO ITEM      </p>     </td>     <td colspan="2">      <p>       OPERAÇÃO ACRESC. SUBTOTAL      </p>     </td>     <td colspan="2">      <p>       OPERAÇÃO DESCONTO SUBTOTAL      </p>     </td>    </tr><tr><td>      <p>               ICMS        </p><p></p>                  </td>     <td>      <p>               ISSQN        </p><p></p>                  </td>     <td>      <p>               ICMS        </p><p></p>                  </td>     <td>      <p>               ISSQN        </p><p></p>                  </td>     <td>      <p>               ICMS        </p><p></p>                  </td>     <td>      <p>               ISSQN        </p><p></p>                  </td>     <td>      <p>               ICMS        </p><p></p>                  </td>     <td>      <p>               ISSQN        </p><p></p>                  </td>     <td>      <p>               ISSQN        </p><p></p>                  </td>     <td>      <p>               ICMS        </p><p></p>                  </td>     <td>      <p>               ISSQN        </p><p></p>                  </td>     <td>      <p>               ICMS        </p><p></p>                  </td>     <td>      <p>       ICMS      </p>     </td>     <td>      <p>       ISSQN      </p>     </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+<table>
+<tr><td colspan="14">CANCELAMENTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">CUPOM EMITIDO</td><td colspan="2">CUPOM EM EMISSÃO</td><td colspan="2">OPERAÇÃO ACRESC. ITEM</td><td colspan="2">OPERAÇAO DESCONTO ITEM</td><td colspan="2">OPERAÇÃO ACRESC. SUBTOTAL</td><td colspan="2">OPERAÇÃO DESCONTO SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 5\. OPERAÇÕES DE ACRÉSCIMOS E DESCONTOS:
 
-<table><tr><td colspan="4">      <p>       ACRÉSCIMOS      </p>     </td>     <td colspan="4">      <p>       DESCONTOS      </p>     </td>    </tr><tr><td colspan="2">      <p>       ITEM      </p>     </td>     <td colspan="2">      <p>               SUBTOTAL        </p><p></p>                  </td>     <td colspan="2">      <p>               ITEM        </p><p></p>                  </td>     <td colspan="2">      <p>               SUBTOTAL        </p><p></p>                  </td>    </tr><tr><td>      <p>               ICMS        </p><p></p>                  </td>     <td>      <p>               ISSQN        </p><p></p>                  </td>     <td>      <p>               ICMS        </p><p></p>                  </td>     <td>      <p>               ISSQN        </p><p></p>                  </td>     <td>      <p>               ICMS        </p><p></p>                  </td>     <td>      <p>               ISSQN        </p><p></p>                  </td>     <td>      <p>               ICMS        </p><p></p>                  </td>     <td>      <p>       ISSQN      </p>     </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+<table>
+<tr><td colspan="4">ACRÉSCIMOS</td><td colspan="4">DESCONTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 6\. TOTALIZADORES:
 
-<table><tr><td>      <p>       DENOMINAÇÃO      </p>     </td>     <td>      <p>       QTDE      </p>     </td>     <td>      <p>       IDENTIFICAÇÃO TEXTUAL      </p>     </td>    </tr><tr><td>      <p>       Totalizador Geral      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Venda Bruta Diária      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Cancelamento de ICMS      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Cancelamento de ISSQN      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Desconto ICMS      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Desconto ISSQN      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Geral de ISSQN      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Venda Líquida Diária      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Acréscimo ICMS      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Acréscimo ISSQN      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Isento do ICMS      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Substituição Tributária do ICMS      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Não Incidência do ICMS      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Tributados, programáveis para o ICMS ou para o    ISSQN      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Meios de pagamento      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Comprovante Não Fiscal Não-Vinculado      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Relatório Gerencial      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Isento do ISSQN      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Substituição Tributária do ISSQN      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Não Incidência do ISSQN      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Cancelamento Não Fiscal      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Acréscimo Não Fiscal      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Desconto Não Fiscal      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+| DENOMINAÇÃO | QTDE | IDENTIFICAÇÃO TEXTUAL |
+| --- | --- | --- |
+| Totalizador Geral |  |  |
+| Venda Bruta Diária |  |  |
+| Cancelamento de ICMS |  |  |
+| Cancelamento de ISSQN |  |  |
+| Desconto ICMS |  |  |
+| Desconto ISSQN |  |  |
+| Geral de ISSQN |  |  |
+| Venda Líquida Diária |  |  |
+| Acréscimo ICMS |  |  |
+| Acréscimo ISSQN |  |  |
+| Isento do ICMS |  |  |
+| Substituição Tributária do ICMS |  |  |
+| Não Incidência do ICMS |  |  |
+| Tributados, programáveis para o ICMS ou para o ISSQN |  |  |
+| Meios de pagamento |  |  |
+| Comprovante Não Fiscal Não-Vinculado |  |  |
+| Relatório Gerencial |  |  |
+| Isento do ISSQN |  |  |
+| Substituição Tributária do ISSQN |  |  |
+| Não Incidência do ISSQN |  |  |
+| Cancelamento Não Fiscal |  |  |
+| Acréscimo Não Fiscal |  |  |
+| Desconto Não Fiscal |  |  |
 
 7\. CONTADORES:
 
-<table><tr><td>      <p>       DENOMINAÇÃO      </p>     </td>     <td>      <p>       SIGLA      </p>     </td>     <td>      <p>       IDENTIFICAÇÃO TEXTUAL      </p>     </td>    </tr><tr><td>      <p>       Contador de Reinício de Operação      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Contador de Reduções Z      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Contador de Ordem de Operação      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Contador Geral de Operação Não-Fiscal      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Contador de Cupom Fiscal      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Contador Geral de Relatório Gerencial      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Contador Geral de Operação Não-Fiscal Cancelada      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Contador de Cupom Fiscal Cancelado      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Contadores Específicos de Operações Não-Fiscais      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Contadores Específicos de Relatórios Gerenciais      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Contador de Comprovante de Crédito ou Débito      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Contador de Fita-detalhe      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+| DENOMINAÇÃO | SIGLA | IDENTIFICAÇÃO TEXTUAL |
+| --- | --- | --- |
+| Contador de Reinício de Operação |  |  |
+| Contador de Reduções Z |  |  |
+| Contador de Ordem de Operação |  |  |
+| Contador Geral de Operação Não-Fiscal |  |  |
+| Contador de Cupom Fiscal |  |  |
+| Contador Geral de Relatório Gerencial |  |  |
+| Contador Geral de Operação Não-Fiscal Cancelada |  |  |
+| Contador de Cupom Fiscal Cancelado |  |  |
+| Contadores Específicos de Operações Não-Fiscais |  |  |
+| Contadores Específicos de Relatórios Gerenciais |  |  |
+| Contador de Comprovante de Crédito ou Débito |  |  |
+| Contador de Fita-detalhe |  |  |
 
 8\. INDICADORES:
 
-<table><tr><td>      <p>       DENOMINAÇÃO      </p>     </td>     <td>      <p>       SIGLA      </p>     </td>     <td>      <p>       IDENTIFICAÇÃO TEXTUAL      </p>     </td>    </tr><tr><td>      <p>       Número de Ordem Seqüencial do ECF      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Número de Comprovantes de Crédito ou Débito Não    Emitidos      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Tempo Emitindo Documento Fiscal      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Tempo Operacional      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Operador      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       Loja      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+| DENOMINAÇÃO | SIGLA | IDENTIFICAÇÃO TEXTUAL |
+| --- | --- | --- |
+| Número de Ordem Seqüencial do ECF |  |  |
+| Número de Comprovantes de Crédito ou Débito Não Emitidos |  |  |
+| Tempo Emitindo Documento Fiscal |  |  |
+| Tempo Operacional |  |  |
+| Operador |  |  |
+| Loja |  |  |
 
 9\. SIMBOLO INDICADOR DE ACUMULAÇÃO DE VALOR NO TOTALIZADOR GERAL (GT):
 
-<table><tr><td>      <p>       SÍMBOLO      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>       LOCAL DE IMPRESSÃO NO CUPOM FISCAL:      </p>     </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+| SÍMBOLO | LOCAL DE IMPRESSÃO NO CUPOM FISCAL: |
+| --- | --- |
 
 10\. CARACTERÍSTICAS DO EQUIPAMENTO CONFERIDAS PELO HARDWARE:
 
 10.1. SISTEMA DE LACRAÇÃO:
 
-<table><tr><td>      <p>       QTDE DE LACRES      </p>     </td>     <td>      <p>       LOCAL DE INSTALAÇÃO      </p>     </td>    </tr><tr><td>      <p>       EXTERNO      </p>     </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       INTERNO      </p>     </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+| QTDE DE LACRES | LOCAL DE INSTALAÇÃO |
+| --- | --- |
+| EXTERNO |  |
+| INTERNO |  |
 
 10.2. PLAQUETA DE IDENTIFICAÇÃO:
 
-<table><tr><td>      <p>       MATERIAL      </p>     </td>     <td>      <p>       FIXAÇÃO      </p>     </td>     <td>      <p>       LOCALIZAÇÃO      </p>     </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+| MATERIAL | FIXAÇÃO | LOCALIZAÇÃO |
+| --- | --- | --- |
 
 10.3. MECANISMO IMPRESSOR:
 
-<table><tr><td>      <p>       MARCA      </p>     </td>     <td>      <p>       MODELO      </p>     </td>     <td>      <p>       TIPO      </p>     </td>     <td>      <p>       COLUNAS      </p>     </td>     <td>      <p>       ALIMENTAÇÃO DE PAPEL      </p>     </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td colspan="5">      <p>       Observação:      </p>     </td>    </tr></table>
+<table>
+<tr><td>MARCA</td><td>MODELO</td><td>TIPO</td><td>COLUNAS</td><td>ALIMENTAÇÃO DE PAPEL</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">Observação:</td></tr>
+</table>
 
 10.4. MEMÓRIA FISCAL:
 
-<table><tr><td>      <p>       TIPO DE DISPOSITIVO      </p>     </td>     <td>      <p>       IDENTIFICAÇÃO      </p>     </td>     <td>      <p>       CAPACIDADE      </p>     </td>     <td>      <p>       RECEPTÁCULO ADICIONAL      </p>     </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td colspan="4">      <p>       Observação:      </p>     </td>    </tr></table>
+<table>
+<tr><td>TIPO DE DISPOSITIVO</td><td>IDENTIFICAÇÃO</td><td>CAPACIDADE</td><td>RECEPTÁCULO ADICIONAL</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Observação:</td></tr>
+</table>
 
 10.5. MEMÓRIA DE FITA DETALHE:
 
-<table><tr><td>      <p>       TIPO DE DISPOSITIVO      </p>     </td>     <td>      <p>       IDENTIFICAÇÃO      </p>     </td>     <td>      <p>       CAPACIDADE      </p>     </td>     <td>      <p>       RECEPTÁCULO ADICIONAL      </p>     </td>     <td>      <p>       TIPO DE FIXAÇÃO      </p>     </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td colspan="5">      <p>       Observação:      </p>     </td>    </tr></table>
+<table>
+<tr><td>TIPO DE DISPOSITIVO</td><td>IDENTIFICAÇÃO</td><td>CAPACIDADE</td><td>RECEPTÁCULO ADICIONAL</td><td>TIPO DE FIXAÇÃO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">Observação:</td></tr>
+</table>
 
 10.6. PORTAS:
 
 10.6.1. PLACA CONTROLADORA FISCAL:
 
-<table><tr><td>      <p>       IDENT.      </p>     </td>     <td>      <p>       LOCAL      </p>     </td>     <td>      <p>       FUNÇÃO      </p>     </td>    </tr><tr><td>      <p>               CN1        </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>    </tr><tr><td>      <p>               CN2        </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>    </tr><tr><td>      <p>               CN3        </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>    </tr><tr><td>      <p>               CN4        </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>    </tr><tr><td>      <p>               CN5        </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>    </tr><tr><td>      <p>               J1        </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>    </tr><tr><td>      <p>       J2      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       J3      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td>      <p>       J4      </p>     </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr></table>
+| IDENT. | LOCAL | FUNÇÃO |
+| --- | --- | --- |
+| CN1 |  |  |
+| CN2 |  |  |
+| CN3 |  |  |
+| CN4 |  |  |
+| CN5 |  |  |
+| J1 |  |  |
+| J2 |  |  |
+| J3 |  |  |
+| J4 |  |  |
 
 11\. DISPOSIÇÕES GERAIS:
 
-<table><tr><td>      <p>       </p>     </td>    </tr></table>
-
 12\. REPRESENTANTES DAS UNIDADES FEDERADAS SIGNATÁRIAS DO PROTOCOLO ICMS 41/06 INTEGRANTES DA EQUIPE DE ANÁLISE FUNCIONAL:
 
-<table><tr><td colspan="2">      <p>       COORDENADOR OPERACIONAL      </p>     </td>    </tr><tr><td>      <p>       NOME:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td colspan="2">      <p>       DEMAIS INTEGRANTES DA EQUIPE DE ANÁLISE      </p>     </td>    </tr><tr><td>      <p>       NOME:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td>      <p>       NOME:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td>      <p>       NOME:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td>      <p>       NOME:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr><tr><td>      <p>       NOME:      </p>     </td>     <td>      <p>       UF:      </p>     </td>    </tr></table>
+<table>
+<tr><td colspan="2">COORDENADOR OPERACIONAL</td></tr>
+<tr><td>NOME:</td><td>UF:</td></tr>
+<tr><td colspan="2">DEMAIS INTEGRANTES DA EQUIPE DE ANÁLISE</td></tr>
+<tr><td>NOME:</td><td>UF:</td></tr>
+<tr><td>NOME:</td><td>UF:</td></tr>
+<tr><td>NOME:</td><td>UF:</td></tr>
+<tr><td>NOME:</td><td>UF:</td></tr>
+<tr><td>NOME:</td><td>UF:</td></tr>
+</table>
 
 13\. REPRESENTANTES DO FABRICANTE NA ANÁLISE FUNCIONAL:
 
-<table><tr><td>      <p>               </p><p></p>            <p>       NOME:      </p>      <p>               </p><p></p>            <p>       CPF:      </p>      <p>               </p><p></p>            <p>       CARGO OU FUNÇÃO:      </p>      <p>               </p><p></p>            <p>       LOCAL E DATA DA ANÁLISE:      </p>      <p>       ASSINATURA DO COORDENADOR OPERACIONAL:      </p>     </td>    </tr></table>
+NOME:
+
+CPF:
+
+CARGO OU FUNÇÃO:
+
+LOCAL E DATA DA ANÁLISE:
+
+ASSINATURA DO COORDENADOR OPERACIONAL:
 
 ## ANEXO IX — CONTRATO DE DEPÓSITO
 

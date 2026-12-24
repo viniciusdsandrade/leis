@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62675/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62675/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62675"
-sha256_texto: "412306852bba29c2148d00074576fc7c78b0007b64a5fe38e8b29b85aadf0998"
+sha256_texto: "4a6f10338c4b1b82f90040df82bd54dc1dccfe7ad6cf1d9f953f80307a218d6a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 23, de 31 de março de 2015
@@ -35,4 +35,24 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.826.246/0001-92</p>  		</td>  		<td>  			<p>WOLNOSC  			MA VERDE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.826.246/0001-92</p>  		</td>  		<td>  			<p>WOLNOSC  			MARACUJA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.826.246/0001-92</p>  		</td>  		<td>  			<p>WOLNOSC  			LARANJA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.826.246/0001-92</p>  		</td>  		<td>  			<p>WOLNOSC  			FRUTAS VERMELHAS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.826.246/0001-92</p>  		</td>  		<td>  			<p>WOLNOSC  			BAUNILHA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.826.246/0001-92</p>  		</td>  		<td>  			<p>WOLNOSC  			CRANBERRY</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.423.439/0001-84</p>  		</td>  		<td>  			<p>JUROJIN</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.423.439/0001-84</p>  		</td>  		<td>  			<p>BLACK  			BARON</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.423.439/0001-84</p>  		</td>  		<td>  			<p>CASSIARA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.423.439/0001-84</p>  		</td>  		<td>  			<p>CASSIARA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.423.439/0001-84</p>  		</td>  		<td>  			<p>CASSIARA  			(Recipiente retornável)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.423.439/0001-84</p>  		</td>  		<td>  			<p>BURUMA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.423.439/0001-84</p>  		</td>  		<td>  			<p>RED  			JACK</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.423.439/0001-84</p>  		</td>  		<td>  			<p>VODY</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.423.439/0001-84</p>  		</td>  		<td>  			<p>VODY  			GREEN MIX</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.423.439/0001-84</p>  		</td>  		<td>  			<p>VODY  			MELON</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.423.439/0001-84</p>  		</td>  		<td>  			<p>VODY  			YELLOW MIX</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.423.439/0001-84</p>  		</td>  		<td>  			<p>VODY  			LEMON</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.423.439/0001-84</p>  		</td>  		<td>  			<p>VODY  			RED MIX</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 44.826.246/0001-92 | WOLNOSC MA VERDE | De 671ml até 1000ml | 2208.90.00 | H |
+| 44.826.246/0001-92 | WOLNOSC MARACUJA | De 671ml até 1000ml | 2208.90.00 | H |
+| 44.826.246/0001-92 | WOLNOSC LARANJA | De 671ml até 1000ml | 2208.90.00 | H |
+| 44.826.246/0001-92 | WOLNOSC FRUTAS VERMELHAS | De 671ml até 1000ml | 2208.90.00 | H |
+| 44.826.246/0001-92 | WOLNOSC BAUNILHA | De 671ml até 1000ml | 2208.90.00 | H |
+| 44.826.246/0001-92 | WOLNOSC CRANBERRY | De 671ml até 1000ml | 2208.90.00 | H |
+| 62.423.439/0001-84 | JUROJIN | De 671ml até 1000ml | 2206.00.90 Ex 01 | J |
+| 62.423.439/0001-84 | BLACK BARON | De 671ml até 1000ml | 2208.90.00 | M |
+| 62.423.439/0001-84 | CASSIARA | De 671ml até 1000ml | 2208.90.00 | K |
+| 62.423.439/0001-84 | CASSIARA | De 671ml até 1000ml | 2208.40.00 | K |
+| 62.423.439/0001-84 | CASSIARA (Recipiente retornável) | De 671ml até 1000ml | 2208.40.00 | I |
+| 62.423.439/0001-84 | BURUMA | De 671ml até 1000ml | 2206.00.90 Ex 01 | J |
+| 62.423.439/0001-84 | RED JACK | De 671ml até 1000ml | 2208.90.00 | M |
+| 62.423.439/0001-84 | VODY | De 671ml até 1000ml | 2208.60.00 | M |
+| 62.423.439/0001-84 | VODY GREEN MIX | De 671ml até 1000ml | 2208.90.00 | M |
+| 62.423.439/0001-84 | VODY MELON | De 671ml até 1000ml | 2208.90.00 | M |
+| 62.423.439/0001-84 | VODY YELLOW MIX | De 671ml até 1000ml | 2208.90.00 | M |
+| 62.423.439/0001-84 | VODY LEMON | De 671ml até 1000ml | 2208.90.00 | M |
+| 62.423.439/0001-84 | VODY RED MIX | De 671ml até 1000ml | 2208.90.00 | M |

@@ -39,6 +39,13 @@ JOENIA WAPICHANA
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Recursos Logísticos</p></td>      <td rowspan="1" colspan="1"><p>CGRL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[...]</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Administração e Logística</p></td>      <td rowspan="1" colspan="1"><p>COAL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[...]</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Contratações e Gestão de Material e Patrimônio</p></td>      <td rowspan="1" colspan="1"><p>CComp</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[...]</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Coordenação-Geral de Recursos Logísticos | CGRL | 1 | Coordenador | CCE 1.13 |
+| --- | --- | --- | --- | --- |
+| [...] |  |  |  |  |
+| Coordenação de Administração e Logística | COAL | 1 | Chefe | CCE 1.10 |
+|  |  | 1 | Assistente Técnico | FCE 2.01 |
+| [...] |  |  |  |  |
+| Coordenação de Contratações e Gestão de Material e Patrimônio | CComp | 1 | Chefe | FCE 1.10 |
+| [...] |  |  |  |  |
 
 ....................................................................................................................." (NR)

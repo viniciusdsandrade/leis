@@ -37,7 +37,15 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 01 15 RJ 02</p></td></tr><tr><td><p>II - denominação: Hospital Icaraí - Clínica São Gonçalo LTDA</p></td></tr><tr><td><p>III - CNPJ: 31.671.480/0003-08</p></td></tr><tr><td><p>IV - CNES: 6734014</p></td></tr><tr><td><p>V - endereço: Rua Marques de Paraná, nº 233, Bairro: Centro, Niterói/RJ, CEP: 24.030-215.</p></td></tr></table>
+I - Nº do SNT: 2 01 15 RJ 02
+
+II - denominação: Hospital Icaraí - Clínica São Gonçalo LTDA
+
+III - CNPJ: 31.671.480/0003-08
+
+IV - CNES: 6734014
+
+V - endereço: Rua Marques de Paraná, nº 233, Bairro: Centro, Niterói/RJ, CEP: 24.030-215.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,19 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 15 RJ 14</p></td></tr><tr><td><p>II - responsável técnico: Renato Torres Gonçalves, nefrologista, CRM 52410450;</p></td></tr><tr><td><p>III - membro: José Genilson Alves Ribeiro, urologista, CRM 52410638;</p></td></tr><tr><td><p>IV - membro: Angelo Maurilio Fosse Júnior, urologista, CRM 52688746;</p></td></tr><tr><td><p>V - membro: Heleno Augusto Moreira da Silva, urologista, CRM 52781533;</p></td></tr><tr><td><p>VI - membro: José Alves Patrício júnior, nefrologista, CRM 52427774;</p></td></tr><tr><td><p>VII - membro: Bruno Oliveira Antônio da Silva, urologista, CRM 52796069.</p></td></tr></table>
+I - Nº do SNT: 1 01 15 RJ 14
+
+II - responsável técnico: Renato Torres Gonçalves, nefrologista, CRM 52410450;
+
+III - membro: José Genilson Alves Ribeiro, urologista, CRM 52410638;
+
+IV - membro: Angelo Maurilio Fosse Júnior, urologista, CRM 52688746;
+
+V - membro: Heleno Augusto Moreira da Silva, urologista, CRM 52781533;
+
+VI - membro: José Alves Patrício júnior, nefrologista, CRM 52427774;
+
+VII - membro: Bruno Oliveira Antônio da Silva, urologista, CRM 52796069.
 
 **Art. 3°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

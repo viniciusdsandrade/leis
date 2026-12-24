@@ -23,7 +23,155 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de Estiagem, COBRADE: 1.4.1.1.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>1</p></td><td><p>Abaré</p></td></tr><tr><td><p>2</p></td><td><p>Adustina</p></td></tr><tr><td><p>3</p></td><td><p>América Dourada</p></td></tr><tr><td><p>4</p></td><td><p>Anguera</p></td></tr><tr><td><p>5</p></td><td><p>Antas</p></td></tr><tr><td><p>6</p></td><td><p>Antônio Cardoso</p></td></tr><tr><td><p>7</p></td><td><p>Antônio Gonçalves</p></td></tr><tr><td><p>8</p></td><td><p>Araci</p></td></tr><tr><td><p>9</p></td><td><p>Barra</p></td></tr><tr><td><p>10</p></td><td><p>Barra do Mendes</p></td></tr><tr><td><p>11</p></td><td><p>Barro Alto</p></td></tr><tr><td><p>12</p></td><td><p>Biritinga</p></td></tr><tr><td><p>13</p></td><td><p>Bom Jesus da Lapa</p></td></tr><tr><td><p>14</p></td><td><p>Boninal</p></td></tr><tr><td><p>15</p></td><td><p>Boquira</p></td></tr><tr><td><p>16</p></td><td><p>Botuporã</p></td></tr><tr><td><p>17</p></td><td><p>Brejões</p></td></tr><tr><td><p>18</p></td><td><p>Brotas de Macaúbas</p></td></tr><tr><td><p>19</p></td><td><p>Brumado</p></td></tr><tr><td><p>20</p></td><td><p>Caém</p></td></tr><tr><td><p>21</p></td><td><p>Caetité</p></td></tr><tr><td><p>22</p></td><td><p>Cafarnaum</p></td></tr><tr><td><p>23</p></td><td><p>Caldeirão Grande</p></td></tr><tr><td><p>24</p></td><td><p>Campo Alegre de Lourdes</p></td></tr><tr><td><p>25</p></td><td><p>Campo Formoso</p></td></tr><tr><td><p>26</p></td><td><p>Canarana</p></td></tr><tr><td><p>27</p></td><td><p>Candeal</p></td></tr><tr><td><p>28</p></td><td><p>Cansanção</p></td></tr><tr><td><p>29</p></td><td><p>Capim Grosso</p></td></tr><tr><td><p>30</p></td><td><p>Caturama</p></td></tr><tr><td><p>31</p></td><td><p>Central</p></td></tr><tr><td><p>32</p></td><td><p>Cícero Dantas</p></td></tr><tr><td><p>33</p></td><td><p>Conceição do Coité</p></td></tr><tr><td><p>34</p></td><td><p>Contendas do Sincorá</p></td></tr><tr><td><p>35</p></td><td><p>Crisópolis</p></td></tr><tr><td><p>36</p></td><td><p>Dom Basílio</p></td></tr><tr><td><p>37</p></td><td><p>Érico Cardoso</p></td></tr><tr><td><p>38</p></td><td><p>Euclides da Cunha</p></td></tr><tr><td><p>39</p></td><td><p>Fátima</p></td></tr><tr><td><p>40</p></td><td><p>Feira de Santana</p></td></tr><tr><td><p>41</p></td><td><p>Filadélfia</p></td></tr><tr><td><p>42</p></td><td><p>Gavião</p></td></tr><tr><td><p>43</p></td><td><p>Gentio do Ouro</p></td></tr><tr><td><p>44</p></td><td><p>Glória</p></td></tr><tr><td><p>45</p></td><td><p>Heliópolis</p></td></tr><tr><td><p>46</p></td><td><p>Iaçu</p></td></tr><tr><td><p>47</p></td><td><p>Ibiassucê</p></td></tr><tr><td><p>48</p></td><td><p>Ibipeba</p></td></tr><tr><td><p>49</p></td><td><p>Ibipitanga</p></td></tr><tr><td><p>50</p></td><td><p>Ibiquera</p></td></tr><tr><td><p>51</p></td><td><p>Ibitiara</p></td></tr><tr><td><p>52</p></td><td><p>Ibititá</p></td></tr><tr><td><p>53</p></td><td><p>Ichu</p></td></tr><tr><td><p>54</p></td><td><p>Igaporã</p></td></tr><tr><td><p>55</p></td><td><p>Ipecaetá</p></td></tr><tr><td><p>56</p></td><td><p>Ipirá</p></td></tr><tr><td><p>57</p></td><td><p>Irajuba</p></td></tr><tr><td><p>58</p></td><td><p>Iramaia</p></td></tr><tr><td><p>59</p></td><td><p>Iraquara</p></td></tr><tr><td><p>60</p></td><td><p>Irará</p></td></tr><tr><td><p>61</p></td><td><p>Itaberaba</p></td></tr><tr><td><p>62</p></td><td><p>Itaguaçu da Bahia</p></td></tr><tr><td><p>63</p></td><td><p>Itapicuru</p></td></tr><tr><td><p>64</p></td><td><p>Itaquara</p></td></tr><tr><td><p>65</p></td><td><p>Itatim</p></td></tr><tr><td><p>66</p></td><td><p>Ituaçu</p></td></tr><tr><td><p>67</p></td><td><p>Jaguarari</p></td></tr><tr><td><p>68</p></td><td><p>Jeremoabo</p></td></tr><tr><td><p>69</p></td><td><p>Juazeiro</p></td></tr><tr><td><p>70</p></td><td><p>Jussara</p></td></tr><tr><td><p>71</p></td><td><p>Jussiape</p></td></tr><tr><td><p>72</p></td><td><p>Lafaiete Coutinho</p></td></tr><tr><td><p>73</p></td><td><p>Lagoa Real</p></td></tr><tr><td><p>74</p></td><td><p>Lajedinho</p></td></tr><tr><td><p>75</p></td><td><p>Lamarão</p></td></tr><tr><td><p>76</p></td><td><p>Lençóis</p></td></tr><tr><td><p>77</p></td><td><p>Livramento de Nossa Senhora</p></td></tr><tr><td><p>78</p></td><td><p>Macaúbas</p></td></tr><tr><td><p>79</p></td><td><p>Mairi</p></td></tr><tr><td><p>80</p></td><td><p>Malhada de Pedras</p></td></tr><tr><td><p>81</p></td><td><p>Marcionílio Souza</p></td></tr><tr><td><p>82</p></td><td><p>Miguel Calmon</p></td></tr><tr><td><p>83</p></td><td><p>Mirangaba</p></td></tr><tr><td><p>84</p></td><td><p>Morpará</p></td></tr><tr><td><p>85</p></td><td><p>Mortugaba</p></td></tr><tr><td><p>86</p></td><td><p>Morro do Chapéu</p></td></tr><tr><td><p>87</p></td><td><p>Mulungu do Morro</p></td></tr><tr><td><p>88</p></td><td><p>Mundo Novo</p></td></tr><tr><td><p>89</p></td><td><p>Nova Fátima</p></td></tr><tr><td><p>90</p></td><td><p>Nova Itarana</p></td></tr><tr><td><p>91</p></td><td><p>Nova Redenção</p></td></tr><tr><td><p>92</p></td><td><p>Nova Soure</p></td></tr><tr><td><p>93</p></td><td><p>Novo Horizonte</p></td></tr><tr><td><p>94</p></td><td><p>Novo Triunfo</p></td></tr><tr><td><p>95</p></td><td><p>Ourolândia</p></td></tr><tr><td><p>96</p></td><td><p>Palmeiras</p></td></tr><tr><td><p>97</p></td><td><p>Paramirim</p></td></tr><tr><td><p>98</p></td><td><p>Paulo Afonso</p></td></tr><tr><td><p>99</p></td><td><p>Paratinga</p></td></tr><tr><td><p>100</p></td><td><p>Pé de Serra</p></td></tr><tr><td><p>101</p></td><td><p>Pedro Alexandre</p></td></tr><tr><td><p>102</p></td><td><p>Pilão Arcado</p></td></tr><tr><td><p>103</p></td><td><p>Pindaí</p></td></tr><tr><td><p>104</p></td><td><p>Pindobaçu</p></td></tr><tr><td><p>105</p></td><td><p>Pintadas</p></td></tr><tr><td><p>106</p></td><td><p>Piritiba</p></td></tr><tr><td><p>107</p></td><td><p>Ponto Novo</p></td></tr><tr><td><p>108</p></td><td><p>Presidente Dutra</p></td></tr><tr><td><p>109</p></td><td><p>Quixabeira</p></td></tr><tr><td><p>110</p></td><td><p>Rafael Jambeiro</p></td></tr><tr><td><p>111</p></td><td><p>Retirolândia</p></td></tr><tr><td><p>112</p></td><td><p>Riachão do Jacuípe</p></td></tr><tr><td><p>113</p></td><td><p>Rio do Antônio</p></td></tr><tr><td><p>114</p></td><td><p>Rio do Pires</p></td></tr><tr><td><p>115</p></td><td><p>Rio Real</p></td></tr><tr><td><p>116</p></td><td><p>Rodelas</p></td></tr><tr><td><p>117</p></td><td><p>Ruy Barbosa</p></td></tr><tr><td><p>118</p></td><td><p>Santa Bárbara</p></td></tr><tr><td><p>119</p></td><td><p>Santa Brígida</p></td></tr><tr><td><p>120</p></td><td><p>Santa Inês</p></td></tr><tr><td><p>121</p></td><td><p>Santaluz</p></td></tr><tr><td><p>122</p></td><td><p>Santanópolis</p></td></tr><tr><td><p>123</p></td><td><p>Santa Teresinha</p></td></tr><tr><td><p>124</p></td><td><p>São Domingos</p></td></tr><tr><td><p>125</p></td><td><p>São Félix do Coribe</p></td></tr><tr><td><p>126</p></td><td><p>São Gabriel</p></td></tr><tr><td><p>127</p></td><td><p>São José do Jacuípe</p></td></tr><tr><td><p>128</p></td><td><p>Saúde</p></td></tr><tr><td><p>129</p></td><td><p>Senhor do Bonfim</p></td></tr><tr><td><p>130</p></td><td><p>Sento Sé</p></td></tr><tr><td><p>131</p></td><td><p>Serra Preta</p></td></tr><tr><td><p>132</p></td><td><p>Serra do Ramalho</p></td></tr><tr><td><p>133</p></td><td><p>Serrolândia</p></td></tr><tr><td><p>134</p></td><td><p>Sítio do Quinto</p></td></tr><tr><td><p>135</p></td><td><p>Sobradinho</p></td></tr><tr><td><p>136</p></td><td><p>Souto Soares</p></td></tr><tr><td><p>137</p></td><td><p>Tanque Novo</p></td></tr><tr><td><p>138</p></td><td><p>Tanquinho</p></td></tr><tr><td><p>139</p></td><td><p>Tucano</p></td></tr><tr><td><p>140</p></td><td><p>Uibaí</p></td></tr><tr><td><p>141</p></td><td><p>Umburanas</p></td></tr><tr><td><p>142</p></td><td><p>Utinga</p></td></tr><tr><td><p>143</p></td><td><p>Valente</p></td></tr><tr><td><p>144</p></td><td><p>Várzea da Roça</p></td></tr><tr><td><p>145</p></td><td><p>Várzea do Poço</p></td></tr><tr><td><p>146</p></td><td><p>Várzea Nova</p></td></tr><tr><td><p>147</p></td><td><p>Wagner</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 1 | Abaré |
+| 2 | Adustina |
+| 3 | América Dourada |
+| 4 | Anguera |
+| 5 | Antas |
+| 6 | Antônio Cardoso |
+| 7 | Antônio Gonçalves |
+| 8 | Araci |
+| 9 | Barra |
+| 10 | Barra do Mendes |
+| 11 | Barro Alto |
+| 12 | Biritinga |
+| 13 | Bom Jesus da Lapa |
+| 14 | Boninal |
+| 15 | Boquira |
+| 16 | Botuporã |
+| 17 | Brejões |
+| 18 | Brotas de Macaúbas |
+| 19 | Brumado |
+| 20 | Caém |
+| 21 | Caetité |
+| 22 | Cafarnaum |
+| 23 | Caldeirão Grande |
+| 24 | Campo Alegre de Lourdes |
+| 25 | Campo Formoso |
+| 26 | Canarana |
+| 27 | Candeal |
+| 28 | Cansanção |
+| 29 | Capim Grosso |
+| 30 | Caturama |
+| 31 | Central |
+| 32 | Cícero Dantas |
+| 33 | Conceição do Coité |
+| 34 | Contendas do Sincorá |
+| 35 | Crisópolis |
+| 36 | Dom Basílio |
+| 37 | Érico Cardoso |
+| 38 | Euclides da Cunha |
+| 39 | Fátima |
+| 40 | Feira de Santana |
+| 41 | Filadélfia |
+| 42 | Gavião |
+| 43 | Gentio do Ouro |
+| 44 | Glória |
+| 45 | Heliópolis |
+| 46 | Iaçu |
+| 47 | Ibiassucê |
+| 48 | Ibipeba |
+| 49 | Ibipitanga |
+| 50 | Ibiquera |
+| 51 | Ibitiara |
+| 52 | Ibititá |
+| 53 | Ichu |
+| 54 | Igaporã |
+| 55 | Ipecaetá |
+| 56 | Ipirá |
+| 57 | Irajuba |
+| 58 | Iramaia |
+| 59 | Iraquara |
+| 60 | Irará |
+| 61 | Itaberaba |
+| 62 | Itaguaçu da Bahia |
+| 63 | Itapicuru |
+| 64 | Itaquara |
+| 65 | Itatim |
+| 66 | Ituaçu |
+| 67 | Jaguarari |
+| 68 | Jeremoabo |
+| 69 | Juazeiro |
+| 70 | Jussara |
+| 71 | Jussiape |
+| 72 | Lafaiete Coutinho |
+| 73 | Lagoa Real |
+| 74 | Lajedinho |
+| 75 | Lamarão |
+| 76 | Lençóis |
+| 77 | Livramento de Nossa Senhora |
+| 78 | Macaúbas |
+| 79 | Mairi |
+| 80 | Malhada de Pedras |
+| 81 | Marcionílio Souza |
+| 82 | Miguel Calmon |
+| 83 | Mirangaba |
+| 84 | Morpará |
+| 85 | Mortugaba |
+| 86 | Morro do Chapéu |
+| 87 | Mulungu do Morro |
+| 88 | Mundo Novo |
+| 89 | Nova Fátima |
+| 90 | Nova Itarana |
+| 91 | Nova Redenção |
+| 92 | Nova Soure |
+| 93 | Novo Horizonte |
+| 94 | Novo Triunfo |
+| 95 | Ourolândia |
+| 96 | Palmeiras |
+| 97 | Paramirim |
+| 98 | Paulo Afonso |
+| 99 | Paratinga |
+| 100 | Pé de Serra |
+| 101 | Pedro Alexandre |
+| 102 | Pilão Arcado |
+| 103 | Pindaí |
+| 104 | Pindobaçu |
+| 105 | Pintadas |
+| 106 | Piritiba |
+| 107 | Ponto Novo |
+| 108 | Presidente Dutra |
+| 109 | Quixabeira |
+| 110 | Rafael Jambeiro |
+| 111 | Retirolândia |
+| 112 | Riachão do Jacuípe |
+| 113 | Rio do Antônio |
+| 114 | Rio do Pires |
+| 115 | Rio Real |
+| 116 | Rodelas |
+| 117 | Ruy Barbosa |
+| 118 | Santa Bárbara |
+| 119 | Santa Brígida |
+| 120 | Santa Inês |
+| 121 | Santaluz |
+| 122 | Santanópolis |
+| 123 | Santa Teresinha |
+| 124 | São Domingos |
+| 125 | São Félix do Coribe |
+| 126 | São Gabriel |
+| 127 | São José do Jacuípe |
+| 128 | Saúde |
+| 129 | Senhor do Bonfim |
+| 130 | Sento Sé |
+| 131 | Serra Preta |
+| 132 | Serra do Ramalho |
+| 133 | Serrolândia |
+| 134 | Sítio do Quinto |
+| 135 | Sobradinho |
+| 136 | Souto Soares |
+| 137 | Tanque Novo |
+| 138 | Tanquinho |
+| 139 | Tucano |
+| 140 | Uibaí |
+| 141 | Umburanas |
+| 142 | Utinga |
+| 143 | Valente |
+| 144 | Várzea da Roça |
+| 145 | Várzea do Poço |
+| 146 | Várzea Nova |
+| 147 | Wagner |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

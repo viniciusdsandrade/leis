@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47798/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47798/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47798"
-sha256_texto: "28cbd5daf3da0b9d1567cbd2d1fa44d5d0883f8fbf4b035b7017271099829a7e"
+sha256_texto: "1faf2876379f54bc84a5158e9465c07206a359f388d31713a2aa4f1b4a4111f8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LIM nº 28, de 12 de novembro de 2013
@@ -33,4 +33,13 @@ FRANCISCO CARLOS SERRANO
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO </p>    <p>(letra) </p>    </td>   </tr>   <tr>    <td>    <p>01.307.936/0001-22 </p>    </td>    <td>    <p>SMIRNOFF ICE </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 Ex 02 </p>    </td>    <td>    <p>E </p>    </td>   </tr>   <tr>    <td>    <p>01.307.936/0001-22 </p>    </td>    <td>    <p>SMIRNOFF ICE GREEN APPLE </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 Ex 02 </p>    </td>    <td>    <p>E </p>    </td>   </tr>   <tr>    <td>    <p>03.485.775/0001-92 </p>    </td>    <td>    <p>51 ICE SENSACOES CITRUS &amp; GENGIBRE </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 Ex 02 </p>    </td>    <td>    <p>E </p>    </td>   </tr>   <tr>    <td>    <p>03.485.775/0001-92 </p>    </td>    <td>    <p>51 ICE SENSAÇÕES FREEZY/FIRE CITRUS COM TOQUE PICANTE </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 Ex 02 </p>    </td>    <td>    <p>E </p>    </td>   </tr>   <tr>    <td>    <p>09.155.239/0001-05 </p>    </td>    <td>    <p>CACHAÇA PATRIMÔNIO (RECIPIENTE NAO - RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>58.551.326/0001-97 </p>    </td>    <td>    <p>BALALAIKA PERA E KIWI (BEBIDA ALCOOLICA DE OLEOS ESSENCIAIS DE FRUTAS)    </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>58.551.326/0001-97 </p>    </td>    <td>    <p>BALALIKA FRUTAS VERMELAS (BEBIDA ALCOOLICA DE OLEOS ESSENCIAIS DE FRUTAS)    </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>58.551.326/0001-97 </p>    </td>    <td>    <p>BALALAIKA MARACUJA (BEBIDA ALCOOLICA DE OLEOS ESSENCIAIS DE FRUTAS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO<br>(letra) |
+| --- | --- | --- | --- | --- |
+| 01.307.936/0001-22 | SMIRNOFF ICE | De 181ml até 375ml | 2208.90.00 Ex 02 | E |
+| 01.307.936/0001-22 | SMIRNOFF ICE GREEN APPLE | De 181ml até 375ml | 2208.90.00 Ex 02 | E |
+| 03.485.775/0001-92 | 51 ICE SENSACOES CITRUS &amp; GENGIBRE | De 181ml até 375ml | 2208.90.00 Ex 02 | E |
+| 03.485.775/0001-92 | 51 ICE SENSAÇÕES FREEZY/FIRE CITRUS COM TOQUE PICANTE | De 181ml até 375ml | 2208.90.00 Ex 02 | E |
+| 09.155.239/0001-05 | CACHAÇA PATRIMÔNIO (RECIPIENTE NAO - RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 58.551.326/0001-97 | BALALAIKA PERA E KIWI (BEBIDA ALCOOLICA DE OLEOS ESSENCIAIS DE FRUTAS) | De 671ml até 1000ml | 2208.90.00 | H |
+| 58.551.326/0001-97 | BALALIKA FRUTAS VERMELAS (BEBIDA ALCOOLICA DE OLEOS ESSENCIAIS DE FRUTAS) | De 671ml até 1000ml | 2208.90.00 | H |
+| 58.551.326/0001-97 | BALALAIKA MARACUJA (BEBIDA ALCOOLICA DE OLEOS ESSENCIAIS DE FRUTAS) | De 671ml até 1000ml | 2208.90.00 | H |

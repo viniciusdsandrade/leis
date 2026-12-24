@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55261/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55261/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55261"
-sha256_texto: "68270896acfc75b333c3c6bb1a5716ae1853272034472b358245448225f39055"
+sha256_texto: "9c779386fadc192c91094f07f3c6fe6682ca2e782992af03f824e8b1bd332cee"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LIM nº 17, de 18 de agosto de 2014
@@ -25,7 +25,10 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM LIMEIRA/SP, no uso das atr
 
 3) AUTORIZAR o estabelecimento acima referido a engarrafar os seguintes produtos:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Recipiente  			do Capacidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Engenho  			Pequeno</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Cachaça  			Patrimônio</p>  		</td>  		<td>  			<p>600  			ml</p>  		</td>  	</tr>  </table>
+| Produto | Marca Comercial | Recipiente do Capacidade |
+| --- | --- | --- |
+| Cachaça | Engenho Pequeno | 750 ml |
+| Cachaça | Cachaça Patrimônio | 600 ml |
 
 **Art. 1º** - O estabelecimento inscrito fica obrigado ao cumprimento das normas previstas na IN SRF n.º 1.432 e demais atos normativos que regem a matéria, sob pena de cancelamento do registro nos termos do art. 8º da mesma instrução.
 

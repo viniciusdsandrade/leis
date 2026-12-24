@@ -23,7 +23,10 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Prorrogar a aplicação do direito antidumping definitivo, por um prazo de até 5 (cinco) anos, aplicado às importações brasileiras de resina de policloreto de vinila obtida por processo de suspensão (PVC-S), comumente classificadas no subitem 3904.10.10 da Nomenclatura Comum do MERCOSUL - NCM, originárias dos Estados Unidos da América e do México, a ser recolhido sob a forma de alíquota ad valorem a ser aplicada sobre o valor aduaneiro da mercadoria, nos percentuais abaixo especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito antidumping definitivo (em %)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estados Unidos da América</p></td>      <td rowspan="1" colspan="1"><p>Todos os produtores/exportadores</p></td>      <td rowspan="1" colspan="1"><p>8,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>México*</p></td>      <td rowspan="1" colspan="1"><p>Todos os produtores/exportadores</p></td>      <td rowspan="1" colspan="1"><p>13,6</p></td>     </tr>    </tbody>   </table>
+| Origem | Produtor/Exportador | Direito antidumping definitivo (em %) |
+| --- | --- | --- |
+| Estados Unidos da América | Todos os produtores/exportadores | 8,2 |
+| México\* | Todos os produtores/exportadores | 13,6 |
 
 \*Prorrogação com imediata suspensão, nos termos do art. 109 do Decreto nº 8.058, de 2013.
 

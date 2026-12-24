@@ -29,4 +29,6 @@ CLAUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.074732/2014-71</p></td><td><p>DAMIR MOMPIE RODRIGUEZ</p></td><td><p>2901146</p></td><td><p>BA</p></td><td><p>ANGICAL/BA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.074732/2014-71 | DAMIR MOMPIE RODRIGUEZ | 2901146 | BA | ANGICAL/BA |

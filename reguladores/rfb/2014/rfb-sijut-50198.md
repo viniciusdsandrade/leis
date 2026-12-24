@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50198/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50198/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50198"
-sha256_texto: "0ba1f783c42ec86098684b8a1d819b5b0dc6718b8445ed34af69cf8d3fcbd4e9"
+sha256_texto: "3ba25f4fac1e1b4f75672d29686de8048591e42d2afe6e6b6134b3c260535a11"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 30, de 14 de fevereiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica - CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>A IGREJA COMUNHÃO PLENA</p>    </td>    <td>    <p>03.267.664/0001-00</p>    </td>    <td>    <p>19515.722092/2013-33</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| A IGREJA COMUNHÃO PLENA | 03.267.664/0001-00 | 19515.722092/2013-33 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011 .
 

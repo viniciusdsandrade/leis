@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DA SECRETARIA ESPECIAL DE COMÉ
 
 "XXVIII - Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior nº 10, de 12 novembro de 2019, publicada no D.O.U. de 13 de novembro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>1001.19.00</p></td><td><p>Outros</p></td><td><p>0%</p></td><td><p>750.000 toneladas</p></td><td><p>18/11/2019 a 17/11/2020</p></td></tr><tr><td><p>1001.99.00</p></td><td><p>Outros</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 1001.19.00 | Outros | 0% | 750.000 toneladas | 18/11/2019 a 17/11/2020 |
+| 1001.99.00 | Outros |  |  |  |
 
 a) uma parcela de 600.000 toneladas, correspondente a 80% (oitenta por cento) da cota global, será distribuída de acordo com a proporção, em quilogramas, das importações do produto, em conjunto para ambos os códigos, realizadas pelas empresas interessadas, em relação à quantidade total importada pelo Brasil, desse produto, no período de outubro de 2016 a setembro de 2019, e contemplará as empresas que tenham importado, no período pesquisado, quantidade igual ou superior a 2% (dois por cento) do total;
 

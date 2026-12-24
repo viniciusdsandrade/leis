@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, SUBSTITUTO, no uso da compe
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Guaranésia</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>2.396</p></td>      <td rowspan="1" colspan="1"><p>28/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039020/2024-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>São João do Paraíso</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>1.209</p></td>      <td rowspan="1" colspan="1"><p>04/11/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039010/2024-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>São José do Jacuri</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>23/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038991/2024-26</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MG | Guaranésia | Chuvas Intensas - 1.3.2.1.4 | 2.396 | 28/10/2024 | 59051.039020/2024-01 |
+| MG | São João do Paraíso | Seca - 1.4.1.2.0 | 1.209 | 04/11/2024 | 59051.039010/2024-68 |
+| MG | São José do Jacuri | Seca - 1.4.1.2.0 | 47 | 23/09/2024 | 59051.038991/2024-26 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

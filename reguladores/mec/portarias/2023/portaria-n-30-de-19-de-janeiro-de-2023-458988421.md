@@ -23,11 +23,18 @@ O VICE-REITOR, NO EXERCÍCIO DA REITORIA, DA UNIVERSIDADE FEDERAL DO DELTA DO PA
 
 1\. Área de Contabilidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º lugar</p></td>      <td rowspan="1" colspan="1"><p>Cícera Edna da Silva</p></td>      <td rowspan="1" colspan="1"><p>Aprovada/Classificada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º lugar</p></td>      <td rowspan="1" colspan="1"><p>Francisco Alves de Souza Neto</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Resultado |
+| --- | --- | --- |
+| 1º lugar | Cícera Edna da Silva | Aprovada/Classificada |
+| 2º lugar | Francisco Alves de Souza Neto | Aprovada |
 
 2\. Área de Direito
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º lugar</p></td>      <td rowspan="1" colspan="1"><p>Fernando Afonso Marques de Melo</p></td>      <td rowspan="1" colspan="1"><p>Aprovado/Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º lugar</p></td>      <td rowspan="1" colspan="1"><p>Wilson Franck Júnior</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º lugar</p></td>      <td rowspan="1" colspan="1"><p>Bruna Oliveira Fernandes</p></td>      <td rowspan="1" colspan="1"><p>Aprovada</p></td>     </tr>    </tbody>   </table>
+| Ordem | Nome | Resultado |
+| --- | --- | --- |
+| 1º lugar | Fernando Afonso Marques de Melo | Aprovado/Classificado |
+| 2º lugar | Wilson Franck Júnior | Aprovado |
+| 3º lugar | Bruna Oliveira Fernandes | Aprovada |
 
 Art. 2ºEsta Portaria entra em vigor na data de sua publicação.
 

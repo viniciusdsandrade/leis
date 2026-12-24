@@ -47,12 +47,20 @@ REIVE BARROS DOS SANTOS
 
 ## ANEXO I — GARANTIAS FÍSICAS DE ENERGIA DAS UHEs SUÍÇA, QUEBRA QUEIXO E JIRAU
 
-<table><tr></tr><tr><td><p>UHE</p></td><td><p>Código Único de Empreendimentos de Geração (CEG) - ANEEL</p></td><td><p>Nº de Unidades</p></td><td><p>Potência instalada (MW)</p></td><td><p>Garantia física de energia Vigente (MWmed)</p></td><td><p>Variação de Garantia física de energia (MWmed)</p></td><td><p>Novo montante de Garantia Física de Energia (MWmed)</p><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Suíça</p></td><td><p>UHE.PH.ES.002781-2.01</p></td><td><p>2</p></td><td><p>35,337</p></td><td><p>18,91 (Portaria MME nº 519, de 1/11/ 2005)</p></td><td><p>2,7</p></td><td><p>21,6</p></td></tr><tr><td><p>Quebra Queixo</p></td><td><p>UHE.PH.SC.002167-9.01</p></td><td><p>3</p></td><td><p>127,56</p></td><td><p>57,4</p><p>(Portaria MME nº 178, de 3/05/2017)</p></td><td><p>1,6</p></td><td><p>59,0</p></td></tr><tr><td><p>Jirau</p></td><td><p>UHE.PH.RO.029736-4.01</p></td><td><p>50</p></td><td><p>3.750,0</p></td><td><p>2.207,9 (Portaria SPE/ MME nº 155, de 11/07/2018)</p></td><td><p>6,1</p></td><td><p>2.214,0</p></td></tr></table>
+| UHE | Código Único de Empreendimentos de Geração (CEG) - ANEEL | Nº de Unidades | Potência instalada (MW) | Garantia física de energia Vigente (MWmed) | Variação de Garantia física de energia (MWmed) | Novo montante de Garantia Física de Energia (MWmed) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Suíça | UHE.PH.ES.002781-2.01 | 2 | 35,337 | 18,91 (Portaria MME nº 519, de 1/11/ 2005) | 2,7 | 21,6 |
+| Quebra Queixo | UHE.PH.SC.002167-9.01 | 3 | 127,56 | 57,4<br>(Portaria MME nº 178, de 3/05/2017) | 1,6 | 59,0 |
+| Jirau | UHE.PH.RO.029736-4.01 | 50 | 3.750,0 | 2.207,9 (Portaria SPE/ MME nº 155, de 11/07/2018) | 6,1 | 2.214,0 |
 
 ## ANEXO II — GARANTIA FÍSICA DE ENERGIA NO PERÍODO DE MOTORIZAÇÃO DA UHE QUEBRA QUEIXO
 
-<table><tr></tr><tr><td><p>UHE</p></td><td><p>Nº de Unidades</p></td><td><p>Potência Instalada (MW)</p></td><td><p>Garantia Física Total (MW)</p></td><td><p>UG 1</p><p>(MWmed)</p></td><td><p>UG 2</p><p>(MWmed)</p></td><td><p>UG 3</p><p>(MWmed)</p></td></tr><tr><td><p>Quebra Queixo</p></td><td><p>3</p></td><td><p>127,560</p></td><td><p>59,0</p></td><td><p>58,0</p></td><td><p>58,4</p></td><td><p>59,0</p></td></tr></table>
+| UHE | Nº de Unidades | Potência Instalada (MW) | Garantia Física Total (MW) | UG 1<br>(MWmed) | UG 2<br>(MWmed) | UG 3<br>(MWmed) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Quebra Queixo | 3 | 127,560 | 59,0 | 58,0 | 58,4 | 59,0 |
 
 ## ANEXO III — GARANTIA FÍSICA DE ENERGIA DA UHE JIRAU Caso a UHE Santo Antônio opere seu reservatório nas condições estabelecidas no Despacho ANEEL nº 2.075, de 25 de junho de 2013
 
-<table><tr></tr><tr><td><p>CEG</p></td><td><p>Usina</p></td><td><p>Nº Unid.</p></td><td><p>Potência Instalada (MW)</p></td><td><p>Garantia Física Portaria SPE/MME nº 337, de 10/11/2015 (MWmed)</p></td><td><p>Variação de Garantia Física (MWmed)</p></td><td><p>Novo montante de Garantia Física de Energia (MWmed)</p></td></tr><tr><td><p>UHE.PH.RO.029736-4.01</p></td><td><p>Jirau</p></td><td><p>50</p></td><td><p>3750,0</p></td><td><p>2.205,1</p></td><td><p>6,5</p></td><td><p>2.211,6</p></td></tr></table>
+| CEG | Usina | Nº Unid. | Potência Instalada (MW) | Garantia Física Portaria SPE/MME nº 337, de 10/11/2015 (MWmed) | Variação de Garantia Física (MWmed) | Novo montante de Garantia Física de Energia (MWmed) |
+| --- | --- | --- | --- | --- | --- | --- |
+| UHE.PH.RO.029736-4.01 | Jirau | 50 | 3750,0 | 2.205,1 | 6,5 | 2.211,6 |

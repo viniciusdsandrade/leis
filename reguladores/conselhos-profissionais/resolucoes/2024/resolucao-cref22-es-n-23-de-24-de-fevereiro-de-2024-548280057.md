@@ -43,7 +43,17 @@ O PRESIDENTE DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 22ª REGIÃO, no uso 
 
 **Art. 9º** - A dívida existente em nome do Profissional de Educação Física e/ou da Pessoa Jurídica será discriminada, no Termo Administrativo de Confissão e Negociação de Dívida, por exercício e por débito, sendo após totalizada e tendo por base a data da formalização do pedido de ingresso no I Programa de Recuperação de Créditos e poderá ser: I - parcelada até o número máximo de 24 (vinte e quatro) parcelas mensais e sucessivas, vencíveis preferencialmente no dia aprazado; II - reduzidos progressivamente os encargos moratórios de acordo com o número de parcelas na seguinte proporção:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de Parcelas</p></td>      <td rowspan="1" colspan="1"><p>Desconto Multa</p></td>      <td rowspan="1" colspan="1"><p>Desconto Juros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÚNICA</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 a 3</p></td>      <td rowspan="1" colspan="1"><p>90%</p></td>      <td rowspan="1" colspan="1"><p>90%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4 a 6</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7 a 9</p></td>      <td rowspan="1" colspan="1"><p>70%</p></td>      <td rowspan="1" colspan="1"><p>70%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10 a 12</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13 a 15</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16 a 18</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19 a 22</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23 a 24</p></td>      <td rowspan="1" colspan="1"><p>10%</p></td>      <td rowspan="1" colspan="1"><p>10%</p></td>     </tr>    </tbody>   </table>
+| Quantidade de Parcelas | Desconto Multa | Desconto Juros |
+| --- | --- | --- |
+| ÚNICA | 100% | 100% |
+| 2 a 3 | 90% | 90% |
+| 4 a 6 | 80% | 80% |
+| 7 a 9 | 70% | 70% |
+| 10 a 12 | 60% | 60% |
+| 13 a 15 | 50% | 50% |
+| 16 a 18 | 40% | 40% |
+| 19 a 22 | 20% | 20% |
+| 23 a 24 | 10% | 10% |
 
 **§ 1º** - A totalização de que trata o caput deste artigo abrangerá todos os débitos descritos no art. 1º desta Resolução existentes em nome do Profissional de Educação Física e/ou da Pessoa Jurídica, observado o disposto no parágrafo 1º do art. 1º deste normativo.
 
@@ -73,13 +83,21 @@ O Conselho Regional de Educação Física da \_\_\_ Região - CREF \_\_\_\_\_, d
 
 CLÁUSULA PRIMEIRA - O(A) CONFITENTE, acima identificado, sem ânimo de novação, reconhece e confessa que deve ao CONFICTO, em decorrência dos débitos referentes às anuidades dos exercícios \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ (indicar os exercícios) e/ou multas \_\_\_\_\_\_\_\_\_\_\_\_\_\_, que perfazem o montante de R$ \_\_\_\_\_\_\_\_ (valor por extenso), nela incluídos atualização monetária, juros e multas, com a seguinte discriminação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem / Natureza da Dívida</p></td>      <td rowspan="1" colspan="1"><p>Valor Originário R$</p></td>      <td rowspan="1" colspan="1"><p>Multa</p></td>      <td rowspan="1" colspan="1"><p>Juros</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anuidade ano ____</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa por Infração</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa de Eleição</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Origem / Natureza da Dívida | Valor Originário R$ | Multa | Juros | Total |
+| --- | --- | --- | --- | --- |
+| Anuidade ano \_\_\_\_ |  |  |  |  |
+| Multa por Infração |  |  |  |  |
+| Multa de Eleição |  |  |  |  |
 
 **Parágrafo único** - O(A) CONFITENTE reconhece, ainda, a certeza, liquidez e exigibilidade dos débitos descrito nesta cláusula, tendo inclusive promovido a conferência do respectivo cálculo.
 
 CLÁUSULA SEGUNDA - Para efeito da presente NEGOCIAÇÃO ficam excluídos, total ou parcialmente (informar), em conformidade com o art. 9° da Resolução CONFEF nº 450/2023, os juros e as multas do montante acima apurado, pelo que a dívida, para fins de negociação, fica totalizada e discriminada nos termos do quadro seguinte:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem / Natureza da Dívida</p></td>      <td rowspan="1" colspan="1"><p>Valor Originário R$</p></td>      <td rowspan="1" colspan="1"><p>Multa</p></td>      <td rowspan="1" colspan="1"><p>Juros</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anuidade ano ____</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa por Infração</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa de Eleição</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Origem / Natureza da Dívida | Valor Originário R$ | Multa | Juros | Total |
+| --- | --- | --- | --- | --- |
+| Anuidade ano \_\_\_\_ |  |  |  |  |
+| Multa por Infração |  |  |  |  |
+| Multa de Eleição |  |  |  |  |
 
 **Parágrafo único** - Tendo em vista o disposto nesta cláusula, a dívida total negociada é estipulada em R$ \_\_\_\_\_\_\_\_\_\_ (valor por extenso). CLÁUSULA TERCEIRA - O pagamento da dívida objeto desta NEGOCIAÇÃO deverá ocorrer: a) Integralmente nesta data ou na data de \_\_\_/\_\_\_/\_\_\_\_; (no caso de pagamento à vista). b) Em xx (xxx) parcelas mensais e consecutivas no valor de R$ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ (valor por extenso), vencendo-se a primeira nesta data (ou indicar a data) e as subsequentes sempre no dia \_\_\_\_, a partir do mês de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ do ano \_\_\_\_\_. (no caso de pagamento parcelado).
 
@@ -91,4 +109,9 @@ CLÁUSULA SEXTA - O presente termo é celebrado na melhor forma do direito, decl
 
 CLÁUSULA SÉTIMA - Fica eleito o foro da Justiça Federal de Vitória para dirimir eventuais dúvidas ou questões decorrentes do presente instrumento de confissão e reconhecimento de dívida. Todavia, o CONFICTO, a seu critério, poderá optar como foro, o domicílio do(a) CONFITENTE, salvo se já em trâmite execução fiscal suspensa em face do presente. E, por estarem assim, justos e contratados, firmam o presente em 02 (duas) vias de igual teor e forma, na presença das testemunhas abaixo.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>____________</p><p>CONFITENTE</p></td>      <td rowspan="1" colspan="1"><p>____________</p><p>CONFICTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TESTEMUNHAS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p><p>CPF:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td>____________<br>CONFITENTE</td><td>____________<br>CONFICTO</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2">TESTEMUNHAS:</td></tr>
+<tr><td>Nome:<br>CPF:</td><td>Nome:<br>CPF:</td></tr>
+</table>

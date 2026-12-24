@@ -21,16 +21,220 @@ PORTARIA GM/MS Nº 3.872, DE 23 DE DEZEMBRO DE 2021
 
 ANEXO II (\*)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>03.01.07.023-7 - TELEATENDIMENTO/TELEMONITORAMENTO EM REABILITAÇÃO FÍSICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>CONSISTE NO ACOMPANHAMENTO, ATENDIMENTO, MONITORAMENTO E ORIENTAÇÕES REALIZADAS À DISTÂNCIA POR MEIO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC) UTILIZANDO MÉTODOS SÍNCRONOS DESTINADOS A PACIENTES QUE APRESENTEM ALTERAÇÕES FUNCIONAIS INSERIDOS EM PROGRAMA DE REABILITAÇÃO FÍSICA QUE TENHAM SIDO SUBMETIDOS PREVIAMENTE À AVALIAÇÃO DE FORMA PRESENCIAL.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento:</p></td>      <td rowspan="1" colspan="1"><p>Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Média Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>Média e Alta Complexidade (MAC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>BPA (individualizado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributos Complementares</p></td>      <td rowspan="1" colspan="1"><p>Exige Cartão Nacional de Saúde (CNS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Ambulatorial (SA):</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p>225270 - Médico ortopedista e traumatologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225160 - Médico fisiatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225112 - Médico neurologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225125 - Médico clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225280 - Médico coloproctologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225285 - Médico urologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225165 - Médico gastroenterologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225133 - Médico psiquiatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225136 - Médico Reumatologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225350 - Médico neurofisiologista clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225124 - Médico pediatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria CBO</p></td>      <td rowspan="1" colspan="1"><p>2236 - Fisioterapeuta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2239 - Terapeuta ocupacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2238- Fonoaudiólogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2515 - Psicólogo clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2237 - Nutricionista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2394- Pedagogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2241 - Profissional de educação física na saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2516 - Assistente social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2235 - Enfermeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/Classificação</p></td>      <td rowspan="1" colspan="1"><p>135 - 003 - Reabilitação Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 011 - Atenção Fisioterapêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 004 - Reabilitação visual/mental/múltiplas deficiências</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 03.01.07.023-7 - TELEATENDIMENTO/TELEMONITORAMENTO EM REABILITAÇÃO FÍSICA |
+| --- | --- |
+| Descrição: | CONSISTE NO ACOMPANHAMENTO, ATENDIMENTO, MONITORAMENTO E ORIENTAÇÕES REALIZADAS À DISTÂNCIA POR MEIO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC) UTILIZANDO MÉTODOS SÍNCRONOS DESTINADOS A PACIENTES QUE APRESENTEM ALTERAÇÕES FUNCIONAIS INSERIDOS EM PROGRAMA DE REABILITAÇÃO FÍSICA QUE TENHAM SIDO SUBMETIDOS PREVIAMENTE À AVALIAÇÃO DE FORMA PRESENCIAL. |
+| Modalidade de Atendimento: | Ambulatorial |
+| Complexidade: | Média Complexidade |
+| Financiamento: | Média e Alta Complexidade (MAC) |
+| Instrumento de Registro: | BPA (individualizado) |
+| Sexo: | Ambos |
+| Quantidade Máxima | 20 |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Atributos Complementares | Exige Cartão Nacional de Saúde (CNS) |
+| Valor Serviço Ambulatorial (SA): | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| CBO | 225270 - Médico ortopedista e traumatologista |
+|  | 225160 - Médico fisiatra |
+|  | 225112 - Médico neurologista |
+|  | 225125 - Médico clínico |
+|  | 225280 - Médico coloproctologista |
+|  | 225285 - Médico urologista |
+|  | 225165 - Médico gastroenterologista |
+|  | 225133 - Médico psiquiatra |
+|  | 225136 - Médico Reumatologista |
+|  | 225350 - Médico neurofisiologista clínico |
+|  | 225124 - Médico pediatra |
+| Categoria CBO | 2236 - Fisioterapeuta |
+|  | 2239 - Terapeuta ocupacional |
+|  | 2238- Fonoaudiólogo |
+|  | 2515 - Psicólogo clínico |
+|  | 2237 - Nutricionista |
+|  | 2394- Pedagogo |
+|  | 2241 - Profissional de educação física na saúde |
+|  | 2516 - Assistente social |
+|  | 2235 - Enfermeiro |
+| Serviço/Classificação | 135 - 003 - Reabilitação Física |
+|  | 135 - 011 - Atenção Fisioterapêutica |
+|  | 135 - 004 - Reabilitação visual/mental/múltiplas deficiências |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>03.01.07.024-5 - TELEATENDIMENTO/TELEMONITORAMENTO EM REABILITAÇÃO VISUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>CONSISTE NO ACOMPANHAMENTO, ATENDIMENTO, MONITORAMENTO E ORIENTAÇÕES REALIZADAS À DISTÂNCIA POR MEIO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC) UTILIZANDO MÉTODOS SÍNCRONOS DESTINADOS A PACIENTES QUE APRESENTEM ALTERAÇÕES FUNCIONAIS INSERIDOS EM PROGRAMA DE REABILITAÇÃO VISUAL QUE TENHAM SIDO SUBMETIDOS PREVIAMENTE À AVALIAÇÃO DE FORMA PRESENCIAL.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento:</p></td>      <td rowspan="1" colspan="1"><p>Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Média Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>Média e Alta Complexidade (MAC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>BPA (individualizado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributos Complementares</p></td>      <td rowspan="1" colspan="1"><p>Exige Cartão Nacional de Saúde (CNS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Ambulatorial (SA):</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p>225265 - Médico oftalmologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225350 - Médico neurofisiologista clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225124 - Médico pediatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria CBO</p></td>      <td rowspan="1" colspan="1"><p>2236 - Fisioterapeuta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2239 - Terapeuta ocupacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2238- Fonoaudiólogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2515 - Psicólogo clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2237 - Nutricionista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2394- Pedagogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2241 - Profissional de educação física na saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2516 - Assistente social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2235 - Enfermeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Classificação</p></td>      <td rowspan="1" colspan="1"><p>135 - 001 - Reabilitação Visual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 004 - Reabilitação visual/mental/múltiplas deficiências</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 03.01.07.024-5 - TELEATENDIMENTO/TELEMONITORAMENTO EM REABILITAÇÃO VISUAL |
+| --- | --- |
+| Descrição: | CONSISTE NO ACOMPANHAMENTO, ATENDIMENTO, MONITORAMENTO E ORIENTAÇÕES REALIZADAS À DISTÂNCIA POR MEIO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC) UTILIZANDO MÉTODOS SÍNCRONOS DESTINADOS A PACIENTES QUE APRESENTEM ALTERAÇÕES FUNCIONAIS INSERIDOS EM PROGRAMA DE REABILITAÇÃO VISUAL QUE TENHAM SIDO SUBMETIDOS PREVIAMENTE À AVALIAÇÃO DE FORMA PRESENCIAL. |
+| Modalidade de Atendimento: | Ambulatorial |
+| Complexidade: | Média Complexidade |
+| Financiamento: | Média e Alta Complexidade (MAC) |
+| Instrumento de Registro: | BPA (individualizado) |
+| Sexo: | Ambos |
+| Quantidade Máxima | 20 |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Atributos Complementares | Exige Cartão Nacional de Saúde (CNS) |
+| Valor Serviço Ambulatorial (SA): | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| CBO | 225265 - Médico oftalmologista |
+|  | 225350 - Médico neurofisiologista clínico |
+|  | 225124 - Médico pediatra |
+| Categoria CBO | 2236 - Fisioterapeuta |
+|  | 2239 - Terapeuta ocupacional |
+|  | 2238- Fonoaudiólogo |
+|  | 2515 - Psicólogo clínico |
+|  | 2237 - Nutricionista |
+|  | 2394- Pedagogo |
+|  | 2241 - Profissional de educação física na saúde |
+|  | 2516 - Assistente social |
+|  | 2235 - Enfermeiro |
+| Serviço Classificação | 135 - 001 - Reabilitação Visual |
+|  | 135 - 004 - Reabilitação visual/mental/múltiplas deficiências |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>03.01.07.025-3 TELEATENDIMENTO/TELEMONITORAMENTO EM REABILITAÇÃO AUDITIVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>CONSISTE NO ACOMPANHAMENTO, ATENDIMENTO, MONITORAMENTO E ORIENTAÇÕES REALIZADAS À DISTÂNCIA POR MEIO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC) UTILIZANDO MÉTODOS SÍNCRONOS DESTINADOS A PACIENTES QUE APRESENTEM ALTERAÇÕES FUNCIONAIS INSERIDOS EM PROGRAMA DE REABILITAÇÃO AUDITIVA QUE TENHAM SIDO SUBMETIDOS PREVIAMENTE À AVALIAÇÃO DE FORMA PRESENCIAL.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento:</p></td>      <td rowspan="1" colspan="1"><p>Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Média Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>Média e Alta Complexidade (MAC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>BPA (individualizado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributos Complementares</p></td>      <td rowspan="1" colspan="1"><p>Exige Cartão Nacional de Saúde (CNS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Ambulatorial (SA):</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p>225275 - Médico otorrinolaringologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225350 - Médico neurofisiologista clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225124 - Médico pediatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225112 - Médico neurologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria CBO</p></td>      <td rowspan="1" colspan="1"><p>2236 - Fisioterapeuta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2239 - Terapeuta ocupacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2238- Fonoaudiólogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2515 - Psicólogo clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2237 - Nutricionista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2394- Pedagogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2241 - Profissional de educação física na saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2516 - Assistente social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2235 - Enfermeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Classificação</p></td>      <td rowspan="1" colspan="1"><p>135 - 005 - Reabilitação Auditiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 004 - Reabilitação visual/mental/múltiplas deficiências</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 010 - Atenção Fonoaudiológica</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 03.01.07.025-3 TELEATENDIMENTO/TELEMONITORAMENTO EM REABILITAÇÃO AUDITIVA |
+| --- | --- |
+| Descrição: | CONSISTE NO ACOMPANHAMENTO, ATENDIMENTO, MONITORAMENTO E ORIENTAÇÕES REALIZADAS À DISTÂNCIA POR MEIO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC) UTILIZANDO MÉTODOS SÍNCRONOS DESTINADOS A PACIENTES QUE APRESENTEM ALTERAÇÕES FUNCIONAIS INSERIDOS EM PROGRAMA DE REABILITAÇÃO AUDITIVA QUE TENHAM SIDO SUBMETIDOS PREVIAMENTE À AVALIAÇÃO DE FORMA PRESENCIAL. |
+| Modalidade de Atendimento: | Ambulatorial |
+| Complexidade: | Média Complexidade |
+| Financiamento: | Média e Alta Complexidade (MAC) |
+| Instrumento de Registro: | BPA (individualizado) |
+| Sexo: | Ambos |
+| Quantidade Máxima | 20 |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Atributos Complementares | Exige Cartão Nacional de Saúde (CNS) |
+| Valor Serviço Ambulatorial (SA): | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| CBO | 225275 - Médico otorrinolaringologista |
+|  | 225350 - Médico neurofisiologista clínico |
+|  | 225124 - Médico pediatra |
+|  | 225112 - Médico neurologista |
+| Categoria CBO | 2236 - Fisioterapeuta |
+|  | 2239 - Terapeuta ocupacional |
+|  | 2238- Fonoaudiólogo |
+|  | 2515 - Psicólogo clínico |
+|  | 2237 - Nutricionista |
+|  | 2394- Pedagogo |
+|  | 2241 - Profissional de educação física na saúde |
+|  | 2516 - Assistente social |
+|  | 2235 - Enfermeiro |
+| Serviço Classificação | 135 - 005 - Reabilitação Auditiva |
+|  | 135 - 004 - Reabilitação visual/mental/múltiplas deficiências |
+|  | 135 - 010 - Atenção Fonoaudiológica |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>03.01.07.026-1 - TELEATENDIMENTO/TELEMONITORAMENTO EM REABILITAÇÃO INTELECTUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>CONSISTE NO ACOMPANHAMENTO, ATENDIMENTO, MONITORAMENTO E ORIENTAÇÕES REALIZADAS À DISTÂNCIA POR MEIO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC) UTILIZANDO MÉTODOS SÍNCRONOS DESTINADOS A PACIENTES QUE APRESENTEM ALTERAÇÕES FUNCIONAIS INSERIDOS EM PROGRAMA DE REABILITAÇÃO INTELECTUAL QUE TENHAM SIDO SUBMETIDOS PREVIAMENTE À AVALIAÇÃO DE FORMA PRESENCIAL.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento:</p></td>      <td rowspan="1" colspan="1"><p>Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Média Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>Média e Alta Complexidade (MAC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>BPA (individualizado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributos Complementares</p></td>      <td rowspan="1" colspan="1"><p>Exige Cartão Nacional de Saúde (CNS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Ambulatorial (SA):</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p>225112 - Médico neurologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225133 - Médico psiquiatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225350 - Médico neurofisiologista clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225124 - Médico pediatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria CBO</p></td>      <td rowspan="1" colspan="1"><p>2236 - Fisioterapeuta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2239 - Terapeuta ocupacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2238- Fonoaudiólogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2515 - Psicólogo clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2237 - Nutricionista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2394- Pedagogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2241 - Profissional de educação física na saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2516 - Assistente social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2235 - Enfermeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Classificação</p></td>      <td rowspan="1" colspan="1"><p>135 - 002 - Reabilitação Intelectual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135-004 - Reabilitação visual/mental/múltiplas deficiências</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 03.01.07.026-1 - TELEATENDIMENTO/TELEMONITORAMENTO EM REABILITAÇÃO INTELECTUAL |
+| --- | --- |
+| Descrição: | CONSISTE NO ACOMPANHAMENTO, ATENDIMENTO, MONITORAMENTO E ORIENTAÇÕES REALIZADAS À DISTÂNCIA POR MEIO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC) UTILIZANDO MÉTODOS SÍNCRONOS DESTINADOS A PACIENTES QUE APRESENTEM ALTERAÇÕES FUNCIONAIS INSERIDOS EM PROGRAMA DE REABILITAÇÃO INTELECTUAL QUE TENHAM SIDO SUBMETIDOS PREVIAMENTE À AVALIAÇÃO DE FORMA PRESENCIAL. |
+| Modalidade de Atendimento: | Ambulatorial |
+| Complexidade: | Média Complexidade |
+| Financiamento: | Média e Alta Complexidade (MAC) |
+| Instrumento de Registro: | BPA (individualizado) |
+| Sexo: | Ambos |
+| Quantidade Máxima | 20 |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Atributos Complementares | Exige Cartão Nacional de Saúde (CNS) |
+| Valor Serviço Ambulatorial (SA): | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| CBO | 225112 - Médico neurologista |
+|  | 225133 - Médico psiquiatra |
+|  | 225350 - Médico neurofisiologista clínico |
+|  | 225124 - Médico pediatra |
+| Categoria CBO | 2236 - Fisioterapeuta |
+|  | 2239 - Terapeuta ocupacional |
+|  | 2238- Fonoaudiólogo |
+|  | 2515 - Psicólogo clínico |
+|  | 2237 - Nutricionista |
+|  | 2394- Pedagogo |
+|  | 2241 - Profissional de educação física na saúde |
+|  | 2516 - Assistente social |
+|  | 2235 - Enfermeiro |
+| Serviço Classificação | 135 - 002 - Reabilitação Intelectual |
+|  | 135-004 - Reabilitação visual/mental/múltiplas deficiências |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>03.01.07.027-0 - MATRICIAMENTO DE EQUIPES DOS OUTROS PONTOS E NÍVEIS DA REDE DE ATENÇÃO À SAÚDE PARA ATENÇÃO À SAÚDE DAS PESSOAS COM DEFICIÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>APOIO SISTEMÁTICO ÀS EQUIPES DOS OUTROS PONTOS DE ATENÇÃO DA REDE DE ATENÇÃO À SAÚDE, PARA ATENÇÃO À SAÚDE DAS PESSOAS COM DEFICIÊNCIA, POR MEIO DE DISCUSSÕES DE CASOS E DO PROCESSO DE TRABALHO, ATENDIMENTO COMPARTILHADO, AÇÕES INTERSETORIAIS NO TERRITÓRIO, E CONTRIBUA NO PROCESSO DE COGESTÃO E CORRESPONSABILIZAÇÃO NA CONDUÇÃO DO PROJETO TERAPÊUTICO SINGULAR, PODENDO SER REALIZADO À DISTÂNCIA POR MEIO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC) UTILIZANDO MÉTODOS SÍNCRONOS.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento:</p></td>      <td rowspan="1" colspan="1"><p>Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Média Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>Média e Alta Complexidade (MAC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>BPA (Consolidado) e BPA (individualizado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade:</p></td>      <td rowspan="1" colspan="1"><p>N/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributos Complementares</p></td>      <td rowspan="1" colspan="1"><p>Exige Cartão Nacional de Saúde (CNS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Ambulatorial (AS):</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p>225275 - Médico otorrinolaringologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225265 - Médico oftalmologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225270 - Médico ortopedista e traumatologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225160 - Médico fisiatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225112 - Médico neurologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225125 - Médico clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225280 - Médico coloproctologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225285 - Médico urologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225165 - Médico gastroenterologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225133 - Médico psiquiatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225136 - Médico Reumatologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225350 - Médico neurofisiologista clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225124 - Médico pediatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA CBO</p></td>      <td rowspan="1" colspan="1"><p>2236 - Fisioterapeuta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2239 - Terapeuta ocupacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>223- Fonoaudiólogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2515 - Psicólogo clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2237 - Nutricionista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2394- Pedagogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2241 - Profissional de educação física na saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2516 - Assistente social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2235 - Enfermeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Classificação</p></td>      <td rowspan="1" colspan="1"><p>135 - 001 - Reabilitação Visual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 002 - Reabilitação Intelectual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 003 - Reabilitação Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 004 - Reabilitação visual/mental/múltiplas deficiências</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 005 - Reabilitação Auditiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 010 - Atenção Fonoaudiológica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 011 - Atenção Fisioterapêutica</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 03.01.07.027-0 - MATRICIAMENTO DE EQUIPES DOS OUTROS PONTOS E NÍVEIS DA REDE DE ATENÇÃO À SAÚDE PARA ATENÇÃO À SAÚDE DAS PESSOAS COM DEFICIÊNCIA |
+| --- | --- |
+| Descrição: | APOIO SISTEMÁTICO ÀS EQUIPES DOS OUTROS PONTOS DE ATENÇÃO DA REDE DE ATENÇÃO À SAÚDE, PARA ATENÇÃO À SAÚDE DAS PESSOAS COM DEFICIÊNCIA, POR MEIO DE DISCUSSÕES DE CASOS E DO PROCESSO DE TRABALHO, ATENDIMENTO COMPARTILHADO, AÇÕES INTERSETORIAIS NO TERRITÓRIO, E CONTRIBUA NO PROCESSO DE COGESTÃO E CORRESPONSABILIZAÇÃO NA CONDUÇÃO DO PROJETO TERAPÊUTICO SINGULAR, PODENDO SER REALIZADO À DISTÂNCIA POR MEIO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC) UTILIZANDO MÉTODOS SÍNCRONOS. |
+| Modalidade de Atendimento: | Ambulatorial |
+| Complexidade: | Média Complexidade |
+| Financiamento: | Média e Alta Complexidade (MAC) |
+| Instrumento de Registro: | BPA (Consolidado) e BPA (individualizado) |
+| Sexo: | Ambos |
+| Quantidade: | N/A |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Atributos Complementares | Exige Cartão Nacional de Saúde (CNS) |
+| Valor Serviço Ambulatorial (AS): | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| CBO | 225275 - Médico otorrinolaringologista |
+|  | 225265 - Médico oftalmologista |
+|  | 225270 - Médico ortopedista e traumatologista |
+|  | 225160 - Médico fisiatra |
+|  | 225112 - Médico neurologista |
+|  | 225125 - Médico clínico |
+|  | 225280 - Médico coloproctologista |
+|  | 225285 - Médico urologista |
+|  | 225165 - Médico gastroenterologista |
+|  | 225133 - Médico psiquiatra |
+|  | 225136 - Médico Reumatologista |
+|  | 225350 - Médico neurofisiologista clínico |
+|  | 225124 - Médico pediatra |
+| CATEGORIA CBO | 2236 - Fisioterapeuta |
+|  | 2239 - Terapeuta ocupacional |
+|  | 223- Fonoaudiólogo |
+|  | 2515 - Psicólogo clínico |
+|  | 2237 - Nutricionista |
+|  | 2394- Pedagogo |
+|  | 2241 - Profissional de educação física na saúde |
+|  | 2516 - Assistente social |
+|  | 2235 - Enfermeiro |
+| Serviço Classificação | 135 - 001 - Reabilitação Visual |
+|  | 135 - 002 - Reabilitação Intelectual |
+|  | 135 - 003 - Reabilitação Física |
+|  | 135 - 004 - Reabilitação visual/mental/múltiplas deficiências |
+|  | 135 - 005 - Reabilitação Auditiva |
+|  | 135 - 010 - Atenção Fonoaudiológica |
+|  | 135 - 011 - Atenção Fisioterapêutica |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>03.01.07.028-8 - ALTA POR OBJETIVOS TERAPÊUTICOS ALCANÇADOS DA REABILITAÇÃO NA ATENÇÃO ESPECIALIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>CONSISTE NA ALTA QUALIFICADA APÓS AVALIAÇÃO GLOBAL PELA EQUIPE DE REABILITAÇÃO NA ATENÇÃO ESPECIALIZADA QUANTO AO ALCANCE DOS OBJETIVOS ESTABELECIDOS NO PROJETO TERAPÊUTICO SINGULAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento:</p></td>      <td rowspan="1" colspan="1"><p>Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Média Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>Média e Alta Complexidade (MAC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>BPA (individualizado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributos Complementares</p></td>      <td rowspan="1" colspan="1"><p>Exige Cartão Nacional de Saúde (CNS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Ambulatorial (SA):</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p>225275 - Médico otorrinolaringologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225265 - Médico oftalmologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225270 - Médico ortopedista e traumatologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225160 - Médico fisiatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225112 - Médico neurologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225125 - Médico clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225280 - Médico coloproctologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225285 - Médico urologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225165 - Médico gastroenterologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225133 - Médico psiquiatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225136 - Médico Reumatologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225350 - Médico neurofisiologista clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>225124 - Médico pediatra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA CBO</p></td>      <td rowspan="1" colspan="1"><p>2236 - Fisioterapeuta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2239 - Terapeuta ocupacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2238- Fonoaudiólogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2515 - Psicólogo clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2237 - Nutricionista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2394- Pedagogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2241 - Profissional de educação física na saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2516 - Assistente social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2235 - Enfermeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Classificação</p></td>      <td rowspan="1" colspan="1"><p>135 - 001 - Reabilitação Visual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 002 - Reabilitação Intelectual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 003 - Reabilitação Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 004 - Reabilitação visual/mental/múltiplas deficiências</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 005 - Reabilitação Auditiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 010 - Atenção Fonoaudiológica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>135 - 011 - Atenção Fisioterapêutica</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 03.01.07.028-8 - ALTA POR OBJETIVOS TERAPÊUTICOS ALCANÇADOS DA REABILITAÇÃO NA ATENÇÃO ESPECIALIZADA |
+| --- | --- |
+| Descrição: | CONSISTE NA ALTA QUALIFICADA APÓS AVALIAÇÃO GLOBAL PELA EQUIPE DE REABILITAÇÃO NA ATENÇÃO ESPECIALIZADA QUANTO AO ALCANCE DOS OBJETIVOS ESTABELECIDOS NO PROJETO TERAPÊUTICO SINGULAR |
+| Modalidade de Atendimento: | Ambulatorial |
+| Complexidade: | Média Complexidade |
+| Financiamento: | Média e Alta Complexidade (MAC) |
+| Instrumento de Registro: | BPA (individualizado) |
+| Sexo: | Ambos |
+| Quantidade Máxima | 1 |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Atributos Complementares | Exige Cartão Nacional de Saúde (CNS) |
+| Valor Serviço Ambulatorial (SA): | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| CBO | 225275 - Médico otorrinolaringologista |
+|  | 225265 - Médico oftalmologista |
+|  | 225270 - Médico ortopedista e traumatologista |
+|  | 225160 - Médico fisiatra |
+|  | 225112 - Médico neurologista |
+|  | 225125 - Médico clínico |
+|  | 225280 - Médico coloproctologista |
+|  | 225285 - Médico urologista |
+|  | 225165 - Médico gastroenterologista |
+|  | 225133 - Médico psiquiatra |
+|  | 225136 - Médico Reumatologista |
+|  | 225350 - Médico neurofisiologista clínico |
+|  | 225124 - Médico pediatra |
+| CATEGORIA CBO | 2236 - Fisioterapeuta |
+|  | 2239 - Terapeuta ocupacional |
+|  | 2238- Fonoaudiólogo |
+|  | 2515 - Psicólogo clínico |
+|  | 2237 - Nutricionista |
+|  | 2394- Pedagogo |
+|  | 2241 - Profissional de educação física na saúde |
+|  | 2516 - Assistente social |
+|  | 2235 - Enfermeiro |
+| Serviço Classificação | 135 - 001 - Reabilitação Visual |
+|  | 135 - 002 - Reabilitação Intelectual |
+|  | 135 - 003 - Reabilitação Física |
+|  | 135 - 004 - Reabilitação visual/mental/múltiplas deficiências |
+|  | 135 - 005 - Reabilitação Auditiva |
+|  | 135 - 010 - Atenção Fonoaudiológica |
+|  | 135 - 011 - Atenção Fisioterapêutica |
 
 Republicado por ter saído no Diário Oficial da União nº 245, de 29 de dezembro de 2021, Seção 1, páginas 93 à 96, com incorreções no original.

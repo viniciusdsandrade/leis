@@ -23,11 +23,15 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Fica incluído no Anexo Único da Resolução nº 17, de 17 de março de 2020, do Comitê-Executivo de Gestão da Câmara de Comércio Exterior, o item relacionado abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9025.11.19</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO |
+| --- | --- |
+| 9025.11.19 | Outros |
 
 **Art. 2º** Fica excluído do Anexo Único da Resolução nº 17, de 17 de março de 2020, do Comitê-Executivo de Gestão da Câmara de Comércio Exterior, o item relacionado abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9025.11.10</p></td>      <td rowspan="1" colspan="1"><p>Termômetros clínicos</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO |
+| --- | --- |
+| 9025.11.10 | Termômetros clínicos |
 
 **Art. 3º** Esta Resolução entra em vigor após decorridos dois dias da data de sua publicação.
 

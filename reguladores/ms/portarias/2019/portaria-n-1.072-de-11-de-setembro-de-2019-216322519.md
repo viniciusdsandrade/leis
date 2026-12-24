@@ -35,7 +35,9 @@ RIM: 24.08
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 17 GO 02</p></td></tr><tr><td><p>II - membro: Bruno Ferreira Russo, cirurgião geral, CRM 24888.</p></td></tr></table>
+I - Nº do SNT 1 01 17 GO 02
+
+II - membro: Bruno Ferreira Russo, cirurgião geral, CRM 24888.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 2.019/SAS/MS, de 24 de dezembro de 2018, publicada no Diário Oficial da União nº 249, de 28 de dezembro de 2018, Seção 1, página 429, o membro a seguir:
 
@@ -43,7 +45,9 @@ RIM: 24.08
 
 GOÍAS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 16 GO 03</p></td></tr><tr><td><p>II - membro: Bruno Ferreira Russo, cirurgião geral, CRM 24888.</p></td></tr></table>
+I - Nº do SNT 1 01 16 GO 03
+
+II - membro: Bruno Ferreira Russo, cirurgião geral, CRM 24888.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

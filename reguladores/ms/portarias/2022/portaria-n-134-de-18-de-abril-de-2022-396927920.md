@@ -41,7 +41,15 @@ FÍGADO: 24.09
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 02 22 PA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação Santa Casa de Misericórdia do Pará</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 04.929.345/0001-85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2752700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Oliveira Belo, nº 395, Bairro: Umarizal, Belém/PA, CEP: 66.050-380.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 02 22 PA 02
+
+I - denominação: Fundação Santa Casa de Misericórdia do Pará
+
+II - CNPJ: 04.929.345/0001-85
+
+III - CNES: 2752700
+
+IV - endereço: Rua Oliveira Belo, nº 395, Bairro: Umarizal, Belém/PA, CEP: 66.050-380.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,21 @@ FÍGADO: 24.09
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 22 PA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rafael Jose Romero Garcia, cirurgião do aparelho digestivo, CRM 11825 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Fernanda Oliveira Barreto Garcia, cirurgiã do aparelho digestivo, CRM 11823 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Honorio Onofre de Medeiro Junior, cirurgião geral, CRM 9629 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Lena Claudia Maia Alencar, anestesiologista, CRM 7308 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Bruna Veiga Gonçalves, anestesiologista, CRM 11744 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Isaura Cunha de Melo, gastroenterologista, CRM 7336 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Allan Dias Vasconcelos Rodrigues, gastroenterologista, CRM 11764 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 22 PA 02
+
+I - responsável técnico: Rafael Jose Romero Garcia, cirurgião do aparelho digestivo, CRM 11825 - PA;
+
+II - membro: Fernanda Oliveira Barreto Garcia, cirurgiã do aparelho digestivo, CRM 11823 - PA;
+
+III - membro: Honorio Onofre de Medeiro Junior, cirurgião geral, CRM 9629 - PA;
+
+IV - membro: Lena Claudia Maia Alencar, anestesiologista, CRM 7308 - PA;
+
+V - membro: Bruna Veiga Gonçalves, anestesiologista, CRM 11744 - PA;
+
+VI - membro: Isaura Cunha de Melo, gastroenterologista, CRM 7336 - PA;
+
+VII - membro: Allan Dias Vasconcelos Rodrigues, gastroenterologista, CRM 11764 - PA.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

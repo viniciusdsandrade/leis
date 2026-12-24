@@ -25,7 +25,11 @@ CONSIDERANDO o disposto na cláusula décima do Convênio ICMS 110/07, de 28 de 
 
 CONSIDERANDO a solicitação da Secretaria de Fazenda do Estado do Rio de Janeiro por meio de mensagem eletrônica do dia 13.01.2019, registrada no processo SEI nº 12004.100001/2020-54, fica alterado o Ato COTEPE/PMPF 1/20, de 9 de janeiro de 2020, no item 19, referente à unidade federada supracitada:
 
-<table><tr></tr><tr><td><p>PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>GAC</p></td><td><p>GAP</p></td><td><p>DIESEL S10</p></td><td><p>ÓLEO DIESEL</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>QAV</p></td><td><p>AEHC</p></td><td><p>GNV</p></td><td><p>GNI</p></td><td><p>ÓLEO COMBUSTÍVEL</p></td></tr><tr><td></td><td></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ Kg)</p></td></tr><tr><td><p>19</p></td><td><p>RJ</p></td><td><p>4,9540</p></td><td><p>5,6171</p></td><td><p>3,8180</p></td><td><p>3,7110</p></td><td><p>-</p></td><td><p>4,9531</p></td><td><p>2,4456</p></td><td><p>4,0200</p></td><td><p>3,1010</p></td><td></td><td></td><td></td></tr></table>
+| PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ITEM | UF | GAC | GAP | DIESEL S10 | ÓLEO DIESEL | GLP (P13) | GLP | QAV | AEHC | GNV | GNI | ÓLEO COMBUSTÍVEL |  |
+|  |  | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ kg) | (R$/ kg) | (R$/ litro) | (R$/ litro) | (R$/ m³) | (R$/ m³) | (R$/ litro) | (R$/ Kg) |
+| 19 | RJ | 4,9540 | 5,6171 | 3,8180 | 3,7110 | - | 4,9531 | 2,4456 | 4,0200 | 3,1010 |  |  |  |
 
 Notas Explicativas:
 

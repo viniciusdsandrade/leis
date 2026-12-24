@@ -23,6 +23,10 @@ Aprovar a 1ª REFORMULAÇÃO ORÇAMENTÁRIA do Conselho Federal de Nutricionista
 
 CFN - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 12.798.000,00</p></td><td><p>Despesa Corrente: 12.798.000,00</p></td></tr><tr><td><p>Receita Capital: 3.240.000,00</p></td><td><p>Despesa Capital: 3.240.000,00</p></td></tr><tr><td><p>TOTAL: 16.038.000,00</p></td><td><p>TOTAL: 16.038.000,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 12.798.000,00 | Despesa Corrente: 12.798.000,00 |
+| Receita Capital: 3.240.000,00 | Despesa Capital: 3.240.000,00 |
+| TOTAL: 16.038.000,00 | TOTAL: 16.038.000,00 |
 
 NANCY DE ARAÚJO AGUIAR

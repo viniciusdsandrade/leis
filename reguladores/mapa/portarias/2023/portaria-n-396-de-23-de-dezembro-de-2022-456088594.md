@@ -27,6 +27,18 @@ Helena Pan Rugeri
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMANDA DE MOURA QUADROS</p></td>      <td rowspan="1" colspan="1"><p>20779</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALEXANDRE PONS SUNE</p></td>      <td rowspan="1" colspan="1"><p>5998</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JESSICA LUZARDO MARQUES</p></td>      <td rowspan="1" colspan="1"><p>18800</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDSON CAMILO MENESES GONÇALVES</p></td>      <td rowspan="1" colspan="1"><p>20967</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDIARA DIULIA MENEGOL COPETTI</p></td>      <td rowspan="1" colspan="1"><p>19808</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BIANCA STEINBRENNER SCHROPFER</p></td>      <td rowspan="1" colspan="1"><p>19418</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MIÉGE SANTOS FORTES</p></td>      <td rowspan="1" colspan="1"><p>20982</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JORDANA LEONHARDT DIEL</p></td>      <td rowspan="1" colspan="1"><p>17169</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ROUGET GIGENA WREGE</p></td>      <td rowspan="1" colspan="1"><p>8345</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LETÍCIA VIEIRA LIPERT PAZZIM</p></td>      <td rowspan="1" colspan="1"><p>20120</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCOS FELIPE ROLANTE DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>20797</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| AMANDA DE MOURA QUADROS | 20779 | RS |
+| ALEXANDRE PONS SUNE | 5998 | RS |
+| JESSICA LUZARDO MARQUES | 18800 | RS |
+| EDSON CAMILO MENESES GONÇALVES | 20967 | RS |
+| ANDIARA DIULIA MENEGOL COPETTI | 19808 | RS |
+| BIANCA STEINBRENNER SCHROPFER | 19418 | RS |
+| MIÉGE SANTOS FORTES | 20982 | RS |
+| JORDANA LEONHARDT DIEL | 17169 | RS |
+| ROUGET GIGENA WREGE | 8345 | RS |
+| LETÍCIA VIEIRA LIPERT PAZZIM | 20120 | RS |
+| MARCOS FELIPE ROLANTE DE OLIVEIRA | 20797 | RS |
 
 Esta Portaria entra em vigor na data de sua publicação.

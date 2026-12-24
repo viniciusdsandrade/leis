@@ -21,7 +21,17 @@ O O VICE-REITOR DA UNIVERSIDADE FEDERAL DE SERGIPE, NO EXERCÍCIO DA REITORIA, n
 
 **Art. 1º** - Homologar o resultado do Concurso Público de Provas e Títulos para Professor Efetivo do Departamento de Engenharia Química/Cidade Universitária Prof. José Aloísio de Campos, objeto do Edital nº 001/2022, publicado no D.O.U. em 21/01/2022, e no Correio de Sergipe em 22/01/2022, retificado através dos Editais de Retificação nº 1, 2 e 3, publicados no DOU em 10/02/2022, 07/03/2022 e 26/04/2022, respectivamente, e Edital Complementar, publicado no D.O.U em 18/03/2022, conforme informações que seguem:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Matérias de Ensino</p></td>      <td rowspan="1" colspan="1"><p>Fenômenos de Transporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplinas</p></td>      <td rowspan="1" colspan="1"><p>Mecânica dos Fluidos; Transferência de Calor; Transferência de Massa; Laboratório de Fenômenos de Transporte; Fenômenos de Transporte I e II; Tópicos Especiais em Fenômenos de Transporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Nível</p></td>      <td rowspan="1" colspan="1"><p>Adjunto-A - Nível I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regime de Trabalho</p></td>      <td rowspan="1" colspan="1"><p>Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Resultado Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ampla Concorrência</p></td>      <td rowspan="1" colspan="1"><p>1º LUGAR: LICIANNE PIMENTEL SANTA ROSA - 77,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cotas (Lei nº 12.990/2014)</p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cotas (Decreto nº 3.298/1999)</p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Matérias de Ensino</td><td>Fenômenos de Transporte</td></tr>
+<tr><td>Disciplinas</td><td>Mecânica dos Fluidos; Transferência de Calor; Transferência de Massa; Laboratório de Fenômenos de Transporte; Fenômenos de Transporte I e II; Tópicos Especiais em Fenômenos de Transporte</td></tr>
+<tr><td>Cargo/Nível</td><td>Adjunto-A - Nível I</td></tr>
+<tr><td>Regime de Trabalho</td><td>Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Resultado Final</td></tr>
+<tr><td>Ampla Concorrência</td><td>1º LUGAR: LICIANNE PIMENTEL SANTA ROSA - 77,62</td></tr>
+<tr><td>Cotas (Lei nº 12.990/2014)</td><td>Nenhum candidato aprovado</td></tr>
+<tr><td>Cotas (Decreto nº 3.298/1999)</td><td>Nenhum candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** - Esta PORTARIA entrará em vigor na data de sua publicação no Diário Oficial da União.
 

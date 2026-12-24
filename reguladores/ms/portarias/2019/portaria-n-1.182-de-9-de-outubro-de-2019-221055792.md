@@ -39,7 +39,9 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 21 05 SP 32</p></td></tr><tr><td><p>II - membro: Viviane Sonaglio, hematologista e hemoterapeuta, CRM 102203.</p></td></tr></table>
+I - Nº do SNT 1 21 05 SP 32
+
+II - membro: Viviane Sonaglio, hematologista e hemoterapeuta, CRM 102203.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

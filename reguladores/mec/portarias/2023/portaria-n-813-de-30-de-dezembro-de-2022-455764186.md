@@ -25,7 +25,18 @@ O PRESIDENTE DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO, no uso de suas 
 
 **Art. 2º** Em cumprimento ao Edital de Convocação nº 02/2022 - CGPLI, o FNDE torna público o Resultado Final das poesias:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CENTRO-OESTE</p></td>      <td rowspan="1" colspan="1"><p>631260e869292</p></td>      <td rowspan="1" colspan="1"><p>8,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CENTRO-OESTE</p></td>      <td rowspan="1" colspan="1"><p>63111a8cb9992</p></td>      <td rowspan="1" colspan="1"><p>8,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE</p></td>      <td rowspan="1" colspan="1"><p>62fbd40f2b9ad</p></td>      <td rowspan="1" colspan="1"><p>8,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE</p></td>      <td rowspan="1" colspan="1"><p>63125ded97c8c</p></td>      <td rowspan="1" colspan="1"><p>8,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE</p></td>      <td rowspan="1" colspan="1"><p>63121de65136e</p></td>      <td rowspan="1" colspan="1"><p>9,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE</p></td>      <td rowspan="1" colspan="1"><p>63111128bbe99</p></td>      <td rowspan="1" colspan="1"><p>8,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>6312405476b17</p></td>      <td rowspan="1" colspan="1"><p>8,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>6311f3b2971b0</p></td>      <td rowspan="1" colspan="1"><p>8,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUL</p></td>      <td rowspan="1" colspan="1"><p>6310b6b31ea09</p></td>      <td rowspan="1" colspan="1"><p>8,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUL</p></td>      <td rowspan="1" colspan="1"><p>631240974010a</p></td>      <td rowspan="1" colspan="1"><p>8,63</p></td>     </tr>    </tbody>   </table>
+| REGIÃO | Nº DE INSCRIÇÃO | NOTA |
+| --- | --- | --- |
+| CENTRO-OESTE | 631260e869292 | 8,68 |
+| CENTRO-OESTE | 63111a8cb9992 | 8,50 |
+| NORDESTE | 62fbd40f2b9ad | 8,92 |
+| NORDESTE | 63125ded97c8c | 8,64 |
+| NORTE | 63121de65136e | 9,04 |
+| NORTE | 63111128bbe99 | 8,72 |
+| SUDESTE | 6312405476b17 | 8,74 |
+| SUDESTE | 6311f3b2971b0 | 8,66 |
+| SUL | 6310b6b31ea09 | 8,70 |
+| SUL | 631240974010a | 8,63 |
 
 **Art.3º** A lista completa das poesias encontra-se disponível no portal do FNDE, em https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/programas-do-livro/consultas-editais/editais/edital-de-convocacao-02-2022-cgpli-concurso-brasil-200-anos-de-independencia-lendo-nossa-historia-escrevendo-nosso-futuro.
 

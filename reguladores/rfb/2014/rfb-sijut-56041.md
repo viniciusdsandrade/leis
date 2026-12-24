@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56041/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56041/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56041"
-sha256_texto: "395ee6e7f3758a06ec0061e45689c7a45b8d603b10a6d918e7ced1995807fc58"
+sha256_texto: "e1a08d54bf716bbf151fccb298d0caa4112a887f5109db7a032474c644c3d67e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 98, de 2 de setembro de 2014
@@ -27,6 +27,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA - SANTA CATARINA, no uso das
 
 **Art. 3º** Este ato entra em vigor na data de sua publicação produzindo efeitos a partir de 25/06/2002, data de sua abertura.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica</p>  		</td>  		<td>  			<p>CNPJ  			N.º</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BENTA  			LURDEMARA DE SOUZA - ME</p>  		</td>  		<td>  			<p>05.126.857/0001-76</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica | CNPJ N.º |
+| --- | --- |
+| BENTA LURDEMARA DE SOUZA - ME | 05.126.857/0001-76 |
 
 OTTO MARESCH

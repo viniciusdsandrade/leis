@@ -29,4 +29,17 @@ MARIÂNGELA ABRÃO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>CPF</p></td><td><p>Nome</p></td></tr><tr><td><p>954.014.319-53</p></td><td><p>Adriana Aparecida Pinto</p></td></tr><tr><td><p>261.533.458-16</p></td><td><p>Cassiane de Melo Fernandes</p></td></tr><tr><td><p>444.492.590-68</p></td><td><p>Claudia Colar Scolari</p></td></tr><tr><td><p>271.519.298-38</p></td><td><p>Fabrícia Faleiros Pimenta</p></td></tr><tr><td><p>164.519.488-45</p></td><td><p>Rodrigo Jesus Paolozzi</p></td></tr><tr><td><p>157.039.108-46</p></td><td><p>Sandra Mara Tenchena</p></td></tr><tr><td><p>026.599.679-11</p></td><td><p>Adriano Barbosa</p></td></tr><tr><td><p>669.915.014-68</p></td><td><p>Anabel Guedes Pessoa Nolasco</p></td></tr><tr><td><p>020.591.185-49</p></td><td><p>Bartholomeu Thadeu de Souza Rebouças</p></td></tr><tr><td><p>451.804.589-00</p></td><td><p>Eliseu Miguel Bertelli</p></td></tr><tr><td><p>695.607.656-04</p></td><td><p>Maria Adélia da Costa</p></td></tr><tr><td><p>114.706.638-80</p></td><td><p>Valéria Kemp Galdino</p></td></tr></table>
+| CPF | Nome |
+| --- | --- |
+| 954.014.319-53 | Adriana Aparecida Pinto |
+| 261.533.458-16 | Cassiane de Melo Fernandes |
+| 444.492.590-68 | Claudia Colar Scolari |
+| 271.519.298-38 | Fabrícia Faleiros Pimenta |
+| 164.519.488-45 | Rodrigo Jesus Paolozzi |
+| 157.039.108-46 | Sandra Mara Tenchena |
+| 026.599.679-11 | Adriano Barbosa |
+| 669.915.014-68 | Anabel Guedes Pessoa Nolasco |
+| 020.591.185-49 | Bartholomeu Thadeu de Souza Rebouças |
+| 451.804.589-00 | Eliseu Miguel Bertelli |
+| 695.607.656-04 | Maria Adélia da Costa |
+| 114.706.638-80 | Valéria Kemp Galdino |

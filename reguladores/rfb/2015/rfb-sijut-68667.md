@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68667/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68667/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68667"
-sha256_texto: "c86c59343e7271968df03390cda7212e117327f04c7edd45b13d45f33bad69ad"
+sha256_texto: "c13b49277cf600b6c49e18454470311a338b4df0599e9562eeeadb13e3407463"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 147, de 20 de outubro de 2015
@@ -43,8 +43,11 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CNPJ da pessoa jurídica excluída
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>02.838.468/0001-85</p>  		</td>  		<td>  			<p>MARCELO  			MOTORES E BOMBAS LTDA - ME</p>  		</td>  	</tr>  </table>
+| 02.838.468/0001-85 | MARCELO MOTORES E BOMBAS LTDA - ME |
+| --- | --- |
 
 Relação dos CPFs das pessoas físicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>010.147.304-49</p>  		</td>  		<td>  			<p>GARIBALDE  			CHIANCA DE CARVALHO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>019.016.054-34</p>  		</td>  		<td>  			<p>JOSÉ  			MARCELO PESSOA DE CARVALHO</p>  		</td>  	</tr>  </table>
+| 010.147.304-49 | GARIBALDE CHIANCA DE CARVALHO |
+| --- | --- |
+| 019.016.054-34 | JOSÉ MARCELO PESSOA DE CARVALHO |

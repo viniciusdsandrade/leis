@@ -23,7 +23,10 @@ O PRESIDENTE DA AGÊNCIA NACIONAL DE TELECOMUNICAÇÕES, no uso das atribuiçõe
 
 **Art. 2º** Em razão da transformação, o quantitativo final dos cargos comissionados citados no art. 1º estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Código</p></td><td rowspan="1" colspan="1"><p>Quantidade após a</p><p>Portaria nº 842/2020</p></td><td rowspan="1" colspan="1"><p>Quantidade proposta</p></td></tr><tr><td rowspan="1" colspan="1"><p>CCT-IV</p></td><td rowspan="1" colspan="1"><p>278</p></td><td rowspan="1" colspan="1"><p>277</p></td></tr><tr><td rowspan="1" colspan="1"><p>CCT-III</p></td><td rowspan="1" colspan="1"><p>94</p></td><td rowspan="1" colspan="1"><p>96</p></td></tr></table>
+| Código | Quantidade após a<br>Portaria nº 842/2020 | Quantidade proposta |
+| --- | --- | --- |
+| CCT-IV | 278 | 277 |
+| CCT-III | 94 | 96 |
 
 **Art. 3º** Esta Portaria entrará em vigor na data da sua publicação.
 

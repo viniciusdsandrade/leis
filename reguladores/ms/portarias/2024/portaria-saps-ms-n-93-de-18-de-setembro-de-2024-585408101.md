@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.090513/2023-20</p></td>      <td rowspan="1" colspan="1"><p>XXX.905.971-XX</p></td>      <td rowspan="1" colspan="1"><p>MARCELO WEYD CARDOSO</p></td>      <td rowspan="1" colspan="1"><p>4305669</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>TAPES</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.090513/2023-20 | XXX.905.971-XX | MARCELO WEYD CARDOSO | 4305669 | RS | TAPES | 04/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.090513/2023-20</p></td>      <td rowspan="1" colspan="1"><p>XXX.905.971-XX</p></td>      <td rowspan="1" colspan="1"><p>MARCELO WEYD CARDOSO</p></td>      <td rowspan="1" colspan="1"><p>5105776</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>TANGARÁ DA SERRA</p></td>      <td rowspan="1" colspan="1"><p>09/09/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.090513/2023-20 | XXX.905.971-XX | MARCELO WEYD CARDOSO | 5105776 | MT | TANGARÁ DA SERRA | 09/09/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

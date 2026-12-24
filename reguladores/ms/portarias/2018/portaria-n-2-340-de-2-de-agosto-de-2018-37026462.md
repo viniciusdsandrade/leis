@@ -61,4 +61,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CENTRO ESPECIALIZADO EM REABILITAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AL</p></td><td><p>PALMEIRA DOS INDIOS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11185701000118005</p></td><td></td><td></td><td><p>749.985,00</p></td><td><p>10302201585350027</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>749.985,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | PALMEIRA DOS INDIOS | FUNDO MUNICIPAL DE SAUDE | 11185701000118005 |  |  | 749.985,00 | 10302201585350027 |
+| TOTAL | 1 PROPOSTAS |  | 749.985,00 |  |  |  |  |

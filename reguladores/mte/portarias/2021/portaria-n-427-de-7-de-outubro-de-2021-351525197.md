@@ -29,7 +29,17 @@ O MINISTRO DO TRABALHO E PREVIDÊNCIA, no uso das atribuições que lhe conferem
 
 **Art. 4º** O subitem 14.1 do Anexo IV da NR-20 entrará em vigor, conforme cronograma de implantação disposto abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Cronograma de implantação para subitem 14.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano de fabricação da bomba de combustível.</p></td>      <td rowspan="1" colspan="1"><p>Data limite para instalação do sistema de recuperação de vapor.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 2019</p></td>      <td rowspan="1" colspan="1"><p>21 de setembro de 2031</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anterior a 2016</p></td>      <td rowspan="1" colspan="1"><p>21 de setembro de 2028</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anterior a 2014</p></td>      <td rowspan="1" colspan="1"><p>21 de setembro de 2027</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anterior a 2011</p></td>      <td rowspan="1" colspan="1"><p>21 de setembro de 2026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anterior a 2007</p></td>      <td rowspan="1" colspan="1"><p>21 de setembro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anterior a 2004</p></td>      <td rowspan="1" colspan="1"><p>21 de setembro de 2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Cronograma de implantação para subitem 14.1</td></tr>
+<tr><td>Ano de fabricação da bomba de combustível.</td><td>Data limite para instalação do sistema de recuperação de vapor.</td></tr>
+<tr><td>Até 2019</td><td>21 de setembro de 2031</td></tr>
+<tr><td>Anterior a 2016</td><td>21 de setembro de 2028</td></tr>
+<tr><td>Anterior a 2014</td><td>21 de setembro de 2027</td></tr>
+<tr><td>Anterior a 2011</td><td>21 de setembro de 2026</td></tr>
+<tr><td>Anterior a 2007</td><td>21 de setembro de 2024</td></tr>
+<tr><td>Anterior a 2004</td><td>21 de setembro de 2022</td></tr>
+</table>
 
 **Art. 5º** Na data da entrada em vigor desta, ficam revogadas as seguintes Portarias:
 

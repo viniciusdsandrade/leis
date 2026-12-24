@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54278/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54278/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54278"
-sha256_texto: "0737775ce5584a0ce377f9d66a0fbe5f5da9c3ab804e68993b9d5e5060439064"
+sha256_texto: "3bd5c231c52339ecb3b57ed00941749aab7127c51cea0989a2e713820d3520b6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 182, de 7 de julho de 2014
@@ -31,7 +31,10 @@ DATA INÍCIO VIGÊNCIA: 20/05/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROSS  			ALAN MACLEAN   			</p>  		</td>  		<td>  			<p>062.810.897-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALEX  			EDWARD KIRBY   			</p>  		</td>  		<td>  			<p>062.810.887-78</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| ROSS ALAN MACLEAN | 062.810.897-40 |
+| ALEX EDWARD KIRBY | 062.810.887-78 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5238/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5238/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5238"
-sha256_texto: "fe613de844629adaa5fc487976a628eda5330fa8ed16e97877bd96528b913efc"
+sha256_texto: "45a575c178f6e0c9a7a7120c13acf72ffa7f4fadcba316d9ba4f73fe963744d7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 74, de 17 de dezembro de 2003
@@ -39,4 +39,7 @@ CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA I 2000 Special Blend FILTRO BRANCO 15/10/2003 I 2000 Special Blend KING SIZE FILTER 15/10/2003
 
-<table>   <tbody><tr>    <td>     <p> CLASSE FISCAL</p>    </td>    <td>    MARCA COMERCIAL    </td>    <td>    VERSÃO     </td>    <td>    <p>VIGÊNCIA</p>    </td>    </tr>   <tr>    <td>    <p>I</p>     </td>    <td>    <p>2000</p>    </td>    <td>    <p>Special Blend FILTRO BRANCO</p>    </td>    <td>     <p>15/10/2003</p>    </td>    </tr>   <tr>    <td>    <p>I</p>    </td>    <td>     <p>2000</p>    </td>    <td>    <p>Special Blend KING SIZE FILTER</p>    </td>    <td>    <p>15/10/2003</p>     </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| I | 2000 | Special Blend FILTRO BRANCO | 15/10/2003 |
+| I | 2000 | Special Blend KING SIZE FILTER | 15/10/2003 |

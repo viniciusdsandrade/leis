@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art. 1º** Esta portaria certifica que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo nº 01420.100563/2024-02:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Comunidade</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Estado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>POVOAÇÃO DO RIO DOCE</p></td>      <td rowspan="1" colspan="1"><p>LINHARES</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>     </tr>    </tbody>   </table>
+| Comunidade | Município | Estado |
+| --- | --- | --- |
+| POVOAÇÃO DO RIO DOCE | LINHARES | ES |
 
 **Art. 2º** Fica autorizado o registro da presente certificação no Livro de Cadastro Geral nº 21, sob o n.º 3109, às fls. 133.
 

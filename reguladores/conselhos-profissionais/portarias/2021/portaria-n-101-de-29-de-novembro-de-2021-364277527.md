@@ -27,9 +27,30 @@ CONSIDERANDO o que preceitua o artigo 4º da Resolução CRCES nº 420 de 20 de 
 
 Parágrafo Único. Para a abertura do presente Crédito Adicional Suplementar serão utilizados recursos provenientes da Anulação Parcial ou Total de Dotações Orçamentárias, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p><strong>ANULAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Conta</strong></p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>PROJETO</p></td>      <td rowspan="1" colspan="1"><p><strong>Valor</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.003</p></td>      <td rowspan="1" colspan="1"><p>Passagens - colaboradores</p></td>      <td rowspan="1" colspan="1"><p>3013</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>Reformas</p></td>      <td rowspan="1" colspan="1"><p>5007</p></td>      <td rowspan="1" colspan="1"><p>30.960,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.002</p></td>      <td rowspan="1" colspan="1"><p>Máquinas e Equipamentos</p></td>      <td rowspan="1" colspan="1"><p>5009</p></td>      <td rowspan="1" colspan="1"><p>42.440,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.004</p></td>      <td rowspan="1" colspan="1"><p>Utensílios de copa e cozinha</p></td>      <td rowspan="1" colspan="1"><p>5009</p></td>      <td rowspan="1" colspan="1"><p>4.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>81<strong>.000,00</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4"><strong>ANULAÇÃO</strong></td></tr>
+<tr><td><strong>Conta</strong></td><td>Descrição</td><td>PROJETO</td><td><strong>Valor</strong></td></tr>
+<tr><td>6.3.1.3.02.04.003</td><td>Passagens - colaboradores</td><td>3013</td><td>3.000,00</td></tr>
+<tr><td>6.3.2.1.01.01.002</td><td>Reformas</td><td>5007</td><td>30.960,00</td></tr>
+<tr><td>6.3.2.1.03.01.002</td><td>Máquinas e Equipamentos</td><td>5009</td><td>42.440,00</td></tr>
+<tr><td>6.3.2.1.03.01.004</td><td>Utensílios de copa e cozinha</td><td>5009</td><td>4.600,00</td></tr>
+<tr><td colspan="4">81<strong>.000,00</strong></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p><strong>SUPLEMENTAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Conta</strong></p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Projeto</p></td>      <td rowspan="1" colspan="1"><p><strong>Valor</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>Gratificação de Natal - 13º salário</p></td>      <td rowspan="1" colspan="1"><p>2013</p></td>      <td rowspan="1" colspan="1"><p>31.000.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.005</p></td>      <td rowspan="1" colspan="1"><p>Férias</p></td>      <td rowspan="1" colspan="1"><p>2013</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.002</p></td>      <td rowspan="1" colspan="1"><p>Serviço de Assessoria e Consultoria</p></td>      <td rowspan="1" colspan="1"><p>5028</p></td>      <td rowspan="1" colspan="1"><p>2.530,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.008</p></td>      <td rowspan="1" colspan="1"><p>Serv. De limpeza, conserv. e jardinagem</p></td>      <td rowspan="1" colspan="1"><p>5008</p></td>      <td rowspan="1" colspan="1"><p>18.970,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.028</p></td>      <td rowspan="1" colspan="1"><p>Condomínios</p></td>      <td rowspan="1" colspan="1"><p>5008</p></td>      <td rowspan="1" colspan="1"><p>500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.06.001</p></td>      <td rowspan="1" colspan="1"><p>Auxilio deslocamento</p></td>      <td rowspan="1" colspan="1"><p>3014</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.001</p></td>      <td rowspan="1" colspan="1"><p>Móveis e utensílios de escritório</p></td>      <td rowspan="1" colspan="1"><p>3014</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p><strong>81.000,00</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4"><strong>SUPLEMENTAÇÃO</strong></td></tr>
+<tr><td><strong>Conta</strong></td><td>Descrição</td><td>Projeto</td><td><strong>Valor</strong></td></tr>
+<tr><td>6.3.1.1.01.01.004</td><td>Gratificação de Natal - 13º salário</td><td>2013</td><td>31.000.00</td></tr>
+<tr><td>6.3.1.1.01.01.005</td><td>Férias</td><td>2013</td><td>15.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.002</td><td>Serviço de Assessoria e Consultoria</td><td>5028</td><td>2.530,00</td></tr>
+<tr><td>6.3.1.3.02.01.008</td><td>Serv. De limpeza, conserv. e jardinagem</td><td>5008</td><td>18.970,00</td></tr>
+<tr><td>6.3.1.3.02.01.028</td><td>Condomínios</td><td>5008</td><td>500,00</td></tr>
+<tr><td>6.3.1.3.02.06.001</td><td>Auxilio deslocamento</td><td>3014</td><td>3.000,00</td></tr>
+<tr><td>6.3.2.1.03.01.001</td><td>Móveis e utensílios de escritório</td><td>3014</td><td>10.000,00</td></tr>
+<tr><td colspan="4"><strong>81.000,00</strong></td></tr>
+</table>
 
 **Art. 2º.** Esta Resolução entra em vigor nesta data.
 

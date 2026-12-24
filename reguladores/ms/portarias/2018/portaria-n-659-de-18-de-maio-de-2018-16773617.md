@@ -29,11 +29,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo, do hospital a seguir:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 40.594</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2232162</p></td><td><p>Fundação Hospitalar de Sapucaia do Sul - Sapucaia do Sul/RS</p></td><td></td></tr><tr><td><p>Leito: 28.02 UCINCo</p></td><td></td><td><p>06</p></td></tr></table>
+| Proposta SAIPS: 40.594 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2232162 | Fundação Hospitalar de Sapucaia do Sul - Sapucaia do Sul/RS |  |
+| Leito: 28.02 UCINCo |  | 06 |
 
 **Art. 2º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo - UTI Tipo II, do hospital a seguir:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS 20.549</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2080664</p></td><td><p>Santa Casa de Tupã - Santa Casa de Misericórdia de Tupã - Tupã/SP</p></td><td></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td></td><td><p>14</p></td></tr></table>
+| Proposta SAIPS 20.549 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2080664 | Santa Casa de Tupã - Santa Casa de Misericórdia de Tupã - Tupã/SP |  |
+| Leito: 26.01 Adulto |  | 14 |
 
 **Art. 3º** Os recursos financeiros destinados à habilitação de que trata o art. 1º estão contemplados na Portaria 1.480/GM/MS, de 10 de julho de 2012, que aprova a Etapa I do Plano de Ação da Rede Cegonha do Estado do Rio Grande do Sul, e aloca recursos financeiros para sua implementação.
 

@@ -25,11 +25,20 @@ Parágrafo único: O valor adicional de R$ 1.434.197,39 (um milhão, quatrocento
 
 1ª Dotação Orçamentária:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Discriminação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Valor</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.189.025,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.690,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.199.715,20</p></td>     </tr>    </tbody>   </table>
+| **Discriminação** | **Valor** |
+| --- | --- |
+| Corrente | R$ 8.189.025,07 |
+| Capital | R$ 10.690,13 |
+| TOTAL | R$ 8.199.715,20 |
 
 1ª Reformulação Orçamentária:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="1"><p><strong>Valor</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INICIAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.199.715,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplementação Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.384.197,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suplementação Despesa Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.633.912,59</p></td>     </tr>    </tbody>   </table>
+| Discriminação | **Valor** |
+| --- | --- |
+| INICIAL | R$ 8.199.715,20 |
+| Suplementação Despesa Corrente | R$ 1.384.197,39 |
+| Suplementação Despesa Capital | R$ 50.000,00 |
+| TOTAL | R$ 9.633.912,59 |
 
 Art 2º Esta portaria entra em vigor na data de sua deliberação.
 

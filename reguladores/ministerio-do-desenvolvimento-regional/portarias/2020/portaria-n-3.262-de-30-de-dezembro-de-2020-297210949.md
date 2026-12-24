@@ -45,4 +45,6 @@ ROGÉRIO MARINHO
 
 PROPOSTA SELECIONADA - MODALIDADE URBANIZAÇÃO E REGULARIZAÇÃO DE ASSENTAMENTOS PRECÁRIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Município beneficiado</p></td>      <td rowspan="1" colspan="1"><p>N. protocolo</p></td>      <td rowspan="1" colspan="1"><p>Tipologia</p></td>      <td rowspan="1" colspan="1"><p>Intervenção</p></td>      <td rowspan="1" colspan="1"><p>Valor de Financiamento (R$)</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Município de Curitiba</p></td>      <td rowspan="1" colspan="1"><p>Curitiba</p></td>      <td rowspan="1" colspan="1"><p>000036.1.62/2020-44</p></td>      <td rowspan="1" colspan="1"><p>Urbanização integral</p></td>      <td rowspan="1" colspan="1"><p>Urbanização - Vila Divino</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.504.000,00</p></td>      <td rowspan="1" colspan="1"><p>CAIXA</p></td>     </tr>    </tbody>   </table>
+| UF | Proponente | Município beneficiado | N. protocolo | Tipologia | Intervenção | Valor de Financiamento (R$) | Agente Financeiro |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | Município de Curitiba | Curitiba | 000036.1.62/2020-44 | Urbanização integral | Urbanização - Vila Divino | R$ 9.504.000,00 | CAIXA |

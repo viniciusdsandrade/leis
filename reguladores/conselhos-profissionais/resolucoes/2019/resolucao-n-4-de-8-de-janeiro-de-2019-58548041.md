@@ -23,7 +23,11 @@ O CONSELHO NACIONAL DE TÉCNICOS EM RADIOLOGIA, no uso da competência que lhe �
 
 **Art. 1º** - Os Conselhos Regionais de Técnicos em Radiologia ficam autorizados a promover conciliações administrativas e judiciais relativas a débitos de exercícios anteriores, podendo, para tanto, conceder descontos nos juros e multas, além de parcelamentos, na seguinte proporção:
 
-<table><tr></tr><tr><td><p>Quantidade de parcelas</p></td><td><p>Desconto Multa</p></td><td><p>Desconto juros</p></td></tr><tr><td><p>ÚNICA</p></td><td><p>100%</p></td><td><p>100%</p></td></tr><tr><td><p>2 a 6</p></td><td><p>80%</p></td><td><p>80%</p></td></tr><tr><td><p>7 a 12</p></td><td><p>60%</p></td><td><p>60%</p></td></tr></table>
+| Quantidade de parcelas | Desconto Multa | Desconto juros |
+| --- | --- | --- |
+| ÚNICA | 100% | 100% |
+| 2 a 6 | 80% | 80% |
+| 7 a 12 | 60% | 60% |
 
 **Art. 2º** - O CRTR instituirá Comissão Especial de Conciliação que será integrada, na condição de Coordenador, pelo Diretor Tesoureiro, além de outros dois integrantes escolhidos a critério do Plenário do CRTR. Art. 3º - A Comissão Especial de Conciliação terá por finalidade promover as conciliações de que trata esta Resolução, devendo adotar as medidas administrativas necessárias para a consecução de suas finalidades. Art. 4º - As conciliações serão tomadas a termo mediante Termo Administrativo de Conciliação de Dívida.
 
@@ -45,7 +49,8 @@ Termo Administrativo de Conciliação de Dívida (Pré-processual)
 
 O Conselho Regional de Técnicos em Radiologia de \_\_\_\_\_\_, doravante denominado CREDOR, neste ato representado pelo Diretor Tesoureiro, TR. \_, e o (a) TR. \_\_ (se pessoa física), ou a empresa (se pessoa jurídica) \_\_, neste ato representada por \_\_\_(qualificar o representante legal da empresa), doravante denominado DEVEDOR; considerando o permissivo previsto no art. 6º, § 2º, da Lei nº 12.514, de 28 de outubro de 2011, que expressamente autoriza os Conselhos de Profissionais Regulamentadas a promoverem recuperação de créditos e conceder descontos nos juros e multas; resolveM: Celebrar CONCILIAÇÃO em relação aos débitos referentes às anuidades dos exercícios (incluir multas relacionadas a processos administrativos, se houver), que o devedor, neste ato, os reconhece na integralidade, devidas por (nome da PF ou PJ) mediante os seguintes termos: Cláusula Primeira - o montante da dívida reconhecida pelo DEVEDOR, nela incluídos juros e multas, corresponde ao valor de R$ \_\_\_, \_; Cláusula Segunda - Para efeitos da presente CONCILIAÇÃO, após a concessão de descontos nos juros e nas multas, o montante é de R$ \_\_\_,\_\_\_\_; Cláusula Terceira - Para pagamento parcelado, fica estabelecido que o valor constante na Cláusula Segunda será dividido em.....(....) parcelas, comprometendo-se o DEVEDOR a pagar o débito estipulado na Cláusula Segunda, conforme discriminado abaixo:
 
-<table><tr></tr><tr><td><p>PARCELAS</p></td><td><p>VALOR ($)</p></td><td><p>DESCONTO</p></td><td><p>VENCIMENTO</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></table>
+| PARCELAS | VALOR ($) | DESCONTO | VENCIMENTO |
+| --- | --- | --- | --- |
 
 Cláusula Quarta - Fica convencionado entre as partes que o não pagamento pelo DEVEDOR de qualquer das parcelas nos vencimentos estipulados, implicará na imediata rescisão deste Termo, com o vencimento total do saldo remanescente, passando o débito a ser inscrito na Dívida Ativa da AUTARQUIA, com os acréscimos legais. Cláusula Quinta - O CREDOR não está obrigado a providenciar qualquer Notificação ou Interpelação para constituir o DEVEDOR em mora pelo não pagamento de qualquer das parcelas do presente Termo, sendo que o simples e puro inadimplemento já obrigará o DEVEDOR a pagar a totalidade remanescente com os acréscimos legais. Cláusula Sexta - A assinatura do presente Termo pelo DEVEDOR importa em confissão definitiva e irretratável do débito. Dessa forma, por estarem as partes ajustadas e compromissadas, firmam a presente conciliação em duas vias.
 

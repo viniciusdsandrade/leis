@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72831/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72831/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72831"
-sha256_texto: "e311602bff4fd4ac66887f1b791ef24b21a89e13a8428ad5e56e3d2305c1f51b"
+sha256_texto: "4ceb940cb3a58a264f43af24c4d518fd134edf8502a1be6e2fabbfd9765a93d4"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 14, de 6 de abril de 2016
@@ -41,4 +41,4 @@ Relação das pessoas excluídas do Parcelamento Especial (Paex 130).
 
 A
 
-<table>  	<col>  	<tr>  		<td>  			<p>02.627.309/0001-31</p>  		</td>  	</tr>  </table>
+02.627.309/0001-31

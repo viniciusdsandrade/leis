@@ -29,4 +29,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>N° DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>CE</p></td><td><p>CHOROZINHO</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE CHOROZINHO</p></td><td><p>36000312949202000</p></td><td><p>39270011</p></td><td><p>600.000,00</p></td><td><p>600.000,00</p></td><td><p>1030150192E890023</p></td></tr><tr><td><p>GO</p></td><td><p>INDIARA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000292911202000</p></td><td><p>28330014</p></td><td><p>100.000,00</p></td><td><p>100.000,00</p></td><td><p>1030150192E890052</p></td></tr><tr><td><p>MG</p></td><td><p>GOIANA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000310743202000</p></td><td><p>24880011</p></td><td><p>100.000,00</p></td><td><p>100.000,00</p></td><td><p>1030150192E890031</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | N° DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | CHOROZINHO | FUNDO MUNICIPAL DE SAÚDE DE CHOROZINHO | 36000312949202000 | 39270011 | 600.000,00 | 600.000,00 | 1030150192E890023 |
+| GO | INDIARA | FUNDO MUNICIPAL DE SAÚDE | 36000292911202000 | 28330014 | 100.000,00 | 100.000,00 | 1030150192E890052 |
+| MG | GOIANA | FUNDO MUNICIPAL DE SAÚDE | 36000310743202000 | 24880011 | 100.000,00 | 100.000,00 | 1030150192E890031 |

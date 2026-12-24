@@ -33,7 +33,9 @@ REDUÇÃO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI O
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>25000 - Ministério da Economia</p></td><td><p>89.802</p></td><td><p>105.177</p></td><td><p>132.251</p></td><td><p>163.225</p></td><td><p>192.200</p></td><td><p>208.074</p></td><td><p>224.548</p></td><td><p>240.522</p></td></tr></table>
+| Órgãos | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 25000 - Ministério da Economia | 89.802 | 105.177 | 132.251 | 163.225 | 192.200 | 208.074 | 224.548 | 240.522 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +47,9 @@ REDUÇÃO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI O
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>25000 - Ministério da Economia</p></td><td><p>671</p></td><td><p>671</p></td><td><p>932</p></td><td><p>932</p></td><td><p>932</p></td><td><p>932</p></td><td><p>932</p></td><td><p>932</p></td></tr></table>
+| Órgãos | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 25000 - Ministério da Economia | 671 | 671 | 932 | 932 | 932 | 932 | 932 | 932 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -57,7 +61,9 @@ REDUÇÃO NO CRONOGRAMA DE PAGAMENTO RELATIVO A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>81000 - Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>13.469</p></td><td><p>15.892</p></td><td><p>18.315</p></td><td><p>20.738</p></td><td><p>23.161</p></td><td><p>25.584</p></td><td><p>28.007</p></td><td><p>30.430</p></td></tr></table>
+| Órgãos | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 81000 - Ministério da Mulher, da Família e dos Direitos Humanos | 13.469 | 15.892 | 18.315 | 20.738 | 23.161 | 25.584 | 28.007 | 30.430 |
 
 ## ANEXO IV
 
@@ -65,7 +71,11 @@ REDUÇÃO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI O
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>44000 - Ministério do Meio Ambiente</p></td><td><p>-</p></td><td><p>-</p></td><td><p>10.000</p></td><td><p>20.000</p></td><td><p>30.000</p></td><td><p>40.000</p></td><td><p>50.000</p></td><td><p>60.000</p></td></tr><tr><td><p>81000 - Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>7.425</p></td><td><p>9.125</p></td><td><p>10.825</p></td><td><p>12.525</p></td><td><p>14.225</p></td><td><p>15.925</p></td><td><p>17.625</p></td><td><p>19.325</p></td></tr><tr><td><p>Total</p></td><td><p>7.425</p></td><td><p>9.125</p></td><td><p>20.825</p></td><td><p>32.525</p></td><td><p>44.225</p></td><td><p>55.925</p></td><td><p>67.625</p></td><td><p>79.325</p></td></tr></table>
+| Órgãos | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 44000 - Ministério do Meio Ambiente | - | - | 10.000 | 20.000 | 30.000 | 40.000 | 50.000 | 60.000 |
+| 81000 - Ministério da Mulher, da Família e dos Direitos Humanos | 7.425 | 9.125 | 10.825 | 12.525 | 14.225 | 15.925 | 17.625 | 19.325 |
+| Total | 7.425 | 9.125 | 20.825 | 32.525 | 44.225 | 55.925 | 67.625 | 79.325 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -75,7 +85,9 @@ REDUÇÃO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI O
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>30211 - Conselho Administrativo de Defesa Econômica - CADE*</p></td><td><p>2.996</p></td><td><p>4.650</p></td><td><p>4.800</p></td><td><p>4.950</p></td><td><p>5.100</p></td><td><p>5.250</p></td><td><p>5.400</p></td><td><p>5.550</p></td></tr></table>
+| Órgãos | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 30211 - Conselho Administrativo de Defesa Econômica - CADE\* | 2.996 | 4.650 | 4.800 | 4.950 | 5.100 | 5.250 | 5.400 | 5.550 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -87,7 +99,12 @@ ACRÉSCIMO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI 
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>25000 - Ministério da Economia</p></td><td><p>89.802</p></td><td><p>105.177</p></td><td><p>132.251</p></td><td><p>163.225</p></td><td><p>192.200</p></td><td><p>208.074</p></td><td><p>224.548</p></td><td><p>240.522</p></td></tr><tr><td><p>30211 - Conselho Administrativo de Defesa Econômica - CADE*</p></td><td><p>1.281</p></td><td><p>2.650</p></td><td><p>2.800</p></td><td><p>2.950</p></td><td><p>3.100</p></td><td><p>3.250</p></td><td><p>3.400</p></td><td><p>3.550</p></td></tr><tr><td><p>81000 - Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>18.043</p></td><td><p>21.859</p></td><td><p>25.675</p></td><td><p>29.491</p></td><td><p>33.307</p></td><td><p>37.123</p></td><td><p>40.939</p></td><td><p>44.755</p></td></tr><tr><td><p>Total</p></td><td><p>109.126</p></td><td><p>129.686</p></td><td><p>160.726</p></td><td><p>195.666</p></td><td><p>228.607</p></td><td><p>248.447</p></td><td><p>268.887</p></td><td><p>288.827</p></td></tr></table>
+| Órgãos | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 25000 - Ministério da Economia | 89.802 | 105.177 | 132.251 | 163.225 | 192.200 | 208.074 | 224.548 | 240.522 |
+| 30211 - Conselho Administrativo de Defesa Econômica - CADE\* | 1.281 | 2.650 | 2.800 | 2.950 | 3.100 | 3.250 | 3.400 | 3.550 |
+| 81000 - Ministério da Mulher, da Família e dos Direitos Humanos | 18.043 | 21.859 | 25.675 | 29.491 | 33.307 | 37.123 | 40.939 | 44.755 |
+| Total | 109.126 | 129.686 | 160.726 | 195.666 | 228.607 | 248.447 | 268.887 | 288.827 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -101,7 +118,13 @@ ACRÉSCIMO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI 
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>25000 - Ministério da Economia</p></td><td><p>671</p></td><td><p>130.671</p></td><td><p>165.932</p></td><td><p>165.932</p></td><td><p>165.932</p></td><td><p>120.932</p></td><td><p>75.932</p></td><td><p>932</p></td></tr><tr><td><p>30211 - Conselho Administrativo de Defesa Econômica - CADE*</p></td><td><p>1.715</p></td><td><p>2.000</p></td><td><p>2.000</p></td><td><p>2.000</p></td><td><p>2.000</p></td><td><p>2.000</p></td><td><p>2.000</p></td><td><p>2.000</p></td></tr><tr><td><p>44000 - Ministério do Meio Ambiente</p></td><td><p>47.500</p></td><td><p>60.000</p></td><td><p>60.000</p></td><td><p>60.000</p></td><td><p>60.000</p></td><td><p>60.000</p></td><td><p>60.000</p></td><td><p>60.000</p></td></tr><tr><td><p>81000 - Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>2.851</p></td><td><p>3.158</p></td><td><p>3.465</p></td><td><p>3.772</p></td><td><p>4.079</p></td><td><p>4.386</p></td><td><p>4.693</p></td><td><p>5.000</p></td></tr><tr><td><p>Total</p></td><td><p>52.737</p></td><td><p>195.829</p></td><td><p>231.397</p></td><td><p>231.704</p></td><td><p>232.011</p></td><td><p>187.318</p></td><td><p>142.625</p></td><td><p>67.932</p></td></tr></table>
+| Órgãos | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 25000 - Ministério da Economia | 671 | 130.671 | 165.932 | 165.932 | 165.932 | 120.932 | 75.932 | 932 |
+| 30211 - Conselho Administrativo de Defesa Econômica - CADE\* | 1.715 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 | 2.000 |
+| 44000 - Ministério do Meio Ambiente | 47.500 | 60.000 | 60.000 | 60.000 | 60.000 | 60.000 | 60.000 | 60.000 |
+| 81000 - Ministério da Mulher, da Família e dos Direitos Humanos | 2.851 | 3.158 | 3.465 | 3.772 | 4.079 | 4.386 | 4.693 | 5.000 |
+| Total | 52.737 | 195.829 | 231.397 | 231.704 | 232.011 | 187.318 | 142.625 | 67.932 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -115,6 +138,8 @@ ACRÉSCIMO NO CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI 
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>44000 - Ministério do Meio Ambiente</p></td><td><p>12.500</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Órgãos | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 44000 - Ministério do Meio Ambiente | 12.500 | - | - | - | - | - | - | - |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

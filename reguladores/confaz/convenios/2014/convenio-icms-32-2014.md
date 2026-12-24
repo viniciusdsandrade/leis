@@ -41,6 +41,88 @@ ANEXO ÚNICO
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MEDICAMENTO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Acetato de Ciproterona</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Acetato de Gosserrelina</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Acetato de Leuprorrelina</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Acetato de Octreotida</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Acetato de Triptorrelina</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Ácido Zolendrônico 4mg frasco-ampola</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Aetinomicina</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Alentuzumabe</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Amifostina (nome químico: ETANETIOL, 2- [(3- AMINOPROPIL) AMINO] -, DIHIDROGÊNIO FOSFATO (ESTER)]</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Aminoglutetimida</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Anastrozol</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Azacitidina</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Azatioprina</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Bevacizumabe</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Bicalutamida</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Bortezomibe</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Bussulfano</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Capecitabina</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Carboplatina</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Carmustina</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Cetuximabe</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Ciclofosfamida</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Cisplatinum</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Citarabina</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Citrato de Tamoxifeno</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Clodronato de Sódico</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>Clorambucil</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>Cloridatro de Granisetrona</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>Cloridrato de Clormetina</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>Cloridrato de Daunorubicina</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Cloridrato de doxorrubicina lipossomal peguilhado</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>Cloridrato de Doxorubicina</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>Cloridrato de gencitabina</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>Cloridrato de Idarubicina</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>Cloridrato de irinotecana</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>Cloridrato de Topotecana</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>Dacarbazina</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>Dasatinibe</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>Decitabina</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>Deferasirox</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>Dietilestilbestrol</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>Ditosilato de Lapatinibe</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>Docetaxel triidratado</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>Embonato de Triptorrelina</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>Etoposido</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>Everolino</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>Fluorouracil</p> </td> </tr><tr><td> <p>48</p> </td> <td> <p>Fosfato de Fludarabina</p> </td> </tr><tr><td> <p>49</p> </td> <td> <p>Fotemustina</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>Fulvestranto</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>Gefitinibe</p> </td> </tr><tr><td> <p>52</p> </td> <td> <p>Hidroxiuréia</p> </td> </tr><tr><td> <p>53</p> </td> <td> <p>I-asparaginase</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>Ifosfamida</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>Letrozol 2,5mg comprimido</p> </td> </tr><tr><td> <p>56</p> </td> <td> <p>Leucovorina</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>Lomustine</p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>Mercaptopurina</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>Mesna</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>Metotrexate</p> </td> </tr><tr><td> <p>61</p> </td> <td> <p>Mitomicina</p> </td> </tr><tr><td> <p>62</p> </td> <td> <p>Mitotano</p> </td> </tr><tr><td> <p>63</p> </td> <td> <p>Mitoxantrona</p> </td> </tr><tr><td> <p>64</p> </td> <td> <p>Mycobacterium Bovis BCG</p> </td> </tr><tr><td> <p>65</p> </td> <td> <p>Octreotida solução injetável 0,05mg, 0,5mg e 0,1mg ampolas 1ml</p> </td> </tr><tr><td> <p>66</p> </td> <td> <p>Oxaliplatina</p> </td> </tr><tr><td> <p>67</p> </td> <td> <p>Paclitaxel</p> </td> </tr><tr><td> <p>68</p> </td> <td> <p>Pamidronato dissódico</p> </td> </tr><tr><td> <p>69</p> </td> <td> <p>Pazopanibe</p> </td> </tr><tr><td> <p>70</p> </td> <td> <p>Pemetrexede dissódico</p> </td> </tr><tr><td> <p>71</p> </td> <td> <p>Sulfato de Bleomicina</p> </td> </tr><tr><td> <p>72</p> </td> <td> <p>Tartarato de Vinorelbina</p> </td> </tr><tr><td> <p>73</p> </td> <td> <p>Temozolomida</p> </td> </tr><tr><td> <p>74</p> </td> <td> <p>Teniposido</p> </td> </tr><tr><td> <p>75</p> </td> <td> <p>Tioguanina</p> </td> </tr><tr><td> <p>76</p> </td> <td> <p>Toremifeno</p> </td> </tr><tr><td> <p>77</p> </td> <td> <p>Tosilato de Sorafenibe</p> </td> </tr><tr><td> <p>78</p> </td> <td> <p>Tratuzumabe</p> </td> </tr><tr><td> <p>79</p> </td> <td> <p>Trióxido de Arsênio</p> </td> </tr><tr><td> <p>80</p> </td> <td> <p>Vimblastina</p> </td> </tr><tr><td> <p>81</p> </td> <td> <p>Vincristina</p> </td> </tr></tbody></table>
+| ITEM | MEDICAMENTO |
+| --- | --- |
+| 1 | Acetato de Ciproterona |
+| 2 | Acetato de Gosserrelina |
+| 3 | Acetato de Leuprorrelina |
+| 4 | Acetato de Octreotida |
+| 5 | Acetato de Triptorrelina |
+| 6 | Ácido Zolendrônico 4mg frasco-ampola |
+| 7 | Aetinomicina |
+| 8 | Alentuzumabe |
+| 9 | Amifostina (nome químico: ETANETIOL, 2- [(3- AMINOPROPIL) AMINO] -, DIHIDROGÊNIO FOSFATO (ESTER)] |
+| 10 | Aminoglutetimida |
+| 11 | Anastrozol |
+| 12 | Azacitidina |
+| 13 | Azatioprina |
+| 14 | Bevacizumabe |
+| 15 | Bicalutamida |
+| 16 | Bortezomibe |
+| 17 | Bussulfano |
+| 18 | Capecitabina |
+| 19 | Carboplatina |
+| 20 | Carmustina |
+| 21 | Cetuximabe |
+| 22 | Ciclofosfamida |
+| 23 | Cisplatinum |
+| 24 | Citarabina |
+| 25 | Citrato de Tamoxifeno |
+| 26 | Clodronato de Sódico |
+| 27 | Clorambucil |
+| 28 | Cloridatro de Granisetrona |
+| 29 | Cloridrato de Clormetina |
+| 30 | Cloridrato de Daunorubicina |
+| 31 | Cloridrato de doxorrubicina lipossomal peguilhado |
+| 32 | Cloridrato de Doxorubicina |
+| 33 | Cloridrato de gencitabina |
+| 34 | Cloridrato de Idarubicina |
+| 35 | Cloridrato de irinotecana |
+| 36 | Cloridrato de Topotecana |
+| 37 | Dacarbazina |
+| 38 | Dasatinibe |
+| 39 | Decitabina |
+| 40 | Deferasirox |
+| 41 | Dietilestilbestrol |
+| 42 | Ditosilato de Lapatinibe |
+| 43 | Docetaxel triidratado |
+| 44 | Embonato de Triptorrelina |
+| 45 | Etoposido |
+| 46 | Everolino |
+| 47 | Fluorouracil |
+| 48 | Fosfato de Fludarabina |
+| 49 | Fotemustina |
+| 50 | Fulvestranto |
+| 51 | Gefitinibe |
+| 52 | Hidroxiuréia |
+| 53 | I-asparaginase |
+| 54 | Ifosfamida |
+| 55 | Letrozol 2,5mg comprimido |
+| 56 | Leucovorina |
+| 57 | Lomustine |
+| 58 | Mercaptopurina |
+| 59 | Mesna |
+| 60 | Metotrexate |
+| 61 | Mitomicina |
+| 62 | Mitotano |
+| 63 | Mitoxantrona |
+| 64 | Mycobacterium Bovis BCG |
+| 65 | Octreotida solução injetável 0,05mg, 0,5mg e 0,1mg ampolas 1ml |
+| 66 | Oxaliplatina |
+| 67 | Paclitaxel |
+| 68 | Pamidronato dissódico |
+| 69 | Pazopanibe |
+| 70 | Pemetrexede dissódico |
+| 71 | Sulfato de Bleomicina |
+| 72 | Tartarato de Vinorelbina |
+| 73 | Temozolomida |
+| 74 | Teniposido |
+| 75 | Tioguanina |
+| 76 | Toremifeno |
+| 77 | Tosilato de Sorafenibe |
+| 78 | Tratuzumabe |
+| 79 | Trióxido de Arsênio |
+| 80 | Vimblastina |
+| 81 | Vincristina |
 
 ”.

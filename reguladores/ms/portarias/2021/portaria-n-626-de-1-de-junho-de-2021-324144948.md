@@ -39,7 +39,23 @@ FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 19 RJ 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Douglas Bastos Neves, cirurgião geral e cirurgião do aparelho digestivo, CRM 819913 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Marcelo Santos Silva D'Oliveira, cirurgião geral, CRM 905704 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Renato de Souza Cano, cirurgião geral, CRM 956953 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Viviane Akerman Stefanelli, cirurgiã geral e cirurgiã do aparelho digestivo, CRM 908550 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Rafaela Brito Capelli, cirurgiã geral, CRM 1022482 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Luiza Basilio Rodrigues, cirurgiã geral, CRM 1022474 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Gabriela Viana Vizzoni, cirurgiã geral, CRM 935646 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Hanna Vasconcelos Sena de Carvalho, cirurgiã geral, CRM 1040189 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 19 RJ 03
+
+VIII - membro: Douglas Bastos Neves, cirurgião geral e cirurgião do aparelho digestivo, CRM 819913 - RJ;
+
+IX - membro: Marcelo Santos Silva D'Oliveira, cirurgião geral, CRM 905704 - RJ;
+
+X - membro: Renato de Souza Cano, cirurgião geral, CRM 956953 - RJ;
+
+XI - membro: Viviane Akerman Stefanelli, cirurgiã geral e cirurgiã do aparelho digestivo, CRM 908550 - RJ;
+
+XII - membro: Rafaela Brito Capelli, cirurgiã geral, CRM 1022482 - RJ;
+
+XIII - membro: Luiza Basilio Rodrigues, cirurgiã geral, CRM 1022474 - RJ;
+
+XIV - membro: Gabriela Viana Vizzoni, cirurgiã geral, CRM 935646 - RJ;
+
+XV - membro: Hanna Vasconcelos Sena de Carvalho, cirurgiã geral, CRM 1040189 - RJ.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 4º da Portaria SAES/MS nº 101, de 02 de fevereiro de 2021, publicada no Diário Oficial da União (DOU) nº 25, de 05 de fevereiro de 2021, seção 1, página 191, o membro a seguir:
 
@@ -47,7 +63,9 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 21 RJ 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Regina Helena Lemos Leite Novaes, nefrologista pediátrica, CRM 405270 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 21 RJ 02
+
+VIII - membro: Regina Helena Lemos Leite Novaes, nefrologista pediátrica, CRM 405270 - RJ.
 
 **Art. 3º** Ficam incluídos na equipe de transplante autorizada no art. 1º da Portaria SAS/MS nº 887, de 24 de julho de 2019, publicada no Diário Oficial da União (DOU) nº 142, de 25 de julho de 2019, seção 1, página 167, os membros a seguir:
 
@@ -55,7 +73,21 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 19 RJ 26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral, CRM 597798 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 856215 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 964735 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Renata Marcolino Nogueira, cirurgiã geral, CRM 1119885 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Romolo Guida Junior, urologista, CRM 694126 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Thiago Pereira Bellinha, cirurgião geral, CRM 865079 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Victor Hugo Ribeiro Vieira, cirurgião geral, CRM 968200 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 19 RJ 26
+
+X - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral, CRM 597798 - RJ;
+
+XI - membro: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 856215 - RJ;
+
+XII - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 964735 - RJ;
+
+XIII - membro: Renata Marcolino Nogueira, cirurgiã geral, CRM 1119885 - RJ;
+
+XIV - membro: Romolo Guida Junior, urologista, CRM 694126 - RJ;
+
+XV - membro: Thiago Pereira Bellinha, cirurgião geral, CRM 865079 - RJ;
+
+XVI - membro: Victor Hugo Ribeiro Vieira, cirurgião geral, CRM 968200 - RJ.
 
 **Art. 4º** Ficam incluídos na equipe de transplante autorizada no art. 3º da Portaria SAS/MS nº 560, de 12 de maio de 2021, publicada no Diário Oficial da União (DOU) nº 93, de 19 de maio de 2021, Seção 1, página 230, os membros a seguir:
 
@@ -63,7 +95,21 @@ CORAÇÃO: 24.11
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 21 DF 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Adegil Henrique Miguel da Silva, cardiologista e intensivista, CRM 15015 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Murilo Teixeira Macedo, cirurgião cardiovascular, CRM 22064 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Ana Thalita de Oliveira Miranda, cirurgião cardiovascular, CRM 21696 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Mateus Saldanha Cardoso, radiologista e diagnóstico por imagem, CRM 27284 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Murilo Felipe Vilela, cardiologista, CRM 17106 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Nara Kobbaz Pereira de Almeida, cardiologista, CRM 27573 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Tatiane Sampaio de Souza, cirurgiã cardiovascular, CRM 17934 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 21 DF 01
+
+VI - membro: Adegil Henrique Miguel da Silva, cardiologista e intensivista, CRM 15015 - DF;
+
+VII - membro: Murilo Teixeira Macedo, cirurgião cardiovascular, CRM 22064 - DF;
+
+VIII - membro: Ana Thalita de Oliveira Miranda, cirurgião cardiovascular, CRM 21696 - DF;
+
+IX - membro: Mateus Saldanha Cardoso, radiologista e diagnóstico por imagem, CRM 27284 - DF;
+
+X - membro: Murilo Felipe Vilela, cardiologista, CRM 17106 - DF;
+
+XI - membro: Nara Kobbaz Pereira de Almeida, cardiologista, CRM 27573 - DF;
+
+XII - membro: Tatiane Sampaio de Souza, cirurgiã cardiovascular, CRM 17934 - DF.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

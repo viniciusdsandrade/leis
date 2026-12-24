@@ -33,4 +33,45 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXOS
 
-<table><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52101 - Ministério da Defesa - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>86.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 153</p></td><td><p>2058 218X</p></td><td><p>Operações de Garantia da Lei e da Ordem</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>86.000.000</p></td></tr><tr><td><p>05 153</p></td><td><p>2058 218X 0001</p></td><td><p>Operações de Garantia da Lei e da Ordem - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>86.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>121</p></td><td><p>36.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>48.500.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>1.500.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>86.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>86.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 71000 - Encargos Financeiros da União</p></td></tr><tr><td><p>UNIDADE: 71101 - Recursos sob Supervisão do Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0909</p></td><td><p>Operações Especiais: Outros Encargos Especiais</p></td><td><p>86.000.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 846</p></td><td><p>0909 00QO</p></td><td><p>Reserva para Participação da União no Capital de Empresas Estatais não Dependentes</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>86.000.000</p></td></tr><tr><td><p>28 846</p></td><td><p>0909 00QO 0001</p></td><td><p>Reserva para Participação da União no Capital de Empresas Estatais não Dependentes - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>86.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>5</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>929</p></td><td><p>86.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>86.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>86.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 26000 - Ministério da Educação</p></td></tr><tr><td><p>UNIDADE: 26101 - Ministério da Educação - Administração Direta</p></td></tr><tr><td><p>ANEXO III - atendimento ao § 2º do art.4º da Lei nº 13.808, de 15 de janeiro de 2019</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2109</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Educação</p></td><td><p>86.000.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>12 122</p></td><td><p>2109 20TP</p></td><td><p>Ativos Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>86.000.000</p></td></tr><tr><td><p>12 122</p></td><td><p>2109 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>86.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>86.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>86.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>86.000.000</p></td></tr></table>
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 52101 - Ministério da Defesa - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2058 | Defesa Nacional | 86.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 153 | 2058 218X | Operações de Garantia da Lei e da Ordem |  |  |  |  |  |  | 86.000.000 |
+| 05 153 | 2058 218X 0001 | Operações de Garantia da Lei e da Ordem - Nacional |  |  |  |  |  |  | 86.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 121 | 36.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 300 | 48.500.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 300 | 1.500.000 |
+| TOTAL - FISCAL | 86.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 86.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 71000 - Encargos Financeiros da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 71101 - Recursos sob Supervisão do Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0909 | Operações Especiais: Outros Encargos Especiais | 86.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 0909 00QO | Reserva para Participação da União no Capital de Empresas Estatais não Dependentes |  |  |  |  |  |  | 86.000.000 |
+| 28 846 | 0909 00QO 0001 | Reserva para Participação da União no Capital de Empresas Estatais não Dependentes - Nacional |  |  |  |  |  |  | 86.000.000 |
+|  |  |  | F | 5 | 2 | 90 | 0 | 929 | 86.000.000 |
+| TOTAL - FISCAL | 86.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 86.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 26000 - Ministério da Educação |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 26101 - Ministério da Educação - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO III - atendimento ao § 2º do art.4º da Lei nº 13.808, de 15 de janeiro de 2019 | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2109 | Programa de Gestão e Manutenção do Ministério da Educação | 86.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 12 122 | 2109 20TP | Ativos Civis da União |  |  |  |  |  |  | 86.000.000 |
+| 12 122 | 2109 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 86.000.000 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 86.000.000 |
+| TOTAL - FISCAL | 86.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 86.000.000 |  |  |  |  |  |  |  |  |

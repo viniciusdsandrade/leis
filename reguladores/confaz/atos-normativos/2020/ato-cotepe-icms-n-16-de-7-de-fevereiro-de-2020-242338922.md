@@ -33,4 +33,8 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr><td><p>SANTA CATARINA</p></td></tr><tr><td><p>48.</p></td><td><p>ASCENSUS TRADING &amp; LOGÍSTICA LTDA</p><p>CNPJ: 07.635.245/0001-34</p><p>I.E: 255.078.420</p></td></tr><tr><td><p>49.</p></td><td><p>COTIA VITÓRIA SERVIÇOS E COMÉRCIO S/A</p><p>CNPJ: 01.826.229/0003-04</p><p>I.E: 255.204.205</p></td></tr><tr><td><p>50.</p></td><td><p>WEGA INDÚSTRIA AERONÁUTICA LTDA</p><p>CNPJ: 08.194.198/0001-01</p><p>I.E: 255.228.449</p></td></tr></table>
+| SANTA CATARINA |  |
+| --- | --- |
+| 48. | ASCENSUS TRADING &amp; LOGÍSTICA LTDA<br>CNPJ: 07.635.245/0001-34<br>I.E: 255.078.420 |
+| 49. | COTIA VITÓRIA SERVIÇOS E COMÉRCIO S/A<br>CNPJ: 01.826.229/0003-04<br>I.E: 255.204.205 |
+| 50. | WEGA INDÚSTRIA AERONÁUTICA LTDA<br>CNPJ: 08.194.198/0001-01<br>I.E: 255.228.449 |

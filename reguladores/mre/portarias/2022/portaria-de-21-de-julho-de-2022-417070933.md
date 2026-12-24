@@ -107,7 +107,13 @@ Declaração de Execução de Atividades
 
 1\. Eu, [nome completo], matrícula SIAPE nº [número], ocupante do cargo de [denominação], do Quadro de Pessoal do [órgão público de origem], em exercício na(o) [órgão público de exercício], declaro ter participado, no ano em curso, das seguintes atividades relacionadas a curso, concurso público ou exame vestibular previstas no artigo 76-A da Lei nº 8.112/1990 e regulamentadas no Decreto nº 11.069/2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Horas trabalhadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total de horas trabalhadas no ano em curso</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Atividades</td><td>Instituição</td><td>Horas trabalhadas</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Total de horas trabalhadas no ano em curso</td><td></td></tr>
+</table>
 
 2\. Estou integralmente de acordo com as condições estabelecidas no Termo de Condições Gerais de Prestação de Serviços abaixo, especialmente no tocante às condições de realização dos serviços, metodologia, carga horária, valor da hora trabalhada, forma de pagamento e obrigações.
 
@@ -247,7 +253,13 @@ Brasília, \_\_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ de \_\_\_\_\_\_\_.
 
 (Apenas para outros profissionais que não sejam servidores públicos federais)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Processo nº</p></td>      <td rowspan="1" colspan="2"><p>Nota de empenho nº</p></td>      <td rowspan="1" colspan="1"><p>Valor:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Prestador de serviço:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF nº</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banco:</p></td>      <td rowspan="1" colspan="1"><p>Agência:</p></td>      <td rowspan="1" colspan="2"><p>Conta corrente:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td>Processo nº</td><td colspan="2">Nota de empenho nº</td><td>Valor:</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">Prestador de serviço:</td></tr>
+<tr><td>CPF nº</td><td></td><td colspan="2"></td></tr>
+<tr><td>Banco:</td><td>Agência:</td><td colspan="2">Conta corrente:</td></tr>
+</table>
 
 1\. OBJETO
 
@@ -293,8 +305,41 @@ Brasília, \_\_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ de \_\_\_\_\_\_\_.
 
 I - Instrutoria, banca examinadora e comissão em curso de formação, de desenvolvimento e de treinamento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição do serviço</p></td>      <td rowspan="1" colspan="1"><p>Equivalência com o Anexo do Decreto nº 11.069/2022</p></td>      <td rowspan="1" colspan="1"><p>Porcentagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Curso de Formação</p></td>      <td rowspan="1" colspan="1"><p>Instrutoria - professor titular</p></td>      <td rowspan="1" colspan="1"><p>Instrutoria em curso de formação de carreiras</p></td>      <td rowspan="1" colspan="1"><p>1,28%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Instrutoria - professor assistente</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1,28%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Curso de Aperfeiçoamento de Diplomatas</p></td>      <td rowspan="1" colspan="1"><p>Coordenação técnica e pedagógica. (presencial)</p></td>      <td rowspan="1" colspan="1"><p>Coordenação técnica e pedagógica</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Indicação de bibliografia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Instrutoria (presencial)</p></td>      <td rowspan="1" colspan="1"><p>Instrutoria em curso de desenvolvimento e aperfeiçoamento</p></td>      <td rowspan="1" colspan="1"><p>1,28%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Elaboração de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Correção de prova discursiva</p></td>      <td rowspan="1" colspan="1"><p>Correção de prova discursiva</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Julgamento de recurso</p></td>      <td rowspan="1" colspan="1"><p>Julgamento de recurso</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso de Altos Estudos</p></td>      <td rowspan="1" colspan="1"><p>Projeto de tese</p></td>      <td rowspan="1" colspan="1"><p>Avaliação de projeto de tese - coordenador da Comissão de Avaliação de Projetos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>0,91%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Avaliação de projeto de tese - membro da Comissão de Avaliação de Projetos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tese</p></td>      <td rowspan="1" colspan="1"><p>Orientação de pesquisa</p></td>      <td rowspan="1" colspan="1"><p>Orientação de trabalho de conclusão de curso de pós-graduação</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Relatoria de tese</p></td>      <td rowspan="1" colspan="1"><p>Julgamento de concurso de monografia</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Avaliação de tese por membro de banca examinadora</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Arguição</p></td>      <td rowspan="1" colspan="1"><p>Presidência de banca examinadora</p></td>      <td rowspan="1" colspan="1"><p>Exame oral</p></td>      <td rowspan="1" colspan="1"><p>0,91%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Vice-presidência de banca examinadora</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>0,82%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Demais membros de banca examinadora</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Relatoria</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Recursos</p></td>      <td rowspan="1" colspan="1"><p>Julgamento de recurso</p></td>      <td rowspan="1" colspan="1"><p>Julgamento de recurso</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Palestra</p></td>      <td rowspan="1" colspan="1"><p>Atividade de conferencista e de palestrante em evento de capacitação</p></td>      <td rowspan="1" colspan="1"><p>1,28%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Elaboração de material didático</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de material didático</p></td>      <td rowspan="1" colspan="1"><p>0,46%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Elaboração de material multimídia para curso a distância</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de material multimídia para curso a distância</p></td>      <td rowspan="1" colspan="1"><p>0,46%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Instrutoria</p></td>      <td rowspan="1" colspan="1"><p>Instrutoria em curso de treinamento</p></td>      <td rowspan="1" colspan="1"><p>0,97%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Descrição do serviço</td><td>Equivalência com o Anexo do Decreto nº 11.069/2022</td><td>Porcentagem</td></tr>
+<tr><td colspan="2">Curso de Formação</td><td>Instrutoria - professor titular</td><td>Instrutoria em curso de formação de carreiras</td><td>1,28%</td></tr>
+<tr><td colspan="2"></td><td>Instrutoria - professor assistente</td><td></td><td>1,28%</td></tr>
+<tr><td colspan="2">Curso de Aperfeiçoamento de Diplomatas</td><td>Coordenação técnica e pedagógica. (presencial)</td><td>Coordenação técnica e pedagógica</td><td>0,73%</td></tr>
+<tr><td colspan="2"></td><td>Indicação de bibliografia</td><td></td><td>0,73%</td></tr>
+<tr><td colspan="2"></td><td>Instrutoria (presencial)</td><td>Instrutoria em curso de desenvolvimento e aperfeiçoamento</td><td>1,28%</td></tr>
+<tr><td colspan="2"></td><td>Elaboração de questão de prova</td><td>Elaboração de questão de prova</td><td>0,73%</td></tr>
+<tr><td colspan="2"></td><td>Correção de prova discursiva</td><td>Correção de prova discursiva</td><td>0,73%</td></tr>
+<tr><td colspan="2"></td><td>Julgamento de recurso</td><td>Julgamento de recurso</td><td>0,73%</td></tr>
+<tr><td>Curso de Altos Estudos</td><td>Projeto de tese</td><td>Avaliação de projeto de tese - coordenador da Comissão de Avaliação de Projetos</td><td></td><td>0,91%</td></tr>
+<tr><td></td><td></td><td>Avaliação de projeto de tese - membro da Comissão de Avaliação de Projetos</td><td></td><td>0,73%</td></tr>
+<tr><td></td><td>Tese</td><td>Orientação de pesquisa</td><td>Orientação de trabalho de conclusão de curso de pós-graduação</td><td>0,73%</td></tr>
+<tr><td></td><td></td><td>Relatoria de tese</td><td>Julgamento de concurso de monografia</td><td>0,73%</td></tr>
+<tr><td></td><td></td><td>Avaliação de tese por membro de banca examinadora</td><td></td><td>0,73%</td></tr>
+<tr><td></td><td>Arguição</td><td>Presidência de banca examinadora</td><td>Exame oral</td><td>0,91%</td></tr>
+<tr><td></td><td></td><td>Vice-presidência de banca examinadora</td><td></td><td>0,82%</td></tr>
+<tr><td></td><td></td><td>Demais membros de banca examinadora</td><td></td><td>0,73%</td></tr>
+<tr><td></td><td></td><td>Relatoria</td><td></td><td>0,73%</td></tr>
+<tr><td></td><td>Recursos</td><td>Julgamento de recurso</td><td>Julgamento de recurso</td><td>0,73%</td></tr>
+<tr><td colspan="3">Palestra</td><td>Atividade de conferencista e de palestrante em evento de capacitação</td><td>1,28%</td></tr>
+<tr><td colspan="3">Elaboração de material didático</td><td>Elaboração de material didático</td><td>0,46%</td></tr>
+<tr><td colspan="3">Elaboração de material multimídia para curso a distância</td><td>Elaboração de material multimídia para curso a distância</td><td>0,46%</td></tr>
+<tr><td colspan="3">Instrutoria</td><td>Instrutoria em curso de treinamento</td><td>0,97%</td></tr>
+</table>
 
 II - Banca examinadora, comissão e logística de preparação e de realização de concurso público:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição do serviço</p></td>      <td rowspan="1" colspan="1"><p>Equivalência com o Anexo do Decreto nº 11.069/2022</p></td>      <td rowspan="1" colspan="1"><p>Porcentagem</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Planejamento</p></td>      <td rowspan="1" colspan="1"><p>Planejamento</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise crítica de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>Análise crítica de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correção de prova discursiva</p></td>      <td rowspan="1" colspan="1"><p>Correção de prova discursiva</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamento de recurso</p></td>      <td rowspan="1" colspan="1"><p>Julgamento de recurso</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exame oral e entrevista com candidatos submetidos a comissão</p></td>      <td rowspan="1" colspan="1"><p>Exame oral</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>    </tbody>   </table>
+| Descrição do serviço | Equivalência com o Anexo do Decreto nº 11.069/2022 | Porcentagem |
+| --- | --- | --- |
+| Planejamento | Planejamento | 0,73% |
+| Coordenação | Coordenação | 0,73% |
+| Elaboração de questão de prova | Elaboração de questão de prova | 0,73% |
+| Análise crítica de questão de prova | Análise crítica de questão de prova | 0,73% |
+| Correção de prova discursiva | Correção de prova discursiva | 0,73% |
+| Julgamento de recurso | Julgamento de recurso | 0,73% |
+| Exame oral e entrevista com candidatos submetidos a comissão | Exame oral | 0,73% |

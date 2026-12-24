@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64279/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64279/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64279"
-sha256_texto: "3915bd279ee207057224ef8077c35d36b72f5b6ed83436783d91517ad2f94a01"
+sha256_texto: "4150913ca5611cbb34a11f1ab4c4a8e95fa11cb9ed2c344c73e619d169ba20b4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 25, de 8 de maio de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO-SP, no uso da atribui
 
 **Art.1º.** Declarar cancelada de ofício a Certidão Negativa de Débitos Relativos às Contribuições Previdenciárias e às de Terceiros nº 001432015-88888053, expedida em 6 de maio de 2015, abaixo relacionada, em conformidade com os dados constantes do respectivo dossiê administrativo.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CEI Nº</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>DOSSIÊ Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1.230.18053/62</p>  		</td>  		<td>  			<p>ADEMIR FELIX</p>  		</td>  		<td>  			<p>10010.008757/0515-87</p>  		</td>  	</tr>  </table>
+| CEI Nº | CONTRIBUINTE | DOSSIÊ Nº |
+| --- | --- | --- |
+| 1.230.18053/62 | ADEMIR FELIX | 10010.008757/0515-87 |
 
 **Art. 2º.** Este Ato Declaratório entra em vigor na data de sua publicação.
 

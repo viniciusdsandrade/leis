@@ -27,7 +27,10 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art.1º** Ficam alterados os atributos dos medicamentos a seguir especificados, pertencentes ao Componente Especializado da Assistência Farmacêutica (CEAF) na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGOS/NOMES</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.72.001-7 NAPROXENO 250mg (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"><p>Incluir CID-10: M02.1, M02.3, M03.2, M03.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.72.002-5 NAPROXENO 500mg (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"><p>Incluir CID-10: M02.1, M02.3, M03.2, M03.6</p></td>     </tr>    </tbody>   </table>
+| CÓDIGOS/NOMES | ALTERAÇÕES |
+| --- | --- |
+| 06.04.72.001-7 NAPROXENO 250mg (POR COMPRIMIDO) | Incluir CID-10: M02.1, M02.3, M03.2, M03.6 |
+| 06.04.72.002-5 NAPROXENO 500mg (POR COMPRIMIDO) | Incluir CID-10: M02.1, M02.3, M03.2, M03.6 |
 
 **Art.2º** Caberá à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde (CGSI/DRAC/SAES/MS) a adoção de providências necessárias para adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS ( SIGTAP) e o Repositório de Terminologias em Saúde (RTS), com vistas a implantar as alterações definidas nesta Portaria.
 

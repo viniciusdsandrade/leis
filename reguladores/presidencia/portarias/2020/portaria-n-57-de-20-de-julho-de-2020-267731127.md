@@ -183,9 +183,16 @@ LUIZ EDUARDO RAMOS BAPTISTA PEREIRA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>REVISÃO E CONSOLIDAÇÃO DE ATOS NORMATIVOS INFERIORES A DECRETO (DECRETO Nº 10.139/20191)</p></td></tr><tr><td><p>FASE DE TRIAGEM</p><p>(listagem de todos os atos normativos inferiores a decreto editados no âmbito de suas competências e não revogados expressamente)</p></td></tr><tr><td><p>ÓRGÃO DA SEGOV:</p></td><td></td></tr></table>
+REVISÃO E CONSOLIDAÇÃO DE ATOS NORMATIVOS INFERIORES A DECRETO (DECRETO Nº 10.139/20191)
 
-<table><tr></tr><tr><td><p>Espécie de ato (1)</p></td><td><p>Número do ato (2)</p></td><td><p>Data do ato</p></td><td><p>Matéria</p></td><td><p>Ementa (se houver)</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr></table>
+FASE DE TRIAGEM
+
+(listagem de todos os atos normativos inferiores a decreto editados no âmbito de suas competências e não revogados expressamente)
+
+ÓRGÃO DA SEGOV:
+
+| Espécie de ato (1) | Número do ato (2) | Data do ato | Matéria | Ementa (se houver) |
+| --- | --- | --- | --- | --- |
 
 (1) - Portaria / Resolução / Instrução Normativa / Ofícios / Avisos / Orientações Normativas / Diretrizes / Recomendações / Outros
 
@@ -201,9 +208,17 @@ II - recomendações ou diretrizes cujo não atendimento não implique aos desti
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>REVISÃO E CONSOLIDAÇÃO DE ATOS NORMATIVOS INFERIORES A DECRETO (DECRETO 10.139/2019)</p></td></tr><tr><td><p>FASE DE EXAME</p><p>(Os atos normativos listados na fase de triagem deverão ser separados por pertinência temática e analisados pelos órgãos competentes quanto à aspectos de vigência e necessidade de revogação, revisão e consolidação)</p></td></tr><tr><td><p>ÓRGÃO DA SEGOV:</p></td><td></td></tr></table>
+REVISÃO E CONSOLIDAÇÃO DE ATOS NORMATIVOS INFERIORES A DECRETO (DECRETO 10.139/2019)
 
-<table><tr></tr><tr><td><p>Ato (1)</p></td><td><p>Ato em Vigência</p><p>(2)</p></td><td><p>Necessidade de Revisão</p><p>(3)</p></td><td><p>Necessidade de Revogação</p><p>(4)</p></td><td><p>Necessidade de Consolidação</p><p>(5)</p></td><td><p>Eixo Temático</p><p>(6)</p></td></tr><tr><td><p>Espécie</p></td><td><p>Número</p></td><td><p>Data</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+FASE DE EXAME
+
+(Os atos normativos listados na fase de triagem deverão ser separados por pertinência temática e analisados pelos órgãos competentes quanto à aspectos de vigência e necessidade de revogação, revisão e consolidação)
+
+ÓRGÃO DA SEGOV:
+
+| Ato (1) | Ato em Vigência<br>(2) | Necessidade de Revisão<br>(3) | Necessidade de Revogação<br>(4) | Necessidade de Consolidação<br>(5) | Eixo Temático<br>(6) |
+| --- | --- | --- | --- | --- | --- |
+| Espécie | Número | Data |  |  |  |
 
 (1) - Atos normativos indicados na fase de Triagem.
 

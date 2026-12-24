@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71894/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71894/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71894"
-sha256_texto: "9a52638fa169931ee4e4f1ceb660f32ed4282c0b49bb65a3810e412cfab4034e"
+sha256_texto: "7ed068f6d73ce16d9d04dcb1652999145ee0ddcbc825119bb01bb4128c50632c"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CGZ nº 6, de 1º de março de 2016
@@ -37,4 +37,6 @@ QUEOPS MONTEIRO DA SILVA
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.526.319/0001-83</p>  		</td>  		<td>  			<p>TELLURA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 19.526.319/0001-83 | TELLURA | De 376ml até 670ml | 2208.40.00 | N |

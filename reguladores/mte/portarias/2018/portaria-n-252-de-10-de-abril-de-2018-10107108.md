@@ -25,7 +25,18 @@ O MINISTRO DE ESTADO DO TRABALHO, no uso das atribuições que lhe conferem o in
 
 **Parágrafo único.** Em relação às máquinas usadas, as disposições da NR-12 e do Anexo X passam a vigorar conforme o quadro abaixo:
 
-<table><tr></tr><tr><td><p>Número de máquinas</p><p>por estabelecimento</p></td><td><p>Prazo</p></td><td><p>Escalonamento</p></td></tr><tr><td><p>Até 150 máquinas</p></td><td><p>3 (três) anos</p></td><td><p>Mínimo de 25% das máquinas nos primeiros 24 meses</p></td></tr><tr><td><p>De 151 a 200 máquinas</p></td><td><p>4 (quatro) anos</p></td><td><p>1º ano = 15% das máquinas</p></td></tr><tr><td></td><td><p>2º ano = 35% das máquinas</p></td></tr><tr><td></td><td><p>3º ano = 65% das máquinas</p></td></tr><tr><td></td><td><p>4º ano = 100% das máquinas</p></td></tr><tr><td><p>Mais de 200 máquinas</p></td><td><p>5 (cinco) anos</p></td><td><p>1º ano = 15% das máquinas</p></td></tr><tr><td></td><td><p>2º ano = 35% das máquinas</p></td></tr><tr><td></td><td><p>3º ano = 55% das máquinas</p></td></tr><tr><td></td><td><p>4º ano = 75% das máquinas</p></td></tr><tr><td></td><td><p>5º ano = 100% das máquinas</p></td></tr></table>
+| Número de máquinas<br>por estabelecimento | Prazo | Escalonamento |
+| --- | --- | --- |
+| Até 150 máquinas | 3 (três) anos | Mínimo de 25% das máquinas nos primeiros 24 meses |
+| De 151 a 200 máquinas | 4 (quatro) anos | 1º ano = 15% das máquinas |
+|  | 2º ano = 35% das máquinas |  |
+|  | 3º ano = 65% das máquinas |  |
+|  | 4º ano = 100% das máquinas |  |
+| Mais de 200 máquinas | 5 (cinco) anos | 1º ano = 15% das máquinas |
+|  | 2º ano = 35% das máquinas |  |
+|  | 3º ano = 55% das máquinas |  |
+|  | 4º ano = 75% das máquinas |  |
+|  | 5º ano = 100% das máquinas |  |
 
 **Art. 2º** Alterar a redação do item 12.84 e do subitem 12.84.1 da Norma Regulamentadora n.º 12 (NR-12) - Segurança no Trabalho em Máquinas e Equipamentos, aprovada pela Portaria MTb n.º 3.214/1978, com redação dada pela Portaria SIT n.º 197, de 17 de dezembro de 2010, que passam a vigorar com a seguinte redação:
 

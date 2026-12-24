@@ -27,4 +27,19 @@ ANTÔNIO AUGUSTO BRANDÃO DE ARAS
 
 ## ANEXO
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="3"><p>34000 - MINISTÉRIO PÚBLICO DA UNIÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>PESSOAL E ENCARGOS SOCIAIS / OUTRAS DESPESAS CORRENTES E DE CAPITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>PESSOAL E ENCARGOS</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS DESPESAS COR-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SOCIAIS</p></td>      <td rowspan="1" colspan="1"><p>RENTES E DE CAPITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>5.116.960.423</p></td>      <td rowspan="1" colspan="1"><p>1.372.684.871</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>5.769.267.748</p></td>      <td rowspan="1" colspan="1"><p>1.445.121.205</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>6.421.575.073</p></td>      <td rowspan="1" colspan="1"><p>1.517.557.538</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ DEZEMBRO</p></td>      <td rowspan="1" colspan="1"><p>6.431.575.073</p></td>      <td rowspan="1" colspan="1"><p>1.589.993.872</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nota: Esta programação não contém créditos especiais reabertos, e poderá sofrer alterações em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação de empenho ou créditos adicionais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="3">34000 - MINISTÉRIO PÚBLICO DA UNIÃO</td></tr>
+<tr><td colspan="3">CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2022</td></tr>
+<tr><td colspan="3">PESSOAL E ENCARGOS SOCIAIS / OUTRAS DESPESAS CORRENTES E DE CAPITAL</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>R$1,00</td></tr>
+<tr><td>MÊS</td><td>PESSOAL E ENCARGOS</td><td>OUTRAS DESPESAS COR-</td></tr>
+<tr><td></td><td>SOCIAIS</td><td>RENTES E DE CAPITAL</td></tr>
+<tr><td>ATÉ SETEMBRO</td><td>5.116.960.423</td><td>1.372.684.871</td></tr>
+<tr><td>ATÉ OUTUBRO</td><td>5.769.267.748</td><td>1.445.121.205</td></tr>
+<tr><td>ATÉ NOVEMBRO</td><td>6.421.575.073</td><td>1.517.557.538</td></tr>
+<tr><td>ATÉ DEZEMBRO</td><td>6.431.575.073</td><td>1.589.993.872</td></tr>
+<tr><td colspan="3">Nota: Esta programação não contém créditos especiais reabertos, e poderá sofrer alterações em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação de empenho ou créditos adicionais.</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+</table>

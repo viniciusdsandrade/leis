@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>PXS Serviços de Informatica Ltda</p> <p> </p> <p> </p> </td> <td> <p>02.981.289/0001-00</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PRS0232017,nome: ps320, versão:3.9 , código MD-5:</p> <p>42ebc58e9cf4695c5ec7af40739ad8c1</p> <p>*PS320</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PXS Serviços de Informatica Ltda | 02.981.289/0001-00 | Laudo de Análise Funcional de PAF-ECF número:PRS0232017,nome: ps320, versão:3.9 , código MD-5:<br>42ebc58e9cf4695c5ec7af40739ad8c1<br>\*PS320 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

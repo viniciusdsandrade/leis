@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa TECNOHOLD DEVELOPMENT TECHNOLOGY INDUSTRIA E COMERCIO LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 57.978.850/0001-86, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>PAINEL CONTROLADOR DE ALARME DE INCÊNDIO</p></td><td><p>-ENDEREÇÁVEL: SIGMA; AVALON; SAFIRA; FENIX e OEM´s;</p><p>-CONVENCIONAL: SOLUTION; FENIX 20L; SENTRY 04M; OEM´s;</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| PAINEL CONTROLADOR DE ALARME DE INCÊNDIO | -ENDEREÇÁVEL: SIGMA; AVALON; SAFIRA; FENIX e OEM´s;<br>-CONVENCIONAL: SOLUTION; FENIX 20L; SENTRY 04M; OEM´s; |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

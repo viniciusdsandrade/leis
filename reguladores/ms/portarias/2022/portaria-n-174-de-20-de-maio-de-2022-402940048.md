@@ -29,7 +29,9 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Ficam desabilitados leitos da Unidade de Terapia Intensiva (UTI) Adulto Tipo I, do estabelecimento de saúde a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS SUS A DESABILITAR</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE LEITOS UTI HABILITADOS SUS REMANESCENTES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420420</p></td>      <td rowspan="1" colspan="1"><p>CHAPECÓ</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL REGIONAL DO OESTE</p></td>      <td rowspan="1" colspan="1"><p>2537788</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>26.96 - UTI ADULTO TIPO I</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS SUS A DESABILITAR | TOTAL DE LEITOS UTI HABILITADOS SUS REMANESCENTES |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | 420420 | CHAPECÓ | HOSPITAL REGIONAL DO OESTE | 2537788 | MUNICIPAL | 26.96 - UTI ADULTO TIPO I | 3 | 0 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

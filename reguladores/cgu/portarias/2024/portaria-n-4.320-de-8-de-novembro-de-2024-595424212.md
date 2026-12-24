@@ -21,7 +21,12 @@ A SECRETÁRIA-EXECUTIVA DA CONTROLADORIA-GERAL DA UNIÃO, com fundamento no inci
 
 **Art. 1º** Delegar competência aos ocupantes dos seguintes cargos para a prática dos atos de gestão orçamentária e financeira referente à Unidade Gestora Executora 370004/CGCOF/DGC/SE/CGU:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL</p></td>      <td rowspan="1" colspan="1"><p>ENCARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador-Geral de Orçamento, Finanças e Contabilidade</p></td>      <td rowspan="1" colspan="1"><p>Ordenador de Despesas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador-Geral de Orçamento, Finanças e Contabilidade - Substituto</p></td>      <td rowspan="1" colspan="1"><p>Ordenador de Despesas - Substituto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Execução Orçamentária e Financeira</p></td>      <td rowspan="1" colspan="1"><p>Gestor Financeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Execução Orçamentária e Financeira - Substituto</p></td>      <td rowspan="1" colspan="1"><p>Gestor Financeiro - Substituto</p></td>     </tr>    </tbody>   </table>
+| RESPONSÁVEL | ENCARGO |
+| --- | --- |
+| Coordenador-Geral de Orçamento, Finanças e Contabilidade | Ordenador de Despesas |
+| Coordenador-Geral de Orçamento, Finanças e Contabilidade - Substituto | Ordenador de Despesas - Substituto |
+| Coordenador de Execução Orçamentária e Financeira | Gestor Financeiro |
+| Coordenador de Execução Orçamentária e Financeira - Substituto | Gestor Financeiro - Substituto |
 
 **Art. 2º** Nos casos de afastamentos legais do Coordenador de Execução Orçamentária e Financeira Titular e Substituto, fica delegado ao Chefe de Serviço de Diárias e Passagens o encargo de Gestor Financeiro - Substituto.
 

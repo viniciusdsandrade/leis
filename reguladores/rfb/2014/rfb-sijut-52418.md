@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52418/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52418/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52418"
-sha256_texto: "9876b419bc412268e05f200e8e4fd2909ee427517646842e73c9a24383f3c0d4"
+sha256_texto: "c4682513e57a80584fab112dc50a7bfbf90be33adc7839c7a3793c2a5d5b1ab3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 1, de 12 de maio de 2014
@@ -45,4 +45,7 @@ Relação das pessoas jurídicas (CNPJs) excluídas do Parcelamento Excepcional 
 
 Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento parcial.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>CNPJ</p>    </td>   </tr>   <tr>    <td>    <p>03.335.525/0001-76</p>    </td>    <td>    <p>48.434.930/0001-80</p>    </td>    <td>    <p>49.172.935/0001-44</p>    </td>    <td>    <p>58.782.053/0001-91</p>    </td>   </tr>   <tr>    <td>    <p>44.370.252/0001-88</p>    </td>    <td>    <p>*********************</p>    </td>    <td>    <p>*********************</p>    </td>    <td>    <p>**********************</p>    </td>   </tr>  </table>
+| CNPJ | CNPJ | CNPJ | CNPJ |
+| --- | --- | --- | --- |
+| 03.335.525/0001-76 | 48.434.930/0001-80 | 49.172.935/0001-44 | 58.782.053/0001-91 |
+| 44.370.252/0001-88 | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |

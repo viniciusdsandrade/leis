@@ -27,4 +27,6 @@ CARLOS EDUARDO MORENO SAMPAIO
 
 ## ANEXO I — RESULTADOS FINAIS - PARTICIPANTE APROVADO SUBJUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>CO_INSCRICAO</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>211120210362548</p></td>      <td rowspan="1" colspan="1"><p>MONIKY MARTINS BASTOS</p></td>     </tr>    </tbody>   </table>
+| Nº | CO\_INSCRICAO | Nome |
+| --- | --- | --- |
+| 1 | 211120210362548 | MONIKY MARTINS BASTOS |

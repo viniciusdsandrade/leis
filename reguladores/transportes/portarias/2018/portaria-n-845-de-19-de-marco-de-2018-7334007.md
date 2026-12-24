@@ -35,7 +35,9 @@ LUCIANO DE SOUZA CASTRO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: MATO GROSSO</p><p>Processo nº 50000.039988/2017-21</p></td></tr></table>
+Unidade da Federação: MATO GROSSO
+
+Processo nº 50000.039988/2017-21
 
 PROGRAMA DE TRABALHO PARA 2018 - 1ª alteração
 
@@ -45,10 +47,33 @@ Relação de Empreendimentos
 
 A - Programa de duplicação, restauração, revitalização, manutenção e conservação de rodovias
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>01.MT-040</p></td><td><p>Pavimentação asfáltica (Duplicação) km 05 (PQ Cuiabá)-km 28,16 (Sto. Antônio do Leverger)</p></td><td><p>1.422.127,16</p></td></tr><tr><td><p>02. MT-246</p></td><td><p>Execução de serviços de manutenção rodoviária (conservação e recuperação) nas rodovias MT-246,343,358 e 339 -trecho Barra do Bugres -Tangará da Serra</p></td><td><p>1.500.000,00</p></td></tr><tr><td><p>03. MT-010</p></td><td><p>Duplicação e ampliação de capacidade e segurança rodoviária da MT-010 (Rodovia Arquiteto Helder Cândia) -Cuiabá - Rosário Oeste-Entr. MT-251-Entr. BR-163/364 (Rodoanel)</p></td><td><p>15.000.000,00</p></td></tr><tr><td><p>04. MT-251</p></td><td><p>Duplicação e ampliação de capacidade da rodovia MT-251/020/Entr.MT-010-Trevo Fundação Bradesco</p></td><td><p>1.787.289,81</p></td></tr><tr><td><p>05. MT-010</p></td><td><p>Revitalização de rodovias - 92,00 km na rodovia MT-246, trecho Entr. MT-010 (Acorizal) - Entr. BR-</p><p>364 e BR-163 (Jangada)-20,40 km, na rodovia MT-010, trecho Entr. MT-402-Guia-Entr. MT-246-Rosário Oeste</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>06. Região 01 a 09</p></td><td><p>Implantação, manutenção e conservação da sinalização horizontal e vertical e de dispositivos de segurança nas rodovias administradas pela SINFRA</p></td><td><p>3.162.969,46</p></td></tr><tr><td><p>07. Região 01 a 09</p></td><td><p>Implantação da iluminação pública da travessia urbana de Cuiabá</p></td><td><p>5.000.000,00</p></td></tr><tr><td><p>08. Região 01 a 09</p></td><td><p>Serviços de conservação da malha viária da Região 01 a 09</p></td><td><p>12.712.710,19</p></td></tr><tr><td><p>09. Região 01 a 09</p></td><td><p>Gerenciamento de obras, controle tecnológico e apoio técnico a projetos de engenharia rodoviária</p></td><td><p>4.920.893,38</p></td></tr><tr><td><p>Total do Programa</p></td><td><p>46.505.990,00</p></td></tr></table>
+| Rodovia | Trecho | Custo (R$1,00) |
+| --- | --- | --- |
+| 01.MT-040 | Pavimentação asfáltica (Duplicação) km 05 (PQ Cuiabá)-km 28,16 (Sto. Antônio do Leverger) | 1.422.127,16 |
+| 02. MT-246 | Execução de serviços de manutenção rodoviária (conservação e recuperação) nas rodovias MT-246,343,358 e 339 -trecho Barra do Bugres -Tangará da Serra | 1.500.000,00 |
+| 03. MT-010 | Duplicação e ampliação de capacidade e segurança rodoviária da MT-010 (Rodovia Arquiteto Helder Cândia) -Cuiabá - Rosário Oeste-Entr. MT-251-Entr. BR-163/364 (Rodoanel) | 15.000.000,00 |
+| 04. MT-251 | Duplicação e ampliação de capacidade da rodovia MT-251/020/Entr.MT-010-Trevo Fundação Bradesco | 1.787.289,81 |
+| 05. MT-010 | Revitalização de rodovias - 92,00 km na rodovia MT-246, trecho Entr. MT-010 (Acorizal) - Entr. BR-<br>364 e BR-163 (Jangada)-20,40 km, na rodovia MT-010, trecho Entr. MT-402-Guia-Entr. MT-246-Rosário Oeste | 1.000.000,00 |
+| 06. Região 01 a 09 | Implantação, manutenção e conservação da sinalização horizontal e vertical e de dispositivos de segurança nas rodovias administradas pela SINFRA | 3.162.969,46 |
+| 07. Região 01 a 09 | Implantação da iluminação pública da travessia urbana de Cuiabá | 5.000.000,00 |
+| 08. Região 01 a 09 | Serviços de conservação da malha viária da Região 01 a 09 | 12.712.710,19 |
+| 09. Região 01 a 09 | Gerenciamento de obras, controle tecnológico e apoio técnico a projetos de engenharia rodoviária | 4.920.893,38 |
+| Total do Programa | 46.505.990,00 |  |
 
 CRONOGRAMA FINANCEIRO
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>DISCRIMINAÇÃO</p></td><td><p>TRIMESTRES</p></td><td><p>TOTAL DO PROGRAMA</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td></td></tr><tr><td><p>01. MT-040</p></td><td><p>355.531,79</p></td><td><p>355.531,79</p></td><td><p>355.531,79</p></td><td><p>355.531,79</p></td><td><p>1.422.127,16</p></td></tr><tr><td><p>02. MT-246</p></td><td><p>375.000,00</p></td><td><p>375.000,00</p></td><td><p>375.000,00</p></td><td><p>375.000,00</p></td><td><p>1.500.000,00</p></td></tr><tr><td><p>03. MT-010</p></td><td><p>3.750.000,00</p></td><td><p>3.750.000,00</p></td><td><p>3.750.000,00</p></td><td><p>3.750.000,00</p></td><td><p>3.750.000,00</p></td></tr><tr><td><p>04. MT-251</p></td><td><p>446.822,45</p></td><td><p>446.822,45</p></td><td><p>446.822,45</p></td><td><p>446.822,46</p></td><td><p>1.787.289,81</p></td></tr><tr><td><p>05. MT-010</p></td><td><p>250.000,00</p></td><td><p>250.000,00</p></td><td><p>250.000,00</p></td><td><p>250.000,00</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>06. Região 01 a 09</p></td><td><p>790.742,37</p></td><td><p>790.742,37</p></td><td><p>790.742,37</p></td><td><p>790.742,37</p></td><td><p>3.162.969,46</p></td></tr><tr><td><p>07. Região 01 a 09</p></td><td><p>1.250.000,00</p></td><td><p>1.250.000,00</p></td><td><p>1.250.000,00</p></td><td><p>1.250.000,00</p></td><td><p>5.000.000,00</p></td></tr><tr><td><p>08. Região 01 a 09</p></td><td><p>3.178.177,55</p></td><td><p>3.178.177,55</p></td><td><p>3.178.177,55</p></td><td><p>3.178.177,54</p></td><td><p>12.712.710,19</p></td></tr><tr><td><p>09. Região 01 a 09</p></td><td><p>1.230.223,35</p></td><td><p>1.230.223,35</p></td><td><p>1.230.223,35</p></td><td><p>1.230.223,35</p></td><td><p>4.920.893,38</p></td></tr><tr><td><p>Total da Unidade da Federação</p></td><td><p>11.626.497,51</p></td><td><p>11.626.497,51</p></td><td><p>11.626.497,51</p></td><td><p>11.626.497,51</p></td><td><p>46.505.990,00</p></td></tr></table>
+| DISCRIMINAÇÃO | TRIMESTRES | TOTAL DO PROGRAMA |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 2º | 3º | 4º |  |
+| 01. MT-040 | 355.531,79 | 355.531,79 | 355.531,79 | 355.531,79 | 1.422.127,16 |
+| 02. MT-246 | 375.000,00 | 375.000,00 | 375.000,00 | 375.000,00 | 1.500.000,00 |
+| 03. MT-010 | 3.750.000,00 | 3.750.000,00 | 3.750.000,00 | 3.750.000,00 | 3.750.000,00 |
+| 04. MT-251 | 446.822,45 | 446.822,45 | 446.822,45 | 446.822,46 | 1.787.289,81 |
+| 05. MT-010 | 250.000,00 | 250.000,00 | 250.000,00 | 250.000,00 | 1.000.000,00 |
+| 06. Região 01 a 09 | 790.742,37 | 790.742,37 | 790.742,37 | 790.742,37 | 3.162.969,46 |
+| 07. Região 01 a 09 | 1.250.000,00 | 1.250.000,00 | 1.250.000,00 | 1.250.000,00 | 5.000.000,00 |
+| 08. Região 01 a 09 | 3.178.177,55 | 3.178.177,55 | 3.178.177,55 | 3.178.177,54 | 12.712.710,19 |
+| 09. Região 01 a 09 | 1.230.223,35 | 1.230.223,35 | 1.230.223,35 | 1.230.223,35 | 4.920.893,38 |
+| Total da Unidade da Federação | 11.626.497,51 | 11.626.497,51 | 11.626.497,51 | 11.626.497,51 | 46.505.990,00 |

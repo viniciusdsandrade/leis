@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47255/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47255/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47255"
-sha256_texto: "2fb070355167be9519c266ab906db8ab4ae956b005feabe2245a12bf4b7794c9"
+sha256_texto: "81e8e39cde3ca64b720ec6fefe9a19a5e5cc1150a6e7983d168b820c1a00d841"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MRA nº 43, de 23 de outubro de 2013
@@ -43,4 +43,10 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>38.851.986/0001-86 </p>    </td>    <td colspan="2">    <p>46.174.330/0001-02 </p>    </td>    <td>    <p>48.358.022/0001-54 </p>    </td>   </tr>   <tr>    <td>    <p>49.896.855/0001-31 </p>    </td>    <td colspan="2">    <p>51.510.097/0001-13 </p>    </td>    <td>    <p>54.093.018/0001-04 </p>    </td>   </tr>   <tr>    <td>    <p>58.454.398/0001-16 </p>    </td>    <td colspan="2">    <p>58.681.115/0001-79 </p>    </td>    <td>    <p>64.544.539/0001-94 </p>    </td>   </tr>   <tr>    <td>    <p>66.583.931/0001-78 </p>    </td>    <td>    <p> </p>    </td>    <td colspan="2">    <p> </p>    </td>   </tr>      <tr>    <td></td>    <td></td>    <td></td>    <td></td>   </tr>     </table>
+<table>
+<tr><td>38.851.986/0001-86</td><td colspan="2">46.174.330/0001-02</td><td>48.358.022/0001-54</td></tr>
+<tr><td>49.896.855/0001-31</td><td colspan="2">51.510.097/0001-13</td><td>54.093.018/0001-04</td></tr>
+<tr><td>58.454.398/0001-16</td><td colspan="2">58.681.115/0001-79</td><td>64.544.539/0001-94</td></tr>
+<tr><td>66.583.931/0001-78</td><td></td><td colspan="2"></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>

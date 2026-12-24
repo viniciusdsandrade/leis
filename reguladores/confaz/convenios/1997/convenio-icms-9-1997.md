@@ -41,7 +41,10 @@ CONVÊNIO
 
 Fica o Estado do Paraná autorizado a conceder isenção do ICMS nas operações interestaduais com os seguintes produtos:
 
-<table><tr><td>               <p>      MERCADORIA     </p>    </td>    <td>               <p>      CÓDIGO NBM/SH     </p>    </td>   </tr><tr><td>               <p>      RAMI penteado, alvejado, tops e noil     </p>    </td>    <td>               <p>      5305.99.11     </p>    </td>   </tr><tr><td>               <p>      FIOS DE RAMI puro e misto     </p>    </td>    <td>               <p>      5308.90.00     </p>    </td>   </tr></table>
+| MERCADORIA | CÓDIGO NBM/SH |
+| --- | --- |
+| RAMI penteado, alvejado, tops e noil | 5305.99.11 |
+| FIOS DE RAMI puro e misto | 5308.90.00 |
 
 Cláusula segunda
 

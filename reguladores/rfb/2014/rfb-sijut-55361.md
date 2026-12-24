@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55361/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55361/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55361"
-sha256_texto: "f29f31e143fee479fc11e06433af171c3ebc8c8550d0e1fbfdae997fa55e9127"
+sha256_texto: "4ec319b24c15f540a7190bbbd826e5828582ab24891d2389ebbedd42c0e5b7bf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 3, de 19 de agosto de 2014
@@ -43,4 +43,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CNPJ da pessoa jurídica excluída:
 
-<table>  	<col>  	<tr>  		<td>  			<p>72.060.247/0001-04</p>  		</td>  	</tr>  </table>
+72.060.247/0001-04

@@ -29,7 +29,10 @@ C O N V Ê N I O
 
 “
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      05     </p>    </td>    <td>     <p>      Transit do Brasil Ltda     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      Todo Território Nacional     </p>     <p>      (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>      111     </p>    </td>    <td>     <p>      Telebit Telecomunicações e Participações S/A     </p>    </td>    <td>     <p>      Belo Horizonte - MG     </p>    </td>    <td>     <p>      Todo Território Nacional     </p>     <p>      (STFC Local, LDN e LDI)     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 05 | Transit do Brasil Ltda | São Paulo - SP | Todo Território Nacional<br>(STFC Local, LDN e LDI) |
+| 111 | Telebit Telecomunicações e Participações S/A | Belo Horizonte - MG | Todo Território Nacional<br>(STFC Local, LDN e LDI) |
 
 ”.
 
@@ -37,7 +40,10 @@ C O N V Ê N I O
 
 “
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      127     </p>    </td>    <td>     <p>      Via Telecom S/A     </p>    </td>    <td>     <p>      Belo Horizonte - MG     </p>    </td>    <td>     <p>      SP, RJ, MG, PR, DF.     </p>     <p>      (STFC Local)     </p>    </td>   </tr><tr><td>     <p>      128     </p>    </td>    <td>     <p>      Ipê Informática Ltda     </p>    </td>    <td>     <p>      Curitiba - PR     </p>    </td>    <td>     <p>      Todo Território Nacional     </p>     <p>      (SCM)     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 127 | Via Telecom S/A | Belo Horizonte - MG | SP, RJ, MG, PR, DF.<br>(STFC Local) |
+| 128 | Ipê Informática Ltda | Curitiba - PR | Todo Território Nacional<br>(SCM) |
 
 ”.
 

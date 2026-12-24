@@ -53,7 +53,12 @@ ROBERTO CÉSAR DE OLIVEIRA VIEGAS
 
 3.1 O período de inscrição no 6º CVMCC terá início às 00h00m do dia 31/10/2022 e se encerrará às 23h59m do dia 25/11/2022, horário de Brasília, conforme o cronograma que segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Período</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>31/10/2022 a 25/11/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamento dos vídeos pela Comissão Julgadora da CGU</p></td>      <td rowspan="1" colspan="1"><p>28/11/2022 a 02/12/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Publicação de resultado final</p></td>      <td rowspan="1" colspan="1"><p>Até 07/12/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entrega da Premiação</p></td>      <td rowspan="1" colspan="1"><p>01/01/2023 a 31/01/2023</p></td>     </tr>    </tbody>   </table>
+| Atividade | Período |
+| --- | --- |
+| Inscrição | 31/10/2022 a 25/11/2022 |
+| Julgamento dos vídeos pela Comissão Julgadora da CGU | 28/11/2022 a 02/12/2022 |
+| Publicação de resultado final | Até 07/12/2022 |
+| Entrega da Premiação | 01/01/2023 a 31/01/2023 |
 
 3.2 A inscrição e participação no 6º CVMCC é totalmente gratuita.
 
@@ -109,7 +114,13 @@ d) consistirem em plágio ou flagrante desrespeito aos direitos de terceiros.
 
 5.2 Os vídeos serão classificados de acordo com os seguintes critérios de avaliação: aderência ao tema, qualidade do roteiro, qualidade do vídeo e qualidade do áudio, conforme pontuação a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Critério de Avaliação</p></td>      <td rowspan="1" colspan="1"><p>Pontuação máxima</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aderência ao tema</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Qualidade do Roteiro</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Qualidade do Vídeo</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Qualidade do Áudio</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pontuação total</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>    </tbody>   </table>
+| Critério de Avaliação | Pontuação máxima |
+| --- | --- |
+| Aderência ao tema | 3 |
+| Qualidade do Roteiro | 3 |
+| Qualidade do Vídeo | 2 |
+| Qualidade do Áudio | 2 |
+| Pontuação total | 10 |
 
 5.3 A Comissão Julgadora é soberana para decidir, dentre os vídeos produzidos, os 03 (três) melhores, respeitados os critérios de julgamento definidos neste regulamento.
 

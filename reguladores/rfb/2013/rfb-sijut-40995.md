@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40995/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40995/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40995"
-sha256_texto: "b664e774172c3c6e9076c66cde0341042b1458622549c2166f8b1f4087a1509f"
+sha256_texto: "110d53adeade27759e5ffab6b9078c783e31db5f9302d20d17a17056947561d2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 49, de 10 de abril de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 822.492 (oitocentos e vinte dois mil , quatrocentos e noventa e dois) selos para importação, código 9829-14, Tipo Uísque, cor amarelo, todos destinados à selagem no exterior dos produtos e quantidades abaixo especificados.
 
-<table>   <tr>    <td>    <p>Unidade </p>    </td>    <td>    <p>Caixa </p>    </td>    <td>    <p>Marca comercial </p>    </td>    <td>    <p>Características do produto </p>    </td>   </tr>   <tr>    <td>    <p>742.896 </p>    </td>    <td>    <p>61.908 </p>    </td>    <td>    <p>Uísque Johnnie Walker Red Label </p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40 GL idade até    8 anos. </p>    </td>   </tr>   <tr>    <td>    <p>79.596 </p>    </td>    <td>    <p>6.633 </p>    </td>    <td>    <p>Uísque Johnnie Walker Black Label </p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40 GL idade    entre 8 e 12 anos. </p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 742.896 | 61.908 | Uísque Johnnie Walker Red Label | Em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 79.596 | 6.633 | Uísque Johnnie Walker Black Label | Em caixas de 12 garrafas de 1000 ml 40 GL idade entre 8 e 12 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

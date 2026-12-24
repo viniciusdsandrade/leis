@@ -53,4 +53,18 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERADO</p></td><td><p>UNIDADE</p></td><td><p>VALOR (R$)</p></td></tr><tr><td><p>AC</p></td><td><p>120000</p></td><td><p>SES AC</p></td><td><p>Hospital de Dermatologia do Cruzeiro do Sul - Cruzeiro do Sul</p></td><td><p>153.800,00</p></td></tr><tr><td><p>AM</p></td><td><p>130000</p></td><td><p>SES AM</p></td><td><p>Hospital Geral Dr. Geraldo da Rocha - ex Colônia Antônio Aleixo- Manaus</p></td><td><p>76.900,00</p></td></tr><tr><td><p>CE</p></td><td><p>230000</p></td><td><p>SES CE</p></td><td><p>Hospital de Dermatologia Sanitária Antônio Diogo</p></td><td><p>77.200,00</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>SES MG</p></td><td><p>Casa de Saúde Santa Fé - Três Corações</p></td><td><p>76.900,00</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>SES MG</p></td><td><p>Casa de Saúde São Francisco de Assis - Bambuí</p></td><td><p>76.900,00</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>SES MG</p></td><td><p>Casa de Saúde Santa Izabel - Betim</p></td><td><p>76.900,00</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>SES MG</p></td><td><p>Casa de Saúde Padre Damião</p></td><td><p>76.900,00</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>SMS Campo Grande</p></td><td><p>Hospital São Julião - Campo Grande</p></td><td><p>76.900,00</p></td></tr><tr><td><p>RO</p></td><td><p>110000</p></td><td><p>SES RO</p></td><td><p>Hospital Santa Marcelina- Porto Velho</p></td><td><p>76.900,00</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>SES SP</p></td><td><p>Hospital Arnaldo Pezutti Cavalcanti - Mogi das Cruzes</p></td><td><p>76.900,00</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>SES SP</p></td><td><p>Hospital Francisco Arantes - Itu</p></td><td><p>76.900,00</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>SES SP</p></td><td><p>Instituto Lauro de Souza Lima - Bauru</p></td><td><p>76.900,00</p></td></tr><tr><td><p>VALOR TOTAL</p></td><td><p>1.000.000,00</p></td></tr></table>
+| UF | IBGE | ENTE FEDERADO | UNIDADE | VALOR (R$) |
+| --- | --- | --- | --- | --- |
+| AC | 120000 | SES AC | Hospital de Dermatologia do Cruzeiro do Sul - Cruzeiro do Sul | 153.800,00 |
+| AM | 130000 | SES AM | Hospital Geral Dr. Geraldo da Rocha - ex Colônia Antônio Aleixo- Manaus | 76.900,00 |
+| CE | 230000 | SES CE | Hospital de Dermatologia Sanitária Antônio Diogo | 77.200,00 |
+| MG | 310000 | SES MG | Casa de Saúde Santa Fé - Três Corações | 76.900,00 |
+| MG | 310000 | SES MG | Casa de Saúde São Francisco de Assis - Bambuí | 76.900,00 |
+| MG | 310000 | SES MG | Casa de Saúde Santa Izabel - Betim | 76.900,00 |
+| MG | 310000 | SES MG | Casa de Saúde Padre Damião | 76.900,00 |
+| MS | 500270 | SMS Campo Grande | Hospital São Julião - Campo Grande | 76.900,00 |
+| RO | 110000 | SES RO | Hospital Santa Marcelina- Porto Velho | 76.900,00 |
+| SP | 350000 | SES SP | Hospital Arnaldo Pezutti Cavalcanti - Mogi das Cruzes | 76.900,00 |
+| SP | 350000 | SES SP | Hospital Francisco Arantes - Itu | 76.900,00 |
+| SP | 350000 | SES SP | Instituto Lauro de Souza Lima - Bauru | 76.900,00 |
+| VALOR TOTAL | 1.000.000,00 |  |  |  |

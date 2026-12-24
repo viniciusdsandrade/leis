@@ -44,13 +44,437 @@ III - Contribuições para os Programas de Integração Social e de Formação d
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 
-<table><tbody><tr><td colspan="3"> <p>ANEXO ÚNICO</p> </td> </tr><tr><td colspan="3"> <p><strong>MINAS GERAIS</strong></p> </td> </tr><tr><td colspan="3"> <p>EMPRESA: FAMTEC CONFORMADORA DE TUBOS LTDA</p> <p>CNPJ: 05.385.292/0001-41</p> <p>IE: 846.231509.00-92</p> <p>END: AV. JORGE SACHS, 1100. BAIRRO DIST IND</p> <p>SÃO JOAQUIM DE BICAS - MG CEP 32920-000</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Bloco usinado em aço para uso em VBTP</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Bocal para uso em VBTP</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Suporte Metálico para uso em VBTP</p> </td> <td> <p>4009.11.00</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Suporte Metálico para uso em VBTP</p> </td> <td> <p>7306.90.90</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Suporte Metálico para uso em VBTP</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Suporte Metálico para uso em VBTP</p> </td> <td> <p>7307.91.00</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Suporte Metálico para uso em VBTP</p> </td> <td> <p>7616.99.00</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Suporte Metálico para uso em VBTP</p> </td> <td> <p>3926.90.90</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Suporte Metálico para uso em VBTP</p> </td> <td> <p>8424.89.90</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Suporte Metálico para uso em VBTP</p> </td> <td> <p>7326.19.00</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Suporte Metálico para uso em VBTP</p> </td> <td> <p>8207.30.00</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Tubo Metálico para uso em VBTP</p> </td> <td> <p>7306.90.90</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Tubo Metálico para uso em VBTP</p> </td> <td> <p>7304.90.90</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Tubo Metálico para uso em VBTP</p> </td> <td> <p>7608.20.90</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Tubo Flexível para uso em VBTP</p> </td> <td> <p>7306.90.90</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Abraçadeira para uso em VBTP</p> </td> <td> <p>7318.29.00</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Estribo para uso em VBTP</p> </td> <td> <p>7326.19.00</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Gancho Metálico para uso em VBTP</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td colspan="3"> <p>EMPRESA: FLUIDICA HIDRÁULICA E PNEUMÁTICA LTDA</p> <p>CNPJ: 09.341.276/0001-08</p> <p>IE: 001.060085.00-72</p> <p>END: RUA ESTRELA POLAR, 545. BAIRRO JARDIM RIACHO DAS PEDRAS</p> <p>CONTAGEM - MG CEP 32242-190</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Tubo flexível para veículo VBTP</p> </td> <td> <p>3917.39.00</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Raccordopara veículo VBTP</p> </td> <td> <p>3917.39.00</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Tubo flexível para veículo VBTP</p> </td> <td> <p>4009.11.00</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Tubo flexível para veículo VBTP</p> </td> <td> <p>4009.12.90</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Tubo flexível para veículo VBTP</p> </td> <td> <p>4009.22.90</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Tubo flexível para veículo VBTP</p> </td> <td> <p>4009.31.00</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Tubo flexível para veículo VBTP</p> </td> <td> <p>4009.32.90</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Tubo flexível para veículo VBTP</p> </td> <td> <p>7306.90.90</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Bocchettoneterminalepara veículo VBTP</p> </td> <td> <p>7307.19.20</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Raccordopara veículo VBTP</p> </td> <td> <p>7307.19.20</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Anelo para veículo VBTP</p> </td> <td> <p>7307.19.20</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Flangia para veículo VBTP</p> </td> <td> <p>7307.19.20</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Tappofilettatopara veículo VBTP</p> </td> <td> <p>7307.19.20</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Dado per Raccordopara veículo VBTP</p> </td> <td> <p>7307.19.20</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Theradedpipepara veículo VBTP</p> </td> <td> <p>7307.19.20</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Raccordopara veículo VBTP</p> </td> <td> <p>7307.29.00</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Raccordopara veículo VBTP</p> </td> <td> <p>7307.99.00</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Raccordopara veículo VBTP</p> </td> <td> <p>7412.20.00</p> </td> </tr><tr><td colspan="3"> <p>EMPRESA: IVECO LATIN AMÉRICA LTDA</p> <p>CNPJ: 01.844.555/0005-06</p> <p>IE: 672.717417.01-54</p> <p>END: RODOVIA MG 238, KM 73,5 - BAIRRO: CIDADE</p> <p>SETE LAGOAS - MG CEP 35701-482</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>PRODUTO (PEÇAS DA VBTP GUARANI)</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Abraçadeira</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Abraçadeirafixaçãocabo</p> </td> <td> <p>3926.90.90</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Adaptadorcomproteção</p> </td> <td> <p>7307.99.00</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>AdesivoepoxyDG39</p> </td> <td> <p>3506.10.90</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Adesivoloctite</p> </td> <td> <p>3506.10.10</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Alavancadeaço</p> </td> <td> <p>8302.30.00</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Alavancadestravamento</p> </td> <td> <p>8302.30.00</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Alternador28V310A</p> </td> <td> <p>8511.50.10</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Aneldeaçode segurança</p> </td> <td> <p>7318.29.00</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Aneldeaçoparamontagem</p> </td> <td> <p>7318.29.00</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Aneldebloqueiodeaço</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Anelderetenção</p> </td> <td> <p>7318.19.00</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Anelderetenção</p> </td> <td> <p>7616.99.00</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Aneldesegurança</p> </td> <td> <p>7318.29.00</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Aneldevedação</p> </td> <td> <p>7318.19.00</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Aneldeslizante</p> </td> <td> <p>7318.19.00</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Anelelástico</p> </td> <td> <p>7318.29.00</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Anelemborracha</p> </td> <td> <p>4016.99.90</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Anelo-ring</p> </td> <td> <p>4016.93.00</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Anelparaconexão</p> </td> <td> <p>7318.29.00</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Anelparatubulaçãodeplástico</p> </td> <td> <p>7412.20.00</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Arcopassaroda</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Arruela</p> </td> <td> <p>7318.22.00</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Arruelacomsedeesférica</p> </td> <td> <p>7415.21.00</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Arruelacônicaelástica</p> </td> <td> <p>7318.22.00</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Arrueladepressão</p> </td> <td> <p>7318.21.00</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>Aventaisdescartáveis</p> </td> <td> <p>4818.50.00</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>Bancocomandante</p> </td> <td> <p>9401.20.00</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>Bancopassageiro</p> </td> <td> <p>9401.20.00</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>Bateria12 v</p> </td> <td> <p>8507.10.10</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Blocchettoperraccordi-DX</p> </td> <td> <p>9401.90.90</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>Blocousinadoemaço</p> </td> <td> <p>4016.99.90</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>Bocal</p> </td> <td> <p>7307.99.00</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>Bocal(gargalodeplástico)</p> </td> <td> <p>8415.90.90</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>Bocalparatubos</p> </td> <td> <p>7412.20.00</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>Bolsaportautensílios</p> </td> <td> <p>7307.92.00</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>Bombahidráulica</p> </td> <td> <p>8413.60.19</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>Bombahidráulicaa engrenagens</p> </td> <td> <p>8413.30.90</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>Bombamanualdeporão</p> </td> <td> <p>8413.60.11</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>Botãodepressãodealumínio</p> </td> <td> <p>9401.90.90</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>Bucha</p> </td> <td> <p>7419.99.90</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>Buchadeaço</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>Buchaplástico</p> </td> <td> <p>3926.90.90</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>Buzinasubmersívelcompleta</p> </td> <td> <p>8512.30.00</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>Cabodecobreelétrico</p> </td> <td> <p>8544.30.00</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>Cabodereboque</p> </td> <td> <p>6307.90.90</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>Caboelétrico</p> </td> <td> <p>8544.42.00</p> </td> </tr><tr><td> <p>48</p> </td> <td> <p>Caixacentraldecomando</p> </td> <td> <p>9032.89.29</p> </td> </tr><tr><td> <p>49</p> </td> <td> <p>Caixacentraleletrônica</p> </td> <td> <p>9032.89.29</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>Caixacentralinadireção</p> </td> <td> <p>9032.89.29</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>Caixacentralinamotor</p> </td> <td> <p>9032.89.29</p> </td> </tr><tr><td> <p>52</p> </td> <td> <p>Caixacentralinapiloto</p> </td> <td> <p>9032.89.29</p> </td> </tr><tr><td> <p>53</p> </td> <td> <p>Caixacompletapainel</p> </td> <td> <p>8537.10.90</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>Caixadistribuidor</p> </td> <td> <p>8537.10.19</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>Centraldecomando</p> </td> <td> <p>9032.89.29</p> </td> </tr><tr><td> <p>56</p> </td> <td> <p>Centraleletrônica</p> </td> <td> <p>8544.42.00</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>Centralinaaçomédiocarbono</p> </td> <td> <p>9032.89.29</p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>Centralinacomcabometal</p> </td> <td> <p>9031.20.90</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>Centralinaeletrônica</p> </td> <td> <p>9032.89.29</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>Chapadeaçobalístico</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>61</p> </td> <td> <p>Chapade segurançamotormarinho</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>62</p> </td> <td> <p>Chapafixaçãoconvergedorcompleta</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>63</p> </td> <td> <p>Chavetaaçop/travamento</p> </td> <td> <p>7318.24.00</p> </td> </tr><tr><td> <p>64</p> </td> <td> <p>Chicotecomp.Elétricos</p> </td> <td> <p>8544.42.00</p> </td> </tr><tr><td> <p>65</p> </td> <td> <p>Cilindrohidráulico</p> </td> <td> <p>8412.31.10</p> </td> </tr><tr><td> <p>66</p> </td> <td> <p>Cilindromestredeaço</p> </td> <td> <p>8412.21.10</p> </td> </tr><tr><td> <p>67</p> </td> <td> <p>Cilindromoladebloqueio</p> </td> <td> <p>9401.90.90</p> </td> </tr><tr><td> <p>68</p> </td> <td> <p>Cilindropneumático</p> </td> <td> <p>8412.31.10</p> </td> </tr><tr><td> <p>69</p> </td> <td> <p>Coifa</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>70</p> </td> <td> <p>Coifaemborracha</p> </td> <td> <p>4016.99.90</p> </td> </tr><tr><td> <p>71</p> </td> <td> <p>Colaloctite</p> </td> <td> <p>3506.10.10</p> </td> </tr><tr><td> <p>72</p> </td> <td> <p>Colara parafusosemfio</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>73</p> </td> <td> <p>Comandoremoto</p> </td> <td> <p>9032.89.29</p> </td> </tr><tr><td> <p>74</p> </td> <td> <p>CondicionadordeArcompleto</p> </td> <td> <p>8415.20.90</p> </td> </tr><tr><td> <p>75</p> </td> <td> <p>Conectorelétricoalumínio</p> </td> <td> <p>8536.90.90</p> </td> </tr><tr><td> <p>76</p> </td> <td> <p>Conexão</p> </td> <td> <p>7307.99.00</p> </td> </tr><tr><td> <p>77</p> </td> <td> <p>Conexãodeengaterápido</p> </td> <td> <p>7412.20.00</p> </td> </tr><tr><td> <p>78</p> </td> <td> <p>Conexãointermediaria</p> </td> <td> <p>7307.99.00</p> </td> </tr><tr><td> <p>79</p> </td> <td> <p>Contra-pino</p> </td> <td> <p>7318.24.00</p> </td> </tr><tr><td> <p>80</p> </td> <td> <p>Contra-porcade segurança</p> </td> <td> <p>7318.16.00</p> </td> </tr><tr><td> <p>81</p> </td> <td> <p>Convergedor</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>82</p> </td> <td> <p>Corpoválvulaaçomédio</p> </td> <td> <p>8481.80.99</p> </td> </tr><tr><td> <p>83</p> </td> <td> <p>Correia</p> </td> <td> <p>4010.39.00</p> </td> </tr><tr><td> <p>84</p> </td> <td> <p>Coximdeborracha</p> </td> <td> <p>4016.99.90</p> </td> </tr><tr><td> <p>85</p> </td> <td> <p>Coximelástico</p> </td> <td> <p>4016.99.90</p> </td> </tr><tr><td> <p>86</p> </td> <td> <p>Coximemborracha</p> </td> <td> <p>7419.99.90</p> </td> </tr><tr><td> <p>87</p> </td> <td> <p>Cunhaparaaplicação</p> </td> <td> <p>7616.99.00</p> </td> </tr><tr><td> <p>88</p> </td> <td> <p>DiafragmacursorF2 euro3</p> </td> <td> <p>7318.29.00</p> </td> </tr><tr><td> <p>89</p> </td> <td> <p>Discoaçoparamontagem</p> </td> <td> <p>7307.99.00</p> </td> </tr><tr><td> <p>90</p> </td> <td> <p>Discodeapoioaçopara</p> </td> <td> <p>8302.30.00</p> </td> </tr><tr><td> <p>91</p> </td> <td> <p>Dispositivodebloqueioaço</p> </td> <td> <p>8302.30.00</p> </td> </tr><tr><td> <p>92</p> </td> <td> <p>Dispositivotravamento</p> </td> <td> <p>8302.30.00</p> </td> </tr><tr><td> <p>93</p> </td> <td> <p>Distanciador</p> </td> <td> <p>8467.99.00</p> </td> </tr><tr><td> <p>94</p> </td> <td> <p>Distancialcilíndrico</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>95</p> </td> <td> <p>Dobradiçaaço</p> </td> <td> <p>8302.10.00</p> </td> </tr><tr><td> <p>96</p> </td> <td> <p>Eletro-bombadeaço</p> </td> <td> <p>8413.70.90</p> </td> </tr><tr><td> <p>97</p> </td> <td> <p>Eletrovalvula</p> </td> <td> <p>8481.80.92</p> </td> </tr><tr><td> <p>98</p> </td> <td> <p>Empunhadura(pomo)plástico</p> </td> <td> <p>3926.30.00</p> </td> </tr><tr><td> <p>99</p> </td> <td> <p>Escotilhamotoristae chefe</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>100</p> </td> <td> <p>Espacador</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>101</p> </td> <td> <p>Esticador</p> </td> <td> <p>4016.99.90</p> </td> </tr><tr><td> <p>102</p> </td> <td> <p>Farol</p> </td> <td> <p>8512.20.11</p> </td> </tr><tr><td> <p>103</p> </td> <td> <p>FiltrodeAr</p> </td> <td> <p>8421.31.00</p> </td> </tr><tr><td> <p>104</p> </td> <td> <p>Filtroparaexecução</p> </td> <td> <p>8421.31.00</p> </td> </tr><tr><td> <p>105</p> </td> <td> <p>Fiode segurançadiam.1,5mm</p> </td> <td> <p>7217.90.00</p> </td> </tr><tr><td> <p>106</p> </td> <td> <p>Fiometalde solda</p> </td> <td> <p>8311.90.00</p> </td> </tr><tr><td> <p>107</p> </td> <td> <p>Fitaadesivaparaproteção</p> </td> <td> <p>3919.90.00</p> </td> </tr><tr><td> <p>108</p> </td> <td> <p>Fitatêxtildeplástico</p> </td> <td> <p>3920.99.90</p> </td> </tr><tr><td> <p>109</p> </td> <td> <p>Flangeaçopara fixação</p> </td> <td> <p>7307.91.00</p> </td> </tr><tr><td> <p>110</p> </td> <td> <p>Fluidoparaproteção</p> </td> <td> <p>2914.70.19</p> </td> </tr><tr><td> <p>111</p> </td> <td> <p>Folhaemespuma</p> </td> <td> <p>3921.90.90</p> </td> </tr><tr><td> <p>112</p> </td> <td> <p>Ganchodeaço</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>113</p> </td> <td> <p>Ganchodereboque</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>114</p> </td> <td> <p>Garfoaçop/instalação</p> </td> <td> <p>8302.20.00</p> </td> </tr><tr><td> <p>115</p> </td> <td> <p>GásrefrigeranteR134A</p> </td> <td> <p>3824.71.90</p> </td> </tr><tr><td> <p>116</p> </td> <td> <p>Gradelateral</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>117</p> </td> <td> <p>Gradesuperior</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>Graxa</p> </td> <td> <p>2710.19.99</p> </td> </tr><tr><td> <p>119</p> </td> <td> <p>Guarnição</p> </td> <td> <p>4016.93.00</p> </td> </tr><tr><td> <p>120</p> </td> <td> <p>Guarniçãoemborracha</p> </td> <td> <p>8484.90.90</p> </td> </tr><tr><td> <p>121</p> </td> <td> <p>Hastefiletada</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>122</p> </td> <td> <p>Indicadordepesobruto</p> </td> <td> <p>9031.80.99</p> </td> </tr><tr><td> <p>123</p> </td> <td> <p>Indicadordepressão</p> </td> <td> <p>9026.20.90</p> </td> </tr><tr><td> <p>124</p> </td> <td> <p>Interruptor</p> </td> <td> <p>8536.50.90</p> </td> </tr><tr><td> <p>125</p> </td> <td> <p>Junçãoesférica</p> </td> <td> <p>8483.60.90</p> </td> </tr><tr><td> <p>126</p> </td> <td> <p>Junta</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>127</p> </td> <td> <p>Laminacorta-fioscompleta</p> </td> <td> <p>8208.90.00</p> </td> </tr><tr><td> <p>128</p> </td> <td> <p>Lanternaposterior</p> </td> <td> <p>8512.20.22</p> </td> </tr><tr><td> <p>129</p> </td> <td> <p>Lavadordebomba</p> </td> <td> <p>8413.20.00</p> </td> </tr><tr><td> <p>130</p> </td> <td> <p>Linerbalístico</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>131</p> </td> <td> <p>Liquidoanticongelante</p> </td> <td> <p>3402.90.90</p> </td> </tr><tr><td> <p>132</p> </td> <td> <p>Liquidodetergente</p> </td> <td> <p>3402.90.90</p> </td> </tr><tr><td> <p>133</p> </td> <td> <p>Luvadeengateaço</p> </td> <td> <p>7307.92.00</p> </td> </tr><tr><td> <p>134</p> </td> <td> <p>Luz deiluminaçãointerna</p> </td> <td> <p>8512.20.19</p> </td> </tr><tr><td> <p>135</p> </td> <td> <p>Maçaneta</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>136</p> </td> <td> <p>Maçanetaapoiabraçaesquerda</p> </td> <td> <p>8302.30.00</p> </td> </tr><tr><td> <p>137</p> </td> <td> <p>Mangueira</p> </td> <td> <p>4009.41.00</p> </td> </tr><tr><td> <p>138</p> </td> <td> <p>Mebranasaídapoeira</p> </td> <td> <p>4016.99.90</p> </td> </tr><tr><td> <p>139</p> </td> <td> <p>Molaa Gás</p> </td> <td> <p>7320.90.00</p> </td> </tr><tr><td> <p>140</p> </td> <td> <p>Moladeaço</p> </td> <td> <p>7320.90.00</p> </td> </tr><tr><td> <p>141</p> </td> <td> <p>Moldura</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>142</p> </td> <td> <p>Molduraparededivisória</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>143</p> </td> <td> <p>Monitorvisualização</p> </td> <td> <p>8543.70.99</p> </td> </tr><tr><td> <p>144</p> </td> <td> <p>Montante</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>145</p> </td> <td> <p>Motorcompletocursor9cil380cv</p> </td> <td> <p>8408.20.90</p> </td> </tr><tr><td> <p>146</p> </td> <td> <p>Motorelétrico</p> </td> <td> <p>8501.32.10</p> </td> </tr><tr><td> <p>147</p> </td> <td> <p>Motorhidráulico</p> </td> <td> <p>8413.60.11</p> </td> </tr><tr><td> <p>148</p> </td> <td> <p>Oleador</p> </td> <td> <p>2710.19.32</p> </td> </tr><tr><td> <p>149</p> </td> <td> <p>Óleodiesel</p> </td> <td> <p>2710.19.32</p> </td> </tr><tr><td> <p>150</p> </td> <td> <p>Óleolubrificante</p> </td> <td> <p>2710.19.32</p> </td> </tr><tr><td> <p>151</p> </td> <td> <p>Paineldecomandopiloto</p> </td> <td> <p>8537.10.90</p> </td> </tr><tr><td> <p>152</p> </td> <td> <p>Paineldeproteçãobalístico</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>153</p> </td> <td> <p>Painelexternodeproteção</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>154</p> </td> <td> <p>Palhetadolimpador</p> </td> <td> <p>8512.90.00</p> </td> </tr><tr><td> <p>155</p> </td> <td> <p>Para-brisacompletodeaço</p> </td> <td> <p>7007.21.00</p> </td> </tr><tr><td> <p>156</p> </td> <td> <p>Parafuso</p> </td> <td> <p>7318.15.00</p> </td> </tr><tr><td> <p>157</p> </td> <td> <p>Parede frontal</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>158</p> </td> <td> <p>Paredelateraldireita</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>159</p> </td> <td> <p>Paredelateralesquerda</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>160</p> </td> <td> <p>Paredeposteriorcompleta</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>161</p> </td> <td> <p>Passa-parededeaço</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>162</p> </td> <td> <p>Pavimentoanterior</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>163</p> </td> <td> <p>Pavimentoposterior</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>164</p> </td> <td> <p>Perfilfechamentopavimento</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>165</p> </td> <td> <p>Perfilinferior</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>166</p> </td> <td> <p>Perfilinferiordopainel</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>167</p> </td> <td> <p>Perfilsuperiordo painel</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>168</p> </td> <td> <p>PeriscópioKentpdpsystem</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>169</p> </td> <td> <p>PeriscópiotipoM17com</p> </td> <td> <p>9013.10.90</p> </td> </tr><tr><td> <p>170</p> </td> <td> <p>PeriscópiotipoM45comlaser</p> </td> <td> <p>9013.10.90</p> </td> </tr><tr><td> <p>171</p> </td> <td> <p>Pinçaparaterminaldak20</p> </td> <td> <p>8205.59.00</p> </td> </tr><tr><td> <p>172</p> </td> <td> <p>Pino</p> </td> <td> <p>7318.29.00</p> </td> </tr><tr><td> <p>173</p> </td> <td> <p>Pino deaço</p> </td> <td> <p>7318.15.00</p> </td> </tr><tr><td> <p>174</p> </td> <td> <p>Placadeaçobalístico</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>175</p> </td> <td> <p>Placadeproteçãoanti-mina</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>176</p> </td> <td> <p>Placadeproteçãointerna</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>177</p> </td> <td> <p>Placasdeespuma</p> </td> <td> <p>3926.90.90</p> </td> </tr><tr><td> <p>178</p> </td> <td> <p>Pneumáticoemborracha</p> </td> <td> <p>4011.93.00</p> </td> </tr><tr><td> <p>179</p> </td> <td> <p>Porca</p> </td> <td> <p>7318.16.00</p> </td> </tr><tr><td> <p>180</p> </td> <td> <p>Portaacessobateria</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>181</p> </td> <td> <p>Portaacessointerfone</p> </td> <td> <p>87100.0.00</p> </td> </tr><tr><td> <p>182</p> </td> <td> <p>PortaacessoQNB(NBC)</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>183</p> </td> <td> <p>Portaacessosobrecapo</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>184</p> </td> <td> <p>Portaacessotanque</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>185</p> </td> <td> <p>Portadeemergência</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>186</p> </td> <td> <p>Portavão do passageiro</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>187</p> </td> <td> <p>Pré-filtrosedimentador</p> </td> <td> <p>8421.23.00</p> </td> </tr><tr><td> <p>188</p> </td> <td> <p>Proteçãoanti-termica</p> </td> <td> <p>4016.99.90</p> </td> </tr><tr><td> <p>189</p> </td> <td> <p>Puxador</p> </td> <td> <p>3926.90.90</p> </td> </tr><tr><td> <p>190</p> </td> <td> <p>Rampaposterior</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>191</p> </td> <td> <p>Rebite</p> </td> <td> <p>7616.10.00</p> </td> </tr><tr><td> <p>192</p> </td> <td> <p>Redutordepressão</p> </td> <td> <p>8481.10.00</p> </td> </tr><tr><td> <p>193</p> </td> <td> <p>Reparoemchapa</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>194</p> </td> <td> <p>Retenteixogiratório</p> </td> <td> <p>4016.93.00</p> </td> </tr><tr><td> <p>195</p> </td> <td> <p>Revestimentoalojamento</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>196</p> </td> <td> <p>Revestimentoanterior</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>197</p> </td> <td> <p>Revestimentobombadeporão</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>198</p> </td> <td> <p>Revestimentocaixainterfone</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>199</p> </td> <td> <p>RevestimentocaixaQBN</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>200</p> </td> <td> <p>Revestimentodo assoalho</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>201</p> </td> <td> <p>Rolamentoderoloscônicos</p> </td> <td> <p>8482.20.90</p> </td> </tr><tr><td> <p>202</p> </td> <td> <p>Rotaçãocônicaaço</p> </td> <td> <p>8483.90.00</p> </td> </tr><tr><td> <p>203</p> </td> <td> <p>Seladortiposigilante</p> </td> <td> <p>3506.10.90</p> </td> </tr><tr><td> <p>204</p> </td> <td> <p>Sensor</p> </td> <td> <p>9032.89.90</p> </td> </tr><tr><td> <p>205</p> </td> <td> <p>Sensordeaçoparaindicador</p> </td> <td> <p>9026.10.29</p> </td> </tr><tr><td> <p>206</p> </td> <td> <p>Sensordeaproximação</p> </td> <td> <p>8543.70.99</p> </td> </tr><tr><td> <p>207</p> </td> <td> <p>Sensordefluxodeaço</p> </td> <td> <p>8543.20.00</p> </td> </tr><tr><td> <p>208</p> </td> <td> <p>Sensordepressão</p> </td> <td> <p>8512.20.29</p> </td> </tr><tr><td> <p>209</p> </td> <td> <p>Sensordeproximidade</p> </td> <td> <p>8541.40.29</p> </td> </tr><tr><td> <p>210</p> </td> <td> <p>Sensorelétricodecobre</p> </td> <td> <p>8541.40.29</p> </td> </tr><tr><td> <p>211</p> </td> <td> <p>Sensornívelliquido</p> </td> <td> <p>9026.10.29</p> </td> </tr><tr><td> <p>212</p> </td> <td> <p>Servodistribuidorduplo</p> </td> <td> <p>9032.89.29</p> </td> </tr><tr><td> <p>213</p> </td> <td> <p>Sigilanteavançado</p> </td> <td> <p>3506.99.00</p> </td> </tr><tr><td> <p>214</p> </td> <td> <p>Sistemaautomáticodedetecção</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>215</p> </td> <td> <p>Sistemade ventilaçãoforçada</p> </td> <td> <p>8421.99.99</p> </td> </tr><tr><td> <p>216</p> </td> <td> <p>Sistemahidráulicohélice</p> </td> <td> <p>4009.22.90</p> </td> </tr><tr><td> <p>217</p> </td> <td> <p>Suporteadicionalvisores</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>218</p> </td> <td> <p>Suporteaspiradorpó completo</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>219</p> </td> <td> <p>Suporteatuadorescompleto</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>220</p> </td> <td> <p>Suportebloqueioescotilha</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>221</p> </td> <td> <p>SuportebocaldeArpiloto</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>222</p> </td> <td> <p>Suportebombalimpador</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>223</p> </td> <td> <p>Suportecilindrooperadordireito</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>224</p> </td> <td> <p>Suportecompletoanterior</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>225</p> </td> <td> <p>Suportecompletocentral</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>226</p> </td> <td> <p>Suportecompletoperfil</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>227</p> </td> <td> <p>Suportecompletoposterior</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>228</p> </td> <td> <p>Suportecondicionador</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>229</p> </td> <td> <p>Suporteconector micro</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>230</p> </td> <td> <p>Suporteconexãotubo flexível</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>231</p> </td> <td> <p>Suportedadireçãohidráulica</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>232</p> </td> <td> <p>Suportedeaçofixação</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>233</p> </td> <td> <p>Suportedefixaçãodaplaca</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>234</p> </td> <td> <p>Suportediferencial</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>235</p> </td> <td> <p>Suporteeixocomandodireção</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>236</p> </td> <td> <p>Suportefaróis</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>237</p> </td> <td> <p>SuportefiltrodeAr</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>238</p> </td> <td> <p>Suportefixação</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>239</p> </td> <td> <p>Suporteinterruptorext</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>240</p> </td> <td> <p>Suporteluzeslaterais</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>241</p> </td> <td> <p>Suportepainelporta-instrumentos</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>242</p> </td> <td> <p>Suportepara-brisa</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>243</p> </td> <td> <p>Suportepavimento</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>244</p> </td> <td> <p>Suporteporta</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>245</p> </td> <td> <p>Suporteredutordepressão</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>246</p> </td> <td> <p>Suportereservatório</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>247</p> </td> <td> <p>Suporteteto</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>248</p> </td> <td> <p>Suportetravamentoescotilha</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>249</p> </td> <td> <p>Suportevisormotorista</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>250</p> </td> <td> <p>Suportefiltrolavação motor</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>251</p> </td> <td> <p>Tampado reservatóriodeexpansão</p> </td> <td> <p>3926.90.90</p> </td> </tr><tr><td> <p>252</p> </td> <td> <p>Tampão</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>253</p> </td> <td> <p>Tampão roscado</p> </td> <td> <p>7307.29.00</p> </td> </tr><tr><td> <p>254</p> </td> <td> <p>Tensoranti-vibrante</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>255</p> </td> <td> <p>Tensor deliga de alumínio</p> </td> <td> <p>7616.99.00</p> </td> </tr><tr><td> <p>256</p> </td> <td> <p>Teto versão  manual REMAX</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>257</p> </td> <td> <p>Tirante completo</p> </td> <td> <p>7318.15.00</p> </td> </tr><tr><td> <p>258</p> </td> <td> <p>Tirante de aço completo</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>259</p> </td> <td> <p>Transmissão automática</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>260</p> </td> <td> <p>Transmissor depressa oparahidro-jato</p> </td> <td> <p>9032.89.81</p> </td> </tr><tr><td> <p>261</p> </td> <td> <p>Trava (componentedabotola)</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>262</p> </td> <td> <p>Trava aço p/travamento</p> </td> <td> <p>8302.30.00</p> </td> </tr><tr><td> <p>263</p> </td> <td> <p>Travessa desmontável</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>264</p> </td> <td> <p>Travessa para chassis</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>265</p> </td> <td> <p>Tubo</p> </td> <td> <p>4009.12.90</p> </td> </tr><tr><td> <p>266</p> </td> <td> <p>Tubo de borracha</p> </td> <td> <p>4009.11.00</p> </td> </tr><tr><td> <p>267</p> </td> <td> <p>Tubo flexível</p> </td> <td> <p>3917.32.90</p> </td> </tr><tr><td> <p>268</p> </td> <td> <p>Tubo flexível borracha</p> </td> <td> <p>4009.32.90</p> </td> </tr><tr><td> <p>269</p> </td> <td> <p>Tubo flexível para passagem</p> </td> <td> <p>7306.90.90</p> </td> </tr><tr><td> <p>270</p> </td> <td> <p>Tubo flexível plástico vinil</p> </td> <td> <p>3917.39.00</p> </td> </tr><tr><td> <p>271</p> </td> <td> <p>Tubo rígido completo</p> </td> <td> <p>7306.90.90</p> </td> </tr><tr><td> <p>272</p> </td> <td> <p>Túnel pavimento</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>273</p> </td> <td> <p>Válvula</p> </td> <td> <p>8481.30.00</p> </td> </tr><tr><td> <p>274</p> </td> <td> <p>Válvula açoparar espirodo</p> </td> <td> <p>8481.40.00</p> </td> </tr><tr><td> <p>275</p> </td> <td> <p>Válvula controle de pressão</p> </td> <td> <p>8481.10.00</p> </td> </tr><tr><td> <p>276</p> </td> <td> <p>Válvula de retorno completa</p> </td> <td> <p>8481.20.90</p> </td> </tr><tr><td> <p>277</p> </td> <td> <p>Ventilador de refrigeração</p> </td> <td> <p>8414.59.90</p> </td> </tr><tr><td> <p>278</p> </td> <td> <p>Veículo VBTP</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td colspan="3"> <p>EMPRESA: PROTOMINAS INDÚSTRIA E COMÉRCIO LTDA</p> <p>CNPJ: 01.067.207/0001-46</p> <p>IE: 067.962708.00-46</p> <p>END: RUA C, 601. BAIRRO JARDIM PIEMONT</p> <p>BETIM - MG CEP: 32689-330</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>SuportedeaçoparaveículoVBTP</p> </td> <td> <p>7326.19.00</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>DobradiçasparaveículoVBTP</p> </td> <td> <p>8302.10.00</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>DobradiçasparaveículoVBTP</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>TubosdeArparaveículoVBTP</p> </td> <td> <p>4009.31.00</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>ChapasmetálicasparaveículoVBTP</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>TirantesmetálicosparaveículoVBTP</p> </td> <td> <p>7318.29.00</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>TubosmetálicosparaveículoVBTP</p> </td> <td> <p>7306.90.90</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>TubosmetálicosparaveículoVBTP</p> </td> <td> <p>7318.15.00</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>TubosmetálicosparaveículoVBTP</p> </td> <td> <p>7304.90.90</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>EspessoresmetálicosparaveículoVBTP</p> </td> <td> <p>8205.59.00</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Hastese tirantesparaveículoVBTP</p> </td> <td> <p>7318.19.00</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>SuportesmetálicosparaveículoVBTP</p> </td> <td> <p>9401.90.90</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO</td></tr>
+<tr><td colspan="3"><strong>MINAS GERAIS</strong></td></tr>
+<tr><td colspan="3">EMPRESA: FAMTEC CONFORMADORA DE TUBOS LTDA<br>CNPJ: 05.385.292/0001-41<br>IE: 846.231509.00-92<br>END: AV. JORGE SACHS, 1100. BAIRRO DIST IND<br>SÃO JOAQUIM DE BICAS - MG CEP 32920-000</td></tr>
+<tr><td>ITEM</td><td>PRODUTO</td><td>NCM</td></tr>
+<tr><td>1</td><td>Bloco usinado em aço para uso em VBTP</td><td>7326.90.90</td></tr>
+<tr><td>2</td><td>Bocal para uso em VBTP</td><td>7326.90.90</td></tr>
+<tr><td>3</td><td>Suporte Metálico para uso em VBTP</td><td>4009.11.00</td></tr>
+<tr><td>4</td><td>Suporte Metálico para uso em VBTP</td><td>7306.90.90</td></tr>
+<tr><td>5</td><td>Suporte Metálico para uso em VBTP</td><td>7326.90.90</td></tr>
+<tr><td>6</td><td>Suporte Metálico para uso em VBTP</td><td>7307.91.00</td></tr>
+<tr><td>7</td><td>Suporte Metálico para uso em VBTP</td><td>7616.99.00</td></tr>
+<tr><td>8</td><td>Suporte Metálico para uso em VBTP</td><td>3926.90.90</td></tr>
+<tr><td>9</td><td>Suporte Metálico para uso em VBTP</td><td>8424.89.90</td></tr>
+<tr><td>10</td><td>Suporte Metálico para uso em VBTP</td><td>7326.19.00</td></tr>
+<tr><td>11</td><td>Suporte Metálico para uso em VBTP</td><td>8207.30.00</td></tr>
+<tr><td>12</td><td>Tubo Metálico para uso em VBTP</td><td>7306.90.90</td></tr>
+<tr><td>13</td><td>Tubo Metálico para uso em VBTP</td><td>7304.90.90</td></tr>
+<tr><td>14</td><td>Tubo Metálico para uso em VBTP</td><td>7608.20.90</td></tr>
+<tr><td>15</td><td>Tubo Flexível para uso em VBTP</td><td>7306.90.90</td></tr>
+<tr><td>16</td><td>Abraçadeira para uso em VBTP</td><td>7318.29.00</td></tr>
+<tr><td>17</td><td>Estribo para uso em VBTP</td><td>7326.19.00</td></tr>
+<tr><td>18</td><td>Gancho Metálico para uso em VBTP</td><td>7326.90.90</td></tr>
+<tr><td colspan="3">EMPRESA: FLUIDICA HIDRÁULICA E PNEUMÁTICA LTDA<br>CNPJ: 09.341.276/0001-08<br>IE: 001.060085.00-72<br>END: RUA ESTRELA POLAR, 545. BAIRRO JARDIM RIACHO DAS PEDRAS<br>CONTAGEM - MG CEP 32242-190</td></tr>
+<tr><td>ITEM</td><td>PRODUTO</td><td>NCM</td></tr>
+<tr><td>1</td><td>Tubo flexível para veículo VBTP</td><td>3917.39.00</td></tr>
+<tr><td>2</td><td>Raccordopara veículo VBTP</td><td>3917.39.00</td></tr>
+<tr><td>3</td><td>Tubo flexível para veículo VBTP</td><td>4009.11.00</td></tr>
+<tr><td>4</td><td>Tubo flexível para veículo VBTP</td><td>4009.12.90</td></tr>
+<tr><td>5</td><td>Tubo flexível para veículo VBTP</td><td>4009.22.90</td></tr>
+<tr><td>6</td><td>Tubo flexível para veículo VBTP</td><td>4009.31.00</td></tr>
+<tr><td>7</td><td>Tubo flexível para veículo VBTP</td><td>4009.32.90</td></tr>
+<tr><td>8</td><td>Tubo flexível para veículo VBTP</td><td>7306.90.90</td></tr>
+<tr><td>9</td><td>Bocchettoneterminalepara veículo VBTP</td><td>7307.19.20</td></tr>
+<tr><td>10</td><td>Raccordopara veículo VBTP</td><td>7307.19.20</td></tr>
+<tr><td>11</td><td>Anelo para veículo VBTP</td><td>7307.19.20</td></tr>
+<tr><td>12</td><td>Flangia para veículo VBTP</td><td>7307.19.20</td></tr>
+<tr><td>13</td><td>Tappofilettatopara veículo VBTP</td><td>7307.19.20</td></tr>
+<tr><td>14</td><td>Dado per Raccordopara veículo VBTP</td><td>7307.19.20</td></tr>
+<tr><td>15</td><td>Theradedpipepara veículo VBTP</td><td>7307.19.20</td></tr>
+<tr><td>16</td><td>Raccordopara veículo VBTP</td><td>7307.29.00</td></tr>
+<tr><td>17</td><td>Raccordopara veículo VBTP</td><td>7307.99.00</td></tr>
+<tr><td>18</td><td>Raccordopara veículo VBTP</td><td>7412.20.00</td></tr>
+<tr><td colspan="3">EMPRESA: IVECO LATIN AMÉRICA LTDA<br>CNPJ: 01.844.555/0005-06<br>IE: 672.717417.01-54<br>END: RODOVIA MG 238, KM 73,5 - BAIRRO: CIDADE<br>SETE LAGOAS - MG CEP 35701-482</td></tr>
+<tr><td>ITEM</td><td>PRODUTO (PEÇAS DA VBTP GUARANI)</td><td>NCM</td></tr>
+<tr><td>1</td><td>Abraçadeira</td><td>7326.90.90</td></tr>
+<tr><td>2</td><td>Abraçadeirafixaçãocabo</td><td>3926.90.90</td></tr>
+<tr><td>3</td><td>Adaptadorcomproteção</td><td>7307.99.00</td></tr>
+<tr><td>4</td><td>AdesivoepoxyDG39</td><td>3506.10.90</td></tr>
+<tr><td>5</td><td>Adesivoloctite</td><td>3506.10.10</td></tr>
+<tr><td>6</td><td>Alavancadeaço</td><td>8302.30.00</td></tr>
+<tr><td>7</td><td>Alavancadestravamento</td><td>8302.30.00</td></tr>
+<tr><td>8</td><td>Alternador28V310A</td><td>8511.50.10</td></tr>
+<tr><td>9</td><td>Aneldeaçode segurança</td><td>7318.29.00</td></tr>
+<tr><td>10</td><td>Aneldeaçoparamontagem</td><td>7318.29.00</td></tr>
+<tr><td>11</td><td>Aneldebloqueiodeaço</td><td>7326.90.90</td></tr>
+<tr><td>12</td><td>Anelderetenção</td><td>7318.19.00</td></tr>
+<tr><td>13</td><td>Anelderetenção</td><td>7616.99.00</td></tr>
+<tr><td>14</td><td>Aneldesegurança</td><td>7318.29.00</td></tr>
+<tr><td>15</td><td>Aneldevedação</td><td>7318.19.00</td></tr>
+<tr><td>16</td><td>Aneldeslizante</td><td>7318.19.00</td></tr>
+<tr><td>17</td><td>Anelelástico</td><td>7318.29.00</td></tr>
+<tr><td>18</td><td>Anelemborracha</td><td>4016.99.90</td></tr>
+<tr><td>19</td><td>Anelo-ring</td><td>4016.93.00</td></tr>
+<tr><td>20</td><td>Anelparaconexão</td><td>7318.29.00</td></tr>
+<tr><td>21</td><td>Anelparatubulaçãodeplástico</td><td>7412.20.00</td></tr>
+<tr><td>22</td><td>Arcopassaroda</td><td>8710.00.00</td></tr>
+<tr><td>23</td><td>Arruela</td><td>7318.22.00</td></tr>
+<tr><td>24</td><td>Arruelacomsedeesférica</td><td>7415.21.00</td></tr>
+<tr><td>25</td><td>Arruelacônicaelástica</td><td>7318.22.00</td></tr>
+<tr><td>26</td><td>Arrueladepressão</td><td>7318.21.00</td></tr>
+<tr><td>27</td><td>Aventaisdescartáveis</td><td>4818.50.00</td></tr>
+<tr><td>28</td><td>Bancocomandante</td><td>9401.20.00</td></tr>
+<tr><td>29</td><td>Bancopassageiro</td><td>9401.20.00</td></tr>
+<tr><td>30</td><td>Bateria12 v</td><td>8507.10.10</td></tr>
+<tr><td>31</td><td>Blocchettoperraccordi-DX</td><td>9401.90.90</td></tr>
+<tr><td>32</td><td>Blocousinadoemaço</td><td>4016.99.90</td></tr>
+<tr><td>33</td><td>Bocal</td><td>7307.99.00</td></tr>
+<tr><td>34</td><td>Bocal(gargalodeplástico)</td><td>8415.90.90</td></tr>
+<tr><td>35</td><td>Bocalparatubos</td><td>7412.20.00</td></tr>
+<tr><td>36</td><td>Bolsaportautensílios</td><td>7307.92.00</td></tr>
+<tr><td>37</td><td>Bombahidráulica</td><td>8413.60.19</td></tr>
+<tr><td>38</td><td>Bombahidráulicaa engrenagens</td><td>8413.30.90</td></tr>
+<tr><td>39</td><td>Bombamanualdeporão</td><td>8413.60.11</td></tr>
+<tr><td>40</td><td>Botãodepressãodealumínio</td><td>9401.90.90</td></tr>
+<tr><td>41</td><td>Bucha</td><td>7419.99.90</td></tr>
+<tr><td>42</td><td>Buchadeaço</td><td>7326.90.90</td></tr>
+<tr><td>43</td><td>Buchaplástico</td><td>3926.90.90</td></tr>
+<tr><td>44</td><td>Buzinasubmersívelcompleta</td><td>8512.30.00</td></tr>
+<tr><td>45</td><td>Cabodecobreelétrico</td><td>8544.30.00</td></tr>
+<tr><td>46</td><td>Cabodereboque</td><td>6307.90.90</td></tr>
+<tr><td>47</td><td>Caboelétrico</td><td>8544.42.00</td></tr>
+<tr><td>48</td><td>Caixacentraldecomando</td><td>9032.89.29</td></tr>
+<tr><td>49</td><td>Caixacentraleletrônica</td><td>9032.89.29</td></tr>
+<tr><td>50</td><td>Caixacentralinadireção</td><td>9032.89.29</td></tr>
+<tr><td>51</td><td>Caixacentralinamotor</td><td>9032.89.29</td></tr>
+<tr><td>52</td><td>Caixacentralinapiloto</td><td>9032.89.29</td></tr>
+<tr><td>53</td><td>Caixacompletapainel</td><td>8537.10.90</td></tr>
+<tr><td>54</td><td>Caixadistribuidor</td><td>8537.10.19</td></tr>
+<tr><td>55</td><td>Centraldecomando</td><td>9032.89.29</td></tr>
+<tr><td>56</td><td>Centraleletrônica</td><td>8544.42.00</td></tr>
+<tr><td>57</td><td>Centralinaaçomédiocarbono</td><td>9032.89.29</td></tr>
+<tr><td>58</td><td>Centralinacomcabometal</td><td>9031.20.90</td></tr>
+<tr><td>59</td><td>Centralinaeletrônica</td><td>9032.89.29</td></tr>
+<tr><td>60</td><td>Chapadeaçobalístico</td><td>8710.00.00</td></tr>
+<tr><td>61</td><td>Chapade segurançamotormarinho</td><td>7326.90.90</td></tr>
+<tr><td>62</td><td>Chapafixaçãoconvergedorcompleta</td><td>7326.90.90</td></tr>
+<tr><td>63</td><td>Chavetaaçop/travamento</td><td>7318.24.00</td></tr>
+<tr><td>64</td><td>Chicotecomp.Elétricos</td><td>8544.42.00</td></tr>
+<tr><td>65</td><td>Cilindrohidráulico</td><td>8412.31.10</td></tr>
+<tr><td>66</td><td>Cilindromestredeaço</td><td>8412.21.10</td></tr>
+<tr><td>67</td><td>Cilindromoladebloqueio</td><td>9401.90.90</td></tr>
+<tr><td>68</td><td>Cilindropneumático</td><td>8412.31.10</td></tr>
+<tr><td>69</td><td>Coifa</td><td>7326.90.90</td></tr>
+<tr><td>70</td><td>Coifaemborracha</td><td>4016.99.90</td></tr>
+<tr><td>71</td><td>Colaloctite</td><td>3506.10.10</td></tr>
+<tr><td>72</td><td>Colara parafusosemfio</td><td>7326.90.90</td></tr>
+<tr><td>73</td><td>Comandoremoto</td><td>9032.89.29</td></tr>
+<tr><td>74</td><td>CondicionadordeArcompleto</td><td>8415.20.90</td></tr>
+<tr><td>75</td><td>Conectorelétricoalumínio</td><td>8536.90.90</td></tr>
+<tr><td>76</td><td>Conexão</td><td>7307.99.00</td></tr>
+<tr><td>77</td><td>Conexãodeengaterápido</td><td>7412.20.00</td></tr>
+<tr><td>78</td><td>Conexãointermediaria</td><td>7307.99.00</td></tr>
+<tr><td>79</td><td>Contra-pino</td><td>7318.24.00</td></tr>
+<tr><td>80</td><td>Contra-porcade segurança</td><td>7318.16.00</td></tr>
+<tr><td>81</td><td>Convergedor</td><td>8710.00.00</td></tr>
+<tr><td>82</td><td>Corpoválvulaaçomédio</td><td>8481.80.99</td></tr>
+<tr><td>83</td><td>Correia</td><td>4010.39.00</td></tr>
+<tr><td>84</td><td>Coximdeborracha</td><td>4016.99.90</td></tr>
+<tr><td>85</td><td>Coximelástico</td><td>4016.99.90</td></tr>
+<tr><td>86</td><td>Coximemborracha</td><td>7419.99.90</td></tr>
+<tr><td>87</td><td>Cunhaparaaplicação</td><td>7616.99.00</td></tr>
+<tr><td>88</td><td>DiafragmacursorF2 euro3</td><td>7318.29.00</td></tr>
+<tr><td>89</td><td>Discoaçoparamontagem</td><td>7307.99.00</td></tr>
+<tr><td>90</td><td>Discodeapoioaçopara</td><td>8302.30.00</td></tr>
+<tr><td>91</td><td>Dispositivodebloqueioaço</td><td>8302.30.00</td></tr>
+<tr><td>92</td><td>Dispositivotravamento</td><td>8302.30.00</td></tr>
+<tr><td>93</td><td>Distanciador</td><td>8467.99.00</td></tr>
+<tr><td>94</td><td>Distancialcilíndrico</td><td>7326.90.90</td></tr>
+<tr><td>95</td><td>Dobradiçaaço</td><td>8302.10.00</td></tr>
+<tr><td>96</td><td>Eletro-bombadeaço</td><td>8413.70.90</td></tr>
+<tr><td>97</td><td>Eletrovalvula</td><td>8481.80.92</td></tr>
+<tr><td>98</td><td>Empunhadura(pomo)plástico</td><td>3926.30.00</td></tr>
+<tr><td>99</td><td>Escotilhamotoristae chefe</td><td>8710.00.00</td></tr>
+<tr><td>100</td><td>Espacador</td><td>7326.90.90</td></tr>
+<tr><td>101</td><td>Esticador</td><td>4016.99.90</td></tr>
+<tr><td>102</td><td>Farol</td><td>8512.20.11</td></tr>
+<tr><td>103</td><td>FiltrodeAr</td><td>8421.31.00</td></tr>
+<tr><td>104</td><td>Filtroparaexecução</td><td>8421.31.00</td></tr>
+<tr><td>105</td><td>Fiode segurançadiam.1,5mm</td><td>7217.90.00</td></tr>
+<tr><td>106</td><td>Fiometalde solda</td><td>8311.90.00</td></tr>
+<tr><td>107</td><td>Fitaadesivaparaproteção</td><td>3919.90.00</td></tr>
+<tr><td>108</td><td>Fitatêxtildeplástico</td><td>3920.99.90</td></tr>
+<tr><td>109</td><td>Flangeaçopara fixação</td><td>7307.91.00</td></tr>
+<tr><td>110</td><td>Fluidoparaproteção</td><td>2914.70.19</td></tr>
+<tr><td>111</td><td>Folhaemespuma</td><td>3921.90.90</td></tr>
+<tr><td>112</td><td>Ganchodeaço</td><td>7326.90.90</td></tr>
+<tr><td>113</td><td>Ganchodereboque</td><td>8710.00.00</td></tr>
+<tr><td>114</td><td>Garfoaçop/instalação</td><td>8302.20.00</td></tr>
+<tr><td>115</td><td>GásrefrigeranteR134A</td><td>3824.71.90</td></tr>
+<tr><td>116</td><td>Gradelateral</td><td>8710.00.00</td></tr>
+<tr><td>117</td><td>Gradesuperior</td><td>8710.00.00</td></tr>
+<tr><td>118</td><td>Graxa</td><td>2710.19.99</td></tr>
+<tr><td>119</td><td>Guarnição</td><td>4016.93.00</td></tr>
+<tr><td>120</td><td>Guarniçãoemborracha</td><td>8484.90.90</td></tr>
+<tr><td>121</td><td>Hastefiletada</td><td>7326.90.90</td></tr>
+<tr><td>122</td><td>Indicadordepesobruto</td><td>9031.80.99</td></tr>
+<tr><td>123</td><td>Indicadordepressão</td><td>9026.20.90</td></tr>
+<tr><td>124</td><td>Interruptor</td><td>8536.50.90</td></tr>
+<tr><td>125</td><td>Junçãoesférica</td><td>8483.60.90</td></tr>
+<tr><td>126</td><td>Junta</td><td>7326.90.90</td></tr>
+<tr><td>127</td><td>Laminacorta-fioscompleta</td><td>8208.90.00</td></tr>
+<tr><td>128</td><td>Lanternaposterior</td><td>8512.20.22</td></tr>
+<tr><td>129</td><td>Lavadordebomba</td><td>8413.20.00</td></tr>
+<tr><td>130</td><td>Linerbalístico</td><td>8710.00.00</td></tr>
+<tr><td>131</td><td>Liquidoanticongelante</td><td>3402.90.90</td></tr>
+<tr><td>132</td><td>Liquidodetergente</td><td>3402.90.90</td></tr>
+<tr><td>133</td><td>Luvadeengateaço</td><td>7307.92.00</td></tr>
+<tr><td>134</td><td>Luz deiluminaçãointerna</td><td>8512.20.19</td></tr>
+<tr><td>135</td><td>Maçaneta</td><td>8710.00.00</td></tr>
+<tr><td>136</td><td>Maçanetaapoiabraçaesquerda</td><td>8302.30.00</td></tr>
+<tr><td>137</td><td>Mangueira</td><td>4009.41.00</td></tr>
+<tr><td>138</td><td>Mebranasaídapoeira</td><td>4016.99.90</td></tr>
+<tr><td>139</td><td>Molaa Gás</td><td>7320.90.00</td></tr>
+<tr><td>140</td><td>Moladeaço</td><td>7320.90.00</td></tr>
+<tr><td>141</td><td>Moldura</td><td>7326.90.90</td></tr>
+<tr><td>142</td><td>Molduraparededivisória</td><td>8710.00.00</td></tr>
+<tr><td>143</td><td>Monitorvisualização</td><td>8543.70.99</td></tr>
+<tr><td>144</td><td>Montante</td><td>8710.00.00</td></tr>
+<tr><td>145</td><td>Motorcompletocursor9cil380cv</td><td>8408.20.90</td></tr>
+<tr><td>146</td><td>Motorelétrico</td><td>8501.32.10</td></tr>
+<tr><td>147</td><td>Motorhidráulico</td><td>8413.60.11</td></tr>
+<tr><td>148</td><td>Oleador</td><td>2710.19.32</td></tr>
+<tr><td>149</td><td>Óleodiesel</td><td>2710.19.32</td></tr>
+<tr><td>150</td><td>Óleolubrificante</td><td>2710.19.32</td></tr>
+<tr><td>151</td><td>Paineldecomandopiloto</td><td>8537.10.90</td></tr>
+<tr><td>152</td><td>Paineldeproteçãobalístico</td><td>8710.00.00</td></tr>
+<tr><td>153</td><td>Painelexternodeproteção</td><td>8710.00.00</td></tr>
+<tr><td>154</td><td>Palhetadolimpador</td><td>8512.90.00</td></tr>
+<tr><td>155</td><td>Para-brisacompletodeaço</td><td>7007.21.00</td></tr>
+<tr><td>156</td><td>Parafuso</td><td>7318.15.00</td></tr>
+<tr><td>157</td><td>Parede frontal</td><td>8710.00.00</td></tr>
+<tr><td>158</td><td>Paredelateraldireita</td><td>8710.00.00</td></tr>
+<tr><td>159</td><td>Paredelateralesquerda</td><td>8710.00.00</td></tr>
+<tr><td>160</td><td>Paredeposteriorcompleta</td><td>8710.00.00</td></tr>
+<tr><td>161</td><td>Passa-parededeaço</td><td>7326.90.90</td></tr>
+<tr><td>162</td><td>Pavimentoanterior</td><td>8710.00.00</td></tr>
+<tr><td>163</td><td>Pavimentoposterior</td><td>8710.00.00</td></tr>
+<tr><td>164</td><td>Perfilfechamentopavimento</td><td>8710.00.00</td></tr>
+<tr><td>165</td><td>Perfilinferior</td><td>8710.00.00</td></tr>
+<tr><td>166</td><td>Perfilinferiordopainel</td><td>8710.00.00</td></tr>
+<tr><td>167</td><td>Perfilsuperiordo painel</td><td>8710.00.00</td></tr>
+<tr><td>168</td><td>PeriscópioKentpdpsystem</td><td>8710.00.00</td></tr>
+<tr><td>169</td><td>PeriscópiotipoM17com</td><td>9013.10.90</td></tr>
+<tr><td>170</td><td>PeriscópiotipoM45comlaser</td><td>9013.10.90</td></tr>
+<tr><td>171</td><td>Pinçaparaterminaldak20</td><td>8205.59.00</td></tr>
+<tr><td>172</td><td>Pino</td><td>7318.29.00</td></tr>
+<tr><td>173</td><td>Pino deaço</td><td>7318.15.00</td></tr>
+<tr><td>174</td><td>Placadeaçobalístico</td><td>8710.00.00</td></tr>
+<tr><td>175</td><td>Placadeproteçãoanti-mina</td><td>8710.00.00</td></tr>
+<tr><td>176</td><td>Placadeproteçãointerna</td><td>8710.00.00</td></tr>
+<tr><td>177</td><td>Placasdeespuma</td><td>3926.90.90</td></tr>
+<tr><td>178</td><td>Pneumáticoemborracha</td><td>4011.93.00</td></tr>
+<tr><td>179</td><td>Porca</td><td>7318.16.00</td></tr>
+<tr><td>180</td><td>Portaacessobateria</td><td>8710.00.00</td></tr>
+<tr><td>181</td><td>Portaacessointerfone</td><td>87100.0.00</td></tr>
+<tr><td>182</td><td>PortaacessoQNB(NBC)</td><td>8710.00.00</td></tr>
+<tr><td>183</td><td>Portaacessosobrecapo</td><td>8710.00.00</td></tr>
+<tr><td>184</td><td>Portaacessotanque</td><td>8710.00.00</td></tr>
+<tr><td>185</td><td>Portadeemergência</td><td>8710.00.00</td></tr>
+<tr><td>186</td><td>Portavão do passageiro</td><td>8710.00.00</td></tr>
+<tr><td>187</td><td>Pré-filtrosedimentador</td><td>8421.23.00</td></tr>
+<tr><td>188</td><td>Proteçãoanti-termica</td><td>4016.99.90</td></tr>
+<tr><td>189</td><td>Puxador</td><td>3926.90.90</td></tr>
+<tr><td>190</td><td>Rampaposterior</td><td>8710.00.00</td></tr>
+<tr><td>191</td><td>Rebite</td><td>7616.10.00</td></tr>
+<tr><td>192</td><td>Redutordepressão</td><td>8481.10.00</td></tr>
+<tr><td>193</td><td>Reparoemchapa</td><td>7326.90.90</td></tr>
+<tr><td>194</td><td>Retenteixogiratório</td><td>4016.93.00</td></tr>
+<tr><td>195</td><td>Revestimentoalojamento</td><td>8710.00.00</td></tr>
+<tr><td>196</td><td>Revestimentoanterior</td><td>8710.00.00</td></tr>
+<tr><td>197</td><td>Revestimentobombadeporão</td><td>8710.00.00</td></tr>
+<tr><td>198</td><td>Revestimentocaixainterfone</td><td>8710.00.00</td></tr>
+<tr><td>199</td><td>RevestimentocaixaQBN</td><td>8710.00.00</td></tr>
+<tr><td>200</td><td>Revestimentodo assoalho</td><td>8710.00.00</td></tr>
+<tr><td>201</td><td>Rolamentoderoloscônicos</td><td>8482.20.90</td></tr>
+<tr><td>202</td><td>Rotaçãocônicaaço</td><td>8483.90.00</td></tr>
+<tr><td>203</td><td>Seladortiposigilante</td><td>3506.10.90</td></tr>
+<tr><td>204</td><td>Sensor</td><td>9032.89.90</td></tr>
+<tr><td>205</td><td>Sensordeaçoparaindicador</td><td>9026.10.29</td></tr>
+<tr><td>206</td><td>Sensordeaproximação</td><td>8543.70.99</td></tr>
+<tr><td>207</td><td>Sensordefluxodeaço</td><td>8543.20.00</td></tr>
+<tr><td>208</td><td>Sensordepressão</td><td>8512.20.29</td></tr>
+<tr><td>209</td><td>Sensordeproximidade</td><td>8541.40.29</td></tr>
+<tr><td>210</td><td>Sensorelétricodecobre</td><td>8541.40.29</td></tr>
+<tr><td>211</td><td>Sensornívelliquido</td><td>9026.10.29</td></tr>
+<tr><td>212</td><td>Servodistribuidorduplo</td><td>9032.89.29</td></tr>
+<tr><td>213</td><td>Sigilanteavançado</td><td>3506.99.00</td></tr>
+<tr><td>214</td><td>Sistemaautomáticodedetecção</td><td>8710.00.00</td></tr>
+<tr><td>215</td><td>Sistemade ventilaçãoforçada</td><td>8421.99.99</td></tr>
+<tr><td>216</td><td>Sistemahidráulicohélice</td><td>4009.22.90</td></tr>
+<tr><td>217</td><td>Suporteadicionalvisores</td><td>7326.90.90</td></tr>
+<tr><td>218</td><td>Suporteaspiradorpó completo</td><td>7326.90.90</td></tr>
+<tr><td>219</td><td>Suporteatuadorescompleto</td><td>7326.90.90</td></tr>
+<tr><td>220</td><td>Suportebloqueioescotilha</td><td>8710.00.00</td></tr>
+<tr><td>221</td><td>SuportebocaldeArpiloto</td><td>7326.90.90</td></tr>
+<tr><td>222</td><td>Suportebombalimpador</td><td>7326.90.90</td></tr>
+<tr><td>223</td><td>Suportecilindrooperadordireito</td><td>7326.90.90</td></tr>
+<tr><td>224</td><td>Suportecompletoanterior</td><td>8710.00.00</td></tr>
+<tr><td>225</td><td>Suportecompletocentral</td><td>8710.00.00</td></tr>
+<tr><td>226</td><td>Suportecompletoperfil</td><td>8710.00.00</td></tr>
+<tr><td>227</td><td>Suportecompletoposterior</td><td>8710.00.00</td></tr>
+<tr><td>228</td><td>Suportecondicionador</td><td>7326.90.90</td></tr>
+<tr><td>229</td><td>Suporteconector micro</td><td>7326.90.90</td></tr>
+<tr><td>230</td><td>Suporteconexãotubo flexível</td><td>7326.90.90</td></tr>
+<tr><td>231</td><td>Suportedadireçãohidráulica</td><td>8710.00.00</td></tr>
+<tr><td>232</td><td>Suportedeaçofixação</td><td>7326.90.90</td></tr>
+<tr><td>233</td><td>Suportedefixaçãodaplaca</td><td>8710.00.00</td></tr>
+<tr><td>234</td><td>Suportediferencial</td><td>7326.90.90</td></tr>
+<tr><td>235</td><td>Suporteeixocomandodireção</td><td>7326.90.90</td></tr>
+<tr><td>236</td><td>Suportefaróis</td><td>8710.00.00</td></tr>
+<tr><td>237</td><td>SuportefiltrodeAr</td><td>8710.00.00</td></tr>
+<tr><td>238</td><td>Suportefixação</td><td>7326.90.90</td></tr>
+<tr><td>239</td><td>Suporteinterruptorext</td><td>7326.90.90</td></tr>
+<tr><td>240</td><td>Suporteluzeslaterais</td><td>8710.00.00</td></tr>
+<tr><td>241</td><td>Suportepainelporta-instrumentos</td><td>7326.90.90</td></tr>
+<tr><td>242</td><td>Suportepara-brisa</td><td>7326.90.90</td></tr>
+<tr><td>243</td><td>Suportepavimento</td><td>8710.00.00</td></tr>
+<tr><td>244</td><td>Suporteporta</td><td>7326.90.90</td></tr>
+<tr><td>245</td><td>Suporteredutordepressão</td><td>7326.90.90</td></tr>
+<tr><td>246</td><td>Suportereservatório</td><td>7326.90.90</td></tr>
+<tr><td>247</td><td>Suporteteto</td><td>8710.00.00</td></tr>
+<tr><td>248</td><td>Suportetravamentoescotilha</td><td>7326.90.90</td></tr>
+<tr><td>249</td><td>Suportevisormotorista</td><td>8710.00.00</td></tr>
+<tr><td>250</td><td>Suportefiltrolavação motor</td><td>8710.00.00</td></tr>
+<tr><td>251</td><td>Tampado reservatóriodeexpansão</td><td>3926.90.90</td></tr>
+<tr><td>252</td><td>Tampão</td><td>7326.90.90</td></tr>
+<tr><td>253</td><td>Tampão roscado</td><td>7307.29.00</td></tr>
+<tr><td>254</td><td>Tensoranti-vibrante</td><td>7326.90.90</td></tr>
+<tr><td>255</td><td>Tensor deliga de alumínio</td><td>7616.99.00</td></tr>
+<tr><td>256</td><td>Teto versão manual REMAX</td><td>8710.00.00</td></tr>
+<tr><td>257</td><td>Tirante completo</td><td>7318.15.00</td></tr>
+<tr><td>258</td><td>Tirante de aço completo</td><td>7326.90.90</td></tr>
+<tr><td>259</td><td>Transmissão automática</td><td>8710.00.00</td></tr>
+<tr><td>260</td><td>Transmissor depressa oparahidro-jato</td><td>9032.89.81</td></tr>
+<tr><td>261</td><td>Trava (componentedabotola)</td><td>7326.90.90</td></tr>
+<tr><td>262</td><td>Trava aço p/travamento</td><td>8302.30.00</td></tr>
+<tr><td>263</td><td>Travessa desmontável</td><td>8710.00.00</td></tr>
+<tr><td>264</td><td>Travessa para chassis</td><td>8710.00.00</td></tr>
+<tr><td>265</td><td>Tubo</td><td>4009.12.90</td></tr>
+<tr><td>266</td><td>Tubo de borracha</td><td>4009.11.00</td></tr>
+<tr><td>267</td><td>Tubo flexível</td><td>3917.32.90</td></tr>
+<tr><td>268</td><td>Tubo flexível borracha</td><td>4009.32.90</td></tr>
+<tr><td>269</td><td>Tubo flexível para passagem</td><td>7306.90.90</td></tr>
+<tr><td>270</td><td>Tubo flexível plástico vinil</td><td>3917.39.00</td></tr>
+<tr><td>271</td><td>Tubo rígido completo</td><td>7306.90.90</td></tr>
+<tr><td>272</td><td>Túnel pavimento</td><td>8710.00.00</td></tr>
+<tr><td>273</td><td>Válvula</td><td>8481.30.00</td></tr>
+<tr><td>274</td><td>Válvula açoparar espirodo</td><td>8481.40.00</td></tr>
+<tr><td>275</td><td>Válvula controle de pressão</td><td>8481.10.00</td></tr>
+<tr><td>276</td><td>Válvula de retorno completa</td><td>8481.20.90</td></tr>
+<tr><td>277</td><td>Ventilador de refrigeração</td><td>8414.59.90</td></tr>
+<tr><td>278</td><td>Veículo VBTP</td><td>8710.00.00</td></tr>
+<tr><td colspan="3">EMPRESA: PROTOMINAS INDÚSTRIA E COMÉRCIO LTDA<br>CNPJ: 01.067.207/0001-46<br>IE: 067.962708.00-46<br>END: RUA C, 601. BAIRRO JARDIM PIEMONT<br>BETIM - MG CEP: 32689-330</td></tr>
+<tr><td>ITEM</td><td>PRODUTO</td><td>NCM</td></tr>
+<tr><td>1</td><td>SuportedeaçoparaveículoVBTP</td><td>7326.19.00</td></tr>
+<tr><td>2</td><td>DobradiçasparaveículoVBTP</td><td>8302.10.00</td></tr>
+<tr><td>3</td><td>DobradiçasparaveículoVBTP</td><td>8710.00.00</td></tr>
+<tr><td>4</td><td>TubosdeArparaveículoVBTP</td><td>4009.31.00</td></tr>
+<tr><td>5</td><td>ChapasmetálicasparaveículoVBTP</td><td>7326.90.90</td></tr>
+<tr><td>6</td><td>TirantesmetálicosparaveículoVBTP</td><td>7318.29.00</td></tr>
+<tr><td>7</td><td>TubosmetálicosparaveículoVBTP</td><td>7306.90.90</td></tr>
+<tr><td>8</td><td>TubosmetálicosparaveículoVBTP</td><td>7318.15.00</td></tr>
+<tr><td>9</td><td>TubosmetálicosparaveículoVBTP</td><td>7304.90.90</td></tr>
+<tr><td>10</td><td>EspessoresmetálicosparaveículoVBTP</td><td>8205.59.00</td></tr>
+<tr><td>11</td><td>Hastese tirantesparaveículoVBTP</td><td>7318.19.00</td></tr>
+<tr><td>12</td><td>SuportesmetálicosparaveículoVBTP</td><td>9401.90.90</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="3"> <p><strong>RIO DE JANEIRO</strong></p> </td> </tr><tr><td colspan="3"> <p>EMPRESA:ARES AEROESPACIAL E DEFESA S.A</p> <p>CNPJ: 33.966.391/0001-52</p> <p>IE: 80.169.337</p> <p>END: EST SÃO MATEUS, 293, BAIRRO JARDIM PRIMAVERA</p> <p>DUQUE DE CAXIAS - RJ CEP 25215-283</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Estação de armas calibre 7,62/12,7mm (REMAX)</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Torre de artilharia 30mm anti-aérea (TORC 30)</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Torre de artilharia 30mm solo-solo (UT30)</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Torre de artilharia 105mm</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Plataformas de vigilância giro-estabilizada com visão noturna (ATENA)</p> </td> <td> <p>8525.80.29</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Equipamento de visão noturna para condução de viaturas (DVE)</p> </td> <td> <p>8525.80.22</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Miras telescópicas para suas armas e suas partes</p> </td> <td> <p>9013.10.10</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Partes, peças, acessórios, equipamentos de visão noturna ou termal</p> </td> <td> <p>8525.80.29</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Equipamento portátil de visão noturna ou termal</p> </td> <td> <p>8525.80.29</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3"><strong>RIO DE JANEIRO</strong></td></tr>
+<tr><td colspan="3">EMPRESA:ARES AEROESPACIAL E DEFESA S.A<br>CNPJ: 33.966.391/0001-52<br>IE: 80.169.337<br>END: EST SÃO MATEUS, 293, BAIRRO JARDIM PRIMAVERA<br>DUQUE DE CAXIAS - RJ CEP 25215-283</td></tr>
+<tr><td>ITEM</td><td>PRODUTO</td><td>NCM</td></tr>
+<tr><td>1</td><td>Estação de armas calibre 7,62/12,7mm (REMAX)</td><td>8710.00.00</td></tr>
+<tr><td>2</td><td>Torre de artilharia 30mm anti-aérea (TORC 30)</td><td>8710.00.00</td></tr>
+<tr><td>3</td><td>Torre de artilharia 30mm solo-solo (UT30)</td><td>8710.00.00</td></tr>
+<tr><td>4</td><td>Torre de artilharia 105mm</td><td>8710.00.00</td></tr>
+<tr><td>5</td><td>Plataformas de vigilância giro-estabilizada com visão noturna (ATENA)</td><td>8525.80.29</td></tr>
+<tr><td>6</td><td>Equipamento de visão noturna para condução de viaturas (DVE)</td><td>8525.80.22</td></tr>
+<tr><td>7</td><td>Miras telescópicas para suas armas e suas partes</td><td>9013.10.10</td></tr>
+<tr><td>8</td><td>Partes, peças, acessórios, equipamentos de visão noturna ou termal</td><td>8525.80.29</td></tr>
+<tr><td>9</td><td>Equipamento portátil de visão noturna ou termal</td><td>8525.80.29</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="3"> <p><strong>RIO GRANDE DO SUL</strong></p> </td> </tr><tr><td colspan="3"> <p>EMPRESA: AEL SISTEMAS S.A</p> <p>CNPJ: 88.031.539/0001-59</p> <p>IE: 096/0757317</p> <p>END: AV SERTÓRIO, 440, BAIRRO VILA FLORESTA</p> <p>PORTO ALEGRE - RS CEP 91040-620</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Torreta não tripulada UT30BR para carroblinda do guarani</p> </td> <td> <p>8710.10.00</p> </td> </tr><tr><td> <p> </p> <p>2</p> </td> <td> <p>Simulador estação de armastorreta UT 30BR individual e guarnição para carro blindado guarani</p> </td> <td> <p> </p> <p>8710.10.00</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Simuladordeconduçãoparacarroblindadoguarani-motorista</p> </td> <td> <p>8710.10.00</p> </td> </tr><tr><td> <p> </p> <p>4</p> </td> <td> <p>Simuladortreinadortáticodebatalhaparapelotãoecompanhiaparacarro blindadoguarani</p> </td> <td> <p> </p> <p>8710.10.00</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Simuladoranexadoparaguarniçãoe pelotãocarroblindadoguarani</p> </td> <td> <p>8710.10.00</p> </td> </tr><tr><td> <p> </p> <p>6</p> </td> <td> <p>Simuladordemesaparacondutor,atiradorecomandanteparacarroblindado guarani</p> </td> <td> <p>8710.10.00</p> </td> </tr><tr><td> <p> </p> <p>7</p> </td> <td> <p>RadioIPTático-CNR9000HDR:radiotáticoI P para aplicação em veículos militares armados ou não</p> </td> <td> <p> </p> <p>8517.12.29</p> </td> </tr><tr><td> <p> </p> <p>8</p> </td> <td> <p>RoteadorTMRMax:roteadortáticomultimídiaparaaplicaçãoemveículos militaresarmadosounão</p> </td> <td> <p> </p> <p>8517.61.20</p> </td> </tr><tr><td> <p> </p> <p> </p> <p>9</p> </td> <td> <p>CamadadeGerenciamentodeComunicaçõesTáticas-TIGER:Softwarede gerenciamentoeroteamentodascomunicaçõestáticas,dedadosevozemalta velocidadeparausoemmobilidades (veículos militares)conectadasemrede, noteatrodeoperações</p> </td> <td> <p> </p> <p> </p> <p>8710.10.00</p> </td> </tr><tr><td> <p> </p> <p> </p> <p>10</p> </td> <td> <p>Computador Tático-ETCMKV:Computador robustecido paraaplicação militarusadocomointerfacecomputacionalcomplataformadesoftwarede gerenciamentode campo de batalha no nível tático / operacional com aplicaçãoemmobilidade(veículosmilitares)</p> </td> <td> <p> </p> <p> </p> <p>8471.50.40</p> </td> </tr><tr><td> <p> </p> <p>11</p> </td> <td> <p>SistemasdeLocalizaçãoeAzimute-CometIMU:Sistemadotadodeunidade demediçãoinercial,apontadordenortemagnéticoemediçãodeângulode inclinação(azimute),comaplicaçãoemveículosmilitaresarmados</p> </td> <td> <p> </p> <p>9031.80.99</p> </td> </tr><tr><td> <p> </p> <p> </p> <p> </p> <p>12</p> </td> <td> <p>SistemadeGerenciamentodeCombate-TORCH:Softwareutilizadopara comandoecontrole quedisponibilizaaapresentaçãodasinformações geradas pelos diversoselementosdoteatro deoperaçõescontemplandoferramentasde imagem,vídeo,geo-referenciamento emensagensdetextoparaauxiliarna tomadadedecisãoeenviodecomandos, instaladonoscomputadores robustecidosqueequipamosveículosmilitares</p> </td> <td> <p> </p> <p> </p> <p> </p> <p>8710.10.00</p> </td> </tr><tr><td> <p> </p> <p>13</p> </td> <td> <p>RoteadorTático- TMRCORE: Roteador táticoIPparaaplicaçãoem veículos militaresarmadosounão</p> </td> <td> <p> </p> <p>8517.12.29</p> </td> </tr><tr><td> <p> </p> <p> </p> <p> </p> <p>14</p> </td> <td> <p>BinóculoTermalCoral-CR:Binóculodeimagem termaldeaquisiçãode alvos,portátil,comtelêmetroalaserintregado,combinando observação diurna/nortunadelongoalcanceecapacidades deaquisiçãodealvos,emum sistemaleveecompacto,aplicadoatropadesembarcada ecomandantede veículosdevigilânciaereconhecimento,semestaçõesdetiroremotamente controladas</p> </td> <td> <p> </p> <p> </p> <p> </p> <p>9013.10.90</p> </td> </tr><tr><td> <p> </p> <p> </p> <p> </p> <p> </p> <p>15</p> </td> <td> <p>LIZ-M:Sistemaeletro-ópticodelongadistânciacontroladoremotamente:é umcompleto  sistema de observação modular e de aquisição de dados, utilizadoemveículos devigilância.OsistemaLIZ-Mcontém umacargaútil (uminvólucro)eletro-óptico (EO),capacitadoparaobservação diurnae nortunaemediçãodealcance,eseusrecursos própriosdelocalizaçãoe indicaçãodenorte,paraque oLIZ-Msejautilizadocomosistemadeaquisição dealvo</p> </td> <td> <p> </p> <p> </p> <p> </p> <p> </p> <p>9002.90.00</p> </td> </tr><tr><td> <p> </p> <p> </p> <p> </p> <p>16</p> </td> <td> <p>ATRIS:Binóculodeimagemtermalmultifuncional: binóculodeimagem termaldeaquisiçãodealvos,portátil,remotamentecontroladocomtelêmetro alaserintregado,combinado observação diurna/nortunadelongoalcancee capacidadesdeaquisiçãodealvos,emumsistemaleve ecompacto,aplicadoa tropadesembarcadaecomandantede veículosdevigilânciaereconhecimento, semestaçõesdetiroremotamentecontroladas</p> <p> </p> </td> <td> <p> </p> <p> </p> <p> </p> <p>9013.10.90</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3"><strong>RIO GRANDE DO SUL</strong></td></tr>
+<tr><td colspan="3">EMPRESA: AEL SISTEMAS S.A<br>CNPJ: 88.031.539/0001-59<br>IE: 096/0757317<br>END: AV SERTÓRIO, 440, BAIRRO VILA FLORESTA<br>PORTO ALEGRE - RS CEP 91040-620</td></tr>
+<tr><td>ITEM</td><td>PRODUTO</td><td>NCM</td></tr>
+<tr><td>1</td><td>Torreta não tripulada UT30BR para carroblinda do guarani</td><td>8710.10.00</td></tr>
+<tr><td>2</td><td>Simulador estação de armastorreta UT 30BR individual e guarnição para carro blindado guarani</td><td>8710.10.00</td></tr>
+<tr><td>3</td><td>Simuladordeconduçãoparacarroblindadoguarani-motorista</td><td>8710.10.00</td></tr>
+<tr><td>4</td><td>Simuladortreinadortáticodebatalhaparapelotãoecompanhiaparacarro blindadoguarani</td><td>8710.10.00</td></tr>
+<tr><td>5</td><td>Simuladoranexadoparaguarniçãoe pelotãocarroblindadoguarani</td><td>8710.10.00</td></tr>
+<tr><td>6</td><td>Simuladordemesaparacondutor,atiradorecomandanteparacarroblindado guarani</td><td>8710.10.00</td></tr>
+<tr><td>7</td><td>RadioIPTático-CNR9000HDR:radiotáticoI P para aplicação em veículos militares armados ou não</td><td>8517.12.29</td></tr>
+<tr><td>8</td><td>RoteadorTMRMax:roteadortáticomultimídiaparaaplicaçãoemveículos militaresarmadosounão</td><td>8517.61.20</td></tr>
+<tr><td>9</td><td>CamadadeGerenciamentodeComunicaçõesTáticas-TIGER:Softwarede gerenciamentoeroteamentodascomunicaçõestáticas,dedadosevozemalta velocidadeparausoemmobilidades (veículos militares)conectadasemrede, noteatrodeoperações</td><td>8710.10.00</td></tr>
+<tr><td>10</td><td>Computador Tático-ETCMKV:Computador robustecido paraaplicação militarusadocomointerfacecomputacionalcomplataformadesoftwarede gerenciamentode campo de batalha no nível tático / operacional com aplicaçãoemmobilidade(veículosmilitares)</td><td>8471.50.40</td></tr>
+<tr><td>11</td><td>SistemasdeLocalizaçãoeAzimute-CometIMU:Sistemadotadodeunidade demediçãoinercial,apontadordenortemagnéticoemediçãodeângulode inclinação(azimute),comaplicaçãoemveículosmilitaresarmados</td><td>9031.80.99</td></tr>
+<tr><td>12</td><td>SistemadeGerenciamentodeCombate-TORCH:Softwareutilizadopara comandoecontrole quedisponibilizaaapresentaçãodasinformações geradas pelos diversoselementosdoteatro deoperaçõescontemplandoferramentasde imagem,vídeo,geo-referenciamento emensagensdetextoparaauxiliarna tomadadedecisãoeenviodecomandos, instaladonoscomputadores robustecidosqueequipamosveículosmilitares</td><td>8710.10.00</td></tr>
+<tr><td>13</td><td>RoteadorTático- TMRCORE: Roteador táticoIPparaaplicaçãoem veículos militaresarmadosounão</td><td>8517.12.29</td></tr>
+<tr><td>14</td><td>BinóculoTermalCoral-CR:Binóculodeimagem termaldeaquisiçãode alvos,portátil,comtelêmetroalaserintregado,combinando observação diurna/nortunadelongoalcanceecapacidades deaquisiçãodealvos,emum sistemaleveecompacto,aplicadoatropadesembarcada ecomandantede veículosdevigilânciaereconhecimento,semestaçõesdetiroremotamente controladas</td><td>9013.10.90</td></tr>
+<tr><td>15</td><td>LIZ-M:Sistemaeletro-ópticodelongadistânciacontroladoremotamente:é umcompleto sistema de observação modular e de aquisição de dados, utilizadoemveículos devigilância.OsistemaLIZ-Mcontém umacargaútil (uminvólucro)eletro-óptico (EO),capacitadoparaobservação diurnae nortunaemediçãodealcance,eseusrecursos própriosdelocalizaçãoe indicaçãodenorte,paraque oLIZ-Msejautilizadocomosistemadeaquisição dealvo</td><td>9002.90.00</td></tr>
+<tr><td>16</td><td>ATRIS:Binóculodeimagemtermalmultifuncional: binóculodeimagem termaldeaquisiçãodealvos,portátil,remotamentecontroladocomtelêmetro alaserintregado,combinado observação diurna/nortunadelongoalcancee capacidadesdeaquisiçãodealvos,emumsistemaleve ecompacto,aplicadoa tropadesembarcadaecomandantede veículosdevigilânciaereconhecimento, semestaçõesdetiroremotamentecontroladas</td><td>9013.10.90</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="4"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td colspan="4"> <p>EMPRESA: AVIBRAS DIVISÃO AÉREA E NAVAL S.A</p> <p>CNPJ: 00.435.091/0001-98</p> <p>IE: 392.115.336.117</p> <p>END: ROD DOS TAMOIOS, KM 14. ESTRADA DO VARADOURO 1200.</p> <p>JACAREÍ - SP CEP: 12315-020</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td colspan="2"> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td colspan="2"> <p>Veículos e carros blindados de combate,arma dos ou não,suas partes e peças.</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td colspan="4"> <p>EMPRESA: AVIBRAS INDÚSTRIA AEROESPECIAL S.A.</p> <p>CNPJ: 60.181.468/0007-47</p> <p>IE: 645.504.616.110</p> <p>END: ROD PRES DUTRA - KM 152,4, BAIRRO JARDIM DAS INDÚSTRIAS.</p> <p>SÃO JOSÉ DOS CAMPOS - SP CEP: 12240-420</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td colspan="2"> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td colspan="2"> <p>Veículose carrosblindadosdecombate,armadosounão,suaspartese peças.</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td colspan="4"> <p>EMPRESA: AVIBRAS INDÚSTRIA AEROESPECIAL S.A</p> <p>CNPJ: 60.181.468/0005-85</p> <p>IE: 392.028.949.113</p> <p>END: ROD DOS TAMOIOS, KM 14. ESTRADA DO VARADOURO 1200.</p> <p>JACAREÍ - SP CEP: 12315-020</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td colspan="2"> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td colspan="2"> <p>Veículose carrosblindadosdecombate,armadosounão,suaspartese peças.</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td colspan="4"> <p>EMPRESA: AVIBRAS INDÚSTRIA AEROESPECIAL S.A</p> <p>CNPJ: 60.181.468/0001-51</p> <p>IE: 645.007.393.117</p> <p>END: AV BRIGADEIRO FARIA LIMA, 3305, BAIRRO: PQ MARTINS SERERI</p> <p>SÃO JOSÉ DOS CAMPOS -SP CEP: 12227-000</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td colspan="2"> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td colspan="2"> <p>Veículose carrosblindadosdecombate,armadosounão,suaspartese peças.</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td colspan="4"> <p>EMPRESA: BOSCH REXROTH LTDA</p> <p>CNPJ: 72.908.817/0001-73</p> <p>IE: 190.151.101.114</p> <p>END: AV TÉGOLA, 888, UNIDADE 10 A-14. BAIRRO PONTE ALTA</p> <p>ATIBAIA - SP CEP 12952-820</p> <p> </p> </td> </tr><tr><td> <p>ITEM</p> </td> <td colspan="2"> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td colspan="2"> <p>CilindrohidráulicoparaveículoVBTP</p> </td> <td> <p>8412.21.10</p> </td> </tr><tr><td> <p>2</p> </td> <td colspan="2"> <p>CilindropneumáticoparaveículoVBTP</p> </td> <td> <p>8412.31.10</p> </td> </tr><tr><td> <p>3</p> </td> <td colspan="2"> <p>MotorhidráulicoparaveículoVBTP</p> </td> <td> <p>8412.21.90</p> </td> </tr><tr><td> <p>4</p> </td> <td colspan="2"> <p>BombahidráulicaparaveículoVBTP</p> </td> <td> <p>8413.50.10</p> </td> </tr><tr><td> <p>5</p> </td> <td colspan="2"> <p>BombahidráulicadeengrenagemparaveículoVBTP</p> </td> <td> <p>8413.60.11</p> </td> </tr><tr><td> <p>6</p> </td> <td colspan="2"> <p>BombahidráulicadeengrenagemparaveículoVBTP</p> </td> <td> <p>8413.60.19</p> </td> </tr><tr><td> <p>7</p> </td> <td colspan="2"> <p>SensorparaveículoVBTP</p> </td> <td> <p>9026.20.90</p> </td> </tr><tr><td> <p>8</p> </td> <td colspan="2"> <p>FlangeparaveículoVBTP</p> </td> <td> <p>7307.91.00</p> </td> </tr><tr><td colspan="4"> <p>EMPRESA: ELFER INDÚSTRIA SERVIÇO E COMÉRCIO LTDA</p> <p>CNPJ: 00.677.174/0001-93</p> <p>IE: 528.046.774.117</p> <p>END: AV JÚLIO DE PAULA CLARO, 1001. BAIRRO: FEITAL</p> <p>PINDAMONHANGABA - SP CEP: 12441-400</p> </td> </tr><tr><td colspan="2"> <p>ITEM</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td colspan="2"> <p>1</p> </td> <td> <p>DefletorFrontaldeÁgua-paraveículoVBTP</p> </td> <td> <p>8710.00.00</p> </td> </tr><tr><td colspan="2"> <p>2</p> </td> <td> <p>ProteçãoMetálica-paraveículoVBTP</p> </td> <td> <p>7326.19.00</p> </td> </tr><tr><td colspan="2"> <p>3</p> </td> <td> <p>ReservatóriodeÁgua-paraveículoVBTP</p> </td> <td> <p>8409.99.99</p> </td> </tr><tr><td colspan="4"> <p>EMPRESA: INBRA-TEXTIL IND. E COM. DE TECIDOS TÉCNICOS LTDA</p> <p>CNPJ: 04.729.192/0001-22</p> <p>IE: 442.193.380.117</p> <p>END: AV PAPA JOÃO XXIII, 4947. BAIRRO: SERTÃOZINHO</p> <p>MAUÁ - SP CEP 09370-800</p> </td> </tr><tr><td colspan="2"> <p>ITEM</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td colspan="2"> <p> </p> <p>1</p> </td> <td> <p>Carro blindado e carro de combate,terrestre ou anfíbio,sobre lagartas ou rodas, com ou sem armamento</p> </td> <td> <p> </p> <p>8710.00.00</p> </td> </tr><tr><td colspan="4"> <p>EMPRESA: INBRADEFESA IND. E COM. DE MATERIAIS DE SEGURANÇA LTDA</p> <p>CNPJ: 13.206.463/0001-56</p> <p>IE: 442.163.435.116</p> <p>END: AV PAPA JOÃO XXIII, 5153 - LT 03, CJ 02. BAIRRO: SERTÃOZINHO</p> <p>MAUÁ - SP CEP 09370-800</p> </td> </tr><tr><td colspan="2"> <p>ITEM</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td colspan="2"> <p> </p> <p>1</p> </td> <td> <p>Carro blindado e carro de combate,terrestre ou anfíbio,sobre lagartas ou rodas, com ou sem armamento</p> </td> <td> <p> </p> <p>8710.0000</p> </td> </tr><tr><td colspan="4"> <p>EMPRESA: INBRAFILTRO INDÚSTRIA E COMÉRCIO DE FILTROS LTDA</p> <p>CNPJ: 51.135.705/0001-57</p> <p>IE: 442.026.190.110</p> <p>END: AV PAPA JOÃO XXIII, 5153 - LT 03, CJ 04. BAIRRO: SERTÃOZINHO</p> <p>MAUÁ - SP CEP 09370-800</p> <p> </p> </td> </tr><tr><td colspan="2"> <p>ITEM</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td colspan="2"> <p> </p> <p>1</p> </td> <td> <p>Carro blindado e carro de combate,terrestre ou anfíbio,sobre lagartas ou rodas, com ou sem armamento</p> </td> <td> <p> </p> <p>8710.0000</p> </td> </tr><tr><td colspan="4"> <p>EMPRESA: INBRATERRESTRE IND. E COM. DE MAT. DE SEGURANÇA LTDA</p> <p>CNPJ: 12.887.936/0001-65</p> <p>IE: 442.124.722.114</p> <p>END: AV PAPA JOÃO XXIII, 4925. BAIRRO: SERTÃOZINHO</p> <p>MAUÁ - SP CEP 09370-800</p> <p> </p> </td> </tr><tr><td colspan="2"> <p>ITEM</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td colspan="2"> <p> </p> <p>1</p> </td> <td> <p>Carro blindado e carro de combate,terrestre ou anfíbio,sobre lagartas ou rodas, com ou sem armamento</p> </td> <td> <p> </p> <p>8710.00.00</p> </td> </tr><tr><td colspan="4"> <p>EMPRESA:MAGNO PEÇAS IND. COM. IMPORTAÇÃO E EXPORTAÇÃO LTDA</p> <p>CNPJ: 68.265.834/0001-62</p> <p>IE: 286.296.234.119</p> <p>END: AV 7 DE SETEMBRO, 1290, BAIRRO CENTRO</p> <p>DIADEMA - SP CEP: 09912-010</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td colspan="2"> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td colspan="2"> <p>Suporte e bucha conexão para veículo VBTP</p> </td> <td> <p>7326.90.90</p> </td> </tr><tr><td> <p>2</p> </td> <td colspan="2"> <p>Distancia dor para veículo VBTP</p> </td> <td> <p>8467.99.00</p> </td> </tr><tr><td> <p>3</p> </td> <td colspan="2"> <p>Bucha para veículo VBTP</p> </td> <td> <p>4016.99.90</p> </td> </tr><tr><td colspan="4"> <p>EMPRESA: WABCO DO BRASIL INDÚSTRIA E COMERCIO DE FREIOS LTDA</p> <p>CNPJ: 08.779.349/0001-85</p> <p>IE: 671.223.986.110</p> <p>END: ROD ANHANGUERA, KM 106. BAIRRO JARDIM SÃO JUDAS TADEU.</p> <p>SUMARÉ - SP CEP 13180-901</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td colspan="2"> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td colspan="2"> <p>Distribuidor Ante Bloqueio do Sistema de Freio do Veículo VBTP</p> </td> <td> <p>8421.39.90</p> </td> </tr><tr><td> <p>2</p> </td> <td colspan="2"> <p>Válvula o Sistema de Freio do Veículo VBTP</p> </td> <td> <p>8481.80.99</p> </td> </tr><tr><td> <p>3</p> </td> <td colspan="2"> <p>Conector do Sistema de Freio do Veículo VBTP</p> </td> <td> <p>8481.10.00</p> </td> </tr><tr><td> <p>4</p> </td> <td colspan="2"> <p>Válvula do Sistema de Freio do Veículo VBTP</p> </td> <td> <p>8481.20.90</p> </td> </tr><tr><td> <p>5</p> </td> <td colspan="2"> <p>Válvula do Sistema de Freio do Veículo VBTP</p> </td> <td> <p>8481.30.00</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="4"><strong>SÃO PAULO</strong></td></tr>
+<tr><td colspan="4">EMPRESA: AVIBRAS DIVISÃO AÉREA E NAVAL S.A<br>CNPJ: 00.435.091/0001-98<br>IE: 392.115.336.117<br>END: ROD DOS TAMOIOS, KM 14. ESTRADA DO VARADOURO 1200.<br>JACAREÍ - SP CEP: 12315-020</td></tr>
+<tr><td>ITEM</td><td colspan="2">PRODUTO</td><td>NCM</td></tr>
+<tr><td>1</td><td colspan="2">Veículos e carros blindados de combate,arma dos ou não,suas partes e peças.</td><td>8710.00.00</td></tr>
+<tr><td colspan="4">EMPRESA: AVIBRAS INDÚSTRIA AEROESPECIAL S.A.<br>CNPJ: 60.181.468/0007-47<br>IE: 645.504.616.110<br>END: ROD PRES DUTRA - KM 152,4, BAIRRO JARDIM DAS INDÚSTRIAS.<br>SÃO JOSÉ DOS CAMPOS - SP CEP: 12240-420</td></tr>
+<tr><td>ITEM</td><td colspan="2">PRODUTO</td><td>NCM</td></tr>
+<tr><td>1</td><td colspan="2">Veículose carrosblindadosdecombate,armadosounão,suaspartese peças.</td><td>8710.00.00</td></tr>
+<tr><td colspan="4">EMPRESA: AVIBRAS INDÚSTRIA AEROESPECIAL S.A<br>CNPJ: 60.181.468/0005-85<br>IE: 392.028.949.113<br>END: ROD DOS TAMOIOS, KM 14. ESTRADA DO VARADOURO 1200.<br>JACAREÍ - SP CEP: 12315-020</td></tr>
+<tr><td>ITEM</td><td colspan="2">PRODUTO</td><td>NCM</td></tr>
+<tr><td>1</td><td colspan="2">Veículose carrosblindadosdecombate,armadosounão,suaspartese peças.</td><td>8710.00.00</td></tr>
+<tr><td colspan="4">EMPRESA: AVIBRAS INDÚSTRIA AEROESPECIAL S.A<br>CNPJ: 60.181.468/0001-51<br>IE: 645.007.393.117<br>END: AV BRIGADEIRO FARIA LIMA, 3305, BAIRRO: PQ MARTINS SERERI<br>SÃO JOSÉ DOS CAMPOS -SP CEP: 12227-000</td></tr>
+<tr><td>ITEM</td><td colspan="2">PRODUTO</td><td>NCM</td></tr>
+<tr><td>1</td><td colspan="2">Veículose carrosblindadosdecombate,armadosounão,suaspartese peças.</td><td>8710.00.00</td></tr>
+<tr><td colspan="4">EMPRESA: BOSCH REXROTH LTDA<br>CNPJ: 72.908.817/0001-73<br>IE: 190.151.101.114<br>END: AV TÉGOLA, 888, UNIDADE 10 A-14. BAIRRO PONTE ALTA<br>ATIBAIA - SP CEP 12952-820</td></tr>
+<tr><td>ITEM</td><td colspan="2">PRODUTO</td><td>NCM</td></tr>
+<tr><td>1</td><td colspan="2">CilindrohidráulicoparaveículoVBTP</td><td>8412.21.10</td></tr>
+<tr><td>2</td><td colspan="2">CilindropneumáticoparaveículoVBTP</td><td>8412.31.10</td></tr>
+<tr><td>3</td><td colspan="2">MotorhidráulicoparaveículoVBTP</td><td>8412.21.90</td></tr>
+<tr><td>4</td><td colspan="2">BombahidráulicaparaveículoVBTP</td><td>8413.50.10</td></tr>
+<tr><td>5</td><td colspan="2">BombahidráulicadeengrenagemparaveículoVBTP</td><td>8413.60.11</td></tr>
+<tr><td>6</td><td colspan="2">BombahidráulicadeengrenagemparaveículoVBTP</td><td>8413.60.19</td></tr>
+<tr><td>7</td><td colspan="2">SensorparaveículoVBTP</td><td>9026.20.90</td></tr>
+<tr><td>8</td><td colspan="2">FlangeparaveículoVBTP</td><td>7307.91.00</td></tr>
+<tr><td colspan="4">EMPRESA: ELFER INDÚSTRIA SERVIÇO E COMÉRCIO LTDA<br>CNPJ: 00.677.174/0001-93<br>IE: 528.046.774.117<br>END: AV JÚLIO DE PAULA CLARO, 1001. BAIRRO: FEITAL<br>PINDAMONHANGABA - SP CEP: 12441-400</td></tr>
+<tr><td colspan="2">ITEM</td><td>PRODUTO</td><td>NCM</td></tr>
+<tr><td colspan="2">1</td><td>DefletorFrontaldeÁgua-paraveículoVBTP</td><td>8710.00.00</td></tr>
+<tr><td colspan="2">2</td><td>ProteçãoMetálica-paraveículoVBTP</td><td>7326.19.00</td></tr>
+<tr><td colspan="2">3</td><td>ReservatóriodeÁgua-paraveículoVBTP</td><td>8409.99.99</td></tr>
+<tr><td colspan="4">EMPRESA: INBRA-TEXTIL IND. E COM. DE TECIDOS TÉCNICOS LTDA<br>CNPJ: 04.729.192/0001-22<br>IE: 442.193.380.117<br>END: AV PAPA JOÃO XXIII, 4947. BAIRRO: SERTÃOZINHO<br>MAUÁ - SP CEP 09370-800</td></tr>
+<tr><td colspan="2">ITEM</td><td>PRODUTO</td><td>NCM</td></tr>
+<tr><td colspan="2">1</td><td>Carro blindado e carro de combate,terrestre ou anfíbio,sobre lagartas ou rodas, com ou sem armamento</td><td>8710.00.00</td></tr>
+<tr><td colspan="4">EMPRESA: INBRADEFESA IND. E COM. DE MATERIAIS DE SEGURANÇA LTDA<br>CNPJ: 13.206.463/0001-56<br>IE: 442.163.435.116<br>END: AV PAPA JOÃO XXIII, 5153 - LT 03, CJ 02. BAIRRO: SERTÃOZINHO<br>MAUÁ - SP CEP 09370-800</td></tr>
+<tr><td colspan="2">ITEM</td><td>PRODUTO</td><td>NCM</td></tr>
+<tr><td colspan="2">1</td><td>Carro blindado e carro de combate,terrestre ou anfíbio,sobre lagartas ou rodas, com ou sem armamento</td><td>8710.0000</td></tr>
+<tr><td colspan="4">EMPRESA: INBRAFILTRO INDÚSTRIA E COMÉRCIO DE FILTROS LTDA<br>CNPJ: 51.135.705/0001-57<br>IE: 442.026.190.110<br>END: AV PAPA JOÃO XXIII, 5153 - LT 03, CJ 04. BAIRRO: SERTÃOZINHO<br>MAUÁ - SP CEP 09370-800</td></tr>
+<tr><td colspan="2">ITEM</td><td>PRODUTO</td><td>NCM</td></tr>
+<tr><td colspan="2">1</td><td>Carro blindado e carro de combate,terrestre ou anfíbio,sobre lagartas ou rodas, com ou sem armamento</td><td>8710.0000</td></tr>
+<tr><td colspan="4">EMPRESA: INBRATERRESTRE IND. E COM. DE MAT. DE SEGURANÇA LTDA<br>CNPJ: 12.887.936/0001-65<br>IE: 442.124.722.114<br>END: AV PAPA JOÃO XXIII, 4925. BAIRRO: SERTÃOZINHO<br>MAUÁ - SP CEP 09370-800</td></tr>
+<tr><td colspan="2">ITEM</td><td>PRODUTO</td><td>NCM</td></tr>
+<tr><td colspan="2">1</td><td>Carro blindado e carro de combate,terrestre ou anfíbio,sobre lagartas ou rodas, com ou sem armamento</td><td>8710.00.00</td></tr>
+<tr><td colspan="4">EMPRESA:MAGNO PEÇAS IND. COM. IMPORTAÇÃO E EXPORTAÇÃO LTDA<br>CNPJ: 68.265.834/0001-62<br>IE: 286.296.234.119<br>END: AV 7 DE SETEMBRO, 1290, BAIRRO CENTRO<br>DIADEMA - SP CEP: 09912-010</td></tr>
+<tr><td>ITEM</td><td colspan="2">PRODUTO</td><td>NCM</td></tr>
+<tr><td>1</td><td colspan="2">Suporte e bucha conexão para veículo VBTP</td><td>7326.90.90</td></tr>
+<tr><td>2</td><td colspan="2">Distancia dor para veículo VBTP</td><td>8467.99.00</td></tr>
+<tr><td>3</td><td colspan="2">Bucha para veículo VBTP</td><td>4016.99.90</td></tr>
+<tr><td colspan="4">EMPRESA: WABCO DO BRASIL INDÚSTRIA E COMERCIO DE FREIOS LTDA<br>CNPJ: 08.779.349/0001-85<br>IE: 671.223.986.110<br>END: ROD ANHANGUERA, KM 106. BAIRRO JARDIM SÃO JUDAS TADEU.<br>SUMARÉ - SP CEP 13180-901</td></tr>
+<tr><td>ITEM</td><td colspan="2">PRODUTO</td><td>NCM</td></tr>
+<tr><td>1</td><td colspan="2">Distribuidor Ante Bloqueio do Sistema de Freio do Veículo VBTP</td><td>8421.39.90</td></tr>
+<tr><td>2</td><td colspan="2">Válvula o Sistema de Freio do Veículo VBTP</td><td>8481.80.99</td></tr>
+<tr><td>3</td><td colspan="2">Conector do Sistema de Freio do Veículo VBTP</td><td>8481.10.00</td></tr>
+<tr><td>4</td><td colspan="2">Válvula do Sistema de Freio do Veículo VBTP</td><td>8481.20.90</td></tr>
+<tr><td>5</td><td colspan="2">Válvula do Sistema de Freio do Veículo VBTP</td><td>8481.30.00</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
 RETIFICAÇÃO
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52103/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52103/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52103"
-sha256_texto: "cb787963653a598dd54fdade29c935e2eb04789778e572534c4405a994de466a"
+sha256_texto: "67237f123466214ab88c2963cbf03438f5448b0e75c39a70625422c6813151de"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 61, de 8 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>OUTDOOR    SUPPLY LTDA.</p>    </td>    <td>    <p>01.323.713/0001-59</p>    </td>    <td>    <p>19515.721077/2012-97</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| OUTDOOR SUPPLY LTDA. | 01.323.713/0001-59 | 19515.721077/2012-97 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 6, de 12 de fevereiro de 2014, publicado no DOU nº 33, de 17 de fevereiro de 2014, pág. 129, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

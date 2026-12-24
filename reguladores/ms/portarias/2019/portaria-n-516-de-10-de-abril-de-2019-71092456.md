@@ -29,7 +29,9 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos novos da Unidade de Tratamento Intensivo Adulto, Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>CNES</p></td><td></td><td><p>Proposta SAIPS</p></td><td><p>Tipo de Leito e Código de Habilitação</p></td><td><p>Leitos Novos SUS</p></td><td><p>Total leitos Habilitados SUS</p></td><td><p>Valor do Custeio Anual R$</p></td></tr><tr><td><p>RS</p></td><td><p>Farroupilha</p></td><td><p>Hospital São Carlos</p></td><td><p>Municipal</p></td><td><p>2240335</p></td><td></td><td><p>92094</p></td><td><p>UTI Adulto Tipo II - Cód. 26.01</p></td><td><p>03 UTI Adulto Tipo II</p></td><td><p>03 UTI adulto Tipo II</p></td><td><p>419.358,72</p></td></tr></table>
+| UF | Município | Estabelecimento | Gestão | CNES | Proposta SAIPS | Tipo de Leito e Código de Habilitação | Leitos Novos SUS | Total leitos Habilitados SUS | Valor do Custeio Anual R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Farroupilha | Hospital São Carlos | Municipal | 2240335 | 92094 | UTI Adulto Tipo II - Cód. 26.01 | 03 UTI Adulto Tipo II | 03 UTI adulto Tipo II | 419.358,72 |
 
 **Art. 2º** Fica determinado que as referidas unidades poderão ser submetidas à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

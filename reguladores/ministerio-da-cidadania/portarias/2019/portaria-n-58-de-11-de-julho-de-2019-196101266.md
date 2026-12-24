@@ -35,16 +35,22 @@ PEDRO HENRIQUE MACIEL PEIXOTO
 
 Projeto qualificado em caráter preliminar:
 
-<table><tr></tr><tr><td><p>Nº de inscrição</p></td><td><p>Nome do Projeto</p></td><td><p>Empresa Proponente</p></td><td><p>UF</p></td><td><p>Categoria aprovada</p></td><td><p>Valor aprovado pela Comissão</p></td><td><p>Nota Critério A</p></td><td><p>Nota Critério B</p></td><td><p>Nota Critério C</p></td><td><p>Nota Critério D</p></td><td><p>Nota Critério E</p></td><td><p>Nota Final</p></td></tr><tr><td><p>on-1910325022</p></td><td><p>21ª Edição - Festival Kinoarte de Cinema</p></td><td><p>Produtora do Leste Ltda. ME</p></td><td><p>PR</p></td><td><p>B. R$200.000,01 até R$400.000,00</p></td><td><p>R$ 335.000,00</p></td><td><p>10</p></td><td><p>7</p></td><td><p>5</p></td><td><p>7</p></td><td><p>7</p></td><td><p>36</p></td></tr></table>
+| Nº de inscrição | Nome do Projeto | Empresa Proponente | UF | Categoria aprovada | Valor aprovado pela Comissão | Nota Critério A | Nota Critério B | Nota Critério C | Nota Critério D | Nota Critério E | Nota Final |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| on-1910325022 | 21ª Edição - Festival Kinoarte de Cinema | Produtora do Leste Ltda. ME | PR | B. R$200.000,01 até R$400.000,00 | R$ 335.000,00 | 10 | 7 | 5 | 7 | 7 | 36 |
 
 ## ANEXO II
 
 Projetos não qualificados em caráter preliminar:
 
-<table><tr></tr><tr><td><p>Nº de inscrição</p></td><td><p>Nome do Projeto</p></td><td><p>Empresa Proponente</p></td><td><p>UF</p></td><td><p>Nota Critério A</p></td><td><p>Nota Critério B</p></td><td><p>Nota Critério C</p></td><td><p>Nota Critério D</p></td><td><p>Nota Critério E</p></td><td><p>Nota Final</p></td><td><p>Motivo da não qualificação</p></td></tr><tr><td><p>on-672997107</p></td><td><p>XII FESTIVAL INTERNACIONAL DE CINEMA DA FRONTEIRA - SUR FRONTERA PLATAFORMA DE NEGÓCIOS</p></td><td><p>ANTI FILMES (Brito e Santos Produções LTDA)</p></td><td><p>RS</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>0</p></td><td><p>Projeto não qualificado de acordo com o subitem 4.9</p></td></tr></table>
+| Nº de inscrição | Nome do Projeto | Empresa Proponente | UF | Nota Critério A | Nota Critério B | Nota Critério C | Nota Critério D | Nota Critério E | Nota Final | Motivo da não qualificação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| on-672997107 | XII FESTIVAL INTERNACIONAL DE CINEMA DA FRONTEIRA - SUR FRONTERA PLATAFORMA DE NEGÓCIOS | ANTI FILMES (Brito e Santos Produções LTDA) | RS | - | - | - | - | - | 0 | Projeto não qualificado de acordo com o subitem 4.9 |
 
 ## ANEXO III
 
 Projeto não analisado por falta de recurso:
 
-<table><tr></tr><tr><td><p>Nº de inscrição</p></td><td><p>Nome do Projeto</p></td><td><p>Empresa Proponente</p></td><td><p>UF</p></td><td><p>Observações</p></td></tr><tr><td><p>on-609045500</p></td><td><p>FESTIVAL DO RIO 2019</p></td><td><p>Cinema do Rio Cultura e Eventos Ltda</p></td><td><p>RJ</p></td><td><p>Impossibilidade de ser avaliado por não haver mais recursos para projetos dos estados Rio de Janeiro e São Paulo</p></td></tr></table>
+| Nº de inscrição | Nome do Projeto | Empresa Proponente | UF | Observações |
+| --- | --- | --- | --- | --- |
+| on-609045500 | FESTIVAL DO RIO 2019 | Cinema do Rio Cultura e Eventos Ltda | RJ | Impossibilidade de ser avaliado por não haver mais recursos para projetos dos estados Rio de Janeiro e São Paulo |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71230/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71230/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71230"
-sha256_texto: "83de5807f2e5484009a0d9e2ad6d2572ae716a775c1534f3f7ef98631022b14c"
+sha256_texto: "e9287f7074d13fe801d356ebfe95ba604662ed47144d26eb79595be2c57dea8a"
 baixado_em: "2026-10-16"
 ---
 # Portaria RFB nº 120, de 28 de janeiro de 2016
@@ -31,11 +31,18 @@ Agências da Receita Federal do Brasil
 
 Onde se lê:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tbody>  		<tr>  			<td>  				<p>  				Região  				Fiscal</p>  			</td>  			<td>  				<p>  				Unidades  				Jurisdicionantes Delegacias da Receita Federal do Brasil</p>  			</td>  			<td>  				<p>  				Localidades</p>  			</td>  			<td>  				<p>  				Classes</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>  				 </p>  			</td>  			<td>  				<p>  				 </p>  			</td>  			<td>  				<p>  				Encantado  				(RS)</p>  			</td>  			<td>  				<p>  				C</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>  				10ª</p>  			</td>  			<td>  				<p>  				Santa  				Cruz do Sul</p>  			</td>  			<td>  				<p>  				Lajeado  				(RS)</p>  			</td>  			<td>  				<p>  				B</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>  				 </p>  			</td>  			<td>  				<p>  				 </p>  			</td>  			<td>  				<p>  				Montenegro  				(RS)</p>  			</td>  			<td>  				<p>  				C</p>  			</td>  		</tr>  	</tbody>  </table>
+| Região Fiscal | Unidades Jurisdicionantes Delegacias da Receita Federal do Brasil | Localidades | Classes |
+| --- | --- | --- | --- |
+|  |  | Encantado (RS) | C |
+| 10ª | Santa Cruz do Sul | Lajeado (RS) | B |
+|  |  | Montenegro (RS) | C |
 
 Leia-se:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tbody>  		<tr>  			<td>  				<p>  				Região  				Fiscal</p>  			</td>  			<td>  				<p>  				Unidades  				Jurisdicionantes Delegacias da Receita Federal do Brasil</p>  			</td>  			<td>  				<p>  				Localidades</p>  			</td>  			<td>  				<p>  				Classes</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>  				10ª</p>  			</td>  			<td>  				<p>  				Santa  				Cruz do Sul</p>  			</td>  			<td>  				<p>  				Lajeado  				(RS)</p>  			</td>  			<td>  				<p>  				B</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>  				 </p>  			</td>  			<td>  				<p>  				 </p>  			</td>  			<td>  				<p>  				Montenegro  				(RS)</p>  			</td>  			<td>  				<p>  				C</p>  			</td>  		</tr>  	</tbody>  </table>
+| Região Fiscal | Unidades Jurisdicionantes Delegacias da Receita Federal do Brasil | Localidades | Classes |
+| --- | --- | --- | --- |
+| 10ª | Santa Cruz do Sul | Lajeado (RS) | B |
+|  |  | Montenegro (RS) | C |
 
 ## Anexo IX
 
@@ -43,11 +50,20 @@ Chefes de Equipe
 
 Onde se lê:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>  			Região  			Fiscal</p>  		</td>  		<td>  			<p>  			Unidades</p>  		</td>  		<td>  			<p>  			Categoria</p>  		</td>  		<td>  			<p>  			Cargo/Função</p>  		</td>  		<td>  			<p>  			Quantidade</p>  		</td>  	</tr>  	<tr>  		<td rowspan="3">  			<p>  			 10ª</p>  		</td>  		<td>  			<p>  			ARF  			- Encantado (RS)   			</p>  		</td>  		<td>  			<p>  			EAT</p>  		</td>  		<td>  			<p>  			FG-3</p>  		</td>  		<td>  			<p>  			1</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			ARF  			- Viamão (RS)   			</p>  		</td>  		<td>  			<p>  			EAT</p>  		</td>  		<td>  			<p>  			FG-2</p>  		</td>  		<td>  			<p>  			2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			DRF  			– Porto Alegre (RS)</p>  		</td>  		<td>  			<p>  			EFI</p>  		</td>  		<td>  			<p>  			FG-1</p>  		</td>  		<td>  			<p>  			9</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>Região Fiscal</td><td>Unidades</td><td>Categoria</td><td>Cargo/Função</td><td>Quantidade</td></tr>
+<tr><td rowspan="3">10ª</td><td>ARF - Encantado (RS)</td><td>EAT</td><td>FG-3</td><td>1</td></tr>
+<tr><td>ARF - Viamão (RS)</td><td>EAT</td><td>FG-2</td><td>2</td></tr>
+<tr><td>DRF – Porto Alegre (RS)</td><td>EFI</td><td>FG-1</td><td>9</td></tr>
+</table>
 
 Leia-se:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tbody>  		<tr>  			<td>  				<p>  				Região  				Fiscal</p>  			</td>  			<td>  				<p>  				Unidades</p>  			</td>  			<td>  				<p>  				Categoria</p>  			</td>  			<td>  				<p>  				Cargo/Função</p>  			</td>  			<td>  				<p>  				Quantidade</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>  				 </p>  			</td>  			<td>  				<p>  				DRF  				– Santa Cruz do Sul (RS)   				</p>  			</td>  			<td>  				<p>  				ELG</p>  			</td>  			<td>  				<p>  				FG-3</p>  			</td>  			<td>  				<p>  				1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>  				10ª</p>  			</td>  			<td>  				<p>  				ARF  				- Viamão (RS)</p>  			</td>  			<td>  				<p>  				EAT</p>  			</td>  			<td>  				<p>  				FG-2</p>  			</td>  			<td>  				<p>  				1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>  				 </p>  			</td>  			<td>  				<p>  				DRF  				– Porto Alegre (RS)   				</p>  			</td>  			<td>  				<p>  				EFI</p>  			</td>  			<td>  				<p>  				FG-1</p>  			</td>  			<td>  				<p>  				10</p>  			</td>  		</tr>  	</tbody>  </table>
+| Região Fiscal | Unidades | Categoria | Cargo/Função | Quantidade |
+| --- | --- | --- | --- | --- |
+|  | DRF – Santa Cruz do Sul (RS) | ELG | FG-3 | 1 |
+| 10ª | ARF - Viamão (RS) | EAT | FG-2 | 1 |
+|  | DRF – Porto Alegre (RS) | EFI | FG-1 | 10 |
 
 ## Anexo X
 
@@ -55,11 +71,15 @@ Assistentes Técnicos e Assistentes
 
 Onde se lê:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>  			Região  			Fiscal</p>  		</td>  		<td>  			<p>  			Unidades</p>  		</td>  		<td>  			<p>  			Categoria</p>  		</td>  		<td>  			<p>  			Cargo/Função</p>  		</td>  		<td>  			<p>  			Quantidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			 10ª</p>  		</td>  		<td>  			<p>  			SRRF  			- 10ª RF</p>  		</td>  		<td>  			<p>  			Assistente</p>  		</td>  		<td>  			<p>  			FG-2</p>  		</td>  		<td>  			<p>  			1</p>  		</td>  	</tr>  </table>
+| Região Fiscal | Unidades | Categoria | Cargo/Função | Quantidade |
+| --- | --- | --- | --- | --- |
+| 10ª | SRRF - 10ª RF | Assistente | FG-2 | 1 |
 
 Leia-se:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>  			Região  			Fiscal</p>  		</td>  		<td>  			<p>  			Unidades</p>  		</td>  		<td>  			<p>  			Categoria</p>  		</td>  		<td>  			<p>  			Cargo/Função</p>  		</td>  		<td>  			<p>  			Quantidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>  			 10ª</p>  		</td>  		<td>  			<p>  			SRRF  			- 10ª RF</p>  		</td>  		<td>  			<p>  			Assistente</p>  		</td>  		<td>  			<p>  			FG-2</p>  		</td>  		<td>  			<p>  			2</p>  		</td>  	</tr>  </table>
+| Região Fiscal | Unidades | Categoria | Cargo/Função | Quantidade |
+| --- | --- | --- | --- | --- |
+| 10ª | SRRF - 10ª RF | Assistente | FG-2 | 2 |
 
 Art. 2~~º~~ Fica excluída do Anexo IX do Regimento Interno da Secretaria da Receita Federal do Brasil, aprovado pela Portaria MF n~~º~~ 203, de 2012, a ARF- Encantado.
 

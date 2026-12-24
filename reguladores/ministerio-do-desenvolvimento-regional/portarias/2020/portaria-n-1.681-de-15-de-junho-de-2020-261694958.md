@@ -43,4 +43,11 @@ ROGÉRIO MARINHO
 
 LISTA DE EMPREENDIMENTOS SELECIONADOS NO PROCESSO SELETIVO - IN MCIDADES N. 22/2018
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município Beneficiado</p></td><td><p>Carta-consulta</p></td><td><p>Proponente</p></td><td><p>Modalidade</p></td><td><p>Empreendimento</p></td></tr><tr><td><p>SP</p></td><td><p>Arujá</p></td><td><p>1677.1.3005/2018</p></td><td><p>SABESP</p></td><td><p>Abastecimento de Água</p></td><td><p>Ampliação da central de reservação de água</p></td></tr><tr><td><p>SP</p></td><td><p>Embu das Artes</p></td><td><p>1666.1.2905/2018-R</p></td><td><p>SABESP</p></td><td><p>Abastecimento de Água</p></td><td><p>Ampliação do SAA no setor Santo Antônio</p></td></tr><tr><td><p>SP</p></td><td><p>Embu-Guaçu</p></td><td><p>1749.1.3005/2018-R</p></td><td><p>SABESP</p></td><td><p>Abastecimento de Água</p></td><td><p>Implantação do SAA no bairro Penteado</p></td></tr><tr><td><p>SP</p></td><td><p>Itapevi</p></td><td><p>1737.1.1106/2018-R</p></td><td><p>SABESP</p></td><td><p>Abastecimento de Água</p></td><td><p>Ampliação do SAA - implantação nos setores Amador Bueno e Santa Cecília e melhorias no setor Granja Carolina</p></td></tr><tr><td><p>SP</p></td><td><p>Jundiaí</p></td><td><p>2448.1.3107/2019-R</p></td><td><p>DAE S/A - Água e Esgoto</p></td><td><p>Abastecimento de Água</p></td><td><p>Remanejamento e reforço de adutora para atendimento do Vetor Oeste</p></td></tr><tr><td><p>SP</p></td><td><p>Ribeirão Pires</p></td><td><p>1605.1.2905/2018-R</p></td><td><p>SABESP</p></td><td><p>Abastecimento de Água</p></td><td><p></p></td></tr></table>
+| UF | Município Beneficiado | Carta-consulta | Proponente | Modalidade | Empreendimento |
+| --- | --- | --- | --- | --- | --- |
+| SP | Arujá | 1677.1.3005/2018 | SABESP | Abastecimento de Água | Ampliação da central de reservação de água |
+| SP | Embu das Artes | 1666.1.2905/2018-R | SABESP | Abastecimento de Água | Ampliação do SAA no setor Santo Antônio |
+| SP | Embu-Guaçu | 1749.1.3005/2018-R | SABESP | Abastecimento de Água | Implantação do SAA no bairro Penteado |
+| SP | Itapevi | 1737.1.1106/2018-R | SABESP | Abastecimento de Água | Ampliação do SAA - implantação nos setores Amador Bueno e Santa Cecília e melhorias no setor Granja Carolina |
+| SP | Jundiaí | 2448.1.3107/2019-R | DAE S/A - Água e Esgoto | Abastecimento de Água | Remanejamento e reforço de adutora para atendimento do Vetor Oeste |
+| SP | Ribeirão Pires | 1605.1.2905/2018-R | SABESP | Abastecimento de Água |  |

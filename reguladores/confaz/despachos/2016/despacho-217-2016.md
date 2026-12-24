@@ -27,6 +27,10 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TRONSOFT SOLUÇÕES LTDA</p> </td> <td> <p>02.206.128/0001-31</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2142016, nome: TronSolution, versão: 6.0.0.0, código MD5:</p> <p>4F7F04B28C3777149F01E5D19E4B5567 *TSTTFRENTE</p> </td> </tr><tr><td> <p>MV TECNOLOGIA LTDA</p> </td> <td> <p>70.970.504/0001-10</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2202016, nome: MVLojaECF, versão:2.3, código MD5: 41C916E6C47A0A93AA4393FCC7D8AA9E</p> <p>* MVLOJAECF</p> </td> </tr><tr><td> <p>AUDACE SISTEMAS EIRELI – ME</p> </td> <td> <p>26.459.928/0001-22</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2122016, nome: PDV, versão: 2.0.0.0, código MD5: 0D59A1B72C7806D90CBC4577129AECAB *PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TRONSOFT SOLUÇÕES LTDA | 02.206.128/0001-31 | Laudo de Análise Funcional PAF-ECF número: POL2142016, nome: TronSolution, versão: 6.0.0.0, código MD5:<br>4F7F04B28C3777149F01E5D19E4B5567 \*TSTTFRENTE |
+| MV TECNOLOGIA LTDA | 70.970.504/0001-10 | Laudo de Análise Funcional PAF-ECF número: POL2202016, nome: MVLojaECF, versão:2.3, código MD5: 41C916E6C47A0A93AA4393FCC7D8AA9E<br>\* MVLOJAECF |
+| AUDACE SISTEMAS EIRELI – ME | 26.459.928/0001-22 | Laudo de Análise Funcional PAF-ECF número: POL2122016, nome: PDV, versão: 2.0.0.0, código MD5: 0D59A1B72C7806D90CBC4577129AECAB \*PDV |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

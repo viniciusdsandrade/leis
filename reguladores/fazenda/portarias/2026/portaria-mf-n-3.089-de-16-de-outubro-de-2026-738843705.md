@@ -37,4 +37,12 @@ DARIO CARNEVALLI DURIGAN
 
 REPRESENTANTES DA SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL NO COMITÊ DE HARMONIZAÇÃO DAS ADMINISTRAÇÕES TRIBUTÁRIAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Adriana Gomes Rego</p></td>      <td rowspan="1" colspan="1"><p>Titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cláudia Lúcia Pimentel Martins da Silva</p></td>      <td rowspan="1" colspan="1"><p>Titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernando Mombelli</p></td>      <td rowspan="1" colspan="1"><p>Titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roni Peterson Bernadino de Brito</p></td>      <td rowspan="1" colspan="1"><p>Titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gustavo Andrade Manrique</p></td>      <td rowspan="1" colspan="1"><p>Suplente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodrigo Augusto Verly</p></td>      <td rowspan="1" colspan="1"><p>Suplente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vandreia Mota Rocha</p></td>      <td rowspan="1" colspan="1"><p>Suplente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fabiano Coelho</p></td>      <td rowspan="1" colspan="1"><p>Suplente</p></td>     </tr>    </tbody>   </table>
+| Adriana Gomes Rego | Titular |
+| --- | --- |
+| Cláudia Lúcia Pimentel Martins da Silva | Titular |
+| Fernando Mombelli | Titular |
+| Roni Peterson Bernadino de Brito | Titular |
+| Gustavo Andrade Manrique | Suplente |
+| Rodrigo Augusto Verly | Suplente |
+| Vandreia Mota Rocha | Suplente |
+| Fabiano Coelho | Suplente |

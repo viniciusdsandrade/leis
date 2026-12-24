@@ -33,4 +33,6 @@ INÁCIO BENTO DE MORAIS JÚNIOR
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PROPONENTE</p></td><td><p>OBJETO</p></td><td><p>AGENTE FINANCEIRO</p></td><td><p>VALOR DE FINANCIAMENTO R$</p></td><td><p>MUNICÍPIOS BENEFICIADOS</p></td><td><p>Processo SEI</p></td></tr><tr><td><p>Viação Cianorte Ltda.</p></td><td><p>Aquisição de 02 ônibus</p></td><td><p>Banco de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>500.000,00</p></td><td><p>Cianorte - PR</p></td><td><p>80140.000380/2018-54</p></td></tr></table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIOS BENEFICIADOS | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Viação Cianorte Ltda. | Aquisição de 02 ônibus | Banco de Desenvolvimento do Extremo Sul - BRDE | 500.000,00 | Cianorte - PR | 80140.000380/2018-54 |

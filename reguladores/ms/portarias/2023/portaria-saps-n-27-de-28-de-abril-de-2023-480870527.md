@@ -29,4 +29,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.217699/2018-11</p></td>      <td rowspan="1" colspan="1"><p>XXX.244.049.XX</p></td>      <td rowspan="1" colspan="1"><p>CRISTIAN TILLMANN FRANZOI</p></td>      <td rowspan="1" colspan="1"><p>4101829</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>GUAIRA</p></td>      <td rowspan="1" colspan="1"><p>28/03/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.217699/2018-11 | XXX.244.049.XX | CRISTIAN TILLMANN FRANZOI | 4101829 | PR | GUAIRA | 28/03/2023 |

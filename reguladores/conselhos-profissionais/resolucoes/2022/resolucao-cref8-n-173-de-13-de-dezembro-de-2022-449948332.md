@@ -25,11 +25,28 @@ O PRESIDENTE DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 8ª REGIÃO, no uso d
 
 **Art. 2º** - As receitas foram previstas observando o seguinte desdobramento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.2.1.2.1</strong></p></td>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.850.579,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2.1.02</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Contribuições</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.560.741,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2.1.05</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Serviços</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.880,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2.1.06</p></td>      <td rowspan="1" colspan="1"><p>Receitas Financeiras</p></td>      <td rowspan="1" colspan="1"><p>R$ 226.458,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2.1.07</p></td>      <td rowspan="1" colspan="1"><p>Transferências Correntes</p></td>      <td rowspan="1" colspan="1"><p>R$ 60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2.1.08</p></td>      <td rowspan="1" colspan="1"><p>Outras Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>R$ 500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>TOTAL DA RECEITA</strong></p></td>      <td rowspan="1" colspan="1"><p>R$ 2.850.579,95</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>6.2.1.2.1</strong></td><td>Receita Corrente</td><td>R$ 2.850.579,95</td></tr>
+<tr><td>6.2.1.2.1.02</td><td>Receitas de Contribuições</td><td>R$ 2.560.741,10</td></tr>
+<tr><td>6.2.1.2.1.05</td><td>Receitas de Serviços</td><td>R$ 2.880,00</td></tr>
+<tr><td>6.2.1.2.1.06</td><td>Receitas Financeiras</td><td>R$ 226.458,85</td></tr>
+<tr><td>6.2.1.2.1.07</td><td>Transferências Correntes</td><td>R$ 60.000,00</td></tr>
+<tr><td>6.2.1.2.1.08</td><td>Outras Receitas Correntes</td><td>R$ 500,00</td></tr>
+<tr><td colspan="2"><strong>TOTAL DA RECEITA</strong></td><td>R$ 2.850.579,95</td></tr>
+</table>
 
 **Art. 3º** - As despesas foram fixadas em observância ao seguinte desdobramento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.2.2.1.1.01</strong></p></td>      <td rowspan="1" colspan="1"><p>Crédito Disponível<strong>Despesa Corrente</strong></p></td>      <td rowspan="1" colspan="1"><p>R$ 2.8<strong>26.579,95</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>Pessoal, Encargos e Benefícios</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.151.087,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04</p></td>      <td rowspan="1" colspan="1"><p>Outras Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.675.492,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.2.2.1.1.02</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Crédito Disponível Despesa de Capital</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 24.000,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.01</p></td>      <td rowspan="1" colspan="1"><p>Outras Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>R$ 24.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>TOTAL DA DESPESA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 2.850.579,95</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>6.2.2.1.1.01</strong></td><td>Crédito Disponível<strong>Despesa Corrente</strong></td><td>R$ 2.8<strong>26.579,95</strong></td></tr>
+<tr><td>6.2.2.1.1.01.01</td><td>Pessoal, Encargos e Benefícios</td><td>R$ 1.151.087,40</td></tr>
+<tr><td>6.2.2.1.1.01.04</td><td>Outras Despesas Correntes</td><td>R$ 1.675.492,55</td></tr>
+<tr><td><strong>6.2.2.1.1.02</strong></td><td><strong>Crédito Disponível Despesa de Capital</strong></td><td><strong>R$ 24.000,00</strong></td></tr>
+<tr><td>6.2.2.1.1.02.01</td><td>Outras Despesas Correntes</td><td>R$ 24.000,00</td></tr>
+<tr><td colspan="2"><strong>TOTAL DA DESPESA</strong></td><td><strong>R$ 2.850.579,95</strong></td></tr>
+</table>
 
 **Art. 4º** - Para a abertura de créditos adicionais, conforme estabelecido no Título V da Lei Federal 4.230/64, será exigida, obrigatoriamente, a indicação das fontes de recursos, ficando o Presidente autorizado a abrir créditos suplementares até o limite de 80% (cinquenta por cento) do total deste orçamento. §1º - Apurando-se superávit financeiro em exercícios anteriores, fica o Presidente autorizado a abrir crédito suplementar superior ao limite estabelecido no caput deste artigo.
 

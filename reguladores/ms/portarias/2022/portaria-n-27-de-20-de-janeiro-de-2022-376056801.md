@@ -37,7 +37,9 @@ RIM: 24.08
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 00 ES 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Lucas Perini Guerra, cirurgião geral e urologista, CRM 12709 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 00 ES 02
+
+XIII - membro: Lucas Perini Guerra, cirurgião geral e urologista, CRM 12709 - ES.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 9º da Portaria SAS/MS nº 400, de 9 de abril de 2018, publicada no Diário Oficial da União nº 72, de 16 de abril de 2018, seção 1, páginas 41 e 42, o membro a seguir:
 
@@ -45,7 +47,9 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 CE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Vitor Cruz Furtado, oftalmologista, CRM 17009 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 01 CE 01
+
+VI - membro: Vitor Cruz Furtado, oftalmologista, CRM 17009 - CE.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 12 da Portaria SAES/MS nº 1.273, de 30 de dezembro de 2021, publicada no Diário Oficial da União nº 247, de 31 de dezembro de 2021, seção 1, páginas 563 e 564, o membro a seguir:
 
@@ -53,7 +57,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 SC 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Elisa Biesdorf Thiesen, oftalmologista, CRM 13003 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 01 SC 03
+
+XI - membro: Elisa Biesdorf Thiesen, oftalmologista, CRM 13003 - SC.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada no art. 15 da Portaria SAS/MS nº 1.691, de 24 de outubro de 2018, publicada no Diário Oficial da União nº 212, de 5 de novembro de 2018, seção 1, páginas 68 e 69, o membro a seguir:
 
@@ -61,7 +67,9 @@ PULMÃO: 24.10
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 06 RS 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVI - membro: Renata Bau, cirurgiã geral e cirurgiã torácica, CRM 36697 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 06 RS 08
+
+XXVI - membro: Renata Bau, cirurgiã geral e cirurgiã torácica, CRM 36697 - RS.
 
 **Art. 5º** Ficam incluídos na equipe de transplante habilitada no art. 9º da Portaria SAES/MS nº 934, de 16 de setembro de 2021, publicada no Diário Oficial da União nº 179, de 21 de setembro de 2021, seção 1, páginas 84 e 85, os membros a seguir:
 
@@ -69,7 +77,11 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 01 PR 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Caio Pellizzari, nefrologista, CRM 36559 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Guilherme Yokoyama, nefrologista, CRM 34923 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 01 PR 20
+
+IX - membro: Caio Pellizzari, nefrologista, CRM 36559 - PR;
+
+X - membro: Guilherme Yokoyama, nefrologista, CRM 34923 - PR.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -47,16 +47,30 @@ RELAÇÃO DE EMPREENDIMENTOS:
 
 A - Programa de Manutenção de Pontes:
 
-<table><tr></tr><tr><td><p>DETALHAMENTO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>Manutenção dos Estais da Ponte Gov. Almir Gabriel, km 14 da Rodovia Alça Viária</p></td><td><p>2.082.468,48</p></td></tr><tr><td><p>TOTAL A</p></td><td><p>2.082.468,48</p></td></tr></table>
+| DETALHAMENTO | CUSTO (R$) |
+| --- | --- |
+| Manutenção dos Estais da Ponte Gov. Almir Gabriel, km 14 da Rodovia Alça Viária | 2.082.468,48 |
+| TOTAL A | 2.082.468,48 |
 
 B - Serviços de Gerenciamento:
 
-<table><tr></tr><tr><td><p>DETALHAMENTO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>Serviços de Consultoria para Gerenciamento, Supervisão e Fiscalização das Obras e Serviços em Pontes (construção) e Rodovias (pavimentação e restauração) no Estado do Pará.</p></td><td><p>5.421.132,69</p></td></tr><tr><td><p>TOTAL B</p></td><td><p>5.421.132,69</p></td></tr></table>
+| DETALHAMENTO | CUSTO (R$) |
+| --- | --- |
+| Serviços de Consultoria para Gerenciamento, Supervisão e Fiscalização das Obras e Serviços em Pontes (construção) e Rodovias (pavimentação e restauração) no Estado do Pará. | 5.421.132,69 |
+| TOTAL B | 5.421.132,69 |
 
 C -Restauração e Conservação de Rodovias:
 
-<table><tr></tr><tr><td><p>DETALHAMENTO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>Restauração e Conservação do Pavimento existente das Rodovias: PA-462, trecho: Entroncamento BR-308 / Vila Araí; Vicinal Fernandes Belo, PA-462 / Vila Fernandes Belo; Vicinal do Porto de Fora, PA-462 / Porto de Fora; Vicinal do Porto Itamíxila, BR308 / Porto Itamíxila, na Região de Integração do Rio Caetés, sob a Jurisdição do 2º Núcleo Regional.</p></td><td><p>1.178.867,31</p></td></tr><tr><td><p>TOTAL C</p></td><td><p>1.178.867,31</p></td></tr></table>
+| DETALHAMENTO | CUSTO (R$) |
+| --- | --- |
+| Restauração e Conservação do Pavimento existente das Rodovias: PA-462, trecho: Entroncamento BR-308 / Vila Araí; Vicinal Fernandes Belo, PA-462 / Vila Fernandes Belo; Vicinal do Porto de Fora, PA-462 / Porto de Fora; Vicinal do Porto Itamíxila, BR308 / Porto Itamíxila, na Região de Integração do Rio Caetés, sob a Jurisdição do 2º Núcleo Regional. | 1.178.867,31 |
+| TOTAL C | 1.178.867,31 |
 
 CRONOGRAMA FINANCEIRO
 
-<table><tr></tr><tr><td><p>PROGRAMAS</p></td><td><p>1º TRIMESTRE</p></td><td><p>2º TRIMESTRE</p></td><td><p>3º TRIMESTRE</p></td><td><p>4º TRIMESTRE</p></td><td><p>TOTAL P/PROGRAMA</p></td></tr><tr><td><p>A</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>2.082.468,48</p></td><td><p>2.082.468,48</p></td></tr><tr><td><p>B</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>5.421.132,69</p></td><td><p>5.421.132,69</p></td></tr><tr><td><p>C</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.178.867,31</p></td><td><p>1.178.867,31</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>8.682.468,48</p></td><td><p>8.682.468,48</p></td></tr></table>
+| PROGRAMAS | 1º TRIMESTRE | 2º TRIMESTRE | 3º TRIMESTRE | 4º TRIMESTRE | TOTAL P/PROGRAMA |
+| --- | --- | --- | --- | --- | --- |
+| A | 0 | 0 | 0 | 2.082.468,48 | 2.082.468,48 |
+| B | 0 | 0 | 0 | 5.421.132,69 | 5.421.132,69 |
+| C | 0 | 0 | 0 | 1.178.867,31 | 1.178.867,31 |
+| TOTAL GERAL | 0 | 0 | 0 | 8.682.468,48 | 8.682.468,48 |

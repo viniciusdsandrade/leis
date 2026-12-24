@@ -31,4 +31,13 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>TAR</p></td><td><p>CNPJ</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>ARAU CAR LOCAÇÃO DE VEÍCULOS LTDA</p></td><td><p>41.1150</p></td><td><p>78.168.622/0001-10</p></td><td><p>50500.001641/2020-71</p></td></tr><tr><td><p>BÓSIO BRANCO TURISMO LTDA - ME</p></td><td><p>31.0869</p></td><td><p>01.704.704/0001-08</p></td><td><p>50500.001643/2020-60</p></td></tr><tr><td><p>EFAPITUR TRANSPORTES TURÍSTICOS LTDA</p></td><td><p>42.1785</p></td><td><p>02.881.646/0001-50</p></td><td><p>50500.001646/2020-01</p></td></tr><tr><td><p>GIROTUR TRANSPORTES EIRELI - ME</p></td><td><p>50.7669</p></td><td><p>15.151.851/0001-02</p></td><td><p>50500.001645/2020-59</p></td></tr><tr><td><p>JUMBO TURISMO LTDA</p></td><td><p>35.0762</p></td><td><p>43.872.274/0001-83</p></td><td><p>50500.001647/2020-48</p></td></tr><tr><td><p>PERON TUR - VIAGENS E TURISMO LTDA</p></td><td><p>51.1286</p></td><td><p>03.017.988/0001-90</p></td><td><p>50500.001640/2020-26</p></td></tr><tr><td><p>TRANSVALE TURISMO FRETAMENTO E LOCAÇÃO LTDA - ME</p></td><td><p>35.0664</p></td><td><p>25.011.490/0001-52</p></td><td><p>50500.001642/2020-15</p></td></tr><tr><td><p>TURISMO ARCHANJO LTDA</p></td><td><p>31.2134</p></td><td><p>19.157.262/0001-92</p></td><td><p>50500.001644/2020-12</p></td></tr></table>
+| RAZÃO SOCIAL | TAR | CNPJ | PROCESSO |
+| --- | --- | --- | --- |
+| ARAU CAR LOCAÇÃO DE VEÍCULOS LTDA | 41.1150 | 78.168.622/0001-10 | 50500.001641/2020-71 |
+| BÓSIO BRANCO TURISMO LTDA - ME | 31.0869 | 01.704.704/0001-08 | 50500.001643/2020-60 |
+| EFAPITUR TRANSPORTES TURÍSTICOS LTDA | 42.1785 | 02.881.646/0001-50 | 50500.001646/2020-01 |
+| GIROTUR TRANSPORTES EIRELI - ME | 50.7669 | 15.151.851/0001-02 | 50500.001645/2020-59 |
+| JUMBO TURISMO LTDA | 35.0762 | 43.872.274/0001-83 | 50500.001647/2020-48 |
+| PERON TUR - VIAGENS E TURISMO LTDA | 51.1286 | 03.017.988/0001-90 | 50500.001640/2020-26 |
+| TRANSVALE TURISMO FRETAMENTO E LOCAÇÃO LTDA - ME | 35.0664 | 25.011.490/0001-52 | 50500.001642/2020-15 |
+| TURISMO ARCHANJO LTDA | 31.2134 | 19.157.262/0001-92 | 50500.001644/2020-12 |

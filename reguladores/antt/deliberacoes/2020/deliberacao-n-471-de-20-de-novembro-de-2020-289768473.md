@@ -31,4 +31,9 @@ Diretor-Geral Em exercício
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Meta (TKU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha Tronco</p></td>      <td rowspan="1" colspan="1"><p>12.197.874.797</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal BH</p></td>      <td rowspan="1" colspan="1"><p>1.463.749.232</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal de Fábrica</p></td>      <td rowspan="1" colspan="1"><p>2.520.674.783</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>16.182.298.812</p></td>     </tr>    </tbody>   </table>
+| Trecho | Meta (TKU) |
+| --- | --- |
+| Linha Tronco | 12.197.874.797 |
+| Ramal BH | 1.463.749.232 |
+| Ramal de Fábrica | 2.520.674.783 |
+| Total | 16.182.298.812 |

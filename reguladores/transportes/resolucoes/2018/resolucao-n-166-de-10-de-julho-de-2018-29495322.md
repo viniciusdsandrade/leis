@@ -31,4 +31,16 @@ Presidente do Conselho
 
 ## ANEXO I — PROPOSTA ORÇAMENTÁRIA DO FMM PARA 2019
 
-<table><tr></tr><tr><td><p>UO</p></td><td><p>PROGRAMA DE TRABALHO</p></td><td><p>FONTE</p></td><td><p>LOA 2018 - 13.587, DE 2/1/2018</p></td><td><p>PROPOSTA LOA 2019</p></td></tr><tr><td><p>74904 -CONSTRUÇÃO NAVAL</p></td><td><p>Financiamento à Marinha Mercante e à Indústria de Construção e Reparação Naval - Nacional - Financ. - Embarcações</p></td><td><p>0135</p></td><td><p>1.782.381.509,00</p></td><td><p>3.976.347.930,36</p></td></tr><tr><td></td><td></td><td><p>0180</p></td><td><p>1.999.789.510,00</p></td><td><p>1.704.149.113,01</p></td></tr><tr><td></td><td><p>Financiamento à Marinha Mercante e à Indústria de Construção e Reparação Naval - Nacional - Financ. Complementar de Incentivo à Prod. Naval - Estaleiros</p></td><td><p>0135</p></td><td><p></p></td><td><p>-</p></td></tr><tr><td></td><td></td><td><p>0180</p></td><td><p></p></td><td><p>669.684.982,43</p></td></tr><tr><td><p>39901 - GESTÃO E MANUTENÇÃO DA UNIDADE</p></td><td><p>Gestão e Administração do Programa Nacional</p></td><td><p>0180</p></td><td><p>6.432.036,00</p></td><td><p>7.484.393,18</p></td></tr><tr><td></td><td><p>Incentivo às Empresas Brasileiras conf. Lei nº 10.893/2004</p></td><td><p>0180</p></td><td><p>523.886,00</p></td><td><p>500.000,00</p></td></tr><tr><td></td><td><p>Subvenção Econômica sobre o Prêmio - Nacional</p></td><td><p>0180</p></td><td><p>1.000.000,00</p></td><td><p>39.697.356,80</p></td></tr><tr><td></td><td><p>Ressarcimento as Empresas Brasileiras - Nacional</p></td><td><p>0180</p></td><td><p>5.000.000,00</p></td><td><p>65.000.000,00</p></td></tr><tr><td></td><td><p>Reserva de Contingência</p></td><td><p>0180</p></td><td><p>525.110.709,00</p></td><td><p>525.110.709,00</p></td></tr><tr><td><p>TOTAL CONSTRUÇÃO NAVAL</p></td><td><p>3.782.171.019,00</p></td><td><p>6.350.182.025,81</p></td></tr><tr><td><p>TOTAL GERAL (CUSTEIO + CONSTRUÇÃO NAVAL + RESERVA DE CONTINGÊNCIA + RESSARCIMENTO)</p></td><td><p>4.320.237.650,00</p></td><td><p>6.987.974.484,79</p></td></tr></table>
+| UO | PROGRAMA DE TRABALHO | FONTE | LOA 2018 - 13.587, DE 2/1/2018 | PROPOSTA LOA 2019 |
+| --- | --- | --- | --- | --- |
+| 74904 -CONSTRUÇÃO NAVAL | Financiamento à Marinha Mercante e à Indústria de Construção e Reparação Naval - Nacional - Financ. - Embarcações | 0135 | 1.782.381.509,00 | 3.976.347.930,36 |
+|  |  | 0180 | 1.999.789.510,00 | 1.704.149.113,01 |
+|  | Financiamento à Marinha Mercante e à Indústria de Construção e Reparação Naval - Nacional - Financ. Complementar de Incentivo à Prod. Naval - Estaleiros | 0135 |  | - |
+|  |  | 0180 |  | 669.684.982,43 |
+| 39901 - GESTÃO E MANUTENÇÃO DA UNIDADE | Gestão e Administração do Programa Nacional | 0180 | 6.432.036,00 | 7.484.393,18 |
+|  | Incentivo às Empresas Brasileiras conf. Lei nº 10.893/2004 | 0180 | 523.886,00 | 500.000,00 |
+|  | Subvenção Econômica sobre o Prêmio - Nacional | 0180 | 1.000.000,00 | 39.697.356,80 |
+|  | Ressarcimento as Empresas Brasileiras - Nacional | 0180 | 5.000.000,00 | 65.000.000,00 |
+|  | Reserva de Contingência | 0180 | 525.110.709,00 | 525.110.709,00 |
+| TOTAL CONSTRUÇÃO NAVAL | 3.782.171.019,00 | 6.350.182.025,81 |  |  |
+| TOTAL GERAL (CUSTEIO + CONSTRUÇÃO NAVAL + RESERVA DE CONTINGÊNCIA + RESSARCIMENTO) | 4.320.237.650,00 | 6.987.974.484,79 |  |  |

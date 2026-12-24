@@ -27,15 +27,28 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 I - o campo referente ao Estado do Rio Grande do Sul, com os itens 1 a 3:
 
-<table><tr></tr><tr><td><p>Unidade Federada: RIO GRANDE DO SUL</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>RS</p></td><td><p>33.000.167/0102-55</p></td><td><p>0240026870</p></td><td><p>Petroleo Brasileiro S/A - PETROBRÁS</p></td></tr><tr><td><p>2</p></td><td><p>RS</p></td><td><p>33.000.167/0071-14</p></td><td><p>0240488016</p></td><td><p>Petroleo Brasileiro S/A - PETROBRÁS</p></td></tr><tr><td><p>3</p></td><td><p>RS</p></td><td><p>72.300.122/0001-04</p></td><td><p>0962358401</p></td><td><p>Companhia de Gas do Estado do Rio Grande do Sul</p></td></tr></table>
+| Unidade Federada: RIO GRANDE DO SUL |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | RS | 33.000.167/0102-55 | 0240026870 | Petroleo Brasileiro S/A - PETROBRÁS |
+| 2 | RS | 33.000.167/0071-14 | 0240488016 | Petroleo Brasileiro S/A - PETROBRÁS |
+| 3 | RS | 72.300.122/0001-04 | 0962358401 | Companhia de Gas do Estado do Rio Grande do Sul |
 
 II - os itens 7 a 9, no campo referente ao Estado da Bahia:
 
-<table><tr></tr><tr><td><p>Unidade Federada: BAHIA</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>7</p></td><td><p>BA</p></td><td><p>06.248.349/0013-67</p></td><td><p>076.065.569</p></td><td><p>Transportadora Associada de Gás SA - TAG</p></td></tr><tr><td><p>8</p></td><td><p>BA</p></td><td><p>06.248.349/0015-29</p></td><td><p>076.118-073</p></td><td><p>Transportadora Associada de Gás SA - TAG</p></td></tr><tr><td><p>9</p></td><td><p>BA</p></td><td><p>06.248.349/0038-15</p></td><td><p>113.169-081</p></td><td><p>Transportadora Associada de Gás SA - TAG</p></td></tr></table>
+| Unidade Federada: BAHIA |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 7 | BA | 06.248.349/0013-67 | 076.065.569 | Transportadora Associada de Gás SA - TAG |
+| 8 | BA | 06.248.349/0015-29 | 076.118-073 | Transportadora Associada de Gás SA - TAG |
+| 9 | BA | 06.248.349/0038-15 | 113.169-081 | Transportadora Associada de Gás SA - TAG |
 
 III - o item 3, no campo referente ao Estado de Mato Grosso do Sul:
 
-<table><tr></tr><tr><td><p>Unidade Federada: MATO GROSSO DO SUL</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>3</p></td><td><p>MS</p></td><td><p>02.741.679/0001-03</p></td><td><p>28.305.412-3</p></td><td><p>Companhia de Gás do Estado de Mato Grosso do Sul - MSGÁS</p></td></tr></table>
+| Unidade Federada: MATO GROSSO DO SUL |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 3 | MS | 02.741.679/0001-03 | 28.305.412-3 | Companhia de Gás do Estado de Mato Grosso do Sul - MSGÁS |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial.
 

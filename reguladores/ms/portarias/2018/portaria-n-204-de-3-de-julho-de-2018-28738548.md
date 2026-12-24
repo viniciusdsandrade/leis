@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PPROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.085565/2017-36</p></td><td><p>YAINET GARCIA GARCIA</p></td><td><p>4301625</p></td><td><p>RS</p></td><td><p>NOVA RAMADA</p></td></tr></table>
+| PPROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.085565/2017-36 | YAINET GARCIA GARCIA | 4301625 | RS | NOVA RAMADA |

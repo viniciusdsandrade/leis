@@ -596,73 +596,154 @@ As tabelas I, II e III foram substituídas pelo Conv. ICMS 111/96, efeitos a par
 
 TABELA I
 
-<table><tr><td>            <p>     Unidades Federadas    </p>   </td>   <td>            <p>     Gasolina Automotiva e    </p>   </td>   <td>            <p>     Álcool Hidratado    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>   <td>            <p>     Álcool Anidro    </p>   </td>   <td>    <p>    </p>   </td>  </tr><tr><td>            <p>     Acre    </p>   </td>   <td>            <p>     16,25%    </p>   </td>   <td>            <p>     20,00%    </p>   </td>  </tr><tr><td>            <p>     Alagoas    </p>   </td>   <td>            <p>     31,63%    </p>   </td>   <td>            <p>     33,00%    </p>   </td>  </tr><tr><td>            <p>     Amapá    </p>   </td>   <td>            <p>     16,25%    </p>   </td>   <td>            <p>     20,00%    </p>   </td>  </tr><tr><td>            <p>     Amazonas    </p>   </td>   <td>            <p>     20,00%    </p>   </td>   <td>            <p>     25,00%    </p>   </td>  </tr><tr><td>            <p>     Bahia    </p>   </td>   <td>            <p>     20,00%    </p>   </td>   <td>            <p>     31,69%    </p>   </td>  </tr><tr><td>            <p>     Ceará    </p>   </td>   <td>            <p>     27,59%    </p>   </td>   <td>            <p>     33,28%    </p>   </td>  </tr><tr><td>            <p>     Distrito Federal    </p>   </td>   <td>            <p>     28,42%    </p>   </td>   <td>            <p>     35,67%    </p>   </td>  </tr><tr><td>            <p>     Espírito Santo    </p>   </td>   <td>            <p>     22,39%    </p>   </td>   <td>            <p>     32,45%    </p>   </td>  </tr><tr><td>            <p>     Goiás    </p>   </td>   <td>            <p>     28,07%    </p>   </td>   <td>            <p>     28,36%    </p>   </td>  </tr><tr><td>            <p>     Maranhão    </p>   </td>   <td>            <p>     20,00%    </p>   </td>   <td>            <p>     25,00%    </p>   </td>  </tr><tr><td>            <p>     Mato Grosso    </p>   </td>   <td>            <p>     28,07%    </p>   </td>   <td>            <p>     28,36%    </p>   </td>  </tr></table>
+| Unidades Federadas | Gasolina Automotiva e | Álcool Hidratado |
+| --- | --- | --- |
+|  | Álcool Anidro |  |
+| Acre | 16,25% | 20,00% |
+| Alagoas | 31,63% | 33,00% |
+| Amapá | 16,25% | 20,00% |
+| Amazonas | 20,00% | 25,00% |
+| Bahia | 20,00% | 31,69% |
+| Ceará | 27,59% | 33,28% |
+| Distrito Federal | 28,42% | 35,67% |
+| Espírito Santo | 22,39% | 32,45% |
+| Goiás | 28,07% | 28,36% |
+| Maranhão | 20,00% | 25,00% |
+| Mato Grosso | 28,07% | 28,36% |
 
 Nova redação dada pelo Conv. ICMS 01/97, efeitos a partir de 01.03.97.
 
-<table><tr><td>            <p>     Mato Grosso do Sul    </p>   </td>   <td>            <p>     28,07%    </p>   </td>   <td>            <p>     -    </p>   </td>  </tr></table>
+| Mato Grosso do Sul | 28,07% | - |
+| --- | --- | --- |
 
 Redação anterior dada pelo Conv. ICMS 111/96, efeitos de 01.01.97 a 28.02.97.
 
-<table><tr><td>            <p>     Mato Grosso do Sul    </p>   </td>   <td colspan="2">            <p>     17,00%    </p>   </td>   <td colspan="2">            <p>     36,05%    </p>   </td>  </tr><tr><td colspan="2">            <p>     Minas Gerais    </p>   </td>   <td colspan="2">            <p>     20,00%    </p>   </td>   <td>            <p>     33,70%    </p>   </td>  </tr><tr><td colspan="2">            <p>     Pará    </p>   </td>   <td colspan="2">            <p>     24,69%    </p>   </td>   <td>            <p>     29,16%    </p>   </td>  </tr><tr><td colspan="2">            <p>     Paraíba    </p>   </td>   <td colspan="2">            <p>     34,07%    </p>   </td>   <td>            <p>     39,24%    </p>   </td>  </tr><tr><td colspan="2">            <p>     Paraná    </p>   </td>   <td colspan="2">            <p>     24,19%    </p>   </td>   <td>            <p>     40,34%    </p>   </td>  </tr></table>
+<table>
+<tr><td>Mato Grosso do Sul</td><td colspan="2">17,00%</td><td colspan="2">36,05%</td></tr>
+<tr><td colspan="2">Minas Gerais</td><td colspan="2">20,00%</td><td>33,70%</td></tr>
+<tr><td colspan="2">Pará</td><td colspan="2">24,69%</td><td>29,16%</td></tr>
+<tr><td colspan="2">Paraíba</td><td colspan="2">34,07%</td><td>39,24%</td></tr>
+<tr><td colspan="2">Paraná</td><td colspan="2">24,19%</td><td>40,34%</td></tr>
+</table>
 
 Nova redação dada pelo Conv. ICMS 82/98, efeitos a partir de 01.10.98.
 
-<table><tr><td>            <p>     Pernambuco    </p>   </td>   <td>            <p>     23,30%    </p>   </td>   <td>            <p>     33,43%    </p>   </td>  </tr></table>
+| Pernambuco | 23,30% | 33,43% |
+| --- | --- | --- |
 
 Redação anterior, dada pelo Conv. ICMS 111/96, efeitos de 01.01.97 ate 30.09.98.
 
-<table><tr><td>            <p>     Pernambuco    </p>   </td>   <td>            <p>     20,00%    </p>   </td>   <td>            <p>     31,06%    </p>   </td>  </tr></table>
+| Pernambuco | 20,00% | 31,06% |
+| --- | --- | --- |
 
 Nova redação dada pelo Conv. ICMS 16/97, efeitos a partir de 01.04.97.
 
-<table><tr><td>            <p>     Piauí    </p>   </td>   <td>            <p>     20,00%    </p>   </td>   <td>            <p>     25,00%    </p>   </td>  </tr></table>
+| Piauí | 20,00% | 25,00% |
+| --- | --- | --- |
 
 Redação anterior, dada pelo Conv. ICMS 111/96, efeitos de 01.01.97 até 31.03.97.
 
-<table><tr><td>            <p>     Piauí    </p>   </td>   <td>            <p>     17,00%    </p>   </td>   <td>            <p>     23,00%    </p>   </td>  </tr><tr><td>            <p>     Rio de Janeiro    </p>   </td>   <td>            <p>     22,30%    </p>   </td>   <td>            <p>     28,30%    </p>   </td>  </tr><tr><td>            <p>     Rio Grande do Norte    </p>   </td>   <td>            <p>     34,51%    </p>   </td>   <td>            <p>     40,90%    </p>   </td>  </tr><tr><td>            <p>     Rio Grande do Sul    </p>   </td>   <td>            <p>     20,00%    </p>   </td>   <td>            <p>     29,00%    </p>   </td>  </tr><tr><td>            <p>     Rondônia    </p>   </td>   <td>            <p>     17,00%    </p>   </td>   <td>            <p>     23,00%    </p>   </td>  </tr><tr><td>            <p>     Roraima    </p>   </td>   <td>            <p>     16,25%    </p>   </td>   <td>            <p>     20,00%    </p>   </td>  </tr><tr><td>            <p>     Santa Catarina    </p>   </td>   <td>            <p>     20,00%    </p>   </td>   <td>            <p>     44,18%    </p>   </td>  </tr><tr><td>            <p>     São Paulo    </p>   </td>   <td>            <p>     34,68%    </p>   </td>   <td>            <p>     46,81%    </p>   </td>  </tr><tr><td>            <p>     Sergipe    </p>   </td>   <td>            <p>     17,00%    </p>   </td>   <td>            <p>     27,92%    </p>   </td>  </tr><tr><td>            <p>     Tocantins    </p>   </td>   <td>            <p>     20,00%    </p>   </td>   <td>            <p>     33,79%    </p>   </td>  </tr></table>
+| Piauí | 17,00% | 23,00% |
+| --- | --- | --- |
+| Rio de Janeiro | 22,30% | 28,30% |
+| Rio Grande do Norte | 34,51% | 40,90% |
+| Rio Grande do Sul | 20,00% | 29,00% |
+| Rondônia | 17,00% | 23,00% |
+| Roraima | 16,25% | 20,00% |
+| Santa Catarina | 20,00% | 44,18% |
+| São Paulo | 34,68% | 46,81% |
+| Sergipe | 17,00% | 27,92% |
+| Tocantins | 20,00% | 33,79% |
 
 Redação original dada pelo Conv. ICMS 28/96, efeitos de 11.04.96 a 31.12.96.
 
 TABELA I DO ANEXO ÚNICO.
 
-<table><tr><td>               <p>      Unidades Federadas     </p>    </td>    <td>               <p>      Gasolina Automotiva e Álcool Anidro     </p>    </td>    <td>               <p>      Álcool Hidratado     </p>    </td>   </tr><tr><td>               <p>      Acre, Amapá e Roraima     </p>    </td>    <td>               <p>      16,25 %     </p>    </td>    <td>               <p>      20,00 %     </p>    </td>   </tr><tr><td>               <p>      Mato Grosso do Sul, Piauí, Rondônia e Sergipe     </p>    </td>    <td>               <p>      17,00 %     </p>    </td>    <td>               <p>      23,00 %     </p>    </td>   </tr><tr><td>               <p>      Alagoas, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Pará, Paraíba, Pernambuco e Tocantins     </p>    </td>    <td>               <p>      20,00 %     </p>    </td>    <td>               <p>      25,00 %     </p>    </td>   </tr><tr><td>               <p>      Minas Gerais, Rio Grande do Norte, Rio Grande do Sul e Santa Catarina     </p>    </td>    <td>               <p>      20,00%     </p>    </td>    <td>               <p>      23,00%     </p>    </td>   </tr><tr><td>               <p>      Distrito Federal, Goiás, Paraná e Rio de Janeiro     </p>    </td>    <td>               <p>      22,30 %     </p>    </td>    <td>               <p>      28,30 %     </p>    </td>   </tr><tr><td>               <p>      São Paulo     </p>    </td>    <td>               <p>      28,00 %     </p>    </td>    <td>               <p>      37,50 %     </p>    </td>   </tr></table>
+| Unidades Federadas | Gasolina Automotiva e Álcool Anidro | Álcool Hidratado |
+| --- | --- | --- |
+| Acre, Amapá e Roraima | 16,25 % | 20,00 % |
+| Mato Grosso do Sul, Piauí, Rondônia e Sergipe | 17,00 % | 23,00 % |
+| Alagoas, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Pará, Paraíba, Pernambuco e Tocantins | 20,00 % | 25,00 % |
+| Minas Gerais, Rio Grande do Norte, Rio Grande do Sul e Santa Catarina | 20,00% | 23,00% |
+| Distrito Federal, Goiás, Paraná e Rio de Janeiro | 22,30 % | 28,30 % |
+| São Paulo | 28,00 % | 37,50 % |
 
 TABELA II
 
 Nova redação dada a tabela II pelo Conv. ICMS 111/96, efeitos a partir de 01.01.97.
 
-<table><tr><td>            <p>     Unidades Federadas    </p>   </td>   <td colspan="2">            <p>     Álcool Hidratado    </p>   </td>   <td>            <p>     Gasolina Automotiva e    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>   <td>            <p>     Alíquota 7%    </p>   </td>   <td>            <p>     Alíquota 12%    </p>   </td>   <td>            <p>     Álcool Anidro    </p>   </td>  </tr><tr><td>            <p>     Acre    </p>   </td>   <td>            <p>     48,81%    </p>   </td>   <td>            <p>     40,81%    </p>   </td>   <td>            <p>     55,00%    </p>   </td>  </tr><tr><td>            <p>     Alagoas    </p>   </td>   <td>            <p>     64,94%    </p>   </td>   <td>            <p>     56,07%    </p>   </td>   <td>            <p>     75,51%    </p>   </td>  </tr><tr><td>            <p>     Amapá    </p>   </td>   <td>            <p>     48,81%    </p>   </td>   <td>            <p>     40,81%    </p>   </td>   <td>            <p>     55,00%    </p>   </td>  </tr><tr><td>            <p>     Amazonas    </p>   </td>   <td>            <p>     55,01%    </p>   </td>   <td>            <p>     46,68%    </p>   </td>   <td>            <p>     60,00%    </p>   </td>  </tr><tr><td>            <p>     Bahia    </p>   </td>   <td>            <p>     63,30%    </p>   </td>   <td>            <p>     54,53%    </p>   </td>   <td>            <p>     60,00%    </p>   </td>  </tr><tr><td>            <p>     Ceará    </p>   </td>   <td>            <p>     65,28%    </p>   </td>   <td>            <p>     56,40%    </p>   </td>   <td>            <p>     70,12%    </p>   </td>  </tr><tr><td>            <p>     Distrito Federal    </p>   </td>   <td>            <p>     68,24%    </p>   </td>   <td>            <p>     59,20%    </p>   </td>   <td>            <p>     71,23%    </p>   </td>  </tr><tr><td>            <p>     Espírito Santo    </p>   </td>   <td>            <p>     64,24%    </p>   </td>   <td>            <p>     55,42%    </p>   </td>   <td>            <p>     63,19%    </p>   </td>  </tr><tr><td>            <p>     Goiás    </p>   </td>   <td>            <p>     59,18%    </p>   </td>   <td>            <p>     50,62%    </p>   </td>   <td>            <p>     70,76%    </p>   </td>  </tr><tr><td>            <p>     Maranhão    </p>   </td>   <td>            <p>     55,01%    </p>   </td>   <td>            <p>     46,68%    </p>   </td>   <td>            <p>     60,00%    </p>   </td>  </tr><tr><td>            <p>     Mato Grosso    </p>   </td>   <td>            <p>     59,18%    </p>   </td>   <td>            <p>     50,62%    </p>   </td>   <td>            <p>     70,76%    </p>   </td>  </tr></table>
+<table>
+<tr><td>Unidades Federadas</td><td colspan="2">Álcool Hidratado</td><td>Gasolina Automotiva e</td></tr>
+<tr><td></td><td>Alíquota 7%</td><td>Alíquota 12%</td><td>Álcool Anidro</td></tr>
+<tr><td>Acre</td><td>48,81%</td><td>40,81%</td><td>55,00%</td></tr>
+<tr><td>Alagoas</td><td>64,94%</td><td>56,07%</td><td>75,51%</td></tr>
+<tr><td>Amapá</td><td>48,81%</td><td>40,81%</td><td>55,00%</td></tr>
+<tr><td>Amazonas</td><td>55,01%</td><td>46,68%</td><td>60,00%</td></tr>
+<tr><td>Bahia</td><td>63,30%</td><td>54,53%</td><td>60,00%</td></tr>
+<tr><td>Ceará</td><td>65,28%</td><td>56,40%</td><td>70,12%</td></tr>
+<tr><td>Distrito Federal</td><td>68,24%</td><td>59,20%</td><td>71,23%</td></tr>
+<tr><td>Espírito Santo</td><td>64,24%</td><td>55,42%</td><td>63,19%</td></tr>
+<tr><td>Goiás</td><td>59,18%</td><td>50,62%</td><td>70,76%</td></tr>
+<tr><td>Maranhão</td><td>55,01%</td><td>46,68%</td><td>60,00%</td></tr>
+<tr><td>Mato Grosso</td><td>59,18%</td><td>50,62%</td><td>70,76%</td></tr>
+</table>
 
 Nova redação dada pelo Conv. ICMS 01/97, efeitos a partir de 01.03.97.
 
-<table><tr><td>            <p>     Mato Grosso do Sul    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     70,76%    </p>   </td>  </tr></table>
+| Mato Grosso do Sul | - | - | 70,76% |
+| --- | --- | --- | --- |
 
 Redação anterior dada pelo Conv. ICMS 111/96, efeitos de 01.01.97 a 28.02.97.
 
-<table><tr><td>            <p>     Mato Grosso do Sul    </p>   </td>   <td>            <p>     68,72%    </p>   </td>   <td>            <p>     59,65%    </p>   </td>   <td>            <p>     56,00%    </p>   </td>  </tr><tr><td>            <p>     Minas Gerais    </p>   </td>   <td>            <p>     65,80%    </p>   </td>   <td>            <p>     56,89%    </p>   </td>   <td>            <p>     60,00%    </p>   </td>  </tr><tr><td>            <p>     Pará    </p>   </td>   <td>            <p>     60,17%    </p>   </td>   <td>            <p>     51,56%    </p>   </td>   <td>            <p>     66,25%    </p>   </td>  </tr><tr><td>            <p>     Paraíba    </p>   </td>   <td>            <p>     72,67%    </p>   </td>   <td>            <p>     63,39%    </p>   </td>   <td>            <p>     78,76%    </p>   </td>  </tr><tr><td>            <p>     Paraná    </p>   </td>   <td>            <p>     74,04%    </p>   </td>   <td>            <p>     64,68%    </p>   </td>   <td>            <p>     63,07%    </p>   </td>  </tr></table>
+| Mato Grosso do Sul | 68,72% | 59,65% | 56,00% |
+| --- | --- | --- | --- |
+| Minas Gerais | 65,80% | 56,89% | 60,00% |
+| Pará | 60,17% | 51,56% | 66,25% |
+| Paraíba | 72,67% | 63,39% | 78,76% |
+| Paraná | 74,04% | 64,68% | 63,07% |
 
 Nova redação dada pelo Conv. ICMS 82/98, efeitos a partir de 01.10.98.
 
-<table><tr><td>            <p>     Pernambuco    </p>   </td>   <td>            <p>     65,47%    </p>   </td>   <td>            <p>     56,55%    </p>   </td>   <td>            <p>     64,39%    </p>   </td>  </tr></table>
+| Pernambuco | 65,47% | 56,55% | 64,39% |
+| --- | --- | --- | --- |
 
 Redação anterior dada pelo Conv. ICMS 111/96, efeitos de 01.01.97 a 30.09.98.
 
-<table><tr><td>            <p>     Pernambuco    </p>   </td>   <td>            <p>     62,52%    </p>   </td>   <td>            <p>     53,79%    </p>   </td>   <td>            <p>     60,00%    </p>   </td>  </tr></table>
+| Pernambuco | 62,52% | 53,79% | 60,00% |
+| --- | --- | --- | --- |
 
 Nova redação dada pelo Conv. ICMS 16/97, efeitos a partir de 01.04.97.
 
-<table><tr><td>            <p>     Piauí    </p>   </td>   <td>            <p>     55,01%    </p>   </td>   <td>            <p>     46,68%    </p>   </td>   <td>            <p>     60,00%    </p>   </td>  </tr></table>
+| Piauí | 55,01% | 46,68% | 60,00% |
+| --- | --- | --- | --- |
 
 Redação anterior dada pelo Conv. ICMS 111/96, efeitos de 01.01.97 a 31.03.97.
 
-<table><tr><td>            <p>     Rio de Janeiro    </p>   </td>   <td>            <p>     59,09%    </p>   </td>   <td>            <p>     50,54%    </p>   </td>   <td>            <p>     63,07%    </p>   </td>  </tr><tr><td>            <p>     Rio Grande do Norte    </p>   </td>   <td>            <p>     74,73%    </p>   </td>   <td>            <p>     65,33%    </p>   </td>   <td>            <p>     79,35%    </p>   </td>  </tr><tr><td>            <p>     Rio Grande do Sul    </p>   </td>   <td>            <p>     57,96%    </p>   </td>   <td>            <p>     51,35%    </p>   </td>   <td>            <p>     60,00%    </p>   </td>  </tr><tr><td>            <p>     Rondônia    </p>   </td>   <td>            <p>     52,53%    </p>   </td>   <td>            <p>     44,33%    </p>   </td>   <td>            <p>     56,00%    </p>   </td>  </tr><tr><td>            <p>     Roraima    </p>   </td>   <td>            <p>     48,81%    </p>   </td>   <td>            <p>     40,81%    </p>   </td>   <td>            <p>     55,00%    </p>   </td>  </tr><tr><td>            <p>     Santa Catarina    </p>   </td>   <td>            <p>     78,79%    </p>   </td>   <td>            <p>     69,19%    </p>   </td>   <td>            <p>     60,00%    </p>   </td>  </tr><tr><td>            <p>     São Paulo    </p>   </td>   <td>            <p>     82,05%    </p>   </td>   <td>            <p>     72,27%    </p>   </td>   <td>            <p>     79,57%    </p>   </td>  </tr><tr><td>            <p>     Sergipe    </p>   </td>   <td>            <p>     58,63%    </p>   </td>   <td>            <p>     50,10%    </p>   </td>   <td>            <p>     56,00%    </p>   </td>  </tr><tr><td>            <p>     Tocantins    </p>   </td>   <td>            <p>     65,91%    </p>   </td>   <td>            <p>     57,00%    </p>   </td>   <td>            <p>     60,00%    </p>   </td>  </tr></table>
+| Rio de Janeiro | 59,09% | 50,54% | 63,07% |
+| --- | --- | --- | --- |
+| Rio Grande do Norte | 74,73% | 65,33% | 79,35% |
+| Rio Grande do Sul | 57,96% | 51,35% | 60,00% |
+| Rondônia | 52,53% | 44,33% | 56,00% |
+| Roraima | 48,81% | 40,81% | 55,00% |
+| Santa Catarina | 78,79% | 69,19% | 60,00% |
+| São Paulo | 82,05% | 72,27% | 79,57% |
+| Sergipe | 58,63% | 50,10% | 56,00% |
+| Tocantins | 65,91% | 57,00% | 60,00% |
 
 Redação original dada pelo Conv. ICMS 28/96, efeitos de 11.04.96 a 31.12.96.
 
 TABELA II DO ANEXO ÚNICO
 
-<table><tr><td>            <p>     Unidades Federadas    </p>   </td>   <td colspan="2">            <p>     Álcool Hidratado    </p>   </td>   <td>            <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>  </tr><tr><td>        </td>   <td>            <p>     Alíquota de 7%    </p>   </td>   <td>            <p>     Alíquota de 12%    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     Acre, Amapá e Roraima    </p>   </td>   <td>            <p>     48,80%    </p>   </td>   <td>            <p>     40,80%    </p>   </td>   <td>            <p>     55,00%    </p>   </td>  </tr><tr><td>            <p>     Mato Grosso do Sul, Piauí, Rio Grande do Norte, Rondonia e Sergipe    </p>   </td>   <td>            <p>     52,52%    </p>   </td>   <td>            <p>     44,32%    </p>   </td>   <td>            <p>     56,00%    </p>   </td>  </tr><tr><td>            <p>     Alagoas, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Pará, Paraíba, Pernambuco e Tocantins    </p>   </td>   <td>            <p>     55,00%    </p>   </td>   <td>            <p>     46,66%    </p>   </td>   <td>            <p>     60,00%    </p>   </td>  </tr><tr><td>            <p>     Minas Gerais, Rio Grande do Sul e Santa Catarina    </p>   </td>   <td>            <p>     52,52%    </p>   </td>   <td>            <p>     44,32%    </p>   </td>   <td>            <p>     60,00%    </p>   </td>  </tr><tr><td>            <p>     Distrito Federal, Goiás, Paraná e Rio de Janeiro    </p>   </td>   <td>            <p>     59,09    </p>   </td>   <td>            <p>     50,54%    </p>   </td>   <td>            <p>     63,06%    </p>   </td>  </tr><tr><td>            <p>     São Paulo    </p>   </td>   <td>            <p>     70,50%    </p>   </td>   <td>            <p>     61,33%    </p>   </td>   <td>            <p>     70,66%    </p>   </td>  </tr></table>
+<table>
+<tr><td>Unidades Federadas</td><td colspan="2">Álcool Hidratado</td><td>Gasolina Automotiva e Álcool Anidro</td></tr>
+<tr><td></td><td>Alíquota de 7%</td><td>Alíquota de 12%</td><td></td></tr>
+<tr><td>Acre, Amapá e Roraima</td><td>48,80%</td><td>40,80%</td><td>55,00%</td></tr>
+<tr><td>Mato Grosso do Sul, Piauí, Rio Grande do Norte, Rondonia e Sergipe</td><td>52,52%</td><td>44,32%</td><td>56,00%</td></tr>
+<tr><td>Alagoas, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Pará, Paraíba, Pernambuco e Tocantins</td><td>55,00%</td><td>46,66%</td><td>60,00%</td></tr>
+<tr><td>Minas Gerais, Rio Grande do Sul e Santa Catarina</td><td>52,52%</td><td>44,32%</td><td>60,00%</td></tr>
+<tr><td>Distrito Federal, Goiás, Paraná e Rio de Janeiro</td><td>59,09</td><td>50,54%</td><td>63,06%</td></tr>
+<tr><td>São Paulo</td><td>70,50%</td><td>61,33%</td><td>70,66%</td></tr>
+</table>
 
 Nova redação dada a tabela III pelo Conv. ICMS 71/98, efeitos a partir de 29.06.98.
 
@@ -670,15 +751,44 @@ PERCENTUAIS DE MARGEM DE VALOR AGREGADO APLICÁVEIS À UNIDADE FEDERADA DESTINAT
 
 TABELA III
 
-<table><tr><td colspan="3">               <p>      Gasolina "C"     </p>    </td>   </tr><tr><td>               <p>      AL     </p>    </td>    <td>               <p>      141,86%     </p>    </td>    <td>               <p>      222,47%     </p>    </td>   </tr><tr><td>               <p>      AM     </p>    </td>    <td>               <p>      136,92%     </p>    </td>    <td>               <p>      215,89%     </p>    </td>   </tr><tr><td>               <p>      AP     </p>    </td>    <td>               <p>      106,69%     </p>    </td>    <td>               <p>      150,06%     </p>    </td>   </tr><tr><td>               <p>      BA     </p>    </td>    <td>               <p>      129,25%     </p>    </td>    <td>               <p>      205,67%     </p>    </td>   </tr><tr><td>               <p>      CE     </p>    </td>    <td>               <p>      111,95%     </p>    </td>    <td>               <p>      182,60%     </p>    </td>   </tr><tr><td>               <p>      DF     </p>    </td>    <td>               <p>      135,00%     </p>    </td>    <td>               <p>      213,33%     </p>    </td>   </tr><tr><td>               <p>      ES     </p>    </td>    <td>               <p>      115,43%     </p>    </td>    <td>               <p>      187,25%     </p>    </td>   </tr><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      134,20%     </p>    </td>    <td>               <p>      212,26%     </p>    </td>   </tr><tr><td>               <p>      MA     </p>    </td>    <td>               <p>      127,50%     </p>    </td>    <td>               <p>      203,33%     </p>    </td>   </tr><tr><td>               <p>      MG     </p>    </td>    <td>               <p>      121,32%     </p>    </td>    <td>               <p>      195,09%     </p>    </td>   </tr><tr><td>               <p>      MS     </p>    </td>    <td>               <p>      142,79%     </p>    </td>    <td>               <p>      223,72%     </p>    </td>   </tr><tr><td>               <p>      MT     </p>    </td>    <td>               <p>      153,12%     </p>    </td>    <td>               <p>      237,49%     </p>    </td>   </tr><tr><td>               <p>      PA     </p>    </td>    <td>               <p>      117,99%     </p>    </td>    <td>               <p>      173,76%     </p>    </td>   </tr><tr><td>               <p>      PB     </p>    </td>    <td>               <p>      135,45%     </p>    </td>    <td>               <p>      213,93%     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">Gasolina "C"</td></tr>
+<tr><td>AL</td><td>141,86%</td><td>222,47%</td></tr>
+<tr><td>AM</td><td>136,92%</td><td>215,89%</td></tr>
+<tr><td>AP</td><td>106,69%</td><td>150,06%</td></tr>
+<tr><td>BA</td><td>129,25%</td><td>205,67%</td></tr>
+<tr><td>CE</td><td>111,95%</td><td>182,60%</td></tr>
+<tr><td>DF</td><td>135,00%</td><td>213,33%</td></tr>
+<tr><td>ES</td><td>115,43%</td><td>187,25%</td></tr>
+<tr><td>GO</td><td>134,20%</td><td>212,26%</td></tr>
+<tr><td>MA</td><td>127,50%</td><td>203,33%</td></tr>
+<tr><td>MG</td><td>121,32%</td><td>195,09%</td></tr>
+<tr><td>MS</td><td>142,79%</td><td>223,72%</td></tr>
+<tr><td>MT</td><td>153,12%</td><td>237,49%</td></tr>
+<tr><td>PA</td><td>117,99%</td><td>173,76%</td></tr>
+<tr><td>PB</td><td>135,45%</td><td>213,93%</td></tr>
+</table>
 
 Nova redação dada pelo Conv. ICMS 82/98, efeitos a partir de 01.10.98.
 
-<table><tr><td>               <p>      PE     </p>    </td>    <td>               <p>      127,03%     </p>    </td>    <td>               <p>      202,71%     </p>    </td>   </tr></table>
+| PE | 127,03% | 202,71% |
+| --- | --- | --- |
 
 Redação anterior dada pelo Conv. ICMS 71/98, efeitos de 29.06.98 a 30.09.98.
 
-<table><tr><td>               <p>      PE     </p>    </td>    <td>               <p>      114,28%     </p>    </td>    <td>               <p>      185,70%     </p>    </td>   </tr><tr><td>               <p>      PI     </p>    </td>    <td>               <p>      144,55%     </p>    </td>    <td>               <p>      226,07%     </p>    </td>   </tr><tr><td>               <p>      PR     </p>    </td>    <td>               <p>      125,43%     </p>    </td>    <td>               <p>      200,58%     </p>    </td>   </tr><tr><td>               <p>      RJ     </p>    </td>    <td>               <p>      119,43%     </p>    </td>    <td>               <p>      194,30%     </p>    </td>   </tr><tr><td>               <p>      RN     </p>    </td>    <td>               <p>      133,08%     </p>    </td>    <td>               <p>      210,77%     </p>    </td>   </tr><tr><td>               <p>      RO     </p>    </td>    <td>               <p>      131,92%     </p>    </td>    <td>               <p>      209,23%     </p>    </td>   </tr><tr><td>               <p>      RR     </p>    </td>    <td>               <p>      118,36%     </p>    </td>    <td>               <p>      164,12%     </p>    </td>   </tr><tr><td>               <p>      RS     </p>    </td>    <td>               <p>      103,95%     </p>    </td>    <td>               <p>      175,60%     </p>    </td>   </tr><tr><td>               <p>      SC     </p>    </td>    <td>               <p>      134,66%     </p>    </td>    <td>               <p>      214,58%     </p>    </td>   </tr><tr><td>               <p>      SE     </p>    </td>    <td>               <p>      115,43%     </p>    </td>    <td>               <p>      187,25%     </p>    </td>   </tr><tr><td>               <p>      SP     </p>    </td>    <td>               <p>      128,08%     </p>    </td>    <td>               <p>      204,11%     </p>    </td>   </tr><tr><td>               <p>      TO     </p>    </td>    <td>               <p>      145,00%     </p>    </td>    <td>               <p>      226,67%     </p>    </td>   </tr></table>
+| PE | 114,28% | 185,70% |
+| --- | --- | --- |
+| PI | 144,55% | 226,07% |
+| PR | 125,43% | 200,58% |
+| RJ | 119,43% | 194,30% |
+| RN | 133,08% | 210,77% |
+| RO | 131,92% | 209,23% |
+| RR | 118,36% | 164,12% |
+| RS | 103,95% | 175,60% |
+| SC | 134,66% | 214,58% |
+| SE | 115,43% | 187,25% |
+| SP | 128,08% | 204,11% |
+| TO | 145,00% | 226,67% |
 
 Redação anterior dada a tabela III pelo Conv. ICMS 80/97, efeitos de 01.09.97 a 28.06.98.
 
@@ -686,37 +796,113 @@ PERCENTUAIS DE MARGEM DE VALOR AGREGADO APLICÁVEIS À UNIDADE FEDERADA DESTINAT
 
 TABELA III
 
-<table><tr><td colspan="3">            <p>     Gasolina "C"    </p>   </td>  </tr><tr><td>            <p>     Unidades Federadas    </p>   </td>   <td>            <p>     Operações Internas    </p>   </td>   <td>            <p>     Operações Interestaduais    </p>   </td>  </tr><tr><td>            <p>     AC    </p>   </td>   <td>            <p>     125,10%    </p>   </td>   <td>            <p>     200,13%    </p>   </td>  </tr><tr><td>            <p>     AL    </p>   </td>   <td>            <p>     135,65%    </p>   </td>   <td>            <p>     214,20%    </p>   </td>  </tr><tr><td>            <p>     AM    </p>   </td>   <td>            <p>     130,85%    </p>   </td>   <td>            <p>     207,79%    </p>   </td>  </tr><tr><td>            <p>     AP    </p>   </td>   <td>            <p>     101,53%    </p>   </td>   <td>            <p>     142,80%    </p>   </td>  </tr><tr><td>            <p>     BA    </p>   </td>   <td>            <p>     123,38%    </p>   </td>   <td>            <p>     197,84%    </p>   </td>  </tr><tr><td>            <p>     CE    </p>   </td>   <td>            <p>     106,52%    </p>   </td>   <td>            <p>     175,36%    </p>   </td>  </tr><tr><td>            <p>     DF    </p>   </td>   <td>            <p>     128,97%    </p>   </td>   <td>            <p>     205,29%    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     109,91%    </p>   </td>   <td>            <p>     179,88%    </p>   </td>  </tr><tr><td>            <p>     GO    </p>   </td>   <td>            <p>     128,19%    </p>   </td>   <td>            <p>     204,26%    </p>   </td>  </tr><tr><td>            <p>     MA    </p>   </td>   <td>            <p>     121,67%    </p>   </td>   <td>            <p>     195,56%    </p>   </td>  </tr><tr><td>            <p>     MG    </p>   </td>   <td>            <p>     115,63%    </p>   </td>   <td>            <p>     187,51%    </p>   </td>  </tr><tr><td>            <p>     MS    </p>   </td>   <td>            <p>     133,41%    </p>   </td>   <td>            <p>     211,21%    </p>   </td>  </tr><tr><td>            <p>     MT    </p>   </td>   <td>            <p>     146,63%    </p>   </td>   <td>            <p>     228,84%    </p>   </td>  </tr><tr><td>            <p>     PA    </p>   </td>   <td>            <p>     112,28%    </p>   </td>   <td>            <p>     165,35%    </p>   </td>  </tr><tr><td>            <p>     PB    </p>   </td>   <td>            <p>     127,82%    </p>   </td>   <td>            <p>     203,76%    </p>   </td>  </tr><tr><td>            <p>     PE    </p>   </td>   <td>            <p>     108,78%    </p>   </td>   <td>            <p>     178,38%    </p>   </td>  </tr><tr><td>            <p>     PI    </p>   </td>   <td>            <p>     138,29%    </p>   </td>   <td>            <p>     217,72%    </p>   </td>  </tr><tr><td>            <p>     PR    </p>   </td>   <td>            <p>     119,65%    </p>   </td>   <td>            <p>     192,87%    </p>   </td>  </tr><tr><td>            <p>     RJ    </p>   </td>   <td>            <p>     113,65%    </p>   </td>   <td>            <p>     184,89%    </p>   </td>  </tr><tr><td>            <p>     RN    </p>   </td>   <td>            <p>     127,10%    </p>   </td>   <td>            <p>     202,81%    </p>   </td>  </tr><tr><td>            <p>     RO    </p>   </td>   <td>            <p>     125,97%    </p>   </td>   <td>            <p>     201,30%    </p>   </td>  </tr><tr><td>            <p>     RR    </p>   </td>   <td>            <p>     112,63%    </p>   </td>   <td>            <p>     156,18%    </p>   </td>  </tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     100,00%    </p>   </td>   <td>            <p>     166,67%    </p>   </td>  </tr><tr><td>            <p>     SC    </p>   </td>   <td>            <p>     128,14%    </p>   </td>   <td>            <p>     204,19%    </p>   </td>  </tr><tr><td>            <p>     SE    </p>   </td>   <td>            <p>     109,91%    </p>   </td>   <td>            <p>     179,88%    </p>   </td>  </tr><tr><td>            <p>     SP    </p>   </td>   <td>            <p>     122,23%    </p>   </td>   <td>            <p>     196,31%    </p>   </td>  </tr><tr><td>            <p>     TO    </p>   </td>   <td>            <p>     143,73%    </p>   </td>   <td>            <p>     224,97%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">Gasolina "C"</td></tr>
+<tr><td>Unidades Federadas</td><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>AC</td><td>125,10%</td><td>200,13%</td></tr>
+<tr><td>AL</td><td>135,65%</td><td>214,20%</td></tr>
+<tr><td>AM</td><td>130,85%</td><td>207,79%</td></tr>
+<tr><td>AP</td><td>101,53%</td><td>142,80%</td></tr>
+<tr><td>BA</td><td>123,38%</td><td>197,84%</td></tr>
+<tr><td>CE</td><td>106,52%</td><td>175,36%</td></tr>
+<tr><td>DF</td><td>128,97%</td><td>205,29%</td></tr>
+<tr><td>ES</td><td>109,91%</td><td>179,88%</td></tr>
+<tr><td>GO</td><td>128,19%</td><td>204,26%</td></tr>
+<tr><td>MA</td><td>121,67%</td><td>195,56%</td></tr>
+<tr><td>MG</td><td>115,63%</td><td>187,51%</td></tr>
+<tr><td>MS</td><td>133,41%</td><td>211,21%</td></tr>
+<tr><td>MT</td><td>146,63%</td><td>228,84%</td></tr>
+<tr><td>PA</td><td>112,28%</td><td>165,35%</td></tr>
+<tr><td>PB</td><td>127,82%</td><td>203,76%</td></tr>
+<tr><td>PE</td><td>108,78%</td><td>178,38%</td></tr>
+<tr><td>PI</td><td>138,29%</td><td>217,72%</td></tr>
+<tr><td>PR</td><td>119,65%</td><td>192,87%</td></tr>
+<tr><td>RJ</td><td>113,65%</td><td>184,89%</td></tr>
+<tr><td>RN</td><td>127,10%</td><td>202,81%</td></tr>
+<tr><td>RO</td><td>125,97%</td><td>201,30%</td></tr>
+<tr><td>RR</td><td>112,63%</td><td>156,18%</td></tr>
+<tr><td>RS</td><td>100,00%</td><td>166,67%</td></tr>
+<tr><td>SC</td><td>128,14%</td><td>204,19%</td></tr>
+<tr><td>SE</td><td>109,91%</td><td>179,88%</td></tr>
+<tr><td>SP</td><td>122,23%</td><td>196,31%</td></tr>
+<tr><td>TO</td><td>143,73%</td><td>224,97%</td></tr>
+</table>
 
 Redação anterior dada a tabela III pelo Conv. ICMS 111/96, efeito de 01.01.97 a 31.08.97
 
 TABELA III
 
-<table><tr><td colspan="3">            <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>  </tr><tr><td>            <p>     Unidades Federadas    </p>   </td>   <td>            <p>     Operações Internas    </p>   </td>   <td>            <p>     Operações Interestaduais    </p>   </td>  </tr><tr><td>            <p>     Acre    </p>   </td>   <td>            <p>     53,00%    </p>   </td>   <td>            <p>     104,00%    </p>   </td>  </tr><tr><td>            <p>     Alagoas    </p>   </td>   <td>            <p>     56,80%    </p>   </td>   <td>            <p>     109,06%    </p>   </td>  </tr><tr><td>            <p>     Amapá    </p>   </td>   <td>            <p>     53,00%    </p>   </td>   <td>            <p>     104,00%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">Gasolina Automotiva e Álcool Anidro</td></tr>
+<tr><td>Unidades Federadas</td><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>Acre</td><td>53,00%</td><td>104,00%</td></tr>
+<tr><td>Alagoas</td><td>56,80%</td><td>109,06%</td></tr>
+<tr><td>Amapá</td><td>53,00%</td><td>104,00%</td></tr>
+</table>
 
 Redação anterior dada pelo Conv. ICMS 53/97, efeitos de 01.06.97 a 31.08.97.
 
-<table><tr><td>            <p>     Amazonas    </p>   </td>   <td>            <p>     65,03%    </p>   </td>   <td>            <p>     112,57%    </p>   </td>  </tr></table>
+| Amazonas | 65,03% | 112,57% |
+| --- | --- | --- |
 
 Redação anterior dada pelo Conv. ICMS 111/96, efeitos de 01.01.97 a 31.05.97.
 
-<table><tr><td>            <p>     Amazonas    </p>   </td>   <td>            <p>     51,00%    </p>   </td>   <td>            <p>     101,33%    </p>   </td>  </tr><tr><td>            <p>     Bahia    </p>   </td>   <td>            <p>     57,77%    </p>   </td>   <td>            <p>     110,36%    </p>   </td>  </tr><tr><td>            <p>     Ceará    </p>   </td>   <td>            <p>     54,47%    </p>   </td>   <td>            <p>     105,96%    </p>   </td>  </tr><tr><td>            <p>     Distrito Federal    </p>   </td>   <td>            <p>     63,11%    </p>   </td>   <td>            <p>     117,48%    </p>   </td>  </tr><tr><td>            <p>     Espírito Santo    </p>   </td>   <td>            <p>     51,94%    </p>   </td>   <td>            <p>     102,59%    </p>   </td>  </tr><tr><td>            <p>     Goiás    </p>   </td>   <td>            <p>     66,50%    </p>   </td>   <td>            <p>     122,01%    </p>   </td>  </tr><tr><td>            <p>     Maranhão    </p>   </td>   <td>            <p>     60,43%    </p>   </td>   <td>            <p>     139,15%    </p>   </td>  </tr><tr><td>            <p>     Mato Grosso    </p>   </td>   <td>            <p>     66,50%    </p>   </td>   <td>            <p>     122,01%    </p>   </td>  </tr></table>
+| Amazonas | 51,00% | 101,33% |
+| --- | --- | --- |
+| Bahia | 57,77% | 110,36% |
+| Ceará | 54,47% | 105,96% |
+| Distrito Federal | 63,11% | 117,48% |
+| Espírito Santo | 51,94% | 102,59% |
+| Goiás | 66,50% | 122,01% |
+| Maranhão | 60,43% | 139,15% |
+| Mato Grosso | 66,50% | 122,01% |
 
 Redação anterior dada pelo Conv. ICMS 01/97, efeitos de 01.03.97 a 31.08.97.
 
-<table><tr><td>            <p>     Mato Grosso do Sul    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     122,01%    </p>   </td>  </tr></table>
+| Mato Grosso do Sul | - | 122,01% |
+| --- | --- | --- |
 
 Redação anterior dada pelo Conv. ICMS 111/96, efeitos de 01.01.97 até 28.02.97.
 
-<table><tr><td>            <p>     Mato Grosso do Sul    </p>   </td>   <td>            <p>     66,26%    </p>   </td>   <td>            <p>     121,68%    </p>   </td>  </tr><tr><td>            <p>     Minas Gerais    </p>   </td>   <td>            <p>     54,85%    </p>   </td>   <td>            <p>     106,47%    </p>   </td>  </tr><tr><td>            <p>     Pará    </p>   </td>   <td>            <p>     51,00%    </p>   </td>   <td>            <p>     101,33%    </p>   </td>  </tr><tr><td>            <p>     Paraíba    </p>   </td>   <td>            <p>     64,08%    </p>   </td>   <td>            <p>     118,77%    </p>   </td>  </tr><tr><td>            <p>     Paraná    </p>   </td>   <td>            <p>     58,50%    </p>   </td>   <td>            <p>     111,33%    </p>   </td>  </tr><tr><td>            <p>     Pernambuco    </p>   </td>   <td>            <p>     51,00%    </p>   </td>   <td>            <p>     101,33%    </p>   </td>  </tr></table>
+| Mato Grosso do Sul | 66,26% | 121,68% |
+| --- | --- | --- |
+| Minas Gerais | 54,85% | 106,47% |
+| Pará | 51,00% | 101,33% |
+| Paraíba | 64,08% | 118,77% |
+| Paraná | 58,50% | 111,33% |
+| Pernambuco | 51,00% | 101,33% |
 
 Redação anterior dada pelo Conv. ICMS 16/97, efeitos de 01.04.97 a 31.08.97.
 
-<table><tr><td>            <p>     Piauí    </p>   </td>   <td>            <p>     60,43%    </p>   </td>   <td>            <p>     139,15%    </p>   </td>  </tr></table>
+| Piauí | 60,43% | 139,15% |
+| --- | --- | --- |
 
 Redação anterior dada pelo Conv. ICMS 111/96 efeitos de 01.01.97 até 31.03.97.
 
-<table><tr><td>            <p>     Piauí    </p>   </td>   <td colspan="3">            <p>     53,00%    </p>   </td>   <td>            <p>     104,00%    </p>   </td>  </tr><tr><td>            <p>     Rio de Janeiro    </p>   </td>   <td colspan="3">            <p>     56,07%    </p>   </td>   <td>            <p>     108,09%    </p>   </td>  </tr><tr><td>            <p>     Rio Grande do Norte    </p>   </td>   <td colspan="3">            <p>     53,00%    </p>   </td>   <td>            <p>     104,00%    </p>   </td>  </tr><tr><td>            <p>     Rio Grande do Sul    </p>   </td>   <td colspan="3">            <p>     56,00%    </p>   </td>   <td>            <p>     108,00%    </p>   </td>  </tr><tr><td>            <p>     Rondônia    </p>   </td>   <td colspan="3">            <p>     53,00%    </p>   </td>   <td>            <p>     104,00%    </p>   </td>  </tr><tr><td>            <p>     Roraima    </p>   </td>   <td colspan="3">            <p>     53,00%    </p>   </td>   <td>            <p>     104,00%    </p>   </td>  </tr><tr><td>            <p>     Santa Catarina    </p>   </td>   <td colspan="3">            <p>     57,52%    </p>   </td>   <td>            <p>     110,03%    </p>   </td>  </tr><tr><td>            <p>     São Paulo    </p>   </td>   <td colspan="3">            <p>     66,02%    </p>   </td>   <td>            <p>     121,36%    </p>   </td>  </tr><tr><td>            <p>     Sergipe    </p>   </td>   <td colspan="3">            <p>     53,00%    </p>   </td>   <td>            <p>     104,00%    </p>   </td>  </tr><tr><td>            <p>     Tocantins    </p>   </td>   <td colspan="3">            <p>     86,89%    </p>   </td>   <td>            <p>     149,19%    </p>   </td>  </tr><tr><td>    <p>    </p>   </td>   <td colspan="3">    <p>    </p>   </td>   <td>    <p>    </p>   </td>  </tr><tr><td colspan="5">            <p>     Álcool Hidratado    </p>   </td>  </tr><tr><td>            <p>     Unidades Federadas    </p>   </td>   <td colspan="3">            <p>     Operações Internas    </p>   </td>   <td>            <p>     Operações Interestaduais    </p>   </td>  </tr><tr><td colspan="5">            <p>     Redação original dada pelo Conv. ICMS 28/96, efeitos de 11.04.96 a 31.12.96.TABELA III DO ANEXO ÚNICO    </p>    <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>  </tr><tr><td colspan="2">            <p>     Unidades Federadas    </p>   </td>   <td>            <p>     Operações internas (%)    </p>   </td>   <td colspan="2">            <p>     Operações interestaduais (%)    </p>   </td>  </tr><tr><td colspan="2">            <p>     Acre, Amapá e Roraima    </p>   </td>   <td>            <p>     53,00 %    </p>   </td>   <td colspan="2">            <p>     104,00 %    </p>   </td>  </tr><tr><td colspan="2">            <p>     Mato Grosso do Sul, Piauí, Rio Grande do Norte, Rondonia e Sergipe    </p>   </td>   <td>            <p>     53,00 %    </p>   </td>   <td colspan="2">            <p>     104,00 %    </p>   </td>  </tr><tr><td colspan="2">            <p>     Alagoas, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Minas Gerais, Pará, Paraíba, Pernambuco, Santa Catarina e Tocantins    </p>   </td>   <td>            <p>     51,00 %    </p>   </td>   <td colspan="2">            <p>     101,33 %    </p>   </td>  </tr><tr><td colspan="2">            <p>     Rio Grande do Sul    </p>   </td>   <td>            <p>     52,00%    </p>   </td>   <td colspan="2">            <p>     102,67%    </p>   </td>  </tr><tr><td colspan="2">            <p>     Distrito Federal, Goiás e Mato Grosso    </p>   </td>   <td>            <p>     62,88 %    </p>   </td>   <td colspan="2">            <p>     117,17%    </p>   </td>  </tr><tr><td colspan="2">            <p>     Paraná e Rio de Janeiro    </p>   </td>   <td>            <p>     54,00%    </p>   </td>   <td colspan="2">            <p>     105,33%    </p>   </td>  </tr><tr><td colspan="2">            <p>     São Paulo    </p>   </td>   <td>            <p>     61,00 %    </p>   </td>   <td colspan="2">            <p>     114,67 %    </p>   </td>  </tr></table>
+<table>
+<tr><td>Piauí</td><td colspan="3">53,00%</td><td>104,00%</td></tr>
+<tr><td>Rio de Janeiro</td><td colspan="3">56,07%</td><td>108,09%</td></tr>
+<tr><td>Rio Grande do Norte</td><td colspan="3">53,00%</td><td>104,00%</td></tr>
+<tr><td>Rio Grande do Sul</td><td colspan="3">56,00%</td><td>108,00%</td></tr>
+<tr><td>Rondônia</td><td colspan="3">53,00%</td><td>104,00%</td></tr>
+<tr><td>Roraima</td><td colspan="3">53,00%</td><td>104,00%</td></tr>
+<tr><td>Santa Catarina</td><td colspan="3">57,52%</td><td>110,03%</td></tr>
+<tr><td>São Paulo</td><td colspan="3">66,02%</td><td>121,36%</td></tr>
+<tr><td>Sergipe</td><td colspan="3">53,00%</td><td>104,00%</td></tr>
+<tr><td>Tocantins</td><td colspan="3">86,89%</td><td>149,19%</td></tr>
+<tr><td></td><td colspan="3"></td><td></td></tr>
+<tr><td colspan="5">Álcool Hidratado</td></tr>
+<tr><td>Unidades Federadas</td><td colspan="3">Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td colspan="5">Redação original dada pelo Conv. ICMS 28/96, efeitos de 11.04.96 a 31.12.96.TABELA III DO ANEXO ÚNICO<br>Gasolina Automotiva e Álcool Anidro</td></tr>
+<tr><td colspan="2">Unidades Federadas</td><td>Operações internas (%)</td><td colspan="2">Operações interestaduais (%)</td></tr>
+<tr><td colspan="2">Acre, Amapá e Roraima</td><td>53,00 %</td><td colspan="2">104,00 %</td></tr>
+<tr><td colspan="2">Mato Grosso do Sul, Piauí, Rio Grande do Norte, Rondonia e Sergipe</td><td>53,00 %</td><td colspan="2">104,00 %</td></tr>
+<tr><td colspan="2">Alagoas, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Minas Gerais, Pará, Paraíba, Pernambuco, Santa Catarina e Tocantins</td><td>51,00 %</td><td colspan="2">101,33 %</td></tr>
+<tr><td colspan="2">Rio Grande do Sul</td><td>52,00%</td><td colspan="2">102,67%</td></tr>
+<tr><td colspan="2">Distrito Federal, Goiás e Mato Grosso</td><td>62,88 %</td><td colspan="2">117,17%</td></tr>
+<tr><td colspan="2">Paraná e Rio de Janeiro</td><td>54,00%</td><td colspan="2">105,33%</td></tr>
+<tr><td colspan="2">São Paulo</td><td>61,00 %</td><td colspan="2">114,67 %</td></tr>
+</table>
 
 Nova redação dada a Tabela IV pelo Conv. ICMS 71/98, efeitos a partir de 29.06.98.
 
@@ -724,15 +910,44 @@ PERCENTUAL DE REDUÇÃO FIXADO EM FUNÇÃO DA UNIDADE FEDERADA DE ORIGEM DO ÁLC
 
 TABELA IV
 
-<table><tr><td>                  <p>       Unidades Federadas      </p>     </td>     <td>                  <p>       Alíquota 7%      </p>     </td>     <td>                  <p>       Alíquota 12%      </p>     </td>    </tr><tr><td>                  <p>       AC      </p>     </td>     <td>                  <p>       58,20%      </p>     </td>     <td>                  <p>       61,50%      </p>     </td>    </tr><tr><td>                  <p>       AL      </p>     </td>     <td>                  <p>       55,59%      </p>     </td>     <td>                  <p>       58,75%      </p>     </td>    </tr><tr><td>                  <p>       *AM      </p>     </td>     <td>                  <p>       -      </p>     </td>     <td>                  <p>       -      </p>     </td>    </tr><tr><td>                  <p>       AP      </p>     </td>     <td>                  <p>       73,91%      </p>     </td>     <td>                  <p>       78,11%      </p>     </td>    </tr><tr><td>                  <p>       BA      </p>     </td>     <td>                  <p>       58,65%      </p>     </td>     <td>                  <p>       61,98%      </p>     </td>    </tr><tr><td>                  <p>       CE      </p>     </td>     <td>                  <p>       63,43%      </p>     </td>     <td>                  <p>       67,04%      </p>     </td>    </tr><tr><td>                  <p>       DF      </p>     </td>     <td>                  <p>       45,69%      </p>     </td>     <td>                  <p>       48,29%      </p>     </td>    </tr><tr><td>                  <p>       ES      </p>     </td>     <td>                  <p>       54,01%      </p>     </td>     <td>                  <p>       57,08%      </p>     </td>    </tr><tr><td>                  <p>       GO      </p>     </td>     <td>                  <p>       45,84%      </p>     </td>     <td>                  <p>       48,45%      </p>     </td>    </tr><tr><td>                  <p>       MA      </p>     </td>     <td>                  <p>       59,10%      </p>     </td>     <td>                  <p>       62,46%      </p>     </td>    </tr><tr><td>                  <p>       MG      </p>     </td>     <td>                  <p>       51,80%      </p>     </td>     <td>                  <p>       54,75%      </p>     </td>    </tr><tr><td>                  <p>       MT      </p>     </td>     <td>                  <p>       48,69%      </p>     </td>     <td>                  <p>       51,47%      </p>     </td>    </tr><tr><td>                  <p>       PA      </p>     </td>     <td>                  <p>       70,22%      </p>     </td>     <td>                  <p>       74,21%      </p>     </td>    </tr><tr><td>                  <p>       PB      </p>     </td>     <td>                  <p>       57,11%      </p>     </td>     <td>                  <p>       60,35%      </p>     </td>    </tr></table>
+| Unidades Federadas | Alíquota 7% | Alíquota 12% |
+| --- | --- | --- |
+| AC | 58,20% | 61,50% |
+| AL | 55,59% | 58,75% |
+| \*AM | - | - |
+| AP | 73,91% | 78,11% |
+| BA | 58,65% | 61,98% |
+| CE | 63,43% | 67,04% |
+| DF | 45,69% | 48,29% |
+| ES | 54,01% | 57,08% |
+| GO | 45,84% | 48,45% |
+| MA | 59,10% | 62,46% |
+| MG | 51,80% | 54,75% |
+| MT | 48,69% | 51,47% |
+| PA | 70,22% | 74,21% |
+| PB | 57,11% | 60,35% |
 
 Nova redação dada pelo Conv. ICMS 82/98, efeitos a partir de 01.10.98.
 
-<table><tr><td>               <p>      PE     </p>    </td>    <td>               <p>      57,13%     </p>    </td>    <td>               <p>      60,37%     </p>    </td>   </tr></table>
+| PE | 57,13% | 60,37% |
+| --- | --- | --- |
 
 Redação anterior dada pelo Conv. ICMS 71/98, efeitos de 29.06.98 a 30.09.98.
 
-<table><tr><td colspan="2">                  <p>       PE      </p>     </td>     <td colspan="2">                  <p>       62,40%      </p>     </td>     <td>                  <p>       66,31%      </p>     </td>    </tr><tr><td>                  <p>       PI      </p>     </td>     <td colspan="2">                  <p>       54,98%      </p>     </td>     <td colspan="2">                  <p>       58,10%      </p>     </td>    </tr><tr><td>                  <p>       PR      </p>     </td>     <td colspan="2">                  <p>       47,63%      </p>     </td>     <td colspan="2">                  <p>       50,34%      </p>     </td>    </tr><tr><td>                  <p>       RJ      </p>     </td>     <td colspan="2">                  <p>       52,90%      </p>     </td>     <td colspan="2">                  <p>       55,90%      </p>     </td>    </tr><tr><td>                  <p>       RN      </p>     </td>     <td colspan="2">                  <p>       57,68%      </p>     </td>     <td colspan="2">                  <p>       60,96%      </p>     </td>    </tr><tr><td>                  <p>       RO      </p>     </td>     <td colspan="2">                  <p>       57,97%      </p>     </td>     <td colspan="2">                  <p>       61,27%      </p>     </td>    </tr><tr><td>                  <p>       RR      </p>     </td>     <td colspan="2">                  <p>       73,91%      </p>     </td>     <td colspan="2">                  <p>       78,11%      </p>     </td>    </tr><tr><td>                  <p>       RS      </p>     </td>     <td colspan="2">                  <p>       51,92%      </p>     </td>     <td colspan="2">                  <p>       54,89%      </p>     </td>    </tr><tr><td>                  <p>       SC      </p>     </td>     <td colspan="2">                  <p>       46,40%      </p>     </td>     <td colspan="2">                  <p>       49,03%      </p>     </td>    </tr><tr><td>                  <p>       SE      </p>     </td>     <td colspan="2">                  <p>       62,41%      </p>     </td>     <td colspan="2">                  <p>       65,95%      </p>     </td>    </tr><tr><td>                  <p>       SP      </p>     </td>     <td colspan="2">                  <p>       47,07%      </p>     </td>     <td colspan="2">                  <p>       49,75%      </p>     </td>    </tr><tr><td>                  <p>       TO      </p>     </td>     <td colspan="2">                  <p>       54,87%      </p>     </td>     <td colspan="2">                  <p>       58,00%      </p>     </td>    </tr></table>
+<table>
+<tr><td colspan="2">PE</td><td colspan="2">62,40%</td><td>66,31%</td></tr>
+<tr><td>PI</td><td colspan="2">54,98%</td><td colspan="2">58,10%</td></tr>
+<tr><td>PR</td><td colspan="2">47,63%</td><td colspan="2">50,34%</td></tr>
+<tr><td>RJ</td><td colspan="2">52,90%</td><td colspan="2">55,90%</td></tr>
+<tr><td>RN</td><td colspan="2">57,68%</td><td colspan="2">60,96%</td></tr>
+<tr><td>RO</td><td colspan="2">57,97%</td><td colspan="2">61,27%</td></tr>
+<tr><td>RR</td><td colspan="2">73,91%</td><td colspan="2">78,11%</td></tr>
+<tr><td>RS</td><td colspan="2">51,92%</td><td colspan="2">54,89%</td></tr>
+<tr><td>SC</td><td colspan="2">46,40%</td><td colspan="2">49,03%</td></tr>
+<tr><td>SE</td><td colspan="2">62,41%</td><td colspan="2">65,95%</td></tr>
+<tr><td>SP</td><td colspan="2">47,07%</td><td colspan="2">49,75%</td></tr>
+<tr><td>TO</td><td colspan="2">54,87%</td><td colspan="2">58,00%</td></tr>
+</table>
 
 \* relativamente ao Estado do Amazonas, exclusivamente para efeito do crédito presumido previsto no artigo 49, inciso I do decreto-lei nº288, de 28 de fevereiro de 1967, serão observados os percentuais de 46,51% em relação a alíquota de 7%, e de 56,40% em relação a alíquota de 12%.
 
@@ -742,7 +957,35 @@ PERCENTUAL DE REDUÇÃO FIXADO EM FUNÇÃO DA UNIDADE FEDERADA DE ORIGEM DO ÁLC
 
 TABELA IV
 
-<table><tr><td>            <p>     Unidades Federadas    </p>   </td>   <td>            <p>     Alíquota 7%    </p>   </td>   <td>            <p>     Alíquota 12%    </p>   </td>  </tr><tr><td>            <p>     AC    </p>   </td>   <td>            <p>     59,73%    </p>   </td>   <td>            <p>     63,12%    </p>   </td>  </tr><tr><td>            <p>     AL    </p>   </td>   <td>            <p>     57,05%    </p>   </td>   <td>            <p>     60,30%    </p>   </td>  </tr><tr><td>            <p>     * AM    </p>   </td>   <td>            <p>     -    </p>   </td>   <td>            <p>     -    </p>   </td>  </tr><tr><td>            <p>     AP    </p>   </td>   <td>            <p>     73,83%    </p>   </td>   <td>            <p>     78,03%    </p>   </td>  </tr><tr><td>            <p>     BA    </p>   </td>   <td>            <p>     60,19%    </p>   </td>   <td>            <p>     63,61%    </p>   </td>  </tr><tr><td>            <p>     CE    </p>   </td>   <td>            <p>     65,10%    </p>   </td>   <td>            <p>     68,80%    </p>   </td>  </tr><tr><td>            <p>     DF    </p>   </td>   <td>            <p>     46,89%    </p>   </td>   <td>            <p>     49,55%    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     55,43%    </p>   </td>   <td>            <p>     58,58%    </p>   </td>  </tr><tr><td>            <p>     GO    </p>   </td>   <td>            <p>     47,05%    </p>   </td>   <td>            <p>     49,72%    </p>   </td>  </tr><tr><td>            <p>     MA    </p>   </td>   <td>            <p>     60,65%    </p>   </td>   <td>            <p>     64,10%    </p>   </td>  </tr><tr><td>            <p>     MG    </p>   </td>   <td>            <p>     53,17%    </p>   </td>   <td>            <p>     56,19%    </p>   </td>  </tr><tr><td>            <p>     MS    </p>   </td>   <td>            <p>     49,82%    </p>   </td>   <td>            <p>     52,65%    </p>   </td>  </tr><tr><td>            <p>     MT    </p>   </td>   <td>            <p>     49,97%    </p>   </td>   <td>            <p>     52,81%    </p>   </td>  </tr><tr><td>            <p>     PA    </p>   </td>   <td>            <p>     67,56%    </p>   </td>   <td>            <p>     71,40%    </p>   </td>  </tr><tr><td>            <p>     PB    </p>   </td>   <td>            <p>     59,02%    </p>   </td>   <td>            <p>     62,37%    </p>   </td>  </tr><tr><td>            <p>     PE    </p>   </td>   <td>            <p>     64,40%    </p>   </td>   <td>            <p>     68,06%    </p>   </td>  </tr><tr><td>            <p>     PI    </p>   </td>   <td>            <p>     56,42%    </p>   </td>   <td>            <p>     59,63%    </p>   </td>  </tr><tr><td>            <p>     PR    </p>   </td>   <td>            <p>     48,88%    </p>   </td>   <td>            <p>     51,66%    </p>   </td>  </tr><tr><td>            <p>     RJ    </p>   </td>   <td>            <p>     54,47%    </p>   </td>   <td>            <p>     57,56%    </p>   </td>  </tr><tr><td>            <p>     RN    </p>   </td>   <td>            <p>     59,20%    </p>   </td>   <td>            <p>     62,57%    </p>   </td>  </tr><tr><td>            <p>     RO    </p>   </td>   <td>            <p>     59,50%    </p>   </td>   <td>            <p>     62,88%    </p>   </td>  </tr><tr><td>            <p>     RR    </p>   </td>   <td>            <p>     69,98%    </p>   </td>   <td>            <p>     73,95%    </p>   </td>  </tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     53,68%    </p>   </td>   <td>            <p>     56,73%    </p>   </td>  </tr><tr><td>            <p>     SC    </p>   </td>   <td>            <p>     45,03%    </p>   </td>   <td>            <p>     47,59%    </p>   </td>  </tr><tr><td>            <p>     SE    </p>   </td>   <td>            <p>     64,05%    </p>   </td>   <td>            <p>     67,69%    </p>   </td>  </tr><tr><td>            <p>     SP    </p>   </td>   <td>            <p>     48,31%    </p>   </td>   <td>            <p>     51,06%    </p>   </td>  </tr><tr><td>            <p>     TO    </p>   </td>   <td>            <p>     55,16%    </p>   </td>   <td>            <p>     58,30%    </p>   </td>  </tr></table>
+| Unidades Federadas | Alíquota 7% | Alíquota 12% |
+| --- | --- | --- |
+| AC | 59,73% | 63,12% |
+| AL | 57,05% | 60,30% |
+| \* AM | - | - |
+| AP | 73,83% | 78,03% |
+| BA | 60,19% | 63,61% |
+| CE | 65,10% | 68,80% |
+| DF | 46,89% | 49,55% |
+| ES | 55,43% | 58,58% |
+| GO | 47,05% | 49,72% |
+| MA | 60,65% | 64,10% |
+| MG | 53,17% | 56,19% |
+| MS | 49,82% | 52,65% |
+| MT | 49,97% | 52,81% |
+| PA | 67,56% | 71,40% |
+| PB | 59,02% | 62,37% |
+| PE | 64,40% | 68,06% |
+| PI | 56,42% | 59,63% |
+| PR | 48,88% | 51,66% |
+| RJ | 54,47% | 57,56% |
+| RN | 59,20% | 62,57% |
+| RO | 59,50% | 62,88% |
+| RR | 69,98% | 73,95% |
+| RS | 53,68% | 56,73% |
+| SC | 45,03% | 47,59% |
+| SE | 64,05% | 67,69% |
+| SP | 48,31% | 51,06% |
+| TO | 55,16% | 58,30% |
 
 \* Relativamente ao Estado do Amazonas, exclusivamente para efeito do crédito presumido previsto no art. 49, inciso I, do Decreto Lei nº 288, de 28 de fevereiro de 1967, serão observados os percentuais de 46,51%, em relação à alíquota de 7%, e de 56,40%, em relação à alíquota de 12%.
 
@@ -752,15 +995,47 @@ TABELA V
 
 PERCENTUAIS DE MARGEM DE VALOR AGREGADO APLICÁVEIS EM FUNÇÃO DA UNIDADE FEDERADA DESTINATÁRIA
 
-<table><tr><td colspan="3">            <p>     ÓLEO DIESEL    </p>   </td>  </tr><tr><td>            <p>    </p>    <p>          </p>    <p>     UNIDADE FEDERADA    </p>   </td>   <td colspan="2">            <p>    </p>    <p>     *VALOR AGREGADO PELA REFINARIA    </p>   </td>  </tr><tr><td>        </td>   <td>            <p>     OPERAÇÕES INTERNAS    </p>   </td>   <td>            <p>     OPERAÇÕES INTERESTADUAIS    </p>   </td>  </tr><tr><td>            <p>     AC    </p>   </td>   <td>            <p>     54,65%    </p>   </td>   <td>            <p>     86,32%    </p>   </td>  </tr><tr><td>            <p>     AL    </p>   </td>   <td>            <p>     50,47%    </p>   </td>   <td>            <p>     81,28%    </p>   </td>  </tr><tr><td>            <p>     AM    </p>   </td>   <td>            <p>     45,59%    </p>   </td>   <td>            <p>     75,41%    </p>   </td>  </tr><tr><td>            <p>     AP    </p>   </td>   <td>            <p>     55,00%    </p>   </td>   <td>            <p>     86,74%    </p>   </td>  </tr><tr><td>            <p>     BA    </p>   </td>   <td>            <p>     55,69%    </p>   </td>   <td>            <p>     87,58%    </p>   </td>  </tr><tr><td>            <p>     CE    </p>   </td>   <td>            <p>     53,95%    </p>   </td>   <td>            <p>     85,48%    </p>   </td>  </tr><tr><td>            <p>     DF    </p>   </td>   <td>            <p>     63,59%    </p>   </td>   <td>            <p>     85,90%    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     46,64%    </p>   </td>   <td>            <p>     76,67%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">ÓLEO DIESEL</td></tr>
+<tr><td>UNIDADE FEDERADA</td><td colspan="2">*VALOR AGREGADO PELA REFINARIA</td></tr>
+<tr><td></td><td>OPERAÇÕES INTERNAS</td><td>OPERAÇÕES INTERESTADUAIS</td></tr>
+<tr><td>AC</td><td>54,65%</td><td>86,32%</td></tr>
+<tr><td>AL</td><td>50,47%</td><td>81,28%</td></tr>
+<tr><td>AM</td><td>45,59%</td><td>75,41%</td></tr>
+<tr><td>AP</td><td>55,00%</td><td>86,74%</td></tr>
+<tr><td>BA</td><td>55,69%</td><td>87,58%</td></tr>
+<tr><td>CE</td><td>53,95%</td><td>85,48%</td></tr>
+<tr><td>DF</td><td>63,59%</td><td>85,90%</td></tr>
+<tr><td>ES</td><td>46,64%</td><td>76,67%</td></tr>
+</table>
 
 Nova redação dada à Tabela V, pelo Conv. ICMS 37/98, efeitos a partir de 01.07.98.
 
-<table><tr><td>            <p>     GO    </p>   </td>   <td>            <p>     78,52%    </p>   </td>   <td>            <p>     100,98%    </p>   </td>  </tr></table>
+| GO | 78,52% | 100,98% |
+| --- | --- | --- |
 
 Redação anterior dada à Tabela V, efeitos de 18.12.97 a 30.06.98.
 
-<table><tr><td>            <p>     GO    </p>   </td>   <td>            <p>     69,50%    </p>   </td>   <td>            <p>     92,61%    </p>   </td>  </tr><tr><td>            <p>     	MA    </p>   </td>   <td>            <p>     45,94%    </p>   </td>   <td>            <p>     75,83%    </p>   </td>  </tr><tr><td>            <p>     MG    </p>   </td>   <td>            <p>     53,48%    </p>   </td>   <td>            <p>     87,16%    </p>   </td>  </tr><tr><td>            <p>     MS    </p>   </td>   <td>            <p>     62,98%    </p>   </td>   <td>            <p>     91,78%    </p>   </td>  </tr><tr><td>            <p>     MT    </p>   </td>   <td>            <p>     67,54%    </p>   </td>   <td>            <p>     101,85%    </p>   </td>  </tr><tr><td>            <p>     PA    </p>   </td>   <td>            <p>     57,78%    </p>   </td>   <td>            <p>     90,10%    </p>   </td>  </tr><tr><td>            <p>     PB    </p>   </td>   <td>            <p>     46,29%    </p>   </td>   <td>            <p>     76,25%    </p>   </td>  </tr><tr><td>            <p>     PE    </p>   </td>   <td>            <p>     52,91%    </p>   </td>   <td>            <p>     84,22%    </p>   </td>  </tr><tr><td>            <p>     PI    </p>   </td>   <td>            <p>     57,09%    </p>   </td>   <td>            <p>     89,26%    </p>   </td>  </tr><tr><td>            <p>     PR    </p>   </td>   <td>            <p>     50,30%    </p>   </td>   <td>            <p>     70,79%    </p>   </td>  </tr><tr><td>            <p>     RJ    </p>   </td>   <td>            <p>     53,25%    </p>   </td>   <td>            <p>     74,15%    </p>   </td>  </tr><tr><td>            <p>     RN    </p>   </td>   <td>            <p>     43,16%    </p>   </td>   <td>            <p>     72,47%    </p>   </td>  </tr><tr><td>            <p>     RO    </p>   </td>   <td>            <p>     52,91,%    </p>   </td>   <td>            <p>     84,22%    </p>   </td>  </tr><tr><td>            <p>     RR    </p>   </td>   <td>            <p>     64,40%    </p>   </td>   <td>            <p>     98,07%    </p>   </td>  </tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     52,14%    </p>   </td>   <td>            <p>     72,89%    </p>   </td>  </tr><tr><td>            <p>     SC    </p>   </td>   <td>            <p>     55,83%    </p>   </td>   <td>            <p>     77,09%    </p>   </td>  </tr><tr><td>            <p>     SE    </p>   </td>   <td>            <p>     51,17%    </p>   </td>   <td>            <p>     82,12%    </p>   </td>  </tr><tr><td>            <p>     SP    </p>   </td>   <td>            <p>     61,00%    </p>   </td>   <td>            <p>     82,96%    </p>   </td>  </tr><tr><td>            <p>     TO    </p>   </td>   <td>            <p>     79,47%    </p>   </td>   <td>            <p>     103,94%    </p>   </td>  </tr></table>
+| GO | 69,50% | 92,61% |
+| --- | --- | --- |
+| MA | 45,94% | 75,83% |
+| MG | 53,48% | 87,16% |
+| MS | 62,98% | 91,78% |
+| MT | 67,54% | 101,85% |
+| PA | 57,78% | 90,10% |
+| PB | 46,29% | 76,25% |
+| PE | 52,91% | 84,22% |
+| PI | 57,09% | 89,26% |
+| PR | 50,30% | 70,79% |
+| RJ | 53,25% | 74,15% |
+| RN | 43,16% | 72,47% |
+| RO | 52,91,% | 84,22% |
+| RR | 64,40% | 98,07% |
+| RS | 52,14% | 72,89% |
+| SC | 55,83% | 77,09% |
+| SE | 51,17% | 82,12% |
+| SP | 61,00% | 82,96% |
+| TO | 79,47% | 103,94% |
 
 \* Quando o sujeito passivo por substituição for distribuidora a margem de valor agregado será fixada pela unidade federada de destino.
 
@@ -772,11 +1047,24 @@ TABELA V
 
 PERCENTUAIS DE MARGEM DE VALOR AGREGADO APLICÁVEIS EM FUNÇÃO DA UNIDADE FEDERADA DESTINATÁRIA
 
-<table><tr><td colspan="3">            <p>     ÓLEO DIESEL    </p>   </td>  </tr><tr><td>            <p>    </p>    <p>          </p>    <p>     UNIDADE FEDERADA    </p>   </td>   <td colspan="2">            <p>    </p>    <p>     *VALOR AGREGADO PELA REFINARIA    </p>   </td>  </tr><tr><td>        </td>   <td>            <p>     OPERAÇÕES INTERNAS    </p>   </td>   <td>            <p>     OPERAÇÕES INTERESTADUAIS    </p>   </td>  </tr><tr><td>            <p>     AC    </p>   </td>   <td>            <p>     54,65%    </p>   </td>   <td>            <p>     86,32%    </p>   </td>  </tr><tr><td>            <p>     AL    </p>   </td>   <td>            <p>     50,47%    </p>   </td>   <td>            <p>     81,28%    </p>   </td>  </tr><tr><td>            <p>     AM    </p>   </td>   <td>            <p>     45,59%    </p>   </td>   <td>            <p>     75,41%    </p>   </td>  </tr><tr><td>            <p>     AP    </p>   </td>   <td>            <p>     55,00%    </p>   </td>   <td>            <p>     86,74%    </p>   </td>  </tr><tr><td>            <p>     BA    </p>   </td>   <td>            <p>     55,69%    </p>   </td>   <td>            <p>     87,58%    </p>   </td>  </tr><tr><td>            <p>     CE    </p>   </td>   <td>            <p>     53,95%    </p>   </td>   <td>            <p>     85,48%    </p>   </td>  </tr><tr><td>            <p>     DF    </p>   </td>   <td>            <p>     63,59%    </p>   </td>   <td>            <p>     85,90%    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     46,64%    </p>   </td>   <td>            <p>     76,67%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">ÓLEO DIESEL</td></tr>
+<tr><td>UNIDADE FEDERADA</td><td colspan="2">*VALOR AGREGADO PELA REFINARIA</td></tr>
+<tr><td></td><td>OPERAÇÕES INTERNAS</td><td>OPERAÇÕES INTERESTADUAIS</td></tr>
+<tr><td>AC</td><td>54,65%</td><td>86,32%</td></tr>
+<tr><td>AL</td><td>50,47%</td><td>81,28%</td></tr>
+<tr><td>AM</td><td>45,59%</td><td>75,41%</td></tr>
+<tr><td>AP</td><td>55,00%</td><td>86,74%</td></tr>
+<tr><td>BA</td><td>55,69%</td><td>87,58%</td></tr>
+<tr><td>CE</td><td>53,95%</td><td>85,48%</td></tr>
+<tr><td>DF</td><td>63,59%</td><td>85,90%</td></tr>
+<tr><td>ES</td><td>46,64%</td><td>76,67%</td></tr>
+</table>
 
 Nova redação dada à Tabela V pelo Conv. ICMS 37/98, efeitos a partir de 01.07.98.
 
-<table><tr><td>            <p>     GO    </p>   </td>   <td>            <p>     78,52%    </p>   </td>   <td>            <p>     100,98%    </p>   </td>  </tr></table>
+| GO | 78,52% | 100,98% |
+| --- | --- | --- |
 
 Acrescida a tabela VI pelo Conv. ICMS 31/98, efeitos a partir de 26.03.98.
 
@@ -784,23 +1072,55 @@ TABELA VI
 
 PERCENTUAIS DE MARGEM DE VALOR AGREGADO PELA REFINARIA, APLICÁVEIS EM FUNÇÃO DA UNIDADE FEDERADA DESTINATÁRIA
 
-<table><tr><td colspan="3">                  <p>       GÁS LIQÜEFEITO DE PETRÓLEO      </p>     </td>    </tr><tr><td>                  <p>       UNIDADE FEDERADA      </p>     </td>     <td>                  <p>       OPERAÇÕES INTERNAS      </p>     </td>     <td>                  <p>       OPERAÇÕES INTERESTADUAIS      </p>     </td>    </tr><tr><td>                  <p>       AC      </p>     </td>     <td>                  <p>       362,62%      </p>     </td>     <td>                  <p>       441,38%      </p>     </td>    </tr><tr><td>                  <p>       AL      </p>     </td>     <td>                  <p>       248,54%      </p>     </td>     <td>                  <p>       290,46%      </p>     </td>    </tr><tr><td>                  <p>       AM      </p>     </td>     <td>                  <p>       253,62%      </p>     </td>     <td>                  <p>       313,83%      </p>     </td>    </tr><tr><td>                  <p>       AP      </p>     </td>     <td>                  <p>       353,72%      </p>     </td>     <td>                  <p>       408,28%      </p>     </td>    </tr><tr><td>                  <p>       BA      </p>     </td>     <td>                  <p>       251,59%      </p>     </td>     <td>                  <p>       293,87%      </p>     </td>    </tr><tr><td>                  <p>       CE      </p>     </td>     <td>                  <p>       244,05%      </p>     </td>     <td>                  <p>       302,63%      </p>     </td>    </tr><tr><td>                  <p>       DF      </p>     </td>     <td>                  <p>       282,88%      </p>     </td>     <td>                  <p>       328,92%      </p>     </td>    </tr><tr><td>                  <p>       ES      </p>     </td>     <td>                  <p>       259,41%      </p>     </td>     <td>                  <p>       302,63%      </p>     </td>    </tr></table>
+<table>
+<tr><td colspan="3">GÁS LIQÜEFEITO DE PETRÓLEO</td></tr>
+<tr><td>UNIDADE FEDERADA</td><td>OPERAÇÕES INTERNAS</td><td>OPERAÇÕES INTERESTADUAIS</td></tr>
+<tr><td>AC</td><td>362,62%</td><td>441,38%</td></tr>
+<tr><td>AL</td><td>248,54%</td><td>290,46%</td></tr>
+<tr><td>AM</td><td>253,62%</td><td>313,83%</td></tr>
+<tr><td>AP</td><td>353,72%</td><td>408,28%</td></tr>
+<tr><td>BA</td><td>251,59%</td><td>293,87%</td></tr>
+<tr><td>CE</td><td>244,05%</td><td>302,63%</td></tr>
+<tr><td>DF</td><td>282,88%</td><td>328,92%</td></tr>
+<tr><td>ES</td><td>259,41%</td><td>302,63%</td></tr>
+</table>
 
 Nova redação dada à Tabela VI, pelo Conv. ICMS 37/98, efeitos a partir de 01.07.98.
 
-<table><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      315,77%     </p>    </td>    <td>               <p>      366,90%     </p>    </td>   </tr></table>
+| GO | 315,77% | 366,90% |
+| --- | --- | --- |
 
 Redação anterior dada à Tabela VI, efeitos de 18.12.97 a 30.06.98.
 
-<table><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      293,74%     </p>    </td>    <td>               <p>      341,09%     </p>    </td>   </tr><tr><td>               <p>      	MA     </p>    </td>    <td>               <p>      256,53%     </p>    </td>    <td>               <p>      317,23%     </p>    </td>   </tr><tr><td>               <p>      MG     </p>    </td>    <td>               <p>      250,72%     </p>    </td>    <td>               <p>      292,89%     </p>    </td>   </tr><tr><td>               <p>      MS     </p>    </td>    <td>               <p>      310,26%     </p>    </td>    <td>               <p>      359,59%     </p>    </td>   </tr><tr><td>               <p>      MT     </p>    </td>    <td>               <p>      329,34%     </p>    </td>    <td>               <p>      402,43%     </p>    </td>   </tr><tr><td>               <p>      PA     </p>    </td>    <td>               <p>      272,88%     </p>    </td>    <td>               <p>      317,72%     </p>    </td>   </tr><tr><td>               <p>      PB     </p>    </td>    <td>               <p>      262,77%     </p>    </td>    <td>               <p>      324,54%     </p>    </td>   </tr><tr><td>               <p>      PE     </p>    </td>    <td>               <p>      237,24%     </p>    </td>    <td>               <p>      277,80%     </p>    </td>   </tr><tr><td>               <p>      PI     </p>    </td>    <td>               <p>      287,74%     </p>    </td>    <td>               <p>      353,75%     </p>    </td>   </tr><tr><td>               <p>      PR     </p>    </td>    <td>               <p>      238,98%     </p>    </td>    <td>               <p>      279,75%     </p>    </td>   </tr><tr><td>               <p>      RJ     </p>    </td>    <td>               <p>      224,64%     </p>    </td>    <td>               <p>      263,68%     </p>    </td>   </tr><tr><td>               <p>      RN     </p>    </td>    <td>               <p>      243,64%     </p>    </td>    <td>               <p>      302,14%     </p>    </td>   </tr><tr><td>               <p>      RO     </p>    </td>    <td>               <p>      321,56%     </p>    </td>    <td>               <p>      372,25%     </p>    </td>   </tr><tr><td>               <p>      RR     </p>    </td>    <td>               <p>      287,74%     </p>    </td>    <td>               <p>      353,75%     </p>    </td>   </tr><tr><td>               <p>      RS     </p>    </td>    <td>               <p>      241,74%     </p>    </td>    <td>               <p>      286,08%     </p>    </td>   </tr><tr><td>               <p>      SC     </p>    </td>    <td>               <p>      252,46%     </p>    </td>    <td>               <p>      294,84%     </p>    </td>   </tr></table>
+| GO | 293,74% | 341,09% |
+| --- | --- | --- |
+| MA | 256,53% | 317,23% |
+| MG | 250,72% | 292,89% |
+| MS | 310,26% | 359,59% |
+| MT | 329,34% | 402,43% |
+| PA | 272,88% | 317,72% |
+| PB | 262,77% | 324,54% |
+| PE | 237,24% | 277,80% |
+| PI | 287,74% | 353,75% |
+| PR | 238,98% | 279,75% |
+| RJ | 224,64% | 263,68% |
+| RN | 243,64% | 302,14% |
+| RO | 321,56% | 372,25% |
+| RR | 287,74% | 353,75% |
+| RS | 241,74% | 286,08% |
+| SC | 252,46% | 294,84% |
 
 Nova redação dada à Tabela VI, pelo Conv. ICMS 37/98, efeitos a partir de 01.07.9
 
-<table><tr><td>               <p>      SE     </p>    </td>    <td>               <p>      238,54%     </p>    </td>    <td>               <p>      284,84%     </p>    </td>   </tr></table>
+| SE | 238,54% | 284,84% |
+| --- | --- | --- |
 
 Redação anterior dada à Tabela VI, efeitos de 18.12.97 a 30.06.98.
 
-<table><tr><td>               <p>      SE     </p>    </td>    <td>               <p>      228,55%     </p>    </td>    <td>               <p>      268,06%     </p>    </td>   </tr><tr><td>               <p>      SP     </p>    </td>    <td>               <p>      230,29%     </p>    </td>    <td>               <p>      270,01%     </p>    </td>   </tr><tr><td>               <p>      TO     </p>    </td>    <td>               <p>      323,29%     </p>    </td>    <td>               <p>      374,20%     </p>    </td>   </tr></table>
+| SE | 228,55% | 268,06% |
+| --- | --- | --- |
+| SP | 230,29% | 270,01% |
+| TO | 323,29% | 374,20% |
 
 Obs: Quando o sujeito passivo por substituição for estabelecimento distribuidor a margem de valor agregado será fixada pela unidade federada de destino.
 
@@ -810,7 +1130,39 @@ PERCENTUAIS DE MARGEM DE VALOR AGREGADO
 
 TABELA VII
 
-<table><tr><td colspan="5">               <p>      ÓLEO COMBUSTÍVEL     </p>    </td>   </tr><tr><td>               <p>      DESTINO     </p>    </td>    <td colspan="4">               <p>      SAÍDA     </p>    </td>   </tr><tr><td>          </td>    <td colspan="2">               <p>      INTERESTADUAL     </p>    </td>    <td colspan="2">               <p>      INTERNA     </p>    </td>   </tr><tr><td>               <p>      UNIDADES FEDERADAS     </p>    </td>    <td>               <p>      REFINARIA     </p>    </td>    <td>               <p>      DISTRIBUIDOR     </p>    </td>    <td>               <p>      REFINARIA     </p>    </td>    <td>               <p>      DISTRIBUIDOR     </p>    </td>   </tr><tr><td>               <p>      AC     </p>    </td>    <td>               <p>      56,34%     </p>    </td>    <td>               <p>      36,42%     </p>    </td>    <td>               <p>      29,76%     </p>    </td>    <td>               <p>      9,62%     </p>    </td>   </tr><tr><td>               <p>      AL     </p>    </td>    <td>               <p>      56,34%     </p>    </td>    <td>               <p>      36,42%     </p>    </td>    <td>               <p>      29,76%     </p>    </td>    <td>               <p>      9,62%     </p>    </td>   </tr><tr><td>               <p>      AM     </p>    </td>    <td>               <p>      56,47%     </p>    </td>    <td>               <p>      36,47%     </p>    </td>    <td>               <p>      29,87%     </p>    </td>    <td>               <p>      9,65%     </p>    </td>   </tr><tr><td>               <p>      AP     </p>    </td>    <td>               <p>      56,34%     </p>    </td>    <td>               <p>      36,42%     </p>    </td>    <td>               <p>      29,76%     </p>    </td>    <td>               <p>      9,62%     </p>    </td>   </tr><tr><td>               <p>      BA     </p>    </td>    <td>               <p>      58,39%     </p>    </td>    <td>               <p>      37,27%     </p>    </td>    <td>               <p>      31,46%     </p>    </td>    <td>               <p>      10,30%     </p>    </td>   </tr><tr><td>               <p>      CE     </p>    </td>    <td>               <p>      56,34%     </p>    </td>    <td>               <p>      36,42%     </p>    </td>    <td>               <p>      29,76%     </p>    </td>    <td>               <p>      9,62%     </p>    </td>   </tr><tr><td>               <p>      DF     </p>    </td>    <td>               <p>      57,44%     </p>    </td>    <td>               <p>      36,83%     </p>    </td>    <td>               <p>      30,67%     </p>    </td>    <td>               <p>      9,94%     </p>    </td>   </tr><tr><td>               <p>      ES     </p>    </td>    <td>               <p>      58,99%     </p>    </td>    <td>               <p>      37,50%     </p>    </td>    <td>               <p>      31,96%     </p>    </td>    <td>               <p>      10,48%     </p>    </td>   </tr><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      57,37%     </p>    </td>    <td>               <p>      36,80%     </p>    </td>    <td>               <p>      30,62%     </p>    </td>    <td>               <p>      9,92%     </p>    </td>   </tr><tr><td>               <p>      MA     </p>    </td>    <td>               <p>      56,34%     </p>    </td>    <td>               <p>      36,42%     </p>    </td>    <td>               <p>      29,76%     </p>    </td>    <td>               <p>      9,62%     </p>    </td>   </tr><tr><td>               <p>      MG     </p>    </td>    <td>               <p>      64,75%     </p>    </td>    <td>               <p>      40,82%     </p>    </td>    <td>               <p>      35,09%     </p>    </td>    <td>               <p>      11,74%     </p>    </td>   </tr><tr><td>               <p>      MS     </p>    </td>    <td>               <p>      57,11%     </p>    </td>    <td>               <p>      36,57%     </p>    </td>    <td>               <p>      30,40%     </p>    </td>    <td>               <p>      9,73%     </p>    </td>   </tr><tr><td>               <p>      MT     </p>    </td>    <td>               <p>      57,44%     </p>    </td>    <td>               <p>      36,83%     </p>    </td>    <td>               <p>      30,67%     </p>    </td>    <td>               <p>      9,94%     </p>    </td>   </tr><tr><td>               <p>      PA     </p>    </td>    <td>               <p>      56,34%     </p>    </td>    <td>               <p>      36,42%     </p>    </td>    <td>               <p>      29,76%     </p>    </td>    <td>               <p>      9,62%     </p>    </td>   </tr><tr><td>               <p>      PB     </p>    </td>    <td>               <p>      56,34%     </p>    </td>    <td>               <p>      36,42%     </p>    </td>    <td>               <p>      29,76%     </p>    </td>    <td>               <p>      9,62%     </p>    </td>   </tr><tr><td>               <p>      PE     </p>    </td>    <td>               <p>      56,34%     </p>    </td>    <td>               <p>      36,42%     </p>    </td>    <td>               <p>      29,76%     </p>    </td>    <td>               <p>      9,62%     </p>    </td>   </tr><tr><td>               <p>      PI     </p>    </td>    <td>               <p>      62,40%     </p>    </td>    <td>               <p>      41,71%     </p>    </td>    <td>               <p>      29,92%     </p>    </td>    <td>               <p>      9,62%     </p>    </td>   </tr><tr><td>               <p>      PR     </p>    </td>    <td>               <p>      65,43%     </p>    </td>    <td>               <p>      40,17%     </p>    </td>    <td>               <p>      37,30%     </p>    </td>    <td>               <p>      12,63%     </p>    </td>   </tr><tr><td>               <p>      RJ     </p>    </td>    <td>               <p>      61,09%     </p>    </td>    <td>               <p>      39,31%     </p>    </td>    <td>               <p>      32,09%     </p>    </td>    <td>               <p>      10,54%     </p>    </td>   </tr><tr><td>               <p>      RN     </p>    </td>    <td>               <p>      58,34%     </p>    </td>    <td>               <p>      36,42%     </p>    </td>    <td>               <p>      29,76%     </p>    </td>    <td>               <p>      9,62%     </p>    </td>   </tr><tr><td>               <p>      RO     </p>    </td>    <td>               <p>      56,34%     </p>    </td>    <td>               <p>      36,42%     </p>    </td>    <td>               <p>      29,76%     </p>    </td>    <td>               <p>      9,62%     </p>    </td>   </tr><tr><td>               <p>      RR     </p>    </td>    <td>               <p>      56,34%     </p>    </td>    <td>               <p>      36,42%     </p>    </td>    <td>               <p>      29,76%     </p>    </td>    <td>               <p>      9,62%     </p>    </td>   </tr><tr><td>               <p>      RS     </p>    </td>    <td>               <p>      57,46%     </p>    </td>    <td>               <p>      36,86%     </p>    </td>    <td>               <p>      30,69%     </p>    </td>    <td>               <p>      9,97%     </p>    </td>   </tr><tr><td>               <p>      SC     </p>    </td>    <td>               <p>      57,34%     </p>    </td>    <td>               <p>      36,81%     </p>    </td>    <td>               <p>      30,59%     </p>    </td>    <td>               <p>      9,93%     </p>    </td>   </tr><tr><td>               <p>      SE     </p>    </td>    <td>               <p>      56,34%     </p>    </td>    <td>               <p>      36,42%     </p>    </td>    <td>               <p>      29,76%     </p>    </td>    <td>               <p>      9,62%     </p>    </td>   </tr><tr><td>               <p>      SP     </p>    </td>    <td>               <p>      60,95%     </p>    </td>    <td>               <p>      39,23%     </p>    </td>    <td>               <p>      31,98%     </p>    </td>    <td>               <p>      10,48%     </p>    </td>   </tr><tr><td>               <p>      TO     </p>    </td>    <td>               <p>      57,42%     </p>    </td>    <td>               <p>      36,82%     </p>    </td>    <td>               <p>      30,66%     </p>    </td>    <td>               <p>      9,94%     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="5">ÓLEO COMBUSTÍVEL</td></tr>
+<tr><td>DESTINO</td><td colspan="4">SAÍDA</td></tr>
+<tr><td></td><td colspan="2">INTERESTADUAL</td><td colspan="2">INTERNA</td></tr>
+<tr><td>UNIDADES FEDERADAS</td><td>REFINARIA</td><td>DISTRIBUIDOR</td><td>REFINARIA</td><td>DISTRIBUIDOR</td></tr>
+<tr><td>AC</td><td>56,34%</td><td>36,42%</td><td>29,76%</td><td>9,62%</td></tr>
+<tr><td>AL</td><td>56,34%</td><td>36,42%</td><td>29,76%</td><td>9,62%</td></tr>
+<tr><td>AM</td><td>56,47%</td><td>36,47%</td><td>29,87%</td><td>9,65%</td></tr>
+<tr><td>AP</td><td>56,34%</td><td>36,42%</td><td>29,76%</td><td>9,62%</td></tr>
+<tr><td>BA</td><td>58,39%</td><td>37,27%</td><td>31,46%</td><td>10,30%</td></tr>
+<tr><td>CE</td><td>56,34%</td><td>36,42%</td><td>29,76%</td><td>9,62%</td></tr>
+<tr><td>DF</td><td>57,44%</td><td>36,83%</td><td>30,67%</td><td>9,94%</td></tr>
+<tr><td>ES</td><td>58,99%</td><td>37,50%</td><td>31,96%</td><td>10,48%</td></tr>
+<tr><td>GO</td><td>57,37%</td><td>36,80%</td><td>30,62%</td><td>9,92%</td></tr>
+<tr><td>MA</td><td>56,34%</td><td>36,42%</td><td>29,76%</td><td>9,62%</td></tr>
+<tr><td>MG</td><td>64,75%</td><td>40,82%</td><td>35,09%</td><td>11,74%</td></tr>
+<tr><td>MS</td><td>57,11%</td><td>36,57%</td><td>30,40%</td><td>9,73%</td></tr>
+<tr><td>MT</td><td>57,44%</td><td>36,83%</td><td>30,67%</td><td>9,94%</td></tr>
+<tr><td>PA</td><td>56,34%</td><td>36,42%</td><td>29,76%</td><td>9,62%</td></tr>
+<tr><td>PB</td><td>56,34%</td><td>36,42%</td><td>29,76%</td><td>9,62%</td></tr>
+<tr><td>PE</td><td>56,34%</td><td>36,42%</td><td>29,76%</td><td>9,62%</td></tr>
+<tr><td>PI</td><td>62,40%</td><td>41,71%</td><td>29,92%</td><td>9,62%</td></tr>
+<tr><td>PR</td><td>65,43%</td><td>40,17%</td><td>37,30%</td><td>12,63%</td></tr>
+<tr><td>RJ</td><td>61,09%</td><td>39,31%</td><td>32,09%</td><td>10,54%</td></tr>
+<tr><td>RN</td><td>58,34%</td><td>36,42%</td><td>29,76%</td><td>9,62%</td></tr>
+<tr><td>RO</td><td>56,34%</td><td>36,42%</td><td>29,76%</td><td>9,62%</td></tr>
+<tr><td>RR</td><td>56,34%</td><td>36,42%</td><td>29,76%</td><td>9,62%</td></tr>
+<tr><td>RS</td><td>57,46%</td><td>36,86%</td><td>30,69%</td><td>9,97%</td></tr>
+<tr><td>SC</td><td>57,34%</td><td>36,81%</td><td>30,59%</td><td>9,93%</td></tr>
+<tr><td>SE</td><td>56,34%</td><td>36,42%</td><td>29,76%</td><td>9,62%</td></tr>
+<tr><td>SP</td><td>60,95%</td><td>39,23%</td><td>31,98%</td><td>10,48%</td></tr>
+<tr><td>TO</td><td>57,42%</td><td>36,82%</td><td>30,66%</td><td>9,94%</td></tr>
+</table>
 
 Nova redação dada ao Anexo II pelo Conv. ICMS 130/97, efeitos a partir de 01.02.98
 
@@ -836,7 +1188,11 @@ END.:
 
 ESTADO DESTINATÁRIO DO RELATÓRIO:
 
-<table><tr><td>            <p>     1. RAZÃO SOCIAL DESTINATÁRIO    </p>   </td>   <td>            <p>     CGC    </p>   </td>   <td>            <p>     CIDADE    </p>   </td>   <td>            <p>     Nº DA NOTA FISCAL    </p>   </td>   <td colspan="2">            <p>     DATA EMISSÃO    </p>   </td>   <td colspan="3">            <p>     TIPO COMBUSTÏVEL    </p>   </td>   <td>            <p>     QUANTIDADE    </p>   </td>   <td colspan="3">            <p>     VALOR DA OPERAÇÃO    </p>   </td>  </tr><tr><td>            <p>     2. RAZÃO SOCIAL DESTINATÁRIO    </p>   </td>   <td>            <p>     CGC    </p>   </td>   <td>            <p>     CIDADE    </p>   </td>   <td>            <p>     Nº DA NOTA FISCAL    </p>   </td>   <td>            <p>     DATA EMISSÃO    </p>   </td>   <td colspan="3">            <p>     TIPO COMBUSTÏVEL    </p>   </td>   <td colspan="3">            <p>     QUANTIDADE    </p>   </td>   <td colspan="2">            <p>     VALOR DA OPERAÇÃO    </p>   </td>  </tr><tr><td colspan="5">            <p>     TOTAL DO RELATÓRIO POR PRODUTO    </p>   </td>   <td colspan="2">        </td>   <td>        </td>   <td colspan="4">        </td>   <td>        </td>  </tr></table>
+<table>
+<tr><td>1. RAZÃO SOCIAL DESTINATÁRIO</td><td>CGC</td><td>CIDADE</td><td>Nº DA NOTA FISCAL</td><td colspan="2">DATA EMISSÃO</td><td colspan="3">TIPO COMBUSTÏVEL</td><td>QUANTIDADE</td><td colspan="3">VALOR DA OPERAÇÃO</td></tr>
+<tr><td>2. RAZÃO SOCIAL DESTINATÁRIO</td><td>CGC</td><td>CIDADE</td><td>Nº DA NOTA FISCAL</td><td>DATA EMISSÃO</td><td colspan="3">TIPO COMBUSTÏVEL</td><td colspan="3">QUANTIDADE</td><td colspan="2">VALOR DA OPERAÇÃO</td></tr>
+<tr><td colspan="5">TOTAL DO RELATÓRIO POR PRODUTO</td><td colspan="2"></td><td></td><td colspan="4"></td><td></td></tr>
+</table>
 
 Acrescido o Anexo II pelo Conv. ICMS 03/97, efeitos de 01.03.97 a 31.01.98.
 
@@ -854,17 +1210,36 @@ Inscrição Estadual:
 
 Estado: xxxxxxx
 
-<table><tr><td>        </td>   <td>            <p>     BC da Substituição    </p>   </td>   <td>            <p>     Alíquota    </p>   </td>   <td>            <p>     Valor Retido    </p>   </td>   <td>            <p>     Total    </p>   </td>  </tr><tr><td>            <p>     vendas a consumidores    </p>   </td>   <td>            <p>     999,99 (valor da oper.)    </p>   </td>   <td>            <p>     %    </p>   </td>   <td>            <p>     99,99    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     vendas a contribuintes    </p>   </td>   <td>            <p>     999,99 (valor do fornec.)    </p>   </td>   <td>            <p>     %    </p>   </td>   <td>            <p>     99,99    </p>   </td>   <td>        </td>  </tr><tr><td colspan="4">            <p>     Valor a ser repassado para o Estado xxxxxxx    </p>   </td>   <td>            <p>     999,99    </p>   </td>  </tr><tr><td colspan="5">            <p>     (de acordo com os documentos fiscais lançados no Livro Reg.. de Saídas nº .....Fl.000)    </p>   </td>  </tr></table>
+<table>
+<tr><td></td><td>BC da Substituição</td><td>Alíquota</td><td>Valor Retido</td><td>Total</td></tr>
+<tr><td>vendas a consumidores</td><td>999,99 (valor da oper.)</td><td>%</td><td>99,99</td><td></td></tr>
+<tr><td>vendas a contribuintes</td><td>999,99 (valor do fornec.)</td><td>%</td><td>99,99</td><td></td></tr>
+<tr><td colspan="4">Valor a ser repassado para o Estado xxxxxxx</td><td>999,99</td></tr>
+<tr><td colspan="5">(de acordo com os documentos fiscais lançados no Livro Reg.. de Saídas nº .....Fl.000)</td></tr>
+</table>
 
 Estado: yyyyyyy
 
-<table><tr><td>        </td>   <td>            <p>     BC da Substituição    </p>   </td>   <td>            <p>     Alíquota    </p>   </td>   <td>            <p>     Valor retido    </p>   </td>   <td>            <p>     Total    </p>   </td>  </tr><tr><td>            <p>     Vendas a Consumidores    </p>   </td>   <td>            <p>     999,99 (valor da oper.)    </p>   </td>   <td>            <p>     %    </p>   </td>   <td>            <p>     99,99    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     Vendas a contribuintes    </p>   </td>   <td>            <p>     999,99 (valor do fornec.)    </p>   </td>   <td>            <p>     %    </p>   </td>   <td>            <p>     99,99    </p>   </td>   <td>        </td>  </tr><tr><td colspan="4">            <p>     Valor a ser repassado para o Estado xxxxxxx    </p>   </td>   <td>            <p>     999,99    </p>   </td>  </tr><tr><td colspan="5">            <p>     (de acordo com os documentos fiscais lançados no Livro Reg. de Saídas nº .....Fl.000)    </p>   </td>  </tr></table>
+<table>
+<tr><td></td><td>BC da Substituição</td><td>Alíquota</td><td>Valor retido</td><td>Total</td></tr>
+<tr><td>Vendas a Consumidores</td><td>999,99 (valor da oper.)</td><td>%</td><td>99,99</td><td></td></tr>
+<tr><td>Vendas a contribuintes</td><td>999,99 (valor do fornec.)</td><td>%</td><td>99,99</td><td></td></tr>
+<tr><td colspan="4">Valor a ser repassado para o Estado xxxxxxx</td><td>999,99</td></tr>
+<tr><td colspan="5">(de acordo com os documentos fiscais lançados no Livro Reg. de Saídas nº .....Fl.000)</td></tr>
+</table>
 
-<table><tr><td>            <p>     Valor total a ser repassado para outros Estados           Þ          999,99 (1)    </p>   </td>  </tr></table>
+Valor total a ser repassado para outros Estados Þ 999,99 (1)
 
 2 - Dedução do Estado remetente
 
-<table><tr><td>        </td>   <td>            <p>     qtde vendida (3)    </p>   </td>   <td>            <p>     valor aquisição (4)    </p>   </td>   <td>            <p>     BC Substituição (3 x 4 + 2 = 5)    </p>   </td>   <td>            <p>     Valor retido (6)    </p>   </td>  </tr><tr><td>            <p>     1 - Mercadoria xxxx    </p>   </td>   <td>            <p>     000    </p>   </td>   <td>            <p>     999,99    </p>   </td>   <td>            <p>     999,99    </p>   </td>   <td>            <p>     99,99    </p>   </td>  </tr><tr><td>            <p>     Alíquota           =          %    (1)    </p>   </td>   <td>            <p>     Margem           =          %   (2)    </p>   </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     2 - Mercadoria xxxx    </p>   </td>   <td>            <p>     0000    </p>   </td>   <td>            <p>     999,99    </p>   </td>   <td>            <p>     999,99    </p>   </td>   <td>            <p>     99,99    </p>   </td>  </tr><tr><td>            <p>     Alíquota           =          %    (1)    </p>   </td>   <td>            <p>     Margem           =          %   (2)    </p>   </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr><tr><td colspan="5">            <p>     Valor total a ser deduzido deste Estado           Þ          999,99 (2)    </p>    <p>     (de acordo com os docs. fiscais de aquisição lançados no Livro Reg. de Entradas nº ..... F. 000)    </p>   </td>  </tr></table>
+<table>
+<tr><td></td><td>qtde vendida (3)</td><td>valor aquisição (4)</td><td>BC Substituição (3 x 4 + 2 = 5)</td><td>Valor retido (6)</td></tr>
+<tr><td>1 - Mercadoria xxxx</td><td>000</td><td>999,99</td><td>999,99</td><td>99,99</td></tr>
+<tr><td>Alíquota = % (1)</td><td>Margem = % (2)</td><td></td><td></td><td></td></tr>
+<tr><td>2 - Mercadoria xxxx</td><td>0000</td><td>999,99</td><td>999,99</td><td>99,99</td></tr>
+<tr><td>Alíquota = % (1)</td><td>Margem = % (2)</td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">Valor total a ser deduzido deste Estado Þ 999,99 (2)<br>(de acordo com os docs. fiscais de aquisição lançados no Livro Reg. de Entradas nº ..... F. 000)</td></tr>
+</table>
 
 3 - Complemento/Ressarcimento
 
@@ -900,7 +1275,11 @@ ENDEREÇO:
 
 ESTADO DE ORIGEM DO ÁLCOOL ANIDRO:
 
-<table><tr><td>               <p>      1. RAZÀO SOCIAL DO FORNECEDOR     </p>    </td>    <td>               <p>      CGC     </p>    </td>    <td>               <p>      INSC. ESTADUAL     </p>    </td>    <td colspan="2">               <p>      QUANTIDADE     </p>    </td>    <td>               <p>      VALOR DA OPERAÇÃO     </p>    </td>   </tr><tr><td>               <p>      2. RAZÀO SOCIAL DO FORNECEDOR     </p>    </td>    <td>               <p>      CGC     </p>    </td>    <td>               <p>      INSC. ESTADUAL     </p>    </td>    <td colspan="2">               <p>      QUANTIDADE     </p>    </td>    <td>               <p>      VALOR DA OPERAÇÃO     </p>    </td>   </tr><tr><td colspan="3">               <p>      TOTAIS     </p>    </td>    <td>          </td>    <td colspan="2">          </td>   </tr></table>
+<table>
+<tr><td>1. RAZÀO SOCIAL DO FORNECEDOR</td><td>CGC</td><td>INSC. ESTADUAL</td><td colspan="2">QUANTIDADE</td><td>VALOR DA OPERAÇÃO</td></tr>
+<tr><td>2. RAZÀO SOCIAL DO FORNECEDOR</td><td>CGC</td><td>INSC. ESTADUAL</td><td colspan="2">QUANTIDADE</td><td>VALOR DA OPERAÇÃO</td></tr>
+<tr><td colspan="3">TOTAIS</td><td></td><td colspan="2"></td></tr>
+</table>
 
 Acrescido o Anexo IV pelo Conv. ICMS 130/97, efeitos a partir de 01.02.98.
 
@@ -928,7 +1307,10 @@ END.:
 
 ESTADO DESTINATÁRIO DO RELATÓRIO: PRODUTO:
 
-<table><tr><td colspan="3">               <p>      UF ORIGEM (TVA X%)     </p>    </td>    <td colspan="3">               <p>      UF DESTINO (TVA X%)     </p>    </td>    <td colspan="4">               <p>      DIFERENÇA DE ICMS     </p>    </td>    <td colspan="7">               <p>      ICMS A SER     </p>    </td>   </tr><tr><td>               <p>      PRODUTO     </p>    </td>    <td>               <p>      NOTA FISCAL     </p>    </td>    <td colspan="2">               <p>      DATA EMISSÃO     </p>    </td>    <td>               <p>      QUANTDE. COMBUST.     </p>    </td>    <td colspan="2">               <p>      QTDE. GASOL. * SEM A. ANIDRO     </p>    </td>    <td>               <p>      VALOR ** UNITÁRIO     </p>    </td>    <td>               <p>      BC ICMS SUBST. TRIB.     </p>    </td>    <td colspan="2">               <p>      ICMS SUBST.     </p>    </td>    <td>               <p>      VALOR ** UNITÁRIO     </p>    </td>    <td>               <p>      BC ICMS SUBST. TRIB.     </p>    </td>    <td>               <p>      ICMS SUBST.     </p>    </td>    <td>               <p>      RESSARC. PARA DISTRIBUIDORA     </p>    </td>    <td>               <p>      A COMPL. PELA DISTRIBUIDORA     </p>    </td>    <td>               <p>      REPASSADO POR PETROBRÁS     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">UF ORIGEM (TVA X%)</td><td colspan="3">UF DESTINO (TVA X%)</td><td colspan="4">DIFERENÇA DE ICMS</td><td colspan="7">ICMS A SER</td></tr>
+<tr><td>PRODUTO</td><td>NOTA FISCAL</td><td colspan="2">DATA EMISSÃO</td><td>QUANTDE. COMBUST.</td><td colspan="2">QTDE. GASOL. * SEM A. ANIDRO</td><td>VALOR ** UNITÁRIO</td><td>BC ICMS SUBST. TRIB.</td><td colspan="2">ICMS SUBST.</td><td>VALOR ** UNITÁRIO</td><td>BC ICMS SUBST. TRIB.</td><td>ICMS SUBST.</td><td>RESSARC. PARA DISTRIBUIDORA</td><td>A COMPL. PELA DISTRIBUIDORA</td><td>REPASSADO POR PETROBRÁS</td></tr>
+</table>
 
 1\. Razão Social: (Adquirente)
 
@@ -936,7 +1318,7 @@ CGC: IE:
 
 Endereço:
 
-<table><tr><td>               <p>      TOTAL DO DESTINATÁRIO 1     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr></table>
+TOTAL DO DESTINATÁRIO 1
 
 2\. Razão Social: (Adquirente)
 
@@ -944,9 +1326,9 @@ CGC: IE:
 
 Endereço:
 
-<table><tr><td>               <p>      TOTAL DO DESTINATÁRIO 2     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr></table>
+TOTAL DO DESTINATÁRIO 2
 
-<table><tr><td>               <p>      TOTAL DO RELATÓRIO (1+2+...)     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr></table>
+TOTAL DO RELATÓRIO (1+2+...)
 
 Obs.: \*Se o produto for Gasolina "C", especificar o volume correspondente a 78% da quantidade de combustível, exceto em relação às aquisições efetuadas pelas unidades federadas que não adotaram a substituição tributária relativamente ao álcool anidro, nos termos da cláusula décima quarta do Convênio ICMS 105/92.
 
@@ -976,17 +1358,33 @@ CGC: IE:
 
 ENDEREÇO: (Petrobrás)
 
-<table><tr><td>               <p>      1. REPASSE PARA OUTROS ESTADOS     </p>    </td>   </tr></table>
+1. REPASSE PARA OUTROS ESTADOS
 
-<table><tr><td colspan="4">               <p>      ESTADO DESTINATÁRIO: "A"     </p>    </td>   </tr><tr><td>               <p>      TIPO DE OPERAÇÃO     </p>    </td>    <td>               <p>      B. C. SUBSTITUIÇÃ0 TRIBUTÁRIA     </p>    </td>    <td>               <p>      ALÍQUOTA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      VENDAS A CONSUMIDOR     </p>    </td>    <td>               <p>      (valor da operação)     </p>    </td>    <td>               <p>      %     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      VENDAS PARA A COMERCIALIZAÇÃO     </p>    </td>    <td>               <p>      (valor do fornecedor + TVA)     </p>    </td>    <td>               <p>      %     </p>    </td>    <td>          </td>   </tr><tr><td colspan="3">               <p>      TOTAL A SER REPASSADO     </p>    </td>    <td>          </td>   </tr></table>
+<table>
+<tr><td colspan="4">ESTADO DESTINATÁRIO: "A"</td></tr>
+<tr><td>TIPO DE OPERAÇÃO</td><td>B. C. SUBSTITUIÇÃ0 TRIBUTÁRIA</td><td>ALÍQUOTA</td><td>VALOR DO REPASSE</td></tr>
+<tr><td>VENDAS A CONSUMIDOR</td><td>(valor da operação)</td><td>%</td><td></td></tr>
+<tr><td>VENDAS PARA A COMERCIALIZAÇÃO</td><td>(valor do fornecedor + TVA)</td><td>%</td><td></td></tr>
+<tr><td colspan="3">TOTAL A SER REPASSADO</td><td></td></tr>
+</table>
 
-<table><tr><td colspan="4">               <p>      ESTADO DESTINATÁRIO: "B"     </p>    </td>   </tr><tr><td>               <p>      TIPO DE OPERAÇÃO     </p>    </td>    <td>               <p>      B. C. SUBSTITUIÇÃ0 TRIBUTÁRIA     </p>    </td>    <td>               <p>      ALÍQUOTA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      VENDAS A CONSUMIDOR     </p>    </td>    <td>               <p>      (valor da operação)     </p>    </td>    <td>               <p>      %     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      VENDAS PARA COMERCIALIZAÇÃO     </p>    </td>    <td>               <p>      (valor do fornecedor + TVA)     </p>    </td>    <td>               <p>      %     </p>    </td>    <td>          </td>   </tr><tr><td colspan="3">               <p>      TOTAL A SER REPASSADO     </p>    </td>    <td>          </td>   </tr></table>
+<table>
+<tr><td colspan="4">ESTADO DESTINATÁRIO: "B"</td></tr>
+<tr><td>TIPO DE OPERAÇÃO</td><td>B. C. SUBSTITUIÇÃ0 TRIBUTÁRIA</td><td>ALÍQUOTA</td><td>VALOR DO REPASSE</td></tr>
+<tr><td>VENDAS A CONSUMIDOR</td><td>(valor da operação)</td><td>%</td><td></td></tr>
+<tr><td>VENDAS PARA COMERCIALIZAÇÃO</td><td>(valor do fornecedor + TVA)</td><td>%</td><td></td></tr>
+<tr><td colspan="3">TOTAL A SER REPASSADO</td><td></td></tr>
+</table>
 
-<table><tr><td>               <p>      TOTAL DOS REPASSES PARA OUTROS ESTADOS (A+B+...)     </p>    </td>    <td>          </td>   </tr></table>
+TOTAL DOS REPASSES PARA OUTROS ESTADOS (A+B+...)
 
-<table><tr><td>               <p>      2. DEDUÇÃO DO ESTADO REMETENTE     </p>    </td>   </tr></table>
+2. DEDUÇÃO DO ESTADO REMETENTE
 
-<table><tr><td>               <p>      TIPO COMBUSTÍVEL     </p>    </td>    <td>               <p>      ALÍQUOTA     </p>    </td>    <td>               <p>      QUANTIDADE     </p>    </td>    <td>               <p>      QUANTIDADE SEM A. ANIDRO *     </p>    </td>    <td>               <p>      B.C.     </p>     <p>      SUBST. TRIBUTÁRIA     </p>    </td>    <td>               <p>      ICMS RETIDO A SER ABATIDO     </p>    </td>   </tr><tr><td>               <p>      TIPO COMBUSTÍVEL     </p>    </td>    <td>               <p>      ALÍQUOTA     </p>    </td>    <td>               <p>      QUANTIDADE     </p>    </td>    <td>               <p>      QUANTIDADE SEM A. ANIDRO *     </p>    </td>    <td>               <p>      B.C.     </p>     <p>      SUBST. TRIBUTÁRIA     </p>    </td>    <td>               <p>      ICMS RETIDO A SER ABATIDO     </p>    </td>   </tr><tr><td colspan="5">               <p>      TOTAL DA DEDUÇÃO     </p>    </td>    <td>          </td>   </tr></table>
+<table>
+<tr><td>TIPO COMBUSTÍVEL</td><td>ALÍQUOTA</td><td>QUANTIDADE</td><td>QUANTIDADE SEM A. ANIDRO *</td><td>B.C.<br>SUBST. TRIBUTÁRIA</td><td>ICMS RETIDO A SER ABATIDO</td></tr>
+<tr><td>TIPO COMBUSTÍVEL</td><td>ALÍQUOTA</td><td>QUANTIDADE</td><td>QUANTIDADE SEM A. ANIDRO *</td><td>B.C.<br>SUBST. TRIBUTÁRIA</td><td>ICMS RETIDO A SER ABATIDO</td></tr>
+<tr><td colspan="5">TOTAL DA DEDUÇÃO</td><td></td></tr>
+</table>
 
 Obs.: \* Se o produto for Gasolina "C", especificar o volume correspondente a 78% da quantidade de combustível, exceto em relação às aquisições efetuadas pelas unidades federadas que não adotaram a substituição tributária relativamente ao álcool anidro, nos termos da Cláusula décima quarta do Convênio ICMS 105/92.
 
@@ -1016,11 +1414,25 @@ CGC: IE:
 
 END.:
 
-<table><tr><td colspan="7">               <p>      ESTADO DESTINATÁRIO: "A"     </p>    </td>    <td colspan="4">               <p>      UF ORIGEM (TVA X%)     </p>    </td>    <td colspan="4">               <p>      UF DESTINO (TVA X%)     </p>    </td>    <td colspan="3">               <p>      DIFERENÇA DE ICMS     </p>    </td>    <td>               <p>      ICMS A     </p>    </td>   </tr><tr><td>               <p>      RAÇÃO SOCIAL     </p>    </td>    <td>               <p>      CGC     </p>    </td>    <td>               <p>      ISCRIÇÃO ESTADUAL     </p>    </td>    <td>               <p>      PRODUTO     </p>    </td>    <td>               <p>      QTDE DE COMBUSTÍVEL     </p>    </td>    <td>               <p>      QTDE. GASOLINA * SEM A. ANIDRO     </p>    </td>    <td colspan="2">               <p>      VALOR ** UNITÁRIO     </p>    </td>    <td>               <p>      B. CÁLCULO ICMS     </p>    </td>    <td>               <p>      ICMSSUBSTITUTO     </p>    </td>    <td colspan="2">               <p>      VALOR ** UNITÁRIO     </p>    </td>    <td>               <p>      B. CÁLCULO ICMS     </p>    </td>    <td>               <p>      ICMSSUBSTITUTO     </p>    </td>    <td colspan="2">               <p>      RESSARCIMENTO     </p>    </td>    <td>               <p>      COMPLEMENTO     </p>    </td>    <td colspan="2">               <p>      REPASSAR P/ PETROBRÁS     </p>    </td>   </tr><tr><td>               <p>      1. TRR "A"     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr><tr><td>               <p>      2. TRR "B"     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr><tr><td>               <p>      3. TRR "C"     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr><tr><td>               <p>      TOTAL DO REPASSE (A+B+C+...)     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr></table>
+<table>
+<tr><td colspan="7">ESTADO DESTINATÁRIO: "A"</td><td colspan="4">UF ORIGEM (TVA X%)</td><td colspan="4">UF DESTINO (TVA X%)</td><td colspan="3">DIFERENÇA DE ICMS</td><td>ICMS A</td></tr>
+<tr><td>RAÇÃO SOCIAL</td><td>CGC</td><td>ISCRIÇÃO ESTADUAL</td><td>PRODUTO</td><td>QTDE DE COMBUSTÍVEL</td><td>QTDE. GASOLINA * SEM A. ANIDRO</td><td colspan="2">VALOR ** UNITÁRIO</td><td>B. CÁLCULO ICMS</td><td>ICMSSUBSTITUTO</td><td colspan="2">VALOR ** UNITÁRIO</td><td>B. CÁLCULO ICMS</td><td>ICMSSUBSTITUTO</td><td colspan="2">RESSARCIMENTO</td><td>COMPLEMENTO</td><td colspan="2">REPASSAR P/ PETROBRÁS</td></tr>
+<tr><td>1. TRR "A"</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td>2. TRR "B"</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td>3. TRR "C"</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td>TOTAL DO REPASSE (A+B+C+...)</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+</table>
 
-<table><tr><td colspan="7">               <p>      ESTADO DESTINATÁRIO: "B"     </p>    </td>    <td colspan="4">               <p>      UF ORIGEM (TVA X%)     </p>    </td>    <td colspan="4">               <p>      UF DESTINO (TVA X%)     </p>    </td>    <td colspan="3">               <p>      DIFERENÇA DE ICMS     </p>    </td>    <td>               <p>      ICMS A     </p>    </td>   </tr><tr><td>               <p>      RAZÃO SOCIAL     </p>    </td>    <td>               <p>      CGC     </p>    </td>    <td>               <p>      ISCRIÇÃO ESTADUAL     </p>    </td>    <td>               <p>      PRODUTO     </p>    </td>    <td>               <p>      QTDE DE COMBUSTÍVEL     </p>    </td>    <td>               <p>      QTDE. GASOLINA * SEM A. ANIDRO     </p>    </td>    <td colspan="2">               <p>      VALOR ** UNITÁRIO     </p>    </td>    <td>               <p>      B. CÁLCULO ICMS     </p>    </td>    <td>               <p>      ICMS SUBSTITUTO     </p>    </td>    <td colspan="2">               <p>      VALOR ** UNITÁRIO     </p>    </td>    <td>               <p>      B. CÁLCULO ICMS     </p>    </td>    <td>               <p>      ICMSSUBSTITUTO     </p>    </td>    <td colspan="2">               <p>      RESSARCIMENTO     </p>    </td>    <td>               <p>      COMPLEMENTO     </p>    </td>    <td colspan="2">               <p>      REPASSAR P/ PETROBRÁS     </p>    </td>   </tr><tr><td>               <p>      1. TRR "A"     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr><tr><td>               <p>      2. TRR "B"     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr><tr><td>               <p>      3. TRR "C"     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr><tr><td>               <p>      TOTAL DO REPASSE (A+B+C+...)     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr></table>
+<table>
+<tr><td colspan="7">ESTADO DESTINATÁRIO: "B"</td><td colspan="4">UF ORIGEM (TVA X%)</td><td colspan="4">UF DESTINO (TVA X%)</td><td colspan="3">DIFERENÇA DE ICMS</td><td>ICMS A</td></tr>
+<tr><td>RAZÃO SOCIAL</td><td>CGC</td><td>ISCRIÇÃO ESTADUAL</td><td>PRODUTO</td><td>QTDE DE COMBUSTÍVEL</td><td>QTDE. GASOLINA * SEM A. ANIDRO</td><td colspan="2">VALOR ** UNITÁRIO</td><td>B. CÁLCULO ICMS</td><td>ICMS SUBSTITUTO</td><td colspan="2">VALOR ** UNITÁRIO</td><td>B. CÁLCULO ICMS</td><td>ICMSSUBSTITUTO</td><td colspan="2">RESSARCIMENTO</td><td>COMPLEMENTO</td><td colspan="2">REPASSAR P/ PETROBRÁS</td></tr>
+<tr><td>1. TRR "A"</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td>2. TRR "B"</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td>3. TRR "C"</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td>TOTAL DO REPASSE (A+B+C+...)</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+</table>
 
-<table><tr><td>               <p>      TOTAL DOS REPASSES: (A+B+...)     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr></table>
+TOTAL DOS REPASSES: (A+B+...)
 
 Obs.: \* Se o produto for Gasolina "C", especificar o volume correspondente a 78% da quantidade de combustível, exceto em relação às aquisições efetuadas pelas unidades federadas que não adotaram a substituição tributária relativamente ao álcool anidro, nos termos da Cláusula décima quarta do Convênio ICMS 105/92.
 
@@ -1042,7 +1454,13 @@ ENDEREÇO:
 
 ESTADO DE DESTINO: PERÍODO:
 
-<table><tr><td>               <p>      APURAÇÃO DO ICMS SUBSTITUIÇÃO TRIBUTÁRIA     </p>    </td>    <td>               <p>      R$     </p>    </td>   </tr><tr><td>               <p>      ICMS RETIDO POR SUBSTITUIÇÃO (Quadro 1 - Conv. 105/92)     </p>     <p>      (+)     </p>     <p>      REPASSE DE ICMS SOBRE OPERAÇÕES DE DISTRIB. (Quadro 2 - Conv. 03/97)     </p>     <p>      (+)     </p>     <p>      REPASSE DE ICMS SOBRE ÁLCOOL ANIDRO DE OUTRAS UF (Quadro 3 - Conv. 80/97)     </p>     <p>      (+)     </p>     <p>      REPASSE DE ICMS OPERAÇÕES DISTRIB. (Quadro 4 - Conv. ICMS 52/97)     </p>     <p>      (+)     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      SUB TOTAL     </p>     <p>      [1]     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      DEDUÇÃO PARA RESSARCIMENTO A DISTRIBUIDORA (Quadro 5- Conv. 03/97)     </p>     <p>      (-)     </p>     <p>      DEDUÇÃO REPASSE DE ICMS PARA OUTRAS UF (Quadro 6 - Conv. 03/97)     </p>     <p>      (-)     </p>     <p>      DEDUÇÃO REPASSE DE ICMS Á. ANIDRO P/ OUTRAS UF (Quadro 7 - Conv. 80/97)     </p>     <p>      (-)     </p>     <p>      DEDUÇÃO DE ICMS OPERAÇÕES DISTRIB. (Quadro 8 - Conv. ICMS 52/97)     </p>     <p>      (-)     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      SUB TOTAL     </p>     <p>      [2]     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      ICMS A RECOLHER     </p>     <p>      [1-2]     </p>    </td>    <td>          </td>   </tr></table>
+| APURAÇÃO DO ICMS SUBSTITUIÇÃO TRIBUTÁRIA | R$ |
+| --- | --- |
+| ICMS RETIDO POR SUBSTITUIÇÃO (Quadro 1 - Conv. 105/92)<br>(+)<br>REPASSE DE ICMS SOBRE OPERAÇÕES DE DISTRIB. (Quadro 2 - Conv. 03/97)<br>(+)<br>REPASSE DE ICMS SOBRE ÁLCOOL ANIDRO DE OUTRAS UF (Quadro 3 - Conv. 80/97)<br>(+)<br>REPASSE DE ICMS OPERAÇÕES DISTRIB. (Quadro 4 - Conv. ICMS 52/97)<br>(+) |  |
+| SUB TOTAL<br>[1] |  |
+| DEDUÇÃO PARA RESSARCIMENTO A DISTRIBUIDORA (Quadro 5- Conv. 03/97)<br>(-)<br>DEDUÇÃO REPASSE DE ICMS PARA OUTRAS UF (Quadro 6 - Conv. 03/97)<br>(-)<br>DEDUÇÃO REPASSE DE ICMS Á. ANIDRO P/ OUTRAS UF (Quadro 7 - Conv. 80/97)<br>(-)<br>DEDUÇÃO DE ICMS OPERAÇÕES DISTRIB. (Quadro 8 - Conv. ICMS 52/97)<br>(-) |  |
+| SUB TOTAL<br>[2] |  |
+| ICMS A RECOLHER<br>[1-2] |  |
 
 DEMONSTRATIVO DOS QUADROS
 
@@ -1050,34 +1468,66 @@ ADIÇÃO
 
 QUADRO 1 ICMS OPERAÇÃO PRÓPRIA E RETIDO POR SUBSTITUIÇÃO TRIBUTÁRIA
 
-<table><tr><td>               <p>      PRODUTO     </p>    </td>    <td>               <p>      VALOR OPERAÇÃO     </p>    </td>    <td>               <p>      ICMS PRÓPRIO     </p>    </td>    <td>               <p>      ICMS RETIDO POR SUBST. TRIBUTÁRIA     </p>    </td>    <td>               <p>      TOTAL     </p>    </td>   </tr><tr><td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr><tr><td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr><tr><td>               <p>      TOTAL     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr></table>
+| PRODUTO | VALOR OPERAÇÃO | ICMS PRÓPRIO | ICMS RETIDO POR SUBST. TRIBUTÁRIA | TOTAL |
+| --- | --- | --- | --- | --- |
+| TOTAL |  |  |  |  |
 
 QUADRO 2 REPASSE DE ICMS SUBST. TRIBUTÁRIA, SOBRE OPERAÇÕES COM COMBUSTÍVEIS DERIVADOS DO PETRÓLEO, CONFORME RELATÓRIOS EMITIDOS POR DISTRIBUIDORAS DE OUTROS ESTADOS - (Anexos V e VI)
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      TOTAL     </p>    </td>    <td>          </td>   </tr></table>
+| 1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO REPASSE |
+| --- | --- |
+| 2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO REPASSE |
+| 3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO REPASSE |
+| TOTAL |  |
 
 QUADRO 3 REPASSE DE ICMS SOBRE ÁLCOOL ANIDRO, CONFORME RELATÓRIOS DAS DISTRIBUIDORAS DE OUTROS ESTADOS (Anexo III)
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      QTDE. LITROS     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      QTDE. LITROS     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      QTDE. LITROS     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      TOTAL     </p>    </td>    <td>          </td>    <td>          </td>   </tr></table>
+| 1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | QTDE. LITROS | VALOR DO REPASSE |
+| --- | --- | --- |
+| 2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | QTDE. LITROS | VALOR DO REPASSE |
+| 3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | QTDE. LITROS | VALOR DO REPASSE |
+| TOTAL |  |  |
 
 QUADRO 4 REPASSE DE ICMS SUBST. TRIBUTÁRIA, SOBRE OPERAÇÕES COM COMBUSTÍVEIS DERIVADOS DO PETRÓLEO, DE OUTROS ESTADOS - (Conv. ICMS 52/97)
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      UF DA PETROBRÁS NA 1ª OPERAÇÃO     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      UF DA PETROBRÁS NA 1ª OPERAÇÃO     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      UF DA PETROBRÁS NA 1ª OPERAÇÃO     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td colspan="2">               <p>      TOTAL     </p>    </td>    <td>          </td>   </tr></table>
+<table>
+<tr><td>1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA</td><td>UF DA PETROBRÁS NA 1ª OPERAÇÃO</td><td>VALOR DO REPASSE</td></tr>
+<tr><td>2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA</td><td>UF DA PETROBRÁS NA 1ª OPERAÇÃO</td><td>VALOR DO REPASSE</td></tr>
+<tr><td>3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA</td><td>UF DA PETROBRÁS NA 1ª OPERAÇÃO</td><td>VALOR DO REPASSE</td></tr>
+<tr><td colspan="2">TOTAL</td><td></td></tr>
+</table>
 
 DEDUÇÃO
 
 QUADRO 5 DEDUÇÃO PARA RESSARCIMENTO ÀS DISTRIBUIDORAS - (ANEXO IV)
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO RESSARCIMENTO     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO RESSARCIMENTO     </p>    </td>   </tr><tr><td>               <p>      3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO RESSARCIMENTO     </p>    </td>   </tr><tr><td>               <p>      TOTAL     </p>    </td>    <td>          </td>   </tr></table>
+| 1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO RESSARCIMENTO |
+| --- | --- |
+| 2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO RESSARCIMENTO |
+| 3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO RESSARCIMENTO |
+| TOTAL |  |
 
 QUADRO 6 DEDUÇÃO DOS VALORES DO ICMS SUBST. TRIBUTÁRIA, REPASSADO PARA OUTROS ESTADOS, CONFORME RELATÓRIOS DAS DISTRIBUIDORAS - (Anexo V e VI)
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      TOTAL     </p>    </td>    <td>          </td>   </tr></table>
+| 1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO REPASSE |
+| --- | --- |
+| 2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO REPASSE |
+| 3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO REPASSE |
+| TOTAL |  |
 
 QUADRO 7 DEDUÇÃO DO ICMS SOBRE ÁLCOOL ANIDRO REPASSADO PARA OUTROS ESTADOS, CONFORME RELATÓRIOS DAS DISTRIBUIDORAS - Anexo III)
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      QTDE. LITROS     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      QTDE. LITROS     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      QTDE. LITROS     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      TOTAIS     </p>    </td>    <td>          </td>    <td>          </td>   </tr></table>
+| 1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | QTDE. LITROS | VALOR DO REPASSE |
+| --- | --- | --- |
+| 2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | QTDE. LITROS | VALOR DO REPASSE |
+| 3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | QTDE. LITROS | VALOR DO REPASSE |
+| TOTAIS |  |  |
 
 QUADRO 8 DEDUÇÃO DOS VALORES DO ICMS SUBST. TRIBUTÁRIA, REPASSADO PARA OUTROS ESTADOS - (Conv. ICMS 52/97)
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      UF DA PETROBRÁS NA 1ª OPERAÇÃO     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      UF DA PETROBRÁS NA 1ª OPERAÇÃO     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      UF DA PETROBRÁS NA 1ª OPERAÇÃO     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td colspan="2">               <p>      TOTAL     </p>    </td>    <td>          </td>   </tr></table>
+<table>
+<tr><td>1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA</td><td>UF DA PETROBRÁS NA 1ª OPERAÇÃO</td><td>VALOR DO REPASSE</td></tr>
+<tr><td>2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA</td><td>UF DA PETROBRÁS NA 1ª OPERAÇÃO</td><td>VALOR DO REPASSE</td></tr>
+<tr><td>3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA</td><td>UF DA PETROBRÁS NA 1ª OPERAÇÃO</td><td>VALOR DO REPASSE</td></tr>
+<tr><td colspan="2">TOTAL</td><td></td></tr>
+</table>

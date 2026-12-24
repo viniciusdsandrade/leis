@@ -21,7 +21,10 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 **Art. 1º** HOMOLOGAR o resultado do processo seletivo objeto do Edital nº 026, de 10/11/2023, publicado no D.O.U. em 10/11/2023, considerando os limites previstos no Anexo II do Decreto nº 9.739 de 28/03/2019, atualizado pelo Decreto nº 11.211/2022, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Classe/ Padrão/ Carga Horária</p></td>      <td rowspan="1" colspan="1"><p>Lista*</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FAARTES</p></td>      <td rowspan="1" colspan="1"><p>Faculdade de Artes</p></td>      <td rowspan="1" colspan="1"><p>Assistente A, Nível 1</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>SAMANTHA KARLIA RODRIGUES REIS</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>EWERSON NASCIMENTO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Unidade | Área | Classe/ Padrão/ Carga Horária | Lista\* | Candidato | Classificação |
+| --- | --- | --- | --- | --- | --- |
+| FAARTES | Faculdade de Artes | Assistente A, Nível 1 | AC | SAMANTHA KARLIA RODRIGUES REIS | 1º |
+|  |  |  |  | EWERSON NASCIMENTO DA SILVA | 2º |
 
 \*AC: Ampla Concorrência \*PCD: Pessoa Com Deficiência
 

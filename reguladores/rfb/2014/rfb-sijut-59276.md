@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59276/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59276/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59276"
-sha256_texto: "3a8e561aa17d599736ff117b4fec845cbdd0ad79adf9bae00802298f00a8a991"
+sha256_texto: "769d1bc7240823be50d8ecd7ea33a132446bfa90137c2cd608ac341251882354"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 69, de 9 de dezembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribui�
 
 – Cancelamento das inscrições no CPF abaixo, em razão da atribuição de mais de um número de cadastro para a mesma pessoa física:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>013.894.212-95  			e 056.630.115-60</p>  		</td>  		<td>  			<p>Mário  			Peixoto Sales</p>  		</td>  		<td>  			<p>10783.721200/2012-35</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 013.894.212-95 e 056.630.115-60 | Mário Peixoto Sales | 10783.721200/2012-35 |
 
 CRISTIANO RIBEIRO SAMPAIO
 

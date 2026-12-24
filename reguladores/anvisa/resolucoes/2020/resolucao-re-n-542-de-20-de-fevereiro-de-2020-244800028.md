@@ -27,4 +27,6 @@ LEANDRO RODRIGUES PEREIRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>Razão Social</p></td><td><p>Nº do Processo</p></td><td><p>Nº do Expediente</p></td><td><p>Nome Comercial</p></td><td><p>Nº do Registro</p></td></tr><tr><td><p>26161820000159</p></td><td><p>ANDRE GREGATE BRAGA INSTRUMENTOS - ME</p></td><td><p>25351725951201954</p></td><td><p>0453931201</p></td><td><p>Cânula de aspiração - SUPREMO</p></td><td><p>81608420023</p></td></tr></table>
+| CNPJ | Razão Social | Nº do Processo | Nº do Expediente | Nome Comercial | Nº do Registro |
+| --- | --- | --- | --- | --- | --- |
+| 26161820000159 | ANDRE GREGATE BRAGA INSTRUMENTOS - ME | 25351725951201954 | 0453931201 | Cânula de aspiração - SUPREMO | 81608420023 |

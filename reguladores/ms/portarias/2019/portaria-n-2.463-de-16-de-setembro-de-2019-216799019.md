@@ -51,20 +51,44 @@ JOAO GABBARDO DOS REIS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>ENTE FEDERADO</p></td><td><p>AÇÕES E SERVIÇOS</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>BA</p></td><td><p>SES/BA</p></td><td><p>RCBP</p></td><td><p>Estadual</p></td></tr><tr><td><p>PA</p></td><td><p>SES/PA</p></td><td><p>RCBP</p></td><td><p>Estadual</p></td></tr><tr><td><p>RO</p></td><td><p>SES/RO</p></td><td><p>RCBP</p></td><td><p>Estadual</p></td></tr><tr><td><p>SE</p></td><td><p>SES/SE</p></td><td><p>RCBP</p></td><td><p>Estadual</p></td></tr></table>
+| UF | ENTE FEDERADO | AÇÕES E SERVIÇOS | GESTÃO |
+| --- | --- | --- | --- |
+| BA | SES/BA | RCBP | Estadual |
+| PA | SES/PA | RCBP | Estadual |
+| RO | SES/RO | RCBP | Estadual |
+| SE | SES/SE | RCBP | Estadual |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>BA</p></td><td><p>290000</p></td><td><p>SES BAHIA</p></td><td><p>586.000,00</p></td><td><p>7.032.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SALVADOR</p></td><td><p>41.000,00</p></td><td><p>492.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>627.000,00</p></td><td><p>7.524.000,00</p></td></tr></table>
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- |
+| BA | 290000 | SES BAHIA | 586.000,00 | 7.032.000,00 |
+| BA | 292740 | SALVADOR | 41.000,00 | 492.000,00 |
+| TOTAL | 627.000,00 | 7.524.000,00 |  |  |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>PA</p></td><td><p>150000</p></td><td><p>SES PARÁ</p></td><td><p>249.000,00</p></td><td><p>2.988.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150060</p></td><td><p>ALTAMIRA</p></td><td><p>2.000,00</p></td><td><p>24.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150140</p></td><td><p>BELÉM</p></td><td><p>21.000,00</p></td><td><p>252.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150530</p></td><td><p>ORIXIMINÁ</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150680</p></td><td><p>SANTARÉM</p></td><td><p>2.000,00</p></td><td><p>24.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>277.000,00</p></td><td><p>3.324.000,00</p></td></tr></table>
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- |
+| PA | 150000 | SES PARÁ | 249.000,00 | 2.988.000,00 |
+| PA | 150060 | ALTAMIRA | 2.000,00 | 24.000,00 |
+| PA | 150140 | BELÉM | 21.000,00 | 252.000,00 |
+| PA | 150530 | ORIXIMINÁ | 3.000,00 | 36.000,00 |
+| PA | 150680 | SANTARÉM | 2.000,00 | 24.000,00 |
+| TOTAL | 277.000,00 | 3.324.000,00 |  |  |
 
 ## ANEXO IV
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>RO</p></td><td><p>110000</p></td><td><p>SES RONDÔNIA</p></td><td><p>131.000,00</p></td><td><p>1.572.000,00</p></td></tr><tr><td><p>RO</p></td><td><p>110020</p></td><td><p>PORTO VELHO</p></td><td><p>15.000,00</p></td><td><p>180.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>146.000,00</p></td><td><p>1.752.000,00</p></td></tr></table>
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- |
+| RO | 110000 | SES RONDÔNIA | 131.000,00 | 1.572.000,00 |
+| RO | 110020 | PORTO VELHO | 15.000,00 | 180.000,00 |
+| TOTAL | 146.000,00 | 1.752.000,00 |  |  |
 
 ## ANEXO V
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>SE</p></td><td><p>280000</p></td><td><p>SES SERGIPE</p></td><td><p>166.000,00</p></td><td><p>1.992.000,00</p></td></tr><tr><td><p>SE</p></td><td><p>280030</p></td><td><p>ARACAJU</p></td><td><p>27.000,00</p></td><td><p>324.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>193.000,00</p></td><td><p>2.316.000,00</p></td></tr></table>
+| UF | IBGE | ENTE FEDERATIVO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- |
+| SE | 280000 | SES SERGIPE | 166.000,00 | 1.992.000,00 |
+| SE | 280030 | ARACAJU | 27.000,00 | 324.000,00 |
+| TOTAL | 193.000,00 | 2.316.000,00 |  |  |

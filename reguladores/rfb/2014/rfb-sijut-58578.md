@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58578/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58578/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58578"
-sha256_texto: "1b250b3029804e98b9878aa683126fb3000b1b973b179ecd1fe1d8c721d880f7"
+sha256_texto: "04a9a70d316c34149e90c2c8fbf8dcd7b61c6d4a3cdf6b62b86dd84b3bc5db91"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 426, de 21 de novembro de 2014
@@ -31,7 +31,13 @@ DATA INÍCIO VIGÊNCIA: 04/11/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LIESL  			ANN KEMP</p>  		</td>  		<td>  			<p>062.388.617-03</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARTYN  			CHRISTOPHER CORNISH</p>  		</td>  		<td>  			<p>062.990.477-47</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THOMAS  			DEWES</p>  		</td>  		<td>  			<p>062.730.547-46</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ZAMEER  			MOHAMED LADHA</p>  		</td>  		<td>  			<p>062.996.777-67</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LYN  			CLARE AUGUST</p>  		</td>  		<td>  			<p>062.990.457-01</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| LIESL ANN KEMP | 062.388.617-03 |
+| MARTYN CHRISTOPHER CORNISH | 062.990.477-47 |
+| THOMAS DEWES | 062.730.547-46 |
+| ZAMEER MOHAMED LADHA | 062.996.777-67 |
+| LYN CLARE AUGUST | 062.990.457-01 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

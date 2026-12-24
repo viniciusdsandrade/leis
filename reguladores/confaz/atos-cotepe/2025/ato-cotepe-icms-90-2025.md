@@ -33,7 +33,12 @@ I – os itens 11 e 12 ao campo referente ao Estado de Mato Grosso do Sul no Ane
 
 “ANEXO II
 
-<table><tbody><tr><td colspan="8"> <p><strong>MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA/ OPERAÇÃO INTERNA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/</p> <p>OPERAÇÕES</p> <p>INTERNAS</p> </td> <td> <p>47.062.997/0114-55</p> </td> <td> <p>28.466.918-0</p> </td> <td> <p>NEOMILLE S.A.</p> </td> <td> <p>5.06.2025</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/</p> <p>OPERAÇÕES</p> <p>INTERNAS</p> </td> <td> <p>08.070.566/0016-88</p> </td> <td> <p>28.353.997-6</p> </td> <td> <p>ATVOS BIOENERGIA BRENCO S.A.</p> </td> <td> <p>26.06.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>MATO GROSSO DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA/ OPERAÇÃO INTERNA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>11</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/<br>OPERAÇÕES<br>INTERNAS</td><td>47.062.997/0114-55</td><td>28.466.918-0</td><td>NEOMILLE S.A.</td><td>5.06.2025</td></tr>
+<tr><td>12</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/<br>OPERAÇÕES<br>INTERNAS</td><td>08.070.566/0016-88</td><td>28.353.997-6</td><td>ATVOS BIOENERGIA BRENCO S.A.</td><td>26.06.2025</td></tr>
+</table>
 
 ”;
 
@@ -41,7 +46,12 @@ II – os itens 3 e 4 ao campo referente ao Estado de Mato Grosso do Sul no Anex
 
 “ANEXO IV
 
-<table><tbody><tr><td colspan="8"> <p><strong>MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (EAC)</p> </td> <td> <p>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/<br> INTERESTADUAL<br> ARMAZENAGEM)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO<br> INTERNA E<br> INTERESTADUAL<br> ARMAZENAGEM</p> </td> <td> <p>47.062.997/0114-55</p> </td> <td> <p>28.466.918-0</p> </td> <td> <p>NEOMILLE S.A</p> </td> <td> <p>5.06.2025</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO<br> INTERNA E<br> INTERESTADUAL<br> ARMAZENAGEM</p> </td> <td> <p>08.070.566/0016-88</p> </td> <td> <p>28.353.997-6</p> </td> <td> <p>ATVOS BIOENERGIA BRENCO S.A.</p> </td> <td> <p>26.06.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>MATO GROSSO DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/<br>INTERESTADUAL<br>ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>3</td><td>MS</td><td>EAC</td><td>OPERAÇÃO<br>INTERNA E<br>INTERESTADUAL<br>ARMAZENAGEM</td><td>47.062.997/0114-55</td><td>28.466.918-0</td><td>NEOMILLE S.A</td><td>5.06.2025</td></tr>
+<tr><td>4</td><td>MS</td><td>EAC</td><td>OPERAÇÃO<br>INTERNA E<br>INTERESTADUAL<br>ARMAZENAGEM</td><td>08.070.566/0016-88</td><td>28.353.997-6</td><td>ATVOS BIOENERGIA BRENCO S.A.</td><td>26.06.2025</td></tr>
+</table>
 
 ”.
 

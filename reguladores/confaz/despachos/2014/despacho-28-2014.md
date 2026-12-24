@@ -25,10 +25,15 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 **1. EscolaPolitécnica de Minas Gerais - POLIMIG**
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA           </p><p></p>            </td>   <td>    <p>           CNPJ             </p><p></p>                  </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO             </p><p></p>                  </td>  </tr><tr><td>    <p>     VIANA &amp; SOUZA COMÉRCIO E SERVIÇOS LTDA -  ME           </p><p></p>            </td>   <td>    <p>     16.958.146/0001-84           </p><p></p>            </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0212014, nome: SisPizzaECFSimples, versão: 1.0, código MD-5:  EA40ED59CA78CE0F30216FF4BA7515F4 *SISPIZZAECFSIMPLES.JAR           </p><p></p>            </td>  </tr><tr><td>    <p>     GRL DESENVOLVIMENTO DE APLICATIVOS LTDA    </p>   </td>   <td>    <p>     15.638.904/0001-14    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0082014, nome: Teamwork Retail, versão: 3.37.931.0, código MD-5:  4043DA7181AF06E443A303463B4E20AE *RTW.STOREOPS    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VIANA &amp; SOUZA COMÉRCIO E SERVIÇOS LTDA - ME | 16.958.146/0001-84 | Laudo de Análise Funcional de PAF-ECF número: POL0212014, nome: SisPizzaECFSimples, versão: 1.0, código MD-5: EA40ED59CA78CE0F30216FF4BA7515F4 \*SISPIZZAECFSIMPLES.JAR |
+| GRL DESENVOLVIMENTO DE APLICATIVOS LTDA | 15.638.904/0001-14 | Laudo de Análise Funcional de PAF-ECF número: POL0082014, nome: Teamwork Retail, versão: 3.37.931.0, código MD-5: 4043DA7181AF06E443A303463B4E20AE \*RTW.STOREOPS |
 
 2\. Instituto de Pesquisas Tecnológicas - IPT
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA           </p><p></p>            </td>   <td>    <p>     CNPJ           </p><p></p>            </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO           </p><p></p>            </td>  </tr><tr><td>    <p>     SAFETY ENGENHARIA E SISTEMAS PARA INFORMÁTICA  LTDA           </p><p></p>            </td>   <td>    <p>     <strong>      65.560.971/0001-31      </strong>       </p><p></p>                  </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  IPT0582013, nome: Dexter, versão: 1.0.0, código: MD-5:  9a062753c7e8bd720608d3a9229a3bde           d          exter           </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SAFETY ENGENHARIA E SISTEMAS PARA INFORMÁTICA LTDA | **65.560.971/0001-31** | Laudo de Análise Funcional de PAF-ECF número: IPT0582013, nome: Dexter, versão: 1.0.0, código: MD-5: 9a062753c7e8bd720608d3a9229a3bde d exter |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

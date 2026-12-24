@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42289/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42289/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42289"
-sha256_texto: "8b50bbba7c1cae77c9f9e03e351b5f48b7689b0f75d195db03742b1cbd5ba0ee"
+sha256_texto: "065ff991e1e68ab17835cc868de66e736285421d0e34b19cb2fa3738902faa4e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 135, de 23 de maio de 2013
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ    nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>MKSE CONSTRUÇÕES E SERVIÇOS LTDA.  </p>    </td>    <td>    <p>01.916.908/0001-02</p>    </td>    <td>    <p>19515.720828/2013-39    </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| MKSE CONSTRUÇÕES E SERVIÇOS LTDA. | 01.916.908/0001-02 | 19515.720828/2013-39 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011.
 

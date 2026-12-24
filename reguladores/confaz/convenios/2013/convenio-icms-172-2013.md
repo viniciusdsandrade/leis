@@ -45,7 +45,15 @@ CONVÊNIO ICMS 147/2013
 
 LISTA DE CONTRIBUINTES
 
-<table><tbody><tr><td> <p>Nº ORDEM</p> </td> <td> <p>CONTRIBUINTE</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRICÃO ESTADUAL</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>AMAGGI &amp; LD COMMODITIES TERMINAIS PORTUÁRIOS S/A</p> </td> <td> <p>15.143.827/0002-02</p> </td> <td> <p>12.407.917-2</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CORREDOR LOGISTICA E INFRAESTRUTURA S/A</p> </td> <td> <p>15.114.494/0002-93</p> </td> <td> <p>12.406.820-0</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>GLENCORE SERVIÇOS S/A</p> </td> <td> <p>08.236.381/0003-86</p> </td> <td> <p>12.407.414-6</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>TERMINAL CORREDOR NORTE S/A</p> </td> <td> <p>14.907.194/0002-07</p> </td> <td> <p>12.408.462-1</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>INTEGRAÇÃO MARANHENSE TRANSMISSORA DE ENERGIA S/A</p> </td> <td> <p>14.871.900/0002-08</p> </td> <td> <p>12.393.442-7</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>ATE XVI TRANSMISSORA DE ENERGIA S/A</p> </td> <td> <p>17.330.163/0003-05</p> </td> <td> <p>12.414.339-3</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>ATE XX TRANSMISSORA DE ENERGIA S/A</p> </td> <td> <p>18.274.502/0003-38</p> </td> <td> <p>12.417.759-0</p> </td> </tr></tbody></table>
+| Nº ORDEM | CONTRIBUINTE | CNPJ | INSCRICÃO ESTADUAL |
+| --- | --- | --- | --- |
+| 01 | AMAGGI &amp; LD COMMODITIES TERMINAIS PORTUÁRIOS S/A | 15.143.827/0002-02 | 12.407.917-2 |
+| 02 | CORREDOR LOGISTICA E INFRAESTRUTURA S/A | 15.114.494/0002-93 | 12.406.820-0 |
+| 03 | GLENCORE SERVIÇOS S/A | 08.236.381/0003-86 | 12.407.414-6 |
+| 04 | TERMINAL CORREDOR NORTE S/A | 14.907.194/0002-07 | 12.408.462-1 |
+| 05 | INTEGRAÇÃO MARANHENSE TRANSMISSORA DE ENERGIA S/A | 14.871.900/0002-08 | 12.393.442-7 |
+| 06 | ATE XVI TRANSMISSORA DE ENERGIA S/A | 17.330.163/0003-05 | 12.414.339-3 |
+| 07 | ATE XX TRANSMISSORA DE ENERGIA S/A | 18.274.502/0003-38 | 12.417.759-0 |
 
 ”.
 

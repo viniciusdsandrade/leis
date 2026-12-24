@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4979/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4979/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4979"
-sha256_texto: "e757284642200932ce50178302a63365e6f51ed7bdf4c8fb97171e2606d921c5"
+sha256_texto: "662b8a04c80af5de822dfaeb2843eef8f4a1711eb697624906cdbad2eb997980"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 56, de 27 de novembro de 2006
@@ -33,4 +33,34 @@ Nome do veículo: Caravelle Versão: passageiros Capacidade de transporte: 10 (d
 
 ,
 
-<table>      <tbody>        <tr>          <td>            <p>Nome             do veículo: Caravelle</p>            <p>Versão:             passageiros</p>            <p>Capacidade             de transporte: 10 (dez) pessoas sentadas, incluindo o condutor</p>            <p>Tipo             de Ignição: por compressão (diesel ou semi diesel)</p>            <p>Cilindradas:             2370 cm³</p>            <p>Marca:             VW</p>            <p>Fabricante:             Volkswagen do Brasil Indústria de Veículos Ltda.</p>            <p>Ano/modelo:             2007</p>          </td>        </tr>        <tr>          <td>            <p>Nome             do veículo: Eurovan</p>            <p>Versão:             passageiros</p>            <p>Capacidade             de transporte: 11 (onze) pessoas sentadas, incluindo o condutor</p>            <p>Tipo             de Ignição: por compressão (diesel ou semi diesel)</p>            <p>Cilindradas:             2370 cm³</p>            <p>Marca:             VW</p>            <p>Fabricante:             Volkswagen do Brasil Indústria de Veículos Ltda.</p>            <p>Ano/modelo:             2007</p>          </td>        </tr>      </tbody>    </table>
+Nome do veículo: Caravelle
+
+Versão: passageiros
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão (diesel ou semi diesel)
+
+Cilindradas: 2370 cm³
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Indústria de Veículos Ltda.
+
+Ano/modelo: 2007
+
+Nome do veículo: Eurovan
+
+Versão: passageiros
+
+Capacidade de transporte: 11 (onze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão (diesel ou semi diesel)
+
+Cilindradas: 2370 cm³
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Indústria de Veículos Ltda.
+
+Ano/modelo: 2007

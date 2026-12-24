@@ -63,13 +63,45 @@ b) Modelo de Certificação 1b - Ensaio de Lote." (NR)
 
 "Tabela 1. Ensaios a serem realizados em agulhas hipodérmicas estéreis para uso único.
 
-<table><tr></tr><tr><td rowspan="1" colspan="3"><p>Agulhas hipodérmicas estéreis para uso único</p></td></tr><tr><td rowspan="1" colspan="1"><p>Documento de Referência (RDC n.05/2011)</p></td><td rowspan="1" colspan="1"><p>Ensaios</p></td><td rowspan="1" colspan="1"><p>Base Normativa</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 I</p></td><td rowspan="1" colspan="1"><p>Limpeza</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7864</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 II</p></td><td rowspan="1" colspan="1"><p>Limites para acidez ou alcalinidade</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7864</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 III</p></td><td rowspan="1" colspan="1"><p>Limites para metais extraíveis</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7864</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 IV</p></td><td rowspan="1" colspan="1"><p>Designação de tamanho</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7864</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 V</p></td><td rowspan="1" colspan="1"><p>Código de cores</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7864</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 VI</p></td><td rowspan="1" colspan="1"><p>Canhão da agulha</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7864</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 VII</p></td><td rowspan="1" colspan="1"><p>Cânula da agulha</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7864</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 VIII</p></td><td rowspan="1" colspan="1"><p>Ponta da agulha</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7864</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 IX</p></td><td rowspan="1" colspan="1"><p>União Entre o Canhão e a Cânula da agulha</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7864</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 X</p></td><td rowspan="1" colspan="1"><p>Diâmetro Interno</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7864</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 XI Requisitos dimensionais</p></td><td rowspan="1" colspan="1"><p>NBR ISO 594-1 ou ISO 80369-7</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 XII</p></td><td rowspan="1" colspan="1"><p>Calibração</p></td><td rowspan="1" colspan="1"><p>NBR ISO 594-1</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 XIII</p></td><td rowspan="1" colspan="1"><p>Vazamento de Fluidos</p></td><td rowspan="1" colspan="1"><p>NBR ISO 594-1 ou ISO 80369-7</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 XIV</p></td><td rowspan="1" colspan="1"><p>Vazamento de Ar em pressão sub atmosférica</p></td><td rowspan="1" colspan="1"><p>NBR ISO 594-1 ou ISO 80369-7</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 XV</p></td><td rowspan="1" colspan="1"><p>Resistência à separação da carga axial</p></td><td rowspan="1" colspan="1"><p>NBR ISO 594-1 ou ISO 80369-7</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14 XVI</p></td><td rowspan="1" colspan="1"><p>Esforço de ruptura</p></td><td rowspan="1" colspan="1"><p>NBR ISO 594-1 ou ISO 80369-7</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Agulhas hipodérmicas estéreis para uso único</td></tr>
+<tr><td>Documento de Referência (RDC n.05/2011)</td><td>Ensaios</td><td>Base Normativa</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 I</td><td>Limpeza</td><td>NBR ISO 7864</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 II</td><td>Limites para acidez ou alcalinidade</td><td>NBR ISO 7864</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 III</td><td>Limites para metais extraíveis</td><td>NBR ISO 7864</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 IV</td><td>Designação de tamanho</td><td>NBR ISO 7864</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 V</td><td>Código de cores</td><td>NBR ISO 7864</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 VI</td><td>Canhão da agulha</td><td>NBR ISO 7864</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 VII</td><td>Cânula da agulha</td><td>NBR ISO 7864</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 VIII</td><td>Ponta da agulha</td><td>NBR ISO 7864</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 IX</td><td>União Entre o Canhão e a Cânula da agulha</td><td>NBR ISO 7864</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 X</td><td>Diâmetro Interno</td><td>NBR ISO 7864</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 XI Requisitos dimensionais</td><td>NBR ISO 594-1 ou ISO 80369-7</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 XII</td><td>Calibração</td><td>NBR ISO 594-1</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 XIII</td><td>Vazamento de Fluidos</td><td>NBR ISO 594-1 ou ISO 80369-7</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 XIV</td><td>Vazamento de Ar em pressão sub atmosférica</td><td>NBR ISO 594-1 ou ISO 80369-7</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 XV</td><td>Resistência à separação da carga axial</td><td>NBR ISO 594-1 ou ISO 80369-7</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14 XVI</td><td>Esforço de ruptura</td><td>NBR ISO 594-1 ou ISO 80369-7</td></tr>
+</table>
 
 " (NR)
 
 "Tabela 2. Ensaios a serem realizados em agulhas gengivais estéreis para uso único.
 
-<table><tr></tr><tr><td rowspan="1" colspan="3"><p>Agulhas gengivais estéreis para uso único</p></td></tr><tr><td rowspan="1" colspan="1"><p>Documento de Referência (RDC n.05/2011)</p></td><td rowspan="1" colspan="1"><p>Ensaios</p></td><td rowspan="1" colspan="1"><p>Base Normativa</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14-A I</p></td><td rowspan="1" colspan="1"><p>Ausência de matéria estranha</p></td><td rowspan="1" colspan="1"><p>ISO 7885</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14-A II</p></td><td rowspan="1" colspan="1"><p>Limites para metais extraíveis</p></td><td rowspan="1" colspan="1"><p>ISO 7885</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14-A III</p></td><td rowspan="1" colspan="1"><p>Dimensões</p></td><td rowspan="1" colspan="1"><p>ISO 7885</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14-A IV</p></td><td rowspan="1" colspan="1"><p>Canhão da agulha</p></td><td rowspan="1" colspan="1"><p>ISO 7885</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14-A V</p></td><td rowspan="1" colspan="1"><p>Código de cores</p></td><td rowspan="1" colspan="1"><p>ISO 7885</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14-A VI</p></td><td rowspan="1" colspan="1"><p>Cânula</p></td><td rowspan="1" colspan="1"><p>ISO 7885</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14-A VII</p></td><td rowspan="1" colspan="1"><p>Desempenho</p></td><td rowspan="1" colspan="1"><p>ISO 7885</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 14-A VIII</p></td><td rowspan="1" colspan="1"><p>Ponta da agulha</p></td><td rowspan="1" colspan="1"><p>ISO 7885</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Agulhas gengivais estéreis para uso único</td></tr>
+<tr><td>Documento de Referência (RDC n.05/2011)</td><td>Ensaios</td><td>Base Normativa</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14-A I</td><td>Ausência de matéria estranha</td><td>ISO 7885</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14-A II</td><td>Limites para metais extraíveis</td><td>ISO 7885</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14-A III</td><td>Dimensões</td><td>ISO 7885</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14-A IV</td><td>Canhão da agulha</td><td>ISO 7885</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14-A V</td><td>Código de cores</td><td>ISO 7885</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14-A VI</td><td>Cânula</td><td>ISO 7885</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14-A VII</td><td>Desempenho</td><td>ISO 7885</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 14-A VIII</td><td>Ponta da agulha</td><td>ISO 7885</td></tr>
+</table>
 
 " (NR)
 
@@ -83,7 +115,20 @@ b) Modelo de Certificação 1b - Ensaio de Lote." (NR)
 
 "Tabela B.1. Critérios para classificação de família para ensaio de agulhas hipodérmicas estéreis para uso único e agulhas gengivais estéreis para uso único
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Objeto</p></td><td rowspan="1" colspan="1"><p>Aplicação</p></td><td rowspan="1" colspan="1"><p>Diâmetro Externo Nominal da Agulha</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>0,18 mm</p><p>0,2 mm</p><p>0,23 mm</p><p>0,25 mm</p><p>0,30 mm</p></td></tr><tr><td rowspan="1" colspan="1"><p>AGULHAS ESTÉREIS DE USO ÚNICO</p><p>Mesmo fabricante, mesma unidade fabril; mesmo processo produtivo; mesmas indicações, finalidades e uso; mesmas precauções, restrições, advertências e cuidados especiais; mesmo material; mesma classificação de risco.</p></td><td rowspan="1" colspan="1"><p>HIPODÉRMICA</p></td><td rowspan="1" colspan="1"><p>0,33 mm</p><p>0,36 mm</p><p>0,40 mm</p><p>0,45 mm</p><p>0,50 mm</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>0,55 mm</p><p>0,60 mm</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>0,70 mm</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>0,80 mm</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>0,90 mm</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>1,10 mm</p><p>1,20 mm</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>0,20 mm</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>0,25 mm</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>GENGIVAL</p></td><td rowspan="1" colspan="1"><p>0,30 mm</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>0,40 mm</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>0,50 mm</p></td></tr></table>
+| Objeto | Aplicação | Diâmetro Externo Nominal da Agulha |
+| --- | --- | --- |
+|  |  | 0,18 mm<br>0,2 mm<br>0,23 mm<br>0,25 mm<br>0,30 mm |
+| AGULHAS ESTÉREIS DE USO ÚNICO<br>Mesmo fabricante, mesma unidade fabril; mesmo processo produtivo; mesmas indicações, finalidades e uso; mesmas precauções, restrições, advertências e cuidados especiais; mesmo material; mesma classificação de risco. | HIPODÉRMICA | 0,33 mm<br>0,36 mm<br>0,40 mm<br>0,45 mm<br>0,50 mm |
+|  |  | 0,55 mm<br>0,60 mm |
+|  |  | 0,70 mm |
+|  |  | 0,80 mm |
+|  |  | 0,90 mm |
+|  |  | 1,10 mm<br>1,20 mm |
+|  |  | 0,20 mm |
+|  |  | 0,25 mm |
+|  | GENGIVAL | 0,30 mm |
+|  |  | 0,40 mm |
+|  |  | 0,50 mm |
 
 " (NR)
 
@@ -101,19 +146,85 @@ b) Modelo de Certificação 1b - Ensaio de Lote." (NR)
 
 "Tabela 1. Ensaios a serem realizados em equipos de infusão de uso único gravitacional.
 
-<table><tr></tr><tr><td rowspan="1" colspan="3"><p>Equipos de infusão de uso único gravitacional</p></td></tr><tr><td rowspan="1" colspan="1"><p>Documento de Referência (RDC nº04/2011)</p></td><td rowspan="1" colspan="1"><p>Ensaios</p></td><td rowspan="1" colspan="1"><p>Base Normativa</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 I</p></td><td rowspan="1" colspan="1"><p>Contaminação por partículas</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 II</p></td><td rowspan="1" colspan="1"><p>Vazamento</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 III</p></td><td rowspan="1" colspan="1"><p>Resistência à tração</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 IV</p></td><td rowspan="1" colspan="1"><p>Ponta perfurante</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 V</p></td><td rowspan="1" colspan="1"><p>Dispositivo para entrada de ar</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 VI</p></td><td rowspan="1" colspan="1"><p>Tubo</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 VII</p></td><td rowspan="1" colspan="1"><p>Filtro de fluido</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 VIII</p></td><td rowspan="1" colspan="1"><p>Câmara de gotejamento e gotejador</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 IX</p></td><td rowspan="1" colspan="1"><p>Regulador de fluxo</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 X</p></td><td rowspan="1" colspan="1"><p>Vazão do fluido de infusão</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 XI</p></td><td rowspan="1" colspan="1"><p>Injetor lateral</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 XII</p></td><td rowspan="1" colspan="1"><p>Conector macho</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 XIII</p></td><td rowspan="1" colspan="1"><p>Protetores</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 XIV</p></td><td rowspan="1" colspan="1"><p>Redutores (oxidantes)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 XV</p></td><td rowspan="1" colspan="1"><p>Íons metálicos</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 XVI</p></td><td rowspan="1" colspan="1"><p>Acidez ou alcalinidade</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 XVII</p></td><td rowspan="1" colspan="1"><p>Projeto</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 XVIII</p></td><td rowspan="1" colspan="1"><p>Volume da bureta</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12 XIX</p></td><td rowspan="1" colspan="1"><p>Escala graduada</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-5</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Equipos de infusão de uso único gravitacional</td></tr>
+<tr><td>Documento de Referência (RDC nº04/2011)</td><td>Ensaios</td><td>Base Normativa</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 I</td><td>Contaminação por partículas</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 II</td><td>Vazamento</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 III</td><td>Resistência à tração</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 IV</td><td>Ponta perfurante</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 V</td><td>Dispositivo para entrada de ar</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 VI</td><td>Tubo</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 VII</td><td>Filtro de fluido</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 VIII</td><td>Câmara de gotejamento e gotejador</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 IX</td><td>Regulador de fluxo</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 X</td><td>Vazão do fluido de infusão</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 XI</td><td>Injetor lateral</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 XII</td><td>Conector macho</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 XIII</td><td>Protetores</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 XIV</td><td>Redutores (oxidantes)</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 XV</td><td>Íons metálicos</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 XVI</td><td>Acidez ou alcalinidade</td><td>NBR ISO 8536-4</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 XVII</td><td>Projeto</td><td>NBR ISO 8536-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 XVIII</td><td>Volume da bureta</td><td>NBR ISO 8536-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12 XIX</td><td>Escala graduada</td><td>NBR ISO 8536-5</td></tr>
+</table>
 
 " (NR)
 
 "Tabela 2. Ensaios a serem realizados em equipos de infusão para uso com bomba de infusão.
 
-<table><tr></tr><tr><td rowspan="1" colspan="3"><p>Equipos de infusão para uso com bomba de infusão</p></td></tr><tr><td rowspan="1" colspan="1"><p>Documento de Referência (RDC nº04/2011)</p></td><td rowspan="1" colspan="1"><p>Ensaios</p></td><td rowspan="1" colspan="1"><p>Base Normativa</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A I</p></td><td rowspan="1" colspan="1"><p>Contaminação por partículas</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A II</p></td><td rowspan="1" colspan="1"><p>Vazamento</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A III</p></td><td rowspan="1" colspan="1"><p>Resistência à tração</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A IV</p></td><td rowspan="1" colspan="1"><p>Ponta perfurante</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A V</p></td><td rowspan="1" colspan="1"><p>Dispositivo para entrada de ar</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A VI</p></td><td rowspan="1" colspan="1"><p>Tubo</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A VII</p></td><td rowspan="1" colspan="1"><p>Filtro de fluido</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A VIII</p></td><td rowspan="1" colspan="1"><p>Câmara de gotejamento e gotejador</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A IX</p></td><td rowspan="1" colspan="1"><p>Regulador de fluxo</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A X</p></td><td rowspan="1" colspan="1"><p>Injetor lateral</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A XI</p></td><td rowspan="1" colspan="1"><p>Conector macho</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A XII</p></td><td rowspan="1" colspan="1"><p>Protetores</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A XIII</p></td><td rowspan="1" colspan="1"><p>Requisitos Químicos - Redutores (oxidantes)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A XIV</p></td><td rowspan="1" colspan="1"><p>Requisitos Químicos - Íons metálicos</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A XV</p></td><td rowspan="1" colspan="1"><p>Requisitos Químicos - Acidez ou alcalinidade</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A XVI</p></td><td rowspan="1" colspan="1"><p>Volume de armazenamento</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-8</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A XVII</p></td><td rowspan="1" colspan="1"><p>Projeto</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A XVIII</p></td><td rowspan="1" colspan="1"><p>Volume da bureta</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-A XIX</p></td><td rowspan="1" colspan="1"><p>Escala graduada</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-5</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Equipos de infusão para uso com bomba de infusão</td></tr>
+<tr><td>Documento de Referência (RDC nº04/2011)</td><td>Ensaios</td><td>Base Normativa</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A I</td><td>Contaminação por partículas</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A II</td><td>Vazamento</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A III</td><td>Resistência à tração</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A IV</td><td>Ponta perfurante</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A V</td><td>Dispositivo para entrada de ar</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A VI</td><td>Tubo</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A VII</td><td>Filtro de fluido</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A VIII</td><td>Câmara de gotejamento e gotejador</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A IX</td><td>Regulador de fluxo</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A X</td><td>Injetor lateral</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A XI</td><td>Conector macho</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A XII</td><td>Protetores</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A XIII</td><td>Requisitos Químicos - Redutores (oxidantes)</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A XIV</td><td>Requisitos Químicos - Íons metálicos</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A XV</td><td>Requisitos Químicos - Acidez ou alcalinidade</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A XVI</td><td>Volume de armazenamento</td><td>NBR ISO 8536-8</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A XVII</td><td>Projeto</td><td>NBR ISO 8536-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A XVIII</td><td>Volume da bureta</td><td>NBR ISO 8536-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-A XIX</td><td>Escala graduada</td><td>NBR ISO 8536-5</td></tr>
+</table>
 
 " (NR)
 
 "Tabela 3. Ensaios a serem realizados em equipos de uso único de transfusão gravitacional ou transfusão para uso em bombas de infusão.
 
-<table><tr></tr><tr><td rowspan="1" colspan="3"><p>Equipos de uso único de transfusão gravitacional ou transfusão para uso em bombas</p><p>de infusão</p></td></tr><tr><td rowspan="1" colspan="1"><p>Documento de Referência (RDC nº 04/2011)</p></td><td rowspan="1" colspan="1"><p>Ensaios</p></td><td rowspan="1" colspan="1"><p>Base Normativa</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B I</p></td><td rowspan="1" colspan="1"><p>Contaminação por partículas</p></td><td rowspan="1" colspan="1"><p>NBR ISO 1135-4 ou ISO 1135-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B II</p></td><td rowspan="1" colspan="1"><p>Vazamento</p></td><td rowspan="1" colspan="1"><p>NBR ISO 1135-4 ou ISO 1135-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B III</p></td><td rowspan="1" colspan="1"><p>Resistência à tração</p></td><td rowspan="1" colspan="1"><p>NBR ISO 1135-4 ou ISO 1135-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B IV</p></td><td rowspan="1" colspan="1"><p>Ponta perfurante</p></td><td rowspan="1" colspan="1"><p>NBR ISO 1135-4 ou ISO 1135-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B V</p></td><td rowspan="1" colspan="1"><p>Tubo</p></td><td rowspan="1" colspan="1"><p>NBR ISO 1135-4 ou ISO 1135-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B VI</p></td><td rowspan="1" colspan="1"><p>Câmara de gotejamento e tubo do gotejador</p></td><td rowspan="1" colspan="1"><p>NBR ISO 1135-4 ou ISO 1135-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B VII</p></td><td rowspan="1" colspan="1"><p>Regulador de fluxo</p></td><td rowspan="1" colspan="1"><p>NBR ISO 1135-4 ou ISO 1135-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B VIII</p></td><td rowspan="1" colspan="1"><p>Injetor lateral</p></td><td rowspan="1" colspan="1"><p>NBR ISO 1135-4 ou ISO 1135-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B IX</p></td><td rowspan="1" colspan="1"><p>Conector macho</p></td><td rowspan="1" colspan="1"><p>NBR ISO 1135-4 ou ISO 1135-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B X</p></td><td rowspan="1" colspan="1"><p>Protetores</p></td><td rowspan="1" colspan="1"><p>NBR ISO 1135-4 ou ISO 1135-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B XI</p></td><td rowspan="1" colspan="1"><p>Redutores (oxidantes)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 1135-4 ou ISO 1135-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B XII</p></td><td rowspan="1" colspan="1"><p>Íons metálicos</p></td><td rowspan="1" colspan="1"><p>NBR ISO 1135-4 ou ISO 1135-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B XIII</p></td><td rowspan="1" colspan="1"><p>Acidez ou alcalinidade da titulação</p></td><td rowspan="1" colspan="1"><p>NBR ISO 1135-4 ou ISO 1135-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B XIV</p></td><td rowspan="1" colspan="1"><p>Projeto</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B XV</p></td><td rowspan="1" colspan="1"><p>Volume da bureta</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-5</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 12-B XVI</p></td><td rowspan="1" colspan="1"><p>Escala graduada</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8536-5</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Equipos de uso único de transfusão gravitacional ou transfusão para uso em bombas<br>de infusão</td></tr>
+<tr><td>Documento de Referência (RDC nº 04/2011)</td><td>Ensaios</td><td>Base Normativa</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B I</td><td>Contaminação por partículas</td><td>NBR ISO 1135-4 ou ISO 1135-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B II</td><td>Vazamento</td><td>NBR ISO 1135-4 ou ISO 1135-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B III</td><td>Resistência à tração</td><td>NBR ISO 1135-4 ou ISO 1135-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B IV</td><td>Ponta perfurante</td><td>NBR ISO 1135-4 ou ISO 1135-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B V</td><td>Tubo</td><td>NBR ISO 1135-4 ou ISO 1135-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B VI</td><td>Câmara de gotejamento e tubo do gotejador</td><td>NBR ISO 1135-4 ou ISO 1135-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B VII</td><td>Regulador de fluxo</td><td>NBR ISO 1135-4 ou ISO 1135-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B VIII</td><td>Injetor lateral</td><td>NBR ISO 1135-4 ou ISO 1135-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B IX</td><td>Conector macho</td><td>NBR ISO 1135-4 ou ISO 1135-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B X</td><td>Protetores</td><td>NBR ISO 1135-4 ou ISO 1135-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B XI</td><td>Redutores (oxidantes)</td><td>NBR ISO 1135-4 ou ISO 1135-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B XII</td><td>Íons metálicos</td><td>NBR ISO 1135-4 ou ISO 1135-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B XIII</td><td>Acidez ou alcalinidade da titulação</td><td>NBR ISO 1135-4 ou ISO 1135-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B XIV</td><td>Projeto</td><td>NBR ISO 8536-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B XV</td><td>Volume da bureta</td><td>NBR ISO 8536-5</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 12-B XVI</td><td>Escala graduada</td><td>NBR ISO 8536-5</td></tr>
+</table>
 
 " (NR)
 
@@ -133,19 +244,65 @@ Estabelecer os critérios para o Programa de Avaliação da Conformidade para se
 
 "Tabela 1. Ensaios a serem realizados em seringas hipodérmicas para uso manual.
 
-<table><tr></tr><tr><td rowspan="1" colspan="3"><p>Seringas hipodérmicas para uso manual</p></td></tr><tr><td rowspan="1" colspan="1"><p>Documento de Referência</p><p>(RDC nº 03/2011)</p></td><td rowspan="1" colspan="1"><p>Ensaios</p></td><td rowspan="1" colspan="1"><p>Base</p><p>Normativa</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15 I</p></td><td rowspan="1" colspan="1"><p>Matéria estranha (Geral)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-1</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15 II</p></td><td rowspan="1" colspan="1"><p>Matéria estranha (Limites de acidez ou alcalinidade)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-1</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15 III</p></td><td rowspan="1" colspan="1"><p>Matéria estranha (Limites para metais extraíveis)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-1</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15 IV</p></td><td rowspan="1" colspan="1"><p>Lubrificante</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-1</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15 V</p></td><td rowspan="1" colspan="1"><p>Tolerâncias na capacidadegraduada</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-1</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15 VI</p></td><td rowspan="1" colspan="1"><p>Escala graduada</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-1</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15 VII</p></td><td rowspan="1" colspan="1"><p>Cilindro</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-1</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15 VIII</p></td><td rowspan="1" colspan="1"><p>Êmbolo/ conjunto da haste</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-1</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção I - Art. 15 IX</p></td><td rowspan="1" colspan="1"><p>Bico</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-1</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15 X</p></td><td rowspan="1" colspan="1"><p>Desempenho (volume residual e ausência de vazamento de ar e líquido após o êmbolo)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-1</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Seringas hipodérmicas para uso manual</td></tr>
+<tr><td>Documento de Referência<br>(RDC nº 03/2011)</td><td>Ensaios</td><td>Base<br>Normativa</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15 I</td><td>Matéria estranha (Geral)</td><td>NBR ISO 7886-1</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15 II</td><td>Matéria estranha (Limites de acidez ou alcalinidade)</td><td>NBR ISO 7886-1</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15 III</td><td>Matéria estranha (Limites para metais extraíveis)</td><td>NBR ISO 7886-1</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15 IV</td><td>Lubrificante</td><td>NBR ISO 7886-1</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15 V</td><td>Tolerâncias na capacidadegraduada</td><td>NBR ISO 7886-1</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15 VI</td><td>Escala graduada</td><td>NBR ISO 7886-1</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15 VII</td><td>Cilindro</td><td>NBR ISO 7886-1</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15 VIII</td><td>Êmbolo/ conjunto da haste</td><td>NBR ISO 7886-1</td></tr>
+<tr><td>Capítulo II, Seção I - Art. 15 IX</td><td>Bico</td><td>NBR ISO 7886-1</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15 X</td><td>Desempenho (volume residual e ausência de vazamento de ar e líquido após o êmbolo)</td><td>NBR ISO 7886-1</td></tr>
+</table>
 
 " (NR)
 
 "Tabela 2. Ensaios a serem realizados em seringas hipodérmicas para uso em bomba de seringa.
 
-<table><tr></tr><tr><td rowspan="1" colspan="3"><p>Seringas hipodérmicas para uso em bomba de seringa</p></td></tr><tr><td rowspan="1" colspan="1"><p>Documento de Referência (RDC</p><p>nº03/2011)</p></td><td rowspan="1" colspan="1"><p>Ensaios</p></td><td rowspan="1" colspan="1"><p>Base Normativa</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 16 I</p></td><td rowspan="1" colspan="1"><p>Limpeza</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 16 II</p></td><td rowspan="1" colspan="1"><p>Limites de acidez e alcalinidade</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 16 III</p></td><td rowspan="1" colspan="1"><p>Limites para metais extraíveis</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 16 IV</p></td><td rowspan="1" colspan="1"><p>Lubrificantes</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 16 V</p></td><td rowspan="1" colspan="1"><p>Tolerância da capacidade graduada</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 16 VI</p></td><td rowspan="1" colspan="1"><p>Escala graduada</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 16 VII</p></td><td rowspan="1" colspan="1"><p>Montagem do pistão/haste</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção I - Art. 16 VIII</p></td><td rowspan="1" colspan="1"><p>Bico</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 16 IX</p></td><td rowspan="1" colspan="1"><p>Desempenho</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 16 X</p></td><td rowspan="1" colspan="1"><p>Característica de fluxo</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 16 XI</p></td><td rowspan="1" colspan="1"><p>Conformidade da seringa</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 16 XII</p></td><td rowspan="1" colspan="1"><p>Força de deslocamento da haste</p></td><td rowspan="1" colspan="1"><p>NBR ISO 7886-2</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Seringas hipodérmicas para uso em bomba de seringa</td></tr>
+<tr><td>Documento de Referência (RDC<br>nº03/2011)</td><td>Ensaios</td><td>Base Normativa</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 16 I</td><td>Limpeza</td><td>NBR ISO 7886-2</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 16 II</td><td>Limites de acidez e alcalinidade</td><td>NBR ISO 7886-2</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 16 III</td><td>Limites para metais extraíveis</td><td>NBR ISO 7886-2</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 16 IV</td><td>Lubrificantes</td><td>NBR ISO 7886-2</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 16 V</td><td>Tolerância da capacidade graduada</td><td>NBR ISO 7886-2</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 16 VI</td><td>Escala graduada</td><td>NBR ISO 7886-2</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 16 VII</td><td>Montagem do pistão/haste</td><td>NBR ISO 7886-2</td></tr>
+<tr><td>Capítulo II, Seção I - Art. 16 VIII</td><td>Bico</td><td>NBR ISO 7886-2</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 16 IX</td><td>Desempenho</td><td>NBR ISO 7886-2</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 16 X</td><td>Característica de fluxo</td><td>NBR ISO 7886-2</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 16 XI</td><td>Conformidade da seringa</td><td>NBR ISO 7886-2</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 16 XII</td><td>Força de deslocamento da haste</td><td>NBR ISO 7886-2</td></tr>
+</table>
 
 "(NR)
 
 "Tabela 3. Ensaios a serem realizados em seringas hipodérmicas, com ou sem agulhas, para insulina.
 
-<table><tr></tr><tr><td rowspan="1" colspan="3"><p>Seringas hipodérmicas, com ou sem agulhas, para insulina</p></td></tr><tr><td rowspan="1" colspan="1"><p>Documento de Referência (RDC nº03/2011)</p></td><td rowspan="1" colspan="1"><p>Ensaios</p></td><td rowspan="1" colspan="1"><p>Base</p><p>Normativa</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15-A I</p></td><td rowspan="1" colspan="1"><p>Matéria estranha (Geral)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8537</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15-A II</p></td><td rowspan="1" colspan="1"><p>Matéria estranha (limites para metais extraíveis e limites para acidez ou alcalinidade)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8537</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15-A III</p></td><td rowspan="1" colspan="1"><p>Lubrificação</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8537</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15-A IV</p></td><td rowspan="1" colspan="1"><p>Tamanhos de seringas e escalas graduadas (Geral)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8537</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15-A V</p></td><td rowspan="1" colspan="1"><p>Tamanhos de seringas e escalas graduadas (tolerância para capacidade graduada)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8537</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15-A VI</p></td><td rowspan="1" colspan="1"><p>Tamanhos de seringas e escalas graduadas (linhas de graduação)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8537</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15-A VII</p></td><td rowspan="1" colspan="1"><p>Tamanhos de seringas e escalas graduadas (numeração da escala)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8537</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15-A VIII</p></td><td rowspan="1" colspan="1"><p>Tamanhos de seringas e escalas graduadas (comprimento mínimo da escala)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8537</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15-A IX</p></td><td rowspan="1" colspan="1"><p>Dimensões (cilindro e flange)</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8537</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15-A X</p></td><td rowspan="1" colspan="1"><p>Haste/êmbolo</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8537</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15-A XI</p></td><td rowspan="1" colspan="1"><p>Bico</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8537</p></td></tr><tr><td rowspan="1" colspan="1"><p>Capítulo II, Seção II - Art. 15-A XII</p></td><td rowspan="1" colspan="1"><p>Desempenho da seringa montada</p></td><td rowspan="1" colspan="1"><p>NBR ISO 8537</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Seringas hipodérmicas, com ou sem agulhas, para insulina</td></tr>
+<tr><td>Documento de Referência (RDC nº03/2011)</td><td>Ensaios</td><td>Base<br>Normativa</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15-A I</td><td>Matéria estranha (Geral)</td><td>NBR ISO 8537</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15-A II</td><td>Matéria estranha (limites para metais extraíveis e limites para acidez ou alcalinidade)</td><td>NBR ISO 8537</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15-A III</td><td>Lubrificação</td><td>NBR ISO 8537</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15-A IV</td><td>Tamanhos de seringas e escalas graduadas (Geral)</td><td>NBR ISO 8537</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15-A V</td><td>Tamanhos de seringas e escalas graduadas (tolerância para capacidade graduada)</td><td>NBR ISO 8537</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15-A VI</td><td>Tamanhos de seringas e escalas graduadas (linhas de graduação)</td><td>NBR ISO 8537</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15-A VII</td><td>Tamanhos de seringas e escalas graduadas (numeração da escala)</td><td>NBR ISO 8537</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15-A VIII</td><td>Tamanhos de seringas e escalas graduadas (comprimento mínimo da escala)</td><td>NBR ISO 8537</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15-A IX</td><td>Dimensões (cilindro e flange)</td><td>NBR ISO 8537</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15-A X</td><td>Haste/êmbolo</td><td>NBR ISO 8537</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15-A XI</td><td>Bico</td><td>NBR ISO 8537</td></tr>
+<tr><td>Capítulo II, Seção II - Art. 15-A XII</td><td>Desempenho da seringa montada</td><td>NBR ISO 8537</td></tr>
+</table>
 
 " (NR) 6.1.1.4.1.4 .........................................................
 

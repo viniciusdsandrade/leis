@@ -23,7 +23,13 @@ O Presidente do Conselho Deliberativo do Fundo de Amparo ao Trabalhador - CODEFA
 
 **Art. 1º** Autorizar o remanejamento dos saldos de recursos orçamentários e financeiros da Ação 2000 - Administração da Unidade do Programa 0032 - Programa de Gestão e Manutenção do Poder Executivo para a Ação 4741 - Cadastros Públicos e Sistemas de Integração das Ações de Trabalho e Emprego do Programa 2213 - Modernização Trabalhista e Trabalho Digno, conforme apresentado no quadro abaixo:
 
-<table><tr></tr><tr><td><p>Ação</p></td><td><p>Dotação atual (R$)</p></td><td><p>PO</p></td><td><p>ND</p></td><td><p>Fonte</p></td><td><p>Suplementação (R$)</p></td><td><p>Cancelamento (R$)</p></td></tr><tr><td><p>2000</p></td><td><p>41.863.517,00</p></td><td><p>0001</p></td><td><p>33.90</p></td><td><p>180</p></td><td></td><td><p>14.600.000,00</p></td></tr><tr><td><p>2000</p></td><td><p>15.557.099,00</p></td><td><p>0001</p></td><td><p>44.90</p></td><td><p>180</p></td><td></td><td><p>13.460.944,56</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>4741</p></td><td><p>117.051.280,00</p></td><td><p>0001</p></td><td><p>33.90</p></td><td><p>180</p></td><td><p>26.600.000,00</p></td><td></td></tr><tr><td><p>4741</p></td><td><p>2.380.466,00</p></td><td><p>0001</p></td><td><p>44.90</p></td><td><p>180</p></td><td><p>1.460.944,56</p></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td><p>TOTAL</p></td><td><p>28.060.944,56</p></td><td><p>28.060.944,56</p></td></tr></table>
+| Ação | Dotação atual (R$) | PO | ND | Fonte | Suplementação (R$) | Cancelamento (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2000 | 41.863.517,00 | 0001 | 33.90 | 180 |  | 14.600.000,00 |
+| 2000 | 15.557.099,00 | 0001 | 44.90 | 180 |  | 13.460.944,56 |
+| 4741 | 117.051.280,00 | 0001 | 33.90 | 180 | 26.600.000,00 |  |
+| 4741 | 2.380.466,00 | 0001 | 44.90 | 180 | 1.460.944,56 |  |
+|  |  |  |  | TOTAL | 28.060.944,56 | 28.060.944,56 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

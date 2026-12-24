@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>210140</p></td>      <td rowspan="1" colspan="1"><p>BALSAS</p></td>      <td rowspan="1" colspan="1"><p>CENTRO DE HEMODIALISE DE BALSAS</p></td>      <td rowspan="1" colspan="1"><p>0675628</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>172285</p></td>      <td rowspan="1" colspan="1"><p>15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE</p><p>15.06- ATENÇÃO ESPECIALIZADA EM DRC NOS ESTÁGIOS 4 E 5 PRÉ-DIALÍTICO</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | 210140 | BALSAS | CENTRO DE HEMODIALISE DE BALSAS | 0675628 | ESTADUAL | 172285 | 15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE<br>15.06- ATENÇÃO ESPECIALIZADA EM DRC NOS ESTÁGIOS 4 E 5 PRÉ-DIALÍTICO |

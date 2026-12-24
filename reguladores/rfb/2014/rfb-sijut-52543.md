@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52543/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52543/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52543"
-sha256_texto: "f9511a6cfad649d56540bf2d6065433e44d1d4cdf049e009c12ca1e6ade5944c"
+sha256_texto: "5b4528faa357d12860c1adbfa73b3d192d5c833ca91169016927d92d44d83e36"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 56, de 16 de maio de 2014
@@ -25,7 +25,16 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 **Art. 1º** Fica autorizado o fornecimento de 4.500 (quatro mil e quinhentos) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Patritti SA, localizado em Alcorta 30 , 4º piso, oficina 3 (8300) – Neuquen – Argentina:
 
-<table>   <tr>    <td>    <p>Descrição do Produto</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Capacidade</p>    </td>    <td>    <p>Safra</p>    </td>    <td>    <p>Graduação Alcoólica</p>    </td>    <td>    <p>Unidades Importadas</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Cabernet Sauvignon-Malbec</p>    </td>    <td>    <p>Lassia</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>13,8%</p>    </td>    <td>    <p>1.200</p>    </td>   </tr>   <tr>    <td>    <p>Vinho  Tinto    Seco Fino Malbec</p>    </td>    <td>    <p>Lassia</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>13,9%</p>    </td>    <td>    <p>600</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Pinot Noir</p>    </td>    <td>    <p>Lassia</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>13,8%</p>    </td>    <td>    <p>600</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Fino Chardonnay</p>    </td>    <td>    <p>Primogenito</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2013</p>    </td>    <td>    <p>13,7%</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Blend</p>    </td>    <td>    <p>Primogenito</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2009</p>    </td>    <td>    <p>13,9%</p>    </td>    <td>    <p>120</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Malbec</p>    </td>    <td>    <p>Primogenito</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2009</p>    </td>    <td>    <p>13,9%</p>    </td>    <td>    <p>600</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Merlot</p>    </td>    <td>    <p>Primogenito</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2012</p>    </td>    <td>    <p>14%</p>    </td>    <td>    <p>900</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Pinot Noir</p>    </td>    <td>    <p>Primogenito</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2012</p>    </td>    <td>    <p>13,9%</p>    </td>    <td>    <p>180</p>    </td>   </tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Tinto Seco Fino Cabernet Sauvignon-Malbec | Lassia | 750 ml | 2011 | 13,8% | 1.200 |
+| Vinho Tinto Seco Fino Malbec | Lassia | 750 ml | 2011 | 13,9% | 600 |
+| Vinho Tinto Seco Fino Pinot Noir | Lassia | 750 ml | 2011 | 13,8% | 600 |
+| Vinho Branco Seco Fino Chardonnay | Primogenito | 750 ml | 2013 | 13,7% | 300 |
+| Vinho Tinto Seco Fino Blend | Primogenito | 750 ml | 2009 | 13,9% | 120 |
+| Vinho Tinto Seco Fino Malbec | Primogenito | 750 ml | 2009 | 13,9% | 600 |
+| Vinho Tinto Seco Fino Merlot | Primogenito | 750 ml | 2012 | 14% | 900 |
+| Vinho Tinto Seco Fino Pinot Noir | Primogenito | 750 ml | 2012 | 13,9% | 180 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

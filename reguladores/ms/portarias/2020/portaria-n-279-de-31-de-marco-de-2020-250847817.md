@@ -35,7 +35,9 @@ RIM: 24.08
 
 RONDÔNIA
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 13 RO 02</p></td></tr><tr><td><p>VIII - membro: Themis Borche da Silva, clínica geral, CRM 3704.</p></td></tr></table>
+Nº do SNT 1 01 13 RO 02
+
+VIII - membro: Themis Borche da Silva, clínica geral, CRM 3704.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

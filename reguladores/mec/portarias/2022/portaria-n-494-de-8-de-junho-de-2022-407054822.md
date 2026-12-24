@@ -23,31 +23,68 @@ O DIRETOR-GERAL DO CENTRO FEDERAL DE EDUCAÇÃO TECNOLÓGICA CELSO SUCKOW DA FON
 
 ITAGUAÍ - EDUCAÇÃO FÍSICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>RESULTADO<strong>FINAL</strong></p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MILLER PEREIRA GUIMARÃES</p></td>      <td rowspan="1" colspan="1"><p>7,33</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARINA RODRIGUES BERTONI</p></td>      <td rowspan="1" colspan="1"><p>6,87</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| **NOME** | RESULTADO**FINAL** | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| MILLER PEREIRA GUIMARÃES | 7,33 | 1º COLOCADO |
+| MARINA RODRIGUES BERTONI | 6,87 | 2º COLOCADO |
 
 ITAGUAÍ - ENGENHARIA MECÂNICA (Materiais e Metalurgia)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FABIO DA COSTA GARCIA FILHO</p></td>      <td rowspan="1" colspan="1"><p>5,72</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LÍVIO DE CARVALHO VALERIANO</p></td>      <td rowspan="1" colspan="1"><p>5,66</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ARTHUR ADEODATO</p></td>      <td rowspan="1" colspan="1"><p>5,34</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PEDRO IVO GUIMARÃES DE VASCONCELLOS</p></td>      <td rowspan="1" colspan="1"><p>4,94</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| FABIO DA COSTA GARCIA FILHO | 5,72 | 1º COLOCADO |
+| LÍVIO DE CARVALHO VALERIANO | 5,66 | 2º COLOCADO |
+| ARTHUR ADEODATO | 5,34 | 3º COLOCADO |
+| PEDRO IVO GUIMARÃES DE VASCONCELLOS | 4,94 | 4º COLOCADO |
 
 ITAGUAÍ - ENGENHARIA MECÂNICA (Ciências Térmicas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ORION FERREIRA PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>8,27</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JEFFERSON GOMES DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>5,08</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JUAN DIEGO DOS SANTOS HERINGER</p></td>      <td rowspan="1" colspan="1"><p>4,33</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VINICIUS SOARES MEDEIROS</p></td>      <td rowspan="1" colspan="1"><p>3,91</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| ORION FERREIRA PINHEIRO | 8,27 | 1º COLOCADO |
+| JEFFERSON GOMES DO NASCIMENTO | 5,08 | 2º COLOCADO |
+| JUAN DIEGO DOS SANTOS HERINGER | 4,33 | 3º COLOCADO |
+| VINICIUS SOARES MEDEIROS | 3,91 | 4º COLOCADO |
 
 ITAGUAÍ - ENGENHARIA ELÉTRICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>THOMAS MOREIRA CAMPELLO</p></td>      <td rowspan="1" colspan="1"><p>8,32</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENAN SILVA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8,25</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HAROLDO MONTEIRO RIBEIRO JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>6,00</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| THOMAS MOREIRA CAMPELLO | 8,32 | 1º COLOCADO |
+| RENAN SILVA SANTOS | 8,25 | 2º COLOCADO |
+| HAROLDO MONTEIRO RIBEIRO JUNIOR | 6,00 | 3º COLOCADO |
 
 ITAGUAÍ - ENGENHARIA ELETRÔNICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>THAIS MARTINS MENDES</p></td>      <td rowspan="1" colspan="1"><p>7,07</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIAGO MOTTA QUIRINO</p></td>      <td rowspan="1" colspan="1"><p>6,97</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>KARINE PAIVA GUIMARAES</p></td>      <td rowspan="1" colspan="1"><p>6,40</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAPHAEL DE SOUZA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>6,30</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FERNANDO AGUSTÍN PAZOS</p></td>      <td rowspan="1" colspan="1"><p>6,20</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JORGE ANGELO MITRIONE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>5,87</p></td>      <td rowspan="1" colspan="1"><p>6º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>THIAGO MONTEIRO TUXI</p></td>      <td rowspan="1" colspan="1"><p>5,77</p></td>      <td rowspan="1" colspan="1"><p>7º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| THAIS MARTINS MENDES | 7,07 | 1º COLOCADO |
+| TIAGO MOTTA QUIRINO | 6,97 | 2º COLOCADO |
+| KARINE PAIVA GUIMARAES | 6,40 | 3º COLOCADO |
+| RAPHAEL DE SOUZA DOS SANTOS | 6,30 | 4º COLOCADO |
+| FERNANDO AGUSTÍN PAZOS | 6,20 | 5º COLOCADO |
+| JORGE ANGELO MITRIONE SOUZA | 5,87 | 6º COLOCADO |
+| THIAGO MONTEIRO TUXI | 5,77 | 7º COLOCADO |
 
 MARIA DA GRAÇA - QUÍMICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DÉBORA RAMOS DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>9,41</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FREDERICO ANDERSON PASSOS SCHOENE</p></td>      <td rowspan="1" colspan="1"><p>8,53</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JÉSSICA DE MELLO MARTINS</p></td>      <td rowspan="1" colspan="1"><p>7,98</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>URBANO LUIZ MARQUES DE PAULA</p></td>      <td rowspan="1" colspan="1"><p>7,87</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTHER SARAIVA AREAS</p></td>      <td rowspan="1" colspan="1"><p>7,70</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAYSA COSTA ALVES</p></td>      <td rowspan="1" colspan="1"><p>6,69</p></td>      <td rowspan="1" colspan="1"><p>6º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| DÉBORA RAMOS DE OLIVEIRA | 9,41 | 1º COLOCADO |
+| FREDERICO ANDERSON PASSOS SCHOENE | 8,53 | 2º COLOCADO |
+| JÉSSICA DE MELLO MARTINS | 7,98 | 3º COLOCADO |
+| URBANO LUIZ MARQUES DE PAULA | 7,87 | 4º COLOCADO |
+| ESTHER SARAIVA AREAS | 7,70 | 5º COLOCADO |
+| MAYSA COSTA ALVES | 6,69 | 6º COLOCADO |
 
 PETRÓPOLIS - QUÍMICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOÉLIA MAYER DA COSTA</p></td>      <td rowspan="1" colspan="1"><p>7,83</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DANIELE LEONEL DA ROCHA</p></td>      <td rowspan="1" colspan="1"><p>7,27</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>WAGNER CAMPOS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,78</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAFAELE MOTTA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,56</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| NOÉLIA MAYER DA COSTA | 7,83 | 1º COLOCADO |
+| DANIELE LEONEL DA ROCHA | 7,27 | 2º COLOCADO |
+| WAGNER CAMPOS DA SILVA | 6,78 | 3º COLOCADO |
+| RAFAELE MOTTA DA SILVA | 6,56 | 4º COLOCADO |
 
 **Art. 2º.** Esta portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

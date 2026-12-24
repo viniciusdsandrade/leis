@@ -41,7 +41,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 16 RJ 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Oftalmo Rio Centro de Micro Cirurgia Ocular LTDA EPP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 07.755.072/0001-98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 5417643</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Pinheiro Guimarães, nº 43, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22.281-080.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 16 RJ 02
+
+I - denominação: Oftalmo Rio Centro de Micro Cirurgia Ocular LTDA EPP
+
+II - CNPJ: 07.755.072/0001-98
+
+III - CNES: 5417643
+
+IV - endereço: Rua Pinheiro Guimarães, nº 43, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22.281-080.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ TRANSPLANTE RENAL: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 15 SP 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Lar São Francisco de Assis na Providência de Deus</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 53.221.255/0051-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2704900</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: São Francisco de Assis, nº 260, Bairro: Cidade Universitária, Bragança Paulista/SP, CEP: 12.916-542.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 15 SP 08
+
+I - denominação: Associação Lar São Francisco de Assis na Providência de Deus
+
+II - CNPJ: 53.221.255/0051-00
+
+III - CNES: 2704900
+
+IV - endereço: São Francisco de Assis, nº 260, Bairro: Cidade Universitária, Bragança Paulista/SP, CEP: 12.916-542.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -59,11 +75,19 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 16 RJ 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável técnico: Marco Antônio Souza de Albuquerque Alves, oftalmologista, CRM 52. 440740 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 16 RJ 04
+
+I - Responsável técnico: Marco Antônio Souza de Albuquerque Alves, oftalmologista, CRM 52. 440740 - RJ.
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 18 PA 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Fernando José Carvalho de Queiroz, oftalmologista, CRM 5133-PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Eduardo Henrique Herbster Gouveia, oftalmologista, CRM 14772-PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Olga Ten Caten Pies, oftalmologista, CRM 12358.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 18 PA 12
+
+I - responsável técnico: Fernando José Carvalho de Queiroz, oftalmologista, CRM 5133-PA;
+
+II - membro: Eduardo Henrique Herbster Gouveia, oftalmologista, CRM 14772-PA;
+
+III - membro: Olga Ten Caten Pies, oftalmologista, CRM 12358.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -71,7 +95,21 @@ TRANSPLANTE DE RIM: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 15 SP 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Marcos Antonio Santana Castro, urologista, CRM 64057 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Celso Lepera, cirurgião geral, CRM 72979 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Denis Wilson Ramos, urologista, CRM 82062 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Nilton Jose de Oliveira, urologista e cirurgião geral, CRM 58832 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: : Rafael Fernandes Gama, urologista e cirurgião geral, CRM 170047-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Alexandre de Toledo Arrebola, nefrologista, CRM 90896 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Thiago Corsi Filiponi, nefrologista e intensivista, CRM 120793 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 15 SP 32
+
+I - responsável técnico: Marcos Antonio Santana Castro, urologista, CRM 64057 - SP;
+
+II - membro: Celso Lepera, cirurgião geral, CRM 72979 - SP;
+
+III - membro: Denis Wilson Ramos, urologista, CRM 82062 - SP;
+
+IV - membro: Nilton Jose de Oliveira, urologista e cirurgião geral, CRM 58832 - SP;
+
+V - membro: : Rafael Fernandes Gama, urologista e cirurgião geral, CRM 170047-SP;
+
+VI - membro: Alexandre de Toledo Arrebola, nefrologista, CRM 90896 - SP;
+
+VII - membro: Thiago Corsi Filiponi, nefrologista e intensivista, CRM 120793 - SP.
 
 **Art. 5º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -31,7 +31,11 @@ Considerando a manifestação favorável da respectiva Secretaria Estadual de Sa
 
 RETIRADA DE ÓRGÃOS E TECIDOS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 71 14 GO 03</p><p>II - membro: Marcus Jasson Loyola Santana Rios, urologista, CRM 6081;</p><p>III - membro: Rogerio Paes Camapum Guedes, urologista, CRM 9602.</p></td></tr></table>
+I - Nº do SNT 1 71 14 GO 03
+
+II - membro: Marcus Jasson Loyola Santana Rios, urologista, CRM 6081;
+
+III - membro: Rogerio Paes Camapum Guedes, urologista, CRM 9602.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.557 SAS/MS, de 3 de outubro de 2017, publicada no Diário Oficial da União nº 192, de 5 de outubro de 2017, Seção 1, página 119, os membros a seguir:
 
@@ -39,11 +43,17 @@ RIM 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 15 RJ 14</p><p>II - membro: Pedro Tulio Monteiro de Castro e Abreu, nefrologista, CRM 52721646;</p><p>III - membro: Jadilson Paulo Oliveira Pereira Junior, nefrologista, CRM 52836419.</p></td></tr></table>
+I - Nº do SNT 1 01 15 RJ 14
+
+II - membro: Pedro Tulio Monteiro de Castro e Abreu, nefrologista, CRM 52721646;
+
+III - membro: Jadilson Paulo Oliveira Pereira Junior, nefrologista, CRM 52836419.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 445 SAS/MS, de 24 de abril de 2018, publicada no Diário Oficial da União nº 83, de 2 de maio de 2018, Seção 1, páginas 136 e 137, o membro a seguir:
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 16 GO 02</p></td></tr><tr><td><p>II - membro: Tálita Gomes de Alvarenga Raya, oftalmologista, CRM 17112.</p></td></tr></table>
+I - Nº do SNT 1 11 16 GO 02
+
+II - membro: Tálita Gomes de Alvarenga Raya, oftalmologista, CRM 17112.
 
 **Art. 4º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65227/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65227/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65227"
-sha256_texto: "8cd65fc59876c5d5998eb8be5d8f167d9f9c66d9719b730737138674d94887d3"
+sha256_texto: "9f09e0d9a63d099eb4f85788b5896b19c310e208504468ea2328f2e27ad55127"
 baixado_em: "2026-10-20"
 ---
 # Portaria RFB nº 828, de 17 de junho de 2015
@@ -31,11 +31,22 @@ Chefes de Equipe
 
 Onde se lê:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Região  			Fiscal</p>  		</td>  		<td>  			<p>Unidades</p>  		</td>  		<td>  			<p>Categoria</p>  		</td>  		<td>  			<p>Cargo/Função</p>  		</td>  		<td>  			<p>Quantidade</p>  		</td>  	</tr>  	<tr>  		<td rowspan="3">  			<p>7ª</p>  		</td>  		<td rowspan="3">  			<p>DRF  			- Campos dos Goytacazes</p>  		</td>  		<td>  			<p>EAC</p>  		</td>  		<td>  			<p>FG-2</p>  		</td>  		<td>  			<p>2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EAT</p>  		</td>  		<td>  			<p>FG-2</p>  		</td>  		<td>  			<p>2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EFI</p>  		</td>  		<td>  			<p>FG-2</p>  		</td>  		<td>  			<p>3</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>Região Fiscal</td><td>Unidades</td><td>Categoria</td><td>Cargo/Função</td><td>Quantidade</td></tr>
+<tr><td rowspan="3">7ª</td><td rowspan="3">DRF - Campos dos Goytacazes</td><td>EAC</td><td>FG-2</td><td>2</td></tr>
+<tr><td>EAT</td><td>FG-2</td><td>2</td></tr>
+<tr><td>EFI</td><td>FG-2</td><td>3</td></tr>
+</table>
 
 Leia-se:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Região  			Fiscal</p>  		</td>  		<td>  			<p>Unidades</p>  		</td>  		<td>  			<p>Categoria</p>  		</td>  		<td>  			<p>Cargo/Função</p>  		</td>  		<td>  			<p>Quantidade</p>  		</td>  	</tr>  	<tr>  		<td rowspan="4">  			<p>7ª</p>  		</td>  		<td rowspan="4">  			<p>DRF  			- Campos dos Goytacazes</p>  		</td>  		<td>  			<p>EAC</p>  		</td>  		<td>  			<p>FG-2</p>  		</td>  		<td>  			<p>2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EAT</p>  		</td>  		<td>  			<p>FG-2</p>  		</td>  		<td>  			<p>2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EFI</p>  		</td>  		<td>  			<p>FG-2</p>  		</td>  		<td>  			<p>2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EAD</p>  		</td>  		<td>  			<p>FG-2</p>  		</td>  		<td>  			<p>1</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>Região Fiscal</td><td>Unidades</td><td>Categoria</td><td>Cargo/Função</td><td>Quantidade</td></tr>
+<tr><td rowspan="4">7ª</td><td rowspan="4">DRF - Campos dos Goytacazes</td><td>EAC</td><td>FG-2</td><td>2</td></tr>
+<tr><td>EAT</td><td>FG-2</td><td>2</td></tr>
+<tr><td>EFI</td><td>FG-2</td><td>2</td></tr>
+<tr><td>EAD</td><td>FG-2</td><td>1</td></tr>
+</table>
 
 **Art. 2º.** Esta Portaria entra em vigor 20 dias após a data de sua publicação.
 

@@ -27,7 +27,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 2: Departamento de Educação - Processo nº 23071.905288/2022-80 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>AMANDA QUIOSSA</p></td>      <td rowspan="1" colspan="1"><p>7,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>FELIPE DIAS DE OLIVEIRA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,88</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | AMANDA QUIOSSA | 7,39 |
+| 2º | FELIPE DIAS DE OLIVEIRA SILVA | 6,88 |
 
 2 - Edital nº 7/2022- GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,7 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 3: Departamento de Farmácia - Processo nº 23071.905580/2022-53 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HÁ CANDIDATOS CLASSIFICADOS</p></td>     </tr>    </tbody>   </table>
+NÃO HÁ CANDIDATOS CLASSIFICADOS
 
 3 - Edital nº 8/2022- GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +46,7 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 4: Departamento de Farmácia - Processo nº 23071.905497/2022-63 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HÁ CANDIDATOS CLASSIFICADOS</p></td>     </tr>    </tbody>   </table>
+NÃO HÁ CANDIDATOS CLASSIFICADOS
 
 4 - Edital nº 10/2022- GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -51,7 +54,11 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 4.1.1 - Seleção nº 6: Departamento de Economia - Processo nº 23071.905972/2022-42 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>EUDÉSIO EDUÍM DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MATEUS UBIRAJARA SILVA SANTANA</p></td>      <td rowspan="1" colspan="1"><p>6,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>FILIPE DE CASTRO VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>6,08</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | EUDÉSIO EDUÍM DA SILVA | 6,87 |
+| 2º | MATEUS UBIRAJARA SILVA SANTANA | 6,74 |
+| 3º | FILIPE DE CASTRO VIEIRA | 6,08 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

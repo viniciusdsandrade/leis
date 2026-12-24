@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72865/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72865/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72865"
-sha256_texto: "1ec1e55f4ee13e5ab42af67431865df2d4828becf954e479db7f83fc389ac25f"
+sha256_texto: "267f1e2b6dfeb5739cc3818a6f8cf2599348ba80329f8f0f457769e77e4a08a8"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 19, de 7 de abril de 2016
@@ -25,7 +25,44 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PIRACICABA – S.P., no uso das atrib
 
 Art. 1~~º~~ INSCRITO NO REGISTRO ESPECIAL, sob n~~º~~ 08125/030, como PRODUTOR/ENGARRAFADOR, o estabelecimento da empresa INDÚSTRIA E COMÉRCIO DE BEBIDAS FORNAZIERO LTDA, CNPJ 62.423.439/0001-84, situado na Rodovia SP 101, s/n~~º~~, Km 58, Sítio São Roque, Bairro Monte Alto, Município de Rafard – S.P., autorizando-o a engarrafar os produtos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>PRODUTO</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana</p>  		</td>  		<td>  			<p>Rafardense  			KM 58</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de Cana Envelhecida</p>  		</td>  		<td>  			<p>Rafardense  			KM 58</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			composta com gengibre</p>  		</td>  		<td>  			<p>Marruá</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			composta com carvalho</p>  		</td>  		<td>  			<p>KM  			58</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			composta com carqueja</p>  		</td>  		<td>  			<p>Mata  			Virgem</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vodca</p>  		</td>  		<td>  			<p>Toroika</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de maçã e amendoim</p>  		</td>  		<td>  			<p>Vinhagrinha</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de maçã e cacau</p>  		</td>  		<td>  			<p>Vinhagrinha</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de maçã e coco</p>  		</td>  		<td>  			<p>Vinhagrinha</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de maçã e jurubeba</p>  		</td>  		<td>  			<p>Vinhagrinha</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de maçã e menta</p>  		</td>  		<td>  			<p>Vinhagrinha</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de maçã e milho verde</p>  		</td>  		<td>  			<p>Vinhagrinha</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de maçã e jurubeba</p>  		</td>  		<td>  			<p>Vinhagrinha</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de maçã e canela</p>  		</td>  		<td>  			<p>Vinhagrinha</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de vinho tinto, maçã, catuaba e guaraná   			</p>  		</td>  		<td>  			<p>Vinhagra</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de maçã e morango</p>  		</td>  		<td>  			<p>San  			Piero</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			fermentado de maçã e ervas aromáticas</p>  		</td>  		<td>  			<p>Cezane</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			composta com carvalho</p>  		</td>  		<td>  			<p>Black  			Baron</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aguardente  			de cana adoçada envelhecida</p>  		</td>  		<td>  			<p>KM  			58</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			alcoólica mista</p>  		</td>  		<td>  			<p>Baião  			de Dois</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			alcoólica mista</p>  		</td>  		<td>  			<p>X  			Flavors - maracujá</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			alcoólica mista</p>  		</td>  		<td>  			<p>X  			Flavors - limão</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			alcoólica mista</p>  		</td>  		<td>  			<p>X  			Flavors – frutas vermelhas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			alcoólica mista</p>  		</td>  		<td>  			<p>X  			Flavors - melão</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			alcoólica mista</p>  		</td>  		<td>  			<p>X  			Flavors – maçã verde</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			alcoólica mista</p>  		</td>  		<td>  			<p>Anfybio</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida</p>  		</td>  		<td>  			<p>X  			Flavors - lemon</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida</p>  		</td>  		<td>  			<p>X  			Flavors - apple</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida</p>  		</td>  		<td>  			<p>X  			Flavors – red fruit</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida</p>  		</td>  		<td>  			<p>X  			Flavors – melon</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vodca</p>  		</td>  		<td>  			<p>Vody</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			alcoólica mista</p>  		</td>  		<td>  			<p>Vody  			Yellow Mix</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			alcoólica mista</p>  		</td>  		<td>  			<p>Vody  			Green Mix</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			alcoólica mista</p>  		</td>  		<td>  			<p>Vody  			Red Mix</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aperitivo</p>  		</td>  		<td>  			<p>Black  			Baron</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Saquê</p>  		</td>  		<td>  			<p>Jurojin</p>  		</td>  	</tr>  </table>
+| PRODUTO | MARCA COMERCIAL |
+| --- | --- |
+| Aguardente de Cana | Rafardense KM 58 |
+| Aguardente de Cana Envelhecida | Rafardense KM 58 |
+| Aguardente composta com gengibre | Marruá |
+| Aguardente composta com carvalho | KM 58 |
+| Aguardente composta com carqueja | Mata Virgem |
+| Vodca | Toroika |
+| Coquetel de maçã e amendoim | Vinhagrinha |
+| Coquetel de maçã e cacau | Vinhagrinha |
+| Coquetel de maçã e coco | Vinhagrinha |
+| Coquetel de maçã e jurubeba | Vinhagrinha |
+| Coquetel de maçã e menta | Vinhagrinha |
+| Coquetel de maçã e milho verde | Vinhagrinha |
+| Coquetel de maçã e jurubeba | Vinhagrinha |
+| Coquetel de maçã e canela | Vinhagrinha |
+| Coquetel de vinho tinto, maçã, catuaba e guaraná | Vinhagra |
+| Coquetel de maçã e morango | San Piero |
+| Coquetel fermentado de maçã e ervas aromáticas | Cezane |
+| Aguardente composta com carvalho | Black Baron |
+| Aguardente de cana adoçada envelhecida | KM 58 |
+| Bebida alcoólica mista | Baião de Dois |
+| Bebida alcoólica mista | X Flavors - maracujá |
+| Bebida alcoólica mista | X Flavors - limão |
+| Bebida alcoólica mista | X Flavors – frutas vermelhas |
+| Bebida alcoólica mista | X Flavors - melão |
+| Bebida alcoólica mista | X Flavors – maçã verde |
+| Bebida alcoólica mista | Anfybio |
+| Batida | X Flavors - lemon |
+| Batida | X Flavors - apple |
+| Batida | X Flavors – red fruit |
+| Batida | X Flavors – melon |
+| Vodca | Vody |
+| Bebida alcoólica mista | Vody Yellow Mix |
+| Bebida alcoólica mista | Vody Green Mix |
+| Bebida alcoólica mista | Vody Red Mix |
+| Aperitivo | Black Baron |
+| Saquê | Jurojin |
 
 Art. 2~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União e cancela o ADE n~~º~~ 08125/008, de 26 de fevereiro de 2015.
 

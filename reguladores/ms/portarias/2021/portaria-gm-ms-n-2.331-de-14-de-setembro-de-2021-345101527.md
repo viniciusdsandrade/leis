@@ -37,4 +37,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 CENTRO DE ESPECIALIDADES ODONTOLÓGICAS DESCREDENCIADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE CEO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420820</p></td>      <td rowspan="1" colspan="1"><p>ITAJAÍ</p></td>      <td rowspan="1" colspan="1"><p>5150248</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | TIPO DE CEO | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| SC | 420820 | ITAJAÍ | 5150248 | 2 | MUNICIPAL |

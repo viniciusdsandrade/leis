@@ -35,7 +35,9 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: SERGIPE</p><p>Processo nº 50000.032676/2023-35</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: SERGIPE
+
+Processo nº 50000.032676/2023-35
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
@@ -43,8 +45,19 @@ Relação de Empreendimentos
 
 Programa de Conservação e Manutenção da Rede Estadual de Rodovias
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Rodovias</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diversas</p></td>      <td rowspan="1" colspan="1"><p>Serviço de manutenção (conservação/recuperação) preventiva e corretiva nas Rodovias Estaduais pavimentadas (2.319,83 km) e não pavimentada (2.882,46 km)</p></td>      <td rowspan="1" colspan="1"><p>5.404.802,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>5.404.802,89</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Rodovias</td><td>Trecho</td><td>Valor (R$)</td></tr>
+<tr><td>1</td><td>Diversas</td><td>Serviço de manutenção (conservação/recuperação) preventiva e corretiva nas Rodovias Estaduais pavimentadas (2.319,83 km) e não pavimentada (2.882,46 km)</td><td>5.404.802,89</td></tr>
+<tr><td colspan="3">Total do Programa</td><td>5.404.802,89</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de manutenção (conservação/</p><p>recuperação) preventiva e corretiva nas Rodovias Estaduais pavimentadas (2.319,83 km) e não pavimentada (2.882,46 km)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1.801.600,96</p></td>      <td rowspan="1" colspan="1"><p>1.801.600,96</p></td>      <td rowspan="1" colspan="1"><p>1.801.600,96</p></td>      <td rowspan="1" colspan="1"><p>5.404.802,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total da Unidade da Federação</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1.801.600,96</p></td>      <td rowspan="1" colspan="1"><p>1.801.600,96</p></td>      <td rowspan="1" colspan="1"><p>1.801.600,96</p></td>      <td rowspan="1" colspan="1"><p>5.404.802,89</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Discriminação</td><td colspan="4">Trimestre</td><td>Total (R$)</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Serviço de manutenção (conservação/<br>recuperação) preventiva e corretiva nas Rodovias Estaduais pavimentadas (2.319,83 km) e não pavimentada (2.882,46 km)</td><td>-</td><td>1.801.600,96</td><td>1.801.600,96</td><td>1.801.600,96</td><td>5.404.802,89</td></tr>
+<tr><td>Total da Unidade da Federação</td><td>-</td><td>1.801.600,96</td><td>1.801.600,96</td><td>1.801.600,96</td><td>5.404.802,89</td></tr>
+</table>

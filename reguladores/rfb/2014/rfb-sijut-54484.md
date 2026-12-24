@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54484/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54484/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54484"
-sha256_texto: "bfb8c2db87db35524080188a7e590e3a57e1147507f2396138b4f96e318061bd"
+sha256_texto: "0e5516f3182ab51094d1a43a91befddb5cf357f3b660250d932e05acf65a1129"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 152, de 25 de julho de 2014
@@ -25,6 +25,9 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1\. Autorizar o fornecimento de 8.640(oito mil, seiscentos e quarenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, à empresa INTERNATIONAL COMMERCE RECIFE S/A., CNPJ n.º 04.665.157/0001-97, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob o n.º 04101/060, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de  Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GRAND  			MACNISH</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40GL, idade até 8 anos</p>  		</td>  		<td>  			<p>6.240</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LAUDER'S  			SCOTCH</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40GL, idade até 8 anos</p>  		</td>  		<td>  			<p>2.400</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GRAND MACNISH | Caixas de 12 garrafas de 1.000 ml, 40GL, idade até 8 anos | 6.240 |
+| LAUDER'S SCOTCH | Caixas de 12 garrafas de 1.000 ml, 40GL, idade até 8 anos | 2.400 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

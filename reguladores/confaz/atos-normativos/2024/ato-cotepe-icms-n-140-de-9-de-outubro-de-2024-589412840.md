@@ -33,7 +33,11 @@ I - o item 41 do campo referente ao Estado de Goiás:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41.</p></td>      <td rowspan="1" colspan="1"><p>PASSAREDO TRANSPORTES AEREOS S.A.</p><p>CNPJ: 00.512.777/0012-98</p><p>IE: 10.298.549-9</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">GOIÁS</td></tr>
+<tr><td>41.</td><td>PASSAREDO TRANSPORTES AEREOS S.A.<br>CNPJ: 00.512.777/0012-98<br>IE: 10.298.549-9</td></tr>
+</table>
 
 ";
 
@@ -41,7 +45,11 @@ II - o item 33 do campo referente ao Estado do Paraná:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PARANÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33.</p></td>      <td rowspan="1" colspan="1"><p>WS ENGENHARIA E MANUTENÇÃO DE AERONAVES LTDA</p><p>CNPJ: 01.976.365/0001-19</p><p>IE: 90209930-11</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PARANÁ</td></tr>
+<tr><td>33.</td><td>WS ENGENHARIA E MANUTENÇÃO DE AERONAVES LTDA<br>CNPJ: 01.976.365/0001-19<br>IE: 90209930-11</td></tr>
+</table>
 
 ";
 
@@ -49,7 +57,12 @@ III - os itens 209 e 266 do campo referente ao Estado de São Paulo:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>209.</p></td>      <td rowspan="1" colspan="1"><p>HANGAR BRAVO MANUTENCAO, IMPORTACAO E EXPORTACAO DE AERONAVES LTDA</p><p>CNPJ: 17.210.856/0001-94</p><p>IE: 407.692.295.117</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>266.</p></td>      <td rowspan="1" colspan="1"><p>4 WIND ASSESSORIA AERONAUTICA LTDA</p><p>CNPJ: 11.919.655/0001-84</p><p>IE: 122.864.649.118</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>209.</td><td>HANGAR BRAVO MANUTENCAO, IMPORTACAO E EXPORTACAO DE AERONAVES LTDA<br>CNPJ: 17.210.856/0001-94<br>IE: 407.692.295.117</td></tr>
+<tr><td>266.</td><td>4 WIND ASSESSORIA AERONAUTICA LTDA<br>CNPJ: 11.919.655/0001-84<br>IE: 122.864.649.118</td></tr>
+</table>
 
 ".
 
@@ -67,4 +80,31 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>AMAZONAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27.</p></td>      <td rowspan="1" colspan="1"><p>APUI TAXI AEREO S/A</p><p>CNPJ: 01.341.740/0001-54</p><p>IE: 041090098</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>88.</p></td>      <td rowspan="1" colspan="1"><p>BMD COMERCIO E IMPORTACAO LTDA</p><p>CNPJ: 26.239.382/0001-02</p><p>IE: 106727192</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>89.</p></td>      <td rowspan="1" colspan="1"><p>OTON PARTS MECANICA E MANUTENÇAO EM AERONAVES LTDA</p><p>CNPJ: 27.682.000/0001-75</p><p>IE: 106916297</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>MARANHÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12.</p></td>      <td rowspan="1" colspan="1"><p>CLAUDIO AEROPECAS E MANUTENCAO AERONAUTICA LTDA</p><p>CNPJ: 11.366.470/0006-02</p><p>IE: 12858631-1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>MATO GROSSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46.</p></td>      <td rowspan="1" colspan="1"><p>AMERICA SUL MATERIAIS AERONAUTICOS LTDA</p><p>CNPJ: 94.121.803/0004-90</p><p>IE: 14.051.958-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PARANÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>77.</p></td>      <td rowspan="1" colspan="1"><p>GR DRILL COMERCIO E INDUSTRIA DE FERRAMENTAS LTDA</p><p>CNPJ: 09.019.152/0001-00</p><p>IE: 90416218-31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>78.</p></td>      <td rowspan="1" colspan="1"><p>SEGER COMERCIAL IMPORTADORA E EXPORTADORA S.A.</p><p>CNPJ: 04.287.754/0002-06</p><p>IE: 90.473.307-58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>79.</p></td>      <td rowspan="1" colspan="1"><p>WS ENGENHARIA E MANUTENÇÃO DE AERONAVES LTDA</p><p>CNPJ: 01.976.365/0014-33</p><p>IE: 90992511-80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>121.</p></td>      <td rowspan="1" colspan="1"><p>BRISTOW TAXI AEREO S.A.</p><p>CNPJ: 15.209.117/0015-52</p><p>IE: 12885156</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>122.</p></td>      <td rowspan="1" colspan="1"><p>NW DRONES COMERCIO E MANUTENCAO DE DRONES LTDA</p><p>CNPJ: 32.907.435/0006-15</p><p>IE: 14.462.988</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>91.</p></td>      <td rowspan="1" colspan="1"><p>ONE SOLUCOES EM NEGOCIOS INTERNACIONAIS LTDA</p><p>CNPJ: 33.832.118/0001-35</p><p>IE: 262.486.652</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>92.</p></td>      <td rowspan="1" colspan="1"><p>REGO-FIX BRASIL COMERCIO DE PECAS E EQUIPAMENTOS INDUSTRIAIS LTDA</p><p>CNPJ: 35.806.407/0001-95</p><p>IE: 260356816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>728.</p></td>      <td rowspan="1" colspan="1"><p>AERO CONCEPTS - AEROESPACIAL, INDUSTRIAL E DEFESA LTDA.</p><p>CNPJ: 23.995.416/0002-73</p><p>IE: 125.380.094.115</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>729.</p></td>      <td rowspan="1" colspan="1"><p>EJ MANUTENÇÃO DE AERONAVES LTDA</p><p>CNPJ: 19.149.518/0001-10</p><p>IE: 375.165.871.114</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>730.</p></td>      <td rowspan="1" colspan="1"><p>EMBRAER S.A.</p><p>CNPJ: 07.689.002/0029-80</p><p>IE: 234.192.474.117</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>731.</p></td>      <td rowspan="1" colspan="1"><p>EMBRAER S.A.</p><p>CNPJ: 07.689.002/0030-13</p><p>IE: 132.651.160.116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>732.</p></td>      <td rowspan="1" colspan="1"><p>EVE SOLUCOES DE MOBILIDADE AEREA URBANA LTDA</p><p>CNPJ: 42.128.214/0003-50</p><p>IE: 688.746.106.110</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">AMAZONAS</td></tr>
+<tr><td>27.</td><td>APUI TAXI AEREO S/A<br>CNPJ: 01.341.740/0001-54<br>IE: 041090098</td></tr>
+<tr><td colspan="2">GOIÁS</td></tr>
+<tr><td>88.</td><td>BMD COMERCIO E IMPORTACAO LTDA<br>CNPJ: 26.239.382/0001-02<br>IE: 106727192</td></tr>
+<tr><td>89.</td><td>OTON PARTS MECANICA E MANUTENÇAO EM AERONAVES LTDA<br>CNPJ: 27.682.000/0001-75<br>IE: 106916297</td></tr>
+<tr><td colspan="2">MARANHÃO</td></tr>
+<tr><td>12.</td><td>CLAUDIO AEROPECAS E MANUTENCAO AERONAUTICA LTDA<br>CNPJ: 11.366.470/0006-02<br>IE: 12858631-1</td></tr>
+<tr><td colspan="2">MATO GROSSO</td></tr>
+<tr><td>46.</td><td>AMERICA SUL MATERIAIS AERONAUTICOS LTDA<br>CNPJ: 94.121.803/0004-90<br>IE: 14.051.958-0</td></tr>
+<tr><td colspan="2">PARANÁ</td></tr>
+<tr><td>77.</td><td>GR DRILL COMERCIO E INDUSTRIA DE FERRAMENTAS LTDA<br>CNPJ: 09.019.152/0001-00<br>IE: 90416218-31</td></tr>
+<tr><td>78.</td><td>SEGER COMERCIAL IMPORTADORA E EXPORTADORA S.A.<br>CNPJ: 04.287.754/0002-06<br>IE: 90.473.307-58</td></tr>
+<tr><td>79.</td><td>WS ENGENHARIA E MANUTENÇÃO DE AERONAVES LTDA<br>CNPJ: 01.976.365/0014-33<br>IE: 90992511-80</td></tr>
+<tr><td colspan="2">RIO DE JANEIRO</td></tr>
+<tr><td>121.</td><td>BRISTOW TAXI AEREO S.A.<br>CNPJ: 15.209.117/0015-52<br>IE: 12885156</td></tr>
+<tr><td>122.</td><td>NW DRONES COMERCIO E MANUTENCAO DE DRONES LTDA<br>CNPJ: 32.907.435/0006-15<br>IE: 14.462.988</td></tr>
+<tr><td colspan="2">SANTA CATARINA</td></tr>
+<tr><td>91.</td><td>ONE SOLUCOES EM NEGOCIOS INTERNACIONAIS LTDA<br>CNPJ: 33.832.118/0001-35<br>IE: 262.486.652</td></tr>
+<tr><td>92.</td><td>REGO-FIX BRASIL COMERCIO DE PECAS E EQUIPAMENTOS INDUSTRIAIS LTDA<br>CNPJ: 35.806.407/0001-95<br>IE: 260356816</td></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>728.</td><td>AERO CONCEPTS - AEROESPACIAL, INDUSTRIAL E DEFESA LTDA.<br>CNPJ: 23.995.416/0002-73<br>IE: 125.380.094.115</td></tr>
+<tr><td>729.</td><td>EJ MANUTENÇÃO DE AERONAVES LTDA<br>CNPJ: 19.149.518/0001-10<br>IE: 375.165.871.114</td></tr>
+<tr><td>730.</td><td>EMBRAER S.A.<br>CNPJ: 07.689.002/0029-80<br>IE: 234.192.474.117</td></tr>
+<tr><td>731.</td><td>EMBRAER S.A.<br>CNPJ: 07.689.002/0030-13<br>IE: 132.651.160.116</td></tr>
+<tr><td>732.</td><td>EVE SOLUCOES DE MOBILIDADE AEREA URBANA LTDA<br>CNPJ: 42.128.214/0003-50<br>IE: 688.746.106.110</td></tr>
+</table>

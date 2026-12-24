@@ -27,11 +27,25 @@ Considerando a solicitação enviada através do Ofício G.S. n° 5.452/2018, de
 
 **Art. 1º** Ficam encerradas as habilitações do estabelecimento HC FAMEMA Unidade Materno Infantil (CNES 2025523), na competência 11/2018, conforme se segue:
 
-<table><tr></tr><tr><td><p>Estabelecimento</p></td><td><p>Cód. habilitação</p></td><td><p>Descrição da habilitação</p></td></tr><tr><td><p>HC FAMEMA Unidade Materno Infantil (CNES 2025523)</p></td><td><p>14.04</p></td><td><p>HOSPITAL AMIGO DA CRIANCA</p></td></tr><tr><td></td><td><p>14.14</p></td><td><p>ATENÇÃO HOSPITALAR DE REFERÊNCIA À GESTAÇÃO DE ALTO RISCO TIPO II</p></td></tr><tr><td></td><td><p>22.01</p></td><td><p>CENTRO DE REFERENCIA DE REABILITACAO EM MEDICINA FISICA</p></td></tr><tr><td></td><td><p>26.03</p></td><td><p>UTI II PEDIATRICA</p></td></tr><tr><td></td><td><p>26.10</p></td><td><p>UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II</p></td></tr><tr><td></td><td><p>28.02</p></td><td><p>UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO)</p></td></tr></table>
+| Estabelecimento | Cód. habilitação | Descrição da habilitação |
+| --- | --- | --- |
+| HC FAMEMA Unidade Materno Infantil (CNES 2025523) | 14.04 | HOSPITAL AMIGO DA CRIANCA |
+|  | 14.14 | ATENÇÃO HOSPITALAR DE REFERÊNCIA À GESTAÇÃO DE ALTO RISCO TIPO II |
+|  | 22.01 | CENTRO DE REFERENCIA DE REABILITACAO EM MEDICINA FISICA |
+|  | 26.03 | UTI II PEDIATRICA |
+|  | 26.10 | UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II |
+|  | 28.02 | UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO) |
 
 **Art. 2º** Ficam incluídas as habilitações no estabelecimento HC FAMEMA Hospital Clínico Cirúrgico (CNES 2025507), a partir da competência 12/2018, conforme se segue:
 
-<table><tr></tr><tr><td><p>Estabelecimento</p></td><td><p>Cód. habilitação</p></td><td><p>Descrição da habilitação</p></td></tr><tr><td><p>HC FAMEMA Hospital Clínico Cirúrgico (CNES 2025507)</p></td><td><p>14.04</p></td><td><p>HOSPITAL AMIGO DA CRIANCA</p></td></tr><tr><td></td><td><p>14.14</p></td><td><p>ATENÇÃO HOSPITALAR DE REFERÊNCIA À GESTAÇÃO DE ALTO RISCO TIPO II</p></td></tr><tr><td></td><td><p>22.01</p></td><td><p>CENTRO DE REFERENCIA DE REABILITACAO EM MEDICINA FISICA</p></td></tr><tr><td></td><td><p>26.03</p></td><td><p>UTI II PEDIATRICA</p></td></tr><tr><td></td><td><p>26.10</p></td><td><p>UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II</p></td></tr><tr><td></td><td><p>28.02</p></td><td><p>UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO)</p></td></tr></table>
+| Estabelecimento | Cód. habilitação | Descrição da habilitação |
+| --- | --- | --- |
+| HC FAMEMA Hospital Clínico Cirúrgico (CNES 2025507) | 14.04 | HOSPITAL AMIGO DA CRIANCA |
+|  | 14.14 | ATENÇÃO HOSPITALAR DE REFERÊNCIA À GESTAÇÃO DE ALTO RISCO TIPO II |
+|  | 22.01 | CENTRO DE REFERENCIA DE REABILITACAO EM MEDICINA FISICA |
+|  | 26.03 | UTI II PEDIATRICA |
+|  | 26.10 | UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II |
+|  | 28.02 | UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO) |
 
 **Art. 3°** Cabe à Coordenação-Geral dos Sistemas de Informação do Departamento de Regulação, Avaliação e Controle de Sistemas (CGSI/DRAC/SAS/MS), como gestora do CNES, realizar as adequações necessárias ao cumprimento desta Portaria.
 

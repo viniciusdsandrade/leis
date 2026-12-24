@@ -49,4 +49,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>211130</p></td>      <td rowspan="1" colspan="1"><p>SÃO LUÍS</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DE ONCOLOGIA DO MARANHAO DR TARQUINIO LOPES FILHO</p></td>      <td rowspan="1" colspan="1"><p>2646536</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>188546</p></td>      <td rowspan="1" colspan="1"><p>23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL</p><p></p><p>23.04 - ENTERAL E PARENTERAL</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | 211130 | SÃO LUÍS | HOSPITAL DE ONCOLOGIA DO MARANHAO DR TARQUINIO LOPES FILHO | 2646536 | ESTADUAL | 188546 | 23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL<br>23.04 - ENTERAL E PARENTERAL |

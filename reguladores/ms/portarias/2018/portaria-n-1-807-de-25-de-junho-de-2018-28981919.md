@@ -47,8 +47,20 @@ GILBERTO OCCHI
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Municípios que receberão a contrapartida federal do CBAF diretamente nos Fundos Municipais de Saúde</p></td></tr><tr><td><p>01</p></td><td><p>Amélia Rodrigues</p></td></tr><tr><td><p>02</p></td><td><p>Filadélfia</p></td></tr><tr><td><p>03</p></td><td><p>Mairi</p></td></tr><tr><td><p>04</p></td><td><p>Quijingue</p></td></tr></table>
+| Municípios que receberão a contrapartida federal do CBAF diretamente nos Fundos Municipais de Saúde |  |
+| --- | --- |
+| 01 | Amélia Rodrigues |
+| 02 | Filadélfia |
+| 03 | Mairi |
+| 04 | Quijingue |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Municípios que receberão a contrapartida federal do CBAF no Fundo Estadual de Saúde</p></td></tr><tr><td><p>01</p></td><td><p>Alcobaça</p></td></tr><tr><td><p>02</p></td><td><p>Angical</p></td></tr><tr><td><p>03</p></td><td><p>Firmino Alves</p></td></tr><tr><td><p>04</p></td><td><p>Itiruçu</p></td></tr><tr><td><p>05</p></td><td><p>Licínio de Almeida</p></td></tr><tr><td><p>06</p></td><td><p>São Domingos</p></td></tr></table>
+| Municípios que receberão a contrapartida federal do CBAF no Fundo Estadual de Saúde |  |
+| --- | --- |
+| 01 | Alcobaça |
+| 02 | Angical |
+| 03 | Firmino Alves |
+| 04 | Itiruçu |
+| 05 | Licínio de Almeida |
+| 06 | São Domingos |

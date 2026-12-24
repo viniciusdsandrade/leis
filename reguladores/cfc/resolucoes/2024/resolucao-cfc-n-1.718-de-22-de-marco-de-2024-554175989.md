@@ -25,11 +25,27 @@ O CONSELHO FEDERAL DE CONTABILIDADE, no exercício de suas atribuições legais 
 
 Suplementação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>19.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>19.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>18.538.256,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01</p></td>      <td rowspan="1" colspan="1"><p>Material de Consumo</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>18.388.256,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6</p></td>      <td rowspan="1" colspan="1"><p>Tributárias e Contributivas</p></td>      <td rowspan="1" colspan="1"><p>511.743,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01</p></td>      <td rowspan="1" colspan="1"><p>Impostos e Taxas</p></td>      <td rowspan="1" colspan="1"><p>511.743,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9</p></td>      <td rowspan="1" colspan="1"><p>Outras Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01</p></td>      <td rowspan="1" colspan="1"><p>Outras Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>19.200.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>19.200.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas Correntes</td><td>19.200.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de Bens e Serviços</td><td>18.538.256,25</td></tr>
+<tr><td>6.3.1.3.01</td><td>Material de Consumo</td><td>150.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>18.388.256,25</td></tr>
+<tr><td>6.3.1.6</td><td>Tributárias e Contributivas</td><td>511.743,75</td></tr>
+<tr><td>6.3.1.6.01</td><td>Impostos e Taxas</td><td>511.743,75</td></tr>
+<tr><td>6.3.1.9</td><td>Outras Despesas Correntes</td><td>150.000,00</td></tr>
+<tr><td>6.3.1.9.01</td><td>Outras Despesas Correntes</td><td>150.000,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>19.200.000,00</td></tr>
+</table>
 
 **Art. 2º** O recurso utilizado para a cobertura do crédito adicional suplementar será oriundo do superávit financeiro apurado no exercício anterior, em conformidade com o item, do §1º, artigo 43 da Lei nº 4320/64, conforme evidenciado no quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1</p></td>      <td rowspan="1" colspan="1"><p>Previsão Adicional</p></td>      <td rowspan="1" colspan="1"><p>19.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Superávit Financeiro</p></td>      <td rowspan="1" colspan="1"><p>19.200.000,00</p></td>     </tr>    </tbody>   </table>
+| Conta | Descrição | Valor |
+| --- | --- | --- |
+| 6.2.3.1 | Previsão Adicional | 19.200.000,00 |
+| 6.2.3.1.01.01.001 | Superávit Financeiro | 19.200.000,00 |
 
 **Art. 3º** Esta Resolução entra em vigor em 22 de março de 2024.
 

@@ -49,4 +49,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>261160</p></td>      <td rowspan="1" colspan="1"><p>RECIFE</p></td>      <td rowspan="1" colspan="1"><p>FUNDACAO ALTINO VENTURA</p></td>      <td rowspan="1" colspan="1"><p>0000485</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>162949</p></td>      <td rowspan="1" colspan="1"><p>3.876.173,59</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 261160 | RECIFE | FUNDACAO ALTINO VENTURA | 0000485 | ESTADUAL | 162949 | 3.876.173,59 |

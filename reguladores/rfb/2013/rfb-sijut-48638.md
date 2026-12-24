@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48638/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48638/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48638"
-sha256_texto: "783287dac782f5de8780701f99d1f34adb15547d7d53e39643a6b4ed95542b88"
+sha256_texto: "bc5394e58af8ef267d4a3637b01421abfec02e1e66240beec720b62d906d2fd8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SDR nº 12, de 13 de dezembro de 2013
@@ -25,7 +25,14 @@ O INSPETOR-CHEFE ADJUNTO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE 
 
 **Art. 1º** Os interessados abaixo relacionados atenderam os requisitos para inscrição no Registro Informatizado de Ajudantes de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO Nº </p>    </td>   </tr>   <tr>    <td>    <p>017.378.170-55 </p>    </td>    <td>    <p>VITOR HUGO RODRIGUES DOS    SANTOS </p>    </td>    <td>    <p>12689.721557/2013-06 </p>    </td>   </tr>   <tr>    <td>    <p>031.367.515-58 </p>    </td>    <td>    <p>JUVENAL VERDI DA ROCHA    SANTOS FILHO </p>    </td>    <td>    <p>12689.720895/2013-12 </p>    </td>   </tr>   <tr>    <td>    <p>012.124.905-09 </p>    </td>    <td>    <p>ALAN FROES DE OLIVEIREA DOS    SANTOS </p>    </td>    <td>    <p>12689.721191/2013-67 </p>    </td>   </tr>   <tr>    <td>    <p>697.604.705-00 </p>    </td>    <td>    <p>ALEXANDRE DA SILVA COSTA </p>    </td>    <td>    <p>12689.721259/2013-16 </p>    </td>   </tr>   <tr>    <td>    <p>010.351.795-20 </p>    </td>    <td>    <p>MAISA LIMA DO NASCIMENTO </p>    </td>    <td>    <p>12689.721728/2013-99 </p>    </td>   </tr>   <tr>    <td>    <p>813.726.475-20 </p>    </td>    <td>    <p>NAIANA PAULA DOS SANTOS    SANTANA </p>    </td>    <td>    <p>12689.721727/2013-44 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO Nº |
+| --- | --- | --- |
+| 017.378.170-55 | VITOR HUGO RODRIGUES DOS SANTOS | 12689.721557/2013-06 |
+| 031.367.515-58 | JUVENAL VERDI DA ROCHA SANTOS FILHO | 12689.720895/2013-12 |
+| 012.124.905-09 | ALAN FROES DE OLIVEIREA DOS SANTOS | 12689.721191/2013-67 |
+| 697.604.705-00 | ALEXANDRE DA SILVA COSTA | 12689.721259/2013-16 |
+| 010.351.795-20 | MAISA LIMA DO NASCIMENTO | 12689.721728/2013-99 |
+| 813.726.475-20 | NAIANA PAULA DOS SANTOS SANTANA | 12689.721727/2013-44 |
 
 **Art. 2º** Os interessados relacionados no art. 1º deverão se inscrever no Registro Informatizado de Ajudantes de Despachante Aduaneiro, por meio do Sistema CAD-ADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º, 2º e 4º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

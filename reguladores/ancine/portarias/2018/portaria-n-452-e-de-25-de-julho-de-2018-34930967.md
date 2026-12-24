@@ -21,7 +21,16 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas e das suplentes, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Festival Internacional de Cinema de Toronto", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º64 de 09 de janeiro de 2018, conforme abaixo discriminado e obedecendo a ordem de pontuação segundo os critérios expostos no mesmo regulamento:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA</p>  			<p>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS</p>  			<p>INTERNACIONAIS-2018</p>  			<p>FESTIVAL INTERNACIONAL DE CINEMA DE TORONTO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p>  			<p>CONCESSÃO DO APOIO FINANCEIRO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Ocean Produção de Filmes Ltda.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Syndrome Filmes e Produções Cinematográficas Ltda.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Biônica Cinema e TV Ltda_ME</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Campo Cerrado Produções e Serviços Audiovisuais Ltda.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Movioca Produções Artísticas Ltda.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA</p>  			<p>CONCESSÃO DO APOIO FINANCEIRO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Migdal Produções Cinematográficas Ltda.</p> 			</td> 		</tr> 	</tbody> </table>
+| AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS<br>INTERNACIONAIS-2018<br>FESTIVAL INTERNACIONAL DE CINEMA DE TORONTO |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Ocean Produção de Filmes Ltda. |
+| 2 | Syndrome Filmes e Produções Cinematográficas Ltda. |
+| 3 | Biônica Cinema e TV Ltda\_ME |
+| 4 | Campo Cerrado Produções e Serviços Audiovisuais Ltda. |
+| 5 | Movioca Produções Artísticas Ltda. |
+| RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Migdal Produções Cinematográficas Ltda. |
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

@@ -29,4 +29,51 @@ Victor Hugo Froner Bicca
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Emolumentos</p></td></tr><tr><td><p>Anuência prévia para Aerolevantamento Geofísico</p></td><td><p>R$ 214,23</p></td></tr><tr><td><p>Anuência prévia para Importação de Amianto</p></td><td><p>R$ 107,11</p></td></tr><tr><td><p>Anuência prévia para Importação de Diamantes Brutos</p></td><td><p>R$ 107,11</p></td></tr><tr><td><p>Certificado do Processo de Kimberley</p></td><td><p>R$ 750,07</p></td></tr><tr><td><p>Cessão ou Transferência Parcial de Direitos Minerários</p></td><td><p>R$ 1.071,06</p></td></tr><tr><td><p>Cessão ou Transferência Total de Direitos Minerários</p></td><td><p>R$ 535,53</p></td></tr><tr><td><p>Demais atos de averbação</p></td><td><p>R$ 1.034,13</p></td></tr><tr><td><p>Demais atos de averbação (Renovação de PLG)</p></td><td><p>R$ 517,06</p></td></tr><tr><td><p>Requerimento de Autorização de Pesquisa</p></td><td><p>R$ 900,31</p></td></tr><tr><td><p>Requerimento de Guia de Utilização</p></td><td><p>R$ 6.124,74</p></td></tr><tr><td><p>Requerimento de Imissão de Posse na Jazida</p></td><td><p>R$ 1.667,22</p></td></tr><tr><td><p>Requerimento de Permissão de Lavra Garimpeira</p></td><td><p>R$ 181,47</p></td></tr><tr><td><p>Requerimento de Registro de Licença</p></td><td><p>R$ 181,47</p></td></tr><tr><td><p>Transferência de direitos minerários em face de transformação, incorporação, fusão, cisão, sucessão causa mortis e falência do titular (requerimento)</p></td><td><p>R$ 535,53</p></td></tr><tr><td><p>Transferência de direitos minerários em face de transformação, incorporação, fusão, cisão, sucessão causa mortis e falência do titular (por direito transferido)</p></td><td><p>R$ 107,11</p></td></tr><tr><td><p>Taxa Anual por Hectare (TAH)</p></td></tr><tr><td><p>Alvará de Pesquisa - na vigência do prazo original</p></td><td><p>R$ 3,29</p></td></tr><tr><td><p>Alvará de Pesquisa - na vigência do prazo de prorrogação</p></td><td><p>R$ 5,00</p></td></tr><tr><td><p>Multas</p></td></tr><tr><td><p>Art. 20, § 3º, II, "a" do Código de Mineração</p></td><td><p>R$ 3.293,90</p></td></tr><tr><td><p>Art. 22, § 1º, do Código de Mineração</p></td><td><p>R$ 3,29</p></td></tr><tr><td><p>Art. 100, I, do RCM</p></td><td><p>R$ 329,39</p></td></tr><tr><td><p>Art. 100, II, III e V, do RCM</p></td><td><p>R$ 3.293,90</p></td></tr><tr><td><p>Art. 100, IV, do RCM</p></td><td><p>R$ 537,88</p></td></tr><tr><td><p>Art. 27, II, da Portaria DNPM nº 178/2004</p></td><td><p>R$ 1.333,78</p></td></tr><tr><td><p>Art. 27, III, da Portaria DNPM nº 178/2004</p></td><td><p>R$ 2.000,64</p></td></tr><tr><td><p>Art. 27, IV, da Portaria DNPM nº 178/2004</p></td><td><p>R$ 2.667,54</p></td></tr><tr><td><p>Art. 27, V, da Portaria DNPM nº 178/2004</p></td><td><p>R$ 3.293,90</p></td></tr><tr><td><p>Art. 31, I e §2º, do Código de Águas Minerais</p></td><td><p>R$ 46.847,07</p></td></tr><tr><td><p>Art. 31, II e §2º, do Código de Águas Minerais</p></td><td><p>R$ 11.711,77</p></td></tr><tr><td><p>Art. 31, III e §2º do Código de Águas Minerais</p></td><td><p>R$ 29.279,43</p></td></tr><tr><td><p>Art. 31, IV e §2º do Código de Águas Minerais</p></td><td><p>R$ 46.847,07</p></td></tr><tr><td><p>Localização da área vistoriada (valor por dia e processo)</p></td></tr><tr><td><p>Área localizada num raio de 100 km (cem quilômetros) da Sede da Superintendência Regional do DNPM</p></td><td><p>R$ 421,66</p></td></tr><tr><td><p>Área localizada num raio de mais de 100 km (cem quilômetros) da Sede da Superintendência Regional do DNPM, exceto para aquelas localizadas nos territórios dos Estados do Acre, Amapá, Amazonas, Mato Grosso, Pará, Rondônia e Roraima</p></td><td><p>R$ 632,48</p></td></tr><tr><td><p>Área localizada num raio de mais de 100 km (cem quilômetros) da Sede da Superintendência Regional do DNPM e que estejam localizadas nos territórios dos Estados do Acre, Amapá, Amazonas, Mato Grosso, Pará, Rondônia e Roraima</p></td><td><p>R$ 843,30</p></td></tr><tr><td><p>Demais serviços</p></td></tr><tr><td><p>Cópia reprográfica sem autenticação</p></td><td><p>R$ 0,44</p></td></tr><tr><td><p>Cópia reprográfica autenticada</p></td><td><p>R$ 4,06</p></td></tr><tr><td><p>Cópia de mapa</p></td><td><p>R$ 10,71</p></td></tr><tr><td><p>Cópia de overlay</p></td><td><p>R$ 53,56</p></td></tr><tr><td><p>Cópia de tela de terminal</p></td><td><p>R$ 1,29</p></td></tr><tr><td><p>Certidões diversas</p></td><td><p>R$ 32,13</p></td></tr><tr><td><p>Autenticação</p></td><td><p>R$ 3,65</p></td></tr><tr><td><p>Overlay em disquete ou CD ROM</p></td><td><p>R$ 55,71</p></td></tr><tr><td><p>Cópia do RAL em disquete ou CD ROM</p></td><td><p>R$ 55,71</p></td></tr></table>
+| Emolumentos |  |
+| --- | --- |
+| Anuência prévia para Aerolevantamento Geofísico | R$ 214,23 |
+| Anuência prévia para Importação de Amianto | R$ 107,11 |
+| Anuência prévia para Importação de Diamantes Brutos | R$ 107,11 |
+| Certificado do Processo de Kimberley | R$ 750,07 |
+| Cessão ou Transferência Parcial de Direitos Minerários | R$ 1.071,06 |
+| Cessão ou Transferência Total de Direitos Minerários | R$ 535,53 |
+| Demais atos de averbação | R$ 1.034,13 |
+| Demais atos de averbação (Renovação de PLG) | R$ 517,06 |
+| Requerimento de Autorização de Pesquisa | R$ 900,31 |
+| Requerimento de Guia de Utilização | R$ 6.124,74 |
+| Requerimento de Imissão de Posse na Jazida | R$ 1.667,22 |
+| Requerimento de Permissão de Lavra Garimpeira | R$ 181,47 |
+| Requerimento de Registro de Licença | R$ 181,47 |
+| Transferência de direitos minerários em face de transformação, incorporação, fusão, cisão, sucessão causa mortis e falência do titular (requerimento) | R$ 535,53 |
+| Transferência de direitos minerários em face de transformação, incorporação, fusão, cisão, sucessão causa mortis e falência do titular (por direito transferido) | R$ 107,11 |
+| Taxa Anual por Hectare (TAH) |  |
+| Alvará de Pesquisa - na vigência do prazo original | R$ 3,29 |
+| Alvará de Pesquisa - na vigência do prazo de prorrogação | R$ 5,00 |
+| Multas |  |
+| Art. 20, § 3º, II, "a" do Código de Mineração | R$ 3.293,90 |
+| Art. 22, § 1º, do Código de Mineração | R$ 3,29 |
+| Art. 100, I, do RCM | R$ 329,39 |
+| Art. 100, II, III e V, do RCM | R$ 3.293,90 |
+| Art. 100, IV, do RCM | R$ 537,88 |
+| Art. 27, II, da Portaria DNPM nº 178/2004 | R$ 1.333,78 |
+| Art. 27, III, da Portaria DNPM nº 178/2004 | R$ 2.000,64 |
+| Art. 27, IV, da Portaria DNPM nº 178/2004 | R$ 2.667,54 |
+| Art. 27, V, da Portaria DNPM nº 178/2004 | R$ 3.293,90 |
+| Art. 31, I e §2º, do Código de Águas Minerais | R$ 46.847,07 |
+| Art. 31, II e §2º, do Código de Águas Minerais | R$ 11.711,77 |
+| Art. 31, III e §2º do Código de Águas Minerais | R$ 29.279,43 |
+| Art. 31, IV e §2º do Código de Águas Minerais | R$ 46.847,07 |
+| Localização da área vistoriada (valor por dia e processo) |  |
+| Área localizada num raio de 100 km (cem quilômetros) da Sede da Superintendência Regional do DNPM | R$ 421,66 |
+| Área localizada num raio de mais de 100 km (cem quilômetros) da Sede da Superintendência Regional do DNPM, exceto para aquelas localizadas nos territórios dos Estados do Acre, Amapá, Amazonas, Mato Grosso, Pará, Rondônia e Roraima | R$ 632,48 |
+| Área localizada num raio de mais de 100 km (cem quilômetros) da Sede da Superintendência Regional do DNPM e que estejam localizadas nos territórios dos Estados do Acre, Amapá, Amazonas, Mato Grosso, Pará, Rondônia e Roraima | R$ 843,30 |
+| Demais serviços |  |
+| Cópia reprográfica sem autenticação | R$ 0,44 |
+| Cópia reprográfica autenticada | R$ 4,06 |
+| Cópia de mapa | R$ 10,71 |
+| Cópia de overlay | R$ 53,56 |
+| Cópia de tela de terminal | R$ 1,29 |
+| Certidões diversas | R$ 32,13 |
+| Autenticação | R$ 3,65 |
+| Overlay em disquete ou CD ROM | R$ 55,71 |
+| Cópia do RAL em disquete ou CD ROM | R$ 55,71 |

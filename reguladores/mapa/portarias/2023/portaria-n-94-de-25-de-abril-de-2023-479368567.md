@@ -29,6 +29,26 @@ Esta Portaria entra em vigor na data de sua publicação.
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS HABILITADOS PARA A EMISSÃO DE GUIA DE TRÂNSITO ANIMAL NO ESTADO DO RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV-RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.002898/2023-39</p></td>      <td rowspan="1" colspan="1"><p>BETINA CAPELETTI</p></td>      <td rowspan="1" colspan="1"><p>19291</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.003954/2023-52</p></td>      <td rowspan="1" colspan="1"><p>CLARISSA MACHADO DIEHL</p></td>      <td rowspan="1" colspan="1"><p>19508</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.003961/2023-54</p></td>      <td rowspan="1" colspan="1"><p>ZEDIANE BONATTO</p></td>      <td rowspan="1" colspan="1"><p>15400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.003971/2023-90</p></td>      <td rowspan="1" colspan="1"><p>DIEGO KATZER</p></td>      <td rowspan="1" colspan="1"><p>09301</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004278/2023-34</p></td>      <td rowspan="1" colspan="1"><p>RÓGER LUAN SEHNEM</p></td>      <td rowspan="1" colspan="1"><p>21150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004303/2023-80</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PEDRO MIELKE MACHADO</p></td>      <td rowspan="1" colspan="1"><p>21370</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004311/2023-26</p></td>      <td rowspan="1" colspan="1"><p>ALEXANDRE MACHADO DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>12337</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004330/2023-52</p></td>      <td rowspan="1" colspan="1"><p>MARCOS RODRIGUES VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>18288</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004469/2023-04</p></td>      <td rowspan="1" colspan="1"><p>KAROLINI POZZER DE QUADROS</p></td>      <td rowspan="1" colspan="1"><p>21384</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004470/2023-21</p></td>      <td rowspan="1" colspan="1"><p>JULIANE INÊS FATH PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>06202</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004473/2023-64</p></td>      <td rowspan="1" colspan="1"><p>ANA PAULA CAMPOS MACHADO</p></td>      <td rowspan="1" colspan="1"><p>17399</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004600/2023-25</p></td>      <td rowspan="1" colspan="1"><p>LUCAS REIS DOS REIS</p></td>      <td rowspan="1" colspan="1"><p>21581</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004715/2023-10</p></td>      <td rowspan="1" colspan="1"><p>JOANA DE MEDEIROS FARIAS</p></td>      <td rowspan="1" colspan="1"><p>13487</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004760/2023-74</p></td>      <td rowspan="1" colspan="1"><p>NATAN DA CRUZ DE CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>14828</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004801/2023-22</p></td>      <td rowspan="1" colspan="1"><p>MICHELLY MACHADO ROSALES</p></td>      <td rowspan="1" colspan="1"><p>21244</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004850/2023-65</p></td>      <td rowspan="1" colspan="1"><p>EDUARDA KREBS FACCHINETTO</p></td>      <td rowspan="1" colspan="1"><p>18911</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004853/2023-07</p></td>      <td rowspan="1" colspan="1"><p>GREGORY NEUMANN</p></td>      <td rowspan="1" colspan="1"><p>20545</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004876/2023-11</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA DE MOZZI GNOATTO</p></td>      <td rowspan="1" colspan="1"><p>21312</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.004887/2023-93</p></td>      <td rowspan="1" colspan="1"><p>ISADORA GIORGIS DE MACEDO</p></td>      <td rowspan="1" colspan="1"><p>21528</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | CRMV-RS |
+| --- | --- | --- |
+| 21042.002898/2023-39 | BETINA CAPELETTI | 19291 |
+| 21042.003954/2023-52 | CLARISSA MACHADO DIEHL | 19508 |
+| 21042.003961/2023-54 | ZEDIANE BONATTO | 15400 |
+| 21042.003971/2023-90 | DIEGO KATZER | 09301 |
+| 21042.004278/2023-34 | RÓGER LUAN SEHNEM | 21150 |
+| 21042.004303/2023-80 | JOÃO PEDRO MIELKE MACHADO | 21370 |
+| 21042.004311/2023-26 | ALEXANDRE MACHADO DE SOUZA | 12337 |
+| 21042.004330/2023-52 | MARCOS RODRIGUES VIEIRA | 18288 |
+| 21042.004469/2023-04 | KAROLINI POZZER DE QUADROS | 21384 |
+| 21042.004470/2023-21 | JULIANE INÊS FATH PEREIRA | 06202 |
+| 21042.004473/2023-64 | ANA PAULA CAMPOS MACHADO | 17399 |
+| 21042.004600/2023-25 | LUCAS REIS DOS REIS | 21581 |
+| 21042.004715/2023-10 | JOANA DE MEDEIROS FARIAS | 13487 |
+| 21042.004760/2023-74 | NATAN DA CRUZ DE CARVALHO | 14828 |
+| 21042.004801/2023-22 | MICHELLY MACHADO ROSALES | 21244 |
+| 21042.004850/2023-65 | EDUARDA KREBS FACCHINETTO | 18911 |
+| 21042.004853/2023-07 | GREGORY NEUMANN | 20545 |
+| 21042.004876/2023-11 | FERNANDA DE MOZZI GNOATTO | 21312 |
+| 21042.004887/2023-93 | ISADORA GIORGIS DE MACEDO | 21528 |
 
 Jose Ricardo De Matos Cunha

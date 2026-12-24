@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63588/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63588/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63588"
-sha256_texto: "ce7a31c9c39c2a640ce30c1d93e445cec05b0c5aa2233003ea33e3730dba9af0"
+sha256_texto: "ebf2ce0b10bf674baa432d233307baeb6c4713d1b156f0497185ab8ca0ca0020"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 26, de 28 de abril de 2015
@@ -25,7 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 **Art. 1º** Habilitar a pessoa jurídica abaixo identificada no Regime Especial de Tributação do Programa Nacional de Banda Larga para Implantação de Redes de Telecomunicações (REPNBL-Redes) instituído pelos arts. 28 a 33 da Lei nº 12.715, de 2012.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: Algar Multimídia S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			04.622.116/0001-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto: Projeto “Borda Internet SPO-RJO”</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Autorização do Projeto: Portaria nº  			955, de 2 de março de 2015, do Departamento de Indústria,  			Ciência e Tecnologia do Ministério das Comunicações,  			publicada no DOU de 5 de março de 2015, seção  			1, pág. 101.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado do Projeto: 05/02/2015 a 10/12/2015.</p>  		</td>  	</tr>  </table>
+Nome Empresarial: Algar Multimídia S/A
+
+CNPJ: 04.622.116/0001-13
+
+Nome do Projeto: Projeto “Borda Internet SPO-RJO”
+
+Nº da Portaria de Autorização do Projeto: Portaria nº 955, de 2 de março de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 5 de março de 2015, seção 1, pág. 101.
+
+Prazo Estimado do Projeto: 05/02/2015 a 10/12/2015.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

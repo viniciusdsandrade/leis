@@ -27,6 +27,12 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Milton Ricardo de Medeiros Fernandes</p></td>      <td rowspan="1" colspan="1"><p>9,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Vanessa Pereira Corrêa</p></td>      <td rowspan="1" colspan="1"><p>9,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Joaquim Henrique Lorenzetti Branco</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Vitor Kinoshita Souza</p></td>      <td rowspan="1" colspan="1"><p>8,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Clarissa Niero Moraes</p></td>      <td rowspan="1" colspan="1"><p>8,78</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Milton Ricardo de Medeiros Fernandes | 9,24 |
+| 2º | Vanessa Pereira Corrêa | 9,18 |
+| 3º | Joaquim Henrique Lorenzetti Branco | 9,00 |
+| 4º | Vitor Kinoshita Souza | 8,96 |
+| 5º | Clarissa Niero Moraes | 8,78 |
 
 ELIETE WARQUEN BAHIA COSTA

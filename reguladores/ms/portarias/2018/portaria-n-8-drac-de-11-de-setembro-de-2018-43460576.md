@@ -33,19 +33,30 @@ Considerando o constante dos autos do processo nº 25000.147464/2018-47, resolve
 
 Medisanitas Brasil Assistência Integral à Saúde S/A - ANS 348520
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Celiano de Jesus Prado Amorim</p></td><td><p>517.965.971-04</p></td><td><p>CRM-SP 138611</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Celiano de Jesus Prado Amorim | 517.965.971-04 | CRM-SP 138611 |
 
 Quallity Saúde Assistência Médica Ambulatorial Ltda - ANS 418170
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Fernanda Nogueira Costa</p></td><td><p>036.529.301-69</p></td><td><p>CRM- DF 023156</p></td></tr><tr><td><p>Pedro Henrique Amaral A. da Silva</p></td><td><p>484.681.227-85</p></td><td><p>CRM- DF 023161</p></td></tr><tr><td><p>Helen Meirelles Barbosa</p></td><td><p>712.945.031-20</p></td><td><p>COREN/DF 000.551.826</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Fernanda Nogueira Costa | 036.529.301-69 | CRM- DF 023156 |
+| Pedro Henrique Amaral A. da Silva | 484.681.227-85 | CRM- DF 023161 |
+| Helen Meirelles Barbosa | 712.945.031-20 | COREN/DF 000.551.826 |
 
 Unimed Costa Oeste Cooperativa de Trabalho Médico - ANS 371106
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Wilso Roberto Silveira da Silva</p></td><td><p>310.870.940-20</p></td><td><p>CRM- PR 7743</p></td></tr><tr><td><p>Renato Shiguemi Futagami</p></td><td><p>333.130.329-15</p></td><td><p>CRM- PR 7031</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Wilso Roberto Silveira da Silva | 310.870.940-20 | CRM- PR 7743 |
+| Renato Shiguemi Futagami | 333.130.329-15 | CRM- PR 7031 |
 
 Saúde PAS Medicina & Odonto - ANS 40924-3
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Fernando Gonzalez Bottin</p></td><td><p>120.049.950-68</p></td><td><p>CRM- RS 4937</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Fernando Gonzalez Bottin | 120.049.950-68 | CRM- RS 4937 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

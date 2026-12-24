@@ -27,7 +27,10 @@ CONSIDERANDO o constante dos autos do processo nº 53500.003721/2019-15, resolve
 
 **Art. 2º** Em razão da transformação, o quantitativo final de Cargos Comissionados de Assistência, código CAS-I, e de Cargos Comissionados Técnicos, código CCT-IV, estarão distribuídos conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Quantidade após a</p><p>Portaria nº 2201/2018</p></td><td><p>Quantidade proposta</p></td></tr><tr><td><p>CAS-I</p></td><td><p>3</p></td><td><p>2</p></td></tr><tr><td><p>CCT-IV</p></td><td><p>277</p></td><td><p>278</p></td></tr></table>
+| Código | Quantidade após a<br>Portaria nº 2201/2018 | Quantidade proposta |
+| --- | --- | --- |
+| CAS-I | 3 | 2 |
+| CCT-IV | 277 | 278 |
 
 **Art. 3º** Esta Portaria entrará em vigor na data da sua publicação.
 

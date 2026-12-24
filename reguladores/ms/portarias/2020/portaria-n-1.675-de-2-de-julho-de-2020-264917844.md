@@ -47,4 +47,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR</p><p>ANUAL</p><p>R$</p></td></tr><tr><td><p>PR</p></td><td><p>412510</p></td><td><p>SÃO JOÃO DO TRIUNFO</p></td><td><p>0058955</p></td><td><p>MUNICIPAL</p></td><td><p>123794</p></td><td><p>USB</p></td><td><p>NÃO</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>157.500,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR<br>ANUAL<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 412510 | SÃO JOÃO DO TRIUNFO | 0058955 | MUNICIPAL | 123794 | USB | NÃO | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 157.500,00 |

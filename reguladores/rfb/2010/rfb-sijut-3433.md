@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3433/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3433/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3433"
-sha256_texto: "0e20ddcbd4456e89fa1250aa83b33e3306487d3a626d7ac342b7dc78bbf8d277"
+sha256_texto: "85923390359515b0c91b0ca6280c530a3fb0d19dff3c4f99510ec139e90f26d2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Sufis nº 6, de 3 de maio de 2010
@@ -27,7 +27,11 @@ O SUBSECRETÁRIO DE FISCALIZAÇÃO DA SECRETARIA DA RECEITA FEDERAL DO BRASIL, n
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência III-R Rígida Dunhill My Mixture Refine KS 30/04/2010 III-R Rígida Dunhill My Mixture Intrigue KS 30/04/2010 III-R Rígida Dunhill My Mixture Reveal KS 30/04/2010
 
-<table>    <tr>      <td>        <p>Classe         Fiscal                </p>        <div>        </div>      </td>      <td>        <p>Embalagem                </p>        <div>        </div>      </td>      <td>        <p>Marca         Comercial                </p>        <div>        </div>      </td>      <td>        <p>Versão                </p>        <div>        </div>      </td>      <td>        <p>Vigência                </p>        <div>        </div>      </td>    </tr>    <tr>      <td>        <p>III-R                </p>        <div>        </div>      </td>      <td>        <p>Rígida                                </p>        <div>        </div>      </td>      <td>        <p>Dunhill                                </p>        <div>        </div>      </td>      <td>        <p>My         Mixture Refine KS                                </p>        <div>        </div>      </td>      <td>        <p>30/04/2010                </p>        <div>        </div>      </td>    </tr>    <tr>      <td>        <p>III-R                </p>        <div>        </div>      </td>      <td>        <p>Rígida                </p>        <div>        </div>      </td>      <td>        <p>Dunhill                                </p>        <div>        </div>      </td>      <td>        <p>My         Mixture Intrigue KS                                </p>        <div>        </div>      </td>      <td>        <p>30/04/2010                </p>        <div>        </div>      </td>    </tr>    <tr>      <td>        <p>III-R                </p>        <div>        </div>      </td>      <td>        <p>Rígida                </p>        <div>        </div>      </td>      <td>        <p>Dunhill                                </p>        <div>        </div>      </td>      <td>        <p>My         Mixture Reveal KS                                </p>        <div>        </div>      </td>      <td>        <p>30/04/2010                </p>      </td>    </tr>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-R | Rígida | Dunhill | My Mixture Refine KS | 30/04/2010 |
+| III-R | Rígida | Dunhill | My Mixture Intrigue KS | 30/04/2010 |
+| III-R | Rígida | Dunhill | My Mixture Reveal KS | 30/04/2010 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto Nº 4.544, de 2002.
 

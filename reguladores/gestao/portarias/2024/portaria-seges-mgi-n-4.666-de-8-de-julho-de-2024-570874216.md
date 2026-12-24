@@ -107,7 +107,29 @@ TP = CL / (1 + TA) + TAC + CFC, sendo:
 
 CL = pontuação correspondente à classe em que o servidor se encontra na carreira, com máximo de 10 pontos, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - I</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - II</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - III</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - IV</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - V</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - VI</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - I</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - II</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - III</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - IV</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - V</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - VI</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - I</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - II</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - III</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - IV</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - V</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - VI</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPECIAL - I</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPECIAL - II</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPECIAL - III</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>    </tbody>   </table>
+| Classe | Pontos |
+| --- | --- |
+| A - I | 0 |
+| A - II | 0 |
+| A - III | 0 |
+| A - IV | 1 |
+| A - V | 1 |
+| A - VI | 1 |
+| B - I | 2 |
+| B - II | 2 |
+| B - III | 2 |
+| B - IV | 3 |
+| B - V | 3 |
+| B - VI | 3 |
+| C - I | 4 |
+| C - II | 4 |
+| C - III | 4 |
+| C - IV | 5 |
+| C - V | 6 |
+| C - VI | 7 |
+| ESPECIAL - I | 8 |
+| ESPECIAL - II | 9 |
+| ESPECIAL - III | 10 |
 
 TA = tempo em anos de afastamentos anteriores para pós-graduação stricto sensu ou pós-doutorado na carreira com remuneração, considerando anos, meses e dias.
 
@@ -123,7 +145,12 @@ CFC = Tempo de ocupação de cargos ou funções comissionadas desde o ingresso 
 
 A variável CFC (Cargo ou Função Comissionada) será calculada da seguinte forma\*:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupação de cargo ou função comissionada NES, DAS-6, DAS-5, CCE 18, CCE 17, CCE 16, CCE 15 ou equivalentes desde o ingresso na carreira</p></td>      <td rowspan="1" colspan="1"><p>0,4 ponto por ano completo**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupação de cargo ou função comissionada DAS-4, CCE 14, CCE 13 ou equivalente desde o ingresso na carreira</p></td>      <td rowspan="1" colspan="1"><p>0,3 ponto por ano completo**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupação de cargo ou função comissionada DAS-3, CCE 12, CCE 11, CCE 10 ou equivalente desde o ingresso na carreira</p></td>      <td rowspan="1" colspan="1"><p>0,2 ponto por ano completo**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupação de cargo ou função comissionada DAS-2, CCE 9, CCE 8, CCE 7 ou equivalente desde o ingresso na carreira</p></td>      <td rowspan="1" colspan="1"><p>0,1 ponto por ano completo**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupação de cargo ou função comissionada DAS-1, CCE 6, CCE 5 ou equivalente desde o ingresso na carreira</p></td>      <td rowspan="1" colspan="1"><p>0,05 ponto por ano completo**</p></td>     </tr>    </tbody>   </table>
+| Ocupação de cargo ou função comissionada NES, DAS-6, DAS-5, CCE 18, CCE 17, CCE 16, CCE 15 ou equivalentes desde o ingresso na carreira | 0,4 ponto por ano completo\*\* |
+| --- | --- |
+| Ocupação de cargo ou função comissionada DAS-4, CCE 14, CCE 13 ou equivalente desde o ingresso na carreira | 0,3 ponto por ano completo\*\* |
+| Ocupação de cargo ou função comissionada DAS-3, CCE 12, CCE 11, CCE 10 ou equivalente desde o ingresso na carreira | 0,2 ponto por ano completo\*\* |
+| Ocupação de cargo ou função comissionada DAS-2, CCE 9, CCE 8, CCE 7 ou equivalente desde o ingresso na carreira | 0,1 ponto por ano completo\*\* |
+| Ocupação de cargo ou função comissionada DAS-1, CCE 6, CCE 5 ou equivalente desde o ingresso na carreira | 0,05 ponto por ano completo\*\* |
 
 \* Serão considerados para a pontuação até 10 anos completos de ocupação de cargos ou funções comissionadas. Caso a candidata ou candidato apresente comprovantes que totalizem mais de 10 anos completos, serão considerados aqueles com ocupação de cargos e funções mais altas, ou seja, os de maior pontuação.
 
@@ -139,11 +166,46 @@ A, B, C e D cada um dos critérios constantes da ficha de análise abaixo:
 
 Ficha de Análise do Bloco Projeto de Pesquisa, Qualidade da Instituição de Ensino e Exposição de Motivos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Membro do Comitê Consultivo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Candidata ou Candidato nº:</p></td>      <td rowspan="1" colspan="2"><p>Avaliado em: / /</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Tema de interesse da Administração (informado pela candidata ou candidato):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo efetivo:</p></td>      <td rowspan="1" colspan="2"><p>Cargo em comissão ou função de confiança atual:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Área de competências da unidade de exercício:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Título do trabalho:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Instituição de ensino:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Programa:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Mestrado</p></td>      <td rowspan="1" colspan="1"><p>( ) Doutorado</p></td>      <td rowspan="1" colspan="2"><p>( ) Pós-doutorado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Alinhamento aos temas de interesse da administração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Atenção: a candidata ou candidato cujo Projeto de Pesquisa, segundo decisão majoritária ou consensual do Comitê Consultivo, não estiver alinhado a ao menos um dos temas de interesse da administração será desclassificado.</p><p>( ) formulação, implementação, planejamento, monitoramento, avaliação, inovação e gestão de projetos, programas e políticas sociais.</p><p>( ) uso de dados, inteligência, informações e evidências para o aperfeiçoamento de projetos, programas e políticas sociais.</p><p>( ) aspectos teórico-conceituais em direitos sociais, direitos humanos e políticas sociais;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( ) promoção da diversidade e enfrentamento das desigualdades e iniquidades sociais;</p><p>( ) teoria e Prática em Políticas Sociais, com enfoque em desigualdades, raça, etnia, gênero, cuidado, interseccionalidades e proteção de populações vulnerabilizadas.</p><p>( ) estado, democracia, transparência, accountability e participação social;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( ) governança, burocracia, relações interfederativas e intersetoriais, sistemas de políticas sociais, transversalidade, orçamento e financiamento de projetos, programas e políticas sociais;</p><p>( ) ciência, tecnologia e inovação como elementos estruturantes da base material de direitos e políticas orientados ao fortalecimento do bem-estar e da proteção social;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( )desenvolvimento sustentável, agroecologia, território, acesso à terra, produção e consumo de alimentos saudáveis, segurança alimentar e nutricional, agricultura familiar, justiça climática, prevenção de riscos, planejamento, impactos das mudanças climáticas na população brasileira, e gestão integrada de políticas sociais;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( ) ética, conformidade, integridade e controle na gestão de políticas sociais;</p><p>( ) desenvolvimento de capacidades em gestão, liderança, inovação e gestão de pessoas no setor público;</p><p>( ) cooperativismo, associativismo, economia solidária, economia circular, participação social, movimentos sociais e organizações da sociedade civil.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Caso avalie que o Projeto de Pesquisa não esteja alinhado a nenhum dos temas de interesse, justifique aqui sua avaliação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Avaliação dos critérios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Pontue de 0 a 10, ao lado de cada critério, a fim de indicar a nota que melhor representa o seu julgamento sobre a motivação apresentada e sobre a qualidade do projeto de pesquisa, considerando:</p><p>0 - Não atende minimamente / 10 - Atende plenamente</p><p>Em caso de nota menor ou igual a 5 em qualquer critério de seleção, preencha a última coluna da direita com a justificativa para a nota atribuída.</p><p>Atenção: A candidata ou candidato que, na média da pontuação dos membros do Comitê Consultivo, obtiver pontuação inferior a 80% dos pontos possíveis na avaliação do bloco Projeto de Pesquisa, Qualidade da Instituição de Ensino e Exposição de Motivos será desclassificado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Critério</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>      <td rowspan="1" colspan="1"><p>Justificativa se pontuação &lt;= 5:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Relevância do problema de pesquisa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Correção metodológica, coerência e adequação da pesquisa ao problema de pesquisa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Relevância e aplicabilidade dos resultados esperados para a Administração Pública Federal</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Importância das competências a serem desenvolvidas, considerando as atribuições do cargo efetivo, do cargo em comissão ou da função de confiança do servidor e/ou da área de competências da sua unidade de exercício</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Membro do Comitê Consultivo:</td></tr>
+<tr><td colspan="2">Candidata ou Candidato nº:</td><td colspan="2">Avaliado em: / /</td></tr>
+<tr><td colspan="4">Tema de interesse da Administração (informado pela candidata ou candidato):</td></tr>
+<tr><td colspan="2">Cargo efetivo:</td><td colspan="2">Cargo em comissão ou função de confiança atual:</td></tr>
+<tr><td colspan="4">Área de competências da unidade de exercício:</td></tr>
+<tr><td colspan="4">Título do trabalho:</td></tr>
+<tr><td colspan="4">Instituição de ensino:</td></tr>
+<tr><td colspan="4">Programa:</td></tr>
+<tr><td>( ) Mestrado</td><td>( ) Doutorado</td><td colspan="2">( ) Pós-doutorado</td></tr>
+<tr><td colspan="4">Alinhamento aos temas de interesse da administração</td></tr>
+<tr><td colspan="4">Atenção: a candidata ou candidato cujo Projeto de Pesquisa, segundo decisão majoritária ou consensual do Comitê Consultivo, não estiver alinhado a ao menos um dos temas de interesse da administração será desclassificado.<br>( ) formulação, implementação, planejamento, monitoramento, avaliação, inovação e gestão de projetos, programas e políticas sociais.<br>( ) uso de dados, inteligência, informações e evidências para o aperfeiçoamento de projetos, programas e políticas sociais.<br>( ) aspectos teórico-conceituais em direitos sociais, direitos humanos e políticas sociais;</td></tr>
+<tr><td colspan="4">( ) promoção da diversidade e enfrentamento das desigualdades e iniquidades sociais;<br>( ) teoria e Prática em Políticas Sociais, com enfoque em desigualdades, raça, etnia, gênero, cuidado, interseccionalidades e proteção de populações vulnerabilizadas.<br>( ) estado, democracia, transparência, accountability e participação social;</td></tr>
+<tr><td colspan="4">( ) governança, burocracia, relações interfederativas e intersetoriais, sistemas de políticas sociais, transversalidade, orçamento e financiamento de projetos, programas e políticas sociais;<br>( ) ciência, tecnologia e inovação como elementos estruturantes da base material de direitos e políticas orientados ao fortalecimento do bem-estar e da proteção social;</td></tr>
+<tr><td colspan="4">( )desenvolvimento sustentável, agroecologia, território, acesso à terra, produção e consumo de alimentos saudáveis, segurança alimentar e nutricional, agricultura familiar, justiça climática, prevenção de riscos, planejamento, impactos das mudanças climáticas na população brasileira, e gestão integrada de políticas sociais;</td></tr>
+<tr><td colspan="4">( ) ética, conformidade, integridade e controle na gestão de políticas sociais;<br>( ) desenvolvimento de capacidades em gestão, liderança, inovação e gestão de pessoas no setor público;<br>( ) cooperativismo, associativismo, economia solidária, economia circular, participação social, movimentos sociais e organizações da sociedade civil.</td></tr>
+<tr><td colspan="4">Caso avalie que o Projeto de Pesquisa não esteja alinhado a nenhum dos temas de interesse, justifique aqui sua avaliação:</td></tr>
+<tr><td colspan="4">Avaliação dos critérios</td></tr>
+<tr><td colspan="4">Pontue de 0 a 10, ao lado de cada critério, a fim de indicar a nota que melhor representa o seu julgamento sobre a motivação apresentada e sobre a qualidade do projeto de pesquisa, considerando:<br>0 - Não atende minimamente / 10 - Atende plenamente<br>Em caso de nota menor ou igual a 5 em qualquer critério de seleção, preencha a última coluna da direita com a justificativa para a nota atribuída.<br>Atenção: A candidata ou candidato que, na média da pontuação dos membros do Comitê Consultivo, obtiver pontuação inferior a 80% dos pontos possíveis na avaliação do bloco Projeto de Pesquisa, Qualidade da Instituição de Ensino e Exposição de Motivos será desclassificado.</td></tr>
+<tr><td colspan="2">Critério</td><td>Pontuação</td><td>Justificativa se pontuação &lt;= 5:</td></tr>
+<tr><td colspan="2">Relevância do problema de pesquisa</td><td></td><td></td></tr>
+<tr><td colspan="2">Correção metodológica, coerência e adequação da pesquisa ao problema de pesquisa</td><td></td><td></td></tr>
+<tr><td colspan="2">Relevância e aplicabilidade dos resultados esperados para a Administração Pública Federal</td><td></td><td></td></tr>
+<tr><td colspan="2">Importância das competências a serem desenvolvidas, considerando as atribuições do cargo efetivo, do cargo em comissão ou da função de confiança do servidor e/ou da área de competências da sua unidade de exercício</td><td></td><td></td></tr>
+<tr><td colspan="2">TOTAL</td><td></td><td></td></tr>
+</table>
 
 QIE, a Qualidade da Instituição de Ensino será pontuada conforme a posição global da instituição de ensino na última edição do ranking de uma das classificações internacionais de que trata o §3º do Art. 3º desta Portaria:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Posição no ranking</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1-100</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101-200</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>201-400</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>401-600</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>601-800</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>801-1000</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1001-1200</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 1200</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| Posição no ranking | Pontos |
+| --- | --- |
+| 1-100 | 10 |
+| 101-200 | 8 |
+| 201-400 | 6 |
+| 401-600 | 4 |
+| 601-800 | 3 |
+| 801-1000 | 2 |
+| 1001-1200 | 1 |
+| &gt; 1200 | 0 |
 
 Observação 1: Considera-se última edição do ranking a edição mais recente publicamente disponível na data da inscrição no processo seletivo.
 

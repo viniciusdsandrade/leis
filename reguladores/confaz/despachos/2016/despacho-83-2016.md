@@ -27,26 +27,42 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p> EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>1 LINHA SISTEMAS DE SOFTWARE LTDA - ME</p> </td> <td> <p>07.156.959/0001-60</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0592016, nome: MEGAPAF, versão: 3.0, código MD5:</p> <p>D1EE7988F52FAE59D0AAFA3C64F1D64C</p> <p>* MEGAPAF</p> </td> </tr><tr><td> <p>ASSEINFO ASSESSORIA EM INFORMÁTICA LTDA - EPP</p> </td> <td> <p>04.267.593/0001/08</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0722016, nome: ISA PDV, versão: 2016051100, código MD5:</p> <p>879E0FD7B0D5B5F68B2B40EC11CE40F0 *ISA_PDV</p> </td> </tr><tr><td> <p>CAPTA TECNOLOGIA EM SISTEMAS LTDA</p> </td> <td> <p>58.025.446/0001-50</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0752016, nome: CAPTA 2010, versão: 1.6, código MD5:</p> <p>7450F3A1AC89F71F4123F228B17DE8E8 *PDV2010</p> </td> </tr><tr><td> <p>BERNAL SOFTWARE LTDA</p> </td> <td> <p>04.463.182/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0732016, nome: LBPDV, versão: 6.0.01, código MD5:</p> <p>2BD33D7AAF985517FC5EBB678D33686E *LBPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| 1 LINHA SISTEMAS DE SOFTWARE LTDA - ME | 07.156.959/0001-60 | Laudo de Análise Funcional PAF-ECF número: POL0592016, nome: MEGAPAF, versão: 3.0, código MD5:<br>D1EE7988F52FAE59D0AAFA3C64F1D64C<br>\* MEGAPAF |
+| ASSEINFO ASSESSORIA EM INFORMÁTICA LTDA - EPP | 04.267.593/0001/08 | Laudo de Análise Funcional PAF-ECF número: POL0722016, nome: ISA PDV, versão: 2016051100, código MD5:<br>879E0FD7B0D5B5F68B2B40EC11CE40F0 \*ISA\_PDV |
+| CAPTA TECNOLOGIA EM SISTEMAS LTDA | 58.025.446/0001-50 | Laudo de Análise Funcional PAF-ECF número: POL0752016, nome: CAPTA 2010, versão: 1.6, código MD5:<br>7450F3A1AC89F71F4123F228B17DE8E8 \*PDV2010 |
+| BERNAL SOFTWARE LTDA | 04.463.182/0001-98 | Laudo de Análise Funcional PAF-ECF número: POL0732016, nome: LBPDV, versão: 6.0.01, código MD5:<br>2BD33D7AAF985517FC5EBB678D33686E \*LBPDV |
 
 2\. Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>EQUIPENET SISTEMAS LTDA ME</p> <p> </p> </td> <td> <p>39.802.913/0001-67 </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FAE0092016, nome:</p> <p>PETR@ PDV , versão: 5.0.10.0, código MD5:</p> <p>5677D0B46A160266DDF84F9FF08470F9</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EQUIPENET SISTEMAS LTDA ME | 39.802.913/0001-67 | Laudo de Análise Funcional PAF-ECF número: FAE0092016, nome:<br>PETR@ PDV , versão: 5.0.10.0, código MD5:<br>5677D0B46A160266DDF84F9FF08470F9 |
 
 3\. Fundação Visconde De Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CASTRO &amp; CRUZ LTDA</p> </td> <td> <p>05.772.502/0001-54</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0312016R1, nome: INFOPDV, versão: 2015.0.0, código MD5:</p> <p>8a446e64a13146e085a4cf807f7ca38c</p> </td> </tr><tr><td> <p>MASTERMAQ SOFTWARES BRASIL LTDA</p> </td> <td> <p>14.766.429/0001-07</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0162016R1, nome: NGCheckout, versão: 1.0.0.0, código MD5:</p> <p>09632d2752341aadff7cc9a36b105d5d</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CASTRO &amp; CRUZ LTDA | 05.772.502/0001-54 | Laudo de Análise Funcional PAF-ECF número: FVC0312016R1, nome: INFOPDV, versão: 2015.0.0, código MD5:<br>8a446e64a13146e085a4cf807f7ca38c |
+| MASTERMAQ SOFTWARES BRASIL LTDA | 14.766.429/0001-07 | Laudo de Análise Funcional PAF-ECF número: FVC0162016R1, nome: NGCheckout, versão: 1.0.0.0, código MD5:<br>09632d2752341aadff7cc9a36b105d5d |
 
 4\. Universidade do Sul de SC – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> PORTALSOFT SISTEMAS LTDA ME</p> </td> <td> <p> 04.706.090/0001-91</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0132016, nome:</p> <p> TEFPrático, versão: 7.10, código MD5:</p> <p>771d434da080f65e102a4ca4c2582e9c</p> <p>tefpratico</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PORTALSOFT SISTEMAS LTDA ME | 04.706.090/0001-91 | Laudo de Análise Funcional PAF-ECF número: UNS0132016, nome:<br>TEFPrático, versão: 7.10, código MD5:<br>771d434da080f65e102a4ca4c2582e9c<br>tefpratico |
 
 5\. Pontífia Universidade Católica de São Paulo – PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TDS SYSTEM TECNOLOGIA DA INFORMAÇÃO LTDA</p> </td> <td> <p>65.516.213/0001-16</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0182016, nome: PwCommerce, versão: 04A02, código MD5:</p> <p>FC063FABCBCD02F0B7FCC005C0403060</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TDS SYSTEM TECNOLOGIA DA INFORMAÇÃO LTDA | 65.516.213/0001-16 | Laudo de Análise Funcional PAF-ECF número: PSP0182016, nome: PwCommerce, versão: 04A02, código MD5:<br>FC063FABCBCD02F0B7FCC005C0403060 |
 
 6\. UNIVERSIDADE CATÓLICA DOM BOSCO - UDB
 
-<table><tbody><tr><td> <p> EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SCV SISTEMAS LTDA - ME</p> </td> <td> <p>18.561.938/0001-46</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UDB0032016, nome: SCV PDV, versão: v2.0.2código MD5:</p> <p>829B8391FDC2A511A21303C4EF662F4D</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SCV SISTEMAS LTDA - ME | 18.561.938/0001-46 | Laudo de Análise Funcional PAF-ECF número: UDB0032016, nome: SCV PDV, versão: v2.0.2código MD5:<br>829B8391FDC2A511A21303C4EF662F4D |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

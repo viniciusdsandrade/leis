@@ -749,13 +749,15 @@ MARCIO CANDIDO ALVES
 
 Eu, \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, portador do CPF:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, Identidade:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, residente e domiciliado(o) no(a) (endereço completo e/ou caixa postal), na qualidade de responsável pela administração da Unidade Familiar de Produção Agrária situado na (endereço completo e/ou caixa postal),
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PRODUTO</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| PRODUTO | VALOR (R$) |
+| --- | --- |
 
 DECLARO que a renda bruta é de R$\_\_\_\_\_\_\_\_\_\_ (valor por extenso), oriunda do desenvolvimento de atividades econômicas do estabelecimento identificado anteriormente, auferidos nos últimos 12 (doze) meses.
 
 DECLARO que a renda bruta obtida fora do estabelecimento é composta pela soma das rendas auferidas pelos membros da (Unidade Familiar de Produção Agrária), sendo composta por:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO DE RENDA</p></td>      <td rowspan="1" colspan="1"><p>MEMBRO</p></td>      <td rowspan="1" colspan="1"><p>RENDA(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| TIPO DE RENDA | MEMBRO | RENDA(R$) |
+| --- | --- | --- |
 
 DECLARO para todos os fins de direito e sob as penas da Lei, serem verdadeiras as informações prestadas nesta Declaração, ciente de que a prestação de informação falsa e/ou apresentação de documento falso poderá incorrer nas penas de crime previstas nos arts. 297, 298 e 299 do Código Penal - Decreto Lei nº 2.848, de 7 de dezembro de 1940, além da inativação do documento emitido, acaso configurada a prestação de informação falsa apurada posteriormente à emissão do documento, em procedimento que assegure a ampla defesa e o contraditório, de acordo com a legislação pertinente vigente, da Secretaria de Agricultura Familiar e Cooperativismo do Ministério da Agricultura, Pecuária e Abastecimento.
 
@@ -787,7 +789,11 @@ Por ser expressão da verdade, datam e assinam esta declaração.
 
 Local, \_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ de \_\_\_\_\_.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>LIDERANÇA 1</p></td>      <td rowspan="1" colspan="1"><p>LIDERANÇA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo: _____________________</p></td>      <td rowspan="1" colspan="1"><p>Nome completo: ____________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:_______________________________</p></td>      <td rowspan="1" colspan="1"><p>CPF:_______________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assinatura:__________________________</p></td>      <td rowspan="1" colspan="1"><p>Assinatura:________________________</p></td>     </tr>    </tbody>   </table>
+| LIDERANÇA 1 | LIDERANÇA 2 |
+| --- | --- |
+| Nome completo: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | Nome completo: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| CPF:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | CPF:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Assinatura:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | Assinatura:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
 
 ## ANEXO III — DECLARAÇÃO DE AUTODEFINIÇÃO DE IDENTIDADE ÉTNICA E DE PERTENCIMENTO ÉTNICO - INDÍGENA
 
@@ -811,7 +817,11 @@ Por ser expressão da verdade, firmamos e datamos a presente declaração.
 
 Local, \_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ de \_\_\_\_\_.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>LIDERANÇA 1</p></td>      <td rowspan="1" colspan="1"><p>LIDERANÇA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo: ___________________</p><p>_______________</p></td>      <td rowspan="1" colspan="1"><p>Nome completo: _____________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:_______________</p></td>      <td rowspan="1" colspan="1"><p>CPF:__________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assinatura:_______________</p></td>      <td rowspan="1" colspan="1"><p>Assinatura:____________</p></td>     </tr>    </tbody>   </table>
+| LIDERANÇA 1 | LIDERANÇA 2 |
+| --- | --- |
+| Nome completo: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | Nome completo: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| CPF:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | CPF:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Assinatura:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | Assinatura:\_\_\_\_\_\_\_\_\_\_\_\_ |
 
 ANEXO IV(cabeçalho da entidade)
 
@@ -915,7 +925,9 @@ E por estarem de pleno acordo, firmam este instrumento em 2 (duas) vias de igual
 
 Brasília, \_\_\_\_\_, de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ de 202\_\_\_.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>_____________________________________</p><p>Nome</p><p><em>Cargo/Função</em></p></td>      <td rowspan="1" colspan="1"><p></p><p>_____________________________________</p><p><em>Nome</em></p><p><em>Cargo/Função</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>___________________________________</p><p>Nome da</p><p>(Unidade Central/Unidade Regional)</p></td>      <td rowspan="1" colspan="1"><p></p><p>_____________________________________</p><p>Nome da</p><p>(Unidade administrativa responsável)</p></td>     </tr>    </tbody>   </table>
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Nome<br>*Cargo/Função* | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>*Nome*<br>*Cargo/Função* |
+| --- | --- |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Nome da<br>(Unidade Central/Unidade Regional) | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Nome da<br>(Unidade administrativa responsável) |
 
 ## ANEXO VI — TERMO DE ADESÃO E COMPROMISSO PARA ENTIDADE PRIVADA
 
@@ -999,4 +1011,6 @@ E por estarem de pleno acordo, firmam este instrumento em 2 (duas) vias de igual
 
 Brasília, \_\_\_\_\_, de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ de 202\_\_
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>________________________________</p><p>Nome</p><p><em>Cargo/Função</em></p></td>      <td rowspan="1" colspan="1"><p></p><p>___________________________</p><p><em>Nome</em></p><p><em>Cargo/Função</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>__________________________________</p><p>Nome da</p><p>(Unidade Central/Unidade Regional)</p></td>      <td rowspan="1" colspan="1"><p>________________________________</p><p>Nome da</p><p>(Unidade administrativa responsável)</p></td>     </tr>    </tbody>   </table>
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Nome<br>*Cargo/Função* | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>*Nome*<br>*Cargo/Função* |
+| --- | --- |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Nome da<br>(Unidade Central/Unidade Regional) | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Nome da<br>(Unidade administrativa responsável) |

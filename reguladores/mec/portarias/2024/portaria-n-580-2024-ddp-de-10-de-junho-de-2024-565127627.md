@@ -29,7 +29,11 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Renata Braga Soares</p></td>      <td rowspan="1" colspan="1"><p>9,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Rachel Faverzani Magnago</p></td>      <td rowspan="1" colspan="1"><p>8,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Renato Saint Martin Almeida</p></td>      <td rowspan="1" colspan="1"><p>8,40</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Renata Braga Soares | 9,60 |
+| 2º | Rachel Faverzani Magnago | 8,80 |
+| 3º | Renato Saint Martin Almeida | 8,40 |
 
 Lista de pessoas candidatas negras:
 

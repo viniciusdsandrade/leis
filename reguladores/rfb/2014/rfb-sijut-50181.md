@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50181/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50181/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50181"
-sha256_texto: "d7cc0a5067f5bd66f405fd38aaa9e58b82f5efa3fde0ae32c1bf76b83f478afb"
+sha256_texto: "493e9f766f8cac55331ba071705aa19aac2a43cbf80a53bc885e9cee33f935e7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 15, de 19 de fevereiro de 2014
@@ -25,7 +25,13 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 22 e 39, inciso I, da Instrução Normativa RFB nº 1.183, em virtude de não terem sido localizadas em seus respectivos domicílios tributários:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO </p>    </td>    <td>    <p>INSCRIÇÃO CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>12448.732375/2011-23 </p>    </td>    <td>    <p>29.409.844/0001-72 </p>    </td>    <td>    <p>AUTO MOTO ESCOLA DALLAS LTDA. - ME </p>    </td>   </tr>   <tr>    <td>    <p>10073.000036/2009-30 </p>    </td>    <td>    <p>02.410.718/0001-81 </p>    </td>    <td>    <p>COMPSUPRI INFORMÁTICA E TELECOMUNICAÇÕES LTDA. - ME </p>    </td>   </tr>   <tr>    <td>    <p>10730.734250/2012-06 </p>    </td>    <td>    <p>01.623.030/0001-17 </p>    </td>    <td>    <p>AUTO PEÇAS RUTAID LTDA. - ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.730399/2013-18 </p>    </td>    <td>    <p>03.156.786/0001-29 </p>    </td>    <td>    <p>MTB COMUNICAÇÃO E MARKETING LTDA. - ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.730548/2013-31 </p>    </td>    <td>    <p>10.601.617/0001-16 </p>    </td>    <td>    <p>SUSHITEKIN COMÉRCIO DE ALIMENTOS E BEBIDAS LTDA. - ME </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 12448.732375/2011-23 | 29.409.844/0001-72 | AUTO MOTO ESCOLA DALLAS LTDA. - ME |
+| 10073.000036/2009-30 | 02.410.718/0001-81 | COMPSUPRI INFORMÁTICA E TELECOMUNICAÇÕES LTDA. - ME |
+| 10730.734250/2012-06 | 01.623.030/0001-17 | AUTO PEÇAS RUTAID LTDA. - ME |
+| 12448.730399/2013-18 | 03.156.786/0001-29 | MTB COMUNICAÇÃO E MARKETING LTDA. - ME |
+| 12448.730548/2013-31 | 10.601.617/0001-16 | SUSHITEKIN COMÉRCIO DE ALIMENTOS E BEBIDAS LTDA. - ME |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

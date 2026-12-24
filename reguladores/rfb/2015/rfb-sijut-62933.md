@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62933/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62933/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62933"
-sha256_texto: "31d249109ea6d89aa406400b9ec4b9a50427895169abef1ca75ec35b4e12bc35"
+sha256_texto: "24054dc04a3535d5acf79224c6e3303dc01186e4a7047e7b9c13bdafa646583f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 17, de 30 de março de 2015
@@ -25,7 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE-RS, no uso da atribuiç�
 
 **Art. 1º** Conceder à pessoa jurídica a seguir identificada a HABILITAÇÃO no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura – REIDI, em conformidade com o disposto na Lei nº 11.488, de 15 de junho de 2007, regulamentada pelo Decreto nº 6.144, de 03 de julho de 2007, e Instrução Normativa RFB nº 758, de 25 de julho de 2007, e alterações posteriores.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial</p>  		</td>  		<td>  			<p>VENTOS  			DE POVO NOVO S.A.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>19.934.269/0001-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			da Matrícula CEI    			</p>  		</td>  		<td>  			<p>51.227.82448/77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do projeto   			</p>  		</td>  		<td>  			<p>EOL  			Povo Novo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			da portaria de aprovação do projeto   			</p>  		</td>  		<td>  			<p>Portaria  			MME nº 22, de 28/01/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido   			</p>  		</td>  		<td>  			<p>Energia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			estimado para execução do projeto</p>  		</td>  		<td>  			<p>02/09/2014  			a 01/01/2016</p>  		</td>  	</tr>  </table>
+| Nome empresarial | VENTOS DE POVO NOVO S.A. |
+| --- | --- |
+| CNPJ | 19.934.269/0001-73 |
+| Número da Matrícula CEI | 51.227.82448/77 |
+| Nome do projeto | EOL Povo Novo |
+| Número da portaria de aprovação do projeto | Portaria MME nº 22, de 28/01/2015 |
+| Setor de infraestrutura favorecido | Energia |
+| Prazo estimado para execução do projeto | 02/09/2014 a 01/01/2016 |
 
 **Art. 2º** A habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do regime.
 

@@ -21,6 +21,8 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 Tornar públicos os prazos que servirão de parâmetro para o restante da referida investigação, iniciada por intermédio da Circular SECEX nº 45, de 21 de julho de 2020, publicada no Diário Oficial da União - DOU de 23 de julho de 2020, alterando o cronograma divulgado por intermédio da Circular SECEX nº 31, de 07 de maio de 2021, publicada no DOU de 10 de maio de 2021:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Disposição Legal - Decreto nº 8.058, de 2013</p></td>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="1"><p>Data Prevista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Art. 63</p></td>      <td rowspan="1" colspan="1"><p>Expedição, pela SDCOM, do parecer de determinação final</p></td>      <td rowspan="1" colspan="1"><p>15 de outubro de 2021</p></td>     </tr>    </tbody>   </table>
+| Disposição Legal - Decreto nº 8.058, de 2013 | Prazos | Data Prevista |
+| --- | --- | --- |
+| Art. 63 | Expedição, pela SDCOM, do parecer de determinação final | 15 de outubro de 2021 |
 
 LUCAS FERRAZ

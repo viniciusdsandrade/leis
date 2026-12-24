@@ -27,7 +27,7 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 25: Departamento de Música- Processo nº 23071.906336/2023-44 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATOS APROVADOS</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATOS APROVADOS
 
 2 - Edital nº 35/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +35,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 26: Departamento de Educação Física - Processo nº 23071.906006/2023-59 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARIANA CRISTINA BORGES NOVAIS</p></td>      <td rowspan="1" colspan="1"><p>9,34</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MARIANA CRISTINA BORGES NOVAIS | 9,34 |
 
 3 - Edital nº 38/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +45,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 29: Departamento de Direito Público Formal e Ética Profissional - Processo nº 23071.905428/2023-15 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>THAIS DA SILVA BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>7,71</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | THAIS DA SILVA BARBOSA | 7,71 |
 
 4 - Edital nº 39/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -51,7 +55,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 4.1.1 - Seleção nº 30: Departamento de Educação - Processo nº 23071.902111/2023-19 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ERIC MACHADO PAULUCC</p></td>      <td rowspan="1" colspan="1"><p>8,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LUCAS ESTEVES DORE</p></td>      <td rowspan="1" colspan="1"><p>7,54</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ERIC MACHADO PAULUCC | 8,02 |
+| 2º | LUCAS ESTEVES DORE | 7,54 |
 
 5 - Edital nº 42/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -59,7 +66,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 5.1.1 - Seleção nº 33: Departamento de Medicina - Processo nº 23071.905729/2023-31 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ISIS DE FREITAS ESPESCHIT BRAGA</p></td>      <td rowspan="1" colspan="1"><p>9,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MILENA DE OLIVEIRA SIMOES</p></td>      <td rowspan="1" colspan="1"><p>8,44</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ISIS DE FREITAS ESPESCHIT BRAGA | 9,40 |
+| 2º | MILENA DE OLIVEIRA SIMOES | 8,44 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -23,7 +23,28 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de SECA, COBRADE: 1.4.1.2.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>1</p></td><td><p>Acopiara</p></td></tr><tr><td><p>2</p></td><td><p>Aracati</p></td></tr><tr><td><p>3</p></td><td><p>Araripe</p></td></tr><tr><td><p>4</p></td><td><p>Assaré</p></td></tr><tr><td><p>5</p></td><td><p>Barreira</p></td></tr><tr><td><p>6</p></td><td><p>Barroquinha</p></td></tr><tr><td><p>7</p></td><td><p>Bela Cruz</p></td></tr><tr><td><p>8</p></td><td><p>Caucaia</p></td></tr><tr><td><p>9</p></td><td><p>Cedro</p></td></tr><tr><td><p>10</p></td><td><p>Choró</p></td></tr><tr><td><p>11</p></td><td><p>Crato</p></td></tr><tr><td><p>12</p></td><td><p>Farias Brito</p></td></tr><tr><td><p>13</p></td><td><p>Icapuí</p></td></tr><tr><td><p>14</p></td><td><p>Jardim</p></td></tr><tr><td><p>15</p></td><td><p>Madalena</p></td></tr><tr><td><p>16</p></td><td><p>Missão Velha</p></td></tr><tr><td><p>17</p></td><td><p>Ocara</p></td></tr><tr><td><p>18</p></td><td><p>Quixeramobim</p></td></tr><tr><td><p>19</p></td><td><p>Tabuleiro do Norte</p></td></tr><tr><td><p>20</p></td><td><p>Tamboril</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 1 | Acopiara |
+| 2 | Aracati |
+| 3 | Araripe |
+| 4 | Assaré |
+| 5 | Barreira |
+| 6 | Barroquinha |
+| 7 | Bela Cruz |
+| 8 | Caucaia |
+| 9 | Cedro |
+| 10 | Choró |
+| 11 | Crato |
+| 12 | Farias Brito |
+| 13 | Icapuí |
+| 14 | Jardim |
+| 15 | Madalena |
+| 16 | Missão Velha |
+| 17 | Ocara |
+| 18 | Quixeramobim |
+| 19 | Tabuleiro do Norte |
+| 20 | Tamboril |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

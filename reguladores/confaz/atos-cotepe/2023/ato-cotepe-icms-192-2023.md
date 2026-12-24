@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda da Bahi
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: BAHIA</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>BA</p> </td> <td> <p>22.849.328/0005-43</p> </td> <td> <p>133.518.658</p> </td> <td> <p>A G B LOGISTICA LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: BAHIA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>26</td><td>BA</td><td>22.849.328/0005-43</td><td>133.518.658</td><td>A G B LOGISTICA LTDA</td></tr>
+</table>
 
 ”.
 

@@ -43,7 +43,55 @@ Ficam acrescentados os seguintes produtos ao Anexo do Convênio ICMS 95/98 :
 
 "ANEXO AO CONVÊNIO ICMS 95/98
 
-<table><tr><td>            <p>     DESCRIÇÃO DO PRODUTO    </p>   </td>   <td>            <p>     CLASSIFICAÇÃO NBM/SH    </p>   </td>  </tr><tr><td colspan="2">             <p>     VACINAS    </p>   </td>  </tr><tr><td>             <p>     Vacina contra Meningite B    </p>   </td>   <td>            <p>     3002.20.25    </p>   </td>  </tr><tr><td>             <p>     Vacina contra Rotavirus    </p>   </td>   <td>            <p>     3002.20.29    </p>   </td>  </tr><tr><td>             <p>     Vacina Pentavalente    </p>   </td>   <td>            <p>     3002.20.29    </p>   </td>  </tr><tr><td>             <p>     Outras vacinas para medicina humana    </p>   </td>   <td>            <p>     3002.20.29    </p>   </td>  </tr><tr><td colspan="2">             <p>     IMUNOGLOBULINAS    </p>   </td>  </tr><tr><td>             <p>     Outras imunoglobulinas    </p>   </td>   <td>            <p>     3002.10.39    </p>   </td>  </tr><tr><td>             <p>     Outras frações do sangue, produtos imunológicos modificados exceto medicamento    </p>   </td>   <td>            <p>     3002.10.29    </p>   </td>  </tr><tr><td colspan="2">             <p>     SOROS    </p>   </td>  </tr><tr><td>             <p>     Outros anti-soros    </p>   </td>   <td>            <p>     3002.10.19    </p>   </td>  </tr><tr><td colspan="2">             <p>     MEDICAMENTOS    </p>   </td>  </tr><tr><td>             <p>     Acetato de Medrox Progesterona    </p>   </td>   <td>            <p>     3004.39.39    </p>   </td>  </tr><tr><td>             <p>     Anfotericina B    </p>   </td>   <td>            <p>     3002.10.39    </p>   </td>  </tr><tr><td>             <p>     Anfotericina B Lipossomal    </p>   </td>   <td>            <p>     3002.10.39    </p>   </td>  </tr><tr><td>             <p>     Ciclocerina    </p>   </td>   <td>            <p>     3004.90.99    </p>   </td>  </tr><tr><td>             <p>     Clofazimina    </p>   </td>   <td>            <p>     3004.90.99    </p>   </td>  </tr><tr><td>             <p>     Dietilcarbamazina    </p>   </td>   <td>            <p>     3004.90.99    </p>   </td>  </tr><tr><td>             <p>     Dicloridreto de Quinina    </p>   </td>   <td>            <p>     3004.90.99    </p>   </td>  </tr><tr><td>             <p>     Isotionato de Pentamidina    </p>   </td>   <td>            <p>     3004.90.19    </p>   </td>  </tr><tr><td>             <p>     Outros medicamentos não especificados    </p>   </td>   <td>            <p>     3004.90.99    </p>   </td>  </tr><tr><td>             <p>     Sulfato de Quinina    </p>   </td>   <td>            <p>     3004.90.99    </p>   </td>  </tr><tr><td>             <p>     Zidovudina    </p>   </td>   <td>            <p>     3004.90.99    </p>   </td>  </tr><tr><td>             <p>     Zidovudina (AZT)    </p>   </td>   <td>            <p>     2934.99.22    </p>   </td>  </tr><tr><td>             <p>     Zidovudina (AZT)    </p>   </td>   <td>            <p>     3004.90.79    </p>   </td>  </tr><tr><td>             <p>     Dicloridrato de Quinina    </p>   </td>   <td>            <p>     3004.90.99    </p>   </td>  </tr><tr><td>             <p>     Dicloridrato de Quinina    </p>   </td>   <td>            <p>     2939.21.00    </p>   </td>  </tr><tr><td>             <p>     Artequin    </p>   </td>   <td>            <p>     3004.90.99    </p>   </td>  </tr><tr><td colspan="2">             <p>     INSETICIDAS    </p>   </td>  </tr><tr><td>             <p>     A base de Cipermetrina    </p>   </td>   <td>            <p>     3808.10.23    </p>   </td>  </tr><tr><td>             <p>     A base de Cipermetrina    </p>   </td>   <td>            <p>     3808.10.29    </p>   </td>  </tr><tr><td>             <p>     A base de óleo mineral    </p>   </td>   <td>            <p>     3808.10.27    </p>   </td>  </tr><tr><td>             <p>     Alphacipermetrina    </p>   </td>   <td>            <p>     3808.10.29    </p>   </td>  </tr><tr><td>             <p>     Niclosamida    </p>   </td>   <td>            <p>     3808.10.29    </p>   </td>  </tr><tr><td>             <p>     Organofosforado    </p>   </td>   <td>            <p>     3808.10.29    </p>   </td>  </tr><tr><td>             <p>     Piretróides sintéticos    </p>   </td>   <td>            <p>     3808.10.29    </p>   </td>  </tr><tr><td>             <p>     Pirimifos    </p>   </td>   <td>            <p>     3808.10.29    </p>   </td>  </tr><tr><td>             <p>     Outros inseticidas    </p>   </td>   <td>            <p>     3808.90.29    </p>   </td>  </tr><tr><td>             <p>     Outros inseticidas apresentados de outro modo    </p>   </td>   <td>            <p>     3808.10.29    </p>   </td>  </tr><tr><td colspan="2">             <p>     OUTROS    </p>   </td>  </tr><tr><td>             <p>     Kits para diagnóstico (diversos)    </p>   </td>   <td>            <p>     3006.30.29    </p>   </td>  </tr><tr><td>             <p>     Kits Rotavirus    </p>   </td>   <td>            <p>     3006.30.29    </p>   </td>  </tr><tr><td>             <p>     Reagentes de origem microbiana    </p>   </td>   <td>            <p>     3002.90.10    </p>   </td>  </tr><tr><td>             <p>     Armadilhas para mosquito (cone plástico e nylon)    </p>   </td>   <td>            <p>     3917.33.00    </p>   </td>  </tr><tr><td>             <p>     Dispositivo Intra Uterino (DIU)    </p>   </td>   <td>            <p>     3926.90.90    </p>   </td>  </tr><tr><td>             <p>     Outras frações de sangue (medicamento)    </p>   </td>   <td>            <p>     3002.10.39    </p>   </td>  </tr><tr><td>             <p>     Outras frações de sangue (exceto medicamento) - Kits    </p>   </td>   <td>            <p>     3002.10.29    </p>   </td>  </tr></table>
+<table>
+<tr><td>DESCRIÇÃO DO PRODUTO</td><td>CLASSIFICAÇÃO NBM/SH</td></tr>
+<tr><td colspan="2">VACINAS</td></tr>
+<tr><td>Vacina contra Meningite B</td><td>3002.20.25</td></tr>
+<tr><td>Vacina contra Rotavirus</td><td>3002.20.29</td></tr>
+<tr><td>Vacina Pentavalente</td><td>3002.20.29</td></tr>
+<tr><td>Outras vacinas para medicina humana</td><td>3002.20.29</td></tr>
+<tr><td colspan="2">IMUNOGLOBULINAS</td></tr>
+<tr><td>Outras imunoglobulinas</td><td>3002.10.39</td></tr>
+<tr><td>Outras frações do sangue, produtos imunológicos modificados exceto medicamento</td><td>3002.10.29</td></tr>
+<tr><td colspan="2">SOROS</td></tr>
+<tr><td>Outros anti-soros</td><td>3002.10.19</td></tr>
+<tr><td colspan="2">MEDICAMENTOS</td></tr>
+<tr><td>Acetato de Medrox Progesterona</td><td>3004.39.39</td></tr>
+<tr><td>Anfotericina B</td><td>3002.10.39</td></tr>
+<tr><td>Anfotericina B Lipossomal</td><td>3002.10.39</td></tr>
+<tr><td>Ciclocerina</td><td>3004.90.99</td></tr>
+<tr><td>Clofazimina</td><td>3004.90.99</td></tr>
+<tr><td>Dietilcarbamazina</td><td>3004.90.99</td></tr>
+<tr><td>Dicloridreto de Quinina</td><td>3004.90.99</td></tr>
+<tr><td>Isotionato de Pentamidina</td><td>3004.90.19</td></tr>
+<tr><td>Outros medicamentos não especificados</td><td>3004.90.99</td></tr>
+<tr><td>Sulfato de Quinina</td><td>3004.90.99</td></tr>
+<tr><td>Zidovudina</td><td>3004.90.99</td></tr>
+<tr><td>Zidovudina (AZT)</td><td>2934.99.22</td></tr>
+<tr><td>Zidovudina (AZT)</td><td>3004.90.79</td></tr>
+<tr><td>Dicloridrato de Quinina</td><td>3004.90.99</td></tr>
+<tr><td>Dicloridrato de Quinina</td><td>2939.21.00</td></tr>
+<tr><td>Artequin</td><td>3004.90.99</td></tr>
+<tr><td colspan="2">INSETICIDAS</td></tr>
+<tr><td>A base de Cipermetrina</td><td>3808.10.23</td></tr>
+<tr><td>A base de Cipermetrina</td><td>3808.10.29</td></tr>
+<tr><td>A base de óleo mineral</td><td>3808.10.27</td></tr>
+<tr><td>Alphacipermetrina</td><td>3808.10.29</td></tr>
+<tr><td>Niclosamida</td><td>3808.10.29</td></tr>
+<tr><td>Organofosforado</td><td>3808.10.29</td></tr>
+<tr><td>Piretróides sintéticos</td><td>3808.10.29</td></tr>
+<tr><td>Pirimifos</td><td>3808.10.29</td></tr>
+<tr><td>Outros inseticidas</td><td>3808.90.29</td></tr>
+<tr><td>Outros inseticidas apresentados de outro modo</td><td>3808.10.29</td></tr>
+<tr><td colspan="2">OUTROS</td></tr>
+<tr><td>Kits para diagnóstico (diversos)</td><td>3006.30.29</td></tr>
+<tr><td>Kits Rotavirus</td><td>3006.30.29</td></tr>
+<tr><td>Reagentes de origem microbiana</td><td>3002.90.10</td></tr>
+<tr><td>Armadilhas para mosquito (cone plástico e nylon)</td><td>3917.33.00</td></tr>
+<tr><td>Dispositivo Intra Uterino (DIU)</td><td>3926.90.90</td></tr>
+<tr><td>Outras frações de sangue (medicamento)</td><td>3002.10.39</td></tr>
+<tr><td>Outras frações de sangue (exceto medicamento) - Kits</td><td>3002.10.29</td></tr>
+</table>
 
 ".
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71874/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71874/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71874"
-sha256_texto: "e1218349812ba7c28a2300a1bf5b3206ff4db33aa0c4962d85e41e96fc5f30fe"
+sha256_texto: "3eb34651a4b3a97dde58f555df943881f10112bd6dc94af79ecb0a21c2810cf5"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 16, de 23 de fevereiro de 2016
@@ -27,7 +27,19 @@ Art. 1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regim
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			FASTTEL ENGENHARIA LTDA   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			80.527.104/0001-98</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:  			51.233.67603/78 (SE CANOINHAS)   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENQUADRAMENTO  			AO REIDI: Portaria SPDE/MME nº 19, de 22 de Janeiro de 2015,  			publicada no DOU de 23 de Janeiro de 2015, de titularidade da  			empresa ELETROSUL CENTRAIS ELETRICAS S/A, CNPJ 00.073.957/0001-68,  			habilitada ao REIDI pelo ADE da Delegacia da Receita Federal do  			Brasil em Florianópolis nº 16,de 12 de fevereiro de  			2015,   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>publicado  			no DOU de 19 de fevereiro de 2015, no tocante ao item I do Anexo  			da referida Portaria – Reforços e Instalações  			de Transmissão de Energia Elétrica da Subestação  			Canoinhas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: conforme contrato seria de  			360(trezentos e sessenta) dias a contar da data de emissão  			das ordens de execução, e conforme consta no ADE da  			Delegacia da Receita Federal do Brasil em Florianópolis nº  			16/2015, tem estimativa até 01/09/2016.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA: Energia</p>  		</td>  	</tr>  </table>
+EMPRESA: FASTTEL ENGENHARIA LTDA
+
+CNPJ: 80.527.104/0001-98
+
+CEI: 51.233.67603/78 (SE CANOINHAS)
+
+ENQUADRAMENTO AO REIDI: Portaria SPDE/MME nº 19, de 22 de Janeiro de 2015, publicada no DOU de 23 de Janeiro de 2015, de titularidade da empresa ELETROSUL CENTRAIS ELETRICAS S/A, CNPJ 00.073.957/0001-68, habilitada ao REIDI pelo ADE da Delegacia da Receita Federal do Brasil em Florianópolis nº 16,de 12 de fevereiro de 2015,
+
+publicado no DOU de 19 de fevereiro de 2015, no tocante ao item I do Anexo da referida Portaria – Reforços e Instalações de Transmissão de Energia Elétrica da Subestação Canoinhas.
+
+PRAZO ESTIMADO DE EXECUÇÃO: conforme contrato seria de 360(trezentos e sessenta) dias a contar da data de emissão das ordens de execução, e conforme consta no ADE da Delegacia da Receita Federal do Brasil em Florianópolis nº 16/2015, tem estimativa até 01/09/2016.
+
+SETOR DE INFRAESTRUTURA: Energia
 
 **Art. 2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

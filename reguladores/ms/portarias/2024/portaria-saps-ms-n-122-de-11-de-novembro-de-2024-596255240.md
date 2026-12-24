@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE SUBSTITUTO, no uso da atribuiçã
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.073470/2014-27</p></td>      <td rowspan="1" colspan="1"><p>XXX.544.401.XX</p></td>      <td rowspan="1" colspan="1"><p>LIUSKA FERNANDEZ MARTINEZ</p></td>      <td rowspan="1" colspan="1"><p>1505841</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>VIGIA</p></td>      <td rowspan="1" colspan="1"><p>19/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.073470/2014-27 | XXX.544.401.XX | LIUSKA FERNANDEZ MARTINEZ | 1505841 | PA | VIGIA | 19/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.073470/2014-27</p></td>      <td rowspan="1" colspan="1"><p>XXX.544.401.XX</p></td>      <td rowspan="1" colspan="1"><p>LIUSKA FERNANDEZ MARTINEZ</p></td>      <td rowspan="1" colspan="1"><p>1505841</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>BELÉM</p></td>      <td rowspan="1" colspan="1"><p>07/10/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.073470/2014-27 | XXX.544.401.XX | LIUSKA FERNANDEZ MARTINEZ | 1505841 | PA | BELÉM | 07/10/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

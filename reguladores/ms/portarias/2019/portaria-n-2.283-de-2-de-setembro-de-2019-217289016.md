@@ -51,4 +51,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>270000</p></td><td><p>AL</p></td><td><p>ARAPIRACA</p></td><td><p>9099557</p></td><td><p>ESTADUAL</p></td><td><p>10.858</p></td><td><p>MOTOCICLETA (MOTOLÂNCIA)</p></td><td><p>82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLÂNCIA 192</p></td><td><p>84.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 270000 | AL | ARAPIRACA | 9099557 | ESTADUAL | 10.858 | MOTOCICLETA (MOTOLÂNCIA) | 82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLÂNCIA 192 | 84.000,00 |

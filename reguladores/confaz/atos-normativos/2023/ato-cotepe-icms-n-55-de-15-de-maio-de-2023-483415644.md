@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Par�
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: PARÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DO TTD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>30.937.909/0001-31</p></td>      <td rowspan="1" colspan="1"><p>UNIÃO INDUSTRIA E COMERCIO DO PARA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>21.03.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: PARÁ</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DO TTD</td></tr>
+<tr><td>2</td><td>PA</td><td>30.937.909/0001-31</td><td>UNIÃO INDUSTRIA E COMERCIO DO PARA LTDA.</td><td>21.03.2023</td></tr>
+</table>
 
 ".
 

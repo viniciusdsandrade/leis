@@ -31,7 +31,8 @@ C O N V Ê N I O
 
 “
 
-<table><tr><td>     <p>             190       </p><p></p>               </td>    <td>     <p>                     2844.40.90                          </p><p></p>               </td>    <td>     <p>                     Fonte de irídio - 192                          </p><p></p>               </td>   </tr></table>
+| 190 | 2844.40.90 | Fonte de irídio - 192 |
+| --- | --- | --- |
 
 ”.
 

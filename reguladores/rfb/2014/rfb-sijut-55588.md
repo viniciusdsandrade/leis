@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55588/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55588/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55588"
-sha256_texto: "10cfe1bdfef46c2b4aca7fed2c8de73ca937ef31cae9f538018553e2ef7c3d55"
+sha256_texto: "33a0120864b911d0808772ef0c7a6eb28c6ae165e54af8ac45f1da13e0839195"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 21, de 27 de agosto de 2014
@@ -35,4 +35,6 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>59.104.737/0001-05</p>  		</td>  		<td>  			<p>MARTINI  			BITTER</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>R</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 59.104.737/0001-05 | MARTINI BITTER | De 671ml até 1000ml | 2208.90.00 | R |

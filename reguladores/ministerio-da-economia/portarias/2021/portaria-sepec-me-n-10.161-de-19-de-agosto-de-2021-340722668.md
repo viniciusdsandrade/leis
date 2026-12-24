@@ -133,7 +133,16 @@ Todos os itens deste Memorial são de preenchimento obrigatório. As informaçõ
 
 3.1 Preencher campos abaixo com indicação do nome dos projetos realizados, o tipo de projeto (conforme art. 3º desta Portaria e art. 4º do Decreto nº 10.457, de 2020) e valor dispendido em cada um dos projetos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº Sequencial</p></td>      <td rowspan="1" colspan="1"><p>Nome Projeto</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Projeto</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nº Sequencial</td><td>Nome Projeto</td><td>Tipo de Projeto</td><td>Valor (R$)</td></tr>
+<tr><td>01</td><td></td><td></td><td></td></tr>
+<tr><td>02</td><td></td><td></td><td></td></tr>
+<tr><td>03</td><td></td><td></td><td></td></tr>
+<tr><td>04</td><td></td><td></td><td></td></tr>
+<tr><td>05</td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Total</td><td></td></tr>
+</table>
 
 4\. RELATÓRIO TÉCNICO DO PROJETO:
 

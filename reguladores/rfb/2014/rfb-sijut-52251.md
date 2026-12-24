@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52251/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52251/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52251"
-sha256_texto: "09abd541dea75981583ded0d3679b94e6e9e42f9f7a2ed625fc5465d2f3d857a"
+sha256_texto: "cf3f5b8ff12329a701782548109d702ea6fd08fe5a97e291a3fc4c7afa60a72a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 15, de 7 de maio de 2014
@@ -43,8 +43,46 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.218.567/0001-00</p>    </td>   </tr>   <tr>    <td>    <p>01.501.343/0001-00</p>    </td>   </tr>   <tr>    <td>    <p>01.784.770/0001-35</p>    </td>   </tr>   <tr>    <td>    <p>02.126.666/0001-16</p>    </td>   </tr>   <tr>    <td>    <p>02.259.538/0001-40</p>    </td>   </tr>   <tr>    <td>    <p>03.034.543/0001-18</p>    </td>   </tr>   <tr>    <td>    <p>03.540.342/0001-92</p>    </td>   </tr>   <tr>    <td>    <p>03.621.949/0001-05</p>    </td>   </tr>   <tr>    <td>    <p>73.234.783/0001-41</p>    </td>   </tr>   <tr>    <td>    <p>88.320.650/0001-65</p>    </td>   </tr>   <tr>    <td>    <p>89.582.092/0001-79</p>    </td>   </tr>   <tr>    <td>    <p>89.815.088/0001-03</p>    </td>   </tr>   <tr>    <td>    <p>90.081.522/0001-58</p>    </td>   </tr>   <tr>    <td>    <p>91.927.095/0001-49</p>    </td>   </tr>   <tr>    <td>    <p>92.009.182/0001-80</p>    </td>   </tr>   <tr>    <td>    <p>92.653.450/0001-00</p>    </td>   </tr>   <tr>    <td>    <p>93.082.535/0001-30</p>    </td>   </tr>   <tr>    <td>    <p>93.108.025/0001-94</p>    </td>   </tr>   <tr>    <td>    <p>93.666.121/0001-58</p>    </td>   </tr>   <tr>    <td>    <p>97.434.831/0001-03</p>    </td>   </tr>  </table>
+01.218.567/0001-00
+
+01.501.343/0001-00
+
+01.784.770/0001-35
+
+02.126.666/0001-16
+
+02.259.538/0001-40
+
+03.034.543/0001-18
+
+03.540.342/0001-92
+
+03.621.949/0001-05
+
+73.234.783/0001-41
+
+88.320.650/0001-65
+
+89.582.092/0001-79
+
+89.815.088/0001-03
+
+90.081.522/0001-58
+
+91.927.095/0001-49
+
+92.009.182/0001-80
+
+92.653.450/0001-00
+
+93.082.535/0001-30
+
+93.108.025/0001-94
+
+93.666.121/0001-58
+
+97.434.831/0001-03
 
 CPF da pessoa física excluída
 
-<table>   <tr>    <td>    <p>019.387.110-68</p>    </td>   </tr>  </table>
+019.387.110-68

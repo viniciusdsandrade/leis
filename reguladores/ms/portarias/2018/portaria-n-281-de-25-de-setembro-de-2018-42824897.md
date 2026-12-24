@@ -27,4 +27,6 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>DIEGO MANUEL OLIVA REYES</p></td><td><p>V960610X</p></td><td><p>3100135</p></td><td><p>25000.194023/2013-20</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| DIEGO MANUEL OLIVA REYES | V960610X | 3100135 | 25000.194023/2013-20 |

@@ -53,4 +53,19 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>280000</p></td><td><p>SE</p></td><td><p>CANINDÉ DO SÃO FRANCISCO</p></td><td><p>7302924</p></td><td><p>ESTADUAL</p></td><td><p>83335</p></td><td><p>USB</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA</p></td><td><p>105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7016123</p></td><td></td><td><p>83335</p></td><td><p>USA</p></td><td></td><td><p>116.652,00</p></td></tr><tr><td></td><td></td><td><p>LAGARTO</p></td><td><p>7016662</p></td><td></td><td><p>83335</p></td><td><p>USB</p></td><td></td><td><p>105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7016131</p></td><td></td><td><p>83335</p></td><td><p>USA</p></td><td></td><td><p>116.652,00</p></td></tr><tr><td></td><td></td><td><p>MONTE ALEGRE DE SERGIPE</p></td><td><p>7016905</p></td><td></td><td><p>83335</p></td><td><p>USB</p></td><td></td><td><p>105.528,00</p></td></tr><tr><td></td><td></td><td><p>NEÓPOLIS</p></td><td><p>7016255</p></td><td></td><td><p>83335</p></td><td><p>USB</p></td><td></td><td><p>105.528,00</p></td></tr><tr><td></td><td></td><td><p>NOSSA SENHORA DO SOCORRO</p></td><td><p>7016204</p></td><td></td><td><p>83335</p></td><td><p>USA</p></td><td></td><td><p>116.652,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7016263</p></td><td></td><td><p>83335</p></td><td><p>USB</p></td><td></td><td><p>105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7016670</p></td><td></td><td><p>83335</p></td><td><p>USB</p></td><td></td><td><p>105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7545037</p></td><td></td><td><p>83335</p></td><td><p>USB</p></td><td></td><td><p>105.528,00</p></td></tr><tr><td></td><td></td><td><p>SALGADO</p></td><td><p>7545096</p></td><td></td><td><p>83335</p></td><td><p>USB</p></td><td></td><td><p>105.528,00</p></td></tr><tr><td></td><td></td><td><p>SÃO CRISTÓVÃO</p></td><td><p>7016336</p></td><td></td><td><p>83335</p></td><td><p>USB</p></td><td></td><td><p>105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7303106</p></td><td></td><td><p>83335</p></td><td><p>USA</p></td><td></td><td><p>116.652,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.416.360,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 280000 | SE | CANINDÉ DO SÃO FRANCISCO | 7302924 | ESTADUAL | 83335 | USB | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA | 105.528,00 |
+|  |  |  | 7016123 |  | 83335 | USA |  | 116.652,00 |
+|  |  | LAGARTO | 7016662 |  | 83335 | USB |  | 105.528,00 |
+|  |  |  | 7016131 |  | 83335 | USA |  | 116.652,00 |
+|  |  | MONTE ALEGRE DE SERGIPE | 7016905 |  | 83335 | USB |  | 105.528,00 |
+|  |  | NEÓPOLIS | 7016255 |  | 83335 | USB |  | 105.528,00 |
+|  |  | NOSSA SENHORA DO SOCORRO | 7016204 |  | 83335 | USA |  | 116.652,00 |
+|  |  |  | 7016263 |  | 83335 | USB |  | 105.528,00 |
+|  |  |  | 7016670 |  | 83335 | USB |  | 105.528,00 |
+|  |  |  | 7545037 |  | 83335 | USB |  | 105.528,00 |
+|  |  | SALGADO | 7545096 |  | 83335 | USB |  | 105.528,00 |
+|  |  | SÃO CRISTÓVÃO | 7016336 |  | 83335 | USB |  | 105.528,00 |
+|  |  |  | 7303106 |  | 83335 | USA |  | 116.652,00 |
+| TOTAL | 1.416.360,00 |  |  |  |  |  |  |  |

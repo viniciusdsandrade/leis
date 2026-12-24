@@ -29,7 +29,11 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda e Planejamento do Estado 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>707.</p></td>      <td rowspan="1" colspan="1"><p>H8 ALS INDÚSTRIA AERONÁUTICA LTDA</p><p>CNPJ: 03.619.857/0001-82</p><p>IE: 489.015.450.116</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>707.</td><td>H8 ALS INDÚSTRIA AERONÁUTICA LTDA<br>CNPJ: 03.619.857/0001-82<br>IE: 489.015.450.116</td></tr>
+</table>
 
 ".
 

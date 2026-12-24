@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45841/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45841/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45841"
-sha256_texto: "f1ee76f846249ded83d1c09cbc59f3c9fd469b4ab235428ec57497395df3caaf"
+sha256_texto: "63d3578dab1764296f35550ddf9493f65e40b77f1c5998ba0ee0f17eeb792b3a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 218, de 28 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>FZ ADMINISTRADORA BENS PRÓPRIOS LTDA.</p>    </td>    <td>    <p>11.489.749/0001-60</p>    </td>    <td>    <p>19515.720994/2013-35</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| FZ ADMINISTRADORA BENS PRÓPRIOS LTDA. | 11.489.749/0001-60 | 19515.720994/2013-35 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 36, de 17 de junho de 2013, publicado no DOU nº 121, de 26 de junho de 2013, pág. 124. Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

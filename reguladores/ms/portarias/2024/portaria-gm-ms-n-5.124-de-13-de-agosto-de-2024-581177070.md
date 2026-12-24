@@ -43,4 +43,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>VALOR (PARCELA ÚNICA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Ribeirão Preto</p></td>      <td rowspan="1" colspan="1"><p>354340</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>UAA</p></td>      <td rowspan="1" colspan="1"><p>200186</p></td>      <td rowspan="1" colspan="1"><p>R$ 70.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | GESTÃO | ESTABELECIMENTO | Nº DA PROPOSTA SAIPS | VALOR (PARCELA ÚNICA) |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | Ribeirão Preto | 354340 | Municipal | UAA | 200186 | R$ 70.000,00 |

@@ -85,19 +85,86 @@ MURILO ROSA, CD. - Presidente.
 
 ## ANEXO I — QUADRO DE PESSOAL
 
-<table><tr></tr><tr><td><p>CLASSE</p></td><td><p>CARGO</p></td><td><p>VAGAS</p></td><td><p>LOTAÇÃO</p></td></tr><tr><td><p>ANALISTA</p></td><td><p>ADMINISTRADOR</p></td><td><p>1</p></td><td><p>FLORIANÓPOLIS</p></td></tr><tr><td></td><td><p>ADVOGADO</p></td><td><p>3</p></td><td><p>FLORIANÓPOLIS</p></td></tr><tr><td></td><td><p>CONTADOR</p></td><td><p>1</p></td><td><p>FLORIANÓPOLIS</p></td></tr><tr><td></td><td><p>FISCAL CIRURGIÃO-DENTISTA</p></td><td><p>1</p></td><td><p>FLORIANÓPOLIS</p></td></tr><tr><td><p>TÉCNICO</p></td><td><p>TÉCNICO EM INFORMÁTICA</p></td><td><p>2</p></td><td><p>FLORIANÓPOLIS</p></td></tr><tr><td></td><td><p>WEB DESIGNER</p></td><td><p>1</p></td><td><p>FLORIANÓPOLIS</p></td></tr><tr><td><p>AGENTE FISCAL</p></td><td><p>AGENTE FISCAL</p></td><td><p>15</p></td><td><p>BLUMENAU</p></td></tr><tr><td></td><td></td><td></td><td><p>CHAPECÓ</p></td></tr><tr><td></td><td></td><td></td><td><p>CRICIÚMA</p></td></tr><tr><td></td><td></td><td></td><td><p>FLORIANÓPOLIS</p></td></tr><tr><td></td><td></td><td></td><td><p>LAGES</p></td></tr><tr><td></td><td></td><td></td><td><p>JOINVILLE</p></td></tr><tr><td></td><td></td><td></td><td><p>JOAÇABA</p></td></tr><tr><td><p>ASSISTENTE II</p></td><td><p>ASSISTENTE ADMINISTRATIVO</p></td><td><p>19</p></td><td><p>CHAPECÓ</p></td></tr><tr><td></td><td></td><td></td><td><p>CRICIÚMA</p></td></tr><tr><td></td><td></td><td></td><td><p>FLORIANÓPOLIS</p></td></tr><tr><td></td><td></td><td></td><td><p>BLUMENAU</p></td></tr><tr><td></td><td></td><td></td><td><p>JOINVILLE</p></td></tr><tr><td></td><td></td><td></td><td><p>LAGES</p></td></tr><tr><td></td><td><p>MOTORISTA</p></td><td><p>1</p></td><td><p>FLORIANÓPOLIS</p></td></tr><tr><td><p>ASSSITENTE I</p></td><td><p>RECEPCIONISTA</p></td><td><p>2</p></td><td><p>FLORIANÓPOLIS</p></td></tr><tr><td><p>AUXILIAR</p></td><td><p>AUXILIAR DE SERVIÇOS GERAIS</p></td><td><p>2</p></td><td><p>FLORIANÓPOLIS</p></td></tr><tr><td><p>TOTAL:</p></td><td><p>48</p></td></tr></table>
+| CLASSE | CARGO | VAGAS | LOTAÇÃO |
+| --- | --- | --- | --- |
+| ANALISTA | ADMINISTRADOR | 1 | FLORIANÓPOLIS |
+|  | ADVOGADO | 3 | FLORIANÓPOLIS |
+|  | CONTADOR | 1 | FLORIANÓPOLIS |
+|  | FISCAL CIRURGIÃO-DENTISTA | 1 | FLORIANÓPOLIS |
+| TÉCNICO | TÉCNICO EM INFORMÁTICA | 2 | FLORIANÓPOLIS |
+|  | WEB DESIGNER | 1 | FLORIANÓPOLIS |
+| AGENTE FISCAL | AGENTE FISCAL | 15 | BLUMENAU |
+|  |  |  | CHAPECÓ |
+|  |  |  | CRICIÚMA |
+|  |  |  | FLORIANÓPOLIS |
+|  |  |  | LAGES |
+|  |  |  | JOINVILLE |
+|  |  |  | JOAÇABA |
+| ASSISTENTE II | ASSISTENTE ADMINISTRATIVO | 19 | CHAPECÓ |
+|  |  |  | CRICIÚMA |
+|  |  |  | FLORIANÓPOLIS |
+|  |  |  | BLUMENAU |
+|  |  |  | JOINVILLE |
+|  |  |  | LAGES |
+|  | MOTORISTA | 1 | FLORIANÓPOLIS |
+| ASSSITENTE I | RECEPCIONISTA | 2 | FLORIANÓPOLIS |
+| AUXILIAR | AUXILIAR DE SERVIÇOS GERAIS | 2 | FLORIANÓPOLIS |
+| TOTAL: | 48 |  |  |
 
 ## ANEXO II — QUADRO DE CARGOS EM COMISSÃO
 
-<table><tr></tr><tr><td><p>CARGO</p></td><td><p>VAGAS</p></td><td><p>SALÁRIO</p></td></tr><tr><td><p>ASSESSOR DA DIRETORIA</p></td><td><p>02</p></td><td><p>R$ 6.870,60</p></td></tr><tr><td><p>ASSESSOR FINANCEIRO</p></td><td><p>01</p></td><td><p>R$ 5.809,83</p></td></tr><tr><td><p>ASSESSOR JURÍDICO</p></td><td><p>01</p></td><td><p>R$ 4.700,00</p></td></tr><tr><td><p>ASSESSOR ADMINISTRATIVO</p></td><td><p>03</p></td><td><p>R$ 4.700,00</p></td></tr><tr><td><p>ASSESSOR DE FISCALIZAÇÃO</p></td><td><p>01</p></td><td><p>R$ 4.700,00</p></td></tr><tr><td><p>ASSESSOR DE COBRANÇA</p></td><td><p>01</p></td><td><p>R$ 2.754,08</p></td></tr><tr><td><p>TOTAL:</p></td><td><p>09</p></td></tr></table>
+| CARGO | VAGAS | SALÁRIO |
+| --- | --- | --- |
+| ASSESSOR DA DIRETORIA | 02 | R$ 6.870,60 |
+| ASSESSOR FINANCEIRO | 01 | R$ 5.809,83 |
+| ASSESSOR JURÍDICO | 01 | R$ 4.700,00 |
+| ASSESSOR ADMINISTRATIVO | 03 | R$ 4.700,00 |
+| ASSESSOR DE FISCALIZAÇÃO | 01 | R$ 4.700,00 |
+| ASSESSOR DE COBRANÇA | 01 | R$ 2.754,08 |
+| TOTAL: | 09 |  |
 
 ## ANEXO III — QUADRO DE CORRELAÇÃO
 
-<table><tr></tr><tr><td><p>SITUAÇÃO ATUAL</p></td><td><p>SITUAÇÃO NOVA</p></td></tr><tr><td><p>AUXILIAR ADMINISTRATIVO</p></td><td><p>ASSISTENTE ADMINISTRATIVO</p></td></tr><tr><td><p>FISCAL</p></td><td><p>AGENTE FISCAL</p></td></tr><tr><td><p>PROCURADOR JURÍDICO</p></td><td><p>ADVOGADO</p></td></tr><tr><td><p>ENCARREGADO DO CPD</p></td><td><p>TÉCNICO EM INFORMÁTICA</p></td></tr></table>
+| SITUAÇÃO ATUAL | SITUAÇÃO NOVA |
+| --- | --- |
+| AUXILIAR ADMINISTRATIVO | ASSISTENTE ADMINISTRATIVO |
+| FISCAL | AGENTE FISCAL |
+| PROCURADOR JURÍDICO | ADVOGADO |
+| ENCARREGADO DO CPD | TÉCNICO EM INFORMÁTICA |
 
 ## ANEXO IV — TABELA SALARIAL
 
-<table><tr></tr><tr><td><p>CLASSE</p></td><td><p>NÍVEL</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td></tr><tr><td><p>AUXILIAR</p></td><td><p>JUNIOR</p></td><td><p>R$ 1.210,00</p></td><td><p>R$ 1.234,20</p></td><td><p>R$ 1.258,88</p></td><td><p>R$ 1.284,06</p></td><td><p>R$ 1.309,74</p></td><td><p>R$ 1.335,94</p></td><td><p>R$ 1.362,66</p></td><td><p>R$ 1.389,91</p></td></tr><tr><td></td><td><p>PLENO</p></td><td><p>R$ 1.598,40</p></td><td><p>R$ 1.630,36</p></td><td><p>R$ 1.662,97</p></td><td><p>R$ 1.696,23</p></td><td><p>R$ 1.730,16</p></td><td><p>R$ 1.764,76</p></td><td><p>R$ 1.800,05</p></td><td><p>R$ 1.836,05</p></td></tr><tr><td></td><td><p>SENIOR</p></td><td><p>R$ 2.111,46</p></td><td><p>R$ 2.153,69</p></td><td><p>R$ 2.196,77</p></td><td><p>R$ 2.240,70</p></td><td><p>R$ 2.285,52</p></td><td><p>R$ 2.331,23</p></td><td><p>R$ 2.377,85</p></td><td><p>R$ 2.425,41</p></td></tr><tr><td><p>CARGO: AUXILIAR DE SERVIÇOS GERAIS.</p></td></tr><tr><td><p>CLASSE</p></td><td><p>NÍVEL</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td></tr><tr><td><p>OPERACIONAL I</p></td><td><p>JUNIOR</p></td><td><p>R$ 1.512,50</p></td><td><p>R$ 1.542,75</p></td><td><p>R$ 1.573,61</p></td><td><p>R$ 1.605,08</p></td><td><p>R$ 1.637,18</p></td><td><p>R$ 1.669,92</p></td><td><p>R$ 1.703,32</p></td><td><p>R$ 1.737,39</p></td></tr><tr><td></td><td><p>PLENO</p></td><td><p>R$ 1.998,00</p></td><td><p>R$ 2.037,96</p></td><td><p>R$ 2.078,71</p></td><td><p>R$ 2.120,29</p></td><td><p>R$ 2.162,69</p></td><td><p>R$ 2.205,95</p></td><td><p>R$ 2.250,07</p></td><td><p>R$ 2.295,07</p></td></tr><tr><td></td><td><p>SENIOR</p></td><td><p>R$ 2.639,33</p></td><td><p>R$ 2.692,12</p></td><td><p>R$ 2.745,96</p></td><td><p>R$ 2.800,88</p></td><td><p>R$ 2.856,89</p></td><td><p>R$ 2.914,03</p></td><td><p>R$ 2.972,31</p></td><td><p>R$ 3.031,76</p></td></tr><tr><td><p>CARGO: RECEPCIONISTA.</p></td></tr><tr><td><p>CLASSE</p></td><td><p>NÍVEL</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td></tr><tr><td><p>OPERACIONAL II</p></td><td><p>JUNIOR</p></td><td><p>R$ 1.815,00</p></td><td><p>R$ 1.851,30</p></td><td><p>R$ 1.888,33</p></td><td><p>R$ 1.926,09</p></td><td><p>R$ 1.964,61</p></td><td><p>R$ 2.003,91</p></td><td><p>R$ 2.043,98</p></td><td><p>R$ 2.084,86</p></td></tr><tr><td></td><td><p>PLENO</p></td><td><p>R$ 2.397,59</p></td><td><p>R$ 2.445,55</p></td><td><p>R$ 2.494,46</p></td><td><p>R$ 2.544,35</p></td><td><p>R$ 2.595,23</p></td><td><p>R$ 2.647,14</p></td><td><p>R$ 2.700,08</p></td><td><p>R$ 2.754,08</p></td></tr><tr><td></td><td><p>SENIOR</p></td><td><p>R$ 3.167,19</p></td><td><p>R$ 3.230,54</p></td><td><p>R$ 3.295,15</p></td><td><p>R$ 3.361,05</p></td><td><p>R$ 3.428,27</p></td><td><p>R$ 3.496,84</p></td><td><p>R$ 3.566,78</p></td><td><p>R$ 3.638,11</p></td></tr><tr><td><p>CARGO: ASSISTENTE ADMINISTRATIVO E MOTORISTA.</p></td></tr><tr><td><p>CLASSE</p></td><td><p>NÍVEL</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td></tr><tr><td><p>AGENTE FISCAL</p></td><td><p>JUNIOR</p></td><td><p>R$ 2.178,00</p></td><td><p>R$ 2.221,56</p></td><td><p>R$ 2.265,99</p></td><td><p>R$ 2.311,31</p></td><td><p>R$ 2.357,54</p></td><td><p>R$ 2.404,69</p></td><td><p>R$ 2.452,78</p></td><td><p>R$ 2.501,84</p></td></tr><tr><td></td><td><p>PLENO</p></td><td><p>R$ 2.877,11</p></td><td><p>R$ 2.934,66</p></td><td><p>R$ 2.993,35</p></td><td><p>R$ 3.053,22</p></td><td><p>R$ 3.114,28</p></td><td><p>R$ 3.176,57</p></td><td><p>R$ 3.240,10</p></td><td><p>R$ 3.304,90</p></td></tr><tr><td></td><td><p>SENIOR</p></td><td><p>R$ 3.800,63</p></td><td><p>R$ 3.876,65</p></td><td><p>R$ 3.954,18</p></td><td><p>R$ 4.033,26</p></td><td><p>R$ 4.113,93</p></td><td><p>R$ 4.196,21</p></td><td><p>R$ 4.280,13</p></td><td><p>R$ 4.365,73</p></td></tr><tr><td><p>CARGO: AGENTE FISCAL.</p></td></tr><tr><td><p>CLASSE</p></td><td><p>NÍVEL</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td></tr><tr><td><p>TECNICO</p></td><td><p>JUNIOR</p></td><td><p>R$ 2.420,00</p></td><td><p>R$ 2.468,40</p></td><td><p>R$ 2.517,77</p></td><td><p>R$ 2.568,12</p></td><td><p>R$ 2.619,49</p></td><td><p>R$ 2.671,88</p></td><td><p>R$ 2.725,31</p></td><td><p>R$ 2.779,82</p></td></tr><tr><td></td><td><p>PLENO</p></td><td><p>R$ 3.196,79</p></td><td><p>R$ 3.260,73</p></td><td><p>R$ 3.325,94</p></td><td><p>R$ 3.392,46</p></td><td><p>R$ 3.460,31</p></td><td><p>R$ 3.529,52</p></td><td><p>R$ 3.600,11</p></td><td><p>R$ 3.672,11</p></td></tr><tr><td></td><td><p>SENIOR</p></td><td><p>R$ 4.222,93</p></td><td><p>R$ 4.307,38</p></td><td><p>R$ 4.393,53</p></td><td><p>R$ 4.481,40</p></td><td><p>R$ 4.571,03</p></td><td><p>R$ 4.662,45</p></td><td><p>R$ 4.755,70</p></td><td><p>R$ 4.850,81</p></td></tr><tr><td><p>CARGO: TÉCNICO EM INFORMÁTICA E WEB DESIGNER.</p></td></tr><tr><td><p>CLASSE</p></td><td><p>NÍVEL</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td></tr><tr><td><p>ANALISTA</p></td><td><p>JUNIOR</p></td><td><p>R$ 4.114,00</p></td><td><p>R$ 4.196,28</p></td><td><p>R$ 4.280,21</p></td><td><p>R$ 4.365,81</p></td><td><p>R$ 4.453,13</p></td><td><p>R$ 4.542,19</p></td><td><p>R$ 4.633,03</p></td><td><p>R$ 4.725,69</p></td></tr><tr><td></td><td><p>PLENO</p></td><td><p>R$ 5.434,55</p></td><td><p>R$ 5.543,24</p></td><td><p>R$ 5.654,10</p></td><td><p>R$ 5.767,18</p></td><td><p>R$ 5.882,53</p></td><td><p>R$ 6.000,18</p></td><td><p>R$ 6.120,18</p></td><td><p>R$ 6.242,59</p></td></tr><tr><td></td><td><p>SENIOR</p></td><td><p>R$ 7.178,97</p></td><td><p>R$ 7.322,55</p></td><td><p>R$ 7.469,00</p></td><td><p>R$ 7.618,38</p></td><td><p>R$ 7.770,75</p></td><td><p>R$ 7.926,17</p></td><td><p>R$ 8.084,69</p></td><td><p>R$ 8.246,38</p></td></tr><tr><td><p>CARGO: ADMINISTRADOR, ADVOGADO, CONTADOR E FISCAL CIRURGIÃO-DENTISTA.</p></td></tr></table>
+| CLASSE | NÍVEL | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AUXILIAR | JUNIOR | R$ 1.210,00 | R$ 1.234,20 | R$ 1.258,88 | R$ 1.284,06 | R$ 1.309,74 | R$ 1.335,94 | R$ 1.362,66 | R$ 1.389,91 |
+|  | PLENO | R$ 1.598,40 | R$ 1.630,36 | R$ 1.662,97 | R$ 1.696,23 | R$ 1.730,16 | R$ 1.764,76 | R$ 1.800,05 | R$ 1.836,05 |
+|  | SENIOR | R$ 2.111,46 | R$ 2.153,69 | R$ 2.196,77 | R$ 2.240,70 | R$ 2.285,52 | R$ 2.331,23 | R$ 2.377,85 | R$ 2.425,41 |
+| CARGO: AUXILIAR DE SERVIÇOS GERAIS. |  |  |  |  |  |  |  |  |  |
+| CLASSE | NÍVEL | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| OPERACIONAL I | JUNIOR | R$ 1.512,50 | R$ 1.542,75 | R$ 1.573,61 | R$ 1.605,08 | R$ 1.637,18 | R$ 1.669,92 | R$ 1.703,32 | R$ 1.737,39 |
+|  | PLENO | R$ 1.998,00 | R$ 2.037,96 | R$ 2.078,71 | R$ 2.120,29 | R$ 2.162,69 | R$ 2.205,95 | R$ 2.250,07 | R$ 2.295,07 |
+|  | SENIOR | R$ 2.639,33 | R$ 2.692,12 | R$ 2.745,96 | R$ 2.800,88 | R$ 2.856,89 | R$ 2.914,03 | R$ 2.972,31 | R$ 3.031,76 |
+| CARGO: RECEPCIONISTA. |  |  |  |  |  |  |  |  |  |
+| CLASSE | NÍVEL | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| OPERACIONAL II | JUNIOR | R$ 1.815,00 | R$ 1.851,30 | R$ 1.888,33 | R$ 1.926,09 | R$ 1.964,61 | R$ 2.003,91 | R$ 2.043,98 | R$ 2.084,86 |
+|  | PLENO | R$ 2.397,59 | R$ 2.445,55 | R$ 2.494,46 | R$ 2.544,35 | R$ 2.595,23 | R$ 2.647,14 | R$ 2.700,08 | R$ 2.754,08 |
+|  | SENIOR | R$ 3.167,19 | R$ 3.230,54 | R$ 3.295,15 | R$ 3.361,05 | R$ 3.428,27 | R$ 3.496,84 | R$ 3.566,78 | R$ 3.638,11 |
+| CARGO: ASSISTENTE ADMINISTRATIVO E MOTORISTA. |  |  |  |  |  |  |  |  |  |
+| CLASSE | NÍVEL | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| AGENTE FISCAL | JUNIOR | R$ 2.178,00 | R$ 2.221,56 | R$ 2.265,99 | R$ 2.311,31 | R$ 2.357,54 | R$ 2.404,69 | R$ 2.452,78 | R$ 2.501,84 |
+|  | PLENO | R$ 2.877,11 | R$ 2.934,66 | R$ 2.993,35 | R$ 3.053,22 | R$ 3.114,28 | R$ 3.176,57 | R$ 3.240,10 | R$ 3.304,90 |
+|  | SENIOR | R$ 3.800,63 | R$ 3.876,65 | R$ 3.954,18 | R$ 4.033,26 | R$ 4.113,93 | R$ 4.196,21 | R$ 4.280,13 | R$ 4.365,73 |
+| CARGO: AGENTE FISCAL. |  |  |  |  |  |  |  |  |  |
+| CLASSE | NÍVEL | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| TECNICO | JUNIOR | R$ 2.420,00 | R$ 2.468,40 | R$ 2.517,77 | R$ 2.568,12 | R$ 2.619,49 | R$ 2.671,88 | R$ 2.725,31 | R$ 2.779,82 |
+|  | PLENO | R$ 3.196,79 | R$ 3.260,73 | R$ 3.325,94 | R$ 3.392,46 | R$ 3.460,31 | R$ 3.529,52 | R$ 3.600,11 | R$ 3.672,11 |
+|  | SENIOR | R$ 4.222,93 | R$ 4.307,38 | R$ 4.393,53 | R$ 4.481,40 | R$ 4.571,03 | R$ 4.662,45 | R$ 4.755,70 | R$ 4.850,81 |
+| CARGO: TÉCNICO EM INFORMÁTICA E WEB DESIGNER. |  |  |  |  |  |  |  |  |  |
+| CLASSE | NÍVEL | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| ANALISTA | JUNIOR | R$ 4.114,00 | R$ 4.196,28 | R$ 4.280,21 | R$ 4.365,81 | R$ 4.453,13 | R$ 4.542,19 | R$ 4.633,03 | R$ 4.725,69 |
+|  | PLENO | R$ 5.434,55 | R$ 5.543,24 | R$ 5.654,10 | R$ 5.767,18 | R$ 5.882,53 | R$ 6.000,18 | R$ 6.120,18 | R$ 6.242,59 |
+|  | SENIOR | R$ 7.178,97 | R$ 7.322,55 | R$ 7.469,00 | R$ 7.618,38 | R$ 7.770,75 | R$ 7.926,17 | R$ 8.084,69 | R$ 8.246,38 |
+| CARGO: ADMINISTRADOR, ADVOGADO, CONTADOR E FISCAL CIRURGIÃO-DENTISTA. |  |  |  |  |  |  |  |  |  |
 
 ## ANEXO IV
 

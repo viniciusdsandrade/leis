@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65012/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65012/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65012"
-sha256_texto: "4c5666841b9ad0be7b4d20d9fcef0a16563e87d2fd40bf896b31f1c4d21861be"
+sha256_texto: "0ee5877a0b2b11e9ac5a44a498b0ac3063fd8b214642bc5bd35d17279372e983"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 20, de 10 de junho de 2015
@@ -39,4 +39,6 @@ FLÁVIO DE BARROS CUNHA
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(MILILITROS)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.455.771/0001-07</p>  		</td>  		<td>  			<p>AGUARDENTE  			DE CANA ADOÇADA TAMIÓ</p>  		</td>  		<td>  			<p>DE  			671ML ATÉ 1000ML</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (MILILITROS) | CÓDIGO TIPI | ENQUADRAMENTO |
+| --- | --- | --- | --- | --- |
+| 02.455.771/0001-07 | AGUARDENTE DE CANA ADOÇADA TAMIÓ | DE 671ML ATÉ 1000ML | 2208.40.00 | F |

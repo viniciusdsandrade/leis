@@ -27,18 +27,26 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SOCIN SOLUÇÕES COMERCIAIS INTEGRADAS LTDA</p> <p> </p> </td> <td> <p>68.319.656/0001-05</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0072017, nome: E-CONECT, versão:8, código MD-5:</p> <p>D43455418C797822FAA2FD1AEBD230E0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOCIN SOLUÇÕES COMERCIAIS INTEGRADAS LTDA | 68.319.656/0001-05 | Laudo de Análise Funcional de PAF-ECF número: INA0072017, nome: E-CONECT, versão:8, código MD-5:<br>D43455418C797822FAA2FD1AEBD230E0 |
 
 2\. Fundação Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Havan Lojas de Departamentos Ltda</p> <p> </p> </td> <td> <p>79.379.491/0001-83</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNO2592017, nome: PdvLojaHavan, versão: 1.1.3, código MD-5:</p> <p>650FE8E0EE7C6750479A46B312099A0A</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Havan Lojas de Departamentos Ltda | 79.379.491/0001-83 | Laudo de Análise Funcional de PAF-ECF número: UNO2592017, nome: PdvLojaHavan, versão: 1.1.3, código MD-5:<br>650FE8E0EE7C6750479A46B312099A0A |
 
 3\. Universidade do Sul de SC - UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PANORAMA SISTEMAS E COMERCIO LTDA</p> </td> <td> <p>04.983.932/0001-52</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNS0072017, nome: PANORAMA SISTEMAS, versão: 3.03.00, código MD-5:</p> <p>ac2abad38681f550928b64aa65c4d1d7</p> <p>Comercio</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PANORAMA SISTEMAS E COMERCIO LTDA | 04.983.932/0001-52 | Laudo de Análise Funcional de PAF-ECF número: UNS0072017, nome: PANORAMA SISTEMAS, versão: 3.03.00, código MD-5:<br>ac2abad38681f550928b64aa65c4d1d7<br>Comercio |
 
 4\. Faculdades Integradas Espírito-Santenses - FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Pinotti Sistemas LTDA</p> <p> </p> </td> <td> <p>11.050.703/0001-40</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FAE0062017, nome: PiFrente, versão: 02.04, código MD-5:</p> <p>4B01F12C2630266D2DEF746D8167FC6D</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Pinotti Sistemas LTDA | 11.050.703/0001-40 | Laudo de Análise Funcional de PAF-ECF número: FAE0062017, nome: PiFrente, versão: 02.04, código MD-5:<br>4B01F12C2630266D2DEF746D8167FC6D |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

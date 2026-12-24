@@ -21,7 +21,11 @@ A PRESIDENTE DA FUNDAÇÃO ALEXANDRE DE GUSMÃO - FUNAG, no exercício das atrib
 
 **Art. 1°** Fixar as metas globais para o ciclo de avaliação de desempenho institucional da FUNAG para o período de 7 de maio de 2022 a 6 de maio de 2023, em consonância com o disposto no art. 5°, § 1°, inciso I, do Decreto nº 7.133, de 2010, conforme estabelecido abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Percentual de Execução Previsto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Realização de debates</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edição de obras</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>    </tbody>   </table>
+| Indicador | Unidade | Percentual de Execução Previsto |
+| --- | --- | --- |
+| Realização de debates | 28 | 100% |
+| Edição de obras | 25 | 100% |
+| Total | 53 | 100% |
 
 **Art. 2°** Esta portaria entrará em vigor na data de sua publicação.
 

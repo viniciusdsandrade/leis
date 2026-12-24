@@ -39,7 +39,15 @@ BANCO DE PELE: 24.19
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 53 21 SP 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital das Clínicas FAEPA Ribeirão Preto - HCFMRP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 57.722.118/0001-40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2082187</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Bernardino de Campos, nº 1.000, Bairro: Higienópolis, Ribeirão Preto/SP, CEP: 14.010-180.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 53 21 SP 10
+
+I - Denominação: Hospital das Clínicas FAEPA Ribeirão Preto - HCFMRP
+
+II - CNPJ: 57.722.118/0001-40
+
+III - CNES: 2082187
+
+IV - Endereço: Rua Bernardino de Campos, nº 1.000, Bairro: Higienópolis, Ribeirão Preto/SP, CEP: 14.010-180.
 
 **Art. 2º** A autorização concedida por meio desta Portaria terá validade de 2 (dois) anos.
 

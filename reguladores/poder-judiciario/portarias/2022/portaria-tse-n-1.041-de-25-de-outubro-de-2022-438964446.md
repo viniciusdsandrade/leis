@@ -37,4 +37,3 @@ O DIRETOR-GERAL DO TRIBUNAL SUPERIOR ELEITORAL, no uso de suas atribuições e t
 
 RUI MOREIRA DE OLIVEIRA
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>

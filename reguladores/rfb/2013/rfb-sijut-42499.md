@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42499/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42499/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42499"
-sha256_texto: "1d73f52ec7a220e3cc099a092d1948dd4906038a387445769682b9bd2da39ce0"
+sha256_texto: "0e4b99ede008471028b3ea29e712d6abc833e893f21ef8a293346a41606d2d48"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 88, de 29 de maio de 2013
@@ -25,6 +25,9 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1.Autorizar o fornecimento de 109.440 (cento e nove mil, quatrocentos e quarenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, à empresa BACARDI-MARTINI DO BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ n.º 59.104.737/0009-54, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob o n.º 04101/045, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidade </p>    </td>   </tr>   <tr>    <td>    <p>GRANT'S FAMILY RESERVE COM CAR-TUCHO </p>    </td>    <td>    <p>Caixa de 12 garrafas de 1 litro, 40GL, idade até 8    anos </p>    </td>    <td>    <p>67.200 </p>    </td>   </tr>   <tr>    <td>    <p>GRANT'S FAMILY RESERVE SEM CAR-TUCHO </p>    </td>    <td>    <p>Caixa de 12 garrafas de 1 litro, 40GL, idade até 8    anos </p>    </td>    <td>    <p>42.240 </p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GRANT'S FAMILY RESERVE COM CAR-TUCHO | Caixa de 12 garrafas de 1 litro, 40GL, idade até 8 anos | 67.200 |
+| GRANT'S FAMILY RESERVE SEM CAR-TUCHO | Caixa de 12 garrafas de 1 litro, 40GL, idade até 8 anos | 42.240 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

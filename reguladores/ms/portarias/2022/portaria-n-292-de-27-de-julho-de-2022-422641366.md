@@ -27,7 +27,9 @@ Considerando a documentação apresentada pelo Gestor Local do SUS e a correspon
 
 **Art. 1º** Fica habilitado, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, em Regime de Hospital Dia, o estabelecimento de saúde descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>CASCAVEL</p></td>      <td rowspan="1" colspan="1"><p>2738368</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL UNIVERSITÁRIO DO OESTE DO PARANÁ</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>153599</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | Nº LEITOS | PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | CASCAVEL | 2738368 | HOSPITAL UNIVERSITÁRIO DO OESTE DO PARANÁ | ESTADUAL | 6 | 153599 |
 
 **Art. 2º** A habilitação concedida por meio desta Portaria não acarretará impacto financeiro ao estado e/ou município, conforme disposto no art. 7º, inciso V do Anexo 1 do Anexo XXIV, da Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017.
 

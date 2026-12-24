@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67757/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67757/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67757"
-sha256_texto: "bc3a5b81afd32827461cb87d87a162c1f9cc1d6c02266c83869607a5872957f8"
+sha256_texto: "978191df50a7edb89e9fbcaa36b4075859b85c75d928493a8f21fe7dd144d13a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 48, de 9 de setembro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO-SP, no uso da atribui
 
 **Art.1º.** Declarar cancelada de ofício a Certidão Negativa de Débitos Relativos às Contribuições Previdenciárias e às de Terceiros nº 001962015-88888623, expedida em 27 de julho de 2015, abaixo relacionada, em conformidade com os dados constantes do respectivo dossiê administrativo:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CEI  				Nº</p>  			</td>  			<td>  				<p>CONTRIBUINTE</p>  			</td>  			<td>  				<p>DOSSIÊ  				Nº</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>51.230.48623/66</p>  			</td>  			<td>  				<p>JORGE  				LUIS DE MEDEIROS CURY   				</p>  			</td>  			<td>  				<p>10010.005952/0915-14</p>  			</td>  		</tr>  	</table>
+| CEI Nº | CONTRIBUINTE | DOSSIÊ Nº |
+| --- | --- | --- |
+| 51.230.48623/66 | JORGE LUIS DE MEDEIROS CURY | 10010.005952/0915-14 |
 
 **Art. 2º.** Este Ato Declaratório entra em vigor na data de sua publicação.
 

@@ -35,7 +35,9 @@ Considerando a documentação apresentada pelo Estado do Maranhão e a correspon
 
 **Art. 1º** Fica habilitado o Centro de Especialidades Médicas - CEM Filipinho do município de São Luis (MA), no Programa de Assistência Ventilatória Não Invasiva aos Portadores de Doenças Neuromusculares, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>211130</p></td><td><p>MA</p></td><td><p>SÃO LUIS</p></td><td><p>CENTRO DE ESPECIALIDADES MÉDICAS - CEM FILIPINHO</p></td><td><p>2697998</p></td><td><p>MUNICIPAL</p></td><td><p>20.01 - PROGRAMA DE ASSISTÊNCIA VENTILATÓRIA NÃO INVASIVA AOS PORTADORES DE DOENÇAS NEUROMUSCULARES</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 211130 | MA | SÃO LUIS | CENTRO DE ESPECIALIDADES MÉDICAS - CEM FILIPINHO | 2697998 | MUNICIPAL | 20.01 - PROGRAMA DE ASSISTÊNCIA VENTILATÓRIA NÃO INVASIVA AOS PORTADORES DE DOENÇAS NEUROMUSCULARES |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 196.020,00 (cento e noventa e seis mil e vinte reais) a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado do Maranhão e Município de São Luís.
 

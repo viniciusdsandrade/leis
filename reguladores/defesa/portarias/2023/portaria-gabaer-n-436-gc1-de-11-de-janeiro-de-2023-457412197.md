@@ -33,12 +33,36 @@ DISTRIBUIÇÃO DE EFETIVOS DOS QUADROS DO CORPO DO PESSOAL GRADUADO DA AERONÁUT
 
 TABELA I - SUBOFICIAIS/SARGENTOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRADUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>QSS</p></td>      <td rowspan="1" colspan="1"><p>QTA</p></td>      <td rowspan="1" colspan="1"><p>QESA</p></td>      <td rowspan="1" colspan="1"><p>S U B T O TA L</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>EFETIVO</p></td>      <td rowspan="1" colspan="1"><p>EFETIVO</p></td>      <td rowspan="1" colspan="1"><p>EFETIVO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBOFICIAL</p></td>      <td rowspan="1" colspan="1"><p>4.411</p></td>      <td rowspan="1" colspan="1"><p>54</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>4.465</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRIMEIRO-SARGENTO</p></td>      <td rowspan="1" colspan="1"><p>5.339</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5.343</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEGUNDO-SARGENTO</p></td>      <td rowspan="1" colspan="1"><p>9.888</p></td>      <td rowspan="1" colspan="1"><p>1.249</p></td>      <td rowspan="1" colspan="1"><p>269</p></td>      <td rowspan="1" colspan="1"><p>11.406</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TERCEIRO-SARGENTO</p></td>      <td rowspan="1" colspan="1"><p>5.743</p></td>      <td rowspan="1" colspan="1"><p>485</p></td>      <td rowspan="1" colspan="1"><p>747</p></td>      <td rowspan="1" colspan="1"><p>6.975</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>T O T A L</p></td>      <td rowspan="1" colspan="1"><p>25.381</p></td>      <td rowspan="1" colspan="1"><p>1.792</p></td>      <td rowspan="1" colspan="1"><p>1.016</p></td>      <td rowspan="1" colspan="1"><p>28.189</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>EFETIVO APROVADO NA LEI Nº 11.320, DE 6 DE JULHO DE 2006, ALTERADA PELA LEI Nº 12.243, DE 24 DE MAIO DE 2010</p></td>      <td rowspan="1" colspan="1"><p>34.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>VAGAS NÃO DISTRIBUÍDAS</p></td>      <td rowspan="1" colspan="1"><p>5.811</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>GRADUAÇÃO</td><td>QSS</td><td>QTA</td><td>QESA</td><td>S U B T O TA L</td></tr>
+<tr><td></td><td>EFETIVO</td><td>EFETIVO</td><td>EFETIVO</td><td></td></tr>
+<tr><td>SUBOFICIAL</td><td>4.411</td><td>54</td><td>-</td><td>4.465</td></tr>
+<tr><td>PRIMEIRO-SARGENTO</td><td>5.339</td><td>4</td><td>-</td><td>5.343</td></tr>
+<tr><td>SEGUNDO-SARGENTO</td><td>9.888</td><td>1.249</td><td>269</td><td>11.406</td></tr>
+<tr><td>TERCEIRO-SARGENTO</td><td>5.743</td><td>485</td><td>747</td><td>6.975</td></tr>
+<tr><td>T O T A L</td><td>25.381</td><td>1.792</td><td>1.016</td><td>28.189</td></tr>
+<tr><td colspan="4">EFETIVO APROVADO NA LEI Nº 11.320, DE 6 DE JULHO DE 2006, ALTERADA PELA LEI Nº 12.243, DE 24 DE MAIO DE 2010</td><td>34.000</td></tr>
+<tr><td colspan="4">VAGAS NÃO DISTRIBUÍDAS</td><td>5.811</td></tr>
+</table>
 
 TABELA II - TAIFEIROS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRADUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>EFETIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TAIFEIRO-MOR</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TAIFEIRO DE PRIMEIRA-CLASSE</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TAIFEIRO DE SEGUNDA-CLASSE</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>T O T A L</p></td>      <td rowspan="1" colspan="1"><p>86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EFETIVO APROVADO NA LEI Nº 11.320, DE 6 DE JULHO DE 2006, ALTERADA PELA LEI Nº 12.243, DE 24 DE MAIO DE 2010</p></td>      <td rowspan="1" colspan="1"><p>1.750</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VAGAS NÃO DISTRIBUÍDAS</p></td>      <td rowspan="1" colspan="1"><p>1.664</p></td>     </tr>    </tbody>   </table>
+| GRADUAÇÃO | EFETIVO |
+| --- | --- |
+| TAIFEIRO-MOR | 7 |
+| TAIFEIRO DE PRIMEIRA-CLASSE | 22 |
+| TAIFEIRO DE SEGUNDA-CLASSE | 57 |
+| T O T A L | 86 |
+| EFETIVO APROVADO NA LEI Nº 11.320, DE 6 DE JULHO DE 2006, ALTERADA PELA LEI Nº 12.243, DE 24 DE MAIO DE 2010 | 1.750 |
+| VAGAS NÃO DISTRIBUÍDAS | 1.664 |
 
 TABELA III - CABOS E SOLDADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>QUADRO/GRADUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>QCB</p></td>      <td rowspan="1" colspan="1"><p>QCBCON</p></td>      <td rowspan="1" colspan="1"><p>QSD</p></td>      <td rowspan="1" colspan="1"><p>T O TA L</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>T O T A L</p></td>      <td rowspan="1" colspan="1"><p>4.600</p></td>      <td rowspan="1" colspan="1"><p>402</p></td>      <td rowspan="1" colspan="1"><p>25.924</p></td>      <td rowspan="1" colspan="1"><p>30.926</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>EFETIVO APROVADO NA LEI Nº 11.320, DE 6 DE JULHO DE 2006, ALTERADA PELA LEI Nº 12.243, DE 24 DE MAIO DE 2010</p></td>      <td rowspan="1" colspan="1"><p>34.100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>VAGAS NÃO DISTRIBUÍDAS</p></td>      <td rowspan="1" colspan="1"><p>3.174</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>QUADRO/GRADUAÇÃO</td><td>QCB</td><td>QCBCON</td><td>QSD</td><td>T O TA L</td></tr>
+<tr><td>T O T A L</td><td>4.600</td><td>402</td><td>25.924</td><td>30.926</td></tr>
+<tr><td colspan="4">EFETIVO APROVADO NA LEI Nº 11.320, DE 6 DE JULHO DE 2006, ALTERADA PELA LEI Nº 12.243, DE 24 DE MAIO DE 2010</td><td>34.100</td></tr>
+<tr><td colspan="4">VAGAS NÃO DISTRIBUÍDAS</td><td>3.174</td></tr>
+</table>

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53359/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53359/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53359"
-sha256_texto: "88da14bf3bf71ad315839a7a0893f97df86e3370f4638077a169714df465e4c9"
+sha256_texto: "687c59369258062d92c3421491e2c4a4652e99697bc6823e91e7525f588f8de7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/ATA nº 6, de 16 de junho de 2014
@@ -43,8 +43,11 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CPF da pessoa física excluída
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>567.140.848-20</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+567.140.848-20
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>00.625.725/0001-75</p>  		</td>  		<td>  			<p>03.129.980/0001-15</p>  		</td>  		<td>  			<p>03.975.654/0001-29</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>45.765.278/0001-98</p>  		</td>  		<td>  			<p>55.617.179/0001-12</p>  		</td>  		<td>  			<p>55.918.486/0001-33</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>61.638.201/0001-03</p>  		</td>  		<td>  			<p>64.159.064/0001-12</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+| 00.625.725/0001-75 | 03.129.980/0001-15 | 03.975.654/0001-29 |
+| --- | --- | --- |
+| 45.765.278/0001-98 | 55.617.179/0001-12 | 55.918.486/0001-33 |
+| 61.638.201/0001-03 | 64.159.064/0001-12 |  |

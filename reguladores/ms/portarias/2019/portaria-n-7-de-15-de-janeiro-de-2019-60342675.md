@@ -27,4 +27,6 @@ ANTONIO FERREIRA LIMA FILHO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE/RG</p></td><td><p>RMS</p></td><td><p>PROCESSO RMS</p></td></tr><tr><td><p>YANIER SAMON DE HOMBRE</p></td><td><p>G359814-T</p></td><td><p>2901957</p></td><td><p>25000.086305/2017-88</p></td></tr></table>
+| NOME | RNE/RG | RMS | PROCESSO RMS |
+| --- | --- | --- | --- |
+| YANIER SAMON DE HOMBRE | G359814-T | 2901957 | 25000.086305/2017-88 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45018/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45018/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45018"
-sha256_texto: "82b7ab24621e1c64a40565eff0fbaf30b5a3c6f2e10b82da0b5099aa345e4b95"
+sha256_texto: "f2c97761b2b4aaf772fc8bc3d3365e540bef20506229a0e091ca3790c0330ca0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 31, de 14 de agosto de 2013
@@ -41,4 +41,10 @@ Somente uma parcela sem recolhimento há mais de 2 meses e inexistência de parc
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>NI </p>    </td>    <td>    <p>NOME </p>    </td>   </tr>   <tr>    <td>    <p>29.233.350/0001-80 </p>    </td>    <td>    <p>SAO PEDRO COMERCIO DE MADEIRAS, METAIS E    TRANS-PORTES LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>30.218.333/0001-52 </p>    </td>    <td>    <p>ALFCUNHA COMERCIO DE MAQUINAS E EQUIPAMENTOS LTDA -    EPP </p>    </td>   </tr>   <tr>    <td>    <p>31.877.319/0001-23 </p>    </td>    <td>    <p>R C N LUCAS MATTOS - ME </p>    </td>   </tr>   <tr>    <td>    <p>32.592.883/0001-62 </p>    </td>    <td>    <p>C E K PAPEIS E CORTINAS LTDA M E - ME </p>    </td>   </tr>   <tr>    <td>    <p>68.612.761/0001-38 </p>    </td>    <td>    <p>A.J.L.BRICHI - FABRICA DE DOCES </p>    </td>   </tr>  </table>
+| NI | NOME |
+| --- | --- |
+| 29.233.350/0001-80 | SAO PEDRO COMERCIO DE MADEIRAS, METAIS E TRANS-PORTES LTDA - ME |
+| 30.218.333/0001-52 | ALFCUNHA COMERCIO DE MAQUINAS E EQUIPAMENTOS LTDA - EPP |
+| 31.877.319/0001-23 | R C N LUCAS MATTOS - ME |
+| 32.592.883/0001-62 | C E K PAPEIS E CORTINAS LTDA M E - ME |
+| 68.612.761/0001-38 | A.J.L.BRICHI - FABRICA DE DOCES |

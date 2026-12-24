@@ -51,4 +51,26 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CÓD IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>PFVS (R$)</p></td></tr><tr><td><p>430000</p></td><td><p>SES/RS</p></td><td><p>11.079,65</p></td></tr><tr><td><p>430085</p></td><td><p>Arambaré</p></td><td><p>5.533,09</p></td></tr><tr><td><p>430105</p></td><td><p>Arroio do Sal</p></td><td><p>13.165,78</p></td></tr><tr><td><p>430163</p></td><td><p>Balneário Pinhal</p></td><td><p>17.709,92</p></td></tr><tr><td><p>430190</p></td><td><p>Barra do Ribeiro</p></td><td><p>17.272,97</p></td></tr><tr><td><p>430463</p></td><td><p>Capão da Canoa</p></td><td><p>66.387,67</p></td></tr><tr><td><p>430545</p></td><td><p>Cidreira</p></td><td><p>20.297,38</p></td></tr><tr><td><p>431033</p></td><td><p>Imbé</p></td><td><p>28.450,20</p></td></tr><tr><td><p>431250</p></td><td><p>Mostardas</p></td><td><p>16.433,85</p></td></tr><tr><td><p>431350</p></td><td><p>Osório</p></td><td><p>58.483,12</p></td></tr><tr><td><p>431365</p></td><td><p>Palmares do Sul</p></td><td><p>15.878,63</p></td></tr><tr><td><p>431560</p></td><td><p>Rio Grande</p></td><td><p>100.978,53</p></td></tr><tr><td><p>431730</p></td><td><p>Santa Vitória do Palmar</p></td><td><p>38.686,66</p></td></tr><tr><td><p>431880</p></td><td><p>São Lourenço do Sul</p></td><td><p>56.317,60</p></td></tr><tr><td><p>432110</p></td><td><p>Tapes</p></td><td><p>23.287,16</p></td></tr><tr><td><p>432135</p></td><td><p>Tavares</p></td><td><p>8.769,83</p></td></tr><tr><td><p>432143</p></td><td><p>Terra de Areia</p></td><td><p>15.605,72</p></td></tr><tr><td><p>432150</p></td><td><p>Torres</p></td><td><p>49.292,51</p></td></tr><tr><td><p>432160</p></td><td><p>Tramandaí</p></td><td><p>64.843,35</p></td></tr><tr><td><p>432380</p></td><td><p>Xangri-lá</p></td><td><p>21.877,12</p></td></tr><tr><td><p>Total Geral</p></td><td><p></p></td><td><p>650.350,74</p></td></tr></table>
+| CÓD IBGE | ENTE FEDERATIVO | PFVS (R$) |
+| --- | --- | --- |
+| 430000 | SES/RS | 11.079,65 |
+| 430085 | Arambaré | 5.533,09 |
+| 430105 | Arroio do Sal | 13.165,78 |
+| 430163 | Balneário Pinhal | 17.709,92 |
+| 430190 | Barra do Ribeiro | 17.272,97 |
+| 430463 | Capão da Canoa | 66.387,67 |
+| 430545 | Cidreira | 20.297,38 |
+| 431033 | Imbé | 28.450,20 |
+| 431250 | Mostardas | 16.433,85 |
+| 431350 | Osório | 58.483,12 |
+| 431365 | Palmares do Sul | 15.878,63 |
+| 431560 | Rio Grande | 100.978,53 |
+| 431730 | Santa Vitória do Palmar | 38.686,66 |
+| 431880 | São Lourenço do Sul | 56.317,60 |
+| 432110 | Tapes | 23.287,16 |
+| 432135 | Tavares | 8.769,83 |
+| 432143 | Terra de Areia | 15.605,72 |
+| 432150 | Torres | 49.292,51 |
+| 432160 | Tramandaí | 64.843,35 |
+| 432380 | Xangri-lá | 21.877,12 |
+| Total Geral |  | 650.350,74 |

@@ -89,4 +89,11 @@ Presidente do Conselho
 
 ## ANEXO I — QUADRO DE DIÁRIAS NO INTERIOR DA BAHIA
 
-<table><tr></tr><tr><td><p>NÍVEL</p></td><td><p>DIÁRIA</p></td><td><p>½ DIÁRIA</p></td></tr><tr><td><p>CONSELHEIROS</p></td><td><p>R$ 433,00</p></td><td><p>R$ 217,00</p></td></tr><tr><td><p>EMPREGADOS DE NÍVEL SUPERIOR E COLABORADORES ASSEMELHADOS</p></td><td><p>R$ 300,00</p></td><td><p>R$ 150,00</p></td></tr><tr><td><p>EMPREGADOS DE NÍVEL MÉDIO, ASSISTENTES E COLABORADORES ASSEMELHADOS</p></td><td><p>R$ 230,00</p></td><td><p>R$ 115,00</p></td></tr><tr><td><p>JETON</p></td><td><p>Presidente</p></td><td><p>Conselheiro</p></td></tr><tr><td></td><td><p>R$ 450,00</p></td><td><p>R$ 350,00</p></td></tr><tr><td><p>ADICIONAL DE DESLOCAMENTO</p></td><td><p>R$ 303,00</p></td></tr></table>
+| NÍVEL | DIÁRIA | ½ DIÁRIA |
+| --- | --- | --- |
+| CONSELHEIROS | R$ 433,00 | R$ 217,00 |
+| EMPREGADOS DE NÍVEL SUPERIOR E COLABORADORES ASSEMELHADOS | R$ 300,00 | R$ 150,00 |
+| EMPREGADOS DE NÍVEL MÉDIO, ASSISTENTES E COLABORADORES ASSEMELHADOS | R$ 230,00 | R$ 115,00 |
+| JETON | Presidente | Conselheiro |
+|  | R$ 450,00 | R$ 350,00 |
+| ADICIONAL DE DESLOCAMENTO | R$ 303,00 |  |

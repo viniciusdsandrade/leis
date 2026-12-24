@@ -21,7 +21,10 @@ O Gerente de Laboratórios de Saúde Pública, no uso das atribuições que lhe 
 
 **Art. 1º** Habilitar, na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS), conforme o disposto na Resolução de Diretoria Colegiada - RDC nº 390, de 26 de maio de 2020, o laboratório abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código na REBLAS</p></td>      <td rowspan="1" colspan="1"><p>Nome do Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>204</p></td>      <td rowspan="1" colspan="1"><p>Hoff &amp; Brait Ltda.</p></td>      <td rowspan="1" colspan="1"><p>Rua Silvestre de Carvalho Lopes, 173 - Jardim Rio Claro</p></td>      <td rowspan="1" colspan="1"><p>Jataí/GO</p></td>      <td rowspan="1" colspan="1"><p>01.616.444/0001-19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>205</p></td>      <td rowspan="1" colspan="1"><p>Instituto analítico de Excelência Farmacêutica</p></td>      <td rowspan="1" colspan="1"><p>Avenida Doutor José Neto Carneiro nº 530, Quadra CH Lote 11 - Setor Criméia Leste</p></td>      <td rowspan="1" colspan="1"><p>Goiânia/GO</p></td>      <td rowspan="1" colspan="1"><p>12.220.666/0001-34</p></td>     </tr>    </tbody>   </table>
+| Código na REBLAS | Nome do Laboratório | Endereço | Cidade/UF | CNPJ |
+| --- | --- | --- | --- | --- |
+| 204 | Hoff &amp; Brait Ltda. | Rua Silvestre de Carvalho Lopes, 173 - Jardim Rio Claro | Jataí/GO | 01.616.444/0001-19 |
+| 205 | Instituto analítico de Excelência Farmacêutica | Avenida Doutor José Neto Carneiro nº 530, Quadra CH Lote 11 - Setor Criméia Leste | Goiânia/GO | 12.220.666/0001-34 |
 
 **Art. 2º** O período de vigência da habilitação será de quatro anos, a contar da data de publicação.
 

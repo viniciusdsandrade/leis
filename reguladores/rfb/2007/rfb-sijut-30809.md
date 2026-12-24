@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30809/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30809/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30809"
-sha256_texto: "4781a7d9d7b2b1d90d17a1ebc8043d922ab0398806dcb0841c0426bf78e26f25"
+sha256_texto: "3398e03281fe88dfea782d35472897255cc67f23d4c5b382a7a062a5dcde6bcb"
 baixado_em: "2026-10-21"
 ---
 # Portaria RFB nº 10965, de 31 de agosto de 2007
@@ -27,6 +27,17 @@ Artigo único. Divulgar, conforme a tabela seguinte, o resultado do desempenho d
 
 UNIDADE: R$ MILHÕES PERÍODO ARRECADAÇÃO BRUTA REALIZADA MENSAL ACUMULADA janeiro de 2007 47.162 313.166 fevereiro de 2007 40.967 354.133 março de 2007 44.467 398.600 abril de 2007 48.688 447.287 maio de 2007 44.601 491.888 junho de 2007 48.212 540.100 julho de 2007 47.797 546.782
 
-<table>   <tbody><tr>    <td colspan="3">    <p>UNIDADE:    R$ MILHÕES</p>     </td>    </tr>   <tr>    <td rowspan="2">    <p>PERÍODO</p>    </td>    <td colspan="2">    <p>ARRECADAÇÃO    BRUTA REALIZADA</p>     </td>    </tr>   <tr>    <td>    <p>MENSAL</p>    </td>    <td>    <p>ACUMULADA</p>     </td>    </tr>   <tr>    <td>    <p>janeiro de 2007 </p>    </td>    <td>    <p>47.162</p>     </td>    <td>    <p>313.166</p>    </td>    </tr>   <tr>    <td>    <p>fevereiro de 2007 </p>     </td>    <td>    <p>40.967</p>    </td>    <td>    <p>354.133</p>    </td>    </tr>    <tr>    <td>    <p>março de 2007 </p>    </td>    <td>    <p>44.467</p>    </td>    <td>     <p>398.600</p>    </td>    </tr>   <tr>    <td>    <p>abril de 2007</p>    </td>    <td>     <p>48.688</p>    </td>    <td>    <p>447.287</p>    </td>    </tr>   <tr>    <td>     <p>maio de 2007</p>    </td>    <td>    <p>44.601</p>    </td>    <td>    <p>491.888</p>     </td>    </tr>   <tr>    <td>    <p>junho de 2007</p>    </td>    <td>    <p>48.212</p>     </td>    <td>    <p>540.100</p>    </td>    </tr>   <tr>    <td>    <p>julho de 2007</p>     </td>    <td>    <p>47.797</p>    </td>    <td>    <p>546.782</p>    </td>    </tr>   </tbody></table>
+<table>
+<tr><td colspan="3">UNIDADE: R$ MILHÕES</td></tr>
+<tr><td rowspan="2">PERÍODO</td><td colspan="2">ARRECADAÇÃO BRUTA REALIZADA</td></tr>
+<tr><td>MENSAL</td><td>ACUMULADA</td></tr>
+<tr><td>janeiro de 2007</td><td>47.162</td><td>313.166</td></tr>
+<tr><td>fevereiro de 2007</td><td>40.967</td><td>354.133</td></tr>
+<tr><td>março de 2007</td><td>44.467</td><td>398.600</td></tr>
+<tr><td>abril de 2007</td><td>48.688</td><td>447.287</td></tr>
+<tr><td>maio de 2007</td><td>44.601</td><td>491.888</td></tr>
+<tr><td>junho de 2007</td><td>48.212</td><td>540.100</td></tr>
+<tr><td>julho de 2007</td><td>47.797</td><td>546.782</td></tr>
+</table>
 
 JORGE ANTONIO DEHER RACHID

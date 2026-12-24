@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63456/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63456/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63456"
-sha256_texto: "ef82e7f739e33655c4c632189b258b38857c84e7418ff85e7ddd30ed18c732fb"
+sha256_texto: "65b1fa4deb5717280d262742c39c3ccd428c7210eebc69c4942d439f3fef9488"
 baixado_em: "2026-10-20"
 ---
 # Portaria Sutri nº 566, de 24 de abril de 2015
@@ -33,6 +33,13 @@ PAULO RICARDO DE SOUZA CARDOSO
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Delegacia  			de Julgamento   			</p>  		</td>  		<td>  			<p>Ganho  			de produtividade alcançado pelos julgadores que se  			encontram em Teletrabalho - 1º trimestre de 2015</p>  		</td>  	</tr>  </table>
+| Delegacia de Julgamento | Ganho de produtividade alcançado pelos julgadores que se encontram em Teletrabalho - 1º trimestre de 2015 |
+| --- | --- |
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Brasília</p>  		</td>  		<td>  			<p>32%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Fortaleza</p>  		</td>  		<td>  			<p>41%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Rio  			de Janeiro</p>  		</td>  		<td>  			<p>19%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Salvador</p>  		</td>  		<td>  			<p>29%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>São  			Paulo</p>  		</td>  		<td>  			<p>29%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nacional</p>  		</td>  		<td>  			<p>32%</p>  		</td>  	</tr>  </table>
+| Brasília | 32% |
+| --- | --- |
+| Fortaleza | 41% |
+| Rio de Janeiro | 19% |
+| Salvador | 29% |
+| São Paulo | 29% |
+| Nacional | 32% |

@@ -39,7 +39,12 @@ CONSIDERANDO finalmente o decidido na ª sessão plenária de 20 de agosto de 20
 
 **§1** Da Motivação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ÍTENS</p></td>      <td rowspan="1" colspan="1"><p>MOTIVAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE LIMITE / DIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Sessões Plenárias/Câmaras de Julgamento/Câmara de apreciação de Pareceres e Resoluções (Jeton)</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Encontro Nacional dos Conselhos de Medicina (Jeton)</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Reunião de Diretoria (Jeton)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>Atividade Administrativa / Fiscalização / Representação / Participação em Câmara Técnica ou Comissão (presencial) (Auxílio de representação)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| ÍTENS | MOTIVAÇÃO | QUANTIDADE LIMITE / DIA |
+| --- | --- | --- |
+| I | Sessões Plenárias/Câmaras de Julgamento/Câmara de apreciação de Pareceres e Resoluções (Jeton) | 2 |
+| II | Encontro Nacional dos Conselhos de Medicina (Jeton) | 2 |
+| III | Reunião de Diretoria (Jeton) | 1 |
+| IV | Atividade Administrativa / Fiscalização / Representação / Participação em Câmara Técnica ou Comissão (presencial) (Auxílio de representação) | 1 |
 
 II - Jeton: é o valor pago pelo comparecimento dos conselheiros efetivos e suplentes em sessões plenárias, reuniões de diretoria, encontros nacionais dos Conselhos de Medicina, Câmaras de Julgamentos, limitado a um jeton por período (matutino, vespertino ou noturno) e no valor abaixo, não podendo ultrapassar o total de 22 (vinte e dois) jetons por mês:
 

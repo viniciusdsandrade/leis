@@ -55,4 +55,12 @@ HELTON YOMURA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CARGO</p></td><td><p>QUANTITATIVO</p></td></tr><tr><td><p>ADMINISTRADOR</p></td><td><p>10</p></td></tr><tr><td><p>TÉCNICO DE NÍVEL SUPERIOR</p></td><td><p>2</p></td></tr><tr><td><p>CONTADOR</p></td><td><p>2</p></td></tr><tr><td><p>ECONOMISTA</p></td><td><p>2</p></td></tr><tr><td><p>TÉCNICO DE NÍVEL MÉDIO</p></td><td><p>2</p></td></tr><tr><td><p>AGENTE ADMINISTRATIVO</p></td><td><p>20</p></td></tr><tr><td><p>AUDITOR-FISCAL DO TRABALHO</p></td><td><p>20</p></td></tr></table>
+| CARGO | QUANTITATIVO |
+| --- | --- |
+| ADMINISTRADOR | 10 |
+| TÉCNICO DE NÍVEL SUPERIOR | 2 |
+| CONTADOR | 2 |
+| ECONOMISTA | 2 |
+| TÉCNICO DE NÍVEL MÉDIO | 2 |
+| AGENTE ADMINISTRATIVO | 20 |
+| AUDITOR-FISCAL DO TRABALHO | 20 |

@@ -43,7 +43,14 @@ Cláusula primeira A cláusula primeira-B do Convênio ICMS nº87, de 28 de junh
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>ITEM</p> </td> <td rowspan="2"> <p>FÁRMACOS</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>MEDICAMENTOS</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>FÁRMACOS</p> </td> <td> <p>MEDICAMENTOS</p> </td> </tr><tr><td> <p>238</p> </td> <td> <p>Risanquizumabe</p> </td> <td> <p>3002.13.00</p> </td> <td> <p>Risanquizumabe –</p> <p>75 mg/0,83 mL – solução injetável</p> </td> <td> <p>3002.15.90</p> </td> </tr><tr><td> <p>239</p> </td> <td> <p>Ranibizumabe</p> </td> <td> <p>3002.13.00</p> </td> <td> <p>Ranibizumabe - 10mg/ml - solução injetável</p> </td> <td> <p>3002.15.90</p> </td> </tr><tr><td> <p>240</p> </td> <td> <p>Delamanida</p> </td> <td> <p>2934.99.39</p> </td> <td> <p>Delamanida –</p> <p>50 mg – comprimido revestido</p> </td> <td> <p>3003.90.89</p> <p>3004.90.79</p> </td> </tr><tr><td> <p>241</p> </td> <td> <p>Bedaquilina</p> </td> <td> <p>2933.49.90</p> </td> <td> <p>Bedaquilina –</p> <p>100 mg – comprimido</p> </td> <td> <p>3003.90.79</p> <p>3004.90.69</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">ITEM</td><td rowspan="2">FÁRMACOS</td><td>NCM</td><td rowspan="2">MEDICAMENTOS</td><td>NCM</td></tr>
+<tr><td>FÁRMACOS</td><td>MEDICAMENTOS</td></tr>
+<tr><td>238</td><td>Risanquizumabe</td><td>3002.13.00</td><td>Risanquizumabe –<br>75 mg/0,83 mL – solução injetável</td><td>3002.15.90</td></tr>
+<tr><td>239</td><td>Ranibizumabe</td><td>3002.13.00</td><td>Ranibizumabe - 10mg/ml - solução injetável</td><td>3002.15.90</td></tr>
+<tr><td>240</td><td>Delamanida</td><td>2934.99.39</td><td>Delamanida –<br>50 mg – comprimido revestido</td><td>3003.90.89<br>3004.90.79</td></tr>
+<tr><td>241</td><td>Bedaquilina</td><td>2933.49.90</td><td>Bedaquilina –<br>100 mg – comprimido</td><td>3003.90.79<br>3004.90.69</td></tr>
+</table>
 
 ”.
 

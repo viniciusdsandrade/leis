@@ -51,4 +51,20 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>VALOR (R$):</p></td></tr><tr><td><p>SC</p></td><td><p>420040</p></td><td><p>Água Doce</p></td><td><p>2.189,12</p></td></tr><tr><td><p>SC</p></td><td><p>420360</p></td><td><p>Campos Novos</p></td><td><p>10.927,26</p></td></tr><tr><td><p>SC</p></td><td><p>420390</p></td><td><p>Capinzal</p></td><td><p>6.892,34</p></td></tr><tr><td><p>SC</p></td><td><p>420520</p></td><td><p>Erval Velho</p></td><td><p>1.540,73</p></td></tr><tr><td><p>SC</p></td><td><p>420680</p></td><td><p>Ibicaré</p></td><td><p>1.438,23</p></td></tr><tr><td><p>SC</p></td><td><p>420900</p></td><td><p>Joaçaba</p></td><td><p>9.060,04</p></td></tr><tr><td><p>SC</p></td><td><p>420950</p></td><td><p>Laurentino</p></td><td><p>2.077,74</p></td></tr><tr><td><p>SC</p></td><td><p>421060</p></td><td><p>Massaranduba</p></td><td><p>5.035,23</p></td></tr><tr><td><p>SC</p></td><td><p>421180</p></td><td><p>Ouro</p></td><td><p>2.275,41</p></td></tr><tr><td><p>SC</p></td><td><p>421240</p></td><td><p>Pedras Grandes</p></td><td><p>1.493,00</p></td></tr><tr><td><p>SC</p></td><td><p>421790</p></td><td><p>Tangará</p></td><td><p>2.685,76</p></td></tr><tr><td><p>SC</p></td><td><p>421810</p></td><td><p>Timbé do Sul</p></td><td><p>1.648,42</p></td></tr><tr><td><p>SC</p></td><td><p>421915</p></td><td><p>Vargem</p></td><td><p>1.389,47</p></td></tr><tr><td><p>SC</p></td><td><p>421935</p></td><td><p>Vitor Meireles</p></td><td><p>1.588,14</p></td></tr><tr><td><p>TOTAL</p></td><td><p>50.240,89</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | VALOR (R$): |
+| --- | --- | --- | --- |
+| SC | 420040 | Água Doce | 2.189,12 |
+| SC | 420360 | Campos Novos | 10.927,26 |
+| SC | 420390 | Capinzal | 6.892,34 |
+| SC | 420520 | Erval Velho | 1.540,73 |
+| SC | 420680 | Ibicaré | 1.438,23 |
+| SC | 420900 | Joaçaba | 9.060,04 |
+| SC | 420950 | Laurentino | 2.077,74 |
+| SC | 421060 | Massaranduba | 5.035,23 |
+| SC | 421180 | Ouro | 2.275,41 |
+| SC | 421240 | Pedras Grandes | 1.493,00 |
+| SC | 421790 | Tangará | 2.685,76 |
+| SC | 421810 | Timbé do Sul | 1.648,42 |
+| SC | 421915 | Vargem | 1.389,47 |
+| SC | 421935 | Vitor Meireles | 1.588,14 |
+| TOTAL | 50.240,89 |  |  |

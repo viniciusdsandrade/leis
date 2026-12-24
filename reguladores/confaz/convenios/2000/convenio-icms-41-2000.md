@@ -43,7 +43,8 @@ II - o item 76 do Anexo Único do
 
 Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vigorar com a seguinte redação:
 
-<table><tr><td>               <p>      76     </p>    </td>    <td>               <p>      VÉSPER SÃO PAULO S.A.     </p>    </td>    <td>               <p>      São Paulo - SP     </p>    </td>    <td>               <p>      SP     </p>    </td>   </tr></table>
+| 76 | VÉSPER SÃO PAULO S.A. | São Paulo - SP | SP |
+| --- | --- | --- | --- |
 
 **Cláusula segunda** Este convênio entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54081/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54081/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54081"
-sha256_texto: "693c8f034cd6cd61cb790e0139b2d8f75dea67cdfea4ebac436367f27b376ef8"
+sha256_texto: "00051812bd67eb28dd62ba63dc9abe27734801e7bfb5d223e189623028b918c4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 44, de 9 de julho de 2014
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOINVILLE, no uso da atribuição que
 
 **Art. 1º** A baixa de ofício da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) das empresas abaixo relacionadas por inexistência de fato, conforme disposto na alínea “a”, inciso II do art. 27 da Instrução Normativa RFB nº 1.470, de 30 de maio de 2014, com data retroativa à 7 de outubro de 2013:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			do contribuinte</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Processo  			Administrativo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Acriltec  			Comércio de Decorações LTDA - ME</p>  		</td>  		<td>  			<p>06.349.387/0001-72</p>  		</td>  		<td>  			<p>10920.723824/2013-56</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Acriltec  			Acrílicos LTDA. - ME</p>  		</td>  		<td>  			<p>81.846.651/0001-07</p>  		</td>  		<td>  			<p>10920.723825/2013-09</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Acrílicos  			Joinville LTDA - ME</p>  		</td>  		<td>  			<p>03.417.001/0001-24</p>  		</td>  		<td>  			<p>10920.723826/2013-45</p>  		</td>  	</tr>  </table>
+| Nome do contribuinte | CNPJ | Processo Administrativo |
+| --- | --- | --- |
+| Acriltec Comércio de Decorações LTDA - ME | 06.349.387/0001-72 | 10920.723824/2013-56 |
+| Acriltec Acrílicos LTDA. - ME | 81.846.651/0001-07 | 10920.723825/2013-09 |
+| Acrílicos Joinville LTDA - ME | 03.417.001/0001-24 | 10920.723826/2013-45 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no DOU.
 

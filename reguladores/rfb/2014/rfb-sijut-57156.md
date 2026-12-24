@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57156/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57156/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57156"
-sha256_texto: "b8caa609082be48f986131fb33c371ed0d5f2f214d11978c12262f163f837070"
+sha256_texto: "9ea8553cdf216b77a56a94b8970eac0a1501fb75fb1f1fdfad75615c2411b3db"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 38, de 7 de outubro de 2014
@@ -29,7 +29,11 @@ DECLARA:
 
 **Art. 2º** Cancelado o número do Registro Especial do estabelecimento abaixo indicado, na atividade de Usuário – UP 08114/00123 concedido pelo ADE nº 068/2011.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>INTERESSADO:  			  			</p>  		</td>  		<td>  			<p>ESETEC  			EDITORES ASSOCIADOS LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CPF/CNPJ:  			  			</p>  		</td>  		<td>  			<p>03.971.829/0001-20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENDEREÇO:  			  			</p>  		</td>  		<td>  			<p>TRAVESSA  			JOÃO RELA, 120, FUNDOS – VILA ALICE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>CEP:   			09041-150 — SANTO ANDRÉ – SP</p>  		</td>  	</tr>  </table>
+| INTERESSADO: | ESETEC EDITORES ASSOCIADOS LTDA |
+| --- | --- |
+| CPF/CNPJ: | 03.971.829/0001-20 |
+| ENDEREÇO: | TRAVESSA JOÃO RELA, 120, FUNDOS – VILA ALICE |
+|  | CEP: 09041-150 — SANTO ANDRÉ – SP |
 
 **Art. 3º** Fica vedada a concessão de novo Registro Especial, pelo prazo de 5 (cinco) anos-calendário, ao estabelecimento supracitado, conforme artigo 7º, § 4º da Instrução Normativa RFB nº 976, de 7 de dezembro de 2009.
 

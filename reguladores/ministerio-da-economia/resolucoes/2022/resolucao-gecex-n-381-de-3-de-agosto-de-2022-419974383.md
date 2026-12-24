@@ -23,11 +23,35 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam excluídos no Anexo V da Resolução Gecex nº 272, de 19 de novembro de 2021, os códigos da Nomenclatura Comum do Mercosul (NCM) e respectivos destaques tarifários (Nº Ex) discriminados no quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3002.12.35</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>042</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>044</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>045</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>046</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>047</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.79</p></td>      <td rowspan="1" colspan="1"><p>050</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3824.99.86</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4002.20.90</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.39.29</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex |
+| --- | --- |
+| 3002.12.35 | 001 |
+| 3004.90.79 | 001 |
+| 3004.90.79 | 021 |
+| 3004.90.79 | 022 |
+| 3004.90.79 | 023 |
+| 3004.90.79 | 024 |
+| 3004.90.79 | 025 |
+| 3004.90.79 | 026 |
+| 3004.90.79 | 042 |
+| 3004.90.79 | 044 |
+| 3004.90.79 | 045 |
+| 3004.90.79 | 046 |
+| 3004.90.79 | 047 |
+| 3004.90.79 | 050 |
+| 3824.99.86 | 001 |
+| 4002.20.90 | 001 |
+| 9018.39.29 | 001 |
 
 **Art. 2º** Ficam incluídos no Anexo V da Resolução Gecex nº 272, de 2021, os produtos conforme informações listadas no quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Unidade Quota</p></td>      <td rowspan="1" colspan="1"><p>Início da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Observação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2931.49.14</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3,8</p></td>      <td rowspan="1" colspan="1"><p>Glifosato e seu sal de monoisopropilamina</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5/8/2022</p></td>      <td rowspan="1" colspan="1"><p>4/8/2023</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3901.40.00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3,3</p></td>      <td rowspan="1" colspan="1"><p>-Copolímeros de etileno e alfa-olefina, de densidade inferior a 0,94</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5/8/2022</p></td>      <td rowspan="1" colspan="1"><p>4/8/2023</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3902.30.00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>4,4</p></td>      <td rowspan="1" colspan="1"><p>-Copolímeros de propileno</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5/8/2022</p></td>      <td rowspan="1" colspan="1"><p>4/8/2023</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3904.10.10</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>4,4</p></td>      <td rowspan="1" colspan="1"><p>Obtido por processo de suspensão</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5/8/2022</p></td>      <td rowspan="1" colspan="1"><p>4/8/2023</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3907.61.00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>4,2</p></td>      <td rowspan="1" colspan="1"><p>--De um índice de viscosidade de 78 ml/g ou mais</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5/8/2022</p></td>      <td rowspan="1" colspan="1"><p>4/8/2023</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Alíquota (%) | Descrição | Quota | Unidade Quota | Início da Vigência | Término da Vigência | Observação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2931.49.14 | - | 3,8 | Glifosato e seu sal de monoisopropilamina | - | - | 5/8/2022 | 4/8/2023 | - |
+| 3901.40.00 | - | 3,3 | -Copolímeros de etileno e alfa-olefina, de densidade inferior a 0,94 | - | - | 5/8/2022 | 4/8/2023 | - |
+| 3902.30.00 | - | 4,4 | -Copolímeros de propileno | - | - | 5/8/2022 | 4/8/2023 | - |
+| 3904.10.10 | - | 4,4 | Obtido por processo de suspensão | - | - | 5/8/2022 | 4/8/2023 | - |
+| 3907.61.00 | - | 4,2 | --De um índice de viscosidade de 78 ml/g ou mais | - | - | 5/8/2022 | 4/8/2023 | - |
 
 **Art. 3º.** Esta Resolução entra em vigor em 5 de agosto de 2022.
 

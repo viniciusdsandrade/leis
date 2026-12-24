@@ -4,7 +4,7 @@
   "pendentes": [
     {
       "path": "reguladores/confaz/ajustes/2001/ajuste-sinief-3-2001.md",
-      "sha256_md": "a337afaf779b4faf7babc2a230f8f2f7a073bc688ae233351d9b45afa0231be8",
+      "sha256_md": "4258fe79231d9f6d855e5809887b10f4191c5252fe28e64a8a9ae5ad787c79bb",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -58,7 +58,7 @@
     },
     {
       "path": "reguladores/confaz/convenios/2000/convenio-icms-38-2000.md",
-      "sha256_md": "082d292a2c25a1a504009da1af45073144cb43eac90e9518a1f57fbe80bd1483",
+      "sha256_md": "3e0aa43e998c68c30df4785e3c4d12db60a5e2e006a2b89dbbc07cbd7d1f88cf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -76,7 +76,7 @@
     },
     {
       "path": "reguladores/confaz/convenios/2010/convenio-icms-17-2010.md",
-      "sha256_md": "c056e49bbdedec9683ea7897bd5802a4c46c91d62adc8016e45802978c0169dc",
+      "sha256_md": "b1845580bee4a1d8b3d4e0375587ad24c1a90171fadfe10deaf3a40cc88e1cf2",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -94,7 +94,7 @@
     },
     {
       "path": "reguladores/confaz/convenios/2012/convenio-icms-128-2012.md",
-      "sha256_md": "ca6b4f70669188a63b7953784d0be8ebdc81e35706a3971dece244861a552682",
+      "sha256_md": "082ad82dfbf09be41d51d15b70193325f999e13cce596131f382b1afabca75bf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -508,7 +508,7 @@
     },
     {
       "path": "reguladores/confaz/protocolos/2003/protocolo-icms-33-2003.md",
-      "sha256_md": "a5385217612610b5fce5dd69bff292340b258fb9d68b1fbe80e9333ee4a91006",
+      "sha256_md": "90ab9b0bb338817927503e456886023f38c5aace351340db221f3383bc0df30c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -544,7 +544,7 @@
     },
     {
       "path": "reguladores/confaz/protocolos/2005/protocolo-icms-42-2005.md",
-      "sha256_md": "a7a7ffc65bedfc37babc2caa0df3f8a553bf0afd33d8c7756edd7e656ef51274",
+      "sha256_md": "32aebcf09db00f0de37bac16627fee27cbc9bf943de5548ba03c0b31463cab53",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -562,7 +562,7 @@
     },
     {
       "path": "reguladores/confaz/protocolos/2009/protocolo-icms-18-2009.md",
-      "sha256_md": "3a33e2edc0bde7b4b6d841ba38d22fae4d6caaacf04311ec27d3c1f719418878",
+      "sha256_md": "f96dff5302c6bef41897736e29e2dba32f6c46fe67a50753cd605825004edbba",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -598,7 +598,7 @@
     },
     {
       "path": "reguladores/confaz/protocolos/2010/protocolo-icms-172-2010.md",
-      "sha256_md": "861586805f956c6ee7e01d03b5f8eb2e807b4de97e64b753ab516921c9d629b7",
+      "sha256_md": "ba46a6bf5607529b1447cafbe34dafdbd7abcbcef54a4fa68abbc596cf06d86d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -634,7 +634,7 @@
     },
     {
       "path": "reguladores/confaz/protocolos/2021/protocolo-icms-64-2021.md",
-      "sha256_md": "2921dbc00229600fbfcb91552546aa4843790b924d79429189efcb11ec22bf06",
+      "sha256_md": "3764ff1e9653c755ae45027f344eb4564114179fb4c5c32992fbb51580d03d25",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -742,7 +742,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-101-2007.md",
-      "sha256_md": "4bf92cd99d8f6cbd75bc9b077189db1b2d262c40f9b7146d8abcc2dad17a21dc",
+      "sha256_md": "798d872aa028e525958688ebaaed16e60e5de43534e068d6b2db4f2a7b299d7c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -760,7 +760,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-102-2007.md",
-      "sha256_md": "8b6cb654f9cf1f89e890f6021ec1dcc6c164880d097b363b5920e69ceca3d729",
+      "sha256_md": "bde800e2373818d780f2c4219943f7f5a6ef341c5bfbac3c026a6ae2f4198ab8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -778,7 +778,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-103-2007.md",
-      "sha256_md": "cf9906210d37e4b4388900ea715c1957b9e7f850031e31fd34bef34955137e7f",
+      "sha256_md": "c3899f6a0d2f7d84609021e2e56ed60d302cd7649cf0ff76241f077163ae9def",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -796,7 +796,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-21-2007.md",
-      "sha256_md": "766757c79f04b6a42ca231173cf583d74a9acfad141c7465cfb7602f3054ced4",
+      "sha256_md": "01017e24858fce13c0428eab60a5609e23e66395e6137812fbb4b8a2552b52ff",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -814,7 +814,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-29-2007.md",
-      "sha256_md": "07bf8d775b7172afb812ba6588caa07bed41d4b1f27dc0e23038b8c76ccfac0e",
+      "sha256_md": "b288f9f213f1b1ba068687d4735501291d039148099acc6ec02f6c3af41473d0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -832,7 +832,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-30-2007.md",
-      "sha256_md": "9a3f900ea9118a5c7b1e3e9fb3501647024690007b837c511f49fb9acf265d38",
+      "sha256_md": "d0da429441f7da5abce962c930763dd37bb740aa2546adfafeedc7e35e1bebaf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -850,7 +850,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-40-2007.md",
-      "sha256_md": "c799eee58cd1e6928b77a54b2b363cefb9f7a4e614cdbbb70006e840324f72ad",
+      "sha256_md": "66935e70382d3a6427b0c79bcbfde44ed880da523b0b1159f1ab9733b8d84556",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -868,7 +868,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-41-2007.md",
-      "sha256_md": "537248e1d5bfebc5d82584d4e30811fa3afbd5cbf992c41215e5be34fd53c1d5",
+      "sha256_md": "f6e26b7ae09aba18a22db811406305405ec6f62e901f9c859ad8f5b1fb461067",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -886,7 +886,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-42-2007.md",
-      "sha256_md": "9b5fffeeac6406dd3d6d0e4c4cad074de3f5f79cd02831c6ae4d47f01b5ea1fa",
+      "sha256_md": "762402d18c523f00c059a118b44def49e60c1fdf5d34b184145bc1ef409ca7e4",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -904,7 +904,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-43-2007.md",
-      "sha256_md": "4e04d0b019044597725de0eed884254d3dc00a7e800657165f8056791eb855a9",
+      "sha256_md": "e6df07f031d66efee5ecde0fd08816831096591c335d43b3e4ac39423818ce62",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -922,7 +922,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-44-2007.md",
-      "sha256_md": "6815ce61f12f962600870b96c6ff4fc8f7b8f21ce4b6a9a9fd5fe36767b463d9",
+      "sha256_md": "3a629a77fcd32ed834e495c24dab8c66d4cd11f524ca46eab69f5b02f19a6f53",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -940,7 +940,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-47-2007.md",
-      "sha256_md": "77938c4c4090ce9bf7b8f02b1120bc97fb358e576c40cd0fc2094c5495bf78cf",
+      "sha256_md": "53455d71a422166f2fac8999c9eb5eaa754a21682cf5c9155ec58179f3bcbf09",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -958,7 +958,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-55-2007.md",
-      "sha256_md": "d8989f52fd895775ae9fa9fa7a32aae453e4c383f1bf5b8652b2b2fdf694b00d",
+      "sha256_md": "f17da5625726daa9721a2ffa8092ea9fdb4f1ee2686f0604caae1d2e3c804af0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -976,7 +976,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-69-2007.md",
-      "sha256_md": "6ef767094393f8ab1c1504425bfaff4ae60a560b4ac38a6521d35373413bcd81",
+      "sha256_md": "f1d1609dacba8f74881513a3c5f0121e7ff7f34f81f06cbd367ba5f19cc0945a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -994,7 +994,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-70-2007.md",
-      "sha256_md": "61f0e885c652279b607d2d9e030776596aa906fe8e49a473a21a5363e0dc76de",
+      "sha256_md": "2eda88dfa6c266a8380c8c22f17fbecbaee639af32d80e2e41e09584e67f2311",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1012,7 +1012,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-72-2007.md",
-      "sha256_md": "1f26f95daddd0dbedb8cd229d4459ba91990ee01ff09c2bed1a99385e4e15668",
+      "sha256_md": "8df83cc5c7a8270cfe9f2771ff75022004dd96f83846829d9c63126ecb3b5871",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1030,7 +1030,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-74-2007.md",
-      "sha256_md": "736151df7d8894d1f0c7b3376fd2744dc17175556288184780893c0e48ce7fd9",
+      "sha256_md": "0791761c11a2ffdfb33d7c53b0c705f3878bd3c179958198a666ac1c1a5aeb18",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1048,7 +1048,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-78-2007.md",
-      "sha256_md": "ab83ae4714a8d084081e62c1ef687e6777441db42fa4a4fd9ac9a3beb9eb4975",
+      "sha256_md": "f82306371837299515d6b0e3a8cbb9bd97fe2a9c26875c70786a7ab5f53702ad",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1066,7 +1066,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-79-2007.md",
-      "sha256_md": "788542674efe6bd38efeb544da38dc9a76f7b5bd361806c4c161f8741f71afca",
+      "sha256_md": "6341f3936821d8a264a0ea4735e4da42578c3ea5d069ba08ad4772fa1dcef391",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1084,7 +1084,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-88-2007.md",
-      "sha256_md": "e6c04363206d38bd819b95f77d937b106d06720e91124c79b6122debaada1be1",
+      "sha256_md": "6331ce7d3a9fcdd5ec69ff8a4a3e85b746422d0d3d1506e72a2ef068210caa92",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1102,7 +1102,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-89-2007.md",
-      "sha256_md": "f5d00b1ae99e6eaa33089bfa296968efd70ac33ec53b9fcc676dd194a0ea50d9",
+      "sha256_md": "fe40336defb2d2b07d985213bde1e2102e48162f38f7108b23f7f2293e7bfef2",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1120,7 +1120,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2007/despacho-90-2007.md",
-      "sha256_md": "c0e7a14649424b594365baa88214ea2b2eb54dabf990ef90d231f5e8af8b9ca6",
+      "sha256_md": "62ec64928ce73d7fff408d4d5d895141461894eea21ff7d5e0c9c6d60cc3d06d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1138,7 +1138,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-11-2008.md",
-      "sha256_md": "be724787ab3c5b18db9f1dd599e4858eeaa81a41b8b12b2dfd8b3aa230f8f63c",
+      "sha256_md": "50d24d25e5e8f00ec5c7ac357571608d2ade2bb368768be1b7e53d233ceb60ce",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1156,7 +1156,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-12-2008.md",
-      "sha256_md": "18fb5dce1342c8c7bb364c9b72144919a84fc2cb55584aa5e049f712830076c6",
+      "sha256_md": "ee4eb410e02c7c8b47df411fbebf345b383e208858fa8c6015a1e1d08b9e5794",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1174,7 +1174,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-21-2008.md",
-      "sha256_md": "b7c6e3a352927b3caa855f9b10c340fc625a55f156238ec20d87f5a83abf1b92",
+      "sha256_md": "8d5cbd5b659ec09cb1a9f9c0d63683b7389a36e1a3c45a60c795a0e76b0d0666",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1192,7 +1192,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-22-2008.md",
-      "sha256_md": "408453e71d6f81c65b1bd3675fdd73f38b8d8de8822dee84915ab1d905db0d8e",
+      "sha256_md": "b4303d5cc30457bb84e8489e6119ea26edb20d0c2f5c5852fa1bbb7acc64ee56",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1210,7 +1210,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-35-2008.md",
-      "sha256_md": "b1bd1ab58f9a7d43d57b643996ddf8ae20486cc82dfa9205c17f5a39f2a3d6ac",
+      "sha256_md": "e2981ca82a052e69cadcc127d358d3caaa96be71dbfc8ff1f154e376f6d383af",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1228,7 +1228,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-36-2008.md",
-      "sha256_md": "ac4a6458adcd8da998231d4c012016b47046131c69550a6c622634a6daaaec2d",
+      "sha256_md": "71e2ee0a82cd3a7051d397d38cbb9aba6c515b5600ab6d73f90821ccdd7ea9f2",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1246,7 +1246,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-37-2008.md",
-      "sha256_md": "704bd4d6f5208258b5d4aa9c85ad785ef2c18a8b755f3b221e94d5be8b322c2f",
+      "sha256_md": "61e70b5c7595da36adef9d6e94f13c734c7187798e4f57972be636e1c6d2074c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1264,7 +1264,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-42-2008.md",
-      "sha256_md": "dc0e3586ac83f3d1589c8d4bcd6d42825722720e432c1c44d3ae97c5abaf2199",
+      "sha256_md": "1aaf0690f66baacedef0f78c1ad4c497ba7595513a9dce0a9fd781e02895b653",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1282,7 +1282,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-43-2008.md",
-      "sha256_md": "109880a762063ed65bc1e94f0ae0c055a54c7984c6b1aa4131e597689b107992",
+      "sha256_md": "a9d0cd71bf93b51d4badceb841744b81140a48d1217f0dd3f29a263e5fc75351",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1300,7 +1300,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-44-2008.md",
-      "sha256_md": "09dff3830c1e1eee9b0301ea3877b322ed7a9d2145aa023e307fc73d48a07cdf",
+      "sha256_md": "1bef0432fe541363479a8c52c63892d190e50d80b68940786befddacc9b56f63",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1318,7 +1318,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-54-2008.md",
-      "sha256_md": "7f42311c83473dd12e43607ef4c77d4579718350b7a20c797c0442c7e904bba8",
+      "sha256_md": "32956d0c9e6fafdbd6ac951b86e21368417487a5e1dbb7fe6094a985ab80785c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1336,7 +1336,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-55-2008.md",
-      "sha256_md": "33e02749165da4a3f502ed163a1141eaf8c23d01ce918ba3d6a9b0b39e9b69b1",
+      "sha256_md": "eb4ace397ede401b26909146bdb45d861fc45827a529828f8aaaa1068d5c0d96",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1354,7 +1354,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-64-2008.md",
-      "sha256_md": "48539aa5853faee48f9d24d7de7afbd0cd8a0cb8cf1ddbca4b8cb60c9568fc3b",
+      "sha256_md": "7056bc9d342348e24f6528f035eea3545128bfd60fc1771c7c1e0a8bc5917ccd",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1372,7 +1372,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-65-2008.md",
-      "sha256_md": "4dd2e2ed5e7580dc958d50a8f31d3928fcbbd0d89fd3345149cbeaf1f33c5308",
+      "sha256_md": "27530dd14c4f7f60c2d60719aed437f7dc758be411a453f4787418c0b8df36e5",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1390,7 +1390,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-66-2008.md",
-      "sha256_md": "8b20b742de92a5292a3cd6e136edce3490c470976fb1d948b91b0d43e5e622ec",
+      "sha256_md": "57856f42cf8bf311efc87294ccc634e07044aee687b5c700cfffc22293aaacdb",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1408,7 +1408,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-71-2008.md",
-      "sha256_md": "811361ba456a5beb5ea4c17497209d3d35fe526dce952a17a4b5f7809d0bf33c",
+      "sha256_md": "cd6fc2091945136ce7f3b4feb1a31e5861a9014edaedbe5803b864d1f78478bb",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1426,7 +1426,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-72-2008.md",
-      "sha256_md": "188eea7f37a8d0c32774a8048efd522530eb106f1cba2f1fdc933f5f441af996",
+      "sha256_md": "af29cfcd8e99336de8f0e64c46e31850adfe28ec6708e2881db0635a2651356e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1444,7 +1444,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-84-2008.md",
-      "sha256_md": "abef3a1177777227499b38bca02c5d8701f5615cfb4e74660f3f6bf882729a2a",
+      "sha256_md": "fcc6c14c12e15bf8d23fda1dc773ff4848cbe8a3b1128722667bc222aa29c3c9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1462,7 +1462,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-95-2008.md",
-      "sha256_md": "0bba5c155629b4fd0006abe3036b0cc09d1384044e92295f735815a4bab9044b",
+      "sha256_md": "2fc6319a42ed3f1fe0334ce0621f27a50aade369c9165e9bd896391bdb5df202",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1480,7 +1480,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-97-2008.md",
-      "sha256_md": "7c6776e1e66bb5d76a3fc25a47c0e639d64008ba308b63b0295f6ebbc8ad393c",
+      "sha256_md": "dce1ec952391b357d045091be99cf4d9f04fc3e374bfa2a4ed38449f56d0199b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1498,7 +1498,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2008/despacho-98-2008.md",
-      "sha256_md": "529d988be7dd1f8c261d5b15b010a266465ad78d3fea44f69b376338acad24df",
+      "sha256_md": "4b08d0d6db42277c6845539ea71ae7d91012eb425e2b2291e0a150d6b23475c3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1516,7 +1516,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-169-2009.md",
-      "sha256_md": "4abe234affc21a35931022b6df06f83e833867325cbd7816b22757f552595154",
+      "sha256_md": "143a6b957b6e8fec431c217c7733f3a059639863dfcdf9039096a950a7d16da8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1534,7 +1534,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-170-2009.md",
-      "sha256_md": "e89612387b3750ce5c07749c66390be8a567d8bd142e653b902cd100317b9b2c",
+      "sha256_md": "66e72cacd923e3aca4429b23e5ce0a1f980e8ac6c1bc97b516f6341e45e70039",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1714,7 +1714,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-283-2009.md",
-      "sha256_md": "20c81788ac91157fd98d5c79f27f5a37e235882d5234e054834916d0c56f1a45",
+      "sha256_md": "880312165c2fb876efb80d9eeca38b0aae8d4d467cd8b2e6975752615a59a81a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1984,7 +1984,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-298-2009.md",
-      "sha256_md": "fda122d2fe6713ad265ad0f16f6caa87077cae7c5a4e9f364d4e95ff931da305",
+      "sha256_md": "c2f2d137cd3fc0d12ab1dce331edf0d85d45c37f8890145453cd5d0224e939fe",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -2218,7 +2218,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-311-2009.md",
-      "sha256_md": "84fc4c4024e3fe0444f2c640b28ed7b3f7f43345358a9e773a40ee21bc22b0f8",
+      "sha256_md": "fb3ff2409b53cc19e6e5d016fdc646ac626c7fc8a9771107e7ae1ef0a54a01ae",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -2506,7 +2506,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-327-2009.md",
-      "sha256_md": "334c7cc7626bea96aad71ddcda893ed95922bc9cbdafa5c21e5c837ba840a6c2",
+      "sha256_md": "9fd068f1a84f97aa9a263815b34510b421b5e966661a2d20aef5bebb048cdb87",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -2542,7 +2542,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-329-2009.md",
-      "sha256_md": "33bb59452d30a1462c8aa5029892f1575149492f9375085293012b2b9cdb1e87",
+      "sha256_md": "ee573974e5124f971a10b16e87ef3e5fb1f9b7488cf7630d113d7f7e52439e53",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -2794,7 +2794,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-343-2009.md",
-      "sha256_md": "0aab3fc3d5fb31361087c507d1537c01847d820612b7c021c48763536cb6691b",
+      "sha256_md": "fe2682c05ae28d00fe1f49bf0feb4766683dfc8e8a840fb903f21011572cd5af",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -3280,7 +3280,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-370-2009.md",
-      "sha256_md": "94b83334ef669f479948c747c1f7da4db9e3d2ac8c1fa98e9c5c386b72935224",
+      "sha256_md": "f2c98663c997d4627313fc15850c4542d4a83fd7c12e7a2cce2efb86171faa1a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -3388,7 +3388,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-376-2009.md",
-      "sha256_md": "3577d91999f92d186f20abf69e0b499ee4b9c217df351ff949780ff3406e588b",
+      "sha256_md": "51acbb1889d67eedb5013629d3234d2896b132ec4968763a1744b04fdf765c0e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -3694,7 +3694,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-393-2009.md",
-      "sha256_md": "fb8da219da59a084efb220b5881993af99863e67672e5e9098657970a3a3d425",
+      "sha256_md": "3b62bf3c6a9eff5f5c7103847d975d01e3e68d8a06ac9b0c8a9edde0b1932896",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -3892,7 +3892,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-404-2009.md",
-      "sha256_md": "a9ab6b00ef296cf889f792677a522978d61d9b854aa619bc0897abcf05deabd3",
+      "sha256_md": "1d13a6de70b0e70823268dffedbeb99e958d360535180020eebdfcc973432524",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -3982,7 +3982,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-409-2009.md",
-      "sha256_md": "1edeb15e4e2c1acae7936776c2d97f5620f0e6a2a36256a6536595c118a4dd51",
+      "sha256_md": "15924ed71a7531eaba21010c82b70cc0b9b49deb5821eb9a81499a6372872e47",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4126,7 +4126,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-53-2009.md",
-      "sha256_md": "a775df0a137f361a18944d9a0917f24f2be5a03cb6599bd6cd149e20371fedfa",
+      "sha256_md": "ea17ae5987353116a28881237aee56eb940144daef2bd912f53d56e453f7b095",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4144,7 +4144,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-54-2009.md",
-      "sha256_md": "385f7dd5b5f6c5f3b248872e74f53039ee44ae1ba82b15457b5104a1c5a34a6e",
+      "sha256_md": "03f0467d60c2222c51cd562b9b1bf3f0b39f888e4b27a66f8e921e89c562b919",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4162,7 +4162,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-55-2009.md",
-      "sha256_md": "0c24f8ffe5937a5c276d2d9d941cc919ea9e169a21bb16a0bfb509cebcd9eedd",
+      "sha256_md": "e820cc51fc88ecce29999dac8e1d62b347441e5ba1beda11e604200828577408",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4180,7 +4180,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-595-2009.md",
-      "sha256_md": "2ceeec4e8a823fdd17e576e3ffeb33e2eabec07aba4d0149d840017daa6f2360",
+      "sha256_md": "de12c5f546bc3d77cd2f8b7430f6a4b92544103ccffe55451913659c8937decc",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4198,7 +4198,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-608-2009.md",
-      "sha256_md": "d543b9568f68e8b692e6e2ba99dadb18552511beb5648af10f2ec214927050d3",
+      "sha256_md": "c30b914fb2f29ac985f43960b9d6bcfc7b5dbcaf012db989693554efc571d9d3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4216,7 +4216,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-609-2009.md",
-      "sha256_md": "eb74bb1ec6f3aeeeb1e384e45aafbc8a835b7bc64ba5a618e619e4175d8f6913",
+      "sha256_md": "b2331ba7267ab4ef3357f9f1bb124027f1e0d78b4eb39178d5bc2270b94c3ad8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4234,7 +4234,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-610-2009.md",
-      "sha256_md": "389aa22a54e15f5404452f1a8de8f9c17410176cfebe023f7e400d00e167d10a",
+      "sha256_md": "15a8b0984533c4ec39c7f265fbe7b30e3981e7c79aa9f6b72ceae186d1123afd",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4252,7 +4252,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-82-2009.md",
-      "sha256_md": "2866ab83e15ab2cc551714de7cbaff9c626320477052817f089d802ce09adcc5",
+      "sha256_md": "600b906a1537030c7dbd14096cdaf28cecc8fc3a892c89ea532ccf2d58861939",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4270,7 +4270,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-83-2009.md",
-      "sha256_md": "20896d371a6c159581af09edb2dbaf9372f9ebde7c996657ba1b478ac46424c3",
+      "sha256_md": "d36cf4f73686d9a031bef905bf86e2f89e49ad530a6619e948e0086660e34f6b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4288,7 +4288,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-84-2009.md",
-      "sha256_md": "18e4b261a2cde7e471ea31349f089a9d47d6fd6780c610dd661ba4741a1260af",
+      "sha256_md": "e195165ac54d84d365b25ddd0021e5cb84f07bbbac1398f584595f66027281a6",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4306,7 +4306,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-85-2009.md",
-      "sha256_md": "aae2a662557fe8110b538d467bcd0d965f852a6362e86cd6f0388ea492421135",
+      "sha256_md": "904e55ad4d136f273ec9c0461a7bbb9a0e6470a6d211c83bc0a6f137302d1c2c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4324,7 +4324,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2009/despacho-86-2009.md",
-      "sha256_md": "b538e9ee16883b9f21542949e87aac1badb7bb7e51ccaaa14b575d8b4bdf81ac",
+      "sha256_md": "55b9c1e5af968310c2d3d0ab157492376ab989ed2e2e135346ab192ab8afc2cf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4396,7 +4396,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-353-2010.md",
-      "sha256_md": "3ec4bd41d5a56e8dc50fbd93ae5df6fce4c3a4942b2abd2a1e10daac5555681c",
+      "sha256_md": "8366be7d0740308352d8e534c3bef430dd416f34e67b583034f78259b86713ae",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4414,7 +4414,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-354-2010.md",
-      "sha256_md": "80819b8b62998eb501974dda86d884931d77e0d70b46a7713758004fa39cbd46",
+      "sha256_md": "fc47429b7e2e5fde79aa21174bf1df3812106f6e9ec1732d03a82aa67320b1c3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4432,7 +4432,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-356-2010.md",
-      "sha256_md": "0a555b3764eb136b0d5c46eee040d6a2b7b7c0345eb68efeeb38d458a9ac224f",
+      "sha256_md": "492608fdd78529b42972ba272fa724a95b6dd8adf5cad5d04b0c02f631be7f5e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4450,7 +4450,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-357-2010.md",
-      "sha256_md": "0584d76ed109bbd34f94c6e4784e7fc24747118457b7e420344d1e5cf6468dab",
+      "sha256_md": "0cf2e9993b2db313efe9b57b1523e7de27c5f6763ce15f9fa61995befae2e0e5",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4468,7 +4468,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-358-2010.md",
-      "sha256_md": "84498843f1978f962283d26fe09c60ab36ce7dbd71b526c81b15c1e2bdde203b",
+      "sha256_md": "afa0932e558ef75fac20d011b986a6a68b2cbabd9b1f6371e496cd94bb3e7717",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4486,7 +4486,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-360-2010.md",
-      "sha256_md": "0301035265d99c38aa3e9dcf12e4f1cdea52a720009c5922e084866e8541c90b",
+      "sha256_md": "d19e841d82f6d38872633324bb6a76ba665a2bb88a9581f999e98762cf193b6a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4504,7 +4504,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-361-2010.md",
-      "sha256_md": "aef44b5f2c520700a92de9dd9dc3510487365bd96fef792155e33ac49d8e6014",
+      "sha256_md": "2f7b10fc6c166afce7d915103cd4324ad79a4ae0124a838cc247d052c910e1e8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4522,7 +4522,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-421-2010.md",
-      "sha256_md": "a078599fe26978f0184bdbf56470b6f3bd5358ae68a1932a51da42a335e77699",
+      "sha256_md": "5b1f07393f0a34e45c06f6ec0729ece9e15bcdb871ec39014a4c34250d094952",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4540,7 +4540,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-422-2010.md",
-      "sha256_md": "e54a47a2dd095c2d5cd3e71460d690893ad3d8371ceb0381f14b2526407d0cf1",
+      "sha256_md": "1a8a10bd7bfcdbe33267472920003e3f87d887e2d295fa5fcd50cfc45c53a48d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4558,7 +4558,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-423-2010.md",
-      "sha256_md": "a40eb1a93a307fa9afa4d67c00b0c21cd138c6f4bd4e9f7b75c6f19050e96a3e",
+      "sha256_md": "cd0a5c0053193d947611e595557a2a4efb0d3cbcfe29a5c4851efcd9e162e669",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4576,7 +4576,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-455-2010.md",
-      "sha256_md": "04c3d3bc4ec4760b79829488e10e01861ce791db925d2195e7ec8c63f2a4d437",
+      "sha256_md": "99f28ac41be667b87f5e4725107c9116e0cf854230254c5926d492548faa232e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4594,7 +4594,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-456-2010.md",
-      "sha256_md": "d8b0de658f3ac6fb74934e6da8a2557f902185ee0fa8ea2b5483a00de20dfb35",
+      "sha256_md": "dd53a9d3e79c6c5e9522edf3b5a17fbd34fca8f0e26cff5a4fde9feb41396c0c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4612,7 +4612,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-457-2010.md",
-      "sha256_md": "9d654254ab6c373549b4ee54faf2772c21c4b8cacf6e9096f54f62af22d813c2",
+      "sha256_md": "b588fae1b4ad1dfd60365e0af6308c790a4943fe2976a7b12d92f7653b7fa0eb",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4630,7 +4630,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-477-2010.md",
-      "sha256_md": "dbf2e5d88a9249242f1d9ca28b71e535bf74bb1e68a1f75c59fcff2f89b8d59a",
+      "sha256_md": "bc811a38bc225b1bd6086c04a8c1567271976cd261cbe6af26ddfd3ac09f633f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4648,7 +4648,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-478-2010.md",
-      "sha256_md": "bf85c44a44a559e7d155efcd551c443e4b2768353ff8743ad533d9ff2882ad41",
+      "sha256_md": "88efb7337ec68bcdae9bb5c9a6265373dfb0fe1f69e688fa1087027050030b3a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4666,7 +4666,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-479-2010.md",
-      "sha256_md": "639dcd6e553ab5944987c354729f95fdef06dafffec993a1c70ff467e9ce03e5",
+      "sha256_md": "0382d08e342dc458bc64ffad08dcb09de3d71d48ecf2939dcd45fac4a5833b7c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4684,7 +4684,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-507-2010.md",
-      "sha256_md": "0673fb2727ed39c93a985cb7f9cda35952d88a445e01c102a097588e0e38868b",
+      "sha256_md": "d0825593d3992c46ad2934aa293a7d69aaba0b71d90be5159c9d235d70523aaf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4702,7 +4702,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-518-2010.md",
-      "sha256_md": "ffd77f694b8a965031aeb6dd994d871656cef6934de1b0d70c034576f94b074b",
+      "sha256_md": "86a85b7a51c7d23d527daac9603b4aae541dc04a752cc4cc34d12919ae0b5335",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4720,7 +4720,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-519-2010.md",
-      "sha256_md": "a52708543cb49169d2ea84288190b98e99f5d0441928ff1fac931af5ad4b0f47",
+      "sha256_md": "5766ce8941448dec3afe87e2902873592cdebd609caed29d758ec8174cb338d6",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4738,7 +4738,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2010/despacho-524-2010.md",
-      "sha256_md": "fa02b7c61a41edad87736091532d2f98293c566ba69cfded06bb278d1a7d12ce",
+      "sha256_md": "f2d6e0e15c84de5627c5f03652f7d32e0fd5440bc18d8d54393863380fa0d82d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4756,7 +4756,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2011/despacho-105-2011.md",
-      "sha256_md": "744baef2066f3fe8c8977d6d5a6deaa8591d5d9118ff2f58a9c3c75f01d63653",
+      "sha256_md": "2fb5b044920cb8827d7472611929d1e44084949cf1ce5e1ece8210989b64b336",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4774,7 +4774,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2011/despacho-143-2011.md",
-      "sha256_md": "a3eb49cd19d93a344efac0d21a29583e0e1d5c04dc307c80c16f16dcdf0477cb",
+      "sha256_md": "2ddcb23e25262be2bc2c376f974b983d53532e28dc9e6090a65046cf3ac0fdaf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4792,7 +4792,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2011/despacho-172-2011.md",
-      "sha256_md": "858459295c2a0ac0381c98890f61e886fe926bd167cf0c60aae63bffd2ce2ef8",
+      "sha256_md": "773d8097c974c50c24c948d3db504f64f471685a4c055f0aefb5c7d07432346d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4810,7 +4810,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2011/despacho-26-2011.md",
-      "sha256_md": "ef66ab853830bd8e95414c54f513793e28adea9adbf587d5bb2accf15f6c1ad6",
+      "sha256_md": "2452e71d3a2cb7f733775832d5c2e56f4239a993df0ec6c12da5155e8fdc83b9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4828,7 +4828,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2011/despacho-27-2011.md",
-      "sha256_md": "513c7304941bd14ccb6587fd4978771462a54282758a3ada4def307311b1e87a",
+      "sha256_md": "e9e71847d8068ada405ab1ba7ba3003041659bd6b20987b6c6955e6f5d1356e0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4846,7 +4846,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2011/despacho-28-2011.md",
-      "sha256_md": "d59da210ca949e4ef1d22fa106a4688abfdd96415210968a0484bf5553ab2b00",
+      "sha256_md": "add22acd30e134bc6ac9229f64f29014789cf111cd881fe37e22d4723e5a129f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4864,7 +4864,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2011/despacho-29-2011.md",
-      "sha256_md": "37d7b5d607214895349181fbf649ba98174f846e71e743717e9b690c1a5d421a",
+      "sha256_md": "1f5dcda66062269f5d0e237a158956dc3d1b5d4a54c8550d607dda3bf63c9345",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4882,7 +4882,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2011/despacho-30-2011.md",
-      "sha256_md": "7b5160d95bb0aea869d1e84ace3ae31f4fa2d582b8df2c186f6a14882a9c290b",
+      "sha256_md": "cdc852bd9a17446e40fd8b2c836a3e4ef20a603f2a668a92f3b08ff03a3a0729",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4900,7 +4900,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2011/despacho-31-2011.md",
-      "sha256_md": "47e8e2abafdd3f32742d87a3c2c5778be7aa0fe3b84e3e93d91dbb50fdf88771",
+      "sha256_md": "1654076c76ed80d25a5f29db84c881ba1519bee57a7a05d4fae516da426626f1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4918,7 +4918,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2011/despacho-41-2011.md",
-      "sha256_md": "2fe9fd17087316cd5d6e4c9219df35ec7c8448c4d75eb1a636a8c1b80fedea18",
+      "sha256_md": "0f8879c26722fe6160cbcc181a999b717a0676f56e4f2e117959532b1039dc13",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4936,7 +4936,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2011/despacho-80-2011.md",
-      "sha256_md": "9fb14ae6c6016e722b3dc92137e4aa13ad93e56b58207f809896e508a860fc63",
+      "sha256_md": "b8421286f15baf6dc0392b3a67ea3ae3c0648f276258001ce99402c8c37c8336",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4954,7 +4954,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2011/despacho-91-2011.md",
-      "sha256_md": "ae1d2d8ac849998c8d6b066ee97d31cbb42dddb0854778046593ae97a0641151",
+      "sha256_md": "2305a3ddf81e325843f7d2ec7ff63d69062decea6c78ff1f326541a83d9f6bb3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4972,7 +4972,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2012/despacho-54-2012.md",
-      "sha256_md": "d8d24f9eca684406b5438cca04135253de7621b04feb477e2c6826f24bb7f2f7",
+      "sha256_md": "806e094933d198898f13176250ad37d1a9d89185a37a4e8cbddf76a2d7187253",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -4990,7 +4990,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2012/despacho-65-2012.md",
-      "sha256_md": "51416404aa5161f72c7ad82cc9dca362a2508f6ee15aec83ccc43a113e41d45c",
+      "sha256_md": "112a94688ba85b6890fe9d75e616c2f8b24e9fe4719324830099102a67327c75",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5008,7 +5008,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2014/despacho-105-2014.md",
-      "sha256_md": "ad5339e8ead7e3cf278e4f144f5c07d29c2eec9ef18ea7d7b1c2c69f337517dd",
+      "sha256_md": "26cf7349578010865c229c2071a356f8ef9462c295a97299b77ee6827f767a5f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5026,7 +5026,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2014/despacho-127-2014.md",
-      "sha256_md": "d11f5dd861a2cee77423ad3fe14f475bb3c8fa97dcb695f1d40a77d3db73873b",
+      "sha256_md": "913b8ecde6b4f0914c43726e570e4e0fa96e309000677e0ff36cdefa4270ca89",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5044,7 +5044,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2014/despacho-128-2014.md",
-      "sha256_md": "df658c6ee30f3fb2d64b1d79c6e1ecf7954950db8c091355ae0539028e6440a9",
+      "sha256_md": "d780037ff086a78a1463adaaa2704f5f5034bb2583e02a958889dd6d3f8f6ec9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5062,7 +5062,7 @@
     },
     {
       "path": "reguladores/confaz/despachos/2015/despacho-56-2015.md",
-      "sha256_md": "786fa3adc77732f80d00766a1fb543ed1da00854d19b3f425df26e1eeb47716a",
+      "sha256_md": "97775dc2b900973ab1d2596f956f40d5e8f71b113e4c2e3d30454c4bf458c8a9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5152,7 +5152,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/1999/ato-cotepe-icms-4-1999.md",
-      "sha256_md": "fb0ae29d5c9e6686cdedf72f84da24538199003666a5e2915ddf27d005fff3d1",
+      "sha256_md": "c649650c8b0d532249ca4fd39c2010b147ebe9ca373eedfe46b72ec09ac1c0c4",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5170,7 +5170,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/1999/ato-cotepe-icms-5-1999.md",
-      "sha256_md": "0b53882e325789c3d139f67562e5152af3c4cc827cec8db979cc9e6ba6965985",
+      "sha256_md": "c2dcc199a44d8128e72f0fc0464b247ed69e88eac1a3c11e8c264e743ff79d71",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5458,7 +5458,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2000/ato-cotepe-icms-71-2000.md",
-      "sha256_md": "a3f050748ea774b1acdac2dae61e95ec523898e2b639606249dfe34012370756",
+      "sha256_md": "13c147317e6994c9ea6391ff1676365376005247ffe207b46f033f5711247b57",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5494,7 +5494,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2000/ato-cotepe-icms-73-2000.md",
-      "sha256_md": "ced765bfc4aae2223c80aa38963227ac95c4e940c4d6579fea8473b64843ac99",
+      "sha256_md": "506447bfac7906cb3a6c36d8314a9b330764b48804ca987a45c54ba80d044853",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5530,7 +5530,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2000/ato-cotepe-icms-80-2000.md",
-      "sha256_md": "4676fd4884a051e631787a2f5c225e675557c0d5c17a518ec26f8a7dfac63d7e",
+      "sha256_md": "bc8339b47faae9c6e34efbb2ec865fee9726616044e7b5c991096f36ca060be3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5566,7 +5566,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2000/ato-cotepe-icms-82-2000.md",
-      "sha256_md": "703917bd760643f2bb406a3103fec8fb90c72dd769eb1ca71327bfe3359caf1c",
+      "sha256_md": "3623bc60a46266cb566bdff3c2f6e22ac8a5ad9130b515863e5dde59559eeb11",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5584,7 +5584,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-13-2001.md",
-      "sha256_md": "fe7b1c4629a893bbb46cfe3ced3e0700f72de00852c57ca14770a82d74c778b5",
+      "sha256_md": "acb6131377cd982255516396ef904dea022a47b19a812a8621bb6e32879a086b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5602,7 +5602,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-14-2001.md",
-      "sha256_md": "ec9dee959d2a70a758af19fff6b8e3e328c3edc0a238d21b5d9f49eeecbbc0f8",
+      "sha256_md": "2eb316737af25c03f6d441dc18eb67cdc805705f7bbd77523ab4402ebeb91624",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5620,7 +5620,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-15-2001.md",
-      "sha256_md": "fdf7591c9bfe20a2293bcf0341b2a6f5c0a3d2024b3276c97016e65ae6646794",
+      "sha256_md": "90b22aab6827a42520e12f8380760c3f333940b4f35bed615037726a7d45c293",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5638,7 +5638,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-17-2001.md",
-      "sha256_md": "78f5ac38b277efc25db6d210de2f8a1f4150e910b32f97f034841887dba92d83",
+      "sha256_md": "9f81486bafa95c72f2b0468cbd877d4211ac98b25329095b7940e6b2d12c35c3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5656,7 +5656,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-24-2001.md",
-      "sha256_md": "f586fac92f29b76e4ff89ea1324b6e2eb280864643549eec4b56c9959ceeff23",
+      "sha256_md": "8fed31bc5f26dc83c2693a0f2f9ead62958361c887dfe108ed6cc88347d01b0b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5674,7 +5674,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-27-2001.md",
-      "sha256_md": "9bba2f2d19c127b018b235fce6265a5ccec696a798afdfb9417e9baf3f0e661d",
+      "sha256_md": "8fce3611b5d9789fcb092eed3bfa8020b7e6a9fcfbf5253a4fae4cf5a4988720",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5692,7 +5692,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-31-2001.md",
-      "sha256_md": "0fcf4512263a477ff0aa8a7bb61504aacfc86293c8c91018bd5eba15ba840d82",
+      "sha256_md": "2c1dcbcffd9db1bc05aa34bf6b1427d2111c60aebcc1ec43e6b0725f12b78ad1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5710,7 +5710,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-32-2001.md",
-      "sha256_md": "50510de2a329c600ffb394759434c5a98e9d0d6e0b66c2a712a048d0f6c38344",
+      "sha256_md": "cb9cb59523fd363fec354fc388f874ad61e882b6233fb48c98cc5738554063e3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5728,7 +5728,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-37-2001.md",
-      "sha256_md": "af7d89cb538128d90c43c18fbaab2a04cdcea18d8ff8620388688797d8b5a1ee",
+      "sha256_md": "8d47aa9b79004bc84b5082e14d6e3b9865c7e3e472ccac85fc5a7d749085a973",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5746,7 +5746,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-38-2001.md",
-      "sha256_md": "b47de4103bb37caa79fb4cc84c41b0f86bcaee96168e6452738a735ca418982c",
+      "sha256_md": "f806b333675e732dedeace9ebf81081743da39aebdaacd3e25e29276e7dd8771",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5764,7 +5764,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-39-2001.md",
-      "sha256_md": "9ac19dc8a58336302b9c55d7b0d2fb0c588dd0e8ee29ec1abfbc387e93703678",
+      "sha256_md": "4ae4a711a51e70bd7215ca160320dfba2064b7728faca02d86cc98a903a1d1d2",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5782,7 +5782,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-40-2001.md",
-      "sha256_md": "df4137e31c0eb64bf3ed04cb5f020d45eb8fa89d09b90760b26849ccac12c68a",
+      "sha256_md": "56260c9cd10e444a5af37ed9ec9f16ced13804cc9deed95ad876bb64a8b4ccf7",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5800,7 +5800,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-41-2001.md",
-      "sha256_md": "5c5bfcc156fd0ae2e254c01795a0abb9bab6aacfa94c7667a21a52944f3da875",
+      "sha256_md": "af3bb63ea14802131fb11bf07069a838218423c7d6e9b8550b61b42fd27e64e3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5818,7 +5818,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-42-2001.md",
-      "sha256_md": "8fc5aa44cdabfb435db87c84b010ddac875478dc466e8197b4508d5077db595b",
+      "sha256_md": "2a94b82fe8e1e16d855e86a19b1145ce9b20b34be832f71c55d89d767f1d343c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5836,7 +5836,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-5-2001.md",
-      "sha256_md": "eed8f0fc3e6fcee5919dd0fbad842b8d9c7dd29bfd23bcf4ba774fceb9df06c9",
+      "sha256_md": "c4caa935f1f4fa7f35bab8d084bd8799eb64f9f28c97b95827b1acbd678fa7ab",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5854,7 +5854,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-6-2001.md",
-      "sha256_md": "624f1c42827b6ec1d4a24a3a7b9611054e8abf009c62027fd3e6513f3f379823",
+      "sha256_md": "38bd867882ce01798ab106f07872c653b4d9cbc080992de069f0718a4824a85a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5890,7 +5890,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2001/ato-cotepe-icms-8-2001.md",
-      "sha256_md": "abb5ae3ce984f80af0afa826aaba7e495d2460f84e3a808ca8cf2fe6ea2a2f07",
+      "sha256_md": "0c4305bdfc36aea2147d196e62009d6e0bb34000828e62063e6397c6f13f7a64",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5908,7 +5908,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2002/ato-cotepe-icms-20-2002.md",
-      "sha256_md": "73602cd6fb4b5b082f8d597321d5418a6b861b8eb75430e203b8abcf4d1144d7",
+      "sha256_md": "78f481ecadb361152c5a2e3e1486f59f04ae344afb1cf8097f3f58676e845144",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5926,7 +5926,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2002/ato-cotepe-icms-29-2002.md",
-      "sha256_md": "a3c83f3d69674e1461a68df094a72f19ce05972154e29d8553678c08b24ab4ac",
+      "sha256_md": "68464fd2278eb887de334ef526765ed2a199421013340afb589c2197f4927805",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5944,7 +5944,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2002/ato-cotepe-icms-31-2002.md",
-      "sha256_md": "037631b0c5d079c28542ad67d5cba53f4cd5f4a0efc03c64117442d538dc48e1",
+      "sha256_md": "dcc1174cb7a69d06954d506709e5942fe0bcd495076e308737aee3dd7f098f6b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5962,7 +5962,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2002/ato-cotepe-icms-6-2002.md",
-      "sha256_md": "1babd95289e027e3ff37020bc3f8b1d3d7764a45ff2c989d99b42a99275758d6",
+      "sha256_md": "1d1e3ab040a2789ba81fa7499bd5973e0bf63a0f9d2fe87f0884cdb4da2f0841",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5980,7 +5980,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2002/ato-cotepe-icms-8-2002.md",
-      "sha256_md": "160830e892a7aa972ca7c8f8be2f519c93b3936c9b8b8c32fd921161767afde8",
+      "sha256_md": "98fb2619fdcdc893fc5c42327ffc5c2bf8cf3dd9572693af74fa00553d8bd906",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -5998,7 +5998,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-14-2003.md",
-      "sha256_md": "a57176d3e5b7136082aaf850f878fd749d1751e9a4c5f04e9d5839f32bb62759",
+      "sha256_md": "484d1ce1f9daa04fd8eee824306e05d555f838fa89a056e7aeb69988e7e9b8a1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6016,7 +6016,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-15-2003.md",
-      "sha256_md": "2bdc3a72cdc746b67fe90ad9357eae0559006f882146dcc1879b1100d7471396",
+      "sha256_md": "86345e09ca6f3467610ad9da9b8ad869322c3d38407564ce3d6be98b1fdfc2a6",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6034,7 +6034,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-16-2003.md",
-      "sha256_md": "cab7e6c73d8607589691f6f6111217df722375804f8ca755fb062dc417b2afc4",
+      "sha256_md": "3b1394f520a306767db403ea99c0f08e67085a92a7e2cf5f780331b589105286",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6052,7 +6052,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-17-2003.md",
-      "sha256_md": "9149b711d0524e57576b1e84b85d3dae0164d16007b5863d61f887475b2ebbfe",
+      "sha256_md": "90786bbacc7759bd4855ddd74399d1d01c477a8dbbddaf58a8995fa9c388d1ba",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6070,7 +6070,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-18-2003.md",
-      "sha256_md": "7c31e648c918daaeb3e80002e6ea1af1635442d50b188d050c044d9da20ee282",
+      "sha256_md": "a67eb26f6284d649ed68040b8aade957f590aad0e9b5c7cd3f446cb420250a82",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6088,7 +6088,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-19-2003.md",
-      "sha256_md": "d95b1f4ff745a23fe79ae28bb00441f4909bef8457066d4f4ae3892dd7b87b8b",
+      "sha256_md": "d0a6efd89fae27c26945b4f7fe1eb05ad893aead74dbed2aea634e48783b83a3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6106,7 +6106,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-20-2003.md",
-      "sha256_md": "3580d3f39ce2c03cd9127e6933db483ba6374dfef14e8bde3d1c9326b8c44efd",
+      "sha256_md": "707df2ca2d65d4b4bba40c42d3eab871e730a2ad57a99d46f16f5e2bd508c237",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6124,7 +6124,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-21-2003.md",
-      "sha256_md": "92b4249d0bc422f2efc4c133944f6cde5f9df9ba3adff4377710fc10183ec0fb",
+      "sha256_md": "80d6584e2c3413bb09917bfe43b82895312438d1c14a98cd87ebffd52dc1e48f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6142,7 +6142,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-22-2003.md",
-      "sha256_md": "00a59aed90903b868d2989ef2609c6456060ec53ea5b1205e5a3637e0cc62fbe",
+      "sha256_md": "1773eb7ba5054119f92e4f7a4cd430a4ec7251f2bc6ad2c1c53fcdac758343d1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6160,7 +6160,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-23-2003.md",
-      "sha256_md": "992f952f87c6e32a5d8a65ce98a5498e2de17655de4438c620a9b0f5a9218cf4",
+      "sha256_md": "c710882a5a84f3f296a961a132d1519b5fb98dc5b09b5383246c695087ae3984",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6178,7 +6178,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-24-2003.md",
-      "sha256_md": "caaa6a3ad857de796c5bf76408ee8ee36d1e20aea2b1831116e988e7343d12d1",
+      "sha256_md": "c8a94a1e81710cce2a3db7bf46ecc1bee18c19b30f291d593483f3256189d55a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6196,7 +6196,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-25-2003.md",
-      "sha256_md": "ce4067836569f7a30a40d6d20b6bfee06c754057cb87a87047422346f2347aad",
+      "sha256_md": "6b812f0efc5cf40b30dfa88e59b5c3219d06f786ac38450ce2a4d4e953b601fd",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6214,7 +6214,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-26-2003.md",
-      "sha256_md": "e99d55867142088caf15e62e88ddf17fec9ff852d654e8b2c1cf0625463f7343",
+      "sha256_md": "5fd9da84a48d618c7c4160a726855deb8d379ae095c0cd829fae02d91b9bfee0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6232,7 +6232,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-27-2003.md",
-      "sha256_md": "888889274356b573bb5abb2196cde74c2bf3ba9febd74e7f0c3ccbd4bc03742f",
+      "sha256_md": "bc693abff2a5c0f45bd23560163e7c82347ba24d685672d54b638d86277b87c7",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6250,7 +6250,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-28-2003.md",
-      "sha256_md": "dbb4e23ac9eb159f1a88799e15a8eeda19680e1a169f7caced604dd59db3029d",
+      "sha256_md": "1bd34330fb586edf0be530b18f88cc8a43036389c41288631c3f337013a0a53d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6268,7 +6268,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-29-2003.md",
-      "sha256_md": "c9393f35cae6c5f44175c5d88ee1d6ee050d3fd6eb5ad02da3f6eb2fc93d1e64",
+      "sha256_md": "bb26418035a936de32f3e1358027252909dbc90b94dac92370c6eff3b96f66bd",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6286,7 +6286,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-30-2003.md",
-      "sha256_md": "1b1b06f76202c5260b4192834f1004fbdd5b3c43e851d6c02275071b72c52927",
+      "sha256_md": "1e7bbfd0dccd43f5e35c6ea429149ee051e0404c7c82f2985a6a85f2f58bb74a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6304,7 +6304,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-31-2003.md",
-      "sha256_md": "e36be738ba13e27af687c4d767c1317b0120fee00cb72cddbdb56269b368d937",
+      "sha256_md": "5912cc9532d98c26a9eddd050ef43993a1204e6f87c8ee348b7676386a457f83",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6322,7 +6322,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-32-2003.md",
-      "sha256_md": "8c2039ba39335ed13e48c44fe0d957229a4318409eabcdd9ab02fc31d02563f0",
+      "sha256_md": "dc62949001a86864b37ea6a2499b5ef2a42f0dee7d5226b84214a479be9ddf5c",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6340,7 +6340,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2003/ato-cotepe-icms-33-2003.md",
-      "sha256_md": "29762538df11b654c7fb49abb326feb2366137e9fde7184d1c67b0bc16ccf352",
+      "sha256_md": "b91434a0a034a82ccc527aea5283ce4e1baa6e5dd84b4f423d091996333d842e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6358,7 +6358,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2004/ato-cotepe-icms-10-2004.md",
-      "sha256_md": "7d531984ea4d3fce2a72fd438b3bcc30f96d5152e70af17dbd8a969c12836a3f",
+      "sha256_md": "be5230ef8842d40b07688010a55fd9f2baceeed6b250aa54826402cc65845dfe",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6376,7 +6376,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2004/ato-cotepe-icms-11-2004.md",
-      "sha256_md": "8503e36a021a551fdf92483d1a716965ffea98c7e03741b02f693d370ca66c19",
+      "sha256_md": "db885de90dd280f1157a1041c12afb50d685a4848d884e9371dd08c1d00af01b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6394,7 +6394,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2004/ato-cotepe-icms-13-2004.md",
-      "sha256_md": "b64a1980775906fd30e92d9accbeef57b3c57d23d454234f293059e8a04ee81e",
+      "sha256_md": "2858d150cf0299b6d2556e09a3a4f7d82387b8c85679bc7a284cd7216cb6ab18",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6412,7 +6412,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2004/ato-cotepe-icms-14-2004.md",
-      "sha256_md": "cec435bacaad2028e2a5f446c6cf6130b93e6f0383c4d48b4b46633bba87645e",
+      "sha256_md": "255439ea3930a728141bcd86f020af89566194b061f97dc2164888d7cf453886",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6430,7 +6430,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2004/ato-cotepe-icms-15-2004.md",
-      "sha256_md": "e7bdc64d9aacd8daac78f1baeb7795f0bc5d6017dbf2c93cd42adbe5a7da9b0c",
+      "sha256_md": "a247f77000eb66fe11bfe0fb2377e5b3b4cab579e2b7d8a49d75947cb5974bdf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6448,7 +6448,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2004/ato-cotepe-icms-16-2004.md",
-      "sha256_md": "947233ce3ca4b8080bf1d8a2c8ea23ca56ab2b7b1867a97c35a579a78e1c6284",
+      "sha256_md": "6320b4747fb392b657c8f48c48a1cba2e867d123bc0eda1d80af26f9f5edf1d7",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6466,7 +6466,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2004/ato-cotepe-icms-42-2004.md",
-      "sha256_md": "7b4d2126add0dbbcecb75f0fea7480510a5f2466cc1213ab7342bb3106a9f7e6",
+      "sha256_md": "05d981aa57a11ea9a6ee405d48543a3f7f25801183b92f6a2ed5aa1f67a47b22",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6484,7 +6484,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2004/ato-cotepe-icms-9-2004.md",
-      "sha256_md": "decdc7ee0b6668bad66ea1f22755cd43ec59901a9c675b512aae4c881c4960fe",
+      "sha256_md": "b9457fde35291db6763729fb38317f29f4db5c2f79589fe6452e56af4b9f5ef3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6502,7 +6502,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2005/ato-cotepe-icms-31-2005.md",
-      "sha256_md": "5daab731ab61e7c40f7bd2d9682731f71706bd3adc2e03480283364488d136da",
+      "sha256_md": "741966f5ce4fc6f6dd53288ac4f2bc80db9cc4ddcb4431c1f58bce58ae022ee3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6520,7 +6520,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2005/ato-cotepe-icms-32-2005.md",
-      "sha256_md": "3ce38552e00691d739069691f455f61eecf3b087ad51cfed260e70497fb06ffb",
+      "sha256_md": "c4092ca7054dbf1a8025069f79f1a757ed103b7d3bbaef7742631d0a0a9f0389",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6556,7 +6556,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2006/ato-cotepe-icms-14-2006.md",
-      "sha256_md": "2731641c4af23003f253b1c5ed2e71f4ffc7c402153c651bf11a4c1742ac86f8",
+      "sha256_md": "d4d8addeede92a32f5f70505cde2a29d4900ba22587871780ca71d7c7c4cc948",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6574,7 +6574,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2006/ato-cotepe-icms-15-2006.md",
-      "sha256_md": "6a86fbd39fefe3dfaa1c47a329d73a9c7cbe9cd4794b2af8a98e679a1acf820b",
+      "sha256_md": "c6c9ad0c847a1b44f0fe40676c4151c3a463dd277fcd50e3bfdb369fdc22bbc7",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6592,7 +6592,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2006/ato-cotepe-icms-36-2006.md",
-      "sha256_md": "3d4d483d8d9d9a346e1747f46dc8c54dd5214be5bd5c5d5c4750ad9678087292",
+      "sha256_md": "d6a3c509b4b44f66af07006eb236a9ce749e065b563fa212e27f1d403a17de4b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6610,7 +6610,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2006/ato-cotepe-icms-38-2006.md",
-      "sha256_md": "e7523e1a8bcd8d171ee59f9673a2480df2b1b6799fa4e50072a9e36be28fbd92",
+      "sha256_md": "841aed68016ec43e66fb59d18c6946343f77d9340a5beb75d3dc78bb4dbcba3e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6628,7 +6628,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2006/ato-cotepe-icms-43-2006.md",
-      "sha256_md": "754628d15b49e3b9b69548882fa3fa910f06a9a5b7e510322cbd73da7f8541aa",
+      "sha256_md": "3e56e555c1fba82cbf8d3d0ecaa1f8e3e80e4952a12548fd8ed5bb8203e318d8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6646,7 +6646,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2006/ato-cotepe-icms-64-2006.md",
-      "sha256_md": "d1587ff75d4a99bea6c38bf321282bd30eb062d5799fd2c7b61d17be1c7b311c",
+      "sha256_md": "92bc134640b320e5aac3ee928c27eb66bf0a4ae5307238c6977890a3cf214168",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6664,7 +6664,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2006/ato-cotepe-icms-67-2006.md",
-      "sha256_md": "fddb5142cf31202329c923c4725d2182bdaf01f0c80c8d79f21341220a241625",
+      "sha256_md": "bf18b9202677272865c3df5915792d571f2595616f098d04c806506da47bcf93",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6682,7 +6682,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2006/ato-cotepe-icms-68-2006.md",
-      "sha256_md": "e00e7d617812907dcac5785dff1646f7547bbb4b45d18ef8c095895d525da707",
+      "sha256_md": "6fae9a0e4fa7e7e7ed9f0a96fe0d0c8e6e5846e8688a7f8d755d917ad0c72701",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6700,7 +6700,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2006/ato-cotepe-icms-69-2006.md",
-      "sha256_md": "37422b40ff0ece29606254a34ec00d484e92fe16d071b2409570188527e8b8db",
+      "sha256_md": "6f2edbf2ae003588484ee9d55e60288005a79e86b91da3ed25898e078a2c6609",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6718,7 +6718,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2006/ato-cotepe-icms-70-2006.md",
-      "sha256_md": "a568eaed868fc885060245d7b9da0495b022e345e470241a2bf9e27718162e9f",
+      "sha256_md": "0f36f240a41f41b476a8bf8d4d714464ca97f12607636aa053ccde432927bab1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6736,7 +6736,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2008/ato-cotepe-icms-23-2008.md",
-      "sha256_md": "f55fc968be4b07ebccf4c651ae7555f1683f684e3ac4fffaeb17b135ff65f445",
+      "sha256_md": "64038eeca4e360752d841cdb14bf8bf7f88e6104d92163613caec637dbf04f61",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6754,7 +6754,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2008/ato-cotepe-icms-29-2008.md",
-      "sha256_md": "52e9e74b3f29bea27e78ec61337b96a317185e06da8dc73fe13f3431fccd47bf",
+      "sha256_md": "3d4a5d0d3f06bf258caf203867c1ddc628b29fd2a035b119a805a67599f9aede",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6772,7 +6772,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2008/ato-cotepe-icms-35-2008.md",
-      "sha256_md": "1f5b669def390dbdaccfa1f6c835858e696e1dc949b340c0616db807df15d737",
+      "sha256_md": "8db2673862aaaba0c032f1052b727063011f27875560d9506be8768a386433d9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6790,7 +6790,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2008/ato-cotepe-icms-5-2008.md",
-      "sha256_md": "b22baafb12124f720a020b4eca6d31d5de76e1c52b877e9041dee7f0c0a33b6f",
+      "sha256_md": "736e8b3057c8c282dcc5a9f0a0fe2f1ba46412afa1658ecd4a6eb2980d5e9b3f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6862,7 +6862,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2010/ato-cotepe-icms-45-2010.md",
-      "sha256_md": "108f0ca0b0da32a0eebb49a984a0b6dee6791f7748a0350931bd87a9614c81cd",
+      "sha256_md": "8bab038774ed3034ec94b9b55eb0f557021b32c24e1109984720e1817ac6347d",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6880,7 +6880,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2010/ato-cotepe-icms-6-2010.md",
-      "sha256_md": "b4accedb0dc397b25e14079f1ce98e83f907e984aeaead26d258cceeaa9f2cde",
+      "sha256_md": "be36666d547449ac62b5e292d1b6c4b4499ac84b64a525ade0a1a71a52f727fd",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6934,7 +6934,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2012/ato-cotepe-icms-43-2012.md",
-      "sha256_md": "bbf197a762e115879f1ac02c3626d19b5bb15ab8360edd08cc34626996348db6",
+      "sha256_md": "5cc2051f3432c96dc03b7ac11ab573aeb8be19bdaa79dc223aefe988c658d372",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6970,7 +6970,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2014/ato-cotepe-icms-10-2014.md",
-      "sha256_md": "a84fa339dd61ff228c0aca58f1d7973e31813cd8ed7cc28f29f4a5cf32aa9b32",
+      "sha256_md": "5f7b1f26b427730f01d0a47cfc4e3b11f8dc81f4f6194f5105496d84634d412a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -6988,7 +6988,7 @@
     },
     {
       "path": "reguladores/confaz/atos-cotepe/2014/ato-cotepe-icms-32-2014.md",
-      "sha256_md": "150f1071a414ca4ae1614ba6258710500b3744d7fdbbb5830159c859d4956d88",
+      "sha256_md": "40c03a77417c34c2ae1f56049dbe4490b35377aa5fec14625fd37e17392251c7",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (modelo de documento, mapa ou tabela escaneada): o arquivo traz o texto sem ela.",
       "evidencia": {

@@ -446,7 +446,12 @@ Vencido o prazo de dois anos, o mandato dos membros da Comissão dos processos e
 
 COMPOSIÇÃO DA COMISSÃO
 
-<table><tbody><tr><td> <p>FUNÇÃO</p> </td> <td> <p>UF</p> </td> <td> <p>NOME</p> </td> </tr><tr><td> <p>EFETIVO/PRESIDENTE</p> </td> <td> <p>SC</p> </td> <td> <p>Valêncio Ferreira da Silva Neto</p> </td> </tr><tr><td> <p>FUNÇÃO</p> </td> <td colspan="2"> <p>UNIDADE DA FEDERAÇÃO</p> </td> </tr><tr><td> <p>EFETIVO     ECF</p> <p>EFETIVO     ECF</p> <p>EFETIVO     ECF</p> <p>EFETIVO     ECF</p> <p> </p> <p>SUPLENTE ECF</p> <p>SUPLENTE ECF</p> <p>SUPLENTE ECF</p> <p>SUPLENTE ECF</p> <p> </p> <p>EFETIVO BOBINA</p> <p>EFETIVO BOBINA</p> <p>EFETIVO BOBINA</p> <p>EFETIVO BOBINA</p> <p> </p> <p>SUPLENTE BOBINA</p> <p>SUPLENTE BOBINA</p> <p>SUPLENTE BOBINA</p> <p>SUPLENTE BOBINA</p> <p> </p> <p>EFETIVO     PAF-ECF</p> <p>EFETIVO     PAF-ECF</p> <p>EFETIVO     PAF-ECF</p> <p>EFETIVO     PAF-ECF</p> <p>SUPLENTE PAF-ECF</p> <p>SUPLENTE PAF-ECF</p> <p>SUPLENTE PAF-ECF</p> <p>SUPLENTE PAF-ECF</p> </td> <td colspan="2"> <p>Espírito Santo</p> <p>Santa Catarina</p> <p>Goiás</p> <p>Rio Grande do Sul</p> <p> </p> <p>Distrito Federal</p> <p>Bahia</p> <p>Mato Grosso do Sul</p> <p>Rio Grande do Norte</p> <p> </p> <p>Tocantins</p> <p>Santa Catarina</p> <p>Goiás</p> <p>Bahia</p> <p> </p> <p>Rio Grande do Sul</p> <p>Distrito Federal</p> <p>Rio Grande do Norte</p> <p>Paraná</p> <p> </p> <p>Espírito Santo</p> <p>Mato Grosso do Sul</p> <p>Santa Catarina</p> <p>Goiás</p> <p>Rio Grande do Norte</p> <p>Rio Grande do Sul</p> <p>Distrito Federal</p> <p>Bahia</p> </td> </tr></tbody></table>
+<table>
+<tr><td>FUNÇÃO</td><td>UF</td><td>NOME</td></tr>
+<tr><td>EFETIVO/PRESIDENTE</td><td>SC</td><td>Valêncio Ferreira da Silva Neto</td></tr>
+<tr><td>FUNÇÃO</td><td colspan="2">UNIDADE DA FEDERAÇÃO</td></tr>
+<tr><td>EFETIVO ECF<br>EFETIVO ECF<br>EFETIVO ECF<br>EFETIVO ECF<br>SUPLENTE ECF<br>SUPLENTE ECF<br>SUPLENTE ECF<br>SUPLENTE ECF<br>EFETIVO BOBINA<br>EFETIVO BOBINA<br>EFETIVO BOBINA<br>EFETIVO BOBINA<br>SUPLENTE BOBINA<br>SUPLENTE BOBINA<br>SUPLENTE BOBINA<br>SUPLENTE BOBINA<br>EFETIVO PAF-ECF<br>EFETIVO PAF-ECF<br>EFETIVO PAF-ECF<br>EFETIVO PAF-ECF<br>SUPLENTE PAF-ECF<br>SUPLENTE PAF-ECF<br>SUPLENTE PAF-ECF<br>SUPLENTE PAF-ECF</td><td colspan="2">Espírito Santo<br>Santa Catarina<br>Goiás<br>Rio Grande do Sul<br>Distrito Federal<br>Bahia<br>Mato Grosso do Sul<br>Rio Grande do Norte<br>Tocantins<br>Santa Catarina<br>Goiás<br>Bahia<br>Rio Grande do Sul<br>Distrito Federal<br>Rio Grande do Norte<br>Paraná<br>Espírito Santo<br>Mato Grosso do Sul<br>Santa Catarina<br>Goiás<br>Rio Grande do Norte<br>Rio Grande do Sul<br>Distrito Federal<br>Bahia</td></tr>
+</table>
 
 Redação anterior dada ao Anexo I pelo Prot. ICMS 9/11, efeitos de 13.10.11 a 31.07.12.
 
@@ -458,7 +463,12 @@ Vencido o prazo de dois anos, o mandato dos membros da Comissão dos processos e
 
 COMPOSIÇÃO DA COMISSÃO
 
-<table><tbody><tr><td> <p>FUNÇÃO</p> </td> <td> <p>UF</p> </td> <td> <p>NOME</p> </td> </tr><tr><td> <p>EFETIVO/PRESIDENTE</p> </td> <td> <p>SC</p> </td> <td> <p>Valêncio Ferreira da Silva Neto</p> </td> </tr><tr><td> <p>FUNÇÃO</p> </td> <td colspan="2"> <p>UNIDADE DA FEDERAÇÃO</p> </td> </tr><tr><td> <p>EFETIVO     ECF</p> <p>EFETIVO     ECF</p> <p>EFETIVO     ECF</p> <p>EFETIVO     ECF</p> <p> </p> <p>SUPLENTE ECF</p> <p>SUPLENTE ECF</p> <p>SUPLENTE ECF</p> <p>SUPLENTE ECF</p> <p> </p> <p>EFETIVO     PAF-ECF</p> <p>EFETIVO     PAF-ECF</p> <p>EFETIVO     PAF-ECF</p> <p>EFETIVO     PAF-ECF</p> <p> </p> <p>SUPLENTE PAF-ECF</p> <p>SUPLENTE PAF-ECF</p> <p>SUPLENTE PAF-ECF</p> <p>SUPLENTE PAF-ECF</p> </td> <td colspan="2"> <p>Espírito Santo</p> <p>Santa Catarina</p> <p>Goiás</p> <p>Rio Grande do Sul</p> <p> </p> <p>Distrito Federal</p> <p>Bahia</p> <p>Mato Grosso do Sul</p> <p>Rio Grande do Norte</p> <p> </p> <p>Espírito Santo</p> <p>Mato Grosso do Sul</p> <p>Santa Catarina</p> <p>Goiás</p> <p> </p> <p>Rio Grande do Norte</p> <p>Rio Grande do Sul</p> <p>Distrito Federal</p> <p>Bahia</p> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td>FUNÇÃO</td><td>UF</td><td>NOME</td></tr>
+<tr><td>EFETIVO/PRESIDENTE</td><td>SC</td><td>Valêncio Ferreira da Silva Neto</td></tr>
+<tr><td>FUNÇÃO</td><td colspan="2">UNIDADE DA FEDERAÇÃO</td></tr>
+<tr><td>EFETIVO ECF<br>EFETIVO ECF<br>EFETIVO ECF<br>EFETIVO ECF<br>SUPLENTE ECF<br>SUPLENTE ECF<br>SUPLENTE ECF<br>SUPLENTE ECF<br>EFETIVO PAF-ECF<br>EFETIVO PAF-ECF<br>EFETIVO PAF-ECF<br>EFETIVO PAF-ECF<br>SUPLENTE PAF-ECF<br>SUPLENTE PAF-ECF<br>SUPLENTE PAF-ECF<br>SUPLENTE PAF-ECF</td><td colspan="2">Espírito Santo<br>Santa Catarina<br>Goiás<br>Rio Grande do Sul<br>Distrito Federal<br>Bahia<br>Mato Grosso do Sul<br>Rio Grande do Norte<br>Espírito Santo<br>Mato Grosso do Sul<br>Santa Catarina<br>Goiás<br>Rio Grande do Norte<br>Rio Grande do Sul<br>Distrito Federal<br>Bahia</td></tr>
+</table>
 
 Redação original, efeitos até 12.10.11.
 
@@ -470,7 +480,16 @@ Vencido o prazo de dois anos, o mandato dos membros da Comissão dos processos e
 
 COMPOSIÇÃO DA COMISSÃO
 
-<table><tbody><tr><td> <p>FUNÇÃO</p> </td> <td> <p>UF</p> </td> <td> <p>NOME</p> </td> </tr><tr><td> <p>EFETIVO/PRESIDENTE</p> </td> <td> <p>SC</p> </td> <td> <p>Valêncio Ferreira da Silva Neto</p> </td> </tr><tr><td> <p>FUNÇÃO</p> </td> <td colspan="2"> <p>UNIDADE DA FEDERAÇÃO</p> </td> </tr><tr><td> <p>EFETIVO 2</p> </td> <td colspan="2"> <p>Espírito Santo</p> </td> </tr><tr><td> <p>EFETIVO 3</p> </td> <td colspan="2"> <p>Santa Catarina</p> </td> </tr><tr><td> <p>SUPLENTE 1</p> </td> <td colspan="2"> <p>Goiás</p> </td> </tr><tr><td> <p>SUPLENTE 2</p> </td> <td colspan="2"> <p>Rio Grande do Sul</p> </td> </tr><tr><td> <p>SUPLENTE 3</p> </td> <td colspan="2"> <p>Distrito Federal</p> </td> </tr></tbody></table>
+<table>
+<tr><td>FUNÇÃO</td><td>UF</td><td>NOME</td></tr>
+<tr><td>EFETIVO/PRESIDENTE</td><td>SC</td><td>Valêncio Ferreira da Silva Neto</td></tr>
+<tr><td>FUNÇÃO</td><td colspan="2">UNIDADE DA FEDERAÇÃO</td></tr>
+<tr><td>EFETIVO 2</td><td colspan="2">Espírito Santo</td></tr>
+<tr><td>EFETIVO 3</td><td colspan="2">Santa Catarina</td></tr>
+<tr><td>SUPLENTE 1</td><td colspan="2">Goiás</td></tr>
+<tr><td>SUPLENTE 2</td><td colspan="2">Rio Grande do Sul</td></tr>
+<tr><td>SUPLENTE 3</td><td colspan="2">Distrito Federal</td></tr>
+</table>
 
 ## ANEXO II — PARECER TECNICO DE SUSPENSÃO
 
@@ -478,27 +497,37 @@ Os representantes das unidades federadas signatárias do Protocolo ICMS 09/09, c
 
 1\. PARECER TÉCNICO DE SUSPENSÃO:
 
-<table><tbody><tr><td> <p>NÚMERO</p> </td> <td> <p>DATA DA EMISSÃO</p> </td> <td colspan="2"> <p>TERMO DESCRITIVO FUNCIONAL SUSPENSO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p>NÚMERO:</p> </td> <td> <p>DATA:</p> </td> </tr></tbody></table>
+<table>
+<tr><td>NÚMERO</td><td>DATA DA EMISSÃO</td><td colspan="2">TERMO DESCRITIVO FUNCIONAL SUSPENSO</td></tr>
+<tr><td></td><td></td><td>NÚMERO:</td><td>DATA:</td></tr>
+</table>
 
 2\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tbody><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| RAZÃO SOCIAL | CNPJ |
+| --- | --- |
 
 3\. IDENTIFICAÇÃO DO EQUIPAMENTO E DO SOFTWARE BÁSICO:
 
-<table><tbody><tr><td colspan="3"> <p>EQUIPAMENTO</p> </td> <td colspan="3"> <p>SOFTWARE BÁSICO</p> </td> </tr><tr><td> <p>TIPO</p> </td> <td> <p>MARCA</p> </td> <td> <p>MODELO</p> </td> <td> <p>VERSÃO</p> </td> <td> <p>CHECKSUM</p> </td> <td> <p>DISPOSITIVO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>TIPO</td><td>MARCA</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>DISPOSITIVO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 4\. MOTIVO(S) DA SUSPENSÃO, LEGISLAÇÃO APLICÁVEL (RESUMO DO RELATÓRIO) E PROVIDÊNCIAS A SEREM ADOTADAS PELO FABRICANTE OU IMPORTADOR DO ECF:
 
-<table><tbody><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr></tbody></table>
-
 5\. REPRESENTANTES DAS UNIDADES FEDERADAS SIGNATÁRIAS DO PROTOCOLO ICMS XX/08:
 
-<table><tbody><tr><td> <p>NOME</p> </td> <td> <p>UF</p> </td> <td> <p>ASSINATURA</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| NOME | UF | ASSINATURA |
+| --- | --- | --- |
 
 6\. REPRESENTANTE DO FABRICANTE:
 
-<table><tbody><tr><td> <p>NOME:</p> <p> </p> </td> <td> <p>CPF:</p> </td> </tr><tr><td colspan="2"> <p>ASSINATURA:</p> </td> </tr></tbody></table>
+<table>
+<tr><td>NOME:</td><td>CPF:</td></tr>
+<tr><td colspan="2">ASSINATURA:</td></tr>
+</table>
 
 ## ANEXO III — PARECER TÉCNICO DE CASSAÇÃO
 
@@ -506,23 +535,31 @@ Os representantes das unidades federadas signatárias do Protocolo ICMS 09/09, c
 
 1\. PARECER TÉCNICO DE CASSAÇÃO:
 
-<table><tbody><tr><td> <p>NÚMERO</p> </td> <td> <p>DATA DA EMISSÃO</p> </td> <td colspan="2"> <p>TERMO DESCRITIVO FUNCIONAL CASSADO</p> </td> </tr><tr><td rowspan="2"> <p> </p> </td> <td rowspan="2"> <p> </p> </td> <td> <p>NÚMERO</p> </td> <td> <p>DATA</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td>NÚMERO</td><td>DATA DA EMISSÃO</td><td colspan="2">TERMO DESCRITIVO FUNCIONAL CASSADO</td></tr>
+<tr><td rowspan="2"></td><td rowspan="2"></td><td>NÚMERO</td><td>DATA</td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 2\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tbody><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| RAZÃO SOCIAL | CNPJ |
+| --- | --- |
 
 3\. IDENTIFICAÇÃO DO EQUIPAMENTO E DO SOFTWARE BÁSICO:
 
-<table><tbody><tr><td colspan="3"> <p>EQUIPAMENTO</p> </td> <td colspan="3"> <p>SOFTWARE BÁSICO</p> </td> </tr><tr><td> <p>TIPO</p> </td> <td> <p>MARCA</p> </td> <td> <p>MODELO</p> </td> <td> <p>VERSÃO</p> </td> <td> <p>CHECKSUM</p> </td> <td> <p>DISPOSITIVO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>TIPO</td><td>MARCA</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>DISPOSITIVO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 4\. MOTIVO(S) DA CASSAÇÃO, LEGISLAÇÃO APLICÁVEL (RESUMO DO RELATÓRIO) E PROVIDÊNCIAS A SEREM ADOTADAS PELO FABRICANTE OU IMPORTADOR DO ECF:
 
-<table><tbody><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr></tbody></table>
-
 5\. REPRESENTANTES DAS UNIDADES FEDERADAS SIGNATÁRIAS DO PROTOCOLO ICMS XX/06:
 
-<table><tbody><tr><td> <p>NOME</p> </td> <td> <p>UF</p> </td> <td> <p>ASSINATURA</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| NOME | UF | ASSINATURA |
+| --- | --- | --- |
 
 ## ANEXO IV — PARECER TÉCNICO DE CASSAÇÃO
 
@@ -530,19 +567,23 @@ Os representantes das unidades federadas signatárias do Protocolo ICMS 09/09, c
 
 1\. PARECER TÉCNICO DE CASSAÇÃO:
 
-<table><tbody><tr><td> <p>NÚMERO</p> </td> <td> <p>DATA DA EMISSÃO</p> </td> <td colspan="2"> <p>LAUDO DE ANÁLISE FUNCIONAL DO PAF-ECF CASSADO</p> </td> </tr><tr><td rowspan="2"> <p> </p> </td> <td rowspan="2"> <p> </p> </td> <td> <p>NÚMERO</p> </td> <td> <p>DATA</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td>NÚMERO</td><td>DATA DA EMISSÃO</td><td colspan="2">LAUDO DE ANÁLISE FUNCIONAL DO PAF-ECF CASSADO</td></tr>
+<tr><td rowspan="2"></td><td rowspan="2"></td><td>NÚMERO</td><td>DATA</td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 2\. IDENTIFICAÇÃO DA EMPRESA DESENVOLVEDORA DO PAF-ECF:
 
-<table><tbody><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| RAZÃO SOCIAL | CNPJ |
+| --- | --- |
 
 3\. MOTIVO(S) DA CASSAÇÃO, LEGISLAÇÃO APLICÁVEL (RESUMO DO RELATÓRIO):
 
-<table><tbody><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p> </p> </td> </tr></tbody></table>
-
 4\. REPRESENTANTES DAS UNIDADES FEDERADAS SIGNATÁRIAS DO PROTOCOLO ICMS XX/08:
 
-<table><tbody><tr><td> <p>NOME</p> </td> <td> <p>UF</p> </td> <td> <p>ASSINATURA</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| NOME | UF | ASSINATURA |
+| --- | --- | --- |
 
 ## ANEXO V — MODELO DE DESPACHO PARA COMUNICADO DAS DECISÕES
 DA COMISSÃO NACIONAL PARA APURAÇÃO DE IRREGULARIDADES

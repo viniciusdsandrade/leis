@@ -27,11 +27,23 @@ Considerando a deliberação do Plenário do CFMV, durante a sua 387ª Sessão P
 
 I - 1ª Reformulação do CRMV - TO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>2.422.533,98</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>2.592.533,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>895.000,00</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>725.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3.317.533,98</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3.317.533,98</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>2.422.533,98</td><td>CORRENTES</td><td>2.592.533,98</td></tr>
+<tr><td>DE CAPITAL</td><td>895.000,00</td><td>DE CAPITAL</td><td>725.000,00</td></tr>
+<tr><td>TOTAL</td><td>3.317.533,98</td><td>TOTAL</td><td>3.317.533,98</td></tr>
+</table>
 
 II - 2ª Reformulação do CRMV - SC
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="3"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>11.318.407,84</p></td>      <td rowspan="1" colspan="1"><p>CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>12.969.441,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>8.284.525,86</p></td>      <td rowspan="1" colspan="1"><p>DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>6.633.491,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>19.602.933,70</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>19.602.933,70</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RECEITAS</td><td colspan="3">DESPESAS</td></tr>
+<tr><td>CORRENTES</td><td>11.318.407,84</td><td>CORRENTES</td><td>12.969.441,96</td></tr>
+<tr><td>DE CAPITAL</td><td>8.284.525,86</td><td>DE CAPITAL</td><td>6.633.491,74</td></tr>
+<tr><td>TOTAL</td><td>19.602.933,70</td><td>TOTAL</td><td>19.602.933,70</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

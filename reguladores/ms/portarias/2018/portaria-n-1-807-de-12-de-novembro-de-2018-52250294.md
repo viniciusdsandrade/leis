@@ -47,4 +47,11 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Resolução CIB-SUS/MG</p></td><td><p>Município/UF</p></td><td><p>Gestão</p></td><td><p>Laboratório</p></td><td><p>Número de Cadastros de DVMO/ano</p></td></tr><tr><td><p>Nº 2.783/2018</p></td><td><p>Belo Horizonte/MG</p></td><td><p>Estadual</p></td><td><p>Fundação Centro de Hematologia e Hemoterapia de Minas Gerais - Hemominas</p><p>CNES: 4034325</p></td><td><p>12.320</p></td></tr><tr><td></td><td><p>Belo Horizonte/MG</p></td><td><p>Municipal</p></td><td><p>Imunolab Imunologia de Transplantes LTDA</p><p>CNES: 0027170</p></td><td><p>6.076</p></td></tr><tr><td></td><td><p>Poços de Caldas/MG</p></td><td><p>Municipal</p></td><td><p>Imunogen - Probio Diagnósticos LTDA</p><p>CNES: 5701023</p></td><td><p>366</p></td></tr><tr><td></td><td><p>Uberlândia/MG</p></td><td><p>Municipal</p></td><td><p>LITU - Laboratório de Imunologia e</p><p>Transplantes de Uberlândia</p><p>CNES: 2152975</p></td><td><p>2.586</p></td></tr><tr><td></td><td><p>Belo Horizonte/MG</p></td><td><p>Municipal</p></td><td><p>Simile - Instituto de Imunologia Aplicada LTDA</p><p>CNES: 6392520</p></td><td><p>6.390</p></td></tr><tr><td></td><td><p>Juiz de Fora/MG</p></td><td><p>Municipal</p></td><td><p>Laboratório de Imunologia de Transplantes da Santa Casa de Misericórdia de Juiz de Fora</p><p>CNES: 2153882</p></td><td><p>3.062</p></td></tr></table>
+| Resolução CIB-SUS/MG | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 2.783/2018 | Belo Horizonte/MG | Estadual | Fundação Centro de Hematologia e Hemoterapia de Minas Gerais - Hemominas<br>CNES: 4034325 | 12.320 |
+|  | Belo Horizonte/MG | Municipal | Imunolab Imunologia de Transplantes LTDA<br>CNES: 0027170 | 6.076 |
+|  | Poços de Caldas/MG | Municipal | Imunogen - Probio Diagnósticos LTDA<br>CNES: 5701023 | 366 |
+|  | Uberlândia/MG | Municipal | LITU - Laboratório de Imunologia e<br>Transplantes de Uberlândia<br>CNES: 2152975 | 2.586 |
+|  | Belo Horizonte/MG | Municipal | Simile - Instituto de Imunologia Aplicada LTDA<br>CNES: 6392520 | 6.390 |
+|  | Juiz de Fora/MG | Municipal | Laboratório de Imunologia de Transplantes da Santa Casa de Misericórdia de Juiz de Fora<br>CNES: 2153882 | 3.062 |

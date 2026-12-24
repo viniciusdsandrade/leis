@@ -31,4 +31,8 @@ Presidente do Comitê
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3912.39.10</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3912.39.10</p></td>      <td rowspan="1" colspan="1"><p>002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3912.39.10</p></td>      <td rowspan="1" colspan="1"><p>003</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex |
+| --- | --- |
+| 3912.39.10 | 001 |
+| 3912.39.10 | 002 |
+| 3912.39.10 | 003 |

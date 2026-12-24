@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154479
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154479/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154479"
-sha256_texto: "fcd15bbf3899218969fd14a167a0f54ed27a757c912509087cf3699df7c4a935"
+sha256_texto: "31225585ff78e9ea8e9a50b1f3b8a3be36807077b676962686e8bce4eda61857"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 3, de 9 de novembro de 2026
@@ -27,7 +27,9 @@ O DELEGADO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SÃO FRANCISCO
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo    Individual</p>    </td>   </tr>   <tr>    <td>    <p>Marcus    Vinícius Campos Rodrigues Coelho</p>    </td>    <td>    <p>XXX.836.576-XX</p>    </td>    <td>    <p>10906.117411/2026-31</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo Individual |
+| --- | --- | --- |
+| Marcus Vinícius Campos Rodrigues Coelho | XXX.836.576-XX | 10906.117411/2026-31 |
 
 **Art. 2º** O credenciamento outorgado possui caráter precário e sem vínculo empregatício ou contratual com a União, nos termos previstos no art. 12, III, da IN RFB nº 2.086, de 2022.
 

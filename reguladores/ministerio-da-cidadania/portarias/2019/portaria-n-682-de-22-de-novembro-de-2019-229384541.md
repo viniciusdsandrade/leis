@@ -27,4 +27,5 @@ JOSÉ PAULO SOARES MARTINS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IVANIA KUNZLER</p></td><td><p>46822429034</p></td><td><p>Artes Cênicas</p></td><td><p>Teatro - Dança - Circo - Mímica - Ações de capacitação e treinamento de pessoal.</p></td><td><p>Nível II</p></td></tr></table>
+| IVANIA KUNZLER | 46822429034 | Artes Cênicas | Teatro - Dança - Circo - Mímica - Ações de capacitação e treinamento de pessoal. | Nível II |
+| --- | --- | --- | --- | --- |

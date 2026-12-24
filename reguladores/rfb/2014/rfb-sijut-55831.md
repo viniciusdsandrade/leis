@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55831/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55831/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55831"
-sha256_texto: "affae70108e9b87c52d0d34adddc16516c007e726cbdd00183e6cf42d3819d53"
+sha256_texto: "a65cbf3b2c13bb5a31da2fcc5b126ea165dee3a40a8e665eb2a8b39b00faa456"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 6, de 3 de setembro de 2014
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>76.789.049/0001-37</p>  			</td>  			<td>  				<p>OSVALDECIR  				GATINI DOS SANTOS</p>  			</td>  		</tr>  	</table>
+| 76.789.049/0001-37 | OSVALDECIR GATINI DOS SANTOS |
+| --- | --- |

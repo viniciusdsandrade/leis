@@ -39,4 +39,20 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td><p>MS</p></td><td><p>500020</p></td><td><p>ÁGUA CLARA</p></td><td><p>36.352,56</p></td></tr><tr><td><p>MS</p></td><td><p>500070</p></td><td><p>ANASTÁCIO</p></td><td><p>74.154,05</p></td></tr><tr><td><p>MS</p></td><td><p>500220</p></td><td><p>BONITO</p></td><td><p>771.678,81</p></td></tr><tr><td><p>MS</p></td><td><p>500310</p></td><td><p>CORGUINHO</p></td><td><p>32.353,91</p></td></tr><tr><td><p>MS</p></td><td><p>500390</p></td><td><p>FIGUEIRÃO</p></td><td><p>21.221,21</p></td></tr><tr><td><p>MS</p></td><td><p>500410</p></td><td><p>GUIA LOPES DA LAGUNA</p></td><td><p>4.831,45</p></td></tr><tr><td><p>MS</p></td><td><p>500490</p></td><td><p>JARAGUARI</p></td><td><p>75.129,49</p></td></tr><tr><td><p>MS</p></td><td><p>500540</p></td><td><p>MARACAJU</p></td><td><p>1.494.280,97</p></td></tr><tr><td><p>MS</p></td><td><p>500640</p></td><td><p>PEDRO GOMES</p></td><td><p>53.019,00</p></td></tr><tr><td><p>MS</p></td><td><p>500690</p></td><td><p>PORTO MURTINHO</p></td><td><p>9.178,56</p></td></tr><tr><td><p>MS</p></td><td><p>500740</p></td><td><p>RIO VERDE DE MATO GROSSO</p></td><td><p>129.936,43</p></td></tr><tr><td><p>MS</p></td><td><p>500769</p></td><td><p>SÃO GABRIEL DO OESTE</p></td><td><p>2.033.416,54</p></td></tr><tr><td><p>MS</p></td><td><p>500790</p></td><td><p>SIDROLÂNDIA</p></td><td><p>332.663,96</p></td></tr><tr><td><p>MS</p></td><td><p>500793</p></td><td><p>SONORA</p></td><td><p>72.915,70</p></td></tr><tr><td><p>TOTAL</p></td><td><p>5.141.132,64</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | VALOR ANUAL R$ |
+| --- | --- | --- | --- |
+| MS | 500020 | ÁGUA CLARA | 36.352,56 |
+| MS | 500070 | ANASTÁCIO | 74.154,05 |
+| MS | 500220 | BONITO | 771.678,81 |
+| MS | 500310 | CORGUINHO | 32.353,91 |
+| MS | 500390 | FIGUEIRÃO | 21.221,21 |
+| MS | 500410 | GUIA LOPES DA LAGUNA | 4.831,45 |
+| MS | 500490 | JARAGUARI | 75.129,49 |
+| MS | 500540 | MARACAJU | 1.494.280,97 |
+| MS | 500640 | PEDRO GOMES | 53.019,00 |
+| MS | 500690 | PORTO MURTINHO | 9.178,56 |
+| MS | 500740 | RIO VERDE DE MATO GROSSO | 129.936,43 |
+| MS | 500769 | SÃO GABRIEL DO OESTE | 2.033.416,54 |
+| MS | 500790 | SIDROLÂNDIA | 332.663,96 |
+| MS | 500793 | SONORA | 72.915,70 |
+| TOTAL | 5.141.132,64 |  |  |

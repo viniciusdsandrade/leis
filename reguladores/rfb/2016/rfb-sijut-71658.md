@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71658/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71658/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71658"
-sha256_texto: "b39f5f8d87dc79dddc32b435578abf027551aef866f9fb9f8e0773a0b2187bab"
+sha256_texto: "a142c9c4cf9b62832f2676e986dcda602e3b0bed837a7f9f0619cc64cc2378ae"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 13, de 16 de fevereiro de 2016
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRAASIL NO RIO DE JANEIRO, no uso das atr
 
 Art. 1~~º~~ Cancelada a seguinte inscrição no registro de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOÃO  			DE ALBUQUERQUE FIGUEIREDO</p>  		</td>  		<td>  			<p>004.880.387-15</p>  		</td>  		<td>  			<p>10074.720620/2015-43</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| JOÃO DE ALBUQUERQUE FIGUEIREDO | 004.880.387-15 | 10074.720620/2015-43 |
 
 Art 2~~º~~ Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

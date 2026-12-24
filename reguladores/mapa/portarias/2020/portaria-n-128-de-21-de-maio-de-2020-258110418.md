@@ -69,11 +69,20 @@ Não são indicadas para o cultivo:
 
 3\. TABELA DE PERÍODOS DE SEMEADURA
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td><td><p>9</p></td><td><p>10</p></td><td><p>11</p></td><td><p>12</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>28</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td></tr><tr><td><p>Meses</p></td><td><p>Janeiro</p></td><td><p>Fevereiro</p></td><td><p>Março</p></td><td><p>Abril</p></td></tr></table>
+| Períodos | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>28 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 |
+| Meses | Janeiro | Fevereiro | Março | Abril |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>13</p></td><td><p>14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>18</p></td><td><p>19</p></td><td><p>20</p></td><td><p>21</p></td><td><p>22</p></td><td><p>23</p></td><td><p>24</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Maio</p></td><td><p>Junho</p></td><td><p>Julho</p></td><td><p>Agosto</p></td></tr></table>
+| Períodos | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Maio | Junho | Julho | Agosto |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>25</p></td><td><p>26</p></td><td><p>27</p></td><td><p>28</p></td><td><p>29</p></td><td><p>30</p></td><td><p>31</p></td><td><p>32</p></td><td><p>33</p></td><td><p>34</p></td><td><p>35</p></td><td><p>36</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Setembro</p></td><td><p>Outubro</p></td><td><p>Novembro</p></td><td><p>Dezembro</p></td></tr></table>
+| Períodos | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Setembro | Outubro | Novembro | Dezembro |  |  |  |  |  |  |  |  |
 
 4\. CULTIVARES INDICADAS
 
@@ -111,8 +120,195 @@ Notas:
 
 5\. RELAÇÃO DOS MUNICÍPIOS APTOS AO CULTIVO E PERÍODOS INDICADOS PARA SEMEADURA
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I</p></td></tr><tr><td></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Água Clara</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Alcinópolis</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Amambaí</p></td><td><p>08 a 09</p></td><td><p>01 a 09</p></td></tr><tr><td><p>Anaurilândia</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Angélica</p></td><td></td><td><p>07 a 09</p></td></tr><tr><td><p>Antônio João</p></td><td><p>07 a 09</p></td><td><p>01 a 09</p></td></tr><tr><td><p>Aparecida do Taboado</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Aquidauana</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Aral Moreira</p></td><td><p>07 a 09</p></td><td><p>01 a 09</p></td></tr><tr><td><p>Bandeirantes</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Bataguassu</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Batayporã</p></td><td></td><td><p>07 a 09</p></td></tr><tr><td><p>Bela Vista</p></td><td><p>08 a 09</p></td><td><p>02 a 09</p></td></tr><tr><td><p>Bonito</p></td><td></td><td><p>08 a 09</p></td></tr><tr><td><p>Brasilândia</p></td><td><p>01 a 02</p></td><td><p>01 a 02</p></td></tr><tr><td><p>Caarapó</p></td><td></td><td><p>01 a 03 + 07 a 09</p></td></tr><tr><td><p>Camapuã</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Campo Grande</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Caracol</p></td><td><p>08 a 09</p></td><td><p>01 a 09</p></td></tr><tr><td><p>Cassilândia</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Chapadão do Sul</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Corguinho</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Coronel Sapucaia</p></td><td><p>08 a 09</p></td><td><p>01 a 09</p></td></tr><tr><td><p>Corumbá</p></td><td></td><td><p>01 a 03</p></td></tr><tr><td><p>Costa Rica</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Coxim</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Deodápolis</p></td><td></td><td><p>01 a 09</p></td></tr><tr><td><p>Dois Irmãos do Buriti</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Douradina</p></td><td></td><td><p>07 a 09</p></td></tr><tr><td><p>Dourados</p></td><td></td><td><p>01 a 03 + 07 a 09</p></td></tr><tr><td><p>Eldorado</p></td><td><p>07 a 09</p></td><td><p>06 a 09</p></td></tr><tr><td><p>Fátima do Sul</p></td><td></td><td><p>01 a 09</p></td></tr><tr><td><p>Figueirão</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Glória de Dourados</p></td><td></td><td><p>01 a 09</p></td></tr><tr><td><p>Guia Lopes da Laguna</p></td><td></td><td><p>08 a 09</p></td></tr><tr><td><p>Iguatemi</p></td><td><p>08 a 09</p></td><td><p>01 a 02 + 05 a 09</p></td></tr><tr><td><p>Inocência</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Itaporã</p></td><td></td><td><p>01 a 02 + 07 a 09</p></td></tr><tr><td><p>Itaquiraí</p></td><td><p>08 a 09</p></td><td><p>01 a 02 + 05 a 09</p></td></tr><tr><td><p>Ivinhema</p></td><td></td><td><p>07 a 09</p></td></tr><tr><td><p>Japorã</p></td><td><p>07 a 09</p></td><td><p>01 a 02 + 06 a 09</p></td></tr><tr><td><p>Jaraguari</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Jardim</p></td><td></td><td><p>07 a 09</p></td></tr><tr><td><p>Jateí</p></td><td></td><td><p>01 a 02 + 05 a 09</p></td></tr><tr><td><p>Juti</p></td><td><p>08 a 09</p></td><td><p>01 a 09</p></td></tr><tr><td><p>Laguna Carapã</p></td><td></td><td><p>01 a 09</p></td></tr><tr><td><p>Maracaju</p></td><td></td><td><p>08 a 09</p></td></tr><tr><td><p>Mundo Novo</p></td><td><p>07 a 09</p></td><td><p>06 a 09</p></td></tr><tr><td><p>Naviraí</p></td><td><p>08 a 09</p></td><td><p>01 a 02 + 05 a 09</p></td></tr><tr><td><p>Nova Alvorada do Sul</p></td><td></td><td><p>01 a 03</p></td></tr><tr><td><p>Nova Andradina</p></td><td></td><td><p>08 a 09</p></td></tr><tr><td><p>Novo Horizonte do Sul</p></td><td></td><td><p>07 a 09</p></td></tr><tr><td><p>Paraíso das Águas</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Paranaíba</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Paranhos</p></td><td><p>08 a 09</p></td><td><p>01 a 09</p></td></tr><tr><td><p>Pedro Gomes</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Ponta Porã</p></td><td><p>07 a 09</p></td><td><p>01 a 09</p></td></tr><tr><td><p>Porto Murtinho</p></td><td></td><td><p>01 a 08</p></td></tr><tr><td><p>Ribas do Rio Pardo</p></td><td><p>01 a 02</p></td><td><p>01 a 02</p></td></tr><tr><td><p>Rio Brilhante</p></td><td></td><td><p>07 a 09</p></td></tr><tr><td><p>Rio Negro</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Rio Verde de Mato Grosso</p></td><td></td><td><p>01 a 03</p></td></tr><tr><td><p>Rochedo</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Santa Rita do Pardo</p></td><td><p>01 a 02</p></td><td><p>01 a 02</p></td></tr><tr><td><p>São Gabriel do Oeste</p></td><td></td><td><p>01 a 03</p></td></tr><tr><td><p>Selvíria</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Sete Quedas</p></td><td><p>07 a 09</p></td><td><p>01 a 02 + 05 a 09</p></td></tr><tr><td><p>Sidrolândia</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Sonora</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Tacuru</p></td><td><p>08 a 09</p></td><td><p>01 a 02 + 05 a 09</p></td></tr><tr><td><p>Taquarussu</p></td><td></td><td><p>06 a 09</p></td></tr><tr><td><p>Terenos</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Três Lagoas</p></td><td><p>01 a 02</p></td><td><p>01 a 02</p></td></tr><tr><td><p>Vicentina</p></td><td></td><td><p>05 a 09</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I |  |
+| --- | --- | --- |
+|  | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Água Clara | 01 a 02 | 01 a 03 |
+| Alcinópolis | 01 a 04 | 01 a 05 |
+| Amambaí | 08 a 09 | 01 a 09 |
+| Anaurilândia |  | 01 a 02 |
+| Angélica |  | 07 a 09 |
+| Antônio João | 07 a 09 | 01 a 09 |
+| Aparecida do Taboado | 01 a 02 | 01 a 03 |
+| Aquidauana |  | 01 a 02 |
+| Aral Moreira | 07 a 09 | 01 a 09 |
+| Bandeirantes |  | 01 a 02 |
+| Bataguassu |  | 01 a 02 |
+| Batayporã |  | 07 a 09 |
+| Bela Vista | 08 a 09 | 02 a 09 |
+| Bonito |  | 08 a 09 |
+| Brasilândia | 01 a 02 | 01 a 02 |
+| Caarapó |  | 01 a 03 + 07 a 09 |
+| Camapuã | 01 a 02 | 01 a 03 |
+| Campo Grande |  | 01 a 02 |
+| Caracol | 08 a 09 | 01 a 09 |
+| Cassilândia | 01 a 03 | 01 a 04 |
+| Chapadão do Sul | 01 a 03 | 01 a 04 |
+| Corguinho |  | 01 a 02 |
+| Coronel Sapucaia | 08 a 09 | 01 a 09 |
+| Corumbá |  | 01 a 03 |
+| Costa Rica | 01 a 03 | 01 a 04 |
+| Coxim | 01 a 03 | 01 a 04 |
+| Deodápolis |  | 01 a 09 |
+| Dois Irmãos do Buriti |  | 01 a 02 |
+| Douradina |  | 07 a 09 |
+| Dourados |  | 01 a 03 + 07 a 09 |
+| Eldorado | 07 a 09 | 06 a 09 |
+| Fátima do Sul |  | 01 a 09 |
+| Figueirão | 01 a 02 | 01 a 03 |
+| Glória de Dourados |  | 01 a 09 |
+| Guia Lopes da Laguna |  | 08 a 09 |
+| Iguatemi | 08 a 09 | 01 a 02 + 05 a 09 |
+| Inocência | 01 a 02 | 01 a 04 |
+| Itaporã |  | 01 a 02 + 07 a 09 |
+| Itaquiraí | 08 a 09 | 01 a 02 + 05 a 09 |
+| Ivinhema |  | 07 a 09 |
+| Japorã | 07 a 09 | 01 a 02 + 06 a 09 |
+| Jaraguari |  | 01 a 02 |
+| Jardim |  | 07 a 09 |
+| Jateí |  | 01 a 02 + 05 a 09 |
+| Juti | 08 a 09 | 01 a 09 |
+| Laguna Carapã |  | 01 a 09 |
+| Maracaju |  | 08 a 09 |
+| Mundo Novo | 07 a 09 | 06 a 09 |
+| Naviraí | 08 a 09 | 01 a 02 + 05 a 09 |
+| Nova Alvorada do Sul |  | 01 a 03 |
+| Nova Andradina |  | 08 a 09 |
+| Novo Horizonte do Sul |  | 07 a 09 |
+| Paraíso das Águas | 01 a 03 | 01 a 04 |
+| Paranaíba | 01 a 03 | 01 a 04 |
+| Paranhos | 08 a 09 | 01 a 09 |
+| Pedro Gomes | 01 a 03 | 01 a 05 |
+| Ponta Porã | 07 a 09 | 01 a 09 |
+| Porto Murtinho |  | 01 a 08 |
+| Ribas do Rio Pardo | 01 a 02 | 01 a 02 |
+| Rio Brilhante |  | 07 a 09 |
+| Rio Negro |  | 01 a 02 |
+| Rio Verde de Mato Grosso |  | 01 a 03 |
+| Rochedo |  | 01 a 02 |
+| Santa Rita do Pardo | 01 a 02 | 01 a 02 |
+| São Gabriel do Oeste |  | 01 a 03 |
+| Selvíria | 01 a 02 | 01 a 03 |
+| Sete Quedas | 07 a 09 | 01 a 02 + 05 a 09 |
+| Sidrolândia |  | 01 a 02 |
+| Sonora | 01 a 04 | 01 a 05 |
+| Tacuru | 08 a 09 | 01 a 02 + 05 a 09 |
+| Taquarussu |  | 06 a 09 |
+| Terenos |  | 01 a 02 |
+| Três Lagoas | 01 a 02 | 01 a 02 |
+| Vicentina |  | 05 a 09 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO II</p></td></tr><tr><td></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Água Clara</p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Alcinópolis</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Amambaí</p></td><td><p>07 a 08</p></td><td><p>01 a 09</p></td></tr><tr><td><p>Angélica</p></td><td><p></p></td><td><p>06 a 09</p></td></tr><tr><td><p>Antônio João</p></td><td><p>06 a 08</p></td><td><p>04 a 09</p></td></tr><tr><td><p>Aparecida do Taboado</p></td><td><p>01 a 02</p></td><td><p>01 a 02</p></td></tr><tr><td><p>Aral Moreira</p></td><td><p>06 a 08</p></td><td><p>01 a 09</p></td></tr><tr><td><p>Batayporã</p></td><td><p></p></td><td><p>06 a 09</p></td></tr><tr><td><p>Bela Vista</p></td><td><p>07 a 08</p></td><td><p>04 a 09</p></td></tr><tr><td><p>Bonito</p></td><td><p></p></td><td><p>07 a 09</p></td></tr><tr><td><p>Brasilândia</p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Caarapó</p></td><td><p></p></td><td><p>01 a 09</p></td></tr><tr><td><p>Camapuã</p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Caracol</p></td><td><p>07 a 08</p></td><td><p>04 a 09</p></td></tr><tr><td><p>Cassilândia</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Chapadão do Sul</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Coronel Sapucaia</p></td><td><p>07 a 08</p></td><td><p>01 a 09</p></td></tr><tr><td><p>Costa Rica</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Coxim</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Deodápolis</p></td><td><p></p></td><td><p>05 a 09</p></td></tr><tr><td><p>Douradina</p></td><td><p></p></td><td><p>06 a 09</p></td></tr><tr><td><p>Dourados</p></td><td><p></p></td><td><p>05 a 09</p></td></tr><tr><td><p>Eldorado</p></td><td><p>07 a 09</p></td><td><p>05 a 09</p></td></tr><tr><td><p>Fátima do Sul</p></td><td><p>08 a 09</p></td><td><p>01 a 09</p></td></tr><tr><td><p>Figueirão</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Glória de Dourados</p></td><td><p>08 a 09</p></td><td><p>01 a 09</p></td></tr><tr><td><p>Guia Lopes da Laguna</p></td><td><p></p></td><td><p>07 a 09</p></td></tr><tr><td><p>Iguatemi</p></td><td><p>07 a 09</p></td><td><p>04 a 09</p></td></tr><tr><td><p>Inocência</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Itaporã</p></td><td><p></p></td><td><p>07 a 09</p></td></tr><tr><td><p>Itaquiraí</p></td><td><p>07 a 09</p></td><td><p>04 a 09</p></td></tr><tr><td><p>Ivinhema</p></td><td><p></p></td><td><p>06 a 09</p></td></tr><tr><td><p>Japorã</p></td><td><p>07 a 09</p></td><td><p>05 a 09</p></td></tr><tr><td><p>Jardim</p></td><td><p></p></td><td><p>06 a 09</p></td></tr><tr><td><p>Jateí</p></td><td><p></p></td><td><p>05 a 09</p></td></tr><tr><td><p>Juti</p></td><td><p>07 a 08</p></td><td><p>01 a 09</p></td></tr><tr><td><p>Laguna Carapã</p></td><td><p></p></td><td><p>01 a 09</p></td></tr><tr><td><p>Maracaju</p></td><td><p></p></td><td><p>07 a 08</p></td></tr><tr><td><p>Mundo Novo</p></td><td><p>07 a 09</p></td><td><p>05 a 09</p></td></tr><tr><td><p>Naviraí</p></td><td><p>08 a 09</p></td><td><p>04 a 09</p></td></tr><tr><td><p>Nova Andradina</p></td><td><p></p></td><td><p>08 a 09</p></td></tr><tr><td><p>Novo Horizonte do Sul</p></td><td><p></p></td><td><p>06 a 09</p></td></tr><tr><td><p>Paraíso das Águas</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Paranaíba</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Paranhos</p></td><td><p>07 a 09</p></td><td><p>05 a 09</p></td></tr><tr><td><p>Pedro Gomes</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Ponta Porã</p></td><td><p>06 a 08</p></td><td><p>04 a 09</p></td></tr><tr><td><p>Porto Murtinho</p></td><td><p></p></td><td><p>04 a 09</p></td></tr><tr><td><p>Ribas do Rio Pardo</p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Rio Brilhante</p></td><td><p></p></td><td><p>07 a 08</p></td></tr><tr><td><p>Santa Rita do Pardo</p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>São Gabriel do Oeste</p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Selvíria</p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Sete Quedas</p></td><td><p>07 a 09</p></td><td><p>05 a 09</p></td></tr><tr><td><p>Sonora</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Tacuru</p></td><td><p>07 a 09</p></td><td><p>05 a 09</p></td></tr><tr><td><p>Taquarussu</p></td><td><p></p></td><td><p>06 a 09</p></td></tr><tr><td><p>Três Lagoas</p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Vicentina</p></td><td><p></p></td><td><p>05 a 09</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO II |  |
+| --- | --- | --- |
+|  | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Água Clara |  | 01 a 02 |
+| Alcinópolis | 01 a 03 | 01 a 04 |
+| Amambaí | 07 a 08 | 01 a 09 |
+| Angélica |  | 06 a 09 |
+| Antônio João | 06 a 08 | 04 a 09 |
+| Aparecida do Taboado | 01 a 02 | 01 a 02 |
+| Aral Moreira | 06 a 08 | 01 a 09 |
+| Batayporã |  | 06 a 09 |
+| Bela Vista | 07 a 08 | 04 a 09 |
+| Bonito |  | 07 a 09 |
+| Brasilândia |  | 01 a 02 |
+| Caarapó |  | 01 a 09 |
+| Camapuã |  | 01 a 02 |
+| Caracol | 07 a 08 | 04 a 09 |
+| Cassilândia | 01 a 02 | 01 a 03 |
+| Chapadão do Sul | 01 a 02 | 01 a 03 |
+| Coronel Sapucaia | 07 a 08 | 01 a 09 |
+| Costa Rica | 01 a 02 | 01 a 03 |
+| Coxim | 01 a 02 | 01 a 03 |
+| Deodápolis |  | 05 a 09 |
+| Douradina |  | 06 a 09 |
+| Dourados |  | 05 a 09 |
+| Eldorado | 07 a 09 | 05 a 09 |
+| Fátima do Sul | 08 a 09 | 01 a 09 |
+| Figueirão |  | 01 a 02 |
+| Glória de Dourados | 08 a 09 | 01 a 09 |
+| Guia Lopes da Laguna |  | 07 a 09 |
+| Iguatemi | 07 a 09 | 04 a 09 |
+| Inocência | 01 a 02 | 01 a 03 |
+| Itaporã |  | 07 a 09 |
+| Itaquiraí | 07 a 09 | 04 a 09 |
+| Ivinhema |  | 06 a 09 |
+| Japorã | 07 a 09 | 05 a 09 |
+| Jardim |  | 06 a 09 |
+| Jateí |  | 05 a 09 |
+| Juti | 07 a 08 | 01 a 09 |
+| Laguna Carapã |  | 01 a 09 |
+| Maracaju |  | 07 a 08 |
+| Mundo Novo | 07 a 09 | 05 a 09 |
+| Naviraí | 08 a 09 | 04 a 09 |
+| Nova Andradina |  | 08 a 09 |
+| Novo Horizonte do Sul |  | 06 a 09 |
+| Paraíso das Águas | 01 a 02 | 01 a 03 |
+| Paranaíba | 01 a 02 | 01 a 03 |
+| Paranhos | 07 a 09 | 05 a 09 |
+| Pedro Gomes | 01 a 03 | 01 a 04 |
+| Ponta Porã | 06 a 08 | 04 a 09 |
+| Porto Murtinho |  | 04 a 09 |
+| Ribas do Rio Pardo |  | 01 a 02 |
+| Rio Brilhante |  | 07 a 08 |
+| Santa Rita do Pardo |  | 01 a 02 |
+| São Gabriel do Oeste |  | 01 a 02 |
+| Selvíria |  | 01 a 02 |
+| Sete Quedas | 07 a 09 | 05 a 09 |
+| Sonora | 01 a 03 | 01 a 04 |
+| Tacuru | 07 a 09 | 05 a 09 |
+| Taquarussu |  | 06 a 09 |
+| Três Lagoas |  | 01 a 02 |
+| Vicentina |  | 05 a 09 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III</p></td></tr><tr><td></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Água Clara</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Alcinópolis</p></td><td><p>01 a 02</p></td><td><p>01 a 02</p></td></tr><tr><td><p>Amambaí</p></td><td></td><td><p>04 a 09</p></td></tr><tr><td><p>Angélica</p></td><td></td><td><p>08 a 08</p></td></tr><tr><td><p>Antônio João</p></td><td></td><td><p>04 a 08</p></td></tr><tr><td><p>Aparecida do Taboado</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Aral Moreira</p></td><td></td><td><p>04 a 09</p></td></tr><tr><td><p>Batayporã</p></td><td></td><td><p>06 a 08</p></td></tr><tr><td><p>Bela Vista</p></td><td></td><td><p>04 a 08</p></td></tr><tr><td><p>Caarapó</p></td><td></td><td><p>06 a 08</p></td></tr><tr><td><p>Camapuã</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Caracol</p></td><td></td><td><p>07 a 08</p></td></tr><tr><td><p>Cassilândia</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Chapadão do Sul</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Coronel Sapucaia</p></td><td></td><td><p>04 a 09</p></td></tr><tr><td><p>Corumbá</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Costa Rica</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Coxim</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Deodápolis</p></td><td></td><td><p>05 a 08</p></td></tr><tr><td><p>Dourados</p></td><td></td><td><p>06 a 08</p></td></tr><tr><td><p>Eldorado</p></td><td><p>07 a 09</p></td><td><p>06 a 09</p></td></tr><tr><td><p>Fátima do Sul</p></td><td></td><td><p>05 a 09</p></td></tr><tr><td><p>Figueirão</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Glória de Dourados</p></td><td></td><td><p>05 a 09</p></td></tr><tr><td><p>Iguatemi</p></td><td><p>07 a 09</p></td><td><p>04 a 09</p></td></tr><tr><td><p>Inocência</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Itaporã</p></td><td></td><td><p>07 a 08</p></td></tr><tr><td><p>Itaquiraí</p></td><td><p>07 a 09</p></td><td><p>04 a 09</p></td></tr><tr><td><p>Ivinhema</p></td><td></td><td><p>06 a 08</p></td></tr><tr><td><p>Japorã</p></td><td><p>07 a 09</p></td><td><p>06 a 09</p></td></tr><tr><td><p>Jateí</p></td><td></td><td><p>05 a 09</p></td></tr><tr><td><p>Juti</p></td><td></td><td><p>04 a 09</p></td></tr><tr><td><p>Laguna Carapã</p></td><td></td><td><p>04 a 08</p></td></tr><tr><td><p>Mundo Novo</p></td><td><p>07 a 09</p></td><td><p>06 a 09</p></td></tr><tr><td><p>Naviraí</p></td><td></td><td><p>04 a 09</p></td></tr><tr><td><p>Nova Alvorada do Sul</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Novo Horizonte do Sul</p></td><td></td><td><p>06 a 09</p></td></tr><tr><td><p>Paraíso das Águas</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Paranaíba</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Paranhos</p></td><td><p>07 a 09</p></td><td><p>05 a 09</p></td></tr><tr><td><p>Pedro Gomes</p></td><td><p>01 a 02</p></td><td><p>01 a 02</p></td></tr><tr><td><p>Ponta Porã</p></td><td></td><td><p>04 a 08</p></td></tr><tr><td><p>Porto Murtinho</p></td><td></td><td><p>01 a 02</p></td></tr><tr><td><p>Sete Quedas</p></td><td><p>07 a 09</p></td><td><p>04 a 09</p></td></tr><tr><td><p>Sonora</p></td><td><p>01 a 02</p></td><td><p>01 a 02</p></td></tr><tr><td><p>Tacuru</p></td><td><p>07 a 09</p></td><td><p>05 a 09</p></td></tr><tr><td><p>Taquarussu</p></td><td></td><td><p>06 a 09</p></td></tr><tr><td><p>Vicentina</p></td><td></td><td><p>05 a 09</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III |  |
+| --- | --- | --- |
+|  | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Água Clara |  | 01 a 02 |
+| Alcinópolis | 01 a 02 | 01 a 02 |
+| Amambaí |  | 04 a 09 |
+| Angélica |  | 08 a 08 |
+| Antônio João |  | 04 a 08 |
+| Aparecida do Taboado |  | 01 a 02 |
+| Aral Moreira |  | 04 a 09 |
+| Batayporã |  | 06 a 08 |
+| Bela Vista |  | 04 a 08 |
+| Caarapó |  | 06 a 08 |
+| Camapuã |  | 01 a 02 |
+| Caracol |  | 07 a 08 |
+| Cassilândia |  | 01 a 02 |
+| Chapadão do Sul |  | 01 a 02 |
+| Coronel Sapucaia |  | 04 a 09 |
+| Corumbá |  | 01 a 02 |
+| Costa Rica |  | 01 a 02 |
+| Coxim |  | 01 a 02 |
+| Deodápolis |  | 05 a 08 |
+| Dourados |  | 06 a 08 |
+| Eldorado | 07 a 09 | 06 a 09 |
+| Fátima do Sul |  | 05 a 09 |
+| Figueirão |  | 01 a 02 |
+| Glória de Dourados |  | 05 a 09 |
+| Iguatemi | 07 a 09 | 04 a 09 |
+| Inocência |  | 01 a 02 |
+| Itaporã |  | 07 a 08 |
+| Itaquiraí | 07 a 09 | 04 a 09 |
+| Ivinhema |  | 06 a 08 |
+| Japorã | 07 a 09 | 06 a 09 |
+| Jateí |  | 05 a 09 |
+| Juti |  | 04 a 09 |
+| Laguna Carapã |  | 04 a 08 |
+| Mundo Novo | 07 a 09 | 06 a 09 |
+| Naviraí |  | 04 a 09 |
+| Nova Alvorada do Sul |  | 01 a 02 |
+| Novo Horizonte do Sul |  | 06 a 09 |
+| Paraíso das Águas |  | 01 a 02 |
+| Paranaíba |  | 01 a 02 |
+| Paranhos | 07 a 09 | 05 a 09 |
+| Pedro Gomes | 01 a 02 | 01 a 02 |
+| Ponta Porã |  | 04 a 08 |
+| Porto Murtinho |  | 01 a 02 |
+| Sete Quedas | 07 a 09 | 04 a 09 |
+| Sonora | 01 a 02 | 01 a 02 |
+| Tacuru | 07 a 09 | 05 a 09 |
+| Taquarussu |  | 06 a 09 |
+| Vicentina |  | 05 a 09 |

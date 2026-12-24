@@ -21,7 +21,19 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AM</p></td><td><p>Caapiranga</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>007</p></td><td><p>15/05/2019</p></td><td><p>59051.006956/2019-81</p></td></tr><tr><td><p>BA</p></td><td><p>Buritirama</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>012</p></td><td><p>27/05/2019</p></td><td><p>59051.007103/2019-66</p></td></tr><tr><td><p>BA</p></td><td><p>Canudos</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>608</p></td><td><p>17/06/2019</p></td><td><p>59051.007102/2019-11</p></td></tr><tr><td><p>CE</p></td><td><p>Parambu</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>11</p></td><td><p>28/05/2019</p></td><td><p>59051.007111/2019-11</p></td></tr><tr><td><p>ES</p></td><td><p>Vila Velha</p></td><td><p>Tempestade Local Convectiva/ChuvasIntensas - 1.3.2.1.4</p></td><td><p>070</p></td><td><p>20/05/2019</p></td><td><p>59051.007093/2019-69</p></td></tr><tr><td><p>PE</p></td><td><p>Camaragibe</p></td><td><p>Tempestade Local Convectiva/ChuvasIntensas - 1.3.2.1.4</p></td><td><p>015</p></td><td><p>14/06/2019</p></td><td><p>59051.007120/2019-01</p></td></tr><tr><td><p>PI</p></td><td><p>Patos do Piauí</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>015</p></td><td><p>29/05/2019</p></td><td><p>59051.007109/2019-33</p></td></tr><tr><td><p>PR</p></td><td><p>Laranjal</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>021</p></td><td><p>07/06/2019</p></td><td><p>59051.007032/2019-00</p></td></tr><tr><td><p>RN</p></td><td><p>Touros</p></td><td><p>Alagamentos - 1.2.3.0.0</p></td><td><p>063</p></td><td><p>25/04/2019</p></td><td><p>59051.006862/2019-10</p></td></tr><tr><td><p>SE</p></td><td><p>Nossa Senhora da Glória</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1010</p></td><td><p>04/06/2019</p></td><td><p>59051.007119/2019-79</p></td></tr><tr><td><p>SP</p></td><td><p>Miracatu</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>1.462</p></td><td><p>20/05/2019</p></td><td><p>59051.007153/2019-43</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Caapiranga | Inundações - 1.2.1.0.0 | 007 | 15/05/2019 | 59051.006956/2019-81 |
+| BA | Buritirama | Estiagem - 1.4.1.1.0 | 012 | 27/05/2019 | 59051.007103/2019-66 |
+| BA | Canudos | Seca - 1.4.1.2.0 | 608 | 17/06/2019 | 59051.007102/2019-11 |
+| CE | Parambu | Seca - 1.4.1.2.0 | 11 | 28/05/2019 | 59051.007111/2019-11 |
+| ES | Vila Velha | Tempestade Local Convectiva/ChuvasIntensas - 1.3.2.1.4 | 070 | 20/05/2019 | 59051.007093/2019-69 |
+| PE | Camaragibe | Tempestade Local Convectiva/ChuvasIntensas - 1.3.2.1.4 | 015 | 14/06/2019 | 59051.007120/2019-01 |
+| PI | Patos do Piauí | Estiagem - 1.4.1.1.0 | 015 | 29/05/2019 | 59051.007109/2019-33 |
+| PR | Laranjal | Enxurradas - 1.2.2.0.0 | 021 | 07/06/2019 | 59051.007032/2019-00 |
+| RN | Touros | Alagamentos - 1.2.3.0.0 | 063 | 25/04/2019 | 59051.006862/2019-10 |
+| SE | Nossa Senhora da Glória | Estiagem - 1.4.1.1.0 | 1010 | 04/06/2019 | 59051.007119/2019-79 |
+| SP | Miracatu | Inundações - 1.2.1.0.0 | 1.462 | 20/05/2019 | 59051.007153/2019-43 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

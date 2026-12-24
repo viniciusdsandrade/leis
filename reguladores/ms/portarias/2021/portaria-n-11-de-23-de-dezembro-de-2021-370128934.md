@@ -29,11 +29,23 @@ Considerando o constante dos autos do processo nº 25000.177779/2021-14, resolve
 
 Unimed do Oeste da Bahia - Cooperativa de Trabalho Médico - ANS nº 325082
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luzia Cavalcante Pedrosa</p></td>      <td rowspan="1" colspan="1"><p>168.253.575-49</p></td>      <td rowspan="1" colspan="1"><p>CRM - BA 3007</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Luzia Cavalcante Pedrosa | 168.253.575-49 | CRM - BA 3007 |
 
 Unimed do Estado de São Paulo - Federação Estadual das Cooperativas Médicas - ANS nº 319996
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Andréia Nakamura</p></td>      <td rowspan="1" colspan="1"><p>181.657.788-03</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.185.823</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaine Aparecida Lino</p></td>      <td rowspan="1" colspan="1"><p>113.294.238-10</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.181.429</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernanda Ferreira Moura</p></td>      <td rowspan="1" colspan="1"><p>265.673.998-56</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.088.904</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Georgia Cristina Mori</p></td>      <td rowspan="1" colspan="1"><p>260.121.928-94</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.093.094</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kleiste Guimarães Keil</p></td>      <td rowspan="1" colspan="1"><p>156.321.798-85</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.026.834</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mariana Lessa Candido</p></td>      <td rowspan="1" colspan="1"><p>215.339.958-00</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.100.010</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Silvana Nascimento de Souza</p></td>      <td rowspan="1" colspan="1"><p>147.268.728-00</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.381.834</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Silvia Tiemi Uchiyama</p></td>      <td rowspan="1" colspan="1"><p>327.992.378-60</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.184.247</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Viviane Neves Ferreira Geraldi</p></td>      <td rowspan="1" colspan="1"><p>341.534.678-12</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 000.177.322</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Andréia Nakamura | 181.657.788-03 | COREN - SP 000.185.823 |
+| Elaine Aparecida Lino | 113.294.238-10 | COREN - SP 000.181.429 |
+| Fernanda Ferreira Moura | 265.673.998-56 | COREN - SP 000.088.904 |
+| Georgia Cristina Mori | 260.121.928-94 | COREN - SP 000.093.094 |
+| Kleiste Guimarães Keil | 156.321.798-85 | COREN - SP 000.026.834 |
+| Mariana Lessa Candido | 215.339.958-00 | COREN - SP 000.100.010 |
+| Silvana Nascimento de Souza | 147.268.728-00 | COREN - SP 000.381.834 |
+| Silvia Tiemi Uchiyama | 327.992.378-60 | COREN - SP 000.184.247 |
+| Viviane Neves Ferreira Geraldi | 341.534.678-12 | COREN - SP 000.177.322 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

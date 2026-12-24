@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49511/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49511/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49511"
-sha256_texto: "894fc5b41f71f8c4bbfe93697b4a77ef03edb3a27e18ffd77961c9b849951bd5"
+sha256_texto: "dc5b1774818741f976384576038666ddb0d72d7ae89a0fb89a214339f1a3a5b9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 8, de 28 de janeiro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluídos como Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>FABRÍCIO DOS SANTOS DA SILVA    </p>    </td>    <td>    <p>053.816.857-93 </p>    </td>    <td>    <p>10074.723516/2013-49 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| FABRÍCIO DOS SANTOS DA SILVA | 053.816.857-93 | 10074.723516/2013-49 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

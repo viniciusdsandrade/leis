@@ -37,4 +37,10 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código do Gestor</p></td>      <td rowspan="1" colspan="1"><p>Descrição do Gestor</p></td>      <td rowspan="1" colspan="1"><p>Gestão do Recurso</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>320000</p></td>      <td rowspan="1" colspan="1"><p>ESPÍRITO SANTO</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>10.113.205,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>320090</p></td>      <td rowspan="1" colspan="1"><p>BARRA DE SAO FRANCISCO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>289.078,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>320150</p></td>      <td rowspan="1" colspan="1"><p>COLATINA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>499.949,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>320480</p></td>      <td rowspan="1" colspan="1"><p>SAO JOSE DO CALCADO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>653.795,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total da UF</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>11.556.028,89</p></td>     </tr>    </tbody>   </table>
+| Código do Gestor | Descrição do Gestor | Gestão do Recurso | Valor |
+| --- | --- | --- | --- |
+| 320000 | ESPÍRITO SANTO | ESTADUAL | 10.113.205,27 |
+| 320090 | BARRA DE SAO FRANCISCO | MUNICIPAL | 289.078,78 |
+| 320150 | COLATINA | MUNICIPAL | 499.949,62 |
+| 320480 | SAO JOSE DO CALCADO | MUNICIPAL | 653.795,22 |
+| Total da UF |  |  | 11.556.028,89 |

@@ -37,8 +37,18 @@ SITUAÇÃO ATUAL DO QUADRO DE CARGOS E FUNÇÕES DO GABINETE DA SUBSECRETARIA DE
 
 (Anexo II, alínea "a" do Decreto nº 10.174, de 13 de dezembro de 2019)
 
-<table><tr></tr><tr><td><p>SUBSECRETARIA DE ORÇAMENTO E ADMINISTRAÇÃO</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Subsecretário Adjunto</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr></table>
+| SUBSECRETARIA DE ORÇAMENTO E ADMINISTRAÇÃO | 1 | Subsecretário | DAS 101.5 |
+| --- | --- | --- | --- |
+|  | 1 | Subsecretário Adjunto | DAS 101.4 |
+| Gabinete | 1 | Chefe de Gabinete | FCPE 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
 
 NOVA SITUAÇÃO DO QUADRO DE CARGOS E FUNÇÕES DO GABINETE DA SUBSECRETARIA DE ORÇAMENTO E ADMINISTRAÇÃO DA SECRETARIA-EXECUTIVA
 
-<table><tr></tr><tr><td><p>SUBSECRETARIA DE ORÇAMENTO E ADMINISTRAÇÃO</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Subsecretário Adjunto</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr></table>
+| SUBSECRETARIA DE ORÇAMENTO E ADMINISTRAÇÃO | 1 | Subsecretário | DAS 101.5 |
+| --- | --- | --- | --- |
+|  | 1 | Subsecretário Adjunto | FCPE 101.4 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |

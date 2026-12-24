@@ -25,11 +25,18 @@ Altera o Anexo Único do Ato COTEPE/ICMS 10/08, que relaciona as empresas presta
 
 **Art.1º.** Fica acrescido dos itens 110 a 112, com a seguinte redação, o Anexo Único do Ato COTEPE/ICMS 10/2008 :
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      CNPJ DA MATRIZ     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      110     </p>    </td>    <td>     <p>      LIFE SERVIÇOS DE COMUNICAÇÃO MULTIMÍDIA LTDA.     </p>    </td>    <td>     <p>      05.087.744/0001-09     </p>    </td>    <td>     <p>      Marília – SP     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)       </p><p></p>               </td>   </tr><tr><td>     <p>      111     </p>    </td>    <td>     <p>      PORTO SEGURO TELECOMUNICAÇÕES S.A.     </p>    </td>    <td>     <p>      11.281.004/0001-01     </p>    </td>    <td>     <p>      São Paulo – SP     </p>    </td>    <td>     <p>             Todo o    território nacional (SMP)       </p><p></p>               </td>   </tr><tr><td>     <p>      112     </p>    </td>    <td>     <p>      cOrdia comunicações s.a     </p>    </td>    <td>     <p>      06.225.000/0001-76     </p>    </td>    <td>     <p>      Florianópolis - SC     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)       </p><p></p>               </td>   </tr></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | Área de Atuação |
+| --- | --- | --- | --- | --- |
+| 110 | LIFE SERVIÇOS DE COMUNICAÇÃO MULTIMÍDIA LTDA. | 05.087.744/0001-09 | Marília – SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 111 | PORTO SEGURO TELECOMUNICAÇÕES S.A. | 11.281.004/0001-01 | São Paulo – SP | Todo o território nacional (SMP) |
+| 112 | cOrdia comunicações s.a | 06.225.000/0001-76 | Florianópolis - SC | Todo o território nacional (STFC Local, LDN, LDI) |
 
 **Art.2º.** Ficam alterados os itens 33 e 55 do Anexo Único do Ato COTEPE/ICMS 10/2008, para a seguinte redação:
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      CNPJ DA MATRIZ     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      33     </p>    </td>    <td>     <p>      GLOBAL CROSSING COMUNICAÇÕES DO BRASIL LTDA.     </p>    </td>    <td>     <p>      72.843.212/0001-41     </p>    </td>    <td>     <p>      São Paulo – SP     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC LDN, LDI), exceto áreas de numeração 11, 21, 31, 41    (STFC Local)       </p><p></p>               </td>   </tr><tr><td>     <p>      55     </p>    </td>    <td>     <p>      DATORA TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>     <p>      39.495.486/0001-11     </p>    </td>    <td>     <p>      Saquarema – RJ     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)       </p><p></p>               </td>   </tr></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | Área de Atuação |
+| --- | --- | --- | --- | --- |
+| 33 | GLOBAL CROSSING COMUNICAÇÕES DO BRASIL LTDA. | 72.843.212/0001-41 | São Paulo – SP | Todo o território nacional (STFC LDN, LDI), exceto áreas de numeração 11, 21, 31, 41 (STFC Local) |
+| 55 | DATORA TELECOMUNICAÇÕES LTDA | 39.495.486/0001-11 | Saquarema – RJ | Todo o território nacional (STFC Local, LDN, LDI) |
 
 **Art. 3º.** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

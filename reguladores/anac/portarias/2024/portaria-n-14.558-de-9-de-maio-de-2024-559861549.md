@@ -23,7 +23,15 @@ O GERENTE DE FORMAÇÃO E QUALIFICAÇÃO DE PESSOAL, no uso das atribuições qu
 
 **Art. 2º** Os CIAC que se enquadram no Art. 1º estão relacionados a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código CIAC</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>13.042.061/0001-63</p></td>      <td rowspan="1" colspan="1"><p>EAGLES ESCOLA DE AVIACAO CIVIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>105</p></td>      <td rowspan="1" colspan="1"><p>29.505.502/0001-56</p></td>      <td rowspan="1" colspan="1"><p>AERO HELPS ESCOLA DE AVIACAO CIVIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>137</p></td>      <td rowspan="1" colspan="1"><p>41.730.317/0001-60</p></td>      <td rowspan="1" colspan="1"><p>BEST FLIGHT CURITIBA LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>168</p></td>      <td rowspan="1" colspan="1"><p>01.880.710/0001-16</p></td>      <td rowspan="1" colspan="1"><p>MARA CORREA &amp; COELHO LTDA - ME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>176</p></td>      <td rowspan="1" colspan="1"><p>21.941.622/0001-94</p></td>      <td rowspan="1" colspan="1"><p>CTP - CENTRO DE TREINAMENTO PROFISSIONAL DE ALAGOAS LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>221</p></td>      <td rowspan="1" colspan="1"><p>45.423.292/0001-03</p></td>      <td rowspan="1" colspan="1"><p>VOLT AVIATION LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>225</p></td>      <td rowspan="1" colspan="1"><p>15.104.142/0001-76</p></td>      <td rowspan="1" colspan="1"><p>CRM ESCOLA DE AVIACAO CIVIL LTDA - ME</p></td>     </tr>    </tbody>   </table>
+| Código CIAC | CNPJ | Razão Social |
+| --- | --- | --- |
+| 31 | 13.042.061/0001-63 | EAGLES ESCOLA DE AVIACAO CIVIL LTDA |
+| 105 | 29.505.502/0001-56 | AERO HELPS ESCOLA DE AVIACAO CIVIL LTDA |
+| 137 | 41.730.317/0001-60 | BEST FLIGHT CURITIBA LTDA |
+| 168 | 01.880.710/0001-16 | MARA CORREA &amp; COELHO LTDA - ME |
+| 176 | 21.941.622/0001-94 | CTP - CENTRO DE TREINAMENTO PROFISSIONAL DE ALAGOAS LTDA |
+| 221 | 45.423.292/0001-03 | VOLT AVIATION LTDA |
+| 225 | 15.104.142/0001-76 | CRM ESCOLA DE AVIACAO CIVIL LTDA - ME |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

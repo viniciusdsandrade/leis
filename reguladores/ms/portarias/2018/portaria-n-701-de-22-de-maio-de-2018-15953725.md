@@ -35,11 +35,27 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 99 PR 21</p></td></tr><tr><td><p>II - denominação: Instituto da Visão - Instituto da Visão Dr Luiz Antônio Kuss Ltda</p></td></tr><tr><td><p>III - CNPJ: 02.551.236/0001-41</p></td></tr><tr><td><p>IV - CNES: 2738384</p></td></tr><tr><td><p>V - endereço: Rua Castro Alves, nº 1556, Bairro: Centro, Cascavel/PR, CEP: 85801-150.</p></td></tr></table>
+I - Nº do SNT: 2 11 99 PR 21
+
+II - denominação: Instituto da Visão - Instituto da Visão Dr Luiz Antônio Kuss Ltda
+
+III - CNPJ: 02.551.236/0001-41
+
+IV - CNES: 2738384
+
+V - endereço: Rua Castro Alves, nº 1556, Bairro: Centro, Cascavel/PR, CEP: 85801-150.
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 03 PR 04</p></td></tr><tr><td><p>II - DENOMINAÇÃO: Clínica de Olhos Parana - Clínica Hospital de Olhos Noroeste do Parana LTDA EPP</p></td></tr><tr><td><p>III - CNPJ: 02.773.167/0001-10</p></td></tr><tr><td><p>IV - CNES: 2732114</p></td></tr><tr><td><p>V - endereço: Rua Guararapes, nº 313, Bairro: Centro, Cianorte/PR, CEP: 87200-147.</p></td></tr></table>
+I - Nº do SNT: 2 11 03 PR 04
+
+II - DENOMINAÇÃO: Clínica de Olhos Parana - Clínica Hospital de Olhos Noroeste do Parana LTDA EPP
+
+III - CNPJ: 02.773.167/0001-10
+
+IV - CNES: 2732114
+
+V - endereço: Rua Guararapes, nº 313, Bairro: Centro, Cianorte/PR, CEP: 87200-147.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -47,9 +63,25 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 99 PR 21</p></td></tr><tr><td><p>II - responsável técnico: Norisvaldo César Bressanim, oftalmologista, CRM 12295;</p><p>III - membro: Rafael Himauari, oftalmologista, CRM 26089.</p></td></tr></table>
+I - Nº do SNT: 1 11 99 PR 21
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 03 PR 05</p></td></tr><tr><td><p>II - responsável técnico: Masayassu Itikawa, oftalmologista, CRM 12936;</p></td></tr><tr><td><p>III - membro: Paulo Yoshio Takeuti, oftalmologista, CRM 15274;</p></td></tr><tr><td><p>IV - membro: Simone Tiemi Yabiku, oftalmologista, CRM 21721;</p></td></tr><tr><td><p>V - membro: Keiti Fernando Shirasu, oftalmologista, CRM 22464;</p></td></tr><tr><td><p>VI - membro: Ana Paula Calil Guermandi, oftalmologista, CRM 27844;</p></td></tr><tr><td><p>VII - membro: Alessander Tieo Tsuneto, oftalmologista, CRM 33494.</p></td></tr></table>
+II - responsável técnico: Norisvaldo César Bressanim, oftalmologista, CRM 12295;
+
+III - membro: Rafael Himauari, oftalmologista, CRM 26089.
+
+I - Nº do SNT: 1 11 03 PR 05
+
+II - responsável técnico: Masayassu Itikawa, oftalmologista, CRM 12936;
+
+III - membro: Paulo Yoshio Takeuti, oftalmologista, CRM 15274;
+
+IV - membro: Simone Tiemi Yabiku, oftalmologista, CRM 21721;
+
+V - membro: Keiti Fernando Shirasu, oftalmologista, CRM 22464;
+
+VI - membro: Ana Paula Calil Guermandi, oftalmologista, CRM 27844;
+
+VII - membro: Alessander Tieo Tsuneto, oftalmologista, CRM 33494.
 
 **Art. 3°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -61,7 +61,16 @@ CONVÊNIO
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>NCM</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>8474.20.90</p> </td> <td> <p>Britador cônico OMNI CRUSHING OC1350</p> </td> </tr><tr><td> <p>8474.20.90</p> </td> <td> <p>Peneira vibratória inclinada/horizontal</p> </td> </tr><tr><td> <p>8474.20.90</p> </td> <td> <p>Peneira vibratória inclinada/horizontal (calha)</p> </td> </tr><tr><td> <p>8429.51.99</p> </td> <td> <p>Escavadeira com potência Líquida no volante de até 268 HP</p> </td> </tr><tr><td> <p>8429.51.19</p> </td> <td> <p>Carregadeira marca Volvo L90</p> </td> </tr><tr><td> <p>8502.13.19</p> </td> <td> <p>Grupo gerador elétrico com potência nominal de 500 Kva</p> </td> </tr><tr><td> <p>8502.11.10</p> </td> <td> <p>Grupo gerador elétrico com potência nominal de 40 Kva</p> </td> </tr><tr><td> <p>8494.90.00</p> </td> <td> <p>Parte e peças para britadores</p> </td> </tr></tbody></table>
+| NCM | DESCRIÇÃO |
+| --- | --- |
+| 8474.20.90 | Britador cônico OMNI CRUSHING OC1350 |
+| 8474.20.90 | Peneira vibratória inclinada/horizontal |
+| 8474.20.90 | Peneira vibratória inclinada/horizontal (calha) |
+| 8429.51.99 | Escavadeira com potência Líquida no volante de até 268 HP |
+| 8429.51.19 | Carregadeira marca Volvo L90 |
+| 8502.13.19 | Grupo gerador elétrico com potência nominal de 500 Kva |
+| 8502.11.10 | Grupo gerador elétrico com potência nominal de 40 Kva |
+| 8494.90.00 | Parte e peças para britadores |
 
 RETIFICAÇÃO
 

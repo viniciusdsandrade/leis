@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40927/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40927/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40927"
-sha256_texto: "3c39cc6441b15011637e93f18664f876ae72fbcd2b50795929545dce0181da06"
+sha256_texto: "a6e8dbee3cf56677aea9da2269b8991aacd9c784faefdb90c01b85058dc28029"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 24, de 5 de abril de 2013
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOINVILLE, nno uso da competência co
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Nº PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>ADRIANE ALVES MACHADO </p>    </td>    <td>    <p>088.292.479-60 </p>    </td>    <td>    <p>10920.720802/2013-34 </p>    </td>   </tr>   <tr>    <td>    <p>DIEGO ALVES DE ASSIS </p>    </td>    <td>    <p>081.350.089-37 </p>    </td>    <td>    <p>10920.720801/2013-90</p>    </td>   </tr>   <tr>    <td>    <p>JOÃO CLAUDIO ALVES DA SILVA </p>    </td>    <td>    <p>147.241.598-12 </p>    </td>    <td>    <p>10920.720990/2013-09 </p>    </td>   </tr>   <tr>    <td>    <p>JULYAN ALVES DE CASTRO SANTOS </p>    </td>    <td>    <p>041.103.179-16 </p>    </td>    <td>    <p>10920.720859/2013-33 </p>    </td>   </tr>   <tr>    <td>    <p>ROSEMARY DE AGUIAR QUARESMA DA SILVA </p>    </td>    <td>    <p>248.247.528-76 </p>    </td>    <td>    <p>10920.720991/2013-45 </p>    </td>   </tr>  </table>
+| NOME | CPF | Nº PROCESSO |
+| --- | --- | --- |
+| ADRIANE ALVES MACHADO | 088.292.479-60 | 10920.720802/2013-34 |
+| DIEGO ALVES DE ASSIS | 081.350.089-37 | 10920.720801/2013-90 |
+| JOÃO CLAUDIO ALVES DA SILVA | 147.241.598-12 | 10920.720990/2013-09 |
+| JULYAN ALVES DE CASTRO SANTOS | 041.103.179-16 | 10920.720859/2013-33 |
+| ROSEMARY DE AGUIAR QUARESMA DA SILVA | 248.247.528-76 | 10920.720991/2013-45 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

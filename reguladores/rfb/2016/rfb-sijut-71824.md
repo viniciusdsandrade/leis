@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71824/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71824/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71824"
-sha256_texto: "70a62a7d53ba4ebad5c1b533e494df22268c56b2ee23ff14ff0771f3c9c8cae7"
+sha256_texto: "9dcebee339c0c937baf9b4468af8387b406acc02aebb3416308f545f78060ba5"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 33, de 26 de fevereiro de 2016
@@ -25,7 +25,11 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL, EM FORTALEZA-CE, no uso das atr
 
 NULA a inscrição no Cadastro Nacional de Pessoas Jurídicas do Ministério da Fazenda CNPJ, conforme relação abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME  			DO MEI</p>  		</td>  		<td>  			<p>Nº  			CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13553.720047/2015-73</p>  		</td>  		<td>  			<p>MILTON  			DE JESUS SILVA   			</p>  		</td>  		<td>  			<p>14.421.823/0001-03</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10380.722884/2015-78</p>  		</td>  		<td>  			<p>ALLAN  			CERUTI</p>  		</td>  		<td>  			<p>16.815.009/0001-90</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10380.725442/2015-83</p>  		</td>  		<td>  			<p>MARIA  			ELISABETH GOMES DE LIMA</p>  		</td>  		<td>  			<p>19.190.884/0001-12</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME DO MEI | Nº CNPJ |
+| --- | --- | --- |
+| 13553.720047/2015-73 | MILTON DE JESUS SILVA | 14.421.823/0001-03 |
+| 10380.722884/2015-78 | ALLAN CERUTI | 16.815.009/0001-90 |
+| 10380.725442/2015-83 | MARIA ELISABETH GOMES DE LIMA | 19.190.884/0001-12 |
 
 Haja vista ter sido constatado vício no ato cadastral das supracitadas pessoas jurídicas.
 

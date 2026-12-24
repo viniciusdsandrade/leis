@@ -25,7 +25,15 @@ A SECRETÁRIA DE EDUCAÇÃO CONTINUADA, ALFABETIZAÇÃO DE JOVENS E ADULTOS, DIV
 
 **Art. 2º.** A tabela abaixo consolida a lista de Entes Executores que tiveram seus Termos de Adesão aprovados via Sistema Integrado de Monitoramento, Execução e Controle - SIMEC e autoriza a utilização dos saldos remanescentes do Programa Brasil Alfabetizado em conta dessas entidades:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Entidade Responsável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Iramaia</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Municipal de Educação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Balsas</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Municipal de Educação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Feira Nova do Maranhão</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Municipal de Educação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Morros</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Municipal de Educação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Paraibano</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Municipal de Educação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>São Félix de Balsas</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Municipal de Educação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>São Francisco do Maranhão</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Municipal de Educação</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Entidade Responsável |
+| --- | --- | --- |
+| BA | Iramaia | Secretaria Municipal de Educação |
+| MA | Balsas | Secretaria Municipal de Educação |
+| MA | Feira Nova do Maranhão | Secretaria Municipal de Educação |
+| MA | Morros | Secretaria Municipal de Educação |
+| MA | Paraibano | Secretaria Municipal de Educação |
+| MA | São Félix de Balsas | Secretaria Municipal de Educação |
+| MA | São Francisco do Maranhão | Secretaria Municipal de Educação |
 
 **Parágrafo único.** O Ente Executor que permaneça inadimplente na prestação de contas de ciclos anteriores do Programa Brasil Alfabetizado até a data da publicação desta portaria estará impedido de executar o Programa Brasil Alfabetizado - Saldos Remanescentes 2024 e será obrigado a realizar a devolução dos recursos, nos termos do Art. 7º da Resolução nº 1, de 31 de janeiro de 2024.
 

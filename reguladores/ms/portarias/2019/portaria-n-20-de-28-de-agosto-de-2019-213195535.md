@@ -35,4 +35,6 @@ ERNO HARZHEIM
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.142604/2019-71</p></td><td><p>ADISMARY CEBALLOS INFANTE</p></td><td><p>2700405</p></td><td><p>AL</p></td><td><p>DELMIRO GOUVEIA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.142604/2019-71 | ADISMARY CEBALLOS INFANTE | 2700405 | AL | DELMIRO GOUVEIA |

@@ -25,7 +25,10 @@ CONSIDERANDO a decisão tomada pelo XVII Plenário, em sua 26ª Reunião Plenár
 
 **Art. 1º** - Aprovar a Previsão Orçamentária do Conselho Regional de Psicologia da 6ª Região para o ano de 2019 em REAIS (R$), como segue:
 
-<table><tr></tr><tr><td><p>Receitas Correntes</p></td><td><p>67.248.851,57</p></td><td><p>Despesas Correntes</p></td><td><p>40.121.909,62</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>15.219.010,00</p></td><td><p>Despesas de Capital</p></td><td><p>42.345.951,95</p></td></tr><tr><td><p>TOTAL DA RECEITA</p></td><td><p>82.467.861,57</p></td><td><p>TOTAL DA DESPESA</p></td><td><p>82.467.861,57</p></td></tr></table>
+| Receitas Correntes | 67.248.851,57 | Despesas Correntes | 40.121.909,62 |
+| --- | --- | --- | --- |
+| Receitas de Capital | 15.219.010,00 | Despesas de Capital | 42.345.951,95 |
+| TOTAL DA RECEITA | 82.467.861,57 | TOTAL DA DESPESA | 82.467.861,57 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

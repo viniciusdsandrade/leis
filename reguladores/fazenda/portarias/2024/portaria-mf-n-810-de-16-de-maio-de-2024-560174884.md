@@ -31,7 +31,16 @@ FERNANDO HADDAD
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovação</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente e Mudança do Clima</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>47.504</p></td>      <td rowspan="1" colspan="1"><p>47.504</p></td>      <td rowspan="1" colspan="1"><p>47.504</p></td>      <td rowspan="1" colspan="1"><p>47.504</p></td>      <td rowspan="1" colspan="1"><p>47.504</p></td>      <td rowspan="1" colspan="1"><p>47.504</p></td>      <td rowspan="1" colspan="1"><p>47.504</p></td>      <td rowspan="1" colspan="1"><p>107.504</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>24000 Ministério da Ciência, Tecnologia e Inovação</td><td>35.000</td><td>35.000</td><td>35.000</td><td>35.000</td><td>35.000</td><td>35.000</td><td>35.000</td><td>35.000</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>11.000</td><td>11.000</td><td>11.000</td><td>11.000</td><td>11.000</td><td>11.000</td><td>11.000</td><td>11.000</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>60.000</td></tr>
+<tr><td>44000 Ministério do Meio Ambiente e Mudança do Clima</td><td>1.504</td><td>1.504</td><td>1.504</td><td>1.504</td><td>1.504</td><td>1.504</td><td>1.504</td><td>1.504</td></tr>
+<tr><td>Total</td><td>47.504</td><td>47.504</td><td>47.504</td><td>47.504</td><td>47.504</td><td>47.504</td><td>47.504</td><td>107.504</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -45,7 +54,22 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000 Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>600.000</p></td>      <td rowspan="1" colspan="1"><p>600.000</p></td>      <td rowspan="1" colspan="1"><p>600.000</p></td>      <td rowspan="1" colspan="1"><p>600.000</p></td>      <td rowspan="1" colspan="1"><p>600.000</p></td>      <td rowspan="1" colspan="1"><p>400.000</p></td>      <td rowspan="1" colspan="1"><p>200.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28000 Ministério do Desenvolvimento, Indústria, Comércio e Serviços</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33000 Ministério da Previdência Social</p></td>      <td rowspan="1" colspan="1"><p>27.000</p></td>      <td rowspan="1" colspan="1"><p>27.000</p></td>      <td rowspan="1" colspan="1"><p>27.000</p></td>      <td rowspan="1" colspan="1"><p>27.000</p></td>      <td rowspan="1" colspan="1"><p>27.000</p></td>      <td rowspan="1" colspan="1"><p>26.000</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>      <td rowspan="1" colspan="1"><p>24.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35000 Ministério das Relações Exteriores</p></td>      <td rowspan="1" colspan="1"><p>56.763</p></td>      <td rowspan="1" colspan="1"><p>56.763</p></td>      <td rowspan="1" colspan="1"><p>56.763</p></td>      <td rowspan="1" colspan="1"><p>56.763</p></td>      <td rowspan="1" colspan="1"><p>56.763</p></td>      <td rowspan="1" colspan="1"><p>56.763</p></td>      <td rowspan="1" colspan="1"><p>28.382</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>980.000</p></td>      <td rowspan="1" colspan="1"><p>980.000</p></td>      <td rowspan="1" colspan="1"><p>980.000</p></td>      <td rowspan="1" colspan="1"><p>980.000</p></td>      <td rowspan="1" colspan="1"><p>980.000</p></td>      <td rowspan="1" colspan="1"><p>980.000</p></td>      <td rowspan="1" colspan="1"><p>980.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40000 Ministério do Trabalho e Emprego</p></td>      <td rowspan="1" colspan="1"><p>32.000</p></td>      <td rowspan="1" colspan="1"><p>32.000</p></td>      <td rowspan="1" colspan="1"><p>32.000</p></td>      <td rowspan="1" colspan="1"><p>32.000</p></td>      <td rowspan="1" colspan="1"><p>32.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60000 Gabinete da Vice-Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68213 Agência Nacional de Aviação Civil*</p></td>      <td rowspan="1" colspan="1"><p>1.400</p></td>      <td rowspan="1" colspan="1"><p>1.400</p></td>      <td rowspan="1" colspan="1"><p>1.400</p></td>      <td rowspan="1" colspan="1"><p>1.400</p></td>      <td rowspan="1" colspan="1"><p>1.400</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83000 Banco Central do Brasil**</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.754.413</p></td>      <td rowspan="1" colspan="1"><p>1.754.413</p></td>      <td rowspan="1" colspan="1"><p>1.754.413</p></td>      <td rowspan="1" colspan="1"><p>1.754.413</p></td>      <td rowspan="1" colspan="1"><p>1.754.413</p></td>      <td rowspan="1" colspan="1"><p>1.520.713</p></td>      <td rowspan="1" colspan="1"><p>1.290.932</p></td>      <td rowspan="1" colspan="1"><p>56.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>26000 Ministério da Educação</td><td>600.000</td><td>600.000</td><td>600.000</td><td>600.000</td><td>600.000</td><td>400.000</td><td>200.000</td><td>-</td></tr>
+<tr><td>28000 Ministério do Desenvolvimento, Indústria, Comércio e Serviços</td><td>25.000</td><td>25.000</td><td>25.000</td><td>25.000</td><td>25.000</td><td>25.000</td><td>25.000</td><td>-</td></tr>
+<tr><td>33000 Ministério da Previdência Social</td><td>27.000</td><td>27.000</td><td>27.000</td><td>27.000</td><td>27.000</td><td>26.000</td><td>25.000</td><td>24.000</td></tr>
+<tr><td>35000 Ministério das Relações Exteriores</td><td>56.763</td><td>56.763</td><td>56.763</td><td>56.763</td><td>56.763</td><td>56.763</td><td>28.382</td><td>-</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>980.000</td><td>980.000</td><td>980.000</td><td>980.000</td><td>980.000</td><td>980.000</td><td>980.000</td><td>-</td></tr>
+<tr><td>40000 Ministério do Trabalho e Emprego</td><td>32.000</td><td>32.000</td><td>32.000</td><td>32.000</td><td>32.000</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>30.000</td><td>30.000</td><td>30.000</td><td>30.000</td><td>30.000</td><td>30.000</td><td>30.000</td><td>30.000</td></tr>
+<tr><td>60000 Gabinete da Vice-Presidência da República</td><td>250</td><td>250</td><td>250</td><td>250</td><td>250</td><td>250</td><td>250</td><td>-</td></tr>
+<tr><td>68213 Agência Nacional de Aviação Civil*</td><td>1.400</td><td>1.400</td><td>1.400</td><td>1.400</td><td>1.400</td><td>700</td><td>300</td><td>-</td></tr>
+<tr><td>83000 Banco Central do Brasil**</td><td>2.000</td><td>2.000</td><td>2.000</td><td>2.000</td><td>2.000</td><td>2.000</td><td>2.000</td><td>2.000</td></tr>
+<tr><td>Total</td><td>1.754.413</td><td>1.754.413</td><td>1.754.413</td><td>1.754.413</td><td>1.754.413</td><td>1.520.713</td><td>1.290.932</td><td>56.000</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -55,13 +79,20 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 4\. Exclui despesas ressalvadas nos termos do § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e do § 18, do art. 71 da Lei nº 14.791/2023.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>(*)</p></td>      <td rowspan="1" colspan="1"><p>Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(**)</p></td>      <td rowspan="1" colspan="1"><p>Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 6º da Lei Complementar nº 179, de 24 de fevereiro de 2021.</p></td>     </tr>    </tbody>   </table>
+| (\*) | Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019. |
+| --- | --- |
+| (\*\*) | Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 6º da Lei Complementar nº 179, de 24 de fevereiro de 2021. |
 
 ## ANEXO III
 
 Acréscimo ao Anexo II-A do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NÃO SUJEITAS AOS LIMITES DA LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023, RESSALVADAS NOS TERMOS DA LEI Nº 14.791, DE 29 DE DEZEMBRO DE 2023, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente e Mudança do Clima</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>44000 Ministério do Meio Ambiente e Mudança do Clima</td><td>300</td><td>300</td><td>300</td><td>300</td><td>300</td><td>300</td><td>300</td><td>-</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024, não sujeitas aos limites individualizados de que tratam os Incisos I a IX do § 2º do art. 3º, e art. 13 da Lei Complementar nº 200, de 30 de agosto de 2023, e ressalvadas nos termos da Lei nº 14.791/2023, art. 71, § 18, inciso III.
 
@@ -73,7 +104,12 @@ Acréscimo ao Anexo II-A do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VAL
 
 Acréscimo ao Anexo II-B do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, SUJEITAS AOS LIMITES DA LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023, RESSALVADAS NOS TERMOS DA LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente e Mudança do Clima</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>      <td rowspan="1" colspan="1"><p>1.504</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>44000 Ministério do Meio Ambiente e Mudança do Clima</td><td>1.504</td><td>1.504</td><td>1.504</td><td>1.504</td><td>1.504</td><td>1.504</td><td>1.504</td><td>1.504</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar, não sujeitas às limitações de empenho de que tratam § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e os incisos I e II do § 18, do art. 71 da Lei nº 14.791/2023.
 
@@ -83,7 +119,12 @@ Acréscimo ao Anexo II-B do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VAL
 
 ## ANEXO V — Acréscimo ao Anexo II-C do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS DO PAC (RP3), NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>175.000</p></td>      <td rowspan="1" colspan="1"><p>175.000</p></td>      <td rowspan="1" colspan="1"><p>175.000</p></td>      <td rowspan="1" colspan="1"><p>175.000</p></td>      <td rowspan="1" colspan="1"><p>175.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>175.000</td><td>175.000</td><td>175.000</td><td>175.000</td><td>175.000</td><td>60.000</td><td>30.000</td><td>-</td></tr>
+</table>
 
 1\. Pagamentos do PAC (IRP3) relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -93,7 +134,15 @@ Acréscimo ao Anexo II-B do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VAL
 
 ## ANEXO VI — Redução no Anexo III do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33000 Ministério da Previdência Social</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>24.000</p></td>      <td rowspan="1" colspan="1"><p>24.000</p></td>      <td rowspan="1" colspan="1"><p>24.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83000 Banco Central do Brasil*</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>34.000</p></td>      <td rowspan="1" colspan="1"><p>54.000</p></td>      <td rowspan="1" colspan="1"><p>56.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>33000 Ministério da Previdência Social</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>24.000</td><td>24.000</td><td>24.000</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>10.000</td><td>30.000</td><td>30.000</td></tr>
+<tr><td>83000 Banco Central do Brasil*</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2.000</td></tr>
+<tr><td>Total</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>34.000</td><td>54.000</td><td>56.000</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -103,11 +152,22 @@ Acréscimo ao Anexo II-B do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VAL
 
 4\. Exclui despesas ressalvadas nos termos do § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e do § 18, do art. 71 da Lei nº 14.791/2023.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>(*)</p></td>      <td rowspan="1" colspan="1"><p>Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 6º da Lei Complementar nº 179, de 24 de fevereiro de 2021.</p></td>     </tr>    </tbody>   </table>
+| (\*) | Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 6º da Lei Complementar nº 179, de 24 de fevereiro de 2021. |
+| --- | --- |
 
 ## ANEXO VII — Acréscimo ao Anexo III do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovação</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>      <td rowspan="1" colspan="1"><p>35.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32265 Agência Nacional do Petróleo, Gás Natural e Biocombustíveis *</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>      <td rowspan="1" colspan="1"><p>750</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33000 Ministério da Previdência Social</p></td>      <td rowspan="1" colspan="1"><p>13.000</p></td>      <td rowspan="1" colspan="1"><p>13.000</p></td>      <td rowspan="1" colspan="1"><p>13.000</p></td>      <td rowspan="1" colspan="1"><p>13.000</p></td>      <td rowspan="1" colspan="1"><p>13.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68213 Agência Nacional de Aviação Civil*</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>112.500</p></td>      <td rowspan="1" colspan="1"><p>112.500</p></td>      <td rowspan="1" colspan="1"><p>112.500</p></td>      <td rowspan="1" colspan="1"><p>112.500</p></td>      <td rowspan="1" colspan="1"><p>112.500</p></td>      <td rowspan="1" colspan="1"><p>95.750</p></td>      <td rowspan="1" colspan="1"><p>95.000</p></td>      <td rowspan="1" colspan="1"><p>95.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>24000 Ministério da Ciência, Tecnologia e Inovação</td><td>35.000</td><td>35.000</td><td>35.000</td><td>35.000</td><td>35.000</td><td>35.000</td><td>35.000</td><td>35.000</td></tr>
+<tr><td>32265 Agência Nacional do Petróleo, Gás Natural e Biocombustíveis *</td><td>1.500</td><td>1.500</td><td>1.500</td><td>1.500</td><td>1.500</td><td>750</td><td>-</td><td>-</td></tr>
+<tr><td>33000 Ministério da Previdência Social</td><td>13.000</td><td>13.000</td><td>13.000</td><td>13.000</td><td>13.000</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>60.000</td><td>60.000</td><td>60.000</td><td>60.000</td><td>60.000</td><td>60.000</td><td>60.000</td><td>60.000</td></tr>
+<tr><td>68213 Agência Nacional de Aviação Civil*</td><td>3.000</td><td>3.000</td><td>3.000</td><td>3.000</td><td>3.000</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Total</td><td>112.500</td><td>112.500</td><td>112.500</td><td>112.500</td><td>112.500</td><td>95.750</td><td>95.000</td><td>95.000</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -117,13 +177,21 @@ Acréscimo ao Anexo II-B do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VAL
 
 4\. Exclui despesas ressalvadas nos termos do § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e do § 18, do art. 71 da Lei nº 14.791/2023.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>(*)</p></td>      <td rowspan="1" colspan="1"><p>Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019.</p></td>     </tr>    </tbody>   </table>
+| (\*) | Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019. |
+| --- | --- |
 
 ## ANEXO VIII
 
 Acréscimo ao Anexo III-A do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NÃO SUJEITAS AOS LIMITES DA LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023, RESSALVADAS NOS TERMOS DA LEI Nº 14.791, DE 29 DE DEZEMBRO DE 2023, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28000 Ministério do Desenvolvimento, Indústria, Comércio e Serviços</p></td>      <td rowspan="1" colspan="1"><p>13.815</p></td>      <td rowspan="1" colspan="1"><p>13.815</p></td>      <td rowspan="1" colspan="1"><p>13.815</p></td>      <td rowspan="1" colspan="1"><p>13.815</p></td>      <td rowspan="1" colspan="1"><p>13.815</p></td>      <td rowspan="1" colspan="1"><p>13.815</p></td>      <td rowspan="1" colspan="1"><p>13.815</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente e Mudança do Clima</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>13.840</p></td>      <td rowspan="1" colspan="1"><p>13.840</p></td>      <td rowspan="1" colspan="1"><p>13.840</p></td>      <td rowspan="1" colspan="1"><p>13.840</p></td>      <td rowspan="1" colspan="1"><p>13.840</p></td>      <td rowspan="1" colspan="1"><p>13.832</p></td>      <td rowspan="1" colspan="1"><p>13.824</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>28000 Ministério do Desenvolvimento, Indústria, Comércio e Serviços</td><td>13.815</td><td>13.815</td><td>13.815</td><td>13.815</td><td>13.815</td><td>13.815</td><td>13.815</td><td>-</td></tr>
+<tr><td>44000 Ministério do Meio Ambiente e Mudança do Clima</td><td>25</td><td>25</td><td>25</td><td>25</td><td>25</td><td>17</td><td>9</td><td>-</td></tr>
+<tr><td>Total</td><td>13.840</td><td>13.840</td><td>13.840</td><td>13.840</td><td>13.840</td><td>13.832</td><td>13.824</td><td>-</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024, não sujeitas aos limites individualizados de que tratam os Incisos I a IX do § 2º do art. 3º, e art. 13 da Lei Complementar nº 200, de 30 de agosto de 2023, e ressalvadas nos termos da Lei nº 14.791/2023, art. 71, § 18, inciso III.
 
@@ -135,7 +203,12 @@ Acréscimo ao Anexo III-A do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VA
 
 Acréscimo ao Anexo III-B do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, SUJEITAS AOS LIMITES DA LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023, RESSALVADAS NOS TERMOS DA LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>      <td rowspan="1" colspan="1"><p>11.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>11.000</td><td>11.000</td><td>11.000</td><td>11.000</td><td>11.000</td><td>11.000</td><td>11.000</td><td>11.000</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar, não sujeitas às limitações de empenho de que tratam o § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e os incisos I e II do § 18, do art. 71 da Lei nº 14.791/2023.
 
@@ -147,7 +220,12 @@ Acréscimo ao Anexo III-B do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VA
 
 Redução no Anexo III-C do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - ANEXO III-C - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS DO PAC (RP3), NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>120.000</p></td>      <td rowspan="1" colspan="1"><p>120.000</p></td>      <td rowspan="1" colspan="1"><p>120.000</p></td>      <td rowspan="1" colspan="1"><p>120.000</p></td>      <td rowspan="1" colspan="1"><p>120.000</p></td>      <td rowspan="1" colspan="1"><p>120.000</p></td>      <td rowspan="1" colspan="1"><p>120.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>120.000</td><td>120.000</td><td>120.000</td><td>120.000</td><td>120.000</td><td>120.000</td><td>120.000</td><td>-</td></tr>
+</table>
 
 1\. Pagamentos do PAC (RP3) relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -161,7 +239,12 @@ RP8).
 
 Acréscimo ao Anexo VI do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - CRONOGRAMA DE PAGAMENTO DAS DESPESAS PRIMÁRIAS OBRIGATÓRIAS SUJEITAS A CONTROLE DE FLUXO, DE QUE TRATA O ANEXO X, NAS FONTES TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83000 Banco Central do Brasil*</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>4.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>83000 Banco Central do Brasil*</td><td>5.000</td><td>5.000</td><td>5.000</td><td>5.000</td><td>5.000</td><td>5.000</td><td>4.000</td><td>-</td></tr>
+</table>
 
 1\. Relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -169,13 +252,19 @@ Acréscimo ao Anexo VI do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - CRONO
 
 3\. As despesas obrigatórias com controle de fluxo são as constantes da Seção I do Anexo III da LDO 2024 que estejam listadas no Anexo X.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>(*)</p></td>      <td rowspan="1" colspan="1"><p>Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 6º da Lei Complementar nº 179, de 24 de fevereiro de 2021.</p></td>     </tr>    </tbody>   </table>
+| (\*) | Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 6º da Lei Complementar nº 179, de 24 de fevereiro de 2021. |
+| --- | --- |
 
 ## ANEXO XII
 
 Redução no Anexo VII do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - CRONOGRAMA DE PAGAMENTO DAS DESPESAS PRIMÁRIAS OBRIGATÓRIAS SUJEITAS A CONTROLE DE FLUXO, DE QUE TRATA O ANEXO X, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>80.000</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>80.000</td><td>20.000</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+</table>
 
 1\. Relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 

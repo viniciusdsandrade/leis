@@ -37,7 +37,9 @@ Considerando a correspondente avaliação pela Secretaria Especial de Saúde Ind
 
 **Art. 1º** Fica habilitado ao recebimento do Incentivo de Atenção Especializada aos Povos Indígenas (IAE/PI), conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>PA</p></td><td><p>150730</p></td><td><p>São Felix do Xingú</p></td><td><p>Laboratório Regional de Prótese Dentária</p></td><td><p>6727506</p></td><td><p>Municipal</p></td><td><p>81.04 - IAE - PI</p></td><td><p>54.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150730 | São Felix do Xingú | Laboratório Regional de Prótese Dentária | 6727506 | Municipal | 81.04 - IAE - PI | 54.000,00 |
 
 **Art. 2º** Fica estabelecido recurso financeiro do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 54.000,00 (cinquenta e quatro mil reais), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado do Pará e Município de São Felix do Xingu.
 

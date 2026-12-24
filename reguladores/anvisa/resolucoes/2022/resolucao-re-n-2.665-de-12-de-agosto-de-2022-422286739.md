@@ -29,7 +29,11 @@ considerando a Resolução-RE n° 392, de 20 de fevereiro de 2018; resolve:
 
 **Art. 1º** Fica reconhecido pela Agência Nacional de Vigilância Sanitária (Anvisa), para realização de Auditorias Regulatórias em estabelecimentos fabris de produtos para saúde, o seguinte Organismo Auditor:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nome do Organismo Auditor</strong>: SGS United Kingdom Ltd.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rossmore Industrial Estate, Inward Way Ellesmere Port, CH65 3EN, Reino Unido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº do Processo SEI</strong>: 25351.920873/2022-03</p><p></p></td>     </tr>    </tbody>   </table>
+**Nome do Organismo Auditor**: SGS United Kingdom Ltd.
+
+Rossmore Industrial Estate, Inward Way Ellesmere Port, CH65 3EN, Reino Unido
+
+**Nº do Processo SEI**: 25351.920873/2022-03
 
 **Art. 2°** O Organismo Auditor reconhecido deve assegurar livre acesso aos técnicos da Anvisa às suas dependências, documentos e registros para realização de avaliações, quando assim for necessário, para averiguar a devida observância aos requisitos regulatórios aplicáveis ao escopo de sua atuação.
 

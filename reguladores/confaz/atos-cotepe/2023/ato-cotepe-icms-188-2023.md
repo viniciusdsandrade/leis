@@ -26,7 +26,9 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>39.18</p> </td> <td> <p>SubGT Contencioso Administrativo do IBS</p> </td> <td> <p>Debater, promover estudos e propor anteprojeto de lei complementar para disciplinar o contencioso administrativo do IBS, bem como quanto à forma de uniformização e padronização da jurisprudência administrativa.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 39.18 | SubGT Contencioso Administrativo do IBS | Debater, promover estudos e propor anteprojeto de lei complementar para disciplinar o contencioso administrativo do IBS, bem como quanto à forma de uniformização e padronização da jurisprudência administrativa. |
 
 ”.
 
@@ -34,7 +36,9 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 "
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>39.21</p> </td> <td> <p>SubGT Obrigações Acessórias</p> </td> <td> <p>Debater, promover estudos e propor anteprojeto de lei complementar referente a obrigações acessórias do IBS, especialmente documentos fiscais, inclusive diretrizes para obrigações acessórias. Harmonização com a CBS.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 39.21 | SubGT Obrigações Acessórias | Debater, promover estudos e propor anteprojeto de lei complementar referente a obrigações acessórias do IBS, especialmente documentos fiscais, inclusive diretrizes para obrigações acessórias. Harmonização com a CBS. |
 
 ".
 

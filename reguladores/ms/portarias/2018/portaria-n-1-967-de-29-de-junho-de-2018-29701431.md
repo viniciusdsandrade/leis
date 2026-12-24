@@ -39,4 +39,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Programa UPA 24h</p></td><td><p>Categoria</p></td><td><p>Porte</p></td><td><p>Proposta</p></td><td><p>NUP-SEI</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor da Proposta</p></td><td><p>Valor Repassado</p></td></tr><tr><td><p>PA</p></td><td><p>Monte Alegre</p></td><td><p>2011 PAC2</p></td><td><p>Nova</p></td><td><p>I</p></td><td><p>04838.496000/1100-01</p></td><td><p>25000.061726/ 2011-19</p><p></p></td><td><p>PT 1.725/GM/MS</p><p>DOU 29/07/2011</p></td><td><p>R$ 1.400.000,00</p></td><td><p>R$ 1.050.000,00</p></td></tr></table>
+| UF | Município | Programa UPA 24h | Categoria | Porte | Proposta | NUP-SEI | Portaria de Habilitação | Valor da Proposta | Valor Repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | Monte Alegre | 2011 PAC2 | Nova | I | 04838.496000/1100-01 | 25000.061726/ 2011-19 | PT 1.725/GM/MS<br>DOU 29/07/2011 | R$ 1.400.000,00 | R$ 1.050.000,00 |

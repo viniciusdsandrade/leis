@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49904/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49904/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49904"
-sha256_texto: "94e67909916cb0076b7555eb67ee1bfaed3fdff8bf7addd43534e880bd162d92"
+sha256_texto: "b783473770355ce01cf2104b545297c50c89a2bd771b629379ed818ebf00fca8"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 23, de 10 de fevereiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em vista a 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por incidência na hipótese prevista nos incisos I, II e XI do art.5º da Lei 9.964/2000,combinados com o art. 15, incisos II e XI do Decreto nº 3.434/2000; a pessoa jurídica relacionada no quadro abaixo. Parágrafo Único - A exclusão de que trata este artigo produzirá efeitos a partir do mês seguinte à ciência deste ato, de acordo com § 2º, art.5º da Lei 9964/2000.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DATA DE EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>53.622.395/0001-20 </p>    </td>    <td>    <p>LEITÃO &amp; TERRASSI LTDA - ME</p>    </td>    <td>    <p>19651.720.006/2014-74 </p>    </td>    <td>    <p>Parágrafo Único </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 53.622.395/0001-20 | LEITÃO &amp; TERRASSI LTDA - ME | 19651.720.006/2014-74 | Parágrafo Único |
 
 **Art. 2º** É facultado ao sujeito passivo, no prazo de 15 (quinze) dias, contados da data da publicação desta portaria, apresentar recurso administrativo dirigido ao Delegado da Receita Federal do Brasil em Ribeirão Preto, na Av. Doutor Francisco Junqueira, 2625, Jardim Macedo, Ribeirão Preto/SP.
 

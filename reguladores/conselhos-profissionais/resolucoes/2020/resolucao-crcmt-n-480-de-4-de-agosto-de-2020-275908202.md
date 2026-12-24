@@ -33,11 +33,29 @@ CONSIDERANDO a adequação do Plano de Trabalho para o exercício de 2020, em co
 
 **Art.1º** Aprovar a abertura de Crédito Adicional Suplementar ao orçamento do Conselho Regional de Contabilidade de Mato Grosso para o exercício financeiro de 2020, no valor de R$ 655.000,00 (seiscentos e cinquenta e cinco mil reais), nas seguintes dotações:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>6.3.2</p></td><td rowspan="1" colspan="1"><p>DESPESAS DE CAPITAL</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>655.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.2.1</p></td><td rowspan="1" colspan="1"><p>Investimentos</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"><p>655.000,00</p></td><td rowspan="1" colspan="1"><p></p></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.2.1.01</p></td><td rowspan="1" colspan="1"><p>Obras, Instalações e Reformas</p></td><td rowspan="1" colspan="1"><p>66.000,00</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.2.1.01.01</p></td><td rowspan="1" colspan="1"><p>Obras, Instalações e Reformas</p></td><td rowspan="1" colspan="1"><p>66.000,00</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.2.1.01.01.002</p></td><td rowspan="1" colspan="1"><p>Reformas</p></td><td rowspan="1" colspan="1"><p>66.000,00</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.2.1.03</p></td><td rowspan="1" colspan="1"><p>Equip. e Materiais Permanentes</p></td><td rowspan="1" colspan="1"><p>589.000,00</p></td><td rowspan="1" colspan="1"><p></p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.2.1.03.01</p></td><td rowspan="1" colspan="1"><p>Equip. e Materiais Permanentes</p></td><td rowspan="1" colspan="1"><p>589.000,00</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.2.1.03.01.001</p></td><td rowspan="1" colspan="1"><p>Móveis e Utensílios de Escritórios</p></td><td rowspan="1" colspan="1"><p>12.000,00</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.2.1.03.01.002</p></td><td rowspan="1" colspan="1"><p>Máquinas e Equipamentos</p></td><td rowspan="1" colspan="1"><p>195.000,00</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td><td rowspan="1" colspan="1"><p>Equip. de Processam. de Dados</p></td><td rowspan="1" colspan="1"><p>382.000,00</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>TOTAL</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>655.000,00</p></td></tr></table>
+| 6.3.2 | DESPESAS DE CAPITAL |  |  | 655.000,00 |
+| --- | --- | --- | --- | --- |
+| 6.3.2.1 | Investimentos |  | 655.000,00 |  |
+| 6.3.2.1.01 | Obras, Instalações e Reformas | 66.000,00 |  |  |
+| 6.3.2.1.01.01 | Obras, Instalações e Reformas | 66.000,00 |  |  |
+| 6.3.2.1.01.01.002 | Reformas | 66.000,00 |  |  |
+| 6.3.2.1.03 | Equip. e Materiais Permanentes | 589.000,00 |  |  |
+| 6.3.2.1.03.01 | Equip. e Materiais Permanentes | 589.000,00 |  |  |
+| 6.3.2.1.03.01.001 | Móveis e Utensílios de Escritórios | 12.000,00 |  |  |
+| 6.3.2.1.03.01.002 | Máquinas e Equipamentos | 195.000,00 |  |  |
+| 6.3.2.1.03.01.006 | Equip. de Processam. de Dados | 382.000,00 |  |  |
+| TOTAL |  |  |  | 655.000,00 |
 
 **Parágrafo único.** Os recursos utilizados para abertura do crédito será oriundo do superávit financeiro apurado no exercício anterior, em conformidade com o item I do § 1º, art. 43 da Lei nº 4.320/1964, conforme evidenciado no quadro abaixo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="2"><p>SUPERÁVIT FINANCEIRO</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>6.2.3.1</p></td><td rowspan="1" colspan="1"><p>PREVISÃO ADICIONAL</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>655.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td><td rowspan="1" colspan="1"><p>SUPERÁVIT FINANCEIRO</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>655.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>TOTAL</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>655.000,00</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SUPERÁVIT FINANCEIRO</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>6.2.3.1</td><td>PREVISÃO ADICIONAL</td><td></td><td>655.000,00</td></tr>
+<tr><td>6.2.3.1.01.01.001</td><td>SUPERÁVIT FINANCEIRO</td><td></td><td>655.000,00</td></tr>
+<tr><td>TOTAL</td><td></td><td></td><td>655.000,00</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor nesta data.
 

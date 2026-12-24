@@ -51,4 +51,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>RS</p></td><td><p>Caxias do Sul</p></td><td><p>430510</p></td><td><p>7492359</p></td><td><p>18800</p></td><td><p>Opção VIII</p></td><td><p>82.03</p></td><td><p>25000.103324/2018-67</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | CÓD | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Caxias do Sul | 430510 | 7492359 | 18800 | Opção VIII | 82.03 | 25000.103324/2018-67 | R$ 3.000.000,00 | Municipal |

@@ -39,7 +39,10 @@ III – os itens XIII e XVI do Anexo Único:
 
 “
 
-<table><tbody><tr><td> <p><strong>Item</strong></p> </td> <td> <p><strong>Descrição</strong></p> </td> <td> <p><strong>Código</strong></p> </td> </tr><tr><td> <p>XIII</p> </td> <td> <p>Contraceptivos (dispositivos intrauterinos - DIU) – neutra</p> </td> <td> <p>3926.90.90</p> <p>9018.90.99</p> </td> </tr><tr><td> <p>XVI</p> </td> <td> <p> Fraldas</p> </td> <td> <p>9619.00.00</p> </td> </tr></tbody></table>
+| **Item** | **Descrição** | **Código** |
+| --- | --- | --- |
+| XIII | Contraceptivos (dispositivos intrauterinos - DIU) – neutra | 3926.90.90<br>9018.90.99 |
+| XVI | Fraldas | 9619.00.00 |
 
 “.
 
@@ -53,7 +56,11 @@ II – os itens XVIII a XX ao Anexo Único:
 
 “
 
-<table><tbody><tr><td> <p><strong>Item</strong></p> </td> <td> <p><strong>Descrição</strong></p> </td> <td> <p><strong>Código</strong></p> </td> </tr><tr><td> <p>XVIII</p> </td> <td> <p>Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas – Lista Positiva</p> </td> <td> <p>3005.10.10</p> </td> </tr><tr><td> <p>XIX</p> </td> <td> <p>Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas – Lista Negativa</p> </td> <td> <p>3005.10.10</p> </td> </tr><tr><td> <p>XX</p> </td> <td> <p>Luvas cirúrgicas e luvas de procedimento - neutra</p> </td> <td> <p>4015.11.00<br> 4015.19.00</p> </td> </tr></tbody></table>
+| **Item** | **Descrição** | **Código** |
+| --- | --- | --- |
+| XVIII | Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas – Lista Positiva | 3005.10.10 |
+| XIX | Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas – Lista Negativa | 3005.10.10 |
+| XX | Luvas cirúrgicas e luvas de procedimento - neutra | 4015.11.00<br>4015.19.00 |
 
 .”.
 

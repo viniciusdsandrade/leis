@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Município de Piaçabuçu/AL na P
 
 **Art. 1º** Fica habilitado o Centro de Atenção Psicossocial - CAPS I no Município a seguir descrito, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>AL</p></td><td><p>270680</p></td><td><p>PIAÇABUÇU</p></td><td><p>CENTRO INTEGRADO DE SAUDE MENTAL DR ERNANI MACHADO CALUMBY</p></td><td><p>7948212</p></td><td><p>MUNICIPAL</p></td><td><p>11706</p></td><td><p>CAPS I</p></td><td><p>06.16 - CAPS I</p></td><td><p>339.660,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | 270680 | PIAÇABUÇU | CENTRO INTEGRADO DE SAUDE MENTAL DR ERNANI MACHADO CALUMBY | 7948212 | MUNICIPAL | 11706 | CAPS I | 06.16 - CAPS I | 339.660,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 339.660,00 (trezentos e trinta e nove mil e seiscentos e sessenta reais), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado de Alagoas e Município de Piaçabuçu.
 

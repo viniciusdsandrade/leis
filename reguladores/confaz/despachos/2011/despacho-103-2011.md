@@ -23,6 +23,10 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 103 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que está habilitado a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) oseguinte estabelecimento:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>   </tr><tr><td>     <p>      TOP LINE COMPUTADORES LTDA     </p>    </td>    <td>     <p>      13.285.346/0001-25     </p>    </td>    <td>     <p>      Rua Barbosa Lima, 249/LJ - Centro     </p>     <p>      Juiz de Fora - MG     </p>     <p>      CEP: 36.010-050     </p>    </td>   </tr><tr><td>     <p>      N &amp; C INFORMÁTICA LTDA     </p>    </td>    <td>     <p>      05.080.938/0001-82     </p>    </td>    <td>     <p>      Avenida Anápolis, Qd. 24-A, Lt 12,     </p>     <p>                          Sala 02  Vila Brasília     </p>     <p>      Aparecida de Goiânia - GO     </p>     <p>      CEP: 74.911-360     </p>    </td>   </tr><tr><td>     <p>      IAN FURTADO DE MENEZES NETO 88857760197     </p>    </td>    <td>     <p>      12.138.427/0001-30     </p>    </td>    <td>     <p>      Rua Padre Cícero 430, Barra Nova     </p>     <p>      Marechal Deodoro - AL     </p>     <p>      CEP: 57.160-000     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| TOP LINE COMPUTADORES LTDA | 13.285.346/0001-25 | Rua Barbosa Lima, 249/LJ - Centro<br>Juiz de Fora - MG<br>CEP: 36.010-050 |
+| N &amp; C INFORMÁTICA LTDA | 05.080.938/0001-82 | Avenida Anápolis, Qd. 24-A, Lt 12,<br>Sala 02 Vila Brasília<br>Aparecida de Goiânia - GO<br>CEP: 74.911-360 |
+| IAN FURTADO DE MENEZES NETO 88857760197 | 12.138.427/0001-30 | Rua Padre Cícero 430, Barra Nova<br>Marechal Deodoro - AL<br>CEP: 57.160-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -57,4 +57,7 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>ES</p></td><td><p>VITORIA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE VITORIA</p></td><td><p>14792165000119004</p></td><td><p>28990022</p></td><td><p>218.000,00</p></td><td><p>218.000,00</p></td><td><p>10301201520YL3273</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>218.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ES | VITORIA | FUNDO MUNICIPAL DE SAUDE DE VITORIA | 14792165000119004 | 28990022 | 218.000,00 | 218.000,00 | 10301201520YL3273 |
+| TOTAL | 1 PROPOSTAS |  | 218.000,00 |  |  |  |  |

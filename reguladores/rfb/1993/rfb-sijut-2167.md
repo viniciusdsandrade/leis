@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2167/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2167/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2167"
-sha256_texto: "35944a2071a88c23d502bc649027c56d184b1ff13d7b39ff675d503c443abe1b"
+sha256_texto: "08e48db0cee5262fd5f9fc20f19786ad8af1ce658b141579e5254daa3de02f95"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 64, de 20 de maio de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 21, 24, 25 e 26 de 
 
 DIAS Cr$ 21/05/93 23.054,31 24/05/93 23.339,25 25/05/93 23.627,71 26/05/93 23.919,74
 
-<table>          <tbody>            <tr>              <td>                              DIAS                Cr$                            21/05/93            23.054,31                            24/05/93            23.339,25                            25/05/93            23.627,71                            26/05/93            23.919,74              </td>            </tr>          </tbody>        </table>
+DIAS Cr$ 21/05/93 23.054,31 24/05/93 23.339,25 25/05/93 23.627,71 26/05/93 23.919,74
 
 PEDRO LUIZ CESAR GONÇALVES BEZERRA

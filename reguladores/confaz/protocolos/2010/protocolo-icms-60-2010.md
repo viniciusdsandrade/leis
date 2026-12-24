@@ -27,6 +27,7 @@ P R O T O C O L O
 
 **Cláusula primeira** O item 2 do Anexo I do Protocolo ICMS 35/05 , de 30 de setembro de 2005, passa a vigorar com a seguinte redação:
 
-<table><tr><td>     <p>      2     </p>    </td>    <td>     <p>      FIBRI CELULOSE S/A     </p>    </td>    <td>     <p>      60.643.228/0471-95     </p>    </td>    <td>     <p>      080.441.26-2     </p>    </td>    <td>     <p>      ES     </p>    </td>   </tr></table>
+| 2 | FIBRI CELULOSE S/A | 60.643.228/0471-95 | 080.441.26-2 | ES |
+| --- | --- | --- | --- | --- |
 
 **Cláusula segunda** Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União.

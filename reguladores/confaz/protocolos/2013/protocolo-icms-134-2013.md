@@ -88,10 +88,24 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 59/14, efeitos a partir da d
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Descrição das Mercadorias</p> </td> <td> <p>NCM</p> </td> <td> <p>MVA - ST <br> (%)</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado</p> </td> <td> <p>92.01</p> </td> <td> <p>42,68</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Outros instrumentos musicais de cordas (por exemplo: guitarras (violões), violinos, harpas)</p> </td> <td> <p>92.02</p> </td> <td> <p>62,67</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Outros instrumentos musicais de sopro (por exemplo: clarinetes, trompetes, gaitas de foles)</p> </td> <td> <p>92.05</p> </td> <td> <p>60,72</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Instrumentos musicais de percussão (por exemplo: tambores, caixas, xilofones, pratos, castanholas, maracás)</p> </td> <td> <p>9206.00.00</p> </td> <td> <p>58,08</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Instrumentos musicais cujo som é produzido ou deva ser amplificado por meios elétricos (por exemplo: órgãos, guitarras, acordeões)</p> </td> <td> <p>92.07</p> </td> <td> <p>60,23</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Partes (mecanismos de caixas de música, por exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os tipos.</p> </td> <td> <p>92.09</p> </td> <td> <p>63,17</p> </td> </tr></tbody></table>
+| Item | Descrição das Mercadorias | NCM | MVA - ST<br>(%) |
+| --- | --- | --- | --- |
+| 1 | Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado | 92.01 | 42,68 |
+| 2 | Outros instrumentos musicais de cordas (por exemplo: guitarras (violões), violinos, harpas) | 92.02 | 62,67 |
+| 3 | Outros instrumentos musicais de sopro (por exemplo: clarinetes, trompetes, gaitas de foles) | 92.05 | 60,72 |
+| 4 | Instrumentos musicais de percussão (por exemplo: tambores, caixas, xilofones, pratos, castanholas, maracás) | 9206.00.00 | 58,08 |
+| 5 | Instrumentos musicais cujo som é produzido ou deva ser amplificado por meios elétricos (por exemplo: órgãos, guitarras, acordeões) | 92.07 | 60,23 |
+| 6 | Partes (mecanismos de caixas de música, por exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os tipos. | 92.09 | 63,17 |
 
 Redação original em vigor na data e forma prevista em Decreto do Poder Executivo.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> ITEM </p> </td> <td> <p> CÓDIGO NCM/SH </p> </td> <td> <p> DESCRIÇÃO </p> </td> <td> <p> MVA-ST </p> </td> </tr><tr><td> <p> 1 </p> </td> <td> <p> 92.01 </p> </td> <td> <p> Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado </p> <p>   </p> </td> <td> <p> 46,64   </p> </td> </tr><tr><td> <p> 2 </p> </td> <td> <p> 92.02 </p> </td> <td> <p> Outros instrumentos musicais de cordas (por exemplo: guitarras (violões), violinos, harpas) </p> <p>   </p> </td> <td> <p> 67,87 </p> </td> </tr><tr><td> <p> 3 </p> </td> <td> <p> 92.05 </p> </td> <td> <p> Outros instrumentos musicais de sopro (por exemplo: clarinetes, trompetes, gaitas de foles) </p> <p>   </p> </td> <td> <p> 67,49 </p> </td> </tr><tr><td> <p> 4 </p> </td> <td> <p> 9206.00.00 </p> </td> <td> <p> Instrumentos musicais de percussão (por exemplo: tambores, caixas, xilofones, pratos, castanholas, maracás) </p> </td> <td> <p> 59,19 </p> </td> </tr><tr><td> <p> 5 </p> </td> <td> <p> 92.07 </p> </td> <td> <p> Instrumentos musicais cujo som é produzido ou deva ser amplificado por meios elétricos (por exemplo: órgãos, guitarras, acordeões) </p> </td> <td> <p> 63,80 </p> </td> </tr><tr><td> <p> 6 </p> </td> <td> <p> 92.09 </p> </td> <td> <p> Partes (mecanismos de caixas de música, por exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os tipos. </p> </td> <td> <p> 65,91 </p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO | MVA-ST |
+| --- | --- | --- | --- |
+| 1 | 92.01 | Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado | 46,64 |
+| 2 | 92.02 | Outros instrumentos musicais de cordas (por exemplo: guitarras (violões), violinos, harpas) | 67,87 |
+| 3 | 92.05 | Outros instrumentos musicais de sopro (por exemplo: clarinetes, trompetes, gaitas de foles) | 67,49 |
+| 4 | 9206.00.00 | Instrumentos musicais de percussão (por exemplo: tambores, caixas, xilofones, pratos, castanholas, maracás) | 59,19 |
+| 5 | 92.07 | Instrumentos musicais cujo som é produzido ou deva ser amplificado por meios elétricos (por exemplo: órgãos, guitarras, acordeões) | 63,80 |
+| 6 | 92.09 | Partes (mecanismos de caixas de música, por exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os tipos. | 65,91 |

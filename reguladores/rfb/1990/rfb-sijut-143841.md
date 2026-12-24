@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143841
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143841/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143841"
-sha256_texto: "9e31a66155b427b76ef97eabaca4b9d8ab8a7d5bbbb146b3e37175fedc7387ab"
+sha256_texto: "29cba8fd4abe06dc6f11e8e4e7e5258fcfdcbf9e1981463ffac0757a6eab3e3e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 85, de 25 de maio de 1990
@@ -25,7 +25,36 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 01 a 28 de maio de 1990, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>01.05.90</p>    </td>    <td>    <p>41,7340</p>    </td>   </tr>   <tr>    <td>    <p>02.05.90</p>    </td>    <td>    <p>41,7340</p>    </td>   </tr>   <tr>    <td>    <p>03.05.90</p>    </td>    <td>    <p>41,7493</p>    </td>   </tr>   <tr>    <td>    <p>04.05.90</p>    </td>    <td>    <p>41,7647</p>    </td>   </tr>   <tr>    <td>    <p>05.05.90</p>    </td>    <td>    <p>41,7800</p>    </td>   </tr>   <tr>    <td>    <p>06.05.90</p>    </td>    <td>    <p>41,7800</p>    </td>   </tr>   <tr>    <td>    <p>07.05.90</p>    </td>    <td>    <p>41,7800</p>    </td>   </tr>   <tr>    <td>    <p>08.05.90</p>    </td>    <td>    <p>41,7953</p>    </td>   </tr>   <tr>    <td>    <p>09.05.90</p>    </td>    <td>    <p>41,8106</p>    </td>   </tr>   <tr>    <td>    <p>10.05.90</p>    </td>    <td>    <p>41,8260</p>    </td>   </tr>   <tr>    <td>    <p>11.05.90</p>    </td>    <td>    <p>41,8413</p>    </td>   </tr>   <tr>    <td>    <p>12.05.90</p>    </td>    <td>    <p>41,8894</p>    </td>   </tr>   <tr>    <td>    <p>13.05.90</p>    </td>    <td>    <p>41,8894</p>    </td>   </tr>   <tr>    <td>    <p>14.05.90</p>    </td>    <td>    <p>41,8894</p>    </td>   </tr>   <tr>    <td>    <p>15.05.90</p>    </td>    <td>    <p>41,9376</p>    </td>   </tr>   <tr>    <td>    <p>16.05.90</p>    </td>    <td>    <p>41,9858</p>    </td>   </tr>   <tr>    <td>    <p>17.05.90</p>    </td>    <td>    <p>42,0512</p>    </td>   </tr>   <tr>    <td>    <p>18.05.90</p>    </td>    <td>    <p>42,1353</p>    </td>   </tr>   <tr>    <td>    <p>19.05.90</p>    </td>    <td>    <p>42,2196</p>    </td>   </tr>   <tr>    <td>    <p>20.05.90</p>    </td>    <td>    <p>42,2196</p>    </td>   </tr>   <tr>    <td>    <p>21.05.90</p>    </td>    <td>    <p>42,2196</p>    </td>   </tr>   <tr>    <td>    <p>22.05.90</p>    </td>    <td>    <p>42,3041</p>    </td>   </tr>   <tr>    <td>    <p>23.05.90</p>    </td>    <td>    <p>42,3888</p>    </td>   </tr>   <tr>    <td>    <p>24.05.90</p>    </td>    <td>    <p>42,4736</p>    </td>   </tr>   <tr>    <td>    <p>25.05.90</p>    </td>    <td>    <p>42,5586</p>    </td>   </tr>   <tr>    <td>    <p>26.05.90</p>    </td>    <td>    <p>42,6437</p>    </td>   </tr>   <tr>    <td>    <p>27.05.90</p>    </td>    <td>    <p>42,6437</p>    </td>   </tr>   <tr>    <td>    <p>28.05.90</p>    </td>    <td>    <p>45,6437</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 01.05.90 | 41,7340 |
+| 02.05.90 | 41,7340 |
+| 03.05.90 | 41,7493 |
+| 04.05.90 | 41,7647 |
+| 05.05.90 | 41,7800 |
+| 06.05.90 | 41,7800 |
+| 07.05.90 | 41,7800 |
+| 08.05.90 | 41,7953 |
+| 09.05.90 | 41,8106 |
+| 10.05.90 | 41,8260 |
+| 11.05.90 | 41,8413 |
+| 12.05.90 | 41,8894 |
+| 13.05.90 | 41,8894 |
+| 14.05.90 | 41,8894 |
+| 15.05.90 | 41,9376 |
+| 16.05.90 | 41,9858 |
+| 17.05.90 | 42,0512 |
+| 18.05.90 | 42,1353 |
+| 19.05.90 | 42,2196 |
+| 20.05.90 | 42,2196 |
+| 21.05.90 | 42,2196 |
+| 22.05.90 | 42,3041 |
+| 23.05.90 | 42,3888 |
+| 24.05.90 | 42,4736 |
+| 25.05.90 | 42,5586 |
+| 26.05.90 | 42,6437 |
+| 27.05.90 | 42,6437 |
+| 28.05.90 | 45,6437 |
 
 SANDRO MARTINS SILVA
 

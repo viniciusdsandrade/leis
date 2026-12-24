@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48311/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48311/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48311"
-sha256_texto: "7c7fd6f577d3d0b55b268372b5778ad940fcbe36a03e5e742b12cbe11cd0b1c3"
+sha256_texto: "98784f15d0d3ea8631b3fd3a48b987a20cf3c0006511131c6be987a955e837b6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAB nº 1, de 3 de dezembro de 2013
@@ -25,7 +25,10 @@ O Inspetor da Receita Federal do Brasil em Cabedelo - PB, no uso da competência
 
 **Art. 1º** - Nos termos do que dispõem o caput e § 1º do artigo 810 do Regulamento Aduaneiro, fica(m) inscrito(s) no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, o(s) interessado(s) abaixo identificado(s):
 
-<table>   <tr>    <td>    <p>Nº Inscrição </p>    </td>    <td>    <p>Nome do Interessado </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>4.A.0589 </p>    </td>    <td>    <p>Adriano Gonçalves Carvalho    de Oliveira </p>    </td>    <td>    <p>042.575.414-66 </p>    </td>   </tr>   <tr>    <td>    <p>4.A.0590 </p>    </td>    <td>    <p>Victor Manuel Raposo Barros </p>    </td>    <td>    <p>082.731.454-09 </p>    </td>   </tr>  </table>
+| Nº Inscrição | Nome do Interessado | CPF |
+| --- | --- | --- |
+| 4.A.0589 | Adriano Gonçalves Carvalho de Oliveira | 042.575.414-66 |
+| 4.A.0590 | Victor Manuel Raposo Barros | 082.731.454-09 |
 
 **Art. 2º** - Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

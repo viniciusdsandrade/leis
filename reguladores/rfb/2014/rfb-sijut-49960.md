@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49960/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49960/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49960"
-sha256_texto: "461647def3c3fc3236aa6b7a37832f762c47490facb61976442241b65a533eca"
+sha256_texto: "e1ce9862a7b9784bfc4bdf9834993ed0ecb4a9505926443cb4f3b46abd401064"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 22, de 12 de fevereiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 69.900 (sessenta e nove mil e novecentos) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>69.900</p>    </td>    <td>    <p>11.650</p>    </td>    <td>    <p>Black    &amp; White</p>    </td>    <td>    <p>Uísque    escocês, em caixas de 6 garrafas de 1000 ml 40 GL idade até 8 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 69.900 | 11.650 | Black &amp; White | Uísque escocês, em caixas de 6 garrafas de 1000 ml 40 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

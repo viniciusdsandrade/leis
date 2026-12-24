@@ -31,4 +31,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 SELEÇÃO NOVO PAC - MOBILIDADE URBANA EIXO RENOVAÇÃO DE FROTA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porto Alegre</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Companhia Carris Porto Alegrense</p></td>      <td rowspan="1" colspan="1"><p>Aquisção de Ônibus para Transporte Público Coletivo Urbano</p></td>      <td rowspan="1" colspan="1"><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td>      <td rowspan="1" colspan="1"><p>R$ 39.729.000,00</p></td>     </tr>    </tbody>   </table>
+| Municípios | UF | Empresa | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- |
+| Porto Alegre | RS | Companhia Carris Porto Alegrense | Aquisção de Ônibus para Transporte Público Coletivo Urbano | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 39.729.000,00 |

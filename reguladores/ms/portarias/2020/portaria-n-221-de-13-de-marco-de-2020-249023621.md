@@ -35,7 +35,9 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 21 18 SP 14</p></td></tr><tr><td><p>III - membro: Fernanda Maria Santos, hematologista, CRM 105793;</p></td></tr></table>
+Nº do SNT 1 21 18 SP 14
+
+III - membro: Fernanda Maria Santos, hematologista, CRM 105793;
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada no art. 8º da Portaria nº 368/SAS/MS, de 28 de março de 2018, publicada no Diário Oficial da União nº 63, de 3 de abril de 2018, Seção 1, página 53 e 54, os membros a seguir:
 
@@ -47,7 +49,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 21 18 SP 09</p></td></tr><tr><td><p>III - membro: Adriana Marques Damasco Penna, hematologista, CRM 120037;</p></td></tr><tr><td><p>IV - membro: Fábio do Nascimento Brito, hematologista, CRM 158764;</p></td></tr><tr><td><p>V - membro: Patrícia de Paulo Giacon Radtke, hematologista, CRM 125651;</p></td></tr><tr><td><p>VI - membro: Walter Moisés Tobias Braga, hematologista, CRM 114081;</p></td></tr></table>
+Nº do SNT 1 21 18 SP 09
+
+III - membro: Adriana Marques Damasco Penna, hematologista, CRM 120037;
+
+IV - membro: Fábio do Nascimento Brito, hematologista, CRM 158764;
+
+V - membro: Patrícia de Paulo Giacon Radtke, hematologista, CRM 125651;
+
+VI - membro: Walter Moisés Tobias Braga, hematologista, CRM 114081;
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada no art. 6º da Portaria nº 912/SAS/MS, de 21 de junho de 2018, publicada no Diário Oficial da União nº 128, de 5 de julho de 2018, Seção 1, página 62 e 63, os membros a seguir:
 
@@ -55,7 +65,13 @@ CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 04 PE 08</p></td></tr><tr><td><p>XVII - membro: Marcela Valença de Oliveira Cavalcanti, oftalmologista, CRM 23990;</p></td></tr><tr><td><p>XVIII - membro: Natália Regnis Leite Ramalho, oftalmologista, CRM 20800;</p></td></tr><tr><td><p>XIX - membro: Wanessa Michelle Paes Pinto, oftalmologista, CRM 22919.</p></td></tr></table>
+Nº do SNT 1 11 04 PE 08
+
+XVII - membro: Marcela Valença de Oliveira Cavalcanti, oftalmologista, CRM 23990;
+
+XVIII - membro: Natália Regnis Leite Ramalho, oftalmologista, CRM 20800;
+
+XIX - membro: Wanessa Michelle Paes Pinto, oftalmologista, CRM 22919.
 
 **Art. 4º** Ficam incluídos na equipe de transplante habilitada no art. 4º da Portaria nº 1.158/SAES/MS, de 7 de outubro de 2019, publicada no Diário Oficial da União nº 197, de 10 de outubro de 2019, Seção 1, páginas 108 e 109, os membros a seguir:
 
@@ -63,7 +79,11 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 12 19 SC 06</p></td></tr><tr><td><p>VI - membro: Richard Prazeres Canella, ortopedista e traumatologista, CRM 8375;</p></td></tr><tr><td><p>VII - membro: Cesar Antonio de Quadros Martins, ortopedista e traumatologista, CRM 20789.</p></td></tr></table>
+Nº do SNT 1 12 19 SC 06
+
+VI - membro: Richard Prazeres Canella, ortopedista e traumatologista, CRM 8375;
+
+VII - membro: Cesar Antonio de Quadros Martins, ortopedista e traumatologista, CRM 20789.
 
 **Art. 5º** Ficam incluídos na equipe de transplante habilitada no art. 14 da Portaria nº 214/SAS/MS, de 16 de fevereiro de 2018, publicada no Diário Oficial da União nº 35, de 21 de fevereiro de 2018, Seção 1, páginas 36 e 37, os membros a seguir:
 
@@ -71,7 +91,13 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 03 SP 57</p></td></tr><tr><td><p>XII - membro: Cassio Luis Zanettini Riccetto, urologista, CRM 66552;</p></td></tr><tr><td><p>XIII - membro: Pedro Dametto Neto, urologista, CRM 88000;</p></td></tr><tr><td><p>XIV - membro: Wilmar Azal Neto, urologista, CRM 135243.</p></td></tr></table>
+Nº do SNT 1 01 03 SP 57
+
+XII - membro: Cassio Luis Zanettini Riccetto, urologista, CRM 66552;
+
+XIII - membro: Pedro Dametto Neto, urologista, CRM 88000;
+
+XIV - membro: Wilmar Azal Neto, urologista, CRM 135243.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

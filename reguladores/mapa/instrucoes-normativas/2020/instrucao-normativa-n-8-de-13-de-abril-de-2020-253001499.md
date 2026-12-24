@@ -41,17 +41,30 @@ III - "O envio foi tratado com (especificar: produto, dose ou concentração, te
 
 1.Tratamento de imersão para o controle do ácaro*Rhizoglyphus robini*em bulbos de lírios.
 
-<table><tr></tr><tr><td><p>ngrediente ativo</p></td><td><p>Dose (%)</p></td><td><p>Tempo (minutos)</p></td></tr><tr><td><p>Abamectina</p></td><td><p>0,2</p></td><td><p>1,0</p></td></tr></table>
+| ngrediente ativo | Dose (%) | Tempo (minutos) |
+| --- | --- | --- |
+| Abamectina | 0,2 | 1,0 |
 
 2.Tratamentos de fumigação com Brometo de Metila para o controle do ácaro*Rhizoglyphus robini*em bulbos de lírios
 
-<table><tr></tr><tr><td><p>Dose (g/m3)</p></td><td><p>Tempo (horas)</p></td><td><p>Temperatura (ºC)</p></td></tr><tr><td><p>32</p></td><td><p>3,0</p></td><td><p>32,0 a 35,0</p></td></tr><tr><td><p>40</p></td><td><p>3,0</p></td><td><p>26,1 a 31,9</p></td></tr><tr><td><p>48</p></td><td><p>3,0</p></td><td><p>21,0 a 26,0</p></td></tr><tr><td><p>48</p></td><td><p>3,5</p></td><td><p>15,1 a 20,9</p></td></tr><tr><td><p>48</p></td><td><p>4,0</p></td><td><p>10,0 a 15,0</p></td></tr><tr><td><p>48</p></td><td><p>4,5</p></td><td><p>4,5 a 9,9</p></td></tr></table>
+| Dose (g/m3) | Tempo (horas) | Temperatura (ºC) |
+| --- | --- | --- |
+| 32 | 3,0 | 32,0 a 35,0 |
+| 40 | 3,0 | 26,1 a 31,9 |
+| 48 | 3,0 | 21,0 a 26,0 |
+| 48 | 3,5 | 15,1 a 20,9 |
+| 48 | 4,0 | 10,0 a 15,0 |
+| 48 | 4,5 | 4,5 a 9,9 |
 
 ## ANEXO IV
 
 1.Tratamentos de imersão para controle dos nematoides*Ditylenchus destructor*,*Ditylenchus dipsaci*,*Heterodera trifolii*,*Pratylenchus pratensis*,*Globodera pallida*e*Globodera rostochiensis*em bulbos de lírios.
 
-<table><tr></tr><tr><td><p>Ingrediente Ativo</p></td><td><p>Dose (gramas em 100 litros de água</p></td><td><p>Tempo (minutos)</p></td></tr><tr><td><p>Carbofurano</p></td><td><p>77 g/100 L</p></td><td><p>1,0</p></td></tr><tr><td><p>Oxamyl</p></td><td><p>120 g/100 L</p></td><td><p>1,0</p></td></tr><tr><td><p>Fenamifós</p></td><td><p>36 g/100 L</p></td><td><p>1,0</p></td></tr></table>
+| Ingrediente Ativo | Dose (gramas em 100 litros de água | Tempo (minutos) |
+| --- | --- | --- |
+| Carbofurano | 77 g/100 L | 1,0 |
+| Oxamyl | 120 g/100 L | 1,0 |
+| Fenamifós | 36 g/100 L | 1,0 |
 
 **Art. 4º** Esta Instrução Normativa entra em vigor em 4 de maio de 2020.
 

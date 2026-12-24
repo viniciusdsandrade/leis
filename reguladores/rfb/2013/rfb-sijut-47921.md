@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47921/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47921/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47921"
-sha256_texto: "a4618e9d1ce2f92a53b1b7ed685625604b86fb690431ec4655ac4eac84b1f3cb"
+sha256_texto: "ac453cd8d8b2b4438090955a3bcbfa273db6a990834d7110fa7d8b83676cc84f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 245, de 19 de novembro de 2013
@@ -25,6 +25,12 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso
 
 Artigo único. Fica autorizado o fornecimento de 750 selos de controle Vinho Amarelo ao estabelecimento importador Layoanny Importadora Ltda, inscrito no CNPJ sob nº 15.803.934/0001-39 e Registro Especial de Importador nº 10106/417 para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Sociedad Agrícola Santa Elena S.A, Rut 77.348.310-8, Parc.3C, Camino Lo Ovalle km1- Casa Blanca - Chile.
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade </p>    </td>    <td>    <p>Graduação Alcoólica </p>    </td>    <td>    <p>Safra </p>    </td>    <td>    <p>Unidades Importadas </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Fino </p>    </td>    <td>    <p>RE CHARDONNOIR </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>12,5º </p>    </td>    <td>    <p>2011 </p>    </td>    <td>    <p>120 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino </p>    </td>    <td>    <p>RE CABERGNAN </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>14º </p>    </td>    <td>    <p>2008 </p>    </td>    <td>    <p>396 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino </p>    </td>    <td>    <p>RE SYRAGNAN </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>15º </p>    </td>    <td>    <p>2013 </p>    </td>    <td>    <p>96 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino </p>    </td>    <td>    <p>RE SYRANOIR </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>13º </p>    </td>    <td>    <p>2013 </p>    </td>    <td>    <p>96 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino </p>    </td>    <td>    <p>RE NACE </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>15,5º </p>    </td>    <td>    <p>2011 </p>    </td>    <td>    <p>42 </p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Safra | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco Seco Fino | RE CHARDONNOIR | 750 ml | 12,5º | 2011 | 120 |
+| Vinho Tinto Seco Fino | RE CABERGNAN | 750 ml | 14º | 2008 | 396 |
+| Vinho Tinto Seco Fino | RE SYRAGNAN | 750 ml | 15º | 2013 | 96 |
+| Vinho Tinto Seco Fino | RE SYRANOIR | 750 ml | 13º | 2013 | 96 |
+| Vinho Tinto Seco Fino | RE NACE | 750 ml | 15,5º | 2011 | 42 |
 
 VALMOR JOSÉ LAZZARI

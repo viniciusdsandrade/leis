@@ -53,4 +53,6 @@ GILBERTO OCCHI
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>UNIDADE</p></td><td><p>GESTÃO</p></td><td><p>TOTAL DE ADOLESCENTES</p></td><td><p>VALOR MENSAL POR UNIDADE</p></td><td><p>VALOR TOTAL A SER REPASSADO MENSALMENTE</p></td></tr><tr><td><p>CE</p></td><td><p>Iguatu</p></td><td><p>Centro Socioeducativo de semiliberdade Regional de Iguatu</p></td><td><p>Municipal</p></td><td><p>10</p></td><td><p>R$ 3.208,50</p></td><td><p>R$ 3.208,50</p></td></tr></table>
+| UF | MUNICÍPIO | UNIDADE | GESTÃO | TOTAL DE ADOLESCENTES | VALOR MENSAL POR UNIDADE | VALOR TOTAL A SER REPASSADO MENSALMENTE |
+| --- | --- | --- | --- | --- | --- | --- |
+| CE | Iguatu | Centro Socioeducativo de semiliberdade Regional de Iguatu | Municipal | 10 | R$ 3.208,50 | R$ 3.208,50 |

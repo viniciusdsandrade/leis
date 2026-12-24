@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46772/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46772/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46772"
-sha256_texto: "acbcba2a55939b546d657127ac7d012399d2dad9965bbb1654e1d868d4549e0e"
+sha256_texto: "f1c6b0b522c07ff003f7fdf25fa2bac67465161ca7430cc42a1c4c4f376740d2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 24, de 7 de outubro de 2013
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1°** Cancelar no Registro de Ajudantes de Despachante Aduaneiro, em razão de incluir no Registro de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO</p>    </td>    <td>    NOME    </td>    <td>    CPF    </td>    <td>    PROCESSO    </td>   </tr>   <tr>    <td>    <p>9A/06.728</p>    </td>    <td>    <p>RAFAEL CHUAIRY LOPES    DE SIQUEIRA</p>    </td>    <td>    <p>056.901.567-79</p>    </td>    <td>    <p>10909.003120/2008-54</p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 9A/06.728 | RAFAEL CHUAIRY LOPES DE SIQUEIRA | 056.901.567-79 | 10909.003120/2008-54 |
 
 **Art. 2°** Incluir no Registro de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>RAFAEL CHUAIRY LOPES    DE SIQUEIRA</p>    </td>    <td>    <p>056.901.567-79</p>    </td>    <td>    <p>12466.722341/2013-74</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| RAFAEL CHUAIRY LOPES DE SIQUEIRA | 056.901.567-79 | 12466.722341/2013-74 |
 
 **Art. 3º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

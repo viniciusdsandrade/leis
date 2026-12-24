@@ -37,7 +37,15 @@ RIM: 24.08
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 01 19 PE 02</p></td></tr><tr><td><p>I - denominação: Hospital Santa Joana</p></td></tr><tr><td><p>II - CNPJ: 10.839.561/0001-32</p></td></tr><tr><td><p>III - CNES: 2517132</p></td></tr><tr><td><p>IV - endereço: Avenida Joaquim Nabuco, n° 200, Bairro: Graças, Recife/PE, CEP: 52.011-005.</p></td></tr></table>
+Nº do SNT: 2 01 19 PE 02
+
+I - denominação: Hospital Santa Joana
+
+II - CNPJ: 10.839.561/0001-32
+
+III - CNES: 2517132
+
+IV - endereço: Avenida Joaquim Nabuco, n° 200, Bairro: Graças, Recife/PE, CEP: 52.011-005.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de rim ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +55,15 @@ RIM/PÂNCREAS: 24.05
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 31 19 PE 03</p></td></tr><tr><td><p>I - denominação: Hospital Santa Joana</p></td></tr><tr><td><p>II - CNPJ: 10.839.561/0001-32</p></td></tr><tr><td><p>III - CNES: 2517132</p></td></tr><tr><td><p>IV - endereço: Avenida Joaquim Nabuco, n° 200, Bairro: Graças, Recife/PE, CEP: 52.011-005.</p></td></tr></table>
+Nº do SNT: 2 31 19 PE 03
+
+I - denominação: Hospital Santa Joana
+
+II - CNPJ: 10.839.561/0001-32
+
+III - CNES: 2517132
+
+IV - endereço: Avenida Joaquim Nabuco, n° 200, Bairro: Graças, Recife/PE, CEP: 52.011-005.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +71,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 21 19 PR 08</p></td></tr><tr><td><p>I - denominação: Hospital do Câncer de Maringá/ Instituto de Oncologia e Hematologia Maringá LTDA</p></td></tr><tr><td><p>II - CNPJ: 78.189.537/0001-39</p></td></tr><tr><td><p>III - CNES: 2586169</p></td></tr><tr><td><p>IV - endereço: Avenida Dr. Luiz Teixeira Mendes, n° 1763, Bairro: Zona 40, Maringá/PR, CEP: 87.015-000.</p></td></tr></table>
+Nº do SNT: 2 21 19 PR 08
+
+I - denominação: Hospital do Câncer de Maringá/ Instituto de Oncologia e Hematologia Maringá LTDA
+
+II - CNPJ: 78.189.537/0001-39
+
+III - CNES: 2586169
+
+IV - endereço: Avenida Dr. Luiz Teixeira Mendes, n° 1763, Bairro: Zona 40, Maringá/PR, CEP: 87.015-000.
 
 **Art. 4°** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -63,7 +87,35 @@ RIM: 24.08
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 19 PE 03</p></td></tr><tr><td><p>I - responsável técnico: João Marcelo Medeiros de Andrade, nefrologista, CRM 12205;</p></td></tr><tr><td><p>II - membro: Luiz Gonzaga de Negreiros Filho, cirurgião vascular, CRM 1934;</p></td></tr><tr><td><p>III - membro: Amaro Medeiros de Andrade, nefrologista, CRM 4340;</p></td></tr><tr><td><p>IV - membro: Ruy de Lima Cavalcanti Neto, nefrologista, CRM 5973;</p></td></tr><tr><td><p>V - membro: Luisa Queiroga de Oliveira Ferreira, nefrologista, CRM 18763;</p></td></tr><tr><td><p>VI - membro: Cristiano de Souza Leão, cirurgião do aparelho digestivo, CRM 11240;</p></td></tr><tr><td><p>VII - membro: Samuel Alencar Cavalcante, nefrologista, CRM 14286;</p></td></tr><tr><td><p>VIII - membro: Márcia Camara Avelino Lacerda, nefrologista, CRM 19009;</p></td></tr><tr><td><p>IX - membro: Bárbara Souza Luz Pinheiro, nefrologista, CRM 16653;</p></td></tr><tr><td><p>X - membro: Ruben Correa de Oliveira Andrade Filho, nefrologista, CRM 16867;</p></td></tr><tr><td><p>XI - membro: Guilherme Cavalcante Lima, urologista, CRM 12695;</p></td></tr><tr><td><p>XII - membro: Maria Celia Ferreira da Costa, anestesiologista, CRM 9384;</p></td></tr><tr><td><p>XIII - membro: Ana Carolina Sousa Gouveia de Andrade, anestesiologista, CRM 12716;</p></td></tr><tr><td><p>XIV - membro: Roberto Aarão Cohen Foinquinos, urologista, CRM 6229.</p></td></tr></table>
+Nº do SNT: 1 01 19 PE 03
+
+I - responsável técnico: João Marcelo Medeiros de Andrade, nefrologista, CRM 12205;
+
+II - membro: Luiz Gonzaga de Negreiros Filho, cirurgião vascular, CRM 1934;
+
+III - membro: Amaro Medeiros de Andrade, nefrologista, CRM 4340;
+
+IV - membro: Ruy de Lima Cavalcanti Neto, nefrologista, CRM 5973;
+
+V - membro: Luisa Queiroga de Oliveira Ferreira, nefrologista, CRM 18763;
+
+VI - membro: Cristiano de Souza Leão, cirurgião do aparelho digestivo, CRM 11240;
+
+VII - membro: Samuel Alencar Cavalcante, nefrologista, CRM 14286;
+
+VIII - membro: Márcia Camara Avelino Lacerda, nefrologista, CRM 19009;
+
+IX - membro: Bárbara Souza Luz Pinheiro, nefrologista, CRM 16653;
+
+X - membro: Ruben Correa de Oliveira Andrade Filho, nefrologista, CRM 16867;
+
+XI - membro: Guilherme Cavalcante Lima, urologista, CRM 12695;
+
+XII - membro: Maria Celia Ferreira da Costa, anestesiologista, CRM 9384;
+
+XIII - membro: Ana Carolina Sousa Gouveia de Andrade, anestesiologista, CRM 12716;
+
+XIV - membro: Roberto Aarão Cohen Foinquinos, urologista, CRM 6229.
 
 **Art. 5°** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -71,7 +123,37 @@ RIM/PÂNCREAS: 24.05
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 31 19 PE 04</p></td></tr><tr><td><p>I - responsável técnico: Samuel Alencar Cavalcante, nefrologista, CRM 12205;</p></td></tr><tr><td><p>II - membro: Luiz Gonzaga de Negreiros Filho, cirurgião vascular, CRM 1934;</p></td></tr><tr><td><p>III - membro: Amaro Medeiros de Andrade, nefrologista, CRM 4340;</p></td></tr><tr><td><p>IV - membro: Ruy de Lima Cavalcanti Neto, nefrologista, CRM 5973;</p></td></tr><tr><td><p>V - membro: Luisa Queiroga de Oliveira Ferreira, nefrologista, CRM 18763;</p></td></tr><tr><td><p>VI - membro: Cristiano de Souza Leão, cirurgião do aparelho digestivo, CRM 11240;</p></td></tr><tr><td><p>VII - membro: João Marcelo Medeiros de Andrade, nefrologista, CRM 12205;</p></td></tr><tr><td><p>VIII - membro: Márcia Camara Avelino Lacerda, nefrologista, CRM 19009;</p></td></tr><tr><td><p>IX - membro: Bárbara Souza Luz Pinheiro, nefrologista, CRM 16653;</p></td></tr><tr><td><p>X - membro: Ruben Correa de Oliveira Andrade Filho, nefrologista, CRM 16867;</p></td></tr><tr><td><p>XI - membro: Guilherme Cavalcante Lima, urologista, CRM 12695;</p></td></tr><tr><td><p>XII - membro: Maria Celia Ferreira da Costa, anestesiologista, CRM 9384;</p></td></tr><tr><td><p>XIII - membro: Ana Carolina Sousa Gouveia de Andrade, anestesiologista, CRM 12716;</p></td></tr><tr><td><p>XIV - membro: Roberto Aarão Cohen Foinquinos, urologista, CRM 6229.</p></td></tr><tr><td><p>XV - membro: Ana Paula Tavares Cavalcanti de Souza, endocrinologista, CRM 11805.</p></td></tr></table>
+Nº do SNT: 1 31 19 PE 04
+
+I - responsável técnico: Samuel Alencar Cavalcante, nefrologista, CRM 12205;
+
+II - membro: Luiz Gonzaga de Negreiros Filho, cirurgião vascular, CRM 1934;
+
+III - membro: Amaro Medeiros de Andrade, nefrologista, CRM 4340;
+
+IV - membro: Ruy de Lima Cavalcanti Neto, nefrologista, CRM 5973;
+
+V - membro: Luisa Queiroga de Oliveira Ferreira, nefrologista, CRM 18763;
+
+VI - membro: Cristiano de Souza Leão, cirurgião do aparelho digestivo, CRM 11240;
+
+VII - membro: João Marcelo Medeiros de Andrade, nefrologista, CRM 12205;
+
+VIII - membro: Márcia Camara Avelino Lacerda, nefrologista, CRM 19009;
+
+IX - membro: Bárbara Souza Luz Pinheiro, nefrologista, CRM 16653;
+
+X - membro: Ruben Correa de Oliveira Andrade Filho, nefrologista, CRM 16867;
+
+XI - membro: Guilherme Cavalcante Lima, urologista, CRM 12695;
+
+XII - membro: Maria Celia Ferreira da Costa, anestesiologista, CRM 9384;
+
+XIII - membro: Ana Carolina Sousa Gouveia de Andrade, anestesiologista, CRM 12716;
+
+XIV - membro: Roberto Aarão Cohen Foinquinos, urologista, CRM 6229.
+
+XV - membro: Ana Paula Tavares Cavalcanti de Souza, endocrinologista, CRM 11805.
 
 **Art. 6°** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, à equipe de saúde a seguir identificada:
 
@@ -79,7 +161,9 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 21 19 PR 08</p></td></tr><tr><td><p>I - responsável técnico: Thaís Duraes Prioste, hematologista, CRM 25824.</p></td></tr></table>
+Nº do SNT 1 21 19 PR 08
+
+I - responsável técnico: Thaís Duraes Prioste, hematologista, CRM 25824.
 
 **Art. 7°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -87,11 +171,19 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 19 MG 30</p></td></tr><tr><td><p>I - responsável técnico: Reinaldo Oliveira Sieiro, oftalmologista, CRM 13461;</p></td></tr><tr><td><p>II - membro: Gustavo Oliveira Sieiro, oftalmologista, CRM 37974.</p></td></tr></table>
+Nº do SNT 1 11 19 MG 30
+
+I - responsável técnico: Reinaldo Oliveira Sieiro, oftalmologista, CRM 13461;
+
+II - membro: Gustavo Oliveira Sieiro, oftalmologista, CRM 37974.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 19 SP 37</p></td></tr><tr><td><p>I - responsável técnico: Sônia Hae Sun Lee, oftalmologista, CRM 104409;</p></td></tr><tr><td><p>II - membro: Bernardo Kaplan Moscovici, oftalmologista, CRM 120495.</p></td></tr></table>
+Nº do SNT 1 11 19 SP 37
+
+I - responsável técnico: Sônia Hae Sun Lee, oftalmologista, CRM 104409;
+
+II - membro: Bernardo Kaplan Moscovici, oftalmologista, CRM 120495.
 
 **Art. 9º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

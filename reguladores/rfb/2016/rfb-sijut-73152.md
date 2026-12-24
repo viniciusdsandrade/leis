@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73152/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73152/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73152"
-sha256_texto: "991210ab27a99233e09fc1d79dfc812638bca66e0b2de6af5dece72011d32996"
+sha256_texto: "e42ae6411486eff865008ad25cc51c189c19434b7d002f89a4e5c84ae7ea7e73"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 63, de 19 de abril de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ - Incluir no Registro de Ajudante de Despachante Aduaneiro, a segui
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>105.967.027-52</p>  		</td>  		<td>  			<p>ANGELO  			DOS SANTOS AMARAL</p>  		</td>  		<td>  			<p>10074.720149/2016-74</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 105.967.027-52 | ANGELO DOS SANTOS AMARAL | 10074.720149/2016-74 |
 
 Art. 2~~º~~ - Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

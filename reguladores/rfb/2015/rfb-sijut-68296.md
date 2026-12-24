@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68296/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68296/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68296"
-sha256_texto: "de33f289d6c903df70c9499fddab9813aeb5721d26d224875df471b7969d1a68"
+sha256_texto: "a1958c9b38a83020ca30146285e2d9282d380b76c298054ffee4de21fedbedee"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 444, de 2 de outubro de 2015
@@ -39,4 +39,6 @@ ANEXO ÚNICO
 
 Relação de pessoa excluída do Parcelamento Especial (Paes).
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NI</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.875.594/0001-47</p>  		</td>  		<td>  			<p>CLAMARTE  			- COMERCIO DE ALIMENTOS LTDA - EPP</p>  		</td>  	</tr>  </table>
+| NI | NOME |
+| --- | --- |
+| 01.875.594/0001-47 | CLAMARTE - COMERCIO DE ALIMENTOS LTDA - EPP |

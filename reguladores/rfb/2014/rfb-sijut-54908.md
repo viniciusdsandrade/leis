@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54908/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54908/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54908"
-sha256_texto: "6378eed1fafca42de7ca714e27a1cb234de08a203aabba36e5141d44d5a0117e"
+sha256_texto: "031b1a8282f917a2301b26fb716d88e259ea922f4be58f0afbc9aa218961a0a4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 27, de 6 de agosto de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ, no uso das atribuições qu
 
 1\. Incluir no Registro de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALYNE  			RIBEIRO</p>  		</td>  		<td>  			<p>283.442.038-64</p>  		</td>  		<td>  			<p>10314.723686/2014-34</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo nº |
+| --- | --- | --- |
+| ALYNE RIBEIRO | 283.442.038-64 | 10314.723686/2014-34 |
 
 Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

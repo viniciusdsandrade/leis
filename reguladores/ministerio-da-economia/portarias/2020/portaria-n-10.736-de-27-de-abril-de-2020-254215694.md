@@ -41,7 +41,19 @@ PAULO SPENCER UEBEL
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Órgão ou Entidade</p></td><td><p>Unidade</p></td><td><p>Subunidade</p></td><td><p>Atividade</p></td><td><p>Fundamento Legal</p></td><td><p>Vagas</p></td></tr><tr><td><p>ME</p></td><td><p>Secretaria de Previdência (SPREV)</p></td><td><p>Subsecretaria dos Regimes Próprios de Previdência Social (SRPPS)</p></td><td><p>Atividades de Apoio</p></td><td><p>Lei nº 8.745, de 1993 - art. 2º, VI, alíneas i, j e p</p></td><td><p>10</p></td></tr><tr><td></td><td></td><td></td><td><p>Análises</p></td><td></td><td><p>40</p></td></tr><tr><td></td><td></td><td><p>Conselho de Recursos da Previdência Social (CRPS)</p></td><td><p>Atividades de Apoio</p></td><td><p>Lei nº 8.745, de 1993 - art. 2º, VI, alíneas i e p</p></td><td><p>235</p></td></tr><tr><td></td><td></td><td><p>Subsecretaria da Perícia Médica Federal (SPMF)</p></td><td><p>Atividade Geral</p></td><td><p>Lei nº 8.745, de 1993 - art. 2º, VI, alíneas i e p</p></td><td><p>255</p></td></tr><tr><td></td><td></td><td></td><td><p>Perícia Médica</p></td><td></td><td><p>*</p></td></tr><tr><td></td><td><p>Secretaria de Gestão e Desempenho de Pessoal (SGP)</p></td><td><p>Departamento de Centralização de Serviços de Inativos, Pensionistas e Órgãos Extintos (DECIPEX)</p></td><td><p>Análise técnica de processos e solicitações</p></td><td><p>Lei nº 8.745, de 1993 - art. 2º, VI, alínea i</p></td><td><p>180</p></td></tr><tr><td></td><td></td><td></td><td><p>Análise de processos de compensação financeira previdenciária</p></td><td></td><td><p>100</p></td></tr><tr><td></td><td></td><td></td><td><p>Orientação e supervisão do tratamento do acervo funcional e digitalização</p></td><td></td><td><p>10</p></td></tr><tr><td><p>INSS</p></td><td><p>-</p></td><td><p>-</p></td><td><p>Atendimento e serviços administrativos</p></td><td><p>Lei nº 8.745, de 1993 - art. 2º, VI, alínea i e p</p></td><td><p>7.400</p></td></tr><tr><td></td><td></td><td></td><td><p>Concessão e revisão de benefícios/Demandas judiciais</p></td><td></td><td><p>**</p></td></tr><tr><td><p><strong>Total</strong></p></td><td><p>8.230</p></td></tr></table>
+| Órgão ou Entidade | Unidade | Subunidade | Atividade | Fundamento Legal | Vagas |
+| --- | --- | --- | --- | --- | --- |
+| ME | Secretaria de Previdência (SPREV) | Subsecretaria dos Regimes Próprios de Previdência Social (SRPPS) | Atividades de Apoio | Lei nº 8.745, de 1993 - art. 2º, VI, alíneas i, j e p | 10 |
+|  |  |  | Análises |  | 40 |
+|  |  | Conselho de Recursos da Previdência Social (CRPS) | Atividades de Apoio | Lei nº 8.745, de 1993 - art. 2º, VI, alíneas i e p | 235 |
+|  |  | Subsecretaria da Perícia Médica Federal (SPMF) | Atividade Geral | Lei nº 8.745, de 1993 - art. 2º, VI, alíneas i e p | 255 |
+|  |  |  | Perícia Médica |  | \* |
+|  | Secretaria de Gestão e Desempenho de Pessoal (SGP) | Departamento de Centralização de Serviços de Inativos, Pensionistas e Órgãos Extintos (DECIPEX) | Análise técnica de processos e solicitações | Lei nº 8.745, de 1993 - art. 2º, VI, alínea i | 180 |
+|  |  |  | Análise de processos de compensação financeira previdenciária |  | 100 |
+|  |  |  | Orientação e supervisão do tratamento do acervo funcional e digitalização |  | 10 |
+| INSS | - | - | Atendimento e serviços administrativos | Lei nº 8.745, de 1993 - art. 2º, VI, alínea i e p | 7.400 |
+|  |  |  | Concessão e revisão de benefícios/Demandas judiciais |  | \*\* |
+| **Total** | 8.230 |  |  |  |  |
 
 \* observado o limite máximo de gasto de R$ 45.537.600,00 (quarenta e cinco milhões, quinhentos e trinta e sete mil e seiscentos reais) para o exercício de 2020; R$ 91.075.200,00 (noventa e um milhões, setenta e cinco mil e duzentos reais) para o exercício de 2021 e R$ 45.537.600,00 (quarenta e cinco milhões, quinhentos e trinta e sete mil e seiscentos reais) para o exercício de 2022.
 

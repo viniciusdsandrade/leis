@@ -25,6 +25,9 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. FundaçãoInstituto Nacional de Telecomunicações – FINATEL
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Edil  System Ltda       </p><p></p>               </td>    <td>     <p>             04.244.426/0001-41       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número INA0722011, nome: Menuecf, versão:  1.6, código MD-5: fe94d30262f3d2d29d3722bbd5333c42       </p><p></p>               </td>   </tr><tr><td>     <p>             SBF  Comércio de Produtos Esportivos Ltda       </p><p></p>               </td>    <td>     <p>             06.347.409/0001-65       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número INA0672011, nome:                              Sistema de Automação de Lojas, versão:  9.7, código MD-5: 70657f5baaafed37985b2540cfaa4039       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Edil System Ltda | 04.244.426/0001-41 | Laudo de Análise Funcional de PAF-ECF número INA0722011, nome: Menuecf, versão: 1.6, código MD-5: fe94d30262f3d2d29d3722bbd5333c42 |
+| SBF Comércio de Produtos Esportivos Ltda | 06.347.409/0001-65 | Laudo de Análise Funcional de PAF-ECF número INA0672011, nome: Sistema de Automação de Lojas, versão: 9.7, código MD-5: 70657f5baaafed37985b2540cfaa4039 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

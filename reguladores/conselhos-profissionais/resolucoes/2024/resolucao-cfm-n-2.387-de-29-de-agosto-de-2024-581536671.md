@@ -35,7 +35,11 @@ III - AUXÍLIO DE REPRESENTAÇÃO: é a indenização dos custos incorridos para
 
 **Art. 2º** Conselheiros federais efetivos e suplentes, assessores, funcionários e convidados do CFM, quando em viagem nacional, nos moldes do inciso I do art. 1º, desta resolução, farão jus à percepção de diária nos valores demonstrados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Incisos</p></td>      <td rowspan="1" colspan="1"><p>Beneficiários</p></td>      <td rowspan="1" colspan="1"><p>Valores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Conselheiros Federais efetivos e suplentes do CFM</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.427,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Funcionários, assessores e convidados</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.180,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Funcionários, assessores e convidados, quando em viagens acompanhando os Diretores do CFM</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.427,00</p></td>     </tr>    </tbody>   </table>
+| Incisos | Beneficiários | Valores |
+| --- | --- | --- |
+| I | Conselheiros Federais efetivos e suplentes do CFM | R$ 1.427,00 |
+| II | Funcionários, assessores e convidados | R$ 1.180,00 |
+| III | Funcionários, assessores e convidados, quando em viagens acompanhando os Diretores do CFM | R$ 1.427,00 |
 
 Parágrafo Único.
 
@@ -49,7 +53,13 @@ a) Quando o convocado utilizar meio próprio de locomoção, entendendo-se como 
 
 **Art. 4º** Conselheiros federais efetivos e suplentes, assessores, funcionários e convidados do CFM, quando em viagem internacional, nos moldes do inciso I do art. 1º, desta resolução, farão jus à percepção de diária nos valores e localidades demonstrados abaixo:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>LOCALIDADES E VALORES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Incisos</p></td>      <td rowspan="1" colspan="1"><p>Beneficiários</p></td>      <td rowspan="1" colspan="1"><p>África, Ásia, Europa, Oceania e Oriente Médio</p></td>      <td rowspan="1" colspan="1"><p>Inglaterra, Escócia, País de Gales e Irlanda do Norte</p></td>      <td rowspan="1" colspan="1"><p>Demais destinos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Conselheiros Federais efetivos e suplentes do CFM</p></td>      <td rowspan="1" colspan="1"><p>€ 650.00</p></td>      <td rowspan="1" colspan="1"><p>£ 650.00</p></td>      <td rowspan="1" colspan="1"><p>US$ 650.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Funcionários, assessores e convidados</p></td>      <td rowspan="1" colspan="1"><p>€ 540.00</p></td>      <td rowspan="1" colspan="1"><p>£ 540.00</p></td>      <td rowspan="1" colspan="1"><p>US$ 540.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Funcionários, assessores e convidados, quando em viagens acompanhando os Diretores do CFM</p></td>      <td rowspan="1" colspan="1"><p>€ 650.0</p></td>      <td rowspan="1" colspan="1"><p>£ 650.00</p></td>      <td rowspan="1" colspan="1"><p>US$ 650.00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td></td><td colspan="3">LOCALIDADES E VALORES</td></tr>
+<tr><td>Incisos</td><td>Beneficiários</td><td>África, Ásia, Europa, Oceania e Oriente Médio</td><td>Inglaterra, Escócia, País de Gales e Irlanda do Norte</td><td>Demais destinos</td></tr>
+<tr><td>I</td><td>Conselheiros Federais efetivos e suplentes do CFM</td><td>€ 650.00</td><td>£ 650.00</td><td>US$ 650.00</td></tr>
+<tr><td>II</td><td>Funcionários, assessores e convidados</td><td>€ 540.00</td><td>£ 540.00</td><td>US$ 540.00</td></tr>
+<tr><td>III</td><td>Funcionários, assessores e convidados, quando em viagens acompanhando os Diretores do CFM</td><td>€ 650.0</td><td>£ 650.00</td><td>US$ 650.00</td></tr>
+</table>
 
 **Art. 5º** O § 5º do art. 5º da Resolução CFM nº 2.175/2017 passa a vigorar com a seguinte redação:
 

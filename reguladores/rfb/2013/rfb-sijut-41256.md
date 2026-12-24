@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41256/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41256/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41256"
-sha256_texto: "5bf175854e0180f4a586c983095e48188451a5c72e1c4597599a2e721c7279dc"
+sha256_texto: "04e6fd09beee549de699a02101e108a7a8ec3ce953ea9a6e715dd6eab671b3ad"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/GOI nº 1, de 22 de abril de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GOIÂNIA/GO, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme registrado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DATA DE EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>02.331.007/0001-11 </p>    </td>    <td>    <p>CERAMICA MOTA LTDA -EPP </p>    </td>    <td>    <p>10120-723550/2013-11 </p>    </td>    <td>    <p>01/05/2013 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 02.331.007/0001-11 | CERAMICA MOTA LTDA -EPP | 10120-723550/2013-11 | 01/05/2013 |
 
 **Art. 2º** A exclusão deve-se ao fato de que foi caracterizada a incidência na hipótese prevista no art. 5º, II, da Lei nº 9.964, de 2000 (art. 5º, II: inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000). Tal ocorrência consta detalhada na “Representação para Exclusão do Refis” no processo acima discriminado.
 

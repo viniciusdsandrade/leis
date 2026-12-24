@@ -31,4 +31,17 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social</p></td><td><p>CNPJ</p></td><td><p>TAF</p></td><td><p>Número Processo</p></td></tr><tr><td><p>AGUIAR LOCAÇÃO E TURISMO LTDA.</p></td><td><p>07.922.139/0001-31</p></td><td><p>21.7080</p></td><td><p>50500.316166/2019-09</p></td></tr><tr><td><p>BITUR TRANSPORTADORA TURÍSTICA LTDA.</p></td><td><p>00.579.954/0001-09</p></td><td><p>41.0959</p></td><td><p>50500.316169/2019-34</p></td></tr><tr><td><p>CAÇADOR VERDE TURISMO LTDA.</p></td><td><p>92.514.728/0001-50</p></td><td><p>43.1071</p></td><td><p>50500.316167/2019-45</p></td></tr><tr><td><p>COLORTUR - EMPRESA DE TRANSPORTES E TURISMO LTDA. - ME</p></td><td><p>01.467.519/0001-47</p></td><td><p>41.1473</p></td><td><p>50500.316170/2019-69</p></td></tr><tr><td><p>DIRONTUR TRANSPORTE E TURISMO LTDA.</p></td><td><p>03.510.489/0001-30</p></td><td><p>52.2011</p></td><td><p>50500.316165/2019-56</p></td></tr><tr><td><p>DUARTE &amp; REIS LTDA.</p></td><td><p>05.517.535/0001-58</p></td><td><p>31.6539</p></td><td><p>50500.316171/2019-11</p></td></tr><tr><td><p>E &amp; E VIAGENS E TURISMO LTDA. - ME</p></td><td><p>26.702.805/0001-70</p></td><td><p>41.2651</p></td><td><p>50500.316164/2019-10</p></td></tr><tr><td><p>EVETUR - EMPRESA DE VIAGENS E TURISMO LTDA.</p></td><td><p>91.968.834/0001-40</p></td><td><p>43.1531</p></td><td><p>50500.316168/2019-90</p></td></tr><tr><td><p>FKT TRANSPORTE RODOVIÁRIO DE PASSAGEIROS E DE CARGAS EIRELI</p></td><td><p>04.996.887/0001-70</p></td><td><p>42.8439</p></td><td><p>50500.316161/2019-78</p></td></tr><tr><td><p>GAVIÃO TURISMO LTDA.</p></td><td><p>23.989.861/0001-40</p></td><td><p>42.9504</p></td><td><p>50500.316163/2019-67</p></td></tr><tr><td><p>TAVEIRA &amp; GUIMARÃES LTDA. - ME</p></td><td><p>01.808.991/0001-04</p></td><td><p>35.6255</p></td><td><p>50500.316160/2019-23</p></td></tr><tr><td><p>VIAÇÃO SALUTARIS E TURISMO S/A</p></td><td><p>32.285.454/0001-42</p></td><td><p>33.0081</p></td><td><p>50500.316162/2019-12</p></td></tr></table>
+| Razão Social | CNPJ | TAF | Número Processo |
+| --- | --- | --- | --- |
+| AGUIAR LOCAÇÃO E TURISMO LTDA. | 07.922.139/0001-31 | 21.7080 | 50500.316166/2019-09 |
+| BITUR TRANSPORTADORA TURÍSTICA LTDA. | 00.579.954/0001-09 | 41.0959 | 50500.316169/2019-34 |
+| CAÇADOR VERDE TURISMO LTDA. | 92.514.728/0001-50 | 43.1071 | 50500.316167/2019-45 |
+| COLORTUR - EMPRESA DE TRANSPORTES E TURISMO LTDA. - ME | 01.467.519/0001-47 | 41.1473 | 50500.316170/2019-69 |
+| DIRONTUR TRANSPORTE E TURISMO LTDA. | 03.510.489/0001-30 | 52.2011 | 50500.316165/2019-56 |
+| DUARTE &amp; REIS LTDA. | 05.517.535/0001-58 | 31.6539 | 50500.316171/2019-11 |
+| E &amp; E VIAGENS E TURISMO LTDA. - ME | 26.702.805/0001-70 | 41.2651 | 50500.316164/2019-10 |
+| EVETUR - EMPRESA DE VIAGENS E TURISMO LTDA. | 91.968.834/0001-40 | 43.1531 | 50500.316168/2019-90 |
+| FKT TRANSPORTE RODOVIÁRIO DE PASSAGEIROS E DE CARGAS EIRELI | 04.996.887/0001-70 | 42.8439 | 50500.316161/2019-78 |
+| GAVIÃO TURISMO LTDA. | 23.989.861/0001-40 | 42.9504 | 50500.316163/2019-67 |
+| TAVEIRA &amp; GUIMARÃES LTDA. - ME | 01.808.991/0001-04 | 35.6255 | 50500.316160/2019-23 |
+| VIAÇÃO SALUTARIS E TURISMO S/A | 32.285.454/0001-42 | 33.0081 | 50500.316162/2019-12 |

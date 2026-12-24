@@ -35,13 +35,25 @@ NÍVEL C: 24.28
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Santa Casa de Montes Claros</p></td></tr><tr><td><p>II - CNPJ: 22.669.931/0001-10</p></td></tr><tr><td><p>III - CNES: 2149990</p></td></tr><tr><td><p>IV - endereço: Praça Honorato Alves, n° 22, Bairro: Centro, Montes Claros/MG, CEP: 39.400-103.</p></td></tr></table>
+I - denominação: Hospital Santa Casa de Montes Claros
+
+II - CNPJ: 22.669.931/0001-10
+
+III - CNES: 2149990
+
+IV - endereço: Praça Honorato Alves, n° 22, Bairro: Centro, Montes Claros/MG, CEP: 39.400-103.
 
 NÍVEL D: 24.29
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Universitário Antônio Pedro</p></td></tr><tr><td><p>II - CNPJ: 28.523.215/0003-78</p></td></tr><tr><td><p>III - CNES: 0012505</p></td></tr><tr><td><p>IV - endereço: Rua Marques do Paraná, n° 303, Bairro: Centro, Niterói/RJ, CEP: 24.033-900.</p></td></tr></table>
+I - denominação: Hospital Universitário Antônio Pedro
+
+II - CNPJ: 28.523.215/0003-78
+
+III - CNES: 0012505
+
+IV - endereço: Rua Marques do Paraná, n° 303, Bairro: Centro, Niterói/RJ, CEP: 24.033-900.
 
 **Art. 2º** As classificações concedidas para estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

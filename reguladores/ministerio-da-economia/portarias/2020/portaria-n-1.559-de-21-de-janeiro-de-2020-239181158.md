@@ -43,4 +43,9 @@ PAULO SPENCER UEBEL
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Atividade</p></td><td><p>Função</p></td><td><p>Quantidade</p></td></tr><tr><td><p>Coordenação</p></td><td><p>Agente Censitário Municipal</p></td><td><p>1</p></td></tr><tr><td><p>Supervisão</p></td><td><p>Agente Censitário Supervisor</p></td><td><p>4</p></td></tr><tr><td><p>Recenseador</p></td><td><p>Coleta</p></td><td><p>30</p></td></tr><tr><td><p>Total</p></td><td><p>35</p></td></tr></table>
+| Atividade | Função | Quantidade |
+| --- | --- | --- |
+| Coordenação | Agente Censitário Municipal | 1 |
+| Supervisão | Agente Censitário Supervisor | 4 |
+| Recenseador | Coleta | 30 |
+| Total | 35 |  |

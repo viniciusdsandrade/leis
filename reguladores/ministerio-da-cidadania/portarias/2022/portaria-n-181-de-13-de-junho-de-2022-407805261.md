@@ -43,4 +43,7 @@ Delcimar de Oliveira Silva
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Estado</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Município</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Código IBGE</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Metas de Execução</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Valor Total da Emenda Parlamentar</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Limite Financeiro de Pagamentos a Fornecedores pelo Governo Federal</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Número Mínimo de Beneficiários Fornecedores</strong></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Teresina</p></td>      <td rowspan="1" colspan="1"><p>2200000</p></td>      <td rowspan="1" colspan="1"><p>458</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.495.187,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.495.187,00</p></td>     </tr>    </tbody>   </table>
+| **Estado** | **Município** | **Código IBGE** | **Metas de Execução** | **Valor Total da Emenda Parlamentar** | **Limite Financeiro de Pagamentos a Fornecedores pelo Governo Federal** |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | **Número Mínimo de Beneficiários Fornecedores** |  |  |
+| PI | Teresina | 2200000 | 458 | R$ 5.495.187,00 | R$ 5.495.187,00 |

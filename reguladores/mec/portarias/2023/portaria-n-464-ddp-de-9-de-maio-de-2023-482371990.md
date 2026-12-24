@@ -29,7 +29,10 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>FABÍOLA REINERT</p></td>      <td rowspan="1" colspan="1"><p>8,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME PHILIPPE GARCIA FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>8,58</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | FABÍOLA REINERT | 8,89 |
+| 2º | GUILHERME PHILIPPE GARCIA FERREIRA | 8,58 |
 
 Lista de Pessoas com Deficiência:
 

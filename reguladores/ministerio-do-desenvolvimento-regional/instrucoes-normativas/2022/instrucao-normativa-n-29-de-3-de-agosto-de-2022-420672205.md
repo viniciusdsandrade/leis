@@ -201,4 +201,34 @@ HELDER MELILLO LOPES CUNHA SILVA
 
 TERMO DE RESPONSABILIDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>I - IDENTIFICAÇÃO DO USUÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME COMPLETO</p></td>      <td rowspan="1" colspan="3"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>CARGO/FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>( ) SERVIDOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>( ) TERCEIRIZADO Informar o nome da empresa terceirizada:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>( ) ESTAGIÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>( ) OUTROS (auditoria; projeto temporário; etc.) Indicar:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>LOTAÇÃO/SETOR:</p></td>      <td rowspan="1" colspan="3"><p>TELEFONE/RAMAL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>ENDEREÇO COMERCIAL (Edifício, andar, sala)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>II - IDENTIFICAÇÃO DO SOLICITANTE - CHEFIA IMEDIATA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>NOME COMPLETO DO SOLICITANTE</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO DO SOLICITANTE</p></td>      <td rowspan="1" colspan="4"><p>ÓRGÃO/ UNIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELEFONE:</p></td>      <td rowspan="1" colspan="2"><p>RAMAL:</p></td>      <td rowspan="1" colspan="2"><p>DATA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>III - DECLARAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Declaro estar ciente das disposições referentes à utilização do serviço de correio eletrônico contidas na Instrução Normativa para utilização de Correio Eletrônico na Administração Pública federal e das penalidades cabíveis pela não observância dos compromissos assumidos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Comprometo-me a:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>1. Utilizar o serviço de correio eletrônico exclusivamente para o desempenho das minhas obrigações funcionais;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>2. Não enviar mensagens inadequadas, notadamente mensagens do tipo corrente e de entretenimento ou de cunho político, bem como material de propaganda;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>3. Não enviar mensagens simultâneas para um número maior que trinta destinatários;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>4. Zelar pela confidencialidade da minha senha pessoal;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>5. Não enviar informações sigilosas a pessoas ou organizações não autorizadas;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>6. Responder, em todas as instâncias, pelas consequências das ações ou omissões de minha parte que possam por em risco ou comprometer o serviço de correio eletrônico ou a organização em que presto serviço.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Brasília-DF, ____/____/ 20___</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>___________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Usuário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Autorizado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>____________________________</p><p>Chefia Imediata</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">I - IDENTIFICAÇÃO DO USUÁRIO</td></tr>
+<tr><td colspan="2">NOME COMPLETO</td><td colspan="3">CPF</td></tr>
+<tr><td colspan="5">CARGO/FUNÇÃO</td></tr>
+<tr><td colspan="5">( ) SERVIDOR</td></tr>
+<tr><td colspan="5">( ) TERCEIRIZADO Informar o nome da empresa terceirizada:</td></tr>
+<tr><td colspan="5">( ) ESTAGIÁRIO</td></tr>
+<tr><td colspan="5">( ) OUTROS (auditoria; projeto temporário; etc.) Indicar:</td></tr>
+<tr><td colspan="2">LOTAÇÃO/SETOR:</td><td colspan="3">TELEFONE/RAMAL:</td></tr>
+<tr><td colspan="5">ENDEREÇO COMERCIAL (Edifício, andar, sala)</td></tr>
+<tr><td colspan="5">II - IDENTIFICAÇÃO DO SOLICITANTE - CHEFIA IMEDIATA</td></tr>
+<tr><td colspan="4">NOME COMPLETO DO SOLICITANTE</td><td>CPF</td></tr>
+<tr><td>CARGO DO SOLICITANTE</td><td colspan="4">ÓRGÃO/ UNIDADE</td></tr>
+<tr><td>TELEFONE:</td><td colspan="2">RAMAL:</td><td colspan="2">DATA:</td></tr>
+<tr><td colspan="5">III - DECLARAÇÃO</td></tr>
+<tr><td colspan="5">Declaro estar ciente das disposições referentes à utilização do serviço de correio eletrônico contidas na Instrução Normativa para utilização de Correio Eletrônico na Administração Pública federal e das penalidades cabíveis pela não observância dos compromissos assumidos.</td></tr>
+<tr><td colspan="5">Comprometo-me a:</td></tr>
+<tr><td colspan="5">1. Utilizar o serviço de correio eletrônico exclusivamente para o desempenho das minhas obrigações funcionais;</td></tr>
+<tr><td colspan="5">2. Não enviar mensagens inadequadas, notadamente mensagens do tipo corrente e de entretenimento ou de cunho político, bem como material de propaganda;</td></tr>
+<tr><td colspan="5">3. Não enviar mensagens simultâneas para um número maior que trinta destinatários;</td></tr>
+<tr><td colspan="5">4. Zelar pela confidencialidade da minha senha pessoal;</td></tr>
+<tr><td colspan="5">5. Não enviar informações sigilosas a pessoas ou organizações não autorizadas;</td></tr>
+<tr><td colspan="5">6. Responder, em todas as instâncias, pelas consequências das ações ou omissões de minha parte que possam por em risco ou comprometer o serviço de correio eletrônico ou a organização em que presto serviço.</td></tr>
+<tr><td colspan="5">Brasília-DF, ____/____/ 20___</td></tr>
+<tr><td colspan="5">___________________________________</td></tr>
+<tr><td colspan="5">Usuário</td></tr>
+<tr><td colspan="5"></td></tr>
+<tr><td colspan="5">Autorizado.</td></tr>
+<tr><td colspan="5">____________________________<br>Chefia Imediata</td></tr>
+</table>

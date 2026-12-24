@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62683/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62683/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62683"
-sha256_texto: "9383003c8d8e72cb1317486cd5e467629394c2676c9f8c7aaf0d80c564f5e627"
+sha256_texto: "6ef7023d341dbd3c79da877bc6260e67cbe77b6fd884e38a20f44cebe5ce38fc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 33, de 27 de março de 2015
@@ -27,6 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR no uso das atribuiç�
 
 **Artigo 2º.** Tributariamente ineficazes os documentos emitidos por estas empresas, a partir da data de publicação deste Ato Declaratório Executivo.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BILHERBECK  			&amp; CIA LTDA</p>  		</td>  		<td>  			<p>00.883.866/0001-98</p>  		</td>  		<td>  			<p>10907.720425/2015-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>F.  			DA ROSA INFORMÁTICA - ME</p>  		</td>  		<td>  			<p>19.389.427/0001-51</p>  		</td>  		<td>  			<p>13971.721145/2015-05</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| BILHERBECK &amp; CIA LTDA | 00.883.866/0001-98 | 10907.720425/2015-73 |
+| F. DA ROSA INFORMÁTICA - ME | 19.389.427/0001-51 | 13971.721145/2015-05 |
 
 ARTHUR CEZAR ROCHA CAZELLA

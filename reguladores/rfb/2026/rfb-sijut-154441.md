@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154441
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154441/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154441"
-sha256_texto: "6846178beac5c85a99605ee7a96f68969fe052d77477564cd531fd533316f6f4"
+sha256_texto: "372f494103766d7dd5815d3e86e2aa33e407a601c62e2bd12b9b8a5cae71a8a0"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 117, de 4 de novembro de 2026
@@ -27,7 +27,10 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM VARGINHA/MG, no exercíc
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CARACTERÍSTICAS    DO PRODUTO</p>    </td>    <td>    <p>QUANTIDADE</p>    </td>   </tr>   <tr>    <td>    <p>HIBIKI</p>    </td>    <td>    <p>5.700    caixas com 6 garrafas de 700ml de Uísque, graduação alcoólica de 43%.</p>    </td>    <td>    <p>34.200</p>    </td>   </tr>   <tr>    <td>    <p>TOKI</p>    </td>    <td>    <p>5.700    caixas com 6 garrafas de 700ml de Uísque, graduação alcoólica de 43%.</p>    </td>    <td>    <p>34.200</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICAS DO PRODUTO | QUANTIDADE |
+| --- | --- | --- |
+| HIBIKI | 5.700 caixas com 6 garrafas de 700ml de Uísque, graduação alcoólica de 43%. | 34.200 |
+| TOKI | 5.700 caixas com 6 garrafas de 700ml de Uísque, graduação alcoólica de 43%. | 34.200 |
 
 **Parágrafo único.** O estabelecimento interessado deverá cumprir as obrigações citadas na Instrução Normativa RFB nº 1.432, de 26 de dezembro de 2013, principalmente a de efetuar o pagamento dos selos e retirá-los na unidade da RFB de seu domicílio fiscal no prazo de 15 (quinze dias) a contar da data de publicação deste ADE, sob pena de ficar sem efeito a autorização para a importação.
 

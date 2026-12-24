@@ -43,7 +43,12 @@ f)de R$1.410,00 (mil quatrocentos e dez reais) para sociedades acima de 4 (quatr
 
 **§1º** As anuidades poderão ser pagas, antecipadamente, com desconto, conforme prazos e condições estabelecidas na tabela a seguir: Em reais
 
-<table><tr></tr><tr><td><p>Prazos</p></td><td><p>Profissionais</p></td><td><p>Organizações Contábeis</p></td></tr><tr><td></td><td><p>Contador</p></td><td><p>Técnico em Contabilidade</p></td><td><p>Eireli</p></td><td><p>Sociedades</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>SLU</p></td><td><p>2 sócios</p></td><td><p>3 sócios</p></td><td><p>4 sócios</p></td><td><p>Acima de 4 sócios</p></td></tr><tr><td><p>Até 31/1/2020</p></td><td><p>506,00</p></td><td><p>453,00</p></td><td><p>251,00</p></td><td><p>251,00</p></td><td><p>506,00</p></td><td><p>760,00</p></td><td><p>1.015,00</p></td><td><p>1.269,00</p></td></tr><tr><td><p>Até 29/2/2020</p></td><td><p>534,00</p></td><td><p>478,00</p></td><td><p>265,00</p></td><td><p>265,00</p></td><td><p>534,00</p></td><td><p>802,00</p></td><td><p>1.072,00</p></td><td><p>1.339,00</p></td></tr></table>
+| Prazos | Profissionais | Organizações Contábeis |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Contador | Técnico em Contabilidade | Eireli | Sociedades |  |  |  |  |
+|  |  |  |  | SLU | 2 sócios | 3 sócios | 4 sócios | Acima de 4 sócios |
+| Até 31/1/2020 | 506,00 | 453,00 | 251,00 | 251,00 | 506,00 | 760,00 | 1.015,00 | 1.269,00 |
+| Até 29/2/2020 | 534,00 | 478,00 | 265,00 | 265,00 | 534,00 | 802,00 | 1.072,00 | 1.339,00 |
 
 **§ 2º** Os valores das anuidades estabelecidos para o período de 1º de janeiro de 2020 a 29 de fevereiro de 2020 serão, exclusivamente, para pagamento em cota única.
 
@@ -79,7 +84,16 @@ IV - nos casos de concessão, restabelecimento não abrangido pelo parágrafo ú
 
 **Art. 8º** Os valores das penalidades de multas disciplinares devidos por infrações cometidas por profissionais, por organizações contábeis, por pessoas físicas ou por pessoas jurídicas, de acordo com o Art. 27, alíneas "a", "b" e "c" do Decreto-Lei n.º 9.295/1946, e calculados sobre o valor da anuidade do técnico em contabilidade, serão aplicados conforme a tabela de referência a seguir: Em reais
 
-<table><tr></tr><tr><td><p>MULTAS (Art. 27 do Decreto-Lei n.º 9.295/1946)</p></td><td><p>VALOR</p></td></tr><tr><td></td><td><p>Mínimo</p></td><td><p>Máximo</p></td></tr><tr><td><p>alínea "a" - infração aos artigos 12 e 26</p></td><td><p>503,00</p></td><td><p>5.030,00</p></td></tr><tr><td><p>alínea "b" - infração aos artigos 15 e 20</p></td></tr><tr><td><p>Profissional</p></td><td><p>503,00</p></td><td><p>5.030,00</p></td></tr><tr><td><p>Pessoa física não profissional</p></td><td><p>503,00</p></td><td><p>5.030,00</p></td></tr><tr><td><p>Organizações contábeis</p></td><td><p>1.006,00</p></td><td><p>10.060,00</p></td></tr><tr><td><p>Pessoas jurídicas não contábeis</p></td><td><p>1.006,00</p></td><td><p>10.060,00</p></td></tr><tr><td><p>alínea "c" - infração aos demais artigos</p></td><td><p>503,00</p></td><td><p>2.515,00</p></td></tr></table>
+| MULTAS (Art. 27 do Decreto-Lei n.º 9.295/1946) | VALOR |  |
+| --- | --- | --- |
+|  | Mínimo | Máximo |
+| alínea "a" - infração aos artigos 12 e 26 | 503,00 | 5.030,00 |
+| alínea "b" - infração aos artigos 15 e 20 |  |  |
+| Profissional | 503,00 | 5.030,00 |
+| Pessoa física não profissional | 503,00 | 5.030,00 |
+| Organizações contábeis | 1.006,00 | 10.060,00 |
+| Pessoas jurídicas não contábeis | 1.006,00 | 10.060,00 |
+| alínea "c" - infração aos demais artigos | 503,00 | 2.515,00 |
 
 **Art. 9º** A multa de infração poderá ser paga em até 18 (dezoito) parcelas mensais, atualizadas monetariamente pelo IPCA.
 
@@ -91,7 +105,13 @@ IV - nos casos de concessão, restabelecimento não abrangido pelo parágrafo ú
 
 **Art. 10.** Os valores das taxas devidos aos Conselhos Regionais de Contabilidade (CRCs), no exercício de 2020, pelos profissionais e organizações contábeis, corrigidos de acordo com o índice previsto pelo Art. 1º desta Resolução, são Em reais
 
-<table><tr></tr><tr><td><p>TAXAS</p></td><td><p>VALOR</p></td></tr><tr><td><p>Profissionais</p></td></tr><tr><td><p>Registro e alterações e certidões requeridas</p></td><td><p>50,00</p></td></tr><tr><td><p>Carteira de Identidade Profissional ou sua substituição*</p></td><td><p>40,00</p></td></tr><tr><td><p>Organizações contábeis</p></td><td></td></tr><tr><td><p>Registro e alterações</p></td><td><p>128,00</p></td></tr></table>
+| TAXAS | VALOR |
+| --- | --- |
+| Profissionais |  |
+| Registro e alterações e certidões requeridas | 50,00 |
+| Carteira de Identidade Profissional ou sua substituição\* | 40,00 |
+| Organizações contábeis |  |
+| Registro e alterações | 128,00 |
 
 **Art. 11.** Para fins de ressarcimento de custos, o CRC poderá cobrar pela reprodução de documentos requeridos pelo interessado.
 

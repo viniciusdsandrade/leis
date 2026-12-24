@@ -129,4 +129,122 @@ Brasília, DF, 23 de janeiro de 2003.
 
 ANEXO I - ESTABELECIMENTO ENCOMENDANTE
 
-<table><tr><td>            <p>     1-FILIAL PRIMAVERA DO LESTE - 107    </p>    <p>     COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A    </p>    <p>     CNPJ  47.067.525/0107-66    </p>    <p>     I. E. 13.017.363-0    </p>    <p>     Rod. Br 070 - km 282 - Dist. Industrial    </p>    <p>     78850-000 - Primavera do Leste-MT    </p>   </td>  </tr><tr><td>            <p>     2-FILIAL DIAMANTINO - 108    </p>    <p>     COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A    </p>    <p>     CNPJ  47.067.525/0108-47    </p>    <p>     I. E. 13.142.031-3    </p>    <p>     Rod. Br 364 - km 260 - Dist. Parecis    </p>    <p>     78400-000 - Diamantino-MT    </p>   </td>  </tr><tr><td>            <p>     3-FILIAL SORRISO - 112    </p>    <p>     COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A    </p>    <p>     CNPJ  47.067.525/0112-23    </p>    <p>     I. E. 13.182.763-4    </p>    <p>     Rod. Br 163 - km 769 - Zona Rural    </p>    <p>     78890-000 - Sorriso-MT.    </p>   </td>  </tr><tr><td>            <p>     4-FILIAL SAPEZAL - 127    </p>    <p>     COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A    </p>    <p>     CNPJ  47.067.525/0127-00    </p>    <p>     I. E. 13.212.357-6    </p>    <p>     Rod. MT 235, km 120 - Perimetro Urbano    </p>    <p>     78365-000 - Sapezal-MT    </p>   </td>  </tr><tr><td>            <p>     5-FILIAL NOVA MUTUM - 128    </p>    <p>     COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A    </p>    <p>     CNPJ  47.067.525/0128-90    </p>    <p>     I. E. 13.212.358-4    </p>    <p>     Rod. Br 163 - km 619 - Zona Rural    </p>    <p>     78450-000 - Nova Mutum-MT    </p>   </td>  </tr><tr><td>            <p>     6- FILIAL TAPURAH - 129    </p>    <p>     COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A    </p>    <p>     CNPJ  47.067.525/0129-71    </p>    <p>     I. E. 13.212.359-2    </p>    <p>     Av. Principal, s/n, Dist. Ipiranga do Norte    </p>    <p>     78555-000 - Tapurah-MT    </p>   </td>  </tr><tr><td>            <p>     7- FILIAL SORRISO - 130    </p>    <p>     COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A    </p>    <p>     CNPJ  47.067.525/0130-05    </p>    <p>     I. E. 13.212.361-4    </p>    <p>     Rod. Mt 242, km 55 - Dist. Caravagio    </p>    <p>     78890-000 - Sorriso-MT    </p>   </td>  </tr><tr><td>            <p>     8- FILIAL JACIARA - 131    </p>    <p>     COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A    </p>    <p>     CNPJ  47.067.525/0131-96    </p>    <p>     I. E. 13.212.362-2    </p>    <p>     Rod. Br 364 - km 135 - Zona Rural    </p>    <p>     78820-000 - Jaciara-MT    </p>   </td>  </tr><tr><td>            <p>     9- FILIAL CAMPO VERDE - 132    </p>    <p>     COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A    </p>    <p>     CNPJ  47.067.525/0132-77    </p>    <p>     I. E. 13.212.360-6    </p>    <p>     Av. Senador Attilio Fontana, 2020 - Setor Industrial    </p>    <p>     78840-000 - Campo Verde-MT    </p>   </td>  </tr><tr><td>            <p>     10- FILIAL ALTO ARAGUAIA - 133    </p>    <p>     COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A    </p>    <p>     CNPJ  47.067.525/0133-58    </p>    <p>     I. E. 13.212.363-0    </p>    <p>     Rod. Br 364 - km 16 - Terminal Ferronorte    </p>    <p>     78780-000 - Alto Araguaia-MT    </p>   </td>  </tr></table>
+1-FILIAL PRIMAVERA DO LESTE - 107
+
+COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A
+
+CNPJ 47.067.525/0107-66
+
+I. E. 13.017.363-0
+
+Rod. Br 070 - km 282 - Dist. Industrial
+
+78850-000 - Primavera do Leste-MT
+
+2-FILIAL DIAMANTINO - 108
+
+COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A
+
+CNPJ 47.067.525/0108-47
+
+I. E. 13.142.031-3
+
+Rod. Br 364 - km 260 - Dist. Parecis
+
+78400-000 - Diamantino-MT
+
+3-FILIAL SORRISO - 112
+
+COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A
+
+CNPJ 47.067.525/0112-23
+
+I. E. 13.182.763-4
+
+Rod. Br 163 - km 769 - Zona Rural
+
+78890-000 - Sorriso-MT.
+
+4-FILIAL SAPEZAL - 127
+
+COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A
+
+CNPJ 47.067.525/0127-00
+
+I. E. 13.212.357-6
+
+Rod. MT 235, km 120 - Perimetro Urbano
+
+78365-000 - Sapezal-MT
+
+5-FILIAL NOVA MUTUM - 128
+
+COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A
+
+CNPJ 47.067.525/0128-90
+
+I. E. 13.212.358-4
+
+Rod. Br 163 - km 619 - Zona Rural
+
+78450-000 - Nova Mutum-MT
+
+6- FILIAL TAPURAH - 129
+
+COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A
+
+CNPJ 47.067.525/0129-71
+
+I. E. 13.212.359-2
+
+Av. Principal, s/n, Dist. Ipiranga do Norte
+
+78555-000 - Tapurah-MT
+
+7- FILIAL SORRISO - 130
+
+COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A
+
+CNPJ 47.067.525/0130-05
+
+I. E. 13.212.361-4
+
+Rod. Mt 242, km 55 - Dist. Caravagio
+
+78890-000 - Sorriso-MT
+
+8- FILIAL JACIARA - 131
+
+COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A
+
+CNPJ 47.067.525/0131-96
+
+I. E. 13.212.362-2
+
+Rod. Br 364 - km 135 - Zona Rural
+
+78820-000 - Jaciara-MT
+
+9- FILIAL CAMPO VERDE - 132
+
+COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A
+
+CNPJ 47.067.525/0132-77
+
+I. E. 13.212.360-6
+
+Av. Senador Attilio Fontana, 2020 - Setor Industrial
+
+78840-000 - Campo Verde-MT
+
+10- FILIAL ALTO ARAGUAIA - 133
+
+COMÉRCIO E INDÚSTRIAS BRASILEIRAS COINBRA S/A
+
+CNPJ 47.067.525/0133-58
+
+I. E. 13.212.363-0
+
+Rod. Br 364 - km 16 - Terminal Ferronorte
+
+78780-000 - Alto Araguaia-MT

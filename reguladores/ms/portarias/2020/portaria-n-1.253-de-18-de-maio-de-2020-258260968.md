@@ -29,4 +29,7 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>N° DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>SP</p></td><td><p>GUARATINGUETA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE GUARATINGUETA</p></td><td><p>36000312319202000</p></td><td><p>37590003</p></td><td><p>500.000,00</p></td><td><p>500.000,00</p></td><td><p>1030150192E890035</p></td></tr><tr><td><p>SP</p></td><td><p>JUQUITIBA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000312178202000</p></td><td><p>37590003</p></td><td><p>500.000,00</p></td><td><p>500.000,00</p></td><td><p>1030150192E890035</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | N° DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | GUARATINGUETA | FUNDO MUNICIPAL DE SAUDE DE GUARATINGUETA | 36000312319202000 | 37590003 | 500.000,00 | 500.000,00 | 1030150192E890035 |
+| SP | JUQUITIBA | FUNDO MUNICIPAL DE SAUDE | 36000312178202000 | 37590003 | 500.000,00 | 500.000,00 | 1030150192E890035 |

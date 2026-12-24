@@ -151,8 +151,28 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Robert David Klein</p></td><td><p>CPF: 056.185.937-00</p></td></tr><tr><td><p>Representante legal: Nicolas Paul Antoine Thouverez</p></td><td><p>CPF: 233.971.118-54</p></td></tr><tr><td><p>Responsável técnico: Vitor Rodrigo Alves Emerenciano</p></td><td><p>CPF: 046.596.904-66</p></td></tr><tr><td><p>Contador: Olivia Raquel Vieira dos Santos</p></td><td><p>CPF: 118.055.627-54</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>68.990.580,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>2.012.870,00</p></td></tr><tr><td><p>Outros</p></td><td><p>3.521.270,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>74.524.720,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>62.608.950,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>1.826.680,00</p></td></tr><tr><td><p>Outros</p></td><td><p>3.195.550,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>67.631.180,00</p></td></tr><tr><td><p>Período de execução do projeto: De 18 de janeiro de 2024 a 18 de dezembro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Robert David Klein | CPF: 056.185.937-00 |
+| Representante legal: Nicolas Paul Antoine Thouverez | CPF: 233.971.118-54 |
+| Responsável técnico: Vitor Rodrigo Alves Emerenciano | CPF: 046.596.904-66 |
+| Contador: Olivia Raquel Vieira dos Santos | CPF: 118.055.627-54 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 68.990.580,00 |
+| Serviços | 2.012.870,00 |
+| Outros | 3.521.270,00 |
+| Total (1) | 74.524.720,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 62.608.950,00 |
+| Serviços | 1.826.680,00 |
+| Outros | 3.195.550,00 |
+| Total (2) | 67.631.180,00 |
+| Período de execução do projeto: De 18 de janeiro de 2024 a 18 de dezembro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Voltalia Energia do Brasil Ltda.</p></td><td><p>CNPJ</p><p>08.351.042/0001-89</p></td><td><p>Participação</p><p>100%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Voltalia Energia do Brasil Ltda. | CNPJ<br>08.351.042/0001-89 | Participação<br>100% |

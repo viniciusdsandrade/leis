@@ -23,6 +23,10 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 009 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>   </tr><tr><td>     <p>      FACILSOFTWARE SISTEMAS LTDA     </p>    </td>    <td>     <p>      11.942.393/0001-79     </p>    </td>    <td>     <p>      Rua São Gabriel nº 45 – Jardim São Gabriel     </p>     <p>      Extrema - MG     </p>     <p>      CEP 37.640-000     </p>    </td>   </tr><tr><td>     <p>      INFORMÁTICA MATHIAS VIEIRA LEITE     </p>    </td>    <td>     <p>      25.984.873/0004-50     </p>    </td>    <td>     <p>      Rua Sete de Setembro, 861 - Centro     </p>     <p>      Muzambinho– MG     </p>     <p>      CEP 37.890-000     </p>    </td>   </tr><tr><td>     <p>             </p><p></p>          <p>      EMPRESA DINÂMICA COMPUTER IMP. E EXP. LTDA     </p>     <p>             </p><p></p>         </td>    <td>     <p>      07.364.652/0001-54     </p>    </td>    <td>     <p>      Rua Coronel Cristiano Alves, 218 – B. –     </p>     <p>      Centro     </p>     <p>      Florestal – MG     </p>     <p>      CEP 35.690-000     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| FACILSOFTWARE SISTEMAS LTDA | 11.942.393/0001-79 | Rua São Gabriel nº 45 – Jardim São Gabriel<br>Extrema - MG<br>CEP 37.640-000 |
+| INFORMÁTICA MATHIAS VIEIRA LEITE | 25.984.873/0004-50 | Rua Sete de Setembro, 861 - Centro<br>Muzambinho– MG<br>CEP 37.890-000 |
+| EMPRESA DINÂMICA COMPUTER IMP. E EXP. LTDA | 07.364.652/0001-54 | Rua Coronel Cristiano Alves, 218 – B. –<br>Centro<br>Florestal – MG<br>CEP 35.690-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

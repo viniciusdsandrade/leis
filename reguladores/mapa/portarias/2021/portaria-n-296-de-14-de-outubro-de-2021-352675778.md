@@ -29,7 +29,9 @@ Parágrafo 3 - A GTA mencionada neste artigo, deverá ser emitida com base na GT
 
 EGRESSOS DE EVENTOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>716 - SP</p></td>      <td rowspan="1" colspan="1"><p>Eric Guilherme Fazano de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>37.463</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 716 - SP | Eric Guilherme Fazano de Oliveira | 37.463 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2022 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

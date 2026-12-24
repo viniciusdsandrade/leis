@@ -63,7 +63,17 @@ Modelo da tecnologia social de acesso à água nº 14: Sistema pluvial multiuso 
 
 Tabela 1: Valor unitário de referência, por UF (considerando alíquota máxima de ISSQN)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>Valor Unitário Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>R$ 29.099,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>R$ 27.638,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>R$ 28.631,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>R$ 29.734,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>R$ 28.948,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>R$ 28.723,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>R$ 29.213,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>R$ 27.191,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>R$ 28.678,15</p></td>     </tr>    </tbody>   </table>
+| UF | Valor Unitário Total |
+| --- | --- |
+| Acre | R$ 29.099,27 |
+| Amapá | R$ 27.638,57 |
+| Amazonas | R$ 28.631,50 |
+| Maranhão | R$ 29.734,38 |
+| Mato Grosso | R$ 28.948,31 |
+| Pará | R$ 28.723,43 |
+| Rondônia | R$ 29.213,43 |
+| Roraima | R$ 27.191,55 |
+| Tocantins | R$ 28.678,15 |
 
 4.1. Os valores unitários de referência incluem recursos para adimplemento do Imposto Sobre Serviços (ISS) e, com vistas à garantia da exequibilidade nos diferentes municípios, preveem a exação fiscal mais onerosa possível - alíquota máxima de 5% e base de cálculo aferida sem deduções, sendo que a definição dos valores unitários efetivos a serem estabelecidos nos editais de chamada pública e nos contratos celebrados deve considerar a exação efetiva do ISS a qual se submete cada entidade executora contratada.
 

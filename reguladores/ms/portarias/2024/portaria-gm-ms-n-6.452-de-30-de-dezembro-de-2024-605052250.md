@@ -35,7 +35,16 @@ POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDI
 
 DE ABRIL DE 2022 A ABRIL DE 2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>ACRELÂNDIA</p></td>      <td rowspan="1" colspan="1"><p>120001</p></td>      <td rowspan="1" colspan="1"><p>9639896</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>BARRA DO ROCHA</p></td>      <td rowspan="1" colspan="1"><p>290310</p></td>      <td rowspan="1" colspan="1"><p>9709169</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>BRUMADO</p></td>      <td rowspan="1" colspan="1"><p>290460</p></td>      <td rowspan="1" colspan="1"><p>9907033</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>DAMIANÓPOLIS</p></td>      <td rowspan="1" colspan="1"><p>520670</p></td>      <td rowspan="1" colspan="1"><p>9445889</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>JOAÍMA</p></td>      <td rowspan="1" colspan="1"><p>313600</p></td>      <td rowspan="1" colspan="1"><p>9653163</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>CANTAGALO</p></td>      <td rowspan="1" colspan="1"><p>330110</p></td>      <td rowspan="1" colspan="1"><p>9597999</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOÃO DO PAU D'ALHO</p></td>      <td rowspan="1" colspan="1"><p>354930</p></td>      <td rowspan="1" colspan="1"><p>9861572</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>7 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>7 POLOS</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| AC | ACRELÂNDIA | 120001 | 9639896 |
+| BA | BARRA DO ROCHA | 290310 | 9709169 |
+| BA | BRUMADO | 290460 | 9907033 |
+| GO | DAMIANÓPOLIS | 520670 | 9445889 |
+| MG | JOAÍMA | 313600 | 9653163 |
+| RJ | CANTAGALO | 330110 | 9597999 |
+| SP | SÃO JOÃO DO PAU D'ALHO | 354930 | 9861572 |
+|  | TOTAL | 7 MUNICÍPIOS | 7 POLOS |
 
 ## ANEXO II
 
@@ -43,7 +52,13 @@ POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDI
 
 DE JULHO DE 2022 A JULHO DE 2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>TANGUÁ</p></td>      <td rowspan="1" colspan="1"><p>330575</p></td>      <td rowspan="1" colspan="1"><p>7997043</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>TAUBATÉ</p></td>      <td rowspan="1" colspan="1"><p>355410</p></td>      <td rowspan="1" colspan="1"><p>9792988</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>COLINAS DO TOCANTINS</p></td>      <td rowspan="1" colspan="1"><p>170550</p></td>      <td rowspan="1" colspan="1"><p>9820612</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>SANTA TEREZINHA DO TOCANTINS</p></td>      <td rowspan="1" colspan="1"><p>172000</p></td>      <td rowspan="1" colspan="1"><p>9206434</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>4 POLOS</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| RJ | TANGUÁ | 330575 | 7997043 |
+| SP | TAUBATÉ | 355410 | 9792988 |
+| TO | COLINAS DO TOCANTINS | 170550 | 9820612 |
+| TO | SANTA TEREZINHA DO TOCANTINS | 172000 | 9206434 |
+|  | TOTAL | 4 MUNICÍPIOS | 4 POLOS |
 
 ## ANEXO III
 
@@ -51,7 +66,10 @@ POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDI
 
 DE OUTUBRO DE 2022 A OUTUBRO DE 2023.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>LUPÉRCIO</p></td>      <td rowspan="1" colspan="1"><p>352780</p></td>      <td rowspan="1" colspan="1"><p>9469850</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>1 POLO</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| SP | LUPÉRCIO | 352780 | 9469850 |
+|  | TOTAL | 1 MUNICÍPIO | 1 POLO |
 
 ## ANEXO IV
 
@@ -59,7 +77,13 @@ POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDI
 
 DE JANEIRO DE 2023 A JANEIRO DE 2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>ITAREMA</p></td>      <td rowspan="1" colspan="1"><p>230655</p></td>      <td rowspan="1" colspan="1"><p>7321643</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>BONITO DE MINAS</p></td>      <td rowspan="1" colspan="1"><p>310825</p></td>      <td rowspan="1" colspan="1"><p>6770525</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>SÃO DOMINGOS</p></td>      <td rowspan="1" colspan="1"><p>251396</p></td>      <td rowspan="1" colspan="1"><p>7636946</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>GRAJAÚ</p></td>      <td rowspan="1" colspan="1"><p>210480</p></td>      <td rowspan="1" colspan="1"><p>9992596</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>4 POLOS</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| CE | ITAREMA | 230655 | 7321643 |
+| MG | BONITO DE MINAS | 310825 | 6770525 |
+| PB | SÃO DOMINGOS | 251396 | 7636946 |
+| MA | GRAJAÚ | 210480 | 9992596 |
+|  | TOTAL | 4 MUNICÍPIOS | 4 POLOS |
 
 ## ANEXO V
 
@@ -67,7 +91,13 @@ POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDI
 
 DE FEVEREIRO DE 2023 A FEVEREIRO DE 2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>TANQUINHO</p></td>      <td rowspan="1" colspan="1"><p>293110</p></td>      <td rowspan="1" colspan="1"><p>7975228</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>ONDA VERDE</p></td>      <td rowspan="1" colspan="1"><p>353400</p></td>      <td rowspan="1" colspan="1"><p>7965028</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>355030</p></td>      <td rowspan="1" colspan="1"><p>6018912</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>LAGOA DO TOCANTINS</p></td>      <td rowspan="1" colspan="1"><p>171195</p></td>      <td rowspan="1" colspan="1"><p>7662793</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>4 POLOS</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| BA | TANQUINHO | 293110 | 7975228 |
+| SP | ONDA VERDE | 353400 | 7965028 |
+| SP | SÃO PAULO | 355030 | 6018912 |
+| TO | LAGOA DO TOCANTINS | 171195 | 7662793 |
+|  | TOTAL | 4 MUNICÍPIOS | 4 POLOS |
 
 ## ANEXO VI
 
@@ -75,7 +105,12 @@ POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDI
 
 DE MARÇO DE 2023 A MARÇO DE 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>PORTEIRÃO</p></td>      <td rowspan="1" colspan="1"><p>521805</p></td>      <td rowspan="1" colspan="1"><p>7583389</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>TAVARES</p></td>      <td rowspan="1" colspan="1"><p>251660</p></td>      <td rowspan="1" colspan="1"><p>7987560</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>NOVO SANTO ANTÔNIO</p></td>      <td rowspan="1" colspan="1"><p>220695</p></td>      <td rowspan="1" colspan="1"><p>7357885</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>3 POLOS</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| GO | PORTEIRÃO | 521805 | 7583389 |
+| PB | TAVARES | 251660 | 7987560 |
+| PI | NOVO SANTO ANTÔNIO | 220695 | 7357885 |
+|  | TOTAL | 3 MUNICÍPIOS | 3 POLOS |
 
 ## ANEXO VII
 
@@ -83,7 +118,13 @@ POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDI
 
 DE ABRIL DE 2023 A ABRIL DE 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>TERRA NOVA DO NORTE</p></td>      <td rowspan="1" colspan="1"><p>510805</p></td>      <td rowspan="1" colspan="1"><p>7620721</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>SERTÃOZINHO</p></td>      <td rowspan="1" colspan="1"><p>251593</p></td>      <td rowspan="1" colspan="1"><p>7442963</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>SERTÂNIA</p></td>      <td rowspan="1" colspan="1"><p>261410</p></td>      <td rowspan="1" colspan="1"><p>7558538</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>COLINAS DO TOCANTINS</p></td>      <td rowspan="1" colspan="1"><p>170550</p></td>      <td rowspan="1" colspan="1"><p>9820558</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>4 POLOS</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| MT | TERRA NOVA DO NORTE | 510805 | 7620721 |
+| PB | SERTÃOZINHO | 251593 | 7442963 |
+| PE | SERTÂNIA | 261410 | 7558538 |
+| TO | COLINAS DO TOCANTINS | 170550 | 9820558 |
+|  | TOTAL | 4 MUNICÍPIOS | 4 POLOS |
 
 ## ANEXO VIII
 
@@ -91,7 +132,10 @@ POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDI
 
 DE MAIO DE 2023 A MAIO DE 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>JACOBINA</p></td>      <td rowspan="1" colspan="1"><p>291750</p></td>      <td rowspan="1" colspan="1"><p>7751885</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>1 POLO</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| BA | JACOBINA | 291750 | 7751885 |
+|  | TOTAL | 1 MUNICÍPIO | 1 POLO |
 
 ## ANEXO IX
 
@@ -99,7 +143,17 @@ POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDI
 
 DE JUNHO DE 2023 A JUNHO DE 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>IPU</p></td>      <td rowspan="1" colspan="1"><p>230580</p></td>      <td rowspan="1" colspan="1"><p>7419139</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>GUAÇUÍ</p></td>      <td rowspan="1" colspan="1"><p>320230</p></td>      <td rowspan="1" colspan="1"><p>770443</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>ALTAMIRA DO MARANHÃO</p></td>      <td rowspan="1" colspan="1"><p>210040</p></td>      <td rowspan="1" colspan="1"><p>7802463</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>SÃO GERALDO DO BAIXIO</p></td>      <td rowspan="1" colspan="1"><p>316165</p></td>      <td rowspan="1" colspan="1"><p>7797583</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>PAULISTA</p></td>      <td rowspan="1" colspan="1"><p>261070</p></td>      <td rowspan="1" colspan="1"><p>9915907</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>CATANDUVAS</p></td>      <td rowspan="1" colspan="1"><p>410500</p></td>      <td rowspan="1" colspan="1"><p>7403666</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>PORCIÚNCULA</p></td>      <td rowspan="1" colspan="1"><p>330410</p></td>      <td rowspan="1" colspan="1"><p>9229868</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>TRÊS RIOS</p></td>      <td rowspan="1" colspan="1"><p>330600</p></td>      <td rowspan="1" colspan="1"><p>7715854</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>8 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>8 POLOS</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| CE | IPU | 230580 | 7419139 |
+| ES | GUAÇUÍ | 320230 | 770443 |
+| MA | ALTAMIRA DO MARANHÃO | 210040 | 7802463 |
+| MG | SÃO GERALDO DO BAIXIO | 316165 | 7797583 |
+| PE | PAULISTA | 261070 | 9915907 |
+| PR | CATANDUVAS | 410500 | 7403666 |
+| RJ | PORCIÚNCULA | 330410 | 9229868 |
+| RJ | TRÊS RIOS | 330600 | 7715854 |
+|  | TOTAL | 8 MUNICÍPIOS | 8 POLOS |
 
 ## ANEXO X
 
@@ -107,7 +161,12 @@ POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDI
 
 DE JULHO DE 2023 A JULHO DE 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>MIGUEL CALMON</p></td>      <td rowspan="1" colspan="1"><p>292120</p></td>      <td rowspan="1" colspan="1"><p>7775520</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>DOM VIÇOSO</p></td>      <td rowspan="1" colspan="1"><p>312280</p></td>      <td rowspan="1" colspan="1"><p>7605609</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>PARNAGUÁ</p></td>      <td rowspan="1" colspan="1"><p>220760</p></td>      <td rowspan="1" colspan="1"><p>9062572</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>3 POLOS</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| BA | MIGUEL CALMON | 292120 | 7775520 |
+| MG | DOM VIÇOSO | 312280 | 7605609 |
+| PI | PARNAGUÁ | 220760 | 9062572 |
+|  | TOTAL | 3 MUNICÍPIOS | 3 POLOS |
 
 ## ANEXO XI
 
@@ -115,7 +174,14 @@ POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDI
 
 DE AGOSTO DE 2023 A AGOSTO DE 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>LEME DO PRADO</p></td>      <td rowspan="1" colspan="1"><p>313835</p></td>      <td rowspan="1" colspan="1"><p>7660944</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>LIVRAMENTO</p></td>      <td rowspan="1" colspan="1"><p>250850</p></td>      <td rowspan="1" colspan="1"><p>9900802</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>SANTA IZABEL DO OESTE</p></td>      <td rowspan="1" colspan="1"><p>412380</p></td>      <td rowspan="1" colspan="1"><p>7406371</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>SÃO LUIZ</p></td>      <td rowspan="1" colspan="1"><p>140060</p></td>      <td rowspan="1" colspan="1"><p>9384790</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>PRAIA NORTE</p></td>      <td rowspan="1" colspan="1"><p>171830</p></td>      <td rowspan="1" colspan="1"><p>6878016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>5 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>5 POLOS</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| MG | LEME DO PRADO | 313835 | 7660944 |
+| PB | LIVRAMENTO | 250850 | 9900802 |
+| PR | SANTA IZABEL DO OESTE | 412380 | 7406371 |
+| RR | SÃO LUIZ | 140060 | 9384790 |
+| TO | PRAIA NORTE | 171830 | 6878016 |
+|  | TOTAL | 5 MUNICÍPIOS | 5 POLOS |
 
 ## ANEXO XII
 
@@ -123,7 +189,13 @@ POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDI
 
 DE SETEMBRO DE 2023 A SETEMBRO DE 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>MOSSÂMEDES</p></td>      <td rowspan="1" colspan="1"><p>521390</p></td>      <td rowspan="1" colspan="1"><p>7890435</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>CÔNEGO MARINHO</p></td>      <td rowspan="1" colspan="1"><p>311783</p></td>      <td rowspan="1" colspan="1"><p>9161147</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>JÚLIO BORGES</p></td>      <td rowspan="1" colspan="1"><p>220552</p></td>      <td rowspan="1" colspan="1"><p>9565884</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>IGUABA GRANDE</p></td>      <td rowspan="1" colspan="1"><p>330187</p></td>      <td rowspan="1" colspan="1"><p>7436866</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>4 POLOS</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| GO | MOSSÂMEDES | 521390 | 7890435 |
+| MG | CÔNEGO MARINHO | 311783 | 9161147 |
+| PI | JÚLIO BORGES | 220552 | 9565884 |
+| RJ | IGUABA GRANDE | 330187 | 7436866 |
+|  | TOTAL | 4 MUNICÍPIOS | 4 POLOS |
 
 ## ANEXO XIII
 
@@ -131,4 +203,10 @@ POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDI
 
 DE OUTUBRO DE 2023 A OUTUBRO DE 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>SIDROLÂNDIA</p></td>      <td rowspan="1" colspan="1"><p>500790</p></td>      <td rowspan="1" colspan="1"><p>7758200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>CARACOL</p></td>      <td rowspan="1" colspan="1"><p>220250</p></td>      <td rowspan="1" colspan="1"><p>821780</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>SANTA IZABEL DO OESTE</p></td>      <td rowspan="1" colspan="1"><p>412380</p></td>      <td rowspan="1" colspan="1"><p>7468156</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>MONTE SANTO DO TOCANTINS</p></td>      <td rowspan="1" colspan="1"><p>171370</p></td>      <td rowspan="1" colspan="1"><p>7832109</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>4 POLOS</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| MS | SIDROLÂNDIA | 500790 | 7758200 |
+| PI | CARACOL | 220250 | 821780 |
+| PR | SANTA IZABEL DO OESTE | 412380 | 7468156 |
+| TO | MONTE SANTO DO TOCANTINS | 171370 | 7832109 |
+|  | TOTAL | 4 MUNICÍPIOS | 4 POLOS |

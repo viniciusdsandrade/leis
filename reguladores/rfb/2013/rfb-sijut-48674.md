@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48674/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48674/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48674"
-sha256_texto: "654476214f76fdadea73f448417b7d8df158d1175d68e7d5674f34cc481c255e"
+sha256_texto: "f6e2e817f432f21217ba4cf95f6e58921e0beac4f37fc70b78998ff4e8d8f3fb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 266, de 17 de dezembro de 2013
@@ -25,7 +25,10 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das at
 
 **Art. 1º** - Autorizado o fornecimento de 4.620 (quatro mil, seiscentos e vinte) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade </p>    </td>    <td>    <p>Caixa </p>    </td>    <td>    <p>Marca comercial </p>    </td>    <td>    <p>Características do produto </p>    </td>   </tr>   <tr>    <td>    <p>2.640 </p>    </td>    <td>    <p>220 </p>    </td>    <td>    <p>Jack Daniel´s </p>    </td>    <td>    <p>Uísque americano, em caixas    de 12 garrafas de 1000 ml 40 GL idade até 8 anos. </p>    </td>   </tr>   <tr>    <td>    <p>1.980 </p>    </td>    <td>    <p>330 </p>    </td>    <td>    <p>WoodFord Reserve </p>    </td>    <td>    <p>Uísque americano, em caixas    de 06 garrafas de 750 ml 43,2 GL idade até 8 anos. </p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 2.640 | 220 | Jack Daniel´s | Uísque americano, em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 1.980 | 330 | WoodFord Reserve | Uísque americano, em caixas de 06 garrafas de 750 ml 43,2 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154515
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154515/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154515"
-sha256_texto: "4921566f47c18597d4399942688d85b5e925cad882bd1623e6f7c947b93debbb"
+sha256_texto: "4b042cf86afd8fc690a2762e30f41fd859b77b8c0188830b0bb3e0ced63fb165"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo Coana nº 151, de 9 de novembro de 2026
@@ -37,4 +37,10 @@ ANEXO ÚNICO
 
 Anexo Único
 
-<table>   <tr>    <td colspan="3">    <p>CONTRATOS</p>    </td>   </tr>   <tr>    <td>    <p>EMPRESA    DE COMÉRCIO ELETRÔNICO</p>    </td>    <td colspan="2">    <p>FESTA    LTDA</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ/TIN</p>    </td>    <td colspan="2">    <p>61.637.859/0001-09</p>    </td>   </tr>   <tr>    <td rowspan="2">    <p>TRANSPORTADORA(S)</p>    </td>    <td>    <p>EMPRESA</p>    </td>    <td>    <p>EMPRESA    BRASILEIRA DE CORREIOS E TELÉGRAFOS</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ/TIN</p>    </td>    <td>    <p>34.028.316/0001-03</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="3">CONTRATOS</td></tr>
+<tr><td>EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2">FESTA LTDA</td></tr>
+<tr><td>CNPJ/TIN</td><td colspan="2">61.637.859/0001-09</td></tr>
+<tr><td rowspan="2">TRANSPORTADORA(S)</td><td>EMPRESA</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS</td></tr>
+<tr><td>CNPJ/TIN</td><td>34.028.316/0001-03</td></tr>
+</table>

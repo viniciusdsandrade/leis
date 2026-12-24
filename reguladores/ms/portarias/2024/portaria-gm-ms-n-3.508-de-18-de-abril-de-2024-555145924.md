@@ -49,4 +49,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>330455</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>UERJ HOSPITAL UNIVERSITÁRIO PEDRO ERNESTO</p></td>      <td rowspan="1" colspan="1"><p>2269783</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>04.01 CENTRO DE TRATAMENTO DA MÁ FORMAÇÃO LÁBIO-PALATAL</p></td>      <td rowspan="1" colspan="1"><p>549.058,08</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330455 | RIO DE JANEIRO | UERJ HOSPITAL UNIVERSITÁRIO PEDRO ERNESTO | 2269783 | ESTADUAL | 04.01 CENTRO DE TRATAMENTO DA MÁ FORMAÇÃO LÁBIO-PALATAL | 549.058,08 |

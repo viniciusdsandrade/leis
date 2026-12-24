@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39992/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39992/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39992"
-sha256_texto: "581eaafdbb6b733595a0022597a1205fb28819ead7b7d1e44ebd0f4022ff410d"
+sha256_texto: "297415da1cc23f6467eb9860c1e4424ee105815539771b18f1f347cbba44770a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 22, de 19 de fevereiro de 2013
@@ -27,11 +27,22 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA E
 
 **Art. 2º** A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Código/TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>FILME DE POLIETILENO </p>    </td>    <td>    <p>3920.10.99 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME DE POLIPROPILENO </p>    </td>    <td>    <p>3920.20.19 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>FILME DE POLIETILENO - PP    CAST </p>    </td>    <td>    <p>3920.20.90 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| FILME DE POLIETILENO | 3920.10.99 | 15% |
+| FILME DE POLIPROPILENO | 3920.20.19 | 15% |
+| FILME DE POLIETILENO - PP CAST | 3920.20.90 | 15% |
 
 **Art. 3º** Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Finalidade </p>    </td>    <td>    <p>Código/TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td rowspan="5">    <p>Embalagem impressa personalizada para produtos    alimentícios, classificados nos capítulos da TIPI (descritos abaixo) como:    biscoitos, snacks, café, sorvete, cereais, sache de condimentos, sopas,    caldos, amendoim, sobremesas, massas e biscoitos, balas, em bobinas. </p>    </td>    <td rowspan="5">    <p>Embalagem  para    produtos alimentícios </p>    </td>    <td>    <p>39219090 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>39201099 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>76071990 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>48239099 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>48114990 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>  </table>
+<table>
+<tr><td>Descrição do Produto</td><td>Finalidade</td><td>Código/TIPI</td><td>Alíquota</td></tr>
+<tr><td rowspan="5">Embalagem impressa personalizada para produtos alimentícios, classificados nos capítulos da TIPI (descritos abaixo) como: biscoitos, snacks, café, sorvete, cereais, sache de condimentos, sopas, caldos, amendoim, sobremesas, massas e biscoitos, balas, em bobinas.</td><td rowspan="5">Embalagem para produtos alimentícios</td><td>39219090</td><td>15%</td></tr>
+<tr><td>39201099</td><td>15%</td></tr>
+<tr><td>76071990</td><td>5%</td></tr>
+<tr><td>48239099</td><td>5%</td></tr>
+<tr><td>48114990</td><td>5%</td></tr>
+</table>
 
 **Art. 4º** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

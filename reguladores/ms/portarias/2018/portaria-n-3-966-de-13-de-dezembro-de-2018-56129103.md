@@ -33,4 +33,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>CNPJ ENTIDADE</p></td><td><p>CNES</p></td><td><p>TIPO DE VEÍCULO</p></td><td><p>QUANTIDA DE VEÍCULOS</p></td><td><p>EMENDA</p></td><td><p>PROPOSTA</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>VALOR DO PARLAMENTAR</p></td><td><p>VALOR TOTAL DA PROPOSTA</p></td></tr><tr><td><p>41</p></td><td><p>PR</p></td><td><p>SÃO MIGUEL DO IGUAÇU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>9220037000108</p></td><td><p>7046898</p></td><td><p>USB</p></td><td><p>1</p></td><td><p>71170015</p></td><td><p>09220037000116006</p></td><td><p>10302201585358696</p></td><td><p>180.000,00</p></td><td><p>180.000,00</p></td></tr></table>
+| Nº | UF | MUNICÍPIO | ENTIDADE | CNPJ ENTIDADE | CNES | TIPO DE VEÍCULO | QUANTIDA DE VEÍCULOS | EMENDA | PROPOSTA | FUNCIONAL PROGRAMÁTICA | VALOR DO PARLAMENTAR | VALOR TOTAL DA PROPOSTA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 41 | PR | SÃO MIGUEL DO IGUAÇU | FUNDO MUNICIPAL DE SAUDE | 9220037000108 | 7046898 | USB | 1 | 71170015 | 09220037000116006 | 10302201585358696 | 180.000,00 | 180.000,00 |

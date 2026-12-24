@@ -57,4 +57,95 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>PFVS Mensal (R$)</p></td></tr><tr><td><p>RS</p></td><td><p>430000</p></td><td><p>SES/RS</p></td><td><p>94,75</p></td></tr><tr><td><p>RS</p></td><td><p>430005</p></td><td><p>Água Santa</p></td><td><p>5.508,00</p></td></tr><tr><td><p>RS</p></td><td><p>430047</p></td><td><p>Almirante Tamandaré do Sul</p></td><td><p>4.732,27</p></td></tr><tr><td><p>RS</p></td><td><p>430055</p></td><td><p>Alto Alegre</p></td><td><p>5.459,43</p></td></tr><tr><td><p>RS</p></td><td><p>430080</p></td><td><p>Antônio Prado</p></td><td><p>8.541,42</p></td></tr><tr><td><p>RS</p></td><td><p>430170</p></td><td><p>Barão de Cotegipe</p></td><td><p>5.298,32</p></td></tr><tr><td><p>RS</p></td><td><p>430187</p></td><td><p>Barra do Quaraí</p></td><td><p>5.133,48</p></td></tr><tr><td><p>RS</p></td><td><p>430195</p></td><td><p>Barra Funda</p></td><td><p>4.750,97</p></td></tr><tr><td><p>RS</p></td><td><p>430200</p></td><td><p>Barros Cassal</p></td><td><p>7.019,48</p></td></tr><tr><td><p>RS</p></td><td><p>430205</p></td><td><p>Benjamin Constant do Sul</p></td><td><p>4.775,64</p></td></tr><tr><td><p>RS</p></td><td><p>430210</p></td><td><p>Bento Gonçalves</p></td><td><p>38.919,82</p></td></tr><tr><td><p>RS</p></td><td><p>430215</p></td><td><p>Boa Vista das Missões</p></td><td><p>5.475,77</p></td></tr><tr><td><p>RS</p></td><td><p>430235</p></td><td><p>Bom Princípio</p></td><td><p>9.241,93</p></td></tr><tr><td><p>RS</p></td><td><p>430300</p></td><td><p>Cachoeira do Sul</p></td><td><p>26.696,53</p></td></tr><tr><td><p>RS</p></td><td><p>430355</p></td><td><p>Camargo</p></td><td><p>4.757,98</p></td></tr><tr><td><p>RS</p></td><td><p>430390</p></td><td><p>Campo Bom</p></td><td><p>24.956,52</p></td></tr><tr><td><p>RS</p></td><td><p>430460</p></td><td><p>Canoas</p></td><td><p>105.387,48</p></td></tr><tr><td><p>RS</p></td><td><p>430470</p></td><td><p>Carazinho</p></td><td><p>20.448,46</p></td></tr><tr><td><p>RS</p></td><td><p>430480</p></td><td><p>Carlos Barbosa</p></td><td><p>16.720,01</p></td></tr><tr><td><p>RS</p></td><td><p>430510</p></td><td><p>Caxias do Sul</p></td><td><p>65.355,62</p></td></tr><tr><td><p>RS</p></td><td><p>430585</p></td><td><p>Coqueiros do Sul</p></td><td><p>4.731,64</p></td></tr><tr><td><p>RS</p></td><td><p>430607</p></td><td><p>Cristal do Sul</p></td><td><p>5.469,17</p></td></tr><tr><td><p>RS</p></td><td><p>430620</p></td><td><p>Cruzeiro do Sul</p></td><td><p>8.802,28</p></td></tr><tr><td><p>RS</p></td><td><p>430632</p></td><td><p>Derrubadas</p></td><td><p>6.146,37</p></td></tr><tr><td><p>RS</p></td><td><p>430680</p></td><td><p>Encantado</p></td><td><p>14.263,33</p></td></tr><tr><td><p>RS</p></td><td><p>430770</p></td><td><p>Esteio</p></td><td><p>36.344,65</p></td></tr><tr><td><p>RS</p></td><td><p>430780</p></td><td><p>Estrela</p></td><td><p>19.492,70</p></td></tr><tr><td><p>RS</p></td><td><p>430790</p></td><td><p>Farroupilha</p></td><td><p>21.030,83</p></td></tr><tr><td><p>RS</p></td><td><p>430807</p></td><td><p>Fazenda Vilanova</p></td><td><p>4.790,78</p></td></tr><tr><td><p>RS</p></td><td><p>430810</p></td><td><p>Feliz</p></td><td><p>9.712,88</p></td></tr><tr><td><p>RS</p></td><td><p>430843</p></td><td><p>Forquetinha</p></td><td><p>5.464,95</p></td></tr><tr><td><p>RS</p></td><td><p>430860</p></td><td><p>Garibaldi</p></td><td><p>19.541,20</p></td></tr><tr><td><p>RS</p></td><td><p>430885</p></td><td><p>Gentil</p></td><td><p>4.777,84</p></td></tr><tr><td><p>RS</p></td><td><p>430900</p></td><td><p>Giruá</p></td><td><p>10.224,37</p></td></tr><tr><td><p>RS</p></td><td><p>430920</p></td><td><p>Gravataí</p></td><td><p>51.900,17</p></td></tr><tr><td><p>RS</p></td><td><p>430940</p></td><td><p>Guaporé</p></td><td><p>17.309,61</p></td></tr><tr><td><p>RS</p></td><td><p>430990</p></td><td><p>Ibiraiaras</p></td><td><p>5.461,87</p></td></tr><tr><td><p>RS</p></td><td><p>430995</p></td><td><p>Ibirapuitã</p></td><td><p>5.466,09</p></td></tr><tr><td><p>RS</p></td><td><p>431057</p></td><td><p>Itapuca</p></td><td><p>5.460,20</p></td></tr><tr><td><p>RS</p></td><td><p>431115</p></td><td><p>Jóia</p></td><td><p>5.189,49</p></td></tr><tr><td><p>RS</p></td><td><p>431127</p></td><td><p>Lagoa dos Três Cantos</p></td><td><p>4.734,60</p></td></tr><tr><td><p>RS</p></td><td><p>431140</p></td><td><p>Lajeado</p></td><td><p>24.491,80</p></td></tr><tr><td><p>RS</p></td><td><p>431175</p></td><td><p>Manoel Viana</p></td><td><p>5.383,45</p></td></tr><tr><td><p>RS</p></td><td><p>431205</p></td><td><p>Marques de Souza</p></td><td><p>5.468,94</p></td></tr><tr><td><p>RS</p></td><td><p>431242</p></td><td><p>Mormaço</p></td><td><p>5.547,30</p></td></tr><tr><td><p>RS</p></td><td><p>431260</p></td><td><p>Muçum</p></td><td><p>4.745,73</p></td></tr><tr><td><p>RS</p></td><td><p>431267</p></td><td><p>Nicolau Vergueiro</p></td><td><p>5.465,03</p></td></tr><tr><td><p>RS</p></td><td><p>431280</p></td><td><p>Nova Araçá</p></td><td><p>5.562,76</p></td></tr><tr><td><p>RS</p></td><td><p>431290</p></td><td><p>Nova Bassano</p></td><td><p>6.505,44</p></td></tr><tr><td><p>RS</p></td><td><p>431320</p></td><td><p>Nova Petrópolis</p></td><td><p>12.284,63</p></td></tr><tr><td><p>RS</p></td><td><p>431330</p></td><td><p>Nova Prata</p></td><td><p>15.714,74</p></td></tr><tr><td><p>RS</p></td><td><p>431340</p></td><td><p>Novo Hamburgo</p></td><td><p>86.346,40</p></td></tr><tr><td><p>RS</p></td><td><p>431344</p></td><td><p>Novo Tiradentes</p></td><td><p>5.465,23</p></td></tr><tr><td><p>RS</p></td><td><p>431349</p></td><td><p>Novo Barreiro</p></td><td><p>4.744,29</p></td></tr><tr><td><p>RS</p></td><td><p>431390</p></td><td><p>Panambi</p></td><td><p>18.210,19</p></td></tr><tr><td><p>RS</p></td><td><p>431395</p></td><td><p>Pantano Grande</p></td><td><p>8.021,99</p></td></tr><tr><td><p>RS</p></td><td><p>431400</p></td><td><p>Paraí</p></td><td><p>4.830,56</p></td></tr><tr><td><p>RS</p></td><td><p>431415</p></td><td><p>Paverama</p></td><td><p>5.026,35</p></td></tr><tr><td><p>RS</p></td><td><p>431440</p></td><td><p>Pelotas</p></td><td><p>52.745,73</p></td></tr><tr><td><p>RS</p></td><td><p>431445</p></td><td><p>Pinhal</p></td><td><p>5.541,73</p></td></tr><tr><td><p>RS</p></td><td><p>431449</p></td><td><p>Pinheirinho do Vale</p></td><td><p>5.334,77</p></td></tr><tr><td><p>RS</p></td><td><p>431477</p></td><td><p>Pontão</p></td><td><p>4.735,47</p></td></tr><tr><td><p>RS</p></td><td><p>431490</p></td><td><p>Porto Alegre</p></td><td><p>290.308,57</p></td></tr><tr><td><p>RS</p></td><td><p>431520</p></td><td><p>Putinga</p></td><td><p>4.731,89</p></td></tr><tr><td><p>RS</p></td><td><p>431530</p></td><td><p>Quaraí</p></td><td><p>14.335,79</p></td></tr><tr><td><p>RS</p></td><td><p>431550</p></td><td><p>Restinga Seca</p></td><td><p>10.259,71</p></td></tr><tr><td><p>RS</p></td><td><p>431570</p></td><td><p>Rio Pardo</p></td><td><p>18.046,75</p></td></tr><tr><td><p>RS</p></td><td><p>431642</p></td><td><p>Sagrada Família</p></td><td><p>5.468,16</p></td></tr><tr><td><p>RS</p></td><td><p>431680</p></td><td><p>Santa Cruz do Sul</p></td><td><p>42.038,39</p></td></tr><tr><td><p>RS</p></td><td><p>431710</p></td><td><p>Sant'Ana do Livramento</p></td><td><p>24.388,66</p></td></tr><tr><td><p>RS</p></td><td><p>431720</p></td><td><p>Santa Rosa</p></td><td><p>23.650,09</p></td></tr><tr><td><p>RS</p></td><td><p>431775</p></td><td><p>Santo Antônio do Planalto</p></td><td><p>4.736,12</p></td></tr><tr><td><p>RS</p></td><td><p>431795</p></td><td><p>Santo Expedito do Sul</p></td><td><p>5.463,76</p></td></tr><tr><td><p>RS</p></td><td><p>431800</p></td><td><p>São Borja</p></td><td><p>28.701,60</p></td></tr><tr><td><p>RS</p></td><td><p>431850</p></td><td><p>São José do Norte</p></td><td><p>16.227,40</p></td></tr><tr><td><p>RS</p></td><td><p>431870</p></td><td><p>São Leopoldo</p></td><td><p>59.379,05</p></td></tr><tr><td><p>RS</p></td><td><p>432000</p></td><td><p>Sapucaia do Sul</p></td><td><p>33.941,81</p></td></tr><tr><td><p>RS</p></td><td><p>432023</p></td><td><p>Sede Nova</p></td><td><p>4.735,96</p></td></tr><tr><td><p>RS</p></td><td><p>432040</p></td><td><p>Serafina Corrêa</p></td><td><p>10.317,47</p></td></tr><tr><td><p>RS</p></td><td><p>432130</p></td><td><p>Taquari</p></td><td><p>16.776,26</p></td></tr><tr><td><p>RS</p></td><td><p>432145</p></td><td><p>Teutônia</p></td><td><p>18.282,74</p></td></tr><tr><td><p>RS</p></td><td><p>432146</p></td><td><p>Tio Hugo</p></td><td><p>5.522,63</p></td></tr><tr><td><p>RS</p></td><td><p>432162</p></td><td><p>Travesseiro</p></td><td><p>5.469,73</p></td></tr><tr><td><p>RS</p></td><td><p>432185</p></td><td><p>Três Palmeiras</p></td><td><p>5.476,57</p></td></tr><tr><td><p>RS</p></td><td><p>432215</p></td><td><p>Tunas</p></td><td><p>5.484,66</p></td></tr><tr><td><p>RS</p></td><td><p>432255</p></td><td><p>Vanini</p></td><td><p>5.497,41</p></td></tr><tr><td><p>RS</p></td><td><p>432280</p></td><td><p>Veranópolis</p></td><td><p>18.160,84</p></td></tr><tr><td><p>RS</p></td><td><p>432375</p></td><td><p>Vitória das Missões</p></td><td><p>5.460,52</p></td></tr><tr><td><p>RS</p></td><td><p>432377</p></td><td><p>Westfalia</p></td><td><p>5.504,88</p></td></tr><tr><td><p>Total</p></td><td><p>1.616.128,85</p></td></tr></table>
+| UF | IBGE | Município | PFVS Mensal (R$) |
+| --- | --- | --- | --- |
+| RS | 430000 | SES/RS | 94,75 |
+| RS | 430005 | Água Santa | 5.508,00 |
+| RS | 430047 | Almirante Tamandaré do Sul | 4.732,27 |
+| RS | 430055 | Alto Alegre | 5.459,43 |
+| RS | 430080 | Antônio Prado | 8.541,42 |
+| RS | 430170 | Barão de Cotegipe | 5.298,32 |
+| RS | 430187 | Barra do Quaraí | 5.133,48 |
+| RS | 430195 | Barra Funda | 4.750,97 |
+| RS | 430200 | Barros Cassal | 7.019,48 |
+| RS | 430205 | Benjamin Constant do Sul | 4.775,64 |
+| RS | 430210 | Bento Gonçalves | 38.919,82 |
+| RS | 430215 | Boa Vista das Missões | 5.475,77 |
+| RS | 430235 | Bom Princípio | 9.241,93 |
+| RS | 430300 | Cachoeira do Sul | 26.696,53 |
+| RS | 430355 | Camargo | 4.757,98 |
+| RS | 430390 | Campo Bom | 24.956,52 |
+| RS | 430460 | Canoas | 105.387,48 |
+| RS | 430470 | Carazinho | 20.448,46 |
+| RS | 430480 | Carlos Barbosa | 16.720,01 |
+| RS | 430510 | Caxias do Sul | 65.355,62 |
+| RS | 430585 | Coqueiros do Sul | 4.731,64 |
+| RS | 430607 | Cristal do Sul | 5.469,17 |
+| RS | 430620 | Cruzeiro do Sul | 8.802,28 |
+| RS | 430632 | Derrubadas | 6.146,37 |
+| RS | 430680 | Encantado | 14.263,33 |
+| RS | 430770 | Esteio | 36.344,65 |
+| RS | 430780 | Estrela | 19.492,70 |
+| RS | 430790 | Farroupilha | 21.030,83 |
+| RS | 430807 | Fazenda Vilanova | 4.790,78 |
+| RS | 430810 | Feliz | 9.712,88 |
+| RS | 430843 | Forquetinha | 5.464,95 |
+| RS | 430860 | Garibaldi | 19.541,20 |
+| RS | 430885 | Gentil | 4.777,84 |
+| RS | 430900 | Giruá | 10.224,37 |
+| RS | 430920 | Gravataí | 51.900,17 |
+| RS | 430940 | Guaporé | 17.309,61 |
+| RS | 430990 | Ibiraiaras | 5.461,87 |
+| RS | 430995 | Ibirapuitã | 5.466,09 |
+| RS | 431057 | Itapuca | 5.460,20 |
+| RS | 431115 | Jóia | 5.189,49 |
+| RS | 431127 | Lagoa dos Três Cantos | 4.734,60 |
+| RS | 431140 | Lajeado | 24.491,80 |
+| RS | 431175 | Manoel Viana | 5.383,45 |
+| RS | 431205 | Marques de Souza | 5.468,94 |
+| RS | 431242 | Mormaço | 5.547,30 |
+| RS | 431260 | Muçum | 4.745,73 |
+| RS | 431267 | Nicolau Vergueiro | 5.465,03 |
+| RS | 431280 | Nova Araçá | 5.562,76 |
+| RS | 431290 | Nova Bassano | 6.505,44 |
+| RS | 431320 | Nova Petrópolis | 12.284,63 |
+| RS | 431330 | Nova Prata | 15.714,74 |
+| RS | 431340 | Novo Hamburgo | 86.346,40 |
+| RS | 431344 | Novo Tiradentes | 5.465,23 |
+| RS | 431349 | Novo Barreiro | 4.744,29 |
+| RS | 431390 | Panambi | 18.210,19 |
+| RS | 431395 | Pantano Grande | 8.021,99 |
+| RS | 431400 | Paraí | 4.830,56 |
+| RS | 431415 | Paverama | 5.026,35 |
+| RS | 431440 | Pelotas | 52.745,73 |
+| RS | 431445 | Pinhal | 5.541,73 |
+| RS | 431449 | Pinheirinho do Vale | 5.334,77 |
+| RS | 431477 | Pontão | 4.735,47 |
+| RS | 431490 | Porto Alegre | 290.308,57 |
+| RS | 431520 | Putinga | 4.731,89 |
+| RS | 431530 | Quaraí | 14.335,79 |
+| RS | 431550 | Restinga Seca | 10.259,71 |
+| RS | 431570 | Rio Pardo | 18.046,75 |
+| RS | 431642 | Sagrada Família | 5.468,16 |
+| RS | 431680 | Santa Cruz do Sul | 42.038,39 |
+| RS | 431710 | Sant'Ana do Livramento | 24.388,66 |
+| RS | 431720 | Santa Rosa | 23.650,09 |
+| RS | 431775 | Santo Antônio do Planalto | 4.736,12 |
+| RS | 431795 | Santo Expedito do Sul | 5.463,76 |
+| RS | 431800 | São Borja | 28.701,60 |
+| RS | 431850 | São José do Norte | 16.227,40 |
+| RS | 431870 | São Leopoldo | 59.379,05 |
+| RS | 432000 | Sapucaia do Sul | 33.941,81 |
+| RS | 432023 | Sede Nova | 4.735,96 |
+| RS | 432040 | Serafina Corrêa | 10.317,47 |
+| RS | 432130 | Taquari | 16.776,26 |
+| RS | 432145 | Teutônia | 18.282,74 |
+| RS | 432146 | Tio Hugo | 5.522,63 |
+| RS | 432162 | Travesseiro | 5.469,73 |
+| RS | 432185 | Três Palmeiras | 5.476,57 |
+| RS | 432215 | Tunas | 5.484,66 |
+| RS | 432255 | Vanini | 5.497,41 |
+| RS | 432280 | Veranópolis | 18.160,84 |
+| RS | 432375 | Vitória das Missões | 5.460,52 |
+| RS | 432377 | Westfalia | 5.504,88 |
+| Total | 1.616.128,85 |  |  |

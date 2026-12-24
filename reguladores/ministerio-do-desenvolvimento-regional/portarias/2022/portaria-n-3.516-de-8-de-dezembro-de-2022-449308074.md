@@ -23,7 +23,148 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de ESTIAGEM, COBRADE: 1.4.1.1.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N°</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Alcantil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Algodão de Jandaíra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>Aparecida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>Arara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>Araruna</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>Areia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>Areial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>Aroeiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>Assunção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Bananeiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Baraúna</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Barra de Santa Rosa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Barra de Santana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Barra de São Miguel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Belém do Brejo do Cruz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Boa Ventura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Boa Vista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Bom Sucesso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Bonito de Santa Fé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Brejo dos Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Cabaceiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Cachoeira dos Índios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Cacimba de Areia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Cacimba de Dentro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>Cajazeiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>Camalaú</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>Campina Grande</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>Caraúbas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>Carrapateira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>Casserengue</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>Catolé do Rocha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>Caturité</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>Conceição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>Condado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>Congo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>Coremas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>Coxixola</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>Cubati</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>Cuité</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>Curral Velho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>Damião</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>Desterro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>Diamante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44</p></td>      <td rowspan="1" colspan="1"><p>Dona Inês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>Emas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>Esperança</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>Fagundes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48</p></td>      <td rowspan="1" colspan="1"><p>Frei Martinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>Gado Bravo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>Gurjão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51</p></td>      <td rowspan="1" colspan="1"><p>Imaculada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52</p></td>      <td rowspan="1" colspan="1"><p>Ingá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>Itabaiana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54</p></td>      <td rowspan="1" colspan="1"><p>Jericó</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>Joca Claudino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56</p></td>      <td rowspan="1" colspan="1"><p>Juazeirinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>Juru</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>Lagoa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>59</p></td>      <td rowspan="1" colspan="1"><p>Lagoa Seca</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>Lastro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>Livramento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>Mãe D`Água</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63</p></td>      <td rowspan="1" colspan="1"><p>Manaíra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>64</p></td>      <td rowspan="1" colspan="1"><p>Marizópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>65</p></td>      <td rowspan="1" colspan="1"><p>Massaranduba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>Matinhas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>Maturéia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68</p></td>      <td rowspan="1" colspan="1"><p>Mogeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>69</p></td>      <td rowspan="1" colspan="1"><p>Montadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>Monte Horebe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>71</p></td>      <td rowspan="1" colspan="1"><p>Mulungu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>72</p></td>      <td rowspan="1" colspan="1"><p>Natuba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>73</p></td>      <td rowspan="1" colspan="1"><p>Nazarezinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>74</p></td>      <td rowspan="1" colspan="1"><p>Nova Floresta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>Nova Olinda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>76</p></td>      <td rowspan="1" colspan="1"><p>Nova Palmeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>77</p></td>      <td rowspan="1" colspan="1"><p>Olho D`Água</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>78</p></td>      <td rowspan="1" colspan="1"><p>Olivedos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>Parari</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>Passagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81</p></td>      <td rowspan="1" colspan="1"><p>Patos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>82</p></td>      <td rowspan="1" colspan="1"><p>Pedra Lavrada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83</p></td>      <td rowspan="1" colspan="1"><p>Piancó</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>84</p></td>      <td rowspan="1" colspan="1"><p>Picuí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>85</p></td>      <td rowspan="1" colspan="1"><p>Pocinhos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>86</p></td>      <td rowspan="1" colspan="1"><p>Poço Dantas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>87</p></td>      <td rowspan="1" colspan="1"><p>Poço de José de Moura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>88</p></td>      <td rowspan="1" colspan="1"><p>Pombal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>89</p></td>      <td rowspan="1" colspan="1"><p>Princesa Isabel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>Puxinanã</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>91</p></td>      <td rowspan="1" colspan="1"><p>Queimadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>92</p></td>      <td rowspan="1" colspan="1"><p>Quixabá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>93</p></td>      <td rowspan="1" colspan="1"><p>Remígio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>94</p></td>      <td rowspan="1" colspan="1"><p>Riachão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>95</p></td>      <td rowspan="1" colspan="1"><p>Riacho de Santo Antônio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>96</p></td>      <td rowspan="1" colspan="1"><p>Riacho dos Cavalos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>97</p></td>      <td rowspan="1" colspan="1"><p>Salgadinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>98</p></td>      <td rowspan="1" colspan="1"><p>Salgado de São Félix</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>99</p></td>      <td rowspan="1" colspan="1"><p>Santa Cecília</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>Santa Cruz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101</p></td>      <td rowspan="1" colspan="1"><p>Santa Helena</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102</p></td>      <td rowspan="1" colspan="1"><p>Santa Luzia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103</p></td>      <td rowspan="1" colspan="1"><p>Santa Teresinha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>104</p></td>      <td rowspan="1" colspan="1"><p>Santana dos Garrotes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>105</p></td>      <td rowspan="1" colspan="1"><p>Santo André</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>106</p></td>      <td rowspan="1" colspan="1"><p>São Bentinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>107</p></td>      <td rowspan="1" colspan="1"><p>São Bento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>108</p></td>      <td rowspan="1" colspan="1"><p>São Domingos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>109</p></td>      <td rowspan="1" colspan="1"><p>São Domingos do Cariri</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>110</p></td>      <td rowspan="1" colspan="1"><p>São Francisco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>111</p></td>      <td rowspan="1" colspan="1"><p>São João do Cariri</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>112</p></td>      <td rowspan="1" colspan="1"><p>São João do Tigre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>113</p></td>      <td rowspan="1" colspan="1"><p>São José da Lagoa Tapada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>114</p></td>      <td rowspan="1" colspan="1"><p>São José de Caiana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>115</p></td>      <td rowspan="1" colspan="1"><p>São José de Espinharas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>116</p></td>      <td rowspan="1" colspan="1"><p>São José de Piranhas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>117</p></td>      <td rowspan="1" colspan="1"><p>São José de Princesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>118</p></td>      <td rowspan="1" colspan="1"><p>São José do Bonfim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>119</p></td>      <td rowspan="1" colspan="1"><p>São José do Brejo do Cruz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>120</p></td>      <td rowspan="1" colspan="1"><p>São José do Sabugi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>121</p></td>      <td rowspan="1" colspan="1"><p>São José dos Cordeiros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>122</p></td>      <td rowspan="1" colspan="1"><p>São Mamede</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>123</p></td>      <td rowspan="1" colspan="1"><p>São Sebastião de Lagoa de Roça</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>124</p></td>      <td rowspan="1" colspan="1"><p>São Sebastião do Umbuzeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>125</p></td>      <td rowspan="1" colspan="1"><p>Seridó (São Vicente do Seridó)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>126</p></td>      <td rowspan="1" colspan="1"><p>Serra Branca</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>127</p></td>      <td rowspan="1" colspan="1"><p>Serraria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>128</p></td>      <td rowspan="1" colspan="1"><p>Solânea</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>129</p></td>      <td rowspan="1" colspan="1"><p>Soledade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>130</p></td>      <td rowspan="1" colspan="1"><p>Sossêgo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>131</p></td>      <td rowspan="1" colspan="1"><p>Sousa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>132</p></td>      <td rowspan="1" colspan="1"><p>Taperoá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>133</p></td>      <td rowspan="1" colspan="1"><p>Tavares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>134</p></td>      <td rowspan="1" colspan="1"><p>Tenório</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>135</p></td>      <td rowspan="1" colspan="1"><p>Triunfo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>136</p></td>      <td rowspan="1" colspan="1"><p>Uiraúna</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>137</p></td>      <td rowspan="1" colspan="1"><p>Umbuzeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>138</p></td>      <td rowspan="1" colspan="1"><p>Várzea</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>139</p></td>      <td rowspan="1" colspan="1"><p>Vieirópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>140</p></td>      <td rowspan="1" colspan="1"><p>Zabelê</p></td>     </tr>    </tbody>   </table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 01 | Alcantil |
+| 02 | Algodão de Jandaíra |
+| 03 | Aparecida |
+| 04 | Arara |
+| 05 | Araruna |
+| 06 | Areia |
+| 07 | Areial |
+| 08 | Aroeiras |
+| 09 | Assunção |
+| 10 | Bananeiras |
+| 11 | Baraúna |
+| 12 | Barra de Santa Rosa |
+| 13 | Barra de Santana |
+| 14 | Barra de São Miguel |
+| 15 | Belém do Brejo do Cruz |
+| 16 | Boa Ventura |
+| 17 | Boa Vista |
+| 18 | Bom Sucesso |
+| 19 | Bonito de Santa Fé |
+| 20 | Brejo dos Santos |
+| 21 | Cabaceiras |
+| 22 | Cachoeira dos Índios |
+| 23 | Cacimba de Areia |
+| 24 | Cacimba de Dentro |
+| 25 | Cajazeiras |
+| 26 | Camalaú |
+| 27 | Campina Grande |
+| 28 | Caraúbas |
+| 29 | Carrapateira |
+| 30 | Casserengue |
+| 31 | Catolé do Rocha |
+| 32 | Caturité |
+| 33 | Conceição |
+| 34 | Condado |
+| 35 | Congo |
+| 36 | Coremas |
+| 37 | Coxixola |
+| 38 | Cubati |
+| 39 | Cuité |
+| 40 | Curral Velho |
+| 41 | Damião |
+| 42 | Desterro |
+| 43 | Diamante |
+| 44 | Dona Inês |
+| 45 | Emas |
+| 46 | Esperança |
+| 47 | Fagundes |
+| 48 | Frei Martinho |
+| 49 | Gado Bravo |
+| 50 | Gurjão |
+| 51 | Imaculada |
+| 52 | Ingá |
+| 53 | Itabaiana |
+| 54 | Jericó |
+| 55 | Joca Claudino |
+| 56 | Juazeirinho |
+| 57 | Juru |
+| 58 | Lagoa |
+| 59 | Lagoa Seca |
+| 60 | Lastro |
+| 61 | Livramento |
+| 62 | Mãe D\`Água |
+| 63 | Manaíra |
+| 64 | Marizópolis |
+| 65 | Massaranduba |
+| 66 | Matinhas |
+| 67 | Maturéia |
+| 68 | Mogeiro |
+| 69 | Montadas |
+| 70 | Monte Horebe |
+| 71 | Mulungu |
+| 72 | Natuba |
+| 73 | Nazarezinho |
+| 74 | Nova Floresta |
+| 75 | Nova Olinda |
+| 76 | Nova Palmeira |
+| 77 | Olho D\`Água |
+| 78 | Olivedos |
+| 79 | Parari |
+| 80 | Passagem |
+| 81 | Patos |
+| 82 | Pedra Lavrada |
+| 83 | Piancó |
+| 84 | Picuí |
+| 85 | Pocinhos |
+| 86 | Poço Dantas |
+| 87 | Poço de José de Moura |
+| 88 | Pombal |
+| 89 | Princesa Isabel |
+| 90 | Puxinanã |
+| 91 | Queimadas |
+| 92 | Quixabá |
+| 93 | Remígio |
+| 94 | Riachão |
+| 95 | Riacho de Santo Antônio |
+| 96 | Riacho dos Cavalos |
+| 97 | Salgadinho |
+| 98 | Salgado de São Félix |
+| 99 | Santa Cecília |
+| 100 | Santa Cruz |
+| 101 | Santa Helena |
+| 102 | Santa Luzia |
+| 103 | Santa Teresinha |
+| 104 | Santana dos Garrotes |
+| 105 | Santo André |
+| 106 | São Bentinho |
+| 107 | São Bento |
+| 108 | São Domingos |
+| 109 | São Domingos do Cariri |
+| 110 | São Francisco |
+| 111 | São João do Cariri |
+| 112 | São João do Tigre |
+| 113 | São José da Lagoa Tapada |
+| 114 | São José de Caiana |
+| 115 | São José de Espinharas |
+| 116 | São José de Piranhas |
+| 117 | São José de Princesa |
+| 118 | São José do Bonfim |
+| 119 | São José do Brejo do Cruz |
+| 120 | São José do Sabugi |
+| 121 | São José dos Cordeiros |
+| 122 | São Mamede |
+| 123 | São Sebastião de Lagoa de Roça |
+| 124 | São Sebastião do Umbuzeiro |
+| 125 | Seridó (São Vicente do Seridó) |
+| 126 | Serra Branca |
+| 127 | Serraria |
+| 128 | Solânea |
+| 129 | Soledade |
+| 130 | Sossêgo |
+| 131 | Sousa |
+| 132 | Taperoá |
+| 133 | Tavares |
+| 134 | Tenório |
+| 135 | Triunfo |
+| 136 | Uiraúna |
+| 137 | Umbuzeiro |
+| 138 | Várzea |
+| 139 | Vieirópolis |
+| 140 | Zabelê |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

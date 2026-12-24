@@ -31,7 +31,10 @@ Considerando a solicitação do respectivo Estado, resolve:
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Terapia Intensiva Coronariana - UCO, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 16.023</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2083116</p></td><td><p>Santa Casa de Marília - Irmandade da Santa Casa de Misericórdia de Marília - Marília/SP</p></td><td><p></p></td></tr><tr><td><p>26.08 UCO</p></td><td><p></p></td><td><p>02</p></td></tr></table>
+| Proposta SAIPS: 16.023 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2083116 | Santa Casa de Marília - Irmandade da Santa Casa de Misericórdia de Marília - Marília/SP |  |
+| 26.08 UCO |  | 02 |
 
 **Art. 2º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

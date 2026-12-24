@@ -23,6 +23,14 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 04/2024, publicado no Diário Oficial da União de 10/07/2024, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola de Medicina Veterinária e Zootecnia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Anatomia, Patologia e Clínicas Veterinária</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Diagnóstico por Imagem (Radiologia dos Animais Domésticos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.073088/2024-03</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Não houve candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><em>Campus</em>: Salvador</td><td>Unidade Universitária: Escola de Medicina Veterinária e Zootecnia</td></tr>
+<tr><td>Departamento: Anatomia, Patologia e Clínicas Veterinária</td><td>Área de Conhecimento: Diagnóstico por Imagem (Radiologia dos Animais Domésticos)</td></tr>
+<tr><td>Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td>Denominação: Professor Adjunto / A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td>Processo: 23066.073088/2024-03</td><td>Vagas: 1</td></tr>
+<tr><td colspan="2">Não houve candidato aprovado</td></tr>
+</table>
 
 JEILSON BARRETO ANDRADE

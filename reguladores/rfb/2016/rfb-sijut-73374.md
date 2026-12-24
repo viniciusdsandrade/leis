@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73374/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73374/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73374"
-sha256_texto: "7f1e950227fc8bff779d3bfdbdb40ed2d64a6cc51aa77fb876a75ad180a4f783"
+sha256_texto: "ea8361f1d14989b875e37491eadbfe74401af69ad7933262edacb8c558288285"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 7, de 29 de março de 2016
@@ -29,13 +29,19 @@ declara:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSÉ  			ROBERTO DA SILVA</p>  		</td>  		<td>  			<p>312.828.730-91</p>  		</td>  		<td>  			<p>11065.720645/2016-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JÚLIO  			CESAR CORREA</p>  		</td>  		<td>  			<p>000.927.100-77</p>  		</td>  		<td>  			<p>11065.720321/2016-61</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| JOSÉ ROBERTO DA SILVA | 312.828.730-91 | 11065.720645/2016-08 |
+| JÚLIO CESAR CORREA | 000.927.100-77 | 11065.720321/2016-61 |
 
 **Art. 2º** Cancelada(s) a(s) inscrição(ões) no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, da(s) seguinte(s) pessoa(s):
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nº.  			REGISTRO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSÉ  			ROBERTO DA SILVA</p>  		</td>  		<td>  			<p>312.828.730-91</p>  		</td>  		<td>  			<p>10A.01.308</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JÚLIO  			CESAR CORREA</p>  		</td>  		<td>  			<p>000.927.100-77</p>  		</td>  		<td>  			<p>10A.02.713</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Nº. REGISTRO |
+| --- | --- | --- |
+| JOSÉ ROBERTO DA SILVA | 312.828.730-91 | 10A.01.308 |
+| JÚLIO CESAR CORREA | 000.927.100-77 | 10A.02.713 |
 
 **Art. 3º** Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

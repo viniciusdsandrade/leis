@@ -29,7 +29,13 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Amanda Alcaraz da Silva</p></td>      <td rowspan="1" colspan="1"><p>9,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Talissa Dezanetti</p></td>      <td rowspan="1" colspan="1"><p>8,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Angela Teodósio da Silva</p></td>      <td rowspan="1" colspan="1"><p>7,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Mariana Arruda Silva</p></td>      <td rowspan="1" colspan="1"><p>7,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Cândice Laís Knöner Copetti</p></td>      <td rowspan="1" colspan="1"><p>7,79</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Amanda Alcaraz da Silva | 9,39 |
+| 2º | Talissa Dezanetti | 8,30 |
+| 3º | Angela Teodósio da Silva | 7,90 |
+| 4º | Mariana Arruda Silva | 7,85 |
+| 5º | Cândice Laís Knöner Copetti | 7,79 |
 
 Lista de pessoas candidatas com deficiência:
 

@@ -23,7 +23,11 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oHabilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa Multilaser Industrial Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o no59.717.553/0006-17, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pela habilitação definitiva em vigor, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Repetidores de sinal de dados para comunicação em redes por fio ou redes sem fio, baseados em técnica digital</p></td><td><p>RE054; RE055; RE056</p></td></tr><tr><td><p>Modem para rede de fibra óptica</p></td><td><p>RE880; RE881; RE882; RE883; RE902; RE903; RE904; RE905; RE906; RE907; RE908; RE910</p></td></tr><tr><td><p>Roteador digital para rede sem fio, do tipo Access Point</p></td><td><p>RE011; RE401; RE402; RE403; RE404; RE405; RE020; RE022; RE413; RE414; RE415; RE416; RE417; RE418; RE419; RE420; RE421; RE422; RE423</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Repetidores de sinal de dados para comunicação em redes por fio ou redes sem fio, baseados em técnica digital | RE054; RE055; RE056 |
+| Modem para rede de fibra óptica | RE880; RE881; RE882; RE883; RE902; RE903; RE904; RE905; RE906; RE907; RE908; RE910 |
+| Roteador digital para rede sem fio, do tipo Access Point | RE011; RE401; RE402; RE403; RE404; RE405; RE020; RE022; RE413; RE414; RE415; RE416; RE417; RE418; RE419; RE420; RE421; RE422; RE423 |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64474/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64474/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64474"
-sha256_texto: "42dc461762b4219ea00690396ea46457d1eecae4e60017e95de1ebe104185172"
+sha256_texto: "7748f6b2106f0249ebcc1f31cba47af3af3ce8372a2f2f2304f488acefa2ba5d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 71, de 21 de maio de 2015
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 **Art. 1º** Fica autorizado o fornecimento de 2.904 (dois mil, novecentos e quatro) selos de controle de Uísque Amarelo ao estabelecimento importador Möet Hennessy do Brasil – Vinhos e Destilados Ltda, inscrito no CNPJ sob nº 43.993.591/0004-09 e Registro Especial de Importador nº 10106/067, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por MacDonald & Muir Ltd, localizado em The Alba Campus, Livingston, West Lothian EH547LW, Scotland, UK:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Glenmorangie  			Original</p>  		</td>  		<td>  			<p>Glenmorangie</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>43%</p>  		</td>  		<td>  			<p>2.640</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Glenmorangie  			Nectar D’Or</p>  		</td>  		<td>  			<p>Glenmorangie</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>46%</p>  		</td>  		<td>  			<p>264</p>  		</td>  	</tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- |
+| Glenmorangie Original | Glenmorangie | 750 ml | 43% | 2.640 |
+| Glenmorangie Nectar D’Or | Glenmorangie | 750 ml | 46% | 264 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -29,10 +29,19 @@ Nº de Vagas: 03 (três), sendo uma destas, preferencialmente, reservada para pe
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Liziane Rosa Cardoso</p></td>      <td rowspan="1" colspan="1"><p>9,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Melina Hauck</p></td>      <td rowspan="1" colspan="1"><p>8,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Susana da Costa Aguiar</p></td>      <td rowspan="1" colspan="1"><p>8,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Bruna Samantha Marchi</p></td>      <td rowspan="1" colspan="1"><p>8,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Eduarda Gomes Ferrarini</p></td>      <td rowspan="1" colspan="1"><p>7,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Maiara Gonçalves dos Santos</p></td>      <td rowspan="1" colspan="1"><p>7,23</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Liziane Rosa Cardoso | 9,42 |
+| 2º | Melina Hauck | 8,73 |
+| 3º | Susana da Costa Aguiar | 8,31 |
+| 4º | Bruna Samantha Marchi | 8,30 |
+| 5º | Eduarda Gomes Ferrarini | 7,92 |
+| 6º | Maiara Gonçalves dos Santos | 7,23 |
 
 Lista de pessoas candidatas negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Liziane Rosa Cardoso</p></td>      <td rowspan="1" colspan="1"><p>9,42</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Liziane Rosa Cardoso | 9,42 |
 
 CARLA CERDOTE DA SILVA

@@ -31,7 +31,11 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JULIANE ARAÚJO GREINERT GOULART</p></td>      <td rowspan="1" colspan="1"><p>9,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>TAMARA CRISTINA MOREIRA LOPES</p></td>      <td rowspan="1" colspan="1"><p>8,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>CAMILA ALVES MOTA</p></td>      <td rowspan="1" colspan="1"><p>7,51</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | JULIANE ARAÚJO GREINERT GOULART | 9,27 |
+| 2º | TAMARA CRISTINA MOREIRA LOPES | 8,03 |
+| 3º | CAMILA ALVES MOTA | 7,51 |
 
 Lista de Pessoas com Deficiência:
 

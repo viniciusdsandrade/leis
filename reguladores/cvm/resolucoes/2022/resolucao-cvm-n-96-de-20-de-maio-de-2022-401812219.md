@@ -39,7 +39,23 @@ Subvenção e Assistência Governamentais
 
 Correlação às Normas Internacionais de Contabilidade - IAS 20 (BV2010)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>1 - 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>3 - 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBVENÇÃO GOVERNAMENTAL</p></td>      <td rowspan="1" colspan="1"><p>7 - 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativo não monetário obtido como subvenção governamental</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apresentação da subvenção no balanço patrimonial</p></td>      <td rowspan="1" colspan="1"><p>24 - 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apresentação da subvenção na demonstração do resultado</p></td>      <td rowspan="1" colspan="1"><p>29 - 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Perda da subvenção governamental</p></td>      <td rowspan="1" colspan="1"><p>32 - 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSISTÊNCIA GOVERNAMENTAL</p></td>      <td rowspan="1" colspan="1"><p>34 - 38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APLICAÇÃO DE PARCELA DO IMPOSTO DE RENDA DEVIDO EM FUNDOS DE INVESTIMENTO REGIONAIS</p></td>      <td rowspan="1" colspan="1"><p>38A - 38C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REDUÇÃO OU ISENÇÃO DE TRIBUTO EM ÁREA INCENTIVADA</p></td>      <td rowspan="1" colspan="1"><p>38D - 38E</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISPOSIÇÕES TRANSITÓRIAS</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REVOGAÇÃO DE OUTRO PRONUNCIAMENTO</p></td>      <td rowspan="1" colspan="1"><p>41 - 43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INTERPRETAÇÃO TÉCNICA - ASSISTÊNCIA GOVERNAMENTAL SEM RELAÇÃO ESPECÍFICA COM AS ATIVIDADES OPERACIONAIS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOTA EXPLICATIVA AO PRONUNCIAMENTO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| ALCANCE | 1 - 2 |
+| DEFINIÇÕES | 3 - 6 |
+| SUBVENÇÃO GOVERNAMENTAL | 7 - 33 |
+| Ativo não monetário obtido como subvenção governamental | 23 |
+| Apresentação da subvenção no balanço patrimonial | 24 - 28 |
+| Apresentação da subvenção na demonstração do resultado | 29 - 31 |
+| Perda da subvenção governamental | 32 - 33 |
+| ASSISTÊNCIA GOVERNAMENTAL | 34 - 38 |
+| APLICAÇÃO DE PARCELA DO IMPOSTO DE RENDA DEVIDO EM FUNDOS DE INVESTIMENTO REGIONAIS | 38A - 38C |
+| REDUÇÃO OU ISENÇÃO DE TRIBUTO EM ÁREA INCENTIVADA | 38D - 38E |
+| DIVULGAÇÃO | 39 |
+| DISPOSIÇÕES TRANSITÓRIAS | 40 |
+| REVOGAÇÃO DE OUTRO PRONUNCIAMENTO | 41 - 43 |
+| INTERPRETAÇÃO TÉCNICA - ASSISTÊNCIA GOVERNAMENTAL SEM RELAÇÃO ESPECÍFICA COM AS ATIVIDADES OPERACIONAIS |  |
+| NOTA EXPLICATIVA AO PRONUNCIAMENTO |  |
 
 Alcance
 

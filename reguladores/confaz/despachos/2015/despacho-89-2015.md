@@ -25,6 +25,8 @@ baixado_em: 2026-11-28
 
 **Nº 89 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento da empresa fabricante - convertedora a seguir identificada para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>Roberto Grecco Junior Papelaria - ME</p> </td> <td> <p>Rua Romão Fernandes, 131 –  Jardim Heitor Rigon – Ribeirão Preto – SP – CEP: 14062-033</p> </td> <td> <p>11.949.300/0001-38</p> </td> <td> <p>582.942.853.114</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| Roberto Grecco Junior Papelaria - ME | Rua Romão Fernandes, 131 – Jardim Heitor Rigon – Ribeirão Preto – SP – CEP: 14062-033 | 11.949.300/0001-38 | 582.942.853.114 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

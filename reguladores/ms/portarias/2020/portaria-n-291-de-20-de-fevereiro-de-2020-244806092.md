@@ -33,7 +33,9 @@ Considerando o Parecer Técnico nº 1482/2019, contido no NUP-SEI nº 25000.2281
 
 **Art. 1º** Fica suspensa a transferência de incentivos financeiros de custeio de Qualificação da Unidade de Pronto Atendimento - UPA 24h, localizada no Município de Angra dos Reis (RJ), por descumprimento de requisitos exigidos nas Portarias de Consolidação nº 3/GM/MS e nº 6/GM/MS, de 28 de setembro de 2017, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Gestão</p></td><td><p>Portaria de qualificação em Custeio</p></td><td><p>Total a ser suspenso TETO MAC (Anual R$)</p></td></tr><tr><td><p>RJ</p></td><td><p>330010</p></td><td><p>Angra dos Reis</p></td><td><p>6559565</p></td><td><p>Opção VIII</p></td><td><p>Municipal</p></td><td><p>Portaria nº 243/GM/MS, de 19 de fevereiro de 2013</p></td><td><p>3.000.000,00</p></td></tr></table>
+| UF | IBGE | Município | CNES | Custeio | Gestão | Portaria de qualificação em Custeio | Total a ser suspenso TETO MAC (Anual R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330010 | Angra dos Reis | 6559565 | Opção VIII | Municipal | Portaria nº 243/GM/MS, de 19 de fevereiro de 2013 | 3.000.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

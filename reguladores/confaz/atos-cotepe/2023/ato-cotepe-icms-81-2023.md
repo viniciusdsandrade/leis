@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria de Estado de Fazenda de Minas Gerais
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>MINAS GERAIS</strong></p> </td> </tr><tr><td> <p>90.</p> </td> <td> <p>VORTEX AVIATION ENGENHARIA E MANUTENÇÃO DE AERONAVES LTDA</p> <p>CNPJ: 47.328.595/0001-72</p> <p>IE: 004442374.00-10</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>MINAS GERAIS</strong></td></tr>
+<tr><td>90.</td><td>VORTEX AVIATION ENGENHARIA E MANUTENÇÃO DE AERONAVES LTDA<br>CNPJ: 47.328.595/0001-72<br>IE: 004442374.00-10</td></tr>
+</table>
 
 ”.
 

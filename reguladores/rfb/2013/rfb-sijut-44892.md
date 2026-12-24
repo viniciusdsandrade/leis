@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44892/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44892/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44892"
-sha256_texto: "f2e1d5683e70b1856f25b500c601010d3286f481e356a84afb1e2506dcccfdf8"
+sha256_texto: "ca6f00306cfd1762e335e198dff8a4138110dc74c56aaa30072cbff21e82d3da"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 17, de 14 de agosto de 2013
@@ -25,7 +25,11 @@ O INSPETOR CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1°** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>RAMON PEREIRA AJAUJO </p>    </td>    <td>    <p>098.400.827-60 </p>    </td>    <td>    <p>12466.721046/2013-09 </p>    </td>   </tr>   <tr>    <td>    <p>ANTONIO LUIZ SABINO FILHO </p>    </td>    <td>    <p>122.965.497-64 </p>    </td>    <td>    <p>12466.721539/2013-31 </p>    </td>   </tr>   <tr>    <td>    <p>GABRIEL DE CARVALHO QUADROS CAMPOS </p>    </td>    <td>    <p>130.372.647-56 </p>    </td>    <td>    <p>12466.721826/2013-41 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| RAMON PEREIRA AJAUJO | 098.400.827-60 | 12466.721046/2013-09 |
+| ANTONIO LUIZ SABINO FILHO | 122.965.497-64 | 12466.721539/2013-31 |
+| GABRIEL DE CARVALHO QUADROS CAMPOS | 130.372.647-56 | 12466.721826/2013-41 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

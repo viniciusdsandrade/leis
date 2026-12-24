@@ -29,11 +29,15 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitado o Hospital Dom Tomas, localizado em Petrolina (PE), como Unidade de Assistência de Alta Complexidade em Oncologia - UNACON (Código 17.06).
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital Dom Tomas</p></td><td><p>9262407</p></td><td><p>UNACON</p></td><td><p>10.730.125/0004-73</p></td></tr></table>
+| Estabelecimento - Município/UF | CNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Hospital Dom Tomas | 9262407 | UNACON | 10.730.125/0004-73 |
 
 **Art. 2º** Fica desabilitado o Hospital Dom Malan, localizado em Petrolina (PE), como Unidade de Assistência de Alta Complexidade em Oncologia - UNACON (Código 17.06).
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CNES</p></td><td><p>Desabilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital Dom Malan</p></td><td><p>2430711</p></td><td><p>UNACON</p></td><td><p>10.358.190/0001-77</p></td></tr></table>
+| Estabelecimento - Município/UF | CNES | Desabilitação | CNPJ |
+| --- | --- | --- | --- |
+| Hospital Dom Malan | 2430711 | UNACON | 10.358.190/0001-77 |
 
 **Art. 3º** O impacto financeiro gerado por esta Portaria deverá onerar o teto financeiro de Média e Alta Complexidade do Estado de Pernambuco.
 

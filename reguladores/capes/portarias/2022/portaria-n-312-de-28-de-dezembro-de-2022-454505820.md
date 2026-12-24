@@ -27,15 +27,31 @@ A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR 
 
 **Parágrafo único.** Em virtude da realização da Avaliação Quadrienal no ano de 2021, excepcionalmente, o calendário a seguir contemplará também o Coleta ano base 2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Atividade</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Data</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2021</p><p>Preenchimento e chancela dos dados pelo coordenador do programa</p><p>*Todas as informações</p></td>      <td rowspan="1" colspan="1"><p>Até 24/03/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2021</p><p>Homologação pela pró-reitoria</p></td>      <td rowspan="1" colspan="1"><p>Até 31/03/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2022</p><p>Preenchimento e chancela dos dados pelo coordenador do programa</p><p>*Todas as informações</p></td>      <td rowspan="1" colspan="1"><p>Até 26/05/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2022</p><p>Homologação pela pró-reitoria</p></td>      <td rowspan="1" colspan="1"><p>Até 02/06/2023</p></td>     </tr>    </tbody>   </table>
+| **Atividade** | **Data** |
+| --- | --- |
+| COLETA - ano base 2021<br>Preenchimento e chancela dos dados pelo coordenador do programa<br>\*Todas as informações | Até 24/03/2023 |
+| COLETA - ano base 2021<br>Homologação pela pró-reitoria | Até 31/03/2023 |
+| COLETA - ano base 2022<br>Preenchimento e chancela dos dados pelo coordenador do programa<br>\*Todas as informações | Até 26/05/2023 |
+| COLETA - ano base 2022<br>Homologação pela pró-reitoria | Até 02/06/2023 |
 
 **Art. 3º** A submissão e a análise das propostas de cursos novos para o ano de 2023 seguirão o calendário abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Atividade</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Data</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Revisão e publicação dos Documentos Orientadores de APCN</p></td>      <td rowspan="1" colspan="1"><p>Até 04/08/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de submissão das propostas de cursos novos</p></td>      <td rowspan="1" colspan="1"><p>02/10/2023 a 17/11/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise documental</p></td>      <td rowspan="1" colspan="1"><p>20/11/2023 a 31/01/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise de mérito pelas comissões de Área de Avaliação</p></td>      <td rowspan="1" colspan="1"><p>A partir de 05/02/2024</p></td>     </tr>    </tbody>   </table>
+| **Atividade** | **Data** |
+| --- | --- |
+| Revisão e publicação dos Documentos Orientadores de APCN | Até 04/08/2023 |
+| Período de submissão das propostas de cursos novos | 02/10/2023 a 17/11/2023 |
+| Análise documental | 20/11/2023 a 31/01/2024 |
+| Análise de mérito pelas comissões de Área de Avaliação | A partir de 05/02/2024 |
 
 **Art. 4º** Os procedimentos de alterações aplicáveis aos programas de pós-graduação stricto sensu regulares e em funcionamento seguirão o calendário abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Procedimento</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Atividade</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Data</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fusão;</p><p>Migração;</p><p>Mudança da forma de atuação (singular ou associativa).</p></td>      <td rowspan="1" colspan="1"><p>Submissão</p></td>      <td rowspan="1" colspan="1"><p>05/06/2023 a 30/06/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fusão e Migração;</p><p>Mudança da forma de atuação (singular ou associativa);</p></td>      <td rowspan="1" colspan="1"><p>Análise técnica DAV</p></td>      <td rowspan="1" colspan="1"><p>03/07/2023 a 11/08/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança de nomenclatura;</p></td>      <td rowspan="1" colspan="1"><p>Análise de mérito - Áreas de Avaliação</p></td>      <td rowspan="1" colspan="1"><p>14/08/2023 a 20/10/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança da área básica ou de área de avaliação;</p></td>      <td rowspan="1" colspan="1"><p>Análise pelo CTC-ES*</p></td>      <td rowspan="1" colspan="1"><p>Até 30/11/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança da modalidade do programa (acadêmico ou profissional).</p></td>      <td rowspan="1" colspan="1"><p>Publicação do resultado</p></td>      <td rowspan="1" colspan="1"><p>Até 20/12/2023</p></td>     </tr>    </tbody>   </table>
+| **Procedimento** | **Atividade** | **Data** |
+| --- | --- | --- |
+| Fusão;<br>Migração;<br>Mudança da forma de atuação (singular ou associativa). | Submissão | 05/06/2023 a 30/06/2023 |
+| Fusão e Migração;<br>Mudança da forma de atuação (singular ou associativa); | Análise técnica DAV | 03/07/2023 a 11/08/2023 |
+| Mudança de nomenclatura; | Análise de mérito - Áreas de Avaliação | 14/08/2023 a 20/10/2023 |
+| Mudança da área básica ou de área de avaliação; | Análise pelo CTC-ES\* | Até 30/11/2023 |
+| Mudança da modalidade do programa (acadêmico ou profissional). | Publicação do resultado | Até 20/12/2023 |
 
 \*No que for pertinente.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43660/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43660/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43660"
-sha256_texto: "c47ff1a6cbf5dc77de56e10ce529558ee9a7310bf6ea74be7e7245d8353eb00a"
+sha256_texto: "d212a8733b5950e586ba912ce4243d380e8627b606649eb5eda079b5ea5e3ba0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 121, de 8 de julho de 2013
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 3.692 (três mil seiscentos e noventa e dois) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Qtde Unidades </p>    </td>    <td>    <p>Qtde Caixas </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>CARACTERÍSTICA    DO PRODUTO </p>    </td>   </tr>   <tr>    <td>    <p>2.802 </p>    </td>    <td>    <p>467 </p>    </td>    <td>    <p>MACALLAN AMBER </p>    </td>    <td>    <p>Em caixas    de 6 garrafas de 700 ml 40 GL idade até 12 anos. Uísque origem Escócia. </p>    </td>   </tr>   <tr>    <td>    <p>888 </p>    </td>    <td>    <p>148 </p>    </td>    <td>    <p>MACALLAN RUBY </p>    </td>    <td>    <p>Em caixas    de 6 garrafas de 700 ml 43 GL idade até 18 anos. Uísque origem Escócia. </p>    </td>   </tr>   <tr>    <td>    <p>2 </p>    </td>    <td>    <p>2 </p>    </td>    <td>    <p>MACALLAN M DECANTER</p>    </td>    <td>    <p>Em caixas    de 1 garrafas de 700 ml 44,5 GL idade acima de 18 anos. Uísque origem    Escócia. </p>    </td>   </tr>  </table>
+| Qtde Unidades | Qtde Caixas | Marca Comercial | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| 2.802 | 467 | MACALLAN AMBER | Em caixas de 6 garrafas de 700 ml 40 GL idade até 12 anos. Uísque origem Escócia. |
+| 888 | 148 | MACALLAN RUBY | Em caixas de 6 garrafas de 700 ml 43 GL idade até 18 anos. Uísque origem Escócia. |
+| 2 | 2 | MACALLAN M DECANTER | Em caixas de 1 garrafas de 700 ml 44,5 GL idade acima de 18 anos. Uísque origem Escócia. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

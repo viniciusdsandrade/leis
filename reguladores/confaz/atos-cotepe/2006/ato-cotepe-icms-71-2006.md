@@ -25,31 +25,64 @@ Registro ECF n° 085. Alteração de Registro do ECF de marca EPSON, tipo ECF-IF
 
 1\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>     <p>      Razão Social     </p>    </td>    <td>     <p>      1.2.     CNPJ     </p>    </td>   </tr><tr><td>     <p>      EPSON DO BRASIL IND. E COM. LTDA.     </p>    </td>    <td>     <p>      52.106.911/0001-00     </p>    </td>   </tr></table>
+| Razão Social | 1.2. CNPJ |
+| --- | --- |
+| EPSON DO BRASIL IND. E COM. LTDA. | 52.106.911/0001-00 |
 
 2\. IDENTIFICAÇÃO DO EQUIPAMENTO
 
-<table><tr><td colspan="3">     <p>      EQUIPAMENTO     </p>    </td>    <td colspan="3">     <p>      SOFTWARE BÁSICO             </p><p></p>               </td>   </tr><tr><td>     <p>      MARCA     </p>    </td>    <td>     <p>      TIPO     </p>    </td>    <td>     <p>      MODELO     </p>    </td>    <td>     <p>      VERSÃO     </p>    </td>    <td>     <p>      CHECKSUM     </p>    </td>    <td>     <p>      MEMÓRIA     </p>    </td>   </tr><tr><td>     <p>      EPSON     </p>    </td>    <td>     <p>      ECF-IF     </p>    </td>    <td>     <p>      TM-T81 FBII     </p>    </td>    <td>     <p>      01.00.04     </p>    </td>    <td>     <p>      E038hex     </p>    </td>    <td>     <p>      M27C4001     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>MARCA</td><td>TIPO</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>MEMÓRIA</td></tr>
+<tr><td>EPSON</td><td>ECF-IF</td><td>TM-T81 FBII</td><td>01.00.04</td><td>E038hex</td><td>M27C4001</td></tr>
+</table>
 
 3\. CARACTERISTICA DO EQUIPAMENTO CONFERIDA PELO SOFTWARE BÁSICO:
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      CARACTERISTICAS     </p>    </td>    <td>     <p>      SITUAÇÃO     </p>    </td>   </tr><tr><td>     <p>      3.1.     </p>    </td>    <td>     <p>      Impressão de cheque     </p>    </td>    <td>     <p>      Não     </p>    </td>   </tr><tr><td>     <p>      3.2.     </p>    </td>    <td>     <p>      Autenticação     </p>    </td>    <td>     <p>      Não     </p>    </td>   </tr></table>
+| ITEM | CARACTERISTICAS | SITUAÇÃO |
+| --- | --- | --- |
+| 3.1. | Impressão de cheque | Não |
+| 3.2. | Autenticação | Não |
 
 3.3.OPERAÇÃO DE CANCELAMENTO, ACRÉSCIMO E DESCONTO:
 
-<table><tr><td colspan="6">     <p>      CANCELAMENTO     </p>    </td>    <td colspan="4">     <p>      ACRÉSCIMO     </p>    </td>    <td colspan="4">     <p>      DESCONTO     </p>    </td>   </tr><tr><td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Cupom Emitido     </p>    </td>    <td colspan="2">     <p>      Cupom em Emissão     </p>    </td>    <td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Subtotal     </p>    </td>    <td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Subtotal     </p>    </td>   </tr><tr><td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>   </tr><tr><td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td colspan="2">     <p>      Observação:     </p>    </td>    <td colspan="12">     <p>      Desconto em ISSQN mediante parâmetro de    programação.     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="6">CANCELAMENTO</td><td colspan="4">ACRÉSCIMO</td><td colspan="4">DESCONTO</td></tr>
+<tr><td colspan="2">Item</td><td colspan="2">Cupom Emitido</td><td colspan="2">Cupom em Emissão</td><td colspan="2">Item</td><td colspan="2">Subtotal</td><td colspan="2">Item</td><td colspan="2">Subtotal</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+<tr><td colspan="2">Observação:</td><td colspan="12">Desconto em ISSQN mediante parâmetro de programação.</td></tr>
+</table>
 
 4.CARACTERISTICAS DO EQUIPAMENTO CONFERIDAS PELO HARDWARE:
 
-<table><tr><td colspan="7">     <p>      LACRAÇÃO     </p>    </td>   </tr><tr><td colspan="2">     <p>      Quantidade de Lacres: 01     </p>    </td>    <td colspan="5">     <p>      EXTERNO: Está localizado na parte inferior    posterior do ECF junto ao Módulo fiscal, e o fio de lacração transpassa    orifícios de peças que impedem o acesso aos parafusos de fixação do módulo    fiscal no mecanismo impressor.     </p>    </td>   </tr><tr><td colspan="2">     <p>      Quantidade de Lacres: 01     </p>    </td>    <td colspan="5">     <p>      INTERNO: Para lacração do dispositivo do software    básico é composto de peça metálica em "U" que transpassa a região    resinada do dispositivo de MFD, a placa de circuito impresso da PCF, o    soquete PLCC da OTP EPROM e plaqueta de acrílico transparente. O fio de    lacração atravessa as extremidades da peça metálica em "U"    impedindo a remoção da plaqueta de acrílico que impede a remoção da OTP    EPROM.     </p>    </td>   </tr><tr><td colspan="7">     <p>      PLAQUETA DE IDENTIFICAÇÃO     </p>    </td>   </tr><tr><td>     <p>      Material: Alumínio     </p>    </td>    <td colspan="4">     <p>      Fixação: REBITE E AUTO ADESIVO     </p>    </td>    <td colspan="2">     <p>      Local: Lateral do Módulo Fiscal     </p>    </td>   </tr><tr><td colspan="7">     <p>      MECANISMO IMPRESSOR     </p>    </td>   </tr><tr><td colspan="3">     <p>      Marca: SEIKO EPSON     </p>    </td>    <td>     <p>      Modelo: TM-T81     </p>    </td>    <td colspan="2">     <p>      Impressão: Térmico     </p>    </td>    <td>     <p>      Colunas: 56     </p>    </td>   </tr><tr><td colspan="7">     <p>      SENSOR DE PAPEL: Eletro-Mecânico     </p>    </td>   </tr><tr><td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>   </tr></table>
+<table>
+<tr><td colspan="7">LACRAÇÃO</td></tr>
+<tr><td colspan="2">Quantidade de Lacres: 01</td><td colspan="5">EXTERNO: Está localizado na parte inferior posterior do ECF junto ao Módulo fiscal, e o fio de lacração transpassa orifícios de peças que impedem o acesso aos parafusos de fixação do módulo fiscal no mecanismo impressor.</td></tr>
+<tr><td colspan="2">Quantidade de Lacres: 01</td><td colspan="5">INTERNO: Para lacração do dispositivo do software básico é composto de peça metálica em "U" que transpassa a região resinada do dispositivo de MFD, a placa de circuito impresso da PCF, o soquete PLCC da OTP EPROM e plaqueta de acrílico transparente. O fio de lacração atravessa as extremidades da peça metálica em "U" impedindo a remoção da plaqueta de acrílico que impede a remoção da OTP EPROM.</td></tr>
+<tr><td colspan="7">PLAQUETA DE IDENTIFICAÇÃO</td></tr>
+<tr><td>Material: Alumínio</td><td colspan="4">Fixação: REBITE E AUTO ADESIVO</td><td colspan="2">Local: Lateral do Módulo Fiscal</td></tr>
+<tr><td colspan="7">MECANISMO IMPRESSOR</td></tr>
+<tr><td colspan="3">Marca: SEIKO EPSON</td><td>Modelo: TM-T81</td><td colspan="2">Impressão: Térmico</td><td>Colunas: 56</td></tr>
+<tr><td colspan="7">SENSOR DE PAPEL: Eletro-Mecânico</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 4.1. CONECTORES E JUMPERS DA PCF:
 
-<table><tr><td>     <p>      IDENTIFICAÇÃO     </p>    </td>    <td>     <p>      LOCAL     </p>    </td>    <td>     <p>      TIPO     </p>    </td>    <td>     <p>      FUNÇÃO     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN1     </p>    </td>    <td>     <p>      EXTERNO     </p>    </td>    <td>     <p>      RJ45     </p>    </td>    <td>     <p>      COMUNICAÇÃO SERIAL (PC)     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN2     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      8+7+8+7 PINOS     </p>    </td>    <td>     <p>      COMUNICAÇÃO SERIAL COM O MECANISMO IMPRESSOR     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN3     </p>    </td>    <td>     <p>      EXTERNO     </p>    </td>    <td>     <p>      DB9 FÊMEA     </p>    </td>    <td>     <p>      COMUNICAÇÃO SERIAL (FISCO)     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN4     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      "FLAT-CABLE" 40 VIAS     </p>    </td>    <td>     <p>      CONEXÃO COM A MEMÓRIA FISCAL(MF)     </p>    </td>   </tr><tr><td>     <p>      CONECTOR CN5     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      BARRA 2X6 PINOS     </p>    </td>    <td>     <p>      JUMPERS:     </p>     <p>      SW1: PINOS 1 E 2: COMUNICAÇÃO SINCRONA OU    ASSÍNCRONA (INTERLIGADOS =&gt; SÍNCRONA);     </p>     <p>      SW2: PINOS 3 E 4: AUTENTICAÇÃO PRESENTE OU AUSENTE    (INTERLIGADOS =&gt; PRESENTE);     </p>     <p>      SW3: PINOS 5 E 6: ATRIBUTOS DE CARACTER POR LINHA    OU PALAVRA (INTERLIGADOS =&gt;POR PALAVRA);     </p>     <p>      SW4: PINOS 7 E 8: RECUPERAÇÃO DA MEMÓRIA DE    TRABALHO;     </p>     <p>      SW5: PINOS 11 E 12: NÃO INTERLIGADOS =&gt;    ATIVAÇÃO DA INTERVENÇÃO TÉCNICA; NOTA: PINOS 9 E 10 INEXISTENTES.     </p>    </td>   </tr></table>
+| IDENTIFICAÇÃO | LOCAL | TIPO | FUNÇÃO |
+| --- | --- | --- | --- |
+| CONECTOR CN1 | EXTERNO | RJ45 | COMUNICAÇÃO SERIAL (PC) |
+| CONECTOR CN2 | INTERNO | 8+7+8+7 PINOS | COMUNICAÇÃO SERIAL COM O MECANISMO IMPRESSOR |
+| CONECTOR CN3 | EXTERNO | DB9 FÊMEA | COMUNICAÇÃO SERIAL (FISCO) |
+| CONECTOR CN4 | INTERNO | "FLAT-CABLE" 40 VIAS | CONEXÃO COM A MEMÓRIA FISCAL(MF) |
+| CONECTOR CN5 | INTERNO | BARRA 2X6 PINOS | JUMPERS:<br>SW1: PINOS 1 E 2: COMUNICAÇÃO SINCRONA OU ASSÍNCRONA (INTERLIGADOS =&gt; SÍNCRONA);<br>SW2: PINOS 3 E 4: AUTENTICAÇÃO PRESENTE OU AUSENTE (INTERLIGADOS =&gt; PRESENTE);<br>SW3: PINOS 5 E 6: ATRIBUTOS DE CARACTER POR LINHA OU PALAVRA (INTERLIGADOS =&gt;POR PALAVRA);<br>SW4: PINOS 7 E 8: RECUPERAÇÃO DA MEMÓRIA DE TRABALHO;<br>SW5: PINOS 11 E 12: NÃO INTERLIGADOS =&gt; ATIVAÇÃO DA INTERVENÇÃO TÉCNICA; NOTA: PINOS 9 E 10 INEXISTENTES. |
 
 4.2. MEMÓRIA FISCAL:
 
-<table><tr><td>     <p>      TIPO     </p>    </td>    <td>     <p>      IDENTIFICAÇÃO     </p>    </td>    <td>     <p>      CAPACIDADE     </p>    </td>    <td>     <p>      RECEPTÁCULO ADICIONAL     </p>    </td>   </tr><tr><td>     <p>      OTP PROM     </p>    </td>    <td>     <p>      AT27LV040     </p>    </td>    <td>     <p>      512 Kbytes     </p>    </td>    <td>     <p>      Nenhum     </p>    </td>   </tr></table>
+| TIPO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL |
+| --- | --- | --- | --- |
+| OTP PROM | AT27LV040 | 512 Kbytes | Nenhum |
 
 4.3. MEMÓRIA DE FITA-DETALHE: Fixa na Placa Fiscal, com capacidade de armazenamento de 128 MB ou 256 MB.
 

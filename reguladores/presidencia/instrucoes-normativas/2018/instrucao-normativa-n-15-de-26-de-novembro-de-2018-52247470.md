@@ -27,7 +27,8 @@ Considerando que o art. 12º da Resolução nº 139 do Comitê Gestor da ICP-Bra
 
 "...................................................................................................................................................
 
-<table><tr></tr><tr><td><p>Algoritmo</p></td><td><p>RSA ou ECC-Brainpool (conforme RFC 5639) ou Ed448-Goldilocks (PureEdDSA e HashEdDSA, conforme RFC 8032) ou E-521 (Conforme parâmetros da curva estabelecidos neste DOC-ICP-01.01, PureEdDSA e HashEdDSA, conforme RFC 8032).</p></td></tr></table>
+| Algoritmo | RSA ou ECC-Brainpool (conforme RFC 5639) ou Ed448-Goldilocks (PureEdDSA e HashEdDSA, conforme RFC 8032) ou E-521 (Conforme parâmetros da curva estabelecidos neste DOC-ICP-01.01, PureEdDSA e HashEdDSA, conforme RFC 8032). |
+| --- | --- |
 
 " (NR)
 
@@ -35,7 +36,8 @@ Considerando que o art. 12º da Resolução nº 139 do Comitê Gestor da ICP-Bra
 
 "..................................................................................................................................................
 
-<table><tr></tr><tr><td><p>Algoritmo</p></td><td><p>RSA ou ECC-Brainpool (conforme RFC 5639) ou Curve25519 (Conforme RFC 7748) ou Ed25519 (PureEdDSA e HashEdDSA, conforme RFC 8032) ou Ed448-Goldilocks (PureEdDSA e HashEdDSA, conforme RFC 8032) ou E-521 (Conforme parâmetros da curva estabelecidos neste DOC-ICP-01.01, PureEdDSA e HashEdDSA, conforme RFC 8032).</p></td></tr></table>
+| Algoritmo | RSA ou ECC-Brainpool (conforme RFC 5639) ou Curve25519 (Conforme RFC 7748) ou Ed25519 (PureEdDSA e HashEdDSA, conforme RFC 8032) ou Ed448-Goldilocks (PureEdDSA e HashEdDSA, conforme RFC 8032) ou E-521 (Conforme parâmetros da curva estabelecidos neste DOC-ICP-01.01, PureEdDSA e HashEdDSA, conforme RFC 8032). |
+| --- | --- |
 
 " (NR)
 
@@ -43,7 +45,8 @@ Considerando que o art. 12º da Resolução nº 139 do Comitê Gestor da ICP-Bra
 
 "..................................................................................................................................................
 
-<table><tr></tr><tr><td><p>Suíte de Assinatura</p></td><td><p>sha1WithRSAEncryption</p><p>sha512WithRSAEncryption</p><p>sha512WithECDSAEncryption</p><p>id-Ed448, id-Ed521</p><p>id-Ed448ph, id-Ed521ph</p></td></tr></table>
+| Suíte de Assinatura | sha1WithRSAEncryption<br>sha512WithRSAEncryption<br>sha512WithECDSAEncryption<br>id-Ed448, id-Ed521<br>id-Ed448ph, id-Ed521ph |
+| --- | --- |
 
 " (NR)
 
@@ -51,7 +54,8 @@ Considerando que o art. 12º da Resolução nº 139 do Comitê Gestor da ICP-Bra
 
 "...................................................................................................................................................
 
-<table><tr></tr><tr><td><p>Suíte de Assinatura</p></td><td><p>sha1WithRSAEncryption</p><p>sha256WithRSAEncryption</p><p>sha256WithECDSAEncryptin</p><p>sha512WithRSAEncryption</p><p>sha512WithECDSAEncryption</p><p>id-Ed25519, id-Ed448, id-Ed521</p><p>id-Ed25519ph, id-Ed448ph, id-Ed521ph</p></td></tr></table>
+| Suíte de Assinatura | sha1WithRSAEncryption<br>sha256WithRSAEncryption<br>sha256WithECDSAEncryptin<br>sha512WithRSAEncryption<br>sha512WithECDSAEncryption<br>id-Ed25519, id-Ed448, id-Ed521<br>id-Ed25519ph, id-Ed448ph, id-Ed521ph |
+| --- | --- |
 
 " (NR)
 
@@ -59,7 +63,8 @@ Considerando que o art. 12º da Resolução nº 139 do Comitê Gestor da ICP-Bra
 
 "...................................................................................................................................................
 
-<table><tr></tr><tr><td><p>Algoritmo de Assinatura</p></td><td><p>sha1WithRSAEncryption</p><p>sha256WithRSAEncryption</p><p>sha256WithECDSAEncryption</p><p>sha512WithRSAEncryption</p><p>sha512WithECDSAEncryption</p><p>id-Ed448, id-Ed521</p><p>id-Ed448ph, id-Ed521ph</p></td></tr></table>
+| Algoritmo de Assinatura | sha1WithRSAEncryption<br>sha256WithRSAEncryption<br>sha256WithECDSAEncryption<br>sha512WithRSAEncryption<br>sha512WithECDSAEncryption<br>id-Ed448, id-Ed521<br>id-Ed448ph, id-Ed521ph |
+| --- | --- |
 
 " (NR)
 
@@ -67,7 +72,8 @@ Considerando que o art. 12º da Resolução nº 139 do Comitê Gestor da ICP-Bra
 
 ".................................................................................................................................................
 
-<table><tr></tr><tr><td><p>Suíte de Assinatura</p></td><td><p>sha1WithRSAEncryption</p><p>sha256WithRSAEncryption</p><p>sha256WithECDSAEncryption</p><p>sha512WithRSAEncryption</p><p>sha512WithECDSAEncryption</p><p>id-Ed25519, id-Ed448, id-Ed521</p><p>id-Ed25519ph, id-Ed448ph, id-Ed521ph</p></td></tr></table>
+| Suíte de Assinatura | sha1WithRSAEncryption<br>sha256WithRSAEncryption<br>sha256WithECDSAEncryption<br>sha512WithRSAEncryption<br>sha512WithECDSAEncryption<br>id-Ed25519, id-Ed448, id-Ed521<br>id-Ed25519ph, id-Ed448ph, id-Ed521ph |
+| --- | --- |
 
 " (NR)
 
@@ -75,7 +81,8 @@ Considerando que o art. 12º da Resolução nº 139 do Comitê Gestor da ICP-Bra
 
 "...................................................................................................................................................
 
-<table><tr></tr><tr><td><p>Suíte de Assinatura</p></td><td><p>sha1WithRSAEncryption</p><p>sha256WithRSAEncryption</p><p>sha256WithECDSAEncryption</p><p>sha512WithRSAEncryption</p><p>sha512WithECDSAEncryption</p><p>id-Ed25519, id-Ed448, id-Ed521</p><p>id-Ed25519ph, id-Ed448ph, id-Ed521ph</p></td></tr></table>
+| Suíte de Assinatura | sha1WithRSAEncryption<br>sha256WithRSAEncryption<br>sha256WithECDSAEncryption<br>sha512WithRSAEncryption<br>sha512WithECDSAEncryption<br>id-Ed25519, id-Ed448, id-Ed521<br>id-Ed25519ph, id-Ed448ph, id-Ed521ph |
+| --- | --- |
 
 " (NR)
 
@@ -83,7 +90,21 @@ Considerando que o art. 12º da Resolução nº 139 do Comitê Gestor da ICP-Bra
 
 "...................................................................................................................................................
 
-<table><tr></tr><tr><td><p>Parâmetros para a curva E521</p></td></tr><tr><td><p>Parâmetros</p></td><td><p>-1486111801<strong>Valor</strong></p></td></tr><tr><td><p>p</p></td><td><p>p da E-521 (i.e., 2^521 - 1)</p></td></tr><tr><td><p>b</p></td><td><p>528</p></td></tr><tr><td><p>Codificação do GF(p)</p></td><td><p>527-bit codificação little-endian de {0, 1, ..., p-1}</p></td></tr><tr><td><p>H(x)</p></td><td><p>SHAKE256(dom5(phflag,context)||x, 132)</p></td></tr><tr><td><p>phflag</p></td><td><p>0</p></td></tr><tr><td><p>c</p></td><td><p>logaritmo base 2 do cofator da E-521 (i.e., 2)</p></td></tr><tr><td><p>n</p></td><td><p>520</p></td></tr><tr><td><p>d</p></td><td><p>d da E-521(i.e., -376014)</p></td></tr><tr><td><p>a</p></td><td><p>1</p></td></tr><tr><td><p>B</p></td><td><p>(X(P),Y(P)) da E-521 (i.e., (15710548 94184995387535939749894317568645297350402905821437625 18115230499438118852963259119606760410077267392791511 4267193389905003276673749012051148356041324, 12))</p></td></tr><tr><td><p>L</p></td><td><p>ordem da E-521 (i.e., 171619941503265242874 54751997703483043173588250358263523486158647963857958 49413675475876651663657849636693659065234142604319282 948702542317993421293670108523)</p></td></tr><tr><td><p>PH(x)</p></td><td><p>x (i.e., a função identidade)</p></td></tr></table>
+| Parâmetros para a curva E521 |  |
+| --- | --- |
+| Parâmetros | -1486111801**Valor** |
+| p | p da E-521 (i.e., 2^521 - 1) |
+| b | 528 |
+| Codificação do GF(p) | 527-bit codificação little-endian de {0, 1, ..., p-1} |
+| H(x) | SHAKE256(dom5(phflag,context)\|\|x, 132) |
+| phflag | 0 |
+| c | logaritmo base 2 do cofator da E-521 (i.e., 2) |
+| n | 520 |
+| d | d da E-521(i.e., -376014) |
+| a | 1 |
+| B | (X(P),Y(P)) da E-521 (i.e., (15710548 94184995387535939749894317568645297350402905821437625 18115230499438118852963259119606760410077267392791511 4267193389905003276673749012051148356041324, 12)) |
+| L | ordem da E-521 (i.e., 171619941503265242874 54751997703483043173588250358263523486158647963857958 49413675475876651663657849636693659065234142604319282 948702542317993421293670108523) |
+| PH(x) | x (i.e., a função identidade) |
 
 -1486112022 Ed521ph é o mesmo, mas com PH sendo SHA-3 (512 bits) ou SHAKE256(x, 64) e phflag sendo 1, i.e., é feito um hash antes da assinatura com Ed521, com a constante hash modificada.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55617/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55617/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55617"
-sha256_texto: "1b2c9c247e1e78f9f92eb777063a5f9981ad0eee73628ac77301e61818f4c677"
+sha256_texto: "18db6593d2a0f12476b1ad4633c5151dddbcab29c5a5d67ddc625ab909a5fd19"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 4, de 28 de agosto de 2014
@@ -43,4 +43,12 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ(s) das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>01.694.415/0001-75</p>  		</td>  		<td>  			<p>12.998.779/0001-65</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.000.937/0001-79</p>  		</td>  		<td>  			<p>24.363.129/0001-22</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.288.078/0001-65</p>  		</td>  		<td>  			<p>35.280.072/0001-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.473.290/0001-00</p>  		</td>  		<td>  			<p>35.650.472/0001-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.097.015/0001-94</p>  		</td>  		<td>  			<p>40.758.526/0001-50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.376.484/0001-42</p>  		</td>  		<td>  			<p>40.792.871/0001-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.704.476/0001-67</p>  		</td>  		<td>  			<p>40.802.803/0001-84</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.638.714/0001-09</p>  		</td>  		<td>  			<p>70.162.284/0001-06</p>  		</td>  	</tr>  </table>
+| 01.694.415/0001-75 | 12.998.779/0001-65 |
+| --- | --- |
+| 08.000.937/0001-79 | 24.363.129/0001-22 |
+| 08.288.078/0001-65 | 35.280.072/0001-14 |
+| 08.473.290/0001-00 | 35.650.472/0001-74 |
+| 09.097.015/0001-94 | 40.758.526/0001-50 |
+| 09.376.484/0001-42 | 40.792.871/0001-00 |
+| 10.704.476/0001-67 | 40.802.803/0001-84 |
+| 12.638.714/0001-09 | 70.162.284/0001-06 |

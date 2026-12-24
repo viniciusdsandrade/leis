@@ -37,7 +37,29 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 02 20 SP 07</p></td></tr><tr><td><p>I - responsável técnico: Roberto Ferreira Meirelles Júnior, cirurgião do aparelho digestivo, CRM 59696;</p></td></tr><tr><td><p>II - membro: Adriano Miziara Gonzalez, cirurgião do aparelho digestivo, CRM 76192;</p></td></tr><tr><td><p>III - membro: Alexandre Pereira de Oliveira, anestesiologista, CRM 100645;</p></td></tr><tr><td><p>IV - membro: Bruno Bindi, cirurgião do aparelho digestivo, CRM 120855;</p></td></tr><tr><td><p>V - membro: Eduardo Figueiredo Benedetti, cirurgião do aparelho digestivo, CRM 120394;</p></td></tr><tr><td><p>VI - membro: Rafael Antonio Arruda Pecora, cirurgião do aparelho digestivo, CRM 93933;</p></td></tr><tr><td><p>VII - membro: Fernando Luis Pandullo, hepatologista, CRM 72018;</p></td></tr><tr><td><p>VIII - membro: Thales Siqueira Di Tano, cirurgião geral, CRM 137579;</p></td></tr><tr><td><p>IX - membro: Igor Lepski Calil, cirurgião do aparelho digestivo, CRM 130079;</p></td></tr><tr><td><p>X - membro: Jefferson André da Silva Alves, cirurgião do aparelho digestivo, CRM 143316;</p></td></tr><tr><td><p>XI - membro: Rogério Povoa Barbosa, anestesiologista, CRM 108354;</p></td></tr></table>
+Nº do SNT: 1 02 20 SP 07
+
+I - responsável técnico: Roberto Ferreira Meirelles Júnior, cirurgião do aparelho digestivo, CRM 59696;
+
+II - membro: Adriano Miziara Gonzalez, cirurgião do aparelho digestivo, CRM 76192;
+
+III - membro: Alexandre Pereira de Oliveira, anestesiologista, CRM 100645;
+
+IV - membro: Bruno Bindi, cirurgião do aparelho digestivo, CRM 120855;
+
+V - membro: Eduardo Figueiredo Benedetti, cirurgião do aparelho digestivo, CRM 120394;
+
+VI - membro: Rafael Antonio Arruda Pecora, cirurgião do aparelho digestivo, CRM 93933;
+
+VII - membro: Fernando Luis Pandullo, hepatologista, CRM 72018;
+
+VIII - membro: Thales Siqueira Di Tano, cirurgião geral, CRM 137579;
+
+IX - membro: Igor Lepski Calil, cirurgião do aparelho digestivo, CRM 130079;
+
+X - membro: Jefferson André da Silva Alves, cirurgião do aparelho digestivo, CRM 143316;
+
+XI - membro: Rogério Povoa Barbosa, anestesiologista, CRM 108354;
 
 **Art. 2°** Fica concedida autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -45,7 +67,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 20 SP 06</p></td></tr><tr><td><p>I - responsável técnico: André Domingos Pinto Ruppert, oftalmologista, CRM 169897.</p></td></tr></table>
+Nº do SNT: 1 11 20 SP 06
+
+I - responsável técnico: André Domingos Pinto Ruppert, oftalmologista, CRM 169897.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipes especializadas de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7º e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

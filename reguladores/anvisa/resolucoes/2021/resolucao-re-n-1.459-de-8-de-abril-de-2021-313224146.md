@@ -21,7 +21,9 @@ A Gerente de Laboratórios de Saúde Pública, no uso das atribuições que lhe 
 
 **Art. 1º** Indeferir, conforme o disposto na Resolução de Diretoria Colegiada - RDC nº 390, de 26 de maio de 2020, o pedido de credenciamento do laboratório abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Laboratório  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente</p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF  </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Motivação</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TUV RHEINLAND DO BRASIL LTDA</p><p></p></td>      <td rowspan="1" colspan="1"><p>0083335218</p><p></p></td>      <td rowspan="1" colspan="1"><p>Rua dos Comerciários, 220 - Jabaquara</p><p></p></td>      <td rowspan="1" colspan="1"><p>São Paulo/SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>01.950.467/0002-46</p><p></p></td>      <td rowspan="1" colspan="1"><p>Descumprimento do art 12, inciso II e do art 4º, inciso VII da Resolução de Diretoria Colegiada - RDC 390/2020</p><p></p></td>     </tr>    </tbody>   </table>
+| Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ | Motivação |
+| --- | --- | --- | --- | --- | --- |
+| TUV RHEINLAND DO BRASIL LTDA | 0083335218 | Rua dos Comerciários, 220 - Jabaquara | São Paulo/SP | 01.950.467/0002-46 | Descumprimento do art 12, inciso II e do art 4º, inciso VII da Resolução de Diretoria Colegiada - RDC 390/2020 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -33,4 +33,44 @@ REINALDO CESAR MOSCATO
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Municípios</p></td><td><p>Código</p></td><td><p>Nova jurisdição do atendimento</p></td></tr><tr><td><p>Arroio Trinta</p></td><td><p>8031-4</p></td><td><p>CAC DRF de Joaçaba</p></td></tr><tr><td><p>Fraiburgo</p></td><td><p>8107-8</p></td><td><p>ARF Caçador</p></td></tr><tr><td><p>Ibiam</p></td><td><p>0920-2</p></td><td><p>CAC DRF de Joaçaba</p></td></tr><tr><td><p>Iomerê</p></td><td><p>0922-9</p></td><td><p>ARF Caçador</p></td></tr><tr><td><p>Pinheiro Preto</p></td><td><p>8255-4</p></td><td><p>CAC DRF de Joaçaba</p></td></tr><tr><td><p>Salto Veloso</p></td><td><p>8303-8</p></td><td><p>CAC DRF de Joaçaba</p></td></tr><tr><td><p>Tangara</p></td><td><p>8353-4</p></td><td><p>CAC DRF de Joaçaba</p></td></tr><tr><td><p>Videira</p></td><td><p>8379-8</p></td><td><p>ARF Caçador</p></td></tr><tr><td><p>Cantagalo</p></td><td><p>8451-4</p></td><td><p>CAC DRF de Cascavel</p></td></tr><tr><td><p>Espigão Alto do Iguaçu</p></td><td><p>0852-4</p></td><td><p>CAC DRF de Cascavel</p></td></tr><tr><td><p>Goioxim</p></td><td><p>0858-3</p></td><td><p>CAC DRF de Cascavel</p></td></tr><tr><td><p>Laranjal</p></td><td><p>5501-8</p></td><td><p>CAC DRF de Cascavel</p></td></tr><tr><td><p>Laranjeiras do Sul</p></td><td><p>7659-7</p></td><td><p>CAC DRF de Cascavel</p></td></tr><tr><td><p>Marquinho</p></td><td><p>0852-4</p></td><td><p>CAC DRF de Cascavel</p></td></tr><tr><td><p>Nova Laranjeiras</p></td><td><p>5479-8</p></td><td><p>CAC DRF de Cascavel</p></td></tr><tr><td><p>Palmital</p></td><td><p>7737-2</p></td><td><p>CAC DRF de Cascavel</p></td></tr><tr><td><p>Porto Barreiro</p></td><td><p>0872-9</p></td><td><p>CAC DRF de Cascavel</p></td></tr><tr><td><p>Quedas do Iguaçu</p></td><td><p>7955-3</p></td><td><p>CAC DRF de Cascavel</p></td></tr><tr><td><p>Rio Bonito do Iguaçu</p></td><td><p>5481-0</p></td><td><p>CAC DRF de Cascavel</p></td></tr><tr><td><p>Virmond</p></td><td><p>5483-6</p></td><td><p>CAC DRF de Cascavel</p></td></tr><tr><td><p>Altônia</p></td><td><p>7951-0</p></td><td><p>ARF Toledo</p></td></tr><tr><td><p>Cafezal Do Sul</p></td><td><p>5491-7</p></td><td><p>ARF Toledo</p></td></tr><tr><td><p>Esperança Nova</p></td><td><p>0850-8</p></td><td><p>ARF Toledo</p></td></tr><tr><td><p>Francisco Alves</p></td><td><p>7977-4</p></td><td><p>ARF Toledo</p></td></tr><tr><td><p>Iporã</p></td><td><p>7605-8</p></td><td><p>ARF Toledo</p></td></tr><tr><td><p>Pérola</p></td><td><p>7969-3</p></td><td><p>ARF Toledo</p></td></tr><tr><td><p>São Jorge do Patrocínio</p></td><td><p>7999-5</p></td><td><p>ARF Toledo</p></td></tr><tr><td><p>Diamante do Norte</p></td><td><p>7539-6</p></td><td><p>ARF Paranavaí</p></td></tr><tr><td><p>Itaúna do Sul</p></td><td><p>7619-8</p></td><td><p>ARF Paranavaí</p></td></tr><tr><td><p>Loanda</p></td><td><p>7663-5</p></td><td><p>ARF Paranavaí</p></td></tr><tr><td><p>Marilena</p></td><td><p>7975-8</p></td><td><p>ARF Paranavaí</p></td></tr><tr><td><p>Nova Londrina</p></td><td><p>7725-9</p></td><td><p>ARF Paranavaí</p></td></tr><tr><td><p>São Pedro do Parana</p></td><td><p>7893-0</p></td><td><p>ARF Paranavaí</p></td></tr><tr><td><p>Planaltina do Parana</p></td><td><p>7773-9</p></td><td><p>ARF Umuarama</p></td></tr><tr><td><p>Porto Rico</p></td><td><p>7783-6</p></td><td><p>ARF Umuarama</p></td></tr><tr><td><p>Querência Do Norte</p></td><td><p>7797-6</p></td><td><p>ARF Umuarama</p></td></tr><tr><td><p>Santa Cruz de Monte Castelo</p></td><td><p>7843-3</p></td><td><p>ARF Umuarama</p></td></tr><tr><td><p>Santa Isabel do Ivaí</p></td><td><p>7849-2</p></td><td><p>ARF Umuarama</p></td></tr><tr><td><p>Santa Mônica</p></td><td><p>5519-0</p></td><td><p>ARF Umuarama</p></td></tr></table>
+| Municípios | Código | Nova jurisdição do atendimento |
+| --- | --- | --- |
+| Arroio Trinta | 8031-4 | CAC DRF de Joaçaba |
+| Fraiburgo | 8107-8 | ARF Caçador |
+| Ibiam | 0920-2 | CAC DRF de Joaçaba |
+| Iomerê | 0922-9 | ARF Caçador |
+| Pinheiro Preto | 8255-4 | CAC DRF de Joaçaba |
+| Salto Veloso | 8303-8 | CAC DRF de Joaçaba |
+| Tangara | 8353-4 | CAC DRF de Joaçaba |
+| Videira | 8379-8 | ARF Caçador |
+| Cantagalo | 8451-4 | CAC DRF de Cascavel |
+| Espigão Alto do Iguaçu | 0852-4 | CAC DRF de Cascavel |
+| Goioxim | 0858-3 | CAC DRF de Cascavel |
+| Laranjal | 5501-8 | CAC DRF de Cascavel |
+| Laranjeiras do Sul | 7659-7 | CAC DRF de Cascavel |
+| Marquinho | 0852-4 | CAC DRF de Cascavel |
+| Nova Laranjeiras | 5479-8 | CAC DRF de Cascavel |
+| Palmital | 7737-2 | CAC DRF de Cascavel |
+| Porto Barreiro | 0872-9 | CAC DRF de Cascavel |
+| Quedas do Iguaçu | 7955-3 | CAC DRF de Cascavel |
+| Rio Bonito do Iguaçu | 5481-0 | CAC DRF de Cascavel |
+| Virmond | 5483-6 | CAC DRF de Cascavel |
+| Altônia | 7951-0 | ARF Toledo |
+| Cafezal Do Sul | 5491-7 | ARF Toledo |
+| Esperança Nova | 0850-8 | ARF Toledo |
+| Francisco Alves | 7977-4 | ARF Toledo |
+| Iporã | 7605-8 | ARF Toledo |
+| Pérola | 7969-3 | ARF Toledo |
+| São Jorge do Patrocínio | 7999-5 | ARF Toledo |
+| Diamante do Norte | 7539-6 | ARF Paranavaí |
+| Itaúna do Sul | 7619-8 | ARF Paranavaí |
+| Loanda | 7663-5 | ARF Paranavaí |
+| Marilena | 7975-8 | ARF Paranavaí |
+| Nova Londrina | 7725-9 | ARF Paranavaí |
+| São Pedro do Parana | 7893-0 | ARF Paranavaí |
+| Planaltina do Parana | 7773-9 | ARF Umuarama |
+| Porto Rico | 7783-6 | ARF Umuarama |
+| Querência Do Norte | 7797-6 | ARF Umuarama |
+| Santa Cruz de Monte Castelo | 7843-3 | ARF Umuarama |
+| Santa Isabel do Ivaí | 7849-2 | ARF Umuarama |
+| Santa Mônica | 5519-0 | ARF Umuarama |

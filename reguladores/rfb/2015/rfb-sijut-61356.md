@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61356/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61356/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61356"
-sha256_texto: "9b2be8048cf16dbcb0095e79e29bf443f630dc986c2088ba64ea2bea1bcd9b48"
+sha256_texto: "a814ada596c6567797cdacea8f8b1ba12e72772ca04694ac1c46c0ba36cfff3e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 2, de 23 de fevereiro de 2015
@@ -25,7 +25,10 @@ O CHEFE DA SEÇÃO DE ADMINISTRAÇÃO ADUANEIRA DA DELEGACIA DA RECEITA FEDERAL 
 
 **Art. 1º** Incluídas no Registro de Ajudante de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME:</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Glaucio  			Henrique Patricio da Silva</p>  		</td>  		<td>  			<p>032.262.856-37</p>  		</td>  		<td>  			<p>10640.720464/2015-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cidinei  			Oliveira Celestiano</p>  		</td>  		<td>  			<p>034.992.536-40</p>  		</td>  		<td>  			<p>10640.720465/2015-93</p>  		</td>  	</tr>  </table>
+| NOME: | CPF | PROCESSO |
+| --- | --- | --- |
+| Glaucio Henrique Patricio da Silva | 032.262.856-37 | 10640.720464/2015-49 |
+| Cidinei Oliveira Celestiano | 034.992.536-40 | 10640.720465/2015-93 |
 
 **Art. 2º** Os profissionais ora nomeados deverão realizar os procedimentos de inclusão no sistema informatizado de que trata a Instrução Normativa RFB nº 1.273, de 6 de junho de 2012.
 

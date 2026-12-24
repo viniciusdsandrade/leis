@@ -29,13 +29,34 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 Nova redação do Calendário de 2018 dada pelo Ato Cotepe/ICMS 17/18, efeitos a partir de 21.03.18
 
-<table><tbody><tr><td colspan="8"> <p>CALENDÁRIO 2018</p> </td> </tr><tr><td> <p>Contribuintes a que se refere o §2º da Cláusula Oitava</p> </td> <td colspan="7"> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td></td> <td> <p>JAN</p> </td> <td> <p>FEV</p> </td> <td> <p>MAR</p> </td> <td> <p>ABR</p> </td> <td> <p>MAI</p> </td> <td> <p>JUN</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível de contribuinte substituído</p> </td> <td> <p>3 e 4</p> </td> <td> <p>2 e 5</p> </td> <td> <p>2 e 5</p> </td> <td> <p>3 e 4</p> </td> <td> <p>3</p> </td> <td> <p>4</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p> </td> <td> <p>5</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>5</p> </td> <td> <p>4</p> </td> <td> <p>5</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Refinarias</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8">CALENDÁRIO 2018</td></tr>
+<tr><td>Contribuintes a que se refere o §2º da Cláusula Oitava</td><td colspan="7">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>JAN</td><td>FEV</td><td>MAR</td><td>ABR</td><td>MAI</td><td>JUN</td><td></td></tr>
+<tr><td>Distribuidores que adquiriram combustível de contribuinte substituído</td><td>3 e 4</td><td>2 e 5</td><td>2 e 5</td><td>3 e 4</td><td>3</td><td>4</td><td></td></tr>
+<tr><td>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</td><td>5</td><td>6</td><td>6</td><td>5</td><td>4</td><td>5</td><td></td></tr>
+<tr><td>Refinarias</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td></td></tr>
+</table>
 
 Redação dada pelo Ato Cotepe/ICMS 50/17, em vigor até 20.03.18
 
-<table><tbody><tr><td colspan="8"> <p>CALENDÁRIO 2018</p> </td> </tr><tr><td> <p>Contribuintes a que se refere o §2º da Cláusula Oitava</p> </td> <td colspan="7"> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td></td> <td> <p>JAN</p> </td> <td> <p>FEV</p> </td> <td> <p>MAR</p> </td> <td> <p>ABR</p> </td> <td> <p>MAI</p> </td> <td> <p>JUN</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível de contribuinte substituído</p> </td> <td> <p>3 e 4</p> </td> <td> <p>2 e 5</p> </td> <td> <p>2 e 5</p> </td> <td> <p>3 e 4</p> </td> <td> <p>3</p> </td> <td> <p>4 e 5</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p> </td> <td> <p>5</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p>5</p> </td> <td> <p>4</p> </td> <td> <p>6</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Refinarias</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8">CALENDÁRIO 2018</td></tr>
+<tr><td>Contribuintes a que se refere o §2º da Cláusula Oitava</td><td colspan="7">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>JAN</td><td>FEV</td><td>MAR</td><td>ABR</td><td>MAI</td><td>JUN</td><td></td></tr>
+<tr><td>Distribuidores que adquiriram combustível de contribuinte substituído</td><td>3 e 4</td><td>2 e 5</td><td>2 e 5</td><td>3 e 4</td><td>3</td><td>4 e 5</td><td></td></tr>
+<tr><td>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</td><td>5</td><td>6</td><td>6</td><td>5</td><td>4</td><td>6</td><td></td></tr>
+<tr><td>Refinarias</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td></td></tr>
+</table>
 
-<table><tbody><tr><td colspan="8"> <p>CALENDÁRIO 2018</p> </td> </tr><tr><td> <p>Contribuintes a que se refere o §2º da Cláusula Oitava</p> </td> <td colspan="7"> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td></td> <td> <p>JUL</p> </td> <td> <p>AGO</p> </td> <td> <p>SET</p> </td> <td> <p>OUT</p> </td> <td> <p>NOV</p> </td> <td> <p>DEZ</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível de contribuinte substituído</p> </td> <td> <p>3 e 4</p> </td> <td> <p>2 e 3</p> </td> <td> <p>4</p> </td> <td> <p>3 e 4</p> </td> <td> <p>5</p> </td> <td> <p>4 e 5</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p> </td> <td> <p>5</p> </td> <td> <p>6</p> </td> <td> <p>5</p> </td> <td> <p>5</p> </td> <td> <p>6</p> </td> <td> <p>6</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>Refinarias</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p>Até dia 13</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8">CALENDÁRIO 2018</td></tr>
+<tr><td>Contribuintes a que se refere o §2º da Cláusula Oitava</td><td colspan="7">MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>JUL</td><td>AGO</td><td>SET</td><td>OUT</td><td>NOV</td><td>DEZ</td><td></td></tr>
+<tr><td>Distribuidores que adquiriram combustível de contribuinte substituído</td><td>3 e 4</td><td>2 e 3</td><td>4</td><td>3 e 4</td><td>5</td><td>4 e 5</td><td></td></tr>
+<tr><td>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</td><td>5</td><td>6</td><td>5</td><td>5</td><td>6</td><td>6</td><td></td></tr>
+<tr><td>Refinarias</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td>Até dia 13</td><td></td></tr>
+</table>
 
 ”.
 

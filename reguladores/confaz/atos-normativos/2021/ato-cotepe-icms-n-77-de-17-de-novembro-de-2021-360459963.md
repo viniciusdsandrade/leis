@@ -25,7 +25,12 @@ CONSIDERANDO a solicitação da Secretaria da Tributação do Estado do Rio Gran
 
 **Art. 1º** O item 5 fica acrescido no campo referente ao Estado do Rio Grande do Norte do Anexo Único do Ato COTEPE/ICMS nº 2, de 03 de janeiro de 2020, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO GRANDE DO NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>30.759.670/0001-57</p></td>      <td rowspan="1" colspan="1"><p>20.518.207-0</p></td>      <td rowspan="1" colspan="1"><p>POTIGUAR E&amp;P S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO GRANDE DO NORTE</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>5</td><td>RN</td><td>30.759.670/0001-57</td><td>20.518.207-0</td><td>POTIGUAR E&amp;P S.A.</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

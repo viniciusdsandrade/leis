@@ -33,12 +33,416 @@ Diretor-Geral Substituto
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Núm.</p></td><td><p>N.º do Contrato</p></td><td><p>Nome do Campo</p></td><td><p>PRGN R$/m³</p></td></tr><tr><td><p>1</p></td><td><p>48000.003552/97-11</p></td><td><p>Abalone</p></td><td><p>0,81138</p></td></tr><tr><td><p>2</p></td><td><p>48610.009231/2002</p></td><td><p>Acajá-Burizinho</p></td><td><p>0,49188</p></td></tr><tr><td><p>3</p></td><td><p>48610.003901/2000</p></td><td><p>Acauã</p></td><td><p>2,45491</p></td></tr><tr><td><p>4</p></td><td><p>48610.003901/2000</p></td><td><p>Acauã Leste</p></td><td><p>2,45491</p></td></tr><tr><td><p>5</p></td><td><p>48000.003629/97-43</p></td><td><p>Água Grande</p></td><td><p>0,53167</p></td></tr><tr><td><p>6</p></td><td><p>48000.003842/97-09</p></td><td><p>Aguilhada</p></td><td><p>0,81786</p></td></tr><tr><td><p>7</p></td><td><p>48000.003779/97-66</p></td><td><p>Agulha</p></td><td><p>0,54484</p></td></tr><tr><td><p>8</p></td><td><p>48000.003703/97-02</p></td><td><p>Albacora</p></td><td><p>0,96002</p></td></tr><tr><td><p>9</p></td><td><p>48000.003895/97-67</p></td><td><p>Albacora Leste</p></td><td><p>0,94508</p></td></tr><tr><td><p>10</p></td><td><p>48610.007985/2004</p></td><td><p>Albatroz</p></td><td><p>2,45491</p></td></tr><tr><td><p>11</p></td><td><p>48000.003784/97-04</p></td><td><p>Alto do Rodrigues</p></td><td><p>0,32836</p></td></tr><tr><td><p>12</p></td><td><p>48610.003892/2000</p></td><td><p>Anambé</p></td><td><p>0,69830</p></td></tr><tr><td><p>13</p></td><td><p>48610.007994/2004</p></td><td><p>Andorinha</p></td><td><p>2,45491</p></td></tr><tr><td><p>14</p></td><td><p>48000.003730/97-77</p></td><td><p>Anequim</p></td><td><p>0,78249</p></td></tr><tr><td><p>15</p></td><td><p>48000.003843/97-63</p></td><td><p>Angelim</p></td><td><p>1,23140</p></td></tr><tr><td><p>16</p></td><td><p>48000.003484/97-62</p></td><td><p>Angico</p></td><td><p>2,45491</p></td></tr><tr><td><p>17</p></td><td><p>48000.003630/97-22</p></td><td><p>Apraiús</p></td><td><p>1,22725</p></td></tr><tr><td><p>18</p></td><td><p>48000.003913/97-47</p></td><td><p>Arabaiana</p></td><td><p>0,87848</p></td></tr><tr><td><p>19</p></td><td><p>48610.009487/2003</p></td><td><p>Araçari</p></td><td><p>1,49465</p></td></tr><tr><td><p>20</p></td><td><p>48000.003631/97-95</p></td><td><p>Araçás</p></td><td><p>1,00267</p></td></tr><tr><td><p>21</p></td><td><p>48610.009289/2005-93</p></td><td><p>Araçás Leste</p></td><td><p>2,45491</p></td></tr><tr><td><p>22</p></td><td><p>48610.001547/2009-17</p></td><td><p>Arapaçu</p></td><td><p>0,41526</p></td></tr><tr><td><p>23</p></td><td><p>48610.009146/2005-81</p></td><td><p>Arara Azul</p></td><td><p>0,60403</p></td></tr><tr><td><p>24</p></td><td><p>48000.003455/97-64</p></td><td><p>Araracanga</p></td><td><p>0,60403</p></td></tr><tr><td><p>25</p></td><td><p>48000.003632/97-58</p></td><td><p>Aratu</p></td><td><p>0,49064</p></td></tr><tr><td><p>26</p></td><td><p>48000.003780/97-45</p></td><td><p>Aratum</p></td><td><p>1,41094</p></td></tr><tr><td><p>27</p></td><td><p>48000.003552/97-11</p></td><td><p>Argonauta</p></td><td><p>0,59716</p></td></tr><tr><td><p>28</p></td><td><p>48610.009227/2002</p></td><td><p>Arribaçã</p></td><td><p>2,45491</p></td></tr><tr><td><p>29</p></td><td><p>48000.003844/97-26</p></td><td><p>Aruari</p></td><td><p>1,38491</p></td></tr><tr><td><p>30</p></td><td><p>48000.003482/97-37</p></td><td><p>Asa Branca</p></td><td><p>0,86685</p></td></tr><tr><td><p>31</p></td><td><p>48000.003845/97-99</p></td><td><p>Atalaia Sul</p></td><td><p>0,54033</p></td></tr><tr><td><p>32</p></td><td><p>48610.012913/2010-05</p></td><td><p>Atapu</p></td><td><p>0,70458</p></td></tr><tr><td><p>33</p></td><td><p>48000.003573/97-91</p></td><td><p>Atlanta</p></td><td><p>0,40811</p></td></tr><tr><td><p>34</p></td><td><p>48000.003775/97-13</p></td><td><p>Atum</p></td><td><p>0,92591</p></td></tr><tr><td><p>35</p></td><td><p>48000.003705/97-20</p></td><td><p>Badejo</p></td><td><p>0,84403</p></td></tr><tr><td><p>36</p></td><td><p>48000.003726/97-08</p></td><td><p>Bagre</p></td><td><p>0,79657</p></td></tr><tr><td><p>37</p></td><td><p>48000.003785/97-69</p></td><td><p>Baixa do Algodão</p></td><td><p>2,45491</p></td></tr><tr><td><p>38</p></td><td><p>48000.003914/97-18</p></td><td><p>Baixa do Juazeiro</p></td><td><p>0,42056</p></td></tr><tr><td><p>39</p></td><td><p>48000.003560/97-49</p></td><td><p>Baleia Anã</p></td><td><p>0,50485</p></td></tr><tr><td><p>40</p></td><td><p>48000.003560/97-49</p></td><td><p>Baleia Azul</p></td><td><p>0,88835</p></td></tr><tr><td><p>41</p></td><td><p>48000.003560/97-49</p></td><td><p>Baleia Franca</p></td><td><p>1,10085</p></td></tr><tr><td><p>42</p></td><td><p>48000.003756/97-61</p></td><td><p>Barra do Ipiranga</p></td><td><p>0,54486</p></td></tr><tr><td><p>43</p></td><td><p>48000.003897/97-92</p></td><td><p>Barracuda</p></td><td><p>1,10133</p></td></tr><tr><td><p>44</p></td><td><p>48000.003786/97-21</p></td><td><p>Barrinha</p></td><td><p>2,45491</p></td></tr><tr><td><p>45</p></td><td><p>48610.003901/2000</p></td><td><p>Barrinha Leste</p></td><td><p>2,45491</p></td></tr><tr><td><p>46</p></td><td><p>48610.003901/2000</p></td><td><p>Barrinha Sudoeste</p></td><td><p>2,45491</p></td></tr><tr><td><p>47</p></td><td><p>48610.009494/2003</p></td><td><p>Baúna</p></td><td><p>1,26392</p></td></tr><tr><td><p>48</p></td><td><p>48610.009193/2005-25</p></td><td><p>Bem-Te-Vi</p></td><td><p>2,45491</p></td></tr><tr><td><p>49</p></td><td><p>48610.004003/98</p></td><td><p>Benfica</p></td><td><p>1,21619</p></td></tr><tr><td><p>50</p></td><td><p>48610.003886/2000</p></td><td><p>Berbigão</p></td><td><p>1,07438</p></td></tr><tr><td><p>51</p></td><td><p>48000.003717/97-17</p></td><td><p>Bicudo</p></td><td><p>0,64377</p></td></tr><tr><td><p>52</p></td><td><p>48610.007984/2004</p></td><td><p>Biguá</p></td><td><p>0,46020</p></td></tr><tr><td><p>53</p></td><td><p>48000.003709/97-81</p></td><td><p>Bijupirá</p></td><td><p>1,03530</p></td></tr><tr><td><p>54</p></td><td><p>48000.003909/97-70</p></td><td><p>Biquara</p></td><td><p>1,09035</p></td></tr><tr><td><p>55</p></td><td><p>48000.003672/97-72</p></td><td><p>Biriba</p></td><td><p>0,63995</p></td></tr><tr><td><p>56</p></td><td><p>48000.003787/97-94</p></td><td><p>Boa Esperança</p></td><td><p>0,86685</p></td></tr><tr><td><p>57</p></td><td><p>48000.003788/97-57</p></td><td><p>Boa Vista</p></td><td><p>1,21619</p></td></tr><tr><td><p>58</p></td><td><p>48610.009285/2005-13</p></td><td><p>Bom Lugar</p></td><td><p>0,83235</p></td></tr><tr><td><p>59</p></td><td><p>48000.003718/97-71</p></td><td><p>Bonito</p></td><td><p>0,73993</p></td></tr><tr><td><p>60</p></td><td><p>48000.003658/97-41</p></td><td><p>Bonsucesso</p></td><td><p>1,18676</p></td></tr><tr><td><p>61</p></td><td><p>48000.003789/97-10</p></td><td><p>Brejinho (Potiguar)</p></td><td><p>0,70210</p></td></tr><tr><td><p>62</p></td><td><p>48000.003636/97-17</p></td><td><p>Brejinho (Recôncavo)</p></td><td><p>1,26144</p></td></tr><tr><td><p>63</p></td><td><p>48000.003846/97-51</p></td><td><p>Brejo Grande</p></td><td><p>0,43649</p></td></tr><tr><td><p>64</p></td><td><p>48000.003635/97-46</p></td><td><p>Buracica</p></td><td><p>1,49891</p></td></tr><tr><td><p>65</p></td><td><p>48610.012913/2010-05</p></td><td><p>Búzios</p></td><td><p>0,69766</p></td></tr><tr><td><p>66</p></td><td><p>48000.003735/97-91</p></td><td><p>Cação</p></td><td><p>0,86784</p></td></tr><tr><td><p>67</p></td><td><p>48000.003560/97-49</p></td><td><p>Cachalote</p></td><td><p>0,72739</p></td></tr><tr><td><p>68</p></td><td><p>48000.003791/97-61</p></td><td><p>Cachoeirinha</p></td><td><p>1,03824</p></td></tr><tr><td><p>69</p></td><td><p>48000.003736/97-53</p></td><td><p>Cacimbas</p></td><td><p>0,50715</p></td></tr><tr><td><p>70</p></td><td><p>48000.003836/97-06</p></td><td><p>Caioba</p></td><td><p>0,72789</p></td></tr><tr><td><p>71</p></td><td><p>48000.003881/97-52</p></td><td><p>Camaçari</p></td><td><p>2,45491</p></td></tr><tr><td><p>72</p></td><td><p>48000.003535/97-00</p></td><td><p>Camarupim</p></td><td><p>0,64998</p></td></tr><tr><td><p>73</p></td><td><p>48610.010724/2001</p></td><td><p>Camarupim Norte</p></td><td><p>0,64998</p></td></tr><tr><td><p>74</p></td><td><p>48610.009228/2002</p></td><td><p>Cambacica</p></td><td><p>0,65776</p></td></tr><tr><td><p>75</p></td><td><p>48000.003837/97-61</p></td><td><p>Camorim</p></td><td><p>0,50500</p></td></tr><tr><td><p>76</p></td><td><p>48000.003737/97-16</p></td><td><p>Campo Grande</p></td><td><p>0,74385</p></td></tr><tr><td><p>77</p></td><td><p>48000.003637/97-71</p></td><td><p>Canabrava</p></td><td><p>1,01391</p></td></tr><tr><td><p>78</p></td><td><p>48000.003535/97-00</p></td><td><p>Canapu</p></td><td><p>0,82091</p></td></tr><tr><td><p>79</p></td><td><p>48610.003899/2000</p></td><td><p>Canário</p></td><td><p>0,95812</p></td></tr><tr><td><p>80</p></td><td><p>48610.000069/2014-95</p></td><td><p>Canário da Terra</p></td><td><p>1,07959</p></td></tr><tr><td><p>81</p></td><td><p>48610.009491/2003</p></td><td><p>Cancã</p></td><td><p>0,42135</p></td></tr><tr><td><p>82</p></td><td><p>48610.005403/2013-16</p></td><td><p>Cancã Leste</p></td><td><p>2,45491</p></td></tr><tr><td><p>83</p></td><td><p>48000.003638/97-34</p></td><td><p>Candeias</p></td><td><p>0,61082</p></td></tr><tr><td><p>84</p></td><td><p>48000.003902/97-21</p></td><td><p>Cangoá</p></td><td><p>0,51223</p></td></tr><tr><td><p>85</p></td><td><p>48000.003639/97-05</p></td><td><p>Cantagalo</p></td><td><p>0,69431</p></td></tr><tr><td><p>86</p></td><td><p>48000.003792/97-24</p></td><td><p>Canto do Amaro</p></td><td><p>1,21619</p></td></tr><tr><td><p>87</p></td><td><p>48000.003868/97-94</p></td><td><p>Carapanaúba</p></td><td><p>0,60403</p></td></tr><tr><td><p>88</p></td><td><p>48000.003711/97-22</p></td><td><p>Carapeba</p></td><td><p>1,39423</p></td></tr><tr><td><p>89</p></td><td><p>48610.009275/2005-71</p></td><td><p>Carapitanga</p></td><td><p>0,62461</p></td></tr><tr><td><p>90</p></td><td><p>48000.003898/97-55</p></td><td><p>Caratinga</p></td><td><p>0,97102</p></td></tr><tr><td><p>91</p></td><td><p>48610.009127/2005-55</p></td><td><p>Carcará</p></td><td><p>2,45491</p></td></tr><tr><td><p>92</p></td><td><p>48610.008000/2004</p></td><td><p>Cardeal</p></td><td><p>2,45491</p></td></tr><tr><td><p>93</p></td><td><p>48000.003847/97-14</p></td><td><p>Carmópolis</p></td><td><p>0,76693</p></td></tr><tr><td><p>94</p></td><td><p>48000.003640/97-86</p></td><td><p>Cassarongongo</p></td><td><p>0,64172</p></td></tr><tr><td><p>95</p></td><td><p>48000.003848/97-87</p></td><td><p>Castanhal</p></td><td><p>0,45309</p></td></tr><tr><td><p>96</p></td><td><p>48000.003641/97-49</p></td><td><p>Cexis</p></td><td><p>0,84551</p></td></tr><tr><td><p>97</p></td><td><p>48610.007481/2006-26</p></td><td><p>Chauá</p></td><td><p>2,45491</p></td></tr><tr><td><p>98</p></td><td><p>48000.003727/97-62</p></td><td><p>Cherne</p></td><td><p>0,94320</p></td></tr><tr><td><p>99</p></td><td><p>48610.009284/2005-61</p></td><td><p>Cidade de Aracaju</p></td><td><p>2,45491</p></td></tr><tr><td><p>100</p></td><td><p>48000.003850/97-29</p></td><td><p>Cidade de São Miguel dos Campos</p></td><td><p>0,58829</p></td></tr><tr><td><p>101</p></td><td><p>48000.003919/97-23</p></td><td><p>Cidade de Sebastião Ferreira</p></td><td><p>2,45491</p></td></tr><tr><td><p>102</p></td><td><p>48000.003642/97-10</p></td><td><p>Cidade de Entre Rios</p></td><td><p>0,93803</p></td></tr><tr><td><p>103</p></td><td><p>48000.003906/97-81</p></td><td><p>Cioba</p></td><td><p>0,54484</p></td></tr><tr><td><p>104</p></td><td><p>48610.009503/2003</p></td><td><p>Colibri</p></td><td><p>2,45491</p></td></tr><tr><td><p>105</p></td><td><p>48000.003702/97-31</p></td><td><p>Conceição</p></td><td><p>0,64930</p></td></tr><tr><td><p>106</p></td><td><p>48610.009134/2005-57</p></td><td><p>Concriz</p></td><td><p>2,45491</p></td></tr><tr><td><p>107</p></td><td><p>48000.003714/97-11</p></td><td><p>Congro</p></td><td><p>0,79413</p></td></tr><tr><td><p>108</p></td><td><p>48000.003851/97-91</p></td><td><p>Coqueiro Seco</p></td><td><p>0,57242</p></td></tr><tr><td><p>109</p></td><td><p>48000.003738/97-89</p></td><td><p>Córrego Cedro Norte</p></td><td><p>0,51176</p></td></tr><tr><td><p>110</p></td><td><p>48610.009188/2005-12</p></td><td><p>Córrego Cedro Norte Sul</p></td><td><p>2,45491</p></td></tr><tr><td><p>111</p></td><td><p>48000.003739/97</p></td><td><p>Córrego das Pedras</p></td><td><p>0,82903</p></td></tr><tr><td><p>112</p></td><td><p>48000.003740/97</p></td><td><p>Córrego Dourado</p></td><td><p>0,55848</p></td></tr><tr><td><p>113</p></td><td><p>48000.003715/97</p></td><td><p>Corvina</p></td><td><p>0,82046</p></td></tr><tr><td><p>114</p></td><td><p>48610.007484/2006</p></td><td><p>Crejoá</p></td><td><p>2,45491</p></td></tr><tr><td><p>115</p></td><td><p>48000.003869/97-57</p></td><td><p>Cupiúba</p></td><td><p>0,60403</p></td></tr><tr><td><p>116</p></td><td><p>48000.003776/97-78</p></td><td><p>Curimã</p></td><td><p>0,92591</p></td></tr><tr><td><p>117</p></td><td><p>48000.003907/97-44</p></td><td><p>Dentão</p></td><td><p>0,75633</p></td></tr><tr><td><p>118</p></td><td><p>48000.003644/97-37</p></td><td><p>Dom João</p></td><td><p>1,29548</p></td></tr><tr><td><p>119</p></td><td><p>48000.003645/97-08</p></td><td><p>Dom João Mar</p></td><td><p>0,82031</p></td></tr><tr><td><p>120</p></td><td><p>48610.009.198/2005-58</p></td><td><p>Dó-Ré-Mi</p></td><td><p>2,45491</p></td></tr><tr><td><p>121</p></td><td><p>48000.003838/97-23</p></td><td><p>Dourado</p></td><td><p>0,56800</p></td></tr><tr><td><p>122</p></td><td><p>48000.003719/97-34</p></td><td><p>Enchova</p></td><td><p>0,96533</p></td></tr><tr><td><p>123</p></td><td><p>48000.003720/97-13</p></td><td><p>Enchova Oeste</p></td><td><p>0,84484</p></td></tr><tr><td><p>124</p></td><td><p>48000.003777/97-31</p></td><td><p>Espada</p></td><td><p>0,92591</p></td></tr><tr><td><p>125</p></td><td><p>48000.003899/97-18</p></td><td><p>Espadarte</p></td><td><p>0,94209</p></td></tr><tr><td><p>126</p></td><td><p>48000.003793/97-97</p></td><td><p>Estreito</p></td><td><p>2,45491</p></td></tr><tr><td><p>127</p></td><td><p>48000.003742/97-56</p></td><td><p>Fazenda Alegre</p></td><td><p>0,42003</p></td></tr><tr><td><p>128</p></td><td><p>48610.004004/98</p></td><td><p>Fazenda Alto das Pedras</p></td><td><p>0,72402</p></td></tr><tr><td><p>129</p></td><td><p>48000.003646/97-62</p></td><td><p>Fazenda Alvorada</p></td><td><p>1,12147</p></td></tr><tr><td><p>130</p></td><td><p>48000.003647/97-25</p></td><td><p>Fazenda Azevedo</p></td><td><p>1,15790</p></td></tr><tr><td><p>131</p></td><td><p>48000.003648/97-98</p></td><td><p>Fazenda Bálsamo</p></td><td><p>1,05804</p></td></tr><tr><td><p>132</p></td><td><p>48000.003795/97-12</p></td><td><p>Fazenda Belém (Potiguar)</p></td><td><p>2,45491</p></td></tr><tr><td><p>133</p></td><td><p>48000.003649/97-51</p></td><td><p>Fazenda Belém (Recôncavo)</p></td><td><p>1,18741</p></td></tr><tr><td><p>134</p></td><td><p>48000.003650/97-30</p></td><td><p>Fazenda Boa Esperança</p></td><td><p>1,31398</p></td></tr><tr><td><p>135</p></td><td><p>48000.003796/97-85</p></td><td><p>Fazenda Canaan</p></td><td><p>2,45491</p></td></tr><tr><td><p>136</p></td><td><p>48000.003743/97-19</p></td><td><p>Fazenda Cedro</p></td><td><p>0,75211</p></td></tr><tr><td><p>137</p></td><td><p>48000.003745/97-44</p></td><td><p>Fazenda Cedro Norte</p></td><td><p>0,84665</p></td></tr><tr><td><p>138</p></td><td><p>48000.003797/97-48</p></td><td><p>Fazenda Curral</p></td><td><p>2,45491</p></td></tr><tr><td><p>139</p></td><td><p>48000.003920/97-11</p></td><td><p>Fazenda Guindaste</p></td><td><p>0,79954</p></td></tr><tr><td><p>140</p></td><td><p>48000.003651/97-01</p></td><td><p>Fazenda Imbé</p></td><td><p>0,52504</p></td></tr><tr><td><p>141</p></td><td><p>48000.003915/97-72</p></td><td><p>Fazenda Junco</p></td><td><p>2,45491</p></td></tr><tr><td><p>142</p></td><td><p>48000.003798/97-19</p></td><td><p>Fazenda Malaquias</p></td><td><p>2,45491</p></td></tr><tr><td><p>143</p></td><td><p>48000.003891/97-14</p></td><td><p>Fazenda Matinha</p></td><td><p>0,53837</p></td></tr><tr><td><p>144</p></td><td><p>48000.003652/97-65</p></td><td><p>Fazenda Onça</p></td><td><p>0,91751</p></td></tr><tr><td><p>145</p></td><td><p>48000.003653/97-28</p></td><td><p>Fazenda Panelas</p></td><td><p>0,53782</p></td></tr><tr><td><p>146</p></td><td><p>48000.003852/97-54</p></td><td><p>Fazenda Pau Brasil</p></td><td><p>0,85145</p></td></tr><tr><td><p>147</p></td><td><p>48000.003799/97-73</p></td><td><p>Fazenda Pocinho</p></td><td><p>0,46073</p></td></tr><tr><td><p>148</p></td><td><p>48000.003744/97-81</p></td><td><p>Fazenda Queimadas</p></td><td><p>0,59157</p></td></tr><tr><td><p>149</p></td><td><p>48000.003654/97-91</p></td><td><p>Fazenda Rio Branco</p></td><td><p>2,45491</p></td></tr><tr><td><p>150</p></td><td><p>48000.003746/97-15</p></td><td><p>Fazenda Santa Luzia</p></td><td><p>0,59962</p></td></tr><tr><td><p>151</p></td><td><p>48000.003883/97-88</p></td><td><p>Fazenda Santa Rosa</p></td><td><p>0,78111</p></td></tr><tr><td><p>152</p></td><td><p>48000.003655/97-53</p></td><td><p>Fazenda Santo Estevão</p></td><td><p>2,45491</p></td></tr><tr><td><p>153</p></td><td><p>48000.003747/97-70</p></td><td><p>Fazenda São Jorge</p></td><td><p>0,58220</p></td></tr><tr><td><p>154</p></td><td><p>48000.003750/97-84</p></td><td><p>Fazenda São Rafael</p></td><td><p>0,69572</p></td></tr><tr><td><p>155</p></td><td><p>48610.009278/2005-11</p></td><td><p>Foz do Vaza-Barris</p></td><td><p>2,45491</p></td></tr><tr><td><p>156</p></td><td><p>48000.003896/97-20</p></td><td><p>Frade</p></td><td><p>0,51647</p></td></tr><tr><td><p>157</p></td><td><p>48000.003854/97-80</p></td><td><p>Furado</p></td><td><p>0,66114</p></td></tr><tr><td><p>158</p></td><td><p>48610.001402/2008-35</p></td><td><p>Gaivota</p></td><td><p>2,45491</p></td></tr><tr><td><p>159</p></td><td><p>48610.009227/2002</p></td><td><p>Galo de Campina</p></td><td><p>0,44427</p></td></tr><tr><td><p>160</p></td><td><p>48000.003721/97-86</p></td><td><p>Garoupa</p></td><td><p>0,91249</p></td></tr><tr><td><p>161</p></td><td><p>48000.003722/97-49</p></td><td><p>Garoupinha</p></td><td><p>0,85387</p></td></tr><tr><td><p>162</p></td><td><p>48610.001418/2008-48</p></td><td><p>Gavião Azul</p></td><td><p>0,46019</p></td></tr><tr><td><p>163</p></td><td><p>48610.001418/2008-48</p></td><td><p>Gavião Branco</p></td><td><p>0,47341</p></td></tr><tr><td><p>164</p></td><td><p>48610.001415/2008-12</p></td><td><p>Gavião Branco Norte</p></td><td><p>0,55302</p></td></tr><tr><td><p>165</p></td><td><p>48610.001415/2008-12</p></td><td><p>Gavião Caboclo</p></td><td><p>0,51055</p></td></tr><tr><td><p>166</p></td><td><p>48610.001417/2008-01</p></td><td><p>Gavião Preto</p></td><td><p>0,52078</p></td></tr><tr><td><p>167</p></td><td><p>48610.001418/2008-48</p></td><td><p>Gavião Real</p></td><td><p>0,44631</p></td></tr><tr><td><p>168</p></td><td><p>48610.001418/2008-48</p></td><td><p>Gavião Vermelho</p></td><td><p>0,46206</p></td></tr><tr><td><p>169</p></td><td><p>48000.003535/97-00</p></td><td><p>Golfinho</p></td><td><p>0,82091</p></td></tr><tr><td><p>170</p></td><td><p>48000.003656/97-16</p></td><td><p>Gomo</p></td><td><p>1,15795</p></td></tr><tr><td><p>171</p></td><td><p>48610.009227/2002</p></td><td><p>Graúna</p></td><td><p>0,56677</p></td></tr><tr><td><p>172</p></td><td><p>48000.003481/97-74</p></td><td><p>Guajá</p></td><td><p>2,45491</p></td></tr><tr><td><p>173</p></td><td><p>48000.003908/97-15</p></td><td><p>Guaiuba</p></td><td><p>2,45491</p></td></tr><tr><td><p>174</p></td><td><p>48000.003800/97-51</p></td><td><p>Guamaré</p></td><td><p>2,45491</p></td></tr><tr><td><p>175</p></td><td><p>48610.009155/2005-72</p></td><td><p>Guamaré Sudeste</p></td><td><p>2,45491</p></td></tr><tr><td><p>176</p></td><td><p>48610.008017/2004</p></td><td><p>Guanambi</p></td><td><p>1,22082</p></td></tr><tr><td><p>177</p></td><td><p>48000.003839/97-96</p></td><td><p>Guaricema</p></td><td><p>0,66309</p></td></tr><tr><td><p>178</p></td><td><p>48610.000069/2014-95</p></td><td><p>Guriatã</p></td><td><p>1,15179</p></td></tr><tr><td><p>179</p></td><td><p>48000.003751/97-47</p></td><td><p>Guriri</p></td><td><p>0,63614</p></td></tr><tr><td><p>180</p></td><td><p>48610.009138/2005-35</p></td><td><p>Harpia</p></td><td><p>2,45491</p></td></tr><tr><td><p>181</p></td><td><p>48000.003801/97-13</p></td><td><p>Icapuí</p></td><td><p>2,45491</p></td></tr><tr><td><p>182</p></td><td><p>48000.003657/97-89</p></td><td><p>Ilha de Bimbarra</p></td><td><p>0,65879</p></td></tr><tr><td><p>183</p></td><td><p>48000.003855/97-42</p></td><td><p>Ilha Pequena</p></td><td><p>1,87144</p></td></tr><tr><td><p>184</p></td><td><p>48610.010735/2001</p></td><td><p>Inhambu</p></td><td><p>0,42374</p></td></tr><tr><td><p>185</p></td><td><p>48610.007067/2017-70</p></td><td><p>Iraúna</p></td><td><p>0,87245</p></td></tr><tr><td><p>186</p></td><td><p>48610.003900/2000</p></td><td><p>Irerê</p></td><td><p>2,45491</p></td></tr><tr><td><p>187</p></td><td><p>48610.007069/2017-69</p></td><td><p>Itaparica</p></td><td><p>0,94590</p></td></tr><tr><td><p>188</p></td><td><p>48610.012913/2010-05</p></td><td><p>Itapu</p></td><td><p>2,45491</p></td></tr><tr><td><p>189</p></td><td><p>48610.009225/2002</p></td><td><p>Jaçanã</p></td><td><p>2,45491</p></td></tr><tr><td><p>190</p></td><td><p>48000.003660/97-93</p></td><td><p>Jacuípe</p></td><td><p>0,57839</p></td></tr><tr><td><p>191</p></td><td><p>48610.007986/2004</p></td><td><p>Jacupemba</p></td><td><p>2,45491</p></td></tr><tr><td><p>192</p></td><td><p>48610.009492/2003</p></td><td><p>Jacutinga</p></td><td><p>2,45491</p></td></tr><tr><td><p>193</p></td><td><p>48610.009488/2003</p></td><td><p>Jandaia</p></td><td><p>0,62704</p></td></tr><tr><td><p>194</p></td><td><p>48610.000095/2014-13</p></td><td><p>Jandaia Sul</p></td><td><p>1,04608</p></td></tr><tr><td><p>195</p></td><td><p>48000.003802/97-86</p></td><td><p>Janduí</p></td><td><p>0,84864</p></td></tr><tr><td><p>196</p></td><td><p>48000.003856/97-13</p></td><td><p>Jequiá</p></td><td><p>1,28176</p></td></tr></table>
+| Núm. | N.º do Contrato | Nome do Campo | PRGN R$/m³ |
+| --- | --- | --- | --- |
+| 1 | 48000.003552/97-11 | Abalone | 0,81138 |
+| 2 | 48610.009231/2002 | Acajá-Burizinho | 0,49188 |
+| 3 | 48610.003901/2000 | Acauã | 2,45491 |
+| 4 | 48610.003901/2000 | Acauã Leste | 2,45491 |
+| 5 | 48000.003629/97-43 | Água Grande | 0,53167 |
+| 6 | 48000.003842/97-09 | Aguilhada | 0,81786 |
+| 7 | 48000.003779/97-66 | Agulha | 0,54484 |
+| 8 | 48000.003703/97-02 | Albacora | 0,96002 |
+| 9 | 48000.003895/97-67 | Albacora Leste | 0,94508 |
+| 10 | 48610.007985/2004 | Albatroz | 2,45491 |
+| 11 | 48000.003784/97-04 | Alto do Rodrigues | 0,32836 |
+| 12 | 48610.003892/2000 | Anambé | 0,69830 |
+| 13 | 48610.007994/2004 | Andorinha | 2,45491 |
+| 14 | 48000.003730/97-77 | Anequim | 0,78249 |
+| 15 | 48000.003843/97-63 | Angelim | 1,23140 |
+| 16 | 48000.003484/97-62 | Angico | 2,45491 |
+| 17 | 48000.003630/97-22 | Apraiús | 1,22725 |
+| 18 | 48000.003913/97-47 | Arabaiana | 0,87848 |
+| 19 | 48610.009487/2003 | Araçari | 1,49465 |
+| 20 | 48000.003631/97-95 | Araçás | 1,00267 |
+| 21 | 48610.009289/2005-93 | Araçás Leste | 2,45491 |
+| 22 | 48610.001547/2009-17 | Arapaçu | 0,41526 |
+| 23 | 48610.009146/2005-81 | Arara Azul | 0,60403 |
+| 24 | 48000.003455/97-64 | Araracanga | 0,60403 |
+| 25 | 48000.003632/97-58 | Aratu | 0,49064 |
+| 26 | 48000.003780/97-45 | Aratum | 1,41094 |
+| 27 | 48000.003552/97-11 | Argonauta | 0,59716 |
+| 28 | 48610.009227/2002 | Arribaçã | 2,45491 |
+| 29 | 48000.003844/97-26 | Aruari | 1,38491 |
+| 30 | 48000.003482/97-37 | Asa Branca | 0,86685 |
+| 31 | 48000.003845/97-99 | Atalaia Sul | 0,54033 |
+| 32 | 48610.012913/2010-05 | Atapu | 0,70458 |
+| 33 | 48000.003573/97-91 | Atlanta | 0,40811 |
+| 34 | 48000.003775/97-13 | Atum | 0,92591 |
+| 35 | 48000.003705/97-20 | Badejo | 0,84403 |
+| 36 | 48000.003726/97-08 | Bagre | 0,79657 |
+| 37 | 48000.003785/97-69 | Baixa do Algodão | 2,45491 |
+| 38 | 48000.003914/97-18 | Baixa do Juazeiro | 0,42056 |
+| 39 | 48000.003560/97-49 | Baleia Anã | 0,50485 |
+| 40 | 48000.003560/97-49 | Baleia Azul | 0,88835 |
+| 41 | 48000.003560/97-49 | Baleia Franca | 1,10085 |
+| 42 | 48000.003756/97-61 | Barra do Ipiranga | 0,54486 |
+| 43 | 48000.003897/97-92 | Barracuda | 1,10133 |
+| 44 | 48000.003786/97-21 | Barrinha | 2,45491 |
+| 45 | 48610.003901/2000 | Barrinha Leste | 2,45491 |
+| 46 | 48610.003901/2000 | Barrinha Sudoeste | 2,45491 |
+| 47 | 48610.009494/2003 | Baúna | 1,26392 |
+| 48 | 48610.009193/2005-25 | Bem-Te-Vi | 2,45491 |
+| 49 | 48610.004003/98 | Benfica | 1,21619 |
+| 50 | 48610.003886/2000 | Berbigão | 1,07438 |
+| 51 | 48000.003717/97-17 | Bicudo | 0,64377 |
+| 52 | 48610.007984/2004 | Biguá | 0,46020 |
+| 53 | 48000.003709/97-81 | Bijupirá | 1,03530 |
+| 54 | 48000.003909/97-70 | Biquara | 1,09035 |
+| 55 | 48000.003672/97-72 | Biriba | 0,63995 |
+| 56 | 48000.003787/97-94 | Boa Esperança | 0,86685 |
+| 57 | 48000.003788/97-57 | Boa Vista | 1,21619 |
+| 58 | 48610.009285/2005-13 | Bom Lugar | 0,83235 |
+| 59 | 48000.003718/97-71 | Bonito | 0,73993 |
+| 60 | 48000.003658/97-41 | Bonsucesso | 1,18676 |
+| 61 | 48000.003789/97-10 | Brejinho (Potiguar) | 0,70210 |
+| 62 | 48000.003636/97-17 | Brejinho (Recôncavo) | 1,26144 |
+| 63 | 48000.003846/97-51 | Brejo Grande | 0,43649 |
+| 64 | 48000.003635/97-46 | Buracica | 1,49891 |
+| 65 | 48610.012913/2010-05 | Búzios | 0,69766 |
+| 66 | 48000.003735/97-91 | Cação | 0,86784 |
+| 67 | 48000.003560/97-49 | Cachalote | 0,72739 |
+| 68 | 48000.003791/97-61 | Cachoeirinha | 1,03824 |
+| 69 | 48000.003736/97-53 | Cacimbas | 0,50715 |
+| 70 | 48000.003836/97-06 | Caioba | 0,72789 |
+| 71 | 48000.003881/97-52 | Camaçari | 2,45491 |
+| 72 | 48000.003535/97-00 | Camarupim | 0,64998 |
+| 73 | 48610.010724/2001 | Camarupim Norte | 0,64998 |
+| 74 | 48610.009228/2002 | Cambacica | 0,65776 |
+| 75 | 48000.003837/97-61 | Camorim | 0,50500 |
+| 76 | 48000.003737/97-16 | Campo Grande | 0,74385 |
+| 77 | 48000.003637/97-71 | Canabrava | 1,01391 |
+| 78 | 48000.003535/97-00 | Canapu | 0,82091 |
+| 79 | 48610.003899/2000 | Canário | 0,95812 |
+| 80 | 48610.000069/2014-95 | Canário da Terra | 1,07959 |
+| 81 | 48610.009491/2003 | Cancã | 0,42135 |
+| 82 | 48610.005403/2013-16 | Cancã Leste | 2,45491 |
+| 83 | 48000.003638/97-34 | Candeias | 0,61082 |
+| 84 | 48000.003902/97-21 | Cangoá | 0,51223 |
+| 85 | 48000.003639/97-05 | Cantagalo | 0,69431 |
+| 86 | 48000.003792/97-24 | Canto do Amaro | 1,21619 |
+| 87 | 48000.003868/97-94 | Carapanaúba | 0,60403 |
+| 88 | 48000.003711/97-22 | Carapeba | 1,39423 |
+| 89 | 48610.009275/2005-71 | Carapitanga | 0,62461 |
+| 90 | 48000.003898/97-55 | Caratinga | 0,97102 |
+| 91 | 48610.009127/2005-55 | Carcará | 2,45491 |
+| 92 | 48610.008000/2004 | Cardeal | 2,45491 |
+| 93 | 48000.003847/97-14 | Carmópolis | 0,76693 |
+| 94 | 48000.003640/97-86 | Cassarongongo | 0,64172 |
+| 95 | 48000.003848/97-87 | Castanhal | 0,45309 |
+| 96 | 48000.003641/97-49 | Cexis | 0,84551 |
+| 97 | 48610.007481/2006-26 | Chauá | 2,45491 |
+| 98 | 48000.003727/97-62 | Cherne | 0,94320 |
+| 99 | 48610.009284/2005-61 | Cidade de Aracaju | 2,45491 |
+| 100 | 48000.003850/97-29 | Cidade de São Miguel dos Campos | 0,58829 |
+| 101 | 48000.003919/97-23 | Cidade de Sebastião Ferreira | 2,45491 |
+| 102 | 48000.003642/97-10 | Cidade de Entre Rios | 0,93803 |
+| 103 | 48000.003906/97-81 | Cioba | 0,54484 |
+| 104 | 48610.009503/2003 | Colibri | 2,45491 |
+| 105 | 48000.003702/97-31 | Conceição | 0,64930 |
+| 106 | 48610.009134/2005-57 | Concriz | 2,45491 |
+| 107 | 48000.003714/97-11 | Congro | 0,79413 |
+| 108 | 48000.003851/97-91 | Coqueiro Seco | 0,57242 |
+| 109 | 48000.003738/97-89 | Córrego Cedro Norte | 0,51176 |
+| 110 | 48610.009188/2005-12 | Córrego Cedro Norte Sul | 2,45491 |
+| 111 | 48000.003739/97 | Córrego das Pedras | 0,82903 |
+| 112 | 48000.003740/97 | Córrego Dourado | 0,55848 |
+| 113 | 48000.003715/97 | Corvina | 0,82046 |
+| 114 | 48610.007484/2006 | Crejoá | 2,45491 |
+| 115 | 48000.003869/97-57 | Cupiúba | 0,60403 |
+| 116 | 48000.003776/97-78 | Curimã | 0,92591 |
+| 117 | 48000.003907/97-44 | Dentão | 0,75633 |
+| 118 | 48000.003644/97-37 | Dom João | 1,29548 |
+| 119 | 48000.003645/97-08 | Dom João Mar | 0,82031 |
+| 120 | 48610.009.198/2005-58 | Dó-Ré-Mi | 2,45491 |
+| 121 | 48000.003838/97-23 | Dourado | 0,56800 |
+| 122 | 48000.003719/97-34 | Enchova | 0,96533 |
+| 123 | 48000.003720/97-13 | Enchova Oeste | 0,84484 |
+| 124 | 48000.003777/97-31 | Espada | 0,92591 |
+| 125 | 48000.003899/97-18 | Espadarte | 0,94209 |
+| 126 | 48000.003793/97-97 | Estreito | 2,45491 |
+| 127 | 48000.003742/97-56 | Fazenda Alegre | 0,42003 |
+| 128 | 48610.004004/98 | Fazenda Alto das Pedras | 0,72402 |
+| 129 | 48000.003646/97-62 | Fazenda Alvorada | 1,12147 |
+| 130 | 48000.003647/97-25 | Fazenda Azevedo | 1,15790 |
+| 131 | 48000.003648/97-98 | Fazenda Bálsamo | 1,05804 |
+| 132 | 48000.003795/97-12 | Fazenda Belém (Potiguar) | 2,45491 |
+| 133 | 48000.003649/97-51 | Fazenda Belém (Recôncavo) | 1,18741 |
+| 134 | 48000.003650/97-30 | Fazenda Boa Esperança | 1,31398 |
+| 135 | 48000.003796/97-85 | Fazenda Canaan | 2,45491 |
+| 136 | 48000.003743/97-19 | Fazenda Cedro | 0,75211 |
+| 137 | 48000.003745/97-44 | Fazenda Cedro Norte | 0,84665 |
+| 138 | 48000.003797/97-48 | Fazenda Curral | 2,45491 |
+| 139 | 48000.003920/97-11 | Fazenda Guindaste | 0,79954 |
+| 140 | 48000.003651/97-01 | Fazenda Imbé | 0,52504 |
+| 141 | 48000.003915/97-72 | Fazenda Junco | 2,45491 |
+| 142 | 48000.003798/97-19 | Fazenda Malaquias | 2,45491 |
+| 143 | 48000.003891/97-14 | Fazenda Matinha | 0,53837 |
+| 144 | 48000.003652/97-65 | Fazenda Onça | 0,91751 |
+| 145 | 48000.003653/97-28 | Fazenda Panelas | 0,53782 |
+| 146 | 48000.003852/97-54 | Fazenda Pau Brasil | 0,85145 |
+| 147 | 48000.003799/97-73 | Fazenda Pocinho | 0,46073 |
+| 148 | 48000.003744/97-81 | Fazenda Queimadas | 0,59157 |
+| 149 | 48000.003654/97-91 | Fazenda Rio Branco | 2,45491 |
+| 150 | 48000.003746/97-15 | Fazenda Santa Luzia | 0,59962 |
+| 151 | 48000.003883/97-88 | Fazenda Santa Rosa | 0,78111 |
+| 152 | 48000.003655/97-53 | Fazenda Santo Estevão | 2,45491 |
+| 153 | 48000.003747/97-70 | Fazenda São Jorge | 0,58220 |
+| 154 | 48000.003750/97-84 | Fazenda São Rafael | 0,69572 |
+| 155 | 48610.009278/2005-11 | Foz do Vaza-Barris | 2,45491 |
+| 156 | 48000.003896/97-20 | Frade | 0,51647 |
+| 157 | 48000.003854/97-80 | Furado | 0,66114 |
+| 158 | 48610.001402/2008-35 | Gaivota | 2,45491 |
+| 159 | 48610.009227/2002 | Galo de Campina | 0,44427 |
+| 160 | 48000.003721/97-86 | Garoupa | 0,91249 |
+| 161 | 48000.003722/97-49 | Garoupinha | 0,85387 |
+| 162 | 48610.001418/2008-48 | Gavião Azul | 0,46019 |
+| 163 | 48610.001418/2008-48 | Gavião Branco | 0,47341 |
+| 164 | 48610.001415/2008-12 | Gavião Branco Norte | 0,55302 |
+| 165 | 48610.001415/2008-12 | Gavião Caboclo | 0,51055 |
+| 166 | 48610.001417/2008-01 | Gavião Preto | 0,52078 |
+| 167 | 48610.001418/2008-48 | Gavião Real | 0,44631 |
+| 168 | 48610.001418/2008-48 | Gavião Vermelho | 0,46206 |
+| 169 | 48000.003535/97-00 | Golfinho | 0,82091 |
+| 170 | 48000.003656/97-16 | Gomo | 1,15795 |
+| 171 | 48610.009227/2002 | Graúna | 0,56677 |
+| 172 | 48000.003481/97-74 | Guajá | 2,45491 |
+| 173 | 48000.003908/97-15 | Guaiuba | 2,45491 |
+| 174 | 48000.003800/97-51 | Guamaré | 2,45491 |
+| 175 | 48610.009155/2005-72 | Guamaré Sudeste | 2,45491 |
+| 176 | 48610.008017/2004 | Guanambi | 1,22082 |
+| 177 | 48000.003839/97-96 | Guaricema | 0,66309 |
+| 178 | 48610.000069/2014-95 | Guriatã | 1,15179 |
+| 179 | 48000.003751/97-47 | Guriri | 0,63614 |
+| 180 | 48610.009138/2005-35 | Harpia | 2,45491 |
+| 181 | 48000.003801/97-13 | Icapuí | 2,45491 |
+| 182 | 48000.003657/97-89 | Ilha de Bimbarra | 0,65879 |
+| 183 | 48000.003855/97-42 | Ilha Pequena | 1,87144 |
+| 184 | 48610.010735/2001 | Inhambu | 0,42374 |
+| 185 | 48610.007067/2017-70 | Iraúna | 0,87245 |
+| 186 | 48610.003900/2000 | Irerê | 2,45491 |
+| 187 | 48610.007069/2017-69 | Itaparica | 0,94590 |
+| 188 | 48610.012913/2010-05 | Itapu | 2,45491 |
+| 189 | 48610.009225/2002 | Jaçanã | 2,45491 |
+| 190 | 48000.003660/97-93 | Jacuípe | 0,57839 |
+| 191 | 48610.007986/2004 | Jacupemba | 2,45491 |
+| 192 | 48610.009492/2003 | Jacutinga | 2,45491 |
+| 193 | 48610.009488/2003 | Jandaia | 0,62704 |
+| 194 | 48610.000095/2014-13 | Jandaia Sul | 1,04608 |
+| 195 | 48000.003802/97-86 | Janduí | 0,84864 |
+| 196 | 48000.003856/97-13 | Jequiá | 1,28176 |
 
-<table><tr></tr><tr><td><p>197</p></td><td><p>48610.009282/2005-71</p></td><td><p>Jiribatuba</p></td><td><p>0,75040</p></td></tr><tr><td><p>198</p></td><td><p>48610.009509/2003</p></td><td><p>João de Barro</p></td><td><p>1,12221</p></td></tr><tr><td><p>199</p></td><td><p>48000.003803/97-49</p></td><td><p>Juazeiro</p></td><td><p>0,78901</p></td></tr><tr><td><p>200</p></td><td><p>48000.003560/97-49</p></td><td><p>Jubarte</p></td><td><p>0,93974</p></td></tr><tr><td><p>201</p></td><td><p>48610.008012/2004</p></td><td><p>Juriti</p></td><td><p>1,20667</p></td></tr><tr><td><p>202</p></td><td><p>48000.003804/97-10</p></td><td><p>Lagoa Aroeira</p></td><td><p>2,45491</p></td></tr><tr><td><p>203</p></td><td><p>48000.003748/97-32</p></td><td><p>Lagoa Bonita</p></td><td><p>0,58027</p></td></tr><tr><td><p>204</p></td><td><p>48610.009231/2002</p></td><td><p>Lagoa do Paulo</p></td><td><p>1,06180</p></td></tr><tr><td><p>205</p></td><td><p>48610.009231/2002</p></td><td><p>Lagoa do Paulo Norte</p></td><td><p>1,30459</p></td></tr><tr><td><p>206</p></td><td><p>48610.009231/2002</p></td><td><p>Lagoa do Paulo Sul</p></td><td><p>0,96545</p></td></tr><tr><td><p>207</p></td><td><p>48000.003921/97-75</p></td><td><p>Lagoa Pacas</p></td><td><p>0,42710</p></td></tr><tr><td><p>208</p></td><td><p>48000.003752/97-18</p></td><td><p>Lagoa Parda</p></td><td><p>0,64517</p></td></tr><tr><td><p>209</p></td><td><p>48000.003754/97-35</p></td><td><p>Lagoa Parda Norte</p></td><td><p>0,68334</p></td></tr><tr><td><p>210</p></td><td><p>48000.003753/97-72</p></td><td><p>Lagoa Parda Sul</p></td><td><p>0,73342</p></td></tr><tr><td><p>211</p></td><td><p>48000.003755/97-06</p></td><td><p>Lagoa Piabanha</p></td><td><p>0,62470</p></td></tr><tr><td><p>212</p></td><td><p>48000.003757/97-23</p></td><td><p>Lagoa Suruaca</p></td><td><p>0,79173</p></td></tr><tr><td><p>213</p></td><td><p>48000.003570/97-01</p></td><td><p>Lagosta</p></td><td><p>0,74081</p></td></tr><tr><td><p>214</p></td><td><p>48000.003664/97-44</p></td><td><p>Lamarão</p></td><td><p>0,70648</p></td></tr><tr><td><p>215</p></td><td><p>48610.003884/2000</p></td><td><p>Lapa</p></td><td><p>0,60345</p></td></tr><tr><td><p>216</p></td><td><p>48000.003665/97-15</p></td><td><p>Leodório</p></td><td><p>1,02363</p></td></tr><tr><td><p>217</p></td><td><p>48610.004000/98</p></td><td><p>Leste de Poço Xavier</p></td><td><p>0,86685</p></td></tr><tr><td><p>218</p></td><td><p>48000.003627/97-18</p></td><td><p>Leste do Urucu</p></td><td><p>0,56557</p></td></tr><tr><td><p>219</p></td><td><p>48000.003706/97-92</p></td><td><p>Linguado</p></td><td><p>0,81561</p></td></tr><tr><td><p>220</p></td><td><p>48000.003805/97-74</p></td><td><p>Livramento</p></td><td><p>1,03824</p></td></tr><tr><td><p>221</p></td><td><p>48000.003807/97-08</p></td><td><p>Lorena</p></td><td><p>0,87223</p></td></tr><tr><td><p>222</p></td><td><p>48610.003886/2000</p></td><td><p>Lula</p></td><td><p>0,86248</p></td></tr><tr><td><p>223</p></td><td><p>48610.001502/2009-42</p></td><td><p>Maçarico</p></td><td><p>2,45491</p></td></tr><tr><td><p>224</p></td><td><p>48000.003808/97-62</p></td><td><p>Macau</p></td><td><p>1,41094</p></td></tr><tr><td><p>225</p></td><td><p>48610.001427/2008-39</p></td><td><p>Mãe-da-Lua</p></td><td><p>2,45491</p></td></tr><tr><td><p>226</p></td><td><p>48000.003716/97-46</p></td><td><p>Malhado</p></td><td><p>0,86819</p></td></tr><tr><td><p>227</p></td><td><p>48000.003666/97-70</p></td><td><p>Malombê</p></td><td><p>1,77373</p></td></tr><tr><td><p>228</p></td><td><p>48000.003518/97-82</p></td><td><p>Manati</p></td><td><p>0,46194</p></td></tr><tr><td><p>229</p></td><td><p>48000.003667/97-32</p></td><td><p>Mandacaru</p></td><td><p>0,93018</p></td></tr><tr><td><p>230</p></td><td><p>48000.003633/97-11</p></td><td><p>Mapele</p></td><td><p>0,63406</p></td></tr><tr><td><p>231</p></td><td><p>48000.003732/97-01</p></td><td><p>Marimbá</p></td><td><p>1,14444</p></td></tr><tr><td><p>232</p></td><td><p>48000.003758/97-96</p></td><td><p>Mariricu</p></td><td><p>0,76759</p></td></tr><tr><td><p>233</p></td><td><p>48000.003760/97-38</p></td><td><p>Mariricu Norte</p></td><td><p>0,54746</p></td></tr><tr><td><p>234</p></td><td><p>48000.003759/97-59</p></td><td><p>Mariricu Oeste</p></td><td><p>0,54746</p></td></tr><tr><td><p>235</p></td><td><p>48000.003723/97-10</p></td><td><p>Marlim</p></td><td><p>0,71373</p></td></tr><tr><td><p>236</p></td><td><p>48000.003900/97-03</p></td><td><p>Marlim Leste</p></td><td><p>1,12127</p></td></tr><tr><td><p>237</p></td><td><p>48000.003724/97-74</p></td><td><p>Marlim Sul</p></td><td><p>0,91648</p></td></tr><tr><td><p>238</p></td><td><p>48000.003668/97-03</p></td><td><p>Massapê</p></td><td><p>0,69472</p></td></tr><tr><td><p>239</p></td><td><p>48000.003669/97-68</p></td><td><p>Massuí</p></td><td><p>0,73498</p></td></tr><tr><td><p>240</p></td><td><p>48000.003670/97-47</p></td><td><p>Mata de São João</p></td><td><p>0,93544</p></td></tr><tr><td><p>241</p></td><td><p>48000.003857/97-78</p></td><td><p>Mato Grosso</p></td><td><p>0,57649</p></td></tr><tr><td><p>242</p></td><td><p>48000.003866/97-69</p></td><td><p>Merluza</p></td><td><p>0,74081</p></td></tr><tr><td><p>243</p></td><td><p>48000.011150/2013-10</p></td><td><p>Mero</p></td><td><p>0,72414</p></td></tr><tr><td><p>244</p></td><td><p>48000.003576/97-89</p></td><td><p>Mexilhão</p></td><td><p>0,52063</p></td></tr><tr><td><p>245</p></td><td><p>48000.003673/97-35</p></td><td><p>Miranga</p></td><td><p>0,80895</p></td></tr><tr><td><p>246</p></td><td><p>48000.003676/97-23</p></td><td><p>Miranga Norte</p></td><td><p>0,79062</p></td></tr><tr><td><p>247</p></td><td><p>48000.003809/97-25</p></td><td><p>Monte Alegre</p></td><td><p>0,39525</p></td></tr><tr><td><p>248</p></td><td><p>48000.003810/97-12</p></td><td><p>Morrinho</p></td><td><p>1,17179</p></td></tr><tr><td><p>249</p></td><td><p>48000.003541/97-02</p></td><td><p>Mosquito</p></td><td><p>0,43876</p></td></tr><tr><td><p>250</p></td><td><p>48610.009188/2005-12</p></td><td><p>Mosquito Norte</p></td><td><p>2,45491</p></td></tr><tr><td><p>251</p></td><td><p>48000.003811/97-77</p></td><td><p>Mossoró</p></td><td><p>2,45491</p></td></tr><tr><td><p>252</p></td><td><p>48000.003728/97-25</p></td><td><p>Namorado</p></td><td><p>1,00709</p></td></tr><tr><td><p>253</p></td><td><p>48000.003761/97-09</p></td><td><p>Nativo Oeste</p></td><td><p>0,82903</p></td></tr><tr><td><p>254</p></td><td><p>48000.003729/97-98</p></td><td><p>Nordeste de Namorado</p></td><td><p>2,45491</p></td></tr><tr><td><p>255</p></td><td><p>48610.012913/2010-05</p></td><td><p>Norte de Berbigão</p></td><td><p>2,45491</p></td></tr><tr><td><p>256</p></td><td><p>48000.003677/97-96</p></td><td><p>Norte de Fazenda Caruaçu</p></td><td><p>0,51700</p></td></tr><tr><td><p>257</p></td><td><p>48610.012913/2010-05</p></td><td><p>Norte de Sururu</p></td><td><p>2,45491</p></td></tr><tr><td><p>258</p></td><td><p>48610.003886/2000</p></td><td><p>Oeste de Atapu</p></td><td><p>2,45491</p></td></tr><tr><td><p>259</p></td><td><p>48000.003910/97-59</p></td><td><p>Oeste de Ubarana</p></td><td><p>0,54484</p></td></tr><tr><td><p>260</p></td><td><p>48000.003552/97-11</p></td><td><p>Ostra</p></td><td><p>0,78891</p></td></tr><tr><td><p>261</p></td><td><p>48000.003813/97-01</p></td><td><p>Pajeú</p></td><td><p>2,45491</p></td></tr><tr><td><p>262</p></td><td><p>48000.003707/97-55</p></td><td><p>Pampo</p></td><td><p>0,96392</p></td></tr><tr><td><p>263</p></td><td><p>48000.003556/97-71</p></td><td><p>Papa-Terra</p></td><td><p>0,97433</p></td></tr><tr><td><p>264</p></td><td><p>48000.003731/97-30</p></td><td><p>Parati</p></td><td><p>0,78101</p></td></tr><tr><td><p>265</p></td><td><p>48610.009227/2002A</p></td><td><p>Pardal</p></td><td><p>2,45491</p></td></tr><tr><td><p>266</p></td><td><p>48000.003712/97-95</p></td><td><p>Pargo</p></td><td><p>1,47001</p></td></tr><tr><td><p>267</p></td><td><p>48610.001557/2009-52</p></td><td><p>Pariri</p></td><td><p>1,07512</p></td></tr><tr><td><p>268</p></td><td><p>48000.003840/97-75</p></td><td><p>Paru</p></td><td><p>0,75616</p></td></tr><tr><td><p>269</p></td><td><p>48610.009226/2002</p></td><td><p>Patativa</p></td><td><p>0,86685</p></td></tr><tr><td><p>270</p></td><td><p>48610.001503/2009-97</p></td><td><p>Paturi</p></td><td><p>2,45491</p></td></tr><tr><td><p>271</p></td><td><p>48610.004001/98</p></td><td><p>Pedra Sentada</p></td><td><p>1,17179</p></td></tr><tr><td><p>272</p></td><td><p>48000.003678/97-59</p></td><td><p>Pedrinhas</p></td><td><p>1,26814</p></td></tr><tr><td><p>273</p></td><td><p>48610.003887/2000</p></td><td><p>Peregrino</p></td><td><p>2,45491</p></td></tr><tr><td><p>274</p></td><td><p>48610.008005/2004</p></td><td><p>Periquito</p></td><td><p>0,45467</p></td></tr><tr><td><p>275</p></td><td><p>48610.010806/2015-49</p></td><td><p>Periquito Norte</p></td><td><p>0,52148</p></td></tr><tr><td><p>276</p></td><td><p>48000.003903/97-93</p></td><td><p>Peroá</p></td><td><p>0,50910</p></td></tr><tr><td><p>277</p></td><td><p>48000.003912/97-84</p></td><td><p>Pescada</p></td><td><p>0,87848</p></td></tr><tr><td><p>278</p></td><td><p>48000.003859/97-01</p></td><td><p>Pilar</p></td><td><p>0,51769</p></td></tr><tr><td><p>279</p></td><td><p>48610.003901/2000</p></td><td><p>Pintassilgo</p></td><td><p>2,45491</p></td></tr><tr><td><p>280</p></td><td><p>48000.003560/97-49</p></td><td><p>Pirambu</p></td><td><p>0,89493</p></td></tr><tr><td><p>281</p></td><td><p>48000.003495/97-89</p></td><td><p>Piranema</p></td><td><p>1,11095</p></td></tr><tr><td><p>282</p></td><td><p>48000.003733/97-65</p></td><td><p>Piraúna</p></td><td><p>1,02534</p></td></tr><tr><td><p>283</p></td><td><p>48610.010739/2001</p></td><td><p>Pitiguari</p></td><td><p>0,50693</p></td></tr><tr><td><p>284</p></td><td><p>48000.003814/97-65</p></td><td><p>Poço Verde</p></td><td><p>2,45491</p></td></tr><tr><td><p>285</p></td><td><p>48000.003815/97-28</p></td><td><p>Poço Xavier</p></td><td><p>0,86685</p></td></tr><tr><td><p>286</p></td><td><p>48000.003679/97-11</p></td><td><p>Pojuca</p></td><td><p>0,62504</p></td></tr><tr><td><p>287</p></td><td><p>48000.003680/97-09</p></td><td><p>Pojuca Norte</p></td><td><p>0,63610</p></td></tr><tr><td><p>288</p></td><td><p>48610.003888/2000</p></td><td><p>Polvo</p></td><td><p>2,10749</p></td></tr><tr><td><p>289</p></td><td><p>48000.003816/97-91</p></td><td><p>Ponta do Mel</p></td><td><p>1,01601</p></td></tr><tr><td><p>290</p></td><td><p>48000.003817/97-53</p></td><td><p>Porto Carão</p></td><td><p>2,45491</p></td></tr><tr><td><p>291</p></td><td><p>48000.003894/97-02</p></td><td><p>Quererá</p></td><td><p>0,51641</p></td></tr><tr><td><p>292</p></td><td><p>48610.009198/2005-58</p></td><td><p>Rabo Branco</p></td><td><p>2,45491</p></td></tr><tr><td><p>293</p></td><td><p>48000.003818/97-16</p></td><td><p>Redonda</p></td><td><p>2,45491</p></td></tr><tr><td><p>294</p></td><td><p>48000.003819/97-89</p></td><td><p>Redonda Profundo</p></td><td><p>2,45491</p></td></tr><tr><td><p>295</p></td><td><p>48000.003671/97-18</p></td><td><p>Remanso</p></td><td><p>0,66168</p></td></tr><tr><td><p>296</p></td><td><p>48000.003682/97-26</p></td><td><p>Riacho da Barra</p></td><td><p>0,87962</p></td></tr><tr><td><p>297</p></td><td><p>48000.003821/97-21</p></td><td><p>Riacho da Forquilha</p></td><td><p>1,24681</p></td></tr><tr><td><p>298</p></td><td><p>48000.003683/97-99</p></td><td><p>Riacho Ouricuri</p></td><td><p>1,56470</p></td></tr><tr><td><p>299</p></td><td><p>48000.003684/97-51</p></td><td><p>Riacho São Pedro</p></td><td><p>0,41253</p></td></tr><tr><td><p>300</p></td><td><p>48610.007480/2006-81</p></td><td><p>Riacho Velho</p></td><td><p>2,45491</p></td></tr><tr><td><p>301</p></td><td><p>48000.003860/97-82</p></td><td><p>Riachuelo</p></td><td><p>0,85804</p></td></tr><tr><td><p>302</p></td><td><p>48000.003765/97-51</p></td><td><p>Rio Barra Seca</p></td><td><p>0,49228</p></td></tr><tr><td><p>303</p></td><td><p>48000.003685/97-14</p></td><td><p>Rio da Serra</p></td><td><p>1,20726</p></td></tr><tr><td><p>304</p></td><td><p>48000.003686/97-87</p></td><td><p>Rio do Bu</p></td><td><p>1,06630</p></td></tr><tr><td><p>305</p></td><td><p>48610.007479/2006-57</p></td><td><p>Rio do Carmo</p></td><td><p>2,45491</p></td></tr><tr><td><p>306</p></td><td><p>48000.003687/97-40</p></td><td><p>Rio dos Ovos</p></td><td><p>0,91414</p></td></tr><tr><td><p>307</p></td><td><p>48610.007482/2006-71</p></td><td><p>Rio Ipiranga</p></td><td><p>0,56623</p></td></tr><tr><td><p>308</p></td><td><p>48000.003688/97-11</p></td><td><p>Rio Itariri</p></td><td><p>1,56447</p></td></tr><tr><td><p>309</p></td><td><p>48000.003766/97-14</p></td><td><p>Rio Itaúnas</p></td><td><p>0,50301</p></td></tr><tr><td><p>310</p></td><td><p>48000.003767/97-87</p></td><td><p>Rio Itaúnas Leste</p></td><td><p>0,47371</p></td></tr><tr><td><p>311</p></td><td><p>48000.003890/97-43</p></td><td><p>Rio Joanes</p></td><td><p>0,62464</p></td></tr><tr><td><p>312</p></td><td><p>48610.007065/2017-81</p></td><td><p>Rio Mariricu</p></td><td><p>0,62590</p></td></tr><tr><td><p>313</p></td><td><p>48610.009188/2005-12</p></td><td><p>Rio Mariricu Sul</p></td><td><p>2,45491</p></td></tr><tr><td><p>314</p></td><td><p>48000.003824/97-19</p></td><td><p>Rio Mossoró</p></td><td><p>1,29893</p></td></tr><tr><td><p>315</p></td><td><p>48000.003674/97-06</p></td><td><p>Rio Pipiri</p></td><td><p>0,92201</p></td></tr><tr><td><p>316</p></td><td><p>48000.003689/97-75</p></td><td><p>Rio Pojuca</p></td><td><p>0,46307</p></td></tr><tr><td><p>317</p></td><td><p>48000.003769/97-11</p></td><td><p>Rio Preto</p></td><td><p>0,58730</p></td></tr><tr><td><p>318</p></td><td><p>48000.003770/97-91</p></td><td><p>Rio Preto Oeste</p></td><td><p>0,57388</p></td></tr><tr><td><p>319</p></td><td><p>48000.003771/97-54</p></td><td><p>Rio Preto Sul</p></td><td><p>0,49171</p></td></tr><tr><td><p>320</p></td><td><p>48000.003772/97-17</p></td><td><p>Rio São Mateus</p></td><td><p>0,47751</p></td></tr><tr><td><p>321</p></td><td><p>48610.007984/2004</p></td><td><p>Rio São Mateus Oeste</p></td><td><p>2,45491</p></td></tr><tr><td><p>322</p></td><td><p>48000.003690/97-54</p></td><td><p>Rio Sauípe</p></td><td><p>1,61611</p></td></tr><tr><td><p>323</p></td><td><p>48000.003691/97-17</p></td><td><p>Rio Subaúma</p></td><td><p>1,24345</p></td></tr><tr><td><p>324</p></td><td><p>48000.003628/97-81</p></td><td><p>Rio Urucu</p></td><td><p>0,60403</p></td></tr><tr><td><p>325</p></td><td><p>48610.009227/2002</p></td><td><p>Rolinha</p></td><td><p>2,45491</p></td></tr><tr><td><p>326</p></td><td><p>48000.003901/97-68</p></td><td><p>Roncador</p></td><td><p>0,82794</p></td></tr><tr><td><p>327</p></td><td><p>48000.003916/97-35</p></td><td><p>Sabiá</p></td><td><p>0,84864</p></td></tr><tr><td><p>328</p></td><td><p>48610.009128/2005-16</p></td><td><p>Sabiá Bico-de-Osso</p></td><td><p>0,52246</p></td></tr><tr><td><p>329</p></td><td><p>48610.009128/2005-16</p></td><td><p>Sabiá da Mata</p></td><td><p>0,47494</p></td></tr><tr><td><p>330</p></td><td><p>48610.010735/2001</p></td><td><p>Saíra</p></td><td><p>0,42374</p></td></tr><tr><td><p>331</p></td><td><p>48000.003710/97-60</p></td><td><p>Salema</p></td><td><p>0,98586</p></td></tr><tr><td><p>332</p></td><td><p>48000.003481/97-16</p></td><td><p>Salema Branca</p></td><td><p>2,45491</p></td></tr><tr><td><p>333</p></td><td><p>48000.003825/97-81</p></td><td><p>Salina Cristal</p></td><td><p>0,39888</p></td></tr><tr><td><p>334</p></td><td><p>48610.007998/2004</p></td><td><p>Sanhaçu</p></td><td><p>0,75996</p></td></tr><tr><td><p>335</p></td><td><p>48000.003692/97-80</p></td><td><p>Santana</p></td><td><p>2,45491</p></td></tr><tr><td><p>336</p></td><td><p>48000.003693/97-42</p></td><td><p>São Domingos</p></td><td><p>1,43836</p></td></tr><tr><td><p>337</p></td><td><p>48000.003773/97-80</p></td><td><p>São Mateus</p></td><td><p>0,46020</p></td></tr><tr><td><p>338</p></td><td><p>48610.009188/2005-12</p></td><td><p>São Mateus Leste</p></td><td><p>2,45491</p></td></tr><tr><td><p>339</p></td><td><p>48000.003861/97-45</p></td><td><p>São Miguel dos Campos</p></td><td><p>0,59128</p></td></tr><tr><td><p>340</p></td><td><p>48000.003694/97-13</p></td><td><p>São Pedro</p></td><td><p>0,86420</p></td></tr><tr><td><p>341</p></td><td><p>48610.003884/2000</p></td><td><p>Sapinhoá</p></td><td><p>0,93279</p></td></tr><tr><td><p>342</p></td><td><p>48000.003695/97-78</p></td><td><p>Sauípe</p></td><td><p>2,45491</p></td></tr><tr><td><p>343</p></td><td><p>48000.003922/97-38</p></td><td><p>Sebastião Ferreira</p></td><td><p>2,45491</p></td></tr><tr><td><p>344</p></td><td><p>48610.009288/2005-49</p></td><td><p>Sempre Viva</p></td><td><p>2,45491</p></td></tr><tr><td><p>345</p></td><td><p>48610.012913/2010-05</p></td><td><p>Sepia</p></td><td><p>0,81373</p></td></tr><tr><td><p>346</p></td><td><p>48610.007984/2004</p></td><td><p>Seriema</p></td><td><p>0,42305</p></td></tr><tr><td><p>347</p></td><td><p>48000.003781/97-16</p></td><td><p>Serra</p></td><td><p>1,41094</p></td></tr><tr><td><p>348</p></td><td><p>48000.003828/97-70</p></td><td><p>Serra do Mel</p></td><td><p>1,10413</p></td></tr><tr><td><p>349</p></td><td><p>48000.003829/97-32</p></td><td><p>Serra Vermelha</p></td><td><p>2,45491</p></td></tr><tr><td><p>350</p></td><td><p>48000.003830/97-11</p></td><td><p>Serraria</p></td><td><p>1,18449</p></td></tr><tr><td><p>351</p></td><td><p>48000.003696/97-31</p></td><td><p>Sesmaria</p></td><td><p>0,88245</p></td></tr><tr><td><p>352</p></td><td><p>48610.009225/2002</p></td><td><p>Sibite</p></td><td><p>1,24681</p></td></tr><tr><td><p>353</p></td><td><p>48000.003479/97-22</p></td><td><p>Siri</p></td><td><p>2,45491</p></td></tr><tr><td><p>354</p></td><td><p>48000.003862/97-16</p></td><td><p>Siririzinho</p></td><td><p>0,88676</p></td></tr><tr><td><p>355</p></td><td><p>48000.003697/97-01</p></td><td><p>Socorro</p></td><td><p>0,75180</p></td></tr><tr><td><p>356</p></td><td><p>48000.003698/97-66</p></td><td><p>Socorro Extensão</p></td><td><p>0,73962</p></td></tr><tr><td><p>357</p></td><td><p>48000.003873/97-24</p></td><td><p>Sudoeste Urucu</p></td><td><p>0,60403</p></td></tr><tr><td><p>358</p></td><td><p>48610.012913/2010-05</p></td><td><p>Sul de Berbigão</p></td><td><p>2,45491</p></td></tr><tr><td><p>359</p></td><td><p>48000.003863/97-71</p></td><td><p>Sul de Coruripe</p></td><td><p>0,75656</p></td></tr><tr><td><p>360</p></td><td><p>48610.012913/2010-05</p></td><td><p>Sul de Lula</p></td><td><p>2,45491</p></td></tr><tr><td><p>361</p></td><td><p>48610.012913/2010-05</p></td><td><p>Sul de Sapinhoá</p></td><td><p>2,45491</p></td></tr><tr><td><p>362</p></td><td><p>48610.012913/2010-05</p></td><td><p>Sul de Sururu</p></td><td><p>2,45491</p></td></tr><tr><td><p>363</p></td><td><p>48610.003886/2000</p></td><td><p>Sururu</p></td><td><p>0,72049</p></td></tr><tr><td><p>364</p></td><td><p>48000.003699/97-29</p></td><td><p>Sussuarana</p></td><td><p>0,69940</p></td></tr><tr><td><p>365</p></td><td><p>48610.007986/2004</p></td><td><p>Tabuiaiá</p></td><td><p>0,38544</p></td></tr><tr><td><p>366</p></td><td><p>48000.003864/97-33</p></td><td><p>Tabuleiro dos Martins</p></td><td><p>0,72599</p></td></tr><tr><td><p>367</p></td><td><p>48000.003577/97-41</p></td><td><p>Tambaú</p></td><td><p>0,50641</p></td></tr><tr><td><p>368</p></td><td><p>48610.009488/2003</p></td><td><p>Tangará</p></td><td><p>0,57282</p></td></tr><tr><td><p>369</p></td><td><p>48610.001430/2008-52</p></td><td><p>Tapiranga</p></td><td><p>0,62504</p></td></tr><tr><td><p>370</p></td><td><p>48610.001429/2008-28</p></td><td><p>Tapiranga Norte</p></td><td><p>0,62504</p></td></tr><tr><td><p>371</p></td><td><p>48000.003700/97-14</p></td><td><p>Taquipe</p></td><td><p>0,84596</p></td></tr><tr><td><p>372</p></td><td><p>48000.003835/97-35</p></td><td><p>Tartaruga</p></td><td><p>1,37468</p></td></tr><tr><td><p>373</p></td><td><p>48610.009156/2005-17</p></td><td><p>Tartaruga Verde</p></td><td><p>1,58949</p></td></tr><tr><td><p>374</p></td><td><p>48000.003834/97-72</p></td><td><p>Tatui</p></td><td><p>0,47676</p></td></tr><tr><td><p>375</p></td><td><p>48610.008013/2004</p></td><td><p>Tico-Tico</p></td><td><p>2,45491</p></td></tr><tr><td><p>376</p></td><td><p>48610.001427/2008-39A</p></td><td><p>Tiê</p></td><td><p>0,92249</p></td></tr><tr><td><p>377</p></td><td><p>48610.009279/05-58</p></td><td><p>Tigre</p></td><td><p>1,13360</p></td></tr><tr><td><p>378</p></td><td><p>48610.009225/2002</p></td><td><p>Tiziu</p></td><td><p>2,45491</p></td></tr><tr><td><p>379</p></td><td><p>48000.003832/97-47</p></td><td><p>Três Marias</p></td><td><p>1,11691</p></td></tr><tr><td><p>380</p></td><td><p>48000.003708/97-18</p></td><td><p>Trilha</p></td><td><p>0,80190</p></td></tr><tr><td><p>381</p></td><td><p>48610.008001/2004</p></td><td><p>Trinca Ferro</p></td><td><p>0,70210</p></td></tr><tr><td><p>382</p></td><td><p>48610.001293/2008-56</p></td><td><p>Trovoada</p></td><td><p>0,76223</p></td></tr><tr><td><p>383</p></td><td><p>48610.001369/2008-43</p></td><td><p>Tubarão Azul</p></td><td><p>1,20626</p></td></tr><tr><td><p>384</p></td><td><p>48610.001367/2008-54</p></td><td><p>Tubarão Martelo</p></td><td><p>1,50442</p></td></tr><tr><td><p>385</p></td><td><p>48610.001402/2008-35</p></td><td><p>Tucano</p></td><td><p>2,45491</p></td></tr><tr><td><p>386</p></td><td><p>48000.003782/97-71</p></td><td><p>Ubarana</p></td><td><p>0,54484</p></td></tr><tr><td><p>387</p></td><td><p>48610.003899/2000</p></td><td><p>Uirapuru</p></td><td><p>0,54511</p></td></tr><tr><td><p>388</p></td><td><p>48000.003833/97-18</p></td><td><p>Upanema</p></td><td><p>0,70210</p></td></tr><tr><td><p>389</p></td><td><p>48000.003577/97-41</p></td><td><p>Uruguá</p></td><td><p>0,50641</p></td></tr><tr><td><p>390</p></td><td><p>48610.007066/2017-25</p></td><td><p>Urutau</p></td><td><p>2,45491</p></td></tr><tr><td><p>391</p></td><td><p>48610.007063/2017-70</p></td><td><p>Vale do Quiricó</p></td><td><p>2,45491</p></td></tr><tr><td><p>392</p></td><td><p>48610.004002/98</p></td><td><p>Varginha</p></td><td><p>0,86685</p></td></tr><tr><td><p>393</p></td><td><p>48000.003713/97-58</p></td><td><p>Vermelho</p></td><td><p>0,54735</p></td></tr><tr><td><p>394</p></td><td><p>48000.003734/97-28</p></td><td><p>Viola</p></td><td><p>0,76161</p></td></tr><tr><td><p>395</p></td><td><p>48000.003704/97-67</p></td><td><p>Voador</p></td><td><p>1,70380</p></td></tr><tr><td><p>396</p></td><td><p>48000.003778/97-01</p></td><td><p>Xaréu</p></td><td><p>0,92591</p></td></tr><tr><td><p>397</p></td><td><p>48610.010806/2015-00</p></td><td><p>PA-1GALP42RN_POT-T-743</p></td><td><p>0,40713</p></td></tr><tr><td><p>398</p></td><td><p>48610.005425/2013-86</p></td><td><p>PA-1-GOP-1A-BA_REC-T-107</p></td><td><p>2,45491</p></td></tr><tr><td><p>399</p></td><td><p>48610.010807/2015-93</p></td><td><p>PA-3BRSA956RN_3BRSA1074RN_POT-T-744</p></td><td><p>0,46589</p></td></tr><tr><td><p>400</p></td><td><p>Autorização ANP 102/2001</p></td><td><p>UO SIX - São Mateus do Sul</p></td><td><p>0,63106</p></td></tr></table>
+| 197 | 48610.009282/2005-71 | Jiribatuba | 0,75040 |
+| --- | --- | --- | --- |
+| 198 | 48610.009509/2003 | João de Barro | 1,12221 |
+| 199 | 48000.003803/97-49 | Juazeiro | 0,78901 |
+| 200 | 48000.003560/97-49 | Jubarte | 0,93974 |
+| 201 | 48610.008012/2004 | Juriti | 1,20667 |
+| 202 | 48000.003804/97-10 | Lagoa Aroeira | 2,45491 |
+| 203 | 48000.003748/97-32 | Lagoa Bonita | 0,58027 |
+| 204 | 48610.009231/2002 | Lagoa do Paulo | 1,06180 |
+| 205 | 48610.009231/2002 | Lagoa do Paulo Norte | 1,30459 |
+| 206 | 48610.009231/2002 | Lagoa do Paulo Sul | 0,96545 |
+| 207 | 48000.003921/97-75 | Lagoa Pacas | 0,42710 |
+| 208 | 48000.003752/97-18 | Lagoa Parda | 0,64517 |
+| 209 | 48000.003754/97-35 | Lagoa Parda Norte | 0,68334 |
+| 210 | 48000.003753/97-72 | Lagoa Parda Sul | 0,73342 |
+| 211 | 48000.003755/97-06 | Lagoa Piabanha | 0,62470 |
+| 212 | 48000.003757/97-23 | Lagoa Suruaca | 0,79173 |
+| 213 | 48000.003570/97-01 | Lagosta | 0,74081 |
+| 214 | 48000.003664/97-44 | Lamarão | 0,70648 |
+| 215 | 48610.003884/2000 | Lapa | 0,60345 |
+| 216 | 48000.003665/97-15 | Leodório | 1,02363 |
+| 217 | 48610.004000/98 | Leste de Poço Xavier | 0,86685 |
+| 218 | 48000.003627/97-18 | Leste do Urucu | 0,56557 |
+| 219 | 48000.003706/97-92 | Linguado | 0,81561 |
+| 220 | 48000.003805/97-74 | Livramento | 1,03824 |
+| 221 | 48000.003807/97-08 | Lorena | 0,87223 |
+| 222 | 48610.003886/2000 | Lula | 0,86248 |
+| 223 | 48610.001502/2009-42 | Maçarico | 2,45491 |
+| 224 | 48000.003808/97-62 | Macau | 1,41094 |
+| 225 | 48610.001427/2008-39 | Mãe-da-Lua | 2,45491 |
+| 226 | 48000.003716/97-46 | Malhado | 0,86819 |
+| 227 | 48000.003666/97-70 | Malombê | 1,77373 |
+| 228 | 48000.003518/97-82 | Manati | 0,46194 |
+| 229 | 48000.003667/97-32 | Mandacaru | 0,93018 |
+| 230 | 48000.003633/97-11 | Mapele | 0,63406 |
+| 231 | 48000.003732/97-01 | Marimbá | 1,14444 |
+| 232 | 48000.003758/97-96 | Mariricu | 0,76759 |
+| 233 | 48000.003760/97-38 | Mariricu Norte | 0,54746 |
+| 234 | 48000.003759/97-59 | Mariricu Oeste | 0,54746 |
+| 235 | 48000.003723/97-10 | Marlim | 0,71373 |
+| 236 | 48000.003900/97-03 | Marlim Leste | 1,12127 |
+| 237 | 48000.003724/97-74 | Marlim Sul | 0,91648 |
+| 238 | 48000.003668/97-03 | Massapê | 0,69472 |
+| 239 | 48000.003669/97-68 | Massuí | 0,73498 |
+| 240 | 48000.003670/97-47 | Mata de São João | 0,93544 |
+| 241 | 48000.003857/97-78 | Mato Grosso | 0,57649 |
+| 242 | 48000.003866/97-69 | Merluza | 0,74081 |
+| 243 | 48000.011150/2013-10 | Mero | 0,72414 |
+| 244 | 48000.003576/97-89 | Mexilhão | 0,52063 |
+| 245 | 48000.003673/97-35 | Miranga | 0,80895 |
+| 246 | 48000.003676/97-23 | Miranga Norte | 0,79062 |
+| 247 | 48000.003809/97-25 | Monte Alegre | 0,39525 |
+| 248 | 48000.003810/97-12 | Morrinho | 1,17179 |
+| 249 | 48000.003541/97-02 | Mosquito | 0,43876 |
+| 250 | 48610.009188/2005-12 | Mosquito Norte | 2,45491 |
+| 251 | 48000.003811/97-77 | Mossoró | 2,45491 |
+| 252 | 48000.003728/97-25 | Namorado | 1,00709 |
+| 253 | 48000.003761/97-09 | Nativo Oeste | 0,82903 |
+| 254 | 48000.003729/97-98 | Nordeste de Namorado | 2,45491 |
+| 255 | 48610.012913/2010-05 | Norte de Berbigão | 2,45491 |
+| 256 | 48000.003677/97-96 | Norte de Fazenda Caruaçu | 0,51700 |
+| 257 | 48610.012913/2010-05 | Norte de Sururu | 2,45491 |
+| 258 | 48610.003886/2000 | Oeste de Atapu | 2,45491 |
+| 259 | 48000.003910/97-59 | Oeste de Ubarana | 0,54484 |
+| 260 | 48000.003552/97-11 | Ostra | 0,78891 |
+| 261 | 48000.003813/97-01 | Pajeú | 2,45491 |
+| 262 | 48000.003707/97-55 | Pampo | 0,96392 |
+| 263 | 48000.003556/97-71 | Papa-Terra | 0,97433 |
+| 264 | 48000.003731/97-30 | Parati | 0,78101 |
+| 265 | 48610.009227/2002A | Pardal | 2,45491 |
+| 266 | 48000.003712/97-95 | Pargo | 1,47001 |
+| 267 | 48610.001557/2009-52 | Pariri | 1,07512 |
+| 268 | 48000.003840/97-75 | Paru | 0,75616 |
+| 269 | 48610.009226/2002 | Patativa | 0,86685 |
+| 270 | 48610.001503/2009-97 | Paturi | 2,45491 |
+| 271 | 48610.004001/98 | Pedra Sentada | 1,17179 |
+| 272 | 48000.003678/97-59 | Pedrinhas | 1,26814 |
+| 273 | 48610.003887/2000 | Peregrino | 2,45491 |
+| 274 | 48610.008005/2004 | Periquito | 0,45467 |
+| 275 | 48610.010806/2015-49 | Periquito Norte | 0,52148 |
+| 276 | 48000.003903/97-93 | Peroá | 0,50910 |
+| 277 | 48000.003912/97-84 | Pescada | 0,87848 |
+| 278 | 48000.003859/97-01 | Pilar | 0,51769 |
+| 279 | 48610.003901/2000 | Pintassilgo | 2,45491 |
+| 280 | 48000.003560/97-49 | Pirambu | 0,89493 |
+| 281 | 48000.003495/97-89 | Piranema | 1,11095 |
+| 282 | 48000.003733/97-65 | Piraúna | 1,02534 |
+| 283 | 48610.010739/2001 | Pitiguari | 0,50693 |
+| 284 | 48000.003814/97-65 | Poço Verde | 2,45491 |
+| 285 | 48000.003815/97-28 | Poço Xavier | 0,86685 |
+| 286 | 48000.003679/97-11 | Pojuca | 0,62504 |
+| 287 | 48000.003680/97-09 | Pojuca Norte | 0,63610 |
+| 288 | 48610.003888/2000 | Polvo | 2,10749 |
+| 289 | 48000.003816/97-91 | Ponta do Mel | 1,01601 |
+| 290 | 48000.003817/97-53 | Porto Carão | 2,45491 |
+| 291 | 48000.003894/97-02 | Quererá | 0,51641 |
+| 292 | 48610.009198/2005-58 | Rabo Branco | 2,45491 |
+| 293 | 48000.003818/97-16 | Redonda | 2,45491 |
+| 294 | 48000.003819/97-89 | Redonda Profundo | 2,45491 |
+| 295 | 48000.003671/97-18 | Remanso | 0,66168 |
+| 296 | 48000.003682/97-26 | Riacho da Barra | 0,87962 |
+| 297 | 48000.003821/97-21 | Riacho da Forquilha | 1,24681 |
+| 298 | 48000.003683/97-99 | Riacho Ouricuri | 1,56470 |
+| 299 | 48000.003684/97-51 | Riacho São Pedro | 0,41253 |
+| 300 | 48610.007480/2006-81 | Riacho Velho | 2,45491 |
+| 301 | 48000.003860/97-82 | Riachuelo | 0,85804 |
+| 302 | 48000.003765/97-51 | Rio Barra Seca | 0,49228 |
+| 303 | 48000.003685/97-14 | Rio da Serra | 1,20726 |
+| 304 | 48000.003686/97-87 | Rio do Bu | 1,06630 |
+| 305 | 48610.007479/2006-57 | Rio do Carmo | 2,45491 |
+| 306 | 48000.003687/97-40 | Rio dos Ovos | 0,91414 |
+| 307 | 48610.007482/2006-71 | Rio Ipiranga | 0,56623 |
+| 308 | 48000.003688/97-11 | Rio Itariri | 1,56447 |
+| 309 | 48000.003766/97-14 | Rio Itaúnas | 0,50301 |
+| 310 | 48000.003767/97-87 | Rio Itaúnas Leste | 0,47371 |
+| 311 | 48000.003890/97-43 | Rio Joanes | 0,62464 |
+| 312 | 48610.007065/2017-81 | Rio Mariricu | 0,62590 |
+| 313 | 48610.009188/2005-12 | Rio Mariricu Sul | 2,45491 |
+| 314 | 48000.003824/97-19 | Rio Mossoró | 1,29893 |
+| 315 | 48000.003674/97-06 | Rio Pipiri | 0,92201 |
+| 316 | 48000.003689/97-75 | Rio Pojuca | 0,46307 |
+| 317 | 48000.003769/97-11 | Rio Preto | 0,58730 |
+| 318 | 48000.003770/97-91 | Rio Preto Oeste | 0,57388 |
+| 319 | 48000.003771/97-54 | Rio Preto Sul | 0,49171 |
+| 320 | 48000.003772/97-17 | Rio São Mateus | 0,47751 |
+| 321 | 48610.007984/2004 | Rio São Mateus Oeste | 2,45491 |
+| 322 | 48000.003690/97-54 | Rio Sauípe | 1,61611 |
+| 323 | 48000.003691/97-17 | Rio Subaúma | 1,24345 |
+| 324 | 48000.003628/97-81 | Rio Urucu | 0,60403 |
+| 325 | 48610.009227/2002 | Rolinha | 2,45491 |
+| 326 | 48000.003901/97-68 | Roncador | 0,82794 |
+| 327 | 48000.003916/97-35 | Sabiá | 0,84864 |
+| 328 | 48610.009128/2005-16 | Sabiá Bico-de-Osso | 0,52246 |
+| 329 | 48610.009128/2005-16 | Sabiá da Mata | 0,47494 |
+| 330 | 48610.010735/2001 | Saíra | 0,42374 |
+| 331 | 48000.003710/97-60 | Salema | 0,98586 |
+| 332 | 48000.003481/97-16 | Salema Branca | 2,45491 |
+| 333 | 48000.003825/97-81 | Salina Cristal | 0,39888 |
+| 334 | 48610.007998/2004 | Sanhaçu | 0,75996 |
+| 335 | 48000.003692/97-80 | Santana | 2,45491 |
+| 336 | 48000.003693/97-42 | São Domingos | 1,43836 |
+| 337 | 48000.003773/97-80 | São Mateus | 0,46020 |
+| 338 | 48610.009188/2005-12 | São Mateus Leste | 2,45491 |
+| 339 | 48000.003861/97-45 | São Miguel dos Campos | 0,59128 |
+| 340 | 48000.003694/97-13 | São Pedro | 0,86420 |
+| 341 | 48610.003884/2000 | Sapinhoá | 0,93279 |
+| 342 | 48000.003695/97-78 | Sauípe | 2,45491 |
+| 343 | 48000.003922/97-38 | Sebastião Ferreira | 2,45491 |
+| 344 | 48610.009288/2005-49 | Sempre Viva | 2,45491 |
+| 345 | 48610.012913/2010-05 | Sepia | 0,81373 |
+| 346 | 48610.007984/2004 | Seriema | 0,42305 |
+| 347 | 48000.003781/97-16 | Serra | 1,41094 |
+| 348 | 48000.003828/97-70 | Serra do Mel | 1,10413 |
+| 349 | 48000.003829/97-32 | Serra Vermelha | 2,45491 |
+| 350 | 48000.003830/97-11 | Serraria | 1,18449 |
+| 351 | 48000.003696/97-31 | Sesmaria | 0,88245 |
+| 352 | 48610.009225/2002 | Sibite | 1,24681 |
+| 353 | 48000.003479/97-22 | Siri | 2,45491 |
+| 354 | 48000.003862/97-16 | Siririzinho | 0,88676 |
+| 355 | 48000.003697/97-01 | Socorro | 0,75180 |
+| 356 | 48000.003698/97-66 | Socorro Extensão | 0,73962 |
+| 357 | 48000.003873/97-24 | Sudoeste Urucu | 0,60403 |
+| 358 | 48610.012913/2010-05 | Sul de Berbigão | 2,45491 |
+| 359 | 48000.003863/97-71 | Sul de Coruripe | 0,75656 |
+| 360 | 48610.012913/2010-05 | Sul de Lula | 2,45491 |
+| 361 | 48610.012913/2010-05 | Sul de Sapinhoá | 2,45491 |
+| 362 | 48610.012913/2010-05 | Sul de Sururu | 2,45491 |
+| 363 | 48610.003886/2000 | Sururu | 0,72049 |
+| 364 | 48000.003699/97-29 | Sussuarana | 0,69940 |
+| 365 | 48610.007986/2004 | Tabuiaiá | 0,38544 |
+| 366 | 48000.003864/97-33 | Tabuleiro dos Martins | 0,72599 |
+| 367 | 48000.003577/97-41 | Tambaú | 0,50641 |
+| 368 | 48610.009488/2003 | Tangará | 0,57282 |
+| 369 | 48610.001430/2008-52 | Tapiranga | 0,62504 |
+| 370 | 48610.001429/2008-28 | Tapiranga Norte | 0,62504 |
+| 371 | 48000.003700/97-14 | Taquipe | 0,84596 |
+| 372 | 48000.003835/97-35 | Tartaruga | 1,37468 |
+| 373 | 48610.009156/2005-17 | Tartaruga Verde | 1,58949 |
+| 374 | 48000.003834/97-72 | Tatui | 0,47676 |
+| 375 | 48610.008013/2004 | Tico-Tico | 2,45491 |
+| 376 | 48610.001427/2008-39A | Tiê | 0,92249 |
+| 377 | 48610.009279/05-58 | Tigre | 1,13360 |
+| 378 | 48610.009225/2002 | Tiziu | 2,45491 |
+| 379 | 48000.003832/97-47 | Três Marias | 1,11691 |
+| 380 | 48000.003708/97-18 | Trilha | 0,80190 |
+| 381 | 48610.008001/2004 | Trinca Ferro | 0,70210 |
+| 382 | 48610.001293/2008-56 | Trovoada | 0,76223 |
+| 383 | 48610.001369/2008-43 | Tubarão Azul | 1,20626 |
+| 384 | 48610.001367/2008-54 | Tubarão Martelo | 1,50442 |
+| 385 | 48610.001402/2008-35 | Tucano | 2,45491 |
+| 386 | 48000.003782/97-71 | Ubarana | 0,54484 |
+| 387 | 48610.003899/2000 | Uirapuru | 0,54511 |
+| 388 | 48000.003833/97-18 | Upanema | 0,70210 |
+| 389 | 48000.003577/97-41 | Uruguá | 0,50641 |
+| 390 | 48610.007066/2017-25 | Urutau | 2,45491 |
+| 391 | 48610.007063/2017-70 | Vale do Quiricó | 2,45491 |
+| 392 | 48610.004002/98 | Varginha | 0,86685 |
+| 393 | 48000.003713/97-58 | Vermelho | 0,54735 |
+| 394 | 48000.003734/97-28 | Viola | 0,76161 |
+| 395 | 48000.003704/97-67 | Voador | 1,70380 |
+| 396 | 48000.003778/97-01 | Xaréu | 0,92591 |
+| 397 | 48610.010806/2015-00 | PA-1GALP42RN\_POT-T-743 | 0,40713 |
+| 398 | 48610.005425/2013-86 | PA-1-GOP-1A-BA\_REC-T-107 | 2,45491 |
+| 399 | 48610.010807/2015-93 | PA-3BRSA956RN\_3BRSA1074RN\_POT-T-744 | 0,46589 |
+| 400 | Autorização ANP 102/2001 | UO SIX - São Mateus do Sul | 0,63106 |
 
 1) Conforme o Art. 7º, da Resolução ANP nº 40, de 14 de dezembro de 2009, caso as informações necessárias para a fixação do PRGN do campo em questão não sejam prestadas pelo concessionário, na forma, condições e prazos estabelecidos nesta Resolução, o preço de referência será igual ao maior PRGN fixado no país para o gás natural, que para o mês de agosto de 2018 foi o valor correspondente ao campo de PEREGRINO - R$ 2,45491.
 
 2) Com vistas ao cumprimento da RD nº 983/2011, para fins de pagamento de participações governamentais, publicamos o preço do gás processado (PGP) para os campos de Rio do Urucu e Leste do Urucu definido no § 6º do art. 2º da Resolução ANP 40/2009.
 
-<table><tr></tr><tr><td><p>N.º do Contrato</p></td><td><p>Nome do Campo</p></td><td><p>PGP R$/m³</p></td></tr><tr><td><p>48000.003627/97-18</p></td><td><p>Leste do Urucu</p></td><td><p>0,38070</p></td></tr><tr><td><p>48000.003628/97-81</p></td><td><p>Rio Urucu</p></td><td><p>0,40243</p></td></tr></table>
+| N.º do Contrato | Nome do Campo | PGP R$/m³ |
+| --- | --- | --- |
+| 48000.003627/97-18 | Leste do Urucu | 0,38070 |
+| 48000.003628/97-81 | Rio Urucu | 0,40243 |

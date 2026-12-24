@@ -51,10 +51,16 @@ RICARDO BARROS
 
 ## ANEXO I — Habilitação
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Portaria de Habilitação</p></td><td><p>Classificação anterior da Habilitação</p></td><td><p>Nova Classificação</p><p>da Habilitação</p></td><td><p></p><p>Valor do acréscimo anual no Teto MAC</p><p></p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Proposta</p><p>SAIPS</p></td></tr><tr><td><p>SP</p></td><td><p>Catanduva</p></td><td><p>351110</p></td><td><p>7340885</p></td><td><p>Nº 562 de 11/4/2014</p></td><td><p>UPA 24h</p><p>Porte II</p></td><td><p>UPA 24h</p><p>Opção VIII</p></td><td><p>R$ 900.000,00</p></td><td><p>25000.011061/</p><p>2014-37</p></td><td><p>Municipal</p></td><td><p>17759</p></td></tr><tr><td><p></p></td><td><p>TOTAL IMPACTO ANUAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 900.000,00</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| UF | Município | IBGE | CNES | Portaria de Habilitação | Classificação anterior da Habilitação | Nova Classificação<br>da Habilitação | Valor do acréscimo anual no Teto MAC | SIPAR | Gestão | Proposta<br>SAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Catanduva | 351110 | 7340885 | Nº 562 de 11/4/2014 | UPA 24h<br>Porte II | UPA 24h<br>Opção VIII | R$ 900.000,00 | 25000.011061/<br>2014-37 | Municipal | 17759 |
+|  | TOTAL IMPACTO ANUAL |  |  |  | R$ 900.000,00 |  |  |  |  |  |
 
 ## ANEXO II — Qualificação
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Portaria de Qualificação</p></td><td><p>Classificação anterior da Qualificação</p></td><td><p>Nova Classificação</p><p>da Qualificação</p></td><td><p></p><p>Valor do acréscimo anual no Teto MAC</p><p></p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Proposta</p><p>SAIPS</p></td></tr><tr><td><p>SP</p></td><td><p>Catanduva</p></td><td><p>351110</p></td><td><p>7340885</p></td><td><p>Nº 2.425 de 11/11/2014</p></td><td><p>UPA 24h</p><p>Porte II</p></td><td><p>UPA 24h Opção VIII</p></td><td><p>R$ 1.500.000,00</p></td><td><p>25000.011061/</p><p>2014-37</p></td><td><p>Municipal</p></td><td><p>17131</p></td></tr><tr><td><p></p></td><td><p>TOTAL IMPACTO ANUAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 1.500.000,00</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| UF | Município | IBGE | CNES | Portaria de Qualificação | Classificação anterior da Qualificação | Nova Classificação<br>da Qualificação | Valor do acréscimo anual no Teto MAC | SIPAR | Gestão | Proposta<br>SAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Catanduva | 351110 | 7340885 | Nº 2.425 de 11/11/2014 | UPA 24h<br>Porte II | UPA 24h Opção VIII | R$ 1.500.000,00 | 25000.011061/<br>2014-37 | Municipal | 17131 |
+|  | TOTAL IMPACTO ANUAL |  |  |  | R$ 1.500.000,00 |  |  |  |  |  |
 
 Republicada por ter saído DOU nº 36, de 22 de fevereiro de 2018, Seção 1, página 54, com incorreções no original.

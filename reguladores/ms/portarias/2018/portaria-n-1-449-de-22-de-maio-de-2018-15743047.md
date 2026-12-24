@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde do Departamento 
 
 **Art. 1º** Fica habilitada a Clínica SEDIT Itaquera Nefrologia como Unidade de Assistência de Alta Complexidade em Nefrologia com hemodiálise e Unidade de Assistência de Alta Complexidade em Nefrologia com diálise peritoneal, códigos 15.04:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>21.244.573/001-30</p></td><td><p>7683154</p></td><td><p>SEDIT ITAQUERA/ SEDIT ITAQUERA NEFROLOGIA, DIÁLISE E TRANSPLANTE/SÃO PAULO/SP</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 21.244.573/001-30 | 7683154 | SEDIT ITAQUERA/ SEDIT ITAQUERA NEFROLOGIA, DIÁLISE E TRANSPLANTE/SÃO PAULO/SP |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação - FAEC no montante anual de R$ 7.049.087,14 (sete milhões, quarenta e nove mil oitenta e sete reais e quatorze centavos), a ser destinado ao Estado e Município de São Paulo, destinado ao custeio da Nefrologia.
 

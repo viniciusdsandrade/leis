@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71165/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71165/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71165"
-sha256_texto: "98bd933d3b76a5c4d64c9c280a0b3cb897898905aa996c4fc5b897c7b80d8357"
+sha256_texto: "7e2986066ba19897982c5632ee2dd3e562e81eb47f6eb87256887f74bb4270a8"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 4, de 22 de janeiro de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ - Com fundamento nos §§ 4~~º~~ e 5~~º~~ do artigo 810 do Regula
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GABRIEL  			DA SILVA CUNHA</p>  		</td>  		<td>  			<p>024.764.542-73</p>  		</td>  		<td>  			<p>12266.722986/2015-25</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| GABRIEL DA SILVA CUNHA | 024.764.542-73 | 12266.722986/2015-25 |
 
 Art. 2~~º~~ - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -111,4 +111,9 @@ GUSTAVO H. RIGODANZO CANUTO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p></p></td><td><p>Diretriz 1</p></td><td><p>Diretriz 2</p></td><td><p>Diretriz (n)</p></td><td><p>Diretriz (n+1)</p></td></tr><tr><td><p>Prioridade 1</p></td><td><p></p></td><td><p>X</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Prioridade 2</p></td><td><p>X</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>Prioridade (n)</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Prioridade (n+1)</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td><td><p>X</p></td></tr></table>
+|  | Diretriz 1 | Diretriz 2 | Diretriz (n) | Diretriz (n+1) |
+| --- | --- | --- | --- | --- |
+| Prioridade 1 |  | X |  |  |
+| Prioridade 2 | X |  |  | X |
+| Prioridade (n) |  |  |  |  |
+| Prioridade (n+1) | X | X |  | X |

@@ -29,7 +29,13 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitada Unidade de Internação em Cuidados Prolongados - UCP no estabelecimento de Saúde a seguir descrito:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>09.08 - Unidade de Internação em Cuidados Prolongados - UCP</p></td></tr><tr><td><p>Estado / Município</p></td><td><p>GO / Anápolis</p></td></tr><tr><td><p>Hospital</p></td><td><p>Santa Casa de Misericórdia de Anápolis</p></td></tr><tr><td><p>Nº leitos</p></td><td><p>25</p></td></tr><tr><td><p>CNES</p></td><td><p>2361787</p></td></tr><tr><td><p>CNPJ</p></td><td><p>01.038.751/0001-60</p></td></tr></table>
+| Código | 09.08 - Unidade de Internação em Cuidados Prolongados - UCP |
+| --- | --- |
+| Estado / Município | GO / Anápolis |
+| Hospital | Santa Casa de Misericórdia de Anápolis |
+| Nº leitos | 25 |
+| CNES | 2361787 |
+| CNPJ | 01.038.751/0001-60 |
 
 Parágrafo Único. A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação n° 6/GM/MS, de 28 de setembro de 2017, Capítulo II, Seção XI, artigos 948 a 966 terão suspensos os efeitos de seu cadastramento.
 

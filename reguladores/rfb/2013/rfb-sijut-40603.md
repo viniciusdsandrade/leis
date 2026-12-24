@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40603/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40603/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40603"
-sha256_texto: "165b31b3876ef7d29460f844e4909470b7e04f37c7bcaf04d7f5263f89d56deb"
+sha256_texto: "c5508f13b22decd3b24d834f39494baa156473d44bb828ea6437b70446b7b039"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/SLS nº 1, de 27 de março de 2013
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE SÃO LU�
 
 NOME CPF/Nº REGISTRO PROCESSO THYEGO DE MORAES PEREIRA 18336.720985/2012-17 013.728.203-61
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF/Nº REGISTRO</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>THYEGO DE MORAES PEREIRA </p>    </td>    <td>    <p>18336.720985/2012-17</p>    </td>    <td>    <p>013.728.203-61</p>    </td>   </tr>  </table>
+| NOME | CPF/Nº REGISTRO | PROCESSO |
+| --- | --- | --- |
+| THYEGO DE MORAES PEREIRA | 18336.720985/2012-17 | 013.728.203-61 |
 
 **Art. 2º** O interessado relacionado no art. 1º deverá se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudantes de Despachante Aduaneiro, por meio do Sistema CAD-ADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º e 2º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

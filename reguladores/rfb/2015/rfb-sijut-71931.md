@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71931/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71931/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71931"
-sha256_texto: "3b53ff002318dd61462e223c77d8808820b7a759f9fb341ebbebfd83aca43196"
+sha256_texto: "3d69b65fec7e3662de5bf679d828a587e4d27d824c4ec089492ffa1e15c33060"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 83, de 16 de dezembro de 2015
@@ -29,7 +29,9 @@ RESOLVE:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLOS  			ALBERTO RICCI</p>  		</td>  		<td>  			<p>02.535.907/0001-80</p>  		</td>  		<td>  			<p>10813.720286/2015-27</p>  		</td>  	</tr>  </table>
+| NOME | CNPJ | PROCESSO |
+| --- | --- | --- |
+| CARLOS ALBERTO RICCI | 02.535.907/0001-80 | 10813.720286/2015-27 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

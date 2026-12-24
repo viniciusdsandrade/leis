@@ -35,7 +35,9 @@ Considerando, ainda, a avaliação da Secretaria de Atenção à Saúde - Depart
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir, como Serviço de Assistência de Alta Complexidade ao indivíduo com Obesidade (código 02.03), no Município de Marília/SP:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Razão Social/Nome fantasia/Município/UF</p></td></tr><tr><td><p>09.528.436/0001-22</p></td><td><p>5860490</p></td><td><p>HOSPITAL UNIVERSITARIO DE MARILIA/ASSOCIACAO BENEFICENTE HOSPITAL UNIVERSITARIO/MARILIA/ SP</p></td></tr></table>
+| CNPJ | CNES | Razão Social/Nome fantasia/Município/UF |
+| --- | --- | --- |
+| 09.528.436/0001-22 | 5860490 | HOSPITAL UNIVERSITARIO DE MARILIA/ASSOCIACAO BENEFICENTE HOSPITAL UNIVERSITARIO/MARILIA/ SP |
 
 **Art. 2º** Os recursos orçamentários objeto desta Portaria correrão por conta do orçamento do Ministério da Saúde, devendo onerar o Programa de Trabalho 10.302.2015.8585 - Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade - Plano Orçamentário 0005 (Fundo de Ações Estratégicas e Compensação - FAEC).
 

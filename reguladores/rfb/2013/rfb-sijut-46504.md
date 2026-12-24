@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46504/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46504/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46504"
-sha256_texto: "e776794a9c759662ea7509296afc5158cf078babeb9077b72ae9ccb24e8bd3d5"
+sha256_texto: "4e98d3fc31bc09d8f35a045a46973a610b9f317e1b77aee06db0f4464d0c0346"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 218, de 30 de setembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso da atribui
 
 **Artigo 1º.** Fica prorrogado, por noventa dias, o prazo para efetuar o registro da Declaração de Importação pelo estabelecimento importador Möet Hennessy do Brasil - Vinhos e Destilados Ltda, inscrito no CNPJ sob nº 43.993.591/0004-09 e Registro Especial de Bebidas de Importador nº 10106/067, para os produtos abaixo relacionados, produzidos e engarrafados por MacDonald & Muir Ltd., localizada em The Alba Campus, Livingston, West Lothian EH547LW, Scotland, UK, com as seguintes características e quantidades:
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade </p>    </td>    <td>    <p>Graduação Alcoólica </p>    </td>    <td>    <p>Unidades Importadas </p>    </td>   </tr>   <tr>    <td>    <p>Uísque - Glenmorangie The Original 10 YO c/2 copos </p>    </td>    <td>    <p>Glenmorangie </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>43 % </p>    </td>    <td>    <p>504 </p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- |
+| Uísque - Glenmorangie The Original 10 YO c/2 copos | Glenmorangie | 750 ml | 43 % | 504 |
 
 **Artigo 2º** O Ato Declaratório Executivo DRF/CXL nº 148, de 04 de julho de 2013, publicado no DOU nº 129, de 08 de julho de 2013, autorizou o fornecimento dos selos de controle de Uísque Amarelo, efetuado através da Guia de Fornecimento de Selos de Controle nº 262/13, de 09 de julho de 2013.
 

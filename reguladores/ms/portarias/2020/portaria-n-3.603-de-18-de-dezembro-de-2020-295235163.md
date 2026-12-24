@@ -53,4 +53,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>210860</p></td>      <td rowspan="1" colspan="1"><p>PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL REGIONAL DA BAIXADA MARANHENSE DR JACKSON LAGO</p></td>      <td rowspan="1" colspan="1"><p>7826060</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| MA | 210860 | PINHEIRO | HOSPITAL REGIONAL DA BAIXADA MARANHENSE DR JACKSON LAGO | 7826060 | ESTADUAL | 15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE |

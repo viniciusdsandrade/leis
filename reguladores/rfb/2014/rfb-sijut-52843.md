@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52843/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52843/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52843"
-sha256_texto: "4f6386bf4945bf4232e0caa8be4c655753703e7992c1145fc70a065541ee33cd"
+sha256_texto: "6433bc6c8fdb59349e8e72d8becbb0488752e8d9b0129491ff1aba97815f424b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 30, de 29 de maio de 2014
@@ -37,4 +37,17 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>FORNOV BIG APPLE</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>FORNOV    CITRUS</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>FORNOV RED    FRUITS</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>FORNOV MARACUJA</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>FORNOV</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.60.00</p>    </td>    <td>    <p>L</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>91</p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>E</p>    </td>   </tr>   <tr>    <td>    <p>15.632.577/0001-93</p>    </td>    <td>    <p>D'GUSTA? PRATA</p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>15.632.577/0001-93</p>    </td>    <td>    <p>D'GUSTA? PRATA</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Q</p>    </td>   </tr>   <tr>    <td>    <p>15.632.577/0001-93</p>    </td>    <td>    <p>D'GUSTA? CARVALHO</p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>15.632.577/0001-93</p>    </td>    <td>    <p>D'GUSTA? CARVALHO</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Q</p>    </td>   </tr>   <tr>    <td>    <p>15.632.577/0001-93</p>    </td>    <td>    <p>D'GUSTA? RESERVA</p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>15.632.577/0001-93</p>    </td>    <td>    <p>D'GUSTA? RESERVA</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Q</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 12.808.338/0001-53 | FORNOV BIG APPLE | De 671ml até 1000ml | 2206.00.90 | D |
+| 12.808.338/0001-53 | FORNOV CITRUS | De 671ml até 1000ml | 2206.00.90 | D |
+| 12.808.338/0001-53 | FORNOV RED FRUITS | De 671ml até 1000ml | 2206.00.90 | D |
+| 12.808.338/0001-53 | FORNOV MARACUJA | De 671ml até 1000ml | 2206.00.90 | D |
+| 12.808.338/0001-53 | FORNOV | De 671ml até 1000ml | 2208.60.00 | L |
+| 12.808.338/0001-53 | 91 | De 376ml até 670ml | 2208.40.00 | E |
+| 15.632.577/0001-93 | D'GUSTA? PRATA | De 376ml até 670ml | 2208.40.00 | N |
+| 15.632.577/0001-93 | D'GUSTA? PRATA | De 671ml até 1000ml | 2208.40.00 | Q |
+| 15.632.577/0001-93 | D'GUSTA? CARVALHO | De 376ml até 670ml | 2208.40.00 | N |
+| 15.632.577/0001-93 | D'GUSTA? CARVALHO | De 671ml até 1000ml | 2208.40.00 | Q |
+| 15.632.577/0001-93 | D'GUSTA? RESERVA | De 376ml até 670ml | 2208.40.00 | N |
+| 15.632.577/0001-93 | D'GUSTA? RESERVA | De 671ml até 1000ml | 2208.40.00 | Q |

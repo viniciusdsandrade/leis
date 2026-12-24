@@ -27,4 +27,7 @@ ROGÉRIO SCARABEL
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PERÍODO DO TELETRABALHO:</p></td><td><p>01/11/2019 À 31/01/2020</p></td></tr><tr><td><p>Nº DO PLANO DE TRABALHO</p></td><td><p>UNIDADE ADMINISTRATIVA</p></td><td><p>Nº DE SERVIDORES PARTICIPANTES</p></td><td><p>RESULTADO ALCANÇADO</p></td></tr><tr><td><p>01/2019</p></td><td><p>GAB/PRESI</p></td><td><p>01</p></td><td><p>SIM</p></td></tr></table>
+| PERÍODO DO TELETRABALHO: | 01/11/2019 À 31/01/2020 |  |  |
+| --- | --- | --- | --- |
+| Nº DO PLANO DE TRABALHO | UNIDADE ADMINISTRATIVA | Nº DE SERVIDORES PARTICIPANTES | RESULTADO ALCANÇADO |
+| 01/2019 | GAB/PRESI | 01 | SIM |

@@ -37,7 +37,9 @@ CÓRNEA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 03 PR 01</p></td></tr><tr><td><p>II - membro: Lícia Deon Weirich, oftamologista, CRM 35721;</p></td></tr></table>
+I - Nº do SNT 1 11 03 PR 01
+
+II - membro: Lícia Deon Weirich, oftamologista, CRM 35721;
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

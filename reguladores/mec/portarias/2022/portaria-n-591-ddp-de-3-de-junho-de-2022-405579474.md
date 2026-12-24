@@ -31,7 +31,12 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>AMANDA BRUNO DE MELLO</p></td>      <td rowspan="1" colspan="1"><p>9,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>GRAZIELLE ALTINO FRANGIOTTI</p></td>      <td rowspan="1" colspan="1"><p>8,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ELENA SANTI</p></td>      <td rowspan="1" colspan="1"><p>8,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>ADRIANA MENDES PORCELLATO</p></td>      <td rowspan="1" colspan="1"><p>8,19</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | AMANDA BRUNO DE MELLO | 9,16 |
+| 2º | GRAZIELLE ALTINO FRANGIOTTI | 8,51 |
+| 3º | ELENA SANTI | 8,31 |
+| 4º | ADRIANA MENDES PORCELLATO | 8,19 |
 
 Lista de Pessoas com Deficiência:
 

@@ -31,4 +31,6 @@ ADRIANO CESAR FERREIRA AMORIM
 
 Grupo Natureza de Despesa: Outras Despesas Correntes
 
-<table><tr></tr><tr><td><p>Atividade</p></td><td><p>Natureza de Despesa</p></td><td><p>Descrição</p></td><td><p>Valor (em R$)</p></td></tr><tr><td><p>01.032.0550.4018.0001</p><p>Fiscalização da Aplicação dos Recursos Públicos Federais (PO 0002 - Capacitação de Recursos Humanos)</p></td><td><p>3.3.90.36</p></td><td><p>Outros Serviços de Terceiros - Pessoa Física</p></td><td><p>316,40</p></td></tr></table>
+| Atividade | Natureza de Despesa | Descrição | Valor (em R$) |
+| --- | --- | --- | --- |
+| 01.032.0550.4018.0001<br>Fiscalização da Aplicação dos Recursos Públicos Federais (PO 0002 - Capacitação de Recursos Humanos) | 3.3.90.36 | Outros Serviços de Terceiros - Pessoa Física | 316,40 |

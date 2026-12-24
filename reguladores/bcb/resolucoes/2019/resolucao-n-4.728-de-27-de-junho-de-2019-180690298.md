@@ -171,7 +171,15 @@ II - taxa pós-fixada: composta de parte fixa de até 0,51% a.a. (cinquenta e um
 
 "12 - ...........................................................................................
 
-<table><tr></tr><tr><td><p>Tipo de Operação</p></td><td><p>Faturamento Bruto Anual</p></td><td><p>Fatores de Programa</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Investimentos em Bens de Capital e Demais Investimentos.</p></td><td><p>Até R$16,0 milhões</p></td><td><p>0,4469660</p></td></tr><tr><td></td><td><p>de R$16,0 milhões a R$90 milhões</p></td><td><p>0,6114190</p></td></tr><tr><td></td><td><p>Acima de R$90 milhões</p></td><td><p>0,7716556</p></td></tr><tr><td><p>Operações de Custeio Isolado, Comercialização e Industrialização.</p></td><td><p>Até R$16,0 milhões</p></td><td><p>0,4975661</p></td></tr><tr><td></td><td><p>de R$ 16,0 milhões a R$ 90 milhões</p></td><td><p>0,6788886</p></td></tr><tr><td></td><td><p>Acima de R$ 90 milhões</p></td><td><p>0,8559865</p></td></tr><tr><td><p>Operações florestais destinadas ao financiamento de projetos de conservação e proteção do meio ambiente, recuperação de áreas degradadas ou alteradas, recuperação de vegetação nativa e desenvolvimento de atividades sustentáveis, e no financiamento de projetos para inovação tecnológica nas propriedades rurais e para ampliação, modernização, reforma e construção de novos armazéns.</p></td><td><p>Qualquer valor</p></td><td><p>0,2277009</p></td></tr></table>
+| Tipo de Operação | Faturamento Bruto Anual | Fatores de Programa |
+| --- | --- | --- |
+| Investimentos em Bens de Capital e Demais Investimentos. | Até R$16,0 milhões | 0,4469660 |
+|  | de R$16,0 milhões a R$90 milhões | 0,6114190 |
+|  | Acima de R$90 milhões | 0,7716556 |
+| Operações de Custeio Isolado, Comercialização e Industrialização. | Até R$16,0 milhões | 0,4975661 |
+|  | de R$ 16,0 milhões a R$ 90 milhões | 0,6788886 |
+|  | Acima de R$ 90 milhões | 0,8559865 |
+| Operações florestais destinadas ao financiamento de projetos de conservação e proteção do meio ambiente, recuperação de áreas degradadas ou alteradas, recuperação de vegetação nativa e desenvolvimento de atividades sustentáveis, e no financiamento de projetos para inovação tecnológica nas propriedades rurais e para ampliação, modernização, reforma e construção de novos armazéns. | Qualquer valor | 0,2277009 |
 
 " (NR)
 

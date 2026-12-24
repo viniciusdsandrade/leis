@@ -21,7 +21,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO T
 
 **Art. 1º** Credenciar como Posto Aplicador do exame para obtenção do Certificado de Proficiência em Língua Portuguesa para Estrangeiros - Celpe-Bras, a seguinte instituição:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo SEI</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Responsável</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23036.006102/2024-11</p></td>      <td rowspan="1" colspan="1"><p>Instituto Singularidades (Instituto Superior de Educação de São Paulo)</p></td>      <td rowspan="1" colspan="1"><p>Claudia Maria Costin</p></td>      <td rowspan="1" colspan="1"><p>Rua Cincinato Braga, 388 Bela Vista, São Paulo.</p></td>     </tr>    </tbody>   </table>
+| Processo SEI | Instituição | Responsável | Endereço |
+| --- | --- | --- | --- |
+| 23036.006102/2024-11 | Instituto Singularidades (Instituto Superior de Educação de São Paulo) | Claudia Maria Costin | Rua Cincinato Braga, 388 Bela Vista, São Paulo. |
 
 **Art. 2º** O prazo de credenciamento como posto aplicador não expira, desde que o posto atue em pelo menos uma edição do Celpe-Bras a cada 01 (um) ano.
 

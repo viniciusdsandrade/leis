@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68920/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68920/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68920"
-sha256_texto: "2dd3ddab0125425352486d031a93540b698fa0bc23ad9240ea7b6da451c1a255"
+sha256_texto: "bb94b52b05d7780b4df0fce5f7aa6c471bbbb6feec9bc8123abee8b3a10ac093"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 98, de 27 de outubro de 2015
@@ -27,7 +27,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: Algar Celular S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			05.835.916/0001-85</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto: Projeto Minas - Araxá</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>N<del>º</del>  			da Portaria de Autorização do Projeto: Portaria n<del>º</del>  			4.114, de 27 de agosto de 2015, do Departamento de Indústria,  			Ciência e Tecnologia do Ministério das Comunicações,  			publicada no DOU de 2 de setembro de 2015, seção 1,  			pág. 75.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado do Projeto: 29/06/2015 a 30/12/2016.</p>  		</td>  	</tr>  </table>
+Nome Empresarial: Algar Celular S/A
+
+CNPJ: 05.835.916/0001-85
+
+Nome do Projeto: Projeto Minas - Araxá
+
+N~~º~~ da Portaria de Autorização do Projeto: Portaria n~~º~~ 4.114, de 27 de agosto de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 2 de setembro de 2015, seção 1, pág. 75.
+
+Prazo Estimado do Projeto: 29/06/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

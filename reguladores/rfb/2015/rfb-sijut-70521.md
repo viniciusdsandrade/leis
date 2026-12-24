@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70521/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70521/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70521"
-sha256_texto: "7888bd611131197a81e537100198e4d0b69d0db7a1c59b04e0b6eaf69d9a6544"
+sha256_texto: "670cd2a8bbd7b700c6e49813fd861e042b5a5e40af3fbbc756ff4618ae699dd0"
 baixado_em: "2026-10-16"
 ---
 # Portaria Conjunta RFB / DMM nº 1770, de 18 de dezembro de 2015
@@ -27,7 +27,17 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL DO MINISTÉRIO DA FAZENDA e A DIRETOR
 
 Novo segmento
 
-<table>  			<colgroup>  				<col>  			</colgroup>  			<colgroup>  				<col>  				<col>  			</colgroup>  			<colgroup>  				<col>  			</colgroup>  			<tbody>  				<tr>  					<td>  						<p>Órgão</p>  					</td>  					<td>  						<p>Nome</p>  					</td>  					<td>  						<p>Matricula  						Siape</p>  					</td>  					<td>  						<p>Titulat/Suplente</p>  					</td>  				</tr>  			</tbody>  			<tbody>  				<tr>  					<td>  						<p>RFB</p>  					</td>  					<td>  						<p>Fabiano  						Coelho</p>  					</td>  					<td>  						<p>148219</p>  					</td>  					<td>  						<p>Suplente</p>  					</td>  				</tr>  			</tbody>  			<tbody>  				<tr>  					<td>  						<p>RFB</p>  					</td>  					<td>  						<p>Julianelli  						Barrozo   						</p>  					</td>  					<td>  						<p>1455503  						  						</p>  					</td>  					<td>  						<p>Titular  						  						</p>  					</td>  				</tr>  				<tr>  					<td>  						<p><br>  						</p>  					</td>  					<td>  						<p><br>  						</p>  					</td>  					<td>  						<p><br>  						</p>  					</td>  					<td>  						<p>(Presidente)</p>  					</td>  				</tr>  			</tbody>  			<tbody>  				<tr>  					<td>  						<p>RFB</p>  					</td>  					<td>  						<p>Claudia  						Maria de Andrade   						</p>  					</td>  					<td>  						<p>1029938  						  						</p>  					</td>  					<td>  						<p>Titular</p>  					</td>  				</tr>  			</tbody>  			<tbody>  				<tr>  					<td>  						<p>RFB</p>  					</td>  					<td>  						<p>Jair  						Cabral de Albuquerque   						</p>  					</td>  					<td>  						<p>2032660  						  						</p>  					</td>  					<td>  						<p>Suplente</p>  					</td>  				</tr>  			</tbody>  			<tbody>  				<tr>  					<td>  						<p>DMM</p>  					</td>  					<td>  						<p>Francisco  						das Chagas Domingues Pereira   						</p>  					</td>  					<td>  						<p>1366287  						  						</p>  					</td>  					<td>  						<p>Titular</p>  					</td>  				</tr>  			</tbody>  			<tbody>  				<tr>  					<td>  						<p>DMM</p>  					</td>  					<td>  						<p>Renato  						Farias de Azevedo Mangabeira   						</p>  					</td>  					<td>  						<p>1633477  						  						</p>  					</td>  					<td>  						<p>Suplente</p>  					</td>  				</tr>  			</tbody>  			<tbody>  				<tr>  					<td>  						<p>DMM</p>  					</td>  					<td>  						<p>Ana  						Maria Assunção Rosa   						</p>  					</td>  					<td>  						<p>6451191</p>  					</td>  					<td>  						<p>Titulat</p>  					</td>  				</tr>  			</tbody>  			<tbody>  				<tr>  					<td>  						<p>DMM</p>  					</td>  					<td>  						<p>Amarildo  						do Amaral   						</p>  					</td>  					<td>  						<p>0451189</p>  					</td>  					<td>  						<p>Suplente</p>  					</td>  				</tr>  			</tbody>  		</table>
+| Órgão | Nome | Matricula Siape | Titulat/Suplente |
+| --- | --- | --- | --- |
+| RFB | Fabiano Coelho | 148219 | Suplente |
+| RFB | Julianelli Barrozo | 1455503 | Titular |
+|  |  |  | (Presidente) |
+| RFB | Claudia Maria de Andrade | 1029938 | Titular |
+| RFB | Jair Cabral de Albuquerque | 2032660 | Suplente |
+| DMM | Francisco das Chagas Domingues Pereira | 1366287 | Titular |
+| DMM | Renato Farias de Azevedo Mangabeira | 1633477 | Suplente |
+| DMM | Ana Maria Assunção Rosa | 6451191 | Titulat |
+| DMM | Amarildo do Amaral | 0451189 | Suplente |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

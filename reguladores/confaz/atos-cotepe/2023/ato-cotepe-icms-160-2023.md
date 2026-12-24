@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Serg
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>671.</p> </td> <td> <p>ENGEMAP - ENGENHARIA, MAPEAMENTO E AEROLEVANTAMENTO LTDA</p> <p>CNPJ: 01.020.691/0001-58</p> <p>IE: 147.623.938.113</p> </td> </tr><tr><td> <p>672.</p> </td> <td> <p>ENGEMAP - ENGENHARIA, MAPEAMENTO E AEROLEVANTAMENTO LTDA</p> <p>CNPJ: 01.020.691/0003-10</p> <p>IE: 189.088.710.116</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>671.</td><td>ENGEMAP - ENGENHARIA, MAPEAMENTO E AEROLEVANTAMENTO LTDA<br>CNPJ: 01.020.691/0001-58<br>IE: 147.623.938.113</td></tr>
+<tr><td>672.</td><td>ENGEMAP - ENGENHARIA, MAPEAMENTO E AEROLEVANTAMENTO LTDA<br>CNPJ: 01.020.691/0003-10<br>IE: 189.088.710.116</td></tr>
+</table>
 
 ”.
 

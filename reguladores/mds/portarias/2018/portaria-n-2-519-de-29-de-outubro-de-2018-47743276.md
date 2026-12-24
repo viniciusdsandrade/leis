@@ -59,4 +59,11 @@ ALBERTO BELTRAME
 
 METAS DE DESEMPENHO: DÉCIMO OITAVO, DÉCIMO NONO E VIGÉSIMO CICLOS DE AVALIAÇÃO
 
-<table><tr></tr><tr><td><p>Metas de Desempenho - IMAGDASS</p></td></tr><tr><td><p>MAGDASS Escalonamento (dias)</p></td><td><p>Meta de redução (%)</p></td></tr><tr><td><p>&gt;= 121</p></td><td><p>4</p></td></tr><tr><td><p>91 - 120</p></td><td><p>3</p></td></tr><tr><td><p>61 - 90</p></td><td><p>2</p></td></tr><tr><td><p>46 - 60</p></td><td><p>1</p></td></tr><tr><td><p>&lt;= 45</p></td><td><p>0</p></td></tr></table>
+| Metas de Desempenho - IMAGDASS |  |
+| --- | --- |
+| MAGDASS Escalonamento (dias) | Meta de redução (%) |
+| &gt;= 121 | 4 |
+| 91 - 120 | 3 |
+| 61 - 90 | 2 |
+| 46 - 60 | 1 |
+| &lt;= 45 | 0 |

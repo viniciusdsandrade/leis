@@ -21,7 +21,61 @@ O DIRETOR-PRESIDENTE SUBSTITUTO DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso 
 
 **Art. 1°.** Divulgar a relação das empresas selecionadas e das suplentes, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Ventana Sur", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 64, de 09 de janeiro de 2018, conforme abaixo discriminado e obedecendo a ordem de pontuação segundo os critérios expostos no mesmo regulamento:
 
-<table><tr></tr><tr><td><p>AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA</p><p>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS</p><p>INTERNACIONAIS-2018</p><p>VENTANA SUR</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Giros Projetos Audiovisuais S.A.</p></td></tr><tr><td><p>2</p></td><td><p>Mira Filmes Ltda - ME</p></td></tr><tr><td><p>3</p></td><td><p>Ocean Producao de Filmes Ltda.</p></td></tr><tr><td><p>4</p></td><td><p>Filmes Mais Ltda.</p></td></tr><tr><td><p>5</p></td><td><p>Coração da Selva Transmídia S.A</p></td></tr><tr><td><p>6</p></td><td><p>Bananeira Filmes Ltda.</p></td></tr><tr><td><p>7</p></td><td><p>Truque Produtora de Cinema TV e Vídeo Ltda.</p></td></tr><tr><td><p>8</p></td><td><p>Eder San Júnior Cinematográfica e Arte Ltda.</p></td></tr><tr><td><p>9</p></td><td><p>Miração Filmes Ltda.</p></td></tr><tr><td><p>10</p></td><td><p>3 Moinhos Produções Artísticas</p></td></tr><tr><td><p>11</p></td><td><p>Costa Mecchi Produções e Comunicações Ltda</p></td></tr><tr><td><p>12</p></td><td><p>Persona Non Grata Pictures - Produções e Projetos Cinematográficos Ltda.</p></td></tr><tr><td><p>13</p></td><td><p>Sobretudo Produção Audiovisual e Artística Ltda.</p></td></tr><tr><td><p>14</p></td><td><p>Araçá Azul Produção Eventos e Turismo Ltda.</p></td></tr><tr><td><p>15</p></td><td><p>Bubbles Produções Artísticas Ltda.</p></td></tr><tr><td><p>16</p></td><td><p>Lockheart Filmes Ltda.</p></td></tr><tr><td><p>17</p></td><td><p>Refinaria Produções Ltda.</p></td></tr><tr><td><p>18</p></td><td><p>Artesa Comunicação e Filmes Ltda - ME</p></td></tr><tr><td><p>19</p></td><td><p>Big Bonsai Brasilis Produções Artísticas Culturais e Cinematográficas Ltda.</p></td></tr><tr><td><p>20</p></td><td><p>Confeitaria de Cinema Comunicações Ltda.</p></td></tr><tr><td><p>21</p></td><td><p>Klaxon Cultura Audiovisual Ltda.-ME</p></td></tr><tr><td><p>22</p></td><td><p>Manjericão Filmes Ltda ME</p></td></tr><tr><td><p>23</p></td><td><p>Mendina de Morais Santos Produções Ltda.</p></td></tr><tr><td><p>24</p></td><td><p>Cisma Produções Cinematográficas, Eventos e Teatro Ltda.</p></td></tr><tr><td><p>25</p></td><td><p>Your Mama Produção de Filmes Ltda.</p></td></tr><tr><td><p>26</p></td><td><p>Api Produções Artísticas e Audiovisuais Ltda EPP</p></td></tr><tr><td><p>27</p></td><td><p>GMB Produtora de Cinema e Video LTDA ME</p></td></tr><tr><td><p>28</p></td><td><p>Red Studio Brasil Produção e Animação Ltda</p></td></tr><tr><td><p>29</p></td><td><p>Spray Filmes S.A.</p></td></tr><tr><td><p>30</p></td><td><p>Camisa Treze Cultural Ltda.</p></td></tr><tr><td><p></p><p>RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p><p></p></td></tr><tr><td><p>1</p></td><td><p>FM Produções Ltda EPP</p></td></tr><tr><td><p>2</p></td><td><p>Nova Triniti Comunicação e Produção Artística Ltda. ME</p></td></tr><tr><td><p>3</p></td><td><p>O2 cinema Ltda.</p></td></tr><tr><td><p>4</p></td><td><p>Luciana Gomes da Silva Druzina ME</p></td></tr><tr><td><p>5</p></td><td><p>Valkyria Cine Eireli ME</p></td></tr><tr><td><p>6</p></td><td><p>Atama Filmes Produtora Audiovisual Ltda.</p></td></tr><tr><td><p>7</p></td><td><p>O Quadro Produções Ltda.</p></td></tr><tr><td><p>8</p></td><td><p>Syndrome Filmes e Produções Cinematográficas Ltda.</p></td></tr><tr><td><p>9</p></td><td><p>Bactéria Filmes Ltda?.</p></td></tr><tr><td><p>10</p></td><td><p>Hype Studio Computação Gráfica Ltda.</p></td></tr><tr><td><p>11</p></td><td><p>Mariola Filmes e Produções Ltda.</p></td></tr><tr><td><p>12</p></td><td><p>Kaplow Studio Serviços e Produções Audiovisuais Ltda. - ME</p></td></tr><tr><td><p>13</p></td><td><p>Multiverso Filmes Produções Artísticas Ltda.</p></td></tr><tr><td><p>14</p></td><td><p>Grafo Audiovisual Ltda. ME</p></td></tr><tr><td><p>15</p></td><td><p>Oger Sepol Produção e Comércio Audiovisual Ltd ME</p></td></tr><tr><td><p>16</p></td><td><p>Aquarela Produções Culturais Ltda.</p></td></tr><tr><td><p>17</p></td><td><p>Exótica Cinematográfica - Eireli - EPP</p></td></tr><tr><td><p>18</p></td><td><p>Horizonte Liquido Produções Culturais Ltda ME</p></td></tr><tr><td><p>19</p></td><td><p>Carmela Conteúdos Produções Ltda.</p></td></tr><tr><td><p>20</p></td><td><p>Sin Fronteras Filmes Eireli ME</p></td></tr><tr><td><p>21</p></td><td><p>NKLS Produções Ltda. - ME</p></td></tr></table>
+| AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS<br>INTERNACIONAIS-2018<br>VENTANA SUR |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Giros Projetos Audiovisuais S.A. |
+| 2 | Mira Filmes Ltda - ME |
+| 3 | Ocean Producao de Filmes Ltda. |
+| 4 | Filmes Mais Ltda. |
+| 5 | Coração da Selva Transmídia S.A |
+| 6 | Bananeira Filmes Ltda. |
+| 7 | Truque Produtora de Cinema TV e Vídeo Ltda. |
+| 8 | Eder San Júnior Cinematográfica e Arte Ltda. |
+| 9 | Miração Filmes Ltda. |
+| 10 | 3 Moinhos Produções Artísticas |
+| 11 | Costa Mecchi Produções e Comunicações Ltda |
+| 12 | Persona Non Grata Pictures - Produções e Projetos Cinematográficos Ltda. |
+| 13 | Sobretudo Produção Audiovisual e Artística Ltda. |
+| 14 | Araçá Azul Produção Eventos e Turismo Ltda. |
+| 15 | Bubbles Produções Artísticas Ltda. |
+| 16 | Lockheart Filmes Ltda. |
+| 17 | Refinaria Produções Ltda. |
+| 18 | Artesa Comunicação e Filmes Ltda - ME |
+| 19 | Big Bonsai Brasilis Produções Artísticas Culturais e Cinematográficas Ltda. |
+| 20 | Confeitaria de Cinema Comunicações Ltda. |
+| 21 | Klaxon Cultura Audiovisual Ltda.-ME |
+| 22 | Manjericão Filmes Ltda ME |
+| 23 | Mendina de Morais Santos Produções Ltda. |
+| 24 | Cisma Produções Cinematográficas, Eventos e Teatro Ltda. |
+| 25 | Your Mama Produção de Filmes Ltda. |
+| 26 | Api Produções Artísticas e Audiovisuais Ltda EPP |
+| 27 | GMB Produtora de Cinema e Video LTDA ME |
+| 28 | Red Studio Brasil Produção e Animação Ltda |
+| 29 | Spray Filmes S.A. |
+| 30 | Camisa Treze Cultural Ltda. |
+| RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | FM Produções Ltda EPP |
+| 2 | Nova Triniti Comunicação e Produção Artística Ltda. ME |
+| 3 | O2 cinema Ltda. |
+| 4 | Luciana Gomes da Silva Druzina ME |
+| 5 | Valkyria Cine Eireli ME |
+| 6 | Atama Filmes Produtora Audiovisual Ltda. |
+| 7 | O Quadro Produções Ltda. |
+| 8 | Syndrome Filmes e Produções Cinematográficas Ltda. |
+| 9 | Bactéria Filmes Ltda?. |
+| 10 | Hype Studio Computação Gráfica Ltda. |
+| 11 | Mariola Filmes e Produções Ltda. |
+| 12 | Kaplow Studio Serviços e Produções Audiovisuais Ltda. - ME |
+| 13 | Multiverso Filmes Produções Artísticas Ltda. |
+| 14 | Grafo Audiovisual Ltda. ME |
+| 15 | Oger Sepol Produção e Comércio Audiovisual Ltd ME |
+| 16 | Aquarela Produções Culturais Ltda. |
+| 17 | Exótica Cinematográfica - Eireli - EPP |
+| 18 | Horizonte Liquido Produções Culturais Ltda ME |
+| 19 | Carmela Conteúdos Produções Ltda. |
+| 20 | Sin Fronteras Filmes Eireli ME |
+| 21 | NKLS Produções Ltda. - ME |
 
 **Art. 2°.** Esta Portaria entra em vigor na data de sua publicação.
 

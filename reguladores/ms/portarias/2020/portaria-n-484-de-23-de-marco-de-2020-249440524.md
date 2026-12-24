@@ -49,4 +49,9 @@ LUIZ HENRIQUE MANDETTA
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p>PR</p></td><td><p>Curitiba</p></td><td><p>Cense Curitiba</p></td><td><p>Municipal</p></td><td><p>110</p></td><td><p>R$ 10.695,00</p></td><td><p>R$ 24.598,50</p></td></tr><tr><td></td><td></td><td><p>Cense Joana Miguel Richa</p></td><td><p>Municipal</p></td><td><p>34</p></td><td><p>R$ 7.486,50</p></td><td></td></tr><tr><td></td><td></td><td><p>Casa de Semiliberdade Masculina</p></td><td><p>Municipal</p></td><td><p>18</p></td><td><p>R$ 3.208,50</p></td><td></td></tr><tr><td></td><td></td><td><p>Casa de Semiliberdade Feminina</p></td><td><p>Municipal</p></td><td><p>7</p></td><td><p>R$ 3.208,50</p></td><td></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | Curitiba | Cense Curitiba | Municipal | 110 | R$ 10.695,00 | R$ 24.598,50 |
+|  |  | Cense Joana Miguel Richa | Municipal | 34 | R$ 7.486,50 |  |
+|  |  | Casa de Semiliberdade Masculina | Municipal | 18 | R$ 3.208,50 |  |
+|  |  | Casa de Semiliberdade Feminina | Municipal | 7 | R$ 3.208,50 |  |

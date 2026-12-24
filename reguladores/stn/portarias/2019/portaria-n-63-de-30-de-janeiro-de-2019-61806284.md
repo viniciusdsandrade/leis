@@ -23,11 +23,29 @@ A SUBSECRETÁRIA DE RELAÇÕES FINANCEIRAS INTERGOVERNAMENTAIS DO TESOURO NACION
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>ESTADOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>AMAZONAS</p></td><td><p>12.728.709.259,32</p></td><td><p>1.060.725.771,61</p></td></tr><tr><td><p>BAHIA</p></td><td><p>30.283.056.383,28</p></td><td><p>2.523.588.031,94</p></td></tr><tr><td><p>DISTRITO FEDERAL</p></td><td><p>18.045.223.329,48</p></td><td><p>1.503.768.610,79</p></td></tr><tr><td><p>MARANHÃO</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>RORAIMA</p></td><td><p>3.048.162.646,44</p></td><td><p>254.013.553,87</p></td></tr></table>
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| --- | --- | --- |
+| AMAZONAS | 12.728.709.259,32 | 1.060.725.771,61 |
+| BAHIA | 30.283.056.383,28 | 2.523.588.031,94 |
+| DISTRITO FEDERAL | 18.045.223.329,48 | 1.503.768.610,79 |
+| MARANHÃO | Faltam Dados | Faltam Dados |
+| RORAIMA | 3.048.162.646,44 | 254.013.553,87 |
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>Apucarana/PR</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Bauru/SP</p></td><td><p>686.781.516,60</p></td><td><p>57.231.793,05</p></td></tr><tr><td><p>Blumenau/SC</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Campina Grande/PB</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Coelho Neto/MA</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Cristalina/GO</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Diadema/SP</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Guarapuava/PR</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Juazeiro/BA</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Maringá/PR</p></td><td><p>1.109.826.178,44</p></td><td><p>92.485.514,87</p></td></tr><tr><td><p>Valinhos/SP</p></td><td><p>388.682.967,84</p></td><td><p>32.390.247,32</p></td></tr></table>
+| MUNICÍPIOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| --- | --- | --- |
+| Apucarana/PR | Faltam Dados | Faltam Dados |
+| Bauru/SP | 686.781.516,60 | 57.231.793,05 |
+| Blumenau/SC | Faltam Dados | Faltam Dados |
+| Campina Grande/PB | Faltam Dados | Faltam Dados |
+| Coelho Neto/MA | Faltam Dados | Faltam Dados |
+| Cristalina/GO | Faltam Dados | Faltam Dados |
+| Diadema/SP | Faltam Dados | Faltam Dados |
+| Guarapuava/PR | Faltam Dados | Faltam Dados |
+| Juazeiro/BA | Faltam Dados | Faltam Dados |
+| Maringá/PR | 1.109.826.178,44 | 92.485.514,87 |
+| Valinhos/SP | 388.682.967,84 | 32.390.247,32 |
 
 **§ 1º** A apuração da RLR dos Municípios se restringe àqueles que não foram relacionados no Anexo I ou no Anexo II da Portaria STN nº 693, de 20 de dezembro de 2010, e que possuem contrato de refinanciamento de dívidas firmado com a União, ao amparo da Medida Provisória nº 2.185-35, de 24 de agosto de 2001, e/ou da Lei nº 8.727, de 5 de novembro de 1993.
 
@@ -35,7 +53,9 @@ R$ 1,00
 
 **Art. 2º** O valor da RLR calculado em decorrência de medida liminar obtida pelo Estado a ser utilizado como base de cálculo dos pagamentos efetuados no mês de fevereiro de 2019, é:
 
-<table><tr></tr><tr><td><p>ESTADOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>BAHIA</p></td><td><p>29.443.811.690,76</p></td><td><p>2.453.650.974,23</p></td></tr></table>
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| --- | --- | --- |
+| BAHIA | 29.443.811.690,76 | 2.453.650.974,23 |
 
 **Art. 4º** A RLR é calculada a partir da receita realizada nos doze meses anteriores ao mês imediatamente anterior àquele que se está apurando. A RLR MÉDIA MENSAL corresponde à média aritmética simples dos doze meses usados no cálculo.
 

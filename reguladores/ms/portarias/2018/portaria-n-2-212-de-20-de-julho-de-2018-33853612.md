@@ -31,7 +31,10 @@ Considerando a avaliação da Secretaria de Atenção à Saúde, do Departamento
 
 **Art. 1º** Fica alterada a habilitação do Hospital Geral de Palmas para Unidade de Assistência de Alta Complexidade em Oncologia - UNACON com Serviço de Radioterapia de Complexo Hospitalar, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CCNES</p></td><td><p>Código da habilitação</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital Geral de Palmas</p></td><td><p>2786117</p></td><td><p>17.07</p></td><td><p>UNACON com Serviço de Radioterapia</p></td><td><p>25.053.117/0024-50</p></td></tr><tr><td><p>Clinica Irradiar - Palmas/TO</p></td><td><p>9255400</p></td><td><p>17.15</p></td><td><p>Serviço de Radioterapia de Complexo Hospitalar</p></td><td><p>20.230.378/0001-99</p></td></tr></table>
+| Estabelecimento - Município/UF | CCNES | Código da habilitação | Habilitação | CNPJ |
+| --- | --- | --- | --- | --- |
+| Hospital Geral de Palmas | 2786117 | 17.07 | UNACON com Serviço de Radioterapia | 25.053.117/0024-50 |
+| Clinica Irradiar - Palmas/TO | 9255400 | 17.15 | Serviço de Radioterapia de Complexo Hospitalar | 20.230.378/0001-99 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 1.790.259,74 (um milhão, setecentos e noventa mil duzentos e cinquenta e nove reais e setenta e quatro centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC), do Estado de Tocantins.
 

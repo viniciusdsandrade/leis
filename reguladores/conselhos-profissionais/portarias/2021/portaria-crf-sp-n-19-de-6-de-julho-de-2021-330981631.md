@@ -169,6 +169,40 @@ A presente Política de Auxílio Educação evidencia os princípios fundamentai
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tempo de Casa</p></td>      <td rowspan="1" colspan="1"><p>Tempo de Casa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anos</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 ano</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 anos</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 anos</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4 anos</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5 anos</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6 anos</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7 anos</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8 anos</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9 anos</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10 anos</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11 anos</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12 anos</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13 anos</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14 anos</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15 ou mais</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>    </tbody>   </table>
+| Tempo de Casa | Tempo de Casa |
+| --- | --- |
+| Anos | Pontos |
+| 1 ano | 1 |
+| 2 anos | 2 |
+| 3 anos | 3 |
+| 4 anos | 4 |
+| 5 anos | 5 |
+| 6 anos | 6 |
+| 7 anos | 7 |
+| 8 anos | 8 |
+| 9 anos | 9 |
+| 10 anos | 10 |
+| 11 anos | 11 |
+| 12 anos | 12 |
+| 13 anos | 13 |
+| 14 anos | 14 |
+| 15 ou mais | 15 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Salário</p></td>      <td rowspan="1" colspan="1"><p>Salário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15.000 ou mais</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14.000 a 15.000</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13.000 a 14.000</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12.000 a 13.000</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11.000 a 12.000</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10.000 a 9.000</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.000 a 8.000</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.000 a 7.000</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.000 a 6.000</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.000 a 5.000</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.000 a 4.000</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.000 a 3.000</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.000 a 2.000</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. 000 a 1.000</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>menos que 1.000</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>    </tbody>   </table>
+| Salário | Salário |
+| --- | --- |
+| Valor (R$) | Pontos |
+| 15.000 ou mais | 1 |
+| 14.000 a 15.000 | 2 |
+| 13.000 a 14.000 | 3 |
+| 12.000 a 13.000 | 4 |
+| 11.000 a 12.000 | 5 |
+| 10.000 a 9.000 | 6 |
+| 9.000 a 8.000 | 7 |
+| 8.000 a 7.000 | 8 |
+| 7.000 a 6.000 | 9 |
+| 6.000 a 5.000 | 10 |
+| 5.000 a 4.000 | 11 |
+| 4.000 a 3.000 | 12 |
+| 3.000 a 2.000 | 13 |
+| 2. 000 a 1.000 | 14 |
+| menos que 1.000 | 15 |

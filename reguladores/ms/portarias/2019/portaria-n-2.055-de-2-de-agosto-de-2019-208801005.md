@@ -23,7 +23,9 @@ O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA SAÚDE, no uso da competência de Mini
 
 **Art. 1º** Fica excluída, do Anexo da Portaria nº 1.621/GM/MS, de 26 de junho de 2019, publicada no Diário Oficial da União nº 123, de 28 de junho de 2019, Seção 1, pág. 164, a seguinte proposta:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>CNES</p></td><td><p>VALOR</p></td></tr><tr><td><p>RJ</p></td><td><p>CABO FRIO</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE CABO FRIO</p></td><td><p>36000262798201900</p></td><td><p>3.000.000,00</p></td><td><p>30710006</p></td><td><p>3.000.000,00</p></td><td><p>1030220152E903312</p></td><td><p>7221673</p></td><td><p>3.000.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | CABO FRIO | FUNDO MUNICIPAL DE SAÚDE DE CABO FRIO | 36000262798201900 | 3.000.000,00 | 30710006 | 3.000.000,00 | 1030220152E903312 | 7221673 | 3.000.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

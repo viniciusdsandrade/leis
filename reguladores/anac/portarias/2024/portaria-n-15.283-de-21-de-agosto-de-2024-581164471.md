@@ -25,55 +25,129 @@ O GERENTE DE REGULAÇÃO ECONÔMICA, no uso da atribuição que lhe confere o ar
 
 Tabela 1 - Tarifa de Embarque do Grupo I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarifa de embarque</p></td>      <td rowspan="1" colspan="1"><p>Doméstico (R$)</p></td>      <td rowspan="1" colspan="1"><p>Internacional (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>56,02</p></td>      <td rowspan="1" colspan="1"><p>99,20</p></td>     </tr>    </tbody>   </table>
+| Tarifa de embarque | Doméstico (R$) | Internacional (R$) |
+| --- | --- | --- |
+|  | 56,02 | 99,20 |
 
 Tabela 1-A - Tarifa de Conexão
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarifa de Conexão</p><p>(por passageiro)</p></td>      <td rowspan="1" colspan="1"><p>Doméstico (R$)</p></td>      <td rowspan="1" colspan="1"><p>Internacional (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>17,14</p></td>      <td rowspan="1" colspan="1"><p>17,14</p></td>     </tr>    </tbody>   </table>
+| Tarifa de Conexão<br>(por passageiro) | Doméstico (R$) | Internacional (R$) |
+| --- | --- | --- |
+|  | 17,14 | 17,14 |
 
 Tabela 2 - Tarifa de Pouso aplicável ao Grupo I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarifa de Pouso</p><p>(Tonelada)</p></td>      <td rowspan="1" colspan="1"><p>Doméstico (R$)</p></td>      <td rowspan="1" colspan="1"><p>Internacional (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>15,9483</p></td>      <td rowspan="1" colspan="1"><p>42,5167</p></td>     </tr>    </tbody>   </table>
+| Tarifa de Pouso<br>(Tonelada) | Doméstico (R$) | Internacional (R$) |
+| --- | --- | --- |
+|  | 15,9483 | 42,5167 |
 
 Tabela 3 - Tarifa Unificada de Embarque e Pouso aplicável ao Grupo II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarifa Unificada de Embarque e Pouso</p><p>(por tonelada)</p></td>      <td rowspan="1" colspan="2"><p>Doméstico (R$)</p></td>      <td rowspan="1" colspan="2"><p>Internacional (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TUF</p></td>      <td rowspan="1" colspan="1"><p>TUV (tonelada)</p></td>      <td rowspan="1" colspan="1"><p>TUF</p></td>      <td rowspan="1" colspan="1"><p>TUV (tonelada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>261,06</p></td>      <td rowspan="1" colspan="1"><p>59,25</p></td>      <td rowspan="1" colspan="1"><p>375,73</p></td>      <td rowspan="1" colspan="1"><p>189,47</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Tarifa Unificada de Embarque e Pouso<br>(por tonelada)</td><td colspan="2">Doméstico (R$)</td><td colspan="2">Internacional (R$)</td></tr>
+<tr><td></td><td>TUF</td><td>TUV (tonelada)</td><td>TUF</td><td>TUV (tonelada)</td></tr>
+<tr><td></td><td>261,06</td><td>59,25</td><td>375,73</td><td>189,47</td></tr>
+</table>
 
 Tabela 4 - Tarifas de Permanência aplicáveis ao Grupo I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarifa de Permanência (por tonelada-hora)</p></td>      <td rowspan="1" colspan="1"><p>Doméstico (R$)</p></td>      <td rowspan="1" colspan="1"><p>Internacional (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pátio de Manobras (TPM)</p></td>      <td rowspan="1" colspan="1"><p>3,1453</p></td>      <td rowspan="1" colspan="1"><p>8,4727</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pátio de Estadia (TPE)</p></td>      <td rowspan="1" colspan="1"><p>0,6740</p></td>      <td rowspan="1" colspan="1"><p>1,7331</p></td>     </tr>    </tbody>   </table>
+| Tarifa de Permanência (por tonelada-hora) | Doméstico (R$) | Internacional (R$) |
+| --- | --- | --- |
+| Pátio de Manobras (TPM) | 3,1453 | 8,4727 |
+| Pátio de Estadia (TPE) | 0,6740 | 1,7331 |
 
 Tabela 5 - Tarifas de Permanência aplicáveis ao Grupo II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarifa de Permanência</p><p>(por tonelada-hora)</p></td>      <td rowspan="1" colspan="2"><p>Doméstico (R$)</p></td>      <td rowspan="1" colspan="2"><p>Internacional (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pátio de Manobra (TPM)</p></td>      <td rowspan="1" colspan="1"><p>TPMF (hora)</p></td>      <td rowspan="1" colspan="1"><p>TPMV (tonelada-hora)</p></td>      <td rowspan="1" colspan="1"><p>TPMF (hora)</p></td>      <td rowspan="1" colspan="1"><p>TPMV (tonelada-hora)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>43,1720</p></td>      <td rowspan="1" colspan="1"><p>1,9200</p></td>      <td rowspan="1" colspan="1"><p>62,2942</p></td>      <td rowspan="1" colspan="1"><p>5,7916</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pátio de Estadia (TPE)</p></td>      <td rowspan="1" colspan="1"><p>TPEF (hora)</p></td>      <td rowspan="1" colspan="1"><p>TPEV (tonelada-hora)</p></td>      <td rowspan="1" colspan="1"><p>TPEF (hora)</p></td>      <td rowspan="1" colspan="1"><p>TPEV (tonelada-hora)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2,85</p></td>      <td rowspan="1" colspan="1"><p>0,4228</p></td>      <td rowspan="1" colspan="1"><p>4,1015</p></td>      <td rowspan="1" colspan="1"><p>1,4512</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Tarifa de Permanência<br>(por tonelada-hora)</td><td colspan="2">Doméstico (R$)</td><td colspan="2">Internacional (R$)</td></tr>
+<tr><td>Pátio de Manobra (TPM)</td><td>TPMF (hora)</td><td>TPMV (tonelada-hora)</td><td>TPMF (hora)</td><td>TPMV (tonelada-hora)</td></tr>
+<tr><td></td><td>43,1720</td><td>1,9200</td><td>62,2942</td><td>5,7916</td></tr>
+<tr><td>Pátio de Estadia (TPE)</td><td>TPEF (hora)</td><td>TPEV (tonelada-hora)</td><td>TPEF (hora)</td><td>TPEV (tonelada-hora)</td></tr>
+<tr><td></td><td>2,85</td><td>0,4228</td><td>4,1015</td><td>1,4512</td></tr>
+</table>
 
 Tabela 6 - Tarifa de Armazenagem da Carga Importada
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos de Armazenagem</p></td>      <td rowspan="1" colspan="1"><p>Percentual sobre o valor CIF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º - Até 02 dias úteis</p></td>      <td rowspan="1" colspan="1"><p>0,86%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º - De 3 a 5 dias úteis</p></td>      <td rowspan="1" colspan="1"><p>1,72%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º - De 6 a 10 dias úteis</p></td>      <td rowspan="1" colspan="1"><p>2,59%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º - De 11 a 20 dias úteis</p></td>      <td rowspan="1" colspan="1"><p>5,18%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Para cada 10 dias úteis ou fração, além do 4º período, até a retirada da mercadoria.</p></td>      <td rowspan="1" colspan="1"><p>+ 2,59%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observações:</p><p>1. A partir do 4º (quarto) período os percentuais são cumulativos;</p><p>2. Esta Tabela é aplicada cumulativamente com a Tabela 7.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Períodos de Armazenagem</td><td>Percentual sobre o valor CIF</td></tr>
+<tr><td>1º - Até 02 dias úteis</td><td>0,86%</td></tr>
+<tr><td>2º - De 3 a 5 dias úteis</td><td>1,72%</td></tr>
+<tr><td>3º - De 6 a 10 dias úteis</td><td>2,59%</td></tr>
+<tr><td>4º - De 11 a 20 dias úteis</td><td>5,18%</td></tr>
+<tr><td>Para cada 10 dias úteis ou fração, além do 4º período, até a retirada da mercadoria.</td><td>+ 2,59%</td></tr>
+<tr><td colspan="2">Observações:<br>1. A partir do 4º (quarto) período os percentuais são cumulativos;<br>2. Esta Tabela é aplicada cumulativamente com a Tabela 7.</td></tr>
+</table>
 
 Tabela 7 - Tarifa de Capatazia da Carga Importada
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Sobre o Peso Bruto Verificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 0,0955 por quilograma</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações:</p><p>1. Esta tabela é aplicada cumulativamente com a Tabela 6</p><p>2. O valor da tarifa aeroportuária de capatazia será cobrado uma única vez;</p><p>3. Cobrança mínima: R$22,98 (vinte e dois reais e noventa e oito centavos).</p></td>     </tr>    </tbody>   </table>
+Valor Sobre o Peso Bruto Verificado
+
+R$ 0,0955 por quilograma
+
+Observações:
+
+1. Esta tabela é aplicada cumulativamente com a Tabela 6
+
+2. O valor da tarifa aeroportuária de capatazia será cobrado uma única vez;
+
+3. Cobrança mínima: R$22,98 (vinte e dois reais e noventa e oito centavos).
 
 Tabela 8 - Tarifas de Armazenagem e Capatazia da Carga Importada Aplicada em Casos Especiais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de Armazenagem</p></td>      <td rowspan="1" colspan="1"><p>Sobre o peso bruto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º - Até 4 dias úteis</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,2549</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º - Para cada 2 dias úteis ou fração, além do 1º período, até a retirada da mercadoria</p></td>      <td rowspan="1" colspan="1"><p>+ R$ 0,2549</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observações:</p><p>1. A tarifa mínima a ser cobrada será correspondente a R$23,00 (vinte e três reais).</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Período de Armazenagem</td><td>Sobre o peso bruto</td></tr>
+<tr><td>1º - Até 4 dias úteis</td><td>R$ 0,2549</td></tr>
+<tr><td>2º - Para cada 2 dias úteis ou fração, além do 1º período, até a retirada da mercadoria</td><td>+ R$ 0,2549</td></tr>
+<tr><td colspan="2">Observações:<br>1. A tarifa mínima a ser cobrada será correspondente a R$23,00 (vinte e três reais).</td></tr>
+</table>
 
 Tabela 9 - Tarifas de Capatazia da Carga Importada em Trânsito
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor sobre o peso bruto verificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 1,5939</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações:</p><p>1. Cobrança mínima: R$115,02 (cento e quinze reais e dois centavos);</p><p>2. Esta tabela aplica-se à carga com permanência máxima de 24 (vinte e quatro) horas no TECA;</p><p>3. Excedido o prazo de 24 (vinte e quatro) horas, após a entrada da carga no TECA, deverão ser aplicadas as Tabelas 6 e 7 ou a Tabela 10 deste Anexo.</p></td>     </tr>    </tbody>   </table>
+Valor sobre o peso bruto verificado
+
+R$ 1,5939
+
+Observações:
+
+1. Cobrança mínima: R$115,02 (cento e quinze reais e dois centavos);
+
+2. Esta tabela aplica-se à carga com permanência máxima de 24 (vinte e quatro) horas no TECA;
+
+3. Excedido o prazo de 24 (vinte e quatro) horas, após a entrada da carga no TECA, deverão ser aplicadas as Tabelas 6 e 7 ou a Tabela 10 deste Anexo.
 
 Tabela 10 - Tarifas de Armazenagem e Capatazia da Carga Importada de Alto Valor Específico
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos de Armazenagem</p></td>      <td rowspan="1" colspan="1"><p>Faixa (R$)</p></td>      <td rowspan="1" colspan="1"><p>Percentual sobre o Valor CIF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 dias úteis ou fração, a contar da data do recebimento no TECA</p></td>      <td rowspan="1" colspan="1"><p>de 7.359,55 a 29.438,19 /Kg</p></td>      <td rowspan="1" colspan="1"><p>0,69%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>de 29.438,20 a 117.752,78 /Kg</p></td>      <td rowspan="1" colspan="1"><p>0,34%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>acima de 117.752,79 /Kg</p></td>      <td rowspan="1" colspan="1"><p>0,17%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Observações:</p><p>1. O valor CIF por quilograma tem como referencial para cálculo o peso líquido da carga.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Períodos de Armazenagem</td><td>Faixa (R$)</td><td>Percentual sobre o Valor CIF</td></tr>
+<tr><td>3 dias úteis ou fração, a contar da data do recebimento no TECA</td><td>de 7.359,55 a 29.438,19 /Kg</td><td>0,69%</td></tr>
+<tr><td></td><td>de 29.438,20 a 117.752,78 /Kg</td><td>0,34%</td></tr>
+<tr><td></td><td>acima de 117.752,79 /Kg</td><td>0,17%</td></tr>
+<tr><td colspan="3">Observações:<br>1. O valor CIF por quilograma tem como referencial para cálculo o peso líquido da carga.</td></tr>
+</table>
 
 Tabela 11 - Tarifas de Armazenagem e Capatazia da Carga Destinada à Exportação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de Armazenagem</p></td>      <td rowspan="1" colspan="1"><p>Valor sobre o peso bruto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º - Até 4 dias úteis</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,1276</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º - Para cada 2 dias úteis ou fração, além do 1º período, até a retirada da mercadoria</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,1276</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observações:</p><p>1. Tarifa mínima de R$9,21 (nove reais e vinte e um centavos) no TECA de origem e R$4,61 (quatro reais e sessenta e um centavo) no TECA de trânsito;</p><p>2. Os valores são cumulativos a partir do 2º período;</p><p>3. Redução de 50% (cinquenta por cento) nos casos de retorno de carga perecível ao TECA, decorrente de atraso ou cancelamento de transporte aéreo previsto.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Período de Armazenagem</td><td>Valor sobre o peso bruto</td></tr>
+<tr><td>1º - Até 4 dias úteis</td><td>R$ 0,1276</td></tr>
+<tr><td>2º - Para cada 2 dias úteis ou fração, além do 1º período, até a retirada da mercadoria</td><td>R$ 0,1276</td></tr>
+<tr><td colspan="2">Observações:<br>1. Tarifa mínima de R$9,21 (nove reais e vinte e um centavos) no TECA de origem e R$4,61 (quatro reais e sessenta e um centavo) no TECA de trânsito;<br>2. Os valores são cumulativos a partir do 2º período;<br>3. Redução de 50% (cinquenta por cento) nos casos de retorno de carga perecível ao TECA, decorrente de atraso ou cancelamento de transporte aéreo previsto.</td></tr>
+</table>
 
 Tabela 12 - Tarifas de Armazenagem e de Capatazia da Carga sob Pena de Perdimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de Armazenagem</p></td>      <td rowspan="1" colspan="1"><p>Percentual sobre o valor FOB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Até 45 dias</p></td>      <td rowspan="1" colspan="1"><p>1,72%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º De mais de 45 dias a 90 dias</p></td>      <td rowspan="1" colspan="1"><p>3,45%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º De mais de 90 dias a 120 dias</p></td>      <td rowspan="1" colspan="1"><p>5,18%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º De mais de 120 dias</p></td>      <td rowspan="1" colspan="1"><p>8,62%</p></td>     </tr>    </tbody>   </table>
+| Período de Armazenagem | Percentual sobre o valor FOB |
+| --- | --- |
+| 1º Até 45 dias | 1,72% |
+| 2º De mais de 45 dias a 90 dias | 3,45% |
+| 3º De mais de 90 dias a 120 dias | 5,18% |
+| 4º De mais de 120 dias | 8,62% |
 
 **Art. 2º** Os novos tetos tarifários passam a vigorar em 29 de agosto de 2024.
 
@@ -135,4 +209,22 @@ Neste sentido, todos os tetos tarifários são armazenados com 4 casas decimais 
 
 A publicação dos tetos tarifários reajustados, oriundos da aplicação dos percentuais sobre os tetos tarifários armazenados, como apresentado anteriormente, se dá pelo arredondamento na quantidade de casas decimais como apresentado no item "2.2 Tarifas Aeroportuárias" do Anexo 4 do Contrato de Concessão para cada uma das tarifas. A tabela abaixo apresenta a quantidade de casas decimais que são publicadas para os tetos tarifários reajustados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Quantidade de casas decimais publicadas e reajuste aplicado ao teto tarifário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarifas</p></td>      <td rowspan="1" colspan="1"><p>Decimais</p></td>      <td rowspan="1" colspan="1"><p>Reajuste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 1 - Tarifa de Embarque do Grupo I</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5,4228%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 1-A - Tarifa de Conexão</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5,4228%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 2 - Tarifa de Pouso aplicável ao Grupo I</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5,4228%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 3 - Tarifa Unificada de Embarque e Pouso aplicável ao Grupo II</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5,4228%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 4 - Tarifas de Permanência aplicáveis ao Grupo I</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5,4228%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 5 - Tarifas de Permanência aplicáveis ao Grupo II</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5,4228%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 6 - Tarifa de Armazenagem da Carga Importada</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>0,0000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 7 - Tarifa de Capatazia da Carga Importada</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,2277%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 8 - Tarifas de Armazenagem e Capatazia da Carga Importada Aplicada em Casos Especiais</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,2277%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 9 - Tarifa de Capatazia da Carga Importada em Trânsito</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,2277%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 10 - Tarifas de Armazenagem e Capatazia da Carga Importada de Alto Valor Específico</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>0,0000%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 10 - Faixas de aplicação dos tetos das Tarifas de Armazenagem e Capatazia da Carga Importada de Alto Valor Específico</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>4,2277%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 11 - Tarifas de Armazenagem e Capatazia da Carga Destinada à Exportação</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,2277%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 12 - Tarifas de Armazenagem e de Capatazia da Carga sob Pena de Perdimento</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>0,0000%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Quantidade de casas decimais publicadas e reajuste aplicado ao teto tarifário</td></tr>
+<tr><td>Tarifas</td><td>Decimais</td><td>Reajuste</td></tr>
+<tr><td>Tabela 1 - Tarifa de Embarque do Grupo I</td><td>2</td><td>5,4228%</td></tr>
+<tr><td>Tabela 1-A - Tarifa de Conexão</td><td>2</td><td>5,4228%</td></tr>
+<tr><td>Tabela 2 - Tarifa de Pouso aplicável ao Grupo I</td><td>4</td><td>5,4228%</td></tr>
+<tr><td>Tabela 3 - Tarifa Unificada de Embarque e Pouso aplicável ao Grupo II</td><td>2</td><td>5,4228%</td></tr>
+<tr><td>Tabela 4 - Tarifas de Permanência aplicáveis ao Grupo I</td><td>4</td><td>5,4228%</td></tr>
+<tr><td>Tabela 5 - Tarifas de Permanência aplicáveis ao Grupo II</td><td>4</td><td>5,4228%</td></tr>
+<tr><td>Tabela 6 - Tarifa de Armazenagem da Carga Importada</td><td>4</td><td>0,0000%</td></tr>
+<tr><td>Tabela 7 - Tarifa de Capatazia da Carga Importada</td><td>4</td><td>4,2277%</td></tr>
+<tr><td>Tabela 8 - Tarifas de Armazenagem e Capatazia da Carga Importada Aplicada em Casos Especiais</td><td>4</td><td>4,2277%</td></tr>
+<tr><td>Tabela 9 - Tarifa de Capatazia da Carga Importada em Trânsito</td><td>4</td><td>4,2277%</td></tr>
+<tr><td>Tabela 10 - Tarifas de Armazenagem e Capatazia da Carga Importada de Alto Valor Específico</td><td>4</td><td>0,0000%</td></tr>
+<tr><td>Tabela 10 - Faixas de aplicação dos tetos das Tarifas de Armazenagem e Capatazia da Carga Importada de Alto Valor Específico</td><td>2</td><td>4,2277%</td></tr>
+<tr><td>Tabela 11 - Tarifas de Armazenagem e Capatazia da Carga Destinada à Exportação</td><td>4</td><td>4,2277%</td></tr>
+<tr><td>Tabela 12 - Tarifas de Armazenagem e de Capatazia da Carga sob Pena de Perdimento</td><td>4</td><td>0,0000%</td></tr>
+</table>

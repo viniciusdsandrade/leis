@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40820/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40820/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40820"
-sha256_texto: "82452ed76d7e59e1994ccab8b3ca1d519d26b41ee837c754ba9373049891dfa0"
+sha256_texto: "036a76bf91e83db11c2d83140167c16135835bdac05f8fe3a4d82751013170da"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 16, de 4 de abril de 2013
@@ -25,7 +25,13 @@ O CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DRF/SJC/SP, no u
 
 **Art. 1º** Declarar a NULIDADE das inscrições no Cadastro de Pessoas Físicas dos contribuintes abaixo relacionados, por haver sido constatada a existência de indícios de fraude nos atos das inscrições:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>TITULAR </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>387.695.478-90 </p>    </td>    <td>    <p>FERNANDA SILVA MENDES </p>    </td>    <td>    <p>10821.000114/2008-13 </p>    </td>   </tr>   <tr>    <td>    <p>388.344.148-10 </p>    </td>    <td>    <p>JOSIANE DA SILVA MORAIS </p>    </td>    <td>    <p>16062.000029/2013-20 </p>    </td>   </tr>   <tr>    <td>    <p>386.289.338-32 </p>    </td>    <td>    <p>DOUGLAS SOUZA DE MORAES </p>    </td>    <td>    <p>16062.000030/2013-54 </p>    </td>   </tr>   <tr>    <td>    <p>388.316.718-55 </p>    </td>    <td>    <p>EDINALDO RIBEIRO DE SOUZA </p>    </td>    <td>    <p>16062.000031/2013-07 </p>    </td>   </tr>   <tr>    <td>    <p>390.557.358-09 </p>    </td>    <td>    <p>ROBSON DOMINGOS DA SILVA </p>    </td>    <td>    <p>16062.000032/2013-43 </p>    </td>   </tr>  </table>
+| CPF | TITULAR | PROCESSO |
+| --- | --- | --- |
+| 387.695.478-90 | FERNANDA SILVA MENDES | 10821.000114/2008-13 |
+| 388.344.148-10 | JOSIANE DA SILVA MORAIS | 16062.000029/2013-20 |
+| 386.289.338-32 | DOUGLAS SOUZA DE MORAES | 16062.000030/2013-54 |
+| 388.316.718-55 | EDINALDO RIBEIRO DE SOUZA | 16062.000031/2013-07 |
+| 390.557.358-09 | ROBSON DOMINGOS DA SILVA | 16062.000032/2013-43 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação, produzindo efeitos a partir do termo inicial de vigência dos atos declarados nulos.
 

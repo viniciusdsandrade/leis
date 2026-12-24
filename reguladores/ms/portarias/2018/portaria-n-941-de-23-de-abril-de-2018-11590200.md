@@ -33,7 +33,9 @@ Considerando a Nota Técnica nº 297/2018 - COCPAB/DAB/SAS/MS; resolve:
 
 PROPOSTA DE CONSTRUÇÃO DE UBS APTA A REDUÇÃO DO PORTE
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Proposta</p></td><td><p>Portaria de Habilitação</p></td><td><p>Porte inicialmente habilitado e Valor correspondente</p></td><td><p>Porte solicitado pelo ente federativo Valor correspondente</p></td></tr><tr><td><p>RJ</p></td><td><p>Nova Friburgo</p></td><td><p>11399442000116007</p></td><td><p>1061/2016</p></td><td><p>Porte II- R$ 512.000,00</p></td><td><p>Porte I - R$ 408.000,00</p></td></tr></table>
+| UF | Município | Proposta | Portaria de Habilitação | Porte inicialmente habilitado e Valor correspondente | Porte solicitado pelo ente federativo Valor correspondente |
+| --- | --- | --- | --- | --- | --- |
+| RJ | Nova Friburgo | 11399442000116007 | 1061/2016 | Porte II- R$ 512.000,00 | Porte I - R$ 408.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

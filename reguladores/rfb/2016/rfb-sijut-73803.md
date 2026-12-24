@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73803/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73803/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73803"
-sha256_texto: "3171779c804b793ac1ff29550d9fdc9b2292bf64ca8b46f78643b0c72390b572"
+sha256_texto: "7c81eafee18d753a52439c692c45ace4fb5536e4afb3a105c933c8b83883a53f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/STS nº 20, de 11 de maio de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ - Fica baixada a inscrição no CNPJ da pessoa jurídica a seguir i
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			NO CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>P2K  			- EMPREITEIRA DE MÃO DE OBRA LTDA - ME</p>  		</td>  		<td>  			<p>14.579.280/0001-49</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | INSCRIÇÃO NO CNPJ |
+| --- | --- |
+| P2K - EMPREITEIRA DE MÃO DE OBRA LTDA - ME | 14.579.280/0001-49 |
 
 Art. 2~~º~~ - Este Ato Declaratório Executivo entra em vigor na data de sua publicação no DOU.
 

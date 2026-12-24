@@ -33,7 +33,11 @@ O CONSELHO CURADOR DO FUNDO DE GARANTIA DO TEMPO DE SERVIÇO, na forma do inciso
 
 "ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INICIATIVA</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO(S) RELACIONADO(S)</p></td>      <td rowspan="1" colspan="1"><p>PRAZO PARA ENTREGA</p></td>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comunicação do FGTS</p></td>      <td rowspan="1" colspan="1"><p>Definição de Plano de Comunicação.</p></td>      <td rowspan="1" colspan="1"><p>Qualidade de serviço</p></td>      <td rowspan="1" colspan="1"><p>Até</p><p>Jun/2024</p></td>      <td rowspan="1" colspan="1"><p>Agente Operador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comitê de Auditoria e Riscos</p></td>      <td rowspan="1" colspan="1"><p>Implementação do Comitê de Auditoria e Riscos.</p></td>      <td rowspan="1" colspan="1"><p>Compliance</p></td>      <td rowspan="1" colspan="1"><p>Até</p><p>Dez/2024</p></td>      <td rowspan="1" colspan="1"><p>Ministério do Trabalho e Emprego</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Simplificação de Normas</p></td>      <td rowspan="1" colspan="1"><p>Revisão e consolidação das resoluções do Conselho Curador que tratam das diretrizes de aplicação.</p></td>      <td rowspan="1" colspan="1"><p>Gestão da Execução</p></td>      <td rowspan="1" colspan="1"><p>Até</p><p>Jul/2025</p></td>      <td rowspan="1" colspan="1"><p>Gestor da Aplicação</p></td>     </tr>    </tbody>   </table>
+| INICIATIVA | OBJETIVO | OBJETIVO(S) RELACIONADO(S) | PRAZO PARA ENTREGA | RESPONSÁVEL |
+| --- | --- | --- | --- | --- |
+| Comunicação do FGTS | Definição de Plano de Comunicação. | Qualidade de serviço | Até<br>Jun/2024 | Agente Operador |
+| Comitê de Auditoria e Riscos | Implementação do Comitê de Auditoria e Riscos. | Compliance | Até<br>Dez/2024 | Ministério do Trabalho e Emprego |
+| Simplificação de Normas | Revisão e consolidação das resoluções do Conselho Curador que tratam das diretrizes de aplicação. | Gestão da Execução | Até<br>Jul/2025 | Gestor da Aplicação |
 
 ". (NR)
 

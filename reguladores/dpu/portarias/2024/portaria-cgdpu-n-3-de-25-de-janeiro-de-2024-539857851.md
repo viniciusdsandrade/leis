@@ -23,11 +23,15 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidades</p></td>      <td rowspan="1" colspan="1"><p>Datas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pelotas/RS</p></td>      <td rowspan="1" colspan="1"><p>10 a 11 de abril de 2024</p></td>     </tr>    </tbody>   </table>
+| Unidades | Datas |
+| --- | --- |
+| Pelotas/RS | 10 a 11 de abril de 2024 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidades</p></td>      <td rowspan="1" colspan="1"><p>Datas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pelotas/RS</p></td>      <td rowspan="1" colspan="1"><p>11 e 12 de abril de 2024</p></td>     </tr>    </tbody>   </table>
+| Unidades | Datas |
+| --- | --- |
+| Pelotas/RS | 11 e 12 de abril de 2024 |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

@@ -25,7 +25,16 @@ O MINISTRO DE ESTADO DOS TRANSPORTES no uso das atribuições que lhe confere o 
 
 **Art. 2º** O quantitativo de vagas por cargo e classe de cada carreira, destinadas à promoção de que trata o art. 1º desta portaria, são os constantes do quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Classe</p></td>      <td rowspan="1" colspan="1"><p>Vagas Disponíveis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Infraestrutura de Transportes</p></td>      <td rowspan="1" colspan="1"><p>ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Analista Administrativo</p></td>      <td rowspan="1" colspan="1"><p>ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Técnico de Suporte em Infraestrutura de Transportes</p></td>      <td rowspan="1" colspan="1"><p>ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>385</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>368</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Técnico Administrativo</p></td>      <td rowspan="1" colspan="1"><p>ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>--</p></td>     </tr>    </tbody>   </table>
+| Cargo | Classe | Vagas Disponíveis |
+| --- | --- | --- |
+| Analista de Infraestrutura de Transportes | ESPECIAL | 21 |
+|  | B | 47 |
+| Analista Administrativo | ESPECIAL | -- |
+|  | B | 37 |
+| Técnico de Suporte em Infraestrutura de Transportes | ESPECIAL | 385 |
+|  | B | 368 |
+| Técnico Administrativo | ESPECIAL | 11 |
+|  | B | -- |
 
 **Art. 3º** Esta Portaria entra em vigor a partir do primeiro dia útil de 2024.
 

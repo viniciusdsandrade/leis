@@ -31,4 +31,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Nº Proposta</p></td><td><p>Tipo de Obra</p></td><td><p>Portaria de Cancelamento</p></td><td><p>Data Portaria de Cancelamento</p></td><td><p>Valor da Proposta</p></td><td><p>Valor Repassado</p></td></tr><tr><td><p>PE</p></td><td><p>LAGOA DOS GATOS</p></td><td><p>10192854000110001</p></td><td><p>UBS - Construção</p></td><td><p>3130</p></td><td><p>28/11/2019</p></td><td><p>200.000,00</p></td><td><p>150.000,00</p></td></tr></table>
+| UF | Município | Nº Proposta | Tipo de Obra | Portaria de Cancelamento | Data Portaria de Cancelamento | Valor da Proposta | Valor Repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | LAGOA DOS GATOS | 10192854000110001 | UBS - Construção | 3130 | 28/11/2019 | 200.000,00 | 150.000,00 |

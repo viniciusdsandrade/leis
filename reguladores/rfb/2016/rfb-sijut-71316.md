@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71316/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71316/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71316"
-sha256_texto: "0aa31ab7a7a891c4db1f83e8bce5b47ccecb310d77d560b18279d95e05aa00ef"
+sha256_texto: "84d63d22a21437d138afae059d9d8deb1cb6c5e2a2a9c6ac5d56ac26489c903f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 15, de 1º de fevereiro de 2016
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 3.600 (três mil e seiscentos) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3.600</p>  		</td>  		<td>  			<p>300</p>  		</td>  		<td>  			<p> Grant’s  			Family Reserve</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 1 Litro, graduação  			alcoólica 40 %, standard até 8 anos e sem idade  			definida.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 3.600 | 300 | Grant’s Family Reserve | Uísque escocês em caixas de 12 garrafas de 1 Litro, graduação alcoólica 40 %, standard até 8 anos e sem idade definida. |
 
 SAULO FIGUEIREDO PEREIRA

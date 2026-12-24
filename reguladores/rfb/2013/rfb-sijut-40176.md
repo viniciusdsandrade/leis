@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40176/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40176/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40176"
-sha256_texto: "05c0c2bf2f13f17296bd97855bdd1e0ef319679221063a81e075d9070fa5356b"
+sha256_texto: "3d54820b5c44ba9a1bea4e6f99a2e668d246b27b698b0ac83faa6688f4373651"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 31, de 26 de fevereiro de 2013
@@ -25,6 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribui
 
 Art. Único. Baixar de Oficio, por cancelamento, as inscrições no CNPJ de número abaixo indicado, por estar o referido número cadastral CANCELADO na JUCEPE com base na Lei 8.934/1994.
 
-<table>   <tr>    <td>    <p>CNPJ BAIXADO / PROCESSO</p>    </td>    <td>    <p>NOME EMPRESARIAL</p>    </td>   </tr>   <tr>    <td>    <p>00.953.929/0001-35</p>    </td>    <td>    <p>DESCARVENDAS LTDA ME</p>    </td>   </tr>   <tr>    <td>    <p>19647.000130/2010-55</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| CNPJ BAIXADO / PROCESSO | NOME EMPRESARIAL |
+| --- | --- |
+| 00.953.929/0001-35 | DESCARVENDAS LTDA ME |
+| 19647.000130/2010-55 |  |
 
 PAULO JOSÉ ANTUNES DE LIRA

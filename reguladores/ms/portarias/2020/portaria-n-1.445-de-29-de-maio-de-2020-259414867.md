@@ -109,8 +109,17 @@ EDUARDO PAZUELLO
 
 ## ANEXO I — Espaço físico mínimo exigido para os Centros de Atendimento para Enfrentamento ao novo Coronavírus (Covid-19)
 
-<table><tr></tr><tr><td><p>AMBIENTES</p></td><td><p>Tipo 1</p></td><td><p>Tipo 2</p></td><td><p>Tipo 3</p></td></tr><tr><td><p>Consultório</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>Sala de Acolhimento</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>Sala de Isolamento</p></td><td><p>1</p></td><td><p>1 a 2</p></td><td><p>2 a 3</p></td></tr><tr><td><p>Sala de coleta</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| AMBIENTES | Tipo 1 | Tipo 2 | Tipo 3 |
+| --- | --- | --- | --- |
+| Consultório | 1 | 2 | 3 |
+| Sala de Acolhimento | 1 | 1 | 2 |
+| Sala de Isolamento | 1 | 1 a 2 | 2 a 3 |
+| Sala de coleta | 1 | 1 | 1 |
 
 ## ANEXO II — Carga horária mínima semanal por categoria profissional exigida para funcionamento dos Centros de Atendimento para Enfrentamento ao novo Coronavírus (Covid-19)
 
-<table><tr></tr><tr><td><p>PROFISSIONAIS</p></td><td><p>Tipo 1</p></td><td><p>Tipo 2</p></td><td><p>Tipo 3</p></td></tr><tr><td><p>Médico</p></td><td><p>40 horas</p></td><td><p>80 horas</p></td><td><p>120 horas</p></td></tr><tr><td><p>Enfermeiro</p></td><td><p>40 horas</p></td><td><p>80 horas</p></td><td><p>120 horas</p></td></tr><tr><td><p>Técnico ou auxiliar de enfermagem</p></td><td><p>80 horas</p></td><td><p>120 horas</p></td><td><p>160 horas</p></td></tr></table>
+| PROFISSIONAIS | Tipo 1 | Tipo 2 | Tipo 3 |
+| --- | --- | --- | --- |
+| Médico | 40 horas | 80 horas | 120 horas |
+| Enfermeiro | 40 horas | 80 horas | 120 horas |
+| Técnico ou auxiliar de enfermagem | 80 horas | 120 horas | 160 horas |

@@ -29,10 +29,15 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para candidatos
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Wellington Oliveira dos Santos</p></td>      <td rowspan="1" colspan="1"><p>10,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Marcos Lourenço Herter</p></td>      <td rowspan="1" colspan="1"><p>7,39</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Wellington Oliveira dos Santos | 10,0 |
+| 2º | Marcos Lourenço Herter | 7,39 |
 
 Lista candidatos negros:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Wellington Oliveira dos Santos</p></td>      <td rowspan="1" colspan="1"><p>10,0</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Wellington Oliveira dos Santos | 10,0 |
 
 CARLA CERDOTE DA SILVA

@@ -29,13 +29,17 @@ CONVÊNIO
 
 O item 79 do Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vigorar com a seguinte redação:
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      "79     </p>    </td>    <td>               <p>      TIM CELULAR CENTRO SUL S/A     </p>    </td>    <td>               <p>      Brasília - DF     </p>    </td>    <td>               <p>      RO, TO, MS, GO, DF, RS, AC e MT."     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| "79 | TIM CELULAR CENTRO SUL S/A | Brasília - DF | RO, TO, MS, GO, DF, RS, AC e MT." |
 
 Cláusula segunda
 
 O Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vigorar acrescido do item 80 com a seguinte redação:
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      "80     </p>    </td>    <td>               <p>      AT&amp;T DO BRASIL LTDA.     </p>    </td>    <td>               <p>      São Paulo - SP     </p>    </td>    <td>               <p>      DF, MG, PR, RJ, RS e SP."     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| "80 | AT&amp;T DO BRASIL LTDA. | São Paulo - SP | DF, MG, PR, RJ, RS e SP." |
 
 **Cláusula terceira**
 

@@ -23,7 +23,10 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta de dados científicos estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Michel Louis Henri Valette</p></td>      <td rowspan="1" colspan="1"><p>Francesa</p></td>      <td rowspan="1" colspan="1"><p>Imperial College of London (Reino Unido)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jayalaxshmi Mistry</p></td>      <td rowspan="1" colspan="1"><p>Britânica</p></td>      <td rowspan="1" colspan="1"><p>Royal Holloway University (Reino Unido</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Michel Louis Henri Valette | Francesa | Imperial College of London (Reino Unido) |
+| Jayalaxshmi Mistry | Britânica | Royal Holloway University (Reino Unido |
 
 **Art. 3º** As atividades de coleta com finalidade científica têm autorização da Fundação Nacional do Índio - FUNAI, Processo Nº 08620.012356/2023-03, e da Comissão Nacional de Ética em Pesquisa - CONEP Nº do Parecer: 7.077.332, para as seguintes localidades (UF - município - latitude/longitude): Mato Grosso - Microrregião do Colíder, incluindo a Terra Indígena Capoto/Jarina: aldeias do Piaraçu (- 10.78 / -53.08); e Capoto (-9.76 / -53.24).
 

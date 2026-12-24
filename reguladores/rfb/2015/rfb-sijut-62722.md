@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62722/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62722/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62722"
-sha256_texto: "766e498694d2595f69a116d9c662b6e3a66ae91ab4ca700e2b2a115a388eff1f"
+sha256_texto: "7155580ce21c4df023470a28e7cb57ee234368c89c903d45bb10bd903bb8ec96"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJR nº 8, de 27 de março de 2015
@@ -37,6 +37,19 @@ SERGIO LUIZ ALVES
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p><strong>MINISTÉRIO  			DA FAZENDA </strong>  			</p>  			<p><strong>SECRETARIA  			DA RECEITA FEDERAL DO BRASIL </strong>  			</p>  			<p><strong>IPI  			Solicitação de Enquadramento de Bebida </strong>  			</p>  		</td>  		<td>  			<p><strong>Data:  			27/03/2015 </strong>  			</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p> </p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p><strong>Atendimento  			- Relação de ADE - Detalhes </strong>  			</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td><strong>MINISTÉRIO DA FAZENDA</strong><br><strong>SECRETARIA DA RECEITA FEDERAL DO BRASIL</strong><br><strong>IPI Solicitação de Enquadramento de Bebida</strong></td><td><strong>Data: 27/03/2015</strong></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"><strong>Atendimento - Relação de ADE - Detalhes</strong></td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="6">  			<p>08107  			- DRF-SAO JOSE DO RIO PRETO</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Número  			ADE:   			</p>  		</td>  		<td colspan="4">  			<p> 000008</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Ano:  			  			</p>  		</td>  		<td colspan="4">  			<p> 2015</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Data  			de Criação do ADE:   			</p>  		</td>  		<td colspan="4">  			<p> 27/03/2015</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Número  			ADE de Publicação no DOU:   			</p>  		</td>  		<td colspan="4">  			<p> 0</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Data  			de Publicação no DOU:   			</p>  		</td>  		<td colspan="4">  			<p> 0</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td colspan="2">  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADR  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.077.514/0001-56</p>  		</td>  		<td colspan="2">  			<p>MATRIOSHKA  			ICE</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.90.00  			Ex 02</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="6">08107 - DRF-SAO JOSE DO RIO PRETO</td></tr>
+<tr><td colspan="2">Número ADE:</td><td colspan="4">000008</td></tr>
+<tr><td colspan="2">Ano:</td><td colspan="4">2015</td></tr>
+<tr><td colspan="2">Data de Criação do ADE:</td><td colspan="4">27/03/2015</td></tr>
+<tr><td colspan="2">Número ADE de Publicação no DOU:</td><td colspan="4">0</td></tr>
+<tr><td colspan="2">Data de Publicação no DOU:</td><td colspan="4">0</td></tr>
+<tr><td>CNPJ</td><td colspan="2">MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADR (letra)</td></tr>
+<tr><td>72.077.514/0001-56</td><td colspan="2">MATRIOSHKA ICE</td><td>De 181ml até 375ml</td><td>2208.90.00 Ex 02</td><td>E</td></tr>
+</table>

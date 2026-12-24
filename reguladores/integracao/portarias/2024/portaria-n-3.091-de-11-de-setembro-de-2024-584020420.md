@@ -21,7 +21,34 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de Incêndio Florestal, COBRADE: 1.4.1.3.1, a situação de emergência nos municípios relacionados abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Alta Floresta D`Oeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Alvorada D`Oeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>Ariquemes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>Cacoal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>Campo Novo de Rondônia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>Cerejeiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>Costa Marques</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>Cujubim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>Espigão D`Oeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Guajará-Mirim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Jaru</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Ji-Paraná</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Machadinho D`Oeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Ministro Andreazza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Nova Mamoré</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Ouro Preto do Oeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Pimenta Bueno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Pimenteiras do Oeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Porto Velho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Primavera de Rondônia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Rio Crespo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Santa Luzia D`Oeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>São Felipe D`Oeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Urupá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>Vale do Paraíso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>Vilhena</p></td>     </tr>    </tbody>   </table>
+| Nº | MUNICÍPIOS |
+| --- | --- |
+| 01 | Alta Floresta D\`Oeste |
+| 02 | Alvorada D\`Oeste |
+| 03 | Ariquemes |
+| 04 | Cacoal |
+| 05 | Campo Novo de Rondônia |
+| 06 | Cerejeiras |
+| 07 | Costa Marques |
+| 08 | Cujubim |
+| 09 | Espigão D\`Oeste |
+| 10 | Guajará-Mirim |
+| 11 | Jaru |
+| 12 | Ji-Paraná |
+| 13 | Machadinho D\`Oeste |
+| 14 | Ministro Andreazza |
+| 15 | Nova Mamoré |
+| 16 | Ouro Preto do Oeste |
+| 17 | Pimenta Bueno |
+| 18 | Pimenteiras do Oeste |
+| 19 | Porto Velho |
+| 20 | Primavera de Rondônia |
+| 21 | Rio Crespo |
+| 22 | Santa Luzia D\`Oeste |
+| 23 | São Felipe D\`Oeste |
+| 24 | Urupá |
+| 25 | Vale do Paraíso |
+| 26 | Vilhena |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

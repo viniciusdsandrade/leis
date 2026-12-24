@@ -27,7 +27,9 @@ Considerando a solicitação da Secretaria de Fazenda do Estado de Minas Gerais,
 
 ## ANEXO I — MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>ITEM</p></td><td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td><td rowspan="1" colspan="1"><p>CNPJ</p></td></tr><tr><td rowspan="1" colspan="1"><p>119</p></td><td rowspan="1" colspan="1"><p>COFCO INTERNACIONAL COMÉRCIO E ARMAZENAGEM DE GRÃOS LTDA</p></td><td rowspan="1" colspan="1"><p>08.963.419/0001-50</p></td></tr></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 119 | COFCO INTERNACIONAL COMÉRCIO E ARMAZENAGEM DE GRÃOS LTDA | 08.963.419/0001-50 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

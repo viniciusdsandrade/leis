@@ -33,7 +33,17 @@ I. - o item 3.1.1 do Manual de Orientação do Leiaute da Escrituração Fiscal 
 
 “3.1.1 - da Tabela Versão do Leiaute:
 
-<table><tbody><tr><td> <p>Código</p> </td> <td> <p>Versão</p> </td> <td> <p>leiaute instituído por</p> </td> <td> <p>Obrigatoriedade (Início)</p> </td> </tr><tr><td> <p>001</p> </td> <td> <p>100</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2008</p> </td> </tr><tr><td> <p>002</p> </td> <td> <p>101</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2009</p> </td> </tr><tr><td> <p>003</p> </td> <td> <p>102</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2010</p> </td> </tr><tr><td> <p>004</p> </td> <td> <p>103</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2011</p> </td> </tr><tr><td> <p>005</p> </td> <td> <p>104</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>006</p> </td> <td> <p>105</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/07/2012</p> </td> </tr><tr><td> <p>007</p> </td> <td> <p>106</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2013</p> </td> </tr><tr><td> <p>008</p> </td> <td> <p>107</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2014</p> </td> </tr><tr><td> <p>009</p> </td> <td> <p>108</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2015</p> </td> </tr></tbody></table>
+| Código | Versão | leiaute instituído por | Obrigatoriedade (Início) |
+| --- | --- | --- | --- |
+| 001 | 100 | Ato COTEPE | 01/01/2008 |
+| 002 | 101 | Ato COTEPE | 01/01/2009 |
+| 003 | 102 | Ato COTEPE | 01/01/2010 |
+| 004 | 103 | Ato COTEPE | 01/01/2011 |
+| 005 | 104 | Ato COTEPE | 01/01/2012 |
+| 006 | 105 | Ato COTEPE | 01/07/2012 |
+| 007 | 106 | Ato COTEPE | 01/01/2013 |
+| 008 | 107 | Ato COTEPE | 01/01/2014 |
+| 009 | 108 | Ato COTEPE | 01/01/2015 |
 
 ”
 

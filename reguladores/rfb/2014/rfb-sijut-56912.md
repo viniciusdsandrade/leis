@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56912/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56912/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56912"
-sha256_texto: "14bd982fc48d41137442951f6dca8c5a71fdbd8788e0609ade1693f79f85d372"
+sha256_texto: "fc52e1753e88c30556bf1f296a79bbc0341b52aa33ee890bd2e07e1c5a873132"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 297, de 3 de outubro de 2014
@@ -25,6 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 21.731 (vinte um mil, setecentos e trinta e um) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4.896</p>  		</td>  		<td>  			<p>408</p>  		</td>  		<td>  			<p>Johnnie  			Walker Double Black Label</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 12 garrafas de 1000 ml 40 GL idade  			acima de 12 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.272</p>  		</td>  		<td>  			<p>1.106</p>  		</td>  		<td>  			<p>Johnnie  			Walker Black Label</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 12 garrafas de 1000 ml 40 GL idade  			acima de 12 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3.258</p>  		</td>  		<td>  			<p>543</p>  		</td>  		<td>  			<p>Buchanan’s</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 6 garrafas de 1000 ml 40 GL idade 18  			anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>255</p>  		</td>  		<td>  			<p>85</p>  		</td>  		<td>  			<p>Johnnie  			Walker Blue Label</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 3 garrafas de 1750 ml 40 GL idade  			acima de 12 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50</p>  		</td>  		<td>  			<p>25</p>  		</td>  		<td>  			<p>Johnnie  			Walker Blue Label</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 2 garrafas de 3000 ml 40 GL idade  			acima de 12 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 4.896 | 408 | Johnnie Walker Double Black Label | Uísque escocês em caixas com 12 garrafas de 1000 ml 40 GL idade acima de 12 anos. |
+| 13.272 | 1.106 | Johnnie Walker Black Label | Uísque escocês em caixas com 12 garrafas de 1000 ml 40 GL idade acima de 12 anos. |
+| 3.258 | 543 | Buchanan’s | Uísque escocês em caixas com 6 garrafas de 1000 ml 40 GL idade 18 anos. |
+| 255 | 85 | Johnnie Walker Blue Label | Uísque escocês em caixas com 3 garrafas de 1750 ml 40 GL idade acima de 12 anos. |
+| 50 | 25 | Johnnie Walker Blue Label | Uísque escocês em caixas com 2 garrafas de 3000 ml 40 GL idade acima de 12 anos. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

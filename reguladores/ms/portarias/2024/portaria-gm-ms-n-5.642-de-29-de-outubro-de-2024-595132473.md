@@ -39,4 +39,7 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Barreirinha</p></td>      <td rowspan="1" colspan="1"><p>130050</p></td>      <td rowspan="1" colspan="1"><p>R$ 110.709,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Iranduba</p></td>      <td rowspan="1" colspan="1"><p>130185</p></td>      <td rowspan="1" colspan="1"><p>R$ 294.767,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | Total |
+| --- | --- | --- | --- |
+| AM | Barreirinha | 130050 | R$ 110.709,00 |
+| AM | Iranduba | 130185 | R$ 294.767,00 |

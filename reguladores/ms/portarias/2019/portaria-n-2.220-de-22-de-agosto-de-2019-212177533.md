@@ -23,7 +23,9 @@ O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA SAÚDE, no uso da competência de Mini
 
 **Art. 1º** Fica excluído o Município de Boa Esperança - MG, IBGE 310710, conforme descrito a seguir do Anexo da Portaria nº 4.373/GM/MS, de 28 de dezembro de 2018, publicada no Diário Oficial da União nº 249-B, de 28 de dezembro de 2018, Seção 1, Edição Extra, página 13:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Tipo</p></td><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>Gestão do recurso</p></td><td><p>CRU</p></td><td><p>Fundo para repasse</p></td><td><p>Portaria de Habilitação em custeio</p></td><td><p>Portaria de Incremento</p></td><td><p>Portaria de Qualificação</p></td><td><p>Valor anual a ser Restabelecido</p></td></tr><tr><td><p>7705334</p></td><td><p>USB</p></td><td><p>310710</p></td><td><p>MG</p></td><td><p>Boa Esperança</p></td><td><p>SES</p></td><td><p>Varginha (Macro Sul)</p></td><td><p>Estadual</p></td><td><p>Portaria nº 3.147/GM/MS, de 28 de dezembro de 2016</p></td><td><p></p></td><td><p>Portaria nº 2.577/GM/MS, de 05 de Outubro de 2017</p></td><td><p>R$ 263.028,00</p></td></tr></table>
+| CNES | Tipo | IBGE | UF | MUNICÍPIO | Gestão do recurso | CRU | Fundo para repasse | Portaria de Habilitação em custeio | Portaria de Incremento | Portaria de Qualificação | Valor anual a ser Restabelecido |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 7705334 | USB | 310710 | MG | Boa Esperança | SES | Varginha (Macro Sul) | Estadual | Portaria nº 3.147/GM/MS, de 28 de dezembro de 2016 |  | Portaria nº 2.577/GM/MS, de 05 de Outubro de 2017 | R$ 263.028,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

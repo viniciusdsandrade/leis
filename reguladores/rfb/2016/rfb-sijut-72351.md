@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72351/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72351/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72351"
-sha256_texto: "88cfa09a1690e912cafed434a54cbd0325ea23f8ba95538906b7b90928ae5f05"
+sha256_texto: "f0b73bee40913f8dc46d39df5e12b7e1cdf09dc4634b7e5a4b8d21b98537eace"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 9, de 17 de março de 2016
@@ -25,7 +25,10 @@ O Delegado da Receita Federal do Brasil em Goiânia - GO, exercendo a atribuiç�
 
 **Art. 1º** Inscrito no Registro Especial, sob o nº GP-01201/286, o estabelecimento identificado abaixo, por realizar operações com papel destinado à impressão de livros, jornais e periódicos, na atividade de gráfica (GP), enquadrando-o no art. 1º, §1º, inciso V, da mencionada Instrução Normativa.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Estabelecimento:</p>  		</td>  		<td>  			<p>  UNIVERSIDADE  			FEDERAL DE GOIÁS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p> 01.567.601/0001-43</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Endereço:</p>  		</td>  		<td>  			<p> Rua  			Esperança, S/N, Campus Samambaia, Goiânia-GO, CEP  			74690-900</p>  		</td>  	</tr>  </table>
+| Estabelecimento: | UNIVERSIDADE FEDERAL DE GOIÁS |
+| --- | --- |
+| CNPJ nº: | 01.567.601/0001-43 |
+| Endereço: | Rua Esperança, S/N, Campus Samambaia, Goiânia-GO, CEP 74690-900 |
 
 **Art. 2º** A pessoa jurídica fica obrigada a entregar a Declaração Especial de Informações Relativas ao Controle do Papel Imune (DIF - Papel Imune), instituída pelo art. 10 da já mencionada Instrução Normativa, nos prazos de que trata a legislação específica.
 

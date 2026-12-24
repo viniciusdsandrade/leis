@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55194/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55194/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55194"
-sha256_texto: "b3d92e965e6544de8e27268b55ea7888efb0bdf8517db0c2898d071a1c048c36"
+sha256_texto: "75c81a04c50125dd5be927770c351afd1b32e4e596203dcaf06bfb9550b3df43"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 27, de 15 de agosto de 2014
@@ -25,7 +25,9 @@ Pelo presente ATO DECLARATÓRIO EXECUTIVO, A Delegada Substituta da Receita Fede
 
 **Art. 1º.** INAPTA a inscrição no CNPJ – Cadastro Nacional da Pessoa Jurídica, por motivo de não ter sido localizada no endereço constante no CNPJ, o contribuinte abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.889.906/0001-22</p>  		</td>  		<td>  			<p>NASCENTE  			CONSULTORIA E CONSTRUÇÕES LTDA</p>  		</td>  		<td>  			<p>10140.721985/2013-92</p>  		</td>  	</tr>  </table>
+| CNPJ | CONTRIBUINTE | PROCESSO ADMINISTRATIVO |
+| --- | --- | --- |
+| 05.889.906/0001-22 | NASCENTE CONSULTORIA E CONSTRUÇÕES LTDA | 10140.721985/2013-92 |
 
 **Art. 2º.** É considerado inidôneo, não produzindo efeitos tributários em favor de terceiro interessado, o documento emitido por pessoa jurídica cuja inscrição no CNPJ tenha sido declarada inapta.
 

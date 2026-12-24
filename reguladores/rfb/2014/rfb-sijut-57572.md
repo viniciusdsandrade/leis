@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57572/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57572/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57572"
-sha256_texto: "756732764987565d1a66cb4a28b0deee889113d316822aef3c97bcf6adb2f260"
+sha256_texto: "7e2ddd398f1343c501930c12d4df976770edddb37fc0c8168d5d1db9c274e9c4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STL nº 22, de 23 de outubro de 2014
@@ -25,7 +25,19 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SETE LAGOAS, no uso das atrib
 
 **Art. 1º** - Co-habilitar a empresa abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura (REIDI), instituído pela Lei nº 11.488, de 15 de junho de 2007, e regulamentado pelo Decreto nº 6.144, de 03 de julho de 2007, consoante o disposto no art. 11 da IN RFB nº 758, de 25 de julho de 2007, publicada no DOU de 27/07/2007, com relação ao projeto aprovado pela Portaria MME nº 63, de 20 de fevereiro de 2014, do Ministério das Minas e Energia, publicada no DOU de 21/02/2014.
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			G.A. ENGENHARIA ELÉTRICA LTDA.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			04.364.015/0001-90.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:  			51.224.07081/73.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NOME  			DO PROJETO: Reforços na Subestação Gaspar 2.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ATO  			AUTORIZATIVO: Resolução Autorizativa ANEEL nº  			3.964, de 12/03/2013.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRA-ESTRUTURA: Energia.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: 01/11/2013 a 12/03/2015.</p>  		</td>  	</tr>  </table>
+EMPRESA: G.A. ENGENHARIA ELÉTRICA LTDA.
+
+CNPJ: 04.364.015/0001-90.
+
+CEI: 51.224.07081/73.
+
+NOME DO PROJETO: Reforços na Subestação Gaspar 2.
+
+ATO AUTORIZATIVO: Resolução Autorizativa ANEEL nº 3.964, de 12/03/2013.
+
+SETOR DE INFRA-ESTRUTURA: Energia.
+
+PRAZO ESTIMADO DE EXECUÇÃO: 01/11/2013 a 12/03/2015.
 
 **Art. 2º** – O beneficio do REIDI poderá ser usufruído nas aquisições e importações realizadas no período de 05 (cinco) anos, contados da data de habilitação da pessoa jurídica titular do projeto de infra-estrutura (Lei nº 11.488/2007, art. 5º).
 

@@ -29,8 +29,44 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional</p></td></tr><tr><td><p>UNIDADE: 53203 - Superintendência do Desenvolvimento do Nordeste</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2029</p></td><td><p>Desenvolvimento Regional e Territorial</p></td><td><p>499.087</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 127</p></td><td><p>2029 20WQ</p></td><td><p>Gestão de Políticas de Desenvolvimento Regional e Ordenamento Territorial</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>499.087</p></td></tr><tr><td><p>04 127</p></td><td><p>2029 20WQ 0020</p></td><td><p>Gestão de Políticas de Desenvolvimento Regional e Ordenamento Territorial - Na Região Nordeste</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>499.087</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>80</p></td><td><p>0</p></td><td><p>250</p></td><td><p>499.087</p></td></tr><tr><td><p>2111</p></td><td><p>Programa de Gestão e Manutenção do Ministério do Desenvolvimento Regional</p></td><td><p>499.088</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 122</p></td><td><p>2111 2000</p></td><td><p>Administração da Unidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>499.088</p></td></tr><tr><td><p>04 122</p></td><td><p>2111 2000 0001</p></td><td><p>Administração da Unidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>499.088</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>499.088</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>998.175</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>998.175</p><p></p></td></tr></table>
+| ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 53203 - Superintendência do Desenvolvimento do Nordeste |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2029 | Desenvolvimento Regional e Territorial | 499.087 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 127 | 2029 20WQ | Gestão de Políticas de Desenvolvimento Regional e Ordenamento Territorial |  |  |  |  |  |  | 499.087 |
+| 04 127 | 2029 20WQ 0020 | Gestão de Políticas de Desenvolvimento Regional e Ordenamento Territorial - Na Região Nordeste |  |  |  |  |  |  | 499.087 |
+|  |  |  | F | 3 | 2 | 80 | 0 | 250 | 499.087 |
+| 2111 | Programa de Gestão e Manutenção do Ministério do Desenvolvimento Regional | 499.088 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 122 | 2111 2000 | Administração da Unidade |  |  |  |  |  |  | 499.088 |
+| 04 122 | 2111 2000 0001 | Administração da Unidade - Nacional |  |  |  |  |  |  | 499.088 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 250 | 499.088 |
+| TOTAL - FISCAL | 998.175 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 998.175 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional</p></td></tr><tr><td><p>UNIDADE: 53203 - Superintendência do Desenvolvimento do Nordeste</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2029</p></td><td><p>Desenvolvimento Regional e Territorial</p></td><td><p>499.087</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 127</p></td><td><p>2029 20WQ</p></td><td><p>Gestão de Políticas de Desenvolvimento Regional e Ordenamento Territorial</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>499.087</p></td></tr><tr><td><p>04 127</p></td><td><p>2029 20WQ 0020</p></td><td><p>Gestão de Políticas de Desenvolvimento Regional e Ordenamento Territorial - Na Região Nordeste</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>499.087</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>80</p></td><td><p>0</p></td><td><p>280</p></td><td><p>499.087</p></td></tr><tr><td><p>2111</p></td><td><p>Programa de Gestão e Manutenção do Ministério do Desenvolvimento Regional</p></td><td><p>499.088</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 122</p></td><td><p>2111 2000</p></td><td><p>Administração da Unidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>499.088</p></td></tr><tr><td><p>04 122</p></td><td><p>2111 2000 0001</p></td><td><p>Administração da Unidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>499.088</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>280</p></td><td><p>499.088</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>998.175</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>998.175</p></td></tr></table>
+| ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 53203 - Superintendência do Desenvolvimento do Nordeste |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2029 | Desenvolvimento Regional e Territorial | 499.087 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 127 | 2029 20WQ | Gestão de Políticas de Desenvolvimento Regional e Ordenamento Territorial |  |  |  |  |  |  | 499.087 |
+| 04 127 | 2029 20WQ 0020 | Gestão de Políticas de Desenvolvimento Regional e Ordenamento Territorial - Na Região Nordeste |  |  |  |  |  |  | 499.087 |
+|  |  |  | F | 3 | 2 | 80 | 0 | 280 | 499.087 |
+| 2111 | Programa de Gestão e Manutenção do Ministério do Desenvolvimento Regional | 499.088 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 122 | 2111 2000 | Administração da Unidade |  |  |  |  |  |  | 499.088 |
+| 04 122 | 2111 2000 0001 | Administração da Unidade - Nacional |  |  |  |  |  |  | 499.088 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 280 | 499.088 |
+| TOTAL - FISCAL | 998.175 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 998.175 |  |  |  |  |  |  |  |  |

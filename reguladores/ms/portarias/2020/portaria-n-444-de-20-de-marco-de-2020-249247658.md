@@ -49,4 +49,14 @@ LUIZ HENRIQUE MANDETTA
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser passado mensalmente</p></td></tr><tr><td><p>CE</p></td><td><p>Fortaleza</p></td><td><p>Centro Educacional São Miguel - CESM</p></td><td><p>Municipal</p></td><td><p>111</p></td><td><p>R$ 10.695,00</p></td><td><p>R$ 81.282,00</p></td></tr><tr><td></td><td></td><td><p>Centro Educacional São Francisco - CESF</p></td><td></td><td><p>116</p></td><td><p>R$ 10.695,00</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro Socioeducativo Passaré - CSP</p></td><td></td><td><p>114</p></td><td><p>R$ 10.695,00</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro Educacional Dom Bosco - CEDB</p></td><td></td><td><p>85</p></td><td><p>R$ 8.556,00</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro Educacional Patativa do Assaré - CEPA</p></td><td></td><td><p>108</p></td><td><p>R$ 10.695,00</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro Educacional Cardeal Aloísio Lorscheider - CECAl</p></td><td></td><td><p>80</p></td><td><p>R$ 8.556,00</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro Educacional Aldaci Barbosa Mota - CEABM</p></td><td></td><td><p>38</p></td><td><p>R$ 7.486,50</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro de Semiliberdade Mártir Francisca - CSMF</p></td><td></td><td><p>24</p></td><td><p>R$ 3.208,50</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro Socioeducativo do Canindezinho</p></td><td></td><td><p>107</p></td><td><p>R$ 10.695,00</p></td><td></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser passado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| CE | Fortaleza | Centro Educacional São Miguel - CESM | Municipal | 111 | R$ 10.695,00 | R$ 81.282,00 |
+|  |  | Centro Educacional São Francisco - CESF |  | 116 | R$ 10.695,00 |  |
+|  |  | Centro Socioeducativo Passaré - CSP |  | 114 | R$ 10.695,00 |  |
+|  |  | Centro Educacional Dom Bosco - CEDB |  | 85 | R$ 8.556,00 |  |
+|  |  | Centro Educacional Patativa do Assaré - CEPA |  | 108 | R$ 10.695,00 |  |
+|  |  | Centro Educacional Cardeal Aloísio Lorscheider - CECAl |  | 80 | R$ 8.556,00 |  |
+|  |  | Centro Educacional Aldaci Barbosa Mota - CEABM |  | 38 | R$ 7.486,50 |  |
+|  |  | Centro de Semiliberdade Mártir Francisca - CSMF |  | 24 | R$ 3.208,50 |  |
+|  |  | Centro Socioeducativo do Canindezinho |  | 107 | R$ 10.695,00 |  |

@@ -39,7 +39,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 05 SP 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Irmandade da Santa Casa de Misericórdia de São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 62.779.145/0001-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2688689</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Dr. Cesário Mota Júnior, nº 112, Bairro: Vila Buarque, São Paulo/SP, CEP: 01.221-020.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 05 SP 11
+
+I - Denominação: Irmandade da Santa Casa de Misericórdia de São Paulo
+
+II - CNPJ: 62.779.145/0001-90
+
+III - CNES: 2688689
+
+IV - Endereço: Rua Dr. Cesário Mota Júnior, nº 112, Bairro: Vila Buarque, São Paulo/SP, CEP: 01.221-020.
 
 **Art. 2°** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos.
 

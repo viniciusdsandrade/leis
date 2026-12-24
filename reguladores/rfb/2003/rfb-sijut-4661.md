@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4661/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4661/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4661"
-sha256_texto: "bb4daceeb6ae71435d7eaccc66add29858f202a82de2942f45ac4b7a0553b834"
+sha256_texto: "d73f6553247f3a3de624c348b8ac5104cc4c71c886c7380b0c9e7e15481e1193"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 41, de 15 de agosto de 2003
@@ -39,4 +39,7 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL EMPRESA FABRICANTE MARCA COMERCIAL VIGÊNCIA III-R AMERICAN VIRGINIA IND., COM., IMP. E EXP. DE TABACOS LTDA MS - BOX, 83mm 03/07/2003 IV-M AMERICAN VIRGINIA IND., COM., IMP. E EXP. DE TABACOS LTDA MS - MAÇO, 100 mm 03/07/2003
 
-<table>   <tbody><tr>    <td>    <p>CLASSE FISCAL</p>    </td>    <td>    <p>EMPRESA FABRICANTE</p>    </td>     <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>VIGÊNCIA</p>    </td>    </tr>   <tr>     <td>    <p>III-R</p>    </td>    <td>    <p>AMERICAN VIRGINIA    IND., COM.,</p>    <p>IMP. E EXP. DE TABACOS    LTDA</p>    </td>     <td>    <p>MS - BOX, 83mm</p>    </td>    <td>    <p>03/07/2003</p>    </td>    </tr>   <tr>     <td>    <p>IV-M</p>    </td>    <td>    <p>AMERICAN VIRGINIA    IND., COM.,</p>    <p>IMP. E EXP. DE TABACOS    LTDA</p>    </td>     <td>    <p>MS - MAÇO, 100 mm</p>    </td>    <td>    <p>03/07/2003</p>    </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | EMPRESA FABRICANTE | MARCA COMERCIAL | VIGÊNCIA |
+| --- | --- | --- | --- |
+| III-R | AMERICAN VIRGINIA IND., COM.,<br>IMP. E EXP. DE TABACOS LTDA | MS - BOX, 83mm | 03/07/2003 |
+| IV-M | AMERICAN VIRGINIA IND., COM.,<br>IMP. E EXP. DE TABACOS LTDA | MS - MAÇO, 100 mm | 03/07/2003 |

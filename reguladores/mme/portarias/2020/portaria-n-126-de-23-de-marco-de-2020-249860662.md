@@ -133,4 +133,21 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Agenor Cunha Pavan</p></td><td><p>CPF: 041.561.798-77</p></td></tr><tr><td><p>Representante legal: Elias Eduardo Rosa Georges</p></td><td><p>CPF: 148.332.328-55</p></td></tr><tr><td><p>Responsável técnico: Elke Meirelles</p></td><td><p>CPF: 093.638.188-45</p></td></tr><tr><td><p>Contador: Hernani Carlos Euzébio</p></td><td><p>CPF: 272.730.928-78</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>277.458.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>43.016.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>320.474.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>273.637.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>41.618.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>315.255.000,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de dezembro de 2019 a 1º de novembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Agenor Cunha Pavan | CPF: 041.561.798-77 |
+| Representante legal: Elias Eduardo Rosa Georges | CPF: 148.332.328-55 |
+| Responsável técnico: Elke Meirelles | CPF: 093.638.188-45 |
+| Contador: Hernani Carlos Euzébio | CPF: 272.730.928-78 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 277.458.000,00 |
+| Serviços | 43.016.000,00 |
+| Outros | 0,00 |
+| Total (1) | 320.474.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 273.637.000,00 |
+| Serviços | 41.618.000,00 |
+| Outros | 0,00 |
+| Total (2) | 315.255.000,00 |
+| Período de execução do projeto: De 1º de dezembro de 2019 a 1º de novembro de 2022. |  |

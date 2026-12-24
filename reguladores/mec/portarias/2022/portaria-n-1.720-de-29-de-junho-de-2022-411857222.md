@@ -27,7 +27,13 @@ CENTRO DE CIÊNCIAS EXATAS E TECNOLÓGICAS (CCET)
 
 Área 08 - Matemática: Educação Matemática
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Inscrição</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nome</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nota Final</strong></p></td>      <td rowspan="1" colspan="3"><p><strong>Candidatos Aprovados para a(s) Vagas</strong></p></td>      <td rowspan="1" colspan="3"><p><strong>Cadastro de Reserva</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Geral</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Pessoa com Deficiência</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Negros</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Geral</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Pessoa com Deficiência</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Negros</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3842</p></td>      <td rowspan="1" colspan="1"><p>Lahis Braga Souza</p></td>      <td rowspan="1" colspan="1"><p>13,52</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3943</p></td>      <td rowspan="1" colspan="1"><p>Osmar Pedrochi Junior</p></td>      <td rowspan="1" colspan="1"><p>12,34</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Inscrição</strong></td><td><strong>Nome</strong></td><td><strong>Nota Final</strong></td><td colspan="3"><strong>Candidatos Aprovados para a(s) Vagas</strong></td><td colspan="3"><strong>Cadastro de Reserva</strong></td></tr>
+<tr><td></td><td></td><td></td><td><strong>Geral</strong></td><td><strong>Pessoa com Deficiência</strong></td><td><strong>Negros</strong></td><td><strong>Geral</strong></td><td><strong>Pessoa com Deficiência</strong></td><td><strong>Negros</strong></td></tr>
+<tr><td>3842</td><td>Lahis Braga Souza</td><td>13,52</td><td>1º</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3943</td><td>Osmar Pedrochi Junior</td><td>12,34</td><td></td><td></td><td></td><td>1º</td><td></td><td></td></tr>
+</table>
 
 **Art. 2º** Esta portaria entra em vigor na data de publicação no Diário Oficial da União (DOU).
 

@@ -23,11 +23,22 @@ O SECRETÁRIO DE ORÇAMENTO FEDERAL, no uso das atribuições estabelecidas no i
 
 **Art. 1º** Incluir, no Anexo da Portaria SOF/ME nº 5.118, de 4 de maio de 2021, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3.3.9.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outorga de Loteria de Apostas de Quota Fixa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.3.1.10.0.0</p></td>      <td rowspan="1" colspan="1"><p>Prêmios Prescritos de Loteria de Apostas de Quota Fixa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.2.1.08.0.0</p></td>      <td rowspan="1" colspan="1"><p>Taxa de Fiscalização Devida pela Exploração Comercial de Loteria de Apostas de Quota Fixa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.2.1.09.0.0</p></td>      <td rowspan="1" colspan="1"><p>Taxa de Autorização para a Distribuição Gratuita de Prêmios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3.3.9.02.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outorga de Loteria Instantânea Exclusiva - LOTEX</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 1.3.3.9.01.0.0 | Outorga de Loteria de Apostas de Quota Fixa |
+| 1.9.3.1.10.0.0 | Prêmios Prescritos de Loteria de Apostas de Quota Fixa |
+| 1.1.2.1.08.0.0 | Taxa de Fiscalização Devida pela Exploração Comercial de Loteria de Apostas de Quota Fixa |
+| 1.1.2.1.09.0.0 | Taxa de Autorização para a Distribuição Gratuita de Prêmios |
+| 1.3.3.9.02.0.0 | Outorga de Loteria Instantânea Exclusiva - LOTEX |
 
 **Art. 2º** Incluir, na alínea "a" do Anexo II da Portaria SOF/ME nº 14.956, de 21 de dezembro de 2021, as seguintes Fontes/Destinações de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>182</p></td>      <td rowspan="1" colspan="1"><p>Fundo Nacional para Calamidades Públicas, Proteção e Defesa Civil (Funcap)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>183</p></td>      <td rowspan="1" colspan="1"><p>Sistema Integrado de Monitoramento de Fronteiras (Sisfron)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>184</p></td>      <td rowspan="1" colspan="1"><p>Prevenção, Controle e Mitigação de Danos Sociais Advindos da Prática de Jogos, nas Áreas de Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>289</p></td>      <td rowspan="1" colspan="1"><p>Transferência para as Secretarias de Esporte, ou Órgãos Equivalentes, dos Estados e do Distrito Federal</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 182 | Fundo Nacional para Calamidades Públicas, Proteção e Defesa Civil (Funcap) |
+| 183 | Sistema Integrado de Monitoramento de Fronteiras (Sisfron) |
+| 184 | Prevenção, Controle e Mitigação de Danos Sociais Advindos da Prática de Jogos, nas Áreas de Saúde |
+| 289 | Transferência para as Secretarias de Esporte, ou Órgãos Equivalentes, dos Estados e do Distrito Federal |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação, aplicando os seus efeitos retroativos a 1º de janeiro de 2024.
 

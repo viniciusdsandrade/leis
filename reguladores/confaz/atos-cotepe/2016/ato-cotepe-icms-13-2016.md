@@ -27,7 +27,9 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ - Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>IPE INFORMÁTICA LTDA</p> </td> <td> <p>04.263.321/0001-30</p> </td> <td> <p>Curitiba – PR</p> </td> <td> <p>AM, AP, MS, MT, PB, PR, RO, RR e SC</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 55 | IPE INFORMÁTICA LTDA | 04.263.321/0001-30 | Curitiba – PR | AM, AP, MS, MT, PB, PR, RO, RR e SC |
 
 ”.
 

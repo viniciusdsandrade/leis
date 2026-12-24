@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53400/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53400/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53400"
-sha256_texto: "506497f476afbff4d2e7ae6b982441cde45bc1d69439d4cd2f4c04ebbd661ad1"
+sha256_texto: "58322ff576a16197fb59bb73adca043a2a29cb0fc2b3d80e06e6dd269e0230be"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 28, de 11 de junho de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão das empresas abaixo relacionadas, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>32.627.366/0001-81</p>  		</td>  		<td>  			<p>DINÂMICA  			SERVIÇOS E EMPREENDIMENTOS LTDA</p>  		</td>  		<td>  			<p>10580.721475/2014-17</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.589.482/0001-80</p>  		</td>  		<td>  			<p>ESPUMACAR  			DA BAHIA INDÚSTRIA E COMÉRCIO LTDA</p>  		</td>  		<td>  			<p>10580.722683/2014-33</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 32.627.366/0001-81 | DINÂMICA SERVIÇOS E EMPREENDIMENTOS LTDA | 10580.721475/2014-17 |
+| 05.589.482/0001-80 | ESPUMACAR DA BAHIA INDÚSTRIA E COMÉRCIO LTDA | 10580.722683/2014-33 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

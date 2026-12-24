@@ -33,7 +33,7 @@ Considerando a Nota Técnica nº 54/2024 - CGSNT/DAET/SAES/MS, constante no NUP/
 
 **Art. 1º** Fica substituído o responsável técnico da equipe de transplante autorizada pelo art. 10 da Portaria SAES/MS nº 499, de 19 de junho de 2023, publicada no Diário Oficial da União nº 116, de 21 de junho de 2023, seção 1, página 6, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Paulo Ricardo de Oliveira, oftalmologista, CRM 1529-GO.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Paulo Ricardo de Oliveira, oftalmologista, CRM 1529-GO.
 
 **Parágrafo único.** Rodrigo Salustiano Correa e Silva, oftalmologista, CRM 9449-GO, será excluído da referida equipe de transplante.
 

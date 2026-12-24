@@ -39,4 +39,31 @@ EDUARDO AZEVEDO RODRIGUES
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>MINISTÉRIO DE MINAS E ENERGIA</p></td></tr><tr><td><p>INFORMAÇÕES DO PROJETO DE ENQUADRAMENTO NO REIDI - REGIME ESPECIAL DE INCENTIVOS PARA O DESENVOLVIMENTO DA INFRAESTRUTURA</p></td></tr><tr><td><p>PESSOA JURÍDICA TITULAR DO PROJETO</p></td></tr><tr><td><p>01 - Nome Empresarial</p></td></tr><tr><td><p>Paranaíba Transmissora de Energia S.A.</p></td></tr><tr><td><p>02 - CNPJ</p></td><td><p>03 - Telefone</p></td></tr><tr><td><p>17.553.029/0001-01</p></td><td><p>(21) 3513-4755</p></td></tr><tr><td><p>04 - DADOS DO PROJETO</p></td></tr><tr><td><p>Nome do Projeto</p></td><td><p>Reforço na Subestação de Barreiras II (Resolução Autorizativa ANEEL nº 6.846, de 30 de janeiro de 2018).</p></td></tr><tr><td><p>Descrição do Projeto</p></td><td><p>Reforços em Instalação de Transmissão de Energia Elétrica relativos a Subestação de Barreiras II, compreendendo:</p><p>I - complementação do módulo geral da Subestação Barreiras II com um módulo de infraestrutura para instalação de um banco de reatores de barra 500 kV;</p></td></tr><tr><td></td><td><p>II - instalação de um banco de reatores de barra 500 kV, 3x50 Mvar; e</p><p>III - conexão do reator de barra RTB8 500 kV.</p></td></tr><tr><td><p>Período de Execução</p></td><td><p>De 07/02/2018 a 07/06/2019.</p></td></tr><tr><td><p>Localidade do Projeto [Município(s)/UF(s)]</p></td><td><p>Município de Barreiras, Estado da Bahia.</p></td></tr><tr><td><p>05 - REPRESENTANTES, RESPONSÁVEL TÉCNICO E CONTADOR DA PESSOA JURÍDICA</p></td></tr><tr><td><p>Nome: Xiaochun Wang.</p></td><td><p>CPF: 062.517.877-75.</p></td></tr><tr><td><p>Nome: João Batista Guimarães Ferreira da Silva.</p></td><td><p>CPF: 176.401.216-04.</p></td></tr><tr><td><p>Nome: Ronaldo Borges Andrade.</p></td><td><p>CPF: 435.567.877-68.</p></td></tr><tr><td><p>06 - ESTIMATIVAS DOS VALORES DOS BENS E SERVIÇOS DO PROJETO COM INCIDÊNCIA DE PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>25.671.040,68.</p></td></tr><tr><td><p>Serviços</p></td><td><p>2.511.902,27.</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>28.182.942,95.</p></td></tr><tr><td><p>07 - ESTIMATIVAS DOS VALORES DOS BENS E SERVIÇOS DO PROJETO SEM INCIDÊNCIA DE PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>23.473.599,60.</p></td></tr><tr><td><p>Serviços</p></td><td><p>2.296.883,43.</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>25.770.483,03.</p></td></tr></table>
+| MINISTÉRIO DE MINAS E ENERGIA |  |
+| --- | --- |
+| INFORMAÇÕES DO PROJETO DE ENQUADRAMENTO NO REIDI - REGIME ESPECIAL DE INCENTIVOS PARA O DESENVOLVIMENTO DA INFRAESTRUTURA |  |
+| PESSOA JURÍDICA TITULAR DO PROJETO |  |
+| 01 - Nome Empresarial |  |
+| Paranaíba Transmissora de Energia S.A. |  |
+| 02 - CNPJ | 03 - Telefone |
+| 17.553.029/0001-01 | (21) 3513-4755 |
+| 04 - DADOS DO PROJETO |  |
+| Nome do Projeto | Reforço na Subestação de Barreiras II (Resolução Autorizativa ANEEL nº 6.846, de 30 de janeiro de 2018). |
+| Descrição do Projeto | Reforços em Instalação de Transmissão de Energia Elétrica relativos a Subestação de Barreiras II, compreendendo:<br>I - complementação do módulo geral da Subestação Barreiras II com um módulo de infraestrutura para instalação de um banco de reatores de barra 500 kV; |
+|  | II - instalação de um banco de reatores de barra 500 kV, 3x50 Mvar; e<br>III - conexão do reator de barra RTB8 500 kV. |
+| Período de Execução | De 07/02/2018 a 07/06/2019. |
+| Localidade do Projeto [Município(s)/UF(s)] | Município de Barreiras, Estado da Bahia. |
+| 05 - REPRESENTANTES, RESPONSÁVEL TÉCNICO E CONTADOR DA PESSOA JURÍDICA |  |
+| Nome: Xiaochun Wang. | CPF: 062.517.877-75. |
+| Nome: João Batista Guimarães Ferreira da Silva. | CPF: 176.401.216-04. |
+| Nome: Ronaldo Borges Andrade. | CPF: 435.567.877-68. |
+| 06 - ESTIMATIVAS DOS VALORES DOS BENS E SERVIÇOS DO PROJETO COM INCIDÊNCIA DE PIS/PASEP E COFINS (R$) |  |
+| Bens | 25.671.040,68. |
+| Serviços | 2.511.902,27. |
+| Outros | 0,00 |
+| Total (1) | 28.182.942,95. |
+| 07 - ESTIMATIVAS DOS VALORES DOS BENS E SERVIÇOS DO PROJETO SEM INCIDÊNCIA DE PIS/PASEP E COFINS (R$) |  |
+| Bens | 23.473.599,60. |
+| Serviços | 2.296.883,43. |
+| Outros | 0,00. |
+| Total (2) | 25.770.483,03. |

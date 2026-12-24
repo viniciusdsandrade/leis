@@ -37,10 +37,16 @@ MARCELO AUGUSTO XAVIER DA SILVA
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Regional do Juruá</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.1</p></td>     </tr>    </tbody>   </table>
+| Regional do Juruá | 1 | Coordenador | DAS 101.3 |
+| --- | --- | --- | --- |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 2 | Chefe | FCPE 101.1 |
+| Serviço | 1 | Chefe | DAS 101.1 |
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO TÉCNICA LOCAL</p></td>      <td rowspan="1" colspan="1"><p>121</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO TÉCNICA LOCAL</p></td>      <td rowspan="1" colspan="1"><p>119</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.1</p></td>     </tr>    </tbody>   </table>
+| COORDENAÇÃO TÉCNICA LOCAL | 121 | Chefe | DAS 101.1 |
+| --- | --- | --- | --- |
+| COORDENAÇÃO TÉCNICA LOCAL | 119 | Chefe | FCPE 101.1 |
 
 ........................................................................................................................." (NR)

@@ -43,7 +43,15 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 12 PE 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospitais Associados de Pernambuco LTDA - Hospital Santa Joana Recife</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 10.839.561/0001-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2517132</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Joaquim Nabuco, nº 200, Bairro: Graças, Recife/PE, CEP: 52.011-005.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 12 PE 10
+
+I - denominação: Hospitais Associados de Pernambuco LTDA - Hospital Santa Joana Recife
+
+II - CNPJ: 10.839.561/0001-32
+
+III - CNES: 2517132
+
+IV - endereço: Rua Joaquim Nabuco, nº 200, Bairro: Graças, Recife/PE, CEP: 52.011-005.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico e alogênico aparentado à equipe de saúde a seguir identificada:
 
@@ -53,7 +61,11 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 12 PE 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Erika Oliveira de Miranda Coelho, hematologista e hemoterapeuta, CRM 9500 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Rosa Arcuri Vasconcelos, hematologista e hemoterapeuta, CRM 5059 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 12 PE 06
+
+I - responsável técnico: Erika Oliveira de Miranda Coelho, hematologista e hemoterapeuta, CRM 9500 - PE;
+
+II - membro: Rosa Arcuri Vasconcelos, hematologista e hemoterapeuta, CRM 5059 - PE.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

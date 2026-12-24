@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49284/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49284/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49284"
-sha256_texto: "365e2a6a5cab39c2fd6b591f76349bcddb63a70be6f8c4d8f6881fe599e2f580"
+sha256_texto: "b40821bd83a74e732efe609da23b50b7af0f8858b11c3778a77145adb7dc6752"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 8, de 17 de janeiro de 2014
@@ -45,4 +45,10 @@ ANEXO ÚNICO
 
 (Enquadramento de Bebidas para efeito de cálculo e pagamento do IPI)
 
-<table>   <tr>    <td colspan="5">    <p>CNPJ: 83.270.363/0001-74    (BITTER AGUIA LTDA - EPP) (PJ39) </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>83.270.363/0001-74 </p>    </td>    <td>    <p>BITTER GRAND'ÁGUIA (APERITIVOS    E AMARGOS)</p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>83.270.363/0001-74 </p>    </td>    <td>    <p>BITTER GRAND'ÁGUIA (APERITIVOS    E AMARGOS)</p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>83.270.363/0001-74 </p>    </td>    <td>    <p>BITTER GRAND'ÁGUIA (APERITIVOS    E AMARGOS)</p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 83.270.363/0001-74 (BITTER AGUIA LTDA - EPP) (PJ39)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>83.270.363/0001-74</td><td>BITTER GRAND'ÁGUIA (APERITIVOS E AMARGOS)</td><td>De 671ml até 1000ml</td><td>2208.90.00</td><td>M</td></tr>
+<tr><td>83.270.363/0001-74</td><td>BITTER GRAND'ÁGUIA (APERITIVOS E AMARGOS)</td><td>De 181ml até 375ml</td><td>2208.90.00</td><td>M</td></tr>
+<tr><td>83.270.363/0001-74</td><td>BITTER GRAND'ÁGUIA (APERITIVOS E AMARGOS)</td><td>Até 180ml</td><td>2208.90.00</td><td>J</td></tr>
+</table>

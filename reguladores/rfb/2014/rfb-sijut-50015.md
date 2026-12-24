@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50015/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50015/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50015"
-sha256_texto: "26f5be0fa2d84000b987ddbea7a8941416fa7b3e77133a7da95c796b7ed29a41"
+sha256_texto: "193b446d243947e242b00ab85ee6b63c9f6cbcec7183430df05d9de69cc8fd70"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 27, de 12 de fevereiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>FIELDER ASSESSORIA    EMPRESARIAL LTDA.</p>    </td>    <td>    <p>00.599.435/0001-02 </p>    </td>    <td>    <p>19515.721675/2013-47 </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| FIELDER ASSESSORIA EMPRESARIAL LTDA. | 00.599.435/0001-02 | 19515.721675/2013-47 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011.
 

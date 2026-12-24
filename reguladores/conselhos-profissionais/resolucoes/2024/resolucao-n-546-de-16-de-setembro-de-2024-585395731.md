@@ -101,7 +101,17 @@ I - parcelada até o número máximo de 24 (vinte e quatro) parcelas mensais e s
 
 II - reduzidos progressivamente os encargos moratórios de acordo com o número de parcelas na seguinte proporção:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Quantidade de Parcelas</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Desconto Multa</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Desconto Juros</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÚNICA</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 a 3</p></td>      <td rowspan="1" colspan="1"><p>90%</p></td>      <td rowspan="1" colspan="1"><p>90%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4 a 6</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7 a 9</p></td>      <td rowspan="1" colspan="1"><p>70%</p></td>      <td rowspan="1" colspan="1"><p>70%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10 a 12</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13 a 15</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16 a 18</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19 a 22</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23 a 24</p></td>      <td rowspan="1" colspan="1"><p>10%</p></td>      <td rowspan="1" colspan="1"><p>10%</p></td>     </tr>    </tbody>   </table>
+| **Quantidade de Parcelas** | **Desconto Multa** | **Desconto Juros** |
+| --- | --- | --- |
+| ÚNICA | 100% | 100% |
+| 2 a 3 | 90% | 90% |
+| 4 a 6 | 80% | 80% |
+| 7 a 9 | 70% | 70% |
+| 10 a 12 | 60% | 60% |
+| 13 a 15 | 50% | 50% |
+| 16 a 18 | 40% | 40% |
+| 19 a 22 | 20% | 20% |
+| 23 a 24 | 10% | 10% |
 
 **§ 1º** - A totalização de que trata o caput deste artigo abrangerá todos os débitos descritos no art. 1º desta Resolução existentes em nome do Profissional de Educação Física e/ou da Pessoa Jurídica, observado o disposto no parágrafo 1º do art. 1º deste normativo.
 
@@ -131,21 +141,45 @@ O Conselho Regional de Educação Física da \_\_\_ Região - CREF \_\_\_\_\_, d
 
 CLÁUSULA PRIMEIRA - O(A) CONFITENTE, acima identificado, sem ânimo de novação, reconhece e confessa que deve ao CONFICTO, em decorrência dos débitos referentes às anuidades dos exercícios \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ (indicar os exercícios) e/ou multas \_\_\_\_\_\_\_\_\_\_\_\_\_\_, que perfazem o montante de R$ \_\_\_\_\_\_\_\_ (valor por extenso), nela incluídos atualização monetária, juros e multas, com a seguinte discriminação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem / Natureza da Dívida</p></td>      <td rowspan="1" colspan="1"><p>Valor Originário R$</p></td>      <td rowspan="1" colspan="1"><p>Multa</p></td>      <td rowspan="1" colspan="1"><p>Juros</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anuidade ano ____</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa por Infração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa de Eleição</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Origem / Natureza da Dívida | Valor Originário R$ | Multa | Juros | Total |
+| --- | --- | --- | --- | --- |
+| Anuidade ano \_\_\_\_ |  |  |  |  |
+| Multa por Infração |  |  |  |  |
+| Multa de Eleição |  |  |  |  |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem / Natureza da</p><p>Dívida</p></td>      <td rowspan="1" colspan="1"><p>Valor Originário R$</p></td>      <td rowspan="1" colspan="1"><p>Multa</p></td>      <td rowspan="1" colspan="1"><p>Juros</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anuidade ano ____</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa por Infração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa de Eleição</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Origem / Natureza da<br>Dívida | Valor Originário R$ | Multa | Juros | Total |
+| --- | --- | --- | --- | --- |
+| Anuidade ano \_\_\_\_ |  |  |  |  |
+| Multa por Infração |  |  |  |  |
+| Multa de Eleição |  |  |  |  |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem / Natureza da Dívida</p></td>      <td rowspan="1" colspan="1"><p>Valor Originário R$</p></td>      <td rowspan="1" colspan="1"><p>Multa</p></td>      <td rowspan="1" colspan="1"><p>Juros</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anuidade ano ____</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa por Infração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa de Eleição</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Origem / Natureza da Dívida | Valor Originário R$ | Multa | Juros | Total |
+| --- | --- | --- | --- | --- |
+| Anuidade ano \_\_\_\_ |  |  |  |  |
+| Multa por Infração |  |  |  |  |
+| Multa de Eleição |  |  |  |  |
 
 **Parágrafo único** - O(A) CONFITENTE reconhece, ainda, a certeza, liquidez e exigibilidade dos débitos descrito nesta cláusula, tendo inclusive promovido a conferência do respectivo cálculo.
 
 CLÁUSULA SEGUNDA - Para efeito da presente NEGOCIAÇÃO ficam excluídos, total ou parcialmente (informar), em conformidade com o art. 9° da Resolução CONFEF nº 546/2024, os juros e as multas do montante acima apurado, pelo que a dívida, para fins de negociação, fica totalizada e discriminada nos termos do quadro seguinte:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem / Natureza da Dívida</p></td>      <td rowspan="1" colspan="1"><p>Valor Originário R$</p></td>      <td rowspan="1" colspan="1"><p>Multa</p></td>      <td rowspan="1" colspan="1"><p>Juros</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anuidade ano ____</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa por Infração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa de Eleição</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Origem / Natureza da Dívida | Valor Originário R$ | Multa | Juros | Total |
+| --- | --- | --- | --- | --- |
+| Anuidade ano \_\_\_\_ |  |  |  |  |
+| Multa por Infração |  |  |  |  |
+| Multa de Eleição |  |  |  |  |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem / Natureza da Dívida</p></td>      <td rowspan="1" colspan="1"><p>Valor Originário R$</p></td>      <td rowspan="1" colspan="1"><p>Multa</p></td>      <td rowspan="1" colspan="1"><p>Juros</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anuidade ano ____</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa por Infração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa de Eleição</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Origem / Natureza da Dívida | Valor Originário R$ | Multa | Juros | Total |
+| --- | --- | --- | --- | --- |
+| Anuidade ano \_\_\_\_ |  |  |  |  |
+| Multa por Infração |  |  |  |  |
+| Multa de Eleição |  |  |  |  |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem / Natureza da Dívida</p></td>      <td rowspan="1" colspan="1"><p>Valor Originário R$</p></td>      <td rowspan="1" colspan="1"><p>Multa</p></td>      <td rowspan="1" colspan="1"><p>Juros</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anuidade ano ____</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa por Infração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multa de Eleição</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Origem / Natureza da Dívida | Valor Originário R$ | Multa | Juros | Total |
+| --- | --- | --- | --- | --- |
+| Anuidade ano \_\_\_\_ |  |  |  |  |
+| Multa por Infração |  |  |  |  |
+| Multa de Eleição |  |  |  |  |
 
 **Parágrafo único** - Tendo em vista o disposto nesta cláusula, a dívida total negociada é estipulada em R$ \_\_\_\_\_\_\_\_\_\_ (valor por extenso).
 

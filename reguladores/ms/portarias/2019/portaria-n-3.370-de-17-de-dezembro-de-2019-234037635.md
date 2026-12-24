@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR (R$) ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>BRASÍLIA</p></td><td><p>HRSAM HOSPITAL REGIONAL DE SAMAMBAIA</p></td><td><p>2672197</p></td><td><p>ESTADUAL</p></td><td><p>100271</p></td><td><p>UTI ADULTO TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>20</p></td><td><p>20</p></td><td><p>5.256.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR (R$) ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530000 | BRASÍLIA | HRSAM HOSPITAL REGIONAL DE SAMAMBAIA | 2672197 | ESTADUAL | 100271 | UTI ADULTO TIPO II | 26.01 - UTI II ADULTO | 82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA | 20 | 20 | 5.256.000,00 |

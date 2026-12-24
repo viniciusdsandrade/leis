@@ -27,6 +27,10 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Marcelo Bogo</p></td>      <td rowspan="1" colspan="1"><p>8,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Alexsander Trevisan Pereira</p></td>      <td rowspan="1" colspan="1"><p>7,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Bruno Osmar Gonzatto</p></td>      <td rowspan="1" colspan="1"><p>7,35</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Marcelo Bogo | 8,64 |
+| 2º | Alexsander Trevisan Pereira | 7,80 |
+| 3º | Bruno Osmar Gonzatto | 7,35 |
 
 CARLA CERDOTE DA SILVA

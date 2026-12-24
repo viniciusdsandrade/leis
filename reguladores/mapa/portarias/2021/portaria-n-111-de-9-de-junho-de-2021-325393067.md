@@ -25,6 +25,14 @@ Esta Portaria entra em vigor na data de sua publicação.
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CRMV SECUNDÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAROLINE GONZATTO FRACASSO</p></td>      <td rowspan="1" colspan="1"><p>16633</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>17130</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DÉBORA PEREIRA MARQUES</p></td>      <td rowspan="1" colspan="1"><p>19227</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CRISTIAN ARNT</p></td>      <td rowspan="1" colspan="1"><p>17653</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FELIPE POTRICH</p></td>      <td rowspan="1" colspan="1"><p>18742</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HENRIQUE LITCHINA GONZALEZ</p></td>      <td rowspan="1" colspan="1"><p>9664</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOSÉ HUGO CAMARGO</p></td>      <td rowspan="1" colspan="1"><p>16130</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MANUELA WOLKER MANTA</p></td>      <td rowspan="1" colspan="1"><p>19305</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nome: | CRMV PRIMÁRIO | UF | CRMV SECUNDÁRIO | UF |
+| --- | --- | --- | --- | --- |
+| CAROLINE GONZATTO FRACASSO | 16633 | RS | 17130 | PR |
+| DÉBORA PEREIRA MARQUES | 19227 | RS |  |  |
+| CRISTIAN ARNT | 17653 | RS |  |  |
+| FELIPE POTRICH | 18742 | RS |  |  |
+| HENRIQUE LITCHINA GONZALEZ | 9664 | RS |  |  |
+| JOSÉ HUGO CAMARGO | 16130 | RS |  |  |
+| MANUELA WOLKER MANTA | 19305 | RS |  |  |
 
 Helena Pan Rugeri

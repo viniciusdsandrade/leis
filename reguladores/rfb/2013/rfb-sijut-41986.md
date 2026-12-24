@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41986/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41986/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41986"
-sha256_texto: "2aa09ad6de8e7989ffea3a8cb05899fa83f91ad19941ea3c2120a72f8b0a497a"
+sha256_texto: "f3fd46146bdb3a0c98f789b86bebc618e6cb00289cf08e7e12a19a368d6e61a1"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/URA nº 22, de 29 de abril de 2013
@@ -25,11 +25,15 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º.** INCLUIR no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11075.720536/2013-11</p>    </td>    <td>    <p>ALVARO EDGAR ASTRANA DA COSTA</p>    </td>    <td>    <p>667.429.780-15</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.720536/2013-11 | ALVARO EDGAR ASTRANA DA COSTA | 667.429.780-15 |
 
 **Art.2º.** CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, a seguinte pessoa.
 
-<table>   <tr>    <td>    <p>Nº PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11075.720536/2013-11</p>    </td>    <td>    <p>ALVARO EDGAR ASTRANA DA COSTA</p>    </td>    <td>    <p>667.429.780-15</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.720536/2013-11 | ALVARO EDGAR ASTRANA DA COSTA | 667.429.780-15 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

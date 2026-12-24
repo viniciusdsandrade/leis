@@ -27,11 +27,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica excluído o número de leitos da Unidade de Terapia Intensiva Neonatal - UTIN, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES: 2079860</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>PROPOSTA SAIPS: 13.152</p></td><td><p>Hospital Maternidade Theresa Sacchi de Moura - SMS de Barra Mansa - Barra Mansa/RJ</p></td><td><p></p></td></tr><tr><td><p>26.02</p></td><td><p></p></td><td><p>06</p></td></tr></table>
+| CNES: 2079860 | Hospital | Nº leitos |
+| --- | --- | --- |
+| PROPOSTA SAIPS: 13.152 | Hospital Maternidade Theresa Sacchi de Moura - SMS de Barra Mansa - Barra Mansa/RJ |  |
+| 26.02 |  | 06 |
 
 **Art. 2º** Fica habilitado o número de leitos da Unidade de Terapia Intensiva Neonatal - UTIN do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES: 2079860</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>PROPOSTA SAIPS: 13.152</p></td><td><p>Hospital Maternidade Theresa Sacchi de Moura - SMS de Barra Mansa - Barra Mansa/RJ</p></td><td><p></p></td></tr><tr><td><p>26.10</p></td><td><p></p></td><td><p>06</p></td></tr></table>
+| CNES: 2079860 | Hospital | Nº leitos |
+| --- | --- | --- |
+| PROPOSTA SAIPS: 13.152 | Hospital Maternidade Theresa Sacchi de Moura - SMS de Barra Mansa - Barra Mansa/RJ |  |
+| 26.10 |  | 06 |
 
 **Art. 3º** Fica determinada que as referidas unidades poderão ser submetidas à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título IV da Portaria de Consolidação nº 03/GM/MS de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

@@ -31,7 +31,9 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Princípio Ativo</p> </td> <td> <p>Apresentação</p> </td> <td> <p>NCM Medicamento</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Risdiplam</p> </td> <td> <p>0,75 mg/mL x 80 mL – pó para solução oral</p> </td> <td> <p>3004.90.69</p> </td> </tr></tbody></table>
+| Item | Princípio Ativo | Apresentação | NCM Medicamento |
+| --- | --- | --- | --- |
+| 1 | Risdiplam | 0,75 mg/mL x 80 mL – pó para solução oral | 3004.90.69 |
 
 ”.
 

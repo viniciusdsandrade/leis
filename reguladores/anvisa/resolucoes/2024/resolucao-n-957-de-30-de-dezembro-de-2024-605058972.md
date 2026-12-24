@@ -233,8 +233,35 @@ Substituto
 
 FORMULÁRIO DE SOLICITAÇÃO DE INDICAÇÃO DE MEDICAMENTO DE REFERÊNCIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Empresa Solicitante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Razão Social:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Endereço:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cidade:</p></td>      <td rowspan="1" colspan="1"><p>UF:</p></td>      <td rowspan="1" colspan="2"><p>CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DDD:</p></td>      <td rowspan="1" colspan="2"><p>Telefone:</p></td>      <td rowspan="1" colspan="1"><p>DDD:</p></td>      <td rowspan="1" colspan="1"><p>Fax:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Responsável legal:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Assunto: 1648 - SOLICITAÇÃO DE INDICAÇÃO DE MEDICAMENTO DE REFERÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Empresa Solicitante</td></tr>
+<tr><td colspan="5">Razão Social:</td></tr>
+<tr><td colspan="5">CNPJ:</td></tr>
+<tr><td colspan="5">Endereço:</td></tr>
+<tr><td colspan="2">Cidade:</td><td>UF:</td><td colspan="2">CEP:</td></tr>
+<tr><td>DDD:</td><td colspan="2">Telefone:</td><td>DDD:</td><td>Fax:</td></tr>
+<tr><td colspan="5">Responsável legal:</td></tr>
+<tr><td colspan="5">Assunto: 1648 - SOLICITAÇÃO DE INDICAÇÃO DE MEDICAMENTO DE REFERÊNCIA</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Tipo de Solicitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>para registro/pós registro de Medicamento Similar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>para registro/pós registro de Medicamento Genérico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>para registro/pós registro de medicamento inovador</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Tipo de Solicitação</td></tr>
+<tr><td>( )</td><td>para registro/pós registro de Medicamento Similar</td></tr>
+<tr><td>( )</td><td>para registro/pós registro de Medicamento Genérico</td></tr>
+<tr><td>( )</td><td>para registro/pós registro de medicamento inovador</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Dados do Medicamento Teste:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Insumo Farmacêutico Ativo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Forma Farmacêutica:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Concentração:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Via de administração:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicação:</p></td>     </tr>    </tbody>   </table>
+Dados do Medicamento Teste:
+
+Insumo Farmacêutico Ativo:
+
+Forma Farmacêutica:
+
+Concentração:
+
+Via de administração:
+
+Indicação:

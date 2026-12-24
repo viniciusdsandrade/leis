@@ -25,7 +25,16 @@ O PRESIDENTE DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO (FNDE) no uso da
 
 **Art. 2º** Em cumprimento ao item 6 do Edital nº 02/2021 - CGPLI, o FNDE torna público o resultado final do concurso, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código de inscrição</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0004022021</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0001022021</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0005022021</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0003022021</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0008022021</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0006022021</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0007022021</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0010022021</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>    </tbody>   </table>
+| Código de inscrição | Ordem de Classificação |
+| --- | --- |
+| 0004022021 | 1 |
+| 0001022021 | 2 |
+| 0005022021 | 3 |
+| 0003022021 | 4 |
+| 0008022021 | 5 |
+| 0006022021 | 6 |
+| 0007022021 | 7 |
+| 0010022021 | 8 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

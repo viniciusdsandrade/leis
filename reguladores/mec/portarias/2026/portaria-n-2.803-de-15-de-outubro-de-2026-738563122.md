@@ -23,21 +23,35 @@ O REITOR DA UNIVERSIDADE FEDERAL DE ITAJUBÁ, no uso de suas atribuições legai
 
 **Art. 1º** Criar a seguinte Unidade Organizacional (UORG) no Sistema de Organização e Inovação Institucional do Governo Federal (SIORG):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VINCULADO À</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto de Educação (IEDU)</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Itajubá (UNIFEI)</p></td>     </tr>    </tbody>   </table>
+| DENOMINAÇÃO | VINCULADO À |
+| --- | --- |
+| Instituto de Educação (IEDU) | Universidade Federal de Itajubá (UNIFEI) |
 
 **§ 1º** A denominação de que trata o caput tem caráter provisório, nos termos do § 1º do art. 1º da Decisão nº 19/2026 - CONSUNI, de 29 de setembro de 2026.
 
 **Art. 2º** Remanejar os seguintes Cargos de Direção (CD) na estrutura organizacional da UNIFEI:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ORIGEM</p></td>      <td rowspan="1" colspan="1"><p>DESTINO</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro de Educação (CEDUC)</p></td>      <td rowspan="1" colspan="1"><p>Auditoria Interna (AUDIN)</p></td>      <td rowspan="1" colspan="1"><p>CD-4</p></td>      <td rowspan="1" colspan="1"><p>Auditor Chefe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auditoria Interna (AUDIN)</p></td>      <td rowspan="1" colspan="1"><p>Instituto de Educação (IEDU)</p></td>      <td rowspan="1" colspan="1"><p>CD-3</p></td>      <td rowspan="1" colspan="1"><p>Diretor do Instituto de Educação</p></td>     </tr>    </tbody>   </table>
+| ORIGEM | DESTINO | CARGO | DENOMINAÇÃO |
+| --- | --- | --- | --- |
+| Centro de Educação (CEDUC) | Auditoria Interna (AUDIN) | CD-4 | Auditor Chefe |
+| Auditoria Interna (AUDIN) | Instituto de Educação (IEDU) | CD-3 | Diretor do Instituto de Educação |
 
 **Art. 3º** Remanejar as seguintes Funções Gratificadas (FGs) na estrutura organizacional da UNIFEI:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ORIGEM</p></td>      <td rowspan="1" colspan="1"><p>DESTINO</p></td>      <td rowspan="1" colspan="1"><p>FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro de Educação (CEDUC)</p></td>      <td rowspan="1" colspan="1"><p>Instituto de Educação (IEDU)</p></td>      <td rowspan="1" colspan="1"><p>FG-3</p></td>      <td rowspan="1" colspan="1"><p>Assistente da Direção do Instituto de Educação para Formação de Professores da Educação Básica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro de Educação (CEDUC)</p></td>      <td rowspan="1" colspan="1"><p>Pró-Reitoria de Pós-Graduação (PRPG)</p></td>      <td rowspan="1" colspan="1"><p>FG-4</p></td>      <td rowspan="1" colspan="1"><p>Assistente da UAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro de Educação (CEDUC)</p></td>      <td rowspan="1" colspan="1"><p>Instituto de Educação (IEDU)</p></td>      <td rowspan="1" colspan="1"><p>FG-4</p></td>      <td rowspan="1" colspan="1"><p>Secretário do Instituto de Educação</p></td>     </tr>    </tbody>   </table>
+| ORIGEM | DESTINO | FUNÇÃO | DENOMINAÇÃO |
+| --- | --- | --- | --- |
+| Centro de Educação (CEDUC) | Instituto de Educação (IEDU) | FG-3 | Assistente da Direção do Instituto de Educação para Formação de Professores da Educação Básica |
+| Centro de Educação (CEDUC) | Pró-Reitoria de Pós-Graduação (PRPG) | FG-4 | Assistente da UAB |
+| Centro de Educação (CEDUC) | Instituto de Educação (IEDU) | FG-4 | Secretário do Instituto de Educação |
 
 **Art. 4º** Alterar as seguintes Unidades Organizacionais (UORGs):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>VINCULADO À</p></td>      <td rowspan="1" colspan="1"><p>PARA</p></td>      <td rowspan="1" colspan="1"><p>VINCULADO À</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Formação Continuada (Núcleo FOCO)</p></td>      <td rowspan="1" colspan="1"><p>Centro de Educação (CEDUC)</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Formação Continuada (Núcleo FOCO)</p></td>      <td rowspan="1" colspan="1"><p>Instituto de Educação (IEDU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Línguas (NUCLI)</p></td>      <td rowspan="1" colspan="1"><p>Centro de Educação (CEDUC)</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Línguas (NUCLI)</p></td>      <td rowspan="1" colspan="1"><p>Instituto de Educação (IEDU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Educação Aberta e a Distância (NEAD)</p></td>      <td rowspan="1" colspan="1"><p>Centro de Educação (CEDUC)</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Educação Aberta e a Distância (NEAD)</p></td>      <td rowspan="1" colspan="1"><p>Pró-Reitoria de Graduação (PRG)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sistema de Bibliotecas (SIBI)</p></td>      <td rowspan="1" colspan="1"><p>Centro de Educação (CEDUC)</p></td>      <td rowspan="1" colspan="1"><p>Sistema de Bibliotecas (SIBI)</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Itajubá (UNIFEI)</p></td>     </tr>    </tbody>   </table>
+| DE | VINCULADO À | PARA | VINCULADO À |
+| --- | --- | --- | --- |
+| Núcleo de Formação Continuada (Núcleo FOCO) | Centro de Educação (CEDUC) | Núcleo de Formação Continuada (Núcleo FOCO) | Instituto de Educação (IEDU) |
+| Núcleo de Línguas (NUCLI) | Centro de Educação (CEDUC) | Núcleo de Línguas (NUCLI) | Instituto de Educação (IEDU) |
+| Núcleo de Educação Aberta e a Distância (NEAD) | Centro de Educação (CEDUC) | Núcleo de Educação Aberta e a Distância (NEAD) | Pró-Reitoria de Graduação (PRG) |
+| Sistema de Bibliotecas (SIBI) | Centro de Educação (CEDUC) | Sistema de Bibliotecas (SIBI) | Universidade Federal de Itajubá (UNIFEI) |
 
 **Art. 5º** É de responsabilidade da Pró-Reitoria de Gestão de Pessoas a realização de ajustes e registros necessários para o remanejamento, alocação e implementação das funções nos sistemas estruturantes que tratam da estrutura organizacional e folha de pagamento de pessoal.
 

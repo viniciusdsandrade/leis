@@ -23,7 +23,10 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Ficam incluídos no Anexo II da Resolução da Câmara de Comércio Exterior no125, de 15 de dezembro de 2016, pelo período de noventa dias, os produtos conforme descrições e alíquotas a seguir discriminadas:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NCM</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>ALÍQUOTA %</p></td></tr><tr><td rowspan="1" colspan="1"><p>2207.10.10</p></td><td rowspan="1" colspan="1"><p>Com um teor de água igual ou inferior a 1% vol. (Álcool Etílico)</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr><tr><td rowspan="1" colspan="1"><p>2207.20.11</p></td><td rowspan="1" colspan="1"><p>Com um teor de água igual ou inferior a 1% vol. (Álcool Etílico)</p></td><td rowspan="1" colspan="1"><p>0</p></td></tr></table>
+| NCM | DESCRIÇÃO | ALÍQUOTA % |
+| --- | --- | --- |
+| 2207.10.10 | Com um teor de água igual ou inferior a 1% vol. (Álcool Etílico) | 0 |
+| 2207.20.11 | Com um teor de água igual ou inferior a 1% vol. (Álcool Etílico) | 0 |
 
 **Parágrafo único.** O disposto no caput está limitado a uma quota de 187.500.000 (cento e oitenta e sete milhões e quinhentos mil) litros em importações licenciadas.
 

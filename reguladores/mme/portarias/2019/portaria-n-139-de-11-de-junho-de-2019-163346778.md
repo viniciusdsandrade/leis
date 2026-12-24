@@ -37,7 +37,36 @@ REIVE BARROS DOS SANTOS
 
 ## ANEXO I — Garantias Físicas de Energia das PEQUENAS CENTRAIS HIDRELÉTRICAS - Leilão "A-4" de 2019
 
-<table><tr></tr><tr><td><p>Aproveitamento Hidrelétrico</p></td><td><p>Rio</p></td><td><p>UF</p></td><td><p>Potência Instalada (MW)</p></td><td><p>Garantia Física de Energia (MWmed)</p></td></tr><tr><td><p>3 Alta</p></td><td><p>do Peixinho</p></td><td><p>TO</p></td><td><p>7,67</p></td><td><p>3,87 [1] </p></td></tr><tr><td><p>Água Clara</p></td><td><p>Verde</p></td><td><p>MS</p></td><td><p>25,00</p></td><td><p>20,34</p></td></tr><tr><td><p>Águas da Serra</p></td><td><p>Benedito</p></td><td><p>SC</p></td><td><p>22,5</p></td><td><p>12,21</p></td></tr><tr><td><p>Alto Alegre</p></td><td><p>do Peixe</p></td><td><p>SC</p></td><td><p>17,40</p></td><td><p>8,85</p></td></tr><tr><td><p>Âmbar</p></td><td><p>Sargento</p></td><td><p>SC</p></td><td><p>5,10</p></td><td><p>2,65</p></td></tr><tr><td><p>Beleza</p></td><td><p>Beleza</p></td><td><p>MT</p></td><td><p>6,50</p></td><td><p>2,41</p></td></tr><tr><td><p>Bom Jesus</p></td><td><p>Itabapoana</p></td><td><p>ES</p></td><td><p>8,00</p></td><td><p>4,03</p></td></tr><tr><td><p>Cabuí</p></td><td><p>Paraibuna</p></td><td><p>MG</p></td><td><p>16,00</p></td><td><p>9,89</p></td></tr><tr><td><p>Cachoeira Cinco Veados</p></td><td><p>Toropi</p></td><td><p>RS</p></td><td><p>16,227</p></td><td><p>8,49</p></td></tr><tr><td><p>Caramujo</p></td><td><p>Caramujo</p></td><td><p>MT</p></td><td><p>3,52</p></td><td><p>2,04</p></td></tr><tr><td><p>Celso Ramos</p></td><td><p>Chapecozinho</p></td><td><p>SC</p></td><td><p>13,915</p></td><td><p>6,77 [2] </p></td></tr><tr><td><p>Córrego Fundo</p></td><td><p>Pirapó</p></td><td><p>PR</p></td><td><p>10,00</p></td><td><p>6,45</p></td></tr><tr><td><p>Espraiado</p></td><td><p>Timbó</p></td><td><p>SC</p></td><td><p>29,00</p></td><td><p>16,11</p></td></tr><tr><td><p>Faveiro</p></td><td><p>Cravari</p></td><td><p>MT</p></td><td><p>20,00</p></td><td><p>11,76</p></td></tr><tr><td><p>Fazenda do Salto</p></td><td><p>Sapucaia</p></td><td><p>PR</p></td><td><p>9,85</p></td><td><p>5,41</p></td></tr><tr><td><p>Foz do Cedro</p></td><td><p>Verde</p></td><td><p>MT</p></td><td><p>24,00</p></td><td><p>13,90</p></td></tr><tr><td><p>Jesuíta</p></td><td><p>Juruena</p></td><td><p>MT</p></td><td><p>22,30</p></td><td><p>18,83</p></td></tr><tr><td><p>Macacos</p></td><td><p>Jaguariaíva</p></td><td><p>PR</p></td><td><p>9,90</p></td><td><p>6,00</p></td></tr><tr><td><p>Mutum I</p></td><td><p>Córrego Mutum</p></td><td><p>MT</p></td><td><p>4,00</p></td><td><p>1,97</p></td></tr><tr><td><p>Patos</p></td><td><p>Patos</p></td><td><p>MT</p></td><td><p>18,00</p></td><td><p>9,82</p></td></tr><tr><td><p>Poço Fundo Ampliação</p></td><td><p>Machado</p></td><td><p>MG</p></td><td><p>30,00</p></td><td><p>16,81 [3] </p></td></tr><tr><td><p>Rincão São Miguel</p></td><td><p>Topori</p></td><td><p>RS</p></td><td><p>9,75</p></td><td><p>4,19</p></td></tr><tr><td><p>Rodeio</p></td><td><p>Benedito</p></td><td><p>SC</p></td><td><p>9,75</p></td><td><p>6,02</p></td></tr><tr><td><p>Salgado</p></td><td><p>São Bartolomeu</p></td><td><p>GO</p></td><td><p>16,00</p></td><td><p>8,78</p></td></tr><tr><td><p>Saltinho do Itabapoana</p></td><td><p>Itabapoana</p></td><td><p>RJ</p></td><td><p>7,50</p></td><td><p>3,67</p></td></tr><tr><td><p>Santo Antonio do Jacuí</p></td><td><p>Jacuí</p></td><td><p>RS</p></td><td><p>5,20</p></td><td><p>2,66</p></td></tr><tr><td><p>Sertãozinho</p></td><td><p>Claro</p></td><td><p>GO</p></td><td><p>16,00</p></td><td><p>8,56</p></td></tr><tr><td><p>Tio Hugo</p></td><td><p>Jacuí</p></td><td><p>RS</p></td><td><p>9,80</p></td><td><p>4,50</p></td></tr></table>
+| Aproveitamento Hidrelétrico | Rio | UF | Potência Instalada (MW) | Garantia Física de Energia (MWmed) |
+| --- | --- | --- | --- | --- |
+| 3 Alta | do Peixinho | TO | 7,67 | 3,87 [1] |
+| Água Clara | Verde | MS | 25,00 | 20,34 |
+| Águas da Serra | Benedito | SC | 22,5 | 12,21 |
+| Alto Alegre | do Peixe | SC | 17,40 | 8,85 |
+| Âmbar | Sargento | SC | 5,10 | 2,65 |
+| Beleza | Beleza | MT | 6,50 | 2,41 |
+| Bom Jesus | Itabapoana | ES | 8,00 | 4,03 |
+| Cabuí | Paraibuna | MG | 16,00 | 9,89 |
+| Cachoeira Cinco Veados | Toropi | RS | 16,227 | 8,49 |
+| Caramujo | Caramujo | MT | 3,52 | 2,04 |
+| Celso Ramos | Chapecozinho | SC | 13,915 | 6,77 [2] |
+| Córrego Fundo | Pirapó | PR | 10,00 | 6,45 |
+| Espraiado | Timbó | SC | 29,00 | 16,11 |
+| Faveiro | Cravari | MT | 20,00 | 11,76 |
+| Fazenda do Salto | Sapucaia | PR | 9,85 | 5,41 |
+| Foz do Cedro | Verde | MT | 24,00 | 13,90 |
+| Jesuíta | Juruena | MT | 22,30 | 18,83 |
+| Macacos | Jaguariaíva | PR | 9,90 | 6,00 |
+| Mutum I | Córrego Mutum | MT | 4,00 | 1,97 |
+| Patos | Patos | MT | 18,00 | 9,82 |
+| Poço Fundo Ampliação | Machado | MG | 30,00 | 16,81 [3] |
+| Rincão São Miguel | Topori | RS | 9,75 | 4,19 |
+| Rodeio | Benedito | SC | 9,75 | 6,02 |
+| Salgado | São Bartolomeu | GO | 16,00 | 8,78 |
+| Saltinho do Itabapoana | Itabapoana | RJ | 7,50 | 3,67 |
+| Santo Antonio do Jacuí | Jacuí | RS | 5,20 | 2,66 |
+| Sertãozinho | Claro | GO | 16,00 | 8,56 |
+| Tio Hugo | Jacuí | RS | 9,80 | 4,50 |
 
 [1] Garantia física total do empreendimento (casa de força principal + casa de força complementar).
 
@@ -47,6 +76,19 @@ REIVE BARROS DOS SANTOS
 
 ## ANEXO II — GARANTIAS FÍSICAS DE ENERGIA DAS CENTRAIS GERADORAS HIDRELÉTRICAS - LEILÃO "A-4" DE 2019
 
-<table><tr></tr><tr><td><p>Aproveitamento Hidrelétrico</p></td><td><p>Rio</p></td><td><p>UF</p></td><td><p>Potência Instalada(MW)</p></td><td><p>Garantia Física de Energia (MWmed)</p></td></tr><tr><td><p>Acqua</p></td><td><p>Correntes</p></td><td><p>MT</p></td><td><p>5,00</p></td><td><p>1,90</p></td></tr><tr><td><p>Alagoa III</p></td><td><p>Aiuruoca</p></td><td><p>MG</p></td><td><p>1,60</p></td><td><p>1,06</p></td></tr><tr><td><p>Bonfim</p></td><td><p>Ribeirão Bonfim</p></td><td><p>GO</p></td><td><p>2,60</p></td><td><p>1,89</p></td></tr><tr><td><p>Garcia de Angelina</p></td><td><p>Garcia</p></td><td><p>SC</p></td><td><p>2,00</p></td><td><p>1,32</p></td></tr><tr><td><p>Marombas I</p></td><td><p>Marombas</p></td><td><p>SC</p></td><td><p>3,30</p></td><td><p>1,63</p></td></tr><tr><td><p>Marombas II</p></td><td><p>Marombas</p></td><td><p>SC</p></td><td><p>1,80</p></td><td><p>0,88</p></td></tr><tr><td><p>Maruim</p></td><td><p>Maruim</p></td><td><p>SC</p></td><td><p>1,00</p></td><td><p>0,50</p></td></tr><tr><td><p>Pacífico Mascarenhas</p></td><td><p>Parauninha</p></td><td><p>MG</p></td><td><p>5,00</p></td><td><p>3,65 [4] </p></td></tr><tr><td><p>Quilombo</p></td><td><p>Ribeirão do Quilombo</p></td><td><p>RJ</p></td><td><p>3,00</p></td><td><p>2,06</p></td></tr><tr><td><p>Ramada</p></td><td><p>Antoninha</p></td><td><p>SC</p></td><td><p>3,50</p></td><td><p>1,95</p></td></tr><tr><td><p>Ribeirão do Salto</p></td><td><p>Ribeirão do Salto</p></td><td><p>GO</p></td><td><p>3,00</p></td><td><p>2,20</p></td></tr><tr><td><p>Serra Negra</p></td><td><p>Ribeirão da Conceição</p></td><td><p>MG</p></td><td><p>3,00</p></td><td><p>1,82</p></td></tr></table>
+| Aproveitamento Hidrelétrico | Rio | UF | Potência Instalada(MW) | Garantia Física de Energia (MWmed) |
+| --- | --- | --- | --- | --- |
+| Acqua | Correntes | MT | 5,00 | 1,90 |
+| Alagoa III | Aiuruoca | MG | 1,60 | 1,06 |
+| Bonfim | Ribeirão Bonfim | GO | 2,60 | 1,89 |
+| Garcia de Angelina | Garcia | SC | 2,00 | 1,32 |
+| Marombas I | Marombas | SC | 3,30 | 1,63 |
+| Marombas II | Marombas | SC | 1,80 | 0,88 |
+| Maruim | Maruim | SC | 1,00 | 0,50 |
+| Pacífico Mascarenhas | Parauninha | MG | 5,00 | 3,65 [4] |
+| Quilombo | Ribeirão do Quilombo | RJ | 3,00 | 2,06 |
+| Ramada | Antoninha | SC | 3,50 | 1,95 |
+| Ribeirão do Salto | Ribeirão do Salto | GO | 3,00 | 2,20 |
+| Serra Negra | Ribeirão da Conceição | MG | 3,00 | 1,82 |
 
 [4] Garantia física total do empreendimento (casa de força existente + casa de força ampliação).

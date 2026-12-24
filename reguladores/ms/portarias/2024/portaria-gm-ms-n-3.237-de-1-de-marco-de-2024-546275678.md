@@ -39,4 +39,12 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Nova Aurora</p></td>      <td rowspan="1" colspan="1"><p>521480</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.378,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Boa Esperança</p></td>      <td rowspan="1" colspan="1"><p>310710</p></td>      <td rowspan="1" colspan="1"><p>R$ 71.157,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Nova Era</p></td>      <td rowspan="1" colspan="1"><p>314470</p></td>      <td rowspan="1" colspan="1"><p>R$ 31.409,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Senador Modestino Gonçalves</p></td>      <td rowspan="1" colspan="1"><p>316590</p></td>      <td rowspan="1" colspan="1"><p>R$ 14.275,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Nova Tebas</p></td>      <td rowspan="1" colspan="1"><p>411727</p></td>      <td rowspan="1" colspan="1"><p>R$ 23.212,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Palotina</p></td>      <td rowspan="1" colspan="1"><p>411790</p></td>      <td rowspan="1" colspan="1"><p>R$ 57.999,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>São Sebastião do Alto</p></td>      <td rowspan="1" colspan="1"><p>330530</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.081,98</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | Total |
+| --- | --- | --- | --- |
+| GO | Nova Aurora | 521480 | R$ 6.378,70 |
+| MG | Boa Esperança | 310710 | R$ 71.157,59 |
+| MG | Nova Era | 314470 | R$ 31.409,73 |
+| MG | Senador Modestino Gonçalves | 316590 | R$ 14.275,57 |
+| PR | Nova Tebas | 411727 | R$ 23.212,91 |
+| PR | Palotina | 411790 | R$ 57.999,29 |
+| RJ | São Sebastião do Alto | 330530 | R$ 15.081,98 |

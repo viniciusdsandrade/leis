@@ -49,4 +49,7 @@ PAZUELLO
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DE EMENDAS PARLAMENTARES DESTINADOS AO ENFRENTAMENTO DO CORONAVíRUS § COVID 19
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RS</p></td><td><p>ESTEIO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE ESTEIO</p></td><td><p>19000325917202000</p></td><td><p>71220012</p></td><td><p>500.000,00</p></td><td><p>500.000,00</p></td><td><p>10122501821C06527</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>500.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | ESTEIO | FUNDO MUNICIPAL DE SAUDE DE ESTEIO | 19000325917202000 | 71220012 | 500.000,00 | 500.000,00 | 10122501821C06527 |
+| TOTAL | 1 PROPOSTAS |  | 500.000,00 |  |  |  |  |

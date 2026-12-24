@@ -129,7 +129,9 @@ para pagamento ou parcelamento da dívida apurada.
 
 **Art. 46.** Esta Resolução entra em vigor em 1º de janeiro de 2021, observado o cronograma de implementação do SICCAU abaixo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CAPÍTULOS I e II - alterações relativas a pessoas físicas</p></td><td rowspan="1" colspan="1"><p>1º de janeiro de 2021</p></td></tr><tr><td rowspan="1" colspan="1"><p>CAPÍTULO I e II - alterações relativas a pessoas jurídicas, CAPITULOS III a VII</p></td><td rowspan="1" colspan="1"><p>1º de julho de 2021</p></td></tr></table>
+| CAPÍTULOS I e II - alterações relativas a pessoas físicas | 1º de janeiro de 2021 |
+| --- | --- |
+| CAPÍTULO I e II - alterações relativas a pessoas jurídicas, CAPITULOS III a VII | 1º de julho de 2021 |
 
 LUCIANO GUIMARÃES
 

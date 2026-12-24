@@ -29,24 +29,46 @@ CÓRNEA/ESCLERA: 24.07
 
 ALAGOAS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 10 AL 01</p></td></tr><tr><td><p>II - responsável técnico: João Marcelo Lyra, oftalmologista, CRM 4056.</p></td></tr></table>
+I - Nº do SNT 1 11 10 AL 01
+
+II - responsável técnico: João Marcelo Lyra, oftalmologista, CRM 4056.
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 16 RJ 44</p></td></tr><tr><td><p>II - responsável técnico: Paulo Andre Polisuk, oftalmologista, CRM 52496367;</p></td></tr></table>
+I - Nº do SNT 1 11 16 RJ 44
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 16 RJ 04</p></td></tr><tr><td><p>II - responsável técnico: Marco Antônio de Souza Alves, oftalmologista, CRM 52440740.</p></td></tr></table>
+II - responsável técnico: Paulo Andre Polisuk, oftalmologista, CRM 52496367;
+
+I - Nº do SNT 1 11 16 RJ 04
+
+II - responsável técnico: Marco Antônio de Souza Alves, oftalmologista, CRM 52440740.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 12 SP 08</p></td></tr><tr><td><p>II - responsável técnico: Sidney Júlio de Faria e Sousa oftalmologista, CRM 18880.</p></td></tr></table>
+I - Nº do SNT 1 11 12 SP 08
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 02 SP 38</p></td></tr><tr><td><p>II - responsável técnico: Sergio Morello Junior, oftalmologista, CRM 48153;</p><p>III - membro: Marcelo Caram Ribeiro Fernandes, oftalmologista, CRM 144404;</p></td></tr><tr><td><p>IV - membro: Christine Mae Morello Abbud, oftalmologista, CRM 57612.</p></td></tr></table>
+II - responsável técnico: Sidney Júlio de Faria e Sousa oftalmologista, CRM 18880.
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 16 SP 16</p></td></tr><tr><td><p>II - responsável técnico: Alessandra Mariko Kinukawa, oftalmologista, CRM 93394;</p></td></tr></table>
+I - Nº do SNT 1 11 02 SP 38
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 14 SP 16</p></td></tr><tr><td><p>II - responsável técnico: Paulo Schor, oftalmologista, CRM 65093;</p><p>III - membro: Lauro Augusto de Oliveira, oftalmologista, CRM 98786.</p></td></tr></table>
+II - responsável técnico: Sergio Morello Junior, oftalmologista, CRM 48153;
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 05 SP 01</p></td></tr><tr><td><p>II - responsável técnico: Alessandro Cláudio Catocci, oftalmologista, CRM 45942.</p></td></tr></table>
+III - membro: Marcelo Caram Ribeiro Fernandes, oftalmologista, CRM 144404;
+
+IV - membro: Christine Mae Morello Abbud, oftalmologista, CRM 57612.
+
+I - Nº do SNT 1 11 16 SP 16
+
+II - responsável técnico: Alessandra Mariko Kinukawa, oftalmologista, CRM 93394;
+
+I - Nº do SNT 1 11 14 SP 16
+
+II - responsável técnico: Paulo Schor, oftalmologista, CRM 65093;
+
+III - membro: Lauro Augusto de Oliveira, oftalmologista, CRM 98786.
+
+I - Nº do SNT 1 11 05 SP 01
+
+II - responsável técnico: Alessandro Cláudio Catocci, oftalmologista, CRM 45942.
 
 FRANCISCO DE ASSIS FIGUEIREDO

@@ -51,4 +51,12 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Hospital</p></td><td><p>N° Leitos</p></td><td><p>Valor Mês</p></td><td><p>Parcela Única</p></td></tr><tr><td><p>SC</p></td><td><p>420000</p></td><td><p>Abelardo Luz</p></td><td><p>2410834</p></td><td><p>Estadual</p></td><td><p>Hospital Rogacionista Evangélico</p></td><td><p>42</p></td><td><p>R$ 252.000,00</p></td><td><p>R$ 756.000,00</p></td></tr><tr><td></td><td></td><td><p>Angelina</p></td><td><p>2418304</p></td><td></td><td><p>Hospital Nossa Senhora da Conceição</p></td><td><p>36</p></td><td><p>R$ 216.000,00</p></td><td><p>R$ 648.000,00</p></td></tr><tr><td></td><td></td><td><p>Anita Garibaldi</p></td><td><p>2300435</p></td><td></td><td><p>Hospital Frei Rogério</p></td><td><p>38</p></td><td><p>R$ 228.000,00</p></td><td><p>R$ 684.000,00</p></td></tr><tr><td></td><td></td><td><p>Armazém</p></td><td><p>2550938</p></td><td></td><td><p>Hospital Santo Antonio HSA</p></td><td><p>31</p></td><td><p>R$ 186.000,00</p></td><td><p>R$ 558.000,00</p></td></tr><tr><td></td><td></td><td><p>Rio dos Cedros</p></td><td><p>6273874</p></td><td></td><td><p>Hospital Dom Bosco Rio dos Cedros SC</p></td><td><p>49</p></td><td><p>R$ 294.000,00</p></td><td><p>R$ 882.000,00</p></td></tr><tr><td></td><td></td><td><p>Taió</p></td><td><p>2377616</p></td><td></td><td><p>Hospital e Maternidade Dona Lisette</p></td><td><p>37</p></td><td><p>R$ 222.000,00</p></td><td><p>R$ 666.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>233</p></td><td><p>R$ 1.398.000,00</p></td><td><p>R$ 4.194.000,00</p><p></p></td></tr></table>
+| UF | IBGE | Município | CNES | Gestão | Hospital | N° Leitos | Valor Mês | Parcela Única |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | 420000 | Abelardo Luz | 2410834 | Estadual | Hospital Rogacionista Evangélico | 42 | R$ 252.000,00 | R$ 756.000,00 |
+|  |  | Angelina | 2418304 |  | Hospital Nossa Senhora da Conceição | 36 | R$ 216.000,00 | R$ 648.000,00 |
+|  |  | Anita Garibaldi | 2300435 |  | Hospital Frei Rogério | 38 | R$ 228.000,00 | R$ 684.000,00 |
+|  |  | Armazém | 2550938 |  | Hospital Santo Antonio HSA | 31 | R$ 186.000,00 | R$ 558.000,00 |
+|  |  | Rio dos Cedros | 6273874 |  | Hospital Dom Bosco Rio dos Cedros SC | 49 | R$ 294.000,00 | R$ 882.000,00 |
+|  |  | Taió | 2377616 |  | Hospital e Maternidade Dona Lisette | 37 | R$ 222.000,00 | R$ 666.000,00 |
+| TOTAL | 233 | R$ 1.398.000,00 | R$ 4.194.000,00 |  |  |  |  |  |

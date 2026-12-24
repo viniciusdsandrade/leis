@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65591/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65591/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65591"
-sha256_texto: "d9dae260e394aa1a4dcdebd0fb2e1bed95c8c1cc0c62107dde3f9c0576e7949f"
+sha256_texto: "342126b8924aed4dc130118a5ea4a829ef940c17128a2d6623180ca699c22690"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 35, de 25 de junho de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar inapta, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionadas, por não terem sido localizadas no endereço informado no CNPJ.
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>Empresa  				- Nome Empresarial</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>06.158.929/0001-20</p>  			</td>  			<td>  				<p>ITAQUA+  				COMERCIO DE RESIDUOS PLASTICOS LTDA - ME</p>  			</td>  		</tr>  	</table>
+| CNPJ | Empresa - Nome Empresarial |
+| --- | --- |
+| 06.158.929/0001-20 | ITAQUA+ COMERCIO DE RESIDUOS PLASTICOS LTDA - ME |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

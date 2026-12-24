@@ -25,7 +25,13 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DO MINISTÉRIO DA INDÚSTRIA, C
 
 ............................................................................
 
-<table><tr><td><p>TABELA IV - Acordo de Complementação Econômica n° 55, entre Mercosul e México - setor automotivo</p></td></tr><tr><td><p>Versão SH</p></td><td><p>NALADI / SH</p></td><td><p>Descrição / Observações sobre o produto</p></td><td><p>Cota</p></td><td><p>Margem de Preferência</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Intracota</p></td><td><p>Extracota</p></td></tr><tr><td></td><td><p>8703.21.00</p><p>8703.22.00</p><p>8703.23.00</p><p>8703.24.00</p></td><td><p>Automóveis de passageiros e outros veículos automóveis principalmente concebidos para o</p></td><td><p>De 19/3/2015 a 18/3/2016:</p><p>US$ 1,560 bilhão.</p><p>De 19/3/2016 a 18/3/2017:</p><p>US$ 1,606.800 bilhão.</p></td><td></td><td></td></tr><tr><td><p>2002</p></td><td><p>8703.31.00</p><p>8703.32.00</p><p>8703.33.00</p><p>8703.90.00</p></td><td><p>transporte de pessoas (exceto os da posição 8702), incluídos os veículos de uso misto (station wagons) e os automóveis de corrida.</p></td><td><p>De 19/3/2017 a 18/3/2018:</p><p>US$ 1,655.004 bilhão.</p><p>De 19/3/2018 a 18/3/2019:</p><p>US$ 1,704.654 bilhão.</p></td><td><p>100%</p></td><td><p>-</p></td></tr><tr><td></td><td><p>8704.21.00</p><p>8704.22.00</p><p>8704.31.00</p><p>8704.32.00</p></td><td><p>Veículos automóveis para transporte de mercadorias</p></td><td><p>A partir de 19/3/2019:</p><p>livre comércio.</p></td><td></td><td></td></tr></table>
+| TABELA IV - Acordo de Complementação Econômica n° 55, entre Mercosul e México - setor automotivo |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Versão SH | NALADI / SH | Descrição / Observações sobre o produto | Cota | Margem de Preferência |  |
+|  |  |  |  | Intracota | Extracota |
+|  | 8703.21.00<br>8703.22.00<br>8703.23.00<br>8703.24.00 | Automóveis de passageiros e outros veículos automóveis principalmente concebidos para o | De 19/3/2015 a 18/3/2016:<br>US$ 1,560 bilhão.<br>De 19/3/2016 a 18/3/2017:<br>US$ 1,606.800 bilhão. |  |  |
+| 2002 | 8703.31.00<br>8703.32.00<br>8703.33.00<br>8703.90.00 | transporte de pessoas (exceto os da posição 8702), incluídos os veículos de uso misto (station wagons) e os automóveis de corrida. | De 19/3/2017 a 18/3/2018:<br>US$ 1,655.004 bilhão.<br>De 19/3/2018 a 18/3/2019:<br>US$ 1,704.654 bilhão. | 100% | - |
+|  | 8704.21.00<br>8704.22.00<br>8704.31.00<br>8704.32.00 | Veículos automóveis para transporte de mercadorias | A partir de 19/3/2019:<br>livre comércio. |  |  |
 
 ................................................................" (NR).
 

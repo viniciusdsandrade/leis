@@ -51,4 +51,8 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Hospital</p></td><td><p>CNES</p></td><td><p>Tipo de Leito</p></td><td><p>Quant.</p></td><td><p>Gestão</p></td><td><p>Custeio Anual</p></td><td><p>Recursos a serem devolvidos</p></td></tr><tr><td><p>GO</p></td><td><p>522045</p></td><td><p>Senador Canedo</p></td><td><p>Hospital Garavelo</p></td><td><p>2570777</p></td><td><p>UTI Adulto Tipo II</p></td><td><p>06</p></td><td><p>Municipal</p></td><td><p>R$ 633.242,88</p></td><td><p>A partir da competência março/2018</p></td></tr><tr><td><p>GO</p></td><td><p>520140</p></td><td><p>Aparecida de Goiânia</p></td><td><p>Hospital Garavelo</p></td><td><p>2589737</p></td><td><p>UTI Pediátrica Tipo II</p></td><td><p>06</p></td><td><p>Municipal</p></td><td><p>R$ 633.242,88</p></td><td><p>A partir da competência março/2018</p></td></tr><tr><td><p>Total</p></td><td><p>R$ 1.266.485,76</p></td><td><p></p></td></tr></table>
+| UF | IBGE | Município | Hospital | CNES | Tipo de Leito | Quant. | Gestão | Custeio Anual | Recursos a serem devolvidos |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | 522045 | Senador Canedo | Hospital Garavelo | 2570777 | UTI Adulto Tipo II | 06 | Municipal | R$ 633.242,88 | A partir da competência março/2018 |
+| GO | 520140 | Aparecida de Goiânia | Hospital Garavelo | 2589737 | UTI Pediátrica Tipo II | 06 | Municipal | R$ 633.242,88 | A partir da competência março/2018 |
+| Total | R$ 1.266.485,76 |  |  |  |  |  |  |  |  |

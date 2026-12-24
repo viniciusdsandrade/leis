@@ -25,6 +25,10 @@ Publica o Credenciamento das Empresas Fabricantes-Convertedoras de Bobina de Pap
 
 **Nº 196 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica os credenciamentos das empresas fabricantes - convertedoras a seguir identificadas para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p> </p> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>AGAPRINT INDUSTRIAL COMERCIAL DE FORMULÁRIOS LTDA.</p> </td> <td> <p>Rua Alvarenga Peixoto, 123 - Laranjeiras - Caieiras - SP</p> <p>CEP: 07739-095</p> </td> <td> <p>15.167.428/0001-09</p> </td> <td> <p>239.034.273.119</p> </td> </tr><tr><td> <p>MORUMBI CHECHI GRÁFICA LTDA -  ME</p> </td> <td> <p>Av. Carlos Berchieri nº 2051 - Jaboticabal-SP</p> <p>CEP:14890-400</p> </td> <td> <p>02.977.086/0001-32</p> </td> <td> <p>391.046.702.111</p> </td> </tr><tr><td> <p>ALUÍSIO JOSÉ MACEDO - ME</p> </td> <td> <p>Estrada das Flores nº 1600 - Bairro do Rosário - Atibaia-SP CEP: 12948-109</p> </td> <td> <p>57.240.541/0001-04</p> </td> <td> <p>190.037.805.112</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| AGAPRINT INDUSTRIAL COMERCIAL DE FORMULÁRIOS LTDA. | Rua Alvarenga Peixoto, 123 - Laranjeiras - Caieiras - SP<br>CEP: 07739-095 | 15.167.428/0001-09 | 239.034.273.119 |
+| MORUMBI CHECHI GRÁFICA LTDA - ME | Av. Carlos Berchieri nº 2051 - Jaboticabal-SP<br>CEP:14890-400 | 02.977.086/0001-32 | 391.046.702.111 |
+| ALUÍSIO JOSÉ MACEDO - ME | Estrada das Flores nº 1600 - Bairro do Rosário - Atibaia-SP CEP: 12948-109 | 57.240.541/0001-04 | 190.037.805.112 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

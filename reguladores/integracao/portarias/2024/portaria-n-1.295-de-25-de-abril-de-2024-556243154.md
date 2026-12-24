@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Mojuí dos Campos</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>062</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.031867/2024-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>Ministro Andreazza</p></td>      <td rowspan="1" colspan="1"><p>Enxurradas - 1.2.2.0.0</p></td>      <td rowspan="1" colspan="1"><p>6.324</p></td>      <td rowspan="1" colspan="1"><p>09/04/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.031832/2024-09</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PA | Mojuí dos Campos | Chuvas Intensas - 1.3.2.1.4 | 062 | 08/04/2024 | 59051.031867/2024-30 |
+| RO | Ministro Andreazza | Enxurradas - 1.2.2.0.0 | 6.324 | 09/04/2024 | 59051.031832/2024-09 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

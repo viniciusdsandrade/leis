@@ -35,7 +35,19 @@ Des. AMAURY RODRIGUES PINTO JUNIOR
 
 FUNÇÕES COMISSIONADAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Funções Comissionadas - Extinção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC</p></td>      <td rowspan="1" colspan="1"><p>Qtd</p></td>      <td rowspan="1" colspan="1"><p>Remuneração</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC3</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1.379,07</p></td>      <td rowspan="1" colspan="1"><p>1.379,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Funções Comissionadas - Criação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC</p></td>      <td rowspan="1" colspan="1"><p>Qtd</p></td>      <td rowspan="1" colspan="1"><p>Remuneração</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC3</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1.379,07</p></td>      <td rowspan="1" colspan="1"><p>1.379,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Funções Comissionadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Orçamento Autorizado (R$)</p></td>      <td rowspan="1" colspan="1"><p>678.185,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total Utilizado (R$)</p></td>      <td rowspan="1" colspan="1"><p>678.170,21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Saldo Remanescente (R$)</p></td>      <td rowspan="1" colspan="1"><p>15,40</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Funções Comissionadas - Extinção</td></tr>
+<tr><td>FC</td><td>Qtd</td><td>Remuneração</td><td>Total</td></tr>
+<tr><td>FC3</td><td>1</td><td>1.379,07</td><td>1.379,07</td></tr>
+<tr><td colspan="4">Funções Comissionadas - Criação</td></tr>
+<tr><td>FC</td><td>Qtd</td><td>Remuneração</td><td>Total</td></tr>
+<tr><td>FC3</td><td>1</td><td>1.379,07</td><td>1.379,07</td></tr>
+<tr><td colspan="4">Funções Comissionadas</td></tr>
+<tr><td colspan="3">Orçamento Autorizado (R$)</td><td>678.185,61</td></tr>
+<tr><td colspan="3">Total Utilizado (R$)</td><td>678.170,21</td></tr>
+<tr><td colspan="3">Saldo Remanescente (R$)</td><td>15,40</td></tr>
+</table>
 
 ## ANEXO II — COMPETÊNCIAS
 

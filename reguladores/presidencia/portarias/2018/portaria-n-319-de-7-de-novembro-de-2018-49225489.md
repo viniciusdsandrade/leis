@@ -37,8 +37,18 @@ DAYVSON FRANKLIN DE SOUZA
 
 LISTA DE EMBARCAÇÕES HABILITADAS PARA AUTORIZAÇÃO DE PESCA PARA CAPTURA ESPECÍFICA DO PEIXE-SAPO (*LOPHIUS GASTROPHYSUS) NAS ÁGUAS JURISDICIONAIS BRASILEIRAS DAS REGIÕES SUDESTE E SUL ENTRE O PARALELO DE 21º00'S E LIMITE SUL DA ZONA ECONÔMICA EXCLUSIVA BRASILEIRA, NO ÂMBITO DO EDITAL Nº 1/2018.*
 
-<table><tr></tr><tr><td><p>EMBARCAÇÃO</p></td><td><p>RESPONSÁVEL LEGAL</p></td></tr><tr><td><p>DANIEL BERG I</p></td><td><p>NICACIO HERMOGENES APARICIO JUNIOR</p></td></tr><tr><td><p>ROSA MISTICA M</p></td><td><p>JOSE FONSECA</p></td></tr><tr><td><p>VO HILDO</p></td><td><p>HILDO MANOEL MARQUES</p></td></tr><tr><td><p>WAGNER M</p></td><td><p>CARLOS ALEXANDRE MARQUES</p></td></tr></table>
+| EMBARCAÇÃO | RESPONSÁVEL LEGAL |
+| --- | --- |
+| DANIEL BERG I | NICACIO HERMOGENES APARICIO JUNIOR |
+| ROSA MISTICA M | JOSE FONSECA |
+| VO HILDO | HILDO MANOEL MARQUES |
+| WAGNER M | CARLOS ALEXANDRE MARQUES |
 
 ## ANEXO II — LISTA DE EMBARCAÇÕES INDEFERIDAS NO ÂMBITO DO EDITAL Nº 1/2018
 
-<table><tr></tr><tr><td><p>EMBARCAÇÃO</p></td><td><p>RESPONSÁVEL LEGAL</p></td><td><p>MOTIVO DO INDEFERIMENTO</p></td></tr><tr><td><p>ANITA</p></td><td><p>LUIS MARSICANO IANNACO</p></td><td><p>Desconformidade ao inciso II, do Art. 2º da Instrução Normativa Conjunta MPA-MMA nº 3/2009.</p></td></tr><tr><td><p>BLAZE I</p></td><td><p>JOSÉ DA SILVEIRA JUNIOR</p></td><td><p>Não apresentação da declaração de nada consta expedida pela Capitania dos Portos ou Delegacia da Capitania dos Portos da localidade onde a empresa de pesca BLAZE COMÉRCIO EXTERIOR LTDA encontra-se registrada como empresa pesqueira.</p></td></tr><tr><td><p>CORDEIRO DE DEUS D</p></td><td><p>CORDEIRO CAPTURA INDUSTRIA COMERCIO E EXPORTAÇÃO DE PESCADOS LTDA-ME</p></td><td><p>Não apresentação do Certificado de Registro como empresa pesqueira</p></td></tr><tr><td><p>MONKFISH</p></td><td><p>MANOEL FRANCISCO CORDEIRO NETO</p></td><td><p>Não apresentação do certificado de registro como armador de pesca</p></td></tr></table>
+| EMBARCAÇÃO | RESPONSÁVEL LEGAL | MOTIVO DO INDEFERIMENTO |
+| --- | --- | --- |
+| ANITA | LUIS MARSICANO IANNACO | Desconformidade ao inciso II, do Art. 2º da Instrução Normativa Conjunta MPA-MMA nº 3/2009. |
+| BLAZE I | JOSÉ DA SILVEIRA JUNIOR | Não apresentação da declaração de nada consta expedida pela Capitania dos Portos ou Delegacia da Capitania dos Portos da localidade onde a empresa de pesca BLAZE COMÉRCIO EXTERIOR LTDA encontra-se registrada como empresa pesqueira. |
+| CORDEIRO DE DEUS D | CORDEIRO CAPTURA INDUSTRIA COMERCIO E EXPORTAÇÃO DE PESCADOS LTDA-ME | Não apresentação do Certificado de Registro como empresa pesqueira |
+| MONKFISH | MANOEL FRANCISCO CORDEIRO NETO | Não apresentação do certificado de registro como armador de pesca |

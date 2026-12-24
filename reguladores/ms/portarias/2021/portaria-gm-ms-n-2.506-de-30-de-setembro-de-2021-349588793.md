@@ -35,4 +35,6 @@ RODRIGO OTAVIO MOREIRA DA CRUZ
 
 AJUSTE DA HABILITAÇÃO DE CENTRO DE ESPECIALIDADES ODONTOLÓGICAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES DESABILITADO</p></td>      <td rowspan="1" colspan="1"><p>CNES HABILITADO APÓS PUBLICAÇÃO DA PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE CEO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>310400</p></td>      <td rowspan="1" colspan="1"><p>ARAXÁ</p></td>      <td rowspan="1" colspan="1"><p>2202735</p></td>      <td rowspan="1" colspan="1"><p>0066168</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES DESABILITADO | CNES HABILITADO APÓS PUBLICAÇÃO DA PORTARIA | TIPO DE CEO |
+| --- | --- | --- | --- | --- | --- |
+| MG | 310400 | ARAXÁ | 2202735 | 0066168 | 2 |

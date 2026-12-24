@@ -55,7 +55,17 @@ Manual de Monitoramento do Open Finance Versão 2.0
 
 Sumário de alterações
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Versão</p></td>      <td rowspan="1" colspan="1"><p>Descrição das alterações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20/12/2024</p></td>      <td rowspan="1" colspan="1"><p>2.0</p></td>      <td rowspan="1" colspan="1"><p>Seção 1: ampliação do Manual de Monitoramento para todas as instituições participantes.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Subseção 2.1: inclusão da quantidade de erros com<em>status code</em>HTTP 529 como item adicional referente à performance de APIs.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Subseção 2.2: aglutinação de subitens monitorados em três itens referentes ao tema da subseção e flexibilização de alguns subitens em relação à análise de desconformidade.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Subseção 2.3: flexibilização do percentual de<em>tickets</em>atendidos dentro do prazo máximo para fins de análise de desconformidade do item e ajustes para dar maior clareza ao texto.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Subseção 2.4: estabelecimento de<em>service level agreement</em>(SLA) para reporte de informações à plataforma de coleta de métricas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Subseção 2.5: estabelecimento de SLA para qualidade de dados das instituições participantes.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Subseção 2.6.1: monitoramento de jornada passa a ser aplicável às marcas prioritárias das instituições participantes, com exceção daquelas que não possuem jornadas relativas a determinado escopo, e passa-se a admitir que as instituições enviem evidências próprias para fins de demonstração de correção de desconformidades.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Subseção 2.6.2: inclusão de taxa de conversão referente ao vínculo de contas em dispositivos, contemplado na jornada sem redirecionamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Seção 3: retirada da previsão de a Estrutura de Governança do<em>Open Finance</em>aplicar medidas de "advertência" e de "multa" às instituições participantes em desconformidade.</p></td>     </tr>    </tbody>   </table>
+| Data | Versão | Descrição das alterações |
+| --- | --- | --- |
+| 20/12/2024 | 2.0 | Seção 1: ampliação do Manual de Monitoramento para todas as instituições participantes. |
+|  |  | Subseção 2.1: inclusão da quantidade de erros com*status code*HTTP 529 como item adicional referente à performance de APIs. |
+|  |  | Subseção 2.2: aglutinação de subitens monitorados em três itens referentes ao tema da subseção e flexibilização de alguns subitens em relação à análise de desconformidade. |
+|  |  | Subseção 2.3: flexibilização do percentual de*tickets*atendidos dentro do prazo máximo para fins de análise de desconformidade do item e ajustes para dar maior clareza ao texto. |
+|  |  | Subseção 2.4: estabelecimento de*service level agreement*(SLA) para reporte de informações à plataforma de coleta de métricas. |
+|  |  | Subseção 2.5: estabelecimento de SLA para qualidade de dados das instituições participantes. |
+|  |  | Subseção 2.6.1: monitoramento de jornada passa a ser aplicável às marcas prioritárias das instituições participantes, com exceção daquelas que não possuem jornadas relativas a determinado escopo, e passa-se a admitir que as instituições enviem evidências próprias para fins de demonstração de correção de desconformidades. |
+|  |  | Subseção 2.6.2: inclusão de taxa de conversão referente ao vínculo de contas em dispositivos, contemplado na jornada sem redirecionamento. |
+|  |  | Seção 3: retirada da previsão de a Estrutura de Governança do*Open Finance*aplicar medidas de "advertência" e de "multa" às instituições participantes em desconformidade. |
 
 Termos de Uso
 
@@ -71,7 +81,11 @@ Referências
 
 Estas especificações têm como base, referenciam e complementam, quando aplicável, os seguintes documentos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Referência</p></td>      <td rowspan="1" colspan="1"><p>Origem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução Conjunta nº 1, de 2020</p></td>      <td rowspan="1" colspan="1"><p>https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o% 20Conjunta&amp;numero=1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução BCB nº 32, de 2020</p></td>      <td rowspan="1" colspan="1"><p>https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o% 20BCB&amp;numero=32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lei nº 13.709, de 2018, Lei Geral de Proteção de Dados Pessoais (LGPD)</p></td>      <td rowspan="1" colspan="1"><p>http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709.htm</p></td>     </tr>    </tbody>   </table>
+| Referência | Origem |
+| --- | --- |
+| Resolução Conjunta nº 1, de 2020 | https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o% 20Conjunta&amp;numero=1 |
+| Resolução BCB nº 32, de 2020 | https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o% 20BCB&amp;numero=32 |
+| Lei nº 13.709, de 2018, Lei Geral de Proteção de Dados Pessoais (LGPD) | http://www.planalto.gov.br/ccivil\_03/\_ato2015-2018/2018/lei/L13709.htm |
 
 1\. Introdução
 

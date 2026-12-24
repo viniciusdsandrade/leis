@@ -21,7 +21,9 @@ O SECRETÁRIO DO PATRIMÔNIO DA UNIÃO, DO MINISTÉRIO DO PLANEJAMENTO, DESENVOL
 
 **Art. 1º** Listar e autorizar a alienação do domínio pleno do bem abaixo relacionado, nos termos das Leis nºs 8.666, de 21 de junho de 1993, e nº 13.240, de 30 de dezembro de 2015, observando-se, no que couber, o disposto na Lei nº 9.636, de 15 de maio de 1998, e nas demais normas aplicáveis, dentre elas a Instrução Normativa SPU nº 03, de 11 de agosto de 2010.
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>ENDEREÇO</p></td><td><p>Área(M2)</p></td><td><p>RIP</p></td></tr><tr><td><p>01</p></td><td><p>Av. Prudente de Morais,1641 - Belo Horizonte/MG</p></td><td><p>5.798</p></td><td><p>412300183.500-6</p></td></tr></table>
+| ITEM | ENDEREÇO | Área(M2) | RIP |
+| --- | --- | --- | --- |
+| 01 | Av. Prudente de Morais,1641 - Belo Horizonte/MG | 5.798 | 412300183.500-6 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

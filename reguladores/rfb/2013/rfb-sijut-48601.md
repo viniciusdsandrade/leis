@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48601/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48601/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48601"
-sha256_texto: "461063f072aefe1ab616f030e9aa3777bada52174d874762c8b3eb8fb12c138e"
+sha256_texto: "12c305402d2ca7e796e960cc5bc3f604d6877397e15ae1039caa7249cd15ba52"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 52, de 2 de dezembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE VARGINHA, no uso das atribuições qu
 
 **Art. 1º** Incluída no Registro de Ajudante de Despachante Aduaneiro a(s) seguinte(s) pessoa(s):
 
-<table>   <tr>    <td>    <p>Nº REGISTRO (CPF): </p>    </td>    <td>    <p>NOME: </p>    </td>    <td>    <p>Nº PROCESSO: </p>    </td>   </tr>   <tr>    <td>    <p>100.526.326-44 </p>    </td>    <td>    <p>GRACIELE HELENA FERREIRA </p>    </td>    <td>    <p>10660.723308/2013-30 </p>    </td>   </tr>  </table>
+| Nº REGISTRO (CPF): | NOME: | Nº PROCESSO: |
+| --- | --- | --- |
+| 100.526.326-44 | GRACIELE HELENA FERREIRA | 10660.723308/2013-30 |
 
 NEWTON KLEBER DE ABREU JUNIOR
 

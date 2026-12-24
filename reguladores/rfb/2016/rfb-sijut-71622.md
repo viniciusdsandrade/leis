@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71622/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71622/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71622"
-sha256_texto: "3168e0dc035426de553c2837d6482334ba8bb6cfa7be15851587dfcadd512ab4"
+sha256_texto: "071ce31c3d2097a91f2a1aec083c7c8a9780015d9ee01d46a9820c70cac1b438"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 8, de 18 de fevereiro de 2016
@@ -27,7 +27,10 @@ Art. 1~~º~~ - Autorizado o fornecimento de 6.816 ( seis mil, oitocentas e dezes
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			MARCA  			COMERCIAL  		</td>  		<td>  			CARACTERÍSTICA  			DO  PRODUTO  		</td>  		<td>  			<p>QUANT.  			DE  CAIXAS</p>  		</td>  		<td>  			<p>QUANT.  			DE  UNIDADES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> WHISKY  			WILD TURKEY 101   			</p>  		</td>  		<td>  			<p>CAIXA  			CONTENDO 12 UNIDADES DE 1 L</p>  		</td>  		<td>  			<p>105</p>  		</td>  		<td>  			<p>1.260</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHISKY  			WILD TURKEY   			</p>  		</td>  		<td>  			<p>CAIXA  			CONTENDO 12 UNIDADES DE 1 L</p>  		</td>  		<td>  			<p> 463</p>  		</td>  		<td>  			<p> 5.556</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICA DO PRODUTO | QUANT. DE CAIXAS | QUANT. DE UNIDADES |
+| --- | --- | --- | --- |
+| WHISKY WILD TURKEY 101 | CAIXA CONTENDO 12 UNIDADES DE 1 L | 105 | 1.260 |
+| WHISKY WILD TURKEY | CAIXA CONTENDO 12 UNIDADES DE 1 L | 463 | 5.556 |
 
 Art. 2~~º~~ - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

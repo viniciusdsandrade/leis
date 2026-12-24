@@ -29,7 +29,9 @@ Considerando a avaliação das áreas técnicas do Departamento de Atenção Esp
 
 **Art. 1º** Fica alterado na Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do SUS, o Procedimento a seguir especificado:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOME</p></td><td><p>ALTERAÇÕES</p></td></tr><tr><td><p>0201020033</p></td><td><p>Coleta de material para exame citopatológico de colo de útero</p></td><td><p>Incluir CBO - 2231F9 - Médico residente</p></td></tr></table>
+| CÓDIGO | NOME | ALTERAÇÕES |
+| --- | --- | --- |
+| 0201020033 | Coleta de material para exame citopatológico de colo de útero | Incluir CBO - 2231F9 - Médico residente |
 
 **Art. 2º** Caberá à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde - CGSI/DRAC/SAES/MS,a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do SUS (SIGTAP), com vistas a implantar as alterações definidas por esta Portaria.
 

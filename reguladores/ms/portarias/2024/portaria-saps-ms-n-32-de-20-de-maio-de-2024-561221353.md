@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.092364/2023- 33</p></td>      <td rowspan="1" colspan="1"><p>XXX.025.432- XX</p></td>      <td rowspan="1" colspan="1"><p>MILLER MARCAL FERNANDES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>1505716</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>MONTE ALEGRE</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.092364/2023- 33 | XXX.025.432- XX | MILLER MARCAL FERNANDES DA SILVA | 1505716 | PA | MONTE ALEGRE | 04/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.092364/2023- 33</p></td>      <td rowspan="1" colspan="1"><p>XXX.025.432- XX</p></td>      <td rowspan="1" colspan="1"><p>MILLER MARCAL FERNANDES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>1306164</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>MANAUS</p></td>      <td rowspan="1" colspan="1"><p>08/05/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.092364/2023- 33 | XXX.025.432- XX | MILLER MARCAL FERNANDES DA SILVA | 1306164 | AM | MANAUS | 08/05/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30287/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30287/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30287"
-sha256_texto: "aef4ba7aee78fa94d03e09b22023102b93e5dd96eeaf315cb9563e195c34e9bd"
+sha256_texto: "b902f0167c478d89e3e8347b56994cd309b234b4f63a057dce47b6e2d5d9486d"
 baixado_em: "2026-10-21"
 ---
 # Portaria RFB nº 1301, de 20 de agosto de 2008
@@ -27,6 +27,17 @@ Artigo único. Divulgar, conforme a tabela seguinte, o resultado do desempenho d
 
 UNIDADE: R$ MILHÕES PERÍODO ARRECADAÇÃO BRUTA REALIZADA MENSAL ACUMULADA janeiro de 2008 59.404 597.369 fevereiro de 2008 47.122 603.525 março de 2008 50.012 609.070 abril de 2008 56.209 616.592 maio de 2008 49.307 621.297 junho de 2008 54.456 627.541 julho de 2008 57.362 637.106
 
-<table>   <tbody><tr>    <td colspan="3">     <p>UNIDADE: R$ MILHÕES</p>    </td>    </tr>   <tr>    <td rowspan="2">    <p>PERÍODO </p>    </td>    <td colspan="2">     <p>ARRECADAÇÃO BRUTA REALIZADA</p>    </td>    </tr>   <tr>    <td>    <p>MENSAL </p>    </td>    <td>     <p>ACUMULADA</p>    </td>    </tr>   <tr>    <td>    <p>janeiro de 2008</p>    </td>    <td>     <p>59.404</p>    </td>    <td>    <p>597.369</p>    </td>    </tr>   <tr>    <td>     <p>fevereiro de 2008 </p>    </td>    <td>    <p>47.122</p>    </td>    <td>    <p>603.525</p>     </td>    </tr>   <tr>    <td>    <p>março de 2008 </p>    </td>    <td>    <p>50.012</p>     </td>    <td>    <p>609.070</p>    </td>    </tr>   <tr>    <td>    <p>abril de 2008</p>     </td>    <td>    <p>56.209</p>    </td>    <td>    <p>616.592</p>    </td>    </tr>    <tr>    <td>    <p>maio de 2008</p>    </td>    <td>    <p>49.307</p>    </td>    <td>     <p>621.297</p>    </td>    </tr>   <tr>    <td>    <p>junho de 2008</p>    </td>    <td>     <p>54.456</p>    </td>    <td>    <p>627.541</p>    </td>    </tr>   <tr>    <td>     <p>julho de 2008</p>    </td>    <td>    <p>57.362</p>    </td>    <td>    <p>637.106</p>     </td>    </tr>  </tbody></table>
+<table>
+<tr><td colspan="3">UNIDADE: R$ MILHÕES</td></tr>
+<tr><td rowspan="2">PERÍODO</td><td colspan="2">ARRECADAÇÃO BRUTA REALIZADA</td></tr>
+<tr><td>MENSAL</td><td>ACUMULADA</td></tr>
+<tr><td>janeiro de 2008</td><td>59.404</td><td>597.369</td></tr>
+<tr><td>fevereiro de 2008</td><td>47.122</td><td>603.525</td></tr>
+<tr><td>março de 2008</td><td>50.012</td><td>609.070</td></tr>
+<tr><td>abril de 2008</td><td>56.209</td><td>616.592</td></tr>
+<tr><td>maio de 2008</td><td>49.307</td><td>621.297</td></tr>
+<tr><td>junho de 2008</td><td>54.456</td><td>627.541</td></tr>
+<tr><td>julho de 2008</td><td>57.362</td><td>637.106</td></tr>
+</table>
 
 LINA MARIA VIEIRA

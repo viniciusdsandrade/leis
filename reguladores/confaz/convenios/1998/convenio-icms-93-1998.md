@@ -163,10 +163,30 @@ Nova Redação dada ao Anexo Único pelo Conv. ICMS 87/12, efeitos a partir de 1
 
 ANEXO ÚNICO
 
-<table><tr><td>     <p>      EMPRESAS     </p>    </td>   </tr><tr><td>     <p>      Associação Rede Nacional de Ensino e Pesquisa    (RNP)     </p>    </td>   </tr><tr><td>     <p>      Associação Instituto de Matemática Pura e Aplicada    (IMPA)     </p>    </td>   </tr><tr><td>     <p>      Centro Nacional de Pesquisa em Energia e    Materiais- CNPEM     </p>    </td>   </tr><tr><td>     <p>      Centro de Gestão e Estudos Estratégicos - CGEE     </p>    </td>   </tr><tr><td>     <p>      Instituto de Desenvolvimento Sustentável Mamirauá     </p>    </td>   </tr></table>
+EMPRESAS
+
+Associação Rede Nacional de Ensino e Pesquisa (RNP)
+
+Associação Instituto de Matemática Pura e Aplicada (IMPA)
+
+Centro Nacional de Pesquisa em Energia e Materiais- CNPEM
+
+Centro de Gestão e Estudos Estratégicos - CGEE
+
+Instituto de Desenvolvimento Sustentável Mamirauá
 
 Redação original do Anexo Único dada pelo Conv. ICMS 43/02, efeitos de 17.04.02 a 30.11.12.
 
 ANEXO ÚNICO
 
-<table><tr><td>     <p>      EMPRESAS     </p>    </td>   </tr><tr><td>     <p>      Associação Rede Nacional de Ensino e Pesquisa    (RNP)     </p>    </td>   </tr><tr><td>     <p>      Associação Instituto de Matemática Pura e Aplicada    (IMPA)     </p>    </td>   </tr><tr><td>     <p>      Associação Brasileira de Tecnologia Luz Síncrotron    - ABTLus (LNLS)     </p>    </td>   </tr><tr><td>     <p>      Centro de Gestão e Estudos Estratégicos - CGEE     </p>    </td>   </tr><tr><td>     <p>      Instituto de Desenvolvimento Sustentável Mamirauá     </p>    </td>   </tr></table>
+EMPRESAS
+
+Associação Rede Nacional de Ensino e Pesquisa (RNP)
+
+Associação Instituto de Matemática Pura e Aplicada (IMPA)
+
+Associação Brasileira de Tecnologia Luz Síncrotron - ABTLus (LNLS)
+
+Centro de Gestão e Estudos Estratégicos - CGEE
+
+Instituto de Desenvolvimento Sustentável Mamirauá

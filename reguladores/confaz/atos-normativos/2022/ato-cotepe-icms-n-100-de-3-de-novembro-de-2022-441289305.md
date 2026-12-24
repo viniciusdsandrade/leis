@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda e Planejamento do
 
 **Art. 1º** O item 12 fica acrescido no campo referente ao Estado de São Paulo do Anexo Único do Ato COTEPE/ICMS nº 5, de 10 de janeiro de 2020, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>12.321.219/0001-71</p></td>      <td rowspan="1" colspan="1"><p>388.018.428.119</p></td>      <td rowspan="1" colspan="1"><p>EXSTO BRASIL - SOLUCOES EM POLIURETANO - LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SÃO PAULO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>12</td><td>SP</td><td>12.321.219/0001-71</td><td>388.018.428.119</td><td>EXSTO BRASIL - SOLUCOES EM POLIURETANO - LTDA</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

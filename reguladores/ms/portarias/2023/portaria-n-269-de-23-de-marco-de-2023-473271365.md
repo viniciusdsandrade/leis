@@ -37,4 +37,6 @@ HELVÉCIO MIRANDA MAGALHÃES JUNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código do Gestor</p></td>      <td rowspan="1" colspan="1"><p>Descrição do Gestor</p></td>      <td rowspan="1" colspan="1"><p>Gestão do Recurso</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>120000</p></td>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>2.550.776,40</p></td>     </tr>    </tbody>   </table>
+| Código do Gestor | Descrição do Gestor | Gestão do Recurso | Valor |
+| --- | --- | --- | --- |
+| 120000 | Acre | ESTADUAL | 2.550.776,40 |

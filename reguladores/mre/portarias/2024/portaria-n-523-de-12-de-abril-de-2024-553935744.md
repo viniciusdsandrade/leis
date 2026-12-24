@@ -21,6 +21,9 @@ A MINISTRA DE ESTADO, SUBSTITUTA, DAS RELAÇÕES EXTERIORES, de acordo com o dis
 
 Conceder passaporte diplomático, com base no art. 6º, § 3º, do Decreto 5.978, de 04 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Orgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos Augusto Ayres</p><p>de Freitas Britto</p></td>      <td rowspan="1" colspan="1"><p>Ministro Aposentado do STF</p></td>      <td rowspan="1" colspan="1"><p>Supremo Tribunal Federal</p></td>      <td rowspan="1" colspan="1"><p>2 (dois) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rita de Cássia</p><p>Pinheiro Reis de Britto</p></td>      <td rowspan="1" colspan="1"><p>Cônjuge</p></td>      <td rowspan="1" colspan="1"><p>Supremo Tribunal Federal</p></td>      <td rowspan="1" colspan="1"><p>2 (dois) anos</p></td>     </tr>    </tbody>   </table>
+| Nomes | Função | Orgão | Validade do passaporte |
+| --- | --- | --- | --- |
+| Carlos Augusto Ayres<br>de Freitas Britto | Ministro Aposentado do STF | Supremo Tribunal Federal | 2 (dois) anos |
+| Rita de Cássia<br>Pinheiro Reis de Britto | Cônjuge | Supremo Tribunal Federal | 2 (dois) anos |
 
 MARIA LAURA DA ROCHA

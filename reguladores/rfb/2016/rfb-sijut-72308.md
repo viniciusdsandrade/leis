@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72308/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72308/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72308"
-sha256_texto: "fa5fa47ec1d526baefc6b2779f403ad4795fce29ef491cde985e5932484cbe07"
+sha256_texto: "b9face5dea4de101f3511650608c3bd5dbf7b37bea140c8aa6f0502baef1280e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/BAU nº 9, de 16 de março de 2016
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM BAURU/SP, no uso de suas a
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro, a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p> CPF</p>  		</td>  		<td>  			<p>NOME  			  			</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>360.512.058-02  			  			</p>  		</td>  		<td>  			<p>DIOGO  			FURLAN SILVA</p>  		</td>  		<td>  			<p> 13827.720132/2016-55</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 360.512.058-02 | DIOGO FURLAN SILVA | 13827.720132/2016-55 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

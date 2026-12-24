@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda e Planejamento do Estado 
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>752.</p> </td> <td> <p>FULL COPTERS AVIATION LTDA</p> <p>CNPJ: 22.456.279/0001-55</p> <p>IE: 165.278.662.110</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>752.</td><td>FULL COPTERS AVIATION LTDA<br>CNPJ: 22.456.279/0001-55<br>IE: 165.278.662.110</td></tr>
+</table>
 
 ”.
 

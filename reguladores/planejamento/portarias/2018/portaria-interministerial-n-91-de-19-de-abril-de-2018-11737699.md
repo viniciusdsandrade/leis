@@ -45,4 +45,65 @@ Ministro de Estado da Defesa Substituto
 
 Quantitativo de profissionais a ser contratado, por tempo determinado, conforme dispõe o art. 2º, inciso IV, alínea "a" da Lei nº 8.745, de 1993.
 
-<table><tr></tr><tr><td><p>Atividade</p></td><td><p>Escolaridade</p></td><td><p>Quantidade</p></td></tr><tr><td><p>Administrador</p></td><td><p>NS</p></td><td><p>2</p></td></tr><tr><td><p>Analista de Desenvolvimento de Sistema</p></td><td><p>NS</p></td><td><p>1</p></td></tr><tr><td><p>Arquiteto Urbanista</p></td><td><p>NS</p></td><td><p>1</p></td></tr><tr><td><p>Bibliotecário</p></td><td><p>NS</p></td><td><p>1</p></td></tr><tr><td><p>Contador</p></td><td><p>NS</p></td><td><p>2</p></td></tr><tr><td><p>Engenheiro Eletricista</p></td><td><p>NS</p></td><td><p>1</p></td></tr><tr><td><p>Engenheiro Sanitarista</p></td><td><p>NS</p></td><td><p>1</p></td></tr><tr><td><p>Geólogo</p></td><td><p>NS</p></td><td><p>1</p></td></tr><tr><td><p>Nutricionista</p></td><td><p>NS</p></td><td><p>3</p></td></tr><tr><td><p>Almoxarife</p></td><td><p>NI</p></td><td><p>2</p></td></tr><tr><td><p>Apontador de Mão de Obra</p></td><td><p>NI</p></td><td><p>1</p></td></tr><tr><td><p>Assistente Administrativo</p></td><td><p>NI</p></td><td><p>18</p></td></tr><tr><td><p>Mecânico de Refrigeração</p></td><td><p>NI</p></td><td><p>2</p></td></tr><tr><td><p>Técnico de Arquivo</p></td><td><p>NI</p></td><td><p>1</p></td></tr><tr><td><p>Técnico de Laboratório de Análises Físico-Químicas</p></td><td><p>NI</p></td><td><p>3</p></td></tr><tr><td><p>Técnico de Obras Civis</p></td><td><p>NI</p></td><td><p>3</p></td></tr><tr><td><p>Técnico em Manutenção de Equipamentos de Informática</p></td><td><p>NI</p></td><td><p>1</p></td></tr><tr><td><p>Técnico em Segurança Do Trabalho</p></td><td><p>NI</p></td><td><p>10</p></td></tr><tr><td><p>Telefonista</p></td><td><p>NI</p></td><td><p>1</p></td></tr><tr><td><p>Topógrafo</p></td><td><p>NI</p></td><td><p>8</p></td></tr><tr><td><p>Ajudante de Estruturas Metálicas</p></td><td><p>NA</p></td><td><p>1</p></td></tr><tr><td><p>Armador de Estrutura de Concreto Armado</p></td><td><p>NA</p></td><td><p>2</p></td></tr><tr><td><p>Auxiliar de Cozinha</p></td><td><p>NA</p></td><td><p>19</p></td></tr><tr><td><p>Auxiliar de Limpeza</p></td><td><p>NA</p></td><td><p>14</p></td></tr><tr><td><p>Auxiliar de Manutenção Predial</p></td><td><p>NA</p></td><td><p>4</p></td></tr><tr><td><p>Auxiliar de Mecânico de Autos</p></td><td><p>NA</p></td><td><p>3</p></td></tr><tr><td><p>Borracheiro</p></td><td><p>NA</p></td><td><p>11</p></td></tr><tr><td><p>Carpinteiro</p></td><td><p>NA</p></td><td><p>12</p></td></tr><tr><td><p>Cozinheiro de Embarcações</p></td><td><p>NA</p></td><td><p>2</p></td></tr><tr><td><p>Cozinheiro em Geral</p></td><td><p>NA</p></td><td><p>27</p></td></tr><tr><td><p>Detonador</p></td><td><p>NA</p></td><td><p>4</p></td></tr><tr><td><p>Eletricista de Instalações</p></td><td><p>NA</p></td><td><p>2</p></td></tr><tr><td><p>Eletricista de Instalações (Veículos Automotores)</p></td><td><p>NA</p></td><td><p>10</p></td></tr><tr><td><p>Encanador</p></td><td><p>NA</p></td><td><p>2</p></td></tr><tr><td><p>Ferramenteiro</p></td><td><p>NA</p></td><td><p>11</p></td></tr><tr><td><p>Garçon</p></td><td><p>NA</p></td><td><p>1</p></td></tr><tr><td><p>Lixador de Peças de Metal</p></td><td><p>NA</p></td><td><p>3</p></td></tr><tr><td><p>Lubrificador de Automóveis</p></td><td><p>NA</p></td><td><p>10</p></td></tr><tr><td><p>Marinheiro Fluvial de Máquinas</p></td><td><p>NA</p></td><td><p>8</p></td></tr><tr><td><p>Mecânico de Manutenção de Máquinas de Construção</p></td><td><p>NA</p></td><td><p>3</p></td></tr><tr><td><p>Mecânico de Manutenção de Máquinas em Geral</p></td><td><p>NA</p></td><td><p>17</p></td></tr><tr><td><p>Mestre de Soldagem</p></td><td><p>NA</p></td><td><p>1</p></td></tr><tr><td><p>Mestre Fluvial</p></td><td><p>NA</p></td><td><p>2</p></td></tr><tr><td><p>Montador de Estruturas Metálicas de Embarcações</p></td><td><p>NA</p></td><td><p>2</p></td></tr><tr><td><p>Motorista de Caminhão</p></td><td><p>NA</p></td><td><p>62</p></td></tr><tr><td><p>Operador de Betoneira</p></td><td><p>NA</p></td><td><p>7</p></td></tr><tr><td><p>Operador de Britador de Mandíbulas</p></td><td><p>NA</p></td><td><p>3</p></td></tr><tr><td><p>Operador de Jato Abrasivo</p></td><td><p>NA</p></td><td><p>2</p></td></tr><tr><td><p>Operador de Máquina de Perfuratriz</p></td><td><p>NA</p></td><td><p>3</p></td></tr><tr><td><p>Operador de Máquinas de Construção Civil E Minerações</p></td><td><p>NA</p></td><td><p>72</p></td></tr><tr><td><p>Operador de Motosserra</p></td><td><p>NA</p></td><td><p>2</p></td></tr><tr><td><p>Pedreiro</p></td><td><p>NA</p></td><td><p>11</p></td></tr><tr><td><p>Piloto Fluvial</p></td><td><p>NA</p></td><td><p>2</p></td></tr><tr><td><p>Pintor de Obras</p></td><td><p>NA</p></td><td><p>19</p></td></tr><tr><td><p>Prático de Portos</p></td><td><p>NA</p></td><td><p>2</p></td></tr><tr><td><p>Servente de Obras</p></td><td><p>NA</p></td><td><p>180</p></td></tr><tr><td><p>Soldador</p></td><td><p>NA</p></td><td><p>7</p></td></tr><tr><td><p>Soldador Elétrico</p></td><td><p>NA</p></td><td><p>1</p></td></tr><tr><td><p>Vigia</p></td><td><p>NA</p></td><td><p>30</p></td></tr><tr><td><p>Total de Atividades</p></td><td><p></p></td><td><p>637</p></td></tr></table>
+| Atividade | Escolaridade | Quantidade |
+| --- | --- | --- |
+| Administrador | NS | 2 |
+| Analista de Desenvolvimento de Sistema | NS | 1 |
+| Arquiteto Urbanista | NS | 1 |
+| Bibliotecário | NS | 1 |
+| Contador | NS | 2 |
+| Engenheiro Eletricista | NS | 1 |
+| Engenheiro Sanitarista | NS | 1 |
+| Geólogo | NS | 1 |
+| Nutricionista | NS | 3 |
+| Almoxarife | NI | 2 |
+| Apontador de Mão de Obra | NI | 1 |
+| Assistente Administrativo | NI | 18 |
+| Mecânico de Refrigeração | NI | 2 |
+| Técnico de Arquivo | NI | 1 |
+| Técnico de Laboratório de Análises Físico-Químicas | NI | 3 |
+| Técnico de Obras Civis | NI | 3 |
+| Técnico em Manutenção de Equipamentos de Informática | NI | 1 |
+| Técnico em Segurança Do Trabalho | NI | 10 |
+| Telefonista | NI | 1 |
+| Topógrafo | NI | 8 |
+| Ajudante de Estruturas Metálicas | NA | 1 |
+| Armador de Estrutura de Concreto Armado | NA | 2 |
+| Auxiliar de Cozinha | NA | 19 |
+| Auxiliar de Limpeza | NA | 14 |
+| Auxiliar de Manutenção Predial | NA | 4 |
+| Auxiliar de Mecânico de Autos | NA | 3 |
+| Borracheiro | NA | 11 |
+| Carpinteiro | NA | 12 |
+| Cozinheiro de Embarcações | NA | 2 |
+| Cozinheiro em Geral | NA | 27 |
+| Detonador | NA | 4 |
+| Eletricista de Instalações | NA | 2 |
+| Eletricista de Instalações (Veículos Automotores) | NA | 10 |
+| Encanador | NA | 2 |
+| Ferramenteiro | NA | 11 |
+| Garçon | NA | 1 |
+| Lixador de Peças de Metal | NA | 3 |
+| Lubrificador de Automóveis | NA | 10 |
+| Marinheiro Fluvial de Máquinas | NA | 8 |
+| Mecânico de Manutenção de Máquinas de Construção | NA | 3 |
+| Mecânico de Manutenção de Máquinas em Geral | NA | 17 |
+| Mestre de Soldagem | NA | 1 |
+| Mestre Fluvial | NA | 2 |
+| Montador de Estruturas Metálicas de Embarcações | NA | 2 |
+| Motorista de Caminhão | NA | 62 |
+| Operador de Betoneira | NA | 7 |
+| Operador de Britador de Mandíbulas | NA | 3 |
+| Operador de Jato Abrasivo | NA | 2 |
+| Operador de Máquina de Perfuratriz | NA | 3 |
+| Operador de Máquinas de Construção Civil E Minerações | NA | 72 |
+| Operador de Motosserra | NA | 2 |
+| Pedreiro | NA | 11 |
+| Piloto Fluvial | NA | 2 |
+| Pintor de Obras | NA | 19 |
+| Prático de Portos | NA | 2 |
+| Servente de Obras | NA | 180 |
+| Soldador | NA | 7 |
+| Soldador Elétrico | NA | 1 |
+| Vigia | NA | 30 |
+| Total de Atividades |  | 637 |

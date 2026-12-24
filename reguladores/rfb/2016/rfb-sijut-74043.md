@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/74043/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/74043/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "74043"
-sha256_texto: "f4ede8de0fc7a38c8429c319b1dbc62fbdd1691ae970371c14a6e1003098e93f"
+sha256_texto: "51f69cce7c1d615b1f01e2805766b701b45ee0922a727b87adf237d8608818a4"
 baixado_em: "2026-10-16"
 ---
 # Portaria SRRF08 nº 36, de 16 de maio de 2016
@@ -33,4 +33,21 @@ JOSÉ GUILHERME ANTUNES DE VASCONCELOS
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>FAMÍLIA</p>  		</td>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Origem</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>097622439528021411110862</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>278012163628021411107090</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>017140782128021411113081</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>421130673928021411107998</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>372174018728021411114596</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>267717215228021411104186</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>195936103128021411111146</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>370893032128021411112690</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>219402560928021411101010</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>021419498128021411112029</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>295424583828021411102063</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>365378051828021411118801</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>052964772528021411100206</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>109193215228021411106018</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>227328580328021411101432</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>397857508406031415111020</p>  		</td>  		<td>  			<p>DRF/  			Campinas</p>  		</td>  	</tr>  </table>
+| FAMÍLIA | Delegacia da Receita Federal do Brasil de Origem |
+| --- | --- |
+| 097622439528021411110862 | DRF/ Campinas |
+| 278012163628021411107090 | DRF/ Campinas |
+| 017140782128021411113081 | DRF/ Campinas |
+| 421130673928021411107998 | DRF/ Campinas |
+| 372174018728021411114596 | DRF/ Campinas |
+| 267717215228021411104186 | DRF/ Campinas |
+| 195936103128021411111146 | DRF/ Campinas |
+| 370893032128021411112690 | DRF/ Campinas |
+| 219402560928021411101010 | DRF/ Campinas |
+| 021419498128021411112029 | DRF/ Campinas |
+| 295424583828021411102063 | DRF/ Campinas |
+| 365378051828021411118801 | DRF/ Campinas |
+| 052964772528021411100206 | DRF/ Campinas |
+| 109193215228021411106018 | DRF/ Campinas |
+| 227328580328021411101432 | DRF/ Campinas |
+| 397857508406031415111020 | DRF/ Campinas |

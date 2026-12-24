@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51061/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51061/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51061"
-sha256_texto: "5f8996ae7cca7ee52933283de9cd3e6d3b5d58449e11dacd03dacbe98f1adbd6"
+sha256_texto: "e4b4ad241b803c2ca3b73891a1e3afff662fc7c6cbb1ce2258d0898d1d0956fa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 71, de 18 de março de 2014
@@ -25,6 +25,8 @@ DANIEL DE SOUZA TRIGUEIRO, Chefe Substituto da Seção de Programação, Avalia�
 
 1\. Autorizar o fornecimento de 2.166(dois mil, cento e sessenta e seis) ) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>ROYAL SALUTE 21 YEARS</p>    </td>    <td>    <p>Caixas de 6 garrafas de 700 ml, 40 GL, idade 21 anos,</p>    </td>    <td>    <p>2.166</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| ROYAL SALUTE 21 YEARS | Caixas de 6 garrafas de 700 ml, 40 GL, idade 21 anos, | 2.166 |
 
 DANIEL DE SOUZA TRIGUEIRO

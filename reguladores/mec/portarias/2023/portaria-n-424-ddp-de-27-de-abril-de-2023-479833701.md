@@ -29,7 +29,11 @@ Nº de Vagas: 02 (duas), sendo um delas, preferencialmente, reservada para candi
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Gustavo dos Santos Raupp</p></td>      <td rowspan="1" colspan="1"><p>9,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Paula Vieira de Mello</p></td>      <td rowspan="1" colspan="1"><p>8,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Jhonathan Alcides Elpo</p></td>      <td rowspan="1" colspan="1"><p>8,30</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Gustavo dos Santos Raupp | 9,64 |
+| 2º | Paula Vieira de Mello | 8,38 |
+| 3º | Jhonathan Alcides Elpo | 8,30 |
 
 Lista de candidatos com deficiência:
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43050/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43050/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43050"
-sha256_texto: "b347f729b1468b2d2c049f03173b3afea256b62b27581afa4df2b553b152e319"
+sha256_texto: "1b334fa11ce1aa235162cae8d42003f5e8a43fad2bf3d9e93d452420d9397b94"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/LON nº 46, de 13 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM LONDRINA-PR, no uso das atribuições
 
 **Art. 1°** - Incluir no Registro de Ajudante de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p> Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Nº processo</p>    </td>   </tr>   <tr>    <td>    <p>MAGALI GLÓRIA DE PAULA VIANA</p>    </td>    <td>    <p>029.906.949-43</p>    </td>    <td>    <p>11633.720114/2013-72</p>    </td>   </tr>  </table>
+| Nome | CPF | Nº processo |
+| --- | --- | --- |
+| MAGALI GLÓRIA DE PAULA VIANA | 029.906.949-43 | 11633.720114/2013-72 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

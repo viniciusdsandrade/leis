@@ -47,8 +47,17 @@ RELAÇÃO DE EMPREENDIMENTOS:
 
 A - Programa de Pavimentação, Recuperação e Manutenção de Rodovias:
 
-<table><tr></tr><tr><td><p>RODOVIAS</p></td><td><p>DETALHAMENTO DO TRECHO</p></td><td><p>CUSTO (R$)</p></td></tr><tr><td><p>RR-325</p></td><td><p>Entronc. BR-174 - (RR-325 Mucajai) km (0,00) x RR-205 (151,50)</p></td><td><p>4.000.000,00</p></td></tr><tr><td><p>RR-203</p></td><td><p>Entronc. BR-174 (km 0,00) x Tepequem (km105,44)</p></td><td><p>5.000.000,00</p></td></tr><tr><td><p>RR-342</p></td><td><p>ENTRONC. BR-174 (KM 0,00) X KM Vila do Taiano (km 46,03)</p></td><td><p>2.000.000,00</p></td></tr><tr><td><p>RR-205</p></td><td><p>Rotatória da Cidade Satélite x Vila Reislândia</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>TOTAL A</p></td><td><p>12.000.000,00</p></td></tr></table>
+| RODOVIAS | DETALHAMENTO DO TRECHO | CUSTO (R$) |
+| --- | --- | --- |
+| RR-325 | Entronc. BR-174 - (RR-325 Mucajai) km (0,00) x RR-205 (151,50) | 4.000.000,00 |
+| RR-203 | Entronc. BR-174 (km 0,00) x Tepequem (km105,44) | 5.000.000,00 |
+| RR-342 | ENTRONC. BR-174 (KM 0,00) X KM Vila do Taiano (km 46,03) | 2.000.000,00 |
+| RR-205 | Rotatória da Cidade Satélite x Vila Reislândia | 1.000.000,00 |
+| TOTAL A | 12.000.000,00 |  |
 
 CRONOGRAMA FINANCEIRO
 
-<table><tr></tr><tr><td><p>PROGRAMA</p></td><td><p>1º TRIMESTRE</p></td><td><p>2º TRIMESTRE</p></td><td><p>3º TRIMESTRE</p></td><td><p>4º TRIMESTRE</p></td><td><p>TOTAL P/PROGRAMA</p></td></tr><tr><td><p>A</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>12.000.000,00</p></td><td><p>12.000.000,00</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>0,0</p></td><td><p>12.000.000,00</p></td><td><p>12.000.000,00</p></td></tr></table>
+| PROGRAMA | 1º TRIMESTRE | 2º TRIMESTRE | 3º TRIMESTRE | 4º TRIMESTRE | TOTAL P/PROGRAMA |
+| --- | --- | --- | --- | --- | --- |
+| A | 0,0 | 0,0 | 0,0 | 12.000.000,00 | 12.000.000,00 |
+| TOTAL GERAL | 0,0 | 0,0 | 0,0 | 12.000.000,00 | 12.000.000,00 |

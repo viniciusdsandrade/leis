@@ -31,4 +31,7 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 EQUIPES DE ATENÇÃO PRIMÁRIA PRISIONAL DESCREDENCIADAS E COM CANCELAMENTO DA HOMOLOGAÇÃO DOS INE, POR MUNICÍPIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Poços de Caldas</p></td>      <td rowspan="1" colspan="1"><p>3151800</p></td>      <td rowspan="1" colspan="1"><p>7805268</p></td>      <td rowspan="1" colspan="1"><p>1586130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Erechim</p></td>      <td rowspan="1" colspan="1"><p>4307005</p></td>      <td rowspan="1" colspan="1"><p>2249081</p></td>      <td rowspan="1" colspan="1"><p>1545256</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES | INE |
+| --- | --- | --- | --- | --- |
+| MG | Poços de Caldas | 3151800 | 7805268 | 1586130 |
+| RS | Erechim | 4307005 | 2249081 | 1545256 |

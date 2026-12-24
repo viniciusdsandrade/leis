@@ -31,7 +31,15 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado o número de leitos da Unidade de Terapia Intensiva Adulto Tipo III (UTI), do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>SP</p></td></tr><tr><td><p>Município</p></td><td><p>São Paulo</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>Hospital BP - Real e Benemérita Associação Portuguesa de Beneficência</p></td></tr><tr><td><p>Gestão</p></td><td><p>Municipal</p></td></tr><tr><td><p>CNES</p></td><td><p>2080575</p></td></tr><tr><td><p>Total de leitos habilitados SUS e código de habilitação</p></td><td><p>95 leitos UTI Adulto Tipo III - Cód. 26.04</p></td></tr><tr><td><p>Nº de leitos SUS desabilitados e código de habilitação</p></td><td><p>45 Leitos UTI Adulto Tipo III - Cód. 26.04</p></td></tr><tr><td><p>Total de leitos de UTI habilitados SUS remanescentes</p></td><td><p>50 Leitos UTI Adulto Tipo III - Cód. 26.04</p></td></tr></table>
+| UF | SP |
+| --- | --- |
+| Município | São Paulo |
+| Estabelecimento | Hospital BP - Real e Benemérita Associação Portuguesa de Beneficência |
+| Gestão | Municipal |
+| CNES | 2080575 |
+| Total de leitos habilitados SUS e código de habilitação | 95 leitos UTI Adulto Tipo III - Cód. 26.04 |
+| Nº de leitos SUS desabilitados e código de habilitação | 45 Leitos UTI Adulto Tipo III - Cód. 26.04 |
+| Total de leitos de UTI habilitados SUS remanescentes | 50 Leitos UTI Adulto Tipo III - Cód. 26.04 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

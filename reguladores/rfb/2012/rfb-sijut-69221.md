@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69221/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69221/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69221"
-sha256_texto: "ab519c123de928634d420b8de0c328ff6252c4038a80386f49b6325bb6fb79a9"
+sha256_texto: "14c4631b64a1548f6306c7d62367cba854ea74ed833078d0171b2d778ab55546"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/TSA nº 2, de 24 de outubro de 2012
@@ -25,7 +25,10 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM TERESINA/PI , tendo em vista a compe
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – inadimplência , por três meses consecutivos ou seis meses alternados, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  											<col>  											<col>  											<col>  											<col>  											<tr>  												<td>  													<p>CNPJ  													  													</p>  												</td>  												<td>  													<p>NOME  													EMPRESARIAL   													</p>  												</td>  												<td>  													<p>PROCESSO  													  													</p>  												</td>  												<td>  													<p>DT.  													EFEITO   													</p>  												</td>  											</tr>  											<tr>  												<td>  													<p>06.837.694/0001-00  													  													</p>  												</td>  												<td>  													<p>TRANSPORTES  													ZUCA LOPES LTDA   													</p>  												</td>  												<td>  													<p>10384.723050/2012-05  													  													</p>  												</td>  												<td>  													<p>01/11/2012  													  													</p>  												</td>  											</tr>  											<tr>  												<td>  													<p>06.408.991/0001-22  													  													</p>  												</td>  												<td>  													<p>JACOB  													VEICULOS MOTORES LTDA   													</p>  												</td>  												<td>  													<p>10384.723096/2012-16  													  													</p>  												</td>  												<td>  													<p>01/11/2012  													  													</p>  												</td>  											</tr>  										</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 06.837.694/0001-00 | TRANSPORTES ZUCA LOPES LTDA | 10384.723050/2012-05 | 01/11/2012 |
+| 06.408.991/0001-22 | JACOB VEICULOS MOTORES LTDA | 10384.723096/2012-16 | 01/11/2012 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

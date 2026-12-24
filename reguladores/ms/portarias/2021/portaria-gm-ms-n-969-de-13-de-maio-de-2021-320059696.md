@@ -55,8 +55,12 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE QUALIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEDUZIDO ( ANO R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>250750</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PESSOA</p></td>      <td rowspan="1" colspan="1"><p>7064659</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 3.472/GM/MS, DE 26 DE OUTUBRO DE 2018</p></td>      <td rowspan="1" colspan="1"><p>105.528,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | PORTARIA DE QUALIFICAÇÃO | VALOR A SER DEDUZIDO ( ANO R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | 250750 | JOÃO PESSOA | 7064659 | MUNICIPAL | USB | PORTARIA Nº 3.472/GM/MS, DE 26 DE OUTUBRO DE 2018 | 105.528,00 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA QUALIFICAÇÃO (MÊS)</p></td>      <td rowspan="1" colspan="1"><p>PERÍODO REFERENCIADO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEVOLVIDO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>250750</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PESSOA</p></td>      <td rowspan="1" colspan="1"><p>7064659</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>8.794,00</p></td>      <td rowspan="1" colspan="1"><p>DA 5ª PARCELA DE 2019 ATÉ À 5ª PARCELA DE 2021</p></td>      <td rowspan="1" colspan="1"><p>219.850,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | VALOR DA QUALIFICAÇÃO (MÊS) | PERÍODO REFERENCIADO | VALOR A SER DEVOLVIDO (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | 250750 | JOÃO PESSOA | 7064659 | MUNICIPAL | USB | 8.794,00 | DA 5ª PARCELA DE 2019 ATÉ À 5ª PARCELA DE 2021 | 219.850,00 |

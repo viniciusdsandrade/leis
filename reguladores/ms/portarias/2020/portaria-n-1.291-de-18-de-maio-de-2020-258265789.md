@@ -43,4 +43,9 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>260600</p></td><td><p>PE</p></td><td><p>GARANHUNS</p></td><td><p>7248202</p></td><td><p>MUNICIPAL</p></td><td><p>113119</p></td><td><p>USA</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>116.652,00</p></td></tr><tr><td><p>260600</p></td><td><p>PE</p></td><td><p>GARANHUNS</p></td><td><p>7248245</p></td><td><p>MUNICIPAL</p></td><td><p>113134</p></td><td><p>USB</p></td><td></td><td><p>105.528,00</p></td></tr><tr><td><p>261500</p></td><td><p>PE</p></td><td><p>TAQUARITINGA DO NORTE</p></td><td><p>6503381</p></td><td><p>MUNICIPAL</p></td><td><p>111640</p></td><td><p>USB</p></td><td></td><td><p>105.528,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>327.708,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | PROPOSTA | DESCRIÇÃO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 260600 | PE | GARANHUNS | 7248202 | MUNICIPAL | 113119 | USA | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | 116.652,00 |
+| 260600 | PE | GARANHUNS | 7248245 | MUNICIPAL | 113134 | USB |  | 105.528,00 |
+| 261500 | PE | TAQUARITINGA DO NORTE | 6503381 | MUNICIPAL | 111640 | USB |  | 105.528,00 |
+| TOTAL | 327.708,00 |  |  |  |  |  |  |  |

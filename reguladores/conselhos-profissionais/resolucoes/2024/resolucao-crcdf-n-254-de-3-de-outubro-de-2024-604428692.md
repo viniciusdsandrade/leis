@@ -31,11 +31,27 @@ CONSIDERANDO a análise da execução orçamentária, foi verificada a necessida
 
 SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.</p></td>      <td rowspan="1" colspan="1"><p>CONTROLES DO ORÇAMENTO - EXECUÇÃO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>EXECUÇÃO DA DESPESA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>DESPESA CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.006</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Transporte</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>    </tbody>   </table>
+| 6. | CONTROLES DO ORÇAMENTO - EXECUÇÃO |  |  |
+| --- | --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA |  |  |
+| 6.3.1 | DESPESA CORRENTES |  |  |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS |  |  |
+| 6.3.1.3.02 | SERVIÇOS |  |  |
+| 6.3.1.3.02.01 | SERVIÇOS |  |  |
+| 6.3.1.3.02.01.006 | Serviços de Transporte | R$ | 3.000,00 |
+|  | TOTAL | R$ | 3.000,00 |
 
 **Art. 2º** - Para a abertura do presente Crédito Adicional será utilizado recursos advindos anulação parcial de dotação orçamentária, em conformidade com o item III do § 1º, art. 43, da Lei n.º 4.320, conforme dotação descriminada abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.</p></td>      <td rowspan="1" colspan="1"><p>CONTROLES DO ORÇAMENTO - EXECUÇÃO</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>EXECUÇÃO DA DESPESA</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>Locação de bens Móveis, Máquinas e Equip.</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>3.000,0</p></td>     </tr>    </tbody>   </table>
+| 6. | CONTROLES DO ORÇAMENTO - EXECUÇÃO |  |  |
+| --- | --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA |  |  |
+| 6.3.1 | DESPESAS CORRENTES |  |  |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS |  |  |
+| 6.3.1.3.02 | SERVIÇOS |  |  |
+| 6.3.1.3.02.01 | SERVIÇOS |  |  |
+| 6.3.1.3.02.01.026 | Locação de bens Móveis, Máquinas e Equip. | R$ | 3.000,00 |
+|  | TOTAL | R$ | 3.000,0 |
 
 **Art. 3º** - Esta Resolução entra em vigor na data de sua assinatura.
 

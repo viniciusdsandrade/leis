@@ -31,4 +31,20 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>AUTO VIAÇÃO GOIANÉSIA LTDA</p></td><td><p>03.641.223/0001-26</p></td><td><p>76</p></td></tr><tr><td><p>CRUZEIRO DO NORTE TRANSPORTES EIRELI</p></td><td><p>04.110.258/0001-00</p></td><td><p>91</p></td></tr><tr><td><p>EMPRESA DE ÔNIBUS PÁSSARO MARRON S/A</p></td><td><p>61.563.557/0001-25</p></td><td><p>46</p></td></tr><tr><td><p>EMPRESAS REUNIDAS PAULISTA DE TRANSPORTES LTDA</p></td><td><p>44.993.632/0001-79</p></td><td><p>49</p></td></tr><tr><td><p>EMTRAM EMPRESA DE TRANSPORTES MACAUBENSE LTDA.</p></td><td><p>16.041.592/0001-20</p></td><td><p>135</p></td></tr><tr><td><p>EXPRESSO JOIA TRANSPORTE DE PASSAGEIROS - EIRELI</p></td><td><p>04.680.853/0001-72</p></td><td><p>67</p></td></tr><tr><td><p>EXPRESSO MARINGÁ LTDA</p></td><td><p>79.111.779/0001-72</p></td><td><p>83</p></td></tr><tr><td><p>EXPRESSO SAO JOSE DO TOCANTINS LTDA</p></td><td><p>02.227.767/0001-83</p></td><td><p>97</p></td></tr><tr><td><p>EXPRESSO TRANSPEN LTDA.</p></td><td><p>13.207.092/0001-27</p></td><td><p>44</p></td></tr><tr><td><p>EXPRESSO UNIÃO LTDA</p></td><td><p>19.350.180/0001-60</p></td><td><p>89</p></td></tr><tr><td><p>LOPESTUR-LOPES TURISMO E TRANSPORTES LTDA</p></td><td><p>89.484.372/0001-44</p></td><td><p>87</p></td></tr><tr><td><p>RÁPIDO MARAJÓ LTDA</p></td><td><p>01.017.201/0001-64</p></td><td><p>75</p></td></tr><tr><td><p>REUNIDAS TURISMO S.A.</p></td><td><p>04.176.082/0001-80</p></td><td><p>06</p></td></tr><tr><td><p>TRANSNORTE S/A</p></td><td><p>18.472.288/0001-62</p></td><td><p>31</p></td></tr><tr><td><p>VIAÇÃO PÁSSARO VERDE LTDA</p></td><td><p>17.257.916/0001-24</p></td><td><p>64</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| AUTO VIAÇÃO GOIANÉSIA LTDA | 03.641.223/0001-26 | 76 |
+| CRUZEIRO DO NORTE TRANSPORTES EIRELI | 04.110.258/0001-00 | 91 |
+| EMPRESA DE ÔNIBUS PÁSSARO MARRON S/A | 61.563.557/0001-25 | 46 |
+| EMPRESAS REUNIDAS PAULISTA DE TRANSPORTES LTDA | 44.993.632/0001-79 | 49 |
+| EMTRAM EMPRESA DE TRANSPORTES MACAUBENSE LTDA. | 16.041.592/0001-20 | 135 |
+| EXPRESSO JOIA TRANSPORTE DE PASSAGEIROS - EIRELI | 04.680.853/0001-72 | 67 |
+| EXPRESSO MARINGÁ LTDA | 79.111.779/0001-72 | 83 |
+| EXPRESSO SAO JOSE DO TOCANTINS LTDA | 02.227.767/0001-83 | 97 |
+| EXPRESSO TRANSPEN LTDA. | 13.207.092/0001-27 | 44 |
+| EXPRESSO UNIÃO LTDA | 19.350.180/0001-60 | 89 |
+| LOPESTUR-LOPES TURISMO E TRANSPORTES LTDA | 89.484.372/0001-44 | 87 |
+| RÁPIDO MARAJÓ LTDA | 01.017.201/0001-64 | 75 |
+| REUNIDAS TURISMO S.A. | 04.176.082/0001-80 | 06 |
+| TRANSNORTE S/A | 18.472.288/0001-62 | 31 |
+| VIAÇÃO PÁSSARO VERDE LTDA | 17.257.916/0001-24 | 64 |

@@ -31,7 +31,10 @@ Considerando a avaliação da Coordenação-Geral da Atenção Especializada do 
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir para realizar Serviço de Assistência de Alta Complexidade em Laboratório de Eletrofisiologia:
 
-<table><tr></tr><tr><td><p>Hospital/Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Santa Casa de Misericórdia de Belo Horizonte/MG</p></td><td><p>0027014</p></td><td><p>17.209.891/0001-93</p></td></tr><tr><td><p>Laboratório de Eletrofisiologia (cód. 08.07)</p></td></tr></table>
+| Hospital/Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| Santa Casa de Misericórdia de Belo Horizonte/MG | 0027014 | 17.209.891/0001-93 |
+| Laboratório de Eletrofisiologia (cód. 08.07) |  |  |
 
 **Art. 2º** Para custeio dessa habilitação não será necessária alocação de recurso pelo Ministério da Saúde, o recurso que será utilizado será disponibilizado na PPI Programação Pactuada Integrada.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70515/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70515/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70515"
-sha256_texto: "02110cfda448884d815acb5dd8bc573e3755a52bbbeeea504df9b3708dbbbdb2"
+sha256_texto: "29134e886633c7471b67ede14335334bb487ba8f6830736a66352ad33a3d2d3e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 38, de 15 de dezembro de 2015
@@ -29,7 +29,9 @@ Art. 1~~º~~ INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ
 
 Novo segmento
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>CNPJ</p>  				</td>  				<td>  					<p>NOME  					EMPRESARIAL</p>  				</td>  				<td>  					<p>PROCESSO</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>09.370.036/0001-31</p>  				</td>  				<td>  					<p>BENEMETALLO  					IND COM DE METAIS E SUCATAS LTDA</p>  				</td>  				<td>  					<p>11065723473201535</p>  				</td>  			</tr>  		</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 09.370.036/0001-31 | BENEMETALLO IND COM DE METAIS E SUCATAS LTDA | 11065723473201535 |
 
 Art. 2~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

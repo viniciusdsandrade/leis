@@ -31,7 +31,12 @@ Anexo IRedução no Anexo II do Decreto Nº 11.927, de 22 de Fevereiro de 2024 -
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="11"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mar</p></td>      <td rowspan="1" colspan="1"><p>Até Abr</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28000 Ministério do Desenvolvimento, Indústria, Comércio e Serviços</p></td>      <td rowspan="1" colspan="1"><p>10.058</p></td>      <td rowspan="1" colspan="1"><p>13.411</p></td>      <td rowspan="1" colspan="1"><p>16.763</p></td>      <td rowspan="1" colspan="1"><p>20.116</p></td>      <td rowspan="1" colspan="1"><p>23.469</p></td>      <td rowspan="1" colspan="1"><p>26.821</p></td>      <td rowspan="1" colspan="1"><p>30.174</p></td>      <td rowspan="1" colspan="1"><p>40.232</p></td>      <td rowspan="1" colspan="1"><p>50.290</p></td>      <td rowspan="1" colspan="1"><p>60.348</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="11">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mar</td><td>Até Abr</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>28000 Ministério do Desenvolvimento, Indústria, Comércio e Serviços</td><td>10.058</td><td>13.411</td><td>16.763</td><td>20.116</td><td>23.469</td><td>26.821</td><td>30.174</td><td>40.232</td><td>50.290</td><td>60.348</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -43,7 +48,12 @@ Anexo IIAcréscimo ao Anexo II do Decreto Nº 11.927, de 22 de Fevereiro de 2024
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="11"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mar</p></td>      <td rowspan="1" colspan="1"><p>Até Abr</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>69000 Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte</p></td>      <td rowspan="1" colspan="1"><p>10.058</p></td>      <td rowspan="1" colspan="1"><p>13.411</p></td>      <td rowspan="1" colspan="1"><p>16.763</p></td>      <td rowspan="1" colspan="1"><p>20.116</p></td>      <td rowspan="1" colspan="1"><p>23.469</p></td>      <td rowspan="1" colspan="1"><p>26.821</p></td>      <td rowspan="1" colspan="1"><p>30.174</p></td>      <td rowspan="1" colspan="1"><p>40.232</p></td>      <td rowspan="1" colspan="1"><p>50.290</p></td>      <td rowspan="1" colspan="1"><p>60.348</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="11">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mar</td><td>Até Abr</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>69000 Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte</td><td>10.058</td><td>13.411</td><td>16.763</td><td>20.116</td><td>23.469</td><td>26.821</td><td>30.174</td><td>40.232</td><td>50.290</td><td>60.348</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 

@@ -27,15 +27,31 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 I - os itens 14 e 15 no campo referente ao Estado da Bahia:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>03.342.704/0001-30</p></td>      <td rowspan="1" colspan="1"><p>053.780.638</p></td>      <td rowspan="1" colspan="1"><p>PETRORECONCAVO S/A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>40.768.701/0001-90</p></td>      <td rowspan="1" colspan="1"><p>176.379.209</p></td>      <td rowspan="1" colspan="1"><p>SPE MIRANGA S/A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>14</td><td>BA</td><td>03.342.704/0001-30</td><td>053.780.638</td><td>PETRORECONCAVO S/A.</td></tr>
+<tr><td>15</td><td>BA</td><td>40.768.701/0001-90</td><td>176.379.209</td><td>SPE MIRANGA S/A.</td></tr>
+</table>
 
 II - o campo referente ao Estado da Paraíba, com o item 1:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: PARAÍBA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>30.759.670/0001-57</p></td>      <td rowspan="1" colspan="1"><p>16.903.259-0</p></td>      <td rowspan="1" colspan="1"><p>POTIGUAR E&amp;P S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: PARAÍBA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>1</td><td>PB</td><td>30.759.670/0001-57</td><td>16.903.259-0</td><td>POTIGUAR E&amp;P S.A.</td></tr>
+</table>
 
 III - o item 19 no campo referente ao Estado Rio de Janeiro:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>04.580.657/0007-11</p></td>      <td rowspan="1" colspan="1"><p>11.149.090</p></td>      <td rowspan="1" colspan="1"><p>EQUINOR ENERGY DO BRASIL LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>19</td><td>RJ</td><td>04.580.657/0007-11</td><td>11.149.090</td><td>EQUINOR ENERGY DO BRASIL LTDA</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

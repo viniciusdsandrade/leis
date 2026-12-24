@@ -29,4 +29,6 @@ ERNO HARZHEIN
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.435072/2017-51</p></td><td><p>HELOIZA CRISTINA PEREIRA</p></td><td><p>5100391</p></td><td><p>MT</p></td><td><p>CUIABÁ</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.435072/2017-51 | HELOIZA CRISTINA PEREIRA | 5100391 | MT | CUIABÁ |

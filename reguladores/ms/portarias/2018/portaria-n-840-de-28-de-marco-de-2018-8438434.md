@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado, o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 14.931</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2568373</p></td><td><p>APMI - Associação de Proteção à Maternidade e a Infância - União da Vitória/PR</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.02 UCINCO</p></td><td><p></p></td><td><p>04</p></td></tr></table>
+| Proposta SAIPS: 14.931 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2568373 | APMI - Associação de Proteção à Maternidade e a Infância - União da Vitória/PR |  |
+| Leito: 26.02 UCINCO |  | 04 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS - Título IV, terão suspensos os efeitos de seu cadastramento.
 

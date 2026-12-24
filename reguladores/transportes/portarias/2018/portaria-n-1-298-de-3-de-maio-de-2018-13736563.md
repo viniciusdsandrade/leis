@@ -33,7 +33,9 @@ LUIZ FELIPE CARDOSO DE CARVALHO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: BAHIA</p><p>Processo nº 50000.039982/2017-54</p></td></tr></table>
+Unidade da Federação: BAHIA
+
+Processo nº 50000.039982/2017-54
 
 PROGRAMA DE TRABALHO PARA 2018 - 1ª alteração
 
@@ -43,10 +45,33 @@ Relação de Empreendimentos
 
 A - Programa de restauração e manutenção da malha rodoviária estadual
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>01. BA-284</p></td><td><p>Jucuruçu - Itamaraju (Lote 2)</p></td><td><p>18.970.685,00</p></td></tr><tr><td><p>02. BA-882/868</p></td><td><p>BA-882: Entroncamento BA-001 - Cacha Prego e BA-868:</p><p>Entroncamento BA-001 - Baiacu</p></td><td><p>470.624,00</p></td></tr><tr><td><p>03. BA-046</p></td><td><p>Canarana - Barro Alto</p></td><td><p>459.102,00</p></td></tr><tr><td><p>04. BA-612/938</p></td><td><p>BA-612: Candiba - Entroncamento BR-122 (Ac. Pilões)</p><p>(Lote 1) e BA-938: Guanambi - Ceraíma (Lote 2)</p></td><td><p>4.531.461,00</p></td></tr><tr><td><p>05. BR-409/233</p></td><td><p>Conceição do Coité - Serrinha - Biritinga</p></td><td><p>14.127.643,00</p></td></tr><tr><td><p>06. BA-120</p></td><td><p>Gandu - Algodão - Ibirataia</p></td><td><p>10.624.507,00</p></td></tr><tr><td><p>07. BA-878</p></td><td><p>Santo Amaro - Saubara - Bom Jesus dos Pobres</p></td><td><p>13.000.000,00</p></td></tr><tr><td><p>08. BA-270</p></td><td><p>Maiquinique - Itarantim</p></td><td><p>6.480.000,00</p></td></tr><tr><td><p>09. BA-001</p></td><td><p>Belmonte - Santa Cruz de Cabrália</p></td><td><p>9.971.965,00</p></td></tr><tr><td><p>10. BA-940</p></td><td><p>Lagoa Real - BR-030</p></td><td><p>5.000.000,00</p></td></tr><tr><td><p>11. BA-420</p></td><td><p>Pojuca - Entroncamento BR-110</p></td><td><p>4.696.000,00</p></td></tr><tr><td><p>12. BA-427</p></td><td><p>Souto Soares - Distrito de Campo Alegre</p></td><td><p>1.783.477,00</p></td></tr><tr><td><p>13. BA-120</p></td><td><p>Ipacaetá - Santo Estevão</p></td><td><p>4.274.305,00</p></td></tr><tr><td><p>14. BA-412</p></td><td><p>Riachão do Jacuípe - Distrito de Barreiros</p></td><td><p>3.716.000,00</p></td></tr><tr><td><p>15. BA-431</p></td><td><p>BA-052 - João Dourado - Gameleira</p></td><td><p>2.950.000,00</p></td></tr><tr><td><p>16. BA-220</p></td><td><p>Campo Formoso - Poços</p></td><td><p>2.463.000,00</p></td></tr><tr><td><p>17. BA-695</p></td><td><p>Entroncamento BA-693 - Lajedão</p></td><td><p>2.090.000,00</p></td></tr><tr><td><p>Total do programa</p></td><td><p>105.608.769,00</p></td></tr></table>
+| Rodovia | Trecho | Custo (R$1,00) |
+| --- | --- | --- |
+| 01. BA-284 | Jucuruçu - Itamaraju (Lote 2) | 18.970.685,00 |
+| 02. BA-882/868 | BA-882: Entroncamento BA-001 - Cacha Prego e BA-868:<br>Entroncamento BA-001 - Baiacu | 470.624,00 |
+| 03. BA-046 | Canarana - Barro Alto | 459.102,00 |
+| 04. BA-612/938 | BA-612: Candiba - Entroncamento BR-122 (Ac. Pilões)<br>(Lote 1) e BA-938: Guanambi - Ceraíma (Lote 2) | 4.531.461,00 |
+| 05. BR-409/233 | Conceição do Coité - Serrinha - Biritinga | 14.127.643,00 |
+| 06. BA-120 | Gandu - Algodão - Ibirataia | 10.624.507,00 |
+| 07. BA-878 | Santo Amaro - Saubara - Bom Jesus dos Pobres | 13.000.000,00 |
+| 08. BA-270 | Maiquinique - Itarantim | 6.480.000,00 |
+| 09. BA-001 | Belmonte - Santa Cruz de Cabrália | 9.971.965,00 |
+| 10. BA-940 | Lagoa Real - BR-030 | 5.000.000,00 |
+| 11. BA-420 | Pojuca - Entroncamento BR-110 | 4.696.000,00 |
+| 12. BA-427 | Souto Soares - Distrito de Campo Alegre | 1.783.477,00 |
+| 13. BA-120 | Ipacaetá - Santo Estevão | 4.274.305,00 |
+| 14. BA-412 | Riachão do Jacuípe - Distrito de Barreiros | 3.716.000,00 |
+| 15. BA-431 | BA-052 - João Dourado - Gameleira | 2.950.000,00 |
+| 16. BA-220 | Campo Formoso - Poços | 2.463.000,00 |
+| 17. BA-695 | Entroncamento BA-693 - Lajedão | 2.090.000,00 |
+| Total do programa | 105.608.769,00 |  |
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>Discriminação</p></td><td><p>Trimestre</p></td><td><p>Total programa</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td></td></tr><tr><td><p>A - Programa de restauração e manutenção da malha rodoviária estadual</p></td><td><p>19.804.223,05</p></td><td><p>28.696.245,74</p></td><td><p>28.554.150,07</p></td><td><p>28.554.150,07</p></td><td><p>105.608.769,00</p></td></tr><tr><td><p>Total da Unidade da Federação</p></td><td><p>19.804.223,05</p></td><td><p>28.696.245,74</p></td><td><p>28.554.150,07</p></td><td><p>28.554.150,07</p></td><td><p>105.608.769,00</p></td></tr></table>
+| Discriminação | Trimestre | Total programa |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 2º | 3º | 4º |  |
+| A - Programa de restauração e manutenção da malha rodoviária estadual | 19.804.223,05 | 28.696.245,74 | 28.554.150,07 | 28.554.150,07 | 105.608.769,00 |
+| Total da Unidade da Federação | 19.804.223,05 | 28.696.245,74 | 28.554.150,07 | 28.554.150,07 | 105.608.769,00 |

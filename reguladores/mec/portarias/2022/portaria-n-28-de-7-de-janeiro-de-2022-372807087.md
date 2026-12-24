@@ -21,7 +21,17 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público para Cargo Isolado de Professor Titular-Livre do Magistério Superior desta Universidade, conforme Edital n° 02/2019, publicado no DOU de 30/05/2019.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: INSTITUTO DE HUMANIDADES, ARTES E CIÊNCIAS PROFESSOR MILTON SANTOS - IHAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Coordenação Acadêmica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Dimensões Interdisciplinares na Produção de Conhecimento em Artes, Ciências e Humanidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação/Classe: Professor Titular-Livre A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.060423/21-52</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Ivan Claudio Pereira Siqueira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Djalma Rodrigues Lima Neto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Luciano Amaral Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo Eduardo Botelho Francisco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Simone Lucena Ferreira</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: INSTITUTO DE HUMANIDADES, ARTES E CIÊNCIAS PROFESSOR MILTON SANTOS - IHAC |
+| --- | --- |
+| Departamento: Coordenação Acadêmica | Área de Conhecimento: Dimensões Interdisciplinares na Produção de Conhecimento em Artes, Ciências e Humanidades |
+| Denominação/Classe: Professor Titular-Livre A | Regime de Trabalho: DE |
+| Processo: 23066.060423/21-52 | Vagas: 01 |
+| Ord Classif Geral | Nome |
+| 1º | Ivan Claudio Pereira Siqueira |
+| 2º | Djalma Rodrigues Lima Neto |
+| 3º | Luciano Amaral Oliveira |
+| 4º | Rodrigo Eduardo Botelho Francisco |
+| 5º | Simone Lucena Ferreira |
 
 CATIA CRISTINA PEREIRA SANTANA DE CARDOSO MELO
 

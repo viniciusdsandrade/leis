@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63627/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63627/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63627"
-sha256_texto: "777c458312730785af7c4bc24e6b2c6885cd04372b627a71d14a29c758199b12"
+sha256_texto: "94dc01075d352616dd45e4068942a87249a8a35711c498c7c065be5bbf13c4c1"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/NIT nº 40, de 15 de abril de 2015
@@ -27,6 +27,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NITERÓI, tendo em vista o disposto n
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>32.211.486/0001-11</p>  		</td>  		<td>  			<p>A.C.  			CARDOSO FILHO</p>  		</td>  		<td>  			<p>10886.720658/2014-81</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 32.211.486/0001-11 | A.C. CARDOSO FILHO | 10886.720658/2014-81 |
 
 FERNANDO JOSE DA ROCHA VELHO

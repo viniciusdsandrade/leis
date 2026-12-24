@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67668/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67668/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67668"
-sha256_texto: "3049c93946fe050d2b534cb585589fa3af0429ed87f2dada843d19dcc15b5240"
+sha256_texto: "295707a32685616e47730579370ee0bf02b6990ec86446713a96f1b79472ce06"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 129, de 8 de setembro de 2015
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 Autorizar o fornecimento de 19.200(dezenove mil e duzentos) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa CASA FLORA LTDA., CNPJ nº 62.808.506/0008-55, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/081, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Características  				do Produto</p>  			</td>  			<td>  				<p>Quantidade  				de Unidade</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>GRANT’S  				FAMILY RESERVE</p>  			</td>  			<td>  				<p>Caixas  				de 12 garrafas de 1.000 ml, 40 GL, idade até 8  anos</p>  			</td>  			<td>  				<p>19.200</p>  			</td>  		</tr>  	</table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GRANT’S FAMILY RESERVE | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 19.200 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

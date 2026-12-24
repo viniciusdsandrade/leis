@@ -29,7 +29,8 @@ P R O T O C O L O
 
 **Cláusula primeira** Fica acrescentado o item 86 ao Anexo Único do Protocolo ICMS 71/11 de 30 de setembro de 2011:
 
-<table><tr><td>     <p>      86     </p>    </td>    <td>     <p>      44.07     </p>    </td>    <td>     <p>      Madeira serrada ou fendida longitudinalmente,    cortada em folhas ou desenrolada, mesmo aplainada, polida ou unida pelas    extremidades, de espessura superior a 6mm     </p>    </td>   </tr></table>
+| 86 | 44.07 | Madeira serrada ou fendida longitudinalmente, cortada em folhas ou desenrolada, mesmo aplainada, polida ou unida pelas extremidades, de espessura superior a 6mm |
+| --- | --- | --- |
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia útil do segundo mês subsequente ao da publicação.
 

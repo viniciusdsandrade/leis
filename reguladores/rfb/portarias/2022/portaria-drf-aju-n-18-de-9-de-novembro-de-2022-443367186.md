@@ -33,4 +33,8 @@ EDSON FIEL FILHO
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40.476.046/0001-04</p></td>      <td rowspan="1" colspan="1"><p>METALÚRGICA BIMETAL LTDA</p></td>      <td rowspan="1" colspan="1"><p>10271.055415/2022-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41.545.765/0001-94</p></td>      <td rowspan="1" colspan="1"><p>ISOTHERM ENGENHARIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>36504.001434/00-40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>96.840.640/0001-89</p></td>      <td rowspan="1" colspan="1"><p>TRATORCAL PEÇAS E SERVIÇOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>36186.002180/00-18</p></td>     </tr>    </tbody>   </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 40.476.046/0001-04 | METALÚRGICA BIMETAL LTDA | 10271.055415/2022-06 |
+| 41.545.765/0001-94 | ISOTHERM ENGENHARIA LTDA | 36504.001434/00-40 |
+| 96.840.640/0001-89 | TRATORCAL PEÇAS E SERVIÇOS LTDA | 36186.002180/00-18 |

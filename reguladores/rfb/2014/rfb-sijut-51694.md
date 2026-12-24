@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51694/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51694/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51694"
-sha256_texto: "8fc818e6ecf1e5a3b076c0cdf70f4163616c5739e10e0ca4aa4178e0c5bd9564"
+sha256_texto: "3399d723b7712c8124a626bdba2d51c0a096fbb0854f509a23c36fd6a8f15a26"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 55, de 7 de abril de 2014
@@ -27,7 +27,11 @@ DECLARA:
 
 **Art. 1º** Canceladas as inscrições no Cadastro de Pessoa Física (CPF) abaixo identificadas, tendo em vista a constatação de multiplicidade de inscrição, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>EDSON LESKO</p>    </td>    <td>    <p>103.571.689-50</p>    </td>    <td>    <p>11089.720014/2014-41</p>    </td>   </tr>   <tr>    <td>    <p>MÁRCIO ALEXANDRO DA SILVA</p>    </td>    <td>    <p>073.506.729-50</p>    </td>    <td>    <p>11089.720019/2014-73</p>    </td>   </tr>   <tr>    <td>    <p>ÉLVIO OSMAR CANHA</p>    </td>    <td>    <p>104.454.469-43</p>    </td>    <td>    <p>11089.720020/2014-06</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| EDSON LESKO | 103.571.689-50 | 11089.720014/2014-41 |
+| MÁRCIO ALEXANDRO DA SILVA | 073.506.729-50 | 11089.720019/2014-73 |
+| ÉLVIO OSMAR CANHA | 104.454.469-43 | 11089.720020/2014-06 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

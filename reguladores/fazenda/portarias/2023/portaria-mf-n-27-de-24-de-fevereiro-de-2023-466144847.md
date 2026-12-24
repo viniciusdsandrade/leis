@@ -31,7 +31,12 @@ GABRIEL MURICCA GALÍPOLO
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="12"><p><strong>R$ mil</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Fev</p></td>      <td rowspan="1" colspan="1"><p>Até Mar</p></td>      <td rowspan="1" colspan="1"><p>Até Abr</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47000 Ministério do Planejamento e Orçamento</p></td>      <td rowspan="1" colspan="1"><p>574.667</p></td>      <td rowspan="1" colspan="1"><p>862.000</p></td>      <td rowspan="1" colspan="1"><p>862.000</p></td>      <td rowspan="1" colspan="1"><p>862.000</p></td>      <td rowspan="1" colspan="1"><p>862.000</p></td>      <td rowspan="1" colspan="1"><p>862.000</p></td>      <td rowspan="1" colspan="1"><p>862.000</p></td>      <td rowspan="1" colspan="1"><p>862.000</p></td>      <td rowspan="1" colspan="1"><p>862.000</p></td>      <td rowspan="1" colspan="1"><p>431.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="12"><strong>R$ mil</strong></td></tr>
+<tr><td>Órgãos</td><td>Até Fev</td><td>Até Mar</td><td>Até Abr</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>47000 Ministério do Planejamento e Orçamento</td><td>574.667</td><td>862.000</td><td>862.000</td><td>862.000</td><td>862.000</td><td>862.000</td><td>862.000</td><td>862.000</td><td>862.000</td><td>431.000</td><td></td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2023 e aos restos a pagar.
 

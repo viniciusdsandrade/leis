@@ -33,10 +33,19 @@ NÍSIA TRINDADE LIMA
 
 POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDIGO DO CADASTRO NACIONAL DE ESTABELECIMENTOS DE SAÚDE, REFERENTES AO PERÍODO DAS COMPETÊNCIAS DO SISTEMA DO CADASTRO NACIONAL DE ESTABELECIMENTOS DE SAÚDE, DE AGOSTO DE 2022 A AGOSTO DE 2023.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>ITAJU DO COLÔNIA</p></td>      <td rowspan="1" colspan="1"><p>291540</p></td>      <td rowspan="1" colspan="1"><p>7621809</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>SALITRE</p></td>      <td rowspan="1" colspan="1"><p>231195</p></td>      <td rowspan="1" colspan="1"><p>7925476</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>NOVA PALMEIRA</p></td>      <td rowspan="1" colspan="1"><p>251030</p></td>      <td rowspan="1" colspan="1"><p>9116826</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>SALDANHA MARINHO</p></td>      <td rowspan="1" colspan="1"><p>431643</p></td>      <td rowspan="1" colspan="1"><p>7509545</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>4 MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>4 POLOS</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| BA | ITAJU DO COLÔNIA | 291540 | 7621809 |
+| CE | SALITRE | 231195 | 7925476 |
+| PB | NOVA PALMEIRA | 251030 | 9116826 |
+| RS | SALDANHA MARINHO | 431643 | 7509545 |
+|  | Total | 4 MUNICÍPIO | 4 POLOS |
 
 ## ANEXO II
 
 POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDIGO DO CADASTRO NACIONAL DE ESTABELECIMENTOS DE SAÚDE, REFERENTES AO PERÍODO DAS COMPETÊNCIAS DO SISTEMA DO CADASTRO NACIONAL DE ESTABELECIMENTOS DE SAÚDE, DE SETEMBRO DE 2022 A SETEMBRO DE 2023.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>DUMONT</p></td>      <td rowspan="1" colspan="1"><p>351460</p></td>      <td rowspan="1" colspan="1"><p>7539592</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1 MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>1 POLO</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES |
+| --- | --- | --- | --- |
+| SP | DUMONT | 351460 | 7539592 |
+|  | Total | 1 MUNICÍPIO | 1 POLO |

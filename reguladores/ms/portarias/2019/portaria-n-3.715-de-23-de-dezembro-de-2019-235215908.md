@@ -29,4 +29,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>Nº PROPOSTA</p></td><td><p>CÓ D. EMENDA</p></td><td><p>Nº PORTARIA DE HABILITAÇÃO</p></td><td><p>TIPO DE RECURSO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR DA PROPOSTA (R$)</p></td></tr><tr><td><p>PR</p></td><td><p>BARBOSA FERRAZ</p></td><td><p>36000284682201900</p></td><td><p>18760001</p></td><td><p>3.147 de 2/12/2019</p></td><td><p>EMENDA</p></td><td><p>1030120152E890041</p></td><td><p>227.592,00</p></td><td><p>227.592,00</p></td></tr><tr><td><p>SP</p></td><td><p>NATIVIDADE DA SERRA</p></td><td><p>36000284534201900</p></td><td><p>28040017</p></td><td><p>3.147 de 2/12/2019</p></td><td><p>EMENDA</p></td><td><p>1030120152E893728</p></td><td><p>80.000,00</p></td><td><p>80.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | Nº PROPOSTA | CÓ D. EMENDA | Nº PORTARIA DE HABILITAÇÃO | TIPO DE RECURSO | FUNCIONAL PROGRAMÁTICA | VALOR POR PARLAMENTAR (R$) | VALOR DA PROPOSTA (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | BARBOSA FERRAZ | 36000284682201900 | 18760001 | 3.147 de 2/12/2019 | EMENDA | 1030120152E890041 | 227.592,00 | 227.592,00 |
+| SP | NATIVIDADE DA SERRA | 36000284534201900 | 28040017 | 3.147 de 2/12/2019 | EMENDA | 1030120152E893728 | 80.000,00 | 80.000,00 |

@@ -29,7 +29,13 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Ana Cristina Suzina</p></td>      <td rowspan="1" colspan="1"><p>9,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Beatriz Alcaraz Marocco</p></td>      <td rowspan="1" colspan="1"><p>8,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Rosane Rosa</p></td>      <td rowspan="1" colspan="1"><p>8,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Maria Laura Schaufler</p></td>      <td rowspan="1" colspan="1"><p>8,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Juliana Tonin</p></td>      <td rowspan="1" colspan="1"><p>8,10</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Ana Cristina Suzina | 9,20 |
+| 2º | Beatriz Alcaraz Marocco | 8,80 |
+| 3º | Rosane Rosa | 8,80 |
+| 4º | Maria Laura Schaufler | 8,40 |
+| 5º | Juliana Tonin | 8,10 |
 
 Lista de pessoas candidatas com deficiência:
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44440/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44440/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44440"
-sha256_texto: "99afe7128f931bc539df74184ac5de4f556f6ab77b9b57523ffdeb8d7cbcb758"
+sha256_texto: "6821c1da83e3e960bd1f8f4abc89c7304b019e4fc06dda01f11cb552e2690460"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 45, de 1º de agosto de 2013
@@ -35,4 +35,7 @@ ANEXO ÚNICO
 
 Relação das pessoas jurídicas excluídas do Parcelamento Especial (PAES)
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME </p>    </td>   </tr>   <tr>    <td>    <p>45.022.134/0001-41    </p>    </td>    <td>    <p>DE PAULA    MÓVEIS E INSTALAÇÕES LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>52.394.905/0001-97    </p>    </td>    <td>    <p>ASA NORTE    TRANSPORTES E SERVIÇOS DE CARGAS LTDA - EPP</p>    </td>   </tr>  </table>
+| CNPJ | NOME |
+| --- | --- |
+| 45.022.134/0001-41 | DE PAULA MÓVEIS E INSTALAÇÕES LTDA - ME |
+| 52.394.905/0001-97 | ASA NORTE TRANSPORTES E SERVIÇOS DE CARGAS LTDA - EPP |

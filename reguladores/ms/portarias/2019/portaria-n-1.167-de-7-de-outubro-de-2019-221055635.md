@@ -35,7 +35,9 @@ CÓRNEA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 03 PR 01</p></td></tr><tr><td><p>II - membro: Ramon Hallal Junior, oftalmologista, CRM 42400.</p></td></tr></table>
+I - Nº do SNT 1 11 03 PR 01
+
+II - membro: Ramon Hallal Junior, oftalmologista, CRM 42400.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 835/SAES/MS, de 11 de julho de 2019, publicada no Diário Oficial da União nº 136, de 17 de julho de 2019, Seção 1, páginas 41, 42 e 43, o membro a seguir:
 
@@ -43,7 +45,9 @@ CÓRNEA : 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 13 SP 04</p></td></tr><tr><td><p>II - membro: Marcelo Brancalhão Tojar, oftalmologista, CRM 79998.</p></td></tr></table>
+I - Nº do SNT 1 11 13 SP 04
+
+II - membro: Marcelo Brancalhão Tojar, oftalmologista, CRM 79998.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.737/SAS/MS, de 1º de novembro de 2018, publicada no Diário Oficial da União nº 216, de 9 de novembro de 2018, Seção 1, página 86, o membro a seguir:
 
@@ -51,7 +55,9 @@ RIM: 24.08
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 16 DF 08</p></td></tr><tr><td><p>II - membro: Nicole Gomes Campos Rocha, nefrologista, CRM 20548.</p></td></tr></table>
+I - Nº do SNT 1 01 16 DF 08
+
+II - membro: Nicole Gomes Campos Rocha, nefrologista, CRM 20548.
 
 **Art. 4º** Ficam incluídos na equipe de transplante habilitada pela Portaria nº 863/SAES/MS, de 18 de julho de 2019, publicada no Diário Oficial da União nº 142, de 25 de julho de 2019, Seção 1, página 164, os membros a seguir:
 
@@ -59,7 +65,11 @@ FÍGADO: 24.09
 
 BAHIA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 03 BA 01</p></td></tr><tr><td><p>II - membro: Leonardo Fernandes Canedo, cirurgião geral, CRM 16800;</p></td></tr><tr><td><p>III - membro: Bernardo Fernandes Canedo, cirurgião geral, CRM 17994.</p></td></tr></table>
+I - Nº do SNT 1 02 03 BA 01
+
+II - membro: Leonardo Fernandes Canedo, cirurgião geral, CRM 16800;
+
+III - membro: Bernardo Fernandes Canedo, cirurgião geral, CRM 17994.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

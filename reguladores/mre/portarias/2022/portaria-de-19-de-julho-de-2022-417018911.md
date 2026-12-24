@@ -21,6 +21,9 @@ O MINISTRO DE ESTADO DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art.
 
 Conceder passaporte diplomático, com base no art. 6.º, § 3.º, do Decreto 5.978, de 4 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Expediente de solicitação</p></td>      <td rowspan="1" colspan="1"><p>Orgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos Augusto Ayres de Freitas Britto</p></td>      <td rowspan="1" colspan="1"><p>Ofício 415/2022/GPR, de 13/06/22</p></td>      <td rowspan="1" colspan="1"><p>Supremo Tribunal Federal</p></td>      <td rowspan="1" colspan="1"><p>2 (dois) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rita de Cássia Pinheiro Reis de Britto</p></td>      <td rowspan="1" colspan="1"><p>Ofício 415/2022/GPR, de 13/06/22</p></td>      <td rowspan="1" colspan="1"><p>Supremo Tribunal Federal</p></td>      <td rowspan="1" colspan="1"><p>2 (dois) anos</p></td>     </tr>    </tbody>   </table>
+| Nome | Expediente de solicitação | Orgão | Validade do passaporte |
+| --- | --- | --- | --- |
+| Carlos Augusto Ayres de Freitas Britto | Ofício 415/2022/GPR, de 13/06/22 | Supremo Tribunal Federal | 2 (dois) anos |
+| Rita de Cássia Pinheiro Reis de Britto | Ofício 415/2022/GPR, de 13/06/22 | Supremo Tribunal Federal | 2 (dois) anos |
 
 CARLOS ALBERTO FRANCO FRANÇA

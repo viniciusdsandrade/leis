@@ -23,7 +23,10 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Acatar, por unanimidade na votação, as revisões dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref. Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.013486/2021-94</p></td>      <td rowspan="1" colspan="1"><p>Leonildo Sixto Luchese</p></td>      <td rowspan="1" colspan="1"><p>202013130332</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.018024/2022-44</p></td>      <td rowspan="1" colspan="1"><p>Nilson Jose De Souza</p></td>      <td rowspan="1" colspan="1"><p>20210299565</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref. Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.013486/2021-94 | Leonildo Sixto Luchese | 202013130332 | Mais |
+| 2 | 21066.018024/2022-44 | Nilson Jose De Souza | 20210299565 | Tradicional |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65207/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65207/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65207"
-sha256_texto: "48a36044fd212f6eaf520ecfba320d77b8bf207494e84dcfe12679554fe36fb6"
+sha256_texto: "fb80673e470b27429699cfa21918bd7920113f47723c39cef222dbebeaf7682b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MRA nº 9, de 16 de junho de 2015
@@ -41,4 +41,9 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>53.412.912/0001-37</p>  		</td>  		<td>  			<p>SPOLLOV  			(Recipiente Retornável)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>53.412.912/0001-37</p>  		</td>  		<td>  			<p>SPOLLOV  			(Recipiente Não-Retornável)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>53.412.912/0001-37</p>  		</td>  		<td>  			<p>PADRE  			ANCHIETA VINHO TINTO DE MESA SECO (Recipiente Retornável)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>53.412.912/0001-37</p>  		</td>  		<td>  			<p>PADRE  			ANCHIETA VINHO TINTO DE MESA SECO (Recipiente Não-Retornável)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 53.412.912/0001-37 | SPOLLOV (Recipiente Retornável) | De 671ml até 1000ml | 2208.60.00 | M |
+| 53.412.912/0001-37 | SPOLLOV (Recipiente Não-Retornável) | De 671ml até 1000ml | 2208.60.00 | M |
+| 53.412.912/0001-37 | PADRE ANCHIETA VINHO TINTO DE MESA SECO (Recipiente Retornável) | De 671ml até 1000ml | 2204.21.00 | C |
+| 53.412.912/0001-37 | PADRE ANCHIETA VINHO TINTO DE MESA SECO (Recipiente Não-Retornável) | De 671ml até 1000ml | 2204.21.00 | D |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46873/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46873/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46873"
-sha256_texto: "0f774012e4939d5e02cfe0bf92fa899b9c87d0fd2792974235a1892ed278076b"
+sha256_texto: "c2faf0836896d8fbf5579f40335364f2b48a1812cc4f408d81107104e8bed067"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 265, de 9 de outubro de 2013
@@ -25,6 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso da atribuição
 
 **Artigo 1º.** Baixadas as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, por se encontrarem com seus registros cancelados/extintos na Junta Comercial do Paraná - JUCEPAR conforme disposto no artigo 27, inciso IV da IN RFB nº 1.183/2011 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>JCM LOCADORA DE VEÍCULOS    LTDA-ME </p>    </td>    <td>    <p>05.959.066/0001-27 </p>    </td>    <td>    <p>11624.720047/2013-03 </p>    </td>   </tr>   <tr>    <td>    <p>MARI LEUINIR BRUM &amp;CIA    LTDA-ME </p>    </td>    <td>    <p>08.644.579/0001-37 </p>    </td>    <td>    <p>11624.720050/2013-19 </p>    </td>   </tr>   <tr>    <td>    <p>CBO COBRANÇAS LTDA-EPP </p>    </td>    <td>    <p>06.117.878/0001-98 </p>    </td>    <td>    <p>11089.720032/2013-41 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| JCM LOCADORA DE VEÍCULOS LTDA-ME | 05.959.066/0001-27 | 11624.720047/2013-03 |
+| MARI LEUINIR BRUM &amp;CIA LTDA-ME | 08.644.579/0001-37 | 11624.720050/2013-19 |
+| CBO COBRANÇAS LTDA-EPP | 06.117.878/0001-98 | 11089.720032/2013-41 |
 
 ARTHUR CEZAR ROCHA CAZELLA

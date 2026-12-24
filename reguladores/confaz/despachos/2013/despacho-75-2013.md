@@ -25,6 +25,9 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 Nº 075 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>CENTRO DE ENSINO E SERVIÇOS LTDA - me</p> </td> <td> <p>11.053.688/0001-94</p> </td> <td> <p>Rua Eduardo Pereira Guedes, nº 203, Loja 02</p> <p>Centro</p> <p>Mar de Espanha - MG</p> <p>CEP: 36.640-000</p> </td> </tr><tr><td> <p>MAYK LOPES ALVES 05908281697</p> </td> <td> <p>14.639.052/0001-17</p> </td> <td> <p>Rua Delminda Azevedo, nº 220</p> <p>Cecilia Azevedo</p> <p>Lavras - MG</p> <p>CEP: 37.200-000</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| CENTRO DE ENSINO E SERVIÇOS LTDA - me | 11.053.688/0001-94 | Rua Eduardo Pereira Guedes, nº 203, Loja 02<br>Centro<br>Mar de Espanha - MG<br>CEP: 36.640-000 |
+| MAYK LOPES ALVES 05908281697 | 14.639.052/0001-17 | Rua Delminda Azevedo, nº 220<br>Cecilia Azevedo<br>Lavras - MG<br>CEP: 37.200-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

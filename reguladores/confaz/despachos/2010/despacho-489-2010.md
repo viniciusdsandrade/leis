@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Fundação Educacional Serra dos Órgãos - FESO
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     CMNet Soluções em Informática e Agência de Viagens  e Turismo S/A                                    08.097.717/0001-05    </p>   </td>   <td>    <p>     08.097.717/0001-05    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número FSO0672010,  nome: PDV EX FULL, versão: 05.03.00, código MD-5: b7d011f79aba650d4fd96d0d2ab93db6    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CMNet Soluções em Informática e Agência de Viagens e Turismo S/A 08.097.717/0001-05 | 08.097.717/0001-05 | Laudo de Análise Funcional de PAF-ECF número FSO0672010, nome: PDV EX FULL, versão: 05.03.00, código MD-5: b7d011f79aba650d4fd96d0d2ab93db6 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

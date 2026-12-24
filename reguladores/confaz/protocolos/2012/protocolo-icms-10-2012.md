@@ -97,7 +97,10 @@ XXIII. SANGRIAS E COQUETÉIS
 
 XXIV VINHOS
 
-<table><tr><td>     <p>                                    1.                   </p><p></p>               </td>    <td>     <p>             Vinhos,    cavas, champagnes, espumantes, filtrados doces, proseccos, sangria e sidras,    importados                   </p><p></p>               </td>   </tr><tr><td>     <p>                                    2.                   </p><p></p>               </td>    <td>     <p>             Produtos    nacionais classificadas na posição 2204.10 da NCM/SH                   </p><p></p>               </td>   </tr><tr><td>     <p>                                    3.                   </p><p></p>               </td>    <td>     <p>             Vinhos,    cavas, champagnes, espumantes, filtrados doces, proseccos, sangria e sidras,    nacionais, exceto produtos nacionais classificados na posição 2204.10 da    NCM/SH                   </p><p></p>               </td>   </tr></table>
+| 1. | Vinhos, cavas, champagnes, espumantes, filtrados doces, proseccos, sangria e sidras, importados |
+| --- | --- |
+| 2. | Produtos nacionais classificadas na posição 2204.10 da NCM/SH |
+| 3. | Vinhos, cavas, champagnes, espumantes, filtrados doces, proseccos, sangria e sidras, nacionais, exceto produtos nacionais classificados na posição 2204.10 da NCM/SH |
 
 ”
 

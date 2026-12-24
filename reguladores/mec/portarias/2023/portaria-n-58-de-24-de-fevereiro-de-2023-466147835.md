@@ -27,10 +27,17 @@ Homologar o Resultado Final do Processo Seletivo Simplificado destinado à Contr
 
 Área de Estudo/Disciplina: EDUCAÇÃO - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>Daniela Camporez</p></td>      <td rowspan="1" colspan="1"><p>76,40</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>Mônica Andrea Porto Louvem</p></td>      <td rowspan="1" colspan="1"><p>75,56</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 08 | Daniela Camporez | 76,40 | 1° |
+| 05 | Mônica Andrea Porto Louvem | 75,56 | 2° |
 
 Área de Estudo/Disciplina: ELÉTRICA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Guilherme Zogaib Biral</p></td>      <td rowspan="1" colspan="1"><p>73,40</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>Cledrlon Pereira Machado</p></td>      <td rowspan="1" colspan="1"><p>66,40</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>Pablo Cardoso Misságia</p></td>      <td rowspan="1" colspan="1"><p>65,80</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 13 | Guilherme Zogaib Biral | 73,40 | 1° |
+| 09 | Cledrlon Pereira Machado | 66,40 | 2º |
+| 03 | Pablo Cardoso Misságia | 65,80 | 3º |
 
 EROS SILVA SPALLA

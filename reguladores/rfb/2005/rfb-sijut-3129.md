@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3129/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3129/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3129"
-sha256_texto: "0d2dda144d3e1f12500eb0c6527e53fddebf304ef7398bc0dcc7f2231c4249ed"
+sha256_texto: "3ae7d1f632037cc95b30a974718f5d2e5d72521b857266f00e55e8820e0aaf10"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 1, de 4 de janeiro de 2005
@@ -31,6 +31,12 @@ Dezembro/2004
 
 Moeda Cotação Compra R$ Cotação Venda R$ Dólar dos Estados Unidos 2,65360 2,65440 Euro 3,61213 3,61949 Franco Suíço 2,33433 2,33944 Iene Japonês 0,025876 0,025935 Libra Esterlina 5,11651 5,12583
 
-<table>    <tbody><tr>       <td>     <p>Moeda </p>        </td>          <td>     <p>Cotação Compra R$ </p>        </td>          <td>     <p>Cotação Venda R$ </p>          </td>         </tr>    <tr>     <td>     <p>Dólar dos     Estados Unidos </p>        </td>          <td>     <p>2,65360 </p>          </td>          <td>     <p>2,65440 </p>        </td>         </tr>    <tr>     <td>     <p>Euro </p>          </td>          <td>     <p>3,61213 </p>        </td>          <td>     <p>3,61949 </p>        </td>         </tr>      <tr>     <td>     <p>Franco     Suíço </p>        </td>          <td>     <p>2,33433 </p>        </td>          <td>       <p>2,33944 </p>        </td>         </tr>    <tr>     <td>     <p>Iene     Japonês </p>        </td>          <td>       <p>0,025876 </p>        </td>          <td>     <p>0,025935 </p>        </td>         </tr>    <tr>     <td>       <p>Libra     Esterlina </p>        </td>          <td>     <p>5,11651 </p>        </td>          <td>     <p>5,12583 </p>          </td>         </tr>   </tbody></table>
+| Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 2,65360 | 2,65440 |
+| Euro | 3,61213 | 3,61949 |
+| Franco Suíço | 2,33433 | 2,33944 |
+| Iene Japonês | 0,025876 | 0,025935 |
+| Libra Esterlina | 5,11651 | 5,12583 |
 
 ANA MARIA RIBEIRO DOS REIS

@@ -37,7 +37,9 @@ PULMÃO: 24.10
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 06 RS 08</p></td></tr><tr><td rowspan="1" colspan="1"><p>XXVI - membro: Antonio Franciosi Prates, anestesiologista, CRM 37320 - RS.</p></td></tr></table>
+Nº do SNT: 1 04 06 RS 08
+
+XXVI - membro: Antonio Franciosi Prates, anestesiologista, CRM 37320 - RS.
 
 **Art. 2°** Fica incluído na equipe de transplante habilitada no art. 16 da Portaria nº 1.578/SAS/MS, de 3 de outubro de 2018, publicada no Diário Oficial da União nº 196, de 10 de outubro de 2018, Seção 1, páginas 63, 64 e 65, o membro a seguir:
 
@@ -45,7 +47,9 @@ CORAÇÃO: 24.11
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 07 RJ 21</p></td></tr><tr><td rowspan="1" colspan="1"><p>XV - membro: Luciana da Rocha Ferreira Lobbe Cotta, cardiologista, CRM 733296 - RJ.</p></td></tr></table>
+Nº do SNT: 1 03 07 RJ 21
+
+XV - membro: Luciana da Rocha Ferreira Lobbe Cotta, cardiologista, CRM 733296 - RJ.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MÁRCIA REGINA DE OLIVEIRA PEDROSO</p></td>      <td rowspan="1" colspan="1"><p>8,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>DALVAN ANTONIO DE CAMPOS</p></td>      <td rowspan="1" colspan="1"><p>8,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>FRANCIELI REGINA BORTOLI</p></td>      <td rowspan="1" colspan="1"><p>8,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO DE MACEDO COUTO</p></td>      <td rowspan="1" colspan="1"><p>8,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>FERNANDO MENDES MASSIGNAN</p></td>      <td rowspan="1" colspan="1"><p>7,64</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | MÁRCIA REGINA DE OLIVEIRA PEDROSO | 8,60 |
+| 2º | DALVAN ANTONIO DE CAMPOS | 8,46 |
+| 3º | FRANCIELI REGINA BORTOLI | 8,18 |
+| 4º | RODRIGO DE MACEDO COUTO | 8,03 |
+| 5º | FERNANDO MENDES MASSIGNAN | 7,64 |
 
 Lista de Pessoas com Deficiência:
 

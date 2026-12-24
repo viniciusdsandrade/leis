@@ -27,4 +27,6 @@ CLAUDIOSVAM MARTINS ALVES DE SOUSA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº de Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da petição/Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Exclusão</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07.589.560/0001-72</p></td>      <td rowspan="1" colspan="1"><p>25351.089984/2021-43</p></td>      <td rowspan="1" colspan="1"><p>3213433/21-9</p></td>      <td rowspan="1" colspan="1"><p><strong>4536551/22-1</strong></p></td>      <td rowspan="1" colspan="1"><p>10478 - ENSAIOS CLÍNICOS - Anuência em Processo de Pesquisa Clínica de ORPC's - Produtos Biológicos</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº de Processo** | **Expediente da petição/Processo** | **Expediente do Pedido de Exclusão** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| 07.589.560/0001-72 | 25351.089984/2021-43 | 3213433/21-9 | **4536551/22-1** | 10478 - ENSAIOS CLÍNICOS - Anuência em Processo de Pesquisa Clínica de ORPC's - Produtos Biológicos |

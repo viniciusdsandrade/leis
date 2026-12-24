@@ -341,7 +341,27 @@ GUSTAVO JOSÉ DE GUIMARÃES E SOUZA
 
 A premissa básica deste Instrumento de Avaliação é a de que o avaliado, o avaliador e a equipe de trabalho sejam capazes de realizar um exercício de maturidade profissional e respeito mútuo, fruto de um diálogo franco e responsável. O servidor será avaliado, de 1 (um) a 5 (cinco) pontos, em cada um dos fatores indicados no formulário, que representam aspectos observáveis do desempenho e referem-se ao trabalho efetivamente realizado pelo servidor; a pontuação atribuída deverá ser multiplicada pelo seu respectivo peso, para definição da nota final.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO INDIVIDUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Avaliação:</p></td>      <td rowspan="1" colspan="5"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período avaliado:</p></td>      <td rowspan="1" colspan="5"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>IDENTIFICAÇÃO DO AVALIADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Servidor:</p></td>      <td rowspan="1" colspan="5"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Cargo Efetivo:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>FATORES DE AVALIAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Competência</p></td>      <td rowspan="1" colspan="1"><p>Definição</p></td>      <td rowspan="1" colspan="1"><p>Peso</p></td>      <td rowspan="1" colspan="1"><p>Auto avaliação</p></td>      <td rowspan="1" colspan="1"><p>Avaliação</p><p>da Chefia</p></td>      <td rowspan="1" colspan="1"><p>Avaliação</p><p>da Equipe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conhecimento de métodos e técnicas para o desenvolvimento das atividades do cargo efetivo</p></td>      <td rowspan="1" colspan="1"><p>Domínio dos processos, ferramentas e habilidades necessárias ao desempenho das atividades.</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtividade</p></td>      <td rowspan="1" colspan="1"><p>Capacidade de produzir mais com menor quantidade de recursos ou em menor espaço de tempo. Pode se traduzir, também, na capacidade de atingir resultados em tempo mais curto.</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auto desenvolvimento</p></td>      <td rowspan="1" colspan="1"><p>Capacidade para buscar e utilizar novas fontes de conhecimento. Iniciativa para manter-se atualizado em relação aos conhecimentos e habilidades ligadas à sua área de atuação.</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cumprimento das normas de procedimento de conduta no desempenho das atribuições do cargo</p></td>      <td rowspan="1" colspan="1"><p>Capacidade de trabalhar com disciplina, adequando o tempo e as tarefas em relação às responsabilidades assumidas, cumprindo as normas gerais da estrutura e funcionamento da Administração Pública e demonstrando postura orientada por princípios e regras morais de senso comum aplicado em qualquer tempo, lugar ou situação.</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cumprimento da meta de desempenho individual pactuada</p></td>      <td rowspan="1" colspan="1"><p>Contribuir para o alcance das metas pactuadas com a chefia imediata e a equipe de trabalho, de acordo com os compromissos de desempenho individual assumidos no plano de trabalho.</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trabalho em equipe</p></td>      <td rowspan="1" colspan="1"><p>Habilidade para interagir com as pessoas de forma empática, inclusive diante de situações conflitantes, sendo flexível para com críticas, valores, percepções diferentes, ideias divergentes ou inovadoras, demonstrando atitudes assertivas, comportamentos maduros e não combativos.</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comprometimento com o trabalho</p></td>      <td rowspan="1" colspan="1"><p>Capacidade de envolvimento com as atividades pelas quais é responsável, demonstrando interesse em contribuir, efetivamente, para a obtenção de resultados e o cumprimento dos objetivos institucionais da Equipe.</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO INDIVIDUAL</td></tr>
+<tr><td>Unidade de Avaliação:</td><td colspan="5"></td></tr>
+<tr><td>Período avaliado:</td><td colspan="5"></td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="6">IDENTIFICAÇÃO DO AVALIADO</td></tr>
+<tr><td>Nome do Servidor:</td><td colspan="5"></td></tr>
+<tr><td>SIAPE:</td><td></td><td>Cargo Efetivo:</td><td colspan="3"></td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="6">FATORES DE AVALIAÇÃO</td></tr>
+<tr><td>Competência</td><td>Definição</td><td>Peso</td><td>Auto avaliação</td><td>Avaliação<br>da Chefia</td><td>Avaliação<br>da Equipe</td></tr>
+<tr><td>Conhecimento de métodos e técnicas para o desenvolvimento das atividades do cargo efetivo</td><td>Domínio dos processos, ferramentas e habilidades necessárias ao desempenho das atividades.</td><td>1</td><td></td><td></td><td></td></tr>
+<tr><td>Produtividade</td><td>Capacidade de produzir mais com menor quantidade de recursos ou em menor espaço de tempo. Pode se traduzir, também, na capacidade de atingir resultados em tempo mais curto.</td><td>1</td><td></td><td></td><td></td></tr>
+<tr><td>Auto desenvolvimento</td><td>Capacidade para buscar e utilizar novas fontes de conhecimento. Iniciativa para manter-se atualizado em relação aos conhecimentos e habilidades ligadas à sua área de atuação.</td><td>1</td><td></td><td></td><td></td></tr>
+<tr><td>Cumprimento das normas de procedimento de conduta no desempenho das atribuições do cargo</td><td>Capacidade de trabalhar com disciplina, adequando o tempo e as tarefas em relação às responsabilidades assumidas, cumprindo as normas gerais da estrutura e funcionamento da Administração Pública e demonstrando postura orientada por princípios e regras morais de senso comum aplicado em qualquer tempo, lugar ou situação.</td><td>1</td><td></td><td></td><td></td></tr>
+<tr><td>Cumprimento da meta de desempenho individual pactuada</td><td>Contribuir para o alcance das metas pactuadas com a chefia imediata e a equipe de trabalho, de acordo com os compromissos de desempenho individual assumidos no plano de trabalho.</td><td>2</td><td></td><td></td><td></td></tr>
+<tr><td>Trabalho em equipe</td><td>Habilidade para interagir com as pessoas de forma empática, inclusive diante de situações conflitantes, sendo flexível para com críticas, valores, percepções diferentes, ideias divergentes ou inovadoras, demonstrando atitudes assertivas, comportamentos maduros e não combativos.</td><td>2</td><td></td><td></td><td></td></tr>
+<tr><td>Comprometimento com o trabalho</td><td>Capacidade de envolvimento com as atividades pelas quais é responsável, demonstrando interesse em contribuir, efetivamente, para a obtenção de resultados e o cumprimento dos objetivos institucionais da Equipe.</td><td>2</td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">NOTA FINAL</td><td></td><td></td><td></td></tr>
+</table>
 
 Assinatura do servidor avaliado
 
@@ -349,12 +369,40 @@ Assinatura da chefia imediata avaliadora
 
 ## ANEXO II
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cumprimento da meta global (%)</p></td>      <td rowspan="1" colspan="1"><p>Total apurado (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 20</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 21 a 40</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 41 a 60</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 61 a 80</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 81 a 100</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2"></td></tr>
+<tr><td>Cumprimento da meta global (%)</td><td>Total apurado (%)</td></tr>
+<tr><td>Até 20</td><td>20</td></tr>
+<tr><td>Entre 21 a 40</td><td>40</td></tr>
+<tr><td>Entre 41 a 60</td><td>60</td></tr>
+<tr><td>Entre 61 a 80</td><td>80</td></tr>
+<tr><td>Entre 81 a 100</td><td>100</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total apurado das metas globais (%)</p></td>      <td rowspan="1" colspan="1"><p>Correspondência em pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 79,9%</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75% a 79,9%</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70% a 74,9%</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>65% a 69,9%</p></td>      <td rowspan="1" colspan="1"><p>65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55% a 64,9%</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45% a 54,9%</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35% a 44,9%</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25% a 34,9%</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0% a 24,9%</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2"></td></tr>
+<tr><td>Total apurado das metas globais (%)</td><td>Correspondência em pontos</td></tr>
+<tr><td>Acima de 79,9%</td><td>80</td></tr>
+<tr><td>75% a 79,9%</td><td>75</td></tr>
+<tr><td>70% a 74,9%</td><td>70</td></tr>
+<tr><td>65% a 69,9%</td><td>65</td></tr>
+<tr><td>55% a 64,9%</td><td>60</td></tr>
+<tr><td>45% a 54,9%</td><td>50</td></tr>
+<tr><td>35% a 44,9%</td><td>40</td></tr>
+<tr><td>25% a 34,9%</td><td>30</td></tr>
+<tr><td>0% a 24,9%</td><td>25</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESULTADO DA AVALIAÇÃO INDIVIDUAL</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4 a 5</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3,5 a 3,9</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 a 3,4</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 a 2,9</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 a 1,9</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2"></td></tr>
+<tr><td>RESULTADO DA AVALIAÇÃO INDIVIDUAL</td><td>PONTOS</td></tr>
+<tr><td>4 a 5</td><td>20</td></tr>
+<tr><td>3,5 a 3,9</td><td>17</td></tr>
+<tr><td>3 a 3,4</td><td>14</td></tr>
+<tr><td>2 a 2,9</td><td>10</td></tr>
+<tr><td>1 a 1,9</td><td>5</td></tr>
+</table>

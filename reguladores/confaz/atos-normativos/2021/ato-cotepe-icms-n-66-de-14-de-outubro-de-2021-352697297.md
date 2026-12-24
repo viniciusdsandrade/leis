@@ -27,15 +27,21 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 302ª Reunião Ext
 
 I - o item 1.8:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.8</p></td>      <td rowspan="1" colspan="1"><p>SubGT Biodiesel</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos detalhados e propor matérias relacionadas ao tratamento dado pelas unidades federadas no que concerne aos procedimentos e controles das operações de circulação e prestações de serviço de transporte de biodiesel, objetivando reduzir ou eliminar o acúmulo de créditos do ICMS.</p></td>     </tr>    </tbody>   </table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 1.8 | SubGT Biodiesel | Debater, promover estudos detalhados e propor matérias relacionadas ao tratamento dado pelas unidades federadas no que concerne aos procedimentos e controles das operações de circulação e prestações de serviço de transporte de biodiesel, objetivando reduzir ou eliminar o acúmulo de créditos do ICMS. |
 
 II - o item 17.1:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17.1</p></td>      <td rowspan="1" colspan="1"><p>SubGT Acompanhamento Legislativo</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos detalhados e propor matérias relacionadas ao tratamento dado pelas unidades federadas no que concerne ao acompanhamento e análise de risco de proposições legislativas, para subsidiar a atuação de autoridades perante o Congresso Nacional.</p></td>     </tr>    </tbody>   </table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 17.1 | SubGT Acompanhamento Legislativo | Debater, promover estudos detalhados e propor matérias relacionadas ao tratamento dado pelas unidades federadas no que concerne ao acompanhamento e análise de risco de proposições legislativas, para subsidiar a atuação de autoridades perante o Congresso Nacional. |
 
 III - o item 20.1:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20.1</p></td>      <td rowspan="1" colspan="1"><p>SubGT Avaliação Patrimonial de Pessoas Jurídicas</p></td>      <td rowspan="1" colspan="1"><p>Realizar estudos, debater e elaborar documento técnico estabelecendo critérios a serem adotados na definição de valor venal de Pessoas Jurídicas.</p></td>     </tr>    </tbody>   </table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 20.1 | SubGT Avaliação Patrimonial de Pessoas Jurídicas | Realizar estudos, debater e elaborar documento técnico estabelecendo critérios a serem adotados na definição de valor venal de Pessoas Jurídicas. |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

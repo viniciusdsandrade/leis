@@ -809,16 +809,55 @@ RESOLUÇÃO CRM/AP N° 001/2023
 
 ANEXO I - TABELA SALARIAL: ASSISTENTE ADMINISTRATIVO/ AGENTE FISCAL/ TÉCNICO EM INFORMÁTICA/ MOTORISTA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NIVEL</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2.087,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2.175,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>2.266,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>2.361,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>2.460,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>2.563,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>2.670,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>2.782,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>2.899,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>3.020,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>3.146,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>3.278,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>3.416,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>3.559,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>3.708,21</p></td>     </tr>    </tbody>   </table>
+| NIVEL | VALOR |
+| --- | --- |
+| 1 | 2.087,93 |
+| 2 | 2.175,38 |
+| 3 | 2.266,48 |
+| 4 | 2.361,40 |
+| 5 | 2.460,29 |
+| 6 | 2.563,34 |
+| 7 | 2.670,69 |
+| 8 | 2.782,53 |
+| 9 | 2.899,07 |
+| 10 | 3.020,48 |
+| 11 | 3.146,98 |
+| 12 | 3.278,77 |
+| 13 | 3.416,08 |
+| 14 | 3.559,15 |
+| 15 | 3.708,21 |
 
 ANEXO II - QUANTITATIVO DE PESSOAL EFETIVO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO EFETIVO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico em Informática</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Motorista</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente Fiscal</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>    </tbody>   </table>
+| CARGO EFETIVO | QUANTIDADE |
+| --- | --- |
+| Assistente Administrativo | 15 |
+| Técnico em Informática | 01 |
+| Motorista | 02 |
+| Agente Fiscal | 02 |
 
 ANEXO III - TABELA DE QUANTITATIVOS E SALÁRIOS DE CARGOS COMISSIONADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGOS COMISSIONADOS</p></td>      <td rowspan="1" colspan="1"><p>QUANT.</p></td>      <td rowspan="1" colspan="1"><p>SIMBOLOGIA</p></td>      <td rowspan="1" colspan="1"><p>EMPREGADO S/VÍNCULO</p></td>      <td rowspan="1" colspan="1"><p>CARGO EFETIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Jurídico</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>NS3</p></td>      <td rowspan="1" colspan="1"><p>13.103,14</p></td>      <td rowspan="1" colspan="1"><p>9.172,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Jurídico</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>NS1</p></td>      <td rowspan="1" colspan="1"><p>5.543,08</p></td>      <td rowspan="1" colspan="1"><p>3.880,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Jurídico Especializado</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>NS1</p></td>      <td rowspan="1" colspan="1"><p>5.543,08</p></td>      <td rowspan="1" colspan="1"><p>3.880,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Financeiro e Contábil</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>NS2</p></td>      <td rowspan="1" colspan="1"><p>11.343,61</p></td>      <td rowspan="1" colspan="1"><p>7.940,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Contábil</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>NS1</p></td>      <td rowspan="1" colspan="1"><p>5.543,08</p></td>      <td rowspan="1" colspan="1"><p>3.880,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Administrativo</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>NS1</p></td>      <td rowspan="1" colspan="1"><p>5.543,08</p></td>      <td rowspan="1" colspan="1"><p>3.880,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Técnico em Informática</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>NS1</p></td>      <td rowspan="1" colspan="1"><p>5.543,08</p></td>      <td rowspan="1" colspan="1"><p>3.880,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor de Comunicação</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>NS1</p></td>      <td rowspan="1" colspan="1"><p>5.543,08</p></td>      <td rowspan="1" colspan="1"><p>3.880,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auditor Interno</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>NS1</p></td>      <td rowspan="1" colspan="1"><p>5.543,08</p></td>      <td rowspan="1" colspan="1"><p>3.880,15</p></td>     </tr>    </tbody>   </table>
+| CARGOS COMISSIONADOS | QUANT. | SIMBOLOGIA | EMPREGADO S/VÍNCULO | CARGO EFETIVO |
+| --- | --- | --- | --- | --- |
+| Coordenador Jurídico | 01 | NS3 | 13.103,14 | 9.172,20 |
+| Assessor Jurídico | 01 | NS1 | 5.543,08 | 3.880,15 |
+| Assessor Jurídico Especializado | 01 | NS1 | 5.543,08 | 3.880,15 |
+| Coordenador Financeiro e Contábil | 01 | NS2 | 11.343,61 | 7.940,53 |
+| Assessor Contábil | 01 | NS1 | 5.543,08 | 3.880,15 |
+| Assessor Administrativo | 03 | NS1 | 5.543,08 | 3.880,15 |
+| Assessor Técnico em Informática | 01 | NS1 | 5.543,08 | 3.880,15 |
+| Assessor de Comunicação | 01 | NS1 | 5.543,08 | 3.880,15 |
+| Auditor Interno | 01 | NS1 | 5.543,08 | 3.880,15 |
 
 ANEXO IV- TABELA DE QUANTITATIVOS E SALÁRIOS DE FUNÇÕES GRATIFICADAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNÇÃO GRATIFICADA</p></td>      <td rowspan="1" colspan="1"><p>QUANT.</p></td>      <td rowspan="1" colspan="1"><p>SIMBOLOGIA</p></td>      <td rowspan="1" colspan="1"><p>EMPREGADO EFETIVO</p></td>      <td rowspan="1" colspan="1"><p>EMPREGADO S/VÍNCULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente de Contratação/Pregoeiro</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>NS1</p></td>      <td rowspan="1" colspan="1"><p>3.880,15</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Membro de Equipe de Apoio</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>FG1</p></td>      <td rowspan="1" colspan="1"><p>1.310,26</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe do Setor de Registro Pessoa Física</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>FG1</p></td>      <td rowspan="1" colspan="1"><p>1.310,26</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe do Setor de Registro Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>FG1</p></td>      <td rowspan="1" colspan="1"><p>1.310,26</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe do Setor de Serviços Gerais e Transporte</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>FG1</p></td>      <td rowspan="1" colspan="1"><p>1.310,26</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe do Setor de Almoxarifado e Patrimônio</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>FG1</p></td>      <td rowspan="1" colspan="1"><p>1.310,26</p></td>      <td rowspan="1" colspan="1"><p>2.900,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe dosetor de Processos</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>FG1</p></td>      <td rowspan="1" colspan="1"><p>1.310,26</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| FUNÇÃO GRATIFICADA | QUANT. | SIMBOLOGIA | EMPREGADO EFETIVO | EMPREGADO S/VÍNCULO |
+| --- | --- | --- | --- | --- |
+| Agente de Contratação/Pregoeiro | 01 | NS1 | 3.880,15 |  |
+| Membro de Equipe de Apoio | 02 | FG1 | 1.310,26 |  |
+| Chefe do Setor de Registro Pessoa Física | 01 | FG1 | 1.310,26 |  |
+| Chefe do Setor de Registro Pessoa Jurídica | 01 | FG1 | 1.310,26 |  |
+| Chefe do Setor de Serviços Gerais e Transporte | 01 | FG1 | 1.310,26 |  |
+| Chefe do Setor de Almoxarifado e Patrimônio | 01 | FG1 | 1.310,26 | 2.900,80 |
+| Chefe dosetor de Processos | 01 | FG1 | 1.310,26 |  |

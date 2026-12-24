@@ -23,11 +23,26 @@ O PRESIDENTE DO CONSELHO FEDERAL DE CONTABILIDADE, no uso de suas atribuições 
 
 **Art. 1º** Fica aprovado crédito adicional suplementar no orçamento do CFC para o exercício financeiro de 2024, no valor de R$ R$ 4.200.000,00 (quatro milhões e duzentos mil reais) para as seguintes rubricas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>4.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>4.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>4.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>4.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>4.200.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>4.200.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>4.200.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>4.200.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>4.200.000,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>4.200.000,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>4.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>1.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5</p><p>6.3.1.5.01</p><p>6.3.3</p><p>6.3.3.1</p><p>6.3.3.1.01</p></td>      <td rowspan="1" colspan="1"><p>Transferências Correntes</p><p>Subvenções</p><p>Reserva de Contingência Orçamentária</p><p>Reserva de Contingência Orçamentária</p><p>Reserva de Contingência Orçamentária</p></td>      <td rowspan="1" colspan="1"><p>1.200.000,00</p><p>1.200.000,00</p><p>3.000.000,00</p><p>3.000.000,00</p><p>3.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das anulações</p></td>      <td rowspan="1" colspan="1"><p>4.200.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>4.200.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>1.200.000,00</td></tr>
+<tr><td>6.3.1.5<br>6.3.1.5.01<br>6.3.3<br>6.3.3.1<br>6.3.3.1.01</td><td>Transferências Correntes<br>Subvenções<br>Reserva de Contingência Orçamentária<br>Reserva de Contingência Orçamentária<br>Reserva de Contingência Orçamentária</td><td>1.200.000,00<br>1.200.000,00<br>3.000.000,00<br>3.000.000,00<br>3.000.000,00</td></tr>
+<tr><td colspan="2">Total das anulações</td><td>4.200.000,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor em 06 de fevereiro de 2024.
 

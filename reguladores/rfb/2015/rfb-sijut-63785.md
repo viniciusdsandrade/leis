@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63785/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63785/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63785"
-sha256_texto: "109fb751f381eccd16246a858b84e357ae23b83ce82329c54162c578e220f803"
+sha256_texto: "6e35d60ec09a6f9e64eb1855b73fd03488bda8b976367ffa4459cf2c038c0cd0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 39, de 22 de abril de 2015
@@ -25,7 +25,9 @@ O AUDITOR-FISCAL DA DELEGACIA DA RECEITA FEDERAL DO BRASIL em Joaçaba-SC abaixo
 
 **Art. 1º.** A pessoa jurídica abaixo identificada fica excluída da sistemática de pagamento de impostos e contribuições de que tratam os artigos 12 e 13 da Lei Complementar nº 123/2006, denominada Simples Nacional, em virtude da constatação de que a empresa comercializou mercadorias objeto de contrabando ou descaminho, conforme disposto no artigo 29, inciso VII, da supracitada lei, observadas as alterações posteriores e de acordo com o disciplinado na Resolução CGSN nº 94/2011.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica</p>  		</td>  		<td>  			<p>CNPJ  			N.º</p>  		</td>  		<td>  			<p>Data  			de início dos Efeitos da Exclusão</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PLAYSTART  			TECNOLOGIC LTDA - ME</p>  		</td>  		<td>  			<p>08.667.482/0001-40</p>  		</td>  		<td>  			<p>01/10/2013</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica | CNPJ N.º | Data de início dos Efeitos da Exclusão |
+| --- | --- | --- |
+| PLAYSTART TECNOLOGIC LTDA - ME | 08.667.482/0001-40 | 01/10/2013 |
 
 **Art. 2º.** Os efeitos da exclusão dar-se-ão a partir da data indicada acima, ficando impedida de realizar nova opção por esse regime pelos 3 (três) anos-calendário seguintes, conforme determina o artigo 29, §1º da Lei Complementar 123 de 14/12/2006, observadas as alterações posteriores e o disciplinado no art. 75 da Resolução CGSN nº 94/2011.
 

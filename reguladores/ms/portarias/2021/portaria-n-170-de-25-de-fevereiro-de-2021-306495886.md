@@ -27,7 +27,12 @@ Considerando a avaliação técnica do Departamento de Gestão e Incorporação 
 
 **Art.1º** Fica alterado, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o nome e a descrição do procedimento a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02.01.02.003-3</p></td>      <td rowspan="1" colspan="1"><p>COLETA DE MATERIAL PARA EXAME CITOPATOLÓGICO DE COLO DE ÚTERO</p></td>      <td rowspan="1" colspan="1"><p>Alterar nome: COLETA DE MATERIAL DO COLO DO ÚTERO PARA EXAME CITOPATOLÓGICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Alterar descrição: Consiste na coleta de material para exame citopatológico, independentemente da técnica de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>coleta e preservação da amostra, se com raspagem feita por meio de espátula e escova e fixação imediata</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>em lâmina ou se mediante o emprego de meio líquido para preservação da amostra.</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | NOME | ALTERAÇÕES |
+| --- | --- | --- |
+| 02.01.02.003-3 | COLETA DE MATERIAL PARA EXAME CITOPATOLÓGICO DE COLO DE ÚTERO | Alterar nome: COLETA DE MATERIAL DO COLO DO ÚTERO PARA EXAME CITOPATOLÓGICO |
+|  |  | Alterar descrição: Consiste na coleta de material para exame citopatológico, independentemente da técnica de |
+|  |  | coleta e preservação da amostra, se com raspagem feita por meio de espátula e escova e fixação imediata |
+|  |  | em lâmina ou se mediante o emprego de meio líquido para preservação da amostra. |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde - CGSI/DRAC/SAES/MS, a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (SIGTAP) e o Repositório de Terminologias em Saúde (RTS), conforme disposto nesta Portaria.
 

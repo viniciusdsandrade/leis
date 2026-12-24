@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73463/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73463/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73463"
-sha256_texto: "589bfabda81be4d425be8b6567908b3c14218fc372c3ebcc63ad87f7fefdae5f"
+sha256_texto: "fc129d39a058de102a40ea42019d44e1a9793c975035dd2ad54cfbc68f07ec39"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 138, de 7 de abril de 2016
@@ -45,4 +45,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>RELAÇÃO  			DO CNPJ DA PESSOA EXCLUÍDA (DRF 07108) LOTE 80</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>40.203.614/0001-95</p>  		</td>  	</tr>  </table>
+RELAÇÃO DO CNPJ DA PESSOA EXCLUÍDA (DRF 07108) LOTE 80
+
+40.203.614/0001-95

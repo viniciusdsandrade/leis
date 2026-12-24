@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/22389/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/22389/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "22389"
-sha256_texto: "90e1ea45d84d31d3d2590a42aec5a9681ab2f50b7fb783879c3b3f19b5b07cba"
+sha256_texto: "66ec28f3de5130cb1c63809b41dfc39039561fbb94f6aab535581cf0bfabc0d7"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 65, de 31 de março de 2005
@@ -29,7 +29,10 @@ Valores em R$ milhões
 
 PERÍODO META GIFA E PRÓ-LABORE ARRECADAÇÃO EFETIVA ÍNDICE DE REALIZA-ÇÃO DA META janeiro/2005 29.019 29.019 100,00% até fevereiro/2005 52.520 52.917 100,76%
 
-<table>   <tbody><tr>    <td>    <p>PERÍODO </p>      </td>    <td>     <p>META GIFA E PRÓ-LABORE </p>      </td>    <td>    <p>ARRECADAÇÃO EFETIVA </p>      </td>    <td>    <p>ÍNDICE DE REALIZA-ÇÃO DA META </p>       </td>    </tr>   <tr>    <td>    <p>janeiro/2005    </p>      </td>    <td>    <p>29.019 </p>       </td>    <td>    <p>29.019 </p>      </td>    <td>    <p>100,00% </p>      </td>    </tr>    <tr>    <td>    <p>até fevereiro/2005</p>      </td>    <td>    <p>52.520 </p>      </td>    <td>     <p>52.917 </p>      </td>    <td>    <p>100,76% </p>           </td>    </tr>   </tbody></table>
+| PERÍODO | META GIFA E PRÓ-LABORE | ARRECADAÇÃO EFETIVA | ÍNDICE DE REALIZA-ÇÃO DA META |
+| --- | --- | --- | --- |
+| janeiro/2005 | 29.019 | 29.019 | 100,00% |
+| até fevereiro/2005 | 52.520 | 52.917 | 100,76% |
 
 **Art. 2º** Para fins de atribuição da GIFA institucional, referente ao período de avaliação correspondente aos meses de janeiro e fevereiro de 2005, o percentual a ser atribuído aos integrantes da Carreira Auditoria da Receita Federal é de 45% (quarenta e cinco por cento), conforme art. 15 do Decreto nº 5.189, de 19 de agosto de 2004.
 

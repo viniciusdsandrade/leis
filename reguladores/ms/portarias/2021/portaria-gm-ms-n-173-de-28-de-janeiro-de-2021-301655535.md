@@ -39,4 +39,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE REPASSE</p></td>      <td rowspan="1" colspan="1"><p>Tipo de CEO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>420540</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>FLORIANÓPOLIS</p></td>      <td rowspan="1" colspan="1"><p>FEDERAL</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>4059727</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.108,64</p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | Município | TIPO DE REPASSE | Tipo de CEO | CNES | VALOR |
+| --- | --- | --- | --- | --- | --- | --- |
+| 420540 | SC | FLORIANÓPOLIS | FEDERAL | 2 | 4059727 | R$ 12.108,64 |

@@ -29,4 +29,9 @@ ALEXANDRE PORTO MENDES DE SOUZA
 
 QUANTITATIVO DE CARGOS COMISSIONADOS NA ASSESSORIA DE DIRETORIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DIRETORIA</strong></p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA-GERAL</p></td>      <td rowspan="1" colspan="1"><p>CGE IV</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CCT V</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEMAIS DIRETORIAS</p></td>      <td rowspan="1" colspan="1"><p>CGE IV</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CCT V</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>    </tbody>   </table>
+| **DIRETORIA** | CARGO | QUANTIDADE |
+| --- | --- | --- |
+| DIRETORIA-GERAL | CGE IV | 2 |
+|  | CCT V | 5 |
+| DEMAIS DIRETORIAS | CGE IV | 1 |
+|  | CCT V | 3 |

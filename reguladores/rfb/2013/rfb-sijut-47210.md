@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47210/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47210/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47210"
-sha256_texto: "06f78262758f9b2c22130073d8282fe01cf38e145ea5573906605ac2e58cba84"
+sha256_texto: "c1b55baad86001a95d63729ddcfec46c9d89290aa40f10067ee0ef032df1571a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 4, de 23 de outubro de 2013
@@ -41,4 +41,4 @@ Inadimplência do sujeito passivo por 2 (dois) meses consecutivos ou alternados,
 
 Relação do CNPJ da pessoa jurídica excluída
 
-<table>   <tr>    <td>    <p>50.320.860/0001-80 </p>    </td>   </tr>  </table>
+50.320.860/0001-80

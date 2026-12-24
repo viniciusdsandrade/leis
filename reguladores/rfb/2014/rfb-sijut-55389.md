@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55389/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55389/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55389"
-sha256_texto: "dcfcb170907ed1dc8cd1ae0c3eef4b4e3d2bf07c09d2592439a1e88256738dee"
+sha256_texto: "c7db27ea379616bdf9fac5dd1772b1a04a45674ca3aca2da429c951392058ffc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCS nº 17, de 20 de agosto de 2014
@@ -33,4 +33,7 @@ CARLOS AUGUSTO NOGUEIRA
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>20.675.467/0001-49</p>  		</td>  		<td>  			<p>MANIA  			DE MINAS (recipiente não retornável)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>20.675.467/0001-49</p>  		</td>  		<td>  			<p>MANIA  			DE MINAS (recipiente não retornável)</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 20.675.467/0001-49 | MANIA DE MINAS (recipiente não retornável) | De 671ml até 1000ml | 2208.40.00 | H |
+| 20.675.467/0001-49 | MANIA DE MINAS (recipiente não retornável) | Até 180ml | 2208.40.00 | D |

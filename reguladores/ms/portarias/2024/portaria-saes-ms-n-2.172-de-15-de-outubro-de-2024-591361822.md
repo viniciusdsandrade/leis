@@ -41,7 +41,15 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 02 23 CE 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Otoclínica LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 23.443.518/0001-03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3001113</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Antônio Sales, nº 990, Bairro Aldeota, Fortaleza/CE, CEP 60.135-100.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 02 23 CE 04
+
+I - denominação: Hospital Otoclínica LTDA
+
+II - CNPJ: 23.443.518/0001-03
+
+III - CNES: 3001113
+
+IV - endereço: Avenida Antônio Sales, nº 990, Bairro Aldeota, Fortaleza/CE, CEP 60.135-100.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,35 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 23 CE 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Denissa Ferreira Gomes de Mesquita, cirurgiã geral, CRM 9324 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: José Huygens Parente Garcia, cirurgião geral, CRM 3791 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Gustavo Rêgo Coêlho, cirurgião geral e aparelho digestivo, CRM 8269 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Amaury de Castro e Silva Filho, cirurgião geral e aparelho digestivo, CRM 8969 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Elam Vasconcelos de Aquino, cirurgião geral, CRM 10484 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Lívia Melo Carone, gastroenterologista, CRM 10760 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Ramon Rawache Barbosa Moreira de Lima, cirurgião geral e do aparelho digestivo, CRM 13264 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Antonio Haroldo de Araujo Filho, gastroenterologista, CRM 8506 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: João Ivo Xavier Rocha, cirurgião geral e do aparelho digestivo, CRM 15076 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: José Alberto Dias Leite Filho, cirurgião geral e do aparelho digestivo, CRM 13812 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: José Francisco Rêgo e Silva Filho, cirurgião geral e do aparelho digestivo, CRM 14096 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Marcos Aurélio Pessoa Barros, cirurgião geral e cancerologista cirúrgico, CRM 5882 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Marcelo Lima Mont'Alverne Rangel, antesesiologista, CRM 6872 - CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Daniel Alves Maciel, antesesiologista, CRM 10853 - CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 23 CE 04
+
+I - responsável técnico: Denissa Ferreira Gomes de Mesquita, cirurgiã geral, CRM 9324 - CE;
+
+II - membro: José Huygens Parente Garcia, cirurgião geral, CRM 3791 - CE;
+
+III - membro: Gustavo Rêgo Coêlho, cirurgião geral e aparelho digestivo, CRM 8269 - CE;
+
+IV - membro: Amaury de Castro e Silva Filho, cirurgião geral e aparelho digestivo, CRM 8969 - CE;
+
+V - membro: Elam Vasconcelos de Aquino, cirurgião geral, CRM 10484 - CE;
+
+VI - membro: Lívia Melo Carone, gastroenterologista, CRM 10760 - CE;
+
+VII - membro: Ramon Rawache Barbosa Moreira de Lima, cirurgião geral e do aparelho digestivo, CRM 13264 - CE;
+
+VIII - membro: Antonio Haroldo de Araujo Filho, gastroenterologista, CRM 8506 - CE;
+
+IX - membro: João Ivo Xavier Rocha, cirurgião geral e do aparelho digestivo, CRM 15076 - CE;
+
+X - membro: José Alberto Dias Leite Filho, cirurgião geral e do aparelho digestivo, CRM 13812 - CE;
+
+XI - membro: José Francisco Rêgo e Silva Filho, cirurgião geral e do aparelho digestivo, CRM 14096 - CE;
+
+XII - membro: Marcos Aurélio Pessoa Barros, cirurgião geral e cancerologista cirúrgico, CRM 5882 - CE;
+
+XIII - membro: Marcelo Lima Mont'Alverne Rangel, antesesiologista, CRM 6872 - CE;
+
+XIV - membro: Daniel Alves Maciel, antesesiologista, CRM 10853 - CE.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria para equipes especializadas e estabelecimentos de saúde - terão validade de 1 (um) ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

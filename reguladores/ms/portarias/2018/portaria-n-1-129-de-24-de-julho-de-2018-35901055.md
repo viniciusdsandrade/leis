@@ -33,7 +33,9 @@ Considerando as informações da Secretaria Estadual de Saúde do Pará - SES - 
 
 **Art. 1º** Fica desabilitado o Hospital a seguir relacionado, no Sistema de Informações Hospitalares do Sistema Único de Saúde - SIH/SUS, como Amigo da Criança.
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>CNPJ/CGC</p></td><td><p>Razão Social</p></td><td><p>Fantasia</p></td><td><p>Município</p></td><td><p>UF</p></td></tr><tr><td><p>2329891</p></td><td><p>60.975.737/0026-00</p></td><td><p>Sociedade Beneficente São Camilo</p></td><td><p>Hospital Sagrada Família</p></td><td><p>Santarém</p></td><td><p>PA</p></td></tr></table>
+| CNES | CNPJ/CGC | Razão Social | Fantasia | Município | UF |
+| --- | --- | --- | --- | --- | --- |
+| 2329891 | 60.975.737/0026-00 | Sociedade Beneficente São Camilo | Hospital Sagrada Família | Santarém | PA |
 
 **Art. 2º** Fica autorizado o Departamento de Regulação, Avaliação e Controle de Sistemas (DRAC) a excluir no SIH a habilitação da unidade discriminada no art. 1º desta Portaria.
 

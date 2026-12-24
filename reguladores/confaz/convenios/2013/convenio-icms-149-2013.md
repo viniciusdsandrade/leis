@@ -33,7 +33,8 @@ CONVÊNIO
 
 ”
 
-<table><tbody><tr><td> <p>197</p> </td> <td> <p>9021.90.81</p> </td> <td> <p>Espirais de platina, para dilatar artérias “coils”</p> </td> </tr></tbody></table>
+| 197 | 9021.90.81 | Espirais de platina, para dilatar artérias “coils” |
+| --- | --- | --- |
 
 ”
 
@@ -49,7 +50,8 @@ Na cláusula primeira do Convênio ICMS 149/13, de 18 de outubro de 2013, public
 
 “
 
-<table><tbody><tr><td> <p>195</p> </td> <td> <p>9021.90.81</p> </td> <td> <p>Espirais de platina, para dilatar artérias “coils”</p> </td> </tr></tbody></table>
+| 195 | 9021.90.81 | Espirais de platina, para dilatar artérias “coils” |
+| --- | --- | --- |
 
 ”;
 
@@ -57,7 +59,8 @@ Na cláusula primeira do Convênio ICMS 149/13, de 18 de outubro de 2013, public
 
 “
 
-<table><tbody><tr><td> <p>197</p> </td> <td> <p>9021.90.81</p> </td> <td> <p>Espirais de platina, para dilatar artérias “coils”</p> </td> </tr></tbody></table>
+| 197 | 9021.90.81 | Espirais de platina, para dilatar artérias “coils” |
+| --- | --- | --- |
 
 ”.
 

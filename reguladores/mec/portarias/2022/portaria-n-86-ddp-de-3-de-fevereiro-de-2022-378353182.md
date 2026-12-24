@@ -27,6 +27,16 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 02 (duas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Leila Chaves Cunha</p></td>      <td rowspan="1" colspan="1"><p>9,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Nathália Helena Fernandes Laffin</p></td>      <td rowspan="1" colspan="1"><p>9,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Marília Paranaíba Ferreira</p></td>      <td rowspan="1" colspan="1"><p>9,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>João Paulo Machado Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>8,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Vanessa de Menêses Silva</p></td>      <td rowspan="1" colspan="1"><p>8,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Kátia Dalcero</p></td>      <td rowspan="1" colspan="1"><p>8,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Vania Regina Morás</p></td>      <td rowspan="1" colspan="1"><p>8,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Ana Claudia M Ramos</p></td>      <td rowspan="1" colspan="1"><p>7,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Ednaldo de Souza Vilela</p></td>      <td rowspan="1" colspan="1"><p>7,34</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Leila Chaves Cunha | 9,44 |
+| 2º | Nathália Helena Fernandes Laffin | 9,33 |
+| 3º | Marília Paranaíba Ferreira | 9,02 |
+| 4º | João Paulo Machado Ribeiro | 8,56 |
+| 5º | Vanessa de Menêses Silva | 8,46 |
+| 6º | Kátia Dalcero | 8,40 |
+| 7º | Vania Regina Morás | 8,01 |
+| 8º | Ana Claudia M Ramos | 7,84 |
+| 9º | Ednaldo de Souza Vilela | 7,34 |
 
 ELIETE WARQUEN BAHIA COSTA

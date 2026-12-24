@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73899/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73899/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73899"
-sha256_texto: "f78017335db7aa96e61a9e70a83cae41b64b007b273fbfd524b18aa75af91a46"
+sha256_texto: "776f4bebb15cd2b01e7a1c917776ae1a9d6267f3f4da53c43748db47d2237479"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/BLU nº 10, de 11 de maio de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguint
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>027.567.742-78</p>  		</td>  		<td>  			<p>LADY  			DAIANE DE ASSIS ANGELO</p>  		</td>  		<td>  			<p>10909.720.733/2016-60</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 027.567.742-78 | LADY DAIANE DE ASSIS ANGELO | 10909.720.733/2016-60 |
 
 Art. 2~~º~~ Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

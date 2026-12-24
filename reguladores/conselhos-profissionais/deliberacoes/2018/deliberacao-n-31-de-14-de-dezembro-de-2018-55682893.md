@@ -33,9 +33,36 @@ Considerando o disposto no artigo 4°, parágrafo único, da Resolução 507/200
 
 **Art. 1º** - Dar publicidade aos valores correspondentes aos custos de serviços e expedição de documentos, conforme os quadros abaixo:
 
-<table><tr></tr><tr><td><p>Tabela 1 - Pessoa Jurídica</p></td></tr><tr><td><p>Serviço de inscrição ou reativação de inscrição</p></td><td><p>R$ 435,81</p></td></tr><tr><td><p>Serviço de expedição de Certidão de Regularidade</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviço de expedição de Certidão para Fins de Licitação</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviço de expedição de Certidão de Registro de Atestado de Capacidade Técnica</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviço de expedição de Certidão de Arquivo de Documentos de Assunção de Responsabilidade Técnica/Substituto</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviço de expedição de Certidão de Arquivo de Documentos de Cancelamento de Inscrição</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviço de expedição de Certidão de Arquivo de Documentos de Alteração Contratual</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviço de expedição de Certidão de Arquivo de Documentos de Alteração Contratual e Assunção de Responsabilidade Técnica/Substituto</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviço de expedição de certidões de outra natureza</p></td><td><p>R$ 145,23</p></td></tr></table>
+| Tabela 1 - Pessoa Jurídica |  |
+| --- | --- |
+| Serviço de inscrição ou reativação de inscrição | R$ 435,81 |
+| Serviço de expedição de Certidão de Regularidade | R$ 145,23 |
+| Serviço de expedição de Certidão para Fins de Licitação | R$ 145,23 |
+| Serviço de expedição de Certidão de Registro de Atestado de Capacidade Técnica | R$ 145,23 |
+| Serviço de expedição de Certidão de Arquivo de Documentos de Assunção de Responsabilidade Técnica/Substituto | R$ 145,23 |
+| Serviço de expedição de Certidão de Arquivo de Documentos de Cancelamento de Inscrição | R$ 145,23 |
+| Serviço de expedição de Certidão de Arquivo de Documentos de Alteração Contratual | R$ 145,23 |
+| Serviço de expedição de Certidão de Arquivo de Documentos de Alteração Contratual e Assunção de Responsabilidade Técnica/Substituto | R$ 145,23 |
+| Serviço de expedição de certidões de outra natureza | R$ 145,23 |
 
-<table><tr></tr><tr><td><p>Tabela 2 - Pessoa Física</p></td></tr><tr><td><p>Serviço de primeira inscrição (nível superior)</p></td><td><p>R$ 72,61</p></td></tr><tr><td><p>Serviço de primeira inscrição (nível médio)</p></td><td><p>R$ 36,30</p></td></tr><tr><td><p>Serviço de inscrição ou reativação de inscrição ou transferência ou inscrição secundária - (nível superior)</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviço de inscrição ou reativação de inscrição - (nível médio)</p></td><td><p>R$ 72,61</p></td></tr><tr><td><p>Serviço de expedição de Certidão de Anotação de Atividade Profissional Farmacêutica (AAPF)</p></td><td><p>R$ 72,61</p></td></tr><tr><td><p>Serviço de expedição, substituição, revalidação ou segunda via de carteira profissional ou cédula de identidade profissional</p></td><td><p>R$ 87,12</p></td></tr><tr><td><p>Serviço de expedição de Certidão de Regularidade de Inscrição de Consultório de Profissional Liberal</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviço de revalidação de inscrição provisória</p></td><td><p>R$ 87,12</p></td></tr><tr><td><p>Serviço de revalidação de inscrição definitiva de profissional estrangeiro</p></td><td><p>R$ 87,12</p></td></tr><tr><td><p>Serviço de expedição de Certidão de Regularidade Profissional</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviço de expedição de Certidão de Equivalência Fora do País</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviço de expedição de Certidão para Fins de Aposentadoria</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviço de expedição de Certidão para Fins de Inscrição Secundária em outro Regional</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviço de expedição de Certidão para Fins de Visto Temporário</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviço de expedição de Certidão para Fins de Transferência em outro Regional</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Serviços de expedição de certidões de outra natureza</p></td><td><p>R$ 145,23</p></td></tr></table>
+| Tabela 2 - Pessoa Física |  |
+| --- | --- |
+| Serviço de primeira inscrição (nível superior) | R$ 72,61 |
+| Serviço de primeira inscrição (nível médio) | R$ 36,30 |
+| Serviço de inscrição ou reativação de inscrição ou transferência ou inscrição secundária - (nível superior) | R$ 145,23 |
+| Serviço de inscrição ou reativação de inscrição - (nível médio) | R$ 72,61 |
+| Serviço de expedição de Certidão de Anotação de Atividade Profissional Farmacêutica (AAPF) | R$ 72,61 |
+| Serviço de expedição, substituição, revalidação ou segunda via de carteira profissional ou cédula de identidade profissional | R$ 87,12 |
+| Serviço de expedição de Certidão de Regularidade de Inscrição de Consultório de Profissional Liberal | R$ 145,23 |
+| Serviço de revalidação de inscrição provisória | R$ 87,12 |
+| Serviço de revalidação de inscrição definitiva de profissional estrangeiro | R$ 87,12 |
+| Serviço de expedição de Certidão de Regularidade Profissional | R$ 145,23 |
+| Serviço de expedição de Certidão de Equivalência Fora do País | R$ 145,23 |
+| Serviço de expedição de Certidão para Fins de Aposentadoria | R$ 145,23 |
+| Serviço de expedição de Certidão para Fins de Inscrição Secundária em outro Regional | R$ 145,23 |
+| Serviço de expedição de Certidão para Fins de Visto Temporário | R$ 145,23 |
+| Serviço de expedição de Certidão para Fins de Transferência em outro Regional | R$ 145,23 |
+| Serviços de expedição de certidões de outra natureza | R$ 145,23 |
 
 **Artigo 2º** - O pagamento dos valores estabelecidos nas tabelas 01 e 02 será condição para o requerimento dos respectivos serviços.
 

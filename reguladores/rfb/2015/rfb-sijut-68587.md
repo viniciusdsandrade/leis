@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68587/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68587/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68587"
-sha256_texto: "caf70aaaca9e05b5207335a9e5fe780f127f649f61cce681344c1de8fe862778"
+sha256_texto: "e05dc2f81f71f5f28f41c79539fc0a2975c8fa4c758df07c1107406b016bb7da"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 204, de 15 de outubro de 2015
@@ -31,4 +31,11 @@ SÍLVIA MARIA PÁDOVA
 
 ## ANEXO I
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Termo  			de Guarda nº</p>  		</td>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF/CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>13150.720225/2015-07</p>  		</td>  		<td>  			<p>0130100/SIANA119/2015</p>  		</td>  		<td>  			<p>Celsa  			Trindade da Silva</p>  		</td>  		<td>  			<p>474.639.021-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>13150.720225/2015-07</p>  		</td>  		<td>  			<p>0130100/SIANA119/2015</p>  		</td>  		<td>  			<p>Wilton  			da Silva</p>  		</td>  		<td>  			<p>018.722.191-01</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>13150.000010/2015-68</p>  		</td>  		<td>  			<p>0130100/SIANA111/2015</p>  		</td>  		<td>  			<p>João  			Carlos P S Junior</p>  		</td>  		<td>  			<p>009.990.861-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04</p>  		</td>  		<td>  			<p>13150.000010/2015-68</p>  		</td>  		<td>  			<p>0130100/SIANA111/2015</p>  		</td>  		<td>  			<p>Roman  			Lopez Vaca</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05</p>  		</td>  		<td>  			<p>13150.000014/2015-46</p>  		</td>  		<td>  			<p>0130100/SIANA122/2015</p>  		</td>  		<td>  			<p>Jenny  			Marisol Roja Lapa</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07</p>  		</td>  		<td>  			<p>13150.720229/2015-87</p>  		</td>  		<td>  			<p>0130100/SIANA120/2015</p>  		</td>  		<td>  			<p>Celsa  			Trindade da Silva</p>  		</td>  		<td>  			<p>474.639.021-53</p>  		</td>  	</tr>  </table>
+| Seq | Processo | Termo de Guarda nº | Interessado | CPF/CNPJ |
+| --- | --- | --- | --- | --- |
+| 01 | 13150.720225/2015-07 | 0130100/SIANA119/2015 | Celsa Trindade da Silva | 474.639.021-53 |
+| 02 | 13150.720225/2015-07 | 0130100/SIANA119/2015 | Wilton da Silva | 018.722.191-01 |
+| 03 | 13150.000010/2015-68 | 0130100/SIANA111/2015 | João Carlos P S Junior | 009.990.861-11 |
+| 04 | 13150.000010/2015-68 | 0130100/SIANA111/2015 | Roman Lopez Vaca |  |
+| 05 | 13150.000014/2015-46 | 0130100/SIANA122/2015 | Jenny Marisol Roja Lapa |  |
+| 07 | 13150.720229/2015-87 | 0130100/SIANA120/2015 | Celsa Trindade da Silva | 474.639.021-53 |

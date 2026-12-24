@@ -21,7 +21,10 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, em 
 
 **Art. 1º** Remanejar as funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Código FC</p></td>      <td rowspan="1" colspan="1"><p>Origem (nível FC/descrição FC/localização FC)</p></td>      <td rowspan="1" colspan="1"><p>Destino (nível FC/descrição FC/localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6262</p></td>      <td rowspan="1" colspan="1"><p>FC-01, da Coordenadoria de Apoio à Governança de Contratações - COAGOC</p></td>      <td rowspan="1" colspan="1"><p>FC-01, do Núcleo de Licitações - NULIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7894</p></td>      <td rowspan="1" colspan="1"><p>FC-02, da Secretaria de Contratações e Gestão de Materiais - SEMA</p></td>      <td rowspan="1" colspan="1"><p>FC-02, do Núcleo de Contratos e Convênios - NUCONV</p></td>     </tr>    </tbody>   </table>
+| Item | Código FC | Origem (nível FC/descrição FC/localização FC) | Destino (nível FC/descrição FC/localização FC) |
+| --- | --- | --- | --- |
+| 1 | 6262 | FC-01, da Coordenadoria de Apoio à Governança de Contratações - COAGOC | FC-01, do Núcleo de Licitações - NULIC |
+| 2 | 7894 | FC-02, da Secretaria de Contratações e Gestão de Materiais - SEMA | FC-02, do Núcleo de Contratos e Convênios - NUCONV |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

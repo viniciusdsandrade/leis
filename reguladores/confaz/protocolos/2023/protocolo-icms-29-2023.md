@@ -29,7 +29,9 @@ PROTOCOLO
 
 “ANEXO II (ESTABELECIMENTO DO ESPÍRITO DO SANTO)
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>MULTILIFT LOGISTICA LTDA.</p> </td> <td> <p>07.744.919/0001-39</p> </td> <td> <p>082.387.04-4</p> </td> </tr></tbody></table>
+|  | NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| 2 | MULTILIFT LOGISTICA LTDA. | 07.744.919/0001-39 | 082.387.04-4 |
 
 .”.
 

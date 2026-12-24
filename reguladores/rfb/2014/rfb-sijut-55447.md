@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55447/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55447/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55447"
-sha256_texto: "d7e69863055aef33dd2726975ae664284c6cdaebc4976ffec68a5fa11bbd1bea"
+sha256_texto: "5f4f174a0cae2e8f04c696799bf71dd883c1972b2590bdf706c1725c74ba05a7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 40, de 19 de agosto de 2014
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF/CNPJ das pessoas excluídas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF/CNPJ</p>  		</td>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>Processo  			Administrativo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>366.282.716-68</p>  		</td>  		<td>  			<p>José  			Mariano de Souza</p>  		</td>  		<td>  			<p>35132.001807/2003-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.629.304/0001-15</p>  		</td>  		<td>  			<p>Siauto  			Silva Automóveis Ltda - ME</p>  		</td>  		<td>  			<p>35132.001915/2003-72</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>71.454.946/0001-76</p>  		</td>  		<td>  			<p>GAC  			Comércio Varejista de Gêneros Alimentícios  			Ltda - EPP</p>  		</td>  		<td>  			<p>37001.001785/2003-99</p>  		</td>  	</tr>  </table>
+| CPF/CNPJ | Nome | Processo Administrativo |
+| --- | --- | --- |
+| 366.282.716-68 | José Mariano de Souza | 35132.001807/2003-08 |
+| 17.629.304/0001-15 | Siauto Silva Automóveis Ltda - ME | 35132.001915/2003-72 |
+| 71.454.946/0001-76 | GAC Comércio Varejista de Gêneros Alimentícios Ltda - EPP | 37001.001785/2003-99 |

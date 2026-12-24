@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73541/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73541/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73541"
-sha256_texto: "481696e48403a6b4da54cf7d0722f6c4b0a1de101511969d472a9a1859debbf7"
+sha256_texto: "04f855c9389e88bff201ad3e0847a487be939052dab5c23b33d0779ef09c01c2"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 1, de 4 de maio de 2016
@@ -45,4 +45,5 @@ Relação dos CNPJ das pessoas jurídicas excluídas
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>02.187.488/0001-33</p>  		</td>  		<td>  			<p>08.060.899/0001-40</p>  		</td>  	</tr>  </table>
+| 02.187.488/0001-33 | 08.060.899/0001-40 |
+| --- | --- |

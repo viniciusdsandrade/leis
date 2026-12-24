@@ -27,10 +27,15 @@ I - Não constatado “não conformidade”:
 
 a) Pontifícia Universidade Católica do Rio Grande do Sul – PUC/RS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Safetech Informática Eireli</p> <p>Avenida João Correa, 629, Sala 601, 6º andar</p> <p>Sapiranga/RS</p> <p>CEP: 93.800-222</p> </td> <td> <p>05.771.006/0001-86</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0202018</p> <p>Nome: Varejo-Digital</p> <p>Versão: 2.18.10</p> <p>Código MD5: 9a2efdd864605af59527db57879f347d *varejo-digital</p> <p>Data do término da análise: 28/09/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Safetech Informática Eireli<br>Avenida João Correa, 629, Sala 601, 6º andar<br>Sapiranga/RS<br>CEP: 93.800-222 | 05.771.006/0001-86 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0202018<br>Nome: Varejo-Digital<br>Versão: 2.18.10<br>Código MD5: 9a2efdd864605af59527db57879f347d \*varejo-digital<br>Data do término da análise: 28/09/2018 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Nedel Sistemas Ltda<br> Rua do Comércio, 510, Sala 102, Centro</p> <p>Itapiranga/SC</p> <p>CEP: 89.896-000</p> </td> <td> <p>00.351.329/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3002018</p> <p>Nome: DIGIPDV</p> <p>Versão: 2.9.0.0</p> <p>Código MD5: 1365690E233D35E7A5E54935431D6C48</p> <p>Data do término da análise: 22/10/2018</p> </td> </tr><tr><td> <p>VKF INFORMÁTICA LTDA ME<br> Rua Benjamin Constant, 611, Escola Agrícola</p> <p>Blumenau/SC</p> <p>CEP: 89.037-501</p> </td> <td> <p>03.450.680/0001-33</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3012018</p> <p>Nome: REGENT – Sistemas de Gerenciamento Comercial</p> <p>Versão: 11.0</p> <p>Código MD5: 8F2F9D39221F08D82BBC35FB8C03973A</p> <p>Data do término da análise: 24/10/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Nedel Sistemas Ltda<br>Rua do Comércio, 510, Sala 102, Centro<br>Itapiranga/SC<br>CEP: 89.896-000 | 00.351.329/0001-05 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3002018<br>Nome: DIGIPDV<br>Versão: 2.9.0.0<br>Código MD5: 1365690E233D35E7A5E54935431D6C48<br>Data do término da análise: 22/10/2018 |
+| VKF INFORMÁTICA LTDA ME<br>Rua Benjamin Constant, 611, Escola Agrícola<br>Blumenau/SC<br>CEP: 89.037-501 | 03.450.680/0001-33 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3012018<br>Nome: REGENT – Sistemas de Gerenciamento Comercial<br>Versão: 11.0<br>Código MD5: 8F2F9D39221F08D82BBC35FB8C03973A<br>Data do término da análise: 24/10/2018 |
 
 BRUNO PESSANHA NEGRIS

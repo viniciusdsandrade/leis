@@ -89,7 +89,18 @@ Tabela I
 
 Blocos das Subfaixas de Radiofrequências
 
-<table><tr></tr><tr><td><p>Bloco</p></td><td><p>Subfaixa (MHz)</p></td><td><p>Bloco</p></td><td><p>Subfaixa (MHz)</p></td><td><p>Bloco</p></td><td><p>Subfaixa (MHz)</p></td></tr><tr><td><p>1</p></td><td><p>3300 a 3310</p></td><td><p>11</p></td><td><p>3400 a 3410</p></td><td><p>21</p></td><td><p>3500 a 3510</p></td></tr><tr><td><p>2</p></td><td><p>3310 a 3320</p></td><td><p>12</p></td><td><p>3410 a 3420</p></td><td><p>22</p></td><td><p>3510 a 3520</p></td></tr><tr><td><p>3</p></td><td><p>3320 a 3330</p></td><td><p>13</p></td><td><p>3420 a 3430</p></td><td><p>23</p></td><td><p>3520 a 3530</p></td></tr><tr><td><p>4</p></td><td><p>3330 a 3340</p></td><td><p>14</p></td><td><p>3430 a 3440</p></td><td><p>24</p></td><td><p>3530 a 3540</p></td></tr><tr><td><p>5</p></td><td><p>3340 a 3350</p></td><td><p>15</p></td><td><p>3440 a 3450</p></td><td><p>25</p></td><td><p>3540 a 3550</p></td></tr><tr><td><p>6</p></td><td><p>3350 a 3360</p></td><td><p>16</p></td><td><p>3450 a 3460</p></td><td><p>26</p></td><td><p>3550 a 3560</p></td></tr><tr><td><p>7</p></td><td><p>3360 a 3370</p></td><td><p>17</p></td><td><p>3460 a 3470</p></td><td><p>27</p></td><td><p>3560 a 3570</p></td></tr><tr><td><p>8</p></td><td><p>3370 a 3380</p></td><td><p>18</p></td><td><p>3470 a 3480</p></td><td><p>28</p></td><td><p>3570 a 3580</p></td></tr><tr><td><p>9</p></td><td><p>3380 a 3390</p></td><td><p>19</p></td><td><p>3480 a 3490</p></td><td><p>29</p></td><td><p>3580 a 3590</p></td></tr><tr><td><p>10</p></td><td><p>3390 a 3400</p></td><td><p>20</p></td><td><p>3490 a 3500</p></td><td><p>30</p></td><td><p>3590 a 3600</p></td></tr></table>
+| Bloco | Subfaixa (MHz) | Bloco | Subfaixa (MHz) | Bloco | Subfaixa (MHz) |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 3300 a 3310 | 11 | 3400 a 3410 | 21 | 3500 a 3510 |
+| 2 | 3310 a 3320 | 12 | 3410 a 3420 | 22 | 3510 a 3520 |
+| 3 | 3320 a 3330 | 13 | 3420 a 3430 | 23 | 3520 a 3530 |
+| 4 | 3330 a 3340 | 14 | 3430 a 3440 | 24 | 3530 a 3540 |
+| 5 | 3340 a 3350 | 15 | 3440 a 3450 | 25 | 3540 a 3550 |
+| 6 | 3350 a 3360 | 16 | 3450 a 3460 | 26 | 3550 a 3560 |
+| 7 | 3360 a 3370 | 17 | 3460 a 3470 | 27 | 3560 a 3570 |
+| 8 | 3370 a 3380 | 18 | 3470 a 3480 | 28 | 3570 a 3580 |
+| 9 | 3380 a 3390 | 19 | 3480 a 3490 | 29 | 3580 a 3590 |
+| 10 | 3390 a 3400 | 20 | 3490 a 3500 | 30 | 3590 a 3600 |
 
 #### CAPÍTULO III — DAS CARACTERÍSTICAS TÉCNICAS
 

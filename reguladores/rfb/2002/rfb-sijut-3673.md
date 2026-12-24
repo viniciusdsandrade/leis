@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3673/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3673/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3673"
-sha256_texto: "d2f0f65f3cf987b546423c80fbafa2ff76d6e82abb86ea8c606f3ce2b200636c"
+sha256_texto: "9260c508f13957fbf9664a44404c496e491c2e4e9c15787ff560d96970a78e9f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 12, de 25 de março de 2002
@@ -31,4 +31,50 @@ ANEXO ÚNICO
 
 Nome do veículo: H100 GL Versão: GL Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.607cm³ Marca: Hyundai Fabricante: Hyundai Motor Company - Coréia do Sul Ano/modelo: 2002 Nome do veículo: H100 TOP Versão: TOP Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.607cm³ Marca: Hyundai Fabricante: Hyundai Motor Company - Coréia do Sul Ano/modelo: 2002 Nome do veículo: H1STAREX SVX Versão: SVX Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.607cm³ Marca: Hyundai Fabricante: Hyundai Motor Company - Coréia do Sul Ano/modelo: 2002
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: H100 GL<br>    Versão: GL<br>    Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista<br>    Tipo de Ignição: por compressão a diesel<br>     Cilindradas: 2.607cm³<br>    Marca: Hyundai<br>    Fabricante: Hyundai Motor Company - Coréia do Sul<br>    Ano/modelo: 2002</p>    </td>    </tr>   <tr>     <td>    <p>Nome do veículo: H100 TOP<br>    Versão: TOP<br>    Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista<br>    Tipo de Ignição: por compressão a diesel<br>    Cilindradas: 2.607cm³<br>     Marca: Hyundai<br>    Fabricante: Hyundai Motor Company - Coréia do Sul<br>    Ano/modelo: 2002</p>    </td>    </tr>   <tr>    <td>     <p>Nome do veículo: H1STAREX SVX<br>    Versão: SVX<br>    Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista<br>    Tipo de Ignição: por compressão a diesel<br>    Cilindradas: 2.607cm³<br>    Marca: Hyundai<br>     Fabricante: Hyundai Motor Company - Coréia do Sul<br>    Ano/modelo: 2002</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: H100 GL
+
+Versão: GL
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.607cm³
+
+Marca: Hyundai
+
+Fabricante: Hyundai Motor Company - Coréia do Sul
+
+Ano/modelo: 2002
+
+Nome do veículo: H100 TOP
+
+Versão: TOP
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.607cm³
+
+Marca: Hyundai
+
+Fabricante: Hyundai Motor Company - Coréia do Sul
+
+Ano/modelo: 2002
+
+Nome do veículo: H1STAREX SVX
+
+Versão: SVX
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.607cm³
+
+Marca: Hyundai
+
+Fabricante: Hyundai Motor Company - Coréia do Sul
+
+Ano/modelo: 2002

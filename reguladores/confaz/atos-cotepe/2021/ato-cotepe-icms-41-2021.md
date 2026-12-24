@@ -27,7 +27,12 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, na sua 300ª Reunião
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>33.</p> </td> <td> <p>GT70 - Controle e Fiscalização de Créditos Fiscais</p> </td> <td> <p>Identificar legislação, sistemas e procedimentos que as Unidades da Federação utilizam para identificar e combater empresas geradoras de créditos fiscais fictícios;</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Debater e propor normas, sistemas e procedimentos relacionadas ao combate de créditos fictícios</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Identificar e difundir decisões judiciais que analisaram situação relacionados aos créditos fictícios;</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Propor mecanismos de difusão do conceito de empresas noteiras, como prejudiciais à arrecadação, à livre concorrência e à sociedade em geral.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 33. | GT70 - Controle e Fiscalização de Créditos Fiscais | Identificar legislação, sistemas e procedimentos que as Unidades da Federação utilizam para identificar e combater empresas geradoras de créditos fiscais fictícios; |
+|  |  | Debater e propor normas, sistemas e procedimentos relacionadas ao combate de créditos fictícios |
+|  |  | Identificar e difundir decisões judiciais que analisaram situação relacionados aos créditos fictícios; |
+|  |  | Propor mecanismos de difusão do conceito de empresas noteiras, como prejudiciais à arrecadação, à livre concorrência e à sociedade em geral. |
 
 ”.
 

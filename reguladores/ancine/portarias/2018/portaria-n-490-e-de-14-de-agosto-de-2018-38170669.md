@@ -21,7 +21,19 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas e das suplentes, regularmente inscritas, para concessão do apoio financeiro à participação no evento "The Industry Club", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 64 de 09 de janeiro de 2018, conforme abaixo discriminado e obedecendo a ordem de pontuação segundo os critérios expostos no mesmo regulamento:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA</p>  			<p>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS</p>  			<p>INTERNACIONAIS-2018</p>  			<p>THE INDUSTRY CLUB</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p>  			<p>CONCESSÃO DO APOIO FINANCEIRO</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Filmes Mais Ltda.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Grafo Audiovisual Ltda. ME</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Eder San Júnior Cinematográfica e Arte Ltda</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Dezenove Som e Imagens Produções Ltda.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Tangerina Entretenimento Ltda.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA</p>  			<p>CONCESSÃO DO APOIO FINANCEIRO</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Refinaria Produções Ltda.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Cine Latina Estudio Eireli - EPP</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Elo Audiovisual Serviços Ltda.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Coisa de Cinema - Cinema e Vídeo Ltda - ME</p> 			</td> 		</tr> 	</tbody> </table>
+| AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS<br>INTERNACIONAIS-2018<br>THE INDUSTRY CLUB |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Filmes Mais Ltda. |
+| 2 | Grafo Audiovisual Ltda. ME |
+| 3 | Eder San Júnior Cinematográfica e Arte Ltda |
+| 4 | Dezenove Som e Imagens Produções Ltda. |
+| 5 | Tangerina Entretenimento Ltda. |
+| RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Refinaria Produções Ltda. |
+| 2 | Cine Latina Estudio Eireli - EPP |
+| 3 | Elo Audiovisual Serviços Ltda. |
+| 4 | Coisa de Cinema - Cinema e Vídeo Ltda - ME |
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

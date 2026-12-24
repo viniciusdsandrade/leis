@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65437/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65437/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65437"
-sha256_texto: "a8f0e1d7ae331464403b6332777f519667e6e852aa466267215de51454d595a2"
+sha256_texto: "ae65a079463f14c567bf02009f09b6b0a6f8c1018d83a53746ee1554b4f97618"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 11, de 19 de junho de 2015
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no uso das atribu
 
 **Art. 1º** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>220.347.650-87</p>  		</td>  		<td>  			<p>EMILSON  			ANTONIO FIGUEIRO COSTA</p>  		</td>  		<td>  			<p>10521.720156/2015-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>890.710.850-15</p>  		</td>  		<td>  			<p>ISABEL  			CRISTINA NUNES</p>  		</td>  		<td>  			<p>10521.720309/2015-89</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 220.347.650-87 | EMILSON ANTONIO FIGUEIRO COSTA | 10521.720156/2015-70 |
+| 890.710.850-15 | ISABEL CRISTINA NUNES | 10521.720309/2015-89 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior- sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 27, de 17 de setembro de 2013.
 

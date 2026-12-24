@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Município de Sobral/CE, conforme
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir, como Laboratório de Exames Citopatológicos do Colo de Útero - Tipo I - código 32.02:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CITOLABOR Laboratório de Análises Clínicas LTDA</p></td>      <td rowspan="1" colspan="1"><p>4096886</p></td>      <td rowspan="1" colspan="1"><p>37.977.127/0001-75</p></td>      <td rowspan="1" colspan="1"><p>Laboratório de Exame Citopatológico do Colo do Útero, Tipo I</p></td>      <td rowspan="1" colspan="1"><p>32.02</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| CITOLABOR Laboratório de Análises Clínicas LTDA | 4096886 | 37.977.127/0001-75 | Laboratório de Exame Citopatológico do Colo do Útero, Tipo I | 32.02 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

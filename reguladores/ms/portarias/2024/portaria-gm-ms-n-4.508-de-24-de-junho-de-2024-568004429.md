@@ -29,4 +29,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CÓD.DA EMENTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>TABULEIRO DO NORTE</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DE TABULEIRO DO NORTE</p></td>      <td rowspan="1" colspan="1"><p>36000581660202400</p></td>      <td rowspan="1" colspan="1"><p>20830006</p></td>      <td rowspan="1" colspan="1"><p>R$ 350.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 350.000,00</p></td>      <td rowspan="1" colspan="1"><p>10.301.5119.2E89.0023</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº PROPOSTA | CÓD.DA EMENTA | VALOR POR PROPOSTA (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | TABULEIRO DO NORTE | FUNDO MUNICIPAL DE SAUDE DE TABULEIRO DO NORTE | 36000581660202400 | 20830006 | R$ 350.000,00 | R$ 350.000,00 | 10.301.5119.2E89.0023 |

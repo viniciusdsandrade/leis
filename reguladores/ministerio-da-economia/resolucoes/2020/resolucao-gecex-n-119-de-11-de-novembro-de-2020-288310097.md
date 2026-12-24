@@ -23,11 +23,21 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam alteradas para dois por cento, por um período de trezentos e sessenta e cinco dias, conforme cotas discriminadas na tabela abaixo, as alíquotas ad valorem do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do Mercosul - NCM:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Cota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3707.90.21</p></td>      <td rowspan="1" colspan="1"><p>À base de negro de fumo ou de um corante e resinas termoplásticas, para a reprodução de documentos por processo eletrostático</p></td>      <td rowspan="1" colspan="1"><p>1.700 toneladas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3920.20.19</p></td>      <td rowspan="1" colspan="1"><p>Outras</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Filme de polipropileno com largura superior a 50 cm e máxima de 100 cm, com espessura inferior ou igual a 15 micrômetros (microns), com uma ou ambas as faces rugosas de rugosidade relativa (relação entre a espessura média e a máxima) superior ou igual a 6%, de rigidez dielétrica superior ou igual a 500 V/micrômetro (Norma ASTM D 3755-97), em rolos</p></td>      <td rowspan="1" colspan="1"><p>600 toneladas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4811.90.90</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Papéis termossensíveis, em rolos de largura igual ou superior a 400mm, mas inferior ou igual a 1.520mm, livres de Bisfenol A (BPA), com gramatura inferior ou igual a 47g/m2</p></td>      <td rowspan="1" colspan="1"><p>6.000 toneladas</p></td>     </tr>    </tbody>   </table>
+| NCM | Descrição | Cota |
+| --- | --- | --- |
+| 3707.90.21 | À base de negro de fumo ou de um corante e resinas termoplásticas, para a reprodução de documentos por processo eletrostático | 1.700 toneladas |
+| 3920.20.19 | Outras |  |
+|  | Ex 001 - Filme de polipropileno com largura superior a 50 cm e máxima de 100 cm, com espessura inferior ou igual a 15 micrômetros (microns), com uma ou ambas as faces rugosas de rugosidade relativa (relação entre a espessura média e a máxima) superior ou igual a 6%, de rigidez dielétrica superior ou igual a 500 V/micrômetro (Norma ASTM D 3755-97), em rolos | 600 toneladas |
+| 4811.90.90 | Outros |  |
+|  | Ex 001 - Papéis termossensíveis, em rolos de largura igual ou superior a 400mm, mas inferior ou igual a 1.520mm, livres de Bisfenol A (BPA), com gramatura inferior ou igual a 47g/m2 | 6.000 toneladas |
 
 **Art. 2º** Ficam alteradas para zero por cento, por um período de trezentos e sessenta e cinco dias, conforme cotas discriminadas na tabela abaixo, as alíquotas ad valorem do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do Mercosul - NCM:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Cota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3907.20.39</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Poliacetal poliéter (PAPE), em solução aquosa</p></td>      <td rowspan="1" colspan="1"><p>2.000 toneladas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5503.30.00</p></td>      <td rowspan="1" colspan="1"><p>- Acrílicas ou modacrílicas</p></td>      <td rowspan="1" colspan="1"><p>9.000 toneladas</p></td>     </tr>    </tbody>   </table>
+| NCM | Descrição | Cota |
+| --- | --- | --- |
+| 3907.20.39 | Outros |  |
+|  | Ex 001 - Poliacetal poliéter (PAPE), em solução aquosa | 2.000 toneladas |
+| 5503.30.00 | - Acrílicas ou modacrílicas | 9.000 toneladas |
 
 **Art. 3º** As alíquotas correspondentes aos códigos acima, da Nomenclatura Comum do MERCOSUL - NCM, ficam assinaladas com o sinal gráfico \*\*, enquanto vigorarem as referidas reduções tarifárias.
 

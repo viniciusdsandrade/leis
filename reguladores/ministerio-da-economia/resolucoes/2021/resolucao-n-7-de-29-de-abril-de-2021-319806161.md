@@ -23,7 +23,13 @@ O PRESIDENTE DA COFIEX, no uso de suas atribuições conferidas pelo Parágrafo 
 
 Autorizar, com as ressalvas estipuladas, a preparação do Programa, nos seguintes termos:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p><strong>1. Nome:</strong></p></td>      <td rowspan="1" colspan="1"><p>Programa Social e Ambiental de Manaus e Interior (PROSAMIN)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>2. Mutuário:</strong></p></td>      <td rowspan="1" colspan="1"><p>Estado do Amazonas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Garantidor:</p></td>      <td rowspan="1" colspan="1"><p>República Federativa do Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Entidade Financiadora:</p></td>      <td rowspan="1" colspan="1"><p>Banco Interamericano de Desenvolvimento - BID</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Valor do Empréstimo:</p></td>      <td rowspan="1" colspan="1"><p>até US$ 80.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Valor da Contrapartida:</p></td>      <td rowspan="1" colspan="1"><p>no mínimo 20% do total do Programa</p></td>     </tr>    </tbody>   </table>
+| **1. Nome:** | Programa Social e Ambiental de Manaus e Interior (PROSAMIN) |
+| --- | --- |
+| **2. Mutuário:** | Estado do Amazonas |
+| 3. Garantidor: | República Federativa do Brasil |
+| 4. Entidade Financiadora: | Banco Interamericano de Desenvolvimento - BID |
+| 5. Valor do Empréstimo: | até US$ 80.000.000,00 |
+| 6. Valor da Contrapartida: | no mínimo 20% do total do Programa |
 
 Ressalvas:
 

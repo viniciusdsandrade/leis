@@ -37,7 +37,9 @@ Considerando que o Cadastro Nacional de Estabelecimento de Saúde (CNES), do Cen
 
 **Art. 1º** Ficam descredenciados e desabilitados do Nível I dos leitos psiquiátricos do Centro Integral de Saúde São Bento Menni, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>NOME</p></td><td><p>GESTÃO</p></td><td><p>CLASSIFICAÇÃO</p></td><td><p>CÓDIGO</p></td><td><p>Nº DE LEITOS DESCREDENCIADOS</p></td></tr><tr><td><p>MG</p></td><td><p>Divinópolis</p></td><td><p>2159295</p></td><td><p>Centro Integral de Saúde São Bento Menni</p></td><td><p>Municipal</p></td><td><p>NIVEL I - ESTABELECIMENTO DE SAÚDE COM nº DE LEITOS DE PSIQUIATRIA ATE 160</p></td><td><p>0.631</p></td><td><p>87</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | NOME | GESTÃO | CLASSIFICAÇÃO | CÓDIGO | Nº DE LEITOS DESCREDENCIADOS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Divinópolis | 2159295 | Centro Integral de Saúde São Bento Menni | Municipal | NIVEL I - ESTABELECIMENTO DE SAÚDE COM nº DE LEITOS DE PSIQUIATRIA ATE 160 | 0.631 | 87 |
 
 **Art. 2º** O município de Divinópolis/MG, por meio da Comissão Intergestores Bipartite do Estado de Minas Gerais, deverá informar à Coordenação Geral de Saúde Mental, Álcool e outras Drogas (CGMAD), do Ministério da Saúde, sobre o destino dos recursos correspondentes ao financiamento do equipamento ora descredenciado, que deverá ser aplicado na sua Rede de Atenção Psicossocial, para homologação ou repactuação, no prazo de 90 (noventa) dias.
 

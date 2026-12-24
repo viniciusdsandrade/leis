@@ -27,6 +27,11 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> RMS SOFTWARE S/A</p> </td> <td> <p>05.320.808/0001-70</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2272013, nome: : RMS PDV XXI, versão: 2.2.0.0, código: MD-5: f4ef41221bd3f9d4c2493f74b3bdc79c *MAINUNIT</p> </td> </tr><tr><td> <p>EFICAZ AUTOMAÇÃO E SISTEMAS LTDA - ME</p> </td> <td> <p>05.835.195/0001-03</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1462013, nome: PDVEficaz, versão: 3.0.1.2, código: MD-5: 9897B114B63C531235C2EA6B70F528F8 *</p> <p>PDVEFICAZ</p> </td> </tr><tr><td> <p>LM INFORMÁTICA LTDA</p> </td> <td> <p>40.251.563/0001-77</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2562013, nome: LM PDV, versão: 2.0, código: MD-5: 71bab258dfcb9a44596e2964fda71ae2 *ElloPDV</p> </td> </tr><tr><td> <p>RAD INFORMÁTICA CONSULTORIA E ASSESSORIA LTDA</p> </td> <td> <p>03.104.182/0001-39</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2672013, nome: : RAD-GE, versão: 5.0, código: MD-5: 45681A8AC8680456E097F332457A491A *RADPAFECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RMS SOFTWARE S/A | 05.320.808/0001-70 | Laudo de Análise Funcional de PAF-ECF número: POL2272013, nome: : RMS PDV XXI, versão: 2.2.0.0, código: MD-5: f4ef41221bd3f9d4c2493f74b3bdc79c \*MAINUNIT |
+| EFICAZ AUTOMAÇÃO E SISTEMAS LTDA - ME | 05.835.195/0001-03 | Laudo de Análise Funcional de PAF-ECF número: POL1462013, nome: PDVEficaz, versão: 3.0.1.2, código: MD-5: 9897B114B63C531235C2EA6B70F528F8 \*<br>PDVEFICAZ |
+| LM INFORMÁTICA LTDA | 40.251.563/0001-77 | Laudo de Análise Funcional de PAF-ECF número: POL2562013, nome: LM PDV, versão: 2.0, código: MD-5: 71bab258dfcb9a44596e2964fda71ae2 \*ElloPDV |
+| RAD INFORMÁTICA CONSULTORIA E ASSESSORIA LTDA | 03.104.182/0001-39 | Laudo de Análise Funcional de PAF-ECF número: POL2672013, nome: : RAD-GE, versão: 5.0, código: MD-5: 45681A8AC8680456E097F332457A491A \*RADPAFECF |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -37,4 +37,11 @@ NISIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>2705200</p></td>      <td rowspan="1" colspan="1"><p>MESSIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>2308906</p></td>      <td rowspan="1" colspan="1"><p>MORRINHOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>2601201</p></td>      <td rowspan="1" colspan="1"><p>ARCOVERDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>2204709</p></td>      <td rowspan="1" colspan="1"><p>INHUMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>330025</p></td>      <td rowspan="1" colspan="1"><p>ARRAIAL DO CABO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>3300936</p></td>      <td rowspan="1" colspan="1"><p>CARAPEBUS</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| AL | 2705200 | MESSIAS |
+| CE | 2308906 | MORRINHOS |
+| PE | 2601201 | ARCOVERDE |
+| PI | 2204709 | INHUMA |
+| RJ | 330025 | ARRAIAL DO CABO |
+| RJ | 3300936 | CARAPEBUS |

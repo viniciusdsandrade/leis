@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda do Estado do Cear
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>CEARÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>AEC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/TRANSFERÊNCIA/ OPERAÇÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p>45.335.934/0043-71</p></td>      <td rowspan="1" colspan="1"><p>07181567-8</p></td>      <td rowspan="1" colspan="1"><p>ECE S.A.</p></td>      <td rowspan="1" colspan="1"><p>1º.07.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">CEARÁ</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>6</td><td>CE</td><td>AEC</td><td>IMPORTAÇÃO/TRANSFERÊNCIA/ OPERAÇÃO INTERNA</td><td>45.335.934/0043-71</td><td>07181567-8</td><td>ECE S.A.</td><td>1º.07.2024</td></tr>
+</table>
 
 ".
 

@@ -27,7 +27,23 @@ CONSIDERANDO o constante dos autos do processo nº 53500.054412/2018-22, resolve
 
 **Art. 2º** Em razão das transformações, o quantitativo final de Cargos Comissionados de Assessoria, código CA-III, e de Cargos Comissionados Técnicos, códigos CCT-IV e CCT-III será alterado. A distribuição atual de cargos comissionados da Agência passa a vigorar conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Quantidade após a Portaria nº 2017/2018</p></td><td><p>Quantidade proposta</p></td></tr><tr><td><p>CD-I</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>CD-II</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>CGE-I</p></td><td><p>10</p></td><td><p>10</p></td></tr><tr><td><p>CGE-II</p></td><td><p>45</p></td><td><p>45</p></td></tr><tr><td><p>CGE-III</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>CGE-IV</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>CA-I</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>CA-II</p></td><td><p>20</p></td><td><p>20</p></td></tr><tr><td><p>CA-III</p></td><td><p>5</p></td><td><p>4</p></td></tr><tr><td><p>CAS-I</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>CAS-II</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>CCT-V</p></td><td><p>66</p></td><td><p>66</p></td></tr><tr><td><p>CCT-IV</p></td><td><p>277</p></td><td><p>278</p></td></tr><tr><td><p>CCT-III</p></td><td><p>97</p></td><td><p>98</p></td></tr><tr><td><p>CCT-II</p></td><td><p>2</p></td><td><p>2</p></td></tr></table>
+| Código | Quantidade após a Portaria nº 2017/2018 | Quantidade proposta |
+| --- | --- | --- |
+| CD-I | 1 | 1 |
+| CD-II | 4 | 4 |
+| CGE-I | 10 | 10 |
+| CGE-II | 45 | 45 |
+| CGE-III | 2 | 2 |
+| CGE-IV | 2 | 2 |
+| CA-I | 1 | 1 |
+| CA-II | 20 | 20 |
+| CA-III | 5 | 4 |
+| CAS-I | 3 | 3 |
+| CAS-II | 1 | 1 |
+| CCT-V | 66 | 66 |
+| CCT-IV | 277 | 278 |
+| CCT-III | 97 | 98 |
+| CCT-II | 2 | 2 |
 
 **Art. 3º** Esta Portaria entrará em vigor na data da sua publicação.
 

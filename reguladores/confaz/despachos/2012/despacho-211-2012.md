@@ -23,6 +23,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedorade Bobina de Papel 
 
 **Nº 211 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ** ,no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º doRegimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPEICMS 4/10, de 11 de março de 2010, publica o credenciamento da empresafabricante - convertedora a seguir identificada para fabricação debobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     INSC. ESTADUAL    </p>   </td>  </tr><tr><td>    <p>     M. MAGALHÃES FURLAN IMPRESSOS    </p>   </td>   <td>    <p>     Rua H, Quadra E, n. 27, Jardim Atlântico, São  Luis, MA. CEP: 65.067-150    </p>   </td>   <td>    <p>     05.771.693/0001-30    </p>   </td>   <td>    <p>     12207737-7    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| M. MAGALHÃES FURLAN IMPRESSOS | Rua H, Quadra E, n. 27, Jardim Atlântico, São Luis, MA. CEP: 65.067-150 | 05.771.693/0001-30 | 12207737-7 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -25,6 +25,8 @@ Em 29 de maio de 2015
 
 **Nº 102 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p> </p> <p> </p> <p>INFORTECH INFORMATICA</p> <p> </p> </td> <td> <p> </p> <p> </p> <p>22.4469.553/0001-20</p> </td> <td> <p>AV PREFEITO SIZENANDO JAIME N 3º QUADRA: 20 LOTE:0</p> <p>CENTRO –</p> <p> PIRENÓPOLIS - GOIAS</p> <p>CEP: 72.980-000</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| INFORTECH INFORMATICA | 22.4469.553/0001-20 | AV PREFEITO SIZENANDO JAIME N 3º QUADRA: 20 LOTE:0<br>CENTRO –<br>PIRENÓPOLIS - GOIAS<br>CEP: 72.980-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -33,4 +33,7 @@ FERNANDO CESAR LORENCINI
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código da Receita</p></td>      <td rowspan="1" colspan="1"><p>Descrição da Receita</p></td>      <td rowspan="1" colspan="1"><p>Fórmula</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5027</p></td>      <td rowspan="1" colspan="1"><p>AVALIAÇÃO E ANÁLISE</p><p>Análise de documentação técnica que subsidie a emissão de Autorizações e Anuências</p></td>      <td rowspan="1" colspan="1"><p>Valor = K+[(AxBxC)+(DxAxE)]}</p><p>A -Número de Técnicos envolvidos na análise</p><p>B -Número de horas/homem necessárias para análise</p><p>C -Valor em Reais da hora/homem dos técnicos envolvidos na análise + total de obrigações sociais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(OS) = 84,71% sobre o valor da hora/homem</p><p>D -Despesas com viagem</p><p>E -Número de viagens necessárias</p><p>K -Despesas administrativas = 5% do somatório de</p><p>(A x B x C) + (D x A x E)</p></td>     </tr>    </tbody>   </table>
+| Código da Receita | Descrição da Receita | Fórmula |
+| --- | --- | --- |
+| 5027 | AVALIAÇÃO E ANÁLISE<br>Análise de documentação técnica que subsidie a emissão de Autorizações e Anuências | Valor = K+[(AxBxC)+(DxAxE)]}<br>A -Número de Técnicos envolvidos na análise<br>B -Número de horas/homem necessárias para análise<br>C -Valor em Reais da hora/homem dos técnicos envolvidos na análise + total de obrigações sociais |
+|  |  | (OS) = 84,71% sobre o valor da hora/homem<br>D -Despesas com viagem<br>E -Número de viagens necessárias<br>K -Despesas administrativas = 5% do somatório de<br>(A x B x C) + (D x A x E) |

@@ -39,7 +39,13 @@ NÍVEL C: 24.28
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário de Santa Maria / Hospital Universitário de Santa Maria EBSERH - HUSM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 95.591.764/0014-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2244306</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Roraima, prédio 22, n° 1000, Bairro: Camobi, Santa Maria/RS, CEP: 97.105-900.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Universitário de Santa Maria / Hospital Universitário de Santa Maria EBSERH - HUSM
+
+II - CNPJ: 95.591.764/0014-20
+
+III - CNES: 2244306
+
+IV - endereço: Avenida Roraima, prédio 22, n° 1000, Bairro: Camobi, Santa Maria/RS, CEP: 97.105-900.
 
 **Art. 2º** A classificação concedida ao estabelecimento de saúde, por meio desta Portaria, terá validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

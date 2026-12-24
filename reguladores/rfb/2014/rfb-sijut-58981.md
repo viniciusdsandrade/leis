@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58981/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58981/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58981"
-sha256_texto: "9e23afc0a29afb87cff20c5f16165d6b364debb37ba09abf9cb5c9f204f3fe11"
+sha256_texto: "f718d818f2d90fa20325ea1dd6aff0d7b412dc3315c874e358a1fcfc29d37f04"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 20, de 2 de dezembro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no u
 
 **Art. 1º** Conceder Registro de Ajudante de Despachante Aduaneiro, em razão da solicitação da interessada:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>e-PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>040.957.559-38</p>  		</td>  		<td>  			<p>PRISCILA  			AMORIM COUTINHO</p>  		</td>  		<td>  			<p>12719.721299/2014-36</p>  		</td>  	</tr>  </table>
+| CPF | NOME | e-PROCESSO |
+| --- | --- | --- |
+| 040.957.559-38 | PRISCILA AMORIM COUTINHO | 12719.721299/2014-36 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50467/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50467/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50467"
-sha256_texto: "8ce3394732d637d9db3eb408b12577721ad27b7719f818dcd18ed178092fdf08"
+sha256_texto: "f6b77a62537c4f5605a5f866045b3d28131307e9bdebc58f807704589e565267"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 18, de 6 de março de 2014
@@ -43,4 +43,17 @@ ANEXO ÚNICO
 
 (Enquadramento de Bebidas para efeito de cálculo e pagamento do IPI)
 
-<table>   <tr>    <td colspan="5">    <p>CNPJ: 86.352.838/0001-60 (VINHOS PICCOLI LTDA - EPP) (PJ44) </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>86.352.838/0001-60 </p>    </td>    <td>    <p>MATTANA (BRANCO SUAVE) (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 2000ml </p>    </td>    <td>    <p>2204.29.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>86.352.838/0001-60 </p>    </td>    <td>    <p>MATTANA (BRANCO SUAVE) (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>86.352.838/0001-60 </p>    </td>    <td>    <p>MATTANA (TINTO SUAVE) (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 2000ml </p>    </td>    <td>    <p>2204.29.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>86.352.838/0001-60 </p>    </td>    <td>    <p>MATTANA (TINTO SUAVE) (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>86.352.838/0001-60 </p>    </td>    <td>    <p>MATTANA (TINTO SECO) (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 2000ml </p>    </td>    <td>    <p>2204.29.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>86.352.838/0001-60 </p>    </td>    <td>    <p>MATTANA (TINTO SECO) (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>86.352.838/0001-60 </p>    </td>    <td>    <p>MATTANA (BRANCO SECO NIÁGARA) (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 2000ml </p>    </td>    <td>    <p>2204.29.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>86.352.838/0001-60 </p>    </td>    <td>    <p>MATTANA (BRANCO SECO NIÁGARA) (VINHO COMUM) </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>86.352.838/0001-60 </p>    </td>    <td>    <p>PICCOLI (COQUETEL MAÇÃ E AÇAÍ) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>86.352.838/0001-60 </p>    </td>    <td>    <p>PICCOLI (COQUETEL MAÇÃ E AÇAÍ) </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 86.352.838/0001-60 (VINHOS PICCOLI LTDA - EPP) (PJ44)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>86.352.838/0001-60</td><td>MATTANA (BRANCO SUAVE) (VINHO COMUM)</td><td>Acima de 2000ml</td><td>2204.29.00</td><td>C</td></tr>
+<tr><td>86.352.838/0001-60</td><td>MATTANA (BRANCO SUAVE) (VINHO COMUM)</td><td>Acima de 1000ml</td><td>2204.21.00</td><td>C</td></tr>
+<tr><td>86.352.838/0001-60</td><td>MATTANA (TINTO SUAVE) (VINHO COMUM)</td><td>Acima de 2000ml</td><td>2204.29.00</td><td>C</td></tr>
+<tr><td>86.352.838/0001-60</td><td>MATTANA (TINTO SUAVE) (VINHO COMUM)</td><td>Acima de 1000ml</td><td>2204.21.00</td><td>C</td></tr>
+<tr><td>86.352.838/0001-60</td><td>MATTANA (TINTO SECO) (VINHO COMUM)</td><td>Acima de 2000ml</td><td>2204.29.00</td><td>C</td></tr>
+<tr><td>86.352.838/0001-60</td><td>MATTANA (TINTO SECO) (VINHO COMUM)</td><td>Acima de 1000ml</td><td>2204.21.00</td><td>C</td></tr>
+<tr><td>86.352.838/0001-60</td><td>MATTANA (BRANCO SECO NIÁGARA) (VINHO COMUM)</td><td>Acima de 2000ml</td><td>2204.29.00</td><td>C</td></tr>
+<tr><td>86.352.838/0001-60</td><td>MATTANA (BRANCO SECO NIÁGARA) (VINHO COMUM)</td><td>Acima de 1000ml</td><td>2204.21.00</td><td>C</td></tr>
+<tr><td>86.352.838/0001-60</td><td>PICCOLI (COQUETEL MAÇÃ E AÇAÍ)</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td></tr>
+<tr><td>86.352.838/0001-60</td><td>PICCOLI (COQUETEL MAÇÃ E AÇAÍ)</td><td>Acima de 1000ml</td><td>2206.00.90</td><td>D</td></tr>
+</table>

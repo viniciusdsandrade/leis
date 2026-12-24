@@ -25,6 +25,16 @@ Esta Portaria entra em vigor na data de sua publicação.
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALESSANDRA FREITAS DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>18956</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUGUSTO BOSSLE SANDI</p></td>      <td rowspan="1" colspan="1"><p>18883</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDUARDA KREBS FACCHINETTO</p></td>      <td rowspan="1" colspan="1"><p>18911</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HENRIQUE DE ARRUDA MONTANO</p></td>      <td rowspan="1" colspan="1"><p>17559</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCAS DE AZEVEDO JUNQUEIRA</p></td>      <td rowspan="1" colspan="1"><p>18565</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUIZ FELIPE DA SILVA GEMELLI</p></td>      <td rowspan="1" colspan="1"><p>17502</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUIZA GONÇALVES MARTINI</p></td>      <td rowspan="1" colspan="1"><p>18870</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARINA FERNANDA KOCH</p></td>      <td rowspan="1" colspan="1"><p>18830</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MURILO AUGUSTO CECCAGNO POLTRONIERI</p></td>      <td rowspan="1" colspan="1"><p>18285</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| **NOME** | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ALESSANDRA FREITAS DE SOUZA | 18956 | RS |
+| AUGUSTO BOSSLE SANDI | 18883 | RS |
+| EDUARDA KREBS FACCHINETTO | 18911 | RS |
+| HENRIQUE DE ARRUDA MONTANO | 17559 | RS |
+| LUCAS DE AZEVEDO JUNQUEIRA | 18565 | RS |
+| LUIZ FELIPE DA SILVA GEMELLI | 17502 | RS |
+| LUIZA GONÇALVES MARTINI | 18870 | RS |
+| MARINA FERNANDA KOCH | 18830 | RS |
+| MURILO AUGUSTO CECCAGNO POLTRONIERI | 18285 | RS |
 
 Helena Pan Rugeri

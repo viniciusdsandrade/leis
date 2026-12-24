@@ -23,7 +23,10 @@ O PRESIDENTE DO CONSELHO FEDERAL DE BIOLOGIA - CFBio, Autarquia Federal, com per
 
 CONSELHO REGIONAL DE BIOLOGIA - 3ª Região
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td></td><td><p>DESPESAS</p></td><td></td></tr><tr><td><p>Rec. Correntes</p><p>Rec. de Cap.</p></td><td><p>6.592.968,00</p><p>-X-</p></td><td><p>Desp. Correntes</p><p>Desp. de Cap.</p></td><td><p>5.726.968,00</p><p>866.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>6.592.968,00</p></td><td></td><td><p>6.592.968,00</p></td></tr></table>
+| RECEITAS |  | DESPESAS |  |
+| --- | --- | --- | --- |
+| Rec. Correntes<br>Rec. de Cap. | 6.592.968,00<br>-X- | Desp. Correntes<br>Desp. de Cap. | 5.726.968,00<br>866.000,00 |
+| TOTAL | 6.592.968,00 |  | 6.592.968,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

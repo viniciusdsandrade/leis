@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53978/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53978/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53978"
-sha256_texto: "c72ed99596c1de078f6a64aab0c0d4c3386b994f6084e651da730a91498aa782"
+sha256_texto: "b30305633fa0fd2a1f46040340824f8bafbb92c3e653e8e3d4bce41472d24fd3"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CPS nº 12, de 7 de julho de 2014
@@ -25,7 +25,9 @@ A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DELEGACIA DA REC
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5°, inciso I, combinado com o art. 3°, inciso III, da Lei n° 9.964, de 10 de abril de 2000 – falta de fornecimento periódico, de dados, em meio magneticos, inclusive os indiciários de receitas, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>59.899.831/0001-90</p>  		</td>  		<td>  			<p>EMPRESA  			DE TRANSPORTES CASTELINHO LTDA – ME</p>  		</td>  		<td>  			<p>10830.723514/2014-21</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME | PROCESSO |
+| --- | --- | --- |
+| 59.899.831/0001-90 | EMPRESA DE TRANSPORTES CASTELINHO LTDA – ME | 10830.723514/2014-21 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

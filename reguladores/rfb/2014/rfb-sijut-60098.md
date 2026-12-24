@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60098/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60098/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60098"
-sha256_texto: "35eefc944b21986e35a49bb047b41bb97441f152455fc21eb18d5c112e1fc99e"
+sha256_texto: "d8dade40565299c1fc98f39814ff16e23abb76ee4dc8d8d3e3fbbb482166eaaa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cosit nº 23, de 6 de agosto de 2014
@@ -31,7 +31,13 @@ DECLARA:
 
 Julho/2014
 
-<table>  	<tr>  		<td>  			<p>Código</p>  		</td>  		<td>  			<p>Moeda</p>  		</td>  		<td>  			<p>Cotação  			Compra R$</p>  		</td>  		<td>  			<p>Cotação  			Venda R$</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>220</p>  		</td>  		<td>  			<p>Dólar  			dos Estados Unidos</p>  		</td>  		<td>  			<p>2,2668</p>  		</td>  		<td>  			<p>2,2674</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>978</p>  		</td>  		<td>  			<p>Euro</p>  		</td>  		<td>  			<p>3,03443</p>  		</td>  		<td>  			<p>3,0360</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>425</p>  		</td>  		<td>  			<p>Franco  			Suíço</p>  		</td>  		<td>  			<p>2,4943</p>  		</td>  		<td>  			<p>2,4955</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>470</p>  		</td>  		<td>  			<p>Iene  			Japonês</p>  		</td>  		<td>  			<p>0,02206</p>  		</td>  		<td>  			<p>0,02207</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>540</p>  		</td>  		<td>  			<p>Libra  			Esterlina</p>  		</td>  		<td>  			<p>3,8275</p>  		</td>  		<td>  			<p>3,8296</p>  		</td>  	</tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,2668 | 2,2674 |
+| 978 | Euro | 3,03443 | 3,0360 |
+| 425 | Franco Suíço | 2,4943 | 2,4955 |
+| 470 | Iene Japonês | 0,02206 | 0,02207 |
+| 540 | Libra Esterlina | 3,8275 | 3,8296 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação na internet.
 

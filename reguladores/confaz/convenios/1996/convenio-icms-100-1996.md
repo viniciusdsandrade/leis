@@ -38,7 +38,11 @@ Passa a vigorar com a seguinte redação, o item a seguir da lista anexa ao Conv
 
 Ficam excluídos da lista anexa ao Convênio ICMS 38/91 , de 7 de agosto de 1991, os produtos a seguir discriminados:
 
-<table><tr><td>               <p>      PRODUTO     </p>    </td>    <td>               <p>      CÓDIGO DA NBM/SH     </p>    </td>   </tr><tr><td>               <p>      Próteses articulares     </p>    </td>    <td>               <p>      9021.11     </p>    </td>   </tr><tr><td>               <p>      Prótese femural     </p>    </td>    <td>               <p>      9021.11.0100     </p>    </td>   </tr><tr><td>               <p>      Outras     </p>    </td>    <td>               <p>      9021.11.9900     </p>    </td>   </tr></table>
+| PRODUTO | CÓDIGO DA NBM/SH |
+| --- | --- |
+| Próteses articulares | 9021.11 |
+| Prótese femural | 9021.11.0100 |
+| Outras | 9021.11.9900 |
 
 Cláusula terceira
 

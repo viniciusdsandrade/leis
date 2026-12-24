@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143712
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143712/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143712"
-sha256_texto: "33eef418d8d9fe2b7546135d0baf3ebe6af2a4ade830e6cd1fc469dd5b884348"
+sha256_texto: "86b007fe86228e61b7817419b19f279bcc5e574c5993ca7e5fc1d0d115ba874b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 226, de 14 de dezembro de 1989
@@ -25,7 +25,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 12 a 18 de dezembro de 1989, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR    (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>12.12.89</p>    </td>    <td>    <p>8,0837</p>    </td>   </tr>   <tr>    <td>    <p>13.12.89</p>    </td>    <td>    <p>8,2513</p>    </td>   </tr>   <tr>    <td>    <p>14.12.89</p>    </td>    <td>    <p>8,4224</p>    </td>   </tr>   <tr>    <td>    <p>15.12.89</p>    </td>    <td>    <p>8,5971</p>    </td>   </tr>   <tr>    <td>    <p>16.12.89</p>    </td>    <td>    <p>8,7754</p>    </td>   </tr>   <tr>    <td>    <p>17.12.89</p>    </td>    <td>    <p>8,7754</p>    </td>   </tr>   <tr>    <td>    <p>18.12.89</p>    </td>    <td>    <p>8,7754</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 12.12.89 | 8,0837 |
+| 13.12.89 | 8,2513 |
+| 14.12.89 | 8,4224 |
+| 15.12.89 | 8,5971 |
+| 16.12.89 | 8,7754 |
+| 17.12.89 | 8,7754 |
+| 18.12.89 | 8,7754 |
 
 SANDRO MARTINS SILVA
 

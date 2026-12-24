@@ -51,4 +51,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>350590</p></td><td><p>SP</p></td><td><p>BATATAIS</p></td><td><p>6997600</p></td><td><p>MUNICIPAL</p></td><td><p>76054</p></td><td><p>V</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO V</p></td><td><p>R$ 1.500.000,00</p></td></tr><tr><td><p>353060</p></td><td><p>SP</p></td><td><p>MOGI DAS CRUZES</p></td><td><p>9128093</p></td><td><p>MUNICIPAL</p></td><td><p>17741</p></td><td><p>V</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO V</p></td><td><p>R$ 1.500.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 3.000.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350590 | SP | BATATAIS | 6997600 | MUNICIPAL | 76054 | V | 82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO V | R$ 1.500.000,00 |
+| 353060 | SP | MOGI DAS CRUZES | 9128093 | MUNICIPAL | 17741 | V | 82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO V | R$ 1.500.000,00 |
+| TOTAL | R$ 3.000.000,00 |  |  |  |  |  |  |  |

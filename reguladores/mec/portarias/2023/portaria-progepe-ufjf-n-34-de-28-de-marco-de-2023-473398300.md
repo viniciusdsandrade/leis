@@ -27,7 +27,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 23: Departamento de Administração - Processo nº 23071.904336/2023-18 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME SARAIVA BRANDÃO</p></td>      <td rowspan="1" colspan="1"><p>6,48</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | GUILHERME SARAIVA BRANDÃO | 6,48 |
 
 2 - Edital nº 37/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +37,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 28: Departamento de Farmácia - Processo nº 23071.906879/2023-61 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MAIARA RODRIGUES SALVADOR</p></td>      <td rowspan="1" colspan="1"><p>7,61</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MAIARA RODRIGUES SALVADOR | 7,61 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

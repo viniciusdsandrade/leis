@@ -41,7 +41,15 @@ TRANSPLANTE DE PELE: 24.24
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 13 24 RJ 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: SMS Hospital Municipal Pedro II Ap. 53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 29.468.055/0001-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 6995462</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Do Prado 325, Santa Cruz, Rio De Janeiro - RJ, CEP: 23555-012.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 13 24 RJ 02
+
+I - Denominação: SMS Hospital Municipal Pedro II Ap. 53
+
+II - CNPJ: 29.468.055/0001-02
+
+III - CNES: 6995462
+
+IV - endereço: Rua Do Prado 325, Santa Cruz, Rio De Janeiro - RJ, CEP: 23555-012.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico aos estabelecimentos de saúde a seguir identificados:
 
@@ -51,11 +59,27 @@ TRANSPLANTE DE MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 24 MG 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Oncomed Centro de Prev e Trat de Doenças Neoplásicas Ltda/ Instituto Orizonti</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.132.229/0003-41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0379808</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida José do Patrocínio Pontes, nº 1355, Bairro: Mangabeiras, Belo Horizonte/Minas Gerais, CEP: 31210-090.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 24 MG 01
+
+I - denominação: Oncomed Centro de Prev e Trat de Doenças Neoplásicas Ltda/ Instituto Orizonti
+
+II - CNPJ: 00.132.229/0003-41
+
+III - CNES: 0379808
+
+IV - endereço: Avenida José do Patrocínio Pontes, nº 1355, Bairro: Mangabeiras, Belo Horizonte/Minas Gerais, CEP: 31210-090.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 24 SP 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Sociedade Beneficente São Camilo/Hospital São Camilo Ipiranga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.975.737/0051-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3027600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: R. Pouso Alegre, nº 01 - Bairro: Ipiranga, São Paulo/SP, CEP: 04261-030.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 24 SP 03
+
+I - denominação: Sociedade Beneficente São Camilo/Hospital São Camilo Ipiranga
+
+II - CNPJ: 60.975.737/0051-10
+
+III - CNES: 3027600
+
+IV - endereço: R. Pouso Alegre, nº 01 - Bairro: Ipiranga, São Paulo/SP, CEP: 04261-030.
 
 **Art. 3º** Fica concedida autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -63,7 +87,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 RJ 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável técnico: Matheus Bedran Federici Gomes, oftalmologista, CRM 52. 1084232 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 RJ 03
+
+I - Responsável técnico: Matheus Bedran Federici Gomes, oftalmologista, CRM 52. 1084232 - RJ.
 
 **Art. 4º** Fica concedida autorização para realizar retirada e transplante de pele à equipe de saúde a seguir identificada:
 
@@ -71,7 +97,9 @@ TRANSPLANTE DE PELE: 24.24
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 13 24 RJ 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnica: Carolina Junqueira Barros, cirurgião plástica, CRM 836338 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 13 24 RJ 03
+
+I - responsável técnica: Carolina Junqueira Barros, cirurgião plástica, CRM 836338 - RJ.
 
 **Art. 5º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico às equipes de saúde a seguir identificadas:
 
@@ -79,11 +107,19 @@ TRANSPLANTE DE MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 24 RJ 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Anderson Felipe da Silva, hematologista e hemoterapeuta, CRM 71421 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II- membro: Fernanda Maia Lodi, hematologista e hemoterapeuta, CRM 20698 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III- membro: Aline Bussinger Maciel, hematologista e hemoterapeuta, CRM 54686 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 24 RJ 01
+
+I - responsável técnico: Anderson Felipe da Silva, hematologista e hemoterapeuta, CRM 71421 - RJ;
+
+II- membro: Fernanda Maia Lodi, hematologista e hemoterapeuta, CRM 20698 - RJ;
+
+III- membro: Aline Bussinger Maciel, hematologista e hemoterapeuta, CRM 54686 - RJ.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 24 SP 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnica: Marina Fonseca Dias dos Santos, hematologista e hemoterapeuta, CRM 121846 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 24 SP 04
+
+I - responsável técnica: Marina Fonseca Dias dos Santos, hematologista e hemoterapeuta, CRM 121846 - SP.
 
 **Art. 6º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

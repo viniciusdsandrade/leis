@@ -27,10 +27,15 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Intime Sistemas Ltda</p> <p>Rod. Governador Jorge Lacerda, 4722, Cohab</p> <p>Araranguá/SC</p> <p>CEP: 88.905-090</p> </td> <td> <p>00.689.569/0001-06</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0142020</p> <p>Nome: CERTO PDV</p> <p>Versão: 2020.2</p> <p>Código MD5: 0187e7c0bd38c15db76bcc22133f7f77 Caixa</p> <p>Data do término da análise: 25/05/2020</p> </td> </tr><tr><td> <p>Seo Sistemas Ltda</p> <p>Rua Cônego Dominoni, 141, Centro</p> <p>Morro da Fumaça/SC</p> <p>CEP: 88.830-000</p> </td> <td> <p>05.248.409/0001-45</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0152020</p> <p>Nome: SEOCORPPAF</p> <p>Versão: 1.6</p> <p>Código MD5: 23d2dc15456a9375d4bd8cfeb57b7a8c SEOCorpPAF</p> <p>Data do término da análise: 27/05/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Intime Sistemas Ltda<br>Rod. Governador Jorge Lacerda, 4722, Cohab<br>Araranguá/SC<br>CEP: 88.905-090 | 00.689.569/0001-06 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0142020<br>Nome: CERTO PDV<br>Versão: 2020.2<br>Código MD5: 0187e7c0bd38c15db76bcc22133f7f77 Caixa<br>Data do término da análise: 25/05/2020 |
+| Seo Sistemas Ltda<br>Rua Cônego Dominoni, 141, Centro<br>Morro da Fumaça/SC<br>CEP: 88.830-000 | 05.248.409/0001-45 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0152020<br>Nome: SEOCORPPAF<br>Versão: 1.6<br>Código MD5: 23d2dc15456a9375d4bd8cfeb57b7a8c SEOCorpPAF<br>Data do término da análise: 27/05/2020 |
 
 b) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Linx Sistemas e Consultoria Ltda</p> <p>Avenida Doutora Ruth Cardoso, 7221, Edifício Birmann 21, Pinheiros</p> <p>São Paulo/SP</p> <p>CEP: 05.425-902</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0182019RN01</p> <p>Nome: SETAECF</p> <p>Versão: 6.1</p> <p>Código MD5: B029415869A4A7A4A3DF8C9D9240080D</p> <p>Data do término da análise: 08/10/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Linx Sistemas e Consultoria Ltda<br>Avenida Doutora Ruth Cardoso, 7221, Edifício Birmann 21, Pinheiros<br>São Paulo/SP<br>CEP: 05.425-902 | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0182019RN01<br>Nome: SETAECF<br>Versão: 6.1<br>Código MD5: B029415869A4A7A4A3DF8C9D9240080D<br>Data do término da análise: 08/10/2019 |
 
 BRUNO PESSANHA NEGRIS

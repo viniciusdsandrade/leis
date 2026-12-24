@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64842/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64842/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64842"
-sha256_texto: "11da5d693f368214293f30e6a31f354f073d8fda5d652d0ba52fe0b86d3420bd"
+sha256_texto: "d479ee967b3840939149bc2fb34cd14e80506deb82befdf6777ec60a27f2b14d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 205, de 3 de junho de 2015
@@ -41,4 +41,6 @@ Relação da pessoa excluída do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NI</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>42.586.818/0001-88</p>  		</td>  		<td>  			<p>CASA  			GOES INSTRUMENTOS MUSICAIS LTDA - EPP</p>  		</td>  	</tr>  </table>
+| NI | NOME |
+| --- | --- |
+| 42.586.818/0001-88 | CASA GOES INSTRUMENTOS MUSICAIS LTDA - EPP |

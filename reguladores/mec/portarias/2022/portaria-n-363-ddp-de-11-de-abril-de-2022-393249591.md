@@ -27,6 +27,10 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 N°de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Thamiris Lima Costa</p></td>      <td rowspan="1" colspan="1"><p>8,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Gabriel Thaler</p></td>      <td rowspan="1" colspan="1"><p>8,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Paulo Henrique Foganholo Biazetto</p></td>      <td rowspan="1" colspan="1"><p>7,90</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Thamiris Lima Costa | 8,34 |
+| 2º | Gabriel Thaler | 8,25 |
+| 3º | Paulo Henrique Foganholo Biazetto | 7,90 |
 
 ELIETE WARQUEN BAHIA COSTA

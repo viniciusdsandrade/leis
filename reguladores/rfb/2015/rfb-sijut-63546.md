@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63546/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63546/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63546"
-sha256_texto: "057dadee3bfbbcbd7aceef3c0e377e89e2de08d8bbca1a280dfc7ac84b974f7c"
+sha256_texto: "6921d55e1cdaf521d9a187d8c8f50abb0c3c5138129ba3fa5f67b4141955fc97"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 18, de 27 de abril de 2015
@@ -25,7 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 **Art. 1º** Habilitar a pessoa jurídica abaixo identificada no Regime Especial de Tributação do Programa Nacional de Banda Larga para Implantação de Redes de Telecomunicações (REPNBL-Redes) instituído pelos arts. 28 a 33 da Lei nº 12.715, de 2012.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: Algar Telecom S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			71.208.516/0001-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto: Projeto Ultra Banda Larga - Guaíra</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Autorização do Projeto: Portaria nº  			138, de 18 de fevereiro de 2015, do Departamento de Indústria,  			Ciência e Tecnologia do Ministério das Comunicações,  			publicada no DOU de 26 de fevereiro de 2015, seção  			1, pág. 50.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado do Projeto: 02/01/2015 a 30/12/2016.</p>  		</td>  	</tr>  </table>
+Nome Empresarial: Algar Telecom S/A
+
+CNPJ: 71.208.516/0001-74
+
+Nome do Projeto: Projeto Ultra Banda Larga - Guaíra
+
+Nº da Portaria de Autorização do Projeto: Portaria nº 138, de 18 de fevereiro de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 26 de fevereiro de 2015, seção 1, pág. 50.
+
+Prazo Estimado do Projeto: 02/01/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -35,7 +35,121 @@ Considerando, ainda, as disposições da Lei de Execução Penal, notadamente aq
 
 **Art. 1º** Tornar público as instituições que obtiveram a concessão do Selo Nacional de Responsabilidade Social pelo Trabalho no Sistema Prisional - RESGATA, neste 1ª Ciclo, referente ao ano 2017.
 
-<table><tr><td><p>UF</p></td><td><p>NOME EMPRESARIAL (por ordem de inscrição)</p></td><td><p>TIPO DE INSTITUIÇÃO</p></td></tr><tr><td><p>SC</p></td><td><p>BBC Têxtil Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>PE</p></td><td><p>Pórtico Esquadrias Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>PR</p></td><td><p>BLM Industria de Ferramentas e Consultoria Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>AL</p></td><td><p>Pré-moldados Empresarial Alagoas Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Montesinos Sistemas de Administração Prisional Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>AL</p></td><td><p>Instituto de Inovação Para O Desenvolvimento Rural Sustentável de Alagoas - Emater</p></td><td><p>Instituição Pública</p></td></tr><tr><td><p>GO</p></td><td><p>Sallo Confecção e Comércio de Roupas Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>GO</p></td><td><p>Embalo Facção</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>PR</p></td><td><p>Styllos Comercio Atacadista de Moveis</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>ES</p></td><td><p>Esac, Empresa de Saneamento Ambiental e Concessões</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Lorenzon Administração e Incorporação de Imóveis Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>ES</p></td><td><p>Instituto Estadual de Proteção e Defesa do Consumidor</p></td><td><p>Instituição Pública</p></td></tr><tr><td><p>ES</p></td><td><p>Pneus Mauri C&amp;S Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>GO</p></td><td><p>Reação Facção Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Arte Bolsas</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>AL</p></td><td><p>Secretaria de Estado de Ressocialização e Inclusão Social</p></td><td><p>Instituição Pública</p></td></tr><tr><td><p>MG</p></td><td><p>Biscoito Kidelicia Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>VM Soluções Esportivas</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Madeireira Recanto da Serra Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Grupo LS Pro</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Alho Campeão Mineiro</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Rotaria do Brasil</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Stahelin Flores</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>ES</p></td><td><p>Marca Construtora e Serviços Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Thiesen Carretas Náuticas</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Arte Engesso Industria e Comercio Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Olsen Industria e Comercio S/A</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Estação do Transfer Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Amplio Moveis Exteriores Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Usicast Indústria e Comércio LTDA.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>RJ</p></td><td><p>Companhia Estadual de Águas e Esgotos - Cedae</p></td><td><p>Instituição Pública</p></td></tr><tr><td><p>SC</p></td><td><p>C-Pack Creative Packaging S/A</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Sonetto Móveis Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>PR</p></td><td><p>Metalkraft S/A Sistemas Automotivos</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>ES</p></td><td><p>Arquivo Contemporâneo Tecnologia em Documentação</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MS</p></td><td><p>Induspan Indústria e Comércio de Couros Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Penal Industrial</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Vida Mais Comercio de Refeições e Serviços Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>BA</p></td><td><p>Trop Frutas do Brasil Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Intelbras S/A Industria de Telecomunicação Eletrônica Brasileira</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>RS</p></td><td><p>Microformas Industria e Comércio</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Serviço Autônomo de Água e Esgoto</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>ES</p></td><td><p>Alimentares Refeições</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MS</p></td><td><p>Wash Lave Tinturaria Lavanderia e Oficina de Costura</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Sá Gondolas de Aço Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>ES</p></td><td><p>Vale do Moxuara</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Comércio de Frutas Terra Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Industria de Calcados Record Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>ES</p></td><td><p>Secretaria de Estado da Justiça - SEJUS</p></td><td><p>Instituição Pública</p></td></tr><tr><td><p>SP</p></td><td><p>Élcio Rodrigues</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>BA</p></td><td><p>Socializa Empreendimentos e Serviços de Manutenção Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Meias Luckson</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Frederico Otavio da Silva Lisboa</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Vulcaflex Serviços Técnicos Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>ES</p></td><td><p>Capri Logística S/A</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Indusul - Industria de Transformadores Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Mineração Lopas Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Fábrica de Bancos São Jose Operário Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>ES</p></td><td><p>Autopel Automação Comercial e Informática Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Irmãos Fischer S/A Indústria e Comércio</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Nansen S/A Instrumentos de Precisão</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Rivulis Plastro Irrigação Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>HR Industria e Comercio de Eletrônicos Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Miranda Industria e Comercio de Papeis</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>ES</p></td><td><p>Pro-Memória e Serviços Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Ugamp - Industria e Comercio Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>PR</p></td><td><p>Bureau Industria de Confecções</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>LB Industria e Comercio de Moveis Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>PR</p></td><td><p>Biro Industria de Confecções</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Sandimas - Indústria de Embalagens Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Hence Portas e Painéis</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Maria de Lourdes Moreira</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>ES</p></td><td><p>Serv Food Alimentação e Serviços Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>F &amp; V Materiais de Construção Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>PR</p></td><td><p>MM Recondicionadora de Eletrônicos Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Artefatos Presidente Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>CIDESEA - Consorcio Intermunicipal de Desenvolvimento Socioeconômico e Socioambiental Dos Municípios da Microrregião de São Lourenço</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>IBRAP - Industria Brasileira de Alumínio e Plástico S/A</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>GO</p></td><td><p>AGETOP - Agência Goiana de Transporte e Obras</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>PR</p></td><td><p>JFO Orgânicos</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Cativa Têxtil Indústria e Comércio Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>PE</p></td><td><p>J. Gomes Alves</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MS</p></td><td><p>Prefeitura de Paranaíba</p></td><td><p>Instituição Pública</p></td></tr><tr><td><p>MS</p></td><td><p>Metalfriosolutions S/A</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>DF</p></td><td><p>Pimenta da Terra - Creme Gourmet de Pimenta Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>RS</p></td><td><p>Prefeitura Municipal de Pelotas</p></td><td><p>Instituição Pública</p></td></tr><tr><td><p>RS</p></td><td><p>JG Gerenciador de Sucatas Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Casa Dos Plásticos</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Recicla Brasil Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Município de Içara</p></td><td><p>Instituição Pública</p></td></tr><tr><td><p>MS</p></td><td><p>Bataline &amp; Gomes Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Diplast Indústria e Comercio de Embalagens Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Município de Três Pontas</p></td><td><p>Instituição Pública</p></td></tr><tr><td><p>MG</p></td><td><p>Incubadora de Cooperativa Popular do Rio Doce</p></td><td><p>Sociedade de Economia Solidária</p></td></tr><tr><td><p>SC</p></td><td><p>Printbag Embalagens Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Rovitex Industria e Comércio e de Malhas Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>AL</p></td><td><p>Fundação de Amparo à Pesquisa do Estado de Alagoas</p></td><td><p>Instituição Pública</p></td></tr><tr><td><p>SC</p></td><td><p>Malinski Madeiras Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Magnaplast Industria e Comercio Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MG</p></td><td><p>Município de Pouso Alegre</p></td><td><p>Instituição Pública</p></td></tr><tr><td><p>SP</p></td><td><p>Verde Mar Alimentação Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>BA</p></td><td><p>Sindicato dos Trabalhadores na Movimentação de Mercadorias em Geral do Sul</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MS</p></td><td><p>Conselho da Comunidade de Campo Grande/MS</p></td><td><p>Associação Privada</p></td></tr><tr><td><p>SC</p></td><td><p>JMS Etiquetas</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Metal Clean Etiquetas Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Fibratec - Chapeco Industria e Comércio de Fibras Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>RS</p></td><td><p>Cristallog Transportes Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>ES</p></td><td><p>APAE Cariacica</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>DF</p></td><td><p>Serviço de Limpeza Urbana do Distrito Federal</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>SC</p></td><td><p>Clarice Eletrodomésticos</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>AL</p></td><td><p>SEDETUR - Secretaria de Estado do Desenvolvimento Econômico e Turismo</p></td><td><p>Instituição Pública</p></td></tr><tr><td><p>SC</p></td><td><p>Haverroth Comércio de Acessórios de Moda Ltda.</p></td><td><p>Iniciativa Privada</p></td></tr><tr><td><p>MS</p></td><td><p>Artesanato Folhas do Pantanal</p></td><td><p>Iniciativa Privada</p></td></tr></table>
+| UF | NOME EMPRESARIAL (por ordem de inscrição) | TIPO DE INSTITUIÇÃO |
+| --- | --- | --- |
+| SC | BBC Têxtil Ltda. | Iniciativa Privada |
+| PE | Pórtico Esquadrias Ltda. | Iniciativa Privada |
+| PR | BLM Industria de Ferramentas e Consultoria Ltda. | Iniciativa Privada |
+| AL | Pré-moldados Empresarial Alagoas Ltda. | Iniciativa Privada |
+| SC | Montesinos Sistemas de Administração Prisional Ltda. | Iniciativa Privada |
+| AL | Instituto de Inovação Para O Desenvolvimento Rural Sustentável de Alagoas - Emater | Instituição Pública |
+| GO | Sallo Confecção e Comércio de Roupas Ltda. | Iniciativa Privada |
+| GO | Embalo Facção | Iniciativa Privada |
+| PR | Styllos Comercio Atacadista de Moveis | Iniciativa Privada |
+| ES | Esac, Empresa de Saneamento Ambiental e Concessões | Iniciativa Privada |
+| SC | Lorenzon Administração e Incorporação de Imóveis Ltda. | Iniciativa Privada |
+| ES | Instituto Estadual de Proteção e Defesa do Consumidor | Instituição Pública |
+| ES | Pneus Mauri C&amp;S Ltda. | Iniciativa Privada |
+| GO | Reação Facção Ltda. | Iniciativa Privada |
+| MG | Arte Bolsas | Iniciativa Privada |
+| AL | Secretaria de Estado de Ressocialização e Inclusão Social | Instituição Pública |
+| MG | Biscoito Kidelicia Ltda. | Iniciativa Privada |
+| MG | VM Soluções Esportivas | Iniciativa Privada |
+| MG | Madeireira Recanto da Serra Ltda. | Iniciativa Privada |
+| MG | Grupo LS Pro | Iniciativa Privada |
+| MG | Alho Campeão Mineiro | Iniciativa Privada |
+| SC | Rotaria do Brasil | Iniciativa Privada |
+| SC | Stahelin Flores | Iniciativa Privada |
+| ES | Marca Construtora e Serviços Ltda. | Iniciativa Privada |
+| SC | Thiesen Carretas Náuticas | Iniciativa Privada |
+| MG | Arte Engesso Industria e Comercio Ltda. | Iniciativa Privada |
+| SC | Olsen Industria e Comercio S/A | Iniciativa Privada |
+| MG | Estação do Transfer Ltda. | Iniciativa Privada |
+| MG | Amplio Moveis Exteriores Ltda. | Iniciativa Privada |
+| SC | Usicast Indústria e Comércio LTDA. | Iniciativa Privada |
+| RJ | Companhia Estadual de Águas e Esgotos - Cedae | Instituição Pública |
+| SC | C-Pack Creative Packaging S/A | Iniciativa Privada |
+| SC | Sonetto Móveis Ltda. | Iniciativa Privada |
+| PR | Metalkraft S/A Sistemas Automotivos | Iniciativa Privada |
+| ES | Arquivo Contemporâneo Tecnologia em Documentação | Iniciativa Privada |
+| MS | Induspan Indústria e Comércio de Couros Ltda. | Iniciativa Privada |
+| SC | Penal Industrial | Iniciativa Privada |
+| SC | Vida Mais Comercio de Refeições e Serviços Ltda. | Iniciativa Privada |
+| BA | Trop Frutas do Brasil Ltda. | Iniciativa Privada |
+| SC | Intelbras S/A Industria de Telecomunicação Eletrônica Brasileira | Iniciativa Privada |
+| RS | Microformas Industria e Comércio | Iniciativa Privada |
+| MG | Serviço Autônomo de Água e Esgoto | Iniciativa Privada |
+| ES | Alimentares Refeições | Iniciativa Privada |
+| MS | Wash Lave Tinturaria Lavanderia e Oficina de Costura | Iniciativa Privada |
+| MG | Sá Gondolas de Aço Ltda. | Iniciativa Privada |
+| ES | Vale do Moxuara | Iniciativa Privada |
+| MG | Comércio de Frutas Terra Ltda. | Iniciativa Privada |
+| MG | Industria de Calcados Record Ltda. | Iniciativa Privada |
+| ES | Secretaria de Estado da Justiça - SEJUS | Instituição Pública |
+| SP | Élcio Rodrigues | Iniciativa Privada |
+| BA | Socializa Empreendimentos e Serviços de Manutenção Ltda. | Iniciativa Privada |
+| MG | Meias Luckson | Iniciativa Privada |
+| MG | Frederico Otavio da Silva Lisboa | Iniciativa Privada |
+| MG | Vulcaflex Serviços Técnicos Ltda. | Iniciativa Privada |
+| ES | Capri Logística S/A | Iniciativa Privada |
+| MG | Indusul - Industria de Transformadores Ltda. | Iniciativa Privada |
+| MG | Mineração Lopas Ltda. | Iniciativa Privada |
+| MG | Fábrica de Bancos São Jose Operário Ltda. | Iniciativa Privada |
+| ES | Autopel Automação Comercial e Informática Ltda. | Iniciativa Privada |
+| SC | Irmãos Fischer S/A Indústria e Comércio | Iniciativa Privada |
+| MG | Nansen S/A Instrumentos de Precisão | Iniciativa Privada |
+| MG | Rivulis Plastro Irrigação Ltda. | Iniciativa Privada |
+| MG | HR Industria e Comercio de Eletrônicos Ltda. | Iniciativa Privada |
+| MG | Miranda Industria e Comercio de Papeis | Iniciativa Privada |
+| ES | Pro-Memória e Serviços Ltda. | Iniciativa Privada |
+| MG | Ugamp - Industria e Comercio Ltda. | Iniciativa Privada |
+| PR | Bureau Industria de Confecções | Iniciativa Privada |
+| SC | LB Industria e Comercio de Moveis Ltda. | Iniciativa Privada |
+| PR | Biro Industria de Confecções | Iniciativa Privada |
+| SC | Sandimas - Indústria de Embalagens Ltda. | Iniciativa Privada |
+| SC | Hence Portas e Painéis | Iniciativa Privada |
+| MG | Maria de Lourdes Moreira | Iniciativa Privada |
+| ES | Serv Food Alimentação e Serviços Ltda. | Iniciativa Privada |
+| MG | F &amp; V Materiais de Construção Ltda. | Iniciativa Privada |
+| PR | MM Recondicionadora de Eletrônicos Ltda. | Iniciativa Privada |
+| SC | Artefatos Presidente Ltda. | Iniciativa Privada |
+| MG | CIDESEA - Consorcio Intermunicipal de Desenvolvimento Socioeconômico e Socioambiental Dos Municípios da Microrregião de São Lourenço | Iniciativa Privada |
+| SC | IBRAP - Industria Brasileira de Alumínio e Plástico S/A | Iniciativa Privada |
+| GO | AGETOP - Agência Goiana de Transporte e Obras | Iniciativa Privada |
+| PR | JFO Orgânicos | Iniciativa Privada |
+| SC | Cativa Têxtil Indústria e Comércio Ltda. | Iniciativa Privada |
+| PE | J. Gomes Alves | Iniciativa Privada |
+| MS | Prefeitura de Paranaíba | Instituição Pública |
+| MS | Metalfriosolutions S/A | Iniciativa Privada |
+| DF | Pimenta da Terra - Creme Gourmet de Pimenta Ltda. | Iniciativa Privada |
+| RS | Prefeitura Municipal de Pelotas | Instituição Pública |
+| RS | JG Gerenciador de Sucatas Ltda. | Iniciativa Privada |
+| MG | Casa Dos Plásticos | Iniciativa Privada |
+| SC | Recicla Brasil Ltda. | Iniciativa Privada |
+| SC | Município de Içara | Instituição Pública |
+| MS | Bataline &amp; Gomes Ltda. | Iniciativa Privada |
+| SC | Diplast Indústria e Comercio de Embalagens Ltda. | Iniciativa Privada |
+| MG | Município de Três Pontas | Instituição Pública |
+| MG | Incubadora de Cooperativa Popular do Rio Doce | Sociedade de Economia Solidária |
+| SC | Printbag Embalagens Ltda. | Iniciativa Privada |
+| SC | Rovitex Industria e Comércio e de Malhas Ltda. | Iniciativa Privada |
+| AL | Fundação de Amparo à Pesquisa do Estado de Alagoas | Instituição Pública |
+| SC | Malinski Madeiras Ltda. | Iniciativa Privada |
+| SC | Magnaplast Industria e Comercio Ltda. | Iniciativa Privada |
+| MG | Município de Pouso Alegre | Instituição Pública |
+| SP | Verde Mar Alimentação Ltda. | Iniciativa Privada |
+| BA | Sindicato dos Trabalhadores na Movimentação de Mercadorias em Geral do Sul | Iniciativa Privada |
+| MS | Conselho da Comunidade de Campo Grande/MS | Associação Privada |
+| SC | JMS Etiquetas | Iniciativa Privada |
+| SC | Metal Clean Etiquetas Ltda. | Iniciativa Privada |
+| SC | Fibratec - Chapeco Industria e Comércio de Fibras Ltda. | Iniciativa Privada |
+| RS | Cristallog Transportes Ltda. | Iniciativa Privada |
+| ES | APAE Cariacica | Iniciativa Privada |
+| DF | Serviço de Limpeza Urbana do Distrito Federal | Iniciativa Privada |
+| SC | Clarice Eletrodomésticos | Iniciativa Privada |
+| AL | SEDETUR - Secretaria de Estado do Desenvolvimento Econômico e Turismo | Instituição Pública |
+| SC | Haverroth Comércio de Acessórios de Moda Ltda. | Iniciativa Privada |
+| MS | Artesanato Folhas do Pantanal | Iniciativa Privada |
 
 **Art. 2º** O uso da imagem do Selo Resgata é válido por um Ciclo, extinguido-se o uso após novo Ciclo de concessão.
 

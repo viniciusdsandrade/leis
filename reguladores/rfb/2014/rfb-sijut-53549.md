@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53549/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53549/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53549"
-sha256_texto: "4da6f8a9eaaaa2b82bdf6600b7c05284cfabb8dd9e46370fe53078e9417ad66d"
+sha256_texto: "3820663efad8a12e10f5a71d1f3543c9dd338350912b29f14cfa9d138345fd30"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/SJR nº 45, de 24 de junho de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SÃO JOSÉ DO RIO PRETO/SP, tendo em 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – Inadimplência, por três meses consecutivos ou seis meses alternados, o que ocorrer primeiro, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DT.  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>64.078.777/0001-51</p>  		</td>  		<td>  			<p>RODOVIARIO  			LEIRIA LTDA - ME</p>  		</td>  		<td>  			<p>10850.722081/2014-59</p>  		</td>  		<td>  			<p>01/07/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>47.080.379/0001-50</p>  		</td>  		<td>  			<p>JOSE  			CARLOS RAINHO - ME</p>  		</td>  		<td>  			<p>10850.722085/2014-37</p>  		</td>  		<td>  			<p>01/07/2014</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 64.078.777/0001-51 | RODOVIARIO LEIRIA LTDA - ME | 10850.722081/2014-59 | 01/07/2014 |
+| 47.080.379/0001-50 | JOSE CARLOS RAINHO - ME | 10850.722085/2014-37 | 01/07/2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

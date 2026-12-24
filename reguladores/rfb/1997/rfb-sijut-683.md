@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/683/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/683/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "683"
-sha256_texto: "fb9168452410b7e722a49b34c1c0e90f6ec2a7b224cacd6a0ef77120938961c3"
+sha256_texto: "734419714bea7b5d08c99f21ea5951dfd521da6430d121f96ac37ff490b2650e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 8, de 4 de fevereiro de 1997
@@ -27,6 +27,8 @@ Declara que fica acrescido à Tabela anexa ao Ato Declaratório nº 4, de 23 de 
 
 CÓDIGO TIPI DESCRIÇÃO DO PRODUTO/RECIPIENTE IPI-R$ UNID. 2201.10.00 Águas minerais e águas gaseificadas Lata 13. De 261 a 360 ml 0,48 24
 
-<table>        <tbody>          <tr>            <td>              <div>                CÓDIGO TIPI   DESCRIÇÃO DO PRODUTO/RECIPIENTE    IPI-R$  UNID.              </div>              2201.10.00  Águas minerais e águas gaseificadas                          Lata                          13. De 261 a 360 ml                   0,48    24            </td>          </tr>        </tbody>      </table>
+CÓDIGO TIPI DESCRIÇÃO DO PRODUTO/RECIPIENTE IPI-R$ UNID.
+
+2201.10.00 Águas minerais e águas gaseificadas Lata 13. De 261 a 360 ml 0,48 24
 
 EVERARDO MACIEL

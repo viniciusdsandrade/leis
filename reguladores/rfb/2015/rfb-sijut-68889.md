@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68889/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68889/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68889"
-sha256_texto: "c2eb06f54fffbd407690c99a53e0740c501ceb92dc034c993f1cb7f48f0c7db1"
+sha256_texto: "01f35b72a53e537e578038eebe38c70340709fd4f2e6064f0d632f739af988fe"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAP nº 2, de 27 de outubro de 2015
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM CAPANEMA-PR, no uso das atribui
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOCIEL  			PEREIRA BRANDÃO</p>  		</td>  		<td>  			<p>029.145.509-36</p>  		</td>  		<td>  			<p>10935.723299/2015-71</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| JOCIEL PEREIRA BRANDÃO | 029.145.509-36 | 10935.723299/2015-71 |
 
 **Art. 2º** - O número de registro do ajudante de despachante aduaneiro corresponderá ao mesmo número do seu Cadastro de Pessoas Físicas (CPF) na Receita Federal do Brasil, conforme prescreve o art. 9º da Instrução Normativa RFB nº 1.273, de 06 de junho de 2012.
 

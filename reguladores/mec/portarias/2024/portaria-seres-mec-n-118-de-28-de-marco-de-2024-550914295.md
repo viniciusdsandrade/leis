@@ -35,4 +35,6 @@ MARTA ABRAMO
 
 (Reconhecimento de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202021000</p></td>      <td rowspan="1" colspan="1"><p>ENGENHARIA MECÂNICA (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>160 (cento e sessenta)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE UNINASSAU LAURO DE FREITAS</p></td>      <td rowspan="1" colspan="1"><p>CETEBA - CENTRO DE ENSINO E TECNOLOGIA DA BAHIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>ESTRADA DO COCO KM 4,5, S/N, CENTO, LAURO DE FREITAS/BA</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202021000 | ENGENHARIA MECÂNICA (Bacharelado) | 160 (cento e sessenta) | FACULDADE UNINASSAU LAURO DE FREITAS | CETEBA - CENTRO DE ENSINO E TECNOLOGIA DA BAHIA LTDA. | ESTRADA DO COCO KM 4,5, S/N, CENTO, LAURO DE FREITAS/BA |

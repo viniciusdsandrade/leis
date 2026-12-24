@@ -121,7 +121,17 @@ Quadro 1 - Pontuação atribuída aos critérios de prioridade.
 
 3.1. A pontuação final de cada proposta será obtida pela soma aritmética das pontuações em cada um dos critérios de Prioridade definidos no item 2, conforme quadro 1.
 
-<table><tr></tr><tr><td><p>CRITÉRIOS DE CLASSIFICAÇÃO (PRIORIDADES)</p></td><td><p>Pontuação</p></td><td><p>Sim</p></td><td><p>Não</p></td><td><p>PONTOS</p></td></tr><tr><td><p>(A)</p></td><td><p>Consórcio que apresenta municípios atendidos com ações da Funasa de saneamento ou saúde ambiental, estrutural ou estruturante?</p></td><td><p>Sim: 2,0</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>(B)</p></td><td><p>Consórcio apresenta municípios localizados em área de vulnerabilidade socioambiental ou com evento hidrológico extremo recorrente, de risco à saúde humana?</p></td><td><p>Sim: 1,5</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>(C)</p></td><td><p>Possui licenciamento ambiental ou a sua dispensa, quando for o caso, em conformidade com a legislação específica sobre a matéria?</p></td><td><p>Sim: 1,5</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>(D)</p></td><td><p>Possui declaração ou comprovante de titularidade da área (estrutura) necessária à implementação da ação?</p></td><td><p>Sim: 1,5</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>(E)</p></td><td><p>Os municípios que compõem o Consórcio tem gestão estruturada para manter e operar as ações de controle da qualidade da água e efluentes na área urbana e em áreas rurais e especiais, ou Declaração de compromisso em operar e manter a ação a ser implementada?</p></td><td><p>Sim: 1,5</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>(F)</p></td><td><p>Consórcio Público Intermunicipal de Saneamento Ambiental apresenta municípios inseridos em bacia hidrográfica que já tenham os instrumentos de gestão, previstos na Lei nº 9.433/97, implementados? (Comprovado por documento publicado)</p></td><td><p>Sim: 1,5</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>(G)</p></td><td><p>Possui municípios consorciados cuja gestão de risco dos sistemas de abastecimento de água seja gerenciada através da implantação de Planos de Segurança da Água?</p></td><td><p>Sim: 1,5</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>TOTAL DE PONTOS</p></td><td><p>11,00</p></td><td><p></p></td></tr><tr><td><p>O PROPONENTE QUE NÃO ATINGIR A PONTUAÇÃO MÍNIMA DE 6,0 PONTOS SERÁ DESCLASSIFICADO</p></td><td><p></p></td><td><p></p></td></tr></table>
+| CRITÉRIOS DE CLASSIFICAÇÃO (PRIORIDADES) | Pontuação | Sim | Não | PONTOS |
+| --- | --- | --- | --- | --- |
+| (A) | Consórcio que apresenta municípios atendidos com ações da Funasa de saneamento ou saúde ambiental, estrutural ou estruturante? | Sim: 2,0 |  |  |
+| (B) | Consórcio apresenta municípios localizados em área de vulnerabilidade socioambiental ou com evento hidrológico extremo recorrente, de risco à saúde humana? | Sim: 1,5 |  |  |
+| (C) | Possui licenciamento ambiental ou a sua dispensa, quando for o caso, em conformidade com a legislação específica sobre a matéria? | Sim: 1,5 |  |  |
+| (D) | Possui declaração ou comprovante de titularidade da área (estrutura) necessária à implementação da ação? | Sim: 1,5 |  |  |
+| (E) | Os municípios que compõem o Consórcio tem gestão estruturada para manter e operar as ações de controle da qualidade da água e efluentes na área urbana e em áreas rurais e especiais, ou Declaração de compromisso em operar e manter a ação a ser implementada? | Sim: 1,5 |  |  |
+| (F) | Consórcio Público Intermunicipal de Saneamento Ambiental apresenta municípios inseridos em bacia hidrográfica que já tenham os instrumentos de gestão, previstos na Lei nº 9.433/97, implementados? (Comprovado por documento publicado) | Sim: 1,5 |  |  |
+| (G) | Possui municípios consorciados cuja gestão de risco dos sistemas de abastecimento de água seja gerenciada através da implantação de Planos de Segurança da Água? | Sim: 1,5 |  |  |
+| TOTAL DE PONTOS | 11,00 |  |  |  |
+| O PROPONENTE QUE NÃO ATINGIR A PONTUAÇÃO MÍNIMA DE 6,0 PONTOS SERÁ DESCLASSIFICADO |  |  |  |  |
 
 3.2. Serão considerados como critérios de desempate a sequência abaixo listada:
 
@@ -319,11 +329,15 @@ b) Objetivos específicos:
 
 2.4. Meta: (As metas são os objetivos expressos em termos quantitativos, mensuráveis e, portanto, verificáveis. A cada objetivo pode-se prever uma ou mais metas)
 
-<table><tr></tr><tr><td><p>Meta nº</p></td></tr><tr><td><p>Especificação:</p></td></tr></table>
+Meta nº
+
+Especificação:
 
 2.5. Etapa: (São fases/passos que incluem ações/atividades para alcançar a meta. A cada meta proposta no projeto, corresponderá a uma ou mais etapas) Descrever de forma detalhada, como a Etapa será realizada).
 
-<table><tr></tr><tr><td><p>Etapa Nº</p></td></tr><tr><td><p>Especificação:</p></td></tr></table>
+Etapa Nº
+
+Especificação:
 
 2.6. Metodologia: (Caminhos que norteiam passo a passo o projeto, definição de como pretende executar o projeto escolhendo os melhores métodos para alcançar a sua realização. Descrever qual o processo metodológico que será utilizado, inclusive as ações de garantia da segurança e monitoramento da qualidade da água, detalhando técnicas e metodologias de gestão de riscos, com as respectivas áreas e estruturas física e operacional objeto da intervenção.)
 
@@ -355,37 +369,59 @@ h) Nº de Registro no Conselho Profissional (Conselho de Classe):
 
 2.9.3. Equipe de execução do Projeto: (Informar os dados dos profissionais que comporão a equipe designada pela entidade para executar as ações do projeto. Sugere-se que a equipe seja multidisciplinar, preferencialmente da área de saúde, ambiental, engenharia civil, entre outras, com mais de 2 anos de experiência)
 
-<table><tr></tr><tr><td><p>Nome Completo</p></td><td><p>Área de Formação</p></td><td><p>Função na Equipe</p></td></tr><tr><td><p>XXXXX</p></td><td><p>Farmácia/ Bioquímica, Biólogo ou Engenharia Civil ou Engenharia Ambiental ou Química</p></td><td><p>Coordenador/ Responsável Técnico</p></td></tr></table>
+| Nome Completo | Área de Formação | Função na Equipe |
+| --- | --- | --- |
+| XXXXX | Farmácia/ Bioquímica, Biólogo ou Engenharia Civil ou Engenharia Ambiental ou Química | Coordenador/ Responsável Técnico |
 
 III - DADOS FÍSICO-FINANCEIROS
 
 3.1. Cronograma Físico (A cada meta proposta no projeto, corresponderá a uma ou mais etapas. A etapa deve manter coerência com as metas e objetivos estabelecidos. Recomenda-se atentar para os valores praticados no mercado anexando pelo menos três (3) planilhas de pesquisa de preços).
 
-<table><tr></tr><tr><td><p>Meta</p></td><td><p>VALOR</p></td><td><p>Data de início</p></td><td><p>Data de término</p></td></tr><tr><td><p>Meta 01-</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Meta | VALOR | Data de início | Data de término |
+| --- | --- | --- | --- |
+| Meta 01- |  |  |  |
 
-<table><tr></tr><tr><td><p>Etapas da meta 01</p></td><td><p>VALOR</p></td><td><p>Data de início</p></td><td><p>Data de término</p></td></tr><tr><td><p>Etapa 01</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Etapas da meta 01 | VALOR | Data de início | Data de término |
+| --- | --- | --- | --- |
+| Etapa 01 |  |  |  |
 
 Material/Serviços necessários
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>DESCRIÇÃO</p></td><td><p>Und.</p></td><td><p>Quant.</p></td><td><p>Vl. Unit.</p></td><td><p>Vl. Total</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Item | DESCRIÇÃO | Und. | Quant. | Vl. Unit. | Vl. Total |
+| --- | --- | --- | --- | --- | --- |
 
 \*Exemplo de construção de metas e etapas
 
 Metas e etapas
 
-<table><tr></tr><tr><td><p>META 1</p></td><td><p>VALOR</p></td><td><p>DATA DE INÍCIO</p></td><td><p>DATA DE TÉRMINO</p></td></tr><tr><td><p>Desenvolvimento do processo licitatório para aquisição, instalação, teste, capacitação do operador</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| META 1 | VALOR | DATA DE INÍCIO | DATA DE TÉRMINO |
+| --- | --- | --- | --- |
+| Desenvolvimento do processo licitatório para aquisição, instalação, teste, capacitação do operador |  |  |  |
 
-<table><tr></tr><tr><td><p>ETAPAS DA META 01</p></td><td><p>VALOR R$</p></td><td><p>DATA DE INÍCIO</p></td><td><p>DATA DE TÉRMINO</p></td></tr><tr><td><p>1.Recebimento, instalação e Teste do Equipamento xxx...;</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2.Execução do Contrato de Manutenção Preventiva e Corretiva do Equipamento xxx.</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3.Capacitação do Operador do Equipamento xxx;</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>7.;</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| ETAPAS DA META 01 | VALOR R$ | DATA DE INÍCIO | DATA DE TÉRMINO |
+| --- | --- | --- | --- |
+| 1.Recebimento, instalação e Teste do Equipamento xxx...; |  |  |  |
+| 2.Execução do Contrato de Manutenção Preventiva e Corretiva do Equipamento xxx. |  |  |  |
+| 3.Capacitação do Operador do Equipamento xxx; |  |  |  |
+| 7.; |  |  |  |
 
 \*Observação: é importante destacar que a meta e etapas colocadas acima são meramente exemplificativa. Portanto, não serão consideradas as propostas que não estiverem em consonância com o diagnóstico prévio dos municípios consorciados e com o projeto elaborado e apresentado pelo Consórcio Intermunicipal de Saneamento Ambiental proponente.
 
 3.2. Cronograma Financeiro (O valor Funasa a ser financiado será de acordo com o estabelecido no Termo de Referência. O valor total do Projeto equivale ao somatório do valor Funasa + Contrapartida, se ofertada).
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Mês 1</p></td><td><p>Mês 2</p></td><td><p>Mês</p></td><td><p>Total</p></td></tr><tr><td><p>Valor Funasa (R$)</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Valor Contrapartida (R$)</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Total</p></td><td><p></p></td></tr></table>
+| Período | Mês 1 | Mês 2 | Mês | Total |
+| --- | --- | --- | --- | --- |
+| Valor Funasa (R$) |  |  |  |  |
+| Valor Contrapartida (R$) |  |  |  |  |
+| Total |  |  |  |  |
 
 3.3. Plano de Aplicação (Consultar o Plano de Contas do SIAFI)
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Descrição</p></td><td><p>Cód natureza despesa</p></td><td><p>Und</p></td><td><p>Quant</p></td><td><p>Valor</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Unit</p></td><td><p>Total</p></td></tr><tr><td><p>01</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>02</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Item | Descrição | Cód natureza despesa | Und | Quant | Valor |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | Unit | Total |
+| 01 |  |  |  |  |  |  |
+| 02 |  |  |  |  |  |  |
 
 IV - Informações sobre sustentabilidade das ações: (Descrever estratégias a serem adotadas para a continuidade das ações e dos resultados do Projeto.)
 

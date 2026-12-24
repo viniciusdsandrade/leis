@@ -37,4 +37,11 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>2918001</p></td>      <td rowspan="1" colspan="1"><p>Jequié</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>3121605</p></td>      <td rowspan="1" colspan="1"><p>Diamantina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>1503606</p></td>      <td rowspan="1" colspan="1"><p>Itaituba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>1505536</p></td>      <td rowspan="1" colspan="1"><p>Parauapebas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>3303302</p></td>      <td rowspan="1" colspan="1"><p>Niterói</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>2407203</p></td>      <td rowspan="1" colspan="1"><p>Macau</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| BA | 2918001 | Jequié |
+| MG | 3121605 | Diamantina |
+| PA | 1503606 | Itaituba |
+| PA | 1505536 | Parauapebas |
+| RJ | 3303302 | Niterói |
+| RN | 2407203 | Macau |

@@ -69,4 +69,12 @@ Brasília, DF, 11 de dezembro de 1985.
 
 MERCADORIAS SUJEITAS A SUBSTITUIÇÃO TRIBUTÁRIA SAÍDAS DO ESTADO DO PARANÁ COM DESTINO AO ESTADO DE SANTA CATARINA
 
-<table><tbody><tr><td> <p>PROTOCOLOS</p> <p>ICM</p> </td> <td> <p>MERCADORIAS</p> </td> <td> <p>MARGEM DE LUCRO DAS OPERAÇÕES SUBSEQUENTES</p> </td> <td> <p>PRAZO DE PAGAMENTO DO IMPOSTO RETIDO</p> </td> </tr><tr><td> <p>22/85 e 23/85</p> </td> <td> <p>FARINHA DE TRIGO</p> </td> <td> <p>80% EM SACAS</p> <p>10% EM PACOTES</p> <p>DE 1 A 5 QUILOS</p> </td> <td> <p>ATÉ O DIA 10 DO SEGUNDO MÊS SUBSEQUENTE ÀQUELE EM QUE OCORRE A SAÍDA</p> </td> </tr><tr><td> <p>14/85 e 24/85</p> </td> <td> <p>REMÉDIO</p> </td> <td> <p>35%</p> </td> <td> <p> </p> <p>ATÉ O ÚLTIMO DIA ÚTIL DO 3º MÊS SUBSEQUENTE</p> </td> </tr><tr><td> <p>16/85 e 26/85</p> </td> <td> <p>LAMINA DE BARBEAR, APARELHO DE BARBEAR DESCARTÁVEL E ISQUEIRO</p> </td> <td> <p>30%</p> </td> <td> <p>ÀQUELE EM QUE OCORRE A SAÍDA</p> </td> </tr><tr><td> <p>15/85 e 26/85</p> </td> <td> <p>FILME FOTOGRÁFICO E CINEMATOGRÁFICO E “SLIDE”</p> </td> <td> <p> </p> <p> </p> <p> </p> <p>40%</p> </td> <td> <p> </p> <p> </p> <p>ATÉ O ÚLTIMO DIA ÚTIL DO 2º MÊS SUBSEQÜENTE</p> </td> </tr><tr><td> <p>17/85 e 26/85</p> <p> </p> </td> <td> <p>LÂMPADA ELÉTRICA</p> </td> <td> <p> </p> </td> <td> <p>ÀQUELE EM QUE OCORRE A SAÍDA</p> </td> </tr><tr><td> <p>18/85 e 26/85</p> </td> <td> <p>PILHA E BATERIA ELÉTRICAS</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>19/85 e 26/85</p> </td> <td> <p>DISCO FONOGRÁFICO, FITA VIRGEM OU GRAVADA</p> </td> <td> <p>25%</p> </td> <td> <p>ATE O 15º DIA DO 3º MÊS SUBSEQÜENTE ÀQUELE EM QUE OCORRE A SAÍDA</p> </td> </tr></tbody></table>
+| PROTOCOLOS<br>ICM | MERCADORIAS | MARGEM DE LUCRO DAS OPERAÇÕES SUBSEQUENTES | PRAZO DE PAGAMENTO DO IMPOSTO RETIDO |
+| --- | --- | --- | --- |
+| 22/85 e 23/85 | FARINHA DE TRIGO | 80% EM SACAS<br>10% EM PACOTES<br>DE 1 A 5 QUILOS | ATÉ O DIA 10 DO SEGUNDO MÊS SUBSEQUENTE ÀQUELE EM QUE OCORRE A SAÍDA |
+| 14/85 e 24/85 | REMÉDIO | 35% | ATÉ O ÚLTIMO DIA ÚTIL DO 3º MÊS SUBSEQUENTE |
+| 16/85 e 26/85 | LAMINA DE BARBEAR, APARELHO DE BARBEAR DESCARTÁVEL E ISQUEIRO | 30% | ÀQUELE EM QUE OCORRE A SAÍDA |
+| 15/85 e 26/85 | FILME FOTOGRÁFICO E CINEMATOGRÁFICO E “SLIDE” | 40% | ATÉ O ÚLTIMO DIA ÚTIL DO 2º MÊS SUBSEQÜENTE |
+| 17/85 e 26/85 | LÂMPADA ELÉTRICA |  | ÀQUELE EM QUE OCORRE A SAÍDA |
+| 18/85 e 26/85 | PILHA E BATERIA ELÉTRICAS |  |  |
+| 19/85 e 26/85 | DISCO FONOGRÁFICO, FITA VIRGEM OU GRAVADA | 25% | ATE O 15º DIA DO 3º MÊS SUBSEQÜENTE ÀQUELE EM QUE OCORRE A SAÍDA |

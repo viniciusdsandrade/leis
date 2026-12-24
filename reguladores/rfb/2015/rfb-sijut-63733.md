@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63733/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63733/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63733"
-sha256_texto: "bda3df8d0293814fd3c3de7d60600391b57dff75f3b80d176e1ce14d24d9d946"
+sha256_texto: "9350588fd8f550c40cdbba154643c55aa4bb2d79ebd74b2a734b88b8a28b574e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 42, de 28 de abril de 2015
@@ -27,6 +27,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR no uso das atribuiç�
 
 **Artigo 2º.** Tributariamente ineficazes os documentos emitidos pela pessoa jurídica, a partir da data de publicação deste Ato Declaratório Executivo.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CO  			TRANSPORTES E COMÉRCIO DE BEBIDAS LTDA</p>  		</td>  		<td>  			<p>03.814.665/0001-27</p>  		</td>  		<td>  			<p>11089.720021/2015-23</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| CO TRANSPORTES E COMÉRCIO DE BEBIDAS LTDA | 03.814.665/0001-27 | 11089.720021/2015-23 |
 
 ARTHUR CEZAR ROCHA CAZELLA

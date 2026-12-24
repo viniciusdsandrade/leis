@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64471/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64471/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64471"
-sha256_texto: "394e127a67c4123e28350a6a0d0c22dd3edefbcab5c5936a14d2dcab5c81057a"
+sha256_texto: "099b6fb3cb7d35dedb39f997d60713866750468cd79c3f685e6e0cc1957a7ff4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 87, de 21 de maio de 2015
@@ -25,7 +25,12 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 **Artigo 1º** – Autorizar o fornecimento de 60.000 (sessenta mil) selos de controle de IPI tipo vinho, cor amarelo, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa CONCEITO PORTUGUÊS EXPORTAÇÃO E IMPORTAÇÃO DE VINHOS LTDA, CNPJ 20.402.853/0001-67, detentora do registro especial nº 08190/185, para os produtos e quantidades abaixo informados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Total  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINHO  			TINTO VISCONDE DE GARCEZ</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>30.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINHO  			TINTO CAPOEIRA</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>10.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINHO  			TINTO QUARTILHO</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>10.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINHO  			TINTO ORQUESTRA</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>10.000</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Capacidade | Total de Unidades |
+| --- | --- | --- |
+| VINHO TINTO VISCONDE DE GARCEZ | 750 ml | 30.000 |
+| VINHO TINTO CAPOEIRA | 750 ml | 10.000 |
+| VINHO TINTO QUARTILHO | 750 ml | 10.000 |
+| VINHO TINTO ORQUESTRA | 750 ml | 10.000 |
 
 **Artigo 2º** – O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

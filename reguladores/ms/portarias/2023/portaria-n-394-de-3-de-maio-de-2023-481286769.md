@@ -43,7 +43,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 07 RS 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital Geral/ Fundação Universidade de Caxias do Sul.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 88.648.761/0018-43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2223538</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Professor Antônio Vignolli, n°255, Bairro: Petrópolis, Caxias do Sul/RS, CEP: 95.070-561.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 07 RS 02
+
+I - Denominação: Hospital Geral/ Fundação Universidade de Caxias do Sul.
+
+II - CNPJ: 88.648.761/0018-43
+
+III - CNES: 2223538
+
+IV - Endereço: Rua Professor Antônio Vignolli, n°255, Bairro: Petrópolis, Caxias do Sul/RS, CEP: 95.070-561.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos
 

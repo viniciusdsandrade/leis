@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66722/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66722/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66722"
-sha256_texto: "ec6e7678ae8afb3a444f7a037403aa97982ff3c0cb80c5eedb0ae7386367afa5"
+sha256_texto: "59d1fa10df116d50ca4dfc98b46d40e0f58f6b62c61d5c7f6461b470971d1633"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 53, de 31 de julho de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 **Art. 1º** Inapta a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da empresa abaixo identificada, em virtude de não ter sido localizada no endereço constante do CNPJ.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>RAZÃO  				SOCIAL</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.998.405/0001-59</p>  			</td>  			<td>  				<p>CONCREVIX  				CONSTRUTORA LTDA – ME</p>  			</td>  			<td>  				<p>10580.722081/2015-67</p>  			</td>  		</tr>  	</table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 03.998.405/0001-59 | CONCREVIX CONSTRUTORA LTDA – ME | 10580.722081/2015-67 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

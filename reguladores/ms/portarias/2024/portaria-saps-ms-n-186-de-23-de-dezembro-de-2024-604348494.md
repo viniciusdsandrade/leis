@@ -25,11 +25,15 @@ Art. Art. 1º O Anexo da Portaria SAPS/MS nº 10, de 8 de fevereiro de 2024, que
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.143083/2023-56</p></td>      <td rowspan="1" colspan="1"><p>XXX.309.149-XX</p></td>      <td rowspan="1" colspan="1"><p>ALLANA DE JESUS GOMES DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>4205620</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>FLOR DO SERTÃO</p></td>      <td rowspan="1" colspan="1"><p>05/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.143083/2023-56 | XXX.309.149-XX | ALLANA DE JESUS GOMES DOS SANTOS | 4205620 | SC | FLOR DO SERTÃO | 05/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.143083/2023-56</p></td>      <td rowspan="1" colspan="1"><p>XXX.309.149-XX</p></td>      <td rowspan="1" colspan="1"><p>ALLANA DE JESUS GOMES DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>4205620</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>LONTRAS</p></td>      <td rowspan="1" colspan="1"><p>09/12/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.143083/2023-56 | XXX.309.149-XX | ALLANA DE JESUS GOMES DOS SANTOS | 4205620 | SC | LONTRAS | 09/12/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

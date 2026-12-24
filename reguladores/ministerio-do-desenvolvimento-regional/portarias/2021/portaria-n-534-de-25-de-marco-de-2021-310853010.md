@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Marabá</p></td>      <td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td>      <td rowspan="1" colspan="1"><p>169</p></td>      <td rowspan="1" colspan="1"><p>04/03/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011002/2021-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Óbidos</p></td>      <td rowspan="1" colspan="1"><p>Enxurradas - 1.2.2.0.0</p></td>      <td rowspan="1" colspan="1"><p>191</p></td>      <td rowspan="1" colspan="1"><p>25/02/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011009/2021-26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Pacajá</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>070</p></td>      <td rowspan="1" colspan="1"><p>11/03/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011178/2021-66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Fernando Pedroza</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>087</p></td>      <td rowspan="1" colspan="1"><p>17/02/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011158/2021-95</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PA | Marabá | Inundações - 1.2.1.0.0 | 169 | 04/03/2021 | 59051.011002/2021-12 |
+| PA | Óbidos | Enxurradas - 1.2.2.0.0 | 191 | 25/02/2021 | 59051.011009/2021-26 |
+| PA | Pacajá | Chuvas Intensas - 1.3.2.1.4 | 070 | 11/03/2021 | 59051.011178/2021-66 |
+| RN | Fernando Pedroza | Estiagem - 1.4.1.1.0 | 087 | 17/02/2021 | 59051.011158/2021-95 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -27,30 +27,52 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             E-Software  Sistemas Ltda       </p><p></p>               </td>    <td>     <p>             04.005.038/0001-08       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4822010, nome: E-Fiscal, versão:  4.0, código MD-5: 413ACDDF2158C8A46E51A59D9A298D99 *Pdv       </p><p></p>               </td>   </tr><tr><td>     <p>             M.  P. Freitas Comércio e Manutenção Ltda       </p><p></p>               </td>    <td>     <p>             02.830.322/0001-93       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4312010, nome: Sismille PDV 1,  versão: 1.0, código MD-5: 492D0ACB8678A0375F575E5F6F43A817 *Caixa       </p><p></p>               </td>   </tr><tr><td>     <p>             Silbeck  Informática Ltda       </p><p></p>               </td>    <td>     <p>             00.204.957/0001-50       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4792010, nome: PAFHOTEL, versão:  2.0.1.0, código MD-5: B84A6D746A3A86B0BBA7B3A2FD2FC79D *PAFHotel       </p><p></p>               </td>   </tr><tr><td>     <p>             Yomega  Software Ltda       </p><p></p>               </td>    <td>     <p>             07.510.345/0001-34       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL484010, nome: Sistema Comercial,  versão: 1.0.0.0, código MD-5: FA86BFAC31408AE96A2712A7FB58C70E *SysECF       </p><p></p>               </td>   </tr><tr><td>     <p>             Elo  Tecnologia Ltda       </p><p></p>               </td>    <td>     <p>             20.937.108/0001-12       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4832010, nome: APF4, versão: 2.1.0,  código MD-5: EF2C24AD0D374667D9956565CB81C1F6 *APF4       </p><p></p>               </td>   </tr><tr><td>     <p>             RMS  Software S.A       </p><p></p>               </td>    <td>     <p>             05.320.808/0001-70       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4782010, nome: RMS PDV21, versão:  2.0.3.1, código MD-5: 5E1A3AB3892AB1463685F0D635453500 *MainUnit       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| E-Software Sistemas Ltda | 04.005.038/0001-08 | Laudo de Análise Funcional de PAF-ECF número POL4822010, nome: E-Fiscal, versão: 4.0, código MD-5: 413ACDDF2158C8A46E51A59D9A298D99 \*Pdv |
+| M. P. Freitas Comércio e Manutenção Ltda | 02.830.322/0001-93 | Laudo de Análise Funcional de PAF-ECF número POL4312010, nome: Sismille PDV 1, versão: 1.0, código MD-5: 492D0ACB8678A0375F575E5F6F43A817 \*Caixa |
+| Silbeck Informática Ltda | 00.204.957/0001-50 | Laudo de Análise Funcional de PAF-ECF número POL4792010, nome: PAFHOTEL, versão: 2.0.1.0, código MD-5: B84A6D746A3A86B0BBA7B3A2FD2FC79D \*PAFHotel |
+| Yomega Software Ltda | 07.510.345/0001-34 | Laudo de Análise Funcional de PAF-ECF número POL484010, nome: Sistema Comercial, versão: 1.0.0.0, código MD-5: FA86BFAC31408AE96A2712A7FB58C70E \*SysECF |
+| Elo Tecnologia Ltda | 20.937.108/0001-12 | Laudo de Análise Funcional de PAF-ECF número POL4832010, nome: APF4, versão: 2.1.0, código MD-5: EF2C24AD0D374667D9956565CB81C1F6 \*APF4 |
+| RMS Software S.A | 05.320.808/0001-70 | Laudo de Análise Funcional de PAF-ECF número POL4782010, nome: RMS PDV21, versão: 2.0.3.1, código MD-5: 5E1A3AB3892AB1463685F0D635453500 \*MainUnit |
 
 2\. Fundação Universidade Regional de Blumenau - FURB
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Method  Comércio e Serviço de Informática Ltda       </p><p></p>               </td>    <td>     <p>             82.882.903/0001-08       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número URB0562010, nome: SGM, versão: 1.1,  código MD-5: 8bb9de85e30a18fa0c0398693d990068       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Method Comércio e Serviço de Informática Ltda | 82.882.903/0001-08 | Laudo de Análise Funcional de PAF-ECF número URB0562010, nome: SGM, versão: 1.1, código MD-5: 8bb9de85e30a18fa0c0398693d990068 |
 
 3\. Universidade Veiga de Almeida - UVA
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Video  Green Informatica Ltda       </p><p></p>               </td>    <td>     <p>             72.393.085/0001-26       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número UVA0532010, nome: SisLoja, versão:  1.00, código MD-5: 89694259242febd305ed539f9832daad       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Video Green Informatica Ltda | 72.393.085/0001-26 | Laudo de Análise Funcional de PAF-ECF número UVA0532010, nome: SisLoja, versão: 1.00, código MD-5: 89694259242febd305ed539f9832daad |
 
 4\. Instituto de Tecnologia do Paraná - TECPAR
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             WebTech  Tecnologia da Informação Ltda me       </p><p></p>               </td>    <td>     <p>             08.760.941/0001-35       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número TEC0142010, nome: SIAGN PAF-ECF,  versão: 1.0, código MD-5: 67EAF4D6674B68078BC51B2CF4450263       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| WebTech Tecnologia da Informação Ltda me | 08.760.941/0001-35 | Laudo de Análise Funcional de PAF-ECF número TEC0142010, nome: SIAGN PAF-ECF, versão: 1.0, código MD-5: 67EAF4D6674B68078BC51B2CF4450263 |
 
 5\. Pontifícia Universidade Católica do Rio Grande do Sul -PUCRS
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Altero  Design Ind Com Ltda       </p><p></p>               </td>    <td>     <p>             89.790.356/0001-80       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número PRS0542010, nome: Sisloja, versão:  1.0.1, código MD-5: d9c4ce5177fa4391a4852e3539a28aab       </p><p></p>               </td>   </tr><tr><td>     <p>             Koch  Tecnologia Ltda-ME       </p><p></p>               </td>    <td>     <p>             03.435.892/0001-41       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número PRS0552010, nome: Infokoch, versão:  1.5, código MD-5: 6de2c6e8ad1dabda7b7a5dde5f64f0d8       </p><p></p>               </td>   </tr><tr><td>     <p>             Lexsis  Sistemas de Informática Ltda       </p><p></p>               </td>    <td>     <p>             07.277.518/0001-16       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número PRS0562010, nome: QUEOPS PDV, versão:  R 05, código MD-5: d9b022a962a8b47eca758517daf1c49e       </p><p></p>               </td>   </tr><tr><td>     <p>             Lojas  Colombo S/A       </p><p></p>               </td>    <td>     <p>             89.848.543/0001-77       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número PRS0332010, nome: Autocom, versão:  10.0, código MD-5: d4b7ab95c04129c040ad5a93c8cf65b5       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Altero Design Ind Com Ltda | 89.790.356/0001-80 | Laudo de Análise Funcional de PAF-ECF número PRS0542010, nome: Sisloja, versão: 1.0.1, código MD-5: d9c4ce5177fa4391a4852e3539a28aab |
+| Koch Tecnologia Ltda-ME | 03.435.892/0001-41 | Laudo de Análise Funcional de PAF-ECF número PRS0552010, nome: Infokoch, versão: 1.5, código MD-5: 6de2c6e8ad1dabda7b7a5dde5f64f0d8 |
+| Lexsis Sistemas de Informática Ltda | 07.277.518/0001-16 | Laudo de Análise Funcional de PAF-ECF número PRS0562010, nome: QUEOPS PDV, versão: R 05, código MD-5: d9b022a962a8b47eca758517daf1c49e |
+| Lojas Colombo S/A | 89.848.543/0001-77 | Laudo de Análise Funcional de PAF-ECF número PRS0332010, nome: Autocom, versão: 10.0, código MD-5: d4b7ab95c04129c040ad5a93c8cf65b5 |
 
 6\. Universidade Católica Dom Bosco - UDB
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Comsystem  Computadores e Sistema Ltda       </p><p></p>               </td>    <td>     <p>             37.556.958/0001-73       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número UDB0162010, nome: COMPAF, versão:  1.0.1.8, código MD-5: 2f7152cfcda6ab92da7739f40d3813b4       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Comsystem Computadores e Sistema Ltda | 37.556.958/0001-73 | Laudo de Análise Funcional de PAF-ECF número UDB0162010, nome: COMPAF, versão: 1.0.1.8, código MD-5: 2f7152cfcda6ab92da7739f40d3813b4 |
 
 7\. Universidade Potiguar - UNP
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             TEC-SOFT  Informática Ltda       </p><p></p>               </td>    <td>     <p>             35.643.899/0001-45       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número UNP0022010, nome: Posto On-Line,  versão: 1.7, código MD-5: cdf1aa06c4b6c0da0b84c471aa1eda41       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TEC-SOFT Informática Ltda | 35.643.899/0001-45 | Laudo de Análise Funcional de PAF-ECF número UNP0022010, nome: Posto On-Line, versão: 1.7, código MD-5: cdf1aa06c4b6c0da0b84c471aa1eda41 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

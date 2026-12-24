@@ -31,4 +31,8 @@ Maximiliano Salvadori Martinhão
 
 ANEXO I - RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Alto Santo</p></td>      <td rowspan="1" colspan="1"><p>44 (quarenta e quatro)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R07645</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Monsenhor Tabosa</p></td>      <td rowspan="1" colspan="1"><p>44 (quarenta e quatro)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R08323</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Redenção</p></td>      <td rowspan="1" colspan="1"><p>29 (vinte e nove)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R08342</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| CE | Alto Santo | 44 (quarenta e quatro) | Primário | SEQ-R07645 |
+| CE | Monsenhor Tabosa | 44 (quarenta e quatro) | Primário | SEQ-R08323 |
+| CE | Redenção | 29 (vinte e nove) | Primário | SEQ-R08342 |

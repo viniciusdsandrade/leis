@@ -27,18 +27,28 @@ I - Não constatado “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CS Comércio de Informática Ltda</p> <p>Rua Antonina, 478, Nossa Senhora Aparecida</p> <p>Francisco Beltrao/PR</p> <p>CEP: 85.501-680</p> </td> <td> <p>07.841.532/0001-09</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0142019</p> <p>Nome: CES_PDV</p> <p>Versão: 6.0</p> <p>Código MD5: 88582FCD38F9FB1348E302C04DA21771</p> <p>Data do término da análise: 27/08/2019</p> </td> </tr><tr><td> <p>Priori Tecnologia da Informação Ltda - EPP</p> <p>Rua Erwino Menegotti, 1320, Agua Verde</p> <p>Jaragua do Sul/SC</p> <p>CEP: 89.254-000</p> </td> <td> <p>06.028.222/0001-07</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0152019</p> <p>Nome: Priorize PDV</p> <p>Versão: 1.6.0</p> <p>Código MD5: 9C44DBCD30A065FF883D9C12D3DD88F5</p> <p>Data do término da análise: 04/09/2019</p> </td> </tr><tr><td> <p>Swfast Tecnologia em Software Ltda</p> <p>Rua Felipe Aché, 467, Jardim São Luiz</p> <p>Ribeirão Preto/SP</p> <p>CEP: 14.020-420</p> </td> <td> <p>14.732.712/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0172019</p> <p>Nome: SWFAST</p> <p>Versão: 35.9</p> <p>Código MD5: F2AB13C6E45E300ED7D386447E00ACB5</p> <p>Data do término da análise: 12/09/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CS Comércio de Informática Ltda<br>Rua Antonina, 478, Nossa Senhora Aparecida<br>Francisco Beltrao/PR<br>CEP: 85.501-680 | 07.841.532/0001-09 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0142019<br>Nome: CES\_PDV<br>Versão: 6.0<br>Código MD5: 88582FCD38F9FB1348E302C04DA21771<br>Data do término da análise: 27/08/2019 |
+| Priori Tecnologia da Informação Ltda - EPP<br>Rua Erwino Menegotti, 1320, Agua Verde<br>Jaragua do Sul/SC<br>CEP: 89.254-000 | 06.028.222/0001-07 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0152019<br>Nome: Priorize PDV<br>Versão: 1.6.0<br>Código MD5: 9C44DBCD30A065FF883D9C12D3DD88F5<br>Data do término da análise: 04/09/2019 |
+| Swfast Tecnologia em Software Ltda<br>Rua Felipe Aché, 467, Jardim São Luiz<br>Ribeirão Preto/SP<br>CEP: 14.020-420 | 14.732.712/0001-00 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0172019<br>Nome: SWFAST<br>Versão: 35.9<br>Código MD5: F2AB13C6E45E300ED7D386447E00ACB5<br>Data do término da análise: 12/09/2019 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Digisat Tecnologia Ltda</p> <p>Rua 29 de Julho, 274, Centro</p> <p>Concórdia /SC</p> <p>CEP: 89.700-041</p> </td> <td> <p>81.783.912/0001-89</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3292019</p> <p>Nome: Sistema Comercial Geraçao 6</p> <p>Versão: 2.0.0.0</p> <p>Código MD5: 20B146FCDB574786B680164AF0728F51</p> <p>Data do término da análise: 17/09/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Digisat Tecnologia Ltda<br>Rua 29 de Julho, 274, Centro<br>Concórdia /SC<br>CEP: 89.700-041 | 81.783.912/0001-89 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3292019<br>Nome: Sistema Comercial Geraçao 6<br>Versão: 2.0.0.0<br>Código MD5: 20B146FCDB574786B680164AF0728F51<br>Data do término da análise: 17/09/2019 |
 
 c) Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Atllas Comercio de Sistemas de Informação Ltda - ME</p> <p>Rua Gracia G Pereira Lima, Centro</p> <p>Capinzal/SC</p> <p>CEP: 89.665-000</p> </td> <td> <p>08.080.041/0001-47</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0062019</p> <p>Nome: SGIPDV</p> <p>Versão: 7.05</p> <p>Código MD5: 9362061392b5c8ec8a2c181269d6c195 Caixa</p> <p>Data do término da análise: 13/09/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Atllas Comercio de Sistemas de Informação Ltda - ME<br>Rua Gracia G Pereira Lima, Centro<br>Capinzal/SC<br>CEP: 89.665-000 | 08.080.041/0001-47 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0062019<br>Nome: SGIPDV<br>Versão: 7.05<br>Código MD5: 9362061392b5c8ec8a2c181269d6c195 Caixa<br>Data do término da análise: 13/09/2019 |
 
 d) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>NSC Ltda ME</p> <p>Rua Santa Julia, 111, Vila Santa Julia</p> <p>Mogi Guaçu/SP</p> <p>CEP: 13.844-001</p> </td> <td> <p>08.362.633/0001-51</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0142019</p> <p>Nome: CommerceMaster Light</p> <p>Versão: 11.0.0.1</p> <p>Código MD5: 8c6c4f37e38f099464ec03e8cb2cc86c CMFront</p> <p>Data do término da análise: 19/09/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NSC Ltda ME<br>Rua Santa Julia, 111, Vila Santa Julia<br>Mogi Guaçu/SP<br>CEP: 13.844-001 | 08.362.633/0001-51 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0142019<br>Nome: CommerceMaster Light<br>Versão: 11.0.0.1<br>Código MD5: 8c6c4f37e38f099464ec03e8cb2cc86c CMFront<br>Data do término da análise: 19/09/2019 |
 
 BRUNO PESSANHA NEGRIS

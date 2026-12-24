@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66270/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66270/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66270"
-sha256_texto: "bf81383ebce19adced2165dca7e0cdb3a15681d9c1aefb4cc4148b79545019b1"
+sha256_texto: "d86a7e1738152c66bad2d2f07ba05f619651dbab3c219b138c5c509fe906f1aa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 52, de 13 de julho de 2015
@@ -39,4 +39,9 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.500.301/0001-72</p>  		</td>  		<td>  			<p>BUTIÁ  			JOINVILLE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.500.301/0001-72</p>  		</td>  		<td>  			<p>CAVALO  			JOINVILLE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.500.301/0001-72</p>  		</td>  		<td>  			<p>JOINVILLE  			ERVAS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.565.765/0001-80</p>  		</td>  		<td>  			<p>BARTENIKE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.30.20</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.500.301/0001-72 | BUTIÁ JOINVILLE | De 671ml até 1000ml | 2208.90.00 | H |
+| 03.500.301/0001-72 | CAVALO JOINVILLE | De 671ml até 1000ml | 2208.90.00 | K |
+| 03.500.301/0001-72 | JOINVILLE ERVAS | De 671ml até 1000ml | 2208.90.00 | K |
+| 72.565.765/0001-80 | BARTENIKE | De 671ml até 1000ml | 2208.30.20 | P |

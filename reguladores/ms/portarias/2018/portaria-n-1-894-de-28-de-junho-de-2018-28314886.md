@@ -31,15 +31,27 @@ Considerando a solicitação do respectivo Estado, resolve:
 
 **Art. 1º** - Fica habilitado o número de leitos das Unidades de Terapia Intensiva Coronariana - UCO, dos hospitais a seguir relacionados:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS:</p><p>13.194</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2223538</p></td><td><p>Hospital Geral - Fundação Universidade de Caxias do Sul - Caxias do Sul/RS</p></td><td><p></p></td></tr><tr><td><p>26.08</p></td><td><p></p></td><td><p>02</p></td></tr></table>
+| Proposta SAIPS:<br>13.194 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2223538 | Hospital Geral - Fundação Universidade de Caxias do Sul - Caxias do Sul/RS |  |
+| 26.08 |  | 02 |
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 13.192</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2223546</p></td><td><p>Hospital Pompeia - Pio Sodalicio das Damas de Caridade de Caxias do Sul - Caxias do Sul/RS</p></td><td><p></p></td></tr><tr><td><p>26.08</p></td><td><p></p></td><td><p>02</p></td></tr></table>
+| Proposta SAIPS: 13.192 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2223546 | Hospital Pompeia - Pio Sodalicio das Damas de Caridade de Caxias do Sul - Caxias do Sul/RS |  |
+| 26.08 |  | 02 |
 
 **Art. 2º** - Fica alterado, o número de leitos da Unidade de Terapia Intensiva - UTI Tipo II, dos hospitais a seguir relacionados:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS:</p><p>13.194</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2223538</p></td><td><p>Hospital Geral - Fundação Universidade de Caxias do Sul - Caxias do Sul/RS</p></td><td><p></p></td></tr><tr><td><p>26.01</p></td><td><p></p></td><td><p>08</p></td></tr></table>
+| Proposta SAIPS:<br>13.194 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2223538 | Hospital Geral - Fundação Universidade de Caxias do Sul - Caxias do Sul/RS |  |
+| 26.01 |  | 08 |
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 13.192</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2223546</p></td><td><p>Hospital Pompeia - Pio Sodalicio das Damas de Caridade de Caxias do Sul - Caxias do Sul/RS</p></td><td><p></p></td></tr><tr><td><p>26.01</p></td><td><p></p></td><td><p>18</p></td></tr></table>
+| Proposta SAIPS: 13.192 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2223546 | Hospital Pompeia - Pio Sodalicio das Damas de Caridade de Caxias do Sul - Caxias do Sul/RS |  |
+| 26.01 |  | 18 |
 
 **Art. 3º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, título IX, terão suspensos os efeitos de seu cadastramento.
 
@@ -57,4 +69,8 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Proposta SAIPS</p></td><td><p>LEITOS UCO - NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>RS</p></td><td><p>CAXIAS DO SUL</p></td><td><p>Hospital Pompeia</p></td><td><p>2223546</p></td><td><p>Municipal</p></td><td><p>13.192</p></td><td><p>2</p></td><td><p>525.600,00</p></td></tr><tr><td></td><td></td><td><p>Hospital Geral</p></td><td><p>2223538</p></td><td><p>Municipal</p></td><td><p>13.194</p></td><td><p>2</p></td><td><p>525.600,00</p></td></tr><tr><td><p>TOTAL IMPACTO FINANCEIRO</p></td><td><p>4</p></td><td><p>1.051.200,00</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Proposta SAIPS | LEITOS UCO - NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | CAXIAS DO SUL | Hospital Pompeia | 2223546 | Municipal | 13.192 | 2 | 525.600,00 |
+|  |  | Hospital Geral | 2223538 | Municipal | 13.194 | 2 | 525.600,00 |
+| TOTAL IMPACTO FINANCEIRO | 4 | 1.051.200,00 |  |  |  |  |  |

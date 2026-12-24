@@ -39,7 +39,9 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Urgência 
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 1.489.200,00 (um milhão, quatrocentos e oitenta e nove mil e duzentos reais), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado de Roraima.
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>LEITOS NOVOS DE ENFERMARIA DE RETAGUARDA</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>140000</p></td><td><p>RR</p></td><td><p>BOA VISTA</p></td><td><p>HOSPITAL LOTTY IRIS</p></td><td><p>7521251</p></td><td><p>ESTADUAL</p></td><td><p>16</p></td><td><p>82.15 - ENFERMARIA CLÍNICA DE RETAGUARDA</p></td><td><p>1.489.200,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | LEITOS NOVOS DE ENFERMARIA DE RETAGUARDA | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 140000 | RR | BOA VISTA | HOSPITAL LOTTY IRIS | 7521251 | ESTADUAL | 16 | 82.15 - ENFERMARIA CLÍNICA DE RETAGUARDA | 1.489.200,00 |
 
 **Parágrafo único.** Os recursos financeiros estabelecidos referem-se à habilitação de 16 (dezesseis) leitos novos de enfermaria clínica de retaguarda, disponíveis ao SUS, do Hospital Lotty Iris, CNES 7521251, localizado no Município de Boa Vista (RR), previstos na Etapa I do Plano de Ação da Rede de Atenção às Urgências do Estado de Roraima e Municípios aprovado pela Portaria nº 2.859/GM/MS, de 17 de dezembro de 2012.
 

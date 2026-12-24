@@ -37,7 +37,10 @@ O Anexo Único do Convênio ICMS 87/02 , de 28 de junho de 2002, fica acrescido 
 
 "
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Fármacos     </p>    </td>    <td>               <p>      NBM/SH-NCM Fármacos     </p>    </td>    <td>               <p>      Medicamentos     </p>    </td>    <td>               <p>      NBM/SH-NCM Medicamentos     </p>    </td>   </tr><tr><td>               <p>      120     </p>    </td>    <td>               <p>      Micofenolato Sódico     </p>    </td>    <td>               <p>      2941.90.99     </p>    </td>    <td>               <p>      Micofenolato Sódico 180 mg - por comprimido     </p>     <p>      Micofenolato Sódico 360 mg - por comprimido     </p>              </td>    <td>               <p>      3003.20.99/     </p>     <p>      3004.20.99     </p>              </td>   </tr><tr><td>               <p>      121     </p>    </td>    <td>               <p>      Everolimo     </p>    </td>    <td>               <p>      2934.99.99     </p>    </td>    <td>               <p>      Everolimo 1 mg - por comprimido     </p>     <p>      Everolimo 0,5 mg - por comprimido     </p>     <p>      Everolimo 0,75 mg - por comprimido     </p>     <p>      Everolimo 0,1 mg - por comprimido dispersível     </p>     <p>      Everolimo 0,25 mg - por comprimido dispersível     </p>    </td>    <td>               <p>      3003.20.29/     </p>     <p>      3004.20.29     </p>              </td>   </tr></table>
+| Item | Fármacos | NBM/SH-NCM Fármacos | Medicamentos | NBM/SH-NCM Medicamentos |
+| --- | --- | --- | --- | --- |
+| 120 | Micofenolato Sódico | 2941.90.99 | Micofenolato Sódico 180 mg - por comprimido<br>Micofenolato Sódico 360 mg - por comprimido | 3003.20.99/<br>3004.20.99 |
+| 121 | Everolimo | 2934.99.99 | Everolimo 1 mg - por comprimido<br>Everolimo 0,5 mg - por comprimido<br>Everolimo 0,75 mg - por comprimido<br>Everolimo 0,1 mg - por comprimido dispersível<br>Everolimo 0,25 mg - por comprimido dispersível | 3003.20.29/<br>3004.20.29 |
 
 ".
 

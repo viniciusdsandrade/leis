@@ -33,7 +33,8 @@ I - o item 3 ao campo referente ao Estado do Rio de Janeiro:
 
 ''RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA: PROMEAL INDÚSTRIA DE ALIMENTOS LTDA</p><p>CNPJ: 33.613.727/0001-01</p><p>IE: 11.47339.3</p><p>END: AVENIDA NOSSA SENHORA DE COPACABANA, Nº 330, SALA 608 - COPACABANA, RIO DE JANEIRO - RJ</p><p>CEP: 22.020-0001</p></td>     </tr>    </tbody>   </table>
+| 3. | EMPRESA: PROMEAL INDÚSTRIA DE ALIMENTOS LTDA<br>CNPJ: 33.613.727/0001-01<br>IE: 11.47339.3<br>END: AVENIDA NOSSA SENHORA DE COPACABANA, Nº 330, SALA 608 - COPACABANA, RIO DE JANEIRO - RJ<br>CEP: 22.020-0001 |
+| --- | --- |
 
 ";
 
@@ -41,7 +42,8 @@ II - o item 27 ao campo referente ao Estado de São Paulo:
 
 ''SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>26.</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA: AVIBRAS AEROCOCO INDÚSTRIA AEROESPACIAL LTDA</p><p>CNPJ: 62.990.385/0001-39</p><p>IE: 392.594.252.110</p><p>END: Rodovia TAMOIOS, KM 14, ESTRADA VARADOURO, 1200, ZONA RURAL DE JACAREÍ, JACAREÍ - SP</p><p>CEP: 12.315-020</p></td>     </tr>    </tbody>   </table>
+| 26. | EMPRESA: AVIBRAS AEROCOCO INDÚSTRIA AEROESPACIAL LTDA<br>CNPJ: 62.990.385/0001-39<br>IE: 392.594.252.110<br>END: Rodovia TAMOIOS, KM 14, ESTRADA VARADOURO, 1200, ZONA RURAL DE JACAREÍ, JACAREÍ - SP<br>CEP: 12.315-020 |
+| --- | --- |
 
 ''.
 

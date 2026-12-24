@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48316/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48316/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48316"
-sha256_texto: "2868ed6d3a1e02a99c6c2115a10d34b6b489c93937852f054b875362d2a0d550"
+sha256_texto: "09b7d8c193b01d8c792b53a110a31fceffa83a5903b072be3ac5988b6b8b29cf"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF08 nº 137, de 3 de dezembro de 2013
@@ -33,4 +33,7 @@ MARCELO BARRETO DE ARAUJO
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Número do Processo </p>    </td>    <td>    <p>Numero Familia </p>    </td>    <td>    <p>CNPJ básico do contribuinte </p>    </td>   </tr>   <tr>    <td>    <p>13855.901651/2013-32 </p>    </td>    <td>    <p>24708.38060.181109.1.3.03-6003 </p>    </td>    <td>    <p>44.346.583 </p>    </td>   </tr>   <tr>    <td>    <p>13855.901650/2013-98 </p>    </td>    <td>    <p>33556.87418.181109.1.3.02-0978 </p>    </td>    <td>    <p>44.346.583 </p>    </td>   </tr>  </table>
+| Número do Processo | Numero Familia | CNPJ básico do contribuinte |
+| --- | --- | --- |
+| 13855.901651/2013-32 | 24708.38060.181109.1.3.03-6003 | 44.346.583 |
+| 13855.901650/2013-98 | 33556.87418.181109.1.3.02-0978 | 44.346.583 |

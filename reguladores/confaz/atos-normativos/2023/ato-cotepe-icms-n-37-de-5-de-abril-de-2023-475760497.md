@@ -31,4 +31,6 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF CREDENCIADORA</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>UF DO DOMICÍLIO FISCAL DA EMPRESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>VALID SOLUÇÕES E SERVIÇOS DE SEGURANÇA EM MEIOS DE PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>33.113.309/0001-47</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF CREDENCIADORA | RAZÃO SOCIAL | CNPJ | UF DO DOMICÍLIO FISCAL DA EMPRESA |
+| --- | --- | --- | --- | --- |
+| 1 | CE | VALID SOLUÇÕES E SERVIÇOS DE SEGURANÇA EM MEIOS DE PAGAMENTO | 33.113.309/0001-47 | SP |

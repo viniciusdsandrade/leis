@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51285/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51285/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51285"
-sha256_texto: "59583e2738def8929641d203bce42147890a4f264141e23c369fb97712ce1566"
+sha256_texto: "4fec10509c67f15f6d2a1fd55a7ba2975f32987df9a75b9fcb4f5e966d942e5b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 38, de 26 de março de 2014
@@ -33,4 +33,8 @@ INGRID FRANKLIN ARAUJO
 
 ## ANEXO
 
-<table>   <tr>    <td colspan="5">    <p>Processo n °10074.722766/2013-61 </p>    </td>   </tr>   <tr>    <td>    <p>N° NO CNPJ</p>    </td>    <td>    <p>CONTRATANTE</p>    </td>    <td>    <p>ÁREA DE CONCESSÃO (ANP)</p>    </td>    <td>    <p>N° DO CONTRATO</p>    </td>    <td>    <p>TERMO FINAL</p>    </td>   </tr>   <tr>    <td>    <p>14.592.680/0001-94</p>    </td>    <td>    <p>Petróleo Brasileiro S.A.</p>    </td>    <td>    <p>Áreas em que a PETROBRÁS seja concessionária para exploração ou    produção de petróleo e gás natural, nos termos da Lei n° 9.478/97.</p>    </td>    <td>    <p>AFRETAMENTO N° 2050.0082275.13.2</p>    <p>SERVICOS N°2050.0069763.11.2 </p>    </td>    <td>    <p>31/12/2020</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">Processo n °10074.722766/2013-61</td></tr>
+<tr><td>N° NO CNPJ</td><td>CONTRATANTE</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>N° DO CONTRATO</td><td>TERMO FINAL</td></tr>
+<tr><td>14.592.680/0001-94</td><td>Petróleo Brasileiro S.A.</td><td>Áreas em que a PETROBRÁS seja concessionária para exploração ou produção de petróleo e gás natural, nos termos da Lei n° 9.478/97.</td><td>AFRETAMENTO N° 2050.0082275.13.2<br>SERVICOS N°2050.0069763.11.2</td><td>31/12/2020</td></tr>
+</table>

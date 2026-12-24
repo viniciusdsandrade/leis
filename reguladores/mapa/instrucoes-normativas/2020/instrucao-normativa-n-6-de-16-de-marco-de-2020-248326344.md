@@ -27,4 +27,152 @@ JOSE GUILHERME TOLLSTADIUS LEAL
 
 ## ANEXO XIV — Origem: Estados Unidos da América
 
-<table><tr></tr><tr><td><p>Nome Científico da Cultura</p></td><td><p>Nome Científico da Praga</p></td><td><p>Exigências</p></td></tr><tr><td><p><em>Abelmoschus esculentus</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Ageratum houstonianum = Ageratum mexicanum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Allium fistulosum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Allium porrum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Allium schoenoprasum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Alstroemeria sp.</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Alyssum saxatile</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Anethum graveolens</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Anthurium andreanum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Antirrhinum majus</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Apium graveolens</em></p></td><td><p><em>Strawberry latent ringspot virus</em></p></td><td><p>DA7 ou DA15</p></td></tr><tr><td><p><em>Asparagus officinalis</em></p></td><td><p><em>Asparagus virus 2</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Fusarium oxysporum f.sp. asparagi</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Asparagus sprengeri</em></p></td><td><p><em>Asparagus virus 2</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Fusarium oxysporum f.sp. asparagi</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Barbarea verna</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Begonia semperflorens</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Begonia tuberosa = Begonia x tuberhybrida</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Bellis perennis</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Beta vulgaris</em></p></td><td><p><em>Arabis mosaic virus</em></p></td><td><p>DA7 ou DA15</p></td></tr><tr><td></td><td><p><em>Ditylenchus dipsaci</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Peronospora farinosa</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Beta vulgaris var. cicla</em></p></td><td><p><em>Arabis mosaic virus</em></p></td><td><p>DA7 ou DA15</p></td></tr><tr><td></td><td><p><em>Ditylenchus dipsaci</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Brassica campestris var. pekinensis</em></p></td><td><p><em>Colletotrichum higginsianum</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Brassica juncea</em></p></td><td><p><em>Colletotrichum higginsianum</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Brassica oleracea var. acephala</em></p></td><td><p><em>Colletotrichum higginsianum</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Brassica oleracea var. botrytis</em></p></td><td><p><em>Colletotrichum higginsianum</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Brassica oleracea var. capitata</em></p></td><td><p><em>Colletotrichum higginsianum</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Brassica oleracea var. gongylodes</em></p></td><td><p><em>Colletotrichum higginsianum</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Brassica oleracea var. italica</em></p></td><td><p><em>Colletotrichum higginsianum</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Brassica rapa</em></p></td><td><p><em>Colletotrichum higginsianum</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Browallia speciosa</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Calendula officinalis</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Callistephus chinensis</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Capsicum frutescens</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Carum carvi</em></p></td><td><p><em>Mycocentrospora acerina</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Catharanthus roseus</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Celosia argentea = Celosia cristata = Celosia plumosa</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Chrysanthemum carinatum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Cichorium endivia</em></p></td><td><p><em>Pectobacterium rhapontici</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Cichorium intybus</em></p></td><td><p><em>Pectobacterium rhapontici</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Cineraria maritima</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Citrullus lanatus</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Plectranthus scutellarioides = Coleus blumei = Solenostemon escutellariodes = Coleus hybridus</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Consolida ambigua</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Coriandrum sativum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Cosmos bipinnatus</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Cucumis melo</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Cucumis sativus</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Cucurbita maxima</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Cucurbita maxima x C.moschata</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Cucurbita moschata</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Cucurbita pepo</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Cyclamen persicum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Cynara scolymus</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Cynodon dactylon</em></p></td><td><p><em>Balansia oryzae-sativae</em></p></td><td><p>DA5 ou DA7 ou DA15</p></td></tr><tr><td></td><td><p><em>Xanthomonas oryzae pv. oryzae</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Dahlia pinnata = Dahlia variabilis</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Dahlia spp.</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Daucus carota</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Delphinium elatum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Dianthus barbatus</em></p></td><td><p><em>Pectobacterium rhapontici</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Rhodococcus fascians</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Dianthus caryophyllus</em></p></td><td><p><em>Pectobacterium rhapontici</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Rhodococcus fascians</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Dianthus chinensis</em></p></td><td><p><em>Pectobacterium rhapontici</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Rhodococcus fascians</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Eruca sativa</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Eschscholzia californica</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Eustoma grandiflorum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Foeniculum vulgare</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Gazania rigens = Gazania splendens</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Glycine max</em></p></td><td><p><em>Arabis mosaic virus</em></p></td><td><p>DA7 ou DA15</p></td></tr><tr><td></td><td><p><em>Botrytis fabae</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Peanut stunt virus</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Tomato ringspot virus</em></p></td><td><p>DA15</p></td></tr><tr><td></td><td><p><em>Verticillium nigrescens</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Godetia grandiflora = Godetia amoena = Clarkia amoena</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Gomphrena globosa</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Gossypium spp.</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Helianthus annuus</em></p></td><td><p><em>Pseudomonas syringae pv. aptata</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Pseudomonas syringae pv. tagetis</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Sitophilus granarius</em></p></td><td><p>DA1 ou DA2</p></td></tr><tr><td></td><td><p><em>Smicronyx fulvus</em></p></td><td><p>DA1 ou DA2</p></td></tr><tr><td></td><td><p><em>Smicronyx sordidus</em></p></td><td><p>DA1 ou DA2</p></td></tr><tr><td><p><em>Helichrysum bracteatum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Hypoestes phyllostachya</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Hypoestes sanguinolenta</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Impatiens balsamina</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Impatiens hawkeri</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Impatiens walleriana</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Lactuca sativa</em></p></td><td><p><em>Arabis mosaic virus</em></p></td><td><p>DA7 ou DA15</p></td></tr><tr><td><p><em>Lavandula angustifolia</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Lens esculenta</em></p></td><td><p><em>Botrytis fabae</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Peronospora viciae</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Lepidium sativum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Limonium sinuatum</em></p></td><td><p><em>Cercospora insulana</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Lobelia erinus</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Lobularia maritima = Alysson maritimum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Lolium perenne</em></p></td><td><p><em>Gloeotinia granigena</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Urocystis agropyri</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Matthiola longipetala</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Mentha piperita</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Nasturtium officinale</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Ocimum basilicum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Origanum majorana</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Origanum vulgare</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Oryza sativa</em></p></td><td><p><em>Balansia oryzae-sativae</em></p></td><td><p>DA5 ou DA7 ou DA15</p></td></tr><tr><td></td><td><p><em>Burkholderia glumae</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Latheticus oryzae</em></p></td><td><p>DA1 ou DA2</p></td></tr><tr><td></td><td><p><em>Sitophilus granarius</em></p></td><td><p>DA1 ou DA2</p></td></tr><tr><td></td><td><p><em>Trogoderma variabile</em></p></td><td><p>DA1 ou DA2</p></td></tr><tr><td></td><td><p><em>Xanthomonas oryzae pv. oryzae</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Papaver nudicaule</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Pelargonium hortorum</em></p></td><td><p><em>Rhodococcus fascians</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Tomato ringspot virus</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Petroselinum crispum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Petunia x atkinsiana = Petunia x hybrida</em></p></td><td><p><em>Asparagus virus 2</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Rhodococcus fascians</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Phlox drummondii</em></p></td><td><p><em>Ditylenchus dipsaci</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Pinus taeda</em></p></td><td><p><em>Gibberella circinata</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Leptographium procerum</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Portulaca grandiflora</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Primula acaulis = Primula vulgaris</em></p></td><td><p><em>Pseudomonas syringae pv. primulae</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Primula elatior</em></p></td><td><p><em>Pseudomonas syringae pv. primulae</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Raphanus sativus = Raphanus acanthiformis</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Rudbeckia sp.</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Salvia farinacea</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Salvia splendens</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Solanum melongena</em></p></td><td><p><em>Pepino mosaic virus</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Spinacea oleracea</em></p></td><td><p><em>Cladosporium variabile</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Peronospora farinosa</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td></td><td><p><em>Spinach latent ilarvirus</em></p></td><td><p>DA7 ou DA15</p></td></tr><tr><td><p><em>Tagetes erecta</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Tagetes patula</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Tetragonia tetragonoides</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Thymus vulgaris</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Torenia fournieri</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Verbascum hybridum</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Verbena hybrida</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Viola cornuta</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Viola hybrida</em></p></td><td><p><em>Mycocentrospora acerina</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Viola tricolor</em></p></td><td><p><em>Mycocentrospora acerina</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Viola wittrockiana</em></p></td><td><p><em>Mycocentrospora acerina</em></p></td><td><p>DA5 ou DA15</p></td></tr><tr><td><p><em>Zamia furfuracea</em></p></td><td></td><td><p>DA não requerida</p></td></tr><tr><td><p><em>Zinnia elegans</em></p></td><td></td><td><p>DA não requerida</p></td></tr></table>
+| Nome Científico da Cultura | Nome Científico da Praga | Exigências |
+| --- | --- | --- |
+| *Abelmoschus esculentus* |  | DA não requerida |
+| *Ageratum houstonianum = Ageratum mexicanum* |  | DA não requerida |
+| *Allium fistulosum* |  | DA não requerida |
+| *Allium porrum* |  | DA não requerida |
+| *Allium schoenoprasum* |  | DA não requerida |
+| *Alstroemeria sp.* |  | DA não requerida |
+| *Alyssum saxatile* |  | DA não requerida |
+| *Anethum graveolens* |  | DA não requerida |
+| *Anthurium andreanum* |  | DA não requerida |
+| *Antirrhinum majus* |  | DA não requerida |
+| *Apium graveolens* | *Strawberry latent ringspot virus* | DA7 ou DA15 |
+| *Asparagus officinalis* | *Asparagus virus 2* | DA5 ou DA15 |
+|  | *Fusarium oxysporum f.sp. asparagi* | DA5 ou DA15 |
+| *Asparagus sprengeri* | *Asparagus virus 2* | DA5 ou DA15 |
+|  | *Fusarium oxysporum f.sp. asparagi* | DA5 ou DA15 |
+| *Barbarea verna* |  | DA não requerida |
+| *Begonia semperflorens* |  | DA não requerida |
+| *Begonia tuberosa = Begonia x tuberhybrida* |  | DA não requerida |
+| *Bellis perennis* |  | DA não requerida |
+| *Beta vulgaris* | *Arabis mosaic virus* | DA7 ou DA15 |
+|  | *Ditylenchus dipsaci* | DA5 ou DA15 |
+|  | *Peronospora farinosa* | DA5 ou DA15 |
+| *Beta vulgaris var. cicla* | *Arabis mosaic virus* | DA7 ou DA15 |
+|  | *Ditylenchus dipsaci* | DA5 ou DA15 |
+| *Brassica campestris var. pekinensis* | *Colletotrichum higginsianum* | DA5 ou DA15 |
+| *Brassica juncea* | *Colletotrichum higginsianum* | DA5 ou DA15 |
+| *Brassica oleracea var. acephala* | *Colletotrichum higginsianum* | DA5 ou DA15 |
+| *Brassica oleracea var. botrytis* | *Colletotrichum higginsianum* | DA5 ou DA15 |
+| *Brassica oleracea var. capitata* | *Colletotrichum higginsianum* | DA5 ou DA15 |
+| *Brassica oleracea var. gongylodes* | *Colletotrichum higginsianum* | DA5 ou DA15 |
+| *Brassica oleracea var. italica* | *Colletotrichum higginsianum* | DA5 ou DA15 |
+| *Brassica rapa* | *Colletotrichum higginsianum* | DA5 ou DA15 |
+| *Browallia speciosa* |  | DA não requerida |
+| *Calendula officinalis* |  | DA não requerida |
+| *Callistephus chinensis* |  | DA não requerida |
+| *Capsicum frutescens* |  | DA não requerida |
+| *Carum carvi* | *Mycocentrospora acerina* | DA5 ou DA15 |
+| *Catharanthus roseus* |  | DA não requerida |
+| *Celosia argentea = Celosia cristata = Celosia plumosa* |  | DA não requerida |
+| *Chrysanthemum carinatum* |  | DA não requerida |
+| *Cichorium endivia* | *Pectobacterium rhapontici* | DA5 ou DA15 |
+| *Cichorium intybus* | *Pectobacterium rhapontici* | DA5 ou DA15 |
+| *Cineraria maritima* |  | DA não requerida |
+| *Citrullus lanatus* |  | DA não requerida |
+| *Plectranthus scutellarioides = Coleus blumei = Solenostemon escutellariodes = Coleus hybridus* |  | DA não requerida |
+| *Consolida ambigua* |  | DA não requerida |
+| *Coriandrum sativum* |  | DA não requerida |
+| *Cosmos bipinnatus* |  | DA não requerida |
+| *Cucumis melo* |  | DA não requerida |
+| *Cucumis sativus* |  | DA não requerida |
+| *Cucurbita maxima* |  | DA não requerida |
+| *Cucurbita maxima x C.moschata* |  | DA não requerida |
+| *Cucurbita moschata* |  | DA não requerida |
+| *Cucurbita pepo* |  | DA não requerida |
+| *Cyclamen persicum* |  | DA não requerida |
+| *Cynara scolymus* |  | DA não requerida |
+| *Cynodon dactylon* | *Balansia oryzae-sativae* | DA5 ou DA7 ou DA15 |
+|  | *Xanthomonas oryzae pv. oryzae* | DA5 ou DA15 |
+| *Dahlia pinnata = Dahlia variabilis* |  | DA não requerida |
+| *Dahlia spp.* |  | DA não requerida |
+| *Daucus carota* |  | DA não requerida |
+| *Delphinium elatum* |  | DA não requerida |
+| *Dianthus barbatus* | *Pectobacterium rhapontici* | DA5 ou DA15 |
+|  | *Rhodococcus fascians* | DA5 ou DA15 |
+| *Dianthus caryophyllus* | *Pectobacterium rhapontici* | DA5 ou DA15 |
+|  | *Rhodococcus fascians* | DA5 ou DA15 |
+| *Dianthus chinensis* | *Pectobacterium rhapontici* | DA5 ou DA15 |
+|  | *Rhodococcus fascians* | DA5 ou DA15 |
+| *Eruca sativa* |  | DA não requerida |
+| *Eschscholzia californica* |  | DA não requerida |
+| *Eustoma grandiflorum* |  | DA não requerida |
+| *Foeniculum vulgare* |  | DA não requerida |
+| *Gazania rigens = Gazania splendens* |  | DA não requerida |
+| *Glycine max* | *Arabis mosaic virus* | DA7 ou DA15 |
+|  | *Botrytis fabae* | DA5 ou DA15 |
+|  | *Peanut stunt virus* | DA5 ou DA15 |
+|  | *Tomato ringspot virus* | DA15 |
+|  | *Verticillium nigrescens* | DA5 ou DA15 |
+| *Godetia grandiflora = Godetia amoena = Clarkia amoena* |  | DA não requerida |
+| *Gomphrena globosa* |  | DA não requerida |
+| *Gossypium spp.* |  | DA não requerida |
+| *Helianthus annuus* | *Pseudomonas syringae pv. aptata* | DA5 ou DA15 |
+|  | *Pseudomonas syringae pv. tagetis* | DA5 ou DA15 |
+|  | *Sitophilus granarius* | DA1 ou DA2 |
+|  | *Smicronyx fulvus* | DA1 ou DA2 |
+|  | *Smicronyx sordidus* | DA1 ou DA2 |
+| *Helichrysum bracteatum* |  | DA não requerida |
+| *Hypoestes phyllostachya* |  | DA não requerida |
+| *Hypoestes sanguinolenta* |  | DA não requerida |
+| *Impatiens balsamina* |  | DA não requerida |
+| *Impatiens hawkeri* |  | DA não requerida |
+| *Impatiens walleriana* |  | DA não requerida |
+| *Lactuca sativa* | *Arabis mosaic virus* | DA7 ou DA15 |
+| *Lavandula angustifolia* |  | DA não requerida |
+| *Lens esculenta* | *Botrytis fabae* | DA5 ou DA15 |
+|  | *Peronospora viciae* | DA5 ou DA15 |
+| *Lepidium sativum* |  | DA não requerida |
+| *Limonium sinuatum* | *Cercospora insulana* | DA5 ou DA15 |
+| *Lobelia erinus* |  | DA não requerida |
+| *Lobularia maritima = Alysson maritimum* |  | DA não requerida |
+| *Lolium perenne* | *Gloeotinia granigena* | DA5 ou DA15 |
+|  | *Urocystis agropyri* | DA5 ou DA15 |
+| *Matthiola longipetala* |  | DA não requerida |
+| *Mentha piperita* |  | DA não requerida |
+| *Nasturtium officinale* |  | DA não requerida |
+| *Ocimum basilicum* |  | DA não requerida |
+| *Origanum majorana* |  | DA não requerida |
+| *Origanum vulgare* |  | DA não requerida |
+| *Oryza sativa* | *Balansia oryzae-sativae* | DA5 ou DA7 ou DA15 |
+|  | *Burkholderia glumae* | DA5 ou DA15 |
+|  | *Latheticus oryzae* | DA1 ou DA2 |
+|  | *Sitophilus granarius* | DA1 ou DA2 |
+|  | *Trogoderma variabile* | DA1 ou DA2 |
+|  | *Xanthomonas oryzae pv. oryzae* | DA5 ou DA15 |
+| *Papaver nudicaule* |  | DA não requerida |
+| *Pelargonium hortorum* | *Rhodococcus fascians* | DA5 ou DA15 |
+|  | *Tomato ringspot virus* | DA5 ou DA15 |
+| *Petroselinum crispum* |  | DA não requerida |
+| *Petunia x atkinsiana = Petunia x hybrida* | *Asparagus virus 2* | DA5 ou DA15 |
+|  | *Rhodococcus fascians* | DA5 ou DA15 |
+| *Phlox drummondii* | *Ditylenchus dipsaci* | DA5 ou DA15 |
+| *Pinus taeda* | *Gibberella circinata* | DA5 ou DA15 |
+|  | *Leptographium procerum* | DA5 ou DA15 |
+| *Portulaca grandiflora* |  | DA não requerida |
+| *Primula acaulis = Primula vulgaris* | *Pseudomonas syringae pv. primulae* | DA5 ou DA15 |
+| *Primula elatior* | *Pseudomonas syringae pv. primulae* | DA5 ou DA15 |
+| *Raphanus sativus = Raphanus acanthiformis* |  | DA não requerida |
+| *Rudbeckia sp.* |  | DA não requerida |
+| *Salvia farinacea* |  | DA não requerida |
+| *Salvia splendens* |  | DA não requerida |
+| *Solanum melongena* | *Pepino mosaic virus* | DA5 ou DA15 |
+| *Spinacea oleracea* | *Cladosporium variabile* | DA5 ou DA15 |
+|  | *Peronospora farinosa* | DA5 ou DA15 |
+|  | *Spinach latent ilarvirus* | DA7 ou DA15 |
+| *Tagetes erecta* |  | DA não requerida |
+| *Tagetes patula* |  | DA não requerida |
+| *Tetragonia tetragonoides* |  | DA não requerida |
+| *Thymus vulgaris* |  | DA não requerida |
+| *Torenia fournieri* |  | DA não requerida |
+| *Verbascum hybridum* |  | DA não requerida |
+| *Verbena hybrida* |  | DA não requerida |
+| *Viola cornuta* |  | DA não requerida |
+| *Viola hybrida* | *Mycocentrospora acerina* | DA5 ou DA15 |
+| *Viola tricolor* | *Mycocentrospora acerina* | DA5 ou DA15 |
+| *Viola wittrockiana* | *Mycocentrospora acerina* | DA5 ou DA15 |
+| *Zamia furfuracea* |  | DA não requerida |
+| *Zinnia elegans* |  | DA não requerida |

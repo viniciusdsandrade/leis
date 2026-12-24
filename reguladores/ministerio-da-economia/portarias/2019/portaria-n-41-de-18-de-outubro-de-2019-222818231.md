@@ -25,7 +25,11 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "CXXXVI - Portaria nº 547 da Secretaria Especial de Comércio Exterior e Assuntos Internacionais, de 31 de agosto de 2019, publicada no D.O.U. de 31 de agosto de 2019 e Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior nº 01, de 17 de outubro de 2019, publicada no D.O.U. de 18 de outubro de 2019 em edição extra:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2207.10.10</p></td><td><p>Com um teor de água igual ou inferior a 1% vol. (Álcool Etílico)</p></td><td><p>0 %</p></td><td><p>200.000.000 litros</p></td><td><p>31/08/2019 a 29/02/2020</p></td></tr><tr><td></td><td></td><td></td><td><p>275.000.000 litros</p></td><td><p>01/03/2020 a 31/05/2020</p></td></tr><tr><td><p>2207.20.11</p></td><td><p>Com um teor de água igual ou inferior a 1% vol. (Álcool Etílico)</p></td><td></td><td><p>275.000.000 litros</p></td><td><p>01/06/2020 a 30/08/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2207.10.10 | Com um teor de água igual ou inferior a 1% vol. (Álcool Etílico) | 0 % | 200.000.000 litros | 31/08/2019 a 29/02/2020 |
+|  |  |  | 275.000.000 litros | 01/03/2020 a 31/05/2020 |
+| 2207.20.11 | Com um teor de água igual ou inferior a 1% vol. (Álcool Etílico) |  | 275.000.000 litros | 01/06/2020 a 30/08/2020 |
 
 ................................................
 

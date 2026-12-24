@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50508/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50508/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50508"
-sha256_texto: "84b39416693b489096b8d1d7e25b54042ab1ce5e67d6afa2ad79a88a72f9e0e9"
+sha256_texto: "85594c90c283a9ed496a42a7125e5a1e1af44ccfab25f9e1734e19ddef539d20"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 2, de 6 de março de 2014
@@ -43,4 +43,5 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação do CNPJ da pessoa jurídica excluída
 
-<table>   <tr>    <td>    <p>01.780.918/0001-63 </p>    </td>    <td>    <p>SOLON A O SILVEIRA-ME </p>    </td>   </tr>  </table>
+| 01.780.918/0001-63 | SOLON A O SILVEIRA-ME |
+| --- | --- |

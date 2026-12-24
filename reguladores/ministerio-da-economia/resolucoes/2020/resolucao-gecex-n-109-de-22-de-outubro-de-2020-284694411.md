@@ -23,15 +23,30 @@ O COMITÊ EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam excluídas do Anexo I da Resolução nº 102, de 2018, da Câmara de Comércio Exterior, as seguintes autopeças, incluídas pelos respectivos atos legais indicados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Ato Legal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8409.99.99</p></td>      <td rowspan="1" colspan="1"><p>010</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8481.20.90</p></td>      <td rowspan="1" colspan="1"><p>042</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8523.52.10</p></td>      <td rowspan="1" colspan="1"><p>008</p></td>      <td rowspan="1" colspan="1"><p>Resolução GECEX nº 81/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8523.52.10</p></td>      <td rowspan="1" colspan="1"><p>009</p></td>      <td rowspan="1" colspan="1"><p>Resolução GECEX nº 81/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708.40.90</p></td>      <td rowspan="1" colspan="1"><p>021</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708.40.90</p></td>      <td rowspan="1" colspan="1"><p>022</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9029.90.10</p></td>      <td rowspan="1" colspan="1"><p>011</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102/2018</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Ato Legal |
+| --- | --- | --- |
+| 8409.99.99 | 010 | Resolução CAMEX nº 102/2018 |
+| 8481.20.90 | 042 | Resolução CAMEX nº 102/2018 |
+| 8523.52.10 | 008 | Resolução GECEX nº 81/2020 |
+| 8523.52.10 | 009 | Resolução GECEX nº 81/2020 |
+| 8708.40.90 | 021 | Resolução CAMEX nº 102/2018 |
+| 8708.40.90 | 022 | Resolução CAMEX nº 102/2018 |
+| 9029.90.10 | 011 | Resolução CAMEX nº 102/2018 |
 
 **Art. 2º** Ficam excluídas do Anexo II da Resolução nº 102, de 2018, da Câmara de Comércio Exterior, as seguintes autopeças, incluídas pelos respectivos atos legais indicados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Ato Legal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8412.21.90</p></td>      <td rowspan="1" colspan="1"><p>049</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8412.21.90</p></td>      <td rowspan="1" colspan="1"><p>051</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8412.21.90</p></td>      <td rowspan="1" colspan="1"><p>064</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102/2018</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Ato Legal |
+| --- | --- | --- |
+| 8412.21.90 | 049 | Resolução CAMEX nº 102/2018 |
+| 8412.21.90 | 051 | Resolução CAMEX nº 102/2018 |
+| 8412.21.90 | 064 | Resolução CAMEX nº 102/2018 |
 
 **Art. 3º** Fica incluídos, no Anexo II do respectivo ato legal indicado, os Ex-tarifários:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Ato Legal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8523.52.10</p></td>      <td rowspan="1" colspan="1"><p>010</p></td>      <td rowspan="1" colspan="1"><p>Transponder de comunicação por radiofrequência entre 100 e 150 KHz (RF-ID) de acionamento por aproximação para identificação de chave veicular, envolto em encapsulamento plástico.</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8523.52.10</p></td>      <td rowspan="1" colspan="1"><p>011</p></td>      <td rowspan="1" colspan="1"><p>Transponder de comunicação por radiofrequência entre 100 e 150 KHz (RF-ID), de acionamento por aproximação para identificação de chave veicular, envolto em encapsulamento vítreo.</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102/2018</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Descrição | Ato Legal |
+| --- | --- | --- | --- |
+| 8523.52.10 | 010 | Transponder de comunicação por radiofrequência entre 100 e 150 KHz (RF-ID) de acionamento por aproximação para identificação de chave veicular, envolto em encapsulamento plástico. | Resolução CAMEX nº 102/2018 |
+| 8523.52.10 | 011 | Transponder de comunicação por radiofrequência entre 100 e 150 KHz (RF-ID), de acionamento por aproximação para identificação de chave veicular, envolto em encapsulamento vítreo. | Resolução CAMEX nº 102/2018 |
 
 **Art. 4º** Esta Resolução entrará em vigor a partir de 1º de novembro de 2020.
 

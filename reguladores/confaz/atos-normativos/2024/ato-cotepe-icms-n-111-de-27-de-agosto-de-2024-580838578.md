@@ -31,7 +31,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Esp�
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>MERCON BRASIL COMÉRCIO DE CAFÉ LTDA</p></td>      <td rowspan="1" colspan="1"><p>16.921.431/0004-73</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 46 | MERCON BRASIL COMÉRCIO DE CAFÉ LTDA | 16.921.431/0004-73 |
 
 ".
 

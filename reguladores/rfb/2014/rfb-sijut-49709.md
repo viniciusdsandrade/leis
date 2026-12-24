@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49709/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49709/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49709"
-sha256_texto: "cf5352cf77386adc6b5c0db5aad97c41a7842167b05ae0b1db3e5d49c298b42e"
+sha256_texto: "22d6e10dd71a556ff95fcf58f968edb10b51a1052c62b75461cbdcbaa3a1995a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 2, de 31 de janeiro de 2014
@@ -25,6 +25,21 @@ A CHEFE DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO - SACAT - DE PONTA G
 
 Artigo único. Declarar o cancelamento no Cadastro de Pessoas Físicas (CPF) das inscrições abaixo identificadas, por constatar multiplicidade de inscrição apurada nos respectivos processos administrativos fiscais:
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>CLAUDIO DOS SANTOS </p>    </td>    <td>    <p>098.507.879-02 </p>    </td>    <td>    <p>10940.720136/2014-87</p>    </td>   </tr>   <tr>    <td>    <p>FRANCIANE RAMOS DOS SANTOS </p>    </td>    <td>    <p>095.629.259-35 </p>    </td>    <td>    <p>10940.720123/2014-16</p>    </td>   </tr>   <tr>    <td>    <p>GISELE STORI DE LARA    MIGLIORINI </p>    </td>    <td>    <p>089.043.819-67 </p>    </td>    <td>    <p>10940.721655/2013-81</p>    </td>   </tr>   <tr>    <td>    <p>HUGO AUGUSTINHO VINHARSKI </p>    </td>    <td>    <p>051.339.349-80 </p>    </td>    <td>    <p>10940.720330/2012-09</p>    </td>   </tr>   <tr>    <td>    <p>HUGO AUGUSTINHO VINHARSKI </p>    </td>    <td>    <p>059.209.049-33 </p>    </td>    <td>    <p>10940.720330/2012-09</p>    </td>   </tr>   <tr>    <td>    <p>HUGO AUGUSTINHO VINHARSKI </p>    </td>    <td>    <p>060.187.439-06 </p>    </td>    <td>    <p>10940.720330/2012-09</p>    </td>   </tr>   <tr>    <td>    <p>HUGO AUGUSTINHO VINHARSKI </p>    </td>    <td>    <p>068.710.489-01 </p>    </td>    <td>    <p>10940.720330/2012-09</p>    </td>   </tr>   <tr>    <td>    <p>HUGO AUGUSTINHO VINHARSKI </p>    </td>    <td>    <p>068.770.899-01 </p>    </td>    <td>    <p>10940.720330/2012-09</p>    </td>   </tr>   <tr>    <td>    <p>HUGO AUGUSTINHO VINHARSKI </p>    </td>    <td>    <p>074.805.309-35 </p>    </td>    <td>    <p>10940.720330/2012-09</p>    </td>   </tr>   <tr>    <td>    <p>HUGO AUGUSTINHO VINHARSKI </p>    </td>    <td>    <p>080.776.719-00 </p>    </td>    <td>    <p>10940.720330/2012-09</p>    </td>   </tr>   <tr>    <td>    <p>HUGO AUGUSTINHO VINHARSKI </p>    </td>    <td>    <p>091.310.879-06 </p>    </td>    <td>    <p>10940.720330/2012-09</p>    </td>   </tr>   <tr>    <td>    <p>HUGO AUGUSTINHO VINHARSKI </p>    </td>    <td>    <p>092.212.709-39 </p>    </td>    <td>    <p>10940.720330/2012-09</p>    </td>   </tr>   <tr>    <td>    <p>HUGO AUGUSTINHO VINHARSKI </p>    </td>    <td>    <p>093.612.409-19 </p>    </td>    <td>    <p>10940.720330/2012-09</p>    </td>   </tr>   <tr>    <td>    <p>HUGO AUGUSTINHO VINHARSKI </p>    </td>    <td>    <p>097.976.119-06    </p>    </td>    <td>    <p>10940.720330/2012-09    </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| CLAUDIO DOS SANTOS | 098.507.879-02 | 10940.720136/2014-87 |
+| FRANCIANE RAMOS DOS SANTOS | 095.629.259-35 | 10940.720123/2014-16 |
+| GISELE STORI DE LARA MIGLIORINI | 089.043.819-67 | 10940.721655/2013-81 |
+| HUGO AUGUSTINHO VINHARSKI | 051.339.349-80 | 10940.720330/2012-09 |
+| HUGO AUGUSTINHO VINHARSKI | 059.209.049-33 | 10940.720330/2012-09 |
+| HUGO AUGUSTINHO VINHARSKI | 060.187.439-06 | 10940.720330/2012-09 |
+| HUGO AUGUSTINHO VINHARSKI | 068.710.489-01 | 10940.720330/2012-09 |
+| HUGO AUGUSTINHO VINHARSKI | 068.770.899-01 | 10940.720330/2012-09 |
+| HUGO AUGUSTINHO VINHARSKI | 074.805.309-35 | 10940.720330/2012-09 |
+| HUGO AUGUSTINHO VINHARSKI | 080.776.719-00 | 10940.720330/2012-09 |
+| HUGO AUGUSTINHO VINHARSKI | 091.310.879-06 | 10940.720330/2012-09 |
+| HUGO AUGUSTINHO VINHARSKI | 092.212.709-39 | 10940.720330/2012-09 |
+| HUGO AUGUSTINHO VINHARSKI | 093.612.409-19 | 10940.720330/2012-09 |
+| HUGO AUGUSTINHO VINHARSKI | 097.976.119-06 | 10940.720330/2012-09 |
 
 LUIZA HELENA MACHADO DE SOUSA LESSA

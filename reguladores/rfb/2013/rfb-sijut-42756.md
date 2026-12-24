@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42756/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42756/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42756"
-sha256_texto: "6e9522410afca762b82bf9acb884cbd056371d374823962210a442a2937d06fa"
+sha256_texto: "7b391f195d823dfe362bc74f3d2ec95988aeeb705e6ed1e4ee050d30896fd629"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 13, de 7 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>15.106.156/0001-29 </p>    </td>    <td>    <p>SERVIÇOS MÉDICO CIRÚRGICOS DA BAHIA S/A </p>    </td>    <td>    <p>10580.724.591/2013-15. </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 15.106.156/0001-29 | SERVIÇOS MÉDICO CIRÚRGICOS DA BAHIA S/A | 10580.724.591/2013-15. |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

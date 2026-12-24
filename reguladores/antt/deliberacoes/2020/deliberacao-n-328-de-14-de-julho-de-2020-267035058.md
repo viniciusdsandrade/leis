@@ -45,4 +45,14 @@ TABELA DE TARIFAS
 
 Praças P1, em Itapecerica da Serra/SP, P2, em Miracatu/SP, P3, em Juquiá/SP, P4, em Cajati/SP, P5, em Barra do Turvo/SP, e P6, em Campina Grande do Sul/PR
 
-<table><tr></tr><tr><td><p>Categoria de Veículo</p></td><td><p>Tipo de Veículo</p></td><td><p>Número de Eixos</p></td><td><p>Rodagem</p></td><td><p>Multiplicador da Tarifa</p></td><td><p>Valores a serem Praticados (R$)</p></td></tr><tr><td><p>1</p></td><td><p>Automóvel, caminhonete e furgão</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>1,0</p></td><td><p>3,30</p></td></tr><tr><td><p>2</p></td><td><p>Caminhão leve, Ônibus, caminhão-trator e furgão</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>2,0</p></td><td><p>6,60</p></td></tr><tr><td><p>3</p></td><td><p>Automóvel e caminhonete com semi-reboque</p></td><td><p>3</p></td><td><p>Simples</p></td><td><p>1,5</p></td><td><p>4,95</p></td></tr><tr><td><p>4</p></td><td><p>Caminhão, caminhão-trator, caminhão-trator com semi-reboque e Ônibus</p></td><td><p>3</p></td><td><p>Dupla</p></td><td><p>3,0</p></td><td><p>9,90</p></td></tr><tr><td><p>5</p></td><td><p>Automóvel e caminhonete com reboque</p></td><td><p>4</p></td><td><p>Simples</p></td><td><p>2,0</p></td><td><p>6,60</p></td></tr><tr><td><p>6</p></td><td><p>Caminhão com reboque, caminhão-trator com semi-reboque</p></td><td><p>4</p></td><td><p>Dupla</p></td><td><p>4,0</p></td><td><p>13,20</p></td></tr><tr><td><p>7</p></td><td><p>Caminhão com reboque, caminhão-trator com semi-reboque</p></td><td><p>5</p></td><td><p>Dupla</p></td><td><p>5,0</p></td><td><p>16,50</p></td></tr><tr><td><p>8</p></td><td><p>Caminhão com reboque, caminhão-trator com semi-reboque</p></td><td><p>6</p></td><td><p>Dupla</p></td><td><p>6,0</p></td><td><p>19,80</p></td></tr><tr><td><p>9</p></td><td><p>Motocicletas, motonetas, bicicletas motorizadas</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>0,5</p></td><td><p>1,65</p></td></tr></table>
+| Categoria de Veículo | Tipo de Veículo | Número de Eixos | Rodagem | Multiplicador da Tarifa | Valores a serem Praticados (R$) |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | Simples | 1,0 | 3,30 |
+| 2 | Caminhão leve, Ônibus, caminhão-trator e furgão | 2 | Dupla | 2,0 | 6,60 |
+| 3 | Automóvel e caminhonete com semi-reboque | 3 | Simples | 1,5 | 4,95 |
+| 4 | Caminhão, caminhão-trator, caminhão-trator com semi-reboque e Ônibus | 3 | Dupla | 3,0 | 9,90 |
+| 5 | Automóvel e caminhonete com reboque | 4 | Simples | 2,0 | 6,60 |
+| 6 | Caminhão com reboque, caminhão-trator com semi-reboque | 4 | Dupla | 4,0 | 13,20 |
+| 7 | Caminhão com reboque, caminhão-trator com semi-reboque | 5 | Dupla | 5,0 | 16,50 |
+| 8 | Caminhão com reboque, caminhão-trator com semi-reboque | 6 | Dupla | 6,0 | 19,80 |
+| 9 | Motocicletas, motonetas, bicicletas motorizadas | 2 | Simples | 0,5 | 1,65 |

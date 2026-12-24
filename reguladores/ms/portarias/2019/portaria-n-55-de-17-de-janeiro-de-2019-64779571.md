@@ -49,4 +49,9 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERADO</p></td><td><p>AÇÕES E SERVIÇOS</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>GO</p></td><td><p>520870</p></td><td><p>SMS/Goiânia</p></td><td><p>VIGILÂNCIA SENTINELA DA INFLUENZA</p></td><td><p>Municipal</p></td></tr><tr><td><p>MT</p></td><td><p>510340</p></td><td><p>SMS/Cuiabá</p></td><td><p>VEH - Hospital e Pronto Socorro Municipal de Cuiabá</p></td><td><p>Municipal</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>SMS/Florianópolis</p></td><td><p>VIGILÂNCIA SENTINELA DA INFLUENZA</p></td><td><p>Municipal</p></td></tr><tr><td><p>TO</p></td><td><p>172100</p></td><td><p>SMS/Palmas</p></td><td><p>VIGILÂNCIA SENTINELA DA INFLUENZA</p></td><td><p>Municipal</p></td></tr></table>
+| UF | IBGE | ENTE FEDERADO | AÇÕES E SERVIÇOS | GESTÃO |
+| --- | --- | --- | --- | --- |
+| GO | 520870 | SMS/Goiânia | VIGILÂNCIA SENTINELA DA INFLUENZA | Municipal |
+| MT | 510340 | SMS/Cuiabá | VEH - Hospital e Pronto Socorro Municipal de Cuiabá | Municipal |
+| SC | 420540 | SMS/Florianópolis | VIGILÂNCIA SENTINELA DA INFLUENZA | Municipal |
+| TO | 172100 | SMS/Palmas | VIGILÂNCIA SENTINELA DA INFLUENZA | Municipal |

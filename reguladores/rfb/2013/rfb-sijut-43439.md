@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43439/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43439/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43439"
-sha256_texto: "42e4c2a4dec2addae8fb94845e7081e867bfad83f44fae8540b0f9317540522b"
+sha256_texto: "479e9248017f5a0ff1b2520eb131fe3f97a0d27f33cc4ee72ff20f7daee926a9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 105, de 28 de junho de 2013
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 600 (seiscentos) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9822-13, Tipo VINHO, Cor AMARELO, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>300</p>    </td>    <td>    <p>50</p>    </td>    <td>    <p>ALGODON    WINE ESTATES</p>    </td>    <td>    <p>Vinho Argentino, Malbec, em caixas com 6 garrafas de    750 ml, Safra 2009  - Alc. 14,5%.</p>    </td>   </tr>   <tr>    <td>    <p>240</p>    </td>    <td>    <p>40</p>    </td>    <td>    <p>ALGODON    WINE ESTATES</p>    </td>    <td>    <p>Vinho Argentino, Malbec , em caixas com 6 garrafas    de 750 ml, Safra 2010 – Alc. 14,5%.</p>    </td>   </tr>   <tr>    <td>    <p>60</p>    </td>    <td>    <p>10</p>    </td>    <td>    <p>ALGODÓN    WINE ESTATES</p>    </td>    <td>    <p>Vinho Argentino, Malbec Bonarda, em caixas com 6    garrafas de 750 ml, Safra 2009 – Alc. 14,5%.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 300 | 50 | ALGODON WINE ESTATES | Vinho Argentino, Malbec, em caixas com 6 garrafas de 750 ml, Safra 2009 - Alc. 14,5%. |
+| 240 | 40 | ALGODON WINE ESTATES | Vinho Argentino, Malbec , em caixas com 6 garrafas de 750 ml, Safra 2010 – Alc. 14,5%. |
+| 60 | 10 | ALGODÓN WINE ESTATES | Vinho Argentino, Malbec Bonarda, em caixas com 6 garrafas de 750 ml, Safra 2009 – Alc. 14,5%. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

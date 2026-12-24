@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60155/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60155/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60155"
-sha256_texto: "df03cb0d96df3d62517dc058b8510f02de7be8bcfd3db75e3751d1de66ba5ca3"
+sha256_texto: "c049c37d105c8271c00e68b12b4e6e1a9e085975512f59d99d3fedd6b715dab8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cosit nº 35, de 11 de dezembro de 2013
@@ -31,4 +31,10 @@ DECLARA:
 
 Agosto/2013
 
-<table>  	<tr>  		<td>  			<p><strong>Código</strong></p>  		</td>  		<td>  			<p><strong>Moeda</strong></p>  		</td>  		<td>  			<p><strong>Cotação  			Compra R$</strong></p>  		</td>  		<td>  			<p><strong>Cotação  			Venda R$</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p>220</p>  		</td>  		<td>  			<p>Dólar  			dos Estados Unidos</p>  		</td>  		<td>  			<p>2,3719</p>  		</td>  		<td>  			<p>2,3725</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>978</p>  		</td>  		<td>  			<p>Euro</p>  		</td>  		<td>  			<p>3,1297</p>  		</td>  		<td>  			<p>3,1308</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>425</p>  		</td>  		<td>  			<p>Franco  			Suíço</p>  		</td>  		<td>  			<p>2,5460</p>  		</td>  		<td>  			<p>2,5481</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>470</p>  		</td>  		<td>  			<p>Iene  			Japonês</p>  		</td>  		<td>  			<p>0,02415</p>  		</td>  		<td>  			<p>0,02416</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>540</p>  		</td>  		<td>  			<p>Libra  			Esterlina</p>  		</td>  		<td>  			<p>3,6681</p>  		</td>  		<td>  			<p>3,6698</p>  		</td>  	</tr>  </table>
+| **Código** | **Moeda** | **Cotação Compra R$** | **Cotação Venda R$** |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,3719 | 2,3725 |
+| 978 | Euro | 3,1297 | 3,1308 |
+| 425 | Franco Suíço | 2,5460 | 2,5481 |
+| 470 | Iene Japonês | 0,02415 | 0,02416 |
+| 540 | Libra Esterlina | 3,6681 | 3,6698 |

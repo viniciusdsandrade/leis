@@ -23,7 +23,15 @@ O Diretor-Presidente da VALEC - ENGENHARIA, CONSTRUÇÕES e FERROVIAS S.A., no u
 
 **Art. 2º** Ficam aprovados os quantitativos de cargo na VALEC, conforme tabela:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO COMISSIONADO</p></td>      <td rowspan="1" colspan="1"><p>QTD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendente</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Assessoria</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerente Geral</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerente</p></td>      <td rowspan="1" colspan="1"><p>48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>84</p></td>     </tr>    </tbody>   </table>
+| CARGO COMISSIONADO | QTD |
+| --- | --- |
+| Superintendente | 12 |
+| Chefe de Assessoria | 5 |
+| Assessor | 10 |
+| Gerente Geral | 2 |
+| Gerente | 48 |
+| Secretário | 7 |
+| TOTAL | 84 |
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação
 
@@ -69,7 +77,14 @@ A função gerencial é uma responsabilidade transitória e de caráter de confi
 
 Os valores referência para os cargos de confiança da VALEC são:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo de Confiança</p></td>      <td rowspan="1" colspan="1"><p>Salário Referência*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>R$ 18.512,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Assessoria</p></td>      <td rowspan="1" colspan="1"><p>R$ 24.622,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendente</p></td>      <td rowspan="1" colspan="1"><p>R$ 24.622,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerente Geral</p></td>      <td rowspan="1" colspan="1"><p>R$ 18.512,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerente</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.925,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.540,30</p></td>     </tr>    </tbody>   </table>
+| Cargo de Confiança | Salário Referência\* |
+| --- | --- |
+| Assessor | R$ 18.512,42 |
+| Chefe de Assessoria | R$ 24.622,56 |
+| Superintendente | R$ 24.622,56 |
+| Gerente Geral | R$ 18.512,42 |
+| Gerente | R$ 13.925,19 |
+| Secretário | R$ 4.540,30 |
 
 Os empregados efetivos da VALEC e oriundos de outros órgãos da Administração Direta ou Indireta poderão optar pelo salário de referência do cargo de confiança, conforme planilha acima, ou ainda, pelo salário do cargo efetivo, na VALEC ou no órgão de origem, acrescido de 40% (quarenta por cento) do valor do salário do cargo comissionado.
 

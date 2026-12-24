@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71666/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71666/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71666"
-sha256_texto: "e8b3f01f66305810e87e3afa26d6229bcccf570f7a8c150d451110fc74660dac"
+sha256_texto: "1cae2bb2aef5964606aaa0c454a661be6f686e71fe26b0ccff1a86e051ca3449"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 33, de 28 de janeiro de 2016
@@ -27,7 +27,9 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA E
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial: CARGILL AGRÍCOLA S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			Inscrição no CNPJ : 60.498.706/0001-57</p>  		</td>  	</tr>  </table>
+Nome empresarial: CARGILL AGRÍCOLA S/A
+
+Nº Inscrição no CNPJ : 60.498.706/0001-57
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de publicação.
 

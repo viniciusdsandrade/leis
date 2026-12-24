@@ -37,6 +37,13 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>MUNICIPIO</p> 			</td> 			<td> 			<p>GESTÃO</p> 			</td> 			<td> 			<p>VALOR DO TETO ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>220220</p> 			</td> 			<td> 			<p>CAMPO MAIOR</p> 			</td> 			<td> 			<p>MUNICIPAL</p> 			</td> 			<td> 			<p>R$ 412.273,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>220290</p> 			</td> 			<td> 			<p>CORRENTE</p> 			</td> 			<td> 			<p>MUNICIPAL</p> 			</td> 			<td> 			<p>R$172915,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>220390</p> 			</td> 			<td> 			<p>FLORIANO</p> 			</td> 			<td> 			<p>MUNICIPAL</p> 			</td> 			<td> 			<p>R$200.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>220770</p> 			</td> 			<td> 			<p>PARNAIBA</p> 			</td> 			<td> 			<p>MUNICIPAL</p> 			</td> 			<td> 			<p>R$237785,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>221000</p> 			</td> 			<td> 			<p>SÂO JOAO DO PIAUI</p> 			</td> 			<td> 			<p>MUNICIPAL</p> 			</td> 			<td> 			<p>R$164.126,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>220000</p> 			</td> 			<td> 			<p>PIAUI - GESTÃO ESTADUAL</p> 			</td> 			<td> 			<p>ESTADUAL</p> 			</td> 			<td> 			<p>R$2.302.030,81</p> 			</td> 		</tr> 	</tbody> </table>
+| IBGE | MUNICIPIO | GESTÃO | VALOR DO TETO ATUAL |
+| --- | --- | --- | --- |
+| 220220 | CAMPO MAIOR | MUNICIPAL | R$ 412.273,47 |
+| 220290 | CORRENTE | MUNICIPAL | R$172915,66 |
+| 220390 | FLORIANO | MUNICIPAL | R$200.000,00 |
+| 220770 | PARNAIBA | MUNICIPAL | R$237785,44 |
+| 221000 | SÂO JOAO DO PIAUI | MUNICIPAL | R$164.126,86 |
+| 220000 | PIAUI - GESTÃO ESTADUAL | ESTADUAL | R$2.302.030,81 |
 
 Fonte: CIB-SUS-PI nº 063/2017 de 22/09/2017

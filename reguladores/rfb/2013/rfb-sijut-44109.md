@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44109/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44109/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44109"
-sha256_texto: "7e0333cdaa59dcb27c276592cae9e8f7b84989b715234d949970102e99397ed3"
+sha256_texto: "e1a04d236e700058c0eddd17f4726d20c7a70d1064fb191379bc18f409edb177"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 189, de 22 de julho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro nos artigos 27, IV, 31 e 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>ONDAZUL INTERNACIONAL, GESTÃO E COMERCIALIZAÇÃO DE    EMPREENDIMENTOS HOTELEIROS E IMOBILIÁRIOS LTDA.</p>    </td>    <td>    <p>08.291.006/0001-77</p>    </td>    <td>    <p>19515.720649/2013-00</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| ONDAZUL INTERNACIONAL, GESTÃO E COMERCIALIZAÇÃO DE EMPREENDIMENTOS HOTELEIROS E IMOBILIÁRIOS LTDA. | 08.291.006/0001-77 | 19515.720649/2013-00 |
 
 **Art. 2º** A presente baixa de ofício baseia-se em informação do órgão de registro competente - Junta Comercial do Estado de São Paulo, no qual o registro foi cancelado, em face de distrato social datado de 29/05/2008, protocolizado sob o nº 227.043/08-0.
 

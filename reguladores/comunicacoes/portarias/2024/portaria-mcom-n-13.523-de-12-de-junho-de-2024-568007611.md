@@ -21,7 +21,13 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observad
 
 **Art. 1º** º Fica outorgada autorização a TELEVISÃO SUL BAHIA DE TEIXEIRA DE FREITAS LTDA., pessoa jurídica inscrita no CNPJ sob o nº 13.985.114/0001-80, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, em caráter primário e com tecnologia digital, utilizando a capacidade ociosa no Programa Digitaliza Brasil, nas localidades indicadas na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CANAL DIGITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>FORMOSA DO RIO PRETO</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>SERRA DO RAMALHO</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>CURURUPU</p></td>      <td rowspan="1" colspan="1"><p>41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>HUMBERTO DE CAMPOS</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>SANTA LUZIA</p></td>      <td rowspan="1" colspan="1"><p>46</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CANAL DIGITAL |
+| --- | --- | --- |
+| BA | FORMOSA DO RIO PRETO | 40 |
+| BA | SERRA DO RAMALHO | 40 |
+| MA | CURURUPU | 41 |
+| MA | HUMBERTO DE CAMPOS | 31 |
+| MA | SANTA LUZIA | 46 |
 
 **Art. 2º** A autorização ora outorgada tem caráter precário e tem por objetivo a retransmissão dos sinais provenientes da TELEVISÃO SUL BAHIA DE TEIXEIRA DE FREITAS LTDA., pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 13.985.114/0001-80, cuja renovação da outorga foi deferida por meio do Decreto s/n, de 24 de abril de 2002, publicado no Diário Oficial da União de 25 de abril de 2002, e ratificado por meio do Decreto Legislativo nº 962, de 12 de novembro de 2004, publicado no Diário Oficial de 16 de novembro de 2004, para execução do serviço no município de Teixeira de Freitas, estado da Bahia.
 

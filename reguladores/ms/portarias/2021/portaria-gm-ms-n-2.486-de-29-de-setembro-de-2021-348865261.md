@@ -29,4 +29,6 @@ RODRIGO OTAVIO MOREIRA DA CRUZ
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR PARLAMENTAR (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>BAYEUX</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAÚDE DE BAYEUX</p></td>      <td rowspan="1" colspan="1"><p>36000.404849/2021-00</p></td>      <td rowspan="1" colspan="1"><p>2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>71160003</p></td>      <td rowspan="1" colspan="1"><p>2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>1030150192E890025</p></td>      <td rowspan="1" colspan="1"><p>2.000.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | FUNCIONAL PROGRAMÁTICA | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | BAYEUX | FUNDO MUNICIPAL DE SAÚDE DE BAYEUX | 36000.404849/2021-00 | 2.000.000,00 | 71160003 | 2.000.000,00 | 1030150192E890025 | 2.000.000,00 |

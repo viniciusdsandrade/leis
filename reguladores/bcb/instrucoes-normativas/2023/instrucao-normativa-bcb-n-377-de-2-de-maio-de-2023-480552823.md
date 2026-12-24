@@ -23,7 +23,14 @@ Os Chefes do Departamento de Supervisão de Cooperativas e de Instituições Nã
 
 **Art. 1º** Esta Instrução Normativa divulga os pontos de controle do processo de publicação em produção da versão 1.0.0 (ou posterior) das application programming interfaces (APIs) de dados abertos de Capitalização, Previdência e Seguros Pessoais do Open Finance, cujas especificações em release candidate estão disponíveis no portal do Open Finance, que deverá seguir o seguinte cronograma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5/5/2023</p></td>      <td rowspan="1" colspan="1"><p>Data-limite para início da execução dos testes no motor de conformidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5/5/2023</p></td>      <td rowspan="1" colspan="1"><p>Data-limite para execução dos testes no motor de conformidade e obtenção de sucesso em no mínimo 25% dos módulos de teste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18/5/2023</p></td>      <td rowspan="1" colspan="1"><p>Data-limite para execução dos testes no motor de conformidade e obtenção de sucesso em no mínimo 50% dos módulos de teste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30/5/2023</p></td>      <td rowspan="1" colspan="1"><p>Data-limite para execução dos testes no motor de conformidade e obtenção de sucesso em no mínimo 75% dos módulos de teste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14/6/2023</p></td>      <td rowspan="1" colspan="1"><p>Data-limite para execução dos testes no motor de conformidade e obtenção de sucesso de 100% dos módulos de teste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16/6/2023</p></td>      <td rowspan="1" colspan="1"><p>Data-limite para publicação das APIs no diretório do Open Finance</p></td>     </tr>    </tbody>   </table>
+| Data | Descrição |
+| --- | --- |
+| 5/5/2023 | Data-limite para início da execução dos testes no motor de conformidade |
+| 5/5/2023 | Data-limite para execução dos testes no motor de conformidade e obtenção de sucesso em no mínimo 25% dos módulos de teste |
+| 18/5/2023 | Data-limite para execução dos testes no motor de conformidade e obtenção de sucesso em no mínimo 50% dos módulos de teste |
+| 30/5/2023 | Data-limite para execução dos testes no motor de conformidade e obtenção de sucesso em no mínimo 75% dos módulos de teste |
+| 14/6/2023 | Data-limite para execução dos testes no motor de conformidade e obtenção de sucesso de 100% dos módulos de teste |
+| 16/6/2023 | Data-limite para publicação das APIs no diretório do Open Finance |
 
 **Art. 2º** Para o cálculo de obtenção de sucesso:
 

@@ -41,4 +41,7 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>AGUIAR LOCAÇÕES E TURISMO LTDA</p></td><td><p>07.922.139/0001-31</p></td><td><p>234</p></td></tr><tr><td><p>JS TRANSPORTES AGROPECUÁRIO LTDA</p></td><td><p>23.628.205/0001-11</p></td><td><p>235</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| AGUIAR LOCAÇÕES E TURISMO LTDA | 07.922.139/0001-31 | 234 |
+| JS TRANSPORTES AGROPECUÁRIO LTDA | 23.628.205/0001-11 | 235 |

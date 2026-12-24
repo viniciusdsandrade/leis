@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2694/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2694/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2694"
-sha256_texto: "640dfd9700675f162686e33a727d88a8d5963d206fed7e6c5fee26c15f8a0865"
+sha256_texto: "70698ef1402e266480609c33389ce21c206928208406cedd3f7d12a535818740"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 119, de 14 de agosto de 1998
@@ -27,6 +27,6 @@ Declara que os produtos relacionados neste Ato Declaratório, para efeito de cá
 
 ------------------------------------------------------------ MARCA CÓDIGO CAPA- LE- CGC COMERCIAL TIPI/NCM CIDADE TRA ------------------------------------------------------------ 01.782.791/0001-50 Leão do Nordeste 2205.10.00 600 ml B ------------------------------------------------------------ 01.352.224/0001-25 Brasil Tropical 2205.10.00 970 ml E 01.782.791/0001-50 Animal 2205.10.00 1000 ml ------------------------------------------------------------ 01.782.791/0001-50 Vitória 2208.90.00 ex 04 1000 ml G 41.801.226/0001-78 Paratudo 2208.90.00 ex 04 970 ml ------------------------------------------------------------
 
-<table>        <tbody>          <tr>            <td>              ------------------------------------------------------------                                  MARCA       CÓDIGO        CAPA-     LE-                 CGC              COMERCIAL   TIPI/NCM      CIDADE    TRA              ------------------------------------------------------------              01.782.791/0001-50  Leão do                                  Nordeste    2205.10.00     600 ml    B              ------------------------------------------------------------              01.352.224/0001-25  Brasil                                  Tropical    2205.10.00     970 ml    E              01.782.791/0001-50  Animal      2205.10.00    1000 ml              ------------------------------------------------------------              01.782.791/0001-50  Vitória     2208.90.00                                               ex 04        1000 ml    G              41.801.226/0001-78  Paratudo    2208.90.00                                               ex 04         970 ml            </td>          </tr>        </tbody>      </table>
+------------------------------------------------------------ MARCA CÓDIGO CAPA- LE- CGC COMERCIAL TIPI/NCM CIDADE TRA ------------------------------------------------------------ 01.782.791/0001-50 Leão do Nordeste 2205.10.00 600 ml B ------------------------------------------------------------ 01.352.224/0001-25 Brasil Tropical 2205.10.00 970 ml E 01.782.791/0001-50 Animal 2205.10.00 1000 ml ------------------------------------------------------------ 01.782.791/0001-50 Vitória 2208.90.00 ex 04 1000 ml G 41.801.226/0001-78 Paratudo 2208.90.00 ex 04 970 ml
 
 EVERARDO MACIEL

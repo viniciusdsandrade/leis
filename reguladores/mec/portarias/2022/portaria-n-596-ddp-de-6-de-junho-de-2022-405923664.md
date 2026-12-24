@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RENATA LUCENA DALMASO</p></td>      <td rowspan="1" colspan="1"><p>9,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MELINA PEREIRA SAVI</p></td>      <td rowspan="1" colspan="1"><p>8,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ANDRÉ FERREIRA GOMES DE CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>8,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>DAYANE EVELLIN DE SOUZA FRANCISCO</p></td>      <td rowspan="1" colspan="1"><p>7,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>PEDRO HENRIQUE DOS SANTOS GROPPO</p></td>      <td rowspan="1" colspan="1"><p>7,79</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | RENATA LUCENA DALMASO | 9,58 |
+| 2º | MELINA PEREIRA SAVI | 8,63 |
+| 3º | ANDRÉ FERREIRA GOMES DE CARVALHO | 8,61 |
+| 4º | DAYANE EVELLIN DE SOUZA FRANCISCO | 7,97 |
+| 5º | PEDRO HENRIQUE DOS SANTOS GROPPO | 7,79 |
 
 Lista de Pessoas com Deficiência:
 

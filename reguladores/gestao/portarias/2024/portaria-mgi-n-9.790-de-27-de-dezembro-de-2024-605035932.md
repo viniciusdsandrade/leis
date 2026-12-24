@@ -51,4 +51,10 @@ ESTHER DWECK
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Escolaridade</p></td>      <td rowspan="1" colspan="1"><p>Vagas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administração e Planejamento</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico em Comunicação</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Profissional Técnico Superior I</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Profissional Técnico Superior II</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>     </tr>    </tbody>   </table>
+| Cargo | Escolaridade | Vagas |
+| --- | --- | --- |
+| Administração e Planejamento | Nível Superior | 7 |
+| Técnico em Comunicação | Nível Superior | 3 |
+| Profissional Técnico Superior I | Nível Superior | 11 |
+| Profissional Técnico Superior II | Nível Superior | 7 |
+| Total | - | 28 |

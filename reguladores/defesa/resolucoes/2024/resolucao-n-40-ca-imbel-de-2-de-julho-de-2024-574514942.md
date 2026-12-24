@@ -29,17 +29,40 @@ b) o Parecer AGI nº 41-A, 11/06/2024, resolve:
 
 **Art. 1º** - Autorizar abertura do Escritório de Administração da IMBEL, a ser instalado na Av. Francisco Andrade Ribeiro, nº 543, Pavimento Superior, na cidade de Santa Rita do Sapucaí - MG, CEP: 37.540-000, com as alterações na Classificação de Atividade Econômica (CNAE), para a operacionalização da Instituição Científica e Tecnológica - ICT- IMBEL, por atender ao disposto do art. 5º, I e VIII, do Estatuto Social da IMBEL, a Portaria - CEx nº 2.166, de 31/01/2024, do Comandante do Exército e aos requisitos necessários previstos na Lei nº 10.973, de 02/09/2004 e no Decreto nº 9.283, de 07/02/2018, em decorrência da transferência e extinção do Escritório de Administração de Piquete - SP, conforme art. 3º, abaixo, a saber:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ESCRITÓRIO DE ADMINISTRAÇÃO - SANTA RITA DO SAPUCAí - MG</p><p>CNPJ Nº 00.444.232/0026-97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ATIVIDADE ECONÔMICA PRINCIPAL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNAE 84.22-1-00</p></td>      <td rowspan="1" colspan="1"><p>Descrição do CNAE: Defesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ATIVIDADE SECUNDÁRIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNAE 7210-0/00</p></td>      <td rowspan="1" colspan="1"><p>Descrição do CNAE: Pesquisa e Desenvolvimento Experimental em Ciências Físicas e Naturais.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ESCRITÓRIO DE ADMINISTRAÇÃO - SANTA RITA DO SAPUCAí - MG<br>CNPJ Nº 00.444.232/0026-97</td></tr>
+<tr><td colspan="2">ATIVIDADE ECONÔMICA PRINCIPAL:</td></tr>
+<tr><td>CNAE 84.22-1-00</td><td>Descrição do CNAE: Defesa</td></tr>
+<tr><td colspan="2">ATIVIDADE SECUNDÁRIA:</td></tr>
+<tr><td>CNAE 7210-0/00</td><td>Descrição do CNAE: Pesquisa e Desenvolvimento Experimental em Ciências Físicas e Naturais.</td></tr>
+</table>
 
 **Art. 2º** - Fica estabelecido que a Instituição Científica e Tecnológica - ICT-IMBEL, terá como atividade secundária classificada na posição Seção "M" - Atividades Profissionais Científicas e Técnicas, da Classificação Nacional de Atividades Econômicas, CNAE, versão 2.3, e na Subclasse como 7210-0/00, Pesquisa e Desenvolvimento Experimental em Ciências Físicas e Naturais.
 
 **Art. 3º** - Fica extinto e transferido o Escritório de Administração da IMBEL, localizado na Av. 15 de março, s/nº, Casa 1, Vila da Estrela, na cidade de Piquete, Estado São Paulo, CEP 12.620-000, sendo extintas as atividades secundárias, a saber:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ESCRITÓRIO DE ADMINISTRAÇÃO - PIQUETE - SP:</p><p>CNPJ Nº 00.444.232/0026-97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ATIVIDADE ECONÔMICA PRINCIPAL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNAE 84221-00</p></td>      <td rowspan="1" colspan="1"><p>Descrição do CNAE: Defesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ATIVIDADE SECUNDÁRIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNAE 42.99-5-99</p></td>      <td rowspan="1" colspan="1"><p>Descrição do CNAE: Outras Obras de Engenharia Civis não Especificadas Anteriormente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNAE 43.21-5-00</p></td>      <td rowspan="1" colspan="1"><p>Instalação e Manutenção Elétrica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNAE 33.14-7-18</p></td>      <td rowspan="1" colspan="1"><p>Manutenção e reparação de Máquinas para a Indústria Metalúrgica, exceto Máquinas-ferramenta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNAE 33.14-7-99</p></td>      <td rowspan="1" colspan="1"><p>Manutenção e reparação de Outras Máquinas e Equipamentos para Usos Industriais Não Especificados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ESCRITÓRIO DE ADMINISTRAÇÃO - PIQUETE - SP:<br>CNPJ Nº 00.444.232/0026-97</td></tr>
+<tr><td colspan="2">ATIVIDADE ECONÔMICA PRINCIPAL:</td></tr>
+<tr><td>CNAE 84221-00</td><td>Descrição do CNAE: Defesa</td></tr>
+<tr><td colspan="2">ATIVIDADE SECUNDÁRIA:</td></tr>
+<tr><td>CNAE 42.99-5-99</td><td>Descrição do CNAE: Outras Obras de Engenharia Civis não Especificadas Anteriormente</td></tr>
+<tr><td>CNAE 43.21-5-00</td><td>Instalação e Manutenção Elétrica</td></tr>
+<tr><td>CNAE 33.14-7-18</td><td>Manutenção e reparação de Máquinas para a Indústria Metalúrgica, exceto Máquinas-ferramenta</td></tr>
+<tr><td>CNAE 33.14-7-99</td><td>Manutenção e reparação de Outras Máquinas e Equipamentos para Usos Industriais Não Especificados</td></tr>
+</table>
 
 **Art. 4º** - Fica também extinto o Escritório de Administração da IMBEL, localizado na Esplanada dos Ministérios, Anexo 2, s/n, Bloco 0, Térreo, M Ex, Plano Piloto - Brasília - DF, CEP 70.052-900, em face da sua inatividade, sendo extinta a atividade Principal, a saber:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ESCRITÓRIO DE ADMINISTRAÇÃO - BRASÍLIA - DF</p><p>CNPJ Nº 00.444.232/0022-63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ATIVIDADE ECONÔMICA PRINCIPAL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNAE 84.22-1-00</p></td>      <td rowspan="1" colspan="1"><p>Descrição do CNAE: Defesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ATIVIDADE SECUNDÁRIA: Não Informada</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ESCRITÓRIO DE ADMINISTRAÇÃO - BRASÍLIA - DF<br>CNPJ Nº 00.444.232/0022-63</td></tr>
+<tr><td colspan="2">ATIVIDADE ECONÔMICA PRINCIPAL:</td></tr>
+<tr><td>CNAE 84.22-1-00</td><td>Descrição do CNAE: Defesa</td></tr>
+<tr><td colspan="2">ATIVIDADE SECUNDÁRIA: Não Informada</td></tr>
+</table>
 
 **Art. 5º** - A IMBEL deverá adotar, com oportunidade, as medidas administrativas decorrentes desse ato, observando o que preceitua a legislação que ampara o assunto.
 

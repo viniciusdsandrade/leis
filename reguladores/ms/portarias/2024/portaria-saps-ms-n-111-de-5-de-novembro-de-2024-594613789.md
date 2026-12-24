@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.172857/2023-56</p></td>      <td rowspan="1" colspan="1"><p>XXX.926.486-XX</p></td>      <td rowspan="1" colspan="1"><p>ROSINETE FERREIRA DE AQUINO</p></td>      <td rowspan="1" colspan="1"><p>3106453</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>MONTES CLAROS</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.142644/2023-08</p></td>      <td rowspan="1" colspan="1"><p>XXX.475.166-XX</p></td>      <td rowspan="1" colspan="1"><p>ISABELA CHRISTINA DE ALMEIDA SILVA</p></td>      <td rowspan="1" colspan="1"><p>3105812</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>BRASÍLIA DE MINAS</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.172857/2023-56 | XXX.926.486-XX | ROSINETE FERREIRA DE AQUINO | 3106453 | MG | MONTES CLAROS | 08/04/2024 |
+| 25000.142644/2023-08 | XXX.475.166-XX | ISABELA CHRISTINA DE ALMEIDA SILVA | 3105812 | MG | BRASÍLIA DE MINAS | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÌPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.172857/2023-56</p></td>      <td rowspan="1" colspan="1"><p>XXX.926.486-XX</p></td>      <td rowspan="1" colspan="1"><p>ROSINETE FERREIRA DE AQUINO</p></td>      <td rowspan="1" colspan="1"><p>3106453</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>BRASÍLIA DE MINAS</p></td>      <td rowspan="1" colspan="1"><p>20/09/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.142644/2023-08</p></td>      <td rowspan="1" colspan="1"><p>XXX.475.166-XX</p></td>      <td rowspan="1" colspan="1"><p>ISABELA CHRISTINA DE ALMEIDA SILVA</p></td>      <td rowspan="1" colspan="1"><p>3105812</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>MONTES CLAROS</p></td>      <td rowspan="1" colspan="1"><p>20/09/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÌPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.172857/2023-56 | XXX.926.486-XX | ROSINETE FERREIRA DE AQUINO | 3106453 | MG | BRASÍLIA DE MINAS | 20/09/2024 |
+| 25000.142644/2023-08 | XXX.475.166-XX | ISABELA CHRISTINA DE ALMEIDA SILVA | 3105812 | MG | MONTES CLAROS | 20/09/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

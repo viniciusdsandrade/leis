@@ -33,7 +33,10 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 CVI - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 46, de 19 de maio de 2020, publicada no D.O.U. de 21 de maio de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5402.20.00</p></td><td><p>-Fios de alta tenacidade, de poliésteres, mesmo texturizados</p></td><td><p>2%</p></td><td><p>8.000 toneladas</p></td><td><p>24/07/2020 a 23/07/2021</p></td></tr><tr><td></td><td><p>Ex 001 - Fios de multifilamento de alta tenacidade, de poliésteres, exceto fios com título superior a 933 e inferior a 2.450 decitex</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5402.20.00 | -Fios de alta tenacidade, de poliésteres, mesmo texturizados | 2% | 8.000 toneladas | 24/07/2020 a 23/07/2021 |
+|  | Ex 001 - Fios de multifilamento de alta tenacidade, de poliésteres, exceto fios com título superior a 933 e inferior a 2.450 decitex |  |  |  |
 
 ..........................................................................................."(NR)
 

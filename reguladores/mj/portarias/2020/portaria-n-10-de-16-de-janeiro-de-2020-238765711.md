@@ -19,6 +19,48 @@ PORTARIA Nº 10, DE 16 DE JANEIRO DE 2020
 
 O Coordenador de Política de Classificação Indicativa Substituto, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-<table><tr><td><p>Título: WARHAMMER 40,000: MECHANICUS (Reino Unido - 2020)</p></td></tr><tr><td><p>Produtor(es): Kasedo Games Ltd.</p></td></tr><tr><td><p>Distribuidor(es): KALYPSO MEDIA GROUP GMBH</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Categoria: Estratégia</p></td></tr><tr><td><p>Plataforma: Xbox ONE/PlayStation 4/Nintendo Switch</p></td></tr><tr><td><p>Tipo de Material Analisado: Sinopse e Vídeo</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Contém: Violência</p></td></tr><tr><td><p>Processo: 08017.000055/2020-02</p></td></tr><tr><td><p>Requerente: ANDREW MCKERROW / KASEDO GAMES LTDA.</p></td></tr><tr><td></td></tr><tr><td><p>Título: PERSONA 5 ROYAL (Estados Unidos da América - 2020)</p></td></tr><tr><td><p>Produtor(es): ATLUS</p></td></tr><tr><td><p>Distribuidor(es): SEGA OF AMERICA</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 18 (dezoito) anos</p></td></tr><tr><td><p>Categoria: RPG</p></td></tr><tr><td><p>Plataforma: PlayStation 4</p></td></tr><tr><td><p>Tipo de Material Analisado: Sinopse e Vídeo</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p></td></tr><tr><td><p>Contém: Conteúdo Sexual , Drogas Lícitas e Violência</p></td></tr><tr><td><p>Processo: 08017.000076/2020-10</p></td></tr><tr><td><p>Requerente: TEAM ONE LATIN AMERICA</p></td></tr></table>
+Título: WARHAMMER 40,000: MECHANICUS (Reino Unido - 2020)
+
+Produtor(es): Kasedo Games Ltd.
+
+Distribuidor(es): KALYPSO MEDIA GROUP GMBH
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Categoria: Estratégia
+
+Plataforma: Xbox ONE/PlayStation 4/Nintendo Switch
+
+Tipo de Material Analisado: Sinopse e Vídeo
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Contém: Violência
+
+Processo: 08017.000055/2020-02
+
+Requerente: ANDREW MCKERROW / KASEDO GAMES LTDA.
+
+Título: PERSONA 5 ROYAL (Estados Unidos da América - 2020)
+
+Produtor(es): ATLUS
+
+Distribuidor(es): SEGA OF AMERICA
+
+Classificação Pretendida: não recomendado para menores de 18 (dezoito) anos
+
+Categoria: RPG
+
+Plataforma: PlayStation 4
+
+Tipo de Material Analisado: Sinopse e Vídeo
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Contém: Conteúdo Sexual , Drogas Lícitas e Violência
+
+Processo: 08017.000076/2020-10
+
+Requerente: TEAM ONE LATIN AMERICA
 
 EDUARDO DE ARAÚJO NEPOMUCENO

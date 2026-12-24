@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54036/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54036/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54036"
-sha256_texto: "b81ba67cd4e3144a03d4d51816b2ae69693ef915cb7a051cfab9bd7fbe28dea8"
+sha256_texto: "4325d54a7a006c6af1de6fe29b00e9ab4a210537ce1af866f7ba3890f70d9c24"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/SLV nº 4, de 11 de julho de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM SANT’ANA DO LIV
 
 INCLUIR no Registro de Ajudante de Despachantes Aduaneiros a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Emanuelle  			dos Santos Barcellos</p>  		</td>  		<td>  			<p>022.060.930-65</p>  		</td>  		<td>  			<p>11007.721211/2014-40</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Emanuelle dos Santos Barcellos | 022.060.930-65 | 11007.721211/2014-40 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -23,7 +23,43 @@ Considerando a possibilidade de redução da emissão de novos títulos público
 
 **Art. 2o** Esta Portaria entra em vigor na data de sua publicação.
 
-<table><tr><td><p>ÓRGÃO: 75000 - Dívida Pública Federal</p></td></tr><tr><td><p>UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Fazenda</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0905</p></td><td><p>Operações Especiais: Serviço da Dívida Interna (Juros e Amortizações)</p></td><td><p>67.043.246.084</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 843</p></td><td><p>0905 0455</p></td><td><p>Serviços da Dívida Pública Federal Interna</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>67.043.246.084</p></td></tr><tr><td><p>28 843</p></td><td><p>0905 0455 0001</p></td><td><p>Serviços da Dívida Pública Federal Interna - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>67.043.246.084</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>2</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>344</p></td><td><p>67.043.246.084</p></td></tr><tr><td><p>0907</p></td><td><p>Operações Especiais: Refinanciamento da Dívida Interna</p></td><td><p>519.429.477.719</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 841</p></td><td><p>0907 0365</p></td><td><p>Refinanciamento da Dívida Pública Mobiliária Federal Interna</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>519.429.477.719</p></td></tr><tr><td><p>28 841</p></td><td><p>0907 0365 0001</p></td><td><p>Refinanciamento da Dívida Pública Mobiliária Federal Interna - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>519.429.477.719</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>6</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>343</p></td><td><p>519.429.477.719</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>586.472.723.803</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>586.472.723.803</p></td></tr><tr><td><p> </p></td><td></td></tr><tr><td><p>ÓRGÃO: 75000 - Dívida Pública Federal</p></td></tr><tr><td><p>UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Fazenda</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0905</p></td><td><p>Operações Especiais: Serviço da Dívida Interna (Juros e Amortizações)</p></td><td><p>67.043.246.084</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 843</p></td><td><p>0905 0455</p></td><td><p>Serviços da Dívida Pública Federal Interna</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>67.043.246.084</p></td></tr><tr><td><p>28 843</p></td><td><p>0905 0455 0001</p></td><td><p>Serviços da Dívida Pública Federal Interna - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>67.043.246.084</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>2</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>144</p></td><td><p>67.043.246.084</p></td></tr><tr><td><p>0907</p></td><td><p>Operações Especiais: Refinanciamento da Dívida Interna</p></td><td><p>519.429.477.719</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 841</p></td><td><p>0907 0365</p></td><td><p>Refinanciamento da Dívida Pública Mobiliária Federal Interna</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>519.429.477.719</p></td></tr><tr><td><p>28 841</p></td><td><p>0907 0365 0001</p></td><td><p>Refinanciamento da Dívida Pública Mobiliária Federal Interna - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>519.429.477.719</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>6</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>143</p></td><td><p>519.429.477.719</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>586.472.723.803</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>586.472.723.803</p></td></tr><tr><td><p> </p></td><td></td></tr></table>
+| ÓRGÃO: 75000 - Dívida Pública Federal |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Fazenda |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0905 | Operações Especiais: Serviço da Dívida Interna (Juros e Amortizações) | 67.043.246.084 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 843 | 0905 0455 | Serviços da Dívida Pública Federal Interna |  |  |  |  |  |  | 67.043.246.084 |
+| 28 843 | 0905 0455 0001 | Serviços da Dívida Pública Federal Interna - Nacional |  |  |  |  |  |  | 67.043.246.084 |
+|  |  |  | F | 2 | 0 | 90 | 0 | 344 | 67.043.246.084 |
+| 0907 | Operações Especiais: Refinanciamento da Dívida Interna | 519.429.477.719 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 841 | 0907 0365 | Refinanciamento da Dívida Pública Mobiliária Federal Interna |  |  |  |  |  |  | 519.429.477.719 |
+| 28 841 | 0907 0365 0001 | Refinanciamento da Dívida Pública Mobiliária Federal Interna - Nacional |  |  |  |  |  |  | 519.429.477.719 |
+|  |  |  | F | 6 | 0 | 90 | 0 | 343 | 519.429.477.719 |
+| TOTAL - FISCAL | 586.472.723.803 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 586.472.723.803 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 75000 - Dívida Pública Federal |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 75101 - Recursos sob Supervisão do Ministério da Fazenda |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0905 | Operações Especiais: Serviço da Dívida Interna (Juros e Amortizações) | 67.043.246.084 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 843 | 0905 0455 | Serviços da Dívida Pública Federal Interna |  |  |  |  |  |  | 67.043.246.084 |
+| 28 843 | 0905 0455 0001 | Serviços da Dívida Pública Federal Interna - Nacional |  |  |  |  |  |  | 67.043.246.084 |
+|  |  |  | F | 2 | 0 | 90 | 0 | 144 | 67.043.246.084 |
+| 0907 | Operações Especiais: Refinanciamento da Dívida Interna | 519.429.477.719 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 841 | 0907 0365 | Refinanciamento da Dívida Pública Mobiliária Federal Interna |  |  |  |  |  |  | 519.429.477.719 |
+| 28 841 | 0907 0365 0001 | Refinanciamento da Dívida Pública Mobiliária Federal Interna - Nacional |  |  |  |  |  |  | 519.429.477.719 |
+|  |  |  | F | 6 | 0 | 90 | 0 | 143 | 519.429.477.719 |
+| TOTAL - FISCAL | 586.472.723.803 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 586.472.723.803 |  |  |  |  |  |  |  |  |
 
 BRUNO CÉSAR GROSSI DE SOUZA
 

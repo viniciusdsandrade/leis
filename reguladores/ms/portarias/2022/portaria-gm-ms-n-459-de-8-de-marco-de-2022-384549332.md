@@ -55,4 +55,7 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 Repasse de recursos financeiros no 1º Trimestre de 2022 para o estado do Espírito Santo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação</p></td>      <td rowspan="1" colspan="1"><p>Valor médio mensal aprovado em setembro, outubro e novembro/2021</p></td>      <td rowspan="1" colspan="1"><p>Valor de pagamento em janeiro, fevereiro e março de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>R$ 994.383,18</p></td>      <td rowspan="1" colspan="1"><p>R$ 994.383,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 994.383,18</p></td>      <td rowspan="1" colspan="1"><p>R$ 994.383,18</p></td>     </tr>    </tbody>   </table>
+| Unidade da Federação | Valor médio mensal aprovado em setembro, outubro e novembro/2021 | Valor de pagamento em janeiro, fevereiro e março de 2022 |
+| --- | --- | --- |
+| Espírito Santo | R$ 994.383,18 | R$ 994.383,18 |
+| Total | R$ 994.383,18 | R$ 994.383,18 |

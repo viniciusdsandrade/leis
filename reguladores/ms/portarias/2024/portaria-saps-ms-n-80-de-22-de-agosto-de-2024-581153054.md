@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.085266/2017-00</p></td>      <td rowspan="1" colspan="1"><p>XXX.189.531-XX</p></td>      <td rowspan="1" colspan="1"><p>ROSANA REYES GUERRA</p></td>      <td rowspan="1" colspan="1"><p>3505955</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>CACHOEIRA PAULISTA</p></td>      <td rowspan="1" colspan="1"><p>10/11/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.085266/2017-00 | XXX.189.531-XX | ROSANA REYES GUERRA | 3505955 | SP | CACHOEIRA PAULISTA | 10/11/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.085266/2017-00</p></td>      <td rowspan="1" colspan="1"><p>XXX.189.531-XX</p></td>      <td rowspan="1" colspan="1"><p>ROSANA REYES GUERRA</p></td>      <td rowspan="1" colspan="1"><p>3505955</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>VOTUPORANGA</p></td>      <td rowspan="1" colspan="1"><p>16/08/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.085266/2017-00 | XXX.189.531-XX | ROSANA REYES GUERRA | 3505955 | SP | VOTUPORANGA | 16/08/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -27,7 +27,11 @@ O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td></tr><tr><td><p>2</p></td><td><p>Cocamar Cooperativa Agroindustrial</p></td><td><p>79.114.450/0017-22</p></td></tr><tr><td><p>3</p></td><td><p>Cia. Iguaçu Café Solúvel</p></td><td><p>76.255.926/0001-90</p></td></tr><tr><td><p>4</p></td><td><p>Olam Agrícola Ltda.</p></td><td><p>07.028.528/0006-22</p></td></tr></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 2 | Cocamar Cooperativa Agroindustrial | 79.114.450/0017-22 |
+| 3 | Cia. Iguaçu Café Solúvel | 76.255.926/0001-90 |
+| 4 | Olam Agrícola Ltda. | 07.028.528/0006-22 |
 
 **Art. 2º.** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

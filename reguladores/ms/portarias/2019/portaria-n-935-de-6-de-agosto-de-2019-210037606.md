@@ -31,7 +31,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica desabilitado, como Unidade de Assistência de Alta Complexidade em Oncologia, com a exclusão do código de habilitação 17.06, o estabelecimento a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>TIPO DE HABILITAÇÃO</p></td><td><p>CNES</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CÓDIGO HABILITAÇÃO</p></td></tr><tr><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>ESTADUAL</p></td><td><p>UNACON</p></td><td><p>2673916</p></td><td><p>SARAH BRASÍLIA</p></td><td><p>17.06</p></td></tr></table>
+| UF | MUNICÍPIO | GESTÃO | TIPO DE HABILITAÇÃO | CNES | ESTABELECIMENTO | CÓDIGO HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| DF | BRASÍLIA | ESTADUAL | UNACON | 2673916 | SARAH BRASÍLIA | 17.06 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

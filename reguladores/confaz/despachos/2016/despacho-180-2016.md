@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>AUTUMN TECNOLOGIA DA INFORMAÇÃO LTDA</p> </td> <td> <p> </p> <p>42.777.219/0001-41</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0922016, nome: WINVR – Venda De Rodoviário, versão: 3.0.0.120, código MD5:</p> <p>3DDA98ADE0E892BACAE97CAA7DCA4962 *WINVR</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| AUTUMN TECNOLOGIA DA INFORMAÇÃO LTDA | 42.777.219/0001-41 | Laudo de Análise Funcional PAF-ECF número: POL0922016, nome: WINVR – Venda De Rodoviário, versão: 3.0.0.120, código MD5:<br>3DDA98ADE0E892BACAE97CAA7DCA4962 \*WINVR |
 
 2\. Faculdades Integradas Espírito Santense - FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>ITAPEMIRIM INFORMÁTICA LTDA.</p> <p> </p> </td> <td> <p> </p> <p>28.527.067/0001-06</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FAE0132016R1, nome: SIAPAF, versão: 02.16, código MD5:</p> <p>52CBA297F1FA59A4ECC2EF5B5F684F70</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ITAPEMIRIM INFORMÁTICA LTDA. | 28.527.067/0001-06 | Laudo de Análise Funcional PAF-ECF número: FAE0132016R1, nome: SIAPAF, versão: 02.16, código MD5:<br>52CBA297F1FA59A4ECC2EF5B5F684F70 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

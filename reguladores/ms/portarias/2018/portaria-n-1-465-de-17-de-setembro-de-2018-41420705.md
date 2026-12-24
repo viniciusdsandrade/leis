@@ -37,7 +37,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 18 PE 04</p></td></tr><tr><td><p>II - denominação: Clínica de Olhos Clovis de Azevedo Paiva</p></td></tr><tr><td><p>III - CNPJ: 24.131.849/0001-62</p></td></tr><tr><td><p>IV - CNES: 5224942</p></td></tr><tr><td><p>V - endereço: Rua Dom Bosco, nº 855, Bairro: Boa Vista, Recife/PE, CEP: 50.070-070.</p></td></tr></table>
+I - Nº do SNT: 2 11 18 PE 04
+
+II - denominação: Clínica de Olhos Clovis de Azevedo Paiva
+
+III - CNPJ: 24.131.849/0001-62
+
+IV - CNES: 5224942
+
+V - endereço: Rua Dom Bosco, nº 855, Bairro: Boa Vista, Recife/PE, CEP: 50.070-070.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de rim aos estabelecimentos de saúde a seguir identificados:
 
@@ -45,11 +53,29 @@ RIM: 24.08
 
 BAHIA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 01 10 BA 05</p></td></tr><tr><td><p>II - denominação: Hospital Calixto Midlej Filho - Santa Casa de Misericordia de Itabuna</p></td></tr><tr><td><p>III - CNPJ: 14.349.740/0002-23</p></td></tr><tr><td><p>IV - CNES: 2772280</p></td></tr><tr><td><p>V - endereço: Rua Antônio Muniz, nº 200, Bairro: Pontalzinho,</p><p>Itabuna/BA, CEP: 45603-023.</p></td></tr></table>
+I - Nº do SNT: 2 01 10 BA 05
+
+II - denominação: Hospital Calixto Midlej Filho - Santa Casa de Misericordia de Itabuna
+
+III - CNPJ: 14.349.740/0002-23
+
+IV - CNES: 2772280
+
+V - endereço: Rua Antônio Muniz, nº 200, Bairro: Pontalzinho,
+
+Itabuna/BA, CEP: 45603-023.
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 01 12 CE 04</p></td></tr><tr><td><p>II - denominação: Hospital Monte Klinikum</p></td></tr><tr><td><p>III - CNPJ: 29.435.005/0074-84</p></td></tr><tr><td><p>IV - CNES: 3055426</p></td></tr><tr><td><p>V - endereço: Rua República do Libanio, nº 747, Bairro: Meireles, Fortaleza/CE, CEP: 60.160-140.</p></td></tr></table>
+I - Nº do SNT: 2 01 12 CE 04
+
+II - denominação: Hospital Monte Klinikum
+
+III - CNPJ: 29.435.005/0074-84
+
+IV - CNES: 3055426
+
+V - endereço: Rua República do Libanio, nº 747, Bairro: Meireles, Fortaleza/CE, CEP: 60.160-140.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico e alogênico aparentado ao estabelecimento de saúde a seguir identificado:
 
@@ -59,7 +85,15 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 21 15 RS 01</p></td></tr><tr><td><p>II - denominação: Hospital Regina Novo Hamburgo - Associação Congregação de Santa Catarina</p></td></tr><tr><td><p>III - CNPJ: 91.681.361/0003-68</p></td></tr><tr><td><p>IV - CNES: 2232057</p></td></tr><tr><td><p>V - endereço: Av. Dr. Maurício Cardoso, nº 711, Bairro: Hamburgo Velho, Novo Hamburgo/RS, CEP: 93510-223.</p></td></tr></table>
+I - Nº do SNT: 2 21 15 RS 01
+
+II - denominação: Hospital Regina Novo Hamburgo - Associação Congregação de Santa Catarina
+
+III - CNPJ: 91.681.361/0003-68
+
+IV - CNES: 2232057
+
+V - endereço: Av. Dr. Maurício Cardoso, nº 711, Bairro: Hamburgo Velho, Novo Hamburgo/RS, CEP: 93510-223.
 
 **Art. 4°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -67,7 +101,11 @@ CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 18 PE 05</p></td></tr><tr><td><p>II - responsável técnico: Denizio Dantas de Almeida, oftalmologista, CRM 10825;</p></td></tr><tr><td><p>III - membro: Natalia Silva de Mesquita Parente, oftalmologista, CRM 17993.</p></td></tr></table>
+I - Nº do SNT 1 11 18 PE 05
+
+II - responsável técnico: Denizio Dantas de Almeida, oftalmologista, CRM 10825;
+
+III - membro: Natalia Silva de Mesquita Parente, oftalmologista, CRM 17993.
 
 **Art. 5°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -75,7 +113,17 @@ RIM: 24.08
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 12 CE 04</p></td></tr><tr><td><p>II - responsável técnico: José Anastácio Dias Neto, urologista, CRM 6926;</p></td></tr><tr><td><p>III - membro: Maria Luíza de Mattos Brito Oliveira Sales, nefrologista, CRM 4182;</p></td></tr><tr><td><p>IV - membro: Cláudia Maria Costa de Oliveira, nefrologista, CRM 4172;</p></td></tr><tr><td><p>V - membro: Ronaldo de Matos Esmeraldo, cirurgião geral e urologista, CRM 4102;</p></td></tr><tr><td><p>VI - membro: Fernando José Villar Nogueira Paes, nefrologista, CRM 6410.</p></td></tr></table>
+I - Nº do SNT 1 01 12 CE 04
+
+II - responsável técnico: José Anastácio Dias Neto, urologista, CRM 6926;
+
+III - membro: Maria Luíza de Mattos Brito Oliveira Sales, nefrologista, CRM 4182;
+
+IV - membro: Cláudia Maria Costa de Oliveira, nefrologista, CRM 4172;
+
+V - membro: Ronaldo de Matos Esmeraldo, cirurgião geral e urologista, CRM 4102;
+
+VI - membro: Fernando José Villar Nogueira Paes, nefrologista, CRM 6410.
 
 **Art. 6°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -83,11 +131,21 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 14 SP 41</p></td></tr><tr><td><p>II - responsável técnico: Maria Virgínia Rodrigues Franco Miyahara, oftalmologista, CRM 103205.</p></td></tr></table>
+I - Nº do SNT: 1 11 14 SP 41
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 02 SP 50</p></td></tr><tr><td><p>II - responsável técnico: Noé Luiz Mendes de Marchi, oftalmologista, CRM 62573;</p></td></tr><tr><td><p>III - membro: José Fernando de Albuquerque, oftalmologista, CRM 67595;</p></td></tr><tr><td><p>IV - membro: Alvio Isao Shiguematsu, oftalmologista, CRM 90370.</p></td></tr></table>
+II - responsável técnico: Maria Virgínia Rodrigues Franco Miyahara, oftalmologista, CRM 103205.
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 02 SP 84</p></td></tr><tr><td><p>II - responsável técnico: André Hamada, oftalmologista, CRM 67638.</p></td></tr></table>
+I - Nº do SNT: 1 11 02 SP 50
+
+II - responsável técnico: Noé Luiz Mendes de Marchi, oftalmologista, CRM 62573;
+
+III - membro: José Fernando de Albuquerque, oftalmologista, CRM 67595;
+
+IV - membro: Alvio Isao Shiguematsu, oftalmologista, CRM 90370.
+
+I - Nº do SNT 1 11 02 SP 84
+
+II - responsável técnico: André Hamada, oftalmologista, CRM 67638.
 
 **Art. 7°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -99,9 +157,45 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 02 SP 120</p></td></tr><tr><td><p>II - responsável técnico: Katya Parísio, hematologista e hemoterapeuta, CRM 46138;</p></td></tr><tr><td><p>III - membro: José Salvador Rodrigues de Oliveira, hematologista e hemoterapeuta, CRM 32020;</p></td></tr><tr><td><p>IV - membro: Vivian Aparecida Zanão, oncologista, CRM 83341;</p></td></tr><tr><td><p>V - membro: Ana Marcela Rojas Fonseca, hematologista e hemoterapeuta, CRM 129124;</p></td></tr><tr><td><p>VI - membro: Sandra Serson Rohr, hematologista e hemoterapeuta, CRM 108355;</p></td></tr><tr><td><p>VII - membro: Elaine Maria Borges Mancilha, hematologista e hemoterapeuta, CRM 139946;</p></td></tr><tr><td><p>VIII - membro: Alessandro Clayton da Cruz, hematologista e hemoterapeuta, CRM 115240;</p></td></tr><tr><td><p>IX- membro: Flávia Martins Novoa, hematologista e hemoterapeuta, CRM 149832.</p></td></tr></table>
+I - Nº do SNT: 1 21 02 SP 120
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 14 SP 58</p></td></tr><tr><td><p>II - responsável técnico: Vanderson Geraldo Rocha, hematologista e hemoterapeuta, CRM 144445;</p></td></tr><tr><td><p>III - membro: Aliana Meneses Ferreira, hematologista e hemoterapeuta, CRM 158591;</p></td></tr><tr><td><p>IV - membro: Erick Menezes Xavier, hematologista, CRM 142596;</p></td></tr><tr><td><p>V - membro: Jayr Schmidt Filho, hematologista e hemoterapeuta, CRM 127063;</p></td></tr><tr><td><p>VI - membro: Lívia Caroline Bezerra Mariano, hematologista e hemoterapeuta, CRM 135006;</p></td></tr><tr><td><p>VII - membro: Marina de Mattos Nascimento, hematologista e hemoterapeuta, CRM 131649;</p></td></tr><tr><td><p>VIII - membro: Marina Fonseca Dias dos Santos, hematologista e hemoterapeuta, CRM 121846;</p></td></tr><tr><td><p>IX - membro: Thales Dalessandro Meneguin Pereira, hematologista e hemoterapeuta, CRM 112136;</p></td></tr><tr><td><p>X - membro: Madson Correia de Farias, hematologista e hemoterapeuta, CRM 159960;</p></td></tr><tr><td><p>XI - membro: Marcelo Junqueira Atanázio, hematologista e hemoterapeuta, CRM 151735.</p></td></tr></table>
+II - responsável técnico: Katya Parísio, hematologista e hemoterapeuta, CRM 46138;
+
+III - membro: José Salvador Rodrigues de Oliveira, hematologista e hemoterapeuta, CRM 32020;
+
+IV - membro: Vivian Aparecida Zanão, oncologista, CRM 83341;
+
+V - membro: Ana Marcela Rojas Fonseca, hematologista e hemoterapeuta, CRM 129124;
+
+VI - membro: Sandra Serson Rohr, hematologista e hemoterapeuta, CRM 108355;
+
+VII - membro: Elaine Maria Borges Mancilha, hematologista e hemoterapeuta, CRM 139946;
+
+VIII - membro: Alessandro Clayton da Cruz, hematologista e hemoterapeuta, CRM 115240;
+
+IX- membro: Flávia Martins Novoa, hematologista e hemoterapeuta, CRM 149832.
+
+I - Nº do SNT: 1 21 14 SP 58
+
+II - responsável técnico: Vanderson Geraldo Rocha, hematologista e hemoterapeuta, CRM 144445;
+
+III - membro: Aliana Meneses Ferreira, hematologista e hemoterapeuta, CRM 158591;
+
+IV - membro: Erick Menezes Xavier, hematologista, CRM 142596;
+
+V - membro: Jayr Schmidt Filho, hematologista e hemoterapeuta, CRM 127063;
+
+VI - membro: Lívia Caroline Bezerra Mariano, hematologista e hemoterapeuta, CRM 135006;
+
+VII - membro: Marina de Mattos Nascimento, hematologista e hemoterapeuta, CRM 131649;
+
+VIII - membro: Marina Fonseca Dias dos Santos, hematologista e hemoterapeuta, CRM 121846;
+
+IX - membro: Thales Dalessandro Meneguin Pereira, hematologista e hemoterapeuta, CRM 112136;
+
+X - membro: Madson Correia de Farias, hematologista e hemoterapeuta, CRM 159960;
+
+XI - membro: Marcelo Junqueira Atanázio, hematologista e hemoterapeuta, CRM 151735.
 
 **Art. 8°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico e alogênico aparentado à equipe de saúde a seguir identificada:
 
@@ -111,7 +205,11 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 15 RS 02</p></td></tr><tr><td><p>II - responsável técnico: Cláudio da Cruz Baungarten, hematologista e hemoterapeuta, CRM 21206;</p></td></tr><tr><td><p>III - membro: Monique Nervo, hematologista e hemoterapeuta, CRM 31070.</p></td></tr></table>
+I - Nº do SNT: 1 21 15 RS 02
+
+II - responsável técnico: Cláudio da Cruz Baungarten, hematologista e hemoterapeuta, CRM 21206;
+
+III - membro: Monique Nervo, hematologista e hemoterapeuta, CRM 31070.
 
 **Art. 9°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

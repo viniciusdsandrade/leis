@@ -35,13 +35,53 @@ Considerando a manifestação favorável da respectiva Secretaria Estadual de Sa
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 72 14 SP 01</p></td></tr><tr><td><p>II - denominação: Hospital Israelita Albert Einstein</p></td></tr><tr><td><p>III - CNPJ: 60.765.823/0001-30</p></td></tr><tr><td><p>IV - CNES: 2058391</p></td></tr><tr><td><p>V - endereço: Avenida Albert Einstein, s/nº, Bairro: Morumbi, São Paulo/SP, CEP: 05.652-900.</p></td></tr></table>
+I - Nº do SNT: 2 72 14 SP 01
+
+II - denominação: Hospital Israelita Albert Einstein
+
+III - CNPJ: 60.765.823/0001-30
+
+IV - CNES: 2058391
+
+V - endereço: Avenida Albert Einstein, s/nº, Bairro: Morumbi, São Paulo/SP, CEP: 05.652-900.
 
 **Art. 2º** Fica redefinida a autorização para realizar retirada e transplante de intestino delgado e multivisceral à equipe de saúde a seguir identificada:
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 72 14 SP 05</p></td></tr><tr><td><p>II - responsável técnico: Sérgio Paiva Meira Filho, cirurgião do aparelho digestivo, CRM 89202;</p></td></tr><tr><td><p>III - membro: Rodrigo Andrey Rocco, clínico geral, CRM 127629;</p></td></tr><tr><td><p>IV - membro: Roberto Ferreira Meirelles Junior, cirurgião do aparelho digestivo, CRM 59696;</p></td></tr><tr><td><p>V - membro: Jefferson André da Silva Alves, cirurgião do aparelho digestivo, CRM 143316;</p></td></tr><tr><td><p>VI - membro: Rafael Antônio Arruda Pecora, cirurgião do aparelho digestivo, CRM 93933;</p></td></tr><tr><td><p>VII - membro: Bianca Della Guardia, gastroenterologista, CRM 82774;</p></td></tr><tr><td><p>VIII - membro: Celso Eduardo Lourenço Matielo, gastroenterologista, CRM 87423;</p></td></tr><tr><td><p>IX - membro: Fernando Luis Pandullo, gastroenterologista, CRM 72018;</p></td></tr><tr><td><p>X - membro: Guilherme Eduardo Gonçalves Felga, gastroenterologista, CRM 122055;</p></td></tr><tr><td><p>XI - membro: Lilian Amorim Curvelo, gastroenterologista, CRM 78526;</p></td></tr><tr><td><p>XII - membro: Marcio Dias de Almeida, gastroenterologista, CRM 75701;</p></td></tr><tr><td><p>XIII - membro: Flávio Takaoka, anestesiologista, CRM 31745;</p></td></tr><tr><td><p>XIV - membro: Rogério Povoa Barbosa anestesiologista, CRM 108354;</p></td></tr><tr><td><p>XV - membro: Bruno Bindi, cirurgião do aparelho digestivo, CRM 120855;</p></td></tr><tr><td><p>XVI - membro: Pamela Tung Pedroso, cirurgiã geral, CRM 120093;</p></td></tr><tr><td><p>XVII - membro: Igor Lepski Calil, cirurgião do aparelho digestivo, CRM 130079.</p></td></tr></table>
+I - Nº do SNT: 1 72 14 SP 05
+
+II - responsável técnico: Sérgio Paiva Meira Filho, cirurgião do aparelho digestivo, CRM 89202;
+
+III - membro: Rodrigo Andrey Rocco, clínico geral, CRM 127629;
+
+IV - membro: Roberto Ferreira Meirelles Junior, cirurgião do aparelho digestivo, CRM 59696;
+
+V - membro: Jefferson André da Silva Alves, cirurgião do aparelho digestivo, CRM 143316;
+
+VI - membro: Rafael Antônio Arruda Pecora, cirurgião do aparelho digestivo, CRM 93933;
+
+VII - membro: Bianca Della Guardia, gastroenterologista, CRM 82774;
+
+VIII - membro: Celso Eduardo Lourenço Matielo, gastroenterologista, CRM 87423;
+
+IX - membro: Fernando Luis Pandullo, gastroenterologista, CRM 72018;
+
+X - membro: Guilherme Eduardo Gonçalves Felga, gastroenterologista, CRM 122055;
+
+XI - membro: Lilian Amorim Curvelo, gastroenterologista, CRM 78526;
+
+XII - membro: Marcio Dias de Almeida, gastroenterologista, CRM 75701;
+
+XIII - membro: Flávio Takaoka, anestesiologista, CRM 31745;
+
+XIV - membro: Rogério Povoa Barbosa anestesiologista, CRM 108354;
+
+XV - membro: Bruno Bindi, cirurgião do aparelho digestivo, CRM 120855;
+
+XVI - membro: Pamela Tung Pedroso, cirurgiã geral, CRM 120093;
+
+XVII - membro: Igor Lepski Calil, cirurgião do aparelho digestivo, CRM 130079.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido no § 5º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

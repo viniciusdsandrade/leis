@@ -25,6 +25,10 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 214 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 3 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p> </p> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>TEC MAIS COMPUTADORES LTDA EPP</p> </td> <td> <p>08.893.421/0001-09</p> </td> <td> <p>Av. Getúlio Vargas, 4654</p> <p>Bairro: Carneirinhos</p> <p>João Monlevade/MG</p> <p>CEP: 35930-003</p> </td> </tr><tr><td> <p>STENIO GARCIA DA LUZ ARAUJO</p> </td> <td> <p>16.680.069/0001-43</p> </td> <td> <p>Rua Francisco Souza Ramos, 344</p> <p>Bairro: Centro</p> <p>Cuparaque/MG</p> <p>CEP: 35.246-000</p> </td> </tr><tr><td> <p>SWLMAQ DO BRASIL AUTOMAÇÃO COMERCIAL LTDA</p> </td> <td> <p>21.700.760/0007-77</p> </td> <td> <p>Rua André Martins Andrade Filho, 301</p> <p>Bairro: Cruzeiro</p> <p>Itajubá/MG</p> <p>CEP: 37.500-210</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| TEC MAIS COMPUTADORES LTDA EPP | 08.893.421/0001-09 | Av. Getúlio Vargas, 4654<br>Bairro: Carneirinhos<br>João Monlevade/MG<br>CEP: 35930-003 |
+| STENIO GARCIA DA LUZ ARAUJO | 16.680.069/0001-43 | Rua Francisco Souza Ramos, 344<br>Bairro: Centro<br>Cuparaque/MG<br>CEP: 35.246-000 |
+| SWLMAQ DO BRASIL AUTOMAÇÃO COMERCIAL LTDA | 21.700.760/0007-77 | Rua André Martins Andrade Filho, 301<br>Bairro: Cruzeiro<br>Itajubá/MG<br>CEP: 37.500-210 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

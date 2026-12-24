@@ -29,4 +29,6 @@ FELIPE PROENÇO DE OLIVEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.009904/2019-40</p></td>      <td rowspan="1" colspan="1"><p>XXX.990.451-XX</p></td>      <td rowspan="1" colspan="1"><p>SAMUEL LEVY FIGUEIRO WANDERLEY FRANCA</p></td>      <td rowspan="1" colspan="1"><p>3507180</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>DIADEMA</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.009904/2019-40 | XXX.990.451-XX | SAMUEL LEVY FIGUEIRO WANDERLEY FRANCA | 3507180 | SP | DIADEMA | 08/04/2024 |

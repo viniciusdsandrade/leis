@@ -33,7 +33,11 @@ Art. 1ºFica efetivado o remanejamento de valores destinados ao custeio das aç�
 
 **§1º** O total do recurso MAC anual do Estado do Tocantins, fica assim distribuído:
 
-<table><tr></tr><tr><td><p>Destinação</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>Fundo Estadual de Saúde</p></td><td><p>268.389.582,54</p></td></tr><tr><td><p>Fundos Municipais de Saúde</p></td><td><p>122.144.347,67</p></td></tr><tr><td><p>TOTAL</p></td><td><p>390.533.930,21</p></td></tr></table>
+| Destinação | Valor Anual (R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | 268.389.582,54 |
+| Fundos Municipais de Saúde | 122.144.347,67 |
+| TOTAL | 390.533.930,21 |
 
 **§2º** O Estado e Municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br.
 

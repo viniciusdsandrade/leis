@@ -37,7 +37,9 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 15 SP 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Gustavo Alves Rapassi, cirurgião geral, CRM 188022 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 15 SP 36
+
+IX - membro: Gustavo Alves Rapassi, cirurgião geral, CRM 188022 - SP.
 
 **Art. 2°** Fica incluído na equipe de transplante habilitada no art. 6º da Portaria nº 1.343/SAES/MS, de 22 de novembro de 2019, publicada no Diário Oficial da União nº 228, de 26 de novembro de 2019, Seção 1, página 54, o membro a seguir:
 
@@ -49,7 +51,9 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 19 DF 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Nina de Oliveira e Oliveira, hematologista e hemoterapeuta, CRM 21249 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 19 DF 11
+
+V - membro: Nina de Oliveira e Oliveira, hematologista e hemoterapeuta, CRM 21249 - DF.
 
 **Art. 3°** Ficam incluídos na equipe de transplante habilitada no art. 3° da Portaria nº 107/SAES/MS, de 11 de fevereiro de 2020, publicada no Diário Oficial da União nº 32, de 14 de fevereiro de 2020, Seção 1, página 102, os membros a seguir:
 
@@ -57,7 +61,11 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 20 SP 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Caio Augusto de Souza Nery, ortopedista e traumatologista, CRM 37403 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Mario Carneiro Filho, ortopedista e traumatologista, CRM 37568 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 20 SP 06
+
+XIII - membro: Caio Augusto de Souza Nery, ortopedista e traumatologista, CRM 37403 - SP;
+
+XIV - membro: Mario Carneiro Filho, ortopedista e traumatologista, CRM 37568 - SP.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

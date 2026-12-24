@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CUSTEIO</p></td><td></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>313010</p></td><td><p>MG</p></td><td><p>Igarapé</p></td><td><p>7533934</p></td><td><p>Municipal</p></td><td><p>116442</p></td><td><p>Opção III</p></td><td></td><td><p>82.01 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO III</p></td><td><p>NÃO</p></td><td><p>R$ 840.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CUSTEIO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | AMAZÔNIA LEGAL | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 313010 | MG | Igarapé | 7533934 | Municipal | 116442 | Opção III | 82.01 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO III | NÃO | R$ 840.000,00 |

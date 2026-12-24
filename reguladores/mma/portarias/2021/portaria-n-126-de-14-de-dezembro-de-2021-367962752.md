@@ -89,7 +89,13 @@ h) A Visita Guiada VIP Noturna terá um preço fixo de R$ 1.661,00 (um mil, seis
 
 i) Resumo dos serviços e preços:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>SERVIÇO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>DIURNO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>NOTURNO</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Visita Guiada Premium</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 332,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 554,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Visita Guiada Premium Express</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 221,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>não disponível</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Transporte Circular</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 33,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>não disponível</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Visita Guiada a Pé</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 22,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 55,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Visita Guiada VIP</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 1.107,00</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>R$ 1.661,00</p> 			</td> 		</tr> 	</tbody> </table>
+| SERVIÇO | DIURNO | NOTURNO |
+| --- | --- | --- |
+| Visita Guiada Premium | R$ 332,00 | R$ 554,00 |
+| Visita Guiada Premium Express | R$ 221,00 | não disponível |
+| Transporte Circular | R$ 33,00 | não disponível |
+| Visita Guiada a Pé | R$ 22,00 | R$ 55,00 |
+| Visita Guiada VIP | R$ 1.107,00 | R$ 1.661,00 |
 
 j) Os valores dos ingressos para o Arboreto não estão inclusos e estão determinados em portaria específica vigente;
 

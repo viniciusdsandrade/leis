@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154498
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154498/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154498"
-sha256_texto: "9167bd83e95ce04278e4b8819c851ec16fd21bde6e99cce685ce7c1b4049d87e"
+sha256_texto: "4127fa62fef76a3390b97b9e996727e1532995fec36b8eae313af5e82936aa1f"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 2, de 29 de outubro de 2026
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE/MS, no uso de suas atrib
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Nº do    Dossiê</p>    </td>   </tr>   <tr>    <td>    <p>VANESSA    JULIANA ROSENDO CORREIA DA SILVA</p>    </td>    <td>    <p>000.XXX.XXX-07</p>    </td>    <td>    <p>10140.734220/2026-37</p>    </td>   </tr>  </table>
+| Nome | CPF | Nº do Dossiê |
+| --- | --- | --- |
+| VANESSA JULIANA ROSENDO CORREIA DA SILVA | 000.XXX.XXX-07 | 10140.734220/2026-37 |
 
 **Art. 2º** - Este ato Declaratório entrará em vigor na data de sua publicação no Diário Oficial da União.
 

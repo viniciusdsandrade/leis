@@ -49,4 +49,13 @@ ANDRÉ PEPITONE DA NÓBREGA
 
 ANEXO I Módulos das Regras de Comercialização
 
-<table><tr></tr><tr><td><p><strong>Módulo</strong></p></td><td><p>Vigência</p></td><td><p>Versão aprovada</p></td></tr><tr><td><p>Tratamento de Exposições</p></td><td><p>jan/2019</p></td><td><p>2019.4.0</p></td></tr><tr><td><p>Tratamento de Exposições</p></td><td><p>jan/2020</p></td><td><p>2020.3.0</p></td></tr><tr><td><p>Encargos</p></td><td><p>jan/2019</p></td><td><p>2019.5.0</p></td></tr><tr><td><p>Encargos</p></td><td><p>jan/2020</p></td><td><p>2020.3.0</p></td></tr><tr><td><p>Consolidação de Resultados</p></td><td><p>jan/2019</p></td><td><p>2019.2.0</p></td></tr><tr><td><p>Consolidação de Resultados</p></td><td><p>jan/2020</p></td><td><p>2020.3.0</p></td></tr><tr><td><p>Ajuste de Contabilização e Recontabilização</p></td><td><p>jan/2019</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Ajuste de Contabilização e Recontabilização</p></td><td><p>jan/2020</p></td><td><p>2020.3.0</p></td></tr></table>
+| **Módulo** | Vigência | Versão aprovada |
+| --- | --- | --- |
+| Tratamento de Exposições | jan/2019 | 2019.4.0 |
+| Tratamento de Exposições | jan/2020 | 2020.3.0 |
+| Encargos | jan/2019 | 2019.5.0 |
+| Encargos | jan/2020 | 2020.3.0 |
+| Consolidação de Resultados | jan/2019 | 2019.2.0 |
+| Consolidação de Resultados | jan/2020 | 2020.3.0 |
+| Ajuste de Contabilização e Recontabilização | jan/2019 | 2019.1.0 |
+| Ajuste de Contabilização e Recontabilização | jan/2020 | 2020.3.0 |

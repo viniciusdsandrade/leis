@@ -21,7 +21,26 @@ O Conselho Universitário da Universidade Federal de Ouro Preto, em sua Reunião
 
 **Art. 1º** Homologar o resultado final do Concurso Público para o provimento de cargos da carreira Técnico-Administrativa em Educação, objeto do EDITAL PROGEP Nº 87, de 21 de dezembro de 2023, conforme disposto:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Cargo: 207 - Farmacêutico/Análises clínicas, Biologia molecular, Histopatologia, Histoquímica, Imunocitoquímica, Imunogenética e histocompatibilidade,Imunohistoquímica, Imunologia clínica, Imunopatologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CAMPUS: OURO PRETO/MARIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102034</p></td>      <td rowspan="1" colspan="1"><p>FLAVIA MONTEIRO FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>91,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100772</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA KAROLINE VIEIRA DA SILVA TORCHELSEN</p></td>      <td rowspan="1" colspan="1"><p>88,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101432</p></td>      <td rowspan="1" colspan="1"><p>ADRIANA DE SOUZA ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>87,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102886</p></td>      <td rowspan="1" colspan="1"><p>AYSLAN BARRA</p></td>      <td rowspan="1" colspan="1"><p>83,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103481</p></td>      <td rowspan="1" colspan="1"><p>THAMIRIS VILELA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103262</p></td>      <td rowspan="1" colspan="1"><p>RENATA REBECA PEREIRA E SILVA</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102626</p></td>      <td rowspan="1" colspan="1"><p>MYRIAN AUGUSTA ARAUJO NEVES DO VALLE</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: NEGROS (PRETOS E PARDOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidato aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: PcD (Pessoa com Deficiência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Cargo: 207 - Farmacêutico/Análises clínicas, Biologia molecular, Histopatologia, Histoquímica, Imunocitoquímica, Imunogenética e histocompatibilidade,Imunohistoquímica, Imunologia clínica, Imunopatologia</td></tr>
+<tr><td colspan="4">CAMPUS: OURO PRETO/MARIANA</td></tr>
+<tr><td colspan="4">MODALIDADE: AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>INSCRIÇÃO</td><td>NOME</td><td>PONTUAÇÃO</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td>102034</td><td>FLAVIA MONTEIRO FERREIRA</td><td>91,00</td><td>1º</td></tr>
+<tr><td>100772</td><td>FERNANDA KAROLINE VIEIRA DA SILVA TORCHELSEN</td><td>88,00</td><td>2º</td></tr>
+<tr><td>101432</td><td>ADRIANA DE SOUZA ANDRADE</td><td>87,00</td><td>3º</td></tr>
+<tr><td>102886</td><td>AYSLAN BARRA</td><td>83,00</td><td>4º</td></tr>
+<tr><td>103481</td><td>THAMIRIS VILELA PEREIRA</td><td>82,00</td><td>5º</td></tr>
+<tr><td>103262</td><td>RENATA REBECA PEREIRA E SILVA</td><td>80,00</td><td>6º</td></tr>
+<tr><td>102626</td><td>MYRIAN AUGUSTA ARAUJO NEVES DO VALLE</td><td>80,00</td><td>7º</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: NEGROS (PRETOS E PARDOS)</td></tr>
+<tr><td colspan="4">Não houve candidato aprovado</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: PcD (Pessoa com Deficiência)</td></tr>
+<tr><td colspan="4">Não houve candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** O prazo de validade do Concurso Público de Provas e Títulos, tratado nesta Resolução, será de dois anos, prorrogável por igual período, contado a partir da data de publicação da homologação do concurso no Diário Oficial da União, conforme o disposto no item 1.5 do Edital PROGEP 87/2023.
 

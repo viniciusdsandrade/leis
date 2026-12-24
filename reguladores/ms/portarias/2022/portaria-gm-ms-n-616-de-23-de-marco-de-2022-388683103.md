@@ -45,4 +45,6 @@ RODRIGO OTAVIO MOREIRA DA CRUZ
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>160030</p></td>      <td rowspan="1" colspan="1"><p>MACAPÁ</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL SÃO CAMILO E SÃO LUIS</p></td>      <td rowspan="1" colspan="1"><p>2020890</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>15.04 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| AP | 160030 | MACAPÁ | HOSPITAL SÃO CAMILO E SÃO LUIS | 2020890 | ESTADUAL | 15.04 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE |

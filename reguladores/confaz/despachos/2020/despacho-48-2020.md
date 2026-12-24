@@ -27,10 +27,14 @@ I - Não constatado “não conformidade”:
 
 a) Instituto de Pesquisas Tecnológicas do Estado de São Paulo S/A – IPT
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Microsoft Informática Ltda.</p> <p>Avenida Presidente Juscelino Kubitscheck, 1.909 Torre Sul, 18º andar – cj. 181, Vila Nova Conceição</p> <p>São Paulo/SP</p> <p>CEP: 04.551-065</p> </td> <td> <p>60.316.817/0001-03</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IPT0762020</p> <p>Nome: Microsoft Dynamics AX</p> <p>Versão: 6.3.6000.10242</p> <p>Código MD5: 94F0E68076142AFDA7181F76BB66EBEB POS</p> <p>Data do término da análise: 26/06/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Microsoft Informática Ltda.<br>Avenida Presidente Juscelino Kubitscheck, 1.909 Torre Sul, 18º andar – cj. 181, Vila Nova Conceição<br>São Paulo/SP<br>CEP: 04.551-065 | 60.316.817/0001-03 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IPT0762020<br>Nome: Microsoft Dynamics AX<br>Versão: 6.3.6000.10242<br>Código MD5: 94F0E68076142AFDA7181F76BB66EBEB POS<br>Data do término da análise: 26/06/2020 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Gdoor Sistemas Ltda</p> <p>Rua Marechal Deodoro, 1280, Sala 402, Centro</p> <p>Concórdia/SC</p> <p>CEP: 89.700-055</p> </td> <td> <p>09.358.661/0001-68</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3542020</p> <p>Nome: GDOOR PRO</p> <p>Versão: 2.0.0</p> <p>Código MD5: A653B40157AF4A5A9FA288AA5FB3B8C1</p> <p>Data do término da análise: 07/07/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Gdoor Sistemas Ltda<br>Rua Marechal Deodoro, 1280, Sala 402, Centro<br>Concórdia/SC<br>CEP: 89.700-055 | 09.358.661/0001-68 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3542020<br>Nome: GDOOR PRO<br>Versão: 2.0.0<br>Código MD5: A653B40157AF4A5A9FA288AA5FB3B8C1<br>Data do término da análise: 07/07/2020 |
 
 BRUNO PESSANHA NEGRIS

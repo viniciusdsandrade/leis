@@ -37,4 +37,6 @@ ROGÉRIO MARINHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jaraguá do Sul</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>4170.2.3003</p></td>      <td rowspan="1" colspan="1"><p>Obras de Qualificação Viária do Município de Jaraguá do Sul-SC.</p></td>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal (CAIXA)</p></td>      <td rowspan="1" colspan="1"><p>15.656.111,34</p></td>     </tr>    </tbody>   </table>
+| Município | UF | Protocolo | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- |
+| Jaraguá do Sul | SC | 4170.2.3003 | Obras de Qualificação Viária do Município de Jaraguá do Sul-SC. | Caixa Econômica Federal (CAIXA) | 15.656.111,34 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54188/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54188/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54188"
-sha256_texto: "cdb37ca21704478ff2bba9c08c2e6b64b0c1174003ba7b2173d58cdc463556c6"
+sha256_texto: "7e0cb2f043126a1ca6b9e417bade89b309e916358e55585edbc91c1acea2cb35"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/JPA nº 87, de 15 de julho de 2014
@@ -25,7 +25,10 @@ A DELEGADA SUBSTITUTA DA RECEITA FEDERAL DO BRASIL EM JOÃO PESSOA/PB, tendo em 
 
 **Art. 1º** - Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos incisos II e XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000, combinado com os itens II e XI, do art 2º, da Resolução CG/REFIS nº 09/2001– inobservância de exigências, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 01 de agosto de 2014, conforme Despacho Decisório exarado nos processos administrativos a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.606.893/0001-00</p>  		</td>  		<td>  			<p>ALVES  			DE MACEDO &amp; CIA LTDA - ME</p>  		</td>  		<td>  			<p>14747.720156/2013-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.730.491/0001-38</p>  		</td>  		<td>  			<p>COMPORT  			CONSTR. PROJ. E ORÇAMENTO LTDA - EPP</p>  		</td>  		<td>  			<p>14747-720541/2014-42</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 12.606.893/0001-00 | ALVES DE MACEDO &amp; CIA LTDA - ME | 14747.720156/2013-14 |
+| 08.730.491/0001-38 | COMPORT CONSTR. PROJ. E ORÇAMENTO LTDA - EPP | 14747-720541/2014-42 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

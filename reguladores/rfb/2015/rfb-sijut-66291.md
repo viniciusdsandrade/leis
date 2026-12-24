@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66291/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66291/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66291"
-sha256_texto: "c91a3420dbc3969243cb2d88d83aef782c7977c25d4b01349a4e7d8e17bbdbcd"
+sha256_texto: "d91da56ba2d802cbc7443e410a67639d9fd86eface13cdf841d1b5d2ed58ec6b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF06 nº 5, de 14 de julho de 2015
@@ -27,13 +27,20 @@ O SUPERINTENDENTE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL NA 6ª REGIÃO FISCAL,
 
 **Art. 2º** Este regime aplica-se, exclusivamente, aos produtos abaixo relacionados, que serão remetidos com substituição do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do produto</p>    </td>    <td>    <p>Código TIPI</p>    </td>   </tr>   <tr>    <td>    <p>Misturas de substâncias    odoríferas e misturas (incluindo as soluções alcoólicas) à base de uma ou    mais destas substâncias, dos tipos utilizados como matérias básicas para a    indústria; outras preparações à base de substâncias odoríferas, dos tipos    utilizados para fabricação de bebidas. </p>    </td>    <td rowspan="3">    <p>3302.90.90</p>    </td>   </tr>   <tr>    <td>    <p>-Outras</p>    </td>   </tr>   <tr>    <td>    <p>Outras</p>    </td>   </tr>  </table>
+<table>
+<tr><td>Descrição do produto</td><td>Código TIPI</td></tr>
+<tr><td>Misturas de substâncias odoríferas e misturas (incluindo as soluções alcoólicas) à base de uma ou mais destas substâncias, dos tipos utilizados como matérias básicas para a indústria; outras preparações à base de substâncias odoríferas, dos tipos utilizados para fabricação de bebidas.</td><td rowspan="3">3302.90.90</td></tr>
+<tr><td>-Outras</td></tr>
+<tr><td>Outras</td></tr>
+</table>
 
 **Parágrafo único.** O regime não se aplica ao IPI devido no desembaraço aduaneiro de produtos de procedência estrangeira.
 
 **Art. 3º** Os produtos constantes do art. 2º serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados na industrialização do seguinte produto:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do produto</p>  		</td>  		<td>  			<p>Finalidade</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sabão.   			Ex 01 – Sabão</p>  		</td>  		<td>  			<p>Industrialização</p>  		</td>  		<td>  			<p>3401.11.90</p>  		</td>  	</tr>  </table>
+| Descrição do produto | Finalidade | Código TIPI |
+| --- | --- | --- |
+| Sabão. Ex 01 – Sabão | Industrialização | 3401.11.90 |
 
 **Art. 4º** Este Ato Declaratório não convalida a classificação fiscal dos produtos, nem a correspondente alíquota, como discriminados pela requerente no Termo de Compromisso.
 

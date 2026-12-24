@@ -39,7 +39,13 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 BAHIA
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>Salvador/BA</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Maternidade Professor Jose Maria de Magalhães Neto</p></td></tr><tr><td><p>CNES</p></td><td><p>3956369</p></td></tr><tr><td><p>Nível de Referência</p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Código de Habilitação</p></td><td><p>14.14</p></td></tr><tr><td><p>Nº de leitos GAR</p></td><td><p>80</p></td></tr></table>
+| Município | Salvador/BA |
+| --- | --- |
+| Estabelecimento de Saúde | Maternidade Professor Jose Maria de Magalhães Neto |
+| CNES | 3956369 |
+| Nível de Referência | Tipo 2 |
+| Código de Habilitação | 14.14 |
+| Nº de leitos GAR | 80 |
 
 **Parágrafo único.** O estabelecimento de saúde está sujeito à avaliação por técnicos da Secretaria de Atenção à Saúde (SAS/MS) e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, poderá ter suspensos os efeitos de sua habilitação.
 

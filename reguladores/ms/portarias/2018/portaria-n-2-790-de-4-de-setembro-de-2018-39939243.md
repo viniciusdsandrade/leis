@@ -63,4 +63,8 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>GO</p></td><td><p>TERESINA DE GOIAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE TERESINA DE GOIAS</p></td><td><p>36000217797201800</p></td><td><p>29350003</p></td><td><p>85.000,00</p></td><td><p>85.000,00</p></td><td><p>10122201545250052</p></td></tr><tr><td><p>MS</p></td><td><p>SELVIRIA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000217855201800</p></td><td><p>14510001</p></td><td><p>181.927,00</p></td><td><p>181.927,00</p></td><td><p>10122201545250054</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>266.927,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | TERESINA DE GOIAS | FUNDO MUNICIPAL DE SAUDE DE TERESINA DE GOIAS | 36000217797201800 | 29350003 | 85.000,00 | 85.000,00 | 10122201545250052 |
+| MS | SELVIRIA | FUNDO MUNICIPAL DE SAUDE | 36000217855201800 | 14510001 | 181.927,00 | 181.927,00 | 10122201545250054 |
+| TOTAL | 2 PROPOSTAS |  | 266.927,00 |  |  |  |  |

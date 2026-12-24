@@ -195,7 +195,9 @@ O SUPERINTENDENTE da Superintendência Regional do Incra em xxxxxx, nomeado pela
 
 1.2 Os valores e condições de pagamento do imóvel ficam assim estabelecidos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Área (ha)</p></td>      <td rowspan="1" colspan="1"><p>Valor do Hectare</p></td>      <td rowspan="1" colspan="1"><p>Valor do Imóvel</p></td>      <td rowspan="1" colspan="1"><p>Forma de Pagamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>xxxx,xxxx</p></td>      <td rowspan="1" colspan="1"><p>xxx,xx</p></td>      <td rowspan="1" colspan="1"><p>xxx,xx</p></td>      <td rowspan="1" colspan="1"><p>Conforme estabelecido no título</p></td>     </tr>    </tbody>   </table>
+| Área (ha) | Valor do Hectare | Valor do Imóvel | Forma de Pagamento |
+| --- | --- | --- | --- |
+| xxxx,xxxx | xxx,xx | xxx,xx | Conforme estabelecido no título |
 
 2\. CLÁUSULA SEGUNDA
 

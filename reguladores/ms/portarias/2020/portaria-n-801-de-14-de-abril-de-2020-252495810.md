@@ -51,6 +51,233 @@ LUIZ HENRIQUE MANDETTA
 
 Códigos das Identificações Nacionais de Equipe - INE certificados no 3º ciclo de PMAQ e credenciados como equipe de Atenção Primária - eAP
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>INE</p></td><td><p>Novo Credenciamento - eAP</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>0001571621</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>0001571796</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>0001571869</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>0001571885</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>0001571907</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>0001571923</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>0001571931</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>0001571966</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>0001571974</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>0001571982</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>0001572024</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>0001572032</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>0001572334</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>SÃO FÉLIX DO XINGU</p></td><td><p>150730</p></td><td><p>0000031437</p></td><td><p>1</p></td></tr><tr><td><p>BA</p></td><td><p>FEIRA DE SANTANA</p></td><td><p>291080</p></td><td><p>0000190411</p></td><td><p>1</p></td></tr><tr><td><p>BA</p></td><td><p>FEIRA DE SANTANA</p></td><td><p>291080</p></td><td><p>0000190489</p></td><td><p>1</p></td></tr><tr><td><p>BA</p></td><td><p>FEIRA DE SANTANA</p></td><td><p>291080</p></td><td><p>0000190551</p></td><td><p>1</p></td></tr><tr><td><p>BA</p></td><td><p>FEIRA DE SANTANA</p></td><td><p>291080</p></td><td><p>0000190624</p></td><td><p>1</p></td></tr><tr><td><p>BA</p></td><td><p>FEIRA DE SANTANA</p></td><td><p>291080</p></td><td><p>0000190799</p></td><td><p>1</p></td></tr><tr><td><p>BA</p></td><td><p>FEIRA DE SANTANA</p></td><td><p>291080</p></td><td><p>0000191272</p></td><td><p>1</p></td></tr><tr><td><p>BA</p></td><td><p>SANTO ANTÔNIO DE JESUS</p></td><td><p>292870</p></td><td><p>0000214094</p></td><td><p>1</p></td></tr><tr><td><p>MG</p></td><td><p>UBERLÂNDIA</p></td><td><p>317020</p></td><td><p>0000276227</p></td><td><p>1</p></td></tr><tr><td><p>MG</p></td><td><p>UBERLÂNDIA</p></td><td><p>317020</p></td><td><p>0000276251</p></td><td><p>1</p></td></tr><tr><td><p>MG</p></td><td><p>UBERLÂNDIA</p></td><td><p>317020</p></td><td><p>0000276308</p></td><td><p>1</p></td></tr><tr><td><p>MG</p></td><td><p>UBERLÂNDIA</p></td><td><p>317020</p></td><td><p>0000276324</p></td><td><p>1</p></td></tr><tr><td><p>MG</p></td><td><p>UBERLÂNDIA</p></td><td><p>317020</p></td><td><p>0000276367</p></td><td><p>1</p></td></tr><tr><td><p>MG</p></td><td><p>UBERLÂNDIA</p></td><td><p>317020</p></td><td><p>0000276588</p></td><td><p>1</p></td></tr><tr><td><p>MG</p></td><td><p>UBERLÂNDIA</p></td><td><p>317020</p></td><td><p>0001587676</p></td><td><p>1</p></td></tr><tr><td><p>MG</p></td><td><p>UBERLÂNDIA</p></td><td><p>317020</p></td><td><p>0001587722</p></td><td><p>1</p></td></tr><tr><td><p>MG</p></td><td><p>UBERLÂNDIA</p></td><td><p>317020</p></td><td><p>0001587927</p></td><td><p>1</p></td></tr><tr><td><p>MG</p></td><td><p>UBERLÂNDIA</p></td><td><p>317020</p></td><td><p>0001587986</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>AMÉRICO BRASILIENSE</p></td><td><p>350170</p></td><td><p>0001467611</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>AMÉRICO BRASILIENSE</p></td><td><p>350170</p></td><td><p>0001590081</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>ARANDU</p></td><td><p>350310</p></td><td><p>0000318248</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>ARUJÁ</p></td><td><p>350390</p></td><td><p>0001471872</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>AURIFLAMA</p></td><td><p>350420</p></td><td><p>0001468421</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>BARUERI</p></td><td><p>350570</p></td><td><p>0001586947</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>BARUERI</p></td><td><p>350570</p></td><td><p>0001588885</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>BARUERI</p></td><td><p>350570</p></td><td><p>0001588923</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>BARUERI</p></td><td><p>350570</p></td><td><p>0001588966</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>BARUERI</p></td><td><p>350570</p></td><td><p>0001588974</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>BARUERI</p></td><td><p>350570</p></td><td><p>0001588990</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>BASTOS</p></td><td><p>350580</p></td><td><p>0000319872</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>BOFETE</p></td><td><p>350690</p></td><td><p>0001473891</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>BOTUCATU</p></td><td><p>350750</p></td><td><p>0001471066</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>BOTUCATU</p></td><td><p>350750</p></td><td><p>0001471295</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>BOTUCATU</p></td><td><p>350750</p></td><td><p>0001474774</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>CACONDE</p></td><td><p>350870</p></td><td><p>0001470183</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>CAMPINAS</p></td><td><p>350950</p></td><td><p>0000322482</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>CAMPINAS</p></td><td><p>350950</p></td><td><p>0000322490</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>CAMPINAS</p></td><td><p>350950</p></td><td><p>0000322660</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>CAMPINAS</p></td><td><p>350950</p></td><td><p>0001581341</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>CATANDUVA</p></td><td><p>351110</p></td><td><p>0001589547</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>CATANDUVA</p></td><td><p>351110</p></td><td><p>0001589555</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>CATANDUVA</p></td><td><p>351110</p></td><td><p>0001589563</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>CATIGUÁ</p></td><td><p>351120</p></td><td><p>0000325120</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>CEDRAL</p></td><td><p>351130</p></td><td><p>0001474952</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>CORUMBATAÍ</p></td><td><p>351270</p></td><td><p>0001485628</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>DESCALVADO</p></td><td><p>351370</p></td><td><p>0001473980</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>EMBU DAS ARTES</p></td><td><p>351500</p></td><td><p>0001473077</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>EMBU DAS ARTES</p></td><td><p>351500</p></td><td><p>0001473174</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>EMBU DAS ARTES</p></td><td><p>351500</p></td><td><p>0001473182</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>EMBU DAS ARTES</p></td><td><p>351500</p></td><td><p>0001585274</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>FARTURA</p></td><td><p>351540</p></td><td><p>0001472852</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>GUAPIAÇU</p></td><td><p>351750</p></td><td><p>0001471279</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>IBITINGA</p></td><td><p>351960</p></td><td><p>0001474871</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>ITATINGA</p></td><td><p>352350</p></td><td><p>0001471767</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>ITATINGA</p></td><td><p>352350</p></td><td><p>0001472860</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>ITOBI</p></td><td><p>352380</p></td><td><p>0000335320</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>LUCIANÓPOLIS</p></td><td><p>352750</p></td><td><p>0000337757</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>MANDURI</p></td><td><p>352860</p></td><td><p>0001471880</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>MATÃO</p></td><td><p>352930</p></td><td><p>0001473719</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>MATÃO</p></td><td><p>352930</p></td><td><p>0001473727</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>MATÃO</p></td><td><p>352930</p></td><td><p>0001473743</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>MATÃO</p></td><td><p>352930</p></td><td><p>0001473956</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>MAUÁ</p></td><td><p>352940</p></td><td><p>0000339032</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>MAUÁ</p></td><td><p>352940</p></td><td><p>0000339342</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>MAUÁ</p></td><td><p>352940</p></td><td><p>0000339512</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>MAUÁ</p></td><td><p>352940</p></td><td><p>0000339709</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>MOCOCA</p></td><td><p>353050</p></td><td><p>0001589229</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>MOCOCA</p></td><td><p>353050</p></td><td><p>0001589458</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>MOCOCA</p></td><td><p>353050</p></td><td><p>0001589598</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>MORRO AGUDO</p></td><td><p>353190</p></td><td><p>0001468006</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>MORRO AGUDO</p></td><td><p>353190</p></td><td><p>0001468022</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>NOVA ODESSA</p></td><td><p>353340</p></td><td><p>0000341525</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>NOVA ODESSA</p></td><td><p>353340</p></td><td><p>0001471988</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>NOVA ODESSA</p></td><td><p>353340</p></td><td><p>0001471996</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>NOVA ODESSA</p></td><td><p>353340</p></td><td><p>0001472003</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>NOVA ODESSA</p></td><td><p>353340</p></td><td><p>0001472011</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>ORLÂNDIA</p></td><td><p>353430</p></td><td><p>0001580744</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>ORLÂNDIA</p></td><td><p>353430</p></td><td><p>0001580752</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>PARAÍSO</p></td><td><p>353570</p></td><td><p>0000342629</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>PARDINHO</p></td><td><p>353610</p></td><td><p>0001475274</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>PAULO DE FARIA</p></td><td><p>353660</p></td><td><p>0001472267</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>PINDORAMA</p></td><td><p>353810</p></td><td><p>0000343803</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>PINDORAMA</p></td><td><p>353810</p></td><td><p>0000343811</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>PIRAJUÍ</p></td><td><p>353890</p></td><td><p>0001506277</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>PIRANGI</p></td><td><p>353900</p></td><td><p>0000344435</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>PRATÂNIA</p></td><td><p>354105</p></td><td><p>0001473131</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>PRESIDENTE VENCESLAU</p></td><td><p>354150</p></td><td><p>0000346551</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>REGINÓPOLIS</p></td><td><p>354250</p></td><td><p>0000346934</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>RIBEIRÃO CORRENTE</p></td><td><p>354310</p></td><td><p>0001588389</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>354340</p></td><td><p>0000347639</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>354340</p></td><td><p>0000347671</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>354340</p></td><td><p>0000347698</p></td><td><p>1</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | INE | Novo Credenciamento - eAP |
+| --- | --- | --- | --- | --- |
+| AM | MANAUS | 130260 | 0001571621 | 1 |
+| AM | MANAUS | 130260 | 0001571796 | 1 |
+| AM | MANAUS | 130260 | 0001571869 | 1 |
+| AM | MANAUS | 130260 | 0001571885 | 1 |
+| AM | MANAUS | 130260 | 0001571907 | 1 |
+| AM | MANAUS | 130260 | 0001571923 | 1 |
+| AM | MANAUS | 130260 | 0001571931 | 1 |
+| AM | MANAUS | 130260 | 0001571966 | 1 |
+| AM | MANAUS | 130260 | 0001571974 | 1 |
+| AM | MANAUS | 130260 | 0001571982 | 1 |
+| AM | MANAUS | 130260 | 0001572024 | 1 |
+| AM | MANAUS | 130260 | 0001572032 | 1 |
+| AM | MANAUS | 130260 | 0001572334 | 1 |
+| PA | SÃO FÉLIX DO XINGU | 150730 | 0000031437 | 1 |
+| BA | FEIRA DE SANTANA | 291080 | 0000190411 | 1 |
+| BA | FEIRA DE SANTANA | 291080 | 0000190489 | 1 |
+| BA | FEIRA DE SANTANA | 291080 | 0000190551 | 1 |
+| BA | FEIRA DE SANTANA | 291080 | 0000190624 | 1 |
+| BA | FEIRA DE SANTANA | 291080 | 0000190799 | 1 |
+| BA | FEIRA DE SANTANA | 291080 | 0000191272 | 1 |
+| BA | SANTO ANTÔNIO DE JESUS | 292870 | 0000214094 | 1 |
+| MG | UBERLÂNDIA | 317020 | 0000276227 | 1 |
+| MG | UBERLÂNDIA | 317020 | 0000276251 | 1 |
+| MG | UBERLÂNDIA | 317020 | 0000276308 | 1 |
+| MG | UBERLÂNDIA | 317020 | 0000276324 | 1 |
+| MG | UBERLÂNDIA | 317020 | 0000276367 | 1 |
+| MG | UBERLÂNDIA | 317020 | 0000276588 | 1 |
+| MG | UBERLÂNDIA | 317020 | 0001587676 | 1 |
+| MG | UBERLÂNDIA | 317020 | 0001587722 | 1 |
+| MG | UBERLÂNDIA | 317020 | 0001587927 | 1 |
+| MG | UBERLÂNDIA | 317020 | 0001587986 | 1 |
+| SP | AMÉRICO BRASILIENSE | 350170 | 0001467611 | 1 |
+| SP | AMÉRICO BRASILIENSE | 350170 | 0001590081 | 1 |
+| SP | ARANDU | 350310 | 0000318248 | 1 |
+| SP | ARUJÁ | 350390 | 0001471872 | 1 |
+| SP | AURIFLAMA | 350420 | 0001468421 | 1 |
+| SP | BARUERI | 350570 | 0001586947 | 1 |
+| SP | BARUERI | 350570 | 0001588885 | 1 |
+| SP | BARUERI | 350570 | 0001588923 | 1 |
+| SP | BARUERI | 350570 | 0001588966 | 1 |
+| SP | BARUERI | 350570 | 0001588974 | 1 |
+| SP | BARUERI | 350570 | 0001588990 | 1 |
+| SP | BASTOS | 350580 | 0000319872 | 1 |
+| SP | BOFETE | 350690 | 0001473891 | 1 |
+| SP | BOTUCATU | 350750 | 0001471066 | 1 |
+| SP | BOTUCATU | 350750 | 0001471295 | 1 |
+| SP | BOTUCATU | 350750 | 0001474774 | 1 |
+| SP | CACONDE | 350870 | 0001470183 | 1 |
+| SP | CAMPINAS | 350950 | 0000322482 | 1 |
+| SP | CAMPINAS | 350950 | 0000322490 | 1 |
+| SP | CAMPINAS | 350950 | 0000322660 | 1 |
+| SP | CAMPINAS | 350950 | 0001581341 | 1 |
+| SP | CATANDUVA | 351110 | 0001589547 | 1 |
+| SP | CATANDUVA | 351110 | 0001589555 | 1 |
+| SP | CATANDUVA | 351110 | 0001589563 | 1 |
+| SP | CATIGUÁ | 351120 | 0000325120 | 1 |
+| SP | CEDRAL | 351130 | 0001474952 | 1 |
+| SP | CORUMBATAÍ | 351270 | 0001485628 | 1 |
+| SP | DESCALVADO | 351370 | 0001473980 | 1 |
+| SP | EMBU DAS ARTES | 351500 | 0001473077 | 1 |
+| SP | EMBU DAS ARTES | 351500 | 0001473174 | 1 |
+| SP | EMBU DAS ARTES | 351500 | 0001473182 | 1 |
+| SP | EMBU DAS ARTES | 351500 | 0001585274 | 1 |
+| SP | FARTURA | 351540 | 0001472852 | 1 |
+| SP | GUAPIAÇU | 351750 | 0001471279 | 1 |
+| SP | IBITINGA | 351960 | 0001474871 | 1 |
+| SP | ITATINGA | 352350 | 0001471767 | 1 |
+| SP | ITATINGA | 352350 | 0001472860 | 1 |
+| SP | ITOBI | 352380 | 0000335320 | 1 |
+| SP | LUCIANÓPOLIS | 352750 | 0000337757 | 1 |
+| SP | MANDURI | 352860 | 0001471880 | 1 |
+| SP | MATÃO | 352930 | 0001473719 | 1 |
+| SP | MATÃO | 352930 | 0001473727 | 1 |
+| SP | MATÃO | 352930 | 0001473743 | 1 |
+| SP | MATÃO | 352930 | 0001473956 | 1 |
+| SP | MAUÁ | 352940 | 0000339032 | 1 |
+| SP | MAUÁ | 352940 | 0000339342 | 1 |
+| SP | MAUÁ | 352940 | 0000339512 | 1 |
+| SP | MAUÁ | 352940 | 0000339709 | 1 |
+| SP | MOCOCA | 353050 | 0001589229 | 1 |
+| SP | MOCOCA | 353050 | 0001589458 | 1 |
+| SP | MOCOCA | 353050 | 0001589598 | 1 |
+| SP | MORRO AGUDO | 353190 | 0001468006 | 1 |
+| SP | MORRO AGUDO | 353190 | 0001468022 | 1 |
+| SP | NOVA ODESSA | 353340 | 0000341525 | 1 |
+| SP | NOVA ODESSA | 353340 | 0001471988 | 1 |
+| SP | NOVA ODESSA | 353340 | 0001471996 | 1 |
+| SP | NOVA ODESSA | 353340 | 0001472003 | 1 |
+| SP | NOVA ODESSA | 353340 | 0001472011 | 1 |
+| SP | ORLÂNDIA | 353430 | 0001580744 | 1 |
+| SP | ORLÂNDIA | 353430 | 0001580752 | 1 |
+| SP | PARAÍSO | 353570 | 0000342629 | 1 |
+| SP | PARDINHO | 353610 | 0001475274 | 1 |
+| SP | PAULO DE FARIA | 353660 | 0001472267 | 1 |
+| SP | PINDORAMA | 353810 | 0000343803 | 1 |
+| SP | PINDORAMA | 353810 | 0000343811 | 1 |
+| SP | PIRAJUÍ | 353890 | 0001506277 | 1 |
+| SP | PIRANGI | 353900 | 0000344435 | 1 |
+| SP | PRATÂNIA | 354105 | 0001473131 | 1 |
+| SP | PRESIDENTE VENCESLAU | 354150 | 0000346551 | 1 |
+| SP | REGINÓPOLIS | 354250 | 0000346934 | 1 |
+| SP | RIBEIRÃO CORRENTE | 354310 | 0001588389 | 1 |
+| SP | RIBEIRÃO PRETO | 354340 | 0000347639 | 1 |
+| SP | RIBEIRÃO PRETO | 354340 | 0000347671 | 1 |
+| SP | RIBEIRÃO PRETO | 354340 | 0000347698 | 1 |
 
-<table><tr></tr><tr><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>354340</p></td><td><p>0000347736</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>354340</p></td><td><p>0000347825</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>354340</p></td><td><p>0000347884</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>354340</p></td><td><p>0000347949</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>354340</p></td><td><p>0000347957</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>354340</p></td><td><p>0000348066</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>354340</p></td><td><p>0001466119</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>354340</p></td><td><p>0001471732</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SANTA BÁRBARA D'OESTE</p></td><td><p>354580</p></td><td><p>0001473220</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SANTA BÁRBARA D'OESTE</p></td><td><p>354580</p></td><td><p>0001473239</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SANTA BÁRBARA D'OESTE</p></td><td><p>354580</p></td><td><p>0001473247</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SANTA BÁRBARA D'OESTE</p></td><td><p>354580</p></td><td><p>0001473255</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SANTA BÁRBARA D'OESTE</p></td><td><p>354580</p></td><td><p>0001473263</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SANTA BÁRBARA D'OESTE</p></td><td><p>354580</p></td><td><p>0001473271</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SANTANA DE PARNAÍBA</p></td><td><p>354730</p></td><td><p>0001474782</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SANTANA DE PARNAÍBA</p></td><td><p>354730</p></td><td><p>0001474790</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SANTA ROSA DE VITERBO</p></td><td><p>354760</p></td><td><p>0001474332</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SÃO BENTO DO SAPUCAÍ</p></td><td><p>354860</p></td><td><p>0001472518</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SÃO BERNARDO DO CAMPO</p></td><td><p>354870</p></td><td><p>0000350605</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SÃO BERNARDO DO CAMPO</p></td><td><p>354870</p></td><td><p>0000351873</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SÃO BERNARDO DO CAMPO</p></td><td><p>354870</p></td><td><p>0000351946</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SÃO JOÃO DA BOA VISTA</p></td><td><p>354910</p></td><td><p>0001561960</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SÃO SIMÃO</p></td><td><p>355090</p></td><td><p>0000370096</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SARAPUÍ</p></td><td><p>355110</p></td><td><p>0000370312</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>TAQUARITINGA</p></td><td><p>355370</p></td><td><p>0001471317</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>TAQUARITINGA</p></td><td><p>355370</p></td><td><p>0001471333</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>TAQUARITINGA</p></td><td><p>355370</p></td><td><p>0001589806</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>TAQUARITUBA</p></td><td><p>355380</p></td><td><p>0001472771</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>TORRE DE PEDRA</p></td><td><p>355465</p></td><td><p>0001469770</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>COLORADO</p></td><td><p>410590</p></td><td><p>0000472735</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0000380970</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0000383678</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001470752</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001470760</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001470779</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001470795</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001470825</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001470892</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001470922</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001470949</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001471058</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001471147</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001471198</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001471201</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001471252</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001471260</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001471392</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001471473</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001471481</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001471503</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001471511</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001471538</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001563580</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001567349</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001567403</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001567411</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001574442</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001576542</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001581066</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>0001588648</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>FOZ DO IGUAÇU</p></td><td><p>410830</p></td><td><p>0000384674</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>FOZ DO IGUAÇU</p></td><td><p>410830</p></td><td><p>0000384895</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>FOZ DO IGUAÇU</p></td><td><p>410830</p></td><td><p>0000384917</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>FOZ DO IGUAÇU</p></td><td><p>410830</p></td><td><p>0001531786</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>MANDAGUAÇU</p></td><td><p>411410</p></td><td><p>0001475835</p></td><td><p>1</p></td></tr><tr><td><p>SC</p></td><td><p>JOINVILLE</p></td><td><p>420910</p></td><td><p>0001473689</p></td><td><p>1</p></td></tr><tr><td><p>SC</p></td><td><p>JOINVILLE</p></td><td><p>420910</p></td><td><p>0001473735</p></td><td><p>1</p></td></tr><tr><td><p>SC</p></td><td><p>JOINVILLE</p></td><td><p>420910</p></td><td><p>0001473751</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>BARROS CASSAL</p></td><td><p>430200</p></td><td><p>0000420158</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>BUTIÁ</p></td><td><p>430270</p></td><td><p>0001468111</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>DOM PEDRITO</p></td><td><p>430660</p></td><td><p>0001474030</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>DOM PEDRITO</p></td><td><p>430660</p></td><td><p>0001474049</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>MINAS DO LEÃO</p></td><td><p>431225</p></td><td><p>0000427209</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>NOVA SANTA RITA</p></td><td><p>431337</p></td><td><p>0000427918</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PANTANO GRANDE</p></td><td><p>431395</p></td><td><p>0001569473</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001567233</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001567241</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001567276</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001567292</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001568086</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001568094</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001568108</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001568124</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001568132</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001569058</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001569066</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001569074</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001577972</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587404</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587412</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587420</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587439</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587501</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587536</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587544</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587552</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587560</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587579</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587595</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587617</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587633</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587668</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587730</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587765</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587773</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587803</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587838</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587846</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587900</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587919</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587951</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001587994</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001588087</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001588133</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001588281</p></td><td><p>1</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0001588311</p></td><td><p>1</p></td></tr><tr><td><p>MS</p></td><td><p>JAPORÃ</p></td><td><p>500480</p></td><td><p>0000442747</p></td><td><p>1</p></td></tr><tr><td><p>MT</p></td><td><p>CAMPO VERDE</p></td><td><p>510267</p></td><td><p>0001493086</p></td><td><p>1</p></td></tr><tr><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>530010</p></td><td><p>0001518852</p></td><td><p>1</p></td></tr><tr><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>530010</p></td><td><p>0001563300</p></td><td><p>1</p></td></tr><tr><td><p>TOTAL</p></td><td><p>71 Municípios</p></td><td><p>225 equipes de Atenção Primária</p><p></p></td></tr></table>
+| SP | RIBEIRÃO PRETO | 354340 | 0000347736 | 1 |
+| --- | --- | --- | --- | --- |
+| SP | RIBEIRÃO PRETO | 354340 | 0000347825 | 1 |
+| SP | RIBEIRÃO PRETO | 354340 | 0000347884 | 1 |
+| SP | RIBEIRÃO PRETO | 354340 | 0000347949 | 1 |
+| SP | RIBEIRÃO PRETO | 354340 | 0000347957 | 1 |
+| SP | RIBEIRÃO PRETO | 354340 | 0000348066 | 1 |
+| SP | RIBEIRÃO PRETO | 354340 | 0001466119 | 1 |
+| SP | RIBEIRÃO PRETO | 354340 | 0001471732 | 1 |
+| SP | SANTA BÁRBARA D'OESTE | 354580 | 0001473220 | 1 |
+| SP | SANTA BÁRBARA D'OESTE | 354580 | 0001473239 | 1 |
+| SP | SANTA BÁRBARA D'OESTE | 354580 | 0001473247 | 1 |
+| SP | SANTA BÁRBARA D'OESTE | 354580 | 0001473255 | 1 |
+| SP | SANTA BÁRBARA D'OESTE | 354580 | 0001473263 | 1 |
+| SP | SANTA BÁRBARA D'OESTE | 354580 | 0001473271 | 1 |
+| SP | SANTANA DE PARNAÍBA | 354730 | 0001474782 | 1 |
+| SP | SANTANA DE PARNAÍBA | 354730 | 0001474790 | 1 |
+| SP | SANTA ROSA DE VITERBO | 354760 | 0001474332 | 1 |
+| SP | SÃO BENTO DO SAPUCAÍ | 354860 | 0001472518 | 1 |
+| SP | SÃO BERNARDO DO CAMPO | 354870 | 0000350605 | 1 |
+| SP | SÃO BERNARDO DO CAMPO | 354870 | 0000351873 | 1 |
+| SP | SÃO BERNARDO DO CAMPO | 354870 | 0000351946 | 1 |
+| SP | SÃO JOÃO DA BOA VISTA | 354910 | 0001561960 | 1 |
+| SP | SÃO SIMÃO | 355090 | 0000370096 | 1 |
+| SP | SARAPUÍ | 355110 | 0000370312 | 1 |
+| SP | TAQUARITINGA | 355370 | 0001471317 | 1 |
+| SP | TAQUARITINGA | 355370 | 0001471333 | 1 |
+| SP | TAQUARITINGA | 355370 | 0001589806 | 1 |
+| SP | TAQUARITUBA | 355380 | 0001472771 | 1 |
+| SP | TORRE DE PEDRA | 355465 | 0001469770 | 1 |
+| PR | COLORADO | 410590 | 0000472735 | 1 |
+| PR | CURITIBA | 410690 | 0000380970 | 1 |
+| PR | CURITIBA | 410690 | 0000383678 | 1 |
+| PR | CURITIBA | 410690 | 0001470752 | 1 |
+| PR | CURITIBA | 410690 | 0001470760 | 1 |
+| PR | CURITIBA | 410690 | 0001470779 | 1 |
+| PR | CURITIBA | 410690 | 0001470795 | 1 |
+| PR | CURITIBA | 410690 | 0001470825 | 1 |
+| PR | CURITIBA | 410690 | 0001470892 | 1 |
+| PR | CURITIBA | 410690 | 0001470922 | 1 |
+| PR | CURITIBA | 410690 | 0001470949 | 1 |
+| PR | CURITIBA | 410690 | 0001471058 | 1 |
+| PR | CURITIBA | 410690 | 0001471147 | 1 |
+| PR | CURITIBA | 410690 | 0001471198 | 1 |
+| PR | CURITIBA | 410690 | 0001471201 | 1 |
+| PR | CURITIBA | 410690 | 0001471252 | 1 |
+| PR | CURITIBA | 410690 | 0001471260 | 1 |
+| PR | CURITIBA | 410690 | 0001471392 | 1 |
+| PR | CURITIBA | 410690 | 0001471473 | 1 |
+| PR | CURITIBA | 410690 | 0001471481 | 1 |
+| PR | CURITIBA | 410690 | 0001471503 | 1 |
+| PR | CURITIBA | 410690 | 0001471511 | 1 |
+| PR | CURITIBA | 410690 | 0001471538 | 1 |
+| PR | CURITIBA | 410690 | 0001563580 | 1 |
+| PR | CURITIBA | 410690 | 0001567349 | 1 |
+| PR | CURITIBA | 410690 | 0001567403 | 1 |
+| PR | CURITIBA | 410690 | 0001567411 | 1 |
+| PR | CURITIBA | 410690 | 0001574442 | 1 |
+| PR | CURITIBA | 410690 | 0001576542 | 1 |
+| PR | CURITIBA | 410690 | 0001581066 | 1 |
+| PR | CURITIBA | 410690 | 0001588648 | 1 |
+| PR | FOZ DO IGUAÇU | 410830 | 0000384674 | 1 |
+| PR | FOZ DO IGUAÇU | 410830 | 0000384895 | 1 |
+| PR | FOZ DO IGUAÇU | 410830 | 0000384917 | 1 |
+| PR | FOZ DO IGUAÇU | 410830 | 0001531786 | 1 |
+| PR | MANDAGUAÇU | 411410 | 0001475835 | 1 |
+| SC | JOINVILLE | 420910 | 0001473689 | 1 |
+| SC | JOINVILLE | 420910 | 0001473735 | 1 |
+| SC | JOINVILLE | 420910 | 0001473751 | 1 |
+| RS | BARROS CASSAL | 430200 | 0000420158 | 1 |
+| RS | BUTIÁ | 430270 | 0001468111 | 1 |
+| RS | DOM PEDRITO | 430660 | 0001474030 | 1 |
+| RS | DOM PEDRITO | 430660 | 0001474049 | 1 |
+| RS | MINAS DO LEÃO | 431225 | 0000427209 | 1 |
+| RS | NOVA SANTA RITA | 431337 | 0000427918 | 1 |
+| RS | PANTANO GRANDE | 431395 | 0001569473 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001567233 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001567241 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001567276 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001567292 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001568086 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001568094 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001568108 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001568124 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001568132 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001569058 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001569066 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001569074 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001577972 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587404 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587412 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587420 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587439 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587501 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587536 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587544 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587552 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587560 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587579 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587595 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587617 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587633 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587668 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587730 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587765 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587773 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587803 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587838 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587846 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587900 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587919 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587951 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001587994 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001588087 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001588133 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001588281 | 1 |
+| RS | PORTO ALEGRE | 431490 | 0001588311 | 1 |
+| MS | JAPORÃ | 500480 | 0000442747 | 1 |
+| MT | CAMPO VERDE | 510267 | 0001493086 | 1 |
+| DF | BRASÍLIA | 530010 | 0001518852 | 1 |
+| DF | BRASÍLIA | 530010 | 0001563300 | 1 |
+| TOTAL | 71 Municípios | 225 equipes de Atenção Primária |  |  |

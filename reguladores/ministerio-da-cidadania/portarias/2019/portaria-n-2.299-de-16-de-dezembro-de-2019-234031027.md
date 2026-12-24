@@ -171,7 +171,16 @@ II - pelo próprio servidor, em relação às competências, correspondendo a 27
 
 **Art. 12.** A correlação entre o resultado da avaliação de desempenho individual (ADI) e a pontuação individual para fins de gratificação será estabelecida com base na tabela a seguir:
 
-<table><tr></tr><tr><td><p>Avaliação de Desempenho Individual</p></td><td><p>Pontuação</p></td></tr><tr><td><p>80% £ ADI</p></td><td><p>20</p></td></tr><tr><td><p>70% £ ADI &lt; 80%</p></td><td><p>18</p></td></tr><tr><td><p>60% £ ADI &lt; 70%</p></td><td><p>16</p></td></tr><tr><td><p>50% £ ADI &lt; 60%</p></td><td><p>14</p></td></tr><tr><td><p>40% £ ADI &lt; 50%</p></td><td><p>12</p></td></tr><tr><td><p>30% £ ADI &lt; 40%</p></td><td><p>10</p></td></tr><tr><td><p>20% £ ADI &lt; 30%</p></td><td><p>8</p></td></tr><tr><td><p>ADI &lt; 20%</p></td><td><p>6</p></td></tr></table>
+| Avaliação de Desempenho Individual | Pontuação |
+| --- | --- |
+| 80% £ ADI | 20 |
+| 70% £ ADI &lt; 80% | 18 |
+| 60% £ ADI &lt; 70% | 16 |
+| 50% £ ADI &lt; 60% | 14 |
+| 40% £ ADI &lt; 50% | 12 |
+| 30% £ ADI &lt; 40% | 10 |
+| 20% £ ADI &lt; 30% | 8 |
+| ADI &lt; 20% | 6 |
 
 **Art. 13.** A avaliação de desempenho individual somente produzirá efeitos financeiros se o servidor tiver permanecido em exercício nas atividades relacionadas ao plano de trabalho por, no mínimo, dois terços de um período completo de avaliação.
 

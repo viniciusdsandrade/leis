@@ -47,4 +47,6 @@ EDUARDO PAZUELLO
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Média de adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p>PR</p></td><td><p>Fazenda Rio Grande</p></td><td><p>CENSE Fazenda Rio Grande</p></td><td><p>Municipal</p></td><td><p>30</p></td><td><p>R$ 7.486,50</p></td><td><p>R$ 7.486,50</p></td></tr></table>
+| UF | Município | Unidade | Gestão | Média de adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | Fazenda Rio Grande | CENSE Fazenda Rio Grande | Municipal | 30 | R$ 7.486,50 | R$ 7.486,50 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42336/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42336/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42336"
-sha256_texto: "67cea49a5d4b86b43a3f312e301f9aff7a3aec39f338292d18c7da893ea46e71"
+sha256_texto: "c8008e8ec26e1ceb7017a0629802ac3baac3ab5b5a2edf07bd2101ecccffa192"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cofis nº 43, de 27 de maio de 2013
@@ -25,7 +25,14 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO, no uso da atribuição que lhe confere o 
 
 **Art. 1º** Fica o estabelecimento da empresa Souza Cruz SA, CNPJ 33.009.911/0018-87, autorizado a importar cigarros de acordo com as especificações descritas abaixo.
 
-<table>   <tr>    <td>    <p>1) Marca    Comercial </p>    </td>    <td>    <p>Plaza    Gold KS </p>    </td>   </tr>   <tr>    <td>    <p>2)    Cigarro </p>    </td>    <td>    <p>King Size    83 mm </p>    </td>   </tr>   <tr>    <td>    <p>3)    Embalagem </p>    </td>    <td>    <p>Maço </p>    </td>   </tr>   <tr>    <td>    <p>4) Preço    de Venda a Varejo </p>    </td>    <td>    <p>R$ 5,20 /    vintena </p>    </td>   </tr>   <tr>    <td>    <p>5)    Quantidade autorizada de vintenas </p>    </td>    <td>    <p>1.440.000    </p>    </td>   </tr>   <tr>    <td>    <p>6) Valor    Unitário / Cor dos Selos de Controle </p>    </td>    <td>    <p>R$ 0,063    / vintena - Selo Vermelho </p>    </td>   </tr>   <tr>    <td>    <p>7)    Unidade da RFB para aquisição dos selos de controle </p>    </td>    <td>    <p>Delegacia    da Receita Federal do Brasil no Rio de Janeiro II /RJ </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 1) Marca Comercial | Plaza Gold KS |
+| --- | --- |
+| 2) Cigarro | King Size 83 mm |
+| 3) Embalagem | Maço |
+| 4) Preço de Venda a Varejo | R$ 5,20 / vintena |
+| 5) Quantidade autorizada de vintenas | 1.440.000 |
+| 6) Valor Unitário / Cor dos Selos de Controle | R$ 0,063 / vintena - Selo Vermelho |
+| 7) Unidade da RFB para aquisição dos selos de controle | Delegacia da Receita Federal do Brasil no Rio de Janeiro II /RJ |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

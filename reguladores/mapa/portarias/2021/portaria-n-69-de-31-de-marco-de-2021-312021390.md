@@ -25,6 +25,11 @@ Esta Portaria entra em vigor na data de sua publicação.
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ABELARDO PEREIRA NETO</p></td>      <td rowspan="1" colspan="1"><p>14208</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA GABRIELA RODRIGUES POSTALLI</p></td>      <td rowspan="1" colspan="1"><p>17506</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>KAUÊ DA COSTA HUBER</p></td>      <td rowspan="1" colspan="1"><p>18603</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUEILA ABREU MACHADO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>18980</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ABELARDO PEREIRA NETO | 14208 | RS |
+| ANA GABRIELA RODRIGUES POSTALLI | 17506 | RS |
+| KAUÊ DA COSTA HUBER | 18603 | RS |
+| QUEILA ABREU MACHADO DA SILVA | 18980 | RS |
 
 Helena Pan Rugeri

@@ -29,4 +29,10 @@ EDUARDO NERY MACHADO FILHO
 
 CALENDÁRIO DE REUNIÕES ORDINÁRIAS DA DIRETORIA COLEGIADA DA ANTAQ - 2º SEMESTRE/2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÚMERO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>MODALIDADE</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>511ª</p></td>      <td rowspan="1" colspan="1"><p>20/10/2021</p></td>      <td rowspan="1" colspan="1"><p>Videoconferência</p></td>      <td rowspan="1" colspan="1"><p>15h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>512ª</p></td>      <td rowspan="1" colspan="1"><p>08/11 a 10/11/2021</p></td>      <td rowspan="1" colspan="1"><p>Virtual</p></td>      <td rowspan="1" colspan="1"><p>12h de 08/11/2021</p><p>às 12h de 10/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>513ª</p></td>      <td rowspan="1" colspan="1"><p>25/11/2021</p></td>      <td rowspan="1" colspan="1"><p>Videoconferência</p></td>      <td rowspan="1" colspan="1"><p>15h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>514ª</p></td>      <td rowspan="1" colspan="1"><p>09/12/2021</p></td>      <td rowspan="1" colspan="1"><p>Videoconferência</p></td>      <td rowspan="1" colspan="1"><p>15h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>515ª</p></td>      <td rowspan="1" colspan="1"><p>20 a 22/12/2021</p></td>      <td rowspan="1" colspan="1"><p>Virtual</p></td>      <td rowspan="1" colspan="1"><p>12h de 20/12/2021</p><p>às 12h de 22/12/2021</p></td>     </tr>    </tbody>   </table>
+| NÚMERO | DATA | MODALIDADE | HORÁRIO |
+| --- | --- | --- | --- |
+| 511ª | 20/10/2021 | Videoconferência | 15h |
+| 512ª | 08/11 a 10/11/2021 | Virtual | 12h de 08/11/2021<br>às 12h de 10/11/2021 |
+| 513ª | 25/11/2021 | Videoconferência | 15h |
+| 514ª | 09/12/2021 | Videoconferência | 15h |
+| 515ª | 20 a 22/12/2021 | Virtual | 12h de 20/12/2021<br>às 12h de 22/12/2021 |

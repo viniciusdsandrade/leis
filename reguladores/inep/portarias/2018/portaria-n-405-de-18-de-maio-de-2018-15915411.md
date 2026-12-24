@@ -29,4 +29,19 @@ MARIÂNGELA ABRÃO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>CPF</p></td><td><p>Nome</p></td></tr><tr><td><p>038.123.354.50</p></td><td><p>Ankilma do Nascimento Andrade</p></td></tr><tr><td><p>381.332.374-91</p></td><td><p>Antonio Cicero de Araujo</p></td></tr><tr><td><p>289.919.288-46</p></td><td><p>Antonio Gandini Junior</p></td></tr><tr><td><p>210.131.522-04</p></td><td><p>Argemiro Midones Bastos</p></td></tr><tr><td><p>158.464.778-79</p></td><td><p>Beatriz Leme Passos Carvalho</p></td></tr><tr><td><p>530.512.896-04</p></td><td><p>Braz Antônio Pereira Cosenza</p></td></tr><tr><td><p>210.591.016-53</p></td><td><p>Elizabeth Maria Lopes Toledo</p></td></tr><tr><td><p>797.150.795-04</p></td><td><p>Francis Karol Gonçalves de Almeida</p></td></tr><tr><td><p>051.564.206-13</p></td><td><p>Gisele Fernandes Loures</p></td></tr><tr><td><p>719.496.824-04</p></td><td><p>Marcos Alexandre de Melo Barros</p></td></tr><tr><td><p>246.689.298-75</p></td><td><p>Odair Franca de Carvalho</p></td></tr><tr><td><p>252.242.203-00</p></td><td><p>Zilmar Timoteo Soares</p></td></tr><tr><td><p>286.685.278-86</p></td><td><p>Alexandre la Luna</p></td></tr><tr><td><p>095.559.747-13</p></td><td><p>Bianca Magnelli Mangiavacchi</p></td></tr></table>
+| CPF | Nome |
+| --- | --- |
+| 038.123.354.50 | Ankilma do Nascimento Andrade |
+| 381.332.374-91 | Antonio Cicero de Araujo |
+| 289.919.288-46 | Antonio Gandini Junior |
+| 210.131.522-04 | Argemiro Midones Bastos |
+| 158.464.778-79 | Beatriz Leme Passos Carvalho |
+| 530.512.896-04 | Braz Antônio Pereira Cosenza |
+| 210.591.016-53 | Elizabeth Maria Lopes Toledo |
+| 797.150.795-04 | Francis Karol Gonçalves de Almeida |
+| 051.564.206-13 | Gisele Fernandes Loures |
+| 719.496.824-04 | Marcos Alexandre de Melo Barros |
+| 246.689.298-75 | Odair Franca de Carvalho |
+| 252.242.203-00 | Zilmar Timoteo Soares |
+| 286.685.278-86 | Alexandre la Luna |
+| 095.559.747-13 | Bianca Magnelli Mangiavacchi |

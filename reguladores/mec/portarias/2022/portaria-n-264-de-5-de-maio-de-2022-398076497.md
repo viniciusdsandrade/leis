@@ -25,7 +25,31 @@ O PRESIDENTE DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO - FNDE, no uso d
 
 **Art. 2º** Em cumprimento ao item 7.12 do Edital de Convocação nº 01/2021 - CGPLI, o FNDE torna público que estão INVALIDADAS a inscrição das obras listadas abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO DAS OBRAS INVALIDADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1356P230301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1377P230301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1363P230302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1371P230302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1367P230302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1369P230302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0990P230301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0991P230302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1318P230301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1319P230302000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1351P230301000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1352P230302000000</p></td>     </tr>    </tbody>   </table>
+CÓDIGO DAS OBRAS INVALIDADAS
+
+1356P230301000000
+
+1377P230301000000
+
+1363P230302000000
+
+1371P230302000000
+
+1367P230302000000
+
+1369P230302000000
+
+0990P230301000000
+
+0991P230302000000
+
+1318P230301000000
+
+1319P230302000000
+
+1351P230301000000
+
+1352P230302000000
 
 **Art.3º** A lista completa das obras literárias com inscrições validadas e invalidadas encontra-se disponível no portal do FNDE, em https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/programas-do-livro/consultas-editais/editais/edital-pnld-2023.
 

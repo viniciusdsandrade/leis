@@ -41,4 +41,8 @@ Relação dos Municípios Folha Julho 2022
 
 (Safra 2020/2021)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Biritinga</p></td>      <td rowspan="1" colspan="1"><p>2903607</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Novo Triunfo</p></td>      <td rowspan="1" colspan="1"><p>2923050</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Sátiro Dias</p></td>      <td rowspan="1" colspan="1"><p>2929701</p></td>     </tr>    </tbody>   </table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| BA | Biritinga | 2903607 |
+| BA | Novo Triunfo | 2923050 |
+| BA | Sátiro Dias | 2929701 |

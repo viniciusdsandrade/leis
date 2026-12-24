@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49822/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49822/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49822"
-sha256_texto: "4fa1108e191b2715c7e228a45ef78c36aaae6e591ea261e913e14661d54ca296"
+sha256_texto: "89ad87e59dc034144ed9e07482565ba8b05a066fd0ea43abc3c289ffcc47c623"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 12, de 27 de janeiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>LANCHONETE E PADARIA    EDVALDOSQUE LTDA. ME </p>    </td>    <td>    <p>10.632.343/0001-22 </p>    </td>    <td>    <p>19515.721493/2012-95 </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| LANCHONETE E PADARIA EDVALDOSQUE LTDA. ME | 10.632.343/0001-22 | 19515.721493/2012-95 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 56, de 4 de novembro de 2013, publicado no DOU nº 219, de 11 de novembro de 2013, pág. 173, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

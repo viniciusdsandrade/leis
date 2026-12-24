@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43663/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43663/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43663"
-sha256_texto: "7725941e3126165aef82f70752ff6278c66f1134f0fa61ad67f0aca7bff439bd"
+sha256_texto: "c81cb9bc9b47552c8d959e80f954d090f04e9c36c2d4981c51a8c6f268ca5db5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 150, de 5 de julho de 2013
@@ -25,6 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso da atribui
 
 Artigo único. Fica autorizado o fornecimento de 8.820 selos de controle Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Bodega y Viñedos San Polo AS, Mitre 2818 5500, Mendoza, Argentina - CUIT 30-50185470-7:
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade </p>    </td>    <td>    <p>GraduaçãoAlcoólica </p>    </td>    <td>    <p>Safra </p>    </td>    <td>    <p>Unidades Importadas </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Fino    Chardonnay </p>    </td>    <td>    <p>Zentas </p>    </td>    <td>    <p>375 ml </p>    </td>    <td>    <p>13,5º </p>    </td>    <td>    <p>2012 </p>    </td>    <td>    <p>720 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Fino    Chardonnay </p>    </td>    <td>    <p>Zentas </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>13,5º </p>    </td>    <td>    <p>2012 </p>    </td>    <td>    <p>300 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Fino    Torrontes Reserva</p>    </td>    <td>    <p>Zentas </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>13,5º </p>    </td>    <td>    <p>2012 </p>    </td>    <td>    <p>300 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino    Cabernet Sauvignon</p>    </td>    <td>    <p>Zentas </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>13,5º </p>    </td>    <td>    <p>2012 </p>    </td>    <td>    <p>660 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Malbec    </p>    </td>    <td>    <p>Zentas </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>13,5º </p>    </td>    <td>    <p>2012 </p>    </td>    <td>    <p>6.000 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Malbec    Grand Reserva</p>    </td>    <td>    <p>Zentas </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>13,9º </p>    </td>    <td>    <p>2010 </p>    </td>    <td>    <p>180 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Merlot    </p>    </td>    <td>    <p>Zentas </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>13,5º </p>    </td>    <td>    <p>2012 </p>    </td>    <td>    <p>660 </p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade | GraduaçãoAlcoólica | Safra | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco Seco Fino Chardonnay | Zentas | 375 ml | 13,5º | 2012 | 720 |
+| Vinho Branco Seco Fino Chardonnay | Zentas | 750 ml | 13,5º | 2012 | 300 |
+| Vinho Branco Seco Fino Torrontes Reserva | Zentas | 750 ml | 13,5º | 2012 | 300 |
+| Vinho Tinto Seco Fino Cabernet Sauvignon | Zentas | 750 ml | 13,5º | 2012 | 660 |
+| Vinho Tinto Seco Fino Malbec | Zentas | 750 ml | 13,5º | 2012 | 6.000 |
+| Vinho Tinto Seco Fino Malbec Grand Reserva | Zentas | 750 ml | 13,9º | 2010 | 180 |
+| Vinho Tinto Seco Fino Merlot | Zentas | 750 ml | 13,5º | 2012 | 660 |
 
 LUIZ WESCHENFELDER

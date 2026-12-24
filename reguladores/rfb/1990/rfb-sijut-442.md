@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/442/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/442/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "442"
-sha256_texto: "af8f743e8c3b8112d158bc69d0842443d5534e74c2f6006f02516be4ce3244c9"
+sha256_texto: "9b0f9c2b6ba37d64ee635cc6d56524cc7e554f246e4699ab794dce8c597d09d4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 4, de 18 de janeiro de 1990
@@ -35,4 +35,4 @@ REINALDO MUSTAFA
 
 TABELA B CÓDIGO DESCRIÇÃO DO PRODUTO/ IPI- UNIDADE TIPI RECIPIENTE NCz$ 2203.00 Cervejas de malte I - Garrafa de vidro, retornável 19. Até 260 ml .......... 8,38 12 20. De 261 a 360 ml ..... 11,65 12 21. De 361 a 660 ml ..... 17,52 12 II - Garrafa de vidro, não retornável 22. De 261 a 360 ml...... 18,43 24 III - Lata 23. De 261 a 360 ml ..... 31,35 24 IV - Barril 24. Barril .............. 2,50 litro
 
-<table>        <tbody>          <tr>            <td>                                          TABELA B               CÓDIGO   DESCRIÇÃO DO PRODUTO/         IPI-         UNIDADE                TIPI        RECIPIENTE                NCz$               2203.00  Cervejas de malte                        I - Garrafa de vidro,                            retornável                        19. Até 260 ml ..........         8,38        12                        20. De 261 a 360 ml .....        11,65        12                        21. De 361 a 660 ml .....        17,52        12                       II - Garrafa de vidro,                            não retornável                        22. De 261 a 360 ml......        18,43        24                      III - Lata                        23. De 261 a 360 ml .....        31,35        24                       IV - Barril                        24. Barril ..............         2,50     litro            </td>          </tr>        </tbody>      </table>
+TABELA B CÓDIGO DESCRIÇÃO DO PRODUTO/ IPI- UNIDADE TIPI RECIPIENTE NCz$ 2203.00 Cervejas de malte I - Garrafa de vidro, retornável 19. Até 260 ml .......... 8,38 12 20. De 261 a 360 ml ..... 11,65 12 21. De 361 a 660 ml ..... 17,52 12 II - Garrafa de vidro, não retornável 22. De 261 a 360 ml...... 18,43 24 III - Lata 23. De 261 a 360 ml ..... 31,35 24 IV - Barril 24. Barril .............. 2,50 litro

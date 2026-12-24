@@ -55,4 +55,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>SIPAR</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>CE</p></td><td><p>Tauá</p></td><td><p>231330</p></td><td><p>7396368</p></td><td><p>Opção III</p></td><td><p>82.01</p></td><td><p>25000.087716/2014-48</p></td><td><p>R$ 840.000,00</p></td><td><p>Estadual</p></td><td><p>16650</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | CÓD | SIPAR | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Tauá | 231330 | 7396368 | Opção III | 82.01 | 25000.087716/2014-48 | R$ 840.000,00 | Estadual | 16650 |

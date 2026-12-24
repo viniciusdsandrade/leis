@@ -497,7 +497,15 @@ Cargo/função
 
 Este documento visa registrar a manifestação livre, informada e inequívoca concedida por um dos pais ou pelo responsável legal do menor, que neste ato AUTORIZA e concorda com o tratamento dos dados pessoais nos termos descritos abaixo, em conformidade com o art. 14, §§ 1º e 3º, da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Criança ou adolescente titular dos dados (a quem se refere os dados pessoais que serão objeto de tratamento)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>Data de nascimento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RG:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Dados dos pais ou responsável legal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RG:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Criança ou adolescente titular dos dados (a quem se refere os dados pessoais que serão objeto de tratamento)</td></tr>
+<tr><td>Nome:</td><td>Data de nascimento:</td></tr>
+<tr><td>RG:</td><td>CPF:</td></tr>
+<tr><td colspan="2">Dados dos pais ou responsável legal</td></tr>
+<tr><td>Nome:</td><td></td></tr>
+<tr><td>RG:</td><td>CPF:</td></tr>
+</table>
 
 Ao assinar o presente Termo, o responsável fica ciente de que o Instituto Federal de Educação, Ciência e Tecnologia do Tocantins (IFTO), como Controlador, realizará o tratamento dos dados pessoais e dos dados pessoais sensíveis do menor com o objetivo de atender Políticas Públicas Institucionais, tais como: emissão de certificados, diplomas e encaminhamentos processuais para as Políticas Públicas de Ensino.
 
@@ -515,7 +523,9 @@ O responsável, representante do aluno, poderá exercer os direitos previstos na
 
 Alguns dados serão mantidos pelo Controlador para cumprimento de obrigações legais que determinem a conservação de algumas informações com o IFTO. Para mais informações sobre essas obrigações, é necessário entrar em contato com o IFTO através do Fala.BR (https://falabr.cgu.gov.br) para envio de Solicitações ou Pedidos de Acesso à Informação sobre o tratamento desses dados com os Gestores das Políticas Públicas por intermédio do Encarregado de Dados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Local e data:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assinatura do responsável:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Local e data:
+
+Assinatura do responsável:
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_ de \_\_\_\_\_.
 

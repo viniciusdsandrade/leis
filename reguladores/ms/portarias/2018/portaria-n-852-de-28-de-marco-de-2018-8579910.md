@@ -31,7 +31,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir descrito, como Serviço de Referência para Diagnóstico e Tratamento de Lesões Precursoras do Câncer do Colo de Útero (SRC), Código de Habilitação 17.19.
 
-<table><tr></tr><tr><td><p>ESTADO</p></td><td><p>MUNICíPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>PORTE POPULACIONAL</p></td></tr><tr><td><p>AM</p></td><td><p>Itacoatiara</p></td><td><p>Hospital Regional José Mendes</p></td><td><p>2016923</p></td><td><p>Até 499.999 habitantes</p></td></tr></table>
+| ESTADO | MUNICíPIO | ESTABELECIMENTO | CNES | PORTE POPULACIONAL |
+| --- | --- | --- | --- | --- |
+| AM | Itacoatiara | Hospital Regional José Mendes | 2016923 | Até 499.999 habitantes |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 5.277,72 (cinco mil, duzentos e setenta e sete reais e setenta e dois centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Amazonas e Município de Itacoatiara.
 

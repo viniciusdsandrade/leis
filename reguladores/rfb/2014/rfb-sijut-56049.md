@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56049/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56049/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56049"
-sha256_texto: "3fe91001dfc45ee19c99afe68828668cb0b1ce29ae5bd730b18d7472e4d9ed2d"
+sha256_texto: "3ebe8e1a335231ffa3425ea9dc0b71b575925fdb9f302504ed29e534bb254a96"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 153, de 9 de setembro de 2014
@@ -39,4 +39,8 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  						<col>  						<col>  						<col>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>CNPJ</p>  							</td>  							<td>  								<p>MARCA  								COMERCIAL</p>  							</td>  							<td>  								<p>CAPACIDADE  								(mililitros)</p>  							</td>  							<td>  								<p>CÓDIGO  								TIPI</p>  							</td>  							<td>  								<p>ENQUADRAMENTO  								(letra)</p>  							</td>  							<td>  								<p>MPF</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>88.624.499/0001-59</p>  							</td>  							<td>  								<p>CATAFESTA</p>  							</td>  							<td>  								<p>De  								671ml até 1000ml</p>  							</td>  							<td>  								<p>2204.21.00</p>  							</td>  							<td>  								<p>F</p>  							</td>  							<td>  								<p>10.1.06.00-2014-00622-0</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>89.967.939/0001-33</p>  							</td>  							<td>  								<p>OREMUS</p>  							</td>  							<td>  								<p>Acima  								de 2000ml</p>  							</td>  							<td>  								<p>2204.29.00</p>  							</td>  							<td>  								<p>I</p>  							</td>  							<td>  								<p>10.1.06.00-2014-00623-8</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>91.383.653/0001-52</p>  							</td>  							<td>  								<p>SANTINI</p>  							</td>  							<td>  								<p>Acima  								de 1000ml</p>  							</td>  							<td>  								<p>2204.21.00</p>  							</td>  							<td>  								<p>D</p>  							</td>  							<td>  								<p>10.1.06.00-2014-00624-6</p>  							</td>  						</tr>  					</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) | MPF |
+| --- | --- | --- | --- | --- | --- |
+| 88.624.499/0001-59 | CATAFESTA | De 671ml até 1000ml | 2204.21.00 | F | 10.1.06.00-2014-00622-0 |
+| 89.967.939/0001-33 | OREMUS | Acima de 2000ml | 2204.29.00 | I | 10.1.06.00-2014-00623-8 |
+| 91.383.653/0001-52 | SANTINI | Acima de 1000ml | 2204.21.00 | D | 10.1.06.00-2014-00624-6 |

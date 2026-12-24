@@ -31,7 +31,12 @@ Considerando o Parecer Técnico nº 465/2020 da Coordenação-Geral de Urgência
 
 "Art. 1º ...................................................................................................................................................................
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPI</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>430290</p></td><td><p>RS</p></td><td><p>CACEQUI</p></td><td><p>9786961</p></td><td><p>MUNICIPAL</p></td><td><p>100461</p></td><td><p>USB</p></td><td><p>NÃO</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 192</p></td><td><p>157.500,00</p></td></tr><tr><td><p>431365</p></td><td><p>RS</p></td><td><p>PALMARES DO SUL</p></td><td><p>9559086</p></td><td><p>MUNICIPAL</p></td><td><p>100438</p></td><td><p>USB</p></td><td><p>NÃO</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 193</p></td><td><p>157.500,00</p></td></tr><tr><td><p>430463</p></td><td><p>RS</p></td><td><p>CAPÃO DACANOA</p></td><td><p>9558993</p></td><td><p>ESTADUAL</p></td><td><p>102129</p></td><td><p>USB</p></td><td><p>NÃO</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 194</p></td><td><p>157.500,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>472.500,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPI | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 430290 | RS | CACEQUI | 9786961 | MUNICIPAL | 100461 | USB | NÃO | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 192 | 157.500,00 |
+| 431365 | RS | PALMARES DO SUL | 9559086 | MUNICIPAL | 100438 | USB | NÃO | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 193 | 157.500,00 |
+| 430463 | RS | CAPÃO DACANOA | 9558993 | ESTADUAL | 102129 | USB | NÃO | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 194 | 157.500,00 |
+| TOTAL | 472.500,00 |  |  |  |  |  |  |  |  |
 
 " (NR).
 

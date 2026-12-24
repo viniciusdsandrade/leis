@@ -27,4 +27,6 @@ CLAUDIOSVAM MARTINS ALVES DE SOUSA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº de Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da petição/Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Desistência</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Syneos Health Brasil Ltda - 08.190.722/0001-68</p></td>      <td rowspan="1" colspan="1"><p>25351.086052/2026-53</p></td>      <td rowspan="1" colspan="1"><p>0475431/26-0</p></td>      <td rowspan="1" colspan="1"><p>1072558/26-2</p></td>      <td rowspan="1" colspan="1"><p>12406 - ENSAIOS CLÍNICOS - Anuência em processo do Dossiê Específico de Ensaio Clínico (DEEC) - Medicamentos e Produtos Biológicos</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº de Processo** | **Expediente da petição/Processo** | **Expediente do Pedido de Desistência** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| Syneos Health Brasil Ltda - 08.190.722/0001-68 | 25351.086052/2026-53 | 0475431/26-0 | 1072558/26-2 | 12406 - ENSAIOS CLÍNICOS - Anuência em processo do Dossiê Específico de Ensaio Clínico (DEEC) - Medicamentos e Produtos Biológicos |

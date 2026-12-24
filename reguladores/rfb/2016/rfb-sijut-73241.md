@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73241/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73241/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73241"
-sha256_texto: "26b43309d1dc568928657dd83065aec0172dbccbf3cfd119210b0b1cc370e2f6"
+sha256_texto: "5b10f4b85d4ae8c808e8ba9057ff610e3d473245f659d0be0569561869f5a618"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 35, de 25 de abril de 2016
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>03.452.757/0001-04  			  			</p>  		</td>  		<td>  			<p>73.517.823/0001-62  			  			</p>  		</td>  	</tr>  </table>
+| 03.452.757/0001-04 | 73.517.823/0001-62 |
+| --- | --- |

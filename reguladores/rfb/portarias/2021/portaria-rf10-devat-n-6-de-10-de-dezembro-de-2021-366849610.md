@@ -25,7 +25,11 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL/RS, no uso d
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso XI do art. 5o da Lei no 9.964, de 10 de abril de 2000 - suspensão de suas atividades relativas a seu objeto social ou não auferimento de receita bruta por nove meses consecutivos - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme proposta formalizada constante nos processos administrativos de representação a seguir indicados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>DT. EFEITO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>91.916.031/0001-42</p></td>      <td rowspan="1" colspan="1"><p>SCALA DISTRIBUIDORA LTDA</p></td>      <td rowspan="1" colspan="1"><p>11060.732909/2021-75</p></td>      <td rowspan="1" colspan="1"><p>01/01/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>96.132.022/0001-84</p></td>      <td rowspan="1" colspan="1"><p>GUEDES DA LUZ E CIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>11060.732907/2021-86</p></td>      <td rowspan="1" colspan="1"><p>01/01/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>93.575.157/0001-26</p></td>      <td rowspan="1" colspan="1"><p>K.E.COMÉRCIO DE ALIMENTOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>11060.732908/2021-21</p></td>      <td rowspan="1" colspan="1"><p>01/01/2021</p></td>     </tr>    </tbody>   </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 91.916.031/0001-42 | SCALA DISTRIBUIDORA LTDA | 11060.732909/2021-75 | 01/01/2022 |
+| 96.132.022/0001-84 | GUEDES DA LUZ E CIA LTDA | 11060.732907/2021-86 | 01/01/2022 |
+| 93.575.157/0001-26 | K.E.COMÉRCIO DE ALIMENTOS LTDA | 11060.732908/2021-21 | 01/01/2021 |
 
 **Art. 2°** Esta Portaria entra em vigor na data de sua publicação.
 

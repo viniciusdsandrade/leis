@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48124/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48124/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48124"
-sha256_texto: "b21217426983ade40fad9e25935aafa5fcdc963841d2c95591a80ea1dfbd76a3"
+sha256_texto: "70f25c0916809ea8caace697fd09aac519074e7f8814bb073414262a518b993b"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/NHO nº 278, de 26 de novembro de 2013
@@ -35,4 +35,11 @@ RELAÇÃO DOS EXCLUÍDOS DO PROGRAMA DE RECUPERAÇÃ FISCAL- REFIS
 
 Art. 5º, II, da Lei nº 9.964/2000
 
-<table>   <tr>    <td colspan="2">    <p>RELAÇÃO    DOS CONTRIBUINTES EXCLUÍDOS DO REFIS</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>CONTRIBUINTE</p>    </td>   </tr>   <tr>    <td>    <p>00.479.431/0001-82</p>    </td>    <td>    <p>VINIFER    INDUSTRIA E COMERCIO LTDA - EPP</p>    </td>   </tr>   <tr>    <td>    <p>01.887.833/0001-89</p>    </td>    <td>    <p>LULY    &amp; KINDLEIN LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>94.198.124/0001-77</p>    </td>    <td>    <p>RUI CARLOS    DA SILVEIRA E CIA LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>90.931.866/0001-09</p>    </td>    <td>    <p>L.D.AZAMBUJA    &amp; CIA LTDA - ME</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="2">RELAÇÃO DOS CONTRIBUINTES EXCLUÍDOS DO REFIS</td></tr>
+<tr><td>CNPJ</td><td>CONTRIBUINTE</td></tr>
+<tr><td>00.479.431/0001-82</td><td>VINIFER INDUSTRIA E COMERCIO LTDA - EPP</td></tr>
+<tr><td>01.887.833/0001-89</td><td>LULY &amp; KINDLEIN LTDA - ME</td></tr>
+<tr><td>94.198.124/0001-77</td><td>RUI CARLOS DA SILVEIRA E CIA LTDA - ME</td></tr>
+<tr><td>90.931.866/0001-09</td><td>L.D.AZAMBUJA &amp; CIA LTDA - ME</td></tr>
+</table>

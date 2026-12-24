@@ -27,6 +27,8 @@ O Secretário Nacional de Esporte, Educação, Lazer e Inclusão Social - Substi
 
 Classificação Preliminar do Edital de Chamamento Público nº 3/2018
 
-<table><tr></tr><tr><td><p>CLASSIFICAÇÃO</p></td><td><p>PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>NOTA</p></td></tr><tr><td><p>1º</p></td><td><p>056563/2018</p></td><td><p>CONFEDERAÇÃO BRASILEIRA DO DESPORTO ESCOLAR - CBDE</p></td><td><p>58</p></td></tr></table>
+| CLASSIFICAÇÃO | PROPOSTA | ENTIDADE | NOTA |
+| --- | --- | --- | --- |
+| 1º | 056563/2018 | CONFEDERAÇÃO BRASILEIRA DO DESPORTO ESCOLAR - CBDE | 58 |
 
 ANGELO DE BORTOLI FILHO

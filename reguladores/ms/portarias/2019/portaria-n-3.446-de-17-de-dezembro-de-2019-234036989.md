@@ -31,7 +31,14 @@ Considerando a avaliação técnica da Coordenação de Saúde das Mulheres - CO
 
 **Art. 1º** Fica habilitado, no âmbito da Rede Cegonha, o Centro de Parto Normal vinculado estabelecimento de Saúde descrito a seguir.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CE</p></td></tr><tr><td><p>Município</p></td><td><p>Sobral</p></td></tr><tr><td><p>CNES</p></td><td><p>3021114</p></td></tr><tr><td><p>CNPJ</p></td><td><p>07818313/0001-09</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>Santa Casa de Misericórdia de Sobral</p></td></tr><tr><td><p>Tipo de CPN</p></td><td><p>Intra-hospitalar tipo II com 05 quartos PPP</p></td></tr><tr><td><p>Código SCNES</p></td><td><p>14.19</p></td></tr></table>
+| UF | CE |
+| --- | --- |
+| Município | Sobral |
+| CNES | 3021114 |
+| CNPJ | 07818313/0001-09 |
+| Estabelecimento | Santa Casa de Misericórdia de Sobral |
+| Tipo de CPN | Intra-hospitalar tipo II com 05 quartos PPP |
+| Código SCNES | 14.19 |
 
 **Parágrafo único.** O Ministério da Saúde acompanhará as informações sobre as ações executadas pelo Centro de Parto Normal, podendo suspender a habilitação a qualquer momento, caso constatado o não cumprimento dos requisitos de constituição e habilitação estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 

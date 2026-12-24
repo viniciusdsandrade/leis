@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65329/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65329/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65329"
-sha256_texto: "7fb20dfc8ab6bd229cd600ecaa9ddb0cf1819578074ff3d6b3054702dc0a179f"
+sha256_texto: "416240285e16689e77d5daba20a78cf4a0c9cda8ed4db8d4b83098af68146e0d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/OSA nº 48, de 19 de junho de 2015
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>02.447.358/0001-92</p>  		</td>  		<td>  			<p>50.520.766/0001-75</p>  		</td>  		<td>  			<p>67.779.520/0001-15</p>  		</td>  		<td>  			<p>74.640.830/0001-10</p>  		</td>  	</tr>  </table>
+| 02.447.358/0001-92 | 50.520.766/0001-75 | 67.779.520/0001-15 | 74.640.830/0001-10 |
+| --- | --- | --- | --- |

@@ -35,4 +35,18 @@ CÂMARA DOS DEPUTADOS
 
 CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2023
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS DESPESAS CORRENTES E INVESTIMENTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro</p></td>      <td rowspan="1" colspan="1"><p>646.962.000</p></td>      <td rowspan="1" colspan="1"><p>147.606.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até fevereiro</p></td>      <td rowspan="1" colspan="1"><p>1.136.924.000</p></td>      <td rowspan="1" colspan="1"><p>295.212.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até março</p></td>      <td rowspan="1" colspan="1"><p>1.626.886.000</p></td>      <td rowspan="1" colspan="1"><p>442.818.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até abril</p></td>      <td rowspan="1" colspan="1"><p>2.116.848.000</p></td>      <td rowspan="1" colspan="1"><p>590.424.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até maio</p></td>      <td rowspan="1" colspan="1"><p>2.606.810.000</p></td>      <td rowspan="1" colspan="1"><p>738.030.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até junho</p></td>      <td rowspan="1" colspan="1"><p>3.096.772.000</p></td>      <td rowspan="1" colspan="1"><p>885.636.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até julho</p></td>      <td rowspan="1" colspan="1"><p>3.586.734.000</p></td>      <td rowspan="1" colspan="1"><p>1.033.242.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até agosto</p></td>      <td rowspan="1" colspan="1"><p>4.076.696.000</p></td>      <td rowspan="1" colspan="1"><p>1.180.848.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até setembro</p></td>      <td rowspan="1" colspan="1"><p>4.566.658.000</p></td>      <td rowspan="1" colspan="1"><p>1.328.454.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até outubro</p></td>      <td rowspan="1" colspan="1"><p>5.056.620.000</p></td>      <td rowspan="1" colspan="1"><p>1.476.060.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até novembro</p></td>      <td rowspan="1" colspan="1"><p>5.543.548.974</p></td>      <td rowspan="1" colspan="1"><p>1.623.666.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até dezembro</p></td>      <td rowspan="1" colspan="1"><p>6.005.510.974</p></td>      <td rowspan="1" colspan="1"><p>1.771.283.574</p></td>     </tr>    </tbody>   </table>
+|  |  | R$1,00 |
+| --- | --- | --- |
+| MÊS | PESSOAL E ENCARGOS SOCIAIS | OUTRAS DESPESAS CORRENTES E INVESTIMENTOS |
+| Janeiro | 646.962.000 | 147.606.000 |
+| Até fevereiro | 1.136.924.000 | 295.212.000 |
+| Até março | 1.626.886.000 | 442.818.000 |
+| Até abril | 2.116.848.000 | 590.424.000 |
+| Até maio | 2.606.810.000 | 738.030.000 |
+| Até junho | 3.096.772.000 | 885.636.000 |
+| Até julho | 3.586.734.000 | 1.033.242.000 |
+| Até agosto | 4.076.696.000 | 1.180.848.000 |
+| Até setembro | 4.566.658.000 | 1.328.454.000 |
+| Até outubro | 5.056.620.000 | 1.476.060.000 |
+| Até novembro | 5.543.548.974 | 1.623.666.000 |
+| Até dezembro | 6.005.510.974 | 1.771.283.574 |

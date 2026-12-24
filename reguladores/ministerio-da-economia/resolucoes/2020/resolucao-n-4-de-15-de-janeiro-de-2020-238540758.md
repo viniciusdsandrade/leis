@@ -29,11 +29,81 @@ No art. 1º da Portaria Secint nº 4.353, de 1º de outubro de 2019, publicada n
 
 Onde se lê:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo (em US$/t)</p></td></tr><tr><td><p>China</p></td><td><p>Shanxi Taigang Stainless Steel Co., Ltd. ., quando exportar por meio da empresa exportadora Tisco Stainless Steel (H.K.) Limited</p></td><td><p>175,62</p></td></tr><tr><td><p>China</p></td><td><p>Shanxi Taigang Stainless Steel Co., Ltd</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Galaxy International Trade (Wuxi) Co., Ltd.</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Henan Jianhui Construction Machinery Co., Ltd.</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Hunan Bright Stainless Co., Ltd.</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Jieyang Kailian Stainless Steel Co., Ltd.</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Shanghai Stal Precision Stainless Steel Co., Ltd.</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Wuxi Steel Co. Ltd.</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Zhangjiagang Pohang Stainless Steel Co., Ltd.</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Foshan Shunhengli Import &amp; Export Ltd.</p></td><td><p>629,44</p></td></tr><tr><td><p>China</p></td><td><p>Demais.</p></td><td><p>629,44</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>C.S.S.S.C</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Chain Chon Industrial Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Datung Stainless Steel Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Froch Enterprise Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Genn-Hann Stainless Steel Enterprise Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Lien Kuo Metal Industrial Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Midson International Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>S-More Steel Materials Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Stanch Stainless Steel Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>T.M. Development Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Tang Eng Iron Works Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>TSL Stainless Co., Ltd</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Y C Inox Co., Ltd.</p></td><td><p>705,61</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yuan Long Stainless Steel Corp. (YLSS)</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yes Stainless International Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yeun Chyang Industrial Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yieh Corporation Limited</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yieh Mau Corp.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yieh United Steel Corporation (YUSCO)</p></td><td><p>705,61</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yue Seng Industrial Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yu Ting Industrial Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yuen Chang Stainlees Steel Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Demais</p></td><td><p>705,61</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo (em US$/t) |
+| --- | --- | --- |
+| China | Shanxi Taigang Stainless Steel Co., Ltd. ., quando exportar por meio da empresa exportadora Tisco Stainless Steel (H.K.) Limited | 175,62 |
+| China | Shanxi Taigang Stainless Steel Co., Ltd | 218,37 |
+| China | Galaxy International Trade (Wuxi) Co., Ltd. | 218,37 |
+| China | Henan Jianhui Construction Machinery Co., Ltd. | 218,37 |
+| China | Hunan Bright Stainless Co., Ltd. | 218,37 |
+| China | Jieyang Kailian Stainless Steel Co., Ltd. | 218,37 |
+| China | Shanghai Stal Precision Stainless Steel Co., Ltd. | 218,37 |
+| China | Wuxi Steel Co. Ltd. | 218,37 |
+| China | Zhangjiagang Pohang Stainless Steel Co., Ltd. | 218,37 |
+| China | Foshan Shunhengli Import &amp; Export Ltd. | 629,44 |
+| China | Demais. | 629,44 |
+| Taipé Chinês | C.S.S.S.C | 93,36 |
+| Taipé Chinês | Chain Chon Industrial Co., Ltd. | 93,36 |
+| Taipé Chinês | Datung Stainless Steel Co., Ltd. | 93,36 |
+| Taipé Chinês | Froch Enterprise Co., Ltd. | 93,36 |
+| Taipé Chinês | Genn-Hann Stainless Steel Enterprise Co., Ltd. | 93,36 |
+| Taipé Chinês | Lien Kuo Metal Industrial Co., Ltd. | 93,36 |
+| Taipé Chinês | Midson International Co., Ltd. | 93,36 |
+| Taipé Chinês | S-More Steel Materials Co., Ltd. | 93,36 |
+| Taipé Chinês | Stanch Stainless Steel Co., Ltd. | 93,36 |
+| Taipé Chinês | T.M. Development Co., Ltd. | 93,36 |
+| Taipé Chinês | Tang Eng Iron Works Co., Ltd. | 93,36 |
+| Taipé Chinês | TSL Stainless Co., Ltd | 93,36 |
+| Taipé Chinês | Y C Inox Co., Ltd. | 705,61 |
+| Taipé Chinês | Yuan Long Stainless Steel Corp. (YLSS) | 93,36 |
+| Taipé Chinês | Yes Stainless International Co., Ltd. | 93,36 |
+| Taipé Chinês | Yeun Chyang Industrial Co., Ltd. | 93,36 |
+| Taipé Chinês | Yieh Corporation Limited | 93,36 |
+| Taipé Chinês | Yieh Mau Corp. | 93,36 |
+| Taipé Chinês | Yieh United Steel Corporation (YUSCO) | 705,61 |
+| Taipé Chinês | Yue Seng Industrial Co., Ltd. | 93,36 |
+| Taipé Chinês | Yu Ting Industrial Co., Ltd. | 93,36 |
+| Taipé Chinês | Yuen Chang Stainlees Steel Co., Ltd. | 93,36 |
+| Taipé Chinês | Demais | 705,61 |
 
 Leia-se:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo (em US$/t)</p></td></tr><tr><td><p>China</p></td><td><p>Shanxi Taigang Stainless Steel Co., Ltd. ., quando exportar por meio da empresa exportadora Tisco Stainless Steel (H.K.) Limited</p></td><td><p>175,62</p></td></tr><tr><td><p>China</p></td><td><p>Shanxi Taigang Stainless Steel Co., Ltd</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Galaxy International Trade (Wuxi) Co., Ltd.</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Henan Jianhui Construction Machinery Co., Ltd.</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Hunan Bright Stainless Co., Ltd.</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Jieyang Kailian Stainless Steel Co., Ltd.</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Shanghai Stal Precision Stainless Steel Co., Ltd.</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Wuxi Steel Co. Ltd.</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Zhangjiagang Pohang Stainless Steel Co., Ltd.</p></td><td><p>218,37</p></td></tr><tr><td><p>China</p></td><td><p>Foshan Shunhengli Import &amp; Export Ltd.</p></td><td><p>629,44</p></td></tr><tr><td><p>China</p></td><td><p>Demais.</p></td><td><p>629,44</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>C.S.S.S.C</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Chain Chon Industrial Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Datung Stainless Steel Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Froch Enterprise Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Genn-Hann Stainless Steel Enterprise Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Lien Kuo Metal Industrial Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Midson International Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>S-More Steel Materials Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Stanch Stainless Steel Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>T.M. Development Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Tang Eng Iron Works Co., Ltd.</p></td><td><p>705,61</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>TSL Stainless Co., Ltd</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Y C Inox Co., Ltd.</p></td><td><p>705,61</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yuan Long Stainless Steel Corp. (YLSS)</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yes Stainless International Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yeun Chyang Industrial Co., Ltd.</p></td><td><p>705,61</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yieh Corporation Limited</p></td><td><p>705,61</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yieh Mau Corp.</p></td><td><p>705,61</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yieh United Steel Corporation (YUSCO)</p></td><td><p>705,61</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yue Seng Industrial Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yu Ting Industrial Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Yuen Chang Stainlees Steel Co., Ltd.</p></td><td><p>93,36</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>Demais</p></td><td><p>705,61</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo (em US$/t) |
+| --- | --- | --- |
+| China | Shanxi Taigang Stainless Steel Co., Ltd. ., quando exportar por meio da empresa exportadora Tisco Stainless Steel (H.K.) Limited | 175,62 |
+| China | Shanxi Taigang Stainless Steel Co., Ltd | 218,37 |
+| China | Galaxy International Trade (Wuxi) Co., Ltd. | 218,37 |
+| China | Henan Jianhui Construction Machinery Co., Ltd. | 218,37 |
+| China | Hunan Bright Stainless Co., Ltd. | 218,37 |
+| China | Jieyang Kailian Stainless Steel Co., Ltd. | 218,37 |
+| China | Shanghai Stal Precision Stainless Steel Co., Ltd. | 218,37 |
+| China | Wuxi Steel Co. Ltd. | 218,37 |
+| China | Zhangjiagang Pohang Stainless Steel Co., Ltd. | 218,37 |
+| China | Foshan Shunhengli Import &amp; Export Ltd. | 629,44 |
+| China | Demais. | 629,44 |
+| Taipé Chinês | C.S.S.S.C | 93,36 |
+| Taipé Chinês | Chain Chon Industrial Co., Ltd. | 93,36 |
+| Taipé Chinês | Datung Stainless Steel Co., Ltd. | 93,36 |
+| Taipé Chinês | Froch Enterprise Co., Ltd. | 93,36 |
+| Taipé Chinês | Genn-Hann Stainless Steel Enterprise Co., Ltd. | 93,36 |
+| Taipé Chinês | Lien Kuo Metal Industrial Co., Ltd. | 93,36 |
+| Taipé Chinês | Midson International Co., Ltd. | 93,36 |
+| Taipé Chinês | S-More Steel Materials Co., Ltd. | 93,36 |
+| Taipé Chinês | Stanch Stainless Steel Co., Ltd. | 93,36 |
+| Taipé Chinês | T.M. Development Co., Ltd. | 93,36 |
+| Taipé Chinês | Tang Eng Iron Works Co., Ltd. | 705,61 |
+| Taipé Chinês | TSL Stainless Co., Ltd | 93,36 |
+| Taipé Chinês | Y C Inox Co., Ltd. | 705,61 |
+| Taipé Chinês | Yuan Long Stainless Steel Corp. (YLSS) | 93,36 |
+| Taipé Chinês | Yes Stainless International Co., Ltd. | 93,36 |
+| Taipé Chinês | Yeun Chyang Industrial Co., Ltd. | 705,61 |
+| Taipé Chinês | Yieh Corporation Limited | 705,61 |
+| Taipé Chinês | Yieh Mau Corp. | 705,61 |
+| Taipé Chinês | Yieh United Steel Corporation (YUSCO) | 705,61 |
+| Taipé Chinês | Yue Seng Industrial Co., Ltd. | 93,36 |
+| Taipé Chinês | Yu Ting Industrial Co., Ltd. | 93,36 |
+| Taipé Chinês | Yuen Chang Stainlees Steel Co., Ltd. | 93,36 |
+| Taipé Chinês | Demais | 705,61 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45869/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45869/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45869"
-sha256_texto: "58fc7f740d0b3a56373e27592b9fcac7447b39be46cbe7ef4d0cb76b1fb49bd2"
+sha256_texto: "d81ec145b316ba77769c8055ff80070491769cc100c3e74ebc57ba63ccc98e53"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ARF/SRA nº 1, de 10 de setembro de 2013
@@ -25,6 +25,8 @@ O AGENTE DA RECEITA FEDERAL DO BRASIL EM SANTA ROSA,RS, no uso das atribuições
 
 O cancelamento por multiplicidade do CPF abaixo relacionado, tendo em vista o disposto no inciso I do Art. 30 e Art. 31 da IN RFB 1.042, de 10 de junho de 2010:
 
-<table>   <tr>    <td>    <p> PROCESSO</p>    </td>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>13063.720228/2013-50</p>    </td>    <td>    <p>ANA PAULA BREMM</p>    </td>    <td>    <p>853.883.600-59</p>    </td>   </tr>  </table>
+| PROCESSO | CONTRIBUINTE | CPF |
+| --- | --- | --- |
+| 13063.720228/2013-50 | ANA PAULA BREMM | 853.883.600-59 |
 
 MARCOS POHL

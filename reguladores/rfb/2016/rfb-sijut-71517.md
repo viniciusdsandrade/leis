@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71517/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71517/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71517"
-sha256_texto: "9d0658307afc60b26431d35282f9894f32608989b4e00f80a33ec97f1db9438c"
+sha256_texto: "aaf1da98de10744500a85538fbc293e52bb93d132f8860b402db08d520436860"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/STM nº 17, de 12 de fevereiro de 2016
@@ -37,4 +37,8 @@ Relação de Registro Especial de Bebidas Cancelado
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td rowspan="2">  			<p>RE  			10103/</p>  		</td>  		<td rowspan="2">  			<p>Tipo  			Registro</p>  		</td>  		<td rowspan="2">  			<p>CNPJ</p>  		</td>  		<td rowspan="2">  			<p>Empresa</p>  		</td>  		<td colspan="2">  			<p>ADE  			Revogado</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº</p>  		</td>  		<td>  			<p>Data</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>041</p>  		</td>  		<td>  			<p>Engarrafador</p>  		</td>  		<td>  			<p>88.612.486/0003-21</p>  		</td>  		<td>  			<p>Cooperativa  			Vinícola Nova Aliança ltda</p>  		</td>  		<td>  			<p>34</p>  		</td>  		<td>  			<p>05/07/2011</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td rowspan="2">RE 10103/</td><td rowspan="2">Tipo Registro</td><td rowspan="2">CNPJ</td><td rowspan="2">Empresa</td><td colspan="2">ADE Revogado</td></tr>
+<tr><td>Nº</td><td>Data</td></tr>
+<tr><td>041</td><td>Engarrafador</td><td>88.612.486/0003-21</td><td>Cooperativa Vinícola Nova Aliança ltda</td><td>34</td><td>05/07/2011</td></tr>
+</table>

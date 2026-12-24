@@ -41,7 +41,15 @@ MEDULA ÓSSEA AUTÓLOGO: 24.01
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 23 RJ 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Congregação de Santa Catarina - Casa de Saúde São José</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.922.168/0003-48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2271443</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Macedo Sobrinho, nº 21, Bairro: Humaita, Rio de Janeiro/RJ, CEP: 22.271-080.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 23 RJ 11
+
+I - denominação: Associação Congregação de Santa Catarina - Casa de Saúde São José
+
+II - CNPJ: 60.922.168/0003-48
+
+III - CNES: 2271443
+
+IV - endereço: Rua Macedo Sobrinho, nº 21, Bairro: Humaita, Rio de Janeiro/RJ, CEP: 22.271-080.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de medula óssea autólogo à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,15 @@ MEDULA ÓSSEA AUTÓLOGO: 24.01
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 RJ 21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Juliane Garcez Musacchio, hematologista e hemoterapeuta, CRM 52675261 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Elias Hallack Atta, hematologista e hemoterapeuta, CRM 52675067 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Carlos Bernardo Loureiro Lima, hematologista e hemoterapeuta, CRM 52843229 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Leonardo Gomes Teixeira Leite, hematologista e hemoterapeuta, CRM 52699993 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 23 RJ 21
+
+I - responsável técnico: Juliane Garcez Musacchio, hematologista e hemoterapeuta, CRM 52675261 - RJ;
+
+II - membro: Elias Hallack Atta, hematologista e hemoterapeuta, CRM 52675067 - RJ;
+
+III - membro: Carlos Bernardo Loureiro Lima, hematologista e hemoterapeuta, CRM 52843229 - RJ;
+
+IV - membro: Leonardo Gomes Teixeira Leite, hematologista e hemoterapeuta, CRM 52699993 - RJ.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

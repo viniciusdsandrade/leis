@@ -27,18 +27,26 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>WK WK SISTEMAS DE COMPUTAÇÃO LTDA.</p> </td> <td> <p>77.910.651/0001-43</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0442016, nome: WK ECF, versão: 1.2.0, código MD5:</p> <p>58BD401F64A2824E89EBB53954374919</p> <p>*WKECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| WK WK SISTEMAS DE COMPUTAÇÃO LTDA. | 77.910.651/0001-43 | Laudo de Análise Funcional PAF-ECF número: POL0442016, nome: WK ECF, versão: 1.2.0, código MD5:<br>58BD401F64A2824E89EBB53954374919<br>\*WKECF |
 
 2\. Fundação Visconde de Cairú – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SOFTWARE SOB MEDIDA LTDA</p> </td> <td> <p>09.216.895/0001-70</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0182016, nome: SSMPDV, versão: 1.0.3, código MD5:</p> <p>99A4E5AE626C598E41D995368FA14A4A</p> <p>SSMPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOFTWARE SOB MEDIDA LTDA | 09.216.895/0001-70 | Laudo de Análise Funcional PAF-ECF número: FVC0182016, nome: SSMPDV, versão: 1.0.3, código MD5:<br>99A4E5AE626C598E41D995368FA14A4A<br>SSMPDV |
 
 3\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>UNISYS BRASIL LTDA.</p> </td> <td> <p>33.426.420/0025-60</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0032016, nome: Colypso_CA, versão: CA.24.c00, código MD5:</p> <p>4AFDA2DED3478AD66FB1A87A39515300</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| UNISYS BRASIL LTDA. | 33.426.420/0025-60 | Laudo de Análise Funcional PAF-ECF número: INA0032016, nome: Colypso\_CA, versão: CA.24.c00, código MD5:<br>4AFDA2DED3478AD66FB1A87A39515300 |
 
 4\. Pontifícia Universidade católica do Rio Grande do Sul – PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>BITBAR MANUTENÇÃO DE EQUIPAMENTOS DE INFORMÁTICA EIRELI</p> </td> <td> <p>06.338.117/0001-66</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PRS0032016, nome: BitBar, versão: 2.80, código MD5:</p> <p>04ad51d66deca860c778eaad657861f6</p> <p>*BitBarControl2</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| BITBAR MANUTENÇÃO DE EQUIPAMENTOS DE INFORMÁTICA EIRELI | 06.338.117/0001-66 | Laudo de Análise Funcional PAF-ECF número: PRS0032016, nome: BitBar, versão: 2.80, código MD5:<br>04ad51d66deca860c778eaad657861f6<br>\*BitBarControl2 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

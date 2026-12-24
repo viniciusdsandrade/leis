@@ -27,7 +27,15 @@ Considerando o art. 19 da Lei nº 12.379, de 6 de janeiro de 2011, e o inciso II
 
 **Art. 1°** Aprovar a incorporação à Rede Rodoviária sob jurisdição federal de segmento da rodovia estadual TO-050, existente e coincidente com a rodovia federal BR-010/TO, com extensão de 101,6 km, discriminado a seguir:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Local de início</p></td><td><p>Local de fim</p></td><td><p>Km inicial</p></td><td><p>Km final</p></td><td><p>Ext.</p></td><td><p>Estadual coincidente</p></td></tr><tr><td><p>010BTO0262</p></td><td><p>ENTR TO-262 (B)/365 (A) (SILVANÓPOLIS)</p></td><td><p>ENTR TO-365 (B) (P/MONTE DO CARMO)</p></td><td><p>321,8</p></td><td><p>332,3</p></td><td><p>10,5</p></td><td><p>TO-050</p></td></tr><tr><td><p>010BTO0264</p></td><td><p>ENTR TO-365(B) (P/MONTE DO CARMO)</p></td><td><p>ENTR TO-458</p></td><td><p>332,3</p></td><td><p>356,1</p></td><td><p>23,8</p></td><td><p>TO-050</p></td></tr><tr><td><p>010BTO0268</p></td><td><p>ENTR TO-458</p></td><td><p>INÍCIO PISTA DUPLA PORTO NACIONAL</p></td><td><p>356,1</p></td><td><p>376,1</p></td><td><p>20</p></td><td><p>TO-050</p></td></tr><tr><td><p>010BTO0270</p></td><td><p>INÍCIO PISTA DUPLA PORTO NACIONAL</p></td><td><p>ENTR TO-070(A)/255(A) (P/ BREJINHO DE NAZARÉ)</p></td><td><p>376,1</p></td><td><p>376,7</p></td><td><p>0,6</p></td><td><p>TO-050</p></td></tr><tr><td><p>010BTO0272</p></td><td><p>ENTR TO-070 (A)/255 (P/ BREJINHO DE NAZARÉ)</p></td><td><p>ENTR TO-255(B) (P/ MONTE DO CARMO)</p></td><td><p>376,7</p></td><td><p>383,2</p></td><td><p>6,5</p></td><td><p>TO-050</p></td></tr><tr><td><p>010BTO0274</p></td><td><p>ENTR TO-255 (B) (P/ MONTE DO CARMO)</p></td><td><p>FIM PISTA DUPLA PORTO NACIONAL</p></td><td><p>383,2</p></td><td><p>383,9</p></td><td><p>0,7</p></td><td><p>TO-050</p></td></tr><tr><td><p>010BTO0276</p></td><td><p>FIM PISTA DUPLA PORTO NACIONAL</p></td><td><p>ENTR AV. IPANEMA (PALMAS)</p></td><td><p>383,9</p></td><td><p>423,4</p></td><td><p>39,5</p></td><td><p>TO-050</p></td></tr></table>
+| Código | Local de início | Local de fim | Km inicial | Km final | Ext. | Estadual coincidente |
+| --- | --- | --- | --- | --- | --- | --- |
+| 010BTO0262 | ENTR TO-262 (B)/365 (A) (SILVANÓPOLIS) | ENTR TO-365 (B) (P/MONTE DO CARMO) | 321,8 | 332,3 | 10,5 | TO-050 |
+| 010BTO0264 | ENTR TO-365(B) (P/MONTE DO CARMO) | ENTR TO-458 | 332,3 | 356,1 | 23,8 | TO-050 |
+| 010BTO0268 | ENTR TO-458 | INÍCIO PISTA DUPLA PORTO NACIONAL | 356,1 | 376,1 | 20 | TO-050 |
+| 010BTO0270 | INÍCIO PISTA DUPLA PORTO NACIONAL | ENTR TO-070(A)/255(A) (P/ BREJINHO DE NAZARÉ) | 376,1 | 376,7 | 0,6 | TO-050 |
+| 010BTO0272 | ENTR TO-070 (A)/255 (P/ BREJINHO DE NAZARÉ) | ENTR TO-255(B) (P/ MONTE DO CARMO) | 376,7 | 383,2 | 6,5 | TO-050 |
+| 010BTO0274 | ENTR TO-255 (B) (P/ MONTE DO CARMO) | FIM PISTA DUPLA PORTO NACIONAL | 383,2 | 383,9 | 0,7 | TO-050 |
+| 010BTO0276 | FIM PISTA DUPLA PORTO NACIONAL | ENTR AV. IPANEMA (PALMAS) | 383,9 | 423,4 | 39,5 | TO-050 |
 
 **Art. 2º** A incorporação só se efetivará após a assinatura do Termo de Transferência do Patrimônio, pelo órgão ou entidade estadual competente e pelo DNIT, concluído inventário conjunto, o qual deverá incluir benfeitorias e acessórios dos segmentos de rodovia absorvidos, nos termos do artigo 2º da Portaria MT nº 69, de 26 de abril de 2006.
 

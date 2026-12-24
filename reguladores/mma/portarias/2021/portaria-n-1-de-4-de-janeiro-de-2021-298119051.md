@@ -35,4 +35,9 @@ ANA LÚCIA DE SOUZA SANTORO
 
 Os valores dos ingressos para o Arboreto do JBRJ estão subdivididos nas seguintes categorias:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ingresso</p></td>      <td rowspan="1" colspan="1"><p>Desconto</p></td>      <td rowspan="1" colspan="1"><p>Valores(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Público em geral</p></td>      <td rowspan="1" colspan="1"><p>---</p></td>      <td rowspan="1" colspan="1"><p>60,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desconto Mercosul (aplicável a residentes dos países do Mercosul)</p></td>      <td rowspan="1" colspan="1"><p>25%</p></td>      <td rowspan="1" colspan="1"><p>45,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desconto Brasil (aplicável a residentes no país)</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>      <td rowspan="1" colspan="1"><p>24,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desconto Rio de Janeiro (aplicável a residentes da Região Metropolitana do Rio de Janeiro)</p></td>      <td rowspan="1" colspan="1"><p>75%</p></td>      <td rowspan="1" colspan="1"><p>15,00</p></td>     </tr>    </tbody>   </table>
+| Ingresso | Desconto | Valores(R$) |
+| --- | --- | --- |
+| Público em geral | --- | 60,00 |
+| Desconto Mercosul (aplicável a residentes dos países do Mercosul) | 25% | 45,00 |
+| Desconto Brasil (aplicável a residentes no país) | 60% | 24,00 |
+| Desconto Rio de Janeiro (aplicável a residentes da Região Metropolitana do Rio de Janeiro) | 75% | 15,00 |

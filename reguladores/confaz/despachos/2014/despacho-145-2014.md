@@ -27,27 +27,41 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Jaildo Cavalcante de Carvalho Informática - ME    </p>   </td>   <td>    <p>     20.307.178/0001-97    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL1362014R1, nome: PONTOCOM PAF-ECF, versão: 1.0, código MD-5: 7C404FA9D5ED547FD0F6DC1C4CF19A2D  *PCOMPAF    </p>   </td>  </tr><tr><td>    <p>     Informática Brasil Ltda.    </p>   </td>   <td>    <p>     00.352.495/0001-18    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL1952014, nome: SAB-SISTEMA DE AUTOMAÇÃO BRASIL, versão: 3.30, código MD-5:    </p>    <p>     4B57A4F7FB0107F8DA6E3A391A557F40    </p>    <p>     *FRENTE    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Jaildo Cavalcante de Carvalho Informática - ME | 20.307.178/0001-97 | Laudo de Análise Funcional de PAF-ECF número: POL1362014R1, nome: PONTOCOM PAF-ECF, versão: 1.0, código MD-5: 7C404FA9D5ED547FD0F6DC1C4CF19A2D \*PCOMPAF |
+| Informática Brasil Ltda. | 00.352.495/0001-18 | Laudo de Análise Funcional de PAF-ECF número: POL1952014, nome: SAB-SISTEMA DE AUTOMAÇÃO BRASIL, versão: 3.30, código MD-5:<br>4B57A4F7FB0107F8DA6E3A391A557F40<br>\*FRENTE |
 
 2\. Instituto Filadélfia de Londrina – IFL
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     RDR GESTÃO EMPRESARIAL LTDA-ME    </p>   </td>   <td>    <p>     05.499.063/0001-58    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF    </p>    <p>     número: IFL0202014, nome: SISCOM-PAF, versão  1.3, código MD5:    </p>    <p>     F58CFD9866BECB605A9B698688981EFA                      </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RDR GESTÃO EMPRESARIAL LTDA-ME | 05.499.063/0001-58 | Laudo de Análise Funcional de PAF-ECF<br>número: IFL0202014, nome: SISCOM-PAF, versão 1.3, código MD5:<br>F58CFD9866BECB605A9B698688981EFA |
 
 3\. Pontifícia Universidade Católica do Rio Grande doSul – PUCRS
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Precisa Sistemas de Informatica Ltda    </p>   </td>   <td>    <p>     94.468.030/0001-70    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF    </p>    <p>     número: PRS0222014R1, nome: SCI-PRECISA,  versão: 3.6, código MD-5:    </p>    <p>     16e903b00dcda39f1d50eeaeb6deb55f    </p>    <p>     *SCI    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Precisa Sistemas de Informatica Ltda | 94.468.030/0001-70 | Laudo de Análise Funcional de PAF-ECF<br>número: PRS0222014R1, nome: SCI-PRECISA, versão: 3.6, código MD-5:<br>16e903b00dcda39f1d50eeaeb6deb55f<br>\*SCI |
 
 4\. Instituto de Tecnologia do Paraná – TEC
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     C.G.M. Informática Ltda – ME    </p>   </td>   <td>    <p>     03.258.414/0001-03    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF    </p>    <p>     número: TEC0162014, nome: CGM Posto,    </p>    <p>     versão: 3.1.001, código MD-5:    </p>    <p>     8039C495D0EBF4553A993DDEE8DF930F    </p>   </td>  </tr><tr><td>    <p>     SCHNEIDER SISTEMAS DE INFORMAÇÃO LTDA – ME    </p>   </td>   <td>    <p>     05.170.049/0001-06    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF    </p>    <p>     número: TEC0182014, nome: ESTOQMAN PAF-ECF, versão:  4.5, código MD-5:    </p>    <p>     5460D7D29F8D12B21D84FE8134AB9DD8    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| C.G.M. Informática Ltda – ME | 03.258.414/0001-03 | Laudo de Análise Funcional de PAF-ECF<br>número: TEC0162014, nome: CGM Posto,<br>versão: 3.1.001, código MD-5:<br>8039C495D0EBF4553A993DDEE8DF930F |
+| SCHNEIDER SISTEMAS DE INFORMAÇÃO LTDA – ME | 05.170.049/0001-06 | Laudo de Análise Funcional de PAF-ECF<br>número: TEC0182014, nome: ESTOQMAN PAF-ECF, versão: 4.5, código MD-5:<br>5460D7D29F8D12B21D84FE8134AB9DD8 |
 
 5\. Fundação Instituto Nacional de Telecomunicações –FINATEL
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Comercial Automotiva SA    </p>   </td>   <td>    <p>     45.987.005/0001-98    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF    </p>    <p>     número: INA0102014R1, nome: SAC versão:  09.12.01, código: MD-5:    </p>    <p>     68036138BB67BF714B23A5DA697A7C6A    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Comercial Automotiva SA | 45.987.005/0001-98 | Laudo de Análise Funcional de PAF-ECF<br>número: INA0102014R1, nome: SAC versão: 09.12.01, código: MD-5:<br>68036138BB67BF714B23A5DA697A7C6A |
 
 6\. Universidade do Sul de Santa Catarina – UNS
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     MARCOSOFT CONSULTORIA ASSESSORIA E INFORMATICA  LTDA    </p>   </td>   <td>    <p>     05.746.678/0001-31    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF    </p>    <p>     número: UNS0322014, nome: WEBCOM    </p>    <p>     versão: 2015.02, código MD-5:    </p>    <p>     e98958e5347af26280f18d4bbb7296c4 WEBCOM    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MARCOSOFT CONSULTORIA ASSESSORIA E INFORMATICA LTDA | 05.746.678/0001-31 | Laudo de Análise Funcional de PAF-ECF<br>número: UNS0322014, nome: WEBCOM<br>versão: 2015.02, código MD-5:<br>e98958e5347af26280f18d4bbb7296c4 WEBCOM |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

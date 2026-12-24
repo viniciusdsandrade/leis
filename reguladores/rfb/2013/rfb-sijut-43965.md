@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43965/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43965/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43965"
-sha256_texto: "805163d4d6a2866ae1576b98e42ddd2db6354928e6656e04af52164980d7b6a8"
+sha256_texto: "24912be1468e386113d348b9b999a277c4aa098aca9faf6464a482dce78d52cf"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 7, de 18 de julho de 2013
@@ -25,7 +25,9 @@ O Inspetor - Chefe Substituto da Alfândega da Receita Federal do Brasil do Port
 
 **Art. 1º** Incluída no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>Adna Vânia Pereira da silva</p>    </td>    <td>    <p>035.114.783-75 </p>    </td>    <td>    <p>11131.720810/2013-30 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| Adna Vânia Pereira da silva | 035.114.783-75 | 11131.720810/2013-30 |
 
 **Art. 4º** A Ajudante de Despachante Aduaneiro retromencionada deverá, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - CAD-ADUANA, para fins da sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012.
 

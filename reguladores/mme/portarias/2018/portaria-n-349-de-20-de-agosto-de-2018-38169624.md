@@ -119,4 +119,20 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: João Lopes Ferreira Neto.</p></td><td><p>CPF: 544.478.956-68.</p></td></tr><tr><td><p>Responsável técnico: João Lopes Ferreira Neto.</p></td><td><p>CPF: 544.478.956-68.</p></td></tr><tr><td><p>Contador: Eduardo Lara e Silva.</p></td><td><p>CPF: 295.648.756-68.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>6.494.250,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>6.721.750,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>13.216.000,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>6.012.930,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>6.394.990,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>0,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>12.407.920,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de maio de 2020 a 1º de dezembro de 2021.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: João Lopes Ferreira Neto. | CPF: 544.478.956-68. |
+| Responsável técnico: João Lopes Ferreira Neto. | CPF: 544.478.956-68. |
+| Contador: Eduardo Lara e Silva. | CPF: 295.648.756-68. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 6.494.250,00. |
+| Serviços | 6.721.750,00. |
+| Outros | 0,00. |
+| Total (1) | 13.216.000,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 6.012.930,00. |
+| Serviços | 6.394.990,00. |
+| Outros | 0,00. |
+| Total (2) | 12.407.920,00. |
+| Período de execução do projeto: De 1º de maio de 2020 a 1º de dezembro de 2021. |  |

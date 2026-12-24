@@ -49,4 +49,7 @@ ADEILSON LOUREIRO CAVALCANTE
 
 MUNICÍPIO CREDENCIADO - LABORATÓRIO REGIONAL DE PRÓTESE DENTÁRIA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>VALOR MENSAL</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>ES</p></td><td><p>3204708</p></td><td><p>SÃO GABRIEL DA PALHA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 7.500,00</p></td><td><p>R$ 90.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 90.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | VALOR MENSAL | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- |
+| ES | 3204708 | SÃO GABRIEL DA PALHA | MUNICIPAL | R$ 7.500,00 | R$ 90.000,00 |
+| TOTAL | R$ 90.000,00 |  |  |  |  |

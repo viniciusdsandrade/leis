@@ -21,8 +21,24 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar os resultados dos Concursos Públicos para Carreira de Magistério Superior promovidos por esta Universidade, conforme Edital n. 01/2024, publicado no Diário Oficial da União de 02/01/2024, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Educação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Educação III</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Ginástica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.026191/2024-56</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Juliana Nogueira Pontes Nobre</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Faculdade de Educação |
+| --- | --- |
+| Departamento: Educação III | Área de Conhecimento: Ginástica |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.026191/2024-56 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Juliana Nogueira Pontes Nobre |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Educação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Educação III</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Metodologia do ensino, da pesquisa e da extensão em Educação Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.026850/2024-54</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>José Claudio Jambassi Filho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Aline Gomes Machado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Alessandra Galve Gerez</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Faculdade de Educação |
+| --- | --- |
+| Departamento: Educação III | Área de Conhecimento: Metodologia do ensino, da pesquisa e da extensão em Educação Física |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.026850/2024-54 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | José Claudio Jambassi Filho |
+| 2º | Aline Gomes Machado |
+| 3º | Alessandra Galve Gerez |
 
 Jeilson Barreto Andrade

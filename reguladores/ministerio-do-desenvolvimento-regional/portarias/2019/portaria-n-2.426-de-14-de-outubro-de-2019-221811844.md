@@ -23,7 +23,15 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de DERRAMAMENTO DE PRODUTOS QUÍMICOS EM AMBIENTE MARINHO - COBRADE - 2.2.2.2.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>01</p></td><td><p>Aracaju</p></td></tr><tr><td><p>02</p></td><td><p>Barra dos Coqueiros</p></td></tr><tr><td><p>03</p></td><td><p>Brejo Grande</p></td></tr><tr><td><p>04</p></td><td><p>Estância</p></td></tr><tr><td><p>05</p></td><td><p>Itaporanga D`Ajuda</p></td></tr><tr><td><p>06</p></td><td><p>Pacatuba</p></td></tr><tr><td><p>07</p></td><td><p>Pirambu</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 01 | Aracaju |
+| 02 | Barra dos Coqueiros |
+| 03 | Brejo Grande |
+| 04 | Estância |
+| 05 | Itaporanga D\`Ajuda |
+| 06 | Pacatuba |
+| 07 | Pirambu |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

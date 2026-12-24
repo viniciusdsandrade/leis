@@ -31,4 +31,8 @@ RESULTADO FINAL
 
 Curso/Disciplina: LETRAS - PORTUGUÊS/ESPANHOL - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Ponto</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>NÃO HOUVE CANDIDATO HABILITADO</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nº de Inscrição</td><td>Nome do Candidato</td><td>Ponto</td><td>Classificação</td></tr>
+<tr><td colspan="4">NÃO HOUVE CANDIDATO HABILITADO</td></tr>
+</table>

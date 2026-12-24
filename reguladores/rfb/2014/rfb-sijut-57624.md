@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57624/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57624/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57624"
-sha256_texto: "1195819fe55191cc3a3591ca9f162662d6f85074fd9a41607d56e189b36c81a5"
+sha256_texto: "a5cfa0bfbb8cbc771a1ca06203f3d3b2b4b1724f59776189a39438049eaea69a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 15, de 24 de outubro de 2014
@@ -25,7 +25,13 @@ O CHEFE DO SERVIÇO DE DESPACHO ADUANEIRO DA INSPETORIA DA RECEITA FEDERAL DO BR
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nº  			processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HANNA  			LETICIA TEIXEIRA LAMAISON</p>  		</td>  		<td>  			<p>045.012.869-54</p>  		</td>  		<td>  			<p>15165.722805/2014-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GLACI  			REGINA PAMPLONA</p>  		</td>  		<td>  			<p>519.852.179-53</p>  		</td>  		<td>  			<p>15165.722806/2014-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUCIANO  			WASSHIMI</p>  		</td>  		<td>  			<p>046.241.469-80</p>  		</td>  		<td>  			<p>15165.722807/2014-03</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>KAREN  			ADRIANE SILVEIRA ESCUDERO</p>  		</td>  		<td>  			<p>008.556.810-47</p>  		</td>  		<td>  			<p>15165.722808/2014-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANDRE  			LUIZ BATISTA DA SILVA</p>  		</td>  		<td>  			<p>053.008.549-64</p>  		</td>  		<td>  			<p>15165.722809/2014-94</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Nº processo |
+| --- | --- | --- |
+| HANNA LETICIA TEIXEIRA LAMAISON | 045.012.869-54 | 15165.722805/2014-14 |
+| GLACI REGINA PAMPLONA | 519.852.179-53 | 15165.722806/2014-53 |
+| LUCIANO WASSHIMI | 046.241.469-80 | 15165.722807/2014-03 |
+| KAREN ADRIANE SILVEIRA ESCUDERO | 008.556.810-47 | 15165.722808/2014-40 |
+| ANDRE LUIZ BATISTA DA SILVA | 053.008.549-64 | 15165.722809/2014-94 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

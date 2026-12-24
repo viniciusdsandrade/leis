@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52592/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52592/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52592"
-sha256_texto: "d776e0d5930dbfeca7c2f5e6af2d7871e95fc7dc19c254d4dd3f50e0af3b8ce9"
+sha256_texto: "40253b559056f8693c352a25c2da2ff399ef8668d5786d70116f940004051af2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 157, de 14 de maio de 2014
@@ -25,7 +25,9 @@ A DELEGADA SUBSTITUTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>CONSIMA INCORPORADORA CONSTRUTORA LTDA.</p>    </td>    <td>    <p>61.373.833/0001-92</p>    </td>    <td>    <p>13896.721011/2014-45</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| CONSIMA INCORPORADORA CONSTRUTORA LTDA. | 61.373.833/0001-92 | 13896.721011/2014-45 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.183, de 2011.
 

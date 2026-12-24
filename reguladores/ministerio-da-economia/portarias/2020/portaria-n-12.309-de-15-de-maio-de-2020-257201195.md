@@ -31,6 +31,45 @@ WAGNER LENHART
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>ÓRGÃO</p></td><td><p>SIPEC</p></td></tr><tr><td><p></p></td><td><p>NS</p></td><td><p>NI</p></td><td><p>TOTAL</p></td></tr><tr><td><p>1. Órgão Central</p></td><td><p>189</p></td><td><p>201</p></td><td><p>390</p></td></tr><tr><td><p>2. Gabinete do Ministro e Secretaria-Executiva ao qual o Órgão Central está vinculado</p></td><td><p>14</p></td><td><p>9</p></td><td><p>23</p></td></tr><tr><td><p>SUBTOTAL*</p></td><td><p>203</p></td><td><p>210</p></td><td><p>413</p></td></tr><tr><td><p>3. Órgãos Setoriais</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Advocacia-Geral da União - AGU</p></td><td><p>16</p></td><td><p>7</p></td><td><p>23</p></td></tr><tr><td><p>Comando da Aeronáutica - C.AER</p></td><td><p>4</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>Comando do Exército - C.EX</p></td><td><p>4</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>Comando da Marinha - C.MAR</p></td><td><p>3</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>Casa Civil da Presidência da República - CCIVIL</p></td><td><p>19</p></td><td><p>8</p></td><td><p>27</p></td></tr><tr><td><p>Ministério da Agricultura, Pecuária e Abastecimento - MAPA</p></td><td><p>22</p></td><td><p>9</p></td><td><p>31</p></td></tr><tr><td><p>Instituto Nacional de Colonização e Reforma Agrária - INCRA</p></td><td><p>5</p></td><td><p>1</p></td><td><p>6</p></td></tr><tr><td><p>Ministério da Cidadania - MCIDADANIA</p></td><td><p>21</p></td><td><p>3</p></td><td><p>24</p></td></tr><tr><td><p>Fundação Biblioteca Nacional - FBN</p></td><td><p>2</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td><p>Fundação Cultural Palmares - FCP</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>Fundação Casa de Rui Barbosa - FCRB</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>Fundação Nacional de Artes - FUNARTE</p></td><td><p>2</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td><p>Instituto Brasileiro de Museus - IBRAM</p></td><td><p>3</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>Instituto do Patrimônio Histórico e Artístico Nacional - IPHAN</p></td><td><p>3</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>Ministério da Ciência, Tecnologia, Inovações e Comunicações - MCTIC</p></td><td><p>20</p></td><td><p>5</p></td><td><p>25</p></td></tr><tr><td><p>Ministério da Defesa - MD</p></td><td><p>9</p></td><td><p>6</p></td><td><p>15</p></td></tr><tr><td><p>Ministério do Desenvolvimento Regional - MDR</p></td><td><p>14</p></td><td><p>5</p></td><td><p>19</p></td></tr><tr><td><p>Ministério da Economia - ME</p></td><td><p>80</p></td><td><p>34</p></td><td><p>114</p></td></tr><tr><td><p>Instituto Nacional do Seguro Social - INSS</p></td><td><p>3</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>Ministério da Educação - MEC</p></td><td><p>19</p></td><td><p>6</p></td><td><p>25</p></td></tr><tr><td><p>Ministério da Infraestrutura - MINFRA</p></td><td><p>14</p></td><td><p>5</p></td><td><p>19</p></td></tr><tr><td><p>Ministério da Justiça e Seurança Pública - MJSP</p></td><td><p>31</p></td><td><p>9</p></td><td><p>40</p></td></tr><tr><td><p>Ministério do Meio Ambiente - MMA</p></td><td><p>11</p></td><td><p>5</p></td><td><p>16</p></td></tr><tr><td><p>Ministério de Minas e Energia - MME</p></td><td><p>8</p></td><td><p>9</p></td><td><p>17</p></td></tr><tr><td><p>Ministério das Relações Exteriores - MRE</p></td><td><p>10</p></td><td><p>1</p></td><td><p>11</p></td></tr><tr><td><p>Fundação Alexandre de Gusmão - FUNAG</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>Ministério da Saúde - MS</p></td><td><p>22</p></td><td><p>9</p></td><td><p>31</p></td></tr><tr><td><p>Fundação Nacional de Saúde - FUNASA</p></td><td><p>3</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>Ministério do Turismo - MTUR</p></td><td><p>3</p></td><td><p>5</p></td><td><p>8</p></td></tr><tr><td><p>Superintendência de Previsência Complementar - PREVIC</p></td><td><p>4</p></td><td><p>3</p></td><td><p>7</p></td></tr><tr><td><p>Superintendência de Desenvolvimento do Centro-Oeste - SUDECO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>SUBTOTAL SETORIAL</p></td><td><p>359</p></td><td><p>134</p></td><td><p>493</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>562</p></td><td><p>344</p></td><td><p>906</p></td></tr></table>
+| ÓRGÃO | SIPEC |  |  |
+| --- | --- | --- | --- |
+|  | NS | NI | TOTAL |
+| 1. Órgão Central | 189 | 201 | 390 |
+| 2. Gabinete do Ministro e Secretaria-Executiva ao qual o Órgão Central está vinculado | 14 | 9 | 23 |
+| SUBTOTAL\* | 203 | 210 | 413 |
+| 3. Órgãos Setoriais |  |  |  |
+| Advocacia-Geral da União - AGU | 16 | 7 | 23 |
+| Comando da Aeronáutica - C.AER | 4 | 0 | 4 |
+| Comando do Exército - C.EX | 4 | 0 | 4 |
+| Comando da Marinha - C.MAR | 3 | 1 | 4 |
+| Casa Civil da Presidência da República - CCIVIL | 19 | 8 | 27 |
+| Ministério da Agricultura, Pecuária e Abastecimento - MAPA | 22 | 9 | 31 |
+| Instituto Nacional de Colonização e Reforma Agrária - INCRA | 5 | 1 | 6 |
+| Ministério da Cidadania - MCIDADANIA | 21 | 3 | 24 |
+| Fundação Biblioteca Nacional - FBN | 2 | 0 | 2 |
+| Fundação Cultural Palmares - FCP | 1 | 0 | 1 |
+| Fundação Casa de Rui Barbosa - FCRB | 1 | 0 | 1 |
+| Fundação Nacional de Artes - FUNARTE | 2 | 0 | 2 |
+| Instituto Brasileiro de Museus - IBRAM | 3 | 2 | 5 |
+| Instituto do Patrimônio Histórico e Artístico Nacional - IPHAN | 3 | 0 | 3 |
+| Ministério da Ciência, Tecnologia, Inovações e Comunicações - MCTIC | 20 | 5 | 25 |
+| Ministério da Defesa - MD | 9 | 6 | 15 |
+| Ministério do Desenvolvimento Regional - MDR | 14 | 5 | 19 |
+| Ministério da Economia - ME | 80 | 34 | 114 |
+| Instituto Nacional do Seguro Social - INSS | 3 | 0 | 3 |
+| Ministério da Educação - MEC | 19 | 6 | 25 |
+| Ministério da Infraestrutura - MINFRA | 14 | 5 | 19 |
+| Ministério da Justiça e Seurança Pública - MJSP | 31 | 9 | 40 |
+| Ministério do Meio Ambiente - MMA | 11 | 5 | 16 |
+| Ministério de Minas e Energia - MME | 8 | 9 | 17 |
+| Ministério das Relações Exteriores - MRE | 10 | 1 | 11 |
+| Fundação Alexandre de Gusmão - FUNAG | 1 | 1 | 2 |
+| Ministério da Saúde - MS | 22 | 9 | 31 |
+| Fundação Nacional de Saúde - FUNASA | 3 | 0 | 3 |
+| Ministério do Turismo - MTUR | 3 | 5 | 8 |
+| Superintendência de Previsência Complementar - PREVIC | 4 | 3 | 7 |
+| Superintendência de Desenvolvimento do Centro-Oeste - SUDECO | 1 | 0 | 1 |
+| SUBTOTAL SETORIAL | 359 | 134 | 493 |
+| TOTAL GERAL | 562 | 344 | 906 |
 
 (\*) Quantitativo máximo de servidores aos quais poderá ser concedida GSISTE no órgão central, incluídos servidores do Gabinete do Ministro e na Secretaria-Executiva do Ministério ao qual o órgão central está vinculado, conforme o Anexo III do Decreto nº. 9058, de 2017.

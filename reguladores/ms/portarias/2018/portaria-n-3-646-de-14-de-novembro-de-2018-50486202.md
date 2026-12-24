@@ -51,4 +51,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>SIPAR</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>AC</p></td><td><p>Rio Branco</p></td><td><p>120040</p></td><td><p>6439837</p></td><td><p>Opção VIII</p></td><td><p>82.03</p></td><td><p>25000.221523/2012-61</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Estadual</p></td><td><p>17220</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | CÓD | SIPAR | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AC | Rio Branco | 120040 | 6439837 | Opção VIII | 82.03 | 25000.221523/2012-61 | R$ 3.000.000,00 | Estadual | 17220 |

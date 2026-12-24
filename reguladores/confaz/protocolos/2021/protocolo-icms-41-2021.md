@@ -29,7 +29,9 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>LOCALIZAÇÃO</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Rumo Malha Central S.A</p> </td> <td> <p>33.572.408/0004-30</p> </td> <td> <p>29.499.240-5</p> </td> <td> <p>Tocantins</p> </td> </tr></tbody></table>
+| ITEM | EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL | LOCALIZAÇÃO |
+| --- | --- | --- | --- | --- |
+| 3 | Rumo Malha Central S.A | 33.572.408/0004-30 | 29.499.240-5 | Tocantins |
 
 ”.
 

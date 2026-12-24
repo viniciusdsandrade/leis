@@ -31,7 +31,18 @@ Cláusula primeira
 
 Acordam os Estados signatários em estabelecer que a suspensão do ICMS, prevista no Convênio ICM 15/74 , de 11 de dezembro de 1974, será aplicada às saídas interestaduais das seguintes matérias-primas, promovidas por contribuinte estabelecido no Estado da Paraíba, destinadas à produção de adubos simples e/ou compostos e fertilizantes no Estado de Pernambuco, sob condição resolutória do retorno, ainda que simbólico, dos produtos resultantes da industrialização:
 
-<table><tr><td>               <p>      Matéria-prima     </p>    </td>    <td>               <p>      Código NCM/SH     </p>    </td>   </tr><tr><td>               <p>      Uréia     </p>    </td>    <td>               <p>      3102.10.0200     </p>    </td>   </tr><tr><td>               <p>      Nitrato de amônio     </p>    </td>    <td>               <p>      3102.30.0000     </p>    </td>   </tr><tr><td>               <p>      Nitrato de cálcio     </p>    </td>    <td>               <p>      2834.29.0300     </p>    </td>   </tr><tr><td>               <p>      Sulfato de amônio     </p>    </td>    <td>               <p>      3102.21.0000     </p>    </td>   </tr><tr><td>               <p>      Fosfato natural bruto     </p>    </td>    <td>               <p>      2510.20.0000     </p>    </td>   </tr><tr><td>               <p>      Superfosfato simples     </p>    </td>    <td>               <p>      3103.10.0100     </p>    </td>   </tr><tr><td>               <p>      Superfosfato triplo     </p>    </td>    <td>               <p>      3103.10.0200     </p>    </td>   </tr><tr><td>               <p>      MAP (Diidrogeno-ortofosfato de amônio)     </p>    </td>    <td>               <p>      3105.40.0000     </p>    </td>   </tr><tr><td>               <p>      Cloreto de potássio     </p>    </td>    <td>               <p>      3104.20.0200     </p>    </td>   </tr><tr><td>               <p>      Enxofre     </p>    </td>    <td>               <p>      2503.10.0100     </p>    </td>   </tr></table>
+| Matéria-prima | Código NCM/SH |
+| --- | --- |
+| Uréia | 3102.10.0200 |
+| Nitrato de amônio | 3102.30.0000 |
+| Nitrato de cálcio | 2834.29.0300 |
+| Sulfato de amônio | 3102.21.0000 |
+| Fosfato natural bruto | 2510.20.0000 |
+| Superfosfato simples | 3103.10.0100 |
+| Superfosfato triplo | 3103.10.0200 |
+| MAP (Diidrogeno-ortofosfato de amônio) | 3105.40.0000 |
+| Cloreto de potássio | 3104.20.0200 |
+| Enxofre | 2503.10.0100 |
 
 **§ 1º** O disposto nesta cláusula estende-se às saídas dos produtos, promovidas pelo estabelecimento industrializador, em retorno, real ou simbólico, ao estabelecimento autor da encomenda, observado o disposto no § 2º.
 

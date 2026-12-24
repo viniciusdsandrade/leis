@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63845/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63845/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63845"
-sha256_texto: "64d095372ce7cc052d03535961c5e972f7a01992934d6b7e4d960363d2e1b370"
+sha256_texto: "b9c90b2ce98db5f3ee9ba5c0dd3435b25b5c9f189d602f98bde875d62b510929"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PFO nº 9, de 30 de abril de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PASSO FUNDO/RS, no uso das atribuiç�
 
 **Art. 1º** Incluídas no Registro de Ajudante de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JUCELI  			ANA KLOSINSKI</p>  		</td>  		<td>  			<p>013.267.450-50</p>  		</td>  		<td>  			<p>13982.720213/2015-81</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| JUCELI ANA KLOSINSKI | 013.267.450-50 | 13982.720213/2015-81 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

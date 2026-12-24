@@ -31,7 +31,14 @@ FERNANDO HADDAD
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="5"><p><strong>R$ mil</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20000 Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>33.698</p></td>      <td rowspan="1" colspan="1"><p>16.849</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35000 Ministério das Relações Exteriores</p></td>      <td rowspan="1" colspan="1"><p>45.000</p></td>      <td rowspan="1" colspan="1"><p>45.000</p></td>      <td rowspan="1" colspan="1"><p>45.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47000 Ministério do Planejamento e Orçamento</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>178.698</p></td>      <td rowspan="1" colspan="1"><p>161.849</p></td>      <td rowspan="1" colspan="1"><p>95.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="5"><strong>R$ mil</strong></td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>20000 Presidência da República</td><td>33.698</td><td>16.849</td><td>-</td><td>-</td></tr>
+<tr><td>35000 Ministério das Relações Exteriores</td><td>45.000</td><td>45.000</td><td>45.000</td><td>-</td></tr>
+<tr><td>47000 Ministério do Planejamento e Orçamento</td><td>100.000</td><td>100.000</td><td>50.000</td><td>-</td></tr>
+<tr><td>Total</td><td>178.698</td><td>161.849</td><td>95.000</td><td>-</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 

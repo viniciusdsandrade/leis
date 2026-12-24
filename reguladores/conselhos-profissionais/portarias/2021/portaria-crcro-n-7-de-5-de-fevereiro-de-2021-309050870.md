@@ -27,11 +27,23 @@ CONSIDERANDO a análise da execução orçamentária, onde foi verificada a nece
 
 **Art.1º.** Proceder o crédito adicional suplementar nos grupos de despesas Investimentos, no valor de R$ 56.850,00 (cinquenta e seis mil, oitocentos e cinquenta reais), suplementando:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Conta</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Grupo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Valor R$</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Projeto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p><strong>Investimentos</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>56.850,00</strong></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.002</p></td>      <td rowspan="1" colspan="1"><p>Máquinas e equipamentos</p></td>      <td rowspan="1" colspan="1"><p>1.950,00</p></td>      <td rowspan="1" colspan="1"><p>5010</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos de processamento de dados</p></td>      <td rowspan="1" colspan="1"><p>54.900,00</p></td>      <td rowspan="1" colspan="1"><p>5010</p></td>     </tr>    </tbody>   </table>
+| **Conta** | **Grupo** | **Valor R$** | **Projeto** |
+| --- | --- | --- | --- |
+| 6.3.2.1 | **Investimentos** | **56.850,00** |  |
+| 6.3.2.1.03.01.002 | Máquinas e equipamentos | 1.950,00 | 5010 |
+| 6.3.2.1.03.01.006 | Equipamentos de processamento de dados | 54.900,00 | 5010 |
 
 Parágrafo Único - O valor do crédito adicional suplementar será coberto com recursos provenientes de anulação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Conta</strong></p></td>      <td rowspan="1" colspan="1"><p>Grupo</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>      <td rowspan="1" colspan="1"><p>Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.<strong>1</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Pessoal e Encargos</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>51.511,65</strong></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.002</p></td>      <td rowspan="1" colspan="1"><p>Programa de alimentação ao trabalhador</p></td>      <td rowspan="1" colspan="1"><p>51.511,65</p></td>      <td rowspan="1" colspan="1"><p>2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.3.1.3</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Uso de Bens e Serviços</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>5.338,35</strong></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.002</p></td>      <td rowspan="1" colspan="1"><p>Serviço de assessoria e consultoria</p></td>      <td rowspan="1" colspan="1"><p>5.338,35</p></td>      <td rowspan="1" colspan="1"><p>5001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>TOTAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>56.850,00</strong></p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Conta</strong></td><td>Grupo</td><td>Valor R$</td><td>Projeto</td></tr>
+<tr><td>6.3.1.<strong>1</strong></td><td><strong>Pessoal e Encargos</strong></td><td><strong>51.511,65</strong></td><td></td></tr>
+<tr><td>6.3.1.1.01.03.002</td><td>Programa de alimentação ao trabalhador</td><td>51.511,65</td><td>2013</td></tr>
+<tr><td><strong>6.3.1.3</strong></td><td><strong>Uso de Bens e Serviços</strong></td><td><strong>5.338,35</strong></td><td></td></tr>
+<tr><td>6.3.1.3.02.01.002</td><td>Serviço de assessoria e consultoria</td><td>5.338,35</td><td>5001</td></tr>
+<tr><td colspan="2"><strong>TOTAL</strong></td><td><strong>56.850,00</strong></td><td></td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua assinatura.
 

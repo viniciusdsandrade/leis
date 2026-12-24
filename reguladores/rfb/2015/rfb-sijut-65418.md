@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65418/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65418/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65418"
-sha256_texto: "a9958b13c999aa93500b67ac8c625525b16794a847e5e2a3c4519341c728e03e"
+sha256_texto: "fac6601e510f6cb4bb872c8ffcc510ffb9dbc6fb7cd31bdf8fd5bc65e961e642"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 21, de 22 de junho de 2015
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ e CPF das pessoas jurídicas e físicas excluídas:
 
-<table>  	<col>  	<tr>  		<td>  			<p>00.265.167/0001-84</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>65.512.774/0001-47</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>710.162.448-00</p>  		</td>  	</tr>  </table>
+00.265.167/0001-84
+
+65.512.774/0001-47
+
+710.162.448-00

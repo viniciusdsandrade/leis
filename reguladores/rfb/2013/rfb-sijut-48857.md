@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48857/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48857/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48857"
-sha256_texto: "41c41fb090fc1632a17c4fd78f167ad504b97ceee26cc89b8e9330745cdb0dce"
+sha256_texto: "4de66db6e515070f94082f6d0e207ea0c9d63172187d8bcdc9597d044cd42084"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 30, de 23 de dezembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1°** Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>ALBANIZA DOS SANTOS ROCHA RIBAS</p>    </td>    <td>    <p>081.542.007-24 </p>    </td>    <td>    <p>12466.723916/2012-95 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ALBANIZA DOS SANTOS ROCHA RIBAS | 081.542.007-24 | 12466.723916/2012-95 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71982/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71982/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71982"
-sha256_texto: "d5655e835b5d6d1d672b1bccb9c50391d9c00b6cef3c06031cd2fbad17cd89a4"
+sha256_texto: "826bfdfa18bc25a027a994e912718e4589c2090a93ff5f5ab7d91f9231f5cc42"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CBA nº 7, de 23 de fevereiro de 2016
@@ -29,6 +29,10 @@ IMOVEL: 8076044-9 SITIO MODELO II
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CÓDIGO  			CONTROLE</p>  		</td>  		<td>  			<p> EMISSÃO</p>  		</td>  		<td>  			<p>HORA    			  			</p>  		</td>  		<td>  			<p>VALIDADE</p>  		</td>  		<td>  			<p>TIPO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>473C.4237.1832.0901</p>  		</td>  		<td>  			<p>27/02/2012</p>  		</td>  		<td>  			<p>14:24:00</p>  		</td>  		<td>  			<p>25/08/2012  			  			</p>  		</td>  		<td>  			<p>NEGATIVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>B215.9340.9FA0.A2A7</p>  		</td>  		<td>  			<p>30/12/2013</p>  		</td>  		<td>  			<p>12:26:14</p>  		</td>  		<td>  			<p>28/06/2014</p>  		</td>  		<td>  			<p>NEGATIVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>0A85.724A.5D09.E8EC</p>  		</td>  		<td>  			<p>08/01/2014</p>  		</td>  		<td>  			<p>16:58:39</p>  		</td>  		<td>  			<p>07/07/2014</p>  		</td>  		<td>  			<p>NEGATIVA</p>  		</td>  	</tr>  </table>
+| CÓDIGO CONTROLE | EMISSÃO | HORA | VALIDADE | TIPO |
+| --- | --- | --- | --- | --- |
+| 473C.4237.1832.0901 | 27/02/2012 | 14:24:00 | 25/08/2012 | NEGATIVA |
+| B215.9340.9FA0.A2A7 | 30/12/2013 | 12:26:14 | 28/06/2014 | NEGATIVA |
+| 0A85.724A.5D09.E8EC | 08/01/2014 | 16:58:39 | 07/07/2014 | NEGATIVA |
 
 MARCELA MARIA LADISLAU DE MATOS RIZZI

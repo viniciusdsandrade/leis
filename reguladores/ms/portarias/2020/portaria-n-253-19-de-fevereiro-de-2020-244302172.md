@@ -45,4 +45,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO DA HABILITAÇÃO</p></td><td><p>VALOR A SER DEDUZIDO</p><p>R$</p></td></tr><tr><td><p>SP</p></td><td><p>354910</p></td><td><p>SÃO JOÃO DA BOA VISTA</p></td><td><p>3490041</p></td><td><p>MUNICIPAL</p></td><td><p>CEREST</p></td><td><p>82.40 - CEREST REGIONAL</p></td><td><p>360.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | CÓDIGO DA HABILITAÇÃO | VALOR A SER DEDUZIDO<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 354910 | SÃO JOÃO DA BOA VISTA | 3490041 | MUNICIPAL | CEREST | 82.40 - CEREST REGIONAL | 360.000,00 |

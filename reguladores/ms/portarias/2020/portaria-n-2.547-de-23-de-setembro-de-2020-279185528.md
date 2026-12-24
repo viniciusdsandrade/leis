@@ -57,4 +57,9 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="9"><p>CONSTRUÇÃO DE CENTRO DE ATENÇÃO PSICOSSOCIAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>TIPO DE ENTIDADE</p></td><td rowspan="1" colspan="1"><p>Nº PROPOSTA</p></td><td rowspan="1" colspan="1"><p>VALOR</p></td><td rowspan="1" colspan="1"><p>OBJETO</p></td><td rowspan="1" colspan="1"><p>COMPONENTE</p></td><td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA/ PLANO ORÇAMENTÁRIO</p></td></tr><tr><td rowspan="1" colspan="1"><p>MS</p></td><td rowspan="1" colspan="1"><p>CORUMBÁ</p></td><td rowspan="1" colspan="1"><p>500320</p></td><td rowspan="1" colspan="1"><p>FMS</p></td><td rowspan="1" colspan="1"><p>05443851000119009</p></td><td rowspan="1" colspan="1"><p>1.312.000,00</p></td><td rowspan="1" colspan="1"><p>Construção</p></td><td rowspan="1" colspan="1"><p>CAPS AD</p></td><td rowspan="1" colspan="1"><p>10.302.5018.8535.0001 - PO 000B</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="9">CONSTRUÇÃO DE CENTRO DE ATENÇÃO PSICOSSOCIAL</td></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>IBGE</td><td>TIPO DE ENTIDADE</td><td>Nº PROPOSTA</td><td>VALOR</td><td>OBJETO</td><td>COMPONENTE</td><td>FUNCIONAL PROGRAMÁTICA/ PLANO ORÇAMENTÁRIO</td></tr>
+<tr><td>MS</td><td>CORUMBÁ</td><td>500320</td><td>FMS</td><td>05443851000119009</td><td>1.312.000,00</td><td>Construção</td><td>CAPS AD</td><td>10.302.5018.8535.0001 - PO 000B</td></tr>
+</table>

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45051/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45051/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45051"
-sha256_texto: "fbcdad64e816358d3d15f6b3407f573d5b1657ccf8ad1d8d315b2917e8ab43cf"
+sha256_texto: "452614bb85d2ce9a9af62d9a18dc3e5fbe2649d2ba1e66446a08aea234d18e6c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GVS nº 35, de 16 de agosto de 2013
@@ -25,7 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GOVERNADOR VALADARES-MG, no uso das a
 
 **Art. 1º** Conceder à pessoa jurídica a seguir identificada a HABILITAÇÃO no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura - REIDI, em conformidade com o disposto na Lei nº 11.488, de 15 de junho de 2007, regulamentada pelo Decreto nº 6.144, de 03 de julho de 2007, e Instrução Normativa RFB nº 758, de 25 de julho de 2007, e alterações posteriores.
 
-<table>   <tr>    <td>    <p>Nome empresarial </p>    </td>    <td>    <p>Ingá-Mirim Energia S.A. </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>13.673.002/0001-93 </p>    </td>   </tr>   <tr>    <td>    <p>Número de Matrícula CEI </p>    </td>    <td>    <p>51.218.51663/77 </p>    </td>   </tr>   <tr>    <td>    <p>Nome do projeto </p>    </td>    <td>    <p>Central Geradora Hidrelétrica Ingá-Mirim </p>    </td>   </tr>   <tr>    <td>    <p>Número da portaria de aprovação do projeto </p>    </td>    <td>    <p>Portaria do Ministério de Minas e Energia nº 19, de    25/01/2013 </p>    </td>   </tr>   <tr>    <td>    <p>Setor de infraestrutura favorecido </p>    </td>    <td>    <p>Energia </p>    </td>   </tr>   <tr>    <td>    <p>Prazo estimado para execução do projeto </p>    </td>    <td>    <p>01/06/2011 a 01/06/2015 </p>    </td>   </tr>  </table>
+| Nome empresarial | Ingá-Mirim Energia S.A. |
+| --- | --- |
+| CNPJ | 13.673.002/0001-93 |
+| Número de Matrícula CEI | 51.218.51663/77 |
+| Nome do projeto | Central Geradora Hidrelétrica Ingá-Mirim |
+| Número da portaria de aprovação do projeto | Portaria do Ministério de Minas e Energia nº 19, de 25/01/2013 |
+| Setor de infraestrutura favorecido | Energia |
+| Prazo estimado para execução do projeto | 01/06/2011 a 01/06/2015 |
 
 **Art. 2º** A habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionam a concessão do regime.
 

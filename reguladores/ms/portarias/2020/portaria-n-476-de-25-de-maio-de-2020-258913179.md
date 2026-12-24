@@ -53,4 +53,10 @@ CLEUSA RODRIGUES DA SILVEIRA BERNARDO
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Resolução CIB-SUS/MG</p></td><td><p>Município/UF</p></td><td><p>Gestão</p></td><td><p>Laboratório</p></td><td><p>Número de Cadastros de DVMO/ano</p></td></tr><tr><td><p>Nº 3.156/2020</p></td><td><p>Belo Horizonte/MG</p></td><td><p>Estadual</p></td><td><p>Fundação Centro de Hematologia e Hemoterapia de Minas Gerais - Hemominas</p><p>CNES: 4034325</p></td><td><p>8.316</p></td></tr><tr><td></td><td><p>Belo Horizonte/MG</p></td><td><p>Municipal</p></td><td><p>Imunolab Imunologia de Transplantes LTDA</p><p>CNES: 0027170</p></td><td><p>7.534</p></td></tr><tr><td></td><td><p>Uberlândia/MG</p></td><td><p>Municipal</p></td><td><p>LITU - Laboratório de Imunologia e</p><p>Transplantes de Uberlândia</p><p>CNES: 2152975</p></td><td><p>3.444</p></td></tr><tr><td></td><td><p>Belo Horizonte/MG</p></td><td><p>Municipal</p></td><td><p>Simile - Instituto de Imunologia Aplicada LTDA</p><p>CNES: 6392520</p></td><td><p>8.146</p></td></tr><tr><td></td><td><p>Juiz de Fora/MG</p></td><td><p>Municipal</p></td><td><p>Laboratório de Imunologia de Transplantes da Santa Casa de Misericórdia de Juiz de Fora</p><p>CNES: 2153882</p></td><td><p>3.360</p></td></tr></table>
+| Resolução CIB-SUS/MG | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 3.156/2020 | Belo Horizonte/MG | Estadual | Fundação Centro de Hematologia e Hemoterapia de Minas Gerais - Hemominas<br>CNES: 4034325 | 8.316 |
+|  | Belo Horizonte/MG | Municipal | Imunolab Imunologia de Transplantes LTDA<br>CNES: 0027170 | 7.534 |
+|  | Uberlândia/MG | Municipal | LITU - Laboratório de Imunologia e<br>Transplantes de Uberlândia<br>CNES: 2152975 | 3.444 |
+|  | Belo Horizonte/MG | Municipal | Simile - Instituto de Imunologia Aplicada LTDA<br>CNES: 6392520 | 8.146 |
+|  | Juiz de Fora/MG | Municipal | Laboratório de Imunologia de Transplantes da Santa Casa de Misericórdia de Juiz de Fora<br>CNES: 2153882 | 3.360 |

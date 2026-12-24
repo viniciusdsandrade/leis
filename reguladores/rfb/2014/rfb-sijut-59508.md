@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59508/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59508/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59508"
-sha256_texto: "e6440ecf465fe73daa0601dbd4c743d55d515364f815aec04291e8f863cf9377"
+sha256_texto: "47195bca12a1f14b6428520753e815632894ebcfef298a11ff96be29ac584b7a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 299, de 17 de dezembro de 2014
@@ -25,6 +25,8 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 1\. Autorizar o fornecimento de 11.088(onze mil e oitenta e oito) selos de controle, tipo Bebida Alcoólica, cor vermelha, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BALLANTINES  			BRASIL</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 700 ml, 35 GL</p>  		</td>  		<td>  			<p>11.088</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| BALLANTINES BRASIL | Caixas de 6 garrafas de 700 ml, 35 GL | 11.088 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

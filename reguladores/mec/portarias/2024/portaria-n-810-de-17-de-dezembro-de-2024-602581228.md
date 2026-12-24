@@ -23,6 +23,10 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Prorrogar por 1 (um) ano, a partir de 15/01/2025, o prazo de validade do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 08/2022, publicado no Diário Oficial da União de 29/12/2022, cuja homologação foi publicada, conforme Portaria n. 43/2024, publicada no Diário Oficial da União de 15/01/2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Biologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Coordenação Acadêmica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Ecologia Aplicada à Gestão Ambiental</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Instituto de Biologia |
+| --- | --- |
+| Departamento: Coordenação Acadêmica | Área de Conhecimento: Ecologia Aplicada à Gestão Ambiental |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: Dedicação Exclusiva |
 
 JEILSON BARRETO ANDRADE

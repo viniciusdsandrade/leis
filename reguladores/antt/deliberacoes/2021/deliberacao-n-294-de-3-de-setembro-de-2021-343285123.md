@@ -31,4 +31,14 @@ Diretor-Geral
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>2022</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Meta (TKU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal de Itaqui</p></td>      <td rowspan="1" colspan="1"><p>52.753.566</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal de Mucuripe</p></td>      <td rowspan="1" colspan="1"><p>8.935.919</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal de Pecem</p></td>      <td rowspan="1" colspan="1"><p>2.412.311</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tronco Norte Fortaleza</p></td>      <td rowspan="1" colspan="1"><p>206.059.680</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tronco São Luis</p></td>      <td rowspan="1" colspan="1"><p>348.320.817</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Total</strong></p></td>      <td rowspan="1" colspan="1"><p>618.482.294</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>2022</strong></td></tr>
+<tr><td>Trecho</td><td>Meta (TKU)</td></tr>
+<tr><td>Ramal de Itaqui</td><td>52.753.566</td></tr>
+<tr><td>Ramal de Mucuripe</td><td>8.935.919</td></tr>
+<tr><td>Ramal de Pecem</td><td>2.412.311</td></tr>
+<tr><td>Tronco Norte Fortaleza</td><td>206.059.680</td></tr>
+<tr><td>Tronco São Luis</td><td>348.320.817</td></tr>
+<tr><td><strong>Total</strong></td><td>618.482.294</td></tr>
+</table>

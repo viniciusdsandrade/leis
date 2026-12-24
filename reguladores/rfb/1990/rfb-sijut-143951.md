@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143951
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143951/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143951"
-sha256_texto: "04545667811c529bf275bdbfa9f5e9626cef7d2b4aa777600eaef256bd857179"
+sha256_texto: "f9fbb7a3e21cfdfec28f9144199a3bc932318074f517d447d3ea5039b3fc041f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 153, de 17 de agosto de 1990
@@ -27,7 +27,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 14 a 20 de agosto de 1990, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR    (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>14/08/90</p>    </td>    <td>    <p>55,1395</p>    </td>   </tr>   <tr>    <td>    <p>15/08/90</p>    </td>    <td>    <p>55,3355</p>    </td>   </tr>   <tr>    <td>    <p>16/08/90</p>    </td>    <td>    <p>55,5321</p>    </td>   </tr>   <tr>    <td>    <p>17/08/90</p>    </td>    <td>    <p>55,7294</p>    </td>   </tr>   <tr>    <td>    <p>18/08/90</p>    </td>    <td>    <p>55,9274</p>    </td>   </tr>   <tr>    <td>    <p>19/08/90</p>    </td>    <td>    <p>55,9274</p>    </td>   </tr>   <tr>    <td>    <p>20/08/90</p>    </td>    <td>    <p>55,9274</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 14/08/90 | 55,1395 |
+| 15/08/90 | 55,3355 |
+| 16/08/90 | 55,5321 |
+| 17/08/90 | 55,7294 |
+| 18/08/90 | 55,9274 |
+| 19/08/90 | 55,9274 |
+| 20/08/90 | 55,9274 |
 
 SANDRO MARTINS SILVA
 

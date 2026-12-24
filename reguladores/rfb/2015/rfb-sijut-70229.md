@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70229/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70229/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70229"
-sha256_texto: "89b65e72b714abf6238a756df397424dcfa8ed99b3809b72f56013be28311c89"
+sha256_texto: "b248cb7598cde34e8b4877bd245e1e8010d2174bacdffae447c84ab93415b7ff"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 34, de 9 de dezembro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das atribuições
 
 Art. 1~~º~~ Declarar NULO o CPF abaixo relacionado:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>PROC.  				ADMINISTRATIVO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>026.081.911-50</p>  			</td>  			<td>  				<p>BALBINO  				PERALTA DELGADO</p>  			</td>  			<td>  				<p>13161.721859/2015-40</p>  			</td>  		</tr>  	</table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 026.081.911-50 | BALBINO PERALTA DELGADO | 13161.721859/2015-40 |
 
 ELVIS CAIÇARA DA SILVA
 

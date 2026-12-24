@@ -33,8 +33,94 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25103 - Secretaria Especial da Receita Federal do Brasil</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2110</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Economia</p></td><td><p>12.610.688</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 122</p></td><td><p>2110 20TP</p></td><td><p>Ativos Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>12.610.688</p></td></tr><tr><td><p>04 122</p></td><td><p>2110 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>12.610.688</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>12.610.688</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>12.610.688</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>12.610.688</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52101 - Ministério da Defesa - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>18.789.312</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 151</p></td><td><p>2058 123J</p></td><td><p>Aquisição de Helicópteros para Emprego das Forças Armadas</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.700.000</p></td></tr><tr><td><p>05 151</p></td><td><p>2058 123J 0001</p></td><td><p>Aquisição de Helicópteros para Emprego das Forças Armadas - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.700.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>149</p></td><td><p>15.700.000</p></td></tr><tr><td><p>05 542</p></td><td><p>2058 15P5</p></td><td><p>Implantação do Sistema Amazônia - SAR</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.089.312</p></td></tr><tr><td><p>05 542</p></td><td><p>2058 15P5 0010</p></td><td><p>Implantação do Sistema Amazônia - SAR - Na Região Norte</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.089.312</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>3.089.312</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>18.789.312</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>18.789.312</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 74000 - Operações Oficiais de Crédito</p></td></tr><tr><td><p>UNIDADE: 74204 - Recursos sob Supervisão da Caixa de Construções de Casas para o Pessoal da Marinha - CCCPM</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0902</p></td><td><p>Operações Especiais: Financiamentos com Retorno</p></td><td><p>17.955.956</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 482</p></td><td><p>0902 00GY</p></td><td><p>Financiamento Imobiliário para o Pessoal da Marinha</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>17.955.956</p></td></tr><tr><td><p>05 482</p></td><td><p>0902 00GY 0001</p></td><td><p>Financiamento Imobiliário para o Pessoal da Marinha - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>17.955.956</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>5</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>680</p></td><td><p>17.955.956</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>17.955.956</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>17.955.956</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25103 - Secretaria Especial da Receita Federal do Brasil |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2110 | Programa de Gestão e Manutenção do Ministério da Economia | 12.610.688 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 122 | 2110 20TP | Ativos Civis da União |  |  |  |  |  |  | 12.610.688 |
+| 04 122 | 2110 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 12.610.688 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 12.610.688 |
+| TOTAL - FISCAL | 12.610.688 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 12.610.688 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52101 - Ministério da Defesa - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2058 | Defesa Nacional | 18.789.312 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 05 151 | 2058 123J | Aquisição de Helicópteros para Emprego das Forças Armadas |  |  |  |  |  |  | 15.700.000 |
+| 05 151 | 2058 123J 0001 | Aquisição de Helicópteros para Emprego das Forças Armadas - Nacional |  |  |  |  |  |  | 15.700.000 |
+|  |  |  | F | 4 | 3 | 90 | 0 | 149 | 15.700.000 |
+| 05 542 | 2058 15P5 | Implantação do Sistema Amazônia - SAR |  |  |  |  |  |  | 3.089.312 |
+| 05 542 | 2058 15P5 0010 | Implantação do Sistema Amazônia - SAR - Na Região Norte |  |  |  |  |  |  | 3.089.312 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 3.089.312 |
+| TOTAL - FISCAL | 18.789.312 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 18.789.312 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 74000 - Operações Oficiais de Crédito |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 74204 - Recursos sob Supervisão da Caixa de Construções de Casas para o Pessoal da Marinha - CCCPM |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0902 | Operações Especiais: Financiamentos com Retorno | 17.955.956 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 05 482 | 0902 00GY | Financiamento Imobiliário para o Pessoal da Marinha |  |  |  |  |  |  | 17.955.956 |
+| 05 482 | 0902 00GY 0001 | Financiamento Imobiliário para o Pessoal da Marinha - Nacional |  |  |  |  |  |  | 17.955.956 |
+|  |  |  | F | 5 | 0 | 90 | 0 | 680 | 17.955.956 |
+| TOTAL - FISCAL | 17.955.956 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 17.955.956 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25103 - Secretaria Especial da Receita Federal do Brasil</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2110</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Economia</p></td><td><p>12.610.688</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 122</p></td><td><p>2110 20TP</p></td><td><p>Ativos Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>12.610.688</p></td></tr><tr><td><p>04 122</p></td><td><p>2110 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>12.610.688</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>150</p></td><td><p>12.610.688</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>12.610.688</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>12.610.688</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52101 - Ministério da Defesa - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>18.789.312</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 151</p></td><td><p>2058 123J</p></td><td><p>Aquisição de Helicópteros para Emprego das Forças Armadas</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.700.000</p></td></tr><tr><td><p>05 151</p></td><td><p>2058 123J 0001</p></td><td><p>Aquisição de Helicópteros para Emprego das Forças Armadas - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.700.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>15.700.000</p></td></tr><tr><td><p>05 542</p></td><td><p>2058 15P5</p></td><td><p>Implantação do Sistema Amazônia - SAR</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.089.312</p></td></tr><tr><td><p>05 542</p></td><td><p>2058 15P5 0010</p></td><td><p>Implantação do Sistema Amazônia - SAR - Na Região Norte</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.089.312</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>181</p></td><td><p>3.089.312</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>18.789.312</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>18.789.312</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 74000 - Operações Oficiais de Crédito</p></td></tr><tr><td><p>UNIDADE: 74204 - Recursos sob Supervisão da Caixa de Construções de Casas para o Pessoal da Marinha - CCCPM</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0902</p></td><td><p>Operações Especiais: Financiamentos com Retorno</p></td><td><p>17.955.956</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 482</p></td><td><p>0902 00GY</p></td><td><p>Financiamento Imobiliário para o Pessoal da Marinha</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>17.955.956</p></td></tr><tr><td><p>05 482</p></td><td><p>0902 00GY 0001</p></td><td><p>Financiamento Imobiliário para o Pessoal da Marinha - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>17.955.956</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>5</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>17.527</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>5</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>263</p></td><td><p>1.680.001</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>5</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>280</p></td><td><p>16.258.428</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>17.955.956</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>17.955.956</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25103 - Secretaria Especial da Receita Federal do Brasil |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2110 | Programa de Gestão e Manutenção do Ministério da Economia | 12.610.688 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 122 | 2110 20TP | Ativos Civis da União |  |  |  |  |  |  | 12.610.688 |
+| 04 122 | 2110 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 12.610.688 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 150 | 12.610.688 |
+| TOTAL - FISCAL | 12.610.688 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 12.610.688 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52101 - Ministério da Defesa - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2058 | Defesa Nacional | 18.789.312 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 05 151 | 2058 123J | Aquisição de Helicópteros para Emprego das Forças Armadas |  |  |  |  |  |  | 15.700.000 |
+| 05 151 | 2058 123J 0001 | Aquisição de Helicópteros para Emprego das Forças Armadas - Nacional |  |  |  |  |  |  | 15.700.000 |
+|  |  |  | F | 4 | 3 | 90 | 0 | 100 | 15.700.000 |
+| 05 542 | 2058 15P5 | Implantação do Sistema Amazônia - SAR |  |  |  |  |  |  | 3.089.312 |
+| 05 542 | 2058 15P5 0010 | Implantação do Sistema Amazônia - SAR - Na Região Norte |  |  |  |  |  |  | 3.089.312 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 181 | 3.089.312 |
+| TOTAL - FISCAL | 18.789.312 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 18.789.312 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 74000 - Operações Oficiais de Crédito |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 74204 - Recursos sob Supervisão da Caixa de Construções de Casas para o Pessoal da Marinha - CCCPM |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0902 | Operações Especiais: Financiamentos com Retorno | 17.955.956 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 05 482 | 0902 00GY | Financiamento Imobiliário para o Pessoal da Marinha |  |  |  |  |  |  | 17.955.956 |
+| 05 482 | 0902 00GY 0001 | Financiamento Imobiliário para o Pessoal da Marinha - Nacional |  |  |  |  |  |  | 17.955.956 |
+|  |  |  | F | 5 | 0 | 90 | 0 | 250 | 17.527 |
+|  |  |  | F | 5 | 0 | 90 | 0 | 263 | 1.680.001 |
+|  |  |  | F | 5 | 0 | 90 | 0 | 280 | 16.258.428 |
+| TOTAL - FISCAL | 17.955.956 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 17.955.956 |  |  |  |  |  |  |  |  |

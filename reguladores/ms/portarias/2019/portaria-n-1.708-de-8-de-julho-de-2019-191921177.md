@@ -35,7 +35,9 @@ Considerando a Nota Técnica nº 160-SEI/2019, da Coordenação-Geral de Urgênc
 
 **Art. 1º** Fica suspenso o repasse de recurso financeiro destinado ao incentivo de custeio mensal de Habilitação e Qualificação da Unidade de Suporte Avançado (USA) pertencente ao Serviço de Atendimento Móvel de Urgência (SAMU 192) do Município de Itapecerica da Serra (SP), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Descrição</p></td><td><p>CNES</p></td><td><p>Portaria Habilitação em custeio</p></td><td><p>Portaria Qualificação em custeio</p></td><td><p>Valor anual do repasse do custeio da habilitação</p></td><td><p>Valor anual do repasse do custeio da qualificação</p></td><td><p>Valor anual do repasse a ser suspenso</p></td><td><p>Gestão</p></td></tr><tr><td><p>SP</p></td><td><p>Itapecerica da Serra</p><p></p></td><td><p>352220</p></td><td><p>USA</p><p></p></td><td><p>7001525</p></td><td><p>PRT nº 646, de 10 de abril de 2012</p></td><td><p>PRT nº 1.961, de 29 de junho de 2018</p></td><td><p>R$ 462.000,00</p></td><td><p>R$ 116.652,00</p></td><td><p>R$ 578.652,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | Descrição | CNES | Portaria Habilitação em custeio | Portaria Qualificação em custeio | Valor anual do repasse do custeio da habilitação | Valor anual do repasse do custeio da qualificação | Valor anual do repasse a ser suspenso | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Itapecerica da Serra | 352220 | USA | 7001525 | PRT nº 646, de 10 de abril de 2012 | PRT nº 1.961, de 29 de junho de 2018 | R$ 462.000,00 | R$ 116.652,00 | R$ 578.652,00 | Municipal |
 
 **Parágrafo único.** Os valores que constam do caput deste artigo foram especificados e atualizados conforme incisos I a VIII do art. 923 da Seção VII, Capítulo II, Título VIII da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

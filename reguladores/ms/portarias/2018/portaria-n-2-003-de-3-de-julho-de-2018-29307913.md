@@ -31,11 +31,17 @@ Considerando a alteração promovida pelos gestores estaduais/ municipais no cad
 
 **Art. 1º** Fica desabilitado o Centro de Especialidades Odontológicas (CEO) a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME DE FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICA-ÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td></tr><tr><td><p>RO</p></td><td><p>110020</p></td><td><p>Porto Velho</p></td><td><p>POC PORTO VELHO</p></td><td><p>2493918</p></td><td><p>Estadual</p></td><td><p>I</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | NOME DE FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFICA-ÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO |
+| RO | 110020 | Porto Velho | POC PORTO VELHO | 2493918 | Estadual | I |
 
 **Art. 2º** Fica habilitado o Centro de Especialidades Odontológicas (CEO) a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME DE FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFI-CAÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td></tr><tr><td><p>RO</p></td><td><p>110020</p></td><td><p>Porto Velho</p></td><td><p>CENTRO ESPECIALIZADO EM ODONTOLOGIA</p></td><td><p>5460360</p></td><td><p>Estadual</p></td><td><p>I</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | NOME DE FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFI-CAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO |
+| RO | 110020 | Porto Velho | CENTRO ESPECIALIZADO EM ODONTOLOGIA | 5460360 | Estadual | I |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

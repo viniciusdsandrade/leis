@@ -37,4 +37,14 @@ FRANCISCO DE ASSIS FIGUEIREDOANEXO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>Valor</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>Municipal</p></td><td><p>R$ 1.272.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270170</p></td><td><p>CAPELA</p></td><td><p>Municipal</p></td><td><p>R$ 159.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270240</p></td><td><p>DELMIRO GOUVEIA</p></td><td><p>Municipal</p></td><td><p>R$ 278.250,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>PALMEIRA DOS INDIOS</p></td><td><p>Municipal</p></td><td><p>R$ 238.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270670</p></td><td><p>PENEDO</p></td><td><p>Municipal</p></td><td><p>R$ 262.350,00</p></td></tr><tr><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>Municipal</p></td><td><p>R$ 795.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270860</p></td><td><p>SÃO MIGUEL DOS CAMPOS</p></td><td><p>Municipal</p></td><td><p>R$ 357.750,00</p></td></tr><tr><td><p>AL</p></td><td><p>270690</p></td><td><p>PILAR</p></td><td><p>Municipal</p></td><td><p>R$ 612.150,00</p></td></tr><tr><td><p>Total</p></td><td><p></p></td><td><p></p></td><td><p>R$ 3.975.000,00</p></td></tr></table>
+| UF | IBGE | Município | Gestão | Valor |
+| --- | --- | --- | --- | --- |
+| AL | 270030 | ARAPIRACA | Municipal | R$ 1.272.000,00 |
+| AL | 270170 | CAPELA | Municipal | R$ 159.000,00 |
+| AL | 270240 | DELMIRO GOUVEIA | Municipal | R$ 278.250,00 |
+| AL | 270630 | PALMEIRA DOS INDIOS | Municipal | R$ 238.500,00 |
+| AL | 270670 | PENEDO | Municipal | R$ 262.350,00 |
+| AL | 270800 | SANTANA DO IPANEMA | Municipal | R$ 795.000,00 |
+| AL | 270860 | SÃO MIGUEL DOS CAMPOS | Municipal | R$ 357.750,00 |
+| AL | 270690 | PILAR | Municipal | R$ 612.150,00 |
+| Total |  |  | R$ 3.975.000,00 |  |

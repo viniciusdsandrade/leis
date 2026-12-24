@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>41.902.804/0001-63</p></td>      <td rowspan="1" colspan="1"><p>12.078.668</p></td>      <td rowspan="1" colspan="1"><p>TAMANDARÉ OPERAÇÕES MARÍTIMAS LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>101</td><td>RJ</td><td>41.902.804/0001-63</td><td>12.078.668</td><td>TAMANDARÉ OPERAÇÕES MARÍTIMAS LTDA</td></tr>
+</table>
 
 ".
 

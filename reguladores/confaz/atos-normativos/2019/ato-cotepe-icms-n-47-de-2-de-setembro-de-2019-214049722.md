@@ -33,4 +33,6 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>SÃO PAULO</p></td></tr><tr><td><p>541.</p></td><td><p>VILLARES METALS SA</p><p>CNPJ: 42.566.752/0004-07</p><p>I.E: 671.087.638.111</p></td></tr></table>
+| SÃO PAULO |  |
+| --- | --- |
+| 541. | VILLARES METALS SA<br>CNPJ: 42.566.752/0004-07<br>I.E: 671.087.638.111 |

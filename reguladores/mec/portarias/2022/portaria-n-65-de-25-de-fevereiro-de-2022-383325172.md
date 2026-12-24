@@ -21,10 +21,46 @@ O DIRETOR-GERAL DO CAMPUS VILA VELHA DO INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E
 
 Homologar o resultado final do Processo Seletivo Simplificado para contratacao de Professor Substituto, regido pelo Edital n 01/2022, nas áreas: Sociologia/Educacao, Pedagogia/Educacao e Biomedicina para o Ifes - Campus Vila Velha, na forma dos anexos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Curso/Disciplina: Sociologia - 40H</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontuacao Total</p></td>      <td rowspan="1" colspan="1"><p>Classificacao</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MIGUEL VINICIUS TEIXEIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>75,97</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDILENE SOUZA DA SILVA NEVES</p></td>      <td rowspan="1" colspan="1"><p>73,60</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DANIELA BATISTA AGUILAR</p></td>      <td rowspan="1" colspan="1"><p>65,79</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADRIANO DE SOUZA VIANA</p></td>      <td rowspan="1" colspan="1"><p>62,39</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JAYME KARLOS REIS LOPES</p></td>      <td rowspan="1" colspan="1"><p>51,60</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JAMES SOARES DE ARAUJO</p></td>      <td rowspan="1" colspan="1"><p>5,00</p></td>      <td rowspan="1" colspan="1"><p>NAO HABILITADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAFAELA SOARES DA SILVA ULIANA</p></td>      <td rowspan="1" colspan="1"><p>15,90</p></td>      <td rowspan="1" colspan="1"><p>NAO HABILITADA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Curso/Disciplina: Sociologia - 40H</td></tr>
+<tr><td>Candidato</td><td>Pontuacao Total</td><td>Classificacao</td></tr>
+<tr><td>MIGUEL VINICIUS TEIXEIRA DA SILVA</td><td>75,97</td><td>1º</td></tr>
+<tr><td>EDILENE SOUZA DA SILVA NEVES</td><td>73,60</td><td>2º</td></tr>
+<tr><td>DANIELA BATISTA AGUILAR</td><td>65,79</td><td>3º</td></tr>
+<tr><td>ADRIANO DE SOUZA VIANA</td><td>62,39</td><td>4º</td></tr>
+<tr><td>JAYME KARLOS REIS LOPES</td><td>51,60</td><td>5º</td></tr>
+<tr><td>JAMES SOARES DE ARAUJO</td><td>5,00</td><td>NAO HABILITADO</td></tr>
+<tr><td>RAFAELA SOARES DA SILVA ULIANA</td><td>15,90</td><td>NAO HABILITADA</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Curso/Disciplina: Pedagogia - 40H</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontuacao Total</p></td>      <td rowspan="1" colspan="1"><p>Classificacao</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MERISLANDIA PAULO DA SILVA CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>77,02</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENATA SANTOS VENTURINI</p></td>      <td rowspan="1" colspan="1"><p>73,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HEDLAMAR FERNANDES SILVA LIMA</p></td>      <td rowspan="1" colspan="1"><p>72,40</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VANESSA OLIVEIRA DE AZEVEDO ROCHA</p></td>      <td rowspan="1" colspan="1"><p>54,72</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GERALDO ANTONIO ALVES DE SOUSA</p></td>      <td rowspan="1" colspan="1"><p>22,40</p></td>      <td rowspan="1" colspan="1"><p>NAO HABILITADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ELANIA MARIA CASAGRANDE</p></td>      <td rowspan="1" colspan="1"><p>14,90</p></td>      <td rowspan="1" colspan="1"><p>NAO HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCELA DAL FIOR</p></td>      <td rowspan="1" colspan="1"><p>13,80</p></td>      <td rowspan="1" colspan="1"><p>NAO HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOVENILDO LIMA</p></td>      <td rowspan="1" colspan="1"><p>13,30</p></td>      <td rowspan="1" colspan="1"><p>NAO HABILITADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALEJANDRA RODRIGUES PAZ</p></td>      <td rowspan="1" colspan="1"><p>13,20</p></td>      <td rowspan="1" colspan="1"><p>NAO HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CHRISTINA EVELYN AMARAL</p></td>      <td rowspan="1" colspan="1"><p>11,00</p></td>      <td rowspan="1" colspan="1"><p>NAO HABILITADA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Curso/Disciplina: Pedagogia - 40H</td></tr>
+<tr><td>Candidato</td><td>Pontuacao Total</td><td>Classificacao</td></tr>
+<tr><td>MERISLANDIA PAULO DA SILVA CARVALHO</td><td>77,02</td><td>1º</td></tr>
+<tr><td>RENATA SANTOS VENTURINI</td><td>73,00</td><td>2º</td></tr>
+<tr><td>HEDLAMAR FERNANDES SILVA LIMA</td><td>72,40</td><td>3º</td></tr>
+<tr><td>VANESSA OLIVEIRA DE AZEVEDO ROCHA</td><td>54,72</td><td>4º</td></tr>
+<tr><td>GERALDO ANTONIO ALVES DE SOUSA</td><td>22,40</td><td>NAO HABILITADO</td></tr>
+<tr><td>ELANIA MARIA CASAGRANDE</td><td>14,90</td><td>NAO HABILITADA</td></tr>
+<tr><td>MARCELA DAL FIOR</td><td>13,80</td><td>NAO HABILITADA</td></tr>
+<tr><td>JOVENILDO LIMA</td><td>13,30</td><td>NAO HABILITADO</td></tr>
+<tr><td>ALEJANDRA RODRIGUES PAZ</td><td>13,20</td><td>NAO HABILITADA</td></tr>
+<tr><td>CHRISTINA EVELYN AMARAL</td><td>11,00</td><td>NAO HABILITADA</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Curso/Disciplina: Biomedicina - 40H</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontuacao Total</p></td>      <td rowspan="1" colspan="1"><p>Classificacao</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LIVIA CASTELANI</p></td>      <td rowspan="1" colspan="1"><p>68,40</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IASMIM FERNANDES BARCELOS</p></td>      <td rowspan="1" colspan="1"><p>62,40</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUGUSTO SANTOS BORGES</p></td>      <td rowspan="1" colspan="1"><p>54,59</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JHULLY PIMENTEL</p></td>      <td rowspan="1" colspan="1"><p>47,80</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALESSANDRA MARCHIORI SANTANNA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,80</p></td>      <td rowspan="1" colspan="1"><p>NAO HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAMILA BATISTA DANIEL</p></td>      <td rowspan="1" colspan="1"><p>39,99</p></td>      <td rowspan="1" colspan="1"><p>NAO HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FELIPPE MARQUES RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>2,00</p></td>      <td rowspan="1" colspan="1"><p>NAO HABILITADO</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Curso/Disciplina: Biomedicina - 40H</td></tr>
+<tr><td>Candidato</td><td>Pontuacao Total</td><td>Classificacao</td></tr>
+<tr><td>LIVIA CASTELANI</td><td>68,40</td><td>1º</td></tr>
+<tr><td>IASMIM FERNANDES BARCELOS</td><td>62,40</td><td>2º</td></tr>
+<tr><td>AUGUSTO SANTOS BORGES</td><td>54,59</td><td>3º</td></tr>
+<tr><td>JHULLY PIMENTEL</td><td>47,80</td><td>4º</td></tr>
+<tr><td>ALESSANDRA MARCHIORI SANTANNA PEREIRA</td><td>7,80</td><td>NAO HABILITADA</td></tr>
+<tr><td>CAMILA BATISTA DANIEL</td><td>39,99</td><td>NAO HABILITADA</td></tr>
+<tr><td>FELIPPE MARQUES RIBEIRO</td><td>2,00</td><td>NAO HABILITADO</td></tr>
+</table>
 
 Diemerson Saquetto

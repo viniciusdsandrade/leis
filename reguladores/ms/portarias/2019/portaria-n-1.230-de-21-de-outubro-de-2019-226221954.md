@@ -35,7 +35,9 @@ CÓRNEA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 15 SP 40</p></td></tr><tr><td><p>II - membro: Eduardo José Maidana Simon, oftalmologista, CRM 143954;</p></td></tr></table>
+Nº do SNT 1 11 15 SP 40
+
+II - membro: Eduardo José Maidana Simon, oftalmologista, CRM 143954;
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

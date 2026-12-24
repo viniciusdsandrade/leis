@@ -31,4 +31,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Cristóvão</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>4379.2.0309/2023</p></td>      <td rowspan="1" colspan="1"><p>Qualificação Viária do Município de São Cristóvão/SE</p></td>      <td rowspan="1" colspan="1"><p>CAIXA</p></td>      <td rowspan="1" colspan="1"><p>R$ 28.000.000,00</p></td>     </tr>    </tbody>   </table>
+| Municípios | UF | Protocolo | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- |
+| São Cristóvão | SE | 4379.2.0309/2023 | Qualificação Viária do Município de São Cristóvão/SE | CAIXA | R$ 28.000.000,00 |

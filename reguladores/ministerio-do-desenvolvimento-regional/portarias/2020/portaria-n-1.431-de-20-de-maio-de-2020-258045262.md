@@ -107,7 +107,9 @@ ATESTADO DE CAPACIDADE TÉCNICA Nº \_\_/20\_\_
 
 Declaramos, para os devidos fins, e a quem possa interessar, que a empresa \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, inscrita no CNPJ/MF sob o nº \_\_.\_\_\_.\_\_\_/\_\_\_\_-\_\_, sediada na \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, Cep: \_\_.\_\_\_-\_\_\_, Cidade/Estado, prestou os serviços \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ao Ministério do Desenvolvimento Regional - MDR, no período de \_\_/\_\_/\_\_ à \_\_/\_\_/\_\_, conforme quantidades e valores especificados abaixo:
 
-<table><tr></tr><tr><td><p>Descrição</p></td><td><p>Quantidade</p></td><td><p>Valor</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Total</p></td><td></td><td></td></tr></table>
+| Descrição | Quantidade | Valor |
+| --- | --- | --- |
+| Total |  |  |
 
 Declaramos ainda que a referida Empresa exerceu satisfatoriamente os serviços contratados no período de execução contratual, cabendo fazer as seguintes ressalvas apontadas pela área técnica:
 
@@ -135,7 +137,9 @@ ATESTADO DE CAPACIDADE TÉCNICA nº \_\_/20\_\_
 
 Declaramos, para os devidos fins, e a quem possa interessar, que a empresa \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, inscrita no CNPJ/MF sob o nº \_\_.\_\_\_.\_\_\_/\_\_\_\_-\_\_, sediada na \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, Cep: \_\_.\_\_\_-\_\_\_, Cidade/Estado, prestou os serviços \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ao Ministério do Desenvolvimento Regional - MDR, no período de \_\_/\_\_/\_\_ à \_\_/\_\_/\_\_, conforme quantidades e valores especificados abaixo:
 
-<table><tr></tr><tr><td><p>Descrição</p></td><td><p>Quantidade de Postos</p></td><td><p>Valor</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Total</p></td><td></td><td></td></tr></table>
+| Descrição | Quantidade de Postos | Valor |
+| --- | --- | --- |
+| Total |  |  |
 
 Declaramos, ainda, que a referida Empresa prestou os serviços contratados de forma satisfatória, atendendo as necessidades da Administração, nada havendo em nossos arquivos que possa desabonar a sua conduta e de seus profissionais, nos termos da Lei nº 8.666/93.
 

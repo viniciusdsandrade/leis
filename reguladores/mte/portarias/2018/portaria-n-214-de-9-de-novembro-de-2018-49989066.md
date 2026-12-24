@@ -35,4 +35,73 @@ MARCOS ORLANDO MENEZES FERREIRA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Entidade Convenente</p></td><td><p>TEMPO (min) por Convênio</p></td><td><p>Valor a ser recebido aplicando critérios do art 2º, inciso VI da Resolução 721</p></td><td><p>Cálculo proporcional</p></td><td><p>Valor para cada Conveniado proporcional ao limite de R$ 27.264.023,47</p></td></tr><tr><td><p>Acre</p></td><td><p>716.019</p></td><td><p>R$ 239.508</p></td><td><p>0,30%</p></td><td><p>R$ 83.131,42</p></td></tr><tr><td><p>Alagoas</p></td><td><p>2.620.395</p></td><td><p>R$ 876.522</p></td><td><p>1,12%</p></td><td><p>R$ 304.233,81</p></td></tr><tr><td><p>Amapa</p></td><td><p>578.401</p></td><td><p>R$ 193.475</p></td><td><p>0,25%</p></td><td><p>R$ 67.153,68</p></td></tr><tr><td><p>Amazonas</p></td><td><p>2.046.146</p></td><td><p>R$ 684.436</p></td><td><p>0,87%</p></td><td><p>R$ 237.562,26</p></td></tr><tr><td><p>Bahia</p></td><td><p>14.505.974</p></td><td><p>R$ 4.852.248</p></td><td><p>6,18%</p></td><td><p>R$ 1.684.176,82</p></td></tr><tr><td><p>Ceara</p></td><td><p>12.566.248</p></td><td><p>R$ 4.203.410</p></td><td><p>5,35%</p></td><td><p>R$ 1.458.970,19</p></td></tr><tr><td><p>Distrito Federal</p></td><td><p>4.326.999</p></td><td><p>R$ 1.447.381</p></td><td><p>1,84%</p></td><td><p>R$ 502.374,51</p></td></tr><tr><td><p>Espirito Santo</p></td><td><p>2.757.473</p></td><td><p>R$ 922.375</p></td><td><p>1,17%</p></td><td><p>R$ 320.148,92</p></td></tr><tr><td><p>Goias</p></td><td><p>12.229.155</p></td><td><p>R$ 4.090.652</p></td><td><p>5,21%</p></td><td><p>R$ 1.419.832,88</p></td></tr><tr><td><p>Maranhao</p></td><td><p>2.419.773</p></td><td><p>R$ 809.414</p></td><td><p>1,03%</p></td><td><p>R$ 280.941,14</p></td></tr><tr><td><p>Mato Grosso do Sul</p></td><td><p>4.662.198</p></td><td><p>R$ 1.559.505</p></td><td><p>1,99%</p></td><td><p>R$ 541.291,84</p></td></tr><tr><td><p>Mato Grosso</p></td><td><p>5.809.754</p></td><td><p>R$ 1.943.363</p></td><td><p>2,47%</p></td><td><p>R$ 674.525,73</p></td></tr><tr><td><p>Minas Gerais</p></td><td><p>30.761.910</p></td><td><p>R$ 10.289.859</p></td><td><p>13,10%</p></td><td><p>R$ 3.571.528,15</p></td></tr><tr><td><p>Para</p></td><td><p>4.847.255</p></td><td><p>R$ 1.621.407</p></td><td><p>2,06%</p></td><td><p>R$ 562.777,40</p></td></tr><tr><td><p>Paraiba</p></td><td><p>2.384.229</p></td><td><p>R$ 797.525</p></td><td><p>1,02%</p></td><td><p>R$ 276.814,47</p></td></tr><tr><td><p>Parana</p></td><td><p>26.733.925</p></td><td><p>R$ 8.942.498</p></td><td><p>11,38%</p></td><td><p>R$ 3.103.869,87</p></td></tr><tr><td><p>Pernambuco</p></td><td><p>7.615.175</p></td><td><p>R$ 2.547.276</p></td><td><p>3,24%</p></td><td><p>R$ 884.139,24</p></td></tr><tr><td><p>Piaui</p></td><td><p>1.308.049</p></td><td><p>R$ 437.542</p></td><td><p>0,56%</p></td><td><p>R$ 151.867,49</p></td></tr><tr><td><p>Rio de Janeiro</p></td><td><p>9.223.249</p></td><td><p>R$ 3.085.177</p></td><td><p>3,93%</p></td><td><p>R$ 1.070.840,32</p></td></tr><tr><td><p>Rio Grande do Norte</p></td><td><p>2.069.488</p></td><td><p>R$ 692.244</p></td><td><p>0,88%</p></td><td><p>R$ 240.272,24</p></td></tr><tr><td><p>Rio Grande do Sul</p></td><td><p>20.140.534</p></td><td><p>R$ 6.737.009</p></td><td><p>8,58%</p></td><td><p>R$ 2.338.362,14</p></td></tr><tr><td><p>Rondonia</p></td><td><p>1.310.164</p></td><td><p>R$ 438.250</p></td><td><p>0,56%</p></td><td><p>R$ 152.113,05</p></td></tr><tr><td><p>Roraima</p></td><td><p>317.359</p></td><td><p>R$ 106.156</p></td><td><p>0,14%</p></td><td><p>R$ 36.846,05</p></td></tr><tr><td><p>Santa Catarina</p></td><td><p>12.165.115</p></td><td><p>R$ 4.069.231</p></td><td><p>5,18%</p></td><td><p>R$ 1.412.397,65</p></td></tr><tr><td><p>Sergipe</p></td><td><p>1.087.010</p></td><td><p>R$ 363.605</p></td><td><p>0,46%</p></td><td><p>R$ 126.204,31</p></td></tr><tr><td><p>Tocantins</p></td><td><p>2.846.251</p></td><td><p>R$ 952.071</p></td><td><p>1,21%</p></td><td><p>R$ 330.456,23</p></td></tr><tr><td><p>Belem</p></td><td><p>219.493</p></td><td><p>R$ 73.420</p></td><td><p>0,09%</p></td><td><p>R$ 25.483,59</p></td></tr><tr><td><p>Belford Roxo</p></td><td><p>338.685</p></td><td><p>R$ 113.290</p></td><td><p>0,14%</p></td><td><p>R$ 39.322,13</p></td></tr><tr><td><p>Belo Horizonte</p></td><td><p>1.910.233</p></td><td><p>R$ 638.973</p></td><td><p>0,81%</p></td><td><p>R$ 221.782,44</p></td></tr><tr><td><p>Camacari</p></td><td><p>620.471</p></td><td><p>R$ 207.548</p></td><td><p>0,26%</p></td><td><p>R$ 72.038,12</p></td></tr><tr><td><p>Campina Grande</p></td><td><p>428.170</p></td><td><p>R$ 143.223</p></td><td><p>0,18%</p></td><td><p>R$ 49.711,47</p></td></tr><tr><td><p>Campinas</p></td><td><p>1.063.043</p></td><td><p>R$ 355.588</p></td><td><p>0,45%</p></td><td><p>R$ 123.421,68</p></td></tr><tr><td><p>Campo Grande</p></td><td><p>1.089.116</p></td><td><p>R$ 364.309</p></td><td><p>0,46%</p></td><td><p>R$ 126.448,89</p></td></tr><tr><td><p>Caucaia</p></td><td><p>227.845</p></td><td><p>R$ 76.214</p></td><td><p>0,10%</p></td><td><p>R$ 26.453,27</p></td></tr><tr><td><p>Cuiaba</p></td><td><p>574.811</p></td><td><p>R$ 192.274</p></td><td><p>0,24%</p></td><td><p>R$ 66.736,87</p></td></tr><tr><td><p>Curitiba</p></td><td><p>2.300.414</p></td><td><p>R$ 769.488</p></td><td><p>0,98%</p></td><td><p>R$ 267.083,30</p></td></tr><tr><td><p>Feira de Santana</p></td><td><p>524.933</p></td><td><p>R$ 175.590</p></td><td><p>0,22%</p></td><td><p>R$ 60.945,93</p></td></tr><tr><td><p>Fortaleza</p></td><td><p>583.091</p></td><td><p>R$ 195.044</p></td><td><p>0,25%</p></td><td><p>R$ 67.698,24</p></td></tr><tr><td><p>Goiania</p></td><td><p>765.727</p></td><td><p>R$ 256.136</p></td><td><p>0,33%</p></td><td><p>R$ 88.902,64</p></td></tr><tr><td><p>Imperatriz</p></td><td><p>250.914</p></td><td><p>R$ 83.931</p></td><td><p>0,11%</p></td><td><p>R$ 29.131,67</p></td></tr><tr><td><p>Itaborai</p></td><td><p>410.186</p></td><td><p>R$ 137.207</p></td><td><p>0,17%</p></td><td><p>R$ 47.623,52</p></td></tr><tr><td><p>Jaboatao dos Guararapes</p></td><td><p>1.737.157</p></td><td><p>R$ 581.079</p></td><td><p>0,74%</p></td><td><p>R$ 201.687,86</p></td></tr><tr><td><p>Joao Pessoa</p></td><td><p>392.347</p></td><td><p>R$ 131.240</p></td><td><p>0,17%</p></td><td><p>R$ 45.552,38</p></td></tr><tr><td><p>Londrina</p></td><td><p>1.071.591</p></td><td><p>R$ 358.447</p></td><td><p>0,46%</p></td><td><p>R$ 124.414,22</p></td></tr><tr><td><p>Maceio</p></td><td><p>525.973</p></td><td><p>R$ 175.938</p></td><td><p>0,22%</p></td><td><p>R$ 61.066,65</p></td></tr><tr><td><p>Manaus</p></td><td><p>1.087.859</p></td><td><p>R$ 363.889</p></td><td><p>0,46%</p></td><td><p>R$ 126.302,88</p></td></tr><tr><td><p>Maringa</p></td><td><p>1.169.234</p></td><td><p>R$ 391.109</p></td><td><p>0,50%</p></td><td><p>R$ 135.750,77</p></td></tr><tr><td><p>Maua</p></td><td><p>910.387</p></td><td><p>R$ 304.525</p></td><td><p>0,39%</p></td><td><p>R$ 105.698,04</p></td></tr><tr><td><p>Natal 6</p></td><td><p>506.518</p></td><td><p>R$ 169.430</p></td><td><p>0,22%</p></td><td><p>R$ 58.807,94</p></td></tr><tr><td><p>Osasco</p></td><td><p>2.341.914</p></td><td><p>R$ 783.370</p></td><td><p>1,00%</p></td><td><p>R$ 271.901,56</p></td></tr><tr><td><p>Piracicaba</p></td><td><p>473.857</p></td><td><p>R$ 158.505</p></td><td><p>0,20%</p></td><td><p>R$ 55.015,93</p></td></tr><tr><td><p>Ponta Grossa</p></td><td><p>1.215.269</p></td><td><p>R$ 406.507</p></td><td><p>0,52%</p></td><td><p>R$ 141.095,52</p></td></tr><tr><td><p>Porto Alegre</p></td><td><p>1.264.392</p></td><td><p>R$ 422.939</p></td><td><p>0,54%</p></td><td><p>R$ 146.798,79</p></td></tr><tr><td><p>Porto Velho</p></td><td><p>334.836</p></td><td><p>R$ 112.003</p></td><td><p>0,14%</p></td><td><p>R$ 38.875,26</p></td></tr><tr><td><p>Recife</p></td><td><p>1.496.386</p></td><td><p>R$ 500.541</p></td><td><p>0,64%</p></td><td><p>R$ 173.733,84</p></td></tr><tr><td><p>Rio de Janeiro</p></td><td><p>2.070.453</p></td><td><p>R$ 692.567</p></td><td><p>0,88%</p></td><td><p>R$ 240.384,34</p></td></tr><tr><td><p>Salvador</p></td><td><p>2.207.778</p></td><td><p>R$ 738.502</p></td><td><p>0,94%</p></td><td><p>R$ 256.328,08</p></td></tr><tr><td><p>Santo Andre</p></td><td><p>351.595</p></td><td><p>R$ 117.608</p></td><td><p>0,15%</p></td><td><p>R$ 40.820,95</p></td></tr><tr><td><p>Santos</p></td><td><p>401.012</p></td><td><p>R$ 134.139</p></td><td><p>0,17%</p></td><td><p>R$ 46.558,46</p></td></tr><tr><td><p>Sao Bernardo do Campo</p></td><td><p>1.156.753</p></td><td><p>R$ 386.934</p></td><td><p>0,49%</p></td><td><p>R$ 134.301,71</p></td></tr><tr><td><p>Sao Carlos</p></td><td><p>474.586</p></td><td><p>R$ 158.749</p></td><td><p>0,20%</p></td><td><p>R$ 55.100,50</p></td></tr><tr><td><p>Sao Joao de Meriti</p></td><td><p>313.812</p></td><td><p>R$ 104.970</p></td><td><p>0,13%</p></td><td><p>R$ 36.434,32</p></td></tr><tr><td><p>Sao Paulo</p></td><td><p>11.786.747</p></td><td><p>R$ 3.942.667</p></td><td><p>5,02%</p></td><td><p>R$ 1.368.468,29</p></td></tr><tr><td><p>Serra</p></td><td><p>675.604</p></td><td><p>R$ 225.989</p></td><td><p>0,29%</p></td><td><p>R$ 78.439,13</p></td></tr><tr><td><p>Uberaba</p></td><td><p>517.289</p></td><td><p>R$ 173.033</p></td><td><p>0,22%</p></td><td><p>R$ 60.058,42</p></td></tr><tr><td><p>Vila Velha</p></td><td><p>514.045</p></td><td><p>R$ 171.948</p></td><td><p>0,22%</p></td><td><p>R$ 59.681,85</p></td></tr><tr><td><p>Vitoria</p></td><td><p>474.842</p></td><td><p>R$ 158.835</p></td><td><p>0,20%</p></td><td><p>R$ 55.130,20</p></td></tr><tr><td><p>VALORES TOTAIS</p></td><td><p>234.827.615</p></td><td><p>R$ 78.549.837</p></td><td><p></p></td><td><p>R$ 27.264.023,47</p></td></tr></table>
+| Entidade Convenente | TEMPO (min) por Convênio | Valor a ser recebido aplicando critérios do art 2º, inciso VI da Resolução 721 | Cálculo proporcional | Valor para cada Conveniado proporcional ao limite de R$ 27.264.023,47 |
+| --- | --- | --- | --- | --- |
+| Acre | 716.019 | R$ 239.508 | 0,30% | R$ 83.131,42 |
+| Alagoas | 2.620.395 | R$ 876.522 | 1,12% | R$ 304.233,81 |
+| Amapa | 578.401 | R$ 193.475 | 0,25% | R$ 67.153,68 |
+| Amazonas | 2.046.146 | R$ 684.436 | 0,87% | R$ 237.562,26 |
+| Bahia | 14.505.974 | R$ 4.852.248 | 6,18% | R$ 1.684.176,82 |
+| Ceara | 12.566.248 | R$ 4.203.410 | 5,35% | R$ 1.458.970,19 |
+| Distrito Federal | 4.326.999 | R$ 1.447.381 | 1,84% | R$ 502.374,51 |
+| Espirito Santo | 2.757.473 | R$ 922.375 | 1,17% | R$ 320.148,92 |
+| Goias | 12.229.155 | R$ 4.090.652 | 5,21% | R$ 1.419.832,88 |
+| Maranhao | 2.419.773 | R$ 809.414 | 1,03% | R$ 280.941,14 |
+| Mato Grosso do Sul | 4.662.198 | R$ 1.559.505 | 1,99% | R$ 541.291,84 |
+| Mato Grosso | 5.809.754 | R$ 1.943.363 | 2,47% | R$ 674.525,73 |
+| Minas Gerais | 30.761.910 | R$ 10.289.859 | 13,10% | R$ 3.571.528,15 |
+| Para | 4.847.255 | R$ 1.621.407 | 2,06% | R$ 562.777,40 |
+| Paraiba | 2.384.229 | R$ 797.525 | 1,02% | R$ 276.814,47 |
+| Parana | 26.733.925 | R$ 8.942.498 | 11,38% | R$ 3.103.869,87 |
+| Pernambuco | 7.615.175 | R$ 2.547.276 | 3,24% | R$ 884.139,24 |
+| Piaui | 1.308.049 | R$ 437.542 | 0,56% | R$ 151.867,49 |
+| Rio de Janeiro | 9.223.249 | R$ 3.085.177 | 3,93% | R$ 1.070.840,32 |
+| Rio Grande do Norte | 2.069.488 | R$ 692.244 | 0,88% | R$ 240.272,24 |
+| Rio Grande do Sul | 20.140.534 | R$ 6.737.009 | 8,58% | R$ 2.338.362,14 |
+| Rondonia | 1.310.164 | R$ 438.250 | 0,56% | R$ 152.113,05 |
+| Roraima | 317.359 | R$ 106.156 | 0,14% | R$ 36.846,05 |
+| Santa Catarina | 12.165.115 | R$ 4.069.231 | 5,18% | R$ 1.412.397,65 |
+| Sergipe | 1.087.010 | R$ 363.605 | 0,46% | R$ 126.204,31 |
+| Tocantins | 2.846.251 | R$ 952.071 | 1,21% | R$ 330.456,23 |
+| Belem | 219.493 | R$ 73.420 | 0,09% | R$ 25.483,59 |
+| Belford Roxo | 338.685 | R$ 113.290 | 0,14% | R$ 39.322,13 |
+| Belo Horizonte | 1.910.233 | R$ 638.973 | 0,81% | R$ 221.782,44 |
+| Camacari | 620.471 | R$ 207.548 | 0,26% | R$ 72.038,12 |
+| Campina Grande | 428.170 | R$ 143.223 | 0,18% | R$ 49.711,47 |
+| Campinas | 1.063.043 | R$ 355.588 | 0,45% | R$ 123.421,68 |
+| Campo Grande | 1.089.116 | R$ 364.309 | 0,46% | R$ 126.448,89 |
+| Caucaia | 227.845 | R$ 76.214 | 0,10% | R$ 26.453,27 |
+| Cuiaba | 574.811 | R$ 192.274 | 0,24% | R$ 66.736,87 |
+| Curitiba | 2.300.414 | R$ 769.488 | 0,98% | R$ 267.083,30 |
+| Feira de Santana | 524.933 | R$ 175.590 | 0,22% | R$ 60.945,93 |
+| Fortaleza | 583.091 | R$ 195.044 | 0,25% | R$ 67.698,24 |
+| Goiania | 765.727 | R$ 256.136 | 0,33% | R$ 88.902,64 |
+| Imperatriz | 250.914 | R$ 83.931 | 0,11% | R$ 29.131,67 |
+| Itaborai | 410.186 | R$ 137.207 | 0,17% | R$ 47.623,52 |
+| Jaboatao dos Guararapes | 1.737.157 | R$ 581.079 | 0,74% | R$ 201.687,86 |
+| Joao Pessoa | 392.347 | R$ 131.240 | 0,17% | R$ 45.552,38 |
+| Londrina | 1.071.591 | R$ 358.447 | 0,46% | R$ 124.414,22 |
+| Maceio | 525.973 | R$ 175.938 | 0,22% | R$ 61.066,65 |
+| Manaus | 1.087.859 | R$ 363.889 | 0,46% | R$ 126.302,88 |
+| Maringa | 1.169.234 | R$ 391.109 | 0,50% | R$ 135.750,77 |
+| Maua | 910.387 | R$ 304.525 | 0,39% | R$ 105.698,04 |
+| Natal 6 | 506.518 | R$ 169.430 | 0,22% | R$ 58.807,94 |
+| Osasco | 2.341.914 | R$ 783.370 | 1,00% | R$ 271.901,56 |
+| Piracicaba | 473.857 | R$ 158.505 | 0,20% | R$ 55.015,93 |
+| Ponta Grossa | 1.215.269 | R$ 406.507 | 0,52% | R$ 141.095,52 |
+| Porto Alegre | 1.264.392 | R$ 422.939 | 0,54% | R$ 146.798,79 |
+| Porto Velho | 334.836 | R$ 112.003 | 0,14% | R$ 38.875,26 |
+| Recife | 1.496.386 | R$ 500.541 | 0,64% | R$ 173.733,84 |
+| Rio de Janeiro | 2.070.453 | R$ 692.567 | 0,88% | R$ 240.384,34 |
+| Salvador | 2.207.778 | R$ 738.502 | 0,94% | R$ 256.328,08 |
+| Santo Andre | 351.595 | R$ 117.608 | 0,15% | R$ 40.820,95 |
+| Santos | 401.012 | R$ 134.139 | 0,17% | R$ 46.558,46 |
+| Sao Bernardo do Campo | 1.156.753 | R$ 386.934 | 0,49% | R$ 134.301,71 |
+| Sao Carlos | 474.586 | R$ 158.749 | 0,20% | R$ 55.100,50 |
+| Sao Joao de Meriti | 313.812 | R$ 104.970 | 0,13% | R$ 36.434,32 |
+| Sao Paulo | 11.786.747 | R$ 3.942.667 | 5,02% | R$ 1.368.468,29 |
+| Serra | 675.604 | R$ 225.989 | 0,29% | R$ 78.439,13 |
+| Uberaba | 517.289 | R$ 173.033 | 0,22% | R$ 60.058,42 |
+| Vila Velha | 514.045 | R$ 171.948 | 0,22% | R$ 59.681,85 |
+| Vitoria | 474.842 | R$ 158.835 | 0,20% | R$ 55.130,20 |
+| VALORES TOTAIS | 234.827.615 | R$ 78.549.837 |  | R$ 27.264.023,47 |

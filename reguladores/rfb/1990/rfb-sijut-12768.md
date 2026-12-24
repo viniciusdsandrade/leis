@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/12768/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/12768/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "12768"
-sha256_texto: "dd4bb76fb235d9f0d61663193e29e05308e97cb1a9d4488621d7c83ceb11c8f9"
+sha256_texto: "cf388de51547d685509b6ba512583e0e751ad580ba40e977cb03f258da004bcc"
 baixado_em: "2026-10-21"
 ---
 # Instrução Normativa Conjunta SRF / CVM nº 3, de 15 de janeiro de 1990
@@ -63,4 +63,16 @@ Datilografado ou manuscrito em letra de forma, sem emendas ou rasuras.
 
 5- Preenchimento.
 
-<table>   <tr>    <td>    <p>CAMPO DO DARF </p>    </td>    <td>    <p>O QUE DEVE CONTER </p>    </td>   </tr>   <tr>    <td>    <p>01 </p>    </td>    <td>    <p>Carimbo padronizado    do CGC, se Pessoa Jurídica, ou nº do CPF, se Pessoa Física, de forma legível.</p>    </td>   </tr>   <tr>    <td>    <p>03 </p>    </td>    <td>    <p>A data de vencimento    da obrigação, correspondente ao último dia útil do primeiro decêndio do    trimestre a que se referir nos casos das Tabelas A, B, e C, ou a data do    efetivo recolhimento, no caso da Tabela D.</p>    </td>   </tr>   <tr>    <td>    <p>04 </p>    </td>    <td>    <p>O exercício a que se    referir o pagamento. Ex.: 90.</p>    </td>   </tr>   <tr>    <td>    <p>05 </p>    </td>    <td>    <p>O trimestre de    ocorrência do fato gerador, com dois dígitos, separado por barra da dezena do    ano correspondente, no caso das Tabelas A, B, e C. No caso da Tabela D, não    preencher. Ex.:01/90.</p>    </td>   </tr>   <tr>    <td>    <p>08 </p>    </td>    <td>    <p>Indicar o código    0013. </p>    </td>   </tr>   <tr>    <td>    <p>10</p>    </td>    <td>    <p>O valor da receita    que está sendo paga.</p>    </td>   </tr>   <tr>    <td>    <p>11 </p>    </td>    <td>    <p>Não preencher.</p>    </td>   </tr>   <tr>    <td>    <p>12 </p>    </td>    <td>    <p>O valor da multa,    quando devida.</p>    </td>   </tr>   <tr>    <td>    <p>13 </p>    </td>    <td>    <p>O valor dos juros de    mora, quando devidos.</p>    </td>   </tr>   <tr>    <td>    <p>14 </p>    </td>    <td>    <p>A soma dos campos    10,11,12 e 13.</p>    </td>   </tr>   <tr>    <td>    <p>16 </p>    </td>    <td>    <p>OUTRAS INFORMAÇÕES    PREVISTAS EM INSTRUÇÕES: </p>    <p>Taxa de Fiscalização    (Art.1º da lei nº 7.940/89) </p>    <p>Indicar a quantidade    de BTN.</p>    </td>   </tr>  </table>
+| CAMPO DO DARF | O QUE DEVE CONTER |
+| --- | --- |
+| 01 | Carimbo padronizado do CGC, se Pessoa Jurídica, ou nº do CPF, se Pessoa Física, de forma legível. |
+| 03 | A data de vencimento da obrigação, correspondente ao último dia útil do primeiro decêndio do trimestre a que se referir nos casos das Tabelas A, B, e C, ou a data do efetivo recolhimento, no caso da Tabela D. |
+| 04 | O exercício a que se referir o pagamento. Ex.: 90. |
+| 05 | O trimestre de ocorrência do fato gerador, com dois dígitos, separado por barra da dezena do ano correspondente, no caso das Tabelas A, B, e C. No caso da Tabela D, não preencher. Ex.:01/90. |
+| 08 | Indicar o código 0013. |
+| 10 | O valor da receita que está sendo paga. |
+| 11 | Não preencher. |
+| 12 | O valor da multa, quando devida. |
+| 13 | O valor dos juros de mora, quando devidos. |
+| 14 | A soma dos campos 10,11,12 e 13. |
+| 16 | OUTRAS INFORMAÇÕES PREVISTAS EM INSTRUÇÕES:<br>Taxa de Fiscalização (Art.1º da lei nº 7.940/89)<br>Indicar a quantidade de BTN. |

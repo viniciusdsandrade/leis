@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154144
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154144/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154144"
-sha256_texto: "82dc5f2457e099f1eb71a13ae66fc0fdc07e050a64a16dcac8f5bca50c0f235c"
+sha256_texto: "60e3cb77691dd1aa92722ff04bbf7e0fac13b51a47db68da9b1ffe70f042ad9d"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 3089, de 16 de outubro de 2026
@@ -40,4 +40,12 @@ REPRESENTANTES DA SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL NO COMITÊ DE
 
 ## Anexo
 
-<table><tr></tr><tr><td colspan="1" rowspan="1">Adriana Gomes Rego</td><td colspan="1" rowspan="1">Titular</td></tr><tr><td colspan="1" rowspan="1">Cláudia Lúcia Pimentel Martins da Silva</td><td colspan="1" rowspan="1">Titular</td></tr><tr><td colspan="1" rowspan="1">Fernando Mombelli</td><td colspan="1" rowspan="1">Titular</td></tr><tr><td colspan="1" rowspan="1">Roni Peterson Bernadino de Brito</td><td colspan="1" rowspan="1">Titular</td></tr><tr><td colspan="1" rowspan="1">Gustavo Andrade Manrique</td><td colspan="1" rowspan="1">Suplente</td></tr><tr><td colspan="1" rowspan="1">Rodrigo Augusto Verly</td><td colspan="1" rowspan="1">Suplente</td></tr><tr><td colspan="1" rowspan="1">Vandreia Mota Rocha</td><td colspan="1" rowspan="1">Suplente</td></tr><tr><td colspan="1" rowspan="1">Fabiano Coelho</td><td colspan="1" rowspan="1">Suplente</td></tr></table>
+| Adriana Gomes Rego | Titular |
+| --- | --- |
+| Cláudia Lúcia Pimentel Martins da Silva | Titular |
+| Fernando Mombelli | Titular |
+| Roni Peterson Bernadino de Brito | Titular |
+| Gustavo Andrade Manrique | Suplente |
+| Rodrigo Augusto Verly | Suplente |
+| Vandreia Mota Rocha | Suplente |
+| Fabiano Coelho | Suplente |

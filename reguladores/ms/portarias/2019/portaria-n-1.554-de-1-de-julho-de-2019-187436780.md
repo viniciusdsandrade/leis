@@ -47,6 +47,12 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIOS CREDENCIADOS - UNIDADE ODONTOLÓGICA MÓVEL
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>IBGE</p></td><td></td><td><p>Município</p></td><td><p>UOM- Novo Credenciamento</p></td><td><p>Total após credenciamento*</p></td></tr><tr><td><p>PI</p></td><td><p>220191</p></td><td></td><td><p>Bom Princípio do Piauí</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PI</p></td><td><p>220217</p></td><td></td><td><p>Campo Largo do Piauí</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PI</p></td><td><p>220660</p></td><td></td><td><p>Monte Alegre do Piauí</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td></td><td><p>São Paulo</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>6</p></td><td><p>6</p></td></tr></table>
+| Estado | IBGE |  | Município | UOM- Novo Credenciamento | Total após credenciamento\* |
+| --- | --- | --- | --- | --- | --- |
+| PI | 220191 |  | Bom Princípio do Piauí | 1 | 1 |
+| PI | 220217 |  | Campo Largo do Piauí | 1 | 1 |
+| PI | 220660 |  | Monte Alegre do Piauí | 1 | 1 |
+| SP | 355030 |  | São Paulo | 3 | 3 |
+|  | TOTAL | 6 | 6 |  |  |
 
 \*Considera o credenciamento autorizado na respectiva Portaria somado aos credenciamentos anteriormente publicados pelo Ministério da Saúde.

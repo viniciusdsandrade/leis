@@ -25,6 +25,12 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 148 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>DATA BIT COMERCIO E SERVIÇOS EM INFORMATICA</p> </td> <td> <p>12.513.692/0001-50</p> </td> <td> <p>Av. Princesa Isabel,320 Sala 01</p> <p>Parque Recreio</p> <p>Contagem/MG</p> <p>CEP: 32.110-000</p> </td> </tr><tr><td> <p>IZAURA ALVES DE OLIVEIRA</p> </td> <td> <p>17.6085.078/0001-96</p> </td> <td> <p>Rua Vereador Omar de Magalhães, 536, Casa A</p> <p>Centro</p> <p>Governador Valadares/MG</p> <p>CEP: 35.010-270</p> </td> </tr><tr><td> <p>INFORMATEASY DO TRIÂNGULO LTDA ME</p> </td> <td> <p>04.641.196/0001-54</p> </td> <td> <p>Rua Raul Jose de Belem, nº 534 Loja</p> <p>Centro</p> <p>Araguari/MG</p> <p>CEP: 38.446-070</p> </td> </tr><tr><td> <p>INOVAARTE SOLUCOES EM TECNOLOGIA</p> </td> <td> <p>15.404.760/0001-31</p> </td> <td> <p>Rua Antonieta Maximiana Sampaio Número 35</p> <p>Progresso</p> <p>Juiz de Fora/MG</p> <p>CEP: 36.050-410</p> </td> </tr><tr><td> <p>JORGE NEHMI COMERCIO DE COMPUTADORES LTDA</p> </td> <td> <p>07.206.059/0001-80</p> </td> <td> <p>Rua Princesa Isabel nº 217</p> <p>Nova Itapira</p> <p>Itapira/SP</p> <p>CEP: 13.974-216</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| DATA BIT COMERCIO E SERVIÇOS EM INFORMATICA | 12.513.692/0001-50 | Av. Princesa Isabel,320 Sala 01<br>Parque Recreio<br>Contagem/MG<br>CEP: 32.110-000 |
+| IZAURA ALVES DE OLIVEIRA | 17.6085.078/0001-96 | Rua Vereador Omar de Magalhães, 536, Casa A<br>Centro<br>Governador Valadares/MG<br>CEP: 35.010-270 |
+| INFORMATEASY DO TRIÂNGULO LTDA ME | 04.641.196/0001-54 | Rua Raul Jose de Belem, nº 534 Loja<br>Centro<br>Araguari/MG<br>CEP: 38.446-070 |
+| INOVAARTE SOLUCOES EM TECNOLOGIA | 15.404.760/0001-31 | Rua Antonieta Maximiana Sampaio Número 35<br>Progresso<br>Juiz de Fora/MG<br>CEP: 36.050-410 |
+| JORGE NEHMI COMERCIO DE COMPUTADORES LTDA | 07.206.059/0001-80 | Rua Princesa Isabel nº 217<br>Nova Itapira<br>Itapira/SP<br>CEP: 13.974-216 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

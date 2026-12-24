@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30249/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30249/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30249"
-sha256_texto: "a55e0206b5fb30e0cb0c9168bb615bebf539335e0afee257a129a86f0c668f18"
+sha256_texto: "035161791f871abd4c16c99151eba4f223bad64961f8b6c89fa5417c712fe894"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRF nº 1237, de 25 de julho de 2003
@@ -29,7 +29,9 @@ demonstrativo: Valores em R$ milhões PERÍODO META GDAT ARRECADAÇÃO EFETIVA �
 
 Valores em R$ milhões
 
-<table>    <tbody><tr>    <td>    <p>PERÍODO</p>      </td>    <td>    <p>META GDAT</p>      </td>    <td>     <p>ARRECADAÇÃO</p>      <p>EFETIVA</p>      </td>    <td>    <p>ÍNDICE REALIZAÇÃO DA META</p>      </td>    </tr>    <tr>    <td>    <p>2º TRIMESTRE</p>      <p>2003</p>      </td>    <td>    <p>62.500</p>       </td>    <td>    <p>63.092</p>      </td>    <td>    <p>100,95</p>            </td>    </tr>  </tbody></table>
+| PERÍODO | META GDAT | ARRECADAÇÃO<br>EFETIVA | ÍNDICE REALIZAÇÃO DA META |
+| --- | --- | --- | --- |
+| 2º TRIMESTRE<br>2003 | 62.500 | 63.092 | 100,95 |
 
 **Art. 2º** Para fins de atribuição da GDAT institucional, referente ao período de avaliação correspondente ao segundo trimestre civil de 2003, o percentual a ser atribuído aos integrantes da carreira Auditoria da Receita Federal é de 25% (vinte e cinco por cento) conforme art. 22, inciso II da Lei nº 10.593 de 06 de dezembro de 2002.
 
@@ -41,6 +43,10 @@ ANEXO ÚNICO MF - SECRETARIA DA RECEITA FEDERAL COORDENAÇÃO-GERAL DE POLÍTICA
 
 REAIS TRIMESTRE AVALIADO ARRECADAÇÃO EFETIVA [A] META GDAT [B] AVALIAÇÃO INSTITUCIONAL ÍNDICE REALIZAÇÃO DA META (%) \* PERCENTUAL DA GDAT 2º 63.092 62.500 100,95 25,00 \* Port. 793, de 10/05/00 e Port. 200, de 03/07/02. > function RESUM9999(lnk\_num) { return; }
 
-<table>   <tbody><tr>    <td>    <p>TRIMESTRE</p>    <p>AVALIADO</p>     </td>    <td>    <p>ARRECADAÇÃO    EFETIVA</p>    <p>[A]</p>    </td>    <td>    <p>META GDAT</p>     <p>[B]</p>    </td>    <td colspan="2">    <p>AVALIAÇÃO    INSTITUCIONAL</p>    </td>    </tr>   <tr>    <td>     <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>     <p>ÍNDICE    REALIZAÇÃO</p>    <p> DA META (%)</p>    <p>*</p>    </td>    <td>    <p>PERCENTUAL DA    GDAT</p>    </td>     </tr>   <tr>    <td>    <p>2º</p>    </td>    <td>    <p>63.092</p>    </td>     <td>    <p>62.500</p>    </td>    <td>    <p>100,95</p>    </td>    <td>    <p>25,00</p>     </td>    </tr>  </tbody></table>
+<table>
+<tr><td>TRIMESTRE<br>AVALIADO</td><td>ARRECADAÇÃO EFETIVA<br>[A]</td><td>META GDAT<br>[B]</td><td colspan="2">AVALIAÇÃO INSTITUCIONAL</td></tr>
+<tr><td></td><td></td><td></td><td>ÍNDICE REALIZAÇÃO<br>DA META (%)<br>*</td><td>PERCENTUAL DA GDAT</td></tr>
+<tr><td>2º</td><td>63.092</td><td>62.500</td><td>100,95</td><td>25,00</td></tr>
+</table>
 
 \* Port. 793, de 10/05/00 e Port. 200, de 03/07/02.

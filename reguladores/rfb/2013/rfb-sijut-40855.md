@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40855/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40855/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40855"
-sha256_texto: "767a67f7cf403d0b39ee77934edae8869419ac81c81a2a8c3c6eca860e77dbb8"
+sha256_texto: "e71ddf7f28bc7032300075aecaf30ec43db25a827811ec9abb99a41bfaa32ca7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRRF01 nº 5, de 4 de abril de 2013
@@ -27,11 +27,21 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL, no exercí
 
 **Art. 2º** O regime especial aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo Substituído ao Substituto:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Código/Tipi </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Perfil eliminador de canto com extrusão BM </p>    </td>    <td>    <p>3916.20.00 </p>    </td>    <td>    <p>10% </p>    </td>   </tr>   <tr>    <td>    <p>Perfil eliminador de canto </p>    </td>    <td>    <p>6806.10.00 </p>    </td>    <td>    <p>10% </p>    </td>   </tr>   <tr>    <td>    <p>Perfil eliminador de canto SC </p>    </td>    <td>    <p>6806.90.90 </p>    </td>    <td>    <p>10% </p>    </td>   </tr>   <tr>    <td>    <p>Outras obras de plásticos </p>    </td>    <td>    <p>3626.90.90 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/Tipi | Alíquota |
+| --- | --- | --- |
+| Perfil eliminador de canto com extrusão BM | 3916.20.00 | 10% |
+| Perfil eliminador de canto | 6806.10.00 | 10% |
+| Perfil eliminador de canto SC | 6806.90.90 | 10% |
+| Outras obras de plásticos | 3626.90.90 | 15% |
 
 **Art. 3º** Os produtos constantes do artigo segundo serão recebidos pelo Substituto com suspensão do IPI e utilizados para a industrialização dos produtos a seguir:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Finalidade </p>    </td>    <td>    <p>Código/Tipí </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Painel termoisolante PUR, PIR, EPS/telhas de aço </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7308.90.90 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Portas de salas limpas, portas termoisolantas </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7308.30.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Conjunto industrial frigorífico </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8418.69.90 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Visores em geral </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7008.00.00 </p>    </td>    <td>    <p>10% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código/Tipí | Alíquota |
+| --- | --- | --- | --- |
+| Painel termoisolante PUR, PIR, EPS/telhas de aço | Industrialização | 7308.90.90 | 5% |
+| Portas de salas limpas, portas termoisolantas | Industrialização | 7308.30.00 | 0% |
+| Conjunto industrial frigorífico | Industrialização | 8418.69.90 | 0% |
+| Visores em geral | Industrialização | 7008.00.00 | 10% |
 
 **Art. 4º** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

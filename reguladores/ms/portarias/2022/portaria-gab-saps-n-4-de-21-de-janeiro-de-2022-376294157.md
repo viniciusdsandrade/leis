@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PROCESSO RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>PROCESSO JUDICIAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CPF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.009141/2019-37</p></td>      <td rowspan="1" colspan="1"><p>00737.007998/2021-00</p></td>      <td rowspan="1" colspan="1"><p>XXX.212.531-XX</p></td>      <td rowspan="1" colspan="1"><p>TIAGO DUTRA CHAPARRO</p></td>      <td rowspan="1" colspan="1"><p>5000431</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>AMAMBAÍ</p></td>     </tr>    </tbody>   </table>
+| **PROCESSO RMS** | **PROCESSO JUDICIAL** | **CPF** | **NOME** | **RMS** | **UF** | **MUNICÍPIO** |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.009141/2019-37 | 00737.007998/2021-00 | XXX.212.531-XX | TIAGO DUTRA CHAPARRO | 5000431 | MS | AMAMBAÍ |

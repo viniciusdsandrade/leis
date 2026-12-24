@@ -73,7 +73,15 @@ DOS VALORES, PRAZOS E CONDIÇÕES:
 
 **§ 1º** - A anuidade de pessoa jurídica para o exercício de 2020, seja matriz ou filial, com vencimento até o dia 31 de março de 2020, será cobrada de acordo com as seguintes classes de capital social:
 
-<table><tr></tr><tr><td><p>Faixa</p></td><td><p>Capital Social</p></td><td><p>Valor da anuidade</p></td></tr><tr><td><p>I</p></td><td><p>Até R$ 50.000,00</p></td><td><p>R$ 754,29</p></td></tr><tr><td><p>II</p></td><td><p>Acima de R$ 50.000,00 até R$ 200.000,00</p></td><td><p>R$ 1.508,61</p></td></tr><tr><td><p>III</p></td><td><p>Acima de R$ 200.000,00 até R$ 500.000,00</p></td><td><p>R$ 2.262,90</p></td></tr><tr><td><p>IV</p></td><td><p>Acima de R$ 500.000,00 até R$ 1.000.000,00</p></td><td><p>R$ 3.017,20</p></td></tr><tr><td><p>V</p></td><td><p>Acima de R$ 1.000.000,00 até R$ 2.000.000,00</p></td><td><p>R$ 3.771,53</p></td></tr><tr><td><p>VI</p></td><td><p>Acima de R$ 2.000.000,00 até R$ 10.000.000,00</p></td><td><p>R$ 4.525,82</p></td></tr><tr><td><p>VII</p></td><td><p>Acima de R$ 10.000.000,00</p></td><td><p>R$ 6.034,41</p></td></tr></table>
+| Faixa | Capital Social | Valor da anuidade |
+| --- | --- | --- |
+| I | Até R$ 50.000,00 | R$ 754,29 |
+| II | Acima de R$ 50.000,00 até R$ 200.000,00 | R$ 1.508,61 |
+| III | Acima de R$ 200.000,00 até R$ 500.000,00 | R$ 2.262,90 |
+| IV | Acima de R$ 500.000,00 até R$ 1.000.000,00 | R$ 3.017,20 |
+| V | Acima de R$ 1.000.000,00 até R$ 2.000.000,00 | R$ 3.771,53 |
+| VI | Acima de R$ 2.000.000,00 até R$ 10.000.000,00 | R$ 4.525,82 |
+| VII | Acima de R$ 10.000.000,00 | R$ 6.034,41 |
 
 **§ 2º** - Em 6 (seis) parcelas mensais, sem desconto, iniciando em janeiro com vencimento até o 5º (quinto) dia útil do mês subsequente.
 

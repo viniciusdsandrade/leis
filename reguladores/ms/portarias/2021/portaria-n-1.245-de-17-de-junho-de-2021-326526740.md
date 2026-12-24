@@ -39,4 +39,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>QUANTITATIVO DE OPO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEDUZIDO ANO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410690</p></td>      <td rowspan="1" colspan="1"><p>CURITIBA</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>240.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | QUANTITATIVO DE OPO | VALOR A SER DEDUZIDO ANO (R$) |
+| --- | --- | --- | --- | --- | --- |
+| PR | 410690 | CURITIBA | ESTADUAL | 1 | 240.000,00 |

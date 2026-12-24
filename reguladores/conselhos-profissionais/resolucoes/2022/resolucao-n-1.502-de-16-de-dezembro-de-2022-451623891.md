@@ -27,7 +27,13 @@ Considerando a deliberação do Plenário do CFMV na CCCLXV Sessão Plenária Or
 
 I. Conselho Federal de Medicina Veterinária - CFMV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correntes</p></td>      <td rowspan="1" colspan="1"><p>53.216.146,32</p></td>      <td rowspan="1" colspan="1"><p>Correntes</p></td>      <td rowspan="1" colspan="1"><p>55.765.946,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De Capital</p></td>      <td rowspan="1" colspan="1"><p>38.100.000,00</p></td>      <td rowspan="1" colspan="1"><p>De Capital</p></td>      <td rowspan="1" colspan="1"><p>35.550.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>91.316.146,32</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>91.316.146,32</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>Correntes</td><td>53.216.146,32</td><td>Correntes</td><td>55.765.946,32</td></tr>
+<tr><td>De Capital</td><td>38.100.000,00</td><td>De Capital</td><td>35.550.200,00</td></tr>
+<tr><td>TOTAL</td><td>91.316.146,32</td><td>TOTAL</td><td>91.316.146,32</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU, revogadas as disposições em contrário.
 

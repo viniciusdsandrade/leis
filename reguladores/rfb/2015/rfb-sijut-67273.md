@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67273/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67273/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67273"
-sha256_texto: "e64ee84b2efecdd38a376ee7a6804b37c92c1538b05e208b520b8a843cdfdbae"
+sha256_texto: "6637a6c034310444a114324f6c3298e3bb2adc55f3bf25b45f673279a314dde1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CRU nº 10, de 21 de agosto de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CARUARU-PE, no uso da competência de
 
 **Art. 1º** Fica concedida inscrição no Registro Especial de Bebidas Alcoólicas na qualidade de PRODUTOR, nos termos da Instrução Normativa RFB n° 1.432/2013, ao estabelecimento relacionado abaixo.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>ENDEREÇO</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>DOSSIÊ  			DE ATENDIMENTO</p>  		</td>  		<td>  			<p>Nº  			DO REGSITRO ESPECIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMÉRCIO  			E INDÚSTRIA DE BEBIDA E REPRESENTAÇÃO LTDA</p>  		</td>  		<td>  			<p>Rua  			Padre Agobar Valença, S/N, Bairro Severiano Moraes Filho -  			CEP 55.299-390 - Garanhuns /PE</p>  		</td>  		<td>  			<p>15.597.751/0001-04</p>  		</td>  		<td>  			<p>10100.000191/0715-61</p>  		</td>  		<td>  			<p>04102/030</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | ENDEREÇO | CNPJ | DOSSIÊ DE ATENDIMENTO | Nº DO REGSITRO ESPECIAL |
+| --- | --- | --- | --- | --- |
+| COMÉRCIO E INDÚSTRIA DE BEBIDA E REPRESENTAÇÃO LTDA | Rua Padre Agobar Valença, S/N, Bairro Severiano Moraes Filho - CEP 55.299-390 - Garanhuns /PE | 15.597.751/0001-04 | 10100.000191/0715-61 | 04102/030 |
 
 **Art. 2º.** Fica revogado o ATO DECLARATÓRIO EXECUTIVO DRF/CRU/PE Nº 9, de 20/08/2015, publicado no DOU de 21/08/2015.
 

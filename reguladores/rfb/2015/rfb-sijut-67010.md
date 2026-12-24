@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67010/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67010/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67010"
-sha256_texto: "ae4cb3817e6567338595991772b6c2df16df7e0be302f754c113ad80181d58dc"
+sha256_texto: "cd29e1eb227d42b7da5f91049a959a592b481ee2e13daa95793d5d4f519d6a79"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 338, de 10 de agosto de 2015
@@ -31,7 +31,13 @@ DATA INÍCIO VIGÊNCIA: 28/07/2015
 
 ENQUADRAMENTO: Art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>AMELIE  			BOUAN   			</p>  		</td>  		<td>  			<p>063.330.987-79  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DANIEL  			STEVEN ERIK MERKLEY</p>  		</td>  		<td>  			<p>063.326.247-10  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DAVID  			ROBERT CHADWICK</p>  		</td>  		<td>  			<p>063.335.207-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HENRY  			ROBERT KILBEE</p>  		</td>  		<td>  			<p>063.329.557-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUKE  			JAMES NORMAN   			</p>  		</td>  		<td>  			<p>062.315.207-06  			  			</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| AMELIE BOUAN | 063.330.987-79 |
+| DANIEL STEVEN ERIK MERKLEY | 063.326.247-10 |
+| DAVID ROBERT CHADWICK | 063.335.207-13 |
+| HENRY ROBERT KILBEE | 063.329.557-40 |
+| LUKE JAMES NORMAN | 062.315.207-06 |
 
 **Art. 2º** -A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, indicada acima e 31 de dezembro de 2017.
 

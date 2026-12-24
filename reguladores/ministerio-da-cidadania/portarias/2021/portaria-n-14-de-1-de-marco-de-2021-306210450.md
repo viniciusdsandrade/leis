@@ -23,7 +23,9 @@ O SECRETÁRIO NACIONAL DE INCLUSÃO SOCIAL E PRODUTIVA, no uso de suas atribuiç
 
 **Art. 1º** Autorizar o parceiro mencionado abaixo a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (Plataforma +Brasil) no instrumento de ajuste firmado com a União, por intermédio do Ministério da Cidadania, com base em prévia análise técnica sobre a necessidade da medida e o montante financeiro envolvido.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenente</p></td>      <td rowspan="1" colspan="1"><p>Nº Plataforma +Brasil</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Valor OBTV ao Convenente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro de Assessoria Multiprofissional- CAMP</p></td>      <td rowspan="1" colspan="1"><p>901963/2020</p></td>      <td rowspan="1" colspan="1"><p>71000.006969/2020-94</p></td>      <td rowspan="1" colspan="1"><p>R$ 44.428,49</p></td>     </tr>    </tbody>   </table>
+| Convenente | Nº Plataforma +Brasil | Processo | Valor OBTV ao Convenente |
+| --- | --- | --- | --- |
+| Centro de Assessoria Multiprofissional- CAMP | 901963/2020 | 71000.006969/2020-94 | R$ 44.428,49 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

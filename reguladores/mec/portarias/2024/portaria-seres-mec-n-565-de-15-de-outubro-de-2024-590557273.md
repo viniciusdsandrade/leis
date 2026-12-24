@@ -31,4 +31,7 @@ MARTA ABRAMO
 
 ANEXO (Autorização de Cursos EaD)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202112705</p></td>      <td rowspan="1" colspan="1"><p>BIOMEDICINA (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE AOL LINS</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE DO CENTRO OESTE PAULISTA FACOP LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>202008857</p></td>      <td rowspan="1" colspan="1"><p>PEDAGOGIA (Licenciatura)</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO NEUROSABER DE ENSINO</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO NEUROSABER DE ENSINO LTDA</p></td>     </tr>     <tr></tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 202112705 | BIOMEDICINA (Bacharelado) | 500 | FACULDADE AOL LINS | FACULDADE DO CENTRO OESTE PAULISTA FACOP LTDA |
+| 2 | 202008857 | PEDAGOGIA (Licenciatura) | 500 | INSTITUTO NEUROSABER DE ENSINO | INSTITUTO NEUROSABER DE ENSINO LTDA |

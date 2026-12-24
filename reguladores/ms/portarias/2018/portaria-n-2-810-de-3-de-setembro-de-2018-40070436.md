@@ -63,4 +63,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE REFORMA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PA</p></td><td><p>REDENCAO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11190128000118003</p></td><td><p>26780009</p></td><td><p>99.992,00</p></td><td><p>99.992,00</p></td><td><p>10301201585810015</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>99.992,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | REDENCAO | FUNDO MUNICIPAL DE SAUDE | 11190128000118003 | 26780009 | 99.992,00 | 99.992,00 | 10301201585810015 |
+| TOTAL | 1 PROPOSTAS |  | 99.992,00 |  |  |  |  |

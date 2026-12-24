@@ -29,7 +29,9 @@ Considerando o constante dos autos do processo nº 25000.002068/2022-78, resolve
 
 SAMP Espírito Santo Assistência Médica S.A. - ANS nº 34.203-3
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marília Kismit Santos de Bessa</p></td>      <td rowspan="1" colspan="1"><p>069.144.057-35</p></td>      <td rowspan="1" colspan="1"><p>COREN - ES 000.171.392</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Marília Kismit Santos de Bessa | 069.144.057-35 | COREN - ES 000.171.392 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

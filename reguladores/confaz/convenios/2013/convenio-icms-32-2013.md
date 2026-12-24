@@ -31,6 +31,8 @@ C O N V Ê N I O
 
 Pernambuco
 
-<table><tbody><tr><td> <p>122.</p> </td> <td> <p>Carpina</p> </td> </tr><tr><td> <p>123.</p> </td> <td> <p>Paudalho</p> </td> </tr></tbody></table>
+| 122. | Carpina |
+| --- | --- |
+| 123. | Paudalho |
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional, produzindo efeitos a partir de 1º de abril de 2013.

@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 Entes habilitados a receberem recursos federais de emendas destinados ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>BENEFICIÁRIO</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA</p><p>(R$)</p></td>      <td rowspan="1" colspan="1"><p>EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO PARLAMENTAR (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>APIUNA</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAÚDE DE APIUNA</p></td>      <td rowspan="1" colspan="1"><p>36000411135202100</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>      <td rowspan="1" colspan="1"><p>90550004</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>      <td rowspan="1" colspan="1"><p>1030250182E900042</p></td>      <td rowspan="1" colspan="1"><p>6444385</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | BENEFICIÁRIO | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA<br>(R$) | EMENDA | VALOR DO PARLAMENTAR (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR TOTAL DA PROPOSTA (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | APIUNA | FUNDO MUNICIPAL DE SAÚDE DE APIUNA | 36000411135202100 | 100.000,00 | 90550004 | 100.000,00 | 1030250182E900042 | 6444385 | 100.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

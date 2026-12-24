@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70497/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70497/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70497"
-sha256_texto: "745c89881b167af7642ca02fdbc5d09af16b7c591318d8eb3fca3f90c93beec7"
+sha256_texto: "0211ebebde20b6e715bb83f329d253d2819fad025235205eb59378a88581814d"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 215, de 17 de dezembro de 2015
@@ -27,7 +27,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 .
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Empresa:</p>  			</td>  			<td>  				<p>CNPJ  				nº:</p>  			</td>  			<td>  				<p>Processo:</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PARK  				HOTEL ATIBAIA S.A.</p>  			</td>  			<td>  				<p>43.458.009/0001-53</p>  			</td>  			<td>  				<p>19985.722758/2015-89</p>  			</td>  		</tr>  	</table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| PARK HOTEL ATIBAIA S.A. | 43.458.009/0001-53 | 19985.722758/2015-89 |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

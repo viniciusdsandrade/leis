@@ -43,4 +43,7 @@ DELCIMAR DE OLIVEIRA SILVA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Número da Emenda Parlamentar</p></td>      <td rowspan="1" colspan="1"><p>Código IBGE</p></td>      <td rowspan="1" colspan="1"><p>Metas de Execução</p></td>      <td rowspan="1" colspan="1"><p>Valor Total da Emenda Parlamentar</p></td>      <td rowspan="1" colspan="1"><p>Limite Financeiro de Pagamentos a Fornecedores pelo Governo Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Número Mínimo de Beneficiários Fornecedores</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>BICAS</p></td>      <td rowspan="1" colspan="1"><p>39600014 - 2022</p></td>      <td rowspan="1" colspan="1"><p>3106903</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>R$ 107.530,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 107.530,00</p></td>     </tr>    </tbody>   </table>
+| Estado | Município | Número da Emenda Parlamentar | Código IBGE | Metas de Execução | Valor Total da Emenda Parlamentar | Limite Financeiro de Pagamentos a Fornecedores pelo Governo Federal |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Número Mínimo de Beneficiários Fornecedores |  |  |
+| MG | BICAS | 39600014 - 2022 | 3106903 | 9 | R$ 107.530,00 | R$ 107.530,00 |

@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td><td><p>Nº DE LEITOS QUALIFICADOS</p></td><td><p>VALOR ANUAL (LEITOS QUALIFICADOS)</p></td><td><p>Nº TOTAL DE LEITOS</p></td><td><p>VALOR ANUAL (TOTAL)</p></td></tr><tr><td><p>SE</p></td><td><p>280350</p></td><td><p>LAGARTO</p></td><td><p>MATERNIDADE ZACARIAS JUNIOR</p></td><td><p>2503824</p></td><td><p>ESTADUAL</p></td><td><p>82755</p></td><td><p>UCINCo</p></td><td><p>28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCo)</p></td><td><p>05</p></td><td><p>262.800,00</p></td><td><p>3</p></td><td><p>118.260,00</p></td><td><p>5</p></td><td><p>381.060,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR ANUAL (LEITOS NOVOS) | Nº DE LEITOS QUALIFICADOS | VALOR ANUAL (LEITOS QUALIFICADOS) | Nº TOTAL DE LEITOS | VALOR ANUAL (TOTAL) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SE | 280350 | LAGARTO | MATERNIDADE ZACARIAS JUNIOR | 2503824 | ESTADUAL | 82755 | UCINCo | 28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCo) | 05 | 262.800,00 | 3 | 118.260,00 | 5 | 381.060,00 |

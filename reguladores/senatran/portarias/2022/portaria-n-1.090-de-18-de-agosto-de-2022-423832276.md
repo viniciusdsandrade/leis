@@ -31,13 +31,27 @@ O SECRETÁRIO NACIONAL DE TRÂNSITO, no uso da competência que lhe conferem os 
 
 V - para os acessos online com enquadramento na faixa de preço conforme os volumes acessados por cada órgão, entidade ou estabelecimento contratante do serviço:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Serviço</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Medida</p></td>      <td rowspan="1" colspan="1"><p>Faixas</p></td>      <td rowspan="1" colspan="1"><p>Volumes</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Decodificação de QR Code e validação de documento</em></p></td>      <td rowspan="1" colspan="1"><p><em>Transação Eletrônica</em></p></td>      <td rowspan="1" colspan="1"><p><em>Faixa 1</em></p></td>      <td rowspan="1" colspan="1"><p><em>0 a 999</em></p></td>      <td rowspan="1" colspan="1"><p><em>R$ 0,33</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>Faixa 2</em></p></td>      <td rowspan="1" colspan="1"><p><em>1.000 a 9.999</em></p></td>      <td rowspan="1" colspan="1"><p><em>R$ 0,32</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>Faixa 3</em></p></td>      <td rowspan="1" colspan="1"><p><em>10.000 a 49.999</em></p></td>      <td rowspan="1" colspan="1"><p><em>R$ 0,30</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>Faixa 4</em></p></td>      <td rowspan="1" colspan="1"><p><em>50.000 a 99.999</em></p></td>      <td rowspan="1" colspan="1"><p><em>R$ 0,28</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>Faixa 5</em></p></td>      <td rowspan="1" colspan="1"><p><em>100.000 a 199.999</em></p></td>      <td rowspan="1" colspan="1"><p><em>R$ 0,25</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>Faixa 6</em></p></td>      <td rowspan="1" colspan="1"><p><em>Acima de 199.999</em></p></td>      <td rowspan="1" colspan="1"><p><em>R$ 0,23</em></p></td>     </tr>    </tbody>   </table>
+| Tipo de Serviço | Unidade de Medida | Faixas | Volumes | Valor |
+| --- | --- | --- | --- | --- |
+| *Decodificação de QR Code e validação de documento* | *Transação Eletrônica* | *Faixa 1* | *0 a 999* | *R$ 0,33* |
+|  |  | *Faixa 2* | *1.000 a 9.999* | *R$ 0,32* |
+|  |  | *Faixa 3* | *10.000 a 49.999* | *R$ 0,30* |
+|  |  | *Faixa 4* | *50.000 a 99.999* | *R$ 0,28* |
+|  |  | *Faixa 5* | *100.000 a 199.999* | *R$ 0,25* |
+|  |  | *Faixa 6* | *Acima de 199.999* | *R$ 0,23* |
 
 ............................................................................................................................
 
 VII - para o pré-cadastro de veículos, por faixa de preço mensal, conforme o volume de cadastros realizados individualmente por cada estabelecimento contratante do serviço:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>TIPO DE SERVIÇO</em></p></td>      <td rowspan="1" colspan="1"><p><em>UNIDADE DE MEDIDA</em></p></td>      <td rowspan="1" colspan="1"><p><em>FAIXA</em></p></td>      <td rowspan="1" colspan="1"><p><em>QUANTIDADE</em></p></td>      <td rowspan="1" colspan="1"><p><em>VALOR UNITÁRIO</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Pré-cadastro de veículos</em></p></td>      <td rowspan="1" colspan="1"><p><em>Por chassi</em></p></td>      <td rowspan="1" colspan="1"><p><em>01</em></p></td>      <td rowspan="1" colspan="1"><p><em>de 1 a 999</em></p></td>      <td rowspan="1" colspan="1"><p><em>R$ 5,30</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>02</em></p></td>      <td rowspan="1" colspan="1"><p><em>de 1.000 a 2.499</em></p></td>      <td rowspan="1" colspan="1"><p><em>R$ 4,73</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>03</em></p></td>      <td rowspan="1" colspan="1"><p><em>de 2.500 a 7.999</em></p></td>      <td rowspan="1" colspan="1"><p><em>R$ 4,25</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>04</em></p></td>      <td rowspan="1" colspan="1"><p><em>de 8.000 a 16.999</em></p></td>      <td rowspan="1" colspan="1"><p><em>R$ 3,72</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>05</em></p></td>      <td rowspan="1" colspan="1"><p><em>17.000 a 29.999</em></p></td>      <td rowspan="1" colspan="1"><p><em>R$ 3,27</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><em>06</em></p></td>      <td rowspan="1" colspan="1"><p><em>Acima de 30.000</em></p></td>      <td rowspan="1" colspan="1"><p><em>R$ 2,35</em></p></td>     </tr>    </tbody>   </table>
+| *TIPO DE SERVIÇO* | *UNIDADE DE MEDIDA* | *FAIXA* | *QUANTIDADE* | *VALOR UNITÁRIO* |
+| --- | --- | --- | --- | --- |
+| *Pré-cadastro de veículos* | *Por chassi* | *01* | *de 1 a 999* | *R$ 5,30* |
+|  |  | *02* | *de 1.000 a 2.499* | *R$ 4,73* |
+|  |  | *03* | *de 2.500 a 7.999* | *R$ 4,25* |
+|  |  | *04* | *de 8.000 a 16.999* | *R$ 3,72* |
+|  |  | *05* | *17.000 a 29.999* | *R$ 3,27* |
+|  |  | *06* | *Acima de 30.000* | *R$ 2,35* |
 
 **§ 1º** ...................................................................................
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53650/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53650/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53650"
-sha256_texto: "321ae385b858464de0b2da90a4e050affc7ac7070c098bb042db4f6acd2358ec"
+sha256_texto: "e4820ed5f2fdb59e737ac71212d9d1ceb78e406f27bb62ccaaa24b603c98bf04"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 36, de 25 de junho de 2014
@@ -27,7 +27,11 @@ RESOLVE:
 
 **Art. 1º** Incluir as seguintes pessoas no Registro de Ajudantes de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SARA  			WAUTERS</p>  		</td>  		<td>  			<p>023.973.449-12</p>  		</td>  		<td>  			<p>10920.721680/2014-84</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JAKELINE  			KUHNEN BORGES</p>  		</td>  		<td>  			<p>091.078.629-11</p>  		</td>  		<td>  			<p>10920.721405/2014-61</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SAMUEL  			JORGE NETO</p>  		</td>  		<td>  			<p>509.202.279-53</p>  		</td>  		<td>  			<p>10920.721257/2014-86</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Nº PROCESSO |
+| --- | --- | --- |
+| SARA WAUTERS | 023.973.449-12 | 10920.721680/2014-84 |
+| JAKELINE KUHNEN BORGES | 091.078.629-11 | 10920.721405/2014-61 |
+| SAMUEL JORGE NETO | 509.202.279-53 | 10920.721257/2014-86 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no DOU.
 

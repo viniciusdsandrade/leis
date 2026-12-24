@@ -37,7 +37,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>Bauru</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Hospital de Base de Bauru</p></td></tr><tr><td><p>CNES</p></td><td><p>2790556</p></td></tr></table>
+| Município | Bauru |
+| --- | --- |
+| Estabelecimento de Saúde | Hospital de Base de Bauru |
+| CNES | 2790556 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

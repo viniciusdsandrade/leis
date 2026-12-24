@@ -33,4 +33,13 @@ JUSCELINO FILHO
 
 ANEXO I Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º LUGAR</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO MIRANTE LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO NAGIB HAICKEL</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>FISTEL: 50416256708 - CANAL: 226</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>FISTEL: 08008001500 - CANAL: 232</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>SAMCLER COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CIDADE SÃO LUÍS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>AURORA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CURIMÃ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1º LUGAR | RÁDIO MIRANTE LTDA. | HABILITADA |
+| 2º LUGAR | FUNDAÇÃO NAGIB HAICKEL | HABILITADA |
+| 3º LUGAR<br>(EMPATE) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>FISTEL: 50416256708 - CANAL: 226 | HABILITADA |
+| 3º LUGAR<br>(EMPATE) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>FISTEL: 08008001500 - CANAL: 232 | HABILITADA |
+| 3º LUGAR<br>(EMPATE) | SAMCLER COMUNICAÇÃO LTDA. | HABILITADA |
+| 3º LUGAR<br>(EMPATE) | RÁDIO CIDADE SÃO LUÍS LTDA. | HABILITADA |
+| 7º LUGAR<br>(EMPATE) | AURORA FM LTDA. | HABILITADA |
+| 7º LUGAR<br>(EMPATE) | RÁDIO CURIMÃ LTDA. | HABILITADA |

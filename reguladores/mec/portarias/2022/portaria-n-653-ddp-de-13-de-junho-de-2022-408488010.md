@@ -27,6 +27,12 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Guilherme Pazini Abatti</p></td>      <td rowspan="1" colspan="1"><p>9,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>João Paulo Winiarski</p></td>      <td rowspan="1" colspan="1"><p>8,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Mariele Paludetto Sanches</p></td>      <td rowspan="1" colspan="1"><p>8,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Celso Rodrigo Nicoleti</p></td>      <td rowspan="1" colspan="1"><p>8,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Edson Roberto Santana</p></td>      <td rowspan="1" colspan="1"><p>8,03</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Guilherme Pazini Abatti | 9,12 |
+| 2º | João Paulo Winiarski | 8,73 |
+| 3º | Mariele Paludetto Sanches | 8,70 |
+| 4º | Celso Rodrigo Nicoleti | 8,44 |
+| 5º | Edson Roberto Santana | 8,03 |
 
 ELIETE WARQUEN BAHIA COSTA

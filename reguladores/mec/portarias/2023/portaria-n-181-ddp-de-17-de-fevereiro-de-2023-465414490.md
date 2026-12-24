@@ -29,6 +29,10 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Diorge Jônatas Marmitt</p></td>      <td rowspan="1" colspan="1"><p>9,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Maria Eduarda de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>8,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Ana Paula da Rocha</p></td>      <td rowspan="1" colspan="1"><p>8,26</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Diorge Jônatas Marmitt | 9,55 |
+| 2º | Maria Eduarda de Oliveira | 8,43 |
+| 3º | Ana Paula da Rocha | 8,26 |
 
 CARLA CERDOTE DA SILVA

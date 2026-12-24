@@ -23,7 +23,14 @@ O PRESIDENTE DO CONSELHO NACIONAL DE POLITICA FAZENDÁRIA-CONFAZ, em exercício,
 
 Art 1º Ficam os Estados de Goiás, Paraíba, Rio Grande do Sul, Santa Catarina e Tocantins autorizados, nos termos do § 1º da cláusula quarta, do § 2º da cláusula sétima e do parágrafo único da cláusula décima segunda do Convênio ICMS 190/17, de 15 de dezembro de 2017, a REGISTRAR E DEPOSITAR na Secretaria Executiva do CONFAZ relações de ATOS NORMATIVOS E ATOS CONCESSIVOS VIGENTES E NÃO VIGENTES EM 8 DE AGOSTO DE 2017 e ATOS NORMATIVOS/CONCESSIVOS NÃO VIGENTES E EM 8 DE AGOSTO DE 2017, relativos aos benefícios fiscais instituídos por legislação estadual publicada até 8 de agosto de 2017, em desacordo com o disposto na alínea "g" do inciso XII do § 2º do art. 155 da Constituição Federal, e a respectiva DOCUMENTAÇÃO COMPROBATÓRIA, conforme solicitações abaixo informadas, recebidas na SE/CONFAZ:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>UF</p></td><td><p>Recebimento</p></td><td><p>Registro e Depósito de:</p></td></tr><tr><td></td><td></td><td><p>Data</p></td><td><p>Forma</p></td><td></td></tr><tr><td><p>1</p></td><td><p>GOIÁS</p></td><td><p>01.06.2020</p></td><td><p>Correio Eletrônico e serviço de armazenamento e sincronização de arquivos em nuvem</p></td><td><p>Atos Concessivos Vigentes - Extensão</p></td></tr><tr><td><p>2</p></td><td><p>PARAÍBA</p></td><td><p>02.06.2020</p></td><td><p>Correio Eletrônico</p></td><td><p>Atos Concessivos Vigentes - Alteração, Revogação e Extensão</p></td></tr><tr><td><p>3</p></td><td><p>RIO GRANDE DO SUL</p></td><td><p>28.05.2020</p></td><td><p>Correio Eletrônico</p></td><td><p>Atos Concessivos Vigentes - Revogação e Extensão</p></td></tr><tr><td><p><strong>4</strong></p></td><td><p>SANTA CATARINA</p></td><td><p>02.06.2020</p></td><td><p>Correio Eletrônico e serviço de armazenamento e sincronização de arquivos em nuvem</p></td><td><p>Atos Normativos e Atos Concessivos Vigentes e Não Vigentes e Atos Normativos/Concessivos não Vigentes</p></td></tr><tr><td><p>5</p></td><td><p>TOCANTINS</p></td><td><p>27.05.2020</p></td><td><p>Correio Eletrônico</p></td><td><p>Atos Concessivos Vigentes - Concessões e Revogações</p></td></tr></table>
+| Item | UF | Recebimento | Registro e Depósito de: |  |
+| --- | --- | --- | --- | --- |
+|  |  | Data | Forma |  |
+| 1 | GOIÁS | 01.06.2020 | Correio Eletrônico e serviço de armazenamento e sincronização de arquivos em nuvem | Atos Concessivos Vigentes - Extensão |
+| 2 | PARAÍBA | 02.06.2020 | Correio Eletrônico | Atos Concessivos Vigentes - Alteração, Revogação e Extensão |
+| 3 | RIO GRANDE DO SUL | 28.05.2020 | Correio Eletrônico | Atos Concessivos Vigentes - Revogação e Extensão |
+| **4** | SANTA CATARINA | 02.06.2020 | Correio Eletrônico e serviço de armazenamento e sincronização de arquivos em nuvem | Atos Normativos e Atos Concessivos Vigentes e Não Vigentes e Atos Normativos/Concessivos não Vigentes |
+| 5 | TOCANTINS | 27.05.2020 | Correio Eletrônico | Atos Concessivos Vigentes - Concessões e Revogações |
 
 **Art. 2º** Esta resolução entra em vigor na data da sua publicação no Diário Oficial da União.
 

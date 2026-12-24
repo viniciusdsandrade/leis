@@ -23,7 +23,9 @@ O SECRETÁRIO NACIONAL DE INCLUSÃO SOCIAL E PRODUTIVA, no uso das atribuições
 
 **Art. 1º** Fica autorizado o parceiro mencionado abaixo a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (Plataforma +Brasil) no instrumento de ajuste firmado com a União, por intermédio do Ministério da Cidadania, com base em prévia análise técnica sobre a necessidade da medida e o montante financeiro envolvido:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenente</p></td>      <td rowspan="1" colspan="1"><p>Nº Plataforma +Brasil</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Valor acréscimo OBTV ao convenente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro de Assessoria Multiprofissional</p></td>      <td rowspan="1" colspan="1"><p>852621//2017</p></td>      <td rowspan="1" colspan="1"><p>47975.000458/2017-61</p></td>      <td rowspan="1" colspan="1"><p>R$ 108.883,20</p></td>     </tr>    </tbody>   </table>
+| Convenente | Nº Plataforma +Brasil | Processo | Valor acréscimo OBTV ao convenente |
+| --- | --- | --- | --- |
+| Centro de Assessoria Multiprofissional | 852621//2017 | 47975.000458/2017-61 | R$ 108.883,20 |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de sua publicação.
 

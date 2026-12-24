@@ -27,6 +27,9 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Fernando Rocha Miranda</p></td>      <td rowspan="1" colspan="1"><p>9,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>William Kantovisck Mozzer</p></td>      <td rowspan="1" colspan="1"><p>7,44</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Fernando Rocha Miranda | 9,70 |
+| 2º | William Kantovisck Mozzer | 7,44 |
 
 CARLA CERDOTE DA SILVA

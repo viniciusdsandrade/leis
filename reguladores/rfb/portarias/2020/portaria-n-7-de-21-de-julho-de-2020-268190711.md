@@ -31,4 +31,6 @@ MARIA ALICE BARROS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Atividade</p></td><td><p>Meta</p></td><td><p>Resultado</p></td></tr><tr><td><p>Gerir Direito Creditório de Contribuinte</p></td><td><p>1,00</p></td><td><p>1,40</p></td></tr></table>
+| Atividade | Meta | Resultado |
+| --- | --- | --- |
+| Gerir Direito Creditório de Contribuinte | 1,00 | 1,40 |

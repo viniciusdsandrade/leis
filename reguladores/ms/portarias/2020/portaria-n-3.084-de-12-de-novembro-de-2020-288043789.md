@@ -41,4 +41,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>OPÇÃO DE CUSTEIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE QUALIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO REPASSE A SER SUSPENSO (ANUAL R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>354100</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>PRAIA GRANDE</p></td>      <td rowspan="1" colspan="1"><p>7070713</p></td>      <td rowspan="1" colspan="1"><p>OPÇÃO VIII</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 774/GM/MS, DE 27 DE MARÇO DE 2018</p></td>      <td rowspan="1" colspan="1"><p>3.000.000,00</p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | MUNICÍPIO | CNES | OPÇÃO DE CUSTEIO | GESTÃO | PORTARIA DE QUALIFICAÇÃO | VALOR DO REPASSE A SER SUSPENSO (ANUAL R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 354100 | SP | PRAIA GRANDE | 7070713 | OPÇÃO VIII | MUNICIPAL | PORTARIA Nº 774/GM/MS, DE 27 DE MARÇO DE 2018 | 3.000.000,00 |

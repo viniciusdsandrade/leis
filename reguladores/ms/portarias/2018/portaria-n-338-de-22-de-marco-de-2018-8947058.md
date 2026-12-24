@@ -27,7 +27,9 @@ Considerando os pareceres favoráveis dos respectivos gestores locais do SUS, re
 
 **Art. 1º** Fica habilitado a unidade de saúde a seguir descrito, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 04 leitos, em regime de Hospital Dia, nos termos da Portaria de Consolidação n° 2/GM/MS, de 28 de setembro de 2017, das normas sobre as políticas nacionais de saúde do Sistema Único de Saúde, Capítulo V - das Disposições Finais - Anexo 1 do Anexo XXIV - da modalidade de assistência em regime de Hospital Dia:
 
-<table><tr></tr><tr><td><p><strong>UF</strong></p></td><td><p><strong>MUNICÍPIO</strong></p></td><td><p><strong>CNES</strong></p></td><td><p><strong>CNPJ</strong></p></td><td><p><strong>ENTIDADE</strong></p></td><td><p><strong>GESTÃO</strong></p></td></tr><tr><td><p>SP</p></td><td><p>Ribeirão Preto</p></td><td><p>3314766</p></td><td><p>55.983.670/0001-67</p></td><td><p>Hospital Electro Bonini Associação de Ensino de Ribeirão Preto - UNAERP</p></td><td><p>Municipal</p></td></tr></table>
+| **UF** | **MUNICÍPIO** | **CNES** | **CNPJ** | **ENTIDADE** | **GESTÃO** |
+| --- | --- | --- | --- | --- | --- |
+| SP | Ribeirão Preto | 3314766 | 55.983.670/0001-67 | Hospital Electro Bonini Associação de Ensino de Ribeirão Preto - UNAERP | Municipal |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará alteração no teto financeiro do estado e/ou município.
 

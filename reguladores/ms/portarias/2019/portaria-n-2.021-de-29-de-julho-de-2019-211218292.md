@@ -47,8 +47,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DA RECLASSIFICAÇÃO</p></td><td><p>Nº DE LEITOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>SÃO PAULO</p></td><td><p>HOSPITAL KATIA DE SOUZA RODRIGUES TAIPASSP</p></td><td><p>2082225</p></td><td><p>ESTADUAL</p></td><td><p>32.953</p></td><td><p>UTIN</p></td><td><p>26.97 - UTI I NEONATAL</p></td><td><p>26.10 - UNIDADE DE TERAPIA NEONATAL TIPO II - UTIN II</p></td><td><p>3</p></td><td><p>297.594,72</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ANTERIOR | CÓDIGO E DESCRIÇÃO DA RECLASSIFICAÇÃO | Nº DE LEITOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | SÃO PAULO | HOSPITAL KATIA DE SOUZA RODRIGUES TAIPASSP | 2082225 | ESTADUAL | 32.953 | UTIN | 26.97 - UTI I NEONATAL | 26.10 - UNIDADE DE TERAPIA NEONATAL TIPO II - UTIN II | 3 | 297.594,72 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>SÃO PAULO</p></td><td><p>HOSPITAL KATIA DE SOUZA RODRIGUES TAIPASSP</p></td><td><p>2082225</p></td><td><p>ESTADUAL</p></td><td><p>32.953</p></td><td><p>UTIN</p></td><td><p>26.10 - UNIDADE DE TERAPIA NEONATAL TIPO II - UTIN II</p></td><td><p>3</p></td><td><p>419.358,72</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | SÃO PAULO | HOSPITAL KATIA DE SOUZA RODRIGUES TAIPASSP | 2082225 | ESTADUAL | 32.953 | UTIN | 26.10 - UNIDADE DE TERAPIA NEONATAL TIPO II - UTIN II | 3 | 419.358,72 |

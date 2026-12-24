@@ -25,4 +25,7 @@ ANDERSON ROZENO BOZETTI BATISTA
 
 ## ANEXO I — CURSO/DISCIPLINA: ADMINISTRAÇÃO - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº. INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>PONTUAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CLASSIFICAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>JAQUELINE GUIMARÃES</p></td>      <td rowspan="1" colspan="1"><p>75,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>MARILENE APARECIDA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>62,19</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| **Nº. INSCRIÇÃO** | **NOME** | **PONTUAÇÃO** | **CLASSIFICAÇÃO** |
+| --- | --- | --- | --- |
+| 07 | JAQUELINE GUIMARÃES | 75,20 | 1º |
+| 05 | MARILENE APARECIDA PEREIRA | 62,19 | 2º |

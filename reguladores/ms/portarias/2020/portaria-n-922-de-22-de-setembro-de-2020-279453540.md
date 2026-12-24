@@ -41,7 +41,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 20 MG 08</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Mater Dei S.A Unidade Contorno</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 16.676.520/0005-82</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 7684878</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Avenida do Contorno, n° 9090, Bairro: Barro Preto, Belo Horizonte/MG, CEP: 30.110-064.</p></td></tr></table>
+Nº do SNT: 2 12 20 MG 08
+
+I - denominação: Hospital Mater Dei S.A Unidade Contorno
+
+II - CNPJ: 16.676.520/0005-82
+
+III - CNES: 7684878
+
+IV - endereço: Avenida do Contorno, n° 9090, Bairro: Barro Preto, Belo Horizonte/MG, CEP: 30.110-064.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,23 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 20 MG 14</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Ricardo Horta Miranda, ortopedista e traumatologista, CRM 25444 - MG;</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - membro: Roberto Zambelli de Almeida Pinto, ortopedista e traumatologista, CRM 39118 - MG;</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - membro: Luiz Claudio de Moura França, ortopedista e traumatologista, CRM 28780 - MG;</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - membro: Gustavo Rocha de Carvalho, ortopedista e traumatologista, CRM 59562 - MG;</p></td></tr><tr><td rowspan="1" colspan="1"><p>V - membro: Thiago Daniel Macedo Silva, ortopedista e traumatologista, CRM 55927 - MG;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VI - membro: Bruno Fares Dias, ortopedista e traumatologista, CRM 49903 - MG;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VII - membro: Gustavus Lemos Ribeiro Melo, ortopedista e traumatologista, CRM 42351 - MG;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VIII - membro: João Wagner Junqueira Pellucci, ortopedista e traumatologista, CRM 8750 - MG.</p></td></tr></table>
+Nº do SNT: 1 12 20 MG 14
+
+I - responsável técnico: Ricardo Horta Miranda, ortopedista e traumatologista, CRM 25444 - MG;
+
+II - membro: Roberto Zambelli de Almeida Pinto, ortopedista e traumatologista, CRM 39118 - MG;
+
+III - membro: Luiz Claudio de Moura França, ortopedista e traumatologista, CRM 28780 - MG;
+
+IV - membro: Gustavo Rocha de Carvalho, ortopedista e traumatologista, CRM 59562 - MG;
+
+V - membro: Thiago Daniel Macedo Silva, ortopedista e traumatologista, CRM 55927 - MG;
+
+VI - membro: Bruno Fares Dias, ortopedista e traumatologista, CRM 49903 - MG;
+
+VII - membro: Gustavus Lemos Ribeiro Melo, ortopedista e traumatologista, CRM 42351 - MG;
+
+VIII - membro: João Wagner Junqueira Pellucci, ortopedista e traumatologista, CRM 8750 - MG.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -57,7 +81,11 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 20 DF 06</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Breno Moreno de Gusmão, hematologista e hemoterapeuta, CRM 25194 - DF;</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - membro: Juliana Minuncio Nascimento, hematologista e hemoterapeuta, CRM 19870 - DF.</p></td></tr></table>
+Nº do SNT: 1 21 20 DF 06
+
+I - responsável técnico: Breno Moreno de Gusmão, hematologista e hemoterapeuta, CRM 25194 - DF;
+
+II - membro: Juliana Minuncio Nascimento, hematologista e hemoterapeuta, CRM 19870 - DF.
 
 **Art. 4º** As autorizações concedidas por meio desta Portaria - ao estabelecimento e equipes de saúde especializada - terão validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

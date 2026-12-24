@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51938/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51938/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51938"
-sha256_texto: "c8985eee5d371a60ad914be7dd3850020699361cb46976d5d4c6b6dc3b17d194"
+sha256_texto: "3d769844a0ed17ddb03b292598c9b39836ed19ec58e74c8e690116f944d7ccde"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TSA nº 2, de 23 de abril de 2014
@@ -43,4 +43,26 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  					<col>  					<tr>  						<td>  							<p>00.310.137/0001-42</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>00.990.693/0001-07</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>06.856.918/0001-13</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>06.856.942/0001-52</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>07.257.868/0001-10</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>11.595.949/0001-06</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>11.637.782/0001-90</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>23.505.183/0001-00</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>23.621.915/0001-10</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>41.272.931/0001-26</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>41.524.323/0001-61</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>63.528.871/0001-00</p>  						</td>  					</tr>  				</table>
+00.310.137/0001-42
+
+00.990.693/0001-07
+
+06.856.918/0001-13
+
+06.856.942/0001-52
+
+07.257.868/0001-10
+
+11.595.949/0001-06
+
+11.637.782/0001-90
+
+23.505.183/0001-00
+
+23.621.915/0001-10
+
+41.272.931/0001-26
+
+41.524.323/0001-61
+
+63.528.871/0001-00

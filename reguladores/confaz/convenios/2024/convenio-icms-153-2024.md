@@ -31,7 +31,16 @@ C O N V Ê N I O
 
 “**ANEXO ÚNICO**
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td> <p>80</p> </td> <td> <p>Pramipexol</p> </td> <td> <p>2934.20.90</p> </td> <td> <p>Pramipexol 1 mg - por comprimido</p> </td> <td rowspan="6"> <p>3003.90.89/</p> <p>3004.90.79</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Pramipexol 0,125 mg - por comprimido</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Pramipexol 0,25 mg - por comprimido</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> <p>Dicloridrato de Pramipexol</p> </td> <td> <p> </p> </td> <td> <p>Dicloridrato</p> <p>Pramipexol 1 mg - por comprimido</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Dicloridrato Pramipexol 0,125 mg - por comprimido</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Dicloridrato Pramipexol 0,25 mg - por comprimido</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td>80</td><td>Pramipexol</td><td>2934.20.90</td><td>Pramipexol 1 mg - por comprimido</td><td rowspan="6">3003.90.89/<br>3004.90.79</td></tr>
+<tr><td></td><td></td><td></td><td>Pramipexol 0,125 mg - por comprimido</td></tr>
+<tr><td></td><td></td><td></td><td>Pramipexol 0,25 mg - por comprimido</td></tr>
+<tr><td></td><td>Dicloridrato de Pramipexol</td><td></td><td>Dicloridrato<br>Pramipexol 1 mg - por comprimido</td></tr>
+<tr><td></td><td></td><td></td><td>Dicloridrato Pramipexol 0,125 mg - por comprimido</td></tr>
+<tr><td></td><td></td><td></td><td>Dicloridrato Pramipexol 0,25 mg - por comprimido</td></tr>
+</table>
 
 ”.
 

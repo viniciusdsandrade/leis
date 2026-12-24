@@ -23,7 +23,10 @@ O PRESIDENTE SUBSTITUTO DA AGÊNCIA NACIONAL DE TELECOMUNICAÇÕES, no uso das a
 
 **Art. 2º** Em razão da transformação, o quantitativo final de Cargos Comissionados Técnicos, códigos CCT-III e CCT-IV estarão distribuídos conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table><tr></tr><tr><td><p><strong>Código</strong></p></td><td><p><strong>Quantidade após a</strong></p><p><strong>Portaria nº 2148/2019</strong></p></td><td><p><strong>Quantidade proposta</strong></p></td></tr><tr><td><p>CCT-III</p></td><td><p>96</p></td><td><p>94</p></td></tr><tr><td><p>CCT-IV</p></td><td><p>279</p></td><td><p>280</p></td></tr></table>
+| **Código** | **Quantidade após a**<br>**Portaria nº 2148/2019** | **Quantidade proposta** |
+| --- | --- | --- |
+| CCT-III | 96 | 94 |
+| CCT-IV | 279 | 280 |
 
 **Art. 3º** Esta Portaria entrará em vigor na data da sua publicação.
 

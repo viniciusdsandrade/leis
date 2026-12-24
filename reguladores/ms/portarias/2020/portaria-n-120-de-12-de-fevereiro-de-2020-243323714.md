@@ -37,4 +37,13 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>LIMITE FINANCEIRO</p></td></tr><tr><td><p>280030</p></td><td><p>Aracaju</p></td><td><p>776.171,96</p></td></tr><tr><td><p>280210</p></td><td><p>Estância</p></td><td><p>146.468,09</p></td></tr><tr><td><p>280290</p></td><td><p>Itabaiana</p></td><td><p>300.120,92</p></td></tr><tr><td><p>280350</p></td><td><p>Lagarto</p></td><td><p>257.834,71</p></td></tr><tr><td><p>280480</p></td><td><p>Nossa Senhora do Socorro</p></td><td><p>204.505,25</p></td></tr><tr><td><p>280570</p></td><td><p>Propriá</p></td><td><p>95.003,89</p></td></tr><tr><td><p>280000</p></td><td><p>Secretaria de Estado da Saúde de Sergipe</p></td><td><p>944.895,18</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 2.725.000,00</p></td></tr></table>
+| IBGE | MUNICÍPIO | LIMITE FINANCEIRO |
+| --- | --- | --- |
+| 280030 | Aracaju | 776.171,96 |
+| 280210 | Estância | 146.468,09 |
+| 280290 | Itabaiana | 300.120,92 |
+| 280350 | Lagarto | 257.834,71 |
+| 280480 | Nossa Senhora do Socorro | 204.505,25 |
+| 280570 | Propriá | 95.003,89 |
+| 280000 | Secretaria de Estado da Saúde de Sergipe | 944.895,18 |
+| TOTAL | R$ 2.725.000,00 |  |

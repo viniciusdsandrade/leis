@@ -44,4 +44,4 @@ o Valor da agenda (t) consiste no valor total do conjunto de recebíveis decorre
 
 **Art. 6º** Esta Carta Circular entra em vigor na data de sua publicação.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>             João André Calvino Marques Pereira</p> 			</td> 		</tr> 	</tbody> </table>
+João André Calvino Marques Pereira

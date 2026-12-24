@@ -41,7 +41,15 @@ TRANSPLANTE DE MEDULA ÓSSEA AUTÓLOGO: 24.01
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 23 GO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Estadual Dr. Alberto Rassi HGG - Secretaria de Estado da Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 02.529.964/0007-42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2338734</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Anhanguera, nº 4.379, Bairro: Oeste, Goiânia/GO, CEP: 74.125-015.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 23 GO 01
+
+I - denominação: Hospital Estadual Dr. Alberto Rassi HGG - Secretaria de Estado da Saúde
+
+II - CNPJ: 02.529.964/0007-42
+
+III - CNES: 2338734
+
+IV - endereço: Avenida Anhanguera, nº 4.379, Bairro: Oeste, Goiânia/GO, CEP: 74.125-015.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de Medula Óssea Autólogo à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,19 @@ TRANSPLANTE DE MEDULA ÓSSEA AUTÓLOGO: 24.01
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 GO 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Leandro Cancellara de Oliveira Bariani, hematologista e hemoterapeuta, CRM 19236 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Adriano de Moraes Arantes, hematologista e hemoterapeuta, CRM 12367 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: César Bariani, hematologista e hemoterapeuta pediátrico, CRM 4253 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Frederico Saddi Teixeira, hematologista e hemoterapeuta, CRM 9045 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Emanuely Magalhaes Melo Borges Bariani, hematologista e hemoterapeuta, CRM 19232 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Paulo César Cancellara Bariani, hematologista e hemoterapeuta, CRM 20471 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 23 GO 02
+
+I - responsável técnico: Leandro Cancellara de Oliveira Bariani, hematologista e hemoterapeuta, CRM 19236 - GO;
+
+II - membro: Adriano de Moraes Arantes, hematologista e hemoterapeuta, CRM 12367 - GO;
+
+III - membro: César Bariani, hematologista e hemoterapeuta pediátrico, CRM 4253 - GO;
+
+IV - membro: Frederico Saddi Teixeira, hematologista e hemoterapeuta, CRM 9045 - GO;
+
+V - membro: Emanuely Magalhaes Melo Borges Bariani, hematologista e hemoterapeuta, CRM 19232 - GO;
+
+VI - membro: Paulo César Cancellara Bariani, hematologista e hemoterapeuta, CRM 20471 - GO.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

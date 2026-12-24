@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59184/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59184/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59184"
-sha256_texto: "e5d39f8673ad48e1d67735673ef249c87d18010fb2f66d732cd4deeda6beab39"
+sha256_texto: "7161e958e679b8a5f50db0854875c3de54ca9d71ea8243cb4b9c8feeeda48c33"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 68, de 5 de dezembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão do cadastro abaixo, em razão de a Pessoa Jurídica não ter sido localizada no endereço informado no CNPJ:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.873.877/0001-85</p>  		</td>  		<td>  			<p>SAIT  			INSTALAÇÕES TÉCNICAS LTDA</p>  		</td>  		<td>  			<p>10580.003315/2008-44</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 03.873.877/0001-85 | SAIT INSTALAÇÕES TÉCNICAS LTDA | 10580.003315/2008-44 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

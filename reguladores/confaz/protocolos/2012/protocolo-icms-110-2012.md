@@ -100,10 +100,14 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 155/12, efeitos a partir de 
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>CÓDIGO NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>9503.00</p> </td> <td> <p>Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo</p> </td> </tr></tbody></table>
+| CÓDIGO NCM/SH | DESCRIÇÃO |
+| --- | --- |
+| 9503.00 | Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo |
 
 Redação original, efeitos até 08.11.12.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Código NCM/SH</p> </td> <td> <p>Descrição</p> </td> <td> <p>MVA-ST</p> </td> </tr><tr><td> <p>9503.00</p> </td> <td> <p>Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo</p> </td> <td> <p>123,81</p> </td> </tr></tbody></table>
+| Código NCM/SH | Descrição | MVA-ST |
+| --- | --- | --- |
+| 9503.00 | Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo | 123,81 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72897/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72897/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72897"
-sha256_texto: "5f9d4d532750b033240438a39bf84973ba293c3a352c5172d6e703050a50fa86"
+sha256_texto: "05fd2e79f5fbbba508f64a21acf7efe13c4541b5f39e374d4ce647aedbb95b54"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 196, de 30 de março de 2016
@@ -41,4 +41,12 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ/CPF</p>  		</td>  		<td>  			<p>Contribuinte</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.437.900/0001-26</p>  		</td>  		<td>  			<p>MEDEIROS  			DE CAMPOS &amp; CIA. LTDA - ME</p>  		</td>  		<td>  			<p>15922.720108/2016-63</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>45.672.912/0001-48</p>  		</td>  		<td>  			<p>COMERCIAL  			DE BEBIDAS S R MORAES LTDA – ME</p>  		</td>  		<td>  			<p>15922.720109/2016-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>57.934.671/0001-47</p>  		</td>  		<td>  			<p>ALUMINIOS  			SANTANA LTDA - EPP</p>  		</td>  		<td>  			<p>13839.720917/2016-99</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>024.825.208-94</p>  		</td>  		<td>  			<p>MARCO  			ANTONIO CAMPARINI</p>  		</td>  		<td>  			<p>15922.720110/2016-32</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>053.189.338-31</p>  		</td>  		<td>  			<p>ADRIANO  			CAMPARINI</p>  		</td>  		<td>  			<p>15922.720111/2016-87</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>061.894.218-14</p>  		</td>  		<td>  			<p>VALDIR  			CAMILLO</p>  		</td>  		<td>  			<p>15922.720112/2016-21</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>610.158.068-72</p>  		</td>  		<td>  			<p>JOAO  			CARLOS APRILLANTI</p>  		</td>  		<td>  			<p>15922.720107/2016-19</p>  		</td>  	</tr>  </table>
+| CNPJ/CPF | Contribuinte | Processo |
+| --- | --- | --- |
+| 02.437.900/0001-26 | MEDEIROS DE CAMPOS &amp; CIA. LTDA - ME | 15922.720108/2016-63 |
+| 45.672.912/0001-48 | COMERCIAL DE BEBIDAS S R MORAES LTDA – ME | 15922.720109/2016-16 |
+| 57.934.671/0001-47 | ALUMINIOS SANTANA LTDA - EPP | 13839.720917/2016-99 |
+| 024.825.208-94 | MARCO ANTONIO CAMPARINI | 15922.720110/2016-32 |
+| 053.189.338-31 | ADRIANO CAMPARINI | 15922.720111/2016-87 |
+| 061.894.218-14 | VALDIR CAMILLO | 15922.720112/2016-21 |
+| 610.158.068-72 | JOAO CARLOS APRILLANTI | 15922.720107/2016-19 |

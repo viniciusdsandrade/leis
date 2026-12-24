@@ -31,7 +31,12 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emenda Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>53000</p></td><td><p>Ministério do Desenvolvimento Regional</p></td><td><p>30.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>30.000.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>30.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>30.000.000</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emenda Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 53000 | Ministério do Desenvolvimento Regional | 30.000.000 | 0 | 0 | 0 | 30.000.000 |
+| TOTAL |  | 30.000.000 | 0 | 0 | 0 | 30.000.000 |
 
 ## ANEXO II — ACRÉSCIMO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
@@ -39,4 +44,10 @@ R$ 1,00
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25000</p></td><td><p>Ministério da Economia</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>20.000.000</p></td><td><p>20.000.000</p></td></tr><tr><td><p>44000</p></td><td><p>Ministério do Meio Ambiente</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>10.000.000</p></td><td><p>10.000.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>30.000.000</p></td><td><p>30.000.000</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 25000 | Ministério da Economia | 0 | 0 | 0 | 20.000.000 | 20.000.000 |
+| 44000 | Ministério do Meio Ambiente | 0 | 0 | 0 | 10.000.000 | 10.000.000 |
+| TOTAL |  | 0 | 0 | 0 | 30.000.000 | 30.000.000 |

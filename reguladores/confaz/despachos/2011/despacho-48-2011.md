@@ -25,10 +25,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Fundação Instituto Nacional de Telecomunicações –FINATEL
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Itautec S/A – Grupo Itautec     </p>    </td>    <td>     <p>      54.526.082/0004-84     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  INA0162011, nome: SAC C&amp;A, versão: 7, código MD-5:  90258005434336195f839cbfb35b3721     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Itautec S/A – Grupo Itautec | 54.526.082/0004-84 | Laudo de Análise Funcional de PAF-ECF número INA0162011, nome: SAC C&amp;A, versão: 7, código MD-5: 90258005434336195f839cbfb35b3721 |
 
 2\. Fundação Visconde de Cairu – FVC
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Indados Tecnologia Ltda     </p>    </td>    <td>     <p>      04.426.696/0002-54     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  FVC0102011, nome: ECFmonitor, versão: 2.18.1, código MD-5:  c77fe5480a01663e534719faf28a5186     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Indados Tecnologia Ltda | 04.426.696/0002-54 | Laudo de Análise Funcional de PAF-ECF número FVC0102011, nome: ECFmonitor, versão: 2.18.1, código MD-5: c77fe5480a01663e534719faf28a5186 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

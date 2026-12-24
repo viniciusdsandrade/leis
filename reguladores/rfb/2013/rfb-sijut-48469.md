@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48469/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48469/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48469"
-sha256_texto: "eea534e44f91f09d0e3e1b9d3610d146f2e99481021d628aa267cb7bbe0d488f"
+sha256_texto: "f233c306115a84a0f2b50626ef361d0ccced155ddb57af2826826ba6b78957e9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 15, de 2 de dezembro de 2013
@@ -43,4 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME </p>    </td>   </tr>   <tr>    <td>    <p>01.421.083/0001-55 </p>    </td>    <td>    <p>MARIA ROSELI CRISOSTOMO FERNANDES - ME </p>    </td>   </tr>   <tr>    <td>    <p>09.501.123/0001-80 </p>    </td>    <td>    <p>PONTÃO SERVIÇOS LOCAÇÃO MÁQUINAS, EQUIP</p>    </td>   </tr>   <tr>    <td>    <p>41.629.676/0001-26 </p>    </td>    <td>    <p>BIK BAMBINI INDÚSTRIA DE ARTIGOS ESCOL </p>    </td>   </tr>   <tr>    <td>    <p>73.245.102/0001-40 </p>    </td>    <td>    <p>ANDRE DA NOBREGA BARROSO - ME </p>    </td>   </tr>  </table>
+| CNPJ | NOME |
+| --- | --- |
+| 01.421.083/0001-55 | MARIA ROSELI CRISOSTOMO FERNANDES - ME |
+| 09.501.123/0001-80 | PONTÃO SERVIÇOS LOCAÇÃO MÁQUINAS, EQUIP |
+| 41.629.676/0001-26 | BIK BAMBINI INDÚSTRIA DE ARTIGOS ESCOL |
+| 73.245.102/0001-40 | ANDRE DA NOBREGA BARROSO - ME |

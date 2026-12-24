@@ -57,4 +57,196 @@ DANIEL DE OLIVEIRA DUARTE FERREIRA
 
 ## ANEXO I — Composição do Bloco de Referência do Vale do Jequitinhonha/MG
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Água Boa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Águas Formosas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Almenara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Angelândia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Araçuaí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aricanduva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ataléia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bandeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Berilo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bertópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bocaiúva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Botumirim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cachoeira de Pajeú</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capelinha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caraí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carbonita</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos Chagas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Catuji</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Central de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chapada do Norte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comercinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coronel Murta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Couto de Magalhães de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Crisólita</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cristália</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diamantina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Felício dos Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Felisburgo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Francisco Badaró</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Frei Gaspar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fronteira dos Vales</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fruta de Leite</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grão Mogol</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itabirinha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itacambira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itaipé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itamarandiba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itaobim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itinga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jacinto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jenipapo de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jequitinhonha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Joaíma</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jordânia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Gonçalves de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Josenópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ladainha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leme do Prado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Machacalis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Malacacheta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mantena</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mata Verde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Medina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mendes Pimentel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Novas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Monte Formoso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nanuque</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nova Belém</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nova Módica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novo Cruzeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novo Oriente de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novorizonte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olhos d'Água</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ouro Verde de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Padre Carvalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Padre Paraíso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palmópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pavão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedra Azul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pescador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ponto dos Volantes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poté</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio do Prado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rubelita</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rubim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salinas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salto da Divisa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Cruz de Salinas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Helena de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Maria do Salto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santo Antônio do Jacinto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Félix de Minas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Gonçalo do Rio Preto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São João do Manteninha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São José do Divino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Senador Modestino Gonçalves</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serra dos Aimorés</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setubinha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taiobeiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Teófilo Otoni</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Turmalina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Umburatiba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Veredinha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Virgem da Lapa</p></td>     </tr>    </tbody>   </table>
+MUNICÍPIO
+
+Água Boa
+
+Águas Formosas
+
+Almenara
+
+Angelândia
+
+Araçuaí
+
+Aricanduva
+
+Ataléia
+
+Bandeira
+
+Berilo
+
+Bertópolis
+
+Bocaiúva
+
+Botumirim
+
+Cachoeira de Pajeú
+
+Capelinha
+
+Caraí
+
+Carbonita
+
+Carlos Chagas
+
+Catuji
+
+Central de Minas
+
+Chapada do Norte
+
+Comercinho
+
+Coronel Murta
+
+Couto de Magalhães de Minas
+
+Crisólita
+
+Cristália
+
+Diamantina
+
+Divisópolis
+
+Felício dos Santos
+
+Felisburgo
+
+Francisco Badaró
+
+Frei Gaspar
+
+Fronteira dos Vales
+
+Fruta de Leite
+
+Grão Mogol
+
+Itabirinha
+
+Itacambira
+
+Itaipé
+
+Itamarandiba
+
+Itaobim
+
+Itinga
+
+Jacinto
+
+Jenipapo de Minas
+
+Jequitinhonha
+
+Joaíma
+
+Jordânia
+
+José Gonçalves de Minas
+
+Josenópolis
+
+Ladainha
+
+Leme do Prado
+
+Machacalis
+
+Malacacheta
+
+Mantena
+
+Mata Verde
+
+Medina
+
+Mendes Pimentel
+
+Minas Novas
+
+Monte Formoso
+
+Nanuque
+
+Nova Belém
+
+Nova Módica
+
+Novo Cruzeiro
+
+Novo Oriente de Minas
+
+Novorizonte
+
+Olhos d'Água
+
+Ouro Verde de Minas
+
+Padre Carvalho
+
+Padre Paraíso
+
+Palmópolis
+
+Pavão
+
+Pedra Azul
+
+Pescador
+
+Ponto dos Volantes
+
+Poté
+
+Rio do Prado
+
+Rubelita
+
+Rubim
+
+Salinas
+
+Salto da Divisa
+
+Santa Cruz de Salinas
+
+Santa Helena de Minas
+
+Santa Maria do Salto
+
+Santo Antônio do Jacinto
+
+São Félix de Minas
+
+São Gonçalo do Rio Preto
+
+São João do Manteninha
+
+São José do Divino
+
+Senador Modestino Gonçalves
+
+Serra dos Aimorés
+
+Serro
+
+Setubinha
+
+Taiobeiras
+
+Teófilo Otoni
+
+Turmalina
+
+Umburatiba
+
+Veredinha
+
+Virgem da Lapa

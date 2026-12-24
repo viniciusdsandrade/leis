@@ -25,7 +25,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Serg
 
 **Art. 1º** O item 9 fica acrescido no campo referente ao Estado de Sergipe do Anexo Único do Ato COTEPE/ICMS nº 5, de 10 de janeiro de 2020, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: SERGIPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>04.033.958/0013-73</p></td>      <td rowspan="1" colspan="1"><p>27.176.539-9</p></td>      <td rowspan="1" colspan="1"><p>EXXONMOBIL EXPLORAÇÃO BRASIL LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SERGIPE</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>9</td><td>SE</td><td>04.033.958/0013-73</td><td>27.176.539-9</td><td>EXXONMOBIL EXPLORAÇÃO BRASIL LTDA</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

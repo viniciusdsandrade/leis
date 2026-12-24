@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44686/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44686/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44686"
-sha256_texto: "af634334a9e04babcdfff17171db036c16ebb8253e88234029a0131a273a68da"
+sha256_texto: "f48861902139d722086d000aba9fc316fb3dbbf2b7d2c9dc06715a92c74ef8c7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 26, de 6 de agosto de 2013
@@ -27,7 +27,11 @@ O Delegado da Receita Federal DO BRASIL em Novo Hamburgo/RS, no uso das atribui�
 
 **Art. 2º** O estabelecimento supra identificado está autorizado a engarrafar os produtos discriminados a seguir:
 
-<table>   <tr>    <td>    <p>PRODUTO </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE DO RECIPIENTE(ml)</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de Mesa Seco Bordô </p>    </td>    <td>    <p>VINHOS SBARDELOTTO </p>    </td>    <td>    <p>750, 1.450 e 4.600 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco de Mesa Seco Niágara </p>    </td>    <td>    <p>VINHOS SBARDELOTTO </p>    </td>    <td>    <p>750, 1.450 e 4.600 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de Mesa Suave </p>    </td>    <td>    <p>VINHOS SBARDELOTTO </p>    </td>    <td>    <p>750, 1.450 e 4.600 </p>    </td>   </tr>  </table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE(ml) |
+| --- | --- | --- |
+| Vinho Tinto de Mesa Seco Bordô | VINHOS SBARDELOTTO | 750, 1.450 e 4.600 |
+| Vinho Branco de Mesa Seco Niágara | VINHOS SBARDELOTTO | 750, 1.450 e 4.600 |
+| Vinho Tinto de Mesa Suave | VINHOS SBARDELOTTO | 750, 1.450 e 4.600 |
 
 **Art. 3º** O presente registro poderá ser cancelado a qualquer tempo em caso de desatendimento ou inobservância, pelo estabelecimento, dos requisitos que condicionaram sua concessão.
 

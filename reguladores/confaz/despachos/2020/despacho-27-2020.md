@@ -27,6 +27,8 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Instituto Nacional de Telecomunicações - FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Totvs Large Enterprise Tecnologia S.A</p> <p>Av. Braz Leme, 1000, Bloco B, Andar 2, Casa Verde</p> <p>São Paulo/SP</p> <p>CEP: 02.511-000</p> </td> <td> <p>82.373.077/0001-71</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0052020</p> <p>Nome: TOTVS Varejo Food Service PDV</p> <p>Versão: 02.27.00</p> <p>Código MD5: 18A88AF903A2CC2D8A1273A389229C4C</p> <p> Data do término da análise: 20/03/2020 </p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Totvs Large Enterprise Tecnologia S.A<br>Av. Braz Leme, 1000, Bloco B, Andar 2, Casa Verde<br>São Paulo/SP<br>CEP: 02.511-000 | 82.373.077/0001-71 | Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0052020<br>Nome: TOTVS Varejo Food Service PDV<br>Versão: 02.27.00<br>Código MD5: 18A88AF903A2CC2D8A1273A389229C4C<br>Data do término da análise: 20/03/2020 |
 
 BRUNO PESSANHA NEGRIS

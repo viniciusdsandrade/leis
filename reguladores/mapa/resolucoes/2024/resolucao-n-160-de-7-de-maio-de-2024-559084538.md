@@ -23,7 +23,10 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Acatar, por unanimidade na votação, os recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.023986/2023-04</p></td>      <td rowspan="1" colspan="1"><p>Josiane Andressa Marafon</p></td>      <td rowspan="1" colspan="1"><p>20220755707</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.026140/2023-18</p></td>      <td rowspan="1" colspan="1"><p>Marcelo Luis Jardinello</p></td>      <td rowspan="1" colspan="1"><p>20221506193</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.023986/2023-04 | Josiane Andressa Marafon | 20220755707 | Mais |
+| 2 | 21066.026140/2023-18 | Marcelo Luis Jardinello | 20221506193 | Tradicional |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

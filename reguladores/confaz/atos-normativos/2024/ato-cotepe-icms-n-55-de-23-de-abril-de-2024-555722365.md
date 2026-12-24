@@ -27,7 +27,18 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Esp�
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: ESPÍRITO SANTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>35.723.994/0001-59</p></td>      <td rowspan="1" colspan="1"><p>083.692.30-4</p></td>      <td rowspan="1" colspan="1"><p>SEACREST SPE CRICARÉ S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>35.723.994/0002-30</p></td>      <td rowspan="1" colspan="1"><p>083.782.80-0</p></td>      <td rowspan="1" colspan="1"><p>SEACREST SPE CRICARÉ S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>40.875.704/0001-22</p></td>      <td rowspan="1" colspan="1"><p>084.049.71-5</p></td>      <td rowspan="1" colspan="1"><p>SEACREST PETRÓLEO SPE NORTE CAPIXABA LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>40.875.704/0002-03</p></td>      <td rowspan="1" colspan="1"><p>084.185.48-1</p></td>      <td rowspan="1" colspan="1"><p>SEACREST PETRÓLEO SPE NORTE CAPIXABA LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>02.031.413/0014-83</p></td>      <td rowspan="1" colspan="1"><p>084.187.50-6</p></td>      <td rowspan="1" colspan="1"><p>PETRO RIO JAGUAR PETROLEO S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>02.031.413/0011-30</p></td>      <td rowspan="1" colspan="1"><p>084.187.51-4</p></td>      <td rowspan="1" colspan="1"><p>PETRO RIO JAGUAR PETROLEO S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>04.672.503/0007-50</p></td>      <td rowspan="1" colspan="1"><p>084.135.81-6</p></td>      <td rowspan="1" colspan="1"><p>BW ENERGY MAROMBA DO BRASIL LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: ESPÍRITO SANTO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>19</td><td>ES</td><td>35.723.994/0001-59</td><td>083.692.30-4</td><td>SEACREST SPE CRICARÉ S/A</td></tr>
+<tr><td>20</td><td>ES</td><td>35.723.994/0002-30</td><td>083.782.80-0</td><td>SEACREST SPE CRICARÉ S/A</td></tr>
+<tr><td>21</td><td>ES</td><td>40.875.704/0001-22</td><td>084.049.71-5</td><td>SEACREST PETRÓLEO SPE NORTE CAPIXABA LTDA</td></tr>
+<tr><td>22</td><td>ES</td><td>40.875.704/0002-03</td><td>084.185.48-1</td><td>SEACREST PETRÓLEO SPE NORTE CAPIXABA LTDA</td></tr>
+<tr><td>23</td><td>ES</td><td>02.031.413/0014-83</td><td>084.187.50-6</td><td>PETRO RIO JAGUAR PETROLEO S/A</td></tr>
+<tr><td>24</td><td>ES</td><td>02.031.413/0011-30</td><td>084.187.51-4</td><td>PETRO RIO JAGUAR PETROLEO S/A</td></tr>
+<tr><td>25</td><td>ES</td><td>04.672.503/0007-50</td><td>084.135.81-6</td><td>BW ENERGY MAROMBA DO BRASIL LTDA</td></tr>
+</table>
 
 ".
 

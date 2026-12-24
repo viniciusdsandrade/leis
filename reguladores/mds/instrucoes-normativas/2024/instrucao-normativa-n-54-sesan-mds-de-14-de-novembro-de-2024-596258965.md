@@ -75,7 +75,18 @@ Modelo da tecnologia social de acesso à água nº 28: barragem subterrânea com
 
 Tabela 1: Valor unitário de referência da tecnologia, por UF (considerando a alíquota máxima do ISSQN)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Valor Unitário Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alagoas</p></td>      <td rowspan="1" colspan="1"><p>22.145,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>22.508,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>23.112,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>23.743,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>23.956,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>23.340,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>21.647,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>25.205,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>23.842,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sergipe</p></td>      <td rowspan="1" colspan="1"><p>22.729,92</p></td>     </tr>    </tbody>   </table>
+| UF | Valor Unitário Total |
+| --- | --- |
+| Alagoas | 22.145,55 |
+| Bahia | 22.508,67 |
+| Ceará | 23.112,83 |
+| Maranhão | 23.743,67 |
+| Minas Gerais | 23.956,69 |
+| Paraíba | 23.340,43 |
+| Pernambuco | 21.647,00 |
+| Piauí | 25.205,06 |
+| Rio Grande do Norte | 23.842,39 |
+| Sergipe | 22.729,92 |
 
 6\. Os valores unitários de referência da tecnologia incluem recursos para adimplemento do Imposto Sobre Serviços (ISS) e, com vistas à garantia da exequibilidade nos diferentes municípios, preveem a exação fiscal mais onerosa possível - alíquota máxima de 5% e base de cálculo aferida sem deduções, sendo que a definição dos valores unitários efetivos a serem estabelecidos nos editais de chamada pública e nos contratos celebrados deve considerar a exação efetiva do ISS a qual cada entidade executora está submetida.
 

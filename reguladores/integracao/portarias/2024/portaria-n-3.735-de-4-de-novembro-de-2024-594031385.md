@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Anajás</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>158</p></td>      <td rowspan="1" colspan="1"><p>09/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038302/2024-83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>São Geraldo do Araguaia</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>028</p></td>      <td rowspan="1" colspan="1"><p>18/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038628/2024-19</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PA | Anajás | Estiagem - 1.4.1.1.0 | 158 | 09/10/2024 | 59051.038302/2024-83 |
+| PA | São Geraldo do Araguaia | Estiagem - 1.4.1.1.0 | 028 | 18/10/2024 | 59051.038628/2024-19 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

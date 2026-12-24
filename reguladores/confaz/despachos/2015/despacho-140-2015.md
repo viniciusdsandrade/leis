@@ -25,6 +25,8 @@ Em 27 de julho de 2015
 
 **Nº 140 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento da empresa fabricante - convertedora a seguir identificada para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>F J dos Reis &amp; Cia Ltda</p> </td> <td> <p>Rua Dr Agenor Guedes de Araújo, 99 –  Centro – Amargosa – Ba – CEP: 45300-000</p> </td> <td> <p>41.991.266/0001-20</p> </td> <td> <p>35.990.392</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| F J dos Reis &amp; Cia Ltda | Rua Dr Agenor Guedes de Araújo, 99 – Centro – Amargosa – Ba – CEP: 45300-000 | 41.991.266/0001-20 | 35.990.392 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

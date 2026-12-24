@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58231/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58231/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58231"
-sha256_texto: "652927951c9e95da2a2e84693447f5e70cf96940f1ed3749bcdc77b98b34f1f3"
+sha256_texto: "22e3a894bcbc1ac7f594306c2a5f3ef9c5464f5377154cac155410ac0ac6dece"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 160, de 7 de outubro de 2014
@@ -25,7 +25,9 @@ O AUDITOR-FISCAL DA DELEGACIA DA RECEITA FEDERAL DO BRASIL em Joaçaba-SC abaixo
 
 **Art. 1º.** A pessoa jurídica abaixo identificada fica excluída da sistemática de pagamento de impostos e contribuições de que tratam os artigos 12 e 13 da Lei Complementar nº 123/2006, denominada Simples Nacional, em virtude da constatação de que a empresa comercializou mercadorias objeto de contrabando ou descaminho, conforme disposto no artigo 29, inciso VII, da supracitada lei, observadas as alterações posteriores e de acordo com o disciplinamento constante da Resolução CGSN nº 94/2011.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica</p>  		</td>  		<td>  			<p>CNPJ  			N.º</p>  		</td>  		<td>  			<p>Data  			de início dos Efeitos da Exclusão</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MONALISA  			PRESENTES LTDA - ME</p>  		</td>  		<td>  			<p>00.575.292/0001-90</p>  		</td>  		<td>  			<p>01/10/2012</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica | CNPJ N.º | Data de início dos Efeitos da Exclusão |
+| --- | --- | --- |
+| MONALISA PRESENTES LTDA - ME | 00.575.292/0001-90 | 01/10/2012 |
 
 **Art. 2º.** Os efeitos da exclusão dar-se-ão a partir da data indicada acima, ficando impedida de realizar nova opção por esse regime pelos 3 (três) anos-calendário seguintes, conforme determina o artigo 29, §1º da Lei Complementar 123 de 14/12/2006, observadas as alterações posteriores e o disciplinamento constante no art. 75 da Resolução CGSN nº 94/2011.
 

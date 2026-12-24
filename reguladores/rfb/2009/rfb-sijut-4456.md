@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4456/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4456/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4456"
-sha256_texto: "f53653d9cdcf6b7862d2246bfadb061853dfe34db6d5ac8860598536097ecdd4"
+sha256_texto: "7d17787239d056e6d83b105abd3326595dc2a39b428b0aea16df5fd81fc5227a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 33, de 9 de novembro de 2009
@@ -29,6 +29,12 @@ A COORDENADORA DA COORDENAÇÃO DE TRIBUTOS SOBRE A RENDA, PATRIMÔNIO E OPERAÇ
 
 Código Moeda Cotação Compra R$ Cotação Venda R$ 220 Dólar dos Estados Unidos 1,74320 1,74400 978 Euro 2,56861 2,57031 425 Franco Suíço 1,70101 1,70213 470 Iene Japonês 0,019361 0,019372 540 Libra Esterlina 2,86493 2,86663
 
-<table>   <tr>    <td>    <p>Código</p>    </td>    <td>    <p>Moeda</p>    </td>    <td>    <p>Cotação    Compra R$</p>    </td>    <td>    <p>Cotação    Venda R$</p>    </td>   </tr>   <tr>    <td>    <p>220</p>    </td>    <td>    <p>Dólar dos    Estados Unidos</p>    </td>    <td>    <p>1,74320</p>    </td>    <td>    <p>1,74400</p>    </td>   </tr>   <tr>    <td>    <p>978</p>    </td>    <td>    <p>Euro</p>    </td>    <td>    <p>2,56861</p>    </td>    <td>    <p>2,57031</p>    </td>   </tr>   <tr>    <td>    <p>425</p>    </td>    <td>    <p>Franco Suíço</p>    </td>    <td>    <p>1,70101</p>    </td>    <td>    <p>1,70213</p>    </td>   </tr>   <tr>    <td>    <p>470</p>    </td>    <td>    <p>Iene Japonês</p>    </td>    <td>    <p>0,019361</p>    </td>    <td>    <p>0,019372</p>    </td>   </tr>   <tr>    <td>    <p>540</p>    </td>    <td>    <p>Libra    Esterlina</p>    </td>    <td>    <p>2,86493</p>    </td>    <td>    <p>2,86663</p>    </td>   </tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 1,74320 | 1,74400 |
+| 978 | Euro | 2,56861 | 2,57031 |
+| 425 | Franco Suíço | 1,70101 | 1,70213 |
+| 470 | Iene Japonês | 0,019361 | 0,019372 |
+| 540 | Libra Esterlina | 2,86493 | 2,86663 |
 
 CLÁUDIA LÚCIA PIMENTEL MARTINS DA SILVA

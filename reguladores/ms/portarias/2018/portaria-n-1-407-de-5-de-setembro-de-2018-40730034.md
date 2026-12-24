@@ -35,13 +35,17 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Fundação Universitária de Cardiologia - Instituto de Cardiologia do Distrito Federal (ICDF)</p></td><td><p>CNPJ: 92.898.550/0006-00</p><p>CNES: 3276678</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Fundação Universitária de Cardiologia - Instituto de Cardiologia do Distrito Federal (ICDF) | CNPJ: 92.898.550/0006-00<br>CNES: 3276678 |
 
 CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outros precursores hematopoéticos.
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Fundação Universitária de Cardiologia - Instituto de Cardiologia do Distrito Federal (ICDF)</p></td><td><p>CNPJ: 92.898.550/0006-00</p><p>CNES: 3276678</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Fundação Universitária de Cardiologia - Instituto de Cardiologia do Distrito Federal (ICDF) | CNPJ: 92.898.550/0006-00<br>CNES: 3276678 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de 1º de julho de 2018.
 

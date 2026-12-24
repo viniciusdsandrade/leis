@@ -75,7 +75,25 @@ CONTROLADORIA-GERAL DA UNIÃO
 
 TERMO DE RESPONSABILIDADE E CONFIDENCIALIDADE PARA USUÁRIOS DO SISTEMA MACROS
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Nome:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cargo:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Função:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CPF:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Matrícula:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Órgão de lotação:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Órgão de exercício:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E-mail institucional:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Endereço do local de trabalho:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Telefone de contato:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+Nome:
+
+Cargo:
+
+Função:
+
+CPF:
+
+Matrícula:
+
+Órgão de lotação:
+
+Órgão de exercício:
+
+E-mail institucional:
+
+Endereço do local de trabalho:
+
+Telefone de contato:
 
 Para fins de concessão de autorização para acesso ao Sistema Macros, o usuário acima identificado declara que:
 

@@ -53,7 +53,18 @@ b.4) caso seja constatado o esgotamento da parcela da cota a que se refere este 
 
 1\. A parcela da cota a que se refere o item "a.1" será distribuída conforme a tabela abaixo:
 
-<table><tr></tr><tr><td><p>EMPRESA</p></td><td><p>TOTAL US$</p></td></tr><tr><td><p>AUDI DO BRASIL INDUSTRIA E COMERCIO DE VEICULOS LTDA</p></td><td><p>12.986.480,31</p></td></tr><tr><td><p>BMW DO BRASIL LTDA</p></td><td><p>13.102.290,77</p></td></tr><tr><td><p>FCA FIAT CHRYSLER AUTOMOVEIS BRASIL LTDA</p></td><td><p>78.263.226,41</p></td></tr><tr><td><p>FORD MOTOR COMPANY BRASIL LTDA</p></td><td><p>68.281.992,40</p></td></tr><tr><td><p>GENERAL MOTORS DO BRASIL LTDA</p></td><td><p>87.404.295,54</p></td></tr><tr><td><p>HONDA AUTOMOVEIS DO BRASIL LTDA</p></td><td><p>42.077.633,34</p></td></tr><tr><td><p>MERCEDES-BENZ DO BRASIL LTDA</p></td><td><p>13.840.494,47</p></td></tr><tr><td><p>NISSAN DO BRASIL AUTOMOVEIS LTDA</p></td><td><p>69.415.576,36</p></td></tr><tr><td><p>VOLKSWAGEN DO BRASIL INDUSTRIA DE VEICULOS AUTOMOTORES LTDA</p></td><td><p>74.884.660,40</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>460.256.580,00</p></td></tr></table>
+| EMPRESA | TOTAL US$ |
+| --- | --- |
+| AUDI DO BRASIL INDUSTRIA E COMERCIO DE VEICULOS LTDA | 12.986.480,31 |
+| BMW DO BRASIL LTDA | 13.102.290,77 |
+| FCA FIAT CHRYSLER AUTOMOVEIS BRASIL LTDA | 78.263.226,41 |
+| FORD MOTOR COMPANY BRASIL LTDA | 68.281.992,40 |
+| GENERAL MOTORS DO BRASIL LTDA | 87.404.295,54 |
+| HONDA AUTOMOVEIS DO BRASIL LTDA | 42.077.633,34 |
+| MERCEDES-BENZ DO BRASIL LTDA | 13.840.494,47 |
+| NISSAN DO BRASIL AUTOMOVEIS LTDA | 69.415.576,36 |
+| VOLKSWAGEN DO BRASIL INDUSTRIA DE VEICULOS AUTOMOTORES LTDA | 74.884.660,40 |
+| TOTAL GERAL | 460.256.580,00 |
 
 2\. As empresas contempladas com a parcela da cota a que se refere o item "a.1" deverão informar ao DECEX, por meio de oficio ou correio eletrônico da Coordenação Geral de Importação (decex.cgim@mdic.gov.br), até o dia 30 de novembro de 2018, a intenção da utilização, total ou parcial (Valor US$), da cota individual a que se refere o item "1".
 

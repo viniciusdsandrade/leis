@@ -33,15 +33,91 @@ Considerando a publicação da Portaria Conjunta nº 16/SAS/SCTIE/MS, de 24 de m
 
 Forma de organização: 24 Enzimas
 
-<table><tr></tr><tr><td><p>Procedimento</p></td><td><p>06.04.24.007-4 - IDURSULFASE ALFA 2MG/ML SOLUÇÃO INJETÁVEL (FRASCO DE 3 ML)</p></td></tr><tr><td><p>Origem</p></td><td></td></tr><tr><td><p>Instrumento de registro</p></td><td><p>06-APAC (Proc.Principal)</p></td></tr><tr><td><p>Modalidade</p></td><td><p>01-Ambulatorial</p></td></tr><tr><td><p>Complexidade</p></td><td><p>AC- Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade máxima</p></td><td><p>34</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>18 Anos</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor ambulatorial SA</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor ambulatorial total</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar SP</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar SH</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar total</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CID principal</p></td><td><p>E76.1</p></td></tr><tr><td><p>CBO</p></td><td></td></tr><tr><td><p>Serviço/Classificação</p></td><td><p>125-Serviço de Farmácia/001- Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica</p></td></tr><tr><td><p>Atributo Complementar</p></td><td><p>009- Exige CNS, 014- Admite APAC de Continuidade, 022- Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento | 06.04.24.007-4 - IDURSULFASE ALFA 2MG/ML SOLUÇÃO INJETÁVEL (FRASCO DE 3 ML) |
+| --- | --- |
+| Origem |  |
+| Instrumento de registro | 06-APAC (Proc.Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 34 |
+| Sexo | Ambos |
+| Idade Mínima | 18 Anos |
+| Idade Máxima | 130 Anos |
+| Valor ambulatorial SA | R$ 0,00 |
+| Valor ambulatorial total | R$ 0,00 |
+| Valor hospitalar SP | R$ 0,00 |
+| Valor hospitalar SH | R$ 0,00 |
+| Valor hospitalar total | R$ 0,00 |
+| CID principal | E76.1 |
+| CBO |  |
+| Serviço/Classificação | 125-Serviço de Farmácia/001- Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica |
+| Atributo Complementar | 009- Exige CNS, 014- Admite APAC de Continuidade, 022- Exige registro na APAC de dados complementares |
 
 Forma de Organização: 54 - Outros medicamentos do sistema nervoso
 
-<table><tr></tr><tr><td><p>Procedimento</p></td><td><p>06.04.54.002-7 FUMARATO DE DIMETILA 120 MG (P0R COMPRIMIDO)</p></td></tr><tr><td><p>Origem</p></td><td></td></tr><tr><td><p>Instrumento de registro</p></td><td><p>06-APAC (Proc.Principal)</p></td></tr><tr><td><p>Modalidade</p></td><td><p>01-Ambulatorial</p></td></tr><tr><td><p>Complexidade</p></td><td><p>AC- Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade máxima</p></td><td><p>62</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>18 Anos</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor ambulatorial SA</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor ambulatorial total</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar SP</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar SH</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar total</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CID principal</p></td><td><p>G35</p></td></tr><tr><td><p>CBO</p></td><td><p></p></td></tr><tr><td><p>Serviço/Classificação</p></td><td><p>125-Serviço de Farmácia/001- Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica</p></td></tr><tr><td><p>Atributo Complementar</p></td><td><p>009- Exige CNS, 014- Admite APAC de Continuidade, 022- Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento | 06.04.54.002-7 FUMARATO DE DIMETILA 120 MG (P0R COMPRIMIDO) |
+| --- | --- |
+| Origem |  |
+| Instrumento de registro | 06-APAC (Proc.Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 62 |
+| Sexo | Ambos |
+| Idade Mínima | 18 Anos |
+| Idade Máxima | 130 Anos |
+| Valor ambulatorial SA | R$ 0,00 |
+| Valor ambulatorial total | R$ 0,00 |
+| Valor hospitalar SP | R$ 0,00 |
+| Valor hospitalar SH | R$ 0,00 |
+| Valor hospitalar total | R$ 0,00 |
+| CID principal | G35 |
+| CBO |  |
+| Serviço/Classificação | 125-Serviço de Farmácia/001- Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica |
+| Atributo Complementar | 009- Exige CNS, 014- Admite APAC de Continuidade, 022- Exige registro na APAC de dados complementares |
 
-<table><tr></tr><tr><td><p>Procedimento</p></td><td><p>06.04.54.003-5- FUMARATO DE DIMETILA 240 MG (P0R COMPRIMIDO)</p></td></tr><tr><td><p>Origem</p></td><td><p></p></td></tr><tr><td><p>Instrumento de registro</p></td><td><p>06-APAC (Proc.Principal)</p></td></tr><tr><td><p>Modalidade</p></td><td><p>01-Ambulatorial</p></td></tr><tr><td><p>Complexidade</p></td><td><p>AC- Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade máxima</p></td><td><p>62</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>18 Anos</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor ambulatorial SA</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor ambulatorial total</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar SP</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar SH</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar total</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CID principal</p></td><td><p>G35</p></td></tr><tr><td><p>CBO</p></td><td><p></p></td></tr><tr><td><p>Serviço/Classificação</p></td><td><p>125-Serviço de Farmácia/001- Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica</p></td></tr><tr><td><p>Atributo Complementar</p></td><td><p>009- Exige CNS, 014- Admite APAC de Continuidade, 022- Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento | 06.04.54.003-5- FUMARATO DE DIMETILA 240 MG (P0R COMPRIMIDO) |
+| --- | --- |
+| Origem |  |
+| Instrumento de registro | 06-APAC (Proc.Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 62 |
+| Sexo | Ambos |
+| Idade Mínima | 18 Anos |
+| Idade Máxima | 130 Anos |
+| Valor ambulatorial SA | R$ 0,00 |
+| Valor ambulatorial total | R$ 0,00 |
+| Valor hospitalar SP | R$ 0,00 |
+| Valor hospitalar SH | R$ 0,00 |
+| Valor hospitalar total | R$ 0,00 |
+| CID principal | G35 |
+| CBO |  |
+| Serviço/Classificação | 125-Serviço de Farmácia/001- Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica |
+| Atributo Complementar | 009- Exige CNS, 014- Admite APAC de Continuidade, 022- Exige registro na APAC de dados complementares |
 
-<table><tr></tr><tr><td><p>Procedimento</p></td><td><p>06.04.54.004-3 TERIFLUNOMIDA 14 MG (POR COMPRIMID31)</p></td></tr><tr><td><p>Origem</p></td><td></td></tr><tr><td><p>Instrumento de registro</p></td><td><p>06-APAC (Proc.Principal)</p></td></tr><tr><td><p>Modalidade</p></td><td><p>01-Ambulatorial</p></td></tr><tr><td><p>Complexidade</p></td><td><p>AC- Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade máxima</p></td><td><p>31</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>18 Anos</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor ambulatorial SA</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor ambulatorial total</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar SP</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar SH</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar total</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CID principal</p></td><td><p>G35</p></td></tr><tr><td><p>CBO</p></td><td></td></tr><tr><td><p>Serviço/Classificação</p></td><td><p>125-Serviço de Farmácia/001- Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica</p></td></tr><tr><td><p>Atributo Complementar</p></td><td><p>009- Exige CNS, 014- Admite APAC de Continuidade, 022- Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento | 06.04.54.004-3 TERIFLUNOMIDA 14 MG (POR COMPRIMID31) |
+| --- | --- |
+| Origem |  |
+| Instrumento de registro | 06-APAC (Proc.Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 31 |
+| Sexo | Ambos |
+| Idade Mínima | 18 Anos |
+| Idade Máxima | 130 Anos |
+| Valor ambulatorial SA | R$ 0,00 |
+| Valor ambulatorial total | R$ 0,00 |
+| Valor hospitalar SP | R$ 0,00 |
+| Valor hospitalar SH | R$ 0,00 |
+| Valor hospitalar total | R$ 0,00 |
+| CID principal | G35 |
+| CBO |  |
+| Serviço/Classificação | 125-Serviço de Farmácia/001- Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica |
+| Atributo Complementar | 009- Exige CNS, 014- Admite APAC de Continuidade, 022- Exige registro na APAC de dados complementares |
 
 **Art.2º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS, na competência novembro de 2018.
 

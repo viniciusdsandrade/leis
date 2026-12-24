@@ -23,6 +23,11 @@ Homologar o resultado do Processo Seletivo Simplificado destinado à contrataç�
 
 ## ANEXO I — CURSO/DISCIPLINA: GEOLOGIA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº. INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>PONTUAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CLASSIFICAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>AILTON DA SILVA BRITO</p></td>      <td rowspan="1" colspan="1"><p>88,34</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>RHANDER TAUFNER ALTOE</p></td>      <td rowspan="1" colspan="1"><p>74,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>DEISE MARLI DA SILVEIRA</p></td>      <td rowspan="1" colspan="1"><p>62,27</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>GRAZIELE ARANTES REIS</p></td>      <td rowspan="1" colspan="1"><p>52,20</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| **Nº. INSCRIÇÃO** | **NOME** | **PONTUAÇÃO** | **CLASSIFICAÇÃO** |
+| --- | --- | --- | --- |
+| 19 | AILTON DA SILVA BRITO | 88,34 | 1º |
+| 03 | RHANDER TAUFNER ALTOE | 74,00 | 2º |
+| 21 | DEISE MARLI DA SILVEIRA | 62,27 | 3º |
+| 14 | GRAZIELE ARANTES REIS | 52,20 | 4º |
 
 ANDERSON ROZENO BOZETTI BATISTA

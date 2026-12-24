@@ -43,13 +43,35 @@ Considerando a manifestação favorável da respectiva Secretaria Estadual de Sa
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 72 20 RJ 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Impar Serviços Hospitalares S.A./Hospital São Lucas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.884.855/0016-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 7474059</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Travessa Frederico Pamplona, nº 32, Bairro: Copacabana, Rio de Janeiro/RJ, CEP: 22.061-080.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 72 20 RJ 04
+
+I - denominação: Impar Serviços Hospitalares S.A./Hospital São Lucas
+
+II - CNPJ: 60.884.855/0016-30
+
+III - CNES: 7474059
+
+IV - endereço: Travessa Frederico Pamplona, nº 32, Bairro: Copacabana, Rio de Janeiro/RJ, CEP: 22.061-080.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de intestino delgado e multivisceral à equipe de saúde especializada a seguir identificada:
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 72 20 RJ 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Eduardo de Souza Martins Fernandes, cirurgião geral e cirurgião do aparelho digestivo, CRM 731242 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Felipe Pedreira Tavares de Mello, cirurgião geral, CRM 849162 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Claudia Cristina Tavares de Sousa, gastroenterologista e hepatologista, CRM 630942 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Ronaldo de Oliveira Andrade, cirurgião geral, CRM 908525 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Giltamar da Costa Marques, anestesiologista, CRM 559830 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V I- membro: Bruno Vilanova, anestesiologista, CRM 821187 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Leandro Moreira Savattone Pimentel, cirurgião geral, CRM 892831 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 72 20 RJ 04
+
+I - responsável técnico: Eduardo de Souza Martins Fernandes, cirurgião geral e cirurgião do aparelho digestivo, CRM 731242 - RJ;
+
+II - membro: Felipe Pedreira Tavares de Mello, cirurgião geral, CRM 849162 - RJ;
+
+III - membro: Claudia Cristina Tavares de Sousa, gastroenterologista e hepatologista, CRM 630942 - RJ;
+
+IV - membro: Ronaldo de Oliveira Andrade, cirurgião geral, CRM 908525 - RJ;
+
+V - membro: Giltamar da Costa Marques, anestesiologista, CRM 559830 - RJ;
+
+V I- membro: Bruno Vilanova, anestesiologista, CRM 821187 - RJ;
+
+VII - membro: Leandro Moreira Savattone Pimentel, cirurgião geral, CRM 892831 - RJ.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de 180 (cento e oitenta) dias, em conformidade com o estabelecido no § 5º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

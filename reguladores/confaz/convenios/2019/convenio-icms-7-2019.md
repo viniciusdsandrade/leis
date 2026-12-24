@@ -107,4 +107,20 @@ Redação anterior acrescida pelo Conv. ICMS 28/25, efeitos de 22.04.25 a 13.10.
 
 ANEXO ÚNICO – Refino de Petróleo e Gás Natural (Refinarias)
 
-<table><tbody><tr><td colspan="2"> <p>REFINARIAS</p> </td> <td> <p>Limites máximos de Crédito Presumido</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>RLAM - BA</p> </td> <td> <p>11,17%</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>LUBNOR - CE</p> </td> <td> <p>8,92%</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>REGAP - MG</p> </td> <td> <p>12,84%</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>RNEST - PE</p> </td> <td> <p>13,43%</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>REPAR - PR</p> </td> <td> <p>8,17%</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>REDUC - RJ</p> </td> <td> <p>10,50%</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>RPCC - RN</p> </td> <td> <p>19,33%</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>REFAP - RS</p> </td> <td> <p>9,03%</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>RPBC - SP</p> </td> <td> <p>17,05%</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>REPLAN - SP</p> </td> <td> <p>12,64%</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>REVAP - SP</p> </td> <td> <p>7,30%</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>RECAP - SP</p> </td> <td> <p>14,28%</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 13 ao Anexo Único pelo Conv. ICMS 174/19, efeitos a partir de 14.10.19.</p> </td> </tr><tr><td>13</td> <td>REMAN - AM</td> <td>5,00%</td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">REFINARIAS</td><td>Limites máximos de Crédito Presumido</td></tr>
+<tr><td>1</td><td>RLAM - BA</td><td>11,17%</td></tr>
+<tr><td>2</td><td>LUBNOR - CE</td><td>8,92%</td></tr>
+<tr><td>3</td><td>REGAP - MG</td><td>12,84%</td></tr>
+<tr><td>4</td><td>RNEST - PE</td><td>13,43%</td></tr>
+<tr><td>5</td><td>REPAR - PR</td><td>8,17%</td></tr>
+<tr><td>6</td><td>REDUC - RJ</td><td>10,50%</td></tr>
+<tr><td>7</td><td>RPCC - RN</td><td>19,33%</td></tr>
+<tr><td>8</td><td>REFAP - RS</td><td>9,03%</td></tr>
+<tr><td>9</td><td>RPBC - SP</td><td>17,05%</td></tr>
+<tr><td>10</td><td>REPLAN - SP</td><td>12,64%</td></tr>
+<tr><td>11</td><td>REVAP - SP</td><td>7,30%</td></tr>
+<tr><td>12</td><td>RECAP - SP</td><td>14,28%</td></tr>
+<tr><td colspan="3">Acrescido o item 13 ao Anexo Único pelo Conv. ICMS 174/19, efeitos a partir de 14.10.19.</td></tr>
+<tr><td>13</td><td>REMAN - AM</td><td>5,00%</td></tr>
+</table>

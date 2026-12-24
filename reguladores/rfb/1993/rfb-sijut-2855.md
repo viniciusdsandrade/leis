@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2855/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2855/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2855"
-sha256_texto: "c11909d1f9d74994dbf814e11d9d1b270665ba57b1ae3aa8761f503a3953541f"
+sha256_texto: "b6435ca34e82781fad562a5a205cb2b128fe67d85cd4f2efd1e46d8b1db8d3ef"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 148, de 30 de setembro de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 4, 5, 6, 7 e 8 de o
 
 DIA CR$ 04/10/93 77,03 05/10/93 78,18 06/10/93 79,34 07/10/93 80,52 08/10/93 81,72
 
-<table>      <tbody>        <tr>          <td>            <div>                                DIA                     CR$                 04/10/93                  77,03                 05/10/93                  78,18                 06/10/93                  79,34                 07/10/93                  80,52                 08/10/93                  81,72            </div>          </td>        </tr>      </tbody>    </table>
+DIA CR$ 04/10/93 77,03 05/10/93 78,18 06/10/93 79,34 07/10/93 80,52 08/10/93 81,72
 
 OSIRIS DE AZEVEDO LOPES FILHO

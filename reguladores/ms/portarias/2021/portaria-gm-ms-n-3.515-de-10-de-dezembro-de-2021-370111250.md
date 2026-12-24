@@ -51,4 +51,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE CAMAS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>330420</p></td>      <td rowspan="1" colspan="1"><p>RESENDE</p></td>      <td rowspan="1" colspan="1"><p>ASSOCIAÇÃO DE PROTEÇÃO À MATERNIDADE E À INFÂNCIA DE RESENDE</p></td>      <td rowspan="1" colspan="1"><p>2288907</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>14.15 - CASA DA GESTANTE, BEBÊ E PUÉRPERA</p></td>      <td rowspan="1" colspan="1"><p>R$ 720.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº DE CAMAS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330420 | RESENDE | ASSOCIAÇÃO DE PROTEÇÃO À MATERNIDADE E À INFÂNCIA DE RESENDE | 2288907 | MUNICIPAL | 20 | 14.15 - CASA DA GESTANTE, BEBÊ E PUÉRPERA | R$ 720.000,00 |

@@ -35,4 +35,9 @@ Unidade de Avaliação: Conselho Administrativo de Defesa Econômica - Cade
 
 Ano Base: 2018/2019
 
-<table><tr></tr><tr><td><p>Indicador</p></td><td><p>Meta</p></td><td><p>Percentual (%)</p></td><td><p>Resultado</p></td></tr><tr><td><p>Prazo Médio de Ato de Concentração Sumário no Cade</p></td><td><p>&lt; 30</p></td><td><p>50</p></td><td><p>12,7</p></td></tr><tr><td><p>Número de Edições da Revista de Defesa da Concorrência</p></td><td><p>2</p></td><td><p>10</p></td><td><p>2</p></td></tr><tr><td><p>Número de horas em evento de capacitação</p></td><td><p>10.000</p></td><td><p>30</p></td><td><p>13.714,10</p></td></tr><tr><td><p>Novos serviços eletrônicos disponibilizados</p></td><td><p>3</p></td><td><p>10</p></td><td><p>3</p></td></tr></table>
+| Indicador | Meta | Percentual (%) | Resultado |
+| --- | --- | --- | --- |
+| Prazo Médio de Ato de Concentração Sumário no Cade | &lt; 30 | 50 | 12,7 |
+| Número de Edições da Revista de Defesa da Concorrência | 2 | 10 | 2 |
+| Número de horas em evento de capacitação | 10.000 | 30 | 13.714,10 |
+| Novos serviços eletrônicos disponibilizados | 3 | 10 | 3 |

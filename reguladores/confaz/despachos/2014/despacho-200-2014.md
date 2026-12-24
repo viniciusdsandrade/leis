@@ -25,6 +25,8 @@ baixado_em: 2026-11-28
 
 Nº 200 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p><strong>DENOMINAÇÃO</strong></p> </td> <td> <p><strong>CNPJ</strong></p> </td> <td> <p><strong>ENDEREÇO</strong></p> </td> </tr><tr><td> <p> </p> <p>PAULO DOS SANTOS MENDES 10344881806</p> </td> <td> <p>13.355.558/0001-31</p> </td> <td> <p>RUA GAUREI, 360 CONJ 133  VILA BERTIOGA</p> <p>SÃO PAULO/SP </p> <p>CEP: 03187-060</p>   </td> </tr></tbody></table>
+| **DENOMINAÇÃO** | **CNPJ** | **ENDEREÇO** |
+| --- | --- | --- |
+| PAULO DOS SANTOS MENDES 10344881806 | 13.355.558/0001-31 | RUA GAUREI, 360 CONJ 133 VILA BERTIOGA<br>SÃO PAULO/SP<br>CEP: 03187-060 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

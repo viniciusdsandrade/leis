@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>150140</p></td><td><p>PA</p></td><td><p>BELÉM</p></td><td><p>9617868</p></td><td><p>MUNICIPAL</p></td><td><p>84114</p></td><td><p>VIII</p></td><td><p>SIM</p></td><td><p>82.43 - UPA 24H NOVA OPCAO VIII</p></td><td><p>3.900.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 150140 | PA | BELÉM | 9617868 | MUNICIPAL | 84114 | VIII | SIM | 82.43 - UPA 24H NOVA OPCAO VIII | 3.900.000,00 |

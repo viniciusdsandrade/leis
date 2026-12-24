@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65431/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65431/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65431"
-sha256_texto: "0994118fe801e05aae6b64c94199a2f010e7a313c3ea4a113a0591c91947ee31"
+sha256_texto: "547955aa307d33da5c4cc393992c2ac9f993d9d08c338c80b1185960a4f03bf8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 3, de 19 de junho de 2015
@@ -27,7 +27,9 @@ A Inspetora-Chefe da Inspetoria da Receita Federal do Brasil em Curitiba/PR, nos
 
 **Artigo 2º.** Declarar ineficazes, em termos tributários, os documentos emitidos pela pessoa jurídica a partir da data informada.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>INTERESSADO</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DA INAPTIDÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DRAGONZ  			IMPORTACAO E EXPORTACAO LTDA ME</p>  		</td>  		<td>  			<p>05.248.764/0001-14</p>  		</td>  		<td>  			<p>10980.723868/2012-91</p>  		</td>  		<td>  			<p>01/01/2011</p>  		</td>  	</tr>  </table>
+| INTERESSADO | CNPJ | PROCESSO | DATA DA INAPTIDÃO |
+| --- | --- | --- | --- |
+| DRAGONZ IMPORTACAO E EXPORTACAO LTDA ME | 05.248.764/0001-14 | 10980.723868/2012-91 | 01/01/2011 |
 
 CLÁUDIA REGINA LEÃO DO N. THOMAZ
 

@@ -29,7 +29,9 @@ Considerando a documentação apresentada pelo Gestor Local do Sistema Único de
 
 **Art. 1º** Fica habilitado, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, em Regime de Hospital Dia, o Hospital Municipal de Cuiabá e PS Dr Leony Palma Carvalho, conforme descrito a seguir.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>CUIABÁ</p></td>      <td rowspan="1" colspan="1"><p>9209352</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MUNICIPAL DE CUIABA E PS DR LEONY PALMA CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>205642</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | Nº LEITOS | PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- |
+| MT | CUIABÁ | 9209352 | HOSPITAL MUNICIPAL DE CUIABA E PS DR LEONY PALMA CARVALHO | MUNICIPAL | 12 | 205642 |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará impacto financeiro ao estado e/ou município, conforme dispõe o inciso V do art. 7º, do Anexo 1 do Anexo XXIV, da Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017.
 

@@ -45,4 +45,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO</p></td><td><p>CRU</p></td><td><p>GESTÃO</p></td><td><p>FUNDO DE REPASSE</p></td><td><p>PORTARIA DE HABILITAÇÃO EM CUSTEIO</p></td><td><p>PORTARIA DE QUALIFICAÇÃO</p></td><td><p>VALOR DO REPASSE A SER RESTABELECIDO ANUAL (R$)</p></td><td><p>PORTARIA DE SUSPENSÃO</p></td><td><p>PARCELA PARA RESTABELECIMENTO</p></td></tr><tr><td><p>171200</p></td><td><p>TO</p></td><td><p>LAJEADO</p></td><td><p>7008953</p></td><td><p>USB</p></td><td><p>PALMAS</p></td><td><p>SMS</p></td><td><p>MUNICIPAL</p></td><td><p>PORTARIA Nº 255/GM/MS, DE 10 DE FEVEREIRO DE 2012</p></td><td><p>PORTARIA Nº 3.090/GM/MS, DE 27 DE DEZEMBRO DE 2012</p></td><td><p>341.936,40</p></td><td><p>PORTARIA Nº 1.402 GM/MS, DE 18 DE JUNHO DE 2019</p></td><td><p>05/2020</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO | CRU | GESTÃO | FUNDO DE REPASSE | PORTARIA DE HABILITAÇÃO EM CUSTEIO | PORTARIA DE QUALIFICAÇÃO | VALOR DO REPASSE A SER RESTABELECIDO ANUAL (R$) | PORTARIA DE SUSPENSÃO | PARCELA PARA RESTABELECIMENTO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 171200 | TO | LAJEADO | 7008953 | USB | PALMAS | SMS | MUNICIPAL | PORTARIA Nº 255/GM/MS, DE 10 DE FEVEREIRO DE 2012 | PORTARIA Nº 3.090/GM/MS, DE 27 DE DEZEMBRO DE 2012 | 341.936,40 | PORTARIA Nº 1.402 GM/MS, DE 18 DE JUNHO DE 2019 | 05/2020 |

@@ -63,4 +63,9 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>CARINHANHA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE CARINHANHA</p></td><td><p>36000219842201800</p></td><td><p>81785125</p></td><td><p>2.000.000,00</p></td><td><p>2.000.000,00</p></td><td><p>10122201545250001</p></td></tr><tr><td><p>BA</p></td><td><p>RAFAEL JAMBEIRO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE RAFAEL JAMBEIRO</p></td><td><p>36000224876201800</p></td><td><p>81785125</p></td><td><p>1.000.000,00</p></td><td><p>1.000.000,00</p></td><td><p>10122201545250001</p></td></tr><tr><td><p>BA</p></td><td><p>WENCESLAU GUIMARAES</p></td><td><p>FUNDO MUNICIPAL DE SAUDE FMS</p></td><td><p>36000219804201800</p></td><td><p>81785125</p></td><td><p>1.000.000,00</p></td><td><p>1.000.000,00</p></td><td><p>10122201545250001</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>4.000.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | CARINHANHA | FUNDO MUNICIPAL DE SAUDE DE CARINHANHA | 36000219842201800 | 81785125 | 2.000.000,00 | 2.000.000,00 | 10122201545250001 |
+| BA | RAFAEL JAMBEIRO | FUNDO MUNICIPAL DE SAUDE DE RAFAEL JAMBEIRO | 36000224876201800 | 81785125 | 1.000.000,00 | 1.000.000,00 | 10122201545250001 |
+| BA | WENCESLAU GUIMARAES | FUNDO MUNICIPAL DE SAUDE FMS | 36000219804201800 | 81785125 | 1.000.000,00 | 1.000.000,00 | 10122201545250001 |
+| TOTAL | 3 PROPOSTAS |  | 4.000.000,00 |  |  |  |  |

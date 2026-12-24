@@ -33,7 +33,13 @@ NÍVEL A: 24.26
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>I - denominação: Real Hospital Português de Beneficência em Pernambuco</p></td></tr><tr><td><p>II - CNPJ: 10.892.164/0001-24</p></td></tr><tr><td><p>III - CNES: 0001120</p></td></tr><tr><td><p>IV - endereço: Av. Governador Agamenon Guimarães, n° 4.760, Bairro: Paissandu, Recife/PE, CEP: 52.010-902.</p></td></tr></table>
+I - denominação: Real Hospital Português de Beneficência em Pernambuco
+
+II - CNPJ: 10.892.164/0001-24
+
+III - CNES: 0001120
+
+IV - endereço: Av. Governador Agamenon Guimarães, n° 4.760, Bairro: Paissandu, Recife/PE, CEP: 52.010-902.
 
 **Art. 2º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -41,7 +47,13 @@ NÍVEL C: 24.28
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital de Messejana Dr. Carlos Alberto Studart Gomes</p></td></tr><tr><td><p>II - CNPJ: 07.954.571/0022-39</p></td></tr><tr><td><p>III - CNES: 2479214</p></td></tr><tr><td><p>IV - endereço: Av. Frei Cirilo, n° 3.480, Bairro: Cajazeiras, Fortaleza/CE, CEP: 60.160-160.</p></td></tr></table>
+I - denominação: Hospital de Messejana Dr. Carlos Alberto Studart Gomes
+
+II - CNPJ: 07.954.571/0022-39
+
+III - CNES: 2479214
+
+IV - endereço: Av. Frei Cirilo, n° 3.480, Bairro: Cajazeiras, Fortaleza/CE, CEP: 60.160-160.
 
 **Art. 3º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, em conformidade com o art. 228 e § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

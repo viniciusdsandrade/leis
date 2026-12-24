@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68890/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68890/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68890"
-sha256_texto: "2867a032386800fec81fa9cfc6810295f855f5221607b46945db1e81e60a25e9"
+sha256_texto: "f979fefa6c9b0355eae0555d096aabbd18e8649d72b7f829babfeb6340977e75"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 19, de 26 de outubro de 2015
@@ -45,4 +45,5 @@ Relação dos CNPJ das pessoas jurídicas excluídas:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>02.436.214/0001-30</p>  		</td>  		<td>  			<p>78.555.695/0001-65</p>  		</td>  		<td>  			<p>82.006.875/0001-65</p>  		</td>  	</tr>  </table>
+| 02.436.214/0001-30 | 78.555.695/0001-65 | 82.006.875/0001-65 |
+| --- | --- | --- |

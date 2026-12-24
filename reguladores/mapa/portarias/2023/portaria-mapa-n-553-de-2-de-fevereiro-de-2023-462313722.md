@@ -159,7 +159,13 @@ GMC (Dec. CMC N° 20/02, Art. 6°) - Montevidéu, 09/VI/22.
 
 Nº de certificado:................................................(Repetir o número em todas as páginas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>País Exportador:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da Autoridade Veterinária:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado Parte importador:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número da Autorização de Importação:*</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+País Exportador:
+
+Nome da Autoridade Veterinária:
+
+Estado Parte importador:
+
+Número da Autorização de Importação:\*
 
 \* caso corresponda
 
@@ -167,29 +173,60 @@ I. Identificação
 
 ( ) AVES DE UM DIA ( ) OVOS PARA INCUBAR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Espécie</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Raça</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aptidão</p></td>      <td rowspan="1" colspan="1"><p>( ) Corte</p></td>      <td rowspan="1" colspan="1"><p>( ) Postura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Geração</p></td>      <td rowspan="1" colspan="1"><p>( ) Linhas puras</p></td>      <td rowspan="1" colspan="1"><p>( ) Bisavós</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>( ) Avós</p></td>      <td rowspan="1" colspan="1"><p>( ) Matrizes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>( ) Comercial</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade*</p></td>      <td rowspan="1" colspan="1"><p>Macho linha macho</p></td>      <td rowspan="1" colspan="1"><p>Nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fêmea linha macho</p></td>      <td rowspan="1" colspan="1"><p>Nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Macho linha Fêmea</p></td>      <td rowspan="1" colspan="1"><p>Nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fêmea linha Fêmea</p></td>      <td rowspan="1" colspan="1"><p>Nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Comercial postura</p></td>      <td rowspan="1" colspan="1"><p>Nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Comercial corte</p></td>      <td rowspan="1" colspan="1"><p>Nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade total</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Espécie</td><td colspan="2"></td></tr>
+<tr><td>Raça</td><td colspan="2"></td></tr>
+<tr><td>Aptidão</td><td>( ) Corte</td><td>( ) Postura</td></tr>
+<tr><td>Geração</td><td>( ) Linhas puras</td><td>( ) Bisavós</td></tr>
+<tr><td></td><td>( ) Avós</td><td>( ) Matrizes</td></tr>
+<tr><td></td><td>( ) Comercial</td><td></td></tr>
+<tr><td>Quantidade*</td><td>Macho linha macho</td><td>Nº:</td></tr>
+<tr><td></td><td>Fêmea linha macho</td><td>Nº:</td></tr>
+<tr><td></td><td>Macho linha Fêmea</td><td>Nº:</td></tr>
+<tr><td></td><td>Fêmea linha Fêmea</td><td>Nº:</td></tr>
+<tr><td></td><td>Comercial postura</td><td>Nº:</td></tr>
+<tr><td></td><td>Comercial corte</td><td>Nº:</td></tr>
+<tr><td>Quantidade total</td><td colspan="2"></td></tr>
+</table>
 
 \*tachar o que não corresponde
 
 II. Origem
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Exportador:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome do Exportador:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação da(s) granja(s) de origem:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação da (s) planta (s) incubadora (s):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação do centro de recepção e distribuição de ovos:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Endereço:
+
+Identificação da(s) granja(s) de origem:
+
+Endereço:
+
+Identificação da (s) planta (s) incubadora (s):
+
+Endereço:
+
+Identificação do centro de recepção e distribuição de ovos:
+
+Endereço:
 
 (tachar o que não corresponde)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Meio de transporte:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Meio de transporte:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Local de Egresso:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Local de Egresso:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>País de trânsito (caso corresponda):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+País de trânsito (caso corresponda):
 
 III. Destino
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Importador:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome do Importador:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação do estabelecimento de destino:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Endereço:
+
+Identificação do estabelecimento de destino:
+
+Endereço:
 
 IV. Informação Zoossanitária
 
@@ -221,7 +258,8 @@ O veterinário oficial abaixo assinado certifica que:
 
 (tachar quando não corresponder) e
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Prova</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Prova | Data |
+| --- | --- |
 
 3.3. no momento da toma de amostras o (s) plantel (eis) estava (m) livre (s) de qualquer evidência da doença; e
 
@@ -233,7 +271,8 @@ O veterinário oficial abaixo assinado certifica que:
 
 4.2. o (s) plantel (eis) de origem deve (m) ser submetido (s), no mínimo a cada seis (6) meses para aqueles planteis com monitoramentos regulares, ou ao início da coleta dos ovos motivo da exportação, a uma prova de RT-PCR em tempo real, com resultado negativo, em uma amostra de trinta e quatro (34) aves, ou a outro protocolo equivalente de diagnóstico para descartar a infecção, e esse protocolo foi avaliado satisfatoriamente pelo estado parte importador (Nota: A certificação destes pontos deverá se adequar segundo o protocolo acordado); e
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Prova</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Prova | Data |
+| --- | --- |
 
 4.3. no momento da toma de amostras o (s) plantel (eis) estava (m) livre (s) de qualquer evidência da doença; e
 
@@ -267,7 +306,8 @@ O veterinário oficial abaixo assinado certifica que:
 
 (tachar se não corresponde).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Princípio ativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Produto | Princípio ativo |
+| --- | --- |
 
 11\. Os ovos para incubar de aves domésticas e aves domésticas de um dia foram acondicionados em envases/caixas limpas de primeiro uso ou desinfetados com produtos aprovados pela autoridade competente do país exportador, contendo a identificação do (s) estabelecimento (s) de origem/procedência.
 
@@ -275,11 +315,13 @@ O veterinário oficial abaixo assinado certifica que:
 
 Vacinações no (s) plantel (eis) de origem:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Doença</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Vacina</p></td>      <td rowspan="1" colspan="1"><p>Cepa/s (em caso de vacina viva)</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Idade das aves</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Doença | Tipo de Vacina | Cepa/s (em caso de vacina viva) | Data | Idade das aves |
+| --- | --- | --- | --- | --- |
 
 Vacinações nas aves de um dia a serem exportadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Doença</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Vacina</p></td>      <td rowspan="1" colspan="1"><p>Cepa/s (em caso de vacina viva)</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Doença | Tipo de Vacina | Cepa/s (em caso de vacina viva) | Data |
+| --- | --- | --- | --- |
 
 Local e Data de Emissão:...................................................................................................
 

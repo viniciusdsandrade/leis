@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PROCESSO RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CPF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.087109/2017-21</p></td>      <td rowspan="1" colspan="1"><p>XXX.025.101-XX</p></td>      <td rowspan="1" colspan="1"><p>MAYLIN SANCHEZ HERNANDEZ</p></td>      <td rowspan="1" colspan="1"><p>3504580</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOSE DO RIO PRETO</p></td>     </tr>    </tbody>   </table>
+| **PROCESSO RMS** | **CPF** | **NOME** | **RMS** | **UF** | **MUNICÍPIO** |
+| --- | --- | --- | --- | --- | --- |
+| 25000.087109/2017-21 | XXX.025.101-XX | MAYLIN SANCHEZ HERNANDEZ | 3504580 | SP | SÃO JOSE DO RIO PRETO |

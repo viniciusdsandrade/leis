@@ -23,7 +23,11 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art.1º** Remanejar as Funções Comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>código CJ</p></td><td><p>nível, descrição e origem FC</p></td><td><p>nível, descrição e destino FC</p></td></tr><tr><td><p>1</p></td><td><p>3844</p></td><td><p>FC-03 da Subsecretaria de Recursos Constitucionais - SUREC/SEJU</p></td><td><p>FC-03 da Secretaria Judiciária - SEJU</p></td></tr><tr><td><p>2</p></td><td><p>1939</p></td><td><p>FC-02 do Serviço de Gravação de Pronunciamentos - SUTAG/SEJU</p></td><td><p>FC-02 da Coordenadoria de Gestão dos Sistemas de Segunda Instância - SEJU</p></td></tr><tr><td><p>3</p></td><td><p>3286</p></td><td><p>FC-03 do Serviço de Recebimento de Petições de 2ª Instância - SUDIA/SEJU</p></td><td><p>FC-03 da Subsecretaria de Recursos Constitucionais - SEJU</p></td></tr></table>
+| item | código CJ | nível, descrição e origem FC | nível, descrição e destino FC |
+| --- | --- | --- | --- |
+| 1 | 3844 | FC-03 da Subsecretaria de Recursos Constitucionais - SUREC/SEJU | FC-03 da Secretaria Judiciária - SEJU |
+| 2 | 1939 | FC-02 do Serviço de Gravação de Pronunciamentos - SUTAG/SEJU | FC-02 da Coordenadoria de Gestão dos Sistemas de Segunda Instância - SEJU |
+| 3 | 3286 | FC-03 do Serviço de Recebimento de Petições de 2ª Instância - SUDIA/SEJU | FC-03 da Subsecretaria de Recursos Constitucionais - SEJU |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -163,4 +163,9 @@ THIAGO VASCONCELLOS BARRAL FERREIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social ou Nome de Pessoa Física</p><p>Energia das Águas S.A.</p><p>João Carlos de Magalhães Lanza</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p><p>24.520.095/0001-32</p><p>***.430.336-**</p></td>      <td rowspan="1" colspan="1"><p>Participação</p><p>80%</p><p>20</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</td></tr>
+<tr><td>Razão Social ou Nome de Pessoa Física<br>Energia das Águas S.A.<br>João Carlos de Magalhães Lanza</td><td>CNPJ<br>24.520.095/0001-32<br>***.430.336-**</td><td>Participação<br>80%<br>20</td></tr>
+</table>

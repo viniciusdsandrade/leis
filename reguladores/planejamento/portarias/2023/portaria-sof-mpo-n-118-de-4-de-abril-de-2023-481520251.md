@@ -41,4 +41,10 @@ Ajuste no prazo da atividade de captação das informações referentes a açõe
 
 Cronograma de Elaboração do PLOA-2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PRAZO</p></td>      <td rowspan="1" colspan="1"><p>APLICÁVEL A</p></td>      <td rowspan="1" colspan="1"><p>SUBPROCESSO DO PLOA-2024</p></td>      <td rowspan="1" colspan="1"><p>ATIVIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>.....................................................................................................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 01/06 a 30/06</p></td>      <td rowspan="1" colspan="1"><p>Todos os Poderes e órgãos</p></td>      <td rowspan="1" colspan="1"><p>Projetos orçamentários</p></td>      <td rowspan="1" colspan="1"><p>Captação das informações referentes a ações do tipo projeto em módulo específico no SIOP.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>.....................................................................................................................................</p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>PRAZO</td><td>APLICÁVEL A</td><td>SUBPROCESSO DO PLOA-2024</td><td>ATIVIDADE</td></tr>
+<tr><td colspan="4">.....................................................................................................................................</td></tr>
+<tr><td>De 01/06 a 30/06</td><td>Todos os Poderes e órgãos</td><td>Projetos orçamentários</td><td>Captação das informações referentes a ações do tipo projeto em módulo específico no SIOP.</td></tr>
+<tr><td colspan="4">.....................................................................................................................................</td></tr>
+</table>

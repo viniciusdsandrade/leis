@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53723/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53723/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53723"
-sha256_texto: "122169301a3bcffb34ffcb508f0d3d934f7563126e27a67ca849a62345e0d46d"
+sha256_texto: "d056e2d8e9f3aff3771584f56b8063492e934122a58ddfafa963cb056ac7dd53"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 198, de 30 de junho de 2014
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 7.450 (sete mil, quatrocentos e cinquenta) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7.200</p>  		</td>  		<td>  			<p>600</p>  		</td>  		<td>  			<p> Grant’s  			Family Reserve</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 1 Litro, standard ,  			graduação alcoólica 40%, até 8 anos e  			sem idade definida.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>250</p>  		</td>  		<td>  			<p>250</p>  		</td>  		<td>  			<p>Grant’s  			Family Reserve</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 1 garrafa de 4,5L, standard, graduação  			alcoólica 40%,  até 8 anos e sem idade  			definida.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 7.200 | 600 | Grant’s Family Reserve | Uísque escocês em caixas de 12 garrafas de 1 Litro, standard , graduação alcoólica 40%, até 8 anos e sem idade definida. |
+| 250 | 250 | Grant’s Family Reserve | Uísque escocês em caixas de 1 garrafa de 4,5L, standard, graduação alcoólica 40%, até 8 anos e sem idade definida. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

@@ -23,19 +23,30 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 AVES E OVOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1223 - SP</p></td>      <td rowspan="1" colspan="1"><p>Juliana Job Serodio</p></td>      <td rowspan="1" colspan="1"><p>24.322</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1224 - SP</p></td>      <td rowspan="1" colspan="1"><p>Vinicius Toneloto de Araujo</p></td>      <td rowspan="1" colspan="1"><p>34.380</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1223 - SP | Juliana Job Serodio | 24.322 |
+| 1224 - SP | Vinicius Toneloto de Araujo | 34.380 |
 
 EQUÍDEOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1225 - SP</p></td>      <td rowspan="1" colspan="1"><p>Nathalia Clemente Frias</p></td>      <td rowspan="1" colspan="1"><p>32.182</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1225 - SP | Nathalia Clemente Frias | 32.182 |
 
 ANIMAIS AQUÁTICOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1226 - SP</p></td>      <td rowspan="1" colspan="1"><p>Camila Kimie Onaga</p></td>      <td rowspan="1" colspan="1"><p>53.351</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1226 - SP | Camila Kimie Onaga | 53.351 |
 
 ANIMAIS DE LABORATÓRIO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1227 - SP</p></td>      <td rowspan="1" colspan="1"><p>Alexandre Agreli de Melo</p></td>      <td rowspan="1" colspan="1"><p>23.953</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1228 - SP</p></td>      <td rowspan="1" colspan="1"><p>José Eduardo Laus</p></td>      <td rowspan="1" colspan="1"><p>01.656</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1229 - SP</p></td>      <td rowspan="1" colspan="1"><p>Márcia Carolina Millan Olivato</p></td>      <td rowspan="1" colspan="1"><p>33.854</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1227 - SP | Alexandre Agreli de Melo | 23.953 |
+| 1228 - SP | José Eduardo Laus | 01.656 |
+| 1229 - SP | Márcia Carolina Millan Olivato | 33.854 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2023 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

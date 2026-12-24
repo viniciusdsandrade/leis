@@ -29,4 +29,20 @@ PEDRO HENRIQUE GIOCONDO GUERRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>VICE-PRESIDENCIA DA REPÚBLICA</p></td>      <td rowspan="1" colspan="1"><p>VPR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>GABINETE DO VICE-PRESIDENTE</p></td>      <td rowspan="1" colspan="1"><p>GABIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a</p></td>      <td rowspan="1" colspan="1"><p>Assessoria</p></td>      <td rowspan="1" colspan="1"><p>ASSES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Planejamento</p></td>      <td rowspan="1" colspan="1"><p>CPLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Monitoramento</p></td>      <td rowspan="1" colspan="1"><p>CMON</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ADMINISTRAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DIAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Orçamento, Finanças e Contabilidade</p></td>      <td rowspan="1" colspan="1"><p>CGOF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b</p></td>      <td rowspan="1" colspan="1"><p>Coordenação Geral de Logística</p></td>      <td rowspan="1" colspan="1"><p>CGLOG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c</p></td>      <td rowspan="1" colspan="1"><p>Coordenação Geral de Gestão de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>CGGP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Apoio à Residência Oficial</p></td>      <td rowspan="1" colspan="1"><p>CGARO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ASSUNTOS ECONOMICOS E SOCIAIS</p></td>      <td rowspan="1" colspan="1"><p>DIESO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>DIRETORIA DIPLOMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>DIPLO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI</p></td>      <td rowspan="1" colspan="1"><p>ASSESSORIA ESPECIAL DE COMUNICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ASCOM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII</p></td>      <td rowspan="1" colspan="1"><p>DIRETORIA PARLAMENTAR</p></td>      <td rowspan="1" colspan="1"><p>DIPAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII</p></td>      <td rowspan="1" colspan="1"><p>AJUDÂNCIA DE ORDENS</p></td>      <td rowspan="1" colspan="1"><p>AJO</p></td>     </tr>    </tbody>   </table>
+|  | UNIDADE | SIGLA |
+| --- | --- | --- |
+| I | VICE-PRESIDENCIA DA REPÚBLICA | VPR |
+| II | GABINETE DO VICE-PRESIDENTE | GABIN |
+| a | Assessoria | ASSES |
+| 1 | Coordenação de Planejamento | CPLA |
+| 2 | Coordenação de Monitoramento | CMON |
+| III | DIRETORIA DE ADMINISTRAÇÃO | DIAD |
+| a | Coordenação-Geral de Orçamento, Finanças e Contabilidade | CGOF |
+| b | Coordenação Geral de Logística | CGLOG |
+| c | Coordenação Geral de Gestão de Pessoas | CGGP |
+| d | Coordenação-Geral de Apoio à Residência Oficial | CGARO |
+| IV | DIRETORIA DE ASSUNTOS ECONOMICOS E SOCIAIS | DIESO |
+| V | DIRETORIA DIPLOMÁTICA | DIPLO |
+| VI | ASSESSORIA ESPECIAL DE COMUNICAÇÃO | ASCOM |
+| VII | DIRETORIA PARLAMENTAR | DIPAR |
+| VIII | AJUDÂNCIA DE ORDENS | AJO |

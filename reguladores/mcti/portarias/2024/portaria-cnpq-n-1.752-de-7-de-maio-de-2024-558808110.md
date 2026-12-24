@@ -23,7 +23,13 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e remessa de dados científicos, estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>María José Albo Graña</p></td>      <td rowspan="1" colspan="1"><p>Uruguaia</p></td>      <td rowspan="1" colspan="1"><p>Universidad de la República/Uruguai, Montevidéu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manuelita Mendez Roberts</p></td>      <td rowspan="1" colspan="1"><p>Uruguaia</p></td>      <td rowspan="1" colspan="1"><p>Universidad de la República/Uruguai, Montevidéu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laura Rengifo Gutierrez</p></td>      <td rowspan="1" colspan="1"><p>Colombiana</p></td>      <td rowspan="1" colspan="1"><p>Illinois State University, EUA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leila Almanza Vico</p></td>      <td rowspan="1" colspan="1"><p>Uruguaia</p></td>      <td rowspan="1" colspan="1"><p>Universidad de la República/Uruguai, Montevidéu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Camila Pavón-Peláez</p></td>      <td rowspan="1" colspan="1"><p>Uruguaia</p></td>      <td rowspan="1" colspan="1"><p>Universidad de la República/Uruguai, Montevidéu</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| María José Albo Graña | Uruguaia | Universidad de la República/Uruguai, Montevidéu |
+| Manuelita Mendez Roberts | Uruguaia | Universidad de la República/Uruguai, Montevidéu |
+| Laura Rengifo Gutierrez | Colombiana | Illinois State University, EUA |
+| Leila Almanza Vico | Uruguaia | Universidad de la República/Uruguai, Montevidéu |
+| Camila Pavón-Peláez | Uruguaia | Universidad de la República/Uruguai, Montevidéu |
 
 **Art. 3º** As atividades de coleta e remessa com finalidade científica têm autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO nº. 92350-2, para as seguintes localidades: (UF/município/nome da localidade/latitude/longitude)
 

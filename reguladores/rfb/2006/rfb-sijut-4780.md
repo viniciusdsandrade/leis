@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4780/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4780/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4780"
-sha256_texto: "403ec9e9de54d9188b8dfe5ca22246084e106429974321273593efc2ba1fd6ff"
+sha256_texto: "8dade829e46e1e7eb2809c4f3dd6c59551a9bb5f6b135cd6c1855902a488c7e2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 46, de 29 de agosto de 2006
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome dos veículos: H1 Versão: SVX Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2.476cm³ Marca: Hyundai Fabricante: Hyundai Motor Company - Coréia do Sul Ano/modelo: 2006/2007
 
-<table>   <tbody><tr>    <td>    <p>Nome dos veículos: H1</p>    <p>Versão: SVX</p>    <p>Capacidade de transporte: 12 (doze) pessoas    sentadas, incluindo o condutor</p>     <p>Tipo de Ignição: por compressão a diesel</p>    <p>Cilindradas: 2.476cm³</p>    <p>Marca: Hyundai</p>    <p>Fabricante: Hyundai Motor Company - Coréia do Sul</p>    <p>Ano/modelo: 2006/2007</p>    </td>     </tr>  </tbody></table>
+Nome dos veículos: H1
+
+Versão: SVX
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.476cm³
+
+Marca: Hyundai
+
+Fabricante: Hyundai Motor Company - Coréia do Sul
+
+Ano/modelo: 2006/2007

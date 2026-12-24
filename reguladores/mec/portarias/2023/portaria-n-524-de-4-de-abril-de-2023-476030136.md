@@ -27,7 +27,17 @@ Cargo: 5002 - MÉDICO / CLÍNICA MÉDICA
 
 Vagas Ampla Concorrência: 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>901448</p></td>      <td rowspan="1" colspan="1"><p>ANDRE BEZERRA BOTELHO</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>974714</p></td>      <td rowspan="1" colspan="1"><p>CAMILA FEITOSA LIMA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>972431</p></td>      <td rowspan="1" colspan="1"><p>LUCIANA CARDOSO SILVA LIMA</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>975371</p></td>      <td rowspan="1" colspan="1"><p>MILANA GOMES PRADO</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>919327</p></td>      <td rowspan="1" colspan="1"><p>SAULO MUSSE DIB</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>903104</p></td>      <td rowspan="1" colspan="1"><p>LUCIANO MATOS SILVEIRA</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>931385</p></td>      <td rowspan="1" colspan="1"><p>RUDÁ ALVES LESSA</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>920089</p></td>      <td rowspan="1" colspan="1"><p>CÍNTHIA CRISTINE SANTOS FOGACA</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>952220</p></td>      <td rowspan="1" colspan="1"><p>SAULO RANGEL DE SOUZA BRITO</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral |
+| --- | --- | --- |
+| 901448 | ANDRE BEZERRA BOTELHO | 1º |
+| 974714 | CAMILA FEITOSA LIMA | 2º |
+| 972431 | LUCIANA CARDOSO SILVA LIMA | 3º |
+| 975371 | MILANA GOMES PRADO | 4º |
+| 919327 | SAULO MUSSE DIB | 5º |
+| 903104 | LUCIANO MATOS SILVEIRA | 6º |
+| 931385 | RUDÁ ALVES LESSA | 7º |
+| 920089 | CÍNTHIA CRISTINE SANTOS FOGACA | 8º |
+| 952220 | SAULO RANGEL DE SOUZA BRITO | 9º |
 
 Campus: VITÓRIA DA CONQUISTA
 
@@ -35,7 +45,13 @@ Cargo: 5003 - MÉDICO/CLÍNICA CIRÚRGICA
 
 Vagas Ampla Concorrência: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>939894</p></td>      <td rowspan="1" colspan="1"><p>THIAGO DE CARVALHO MILET</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>948985</p></td>      <td rowspan="1" colspan="1"><p>ITALO FILIPE CARDOSO AMORIM</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>967482</p></td>      <td rowspan="1" colspan="1"><p>CINARA DOURADO PEREIRA CORREIA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>900559</p></td>      <td rowspan="1" colspan="1"><p>ELVES BARBOSA COUTINHO</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>975176</p></td>      <td rowspan="1" colspan="1"><p>BERNARDO PIRES SAMPAIO</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral |
+| --- | --- | --- |
+| 939894 | THIAGO DE CARVALHO MILET | 1º |
+| 948985 | ITALO FILIPE CARDOSO AMORIM | 2º |
+| 967482 | CINARA DOURADO PEREIRA CORREIA SANTOS | 3º |
+| 900559 | ELVES BARBOSA COUTINHO | 4º |
+| 975176 | BERNARDO PIRES SAMPAIO | 5º |
 
 Campus: CAMAÇARI
 
@@ -43,7 +59,13 @@ Cargo: 5004 - ANALISTA DE TECNOLOGIA DA INFORMAÇÃO / INFRAESTRUTURA
 
 Vagas Ampla Concorrência: 1, conforme §1º do Art. 3º da Lei 12.990/14 e Edital 05/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>908158</p></td>      <td rowspan="1" colspan="1"><p>DEIVSON MARQUES DA ANUNCIAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>970193</p></td>      <td rowspan="1" colspan="1"><p>ADROALDO RODRIGUES SANTOS</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>973927</p></td>      <td rowspan="1" colspan="1"><p>DIEGO FALCÃO GARRIDO</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>977556</p></td>      <td rowspan="1" colspan="1"><p>TIAGO MATOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>902182</p></td>      <td rowspan="1" colspan="1"><p>ALEXSANDRO LIMA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 908158 | DEIVSON MARQUES DA ANUNCIAÇÃO | 1º | 1º |
+| 970193 | ADROALDO RODRIGUES SANTOS | 2º |  |
+| 973927 | DIEGO FALCÃO GARRIDO | 3º |  |
+| 977556 | TIAGO MATOS SANTOS | 4º |  |
+| 902182 | ALEXSANDRO LIMA DE OLIVEIRA | 6º | 2º |
 
 Campus: CAMAÇARI
 
@@ -51,7 +73,13 @@ Cargo: 5005 - ENGENHEIRO CIVIL
 
 Vagas: 01, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei 12.990/14 e Edital 05/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>928476</p></td>      <td rowspan="1" colspan="1"><p>DANIEL COSTA MIRANDA</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>974928</p></td>      <td rowspan="1" colspan="1"><p>NAYANE OLIVEIRA CHAVES</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>917623</p></td>      <td rowspan="1" colspan="1"><p>CAÍQUE LIMA DE SANTANA</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>920909</p></td>      <td rowspan="1" colspan="1"><p>CAIO VIANNA MARTINEZ</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>975715</p></td>      <td rowspan="1" colspan="1"><p>ARNON BERG MICHEL DE LIMA</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 928476 | DANIEL COSTA MIRANDA | 1º |  |
+| 974928 | NAYANE OLIVEIRA CHAVES | 2º | 1º |
+| 917623 | CAÍQUE LIMA DE SANTANA | 3º |  |
+| 920909 | CAIO VIANNA MARTINEZ | 4º |  |
+| 975715 | ARNON BERG MICHEL DE LIMA | 5º | 2º |
 
 Campus: SALVADOR
 
@@ -59,7 +87,18 @@ Cargo: 5008 - TÉCNICO EM ENFERMAGEM
 
 Vagas Ampla Concorrência: 2, conforme §1º do Art. 3º da Lei 12.990/14 e Edital 05/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>947962</p></td>      <td rowspan="1" colspan="1"><p>ADJA SILVA RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>918394</p></td>      <td rowspan="1" colspan="1"><p>EDER DOS SANTOS GONCALVES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>964674</p></td>      <td rowspan="1" colspan="1"><p>JOSELICE VENAS DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>904928</p></td>      <td rowspan="1" colspan="1"><p>CARINE AUGUSTA SOUZA CRUZ</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>976925</p></td>      <td rowspan="1" colspan="1"><p>MARIA CÉLIA BORGES DE SANTANA</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>972937</p></td>      <td rowspan="1" colspan="1"><p>CÁTIA BISPO SOUZA ABADE</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>929850</p></td>      <td rowspan="1" colspan="1"><p>THAIS DOS SANTOS MENDES</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>954677</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA CRISTINA LANZA ALMADA</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>959953</p></td>      <td rowspan="1" colspan="1"><p>MARINEIDE DA SILVA GRAMOSA OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>953245</p></td>      <td rowspan="1" colspan="1"><p>ARIANA LUIZA RABELO</p></td>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 947962 | ADJA SILVA RODRIGUES | 1º |  |
+| 918394 | EDER DOS SANTOS GONCALVES DA SILVA | 2º | 1º |
+| 964674 | JOSELICE VENAS DO NASCIMENTO | 3º |  |
+| 904928 | CARINE AUGUSTA SOUZA CRUZ | 4º |  |
+| 976925 | MARIA CÉLIA BORGES DE SANTANA | 5º |  |
+| 972937 | CÁTIA BISPO SOUZA ABADE | 6º | 2º |
+| 929850 | THAIS DOS SANTOS MENDES | 7º |  |
+| 954677 | FERNANDA CRISTINA LANZA ALMADA | 8º | 3º |
+| 959953 | MARINEIDE DA SILVA GRAMOSA OLIVEIRA | 9º |  |
+| 953245 | ARIANA LUIZA RABELO | 10º |  |
 
 Campus: SALVADOR
 
@@ -69,7 +108,17 @@ Vagas Ampla Concorrência: 1
 
 Vagas Negros: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>951100</p></td>      <td rowspan="1" colspan="1"><p>MÁRCIO SOUZA DE JESUS</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>904089</p></td>      <td rowspan="1" colspan="1"><p>FELIPE OLIVEIRA PINTO</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>987463</p></td>      <td rowspan="1" colspan="1"><p>THAINÁ KAREN RIBEIRO BENTO</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>946974</p></td>      <td rowspan="1" colspan="1"><p>PAULA JAMILE ALVES BASTOS</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>899649</p></td>      <td rowspan="1" colspan="1"><p>SIMONE MIRANDA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>901951</p></td>      <td rowspan="1" colspan="1"><p>ÉRICA SUELLEN LOPES DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>986739</p></td>      <td rowspan="1" colspan="1"><p>MARIA DE FÁTIMA REIS DE JESUS</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>925896</p></td>      <td rowspan="1" colspan="1"><p>SARA NUNES DE OLIVEIRA ARAUJO</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>941866</p></td>      <td rowspan="1" colspan="1"><p>RAFAELA BATISTA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 951100 | MÁRCIO SOUZA DE JESUS | 1º |  |
+| 904089 | FELIPE OLIVEIRA PINTO | 2º | 1º |
+| 987463 | THAINÁ KAREN RIBEIRO BENTO | 3º |  |
+| 946974 | PAULA JAMILE ALVES BASTOS | 4º |  |
+| 899649 | SIMONE MIRANDA DOS SANTOS | 5º |  |
+| 901951 | ÉRICA SUELLEN LOPES DOS SANTOS | 6º |  |
+| 986739 | MARIA DE FÁTIMA REIS DE JESUS | 7º |  |
+| 925896 | SARA NUNES DE OLIVEIRA ARAUJO | 8º | 2º |
+| 941866 | RAFAELA BATISTA DA SILVA | 9º |  |
 
 Campus: SALVADOR
 
@@ -77,7 +126,14 @@ Cargo: 5012 - TÉCNICO DE LABORATÓRIO / QUÍMICA
 
 Vagas Ampla Concorrência: 1, conforme §1º do Art. 3º da Lei 12.990/14 e Edital 05/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>971354</p></td>      <td rowspan="1" colspan="1"><p>LAILA CONCEIÇÃO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>986705</p></td>      <td rowspan="1" colspan="1"><p>CÁSSIO COSTA LIMA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>927175</p></td>      <td rowspan="1" colspan="1"><p>DEISIANE CERQUEIRA SILVA DE ASSIS</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>974479</p></td>      <td rowspan="1" colspan="1"><p>MÁRCIO VICTOR SOARES SOUZA</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>963530</p></td>      <td rowspan="1" colspan="1"><p>JOSIMAR AQUINO DE ARAÚJO</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>950657</p></td>      <td rowspan="1" colspan="1"><p>MAURÍCIO ARTUR DOS SANTOS SOUZA</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 971354 | LAILA CONCEIÇÃO DOS SANTOS | 1º | 1º |
+| 986705 | CÁSSIO COSTA LIMA | 2º |  |
+| 927175 | DEISIANE CERQUEIRA SILVA DE ASSIS | 3º |  |
+| 974479 | MÁRCIO VICTOR SOARES SOUZA | 4º |  |
+| 963530 | JOSIMAR AQUINO DE ARAÚJO | 5º |  |
+| 950657 | MAURÍCIO ARTUR DOS SANTOS SOUZA | 6º | 2º |
 
 Campus: SALVADOR
 
@@ -87,7 +143,33 @@ Vagas Ampla Concorrência: 5, conforme §1º do Art. 3º da Lei 12.990/14 e Edit
 
 Vagas Negros: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>897652</p></td>      <td rowspan="1" colspan="1"><p>ISRAEL NASCIMENTO MATOS</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>912419</p></td>      <td rowspan="1" colspan="1"><p>CLEIVISON SOUZA DE JESUS</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>898342</p></td>      <td rowspan="1" colspan="1"><p>SAMUEL LIMA DE FARIAS</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>969845</p></td>      <td rowspan="1" colspan="1"><p>JOÃO ALEXANDRE FREIRE</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>968066</p></td>      <td rowspan="1" colspan="1"><p>RICK DA SILVA ANDRADE SANTOS</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>938305</p></td>      <td rowspan="1" colspan="1"><p>DOUGLAS SIQUEIRA COELHO</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>970834</p></td>      <td rowspan="1" colspan="1"><p>HENRIQUE TADEU FROTA TEÓFILO</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>962047</p></td>      <td rowspan="1" colspan="1"><p>RAMON ALVES FRANCO</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>961584</p></td>      <td rowspan="1" colspan="1"><p>ALEX AMOR DIVINO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>966300</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PEDRO DANTAS BITTENCURT DE QUEIROZ</p></td>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>969849</p></td>      <td rowspan="1" colspan="1"><p>MATHEUS DOS ANJOS MARTINS</p></td>      <td rowspan="1" colspan="1"><p>11º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>968070</p></td>      <td rowspan="1" colspan="1"><p>AIJALON BRITO DA SILVA JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>12º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>929407</p></td>      <td rowspan="1" colspan="1"><p>VITOR MOURA IVO</p></td>      <td rowspan="1" colspan="1"><p>13º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>945369</p></td>      <td rowspan="1" colspan="1"><p>DOUGLAS SANTOS CARNEIRO</p></td>      <td rowspan="1" colspan="1"><p>14º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>967318</p></td>      <td rowspan="1" colspan="1"><p>LUIZ ALBERTO PEREIRA DE SÁ</p></td>      <td rowspan="1" colspan="1"><p>15º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>912729</p></td>      <td rowspan="1" colspan="1"><p>TIAGO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>16º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>975427</p></td>      <td rowspan="1" colspan="1"><p>MÔNICA DE SÁ DANTAS PAZ</p></td>      <td rowspan="1" colspan="1"><p>17º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>901546</p></td>      <td rowspan="1" colspan="1"><p>RAYMUNDO GLEDISSON OLIVEIRA MARIANO</p></td>      <td rowspan="1" colspan="1"><p>18º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>966593</p></td>      <td rowspan="1" colspan="1"><p>JADSON FRANCISCO DE JESUS SILVA</p></td>      <td rowspan="1" colspan="1"><p>19º</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>897043</p></td>      <td rowspan="1" colspan="1"><p>MAURÍCIO BATISTA NEVES LIMA</p></td>      <td rowspan="1" colspan="1"><p>20º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>967967</p></td>      <td rowspan="1" colspan="1"><p>ADALBERTO NUNO SOUZA DA CONCEIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>21º</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>931809</p></td>      <td rowspan="1" colspan="1"><p>VAGNER MARCELO RAMOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>22º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>908560</p></td>      <td rowspan="1" colspan="1"><p>BRUNO LUIZ BORGES LEMOS</p></td>      <td rowspan="1" colspan="1"><p>23º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>954359</p></td>      <td rowspan="1" colspan="1"><p>LUÍS EDUARDO DE SOUZA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>24º</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>935417</p></td>      <td rowspan="1" colspan="1"><p>ISRAEL BARRETO FELIX DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>25º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 897652 | ISRAEL NASCIMENTO MATOS | 1º | 1º |
+| 912419 | CLEIVISON SOUZA DE JESUS | 2º |  |
+| 898342 | SAMUEL LIMA DE FARIAS | 3º |  |
+| 969845 | JOÃO ALEXANDRE FREIRE | 4º |  |
+| 968066 | RICK DA SILVA ANDRADE SANTOS | 5º |  |
+| 938305 | DOUGLAS SIQUEIRA COELHO | 6º |  |
+| 970834 | HENRIQUE TADEU FROTA TEÓFILO | 7º |  |
+| 962047 | RAMON ALVES FRANCO | 8º |  |
+| 961584 | ALEX AMOR DIVINO DOS SANTOS | 9º | 2º |
+| 966300 | JOÃO PEDRO DANTAS BITTENCURT DE QUEIROZ | 10º |  |
+| 969849 | MATHEUS DOS ANJOS MARTINS | 11º | 3º |
+| 968070 | AIJALON BRITO DA SILVA JUNIOR | 12º |  |
+| 929407 | VITOR MOURA IVO | 13º |  |
+| 945369 | DOUGLAS SANTOS CARNEIRO | 14º |  |
+| 967318 | LUIZ ALBERTO PEREIRA DE SÁ | 15º |  |
+| 912729 | TIAGO DE OLIVEIRA | 16º |  |
+| 975427 | MÔNICA DE SÁ DANTAS PAZ | 17º | 4º |
+| 901546 | RAYMUNDO GLEDISSON OLIVEIRA MARIANO | 18º |  |
+| 966593 | JADSON FRANCISCO DE JESUS SILVA | 19º | 5º |
+| 897043 | MAURÍCIO BATISTA NEVES LIMA | 20º |  |
+| 967967 | ADALBERTO NUNO SOUZA DA CONCEIÇÃO | 21º | 6º |
+| 931809 | VAGNER MARCELO RAMOS SANTOS | 22º |  |
+| 908560 | BRUNO LUIZ BORGES LEMOS | 23º |  |
+| 954359 | LUÍS EDUARDO DE SOUZA SANTOS | 24º | 7º |
+| 935417 | ISRAEL BARRETO FELIX DOS SANTOS | 25º |  |
 
 Campus: SALVADOR
 
@@ -97,7 +179,28 @@ Vagas Ampla Concorrência: 3, conforme §1º do Art. 3º da Lei 12.990/14 e Edit
 
 Vagas Negros: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>      <td rowspan="1" colspan="1"><p>Classificação PCD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>905739</p></td>      <td rowspan="1" colspan="1"><p>ALLAN THALES RAMOS OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>900233</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO GAMA DOS REIS</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>969022</p></td>      <td rowspan="1" colspan="1"><p>KAIO OLIVEIRA GOMES</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>958136</p></td>      <td rowspan="1" colspan="1"><p>ROBERTO CARLOS MENDES GUIMARÃES</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>910485</p></td>      <td rowspan="1" colspan="1"><p>KEVEN MACHADO ALVES</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>974090</p></td>      <td rowspan="1" colspan="1"><p>LUCIGAL MARQUES REIS</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>949178</p></td>      <td rowspan="1" colspan="1"><p>GLADSTON LEITE LIMA</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>900428</p></td>      <td rowspan="1" colspan="1"><p>KALLIL TAVARES ALVES</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>915402</p></td>      <td rowspan="1" colspan="1"><p>VIVIANE LIMA CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>902974</p></td>      <td rowspan="1" colspan="1"><p>CARLOS VINICIUS LEAL ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>972559</p></td>      <td rowspan="1" colspan="1"><p>BRUNO LIMA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>11º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>897589</p></td>      <td rowspan="1" colspan="1"><p>MARCELO OLIVEIRA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>12º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>977546</p></td>      <td rowspan="1" colspan="1"><p>ELMO SANTOS OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>13º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>915507</p></td>      <td rowspan="1" colspan="1"><p>FAGNER DOS SANTOS FERNANDES</p></td>      <td rowspan="1" colspan="1"><p>14º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>976318</p></td>      <td rowspan="1" colspan="1"><p>FAGNER GONZAGA CONCEIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>15º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>985825</p></td>      <td rowspan="1" colspan="1"><p>ALAN DOS SANTOS ANDRADE FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>16º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>911862</p></td>      <td rowspan="1" colspan="1"><p>ANANIAS SENA DO ARAGÃO FILHO</p></td>      <td rowspan="1" colspan="1"><p>17º</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>943083</p></td>      <td rowspan="1" colspan="1"><p>ELTON LUIS SILVA VIANA</p></td>      <td rowspan="1" colspan="1"><p>18º</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>899813</p></td>      <td rowspan="1" colspan="1"><p>SÉRGIO ANDRÉ OLIVEIRA DE CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>19º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>897170</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL SALES LEÃO BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>20º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG | Classificação PCD |
+| --- | --- | --- | --- | --- |
+| 905739 | ALLAN THALES RAMOS OLIVEIRA | 1º |  |  |
+| 900233 | LEONARDO GAMA DOS REIS | 2º | 1º |  |
+| 969022 | KAIO OLIVEIRA GOMES | 3º |  |  |
+| 958136 | ROBERTO CARLOS MENDES GUIMARÃES | 4º |  |  |
+| 910485 | KEVEN MACHADO ALVES | 5º |  |  |
+| 974090 | LUCIGAL MARQUES REIS | 6º |  |  |
+| 949178 | GLADSTON LEITE LIMA | 7º |  |  |
+| 900428 | KALLIL TAVARES ALVES | 8º |  |  |
+| 915402 | VIVIANE LIMA CARVALHO | 9º | 2º |  |
+| 902974 | CARLOS VINICIUS LEAL ALMEIDA | 10º |  |  |
+| 972559 | BRUNO LIMA PEREIRA | 11º |  |  |
+| 897589 | MARCELO OLIVEIRA DOS SANTOS | 12º | 3º |  |
+| 977546 | ELMO SANTOS OLIVEIRA | 13º |  |  |
+| 915507 | FAGNER DOS SANTOS FERNANDES | 14º |  |  |
+| 976318 | FAGNER GONZAGA CONCEIÇÃO | 15º | 4º |  |
+| 985825 | ALAN DOS SANTOS ANDRADE FERREIRA | 16º |  |  |
+| 911862 | ANANIAS SENA DO ARAGÃO FILHO | 17º | 5º |  |
+| 943083 | ELTON LUIS SILVA VIANA | 18º | 6º |  |
+| 899813 | SÉRGIO ANDRÉ OLIVEIRA DE CARVALHO | 19º |  |  |
+| 897170 | RAFAEL SALES LEÃO BARBOSA | 20º |  | 1º |
 
 Campus: SALVADOR
 
@@ -105,7 +208,13 @@ Cargo: 5016 - ASSISTENTE SOCIAL
 
 Vagas Ampla Concorrência: 1, conforme §1º do Art. 3º da Lei 12.990/14 e Edital 05/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>      <td rowspan="1" colspan="1"><p>Classificação PCD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>906851</p></td>      <td rowspan="1" colspan="1"><p>MATHEUS DA SILVA MASCARENHAS</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>955770</p></td>      <td rowspan="1" colspan="1"><p>LAURA SANTOS DE FREITAS</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>958687</p></td>      <td rowspan="1" colspan="1"><p>ANNA LICIA FERREIRA BRITO</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>928729</p></td>      <td rowspan="1" colspan="1"><p>MÁRCIA RIBEIRO SILVA</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>902631</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANA SANTANA DE OLIVEIRA VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>48º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG | Classificação PCD |
+| --- | --- | --- | --- | --- |
+| 906851 | MATHEUS DA SILVA MASCARENHAS | 1º | 1º |  |
+| 955770 | LAURA SANTOS DE FREITAS | 2º |  |  |
+| 958687 | ANNA LICIA FERREIRA BRITO | 3º | 2º |  |
+| 928729 | MÁRCIA RIBEIRO SILVA | 4º |  |  |
+| 902631 | CRISTIANA SANTANA DE OLIVEIRA VIEIRA | 48º |  | 1º |
 
 Campus: SALVADOR
 
@@ -113,7 +222,13 @@ Cargo: 5017 - ENGENHEIRO CIVIL / ESTRUTURALISTA
 
 Vagas Ampla Concorrência: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>903921</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL NEPONUCENO BATISTA</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>955362</p></td>      <td rowspan="1" colspan="1"><p>JONATHAS SOUSA REIS</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>958503</p></td>      <td rowspan="1" colspan="1"><p>LUCAS PAULO PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>939438</p></td>      <td rowspan="1" colspan="1"><p>TIAGO GOMES DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>925509</p></td>      <td rowspan="1" colspan="1"><p>HALANY BRITO MARINHO FALCÃO</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 903921 | RAFAEL NEPONUCENO BATISTA | 1º |  |
+| 955362 | JONATHAS SOUSA REIS | 2º |  |
+| 958503 | LUCAS PAULO PINHEIRO | 3º | 1º |
+| 939438 | TIAGO GOMES DE SOUZA | 4º |  |
+| 925509 | HALANY BRITO MARINHO FALCÃO | 5º |  |
 
 Campus: SALVADOR
 
@@ -121,7 +236,13 @@ Cargo: 5018 - ENGENHEIRO CIVIL / HIDRÁULICO, HIDROSSANITÁRIO E COMBATE A INCÊ
 
 Vagas Ampla Concorrência: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>926305</p></td>      <td rowspan="1" colspan="1"><p>FABRÍCIO RIBEIRO GARCIA</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>969507</p></td>      <td rowspan="1" colspan="1"><p>EMANUEL SANTOS OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>904393</p></td>      <td rowspan="1" colspan="1"><p>DIRCEU DE SÁ POSSIDÔNIO</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>971910</p></td>      <td rowspan="1" colspan="1"><p>IGOR CORDEIRO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>925235</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL REIS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 926305 | FABRÍCIO RIBEIRO GARCIA | 1º |  |
+| 969507 | EMANUEL SANTOS OLIVEIRA | 2º |  |
+| 904393 | DIRCEU DE SÁ POSSIDÔNIO | 3º | 1º |
+| 971910 | IGOR CORDEIRO DOS SANTOS | 4º |  |
+| 925235 | GABRIEL REIS DA SILVA | 5º |  |
 
 Campus: SALVADOR
 
@@ -129,7 +250,13 @@ Cargo: 5019 - ENGENHEIRO ELETRICISTA
 
 Vagas Ampla Concorrência: 1, conforme §1º do Art. 3º da Lei 12.990/14 e Edital 05/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>959887</p></td>      <td rowspan="1" colspan="1"><p>IURE ASER PEREIRA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>979786</p></td>      <td rowspan="1" colspan="1"><p>THIAGO MACIEL VIANA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>974591</p></td>      <td rowspan="1" colspan="1"><p>DANILO PEREIRA RAYNAL ROCHA</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>971451</p></td>      <td rowspan="1" colspan="1"><p>JOHANDERSON VASCONCELOS SILVA</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>967662</p></td>      <td rowspan="1" colspan="1"><p>RICARDO GOMES BRITO</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 959887 | IURE ASER PEREIRA SANTOS | 1º | 1º |
+| 979786 | THIAGO MACIEL VIANA | 2º |  |
+| 974591 | DANILO PEREIRA RAYNAL ROCHA | 3º |  |
+| 971451 | JOHANDERSON VASCONCELOS SILVA | 4º |  |
+| 967662 | RICARDO GOMES BRITO | 6º | 2º |
 
 Campus: SALVADOR
 
@@ -137,7 +264,13 @@ Cargo: 5020 - ENGENHEIRO SANITARISTA AMBIENTAL
 
 Vagas Ampla Concorrência: 1, conforme §1º do Art. 3º da Lei 12.990/14 e Edital 05/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>963031</p></td>      <td rowspan="1" colspan="1"><p>DÊNIS PAIVA DE ARAÚJO CUNHA</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>966018</p></td>      <td rowspan="1" colspan="1"><p>LUCAS SILVA APÓSTOLO</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>933366</p></td>      <td rowspan="1" colspan="1"><p>CLARISSA BRITO DE JESUS</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>957475</p></td>      <td rowspan="1" colspan="1"><p>SHEYLA MAYARA FEITOSA LISBOA</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>976255</p></td>      <td rowspan="1" colspan="1"><p>ADRIANA SANTOS MACHADO</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 963031 | DÊNIS PAIVA DE ARAÚJO CUNHA | 1º | 1º |
+| 966018 | LUCAS SILVA APÓSTOLO | 2º | 2º |
+| 933366 | CLARISSA BRITO DE JESUS | 3º |  |
+| 957475 | SHEYLA MAYARA FEITOSA LISBOA | 4º |  |
+| 976255 | ADRIANA SANTOS MACHADO | 5º |  |
 
 Campus: SALVADOR
 
@@ -145,7 +278,13 @@ Cargo: 5021 - FARMACÊUTICO BIOQUÍMICO
 
 Vagas Ampla Concorrência: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>898055</p></td>      <td rowspan="1" colspan="1"><p>JOÃO LUCAS PINHEIRO LEITE</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>921997</p></td>      <td rowspan="1" colspan="1"><p>ALINE SANTANA SOUZA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>970699</p></td>      <td rowspan="1" colspan="1"><p>RAMON RODRIGUES SÁ</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>967029</p></td>      <td rowspan="1" colspan="1"><p>ANA PAULA CAIRES DOS SANTOS VALVERDE</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>955908</p></td>      <td rowspan="1" colspan="1"><p>RAIMUNDO NONATO FARIA</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 898055 | JOÃO LUCAS PINHEIRO LEITE | 1º |  |
+| 921997 | ALINE SANTANA SOUZA | 2º | 1º |
+| 970699 | RAMON RODRIGUES SÁ | 3º |  |
+| 967029 | ANA PAULA CAIRES DOS SANTOS VALVERDE | 4º |  |
+| 955908 | RAIMUNDO NONATO FARIA | 5º |  |
 
 Campus: SALVADOR
 
@@ -155,7 +294,17 @@ Vagas Ampla Concorrência: 1
 
 Vagas Negros: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>898755</p></td>      <td rowspan="1" colspan="1"><p>JOSE AYRTON MACEDO GUIMARÃES DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>985875</p></td>      <td rowspan="1" colspan="1"><p>AMARILDO SOUZA ROCHA FILHO</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>957211</p></td>      <td rowspan="1" colspan="1"><p>ISABELLA SALES DE MACÊDO</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>966178</p></td>      <td rowspan="1" colspan="1"><p>PATRÍCIA MESQUITA SOBRAL BULHÕES</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>955252</p></td>      <td rowspan="1" colspan="1"><p>FÁBIO TEIXEIRA DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>941843</p></td>      <td rowspan="1" colspan="1"><p>ELIZIA SIMÕES CASTELÃO</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>906854</p></td>      <td rowspan="1" colspan="1"><p>CLARISSA OLIVEIRA SACRAMENTO PAIM</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>897284</p></td>      <td rowspan="1" colspan="1"><p>BRUNO CUNHA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>908462</p></td>      <td rowspan="1" colspan="1"><p>DIOSLEI DOS SANTOS DIAS</p></td>      <td rowspan="1" colspan="1"><p>12º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 898755 | JOSE AYRTON MACEDO GUIMARÃES DE OLIVEIRA | 1º |  |
+| 985875 | AMARILDO SOUZA ROCHA FILHO | 2º |  |
+| 957211 | ISABELLA SALES DE MACÊDO | 3º |  |
+| 966178 | PATRÍCIA MESQUITA SOBRAL BULHÕES | 4º |  |
+| 955252 | FÁBIO TEIXEIRA DE ALMEIDA | 5º |  |
+| 941843 | ELIZIA SIMÕES CASTELÃO | 6º |  |
+| 906854 | CLARISSA OLIVEIRA SACRAMENTO PAIM | 7º |  |
+| 897284 | BRUNO CUNHA DE OLIVEIRA | 8º | 1º |
+| 908462 | DIOSLEI DOS SANTOS DIAS | 12º | 2º |
 
 Campus: SALVADOR
 
@@ -163,7 +312,16 @@ Cargo: 5023 - MÉDICO / GINECOLOGIA E OBSTETRÍCIA
 
 Vagas Ampla Concorrência: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>952940</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO DALMEIDA MONTEIRO REZENDE</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>916942</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANE LIMA VERDE FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>940591</p></td>      <td rowspan="1" colspan="1"><p>ROMARIO CARNEIRO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>937957</p></td>      <td rowspan="1" colspan="1"><p>ALINE MAIA VIDAL</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>902855</p></td>      <td rowspan="1" colspan="1"><p>THAMIRES RIBEIRO GONZAGA</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>961019</p></td>      <td rowspan="1" colspan="1"><p>CAMILA AMARAL RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>944945</p></td>      <td rowspan="1" colspan="1"><p>SABRINA OLIVEIRA DE CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>898924</p></td>      <td rowspan="1" colspan="1"><p>LARISSA DA TRINDADE QUINTELA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 952940 | LEONARDO DALMEIDA MONTEIRO REZENDE | 1º |  |
+| 916942 | CRISTIANE LIMA VERDE FERREIRA | 2º |  |
+| 940591 | ROMARIO CARNEIRO DE OLIVEIRA | 3º |  |
+| 937957 | ALINE MAIA VIDAL | 4º |  |
+| 902855 | THAMIRES RIBEIRO GONZAGA | 5º | 1º |
+| 961019 | CAMILA AMARAL RIBEIRO | 6º |  |
+| 944945 | SABRINA OLIVEIRA DE CARVALHO | 7º |  |
+| 898924 | LARISSA DA TRINDADE QUINTELA SANTOS | 8º |  |
 
 Campus: SALVADOR
 
@@ -171,7 +329,13 @@ Cargo: 5024 - MÉDICO / PSIQUIATRIA
 
 Vagas Ampla Concorrência: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>902647</p></td>      <td rowspan="1" colspan="1"><p>GUSTAVO CARNEIRO GOMES LEAL</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>984210</p></td>      <td rowspan="1" colspan="1"><p>LUIZ EDUARDO LEOCÁDIO CAVALCANTI</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>968602</p></td>      <td rowspan="1" colspan="1"><p>MELAINE LUZ MONTENEGRO</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>949602</p></td>      <td rowspan="1" colspan="1"><p>JANAINA MESQUITA FERREIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>902850</p></td>      <td rowspan="1" colspan="1"><p>PAULO CHENAUD NETO</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral |
+| --- | --- | --- |
+| 902647 | GUSTAVO CARNEIRO GOMES LEAL | 1º |
+| 984210 | LUIZ EDUARDO LEOCÁDIO CAVALCANTI | 2º |
+| 968602 | MELAINE LUZ MONTENEGRO | 3º |
+| 949602 | JANAINA MESQUITA FERREIRA DA SILVA | 4º |
+| 902850 | PAULO CHENAUD NETO | 5º |
 
 Campus: SALVADOR
 
@@ -179,7 +343,13 @@ Cargo: 5025 - PEDAGOGO
 
 Vagas Ampla Concorrência: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>901995</p></td>      <td rowspan="1" colspan="1"><p>ARMANDO ROCHA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>984059</p></td>      <td rowspan="1" colspan="1"><p>NATÃ ROGÉRIO SOARES BORGES</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>947211</p></td>      <td rowspan="1" colspan="1"><p>RAFAELA MAYARA BEZERRA COSTA</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>898023</p></td>      <td rowspan="1" colspan="1"><p>DAILZA ARAÚJO LOPES</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>967551</p></td>      <td rowspan="1" colspan="1"><p>DEIVISON LEAL DA PAZ</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG |
+| --- | --- | --- | --- |
+| 901995 | ARMANDO ROCHA DOS SANTOS | 1º |  |
+| 984059 | NATÃ ROGÉRIO SOARES BORGES | 2º |  |
+| 947211 | RAFAELA MAYARA BEZERRA COSTA | 3º |  |
+| 898023 | DAILZA ARAÚJO LOPES | 4º |  |
+| 967551 | DEIVISON LEAL DA PAZ | 6º | 1º |
 
 Campus: SALVADOR
 
@@ -189,7 +359,22 @@ Vagas Ampla Concorrência: 2
 
 Vagas Negros: 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Classificação NG</p></td>      <td rowspan="1" colspan="1"><p>Classificação PCD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>979640</p></td>      <td rowspan="1" colspan="1"><p>LUCIANE LIMA RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>902487</p></td>      <td rowspan="1" colspan="1"><p>KAMILA DUTRA PENA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>903849</p></td>      <td rowspan="1" colspan="1"><p>DANIELA ARAÚJO VIRGENS</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>966232</p></td>      <td rowspan="1" colspan="1"><p>FELIPE MENDONÇA RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>960850</p></td>      <td rowspan="1" colspan="1"><p>LUCIMEIRE PEREIRA COELHO</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>978710</p></td>      <td rowspan="1" colspan="1"><p>SIDNEY ALMEIDA LIMA</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>897095</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>903098</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ RONALDO DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>897263</p></td>      <td rowspan="1" colspan="1"><p>FELIPE BRASIL MOTA</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>934034</p></td>      <td rowspan="1" colspan="1"><p>VICENTE MATHEUS DOS SANTOS GOMES</p></td>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>949044</p></td>      <td rowspan="1" colspan="1"><p>TAISE SANTANA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>11º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>953148</p></td>      <td rowspan="1" colspan="1"><p>GEYSA DANIELLE BARBOSA DE MOURA SILVA</p></td>      <td rowspan="1" colspan="1"><p>12º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>954234</p></td>      <td rowspan="1" colspan="1"><p>NADILSON OLIVEIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>13º</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>957798</p></td>      <td rowspan="1" colspan="1"><p>SIRLENE RIBEIRO GÓES</p></td>      <td rowspan="1" colspan="1"><p>170º</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| Inscrição | Nome | Classificação Geral | Classificação NG | Classificação PCD |
+| --- | --- | --- | --- | --- |
+| 979640 | LUCIANE LIMA RODRIGUES | 1º |  |  |
+| 902487 | KAMILA DUTRA PENA | 2º |  |  |
+| 903849 | DANIELA ARAÚJO VIRGENS | 3º |  |  |
+| 966232 | FELIPE MENDONÇA RIBEIRO | 4º |  |  |
+| 960850 | LUCIMEIRE PEREIRA COELHO | 5º |  |  |
+| 978710 | SIDNEY ALMEIDA LIMA | 6º | 1º |  |
+| 897095 | RAFAEL RIBEIRO | 7º |  |  |
+| 903098 | JOSÉ RONALDO DE SOUZA | 8º | 2º |  |
+| 897263 | FELIPE BRASIL MOTA | 9º | 3º |  |
+| 934034 | VICENTE MATHEUS DOS SANTOS GOMES | 10º |  |  |
+| 949044 | TAISE SANTANA DOS SANTOS | 11º | 4º |  |
+| 953148 | GEYSA DANIELLE BARBOSA DE MOURA SILVA | 12º |  |  |
+| 954234 | NADILSON OLIVEIRA DA SILVA | 13º | 5º |  |
+| 957798 | SIRLENE RIBEIRO GÓES | 170º |  | 1º |
 
 ATENÇÃO:
 

@@ -27,6 +27,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 II – Empresa Convertedora:
 
-<table><tbody><tr><td> <p>EMPRESA</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> <p> </p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>FULL PRODUTOS E SERVIÇOS PARA TI LTDA</p> </td> <td> <p> Rua Doutor Julio Rosa Cruz, nº 912 – Sala Térrea – Caxias do Sul/RS</p> </td> <td> <p>10.790.901/0001-88</p> </td> <td> <p>029/0589746</p> </td> </tr></tbody></table>
+| EMPRESA | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| FULL PRODUTOS E SERVIÇOS PARA TI LTDA | Rua Doutor Julio Rosa Cruz, nº 912 – Sala Térrea – Caxias do Sul/RS | 10.790.901/0001-88 | 029/0589746 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

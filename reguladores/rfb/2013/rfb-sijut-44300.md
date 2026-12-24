@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44300/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44300/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44300"
-sha256_texto: "eb864aaa5342899b79b1810709016ae10b05f24bddce60ddd97d3ee295aa450b"
+sha256_texto: "c3b6d695e0daee76514c6f5f02671d5bacca393e2909e7ff517d77994ec4c0c1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 47, de 30 de julho de 2013
@@ -25,6 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOINVILLE, no uso de suas atribuiçõ
 
 **Art.1º** Declarar CANCELADAS as Certidões Conjunta Positiva com Efeitos de Negativa de Débitos Relativos aos Tributos Federais e à Dívida Ativa da União emitidas indevidamente em favor do contribuinte PERVILLE CONSTRUÇÕES E EMPREENDIMENTOS S/A, CNPJ 75.491.613/0001-78, conforme relação abaixo:
 
-<table>   <tr>    <td>    <p>CODIGO DE    CONTROLE</p>    </td>    <td>    <p>EMISSAO</p>    </td>    <td>    <p>HORA</p>    </td>    <td>    <p>VALIDADE</p>    </td>   </tr>   <tr>    <td>    <p>F23A.9ACC.C2A6.D160</p>    </td>    <td>    <p>16/03/2013</p>    </td>    <td>    <p>05:16:45</p>    </td>    <td>    <p>12/09/2013</p>    </td>   </tr>   <tr>    <td>    <p>E9EF.8FC3.AAC1.D4B9</p>    </td>    <td>    <p>22/03/2013</p>    </td>    <td>    <p>08:09:51</p>    </td>    <td>    <p>18/09/2013</p>    </td>   </tr>   <tr>    <td>    <p>C23D.5713.64E0.4121</p>    </td>    <td>    <p>26/03/2013</p>    </td>    <td>    <p>09:23:07</p>    </td>    <td>    <p>22/09/2013</p>    </td>   </tr>   <tr>    <td>    <p>45AB.96BF.A643.AA55</p>    </td>    <td>    <p>12/04/2013</p>    </td>    <td>    <p>10:32:30</p>    </td>    <td>    <p>09/10/2013</p>    </td>   </tr>   <tr>    <td>    <p>8AB9.0615.82DB.362E</p>    </td>    <td>    <p>17/06/2013</p>    </td>    <td>    <p>14:49:40</p>    </td>    <td>    <p>14/12/2013</p>    </td>   </tr>  </table>
+| CODIGO DE CONTROLE | EMISSAO | HORA | VALIDADE |
+| --- | --- | --- | --- |
+| F23A.9ACC.C2A6.D160 | 16/03/2013 | 05:16:45 | 12/09/2013 |
+| E9EF.8FC3.AAC1.D4B9 | 22/03/2013 | 08:09:51 | 18/09/2013 |
+| C23D.5713.64E0.4121 | 26/03/2013 | 09:23:07 | 22/09/2013 |
+| 45AB.96BF.A643.AA55 | 12/04/2013 | 10:32:30 | 09/10/2013 |
+| 8AB9.0615.82DB.362E | 17/06/2013 | 14:49:40 | 14/12/2013 |
 
 KLEBS GARCIA PEIXOTO JUNIOR

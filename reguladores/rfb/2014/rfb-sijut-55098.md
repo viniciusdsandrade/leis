@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55098/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55098/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55098"
-sha256_texto: "06b794a36b16666d490b4599d40732b51cbf5e2f3cff13867279089927f08cd1"
+sha256_texto: "5d049c5c588462acf86bdf09c6cd3b7f5d556c78c31a3bea3299b69e32d56b92"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 21, de 13 de agosto de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE MANAUS/A
 
 Com fundamento nos §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, fica inscrito no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, o peticionário abaixo identificado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF  			(REGISTRO)</p>  		</td>  		<td>  			<p>N.º  			DO PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARIA  			SOCORRO PEREIRA LADISLAU   			</p>  		</td>  		<td>  			<p>240.774.882-49  			  			</p>  		</td>  		<td>  			<p>12266.722578/2014-92  			  			</p>  		</td>  	</tr>  </table>
+| NOME | CPF (REGISTRO) | N.º DO PROCESSO |
+| --- | --- | --- |
+| MARIA SOCORRO PEREIRA LADISLAU | 240.774.882-49 | 12266.722578/2014-92 |
 
 Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

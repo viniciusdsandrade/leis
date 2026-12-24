@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1346/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1346/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1346"
-sha256_texto: "4078557de4653facb1c14e722f619188d73b747155b907f0746a289a52210759"
+sha256_texto: "d871f480cb87b89aeb90ea89dc678f2ef9f71026b2234767343effd447988245"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 25, de 19 de março de 1992
@@ -27,6 +27,10 @@ Declara a expressão monetária da UFIR diária para os dias 22 a 26 de março d
 
 DIAS CR$ 22/03/93 14.070,56 23/03/93 14.207,21 24/03/93 14.345,20 25/03/93 14.484,52 26/03/93 14.625,20
 
-<table>        <tbody>          <tr>            <td>                              DIAS                     CR$                            22/03/93                14.070,56              <div>                              23/03/93                14.207,21              </div>                            24/03/93                14.345,20                            25/03/93                14.484,52                            26/03/93                14.625,20            </td>          </tr>        </tbody>      </table>
+DIAS CR$ 22/03/93 14.070,56
+
+23/03/93 14.207,21
+
+24/03/93 14.345,20 25/03/93 14.484,52 26/03/93 14.625,20
 
 ANTÔNIO CARLOS MONTEIRO

@@ -27,11 +27,41 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária – CONF
 
 **ESPÍRITO SANTO**
 
-<table><tbody><tr><td></td> <td> <p>RAZÃO SOCIAL</p> </td> <td></td> </tr><tr><td> <p>1</p> </td> <td> <p>OLAM AGRÍCOLA LTDA.</p> </td> <td> <p>07.028.528/0015-13</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>UNICAFÉ COMPANHIA DE COMÉRCIO EXTERIOR</p> </td> <td> <p>28.154.680/0001-17</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>NICCHIO SOBRINHO CAFÉ S/A.</p> </td> <td> <p>27.487.131/0001-00</p> </td> </tr></tbody></table>
+|  | RAZÃO SOCIAL |  |
+| --- | --- | --- |
+| 1 | OLAM AGRÍCOLA LTDA. | 07.028.528/0015-13 |
+| 2 | UNICAFÉ COMPANHIA DE COMÉRCIO EXTERIOR | 28.154.680/0001-17 |
+| 3 | NICCHIO SOBRINHO CAFÉ S/A. | 27.487.131/0001-00 |
 
 **MINAS GERAIS**
 
-<table><tbody><tr><td></td> <td> <p>RAZÃO SOCIAL</p> </td> <td></td> </tr><tr><td> <p>4</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0001-00</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0033-97</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0004-52</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0088-60</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0005-33</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0086-07</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0014-24</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0012-62</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0093-28</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0050-98</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>EXPORTADORA DE CAFÉ GUAXUPE LTDA</p> </td> <td> <p>20.775.003/0001-04</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0043-69</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0092-47</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0016-96</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0051-79</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0044-40</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>COOPERATIVA DOS CAFEICULTORES DA ZONA DE TRES PONTAS</p> </td> <td> <p>25.266.685/0008-10</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0049-54</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE</p> </td> <td> <p>20.770.566/0065-74</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>VALORIZACAO EMPRESA DE CAFÉ S/A</p> </td> <td> <p>01.316.790/0002-62</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>EISA – EMPRESA INTERAGRICOLA S/A</p> </td> <td> <p>62.356.878/0039-94</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>EISA – EMPRESA INTERAGRICOLA S/A</p> </td> <td> <p>62.356.878/0012-74</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>BOURBON SPECIALTY COFFEES S/A</p> </td> <td> <p>03.586.538/0001-18</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>STOCKLER COMERCIAL E EXPORTADORA LTDA</p> </td> <td> <p>61.620.753/0012-47</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>BOURBON SPECIALTY COFFEES S/A</p> </td> <td> <p>03.586.538/0007-03</p> </td> </tr></tbody></table>
+|  | RAZÃO SOCIAL |  |
+| --- | --- | --- |
+| 4 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0001-00 |
+| 5 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0033-97 |
+| 6 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0004-52 |
+| 7 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0088-60 |
+| 8 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0005-33 |
+| 9 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0086-07 |
+| 10 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0014-24 |
+| 11 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0012-62 |
+| 12 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0093-28 |
+| 13 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0050-98 |
+| 14 | EXPORTADORA DE CAFÉ GUAXUPE LTDA | 20.775.003/0001-04 |
+| 15 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0043-69 |
+| 16 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0092-47 |
+| 17 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0016-96 |
+| 18 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0051-79 |
+| 19 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0044-40 |
+| 20 | COOPERATIVA DOS CAFEICULTORES DA ZONA DE TRES PONTAS | 25.266.685/0008-10 |
+| 21 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0049-54 |
+| 22 | COOPERATIVA REGIONAL DE CAFEICULTORES EM GUAXUPE | 20.770.566/0065-74 |
+| 23 | VALORIZACAO EMPRESA DE CAFÉ S/A | 01.316.790/0002-62 |
+| 24 | EISA – EMPRESA INTERAGRICOLA S/A | 62.356.878/0039-94 |
+| 25 | EISA – EMPRESA INTERAGRICOLA S/A | 62.356.878/0012-74 |
+| 26 | BOURBON SPECIALTY COFFEES S/A | 03.586.538/0001-18 |
+| 27 | STOCKLER COMERCIAL E EXPORTADORA LTDA | 61.620.753/0012-47 |
+| 28 | BOURBON SPECIALTY COFFEES S/A | 03.586.538/0007-03 |
 
 “.
 

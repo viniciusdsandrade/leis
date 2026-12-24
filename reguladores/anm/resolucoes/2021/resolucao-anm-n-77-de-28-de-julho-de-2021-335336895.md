@@ -109,4 +109,37 @@ Diretor-Geral
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Forma de solicitação de atendimento presencial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>Sistema de Agendamento de Audiências,</p><p>disponível no sítio eletrônico da ANM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/AL</p></td>      <td rowspan="1" colspan="1"><p> anm.al@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/AP</p></td>      <td rowspan="1" colspan="1"><p> anm.ap@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/AM</p></td>      <td rowspan="1" colspan="1"><p> anm.am@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/BA</p></td>      <td rowspan="1" colspan="1"><p> anm.ba@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/CE</p></td>      <td rowspan="1" colspan="1"><p> anm.ce@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/ES</p></td>      <td rowspan="1" colspan="1"><p> yolacir.santos@anm.gov.br </p><p> anm.es@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/GO</p></td>      <td rowspan="1" colspan="1"><p> anm.go@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/MA</p></td>      <td rowspan="1" colspan="1"><p> anm.ma@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/MG</p></td>      <td rowspan="1" colspan="1"><p> anm.mg@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/MS</p></td>      <td rowspan="1" colspan="1"><p> anm.ms@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/MT</p></td>      <td rowspan="1" colspan="1"><p> anm.mt@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/PA</p></td>      <td rowspan="1" colspan="1"><p> anm.pa@anm.gov.br </p><p> dori.dias@anm.gov.br </p><p> carlos.cordeiro@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/PB</p></td>      <td rowspan="1" colspan="1"><p> anm.pb@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/PE</p></td>      <td rowspan="1" colspan="1"><p> anm.pe@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/PI</p></td>      <td rowspan="1" colspan="1"><p> anm.pi@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/PR</p></td>      <td rowspan="1" colspan="1"><p> anm.pr@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/RJ</p></td>      <td rowspan="1" colspan="1"><p> anm.rj@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/RN</p></td>      <td rowspan="1" colspan="1"><p> anm.rn@anm.gov.br </p><p> roger.miranda@anm.gov.br </p><p> eliasibe.jesus@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/RO</p></td>      <td rowspan="1" colspan="1"><p> anm.ro@anm.gov.br </p><p> joaquim.neto@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/RR</p></td>      <td rowspan="1" colspan="1"><p> anm.rr@anm.gov.br </p><p> ademir.santos@anm.gov.br </p><p> eutiquia.ramos@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/RS</p></td>      <td rowspan="1" colspan="1"><p> anm.rs@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/SC</p></td>      <td rowspan="1" colspan="1"><p> anm.sc@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/SE</p></td>      <td rowspan="1" colspan="1"><p> anm.se@anm.gov.br </p><p> karla.peixoto@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/SP</p></td>      <td rowspan="1" colspan="1"><p> anm.sp@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GER/TO</p></td>      <td rowspan="1" colspan="1"><p> anm.to@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade Avançada de Criciúma</p></td>      <td rowspan="1" colspan="1"><p> anm.sc@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade Avançada de Governador Valadares</p></td>      <td rowspan="1" colspan="1"><p> atendimento.gv@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade Avançada de Itaituba</p></td>      <td rowspan="1" colspan="1"><p> romulo.figueiredo@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade Avançada de Macapá</p></td>      <td rowspan="1" colspan="1"><p> hilton.santos@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade Avançada de Patos de Minas</p></td>      <td rowspan="1" colspan="1"><p> jose.campos@anm.gov.br </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade Avançada de Poços de Caldas</p></td>      <td rowspan="1" colspan="1"><p> joanes.cruz@anm.gov.br </p></td>     </tr>    </tbody>   </table>
+| Unidade | Forma de solicitação de atendimento presencial |
+| --- | --- |
+| Sede | Sistema de Agendamento de Audiências,<br>disponível no sítio eletrônico da ANM |
+| GER/AL | anm.al@anm.gov.br |
+| GER/AP | anm.ap@anm.gov.br |
+| GER/AM | anm.am@anm.gov.br |
+| GER/BA | anm.ba@anm.gov.br |
+| GER/CE | anm.ce@anm.gov.br |
+| GER/ES | yolacir.santos@anm.gov.br<br>anm.es@anm.gov.br |
+| GER/GO | anm.go@anm.gov.br |
+| GER/MA | anm.ma@anm.gov.br |
+| GER/MG | anm.mg@anm.gov.br |
+| GER/MS | anm.ms@anm.gov.br |
+| GER/MT | anm.mt@anm.gov.br |
+| GER/PA | anm.pa@anm.gov.br<br>dori.dias@anm.gov.br<br>carlos.cordeiro@anm.gov.br |
+| GER/PB | anm.pb@anm.gov.br |
+| GER/PE | anm.pe@anm.gov.br |
+| GER/PI | anm.pi@anm.gov.br |
+| GER/PR | anm.pr@anm.gov.br |
+| GER/RJ | anm.rj@anm.gov.br |
+| GER/RN | anm.rn@anm.gov.br<br>roger.miranda@anm.gov.br<br>eliasibe.jesus@anm.gov.br |
+| GER/RO | anm.ro@anm.gov.br<br>joaquim.neto@anm.gov.br |
+| GER/RR | anm.rr@anm.gov.br<br>ademir.santos@anm.gov.br<br>eutiquia.ramos@anm.gov.br |
+| GER/RS | anm.rs@anm.gov.br |
+| GER/SC | anm.sc@anm.gov.br |
+| GER/SE | anm.se@anm.gov.br<br>karla.peixoto@anm.gov.br |
+| GER/SP | anm.sp@anm.gov.br |
+| GER/TO | anm.to@anm.gov.br |
+| Unidade Avançada de Criciúma | anm.sc@anm.gov.br |
+| Unidade Avançada de Governador Valadares | atendimento.gv@anm.gov.br |
+| Unidade Avançada de Itaituba | romulo.figueiredo@anm.gov.br |
+| Unidade Avançada de Macapá | hilton.santos@anm.gov.br |
+| Unidade Avançada de Patos de Minas | jose.campos@anm.gov.br |
+| Unidade Avançada de Poços de Caldas | joanes.cruz@anm.gov.br |

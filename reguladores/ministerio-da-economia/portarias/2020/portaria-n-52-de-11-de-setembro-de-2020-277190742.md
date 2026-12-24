@@ -33,7 +33,10 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 CXL - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 86, de 9 de setembro de 2020, publicada no D.O.U. de 10 de setembro de 2020:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td><td rowspan="1" colspan="1"><p>QUANTIDADE</p></td><td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>9018.90.92</p></td><td rowspan="1" colspan="1"><p>Aparelhos para medida da pressão arterial</p></td><td rowspan="1" colspan="1"><p>2%</p></td><td rowspan="1" colspan="1"><p>2.500.000 unidades</p></td><td rowspan="1" colspan="1"><p>18/09/2020 a 17/09/2021</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Ex 001 - Braçadeiras, dos tipos para serem aplicados em braços ou pulsos, próprias para serem utilizadas em aparelhos para medida da pressão arterial</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 9018.90.92 | Aparelhos para medida da pressão arterial | 2% | 2.500.000 unidades | 18/09/2020 a 17/09/2021 |
+|  | Ex 001 - Braçadeiras, dos tipos para serem aplicados em braços ou pulsos, próprias para serem utilizadas em aparelhos para medida da pressão arterial |  |  |  |
 
 .....................................................................................
 

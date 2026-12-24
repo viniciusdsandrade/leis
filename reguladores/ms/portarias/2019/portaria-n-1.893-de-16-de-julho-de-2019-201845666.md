@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>240810</p></td><td><p>RN</p></td><td><p>NATAL</p></td><td><p>HOSPITAL RIO GRANDE</p></td><td><p>2656930</p></td><td><p>MUNICIPAL</p></td><td></td><td><p>71.454</p></td><td><p>26.08 - UTI CORONARIANA TIPO II</p></td><td><p>7</p></td><td><p>1.839.600,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 240810 | RN | NATAL | HOSPITAL RIO GRANDE | 2656930 | MUNICIPAL | 71.454 | 26.08 - UTI CORONARIANA TIPO II | 7 | 1.839.600,00 |

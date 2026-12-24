@@ -37,7 +37,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica alterada a habilitação da APAE de Pará de Minas de Centro Especializado em Reabilitação CER II (Física e Intelectual) para CER III (Física, Intelectual e Visual), conforme previsto na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Tipo</p></td><td><p>Código e Descrição das Habilitações</p></td><td><p>Código e Descrição dos Incentivos</p></td><td><p>Custeio anual</p></td><td><p>Custeio mensal</p></td><td><p>CNPJ do Fundo de Saúde</p></td></tr><tr><td><p>MG</p></td><td><p>Pará de Minas</p></td><td><p>16110</p></td><td><p>APAE de Pará de Minas</p></td><td><p>2132966</p></td><td><p>Municipal</p></td><td><p>Centro Especializado em Reabilitação</p></td><td><p>22.08 - Física 22.09 - Intelectual 22.11- Visual</p></td><td><p>82.24 CER III</p></td><td><p>R$ 720.000,00</p></td><td><p>R$ 60.000,00</p></td><td><p>02.884.794/0001-29</p></td></tr></table>
+| UF | Município | Número da Proposta SAIPS | Estabelecimento | CNES | Gestão | Tipo | Código e Descrição das Habilitações | Código e Descrição dos Incentivos | Custeio anual | Custeio mensal | CNPJ do Fundo de Saúde |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Pará de Minas | 16110 | APAE de Pará de Minas | 2132966 | Municipal | Centro Especializado em Reabilitação | 22.08 - Física 22.09 - Intelectual 22.11- Visual | 82.24 CER III | R$ 720.000,00 | R$ 60.000,00 | 02.884.794/0001-29 |
 
 **Art. 2º** Fica alterado o código de incentivo (82.23), referente a Centro Especializado em Reabilitação (CER) II, para o código de incentivo (82.24), referente a Centro Especializado em Reabilitação (CER) III.
 

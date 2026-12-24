@@ -47,7 +47,16 @@ CONVÊNIO
 
 Ficam os Estados da Bahia, Goiás, Mato Grosso do Sul, Minas Gerais, Paraíba, Paraná, Santa Catarina, São Paulo e Distrito Federal autorizados a conceder, em substituição à aplicação dos percentuais de que trata o Convênio ICMS 15/91 , de 25 de abril de 1991, redução na base de cálculo do ICMS, nos percentuais indicados, na exportação dos seguintes produtos:
 
-<table><tr><td>            <p>     PRODUTO    </p>   </td>   <td>            <p>     CÓDIGO NBM/SH    </p>   </td>   <td>            <p>     RED.BC.(%)    </p>   </td>  </tr><tr><td>            <p>     Grumos e sêmolas de milho    </p>   </td>   <td>            <p>     1103.13.0000    </p>   </td>   <td>            <p>     77    </p>   </td>  </tr><tr><td>            <p>     "Pellets" de milho    </p>   </td>   <td>            <p>     1103.29.0100    </p>   </td>   <td>            <p>     50    </p>   </td>  </tr><tr><td>            <p>     Farinha de milho    </p>   </td>   <td>            <p>     1102.20.0000    </p>   </td>   <td>            <p>     50    </p>   </td>  </tr><tr><td>            <p>     Farinha pré-cozida de milho    </p>   </td>   <td>            <p>     1102.90.9900    </p>   </td>   <td>            <p>     50    </p>   </td>  </tr><tr><td>            <p>     Grãos de milho esmagados ou em flocos    </p>   </td>   <td>            <p>     1104.19.0100    </p>   </td>   <td>            <p>     50    </p>   </td>  </tr><tr><td>            <p>     Grãos de milho trabalhados, inclusive canjica    </p>   </td>   <td>            <p>     1104.23    </p>   </td>   <td>            <p>     50    </p>   </td>  </tr><tr><td>            <p>     Germe de milho    </p>   </td>   <td>            <p>     1104.30.9900    </p>   </td>   <td>            <p>     50    </p>   </td>  </tr><tr><td>            <p>     Amido de milho    </p>   </td>   <td>            <p>     1108.12.0000    </p>   </td>   <td>            <p>     50    </p>   </td>  </tr></table>
+| PRODUTO | CÓDIGO NBM/SH | RED.BC.(%) |
+| --- | --- | --- |
+| Grumos e sêmolas de milho | 1103.13.0000 | 77 |
+| "Pellets" de milho | 1103.29.0100 | 50 |
+| Farinha de milho | 1102.20.0000 | 50 |
+| Farinha pré-cozida de milho | 1102.90.9900 | 50 |
+| Grãos de milho esmagados ou em flocos | 1104.19.0100 | 50 |
+| Grãos de milho trabalhados, inclusive canjica | 1104.23 | 50 |
+| Germe de milho | 1104.30.9900 | 50 |
+| Amido de milho | 1108.12.0000 | 50 |
 
 **Cláusula segunda**
 

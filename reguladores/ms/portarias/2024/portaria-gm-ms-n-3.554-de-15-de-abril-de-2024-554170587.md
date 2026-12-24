@@ -35,4 +35,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>FAIXA DE PRODUÇÃO PRÓTESES DENTÁRIAS</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>330430</p></td>      <td rowspan="1" colspan="1"><p>RIO BONITO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 432, DE 5 DE ABRIL DE 2023</p></td>      <td rowspan="1" colspan="1"><p>81 a 120</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>     </tr>    </tbody>   </table>
+| UF | CÓDIGO | MUNICÍPIO | PORTARIA DE HABILITAÇÃO | FAIXA DE PRODUÇÃO PRÓTESES DENTÁRIAS | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| RJ | 330430 | RIO BONITO | PORTARIA Nº 432, DE 5 DE ABRIL DE 2023 | 81 a 120 | MUNICIPAL |

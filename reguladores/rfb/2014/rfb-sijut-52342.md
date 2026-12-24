@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52342/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52342/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52342"
-sha256_texto: "c8bf03910d5c88c02e9c11206cddb63564ac64f1754fda163044fd980637ba47"
+sha256_texto: "7746747a4222cf1b54cda7888cd89f0022d06ef65a081aaf2737dd931a7a8fd4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/IMP nº 5, de 7 de maio de 2014
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>07.057.482/0001-65</p>    </td>    <td>    <p>69.557.965/0001-86</p>    </td>   </tr>  </table>
+| 07.057.482/0001-65 | 69.557.965/0001-86 |
+| --- | --- |

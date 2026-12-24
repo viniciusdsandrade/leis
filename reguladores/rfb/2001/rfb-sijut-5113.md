@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5113/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5113/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5113"
-sha256_texto: "1ee9690e99e7a33e62ce5e8eb0891951c7bdc84d9b807716a3b240c04045cc08"
+sha256_texto: "4fbfef47f59711b7c7832eaec0b23135f010dfa01f87151bc709eaf011620f77"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 65, de 27 de dezembro de 2001
@@ -31,4 +31,50 @@ ANEXO ÚNICO
 
 Nome dos veículos: 311 CDI Sprinter e 313 CDI Sprinter Versão: Microônibus (transporte de passageiros), com entre eixos de 3000mm Capacidade de transporte: 13 (treze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2.151cm3 Marca: Mercedes-Benz Fabricante: DAIMLERCHRYSLER Argentina SAFICIM no/modelo: 2002/2002 Nome dos veículos: 311 CDI Sprinter e 313 CDI Sprinter Versão: Microônibus (transporte de passageiros), com entre eixos de 3550mm Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2.151cm3 Marca: Mercedes-Benz Fabricante: DAIMLERCHRYSLER Argentina SAFICIM Ano/modelo: 2002/2002 Nome dos veículos: 311 CDI Sprinter e 313 CDI Sprinter Versão: Microônibus (transporte de passageiros), com entre eixos de 3550mm Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2.151cm3 Marca: Mercedes-Benz Fabricante: DAIMLERCHRYSLER Argentina SAFICIM Ano/modelo: 2002/2002
 
-<table>   <tr>    <td>    <p>Nome dos veículos: 311 CDI Sprinter e 313 CDI Sprinter<br>    Versão: Microônibus (transporte de passageiros), com entre eixos de 3000mm<br>    Capacidade de transporte: 13    (treze) pessoas sentadas, incluindo o condutor<br>    Tipo de Ignição: por compressão a diesel<br>    Cilindradas: 2.151cm³<br>    Marca: Mercedes-Benz<br>    Fabricante: DAIMLERCHRYSLER Argentina SAFICIM<br>    Ano/modelo: 2002/2002</p>    </td>   </tr>   <tr>    <td>    <p>Nome dos veículos: 311 CDI Sprinter e 313 CDI Sprinter<br>    Versão: Microônibus (transporte de passageiros), com entre eixos de 3550mm<br>    Capacidade de transporte: 10    (dez) pessoas sentadas, incluindo o condutor<br>    Tipo de Ignição: por compressão a diesel<br>    Cilindradas: 2.151cm³<br>    Marca: Mercedes-Benz<br>    Fabricante: DAIMLERCHRYSLER Argentina SAFICIM<br>    Ano/modelo: 2002/2002</p>    </td>   </tr>   <tr>    <td>    <p>Nome dos veículos: 311 CDI Sprinter e 313 CDI Sprinter<br>    Versão: Microônibus (transporte de passageiros), com entre eixos de 3550mm<br>    Capacidade de transporte: 16    (dezeseis) pessoas sentadas, incluindo o condutor<br>    Tipo de Ignição: por compressão a diesel<br>    Cilindradas: 2.151cm³<br>    Marca: Mercedes-Benz<br>    Fabricante: DAIMLERCHRYSLER Argentina SAFICIM<br>    Ano/modelo: 2002/2002</p>    </td>   </tr>  </table>
+Nome dos veículos: 311 CDI Sprinter e 313 CDI Sprinter
+
+Versão: Microônibus (transporte de passageiros), com entre eixos de 3000mm
+
+Capacidade de transporte: 13 (treze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.151cm³
+
+Marca: Mercedes-Benz
+
+Fabricante: DAIMLERCHRYSLER Argentina SAFICIM
+
+Ano/modelo: 2002/2002
+
+Nome dos veículos: 311 CDI Sprinter e 313 CDI Sprinter
+
+Versão: Microônibus (transporte de passageiros), com entre eixos de 3550mm
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.151cm³
+
+Marca: Mercedes-Benz
+
+Fabricante: DAIMLERCHRYSLER Argentina SAFICIM
+
+Ano/modelo: 2002/2002
+
+Nome dos veículos: 311 CDI Sprinter e 313 CDI Sprinter
+
+Versão: Microônibus (transporte de passageiros), com entre eixos de 3550mm
+
+Capacidade de transporte: 16 (dezeseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.151cm³
+
+Marca: Mercedes-Benz
+
+Fabricante: DAIMLERCHRYSLER Argentina SAFICIM
+
+Ano/modelo: 2002/2002

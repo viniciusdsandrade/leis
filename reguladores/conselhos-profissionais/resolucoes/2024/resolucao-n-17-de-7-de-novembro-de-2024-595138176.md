@@ -73,7 +73,15 @@ DOS VALORES, PRAZOS E CONDIÇÕES:
 
 **§ 1º** - A anuidade de pessoa jurídica para o exercício de 2025, seja matriz ou filial, com vencimento até o dia 31 de março de cada ano, será cobrada de acordo com as seguintes classes de capital social, com desconto de 10% (dez por cento) se efetivado até o 5º (quinto) dia útil de fevereiro, de 5% (cinco por cento) se efetivado até o 5º (quinto) dia útil de março, e sem desconto se pago até 31 de março de 2025:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa</p></td>      <td rowspan="1" colspan="1"><p>Capital Social</p></td>      <td rowspan="1" colspan="1"><p>Valor da anuidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 754,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 50.000,00 até R$ 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.508,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 200.000,00 até R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.262,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 500.000,00 até R$ 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.017,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 1.000.000,00 até R$ 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.771,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 2.000.000,00 até R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.525,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.034,41</p></td>     </tr>    </tbody>   </table>
+| Faixa | Capital Social | Valor da anuidade |
+| --- | --- | --- |
+| I | Até R$ 50.000,00 | R$ 754,29 |
+| II | Acima de R$ 50.000,00 até R$ 200.000,00 | R$ 1.508,61 |
+| III | Acima de R$ 200.000,00 até R$ 500.000,00 | R$ 2.262,90 |
+| IV | Acima de R$ 500.000,00 até R$ 1.000.000,00 | R$ 3.017,20 |
+| V | Acima de R$ 1.000.000,00 até R$ 2.000.000,00 | R$ 3.771,53 |
+| VI | Acima de R$ 2.000.000,00 até R$ 10.000.000,00 | R$ 4.525,82 |
+| VII | Acima de R$ 10.000.000,00 | R$ 6.034,41 |
 
 **§ 2º** - O parcelamento será em 6 (seis) vezes mensais, sem desconto, vencendo-se, respectivamente, nos dias 07/02/2025, 07/03/2025, 07/04/2025, 07/05/2025, 06/06/2025 e 07/07/2025.
 

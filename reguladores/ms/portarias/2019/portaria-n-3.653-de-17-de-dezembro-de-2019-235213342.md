@@ -51,4 +51,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>170820</p></td><td><p>TO</p></td><td><p>FORMOSO DO ARAGUAIA</p></td><td><p>CAPS DE FORMOSO DO ARAGUAIA</p></td><td><p>6693571</p></td><td><p>MUNICIPAL</p></td><td><p>81.04 - IAE - PI</p></td><td><p>47.552,40</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 170820 | TO | FORMOSO DO ARAGUAIA | CAPS DE FORMOSO DO ARAGUAIA | 6693571 | MUNICIPAL | 81.04 - IAE - PI | 47.552,40 |

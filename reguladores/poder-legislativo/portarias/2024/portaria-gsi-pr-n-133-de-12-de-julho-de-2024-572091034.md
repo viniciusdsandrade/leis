@@ -67,7 +67,15 @@ i. A Coordenação-Geral de Capacitação do Departamento de Segurança da SPR e
 
 a. Tabela para a realização do TF1, do TF2, do TT e da Natação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente</p></td>      <td rowspan="1" colspan="1"><p>TF1</p></td>      <td rowspan="1" colspan="1"><p>TF2</p></td>      <td rowspan="1" colspan="1"><p>TT</p></td>      <td rowspan="1" colspan="1"><p>Natação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente de Segurança Pessoal (ASP)</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente de Segurança de Instalações (ASI)</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente de Análise de Risco (AR)</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condutor de Veículo de Segurança (CVS)</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>NÃO (a)</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente de Segurança Técnico (AST)</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente Técnico em Armamento (ATA)</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente de Segurança de Bagagens (ASB)</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>     </tr>    </tbody>   </table>
+| Agente | TF1 | TF2 | TT | Natação |
+| --- | --- | --- | --- | --- |
+| Agente de Segurança Pessoal (ASP) | SIM | SIM | SIM | SIM |
+| Agente de Segurança de Instalações (ASI) | SIM | SIM | SIM | NÃO |
+| Agente de Análise de Risco (AR) | SIM | SIM | SIM | NÃO |
+| Condutor de Veículo de Segurança (CVS) | SIM | SIM | NÃO (a) | NÃO |
+| Agente de Segurança Técnico (AST) | SIM | SIM | NÃO | NÃO |
+| Agente Técnico em Armamento (ATA) | SIM | SIM | NÃO | NÃO |
+| Agente de Segurança de Bagagens (ASB) | SIM | SIM | NÃO | NÃO |
 
 (a) Dispensado somente do TT da seleção inicial, realizado na OM/órgão de origem e do TT da seleção complementar, realizado na SPR.
 
@@ -121,37 +129,89 @@ a) Tabelas dos Testes Físicos para o Sexo Masculino
 
 CORRIDA DE 12 MINUTOS (distância m)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas de Idade</p></td>      <td rowspan="1" colspan="1"><p>TF1</p></td>      <td rowspan="1" colspan="1"><p>TF2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18 - 25</p></td>      <td rowspan="1" colspan="1"><p>2900</p></td>      <td rowspan="1" colspan="1"><p>2950</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26 - 29</p></td>      <td rowspan="1" colspan="1"><p>2850</p></td>      <td rowspan="1" colspan="1"><p>2900</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30 - 33</p></td>      <td rowspan="1" colspan="1"><p>2800</p></td>      <td rowspan="1" colspan="1"><p>2850</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34 - 37</p></td>      <td rowspan="1" colspan="1"><p>2650</p></td>      <td rowspan="1" colspan="1"><p>2700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38 - 41</p></td>      <td rowspan="1" colspan="1"><p>2550</p></td>      <td rowspan="1" colspan="1"><p>2600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42 - 45</p></td>      <td rowspan="1" colspan="1"><p>2500</p></td>      <td rowspan="1" colspan="1"><p>2550</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46 em diante</p></td>      <td rowspan="1" colspan="1"><p>2400</p></td>      <td rowspan="1" colspan="1"><p>2450</p></td>     </tr>    </tbody>   </table>
+| Faixas de Idade | TF1 | TF2 |
+| --- | --- | --- |
+| 18 - 25 | 2900 | 2950 |
+| 26 - 29 | 2850 | 2900 |
+| 30 - 33 | 2800 | 2850 |
+| 34 - 37 | 2650 | 2700 |
+| 38 - 41 | 2550 | 2600 |
+| 42 - 45 | 2500 | 2550 |
+| 46 em diante | 2400 | 2450 |
 
 FLEXÃO DE BRAÇOS (repetições)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas de Idade</p></td>      <td rowspan="1" colspan="1"><p>TF1</p></td>      <td rowspan="1" colspan="1"><p>TF2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18 - 25</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26 - 29</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30 - 33</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34 - 37</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38 - 41</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42 - 45</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46 em diante</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>     </tr>    </tbody>   </table>
+| Faixas de Idade | TF1 | TF2 |
+| --- | --- | --- |
+| 18 - 25 | 32 | 34 |
+| 26 - 29 | 30 | 32 |
+| 30 - 33 | 28 | 30 |
+| 34 - 37 | 26 | 28 |
+| 38 - 41 | 24 | 26 |
+| 42 - 45 | 22 | 24 |
+| 46 em diante | 19 | 21 |
 
 ABDOMINAL SUPRA (repetições)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas de Idade</p></td>      <td rowspan="1" colspan="1"><p>TF1</p></td>      <td rowspan="1" colspan="1"><p>TF2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18 - 25</p></td>      <td rowspan="1" colspan="1"><p>69</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26 - 29</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30 - 33</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34 - 37</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38 - 41</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42 - 45</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46 em diante</p></td>      <td rowspan="1" colspan="1"><p>51</p></td>      <td rowspan="1" colspan="1"><p>59</p></td>     </tr>    </tbody>   </table>
+| Faixas de Idade | TF1 | TF2 |
+| --- | --- | --- |
+| 18 - 25 | 69 | 78 |
+| 26 - 29 | 66 | 75 |
+| 30 - 33 | 61 | 69 |
+| 34 - 37 | 57 | 65 |
+| 38 - 41 | 55 | 63 |
+| 42 - 45 | 53 | 61 |
+| 46 em diante | 51 | 59 |
 
 NATAÇÃO (estilo craw e/ou peito)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa de Idade</p></td>      <td rowspan="1" colspan="1"><p>DISTÂNCIA</p></td>      <td rowspan="1" colspan="1"><p>TEMPO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>100 metros</p></td>      <td rowspan="1" colspan="1"><p>3 minutos</p></td>     </tr>    </tbody>   </table>
+| Faixa de Idade | DISTÂNCIA | TEMPO |
+| --- | --- | --- |
+| - | 100 metros | 3 minutos |
 
 b) Tabelas dos Testes Físicos para o Sexo Feminino
 
 CORRIDA DE 12 MINUTOS (distância m)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas de Idade</p></td>      <td rowspan="1" colspan="1"><p>TF1</p></td>      <td rowspan="1" colspan="1"><p>TF2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18 - 25</p></td>      <td rowspan="1" colspan="1"><p>2350</p></td>      <td rowspan="1" colspan="1"><p>2400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26 - 29</p></td>      <td rowspan="1" colspan="1"><p>2300</p></td>      <td rowspan="1" colspan="1"><p>2350</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30 - 33</p></td>      <td rowspan="1" colspan="1"><p>2250</p></td>      <td rowspan="1" colspan="1"><p>2300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34 - 37</p></td>      <td rowspan="1" colspan="1"><p>2200</p></td>      <td rowspan="1" colspan="1"><p>2250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38 - 41</p></td>      <td rowspan="1" colspan="1"><p>2150</p></td>      <td rowspan="1" colspan="1"><p>2200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42 - 45</p></td>      <td rowspan="1" colspan="1"><p>2050</p></td>      <td rowspan="1" colspan="1"><p>2100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46 em diante</p></td>      <td rowspan="1" colspan="1"><p>1950</p></td>      <td rowspan="1" colspan="1"><p>2000</p></td>     </tr>    </tbody>   </table>
+| Faixas de Idade | TF1 | TF2 |
+| --- | --- | --- |
+| 18 - 25 | 2350 | 2400 |
+| 26 - 29 | 2300 | 2350 |
+| 30 - 33 | 2250 | 2300 |
+| 34 - 37 | 2200 | 2250 |
+| 38 - 41 | 2150 | 2200 |
+| 42 - 45 | 2050 | 2100 |
+| 46 em diante | 1950 | 2000 |
 
 FLEXÃO DE BRAÇOS (repetições)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas de Idade</p></td>      <td rowspan="1" colspan="1"><p>TF1</p></td>      <td rowspan="1" colspan="1"><p>TF2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18 - 25</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26 - 29</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30 - 33</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34 - 37</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38 - 41</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42 - 45</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46 em diante</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>    </tbody>   </table>
+| Faixas de Idade | TF1 | TF2 |
+| --- | --- | --- |
+| 18 - 25 | 16 | 17 |
+| 26 - 29 | 15 | 16 |
+| 30 - 33 | 14 | 15 |
+| 34 - 37 | 13 | 14 |
+| 38 - 41 | 12 | 13 |
+| 42 - 45 | 11 | 12 |
+| 46 em diante | 10 | 11 |
 
 ABDOMINAL SUPRA (repetições)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas de Idade</p></td>      <td rowspan="1" colspan="1"><p>TF1</p></td>      <td rowspan="1" colspan="1"><p>TF2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18 - 25</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26 - 29</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30 - 33</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34 - 37</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38 - 41</p></td>      <td rowspan="1" colspan="1"><p>51</p></td>      <td rowspan="1" colspan="1"><p>59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42 - 45</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46 em diante</p></td>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>     </tr>    </tbody>   </table>
+| Faixas de Idade | TF1 | TF2 |
+| --- | --- | --- |
+| 18 - 25 | 58 | 66 |
+| 26 - 29 | 57 | 65 |
+| 30 - 33 | 55 | 63 |
+| 34 - 37 | 53 | 61 |
+| 38 - 41 | 51 | 59 |
+| 42 - 45 | 49 | 57 |
+| 46 em diante | 47 | 55 |
 
 NATAÇÃO (estilo craw e/ou peito)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa de Idade</p></td>      <td rowspan="1" colspan="1"><p>DISTÂNCIA</p></td>      <td rowspan="1" colspan="1"><p>TEMPO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>100 metros</p></td>      <td rowspan="1" colspan="1"><p>4 minutos</p></td>     </tr>    </tbody>   </table>
+| Faixa de Idade | DISTÂNCIA | TEMPO |
+| --- | --- | --- |
+| - | 100 metros | 4 minutos |
 
 c. Avaliação da habilidade de tiro (TT)
 
@@ -165,4 +225,6 @@ O armamento e a munição utilizados para a avaliação preliminar de habilidade
 
 TABELA DO TESTE DE TIRO PARA O SEXO MASCULINO / FEMININO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ARMAMENTO</p></td>      <td rowspan="1" colspan="1"><p>ALVO</p></td>      <td rowspan="1" colspan="1"><p>DISPAROS</p></td>      <td rowspan="1" colspan="1"><p>DISTÂNCIA</p></td>      <td rowspan="1" colspan="1"><p>TEMPO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pst 9 mm</p></td>      <td rowspan="1" colspan="1"><p>Alvo de precisão 25 m</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>15 metros</p></td>      <td rowspan="1" colspan="1"><p>5 min</p></td>      <td rowspan="1" colspan="1"><p>≥ 45</p></td>     </tr>    </tbody>   </table>
+| ARMAMENTO | ALVO | DISPAROS | DISTÂNCIA | TEMPO | PONTOS |
+| --- | --- | --- | --- | --- | --- |
+| Pst 9 mm | Alvo de precisão 25 m | 10 | 15 metros | 5 min | ≥ 45 |

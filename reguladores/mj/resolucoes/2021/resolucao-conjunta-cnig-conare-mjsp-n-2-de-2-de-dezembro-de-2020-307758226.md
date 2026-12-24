@@ -121,15 +121,31 @@ Presidente do Conselho Nacional de ImigraçãoPresidente do Comitê Nacional par
 
 1\. DO IMIGRANTE:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>2. Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3. Filiação:</p><p>Pai:</p><p>Mãe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>4. CPF:</p></td>      <td rowspan="1" colspan="1"><p>5. Data de Nascimento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>6. Endereço:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Cidade:</p></td>      <td rowspan="1" colspan="1"><p>8.UF:</p></td>      <td rowspan="1" colspan="1"><p>9.CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>10. Correio Eletrônico (e-mail):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>11. Telefone:</p></td>      <td rowspan="1" colspan="1"><p>12. Estado Civil:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>13: Nacionalidade:</p></td>      <td rowspan="1" colspan="1"><p>14. Sexo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>15. Escolaridade:</p></td>      <td rowspan="1" colspan="1"><p>16. Profissão:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>17 Passaporte:</p></td>      <td rowspan="1" colspan="1"><p>18. Data de validade do Passaporte:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">2. Nome:</td></tr>
+<tr><td colspan="3">3. Filiação:<br>Pai:<br>Mãe</td></tr>
+<tr><td colspan="2">4. CPF:</td><td>5. Data de Nascimento:</td></tr>
+<tr><td colspan="3">6. Endereço:</td></tr>
+<tr><td>7. Cidade:</td><td>8.UF:</td><td>9.CEP:</td></tr>
+<tr><td colspan="3">10. Correio Eletrônico (e-mail):</td></tr>
+<tr><td colspan="2">11. Telefone:</td><td>12. Estado Civil:</td></tr>
+<tr><td colspan="2">13: Nacionalidade:</td><td>14. Sexo:</td></tr>
+<tr><td colspan="2">15. Escolaridade:</td><td>16. Profissão:</td></tr>
+<tr><td colspan="2">17 Passaporte:</td><td>18. Data de validade do Passaporte:</td></tr>
+</table>
 
 2\. DA JUSTIFICATIVA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Justificativa da permanência do imigrante no País:</p><p></p></td>     </tr>    </tbody>   </table>
+Justificativa da permanência do imigrante no País:
 
 3\. DO REPRESENTENTE LEGAL: (preencher quando se fizer representar por procurador)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF/CNPJ:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Correio eletrônico:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Nome:</td></tr>
+<tr><td>CPF/CNPJ:</td><td></td><td>Correio eletrônico:</td></tr>
+</table>
 
 4\. TERMO DE RESPONSABILIDADE:
 

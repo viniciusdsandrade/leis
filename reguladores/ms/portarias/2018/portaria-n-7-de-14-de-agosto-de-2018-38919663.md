@@ -31,19 +31,27 @@ Considerando o constante dos autos do processo nº 25000.123696/2018-18, resolve
 
 Unimed Vitória Cooperativa de Trabalho Médico - ANS n° 357391
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Thayana Pereira Roncheti</p></td><td><p>101.368.877-59</p></td><td><p>COREN-ES 394.131</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Thayana Pereira Roncheti | 101.368.877-59 | COREN-ES 394.131 |
 
 Unimed do Estado de São Paulo - Federação Estadual das Cooperativas Médicas- ANS n° 319996
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>José Wilson Gambier Costa</p></td><td><p>750.069.368-00</p></td><td><p>CRM- SP 20747</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| José Wilson Gambier Costa | 750.069.368-00 | CRM- SP 20747 |
 
 Unimed-Rio Cooperativa de Trabalho Médico do Rio de Janeiro Ltda- ANS n°39332-1
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Aline de Souza Boechat</p></td><td><p>072.217.827-17</p></td><td><p>CRM- RJ 52-68705-7</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Aline de Souza Boechat | 072.217.827-17 | CRM- RJ 52-68705-7 |
 
 **Art. 2º** - Descadastrar a profissional de saúde, da atribuição de auditora da Operadora de Planos Privados de Assistência á Saúde - Consaúde S/S Ltda - ANS n° 35072-9, abaixo:
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Vanessa Alves de Lima</p></td><td><p>005.553.449-08</p></td><td><p>CRM-PR 21016</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Vanessa Alves de Lima | 005.553.449-08 | CRM-PR 21016 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

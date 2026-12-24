@@ -37,10 +37,19 @@ ELISABETE RIBEIRO ALCÂNTARA LOPES
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Museu do Índio</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleos</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FG-3</p></td>     </tr>    </tbody>   </table>
+| Museu do Índio | 1 | Diretor | DAS 101.4 |
+| --- | --- | --- | --- |
+| Coordenação | 2 | Coordenador | DAS 101.3 |
+| Coordenação | 2 | Coordenador | FCPE 101.3 |
+| Serviço | 3 | Chefe | DAS 101.1 |
+| Serviço | 6 | Chefe | FCPE 101.1 |
+| Centro | 2 | Chefe | FCPE 101.1 |
+| Núcleos | 9 | Chefe | FG-3 |
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenações Técnicas Locais</p></td>      <td rowspan="1" colspan="1"><p>122</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenações Técnicas Locais</p></td>      <td rowspan="1" colspan="1"><p>118</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.1</p></td>     </tr>    </tbody>   </table>
+| Coordenações Técnicas Locais | 122 | Chefe | DAS 101.1 |
+| --- | --- | --- | --- |
+| Coordenações Técnicas Locais | 118 | Chefe | FCPE 101.1 |
 
 ........................................................................................................................" (NR)

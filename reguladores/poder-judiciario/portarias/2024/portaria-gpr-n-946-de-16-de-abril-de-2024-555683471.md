@@ -21,11 +21,32 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E TERRITÓRIOS, no uso 
 
 **Art. 1º** Agregar os valores das Funções Comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7843</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Coordenadoria de Apoio Extraordinário - CAE</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3978</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Coordenadoria de Apoio Extraordinário - CAE</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4247</p></td>      <td rowspan="1" colspan="1"><p>FC-01 da Secretaria-Geral da Corregedoria - SGC</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5190</p></td>      <td rowspan="1" colspan="1"><p>FC-01 do Gabinete da Secretaria-Geral da Corregedoria - SGC</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>3553</p></td>      <td rowspan="1" colspan="1"><p>FC-03 de Encarregado do Posto de Distribuição de Mandados do Fórum José Júlio Leal Fagundes - PDMJLF</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7804</p></td>      <td rowspan="1" colspan="1"><p>FC-01 do Núcleo Permanente de Plantão Judicial - NUPLA</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.001,54</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>código FC</td><td>origem (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>7843</td><td>FC-05 da Coordenadoria de Apoio Extraordinário - CAE</td><td>R$ 2.508,30</td></tr>
+<tr><td>2</td><td>3978</td><td>FC-05 da Coordenadoria de Apoio Extraordinário - CAE</td><td>R$ 2.508,30</td></tr>
+<tr><td>3</td><td>4247</td><td>FC-01 da Secretaria-Geral da Corregedoria - SGC</td><td>R$ 1.145,14</td></tr>
+<tr><td>4</td><td>5190</td><td>FC-01 do Gabinete da Secretaria-Geral da Corregedoria - SGC</td><td>R$ 1.145,14</td></tr>
+<tr><td>5</td><td>3553</td><td>FC-03 de Encarregado do Posto de Distribuição de Mandados do Fórum José Júlio Leal Fagundes - PDMJLF</td><td>R$ 1.549,52</td></tr>
+<tr><td>6</td><td>7804</td><td>FC-01 do Núcleo Permanente de Plantão Judicial - NUPLA</td><td>R$ 1.145,14</td></tr>
+<tr><td colspan="3">total</td><td>R$ 10.001,54</td></tr>
+</table>
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação das Funções Comissionadas abaixo relacionadas, destinando-a conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Coordenadoria de Apoio Extraordinário - CAE</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Coordenadoria de Apoio Extraordinário - CAE</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Coordenadoria de Apoio Extraordinário - CAE</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>FC-02 da Secretaria-Geral da Corregedoria</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.331,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>FC-02 do Gabinete da Secretaria-Geral da Corregedoria</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.331,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Secretaria-Geral da Corregedoria</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.819,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 181,64</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>destino (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>FC-03 da Coordenadoria de Apoio Extraordinário - CAE</td><td>R$ 1.549,52</td></tr>
+<tr><td>2</td><td>FC-03 da Coordenadoria de Apoio Extraordinário - CAE</td><td>R$ 1.549,52</td></tr>
+<tr><td>3</td><td>FC-03 da Coordenadoria de Apoio Extraordinário - CAE</td><td>R$ 1.549,52</td></tr>
+<tr><td>4</td><td>FC-02 da Secretaria-Geral da Corregedoria</td><td>R$ 1.331,52</td></tr>
+<tr><td>5</td><td>FC-02 do Gabinete da Secretaria-Geral da Corregedoria</td><td>R$ 1.331,52</td></tr>
+<tr><td>6</td><td>FC-05 da Secretaria-Geral da Corregedoria</td><td>R$ 2.508,30</td></tr>
+<tr><td colspan="2">total</td><td>R$ 9.819,90</td></tr>
+<tr><td colspan="2">saldo</td><td>R$ 181,64</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

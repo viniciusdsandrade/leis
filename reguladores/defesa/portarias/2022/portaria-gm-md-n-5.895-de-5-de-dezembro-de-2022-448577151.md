@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 38 a Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CREDENCIAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>MOTOROLA SOLUTIONS LTDA</p></td>      <td rowspan="1" colspan="1"><p>10.652.730/0001-20</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 2.019/MD, de 16 de setembro de 2015</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ | PORTARIA DE CREDENCIAMENTO |
+| --- | --- | --- | --- |
+| 1. | MOTOROLA SOLUTIONS LTDA | 10.652.730/0001-20 | Portaria nº 2.019/MD, de 16 de setembro de 2015 |
 
 **Art. 2°** Esta Portaria entra em vigor na data de sua publicação.
 

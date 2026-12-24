@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65829/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65829/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65829"
-sha256_texto: "684180b7cbfe1ae3d6a605846e97cda2a16b9f999d25beb207bf33fb1a98e487"
+sha256_texto: "229264185dcbec1c7e4db8c38536ba1fcf709998ef4960a2116b63c52859eed0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 65, de 1º de julho de 2015
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 **Artigo 1º.** Declarar a nulidade da inscrição, no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, com efeitos a partir de 25/06/2003, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARJOS  			EQUIPS.INDAIS.SA.</p>  		</td>  		<td>  			<p>05.718.932/0001-98</p>  		</td>  		<td>  			<p>19985.722041/2015-37</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| MARJOS EQUIPS.INDAIS.SA. | 05.718.932/0001-98 | 19985.722041/2015-37 |
 
 ARTHUR CEZAR ROCHA CAZELLA

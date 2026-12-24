@@ -29,8 +29,37 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 71000 - Encargos Financeiros da União</p></td></tr><tr><td><p>UNIDADE: 71101 - Recursos sob Supervisão do Ministério da Fazenda</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0909</p></td><td><p>Operações Especiais: Outros Encargos Especiais</p></td><td><p>1.125.178.070</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 846</p></td><td><p>0909 000K</p></td><td><p>Subvenção Econômica em Operações de Financiamento no âmbito do Programa de Sustentação do Investimento - PSI e do Programa Emergencial de Reconstrução de Municípios Afetados por Desastres Naturais (Leis nº 12.096, de 2009 e nº 12.409, de 2011)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.062.778.070</p></td></tr><tr><td><p>28 846</p></td><td><p>0909 000K 0001</p></td><td><p>Subvenção Econômica em Operações de Financiamento no âmbito do Programa de Sustentação do Investimento - PSI e do Programa Emergencial de Reconstrução de Municípios Afetados por Desastres Naturais (Leis nº 12.096, de 2009 e nº 12.409, de 2011) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.062.778.070</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>144</p></td><td><p>1.062.778.070</p></td></tr><tr><td><p>28 846</p></td><td><p>0909 0265</p></td><td><p>Indenizações e Restituições relativas ao Programa de Garantia da Atividade Agropecuária - PROAGRO (Lei nº 8.171, de 1991)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>62.400.000</p></td></tr><tr><td><p>28 846</p></td><td><p>0909 0265 0001</p></td><td><p>Indenizações e Restituições relativas ao Programa de Garantia da Atividade Agropecuária - PROAGRO (Lei nº 8.171, de 1991) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>62.400.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>62.400.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.125.178.070</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.125.178.070</p></td></tr></table>
+| ÓRGÃO: 71000 - Encargos Financeiros da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 71101 - Recursos sob Supervisão do Ministério da Fazenda |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0909 | Operações Especiais: Outros Encargos Especiais | 1.125.178.070 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 0909 000K | Subvenção Econômica em Operações de Financiamento no âmbito do Programa de Sustentação do Investimento - PSI e do Programa Emergencial de Reconstrução de Municípios Afetados por Desastres Naturais (Leis nº 12.096, de 2009 e nº 12.409, de 2011) |  |  |  |  |  |  | 1.062.778.070 |
+| 28 846 | 0909 000K 0001 | Subvenção Econômica em Operações de Financiamento no âmbito do Programa de Sustentação do Investimento - PSI e do Programa Emergencial de Reconstrução de Municípios Afetados por Desastres Naturais (Leis nº 12.096, de 2009 e nº 12.409, de 2011) - Nacional |  |  |  |  |  |  | 1.062.778.070 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 144 | 1.062.778.070 |
+| 28 846 | 0909 0265 | Indenizações e Restituições relativas ao Programa de Garantia da Atividade Agropecuária - PROAGRO (Lei nº 8.171, de 1991) |  |  |  |  |  |  | 62.400.000 |
+| 28 846 | 0909 0265 0001 | Indenizações e Restituições relativas ao Programa de Garantia da Atividade Agropecuária - PROAGRO (Lei nº 8.171, de 1991) - Nacional |  |  |  |  |  |  | 62.400.000 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 300 | 62.400.000 |
+| TOTAL - FISCAL | 1.125.178.070 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.125.178.070 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 40000 - Ministério do Trabalho</p></td></tr><tr><td><p>UNIDADE: 40901 - Fundo de Amparo ao Trabalhador</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2071</p></td><td><p>Promoção do Trabalho Decente e Economia Solidária</p></td><td><p>1.125.178.070</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>11 331</p></td><td><p>2071 00H4</p></td><td><p>Seguro Desemprego</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.125.178.070</p></td></tr><tr><td><p>11 331</p></td><td><p>2071 00H4 0001</p></td><td><p>Seguro Desemprego - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.125.178.070</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>180</p></td><td><p>1.125.178.070</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>1.125.178.070</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.125.178.070</p></td></tr><tr><td></td><td></td></tr></table>
+| ÓRGÃO: 40000 - Ministério do Trabalho |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 40901 - Fundo de Amparo ao Trabalhador |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2071 | Promoção do Trabalho Decente e Economia Solidária | 1.125.178.070 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 11 331 | 2071 00H4 | Seguro Desemprego |  |  |  |  |  |  | 1.125.178.070 |
+| 11 331 | 2071 00H4 0001 | Seguro Desemprego - Nacional |  |  |  |  |  |  | 1.125.178.070 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 180 | 1.125.178.070 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 1.125.178.070 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.125.178.070 |  |  |  |  |  |  |  |  |

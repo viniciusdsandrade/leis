@@ -27,4 +27,6 @@ CARLOS EDUARDO MORENO SAMPAIO
 
 ## ANEXO I — RESULTADOS FINAIS - PARTICIPANTE APROVADO SUBJUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CO_INSCRICAO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>211120210394327</p></td>      <td rowspan="1" colspan="1"><p>JUCIELY GRANJA</p></td>     </tr>    </tbody>   </table>
+| **Nº** | **CO\_INSCRICAO** | **NOME** |
+| --- | --- | --- |
+| 1 | 211120210394327 | JUCIELY GRANJA |

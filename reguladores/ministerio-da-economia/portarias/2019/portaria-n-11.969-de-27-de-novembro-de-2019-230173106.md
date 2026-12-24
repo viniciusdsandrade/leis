@@ -31,4 +31,32 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXOS
 
-<table><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52101 - Ministério da Defesa - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>7.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 153</p></td><td><p>2058 218X</p></td><td><p>Operações de Garantia da Lei e da Ordem</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.000.000</p></td></tr><tr><td><p>05 153</p></td><td><p>2058 218X 0001</p></td><td><p>Operações de Garantia da Lei e da Ordem - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>6.706.002</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>293.998</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>7.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>7.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52101 - Ministério da Defesa - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>7.000.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 542</p></td><td><p>2058 15P5</p></td><td><p>Implantação do Sistema Amazônia - SAR</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.000.000</p></td></tr><tr><td><p>05 542</p></td><td><p>2058 15P5 0010</p></td><td><p>Implantação do Sistema Amazônia - SAR - Na Região Norte</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>181</p></td><td><p>1.855.030</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>181</p></td><td><p>5.144.970</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>7.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>7.000.000</p></td></tr></table>
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 52101 - Ministério da Defesa - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2058 | Defesa Nacional | 7.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 05 153 | 2058 218X | Operações de Garantia da Lei e da Ordem |  |  |  |  |  |  | 7.000.000 |
+| 05 153 | 2058 218X 0001 | Operações de Garantia da Lei e da Ordem - Nacional |  |  |  |  |  |  | 7.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 300 | 6.706.002 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 300 | 293.998 |
+| TOTAL - FISCAL | 7.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 7.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52101 - Ministério da Defesa - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2058 | Defesa Nacional | 7.000.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 05 542 | 2058 15P5 | Implantação do Sistema Amazônia - SAR |  |  |  |  |  |  | 7.000.000 |
+| 05 542 | 2058 15P5 0010 | Implantação do Sistema Amazônia - SAR - Na Região Norte |  |  |  |  |  |  | 7.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 181 | 1.855.030 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 181 | 5.144.970 |
+| TOTAL - FISCAL | 7.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 7.000.000 |  |  |  |  |  |  |  |  |

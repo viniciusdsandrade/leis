@@ -197,7 +197,10 @@ Tabela 1 - Limites máximos de emissão de poluentes no ciclo dinamométrico par
 
 Valores expressos em mg/km
 
-<table><tr></tr><tr><td><p>Ano</p></td><td><p>Modelos</p></td><td><p>CO</p></td><td><p>THC(1)</p></td><td><p>NMHC</p></td><td><p>NOx</p></td><td><p>MP(2)</p></td><td><p>Aldeídos</p></td><td><p>CO2</p></td></tr><tr><td><p>01/01/2023</p></td><td><p>Para os novos</p></td><td><p>1.000</p></td><td><p>100</p></td><td><p>68</p></td><td><p>60</p></td><td><p>4,5</p></td><td><p>20 ou 30(3)</p></td><td><p>Informar</p></td></tr><tr><td><p>01/01/2025</p></td><td><p>Para todos</p></td><td><p>1.000</p></td><td><p>100</p></td><td><p>68</p></td><td><p>60</p></td><td><p>4,5</p></td><td><p>20</p></td><td><p>Informar</p></td></tr></table>
+| Ano | Modelos | CO | THC(1) | NMHC | NOx | MP(2) | Aldeídos | CO2 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01/01/2023 | Para os novos | 1.000 | 100 | 68 | 60 | 4,5 | 20 ou 30(3) | Informar |
+| 01/01/2025 | Para todos | 1.000 | 100 | 68 | 60 | 4,5 | 20 | Informar |
 
 (1) Limite a ser respeitado apenas por veículos que utilizem gás natural como combustível.
 
@@ -207,7 +210,10 @@ Valores expressos em mg/km
 
 Tabela 2 - Limites máximos de emissão de poluentes em marcha lenta e acima de 2000 rpm para a Fase do PROMOT M5. Valores expressos em ppm (partes por milhão, em volume).
 
-<table><tr></tr><tr><td><p>Ano</p></td><td><p>Modelos</p></td><td><p>CO(1) (marcha lenta)</p></td><td><p>CO(1 ) ( ³ 2000 rpm)</p></td><td><p>HC(1,2) (marcha lenta)</p></td></tr><tr><td><p>01/01/2023</p></td><td><p>Para os novos</p></td><td><p>5.000</p></td><td><p>3.000</p></td><td><p>50</p></td></tr><tr><td><p>01/01/2025</p></td><td><p>Para todos</p></td><td><p>5.000</p></td><td><p>3.000</p></td><td><p>50</p></td></tr></table>
+| Ano | Modelos | CO(1) (marcha lenta) | CO(1 ) ( ³ 2000 rpm) | HC(1,2) (marcha lenta) |
+| --- | --- | --- | --- | --- |
+| 01/01/2023 | Para os novos | 5.000 | 3.000 | 50 |
+| 01/01/2025 | Para todos | 5.000 | 3.000 | 50 |
 
 (1) Valores corrigidos pelo fator de diluição conforme definido na Resolução CONAMA 418/2009. O fator de diluição deve ser inferior a 2,5.
 

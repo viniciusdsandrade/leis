@@ -31,4 +31,16 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social</p></td><td><p>TAF</p></td><td><p>CNPJ</p></td></tr><tr><td><p>AM DOS SANTOS TRANSPORTES PAZUTI EIRELI ME</p></td><td><p>35.1417</p></td><td><p>15.057.586/0001-06</p></td></tr><tr><td><p>CIARELLI VIAGENS E TURISMO LTDA</p></td><td><p>31.4677</p></td><td><p>06.296.474/0001-09</p></td></tr><tr><td><p>CMX SERVIÇO DE TRANSPORTE E LOGISTICA LTDA</p></td><td><p>33.2931</p></td><td><p>26.253.624/0001-04</p></td></tr><tr><td><p>KIN-GUIN TURISMO E TRANSPORTES LTDA</p></td><td><p>35.0067</p></td><td><p>67.431.650/0001-62</p></td></tr><tr><td><p>LÍDER TRANSPORTE &amp; SERVIÇOS ARAGUARI LTDA - ME</p></td><td><p>31.1022</p></td><td><p>18.647.493/0001-11</p></td></tr><tr><td><p>MAIWATUR AGÊNCIA DE VIAGENS LTDA- EPP</p></td><td><p>42.8821</p></td><td><p>00.752.115/0001-32</p></td></tr><tr><td><p>MDK LOCAÇÃO E VIAGENS EIRELI</p></td><td><p>33.1913</p></td><td><p>24.671.161/0001-75</p></td></tr><tr><td><p>MOURA &amp; ROSÁRIO SERVIÇOS DE TRANSPORTES LTDA</p></td><td><p>00.1599</p></td><td><p>08.170.092/0001-60</p></td></tr><tr><td><p>REPÚBLICA TRANSPORTE E TURISMO LTDA</p></td><td><p>41.1151</p></td><td><p>26.569.462/0001-18</p></td></tr><tr><td><p>SÃO MATHEUS BADY BASSITT TRANSPORTES E TURISMO LTDA</p></td><td><p>35.8799</p></td><td><p>16.951.036/0001-90</p></td></tr><tr><td><p>TRANSPORTE NOSSA SENHORA APARECIDA EIRELI</p></td><td><p>31.0787</p></td><td><p>17.209.520/0001-01</p></td></tr></table>
+| Razão Social | TAF | CNPJ |
+| --- | --- | --- |
+| AM DOS SANTOS TRANSPORTES PAZUTI EIRELI ME | 35.1417 | 15.057.586/0001-06 |
+| CIARELLI VIAGENS E TURISMO LTDA | 31.4677 | 06.296.474/0001-09 |
+| CMX SERVIÇO DE TRANSPORTE E LOGISTICA LTDA | 33.2931 | 26.253.624/0001-04 |
+| KIN-GUIN TURISMO E TRANSPORTES LTDA | 35.0067 | 67.431.650/0001-62 |
+| LÍDER TRANSPORTE &amp; SERVIÇOS ARAGUARI LTDA - ME | 31.1022 | 18.647.493/0001-11 |
+| MAIWATUR AGÊNCIA DE VIAGENS LTDA- EPP | 42.8821 | 00.752.115/0001-32 |
+| MDK LOCAÇÃO E VIAGENS EIRELI | 33.1913 | 24.671.161/0001-75 |
+| MOURA &amp; ROSÁRIO SERVIÇOS DE TRANSPORTES LTDA | 00.1599 | 08.170.092/0001-60 |
+| REPÚBLICA TRANSPORTE E TURISMO LTDA | 41.1151 | 26.569.462/0001-18 |
+| SÃO MATHEUS BADY BASSITT TRANSPORTES E TURISMO LTDA | 35.8799 | 16.951.036/0001-90 |
+| TRANSPORTE NOSSA SENHORA APARECIDA EIRELI | 31.0787 | 17.209.520/0001-01 |

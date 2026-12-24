@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50600/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50600/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50600"
-sha256_texto: "222fde56f53b66741e317a53aad064e1a3812a78dbf99a7781b64d972bc16b14"
+sha256_texto: "b8519739e7d59a50a470b0c4bbe6a8e81f3272445421c199764be1552190d918"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 40, de 12 de março de 2014
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso
 
 **Art. 1º** INCLUIR no registro de Ajudante de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF Nº REGISTRO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>Nº do processo </p>    </td>   </tr>   <tr>    <td>    <p>008.983.740-14 </p>    </td>    <td>    <p>SUANATA BRUNA CRISTOVON    LUCKMANN </p>    </td>    <td>    <p>11020.720629/2014-61 </p>    </td>   </tr>  </table>
+| CPF Nº REGISTRO | NOME | Nº do processo |
+| --- | --- | --- |
+| 008.983.740-14 | SUANATA BRUNA CRISTOVON LUCKMANN | 11020.720629/2014-61 |
 
 **Art. 2º** Este ato entrará em vigor na data da sua publicação no Diário Oficial da União
 

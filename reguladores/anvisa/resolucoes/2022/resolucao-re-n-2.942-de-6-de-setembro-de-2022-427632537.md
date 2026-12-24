@@ -27,4 +27,6 @@ CLAUDIOSVAM MARTINS ALVES DE SOUSA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº de Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da petição/Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Desistência</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56.994.502/0001-30</p></td>      <td rowspan="1" colspan="1"><p>25351.029961/2019-65</p></td>      <td rowspan="1" colspan="1"><p>3666328/21-0</p></td>      <td rowspan="1" colspan="1"><p><strong>4574007/22-2</strong></p></td>      <td rowspan="1" colspan="1"><p>10820 - ENSAIOS CLÍNICOS - Modificação de DDCM - Alteração que potencialmente gera impacto na qualidade ou segurança do produto sob investigação</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº de Processo** | **Expediente da petição/Processo** | **Expediente do Pedido de Desistência** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| 56.994.502/0001-30 | 25351.029961/2019-65 | 3666328/21-0 | **4574007/22-2** | 10820 - ENSAIOS CLÍNICOS - Modificação de DDCM - Alteração que potencialmente gera impacto na qualidade ou segurança do produto sob investigação |

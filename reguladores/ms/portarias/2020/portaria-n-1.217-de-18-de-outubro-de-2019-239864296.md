@@ -31,7 +31,18 @@ Considerando as informações da Nota técnica nº 655/2019-CGEAF/DAF/SCTIE/MS, 
 
 Art.1º- Ficam alterados os atributos para medicamentos pertencentes ao CEAF conforme se seguem:
 
-<table><tr></tr><tr><td><p>Medicamento</p></td><td><p>Alterações</p></td></tr><tr><td><p>06.04.35.001-5-SILDENAFILA 20 MG (POR COMPRIMIDO)</p></td><td><p>Valor SA: R$0,00 - Val. total ambulatorial: R$0,00</p></td></tr><tr><td><p>06.04.28.010-6 METILPREDNISOLONA 500 MG INJETÁVEL (POR AMPOLA)</p></td><td><p>CID: H15.0, H20.1, H30.1, H30.2, H30.8 (inclusão)</p></td></tr><tr><td><p>06.04.34.001-0 CICLOSPORINA 10 MG (POR CÁPSULA)</p></td><td><p>CID: H15.0, H20.1 (inclusão)</p></td></tr><tr><td><p>06.04.34.002-8 CICLOSPORINA 25 MG (POR CÁPSULA)</p></td><td><p>CID: H15.0, H20.1 (inclusão)</p></td></tr><tr><td><p>06.04.34.003-6 CICLOSPORINA 50 MG ( POR CÁPSULA)</p></td><td><p>CID; H15.0, H20.1 (inclusão)</p></td></tr><tr><td><p>06.04.34.004-4 CICLOSPORINA 100 MG (POR CÁPSULA)</p></td><td><p>CID: H15.0, H20.1 (inclusão)</p></td></tr><tr><td><p>06.04.34.005-2 CICLOSPORINA 100 MG/ML SOLUÇÃO ORAL (POR FRASCO DE 50 ML)</p></td><td><p>CID: H15.0, H20.1 (inclusão)</p></td></tr><tr><td><p>06.04.38.006-2 ADALIMUMABE 40 MG INJETÁVEL (POR SERINGA PREENCHIDA)</p></td><td><p>CID; H15.0, H20.1, H30.1, H30.2, H30.8, L73.2 (inclusão) QUANTIDADE MÁXIMA: 7</p></td></tr><tr><td><p>06.04.38.002-0 ETANERCEPTE 25 MG (POR FRASCO AMPOLA)</p></td><td><p>IDADE MÁXIMA: 18 ANOS</p></td></tr><tr><td><p>06.04.53.001-3 AZATIOPRINA 20 MG (POR COMPRIMIDO)</p></td><td><p>CID: H15.0, H20.1 (inclusão)</p></td></tr></table>
+| Medicamento | Alterações |
+| --- | --- |
+| 06.04.35.001-5-SILDENAFILA 20 MG (POR COMPRIMIDO) | Valor SA: R$0,00 - Val. total ambulatorial: R$0,00 |
+| 06.04.28.010-6 METILPREDNISOLONA 500 MG INJETÁVEL (POR AMPOLA) | CID: H15.0, H20.1, H30.1, H30.2, H30.8 (inclusão) |
+| 06.04.34.001-0 CICLOSPORINA 10 MG (POR CÁPSULA) | CID: H15.0, H20.1 (inclusão) |
+| 06.04.34.002-8 CICLOSPORINA 25 MG (POR CÁPSULA) | CID: H15.0, H20.1 (inclusão) |
+| 06.04.34.003-6 CICLOSPORINA 50 MG ( POR CÁPSULA) | CID; H15.0, H20.1 (inclusão) |
+| 06.04.34.004-4 CICLOSPORINA 100 MG (POR CÁPSULA) | CID: H15.0, H20.1 (inclusão) |
+| 06.04.34.005-2 CICLOSPORINA 100 MG/ML SOLUÇÃO ORAL (POR FRASCO DE 50 ML) | CID: H15.0, H20.1 (inclusão) |
+| 06.04.38.006-2 ADALIMUMABE 40 MG INJETÁVEL (POR SERINGA PREENCHIDA) | CID; H15.0, H20.1, H30.1, H30.2, H30.8, L73.2 (inclusão) QUANTIDADE MÁXIMA: 7 |
+| 06.04.38.002-0 ETANERCEPTE 25 MG (POR FRASCO AMPOLA) | IDADE MÁXIMA: 18 ANOS |
+| 06.04.53.001-3 AZATIOPRINA 20 MG (POR COMPRIMIDO) | CID: H15.0, H20.1 (inclusão) |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão dos Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle, da Secretaria de Atenção Especializada à Saúde (CGSI/DRAC/SAES) a adoção de providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS (SIGTAP) e o Sistema de Informação Ambulatorial do SUS (SIA/SUS) com vistas a implantar as alterações dispostas nesta Portaria
 

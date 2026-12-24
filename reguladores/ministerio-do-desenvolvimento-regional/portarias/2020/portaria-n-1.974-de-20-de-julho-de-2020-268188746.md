@@ -39,4 +39,8 @@ IGOR MONTEZUMA
 
 ANEXO - QUADRO DE VAGAS PARA FINS DE PROMOÇÃO NO PECMA - ANO 2020
 
-<table><tr></tr><tr><td><p>Cargos do PECMA no quadro de pessoal do MDR</p></td><td><p>Classe A</p></td><td><p>Classe B</p></td><td><p>Classe C</p></td><td><p>Classe Especial "S"</p></td></tr><tr><td></td><td><p>25%</p></td><td><p>35%</p></td><td><p>20%</p></td><td><p>20%</p></td></tr><tr><td></td><td><p>Total de Vagas</p></td><td><p>Vagas Ocupadas</p></td><td><p>Total de Vagas</p></td><td><p>Vagas Ocupadas</p></td><td><p>Vagas para promoção</p></td><td><p>Total de Vagas</p></td><td><p>Vagas Ocupadas</p></td><td><p>Vagas para promoção</p></td><td><p>Total de Vagas</p></td><td><p>Vagas Ocupadas</p></td><td><p>Vagas para promoção</p></td></tr><tr><td><p>6</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td></tr></table>
+| Cargos do PECMA no quadro de pessoal do MDR | Classe A | Classe B | Classe C | Classe Especial "S" |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 25% | 35% | 20% | 20% |  |  |  |  |  |  |  |
+|  | Total de Vagas | Vagas Ocupadas | Total de Vagas | Vagas Ocupadas | Vagas para promoção | Total de Vagas | Vagas Ocupadas | Vagas para promoção | Total de Vagas | Vagas Ocupadas | Vagas para promoção |
+| 6 | 1 | 0 | 2 | 1 | 1 | 2 | 2 | 0 | 1 | 0 | 1 |

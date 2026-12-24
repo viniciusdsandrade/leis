@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48476/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48476/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48476"
-sha256_texto: "778f46f43df3b598b164e38503ccbc402d8b03b34b02dbb9d3f4d8543a620a0d"
+sha256_texto: "4102ca24d8339c37ebf10b7612a66dc844b049cc4abaedd05867600aa0521d23"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 29, de 10 de dezembro de 2013
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>19.765.635/0001-08 </p>    </td>   </tr>   <tr>    <td>    <p>25.723.651/0001-30 </p>    </td>   </tr>  </table>
+19.765.635/0001-08
+
+25.723.651/0001-30

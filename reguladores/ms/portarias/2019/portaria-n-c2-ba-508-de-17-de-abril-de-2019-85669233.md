@@ -29,7 +29,16 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado, o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>RS</p></td></tr><tr><td><p>Município</p></td><td><p>Cachoeirinha</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>Hospital Padre Jeremias - Fundação Universitária de Cardiologia</p></td></tr><tr><td><p>Gestão</p></td><td><p>Estadual</p></td></tr><tr><td><p>CNES</p></td><td><p>2232103</p></td></tr><tr><td><p>Proposta SAIPS</p></td><td><p>46.534</p></td></tr><tr><td><p>Tipo de Leito e Código de Habilitação</p></td><td><p>UCINCo - Cód 28.02</p></td></tr><tr><td><p>Leitos Novos SUS</p></td><td><p>10 leitos UCINCo</p></td></tr><tr><td><p>Total leitos UCINCo Habilitados SUS</p></td><td><p>10 leitos UCINCo - Cód 28.02</p></td></tr></table>
+| UF | RS |
+| --- | --- |
+| Município | Cachoeirinha |
+| Estabelecimento | Hospital Padre Jeremias - Fundação Universitária de Cardiologia |
+| Gestão | Estadual |
+| CNES | 2232103 |
+| Proposta SAIPS | 46.534 |
+| Tipo de Leito e Código de Habilitação | UCINCo - Cód 28.02 |
+| Leitos Novos SUS | 10 leitos UCINCo |
+| Total leitos UCINCo Habilitados SUS | 10 leitos UCINCo - Cód 28.02 |
 
 Parágrafo Único. Considerando a qualificação dos 10 leitos de Unidade de Cuidados Intermediários - código 28.01, para Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo - Código 28.02, com a publicação desta Portaria, os 10 leitos de UCI (28.01), serão automaticamente desabilitados do módulo do Cadastro Nacional de Estabelecimentos de Saúde - CNES.
 

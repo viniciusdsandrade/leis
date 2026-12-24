@@ -33,7 +33,70 @@ C O N V Ê N I O
 
 “ANEXO I
 
-<table><tbody><tr><td> <p>ESTADO</p> <p>Decreto Estadual</p> </td> <td> <p>MUNICÍPIO</p> </td> </tr><tr><td> <p>Decreto nº 15.068, de 29 de janeiro de 2013</p> </td> <td> <p>1. Agricolândia</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>2. Altos</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>3. Alvorada do Gurgueia</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>4. Amarante</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>5. Angical do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>6. Barra D´Alcântara</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>7. Barras</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>8. Batalha</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>9. Bocaína</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>10. Bom Jesus</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>11. Bom Princípio</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>12. Boqueirão do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>13. Brejo do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>14. Campo Maior</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>15. Capitão de Campos</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>16. Caraúbas do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>17. Caridade do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>18. Caxingó</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>19. Cocal de Telha</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>20. Coivaras</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>21. Colônia do Gurguéia</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>22. Corrente</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>23. Cristalândia do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>24. Curralinhos</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>25. Domingos Mourão</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>26. Esperantina</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>27. Floriano</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>28. Francisco Macedo</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>29. Hugo Napoleão</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>30. Jardim do Mulato</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>31. Jerumenha</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>32. Joaquim Pires</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>33. Joca Marques</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>34. José de Freitas</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>35. Luis Correia</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>36. Luzilândia</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>37. Miguel Alves</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>38. Monsenhor Gil</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>39. Morro do Chapéu do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>40. Nossa Senhora de Nazaré</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>41. Olho D’Água do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>42. Parnaguá</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>43. Passagem Franca do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>44. Paulistana</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>45. Piracuruca</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>46. Piripiri</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>47. Redenção do Gurguéia</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>48. Ribeira do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>49. Rio Grande do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>50. São Felix do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>51. São Gonçalo do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>52. São João da Canabrava</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>53. São João do Arraial</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>54. São José do Divino</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>55. São Miguel da Baixa Grande</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>56. São Pedro do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>57. Sebastião Barros</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>58. Várzea Grande</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>59. Água Branca</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>60. Campo Largo do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>61. Juazeiro do Piauí</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>62. Palmeira do Piauí</p> </td> </tr></tbody></table>
+| ESTADO<br>Decreto Estadual | MUNICÍPIO |
+| --- | --- |
+| Decreto nº 15.068, de 29 de janeiro de 2013 | 1. Agricolândia |
+|  | 2. Altos |
+|  | 3. Alvorada do Gurgueia |
+|  | 4. Amarante |
+|  | 5. Angical do Piauí |
+|  | 6. Barra D´Alcântara |
+|  | 7. Barras |
+|  | 8. Batalha |
+|  | 9. Bocaína |
+|  | 10. Bom Jesus |
+|  | 11. Bom Princípio |
+|  | 12. Boqueirão do Piauí |
+|  | 13. Brejo do Piauí |
+|  | 14. Campo Maior |
+|  | 15. Capitão de Campos |
+|  | 16. Caraúbas do Piauí |
+|  | 17. Caridade do Piauí |
+|  | 18. Caxingó |
+|  | 19. Cocal de Telha |
+|  | 20. Coivaras |
+|  | 21. Colônia do Gurguéia |
+|  | 22. Corrente |
+|  | 23. Cristalândia do Piauí |
+|  | 24. Curralinhos |
+|  | 25. Domingos Mourão |
+|  | 26. Esperantina |
+|  | 27. Floriano |
+|  | 28. Francisco Macedo |
+|  | 29. Hugo Napoleão |
+|  | 30. Jardim do Mulato |
+|  | 31. Jerumenha |
+|  | 32. Joaquim Pires |
+|  | 33. Joca Marques |
+|  | 34. José de Freitas |
+|  | 35. Luis Correia |
+|  | 36. Luzilândia |
+|  | 37. Miguel Alves |
+|  | 38. Monsenhor Gil |
+|  | 39. Morro do Chapéu do Piauí |
+|  | 40. Nossa Senhora de Nazaré |
+|  | 41. Olho D’Água do Piauí |
+|  | 42. Parnaguá |
+|  | 43. Passagem Franca do Piauí |
+|  | 44. Paulistana |
+|  | 45. Piracuruca |
+|  | 46. Piripiri |
+|  | 47. Redenção do Gurguéia |
+|  | 48. Ribeira do Piauí |
+|  | 49. Rio Grande do Piauí |
+|  | 50. São Felix do Piauí |
+|  | 51. São Gonçalo do Piauí |
+|  | 52. São João da Canabrava |
+|  | 53. São João do Arraial |
+|  | 54. São José do Divino |
+|  | 55. São Miguel da Baixa Grande |
+|  | 56. São Pedro do Piauí |
+|  | 57. Sebastião Barros |
+|  | 58. Várzea Grande |
+|  | 59. Água Branca |
+|  | 60. Campo Largo do Piauí |
+|  | 61. Juazeiro do Piauí |
+|  | 62. Palmeira do Piauí |
 
 **Cláusula terceira** Ficam convalidados os procedimentos e benefícios adotados nas operações interestaduais com base nas disposições contidas no Convênio ICMS 54/12, destinadas ao Estado do Piauí no período compreendido entre 30 de janeiro de 2013 e a data da ratificação deste convênio.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64689/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64689/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64689"
-sha256_texto: "0103a9bca35792c8115c7879536aa973ad8232ebfaffa31c56d8ead17962938c"
+sha256_texto: "9df8d312f339d35de6d998c5472a869bdfe72c36b9206c659ae4d5cf2d3eeb29"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CBA nº 128, de 15 de maio de 2015
@@ -25,7 +25,9 @@ O Delegado da Receita Federal em Cuiabá-MT, no uso da atribuição que lhe conf
 
 **Art. 1º** Fica excluída do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional a pessoa jurídica, a seguir identificada, em virtude de infração ao disposto no art. 3º, §4º, inciso IV da Lei Complementar nº 123, de 2006, regulamentado pela Resolução Comitê Gestor do Simples Nacional (CGSN) nº 4, de 30 de maio de 2007 – Pessoa jurídica cujo titular ou sócio participe com mais de 10% (dez por cento) do capital de outra empresa não beneficiada por esta Lei Complementar, desde que a receita bruta global ultrapasse o limite de que trata o inciso II do caput deste artigo.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: OLIVO &amp; ZANDONADI ADVOGADOS ASSOCIADOS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			09.061.058/0001-10</p>  		</td>  	</tr>  </table>
+Nome Empresarial: OLIVO &amp; ZANDONADI ADVOGADOS ASSOCIADOS
+
+CNPJ: 09.061.058/0001-10
 
 **Art. 2º** Os efeitos da exclusão dar-se-ão a partir de 1º de janeiro de 2015, conforme disposto na alínea “a”, inciso III do art. 76 da Resolução CGSN nº 94, de 2011.
 

@@ -63,7 +63,17 @@ Modelo da tecnologia social de acesso à água nº 7: sistema pluvial multiuso c
 
 Tabela 1: Valor unitário de referência da tecnologia, por UF (considerando a alíquota máxima de ISS)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>Valor Unitário Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.491,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>R$ 25.065,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.189,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>R$ 27.324,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.287,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.338,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.501,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>R$ 24.363,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.307,53</p></td>     </tr>    </tbody>   </table>
+| UF | Valor Unitário Total |
+| --- | --- |
+| Acre | R$ 26.491,42 |
+| Amapá | R$ 25.065,92 |
+| Amazonas | R$ 26.189,71 |
+| Maranhão | R$ 27.324,92 |
+| Mato Grosso | R$ 26.287,73 |
+| Pará | R$ 26.338,14 |
+| Rondônia | R$ 26.501,46 |
+| Roraima | R$ 24.363,75 |
+| Tocantins | R$ 26.307,53 |
 
 4.1. Os valores unitários de referência incluem recursos para adimplemento do Imposto Sobre Serviços (ISS) e, com vistas à garantia da exequibilidade nos diferentes municípios, preveem a exação fiscal mais onerosa possível - alíquota máxima de 5% e base de cálculo aferida sem deduções, sendo que a definição dos valores unitários efetivos a serem estabelecidos nos editais de chamada pública e nos contratos celebrados deve considerar a exação efetiva do ISS a qual se submete cada entidade executora contratada.
 

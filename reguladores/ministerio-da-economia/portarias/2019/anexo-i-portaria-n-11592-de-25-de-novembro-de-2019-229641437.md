@@ -17,20 +17,92 @@ baixado_em: 2026-10-27
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 			<td> </td> 			<td> 			<p>Outras Alterações Orçamentárias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p> 			</td> 			<td> 			<p>Recurso de Todas as Fontes R$ 1,00</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>QUADRO SÍNTESE POR RECEITA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.1.0.00.00 - Tesouro</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL GERAL</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 	</tbody> </table>
+|  | Outras Alterações Orçamentárias |
+| --- | --- |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 238.854.354 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 238.854.354 |
+| 6.2.1.0.00.00 - Tesouro | 238.854.354 |
+| 6.2.1.3.00.00 - Saldos de Exercícios Anteriores | 238.854.354 |
+| TOTAL GERAL | 238.854.354 |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>TOTAL DE RECEITAS CORRENTES</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 	</tbody> </table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>TOTAL DE RECEITAS DE CAPITAL</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>ANEXO I</p> 			</td> 			<td> 			<p>Outras Alterações Orçamentárias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p> 			</td> 			<td> 			<p>Recurso de Todas as Fontes R$ 1,00</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>QUADRO SÍNTESE POR RECEITA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.1.0.00.00 - Tesouro</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL GERAL</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 	</tbody> </table>
+| TOTAL DE RECEITAS DE CAPITAL | 238.854.354 |
+| --- | --- |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 238.854.354 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 238.854.354 |
+| 6.2.1.0.00.00 - Tesouro | 238.854.354 |
+| 6.2.1.3.00.00 - Saldos de Exercícios Anteriores | 238.854.354 |
+| TOTAL GERAL | 238.854.354 |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>TOTAL DE RECEITAS CORRENTES</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL DE RECEITAS DE CAPITAL</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>ANEXO I</p> 			</td> 			<td> 			<p>Outras Alterações Orçamentárias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p> 			</td> 			<td> 			<p>Recurso de Todas as Fontes R$ 1,00</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>QUADRO SÍNTESE POR RECEITA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.1.0.00.00 - Tesouro</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL GERAL</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 	</tbody> </table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 238.854.354 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 238.854.354 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 238.854.354 |
+| 6.2.1.0.00.00 - Tesouro | 238.854.354 |
+| 6.2.1.3.00.00 - Saldos de Exercícios Anteriores | 238.854.354 |
+| TOTAL GERAL | 238.854.354 |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>TOTAL DE RECEITAS CORRENTES</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL DE RECEITAS DE CAPITAL</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>ANEXO II</p> 			</td> 			<td> 			<p>Outras Alterações Orçamentárias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p> 			</td> 			<td> 			<p>Recurso de Todas as Fontes R$ 1,00</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>QUADRO SÍNTESE POR RECEITA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p> 			</td> 			<td> 			<p>183.747.658</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.1.0.00.00 - Tesouro</p> 			</td> 			<td> 			<p>183.747.658</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.1.1.00.00 - Direto</p> 			</td> 			<td> 			<p>183.747.658</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.9.0.0.00.00 - Outros Recursos de Longo Prazo</p> 			</td> 			<td> 			<p>55.106.696</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.9.9.0.00.00 - Outras Fontes</p> 			</td> 			<td> 			<p>55.106.696</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL GERAL</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 	</tbody> </table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 238.854.354 |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 238.854.354 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 183.747.658 |
+| 6.2.1.0.00.00 - Tesouro | 183.747.658 |
+| 6.2.1.1.00.00 - Direto | 183.747.658 |
+| 6.9.0.0.00.00 - Outros Recursos de Longo Prazo | 55.106.696 |
+| 6.9.9.0.00.00 - Outras Fontes | 55.106.696 |
+| TOTAL GERAL | 238.854.354 |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>TOTAL DE RECEITAS CORRENTES</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 	</tbody> </table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>TOTAL DE RECEITAS DE CAPITAL</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>ANEXO II</p> 			</td> 			<td> 			<p>Outras Alterações Orçamentárias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p> 			</td> 			<td> 			<p>Recurso de Todas as Fontes R$ 1,00</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>QUADRO SÍNTESE POR RECEITA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p> 			</td> 			<td> 			<p>183.747.658</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.1.0.00.00 - Tesouro</p> 			</td> 			<td> 			<p>183.747.658</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.1.1.00.00 - Direto</p> 			</td> 			<td> 			<p>183.747.658</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.9.0.0.00.00 - Outros Recursos de Longo Prazo</p> 			</td> 			<td> 			<p>55.106.696</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.9.9.0.00.00 - Outras Fontes</p> 			</td> 			<td> 			<p>55.106.696</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL GERAL</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 	</tbody> </table>
+| TOTAL DE RECEITAS DE CAPITAL | 238.854.354 |
+| --- | --- |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 238.854.354 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 183.747.658 |
+| 6.2.1.0.00.00 - Tesouro | 183.747.658 |
+| 6.2.1.1.00.00 - Direto | 183.747.658 |
+| 6.9.0.0.00.00 - Outros Recursos de Longo Prazo | 55.106.696 |
+| 6.9.9.0.00.00 - Outras Fontes | 55.106.696 |
+| TOTAL GERAL | 238.854.354 |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>TOTAL DE RECEITAS CORRENTES</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL DE RECEITAS DE CAPITAL</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>ANEXO II</p> 			</td> 			<td> 			<p>Outras Alterações Orçamentárias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p> 			</td> 			<td> 			<p>Recurso de Todas as Fontes R$ 1,00</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>QUADRO SÍNTESE POR RECEITA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p> 			</td> 			<td> 			<p>183.747.658</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.1.0.00.00 - Tesouro</p> 			</td> 			<td> 			<p>183.747.658</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.2.1.1.00.00 - Direto</p> 			</td> 			<td> 			<p>183.747.658</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.9.0.0.00.00 - Outros Recursos de Longo Prazo</p> 			</td> 			<td> 			<p>55.106.696</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.9.9.0.00.00 - Outras Fontes</p> 			</td> 			<td> 			<p>55.106.696</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL GERAL</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 	</tbody> </table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 238.854.354 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 238.854.354 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 183.747.658 |
+| 6.2.1.0.00.00 - Tesouro | 183.747.658 |
+| 6.2.1.1.00.00 - Direto | 183.747.658 |
+| 6.9.0.0.00.00 - Outros Recursos de Longo Prazo | 55.106.696 |
+| 6.9.9.0.00.00 - Outras Fontes | 55.106.696 |
+| TOTAL GERAL | 238.854.354 |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>TOTAL DE RECEITAS CORRENTES</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL DE RECEITAS DE CAPITAL</p> 			</td> 			<td> 			<p>238.854.354</p> 			</td> 		</tr> 	</tbody> </table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 238.854.354 |

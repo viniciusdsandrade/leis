@@ -47,4 +47,7 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td><td><p>INCENTIVO (R$)</p></td><td><p></p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>PORTARIA DE AUMENTO DO RECURSO DE CUSTEIO MENSAL</p></td><td><p>PORTARIA DE HOMOLOGAÇÃO PMAQ-CEO</p></td><td><p>PORTARIA DE ADESÃO DO CEO À RCPD</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td><td><p>CUSTEIO MENSAL</p></td><td><p>PMAQ-CEO _ HOMOLOGAÇÃO</p></td><td><p>Adesão a RCPD</p></td><td></td><td></td><td></td><td><p></p></td></tr><tr><td><p>PB</p></td><td><p>250180</p></td><td><p>BAYEUX</p></td><td><p>CEO II CENTRO DE ESPECIALIDADES ODONTOLÓGICAS</p></td><td><p>3549348</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>11.000,00</p></td><td><p>2.200,00</p></td><td><p>-</p></td><td><p>N°1.064/GM/MS 04/07/05</p></td><td><p>Nº 1.341/GM/MS 13/06/12</p></td><td><p>N° 677/GM/MS 03/06/2015</p></td><td><p>-</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | NOME FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFICAÇÃO | INCENTIVO (R$) |  | PORTARIA DE HABILITAÇÃO | PORTARIA DE AUMENTO DO RECURSO DE CUSTEIO MENSAL | PORTARIA DE HOMOLOGAÇÃO PMAQ-CEO | PORTARIA DE ADESÃO DO CEO À RCPD |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO | CUSTEIO MENSAL | PMAQ-CEO \_ HOMOLOGAÇÃO | Adesão a RCPD |  |  |  |  |
+| PB | 250180 | BAYEUX | CEO II CENTRO DE ESPECIALIDADES ODONTOLÓGICAS | 3549348 | MUNICIPAL | 2 | 11.000,00 | 2.200,00 | - | N°1.064/GM/MS 04/07/05 | Nº 1.341/GM/MS 13/06/12 | N° 677/GM/MS 03/06/2015 | - |

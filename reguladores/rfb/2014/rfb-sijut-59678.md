@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59678/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59678/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59678"
-sha256_texto: "92293f0463c25ee934c9997f291eaff2aeaa1dd400b9f47e29193d5b7f650150"
+sha256_texto: "8073abd195c1500eadb5eb9166d9dba2b5fdd68aea54f3a56274c41d08993b36"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 176, de 17 de dezembro de 2014
@@ -37,6 +37,12 @@ Anexo Único
 
 Relação dos Contribuintes excluídos do Parcelamento Especial(PAES)
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>NI</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ALETRIZ  				COMERCIO DE ROUPAS LTDA - ME</p>  			</td>  			<td>  				<p>01.243.239/0001-55</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>INDUSTRIA  				E COMERCIO MAEMFE LTDA</p>  			</td>  			<td>  				<p>28.578.144/0001-49</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ECOPE  				ENGENHARIA LTDA</p>  			</td>  			<td>  				<p>30.021.653/0001-18</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ANTONIO  				COELHO ENGENHARIA CONSTRUCAO LTDA - ME</p>  			</td>  			<td>  				<p>33.051.673/0001-20</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ASF  				COMESTIVEIS LTDA - ME</p>  			</td>  			<td>  				<p>33.806.019/0001-89</p>  			</td>  		</tr>  	</table>
+| NOME | NI |
+| --- | --- |
+| ALETRIZ COMERCIO DE ROUPAS LTDA - ME | 01.243.239/0001-55 |
+| INDUSTRIA E COMERCIO MAEMFE LTDA | 28.578.144/0001-49 |
+| ECOPE ENGENHARIA LTDA | 30.021.653/0001-18 |
+| ANTONIO COELHO ENGENHARIA CONSTRUCAO LTDA - ME | 33.051.673/0001-20 |
+| ASF COMESTIVEIS LTDA - ME | 33.806.019/0001-89 |
 
 LUIZ HENRIQUE LANDI MACIEIRA

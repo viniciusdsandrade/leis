@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4247/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4247/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4247"
-sha256_texto: "79b134bfb688396c9fb0e957db2bbba22821bfe6776d108d05a9644df53879da"
+sha256_texto: "b6fd345ff3052b67ed05604e88a3c71cbac86e07b1fc0be3c72d643a6f726002"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 27, de 30 de junho de 2008
@@ -27,7 +27,12 @@ O SECRETÁRIO ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência III-R Rígida Carlton By Dunhill Crema KS 21/5/2008 III-R Rígida Carlton By Dunhill Mint KS 21/5/2008 III-R Rígida Carlton By Dunhill Red KS 21/5/2008 III-R Rígida Carlton By Dunhill Blue KS 21/5/2008
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal                    </p>          <div>          </div>        </td>        <td>          <p>Embalagem                    </p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial                    </p>          <div>          </div>        </td>        <td>          <p>Versão                    </p>          <div>          </div>        </td>        <td>          <p>Vigência                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III-R                    </p>          <div>          </div>        </td>        <td>          <p>Rígida                                        </p>          <div>          </div>        </td>        <td>          <p>Carlton            By Dunhill                                        </p>          <div>          </div>        </td>        <td>          <p>Crema           KS                    </p>          <div>          </div>        </td>        <td>          <p>21/5/2008                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III-R                    </p>          <div>          </div>        </td>        <td>          <p>Rígida                                        </p>          <div>          </div>        </td>        <td>          <p>Carlton           By Dunhill                                        </p>          <div>          </div>        </td>        <td>          <p>Mint           KS                    </p>          <div>          </div>        </td>        <td>          <p>21/5/2008                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III-R                    </p>          <div>          </div>        </td>        <td>          <p>Rígida                                        </p>          <div>          </div>        </td>        <td>          <p>Carlton           By Dunhill                                        </p>          <div>          </div>        </td>        <td>          <p>Red           KS                                        </p>          <div>          </div>        </td>        <td>          <p>21/5/2008                                        </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III-R                                        </p>          <div>          </div>        </td>        <td>          <p>Rígida                                        </p>          <div>          </div>        </td>        <td>          <p>Carlton           By Dunhill                                        </p>          <div>          </div>        </td>        <td>          <p>Blue           KS                                        </p>          <div>          </div>        </td>        <td>          <p>21/5/2008                    </p></td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-R | Rígida | Carlton By Dunhill | Crema KS | 21/5/2008 |
+| III-R | Rígida | Carlton By Dunhill | Mint KS | 21/5/2008 |
+| III-R | Rígida | Carlton By Dunhill | Red KS | 21/5/2008 |
+| III-R | Rígida | Carlton By Dunhill | Blue KS | 21/5/2008 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

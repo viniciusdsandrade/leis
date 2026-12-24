@@ -25,7 +25,12 @@ A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR,
 
 **Art. 2º** O preenchimento do Coleta do ano base 2021 seguirá os prazos definidos abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2021</p><p>Preenchimento e chancela dos dados pelo coordenador do programa</p><p>*Todas as informações</p></td>      <td rowspan="1" colspan="1"><p>Até 06/04/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2021</p><p>Homologação pela pró-reitoria</p></td>      <td rowspan="1" colspan="1"><p>Até 14/04/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2022</p><p>Preenchimento e chancela dos dados pelo coordenador do programa</p><p>*Todas as informações</p></td>      <td rowspan="1" colspan="1"><p>Até 26/05/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2022</p><p>Homologação pela pró-reitoria</p></td>      <td rowspan="1" colspan="1"><p>Até 02/06/2023</p></td>     </tr>    </tbody>   </table>
+| Atividade | Data |
+| --- | --- |
+| COLETA - ano base 2021<br>Preenchimento e chancela dos dados pelo coordenador do programa<br>\*Todas as informações | Até 06/04/2023 |
+| COLETA - ano base 2021<br>Homologação pela pró-reitoria | Até 14/04/2023 |
+| COLETA - ano base 2022<br>Preenchimento e chancela dos dados pelo coordenador do programa<br>\*Todas as informações | Até 26/05/2023 |
+| COLETA - ano base 2022<br>Homologação pela pró-reitoria | Até 02/06/2023 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

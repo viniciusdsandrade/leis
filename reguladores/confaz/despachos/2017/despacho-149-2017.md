@@ -29,7 +29,9 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Fundação Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>BravusERP Sistemas Eireli - ME</p> </td> <td> <p>19.533.879/0001-65</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNO2672017, nome:</p> <p>BRAVUSPDV, versão: 3.0.0.0, código </p> <p>MD-5:</p> <p>1D6A35F85693834B2F1C3C0AFCF816DF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| BravusERP Sistemas Eireli - ME | 19.533.879/0001-65 | Laudo de Análise Funcional de PAF-ECF número: UNO2672017, nome:<br>BRAVUSPDV, versão: 3.0.0.0, código<br>MD-5:<br>1D6A35F85693834B2F1C3C0AFCF816DF |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA.
 

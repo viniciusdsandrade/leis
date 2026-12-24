@@ -25,7 +25,10 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 37ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CREDENCIAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>CODE CIPHERS DO BRASIL TECNOLOGIA EM IDENTIFICAÇÃO LTDA</p></td>      <td rowspan="1" colspan="1"><p>09.375.422/0001-16</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 1.116/MD, DE 19 DE MAIO DE 2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>USTORE SOFTWARE E SERVIÇOS DE INFORMÁTICA S.A.</p></td>      <td rowspan="1" colspan="1"><p>16.826.461/0001-58</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 2.019/MD, DE 16 DE SETEMBRO DE 2015</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ | PORTARIA DE CREDENCIAMENTO |
+| --- | --- | --- | --- |
+| 1. | CODE CIPHERS DO BRASIL TECNOLOGIA EM IDENTIFICAÇÃO LTDA | 09.375.422/0001-16 | PORTARIA Nº 1.116/MD, DE 19 DE MAIO DE 2015 |
+| 2. | USTORE SOFTWARE E SERVIÇOS DE INFORMÁTICA S.A. | 16.826.461/0001-58 | PORTARIA Nº 2.019/MD, DE 16 DE SETEMBRO DE 2015 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

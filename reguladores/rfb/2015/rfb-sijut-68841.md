@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68841/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68841/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68841"
-sha256_texto: "63c204b5c65725ab0ba3feaa0186488a5d98b34e6af58b379caddda6390ac347"
+sha256_texto: "233427f213a3512855946df505ddf08b8a3d7cdfb28a43aaf450dcddce8c75af"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/OSA nº 104, de 23 de outubro de 2015
@@ -25,7 +25,11 @@ A Chefe do Serviço de Controle e Acompanhamento Tributário - SECAT, no uso da 
 
 Anular, de ofício, as inscrições no Cadastro de Pessoas Físicas – CPF indicadas a seguir, em razão de ter sido identificada fraude nestas inscrições.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>031.519.634-39</p>  		</td>  		<td>  			<p>MAURÍCIO  			FRANCISCO DA SILVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>442.989.578-37</p>  		</td>  		<td>  			<p>MAURÍCIO  			FRANCISCO DA SILVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>474.979.978-58</p>  		</td>  		<td>  			<p>MAURICIO  			FRANCISCO DA COSTA</p>  		</td>  	</tr>  </table>
+| CPF | NOME |
+| --- | --- |
+| 031.519.634-39 | MAURÍCIO FRANCISCO DA SILVA |
+| 442.989.578-37 | MAURÍCIO FRANCISCO DA SILVA |
+| 474.979.978-58 | MAURICIO FRANCISCO DA COSTA |
 
 Este Ato passa a vigorar na data de sua publicação no DOU.
 

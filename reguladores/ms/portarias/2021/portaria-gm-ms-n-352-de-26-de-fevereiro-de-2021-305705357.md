@@ -29,7 +29,9 @@ Considerando a correspondente avaliação da Coordenação-Geral de Atenção Ho
 
 **Art. 2º** - Fica estabelecido recurso do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, no montante anual de R$ 767.239,25 (setecentos e sessenta e sete mil duzentos e trinta e nove reais e vinte e cinco centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado do Rio Grande do Sul, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR MENSAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>432170</p></td>      <td rowspan="1" colspan="1"><p>TRÊS COROAS</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DR OSWALDO DIESEL</p></td>      <td rowspan="1" colspan="1"><p>2257467</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>63.936,60</p></td>      <td rowspan="1" colspan="1"><p>767.239,25</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 432170 | TRÊS COROAS | HOSPITAL DR OSWALDO DIESEL | 2257467 | ESTADUAL | 63.936,60 | 767.239,25 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação, com efeitos financeiros a partir da 7ª (sétima) parcela de 2020.
 

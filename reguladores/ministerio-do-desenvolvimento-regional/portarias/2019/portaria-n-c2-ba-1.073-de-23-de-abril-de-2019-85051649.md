@@ -21,7 +21,17 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AM</p></td><td><p>Lábrea</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>633</p></td><td><p>22/03/2019</p></td><td><p>59051.006810/2019-35</p></td></tr><tr><td><p>BA</p></td><td><p>Filadélfia</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>046</p></td><td><p>04/04/2019</p></td><td><p>59051.006738/2019-46</p></td></tr><tr><td><p>MA</p></td><td><p>São José de Ribamar</p></td><td><p>Tempestade</p><p>Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>1548</p></td><td><p>04/04/2019</p></td><td><p>59051.006778/2019-98</p></td></tr><tr><td><p>MG</p></td><td><p>Mata Verde</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>287</p></td><td><p>19/03/2019</p></td><td><p>59051.006782/2019-56</p></td></tr><tr><td><p>MG</p></td><td><p>São Geraldo do Baixio</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>1938</p></td><td><p>09/04/2019</p></td><td><p>59051.006792/2019-91</p></td></tr><tr><td><p>PA</p></td><td><p>São Geraldo do Araguaia</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>008</p></td><td><p>22/03/2019</p></td><td><p>59051.006715/2019-31</p></td></tr><tr><td><p>PI</p></td><td><p>Vila Nova do Piauí</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>010</p></td><td><p>27/03/2019</p></td><td><p>59051.006717/2019-21</p></td></tr><tr><td><p>SP</p></td><td><p>Adamantina</p></td><td><p>Tempestade</p><p>Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>5969</p></td><td><p>01/03/2019</p></td><td><p>59051.006718/2019-75</p></td></tr><tr><td><p>SP</p></td><td><p>Bofete</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>2921</p></td><td><p>05/03/2019</p></td><td><p>59051.006726/2019-11</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Lábrea | Inundações - 1.2.1.0.0 | 633 | 22/03/2019 | 59051.006810/2019-35 |
+| BA | Filadélfia | Enxurradas - 1.2.2.0.0 | 046 | 04/04/2019 | 59051.006738/2019-46 |
+| MA | São José de Ribamar | Tempestade<br>Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 1548 | 04/04/2019 | 59051.006778/2019-98 |
+| MG | Mata Verde | Estiagem - 1.4.1.1.0 | 287 | 19/03/2019 | 59051.006782/2019-56 |
+| MG | São Geraldo do Baixio | Seca - 1.4.1.2.0 | 1938 | 09/04/2019 | 59051.006792/2019-91 |
+| PA | São Geraldo do Araguaia | Enxurradas - 1.2.2.0.0 | 008 | 22/03/2019 | 59051.006715/2019-31 |
+| PI | Vila Nova do Piauí | Seca - 1.4.1.2.0 | 010 | 27/03/2019 | 59051.006717/2019-21 |
+| SP | Adamantina | Tempestade<br>Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 5969 | 01/03/2019 | 59051.006718/2019-75 |
+| SP | Bofete | Enxurradas - 1.2.2.0.0 | 2921 | 05/03/2019 | 59051.006726/2019-11 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

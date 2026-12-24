@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SIGHA EQUIPAMENTOS E SERVIÇOS DE INFORMATICA</p> <p>LTDA</p> </td> <td> <p>04.924.757/0001-22</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0152017, nome: SIGHAPAF, versão: 7.02.05, código MD-5:</p> <p>BFF502B59D69F0EAE58BCB8B79F14B39</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SIGHA EQUIPAMENTOS E SERVIÇOS DE INFORMATICA<br>LTDA | 04.924.757/0001-22 | Laudo de Análise Funcional de PAF-ECF número: IFL0152017, nome: SIGHAPAF, versão: 7.02.05, código MD-5:<br>BFF502B59D69F0EAE58BCB8B79F14B39 |
 
 2\. Universidade Federal do Tocantins - UFT
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>INORTE SISTEMAS LTDA</p> </td> <td> <p> </p> <p>10.144.211/0001-51</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UFT0042017, nome:INORTE PAF, versão: 2.2, código MD-5:</p> <p>9262fa5a454a73e841f1fcc23334e0e9</p> </td> </tr><tr><td> <p> </p> <p>QUANTUM SERVIÇOS DE INFORMÁTICA LTDA</p> </td> <td> <p> </p> <p>06.219.361/0001-00</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UFT0052017, nome:SISTEMA QUANTUM FRENTE DE LOJA, versão: 1.29, código MD-5:</p> <p>6804e376884b9c3126460e2ee2eaaeae</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INORTE SISTEMAS LTDA | 10.144.211/0001-51 | Laudo de Análise Funcional de PAF-ECF número: UFT0042017, nome:INORTE PAF, versão: 2.2, código MD-5:<br>9262fa5a454a73e841f1fcc23334e0e9 |
+| QUANTUM SERVIÇOS DE INFORMÁTICA LTDA | 06.219.361/0001-00 | Laudo de Análise Funcional de PAF-ECF número: UFT0052017, nome:SISTEMA QUANTUM FRENTE DE LOJA, versão: 1.29, código MD-5:<br>6804e376884b9c3126460e2ee2eaaeae |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

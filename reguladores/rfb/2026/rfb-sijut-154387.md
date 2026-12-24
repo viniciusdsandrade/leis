@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154387
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154387/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154387"
-sha256_texto: "5ca01c4ead4f6028e72f2d8e60fbacbc4f48a36f3e02c97a774d06aa79c5ed48"
+sha256_texto: "375580bb338d6878a95b7d3f19a00d28e8b30078ca6e9fc010ebbbc212b888f0"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo SRRF09 nº 35, de 29 de outubro de 2026
@@ -29,13 +29,18 @@ O SUPERINTENDENTE REGIONAL SUBSTITUTO DA RECEITA FEDERAL DO BRASIL NA 9ª REGIÃ
 
 Art. 2º
 
-<table>   <tr>    <td>    <p>Descrição    do Produto</p>    </td>    <td>    <p>Código/TIPI</p>    </td>   </tr>   <tr>    <td>    <p>RESINA    (Poliacetais, outros poliéteres e resinas epóxidas, em formas primárias;    policarbonatos, resinas alquídicas, poliésteres alílicos e outros    poliésteres, em formas primárias. De um índice de viscosidade de 78 ml/g ou    mais)</p>    </td>    <td>    <p>3907.61.00</p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/TIPI |
+| --- | --- |
+| RESINA (Poliacetais, outros poliéteres e resinas epóxidas, em formas primárias; policarbonatos, resinas alquídicas, poliésteres alílicos e outros poliésteres, em formas primárias. De um índice de viscosidade de 78 ml/g ou mais) | 3907.61.00 |
 
 **Art. 3º** Os produtos constantes do art. 2º serão recebidos pelo SUBSTITUTO com suspensão de IPI e utilizados para industrialização ou revenda, no caso de substituto equiparado a industrial, dos produtos a seguir relacionados:
 
 Art. 3º
 
-<table>   <tr>    <td>    <p>Descrição do Produto</p>    </td>    <td>    <p>Finalidade</p>    </td>    <td>    <p>Código/TIPI</p>    </td>   </tr>   <tr>    <td>    <p>GARRAFAS PET. (Artigos de transporte ou de    embalagem, de plástico; rolhas, tampas, cápsulas e outros dispositivos para    fechar recipientes, de plástico. Garrafões, garrafas, frascos e artigos    semelhantes. Outros)</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>3923.30.90</p>    </td>   </tr>   <tr>    <td>    <p>PRÉ-FORMA DE GARRAFA PET (Artigos de    transporte ou de embalagem, de plástico; rolhas, tampas, cápsulas e outros    dispositivos para fechar recipientes, de plástico. Ex 01 - Esboços de    garrafas de plástico, fechados em uma extremidade e aberta na outra, munida    de uma rosca sobre a qual irá adaptar-se a uma tampa roscada, devendo a parte    abaixo da rosca ser transformada, posteriormente, para que seja obtida a    dimensão e forma desejadas)</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>3923.30.90 Ex 01</p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código/TIPI |
+| --- | --- | --- |
+| GARRAFAS PET. (Artigos de transporte ou de embalagem, de plástico; rolhas, tampas, cápsulas e outros dispositivos para fechar recipientes, de plástico. Garrafões, garrafas, frascos e artigos semelhantes. Outros) | Industrialização | 3923.30.90 |
+| PRÉ-FORMA DE GARRAFA PET (Artigos de transporte ou de embalagem, de plástico; rolhas, tampas, cápsulas e outros dispositivos para fechar recipientes, de plástico. Ex 01 - Esboços de garrafas de plástico, fechados em uma extremidade e aberta na outra, munida de uma rosca sobre a qual irá adaptar-se a uma tampa roscada, devendo a parte abaixo da rosca ser transformada, posteriormente, para que seja obtida a dimensão e forma desejadas) | Industrialização | 3923.30.90 Ex 01 |
 
 **Art. 4º** Este Ato Declaratório Executivo não convalida a classificação fiscal dos produtos mencionados nos artigos 2º e 3º.
 

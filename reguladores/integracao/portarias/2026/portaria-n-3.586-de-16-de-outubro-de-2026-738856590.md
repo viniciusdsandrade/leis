@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL - SUBSTITUTO, no uso da comp
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Maetinga</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>115</p></td>      <td rowspan="1" colspan="1"><p>01/10/2026</p></td>      <td rowspan="1" colspan="1"><p>59051.048566/2026-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>São João da Canabrava</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>22/09/2026</p></td>      <td rowspan="1" colspan="1"><p>59051.048470/2026-49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Serrinha</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>017</p></td>      <td rowspan="1" colspan="1"><p>29/09/2026</p></td>      <td rowspan="1" colspan="1"><p>59051.048487/2026-04</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Maetinga | Estiagem - 1.4.1.1.0 | 115 | 01/10/2026 | 59051.048566/2026-15 |
+| PI | São João da Canabrava | Estiagem - 1.4.1.1.0 | 08 | 22/09/2026 | 59051.048470/2026-49 |
+| RN | Serrinha | Estiagem - 1.4.1.1.0 | 017 | 29/09/2026 | 59051.048487/2026-04 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -27,7 +27,9 @@ Considerando a Portaria SCTIE/MS nº 84 de 19 de dezembro de 2018 que atualiza o
 
 **Art.1º** Fica alterado o atributo referente a Idade mínima do medicamento pertencente ao Componente Especializado da Assistência Farmacêutica - CEAF conforme se segue:
 
-<table><tr></tr><tr><td><p>Procedimento Código/Nome</p></td><td><p>Alteração</p></td></tr><tr><td><p>06.04.76.001-9 SOFOSBUVIR 400 MG (POR COMPRIMIDO REVESTIDO)</p></td><td><p>Idade mínima:12 anos</p></td></tr></table>
+| Procedimento Código/Nome | Alteração |
+| --- | --- |
+| 06.04.76.001-9 SOFOSBUVIR 400 MG (POR COMPRIMIDO REVESTIDO) | Idade mínima:12 anos |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS a partir da competência julho de 2019.
 

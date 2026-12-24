@@ -337,6 +337,57 @@ Quantidade associada
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>ATT</p></td><td><p>ATT_NOM</p></td><td><p>ATT_DOM</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>44012100</p></td><td><p>ATT_798</p></td><td><p>Destaque</p></td><td><p>01</p></td><td><p>DE ESPÉCIES EXÓTICAS</p></td></tr><tr><td><p>44012200</p></td><td><p>ATT_799</p></td><td><p>Destaque</p></td><td><p>01</p></td><td><p>DE ESPÉCIES EXÓTICAS</p></td></tr><tr><td><p>44029000</p></td><td><p>ATT_2057</p></td><td><p>Tipo de espécie do carvão</p></td><td><p>99</p></td><td><p>Outros</p></td></tr><tr><td><p>44031100</p></td><td><p>ATT_802</p></td><td><p>Destaque</p></td><td><p>02</p></td><td><p>DE ESPÉCIE EXÓTICA ORIUNDA DE REFLORESTAMENTO</p></td></tr><tr><td><p>44031200</p></td><td><p>ATT_803</p></td><td><p>Destaque</p></td><td><p>02</p></td><td><p>DE ESPÉCIE EXÓTICA ORIUNDA DE REFLORESTAMENTO</p></td></tr><tr><td><p>44032500</p></td><td><p>ATT_808</p></td><td><p>Destaque</p></td><td><p>02</p></td><td><p>DE ESPÉCIE EXÓTICA ORIUNDA DE REFLORESTAMENTO</p></td></tr><tr><td><p>44032600</p></td><td><p>ATT_809</p></td><td><p>Destaque</p></td><td><p>02</p></td><td><p>DE ESPÉCIE EXÓTICA ORIUNDA DE REFLORESTAMENTO</p></td></tr><tr><td><p>44034900</p></td><td><p>ATT_810</p></td><td><p>Destaque</p></td><td><p>02</p></td><td><p>DE ESPÉCIE EXÓTICA ORIUNDA DE REFLORESTAMENTO</p></td></tr><tr><td><p>44039900</p></td><td><p>ATT_816</p></td><td><p>Destaque</p></td><td><p>02</p></td><td><p>DE ESPÉCIE EXÓTICA ORIUNDA DE REFLORESTAMENTO</p></td></tr><tr><td><p>44041000</p></td><td><p>ATT_817</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44042000</p></td><td><p>ATT_818</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44061100</p></td><td><p>ATT_819</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44061200</p></td><td><p>ATT_820</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44069100</p></td><td><p>ATT_821</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44069200</p></td><td><p>ATT_822</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44071900</p></td><td><p>ATT_825</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44072200</p></td><td><p>ATT_1368</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44072920</p></td><td><p>ATT_834</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44072930</p></td><td><p>ATT_835</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44072940</p></td><td><p>ATT_836</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44072950</p></td><td><p>ATT_837</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44072960</p></td><td><p>ATT_838</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44072970</p></td><td><p>ATT_839</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44072990</p></td><td><p>ATT_1369</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44072990</p></td><td><p>ATT_1369</p></td><td><p>Destaque</p></td><td><p>02</p></td><td><p>MADEIRA COM ESPESSURA SUPERIOR A 250MM</p></td></tr><tr><td><p>44072990</p></td><td><p>ATT_1369</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44079920</p></td><td><p>ATT_849</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44079930</p></td><td><p>ATT_850</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44079960</p></td><td><p>ATT_851</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44079970</p></td><td><p>ATT_852</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44079990</p></td><td><p>ATT_853</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44081010</p></td><td></td><td><p>Não há atributo</p></td><td><p>00</p></td><td><p>OBTIDAS POR CORTE DE MADEIRA ESTRATIFICADA</p></td></tr><tr><td><p>44081091</p></td><td></td><td><p>Não há atributo</p></td><td><p>00</p></td><td><p>DE PINHO BRASIL (ARAUCARIA ANGUSTIFOLIA)</p></td></tr><tr><td><p>44081099</p></td><td><p>ATT_854</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44083910</p></td><td><p>ATT_1370</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44083991</p></td><td><p>ATT_856</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44083992</p></td><td></td><td><p>Não há atributo</p></td><td><p>00</p></td><td><p>DE PAUMARFIM</p></td></tr><tr><td><p>44083999</p></td><td><p>ATT_857</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44089010</p></td><td><p>ATT_858</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44089090</p></td><td><p>ATT_859</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44091000</p></td><td><p>ATT_860</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44092200</p></td><td><p>ATT_861</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44092900</p></td><td><p>ATT_862</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44181000</p></td><td><p>ATT_871</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44182000</p></td><td><p>ATT_872</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44186000</p></td><td><p>ATT_875</p></td><td><p>Destaque</p></td><td><p>01</p></td><td><p>SOMENTE JACARANDA DA BAHIA</p></td></tr><tr><td><p>44186000</p></td><td><p>ATT_875</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44187900</p></td><td><p>ATT_876</p></td><td><p>Destaque</p></td><td><p>01</p></td><td><p>SOMENTE JACARANDA DA BAHIA</p></td></tr><tr><td><p>44187900</p></td><td><p>ATT_876</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr><tr><td><p>44189900</p></td><td><p>ATT_878</p></td><td><p>Destaque</p></td><td><p>99</p></td><td><p>DEMAIS</p></td></tr></table>
+| NCM | ATT | ATT\_NOM | ATT\_DOM | DESCRIÇÃO |
+| --- | --- | --- | --- | --- |
+| 44012100 | ATT\_798 | Destaque | 01 | DE ESPÉCIES EXÓTICAS |
+| 44012200 | ATT\_799 | Destaque | 01 | DE ESPÉCIES EXÓTICAS |
+| 44029000 | ATT\_2057 | Tipo de espécie do carvão | 99 | Outros |
+| 44031100 | ATT\_802 | Destaque | 02 | DE ESPÉCIE EXÓTICA ORIUNDA DE REFLORESTAMENTO |
+| 44031200 | ATT\_803 | Destaque | 02 | DE ESPÉCIE EXÓTICA ORIUNDA DE REFLORESTAMENTO |
+| 44032500 | ATT\_808 | Destaque | 02 | DE ESPÉCIE EXÓTICA ORIUNDA DE REFLORESTAMENTO |
+| 44032600 | ATT\_809 | Destaque | 02 | DE ESPÉCIE EXÓTICA ORIUNDA DE REFLORESTAMENTO |
+| 44034900 | ATT\_810 | Destaque | 02 | DE ESPÉCIE EXÓTICA ORIUNDA DE REFLORESTAMENTO |
+| 44039900 | ATT\_816 | Destaque | 02 | DE ESPÉCIE EXÓTICA ORIUNDA DE REFLORESTAMENTO |
+| 44041000 | ATT\_817 | Destaque | 99 | DEMAIS |
+| 44042000 | ATT\_818 | Destaque | 99 | DEMAIS |
+| 44061100 | ATT\_819 | Destaque | 99 | DEMAIS |
+| 44061200 | ATT\_820 | Destaque | 99 | DEMAIS |
+| 44069100 | ATT\_821 | Destaque | 99 | DEMAIS |
+| 44069200 | ATT\_822 | Destaque | 99 | DEMAIS |
+| 44071900 | ATT\_825 | Destaque | 99 | DEMAIS |
+| 44072200 | ATT\_1368 | Destaque | 99 | DEMAIS |
+| 44072920 | ATT\_834 | Destaque | 99 | DEMAIS |
+| 44072930 | ATT\_835 | Destaque | 99 | DEMAIS |
+| 44072940 | ATT\_836 | Destaque | 99 | DEMAIS |
+| 44072950 | ATT\_837 | Destaque | 99 | DEMAIS |
+| 44072960 | ATT\_838 | Destaque | 99 | DEMAIS |
+| 44072970 | ATT\_839 | Destaque | 99 | DEMAIS |
+| 44072990 | ATT\_1369 | Destaque | 99 | DEMAIS |
+| 44072990 | ATT\_1369 | Destaque | 02 | MADEIRA COM ESPESSURA SUPERIOR A 250MM |
+| 44072990 | ATT\_1369 | Destaque | 99 | DEMAIS |
+| 44079920 | ATT\_849 | Destaque | 99 | DEMAIS |
+| 44079930 | ATT\_850 | Destaque | 99 | DEMAIS |
+| 44079960 | ATT\_851 | Destaque | 99 | DEMAIS |
+| 44079970 | ATT\_852 | Destaque | 99 | DEMAIS |
+| 44079990 | ATT\_853 | Destaque | 99 | DEMAIS |
+| 44081010 |  | Não há atributo | 00 | OBTIDAS POR CORTE DE MADEIRA ESTRATIFICADA |
+| 44081091 |  | Não há atributo | 00 | DE PINHO BRASIL (ARAUCARIA ANGUSTIFOLIA) |
+| 44081099 | ATT\_854 | Destaque | 99 | DEMAIS |
+| 44083910 | ATT\_1370 | Destaque | 99 | DEMAIS |
+| 44083991 | ATT\_856 | Destaque | 99 | DEMAIS |
+| 44083992 |  | Não há atributo | 00 | DE PAUMARFIM |
+| 44083999 | ATT\_857 | Destaque | 99 | DEMAIS |
+| 44089010 | ATT\_858 | Destaque | 99 | DEMAIS |
+| 44089090 | ATT\_859 | Destaque | 99 | DEMAIS |
+| 44091000 | ATT\_860 | Destaque | 99 | DEMAIS |
+| 44092200 | ATT\_861 | Destaque | 99 | DEMAIS |
+| 44092900 | ATT\_862 | Destaque | 99 | DEMAIS |
+| 44181000 | ATT\_871 | Destaque | 99 | DEMAIS |
+| 44182000 | ATT\_872 | Destaque | 99 | DEMAIS |
+| 44186000 | ATT\_875 | Destaque | 01 | SOMENTE JACARANDA DA BAHIA |
+| 44186000 | ATT\_875 | Destaque | 99 | DEMAIS |
+| 44187900 | ATT\_876 | Destaque | 01 | SOMENTE JACARANDA DA BAHIA |
+| 44187900 | ATT\_876 | Destaque | 99 | DEMAIS |
+| 44189900 | ATT\_878 | Destaque | 99 | DEMAIS |
 
 .

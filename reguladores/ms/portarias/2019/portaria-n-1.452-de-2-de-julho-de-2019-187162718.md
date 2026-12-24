@@ -45,4 +45,9 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>261160</p></td><td><p>PE</p></td><td><p>RECIFE</p></td><td><p>US 444 HOSPITAL DA MULHER DO RECIFE DRA MERCES PONTES CUNHA</p></td><td><p>7958838</p></td><td><p>MUNICIPAL</p></td><td><p>60.215</p></td><td><p>UTI</p></td><td><p>26.10 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II</p></td><td><p>10</p></td><td><p>1.397.862,40</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>60.221</p></td><td><p>UCINCo</p></td><td><p>28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO)</p></td><td><p>15</p></td><td><p>788.400,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>60.222</p></td><td><p>UCINCa</p></td><td><p>28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA)</p></td><td><p>12</p></td><td><p>591.300,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.777.562,40</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 261160 | PE | RECIFE | US 444 HOSPITAL DA MULHER DO RECIFE DRA MERCES PONTES CUNHA | 7958838 | MUNICIPAL | 60.215 | UTI | 26.10 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II | 10 | 1.397.862,40 |
+|  |  |  |  |  |  | 60.221 | UCINCo | 28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO) | 15 | 788.400,00 |
+|  |  |  |  |  |  | 60.222 | UCINCa | 28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA) | 12 | 591.300,00 |
+| TOTAL | 2.777.562,40 |  |  |  |  |  |  |  |  |  |

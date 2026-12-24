@@ -47,8 +47,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>SANTO ANDRÉ</p></td><td><p>HOSPITAL ESTADUAL MARIO COVAS DE SANTO ANDRÉ</p></td><td><p>2080273</p></td><td><p>ESTADUAL</p></td><td><p>28.01 - CUIDADOS INTERMEDIÁRIOS</p></td><td><p>15</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS DESABILITADOS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | SANTO ANDRÉ | HOSPITAL ESTADUAL MARIO COVAS DE SANTO ANDRÉ | 2080273 | ESTADUAL | 28.01 - CUIDADOS INTERMEDIÁRIOS | 15 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>SANTO ANDRE</p></td><td><p>HOSPITAL ESTADUAL MARIO COVAS DE SANTO ANDRÉ</p></td><td><p>2080273</p></td><td><p>ESTADUAL</p></td><td><p>24.948</p></td><td><p>UCINCo</p></td><td><p>28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO)</p></td><td><p>10</p></td><td><p>525.600,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | SANTO ANDRE | HOSPITAL ESTADUAL MARIO COVAS DE SANTO ANDRÉ | 2080273 | ESTADUAL | 24.948 | UCINCo | 28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO) | 10 | 525.600,00 |

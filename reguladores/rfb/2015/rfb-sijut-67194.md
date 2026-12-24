@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67194/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67194/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67194"
-sha256_texto: "3e9c76d6acb84fd6088e2ee923a5d84b393fd4e8950773b77bf7e6f6c1b4a3f3"
+sha256_texto: "86cf265105cb84ff6fe2837b687e9ad6a9cdf2d99af2e2c74460d70846663c8f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 20, de 17 de agosto de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuições que 
 
 **Art. 1º.** Inapta a inscrição no Cadastro Nacional da Pessoa Jurídica a seguir identificada, com base no inciso II do artigo 37 da Instrução Normativa RFB nº 1.470, de 30 de maio de 2014, por não ser encontrada no endereço constante do CNPJ, conforme constatado no processo administrativo nº 15983.720141/2015-98:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>INSCRIÇÃO0  			NO CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SUPERTECH  			ENGENHARIA PROJETOS, CONSULTORIA, SERVIÇOS, COMÉRCIO  			E REPRESENTAÇÃO DE ELETRO-ELETRONICOS LTDA.</p>  		</td>  		<td>  			<p>01.624.608/0001-50</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | INSCRIÇÃO0 NO CNPJ |
+| --- | --- |
+| SUPERTECH ENGENHARIA PROJETOS, CONSULTORIA, SERVIÇOS, COMÉRCIO E REPRESENTAÇÃO DE ELETRO-ELETRONICOS LTDA. | 01.624.608/0001-50 |
 
 **Art. 2º.** São considerados inidôneos, não produzindo efeitos tributários em favor de terceiros, os documentos emitidos pela pessoa jurídica mencionada no artigo 1º. a partir da data da publicação deste Ato declaratório.
 

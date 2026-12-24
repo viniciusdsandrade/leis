@@ -67,6 +67,35 @@ ANTONIO VITAL DE MORAES JÚNIOR
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>OPERAÇÃO</p></td><td><p>DATA</p></td><td><p>DIA</p></td><td><p>HORÁRIO DA RESTRIÇÃO</p></td></tr><tr><td><p>CARNAVAL</p></td><td><p>01/03/2019</p></td><td><p>sexta-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td></td><td><p>02/03/2019</p></td><td><p>sábado</p></td><td><p>06:00 às 12:00</p></td></tr><tr><td></td><td><p>05/03/2019</p></td><td><p>terça-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td></td><td><p>06/03/2019</p></td><td><p>quarta-feira</p></td><td><p>06:00 às 12:00</p></td></tr><tr><td><p></p></td></tr><tr><td><p>SEMANA SANTA</p></td><td><p>18/04/2019</p></td><td><p>quinta-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td></td><td><p>19/04/2019</p></td><td><p>sexta-feira</p></td><td><p>06:00 às 12:00</p></td></tr><tr><td></td><td><p>21/04/2019</p></td><td><p>domingo</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td><p></p></td></tr><tr><td><p>CORPUS CHRISTI</p></td><td><p>20/06/2019</p></td><td><p>quinta-feira</p></td><td><p>06:00 às 12:00</p></td></tr><tr><td></td><td><p>23/06/2019</p></td><td><p>domingo</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td><p></p></td></tr><tr><td><p>PROCLAMAÇÃO DA REPÚBLICA</p></td><td><p>14/11/2019</p></td><td><p>quinta-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td></td><td><p>15/11/2019</p></td><td><p>sexta-feira</p></td><td><p>06:00 às 12:00</p></td></tr><tr><td></td><td><p>17/11/2019</p></td><td><p>domingo</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td><p></p></td></tr><tr><td><p>FIM DE ANO</p></td><td><p>25/12/2019</p></td><td><p>quarta-feira</p></td><td><p>14:00 às 22:00</p></td></tr><tr><td></td><td><p>01/01/2020</p></td><td><p>quarta-feira</p></td><td><p>14:00 às 22:00</p></td></tr></table>
+| OPERAÇÃO | DATA | DIA | HORÁRIO DA RESTRIÇÃO |
+| --- | --- | --- | --- |
+| CARNAVAL | 01/03/2019 | sexta-feira | 16:00 às 22:00 |
+|  | 02/03/2019 | sábado | 06:00 às 12:00 |
+|  | 05/03/2019 | terça-feira | 16:00 às 22:00 |
+|  | 06/03/2019 | quarta-feira | 06:00 às 12:00 |
+| SEMANA SANTA | 18/04/2019 | quinta-feira | 16:00 às 22:00 |
+|  | 19/04/2019 | sexta-feira | 06:00 às 12:00 |
+|  | 21/04/2019 | domingo | 16:00 às 22:00 |
+| CORPUS CHRISTI | 20/06/2019 | quinta-feira | 06:00 às 12:00 |
+|  | 23/06/2019 | domingo | 16:00 às 22:00 |
+| PROCLAMAÇÃO DA REPÚBLICA | 14/11/2019 | quinta-feira | 16:00 às 22:00 |
+|  | 15/11/2019 | sexta-feira | 06:00 às 12:00 |
+|  | 17/11/2019 | domingo | 16:00 às 22:00 |
+| FIM DE ANO | 25/12/2019 | quarta-feira | 14:00 às 22:00 |
+|  | 01/01/2020 | quarta-feira | 14:00 às 22:00 |
 
-<table><tr></tr><tr><td><p>RESTRIÇÃO APLICÁVEL APENAS AOS ESTADOS DA BAHIA, PARAÍBA, PERNAMBUCO E RIO GRANDE DO NORTE</p></td></tr><tr><td><p>FESTEJOS JUNINOS</p></td><td><p>20/06/2019</p></td><td><p>quinta-feira</p></td><td><p>06:00 às 12:00</p></td></tr><tr><td></td><td><p>23/06/2019</p></td><td><p>domingo</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td></td><td><p>24/06/2019</p></td><td><p>segunda-feira</p></td><td><p>12:00 às 20:00</p></td></tr><tr><td><p>RESTRIÇÃO EM TRECHOS ESPECÍFICOS NO ESTADO DO RIO DE JANEIRO</p></td></tr><tr><td><p>Restrição de Trânsito na BR 101, entre os Municípios de Rio Bonito/RJ e Itaboraí/RJ, km 269 a 308 e na BR 493, nos Municípios de Magé/RJ e Itaboraí/RJ, Km 0 ao 26.</p></td></tr><tr><td><p>CARNAVAL</p></td><td><p>01/03/2019</p></td><td><p>sexta-feira</p></td><td><p>06:00 às 19:00</p></td></tr><tr><td></td><td><p>02/03/2019</p></td><td><p>sábado</p></td><td><p>06:00 às 19:00</p></td></tr><tr><td></td><td><p>06/03/2019</p></td><td><p>quarta-feira</p></td><td><p>12:00 às 22:00</p></td></tr><tr><td></td><td><p>10/03/2019</p></td><td><p>domingo</p></td><td><p>12:00 às 22:00</p></td></tr><tr><td><p>RESTRIÇÃO EM TRECHO ESPECÍFICO NO ESTADO DO MARANHÃO</p></td></tr><tr><td><p>Restrição de Trânsito na BR 135 no Estado do Maranhão, do Km 50 ao 100 - entre os municípios de São Luís/MA e Itapecuru-Mirim/MA.</p></td></tr><tr><td><p>CARNAVAL</p></td><td><p>02/03/2019</p></td><td><p>sábado</p></td><td><p>06:00 às 20:00</p></td></tr><tr><td></td><td><p>06/03/2019</p></td><td><p>quarta-feira</p></td><td><p>06:00 às 20:00</p></td></tr></table>
+| RESTRIÇÃO APLICÁVEL APENAS AOS ESTADOS DA BAHIA, PARAÍBA, PERNAMBUCO E RIO GRANDE DO NORTE |  |  |  |
+| --- | --- | --- | --- |
+| FESTEJOS JUNINOS | 20/06/2019 | quinta-feira | 06:00 às 12:00 |
+|  | 23/06/2019 | domingo | 16:00 às 22:00 |
+|  | 24/06/2019 | segunda-feira | 12:00 às 20:00 |
+| RESTRIÇÃO EM TRECHOS ESPECÍFICOS NO ESTADO DO RIO DE JANEIRO |  |  |  |
+| Restrição de Trânsito na BR 101, entre os Municípios de Rio Bonito/RJ e Itaboraí/RJ, km 269 a 308 e na BR 493, nos Municípios de Magé/RJ e Itaboraí/RJ, Km 0 ao 26. |  |  |  |
+| CARNAVAL | 01/03/2019 | sexta-feira | 06:00 às 19:00 |
+|  | 02/03/2019 | sábado | 06:00 às 19:00 |
+|  | 06/03/2019 | quarta-feira | 12:00 às 22:00 |
+|  | 10/03/2019 | domingo | 12:00 às 22:00 |
+| RESTRIÇÃO EM TRECHO ESPECÍFICO NO ESTADO DO MARANHÃO |  |  |  |
+| Restrição de Trânsito na BR 135 no Estado do Maranhão, do Km 50 ao 100 - entre os municípios de São Luís/MA e Itapecuru-Mirim/MA. |  |  |  |
+| CARNAVAL | 02/03/2019 | sábado | 06:00 às 20:00 |
+|  | 06/03/2019 | quarta-feira | 06:00 às 20:00 |

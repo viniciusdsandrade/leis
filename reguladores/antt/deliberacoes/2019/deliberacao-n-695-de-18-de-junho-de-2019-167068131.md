@@ -21,7 +21,16 @@ A Diretoria Colegiada da Agência Nacional de Transportes Terrestres - ANTT, no 
 
 **Art. 1º** Conhecer os requerimentos, e no mérito, deferir os parcelamentos listados abaixo
 
-<table><tr></tr><tr><td><p>REQUERIMENTO</p></td><td><p>PROCESSO</p></td><td><p>NOME DO REQUERENTE</p></td><td><p>CNPJ/CPF</p></td><td><p>NÚMERO DE PARCELAS</p></td><td><p>VALOR ORIGINAL</p></td><td><p>VALOR ATUALIZADO</p></td></tr><tr><td><p>PESSOA FÍSICA</p></td></tr><tr><td><p>000180/2019</p></td><td><p>50591.326249/2019-26</p></td><td><p>Luciano Benatti</p></td><td><p>057.523.249-80</p></td><td><p>002</p></td><td><p>176.463,80</p></td><td><p>224.290,46</p></td></tr><tr><td><p>000801/2019</p></td><td><p>50591.700864/2019-17</p></td><td><p>Claudemir da Silva do Nascimento</p></td><td><p>067.022.978-40</p></td><td><p>060</p></td><td><p>79.688,85</p></td><td><p>91.116,89</p></td></tr><tr><td><p>PESSOA JURÍDICA</p></td></tr><tr><td><p>000620/2019</p></td><td><p>50591.544925/2019-41</p></td><td><p>T.P.C Transportes e Turismo LTDA</p></td><td><p>01.718.370/0001-21</p></td><td><p>060</p></td><td><p>912.791,98</p></td><td><p>1.079.940,32</p></td></tr><tr><td><p>000725/2019</p></td><td><p>50591.588420/2019-99</p></td><td><p>Transportadora Ciclon LTDA</p></td><td><p>56.045.396/0001-48</p></td><td><p>060</p></td><td><p>77.750,00</p></td><td><p>96.373,38</p></td></tr><tr><td><p>000824/2019</p></td><td><p>50591.652298/2019-11</p></td><td><p>Smart Express Transportes EIRELI</p></td><td><p>12.103.225/0001-52</p></td><td><p>060</p></td><td><p>89.850,00</p></td><td><p>105.241,41</p></td></tr><tr><td><p>000891/2019</p></td><td><p>50591.730892/2019-51</p></td><td><p>Fabbitur Transportes e Turismo LTDA</p></td><td><p>33.374.141/0001-23</p></td><td><p>060</p></td><td><p>264.660,68</p></td><td><p>318.894,14</p></td></tr></table>
+| REQUERIMENTO | PROCESSO | NOME DO REQUERENTE | CNPJ/CPF | NÚMERO DE PARCELAS | VALOR ORIGINAL | VALOR ATUALIZADO |
+| --- | --- | --- | --- | --- | --- | --- |
+| PESSOA FÍSICA |  |  |  |  |  |  |
+| 000180/2019 | 50591.326249/2019-26 | Luciano Benatti | 057.523.249-80 | 002 | 176.463,80 | 224.290,46 |
+| 000801/2019 | 50591.700864/2019-17 | Claudemir da Silva do Nascimento | 067.022.978-40 | 060 | 79.688,85 | 91.116,89 |
+| PESSOA JURÍDICA |  |  |  |  |  |  |
+| 000620/2019 | 50591.544925/2019-41 | T.P.C Transportes e Turismo LTDA | 01.718.370/0001-21 | 060 | 912.791,98 | 1.079.940,32 |
+| 000725/2019 | 50591.588420/2019-99 | Transportadora Ciclon LTDA | 56.045.396/0001-48 | 060 | 77.750,00 | 96.373,38 |
+| 000824/2019 | 50591.652298/2019-11 | Smart Express Transportes EIRELI | 12.103.225/0001-52 | 060 | 89.850,00 | 105.241,41 |
+| 000891/2019 | 50591.730892/2019-51 | Fabbitur Transportes e Turismo LTDA | 33.374.141/0001-23 | 060 | 264.660,68 | 318.894,14 |
 
 **Art. 2º** Esta Deliberação entra em vigor na data de sua publicação.
 

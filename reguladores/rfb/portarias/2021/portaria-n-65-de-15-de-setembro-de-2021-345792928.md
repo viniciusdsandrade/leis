@@ -55,4 +55,7 @@ ANEXO ÚNICO
 
 COORDENADORES DO GRUPO NACIONAL DE COMISSÕES DE INQUÉRITO - GNC
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Exercício</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1537569</p></td>      <td rowspan="1" colspan="1"><p>AFRFB</p></td>      <td rowspan="1" colspan="1"><p>Cassiano Dohms Merlin</p></td>      <td rowspan="1" colspan="1"><p>Escor09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1537157</p></td>      <td rowspan="1" colspan="1"><p>AFRFB</p></td>      <td rowspan="1" colspan="1"><p>Raphael Albuquerque de Souza</p></td>      <td rowspan="1" colspan="1"><p>Escor05</p></td>     </tr>    </tbody>   </table>
+| Matrícula | Cargo | Nome | Exercício |
+| --- | --- | --- | --- |
+| 1537569 | AFRFB | Cassiano Dohms Merlin | Escor09 |
+| 1537157 | AFRFB | Raphael Albuquerque de Souza | Escor05 |

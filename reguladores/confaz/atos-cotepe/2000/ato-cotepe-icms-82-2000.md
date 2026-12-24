@@ -130,7 +130,20 @@ Homologação do equipamento ECF da marca DATAREGIS, tipo ECF-PDV, modelo ECF/PD
 
 2.5.4.1. internas:
 
-<table><tr><td>     <p>      Conector Tipo     </p>    </td>    <td>     <p>      Identificação     </p>    </td>    <td>     <p>      Função     </p>    </td>   </tr><tr><td>     <p>      Barra de pinos 2x13     </p>    </td>    <td>     <p>      CN1     </p>    </td>    <td>     <p>      Interface com o módulo de controle do impressor     </p>    </td>   </tr><tr><td>     <p>      UMP macho     </p>    </td>    <td>     <p>      CN2     </p>    </td>    <td>     <p>      Alimentação da placa controladora fiscal, do    mecanismo impressor; sinal de queda de energia     </p>    </td>   </tr><tr><td>     <p>      Barra de pinos 1x5     </p>    </td>    <td>     <p>      CN3     </p>    </td>    <td>     <p>      Interface com o conector RJ11 de acionamento da    gaveta     </p>    </td>   </tr><tr><td>     <p>      Barra de pinos 2x11     </p>    </td>    <td>     <p>      CN4     </p>    </td>    <td>     <p>      Interface com o display frontal e traseiro     </p>    </td>   </tr><tr><td>     <p>      Barra de pinos 2x11     </p>    </td>    <td>     <p>      CN5     </p>    </td>    <td>     <p>      Interface com o teclado e fechadura     </p>    </td>   </tr><tr><td>     <p>      Barra de pinos 2x7     </p>    </td>    <td>     <p>      CN6     </p>    </td>    <td>     <p>      Interface com o conector DB9 macho da porta    BAL/POS     </p>    </td>   </tr><tr><td>     <p>      Barra de pinos 2x17     </p>    </td>    <td>     <p>      CN7     </p>    </td>    <td>     <p>      Interface com a Memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      Barra de pinos     </p>    </td>    <td>     <p>      CN8     </p>    </td>    <td>     <p>      Programação do dispositivo FPGA de código U28     </p>    </td>   </tr><tr><td>     <p>      Barra de pinos 2x7     </p>    </td>    <td>     <p>      CN9     </p>    </td>    <td>     <p>      Interface com o conector DB9 macho da porta    Balança/POS     </p>    </td>   </tr><tr><td>     <p>      Barra de pinos 2x2     </p>    </td>    <td>     <p>      CN10     </p>    </td>    <td>     <p>      Interface com o conector DB9 fêmea da porta do    FISCO     </p>    </td>   </tr><tr><td>     <p>      Jumper Tipo     </p>    </td>    <td>     <p>      Identificação     </p>    </td>    <td>     <p>      Função     </p>    </td>   </tr><tr><td>     <p>      Barra de pinos 1x2     </p>    </td>    <td>     <p>      JP1     </p>    </td>    <td>     <p>      Intervenção técnica     </p>    </td>   </tr></table>
+| Conector Tipo | Identificação | Função |
+| --- | --- | --- |
+| Barra de pinos 2x13 | CN1 | Interface com o módulo de controle do impressor |
+| UMP macho | CN2 | Alimentação da placa controladora fiscal, do mecanismo impressor; sinal de queda de energia |
+| Barra de pinos 1x5 | CN3 | Interface com o conector RJ11 de acionamento da gaveta |
+| Barra de pinos 2x11 | CN4 | Interface com o display frontal e traseiro |
+| Barra de pinos 2x11 | CN5 | Interface com o teclado e fechadura |
+| Barra de pinos 2x7 | CN6 | Interface com o conector DB9 macho da porta BAL/POS |
+| Barra de pinos 2x17 | CN7 | Interface com a Memória Fiscal |
+| Barra de pinos | CN8 | Programação do dispositivo FPGA de código U28 |
+| Barra de pinos 2x7 | CN9 | Interface com o conector DB9 macho da porta Balança/POS |
+| Barra de pinos 2x2 | CN10 | Interface com o conector DB9 fêmea da porta do FISCO |
+| Jumper Tipo | Identificação | Função |
+| Barra de pinos 1x2 | JP1 | Intervenção técnica |
 
 2.5.4.2. externas: onector DB25, macho, para conectar a impressora de cheques - dados e energia; conector barra de pinos, interno, para interligação da placa de potência do mecanismo impressor à placa fiscal – dados e energia;
 

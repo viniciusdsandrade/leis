@@ -53,4 +53,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>N° de leitos</p></td><td><p>Impacto financeiro PT nº 72/GM/MS/2018 e Resp. Ofício nº 31/GS/SAS</p></td><td><p>Complemento de custeio RAU</p></td><td><p>Impacto financeiro anual total</p></td></tr><tr><td><p>SP</p></td><td><p>3533908</p></td><td><p>Olímpia</p></td><td><p>Hospital Santa Casa de Misericórdia de Olímpia</p></td><td><p>2082845</p></td><td><p>Municipal</p></td><td><p>03</p></td><td><p>R$ 419.358,72</p></td><td><p>R$ 369.041,28</p></td><td><p>R$ 788.400,00</p></td></tr></table>
+| UF | IBGE | Município | Estabelecimento | CNES | Gestão | N° de leitos | Impacto financeiro PT nº 72/GM/MS/2018 e Resp. Ofício nº 31/GS/SAS | Complemento de custeio RAU | Impacto financeiro anual total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 3533908 | Olímpia | Hospital Santa Casa de Misericórdia de Olímpia | 2082845 | Municipal | 03 | R$ 419.358,72 | R$ 369.041,28 | R$ 788.400,00 |

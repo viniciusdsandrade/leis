@@ -19,7 +19,22 @@ RESOLUÇÃO CUNI Nº 2.747, de 12 DE AGOSTO DE 2024
 
 O Conselho Universitário da Universidade Federal de Ouro Preto, em sua Reunião Extraordinária, realizada em 12 de agosto de 2024, no uso de suas atribuições legais, considerando o OFÍCIO CPMP/PROGEP/REITORIA-UFOP Nº 4961/2024 e o Processo UFOP n° 23109.009112/2024-07, resolve: Art. 1º Homologar o resultado final do Concurso Público para o provimento de cargos da carreira Técnico-Administrativa em Educação, objeto do EDITAL PROGEP Nº 87, de 21 de dezembro de 2023, conforme disposto:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Cargo: 205 - Farmacêutico/Análises Clínicas, Citologia clínica e Citopatologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CAMPUS: OURO PRETO/MARIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102730</p></td>      <td rowspan="1" colspan="1"><p>MARIANA GOVEIA MELO RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>81,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101925</p></td>      <td rowspan="1" colspan="1"><p>RENATA ROCHA E REZENDE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>74,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102911</p></td>      <td rowspan="1" colspan="1"><p>PATRICIA GONCALVES PRATES BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>72,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: NEGROS (PRETOS E PARDOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidato aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: PcD (Pessoa com Deficiência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Cargo: 205 - Farmacêutico/Análises Clínicas, Citologia clínica e Citopatologia</td></tr>
+<tr><td colspan="4">CAMPUS: OURO PRETO/MARIANA</td></tr>
+<tr><td colspan="4">MODALIDADE: AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>INSCRIÇÃO</td><td>NOME</td><td>PONTUAÇÃO</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td>102730</td><td>MARIANA GOVEIA MELO RIBEIRO</td><td>81,00</td><td>1º</td></tr>
+<tr><td>101925</td><td>RENATA ROCHA E REZENDE OLIVEIRA</td><td>74,00</td><td>2º</td></tr>
+<tr><td>102911</td><td>PATRICIA GONCALVES PRATES BARBOSA</td><td>72,00</td><td>3º</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: NEGROS (PRETOS E PARDOS)</td></tr>
+<tr><td colspan="4">Não houve candidato aprovado</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: PcD (Pessoa com Deficiência)</td></tr>
+<tr><td colspan="4">Não houve candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** O prazo de validade do Concurso Público de Provas e Títulos, tratado nesta Resolução, será de dois anos, prorrogável por igual período, contado a partir da data de publicação da homologação do concurso no Diário Oficial da União, conforme o disposto no item 1.5 do Edital PROGEP 87/2023.
 

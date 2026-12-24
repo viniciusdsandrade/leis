@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62827/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62827/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62827"
-sha256_texto: "cf062ddc22608817d545d3bee04f1728733b3c3dd28931869e518c0d527f7838"
+sha256_texto: "3e9d3956b7325a57d9d021c6a73ef67c0715a18381bd54172b95c4e4875a1d3a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 7, de 31 de março de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no uso das atribu
 
 **Art. 1º** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>818.461.930-87</p>  		</td>  		<td>  			<p>GIOVANNI  			FLORES REGIO DOS REIS</p>  		</td>  		<td>  			<p>10521.720073/2015-81</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 818.461.930-87 | GIOVANNI FLORES REGIO DOS REIS | 10521.720073/2015-81 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior- sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 27, de 17 de setembro de 2013.
 

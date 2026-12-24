@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64857/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64857/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64857"
-sha256_texto: "147ca505519f1b18ef15a87e47972e0ec7cb8c67287bca8131c3590f941f31c5"
+sha256_texto: "89429d93a4286debb6d6500e74f6d3989126f447e4c08c325fd3941e1bc0ebf5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 58, de 1º de junho de 2015
@@ -25,7 +25,29 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art.1°- Habilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações posteriores, nos exatos termos da Portaria SPDE/MME nº 127 de 07 de abril de 2015, publicada no D.O.U de 08 de abril de 2015.
 
-<table>  		<col>  		<tbody>  			<tr>  				<td>  					<p>EMPRESA:  					SANTA VITORIA DO PALMAR XII ENERGIAS RENOVAVEIS S/A</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>CNPJ:  					20.586.118/0001-50</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>CEI:  					51.229.95314/78   					</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>ENQUADRAMENTO  					AO REIDI: Portaria SPDE/MME Nº 127, de 07 de abril de 2015,  					publicada no DOU, de 08 de abril de 2015.</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>NOME  					DO PROJETO: EOL AURA MIRIM II</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Central  					Geradora Eólica denominada EOL Aura Mirim II  					compreendendo:</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>I  					– treze Unidades Geradoras de 2000 KW, totalizando 26.000  					KW de capacidade instalada; e</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>II  					– Sistema de Transmissão de Interesse Restrito  					constituído de uma Subestação Elevadora de  					34,5/138 KV, junto à Usina, e uma linha de   					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Transmissão  					em 138 kv, com cerca de vinte quilômetros de extensão  					em Circuito Simples e um Pátio de 138 kv junto à  					Subestação Marmeleiro, constituído de três  					autotransformadores monofásicos de 138/525 kv ( 3 x135  					MVA) com Arranjo Barra Principal e Transferência,  					inerligando a Subestação Elevadora ao Barramento  					de 525 kv da Subestação Marmeleiro, de propriedade  					da Transmissora Sul Litorânea de Energia S.A. - TSLE</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>ATO  					AUTORIZATIVO: Portaria MME nº 6,de 14 de janeiro de 2015–  					Leilão Aneel 03/2014</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>PRAZO  					ESTIMADO DE EXECUÇÃO: 18/04/2015 a 28/12/2016</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>SETOR  					DE INFRAESTRUTURA: Energia Elétrica.</p>  				</td>  			</tr>  		</tbody>  	</table>
+EMPRESA: SANTA VITORIA DO PALMAR XII ENERGIAS RENOVAVEIS S/A
+
+CNPJ: 20.586.118/0001-50
+
+CEI: 51.229.95314/78
+
+ENQUADRAMENTO AO REIDI: Portaria SPDE/MME Nº 127, de 07 de abril de 2015, publicada no DOU, de 08 de abril de 2015.
+
+NOME DO PROJETO: EOL AURA MIRIM II
+
+Central Geradora Eólica denominada EOL Aura Mirim II compreendendo:
+
+I – treze Unidades Geradoras de 2000 KW, totalizando 26.000 KW de capacidade instalada; e
+
+II – Sistema de Transmissão de Interesse Restrito constituído de uma Subestação Elevadora de 34,5/138 KV, junto à Usina, e uma linha de
+
+Transmissão em 138 kv, com cerca de vinte quilômetros de extensão em Circuito Simples e um Pátio de 138 kv junto à Subestação Marmeleiro, constituído de três autotransformadores monofásicos de 138/525 kv ( 3 x135 MVA) com Arranjo Barra Principal e Transferência, inerligando a Subestação Elevadora ao Barramento de 525 kv da Subestação Marmeleiro, de propriedade da Transmissora Sul Litorânea de Energia S.A. - TSLE
+
+ATO AUTORIZATIVO: Portaria MME nº 6,de 14 de janeiro de 2015– Leilão Aneel 03/2014
+
+PRAZO ESTIMADO DE EXECUÇÃO: 18/04/2015 a 28/12/2016
+
+SETOR DE INFRAESTRUTURA: Energia Elétrica.
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

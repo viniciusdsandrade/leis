@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58293/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58293/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58293"
-sha256_texto: "2d0c8c59f169e677c6fae667f25d2ab1744723d55ea12923d253a4ef4ed5fa2e"
+sha256_texto: "6342c81d6901717599e685a55d97930a98d8378903c3ec2b63d98100d823a2e6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 268, de 14 de novembro de 2014
@@ -25,6 +25,8 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 1\. Autorizar o fornecimento de 21.060(vinte e um mil e sessenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHIVAS  			EXTRA</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 750 ml, 40 GL, idade 18 anos   			</p>  		</td>  		<td>  			<p>21.060</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| CHIVAS EXTRA | Caixas de 6 garrafas de 750 ml, 40 GL, idade 18 anos | 21.060 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

@@ -31,4 +31,15 @@ Diretor-Geral
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Trecho</strong></p></td>      <td rowspan="1" colspan="1"><p>Meta 2022 (TKU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Baixada Santista</p></td>      <td rowspan="1" colspan="1"><p>476.055.095</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPTM</p></td>      <td rowspan="1" colspan="1"><p>141.312.308</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ferrovia do Aço</p></td>      <td rowspan="1" colspan="1"><p>26.404.499.051</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha do Centro</p></td>      <td rowspan="1" colspan="1"><p>266.468.950</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portos do Rio</p></td>      <td rowspan="1" colspan="1"><p>8.289.673.391</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Carga Minério</p></td>      <td rowspan="1" colspan="1"><p>5.737.715.349</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saudade-Barra</p></td>      <td rowspan="1" colspan="1"><p>4.452.905.608</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segregação Leste</p></td>      <td rowspan="1" colspan="1"><p>106.081.521</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vale do Paraíba</p></td>      <td rowspan="1" colspan="1"><p>2.146.899.321</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Total</strong></p></td>      <td rowspan="1" colspan="1"><p>48.021.610.593</p></td>     </tr>    </tbody>   </table>
+| **Trecho** | Meta 2022 (TKU) |
+| --- | --- |
+| Baixada Santista | 476.055.095 |
+| CPTM | 141.312.308 |
+| Ferrovia do Aço | 26.404.499.051 |
+| Linha do Centro | 266.468.950 |
+| Portos do Rio | 8.289.673.391 |
+| Região Carga Minério | 5.737.715.349 |
+| Saudade-Barra | 4.452.905.608 |
+| Segregação Leste | 106.081.521 |
+| Vale do Paraíba | 2.146.899.321 |
+| **Total** | 48.021.610.593 |

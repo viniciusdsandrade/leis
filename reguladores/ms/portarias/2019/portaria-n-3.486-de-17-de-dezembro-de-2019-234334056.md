@@ -31,7 +31,10 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Fica alterada a habilitação do Instituto Brasileiro de Controle do Câncer IBCC de Unidade de Assistência de Alta Complexidade em Oncologia - UNACON com serviço de radioterapia para Unidade de Assistência de Alta Complexidade em Oncologia - UNACON com serviços de radioterapia e hematologia, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ATUAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DA NOVA HABILITAÇÃO</p></td><td><p>VALOR ANUAL(R$)</p></td></tr><tr><td><p>355030</p></td><td><p>SP</p></td><td><p>SÃO PAULO</p></td><td><p>INST BRASILEIRO DE CONTROLE DO CANCER IBCC</p></td><td><p>2077590</p></td><td><p>MUNICIPAL</p></td><td><p>17.07 - UNACON COM SERVIÇO DE RADIOTERAPIA</p></td><td><p>17.07 - UNACON COM SERVIÇO DE RADIOTERAPIA</p></td><td><p>579.023,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>17.08 - UNACON COM SERVIÇO DE HEMATOLOGIA</p></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ATUAL | CÓDIGO E DESCRIÇÃO DA NOVA HABILITAÇÃO | VALOR ANUAL(R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 355030 | SP | SÃO PAULO | INST BRASILEIRO DE CONTROLE DO CANCER IBCC | 2077590 | MUNICIPAL | 17.07 - UNACON COM SERVIÇO DE RADIOTERAPIA | 17.07 - UNACON COM SERVIÇO DE RADIOTERAPIA | 579.023,00 |
+|  |  |  |  |  |  |  | 17.08 - UNACON COM SERVIÇO DE HEMATOLOGIA |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 579.023,00 (quinhentos e setenta e nove mil vinte e três reais) a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado e Município de São Paulo.
 

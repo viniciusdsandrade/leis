@@ -23,7 +23,10 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a concessão de 02 (duas) bolsas, na modalidade Encomenda, em consonância com os critérios descritos na Portaria Inmetro nº 244, de 01 de junho de 2021, publicada no DOU de 14/06/2021, seção nº 01, página nº 17, por um período de 12 (doze) meses, a contar de 01/07/2021, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Unidade Responsável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eving da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-3C 100%</p></td>      <td rowspan="1" colspan="1"><p>DIMEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Francisco José Mello de Carvalho</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p></td>      <td rowspan="1" colspan="1"><p>DIMEL</p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa | Unidade Responsável |
+| --- | --- | --- |
+| Eving da Silva | DCT-3C 100% | DIMEL |
+| Francisco José Mello de Carvalho | DCT-3A 100% | DIMEL |
 
 **Art. 2º** Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União.
 

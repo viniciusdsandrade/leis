@@ -31,13 +31,42 @@ CONSIDERANDO os termos do Artigo 43, Parágrafo 1º, Inciso I, da Lei nº 4320, 
 
 SUPLEMENTAR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03 - USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.001 - MATERIAL DE CONSUMO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.001.009 - Combustíveis e Lubrificantes</p></td>      <td rowspan="1" colspan="1"><p>R$ 91.670,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.009 - DESPESA COM LOCOMOÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.009.005 - Pedágios</p></td>      <td rowspan="1" colspan="1"><p>R$ 38.542,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04 - SERVIÇOS DE TERCEIROS - PESSOAS JURÍDICAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.007 - Serviços de Agua e Esgoto</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.394,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.008 - Serviços de Energia Elétrica e Gás</p></td>      <td rowspan="1" colspan="1"><p>R$ 11.994,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.034 - Serviços de Segurança Predial e Preventiva</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.039 - Serviços Advocatícios</p></td>      <td rowspan="1" colspan="1"><p>R$ 500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.043 - Reparos, Manutenção e Conservação de Bens Imóveis</p></td>      <td rowspan="1" colspan="1"><p>R$ 380.459,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.045 - Inscrições</p></td>      <td rowspan="1" colspan="1"><p>R$ 54.020,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.05 - TRIBUTARIAS E CONTRIBUTIVAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.05.001 - TRIBUTOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.05.001.002 - Custas Judiciais</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.721,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.06 - DEMAIS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.06.004 - Despesas Miúdas de Pronto Pagamento</p></td>      <td rowspan="1" colspan="1"><p>R$ 230.485,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02 - CRÉDITO DISPONÍVEL DESPESA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.01 - INVESTIMENTOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.01.03 - EQUIPAMENTOS E MATERIAIS PERMANENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.01.03.001 - Veiculos</p></td>      <td rowspan="1" colspan="1"><p>R$ 200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.01.03.002 - Máquinas, Equipamentos e Aparelhos</p></td>      <td rowspan="1" colspan="1"><p>R$ 112.659,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.672.148,90</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| --- | --- |
+| 6.2.2.1.1.01.04.03 - USO DE BENS E SERVIÇOS |  |
+| 6.2.2.1.1.01.04.03.001 - MATERIAL DE CONSUMO |  |
+| 6.2.2.1.1.01.04.03.001.009 - Combustíveis e Lubrificantes | R$ 91.670,51 |
+| 6.2.2.1.1.01.04.03.009 - DESPESA COM LOCOMOÇÃO |  |
+| 6.2.2.1.1.01.04.03.009.005 - Pedágios | R$ 38.542,67 |
+| 6.2.2.1.1.01.04.04 - SERVIÇOS DE TERCEIROS - PESSOAS JURÍDICAS |  |
+| 6.2.2.1.1.01.04.04.007 - Serviços de Agua e Esgoto | R$ 15.394,10 |
+| 6.2.2.1.1.01.04.04.008 - Serviços de Energia Elétrica e Gás | R$ 11.994,97 |
+| 6.2.2.1.1.01.04.04.034 - Serviços de Segurança Predial e Preventiva | R$ 10.200,00 |
+| 6.2.2.1.1.01.04.04.039 - Serviços Advocatícios | R$ 500.000,00 |
+| 6.2.2.1.1.01.04.04.043 - Reparos, Manutenção e Conservação de Bens Imóveis | R$ 380.459,90 |
+| 6.2.2.1.1.01.04.04.045 - Inscrições | R$ 54.020,42 |
+| 6.2.2.1.1.01.04.05 - TRIBUTARIAS E CONTRIBUTIVAS |  |
+| 6.2.2.1.1.01.04.05.001 - TRIBUTOS |  |
+| 6.2.2.1.1.01.04.05.001.002 - Custas Judiciais | R$ 26.721,55 |
+| 6.2.2.1.1.01.04.06 - DEMAIS DESPESAS CORRENTES |  |
+| 6.2.2.1.1.01.04.06.004 - Despesas Miúdas de Pronto Pagamento | R$ 230.485,13 |
+| 6.2.2.1.1.02 - CRÉDITO DISPONÍVEL DESPESA DE CAPITAL |  |
+| 6.2.2.1.1.02.01 - INVESTIMENTOS |  |
+| 6.2.2.1.1.02.01.03 - EQUIPAMENTOS E MATERIAIS PERMANENTES |  |
+| 6.2.2.1.1.02.01.03.001 - Veiculos | R$ 200.000,00 |
+| 6.2.2.1.1.02.01.03.002 - Máquinas, Equipamentos e Aparelhos | R$ 112.659,65 |
+| TOTAL | R$ 1.672.148,90 |
 
 **Art. 2º** - Aprovar a anulação de dotação orçamentária do exercício de 2024, do Conselho Regional de Fisioterapia e Terapia Ocupacional da 3ª Região, no valor de R$ 1.672.148,90 (hum milhão, seiscentos e setenta e dois mil, cento e quarenta e oito reais e noventa centavos), nas seguintes dotações:
 
 ANULAÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02 - CRÉDITO DISPONÍVEL DESPESA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.02 - INVERSÕES FINANCEIRAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.02.02 - AQUISIÇÃO DE IMOVEIS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.02.02.001 - Aquisição de Imóveis</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.672.148,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.672.148,90</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.02 - CRÉDITO DISPONÍVEL DESPESA DE CAPITAL |  |
+| --- | --- |
+| 6.2.2.1.1.02.02 - INVERSÕES FINANCEIRAS |  |
+| 6.2.2.1.1.02.02.02 - AQUISIÇÃO DE IMOVEIS |  |
+| 6.2.2.1.1.02.02.02.001 - Aquisição de Imóveis | R$ 1.672.148,90 |
+| TOTAL | R$ 1.672.148,90 |
 
 **Art. 3º** - Os valores dos presentes créditos serão cobertos com recursos provenientes da anulação que trata o Artigo 2º.
 

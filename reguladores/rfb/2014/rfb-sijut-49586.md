@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49586/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49586/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49586"
-sha256_texto: "333a1f55dc8a92e97d624fb07f66e38072204ae908378726fa371fa68f1cbcfa"
+sha256_texto: "791e6c5cacb0f4cbc0fb5d7a28432e108ea15f7c4067d55c7f83d40443d48824"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VRA nº 2, de 30 de janeiro de 2014
@@ -35,8 +35,10 @@ Relação das pessoas excluídas do Ato Declaratório Executivo nº 1, de 23/01/
 
 Relação dos CPF das pessoas físicas
 
-<table>   <tr>    <td>    <p>011.957.350-49 </p>    </td>    <td>    <p>048.106.197-53 </p>    </td>   </tr>  </table>
+| 011.957.350-49 | 048.106.197-53 |
+| --- | --- |
 
 Relação dos CNPJ das pessoas jurídicas
 
-<table>   <tr>    <td>    <p>01.378.747/0001-40</p>    </td>    <td>    <p>32.230.450/0001-67</p>    </td>   </tr>  </table>
+| 01.378.747/0001-40 | 32.230.450/0001-67 |
+| --- | --- |

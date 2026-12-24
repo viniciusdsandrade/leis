@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72531/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72531/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72531"
-sha256_texto: "654c7dd9d1c37eb0120a7924b2129001e314331d1e2c8799d2e515da3364ad41"
+sha256_texto: "34280f17a9d90cce34a61c998a8c6a73953d774d16ce2d2451967cee19101a85"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 13, de 23 de março de 2016
@@ -31,4 +31,9 @@ SÍLVIA MARIA PÁDOVA
 
 ## ANEXO I
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Termo  			de Guarda Nº</p>  		</td>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF/CNPJ  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>13150.720299/2015-35</p>  		</td>  		<td>  			<p>0130100/SIANA000152/2015</p>  		</td>  		<td>  			<p>ROSELI  			OLIVEIRA SILVA</p>  		</td>  		<td>  			<p>844.241.259-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>13150.720294/2015-11</p>  		</td>  		<td>  			<p>0130100/SIANA000154/2015</p>  		</td>  		<td>  			<p>WILSON  			MARTINS  SOUSA</p>  		</td>  		<td>  			<p>274.419.891-91</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>13150.720330/2015-38</p>  		</td>  		<td>  			<p>0130100/EDTSIANA0001/2015</p>  		</td>  		<td>  			<p>MINISTÉRIO  			DA FAZENDA</p>  		</td>  		<td>  			<p>00394460/0065-06</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04</p>  		</td>  		<td>  			<p>13150.720004/2016-10</p>  		</td>  		<td>  			<p>0130100/EDTSIANA0002/2016</p>  		</td>  		<td>  			<p>MINISTÉRIO  			DA FAZENDA</p>  		</td>  		<td>  			<p>00394460/0065-06</p>  		</td>  	</tr>  </table>
+| Seq | Processo | Termo de Guarda Nº | Interessado | CPF/CNPJ Nº |
+| --- | --- | --- | --- | --- |
+| 01 | 13150.720299/2015-35 | 0130100/SIANA000152/2015 | ROSELI OLIVEIRA SILVA | 844.241.259-04 |
+| 02 | 13150.720294/2015-11 | 0130100/SIANA000154/2015 | WILSON MARTINS SOUSA | 274.419.891-91 |
+| 03 | 13150.720330/2015-38 | 0130100/EDTSIANA0001/2015 | MINISTÉRIO DA FAZENDA | 00394460/0065-06 |
+| 04 | 13150.720004/2016-10 | 0130100/EDTSIANA0002/2016 | MINISTÉRIO DA FAZENDA | 00394460/0065-06 |

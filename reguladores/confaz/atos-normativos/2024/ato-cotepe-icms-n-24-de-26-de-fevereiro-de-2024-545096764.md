@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Serg
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: SERGIPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>40.875.762/0003-18</p></td>      <td rowspan="1" colspan="1"><p>27.190.508-5</p></td>      <td rowspan="1" colspan="1"><p>EXEN TECHNOLOGY DO BRASIL S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SERGIPE</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>11</td><td>SE</td><td>40.875.762/0003-18</td><td>27.190.508-5</td><td>EXEN TECHNOLOGY DO BRASIL S.A.</td></tr>
+</table>
 
 ".
 

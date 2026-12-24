@@ -43,4 +43,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL A SER SUSPENSO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>5003702</p></td>      <td rowspan="1" colspan="1"><p>Dourados</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>Centro de Atenção Psicossocial CAPS II de Dourados</p></td>      <td rowspan="1" colspan="1"><p>2710927</p></td>      <td rowspan="1" colspan="1"><p>R$ 67.495,68</p></td>      <td rowspan="1" colspan="1"><p>Portaria GM/MS nº 1.954, de 22 de Julho de 2019</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | NOME DO ESTABELECIMENTO | CNES | VALOR ANUAL A SER SUSPENSO | PORTARIA DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MS | 5003702 | Dourados | Municipal | Centro de Atenção Psicossocial CAPS II de Dourados | 2710927 | R$ 67.495,68 | Portaria GM/MS nº 1.954, de 22 de Julho de 2019 |

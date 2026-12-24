@@ -41,4 +41,11 @@ BRUNO FUNCHAL
 
 ## ANEXO I — FONTE DE RECURSOS
 
-<table><tr></tr><tr><td><p>Código Principal</p></td><td><p>Detalhamento</p></td><td><p>Nomenclatura</p></td></tr><tr><td><p>214</p></td><td><p>0000</p></td><td><p>Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Bloco de Custeio das Ações e Serviços Públicos de Saúde</p></td></tr><tr><td><p>214</p></td><td><p>2100</p></td><td><p>Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Bloco de Custeio das Ações e Serviços Públicos de Saúde - Recursos destinados ao enfrentamento da COVID-19 no bojo da ação 21C0.</p></td></tr><tr><td><p>215</p></td><td><p>0000</p></td><td><p>Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Bloco de Investimento na Rede de Serviços Públicos de Saúde</p></td></tr><tr><td><p>215</p></td><td><p>2100</p></td><td><p>Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Bloco de Investimento na Rede de Serviços Públicos de Saúde - Recursos destinados ao enfrentamento da COVID-19 no bojo da ação 21C0.</p></td></tr><tr><td><p>220</p></td><td><p>0000</p></td><td><p>Transferências de Convênios ou de Contratos de Repasse vinculados à Saúde</p></td></tr><tr><td><p>560</p></td><td><p>0000</p></td><td><p>Transferências da União - inciso I do art. 5º da Lei Complementar 173/2020.</p></td></tr></table>
+| Código Principal | Detalhamento | Nomenclatura |
+| --- | --- | --- |
+| 214 | 0000 | Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Bloco de Custeio das Ações e Serviços Públicos de Saúde |
+| 214 | 2100 | Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Bloco de Custeio das Ações e Serviços Públicos de Saúde - Recursos destinados ao enfrentamento da COVID-19 no bojo da ação 21C0. |
+| 215 | 0000 | Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Bloco de Investimento na Rede de Serviços Públicos de Saúde |
+| 215 | 2100 | Transferências Fundo a Fundo de Recursos do SUS provenientes do Governo Federal - Bloco de Investimento na Rede de Serviços Públicos de Saúde - Recursos destinados ao enfrentamento da COVID-19 no bojo da ação 21C0. |
+| 220 | 0000 | Transferências de Convênios ou de Contratos de Repasse vinculados à Saúde |
+| 560 | 0000 | Transferências da União - inciso I do art. 5º da Lei Complementar 173/2020. |

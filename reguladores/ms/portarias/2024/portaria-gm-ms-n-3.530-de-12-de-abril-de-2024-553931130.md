@@ -55,24 +55,54 @@ NÍSIA TRINDADE LIMA
 
 ANEXO IESFR CREDENCIADAS POR MUNICÍPIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Novo Credenciamento</p></td>      <td rowspan="1" colspan="1"><p>Após Credenciamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130090</p></td>      <td rowspan="1" colspan="1"><p>CANUTAMA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>1 Município</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>Novo Credenciamento</td><td>Após Credenciamento</td></tr>
+<tr><td>AM</td><td>130090</td><td>CANUTAMA</td><td>1</td><td>1</td></tr>
+<tr><td>TOTAL</td><td colspan="2">1 Município</td><td>1</td><td>1</td></tr>
+</table>
 
 ANEXO IIQUANTIDADE DE UNIDADES DE APOIO E EMBARCAÇÕES DE PEQUENO PORTE CREDENCIADAS POR ESFR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de Unidade de Apoio</p></td>      <td rowspan="1" colspan="1"><p>Quantidade da Embarcação de pequeno porte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130090</p></td>      <td rowspan="1" colspan="1"><p>CANUTAMA</p></td>      <td rowspan="1" colspan="1"><p>0000007986</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>1 Município</p></td>      <td rowspan="1" colspan="1"><p>1 ESFR</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>INE</td><td>Quantidade de Unidade de Apoio</td><td>Quantidade da Embarcação de pequeno porte</td></tr>
+<tr><td>AM</td><td>130090</td><td>CANUTAMA</td><td>0000007986</td><td>4</td><td>4</td></tr>
+<tr><td>TOTAL</td><td colspan="2">1 Município</td><td>1 ESFR</td><td>4</td><td>4</td></tr>
+</table>
 
 ANEXO III QUANTIDADE DE PROFISSIONAIS EXTRAS CREDENCIADOS E ACRESCIDOS À COMPOSIÇÃO MÍNIMA DE ESFR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>Agente Comunitário de Saúde</p></td>      <td rowspan="1" colspan="1"><p>Microscopista</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar/Técnico de Enfermagem</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar/Técnico de Saúde Bucal</p></td>      <td rowspan="1" colspan="1"><p>Profissional de nível superior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130090</p></td>      <td rowspan="1" colspan="1"><p>CANUTAMA</p></td>      <td rowspan="1" colspan="1"><p>0000007986</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>1 Município</p></td>      <td rowspan="1" colspan="1"><p>1 ESFR</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>INE</td><td>Agente Comunitário de Saúde</td><td>Microscopista</td><td>Auxiliar/Técnico de Enfermagem</td><td>Auxiliar/Técnico de Saúde Bucal</td><td>Profissional de nível superior</td></tr>
+<tr><td>AM</td><td>130090</td><td>CANUTAMA</td><td>0000007986</td><td>0</td><td>4</td><td>11</td><td>0</td><td>2</td></tr>
+<tr><td>TOTAL</td><td colspan="2">1 Município</td><td>1 ESFR</td><td>0</td><td>4</td><td>11</td><td>0</td><td>2</td></tr>
+</table>
 
 ANEXO IVALTERAÇÃO DE ESF PARA ESFR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Mudança de tipo</p></td>      <td rowspan="1" colspan="1"><p>Credenciamento Após Mudança de tipo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150720</p></td>      <td rowspan="1" colspan="1"><p>SÃO DOMINGOS DO CAPIM</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>1 Município</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>Mudança de tipo</td><td>Credenciamento Após Mudança de tipo</td></tr>
+<tr><td>PA</td><td>150720</td><td>SÃO DOMINGOS DO CAPIM</td><td>1</td><td>5</td></tr>
+<tr><td>TOTAL</td><td colspan="2">1 Município</td><td>1</td><td>5</td></tr>
+</table>
 
 ANEXO VQUANTIDADE DE UNIDADES DE APOIO E EMBARCAÇÕES DE PEQUENO PORTE CREDENCIADAS POR ESFR APÓS MUDANÇA DE TIPO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de Unidade de Apoio</p></td>      <td rowspan="1" colspan="1"><p>Quantidade da Embarcação de pequeno porte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150720</p></td>      <td rowspan="1" colspan="1"><p>SÃO DOMINGOS DO CAPIM</p></td>      <td rowspan="1" colspan="1"><p>0000031275</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>1 Município</p></td>      <td rowspan="1" colspan="1"><p>1 ESFR</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>INE</td><td>Quantidade de Unidade de Apoio</td><td>Quantidade da Embarcação de pequeno porte</td></tr>
+<tr><td>PA</td><td>150720</td><td>SÃO DOMINGOS DO CAPIM</td><td>0000031275</td><td>3</td><td>3</td></tr>
+<tr><td>TOTAL</td><td colspan="2">1 Município</td><td>1 ESFR</td><td>3</td><td>3</td></tr>
+</table>
 
 ANEXO VIQUANTIDADE DE PROFISSIONAIS EXTRAS CREDENCIADOS POR ESFR APÓS MUDANÇA DE TIPO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>Agente Comunitário de Saúde</p></td>      <td rowspan="1" colspan="1"><p>Microscopista</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar/Técnico de Enfermagem</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar/Técnico de Saúde Bucal</p></td>      <td rowspan="1" colspan="1"><p>Profissional de nível superior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150720</p></td>      <td rowspan="1" colspan="1"><p>SÃO DOMINGOS DO CAPIM</p></td>      <td rowspan="1" colspan="1"><p>0000031275</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>1 Município</p></td>      <td rowspan="1" colspan="1"><p>1 ESFR</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>INE</td><td>Agente Comunitário de Saúde</td><td>Microscopista</td><td>Auxiliar/Técnico de Enfermagem</td><td>Auxiliar/Técnico de Saúde Bucal</td><td>Profissional de nível superior</td></tr>
+<tr><td>PA</td><td>150720</td><td>SÃO DOMINGOS DO CAPIM</td><td>0000031275</td><td>0</td><td>0</td><td>6</td><td>0</td><td>2</td></tr>
+<tr><td>TOTAL</td><td colspan="2">1 Município</td><td>1 ESFR</td><td>0</td><td>0</td><td>6</td><td>0</td><td>2</td></tr>
+</table>

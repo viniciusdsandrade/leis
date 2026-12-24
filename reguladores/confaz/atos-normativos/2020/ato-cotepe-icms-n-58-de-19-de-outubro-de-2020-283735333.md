@@ -25,7 +25,9 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 181ª Reunião Ord
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - Matriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>CAMBRIDGE TELECOMUNICAÇÕES LTDA.</p></td>      <td rowspan="1" colspan="1"><p>08.062.253/0001-00</p></td>      <td rowspan="1" colspan="1"><p>São Paulo - SP</p></td>      <td rowspan="1" colspan="1"><p>AC, AL, AM, AP, DF, ES, GO, MA, MG, MS, MT, PB, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP e TO</p></td>     </tr>    </tbody>   </table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 14 | CAMBRIDGE TELECOMUNICAÇÕES LTDA. | 08.062.253/0001-00 | São Paulo - SP | AC, AL, AM, AP, DF, ES, GO, MA, MG, MS, MT, PB, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP e TO |
 
 ".
 

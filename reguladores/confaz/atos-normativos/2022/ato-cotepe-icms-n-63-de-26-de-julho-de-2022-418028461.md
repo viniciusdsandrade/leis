@@ -29,7 +29,9 @@ CONSIDERANDO os valores da média móvel dos preços médios praticados ao consu
 
 **Art. 1º** O item 27 do Ato COTEPE/ICMS nº 61, de 22 de julho de 2022, referente ao Estado de Tocantins, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GAC (R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>GAP (R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>GLP (P13) (R$/kg)</p></td>      <td rowspan="1" colspan="1"><p>GLP (R$/kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>*5,0801</p></td>      <td rowspan="1" colspan="1"><p>*5,0801</p></td>      <td rowspan="1" colspan="1"><p>*6,6817</p></td>      <td rowspan="1" colspan="1"><p>*6,6817</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | GAC (R$/ litro) | GAP (R$/ litro) | GLP (P13) (R$/kg) | GLP (R$/kg) |
+| --- | --- | --- | --- | --- | --- |
+| 27 | TO | \*5,0801 | \*5,0801 | \*6,6817 | \*6,6817 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

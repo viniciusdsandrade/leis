@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50154/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50154/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50154"
-sha256_texto: "29f105ea889e3c117e2268225270fbccde6f9de83b019d3a6b5d954d18c01d58"
+sha256_texto: "a733997dbfcf3097903648d4c127314a1cb81520fd791b6c63e94932c0dc54b7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LON nº 2, de 19 de fevereiro de 2014
@@ -45,4 +45,5 @@ Ou somente com uma parcela devedora há mais de dois meses c/c inexistência de 
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.371.719/0001-00 </p>    </td>    <td>    <p>84.876.275/0001-83 </p>    </td>   </tr>  </table>
+| 01.371.719/0001-00 | 84.876.275/0001-83 |
+| --- | --- |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43843/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43843/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43843"
-sha256_texto: "873c6d5cce4bdf8f33e50d02df20e5ed23f7a200eaecd6f7bfcc7ef51cb19957"
+sha256_texto: "8e3c9aa9e909ba8e22873030f6d76f5101af2f9e1a6c4c2d17bfa6d93b50230c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/PEL nº 12, de 12 de julho de 2013
@@ -41,4 +41,13 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI.
 
-<table>   <tr>    <td rowspan="2">    <p>CNPJ</p>    </td>    <td rowspan="2">    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE</p>    </td>    <td>    <p>CÓDIGO </p>    </td>    <td>    <p>ENQUADRAMENTO</p>    </td>   </tr>   <tr>    <td>    <p>(mililitros)</p>    </td>    <td>    <p>TIPI</p>    </td>    <td>    <p>(letra)</p>    </td>   </tr>   <tr>    <td>    <p>11.101.619/0001-09</p>    </td>    <td>    <p>ESTRELÍCIA</p>    </td>    <td>    <p>750</p>    </td>    <td>    <p>2204.10.90-00</p>    </td>    <td>    <p>P</p>    </td>   </tr>   <tr>    <td>    <p>13.504.306/0001-27</p>    </td>    <td>    <p>CABERNET SAUVIGNON    BATALHA</p>    </td>    <td>    <p>750</p>    </td>    <td>    <p>2204.21.00-04</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>13.504.306/0001-27</p>    </td>    <td>    <p>MERLOT BATALHA</p>    </td>    <td>    <p>750</p>    </td>    <td>    <p>2204.21.00-04</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>02.599.980/0001-16</p>    </td>    <td>    <p>COQUETEL FERMENTADO    DE MAÇA E AGUARDENTE DE CANA E SUCO DE MAÇA</p>    </td>    <td>    <p>790</p>    </td>    <td>    <p>2206.00.90-EX01</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>09.052.979/0001-16</p>    </td>    <td>    <p>RASTROS DO PAMPA    GUATAMBU</p>    </td>    <td>    <p>750</p>    </td>    <td>    <p>2204.21.00-04</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>09.052.979/0001-16</p>    </td>    <td>    <p>GUATAMBU ROSE</p>    </td>    <td>    <p>750</p>    </td>    <td>    <p>2204.10.90-00</p>    </td>    <td>    <p>P</p>    </td>   </tr>  </table>
+<table>
+<tr><td rowspan="2">CNPJ</td><td rowspan="2">MARCA COMERCIAL</td><td>CAPACIDADE</td><td>CÓDIGO</td><td>ENQUADRAMENTO</td></tr>
+<tr><td>(mililitros)</td><td>TIPI</td><td>(letra)</td></tr>
+<tr><td>11.101.619/0001-09</td><td>ESTRELÍCIA</td><td>750</td><td>2204.10.90-00</td><td>P</td></tr>
+<tr><td>13.504.306/0001-27</td><td>CABERNET SAUVIGNON BATALHA</td><td>750</td><td>2204.21.00-04</td><td>J</td></tr>
+<tr><td>13.504.306/0001-27</td><td>MERLOT BATALHA</td><td>750</td><td>2204.21.00-04</td><td>J</td></tr>
+<tr><td>02.599.980/0001-16</td><td>COQUETEL FERMENTADO DE MAÇA E AGUARDENTE DE CANA E SUCO DE MAÇA</td><td>790</td><td>2206.00.90-EX01</td><td>H</td></tr>
+<tr><td>09.052.979/0001-16</td><td>RASTROS DO PAMPA GUATAMBU</td><td>750</td><td>2204.21.00-04</td><td>J</td></tr>
+<tr><td>09.052.979/0001-16</td><td>GUATAMBU ROSE</td><td>750</td><td>2204.10.90-00</td><td>P</td></tr>
+</table>

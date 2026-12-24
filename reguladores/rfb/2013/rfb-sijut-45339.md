@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45339/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45339/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45339"
-sha256_texto: "43dc470d862c89d05aaec3999d78df5b44f08c724cf7aefefabc6b1bf59fb349"
+sha256_texto: "fe56b0ae200188d2b18aad19d86c51186ce63073d70f2efcf6a40f0ebf3178fd"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/STM nº 38, de 21 de agosto de 2013
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTA MARIA/RS, tendo em vista a comp
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei no 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DT. EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>03.036.837/0001-89 </p>    </td>    <td>    <p>ALBINELI AGRÍCOLA LTDA - ME </p>    </td>    <td>    <p>13048.720.067/2013-92 </p>    </td>    <td>    <p>01/09/2013 </p>    </td>   </tr>   <tr>    <td>    <p>93.888.469/0001-90 </p>    </td>    <td>    <p>A D BLANCOS - ME </p>    </td>    <td>    <p>13048.720.068/2013-37 </p>    </td>    <td>    <p>01/09/2013 </p>    </td>   </tr>   <tr>    <td>    <p>97.016.711/0001-46 </p>    </td>    <td>    <p>FABIANE GOELZER CASTIEL -ME </p>    </td>    <td>    <p>13048.720.066/2013-48 </p>    </td>    <td>    <p>01/09/2013 </p>    </td>   </tr>   <tr>    <td>    <p>87.897.146/0001-60 </p>    </td>    <td>    <p>ARLI PAULO SCOLARI RIGHES - ME </p>    </td>    <td>    <p>13048.720.083/2013-85 </p>    </td>    <td>    <p>01/09/2013 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 03.036.837/0001-89 | ALBINELI AGRÍCOLA LTDA - ME | 13048.720.067/2013-92 | 01/09/2013 |
+| 93.888.469/0001-90 | A D BLANCOS - ME | 13048.720.068/2013-37 | 01/09/2013 |
+| 97.016.711/0001-46 | FABIANE GOELZER CASTIEL -ME | 13048.720.066/2013-48 | 01/09/2013 |
+| 87.897.146/0001-60 | ARLI PAULO SCOLARI RIGHES - ME | 13048.720.083/2013-85 | 01/09/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

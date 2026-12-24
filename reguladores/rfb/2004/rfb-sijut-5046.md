@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5046/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5046/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5046"
-sha256_texto: "80af018ed4a578bb4247864bfa53524c040947be06330d04c4317b264af4380a"
+sha256_texto: "f490ce576451ee6926079e2cc58a0e726d21d04970eb1f99e2538f25de3e5441"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 60, de 16 de dezembro de 2004
@@ -35,4 +35,6 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VIGÊNCIA III-R WEST QUICKIES SILVER 06/10/2004
 
-<table>    <tbody><tr>    <td>    <p>CLASSE FISCAL</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>     <p>VIGÊNCIA</p>    </td>    </tr>   <tr>    <td>    <p>III-R</p>    </td>    <td>     <p>WEST QUICKIES SILVER</p>    </td>    <td>    <p>06/10/2004</p>    </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VIGÊNCIA |
+| --- | --- | --- |
+| III-R | WEST QUICKIES SILVER | 06/10/2004 |

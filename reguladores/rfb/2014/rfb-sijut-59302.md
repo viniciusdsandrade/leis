@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59302/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59302/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59302"
-sha256_texto: "afadc0a3fa05d110b4aab7e89eb41280bc168e8d53f5097ce5cb8a22a0af52c7"
+sha256_texto: "a5644af819980535d68ad2c8144c267b215bae3b5ae60be8b91e64a4d3ce4adb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 239, de 11 de dezembro de 2014
@@ -27,7 +27,22 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso das atribu
 
 **Art. 2º** O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco Lorena</p>  		</td>  		<td>  			<p>Casa  			Venâncio</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p> retornável</p>  		</td>  		<td>  			<p>4.550  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco Lorena</p>  		</td>  		<td>  			<p>Casa  			Venâncio</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco Niágara</p>  		</td>  		<td>  			<p>Casa  			Venâncio</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p> retornável</p>  		</td>  		<td>  			<p>4.550  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco Niágara</p>  		</td>  		<td>  			<p>Casa  			Venâncio</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Suave Niágara</p>  		</td>  		<td>  			<p>Casa  			Venâncio</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p> retornável</p>  		</td>  		<td>  			<p>4.550  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Suave Niágara</p>  		</td>  		<td>  			<p>Casa  			Venâncio</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Rosado de Mesa Seco</p>  		</td>  		<td>  			<p>Casa  			Venâncio</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p> retornável</p>  		</td>  		<td>  			<p>4.550  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Rosado de Mesa Seco</p>  		</td>  		<td>  			<p>Casa  			Venâncio</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Rosado de Mesa Suave</p>  		</td>  		<td>  			<p>Casa  			Venâncio</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p> retornável</p>  		</td>  		<td>  			<p>4.550  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Rosado de Mesa Suave</p>  		</td>  		<td>  			<p>Casa  			Venâncio</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Bordô</p>  		</td>  		<td>  			<p>Casa  			Venâncio</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p> retornável</p>  		</td>  		<td>  			<p>4.550  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Bordô</p>  		</td>  		<td>  			<p>Casa  			Venâncio</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Suave Bordô</p>  		</td>  		<td>  			<p>Casa  			Venâncio</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p> retornável</p>  		</td>  		<td>  			<p>4.550  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Suave Bordô</p>  		</td>  		<td>  			<p>Casa  			Venâncio</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Vinho Branco de Mesa Seco Lorena | Casa Venâncio | 2204.29.11 | retornável | 4.550 ml |
+| Vinho Branco de Mesa Seco Lorena | Casa Venâncio | 2204.21.00 | não retornável | 750 ml |
+| Vinho Branco de Mesa Seco Niágara | Casa Venâncio | 2204.29.11 | retornável | 4.550 ml |
+| Vinho Branco de Mesa Seco Niágara | Casa Venâncio | 2204.21.00 | não retornável | 750 ml |
+| Vinho Branco de Mesa Suave Niágara | Casa Venâncio | 2204.29.11 | retornável | 4.550 ml |
+| Vinho Branco de Mesa Suave Niágara | Casa Venâncio | 2204.21.00 | não retornável | 750 ml |
+| Vinho Rosado de Mesa Seco | Casa Venâncio | 2204.29.11 | retornável | 4.550 ml |
+| Vinho Rosado de Mesa Seco | Casa Venâncio | 2204.21.00 | não retornável | 750 ml |
+| Vinho Rosado de Mesa Suave | Casa Venâncio | 2204.29.11 | retornável | 4.550 ml |
+| Vinho Rosado de Mesa Suave | Casa Venâncio | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Seco Bordô | Casa Venâncio | 2204.29.11 | retornável | 4.550 ml |
+| Vinho Tinto de Mesa Seco Bordô | Casa Venâncio | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto de Mesa Suave Bordô | Casa Venâncio | 2204.29.11 | retornável | 4.550 ml |
+| Vinho Tinto de Mesa Suave Bordô | Casa Venâncio | 2204.21.00 | não retornável | 750 ml |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

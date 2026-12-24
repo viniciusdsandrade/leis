@@ -27,7 +27,10 @@ A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR,
 
 "Art.9º...................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Submissão do 1º semestre de 2024</p></td>      <td rowspan="1" colspan="1"><p>01/04/2024 a 03/06/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Submissão do 2º semestre de 2024</p></td>      <td rowspan="1" colspan="1"><p>26/08/2024 a 09/10/2024</p></td>     </tr>    </tbody>   </table>
+| Atividade | Data |
+| --- | --- |
+| Submissão do 1º semestre de 2024 | 01/04/2024 a 03/06/2024 |
+| Submissão do 2º semestre de 2024 | 26/08/2024 a 09/10/2024 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

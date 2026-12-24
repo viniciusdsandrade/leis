@@ -127,7 +127,8 @@ g) a critério da ANM. (NR)
 
 ## ANEXO II — Estrutura e Conteúdo Mínimo do Plano de Segurança da Barragem
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Volume I</p><p>Tomo 2</p><p>Documentação</p><p>Técnica do</p><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>1. Projetos (básico e/ou executivo), caso existam;</p><p>2. Projeto como construído (<em>as built</em>), no caso de barragem construída após a promulgação da Lei nº 12.334, de 2010;</p><p>3. Projeto como está (<em>as is</em>), no caso de barragem construída antes da promulgação da Lei nº 12.334, de 2010, que não possua o projeto "<em>as built</em>".</p><p>4. Estudo de ruptura hipotética contendo mapa de inundação. (NR)</p></td>     </tr>    </tbody>   </table>
+| Volume I<br>Tomo 2<br>Documentação<br>Técnica do<br>Empreendimento | 1. Projetos (básico e/ou executivo), caso existam;<br>2. Projeto como construído (*as built*), no caso de barragem construída após a promulgação da Lei nº 12.334, de 2010;<br>3. Projeto como está (*as is*), no caso de barragem construída antes da promulgação da Lei nº 12.334, de 2010, que não possua o projeto "*as built*".<br>4. Estudo de ruptura hipotética contendo mapa de inundação. (NR) |
+| --- | --- |
 
 **Art. 2º** Esta Resolução entra em vigor no primeiro dia útil do mês após a data de publicação à exceção do art. 44 que entra em vigor em 1º de julho de 2024.
 

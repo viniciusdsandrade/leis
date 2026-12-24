@@ -33,7 +33,8 @@ CONVÊNIO
 
 O item 4 do Anexo Único do Convênio ICMS 01/99 , de 2 de março de 1999, passa a vigorar com a seguinte redação:
 
-<table><tr><td>               <p>      "4     </p>    </td>    <td>               <p>      3004.90.99     </p>    </td>    <td>               <p>      Conjuntos de troca e concentrados polieletrolíticos para diálise"     </p>    </td>   </tr></table>
+| "4 | 3004.90.99 | Conjuntos de troca e concentrados polieletrolíticos para diálise" |
+| --- | --- | --- |
 
 **Cláusula segunda**
 

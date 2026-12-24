@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57640/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57640/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57640"
-sha256_texto: "518729e3257195a7166b628818beffa699291bb66bfb5715666432fb7fc8efdf"
+sha256_texto: "64ba9a341314e6e96f89d7569a8a9bd9569795b4454f6c67f7eb5917ecba341c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 388, de 24 de outubro de 2014
@@ -31,7 +31,10 @@ DATA INÍCIO VIGÊNCIA: 01/09/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JAMES  			CHRISTOPHER ARCHER</p>  		</td>  		<td>  			<p>062.945.167-22</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAFFAELLA  			FRESCO   			</p>  		</td>  		<td>  			<p>062.945.037-44</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| JAMES CHRISTOPHER ARCHER | 062.945.167-22 |
+| RAFFAELLA FRESCO | 062.945.037-44 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

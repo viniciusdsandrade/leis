@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48524/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48524/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48524"
-sha256_texto: "d46dd467111c5fc108901edbc3d3dda4c34b066dccfee5ba5ed82d72add2d2ee"
+sha256_texto: "c5d5f3887e9fea316996f11ba16d0cfdf50909b5bdc0364a51b3380543694ebc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 312, de 10 de dezembro de 2013
@@ -27,6 +27,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso da atribuição
 
 **Artigo 2º.** Tributariamente ineficazes os documentos emitidos por estas empresas, a partir da data de publicação deste Ato Declaratório Executivo.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>CURITIBA ASSESSORIA    EMPRESARIAL REPRESENTAÇÕES COMERCIAIS E FABRICAÇÃO DE PRODUTOS PROMOCIONAIS    LTDA - ME </p>    </td>    <td>    <p>01.421.644/0001-16 </p>    </td>    <td>    <p>10980.008994/2003-21 </p>    </td>   </tr>   <tr>    <td>    <p>FLIPEL EDITORA E COMÉRCIO DE    MATERIAIS GRÁFICOS LTDA - ME </p>    </td>    <td>    <p>79.334.090/0001-07 </p>    </td>    <td>    <p>10980.011661/2007-11 </p>    </td>   </tr>   <tr>    <td>    <p>LIGHT GREEN IMPORTAÇÃO E    EXPORTAÇÃO DE HORTIFRUTIGRANGEIRO LTDA - ME</p>    </td>    <td>    <p>05.596.584/001-23 </p>    </td>    <td>    <p>10980.011720/2007-42 </p>    </td>   </tr>   <tr>    <td>    <p>TECNOMAX USINAGEM E    MANUTENÇÃO INDUSTRIAL LTDA </p>    </td>    <td>    <p>04.317.776/0001-90 </p>    </td>    <td>    <p>10980.001697/2008-69 </p>    </td>   </tr>   <tr>    <td>    <p>SERCAP SERVIÇOS TÉCNICOS    LTDA - ME </p>    </td>    <td>    <p>02.804.694/0001-45 </p>    </td>    <td>    <p>10980.010779/2008-02 </p>    </td>   </tr>   <tr>    <td>    <p>BRAÇO FORTE LUMINOSOS LTDA -    ME </p>    </td>    <td>    <p>02.700.479/0001-02 </p>    </td>    <td>    <p>10980.015509/2008-80 </p>    </td>   </tr>   <tr>    <td>    <p>ELETRO GTR LTDA - ME </p>    </td>    <td>    <p>81.167.892/0001-11 </p>    </td>    <td>    <p>16572.000001/2008-75 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| CURITIBA ASSESSORIA EMPRESARIAL REPRESENTAÇÕES COMERCIAIS E FABRICAÇÃO DE PRODUTOS PROMOCIONAIS LTDA - ME | 01.421.644/0001-16 | 10980.008994/2003-21 |
+| FLIPEL EDITORA E COMÉRCIO DE MATERIAIS GRÁFICOS LTDA - ME | 79.334.090/0001-07 | 10980.011661/2007-11 |
+| LIGHT GREEN IMPORTAÇÃO E EXPORTAÇÃO DE HORTIFRUTIGRANGEIRO LTDA - ME | 05.596.584/001-23 | 10980.011720/2007-42 |
+| TECNOMAX USINAGEM E MANUTENÇÃO INDUSTRIAL LTDA | 04.317.776/0001-90 | 10980.001697/2008-69 |
+| SERCAP SERVIÇOS TÉCNICOS LTDA - ME | 02.804.694/0001-45 | 10980.010779/2008-02 |
+| BRAÇO FORTE LUMINOSOS LTDA - ME | 02.700.479/0001-02 | 10980.015509/2008-80 |
+| ELETRO GTR LTDA - ME | 81.167.892/0001-11 | 16572.000001/2008-75 |
 
 ARTHUR CEZAR ROCHA CAZELLA

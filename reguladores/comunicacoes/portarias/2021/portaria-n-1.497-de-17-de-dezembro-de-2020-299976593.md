@@ -21,6 +21,8 @@ A CORDENADORA-GERAL DE FISCALIZAÇÃO E MONITORAMENTO, SUBSTITUTA no uso de suas
 
 **Art. 1º** Aplicar à Entidade, abaixo relacionada, a penalidade de advertência.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° do Processo</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Sanção</p></td>      <td rowspan="1" colspan="1"><p>Enquadramento Legal</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>      <td rowspan="1" colspan="1"><p>Embasamento da Portaria de Multa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53551.000324/2017</p></td>      <td rowspan="1" colspan="1"><p>Boa Sorte Rádio E Televisão Ltda</p></td>      <td rowspan="1" colspan="1"><p>FM</p></td>      <td rowspan="1" colspan="1"><p>Gurupi</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Advertência</p></td>      <td rowspan="1" colspan="1"><p>Art. 40, XII, do Decreto nº 2.615/98.</p></td>      <td rowspan="1" colspan="1"><p>Portaria CGFM n° 1497 de 17/12/2020</p></td>      <td rowspan="1" colspan="1"><p>Portaria MC n° 112/2013</p></td>     </tr>    </tbody>   </table>
+| N° do Processo | Entidade | Serviço | Município | UF | Sanção | Enquadramento Legal | Portaria | Embasamento da Portaria de Multa |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 53551.000324/2017 | Boa Sorte Rádio E Televisão Ltda | FM | Gurupi | TO | Advertência | Art. 40, XII, do Decreto nº 2.615/98. | Portaria CGFM n° 1497 de 17/12/2020 | Portaria MC n° 112/2013 |
 
 ANA CLARA SILVA LOPES

@@ -59,4 +59,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 CADASTRO NACIONAL DE ESTABELECIMENTO DE SAÚDE (CNES) REFERENTE AO POLO DO PROGRAMA ACADEMIA DA SAÚDE, POR MUNICÍPIO, PARA FINS DA TRANSFERÊNCIA DO INCENTIVO DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>170830</p></td>      <td rowspan="1" colspan="1"><p>GOIANORTE</p></td>      <td rowspan="1" colspan="1"><p>7805780</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICIPIO | CNES |
+| --- | --- | --- | --- |
+| TO | 170830 | GOIANORTE | 7805780 |

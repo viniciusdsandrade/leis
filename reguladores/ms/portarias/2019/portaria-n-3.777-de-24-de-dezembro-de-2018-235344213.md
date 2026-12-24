@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Custeio</p></td><td><p>PORTARIA HABILITAÇÃO EM CUSTEIO</p></td><td><p>VALOR DO CUSTEIO DA HABILITAÇÃO MENSAL R$</p></td><td><p>VALOR DO CUSTEIO DA HABILITAÇÃO ANUAL R$</p></td><td><p>PERÍODO PARA DEVOLUÇÃO</p></td><td><p>VALOR DO REPASSE A SER SUSPENSO ANUAL R$</p></td></tr><tr><td><p>521190</p></td><td><p>GO</p></td><td><p>Jataí</p></td><td><p>9107614</p></td><td><p>Municipal</p></td><td><p>Opção I</p></td><td><p>Portaria nº 351/GM/MS, de 16 de fevereiro de 2018</p></td><td><p>50.000,00</p></td><td><p>600.000,00</p></td><td><p>Da 6 ª (sexta) parcela de 2019 até à publicação desta Portaria</p></td><td><p>600.000,00</p></td></tr></table>
+| IBGE | UF | Município | CNES | Gestão | Custeio | PORTARIA HABILITAÇÃO EM CUSTEIO | VALOR DO CUSTEIO DA HABILITAÇÃO MENSAL R$ | VALOR DO CUSTEIO DA HABILITAÇÃO ANUAL R$ | PERÍODO PARA DEVOLUÇÃO | VALOR DO REPASSE A SER SUSPENSO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 521190 | GO | Jataí | 9107614 | Municipal | Opção I | Portaria nº 351/GM/MS, de 16 de fevereiro de 2018 | 50.000,00 | 600.000,00 | Da 6 ª (sexta) parcela de 2019 até à publicação desta Portaria | 600.000,00 |

@@ -23,7 +23,14 @@ O CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE DO NORTE, no uso de suas atri
 
 **Art. 1º** - Aprovar o pedido de abertura de Crédito Adicional Suplementar ao orçamento do Conselho Regional de Contabilidade do Rio Grande do Norte para o exercício financeiro de 2019, no valor de R$ 43.700,00 (quarenta e três mil e setecentos reais), conforme demonstrado a seguir: SUPLEMENTA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>43.700,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>Despesas de Capital</p></td><td><p>43.700,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>Investimentos</p></td><td><p>43.700,00</p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>43.700,00</p></td></tr><tr><td><p>6.3.2.1.03.01</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>43.700,00</p></td></tr><tr><td><p>6.3.2.1.03.01.007</p></td><td><p>Sistemas de Processamento de Dados-Software</p></td><td><p>43.700,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 43.700,00 |
+| 6.3.2 | Despesas de Capital | 43.700,00 |
+| 6.3.2.1 | Investimentos | 43.700,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 43.700,00 |
+| 6.3.2.1.03.01 | Equipamentos e Materiais Permanentes | 43.700,00 |
+| 6.3.2.1.03.01.007 | Sistemas de Processamento de Dados-Software | 43.700,00 |
 
 **Art.2º** - Os recursos utilizados para a cobertura do presente Crédito Adicional Suplementar foram oriundos da alienação dos 3 (três) veículos do Regional, modelo Siena do CRCRN, decorrente do Leilão realizado no dia 20.09.2019, no valor de R$ 43.700,00 (quarenta e três mil e setecentos reais), tendo em vista que o referido valor não estava previsto no orçamento para o exercício de 2019, desta forma foi feito a suplementação em receitas de capital na conta de veículos, em igual valor nas despesas de capital. Art.3º - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

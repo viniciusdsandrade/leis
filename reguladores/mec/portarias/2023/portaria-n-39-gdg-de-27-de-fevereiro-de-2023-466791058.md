@@ -23,6 +23,10 @@ I - Homologar o Resultado Final do Processo Seletivo Simplificado destinado à C
 
 Curso/Disciplina: Informática - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>230101</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO GUIMARÃES</p></td>      <td rowspan="1" colspan="1"><p>62,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>230107</p></td>      <td rowspan="1" colspan="1"><p>FELIPE CABRAL VIANA</p></td>      <td rowspan="1" colspan="1"><p>61,68</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>230112</p></td>      <td rowspan="1" colspan="1"><p>JORGE RIBEIRO NUNES JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>56,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 230101 | LEONARDO GUIMARÃES | 62,60 | 1º |
+| 230107 | FELIPE CABRAL VIANA | 61,68 | 2º |
+| 230112 | JORGE RIBEIRO NUNES JUNIOR | 56,00 | 3º |
 
 GIBSON DALL'ORTO MUNIZ DA SILVA

@@ -47,30 +47,84 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — Municípios Bloqueados quanto ao cadastro no CNES - monitoramento 09/01/2019
 
-<table><tr></tr><tr><td><p>PARAIBA</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Riacho de Santo Antonio</p></td><td><p>251278</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td></tr></table>
+| PARAIBA | Cód IBGE |
+| --- | --- |
+| Riacho de Santo Antonio | 251278 |
+| TOTAL | 1 |
 
-<table><tr></tr><tr><td><p>MINAS GERAIS</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Dores do Turvo</p></td><td><p>312330</p></td></tr><tr><td><p>Lamim</p></td><td><p>313790</p></td></tr><tr><td><p>Monte Formoso</p></td><td><p>314315</p></td></tr><tr><td><p>Paineiras</p></td><td><p>314640</p></td></tr><tr><td><p>Senador Cortes</p></td><td><p>316560</p></td></tr><tr><td><p>TOTAL</p></td><td><p>5</p></td></tr></table>
+| MINAS GERAIS | Cód IBGE |
+| --- | --- |
+| Dores do Turvo | 312330 |
+| Lamim | 313790 |
+| Monte Formoso | 314315 |
+| Paineiras | 314640 |
+| Senador Cortes | 316560 |
+| TOTAL | 5 |
 
-<table><tr></tr><tr><td><p>PARANÁ</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Antonina</p></td><td><p>410120</p></td></tr><tr><td><p>Paranacity</p></td><td><p>411810</p></td></tr><tr><td><p>Santa Amelia</p></td><td><p>412310</p></td></tr><tr><td><p>Total</p></td><td><p>3</p></td></tr></table>
+| PARANÁ | Cód IBGE |
+| --- | --- |
+| Antonina | 410120 |
+| Paranacity | 411810 |
+| Santa Amelia | 412310 |
+| Total | 3 |
 
-<table><tr></tr><tr><td><p>SANTA CATARINA</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Cerro Negro</p></td><td><p>420417</p></td></tr><tr><td><p>Timbé do Sul</p></td><td><p>421810</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2</p></td></tr></table>
+| SANTA CATARINA | Cód IBGE |
+| --- | --- |
+| Cerro Negro | 420417 |
+| Timbé do Sul | 421810 |
+| TOTAL | 2 |
 
-<table><tr></tr><tr><td><p>RIO GRANDE DO SUL</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Jacuizinho</p></td><td><p>431087</p></td></tr><tr><td><p>Manoel Viana</p></td><td><p>431175</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2</p></td></tr></table>
+| RIO GRANDE DO SUL | Cód IBGE |
+| --- | --- |
+| Jacuizinho | 431087 |
+| Manoel Viana | 431175 |
+| TOTAL | 2 |
 
 ## ANEXO II — Municípios DESBloqueados quanto ao cadastro no CNES - monitoramento 09/01/2019
 
-<table><tr></tr><tr><td><p>BAHIA</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Iramaia</p></td><td><p>291430</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td></tr></table>
+| BAHIA | Cód IBGE |
+| --- | --- |
+| Iramaia | 291430 |
+| TOTAL | 1 |
 
-<table><tr></tr><tr><td><p>GOIÁS</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Aragarcas</p></td><td><p>520170</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td></tr></table>
+| GOIÁS | Cód IBGE |
+| --- | --- |
+| Aragarcas | 520170 |
+| TOTAL | 1 |
 
-<table><tr></tr><tr><td><p>MINAS GERAIS</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Douradoquara</p></td><td><p>312350</p></td></tr><tr><td><p>Patis</p></td><td><p>314795</p></td></tr><tr><td><p>Umburatiba</p></td><td><p>317030</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3</p></td></tr></table>
+| MINAS GERAIS | Cód IBGE |
+| --- | --- |
+| Douradoquara | 312350 |
+| Patis | 314795 |
+| Umburatiba | 317030 |
+| TOTAL | 3 |
 
-<table><tr></tr><tr><td><p>PIAUÍ</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Dom Inocencio</p></td><td><p>220345</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td></tr></table>
+| PIAUÍ | Cód IBGE |
+| --- | --- |
+| Dom Inocencio | 220345 |
+| TOTAL | 1 |
 
-<table><tr></tr><tr><td><p>RIO GRANDE DO SUL</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Itacurubi</p></td><td><p>431055</p></td></tr><tr><td><p>Hulha Negra</p></td><td><p>430965</p></td></tr><tr><td><p>Santana da Boa Vista</p></td><td><p>431700</p></td></tr><tr><td><p>Tenente Portela</p></td><td><p>432140</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4</p></td></tr></table>
+| RIO GRANDE DO SUL | Cód IBGE |
+| --- | --- |
+| Itacurubi | 431055 |
+| Hulha Negra | 430965 |
+| Santana da Boa Vista | 431700 |
+| Tenente Portela | 432140 |
+| TOTAL | 4 |
 
-<table><tr></tr><tr><td><p>RORAIMA</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Caroebe</p></td><td><p>140023</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td></tr></table>
+| RORAIMA | Cód IBGE |
+| --- | --- |
+| Caroebe | 140023 |
+| TOTAL | 1 |
 
-<table><tr></tr><tr><td><p>PARANÁ</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Paranapoema</p></td><td><p>411830</p></td></tr><tr><td><p>Nova America da Colina</p></td><td><p>411660</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2</p></td></tr></table>
+| PARANÁ | Cód IBGE |
+| --- | --- |
+| Paranapoema | 411830 |
+| Nova America da Colina | 411660 |
+| TOTAL | 2 |
 
-<table><tr></tr><tr><td><p>SANTA CATARINA</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Pinhalzinho</p></td><td><p>421290</p></td></tr><tr><td><p>Praia Grande</p></td><td><p>421380</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2</p></td></tr></table>
+| SANTA CATARINA | Cód IBGE |
+| --- | --- |
+| Pinhalzinho | 421290 |
+| Praia Grande | 421380 |
+| TOTAL | 2 |

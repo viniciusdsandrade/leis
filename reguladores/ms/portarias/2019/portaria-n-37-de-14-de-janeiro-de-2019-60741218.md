@@ -27,7 +27,9 @@ Considerando os pareceres favoráveis dos respectivos gestores locais do SUS, re
 
 **Art. 1º** Fica habilitada a unidade de saúde a seguir relacionada, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 02 leitos, em regime de Hospital Dia::
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>MG</p></td><td><p>Bom Jesus do Galho</p></td><td><p>2760738</p></td><td><p>21.074.919/0001-08</p></td><td><p>AMINAS - Associação Mineira de Assistência à Saúde</p></td><td><p>Estadual</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| MG | Bom Jesus do Galho | 2760738 | 21.074.919/0001-08 | AMINAS - Associação Mineira de Assistência à Saúde | Estadual |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará alteração no teto financeiro do Estado e/ou Município.
 

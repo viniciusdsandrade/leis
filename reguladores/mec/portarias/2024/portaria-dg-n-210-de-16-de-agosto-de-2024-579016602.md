@@ -25,4 +25,8 @@ ANDERSON ROZENO BOZETTI BATISTA
 
 ## ANEXO I — CURSO/DISCIPLINA: GEOGRAFIA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº. INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>WILLIAMS DA SILVA GUIMARÃES DE LIMA</p></td>      <td rowspan="1" colspan="1"><p>60,29</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>SOLIVAN ALTOÉ</p></td>      <td rowspan="1" colspan="1"><p>57,89</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>ANA CAROLINA VALANI CARRASCO</p></td>      <td rowspan="1" colspan="1"><p>43,40</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Nº. INSCRIÇÃO | NOME | PONTUAÇÃO | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 04 | WILLIAMS DA SILVA GUIMARÃES DE LIMA | 60,29 | 1º |
+| 10 | SOLIVAN ALTOÉ | 57,89 | 2º |
+| 01 | ANA CAROLINA VALANI CARRASCO | 43,40 | 3º |

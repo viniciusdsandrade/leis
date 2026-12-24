@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58493/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58493/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58493"
-sha256_texto: "8b0d04cd0031f680bd8f9cea3f75e24db89d02d216e9ac882022b4c026e7a10b"
+sha256_texto: "0dc6b98f522b5065650f2185d2929320a66b1894f4b73dbf54af3a90aabdba9a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 8, de 20 de novembro de 2014
@@ -41,4 +41,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>07.955.842/0001-46</p>  		</td>  		<td>  			<p>EDITORA  			FORT GRAFICA LTDA ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>41.547.852/0001-80</p>  		</td>  		<td>  			<p>HIPER  			SEGURANÇA LTDA</p>  		</td>  	</tr>  </table>
+| 07.955.842/0001-46 | EDITORA FORT GRAFICA LTDA ME |
+| --- | --- |
+| 41.547.852/0001-80 | HIPER SEGURANÇA LTDA |

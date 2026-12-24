@@ -25,13 +25,17 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "X - Resolução CAMEX nº 98, de 7 de dezembro de 2018, publicada no D.O.U. de 10 de dezembro de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2902.43.00</p></td><td><p>P-xileno</p></td><td><p>0%</p></td><td><p>290.000 toneladas</p></td><td><p>22/12/2018 a 21/12/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2902.43.00 | P-xileno | 0% | 290.000 toneladas | 22/12/2018 a 21/12/2019 |
 
 ..........................................................." (NR)
 
 "XCV - Resolução CAMEX nº 98, de 7 de dezembro de 2018, publicada no D.O.U. de 10 de dezembro de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>1107.10.10</p></td><td><p>Inteiro ou partido</p></td><td><p>2%</p></td><td><p>400.000 toneladas</p></td><td><p>22/12/2018 a 21/12/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 1107.10.10 | Inteiro ou partido | 2% | 400.000 toneladas | 22/12/2018 a 21/12/2020 |
 
 .....................................................................
 

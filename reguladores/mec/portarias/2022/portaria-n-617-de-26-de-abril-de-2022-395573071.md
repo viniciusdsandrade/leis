@@ -29,4 +29,10 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>01.878.710/0001-81</p></td>      <td rowspan="1" colspan="1"><p>CENTRO EDUCACIONAL JEAN PIAGET</p></td>      <td rowspan="1" colspan="1"><p>Ubá/MG</p></td>      <td rowspan="1" colspan="1"><p>23000.009933/2021-09</p></td>      <td rowspan="1" colspan="1"><p>370/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>00.800.632/0001-30</p></td>      <td rowspan="1" colspan="1"><p>ASSOCIACAO COMUNITARIA PADRE VICENTE MARIANI</p></td>      <td rowspan="1" colspan="1"><p>Sertanópolis/PR</p></td>      <td rowspan="1" colspan="1"><p>23000.006582/2021-76</p></td>      <td rowspan="1" colspan="1"><p>384/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>04.418.403/0001-06</p></td>      <td rowspan="1" colspan="1"><p>LAR PEQUENO PARAISO</p></td>      <td rowspan="1" colspan="1"><p>Campinas/SP</p></td>      <td rowspan="1" colspan="1"><p>23000.016533/2021-41</p></td>      <td rowspan="1" colspan="1"><p>405/2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CNPJ</td><td>Nome da Entidade</td><td>Local</td><td>Nº do Processo</td><td>Nota Técnica</td></tr>
+<tr><td>1</td><td>01.878.710/0001-81</td><td>CENTRO EDUCACIONAL JEAN PIAGET</td><td>Ubá/MG</td><td>23000.009933/2021-09</td><td>370/2022</td></tr>
+<tr><td>2</td><td>00.800.632/0001-30</td><td>ASSOCIACAO COMUNITARIA PADRE VICENTE MARIANI</td><td>Sertanópolis/PR</td><td>23000.006582/2021-76</td><td>384/2022</td></tr>
+<tr><td>3</td><td>04.418.403/0001-06</td><td>LAR PEQUENO PARAISO</td><td>Campinas/SP</td><td>23000.016533/2021-41</td><td>405/2022</td></tr>
+</table>

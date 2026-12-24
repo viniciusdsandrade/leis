@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "XCIII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 28, de 30 de dezembro de 2019, publicada no D.O.U. de 09 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5402.47.10</p></td><td><p>Crus</p></td><td><p>2%</p></td><td><p>2.200 toneladas</p></td><td><p>02/01/2020 a 01/01/2021</p></td></tr><tr><td></td><td><p>Ex 001 - Filamento elástico bicomponente de poliésteres, não texturizado, denominado "Elastomultiéster"</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5402.47.10 | Crus | 2% | 2.200 toneladas | 02/01/2020 a 01/01/2021 |
+|  | Ex 001 - Filamento elástico bicomponente de poliésteres, não texturizado, denominado "Elastomultiéster" |  |  |  |
 
 ................................................
 
@@ -33,7 +36,10 @@ e) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "XCVIII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 28, de 30 de dezembro de 2019, publicada no D.O.U. de 09 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3907.61.00</p></td><td><p>De um índice de viscosidade de 78 ml/g ou mais</p></td><td><p>2%</p></td><td><p>10.000 toneladas</p></td><td><p>30/12/2019 a 29/12/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Poli(tereftalato de etileno) pós-condensado, com viscosidade intrínseca superior ou igual a 0,98 dl/g e inferior ou igual a 1,10 dl/g</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3907.61.00 | De um índice de viscosidade de 78 ml/g ou mais | 2% | 10.000 toneladas | 30/12/2019 a 29/12/2020 |
+|  | Ex 001 - Poli(tereftalato de etileno) pós-condensado, com viscosidade intrínseca superior ou igual a 0,98 dl/g e inferior ou igual a 1,10 dl/g |  |  |  |
 
 ................................................
 
@@ -45,7 +51,10 @@ e) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CXVII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 28, de 30 de dezembro de 2019, publicada no D.O.U. de 09 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>8537.20.90</p></td><td><p>Outros</p></td><td><p>2%</p></td><td><p>170 unidades</p></td><td><p>16/01/2020 a 15/01/2021</p></td></tr><tr><td></td><td><p>Ex 001<strong>-</strong>Equipamentos do tipo "Generator Circuit Breaker System", conhecidos comercialmente como Disjuntores de Gerador Trifásico, com tensão máxima nominal de 33 kV, corrente nominal superior ou igual 5,95 kA e inferior ou igual à 50 kA, corrente de curto-circuito simétrica superior ou igual à 63 kA e inferior ou igual à 300 kA</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 8537.20.90 | Outros | 2% | 170 unidades | 16/01/2020 a 15/01/2021 |
+|  | Ex 001**-**Equipamentos do tipo "Generator Circuit Breaker System", conhecidos comercialmente como Disjuntores de Gerador Trifásico, com tensão máxima nominal de 33 kV, corrente nominal superior ou igual 5,95 kA e inferior ou igual à 50 kA, corrente de curto-circuito simétrica superior ou igual à 63 kA e inferior ou igual à 300 kA |  |  |  |
 
 ...................................
 
@@ -53,7 +62,10 @@ c) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CXVIII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 28, de 30 de dezembro de 2019, publicada no D.O.U. de 09 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>8537.20.90</p></td><td><p>Outros</p></td><td><p>2%</p></td><td><p>170 unidades</p></td><td><p>16/01/2020 a 15/01/2021</p></td></tr><tr><td></td><td><p>Ex 002 - Equipamentos do tipo "Plug and Switch System", conhecidos como "módulos isolados a gás para proteção, conexão e manobra de transformadores, geradores ou circuitos alimentadores de alta tensão, em subestações de energia elétrica", com tensão nominal de trabalho igual ou superior a 72,5 kV, compostos de chaves seccionadoras, dispositivos de controle local e dispositivos auxiliares, podendo conter também, na sua montagem, chaves de aterramento, disjuntores, transformadores para medição de corrente e/ou potencial e supressores de surto</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 8537.20.90 | Outros | 2% | 170 unidades | 16/01/2020 a 15/01/2021 |
+|  | Ex 002 - Equipamentos do tipo "Plug and Switch System", conhecidos como "módulos isolados a gás para proteção, conexão e manobra de transformadores, geradores ou circuitos alimentadores de alta tensão, em subestações de energia elétrica", com tensão nominal de trabalho igual ou superior a 72,5 kV, compostos de chaves seccionadoras, dispositivos de controle local e dispositivos auxiliares, podendo conter também, na sua montagem, chaves de aterramento, disjuntores, transformadores para medição de corrente e/ou potencial e supressores de surto |  |  |  |
 
 ...................................
 

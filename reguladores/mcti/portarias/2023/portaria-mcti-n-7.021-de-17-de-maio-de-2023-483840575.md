@@ -45,24 +45,60 @@ CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA EXECUTIVA
 
 A) ASSISTÊNCIA DIRETA E IMEDIATA À SECRETARIA-EXECUTIVA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p><p>CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASGRE</p></td>      <td rowspan="1" colspan="1"><p>Assessoria de Gerenciamento de Recursos</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Assessoria</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASGRE</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/ FUNÇÃO Nº</td><td>DENOMINAÇÃO<br>CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>ASGRE</td><td>Assessoria de Gerenciamento de Recursos</td><td>1</td><td>Chefe de Assessoria</td><td>FCE 1.13</td></tr>
+<tr><td>ASGRE</td><td></td><td>1</td><td>Assistente</td><td>CCE 2.09</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 (..............................................................................................)
 
 B) DEPARTAMENTO DE FUNDOS E INVESTIMENTOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DFIN</p></td>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE FUNDOS E INVESTIMENTOS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGIN</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Investimentos em Ciência, Tecnologia e Inovação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGIN</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGIA</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Instrumentos de Apoio à Inovação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COIAI</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Instrumentos de Apoio à Inovação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COPIT</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Propriedade Intelectual e Transferência de Tecnologia</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/ FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td>DFIN</td><td>DEPARTAMENTO DE FUNDOS E INVESTIMENTOS</td><td>1</td><td>Diretor</td><td>FCE 1.15</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>CGIN</td><td>Coordenação-Geral de Investimentos em Ciência, Tecnologia e Inovação</td><td>1</td><td>Coordenador-Geral</td><td>FCE 1.13</td></tr>
+<tr><td>CGIN</td><td></td><td>2</td><td>Assistente Técnico</td><td>FCE 2.05</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>CGIA</td><td>Coordenação-Geral de Instrumentos de Apoio à Inovação</td><td>1</td><td>Coordenador-Geral</td><td>FCE 1.13</td></tr>
+<tr><td>COIAI</td><td>Coordenação de Instrumentos de Apoio à Inovação</td><td>1</td><td>Coordenador</td><td>FCE 1.10</td></tr>
+<tr><td>COPIT</td><td>Coordenação de Propriedade Intelectual e Transferência de Tecnologia</td><td>1</td><td>Coordenador</td><td>FCE 1.10</td></tr>
+</table>
 
 (..............................................................................................)
 
 F) SUBSECRETARIA DE PLANEJAMENTO, ORÇAMENTO E ADMINISTRAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DICAD</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Cadastro de Pessoal</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Divisão</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DICAD</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIDEP</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Desenvolvimento de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Divisão</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIDEP</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/ FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>DICAD</td><td>Divisão de Cadastro de Pessoal</td><td>1</td><td>Chefe de Divisão</td><td>FCE 1.07</td></tr>
+<tr><td>DICAD</td><td></td><td>5</td><td>Assistente Técnico</td><td>FCE 2.02</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>DIDEP</td><td>Divisão de Desenvolvimento de Pessoas</td><td>1</td><td>Chefe de Divisão</td><td>FCE 1.07</td></tr>
+<tr><td>DIDEP</td><td></td><td>2</td><td>Assistente Técnico</td><td>FCE 2.02</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 (..................................................................................................)
 
 ## ANEXO XIII — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA DE DESENVOLVIMENTO TECNOLÓGICO E INOVAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE APOIO AOS ECOSSISTEMAS DE INOVAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Ambientes Inovadores e Startups</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Ambientes Inovadores e Startups</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UNIDADE</td><td>CARGO/ FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td colspan="4">(...)</td></tr>
+<tr><td>DEPARTAMENTO DE APOIO AOS ECOSSISTEMAS DE INOVAÇÃO</td><td>1</td><td>Diretor</td><td>CCE 1.15</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>Coordenação-Geral de Ambientes Inovadores e Startups</td><td>1</td><td>Coordenador-Geral</td><td>CCE 1.13</td></tr>
+<tr><td>Coordenação de Ambientes Inovadores e Startups</td><td>1</td><td>Coordenador</td><td>FCE 1.10</td></tr>
+</table>
 
 ......................................................................................................................." (NR)

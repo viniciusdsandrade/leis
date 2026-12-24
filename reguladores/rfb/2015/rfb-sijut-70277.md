@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70277/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70277/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70277"
-sha256_texto: "0ca369c9f3ae6a99d215255c206f8830effde2da03155eff2922fce6ec637f37"
+sha256_texto: "4f46588b9640eaeeb37457185f9e8ea57b3ce43fe36db1de022ac9b5602ed205"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 48, de 10 de dezembro de 2015
@@ -27,7 +27,9 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CÓDIGO  				TIPI</p>  			</td>  			<td>  				<p>PRODUTO</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADES</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2208.40.00-3</p>  			</td>  			<td>  				<p>Aguardente  				de Cana</p>  			</td>  			<td>  				<p>Cachaça  				Palato</p>  			</td>  			<td>  				<p>500  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  		</tr>  	</table>
+| CÓDIGO TIPI | PRODUTO | MARCA COMERCIAL | CAPACIDADES |
+| --- | --- | --- | --- |
+| 2208.40.00-3 | Aguardente de Cana | Cachaça Palato | 500 ml |
 
 **Art. 2º** Este Ato Declaratório somente terá validade, após a sua publicação no Diário Oficial da União.
 

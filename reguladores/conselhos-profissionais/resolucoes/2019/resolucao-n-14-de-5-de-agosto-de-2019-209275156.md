@@ -25,7 +25,10 @@ CONSIDERANDO o decidido na 13ª Reunião Plenária, do XVII Plenário do Conselh
 
 **Art. 1º** - Aprovar a Primeira Reformulação Orçamentária do Conselho Regional de Psicologia - 13ª Região, para o exercício de 2019, conforme o que segue:
 
-<table><tr></tr><tr><td><p>Receitas Correntes</p></td><td><p>R$ 1.906.924,98</p></td><td><p>Despesas Correntes</p></td><td><p>R$ 1.763.623,44</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>R$ 120.000,00</p></td><td><p>Despesas de Capital</p></td><td><p>R$ 263.301,54</p></td></tr><tr><td><p>TOTAL DA RECEITA</p></td><td><p>R$ 2.026.924,98</p></td><td><p>TOTAL DA DESPESA</p></td><td><p>R$ 2.026.924,98</p></td></tr></table>
+| Receitas Correntes | R$ 1.906.924,98 | Despesas Correntes | R$ 1.763.623,44 |
+| --- | --- | --- | --- |
+| Receitas de Capital | R$ 120.000,00 | Despesas de Capital | R$ 263.301,54 |
+| TOTAL DA RECEITA | R$ 2.026.924,98 | TOTAL DA DESPESA | R$ 2.026.924,98 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

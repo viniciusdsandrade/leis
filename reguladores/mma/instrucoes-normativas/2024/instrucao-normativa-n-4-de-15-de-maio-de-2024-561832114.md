@@ -269,18 +269,77 @@ Conhecimento Técnico requerido para o desenvolvimento das atividades
 
 ANEXO II(A QUE SE REFERE O § 1º DO ART. 6º DA INSTRUÇÃO NORMATIVA Nº 4, DE 15 DE MAIO DE 2024)MODELO DE FORMULÁRIO DE SELEÇÃO DOS PARTICIPANTES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATRÍCULA:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE DE EXERCÍCIO:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TEMPO NA UNIDADE:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CRITÉRIOS DE PRIORIDADE (Art, 5º - Inciso II)</p></td>      <td rowspan="1" colspan="2"><p>( )horário especial, nos termos dos parágrafos 1º a 3º, do art. 98, da Lei nº 8.112, de 11 de dezembro de 1990;</p><p>( )gestantes e lactantes, durante o período de gestação e amamentação;</p><p>( )com mobilidade reduzida, nos termos da Lei nº 10.098, de 19 de dezembro de 2000;</p><p>( )melhor resultado no último processo de avaliação de desempenho individual;</p><p>( )maior tempo de exercício na unidade, ainda que descontínuo;</p><p>( )vínculo efetivo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>PRINCIPAIS ATIVIDADES:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>JUSTIFICATIVA DA CHEFIA IMEDIATA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DE ACORDO CHEFIA IMEDIATA:</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DATA:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ASSINATURA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DE ACORDO SERVIDOR:</p></td>      <td rowspan="1" colspan="1"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DATA:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ASSINATURA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>NOME:</td><td colspan="2"></td></tr>
+<tr><td>MATRÍCULA:</td><td colspan="2"></td></tr>
+<tr><td>DIRETORIA:</td><td colspan="2"></td></tr>
+<tr><td>UNIDADE DE EXERCÍCIO:</td><td colspan="2"></td></tr>
+<tr><td>TEMPO NA UNIDADE:</td><td colspan="2"></td></tr>
+<tr><td>CRITÉRIOS DE PRIORIDADE (Art, 5º - Inciso II)</td><td colspan="2">( )horário especial, nos termos dos parágrafos 1º a 3º, do art. 98, da Lei nº 8.112, de 11 de dezembro de 1990;<br>( )gestantes e lactantes, durante o período de gestação e amamentação;<br>( )com mobilidade reduzida, nos termos da Lei nº 10.098, de 19 de dezembro de 2000;<br>( )melhor resultado no último processo de avaliação de desempenho individual;<br>( )maior tempo de exercício na unidade, ainda que descontínuo;<br>( )vínculo efetivo.</td></tr>
+<tr><td colspan="3">PRINCIPAIS ATIVIDADES:</td></tr>
+<tr><td colspan="3">JUSTIFICATIVA DA CHEFIA IMEDIATA:</td></tr>
+<tr><td colspan="2">DE ACORDO CHEFIA IMEDIATA:</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="2">DATA:</td><td></td></tr>
+<tr><td colspan="2">ASSINATURA</td><td></td></tr>
+<tr><td colspan="2">DE ACORDO SERVIDOR:</td><td>( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="2">DATA:</td><td></td></tr>
+<tr><td colspan="2">ASSINATURA</td><td></td></tr>
+</table>
 
 ANEXO III(A QUE SE REFERE O PARÁGRAFO ÚNICO DO ART. 5º DA INSTRUÇÃO NORMATIVA Nº 4, DE 15 DE MAIO DE 2024)MONITORAMENTO DE RESULTADOS - PROJETO PILOTO
 
 1) Análise individual
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PERGUNTA</p></td>      <td rowspan="1" colspan="1"><p>S</p></td>      <td rowspan="1" colspan="1"><p>N</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Você manteve um bom nível de comprometimento com o trabalho?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>As solicitações foram entregues conforme definido no plano de trabalho?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Você cumpriu a carga horária definida?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Houve harmonia em relação ao tempo de execução e a meta estabelecida?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Os meios de comunicação entre as equipes foram eficazes?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sua comunicação com o gestor foi eficaz?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O gestor realizou atividades síncronas com a equipe? (reuniões virtuais, por exemplo)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O gestor realizou um bom manejo na divisão de tarefas?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A interação com a equipe foi eficaz?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Os trabalhos propostos a serem realizados em grupo foram efetivados de forma adequada?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Você considera que teve autonomia para realizar seu trabalho?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Se sentiu confiante para realizar seu trabalho?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Se sentiu mais motivado (a) durante a execução do projeto piloto?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Se sentiu mais disposto (a) durante a execução do projeto piloto?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Retirar o deslocamento entre casa-trabalho e trabalho-casa gerou impacto positivo?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Você acredita que mesmo estando em casa conseguiu realizar o trabalho sem distrações?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suas ferramentas de trabalho atenderam às necessidades?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Os sistemas, pastas compartilhadas, entre outros utilizados funcionaram de forma adequada?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| PERGUNTA | S | N |
+| --- | --- | --- |
+| Você manteve um bom nível de comprometimento com o trabalho? |  |  |
+| As solicitações foram entregues conforme definido no plano de trabalho? |  |  |
+| Você cumpriu a carga horária definida? |  |  |
+| Houve harmonia em relação ao tempo de execução e a meta estabelecida? |  |  |
+| Os meios de comunicação entre as equipes foram eficazes? |  |  |
+| Sua comunicação com o gestor foi eficaz? |  |  |
+| O gestor realizou atividades síncronas com a equipe? (reuniões virtuais, por exemplo) |  |  |
+| O gestor realizou um bom manejo na divisão de tarefas? |  |  |
+| A interação com a equipe foi eficaz? |  |  |
+| Os trabalhos propostos a serem realizados em grupo foram efetivados de forma adequada? |  |  |
+| Você considera que teve autonomia para realizar seu trabalho? |  |  |
+| Se sentiu confiante para realizar seu trabalho? |  |  |
+| Se sentiu mais motivado (a) durante a execução do projeto piloto? |  |  |
+| Se sentiu mais disposto (a) durante a execução do projeto piloto? |  |  |
+| Retirar o deslocamento entre casa-trabalho e trabalho-casa gerou impacto positivo? |  |  |
+| Você acredita que mesmo estando em casa conseguiu realizar o trabalho sem distrações? |  |  |
+| Suas ferramentas de trabalho atenderam às necessidades? |  |  |
+| Os sistemas, pastas compartilhadas, entre outros utilizados funcionaram de forma adequada? |  |  |
 
 2) Análise do gestor
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PERGUNTA</p></td>      <td rowspan="1" colspan="1"><p>S</p></td>      <td rowspan="1" colspan="1"><p>N</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O servidor manteve um bom nível de comprometimento?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O servidor entregou o trabalho de acordo com as solicitações?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A qualidade do trabalho apresentado pelo servidor foi condizente com o esperado?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O tempo de entrega foi adequado ao nível de complexidade do trabalho?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Houve perda de rendimento do servidor em comparação ao trabalho presencial?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A comunicação com o servidor foi eficaz durante o processo?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A qualidade do trabalho foi mantida sem ruídos de comunicação?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Os meios de comunicação utilizados com o servidor foram adequados?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Foram realizadas atividades síncronas? (reuniões, por exemplo)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O sistema atendeu às necessidades para monitoramento do plano de trabalho do servidor?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>As metas previstas com o servidor foram alcançadas?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Você considerou uma fácil operacionalização do sistema?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Houve facilidade de operacionalizar o sistema?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conseguiu exercer a liderança de forma eficaz?</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| PERGUNTA | S | N |
+| --- | --- | --- |
+| O servidor manteve um bom nível de comprometimento? |  |  |
+| O servidor entregou o trabalho de acordo com as solicitações? |  |  |
+| A qualidade do trabalho apresentado pelo servidor foi condizente com o esperado? |  |  |
+| O tempo de entrega foi adequado ao nível de complexidade do trabalho? |  |  |
+| Houve perda de rendimento do servidor em comparação ao trabalho presencial? |  |  |
+| A comunicação com o servidor foi eficaz durante o processo? |  |  |
+| A qualidade do trabalho foi mantida sem ruídos de comunicação? |  |  |
+| Os meios de comunicação utilizados com o servidor foram adequados? |  |  |
+| Foram realizadas atividades síncronas? (reuniões, por exemplo) |  |  |
+| O sistema atendeu às necessidades para monitoramento do plano de trabalho do servidor? |  |  |
+| As metas previstas com o servidor foram alcançadas? |  |  |
+| Você considerou uma fácil operacionalização do sistema? |  |  |
+| Houve facilidade de operacionalizar o sistema? |  |  |
+| Conseguiu exercer a liderança de forma eficaz? |  |  |
 
 3) Análise geral
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PERGUNTA</p></td>      <td rowspan="1" colspan="1"><p>Resposta aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cite os benefícios analisados durante o projeto piloto.</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cite os prejuízos analisados durante o projeto piloto.</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cite pontos de facilidade durante o projeto piloto.</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cite pontos de dificuldade durante o projeto piloto.</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quanto aos aspectos de motivação o que percebeu internamente?</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Numa escala de 0 a 10, onde "0" significa "Pouco conveniente" e 10 "Muito conveniente": qual a relevância na implantação do programa de gestão (PGD)?</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quais as sugestões de melhoria que propõe ao PGD?</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Você observou a necessidade de capacitação em algum aspecto ao longo do processo?</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| PERGUNTA | Resposta aberta |
+| --- | --- |
+| Cite os benefícios analisados durante o projeto piloto. |  |
+| Cite os prejuízos analisados durante o projeto piloto. |  |
+| Cite pontos de facilidade durante o projeto piloto. |  |
+| Cite pontos de dificuldade durante o projeto piloto. |  |
+| Quanto aos aspectos de motivação o que percebeu internamente? |  |
+| Numa escala de 0 a 10, onde "0" significa "Pouco conveniente" e 10 "Muito conveniente": qual a relevância na implantação do programa de gestão (PGD)? |  |
+| Quais as sugestões de melhoria que propõe ao PGD? |  |
+| Você observou a necessidade de capacitação em algum aspecto ao longo do processo? |  |

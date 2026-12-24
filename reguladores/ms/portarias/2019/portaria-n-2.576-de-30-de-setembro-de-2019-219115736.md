@@ -43,4 +43,8 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>Portaria Habilitação em custeio</p></td><td><p>Valor anual do custeio da habilitação a ser suspenso</p></td></tr><tr><td><p>150553</p></td><td><p>PA</p></td><td><p>Parauapebas</p></td><td><p>7560109</p></td><td><p>Municipal</p></td><td><p>USB</p></td><td><p>Portaria nº 2.213/GM/MS, de 03 de outubro de 2014</p></td><td><p>F$ 204.750,00</p></td></tr><tr><td><p>150553</p></td><td><p>PA</p></td><td><p>Parauapebas</p></td><td><p>9053824</p></td><td><p>Municipal</p></td><td><p>USA</p></td><td><p>Portaria nº 3.057/GM/MS, de 17 de novembro de 2017</p></td><td><p>R$ 600.600,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 805.350,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | Portaria Habilitação em custeio | Valor anual do custeio da habilitação a ser suspenso |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 150553 | PA | Parauapebas | 7560109 | Municipal | USB | Portaria nº 2.213/GM/MS, de 03 de outubro de 2014 | F$ 204.750,00 |
+| 150553 | PA | Parauapebas | 9053824 | Municipal | USA | Portaria nº 3.057/GM/MS, de 17 de novembro de 2017 | R$ 600.600,00 |
+| TOTAL | R$ 805.350,00 |  |  |  |  |  |  |

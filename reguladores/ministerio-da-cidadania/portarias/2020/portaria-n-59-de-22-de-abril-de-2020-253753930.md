@@ -47,7 +47,39 @@ NOTA TÉCNICA Nº 11/2020
 
 2\. CONTEÚDO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="4"> 			<p>Introdução</p> 			</td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>Recomendações gerais para o órgão gestor da Assistência Social</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td colspan="3"> 			<p>Articulação com o Sistema de Justiça</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td colspan="3"> 			<p>Articulação com a política de Saúde</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td colspan="3"> 			<p>Trabalhadores que atuam nos serviços de Acolhimento</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td colspan="3"> 			<p>Recursos</p> 			</td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>Redução da aglomeração e manejo do fluxo de entrada e saída de profissionais nos serviços de Acolhimento Institucional</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td colspan="3"> 			<p>Medidas para fortalecer alternativas de proteção à criança e ao adolescente em ambiente familiar seguro e assegurar a excepcionalidade e a provisoriedade do Acolhimento Institucional</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td colspan="3"> 			<p>Medidas para manter a criança ou o adolescente em ambiente familiar seguro e prevenir o Acolhimento</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td colspan="3"> 			<p>Medidas para abreviar, de forma segura, a permanência no Serviço de Acolhimento</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td colspan="2"> 			<p>• Acolhimento em Famílias Acolhedoras</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td colspan="2"> 			<p>• Cuidados, em caráter excepcional, na residência de profissionais do serviço de Acolhimento ou de pessoas com vínculos significativos com os acolhidos</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td colspan="3"> 			<p>• Medidas para reduzir o número de acolhidos nas unidades de Acolhimento Institucional</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td colspan="2"> 			<p>• Organização emergencial de novas Unidades de Acolhimento para pequenos grupos</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td colspan="2"> 			<p>• Setorização da unidade de Acolhimento Institucional, dividindo-a em subgrupos</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td colspan="2"> 			<p>• Procedimentos necessários</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td colspan="1"> 			<p>• Apoio e acompanhamento nos casos de cuidados em ambiente familiar</p> 			</td> 		</tr> 		<tr> 			<td colspan="1"> </td> 			<td colspan="1"> </td> 			<td colspan="1"> </td> 			<td colspan="1"> 			<p>• Manejo adequado nas situações de mudança de local de acolhimento</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td colspan="3"> 			<p>• Medidas para apoiar deslocamentos seguros e o distanciamento social dos trabalhadores</p> 			</td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>• Recomendações para o funcionamento dos serviços de Acolhimento Institucional</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td colspan="3"> 			<p>• Medidas para a prevenção da transmissibilidade do Coronavírus</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td colspan="3"> 			<p>• Recomendações Gerais para Dirigentes das Unidades</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td colspan="3"> 			<p>• Recomendação para os profissionais que atuam nas unidades</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td colspan="3"> 			<p>• Medidas para promover a qualidade de vida e o manejo do estresse</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td colspan="3"> 			<p>• Ações para promover a qualidade de vida e manejo do estresse dos acolhidos</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td colspan="3"> 			<p>• Cuidando de quem cuida: suporte aos trabalhadores dos serviços de Acolhimento</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td colspan="3"> 			<p>• Acompanhamento das famílias dos acolhidos</p> 			</td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>• Casos suspeitos ou confirmados de contaminação pelo novo Coronavírus</p> 			</td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>• Acolhimento para crianças e adolescentes em situação de rua</p> 			</td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>• Documentos relacionados</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Introdução</td></tr>
+<tr><td colspan="4">Recomendações gerais para o órgão gestor da Assistência Social</td></tr>
+<tr><td></td><td colspan="3">Articulação com o Sistema de Justiça</td></tr>
+<tr><td></td><td colspan="3">Articulação com a política de Saúde</td></tr>
+<tr><td></td><td colspan="3">Trabalhadores que atuam nos serviços de Acolhimento</td></tr>
+<tr><td></td><td colspan="3">Recursos</td></tr>
+<tr><td colspan="4">Redução da aglomeração e manejo do fluxo de entrada e saída de profissionais nos serviços de Acolhimento Institucional</td></tr>
+<tr><td></td><td colspan="3">Medidas para fortalecer alternativas de proteção à criança e ao adolescente em ambiente familiar seguro e assegurar a excepcionalidade e a provisoriedade do Acolhimento Institucional</td></tr>
+<tr><td></td><td></td><td colspan="3">Medidas para manter a criança ou o adolescente em ambiente familiar seguro e prevenir o Acolhimento</td></tr>
+<tr><td></td><td></td><td colspan="3">Medidas para abreviar, de forma segura, a permanência no Serviço de Acolhimento</td></tr>
+<tr><td></td><td></td><td colspan="2">• Acolhimento em Famílias Acolhedoras</td></tr>
+<tr><td></td><td></td><td colspan="2">• Cuidados, em caráter excepcional, na residência de profissionais do serviço de Acolhimento ou de pessoas com vínculos significativos com os acolhidos</td></tr>
+<tr><td></td><td colspan="3">• Medidas para reduzir o número de acolhidos nas unidades de Acolhimento Institucional</td></tr>
+<tr><td></td><td></td><td colspan="2">• Organização emergencial de novas Unidades de Acolhimento para pequenos grupos</td></tr>
+<tr><td></td><td></td><td colspan="2">• Setorização da unidade de Acolhimento Institucional, dividindo-a em subgrupos</td></tr>
+<tr><td></td><td></td><td colspan="2">• Procedimentos necessários</td></tr>
+<tr><td></td><td></td><td></td><td>• Apoio e acompanhamento nos casos de cuidados em ambiente familiar</td></tr>
+<tr><td></td><td></td><td></td><td>• Manejo adequado nas situações de mudança de local de acolhimento</td></tr>
+<tr><td></td><td colspan="3">• Medidas para apoiar deslocamentos seguros e o distanciamento social dos trabalhadores</td></tr>
+<tr><td colspan="4">• Recomendações para o funcionamento dos serviços de Acolhimento Institucional</td></tr>
+<tr><td></td><td colspan="3">• Medidas para a prevenção da transmissibilidade do Coronavírus</td></tr>
+<tr><td></td><td></td><td colspan="3">• Recomendações Gerais para Dirigentes das Unidades</td></tr>
+<tr><td></td><td></td><td colspan="3">• Recomendação para os profissionais que atuam nas unidades</td></tr>
+<tr><td></td><td colspan="3">• Medidas para promover a qualidade de vida e o manejo do estresse</td></tr>
+<tr><td></td><td></td><td colspan="3">• Ações para promover a qualidade de vida e manejo do estresse dos acolhidos</td></tr>
+<tr><td></td><td></td><td colspan="3">• Cuidando de quem cuida: suporte aos trabalhadores dos serviços de Acolhimento</td></tr>
+<tr><td></td><td colspan="3">• Acompanhamento das famílias dos acolhidos</td></tr>
+<tr><td colspan="4">• Casos suspeitos ou confirmados de contaminação pelo novo Coronavírus</td></tr>
+<tr><td colspan="4">• Acolhimento para crianças e adolescentes em situação de rua</td></tr>
+<tr><td colspan="4">• Documentos relacionados</td></tr>
+</table>
 
 3\. INTRODUÇÃO
 

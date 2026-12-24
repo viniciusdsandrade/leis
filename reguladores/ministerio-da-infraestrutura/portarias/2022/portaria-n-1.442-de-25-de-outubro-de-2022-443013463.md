@@ -35,7 +35,9 @@ FELIPE FERNANDES QUEIROZ
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Paraná</p><p>Processo nº 50000.027616/2021-39</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Paraná
+
+Processo nº 50000.027616/2021-39
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2022
 
@@ -43,10 +45,27 @@ Relação de Empreendimentos
 
 Programa A - Gestão de Projetos e Modernização do Sistema Rodoviário - Conservação Rodoviária de Pavimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="2"><p>Rodovias</p></td>      <td rowspan="1" colspan="1"><p>Serviço/Trecho</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>01</p></td>      <td rowspan="1" colspan="1"><p>BR/PR/PRC 082/182/272/323/482/490/496/580/</p></td>      <td rowspan="1" colspan="1"><p>Conservação rodoviárias de pavimentos - CREMEP II, nos</p></td>      <td rowspan="1" colspan="1"><p>23.832.070,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>587/682/683/180/239/323/462/468/479/487/558</p></td>      <td rowspan="1" colspan="1"><p>trechos da Superintendência</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>e outras dos lotes 10 e 11 - CREMEP II</p></td>      <td rowspan="1" colspan="1"><p>Regional Noroeste Lote 10 (96,17km) e Lote 11 (67,43 km),</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>totalizando 163,60km de execução com recursos CIDE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Total (R$)</p></td>      <td rowspan="1" colspan="1"><p>23.832.070,26</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td colspan="2">Rodovias</td><td>Serviço/Trecho</td><td>Valor (R$)</td></tr>
+<tr><td colspan="2">01</td><td>BR/PR/PRC 082/182/272/323/482/490/496/580/</td><td>Conservação rodoviárias de pavimentos - CREMEP II, nos</td><td>23.832.070,26</td></tr>
+<tr><td colspan="2"></td><td>587/682/683/180/239/323/462/468/479/487/558</td><td>trechos da Superintendência</td><td></td></tr>
+<tr><td colspan="2"></td><td>e outras dos lotes 10 e 11 - CREMEP II</td><td>Regional Noroeste Lote 10 (96,17km) e Lote 11 (67,43 km),</td><td></td></tr>
+<tr><td colspan="2"></td><td></td><td>totalizando 163,60km de execução com recursos CIDE</td><td></td></tr>
+<tr><td colspan="4">Total (R$)</td><td>23.832.070,26</td></tr>
+</table>
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="5"><p>Trimestre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Conservação rodoviárias de</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>23.832.070,26</p></td>      <td rowspan="1" colspan="1"><p>23.832.070,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>pavimentos - CREMEP II, nos trechos da Superintendência</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Regional Noroeste Lote 10 (96,17km) e Lote 11 (67,43 km)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>totalizando 163,60km de execução com recursos CIDE</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total (R$)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>23.832.070,26</p></td>      <td rowspan="1" colspan="1"><p>23.832.070,26</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Discriminação</td><td colspan="5">Trimestre</td></tr>
+<tr><td colspan="2"></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td>Total (R$)</td></tr>
+<tr><td>01</td><td>Conservação rodoviárias de</td><td>-</td><td>-</td><td>-</td><td>23.832.070,26</td><td>23.832.070,26</td></tr>
+<tr><td></td><td>pavimentos - CREMEP II, nos trechos da Superintendência</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>Regional Noroeste Lote 10 (96,17km) e Lote 11 (67,43 km)</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>totalizando 163,60km de execução com recursos CIDE</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Total (R$)</td><td>-</td><td>-</td><td>-</td><td>23.832.070,26</td><td>23.832.070,26</td></tr>
+</table>

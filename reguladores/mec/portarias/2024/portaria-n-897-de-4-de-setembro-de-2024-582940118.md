@@ -33,4 +33,7 @@ CAMILO SOBREIRA DE SANTANA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO CURSO</p></td>      <td rowspan="1" colspan="1"><p>ATO AUTORIZATIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciência da Computação, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>58910</p></td>      <td rowspan="1" colspan="1"><p>Portaria MEC nº 3999, de 30 de dezembro de 2002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direito, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>58756</p></td>      <td rowspan="1" colspan="1"><p>Portaria MEC nº 3856, de 26 de dezembro de 2002</p></td>     </tr>    </tbody>   </table>
+| CURSO | CÓDIGO DO CURSO | ATO AUTORIZATIVO |
+| --- | --- | --- |
+| Ciência da Computação, bacharelado | 58910 | Portaria MEC nº 3999, de 30 de dezembro de 2002 |
+| Direito, bacharelado | 58756 | Portaria MEC nº 3856, de 26 de dezembro de 2002 |

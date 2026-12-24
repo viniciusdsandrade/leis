@@ -23,7 +23,9 @@ O SECRETÁRIO EXECUTIVO, no uso das atribuições que lhe conferem o inciso III,
 
 **Art. 1º** Fica autorizado o parceiro mencionado abaixo a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (Plataforma +Brasil) no instrumento de ajuste firmado com a União, por intermédio do Ministério da Cidadania, com base em prévia análise técnica sobre a necessidade da medida e o montante financeiro envolvido.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenente</p></td>      <td rowspan="1" colspan="1"><p>Nº Plataforma +Brasil</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Valor Obtv ao Convenente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Consórcio Público Portal do Sertão/BA</p></td>      <td rowspan="1" colspan="1"><p>794638</p></td>      <td rowspan="1" colspan="1"><p>71000.024414/2013-03</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.610,10</p></td>     </tr>    </tbody>   </table>
+| Convenente | Nº Plataforma +Brasil | Processo | Valor Obtv ao Convenente |
+| --- | --- | --- | --- |
+| Consórcio Público Portal do Sertão/BA | 794638 | 71000.024414/2013-03 | R$ 26.610,10 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

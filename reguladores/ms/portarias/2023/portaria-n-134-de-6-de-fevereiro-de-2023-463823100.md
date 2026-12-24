@@ -39,7 +39,9 @@ RIM: 24.08
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 17 SC 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Lúcia Tabim de Oliveira, nefrologista, CRM 6296-SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 17 SC 01
+
+VIII - membro: Lúcia Tabim de Oliveira, nefrologista, CRM 6296-SC.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada pelo art. 13 da Portaria SAES/MS nº 90, de 18 de março de 2022, publicada no Diário Oficial da União nº 57, de 24 de março de 2022, seção 1, página 151, os membros a seguir:
 
@@ -47,7 +49,11 @@ CÓRNEA/ESCLERA: 24.07
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 16 GO 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Frederico Romano Barbosa, oftalmologista, CRM 22459-GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Sabrina Renata Golegã de Alcantara, oftalmologista, CRM 17931-GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 16 GO 02
+
+V - membro: Frederico Romano Barbosa, oftalmologista, CRM 22459-GO;
+
+VI - membro: Sabrina Renata Golegã de Alcantara, oftalmologista, CRM 17931-GO.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

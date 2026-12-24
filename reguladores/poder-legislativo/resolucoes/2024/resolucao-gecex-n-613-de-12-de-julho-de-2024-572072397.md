@@ -33,4 +33,6 @@ Presidente do Comitê
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Unidade da quota</p></td>      <td rowspan="1" colspan="1"><p>Enquadramento</p><p>(Anexo da Resolução GMC Nº 49/19)</p></td>      <td rowspan="1" colspan="1"><p>Início da vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da vigência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3907.40.90</p></td>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>2%</p></td>      <td rowspan="1" colspan="1"><p>Em grânulos (pellets)</p></td>      <td rowspan="1" colspan="1"><p>15.000</p></td>      <td rowspan="1" colspan="1"><p>Toneladas</p></td>      <td rowspan="1" colspan="1"><p>Art. 2º, Inciso 2</p></td>      <td rowspan="1" colspan="1"><p>23/07/2024</p></td>      <td rowspan="1" colspan="1"><p>22/07/2025</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Alíquota | Descrição | Quota | Unidade da quota | Enquadramento<br>(Anexo da Resolução GMC Nº 49/19) | Início da vigência | Término da vigência |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 3907.40.90 | 002 | 2% | Em grânulos (pellets) | 15.000 | Toneladas | Art. 2º, Inciso 2 | 23/07/2024 | 22/07/2025 |

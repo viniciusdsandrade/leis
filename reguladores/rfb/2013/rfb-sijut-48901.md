@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48901/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48901/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48901"
-sha256_texto: "6dce8f9be60725f426d18a9a88f9d8c155abea2b057618e6ea0c555b8af503f1"
+sha256_texto: "a9d6186f2f7a72292f1f47378911b1aa249470903a93f42904a343f9ea2b1ac5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LIM nº 6, de 27 de dezembro de 2013
@@ -43,4 +43,12 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.578.812/0001-19</p>    </td>    <td>    <p>03.239.325/0001-10</p>    </td>    <td>    <p>62.810.247/0001-20</p>    </td>   </tr>   <tr>    <td>    <p>00.663.497/0001-28</p>    </td>    <td>    <p>03.802.235/0001-95</p>    </td>    <td>    <p>63.912.257/0001-30</p>    </td>   </tr>   <tr>    <td>    <p>00.749.869/0001-33</p>    </td>    <td>    <p>04.069.873/0001-01</p>    </td>    <td>    <p>64.747.827/0001-46</p>    </td>   </tr>   <tr>    <td>    <p>00.843.999/0001-30</p>    </td>    <td>    <p>04.073.196/0001-03</p>    </td>    <td>    <p>65.491.201/0001-84</p>    </td>   </tr>   <tr>    <td>    <p>01.545.751/0001-56</p>    </td>    <td>    <p>49.626.336/0001-53</p>    </td>    <td>    <p>67.477.190/0001-03</p>    </td>   </tr>   <tr>    <td>    <p>01.546.925/0001-03</p>    </td>    <td>    <p>56.528.136/0001-23</p>    </td>    <td>    <p>71.606.248/0001-49</p>    </td>   </tr>   <tr>    <td>    <p>02.548.589/0001-92</p>    </td>    <td>    <p>56.934.011/0001-01</p>    </td>    <td>    <p>74.372.319/0001-84</p>    </td>   </tr>   <tr>    <td>    <p>03.066.470/0001-46</p>    </td>    <td>    <p>61.655.569/0001-80</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.578.812/0001-19 | 03.239.325/0001-10 | 62.810.247/0001-20 |
+| --- | --- | --- |
+| 00.663.497/0001-28 | 03.802.235/0001-95 | 63.912.257/0001-30 |
+| 00.749.869/0001-33 | 04.069.873/0001-01 | 64.747.827/0001-46 |
+| 00.843.999/0001-30 | 04.073.196/0001-03 | 65.491.201/0001-84 |
+| 01.545.751/0001-56 | 49.626.336/0001-53 | 67.477.190/0001-03 |
+| 01.546.925/0001-03 | 56.528.136/0001-23 | 71.606.248/0001-49 |
+| 02.548.589/0001-92 | 56.934.011/0001-01 | 74.372.319/0001-84 |
+| 03.066.470/0001-46 | 61.655.569/0001-80 |  |

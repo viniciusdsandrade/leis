@@ -45,4 +45,10 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPÍO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>Hospital Federal do Andaraí</p></td>      <td rowspan="1" colspan="1"><p>2269384</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>406.974.862,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>Hospital Federal Cardoso Fontes</p></td>      <td rowspan="1" colspan="1"><p>2295423</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>203.550.281,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>610.525.143,22</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICIPÍO</td><td>ESTABELECIMENTO</td><td>CNES</td><td>GESTÃO</td><td>VALOR ANUAL R$</td></tr>
+<tr><td>RJ</td><td>Rio de Janeiro</td><td>Hospital Federal do Andaraí</td><td>2269384</td><td>M</td><td>406.974.862,06</td></tr>
+<tr><td>RJ</td><td>Rio de Janeiro</td><td>Hospital Federal Cardoso Fontes</td><td>2295423</td><td>M</td><td>203.550.281,16</td></tr>
+<tr><td colspan="5">TOTAL</td><td>610.525.143,22</td></tr>
+</table>

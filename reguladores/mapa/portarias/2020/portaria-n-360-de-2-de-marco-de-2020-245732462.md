@@ -21,7 +21,10 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRÁRIA - INCRA, 
 
 **Art. 1º** Alterar, ad referendum, do Conselho Diretor, o Quatro Demonstrativo dos Cargos em Comissão e das Funções de Confiança do Instituto Nacional de Colonização e Reforma Agrária constante do artigo 4º, do Regimento Interno deste Instituto, aprovado nos termos da Portaria INCRA/P/nº 338, de 09 de março de 2018, publicado no Diário Oficial do dia 13 de março de 2018, conforme especificado a seguir:
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/ FUNÇÃO Nº</p></td><td><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td><td><p>DAS/FCPE/ FG(A)</p></td></tr><tr><td><p>Coordenação-Geral de Cartografia</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE-101.4</p></td></tr><tr><td><p>Coordenação-Geral de Regularização de Territórios Quilombolas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS-101.4</p></td></tr></table>
+| UNIDADE | CARGO/ FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | DAS/FCPE/ FG(A) |
+| --- | --- | --- | --- |
+| Coordenação-Geral de Cartografia | 1 | Coordenador-Geral | FCPE-101.4 |
+| Coordenação-Geral de Regularização de Territórios Quilombolas | 1 | Coordenador-Geral | DAS-101.4 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

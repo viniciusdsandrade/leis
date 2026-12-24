@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59365/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59365/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59365"
-sha256_texto: "31f25791194a6c5f32be2c8d073d189a1c00d0c2468460f3095d94fbc594f524"
+sha256_texto: "10ead48918a43f61fa6af80a6308e86bc67ae4c9e2303bd9091bb5f4f38e502c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 317, de 15 de dezembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRITÂNICA  			COMÉRCIO DE ALIMENTOS LTDA - ME</p>  		</td>  		<td>  			<p>07.234.346/0001-01</p>  		</td>  		<td>  			<p>19515.720525/2014-05</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| BRITÂNICA COMÉRCIO DE ALIMENTOS LTDA - ME | 07.234.346/0001-01 | 19515.720525/2014-05 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 47, de 6 de outubro de 2014, publicado no DOU nº 195, de 9 de outubro de 2014, pág. 101, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

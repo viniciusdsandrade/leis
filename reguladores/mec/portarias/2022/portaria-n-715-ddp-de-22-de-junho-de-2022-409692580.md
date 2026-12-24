@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUIS FELIPE COSTA SILVA</p></td>      <td rowspan="1" colspan="1"><p>8,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>DÉBORA FRETES ARGENTA</p></td>      <td rowspan="1" colspan="1"><p>8,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO MIZIARA BARBOZA FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>8,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>LUCAS AMARAL MACHADO</p></td>      <td rowspan="1" colspan="1"><p>8,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>MARIA TEREZINHA FRANÇA</p></td>      <td rowspan="1" colspan="1"><p>7,39</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | LUIS FELIPE COSTA SILVA | 8,42 |
+| 2º | DÉBORA FRETES ARGENTA | 8,16 |
+| 3º | LEONARDO MIZIARA BARBOZA FERREIRA | 8,08 |
+| 4º | LUCAS AMARAL MACHADO | 8,01 |
+| 5º | MARIA TEREZINHA FRANÇA | 7,39 |
 
 Lista de Pessoas com Deficiência:
 

@@ -23,7 +23,9 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material biológico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>INSTITUIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NACIONALIDADE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>David Harold Johnson</p></td>      <td rowspan="1" colspan="1"><p>Global Owl Project</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>     </tr>    </tbody>   </table>
+| **NOME** | **INSTITUIÇÃO** | **NACIONALIDADE** |
+| --- | --- | --- |
+| David Harold Johnson | Global Owl Project | Americana |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para a localidade dos municípios PR/Maringá RS/ Mostardas (PN Lagoa do Peixe) MG/Uberlândia RR/ Boa Vista MS/ Campo Grande DF/Brasília AM/Manaus Bacia Hidrográfica do Rio São Francisco; com autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO Nº 80809-1.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64805/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64805/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64805"
-sha256_texto: "12a3f3a0e64b52bac9630bb67e913b628a356fb00d4e3ff48f21fec2dba6ed4e"
+sha256_texto: "5892c91386451d89f44a12e49fc12083d4242d9bbc3bfda58642a1271e189cb7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 133, de 2 de junho de 2015
@@ -39,4 +39,8 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td colspan="2">  			<p>ENQUADRAMENTO  			(letra/ nº recibo )</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.024.399/0001-64</p>  		</td>  		<td>  			<p>QUAREZEMIN</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00-03</p>  		</td>  		<td>  			<p>G</p>  		</td>  		<td>  			<p>06574854748847</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.024.399/0001-64</p>  		</td>  		<td>  			<p>QUAREZEMIN</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.00-03</p>  		</td>  		<td>  			<p>G</p>  		</td>  		<td>  			<p>06574961748848</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo )</td></tr>
+<tr><td>05.024.399/0001-64</td><td>QUAREZEMIN</td><td>De 671ml até 1000ml</td><td>2204.21.00-03</td><td>G</td><td>06574854748847</td></tr>
+<tr><td>05.024.399/0001-64</td><td>QUAREZEMIN</td><td>Acima de 2000ml</td><td>2204.29.00-03</td><td>G</td><td>06574961748848</td></tr>
+</table>

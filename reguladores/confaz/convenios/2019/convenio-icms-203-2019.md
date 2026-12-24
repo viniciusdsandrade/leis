@@ -43,7 +43,9 @@ II – o caput da cláusula primeira:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>XIX</p> </td> <td> <p>GRUPO ELETROGÊNIO DE BIOGÁS 1065KW PARA GERAÇÃO DE ENERGIA</p> </td> <td> <p>8502.20.19</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NCM |
+| --- | --- | --- |
+| XIX | GRUPO ELETROGÊNIO DE BIOGÁS 1065KW PARA GERAÇÃO DE ENERGIA | 8502.20.19 |
 
 ”.
 

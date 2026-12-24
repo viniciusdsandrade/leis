@@ -23,7 +23,9 @@ O SUPERINTENDENTE DE INFRAESTRUTURA AEROPORTUÁRIA, no uso das atribuições out
 
 I - excluir o Aeroporto Maestro Wilson Fonseca/PA (Código OACI: SBSN), localizado em Santarém (PA), com as seguintes informações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Aeronave crítica</p></td>      <td rowspan="1" colspan="1"><p>Tipo de aproximação</p></td>      <td rowspan="1" colspan="1"><p>Frequência semanal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBSN</p></td>      <td rowspan="1" colspan="1"><p>Maestro Wilson Fonseca</p></td>      <td rowspan="1" colspan="1"><p>Santarém</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>4C</p></td>      <td rowspan="1" colspan="1"><p>PA-1</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>    </tbody>   </table>
+| Código | Nome | Município | UF | Aeronave crítica | Tipo de aproximação | Frequência semanal |
+| --- | --- | --- | --- | --- | --- | --- |
+| SBSN | Maestro Wilson Fonseca | Santarém | PA | 4C | PA-1 | 57 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

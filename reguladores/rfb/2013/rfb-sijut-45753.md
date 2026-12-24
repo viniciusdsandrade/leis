@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45753/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45753/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45753"
-sha256_texto: "33d98ad7108457cd22cdf72e450eb0e2b57ffac8ea30b6703d6653ba85b69177"
+sha256_texto: "461697861bfbc113aa30dc8671ae46c0c0e24891238fd7c9bdf34da5bef192bc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 229, de 6 de setembro de 2013
@@ -25,7 +25,9 @@ O CHEFE DA DIVISÃO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVIDADE FISCAL
 
 **Artigo 1º** - Autorizar o fornecimento de 10.560 (dez mil, quinhentos e sessenta) selos de controle código TIPI 2208.30, cor amarelo, tipo Uísque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa FLUSH COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO LTDA, CNPJ 11.138.342/0001-99, para os produtos e quantidades abaixo informados:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Qtde de Caixas </p>    </td>    <td>    <p>Total de Un. </p>    </td>   </tr>   <tr>    <td>    <p>LABEL 5 </p>    </td>    <td>    <p>Caixas com 12 garrafas de    1.000 ml </p>    </td>    <td>    <p>880 caixas </p>    </td>    <td>    <p>10.560 </p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Qtde de Caixas | Total de Un. |
+| --- | --- | --- | --- |
+| LABEL 5 | Caixas com 12 garrafas de 1.000 ml | 880 caixas | 10.560 |
 
 **Artigo 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

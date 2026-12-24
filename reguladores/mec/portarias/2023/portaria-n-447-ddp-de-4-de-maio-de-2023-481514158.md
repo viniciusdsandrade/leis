@@ -29,7 +29,10 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para candidatos
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Ricardo Antonio Pilegi Sfaciotte</p></td>      <td rowspan="1" colspan="1"><p>9,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Ewelyn Pazini Sebem</p></td>      <td rowspan="1" colspan="1"><p>7,05</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Ricardo Antonio Pilegi Sfaciotte | 9,33 |
+| 2º | Ewelyn Pazini Sebem | 7,05 |
 
 Lista de candidatos negros:
 

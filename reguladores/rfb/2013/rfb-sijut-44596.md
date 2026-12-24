@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44596/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44596/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44596"
-sha256_texto: "b637cd7ac06645206966aa9a43e3afd3ad6337de793453726c498eec5b6103d3"
+sha256_texto: "87938df93a24bc734268ecf045711bcdf5d3e8231fffc3c52b0b16c256bd494c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 129, de 5 de agosto de 2013
@@ -25,6 +25,10 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1\. Autorizar o fornecimento de 8.000 (oito mil) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, à empresa BACARDI-MARTINI DO BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ n.º 59.104.737/0009-54, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob o n.º 04101/045, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidade </p>    </td>   </tr>   <tr>    <td>    <p>GRANT'S FAMILY RESERVE </p>    </td>    <td>    <p>Caixa de 1 garrafa de 4.500 ml, 40GL, idade até 8    anos </p>    </td>    <td>    <p>200 </p>    </td>   </tr>   <tr>    <td>    <p>GRANT'S FAMILY RESERVE </p>    </td>    <td>    <p>Caixa de 12 garrafas de 1.000 ml, 40GL, idade até 8    anos </p>    </td>    <td>    <p>6.480 </p>    </td>   </tr>   <tr>    <td>    <p>BALVENIE DOUBLEWOOD 12 YEARS </p>    </td>    <td>    <p>Caixa de 6 garrafas de 700 ml, 40GL, idade até 12    anos </p>    </td>    <td>    <p>1.320 </p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GRANT'S FAMILY RESERVE | Caixa de 1 garrafa de 4.500 ml, 40GL, idade até 8 anos | 200 |
+| GRANT'S FAMILY RESERVE | Caixa de 12 garrafas de 1.000 ml, 40GL, idade até 8 anos | 6.480 |
+| BALVENIE DOUBLEWOOD 12 YEARS | Caixa de 6 garrafas de 700 ml, 40GL, idade até 12 anos | 1.320 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

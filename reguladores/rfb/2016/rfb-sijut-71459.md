@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71459/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71459/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71459"
-sha256_texto: "d126471412d7ccc397780a9208e2e590ca7e258011b00873df9ca524c53c47b1"
+sha256_texto: "d1506997868f0e0452361aa9a1dc6f257380f1930f8efa23efadddd60bfc30fb"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/PFO nº 2, de 4 de fevereiro de 2016
@@ -29,7 +29,32 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PASSO FUNDO (RS), no uso das atribui�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente (ml)</p>  		</td>  		<td>  			<p>Registro  			no MAPA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça  			Envelhecida Ouro</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>700  			ml</p>  		</td>  		<td>  			<p>RS-14490-00013-7</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça  			Envelhecida Ouro</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>50  			ml</p>  		</td>  		<td>  			<p>RS-14490-00013-7</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça  			Descansada Prata</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>700  			ml</p>  		</td>  		<td>  			<p>RS-14490-00014-5</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça  			Descansada Prata</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>50  			ml</p>  		</td>  		<td>  			<p>RS-14490-00014-5</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça  			Tradicional</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>700  			ml</p>  		</td>  		<td>  			<p>RS-14490-00014-5</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça  			Tradicional</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>50  			ml</p>  		</td>  		<td>  			<p>RS-14490-00014-5</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Não-Me-Toque</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>700  			ml</p>  		</td>  		<td>  			<p>RS-14490-00031-5</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Não-Me-Toque</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>50  			ml</p>  		</td>  		<td>  			<p>RS-14490-00031-5</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Pinga  			Bruta</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>700  			ml</p>  		</td>  		<td>  			<p>RS-14490-00030-7</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Pinga  			Bruta</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>160  			ml</p>  		</td>  		<td>  			<p>RS-14490-00030-7</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Boca  			Ardente</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>500  			ml</p>  		</td>  		<td>  			<p>RS-14490-00029-3</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>Mafiosa</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>900  			ml</p>  		</td>  		<td>  			<p>RS-14490-00028-5</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Licor  			Fino de Nozes</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>375  			ml</p>  		</td>  		<td>  			<p>RS-14490-00018-8</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Licor  			Fino de Nozes</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>60  			ml</p>  		</td>  		<td>  			<p>RS-14490-00018-8</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Licor  			Fino de Café</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>375  			ml</p>  		</td>  		<td>  			<p>RS-14490-00024-2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Licor  			Fino de Café</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>60  			ml</p>  		</td>  		<td>  			<p>RS-14490-00024-2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Licor  			Fino de Curaçau Red</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>375  			ml</p>  		</td>  		<td>  			<p>RS-14490-00021-8</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Licor  			Fino de Curaçau Red</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>60  			ml</p>  		</td>  		<td>  			<p>RS-14490-00021-8</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Licor  			Fino de Curaçau Blue</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>375  			ml</p>  		</td>  		<td>  			<p>RS-14490-00020-0</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Licor  			Fino de Curaçau Blue</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>60  			ml</p>  		</td>  		<td>  			<p>RS-14490-00020-0</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Licro  			Creme de Cappuccino</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>375  			ml</p>  		</td>  		<td>  			<p>RS-14490-00005-2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Licro  			Creme de Cappuccino</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>60  			ml</p>  		</td>  		<td>  			<p>RS-14490-00005-2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Licro  			Creme de Chocolate</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>375  			ml</p>  		</td>  		<td>  			<p>RS-14490-00022-6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Licro  			Creme de Chocolate</p>  		</td>  		<td>  			<p>STROHHUT</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>60  			ml</p>  		</td>  		<td>  			<p>RS-14490-00022-6</p>  		</td>  	</tr>  </table>
+| Produto | Marca Comercial | Classificação Fiscal | Capacidade do Recipiente (ml) | Registro no MAPA |
+| --- | --- | --- | --- | --- |
+| Cachaça Envelhecida Ouro | STROHHUT | 2208.40.00 | 700 ml | RS-14490-00013-7 |
+| Cachaça Envelhecida Ouro | STROHHUT | 2208.40.00 | 50 ml | RS-14490-00013-7 |
+| Cachaça Descansada Prata | STROHHUT | 2208.40.00 | 700 ml | RS-14490-00014-5 |
+| Cachaça Descansada Prata | STROHHUT | 2208.40.00 | 50 ml | RS-14490-00014-5 |
+| Cachaça Tradicional | STROHHUT | 2208.40.00 | 700 ml | RS-14490-00014-5 |
+| Cachaça Tradicional | STROHHUT | 2208.40.00 | 50 ml | RS-14490-00014-5 |
+| Cachaça | Não-Me-Toque | 2208.40.00 | 700 ml | RS-14490-00031-5 |
+| Cachaça | Não-Me-Toque | 2208.40.00 | 50 ml | RS-14490-00031-5 |
+| Cachaça | Pinga Bruta | 2208.40.00 | 700 ml | RS-14490-00030-7 |
+| Cachaça | Pinga Bruta | 2208.40.00 | 160 ml | RS-14490-00030-7 |
+| Cachaça | Boca Ardente | 2208.40.00 | 500 ml | RS-14490-00029-3 |
+| Cachaça | Mafiosa | 2208.40.00 | 900 ml | RS-14490-00028-5 |
+| Licor Fino de Nozes | STROHHUT | 2208.70.00 | 375 ml | RS-14490-00018-8 |
+| Licor Fino de Nozes | STROHHUT | 2208.70.00 | 60 ml | RS-14490-00018-8 |
+| Licor Fino de Café | STROHHUT | 2208.70.00 | 375 ml | RS-14490-00024-2 |
+| Licor Fino de Café | STROHHUT | 2208.70.00 | 60 ml | RS-14490-00024-2 |
+| Licor Fino de Curaçau Red | STROHHUT | 2208.70.00 | 375 ml | RS-14490-00021-8 |
+| Licor Fino de Curaçau Red | STROHHUT | 2208.70.00 | 60 ml | RS-14490-00021-8 |
+| Licor Fino de Curaçau Blue | STROHHUT | 2208.70.00 | 375 ml | RS-14490-00020-0 |
+| Licor Fino de Curaçau Blue | STROHHUT | 2208.70.00 | 60 ml | RS-14490-00020-0 |
+| Licro Creme de Cappuccino | STROHHUT | 2208.70.00 | 375 ml | RS-14490-00005-2 |
+| Licro Creme de Cappuccino | STROHHUT | 2208.70.00 | 60 ml | RS-14490-00005-2 |
+| Licro Creme de Chocolate | STROHHUT | 2208.70.00 | 375 ml | RS-14490-00022-6 |
+| Licro Creme de Chocolate | STROHHUT | 2208.70.00 | 60 ml | RS-14490-00022-6 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

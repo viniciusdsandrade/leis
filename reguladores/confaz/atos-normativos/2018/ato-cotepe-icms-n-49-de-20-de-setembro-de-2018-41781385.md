@@ -25,15 +25,22 @@ O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 **Art. 2º** Fica alterado o item 9 do Anexo Único do Ato COTEPE/ICMS 13/13, que passa a vigorar com a seguinte redação:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Razão Social</p></td><td><p>CNPJ - Matriz</p></td><td><p>Sede</p></td><td><p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td></tr><tr><td><p>9</p></td><td><p>Brasil Digital Telecomunicações LTDA</p></td><td><p>11.966.640.0001-77</p></td><td><p>Porto Alegre - RS</p></td><td><p>AM, AP, BA, CE, DF, MA, MS, MT, PB, PR, RJ, RO, RR, RS, SC e SP</p></td></tr></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 9 | Brasil Digital Telecomunicações LTDA | 11.966.640.0001-77 | Porto Alegre - RS | AM, AP, BA, CE, DF, MA, MS, MT, PB, PR, RJ, RO, RR, RS, SC e SP |
 
 Art. 3oFica acrescido o item 143 ao Anexo Único do Ato COTEPE/ICMS 13/13, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Razão Social</p></td><td><p>CNPJ - Matriz</p></td><td><p>Sede</p></td><td><p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td></tr><tr><td><p>143</p></td><td><p>EQUATORIAL TELECOMUNICAÇÕES LTDA</p></td><td><p>10.995.526/0001-02</p></td><td><p>SÃO LUÍS_MA</p></td><td><p>MA</p></td></tr></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 143 | EQUATORIAL TELECOMUNICAÇÕES LTDA | 10.995.526/0001-02 | SÃO LUÍS\_MA | MA |
 
 **Art. 4º.** Ficam revogados os itens 45 e 83 do Anexo Único do Ato COTEPE ICMS nº 13.
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Razão Social</p></td><td><p>CNPJ - Matriz</p></td><td><p>Sede</p></td><td><p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td></tr><tr><td><p>45</p></td><td><p>GT GROUP INTERNACIONAL BRASIL TELECOMUNICAÇÕES LTDA</p></td><td><p>05.663.379/0001-33</p></td><td><p>SÃO PAULO _SP</p></td><td><p>AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PB, PE, PI, PR, RJ, RO, RR, RN, RS, SC, SE, SP</p></td></tr><tr><td><p>83</p></td><td><p>TELECOM 65 LTDA</p></td><td><p>07.716.753/0001-47</p></td><td><p>Rio de Janeiro-RJ</p></td><td><p>Todo Território Nacional</p></td></tr></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 45 | GT GROUP INTERNACIONAL BRASIL TELECOMUNICAÇÕES LTDA | 05.663.379/0001-33 | SÃO PAULO \_SP | AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PB, PE, PI, PR, RJ, RO, RR, RN, RS, SC, SE, SP |
+| 83 | TELECOM 65 LTDA | 07.716.753/0001-47 | Rio de Janeiro-RJ | Todo Território Nacional |
 
 Art. 5ºEste ato entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do primeiro mês subsequente ao da sua publicação.
 

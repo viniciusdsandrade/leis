@@ -29,7 +29,12 @@ CONSIDERANDO o parecer favorável da Câmara de Controle Interno do Conselho Reg
 
 **Art. 1º** - Abrir Crédito Adicional Suplementar ao orçamento do Conselho Regional de Contabilidade de Santa Catarina, para o exercício financeiro de 2019, no valor de R$ 950.000,00 (novecentos e cinquenta mil reais);
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>RUBRICAS</p></td><td><p>SUPLEMENTA</p></td><td><p>PROJETO</p></td></tr><tr><td><p>6.3.2.1.01.01.002</p></td><td><p>REFORMAS</p></td><td><p>R$ 750.000,00</p></td><td><p>5007</p></td></tr><tr><td><p>6.3.2.1.03.01.002</p></td><td><p>MÁQUINAS E EQUIPAMENTOS</p></td><td><p>R$ 20.000,00</p></td><td><p>5009</p></td></tr><tr><td><p>6.3.2.1.03.01.006</p></td><td><p>EQUIPAMENTOS DE PROCESSAMENTO DE DADOS</p></td><td><p>R$ 180.000,00</p></td><td><p>5010</p></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>R$ 950.000,00</p></td><td></td></tr></table>
+| CÓDIGO | RUBRICAS | SUPLEMENTA | PROJETO |
+| --- | --- | --- | --- |
+| 6.3.2.1.01.01.002 | REFORMAS | R$ 750.000,00 | 5007 |
+| 6.3.2.1.03.01.002 | MÁQUINAS E EQUIPAMENTOS | R$ 20.000,00 | 5009 |
+| 6.3.2.1.03.01.006 | EQUIPAMENTOS DE PROCESSAMENTO DE DADOS | R$ 180.000,00 | 5010 |
+| TOTAL |  | R$ 950.000,00 |  |
 
 Parágrafo Único - Para a abertura do presente "Crédito Adicional Suplementar" serão utilizados recursos provenientes do SUPERÁVIT FINANCEIRO APURADO NO BALANÇO PATRIMONIAL DO EXERCÍCIO ANTERIOR.
 

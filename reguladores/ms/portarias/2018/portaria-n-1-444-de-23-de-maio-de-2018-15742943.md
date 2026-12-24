@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde do Departamento 
 
 **Art. 1º** Fica habilitado, como Unidade Especializada em DRC com TRS/Diálise tipo II com hemodiálise e como Unidade Especializada em DRC com TRS/Diálise tipo II com diálise peritoneal, códigos 15.09 e 15.10, o estabelecimento de saúde:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>50.119.585/0001-31</p></td><td><p>2023709</p></td><td><p>SANTA CASA DE MISERICORDIA DE ITATIBA/ SANTA CASA DE MISERICORDIA DE ITATIBA / ITATIBA / SP</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 50.119.585/0001-31 | 2023709 | SANTA CASA DE MISERICORDIA DE ITATIBA/ SANTA CASA DE MISERICORDIA DE ITATIBA / ITATIBA / SP |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação (FAEC) no montante anual de R$ 2.880.004,91 (dois milhões oitocentos e oitenta mil quatro reais e noventa e um centavos), ao Estado de São Paulo e Município de Itatiba, destinado ao custeio da Nefrologia.
 

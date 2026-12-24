@@ -23,7 +23,9 @@ O Presidente da COFIEX, no uso de suas atribuições conferidas pelo Parágrafo 
 
 Autorizar, com as ressalvas estipuladas, a preparação do Programa, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Nome: Programa de Aproveitamento de Biogás, Eficiência Energética, Redução de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Perdas e Otimização de Unidades Operacionais da CAESB - DF</p></td>     </tr>    </tbody>   </table>
+1. Nome: Programa de Aproveitamento de Biogás, Eficiência Energética, Redução de
+
+Perdas e Otimização de Unidades Operacionais da CAESB - DF
 
 2\. Mutuário: Companhia de Saneamento Ambiental do Distrito Federal - CAESB
 

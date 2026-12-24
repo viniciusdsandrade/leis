@@ -31,7 +31,11 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>FRANCIELLEN RODRIGUES DA SILVA COSTA</p></td>      <td rowspan="1" colspan="1"><p>9.46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CLAUDIA ALMEIDA FIORESI</p></td>      <td rowspan="1" colspan="1"><p>8.86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>LILIAN PATRICIA LIMA</p></td>      <td rowspan="1" colspan="1"><p>7.72</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | FRANCIELLEN RODRIGUES DA SILVA COSTA | 9.46 |
+| 2º | CLAUDIA ALMEIDA FIORESI | 8.86 |
+| 3º | LILIAN PATRICIA LIMA | 7.72 |
 
 Lista de Pessoas com Deficiência:
 
@@ -39,6 +43,8 @@ NÃO HOUVE CANDIDATO INSCRITO
 
 Lista de Pessoas Negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>FRANCIELLEN RODRIGUES DA SILVA COSTA</p></td>      <td rowspan="1" colspan="1"><p>9.46</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | FRANCIELLEN RODRIGUES DA SILVA COSTA | 9.46 |
 
 CARLA CERDOTE DA SILVA

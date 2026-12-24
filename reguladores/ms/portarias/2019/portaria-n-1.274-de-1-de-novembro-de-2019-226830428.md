@@ -27,7 +27,9 @@ Considerando a Nota Técnica nº 25/2019, constante no NUP 25000.176587/2019-76,
 
 **Art. 1º** Fica habilitada, no código 12.02- Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 10 leito, em regime de Hospital Dia, a unidade de saúde a seguir identificada:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>RS</p></td><td><p>Teutônia</p></td><td><p>2252244</p></td><td><p>89.781.173/0001-06</p><p></p></td><td><p>Hospital Ouro Branco</p><p></p></td><td><p>Municipal</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| RS | Teutônia | 2252244 | 89.781.173/0001-06 | Hospital Ouro Branco | Municipal |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará alteração no teto financeiro do município de Teutônia - RS.
 

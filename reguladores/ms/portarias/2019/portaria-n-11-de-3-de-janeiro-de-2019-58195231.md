@@ -29,7 +29,10 @@ Considerando o processo constante de atualização dos procedimentos do Componen
 
 **Art.1º** Ficam alterados atributos referentes a valores de procedimentos pertencentes ao CEAF, conforme se segue:
 
-<table><tr></tr><tr><td><p>Procedimento Código/Nome</p></td><td><p>Alterações</p></td></tr><tr><td><p>06.04.44.001-4 ALFADORNASE 2,5 MG (POR AMPOLA)</p></td><td><p>Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00</p></td></tr><tr><td><p>06.04.10.001-9 DESMOPRESSINA 0,1MG/ML APLICAÇÂO NASAL (POR FRASCO DE 2,5ML)</p></td><td><p>Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00</p></td></tr></table>
+| Procedimento Código/Nome | Alterações |
+| --- | --- |
+| 06.04.44.001-4 ALFADORNASE 2,5 MG (POR AMPOLA) | Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00 |
+| 06.04.10.001-9 DESMOPRESSINA 0,1MG/ML APLICAÇÂO NASAL (POR FRASCO DE 2,5ML) | Valor SA: R$ 0,00 -Valor Total Ambulatorial: R$0,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais no Sistema de Informação Ambulatorial do SUS- SIA/SUS a partir da competência janeiro de 2019.
 

@@ -91,36 +91,104 @@ ROGÉRIO MARINHO
 
 ".........................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DAS/FCPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FUNÇÃO/N.</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor Especial</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.1</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td colspan="3"></td></tr>
+<tr><td>UNIDADE</td><td>CARGO/</td><td>DENOMINAÇÃO</td><td>DAS/FCPE</td></tr>
+<tr><td></td><td>FUNÇÃO/N.</td><td>CARGO/FUNÇÃO</td></tr>
+<tr><td></td><td>2</td><td>Assessor Especial</td><td>DAS 102.5</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>GABINETE</td><td>1</td><td>Chefe de Gabinete</td><td>DAS 101.5</td></tr>
+<tr><td></td><td>3</td><td>Assessor</td><td>DAS 102.4</td></tr>
+<tr><td></td><td>1</td><td>Assessor</td><td>FCPE 102.4</td></tr>
+<tr><td>Coordenação</td><td>1</td><td>Coordenador</td><td>DAS 101.3</td></tr>
+<tr><td></td><td>6</td><td>Assessor Técnico</td><td>DAS 102.3</td></tr>
+<tr><td></td><td>3</td><td>Assistente</td><td>DAS 102.2</td></tr>
+<tr><td></td><td>1</td><td>Assistente Técnico</td><td>DAS 102.1</td></tr>
+<tr><td></td><td>1</td><td>Assistente Técnico</td><td>FCPE 102.1</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Corregedoria-Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Corregedor</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico Especializado</p></td>      <td rowspan="1" colspan="1"><p>FCPE 104.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.1</p></td>     </tr>    </tbody>   </table>
-
-...........................................................................................................................
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA-EXECUTIVA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário-Executivo</p></td>      <td rowspan="1" colspan="1"><p>NE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário-Executivo Adjunto</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico Especializado</p></td>      <td rowspan="1" colspan="1"><p>FCPE 104.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico Especializado</p></td>      <td rowspan="1" colspan="1"><p>FCPE 104.1</p></td>     </tr>    </tbody>   </table>
-
-...........................................................................................................................
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE COORDENAÇÃO ESTRUTURAL E GESTÃO CORPORATIVA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.3</p></td>     </tr>    </tbody>   </table>
-
-...........................................................................................................................
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA NACIONAL DE SEGURANÇA HÍDRICA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Gerente de Projeto</p></td>      <td rowspan="1" colspan="1"><p>DAS 103.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico Especializado</p></td>      <td rowspan="1" colspan="1"><p>FCPE 104.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico Especializado</p></td>      <td rowspan="1" colspan="1"><p>FCPE 104.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.2</p></td>     </tr>    </tbody>   </table>
-
-...........................................................................................................................
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE DESENVOLVIMENTO REGIONAL E URBANO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Apoio à Gestão Regional e Urbana</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.1</p></td>     </tr>    </tbody>   </table>
-
-...........................................................................................................................
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Gestão do Território</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.1</p></td>     </tr>    </tbody>   </table>
-
-...........................................................................................................................
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA NACIONAL DE HABITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico Especializado</p></td>      <td rowspan="1" colspan="1"><p>FCPE 104.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico Especializado</p></td>      <td rowspan="1" colspan="1"><p>FCPE 104.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.1</p></td>     </tr>    </tbody>   </table>
+| Corregedoria-Geral | 1 | Corregedor | FCPE 101.4 |
+| --- | --- | --- | --- |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Coordenação | 2 | Coordenador | FCPE 101.3 |
+|  | 2 | Assessor Técnico Especializado | FCPE 104.2 |
+|  | 5 | Assistente Técnico | FCPE 102.1 |
 
 ...........................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE PRODUÇÃO HABITACIONAL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Planejamento e Formulação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico Especializado</p></td>      <td rowspan="1" colspan="1"><p>FCPE 104.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Assuntos Estratégicos</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico Especializado</p></td>      <td rowspan="1" colspan="1"><p>FCPE 104.2</p></td>     </tr>    </tbody>   </table>
+| SECRETARIA-EXECUTIVA | 1 | Secretário-Executivo | NE |
+| --- | --- | --- | --- |
+|  | 1 | Secretário-Executivo Adjunto | DAS 101.6 |
+|  | 1 | Assessor | FCPE 102.4 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 1 | Assessor Técnico | FCPE 102.3 |
+|  | 1 | Assessor Técnico Especializado | FCPE 104.2 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+|  | 1 | Assessor Técnico Especializado | FCPE 104.1 |
+
+...........................................................................................................................
+
+| SECRETARIA DE COORDENAÇÃO ESTRUTURAL E GESTÃO CORPORATIVA | 1 | Secretário | DAS 101.6 |
+| --- | --- | --- | --- |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+
+...........................................................................................................................
+
+| SECRETARIA NACIONAL DE SEGURANÇA HÍDRICA | 1 | Secretário | DAS 101.6 |
+| --- | --- | --- | --- |
+|  | 1 | Gerente de Projeto | DAS 103.4 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 2 | Assessor Técnico | FCPE 102.3 |
+|  | 2 | Assessor Técnico Especializado | FCPE 104.1 |
+| Coordenação | 3 | Coordenador | FCPE 101.3 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+|  | 1 | Assessor Técnico Especializado | FCPE 104.2 |
+|  | 1 | Assistente | DAS 102.2 |
+
+...........................................................................................................................
+
+| DEPARTAMENTO DE DESENVOLVIMENTO REGIONAL E URBANO | 1 | Diretor | DAS 101.5 |
+| --- | --- | --- | --- |
+|  | 1 | Assistente | DAS 102.2 |
+| Coordenação-Geral de Apoio à Gestão Regional e Urbana | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+
+...........................................................................................................................
+
+| Coordenação-Geral de Gestão do Território | 1 | Coordenador-Geral | DAS 101.4 |
+| --- | --- | --- | --- |
+| Coordenação | 2 | Coordenador | FCPE 101.3 |
+|  | 2 | Assistente Técnico | FCPE 102.1 |
+
+...........................................................................................................................
+
+| SECRETARIA NACIONAL DE HABITAÇÃO | 1 | Secretário | DAS 101.6 |
+| --- | --- | --- | --- |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 2 | Assessor Técnico Especializado | FCPE 104.1 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+|  | 1 | Assistente | DAS 102.2 |
+|  | 2 | Assessor Técnico Especializado | FCPE 104.2 |
+|  | 2 | Assistente Técnico | FCPE 102.1 |
+
+...........................................................................................................................
+
+| DEPARTAMENTO DE PRODUÇÃO HABITACIONAL | 1 | Diretor | DAS 101.5 |
+| --- | --- | --- | --- |
+| Coordenação-Geral de Planejamento e Formulação | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação | 1 | Coordenador | DAS 101.3 |
+| Coordenação | 1 | Coordenador | FCPE 101.3 |
+|  | 1 | Assessor Técnico Especializado | FCPE 104.2 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Coordenação-Geral de Assuntos Estratégicos | 1 | Coordenador-Geral | FCPE 101.4 |
+| Coordenação | 2 | Coordenador | FCPE 101.3 |
+|  | 3 | Assessor Técnico Especializado | FCPE 104.2 |
 
 ....................................................................................................................." (NR)

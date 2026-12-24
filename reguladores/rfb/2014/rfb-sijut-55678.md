@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55678/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55678/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55678"
-sha256_texto: "89f9bc3f134637f190d7d9f25f984f2171a88a57cd049a402927486f714e9e19"
+sha256_texto: "1319ae8565ba38021fe02bf196619cd1823d60812cfd4087d907b174357ea818"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 27, de 29 de agosto de 2014
@@ -25,7 +25,9 @@ O Chefe do Serviço de Controle e Acompanhamento Tributário da Delegacia da Rec
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 27, II, “a”, da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  										<col>  										<col>  										<col>  										<tr>  											<td>  												<p>Empresa:</p>  											</td>  											<td>  												<p>CNPJ  												nº:</p>  											</td>  											<td>  												<p>Processo</p>  											</td>  										</tr>  										<tr>  											<td>  												<p> S.B.  												- Serviços de Terraplenagem Ltda</p>  											</td>  											<td>  												<p>11.847.782/0001-15</p>  											</td>  											<td>  												<p>13896.722.629/2012-61</p>  											</td>  										</tr>  									</table>
+| Empresa: | CNPJ nº: | Processo |
+| --- | --- | --- |
+| S.B. - Serviços de Terraplenagem Ltda | 11.847.782/0001-15 | 13896.722.629/2012-61 |
 
 **Art. 2º** A baixa cadastral tem efeitos a partir de 18/03/2010.
 

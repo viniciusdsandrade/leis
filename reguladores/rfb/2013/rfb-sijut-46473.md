@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46473/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46473/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46473"
-sha256_texto: "a257864f63ca9bf94ea68c59c684752191bbe4b3606d7ec959aaad77d6db8f2c"
+sha256_texto: "e98f11e3e66000ac257114ec25deeee1a01fddc83334e89a052631d56e3e942b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 213, de 27 de setembro de 2013
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 2º** O estabelecimento supra citado está autorizado a produzir e comercializar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Produto</p>    </td>    <td>    <p>Marca </p>    </td>    <td>    <p>Capacidade    </p>    </td>    <td>    <p>Classificação    Fiscal</p>    </td>   </tr>   <tr>    <td>    <p>Aguardente    de cana/Cachaça</p>    </td>    <td>    <p>Sem Marca</p>    </td>    <td>    <p>A granel</p>    </td>    <td>    <p>2208.40.00</p>    </td>   </tr>  </table>
+| Produto | Marca | Capacidade | Classificação Fiscal |
+| --- | --- | --- | --- |
+| Aguardente de cana/Cachaça | Sem Marca | A granel | 2208.40.00 |
 
 **Art. 3º.** Fica revogado o Ato Declaratório Executivo DRF/ITJ nº 17, de 25 de outubro de 2004, publicado no Diário Oficial da União de Nº 207, seção 1, página 18, de 27/10/2004 e cancelado o respectivo Registro Especial nº 09206/011, concedido pela Delegacia da Receita Federal em Itajaí.
 

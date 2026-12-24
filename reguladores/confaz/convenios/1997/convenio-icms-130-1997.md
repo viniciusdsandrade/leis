@@ -113,7 +113,11 @@ END.:
 
 ESTADO DESTINATÁRIO DO RELATÓRIO:
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL DESTINATÁRIO     </p>    </td>    <td>               <p>      CGC     </p>    </td>    <td>               <p>      CIDADE     </p>    </td>    <td>               <p>      Nº DA NOTA FISCAL     </p>    </td>    <td colspan="3">               <p>      DATA EMISSÃO     </p>    </td>    <td>               <p>      TIPO COMBUSTÏVEL     </p>    </td>    <td>               <p>      QUANTIDADE     </p>    </td>    <td colspan="2">               <p>      VALOR DA OPERAÇÃO     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL DESTINATÁRIO     </p>    </td>    <td>               <p>      CGC     </p>    </td>    <td>               <p>      CIDADE     </p>    </td>    <td>               <p>      Nº DA NOTA FISCAL     </p>    </td>    <td colspan="3">               <p>      DATA EMISSÃO     </p>    </td>    <td>               <p>      TIPO COMBUSTÏVEL     </p>    </td>    <td>               <p>      QUANTIDADE     </p>    </td>    <td colspan="2">               <p>      VALOR DA OPERAÇÃO     </p>    </td>   </tr><tr><td colspan="5">               <p>      TOTAL DO RELATÓRIO POR PRODUTO     </p>    </td>    <td>          </td>    <td colspan="2">          </td>    <td colspan="2">          </td>    <td>          </td>   </tr></table>
+<table>
+<tr><td>1. RAZÃO SOCIAL DESTINATÁRIO</td><td>CGC</td><td>CIDADE</td><td>Nº DA NOTA FISCAL</td><td colspan="3">DATA EMISSÃO</td><td>TIPO COMBUSTÏVEL</td><td>QUANTIDADE</td><td colspan="2">VALOR DA OPERAÇÃO</td></tr>
+<tr><td>2. RAZÃO SOCIAL DESTINATÁRIO</td><td>CGC</td><td>CIDADE</td><td>Nº DA NOTA FISCAL</td><td colspan="3">DATA EMISSÃO</td><td>TIPO COMBUSTÏVEL</td><td>QUANTIDADE</td><td colspan="2">VALOR DA OPERAÇÃO</td></tr>
+<tr><td colspan="5">TOTAL DO RELATÓRIO POR PRODUTO</td><td></td><td colspan="2"></td><td colspan="2"></td><td></td></tr>
+</table>
 
 ## ANEXO III — RELATÓRIO DE AQUISIÇÃO INTERESTADUAL DE ÁLCOOL ANIDRO REALIZADA POR DISTRIBUIDORA
 
@@ -137,7 +141,11 @@ ENDEREÇO:
 
 ESTADO DE ORIGEM DO ÁLCOOL ANIDRO:
 
-<table><tr><td>               <p>      1. RAZÀO SOCIAL DO FORNECEDOR     </p>    </td>    <td>               <p>      CGC     </p>    </td>    <td>               <p>      INSC. ESTADUAL     </p>    </td>    <td colspan="2">               <p>      QUANTIDADE     </p>    </td>    <td colspan="2">               <p>      VALOR DA OPERAÇÃO     </p>    </td>   </tr><tr><td>               <p>      2. RAZÀO SOCIAL DO FORNECEDOR     </p>    </td>    <td>               <p>      CGC     </p>    </td>    <td>               <p>      INSC. ESTADUAL     </p>    </td>    <td colspan="2">               <p>      QUANTIDADE     </p>    </td>    <td colspan="2">               <p>      VALOR DA OPERAÇÃO     </p>    </td>   </tr><tr><td colspan="4">               <p>      TOTAIS     </p>    </td>    <td colspan="2">          </td>    <td>          </td>   </tr></table>
+<table>
+<tr><td>1. RAZÀO SOCIAL DO FORNECEDOR</td><td>CGC</td><td>INSC. ESTADUAL</td><td colspan="2">QUANTIDADE</td><td colspan="2">VALOR DA OPERAÇÃO</td></tr>
+<tr><td>2. RAZÀO SOCIAL DO FORNECEDOR</td><td>CGC</td><td>INSC. ESTADUAL</td><td colspan="2">QUANTIDADE</td><td colspan="2">VALOR DA OPERAÇÃO</td></tr>
+<tr><td colspan="4">TOTAIS</td><td colspan="2"></td><td></td></tr>
+</table>
 
 ## ANEXO IV — RELATÓRIO DAS OPERAÇÕES INTERESTADUAIS DE COMBUSTÍVEL DERIVADO DO PETRÓLEO REALIZADAS POR DISTRIBUIDORAS
 
@@ -163,7 +171,10 @@ END.:
 
 ESTADO DESTINATÁRIO DO RELATÓRIO: PRODUTO:
 
-<table><tr><td colspan="3">               <p>      UF ORIGEM (TVA X%)     </p>    </td>    <td colspan="3">               <p>      UF DESTINO (TVA X%)     </p>    </td>    <td colspan="4">               <p>      DIFERENÇA DE ICMS     </p>    </td>    <td colspan="7">               <p>      ICMS A SER     </p>    </td>   </tr><tr><td>               <p>      PRODUTO     </p>    </td>    <td>               <p>      NOTA FISCAL     </p>    </td>    <td colspan="2">               <p>      DATA EMISSÃO     </p>    </td>    <td>               <p>      QUANTDE. COMBUST.     </p>    </td>    <td colspan="2">               <p>      QTDE. GASOL. * SEM A. ANIDRO     </p>    </td>    <td>               <p>      VALOR ** UNITÁRIO     </p>    </td>    <td>               <p>      BC ICMS SUBST. TRIB.     </p>    </td>    <td colspan="2">               <p>      ICMS SUBST.     </p>    </td>    <td>               <p>      VALOR ** UNITÁRIO     </p>    </td>    <td>               <p>      BC ICMS SUBST. TRIB.     </p>    </td>    <td>               <p>      ICMS SUBST.     </p>    </td>    <td>               <p>      RESSARC. PARA DISTRIBUIDORA     </p>    </td>    <td>               <p>      A COMPL. PELA DISTRIBUIDORA     </p>    </td>    <td>               <p>      REPASSADO POR PETROBRÁS     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">UF ORIGEM (TVA X%)</td><td colspan="3">UF DESTINO (TVA X%)</td><td colspan="4">DIFERENÇA DE ICMS</td><td colspan="7">ICMS A SER</td></tr>
+<tr><td>PRODUTO</td><td>NOTA FISCAL</td><td colspan="2">DATA EMISSÃO</td><td>QUANTDE. COMBUST.</td><td colspan="2">QTDE. GASOL. * SEM A. ANIDRO</td><td>VALOR ** UNITÁRIO</td><td>BC ICMS SUBST. TRIB.</td><td colspan="2">ICMS SUBST.</td><td>VALOR ** UNITÁRIO</td><td>BC ICMS SUBST. TRIB.</td><td>ICMS SUBST.</td><td>RESSARC. PARA DISTRIBUIDORA</td><td>A COMPL. PELA DISTRIBUIDORA</td><td>REPASSADO POR PETROBRÁS</td></tr>
+</table>
 
 1\. Razão Social: (Adquirente)
 
@@ -171,7 +182,7 @@ CGC: IE:
 
 Endereço:
 
-<table><tr><td>               <p>      TOTAL DO DESTINATÁRIO 1     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr></table>
+TOTAL DO DESTINATÁRIO 1
 
 2\. Razão Social: (Adquirente)
 
@@ -179,9 +190,9 @@ CGC: IE:
 
 Endereço:
 
-<table><tr><td>               <p>      TOTAL DO DESTINATÁRIO 2     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr></table>
+TOTAL DO DESTINATÁRIO 2
 
-<table><tr><td>               <p>      TOTAL DO RELATÓRIO (1+2+...)     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr></table>
+TOTAL DO RELATÓRIO (1+2+...)
 
 Obs.: \*Se o produto for Gasolina "C", especificar o volume correspondente a 78% da quantidade de combustível, exceto em relação às aquisições efetuadas pelas unidades federadas que não adotaram a substituição tributária relativamente ao álcool anidro, nos termos da cláusula décima quarta do
 
@@ -211,17 +222,33 @@ CGC: IE:
 
 ENDEREÇO: (Petrobrás)
 
-<table><tr><td>               <p>      1. REPASSE PARA OUTROS ESTADOS     </p>    </td>   </tr></table>
+1. REPASSE PARA OUTROS ESTADOS
 
-<table><tr><td colspan="4">               <p>      ESTADO DESTINATÁRIO: "A"     </p>    </td>   </tr><tr><td>               <p>      TIPO DE OPERAÇÃO     </p>    </td>    <td>               <p>      B. C. SUBSTITUIÇÃ0 TRIBUTÁRIA     </p>    </td>    <td>               <p>      ALÍQUOTA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      VENDAS A CONSUMIDOR     </p>    </td>    <td>               <p>      (valor da operação)     </p>    </td>    <td>               <p>      %     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      VENDAS PARA COMERCIALIZAÇÃO     </p>    </td>    <td>               <p>      (valor do fornecedor + TVA)     </p>    </td>    <td>               <p>      %     </p>    </td>    <td>          </td>   </tr><tr><td colspan="3">               <p>      TOTAL A SER REPASSADO     </p>    </td>    <td>          </td>   </tr></table>
+<table>
+<tr><td colspan="4">ESTADO DESTINATÁRIO: "A"</td></tr>
+<tr><td>TIPO DE OPERAÇÃO</td><td>B. C. SUBSTITUIÇÃ0 TRIBUTÁRIA</td><td>ALÍQUOTA</td><td>VALOR DO REPASSE</td></tr>
+<tr><td>VENDAS A CONSUMIDOR</td><td>(valor da operação)</td><td>%</td><td></td></tr>
+<tr><td>VENDAS PARA COMERCIALIZAÇÃO</td><td>(valor do fornecedor + TVA)</td><td>%</td><td></td></tr>
+<tr><td colspan="3">TOTAL A SER REPASSADO</td><td></td></tr>
+</table>
 
-<table><tr><td colspan="4">               <p>      ESTADO DESTINATÁRIO: "B"     </p>    </td>   </tr><tr><td>               <p>      TIPO DE OPERAÇÃO     </p>    </td>    <td>               <p>      B. C. SUBSTITUIÇÃ0 TRIBUTÁRIA     </p>    </td>    <td>               <p>      ALÍQUOTA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      VENDAS A CONSUMIDOR     </p>    </td>    <td>               <p>      (valor da operação)     </p>    </td>    <td>               <p>      %     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      VENDAS PARA COMERCIALIZAÇÃO     </p>    </td>    <td>               <p>      (valor do fornecedor + TVA)     </p>    </td>    <td>               <p>      %     </p>    </td>    <td>          </td>   </tr><tr><td colspan="3">               <p>      TOTAL A SER REPASSADO     </p>    </td>    <td>          </td>   </tr></table>
+<table>
+<tr><td colspan="4">ESTADO DESTINATÁRIO: "B"</td></tr>
+<tr><td>TIPO DE OPERAÇÃO</td><td>B. C. SUBSTITUIÇÃ0 TRIBUTÁRIA</td><td>ALÍQUOTA</td><td>VALOR DO REPASSE</td></tr>
+<tr><td>VENDAS A CONSUMIDOR</td><td>(valor da operação)</td><td>%</td><td></td></tr>
+<tr><td>VENDAS PARA COMERCIALIZAÇÃO</td><td>(valor do fornecedor + TVA)</td><td>%</td><td></td></tr>
+<tr><td colspan="3">TOTAL A SER REPASSADO</td><td></td></tr>
+</table>
 
-<table><tr><td>               <p>      TOTAL DOS REPASSES PARA OUTROS ESTADOS (A+B+...)     </p>    </td>    <td>          </td>   </tr></table>
+TOTAL DOS REPASSES PARA OUTROS ESTADOS (A+B+...)
 
-<table><tr><td>               <p>      2. DEDUÇÃO DO ESTADO REMETENTE     </p>    </td>   </tr></table>
+2. DEDUÇÃO DO ESTADO REMETENTE
 
-<table><tr><td>               <p>      TIPO COMBUSTÍVEL     </p>    </td>    <td>               <p>      ALÍQUOTA     </p>    </td>    <td>               <p>      QUANTIDADE     </p>    </td>    <td>               <p>      QUANTIDADE SEM A. ANIDRO *     </p>    </td>    <td>               <p>      B.C. SUBST. TRIBUTÁRIA     </p>    </td>    <td colspan="2">               <p>      ICMS RETIDO A SER ABATIDO     </p>    </td>   </tr><tr><td>               <p>      TIPO COMBUSTÍVEL     </p>    </td>    <td>               <p>      ALÍQUOTA     </p>    </td>    <td>               <p>      QUANTIDADE     </p>    </td>    <td>               <p>      QUANTIDADE SEM A. ANIDRO *     </p>    </td>    <td>               <p>      B.C. SUBST. TRIBUTÁRIA     </p>    </td>    <td colspan="2">               <p>      ICMS RETIDO A SER ABATIDO     </p>    </td>   </tr><tr><td colspan="6">               <p>      TOTAL DA DEDUÇÃO     </p>    </td>    <td>          </td>   </tr></table>
+<table>
+<tr><td>TIPO COMBUSTÍVEL</td><td>ALÍQUOTA</td><td>QUANTIDADE</td><td>QUANTIDADE SEM A. ANIDRO *</td><td>B.C. SUBST. TRIBUTÁRIA</td><td colspan="2">ICMS RETIDO A SER ABATIDO</td></tr>
+<tr><td>TIPO COMBUSTÍVEL</td><td>ALÍQUOTA</td><td>QUANTIDADE</td><td>QUANTIDADE SEM A. ANIDRO *</td><td>B.C. SUBST. TRIBUTÁRIA</td><td colspan="2">ICMS RETIDO A SER ABATIDO</td></tr>
+<tr><td colspan="6">TOTAL DA DEDUÇÃO</td><td></td></tr>
+</table>
 
 Obs.: \* Se o produto for Gasolina "C", especificar o volume correspondente a 78% da quantidade de combustível, exceto em relação às aquisições efetuadas pelas unidades federadas que não adotaram a substituição tributária relativamente ao álcool anidro, nos termos da cláusula décima quarta do
 
@@ -251,11 +278,25 @@ CGC: IE:
 
 END.:
 
-<table><tr><td colspan="7">               <p>      ESTADO DESTINATÁRIO: "A"     </p>    </td>    <td colspan="4">               <p>      UF ORIGEM (TVA X%)     </p>    </td>    <td colspan="4">               <p>      UF DESTINO (TVA X%)     </p>    </td>    <td colspan="3">               <p>      DIFERENÇA DE ICMS     </p>    </td>    <td>               <p>      ICMS A     </p>    </td>   </tr><tr><td>               <p>      RAÇÃO SOCIAL     </p>    </td>    <td>               <p>      CGC     </p>    </td>    <td>               <p>      ISCRIÇÃO ESTADUAL     </p>    </td>    <td>               <p>      PRODUTO     </p>    </td>    <td>               <p>      QTDE DE COMBUSTÍVEL     </p>    </td>    <td>               <p>      QTDE. GASOLINA * SEM A. ANIDRO     </p>    </td>    <td colspan="2">               <p>      VALOR ** UNITÁRIO     </p>    </td>    <td>               <p>      B. CÁLCULO ICMS     </p>    </td>    <td>               <p>      ICMSSUBSTITUTO     </p>    </td>    <td colspan="2">               <p>      VALOR ** UNITÁRIO     </p>    </td>    <td>               <p>      B. CÁLCULO ICMS     </p>    </td>    <td>               <p>      ICMSSUBSTITUTO     </p>    </td>    <td colspan="2">               <p>      RESSARCIMENTO     </p>    </td>    <td>               <p>      COMPLEMENTO     </p>    </td>    <td colspan="2">               <p>      REPASSAR P/ PETROBRÁS     </p>    </td>   </tr><tr><td>               <p>      1. TRR "A"     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr><tr><td>               <p>      2. TRR "B"     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr><tr><td>               <p>      3. TRR "C"     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr><tr><td>               <p>      TOTAL DO REPASSE (A+B+C+...)     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr></table>
+<table>
+<tr><td colspan="7">ESTADO DESTINATÁRIO: "A"</td><td colspan="4">UF ORIGEM (TVA X%)</td><td colspan="4">UF DESTINO (TVA X%)</td><td colspan="3">DIFERENÇA DE ICMS</td><td>ICMS A</td></tr>
+<tr><td>RAÇÃO SOCIAL</td><td>CGC</td><td>ISCRIÇÃO ESTADUAL</td><td>PRODUTO</td><td>QTDE DE COMBUSTÍVEL</td><td>QTDE. GASOLINA * SEM A. ANIDRO</td><td colspan="2">VALOR ** UNITÁRIO</td><td>B. CÁLCULO ICMS</td><td>ICMSSUBSTITUTO</td><td colspan="2">VALOR ** UNITÁRIO</td><td>B. CÁLCULO ICMS</td><td>ICMSSUBSTITUTO</td><td colspan="2">RESSARCIMENTO</td><td>COMPLEMENTO</td><td colspan="2">REPASSAR P/ PETROBRÁS</td></tr>
+<tr><td>1. TRR "A"</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td>2. TRR "B"</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td>3. TRR "C"</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td>TOTAL DO REPASSE (A+B+C+...)</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+</table>
 
-<table><tr><td colspan="7">               <p>      ESTADO DESTINATÁRIO: "B"     </p>    </td>    <td colspan="4">               <p>      UF ORIGEM (TVA X%)     </p>    </td>    <td colspan="4">               <p>      UF DESTINO (TVA X%)     </p>    </td>    <td colspan="3">               <p>      DIFERENÇA DE ICMS     </p>    </td>    <td>               <p>      ICMS A     </p>    </td>   </tr><tr><td>               <p>      RAZÃO SOCIAL     </p>    </td>    <td>               <p>      CGC     </p>    </td>    <td>               <p>      ISCRIÇÃO ESTADUAL     </p>    </td>    <td>               <p>      PRODUTO     </p>    </td>    <td>               <p>      QTDE DE COMBUSTÍVEL     </p>    </td>    <td>               <p>      QTDE. GASOLINA * SEM A. ANIDRO     </p>    </td>    <td colspan="2">               <p>      VALOR ** UNITÁRIO     </p>    </td>    <td>               <p>      B. CÁLCULO ICMS     </p>    </td>    <td>               <p>      ICMS SUBSTITUTO     </p>    </td>    <td colspan="2">               <p>      VALOR ** UNITÁRIO     </p>    </td>    <td>               <p>      B. CÁLCULO ICMS     </p>    </td>    <td>               <p>      ICMSSUBSTITUTO     </p>    </td>    <td colspan="2">               <p>      RESSARCIMENTO     </p>    </td>    <td>               <p>      COMPLEMENTO     </p>    </td>    <td colspan="2">               <p>      REPASSAR P/ PETROBRÁS     </p>    </td>   </tr><tr><td>               <p>      1. TRR "A"     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr><tr><td>               <p>      2. TRR "B"     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr><tr><td>               <p>      3. TRR "C"     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr><tr><td>               <p>      TOTAL DO REPASSE (A+B+C+...)     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td>          </td>    <td colspan="2">          </td>    <td>          </td>    <td colspan="2">          </td>   </tr></table>
+<table>
+<tr><td colspan="7">ESTADO DESTINATÁRIO: "B"</td><td colspan="4">UF ORIGEM (TVA X%)</td><td colspan="4">UF DESTINO (TVA X%)</td><td colspan="3">DIFERENÇA DE ICMS</td><td>ICMS A</td></tr>
+<tr><td>RAZÃO SOCIAL</td><td>CGC</td><td>ISCRIÇÃO ESTADUAL</td><td>PRODUTO</td><td>QTDE DE COMBUSTÍVEL</td><td>QTDE. GASOLINA * SEM A. ANIDRO</td><td colspan="2">VALOR ** UNITÁRIO</td><td>B. CÁLCULO ICMS</td><td>ICMS SUBSTITUTO</td><td colspan="2">VALOR ** UNITÁRIO</td><td>B. CÁLCULO ICMS</td><td>ICMSSUBSTITUTO</td><td colspan="2">RESSARCIMENTO</td><td>COMPLEMENTO</td><td colspan="2">REPASSAR P/ PETROBRÁS</td></tr>
+<tr><td>1. TRR "A"</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td>2. TRR "B"</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td>3. TRR "C"</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+<tr><td>TOTAL DO REPASSE (A+B+C+...)</td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td></td><td colspan="2"></td><td></td><td colspan="2"></td></tr>
+</table>
 
-<table><tr><td>               <p>      TOTAL DOS REPASSES: (A+B+...)     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr></table>
+TOTAL DOS REPASSES: (A+B+...)
 
 Obs.: \*Se o produto for Gasolina "C", especificar o volume correspondente a 78% da quantidade de combustível, exceto em relação às aquisições efetuadas pelas unidades federadas que não adotaram a substituição tributária relativamente ao álcool anidro, nos termos da cláusula décima quarta do
 
@@ -277,7 +318,13 @@ ENDEREÇO:
 
 ESTADO DE DESTINO: PERÍODO:
 
-<table><tr><td>               <p>      APURAÇÃO DO ICMS SUBSTITUIÇÃO TRIBUTÁRIA     </p>    </td>    <td>               <p>      R$     </p>    </td>   </tr><tr><td>               <p>      ICMS RETIDO POR SUBSTITUIÇÃO (Quadro 1. Conv. 105/92) (+)     </p>     <p>      REPASSE DE ICMS SOBRE OPERAÇÕES DE DISTRIB. (Quadro 2. Conv. 03/97)     </p>     <p>      (+)     </p>     <p>      REPASSE DE ICMS SOBRE ÁLCOOL ANIDRO DE OUTRAS UF (Quadro 3 - Conv. 80/97)     </p>     <p>      (+)     </p>     <p>      REPASSE DE ICMS OPERAÇÕES DISTRIB. (Quadro 4 - Conv. ICMS 52/97)     </p>     <p>      (+)     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      SUB TOTA     </p>     <p>      [1]     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      DEDUÇÃO PARA RESSARCIMENTO A DISTRIBUIDORA (Quadro 5- Conv. 03/97)     </p>     <p>      (-)     </p>     <p>      DEDUÇÃO REPASSE DE ICMS PARA OUTRAS UF (Quadro 6 - Conv. 03/97)     </p>     <p>      (-)     </p>     <p>      DEDUÇÃO REPASSE DE ICMS Á. ANIDRO P/ OUTRAS UF (Quadro 7 - Conv. 80/97)     </p>     <p>      (-)     </p>     <p>      DEDUÇÃO DE ICMS OPERAÇÕES DISTRIB. (Quadro 8 - Conv. ICMS 52/97)     </p>     <p>      (-)     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      SUB TOTAL     </p>     <p>      [2]     </p>    </td>    <td>          </td>   </tr><tr><td>               <p>      ICMS A RECOLHER     </p>     <p>      [1-2]     </p>    </td>    <td>          </td>   </tr></table>
+| APURAÇÃO DO ICMS SUBSTITUIÇÃO TRIBUTÁRIA | R$ |
+| --- | --- |
+| ICMS RETIDO POR SUBSTITUIÇÃO (Quadro 1. Conv. 105/92) (+)<br>REPASSE DE ICMS SOBRE OPERAÇÕES DE DISTRIB. (Quadro 2. Conv. 03/97)<br>(+)<br>REPASSE DE ICMS SOBRE ÁLCOOL ANIDRO DE OUTRAS UF (Quadro 3 - Conv. 80/97)<br>(+)<br>REPASSE DE ICMS OPERAÇÕES DISTRIB. (Quadro 4 - Conv. ICMS 52/97)<br>(+) |  |
+| SUB TOTA<br>[1] |  |
+| DEDUÇÃO PARA RESSARCIMENTO A DISTRIBUIDORA (Quadro 5- Conv. 03/97)<br>(-)<br>DEDUÇÃO REPASSE DE ICMS PARA OUTRAS UF (Quadro 6 - Conv. 03/97)<br>(-)<br>DEDUÇÃO REPASSE DE ICMS Á. ANIDRO P/ OUTRAS UF (Quadro 7 - Conv. 80/97)<br>(-)<br>DEDUÇÃO DE ICMS OPERAÇÕES DISTRIB. (Quadro 8 - Conv. ICMS 52/97)<br>(-) |  |
+| SUB TOTAL<br>[2] |  |
+| ICMS A RECOLHER<br>[1-2] |  |
 
 DEMONSTRATIVO DOS QUADROS
 
@@ -285,36 +332,68 @@ ADIÇÃO
 
 QUADRO 1 ICMS OPERAÇÃO PRÓPRIA E RETIDO POR SUBSTITUIÇÃO TRIBUTÁRIA
 
-<table><tr><td>               <p>      PRODUTO     </p>    </td>    <td>               <p>      VALOR OPERAÇÃO     </p>    </td>    <td>               <p>      ICMS PRÓPRIO     </p>    </td>    <td>               <p>      ICMS RETIDO POR SUBST. TRIBUTÁRIA     </p>    </td>    <td>               <p>      TOTAL     </p>    </td>   </tr><tr><td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr><tr><td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr><tr><td>               <p>      TOTAL     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr></table>
+| PRODUTO | VALOR OPERAÇÃO | ICMS PRÓPRIO | ICMS RETIDO POR SUBST. TRIBUTÁRIA | TOTAL |
+| --- | --- | --- | --- | --- |
+| TOTAL |  |  |  |  |
 
 QUADRO 2 REPASSE DE ICMS SUBST. TRIBUTÁRIA, SOBRE OPERAÇÕES COM COMBUSTÍVEIS DERIVADOS DO PETRÓLEO, CONFORME RELATÓRIOS EMITIDOS POR DISTRIBUIDORAS DE OUTROS ESTADOS - (Anexos V e VI)
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      TOTAL     </p>    </td>    <td>          </td>   </tr></table>
+| 1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO REPASSE |
+| --- | --- |
+| 2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO REPASSE |
+| 3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO REPASSE |
+| TOTAL |  |
 
 QUADRO 3 REPASSE DE ICMS SOBRE ÁLCOOL ANIDRO, CONFORME RELATÓRIOS DAS DISTRIBUIDORAS DE OUTROS ESTADOS (Anexo III)
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      QTDE. LITROS     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      QTDE. LITROS     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      QTDE. LITROS     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      TOTAL     </p>    </td>    <td>          </td>    <td>          </td>   </tr></table>
+| 1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | QTDE. LITROS | VALOR DO REPASSE |
+| --- | --- | --- |
+| 2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | QTDE. LITROS | VALOR DO REPASSE |
+| 3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | QTDE. LITROS | VALOR DO REPASSE |
+| TOTAL |  |  |
 
 QUADRO 4 REPASSE DE ICMS SUBST. TRIBUTÁRIA, SOBRE OPERAÇÕES COM COMBUSTÍVEIS DERIVADOS DO PETRÓLEO, DE OUTROS ESTADOS - (Conv. ICMS 52/97)
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      UF DA PETROBRÁS NA 1ª OPERAÇÃO     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      UF DA PETROBRÁS NA 1ª OPERAÇÃO     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      UF DA PETROBRÁS NA 1ª OPERAÇÃO     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td colspan="2">               <p>      TOTAL     </p>    </td>    <td>          </td>   </tr></table>
+<table>
+<tr><td>1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA</td><td>UF DA PETROBRÁS NA 1ª OPERAÇÃO</td><td>VALOR DO REPASSE</td></tr>
+<tr><td>2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA</td><td>UF DA PETROBRÁS NA 1ª OPERAÇÃO</td><td>VALOR DO REPASSE</td></tr>
+<tr><td>3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA</td><td>UF DA PETROBRÁS NA 1ª OPERAÇÃO</td><td>VALOR DO REPASSE</td></tr>
+<tr><td colspan="2">TOTAL</td><td></td></tr>
+</table>
 
 DEDUÇÃO
 
 QUADRO 5 DEDUÇÃO PARA RESSARCIMENTO ÀS DISTRIBUIDORAS - (ANEXO IV)
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO RESSARCIMENTO     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO RESSARCIMENTO     </p>    </td>   </tr><tr><td>               <p>      3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO RESSARCIMENTO     </p>    </td>   </tr><tr><td>               <p>      TOTAL     </p>    </td>    <td>          </td>   </tr></table>
+| 1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO RESSARCIMENTO |
+| --- | --- |
+| 2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO RESSARCIMENTO |
+| 3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO RESSARCIMENTO |
+| TOTAL |  |
 
 QUADRO 6 DEDUÇÃO DOS VALORES DO ICMS SUBST. TRIBUTÁRIA, REPASSADO PARA OUTROS ESTADOS, CONFORME RELATÓRIOS DAS DISTRIBUIDORAS - (Anexo V e VI)
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      TOTAL     </p>    </td>    <td>          </td>   </tr></table>
+| 1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO REPASSE |
+| --- | --- |
+| 2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO REPASSE |
+| 3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | VALOR DO REPASSE |
+| TOTAL |  |
 
 QUADRO 7 DEDUÇÃO DO ICMS SOBRE ÁLCOOL ANIDRO REPASSADO PARA OUTROS ESTADOS, CONFORME RELATÓRIOS DAS DISTRIBUIDORAS - Anexo III)
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      QTDE. LITROS     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      QTDE. LITROS     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      QTDE. LITROS     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      TOTAIS     </p>    </td>    <td>          </td>    <td>          </td>   </tr></table>
+| 1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | QTDE. LITROS | VALOR DO REPASSE |
+| --- | --- | --- |
+| 2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | QTDE. LITROS | VALOR DO REPASSE |
+| 3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA | QTDE. LITROS | VALOR DO REPASSE |
+| TOTAIS |  |  |
 
 QUADRO8 DEDUÇÃO DOS VALORES DO ICMS SUBST. TRIBUTÁRIA, REPASSADO PARA OUTROS ESTADOS -
 
 (Conv. ICMS 52/97)
 
-<table><tr><td>               <p>      1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      UF DA PETROBRÁS NA 1ª OPERAÇÃO     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      UF DA PETROBRÁS NA 1ª OPERAÇÃO     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td>               <p>      3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA     </p>    </td>    <td>               <p>      UF DA PETROBRÁS NA 1ª OPERAÇÃO     </p>    </td>    <td>               <p>      VALOR DO REPASSE     </p>    </td>   </tr><tr><td colspan="2">               <p>      TOTAL     </p>    </td>    <td>          </td>   </tr></table>
+<table>
+<tr><td>1. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA</td><td>UF DA PETROBRÁS NA 1ª OPERAÇÃO</td><td>VALOR DO REPASSE</td></tr>
+<tr><td>2. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA</td><td>UF DA PETROBRÁS NA 1ª OPERAÇÃO</td><td>VALOR DO REPASSE</td></tr>
+<tr><td>3. RAZÃO SOCIAL / CGC / U. F. DA DISTRIBUIDORA</td><td>UF DA PETROBRÁS NA 1ª OPERAÇÃO</td><td>VALOR DO REPASSE</td></tr>
+<tr><td colspan="2">TOTAL</td><td></td></tr>
+</table>

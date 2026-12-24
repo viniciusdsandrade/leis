@@ -27,7 +27,11 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art.1º** Fica alterado, para o medicamento do CEAF da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o atributo referente a idade mínima, conforme especificado a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MEDICAMENTO - CÓDIGO/NOME</p></td>      <td rowspan="1" colspan="2"><p>06.04.78.001-0 INSULINA ANÁLOGA DE AÇÃO RÁPIDA 100 UI/mL (TUBETES DE 3 mL)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alterar o atributo " Idade mínima"</p></td>      <td rowspan="1" colspan="1"><p>De: 2 anos</p></td>      <td rowspan="1" colspan="1"><p>Para: 4 anos</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>MEDICAMENTO - CÓDIGO/NOME</td><td colspan="2">06.04.78.001-0 INSULINA ANÁLOGA DE AÇÃO RÁPIDA 100 UI/mL (TUBETES DE 3 mL)</td></tr>
+<tr><td>Alterar o atributo " Idade mínima"</td><td>De: 2 anos</td><td>Para: 4 anos</td></tr>
+</table>
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde (CGSI/DRAC/SAES/MS) a adoção das providências necessárias para adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e Órteses, Próteses e Materiais Especiais do SUS - SIGTAP e o Repositório de Terminologias em Saúde - RTS, com vistas a implantar a alteração definida por esta Portaria.
 

@@ -29,4 +29,6 @@ CLAUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.081491/2015-05</p></td><td><p>JESSICA RAIRA DAMASCENO DE LIMA</p></td><td><p>5100237</p></td><td><p>MT</p></td><td><p>Várzea Grande/MT</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.081491/2015-05 | JESSICA RAIRA DAMASCENO DE LIMA | 5100237 | MT | Várzea Grande/MT |

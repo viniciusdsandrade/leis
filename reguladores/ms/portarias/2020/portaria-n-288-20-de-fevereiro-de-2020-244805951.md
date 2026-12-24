@@ -43,4 +43,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>420460</p></td><td><p>SC</p></td><td><p>CRICIÚMA</p></td><td><p>6952704</p></td><td><p>ESTADUAL</p></td><td><p>99465</p></td><td><p>CRU</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>271.488,00</p></td></tr><tr><td><p>420460</p></td><td><p>SC</p></td><td><p>CRICIÚMA</p></td><td><p>7010907</p></td><td><p>ESTADUAL</p></td><td><p>99467</p></td><td><p>USA</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>116.652,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>388.140,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | PROPOSTA | DESCRIÇÃO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 420460 | SC | CRICIÚMA | 6952704 | ESTADUAL | 99465 | CRU | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | 271.488,00 |
+| 420460 | SC | CRICIÚMA | 7010907 | ESTADUAL | 99467 | USA | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | 116.652,00 |
+| TOTAL | 388.140,00 |  |  |  |  |  |  |  |

@@ -21,7 +21,10 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO T
 
 **Art. 1º** Credenciar como Postos Aplicadores do exame para obtenção do Certificado de Proficiência em Língua Portuguesa para Estrangeiros - Celpe-Bras, as seguintes instituições:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo SEI</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Responsável</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEI nº 23036.003411/2019-63</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Granada - Espanha</p></td>      <td rowspan="1" colspan="1"><p>Prof. Dr. Francisco Javier Montoro Rios</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Granada / Centro de Línguas Modernas. Placeta del Hospício Viejo, S/N. 18009 Granada - Espanha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEI nº 23036.004490/2022-25</p></td>      <td rowspan="1" colspan="1"><p>Freie Universitat Berlin - Berlin / Alemanha</p></td>      <td rowspan="1" colspan="1"><p>Profª. Drª. Ruth Tobias</p></td>      <td rowspan="1" colspan="1"><p>Freie Universitat Berlin - Berlin Habelschwerdter Alle 45, 14195 Berlin - Alemanha</p></td>     </tr>    </tbody>   </table>
+| Processo SEI | Instituição | Responsável | Endereço |
+| --- | --- | --- | --- |
+| SEI nº 23036.003411/2019-63 | Universidade de Granada - Espanha | Prof. Dr. Francisco Javier Montoro Rios | Universidade de Granada / Centro de Línguas Modernas. Placeta del Hospício Viejo, S/N. 18009 Granada - Espanha |
+| SEI nº 23036.004490/2022-25 | Freie Universitat Berlin - Berlin / Alemanha | Profª. Drª. Ruth Tobias | Freie Universitat Berlin - Berlin Habelschwerdter Alle 45, 14195 Berlin - Alemanha |
 
 **Art. 2º** O prazo de credenciamento como posto aplicador não expira, desde que o posto atue em pelo menos uma edição do Celpe-Bras a cada 03 (três) anos.
 

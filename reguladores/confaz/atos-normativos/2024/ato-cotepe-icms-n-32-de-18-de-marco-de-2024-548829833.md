@@ -29,7 +29,11 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda e Planejamento do Estado 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>705.</p></td>      <td rowspan="1" colspan="1"><p>LEVU TRANSPORTE AEREO E LOGISTICA DE CARGAS S/A</p><p>CNPJ: 46.416.494/0001-90</p><p>IE: 122.814.109.116</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>705.</td><td>LEVU TRANSPORTE AEREO E LOGISTICA DE CARGAS S/A<br>CNPJ: 46.416.494/0001-90<br>IE: 122.814.109.116</td></tr>
+</table>
 
 ".
 

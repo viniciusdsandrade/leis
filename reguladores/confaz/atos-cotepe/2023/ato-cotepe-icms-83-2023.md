@@ -31,7 +31,11 @@ I – o item 4 ao campo referente ao Estado do Amazonas:
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: AMAZONAS</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>AM</p> </td> <td> <p>10.941.603/0003-03</p> </td> <td> <p>05.401.234.1</p> </td> <td> <p>BRASERV PETRÓLEO LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: AMAZONAS</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>4</td><td>AM</td><td>10.941.603/0003-03</td><td>05.401.234.1</td><td>BRASERV PETRÓLEO LTDA</td></tr>
+</table>
 
 ”;
 
@@ -39,7 +43,11 @@ II – o item 15 ao campo referente ao Estado do Espírito Santo:
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: ESPÍRITO SANTO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>ES</p> </td> <td> <p>34.812.047/0001-71</p> </td> <td> <p>083.597.69-7</p> </td> <td> <p>CAPIXABA ENERGIA LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: ESPÍRITO SANTO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>15</td><td>ES</td><td>34.812.047/0001-71</td><td>083.597.69-7</td><td>CAPIXABA ENERGIA LTDA</td></tr>
+</table>
 
 ”.
 

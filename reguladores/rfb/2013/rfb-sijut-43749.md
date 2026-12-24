@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43749/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43749/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43749"
-sha256_texto: "5e1fb4c7ed18498f8a673fdb9cd4be4faa43a6eaaf5e3b81f8435eecae10fadf"
+sha256_texto: "70a2de72602359b69d16075ae58369374baebfced905f832978ffb40443122dc"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 126, de 10 de julho de 2013
@@ -27,7 +27,17 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art.2º.** O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Produto</p>    </td>    <td>    <p>Registro do Produto no Ministério da Agricultura Pecuária e    Abastecimento Nº SC-22391</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Capacidade do Recipiente (ml)</p>    </td>    <td>    <p>Nº recibo enquadramento</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco de Mesa Suave Niágara</p>    </td>    <td>    <p>00001-6</p>    </td>    <td>    <p>Vale do Rio Maior</p>    </td>    <td>    <p>750</p>    <p>2000</p>    <p>4500</p>    </td>    <td>    <p>05901855742117</p>    <p>05901630742115</p>    <p>05901748742116</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco de Mesa Seco Lorena</p>    </td>    <td>    <p>00002-4</p>    </td>    <td>    <p>Vale do Rio Maior</p>    </td>    <td>    <p>750</p>    </td>    <td>    <p>05901855742117</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco de Mesa Seco Niágara</p>    </td>    <td>    <p>00003-2</p>    </td>    <td>    <p>Vale do Rio Maior</p>    </td>    <td>    <p>750</p>    <p>2000</p>    <p>4500</p>    </td>    <td>    <p>05901855742117</p>    <p>05901630742115</p>    <p>05901748742116</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco de Mesa Seco Goethe</p>    </td>    <td>    <p>00004-1</p>    </td>    <td>    <p>Vale do Rio Maior</p>    </td>    <td>    <p>750</p>    </td>    <td>    <p>05901855742117</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco de Mesa Seco Fino Moscato</p>    </td>    <td>    <p>00005-9</p>    </td>    <td>    <p>Vale do    Rio Maior</p>    </td>    <td>    <p>750</p>    <p>4500</p>    </td>    <td>    <p>05901416742113</p>    <p>05901523742114</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de Mesa Suave Bordô</p>    </td>    <td>    <p>00006-7</p>    </td>    <td>    <p>Vale do    Rio Maior</p>    </td>    <td>    <p>750</p>    <p>2000</p>    <p>4500</p>    </td>    <td>    <p>05901855742117</p>    <p>05901630742115</p>    <p>05901748742116</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de Mesa Seco Bordô</p>    </td>    <td>    <p>00007-5</p>    </td>    <td>    <p>Vale do    Rio Maior</p>    </td>    <td>    <p>750</p>    <p>2000</p>    <p>4500</p>    </td>    <td>    <p>05901855742117</p>    <p>05901630742115</p>    <p>05901748742116</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de Mesa Seco Fino Merlot</p>    </td>    <td>    <p>00008-3</p>    </td>    <td>    <p>Vale do    Rio Maior</p>    </td>    <td>    <p>750</p>    </td>    <td>    <p>05901416742113</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de Mesa Seco Fino Cabernet Sauvignon</p>    </td>    <td>    <p>00009-1</p>    </td>    <td>    <p>Vale do    Rio Maior</p>    </td>    <td>    <p>750</p>    </td>    <td>    <p>05901416742113</p>    </td>   </tr>  </table>
+| Produto | Registro do Produto no Ministério da Agricultura Pecuária e Abastecimento Nº SC-22391 | Marca Comercial | Capacidade do Recipiente (ml) | Nº recibo enquadramento |
+| --- | --- | --- | --- | --- |
+| Vinho Branco de Mesa Suave Niágara | 00001-6 | Vale do Rio Maior | 750<br>2000<br>4500 | 05901855742117<br>05901630742115<br>05901748742116 |
+| Vinho Branco de Mesa Seco Lorena | 00002-4 | Vale do Rio Maior | 750 | 05901855742117 |
+| Vinho Branco de Mesa Seco Niágara | 00003-2 | Vale do Rio Maior | 750<br>2000<br>4500 | 05901855742117<br>05901630742115<br>05901748742116 |
+| Vinho Branco de Mesa Seco Goethe | 00004-1 | Vale do Rio Maior | 750 | 05901855742117 |
+| Vinho Branco de Mesa Seco Fino Moscato | 00005-9 | Vale do Rio Maior | 750<br>4500 | 05901416742113<br>05901523742114 |
+| Vinho Tinto de Mesa Suave Bordô | 00006-7 | Vale do Rio Maior | 750<br>2000<br>4500 | 05901855742117<br>05901630742115<br>05901748742116 |
+| Vinho Tinto de Mesa Seco Bordô | 00007-5 | Vale do Rio Maior | 750<br>2000<br>4500 | 05901855742117<br>05901630742115<br>05901748742116 |
+| Vinho Tinto de Mesa Seco Fino Merlot | 00008-3 | Vale do Rio Maior | 750 | 05901416742113 |
+| Vinho Tinto de Mesa Seco Fino Cabernet Sauvignon | 00009-1 | Vale do Rio Maior | 750 | 05901416742113 |
 
 **Art. 3º** A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

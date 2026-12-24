@@ -33,7 +33,9 @@ Considerando o Termo de Ajustamento de Conduta (TAC) e a Deliberação CIB 12, d
 
 **Art. 1º** Fica descredenciado e desabilitado o Nível II do Hospital Psiquiátrico Santa Cruz Ltda, localizado no Município de Salto de Pirapora/SP, conforme a seguir descrito:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>TIPO</p></td><td><p>CNES</p></td><td><p>CNPJ/FMS</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>GESTÃO</p></td><td><p>NÍVEL</p></td><td><p>CÓDIGO</p></td></tr><tr><td><p>SP</p></td><td><p>Hospital Especializado</p></td><td><p>2081547</p></td><td><p>49.544.703/0001-70</p></td><td><p>Salto de Pirapora</p></td><td><p>354530</p></td><td><p>Estadual</p></td><td><p>NIVEL II - ESTABELECIMENTO DE SAUDE COM nº DE LEITOS DE PSIQUIATRIA ENTRE 161 A 240</p></td><td><p>06.32</p></td></tr></table>
+| UF | TIPO | CNES | CNPJ/FMS | MUNICÍPIO | IBGE | GESTÃO | NÍVEL | CÓDIGO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Hospital Especializado | 2081547 | 49.544.703/0001-70 | Salto de Pirapora | 354530 | Estadual | NIVEL II - ESTABELECIMENTO DE SAUDE COM nº DE LEITOS DE PSIQUIATRIA ENTRE 161 A 240 | 06.32 |
 
 **Art. 2º** A Comissão Intergestores Bipartite de São Paulo deverá informar à Coordenação Geral de Saúde Mental, Álcool e outras Drogas - CGMAD/DAPES/SAPS, do Ministério da Saúde, sobre o destino dos recursos correspondentes ao financiamento do equipamento ora descredenciado, que deverá ser aplicado na sua Rede de Atenção Psicossocial (RAPS), para homologação ou repactuação, no prazo de 90 (noventa) dias.
 

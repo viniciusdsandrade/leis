@@ -45,7 +45,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 19 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Erasto Gaertner / Liga Paranaense de Combate ao Câncer</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 76.591.049/0001-28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015644</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dr. Ovande do Amaral, nº 201, Bairro: Jardim das Américas, Curitiba/PR, CEP: 81.520-060.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 19 PR 01
+
+I - denominação: Hospital Erasto Gaertner / Liga Paranaense de Combate ao Câncer
+
+II - CNPJ: 76.591.049/0001-28
+
+III - CNES: 0015644
+
+IV - endereço: Rua Dr. Ovande do Amaral, nº 201, Bairro: Jardim das Américas, Curitiba/PR, CEP: 81.520-060.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -57,7 +65,21 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 19 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Johnny Francisco Cordeiro Camargo, hematologista e hemoterapeuta, CRM 9938 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Joao Samuel de Holanda Farias, hematologista e hemoterapeuta, CRM 27413 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Eduardo Ciliao Munhoz, hematologista e hemoterapeuta, CRM 17871 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Apoena Alves Lobato, hematologista e hemoterapeuta, CRM 26001 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Natalia Cristina Rojas Guerrero, hematologista e hemoterapeuta, CRM 25444 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Antonella Adriana Zanette, pediatra, CRM 24431 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Ana Luiza de Melo Rodrigues, cancerologista pediátrica, CRM 26062 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 19 PR 01
+
+I - responsável técnico: Johnny Francisco Cordeiro Camargo, hematologista e hemoterapeuta, CRM 9938 - PR;
+
+II - membro: Joao Samuel de Holanda Farias, hematologista e hemoterapeuta, CRM 27413 - PR;
+
+III - membro: Eduardo Ciliao Munhoz, hematologista e hemoterapeuta, CRM 17871 - PR;
+
+IV - membro: Apoena Alves Lobato, hematologista e hemoterapeuta, CRM 26001 - PR;
+
+V - membro: Natalia Cristina Rojas Guerrero, hematologista e hemoterapeuta, CRM 25444 - PR;
+
+VI - membro: Antonella Adriana Zanette, pediatra, CRM 24431 - PR;
+
+VII - membro: Ana Luiza de Melo Rodrigues, cancerologista pediátrica, CRM 26062 - PR.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de três anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

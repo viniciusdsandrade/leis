@@ -51,7 +51,12 @@ TATIANA PRAZERES
 
 7\. Nesse contexto, a fim de estimar a produção nacional do produto similar doméstico, consideraram-se os dados apresentados pela CSN e pela Tekno, os quais são reproduzidos na tabela a seguir:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="3"><p>Produção Nacional do Produto Similar Doméstico</p><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>Produção (t)</p></td>      <td rowspan="1" colspan="1"><p>Comercialização (t)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="3">Produção Nacional do Produto Similar Doméstico<br>[RESTRITO]</td></tr>
+<tr><td>Empresa</td><td>Produção (t)</td><td>Comercialização (t)</td></tr>
+<tr><td>[RESTRITO]</td><td>[RESTRITO]</td><td>[RESTRITO]</td></tr>
+<tr><td>[RESTRITO]</td><td>[RESTRITO]</td><td>[RESTRITO]</td></tr>
+</table>
 
 8\. A CSN seria, portanto, responsável por [RESTRITO] % da produção nacional do produto similar, sendo legítima a sua caracterização como indústria doméstica.
 

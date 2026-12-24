@@ -25,10 +25,16 @@ CONSIDERANDO o disposto no § 2º do art. 2º-B do Regulamento de Segurança Cib
 
 Onde se lê:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>GLOBENET CABOS SUBMARINOS S.A.</p></td>      <td rowspan="1" colspan="1"><p>02.934.071/0001-97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANGOLA CABLES BRASIL LTDA.</p></td>      <td rowspan="1" colspan="1"><p>20.609.743/0001-70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SERCOMTEL S.A. TELECOMUNICAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>13.371.416/0001-89</p></td>     </tr>    </tbody>   </table>
+| GLOBENET CABOS SUBMARINOS S.A. | 02.934.071/0001-97 |
+| --- | --- |
+| ANGOLA CABLES BRASIL LTDA. | 20.609.743/0001-70 |
+| SERCOMTEL S.A. TELECOMUNICAÇÕES | 13.371.416/0001-89 |
 
 Leia-se:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>V.TAL - REDE NEUTRA DE TELECOMUNICACOES S.A.</p></td>      <td rowspan="1" colspan="1"><p>02.041.460/0001-93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELCABLES BRASIL LTDA.</p></td>      <td rowspan="1" colspan="1"><p>20.609.743/0001-70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SERCOMTEL S.A. TELECOMUNICAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>01.371.416/0001-89</p></td>     </tr>    </tbody>   </table>
+| V.TAL - REDE NEUTRA DE TELECOMUNICACOES S.A. | 02.041.460/0001-93 |
+| --- | --- |
+| TELCABLES BRASIL LTDA. | 20.609.743/0001-70 |
+| SERCOMTEL S.A. TELECOMUNICAÇÕES | 01.371.416/0001-89 |
 
 SUZANA SILVA RODRIGUES

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50145/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50145/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50145"
-sha256_texto: "4ca3e6fb989e98a7bb3c322bbbe099858f2328b32fc3ca8137d9c35200adfe06"
+sha256_texto: "b0c75d1bfb4d8181a960ad744fc800d44bc3014bb80f5d3b5570119d32261863"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/BHE nº 9, de 18 de fevereiro de 2014
@@ -25,7 +25,13 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL EM BELO HORIZONTE, no uso das atri
 
 **Art. 1º** Incluídas no Registro de Ajudante de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME: </p>    </td>    <td>    <p>CPF/Nº REGISTRO: </p>    </td>    <td>    <p>Nº PROCESSO: </p>    </td>   </tr>   <tr>    <td>    <p>CARINE MARIA MENDES </p>    </td>    <td>    <p>816.544.486-72 </p>    </td>    <td>    <p>10680.720.431/2014-41 </p>    </td>   </tr>   <tr>    <td>    <p>DEIZIANE GOMES LEITE </p>    </td>    <td>    <p>115.767.516-60 </p>    </td>    <td>    <p>13609.720.193/2014-25 </p>    </td>   </tr>   <tr>    <td>    <p>DIEGO GEOVANE INÁCIO PIMENTA    </p>    </td>    <td>    <p>092.367.346-69 </p>    </td>    <td>    <p>10680.720.433/2014-31 </p>    </td>   </tr>   <tr>    <td>    <p>PAULO RODRIGO GOULART    NASCIMENTO </p>    </td>    <td>    <p>032.648.016-12 </p>    </td>    <td>    <p>10680.720.379/2014-23 </p>    </td>   </tr>   <tr>    <td>    <p>VALERI DORNAS </p>    </td>    <td>    <p>706.578.906-34 </p>    </td>    <td>    <p>10680.720.468/2014-70 </p>    </td>   </tr>  </table>
+| NOME: | CPF/Nº REGISTRO: | Nº PROCESSO: |
+| --- | --- | --- |
+| CARINE MARIA MENDES | 816.544.486-72 | 10680.720.431/2014-41 |
+| DEIZIANE GOMES LEITE | 115.767.516-60 | 13609.720.193/2014-25 |
+| DIEGO GEOVANE INÁCIO PIMENTA | 092.367.346-69 | 10680.720.433/2014-31 |
+| PAULO RODRIGO GOULART NASCIMENTO | 032.648.016-12 | 10680.720.379/2014-23 |
+| VALERI DORNAS | 706.578.906-34 | 10680.720.468/2014-70 |
 
 **Art. 2º** Os interessados relacionados no art. 1º deverão se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudantes de Despachante Aduaneiro, por meio do Sistema CADADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º e 2º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

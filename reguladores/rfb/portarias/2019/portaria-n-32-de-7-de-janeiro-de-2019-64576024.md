@@ -23,7 +23,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista na Lei no 9.964, de 10 de abril de 2000, em seu artigo 3º, incisos III e VI, e artigo 5º, incisos I, II, III, V, VIII e XI, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme proposta exarada no processo administrativo a seguir indicado.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>DT. EFEITO</p></td></tr><tr><td><p>71.824.445/0001-34</p></td><td><p>MALHARIA M10 LTDA</p></td><td><p>16191.011.641/2018-67</p></td><td><p>01/03/2019</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 71.824.445/0001-34 | MALHARIA M10 LTDA | 16191.011.641/2018-67 | 01/03/2019 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

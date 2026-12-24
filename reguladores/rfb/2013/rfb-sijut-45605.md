@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45605/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45605/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45605"
-sha256_texto: "5342265fd8f2cfdba0ad08068b8b42d25c4979e01dbd5be702c8f8ff722c2519"
+sha256_texto: "bcf9982a989ada8d83c6d66d1a539cba1f4f1a9bba6770ca64dcbdfaf3a1e0e6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 45, de 29 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Nulidade do estabelecimento abaixo, em razão de vício verificado na sua constituição:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>13.548.448/0001-96 </p>    </td>    <td>    <p>Lusinaldo Barbosa de Jesus 91427177520 </p>    </td>    <td>    <p>10580.725621/2013-01 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 13.548.448/0001-96 | Lusinaldo Barbosa de Jesus 91427177520 | 10580.725621/2013-01 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

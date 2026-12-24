@@ -35,4 +35,16 @@ C O N V Ê N I O
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO DO PRODUTO</p> </td> <td> <p>NCM/SH</p> </td> </tr><tr><td colspan="3"> <p>I - Inseticidas</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Inseticida Demand</p> </td> <td> <p>3808.9199</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Inseticida Delthagard</p> </td> <td> <p>3808.9199</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Inseticida Fendona</p> </td> <td> <p>3808.919</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Biolarvicida Biológico Bactivec</p> </td> <td> <p>3808.5010</p> </td> </tr><tr><td colspan="3"> <p>II - Pulverizadores</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Pulverizador Manual</p> </td> <td> <p>8424. 8111</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Pulverizador Motor Mochila (Atomizador / Nebulizador Portátil)</p> </td> <td> <p>8424. 8119</p> </td> </tr><tr><td colspan="3"> <p>III - Outros</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Rolo de Tela com Inseticida (Mosquiteiro)</p> </td> <td> <p>6303.1990</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>DESCRIÇÃO DO PRODUTO</td><td>NCM/SH</td></tr>
+<tr><td colspan="3">I - Inseticidas</td></tr>
+<tr><td>1</td><td>Inseticida Demand</td><td>3808.9199</td></tr>
+<tr><td>2</td><td>Inseticida Delthagard</td><td>3808.9199</td></tr>
+<tr><td>3</td><td>Inseticida Fendona</td><td>3808.919</td></tr>
+<tr><td>4</td><td>Biolarvicida Biológico Bactivec</td><td>3808.5010</td></tr>
+<tr><td colspan="3">II - Pulverizadores</td></tr>
+<tr><td>1</td><td>Pulverizador Manual</td><td>8424. 8111</td></tr>
+<tr><td>2</td><td>Pulverizador Motor Mochila (Atomizador / Nebulizador Portátil)</td><td>8424. 8119</td></tr>
+<tr><td colspan="3">III - Outros</td></tr>
+<tr><td>1</td><td>Rolo de Tela com Inseticida (Mosquiteiro)</td><td>6303.1990</td></tr>
+</table>

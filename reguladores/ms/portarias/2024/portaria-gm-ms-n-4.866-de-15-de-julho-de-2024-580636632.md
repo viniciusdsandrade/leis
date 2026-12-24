@@ -43,12 +43,26 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I — RELAÇÃO DOS MUNICÍPIOS BLOQUEADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código Município (IBGE)</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>220117</p></td>      <td rowspan="1" colspan="1"><p>Barra D'Alcântara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>311720</p></td>      <td rowspan="1" colspan="1"><p>Conceição das Pedras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>352200</p></td>      <td rowspan="1" colspan="1"><p>Itaju</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410270</p></td>      <td rowspan="1" colspan="1"><p>Barra do Jacaré</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431843</p></td>      <td rowspan="1" colspan="1"><p>São João do Polesine</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431700</p></td>      <td rowspan="1" colspan="1"><p>Santana da Boa Vista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>RS</em></p></td>      <td rowspan="1" colspan="1"><p><em>432235</em></p></td>      <td rowspan="1" colspan="1"><p><em>União da Serra</em></p></td>     </tr>    </tbody>   </table>
+| UF | Código Município (IBGE) | Município |
+| --- | --- | --- |
+| PI | 220117 | Barra D'Alcântara |
+| MG | 311720 | Conceição das Pedras |
+| SP | 352200 | Itaju |
+| PR | 410270 | Barra do Jacaré |
+| RS | 431843 | São João do Polesine |
+| RS | 431700 | Santana da Boa Vista |
+| *RS* | *432235* | *União da Serra* |
 
 Fonte: NDIS/DRAC/SAES/MS, 26/06/2024
 
 ## ANEXO II — RELAÇÃO DOS MUNICÍPIOS DESBLOQUEADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código Município (IBGE)</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>220660</p></td>      <td rowspan="1" colspan="1"><p>Monte Alegre do Piauí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>316410</p></td>      <td rowspan="1" colspan="1"><p>São Pedro do Suacui</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>311850</p></td>      <td rowspan="1" colspan="1"><p>Consolação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>354460</p></td>      <td rowspan="1" colspan="1"><p>Sabino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430810</p></td>      <td rowspan="1" colspan="1"><p>Feliz</p></td>     </tr>    </tbody>   </table>
+| UF | Código Município (IBGE) | Município |
+| --- | --- | --- |
+| PI | 220660 | Monte Alegre do Piauí |
+| MG | 316410 | São Pedro do Suacui |
+| MG | 311850 | Consolação |
+| SP | 354460 | Sabino |
+| RS | 430810 | Feliz |
 
 Fonte: NDIS/DRAC/SAES/MS, 26/06/2024

@@ -49,10 +49,14 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>Valor anual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>520870</p></td>      <td rowspan="1" colspan="1"><p>GOIANIA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>2517957</p></td>      <td rowspan="1" colspan="1"><p>CASA DE EURIPEDES</p></td>      <td rowspan="1" colspan="1"><p>R$ 136.287,48</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | CNES | ESTABELECIMENTO | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- |
+| GO | 520870 | GOIANIA | MUNICIPAL | 2517957 | CASA DE EURIPEDES | R$ 136.287,48 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PERÍODO PARA DEVOLUÇÃO DE RECURSOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR MENSAL</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL A SER DEVOLVIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>520870</p></td>      <td rowspan="1" colspan="1"><p>GOIANIA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>DE JULHO DE 2017 ATÉ AGOSTO DE 2024</p></td>      <td rowspan="1" colspan="1"><p>R$ 11.357,29</p></td>      <td rowspan="1" colspan="1"><p>R$ 136.287,48</p></td>      <td rowspan="1" colspan="1"><p>R$ 976.726,94</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | PERÍODO PARA DEVOLUÇÃO DE RECURSOS | VALOR MENSAL | VALOR ANUAL | VALOR TOTAL A SER DEVOLVIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | 520870 | GOIANIA | MUNICIPAL | DE JULHO DE 2017 ATÉ AGOSTO DE 2024 | R$ 11.357,29 | R$ 136.287,48 | R$ 976.726,94 |
 
 Republicada por ter saído no Diário Oficial da União nº 144, de 29 de julho de 2024, Seção 1, páginas 118, com incorreções no original.

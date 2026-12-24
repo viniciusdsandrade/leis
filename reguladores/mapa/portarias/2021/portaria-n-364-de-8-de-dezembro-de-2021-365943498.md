@@ -23,7 +23,14 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 AVES E OVOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1209 - SP</p></td>      <td rowspan="1" colspan="1"><p>Bruna Nestlehner de Lima</p></td>      <td rowspan="1" colspan="1"><p>53.336</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1210 - SP</p></td>      <td rowspan="1" colspan="1"><p>Elisar Camilotti</p></td>      <td rowspan="1" colspan="1"><p>51.808</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1211 - SP</p></td>      <td rowspan="1" colspan="1"><p>Iasmin Papille dos Santos</p></td>      <td rowspan="1" colspan="1"><p>53.549</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1212 - SP</p></td>      <td rowspan="1" colspan="1"><p>Marina Rodrigues Rostirolla</p></td>      <td rowspan="1" colspan="1"><p>48.872</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1213 - SP</p></td>      <td rowspan="1" colspan="1"><p>Rafaela Altarugio</p></td>      <td rowspan="1" colspan="1"><p>34.079</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1214 - SP</p></td>      <td rowspan="1" colspan="1"><p>Taís Teles Gomes</p></td>      <td rowspan="1" colspan="1"><p>41.842</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1209 - SP | Bruna Nestlehner de Lima | 53.336 |
+| 1210 - SP | Elisar Camilotti | 51.808 |
+| 1211 - SP | Iasmin Papille dos Santos | 53.549 |
+| 1212 - SP | Marina Rodrigues Rostirolla | 48.872 |
+| 1213 - SP | Rafaela Altarugio | 34.079 |
+| 1214 - SP | Taís Teles Gomes | 41.842 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2022 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

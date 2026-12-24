@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa Philozon Indústria e Comércio de Geradores de Ozônio Eireli., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 07.138.875/0001-01, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Aparelho eletromédico de terapia por ozônio, baseado em técnica digital.</p></td><td><p>Medplus; Medplus Combo; Medplus MX; Medplus MX Combo; Medplus MX Maleta; Medplus MX Maleta Combo; Medplus V; Medplus V Combo; Medplus T; Medplus T Combo.</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Aparelho eletromédico de terapia por ozônio, baseado em técnica digital. | Medplus; Medplus Combo; Medplus MX; Medplus MX Combo; Medplus MX Maleta; Medplus MX Maleta Combo; Medplus V; Medplus V Combo; Medplus T; Medplus T Combo. |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

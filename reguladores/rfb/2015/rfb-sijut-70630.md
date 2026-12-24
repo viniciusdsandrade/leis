@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70630/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70630/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70630"
-sha256_texto: "a21ddd89aca26f9399c80f33a77e7bcb4b40a60db6a07d5943464d982e9c5b90"
+sha256_texto: "01922968d04e9bbb97cfe615f32d843710856a45d0582821c492e46efb923e48"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 77, de 22 de dezembro de 2015
@@ -27,7 +27,9 @@ Art. 1~~º~~ INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>RAZÃO  				SOCIAL</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>01.383.525/0001-16</p>  			</td>  			<td>  				<p>LIDER  				RECURSOS HUMANOS LTDA - EPP</p>  			</td>  			<td>  				<p>10580.730011/2015-82</p>  			</td>  		</tr>  	</table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 01.383.525/0001-16 | LIDER RECURSOS HUMANOS LTDA - EPP | 10580.730011/2015-82 |
 
 Art. 2~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

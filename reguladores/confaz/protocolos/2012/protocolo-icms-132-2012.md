@@ -29,7 +29,9 @@ P R O T O C O L O
 
 **Cláusula Primeira** O item 4, do Anexo Único, do Protocolo ICMS 197/09 , de 11 de dezembro de 2009, passa a vigorar com a seguinte redação:
 
-<table><tr><td>      <p>               ITEM                      </p><p></p>                  </td>     <td>      <p>               NCM/SH                      </p><p></p>                  </td>     <td>      <p>               DESCRIÇÃO                      </p><p></p>                  </td>    </tr><tr><td>      <p>               4                      </p><p></p>                  </td>     <td>      <p>               3401.20.90                                  3402.20.00                      </p><p></p>                  </td>     <td>      <p>               sabões    ou detergentes                      <strong>         líquidos,        </strong>                      em pó, flocos, palhetas, grânulos ou outras formas semelhantes                      </p><p></p>                  </td>    </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 4 | 3401.20.90 3402.20.00 | sabões ou detergentes **líquidos,** em pó, flocos, palhetas, grânulos ou outras formas semelhantes |
 
 **Cláusula Segunda** Este protocolo entre em vigor a partir da data de sua publicação no Diário Oficial da União.
 

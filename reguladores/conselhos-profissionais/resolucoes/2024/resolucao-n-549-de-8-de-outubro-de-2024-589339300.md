@@ -35,11 +35,20 @@ CONSIDERANDO a deliberação em reunião do Plenário realizada em 04 de Outubro
 
 **Art. 2º** - As Receitas foram previstas de acordo com o seguinte desdobramento sintético:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RECEITA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 64.880.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.02</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PERCENTUAL DA RECEITA LEGAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 44.100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.04</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>EXPLORAÇÃO DE SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.680.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.05</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FINANCEIRAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.07</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>OUTRAS RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>R$ 100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL DA RECEITA</p></td>      <td rowspan="1" colspan="1"><p>R$ 64.880.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.1.1.01 | RECEITA CORRENTE | R$ 64.880.000,00 |
+| --- | --- | --- |
+| 6.2.1.1.01.02 | PERCENTUAL DA RECEITA LEGAL | R$ 44.100.000,00 |
+| 6.2.1.1.01.04 | EXPLORAÇÃO DE SERVIÇOS | R$ 5.680.000,00 |
+| 6.2.1.1.01.05 | FINANCEIRAS | R$ 15.000.000,00 |
+| 6.2.1.1.01.07 | OUTRAS RECEITAS CORRENTES | R$ 100.000,00 |
+|  | TOTAL DA RECEITA | R$ 64.880.000,00 |
 
 **Art. 3º** - As Despesas foram fixadas de acordo com o seguinte desdobramento sintético:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 56.940.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>DESPESA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.940.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL DA DESPESA</p></td>      <td rowspan="1" colspan="1"><p>R$ 64.880.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.01.01 | DESPESA CORRENTE | R$ 56.940.000,00 |
+| --- | --- | --- |
+| 6.2.2.1.01.02 | DESPESA DE CAPITAL | R$ 7.940.000,00 |
+|  | TOTAL DA DESPESA | R$ 64.880.000,00 |
 
 **Art. 4º** - Para a abertura de créditos adicionais, conforme estabelecido no Título V da Lei Federal 4.230/1964, será exigida, obrigatoriamente, a indicação das fontes de recursos.
 

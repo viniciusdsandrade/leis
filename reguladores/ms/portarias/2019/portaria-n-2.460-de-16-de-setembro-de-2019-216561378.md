@@ -27,9 +27,24 @@ Considerando Parecer Técnico nº 589/2019-CGURG/DAHU/SAES, constante do Process
 
 **Art. 1º** Fica alterada a gestão do recebimento de custeio do estabelecimento Hospital Memorial Jaboatão do Município de Jaboatão dos Guararapes - PE, constante no anexo da Portaria nº 3.301/GM/MS, de 10 de outubro de 2018, publicado no Diário Oficial da União nº 198, de 15 de outubro de 2018, seção 1, páginas 44 e 45, que passa a vigorar da seguinte forma:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>Leitos de enfermaria clínica de retaguarda</p></td><td><p>Valor anual</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Novos</p></td><td><p>Qualificados</p></td><td><p>Valor Novos</p></td><td><p>Valor Qualificados</p></td><td><p>Valor total</p></td></tr><tr><td><p>Retirar os leitos desta Unidade:</p></td></tr><tr><td><p>PE</p></td><td><p>260345</p></td><td><p>Camaragibe</p></td><td><p>6723950</p></td><td><p>Hospital Geral de Camaragibe Aristeu Chaves</p></td><td><p>Municipal</p></td><td><p>18</p></td><td><p>9</p></td><td><p>1.675.350,00</p></td><td><p>558.450,00</p></td><td><p>2.233.800,00</p></td></tr><tr><td><p>Repassar para essa Unidade:</p></td></tr><tr><td><p>PE</p></td><td><p>260960</p></td><td><p>Olinda</p></td><td><p>2344882</p></td><td><p>Hospital Tricentenário</p></td><td><p>Municipal</p></td><td><p>10</p></td><td><p>9</p></td><td><p>930.750,00</p></td><td><p>558.450,00</p></td><td><p>1.489.200,00</p></td></tr><tr><td><p>PE</p></td><td><p>260790</p></td><td><p>Jaboatão dos Guararapes</p></td><td><p>5356067</p></td><td><p>Hospital Memorial Jaboatão</p></td><td><p>Municipal</p></td><td><p>8</p></td><td><p>0</p></td><td><p>744.600,00</p></td><td><p>-</p></td><td><p>744.600,00</p></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | Leitos de enfermaria clínica de retaguarda | Valor anual |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Novos | Qualificados | Valor Novos | Valor Qualificados | Valor total |
+| Retirar os leitos desta Unidade: |  |  |  |  |  |  |  |  |  |  |
+| PE | 260345 | Camaragibe | 6723950 | Hospital Geral de Camaragibe Aristeu Chaves | Municipal | 18 | 9 | 1.675.350,00 | 558.450,00 | 2.233.800,00 |
+| Repassar para essa Unidade: |  |  |  |  |  |  |  |  |  |  |
+| PE | 260960 | Olinda | 2344882 | Hospital Tricentenário | Municipal | 10 | 9 | 930.750,00 | 558.450,00 | 1.489.200,00 |
+| PE | 260790 | Jaboatão dos Guararapes | 5356067 | Hospital Memorial Jaboatão | Municipal | 8 | 0 | 744.600,00 | - | 744.600,00 |
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>Leitos de enfermaria clínica de retaguarda</p></td><td><p>Valor anual</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Novos</p></td><td><p>Qualificados</p></td><td><p>Valor Novos</p></td><td><p>Valor Qualificados</p></td><td><p>Valor total</p></td></tr><tr><td><p>Retirar os leitos desta Unidade:</p></td></tr><tr><td><p>PE</p></td><td><p>261160</p></td><td><p>Recife</p></td><td><p>6633064</p></td><td><p>HAL S/A</p></td><td><p>Estadual</p></td><td><p>27</p></td><td><p>0</p></td><td><p>2.513.025,00</p></td><td><p>-</p></td><td><p>2.513.025,00</p></td></tr><tr><td><p>Repassar para essa Unidade:</p></td></tr><tr><td><p>PE</p></td><td><p>260790</p></td><td><p>Jaboatão dos Guararapes</p></td><td><p>5356067</p></td><td><p>Hospital Memorial Jaboatão</p></td><td><p>Municipal</p></td><td><p>12</p></td><td><p>0</p></td><td><p>1.116.900,00</p></td><td><p>-</p></td><td><p>1.116.900,00</p></td></tr><tr><td><p>PE</p></td><td><p>260940</p></td><td><p>Moreno</p></td><td><p>2343738</p></td><td><p>Hospital e Maternidade Armindo Moura</p></td><td><p>Estadual</p></td><td><p>5</p></td><td><p>0</p></td><td><p>465.375,00</p></td><td><p>-</p></td><td><p>465.375,00</p></td></tr><tr><td><p>PE</p></td><td><p>261160</p></td><td><p>Recife</p></td><td><p>2777460</p></td><td><p>Hospital Santo Amaro</p></td><td><p>Estadual</p></td><td><p>10</p></td><td><p>0</p></td><td><p>930.750,00</p></td><td><p>-</p></td><td><p>930.750,00</p></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | Leitos de enfermaria clínica de retaguarda | Valor anual |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Novos | Qualificados | Valor Novos | Valor Qualificados | Valor total |
+| Retirar os leitos desta Unidade: |  |  |  |  |  |  |  |  |  |  |
+| PE | 261160 | Recife | 6633064 | HAL S/A | Estadual | 27 | 0 | 2.513.025,00 | - | 2.513.025,00 |
+| Repassar para essa Unidade: |  |  |  |  |  |  |  |  |  |  |
+| PE | 260790 | Jaboatão dos Guararapes | 5356067 | Hospital Memorial Jaboatão | Municipal | 12 | 0 | 1.116.900,00 | - | 1.116.900,00 |
+| PE | 260940 | Moreno | 2343738 | Hospital e Maternidade Armindo Moura | Estadual | 5 | 0 | 465.375,00 | - | 465.375,00 |
+| PE | 261160 | Recife | 2777460 | Hospital Santo Amaro | Estadual | 10 | 0 | 930.750,00 | - | 930.750,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

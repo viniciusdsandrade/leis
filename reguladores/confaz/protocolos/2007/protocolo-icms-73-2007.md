@@ -69,7 +69,17 @@ O representante da unidade federada denunciante, se membro efetivo da Comissão 
 
 COMPOSIÇÃO DA COMISSÃO PROCESSANTE
 
-<table><tr><td>     <p>             FUNÇÃO           </p>    </td>            <td>     <p>             UF           </p>    </td>            <td>     <p>             NOME           </p>    </td>           </tr><tr><td>     <p>             EFETIVO 1           </p>    </td>            <td>     <p>             DF           </p>    </td>            <td>     <p>             Wanduil    Antônio da Silva           </p>    </td>           </tr><tr><td>     <p>             EFETIVO 2           </p>    </td>            <td>     <p>             ES           </p>    </td>            <td>     <p>             Mauro Deserto    Braga           </p>    </td>           </tr><tr><td>     <p>             EFETIVO 3           </p>    </td>            <td>     <p>             RN           </p>    </td>            <td>     <p>             Inácio José    Oliveira Sousa           </p>    </td>           </tr><tr><td>     <p>             SUPLENTE 1           </p>    </td>            <td>     <p>             SE           </p>    </td>            <td>     <p>             José Ricardo    Poderoso           </p>    </td>           </tr><tr><td>     <p>             SUPLENTE 2           </p>    </td>            <td>     <p>             PB           </p>    </td>            <td>     <p>             Nirla Maria    Carvalho Araújo           </p>    </td>           </tr><tr><td>     <p>             SUPLENTE 3           </p>    </td>            <td>     <p>             GO           </p>    </td>            <td>     <p>             Christiane    Milhomem Brandão Vieira           </p>    </td>           </tr><tr><td>     <p>             SUPLENTE 4           </p>    </td>            <td>     <p>             SC           </p>    </td>            <td>     <p>             Sérgio Dias    Pinetti           </p>    </td>           </tr><tr><td>     <p>             SUPLENTE 5           </p>    </td>            <td>     <p>             RS           </p>    </td>            <td>     <p>             Luiz Fernando    Rodrigues Portinho           </p>    </td>           </tr><tr><td>     <p>             SUPLENTE 6           </p>    </td>            <td>     <p>             SP           </p>    </td>            <td>     <p>             Nelson    Hernandes Júnior           </p>    </td>           </tr></table>
+| FUNÇÃO | UF | NOME |
+| --- | --- | --- |
+| EFETIVO 1 | DF | Wanduil Antônio da Silva |
+| EFETIVO 2 | ES | Mauro Deserto Braga |
+| EFETIVO 3 | RN | Inácio José Oliveira Sousa |
+| SUPLENTE 1 | SE | José Ricardo Poderoso |
+| SUPLENTE 2 | PB | Nirla Maria Carvalho Araújo |
+| SUPLENTE 3 | GO | Christiane Milhomem Brandão Vieira |
+| SUPLENTE 4 | SC | Sérgio Dias Pinetti |
+| SUPLENTE 5 | RS | Luiz Fernando Rodrigues Portinho |
+| SUPLENTE 6 | SP | Nelson Hernandes Júnior |
 
 COORDENADORES GERAL E ADJUNTO
 

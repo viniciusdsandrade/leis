@@ -23,9 +23,32 @@ O MINISTRO DE ESTADO DA EDUCAÇÃO, no uso da atribuição que lhe confere o art
 
 **Art. 1º** O Anexo II da Portaria MEC nº 84, de 7 de fevereiro de 2024, passa a vigorar na forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>INCENTIVO MATRÍCULA - ANO REFERÊNCIA 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Valor do incentivo: R$ 200,00 em parcela única</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisito para o incentivo.</p></td>      <td rowspan="1" colspan="1"><p>Efetivação da matrícula no início do ano letivo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data-limite para a transmissão da informação, pelos sistemas de ensino e instituições federais que ofertam o ensino médio</p></td>      <td rowspan="1" colspan="1"><p>12/03/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de Pagamento do incentivo, considerando as informações consolidadas até 08/03/2024</p></td>      <td rowspan="1" colspan="1"><p>26/03/2024 a 03/04/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período para eventuais correções e atualizações, por parte dos sistemas de ensino e instituições federais que ofertam o ensino médio</p></td>      <td rowspan="1" colspan="1"><p>até 14/06/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de pagamento do incentivo, considerando eventual correção e atualização das informações consolidadas até 14/06/2024</p></td>      <td rowspan="1" colspan="1"><p>até 01/07/2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">INCENTIVO MATRÍCULA - ANO REFERÊNCIA 2024</td></tr>
+<tr><td colspan="2">Valor do incentivo: R$ 200,00 em parcela única</td></tr>
+<tr><td>Requisito para o incentivo.</td><td>Efetivação da matrícula no início do ano letivo</td></tr>
+<tr><td>Data-limite para a transmissão da informação, pelos sistemas de ensino e instituições federais que ofertam o ensino médio</td><td>12/03/2024</td></tr>
+<tr><td>Período de Pagamento do incentivo, considerando as informações consolidadas até 08/03/2024</td><td>26/03/2024 a 03/04/2024</td></tr>
+<tr><td>Período para eventuais correções e atualizações, por parte dos sistemas de ensino e instituições federais que ofertam o ensino médio</td><td>até 14/06/2024</td></tr>
+<tr><td>Período de pagamento do incentivo, considerando eventual correção e atualização das informações consolidadas até 14/06/2024</td><td>até 01/07/2024</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>INCENTIVO FREQUÊNCIA - ANO REFERÊNCIA 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Valor do incentivo: R$ 1.600,00 em 8 parcelas periódicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Requisito para o incentivo</p></td>      <td rowspan="1" colspan="2"><p>Frequência mínima mensal de 80% das horas letivas ou média de frequência de 80% das horas letivas no ano, até o momento da coleta da informação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parcela</p></td>      <td rowspan="1" colspan="1"><p>Data-Limite para a transmissão das informações no Sistema Gestão Presente</p></td>      <td rowspan="1" colspan="1"><p>Período de Pagamento</p></td>      <td rowspan="1" colspan="1"><p>Período para eventuais correções ou atualização das informações transmitidas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>12/04/2024</p></td>      <td rowspan="1" colspan="1"><p>25/04/2024 a 03/05/2024</p></td>      <td rowspan="1" colspan="1"><p>até 12/07/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>10/05/2024</p></td>      <td rowspan="1" colspan="1"><p>27/05/2024 a 04/06/2024</p></td>      <td rowspan="1" colspan="1"><p>até 09/08/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>14/06/2024</p></td>      <td rowspan="1" colspan="1"><p>24/06/2024 a 01/07/2024</p></td>      <td rowspan="1" colspan="1"><p>até 11/10/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>09/08/2024</p></td>      <td rowspan="1" colspan="1"><p>26/08/2024 a 02/09/2024</p></td>      <td rowspan="1" colspan="1"><p>até 08/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>13/09/2024</p></td>      <td rowspan="1" colspan="1"><p>25/09/2024 a 02/10/2024</p></td>      <td rowspan="1" colspan="1"><p>até 13/12/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>11/10/2024</p></td>      <td rowspan="1" colspan="1"><p>28/10/2024 a 04/11/2024</p></td>      <td rowspan="1" colspan="1"><p>até 10/01/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>08/11/2024</p></td>      <td rowspan="1" colspan="1"><p>25/11/2024 a 02/12/2024</p></td>      <td rowspan="1" colspan="1"><p>até 14/02/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>13/12/2024</p></td>      <td rowspan="1" colspan="1"><p>20/12/2024 a 30/12/2024</p></td>      <td rowspan="1" colspan="1"><p>até 14/03/2025</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">INCENTIVO FREQUÊNCIA - ANO REFERÊNCIA 2024</td></tr>
+<tr><td colspan="4">Valor do incentivo: R$ 1.600,00 em 8 parcelas periódicas</td></tr>
+<tr><td colspan="2">Requisito para o incentivo</td><td colspan="2">Frequência mínima mensal de 80% das horas letivas ou média de frequência de 80% das horas letivas no ano, até o momento da coleta da informação</td></tr>
+<tr><td>Parcela</td><td>Data-Limite para a transmissão das informações no Sistema Gestão Presente</td><td>Período de Pagamento</td><td>Período para eventuais correções ou atualização das informações transmitidas</td></tr>
+<tr><td>1</td><td>12/04/2024</td><td>25/04/2024 a 03/05/2024</td><td>até 12/07/2024</td></tr>
+<tr><td>2</td><td>10/05/2024</td><td>27/05/2024 a 04/06/2024</td><td>até 09/08/2024</td></tr>
+<tr><td>3</td><td>14/06/2024</td><td>24/06/2024 a 01/07/2024</td><td>até 11/10/2024</td></tr>
+<tr><td>4</td><td>09/08/2024</td><td>26/08/2024 a 02/09/2024</td><td>até 08/11/2024</td></tr>
+<tr><td>5</td><td>13/09/2024</td><td>25/09/2024 a 02/10/2024</td><td>até 13/12/2024</td></tr>
+<tr><td>6</td><td>11/10/2024</td><td>28/10/2024 a 04/11/2024</td><td>até 10/01/2025</td></tr>
+<tr><td>7</td><td>08/11/2024</td><td>25/11/2024 a 02/12/2024</td><td>até 14/02/2025</td></tr>
+<tr><td>8</td><td>13/12/2024</td><td>20/12/2024 a 30/12/2024</td><td>até 14/03/2025</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

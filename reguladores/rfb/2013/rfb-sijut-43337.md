@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43337/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43337/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43337"
-sha256_texto: "9b37651804b679093a3fe615a7921086aea8410a0ebd688e91e44721e482e2ab"
+sha256_texto: "05728b0a9ea22ef40f26ce0c00da43de683bff0a58c7d9ae2c0a60818d93e577"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 90, de 19 de junho de 2013
@@ -31,7 +31,19 @@ Nº Inscrição no CNPJ: 02.998.611/0001-04
 
 Projetos, Nº matrícula Cadastro Específico do INSS (CEI), Prazo estimado da obra:
 
-<table>   <tr>    <td>    <p>PROJETOS - SUBESTAÇÃO </p>    </td>    <td>    <p>CEI </p>    </td>    <td>    <p>PREVISÃO INÍCIO </p>    </td>    <td>    <p>PREVISÃO TÉRMINO </p>    </td>   </tr>   <tr>    <td>    <p>26310-TAUBATÉ </p>    </td>    <td>    <p>512203300374 </p>    </td>    <td>    <p>01/05/2014 </p>    </td>    <td>    <p>20/07/2014 </p>    </td>   </tr>   <tr>    <td>    <p>26390-LT 138 kv MOGI MIRIM II - BRAGANÇA PAULISTA </p>    </td>    <td>    <p>512203615777 </p>    </td>    <td>    <p>29/04/2014 </p>    </td>    <td>    <p>14/12/2014 </p>    </td>   </tr>   <tr>    <td>    <p>29060-FLÓRIDA PAULISTA </p>    </td>    <td>    <p>512203345576 </p>    </td>    <td>    <p>01/10/2013 </p>    </td>    <td>    <p>19/11/2013 </p>    </td>   </tr>   <tr>    <td>    <p>29570-MOGI GUAÇU I </p>    </td>    <td>    <p>512203346275 </p>    </td>    <td>    <p>01/07/2014 </p>    </td>    <td>    <p>19/10/2014 </p>    </td>   </tr>   <tr>    <td>    <p>29610-VALPARAÍSO </p>    </td>    <td>    <p>512203347170 </p>    </td>    <td>    <p>30/08/2013 </p>    </td>    <td>    <p>17/11/2013 </p>    </td>   </tr>   <tr>    <td>    <p>29690-FLÓRIDA PAULISTA </p>    </td>    <td>    <p>512203352077 </p>    </td>    <td>    <p>01/04/2014 </p>    </td>    <td>    <p>30/07/2014 </p>    </td>   </tr>   <tr>    <td>    <p>29750-LT 138 kV MOGI GUAÇU I - MOGI MIRIM II </p>    </td>    <td>    <p>512203618572 </p>    </td>    <td>    <p>01/04/2014 </p>    </td>    <td>    <p>19/10/2014 </p>    </td>   </tr>   <tr>    <td>    <p>29760-LT 138 kV VALPO - FLÓRIDA PAULISTA </p>    </td>    <td>    <p>512203620377 </p>    </td>    <td>    <p>01/05/2014 </p>    </td>    <td>    <p>01/12/2014 </p>    </td>   </tr>   <tr>    <td>    <p>29950-SÃO SEBASTIÃO </p>    </td>    <td>    <p>512203353473 </p>    </td>    <td>    <p>01/06/2014 </p>    </td>    <td>    <p>19/11/2014 </p>    </td>   </tr>   <tr>    <td>    <p>29970-SANTA BÁRBARA D'OESTE </p>    </td>    <td>    <p>512203354071 </p>    </td>    <td>    <p>22/03/2014 </p>    </td>    <td>    <p>19/07/2014 </p>    </td>   </tr>   <tr>    <td>    <p>29980-MOGI MIRIM II </p>    </td>    <td>    <p>512203356177 </p>    </td>    <td>    <p>01/10/2014 </p>    </td>    <td>    <p>19/10/2014 </p>    </td>   </tr>  </table>
+| PROJETOS - SUBESTAÇÃO | CEI | PREVISÃO INÍCIO | PREVISÃO TÉRMINO |
+| --- | --- | --- | --- |
+| 26310-TAUBATÉ | 512203300374 | 01/05/2014 | 20/07/2014 |
+| 26390-LT 138 kv MOGI MIRIM II - BRAGANÇA PAULISTA | 512203615777 | 29/04/2014 | 14/12/2014 |
+| 29060-FLÓRIDA PAULISTA | 512203345576 | 01/10/2013 | 19/11/2013 |
+| 29570-MOGI GUAÇU I | 512203346275 | 01/07/2014 | 19/10/2014 |
+| 29610-VALPARAÍSO | 512203347170 | 30/08/2013 | 17/11/2013 |
+| 29690-FLÓRIDA PAULISTA | 512203352077 | 01/04/2014 | 30/07/2014 |
+| 29750-LT 138 kV MOGI GUAÇU I - MOGI MIRIM II | 512203618572 | 01/04/2014 | 19/10/2014 |
+| 29760-LT 138 kV VALPO - FLÓRIDA PAULISTA | 512203620377 | 01/05/2014 | 01/12/2014 |
+| 29950-SÃO SEBASTIÃO | 512203353473 | 01/06/2014 | 19/11/2014 |
+| 29970-SANTA BÁRBARA D'OESTE | 512203354071 | 22/03/2014 | 19/07/2014 |
+| 29980-MOGI MIRIM II | 512203356177 | 01/10/2014 | 19/10/2014 |
 
 Nº Portaria de Aprovação do projeto: Portaria MME nº 8, de 16 de janeiro de 2013
 

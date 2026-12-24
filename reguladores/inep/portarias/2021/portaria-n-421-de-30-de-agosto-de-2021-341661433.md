@@ -29,4 +29,42 @@ DANILO DUPAS RIBEIRO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 147, de 4 de setembro de 2008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 69, de 4 de maio de 2005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 89, de 25 de maio de 2005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 47, de 3 de maio de 2007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 87, de 7 de maio de 2009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 149, de 16 de junho de 2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 403, de 31 de outubro de 2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 410, de 3 de novembro de 2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 152, de 31 de maio de 2012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 304, de 21 de junho de 2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 414, de 29 de julho de 2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 456, de 31 de julho de 2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 174, de 13 de maio de 2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 410, de 22 de julho de 2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 447, de 24 de maio de 2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 271, de 22 de março de 2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria n° 253, de 20 de julho de 2008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 252, de 20 de julho de 2012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria nº 253, de 20 de julho de 2012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria n° 438, de 9 de setembro de 2014</p></td>     </tr>    </tbody>   </table>
+Portaria nº 147, de 4 de setembro de 2008
+
+Portaria nº 69, de 4 de maio de 2005
+
+Portaria nº 89, de 25 de maio de 2005
+
+Portaria nº 47, de 3 de maio de 2007
+
+Portaria nº 87, de 7 de maio de 2009
+
+Portaria nº 149, de 16 de junho de 2011
+
+Portaria nº 403, de 31 de outubro de 2011
+
+Portaria nº 410, de 3 de novembro de 2011
+
+Portaria nº 152, de 31 de maio de 2012
+
+Portaria nº 304, de 21 de junho de 2013
+
+Portaria nº 414, de 29 de julho de 2013
+
+Portaria nº 456, de 31 de julho de 2013
+
+Portaria nº 174, de 13 de maio de 2015
+
+Portaria nº 410, de 22 de julho de 2016
+
+Portaria nº 447, de 24 de maio de 2017
+
+Portaria nº 271, de 22 de março de 2019
+
+Portaria n° 253, de 20 de julho de 2008
+
+Portaria nº 252, de 20 de julho de 2012
+
+Portaria nº 253, de 20 de julho de 2012
+
+Portaria n° 438, de 9 de setembro de 2014

@@ -41,4 +41,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO EM CUSTEIO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA QUALIFICAÇÃO EM CUSTEIO ANUAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL DO REPASSE A SER SUSPENSO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>351970</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>IBIÚNA</p></td>      <td rowspan="1" colspan="1"><p>6982921</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 2.526/GM/MS, de 8 de novembro de 2012</p></td>      <td rowspan="1" colspan="1"><p>157.500,00</p></td>      <td rowspan="1" colspan="1"><p>157.500,00</p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | PORTARIA DE HABILITAÇÃO EM CUSTEIO | VALOR DA QUALIFICAÇÃO EM CUSTEIO ANUAL (R$) | VALOR ANUAL DO REPASSE A SER SUSPENSO (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 351970 | SP | IBIÚNA | 6982921 | MUNICIPAL | USB | Portaria nº 2.526/GM/MS, de 8 de novembro de 2012 | 157.500,00 | 157.500,00 |

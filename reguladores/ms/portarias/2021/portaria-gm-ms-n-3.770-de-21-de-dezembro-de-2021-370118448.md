@@ -45,4 +45,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNCDO PORTE II</p><p>RECURSOS INCORPORADOS POR MEIO DA PORTARIA Nº 225/GM/MS/2014</p></td>      <td rowspan="1" colspan="1"><p>ACRÉSCIMO ANUAL</p><p>ALTERAÇÃO DE PORTE II PARA PORTE I</p><p>(RECURSOS NOVOS)</p></td>      <td rowspan="1" colspan="1"><p>CNCDO PORTE I</p><p>TOTAL CUSTEIO ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>R$ 360.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 240.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 600.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | CNCDO PORTE II<br>RECURSOS INCORPORADOS POR MEIO DA PORTARIA Nº 225/GM/MS/2014 | ACRÉSCIMO ANUAL<br>ALTERAÇÃO DE PORTE II PARA PORTE I<br>(RECURSOS NOVOS) | CNCDO PORTE I<br>TOTAL CUSTEIO ANUAL |
+| --- | --- | --- | --- |
+| TO | R$ 360.000,00 | R$ 240.000,00 | R$ 600.000,00 |

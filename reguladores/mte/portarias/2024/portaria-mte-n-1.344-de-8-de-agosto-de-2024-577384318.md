@@ -25,7 +25,13 @@ O MINISTRO DE ESTADO DO TRABALHO E EMPREGO, no uso da atribuição que lhe confe
 
 "Art. 3º Estabelecer o cronograma e as condições de implementação para entrada em vigor, após a publicação desta Portaria, dos seguintes itens:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item / Subitem</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Condição de implementação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Item 22.7.4</p></td>      <td rowspan="1" colspan="1"><p>5 anos</p></td>      <td rowspan="1" colspan="1"><p>- Para instalações de tratamento de minério já em operação, com exceção daquelas em que seja constatada inviabilidade técnica para implementação, comprovada por laudo técnico emitido por profissional legalmente habilitado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Item 22.7.12</p></td>      <td rowspan="1" colspan="1"><p>5 anos</p></td>      <td rowspan="1" colspan="1"><p>- Para minas que utilizam vagonetas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Item 22.12.11 e subitem 22.12.11.1</p></td>      <td rowspan="1" colspan="1"><p>3 anos</p></td>      <td rowspan="1" colspan="1"><p>- Para máquinas autopropelidas novas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>5 anos</p></td>      <td rowspan="1" colspan="1"><p>- Para máquinas autopropelidas usadas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Item 22.24.14</p></td>      <td rowspan="1" colspan="1"><p>5 anos</p></td>      <td rowspan="1" colspan="1"><p>- Para as pilhas já construídas e em funcionamento</p></td>     </tr>    </tbody>   </table>
+| Item / Subitem | Data | Condição de implementação |
+| --- | --- | --- |
+| Item 22.7.4 | 5 anos | - Para instalações de tratamento de minério já em operação, com exceção daquelas em que seja constatada inviabilidade técnica para implementação, comprovada por laudo técnico emitido por profissional legalmente habilitado. |
+| Item 22.7.12 | 5 anos | - Para minas que utilizam vagonetas. |
+| Item 22.12.11 e subitem 22.12.11.1 | 3 anos | - Para máquinas autopropelidas novas. |
+|  | 5 anos | - Para máquinas autopropelidas usadas. |
+| Item 22.24.14 | 5 anos | - Para as pilhas já construídas e em funcionamento |
 
 "(NR)
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67926/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67926/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67926"
-sha256_texto: "3aed3651afa3c72e4c99b9aae2a30ea853da47031549118d26a5923c1e2cbb98"
+sha256_texto: "eb8731f0e9614e5be160886f60a861018ad146b84bd93e7af129816147deace8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCS nº 59, de 16 de setembro de 2015
@@ -33,4 +33,7 @@ CARLOS AUGUSTO NOGUEIRA
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.416.822/0001-98</p>  		</td>  		<td>  			<p>EM  			DESENVOLVIMENTO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>38.470.043/0001-03</p>  		</td>  		<td>  			<p>REAL  			BLUE ICE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 16.416.822/0001-98 | EM DESENVOLVIMENTO | De 671ml até 1000ml | 2208.60.00 | L |
+| 38.470.043/0001-03 | REAL BLUE ICE | De 671ml até 1000ml | 2206.00.90 | F |

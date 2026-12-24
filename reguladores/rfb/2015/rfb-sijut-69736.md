@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69736/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69736/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69736"
-sha256_texto: "5774f415d54ca00ada6b70644001eac67c1e7a1d7f88c2afd69e269fac9803f7"
+sha256_texto: "01b63c399b1adc2252464658139fdf5778fd522bff4879eed66372ca58d79cd3"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 118, de 23 de novembro de 2015
@@ -27,7 +27,10 @@ Art. 1~~º~~ - Incluir no Registro de Ajudante de Despachante Aduaneiro, as segu
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>129.174.487-84</p>  			</td>  			<td>  				<p>ANA  				CLAUDIA NUNES DA SILVA</p>  			</td>  			<td>  				<p>10074.720573/2015-38</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>036.492.757-75</p>  			</td>  			<td>  				<p>CARLOS  				EDUARDO TOBIAS FERREIRA</p>  			</td>  			<td>  				<p>10074.720391/2015-67</p>  			</td>  		</tr>  	</table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 129.174.487-84 | ANA CLAUDIA NUNES DA SILVA | 10074.720573/2015-38 |
+| 036.492.757-75 | CARLOS EDUARDO TOBIAS FERREIRA | 10074.720391/2015-67 |
 
 Art. 2~~º~~ - Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

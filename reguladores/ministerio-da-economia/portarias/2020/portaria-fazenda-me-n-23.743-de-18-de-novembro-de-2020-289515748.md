@@ -31,7 +31,14 @@ JULIO CESAR COSTA PINTO
 
 Redução no Anexo II ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2020 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 13.898, DE 11 DE NOVEMBRO DE 2019
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32000 Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000 Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>85.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>145.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>32000 Ministério de Minas e Energia</td><td>60.000</td><td>60.000</td><td></td></tr>
+<tr><td>39000 Ministério da Infraestrutura</td><td>-</td><td>85.000</td><td></td></tr>
+<tr><td>Total</td><td>60.000</td><td>145.000</td><td></td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -41,7 +48,15 @@ Redução no Anexo II ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOG
 
 Acréscimo no Anexo II ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2020 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 13.898, DE 11 DE NOVEMBRO DE 2019
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26298 Fundo Nacional de Desenvolvimento da Educação*</p></td>      <td rowspan="1" colspan="1"><p>90.000</p></td>      <td rowspan="1" colspan="1"><p>170.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30211 Conselho Administrativo de Defesa Econômica - CADE**</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55000 Ministério da Cidadania</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>120.100</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>90.400</p></td>      <td rowspan="1" colspan="1"><p>290.400</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>26298 Fundo Nacional de Desenvolvimento da Educação*</td><td>90.000</td><td>170.000</td><td></td></tr>
+<tr><td>30211 Conselho Administrativo de Defesa Econômica - CADE**</td><td>300</td><td>300</td><td></td></tr>
+<tr><td>55000 Ministério da Cidadania</td><td>100</td><td>120.100</td><td></td></tr>
+<tr><td>Total</td><td>90.400</td><td>290.400</td><td></td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -55,7 +70,12 @@ Acréscimo no Anexo II ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONO
 
 Redução no Anexo IV ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2020 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 13.898, DE 11 DE NOVEMBRO DE 2019
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000 Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>54000 Ministério do Turismo</td><td>5.000</td><td>5.000</td><td></td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -65,7 +85,12 @@ Redução no Anexo IV ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOG
 
 Acréscimo no Anexo IV ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2020 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 13.898, DE 11 DE NOVEMBRO DE 2019
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32000 Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>32000 Ministério de Minas e Energia</td><td>60.000</td><td>60.000</td><td></td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -75,7 +100,12 @@ Acréscimo no Anexo IV ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONO
 
 Redução no Anexo VI ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2020 E AOS RESTOS A PAGAR - PARTICIPAÇÃO DA UNIÃO NO CAPITAL DE EMPRESAS - PUC (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000 Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>39000 Ministério da Infraestrutura</td><td>25.000</td><td>25.000</td><td></td></tr>
+</table>
 
 1\. Exclui emendas impositivas individuais (RP6).
 
@@ -83,13 +113,25 @@ Redução no Anexo VI ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOG
 
 Redução no Anexo VIII ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOGRAMA DE PAGAMENTO RELATIVO A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2020 E AOS RESTOS A PAGAR - EMENDAS DE COMISSÃO (INDICADOR DE RESULTADO PRIMÁRIO RP "8") - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 13.898, DE 11 DE NOVEMBRO DE 2019
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000 Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>4.736</p></td>      <td rowspan="1" colspan="1"><p>4.736</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>54000 Ministério do Turismo</td><td>4.736</td><td>4.736</td><td></td></tr>
+</table>
 
 ## ANEXO VII
 
 Redução no Anexo X ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2020 DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP "9") - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 13.898, DE 11 DE NOVEMBRO DE 2019
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26298 Fundo Nacional de Desenvolvimento da Educação*</p></td>      <td rowspan="1" colspan="1"><p>90.000</p></td>      <td rowspan="1" colspan="1"><p>170.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55000 Ministério da Cidadania</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>120.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>90.000</p></td>      <td rowspan="1" colspan="1"><p>290.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>26298 Fundo Nacional de Desenvolvimento da Educação*</td><td>90.000</td><td>170.000</td><td></td></tr>
+<tr><td>55000 Ministério da Cidadania</td><td>-</td><td>120.000</td><td></td></tr>
+<tr><td>Total</td><td>90.000</td><td>290.000</td><td></td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -99,7 +141,14 @@ Redução no Anexo X ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOGR
 
 Acréscimo no Anexo X ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2020 DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP "9") - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 13.898, DE 11 DE NOVEMBRO DE 2019
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000 Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>148.700</p></td>      <td rowspan="1" colspan="1"><p>160.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000 Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>11.736</p></td>      <td rowspan="1" colspan="1"><p>11.736</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>160.436</p></td>      <td rowspan="1" colspan="1"><p>171.736</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>39000 Ministério da Infraestrutura</td><td>148.700</td><td>160.000</td><td></td></tr>
+<tr><td>54000 Ministério do Turismo</td><td>11.736</td><td>11.736</td><td></td></tr>
+<tr><td>Total</td><td>160.436</td><td>171.736</td><td></td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -107,7 +156,16 @@ Acréscimo no Anexo X ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOG
 
 Redução no Anexo XII ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2020 DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP "9") - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 13.898, DE 11 DE NOVEMBRO DE 2019
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30211 Conselho Administrativo de Defesa Econômica - CADE*</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000 Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>38.700</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000 Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55000 Ministério da Cidadania</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>41.100</p></td>      <td rowspan="1" colspan="1"><p>52.400</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>30211 Conselho Administrativo de Defesa Econômica - CADE*</td><td>300</td><td>300</td><td></td></tr>
+<tr><td>39000 Ministério da Infraestrutura</td><td>38.700</td><td>50.000</td><td></td></tr>
+<tr><td>54000 Ministério do Turismo</td><td>2.000</td><td>2.000</td><td></td></tr>
+<tr><td>55000 Ministério da Cidadania</td><td>100</td><td>100</td><td></td></tr>
+<tr><td>Total</td><td>41.100</td><td>52.400</td><td></td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -117,6 +175,11 @@ Redução no Anexo XII ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONO
 
 Acréscimo no Anexo XIII ao Decreto nº 10.249, de 19 de fevereiro de 2020 - CRONOGRAMA DE PAGAMENTO DAS DESPESAS PRIMÁRIAS OBRIGATÓRIAS COM CONTROLE DE FLUXO, DE QUE TRATA O ANEXO XVII, DAS FONTES ESPECIFICADAS (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26298 Fundo Nacional de Desenvolvimento da Educação*</p></td>      <td rowspan="1" colspan="1"><p>350.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td><td></td></tr>
+<tr><td>26298 Fundo Nacional de Desenvolvimento da Educação*</td><td>350.000</td><td>-</td><td></td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

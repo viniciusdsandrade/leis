@@ -23,7 +23,9 @@ O DIRETOR DE PORTOS E COSTAS, no uso das atribuições que lhe são conferidas p
 
 Art. 1oDispensar da obrigatoriedade do Serviço de Praticagem a embarcação empregada na navegação de apoio marítimo, abaixo listada, comandada pelo Capitão de Longo Curso ARLINDO MOREIRA SERRADO (CIR: 801P2010001749), com arqueação bruta (AB) acima de 3.000 e menor ou igual a 5.000, que atende ao preconizado no inciso 5, da alínea c, do item 0404 das Normas da Autoridade Marítima para o Serviço da Praticagem - NORMAM-12/DPC (1aRevisão):
 
-<table><tr></tr><tr><td><p>NOME DA EMBARCAÇÃO</p></td><td><p>NÚMERODE INSCRIÇÃO</p></td><td><p>LOCAL DE INSCRIÇÃO</p></td><td><p>PORTO DE OPERAÇÃO AUTORIZADO</p></td></tr><tr><td><p>BRUCE KAY</p></td><td><p>4430481911</p></td><td><p>Delegacia da Capitania dos Portos em Itajaí</p></td><td><p>Açu (RJ)</p></td></tr></table>
+| NOME DA EMBARCAÇÃO | NÚMERODE INSCRIÇÃO | LOCAL DE INSCRIÇÃO | PORTO DE OPERAÇÃO AUTORIZADO |
+| --- | --- | --- | --- |
+| BRUCE KAY | 4430481911 | Delegacia da Capitania dos Portos em Itajaí | Açu (RJ) |
 
 Art. 2oA dispensa da obrigatoriedade do Serviço de Praticagem está limitada ao porto mencionado, devendo ser respeitadas as restrições operacionais e características do respectivo porto.
 

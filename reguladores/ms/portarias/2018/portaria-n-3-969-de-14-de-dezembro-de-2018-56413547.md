@@ -61,4 +61,9 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AP</p></td><td><p>MACAPA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MACAPA</p></td><td><p>18604334000118025</p></td><td><p>37870004</p></td><td><p>125.000,00</p></td><td><p>125.000,00</p></td><td><p>10301201520YL0016</p></td></tr><tr><td><p>AP</p></td><td><p>MACAPA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MACAPA</p></td><td><p>18604334000118026</p></td><td><p>37870004</p></td><td><p>81.000,00</p></td><td><p>81.000,00</p></td><td><p>10301201520YL0016</p></td></tr><tr><td><p>PE</p></td><td><p>RECIFE</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>41090291000118036</p></td><td><p>27230003</p></td><td><p>125.000,00</p></td><td><p>125.000,00</p></td><td><p>10301201520YL0026</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>331.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AP | MACAPA | FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MACAPA | 18604334000118025 | 37870004 | 125.000,00 | 125.000,00 | 10301201520YL0016 |
+| AP | MACAPA | FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MACAPA | 18604334000118026 | 37870004 | 81.000,00 | 81.000,00 | 10301201520YL0016 |
+| PE | RECIFE | FUNDO MUNICIPAL DE SAUDE | 41090291000118036 | 27230003 | 125.000,00 | 125.000,00 | 10301201520YL0026 |
+| TOTAL | 3 PROPOSTAS |  | 331.000,00 |  |  |  |  |

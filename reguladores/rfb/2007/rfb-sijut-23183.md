@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/23183/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/23183/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "23183"
-sha256_texto: "43db5027370c9af9428ad1c2e95b33f62d0b121c3e219b04cae6e5ef314e49ba"
+sha256_texto: "a054c454d4e0b05d8a6492d05814a7ff0d97d845d27f79f8bc8258b832d5c3e4"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRF nº 107, de 30 de janeiro de 2007
@@ -27,6 +27,16 @@ Artigo único. Divulgar o resultado do desempenho da arrecadação referente às
 
 ARRECADAÇÃO LÍQUIDA DE RESTITUIÇÕES Unidade: R$ milhões MÊS MENSAL ACUMULADA Julho 29.056 29.056 Agosto 28.751 57.807 Setembro 30.315 88.121 Outubro 30.946 119.067 Novembro 28.609 147.677 Dezembro 36.189 183.865
 
-<table>   <tbody><tr>    <td colspan="3">    <p>ARRECADAÇÃO    LÍQUIDA DE RESTITUIÇÕES</p>     </td>    </tr>   <tr>    <td colspan="3">    <p>Unidade: R$ milhões</p>    </td>    </tr>   <tr>     <td>    <p>MÊS</p>    </td>    <td>    <p>MENSAL</p>    </td>    <td>    <p>ACUMULADA</p>     </td>    </tr>   <tr>    <td>    <p>Julho</p>    </td>    <td>    <p>29.056</p>     </td>    <td>    <p>29.056</p>    </td>    </tr>   <tr>    <td>    <p>Agosto</p>     </td>    <td>    <p>28.751</p>    </td>    <td>    <p>57.807</p>    </td>    </tr>    <tr>    <td>    <p>Setembro</p>    </td>    <td>    <p>30.315</p>    </td>    <td>     <p>88.121</p>    </td>    </tr>   <tr>    <td>    <p>Outubro</p>    </td>    <td>     <p>30.946</p>    </td>    <td>    <p>119.067</p>    </td>    </tr>   <tr>    <td>     <p>Novembro</p>    </td>    <td>    <p>28.609</p>    </td>    <td>    <p>147.677</p>     </td>    </tr>   <tr>    <td>    <p>Dezembro</p>    </td>    <td>    <p>36.189</p>     </td>    <td>    <p>183.865</p>    </td>    </tr>  </tbody></table>
+<table>
+<tr><td colspan="3">ARRECADAÇÃO LÍQUIDA DE RESTITUIÇÕES</td></tr>
+<tr><td colspan="3">Unidade: R$ milhões</td></tr>
+<tr><td>MÊS</td><td>MENSAL</td><td>ACUMULADA</td></tr>
+<tr><td>Julho</td><td>29.056</td><td>29.056</td></tr>
+<tr><td>Agosto</td><td>28.751</td><td>57.807</td></tr>
+<tr><td>Setembro</td><td>30.315</td><td>88.121</td></tr>
+<tr><td>Outubro</td><td>30.946</td><td>119.067</td></tr>
+<tr><td>Novembro</td><td>28.609</td><td>147.677</td></tr>
+<tr><td>Dezembro</td><td>36.189</td><td>183.865</td></tr>
+</table>
 
 JORGE ANTONIO DEHER RACHID

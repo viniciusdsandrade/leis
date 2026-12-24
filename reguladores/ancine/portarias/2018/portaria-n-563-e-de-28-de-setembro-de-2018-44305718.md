@@ -21,7 +21,14 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas, regularmente inscritas, para concessão do apoio financeiro à participação no evento "American Film Market", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 64 de 09 de janeiro de 2018, conforme abaixo discriminado e obedecendo a ordem de pontuação segundo os critérios expostos no mesmo regulamento:
 
-<table><tr></tr><tr><td><p></p><p>AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA</p><p>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS</p><p>INTERNACIONAIS-2018</p><p>AMERICAN FILM MARKET</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Bananeira Filmes Ltda.</p></td></tr><tr><td><p>2</p></td><td><p>Persona Non Grata Pictures - Produções e Projetos Cinematográficos Ltda.</p></td></tr><tr><td><p>3</p></td><td><p>Fm Produções Ltda. EPP</p></td></tr><tr><td><p>4</p></td><td><p>Karmatique Imagens Ltda.</p></td></tr><tr><td><p>5</p></td><td><p>Mar Brasilis Produções Culturais e Comércio Ltda.</p></td></tr></table>
+| AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS<br>INTERNACIONAIS-2018<br>AMERICAN FILM MARKET |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Bananeira Filmes Ltda. |
+| 2 | Persona Non Grata Pictures - Produções e Projetos Cinematográficos Ltda. |
+| 3 | Fm Produções Ltda. EPP |
+| 4 | Karmatique Imagens Ltda. |
+| 5 | Mar Brasilis Produções Culturais e Comércio Ltda. |
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

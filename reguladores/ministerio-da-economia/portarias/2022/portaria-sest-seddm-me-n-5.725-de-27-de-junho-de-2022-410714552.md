@@ -23,7 +23,12 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS DA SECRETARIA
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio da Companhia Brasileira de Trens Urbanos - CBTU, em 2.979 (duas mil, novecentas e setenta e nove) vagas, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Quadro Permanente</strong></p></td>      <td rowspan="1" colspan="2"><p><strong>Quadro em Extinção</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quadro Total</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Anistiados</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Reintegrados</strong></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.513</p></td>      <td rowspan="1" colspan="1"><p>434</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p><strong>2.979</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Quadro Permanente</strong></td><td colspan="2"><strong>Quadro em Extinção</strong></td><td><strong>Quadro Total</strong></td></tr>
+<tr><td></td><td><strong>Anistiados</strong></td><td><strong>Reintegrados</strong></td><td></td></tr>
+<tr><td>2.513</td><td>434</td><td>32</td><td><strong>2.979</strong></td></tr>
+</table>
 
 Parágrafo Primeiro: As vagas destinadas aos empregados temporários/readmitidos sob a condição de anistiados ou reintegrados, cujos quantitativos estão especificados nesta Portaria como "Quadro em Extinção", deverão ser extintas ao término dos contratos de seus atuais ocupantes.
 

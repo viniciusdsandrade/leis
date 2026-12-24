@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73358/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73358/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73358"
-sha256_texto: "0f9a6ae026610cd40daec87f6d8f7b944e36557707c76e1b6c1e0d42500b4af2"
+sha256_texto: "bc2d6cb60f8b5bfed28cf493f6c1d2c5a98db61d2bf0810e2c1b1ea93cf7df10"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JNE nº 7, de 27 de abril de 2016
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUAZAEIRO DO NORTE – CE, no uso das
 
 **Art. 1.º** Fica concedido à empresa QUEZARI INDUSTRIA E COMERCIO DE BEBIDAS ALCOOLICAS E ALCOOL LTDA - ME , localizada no SÍTIO BULANDEIRA, S/N, ZONA RURAL, CEP: 63.180-000, inscrita no CNPJ sob n.º 23.084.285/0001-91, o Registro Especial, previsto no art. 1.º, § 6º, do Decreto-Lei nº1.593/1977, com a redação dada pela Lei n.º 10.833, de 29 de dezembro de 2003, sob o n.º03102/1002, como ENGARRAFADOR dos produtos a seguir descritos:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Preço  			de Venda-R$</p>  		</td>  		<td>  			<p>Tipo  			Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA  			COM 40º GL</p>  		</td>  		<td>  			<p>22084000</p>  		</td>  		<td>  			<p>CHORO  			DA MOENDA</p>  		</td>  		<td>  			<p>7,30</p>  		</td>  		<td>  			<p>GARRAFAS  			DE VIDRO</p>  		</td>  		<td>  			<p>960  			ml</p>  		</td>  	</tr>  </table>
+| Produto | Classificação Fiscal | Marca Comercial | Preço de Venda-R$ | Tipo Recipiente | Capacidade Recipiente |
+| --- | --- | --- | --- | --- | --- |
+| CACHAÇA COM 40º GL | 22084000 | CHORO DA MOENDA | 7,30 | GARRAFAS DE VIDRO | 960 ml |
 
 Art. 2.~~º~~ O Registro Especial conferido por este ato se refere somente ao estabelecimento matriz. Sua extensão a outros estabelecimentos industriais da empresa dependerá de novo ato concessivo, junto à Delegacia ou Inspetoria da Receita Federal de jurisdição correspondente;
 

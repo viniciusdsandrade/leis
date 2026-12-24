@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56325/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56325/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56325"
-sha256_texto: "37c3fd9b5ff96b4c291524eb78d589ac2c7fbe85975df3bee9291c7a4ba4d89a"
+sha256_texto: "dc77442758fe7f1af79d1d86102d8e66aeb8fb8012dd6352fa8befbca6220ba4"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/FOR nº 189, de 15 de setembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FORTALEZA - CE, tendo em vista a comp
 
 Artigo único. Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5°, inciso II (inadimplência por três meses consecutivos ou seis alternados relativamente a tributo ou contribuição abrangidos pelo REFIS, inclusive os com vencimento após 29/02/2000) da Lei n° 9.964, de 10 de abril de 2000, as pessoas jurídicas abaixo relacionadas, com efeitos a partir de 01 de outubro de 2014:
 
-<table>  			<col>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>CNPJ</p>  				</td>  				<td>  					<p>NOME EMPRESARIAL</p>  				</td>  				<td>  					<p>PROCESSO</p>  				</td>  				<td>  					<p>DATA EFEITO</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>07.200.991/0001-03</p>  				</td>  				<td>  					<p>Autoviária São Vicente de Paulo LTDA</p>  				</td>  				<td>  					<p>10380.726602/2014-21</p>  				</td>  				<td>  					<p>01/10/2014</p>  				</td>  			</tr>  		</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA EFEITO |
+| --- | --- | --- | --- |
+| 07.200.991/0001-03 | Autoviária São Vicente de Paulo LTDA | 10380.726602/2014-21 | 01/10/2014 |
 
 JOAO BATISTA BARROS DA SILVA FILHO

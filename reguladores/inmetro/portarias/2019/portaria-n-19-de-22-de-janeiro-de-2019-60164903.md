@@ -23,7 +23,41 @@ Considerando o paragrafo 1º do artigo 15 do capitulo V - Adesão a Remeq-I do R
 
 **Art. 1º** Tornar público quais são as Organizações Afiliadas à Rede de Metrologia Química do Inmetro (Remeq-I).
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>Universidade Federal de Santa Maria (UFSM)</p></td></tr><tr><td><p>2</p></td><td><p>Serviço Nacional de Aprendizagem Industrial - SENAI-PR (CIC)</p></td></tr><tr><td><p>3</p></td><td><p>Laboratório Nacional Agropecuário (LANAGRO-SP)</p></td></tr><tr><td><p>4</p></td><td><p>Laboratório Nacional Agropecuário (LANAGRO-MG)</p></td></tr><tr><td><p>5</p></td><td><p>Laboratório de Apoio ao Desenvolvimento Tecnológico (LADETEC) - Instituto de Química da Universidade Federal do Rio de Janeiro (IQ/UFRJ)</p></td></tr><tr><td><p>6</p></td><td><p>SFDK Laboratório de Análise de Produtos Ltda.</p></td></tr><tr><td><p>7</p></td><td><p>Instituto Oswaldo Cruz - Laboratório Central de Saúde Pública do Maranhão (LACEN-MA)</p></td></tr><tr><td><p>8</p></td><td><p>Centro de Qualidade Analítica Laboratórios Ltda. (CQA)</p></td></tr><tr><td><p>9</p></td><td><p>Eurofins do Brasil Análises de Alimentos Ltda.</p></td></tr><tr><td><p>10</p></td><td><p>Universidade de Caxias do Sul (UCS)</p></td></tr><tr><td><p>11</p></td><td><p>Laboratório de Combustíveis e Derivados de Petróleo (LABCOM) da Escola de Química da Universidade Federal do Rio de Janeiro (EQ/UFRJ)</p></td></tr><tr><td><p>12</p></td><td><p>ELUS Serviços de Instrumentação Eireli ME</p></td></tr><tr><td><p>13</p></td><td><p>QMC Saneamento LTDA - Laboratórios de Análises</p></td></tr><tr><td><p>14</p></td><td><p>Gero Comércio e Serviços Ltda.</p></td></tr><tr><td><p>15</p></td><td><p>Fundação de Ciência e Tecnologia (CIENTEC)</p></td></tr><tr><td><p>16</p></td><td><p>Serviços Nacional de Aprendizagem Industrial - SENAI-SC (Chapecó)</p></td></tr><tr><td><p>17</p></td><td><p>REDE METROLÓGICA DO RIO GRANDE DO SUL</p></td></tr><tr><td><p>18</p></td><td><p>Instituto de Pesquisas Energéticas e Nucleares - IPEN</p></td></tr><tr><td><p>19</p></td><td><p>Universidade Federal do Rio Grande do Sul (UFRGS)</p></td></tr><tr><td><p>20</p></td><td><p>Visomes Comercial Metrológica LTDA</p></td></tr><tr><td><p>21</p></td><td><p>INCQS/Fiocruz</p></td></tr><tr><td><p>22</p></td><td><p>Instituto Brasileiro de Referencia Ambiental (IBRA)</p></td></tr><tr><td><p>23</p></td><td><p>Setting Comércio, Industrialização e Serviços de Calibrações e Ensaios LTDA-EPP</p></td></tr><tr><td><p>24</p></td><td><p>Bioagri Ambiental LTDA</p></td></tr><tr><td><p>25</p></td><td><p>Evagon Calibração, Manutenção e Venda de Equipamentos Industriais Ltda.</p></td></tr><tr><td><p>26</p></td><td><p>Laboratório Central do Estado do Ceará - LACEN-CE</p></td></tr><tr><td><p>27</p></td><td><p>Laboratório Nacional Agropecuário do Rio Grande do Sul (LANAGRO-RS)</p></td></tr><tr><td><p>28</p></td><td><p>Serviço Nacional de Aprendizagem Industrial - SENAI-RS</p></td></tr><tr><td><p>29</p></td><td><p>Rede Metrológica de Minas Gerais - RMMG</p></td></tr><tr><td><p>30</p></td><td><p>Embrapa Pecuária Sudeste</p></td></tr><tr><td><p>31</p></td><td><p>Rede Paranaense de Metrologia e Ensaios</p></td></tr><tr><td><p>32</p></td><td><p>CPRM - Companhia de Pesquisa de Recursos Minerais</p></td></tr><tr><td><p>33</p></td><td><p>Centro de Estudos e Desenvolvimento Analítico Farmacêutico - CEDAFAR/UFMG</p></td></tr><tr><td><p>34</p></td><td><p>Serviço Nacional de Aprendizagem Industrial - SENAI Blumenau</p></td></tr></table>
+| 1 | Universidade Federal de Santa Maria (UFSM) |
+| --- | --- |
+| 2 | Serviço Nacional de Aprendizagem Industrial - SENAI-PR (CIC) |
+| 3 | Laboratório Nacional Agropecuário (LANAGRO-SP) |
+| 4 | Laboratório Nacional Agropecuário (LANAGRO-MG) |
+| 5 | Laboratório de Apoio ao Desenvolvimento Tecnológico (LADETEC) - Instituto de Química da Universidade Federal do Rio de Janeiro (IQ/UFRJ) |
+| 6 | SFDK Laboratório de Análise de Produtos Ltda. |
+| 7 | Instituto Oswaldo Cruz - Laboratório Central de Saúde Pública do Maranhão (LACEN-MA) |
+| 8 | Centro de Qualidade Analítica Laboratórios Ltda. (CQA) |
+| 9 | Eurofins do Brasil Análises de Alimentos Ltda. |
+| 10 | Universidade de Caxias do Sul (UCS) |
+| 11 | Laboratório de Combustíveis e Derivados de Petróleo (LABCOM) da Escola de Química da Universidade Federal do Rio de Janeiro (EQ/UFRJ) |
+| 12 | ELUS Serviços de Instrumentação Eireli ME |
+| 13 | QMC Saneamento LTDA - Laboratórios de Análises |
+| 14 | Gero Comércio e Serviços Ltda. |
+| 15 | Fundação de Ciência e Tecnologia (CIENTEC) |
+| 16 | Serviços Nacional de Aprendizagem Industrial - SENAI-SC (Chapecó) |
+| 17 | REDE METROLÓGICA DO RIO GRANDE DO SUL |
+| 18 | Instituto de Pesquisas Energéticas e Nucleares - IPEN |
+| 19 | Universidade Federal do Rio Grande do Sul (UFRGS) |
+| 20 | Visomes Comercial Metrológica LTDA |
+| 21 | INCQS/Fiocruz |
+| 22 | Instituto Brasileiro de Referencia Ambiental (IBRA) |
+| 23 | Setting Comércio, Industrialização e Serviços de Calibrações e Ensaios LTDA-EPP |
+| 24 | Bioagri Ambiental LTDA |
+| 25 | Evagon Calibração, Manutenção e Venda de Equipamentos Industriais Ltda. |
+| 26 | Laboratório Central do Estado do Ceará - LACEN-CE |
+| 27 | Laboratório Nacional Agropecuário do Rio Grande do Sul (LANAGRO-RS) |
+| 28 | Serviço Nacional de Aprendizagem Industrial - SENAI-RS |
+| 29 | Rede Metrológica de Minas Gerais - RMMG |
+| 30 | Embrapa Pecuária Sudeste |
+| 31 | Rede Paranaense de Metrologia e Ensaios |
+| 32 | CPRM - Companhia de Pesquisa de Recursos Minerais |
+| 33 | Centro de Estudos e Desenvolvimento Analítico Farmacêutico - CEDAFAR/UFMG |
+| 34 | Serviço Nacional de Aprendizagem Industrial - SENAI Blumenau |
 
 **Art. 2º** Termo de Adesão é válido por 5 (cinco) anos, renovado automaticamente desde que não haja manifestação contrária de uma das partes.
 

@@ -35,4 +35,18 @@ CÂMARA DOS DEPUTADOS
 
 CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2019
 
-<table><tr><td></td><td><p>R$1,00</p></td></tr><tr><td><p>MÊS</p></td><td><p>OUTRAS DESPESAS CORRENTES E INVESTIMENTOS</p></td></tr><tr><td><p>Janeiro</p></td><td><p>106.500.000</p></td></tr><tr><td><p>Até fevereiro</p></td><td><p>213.000.000</p></td></tr><tr><td><p>Até março</p></td><td><p>319.500.000</p></td></tr><tr><td><p>Até abril</p></td><td><p>425.452.200</p></td></tr><tr><td><p>Até maio</p></td><td><p>531.404.400</p></td></tr><tr><td><p>Até junho</p></td><td><p>637.305.020</p></td></tr><tr><td><p>Até julho</p></td><td><p>743.205.640</p></td></tr><tr><td><p>Até agosto</p></td><td><p>849.106.260</p></td></tr><tr><td><p>Até setembro</p></td><td><p>955.006.880</p></td></tr><tr><td><p>Até outubro</p></td><td><p>1.060.907.500</p></td></tr><tr><td><p>Até novembro</p></td><td><p>1.166.808.120</p></td></tr><tr><td><p>Até dezembro</p></td><td><p>1.272.735.020</p></td></tr></table>
+|  | R$1,00 |
+| --- | --- |
+| MÊS | OUTRAS DESPESAS CORRENTES E INVESTIMENTOS |
+| Janeiro | 106.500.000 |
+| Até fevereiro | 213.000.000 |
+| Até março | 319.500.000 |
+| Até abril | 425.452.200 |
+| Até maio | 531.404.400 |
+| Até junho | 637.305.020 |
+| Até julho | 743.205.640 |
+| Até agosto | 849.106.260 |
+| Até setembro | 955.006.880 |
+| Até outubro | 1.060.907.500 |
+| Até novembro | 1.166.808.120 |
+| Até dezembro | 1.272.735.020 |

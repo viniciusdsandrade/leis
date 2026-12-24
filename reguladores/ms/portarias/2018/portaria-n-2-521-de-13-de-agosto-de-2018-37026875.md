@@ -53,4 +53,7 @@ GILBERTO OCCHI
 
 Unidade Móvel (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p></p><p>IBGE</p><p></p></td><td><p></p><p>CNES</p><p></p></td><td><p>Descrição</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Código</p></td><td><p>Proposta</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>SP</p></td><td><p>Guatapará</p></td><td><p>351885</p></td><td><p>7254997</p></td><td><p>USB</p></td><td><p>25000.090168/2014-33</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>15864</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p></p></td><td><p>TOTAL/ ANUAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 105.528,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | NUP-SEI | Gestão | Código | Proposta | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Guatapará | 351885 | 7254997 | USB | 25000.090168/2014-33 | Municipal | 82.51 | 15864 | R$ 105.528,00 |
+|  | TOTAL/ ANUAL |  |  |  |  |  |  |  | R$ 105.528,00 |

@@ -41,7 +41,15 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 03 PR 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Angelina Caron / Sociedade Hospitalar Angelina Caron</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 07.088.017/0001-91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0013633</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rodovia do Caqui, nº 1150, Bairro: Araçatuba, Campina Grande do Sul/PR, CEP: 83.430-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 03 PR 06
+
+I - denominação: Hospital Angelina Caron / Sociedade Hospitalar Angelina Caron
+
+II - CNPJ: 07.088.017/0001-91
+
+III - CNES: 0013633
+
+IV - endereço: Rodovia do Caqui, nº 1150, Bairro: Araçatuba, Campina Grande do Sul/PR, CEP: 83.430-000.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,39 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 03 PR 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Carlos Gustavo Wing Chong Marmanillo, nefrologista, CRM 9539 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Rodrigo Theodoro Belila, nefrologista, CRM 22019 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Joao Eduardo Leal Nicoluzzi, cirurgião do aparelho digestivo, CRM 14148 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Gabriel Ramos Jabur, cirurgião do aparelho digestivo, CRM 25126 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Filipe Carlos Caron, cirurgião vascular, CRM 24313 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Matheus Martin Macri, cirurgião geral, CRM 20197 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Eduardo Ferreira de Oliveira Filho, anestesiologista, CRM 8314 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Everson Keiti Takayama, anestesiologista, CRM 15632 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Carla Martinez Menini Stahlschmidt, cirurgiã geral, CRM 19467 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Ezequiel Milani Machado, anestesiologista, CRM 18483 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Marilú Christine Ruiz Goehr Azevedo, cardiologista, CRM 14123 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Silvia Cristiane Gusso Scremin, radiologista, CRM 13860 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Maurício Tamura Saraiva do Brasil, cardiologista, CRM 14088 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Matheus Takahashi Garcia, cirurgião do aparelho digestivo, CRM 24781 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Ronei Antonio Sandrini, radiologista, CRM 11875 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Alice Ferreira da Silva, cirurgiã do aparelho digestivo, CRM 33831 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 03 PR 09
+
+I - responsável técnico: Carlos Gustavo Wing Chong Marmanillo, nefrologista, CRM 9539 - PR;
+
+II - membro: Rodrigo Theodoro Belila, nefrologista, CRM 22019 - PR;
+
+III - membro: Joao Eduardo Leal Nicoluzzi, cirurgião do aparelho digestivo, CRM 14148 - PR;
+
+IV - membro: Gabriel Ramos Jabur, cirurgião do aparelho digestivo, CRM 25126 - PR;
+
+V - membro: Filipe Carlos Caron, cirurgião vascular, CRM 24313 - PR;
+
+VI - membro: Matheus Martin Macri, cirurgião geral, CRM 20197 - PR;
+
+VII - membro: Eduardo Ferreira de Oliveira Filho, anestesiologista, CRM 8314 - PR;
+
+VIII - membro: Everson Keiti Takayama, anestesiologista, CRM 15632 - PR;
+
+IX - membro: Carla Martinez Menini Stahlschmidt, cirurgiã geral, CRM 19467 - PR;
+
+X - membro: Ezequiel Milani Machado, anestesiologista, CRM 18483 - PR;
+
+XI - membro: Marilú Christine Ruiz Goehr Azevedo, cardiologista, CRM 14123 - PR;
+
+XII - membro: Silvia Cristiane Gusso Scremin, radiologista, CRM 13860 - PR;
+
+XIII - membro: Maurício Tamura Saraiva do Brasil, cardiologista, CRM 14088 - PR;
+
+XIV - membro: Matheus Takahashi Garcia, cirurgião do aparelho digestivo, CRM 24781 - PR;
+
+XV - membro: Ronei Antonio Sandrini, radiologista, CRM 11875 - PR;
+
+XVI - membro: Alice Ferreira da Silva, cirurgiã do aparelho digestivo, CRM 33831 - PR.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de três anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

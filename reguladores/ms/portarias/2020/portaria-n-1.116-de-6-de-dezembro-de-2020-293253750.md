@@ -39,7 +39,13 @@ NÍVEL C: 24.28
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Municipal São José</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 84.703.248/0001-09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2436469</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Getúlio Vargas, nº 238, Bairro: Centro, Joinville/SC, CEP: 89.202-000.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Municipal São José
+
+II - CNPJ: 84.703.248/0001-09
+
+III - CNES: 2436469
+
+IV - endereço: Avenida Getúlio Vargas, nº 238, Bairro: Centro, Joinville/SC, CEP: 89.202-000.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL D: 24.29
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Ciências Médicas / Fundação Educacional Lucas Machado Feluma</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 17.178.203/0006-80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 4034236</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Aimores, nº 2896, Bairro: Santo Agostinho, Belo Horizonte/MG, CEP: 30.140-073.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Universitário Ciências Médicas / Fundação Educacional Lucas Machado Feluma
+
+II - CNPJ: 17.178.203/0006-80
+
+III - CNES: 4034236
+
+IV - endereço: Rua Aimores, nº 2896, Bairro: Santo Agostinho, Belo Horizonte/MG, CEP: 30.140-073.
 
 **Art. 3º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

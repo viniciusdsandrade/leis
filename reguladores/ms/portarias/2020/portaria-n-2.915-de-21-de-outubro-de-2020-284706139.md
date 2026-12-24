@@ -47,4 +47,10 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE INCENTIVO HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>INCENTIVO FINANCEIRO DE HABILITAÇÃO</p><p>(ANUAL R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>510515</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>JUÍNA</p></td>      <td rowspan="1" colspan="1"><p>7373724</p></td>      <td rowspan="1" colspan="1"><p>USA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>82.49 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USA SAMU 192</p></td>      <td rowspan="1" colspan="1"><p>600.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>7105525</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td>      <td rowspan="1" colspan="1"><p>204.750,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>805.350,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>IBGE</td><td>UF</td><td>MUNICÍPIO</td><td>CNES</td><td>DESCRIÇÃO</td><td>GESTÃO</td><td>CÓDIGO DE INCENTIVO HABILITAÇÃO</td><td>INCENTIVO FINANCEIRO DE HABILITAÇÃO<br>(ANUAL R$)</td></tr>
+<tr><td>510515</td><td>MT</td><td>JUÍNA</td><td>7373724</td><td>USA</td><td>MUNICIPAL</td><td>82.49 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USA SAMU 192</td><td>600.600,00</td></tr>
+<tr><td></td><td></td><td></td><td>7105525</td><td>USB</td><td></td><td>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</td><td>204.750,00</td></tr>
+<tr><td colspan="7">TOTAL</td><td>805.350,00</td></tr>
+</table>

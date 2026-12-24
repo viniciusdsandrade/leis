@@ -23,7 +23,11 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa COMMBOX TECNOLOGIA EIRELI., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 07.662.932/0001-49, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Interface de comunicação via rede celular.</p></td><td><p>MCG100</p></td></tr><tr><td><p>Aparelho para controle de acesso, baseado em técnica digital, contendo múltiplas entradas.</p></td><td><p>TIB20</p></td></tr><tr><td><p>Placa de circuito impresso montada com componentes elétricos e eletrônicos para Interface de Comunicação Serial.</p></td><td><p>MFOG100</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Interface de comunicação via rede celular. | MCG100 |
+| Aparelho para controle de acesso, baseado em técnica digital, contendo múltiplas entradas. | TIB20 |
+| Placa de circuito impresso montada com componentes elétricos e eletrônicos para Interface de Comunicação Serial. | MFOG100 |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

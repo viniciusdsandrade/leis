@@ -51,4 +51,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>NUP-SEI</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>RS</p></td><td><p>Novo Hamburgo</p></td><td><p>431340</p></td><td><p>6867294</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.215870/2012-54</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td><td><p>33593</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | CÓD | NUP-SEI | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Novo Hamburgo | 431340 | 6867294 | Opção V | 82.02 | 25000.215870/2012-54 | R$ 1.500.000,00 | Municipal | 33593 |

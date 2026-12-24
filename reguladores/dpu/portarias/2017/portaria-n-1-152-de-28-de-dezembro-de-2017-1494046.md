@@ -25,7 +25,31 @@ Considerando o Despacho CPFI DPGU (2189006), constante no processo SEI 08038.010
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table><tr></tr><tr><td><p> UNIDADE: 29101 - Defensoria Pública da União</p></td><td><p> </p></td></tr><tr><td><p> ANEXO I</p></td><td><p> Crédito Suplementar</p></td></tr><tr><td><p> PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p> Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>ESF</p></td><td><p>GND</p></td><td><p>RP</p></td><td><p>MOD</p></td><td><p>IU</p></td><td><p>FTE</p><p>VALOR</p></td></tr><tr><td><p> 2129</p></td><td><p> Prestação de Assistência Jurídica Gratuita pela Defensoria Pública da União</p><p> 3.018.795</p></td></tr><tr><td><p> </p></td><td><p> </p></td><td><p> Atividades</p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p><p> </p></td></tr><tr><td><p> 03 422</p></td><td><p> 2129 2725</p></td><td><p> Prestação de Assistência Jurídica ao Cidadão</p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p><p> 3.018.795</p></td></tr><tr><td><p>03 422</p></td><td><p>2129 2725 0001</p></td><td><p>Prestação de Assistência Jurídica ao Cidadão - Nacional</p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p><p>3.018.795</p></td></tr><tr><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p>F</p></td><td><p>4</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p><p>3.018.795</p></td></tr><tr><td><p> TOTAL - FISCAL</p><p> 3.018.795</p></td></tr><tr><td><p> TOTAL - SEGURIDADE</p><p> 0</p></td></tr><tr><td><p> TOTAL - GERAL</p><p> 3.018.795</p></td></tr><tr><td><p> </p></td></tr><tr></tr><tr><td><p> UNIDADE: 29101 - Defensoria Pública da União</p></td><td><p> </p></td></tr><tr><td><p> ANEXO II</p></td><td><p> Crédito Suplementar</p></td></tr><tr><td><p> PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p> Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>ESF</p></td><td><p>GND</p></td><td><p>RP</p></td><td><p>MOD</p></td><td><p>IU</p></td><td><p>FTE</p><p>VALOR</p></td></tr><tr><td><p> 2129</p></td><td><p> Prestação de Assistência Jurídica Gratuita pela Defensoria Pública da União</p><p> 3.018.795</p></td></tr><tr><td><p> </p></td><td><p> </p></td><td><p> Atividades</p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p><p> </p></td></tr><tr><td><p> 03 422</p></td><td><p> 2129 2725</p></td><td><p> Prestação de Assistência Jurídica ao Cidadão</p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p><p> 3.018.795</p></td></tr><tr><td><p>03 422</p></td><td><p>2129 2725 0001</p></td><td><p>Prestação de Assistência Jurídica ao Cidadão - Nacional</p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p> </p><p>3.018.795</p></td></tr><tr><td><p> </p></td><td><p> </p></td><td><p> </p></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p><p>3.018.795</p></td></tr><tr><td><p> TOTAL - FISCAL</p><p> 3.018.795</p></td></tr><tr><td><p> TOTAL - SEGURIDADE</p><p> 0</p></td></tr><tr><td><p> TOTAL - GERAL</p><p> 3.018.795</p></td></tr></table>
+| UNIDADE: 29101 - Defensoria Pública da União |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | ESF | GND | RP | MOD | IU | FTE<br>VALOR |
+| 2129 | Prestação de Assistência Jurídica Gratuita pela Defensoria Pública da União<br>3.018.795 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |
+| 03 422 | 2129 2725 | Prestação de Assistência Jurídica ao Cidadão |  |  |  |  |  | 3.018.795 |
+| 03 422 | 2129 2725 0001 | Prestação de Assistência Jurídica ao Cidadão - Nacional |  |  |  |  |  | 3.018.795 |
+|  |  |  | F | 4 | 1 | 90 | 0 | 100<br>3.018.795 |
+| TOTAL - FISCAL<br>3.018.795 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE<br>0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL<br>3.018.795 |  |  |  |  |  |  |  |  |
+| UNIDADE: 29101 - Defensoria Pública da União |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | ESF | GND | RP | MOD | IU | FTE<br>VALOR |
+| 2129 | Prestação de Assistência Jurídica Gratuita pela Defensoria Pública da União<br>3.018.795 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |
+| 03 422 | 2129 2725 | Prestação de Assistência Jurídica ao Cidadão |  |  |  |  |  | 3.018.795 |
+| 03 422 | 2129 2725 0001 | Prestação de Assistência Jurídica ao Cidadão - Nacional |  |  |  |  |  | 3.018.795 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 100<br>3.018.795 |
+| TOTAL - FISCAL<br>3.018.795 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE<br>0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL<br>3.018.795 |  |  |  |  |  |  |  |  |
 
 CARLOS EDUARDO BARBOSA PAZ
 

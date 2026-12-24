@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54913/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54913/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54913"
-sha256_texto: "54d2d133a8a8bf256bf246c6e5c733015bb1cc3d30186f9c9db08fbb5028ed82"
+sha256_texto: "5fd01ab981b1cd174d63a73884d9003a893cccbe89b8300392d632c247f587be"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derpf/SPO nº 1, de 7 de julho de 2014
@@ -27,11 +27,23 @@ DECLARA:
 
 **Art. 1º** Ficam cancelados os CPFs descritos abaixo, nos termos dos arts. 30 e 31 da I.N. RFB nº 1.042/2010
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO:  			10437.720290/2014-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			ISABELLE CRISPIN DOS SANTOS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CPF:  			485.395.218-73</p>  		</td>  	</tr>  </table>
+PROCESSO: 10437.720290/2014-49
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO:  			10437.720045/2014-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			CARLOS EDUARDO HONORATO DE SOUZA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CPF:  			173.305.388-33</p>  		</td>  	</tr>  </table>
+CONTRIBUINTE: ISABELLE CRISPIN DOS SANTOS
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO:  			10437.720108/2014-50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			MARCELO LAGES RIBEIRO DE CARVALHO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CPF:  			260.263.658-42.</p>  		</td>  	</tr>  </table>
+CPF: 485.395.218-73
+
+PROCESSO: 10437.720045/2014-31
+
+CONTRIBUINTE: CARLOS EDUARDO HONORATO DE SOUZA
+
+CPF: 173.305.388-33
+
+PROCESSO: 10437.720108/2014-50
+
+CONTRIBUINTE: MARCELO LAGES RIBEIRO DE CARVALHO
+
+CPF: 260.263.658-42.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

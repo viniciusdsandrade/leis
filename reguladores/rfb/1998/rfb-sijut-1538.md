@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1538/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1538/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1538"
-sha256_texto: "2c8b012b1e3b6714f466aa8a618f4c3aac54f6fc2381d2cc5eca8b2b4109ee31"
+sha256_texto: "7c9976ff04aa7f027babd3265182614efd1050647671145c401ea10bbaadd45c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 31, de 31 de março de 1998
@@ -27,6 +27,6 @@ Declara que os valores de ressarcimento dos selos de controle, por milheiro de u
 
 ----------------------------------------------------------- Minas Gerais Demais Empresas Clas- e Rio de Estados Vigência ses Janeiro R$ R$ ----------------------------------------------------------- American Virginia A 34,34 30,30 25 de Ind. e Com. Imp. março de e Exp. de Taba- 1998 cos Ltda. -----------------------------------------------------------
 
-<table>      <tbody>        <tr>          <td>              -----------------------------------------------------------                             Minas Gerais   Demais  Empresas           Clas-   e Rio de       Estados  Vigência                     ses     Janeiro                               R$            R$  -----------------------------------------------------------  American Virginia   A       34,34         30,30    25 de  Ind. e Com. Imp.                                   março de  e Exp. de Taba-                                    1998  cos Ltda.  -----------------------------------------------------------          </td>        </tr>      </tbody>    </table>
+----------------------------------------------------------- Minas Gerais Demais Empresas Clas- e Rio de Estados Vigência ses Janeiro R$ R$ ----------------------------------------------------------- American Virginia A 34,34 30,30 25 de Ind. e Com. Imp. março de e Exp. de Taba- 1998 cos Ltda. -----------------------------------------------------------
 
 EVERARDO MACIEL

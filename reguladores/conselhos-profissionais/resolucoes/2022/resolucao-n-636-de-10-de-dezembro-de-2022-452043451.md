@@ -27,7 +27,11 @@ Considerando a decisão do Plenário na 396ª Sessão Plenária Ordinária do CF
 
 CONSELHO REGIONAL DE BIOLOGIA - 3ª Região
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>6.820.700,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>6.696.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.200.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.324.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>8.020.700,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>8.020.700,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS |  | DESPESAS |  |
+| --- | --- | --- | --- |
+| Receitas Correntes | 6.820.700,00 | Despesas Correntes | 6.696.700,00 |
+| Receitas de Capital | 1.200.000,00 | Despesas de Capital | 1.324.000,00 |
+| TOTAL | 8.020.700,00 |  | 8.020.700,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

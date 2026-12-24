@@ -151,8 +151,28 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Carlos Garcia Mena</p></td><td><p>CPF: 235.702.428-38</p></td></tr><tr><td><p>Representante legal: David Ricardo Fontes Pereira</p></td><td><p>CPF: 380.556.515-15</p></td></tr><tr><td><p>Responsável técnico: Paulo Roberto Teixeira dos Santos</p></td><td><p>CPF: 104.657.778-64</p></td></tr><tr><td><p>Contador: Ana Camila Cabral Nascimento</p></td><td><p>CPF: 035.710.394-75</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>245.634.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>30.100.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>13.850.000,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>289.584.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>222.913.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>27.316.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>12.569.000,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>262.798.000,00</p></td></tr><tr><td><p>Período de execução do projeto: De 31 de outubro de 2023 a 31 de dezembro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Carlos Garcia Mena | CPF: 235.702.428-38 |
+| Representante legal: David Ricardo Fontes Pereira | CPF: 380.556.515-15 |
+| Responsável técnico: Paulo Roberto Teixeira dos Santos | CPF: 104.657.778-64 |
+| Contador: Ana Camila Cabral Nascimento | CPF: 035.710.394-75 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 245.634.000,00 |
+| Serviços | 30.100.000,00 |
+| Outros | 13.850.000,00 |
+| Total (1) | 289.584.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 222.913.000,00 |
+| Serviços | 27.316.000,00 |
+| Outros | 12.569.000,00 |
+| Total (2) | 262.798.000,00 |
+| Período de execução do projeto: De 31 de outubro de 2023 a 31 de dezembro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Powertis S.A.</p><p>Engady Solar Energia SPE Ltda.</p></td><td><p>CNPJ</p><p>32.027.621/0001-55</p><p>15.872.784/0001-15</p></td><td><p>Participação</p><p>99,90%</p><p>0,10%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Powertis S.A.<br>Engady Solar Energia SPE Ltda. | CNPJ<br>32.027.621/0001-55<br>15.872.784/0001-15 | Participação<br>99,90%<br>0,10% |

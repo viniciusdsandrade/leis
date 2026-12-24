@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, SUBSTITUTO, no uso da compe
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Clevelândia</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>314</p></td>      <td rowspan="1" colspan="1"><p>14/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037515/2024-98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Roncador</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>      <td rowspan="1" colspan="1"><p>17/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037559/2024-18</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Clevelândia | Vendaval - 1.3.2.1.5 | 314 | 14/09/2024 | 59051.037515/2024-98 |
+| PR | Roncador | Estiagem - 1.4.1.1.0 | 73 | 17/09/2024 | 59051.037559/2024-18 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

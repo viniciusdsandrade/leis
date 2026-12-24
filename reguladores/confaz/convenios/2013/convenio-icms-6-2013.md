@@ -188,11 +188,41 @@ b) Registro de Injeção de Energia, contendo as informações das unidades cons
 
 4.1.3. O Registro de Controle deverá conter os seguintes campos:
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>FORMATO</p> </td> <td> <p>TAMANHO <br> MÍNIMO</p> </td> <td> <p>TAMANHO <br> MÁXIMO</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo "1" (Controle)</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ</p> </td> <td> <p>N</p> </td> <td> <p>14</p> </td> <td> <p>14</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>IE</p> </td> <td> <p>X</p> </td> <td> <p>6</p> </td> <td> <p>14</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Razão Social</p> </td> <td> <p>X</p> </td> <td> <p>3</p> </td> <td> <p>50</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Endereço</p> </td> <td> <p>X</p> </td> <td> <p>3</p> </td> <td> <p>50</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>CEP</p> </td> <td> <p>X</p> </td> <td> <p>9</p> </td> <td> <p>9</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Bairro</p> </td> <td> <p>X</p> </td> <td> <p>1</p> </td> <td> <p>30</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Município</p> </td> <td> <p>X</p> </td> <td> <p>1</p> </td> <td> <p>30</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>UF</p> </td> <td> <p>X</p> </td> <td> <p>2</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Responsável pela apresentação</p> </td> <td> <p>X</p> </td> <td> <p>3</p> </td> <td> <p>30</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Cargo</p> </td> <td> <p>X</p> </td> <td> <p>3</p> </td> <td> <p>20</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Telefone</p> </td> <td> <p>X</p> </td> <td> <p>11</p> </td> <td> <p>12</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>E- Mail</p> </td> <td> <p>X</p> </td> <td> <p>5</p> </td> <td> <p>40</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Qtde. de registros de injeção de energia</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>7</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Qtde. de energia injetada (kWh)(c/ 3 decimais)</p> </td> <td> <p>V</p> </td> <td> <p>4</p> </td> <td> <p>15</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Valor Total (com 2 decimais)</p> </td> <td> <p>V</p> </td> <td> <p>4</p> </td> <td> <p>15</p> </td> </tr></tbody></table>
+| Nº | CONTEÚDO | FORMATO | TAMANHO<br>MÍNIMO | TAMANHO<br>MÁXIMO |
+| --- | --- | --- | --- | --- |
+| 01 | Tipo "1" (Controle) | N | 1 | 1 |
+| 02 | CNPJ | N | 14 | 14 |
+| 03 | IE | X | 6 | 14 |
+| 04 | Razão Social | X | 3 | 50 |
+| 05 | Endereço | X | 3 | 50 |
+| 06 | CEP | X | 9 | 9 |
+| 07 | Bairro | X | 1 | 30 |
+| 08 | Município | X | 1 | 30 |
+| 09 | UF | X | 2 | 2 |
+| 10 | Responsável pela apresentação | X | 3 | 30 |
+| 11 | Cargo | X | 3 | 20 |
+| 12 | Telefone | X | 11 | 12 |
+| 13 | E- Mail | X | 5 | 40 |
+| 14 | Qtde. de registros de injeção de energia | N | 1 | 7 |
+| 15 | Qtde. de energia injetada (kWh)(c/ 3 decimais) | V | 4 | 15 |
+| 16 | Valor Total (com 2 decimais) | V | 4 | 15 |
 
 4.1.4. Os Registros de Injeção de Energia deverão conter os seguintes campos, classificados pelo Número da Instalação da Unidade Consumidora, em ordem crescente:
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>FORMATO</p> </td> <td> <p>TAMANHO <br> MÍNIMO</p> </td> <td> <p>TAMANHO <br> MÁXIMO</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo "2" (Injeção de Energia)</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número da Instalação</p> </td> <td> <p>X</p> </td> <td> <p>1</p> </td> <td> <p>12</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>CNPJ ou CPF</p> </td> <td> <p>N</p> </td> <td> <p>11</p> </td> <td> <p>14</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>IE</p> </td> <td> <p>X</p> </td> <td> <p>6</p> </td> <td> <p>14</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Nome ou denominação</p> </td> <td> <p>X</p> </td> <td> <p>3</p> </td> <td> <p>35</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Endereço</p> </td> <td> <p>X</p> </td> <td> <p>3</p> </td> <td> <p>50</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>CEP</p> </td> <td> <p>X</p> </td> <td> <p>9</p> </td> <td> <p>9</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Bairro</p> </td> <td> <p>X</p> </td> <td> <p>1</p> </td> <td> <p>30</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Município</p> </td> <td> <p>X</p> </td> <td> <p>1</p> </td> <td> <p>30</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>UF</p> </td> <td> <p>X</p> </td> <td> <p>2</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Qtde. de energia injetada (kWh)(c/ 3 decimais)</p> </td> <td> <p>V</p> </td> <td> <p>4</p> </td> <td> <p>13</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Valor Total (com 2 decimais)</p> </td> <td> <p>V</p> </td> <td> <p>4</p> </td> <td> <p>13</p> </td> </tr></tbody></table>
+| Nº | CONTEÚDO | FORMATO | TAMANHO<br>MÍNIMO | TAMANHO<br>MÁXIMO |
+| --- | --- | --- | --- | --- |
+| 01 | Tipo "2" (Injeção de Energia) | N | 1 | 1 |
+| 02 | Número da Instalação | X | 1 | 12 |
+| 03 | CNPJ ou CPF | N | 11 | 14 |
+| 04 | IE | X | 6 | 14 |
+| 05 | Nome ou denominação | X | 3 | 35 |
+| 06 | Endereço | X | 3 | 50 |
+| 07 | CEP | X | 9 | 9 |
+| 08 | Bairro | X | 1 | 30 |
+| 09 | Município | X | 1 | 30 |
+| 10 | UF | X | 2 | 2 |
+| 11 | Qtde. de energia injetada (kWh)(c/ 3 decimais) | V | 4 | 13 |
+| 12 | Valor Total (com 2 decimais) | V | 4 | 13 |
 
 4.2. Observações sobre o Registro de Controle
 

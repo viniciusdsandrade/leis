@@ -29,8 +29,34 @@ LEONARDO MONTEIRO DE SOUZA TOSTES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.764.338-**</p></td>      <td rowspan="1" colspan="1"><p>Ester de Almeida Souza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.123.224-**</p></td>      <td rowspan="1" colspan="1"><p>Geraldo Magela de Andrade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.211.291-**</p></td>      <td rowspan="1" colspan="1"><p>Josefa Nascimento-Rocha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.420.716-**</p></td>      <td rowspan="1" colspan="1"><p>Ruperto Benjamin Cabanellas Veja</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.967.290-**</p></td>      <td rowspan="1" colspan="1"><p>Luiz Airton Consalter</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.870.619-**</p></td>      <td rowspan="1" colspan="1"><p>Marco Aurélio Nunes da Silveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.998.736-**</p></td>      <td rowspan="1" colspan="1"><p>Luis Oscar de Araujo Porto Henriques</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.556.209-**</p></td>      <td rowspan="1" colspan="1"><p>Umberto Klock</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.956.533-**</p></td>      <td rowspan="1" colspan="1"><p>Fernando Antonio Mota Trinta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.283.778-**</p></td>      <td rowspan="1" colspan="1"><p>Valeria Luders</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.744.036-**</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo de Araújo Soares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.638.276-**</p></td>      <td rowspan="1" colspan="1"><p>Carlos Henrique Vianna de Andrade</p></td>     </tr>    </tbody>   </table>
+| CPF | NOME |
+| --- | --- |
+| \*\*\*.764.338-\*\* | Ester de Almeida Souza |
+| \*\*\*.123.224-\*\* | Geraldo Magela de Andrade |
+| \*\*\*.211.291-\*\* | Josefa Nascimento-Rocha |
+| \*\*\*.420.716-\*\* | Ruperto Benjamin Cabanellas Veja |
+| \*\*\*.967.290-\*\* | Luiz Airton Consalter |
+| \*\*\*.870.619-\*\* | Marco Aurélio Nunes da Silveira |
+| \*\*\*.998.736-\*\* | Luis Oscar de Araujo Porto Henriques |
+| \*\*\*.556.209-\*\* | Umberto Klock |
+| \*\*\*.956.533-\*\* | Fernando Antonio Mota Trinta |
+| \*\*\*.283.778-\*\* | Valeria Luders |
+| \*\*\*.744.036-\*\* | Rodrigo de Araújo Soares |
+| \*\*\*.638.276-\*\* | Carlos Henrique Vianna de Andrade |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.574.284-**</p></td>      <td rowspan="1" colspan="1"><p>Shirlayne Silvana Umbelino de Barros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.774.611-**</p></td>      <td rowspan="1" colspan="1"><p>Gleydson Ferreira de Melo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.876.318-**</p></td>      <td rowspan="1" colspan="1"><p>Paulo Cesar de Macedo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.006.898-**</p></td>      <td rowspan="1" colspan="1"><p>Marco Antonio De Araujo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.969.644-**</p></td>      <td rowspan="1" colspan="1"><p>Thiago Marcson de Lima</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.270.986-**</p></td>      <td rowspan="1" colspan="1"><p>Marcos Vinicius de Souza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.563.249-**</p></td>      <td rowspan="1" colspan="1"><p>Ewerson Valmor Klettenberg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.833.866-**</p></td>      <td rowspan="1" colspan="1"><p>Fabricio Moreira Monteiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.191.287-**</p></td>      <td rowspan="1" colspan="1"><p>Raquel Lima Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.943.619-**</p></td>      <td rowspan="1" colspan="1"><p>Pierre André de Souza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.154.658-**</p></td>      <td rowspan="1" colspan="1"><p>Lincoln Villas Boas Macena</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>***.678.078-**</p></td>      <td rowspan="1" colspan="1"><p>Luiz Fernando Teixeira Soares Ribeiro</p></td>     </tr>    </tbody>   </table>
+| CPF | NOME |
+| --- | --- |
+| \*\*\*.574.284-\*\* | Shirlayne Silvana Umbelino de Barros |
+| \*\*\*.774.611-\*\* | Gleydson Ferreira de Melo |
+| \*\*\*.876.318-\*\* | Paulo Cesar de Macedo |
+| \*\*\*.006.898-\*\* | Marco Antonio De Araujo |
+| \*\*\*.969.644-\*\* | Thiago Marcson de Lima |
+| \*\*\*.270.986-\*\* | Marcos Vinicius de Souza |
+| \*\*\*.563.249-\*\* | Ewerson Valmor Klettenberg |
+| \*\*\*.833.866-\*\* | Fabricio Moreira Monteiro |
+| \*\*\*.191.287-\*\* | Raquel Lima Oliveira |
+| \*\*\*.943.619-\*\* | Pierre André de Souza |
+| \*\*\*.154.658-\*\* | Lincoln Villas Boas Macena |
+| \*\*\*.678.078-\*\* | Luiz Fernando Teixeira Soares Ribeiro |

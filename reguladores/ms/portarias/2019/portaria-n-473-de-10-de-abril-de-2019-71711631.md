@@ -39,7 +39,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 3 51 05 SP 10</p></td></tr><tr><td><p>II - Denominação: Hospital das Clínicas da Faculdade de Medicina de Botucatu</p></td></tr><tr><td><p>III - CNPJ: 12.474.705/0001-20</p></td></tr><tr><td><p>IV - CNES: 2748223</p></td></tr><tr><td><p>V - Endereço: Av. Professor Mario Rubens Guimarães Montenegro, s/n, Bairro: Campus, Botucatu/SP, CEP: 18.618-687.</p></td></tr></table>
+I - Nº do SNT: 3 51 05 SP 10
+
+II - Denominação: Hospital das Clínicas da Faculdade de Medicina de Botucatu
+
+III - CNPJ: 12.474.705/0001-20
+
+IV - CNES: 2748223
+
+V - Endereço: Av. Professor Mario Rubens Guimarães Montenegro, s/n, Bairro: Campus, Botucatu/SP, CEP: 18.618-687.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

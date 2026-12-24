@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.076050/2014-01</p></td>      <td rowspan="1" colspan="1"><p>XXX.661.141-XX</p></td>      <td rowspan="1" colspan="1"><p>DIANGLIS BECERRA ROMERO</p></td>      <td rowspan="1" colspan="1"><p>2905842</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>CANAVIEIRAS</p></td>      <td rowspan="1" colspan="1"><p>03/01/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.037839/2014-38</p></td>      <td rowspan="1" colspan="1"><p>XXX.180.751-XX</p></td>      <td rowspan="1" colspan="1"><p>SILVIO ELENO DIAZ LOPEZ</p></td>      <td rowspan="1" colspan="1"><p>2905808</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>ACAJUTIBA</p></td>      <td rowspan="1" colspan="1"><p>12/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.076050/2014-01 | XXX.661.141-XX | DIANGLIS BECERRA ROMERO | 2905842 | BA | CANAVIEIRAS | 03/01/2024 |
+| 25000.037839/2014-38 | XXX.180.751-XX | SILVIO ELENO DIAZ LOPEZ | 2905808 | BA | ACAJUTIBA | 12/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.076050/2014-01</p></td>      <td rowspan="1" colspan="1"><p>XXX.661.141-XX</p></td>      <td rowspan="1" colspan="1"><p>DIANGLIS BECERRA ROMERO</p></td>      <td rowspan="1" colspan="1"><p>2905842</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>ACAJUTIBA</p></td>      <td rowspan="1" colspan="1"><p>13/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.037839/2014-38</p></td>      <td rowspan="1" colspan="1"><p>XXX.180.751-XX</p></td>      <td rowspan="1" colspan="1"><p>SILVIO ELENO DIAZ LOPEZ</p></td>      <td rowspan="1" colspan="1"><p>2905808</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>CANAVIEIRAS</p></td>      <td rowspan="1" colspan="1"><p>15/11/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.076050/2014-01 | XXX.661.141-XX | DIANGLIS BECERRA ROMERO | 2905842 | BA | ACAJUTIBA | 13/11/2024 |
+| 25000.037839/2014-38 | XXX.180.751-XX | SILVIO ELENO DIAZ LOPEZ | 2905808 | BA | CANAVIEIRAS | 15/11/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -29,4 +29,6 @@ FELIPE PROENÇO DE OLIVEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.220942/2018-71</p></td>      <td rowspan="1" colspan="1"><p>XXX.111.491-XX</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL DE MOURA SILVA</p></td>      <td rowspan="1" colspan="1"><p>5200793</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>MONTIVIDIU</p></td>      <td rowspan="1" colspan="1"><p>08/05/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.220942/2018-71 | XXX.111.491-XX | RAFAEL DE MOURA SILVA | 5200793 | GO | MONTIVIDIU | 08/05/2023 |

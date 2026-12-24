@@ -35,11 +35,27 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 01 10 SP 20</p></td></tr><tr><td><p>II - denominação: Unimed de Bauru Cooperativa de Trabalho Médico</p></td></tr><tr><td><p>III - CNPJ: 44.456.036/0003-11</p></td></tr><tr><td><p>IV - CNES: 2790661</p></td></tr><tr><td><p>V - endereço: Avenida Dr. Arnaldo Prado Curvello, nº 10-110, Bairro: Parque Santa Terezinha, Bauru/SP, CEP: 17.055-210.</p></td></tr></table>
+I - Nº do SNT: 2 01 10 SP 20
+
+II - denominação: Unimed de Bauru Cooperativa de Trabalho Médico
+
+III - CNPJ: 44.456.036/0003-11
+
+IV - CNES: 2790661
+
+V - endereço: Avenida Dr. Arnaldo Prado Curvello, nº 10-110, Bairro: Parque Santa Terezinha, Bauru/SP, CEP: 17.055-210.
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 01 00 SC 04</p></td></tr><tr><td><p>II - denominação: Associação Congregação de Santa Catarina Hospital Santa Isabel</p></td></tr><tr><td><p>III - CNPJ: 60.922.168/0052-26</p></td></tr><tr><td><p>IV - CNES: 2558246</p></td></tr><tr><td><p>V - endereço: Rua Marechal Floriano Peixoto, nº 300, Bairro: Centro, Blumenau/SC, CEP: 89.010-906.</p></td></tr></table>
+I - Nº do SNT: 2 01 00 SC 04
+
+II - denominação: Associação Congregação de Santa Catarina Hospital Santa Isabel
+
+III - CNPJ: 60.922.168/0052-26
+
+IV - CNES: 2558246
+
+V - endereço: Rua Marechal Floriano Peixoto, nº 300, Bairro: Centro, Blumenau/SC, CEP: 89.010-906.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano aos estabelecimentos de saúde a seguir identificados:
 
@@ -47,11 +63,27 @@ CÓRNEA/ESCLERA: 24.07
 
 BAHIA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 01 BA 03</p></td></tr><tr><td><p>II - denominação: Brasil Memorial S/A Empreendimentos e Participações</p></td></tr><tr><td><p>III - CNPJ: 01.519.101/0001-36</p></td></tr><tr><td><p>IV - CNES: 3144682</p></td></tr><tr><td><p>V - endereço: Rua Altino Serbeto de Barros, nº 119, Bairro: Itaigara, Salvador/BA, CEP: 41.830-907.</p></td></tr></table>
+I - Nº do SNT: 2 11 01 BA 03
+
+II - denominação: Brasil Memorial S/A Empreendimentos e Participações
+
+III - CNPJ: 01.519.101/0001-36
+
+IV - CNES: 3144682
+
+V - endereço: Rua Altino Serbeto de Barros, nº 119, Bairro: Itaigara, Salvador/BA, CEP: 41.830-907.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 09 SP 12</p></td></tr><tr><td><p>II - denominação: Santa Casa de Misericórdia de Assis</p></td></tr><tr><td><p>III - CNPJ: 44.364.826/0001-05</p></td></tr><tr><td><p>IV - CNES: 2081083</p></td></tr><tr><td><p>V - endereço: Praça Dr. Simphronio Alves Santos, nº 166, Bairro: Centro, Assis/SP, CEP: 19.814-015.</p></td></tr></table>
+I - Nº do SNT: 2 11 09 SP 12
+
+II - denominação: Santa Casa de Misericórdia de Assis
+
+III - CNPJ: 44.364.826/0001-05
+
+IV - CNES: 2081083
+
+V - endereço: Praça Dr. Simphronio Alves Santos, nº 166, Bairro: Centro, Assis/SP, CEP: 19.814-015.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de rim às equipes de saúde a seguir identificadas:
 
@@ -59,11 +91,89 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 10 SP 33</p></td></tr><tr><td><p>II - responsável técnico: Aparecido Donizeti Agostinho, urologista, CRM 64222;</p><p>III - membro: André Lopes da Silva, nefrologista, CRM 124433;</p><p>IV - membro: Antônio de Paula Leal Galesso, urologista, CRM 12645;</p></td></tr><tr><td><p>V - membro: Carlos Alberto Monte Gobbo, urologista, CRM 48589;</p><p>VI - membro: Enidélcio de Jesus Sartori, urologista, CRM 46347;</p><p>VII - membro: Marcelo de Paula Galesso, urologista, CRM 88197;</p><p>VIII - membro: Maria Regina Trotta Pinheiro, nefrologista, CRM 35322;</p></td></tr><tr><td><p>IX - membro: Mario Wilson Usó Ruiz, urologista, CRM 21486;</p><p>IX - membro: Paulo César Marques, urologista, CRM 68180;</p><p>IX - membro: Sílvia Lilian de Andrade Neiva Bettoni, nefrologista, CRM 49315;</p></td></tr><tr><td><p>IX - membro: Tereza Maria Speranza Faifer, nefrologista, CRM 37534.</p></td></tr></table>
+I - Nº do SNT 1 01 10 SP 33
+
+II - responsável técnico: Aparecido Donizeti Agostinho, urologista, CRM 64222;
+
+III - membro: André Lopes da Silva, nefrologista, CRM 124433;
+
+IV - membro: Antônio de Paula Leal Galesso, urologista, CRM 12645;
+
+V - membro: Carlos Alberto Monte Gobbo, urologista, CRM 48589;
+
+VI - membro: Enidélcio de Jesus Sartori, urologista, CRM 46347;
+
+VII - membro: Marcelo de Paula Galesso, urologista, CRM 88197;
+
+VIII - membro: Maria Regina Trotta Pinheiro, nefrologista, CRM 35322;
+
+IX - membro: Mario Wilson Usó Ruiz, urologista, CRM 21486;
+
+IX - membro: Paulo César Marques, urologista, CRM 68180;
+
+IX - membro: Sílvia Lilian de Andrade Neiva Bettoni, nefrologista, CRM 49315;
+
+IX - membro: Tereza Maria Speranza Faifer, nefrologista, CRM 37534.
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 00 SC 05</p><p>II - responsável técnico: Denise Rodrigues Simão, nefrologista, CRM 5431;</p><p>III - membro: Ariane Karen de Sousa, nefrologista, CRM 17041;</p></td></tr><tr><td><p>IV - membro: Bruna Isabel Tontini, nefrologista, CRM 14955;</p><p>V - membro: Roberto Benvenutti, nefrologista, CRM 4356;</p><p>VI - membro: Humberto Rebello Narciso, nefrologista, CRM 1147;</p><p>VII - membro: Luis Cláudio Francalacci, nefrologista, CRM 8945;</p></td></tr><tr><td><p>VIII - membro: Itamar Thomé Vieira, nefrologista, CRM 14651;</p><p>IX - membro: Vera Lúcia Di Jura Vieira, nefrologista, CRM 15010;</p><p>X - membro: John Edney dos Santos, urologista, CRM 8697;</p><p>XI - membro: Rodrigo Monnerat, urologista, CRM 7107;</p></td></tr><tr><td><p>XII - membro: Daniel Engel da Cunha, urologista, CRM 10510;</p><p>XIII - membro: José Carlos Arenhart, urologista, CRM 2501;</p><p>XIV - membro: Adilson Paulo Pilger, anestesiologista, CRM 6319;</p><p>XV - membro: Alessandro Duarte Gonçalves, anestesiologista, CRM 15001;</p></td></tr><tr><td><p>XVI - membro: Camila Zanin Carneiro, anestesiologista, CRM 20398;</p><p>XVII - membro: Christiano Magno de Barros Sousa, anestesiologista, CRM 20396;</p><p>XVIII - membro: Douglas Lopes Branco, anestesiologista, CRM 10972;</p></td></tr><tr><td><p>XIX - membro: Dubês Sônego, anestesiologista, CRM 1184;</p><p>XX - membro: Fábio Sant'Ana Cardoso, anestesiologista, CRM 11796;</p><p>XXI - membro: Fernando Henrique dos Santos Poli Silva, anestesiologista, CRM 16193;</p></td></tr><tr><td><p>XXII - membro: Jaqueline Akemi Okada, anestesiologista, CRM 8513;</p><p>XXIII - membro: Lívia Carolina Paulilo Bazan Poli, anestesiologista, CRM 18053;</p></td></tr><tr><td><p>XXIV - membro: Márcio Antônio de Almeida Barreira, anestesiologista, CRM 16979;</p><p>XXV - membro: Marco Antônio de Almeida Rodrigues, anestesiologista, CRM 12265;</p></td></tr><tr><td><p>XXVI - membro: Marcus Vinícius Campos Rosa, anestesiologista, CRM 4204;</p><p>XXVII - membro: Mônica Wrobel Fiorini, anestesiologista, CRM 14558;</p></td></tr><tr><td><p>XXVIII - membro: Paulo Oscar Baier Filho, anestesiologista, CRM 8020;</p><p>XXIX - membro: Philip Mendes Lawall, anestesiologista, CRM 20105.</p></td></tr></table>
+I - Nº do SNT 1 01 00 SC 05
+
+II - responsável técnico: Denise Rodrigues Simão, nefrologista, CRM 5431;
+
+III - membro: Ariane Karen de Sousa, nefrologista, CRM 17041;
+
+IV - membro: Bruna Isabel Tontini, nefrologista, CRM 14955;
+
+V - membro: Roberto Benvenutti, nefrologista, CRM 4356;
+
+VI - membro: Humberto Rebello Narciso, nefrologista, CRM 1147;
+
+VII - membro: Luis Cláudio Francalacci, nefrologista, CRM 8945;
+
+VIII - membro: Itamar Thomé Vieira, nefrologista, CRM 14651;
+
+IX - membro: Vera Lúcia Di Jura Vieira, nefrologista, CRM 15010;
+
+X - membro: John Edney dos Santos, urologista, CRM 8697;
+
+XI - membro: Rodrigo Monnerat, urologista, CRM 7107;
+
+XII - membro: Daniel Engel da Cunha, urologista, CRM 10510;
+
+XIII - membro: José Carlos Arenhart, urologista, CRM 2501;
+
+XIV - membro: Adilson Paulo Pilger, anestesiologista, CRM 6319;
+
+XV - membro: Alessandro Duarte Gonçalves, anestesiologista, CRM 15001;
+
+XVI - membro: Camila Zanin Carneiro, anestesiologista, CRM 20398;
+
+XVII - membro: Christiano Magno de Barros Sousa, anestesiologista, CRM 20396;
+
+XVIII - membro: Douglas Lopes Branco, anestesiologista, CRM 10972;
+
+XIX - membro: Dubês Sônego, anestesiologista, CRM 1184;
+
+XX - membro: Fábio Sant'Ana Cardoso, anestesiologista, CRM 11796;
+
+XXI - membro: Fernando Henrique dos Santos Poli Silva, anestesiologista, CRM 16193;
+
+XXII - membro: Jaqueline Akemi Okada, anestesiologista, CRM 8513;
+
+XXIII - membro: Lívia Carolina Paulilo Bazan Poli, anestesiologista, CRM 18053;
+
+XXIV - membro: Márcio Antônio de Almeida Barreira, anestesiologista, CRM 16979;
+
+XXV - membro: Marco Antônio de Almeida Rodrigues, anestesiologista, CRM 12265;
+
+XXVI - membro: Marcus Vinícius Campos Rosa, anestesiologista, CRM 4204;
+
+XXVII - membro: Mônica Wrobel Fiorini, anestesiologista, CRM 14558;
+
+XXVIII - membro: Paulo Oscar Baier Filho, anestesiologista, CRM 8020;
+
+XXIX - membro: Philip Mendes Lawall, anestesiologista, CRM 20105.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e alogênico não aparentado aos estabelecimentos de saúde a seguir identificados:
 
@@ -71,7 +181,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 21 16 SP 01</p></td></tr><tr><td><p>II - denominação: Hospital Santos Dumont</p></td></tr><tr><td><p>III - CNPJ: 60.214.517/0016-91</p></td></tr><tr><td><p>IV - CNES: 6492398</p></td></tr><tr><td><p>V - endereço: Avenida Tivoli, nº 336, Bairro: Vila Bethânia, São José dos Campos/SP, CEP: 12.245-481.</p></td></tr></table>
+I - Nº do SNT: 2 21 16 SP 01
+
+II - denominação: Hospital Santos Dumont
+
+III - CNPJ: 60.214.517/0016-91
+
+IV - CNES: 6492398
+
+V - endereço: Avenida Tivoli, nº 336, Bairro: Vila Bethânia, São José dos Campos/SP, CEP: 12.245-481.
 
 **Art. 5°** Fica concedida autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -79,7 +197,21 @@ CORAÇÃO: 24.11
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 03 18 CE 01</p></td></tr><tr><td><p>II - responsável técnico: José Glauco Lobo Filho, cirurgião cardiovascular, CRM 1921;</p><p>III - membro: Jair Alves Pereira, cardiologista, CRM 15517;</p><p>IV - membro: Fabiano Gonsalves Jucá, cirurgião cardiovascular, CRM 7272;</p></td></tr><tr><td><p>V - membro: Rafael Pontes de Siqueira, cirurgião torácico, CRM 7535;</p><p>VI - membro: Israel Lopes de Medeiros, cirurgião torácico, CRM 9079;</p></td></tr><tr><td><p>VII - membro: João Victor Lopes Damasceno, anestesiologista, CRM 10325;</p><p>VIII - membro: Geraldo Gonsalves da Silveira, anestesiologista, CRM 5138.</p></td></tr></table>
+I - Nº do SNT 1 03 18 CE 01
+
+II - responsável técnico: José Glauco Lobo Filho, cirurgião cardiovascular, CRM 1921;
+
+III - membro: Jair Alves Pereira, cardiologista, CRM 15517;
+
+IV - membro: Fabiano Gonsalves Jucá, cirurgião cardiovascular, CRM 7272;
+
+V - membro: Rafael Pontes de Siqueira, cirurgião torácico, CRM 7535;
+
+VI - membro: Israel Lopes de Medeiros, cirurgião torácico, CRM 9079;
+
+VII - membro: João Victor Lopes Damasceno, anestesiologista, CRM 10325;
+
+VIII - membro: Geraldo Gonsalves da Silveira, anestesiologista, CRM 5138.
 
 **Art. 6°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -87,7 +219,19 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 16 SP 05</p></td></tr><tr><td><p>II - responsável técnico: Leila Maria Magalhães Pessoa de Melo, hematologista e hemoterapeuta, CRM 95885;</p></td></tr><tr><td><p>III - membro: Ana Alice Monteiro Zung hematologista e hemoterapeuta, CRM 109260;</p><p>IV - membro: Ana Lucia Ipollito Carbonell, hematologista e hemoterapeuta, CRM 75485;</p></td></tr><tr><td><p>V - membro: Carla Cecília Mulin, hematologista e hemoterapeuta, CRM 110613 ;</p><p>VI - membro: Júlia Mota Leite, hematologista e hemoterapeuta, CRM 145961;</p></td></tr><tr><td><p>VII - membro: Maira de Assis Barbosa, hematologista e hemoterapeuta, CRM 114449.</p></td></tr></table>
+I - Nº do SNT: 1 21 16 SP 05
+
+II - responsável técnico: Leila Maria Magalhães Pessoa de Melo, hematologista e hemoterapeuta, CRM 95885;
+
+III - membro: Ana Alice Monteiro Zung hematologista e hemoterapeuta, CRM 109260;
+
+IV - membro: Ana Lucia Ipollito Carbonell, hematologista e hemoterapeuta, CRM 75485;
+
+V - membro: Carla Cecília Mulin, hematologista e hemoterapeuta, CRM 110613 ;
+
+VI - membro: Júlia Mota Leite, hematologista e hemoterapeuta, CRM 145961;
+
+VII - membro: Maira de Assis Barbosa, hematologista e hemoterapeuta, CRM 114449.
 
 **Art. 7°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

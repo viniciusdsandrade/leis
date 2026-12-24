@@ -39,4 +39,14 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>Município/Estado</p></td><td><p>Valor anual (R$)</p></td></tr><tr><td><p>150080</p></td><td><p>Ananindeua</p></td><td><p>10.200.000,00</p></td></tr><tr><td><p>150140</p></td><td><p>Belém</p></td><td><p>27.189.307,44</p></td></tr><tr><td><p>150240</p></td><td><p>Castanhal</p></td><td><p>7.154.442,12</p></td></tr><tr><td><p>150420</p></td><td><p>Marabá</p></td><td><p>6.561.304,08</p></td></tr><tr><td><p>150680</p></td><td><p>Santarém</p></td><td><p>1.966.687,20</p></td></tr><tr><td><p>150812</p></td><td><p>Ulianópolis</p></td><td><p>5.356.618,92</p></td></tr><tr><td><p>Total Gestão Municipal</p></td><td><p>58.428.359,76</p></td></tr><tr><td><p>150000</p></td><td><p>Gestão Estadual</p></td><td><p>19.328.373,60</p></td></tr><tr><td><p>Total Estado</p></td><td><p>77.756.733,36</p></td></tr></table>
+| IBGE | Município/Estado | Valor anual (R$) |
+| --- | --- | --- |
+| 150080 | Ananindeua | 10.200.000,00 |
+| 150140 | Belém | 27.189.307,44 |
+| 150240 | Castanhal | 7.154.442,12 |
+| 150420 | Marabá | 6.561.304,08 |
+| 150680 | Santarém | 1.966.687,20 |
+| 150812 | Ulianópolis | 5.356.618,92 |
+| Total Gestão Municipal | 58.428.359,76 |  |
+| 150000 | Gestão Estadual | 19.328.373,60 |
+| Total Estado | 77.756.733,36 |  |

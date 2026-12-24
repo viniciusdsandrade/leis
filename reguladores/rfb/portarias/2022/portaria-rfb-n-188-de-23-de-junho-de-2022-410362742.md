@@ -31,7 +31,42 @@ ANEXO I(Anexo I da Portaria RFB nº 34, de 14 de maio de 2021)
 
 CADASTRO DE PESSOAS FÍSICAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Dados básicos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1</p></td>      <td rowspan="1" colspan="1"><p>Número de inscrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3</p></td>      <td rowspan="1" colspan="1"><p>Nome da mãe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.4</p></td>      <td rowspan="1" colspan="1"><p>Situação cadastral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5</p></td>      <td rowspan="1" colspan="1"><p>Data de nascimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.6</p></td>      <td rowspan="1" colspan="1"><p>Data de inscrição do CPF (se houver)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7</p></td>      <td rowspan="1" colspan="1"><p>Data da última operação de atualização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.8</p></td>      <td rowspan="1" colspan="1"><p>Sexo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9</p></td>      <td rowspan="1" colspan="1"><p>Ano do óbito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.10</p></td>      <td rowspan="1" colspan="1"><p>Indicativo de estrangeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.11</p></td>      <td rowspan="1" colspan="1"><p>Naturalidade (Município/UF)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.12</p></td>      <td rowspan="1" colspan="1"><p>Nacionalidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.13</p></td>      <td rowspan="1" colspan="1"><p>Indicativo de residente no exterior (Regra de tributação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.14</p></td>      <td rowspan="1" colspan="1"><p>Código do País, caso seja residente no exterior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.15</p></td>      <td rowspan="1" colspan="1"><p>Nome do País, caso seja residente no exterior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.16</p></td>      <td rowspan="1" colspan="1"><p>Nome Social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.17</p></td>      <td rowspan="1" colspan="1"><p>Data da Situação Cadastral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Localização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1</p></td>      <td rowspan="1" colspan="1"><p>Tipo/Nome Logradouro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.2</p></td>      <td rowspan="1" colspan="1"><p>Número da Habitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3</p></td>      <td rowspan="1" colspan="1"><p>Complemento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4</p></td>      <td rowspan="1" colspan="1"><p>Bairro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.5</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.6</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.7</p></td>      <td rowspan="1" colspan="1"><p>CEP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.8</p></td>      <td rowspan="1" colspan="1"><p>Unidade administrativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Ocupação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.1</p></td>      <td rowspan="1" colspan="1"><p>Ocupação Principal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.2</p></td>      <td rowspan="1" colspan="1"><p>Natureza da Ocupação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.3</p></td>      <td rowspan="1" colspan="1"><p>Exercício a que se referem a natureza da ocupação e código da ocupação principal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Contatos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1</p></td>      <td rowspan="1" colspan="1"><p>Telefone</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.2</p></td>      <td rowspan="1" colspan="1"><p>E-mail</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.3</p></td>      <td rowspan="1" colspan="1"><p>DDI (DDD) nº telefone</p></td>     </tr>    </tbody>   </table>
+| 1 | Dados básicos |
+| --- | --- |
+| 1.1 | Número de inscrição |
+| 1.2 | Nome |
+| 1.3 | Nome da mãe |
+| 1.4 | Situação cadastral |
+| 1.5 | Data de nascimento |
+| 1.6 | Data de inscrição do CPF (se houver) |
+| 1.7 | Data da última operação de atualização |
+| 1.8 | Sexo |
+| 1.9 | Ano do óbito |
+| 1.10 | Indicativo de estrangeiro |
+| 1.11 | Naturalidade (Município/UF) |
+| 1.12 | Nacionalidade |
+| 1.13 | Indicativo de residente no exterior (Regra de tributação) |
+| 1.14 | Código do País, caso seja residente no exterior |
+| 1.15 | Nome do País, caso seja residente no exterior |
+| 1.16 | Nome Social |
+| 1.17 | Data da Situação Cadastral |
+| 2 | Localização |
+| 2.1 | Tipo/Nome Logradouro |
+| 2.2 | Número da Habitação |
+| 2.3 | Complemento |
+| 2.4 | Bairro |
+| 2.5 | Município |
+| 2.6 | UF |
+| 2.7 | CEP |
+| 2.8 | Unidade administrativa |
+| 3 | Ocupação |
+| 3.1 | Ocupação Principal |
+| 3.2 | Natureza da Ocupação |
+| 3.3 | Exercício a que se referem a natureza da ocupação e código da ocupação principal |
+| 4 | Contatos |
+| 4.1 | Telefone |
+| 4.2 | E-mail |
+| 4.3 | DDI (DDD) nº telefone |
 
 ## ANEXO II
 
@@ -39,7 +74,81 @@ CADASTRO DE PESSOAS FÍSICAS
 
 CADASTRO NACIONAL DE PESSOAS JURÍDICAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Dados da Entidade/Empresa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1</p></td>      <td rowspan="1" colspan="1"><p>Dados Cadastrais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.1</p></td>      <td rowspan="1" colspan="1"><p>CNPJ base com 8 posições</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.2</p></td>      <td rowspan="1" colspan="1"><p>Nome Empresarial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.3</p></td>      <td rowspan="1" colspan="1"><p>Natureza Jurídica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.4</p></td>      <td rowspan="1" colspan="1"><p>Data de Constituição da Entidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.5</p></td>      <td rowspan="1" colspan="1"><p>Porte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.6</p></td>      <td rowspan="1" colspan="1"><p>Capital Social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.7</p></td>      <td rowspan="1" colspan="1"><p>Código Situação Cadastral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.8</p></td>      <td rowspan="1" colspan="1"><p>Motivo Situação Cadastral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.9</p></td>      <td rowspan="1" colspan="1"><p>Data Situação Cadastral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.10</p></td>      <td rowspan="1" colspan="1"><p>Situação Especial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.11</p></td>      <td rowspan="1" colspan="1"><p>Data Situação Especial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.12</p></td>      <td rowspan="1" colspan="1"><p>Número NIRE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2</p></td>      <td rowspan="1" colspan="1"><p>Representante da Entidade no CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.1</p></td>      <td rowspan="1" colspan="1"><p>Código de Qualificação Representante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.2</p></td>      <td rowspan="1" colspan="1"><p>CPF Representante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.3</p></td>      <td rowspan="1" colspan="1"><p>Nome Representante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.4</p></td>      <td rowspan="1" colspan="1"><p>Data de Inclusão do Representante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3</p></td>      <td rowspan="1" colspan="1"><p>Integrantes do Quadro de Sócios e Administradores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3.1</p></td>      <td rowspan="1" colspan="1"><p>Código de Qualificação dos Integrantes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3.2</p></td>      <td rowspan="1" colspan="1"><p>Tipo: CPF/CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3.3</p></td>      <td rowspan="1" colspan="1"><p>Nome do Integrante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3.4</p></td>      <td rowspan="1" colspan="1"><p>Data de inclusão do Integrante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3.5</p></td>      <td rowspan="1" colspan="1"><p>Código País, se estrangeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3.6</p></td>      <td rowspan="1" colspan="1"><p>CPF Representante Legal do Integrante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3.7</p></td>      <td rowspan="1" colspan="1"><p>Código da Qualificação Representante Legal do Integrante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.4</p></td>      <td rowspan="1" colspan="1"><p>Ente Federativo Responsável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5</p></td>      <td rowspan="1" colspan="1"><p>Operações de Sucessão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5.1</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Sucedida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5.2</p></td>      <td rowspan="1" colspan="1"><p>Código Operação Sucedida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5.3</p></td>      <td rowspan="1" colspan="1"><p>Data Evento Sucedida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5.4</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Sucessora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5.5</p></td>      <td rowspan="1" colspan="1"><p>Código Operação Sucessora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.5.6</p></td>      <td rowspan="1" colspan="1"><p>Data Evento Sucessora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Dados do Estabelecimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1</p></td>      <td rowspan="1" colspan="1"><p>Identificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1.1</p></td>      <td rowspan="1" colspan="1"><p>Indicador Matriz ou Filial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1.2</p></td>      <td rowspan="1" colspan="1"><p>CNPJ do Estabelecimento (14 posições)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1.3</p></td>      <td rowspan="1" colspan="1"><p>Título do Estabelecimento (nome fantasia)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1.4</p></td>      <td rowspan="1" colspan="1"><p>Código Situação Cadastral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1.5</p></td>      <td rowspan="1" colspan="1"><p>Motivo da Situação Cadastral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1.6</p></td>      <td rowspan="1" colspan="1"><p>Data da Situação Cadastral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1.7</p></td>      <td rowspan="1" colspan="1"><p>Data de Abertura do Estabelecimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.2</p></td>      <td rowspan="1" colspan="1"><p>Tipo do Órgão de Registro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3</p></td>      <td rowspan="1" colspan="1"><p>Localização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3.1</p></td>      <td rowspan="1" colspan="1"><p>Tipo Logradouro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3.2</p></td>      <td rowspan="1" colspan="1"><p>Nome/Número Logradouro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3.3</p></td>      <td rowspan="1" colspan="1"><p>Complemento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3.4</p></td>      <td rowspan="1" colspan="1"><p>Bairro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3.5</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3.6</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3.7</p></td>      <td rowspan="1" colspan="1"><p>CEP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3.8</p></td>      <td rowspan="1" colspan="1"><p>País, caso o estabelecimento seja domiciliado no exterior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.3.9</p></td>      <td rowspan="1" colspan="1"><p>Cidade do Exterior, caso o estabelecimento seja domiciliado no exterior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4</p></td>      <td rowspan="1" colspan="1"><p>Contatos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.1</p></td>      <td rowspan="1" colspan="1"><p>Telefone (DDD + número)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.2</p></td>      <td rowspan="1" colspan="1"><p>E-mail</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.5</p></td>      <td rowspan="1" colspan="1"><p>Atividade Econômica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.5.1</p></td>      <td rowspan="1" colspan="1"><p>Tipo de unidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.5.2</p></td>      <td rowspan="1" colspan="1"><p>Forma de atuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.5.3</p></td>      <td rowspan="1" colspan="1"><p>CNAE principal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.5.4</p></td>      <td rowspan="1" colspan="1"><p>CNAE secundárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.6</p></td>      <td rowspan="1" colspan="1"><p>Contabilista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.6.1</p></td>      <td rowspan="1" colspan="1"><p>Tipo CRC Contador PF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.6.2</p></td>      <td rowspan="1" colspan="1"><p>Classificação CRC Contador PF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.6.3</p></td>      <td rowspan="1" colspan="1"><p>Nº CRC Contador PF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.6.4</p></td>      <td rowspan="1" colspan="1"><p>Sigla UF CRC Contador PF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.6.5</p></td>      <td rowspan="1" colspan="1"><p>CPF Contador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.6.6</p></td>      <td rowspan="1" colspan="1"><p>Tipo CRC Contador PJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.6.7</p></td>      <td rowspan="1" colspan="1"><p>Classificação CRC Contador PJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.6.8</p></td>      <td rowspan="1" colspan="1"><p>Nº CRC Contador PJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.6.9</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Contador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.6.10</p></td>      <td rowspan="1" colspan="1"><p>Sigla UF CRC Contador PJ</p></td>     </tr>    </tbody>   </table>
+| 1 | Dados da Entidade/Empresa |
+| --- | --- |
+| 1.1 | Dados Cadastrais |
+| 1.1.1 | CNPJ base com 8 posições |
+| 1.1.2 | Nome Empresarial |
+| 1.1.3 | Natureza Jurídica |
+| 1.1.4 | Data de Constituição da Entidade |
+| 1.1.5 | Porte |
+| 1.1.6 | Capital Social |
+| 1.1.7 | Código Situação Cadastral |
+| 1.1.8 | Motivo Situação Cadastral |
+| 1.1.9 | Data Situação Cadastral |
+| 1.1.10 | Situação Especial |
+| 1.1.11 | Data Situação Especial |
+| 1.1.12 | Número NIRE |
+| 1.2 | Representante da Entidade no CNPJ |
+| 1.2.1 | Código de Qualificação Representante |
+| 1.2.2 | CPF Representante |
+| 1.2.3 | Nome Representante |
+| 1.2.4 | Data de Inclusão do Representante |
+| 1.3 | Integrantes do Quadro de Sócios e Administradores |
+| 1.3.1 | Código de Qualificação dos Integrantes |
+| 1.3.2 | Tipo: CPF/CNPJ |
+| 1.3.3 | Nome do Integrante |
+| 1.3.4 | Data de inclusão do Integrante |
+| 1.3.5 | Código País, se estrangeiro |
+| 1.3.6 | CPF Representante Legal do Integrante |
+| 1.3.7 | Código da Qualificação Representante Legal do Integrante |
+| 1.4 | Ente Federativo Responsável |
+| 1.5 | Operações de Sucessão |
+| 1.5.1 | CNPJ Sucedida |
+| 1.5.2 | Código Operação Sucedida |
+| 1.5.3 | Data Evento Sucedida |
+| 1.5.4 | CNPJ Sucessora |
+| 1.5.5 | Código Operação Sucessora |
+| 1.5.6 | Data Evento Sucessora |
+| 2 | Dados do Estabelecimento |
+| 2.1 | Identificação |
+| 2.1.1 | Indicador Matriz ou Filial |
+| 2.1.2 | CNPJ do Estabelecimento (14 posições) |
+| 2.1.3 | Título do Estabelecimento (nome fantasia) |
+| 2.1.4 | Código Situação Cadastral |
+| 2.1.5 | Motivo da Situação Cadastral |
+| 2.1.6 | Data da Situação Cadastral |
+| 2.1.7 | Data de Abertura do Estabelecimento |
+| 2.2 | Tipo do Órgão de Registro |
+| 2.3 | Localização |
+| 2.3.1 | Tipo Logradouro |
+| 2.3.2 | Nome/Número Logradouro |
+| 2.3.3 | Complemento |
+| 2.3.4 | Bairro |
+| 2.3.5 | Município |
+| 2.3.6 | UF |
+| 2.3.7 | CEP |
+| 2.3.8 | País, caso o estabelecimento seja domiciliado no exterior |
+| 2.3.9 | Cidade do Exterior, caso o estabelecimento seja domiciliado no exterior |
+| 2.4 | Contatos |
+| 2.4.1 | Telefone (DDD + número) |
+| 2.4.2 | E-mail |
+| 2.5 | Atividade Econômica |
+| 2.5.1 | Tipo de unidade |
+| 2.5.2 | Forma de atuação |
+| 2.5.3 | CNAE principal |
+| 2.5.4 | CNAE secundárias |
+| 2.6 | Contabilista |
+| 2.6.1 | Tipo CRC Contador PF |
+| 2.6.2 | Classificação CRC Contador PF |
+| 2.6.3 | Nº CRC Contador PF |
+| 2.6.4 | Sigla UF CRC Contador PF |
+| 2.6.5 | CPF Contador |
+| 2.6.6 | Tipo CRC Contador PJ |
+| 2.6.7 | Classificação CRC Contador PJ |
+| 2.6.8 | Nº CRC Contador PJ |
+| 2.6.9 | CNPJ Contador |
+| 2.6.10 | Sigla UF CRC Contador PJ |
 
 ## ANEXO III
 
@@ -47,4 +156,11 @@ CADASTRO NACIONAL DE PESSOAS JURÍDICAS
 
 CADASTRO SIMPLES NACIONAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Número do CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Data início da opção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Data fim da opção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Data início MEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Data fim MEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Ocupação Principal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Ocupações Secundárias</p></td>     </tr>    </tbody>   </table>
+| 1 | Número do CNPJ |
+| --- | --- |
+| 2 | Data início da opção |
+| 3 | Data fim da opção |
+| 4 | Data início MEI |
+| 5 | Data fim MEI |
+| 6 | Ocupação Principal |
+| 7 | Ocupações Secundárias |

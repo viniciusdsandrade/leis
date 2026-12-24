@@ -25,6 +25,9 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 455 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     SUPREMA EQUIPAMENTOS AUTOMAÇÃO COMERCIAL LTDA    </p>   </td>   <td>    <p>     05.518.900/0001-49    </p>   </td>   <td>    <p>     Av. Brasil - 3265 - Loja 01 - Bairro Brasil    </p>    <p>     Uberlândia - MG    </p>    <p>     CEP: 38.400-718    </p>   </td>  </tr><tr><td>    <p>     SOLRAC COM. SERVIÇOS DE MAQUINAS LTDA    </p>   </td>   <td>    <p>     05.234.041/0001-66    </p>   </td>   <td>    <p>     Rua Bulhões Marcial - 163-B    </p>    <p>     Cordovil - RJ    </p>    <p>     CEP: 21.010-370    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| SUPREMA EQUIPAMENTOS AUTOMAÇÃO COMERCIAL LTDA | 05.518.900/0001-49 | Av. Brasil - 3265 - Loja 01 - Bairro Brasil<br>Uberlândia - MG<br>CEP: 38.400-718 |
+| SOLRAC COM. SERVIÇOS DE MAQUINAS LTDA | 05.234.041/0001-66 | Rua Bulhões Marcial - 163-B<br>Cordovil - RJ<br>CEP: 21.010-370 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

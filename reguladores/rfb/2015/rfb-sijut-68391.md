@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68391/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68391/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68391"
-sha256_texto: "392e3e6efb61deb6048f98f62c32471bc3067ee704344fe910d9b5cd6af7c494"
+sha256_texto: "a6caf6dddacd099fc35dd87bc9e06518bb7647713e593260830a93fbd0b3b53d"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/JOA nº 63, de 2 de outubro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA/SC, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estarem configuradas as hipóteses de exclusão previstas nos incisos I e II do art.5º, da Lei n° 9.964, de 10 de abril de 2000 – Ausência de informações indiciárias de receitas e inadimplência de parcelas REFIS, com efeitos a partir de 01 de Novembro de 2015, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>82.803.115/0001-89</p>  		</td>  		<td>  			<p>LAZZAROTTI  			&amp;CIA LTDA – ME</p>  		</td>  		<td>  			<p>10925.721.638/2015-02</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | Processo |
+| --- | --- | --- |
+| 82.803.115/0001-89 | LAZZAROTTI &amp;CIA LTDA – ME | 10925.721.638/2015-02 |
 
 OTTO MARESCH
 

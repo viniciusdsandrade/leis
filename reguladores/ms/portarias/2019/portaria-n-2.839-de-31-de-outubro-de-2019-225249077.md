@@ -33,7 +33,11 @@ Considerando documentação apresentada pelo Estado de Santa Catarina em Propost
 
 **Art. 1º** Fica renovada a qualificação da Central de Regulação das Urgências (CRU) Blumenau (Vale do Itajaí) e Unidade de Suporte Avançado (USA), destinadas ao Serviço de Atendimento Móvel de Urgência (SAMU 192), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>420000</p></td><td><p>SC</p></td><td><p>Blumenau</p></td><td><p>6953751</p></td><td><p>Estadual</p></td><td><p>99419</p></td><td><p>CRU</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>271.488,00</p></td></tr><tr><td><p>420000</p></td><td><p>SC</p></td><td><p>Blumenau</p></td><td><p>7229577</p></td><td><p>Estadual</p></td><td><p>99423</p></td><td><p>USA</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>116.652,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>388.140,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 420000 | SC | Blumenau | 6953751 | Estadual | 99419 | CRU | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | 271.488,00 |
+| 420000 | SC | Blumenau | 7229577 | Estadual | 99423 | USA | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | 116.652,00 |
+| TOTAL | 388.140,00 |  |  |  |  |  |  |  |
 
 **Parágrafo único.** A qualificação será válida por dois anos, podendo ser renovada mediante novo processo de avaliação, de acordo com art. 928, da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

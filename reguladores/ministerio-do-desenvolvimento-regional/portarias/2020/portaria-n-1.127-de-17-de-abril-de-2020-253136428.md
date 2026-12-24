@@ -21,11 +21,15 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>RN</p></td><td><p>Extremoz</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>013</p></td><td><p>30/03/2020</p></td><td><p>59051.008503/2020-22</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RN | Extremoz | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 013 | 30/03/2020 | 59051.008503/2020-22 |
 
 **Art. 2º** Reconhecer a Situação de Emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>CE</p></td><td><p>Morada Nova</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>027</p></td><td><p>15/04/2020</p></td><td><p>59051.008464/2020-63</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| CE | Morada Nova | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 027 | 15/04/2020 | 59051.008464/2020-63 |
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação.
 

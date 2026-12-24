@@ -45,7 +45,15 @@ SÃO PAULO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT 3 52 05 SP 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I -Denominação: Associação Beneficente Hospital Universitário de Marília</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 09.528.436/0001-22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 5860490</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Doutor Próspero Cecílio Coimbra, nº 80, Bairro: Jardim São Gabriel, Marília/SP, CEP: 17.525-160.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT 3 52 05 SP 04
+
+I -Denominação: Associação Beneficente Hospital Universitário de Marília
+
+II - CNPJ: 09.528.436/0001-22
+
+III - CNES: 5860490
+
+IV - Endereço: Rua Doutor Próspero Cecílio Coimbra, nº 80, Bairro: Jardim São Gabriel, Marília/SP, CEP: 17.525-160.
 
 **Art. 2º** A renovação de autorização concedida por meio desta portaria terá validade de quatro anos.
 

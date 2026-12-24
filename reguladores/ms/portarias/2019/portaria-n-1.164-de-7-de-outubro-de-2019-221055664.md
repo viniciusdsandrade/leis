@@ -35,7 +35,13 @@ NÍVEL C: 24.28
 
 BAHIA
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Português - Real Sociedade Portuguesa de Beneficência</p></td></tr><tr><td><p>II - CNPJ: 15.166.416/0001-51</p></td></tr><tr><td><p>III - CNES: 0004251</p></td></tr><tr><td><p>IV - endereço: Avenida Princesa Isabel, n° 914, Bairro: Barra Avenida, Salvador/BA, CEP: 40.140-901.</p></td></tr></table>
+I - denominação: Hospital Português - Real Sociedade Portuguesa de Beneficência
+
+II - CNPJ: 15.166.416/0001-51
+
+III - CNES: 0004251
+
+IV - endereço: Avenida Princesa Isabel, n° 914, Bairro: Barra Avenida, Salvador/BA, CEP: 40.140-901.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

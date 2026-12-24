@@ -33,4 +33,7 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>DEPOSITANTES</p></td><td><p>DEPOSITÁRIOS</p></td></tr><tr><td><p>Item</p></td><td><p>Razão Social</p></td><td><p>Ato COTEPE/ICMS</p></td><td><p>Razão Social</p></td><td><p>Endereço</p></td><td><p>Dados Cadastrais</p></td><td><p>CNAE</p></td></tr><tr><td><p>1</p></td><td><p>BAE Systems Serviços de Avionicos Ltda</p></td><td><p>Ato COTEPE/ICMS 67/19</p><p>Linha 85 - --- UF: SP</p></td><td><p>Rockwell Collins do Brasil Ltda</p></td><td><p>Rua Ambrósio Molina, 1090, Bloco F, Eugênio de Melo, São José dos Campos (SP)</p></td><td><p>I.E.: 645.112.080.119</p><p>CNPJ: 02.048.100/0001-13</p></td><td><p>33.16-3-01</p><p>33.16-3-02</p></td></tr></table>
+| DEPOSITANTES | DEPOSITÁRIOS |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Item | Razão Social | Ato COTEPE/ICMS | Razão Social | Endereço | Dados Cadastrais | CNAE |
+| 1 | BAE Systems Serviços de Avionicos Ltda | Ato COTEPE/ICMS 67/19<br>Linha 85 - --- UF: SP | Rockwell Collins do Brasil Ltda | Rua Ambrósio Molina, 1090, Bloco F, Eugênio de Melo, São José dos Campos (SP) | I.E.: 645.112.080.119<br>CNPJ: 02.048.100/0001-13 | 33.16-3-01<br>33.16-3-02 |

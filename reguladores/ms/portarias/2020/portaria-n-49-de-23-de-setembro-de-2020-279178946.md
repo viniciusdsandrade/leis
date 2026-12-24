@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>PROCESSO</p></td><td rowspan="1" colspan="1"><p>NOME</p></td><td rowspan="1" colspan="1"><p>RMS</p></td><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPI</p></td></tr><tr><td rowspan="1" colspan="1"><p>25000.435199/2017-71</p></td><td rowspan="1" colspan="1"><p>EULER DO NASCIMENTO DUQUE</p></td><td rowspan="1" colspan="1"><p>2601242</p></td><td rowspan="1" colspan="1"><p>PE</p></td><td rowspan="1" colspan="1"><p>Paulista</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPI |
+| --- | --- | --- | --- | --- |
+| 25000.435199/2017-71 | EULER DO NASCIMENTO DUQUE | 2601242 | PE | Paulista |

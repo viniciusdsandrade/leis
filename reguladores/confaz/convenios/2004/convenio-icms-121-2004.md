@@ -29,11 +29,19 @@ C O N V Ê N I O
 
 I) acrescido dos itens 94, 95 e 96:
 
-<table><tr><td>     <p>              Item       </p><p></p>               </td>    <td>     <p>             Empresa       </p><p></p>               </td>    <td>     <p>             Sede       </p><p></p>               </td>    <td>     <p>             Área de Atuação       </p><p></p>               </td>   </tr><tr><td>     <p>             994       </p><p></p>               </td>    <td>     <p>             Empresa de    Telefonia Multiusuário Ltda - ETML       </p><p></p>               </td>    <td>     <p>             Rio de Janeiro-RJ       </p><p></p>               </td>    <td>     <p>             RJ                              (STFC Local)       </p><p></p>               </td>   </tr><tr><td>     <p>             995       </p><p></p>               </td>    <td>     <p>             Novação    Telecomunicações Ltda       </p><p></p>               </td>    <td>     <p>             Campinas-SP       </p><p></p>               </td>    <td>     <p>             RJ, PR, SC, RS, DF, GO, BA, PE, CE, SP (STFC Local, LDN e LDI)       </p><p></p>               </td>   </tr><tr><td>     <p>             996       </p><p></p>               </td>    <td>     <p>             Vox    Telecomunicações Ltda       </p><p></p>               </td>    <td>     <p>             Santa Maria – RS       </p><p></p>               </td>    <td>     <p>             RS (STFC Local e LDN)       </p><p></p>               </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 994 | Empresa de Telefonia Multiusuário Ltda - ETML | Rio de Janeiro-RJ | RJ (STFC Local) |
+| 995 | Novação Telecomunicações Ltda | Campinas-SP | RJ, PR, SC, RS, DF, GO, BA, PE, CE, SP (STFC Local, LDN e LDI) |
+| 996 | Vox Telecomunicações Ltda | Santa Maria – RS | RS (STFC Local e LDN) |
 
 II) com as seguintes alterações nos itens 75, 80 e 83 abaixo listados:
 
-<table><tr><td>     <p>             Item       </p><p></p>               </td>    <td>     <p>             Empresa       </p><p></p>               </td>    <td>     <p>             Sede       </p><p></p>               </td>    <td>     <p>             Área de Atuação       </p><p></p>               </td>   </tr><tr><td>     <p>             75       </p><p></p>               </td>    <td>     <p>             GVT Global Village Telecom Ltda                              </p><p></p>               </td>    <td>     <p>             Maringá-PR       </p><p></p>               </td>    <td>     <p>             SC, PR, MS, MT, TO, GO, DF,    RO, AC, RS, SP, RJ e MG (STFC Local, LDN       <br>                       e LDI)       </p><p></p>               </td>   </tr><tr><td>     <p>             80       </p><p></p>               </td>    <td>     <p>             Telmex do Brasil Ltda       </p><p></p>               </td>    <td>     <p>             São Paulo-SP       </p><p></p>               </td>    <td>     <p>             DF, MG, PR, RJ, RS e SP       </p><p></p>               </td>   </tr><tr><td>     <p>             83       </p><p></p>               </td>    <td>     <p>             Tmais S.A.       </p><p></p>               </td>    <td>     <p>             São Paulo-SP       </p><p></p>               </td>    <td>     <p>             DF, SP, RJ, MG, GO, PR, SC, RS, BA, PE e PA (STFC Local,    LDN e LDI)       </p><p></p>               </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 75 | GVT Global Village Telecom Ltda | Maringá-PR | SC, PR, MS, MT, TO, GO, DF, RO, AC, RS, SP, RJ e MG (STFC Local, LDN<br>e LDI) |
+| 80 | Telmex do Brasil Ltda | São Paulo-SP | DF, MG, PR, RJ, RS e SP |
+| 83 | Tmais S.A. | São Paulo-SP | DF, SP, RJ, MG, GO, PR, SC, RS, BA, PE e PA (STFC Local, LDN e LDI) |
 
 **Cláusula segunda** Este convênio entra em vigor na data de sua publicação no Diário Oficial da União.
 

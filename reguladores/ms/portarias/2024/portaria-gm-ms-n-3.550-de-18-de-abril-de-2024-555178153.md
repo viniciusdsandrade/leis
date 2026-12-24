@@ -41,4 +41,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Nº de Leitos</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>Nome do Estabelecimento</p></td>      <td rowspan="1" colspan="1"><p>Nº da proposta SAIPS</p></td>      <td rowspan="1" colspan="1"><p>Valor (Parcela única)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>313120</p></td>      <td rowspan="1" colspan="1"><p>Ipanema</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>6408354</p></td>      <td rowspan="1" colspan="1"><p>Hospital Maternidade Municipal Anna Paes Dias de Assis</p></td>      <td rowspan="1" colspan="1"><p>192323</p></td>      <td rowspan="1" colspan="1"><p>R$ 24.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | Município | Gestão | Nº de Leitos | CNES | Nome do Estabelecimento | Nº da proposta SAIPS | Valor (Parcela única) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 313120 | Ipanema | Municipal | 6 | 6408354 | Hospital Maternidade Municipal Anna Paes Dias de Assis | 192323 | R$ 24.000,00 |

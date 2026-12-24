@@ -33,4 +33,6 @@ DIANA GUIMARÃES AZIN
 
 RENOVAÇÃO DE RECONHECIMENTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem</p></td>      <td rowspan="1" colspan="1"><p>Nº do processo e-MEC</p></td>      <td rowspan="1" colspan="1"><p>Curso (Grau)</p></td>      <td rowspan="1" colspan="1"><p>Nº vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida (cód.)</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202209858</p></td>      <td rowspan="1" colspan="1"><p>Engenharia Mecânica (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>40 (quarenta)</p></td>      <td rowspan="1" colspan="1"><p>Universidade do Planalto Catarinense (1189)</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO DAS ESCOLAS UNIDAS DO PLANALTO CATARINENSE</p></td>      <td rowspan="1" colspan="1"><p>Avenida Castelo Branco, 170, Universitário - Lages/SC</p></td>     </tr>    </tbody>   </table>
+| Nº de ordem | Nº do processo e-MEC | Curso (Grau) | Nº vagas totais anuais | Mantida (cód.) | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202209858 | Engenharia Mecânica (Bacharelado) | 40 (quarenta) | Universidade do Planalto Catarinense (1189) | FUNDAÇÃO DAS ESCOLAS UNIDAS DO PLANALTO CATARINENSE | Avenida Castelo Branco, 170, Universitário - Lages/SC |

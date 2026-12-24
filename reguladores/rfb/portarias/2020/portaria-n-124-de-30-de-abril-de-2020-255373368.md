@@ -23,7 +23,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1** º Tornar insubsistente a exclusão da pessoa jurídica relacionada no quadro abaixo, conforme despacho exarado no processo administrativo a seguir indicado:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>Portaria de Exclusão</p></td></tr><tr><td><p>61.351.532/0001-68</p></td><td><p>AZEVEDO &amp; TRAVASSOS S/A</p></td><td><p>19839-007.910/2010-79</p></td><td><p>17 de 17/01/2020</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | Portaria de Exclusão |
+| --- | --- | --- | --- |
+| 61.351.532/0001-68 | AZEVEDO &amp; TRAVASSOS S/A | 19839-007.910/2010-79 | 17 de 17/01/2020 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

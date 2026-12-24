@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.058793/2017-33</p></td><td><p>JOSE MURILO BATISTA DE MELO</p></td><td><p>1400236</p></td><td><p>RR</p></td><td><p>BOA VISTA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.058793/2017-33 | JOSE MURILO BATISTA DE MELO | 1400236 | RR | BOA VISTA |

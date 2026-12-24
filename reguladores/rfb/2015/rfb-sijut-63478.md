@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63478/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63478/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63478"
-sha256_texto: "8200921cf743605e7e5e6f647a0a0c445b38d9209c4e1df291d2f5e7c7a1d363"
+sha256_texto: "2b8f971c7edf6b5b5ab046774aee107d299f09f391883b508ee08550395e2878"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF08 nº 53, de 23 de abril de 2015
@@ -33,4 +33,93 @@ JOSÉ GUILHERME ANTUNES DE VASCONCELOS
 
 Anexo Único
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NÚMERO  			DA FAMÍLIA</p>  		</td>  		<td>  			<p>DRF  			JURISDICIONANTE</p>  		</td>  		<td>  			<p>CNPJ  			básico (8 posições) / CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>006722496418101313029003</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>67.668.194</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>007359050611061013021689</p>  		</td>  		<td>  			<p>DRF  			- São José dos Campos</p>  		</td>  		<td>  			<p>03.536.267</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>016148427530061111114330</p>  		</td>  		<td>  			<p>DRF  			- Limeira</p>  		</td>  		<td>  			<p>05.439.635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>018896153708081323045605</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>320.609.128-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>020332752027081011010323</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.883.741</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>024669782206071113044001</p>  		</td>  		<td>  			<p>DRF  			- Piracicaba</p>  		</td>  		<td>  			<p>45.445.210</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>025071519120051013046051</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>47.247.846</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>025995752008081323044900</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>320.609.128-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>031596672819121327042136</p>  		</td>  		<td>  			<p>DRF  			- Franca</p>  		</td>  		<td>  			<p>225.741.310-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>036239180422091013027233</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>17.485.442</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>046145146525081011113580</p>  		</td>  		<td>  			<p>DRF  			- Campinas</p>  		</td>  		<td>  			<p>04.997.059</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>053716941024041217039083</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>01.521.433</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>060169495305021017020705</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>64.371.214</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>060908772116041111018598</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>03.260.675</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>067702554029091023049005</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>975.979.708-97</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>071506600725080913037877</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>61.850.574</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>071847076709081113043422</p>  		</td>  		<td>  			<p>DRF  			- Santos</p>  		</td>  		<td>  			<p>58.140.849</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>073076010807071113049108</p>  		</td>  		<td>  			<p>DRF  			- Piracicaba</p>  		</td>  		<td>  			<p>45.445.210</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>077996210419051013048030</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>47.247.846</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>078275156730061111089474</p>  		</td>  		<td>  			<p>DRF  			- Limeira</p>  		</td>  		<td>  			<p>05.439.635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>081714318419031413044800</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.569.845</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>085679259018101313022051</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>67.668.194</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>086062118220051115110820</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>60.411.527</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>104532266224111117049269</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>00.865.526</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>120494641403080713023496</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>05.943.677</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>120863673416041111015890</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>03.260.675</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>126373942628021327049271</p>  		</td>  		<td>  			<p>DRF  			- Campinas</p>  		</td>  		<td>  			<p>134.958.608-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>126817086023101013020985</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>58.125.360</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>133753276028021327046945</p>  		</td>  		<td>  			<p>DRF  			- Campinas</p>  		</td>  		<td>  			<p>134.958.608-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>138137841829071012048221</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>61.356.101</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>151821269529081423045435</p>  		</td>  		<td>  			<p>DRF  			- Santos</p>  		</td>  		<td>  			<p>030.531.488-20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>161896053613051127040844</p>  		</td>  		<td>  			<p>DRF  			- São Bernardo do Campo</p>  		</td>  		<td>  			<p>566.040.688-20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>163596527308081323045074</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>320.609.128-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>163639483120051017046392</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>47.247.846</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>167819375022101013020827</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>01.188.959</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>170540107808081323049840</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>320.609.128-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>170688193220051013040603</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>47.247.846</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>171634307116041111010565</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>03.260.675</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>171857248225101023044066</p>  		</td>  		<td>  			<p>DRF  			- Campinas</p>  		</td>  		<td>  			<p>874.860.408-91</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>184256058906101212047067</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>01.513.946</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>195260300019071013025885</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>07.717.193</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>196655782927081011018957</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.883.741</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>206102415630070913022605</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>00.241.164</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>211199305617091013020003</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>48.395.065</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>217354503610121023049335</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>030.854.658-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>218613098408081323043371</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>320.609.128-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>221015356208081323041865</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>320.609.128-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>222363719520051115105003</p>  		</td>  		<td>  			<p>DRF  			- Osasco</p>  		</td>  		<td>  			<p>60.411.527</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>229904545607021323043603</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>090.671.108-84</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>232241660422101013021670</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>04.882.271</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>235174605127070913028838</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>01.350.203</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>241925100322101013028274</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>01.982.318</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>246166694929071012047059</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>61.356.101</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>246198740414011013020926</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>05.221.721</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>252214671625111317033771</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>58.625.898</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>253637118608081323043775</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>320.609.128-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>254594595330061111108341</p>  		</td>  		<td>  			<p>DRF  			- Limeira</p>  		</td>  		<td>  			<p>05.439.635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>255326142625041213045422</p>  		</td>  		<td>  			<p>DRF  			- Campinas</p>  		</td>  		<td>  			<p>01.643.549</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>258681351816041111013136</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>03.260.675</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>260472279023051323046470</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>064.543.058-72</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>263093169630061111099006</p>  		</td>  		<td>  			<p>DRF  			- Limeira</p>  		</td>  		<td>  			<p>05.439.635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>276048949425091227049928</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>318.317.128-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>277196657116121113048307</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>05.827.347</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>278225857930071011111417</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>01.713.870</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>283408764316041111015513</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>03.260.675</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>286894193622101013044568</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>52.908.423</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>295224599316041111015597</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>03.260.675</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>298619880520051013042280</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>47.247.846</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>298943530001081323046702</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>251.396.638-48</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>301950310405081323040355</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>001.062.328-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>304613457918101313028536</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>67.668.194</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>313947241816101313022303</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>67.668.194</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>315729488025041213040933</p>  		</td>  		<td>  			<p>DRF  			- Campinas</p>  		</td>  		<td>  			<p>01.643.549</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>322758267327081011011878</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.883.741</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>323671757720051013041442</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>47.247.846</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>326675276314030717034004</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>00.211.082</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>336180028311021423040083</p>  		</td>  		<td>  			<p>DRF  			- Piracicaba</p>  		</td>  		<td>  			<p>036.816.858-19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>345316430128091223049077</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>771.188.208-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>345822426127081011010726</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.883.741</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>346913830522101013024257</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>07.033.441</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>352292998622101013020770</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>53.452.074</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>358057151423121013025605</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>40.235.871</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>360751181027081011018948</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.883.741</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>361067777114031026046086</p>  		</td>  		<td>  			<p>DRF  			- Campinas</p>  		</td>  		<td>  			<p>101.474.358-38</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>370987531406041017021381</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>08.693.834</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>371839143427111213049035</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>53.200.051</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>415251381808081323049000</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>320.609.128-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>416508687807081323046049</p>  		</td>  		<td>  			<p>Derpf  			- São Paulo</p>  		</td>  		<td>  			<p>001.062.328-00</p>  		</td>  	</tr>  </table>
+| NÚMERO DA FAMÍLIA | DRF JURISDICIONANTE | CNPJ básico (8 posições) / CPF |
+| --- | --- | --- |
+| 006722496418101313029003 | Derat - São Paulo | 67.668.194 |
+| 007359050611061013021689 | DRF - São José dos Campos | 03.536.267 |
+| 016148427530061111114330 | DRF - Limeira | 05.439.635 |
+| 018896153708081323045605 | Derpf - São Paulo | 320.609.128-49 |
+| 020332752027081011010323 | Derat - São Paulo | 60.883.741 |
+| 024669782206071113044001 | DRF - Piracicaba | 45.445.210 |
+| 025071519120051013046051 | Derat - São Paulo | 47.247.846 |
+| 025995752008081323044900 | Derpf - São Paulo | 320.609.128-49 |
+| 031596672819121327042136 | DRF - Franca | 225.741.310-53 |
+| 036239180422091013027233 | Derat - São Paulo | 17.485.442 |
+| 046145146525081011113580 | DRF - Campinas | 04.997.059 |
+| 053716941024041217039083 | Derat - São Paulo | 01.521.433 |
+| 060169495305021017020705 | Derat - São Paulo | 64.371.214 |
+| 060908772116041111018598 | Derat - São Paulo | 03.260.675 |
+| 067702554029091023049005 | Derpf - São Paulo | 975.979.708-97 |
+| 071506600725080913037877 | Derat - São Paulo | 61.850.574 |
+| 071847076709081113043422 | DRF - Santos | 58.140.849 |
+| 073076010807071113049108 | DRF - Piracicaba | 45.445.210 |
+| 077996210419051013048030 | Derat - São Paulo | 47.247.846 |
+| 078275156730061111089474 | DRF - Limeira | 05.439.635 |
+| 081714318419031413044800 | Derat - São Paulo | 60.569.845 |
+| 085679259018101313022051 | Derat - São Paulo | 67.668.194 |
+| 086062118220051115110820 | DRF - Osasco | 60.411.527 |
+| 104532266224111117049269 | Derat - São Paulo | 00.865.526 |
+| 120494641403080713023496 | Derat - São Paulo | 05.943.677 |
+| 120863673416041111015890 | Derat - São Paulo | 03.260.675 |
+| 126373942628021327049271 | DRF - Campinas | 134.958.608-00 |
+| 126817086023101013020985 | Derat - São Paulo | 58.125.360 |
+| 133753276028021327046945 | DRF - Campinas | 134.958.608-00 |
+| 138137841829071012048221 | Derat - São Paulo | 61.356.101 |
+| 151821269529081423045435 | DRF - Santos | 030.531.488-20 |
+| 161896053613051127040844 | DRF - São Bernardo do Campo | 566.040.688-20 |
+| 163596527308081323045074 | Derpf - São Paulo | 320.609.128-49 |
+| 163639483120051017046392 | Derat - São Paulo | 47.247.846 |
+| 167819375022101013020827 | Derat - São Paulo | 01.188.959 |
+| 170540107808081323049840 | Derpf - São Paulo | 320.609.128-49 |
+| 170688193220051013040603 | Derat - São Paulo | 47.247.846 |
+| 171634307116041111010565 | Derat - São Paulo | 03.260.675 |
+| 171857248225101023044066 | DRF - Campinas | 874.860.408-91 |
+| 184256058906101212047067 | Derat - São Paulo | 01.513.946 |
+| 195260300019071013025885 | Derat - São Paulo | 07.717.193 |
+| 196655782927081011018957 | Derat - São Paulo | 60.883.741 |
+| 206102415630070913022605 | Derat - São Paulo | 00.241.164 |
+| 211199305617091013020003 | Derat - São Paulo | 48.395.065 |
+| 217354503610121023049335 | Derpf - São Paulo | 030.854.658-04 |
+| 218613098408081323043371 | Derpf - São Paulo | 320.609.128-49 |
+| 221015356208081323041865 | Derpf - São Paulo | 320.609.128-49 |
+| 222363719520051115105003 | DRF - Osasco | 60.411.527 |
+| 229904545607021323043603 | Derpf - São Paulo | 090.671.108-84 |
+| 232241660422101013021670 | Derat - São Paulo | 04.882.271 |
+| 235174605127070913028838 | Derat - São Paulo | 01.350.203 |
+| 241925100322101013028274 | Derat - São Paulo | 01.982.318 |
+| 246166694929071012047059 | Derat - São Paulo | 61.356.101 |
+| 246198740414011013020926 | Derat - São Paulo | 05.221.721 |
+| 252214671625111317033771 | Derat - São Paulo | 58.625.898 |
+| 253637118608081323043775 | Derpf - São Paulo | 320.609.128-49 |
+| 254594595330061111108341 | DRF - Limeira | 05.439.635 |
+| 255326142625041213045422 | DRF - Campinas | 01.643.549 |
+| 258681351816041111013136 | Derat - São Paulo | 03.260.675 |
+| 260472279023051323046470 | Derpf - São Paulo | 064.543.058-72 |
+| 263093169630061111099006 | DRF - Limeira | 05.439.635 |
+| 276048949425091227049928 | Derpf - São Paulo | 318.317.128-73 |
+| 277196657116121113048307 | Derat - São Paulo | 05.827.347 |
+| 278225857930071011111417 | Derat - São Paulo | 01.713.870 |
+| 283408764316041111015513 | Derat - São Paulo | 03.260.675 |
+| 286894193622101013044568 | Derat - São Paulo | 52.908.423 |
+| 295224599316041111015597 | Derat - São Paulo | 03.260.675 |
+| 298619880520051013042280 | Derat - São Paulo | 47.247.846 |
+| 298943530001081323046702 | Derpf - São Paulo | 251.396.638-48 |
+| 301950310405081323040355 | Derpf - São Paulo | 001.062.328-00 |
+| 304613457918101313028536 | Derat - São Paulo | 67.668.194 |
+| 313947241816101313022303 | Derat - São Paulo | 67.668.194 |
+| 315729488025041213040933 | DRF - Campinas | 01.643.549 |
+| 322758267327081011011878 | Derat - São Paulo | 60.883.741 |
+| 323671757720051013041442 | Derat - São Paulo | 47.247.846 |
+| 326675276314030717034004 | Derat - São Paulo | 00.211.082 |
+| 336180028311021423040083 | DRF - Piracicaba | 036.816.858-19 |
+| 345316430128091223049077 | Derpf - São Paulo | 771.188.208-49 |
+| 345822426127081011010726 | Derat - São Paulo | 60.883.741 |
+| 346913830522101013024257 | Derat - São Paulo | 07.033.441 |
+| 352292998622101013020770 | Derat - São Paulo | 53.452.074 |
+| 358057151423121013025605 | Derat - São Paulo | 40.235.871 |
+| 360751181027081011018948 | Derat - São Paulo | 60.883.741 |
+| 361067777114031026046086 | DRF - Campinas | 101.474.358-38 |
+| 370987531406041017021381 | Derat - São Paulo | 08.693.834 |
+| 371839143427111213049035 | Derat - São Paulo | 53.200.051 |
+| 415251381808081323049000 | Derpf - São Paulo | 320.609.128-49 |
+| 416508687807081323046049 | Derpf - São Paulo | 001.062.328-00 |

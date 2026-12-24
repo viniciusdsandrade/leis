@@ -21,7 +21,9 @@ O SUBSECRETÁRIO DE PLANEJAMENTO, ORÇAMENTO E ADMINISTRAÇÃO SUBSTITUTO, DO MI
 
 **Art. 1º** Autorizar o Instituto EcoVida mencionada abaixo, a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (Plataforma +Brasil) no instrumento de ajuste firmado com a União, por intermédio do Ministério do Meio Ambiente, com base em prévia análise técnica sobre a necessidade da medida e o montante financeiro envolvido:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenente (CNPJ)</p></td>      <td rowspan="1" colspan="1"><p>Nº Termo de Fomento (Plataforma + Brasil)</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Valor Limite OBTV ao Convenente (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto ECOVIDA (07.296.568/0001-40)</p></td>      <td rowspan="1" colspan="1"><p>914345/2021</p></td>      <td rowspan="1" colspan="1"><p>02000.002716/2021-18</p></td>      <td rowspan="1" colspan="1"><p>3.120,00</p></td>     </tr>    </tbody>   </table>
+| Convenente (CNPJ) | Nº Termo de Fomento (Plataforma + Brasil) | Processo | Valor Limite OBTV ao Convenente (R$) |
+| --- | --- | --- | --- |
+| Instituto ECOVIDA (07.296.568/0001-40) | 914345/2021 | 02000.002716/2021-18 | 3.120,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

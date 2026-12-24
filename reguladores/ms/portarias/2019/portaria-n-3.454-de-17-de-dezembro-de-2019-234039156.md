@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR R$ ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>PI</p></td><td><p>220390</p></td><td><p>FLORIANO</p></td><td><p>HOSPITAL REGIONAL TIBERIO NUNES</p></td><td><p>2365146</p></td><td><p>MUNICIPAL</p></td><td><p>86516</p></td><td><p>UTI NEONATAL TIPO II</p></td><td><p>26.02 - UTI II NEONATAL</p></td><td><p>10</p></td><td><p>10</p></td><td><p>1.397.862,40</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR R$ ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | 220390 | FLORIANO | HOSPITAL REGIONAL TIBERIO NUNES | 2365146 | MUNICIPAL | 86516 | UTI NEONATAL TIPO II | 26.02 - UTI II NEONATAL | 10 | 10 | 1.397.862,40 |

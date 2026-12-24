@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55112/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55112/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55112"
-sha256_texto: "72248531c070d25dc8d6d6fa318dec4709538d8967eebade372ad39e1dfd83aa"
+sha256_texto: "1d7868e66b3ffad0f6348a6154022ccc499967a80f4cbf959d83ff8977a47af6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 17, de 13 de agosto de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no u
 
 **Art. 1º** Conceder Registro de Ajudante de Despachante Aduaneiro, em razão da solicitação do interessado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>e-PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>009.010.140-52</p>  		</td>  		<td>  			<p>ALEX  			SANDER NUNES FIGUEIRA FERNANDES</p>  		</td>  		<td>  			<p>12719.720789/2014-15</p>  		</td>  	</tr>  </table>
+| CPF | NOME | e-PROCESSO |
+| --- | --- | --- |
+| 009.010.140-52 | ALEX SANDER NUNES FIGUEIRA FERNANDES | 12719.720789/2014-15 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

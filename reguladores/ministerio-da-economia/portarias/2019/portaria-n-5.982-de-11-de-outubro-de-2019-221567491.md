@@ -25,7 +25,9 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 Art. 1oIncluir no Anexo da Portaria SOF nº 45, de 26 de agosto de 2015, a seguinte natureza de receita:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>1.3.4.3.01.4.0</p></td><td><p>Bônus de Assinatura de Contrato de Partilha de Produção - Parcela de</p><p>Estados e Municípios</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.3.4.3.01.4.0 | Bônus de Assinatura de Contrato de Partilha de Produção - Parcela de<br>Estados e Municípios |
 
 Art. 2oEsta Portaria entra em vigor na data de sua publicação.
 

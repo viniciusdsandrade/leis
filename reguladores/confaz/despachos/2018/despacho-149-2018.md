@@ -27,7 +27,13 @@ CONSIDERANDO a aprovação pelo Grupo de Trabalho GT46 e a solicitação da Secr
 
 **Art. 1º** Ficam alterados os Requisitos sub 23 do item VII e o sub 1 do item LX do Anexo único - Tabela de Atributos Por Perfil de Requisitos Do PAF-ECF, do Despacho 100/18, de 7 de agosto de 2018, que passam a vigorar com as seguintes redações:
 
-<table><tbody><tr><td colspan="3"> <p>REQUISITOS</p> </td> <td colspan="3"> <p>PERFIS</p> </td> </tr><tr><td> <p>Item</p> </td> <td colspan="2"> <p>Sub</p> </td> <td> <p>T</p> <p>(TO)</p> </td> <td> <p>V</p> <p>(SC)</p> </td> <td> <p>W</p> <p>(MS e PI)</p> </td> </tr><tr><td> <p>VII</p> </td> <td> <p>23</p> </td> <td colspan="2"> <p>E</p> </td> <td> <p>A</p> </td> <td> <p>NE</p> </td> </tr><tr><td> <p>LX</p> </td> <td colspan="2"> <p>1</p> </td> <td> <p>E</p> </td> <td> <p>A</p> </td> <td> <p>A</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">REQUISITOS</td><td colspan="3">PERFIS</td></tr>
+<tr><td>Item</td><td colspan="2">Sub</td><td>T<br>(TO)</td><td>V<br>(SC)</td><td>W<br>(MS e PI)</td></tr>
+<tr><td>VII</td><td>23</td><td colspan="2">E</td><td>A</td><td>NE</td></tr>
+<tr><td>LX</td><td colspan="2">1</td><td>E</td><td>A</td><td>A</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **Art. 2º** Este despacho entra em vigor na data de sua publicação no Diário Oficial da União.
 

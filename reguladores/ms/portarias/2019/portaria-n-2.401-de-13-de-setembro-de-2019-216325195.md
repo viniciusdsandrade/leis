@@ -43,4 +43,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO INCORPORADO PARA QUALIFICAÇÃO (R$ ANO)</p></td></tr><tr><td><p>230428</p></td><td><p>CE</p></td><td><p>Eusébio</p></td><td><p>7714343</p></td><td><p>Estadual</p></td><td><p>101626</p></td><td><p>Aeromédico</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>116.652,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO INCORPORADO PARA QUALIFICAÇÃO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 230428 | CE | Eusébio | 7714343 | Estadual | 101626 | Aeromédico | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | 116.652,00 |

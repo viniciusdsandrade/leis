@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57276/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57276/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57276"
-sha256_texto: "93e3286d3886062b18af43da34b457c8e7cc81d6bcf0fa0bd785a4e548341e0c"
+sha256_texto: "7dd8bae2e9443ab862365eeacff6182c11f55d7d62a185044fd6c377bb1f1431"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 311, de 14 de outubro de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 18.480 (dezoito mil, quatrocentos e oitenta) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9822-13, Tipo vinho, cor amarelo, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>QUANTIDADE  			CAIXAS</p>  		</td>  		<td>  			<p>QUANTIDADE  			UNIDADES</p>  		</td>  		<td>  			<p>CARACTERÍSTICA  			DO PRODUTO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HORNERO</p>  		</td>  		<td>  			<p>2.930</p>  		</td>  		<td>  			<p>17.580</p>  		</td>  		<td>  			<p>Vinho  			tinto meio seco, uruguaio, composto de uva Cabernet Sauvignon,  			safra 2013, com graduação alcoólica 12º  			GL, em caixas com 06 garrafas de 750 ml cada.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HORNERO</p>  		</td>  		<td>  			<p>150</p>  		</td>  		<td>  			<p>900</p>  		</td>  		<td>  			<p>Vinho  			branco meio seco, uruguaio, composto de uva Chardonay, safra 2013,  			com graduação alcoólica 12º GL, em  			caixas com 06 garrafas de 750ml cada.</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | QUANTIDADE CAIXAS | QUANTIDADE UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| HORNERO | 2.930 | 17.580 | Vinho tinto meio seco, uruguaio, composto de uva Cabernet Sauvignon, safra 2013, com graduação alcoólica 12º GL, em caixas com 06 garrafas de 750 ml cada. |
+| HORNERO | 150 | 900 | Vinho branco meio seco, uruguaio, composto de uva Chardonay, safra 2013, com graduação alcoólica 12º GL, em caixas com 06 garrafas de 750ml cada. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

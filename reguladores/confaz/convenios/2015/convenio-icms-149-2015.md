@@ -48,4 +48,15 @@ III - possuir estabelecimento único.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>1</p> </td> <td> <p>Bebidas não alcoólicas;</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Massas alimentícias;</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Produtos lácteos;</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Carnes e suas preparações;</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Preparações à base de cereais;</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Chocolates;</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Produtos de padaria e da indústria de bolachas e biscoitos;</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Preparações para molhos e molhos preparados;</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Preparações de produtos vegetais;</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Telhas e outros produtos cerâmicos para construção;</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Detergentes.</p> </td> </tr></tbody></table>
+| 1 | Bebidas não alcoólicas; |
+| --- | --- |
+| 2 | Massas alimentícias; |
+| 3 | Produtos lácteos; |
+| 4 | Carnes e suas preparações; |
+| 5 | Preparações à base de cereais; |
+| 6 | Chocolates; |
+| 7 | Produtos de padaria e da indústria de bolachas e biscoitos; |
+| 8 | Preparações para molhos e molhos preparados; |
+| 9 | Preparações de produtos vegetais; |
+| 10 | Telhas e outros produtos cerâmicos para construção; |
+| 11 | Detergentes. |

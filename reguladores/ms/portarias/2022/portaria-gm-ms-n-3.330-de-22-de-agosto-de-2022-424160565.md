@@ -37,4 +37,8 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>IBGE</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>4301602</p></td>      <td rowspan="1" colspan="1"><p>Bagé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>4309308</p></td>      <td rowspan="1" colspan="1"><p>Guaíba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>4316402</p></td>      <td rowspan="1" colspan="1"><p>Rosário do Sul</p><p></p></td>     </tr>    </tbody>   </table>
+| **UF** | **IBGE** | **MUNICÍPIO** |
+| --- | --- | --- |
+| RS | 4301602 | Bagé |
+| RS | 4309308 | Guaíba |
+| RS | 4316402 | Rosário do Sul |

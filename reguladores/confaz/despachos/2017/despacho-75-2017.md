@@ -27,14 +27,24 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>INTERNEWS SISTEMAS DE AUTOMAÇÃO EMPRESARIAL LTDA</p> </td> <td> <p>03.955.780/0001-11</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0562017, nome: Internews E.C.F., versão: 1.33 código MD5:</p> <p>E9FBE86CBB031BD73145588C65D4C525 *INTERNEWS_ECF</p> </td> </tr><tr><td> <p>CONQUEST INFORMÁTICA LTDA</p> </td> <td> <p>04.020.610/0001-08</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0472017, nome: PDV - Ponto de Venda versão: 3.5 código MD5:</p> <p>94D686A95328339D25F0DF70415A0107</p> <p>* PDV</p> </td> </tr><tr><td> <p>ONCLICK SISTEMAS DE INFORMACAO LTDA</p> </td> <td> <p>04.449.943/0001-57</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0462017, nome: OCS PAF versão: 5.0.0.0 código MD5:</p> <p>1C9995B57EB8A4B0B8A964779AC33075 *OCSCF</p> </td> </tr><tr><td> <p>PONTOCOM SISTEMAS LTDA</p> </td> <td> <p>04.729.567/0001.54</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0492017, nome: PontoCom ECF versão: 3.001 código MD5:</p> <p>B36C9D9B2EBC4AFA98EABD15F6BE1D81</p> <p>* PONTOCOMECF</p> </td> </tr><tr><td> <p>FALKEN SISTEMAS E AUTOMAÇÃO LTDA</p> </td> <td> <p>05.436.230/0001-11</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0532017, nome: STORE PDV ,versão: 5.0,código MD5: 09ABC01C93A483E1908647AD9434FF05 *STOREPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INTERNEWS SISTEMAS DE AUTOMAÇÃO EMPRESARIAL LTDA | 03.955.780/0001-11 | Laudo de Análise Funcional PAF-ECF número: POL0562017, nome: Internews E.C.F., versão: 1.33 código MD5:<br>E9FBE86CBB031BD73145588C65D4C525 \*INTERNEWS\_ECF |
+| CONQUEST INFORMÁTICA LTDA | 04.020.610/0001-08 | Laudo de Análise Funcional PAF-ECF número: POL0472017, nome: PDV - Ponto de Venda versão: 3.5 código MD5:<br>94D686A95328339D25F0DF70415A0107<br>\* PDV |
+| ONCLICK SISTEMAS DE INFORMACAO LTDA | 04.449.943/0001-57 | Laudo de Análise Funcional PAF-ECF número: POL0462017, nome: OCS PAF versão: 5.0.0.0 código MD5:<br>1C9995B57EB8A4B0B8A964779AC33075 \*OCSCF |
+| PONTOCOM SISTEMAS LTDA | 04.729.567/0001.54 | Laudo de Análise Funcional PAF-ECF número: POL0492017, nome: PontoCom ECF versão: 3.001 código MD5:<br>B36C9D9B2EBC4AFA98EABD15F6BE1D81<br>\* PONTOCOMECF |
+| FALKEN SISTEMAS E AUTOMAÇÃO LTDA | 05.436.230/0001-11 | Laudo de Análise Funcional PAF-ECF número: POL0532017, nome: STORE PDV ,versão: 5.0,código MD5: 09ABC01C93A483E1908647AD9434FF05 \*STOREPDV |
 
 2\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>JEFFERSON MAGOMANTE CORREIA ME</p> </td> <td> <p>05.059.010/0001-16</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0342017, nome: Visual Pro PDV, versão: 1.81, código MD5:</p> <p>ac5361de98d400c9b889d4fb4bb76d54 terminal</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JEFFERSON MAGOMANTE CORREIA ME | 05.059.010/0001-16 | Laudo de Análise Funcional PAF-ECF número:FVC0342017, nome: Visual Pro PDV, versão: 1.81, código MD5:<br>ac5361de98d400c9b889d4fb4bb76d54 terminal |
 
 3\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CMNET SOLUÇÕES EM INFORMÁTICA E AGÊNCIA DE VIAGENS E TURISMO LTDA.</p> </td> <td> <p>08.097.717/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número INA0032017, nome:</p> <p>Visual Hotal Full - PDV, versão:</p> <p>06.00.00, código MD5:</p> <p>CABEB5B844CFCA5C30C3D114FB885C44</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CMNET SOLUÇÕES EM INFORMÁTICA E AGÊNCIA DE VIAGENS E TURISMO LTDA. | 08.097.717/0001-05 | Laudo de Análise Funcional PAF-ECF número INA0032017, nome:<br>Visual Hotal Full - PDV, versão:<br>06.00.00, código MD5:<br>CABEB5B844CFCA5C30C3D114FB885C44 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

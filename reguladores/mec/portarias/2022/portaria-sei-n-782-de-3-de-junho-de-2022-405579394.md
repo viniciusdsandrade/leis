@@ -27,7 +27,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 27: Departamento de Fisioterapia Cardiorrespiratória e Musculoesquelética - Processo nº 23071.911822/2022-08 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CARLOS EDUARDO GIRASOL</p></td>      <td rowspan="1" colspan="1"><p>8,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARCELO RESENDE MACHADO</p></td>      <td rowspan="1" colspan="1"><p>7,94</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | CARLOS EDUARDO GIRASOL | 8,11 |
+| 2º | MARCELO RESENDE MACHADO | 7,94 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

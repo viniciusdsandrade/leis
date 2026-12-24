@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60107/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60107/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60107"
-sha256_texto: "2d804bf71e9433ecb5e7803d5d6b1b13b51be29d40e2d4da5f8a82a67e3ac543"
+sha256_texto: "1da1c2f41a943721cfc1b49c180dc4b9705dc2d445c845359e059eb9e649abb3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cosit nº 32, de 14 de novembro de 2014
@@ -33,6 +33,12 @@ Outubro/2014
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação na internet.
 
-<table>  	<tr>  		<td>  			<p><strong>Código</strong></p>  		</td>  		<td>  			<p><strong>Moeda</strong></p>  		</td>  		<td>  			<p><strong>Cotação  			Compra R$</strong></p>  		</td>  		<td>  			<p><strong>Cotação  			Venda R$</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p>220</p>  		</td>  		<td>  			<p>Dólar  			dos Estados Unidos</p>  		</td>  		<td>  			<p>2,4436</p>  		</td>  		<td>  			<p>2,4442</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>978</p>  		</td>  		<td>  			<p>Euro</p>  		</td>  		<td>  			<p>3,0560</p>  		</td>  		<td>  			<p>3,0572</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>425</p>  		</td>  		<td>  			<p>Franco  			Suíço</p>  		</td>  		<td>  			<p>2,5335</p>  		</td>  		<td>  			<p>2,5347</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>470</p>  		</td>  		<td>  			<p>Iene  			Japonês</p>  		</td>  		<td>  			<p>0,02176</p>  		</td>  		<td>  			<p>0,02177</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>540</p>  		</td>  		<td>  			<p>Libra  			Esterlina</p>  		</td>  		<td>  			<p>3,9034</p>  		</td>  		<td>  			<p>3,9049</p>  		</td>  	</tr>  </table>
+| **Código** | **Moeda** | **Cotação Compra R$** | **Cotação Venda R$** |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,4436 | 2,4442 |
+| 978 | Euro | 3,0560 | 3,0572 |
+| 425 | Franco Suíço | 2,5335 | 2,5347 |
+| 470 | Iene Japonês | 0,02176 | 0,02177 |
+| 540 | Libra Esterlina | 3,9034 | 3,9049 |
 
 Claudia Lucia Pimentel Martins da Silva

@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO LEITOS NOVOS (R$ ANO)</p></td></tr><tr><td><p>510000</p></td><td><p>MT</p></td><td><p>CUIABÁ</p></td><td><p>HOSPITAL SANTA ROSA</p></td><td><p>2604388</p></td><td><p>ESTADUAL</p></td><td><p>101007</p></td><td><p>UTI II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>2</p></td><td><p>2</p></td><td><p>279.572,48</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO LEITOS NOVOS (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 510000 | MT | CUIABÁ | HOSPITAL SANTA ROSA | 2604388 | ESTADUAL | 101007 | UTI II | 26.01 - UTI II ADULTO | 2 | 2 | 279.572,48 |

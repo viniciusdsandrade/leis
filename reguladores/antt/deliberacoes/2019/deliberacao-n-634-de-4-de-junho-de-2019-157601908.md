@@ -31,4 +31,7 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social</p></td><td><p>TAR</p></td><td><p>CNPJ</p></td></tr><tr><td><p>EXPRESSO NORDESTE LINHAS RODOVIÁRIAS LTDA</p></td><td><p>166</p></td><td><p>76.533.777/0001-83</p></td></tr><tr><td><p>REAL MAIA TRANSPORTES TERRESTRES - LTDA</p></td><td><p>134</p></td><td><p>01.945.637/0001-13</p></td></tr></table>
+| Razão Social | TAR | CNPJ |
+| --- | --- | --- |
+| EXPRESSO NORDESTE LINHAS RODOVIÁRIAS LTDA | 166 | 76.533.777/0001-83 |
+| REAL MAIA TRANSPORTES TERRESTRES - LTDA | 134 | 01.945.637/0001-13 |

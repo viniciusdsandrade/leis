@@ -53,4 +53,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>120000</p></td><td><p>AC</p></td><td><p>RIO BRANCO</p></td><td><p>7540868</p></td><td><p>ESTADUAL</p></td><td><p>15.605</p></td><td><p>OPÇÃO III</p></td><td><p>82.01 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO III</p></td><td><p>1.092.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 120000 | AC | RIO BRANCO | 7540868 | ESTADUAL | 15.605 | OPÇÃO III | 82.01 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO III | 1.092.000,00 |

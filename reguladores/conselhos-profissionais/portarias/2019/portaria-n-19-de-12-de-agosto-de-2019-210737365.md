@@ -39,8 +39,19 @@ Diretor Tesoureiro CRBio 227/02-D
 
 TABELA DE REMUNERAÇÃO
 
-<table><tr></tr><tr><td><p>CARGO</p></td><td><p>QUANTIDADE DE CARGOS</p></td><td><p>REMUNERAÇÃO R$</p></td></tr><tr><td><p>ASSESSOR DA PRESIDÊNCIA/RJ</p></td><td><p>01</p></td><td><p>4.850,00</p></td></tr><tr><td><p>ASSESSOR DA DIRETORIA/RJ</p></td><td><p>01</p></td><td><p>4.200,00</p></td></tr><tr><td><p>ASSESSOR DA DELEGACIA/ES</p></td><td><p>01</p></td><td><p>3.750,00</p></td></tr><tr><td><p>ASSISTENTE DA DIRETORIA/RJ</p></td><td><p>02</p></td><td><p>3.950,00</p></td></tr><tr><td><p>ASSISTENTE DA DELEGACIA/RJ</p></td><td><p>01</p></td><td><p>2.850,00</p></td></tr></table>
+| CARGO | QUANTIDADE DE CARGOS | REMUNERAÇÃO R$ |
+| --- | --- | --- |
+| ASSESSOR DA PRESIDÊNCIA/RJ | 01 | 4.850,00 |
+| ASSESSOR DA DIRETORIA/RJ | 01 | 4.200,00 |
+| ASSESSOR DA DELEGACIA/ES | 01 | 3.750,00 |
+| ASSISTENTE DA DIRETORIA/RJ | 02 | 3.950,00 |
+| ASSISTENTE DA DELEGACIA/RJ | 01 | 2.850,00 |
 
 TABELA DAS FUNÇÕES DOS CARGOS
 
-<table><tr></tr><tr><td><p>6</p></td><td><p>FUNÇÃO</p></td></tr><tr><td><p>ASSESSOR DA PRESIDÊNCIA</p></td><td><p>Prestar assessoramento ao Presidente, cuidar da sua agenda, atender demandas a ele atribuídas pela Presidência.</p></td></tr><tr><td><p>ASSESSOR DA DIRETORIA</p></td><td><p>Prestar assessoramento às Diretorias, cuidando do recebimento e emissão de documentos, da agenda dos diretores, e atendendo demandas atribuídas pela Direção.</p></td></tr><tr><td><p>ASSESSOR DA DELEGACIA/ES</p></td><td><p>Prestar assessoramento ao Delegado Regional no Espírito Santo, organizando sua agenda, a emissão e recebimento de documentos, a supervisão e orientação dos serviços da Delegacia, cuidar da frequência e demais atividades administrativas e trabalhistas dos funcionários, atender a demandas atribuídas pelo Delegado.</p></td></tr><tr><td><p>ASSISTENTE DA DIRETORIA</p></td><td><p>Prestar assistência às Comissões, recebimento e emissão de documentos e expedientes, secretariar as reuniões, manter o arquivo e relatórios em ordem, apoio a eventos e cursos.</p></td></tr></table>
+| 6 | FUNÇÃO |
+| --- | --- |
+| ASSESSOR DA PRESIDÊNCIA | Prestar assessoramento ao Presidente, cuidar da sua agenda, atender demandas a ele atribuídas pela Presidência. |
+| ASSESSOR DA DIRETORIA | Prestar assessoramento às Diretorias, cuidando do recebimento e emissão de documentos, da agenda dos diretores, e atendendo demandas atribuídas pela Direção. |
+| ASSESSOR DA DELEGACIA/ES | Prestar assessoramento ao Delegado Regional no Espírito Santo, organizando sua agenda, a emissão e recebimento de documentos, a supervisão e orientação dos serviços da Delegacia, cuidar da frequência e demais atividades administrativas e trabalhistas dos funcionários, atender a demandas atribuídas pelo Delegado. |
+| ASSISTENTE DA DIRETORIA | Prestar assistência às Comissões, recebimento e emissão de documentos e expedientes, secretariar as reuniões, manter o arquivo e relatórios em ordem, apoio a eventos e cursos. |

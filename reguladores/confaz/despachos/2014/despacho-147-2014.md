@@ -25,18 +25,28 @@ Nº 147 - O Secretário Executivo do Conselho Nacionalde Política Fazendária -
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     ORANGE DO BRASIL TECNOLOGIA LTDA    </p>   </td>   <td>    <p>     02.167.163/0001-99    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL1802014, nome: Orange PDV, versão: 2.0, código MD-5: 99BEB367FF2E524FEBCFA536246FA5CD  *CAIXA    </p>   </td>  </tr><tr><td>    <p>     Lucio Flavio Ferreira Motta ME    </p>   </td>   <td>    <p>     08.817.253/0001-64    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL1382014, nome: NAUTILUS PDV, versão: 2.0, código MD-5: 1B8793581AD2508A508467458BD4E9F7  * NAUTILUS_PDV    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ORANGE DO BRASIL TECNOLOGIA LTDA | 02.167.163/0001-99 | Laudo de Análise Funcional de PAF-ECF número: POL1802014, nome: Orange PDV, versão: 2.0, código MD-5: 99BEB367FF2E524FEBCFA536246FA5CD \*CAIXA |
+| Lucio Flavio Ferreira Motta ME | 08.817.253/0001-64 | Laudo de Análise Funcional de PAF-ECF número: POL1382014, nome: NAUTILUS PDV, versão: 2.0, código MD-5: 1B8793581AD2508A508467458BD4E9F7 \* NAUTILUS\_PDV |
 
 2\. Instituto Filadélfia de Londrina – IFL
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     GEW SISTEMAS LTDA    </p>   </td>   <td>    <p>     08.842.559/0001-70    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF    </p>    <p>     número: IFL0022013, nome: PDV GESTOR, versão:  2.5, código MD5:    </p>    <p>     0604A5DAEBE184559904605C00CC6B1C                     </p>   </td>  </tr><tr><td>    <p>     SABIUM SISTEMAS E TECNOLOGIA DE INFORMATICA    </p>    <p>     LTDA    </p>   </td>   <td>    <p>     07.182.507/0001-52    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF    </p>    <p>     número: IFL0192014, nome: Sabium PAF, versão:  4.0, código MD5:    </p>    <p>     5ebc09d8e95e5e8e139f6460f8218fb8                     </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| GEW SISTEMAS LTDA | 08.842.559/0001-70 | Laudo de Análise Funcional de PAF-ECF<br>número: IFL0022013, nome: PDV GESTOR, versão: 2.5, código MD5:<br>0604A5DAEBE184559904605C00CC6B1C |
+| SABIUM SISTEMAS E TECNOLOGIA DE INFORMATICA<br>LTDA | 07.182.507/0001-52 | Laudo de Análise Funcional de PAF-ECF<br>número: IFL0192014, nome: Sabium PAF, versão: 4.0, código MD5:<br>5ebc09d8e95e5e8e139f6460f8218fb8 |
 
 3\. Universidade do Sul de Santa Catarina – UNS
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Centrodata Sistemas Ltda Me    </p>   </td>   <td>    <p>     09.290.211/0001-80    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF    </p>    <p>     número: UNS0342014, nome: ÓRION BUSINESS, versão:  5.0, código MD-5:    </p>    <p>     feb3f5ef6adb8c7a15a03bc3956f8c87                      caixa    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Centrodata Sistemas Ltda Me | 09.290.211/0001-80 | Laudo de Análise Funcional de PAF-ECF<br>número: UNS0342014, nome: ÓRION BUSINESS, versão: 5.0, código MD-5:<br>feb3f5ef6adb8c7a15a03bc3956f8c87 caixa |
 
 4\. Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Fabio Silva Reis ME    </p>    <p>           </p><p></p>       </td>   <td>    <p>     08.434.871/0001-25    </p>    <p>           </p><p></p>       </td>   <td>    <p>     Laudo de                      Análise Funcional de PAF-ECF número: FAE0182014, nome: Mr. COM,    </p>    <p>     versão: 3.5,                      código MD-5:                     </p>    <p>     05F4DDD67E68D78D959D75C108AE0D02    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Fabio Silva Reis ME | 08.434.871/0001-25 | Laudo de Análise Funcional de PAF-ECF número: FAE0182014, nome: Mr. COM,<br>versão: 3.5, código MD-5:<br>05F4DDD67E68D78D959D75C108AE0D02 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

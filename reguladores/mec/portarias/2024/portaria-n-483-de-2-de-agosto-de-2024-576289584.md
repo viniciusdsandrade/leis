@@ -21,6 +21,17 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 01/2024, publicado no Diário Oficial da União de 02/01/2024, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Ciências da Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Bioquímica e Biofísica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Bioquímica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.038778/2024-16</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Iorrana Índira dos Anjos Ribeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Juliana Sacramento Mota de Souza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Regiane Degan Fávaro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Priscila Portugal dos Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo Cunha Oliveira</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Instituto de Ciências da Saúde |
+| --- | --- |
+| Departamento: Bioquímica e Biofísica | Área de Conhecimento: Bioquímica |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.038778/2024-16 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Iorrana Índira dos Anjos Ribeiro |
+| 2º | Juliana Sacramento Mota de Souza |
+| 3º | Regiane Degan Fávaro |
+| 4º | Priscila Portugal dos Santos |
+| 5º | Rodrigo Cunha Oliveira |
 
 JEILSON BARRETO ANDRADE

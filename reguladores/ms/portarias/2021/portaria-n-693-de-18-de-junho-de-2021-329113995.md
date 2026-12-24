@@ -27,7 +27,9 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art. 1º** Fica alterado, para o medicamento do CEAF da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o atributo conforme a seguir especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO/NOME</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.32.015-9 TOFACITINIBE 5mg (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"><p>Incluir CID-10: M07.0, M07.2, M07.3</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO/NOME | ALTERAÇÃO |
+| --- | --- |
+| 06.04.32.015-9 TOFACITINIBE 5mg (POR COMPRIMIDO) | Incluir CID-10: M07.0, M07.2, M07.3 |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde - CGSI/DRAC/SAES/MS, a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (SIGTAP) e o Repositório de Terminologias em Saúde (RTS), com vistas a implantar as alterações definidas nesta Portaria.
 

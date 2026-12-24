@@ -39,9 +39,25 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 01 PR 12</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital de Olhos do Paraná LTDA</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 76.104.058/0001-47</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 0015636</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Alameda Presidente Taunay, Nº 483, Bairro: Batel, Curitiba/PR, CEP: 80.420-180.</p></td></tr></table>
+Nº do SNT: 2 11 01 PR 12
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 02 PR 11</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Nossa Senhora das Graças / HNSG Hospital da Providência</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 76.562.198/0005-92</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2439360</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rua Rio Branco, nº 518, Bairro: Centro, Apucarana/PR, CEP: 86.800-120.</p></td></tr></table>
+I - denominação: Hospital de Olhos do Paraná LTDA
+
+II - CNPJ: 76.104.058/0001-47
+
+III - CNES: 0015636
+
+IV - endereço: Alameda Presidente Taunay, Nº 483, Bairro: Batel, Curitiba/PR, CEP: 80.420-180.
+
+Nº do SNT: 2 11 02 PR 11
+
+I - denominação: Hospital Nossa Senhora das Graças / HNSG Hospital da Providência
+
+II - CNPJ: 76.562.198/0005-92
+
+III - CNES: 2439360
+
+IV - endereço: Rua Rio Branco, nº 518, Bairro: Centro, Apucarana/PR, CEP: 86.800-120.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar transplante de tecido músculo esquelético ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +67,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 12 PR 03</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: HNSG Hospital da Providencia/ Hospital Nossa Senhora das Graças</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 76.562.198/0005-92</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2439360</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rua Rio Branco, nº 518, Bairro: Centro, Apucarana/PR, CEP: 86.800-120.</p></td></tr></table>
+Nº do SNT: 2 12 12 PR 03
+
+I - denominação: HNSG Hospital da Providencia/ Hospital Nossa Senhora das Graças
+
+II - CNPJ: 76.562.198/0005-92
+
+III - CNES: 2439360
+
+IV - endereço: Rua Rio Branco, nº 518, Bairro: Centro, Apucarana/PR, CEP: 86.800-120.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -59,9 +83,37 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 PR 22</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Robson Antonio de Almeida Torres, oftalmologista, CRM 33771 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - membro: Ana Claudia Munemori Mariushi, oftalmologista, CRM 19486 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - membro: Hamilton Moreira, oftalmologista, CRM 9388 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - membro: Guilherme Gubert Muller, oftalmologista, CRM 23726 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>V - membro: Lucas Shiokawa, oftalmologista, CRM 25450 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VI - membro: Maiara Radigonda, oftalmologista, CRM 32670 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VII - membro: Luiz Eduardo Osowski, oftalmologista, CRM 26220 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VIII - membro: Felipe Roberto Exterhotter Branco, oftalmologista, CRM 27827 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>IX - membro: Marcio Zapparoli, oftalmologista, CRM 22011 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>X - membro: Samia Ali Wahab, oftalmologista, CRM 13741 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XI - membro: Sabrina Leticia Zeglin Nicolau Cavalli, oftalmologista, CRM 25936 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XII - membro: Gustavo Yuzo Gapski Yamamoto, oftalmologista, CRM 32213 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XIII - membro: Georgia Barbieri, oftalmologista, CRM 31182 - PR.</p></td></tr></table>
+Nº do SNT: 1 11 01 PR 22
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 PR 03</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Enio Suequiti Suganuma, oftalmologista, CRM 17559 - PR.</p></td></tr></table>
+I - responsável técnico: Robson Antonio de Almeida Torres, oftalmologista, CRM 33771 - PR;
+
+II - membro: Ana Claudia Munemori Mariushi, oftalmologista, CRM 19486 - PR;
+
+III - membro: Hamilton Moreira, oftalmologista, CRM 9388 - PR;
+
+IV - membro: Guilherme Gubert Muller, oftalmologista, CRM 23726 - PR;
+
+V - membro: Lucas Shiokawa, oftalmologista, CRM 25450 - PR;
+
+VI - membro: Maiara Radigonda, oftalmologista, CRM 32670 - PR;
+
+VII - membro: Luiz Eduardo Osowski, oftalmologista, CRM 26220 - PR;
+
+VIII - membro: Felipe Roberto Exterhotter Branco, oftalmologista, CRM 27827 - PR;
+
+IX - membro: Marcio Zapparoli, oftalmologista, CRM 22011 - PR;
+
+X - membro: Samia Ali Wahab, oftalmologista, CRM 13741 - PR;
+
+XI - membro: Sabrina Leticia Zeglin Nicolau Cavalli, oftalmologista, CRM 25936 - PR;
+
+XII - membro: Gustavo Yuzo Gapski Yamamoto, oftalmologista, CRM 32213 - PR;
+
+XIII - membro: Georgia Barbieri, oftalmologista, CRM 31182 - PR.
+
+Nº do SNT: 1 11 02 PR 03
+
+I - responsável técnico: Enio Suequiti Suganuma, oftalmologista, CRM 17559 - PR.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -71,7 +123,11 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 12 PR 03</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: José Marcos Lavrador, ortopedista e traumatologista, CRM 8721 - PR;</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - membro: Helio Martinez Cebrian, ortopedista e traumatologista, CRM 2796 - PR.</p></td></tr></table>
+Nº do SNT: 1 12 12 PR 03
+
+I - responsável técnico: José Marcos Lavrador, ortopedista e traumatologista, CRM 8721 - PR;
+
+II - membro: Helio Martinez Cebrian, ortopedista e traumatologista, CRM 2796 - PR.
 
 **Art. 5º** As renovações de autorizações concedidas por meio desta Portaria - aos estabelecimentos de saúde e equipes especializadas - terão validade de três anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

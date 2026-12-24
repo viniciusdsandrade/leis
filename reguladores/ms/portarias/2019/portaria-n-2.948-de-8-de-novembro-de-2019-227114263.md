@@ -35,7 +35,9 @@ Considerando documentação apresentada pelo Município de Lençóis Paulista (S
 
 **Art. 1º** Fica renovada a qualificação da Unidade de Suporte Básico (USB), destinada ao Serviço e Atendimento Móvel de Urgência (SAMU 192), do Município de Lençóis Paulista (SP), conforme descrito a seguir.
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO DE INCENTIVO HABILITAÇÃO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL R$</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>352680</p></td><td><p>SP</p></td><td><p>Lençóis Paulista</p></td><td><p>6633293</p></td><td><p>Municipal</p></td><td><p>59619</p></td><td><p>USB</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>157.500,00</p></td><td><p>105.528,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | PROPOSTA | DESCRIÇÃO | CÓDIGO DE INCENTIVO HABILITAÇÃO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | INCENTIVO FINANCEIRO DE HABILITAÇÃO ANUAL R$ | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 352680 | SP | Lençóis Paulista | 6633293 | Municipal | 59619 | USB | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | 157.500,00 | 105.528,00 |
 
 **Parágrafo único.** A qualificação será válida por dois anos, podendo ser renovada mediante novo processo de avaliação, de acordo com art. 928, da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

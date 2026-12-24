@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43482/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43482/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43482"
-sha256_texto: "1fceee47cf54d32850654bdb86923852053d75d19247eca62fa56e3175a47516"
+sha256_texto: "00a02bd53c9d17ff5709e3c1bd88be5399e0818fe727121c2cc2b181774fe3a7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 17, de 26 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTO ANDRÉ-SP, no uso da atribuiç�
 
 **Artigo 1º** - Fica cancelado o Ato Declaratório Executivo - ADE DRF/SAE nº 815822, de 10 de setembro de 2012, emitido para a pessoa jurídica, a seguir identificada.
 
-<table>   <tr>    <td>    <p>NOME EMPRESARIAL: </p>    </td>    <td>    <p>IRRIGAÇÃO DIAS CRUZ LTDA ME </p>    </td>   </tr>   <tr>    <td>    <p>CPF/CNPJ: </p>    </td>    <td>    <p>57.397.200/0001-47 </p>    </td>   </tr>  </table>
+| NOME EMPRESARIAL: | IRRIGAÇÃO DIAS CRUZ LTDA ME |
+| --- | --- |
+| CPF/CNPJ: | 57.397.200/0001-47 |
 
 Fundamentação legal: § 2º do art. 31 da Lei Complementar nº 123, de 14 de dezembro de 2006, o § 1º do art. 76 da Resolução CGSN nº 94, de 29 de novembro de 2011, no art. 45 do Decreto nº 70.235 de 06 de março de 1972.
 

@@ -57,4 +57,12 @@ ESTHER DWECK
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Pesquisa</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Escolaridade</p></td>      <td rowspan="1" colspan="1"><p>Vagas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INPP</p></td>      <td rowspan="1" colspan="1"><p>Pesquisador</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tecnologista</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSA</p></td>      <td rowspan="1" colspan="1"><p>Pesquisador</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tecnologista</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MPEG</p></td>      <td rowspan="1" colspan="1"><p>Pesquisador</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Tecnologista</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>     </tr>    </tbody>   </table>
+| Unidade de Pesquisa | Cargo | Escolaridade | Vagas |
+| --- | --- | --- | --- |
+| INPP | Pesquisador | Nível Superior | 5 |
+|  | Tecnologista | Nível Superior | 2 |
+| INSA | Pesquisador | Nível Superior | 10 |
+|  | Tecnologista | Nível Superior | 9 |
+| MPEG | Pesquisador | Nível Superior | 19 |
+|  | Tecnologista | Nível Superior | 10 |
+|  | Total | - | 55 |

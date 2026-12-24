@@ -25,7 +25,11 @@ Altera o Ato COTEPE/ICMS 19/02, que divulga os nomes das refinarias de petróleo
 
 “
 
-<table><tr><td>     <p>      “UF     </p>    </td>    <td>     <p>      REFINARIA DE PETRÓLEO OU BASE     </p>    </td>   </tr><tr><td>     <p>      .....     </p>    </td>    <td>     <p>      ..............................................................................................................     </p>    </td>   </tr><tr><td>     <p>      RN     </p>    </td>    <td>     <p>      PETRÓLEO BRASILEIRO S.A. - PETROBRÁS     </p>     <p>      CNPJ: 33.000.167/0003-73     </p>     <p>      Endereço: Rodovia RN 221, Zona Rural     </p>     <p>      CEP: 59.598-000 - GUAMARÉ (RN)     </p>    </td>   </tr><tr><td>     <p>      ......     </p>    </td>    <td>     <p>      ..................................................................................................................”     </p>    </td>   </tr></table>
+| “UF | REFINARIA DE PETRÓLEO OU BASE |
+| --- | --- |
+| ..... | .............................................................................................................. |
+| RN | PETRÓLEO BRASILEIRO S.A. - PETROBRÁS<br>CNPJ: 33.000.167/0003-73<br>Endereço: Rodovia RN 221, Zona Rural<br>CEP: 59.598-000 - GUAMARÉ (RN) |
+| ...... | ..................................................................................................................” |
 
 ”.
 

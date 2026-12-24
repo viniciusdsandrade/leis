@@ -23,6 +23,12 @@ Considerando que foram verificados problemas técnicos no Sistema DECOM Digital 
 
 1\. Tornar públicos os novos prazos que servirão de parâmetro para o restante da referida investigação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Disposição legal - Decreto n o 8.058, de 2013</p></td>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="1"><p>Datas previstas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art.59</p></td>      <td rowspan="1" colspan="1"><p>Encerramento da fase probatória da investigação</p></td>      <td rowspan="1" colspan="1"><p>24/08/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 60</p></td>      <td rowspan="1" colspan="1"><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p></td>      <td rowspan="1" colspan="1"><p>13/09/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 61</p></td>      <td rowspan="1" colspan="1"><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td>      <td rowspan="1" colspan="1"><p>13/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 62</p></td>      <td rowspan="1" colspan="1"><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td>      <td rowspan="1" colspan="1"><p>03/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 63</p></td>      <td rowspan="1" colspan="1"><p>Expedição, pela SDCOM, do parecer de determinação final</p></td>      <td rowspan="1" colspan="1"><p>23/11/2021</p></td>     </tr>    </tbody>   </table>
+| Disposição legal - Decreto n o 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art.59 | Encerramento da fase probatória da investigação | 24/08/2021 |
+| art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 13/09/2021 |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 13/10/2021 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 03/11/2021 |
+| art. 63 | Expedição, pela SDCOM, do parecer de determinação final | 23/11/2021 |
 
 LUCAS FERRAZ

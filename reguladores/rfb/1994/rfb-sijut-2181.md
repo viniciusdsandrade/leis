@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2181/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2181/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2181"
-sha256_texto: "d063689e469b1eade91662ae395687d5bab2279ee4b35f3b23afb425a21baa72"
+sha256_texto: "423bafd3415d0996ea4265e6e9c978d0861ee52cfe89310de31ef93d9fefa177"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 65, de 17 de maio de 1994
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 19, 20 e 23 de maio
 
 Dia CR$ 19/05/94 913,91 20/05/94 929,44 23/05/94 945,23
 
-<table>    <tbody>      <tr>        <td>                           Dia             CR$                19/05/94         913,91                20/05/94         929,44                23/05/94         945,23          </td>      </tr>    </tbody>  </table>
+Dia CR$ 19/05/94 913,91 20/05/94 929,44 23/05/94 945,23
 
 OSIRIS DE AZEVEDO LOPES FILHO

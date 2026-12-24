@@ -91,7 +91,12 @@ IX- decidir os casos omissos, considerando todos os dispositivos legais e Resolu
 
 CALENDÁRIO DO PROCESSO ELEITORAL CNAS - GESTÃO 2020-2022
 
-<table><tr></tr><tr><td><p>DATA</p><p>PERÍODO</p></td><td><p>DIA(S) DAS</p><p>SEMANA</p></td><td><p>QTD</p><p>DIA(S) UTEIS</p></td><td><p>ATIVIDADE</p></td></tr><tr><td><p>02/06/2020</p></td><td><p></p><p>Terça-feira</p></td><td><p></p><p>1</p></td><td><p>Assembleia de Eleição</p></td></tr><tr><td><p>04/06/2020</p></td><td><p></p><p>Quinta-feira</p></td><td><p></p><p>1</p></td><td><p>Publicação dos resultados das eleições dos representantes da sociedade civil no CNAS</p></td></tr><tr><td><p>Até 17/06/2020</p></td><td><p>Quarta-Feira</p></td><td><p></p><p>1</p></td><td><p>Prazo final para publicação da nomeação dos(as) Conselheiros(as) conforme Decreto 5.003/2004.</p></td></tr><tr><td><p>Até 19/06/2020</p></td><td><p>Sexta-Feira</p></td><td><p></p><p>1</p></td><td><p>Posse dos(as) Conselheiros(as) do CNAS para gestão 2020/2022</p></td></tr></table>
+| DATA<br>PERÍODO | DIA(S) DAS<br>SEMANA | QTD<br>DIA(S) UTEIS | ATIVIDADE |
+| --- | --- | --- | --- |
+| 02/06/2020 | Terça-feira | 1 | Assembleia de Eleição |
+| 04/06/2020 | Quinta-feira | 1 | Publicação dos resultados das eleições dos representantes da sociedade civil no CNAS |
+| Até 17/06/2020 | Quarta-Feira | 1 | Prazo final para publicação da nomeação dos(as) Conselheiros(as) conforme Decreto 5.003/2004. |
+| Até 19/06/2020 | Sexta-Feira | 1 | Posse dos(as) Conselheiros(as) do CNAS para gestão 2020/2022 |
 
 **Art. 4º** Esta Resolução entra em vigor na data de sua publicação.
 

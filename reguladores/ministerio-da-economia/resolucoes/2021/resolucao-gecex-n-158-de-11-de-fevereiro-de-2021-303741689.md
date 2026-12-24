@@ -23,7 +23,15 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam incluídos no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 15 de dezembro de 2016, conforme descrições e alíquotas a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALIQUOTA%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2833.11.10</p></td>      <td rowspan="1" colspan="1"><p>Anidro</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Ex 001 -<em>Para fabricação de detergentes em pó por secagem em torre spray e por dry mix</em></p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.39.99</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Ex 004 -<em>Acetato de abiraterona</em></p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.69</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Ex 074 -<em>Cloridrato de trazodona, de liberação prolongada.</em></p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9021.10.20</p></td>      <td rowspan="1" colspan="1"><p>Artigos e aparelhos para fraturas</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | ALIQUOTA% |
+| --- | --- | --- |
+| 2833.11.10 | Anidro | 10 |
+|  | Ex 001 -*Para fabricação de detergentes em pó por secagem em torre spray e por dry mix* | 0 |
+| 3004.39.99 | Outros | 8 |
+|  | Ex 004 -*Acetato de abiraterona* | 4 |
+| 3004.90.69 | Outros | 8 |
+|  | Ex 074 -*Cloridrato de trazodona, de liberação prolongada.* | 0 |
+| 9021.10.20 | Artigos e aparelhos para fraturas | 4 |
 
 **Parágrafo único.** A redução da alíquota do Imposto de Importação para o Ex 001 do código 2833.11.10 da Nomenclatura Comum do Mercosul (NCM) está limitada a uma cota de 910.000 toneladas, com prazo até 31 de dezembro de 2021.
 

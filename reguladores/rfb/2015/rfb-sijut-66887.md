@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66887/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66887/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66887"
-sha256_texto: "0d3d2560823523f020138e352eb3574eefae974fd6d10de39dfc154522816846"
+sha256_texto: "a059b1a82fcccd7e3cff31e4bee7c44b73fbf746ebfad80658b007d69339651d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 73, de 5 de agosto de 2015
@@ -25,7 +25,27 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 **Art.1°** Habilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações, nos exatos termos da Portaria SPDE/MME nº 141, de 22 de abril de 2015, publicada no D.O.U de 23 de abril de 2015.
 
-<table>  		<col>  		<tbody>  			<tr>  				<td>  					<p>EMPRESA: SAVANA GERAÇÃO DE ENERGIA S/A   					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>CNPJ: 11.151.033/0001-59   					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>CEI: Não possui. Não contratou ainda empresa  					para realização da obra.   					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>ENQUADRAMENTO AO REIDI: Portaria SPDE/MME Nº 141, de 22  					de abril de 2015, publicada no DOU de 23 de abril de 2015.   					</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>NOME DO PROJETO: PCH Verde 4   					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Pequena Central Hidrelétrica denominada PCH Verde 4,  					compreendendo:   					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>I – duas Unidades Geradoras, totalizando 19.000 kW de  					capacidade instalada e   					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>II – Sistema de Transmissão de Interesse  					Restrito constituído de uma Subestação  					Elevadora 13,8/ 138 kV Circuito Simples com cerca de setenta e  					cinco quilômetros de extensão, interligando a  					subestação elevadora a Subestação da  					UHE Mimoso, de propriedade da Companhia Energética de  					Mato Grosso do Sul – Enersul   					</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>ATO AUTORIZATIVO: Resolução Autorizativa ANEEL  					193, de 23 de maio de 2005, alterada pelas Resoluções  					Autorizativas ANEEL nº 4.711, de 17 de junho de 2014 e  					4.965, de 2 de dezembro de 2014.   					</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>PRAZO ESTIMADO DE EXECUÇÃO: 01/06/2015 a  					01/04/2018   					</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>SETOR DE INFRAESTRUTURA: Energia Elétrica.   					</p>  				</td>  			</tr>  		</tbody>  	</table>
+EMPRESA: SAVANA GERAÇÃO DE ENERGIA S/A
+
+CNPJ: 11.151.033/0001-59
+
+CEI: Não possui. Não contratou ainda empresa para realização da obra.
+
+ENQUADRAMENTO AO REIDI: Portaria SPDE/MME Nº 141, de 22 de abril de 2015, publicada no DOU de 23 de abril de 2015.
+
+NOME DO PROJETO: PCH Verde 4
+
+Pequena Central Hidrelétrica denominada PCH Verde 4, compreendendo:
+
+I – duas Unidades Geradoras, totalizando 19.000 kW de capacidade instalada e
+
+II – Sistema de Transmissão de Interesse Restrito constituído de uma Subestação Elevadora 13,8/ 138 kV Circuito Simples com cerca de setenta e cinco quilômetros de extensão, interligando a subestação elevadora a Subestação da UHE Mimoso, de propriedade da Companhia Energética de Mato Grosso do Sul – Enersul
+
+ATO AUTORIZATIVO: Resolução Autorizativa ANEEL 193, de 23 de maio de 2005, alterada pelas Resoluções Autorizativas ANEEL nº 4.711, de 17 de junho de 2014 e 4.965, de 2 de dezembro de 2014.
+
+PRAZO ESTIMADO DE EXECUÇÃO: 01/06/2015 a 01/04/2018
+
+SETOR DE INFRAESTRUTURA: Energia Elétrica.
 
 **Art.2°** Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

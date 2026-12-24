@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53979/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53979/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53979"
-sha256_texto: "0f2c47b95e0998fa87343fd26171058f6de84911772cf580d8e78e84025802b6"
+sha256_texto: "36879e192d2951c5b4f0bdf3a6e9249c28173e211afe2b7b16481933daee52f3"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CPS nº 13, de 7 de julho de 2014
@@ -25,7 +25,9 @@ A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DELEGACIA DA REC
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – inadimplemento de parcelas, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>46.099.792/0001-02</p>  		</td>  		<td>  			<p>INDUSTRIA  			OPTICA BREVIL LTDA – EPP</p>  		</td>  		<td>  			<p>10830.723530/2014-14</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME | PROCESSO |
+| --- | --- | --- |
+| 46.099.792/0001-02 | INDUSTRIA OPTICA BREVIL LTDA – EPP | 10830.723530/2014-14 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

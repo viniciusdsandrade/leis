@@ -21,7 +21,17 @@ O VICE-REITOR DA UNIVERSIDADE FEDERAL DE SERGIPE, NO EXERCÍCIO DA REITORIA, no 
 
 **Art. 1º** - Homologar o resultado do Concurso Público de Provas e Títulos para Professor Efetivo do Departamento de Comunicação Social/Cidade Universitária Prof. José Aloísio de Campos, objeto do Edital nº 004/2022, publicado no D.O.U. em 17/02/2022, e no Correio de Sergipe em 18/02/2022, conforme informações que seguem:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Matérias de Ensino</strong></p></td>      <td rowspan="1" colspan="1"><p>Textos Jornalísticos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Disciplinas</strong></p></td>      <td rowspan="1" colspan="1"><p>Oficina de textos jornalísticos, Jornalismo Impresso, Laboratório de Jornalismo Integrado I e II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Cargo/Nível</strong></p></td>      <td rowspan="1" colspan="1"><p>Adjunto-A - Nível I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Regime de Trabalho</strong></p></td>      <td rowspan="1" colspan="1"><p>Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Resultado Final</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Ampla Concorrência</strong></p></td>      <td rowspan="1" colspan="1"><p>1º LUGAR: DEMÉTRIO DE AZEREDO SOSTER - 88,25</p><p>2º LUGAR: FRANCISCO DE ASSIS - 84,82</p><p>3º LUGAR: ADALTON DOS ANJOS FONSECA - 82,66</p><p>4º LUGAR: THIAGO EMANOEL FERREIRA DOS SANTOS - 82,39</p><p>5º LUGAR: MARCELO SILVA BARCELOS - 78,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Cotas (Lei nº 12.990/2014)</strong></p></td>      <td rowspan="1" colspan="1"><p>1º LUGAR: THIAGO EMANOEL FERREIRA DOS SANTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Cotas (Decreto nº 3.298/1999)</strong></p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Matérias de Ensino</strong></td><td>Textos Jornalísticos</td></tr>
+<tr><td><strong>Disciplinas</strong></td><td>Oficina de textos jornalísticos, Jornalismo Impresso, Laboratório de Jornalismo Integrado I e II</td></tr>
+<tr><td><strong>Cargo/Nível</strong></td><td>Adjunto-A - Nível I</td></tr>
+<tr><td><strong>Regime de Trabalho</strong></td><td>Dedicação Exclusiva</td></tr>
+<tr><td colspan="2"><strong>Resultado Final</strong></td></tr>
+<tr><td><strong>Ampla Concorrência</strong></td><td>1º LUGAR: DEMÉTRIO DE AZEREDO SOSTER - 88,25<br>2º LUGAR: FRANCISCO DE ASSIS - 84,82<br>3º LUGAR: ADALTON DOS ANJOS FONSECA - 82,66<br>4º LUGAR: THIAGO EMANOEL FERREIRA DOS SANTOS - 82,39<br>5º LUGAR: MARCELO SILVA BARCELOS - 78,07</td></tr>
+<tr><td><strong>Cotas (Lei nº 12.990/2014)</strong></td><td>1º LUGAR: THIAGO EMANOEL FERREIRA DOS SANTOS</td></tr>
+<tr><td><strong>Cotas (Decreto nº 3.298/1999)</strong></td><td>Nenhum candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** - Esta PORTARIA entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -39,4 +39,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>GESTÃO</p></td><td><p>SERVIÇO</p></td><td><p>PORTARIA DE INCORPORAÇÃO</p></td><td><p>RECURSO ANUAL (R$)</p></td></tr><tr><td><p>RS</p></td><td><p>432260</p></td><td><p>VENÂNCIO AIRES</p></td><td><p>MUNICIPAL</p></td><td><p>UAI</p></td><td><p>Portaria nº 1.366/GM/MS, de 3 de julho de 2014</p></td><td><p>R$ 360.000,00</p></td></tr></table>
+| UF | IBGE | MUNICIPIO | GESTÃO | SERVIÇO | PORTARIA DE INCORPORAÇÃO | RECURSO ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | 432260 | VENÂNCIO AIRES | MUNICIPAL | UAI | Portaria nº 1.366/GM/MS, de 3 de julho de 2014 | R$ 360.000,00 |

@@ -31,8 +31,21 @@ JUSCELINO FILHO
 
 ANEXO I Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>SAMCLER COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO MIRANTE LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>VTV COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>SKC COMUNICAÇÃO E EVENTOS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>SISTEMA DE TELEVISÃO RIO URU LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CURIMÃ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>AURORA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° LUGAR (EMPATE) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA. | HABILITADA |
+| 1° LUGAR (EMPATE) | SAMCLER COMUNICAÇÃO LTDA. | HABILITADA |
+| 1° LUGAR (EMPATE) | RÁDIO MIRANTE LTDA. | HABILITADA |
+| 4° LUGAR | VTV COMUNICAÇÃO LTDA. | HABILITADA |
+| 5° LUGAR | SKC COMUNICAÇÃO E EVENTOS LTDA. | HABILITADA |
+| 6° LUGAR (EMPATE) | SISTEMA DE TELEVISÃO RIO URU LTDA. | HABILITADA |
+| 6° LUGAR (EMPATE) | RÁDIO CURIMÃ LTDA. | HABILITADA |
+| 6° LUGAR (EMPATE) | AURORA FM LTDA. | HABILITADA |
 
 ANEXO II Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 194/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.009010/2020-31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e SKC COMUNICAÇÃO E EVENTOS LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 194/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.009010/2020-31 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e SKC COMUNICAÇÃO E EVENTOS LTDA. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

@@ -39,4 +39,6 @@ MAÍRA BATISTA BOTELHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Resolução CIB/RR</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Município/UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Gestão</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Laboratório</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Número de Cadastros de DVMO/ano</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 12/2022</p></td>      <td rowspan="1" colspan="1"><p>Aparecida de Goiânia/GO</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>HLAGYN - Laboratório de Imunologia de Transplantes de Goiás, CNES 3781453</p></td>      <td rowspan="1" colspan="1"><p>464</p></td>     </tr>    </tbody>   </table>
+| **Resolução CIB/RR** | **Município/UF** | **Gestão** | **Laboratório** | **Número de Cadastros de DVMO/ano** |
+| --- | --- | --- | --- | --- |
+| Nº 12/2022 | Aparecida de Goiânia/GO | Municipal | HLAGYN - Laboratório de Imunologia de Transplantes de Goiás, CNES 3781453 | 464 |

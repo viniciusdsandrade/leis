@@ -31,4 +31,10 @@ CAMILO SOBREIRA DE SANTANA
 
 DO MINISTÉRIO DA EDUCAÇÃO - MEC PARA O INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE BRASÍLIA - IFB
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>CÓDIGO DO ÓRGÃO: 26428 - IFB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO SIAPE</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>CLASSE</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE VAGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>701244</p></td>      <td rowspan="1" colspan="1"><p>Técnico de Laboratório/área</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0833684</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL REMANEJADO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">CÓDIGO DO ÓRGÃO: 26428 - IFB</td></tr>
+<tr><td>CÓDIGO SIAPE</td><td>CARGO</td><td>CLASSE</td><td>QUANTIDADE</td><td>CÓDIGO DE VAGA</td></tr>
+<tr><td>701244</td><td>Técnico de Laboratório/área</td><td>D</td><td>1</td><td>0833684</td></tr>
+<tr><td colspan="3">TOTAL REMANEJADO</td><td>1</td><td></td></tr>
+</table>

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3790/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3790/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3790"
-sha256_texto: "e529f3f8be1fc9d3c489e3e24df55cb23c9e9ed49a6aac4af72a5d263d2d31cf"
+sha256_texto: "d59c73f9c0b5a84ddff8b96639a4cc84057316684aa921ae43a0491501bd5009"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 15, de 17 de abril de 2003
@@ -27,33 +27,77 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL, no uso da competência delegada pela P
 
 CNPJ Marca Classificação Até 26/12/2002 A partir de 27/12/2002
 
-<table>   <tbody><tr>    <td>    <p>CNPJ</p>       </td>    <td>    <p>Marca</p>      </td>    <td>    <p>Classificação</p>      </td>    <td>     <p>Até 26/12/2002</p>      </td>    <td>    <p>A partir de 27/12/2002</p>      </td>    </tr>  </tbody></table>
+| CNPJ | Marca | Classificação | Até 26/12/2002 | A partir de 27/12/2002 |
+| --- | --- | --- | --- | --- |
 
 CAPACIDADE DO RECIPIENTE: ATÉ 180ml
 
 03.280.295/0001-95 CACHOEIRA 2208.40.00 (CACHAÇA) A B 03.220.333/0001-14 RUMO CERTO 2208.40.00 (CACHAÇA) D E 03.220.333/0001-14 BREJINHO 2208.40.00 (CACHAÇA) D E 04.509.098/0001-68 CANINHA TIETÊ 2208.40.00 (CACHAÇA) H G 04.509.098/0001-68 TIQUARA 2208.40.00 (CACHAÇA) J G
 
-<table>   <tbody><tr>    <td>    <p>03.280.295/0001-95</p>      </td>    <td>    <p>CACHOEIRA</p>       </td>    <td>    <p>2208.40.00</p>      <p>(CACHAÇA)</p>      </td>    <td>    <p>A</p>       </td>    <td>    <p>B</p>      </td>    </tr>   <tr>    <td>    <p>03.220.333/0001-14</p>       </td>    <td>    <p>RUMO CERTO</p>      </td>    <td>    <p>2208.40.00</p>      <p>(CACHAÇA)</p>       </td>    <td>    <p>D</p>      </td>    <td>    <p>E</p>      </td>    </tr>    <tr>    <td>    <p>03.220.333/0001-14</p>      </td>    <td>    <p>BREJINHO</p>      </td>    <td>     <p>2208.40.00</p>      <p>(CACHAÇA)</p>      </td>    <td>    <p>D</p>      </td>    <td>     <p>E</p>      </td>    </tr>   <tr>    <td>    <p>04.509.098/0001-68</p>      </td>    <td>     <p>CANINHA TIETÊ</p>      </td>    <td>    <p>2208.40.00</p>      <p>(CACHAÇA)</p>      </td>    <td>     <p> H</p>      </td>    <td>    <p>G</p>      </td>    </tr>   <tr>     <td>    <p>04.509.098/0001-68</p>      </td>    <td>    <p>TIQUARA</p>      </td>    <td>    <p>2208.40.00</p>       <p>(CACHAÇA)</p>      </td>    <td>    <p>J</p>      </td>    <td>    <p>G</p>       </td>    </tr>  </tbody></table>
+| 03.280.295/0001-95 | CACHOEIRA | 2208.40.00<br>(CACHAÇA) | A | B |
+| --- | --- | --- | --- | --- |
+| 03.220.333/0001-14 | RUMO CERTO | 2208.40.00<br>(CACHAÇA) | D | E |
+| 03.220.333/0001-14 | BREJINHO | 2208.40.00<br>(CACHAÇA) | D | E |
+| 04.509.098/0001-68 | CANINHA TIETÊ | 2208.40.00<br>(CACHAÇA) | H | G |
+| 04.509.098/0001-68 | TIQUARA | 2208.40.00<br>(CACHAÇA) | J | G |
 
 CAPACIDADE DO RECIPIENTE: DE 181ml a 375ml
 
 03.485.775/0001-92 5! ICE 2208.90.00 EX 02 F G
 
-<table>   <tbody><tr>    <td>    <p>03.485.775/0001-92</p>      </td>     <td>    <p>5! ICE</p>      </td>    <td>    <p>2208.90.00 EX 02</p>      </td>    <td>    <p>F</p>       </td>    <td>    <p>G</p>      </td>    </tr>  </tbody></table>
+| 03.485.775/0001-92 | 5! ICE | 2208.90.00 EX 02 | F | G |
+| --- | --- | --- | --- | --- |
 
 CAPACIDADE DO RECIPIENTE: DE 376ml a 670ml
 
 29.330.792/0001-44 CORDÃO DE OURO 2208.40.00 (CACHAÇA) E F 29.330.792/0001-44 MELODIA 2208.40.00 (CACHAÇA) E F 29.330.792/0001-44 MORENINHA 2208.40.00 (CACHAÇA) E F 04.509.098/0001-68 CANINHA TIETÊ 2208.40.00 (CACHAÇA) O N 04.509.098/0001-68 TIQUARA 2208.40.00 (CACHAÇA) S N
 
-<table>    <tbody><tr>    <td>    <p>29.330.792/0001-44</p>      </td>    <td>    <p>CORDÃO DE OURO</p>      </td>    <td>     <p>2208.40.00</p>      <p>(CACHAÇA)</p>      </td>    <td>    <p>E</p>      </td>    <td>     <p>F</p>      </td>    </tr>   <tr>    <td>    <p>29.330.792/0001-44</p>      </td>    <td>     <p>MELODIA</p>      </td>    <td>    <p>2208.40.00</p>      <p>(CACHAÇA)</p>      </td>    <td>     <p>E</p>      </td>    <td>    <p>F</p>      </td>    </tr>   <tr>    <td>     <p>29.330.792/0001-44</p>      </td>    <td>    <p>MORENINHA</p>      </td>    <td>    <p>2208.40.00</p>       <p>(CACHAÇA)</p>      </td>    <td>    <p>E</p>      </td>    <td>    <p>F</p>       </td>    </tr>   <tr>    <td>    <p>04.509.098/0001-68</p>      </td>    <td>    <p>CANINHA TIETÊ</p>       </td>    <td>    <p>2208.40.00</p>      <p>(CACHAÇA)</p>      </td>    <td>    <p>O</p>       </td>    <td>    <p>N</p>      </td>    </tr>   <tr>    <td>    <p>04.509.098/0001-68</p>       </td>    <td>    <p>TIQUARA</p>      </td>    <td>    <p>2208.40.00</p>      <p>(CACHAÇA)</p>       </td>    <td>    <p>S</p>      </td>    <td>    <p>N</p>      </td>    </tr>   </tbody></table>
+| 29.330.792/0001-44 | CORDÃO DE OURO | 2208.40.00<br>(CACHAÇA) | E | F |
+| --- | --- | --- | --- | --- |
+| 29.330.792/0001-44 | MELODIA | 2208.40.00<br>(CACHAÇA) | E | F |
+| 29.330.792/0001-44 | MORENINHA | 2208.40.00<br>(CACHAÇA) | E | F |
+| 04.509.098/0001-68 | CANINHA TIETÊ | 2208.40.00<br>(CACHAÇA) | O | N |
+| 04.509.098/0001-68 | TIQUARA | 2208.40.00<br>(CACHAÇA) | S | N |
 
 CAPACIDADE DO RECIPIENTE: DE 671ml a 1000ml
 
 29.330.792/0001-44 FOGO CARIOCA 2208.70.00 L L 29.330.792/0001-44 CORDÃO DE OURO 2208.40.00 (CACHAÇA) G H 29.330.792/0001-44 MELODIA 2208.40.00 (CACHAÇA) G H 29.330.792/0001-44 MORENINHA 2208.40.00 (CACHAÇA) G H 29.330.792/0001-44 NELMOA 2208.90.00 (AGUARDENTE COMPOSTA DE ALCATRÃO) I I 29.330.792/0001-44 FOGO MINEIRO 2208.70.00 L L 29.330.792/0001-44 NELMOA 2208.90.00 (AMARGO FERNET) K K 29.330.792/0001-44 NELMOA 2208.90.00 (BATIDA) J J 29.330.792/0001-44 NELMOA 2208.50.00 L L 29.330.792/0001-44 NELMOA 2208.70.00 L L 29.330.792/0001-44 NELMOA 2205.10.00 H H 29.330.792/0001-44 KORLOF 2208.60.00 (VODKA) L L 30.882.492/0001-57 J.RAMOS (ANISETE) 2208.70.00 L L 30.882.492/0001-57 J.RAMOS (CANELA FINO) 2208.70.00 L L 30.882.492/0001-57 J.RAMOS (PIPPERMINT) 2208.70.00 L L 30.882.492/0001-57 J.RAMOS(BATIDITU) 2208.90.00 (BATIDA) J J 30.882.492/0001-57 J.RAMOS 2205.10.00 H H 30.882.492/0001-57 J.RAMOS (BATIDITU - PÊSSEGO) 2208.70.00 L L 30.882.492/0001-57 BUM BUM 22.08.90.00 (BATIDA) L J 30.882.492/0001-57 RAMOS 2208.90.00 (BATIDA) J J 30.882.492/0001-57 RAMOS (GENEBRA) 2208.50.00 L L 30.882.492/0001-57 CANINHA VISCONDE 2208.40.00 (CACHAÇA) F G 30.882.492/0001-57 J.RAMOS (JUAZEIRO DO NORTE) 2205.10.00 H H 04.509.098/0001-68 CANINHA TIETÊ 2208.40.00 (CACHAÇA) P Q 04.509.098/0001-68 TIQUARA 2208.40.00 (CACHAÇA) T Q 03.457.402/0001-08 DANADINHA (MENTA) 2208.70.00 L L 03.457.402/0001-08 DANADINHA 2208.90.00 (AGUARDENTE COMPOSTA) I I 03.865.434/0001-42 SÃO JOÃO DEL REY 2208.90.00 (CONHAQUE DE ALCATRÃO) I I 03.865.434/0001-42 PALMIRÃO 2208.90.00 (BATIDA) J J 03.865.434/0001-42 PALMIRÃO 2208.70.00 L L 03.865.434/0001-42 GUICHARD 2208.90.00 (AGUARDENTE COMPOSTA) I I 85.370.229/0001-70 TREVO 2208.90.00 (AGUARDENTE COMPOSTA) K L
 
-<table>   <tbody><tr>    <td>    <p>29.330.792/0001-44</p>       </td>    <td>    <p>FOGO CARIOCA</p>      </td>    <td>    <p>2208.70.00</p>      </td>    <td>     <p>L</p>      </td>    <td>    <p>L</p>      </td>    </tr>   <tr>    <td>     <p>29.330.792/0001-44</p>      </td>    <td>    <p>CORDÃO DE OURO</p>      </td>    <td>    <p>2208.40.00</p>       <p>(CACHAÇA)</p>      </td>    <td>    <p>G</p>      </td>    <td>    <p>H</p>       </td>    </tr>   <tr>    <td>    <p>29.330.792/0001-44</p>      </td>    <td>    <p>MELODIA</p>       </td>    <td>    <p>2208.40.00</p>      <p>(CACHAÇA)</p>      </td>    <td>    <p>G</p>       </td>    <td>    <p>H</p>      </td>    </tr>   <tr>    <td>    <p>29.330.792/0001-44</p>       </td>    <td>    <p>MORENINHA</p>      </td>    <td>    <p>2208.40.00</p>      <p>(CACHAÇA)</p>       </td>    <td>    <p>G</p>      </td>    <td>    <p>H</p>      </td>    </tr>    <tr>    <td>    <p>29.330.792/0001-44</p>      </td>    <td>    <p>NELMOA</p>      </td>    <td>     <p>2208.90.00</p>      <p>(AGUARDENTE COMPOSTA DE ALCATRÃO)</p>      </td>    <td>    <p>I</p>      </td>    <td>     <p>I</p>      </td>    </tr>   <tr>    <td>    <p>29.330.792/0001-44</p>      </td>    <td>     <p>FOGO MINEIRO</p>      </td>    <td>    <p>2208.70.00</p>      <p> </p>      </td>    <td>    <p>L</p>       </td>    <td>    <p>L</p>      </td>    </tr>   <tr>    <td>    <p>29.330.792/0001-44</p>       </td>    <td>    <p>NELMOA</p>      </td>    <td>    <p>2208.90.00</p>      <p>(AMARGO FERNET)</p>       </td>    <td>    <p>K</p>      </td>    <td>    <p>K</p>      </td>    </tr>    <tr>    <td>    <p>29.330.792/0001-44</p>      </td>    <td>    <p>NELMOA</p>      </td>    <td>     <p>2208.90.00</p>      <p>(BATIDA)</p>      </td>    <td>    <p>J</p>      </td>    <td>     <p>J</p>      </td>    </tr>   <tr>    <td>    <p>29.330.792/0001-44</p>      </td>    <td>     <p>NELMOA</p>      </td>    <td>    <p>2208.50.00</p>      <p> </p>      </td>    <td>    <p>L</p>       </td>    <td>    <p>L</p>      </td>    </tr>   <tr>    <td>    <p>29.330.792/0001-44</p>       </td>    <td>    <p>NELMOA</p>      </td>    <td>    <p>2208.70.00</p>      <p> </p>      </td>     <td>    <p>L</p>      </td>    <td>    <p>L</p>      </td>    </tr>   <tr>     <td>    <p>29.330.792/0001-44</p>      </td>    <td>    <p>NELMOA</p>      </td>    <td>    <p>2205.10.00</p>       <p> </p>      </td>    <td>    <p>H</p>      </td>    <td>    <p>H</p>      </td>     </tr>   <tr>    <td>    <p>29.330.792/0001-44</p>      </td>    <td>    <p>KORLOF</p>      </td>     <td>    <p>2208.60.00</p>      <p>(VODKA)</p>      </td>    <td>    <p>L</p>      </td>     <td>    <p>L</p>      </td>    </tr>   <tr>    <td>    <p>30.882.492/0001-57</p>      </td>     <td>    <p>J.RAMOS (ANISETE)</p>      </td>    <td>    <p>2208.70.00</p>      <p> </p>      </td>    <td>     <p>L</p>      </td>    <td>    <p>L</p>      </td>    </tr>   <tr>    <td>     <p>30.882.492/0001-57</p>      </td>    <td>    <p>J.RAMOS (CANELA FINO)</p>      </td>    <td>    <p>2208.70.00</p>       <p> </p>      </td>    <td>    <p>L</p>      </td>    <td>    <p>L</p>      </td>     </tr>   <tr>    <td>    <p>30.882.492/0001-57</p>      </td>    <td>    <p>J.RAMOS (PIPPERMINT)</p>      </td>     <td>    <p>2208.70.00</p>      <p> </p>      </td>    <td>    <p>L</p>      </td>    <td>     <p>L</p>      </td>    </tr>   <tr>    <td>    <p>30.882.492/0001-57</p>      </td>    <td>     <p>J.RAMOS(BATIDITU)</p>      </td>    <td>    <p>2208.90.00</p>      <p>(BATIDA)</p>      </td>    <td>     <p>J</p>      </td>    <td>    <p>J</p>      </td>    </tr>   <tr>    <td>     <p>30.882.492/0001-57</p>      </td>    <td>    <p>J.RAMOS</p>      </td>    <td>    <p>2205.10.00</p>       <p> </p>      </td>    <td>    <p>H</p>      </td>    <td>    <p>H</p>      </td>     </tr>   <tr>    <td>    <p>30.882.492/0001-57</p>      </td>    <td>    <p>J.RAMOS (BATIDITU - PÊSSEGO)</p>      </td>     <td>    <p>2208.70.00</p>      <p> </p>      </td>    <td>    <p>L</p>      </td>    <td>     <p>L</p>      </td>    </tr>   <tr>    <td>    <p>30.882.492/0001-57</p>      </td>    <td>     <p>BUM BUM</p>      </td>    <td>    <p>22.08.90.00</p>      <p>(BATIDA)</p>      </td>    <td>     <p>L</p>      </td>    <td>    <p>J</p>      </td>    </tr>   <tr>    <td>     <p>30.882.492/0001-57</p>      </td>    <td>    <p>RAMOS</p>      </td>    <td>    <p>2208.90.00</p>       <p>(BATIDA)</p>      </td>    <td>    <p>J</p>      </td>    <td>    <p>J</p>       </td>    </tr>   <tr>    <td>    <p>30.882.492/0001-57</p>      </td>    <td>    <p>RAMOS (GENEBRA)</p>       </td>    <td>    <p>2208.50.00</p>      </td>    <td>    <p>L</p>      </td>    <td>     <p>L</p>      </td>    </tr>   <tr>    <td>    <p>30.882.492/0001-57</p>      </td>    <td>     <p>CANINHA VISCONDE</p>      </td>    <td>    <p>2208.40.00</p>      <p>(CACHAÇA)</p>      </td>    <td>     <p>F</p>      </td>    <td>    <p>G</p>      </td>    </tr>   <tr>    <td>     <p>30.882.492/0001-57</p>      </td>    <td>    <p>J.RAMOS (JUAZEIRO DO NORTE)</p>      </td>    <td>    <p>2205.10.00</p>       <p> </p>      </td>    <td>    <p>H</p>      </td>    <td>    <p>H</p>      </td>     </tr>   <tr>    <td>    <p>04.509.098/0001-68</p>      </td>    <td>    <p>CANINHA TIETÊ</p>      </td>     <td>    <p>2208.40.00</p>      <p>(CACHAÇA)</p>      </td>    <td>    <p>P</p>      </td>     <td>    <p>Q</p>      </td>    </tr>   <tr>    <td>    <p>04.509.098/0001-68</p>      </td>     <td>    <p>TIQUARA</p>      </td>    <td>    <p>2208.40.00</p>      <p>(CACHAÇA)</p>      </td>     <td>    <p>T</p>      </td>    <td>    <p>Q</p>      </td>    </tr>  </tbody></table>
+| 29.330.792/0001-44 | FOGO CARIOCA | 2208.70.00 | L | L |
+| --- | --- | --- | --- | --- |
+| 29.330.792/0001-44 | CORDÃO DE OURO | 2208.40.00<br>(CACHAÇA) | G | H |
+| 29.330.792/0001-44 | MELODIA | 2208.40.00<br>(CACHAÇA) | G | H |
+| 29.330.792/0001-44 | MORENINHA | 2208.40.00<br>(CACHAÇA) | G | H |
+| 29.330.792/0001-44 | NELMOA | 2208.90.00<br>(AGUARDENTE COMPOSTA DE ALCATRÃO) | I | I |
+| 29.330.792/0001-44 | FOGO MINEIRO | 2208.70.00 | L | L |
+| 29.330.792/0001-44 | NELMOA | 2208.90.00<br>(AMARGO FERNET) | K | K |
+| 29.330.792/0001-44 | NELMOA | 2208.90.00<br>(BATIDA) | J | J |
+| 29.330.792/0001-44 | NELMOA | 2208.50.00 | L | L |
+| 29.330.792/0001-44 | NELMOA | 2208.70.00 | L | L |
+| 29.330.792/0001-44 | NELMOA | 2205.10.00 | H | H |
+| 29.330.792/0001-44 | KORLOF | 2208.60.00<br>(VODKA) | L | L |
+| 30.882.492/0001-57 | J.RAMOS (ANISETE) | 2208.70.00 | L | L |
+| 30.882.492/0001-57 | J.RAMOS (CANELA FINO) | 2208.70.00 | L | L |
+| 30.882.492/0001-57 | J.RAMOS (PIPPERMINT) | 2208.70.00 | L | L |
+| 30.882.492/0001-57 | J.RAMOS(BATIDITU) | 2208.90.00<br>(BATIDA) | J | J |
+| 30.882.492/0001-57 | J.RAMOS | 2205.10.00 | H | H |
+| 30.882.492/0001-57 | J.RAMOS (BATIDITU - PÊSSEGO) | 2208.70.00 | L | L |
+| 30.882.492/0001-57 | BUM BUM | 22.08.90.00<br>(BATIDA) | L | J |
+| 30.882.492/0001-57 | RAMOS | 2208.90.00<br>(BATIDA) | J | J |
+| 30.882.492/0001-57 | RAMOS (GENEBRA) | 2208.50.00 | L | L |
+| 30.882.492/0001-57 | CANINHA VISCONDE | 2208.40.00<br>(CACHAÇA) | F | G |
+| 30.882.492/0001-57 | J.RAMOS (JUAZEIRO DO NORTE) | 2205.10.00 | H | H |
+| 04.509.098/0001-68 | CANINHA TIETÊ | 2208.40.00<br>(CACHAÇA) | P | Q |
+| 04.509.098/0001-68 | TIQUARA | 2208.40.00<br>(CACHAÇA) | T | Q |
 
-<table>   <tbody><tr>    <td>    <p>03.457.402/0001-08</p>      </td>    <td>     <p>DANADINHA (MENTA)</p>      </td>    <td>    <p>2208.70.00</p>      <p> </p>      </td>    <td>    <p>L</p>       </td>    <td>    <p>L</p>      </td>    </tr>   <tr>    <td>    <p>03.457.402/0001-08</p>       </td>    <td>    <p>DANADINHA</p>      </td>    <td>    <p>2208.90.00</p>      <p>(AGUARDENTE COMPOSTA)</p>       </td>    <td>    <p>I</p>      </td>    <td>    <p>I</p>      </td>    </tr>    <tr>    <td>    <p>03.865.434/0001-42</p>      </td>    <td>    <p>SÃO JOÃO DEL REY</p>      </td>    <td>     <p>2208.90.00</p>      <p>(CONHAQUE DE ALCATRÃO)</p>      </td>    <td>    <p>I</p>      </td>    <td>     <p>I</p>      </td>    </tr>   <tr>    <td>    <p>03.865.434/0001-42</p>      </td>    <td>     <p>PALMIRÃO</p>      </td>    <td>    <p>2208.90.00</p>      <p>(BATIDA) </p>      </td>    <td>     <p>J</p>      </td>    <td>    <p>J</p>      </td>    </tr>   <tr>    <td>     <p>03.865.434/0001-42</p>      </td>    <td>    <p>PALMIRÃO</p>      </td>    <td>    <p>2208.70.00</p>       <p> </p>      </td>    <td>    <p>L</p>      </td>    <td>    <p>L</p>      </td>     </tr>   <tr>    <td>    <p>03.865.434/0001-42</p>      </td>    <td>    <p>GUICHARD</p>      </td>     <td>    <p>2208.90.00</p>      <p>(AGUARDENTE COMPOSTA)</p>      </td>    <td>    <p>I</p>      </td>     <td>    <p>I</p>      </td>    </tr>   <tr>    <td>    <p>85.370.229/0001-70</p>      </td>     <td>    <p>TREVO</p>      </td>    <td>    <p>2208.90.00</p>      <p>(AGUARDENTE COMPOSTA)</p>      </td>     <td>    <p>K</p>      </td>    <td>    <p>L</p>      </td>    </tr>  </tbody></table>
+| 03.457.402/0001-08 | DANADINHA (MENTA) | 2208.70.00 | L | L |
+| --- | --- | --- | --- | --- |
+| 03.457.402/0001-08 | DANADINHA | 2208.90.00<br>(AGUARDENTE COMPOSTA) | I | I |
+| 03.865.434/0001-42 | SÃO JOÃO DEL REY | 2208.90.00<br>(CONHAQUE DE ALCATRÃO) | I | I |
+| 03.865.434/0001-42 | PALMIRÃO | 2208.90.00<br>(BATIDA) | J | J |
+| 03.865.434/0001-42 | PALMIRÃO | 2208.70.00 | L | L |
+| 03.865.434/0001-42 | GUICHARD | 2208.90.00<br>(AGUARDENTE COMPOSTA) | I | I |
+| 85.370.229/0001-70 | TREVO | 2208.90.00<br>(AGUARDENTE COMPOSTA) | K | L |
 
 **Art. 2º** Este Ato Declaratório Executivo produz efeitos a partir de 21 de abril de 2003.
 

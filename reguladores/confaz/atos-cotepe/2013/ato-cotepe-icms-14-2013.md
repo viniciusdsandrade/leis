@@ -33,7 +33,12 @@ Altera o Ato COTEPE ICMS 09/08, que dispõe sobre as especificações técnicas 
 
 I – Incluído o registro C465 na tabela 2.6.1.2 – Bloco C:
 
-<table><tbody><tr><td colspan="5" rowspan="2"> <p> </p> </td> <td rowspan="2"> <p> </p> <p> </p> </td> <td colspan="6"> <p>Obrigatoriedade do registro</p> </td> </tr><tr><td colspan="2"> <p>Perfil A</p> </td> <td colspan="2"> <p>Perfil B</p> </td> <td colspan="2"> <p>Perfil C</p> </td> </tr><tr><td> <p>Bloco</p> </td> <td> <p>Descrição</p> </td> <td> <p>Registro</p> </td> <td> <p>Nível</p> </td> <td> <p>Ocorrência</p> </td> <td> <p> </p> </td> <td> <p>Entrada</p> </td> <td> <p>Saída</p> </td> <td> <p>Entrada</p> </td> <td> <p>Saída</p> </td> <td> <p>Entrada</p> </td> <td> <p>Saída</p> </td> </tr><tr><td> <p>C</p> </td> <td> <p>Complemento do Cupom Fiscal Eletrônico Emitido por ECF – CF-e-ECF (código 60).</p> </td> <td> <p>C465</p> </td> <td> <p>5</p> </td> <td> <p>1:1</p> </td> <td> <p> </p> </td> <td> <p>N</p> </td> <td> <p>O(Se existir C460 e COD_MOD=60)</p> </td> <td> <p>N</p> </td> <td> <p>N</p> </td> <td> <p>N</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5" rowspan="2"></td><td rowspan="2"></td><td colspan="6">Obrigatoriedade do registro</td></tr>
+<tr><td colspan="2">Perfil A</td><td colspan="2">Perfil B</td><td colspan="2">Perfil C</td></tr>
+<tr><td>Bloco</td><td>Descrição</td><td>Registro</td><td>Nível</td><td>Ocorrência</td><td></td><td>Entrada</td><td>Saída</td><td>Entrada</td><td>Saída</td><td>Entrada</td><td>Saída</td></tr>
+<tr><td>C</td><td>Complemento do Cupom Fiscal Eletrônico Emitido por ECF – CF-e-ECF (código 60).</td><td>C465</td><td>5</td><td>1:1</td><td></td><td>N</td><td>O(Se existir C460 e COD_MOD=60)</td><td>N</td><td>N</td><td>N</td><td>N</td></tr>
+</table>
 
 II – Alterada a redação da coluna “Descrição” da tabela 2.6.1.2 – Bloco C, do Registro C100 para “Documento - Nota Fiscal (código 01), Nota Fiscal Avulsa (código 1B), Nota Fiscal de Produtor (código 04), e Nota Fiscal Eletrônica (código 55), Nota Fiscal Eletrônica ao Consumidor Final (código 65)”.
 
@@ -57,7 +62,10 @@ XI – Alterada a redação da coluna “Obrigatoriedade do Registro (Todos cont
 
 XII – Incluídos os documentos fiscais na tabela 4.1.1 – Tabela Documentos Fiscais do ICMS relacionados abaixo:
 
-<table><tbody><tr><td> <p>Código</p> </td> <td> <p>Descrição</p> </td> <td> <p>modelo</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>Cupom Fiscal Eletrônico  CF-e-ECF</p> </td> <td> <p>60</p> </td> </tr><tr><td> <p>65</p> </td> <td> <p>Nota Fiscal  Eletrônica para Consumidor Final</p> </td> <td> <p>65</p> </td> </tr></tbody></table>
+| Código | Descrição | modelo |
+| --- | --- | --- |
+| 60 | Cupom Fiscal Eletrônico CF-e-ECF | 60 |
+| 65 | Nota Fiscal Eletrônica para Consumidor Final | 65 |
 
 XIII – Alterada a redação da coluna “Descrição” da tabela 4.1.2 – Tabela Situação do Documento”, do código 04 para “NF-e, NFC-e ou CT-e denegado”
 
@@ -89,7 +97,11 @@ I – Registro C465: COMPLEMENTO DO CUPOM FISCAL ELETRÔNICO EMITIDO POR ECF –
 
 REGISTRO C465: COMPLEMENTO DO CUPOM FISCAL ELETRÔNICO EMITIDO POR ECF – CF-e-ECF (CÓDIGO 60)
 
-<table><thead><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr></thead><tbody><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo “C465”.</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CHV_CFE</p> </td> <td> <p>Chave do Cupom Fiscal Eletrônico</p> </td> <td> <p>N</p> </td> <td> <p>044</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>NUM_CCF</p> </td> <td> <p>Número do Contador de Cupom Fiscal</p> </td> <td> <p>N</p> </td> <td> <p>009</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo “C465”. | C | 004 | - |
+| 02 | CHV\_CFE | Chave do Cupom Fiscal Eletrônico | N | 044 | - |
+| 03 | NUM\_CCF | Número do Contador de Cupom Fiscal | N | 009 | - |
 
 Observações:
 

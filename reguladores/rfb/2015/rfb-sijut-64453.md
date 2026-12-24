@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64453/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64453/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64453"
-sha256_texto: "c878c00f875d7fa1873e8a37b46fda25ee3d6c227c9f9f9ad441d0000a3f3540"
+sha256_texto: "034d858aa35cffcc704d02d38688ac9b6f5df49f1a21dcec6b7780fb67140a29"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 17, de 21 de maio de 2015
@@ -25,7 +25,17 @@ O CHEFE DA SEÇÃO DE ORIENTAÇÃO E ANÁLISE TRIBUTÁRIA, DA RECEITA FEDERAL DO
 
 **Art. 1º** HABILITAR a pessoa jurídica abaixo identificada a operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11, da Instrução Normativa RFB nº 758/2007, publicada no D.O.U. de 27 de julho de 2007, com suas alterações, nos exatos termos da Portaria MME nº 85/2015, de 26 de fevereiro de 2015, do Ministério de Minas e Energia, publicada no D.O.U. de 27 de fevereiro de 2015:
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial: GESTAMP EÓLICA CABEÇO VERMELHO II S.A.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			de Inscrição no CNPJ Nº: 20.024.516/0001-83</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do projeto: EOL Cabeço Vermelho II</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ato  			Autorizativo: Portaria MME nº 345, de 17/07/2014 –  			Leilão nº 10/2013 – ANEEL (D.O.U: 18/07/2014)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido: Geração e Transmissão  			de Energia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			estimado para execução: até 1º de  			janeiro de 2018</p>  		</td>  	</tr>  </table>
+Nome empresarial: GESTAMP EÓLICA CABEÇO VERMELHO II S.A.
+
+Nº de Inscrição no CNPJ Nº: 20.024.516/0001-83
+
+Nome do projeto: EOL Cabeço Vermelho II
+
+Ato Autorizativo: Portaria MME nº 345, de 17/07/2014 – Leilão nº 10/2013 – ANEEL (D.O.U: 18/07/2014)
+
+Setor de infraestrutura favorecido: Geração e Transmissão de Energia
+
+Prazo estimado para execução: até 1º de janeiro de 2018
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

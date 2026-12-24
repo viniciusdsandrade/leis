@@ -107,8 +107,27 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Gustavo dos Reis Vajda.</p></td><td><p>CPF: 223.519.538-51.</p></td></tr><tr><td><p>Responsável técnico: Daniel Casari Carlos.</p></td><td><p>CPF: 282.198.088-45.</p></td></tr><tr><td><p>Contador: Paula Cristina Ribeiro de Lima.</p></td><td><p>CPF: 323.860.308-65.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>79.833.330,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>14.166.670,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>12.920.830,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>106.920.830,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>72.448.750,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>12.856.250,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>12.920.830,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>98.225.830,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 7 de janeiro de 2021 a 7 de dezembro de 2021.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Gustavo dos Reis Vajda. | CPF: 223.519.538-51. |
+| Responsável técnico: Daniel Casari Carlos. | CPF: 282.198.088-45. |
+| Contador: Paula Cristina Ribeiro de Lima. | CPF: 323.860.308-65. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 79.833.330,00. |
+| Serviços | 14.166.670,00. |
+| Outros | 12.920.830,00. |
+| Total (1) | 106.920.830,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 72.448.750,00. |
+| Serviços | 12.856.250,00. |
+| Outros | 12.920.830,00. |
+| Total (2) | 98.225.830,00. |
+| Período de execução do projeto: De 7 de janeiro de 2021 a 7 de dezembro de 2021. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Canadian Solar Inc.</p><p>CEI Solar Empreendimentos Energéticos S.A.</p></td><td><p>CNPJ</p><p>16.968.044/0001-40</p><p>14.889.951/0001-78.</p></td><td><p>Participação</p><p>99,99 %</p><p>0,01 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Canadian Solar Inc.<br>CEI Solar Empreendimentos Energéticos S.A. | CNPJ<br>16.968.044/0001-40<br>14.889.951/0001-78. | Participação<br>99,99 %<br>0,01 % |

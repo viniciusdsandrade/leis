@@ -29,15 +29,26 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Sommus Automação Comercial Ltda.</p> </td> <td> <p>04.717.475/0001-54</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3222013, nome: PortoPDV, versão: 1.0, código MD-5: aa0b33496cea9bb320d6e3cfcc310023 *pdv</p> </td> </tr><tr><td> <p>S&amp;R Sistemas e Computadores Ltda.</p> </td> <td> <p>12.760.556/0001-65</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3082013, nome: SRPDV, versão: 2.01, código MD-5: 38539C2AE12D01B1CED7C48EF7FA21C8 *SRPDV</p> </td> </tr><tr><td> <p>Total Automação e Software Ltda.</p> </td> <td> <p>05.605.430/0001-50</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3212013, nome: Maqplan PDV, versão: 6.0, código MD-5: B5CD5D9FAEA377AFFE8DF2916A8B719F *PAF.PDV</p> </td> </tr><tr><td> <p>Kleiton Marchi Prudente de Souza - ME</p> </td> <td> <p>11.135.223/0001-82</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3242013, nome: Frente de Caixa, versão: 1.0.0.0, código MD-5: 481B690AA7CF7463B00BC41608656FA4 * FRENTECAIXA</p> <p> </p> </td> </tr><tr><td> <p>Maxcore Informática Ltda - ME</p> </td> <td> <p>11.141.953/0001-96</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3022013, nome: MPDV, versão: 1.0, código MD-5: 37FD265846F6DDBF2FA87F7F8EBA4040 *MPDV</p> </td> </tr><tr><td> <p>Netcompany Informática Ltda.</p> </td> <td> <p>02.913.885/0001-45</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3042013, nome: MDL-PDV, versão: 2.03, código MD-5: 672685F19ECF74BA0E4DBC3145D39786 *MDL-PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Sommus Automação Comercial Ltda. | 04.717.475/0001-54 | Laudo de Análise Funcional de PAF-ECF número: POL3222013, nome: PortoPDV, versão: 1.0, código MD-5: aa0b33496cea9bb320d6e3cfcc310023 \*pdv |
+| S&amp;R Sistemas e Computadores Ltda. | 12.760.556/0001-65 | Laudo de Análise Funcional de PAF-ECF número: POL3082013, nome: SRPDV, versão: 2.01, código MD-5: 38539C2AE12D01B1CED7C48EF7FA21C8 \*SRPDV |
+| Total Automação e Software Ltda. | 05.605.430/0001-50 | Laudo de Análise Funcional de PAF-ECF número: POL3212013, nome: Maqplan PDV, versão: 6.0, código MD-5: B5CD5D9FAEA377AFFE8DF2916A8B719F \*PAF.PDV |
+| Kleiton Marchi Prudente de Souza - ME | 11.135.223/0001-82 | Laudo de Análise Funcional de PAF-ECF número: POL3242013, nome: Frente de Caixa, versão: 1.0.0.0, código MD-5: 481B690AA7CF7463B00BC41608656FA4 \* FRENTECAIXA |
+| Maxcore Informática Ltda - ME | 11.141.953/0001-96 | Laudo de Análise Funcional de PAF-ECF número: POL3022013, nome: MPDV, versão: 1.0, código MD-5: 37FD265846F6DDBF2FA87F7F8EBA4040 \*MPDV |
+| Netcompany Informática Ltda. | 02.913.885/0001-45 | Laudo de Análise Funcional de PAF-ECF número: POL3042013, nome: MDL-PDV, versão: 2.03, código MD-5: 672685F19ECF74BA0E4DBC3145D39786 \*MDL-PDV |
 
 2\. Instituto de Tecnologia do Paraná - TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Tryldeas Informática Ltda -ME</p> </td> <td> <p>10.720.060/0001-32</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0172013, nome: TryECF -Emissor de Cupom Fiscal, versão: 1.0, código MD-5: DA01A3080AE99DE8CEF250740FB85714</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Tryldeas Informática Ltda -ME | 10.720.060/0001-32 | Laudo de Análise Funcional de PAF-ECF número: TEC0172013, nome: TryECF -Emissor de Cupom Fiscal, versão: 1.0, código MD-5: DA01A3080AE99DE8CEF250740FB85714 |
 
 3\. Fundação Visconde de Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>AMC Sistema Gestão Comercial Ltda.</p> </td> <td> <p>12.667.605/0001-10</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FVC0462013, nome: AMCECF, versão: 2013.11.1, código MD-5: 58968d3d46b8b6a971575448172944be</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| AMC Sistema Gestão Comercial Ltda. | 12.667.605/0001-10 | Laudo de Análise Funcional de PAF-ECF número: FVC0462013, nome: AMCECF, versão: 2013.11.1, código MD-5: 58968d3d46b8b6a971575448172944be |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

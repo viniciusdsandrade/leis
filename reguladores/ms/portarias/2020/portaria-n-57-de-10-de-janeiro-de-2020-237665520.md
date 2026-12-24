@@ -45,4 +45,22 @@ JOAO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>DESCRIÇÃO</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL</p></td></tr><tr><td><p>354990</p></td><td><p>SP</p></td><td><p>SÃO JOSÉ DOS CAMPOS</p></td><td><p>7595778</p></td><td><p>CRU</p></td><td><p>MUNICIPAL</p></td><td><p>112197</p></td><td><p>NÃO</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>R$ 271.488,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7932588</p></td><td><p>USA</p></td><td></td><td></td><td></td><td></td><td><p>R$ 116.652,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7932561</p></td><td><p>USA</p></td><td></td><td></td><td></td><td></td><td><p>R$ 116.652,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7595808</p></td><td><p>USB</p></td><td></td><td></td><td></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7667167</p></td><td><p>USB</p></td><td></td><td></td><td></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7595840</p></td><td><p>USB</p></td><td></td><td></td><td></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7595794</p></td><td><p>USB</p></td><td></td><td></td><td></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7595824</p></td><td><p>USB</p></td><td></td><td></td><td></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7595859</p></td><td><p>USB</p></td><td></td><td></td><td></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7650442</p></td><td><p>USB</p></td><td></td><td></td><td></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>350850</p></td><td></td><td><p>CAÇAPAVA</p></td><td><p>7853556</p></td><td><p>USB</p></td><td></td><td></td><td></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7853548</p></td><td><p>USB</p></td><td></td><td></td><td></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>352440</p></td><td></td><td><p>JACAREÍ</p></td><td><p>7856423</p></td><td><p>USA</p></td><td></td><td></td><td></td><td></td><td><p>R$ 116.652,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7856431</p></td><td><p>USB</p></td><td></td><td></td><td></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7856415</p></td><td><p>USB</p></td><td></td><td></td><td></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7856148</p></td><td><p>USB</p></td><td></td><td></td><td></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>352490</p></td><td></td><td><p>JAMBEIRO</p></td><td><p>7896174</p></td><td><p>USB</p></td><td></td><td></td><td></td><td></td><td><p>R$ 105.528,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | DESCRIÇÃO | GESTÃO | PROPOSTA | AMAZÔNIA LEGAL | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 354990 | SP | SÃO JOSÉ DOS CAMPOS | 7595778 | CRU | MUNICIPAL | 112197 | NÃO | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | R$ 271.488,00 |
+|  |  |  | 7932588 | USA |  |  |  |  | R$ 116.652,00 |
+|  |  |  | 7932561 | USA |  |  |  |  | R$ 116.652,00 |
+|  |  |  | 7595808 | USB |  |  |  |  | R$ 105.528,00 |
+|  |  |  | 7667167 | USB |  |  |  |  | R$ 105.528,00 |
+|  |  |  | 7595840 | USB |  |  |  |  | R$ 105.528,00 |
+|  |  |  | 7595794 | USB |  |  |  |  | R$ 105.528,00 |
+|  |  |  | 7595824 | USB |  |  |  |  | R$ 105.528,00 |
+|  |  |  | 7595859 | USB |  |  |  |  | R$ 105.528,00 |
+|  |  |  | 7650442 | USB |  |  |  |  | R$ 105.528,00 |
+| 350850 |  | CAÇAPAVA | 7853556 | USB |  |  |  |  | R$ 105.528,00 |
+|  |  |  | 7853548 | USB |  |  |  |  | R$ 105.528,00 |
+| 352440 |  | JACAREÍ | 7856423 | USA |  |  |  |  | R$ 116.652,00 |
+|  |  |  | 7856431 | USB |  |  |  |  | R$ 105.528,00 |
+|  |  |  | 7856415 | USB |  |  |  |  | R$ 105.528,00 |
+|  |  |  | 7856148 | USB |  |  |  |  | R$ 105.528,00 |
+| 352490 |  | JAMBEIRO | 7896174 | USB |  |  |  |  | R$ 105.528,00 |

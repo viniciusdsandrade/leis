@@ -33,4 +33,10 @@ CAMILO SOBREIRA DE SANTANA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO CURSO</p></td>      <td rowspan="1" colspan="1"><p>ATO AUTORIZATIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administração, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1396079</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 336, de 22 de outubro de 2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direito, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1536108</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 1.803, de 9 de dezembro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engenharia Agronômica, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1396081</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 81, de 2 de abril de 2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engenharia Civil, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1396082</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 81, de 2 de abril de 2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Medicina Veterinária, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1396084</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 124, de 22 de abril de 2020</p></td>     </tr>    </tbody>   </table>
+| CURSO | CÓDIGO DO CURSO | ATO AUTORIZATIVO |
+| --- | --- | --- |
+| Administração, bacharelado | 1396079 | Portaria SERES/MEC nº 336, de 22 de outubro de 2020 |
+| Direito, bacharelado | 1536108 | Portaria SERES/MEC nº 1.803, de 9 de dezembro de 2021 |
+| Engenharia Agronômica, bacharelado | 1396081 | Portaria SERES/MEC nº 81, de 2 de abril de 2020 |
+| Engenharia Civil, bacharelado | 1396082 | Portaria SERES/MEC nº 81, de 2 de abril de 2020 |
+| Medicina Veterinária, bacharelado | 1396084 | Portaria SERES/MEC nº 124, de 22 de abril de 2020 |

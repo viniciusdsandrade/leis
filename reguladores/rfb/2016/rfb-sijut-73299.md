@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73299/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73299/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73299"
-sha256_texto: "df290e04f0b416aa2cd327ceca436156c1e2b675114efa30d50f73c99eb0b372"
+sha256_texto: "b14a179651028d32279695325cbb6c7d8b2fcf0ddf418a8e5214a1d0a751ec37"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 41, de 26 de abril de 2016
@@ -31,7 +31,9 @@ DECLARA:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Grappa</p>  		</td>  		<td>  			<p>Miolo</p>  		</td>  		<td>  			<p>22.08.20.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>500  			ml</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Grappa | Miolo | 22.08.20.00 | Não retornável | 500 ml |
 
 .”
 

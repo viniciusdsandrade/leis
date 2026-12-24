@@ -27,32 +27,47 @@ I - Não constatado “não conformidade”:
 
 a) Instituto Filadélfia de Londrina – UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MWA Sistemas Ltda </p> <p>Rua General Góes Monteiro, 410, Boa Vista</p> <p>Joinville/SC</p> <p>CEP: 89.206-320</p> </td> <td> <p>03.902.771/0001-62</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0092018</p> <p>Nome: ECF_MWA</p> <p>Versão: 4.0</p> <p>Código MD5: 918eb4416608d1acb15bb13dee59eacd</p> <p>Data do término da análise: 21/06/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MWA Sistemas Ltda<br>Rua General Góes Monteiro, 410, Boa Vista<br>Joinville/SC<br>CEP: 89.206-320 | 03.902.771/0001-62 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0092018<br>Nome: ECF\_MWA<br>Versão: 4.0<br>Código MD5: 918eb4416608d1acb15bb13dee59eacd<br>Data do término da análise: 21/06/2018 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Altasoft Desenvolvimento de Sistemas Ltda Me </p> <p>Rua Otto Julio Malina, 226, Sala 03, Ipiranga</p> <p>São José/SC</p> <p>CEP: 88.111-500</p> </td> <td> <p>01.370.289/0001-01</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO2882018</p> <p>Nome: ALTASOFT CAIXA FACIL PAF-ECF</p> <p>Versão: 1.9.0.0</p> <p>Código MD5: 6F89C4E62D49D50E039C9A06B602AFD5</p> <p>Data do término da análise: 09/07/2018</p> </td> </tr><tr><td> <p>Prosyst Desenvolvimento De Sistemas Ltda</p> <p>Rua XV De Novembro, 2718, Glória</p> <p>Joinvile/SC</p> <p>CEP: 89.216-200</p> </td> <td> <p>79.816.807/0001-57</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO2892018</p> <p>Nome: PFRCAIXA.EXE</p> <p>Versão: 4.0.0.0</p> <p>Código MD5: 91E19741B43ED79E522F5C876815832D</p> <p>Data do término da análise: 11/07/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Altasoft Desenvolvimento de Sistemas Ltda Me<br>Rua Otto Julio Malina, 226, Sala 03, Ipiranga<br>São José/SC<br>CEP: 88.111-500 | 01.370.289/0001-01 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO2882018<br>Nome: ALTASOFT CAIXA FACIL PAF-ECF<br>Versão: 1.9.0.0<br>Código MD5: 6F89C4E62D49D50E039C9A06B602AFD5<br>Data do término da análise: 09/07/2018 |
+| Prosyst Desenvolvimento De Sistemas Ltda<br>Rua XV De Novembro, 2718, Glória<br>Joinvile/SC<br>CEP: 89.216-200 | 79.816.807/0001-57 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO2892018<br>Nome: PFRCAIXA.EXE<br>Versão: 4.0.0.0<br>Código MD5: 91E19741B43ED79E522F5C876815832D<br>Data do término da análise: 11/07/2018 |
 
 c) Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Freeline Informática Ltda – ME</p> <p>Rua Benjamin Constant, 4135, Glória</p> <p>Joinville/SC </p> <p>CEP: 89.217-002</p> </td> <td> <p>83.188.342/0001-04</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0382018</p> <p>Nome: $imples-PDV</p> <p>Versão: 7.0.0</p> <p>Código MD5: 520AEC14AE913D930642B7DD776CBF56 *SIMPLESPDV</p> <p>Data do término da análise: 15/06/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Freeline Informática Ltda – ME<br>Rua Benjamin Constant, 4135, Glória<br>Joinville/SC<br>CEP: 89.217-002 | 83.188.342/0001-04 | Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0382018<br>Nome: $imples-PDV<br>Versão: 7.0.0<br>Código MD5: 520AEC14AE913D930642B7DD776CBF56 \*SIMPLESPDV<br>Data do término da análise: 15/06/2018 |
 
 d) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Bruning Sistemas Ltda ME</p> <p>Rua Sidario Alano de Souza, 41, São João</p> <p>Tubarão/SC</p> <p>CEP: 88.704-400</p> </td> <td> <p>14.593.670/0001-73</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0262018</p> <p>Nome: BRUNING PAF-ECF</p> <p>Versão: 3.0.2.5</p> <p>Código MD5: 956b644d3ae3e313a492d0aab6080b8e PAF</p> <p>Data do término da análise: 11/07/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Bruning Sistemas Ltda ME<br>Rua Sidario Alano de Souza, 41, São João<br>Tubarão/SC<br>CEP: 88.704-400 | 14.593.670/0001-73 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0262018<br>Nome: BRUNING PAF-ECF<br>Versão: 3.0.2.5<br>Código MD5: 956b644d3ae3e313a492d0aab6080b8e PAF<br>Data do término da análise: 11/07/2018 |
 
 e) Fundação Instituto Nacional de Telecomunicações – FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Bematech S.A </p> <p>Av. Rui Barbosa, </p> <p>2529, Módulos 07 e 08, Ipê</p> <p>São José dos Pinhais/PR </p> <p>CEP: 83.055-320</p> </td> <td> <p>82.373.077/0001-71</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0092018</p> <p>Nome: Bematech PDV</p> <p>Versão: 1.02.61</p> <p>Código MD5: DB9954D24273581E9C30ED1ACA619050</p> <p>Data do término da análise: 09/07/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Bematech S.A<br>Av. Rui Barbosa,<br>2529, Módulos 07 e 08, Ipê<br>São José dos Pinhais/PR<br>CEP: 83.055-320 | 82.373.077/0001-71 | Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0092018<br>Nome: Bematech PDV<br>Versão: 1.02.61<br>Código MD5: DB9954D24273581E9C30ED1ACA619050<br>Data do término da análise: 09/07/2018 |
 
 II - Constatado “não conformidade”:
 
 a) Pontifícia Universisdade Católica do Rio Grande do Sul – PUC/RS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ToolsPharma Comércio e Desenvolvimento de Software Ltda ME</p> <p>Av. José Acácio Moreira, 1289, Centro</p> <p>Tubarão/SC</p> <p>CEP: 88.704-557</p> </td> <td> <p>20.151.936/0001-20</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0112018</p> <p>Nome: Toolspharma</p> <p>Versão: 3.0.0</p> <p>Código MD5: 053d736c78a5ae67cc970145b7bbb666 *PDV</p> <p>Cliente</p> <p>Data do término da análise: 21/06/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ToolsPharma Comércio e Desenvolvimento de Software Ltda ME<br>Av. José Acácio Moreira, 1289, Centro<br>Tubarão/SC<br>CEP: 88.704-557 | 20.151.936/0001-20 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0112018<br>Nome: Toolspharma<br>Versão: 3.0.0<br>Código MD5: 053d736c78a5ae67cc970145b7bbb666 \*PDV<br>Cliente<br>Data do término da análise: 21/06/2018 |
 
 b) Fundação Instituto Nacional de Telecomunicações – FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Comercial Automotiva S.A. </p> <p>Av. Anton Von Zuben, 2155,</p> <p>Jardim do Lago II </p> <p>Campinas/SP</p> <p>CEP: 13.051-900 </p> <p> </p> </td> <td> <p>45.987.005/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0072018</p> <p>Nome: SAC</p> <p>Versão: 18.06.10</p> <p>Código MD5: 6FF6196E18F32083A09C5166934B3113 </p> <p>Data do término da análise: 06/07/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Comercial Automotiva S.A.<br>Av. Anton Von Zuben, 2155,<br>Jardim do Lago II<br>Campinas/SP<br>CEP: 13.051-900 | 45.987.005/0001-98 | Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0072018<br>Nome: SAC<br>Versão: 18.06.10<br>Código MD5: 6FF6196E18F32083A09C5166934B3113<br>Data do término da análise: 06/07/2018 |
 
 BRUNO PESSANHA NEGRIS

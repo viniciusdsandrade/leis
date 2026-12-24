@@ -591,7 +591,29 @@ JOSÉ CARLOS OLIVEIRA
 
 REQUERIMENTO DE LICENÇA PARA CAPACITAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>1 - DADOS DO REQUERENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>NOME SOCIAL:</p><p></p></td>      <td rowspan="1" colspan="2"><p>MATRÍCULA SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p>Nº IDENTIDADE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>ENDEREÇO RESIDENCIAL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CIDADE:</p></td>      <td rowspan="1" colspan="1"><p>UF:</p></td>      <td rowspan="1" colspan="1"><p>CEP:</p></td>      <td rowspan="1" colspan="1"><p></p><p>TELEFONES COM DDD:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>E-MAIL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CARGO EFETIVO:</p></td>      <td rowspan="1" colspan="2"><p>CLASSE/PADRÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>DATA DE INGRESSO NO CARGO:</p></td>      <td rowspan="1" colspan="1"><p>JORNADA DE TRABALHO:</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO DE CUMPRIMENTO DA JORNADA DE TRABALHO DIÁRIA:</p><p>das _______às ______ e das _______às________ .</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>OCUPANTE DE CARGO/FUNÇÃO COMISSIONADA? ( ) SIM ( ) NÃO</p><p></p><p>( ) DAS ( ) FCT ( ) FCINSS ( ) FG ( ) OUTRO. QUAL? _________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>UNIDADE DE EXERCÍCIO:</p></td>      <td rowspan="1" colspan="2"><p>CÓDIGO DA UNIDADE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>2 - DADOS DO PEDIDO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>A LICENÇA SE DESTINA A:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) AÇÃO DE DESENVOLVIMENTO</p></td>      <td rowspan="1" colspan="2"><p>( ) PARA ELABORAÇÃO DE MONOGRAFIA, TRABALHO DE CONCLUSÃO DE CURSO, DISSERTAÇÃO DE MESTRADO, TESE DE DOUTORADO, DE LIVRE-DOCÊNCIA OU ESTÁGIO PÓS-DOUTORAL, CUJO OBJETO SEJA COMPATÍVEL COM O PLANO DE DESENVOLVIMENTO DE PESSOAS - PDP.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>PERÍODO PRETENDIDO PARA FRUIÇÃO DA LICENÇA: (não inferior a 15 dias)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>DENOMINAÇÃO DA AÇÃO DE DESENVOLVIMENTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>ENTIDADE/INSTITUIÇÃO PROMOTORA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>LOCAL DE REALIZAÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>DATA DE INÍCIO E TERMINO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>CARGA HORÁRIA TOTAL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>HORÁRIO CORRESPONDENTE:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">1 - DADOS DO REQUERENTE</td></tr>
+<tr><td colspan="5">NOME:</td></tr>
+<tr><td>NOME SOCIAL:</td><td colspan="2">MATRÍCULA SIAPE:</td><td>CPF:</td><td>Nº IDENTIDADE:</td></tr>
+<tr><td colspan="5">ENDEREÇO RESIDENCIAL:</td></tr>
+<tr><td colspan="2">CIDADE:</td><td>UF:</td><td>CEP:</td><td>TELEFONES COM DDD:</td></tr>
+<tr><td colspan="5">E-MAIL:</td></tr>
+<tr><td colspan="3">CARGO EFETIVO:</td><td colspan="2">CLASSE/PADRÃO:</td></tr>
+<tr><td colspan="3">DATA DE INGRESSO NO CARGO:</td><td>JORNADA DE TRABALHO:</td><td>HORÁRIO DE CUMPRIMENTO DA JORNADA DE TRABALHO DIÁRIA:<br>das _______às ______ e das _______às________ .</td></tr>
+<tr><td colspan="5">OCUPANTE DE CARGO/FUNÇÃO COMISSIONADA? ( ) SIM ( ) NÃO<br>( ) DAS ( ) FCT ( ) FCINSS ( ) FG ( ) OUTRO. QUAL? _________________________________</td></tr>
+<tr><td colspan="3">UNIDADE DE EXERCÍCIO:</td><td colspan="2">CÓDIGO DA UNIDADE:</td></tr>
+<tr><td colspan="5">2 - DADOS DO PEDIDO:</td></tr>
+<tr><td colspan="5">A LICENÇA SE DESTINA A:</td></tr>
+<tr><td colspan="3">( ) AÇÃO DE DESENVOLVIMENTO</td><td colspan="2">( ) PARA ELABORAÇÃO DE MONOGRAFIA, TRABALHO DE CONCLUSÃO DE CURSO, DISSERTAÇÃO DE MESTRADO, TESE DE DOUTORADO, DE LIVRE-DOCÊNCIA OU ESTÁGIO PÓS-DOUTORAL, CUJO OBJETO SEJA COMPATÍVEL COM O PLANO DE DESENVOLVIMENTO DE PESSOAS - PDP.</td></tr>
+<tr><td colspan="5">PERÍODO PRETENDIDO PARA FRUIÇÃO DA LICENÇA: (não inferior a 15 dias)</td></tr>
+<tr><td colspan="5">DENOMINAÇÃO DA AÇÃO DE DESENVOLVIMENTO:</td></tr>
+<tr><td colspan="5">ENTIDADE/INSTITUIÇÃO PROMOTORA:</td></tr>
+<tr><td colspan="5">LOCAL DE REALIZAÇÃO:</td></tr>
+<tr><td colspan="5">DATA DE INÍCIO E TERMINO:</td></tr>
+<tr><td colspan="5">CARGA HORÁRIA TOTAL:</td></tr>
+<tr><td colspan="5">HORÁRIO CORRESPONDENTE:</td></tr>
+</table>
 
 3 - FORMALIZAÇÃO DO PEDIDO:
 
@@ -649,13 +671,88 @@ ASSINATURA DA CHEFIA IMEDIATA
 
 REQUERIMENTO PARA PARTICIPAÇÃO EM TREINAMENTO REGULARMENTE INSTITUÍDO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1 - IDENTIFICAÇÃO DO SERVIDOR</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome Social:</p></td>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Exercício (denominação e código literal):</p></td>      <td rowspan="1" colspan="1"><p>Telefone/ramal:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo efetivo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Ocupante de cargo/Função Comissionada? ( ) sim. Qual? ( ) Não</p><p></p><p>( ) DAS ( ) FCT ( ) FCINSS ( ) FG ( ) OUTRO. QUAL? _________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2 - DADOS DA AÇÃO DE DESENVOLVIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Tipo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Local (Cidade/UF):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carga horária total:</p></td>      <td rowspan="1" colspan="1"><p>Período: (incluindo o trânsito, se houver)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Objetivo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Entidade promotora:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ n°:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Endereço:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>E-mail/Sítio:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>3 - INVESTIMENTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Solicitação:</p><p>( ) Sem ônus ( ) Com ônus limitado ( ) Com ônus</p><p>( ) Diárias ( ) Passagens ( ) Aérea ( ) Terrestre</p><p>( ) Inscrição/Mensalidade: R$  ( ) Inscrição/Mensalidade: (outras moedas)  </p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>4 - Nos casos de ações de desenvolvimento com ônus:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>( ) Declaro, sob as penas da lei, que não há curso igual ou similar ofertado pelas escolas de governo ou em instituições de ensino no município de lotação e/ou residência, no mesmo período do curso solicitado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>( ) Declaro, sob as penas da lei, que há curso igual ou similar ofertado pelas escolas de governo ou em instituições de ensino no município de lotação e/ou residência, no mesmo período do curso solicitado.</p><p>Se houver, justifique:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>5 - JUSTIFICATIVA DO SERVIDOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>(IMPORTANTE: Anexar material contendo os dados da entidade promotora e a programação da ação de desenvolvimento.</p><p>Anexar laudo médico pericial oficial, no caso de servidor com deficiência que necessite de acompanhante. A ausência do laudo não impede o requerimento, entretanto o servidor deverá providenciá-lo.</p><p>Protocolar a solicitação observando o prazo de 90 (noventa) dias de antecedência do início do evento para as solicitações com ônus a cargo do INSS, e de 30 (trinta) dias para solicitações com ônus limitado ou sem ônus.)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Justificativa para a solicitação:</p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>_________________, ______/_____/_____</p><p>LOCAL DATA</p></td>      <td rowspan="1" colspan="1"><p></p><p>__________________________________________</p><p>ASSINATURA DO SERVIDOR/SERVIDORA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6 - PARECER DA CHEFIA IMEDIATA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>(OBSERVAÇÃO: A chefia imediata deve, em caráter obrigatório, manifestar-se acerca da relevância da participação do servidor na ação de desenvolvimento, considerando, ainda:</p><p>I - a correlação direta do conteúdo programático com as atividades do INSS, em conformidade com o previsto no inciso II do art. 4º da Portaria PRES/INSS nº X, de X de XXXX, de 2021; e</p><p>II - a compatibilidade entre a solicitação e o planejamento dos afastamentos de toda força de trabalho da unidade.)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>_________________, ______/_____/_____</p><p>LOCAL DATA</p></td>      <td rowspan="1" colspan="1"><p></p><p>___________________________________________</p><p>ASSINATURA DA CHEFIA IMEDIATA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>1 - IDENTIFICAÇÃO DO SERVIDOR</td><td></td></tr>
+<tr><td>Nome:</td><td></td></tr>
+<tr><td>Nome Social:</td><td>Matrícula SIAPE:</td></tr>
+<tr><td>Unidade de Exercício (denominação e código literal):</td><td>Telefone/ramal:</td></tr>
+<tr><td colspan="2">Cargo efetivo:</td></tr>
+<tr><td colspan="2">Ocupante de cargo/Função Comissionada? ( ) sim. Qual? ( ) Não<br>( ) DAS ( ) FCT ( ) FCINSS ( ) FG ( ) OUTRO. QUAL? _________________________________</td></tr>
+<tr><td colspan="2">2 - DADOS DA AÇÃO DE DESENVOLVIMENTO</td></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td colspan="2">Tipo:</td></tr>
+<tr><td colspan="2">Local (Cidade/UF):</td></tr>
+<tr><td>Carga horária total:</td><td>Período: (incluindo o trânsito, se houver)</td></tr>
+<tr><td colspan="2">Objetivo:</td></tr>
+<tr><td colspan="2">Entidade promotora:</td></tr>
+<tr><td>CNPJ n°:</td><td>Telefone:</td></tr>
+<tr><td colspan="2">Endereço:</td></tr>
+<tr><td colspan="2">E-mail/Sítio:</td></tr>
+<tr><td colspan="2">3 - INVESTIMENTOS</td></tr>
+<tr><td colspan="2">Solicitação:<br>( ) Sem ônus ( ) Com ônus limitado ( ) Com ônus<br>( ) Diárias ( ) Passagens ( ) Aérea ( ) Terrestre<br>( ) Inscrição/Mensalidade: R$ ( ) Inscrição/Mensalidade: (outras moedas)</td></tr>
+<tr><td colspan="2">4 - Nos casos de ações de desenvolvimento com ônus:</td></tr>
+<tr><td colspan="2">( ) Declaro, sob as penas da lei, que não há curso igual ou similar ofertado pelas escolas de governo ou em instituições de ensino no município de lotação e/ou residência, no mesmo período do curso solicitado.</td></tr>
+<tr><td colspan="2">( ) Declaro, sob as penas da lei, que há curso igual ou similar ofertado pelas escolas de governo ou em instituições de ensino no município de lotação e/ou residência, no mesmo período do curso solicitado.<br>Se houver, justifique:</td></tr>
+<tr><td colspan="2">5 - JUSTIFICATIVA DO SERVIDOR</td></tr>
+<tr><td colspan="2">(IMPORTANTE: Anexar material contendo os dados da entidade promotora e a programação da ação de desenvolvimento.<br>Anexar laudo médico pericial oficial, no caso de servidor com deficiência que necessite de acompanhante. A ausência do laudo não impede o requerimento, entretanto o servidor deverá providenciá-lo.<br>Protocolar a solicitação observando o prazo de 90 (noventa) dias de antecedência do início do evento para as solicitações com ônus a cargo do INSS, e de 30 (trinta) dias para solicitações com ônus limitado ou sem ônus.)</td></tr>
+<tr><td colspan="2">Justificativa para a solicitação:</td></tr>
+<tr><td>_________________, ______/_____/_____<br>LOCAL DATA</td><td>__________________________________________<br>ASSINATURA DO SERVIDOR/SERVIDORA</td></tr>
+<tr><td colspan="2">6 - PARECER DA CHEFIA IMEDIATA:</td></tr>
+<tr><td colspan="2">(OBSERVAÇÃO: A chefia imediata deve, em caráter obrigatório, manifestar-se acerca da relevância da participação do servidor na ação de desenvolvimento, considerando, ainda:<br>I - a correlação direta do conteúdo programático com as atividades do INSS, em conformidade com o previsto no inciso II do art. 4º da Portaria PRES/INSS nº X, de X de XXXX, de 2021; e<br>II - a compatibilidade entre a solicitação e o planejamento dos afastamentos de toda força de trabalho da unidade.)</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>_________________, ______/_____/_____<br>LOCAL DATA</td><td>___________________________________________<br>ASSINATURA DA CHEFIA IMEDIATA</td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 ## ANEXO III — INSTRUÇÃO NORMATIVA PRES/INSS Nº 130, DE 11 DE MARÇO DE 2022
 
 SOLICITAÇÃO DE AFASTAMENTO DO PAÍS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>1 - DADOS DO SOLICITANTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>NOME COMPLETO: (SEM ABREVIATURAS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>NOME SOCIAL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATRÍCULA SIAPE Nº:</p></td>      <td rowspan="1" colspan="1"><p>Nº RG:</p></td>      <td rowspan="1" colspan="1"><p>ÓRGÃO EXPEDIDOR:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO:</p></td>      <td rowspan="1" colspan="2"><p>CARGO EM COMISSÃO:</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA FUNÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÓRGÃO DE ORIGEM:</p></td>      <td rowspan="1" colspan="2"><p>UNIDADE EM EXERCÍCIO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>(DDD) TELEFONE:</p></td>      <td rowspan="1" colspan="2"><p>E-MAIL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Possui passaporte oficial com prazo superior a 6 (seis) meses do vencimento? Sim ( ) Não ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Possui vistos requeridos para trânsito/ingresso no país de destino? Sim ( ) Não ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Possui Certificado Internacional de Vacinação com prazo válido? (observação: em alguns países esse documento é obrigatório). Sim ( ) Não ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( ) COM ÔNUS: quando implicar o direito a passagem e diárias, assegurado ao servidor o vencimento ou salário e demais vantagens do cargo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Tipo de despesa:</p></td>      <td rowspan="1" colspan="2"><p>Valor: (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( ) COM ÔNUS LIMITADO: quando implicar o direito apenas ao vencimento ou salário e demais vantagens do cargo, função ou emprego.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( ) SEM ÔNUS: quando implicar a perda total do vencimento ou salário e demais vantagens do cargo, função ou emprego, e não acarretar qualquer despesa para a Administração.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>2 - NATUREZA DO AFASTAMENTO:</p><p>Seminário/Congresso ( ) Pós-graduação ( ) Curso de língua estrangeira ( ) Outros (especificar):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>NOME DO EVENTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>FINALIDADE DO EVENTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>OBJETIVO DA VIAGEM:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>NOME DA ENTIDADE/INSTITUIÇÃO ORGANIZADORA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>NATUREZA DA ENTIDADE/INSTITUIÇÃO ORGANIZADORA: ( ) PÚBLICA ( ) PRIVADA ( ) ORGANISMO INTERNACIONAL ( ) OUTRAS (ESPECIFICAR):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cidade:</p></td>      <td rowspan="1" colspan="2"><p>País:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Período do Evento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Início:</p></td>      <td rowspan="1" colspan="2"><p>Término:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Período total do afastamento (inclusive trânsito): iniciar-se-á no dia da partida do território nacional e finalizar-se-á no dia da chegada ao território nacional.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Início:</p></td>      <td rowspan="1" colspan="2"><p>Término:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Justificativa para o período de trânsito:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>3 - INFORMAÇÕES SOBRE O EVENTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Informar a pertinência do conteúdo programático com as atividades desempenhadas pelo solicitante, estabelecendo vínculos com metas e objetivos institucionais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Informar se haverá oportunidade de melhoria no processo de trabalho do solicitante após a participação no evento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Relevância do evento para o INSS.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>4 - Nestes termos, solicito autorização para o afastamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Local e data:</p></td>      <td rowspan="1" colspan="2"><p>Assinatura do solicitante:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Local e data:</p></td>      <td rowspan="1" colspan="2"><p>Assinatura da chefia imediata:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">1 - DADOS DO SOLICITANTE</td></tr>
+<tr><td colspan="4">NOME COMPLETO: (SEM ABREVIATURAS)</td></tr>
+<tr><td colspan="4">NOME SOCIAL:</td></tr>
+<tr><td>MATRÍCULA SIAPE Nº:</td><td>Nº RG:</td><td>ÓRGÃO EXPEDIDOR:</td><td>CPF:</td></tr>
+<tr><td>CARGO:</td><td colspan="2">CARGO EM COMISSÃO:</td><td>CÓDIGO DA FUNÇÃO:</td></tr>
+<tr><td colspan="2">ÓRGÃO DE ORIGEM:</td><td colspan="2">UNIDADE EM EXERCÍCIO:</td></tr>
+<tr><td colspan="2">(DDD) TELEFONE:</td><td colspan="2">E-MAIL:</td></tr>
+<tr><td colspan="4">Possui passaporte oficial com prazo superior a 6 (seis) meses do vencimento? Sim ( ) Não ( )</td></tr>
+<tr><td colspan="4">Possui vistos requeridos para trânsito/ingresso no país de destino? Sim ( ) Não ( )</td></tr>
+<tr><td colspan="4">Possui Certificado Internacional de Vacinação com prazo válido? (observação: em alguns países esse documento é obrigatório). Sim ( ) Não ( )</td></tr>
+<tr><td colspan="4">( ) COM ÔNUS: quando implicar o direito a passagem e diárias, assegurado ao servidor o vencimento ou salário e demais vantagens do cargo.</td></tr>
+<tr><td colspan="2">Tipo de despesa:</td><td colspan="2">Valor: (R$)</td></tr>
+<tr><td colspan="4">( ) COM ÔNUS LIMITADO: quando implicar o direito apenas ao vencimento ou salário e demais vantagens do cargo, função ou emprego.</td></tr>
+<tr><td colspan="4">( ) SEM ÔNUS: quando implicar a perda total do vencimento ou salário e demais vantagens do cargo, função ou emprego, e não acarretar qualquer despesa para a Administração.</td></tr>
+<tr><td colspan="4">2 - NATUREZA DO AFASTAMENTO:<br>Seminário/Congresso ( ) Pós-graduação ( ) Curso de língua estrangeira ( ) Outros (especificar):</td></tr>
+<tr><td colspan="4">NOME DO EVENTO:</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">FINALIDADE DO EVENTO:</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">OBJETIVO DA VIAGEM:</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">NOME DA ENTIDADE/INSTITUIÇÃO ORGANIZADORA:</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">NATUREZA DA ENTIDADE/INSTITUIÇÃO ORGANIZADORA: ( ) PÚBLICA ( ) PRIVADA ( ) ORGANISMO INTERNACIONAL ( ) OUTRAS (ESPECIFICAR):</td></tr>
+<tr><td colspan="2">Cidade:</td><td colspan="2">País:</td></tr>
+<tr><td colspan="4">Período do Evento:</td></tr>
+<tr><td colspan="2">Início:</td><td colspan="2">Término:</td></tr>
+<tr><td colspan="4">Período total do afastamento (inclusive trânsito): iniciar-se-á no dia da partida do território nacional e finalizar-se-á no dia da chegada ao território nacional.</td></tr>
+<tr><td colspan="2">Início:</td><td colspan="2">Término:</td></tr>
+<tr><td colspan="4">Justificativa para o período de trânsito:</td></tr>
+<tr><td colspan="4">3 - INFORMAÇÕES SOBRE O EVENTO:</td></tr>
+<tr><td colspan="4">Informar a pertinência do conteúdo programático com as atividades desempenhadas pelo solicitante, estabelecendo vínculos com metas e objetivos institucionais.</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">Informar se haverá oportunidade de melhoria no processo de trabalho do solicitante após a participação no evento.</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">Relevância do evento para o INSS.</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">4 - Nestes termos, solicito autorização para o afastamento.</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="2">Local e data:</td><td colspan="2">Assinatura do solicitante:</td></tr>
+<tr><td colspan="2">Local e data:</td><td colspan="2">Assinatura da chefia imediata:</td></tr>
+</table>
 
 ## ANEXO IV — INSTRUÇÃO NORMATIVA PRES/INSS Nº 130, DE 11 DE MARÇO DE 2022
 
@@ -683,22 +780,91 @@ c) a divulgação da dissertação, tese ou trabalho final do curso, está autor
 
 d) a desistência, faltas ou não comparecimento a ação de desenvolvimento, serão tratados conforme os critérios estabelecidos nesta Instrução Normativa e na Lei nº 8.112, de 11 de dezembro de 1990.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p></p><p>_________________, ______/_____/_____</p><p>LOCAL DATA</p></td>      <td rowspan="1" colspan="1"><p></p><p>__________________________________________</p><p>ASSINATURA DO SERVIDOR/SERVIDORA</p></td>     </tr>    </tbody>   </table>
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_<br>LOCAL DATA | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>ASSINATURA DO SERVIDOR/SERVIDORA |
+| --- | --- |
 
 ## ANEXO V — INSTRUÇÃO NORMATIVA PRES/INSS Nº 130, DE 11 DE MARÇO DE 2022
 
 AVALIAÇÃO DE AÇÃO DE DESENVOLVIMENTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>1 - IDENTIFICAÇÃO DO SERVIDOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome social:</p></td>      <td rowspan="1" colspan="3"><p>Matrícula SIAPE nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Unidade de Exercício: (denominação e código literal)</p></td>      <td rowspan="1" colspan="3"><p>Telefone/ramal:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo efetivo:</p></td>      <td rowspan="1" colspan="3"><p>Cargo em Comissão:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Endereço residencial:</p></td>      <td rowspan="1" colspan="3"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>2 - DADOS SOBRE O EVENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Tipo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Carga horária total:</p></td>      <td rowspan="1" colspan="3"><p>Período:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>3 - AVALIAÇÃO OBJETIVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aspectos avaliados:</p></td>      <td rowspan="1" colspan="1"><p>Excelente</p></td>      <td rowspan="1" colspan="1"><p>Bom</p></td>      <td rowspan="1" colspan="1"><p>Regular</p></td>      <td rowspan="1" colspan="1"><p>Ruim</p></td>      <td rowspan="1" colspan="1"><p>Péssimo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local de realização</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Organização do programa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conteúdo programático</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abordagem temática</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrutoria</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Material didático</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recursos materiais e audiovisuais</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliação do curso de forma geral</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>4 - ANÁLISE DO EVENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>4.1 Comente sobre as melhorias que os conhecimentos adquiridos trarão aos processos de trabalho e como pretende aplicar no INSS:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>4.2 Opinião sobre a ação de desenvolvimento:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>4.3 Proposta de Repasse: de que forma pretende disseminar os conhecimentos adquiridos na ação de desenvolvimento?</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>LOCAL E DATA:</p></td>      <td rowspan="1" colspan="3"><p>ASSINATURA DO SERVIDOR/SERVIDORA:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">1 - IDENTIFICAÇÃO DO SERVIDOR</td></tr>
+<tr><td colspan="6">Nome:</td></tr>
+<tr><td colspan="3">Nome social:</td><td colspan="3">Matrícula SIAPE nº:</td></tr>
+<tr><td colspan="3">Unidade de Exercício: (denominação e código literal)</td><td colspan="3">Telefone/ramal:</td></tr>
+<tr><td colspan="3">Cargo efetivo:</td><td colspan="3">Cargo em Comissão:</td></tr>
+<tr><td colspan="3">Endereço residencial:</td><td colspan="3">Telefone:</td></tr>
+<tr><td colspan="6">2 - DADOS SOBRE O EVENTO</td></tr>
+<tr><td colspan="6">Nome:</td></tr>
+<tr><td colspan="6">Tipo:</td></tr>
+<tr><td colspan="3">Carga horária total:</td><td colspan="3">Período:</td></tr>
+<tr><td colspan="6">3 - AVALIAÇÃO OBJETIVA</td></tr>
+<tr><td>Aspectos avaliados:</td><td>Excelente</td><td>Bom</td><td>Regular</td><td>Ruim</td><td>Péssimo</td></tr>
+<tr><td>Local de realização</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Organização do programa</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Conteúdo programático</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Abordagem temática</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Instrutoria</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Material didático</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Recursos materiais e audiovisuais</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Avaliação do curso de forma geral</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="6">4 - ANÁLISE DO EVENTO</td></tr>
+<tr><td colspan="6">4.1 Comente sobre as melhorias que os conhecimentos adquiridos trarão aos processos de trabalho e como pretende aplicar no INSS:</td></tr>
+<tr><td colspan="6">4.2 Opinião sobre a ação de desenvolvimento:</td></tr>
+<tr><td colspan="6">4.3 Proposta de Repasse: de que forma pretende disseminar os conhecimentos adquiridos na ação de desenvolvimento?</td></tr>
+<tr><td colspan="3">LOCAL E DATA:</td><td colspan="3">ASSINATURA DO SERVIDOR/SERVIDORA:</td></tr>
+</table>
 
 ## ANEXO VI — INSTRUÇÃO NORMATIVA PRES/INSS Nº 130, DE 11 DE MARÇO DE 2022
 
 RELATÓRIO DE PARTICIPAÇÃO EM CURSO CONJUGADO COM ATIVIDADE PRÁTICA/VOLUNTÁRIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>1 - IDENTIFICAÇÃO DO SERVIDOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome social:</p></td>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Exercício: (denominação e código literal)</p></td>      <td rowspan="1" colspan="1"><p>Telefone/ramal:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo efetivo:</p></td>      <td rowspan="1" colspan="1"><p>Cargo em Comissão:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço residencial:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2 - DADOS SOBRE O EVENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome do Curso:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Curso Conjugado com: ( ) Atividade Prática em Posto de Trabalho ( ) Realização de Atividade Voluntária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carga horária total:</p></td>      <td rowspan="1" colspan="1"><p>Período:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Instituição promotora:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>3 - SÍNTESE DAS ATIVIDADES DESENVOLVIDAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Relacione as principais atividades desenvolvidas:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>4 - ANÁLISE DO CURSO CONJUGADO COM ATIVIDADE PRÁTICA/VOLUNTÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>4.1 Comente as dificuldades e facilidades encontradas na realização das atividades:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>4.2 Avaliação geral sobre as atividades realizadas:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local e data:</p></td>      <td rowspan="1" colspan="1"><p>Assinatura do servidor/servidora:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local e data:</p></td>      <td rowspan="1" colspan="1"><p>Assinatura do responsável pela instituição:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">1 - IDENTIFICAÇÃO DO SERVIDOR</td></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td>Nome social:</td><td>Matrícula SIAPE nº:</td></tr>
+<tr><td>Unidade de Exercício: (denominação e código literal)</td><td>Telefone/ramal:</td></tr>
+<tr><td>Cargo efetivo:</td><td>Cargo em Comissão:</td></tr>
+<tr><td>Endereço residencial:</td><td>Telefone:</td></tr>
+<tr><td colspan="2">2 - DADOS SOBRE O EVENTO</td></tr>
+<tr><td colspan="2">Nome do Curso:</td></tr>
+<tr><td colspan="2">Curso Conjugado com: ( ) Atividade Prática em Posto de Trabalho ( ) Realização de Atividade Voluntária</td></tr>
+<tr><td>Carga horária total:</td><td>Período:</td></tr>
+<tr><td colspan="2">Instituição promotora:</td></tr>
+<tr><td colspan="2">3 - SÍNTESE DAS ATIVIDADES DESENVOLVIDAS</td></tr>
+<tr><td colspan="2">Relacione as principais atividades desenvolvidas:</td></tr>
+<tr><td colspan="2">4 - ANÁLISE DO CURSO CONJUGADO COM ATIVIDADE PRÁTICA/VOLUNTÁRIA</td></tr>
+<tr><td colspan="2">4.1 Comente as dificuldades e facilidades encontradas na realização das atividades:</td></tr>
+<tr><td colspan="2">4.2 Avaliação geral sobre as atividades realizadas:</td></tr>
+<tr><td>Local e data:</td><td>Assinatura do servidor/servidora:</td></tr>
+<tr><td>Local e data:</td><td>Assinatura do responsável pela instituição:</td></tr>
+</table>
 
 ## ANEXO VII — INSTRUÇÃO NORMATIVA PRES/INSS Nº 130, DE 11 DE MARÇO DE 2022
 
 RELATÓRIO DAS ATIVIDADES DESENVOLVIDAS - LICENÇA PARA CAPACITAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>1 - IDENTIFICAÇÃO DO SERVIDOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome social:</p></td>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Exercício: (denominação e código literal)</p></td>      <td rowspan="1" colspan="1"><p>Telefone/ramal:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo efetivo:</p></td>      <td rowspan="1" colspan="1"><p>Cargo em Comissão:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço residencial:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2 - DADOS SOBRE O EVENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome do Curso:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carga horária total:</p></td>      <td rowspan="1" colspan="1"><p>Período:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Instituição promotora:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Modalidade: ( ) Presencial ( ) EaD ( ) Mista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>( ) Graduação ( ) Pós-graduação ( ) Mestrado ( ) Doutorado ( ) Pós-doutorado ( ) Ação de Desenvolvimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Se presencial, informar o local (cidade/país):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>3 - RELATÓRIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Síntese das atividades realizadas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Aplicação (conteúdo/ideias que podem ser aplicadas no INSS):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Avaliação de sua participação (conhecimentos adquiridos):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Informações Complementares:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LOCAL E DATA:</p></td>      <td rowspan="1" colspan="1"><p>ASSINATURA DO SERVIDOR/SERVIDORA:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">1 - IDENTIFICAÇÃO DO SERVIDOR</td></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td>Nome social:</td><td>Matrícula SIAPE nº:</td></tr>
+<tr><td>Unidade de Exercício: (denominação e código literal)</td><td>Telefone/ramal:</td></tr>
+<tr><td>Cargo efetivo:</td><td>Cargo em Comissão:</td></tr>
+<tr><td>Endereço residencial:</td><td>Telefone:</td></tr>
+<tr><td colspan="2">2 - DADOS SOBRE O EVENTO</td></tr>
+<tr><td colspan="2">Nome do Curso:</td></tr>
+<tr><td>Carga horária total:</td><td>Período:</td></tr>
+<tr><td colspan="2">Instituição promotora:</td></tr>
+<tr><td colspan="2">Modalidade: ( ) Presencial ( ) EaD ( ) Mista</td></tr>
+<tr><td colspan="2">( ) Graduação ( ) Pós-graduação ( ) Mestrado ( ) Doutorado ( ) Pós-doutorado ( ) Ação de Desenvolvimento</td></tr>
+<tr><td colspan="2">Se presencial, informar o local (cidade/país):</td></tr>
+<tr><td colspan="2">3 - RELATÓRIO DAS ATIVIDADES</td></tr>
+<tr><td colspan="2">Síntese das atividades realizadas:</td></tr>
+<tr><td colspan="2">Aplicação (conteúdo/ideias que podem ser aplicadas no INSS):</td></tr>
+<tr><td colspan="2">Avaliação de sua participação (conhecimentos adquiridos):</td></tr>
+<tr><td colspan="2">Informações Complementares:</td></tr>
+<tr><td>LOCAL E DATA:</td><td>ASSINATURA DO SERVIDOR/SERVIDORA:</td></tr>
+</table>

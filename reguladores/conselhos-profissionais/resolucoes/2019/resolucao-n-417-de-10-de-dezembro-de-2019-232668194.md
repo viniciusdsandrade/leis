@@ -21,7 +21,25 @@ A Presidente do CONSELHO REGIONAL DE CONTABILIDADE DE MINAS GERAIS, no uso de su
 
 PROPOSTA ORÇAMENTÁRIA SINTÉTICA-EXERCÍCIO DE 2020 (em reais)
 
-<table><tr></tr><tr><td><p>6.2.1</p></td><td><p>RECEITAS CORRENTES</p></td><td></td><td><p>32.445.000,00</p></td></tr><tr><td><p>6.2.1.1</p></td><td><p>Receita C Contribuições</p></td><td><p>24.570.352,00</p></td><td></td></tr><tr><td><p>6.2.1.2</p></td><td><p>Exploração de Bens e Serviços</p></td><td><p>676.271,00</p></td><td></td></tr><tr><td><p>6.2.1.3</p></td><td><p>Financeiras</p></td><td><p>6.485.251,00</p></td><td></td></tr><tr><td><p>6.2.1.4</p></td><td><p>Transferências</p></td><td><p>113.376,00</p></td><td></td></tr><tr><td><p>6.2.1.9</p></td><td><p>Out Outras Receitas Correntes</p></td><td><p> 599.750,00 </p></td><td></td></tr><tr><td><p>6.2.2</p></td><td><p>RECEITA DE CAPITAL</p></td><td></td><td><p>42.000,00</p></td></tr><tr><td><p>6.2.2.2</p></td><td><p>Alienações de Bens</p></td><td><p> 42.000,00 </p></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td></td><td><p>32.487.000,00</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td></td><td><p>31.769.355.00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>13.449.310,00</p></td><td></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>11.517.500,00</p></td><td></td></tr><tr><td><p>6.3.1.4</p></td><td><p>Financeiras</p></td><td><p>359.000,00</p></td><td></td></tr><tr><td><p>6.3.1.5</p></td><td><p>Transferências Correntes</p></td><td><p>280.000,00</p></td><td></td></tr><tr><td><p>6.3.1.6</p><p>6.3.1.9</p></td><td><p>Tributárias e Contributivas</p><p>Outras Despesas Correntes</p></td><td><p>6.045.465,00</p><p> 118.080,00 </p></td><td></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td></td><td><p>717.645,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>Investimentos</p></td><td><p> 717.645,00 </p></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td></td><td><p>32.487.000,00</p></td></tr></table>
+| 6.2.1 | RECEITAS CORRENTES |  | 32.445.000,00 |
+| --- | --- | --- | --- |
+| 6.2.1.1 | Receita C Contribuições | 24.570.352,00 |  |
+| 6.2.1.2 | Exploração de Bens e Serviços | 676.271,00 |  |
+| 6.2.1.3 | Financeiras | 6.485.251,00 |  |
+| 6.2.1.4 | Transferências | 113.376,00 |  |
+| 6.2.1.9 | Out Outras Receitas Correntes | 599.750,00 |  |
+| 6.2.2 | RECEITA DE CAPITAL |  | 42.000,00 |
+| 6.2.2.2 | Alienações de Bens | 42.000,00 |  |
+|  | TOTAL |  | 32.487.000,00 |
+| 6.3.1 | DESPESAS CORRENTES |  | 31.769.355.00 |
+| 6.3.1.1 | Pessoal e Encargos | 13.449.310,00 |  |
+| 6.3.1.3 | Uso de Bens e Serviços | 11.517.500,00 |  |
+| 6.3.1.4 | Financeiras | 359.000,00 |  |
+| 6.3.1.5 | Transferências Correntes | 280.000,00 |  |
+| 6.3.1.6<br>6.3.1.9 | Tributárias e Contributivas<br>Outras Despesas Correntes | 6.045.465,00<br>118.080,00 |  |
+| 6.3.2 | DESPESAS DE CAPITAL |  | 717.645,00 |
+| 6.3.2.1 | Investimentos | 717.645,00 |  |
+|  | TOTAL |  | 32.487.000,00 |
 
 Rosa Maria Abreu Barros
 

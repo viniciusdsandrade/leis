@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48853/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48853/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48853"
-sha256_texto: "8048cdfdc5d288e7d9b75d618c1626640cadf00d574f6caaadca217f4c12d364"
+sha256_texto: "7eb707331eab43d74e4266f4bf600ab7c22884b64c053cbbaa16d214cc45e292"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 84, de 23 de dezembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribui�
 
 \- Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>01.440.436/0001-64 </p>    </td>    <td>    <p>STEEL SERVICOS AUXILIARES LTDA</p>    </td>    <td>    <p>10580.731.687/2013-21 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 01.440.436/0001-64 | STEEL SERVICOS AUXILIARES LTDA | 10580.731.687/2013-21 |
 
 CRISTIANO RIBEIRO SAMPAIO
 

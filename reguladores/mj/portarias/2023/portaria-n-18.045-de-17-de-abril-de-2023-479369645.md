@@ -2793,4 +2793,15 @@ ANDREI AUGUSTO PASSOS RODRIGUES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível</p></td>      <td rowspan="1" colspan="1"><p></p><p>Munição</p><p></p></td>      <td rowspan="1" colspan="1"><p>GraudeRestrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>.22" LR CBC HV chumbo</p></td>      <td rowspan="1" colspan="1"><p>Uso permitido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>.38" Special CBC RN chumbo</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II-A</p></td>      <td rowspan="1" colspan="1"><p>9 mm Luger CBC FMJ</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>.357" Magnum CBC SJSP</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>9 mm Luger CBC SFMJ</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>.357" Magnum CBC SJSP</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III-A</p></td>      <td rowspan="1" colspan="1"><p>9 mm Luger CBC FMJ</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>.44" Magnum CBC SJSP</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>7,62 mm x 51 mm CBC FMJ NATO Ball</p></td>      <td rowspan="1" colspan="1"><p>Uso restrito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>.30"-.06 AP</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Nível | Munição | GraudeRestrição |
+| --- | --- | --- |
+| I | .22" LR CBC HV chumbo | Uso permitido |
+|  | .38" Special CBC RN chumbo |  |
+| II-A | 9 mm Luger CBC FMJ |  |
+|  | .357" Magnum CBC SJSP |  |
+| II | 9 mm Luger CBC SFMJ |  |
+|  | .357" Magnum CBC SJSP |  |
+| III-A | 9 mm Luger CBC FMJ |  |
+|  | .44" Magnum CBC SJSP |  |
+| III | 7,62 mm x 51 mm CBC FMJ NATO Ball | Uso restrito |
+| IV | .30"-.06 AP |  |

@@ -35,4 +35,10 @@ Unidade de Avaliação: Conselho Administrativo de Defesa Econômica - Cade
 
 Ano Base: 2024/2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>      <td rowspan="1" colspan="1"><p>Percentual (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de horas de participação em ações de capacitação</p></td>      <td rowspan="1" colspan="1"><p>≥ 8.000</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Documentos hábeis avaliados pela UCG sem restrições</p></td>      <td rowspan="1" colspan="1"><p>≥ 85%</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de releases publicados no portal do Cade</p></td>      <td rowspan="1" colspan="1"><p>≥ 250</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tempo de Cadastramento de AC (em minutos)</p></td>      <td rowspan="1" colspan="1"><p>&lt; 60</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentual de execução do PDTIC</p></td>      <td rowspan="1" colspan="1"><p>≥ 80%</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>    </tbody>   </table>
+| Indicador | Meta | Percentual (%) |
+| --- | --- | --- |
+| Número de horas de participação em ações de capacitação | ≥ 8.000 | 20 |
+| Documentos hábeis avaliados pela UCG sem restrições | ≥ 85% | 20 |
+| Número de releases publicados no portal do Cade | ≥ 250 | 20 |
+| Tempo de Cadastramento de AC (em minutos) | &lt; 60 | 20 |
+| Percentual de execução do PDTIC | ≥ 80% | 20 |

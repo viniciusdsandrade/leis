@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Guajeru</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>85</p></td>      <td rowspan="1" colspan="1"><p>25/01/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.010975/2021-26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Rafael Jambeiro</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>108</p></td>      <td rowspan="1" colspan="1"><p>03/03/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011000/2021-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Santaluz</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>240</p></td>      <td rowspan="1" colspan="1"><p>03/03/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.010999/2021-85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Camaquã</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>24.104</p></td>      <td rowspan="1" colspan="1"><p>04/02/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.010936/2021-29</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Guajeru | Estiagem - 1.4.1.1.0 | 85 | 25/01/2021 | 59051.010975/2021-26 |
+| BA | Rafael Jambeiro | Estiagem - 1.4.1.1.0 | 108 | 03/03/2021 | 59051.011000/2021-15 |
+| BA | Santaluz | Estiagem - 1.4.1.1.0 | 240 | 03/03/2021 | 59051.010999/2021-85 |
+| RS | Camaquã | Estiagem - 1.4.1.1.0 | 24.104 | 04/02/2021 | 59051.010936/2021-29 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

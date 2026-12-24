@@ -102,7 +102,12 @@ ATESTADO DE CONDIÇÃO DE CONTRIBUINTE DO ICMS
 
 Declaramos para efeito do disposto no Convênio ICMS 137/02 e no ..... (dispositivo da legislação da unidade federada) que a empresa abaixo indicada é contribuinte do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS.
 
-<table><tbody><tr><td colspan="3"> <p>RAZÃO SOCIAL:</p> </td> </tr><tr><td colspan="3"> <p>ENDEREÇO:</p> </td> </tr><tr><td> <p>TELEFONE:</p> </td> <td> <p>FAX:</p> </td> <td> <p>E-MAIL:</p> </td> </tr><tr><td> <p>CNPJ:</p> </td> <td> <p>INSCRIÇÃO:</p> </td> <td> <p>PRAZO DE VALIDADE:</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">RAZÃO SOCIAL:</td></tr>
+<tr><td colspan="3">ENDEREÇO:</td></tr>
+<tr><td>TELEFONE:</td><td>FAX:</td><td>E-MAIL:</td></tr>
+<tr><td>CNPJ:</td><td>INSCRIÇÃO:</td><td>PRAZO DE VALIDADE:</td></tr>
+</table>
 
 Data e assinatura e identificação da autoridade competente
 

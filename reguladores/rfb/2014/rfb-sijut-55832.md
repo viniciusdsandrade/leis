@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55832/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55832/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55832"
-sha256_texto: "e26b14dffada6846a29e884e4e6ceb7c39f365f66bd70c9198e9b8122320af49"
+sha256_texto: "c9228df29b9fb20b4beaffe6dc975d4cec294f7e08ca27114132fa14b953b3f9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 7, de 3 de setembro de 2014
@@ -43,4 +43,5 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>77.353.662/0001-70</p>  			</td>  			<td>  				<p>PLANT  				BEM FERTILIZANTES S.A.</p>  			</td>  		</tr>  	</table>
+| 77.353.662/0001-70 | PLANT BEM FERTILIZANTES S.A. |
+| --- | --- |

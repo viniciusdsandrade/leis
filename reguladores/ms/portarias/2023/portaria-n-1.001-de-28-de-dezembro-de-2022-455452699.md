@@ -41,7 +41,11 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 19 PB 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Carolina de Melo Fernandes Rôlo, hematologista e hemoterapeuta, CRM 7436 - PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Mariah Malheiros Costa Martins, hematologista e hemoterapeuta, CRM 9545 - PB.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 19 PB 03
+
+VII - membro: Carolina de Melo Fernandes Rôlo, hematologista e hemoterapeuta, CRM 7436 - PB;
+
+VIII - membro: Mariah Malheiros Costa Martins, hematologista e hemoterapeuta, CRM 9545 - PB.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

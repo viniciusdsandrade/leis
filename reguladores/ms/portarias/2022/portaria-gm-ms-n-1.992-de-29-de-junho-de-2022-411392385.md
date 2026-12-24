@@ -43,8 +43,21 @@ DANIEL MEIRELLES FERNANDES PEREIRA
 
 ## ANEXO I — RELAÇÃO DOS MUNICÍPIOS BLOQUEADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código Município (IBGE)</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>290689</p></td>      <td rowspan="1" colspan="1"><p>Caraibas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>315040</p></td>      <td rowspan="1" colspan="1"><p>Piedade dos Gerais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>316320</p></td>      <td rowspan="1" colspan="1"><p>São José do Alegre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412470</p></td>      <td rowspan="1" colspan="1"><p>São Jeronimo da Serra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412635</p></td>      <td rowspan="1" colspan="1"><p>Serranopolis do Iguaçu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>520425</p></td>      <td rowspan="1" colspan="1"><p>Cachoeira Dourada</p></td>     </tr>    </tbody>   </table>
+| UF | Código Município (IBGE) | Município |
+| --- | --- | --- |
+| BA | 290689 | Caraibas |
+| MG | 315040 | Piedade dos Gerais |
+| MG | 316320 | São José do Alegre |
+| PR | 412470 | São Jeronimo da Serra |
+| PR | 412635 | Serranopolis do Iguaçu |
+| GO | 520425 | Cachoeira Dourada |
 
 ## ANEXO II — RELAÇÃO DOS MUNICÍPIOS DESBLOQUEADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código Município (IBGE)</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>311850</p></td>      <td rowspan="1" colspan="1"><p>Consolação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>312720</p></td>      <td rowspan="1" colspan="1"><p>Funilandia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314370</p></td>      <td rowspan="1" colspan="1"><p>Morro do Pilar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314640</p></td>      <td rowspan="1" colspan="1"><p>Paineiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412430</p></td>      <td rowspan="1" colspan="1"><p>Santo Antônio do Paraíso</p></td>     </tr>    </tbody>   </table>
+| UF | Código Município (IBGE) | Município |
+| --- | --- | --- |
+| MG | 311850 | Consolação |
+| MG | 312720 | Funilandia |
+| MG | 314370 | Morro do Pilar |
+| MG | 314640 | Paineiras |
+| PR | 412430 | Santo Antônio do Paraíso |

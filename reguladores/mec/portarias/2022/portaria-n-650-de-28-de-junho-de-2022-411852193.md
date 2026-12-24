@@ -21,7 +21,18 @@ O O VICE-REITOR DA UNIVERSIDADE FEDERAL DE SERGIPE, NO EXERCÍCIO DA REITORIA, n
 
 **Art. 1º** - Homologar o resultado do Concurso Público de Provas e Títulos para Professor Efetivo do Departamento de Matemática/Campus Universitário Prof. Alberto Carvalho, objeto do Edital nº 001/2022, publicado no D.O.U. em 21/01/2022, e no Correio de Sergipe em 22/01/2022, retificado através dos Editais de Retificação nº 1, 2 e 3, publicados no DOU em 10/02/2022, 07/03/2022 e 26/04/2022, respectivamente, e Edital Complementar, publicado no D.O.U em 18/03/2022, conforme informações que seguem:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Matérias de Ensino</p></td>      <td rowspan="1" colspan="1"><p>Educação Matemática</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplinas</p></td>      <td rowspan="1" colspan="1"><p>Metodologia do Ensino da Matemática, Laboratório de Ensino de Matemática, Novas Tecnologias e o Ensino de Matemática, Matemática para o Ensino Fundamental, Matemática para o Ensino Médio I, II e III, História da Matemática, Estágio Supervisionado em Ensino de Matemática I, Estágio Supervisionado em Ensino de Matemática II e Estágio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Supervisionado em Ensino de Matemática III</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Nível</p></td>      <td rowspan="1" colspan="1"><p>Adjunto-A - Nível I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regime de Trabalho</p></td>      <td rowspan="1" colspan="1"><p>Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Resultado Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ampla Concorrência</p></td>      <td rowspan="1" colspan="1"><p>1º LUGAR: ÉRICA SANTANA SILVEIRA NERY - 84,97</p><p>2º LUGAR: MARCOS DENILSON GUIMARÃES - 75,39</p><p>3º LUGAR: LAHIS BRAGA SOUZA - 71,88</p><p>4º LUGAR: DEOCLECIA DE ANDRADE TRINDADE - 71,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cotas (Lei nº 12.990/2014)</p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cotas (Decreto nº 3.298/1999)</p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Matérias de Ensino</td><td>Educação Matemática</td></tr>
+<tr><td>Disciplinas</td><td>Metodologia do Ensino da Matemática, Laboratório de Ensino de Matemática, Novas Tecnologias e o Ensino de Matemática, Matemática para o Ensino Fundamental, Matemática para o Ensino Médio I, II e III, História da Matemática, Estágio Supervisionado em Ensino de Matemática I, Estágio Supervisionado em Ensino de Matemática II e Estágio</td></tr>
+<tr><td></td><td>Supervisionado em Ensino de Matemática III</td></tr>
+<tr><td>Cargo/Nível</td><td>Adjunto-A - Nível I</td></tr>
+<tr><td>Regime de Trabalho</td><td>Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Resultado Final</td></tr>
+<tr><td>Ampla Concorrência</td><td>1º LUGAR: ÉRICA SANTANA SILVEIRA NERY - 84,97<br>2º LUGAR: MARCOS DENILSON GUIMARÃES - 75,39<br>3º LUGAR: LAHIS BRAGA SOUZA - 71,88<br>4º LUGAR: DEOCLECIA DE ANDRADE TRINDADE - 71,80</td></tr>
+<tr><td>Cotas (Lei nº 12.990/2014)</td><td>Nenhum candidato aprovado</td></tr>
+<tr><td>Cotas (Decreto nº 3.298/1999)</td><td>Nenhum candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** - Esta PORTARIA entrará em vigor na data de sua publicação no Diário Oficial da União.
 

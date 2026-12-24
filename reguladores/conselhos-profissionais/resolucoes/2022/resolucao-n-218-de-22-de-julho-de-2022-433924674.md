@@ -25,7 +25,11 @@ O CONSELHO DE ARQUITETURA E URBANISMO DO BRASIL (CAU/BR), no exercício das comp
 
 CAU/SP - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.461.713,59</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 61.041.685,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.135.098,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.661.713,59</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 71.176.784,05</p></td>     </tr>    </tbody>   </table>
+| RECEITAS | VALOR | DESPESAS | VALOR |
+| --- | --- | --- | --- |
+| Receita Corrente | 1.461.713,59 | Despesa Corrente | R$ 61.041.685,50 |
+| Receita de Capital | 200.000,00 | Despesa de Capital | R$ 10.135.098,55 |
+| Total | 1.661.713,59 | Total | R$ 71.176.784,05 |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação, contados seus efeitos a partir da Deliberação Plenária Ordinária DPOBR n° 0126-04/2022, de 21 de julho de 2022.
 

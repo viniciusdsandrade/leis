@@ -39,11 +39,27 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 12 20 MG 02</p></td></tr><tr><td><p>I - denominação: Hospital de Clínicas da UFTM</p></td></tr><tr><td><p>II - CNPJ: 25.437.484/0002-42</p></td></tr><tr><td><p>III - CNES: 2206595</p></td></tr><tr><td><p>IV - endereço: Avenida Getúlio Guarita, nº 130, Bairro: Nossa Senhora da Aba, Uberaba/MG, CEP: 38.025-440.</p></td></tr></table>
+Nº do SNT: 2 12 20 MG 02
+
+I - denominação: Hospital de Clínicas da UFTM
+
+II - CNPJ: 25.437.484/0002-42
+
+III - CNES: 2206595
+
+IV - endereço: Avenida Getúlio Guarita, nº 130, Bairro: Nossa Senhora da Aba, Uberaba/MG, CEP: 38.025-440.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 12 20 SP 02</p></td></tr><tr><td><p>I - denominação: Hospital GRAACC Instituto de Oncologia Pediatrica IOP/ Grupo de Apoio ao Adolescente e a Criança com Câncer GRAAC</p></td></tr><tr><td><p>II - CNPJ: 67.185.694/0001-50</p></td></tr><tr><td><p>III - CNES: 2089696</p></td></tr><tr><td><p>IV - endereço: Rua Botucatu, nº 743, Bairro:Vila Clementino, São Paulo/SP, CEP: 04.023-062.</p></td></tr></table>
+Nº do SNT: 2 12 20 SP 02
+
+I - denominação: Hospital GRAACC Instituto de Oncologia Pediatrica IOP/ Grupo de Apoio ao Adolescente e a Criança com Câncer GRAAC
+
+II - CNPJ: 67.185.694/0001-50
+
+III - CNES: 2089696
+
+IV - endereço: Rua Botucatu, nº 743, Bairro:Vila Clementino, São Paulo/SP, CEP: 04.023-062.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -51,7 +67,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 20 SP 04</p></td></tr><tr><td><p>I - responsável técnico: Anderson de Lima Martins, oftalmologista, CRM 165823.</p></td></tr></table>
+Nº do SNT: 1 11 20 SP 04
+
+I - responsável técnico: Anderson de Lima Martins, oftalmologista, CRM 165823.
 
 **Art. 3°** Fica concedida autorização para realizar retirada e transplante de tecido músculo esquelético as equipes de saúde a seguir identificadas:
 
@@ -59,13 +77,51 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 12 20 MG 05</p></td></tr><tr><td><p>I - responsável técnico: Adriano Jander Ferreira, ortopedista e traumatologista, CRM 42084;</p></td></tr><tr><td><p>II - membro: Diminson dos Santos Braz, ortopedista e traumatologista, CRM 35800.</p></td></tr></table>
+Nº do SNT: 1 12 20 MG 05
+
+I - responsável técnico: Adriano Jander Ferreira, ortopedista e traumatologista, CRM 42084;
+
+II - membro: Diminson dos Santos Braz, ortopedista e traumatologista, CRM 35800.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 12 20 SP 05</p></td></tr><tr><td><p>I - responsável técnico: Reynaldo Jesus Garcia Filho, ortopedista e traumatologista, CRM 37578;</p></td></tr><tr><td><p>II - membro: Marcelo de Toledo Petrilli, ortopedista e traumatologista, CRM 90984;</p></td></tr><tr><td><p>III - membro: Jairo Greco Garcia, ortopedista e traumatologista, CRM 133839;</p></td></tr><tr><td><p>IV - membro: Vinicius de Abreu Mazzolin, ortopedista e traumatologista, CRM 162248;</p></td></tr><tr><td><p>V - membro: Nathalia Sudin Palmeira de Oliveira, ortopedista e traumatologista, CRM 202238.</p></td></tr></table>
+Nº do SNT: 1 12 20 SP 05
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 12 20 SP 06</p></td></tr><tr><td><p>I - responsável técnico: Mário Lenza, ortopedista e traumatologista, CRM 108739;</p></td></tr><tr><td><p>II - membro: Amâncio Ramalho Júnior, ortopedista e traumatologista, CRM 34182;</p></td></tr><tr><td><p>III - membro: Moises Cohen, ortopedista e traumatologista, CRM 31863;</p></td></tr><tr><td><p>IV - membro: Joel Murachovsky, ortopedista e traumatologista, CRM 86486;</p></td></tr><tr><td><p>V - membro: Camila Cohen Kaleka, ortopedista e traumatologista, CRM 127292;</p></td></tr><tr><td><p>VI-- membro: Fernando Ferlin, ortopedista e traumatologista, CRM 132039;</p></td></tr><tr><td><p>VII - membro: Carlos Eduardo da Silveira Franciozi, ortopedista e traumatologista, CRM 111501;</p></td></tr><tr><td><p>VIII - membro: Pedro Debieux Vargas Silva, ortopedista e traumatologista, CRM 121778;</p></td></tr><tr><td><p>IX - membro: Antonio Ricardo Clemente Trigo, ortopedista e traumatologista, CRM 59407;</p></td></tr><tr><td><p>X - membro: Noel Foni Oizerovici, ortopedista e traumatologista, CRM 152131;</p></td></tr><tr><td><p>XI - membro: Guilherme Conforto Gracitelli, ortopedista e traumatologista, CRM 128924;</p></td></tr><tr><td><p>XII - membro: Fábio Pacheco Ferreira, ortopedista e traumatologista, CRM 77309;</p></td></tr></table>
+I - responsável técnico: Reynaldo Jesus Garcia Filho, ortopedista e traumatologista, CRM 37578;
+
+II - membro: Marcelo de Toledo Petrilli, ortopedista e traumatologista, CRM 90984;
+
+III - membro: Jairo Greco Garcia, ortopedista e traumatologista, CRM 133839;
+
+IV - membro: Vinicius de Abreu Mazzolin, ortopedista e traumatologista, CRM 162248;
+
+V - membro: Nathalia Sudin Palmeira de Oliveira, ortopedista e traumatologista, CRM 202238.
+
+Nº do SNT: 1 12 20 SP 06
+
+I - responsável técnico: Mário Lenza, ortopedista e traumatologista, CRM 108739;
+
+II - membro: Amâncio Ramalho Júnior, ortopedista e traumatologista, CRM 34182;
+
+III - membro: Moises Cohen, ortopedista e traumatologista, CRM 31863;
+
+IV - membro: Joel Murachovsky, ortopedista e traumatologista, CRM 86486;
+
+V - membro: Camila Cohen Kaleka, ortopedista e traumatologista, CRM 127292;
+
+VI-- membro: Fernando Ferlin, ortopedista e traumatologista, CRM 132039;
+
+VII - membro: Carlos Eduardo da Silveira Franciozi, ortopedista e traumatologista, CRM 111501;
+
+VIII - membro: Pedro Debieux Vargas Silva, ortopedista e traumatologista, CRM 121778;
+
+IX - membro: Antonio Ricardo Clemente Trigo, ortopedista e traumatologista, CRM 59407;
+
+X - membro: Noel Foni Oizerovici, ortopedista e traumatologista, CRM 152131;
+
+XI - membro: Guilherme Conforto Gracitelli, ortopedista e traumatologista, CRM 128924;
+
+XII - membro: Fábio Pacheco Ferreira, ortopedista e traumatologista, CRM 77309;
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido músculo esquelético a equipe de saúde a seguir identificada:
 
@@ -73,7 +129,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 12 15 RJ 05</p></td></tr><tr><td><p>I - responsável técnico: Pedro Henrique Barros Mendes, ortopedista e traumatologista, CRM 52557801;</p></td></tr></table>
+Nº do SNT: 1 12 15 RJ 05
+
+I - responsável técnico: Pedro Henrique Barros Mendes, ortopedista e traumatologista, CRM 52557801;
 
 **Art. 5º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

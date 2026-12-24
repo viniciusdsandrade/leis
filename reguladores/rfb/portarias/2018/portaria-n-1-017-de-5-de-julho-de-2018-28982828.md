@@ -137,4 +137,29 @@ Postos de Atendimento da Receita Federal do Brasil
 
 (Anexo XII da Portaria MF nº 430, de 9 de outubro de 2017)
 
-<table><tr></tr><tr><td><p>Região Fiscal</p></td><td><p>Unidade Subordinante</p></td><td><p>Unidade</p></td><td><p>Sigla</p></td><td><p>UF</p></td><td><p>Função</p></td><td><p>Qtd</p></td></tr><tr><td><p>1ª</p></td><td><p>DRF - Campo Grande</p></td><td><p>Posto - Paranaíba</p></td><td><p>Posto/PRA</p></td><td><p>MS</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td><p>DRF - Cuiabá</p></td><td><p>Posto - Diamantino</p></td><td><p>Posto/DTO</p></td><td><p>MT</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td><p>DRF- Goiânia</p></td><td><p>Posto - São Luís de Montes Belos</p></td><td><p>Posto/SLM</p></td><td><p>GO</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>2ª</p></td><td><p>DRF - Manaus</p></td><td><p>Posto - Manacapuru</p></td><td><p>Posto/MPU</p></td><td><p>AM</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>3ª</p></td><td><p>DRF - Floriano</p></td><td><p>Posto - Oeiras</p></td><td><p>Posto/OEI</p></td><td><p>PI</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td></td><td><p>Posto - São Raimundo Nonato</p></td><td><p>Posto/SRN</p></td><td><p>PI</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td><p>DRF - Fortaleza</p></td><td><p>Posto - Aracati</p></td><td><p>Posto/ATI</p></td><td><p>CE</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td><p>DRF - Juazeiro do Norte</p></td><td><p>Posto - Crato</p></td><td><p>Posto/CTO</p></td><td><p>CE</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td><p>DRF - São Luís</p></td><td><p>Posto - Codó</p></td><td><p>Posto/COD</p></td><td><p>MA</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td></td><td><p>Posto - Presidente Dutra</p></td><td><p>Posto/PDA</p></td><td><p>MA</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td><p>DRF - Sobral</p></td><td><p>Posto - Tianguá</p></td><td><p>Posto/TGA</p></td><td><p>CE</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td></td><td><p>Posto - Camocim</p></td><td><p>Posto/CMC</p></td><td><p>CE</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td><p>DRF - Teresina</p></td><td><p>Posto - Campo Maior</p></td><td><p>Posto/CMR</p></td><td><p>PI</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>4ª</p></td><td><p>DRF - Mossoró</p></td><td><p>Posto - Pau dos Ferros</p></td><td><p>Posto/PFS</p></td><td><p>RN</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>5ª</p></td><td><p>DRF - Aracaju</p></td><td><p>Posto - Lagarto</p></td><td><p>Posto/LGO</p></td><td><p>SE</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>6ª</p></td><td><p>DRF - Divinópolis</p></td><td><p>Posto - Itaúna</p></td><td><p>Posto/IUN</p></td><td><p>MG</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td></td><td><p>Posto - Oliveira</p></td><td><p>Posto/OVA</p></td><td><p>MG</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td><p>DRF - Juiz de Fora</p></td><td><p>Posto - Cataguases</p></td><td><p>Posto/CGS</p></td><td><p>MG</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td></td><td><p>Posto - Leopoldina</p></td><td><p>Posto/LEO</p></td><td><p>MG</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td></td><td><p>Posto - Ponte Nova</p></td><td><p>Posto/PVN</p></td><td><p>MG</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td></td><td></td><td><p>Posto - Viçosa</p></td><td><p>Posto/VIC</p></td><td><p>MG</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>7ª</p></td><td><p>DRF - Vitória</p></td><td><p>Posto - São Mateus</p></td><td><p>Posto/SMS</p></td><td><p>ES</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>8ª</p></td><td><p>DRF - Araçatuba</p></td><td><p>Posto - Jales</p></td><td><p>Posto/JAL</p></td><td><p>SP</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr><tr><td><p>10ª</p></td><td><p>DRF - Caxias</p></td><td><p>Posto - Veranópolis</p></td><td><p>Posto/VER</p></td><td><p>RS</p></td><td><p>FG-3</p></td><td><p>1</p></td></tr></table>
+| Região Fiscal | Unidade Subordinante | Unidade | Sigla | UF | Função | Qtd |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1ª | DRF - Campo Grande | Posto - Paranaíba | Posto/PRA | MS | FG-3 | 1 |
+|  | DRF - Cuiabá | Posto - Diamantino | Posto/DTO | MT | FG-3 | 1 |
+|  | DRF- Goiânia | Posto - São Luís de Montes Belos | Posto/SLM | GO | FG-3 | 1 |
+| 2ª | DRF - Manaus | Posto - Manacapuru | Posto/MPU | AM | FG-3 | 1 |
+| 3ª | DRF - Floriano | Posto - Oeiras | Posto/OEI | PI | FG-3 | 1 |
+|  |  | Posto - São Raimundo Nonato | Posto/SRN | PI | FG-3 | 1 |
+|  | DRF - Fortaleza | Posto - Aracati | Posto/ATI | CE | FG-3 | 1 |
+|  | DRF - Juazeiro do Norte | Posto - Crato | Posto/CTO | CE | FG-3 | 1 |
+|  | DRF - São Luís | Posto - Codó | Posto/COD | MA | FG-3 | 1 |
+|  |  | Posto - Presidente Dutra | Posto/PDA | MA | FG-3 | 1 |
+|  | DRF - Sobral | Posto - Tianguá | Posto/TGA | CE | FG-3 | 1 |
+|  |  | Posto - Camocim | Posto/CMC | CE | FG-3 | 1 |
+|  | DRF - Teresina | Posto - Campo Maior | Posto/CMR | PI | FG-3 | 1 |
+| 4ª | DRF - Mossoró | Posto - Pau dos Ferros | Posto/PFS | RN | FG-3 | 1 |
+| 5ª | DRF - Aracaju | Posto - Lagarto | Posto/LGO | SE | FG-3 | 1 |
+| 6ª | DRF - Divinópolis | Posto - Itaúna | Posto/IUN | MG | FG-3 | 1 |
+|  |  | Posto - Oliveira | Posto/OVA | MG | FG-3 | 1 |
+|  | DRF - Juiz de Fora | Posto - Cataguases | Posto/CGS | MG | FG-3 | 1 |
+|  |  | Posto - Leopoldina | Posto/LEO | MG | FG-3 | 1 |
+|  |  | Posto - Ponte Nova | Posto/PVN | MG | FG-3 | 1 |
+|  |  | Posto - Viçosa | Posto/VIC | MG | FG-3 | 1 |
+| 7ª | DRF - Vitória | Posto - São Mateus | Posto/SMS | ES | FG-3 | 1 |
+| 8ª | DRF - Araçatuba | Posto - Jales | Posto/JAL | SP | FG-3 | 1 |
+| 10ª | DRF - Caxias | Posto - Veranópolis | Posto/VER | RS | FG-3 | 1 |

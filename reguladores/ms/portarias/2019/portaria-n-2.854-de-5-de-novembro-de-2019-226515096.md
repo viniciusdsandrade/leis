@@ -47,4 +47,7 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIOS CREDENCIADOS - UNIDADE ODONTOLÓGICA MÓVEL
 
-<table><tr></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>UOM</p></td></tr><tr><td><p>Estado</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Novo</p></td><td><p>UOM Credenciado</p></td></tr><tr><td><p>MA</p></td><td><p>210407</p></td><td><p>Feira Nova do Maranhão</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+|  |  |  | UOM |  |
+| --- | --- | --- | --- | --- |
+| Estado | IBGE | Município | UOM Novo | UOM Credenciado |
+| MA | 210407 | Feira Nova do Maranhão | 1 | 1 |

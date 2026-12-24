@@ -41,4 +41,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS SUPORTE VENTILATÓRIO PULMONAR (CÓD. 28.06)</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>352044</p></td>      <td rowspan="1" colspan="1"><p>ILHA SOLTEIRA</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL REGIONAL DE ILHA SOLTEIRA</p></td>      <td rowspan="1" colspan="1"><p>2078511</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>141791</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>86.169,60</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | Nº LEITOS SUPORTE VENTILATÓRIO PULMONAR (CÓD. 28.06) | VALOR (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 352044 | ILHA SOLTEIRA | HOSPITAL REGIONAL DE ILHA SOLTEIRA | 2078511 | ESTADUAL | 141791 | 6 | 86.169,60 |

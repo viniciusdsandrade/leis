@@ -31,7 +31,10 @@ Considerando a solicitação do respectivo Estado, resolve:
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Terapia Intensiva Coronariana - UCO, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 15.205</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2237601</p></td><td><p>Hospital de Clínicas - Hospital de Clínicas de Porto Alegre - Porto Alegre/RS</p></td><td><p></p></td></tr><tr><td><p>26.09 - UCO</p></td><td><p></p></td><td><p>08</p></td></tr></table>
+| Proposta SAIPS: 15.205 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2237601 | Hospital de Clínicas - Hospital de Clínicas de Porto Alegre - Porto Alegre/RS |  |
+| 26.09 - UCO |  | 08 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, Título IX, terão suspensos os efeitos de seu cadastramento.
 
@@ -49,4 +52,7 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>PROPOSTA SAIPS</p></td><td><p>GESTÃO</p></td><td><p>LEITOS UCO - NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>Hospital de Clínicas de Porto Alegre</p></td><td><p>2237601</p></td><td><p>15.205</p></td><td><p>Municipal</p></td><td><p>8</p></td><td><p>2.102.400,00</p></td></tr><tr><td><p>TOTAL LEITOS UCO</p></td><td><p>8</p></td><td><p>2.102.400,00</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | PROPOSTA SAIPS | GESTÃO | LEITOS UCO - NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | PORTO ALEGRE | Hospital de Clínicas de Porto Alegre | 2237601 | 15.205 | Municipal | 8 | 2.102.400,00 |
+| TOTAL LEITOS UCO | 8 | 2.102.400,00 |  |  |  |  |  |

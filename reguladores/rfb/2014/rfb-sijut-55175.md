@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55175/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55175/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55175"
-sha256_texto: "8480dd05cb8284d59eb60a1a2dcdf2d07ec97161ee9d113316d1af7a1404acaf"
+sha256_texto: "2b3447a7ff8dcd1aebe39c09343ac9cdaaed606db7f1464e55aa1bae2e7ea989"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 6, de 13 de agosto de 2014
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no us
 
 **Art. 1º.** INCLUIR no Registro de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>110.77.720.432/2014-77</p>  		</td>  		<td>  			<p>JUCELIA  			SARAIVA CASTILHOS BACIM</p>  		</td>  		<td>  			<p>004.349.550-86</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 110.77.720.432/2014-77 | JUCELIA SARAIVA CASTILHOS BACIM | 004.349.550-86 |
 
 Art 2º. CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros,das seguintes pessoas.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10D.00.859</p>  		</td>  		<td>  			<p>JUCELIA  			SARAIVA CASTILHOS BACIM</p>  		</td>  		<td>  			<p>004.349.550-86</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10D.00.859 | JUCELIA SARAIVA CASTILHOS BACIM | 004.349.550-86 |
 
 **Art. 3º.** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

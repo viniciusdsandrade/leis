@@ -45,4 +45,10 @@ JOAO GABBARDO DOS REIS
 
 Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Código de incentivo</p></td><td><p>Proposta</p></td><td><p>Incentivo financeiro para Qualificação Anual</p></td></tr><tr><td><p>PB</p></td><td><p>Aroeiras</p></td><td><p>250130</p></td><td><p>7100248</p></td><td><p>USB</p></td><td><p>25000.118485/2015-11</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>69395</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>PB</p></td><td><p>Aroeiras</p></td><td><p>250130</p></td><td><p>7100221</p></td><td><p>USA</p></td><td><p>25000.118485/2015-11</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>69414</p></td><td><p>R$ 116.652,00</p></td></tr><tr><td><p>PB</p></td><td><p>Arara</p></td><td><p>250090</p></td><td><p>6950906</p></td><td><p>USB</p></td><td><p>25000.118485/2015-11</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>59953</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>PB</p></td><td><p>Caturité</p></td><td><p>250435</p></td><td><p>6938000</p></td><td><p>USB</p></td><td><p>25000.118485/2015-11</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>71635</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p></p></td><td><p>TOTAL</p></td><td><p>R$ 433.236,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | NUP-SEI | Gestão | Código de incentivo | Proposta | Incentivo financeiro para Qualificação Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | Aroeiras | 250130 | 7100248 | USB | 25000.118485/2015-11 | Municipal | 82.51 | 69395 | R$ 105.528,00 |
+| PB | Aroeiras | 250130 | 7100221 | USA | 25000.118485/2015-11 | Municipal | 82.51 | 69414 | R$ 116.652,00 |
+| PB | Arara | 250090 | 6950906 | USB | 25000.118485/2015-11 | Municipal | 82.51 | 59953 | R$ 105.528,00 |
+| PB | Caturité | 250435 | 6938000 | USB | 25000.118485/2015-11 | Municipal | 82.51 | 71635 | R$ 105.528,00 |
+|  | TOTAL | R$ 433.236,00 |  |  |  |  |  |  |  |

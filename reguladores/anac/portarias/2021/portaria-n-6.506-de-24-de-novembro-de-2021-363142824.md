@@ -21,7 +21,9 @@ O SUPERINTENDENTE DE INFRAESTRUTURA AEROPORTUÁRIA, no uso da competência que l
 
 **Art. 1º** Alterar o Anexo à Portaria nº 4.315/SIA, de 23 de fevereiro de 2021, publicada no Diário Oficial da União de 26 de fevereiro de 2021, Seção 1, páginas 152-153, que divulga a classificação dos aeródromos civis públicos para fins de aplicação do Regulamento Brasileiro da Aviação Civil - RBAC nº 107, para incluir o Aeródromo de Guanambi (SNGI), em Guanambi/BA (código CIAD BA0009), com as seguintes informações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ICAO</p></td>      <td rowspan="1" colspan="1"><p>CIAD</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Município Atendido</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Classe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SNGI</p></td>      <td rowspan="1" colspan="1"><p>BA0009</p></td>      <td rowspan="1" colspan="1"><p>GUANAMBI</p></td>      <td rowspan="1" colspan="1"><p>GUANAMBI</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Classe AP-1</p></td>     </tr>    </tbody>   </table>
+| ICAO | CIAD | Nome | Município Atendido | UF | Classe |
+| --- | --- | --- | --- | --- | --- |
+| SNGI | BA0009 | GUANAMBI | GUANAMBI | BA | Classe AP-1 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

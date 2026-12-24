@@ -49,4 +49,8 @@ LUIZ HENRIQUE MANDETTA
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p>RN</p></td><td><p>Mossoró</p></td><td><p>Centro Integrado de Atendimento ao Adolescente Acusado de Ato Infracional - CIAD Mossoró</p></td><td><p>Municipal</p></td><td><p>25</p></td><td><p>R$ 7.486,50</p></td><td><p></p><p>R$ 18.181,50</p><p></p></td></tr><tr><td></td><td></td><td><p>Centro Educacional de Mossoró - CEDUC Mossoró</p></td><td></td><td><p>18</p></td><td><p>R$ 7.486,50</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro Educacional Santa Delmira - CEDUC</p></td><td></td><td><p>10</p></td><td><p>R$ 3.208,50</p></td><td></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| RN | Mossoró | Centro Integrado de Atendimento ao Adolescente Acusado de Ato Infracional - CIAD Mossoró | Municipal | 25 | R$ 7.486,50 | R$ 18.181,50 |
+|  |  | Centro Educacional de Mossoró - CEDUC Mossoró |  | 18 | R$ 7.486,50 |  |
+|  |  | Centro Educacional Santa Delmira - CEDUC |  | 10 | R$ 3.208,50 |  |

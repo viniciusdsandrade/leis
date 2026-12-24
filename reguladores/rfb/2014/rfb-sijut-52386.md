@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52386/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52386/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52386"
-sha256_texto: "cbf0d6ea0eeddec8b740f225021e6fdd97c49a3922ada5ca3f44a7512db5e697"
+sha256_texto: "1645bd83a4f26c62076425b7ed97e35716e3b95bf43fb1b265715964dbc53554"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 8, de 8 de maio de 2014
@@ -27,7 +27,9 @@ RESOLVE:
 
 **Art. 1º** Conceder Registro de Ajudante Despachante Aduaneiro, em razão da solicitação da interessada:
 
-<table>   <tr>    <td>    <p>CPF</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>007.961.969-07</p>    </td>    <td>    <p>TEREZINHA PRATIS RODRIGUES</p>    </td>    <td>    <p>12719.720261/2014-46</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 007.961.969-07 | TEREZINHA PRATIS RODRIGUES | 12719.720261/2014-46 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

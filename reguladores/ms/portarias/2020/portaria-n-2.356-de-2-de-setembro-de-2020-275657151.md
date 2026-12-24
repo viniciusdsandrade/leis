@@ -39,7 +39,9 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Fica desabilitado leito da Unidade de Terapia Intensiva - UTI Adulto Tipo II - COVID-19, do estabelecimento a seguir descrito.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td><td rowspan="1" colspan="1"><p>CÓDIGO, TIPO E DESCRIÇÃO DA DESABILITAÇÃO</p></td><td rowspan="1" colspan="1"><p>Nº DE LEITOS DESABILITADOS</p></td><td rowspan="1" colspan="1"><p>TOTAL LEITOS REMANESCENTES CÓD 26.12</p></td><td rowspan="1" colspan="1"><p>VALOR A SER DEVOLVIDO</p></td></tr><tr><td rowspan="1" colspan="1"><p>MT</p></td><td rowspan="1" colspan="1"><p>510180</p></td><td rowspan="1" colspan="1"><p>Barra Garças</p></td><td rowspan="1" colspan="1"><p>Hospital e Pronto Socorro Municipal Milton Pessoa Morbeck</p></td><td rowspan="1" colspan="1"><p>2395886</p></td><td rowspan="1" colspan="1"><p>Municipal</p></td><td rowspan="1" colspan="1"><p>26.12 - UTI ADULTO II - COVID-19</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>R$ 144.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO, TIPO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS DESABILITADOS | TOTAL LEITOS REMANESCENTES CÓD 26.12 | VALOR A SER DEVOLVIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | 510180 | Barra Garças | Hospital e Pronto Socorro Municipal Milton Pessoa Morbeck | 2395886 | Municipal | 26.12 - UTI ADULTO II - COVID-19 | 1 | 9 | R$ 144.000,00 |
 
 **Art. 2º** Fica estabelecida a devolução de recurso financeiro do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo Coronavírus (COVID-19), disponibilizado ao Estado do Mato Grosso e município de Barra do Garças, em parcela única, no montante de R$ 144.000,00 (Cento e quarenta e quatro mil reais).
 

@@ -25,7 +25,10 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 42ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>ASVAC BOMBAS LTDA</p></td>      <td rowspan="1" colspan="1"><p>53.867.255/0001-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>HELICÓPTEROS DO BRASIL S/A</p></td>      <td rowspan="1" colspan="1"><p>20.367.629/0001-81</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ |
+| --- | --- | --- |
+| 1. | ASVAC BOMBAS LTDA | 53.867.255/0001-12 |
+| 2. | HELICÓPTEROS DO BRASIL S/A | 20.367.629/0001-81 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -27,6 +27,9 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 N°de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Geisa Silveira da Rocha</p></td>      <td rowspan="1" colspan="1"><p>8,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Gabriel de Oliveira Gomes</p></td>      <td rowspan="1" colspan="1"><p>7,43</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Geisa Silveira da Rocha | 8,70 |
+| 2º | Gabriel de Oliveira Gomes | 7,43 |
 
 ELIETE WARQUEN BAHIA COSTA

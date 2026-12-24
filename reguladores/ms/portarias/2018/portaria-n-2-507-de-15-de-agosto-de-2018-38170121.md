@@ -37,7 +37,16 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 **Art. 1º** Fica habilitado, no âmbito da Rede Cegonha, o Centro de Parto Normal, a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CE</p></td></tr><tr><td><p>MUNICÍPIO</p></td><td><p>Iguatu</p></td></tr><tr><td><p>CNES</p></td><td><p>2675560</p></td></tr><tr><td><p>CNPJ</p></td><td><p>41.339.201/0001-03</p></td></tr><tr><td><p>CENTRO DE PARTO NORMAL (CPN)</p></td><td><p>Centro de Parto Normal Peri hospitalar Dr. Edmilson Mendonça</p></td></tr><tr><td><p>HOSPITAL VINCULADO</p></td><td><p>Hospital Regional de Iguatu</p></td></tr><tr><td><p>TIPO DE CPN</p></td><td><p>Peri hospitalar (5 quartos PPP)</p></td></tr><tr><td><p>CÓDIGO SCNES</p></td><td><p>14.12</p></td></tr><tr><td><p>IMPACTO FINANCEIRO ANUAL</p></td><td><p>R$ 1.200.000,00 (hum milhão e duzentos mil reais)</p></td></tr></table>
+| UF | CE |
+| --- | --- |
+| MUNICÍPIO | Iguatu |
+| CNES | 2675560 |
+| CNPJ | 41.339.201/0001-03 |
+| CENTRO DE PARTO NORMAL (CPN) | Centro de Parto Normal Peri hospitalar Dr. Edmilson Mendonça |
+| HOSPITAL VINCULADO | Hospital Regional de Iguatu |
+| TIPO DE CPN | Peri hospitalar (5 quartos PPP) |
+| CÓDIGO SCNES | 14.12 |
+| IMPACTO FINANCEIRO ANUAL | R$ 1.200.000,00 (hum milhão e duzentos mil reais) |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 1.200.000,00 (um milhão e duzentos mil reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC), do Estado do Ceará e Município de Iguatu.
 

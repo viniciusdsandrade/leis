@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41602/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41602/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41602"
-sha256_texto: "ea096e2083a47c874b7d003ea2f313016271878ebcd994610581b785ba0026a3"
+sha256_texto: "feccb451a9b4ddce6a249b704586f5f0a2c652beed1ee2f6bcbe1d33136dcb4c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 14, de 29 de abril de 2013
@@ -25,7 +25,12 @@ O CHEFE DO SERVIÇO DE DESPACHO ADUANEIRO DA INSPETORIA DA RECEITA FEDERAL DO BR
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Nº processo</p>    </td>   </tr>   <tr>    <td>    <p>FLAVIA FERNANDA BOMER DOS ANJOS </p>    </td>    <td>    <p>074.708.509-96 </p>    </td>    <td>    <p>15165.721220/2013-98</p>    </td>   </tr>   <tr>    <td>    <p>GEORGIA THATIANA BOGUS </p>    </td>    <td>    <p>070.817.289-01 </p>    </td>    <td>    <p>15165.721219/2013-63</p>    </td>   </tr>   <tr>    <td>    <p>EDUARDO GRASSI GOGOLA </p>    </td>    <td>    <p>044.616.919-69 </p>    </td>    <td>    <p>15165.721218/2013-19</p>    </td>   </tr>   <tr>    <td>    <p>MARCELO LINS DE ANDRADE </p>    </td>    <td>    <p>062.720.129-69 </p>    </td>    <td>    <p>15165.721216/2013-20 </p>    </td>   </tr>  </table>
+| Nome | CPF | Nº processo |
+| --- | --- | --- |
+| FLAVIA FERNANDA BOMER DOS ANJOS | 074.708.509-96 | 15165.721220/2013-98 |
+| GEORGIA THATIANA BOGUS | 070.817.289-01 | 15165.721219/2013-63 |
+| EDUARDO GRASSI GOGOLA | 044.616.919-69 | 15165.721218/2013-19 |
+| MARCELO LINS DE ANDRADE | 062.720.129-69 | 15165.721216/2013-20 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

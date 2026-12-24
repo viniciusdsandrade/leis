@@ -27,7 +27,11 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td rowspan="2"> <p>41</p> </td> <td rowspan="2"> <p>GT77 - FIFA Feminino</p> </td> <td> <p>Discussão e análise de tratamento técnico coordenado entre os entes federados quanto a solicitações diversas de</p> </td> </tr><tr><td> <p>natureza tributária e fiscal, incluindo, eventuais benefícios fiscais, regimes especiais, ajustes operacionais e outras providências.</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>NOME</td><td>OBJETIVO</td></tr>
+<tr><td rowspan="2">41</td><td rowspan="2">GT77 - FIFA Feminino</td><td>Discussão e análise de tratamento técnico coordenado entre os entes federados quanto a solicitações diversas de</td></tr>
+<tr><td>natureza tributária e fiscal, incluindo, eventuais benefícios fiscais, regimes especiais, ajustes operacionais e outras providências.</td></tr>
+</table>
 
 ”.
 

@@ -57,8 +57,29 @@ GILBERTO OCCHI
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERADO/CNPJ</p></td><td><p>AÇÕES E SERVIÇOS</p></td><td><p>GESTÃO</p></td><td><p>VALOR MENSAL (R$)</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SMS/Salvador</p></td><td><p>VIGILÂNCIA SENTINELA DA INFLUENZA</p></td><td><p>Municipal</p></td><td><p>20.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>SMS/Contagem</p></td><td><p>VIGILÂNCIA SENTINELA DA INFLUENZA</p></td><td><p>Municipal</p></td><td><p>3.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>SMS/Teresina</p></td><td><p>VIGILÂNCIA SENTINELA DA INFLUENZA</p></td><td><p>Municipal</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>SMS/Curitiba</p></td><td><p>RCBP</p></td><td><p>Municipal</p></td><td><p>6.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350600</p></td><td><p>SMS/Bauru</p></td><td><p>VIGILÂNCIA SENTINELA DA INFLUENZA</p></td><td><p>Municipal</p></td><td><p>3.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>60.453.032/0001-74</p></td><td><p>VEH - HOSPITAL DE ENSINO DA UNIVERSIDADE FEDERAL DE SÃO PAULO - UNIFESP</p></td><td><p>Federal</p></td><td><p>5.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>SES/SP</p></td><td><p>VEH - HOSPITAL DAS CLÍNICAS DA FACULDADE DE MEDICINA DE BOTUCATU</p></td><td><p>Estadual</p></td><td><p>5.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352530</p></td><td><p>SMS/Jaú</p></td><td><p>RCBP</p></td><td><p>Municipal</p></td><td><p>4.500,00</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>SMS/São Paulo</p></td><td><p>RCBP</p></td><td><p>Municipal</p></td><td><p>15.000,00</p></td></tr><tr><td><p>Total mensal:</p></td><td><p>71.500,00</p></td></tr></table>
+| UF | IBGE | ENTE FEDERADO/CNPJ | AÇÕES E SERVIÇOS | GESTÃO | VALOR MENSAL (R$) |
+| --- | --- | --- | --- | --- | --- |
+| BA | 292740 | SMS/Salvador | VIGILÂNCIA SENTINELA DA INFLUENZA | Municipal | 20.000,00 |
+| MG | 311860 | SMS/Contagem | VIGILÂNCIA SENTINELA DA INFLUENZA | Municipal | 3.000,00 |
+| PI | 221100 | SMS/Teresina | VIGILÂNCIA SENTINELA DA INFLUENZA | Municipal | 10.000,00 |
+| PR | 410690 | SMS/Curitiba | RCBP | Municipal | 6.000,00 |
+| SP | 350600 | SMS/Bauru | VIGILÂNCIA SENTINELA DA INFLUENZA | Municipal | 3.000,00 |
+| SP | 60.453.032/0001-74 | VEH - HOSPITAL DE ENSINO DA UNIVERSIDADE FEDERAL DE SÃO PAULO - UNIFESP | Federal | 5.000,00 |  |
+| SP | 350000 | SES/SP | VEH - HOSPITAL DAS CLÍNICAS DA FACULDADE DE MEDICINA DE BOTUCATU | Estadual | 5.000,00 |
+| SP | 352530 | SMS/Jaú | RCBP | Municipal | 4.500,00 |
+| SP | 355030 | SMS/São Paulo | RCBP | Municipal | 15.000,00 |
+| Total mensal: | 71.500,00 |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERADO</p></td><td><p>GESTÃO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>BA</p></td><td><p>292740</p></td><td><p>SMS/Salvador</p></td><td><p>Municipal</p></td><td><p>41.000,00</p></td><td><p>492.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>SMS/Contagem</p></td><td><p>Municipal</p></td><td><p>8.000,00</p></td><td><p>96.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>SMS/Teresina</p></td><td><p>Municipal</p></td><td><p>27.000,00</p></td><td><p>324.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>SMS/Curitiba</p></td><td><p>Municipal</p></td><td><p>62.000,00</p></td><td><p>744.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350600</p></td><td><p>SMS/Bauru</p></td><td><p>Municipal</p></td><td><p>3.000,00</p></td><td><p>36.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>SES/SP</p></td><td><p>Estadual</p></td><td><p>1.100.000,00</p></td><td><p>13.200.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352530</p></td><td><p>SMS/Jaú</p></td><td><p>Municipal</p></td><td><p>4.500,00</p></td><td><p>54.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>SMS/São Paulo</p></td><td><p>Estadual</p></td><td><p>146.000,00</p></td><td><p>1.752.000,00</p></td></tr><tr><td><p>TOTAL:</p></td><td><p>1.391.500,00</p></td><td><p>16.698.000,00</p></td></tr></table>
+| UF | IBGE | ENTE FEDERADO | GESTÃO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- |
+| BA | 292740 | SMS/Salvador | Municipal | 41.000,00 | 492.000,00 |
+| MG | 311860 | SMS/Contagem | Municipal | 8.000,00 | 96.000,00 |
+| PI | 221100 | SMS/Teresina | Municipal | 27.000,00 | 324.000,00 |
+| PR | 410690 | SMS/Curitiba | Municipal | 62.000,00 | 744.000,00 |
+| SP | 350600 | SMS/Bauru | Municipal | 3.000,00 | 36.000,00 |
+| SP | 350000 | SES/SP | Estadual | 1.100.000,00 | 13.200.000,00 |
+| SP | 352530 | SMS/Jaú | Municipal | 4.500,00 | 54.000,00 |
+| SP | 355030 | SMS/São Paulo | Estadual | 146.000,00 | 1.752.000,00 |
+| TOTAL: | 1.391.500,00 | 16.698.000,00 |  |  |  |

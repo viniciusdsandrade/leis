@@ -33,11 +33,16 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 a) Relação de candidatos: Ampla Concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RODOLFO LUÍS LEITE BATISTA</p></td>      <td rowspan="1" colspan="1"><p>8,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANA LUCIA WERNECK VEIGA</p></td>      <td rowspan="1" colspan="1"><p>7,32</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | RODOLFO LUÍS LEITE BATISTA | 8,13 |
+| 2º | ANA LUCIA WERNECK VEIGA | 7,32 |
 
 b) Relação de candidatos: Autodeclarados pretos ou pardos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RODOLFO LUÍS LEITE BATISTA</p></td>      <td rowspan="1" colspan="1"><p>8,13</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | RODOLFO LUÍS LEITE BATISTA | 8,13 |
 
 2 - FACULDADE DE ENGENHARIA
 
@@ -47,7 +52,11 @@ b) Relação de candidatos: Autodeclarados pretos ou pardos
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>DOUGLAS MARTINS ROCHA</p></td>      <td rowspan="1" colspan="1"><p>7,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JONATHAS HANIEL CASTRO SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>CARLOS VINICIUS XAVIER BESSA</p></td>      <td rowspan="1" colspan="1"><p>6,55</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | DOUGLAS MARTINS ROCHA | 7,42 |
+| 2º | JONATHAS HANIEL CASTRO SILVA | 6,65 |
+| 3º | CARLOS VINICIUS XAVIER BESSA | 6,55 |
 
 3 - FACULDADE DE LETRAS
 
@@ -59,11 +68,18 @@ Classe A, Professor Assistente A, Nível 1 - Regime de Trabalho: 40 horas semana
 
 a) Relação de candidatos: Ampla Concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CARLOS ANTONIO JACINTO</p></td>      <td rowspan="1" colspan="1"><p>6,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>AUGUSTO CARLOS DE AZERÊDO</p></td>      <td rowspan="1" colspan="1"><p>6,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ANDRESSA MARIA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,43</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | CARLOS ANTONIO JACINTO | 6,72 |
+| 2º | AUGUSTO CARLOS DE AZERÊDO | 6,59 |
+| 3º | ANDRESSA MARIA DA SILVA | 6,43 |
 
 b) Relação de candidatos: Autodeclarados pretos ou pardos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CARLOS ANTONIO JACINTO</p></td>      <td rowspan="1" colspan="1"><p>6,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANDRESSA MARIA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,43</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | CARLOS ANTONIO JACINTO | 6,72 |
+| 2º | ANDRESSA MARIA DA SILVA | 6,43 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73344/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73344/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73344"
-sha256_texto: "554663600719c4e2483ac3f7ee10a2b4926232901451e5fcaf20c41b43cdcec0"
+sha256_texto: "6b5beed53a18ded705b0f4f282b0446bc88d62a0d66421c3acb50a08d3d0bf3d"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Cofis nº 32, de 28 de abril de 2016
@@ -27,7 +27,15 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO, no uso da atribuição que lhe confere o 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>1)  			País de Origem</p>  		</td>  		<td colspan="2">  			<p>Romênia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2)  			Marca Comercial</p>  		</td>  		<td>  			<p>3)  			Preço de Venda a Varejo</p>  		</td>  		<td>  			<p>4)  			Quantidade autorizada de vintenas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2.1)  			Dunhill Of London Fine Cut   			</p>  		</td>  		<td>  			<p>3.1)  			R$ 9,00 / vintena</p>  		</td>  		<td>  			<p>4.1)  			720.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5)  			Cigarro</p>  		</td>  		<td colspan="2">  			<p>Fine  			Cut 94mm</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6)  			Embalagem</p>  		</td>  		<td colspan="2">  			<p>Box</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7)  			Valor Taxa Art. 13 Lei n<del>º</del>  			12.995/2014 – Cor dos Selos de Controle</p>  		</td>  		<td colspan="2">  			<p>R$  			0,01 / vintena – Selo Vermelho</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8)  			Unidade da RFB para recebimento dos selos de controle</p>  		</td>  		<td colspan="2">  			<p>Delegacia  			da Receita Federal do Brasil em Uberlândia/MG</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>1) País de Origem</td><td colspan="2">Romênia</td></tr>
+<tr><td>2) Marca Comercial</td><td>3) Preço de Venda a Varejo</td><td>4) Quantidade autorizada de vintenas</td></tr>
+<tr><td>2.1) Dunhill Of London Fine Cut</td><td>3.1) R$ 9,00 / vintena</td><td>4.1) 720.000</td></tr>
+<tr><td>5) Cigarro</td><td colspan="2">Fine Cut 94mm</td></tr>
+<tr><td>6) Embalagem</td><td colspan="2">Box</td></tr>
+<tr><td>7) Valor Taxa Art. 13 Lei n<del>º</del> 12.995/2014 – Cor dos Selos de Controle</td><td colspan="2">R$ 0,01 / vintena – Selo Vermelho</td></tr>
+<tr><td>8) Unidade da RFB para recebimento dos selos de controle</td><td colspan="2">Delegacia da Receita Federal do Brasil em Uberlândia/MG</td></tr>
+</table>
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

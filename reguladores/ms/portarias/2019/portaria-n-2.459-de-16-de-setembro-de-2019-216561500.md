@@ -23,7 +23,11 @@ O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA SAÚDE, no uso da competência de Mini
 
 **Art. 1º** Fica sem efeito a exclusão das seguintes proposta, constantes do Anexo da Portaria nº 328/GM/MS, de 28 de fevereiro de 2018, publicada no Diário Oficial da União nº 72, de 15 de abril de 2019, seção 1, página 86.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>PROPONENTE</p></td><td><p>N. PROPOSTA</p></td><td><p>VALOR</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PB</p></td><td><p>CAAPORÃ</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>10975044000117002</p></td><td><p>190.000,00</p></td><td><p>10302201585350001</p></td></tr><tr><td><p>SC</p></td><td><p>CRICIUMA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>08435209000117001</p></td><td><p>170.000,00</p></td><td><p>10302201585350042</p></td></tr><tr><td><p>SC</p></td><td><p>CRICIUMA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>08435209000117009</p></td><td><p>170.000,00</p></td><td><p>10302201585350042</p></td></tr></table>
+| UF | MUNICÍPIO | PROPONENTE | N. PROPOSTA | VALOR | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- |
+| PB | CAAPORÃ | FUNDO MUNICIPAL DE SAÚDE | 10975044000117002 | 190.000,00 | 10302201585350001 |
+| SC | CRICIUMA | FUNDO MUNICIPAL DE SAÚDE | 08435209000117001 | 170.000,00 | 10302201585350042 |
+| SC | CRICIUMA | FUNDO MUNICIPAL DE SAÚDE | 08435209000117009 | 170.000,00 | 10302201585350042 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

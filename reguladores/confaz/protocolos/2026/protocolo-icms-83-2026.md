@@ -47,4 +47,10 @@ Mato Grosso do Sul – Flávio César Mendes de Oliveira, São Paulo - Samuel Yo
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td colspan="5"> <p>DEPOSITANTE</p> </td> <td colspan="4"> <p>DEPOSITÁRIO</p> </td> </tr><tr><td> <p>Nome do Produtor</p> </td> <td> <p>Nome da Propriedade</p> </td> <td> <p>CNPJ/CPF</p> </td> <td> <p>Insc. Estadual</p> </td> <td> <p>UF</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ/CPF</p> </td> <td> <p>Insc. Estadual</p> </td> <td> <p>UF</p> </td> </tr><tr><td> <p>Albenah Garcia Filho</p> </td> <td> <p>Fazenda Brasinha</p> </td> <td> <p>xxx.xxx.811-91</p> </td> <td> <p>28.727.761-5</p> </td> <td> <p>MS</p> </td> <td> <p>Silo Santa Helena Ltda</p> </td> <td> <p>61.525.196/0001-22</p> </td> <td> <p>696023712116</p> </td> <td> <p>SP</p> </td> </tr><tr><td> <p>Albenah Garcia Filho</p> </td> <td> <p>Fazenda Arca de Noe II</p> </td> <td> <p>xxx.xxx.811-91</p> </td> <td> <p>28.727.252-4</p> </td> <td> <p>MS</p> </td> <td> <p>Silo Santa Helena Ltda</p> </td> <td> <p>61.525.196/0001-22</p> </td> <td> <p>696023712116</p> </td> <td> <p>SP</p> </td> </tr><tr><td> <p>Albenah Garcia Filho</p> </td> <td> <p>Fazenda Mateira</p> </td> <td> <p>xxx.xxx.811-91</p> </td> <td> <p>28.503.058-2</p> </td> <td> <p>MS</p> </td> <td> <p>Silo Santa Helena Ltda</p> </td> <td> <p>61.525.196/0001-22</p> </td> <td> <p>696023712116</p> </td> <td> <p>SP</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5">DEPOSITANTE</td><td colspan="4">DEPOSITÁRIO</td></tr>
+<tr><td>Nome do Produtor</td><td>Nome da Propriedade</td><td>CNPJ/CPF</td><td>Insc. Estadual</td><td>UF</td><td>Razão Social</td><td>CNPJ/CPF</td><td>Insc. Estadual</td><td>UF</td></tr>
+<tr><td>Albenah Garcia Filho</td><td>Fazenda Brasinha</td><td>xxx.xxx.811-91</td><td>28.727.761-5</td><td>MS</td><td>Silo Santa Helena Ltda</td><td>61.525.196/0001-22</td><td>696023712116</td><td>SP</td></tr>
+<tr><td>Albenah Garcia Filho</td><td>Fazenda Arca de Noe II</td><td>xxx.xxx.811-91</td><td>28.727.252-4</td><td>MS</td><td>Silo Santa Helena Ltda</td><td>61.525.196/0001-22</td><td>696023712116</td><td>SP</td></tr>
+<tr><td>Albenah Garcia Filho</td><td>Fazenda Mateira</td><td>xxx.xxx.811-91</td><td>28.503.058-2</td><td>MS</td><td>Silo Santa Helena Ltda</td><td>61.525.196/0001-22</td><td>696023712116</td><td>SP</td></tr>
+</table>

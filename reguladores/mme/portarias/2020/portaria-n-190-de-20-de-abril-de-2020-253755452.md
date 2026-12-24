@@ -37,6 +37,8 @@ BENTO ALBUQUERQUE
 
 USINA HIDRELÉTRICA PARANOÁ
 
-<table><tr></tr><tr><td><p>Usina Hidrelétrica</p></td><td><p>Potência Instalada (kW)</p></td><td><p>Nº de Unidades Geradoras</p></td><td><p>Rio</p></td><td><p>Localização (Municípios/UF)</p></td></tr><tr><td><p>Paranoá (*)</p></td><td><p>30.000</p></td><td><p>3</p></td><td><p>Paranoá</p></td><td><p>Brasília/DF</p></td></tr></table>
+| Usina Hidrelétrica | Potência Instalada (kW) | Nº de Unidades Geradoras | Rio | Localização (Municípios/UF) |
+| --- | --- | --- | --- | --- |
+| Paranoá (\*) | 30.000 | 3 | Paranoá | Brasília/DF |
 
 (\*) Usina não Despachada Centralizadamente.

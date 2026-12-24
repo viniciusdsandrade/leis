@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54894/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54894/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54894"
-sha256_texto: "43c04f205e6a85be1706828549cc881c7a4d7d5779ec07efe05bb901d40a2d2b"
+sha256_texto: "7dcbf910787d48c9a44b3b19de38ad092e2f84a2194b71367fb7cd43adf54518"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/REC nº 8, de 5 de agosto de 2014
@@ -25,7 +25,10 @@ A Inspetora-chefe da Receita Federal do Brasil no Recife, no uso da competência
 
 INCLUIR no Registro de Ajudantes de Despachantes Aduaneiros a pessoas físicas:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>INSCRIÇÃO  			Nº</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4A.0.601</p>  		</td>  		<td>  			<p>Luiz  			Carlos da Silva</p>  		</td>  		<td>  			<p>012.653.954-54</p>  		</td>  		<td>  			<p>10480.725108/2014-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4A.0.602</p>  		</td>  		<td>  			<p>Francielli  			de Abreu Albuquerque</p>  		</td>  		<td>  			<p>090.310.534-90</p>  		</td>  		<td>  			<p>10480.725760/2014-35</p>  		</td>  	</tr>  </table>
+| INSCRIÇÃO Nº | NOME | CPF | PROCESSO Nº |
+| --- | --- | --- | --- |
+| 4A.0.601 | Luiz Carlos da Silva | 012.653.954-54 | 10480.725108/2014-11 |
+| 4A.0.602 | Francielli de Abreu Albuquerque | 090.310.534-90 | 10480.725760/2014-35 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

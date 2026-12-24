@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57457/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57457/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57457"
-sha256_texto: "347db555f8e79bb8af529f99dce6557a2d4e30cfbb6822016cb6ac3116d0223e"
+sha256_texto: "a73af4a462d56f70654e75a965296bb0bd66ad0dbeecfceabd10e5e77856e50b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 128, de 17 de outubro de 2014
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FÁBRICA  			DE CALHAS TARUMÃ</p>  		</td>  		<td>  			<p>78.398.005/0001-01</p>  		</td>  		<td>  			<p>10980.008742/2005-63</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MANSFIELD  			FINANCE LTD.</p>  		</td>  		<td>  			<p>05.835.241/0001-74</p>  		</td>  		<td>  			<p>10980.008086/2004-18</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| FÁBRICA DE CALHAS TARUMÃ | 78.398.005/0001-01 | 10980.008742/2005-63 |
+| MANSFIELD FINANCE LTD. | 05.835.241/0001-74 | 10980.008086/2004-18 |
 
 ARTHUR CEZAR ROCHA CAZELLA

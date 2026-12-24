@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53630/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53630/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53630"
-sha256_texto: "c1a03b4a113ab25d4a65b596c49efdbe8d232eed23857e020bf826e9fb730b1f"
+sha256_texto: "0e07d3adae81444ff16e73e8b67893b0a851f3356a7ebd809340de439698c038"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 105, de 26 de junho de 2014
@@ -35,4 +35,9 @@ INGRID FRANKLIN ARAUJO
 
 ## ANEXO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tbody>  		<tr>  			<td colspan="5">  				<p>Processo  				nº 10010.014491/0514-21</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>CNPJ  				Nº</p>  			</td>  			<td>  				<p>AUTORIZAÇÃO  				(ANP) Nº</p>  			</td>  			<td>  				<p>ÁREA  				DE CONCESSÃO (ANP)</p>  			</td>  			<td>  				<p>PROCESSO  				(ANP) Nº</p>  			</td>  			<td>  				<p>TERMO  				FINAL</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td rowspan="2">  				<p>14.789.367/0001-40</p>  			</td>  			<td rowspan="2">  				<p>283/12</p>  			</td>  			<td>  				<p>Bacias  				da Foz do Amazonas, Barreirinhas, Ceará, Potiguar,  				Paraíba-Pernambuco, Sergipe-Alagoas, Reconcavo, Carnarnu-</p>  			</td>  			<td rowspan="2">  				<p>48610.006326/2012-31</p>  			</td>  			<td rowspan="2">  				<p>05  				/ 06 / 2016</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Almada,  				Jequitinhonha, Cumuruxatiba, Mucuri, Pelotas. Espírito  				Santo, Campos e Santos, conforme coordenadas geográficas  				da ANP citada.</p>  			</td>  		</tr>  	</tbody>  </table>
+<table>
+<tr><td colspan="5">Processo nº 10010.014491/0514-21</td></tr>
+<tr><td>CNPJ Nº</td><td>AUTORIZAÇÃO (ANP) Nº</td><td>ÁREA DE CONCESSÃO (ANP)</td><td>PROCESSO (ANP) Nº</td><td>TERMO FINAL</td></tr>
+<tr><td rowspan="2">14.789.367/0001-40</td><td rowspan="2">283/12</td><td>Bacias da Foz do Amazonas, Barreirinhas, Ceará, Potiguar, Paraíba-Pernambuco, Sergipe-Alagoas, Reconcavo, Carnarnu-</td><td rowspan="2">48610.006326/2012-31</td><td rowspan="2">05 / 06 / 2016</td></tr>
+<tr><td>Almada, Jequitinhonha, Cumuruxatiba, Mucuri, Pelotas. Espírito Santo, Campos e Santos, conforme coordenadas geográficas da ANP citada.</td></tr>
+</table>

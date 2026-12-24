@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46375/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46375/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46375"
-sha256_texto: "a48f399410184c65a71bd54efa256542da29f3224078031cb62ec5925c9d31b5"
+sha256_texto: "46a08e78355035de93b642edc3e75db7bb269a69e58e4763ff693b6a596d2bc4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 13, de 16 de setembro de 2013
@@ -27,7 +27,12 @@ O Delegado da Receita Federal do Brasil em Natal-RN, no uso da atribuição que 
 
 ANTONIO ERIBERTO DO REGO ME - CNPJ: 05.954.659/0001-81
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>Serena (Recipiente não    retornável) </p>    </td>    <td>    <p>De 181 a 375 ml </p>    </td>    <td>    <p>22.08.40.03 </p>    </td>    <td>    <p>J </p>    </td>   </tr>   <tr>    <td>    <p>Gabi Crav&amp;Canela    (Recipiente não retornável) </p>    </td>    <td>    <p>De 181 a 375 ml </p>    </td>    <td>    <p>22.08.90.10 </p>    </td>    <td>    <p>J </p>    </td>   </tr>   <tr>    <td>    <p>Coração de Alambique    (Recipiente não retornável) </p>    </td>    <td>    <p>De 181 a 375 ml </p>    </td>    <td>    <p>22.08.40.03 </p>    </td>    <td>    <p>k </p>    </td>   </tr>   <tr>    <td>    <p>Coração de Alambique    (Recipiente não retornável) </p>    </td>    <td>    <p>De 376 a 670 ml </p>    </td>    <td>    <p>22.08.40.03    </p>    </td>    <td>    <p>N </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- |
+| Serena (Recipiente não retornável) | De 181 a 375 ml | 22.08.40.03 | J |
+| Gabi Crav&amp;Canela (Recipiente não retornável) | De 181 a 375 ml | 22.08.90.10 | J |
+| Coração de Alambique (Recipiente não retornável) | De 181 a 375 ml | 22.08.40.03 | k |
+| Coração de Alambique (Recipiente não retornável) | De 376 a 670 ml | 22.08.40.03 | N |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

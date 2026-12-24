@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO DIARIA COVID-19 (MES)</p></td><td><p>PARCELA ÚNICA</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>TERESINA</p></td><td><p>HOSPITAL GETULIO VARGAS</p></td><td><p>2726971</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>20</p></td><td><p>20</p></td><td><p>R$ 973.333,33</p><p></p></td><td><p>R$ 2.920.000,00</p><p></p><p></p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO DIARIA COVID-19 (MES) | PARCELA ÚNICA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | 221100 | TERESINA | HOSPITAL GETULIO VARGAS | 2726971 | MUNICIPAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 20 | 20 | R$ 973.333,33 | R$ 2.920.000,00 |

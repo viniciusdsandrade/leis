@@ -25,13 +25,19 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "XXXVI - Resolução CAMEX nº 87, de 19 de novembro de 2018, publicada no D.O.U. de 20 de novembro de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3002.20.29</p></td><td><p>Outras</p></td><td><p>0%</p></td><td><p>10.000.000 doses</p></td><td><p>01/12/2018 a 30/11/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Vacina contra o Vírus do Papiloma Humano tetravalente recombinante (Contra Tipos 6, 11, 16, 18)</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3002.20.29 | Outras | 0% | 10.000.000 doses | 01/12/2018 a 30/11/2019 |
+|  | Ex 001 - Vacina contra o Vírus do Papiloma Humano tetravalente recombinante (Contra Tipos 6, 11, 16, 18) |  |  |  |
 
 .........................................................................." (NR)
 
 "XC - Resolução CAMEX nº 87, de 19 de novembro de 2018, publicada no D.O.U. de 20 de novembro de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3002.20.27</p></td><td><p>Outras tríplices</p></td><td><p>0%</p></td><td><p>5.000.000 doses</p></td><td><p>01/12/2018 a 30/11/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Contra a difteria, tétano e pertussis, acelular</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3002.20.27 | Outras tríplices | 0% | 5.000.000 doses | 01/12/2018 a 30/11/2019 |
+|  | Ex 001 - Contra a difteria, tétano e pertussis, acelular |  |  |  |
 
 .........................................................................." (NR)
 

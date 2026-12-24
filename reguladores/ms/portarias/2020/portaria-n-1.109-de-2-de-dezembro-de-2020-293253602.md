@@ -31,7 +31,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir informado, como Serviço de Referência para Diagnóstico e Tratamento de Lesões Precursoras do Câncer do Colo de Útero (SRC), porte populacional (acima de 500.000 habilitantes):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HOSPITAL FEMINA/ PORTO ALEGRE / RS</p></td>      <td rowspan="1" colspan="1"><p>2265052</p></td>      <td rowspan="1" colspan="1"><p>92.787.118/0002-00</p></td>      <td rowspan="1" colspan="1"><p>Serviço de Referência para Diagnóstico e Tratamento de Lesões Precursoras do Câncer do Colo de Útero</p></td>      <td rowspan="1" colspan="1"><p>17.19</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| HOSPITAL FEMINA/ PORTO ALEGRE / RS | 2265052 | 92.787.118/0002-00 | Serviço de Referência para Diagnóstico e Tratamento de Lesões Precursoras do Câncer do Colo de Útero | 17.19 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais nos sistemas de informações do SUS para a competência seguinte à da sua publicação.
 

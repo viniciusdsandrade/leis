@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4337/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4337/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4337"
-sha256_texto: "e86a0a1cb15e6eded40b70ef8b517e07c43b72b630e9449cd6a4f18bd01b9ab4"
+sha256_texto: "5f5555ada3cc5582cae1cb5a4a2a450be2d84c2d93c546d609ac27ea3f1bc221"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 30, de 14 de junho de 2004
@@ -31,4 +31,56 @@ ANEXO ÚNICO
 
 Nome do veículo: IVECO CityClass 60.12 MO1 Capacidade de transporte: 20 (vinte) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.800cm³ Marca: Iveco Modelo: CityClass Versão: 60.12 MO1 Fabricante: Iveco Fiat Brasil Ltda - Brasil Ano/modelo: 2004 Nome do veículo: IVECO CityClass 60.12 IF Capacidade de transporte: 20 (vinte), 26 (vinte e seis), 30 (trinta) e 37 (trinta e sete) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.800cm³ Marca: Iveco Modelo: CityClass Versão: 60.12 IF Fabricante: Iveco Fiat Brasil Ltda - Brasil Ano/modelo: 2004 Nome do veículo: IVECO CityClass 60.13 IF Capacidade de transporte: 20 (vinte) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.800cm³ Marca: Iveco Modelo: CityClass Versão: 60.13 IF Fabricante: Iveco Fiat Brasil Ltda - Brasil Ano/modelo: 2004
 
-<table>   <tbody><tr>     <td>    <p>Nome do veículo: IVECO CityClass 60.12    MO1</p>    <p>Capacidade de transporte: 20 (vinte)    pessoas sentadas, incluindo o motorista</p>    <p>Tipo de Ignição: por compressão a diesel</p>    <p>Cilindradas: 2.800cm³</p>    <p>Marca: Iveco</p>     <p>Modelo: CityClass</p>    <p>Versão: 60.12 MO1</p>    <p>Fabricante: Iveco Fiat Brasil Ltda -    Brasil</p>    <p>Ano/modelo: 2004</p>    </td>    </tr>   <tr>     <td>    <p>Nome do veículo: IVECO CityClass 60.12    IF</p>    <p>Capacidade de transporte: 20 (vinte), 26    (vinte e seis), 30 (trinta) e 37 (trinta e sete) pessoas sentadas, incluindo    o motorista</p>    <p>Tipo de Ignição: por compressão a diesel</p>    <p>Cilindradas: 2.800cm³</p>    <p>Marca: Iveco</p>     <p>Modelo: CityClass</p>    <p>Versão: 60.12 IF</p>    <p>Fabricante: Iveco Fiat Brasil Ltda -    Brasil</p>    <p>Ano/modelo: 2004</p>    </td>    </tr>   <tr>     <td>    <p>Nome do veículo: IVECO CityClass 60.13    IF</p>    <p>Capacidade de transporte: 20 (vinte)    pessoas sentadas, incluindo o motorista</p>    <p>Tipo de Ignição: por compressão a diesel</p>    <p>Cilindradas: 2.800cm³</p>    <p>Marca: Iveco</p>     <p>Modelo: CityClass</p>    <p>Versão: 60.13 IF</p>    <p>Fabricante: Iveco Fiat Brasil Ltda -    Brasil</p>    <p>Ano/modelo: 2004</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: IVECO CityClass 60.12 MO1
+
+Capacidade de transporte: 20 (vinte) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800cm³
+
+Marca: Iveco
+
+Modelo: CityClass
+
+Versão: 60.12 MO1
+
+Fabricante: Iveco Fiat Brasil Ltda - Brasil
+
+Ano/modelo: 2004
+
+Nome do veículo: IVECO CityClass 60.12 IF
+
+Capacidade de transporte: 20 (vinte), 26 (vinte e seis), 30 (trinta) e 37 (trinta e sete) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800cm³
+
+Marca: Iveco
+
+Modelo: CityClass
+
+Versão: 60.12 IF
+
+Fabricante: Iveco Fiat Brasil Ltda - Brasil
+
+Ano/modelo: 2004
+
+Nome do veículo: IVECO CityClass 60.13 IF
+
+Capacidade de transporte: 20 (vinte) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.800cm³
+
+Marca: Iveco
+
+Modelo: CityClass
+
+Versão: 60.13 IF
+
+Fabricante: Iveco Fiat Brasil Ltda - Brasil
+
+Ano/modelo: 2004

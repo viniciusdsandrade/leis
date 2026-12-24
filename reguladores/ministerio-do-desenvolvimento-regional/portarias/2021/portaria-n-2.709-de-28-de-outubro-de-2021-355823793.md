@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Moreira Sales</p></td>      <td rowspan="1" colspan="1"><p>Granizo - 1.3.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>176</p></td>      <td rowspan="1" colspan="1"><p>27/10/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.013392/2021-57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Nova Londrina</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>558</p></td>      <td rowspan="1" colspan="1"><p>21/10/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.013376/2021-64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Ramilândia</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>3570</p></td>      <td rowspan="1" colspan="1"><p>28/10/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.013394/2021-46</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Moreira Sales | Granizo - 1.3.2.1.3 | 176 | 27/10/2021 | 59051.013392/2021-57 |
+| PR | Nova Londrina | Vendaval - 1.3.2.1.5 | 558 | 21/10/2021 | 59051.013376/2021-64 |
+| PR | Ramilândia | Vendaval - 1.3.2.1.5 | 3570 | 28/10/2021 | 59051.013394/2021-46 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

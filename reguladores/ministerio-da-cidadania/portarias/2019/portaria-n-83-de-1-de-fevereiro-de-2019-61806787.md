@@ -27,4 +27,5 @@ JOSÉ PAULO SOARES MARTINS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ANA RAMOS RODRIGUES</p></td><td><p>98899023034</p></td><td><p>Patrimônio Cultural</p></td><td><p>Preservação de Patrimônio imaterial - Ações de capacitação - Doações de Acervos - Preservaçãode Patrimônio Material - Preservação de Patrimônio Museológico - Preservação de Acervos - Preservação de Acervos Museológicos - Treinamento de pessoal para manutenção de acervos - Aquisição de equipamentos para manutenção de acervos.</p></td><td><p>Nível II</p></td></tr></table>
+| ANA RAMOS RODRIGUES | 98899023034 | Patrimônio Cultural | Preservação de Patrimônio imaterial - Ações de capacitação - Doações de Acervos - Preservaçãode Patrimônio Material - Preservação de Patrimônio Museológico - Preservação de Acervos - Preservação de Acervos Museológicos - Treinamento de pessoal para manutenção de acervos - Aquisição de equipamentos para manutenção de acervos. | Nível II |
+| --- | --- | --- | --- | --- |

@@ -25,37 +25,107 @@ CAMPUS DE CRUZEIRO DO SUL
 
 Técnico de Tecnologia da Informação - Ampla Concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Classificação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Candidato</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Pontuação Final</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Antonio Rosenilson de Souza</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Afranio de Oliveira Barroso Neto</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Antônio Uaslen Silva Melo</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Elivelton Silva de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>David da Silva Oliveira Santos</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Raquel Vilela da Silva Sampaio</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>João Victor Bezerra Guimarães</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Artur Ramos de Almeida da Silva</p></td>      <td rowspan="1" colspan="1"><p>51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Jhon Kennedy Santos de Miranda Lima</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p>Luiz Eduardo Pereira de Sena</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>    </tbody>   </table>
+| **Classificação** | **Candidato** | **Pontuação Final** |
+| --- | --- | --- |
+| 1º | Antonio Rosenilson de Souza | 62 |
+| 2º | Afranio de Oliveira Barroso Neto | 62 |
+| 3º | Antônio Uaslen Silva Melo | 61 |
+| 4º | Elivelton Silva de Oliveira | 60 |
+| 5º | David da Silva Oliveira Santos | 60 |
+| 6º | Raquel Vilela da Silva Sampaio | 55 |
+| 7º | João Victor Bezerra Guimarães | 53 |
+| 8º | Artur Ramos de Almeida da Silva | 51 |
+| 9º | Jhon Kennedy Santos de Miranda Lima | 50 |
+| 10º | Luiz Eduardo Pereira de Sena | 50 |
 
 Técnico em Agropecuária - Ampla Concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Classificação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Candidato</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Pontuação Final</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Luan de Oliveira Nascimento</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Núbia Pinto Bravin</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Luís Gustavo De Souza e Souza</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Charniele Freitas da Costa</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Andressa Souza Albuquerque</p></td>      <td rowspan="1" colspan="1"><p>54</p></td>     </tr>    </tbody>   </table>
+| **Classificação** | **Candidato** | **Pontuação Final** |
+| --- | --- | --- |
+| 1º | Luan de Oliveira Nascimento | 66 |
+| 2º | Núbia Pinto Bravin | 63 |
+| 3º | Luís Gustavo De Souza e Souza | 61 |
+| 4º | Charniele Freitas da Costa | 57 |
+| 5º | Andressa Souza Albuquerque | 54 |
 
 CAMPUS DE RIO BRANCO
 
 Administrador - Ampla Concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Classificação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Candidato</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Pontuação Final</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Abida Silvestre Ferreira</p></td>      <td rowspan="1" colspan="1"><p>79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Josilane da Silva Mota</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Itala Ney Oliveira da Rocha</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Dailton Albuquerque de Farias</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Sebastião José Araújo de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Maria Eliane Lima da Silva</p></td>      <td rowspan="1" colspan="1"><p>77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Hádenys Ricardo Matos Maia</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Carlos Henrique Ferreira das Neves</p></td>      <td rowspan="1" colspan="1"><p>72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Caira Gomes dos Santos</p></td>      <td rowspan="1" colspan="1"><p>72</p></td>     </tr>    </tbody>   </table>
+| **Classificação** | **Candidato** | **Pontuação Final** |
+| --- | --- | --- |
+| 1º | Abida Silvestre Ferreira | 79 |
+| 2º | Josilane da Silva Mota | 78 |
+| 3º | Itala Ney Oliveira da Rocha | 78 |
+| 4º | Dailton Albuquerque de Farias | 78 |
+| 5º | Sebastião José Araújo de Oliveira | 77 |
+| 6º | Maria Eliane Lima da Silva | 77 |
+| 7º | Hádenys Ricardo Matos Maia | 75 |
+| 8º | Carlos Henrique Ferreira das Neves | 72 |
+| 9º | Caira Gomes dos Santos | 72 |
 
 Administrador - Pretos e Pardos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Classificação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Candidato</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Pontuação Final</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Hádenys Ricardo Matos Maia</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Yara Santiago Silva</p></td>      <td rowspan="1" colspan="1"><p>59</p></td>     </tr>    </tbody>   </table>
+| **Classificação** | **Candidato** | **Pontuação Final** |
+| --- | --- | --- |
+| 1º | Hádenys Ricardo Matos Maia | 75 |
+| 2º | Yara Santiago Silva | 59 |
 
 Assistente em Administração - Ampla Concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Classificação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Candidato</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Pontuação Final</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Cristiano Hechenberger</p></td>      <td rowspan="1" colspan="1"><p>84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Sarah Soares Moreto</p></td>      <td rowspan="1" colspan="1"><p>83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Dyeyme Ferreira Moraes da Costa Nunes</p></td>      <td rowspan="1" colspan="1"><p>83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Emilly Cristina Ferreira de Araujo Lima</p></td>      <td rowspan="1" colspan="1"><p>82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>João Henrique Feitosa de Miranda</p></td>      <td rowspan="1" colspan="1"><p>81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Elisa Pedrina Cavalcante dos Santos</p></td>      <td rowspan="1" colspan="1"><p>81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Andre Luis Mendes da Silva</p></td>      <td rowspan="1" colspan="1"><p>81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Fernando Abrahão Pereira Loiola</p></td>      <td rowspan="1" colspan="1"><p>79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Luyd Carlos da Silva</p></td>      <td rowspan="1" colspan="1"><p>78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p>Antonio Henrique Costa de Souza</p></td>      <td rowspan="1" colspan="1"><p>77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11º</p></td>      <td rowspan="1" colspan="1"><p>Graciete Meireles Lima Menezes dos Santos</p></td>      <td rowspan="1" colspan="1"><p>76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Lennon Almada Silva</p></td>      <td rowspan="1" colspan="1"><p>76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13º</p></td>      <td rowspan="1" colspan="1"><p>Alessandra Valentina Teixeira de Souza</p></td>      <td rowspan="1" colspan="1"><p>76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14º</p></td>      <td rowspan="1" colspan="1"><p>Gilvan Oliveira Jeronimo</p></td>      <td rowspan="1" colspan="1"><p>76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15º</p></td>      <td rowspan="1" colspan="1"><p>Vinícius Maciel da Silva</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16º</p></td>      <td rowspan="1" colspan="1"><p>William Ponte de Souza</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17º</p></td>      <td rowspan="1" colspan="1"><p>Vandercleuso Mendes Goes</p></td>      <td rowspan="1" colspan="1"><p>74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18º</p></td>      <td rowspan="1" colspan="1"><p>Janyne dos Santos Taveira</p></td>      <td rowspan="1" colspan="1"><p>74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Martins Brito</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20º</p></td>      <td rowspan="1" colspan="1"><p>Sara Vale Dutra Lima</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21º</p></td>      <td rowspan="1" colspan="1"><p>Vanessa de Jesus Albuquerque</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22º</p></td>      <td rowspan="1" colspan="1"><p>Ciliane Berkembrock</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23º</p></td>      <td rowspan="1" colspan="1"><p>Alessandra Rodrigues Gomes</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Bezerra Lopes</p></td>      <td rowspan="1" colspan="1"><p>72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25º</p></td>      <td rowspan="1" colspan="1"><p>Ilzanda Justo do Rosário</p></td>      <td rowspan="1" colspan="1"><p>72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26º</p></td>      <td rowspan="1" colspan="1"><p>Alexandre Parada do Nascimento</p></td>      <td rowspan="1" colspan="1"><p>72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27º</p></td>      <td rowspan="1" colspan="1"><p>Jenifer Pinheiro Mourão</p></td>      <td rowspan="1" colspan="1"><p>72</p></td>     </tr>    </tbody>   </table>
+| **Classificação** | **Candidato** | **Pontuação Final** |
+| --- | --- | --- |
+| 1º | Cristiano Hechenberger | 84 |
+| 2º | Sarah Soares Moreto | 83 |
+| 3º | Dyeyme Ferreira Moraes da Costa Nunes | 83 |
+| 4º | Emilly Cristina Ferreira de Araujo Lima | 82 |
+| 5º | João Henrique Feitosa de Miranda | 81 |
+| 6º | Elisa Pedrina Cavalcante dos Santos | 81 |
+| 7º | Andre Luis Mendes da Silva | 81 |
+| 8º | Fernando Abrahão Pereira Loiola | 79 |
+| 9º | Luyd Carlos da Silva | 78 |
+| 10º | Antonio Henrique Costa de Souza | 77 |
+| 11º | Graciete Meireles Lima Menezes dos Santos | 76 |
+| 12º | Daniel Lennon Almada Silva | 76 |
+| 13º | Alessandra Valentina Teixeira de Souza | 76 |
+| 14º | Gilvan Oliveira Jeronimo | 76 |
+| 15º | Vinícius Maciel da Silva | 75 |
+| 16º | William Ponte de Souza | 75 |
+| 17º | Vandercleuso Mendes Goes | 74 |
+| 18º | Janyne dos Santos Taveira | 74 |
+| 19º | Lucas Martins Brito | 73 |
+| 20º | Sara Vale Dutra Lima | 73 |
+| 21º | Vanessa de Jesus Albuquerque | 73 |
+| 22º | Ciliane Berkembrock | 73 |
+| 23º | Alessandra Rodrigues Gomes | 73 |
+| 24º | Daniel Bezerra Lopes | 72 |
+| 25º | Ilzanda Justo do Rosário | 72 |
+| 26º | Alexandre Parada do Nascimento | 72 |
+| 27º | Jenifer Pinheiro Mourão | 72 |
 
 Assistente em Administração - PCD
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Classificação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Candidato</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Pontuação Final</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Kelly da Silva Campos</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Amanda Paula Gualberto Sousa</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>     </tr>    </tbody>   </table>
+| **Classificação** | **Candidato** | **Pontuação Final** |
+| --- | --- | --- |
+| 1º | Kelly da Silva Campos | 56 |
+| 2º | Amanda Paula Gualberto Sousa | 55 |
 
 Assistente em Administração - Pretos e Pardos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Classificação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Candidato</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Pontuação Final</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Dyeyme Ferreira Moraes da Costa Nunes</p></td>      <td rowspan="1" colspan="1"><p>83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Graciete Meireles Lima Menezes dos Santos</p></td>      <td rowspan="1" colspan="1"><p>76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Martins Brito</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Alex Júnior de Almeida Domiciano</p></td>      <td rowspan="1" colspan="1"><p>69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Miriã de Lima Rocha Henrique</p></td>      <td rowspan="1" colspan="1"><p>68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Sandy Maria Gomes de Andrade</p></td>      <td rowspan="1" colspan="1"><p>68</p></td>     </tr>    </tbody>   </table>
+| **Classificação** | **Candidato** | **Pontuação Final** |
+| --- | --- | --- |
+| 1º | Dyeyme Ferreira Moraes da Costa Nunes | 83 |
+| 2º | Graciete Meireles Lima Menezes dos Santos | 76 |
+| 3º | Lucas Martins Brito | 73 |
+| 4º | Alex Júnior de Almeida Domiciano | 69 |
+| 5º | Miriã de Lima Rocha Henrique | 68 |
+| 6º | Sandy Maria Gomes de Andrade | 68 |
 
 Médico - Ampla Concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Classificação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Candidato</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Pontuação Final</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Thiago Gomes Gonçalves</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>    </tbody>   </table>
+| **Classificação** | **Candidato** | **Pontuação Final** |
+| --- | --- | --- |
+| 1º | Thiago Gomes Gonçalves | 49 |
 
 **Art. 2º** Esta portaria entra em vigor na data de publicação no Diário Oficial da União (DOU).
 

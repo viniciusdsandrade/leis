@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42606/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42606/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42606"
-sha256_texto: "eed8b3374fc497253000df6e70b9604de0dc5a213cbb4ce714f33dc316675f42"
+sha256_texto: "d45a676d2a790a4c6b0f7a55e396f0354559b319267d2ea141aca2bc6271420a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 66, de 3 de junho de 2013
@@ -27,7 +27,61 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das at
 
 **Art. 2º.** O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Produto</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Registro do Produto no    Ministério da Agricultura, Pecuária e Abastecimento MAPA SC-21716</p>    </td>    <td>    <p>Capacidade do    Recipiente (ml)</p>    </td>    <td>    <p>Nº recibo    enquadramento: Informar nº recibo enquadramento OBS.:</p>    <p>A Marca Comercial deve    ser igual à registrada no MAPA</p>    </td>   </tr>   <tr>    <td>    <p>CACHAÇA</p>    </td>    <td>    <p>CANÓRIA</p>    </td>    <td>    <p>00001-9</p>    </td>    <td>    <p>50</p>    </td>    <td>    <p>05679828739897</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>170</p>    </td>    <td>    <p>05679504739894</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>200</p>    </td>    <td>    <p>05676743739866</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>250</p>    </td>    <td>    <p>05676636739865</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>375</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>500</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>700</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>05676529739864</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>05676411739863</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>05676205739861</p>    </td>   </tr>   <tr>    <td>    <p>AGUARDENTE DE MELADO</p>    </td>    <td>    <p>CANÓRIA.</p>    </td>    <td>    <p>00002-7</p>    </td>    <td>    <p>50</p>    </td>    <td>    <p>05683630739935</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>170</p>    </td>    <td>    <p>05683522739934</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>200</p>    </td>    <td>    <p>05683415739933</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>250</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>500</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>700</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>05683308739932</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>05683193739930</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>05682972739928</p>    </td>   </tr>   <tr>    <td>    <p>CACHACA</p>    </td>    <td>    <p>CANÓRIA BI- DESTILADA</p>    </td>    <td>    <p>00003-5</p>    </td>    <td>    <p>500</p>    </td>    <td>    <p>05682533739924</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>170</p>    </td>    <td>    <p>05682319739922</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>200</p>    </td>    <td>    <p>05682201739921</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>250</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>500</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>700</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>05682102739920</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>05682034739919</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>05707455740173</p>    </td>   </tr>   <tr>    <td>    <p>CACHAÇA (AR BARRIL DE CARMAZENADA EM VALHO)</p>    </td>    <td>    <p>BIDESTILADA CANÓRIA    OURO</p>    </td>    <td>    <p>00004-3</p>    </td>    <td>    <p>50</p>    </td>    <td>    <p>05681320739912</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>170</p>    </td>    <td>    <p>05681212739911</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>500</p>    </td>    <td>    <p>05681105739910</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>700</p>    </td>    <td>    <p>05681045739909</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>770</p>    </td>    <td>    <p>05680994739908</p>    </td>   </tr>   <tr>    <td>    <p>AGUARDENTE DE MELADO</p>    </td>    <td>    <p>CANÓRIA</p>    </td>    <td>    <p>00005-1</p>    </td>    <td>    <p>50</p>    </td>    <td>    <p>05683630739935</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>170</p>    </td>    <td>    <p>05683522739934</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>500</p>    </td>    <td>    <p>05683193739930</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>700</p>    </td>    <td>    <p>05682972739928</p>    </td>   </tr>   <tr>    <td>    <p>CACHAÇA (ARMAZENADA EM BARRIL DE GRÁPIA)</p>    </td>    <td>    <p>CANÓRIA URO</p>    </td>    <td>    <p>00006-0</p>    </td>    <td>    <p>50</p>    </td>    <td>    <p>05680887739907</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>170</p>    </td>    <td>    <p>05680770739906</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>200</p>    </td>    <td>    <p>05680662739905</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>250</p>    </td>    <td>    <p>05680555739904</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>375</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>500</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>700</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>05680448739903</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>05680330739902</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>05680223739901</p>    </td>   </tr>   <tr>    <td>    <p>CACHAÇA (ARMAZENADA EM BARRIL DE GRÁ PIA)</p>    </td>    <td>    <p>BIDESTILADA</p>    </td>    <td>    <p>00007-8</p>    </td>    <td>    <p>50</p>    </td>    <td>    <p>05681320739912</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>CANÓRIA URO</p>    </td>    <td>    <p> </p>    </td>    <td>    <p>170</p>    </td>    <td>    <p>05681212739911</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>500</p>    </td>    <td>    <p>05681105739910</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>700</p>    </td>    <td>    <p>05681045739909</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>770</p>    </td>    <td>    <p>05680994739908</p>    </td>   </tr>   <tr>    <td>    <p>CACHAÇA ENVELHECIDA</p>    </td>    <td>    <p>CANÓRIA BIDESTILADA</p>    </td>    <td>    <p>00008-6</p>    </td>    <td>    <p>500</p>    <p>770</p>    </td>    <td>    <p>05682034739919</p>    <p>05708776740186</p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Registro do Produto no Ministério da Agricultura, Pecuária e Abastecimento MAPA SC-21716 | Capacidade do Recipiente (ml) | Nº recibo enquadramento: Informar nº recibo enquadramento OBS.:<br>A Marca Comercial deve ser igual à registrada no MAPA |
+| --- | --- | --- | --- | --- |
+| CACHAÇA | CANÓRIA | 00001-9 | 50 | 05679828739897 |
+|  |  |  | 170 | 05679504739894 |
+|  |  |  | 200 | 05676743739866 |
+|  |  |  | 250 | 05676636739865 |
+|  |  |  | 375 |  |
+|  |  |  | 500 |  |
+|  |  |  | 700 |  |
+|  |  |  |  | 05676529739864 |
+|  |  |  |  | 05676411739863 |
+|  |  |  |  | 05676205739861 |
+| AGUARDENTE DE MELADO | CANÓRIA. | 00002-7 | 50 | 05683630739935 |
+|  |  |  | 170 | 05683522739934 |
+|  |  |  | 200 | 05683415739933 |
+|  |  |  | 250 |  |
+|  |  |  | 500 |  |
+|  |  |  | 700 |  |
+|  |  |  |  | 05683308739932 |
+|  |  |  |  | 05683193739930 |
+|  |  |  |  | 05682972739928 |
+| CACHACA | CANÓRIA BI- DESTILADA | 00003-5 | 500 | 05682533739924 |
+|  |  |  | 170 | 05682319739922 |
+|  |  |  | 200 | 05682201739921 |
+|  |  |  | 250 |  |
+|  |  |  | 500 |  |
+|  |  |  | 700 |  |
+|  |  |  |  | 05682102739920 |
+|  |  |  |  | 05682034739919 |
+|  |  |  |  | 05707455740173 |
+| CACHAÇA (AR BARRIL DE CARMAZENADA EM VALHO) | BIDESTILADA CANÓRIA OURO | 00004-3 | 50 | 05681320739912 |
+|  |  |  | 170 | 05681212739911 |
+|  |  |  | 500 | 05681105739910 |
+|  |  |  | 700 | 05681045739909 |
+|  |  |  | 770 | 05680994739908 |
+| AGUARDENTE DE MELADO | CANÓRIA | 00005-1 | 50 | 05683630739935 |
+|  |  |  | 170 | 05683522739934 |
+|  |  |  | 500 | 05683193739930 |
+|  |  |  | 700 | 05682972739928 |
+| CACHAÇA (ARMAZENADA EM BARRIL DE GRÁPIA) | CANÓRIA URO | 00006-0 | 50 | 05680887739907 |
+|  |  |  | 170 | 05680770739906 |
+|  |  |  | 200 | 05680662739905 |
+|  |  |  | 250 | 05680555739904 |
+|  |  |  | 375 |  |
+|  |  |  | 500 |  |
+|  |  |  | 700 |  |
+|  |  |  |  | 05680448739903 |
+|  |  |  |  | 05680330739902 |
+|  |  |  |  | 05680223739901 |
+| CACHAÇA (ARMAZENADA EM BARRIL DE GRÁ PIA) | BIDESTILADA | 00007-8 | 50 | 05681320739912 |
+|  | CANÓRIA URO |  | 170 | 05681212739911 |
+|  |  |  | 500 | 05681105739910 |
+|  |  |  | 700 | 05681045739909 |
+|  |  |  | 770 | 05680994739908 |
+| CACHAÇA ENVELHECIDA | CANÓRIA BIDESTILADA | 00008-6 | 500<br>770 | 05682034739919<br>05708776740186 |
 
 **Art. 3º** A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

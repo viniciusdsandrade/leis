@@ -85,11 +85,22 @@ a probabilidade, como a chance de o resultado ocorrer ou estar ocorrendo, confor
 
 TABELA 3.1: Classificação das consequências
 
-<table><tr><td><p>CONSEQUÊNCIA</p></td><td><p>PRINCÍPIO GERAL</p></td></tr><tr><td><p>MORTE</p></td><td><p>Pode levar a óbito imediato ou que venha a ocorrer posteriormente.</p></td></tr><tr><td><p>SEVERA</p></td><td><p>Pode prejudicar a integridade física e/ou a saúde, provocando lesão ou sequela permanentes.</p></td></tr><tr><td><p>SIGNIFICATIVA</p></td><td><p>Pode prejudicar a integridade física e/ou a saúde, provocando lesão que implique em incapacidade temporária por prazo superior a 15 (quinze) dias.</p></td></tr><tr><td><p>LEVE</p></td><td><p>Pode prejudicar a integridade física e/ou a saúde, provocando lesão que implique em incapacidade temporária por prazo igual ou inferior a 15 (quinze) dias.</p></td></tr><tr><td><p>NENHUMA</p></td><td><p>Nenhuma lesão ou efeito à saúde.</p></td></tr></table>
+| CONSEQUÊNCIA | PRINCÍPIO GERAL |
+| --- | --- |
+| MORTE | Pode levar a óbito imediato ou que venha a ocorrer posteriormente. |
+| SEVERA | Pode prejudicar a integridade física e/ou a saúde, provocando lesão ou sequela permanentes. |
+| SIGNIFICATIVA | Pode prejudicar a integridade física e/ou a saúde, provocando lesão que implique em incapacidade temporária por prazo superior a 15 (quinze) dias. |
+| LEVE | Pode prejudicar a integridade física e/ou a saúde, provocando lesão que implique em incapacidade temporária por prazo igual ou inferior a 15 (quinze) dias. |
+| NENHUMA | Nenhuma lesão ou efeito à saúde. |
 
 TABELA 3.2: Classificação das probabilidades
 
-<table><tr><td><p>CLASSIFICAÇÃO</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>PROVÁVEL</p></td><td><p>Medidas de prevenção inexistentes ou reconhecidamente inadequadas.</p><p>Uma consequência é esperada, com grande probabilidade de que aconteça ou se realize.</p></td></tr><tr><td><p>POSSÍVEL</p></td><td><p>Medidas de prevenção apresentam desvios ou problemas significativos. Não há garantias de que as medidas sejam mantidas.</p><p>Uma consequência talvez aconteça, com possibilidade de que se efetive, concebível.</p></td></tr><tr><td><p>REMOTA</p></td><td><p>Medidas de prevenção adequadas, mas com pequenos desvios. Ainda que em funcionamento, não há garantias de que sejam mantidas sempre ou a longo prazo.</p><p>Uma consequência é pouco provável que aconteça, quase improvável.</p></td></tr><tr><td><p>RARA</p></td><td><p>Medidas de prevenção adequadas e com garantia de continuidade desta situação.</p><p>Uma consequência não é esperada, não é comum sua ocorrência, extraordinária.</p></td></tr></table>
+| CLASSIFICAÇÃO | DESCRIÇÃO |
+| --- | --- |
+| PROVÁVEL | Medidas de prevenção inexistentes ou reconhecidamente inadequadas.<br>Uma consequência é esperada, com grande probabilidade de que aconteça ou se realize. |
+| POSSÍVEL | Medidas de prevenção apresentam desvios ou problemas significativos. Não há garantias de que as medidas sejam mantidas.<br>Uma consequência talvez aconteça, com possibilidade de que se efetive, concebível. |
+| REMOTA | Medidas de prevenção adequadas, mas com pequenos desvios. Ainda que em funcionamento, não há garantias de que sejam mantidas sempre ou a longo prazo.<br>Uma consequência é pouco provável que aconteça, quase improvável. |
+| RARA | Medidas de prevenção adequadas e com garantia de continuidade desta situação.<br>Uma consequência não é esperada, não é comum sua ocorrência, extraordinária. |
 
 3.3.6 Na caracterização de grave e iminente risco ao trabalhador, o Auditor-Fiscal do Trabalho deverá estabelecer o excesso de risco por meio da comparação entre o risco atual (situação encontrada) e o risco de referência (situação objetivo).
 
@@ -129,7 +140,21 @@ terceira etapa: determinar o excesso de risco por comparação entre o risco atu
 
 TABELA 3.3 - Tabela de excesso de risco: exposição individual ou reduzido número de potenciais vítimas
 
-<table><tr></tr><tr><td><p>Classificação do risco atual</p><p>(situação encontrada)</p></td><td><p>Consequência</p></td><td><p>Probabilidade</p></td><td></td></tr><tr><td></td><td><p>Nenhuma</p></td><td><p>Rara</p></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td></tr><tr><td></td><td><p>Leve</p></td><td><p>Remota</p></td><td><p>N</p></td><td><p>N</p></td><td><p>P</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td><p>P</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td><p>P</p></td></tr><tr><td></td><td></td><td><p>Possível</p></td><td><p>N</p></td><td><p>N</p></td><td><p>P</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td><p>P</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>P</p></td><td><p>P</p></td></tr><tr><td></td><td></td><td><p>Provável</p></td><td><p>N</p></td><td><p>N</p></td><td><p>M</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td><p>M</p></td><td></td><td><p>N</p></td><td><p>P</p></td><td><p>M</p></td><td><p>M</p></td></tr><tr><td></td><td><p>Significativa</p></td><td><p>Remota</p></td><td><p>N</p></td><td><p>N</p></td><td><p>M</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td><p>M</p></td><td></td><td><p>P</p></td><td><p>M</p></td><td><p>M</p></td><td><p>M</p></td></tr><tr><td></td><td></td><td><p>Possível</p></td><td><p>N</p></td><td><p>N</p></td><td><p>M</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>M</p></td><td><p>M</p></td><td></td><td><p>M</p></td><td><p>M</p></td><td><p>M</p></td><td><p>M</p></td></tr><tr><td></td><td></td><td><p>Provável</p></td><td><p>N</p></td><td><p>N</p></td><td><p>S</p></td><td></td><td><p>N</p></td><td><p>M</p></td><td><p>M</p></td><td><p>S</p></td><td></td><td><p>M</p></td><td><p>M</p></td><td><p>M</p></td><td><p>S</p></td></tr><tr><td></td><td><p>Morte/Severa</p></td><td><p>Remota</p></td><td><p>N</p></td><td><p>N</p></td><td><p>S</p></td><td></td><td><p>M</p></td><td><p>M</p></td><td><p>M</p></td><td><p>S</p></td><td></td><td><p>M</p></td><td><p>M</p></td><td><p>S</p></td><td><p>S</p></td></tr><tr><td></td><td></td><td><p>Possível</p></td><td><p>N</p></td><td><p>M</p></td><td><p>E</p></td><td></td><td><p>M</p></td><td><p>S</p></td><td><p>S</p></td><td><p>E</p></td><td></td><td><p>S</p></td><td><p>S</p></td><td><p>S</p></td><td><p>E</p></td></tr><tr><td></td><td></td><td><p>Provável</p></td><td><p>S</p></td><td><p>S</p></td><td><p>E</p></td><td></td><td><p>S</p></td><td><p>S</p></td><td><p>S</p></td><td><p>E</p></td><td></td><td><p>S</p></td><td><p>S</p></td><td><p>E</p></td><td><p>E</p></td></tr><tr><td></td><td><p>Probabilidade de referência</p></td><td><p>Possível</p></td><td><p>Remota</p></td><td><p>Rara</p></td><td></td><td><p>Provável</p></td><td><p>Possível</p></td><td><p>Remota</p></td><td><p>Rara</p></td><td></td><td><p>Provável</p></td><td><p>Possível</p></td><td><p>Remota</p></td><td><p>Rara</p></td></tr><tr><td></td><td><p>Consequência de referência</p></td><td><p>Morte/Severa</p></td><td></td><td><p>Significativa</p></td><td></td><td><p>Leve/Nenhuma</p></td></tr><tr><td></td><td><p>Classificação do risco de referência</p><p>(situação objetivo)</p></td></tr></table>
+| Classificação do risco atual<br>(situação encontrada) | Consequência | Probabilidade |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Nenhuma | Rara | N | N | N |  | N | N | N | N |  | N | N | N | N |
+|  | Leve | Remota | N | N | P |  | N | N | N | P |  | N | N | N | P |
+|  |  | Possível | N | N | P |  | N | N | N | P |  | N | N | P | P |
+|  |  | Provável | N | N | M |  | N | N | N | M |  | N | P | M | M |
+|  | Significativa | Remota | N | N | M |  | N | N | N | M |  | P | M | M | M |
+|  |  | Possível | N | N | M |  | N | N | M | M |  | M | M | M | M |
+|  |  | Provável | N | N | S |  | N | M | M | S |  | M | M | M | S |
+|  | Morte/Severa | Remota | N | N | S |  | M | M | M | S |  | M | M | S | S |
+|  |  | Possível | N | M | E |  | M | S | S | E |  | S | S | S | E |
+|  |  | Provável | S | S | E |  | S | S | S | E |  | S | S | E | E |
+|  | Probabilidade de referência | Possível | Remota | Rara |  | Provável | Possível | Remota | Rara |  | Provável | Possível | Remota | Rara |  |
+|  | Consequência de referência | Morte/Severa |  | Significativa |  | Leve/Nenhuma |  |  |  |  |  |  |  |  |  |
+|  | Classificação do risco de referência<br>(situação objetivo) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Excesso de Risco:
 
@@ -137,7 +162,21 @@ E - Extremo S - Substancial M - Moderado P - Pequeno N - Nenhum
 
 TABELA 3.4 - Tabela de excesso de risco: exposição ao risco pode resultar em lesão ou adoecimento de diversas vítimas simultaneamente
 
-<table><tr></tr><tr><td><p>Classificação do risco atual</p><p>(situação encontrada)</p></td><td><p>Consequência</p></td><td><p>Probabilidade</p></td><td></td></tr><tr><td></td><td><p>Nenhuma</p></td><td><p>Rara</p></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td></tr><tr><td></td><td><p>Leve</p></td><td><p>Remota</p></td><td><p>N</p></td><td><p>N</p></td><td><p>P</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td><p>P</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td><p>P</p></td></tr><tr><td></td><td></td><td><p>Possível</p></td><td><p>N</p></td><td><p>N</p></td><td><p>P</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td><p>P</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>P</p></td><td><p>P</p></td></tr><tr><td></td><td></td><td><p>Provável</p></td><td><p>N</p></td><td><p>N</p></td><td><p>M</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td><p>M</p></td><td></td><td><p>N</p></td><td><p>P</p></td><td><p>M</p></td><td><p>M</p></td></tr><tr><td></td><td><p>Significativa</p></td><td><p>Remota</p></td><td><p>N</p></td><td><p>N</p></td><td><p>S</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>N</p></td><td><p>S</p></td><td></td><td><p>M</p></td><td><p>M</p></td><td><p>M</p></td><td><p>S</p></td></tr><tr><td></td><td></td><td><p>Possível</p></td><td><p>N</p></td><td><p>N</p></td><td><p>S</p></td><td></td><td><p>N</p></td><td><p>N</p></td><td><p>M</p></td><td><p>S</p></td><td></td><td><p>S</p></td><td><p>S</p></td><td><p>S</p></td><td><p>S</p></td></tr><tr><td></td><td></td><td><p>Provável</p></td><td><p>N</p></td><td><p>N</p></td><td><p>S</p></td><td></td><td><p>N</p></td><td><p>M</p></td><td><p>M</p></td><td><p>S</p></td><td></td><td><p>S</p></td><td><p>S</p></td><td><p>S</p></td><td><p>S</p></td></tr><tr><td></td><td><p>Morte/Severa</p></td><td><p>Remota</p></td><td><p>N</p></td><td><p>N</p></td><td><p>S</p></td><td></td><td><p>M</p></td><td><p>S</p></td><td><p>S</p></td><td><p>S</p></td><td></td><td><p>S</p></td><td><p>S</p></td><td><p>S</p></td><td><p>S</p></td></tr><tr><td></td><td></td><td><p>Possível</p></td><td><p>N</p></td><td><p>S</p></td><td><p>E</p></td><td></td><td><p>S</p></td><td><p>S</p></td><td><p>S</p></td><td><p>E</p></td><td></td><td><p>S</p></td><td><p>S</p></td><td><p>S</p></td><td><p>E</p></td></tr><tr><td></td><td></td><td><p>Provável</p></td><td><p>E</p></td><td><p>E</p></td><td><p>E</p></td><td></td><td><p>E</p></td><td><p>E</p></td><td><p>E</p></td><td><p>E</p></td><td></td><td><p>E</p></td><td><p>E</p></td><td><p>E</p></td><td><p>E</p></td></tr><tr><td></td><td><p>Probabilidade de referência</p></td><td><p>Possível</p></td><td><p>Remota</p></td><td><p>Rara</p></td><td></td><td><p>Provável</p></td><td><p>Possível</p></td><td><p>Remota</p></td><td><p>Rara</p></td><td></td><td><p>Provável</p></td><td><p>Possível</p></td><td><p>Remota</p></td><td><p>Rara</p></td></tr><tr><td></td><td><p>Consequência de referência</p></td><td><p>Morte/Severa</p></td><td></td><td><p>Significativa</p></td><td></td><td><p>Leve/Nenhuma</p></td></tr><tr><td></td><td><p>Classificação do risco de referência</p><p>(situação objetivo)</p></td></tr></table>
+| Classificação do risco atual<br>(situação encontrada) | Consequência | Probabilidade |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Nenhuma | Rara | N | N | N |  | N | N | N | N |  | N | N | N | N |
+|  | Leve | Remota | N | N | P |  | N | N | N | P |  | N | N | N | P |
+|  |  | Possível | N | N | P |  | N | N | N | P |  | N | N | P | P |
+|  |  | Provável | N | N | M |  | N | N | N | M |  | N | P | M | M |
+|  | Significativa | Remota | N | N | S |  | N | N | N | S |  | M | M | M | S |
+|  |  | Possível | N | N | S |  | N | N | M | S |  | S | S | S | S |
+|  |  | Provável | N | N | S |  | N | M | M | S |  | S | S | S | S |
+|  | Morte/Severa | Remota | N | N | S |  | M | S | S | S |  | S | S | S | S |
+|  |  | Possível | N | S | E |  | S | S | S | E |  | S | S | S | E |
+|  |  | Provável | E | E | E |  | E | E | E | E |  | E | E | E | E |
+|  | Probabilidade de referência | Possível | Remota | Rara |  | Provável | Possível | Remota | Rara |  | Provável | Possível | Remota | Rara |  |
+|  | Consequência de referência | Morte/Severa |  | Significativa |  | Leve/Nenhuma |  |  |  |  |  |  |  |  |  |
+|  | Classificação do risco de referência<br>(situação objetivo) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Excesso de Risco:
 

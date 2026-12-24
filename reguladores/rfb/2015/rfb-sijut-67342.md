@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67342/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67342/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67342"
-sha256_texto: "cd6d2dac134fce8dc7f0f7ff57c7488f6e129534e556751e28b1bca31a5f397e"
+sha256_texto: "37b926a7f747519001a450bb376bffa23acea5ea5a766dcc2c0695b22375f38b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 5, de 26 de agosto de 2015
@@ -25,7 +25,12 @@ O CHEFE DO SERVIÇO DE FISCALIZAÇÃO (SEFIS) DA DELEGACIA DA RECEITA FEDERAL DO
 
 **Art. 1º** Fica autorizado o fornecimento de 2.400 (dois mil e quatrocentos) selos de controle de Vinho Amarelo ao estabelecimento importador KD COMERCIO IMPORTACAO E EXPORTACAO LTDA - ME, inscrito no CNPJ sob nº 17.515.717/0001-79 e Registro Especial de Importador nº 01201/089, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Nobre Flavour Unip. Ltda, contribuinte nº 509164277, localizado na Rua da República, nº 154, 2975-331, Quinta do Conde, Sesimbra, Portugal, e por Espaço Rural Lda, contribuinte nº 503303887, Parque Movicorte, Avenida Infante D. Henrique, Xabregas, 1900-264, Lisboa, Portugal:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Regional Alentejano</p>  		</td>  		<td>  			<p>Postal</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>300</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto</p>  		</td>  		<td>  			<p>Selo  			CS</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2011</p>  		</td>  		<td>  			<p>180</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Regional Tinto</p>  		</td>  		<td>  			<p>Selo  			Reserva</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2010</p>  		</td>  		<td>  			<p>120</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho</p>  		</td>  		<td>  			<p>Bojador  			VT</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>1.800</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Unidades |
+| --- | --- | --- | --- | --- |
+| Vinho Tinto Regional Alentejano | Postal | 750 ml | 2013 | 300 |
+| Vinho Tinto | Selo CS | 750 ml | 2011 | 180 |
+| Vinho Regional Tinto | Selo Reserva | 750 ml | 2010 | 120 |
+| Vinho | Bojador VT | 750 ml | 2013 | 1.800 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor e produz efeitos a partir da data de sua publicação.
 

@@ -29,7 +29,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Esp�
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>COMERCIO DE CEREAIS BOA CONQUISTA LTDA</p></td>      <td rowspan="1" colspan="1"><p>23.390.701/0002-60</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 45 | COMERCIO DE CEREAIS BOA CONQUISTA LTDA | 23.390.701/0002-60 |
 
 ".
 

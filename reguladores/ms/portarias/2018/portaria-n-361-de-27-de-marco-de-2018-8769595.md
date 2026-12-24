@@ -35,7 +35,9 @@ RIM: 24.08
 
 MATO GROSSO DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 14 MS 01</p></td></tr><tr><td><p>II - membro: Eduardo Fernandes Arruda, cirurgião geral e urologista, CRM 6403.</p></td></tr></table>
+I - Nº do SNT 1 01 14 MS 01
+
+II - membro: Eduardo Fernandes Arruda, cirurgião geral e urologista, CRM 6403.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 978/SAS/MS, de 15 de agosto de 2016, publicada no Diário Oficial da União nº 157, de 16 de agosto de 2016, Seção 1, página 28, o membro a seguir:
 
@@ -43,7 +45,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 02 PR 08</p></td></tr><tr><td><p>II - membro: Marcelo Shindy Iwamoto, oftalmologista, CRM 22077.</p></td></tr></table>
+I - Nº do SNT 1 11 02 PR 08
+
+II - membro: Marcelo Shindy Iwamoto, oftalmologista, CRM 22077.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

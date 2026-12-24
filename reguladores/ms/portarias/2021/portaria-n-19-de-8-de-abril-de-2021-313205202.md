@@ -27,4 +27,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.031230/2021-84</p></td>      <td rowspan="1" colspan="1"><p>ELISSON RIBEIRO DE LIMA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>1100568</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>GUAJARA-MIRIM</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.031230/2021-84 | ELISSON RIBEIRO DE LIMA DA SILVA | 1100568 | RO | GUAJARA-MIRIM |

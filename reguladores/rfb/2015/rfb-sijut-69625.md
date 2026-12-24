@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69625/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69625/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69625"
-sha256_texto: "c854c784ecb95c334a8d26e0bb24f1e187e2a29f61938849de903392c3ac6358"
+sha256_texto: "3a8d03643b899b93f6d89a1126bb98eea93523ad897d9da6085295b238a5375c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 313, de 18 de novembro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 102 (cento e dois) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Unidade</p>  			</td>  			<td>  				<p>Caixa</p>  			</td>  			<td>  				<p>Marca  				comercial</p>  			</td>  			<td>  				<p>Características  				do produto</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>102</p>  			</td>  			<td>  				<p>17</p>  			</td>  			<td>  				<p>Haig  				Club</p>  			</td>  			<td>  				<p>Uísque  				escocês, single grain, em caixas de 6 garrafas de 700 ml 40  				GL idade até 8 anos.</p>  			</td>  		</tr>  	</table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 102 | 17 | Haig Club | Uísque escocês, single grain, em caixas de 6 garrafas de 700 ml 40 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

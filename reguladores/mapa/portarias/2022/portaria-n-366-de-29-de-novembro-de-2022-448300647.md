@@ -27,4 +27,18 @@ Helena Pan Rugeri
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LETÍCIA REBELATO FASSINI</p></td>      <td rowspan="1" colspan="1"><p>20950</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRUNA MENEGAT PIETRO BIASI</p></td>      <td rowspan="1" colspan="1"><p>20759</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LETICIA MENDES GONÇALVES</p></td>      <td rowspan="1" colspan="1"><p>8535</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADEMIR THOMÉ GUNSCH</p></td>      <td rowspan="1" colspan="1"><p>20397</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMANDA NAIARA HETTWER DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>20547</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAROLINA BECKER</p></td>      <td rowspan="1" colspan="1"><p>20568</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JÚLIA LOPES DE SOUZA NUNES</p></td>      <td rowspan="1" colspan="1"><p>20505</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EMANUELI TOLOTTI</p></td>      <td rowspan="1" colspan="1"><p>20596</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIEL DA COSTA MERCH</p></td>      <td rowspan="1" colspan="1"><p>20815</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAMILA ZANARDI DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>20733</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCAS DE MOURA</p></td>      <td rowspan="1" colspan="1"><p>18419</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LAURA ROHDE BRONDANI</p></td>      <td rowspan="1" colspan="1"><p>20407</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ARNOLDO BASTIAN NETO</p></td>      <td rowspan="1" colspan="1"><p>18381</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| LETÍCIA REBELATO FASSINI | 20950 | RS |
+| BRUNA MENEGAT PIETRO BIASI | 20759 | RS |
+| LETICIA MENDES GONÇALVES | 8535 | RS |
+| ADEMIR THOMÉ GUNSCH | 20397 | RS |
+| AMANDA NAIARA HETTWER DOS SANTOS | 20547 | RS |
+| CAROLINA BECKER | 20568 | RS |
+| JÚLIA LOPES DE SOUZA NUNES | 20505 | RS |
+| EMANUELI TOLOTTI | 20596 | RS |
+| GABRIEL DA COSTA MERCH | 20815 | RS |
+| CAMILA ZANARDI DOS SANTOS | 20733 | RS |
+| LUCAS DE MOURA | 18419 | RS |
+| LAURA ROHDE BRONDANI | 20407 | RS |
+| ARNOLDO BASTIAN NETO | 18381 | RS |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43811/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43811/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43811"
-sha256_texto: "a47ac992cf9d4872ef948cf600211f8c6d79fd041e3a5f8f75af7acd7c784b62"
+sha256_texto: "6d2581eaca57bae55d6e05afa8b111cfe065eac421d1037f469723923f566fe7"
 baixado_em: "2026-10-21"
 ---
 # Portaria RFB nº 965, de 12 de julho de 2013
@@ -43,4 +43,52 @@ Anexo Único
 
 Relação dos PER/DCOMP a serem transferidos para DRF em Porto Alegre
 
-<table>   <tr>    <td>    <p><strong>NÚMERO    DO PER/DCOMP</strong></p>    </td>    <td colspan="2">    <p><strong>DRF JURISDIÇÃO ATUAL</strong></p>    </td>   </tr>   <tr>    <td>    <p>094764843128021213049500</p>    </td>    <td>    <p>7185</p>    </td>    <td>    <p>Demac -    Rio de Janeiro</p>    </td>   </tr>   <tr>    <td>    <p>420157008027041213047023</p>    </td>    <td>    <p>7201</p>    </td>    <td>    <p>DRF -    Vitória</p>    </td>   </tr>   <tr>    <td>    <p>300490698722051213048951</p>    </td>    <td>    <p>7185</p>    </td>    <td>    <p>Demac -    Rio de Janeiro</p>    </td>   </tr>   <tr>    <td>    <p>157703949528061213041562</p>    </td>    <td>    <p>7102</p>    </td>    <td>    <p>DRF -    Niterói</p>    </td>   </tr>   <tr>    <td>    <p>310048896728031213042209</p>    </td>    <td>    <p>7185</p>    </td>    <td>    <p>Demac -    Rio de Janeiro</p>    </td>   </tr>   <tr>    <td>    <p>232036807005011213040897</p>    </td>    <td>    <p>7185</p>    </td>    <td>    <p>Demac -    Rio de Janeiro</p>    </td>   </tr>   <tr>    <td>    <p>302718477112011213045507</p>    </td>    <td>    <p>7185</p>    </td>    <td>    <p>Demac -    Rio de Janeiro</p>    </td>   </tr>   <tr>    <td>    <p>189858750712011213040661</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>070708927819041217042552</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>197790971119041217046041</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>271329881528031217046898</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>012342307115061217046983</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>024401874115061217041001</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>025159771115061217042026</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>039638251015061213041115</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>053582312815061217048195</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>061551548415061217048502</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>067021679415061217046833</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>074900958015061217045791</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>078238677530041217040012</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>085219826215061217048014</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>135532969115061217042558</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>152304990415061217044887</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>172017698515061217040202</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>178181670715061217047008</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>208913990215061217040055</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>232314584115061217045023</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>241012670315061217040464</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>348323127815061217040059</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>356139040815061217046391</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>399373487515061217040325</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>402554864230041217047266</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>402010215820011213043213</p>    </td>    <td>    <p>7201</p>    </td>    <td>    <p>DRF -    Vitória</p>    </td>   </tr>   <tr>    <td>    <p>097088201409051212048784</p>    </td>    <td>    <p>7102</p>    </td>    <td>    <p>DRF -    Niterói</p>    </td>   </tr>   <tr>    <td>    <p>047104729620041213049460</p>    </td>    <td>    <p>7185</p>    </td>    <td>    <p>Demac -    Rio de Janeiro</p>    </td>   </tr>   <tr>    <td>    <p>285083622024021217045725</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>006794913826031217047218</p>    </td>    <td>    <p>7108</p>    </td>    <td>    <p>DRF - Rio    de Janeiro I</p>    </td>   </tr>   <tr>    <td>    <p>213479806518041217041612</p>    </td>    <td>    <p>7185</p>    </td>    <td>    <p>Demac -    Rio de Janeiro</p>    </td>   </tr>   <tr>    <td>    <p>352199949711011213048868</p>    </td>    <td>    <p>7185</p>    </td>    <td>    <p>Demac -    Rio de Janeiro</p>    </td>   </tr>   <tr>    <td>    <p>298226211403051217043583</p>    </td>    <td>    <p>7185</p>    </td>    <td>    <p>Demac -    Rio de Janeiro</p>    </td>   </tr>   <tr>    <td>    <p>402448610904011213045784</p>    </td>    <td>    <p>7201</p>    </td>    <td>    <p>DRF -    Vitória</p>    </td>   </tr>   <tr>    <td>    <p>363109242804011213044579</p>    </td>    <td>    <p>7201</p>    </td>    <td>    <p>DRF -    Vitória</p>    </td>   </tr>   <tr>    <td>    <p>055904316504011213048644</p>    </td>    <td>    <p>7201</p>    </td>    <td>    <p>DRF -    Vitória</p>    </td>   </tr>   <tr>    <td>    <p>402541942520011213043032</p>    </td>    <td>    <p>7201</p>    </td>    <td>    <p>DRF -    Vitória</p>    </td>   </tr>   <tr>    <td>    <p>143435055504011213047574</p>    </td>    <td>    <p>7201</p>    </td>    <td>    <p>DRF -    Vitória</p>    </td>   </tr>   <tr>    <td>    <p>12342307115061200000000</p>    </td>    <td>    <p>7201</p>    </td>    <td>    <p>DRF -    Vitória</p>    </td>   </tr>  </table>
+<table>
+<tr><td><strong>NÚMERO DO PER/DCOMP</strong></td><td colspan="2"><strong>DRF JURISDIÇÃO ATUAL</strong></td></tr>
+<tr><td>094764843128021213049500</td><td>7185</td><td>Demac - Rio de Janeiro</td></tr>
+<tr><td>420157008027041213047023</td><td>7201</td><td>DRF - Vitória</td></tr>
+<tr><td>300490698722051213048951</td><td>7185</td><td>Demac - Rio de Janeiro</td></tr>
+<tr><td>157703949528061213041562</td><td>7102</td><td>DRF - Niterói</td></tr>
+<tr><td>310048896728031213042209</td><td>7185</td><td>Demac - Rio de Janeiro</td></tr>
+<tr><td>232036807005011213040897</td><td>7185</td><td>Demac - Rio de Janeiro</td></tr>
+<tr><td>302718477112011213045507</td><td>7185</td><td>Demac - Rio de Janeiro</td></tr>
+<tr><td>189858750712011213040661</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>070708927819041217042552</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>197790971119041217046041</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>271329881528031217046898</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>012342307115061217046983</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>024401874115061217041001</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>025159771115061217042026</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>039638251015061213041115</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>053582312815061217048195</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>061551548415061217048502</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>067021679415061217046833</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>074900958015061217045791</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>078238677530041217040012</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>085219826215061217048014</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>135532969115061217042558</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>152304990415061217044887</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>172017698515061217040202</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>178181670715061217047008</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>208913990215061217040055</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>232314584115061217045023</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>241012670315061217040464</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>348323127815061217040059</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>356139040815061217046391</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>399373487515061217040325</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>402554864230041217047266</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>402010215820011213043213</td><td>7201</td><td>DRF - Vitória</td></tr>
+<tr><td>097088201409051212048784</td><td>7102</td><td>DRF - Niterói</td></tr>
+<tr><td>047104729620041213049460</td><td>7185</td><td>Demac - Rio de Janeiro</td></tr>
+<tr><td>285083622024021217045725</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>006794913826031217047218</td><td>7108</td><td>DRF - Rio de Janeiro I</td></tr>
+<tr><td>213479806518041217041612</td><td>7185</td><td>Demac - Rio de Janeiro</td></tr>
+<tr><td>352199949711011213048868</td><td>7185</td><td>Demac - Rio de Janeiro</td></tr>
+<tr><td>298226211403051217043583</td><td>7185</td><td>Demac - Rio de Janeiro</td></tr>
+<tr><td>402448610904011213045784</td><td>7201</td><td>DRF - Vitória</td></tr>
+<tr><td>363109242804011213044579</td><td>7201</td><td>DRF - Vitória</td></tr>
+<tr><td>055904316504011213048644</td><td>7201</td><td>DRF - Vitória</td></tr>
+<tr><td>402541942520011213043032</td><td>7201</td><td>DRF - Vitória</td></tr>
+<tr><td>143435055504011213047574</td><td>7201</td><td>DRF - Vitória</td></tr>
+<tr><td>12342307115061200000000</td><td>7201</td><td>DRF - Vitória</td></tr>
+</table>

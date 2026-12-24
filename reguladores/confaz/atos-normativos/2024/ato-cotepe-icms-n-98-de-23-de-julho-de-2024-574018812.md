@@ -27,7 +27,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>99</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>41.553.257/0001-58</p></td>      <td rowspan="1" colspan="1"><p>12.336.578</p></td>      <td rowspan="1" colspan="1"><p>IKM SUBSEA BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>04.580.657/0001-26</p></td>      <td rowspan="1" colspan="1"><p>77.271.856</p></td>      <td rowspan="1" colspan="1"><p>EQUINOR ENERGY DO BRASIL LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>99</td><td>RJ</td><td>41.553.257/0001-58</td><td>12.336.578</td><td>IKM SUBSEA BRASIL LTDA</td></tr>
+<tr><td>100</td><td>RJ</td><td>04.580.657/0001-26</td><td>77.271.856</td><td>EQUINOR ENERGY DO BRASIL LTDA</td></tr>
+</table>
 
 ".
 

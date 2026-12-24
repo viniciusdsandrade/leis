@@ -21,11 +21,16 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AC</p></td><td><p>Rio Branco</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>229</p></td><td><p>24/03/2020</p></td><td><p>59051.008345/2020-19</p></td></tr><tr><td><p>BA</p></td><td><p>Lauro de Freitas</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>4.597</p></td><td><p>24/03/2020</p></td><td><p>59051.008350/2020-13</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AC | Rio Branco | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 229 | 24/03/2020 | 59051.008345/2020-19 |
+| BA | Lauro de Freitas | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 4.597 | 24/03/2020 | 59051.008350/2020-13 |
 
 **Art. 2º** Reconhecer a Situação de Emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>PR</p></td><td><p>Pinhais</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>3.769</p></td><td><p>03/04/2020</p></td><td><p>59051.008359/2020-24</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Pinhais | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 3.769 | 03/04/2020 | 59051.008359/2020-24 |
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação.
 

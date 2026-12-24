@@ -29,7 +29,12 @@ FERNANDO HADDAD
 
 ANEXO IRedução no Anexo II do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39250 Agência Nacional de Transportes Terrestres*</p></td>      <td rowspan="1" colspan="1"><p>19.878</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>39250 Agência Nacional de Transportes Terrestres*</td><td>19.878</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -39,11 +44,17 @@ ANEXO IRedução no Anexo II do Decreto Nº 11.927, de 22 de fevereiro de 2024 -
 
 4\. Exclui despesas ressalvadas nos termos do § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e do § 18, do art. 71 da Lei nº 14.791, de 29 de dezembro de 2023.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>(*)</p></td>      <td rowspan="1" colspan="1"><p>Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019.</p></td>     </tr>    </tbody>   </table>
+| (\*) | Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019. |
+| --- | --- |
 
 ANEXO IIAcréscimo ao Anexo III do Decreto Nº 11.927, de 22 de fevereiro de 2024 -VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39250 Agência Nacional de Transportes Terrestres*</p></td>      <td rowspan="1" colspan="1"><p>19.878</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Dez</td></tr>
+<tr><td>39250 Agência Nacional de Transportes Terrestres*</td><td>19.878</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -53,4 +64,5 @@ ANEXO IIAcréscimo ao Anexo III do Decreto Nº 11.927, de 22 de fevereiro de 202
 
 4\. Exclui despesas ressalvadas nos termos do § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e do § 18, do art. 71 da Lei nº Lei nº 14.791, de 29 de dezembro de 2023.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>(*)</p></td>      <td rowspan="1" colspan="1"><p>Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019.</p></td>     </tr>    </tbody>   </table>
+| (\*) | Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019. |
+| --- | --- |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61182/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61182/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61182"
-sha256_texto: "f14e0afd486754dfe38a3bc82c688036540958f69281c762fb6d28d31d9feece"
+sha256_texto: "4ab56563f6ccac3bc35277b1330d1915e1fd0bd53ee8c273c10353e86f068d51"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 66, de 9 de dezembro de 2014
@@ -35,4 +35,11 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.338.342/0001-30</p>  		</td>  		<td>  			<p>MORRO  			VERMELHO TRADICIONAL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>O</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.085.837/0001-22</p>  		</td>  		<td>  			<p>DO  			DEDE CARVALHO</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.085.837/0001-22</p>  		</td>  		<td>  			<p>DO  			DEDE AMBURANA</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.085.837/0001-22</p>  		</td>  		<td>  			<p>O  			ANDANTE PRATA</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.085.837/0001-22</p>  		</td>  		<td>  			<p>O  			ANDANTE OURO</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.085.837/0001-22</p>  		</td>  		<td>  			<p>O  			ANDANTE AMBURANA</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.338.342/0001-30 | MORRO VERMELHO TRADICIONAL | De 671ml até 1000ml | 2208.40.00 | O |
+| 13.085.837/0001-22 | DO DEDE CARVALHO | Até 180ml | 2208.40.00 | C |
+| 13.085.837/0001-22 | DO DEDE AMBURANA | Até 180ml | 2208.40.00 | C |
+| 13.085.837/0001-22 | O ANDANTE PRATA | Até 180ml | 2208.40.00 | C |
+| 13.085.837/0001-22 | O ANDANTE OURO | Até 180ml | 2208.40.00 | C |
+| 13.085.837/0001-22 | O ANDANTE AMBURANA | Até 180ml | 2208.40.00 | C |

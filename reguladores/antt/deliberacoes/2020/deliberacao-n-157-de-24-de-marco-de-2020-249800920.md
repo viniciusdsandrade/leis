@@ -31,4 +31,14 @@ Diretor-GeralEm Exercício
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>TAF</p></td><td><p>CNPJ</p></td></tr><tr><td><p>D SERRA VIAGENS E TURISMO LTDA-ME</p></td><td><p>43.1588</p></td><td><p>26.824.461/0001-72</p></td></tr><tr><td><p>EVERALDO CAMPOS VIEIRA EIRELI</p></td><td><p>31.2143</p></td><td><p>17.424.358/0001-44</p></td></tr><tr><td><p>GOLFINHOTUR - TRANSPORTES E TURISMO LTDA.</p></td><td><p>41.5358</p></td><td><p>08.770.142/0001-40</p></td></tr><tr><td><p>MARA TURISMO E VIAGENS EIRELI</p></td><td><p>42.5033</p></td><td><p>03.678.305/0001-45</p></td></tr><tr><td><p>MDR TURISMO EIRELI-ME</p></td><td><p>42.1994</p></td><td><p>26.963.681/0001-87</p></td></tr><tr><td><p>PINHALENSE TURISMO LTDA</p></td><td><p>43.0357</p></td><td><p>91.067.959/0001-08</p></td></tr><tr><td><p>RÁPIDO RIBEIRÃO PRETO LTDA</p></td><td><p>35.1700</p></td><td><p>56.007.859/0001-87</p></td></tr><tr><td><p>RODRIGUES &amp; BIAGIONI LTDA - EPP</p></td><td><p>31.0772</p></td><td><p>03.637.299/0001-88</p></td></tr><tr><td><p>WAINE CARLOS MASSIGNAN TRANSPORTES EIRELI</p></td><td><p>35.1596</p></td><td><p>00.280.306/0001-49</p></td></tr></table>
+| RAZÃO SOCIAL | TAF | CNPJ |
+| --- | --- | --- |
+| D SERRA VIAGENS E TURISMO LTDA-ME | 43.1588 | 26.824.461/0001-72 |
+| EVERALDO CAMPOS VIEIRA EIRELI | 31.2143 | 17.424.358/0001-44 |
+| GOLFINHOTUR - TRANSPORTES E TURISMO LTDA. | 41.5358 | 08.770.142/0001-40 |
+| MARA TURISMO E VIAGENS EIRELI | 42.5033 | 03.678.305/0001-45 |
+| MDR TURISMO EIRELI-ME | 42.1994 | 26.963.681/0001-87 |
+| PINHALENSE TURISMO LTDA | 43.0357 | 91.067.959/0001-08 |
+| RÁPIDO RIBEIRÃO PRETO LTDA | 35.1700 | 56.007.859/0001-87 |
+| RODRIGUES &amp; BIAGIONI LTDA - EPP | 31.0772 | 03.637.299/0001-88 |
+| WAINE CARLOS MASSIGNAN TRANSPORTES EIRELI | 35.1596 | 00.280.306/0001-49 |

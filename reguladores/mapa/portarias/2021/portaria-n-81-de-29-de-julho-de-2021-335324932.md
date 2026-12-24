@@ -21,6 +21,8 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DO
 
 Habilitar o Médico Veterinário para realizar a identificação de animais, colheita e remessa de material para diagnóstico de mormo no âmbito do Estado do Pará, conforme prevê o Programa Nacional de Sanidade dos Equídeos, aprovados pela Instrução Normativa nº 06, de 16 de janeiro de 2018 e demais dispositivos complementares, abaixo listado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>N° CRMV-primário</p></td>      <td rowspan="1" colspan="1"><p>UF-VP</p></td>      <td rowspan="1" colspan="1"><p>N° CRMV-secundário</p></td>      <td rowspan="1" colspan="1"><p>UF-VS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PATRICK SANTOS FREITAS</p></td>      <td rowspan="1" colspan="1"><p>04199</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| NOME | N° CRMV-primário | UF-VP | N° CRMV-secundário | UF-VS |
+| --- | --- | --- | --- | --- |
+| PATRICK SANTOS FREITAS | 04199 | PA |  |  |
 
 MILTON LEITE ALVES DA CUNHA

@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "LXVII - Resolução CAMEX nº 91, de 7 de dezembro de 2018, publicada no D.O.U. de 10 de dezembro de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3707.90.21</p></td><td><p>À base de negro de fumo ou de um corante e resinas termoplásticas, para a reprodução de documentos por processo eletrostático</p></td><td><p>2%</p></td><td><p>1.700 toneladas</p></td><td><p>07/12/2018 a 06/12/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3707.90.21 | À base de negro de fumo ou de um corante e resinas termoplásticas, para a reprodução de documentos por processo eletrostático | 2% | 1.700 toneladas | 07/12/2018 a 06/12/2019 |
 
 .....................................................................................
 
@@ -37,7 +39,10 @@ b) será concedida inicialmente a cada empresa uma cota máxima de 150 toneladas
 
 "CXXXIII - Resolução CAMEX nº 91, de 7 de dezembro de 2018, publicada no D.O.U. de 10 de dezembro de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3906.90.49</p></td><td><p>Outros</p></td><td><p>2%</p></td><td><p>800 toneladas</p></td><td><p>07/12/2018 a 06/12/2019</p></td></tr><tr><td></td><td><p>Ex 003 - Copolímeros acrílicos em forma de microesferas termoplásticas encapsulando gás inerte</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3906.90.49 | Outros | 2% | 800 toneladas | 07/12/2018 a 06/12/2019 |
+|  | Ex 003 - Copolímeros acrílicos em forma de microesferas termoplásticas encapsulando gás inerte |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

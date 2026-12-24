@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68862/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68862/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68862"
-sha256_texto: "ac346c0780f55f5d0d12315aa6940b214c6ece1ef22afbe2d800524438941e7d"
+sha256_texto: "f3e3c816757895c7d46af5da1e8bc627b8a21cd03d9aa1625d973659d20bd2bb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 94, de 26 de outubro de 2015
@@ -46,4 +46,6 @@ CNPJ de pessoas jurídicas excluídas
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>02.538.771/0001-62</p>  		</td>  		<td>  			<p>73.355.174/0001-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>75.644.203/0001-10</p>  		</td>  		<td>  			<p>77.575.157/0001-70</p>  		</td>  	</tr>  </table>
+| 02.538.771/0001-62 | 73.355.174/0001-40 |
+| --- | --- |
+| 75.644.203/0001-10 | 77.575.157/0001-70 |

@@ -41,7 +41,13 @@ NÍVEL A: 24.26
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Walter Cantídio - HUWC - UFC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 07.272.636/0002-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2561492</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Pastor Samuel Munguba, nº 1.290, Bairro: Rodolfo Teófilo, Fortaleza/CE, CEP: 60.430-380.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Universitário Walter Cantídio - HUWC - UFC
+
+II - CNPJ: 07.272.636/0002-12
+
+III - CNES: 2561492
+
+IV - endereço: Rua Pastor Samuel Munguba, nº 1.290, Bairro: Rodolfo Teófilo, Fortaleza/CE, CEP: 60.430-380.
 
 **Art. 2º** Fica concedida a renovação da classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -49,7 +55,13 @@ NÍVEL D: 24.29
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação São Francisco Xavier - Hospital Márcio Cunha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 19.878.404/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2205440</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Kiyoshi Tsunawaki, nº 41, Bairro: Águas, Ipatinga/MG, CEP: 35.160-158.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Fundação São Francisco Xavier - Hospital Márcio Cunha
+
+II - CNPJ: 19.878.404/0001-00
+
+III - CNES: 2205440
+
+IV - endereço: Avenida Kiyoshi Tsunawaki, nº 41, Bairro: Águas, Ipatinga/MG, CEP: 35.160-158.
 
 **Art. 3º** As renovações das classificações concedidas para os estabelecimentos de saúde, em conformidade com o art. 228 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

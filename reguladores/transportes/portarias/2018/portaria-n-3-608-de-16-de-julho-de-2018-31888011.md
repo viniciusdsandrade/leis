@@ -35,12 +35,23 @@ Relatório sintético das atividades realizadas em Teletrabalho no período de 0
 
 1.Avaliação dos servidores por área:
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>TOTAL SERVIDORES</p></td><td><p>QUANTIDADE DE SERVIDORES QUE</p><p>PARTICIPARAM DA EXPERIÊNCIA</p><p>(a)*</p></td><td><p>QUANTIDADE DE SERVIDORES QUE</p><p>PARTICIPARAM E ATENDERAM AOSREQUISITOS</p><p>EXIGIDOS NAS DEMANDAS (b)*</p></td><td><p>% QUE ATENDERAM AOS REQUISITOS EXIGIDOS NAS DEMANDAS (b/a)*</p><p>100</p></td></tr><tr><td><p>AUDINT</p><p></p></td><td><p></p></td><td><p>12</p></td><td><p>12</p></td><td><p>100</p></td></tr><tr><td><p>TOTAL DE HORAS ACUMULADAS EM REGIME DE TELETRABALHO NO 1º TRIMESTRE</p><p></p></td><td><p>440</p><p></p></td></tr></table>
+| UNIDADE | TOTAL SERVIDORES | QUANTIDADE DE SERVIDORES QUE<br>PARTICIPARAM DA EXPERIÊNCIA<br>(a)\* | QUANTIDADE DE SERVIDORES QUE<br>PARTICIPARAM E ATENDERAM AOSREQUISITOS<br>EXIGIDOS NAS DEMANDAS (b)\* | % QUE ATENDERAM AOS REQUISITOS EXIGIDOS NAS DEMANDAS (b/a)\*<br>100 |
+| --- | --- | --- | --- | --- |
+| AUDINT |  | 12 | 12 | 100 |
+| TOTAL DE HORAS ACUMULADAS EM REGIME DE TELETRABALHO NO 1º TRIMESTRE | 440 |  |  |  |
 
 \* Respeitou-se o limite de 30% dos servidores em regime de Teletrabalho simultâneo.
 
 2.Avaliação das atividades:
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>ATIVIDADE</p></td><td><p>GANHO DE PRODUTIVIDADE ESPERADO NA ATIVIDADE</p></td><td><p>TOTAL DE OCORRÊNCIAS EM TELETRABALHO</p></td><td><p>TOTAL DE OCORRÊNCIAS QUE ATENDERAM AOS</p><p>REQUISITOS EXIGIDOS NAS DEMANDA</p></td></tr><tr><td><p>AUDINT</p></td><td><p>Parecer em Reconhecimento de Dívida</p></td><td><p>15%</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Parecer 1º Repasse - Convênios</p></td><td><p>15%</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Relatório Preliminar Tipo A</p><p></p></td><td><p>15%</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Nota Técnica - Complexidade Baixa</p><p></p></td><td><p>15%</p></td><td><p>41</p></td><td><p>41</p></td></tr><tr><td></td><td><p>Parecer em Reconhecimento de Dívida</p><p></p></td><td><p>15%</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td><p>Nota Técnica - Complexidade Média</p><p></p></td><td><p>15%</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>TOTAL</p><p></p></td><td><p>15%</p></td><td><p>48</p></td><td><p>48</p></td></tr></table>
+| UNIDADE | ATIVIDADE | GANHO DE PRODUTIVIDADE ESPERADO NA ATIVIDADE | TOTAL DE OCORRÊNCIAS EM TELETRABALHO | TOTAL DE OCORRÊNCIAS QUE ATENDERAM AOS<br>REQUISITOS EXIGIDOS NAS DEMANDA |
+| --- | --- | --- | --- | --- |
+| AUDINT | Parecer em Reconhecimento de Dívida | 15% | 1 | 1 |
+|  | Parecer 1º Repasse - Convênios | 15% | 1 | 1 |
+|  | Relatório Preliminar Tipo A | 15% | 1 | 1 |
+|  | Nota Técnica - Complexidade Baixa | 15% | 41 | 41 |
+|  | Parecer em Reconhecimento de Dívida | 15% | 3 | 3 |
+|  | Nota Técnica - Complexidade Média | 15% | 1 | 1 |
+|  | TOTAL | 15% | 48 | 48 |
 
 HALPHER LUIGGI MONICO ROSA

@@ -41,7 +41,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 TOCANTINS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 24 TO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: HCV Hospital de Correção Visual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 41.424.113/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2990334</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: ACSO 11, Rua SO 07, Lote 14, Quadra 103 Sul, Palmas/TO, CEP:77015-030.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 24 TO 01
+
+I - denominação: HCV Hospital de Correção Visual
+
+II - CNPJ: 41.424.113/0001-00
+
+III - CNES: 2990334
+
+IV - endereço: ACSO 11, Rua SO 07, Lote 14, Quadra 103 Sul, Palmas/TO, CEP:77015-030.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 TOCANTINS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 TO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Tiago Bessa Almeida Gonçalves, oftalmologista, CRM 2110 - TO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 TO 01
+
+I - responsável técnico: Tiago Bessa Almeida Gonçalves, oftalmologista, CRM 2110 - TO.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de 3 (três) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

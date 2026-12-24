@@ -125,7 +125,13 @@ II - 1,75% (um inteiro e 75 centésimos por cento) ao mês, para as operações 
 
 **§ 3º** O Agente Financeiro que exceder o limite máximo da Taxa de Juros Média do Agente Financeiro, calculada em 31 de janeiro de 2021 para a carteira de operações contratadas originalmente até 31/12/2020 no âmbito do Programa e calculada em 31 de janeiro de 2024 para a carteira de operações contratadas originalmente a partir de 2022 no âmbito do Programa, terá sua Cobertura Máxima de Inadimplência associada à respectiva carteira multiplicada por um fator, conforme a seguinte tabela:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Excesso em relação ao Limite Máximo da Taxa de Juros Média do Agente Financeiro, em pontos percentuais ao mês</p></td>      <td rowspan="1" colspan="1"><p>Fator</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maior que zero e até 0,05</p></td>      <td rowspan="1" colspan="1"><p>90%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maior que 0,05 e até 0,10</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maior que 0,10 e até 0,15</p></td>      <td rowspan="1" colspan="1"><p>70%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maior que 0,15 e até 0,25</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maior que 0,25</p></td>      <td rowspan="1" colspan="1"><p>10%</p></td>     </tr>    </tbody>   </table>
+| Excesso em relação ao Limite Máximo da Taxa de Juros Média do Agente Financeiro, em pontos percentuais ao mês | Fator |
+| --- | --- |
+| Maior que zero e até 0,05 | 90% |
+| Maior que 0,05 e até 0,10 | 80% |
+| Maior que 0,10 e até 0,15 | 70% |
+| Maior que 0,15 e até 0,25 | 50% |
+| Maior que 0,25 | 10% |
 
 **§ 4º** Para os Agentes Financeiros que contrataram operações no âmbito do FGI PEAC até 17/07/2020, a Taxa de Juros Média do Agente Financeiro deve respeitar, para a carteira de operações contratadas originalmente até 31/12/2020 no âmbito do Programa, o limite máximo dado pela média ponderada pelo Valor do Crédito, consoante a seguinte fórmula:
 

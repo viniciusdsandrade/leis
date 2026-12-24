@@ -21,7 +21,21 @@ O Conselho Universitário da Universidade Federal de Ouro Preto, em sua Reunião
 
 **Art. 1º** Homologar o resultado final do Concurso Público para o provimento de cargos da carreira Técnico-Administrativa em Educação, objeto do EDITAL PROGEP Nº 87, de 21 de dezembro de 2023, conforme disposto:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="4"><p>Cargo: 209 - Médico/Médico da Família e Comunidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CAMPUS: OURO PRETO/MARIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101824</p></td>      <td rowspan="1" colspan="1"><p>PEDRO HENRIQUE MIRANDA</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100869</p></td>      <td rowspan="1" colspan="1"><p>RICARDO ANTONIO ZATTI</p></td>      <td rowspan="1" colspan="1"><p>75,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101844</p></td>      <td rowspan="1" colspan="1"><p>CAMILA TOLEDO SIMAS</p></td>      <td rowspan="1" colspan="1"><p>72,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: NEGROS (PRETOS E PARDOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidato aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: PcD (Pessoa com Deficiência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="4">Cargo: 209 - Médico/Médico da Família e Comunidade</td></tr>
+<tr><td colspan="4">CAMPUS: OURO PRETO/MARIANA</td></tr>
+<tr><td colspan="4">MODALIDADE: AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>INSCRIÇÃO</td><td>NOME</td><td>PONTUAÇÃO</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td>101824</td><td>PEDRO HENRIQUE MIRANDA</td><td>80,00</td><td>1º</td></tr>
+<tr><td>100869</td><td>RICARDO ANTONIO ZATTI</td><td>75,00</td><td>2º</td></tr>
+<tr><td>101844</td><td>CAMILA TOLEDO SIMAS</td><td>72,00</td><td>3º</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: NEGROS (PRETOS E PARDOS)</td></tr>
+<tr><td colspan="4">Não houve candidato aprovado</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: PcD (Pessoa com Deficiência)</td></tr>
+<tr><td colspan="4">Não houve candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** O prazo de validade do Concurso Público de Provas e Títulos, tratado nesta Resolução, será de dois anos, prorrogável por igual período, contado a partir da data de publicação da homologação do concurso no Diário Oficial da União, conforme o disposto no item 1.5 do Edital PROGEP 87/2023.
 

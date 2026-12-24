@@ -25,7 +25,10 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atribuição que l
 
 I - 1ª Reformulação do CRMV-AC:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>639.360,00</p></td><td><p>Despesa Corrente</p></td><td><p>560.360,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>60.000.00</p></td><td><p>Despesa de Capital</p></td><td><p>139.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>699.360,00</p></td><td><p>TOTAL</p></td><td><p>699.360,00</p></td></tr></table>
+| Receita Corrente | 639.360,00 | Despesa Corrente | 560.360,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 60.000.00 | Despesa de Capital | 139.000,00 |
+| TOTAL | 699.360,00 | TOTAL | 699.360,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU.
 

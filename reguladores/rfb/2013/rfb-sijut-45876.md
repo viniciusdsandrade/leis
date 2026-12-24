@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45876/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45876/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45876"
-sha256_texto: "60347417d7d199d26e9231d7222f489d2880d1c1def931108c9af98a3e58e361"
+sha256_texto: "fdb29d2dceb028d2a9b0d320d4295ad8cb84430cd72c9e9605210341cc19057b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 10, de 9 de setembro de 2013
@@ -43,8 +43,17 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>   </tr>   <tr>    <td>    <p>000.149.663-87 </p>    </td>    <td>    <p>FRANCISCO DE ASSIS VIEIRA    FILHO </p>    </td>   </tr>   <tr>    <td>    <p>046.952.833-87 </p>    </td>    <td>    <p>FRANCISCA CORDEIRO AGUIAR </p>    </td>   </tr>  </table>
+| CPF | NOME |
+| --- | --- |
+| 000.149.663-87 | FRANCISCO DE ASSIS VIEIRA FILHO |
+| 046.952.833-87 | FRANCISCA CORDEIRO AGUIAR |
 
 Relação das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME </p>    </td>   </tr>   <tr>    <td>    <p>01.607.466/0001-12 </p>    </td>    <td>    <p>COTONYL INDUSTRIA E COMERCIO    DE CONFECCOES </p>    </td>   </tr>   <tr>    <td>    <p>07.678.469/0001-23 </p>    </td>    <td>    <p>LEAO E MESQUITA COMERCIO DE    PERFUMARIA </p>    </td>   </tr>   <tr>    <td>    <p>07.790.983/0001-56 </p>    </td>    <td>    <p>ANTONIO OTAVIANO DE SOUZA ME    </p>    </td>   </tr>   <tr>    <td>    <p>07.992.142/0001-21 </p>    </td>    <td>    <p>AURIPECAS - AURILO PECAS    LTDA </p>    </td>   </tr>   <tr>    <td>    <p>63.353.619/0001-08 </p>    </td>    <td>    <p>DEBORA CATUNDA LOPES CASTELO    BRANCO </p>    </td>   </tr>  </table>
+| CNPJ | NOME |
+| --- | --- |
+| 01.607.466/0001-12 | COTONYL INDUSTRIA E COMERCIO DE CONFECCOES |
+| 07.678.469/0001-23 | LEAO E MESQUITA COMERCIO DE PERFUMARIA |
+| 07.790.983/0001-56 | ANTONIO OTAVIANO DE SOUZA ME |
+| 07.992.142/0001-21 | AURIPECAS - AURILO PECAS LTDA |
+| 63.353.619/0001-08 | DEBORA CATUNDA LOPES CASTELO BRANCO |

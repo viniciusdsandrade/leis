@@ -29,7 +29,8 @@ P R O T O C O L O
 
 O item 9 (nove) do Anexo Único do Protocolo ICMS 36/04 , de 24 de setembro de 2004, passa a vigorar com a seguinte redação:
 
-<table><tr><td>      <p>       "9      </p>     </td>     <td>      <p>       Jogo de tapetes soltos para uso automotivo      </p>     </td>     <td>      <p>       4016.99.90"      </p>     </td>    </tr></table>
+| "9 | Jogo de tapetes soltos para uso automotivo | 4016.99.90" |
+| --- | --- | --- |
 
 Cláusula segunda
 

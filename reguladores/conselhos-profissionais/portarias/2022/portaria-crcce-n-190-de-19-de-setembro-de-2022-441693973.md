@@ -23,11 +23,25 @@ CONSIDERANDO a necessidade de suprir dotações orçamentárias, resolve:
 
 **Art. 1º** - Fica aberto o crédito adicional suplementar no valor de R$ 82.629,62 (oitenta e dois mil seiscentos e vinte e nove reais e sessenta e dois centavos)para as seguintes dotações em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>IMPRESSOS, FORMULÁRIOS E PAPÉIS</p></td>      <td rowspan="1" colspan="1"><p>13.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.015</p></td>      <td rowspan="1" colspan="1"><p>GÊNERO DE ALIMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>21.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.003</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>7.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.001</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - FUNCIONÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>7.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.002</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>17.757,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.003</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>8.771,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.01.003</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS JUDICIAIS</p></td>      <td rowspan="1" colspan="1"><p>2.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>82.629,62</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | **DESCRIÇÃO** | **VALOR** |
+| --- | --- | --- |
+| 6.3.1.3.01.01.002 | IMPRESSOS, FORMULÁRIOS E PAPÉIS | 13.000,00 |
+| 6.3.1.3.01.01.015 | GÊNERO DE ALIMENTAÇÃO | 5.000,00 |
+| 6.3.1.3.02.03.002 | DIÁRIAS - CONSELHEIROS | 21.100,00 |
+| 6.3.1.3.02.03.003 | DIÁRIAS - COLABORADORES | 7.500,00 |
+| 6.3.1.3.02.04.001 | PASSAGENS - FUNCIONÁRIOS | 7.500,00 |
+| 6.3.1.3.02.04.002 | PASSAGENS - CONSELHEIROS | 17.757,78 |
+| 6.3.1.3.02.04.003 | PASSAGENS - COLABORADORES | 8.771,84 |
+| 6.3.1.6.01.01.003 | DESPESAS JUDICIAIS | 2.000,00 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 82.629,62 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação parcial da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>12.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td>      <td rowspan="1" colspan="1"><p>MANUT. E CONS. DOS BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>70.629,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>82.629,62</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | **VALOR** |
+| --- | --- | --- |
+| 6.3.1.3.02.01.022 | DEMAIS SERVIÇOS PROFISSIONAIS | 12.000,00 |
+| 6.3.1.3.02.01.030 | MANUT. E CONS. DOS BENS IMÓVEIS | 70.629,62 |
+|  | TOTAL ANULAÇÃO | 82.629,62 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

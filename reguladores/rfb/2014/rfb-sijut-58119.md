@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58119/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58119/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58119"
-sha256_texto: "787fc46b9fc5d1f4d38108901ebf6dd7dcb2f28afc130c50a0078e7c160b1430"
+sha256_texto: "ed3fadf43d288d132d7a18b6ac9110ebdaf19f4de6510701c9a701bd125ad466"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 61, de 10 de novembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.289.154/0001-04</p>  		</td>  		<td>  			<p>VIPSERV  			GESTÃO EMPRESARIAL E CONSTRUÇÕES  LTDA</p>  		</td>  		<td>  			<p>10580.727773/2014-11</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 04.289.154/0001-04 | VIPSERV GESTÃO EMPRESARIAL E CONSTRUÇÕES LTDA | 10580.727773/2014-11 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

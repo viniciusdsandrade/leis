@@ -21,23 +21,64 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E TERRITÓRIOS, no uso 
 
 **Art. 1º** Transformar/Remanejar os Cargos em Comissão e Função Comissionada abaixo relacionados, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Sequencial</p></td><td><p>Nível CJ/FC Origem</p></td><td><p>Descrição CJ/FC Origem</p></td><td><p>Local. CJ/FC Origeml</p></td><td><p>Nível CJ/FC - Destino</p></td><td><p>Descrição CJ/FC- Destino.</p></td><td><p>Local CJ/FC. Destino.</p></td></tr><tr><td><p>1</p></td><td><p>5442</p></td><td><p>CJ-01</p></td><td><p>Assessor</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>CJ-01</p></td><td><p>Assessor</p></td><td><p>Coordenadoria de Sistemas e Estatísticas da 1ª Instância</p></td></tr><tr><td><p>2</p></td><td><p>5441</p></td><td><p>CJ-01</p></td><td><p>Assessor</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>CJ-01</p></td><td><p>Assessor</p></td><td><p>Assessoria da Secretaria Geral da Corregedoria</p></td></tr><tr><td><p>3</p></td><td><p>5440</p></td><td><p>CJ-01</p></td><td><p>Assessor</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>CJ-01</p></td><td><p>Assessor</p></td><td><p>Núcleo de Audiência de Custódia</p></td></tr><tr><td><p>4</p></td><td><p>5425</p></td><td><p>CJ-02</p></td><td><p>Assessor</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>CJ-02</p></td><td><p>Assessor</p></td><td><p>Secretaria Geral da Corregedoria</p></td></tr><tr><td><p>5</p></td><td><p>5445</p></td><td><p>CJ-01</p></td><td><p>Assessor</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>CJ-01</p></td><td><p>Assessor</p></td><td><p>Núcleo Permanente de Leilões Judiciais</p></td></tr><tr><td><p>6</p></td><td><p>5765</p></td><td><p>CJ-02</p></td><td><p>Assessor</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>CJ-02</p></td><td><p>Assessor</p></td><td><p>Núcleo de Audiência de Custódia</p></td></tr><tr><td><p>7</p></td><td><p>3014</p></td><td><p>CJ-03</p></td><td><p>Assessor</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>CJ-03</p></td><td><p>Assessor</p></td><td><p>Assessoria Jurídica da Corregedoria</p></td></tr><tr><td><p>8</p></td><td><p>2106</p></td><td><p>CJ-03</p></td><td><p>Assessor</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>CJ-03</p></td><td><p>Assessor</p></td><td><p>Assessoria Jurídica da Corregedoria</p></td></tr><tr><td><p>9</p></td><td><p>5762</p></td><td><p>CJ-03</p></td><td><p>Assessor</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>CJ-03</p></td><td><p>Secretário</p></td><td><p>Secretaria de Contas Judiciais</p></td></tr><tr><td><p>10</p></td><td><p>5398</p></td><td><p>CJ-02</p></td><td><p>Assessor</p></td><td><p>Assessoria Jurídica da Corregedoria</p></td><td><p>CJ-02</p></td><td><p>Assessor</p></td><td><p>Gabinete da Corregedoria</p></td></tr><tr><td><p>11</p></td><td><p>3396</p></td><td><p>CJ-02</p></td><td><p>Assessor</p></td><td><p>Assessoria Administrativa da Secretaria Geral da Corregedoria</p></td><td><p>CJ-02</p></td><td><p>Assessor</p></td><td><p>Secretaria de Administração de Mandados e Guarda de Bens Judiciais</p></td></tr><tr><td><p>12</p></td><td><p>5438</p></td><td><p>CJ-02</p></td><td><p>Secretário</p></td><td><p>Secretaria de Contas Judiciais</p></td><td><p>CJ-02</p></td><td><p>Assessor</p></td><td><p>Gabinete da Secretaria Geral da Corregedoria</p></td></tr><tr><td><p>13</p></td><td><p>3978</p></td><td><p>FC-05</p></td><td><p>FC-05</p></td><td><p>Secretaria Geral da Corregedoria</p></td><td><p>FC-05</p></td><td><p>FC-05</p></td><td><p>Coordenadoria de Apoio Extraordinário</p></td></tr></table>
+| Item | Sequencial | Nível CJ/FC Origem | Descrição CJ/FC Origem | Local. CJ/FC Origeml | Nível CJ/FC - Destino | Descrição CJ/FC- Destino. | Local CJ/FC. Destino. |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 5442 | CJ-01 | Assessor | Gabinete da Corregedoria | CJ-01 | Assessor | Coordenadoria de Sistemas e Estatísticas da 1ª Instância |
+| 2 | 5441 | CJ-01 | Assessor | Gabinete da Corregedoria | CJ-01 | Assessor | Assessoria da Secretaria Geral da Corregedoria |
+| 3 | 5440 | CJ-01 | Assessor | Gabinete da Corregedoria | CJ-01 | Assessor | Núcleo de Audiência de Custódia |
+| 4 | 5425 | CJ-02 | Assessor | Gabinete da Corregedoria | CJ-02 | Assessor | Secretaria Geral da Corregedoria |
+| 5 | 5445 | CJ-01 | Assessor | Gabinete da Corregedoria | CJ-01 | Assessor | Núcleo Permanente de Leilões Judiciais |
+| 6 | 5765 | CJ-02 | Assessor | Gabinete da Corregedoria | CJ-02 | Assessor | Núcleo de Audiência de Custódia |
+| 7 | 3014 | CJ-03 | Assessor | Gabinete da Corregedoria | CJ-03 | Assessor | Assessoria Jurídica da Corregedoria |
+| 8 | 2106 | CJ-03 | Assessor | Gabinete da Corregedoria | CJ-03 | Assessor | Assessoria Jurídica da Corregedoria |
+| 9 | 5762 | CJ-03 | Assessor | Gabinete da Corregedoria | CJ-03 | Secretário | Secretaria de Contas Judiciais |
+| 10 | 5398 | CJ-02 | Assessor | Assessoria Jurídica da Corregedoria | CJ-02 | Assessor | Gabinete da Corregedoria |
+| 11 | 3396 | CJ-02 | Assessor | Assessoria Administrativa da Secretaria Geral da Corregedoria | CJ-02 | Assessor | Secretaria de Administração de Mandados e Guarda de Bens Judiciais |
+| 12 | 5438 | CJ-02 | Secretário | Secretaria de Contas Judiciais | CJ-02 | Assessor | Gabinete da Secretaria Geral da Corregedoria |
+| 13 | 3978 | FC-05 | FC-05 | Secretaria Geral da Corregedoria | FC-05 | FC-05 | Coordenadoria de Apoio Extraordinário |
 
 **Art. 2º** Agregar os valores dos Cargos em Comissão abaixo relacionados, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>código CJ</p></td><td><p>nível CJ</p></td><td><p>descrição CJ</p></td><td><p>Localização CJ</p></td><td><p>valor R$</p></td></tr><tr><td><p>1</p></td><td><p>5411</p></td><td><p>CJ-02</p></td><td><p>Assessor</p></td><td><p>Secretaria de Recursos Humanos</p></td><td><p>R$ 11.382,88</p></td></tr><tr><td><p>2</p></td><td><p>5429</p></td><td><p>CJ-02</p></td><td><p>Assessor</p></td><td><p>Secretaria Geral do Tribunal de Justiça do Distrito Federal e dos Territórios</p></td><td><p>R$ 11.382,88</p></td></tr><tr><td><p>3</p></td><td><p>5399</p></td><td><p>CJ-02</p></td><td><p>Assessor Jurídico</p></td><td><p>Assessoria Jurídica da Corregedoria</p></td><td><p>R$ 11.382,88</p></td></tr><tr><td><p>4</p></td><td><p>5409</p></td><td><p>CJ-02</p></td><td><p>Assessor</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>R$ 11.382,88</p></td></tr><tr><td><p>saldo decorrente do aproveitamento de valores, efetuado conforme artigo 7ºda Portaria GPR n. 301, de 17/02/2020, publicada no DOU de 19/02/2020, Seção 1, fls. 165.</p></td><td><p>R$ 1.205,54</p></td></tr><tr><td><p>Total</p></td><td><p>R$ 46.737,06</p></td></tr></table>
+| item | código CJ | nível CJ | descrição CJ | Localização CJ | valor R$ |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 5411 | CJ-02 | Assessor | Secretaria de Recursos Humanos | R$ 11.382,88 |
+| 2 | 5429 | CJ-02 | Assessor | Secretaria Geral do Tribunal de Justiça do Distrito Federal e dos Territórios | R$ 11.382,88 |
+| 3 | 5399 | CJ-02 | Assessor Jurídico | Assessoria Jurídica da Corregedoria | R$ 11.382,88 |
+| 4 | 5409 | CJ-02 | Assessor | Gabinete da Corregedoria | R$ 11.382,88 |
+| saldo decorrente do aproveitamento de valores, efetuado conforme artigo 7ºda Portaria GPR n. 301, de 17/02/2020, publicada no DOU de 19/02/2020, Seção 1, fls. 165. | R$ 1.205,54 |  |  |  |  |
+| Total | R$ 46.737,06 |  |  |  |  |
 
 **Art. 3º** Utilizar o valor total especificado no artigo 2º para criação dos Cargos em Comissão abaixo relacionados, destinando-os conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>nível CJ</p></td><td><p>descrição CJ</p></td><td><p>Localização CJ</p></td><td><p>valor R$</p></td></tr><tr><td><p>1</p></td><td><p>CJ-01</p></td><td><p>Assessor</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>R$ 9.216,74</p></td></tr><tr><td><p>2</p></td><td><p>CJ-01</p></td><td><p>Assessor</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>R$ 9.216,74</p></td></tr><tr><td><p>3</p></td><td><p>CJ-01</p></td><td><p>Assessor</p></td><td><p>Assessoria Jurídica da Corregedoria</p></td><td><p>R$ 9.216,74</p></td></tr><tr><td><p>4</p></td><td><p>CJ-01</p></td><td><p>Assessor</p></td><td><p>Gabinete da Secretaria Geral da Corregedoria</p></td><td><p>R$ 9.216,74</p></td></tr><tr><td><p>5</p></td><td><p>CJ-01</p></td><td><p>Assessor</p></td><td><p>Coordenadoria de Apoio Extraordinário</p></td><td><p>R$ 9.216,74</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 46.083,70</p></td></tr><tr><td><p>SALDO</p></td><td><p>R$ 653,36</p></td></tr></table>
+| item | nível CJ | descrição CJ | Localização CJ | valor R$ |
+| --- | --- | --- | --- | --- |
+| 1 | CJ-01 | Assessor | Gabinete da Corregedoria | R$ 9.216,74 |
+| 2 | CJ-01 | Assessor | Gabinete da Corregedoria | R$ 9.216,74 |
+| 3 | CJ-01 | Assessor | Assessoria Jurídica da Corregedoria | R$ 9.216,74 |
+| 4 | CJ-01 | Assessor | Gabinete da Secretaria Geral da Corregedoria | R$ 9.216,74 |
+| 5 | CJ-01 | Assessor | Coordenadoria de Apoio Extraordinário | R$ 9.216,74 |
+| TOTAL | R$ 46.083,70 |  |  |  |
+| SALDO | R$ 653,36 |  |  |  |
 
 **Art. 4º** Agregar os valores das Funções Comissionadas abaixo relacionados, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>código FC</p></td><td><p>nível FC</p></td><td><p>descrição FC</p></td><td><p>Localização FC</p></td><td><p>valor R$</p></td></tr><tr><td><p>1</p></td><td><p>4402</p></td><td><p>FC-01</p></td><td><p>FC-01</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>R$ 1.019,17</p></td></tr><tr><td><p>2</p></td><td><p>2486</p></td><td><p>FC-03</p></td><td><p>FC-03</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>R$ 1.379,07</p></td></tr><tr><td><p>3</p></td><td><p>4382</p></td><td><p>FC-03</p></td><td><p>FC-03</p></td><td><p>Gabinete da Corregedoria</p></td><td><p>R$ 1.379,07</p></td></tr><tr><td><p>4</p></td><td><p>1190</p></td><td><p>FC-05</p></td><td><p>FC-05</p></td><td><p>Assessoria Administrativa da Secretaria Geral da Corregedoria</p></td><td><p>R$ 2.232,38</p></td></tr><tr><td><p>Total</p></td><td><p>R$ 6.009,69</p></td></tr></table>
+| item | código FC | nível FC | descrição FC | Localização FC | valor R$ |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 4402 | FC-01 | FC-01 | Gabinete da Corregedoria | R$ 1.019,17 |
+| 2 | 2486 | FC-03 | FC-03 | Gabinete da Corregedoria | R$ 1.379,07 |
+| 3 | 4382 | FC-03 | FC-03 | Gabinete da Corregedoria | R$ 1.379,07 |
+| 4 | 1190 | FC-05 | FC-05 | Assessoria Administrativa da Secretaria Geral da Corregedoria | R$ 2.232,38 |
+| Total | R$ 6.009,69 |  |  |  |  |
 
 **Art. 5º** Utilizar o valor total especificado no artigo 4º para criação das Funções Comissionadas abaixo relacionados, destinando-os conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>nível FC</p></td><td><p>descrição FC</p></td><td><p>Localização FC</p></td><td><p>valor R$</p></td></tr><tr><td><p>1</p></td><td><p>FC-04</p></td><td><p>FC-04</p></td><td><p>Assessoria Administrativa da Secretaria Geral da Corregedoria</p></td><td><p>R$ 1.939,89</p></td></tr><tr><td><p>2</p></td><td><p>FC-04</p></td><td><p>FC-04</p></td><td><p>Assessoria Administrativa da Secretaria Geral da Corregedoria</p></td><td><p>R$ 1.939,89</p></td></tr><tr><td><p>3</p></td><td><p>FC-04</p></td><td><p>FC-04</p></td><td><p>Núcleo de Estatística da Primeira Instância</p></td><td><p>R$ 1.939,89</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 5.819,67</p></td></tr><tr><td><p>SALDO</p></td><td><p>R$ 190,02</p></td></tr></table>
+| item | nível FC | descrição FC | Localização FC | valor R$ |
+| --- | --- | --- | --- | --- |
+| 1 | FC-04 | FC-04 | Assessoria Administrativa da Secretaria Geral da Corregedoria | R$ 1.939,89 |
+| 2 | FC-04 | FC-04 | Assessoria Administrativa da Secretaria Geral da Corregedoria | R$ 1.939,89 |
+| 3 | FC-04 | FC-04 | Núcleo de Estatística da Primeira Instância | R$ 1.939,89 |
+| TOTAL | R$ 5.819,67 |  |  |  |
+| SALDO | R$ 190,02 |  |  |  |
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

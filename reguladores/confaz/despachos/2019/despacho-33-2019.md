@@ -27,6 +27,8 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Flextotal Sistemas Ltda</p> <p>Rua Nereu Ramos, Sala 02, 2209D, Universitário</p> <p>Chapecó/SC</p> <p>CEP: 89.812-111</p> </td> <td> <p>08.930.074/0001-39</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3162019</p> <p>Nome: PDVFlex</p> <p>Versão: 3.0.0.0</p> <p>Código MD5: D74D1AD9C2ED406FBB1547C79452CF02</p> <p>Data do término da análise: 29/05/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Flextotal Sistemas Ltda<br>Rua Nereu Ramos, Sala 02, 2209D, Universitário<br>Chapecó/SC<br>CEP: 89.812-111 | 08.930.074/0001-39 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3162019<br>Nome: PDVFlex<br>Versão: 3.0.0.0<br>Código MD5: D74D1AD9C2ED406FBB1547C79452CF02<br>Data do término da análise: 29/05/2019 |
 
 BRUNO PESSANHA NEGRIS

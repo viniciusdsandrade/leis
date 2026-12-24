@@ -103,18 +103,44 @@ IV - outros critérios que considerar necessário para controle do parcelamento.
 
 **Cláusula oitava** Este convênio entra em vigor na data da publicação de sua ratificação nacional.
 
-<table><tbody><tr><td colspan="6"> <p>ANEXO I - PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS<br> COMPOSTOS DE IMPOSTO E MULTA</p> </td> </tr><tr><td rowspan="2"> <p>PERÍODO DE ADESÃO</p> </td> <td colspan="5"> <p>PRAZO DE PAGAMENTO</p> </td> </tr><tr><td> <p>À VISTA</p> </td> <td> <p>DE 2 A 12 PARCELAS</p> </td> <td> <p>DE 13 A 30 PARCELAS</p> </td> <td> <p>DE 31 A 60 PARCELAS</p> </td> <td> <p>DE 61 A 120 PARCELAS</p> </td> </tr><tr><td> <p>De 03/04 a 31/05/2017</p> </td> <td> <p>100%</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>60%</p> </td> </tr><tr><td> <p>De 01/06 a 31/08/2017</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>55%</p> </td> </tr><tr><td> <p>De 01/09 a 30/11/2017</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>75%</p> </td> <td> <p>50%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="6">ANEXO I - PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS<br>COMPOSTOS DE IMPOSTO E MULTA</td></tr>
+<tr><td rowspan="2">PERÍODO DE ADESÃO</td><td colspan="5">PRAZO DE PAGAMENTO</td></tr>
+<tr><td>À VISTA</td><td>DE 2 A 12 PARCELAS</td><td>DE 13 A 30 PARCELAS</td><td>DE 31 A 60 PARCELAS</td><td>DE 61 A 120 PARCELAS</td></tr>
+<tr><td>De 03/04 a 31/05/2017</td><td>100%</td><td>95%</td><td>90%</td><td>85%</td><td>60%</td></tr>
+<tr><td>De 01/06 a 31/08/2017</td><td>95%</td><td>90%</td><td>85%</td><td>80%</td><td>55%</td></tr>
+<tr><td>De 01/09 a 30/11/2017</td><td>90%</td><td>85%</td><td>80%</td><td>75%</td><td>50%</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="5"> <p>ANEXO II - PERCENTUAIS DE REDUÇÃO DA MULTA PARA DÉBITOS<br> COMPOSTOS APENAS DE MULTA</p> </td> </tr><tr><td rowspan="2"> <p>PERÍODO DE ADESÃO</p> </td> <td colspan="4"> <p>PRAZO DE PAGAMENTO</p> </td> </tr><tr><td> <p>À VISTA</p> </td> <td> <p>DE 2 A 12 PARCELAS</p> </td> <td> <p>DE 13 A 30 PARCELAS</p> </td> <td> <p>DE 31 A 60 PARCELAS</p> </td> </tr><tr><td> <p>De 03/04 a 31/05/2017</p> </td> <td> <p>95%</p> </td> <td> <p>85%</p> </td> <td> <p>70%</p> </td> <td> <p>50%</p> </td> </tr><tr><td> <p>De 01/06 a 31/08/2017</p> </td> <td> <p>90%</p> </td> <td> <p>80%</p> </td> <td> <p>65%</p> </td> <td> <p>45%</p> </td> </tr><tr><td> <p>De 01/09 a 30/11/2017</p> </td> <td> <p>85%</p> </td> <td> <p>75%</p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5">ANEXO II - PERCENTUAIS DE REDUÇÃO DA MULTA PARA DÉBITOS<br>COMPOSTOS APENAS DE MULTA</td></tr>
+<tr><td rowspan="2">PERÍODO DE ADESÃO</td><td colspan="4">PRAZO DE PAGAMENTO</td></tr>
+<tr><td>À VISTA</td><td>DE 2 A 12 PARCELAS</td><td>DE 13 A 30 PARCELAS</td><td>DE 31 A 60 PARCELAS</td></tr>
+<tr><td>De 03/04 a 31/05/2017</td><td>95%</td><td>85%</td><td>70%</td><td>50%</td></tr>
+<tr><td>De 01/06 a 31/08/2017</td><td>90%</td><td>80%</td><td>65%</td><td>45%</td></tr>
+<tr><td>De 01/09 a 30/11/2017</td><td>85%</td><td>75%</td><td>60%</td><td>40%</td></tr>
+</table>
 
 Acrescido o Anexo III pelo Conv. ICMS 67/17 para aplicação exclusiva ao CE, efeitos a partir de 11.07.17.
 
 ANEXO III - PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS COMPOSTOS DE IMPOSTO E MULTA, APLICÁVEIS AO ESTADO DO CEARÁ
 
-<table><tbody><tr><td> <p>PERÍODO DE ADESÃO</p> </td> <td colspan="5"> <p>PRAZO DE PAGAMENTO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>À VISTA</p> </td> <td> <p>DE 2 A 12 PARCELAS</p> </td> <td> <p>DE 13 A 30 PARCELAS</p> </td> <td> <p>DE 31 A 60 PARCELAS</p> </td> <td> <p>DE 61 A 120 PARCELAS</p> </td> </tr><tr><td> <p>De 01/06 a 30/06/2017</p> </td> <td> <p>100%</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>60%</p> </td> </tr><tr><td> <p>De 01/07 a 31/07/2017</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>55%</p> </td> </tr><tr><td> <p>De 01/08 a 30/11/2017</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>75%</p> </td> <td> <p>50%</p> </td> </tr></tbody></table>
+<table>
+<tr><td>PERÍODO DE ADESÃO</td><td colspan="5">PRAZO DE PAGAMENTO</td></tr>
+<tr><td></td><td>À VISTA</td><td>DE 2 A 12 PARCELAS</td><td>DE 13 A 30 PARCELAS</td><td>DE 31 A 60 PARCELAS</td><td>DE 61 A 120 PARCELAS</td></tr>
+<tr><td>De 01/06 a 30/06/2017</td><td>100%</td><td>95%</td><td>90%</td><td>85%</td><td>60%</td></tr>
+<tr><td>De 01/07 a 31/07/2017</td><td>95%</td><td>90%</td><td>85%</td><td>80%</td><td>55%</td></tr>
+<tr><td>De 01/08 a 30/11/2017</td><td>90%</td><td>85%</td><td>80%</td><td>75%</td><td>50%</td></tr>
+</table>
 
 Acrescido o Anexo IV pelo Conv. ICMS 67/17 para aplicação exclusiva ao CE, efeitos a partir de 11.07.17.
 
 ANEXO IV - PERCENTUAIS DE REDUÇÃO DA MULTA PARA DÉBITOS COMPOSTOS APENAS DE MULTA, APLICÁVEIS AO ESTADO DO CEARÁ
 
-<table><tbody><tr><td> <p>PERÍODO DE ADESÃO</p> </td> <td colspan="4"> <p>PRAZO DE PAGAMENTO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>À VISTA</p> </td> <td> <p>DE 2 A 12 PARCELAS</p> </td> <td> <p>DE 13 A 30 PARCELAS</p> </td> <td> <p>DE 31 A 60 PARCELAS</p> </td> </tr><tr><td> <p>De 01/06 a 30/06/2017</p> </td> <td> <p>95%</p> </td> <td> <p>85%</p> </td> <td> <p>70%</p> </td> <td> <p>50%</p> </td> </tr><tr><td> <p>De 01/07 a 31/07/2017</p> </td> <td> <p>90%</p> </td> <td> <p>80%</p> </td> <td> <p>75%</p> </td> <td> <p>65%</p> </td> </tr><tr><td> <p>De 01/08 a 30/11/2017</p> </td> <td> <p>85%</p> </td> <td> <p>75%</p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> </tr></tbody></table>
+<table>
+<tr><td>PERÍODO DE ADESÃO</td><td colspan="4">PRAZO DE PAGAMENTO</td></tr>
+<tr><td></td><td>À VISTA</td><td>DE 2 A 12 PARCELAS</td><td>DE 13 A 30 PARCELAS</td><td>DE 31 A 60 PARCELAS</td></tr>
+<tr><td>De 01/06 a 30/06/2017</td><td>95%</td><td>85%</td><td>70%</td><td>50%</td></tr>
+<tr><td>De 01/07 a 31/07/2017</td><td>90%</td><td>80%</td><td>75%</td><td>65%</td></tr>
+<tr><td>De 01/08 a 30/11/2017</td><td>85%</td><td>75%</td><td>60%</td><td>40%</td></tr>
+</table>

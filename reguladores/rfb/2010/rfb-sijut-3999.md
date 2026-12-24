@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3999/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3999/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3999"
-sha256_texto: "04b34f905e4c884a1afcfc6746116cdebc8f782627faa8a571569a48f0357c1c"
+sha256_texto: "5037c253986f0d66dcfdc23926bb1a7ca1c2f1c9f40a868faf6f2a0e9364f3b2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 20, de 15 de outubro de 2010
@@ -31,4 +31,72 @@ ANEXO ÚNICO
 
 Nome do veículo: Mega Low Entry Versão: UrbanoCapacidade de transporte: 29 (vinte e nove) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão (diesel) Cilindradas: 7.140 cm³ Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda. Ano/modelo: 2010/2010 Nome do veículo: Spectrum Road 330 Versão: Rodoviário Capacidade de transporte: 49 (quarenta e nove) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão (diesel) Cilindradas: 7.118 cm³ Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda. Ano/modelo: 2010/2010 Nome do veículo: Spectrum Road 350 Versão: Rodoviário Capacidade de transporte: 47 (quarenta e sete) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão (diesel) Cilindradas: 7.118 cm³ Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda. Ano/modelo: 2010/2010 Nome do veículo: Spectrum Road 370 Versão: Rodoviário Capacidade de transporte: 51 (cinquenta e uma) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão (diesel) Cilindradas: 8.270 cm³ Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda. Ano/modelo: 2010/2010 Nome do veículo: Spectrum Class Versão: Rodoviário Capacidade de transporte: 45 (quarenta e cinco) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão (diesel) Cilindradas: 4.249 cm³ Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda. Ano/modelo: 2010/2010
 
-<table>        <tbody>          <tr>            <td>              <p>Nome               do veículo: Mega Low Entry<br>              Versão: UrbanoCapacidade de transporte: 29 (vinte e nove) pessoas               sentadas, incluindo o condutor<br>              Tipo de Ignição: por compressão (diesel)<br>              Cilindradas: 7.140 cm³<br>              Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda.<br>              Ano/modelo: 2010/2010</p>            </td>          </tr>          <tr>            <td>              <p>Nome               do veículo: Spectrum Road 330<br>              Versão: Rodoviário<br>              Capacidade de transporte: 49 (quarenta e nove) pessoas sentadas,               incluindo o condutor<br>              Tipo de Ignição: por compressão (diesel)<br>              Cilindradas: 7.118 cm³<br>              Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda.<br>              Ano/modelo: 2010/2010</p>            </td>          </tr>          <tr>            <td>              <p>Nome               do veículo: Spectrum Road 350<br>              Versão: Rodoviário<br>              Capacidade de transporte: 47 (quarenta e sete) pessoas sentadas,               incluindo o condutor<br>              Tipo de Ignição: por compressão (diesel)<br>              Cilindradas: 7.118 cm³<br>              Marca: Neobus<br>              Fabricante: San Marino Ônibus e Implementos Ltda.<br>              Ano/modelo: 2010/2010</p>            </td>          </tr>          <tr>            <td>              <p>Nome               do veículo: Spectrum Road 370<br>              Versão: Rodoviário<br>              Capacidade de transporte: 51 (cinquenta e uma) pessoas sentadas,               incluindo o condutor<br>              Tipo de Ignição: por compressão (diesel)<br>              Cilindradas: 8.270 cm³ Marca: Neobus<br>              Fabricante: San Marino Ônibus e Implementos Ltda.<br>              Ano/modelo: 2010/2010</p>            </td>          </tr>          <tr>            <td>              <p>Nome               do veículo: Spectrum Class<br>              Versão: Rodoviário<br>              Capacidade de transporte: 45 (quarenta e cinco) pessoas sentadas,               incluindo o condutor<br>              Tipo de Ignição: por compressão (diesel)<br>              Cilindradas: 4.249 cm³<br>              Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda.<br>              Ano/modelo: 2010/2010</p>            </td>          </tr>        </tbody>      </table>
+Nome do veículo: Mega Low Entry
+
+Versão: UrbanoCapacidade de transporte: 29 (vinte e nove) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão (diesel)
+
+Cilindradas: 7.140 cm³
+
+Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda.
+
+Ano/modelo: 2010/2010
+
+Nome do veículo: Spectrum Road 330
+
+Versão: Rodoviário
+
+Capacidade de transporte: 49 (quarenta e nove) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão (diesel)
+
+Cilindradas: 7.118 cm³
+
+Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda.
+
+Ano/modelo: 2010/2010
+
+Nome do veículo: Spectrum Road 350
+
+Versão: Rodoviário
+
+Capacidade de transporte: 47 (quarenta e sete) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão (diesel)
+
+Cilindradas: 7.118 cm³
+
+Marca: Neobus
+
+Fabricante: San Marino Ônibus e Implementos Ltda.
+
+Ano/modelo: 2010/2010
+
+Nome do veículo: Spectrum Road 370
+
+Versão: Rodoviário
+
+Capacidade de transporte: 51 (cinquenta e uma) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão (diesel)
+
+Cilindradas: 8.270 cm³ Marca: Neobus
+
+Fabricante: San Marino Ônibus e Implementos Ltda.
+
+Ano/modelo: 2010/2010
+
+Nome do veículo: Spectrum Class
+
+Versão: Rodoviário
+
+Capacidade de transporte: 45 (quarenta e cinco) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão (diesel)
+
+Cilindradas: 4.249 cm³
+
+Marca: Neobus Fabricante: San Marino Ônibus e Implementos Ltda.
+
+Ano/modelo: 2010/2010

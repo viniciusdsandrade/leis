@@ -45,6 +45,36 @@ TABELA VI
 
 PERCENTUAIS DE MARGEM DE VALOR AGREGADO PELA REFINARIA, APLICÁVEIS EM FUNÇÃO DA UNIDADE FEDERADA DESTINATÁRIA
 
-<table><tr><td colspan="3">               <p>      Gás Liqüefeito de Petróleo     </p>    </td>   </tr><tr><td>               <p>      Unidades Federadas     </p>    </td>    <td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      AC     </p>    </td>    <td>               <p>      362,62%     </p>    </td>    <td>               <p>      441,38%     </p>    </td>   </tr><tr><td>               <p>      AL     </p>    </td>    <td>               <p>      248,54%     </p>    </td>    <td>               <p>      290,46%     </p>    </td>   </tr><tr><td>               <p>      AM     </p>    </td>    <td>               <p>      253,62%     </p>    </td>    <td>               <p>      313,83%     </p>    </td>   </tr><tr><td>               <p>      AP     </p>    </td>    <td>               <p>      353,72%     </p>    </td>    <td>               <p>      408,28%     </p>    </td>   </tr><tr><td>               <p>      BA     </p>    </td>    <td>               <p>      251,59%     </p>    </td>    <td>               <p>      293,87%     </p>    </td>   </tr><tr><td>               <p>      CE     </p>    </td>    <td>               <p>      244,05%     </p>    </td>    <td>               <p>      302,63%     </p>    </td>   </tr><tr><td>               <p>      DF     </p>    </td>    <td>               <p>      282,88%     </p>    </td>    <td>               <p>      328,92%     </p>    </td>   </tr><tr><td>               <p>      ES     </p>    </td>    <td>               <p>      259,41%     </p>    </td>    <td>               <p>      302,63%     </p>    </td>   </tr><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      293,74%     </p>    </td>    <td>               <p>      341,09%     </p>    </td>   </tr><tr><td>               <p>      MA     </p>    </td>    <td>               <p>      256,53%     </p>    </td>    <td>               <p>      317,23%     </p>    </td>   </tr><tr><td>               <p>      MG     </p>    </td>    <td>               <p>      250,72%     </p>    </td>    <td>               <p>      292,89%     </p>    </td>   </tr><tr><td>               <p>      MS     </p>    </td>    <td>               <p>      310,26%     </p>    </td>    <td>               <p>      359,59%     </p>    </td>   </tr><tr><td>               <p>      MT     </p>    </td>    <td>               <p>      329,34%     </p>    </td>    <td>               <p>      402,43%     </p>    </td>   </tr><tr><td>               <p>      PA     </p>    </td>    <td>               <p>      272,88%     </p>    </td>    <td>               <p>      317,72%     </p>    </td>   </tr><tr><td>               <p>      PB     </p>    </td>    <td>               <p>      262,77%     </p>    </td>    <td>               <p>      324,54%     </p>    </td>   </tr><tr><td>               <p>      PE     </p>    </td>    <td>               <p>      237,24%     </p>    </td>    <td>               <p>      277,80%     </p>    </td>   </tr><tr><td>               <p>      PI     </p>    </td>    <td>               <p>      287,74%     </p>    </td>    <td>               <p>      353,75%     </p>    </td>   </tr><tr><td>               <p>      PR     </p>    </td>    <td>               <p>      238,98%     </p>    </td>    <td>               <p>      279,75%     </p>    </td>   </tr><tr><td>               <p>      RJ     </p>    </td>    <td>               <p>      224,64%     </p>    </td>    <td>               <p>      263,68%     </p>    </td>   </tr><tr><td>               <p>      RN     </p>    </td>    <td>               <p>      243,64%     </p>    </td>    <td>               <p>      302,14%     </p>    </td>   </tr><tr><td>               <p>      RO     </p>    </td>    <td>               <p>      321,56%     </p>    </td>    <td>               <p>      372,25%     </p>    </td>   </tr><tr><td>               <p>      RR     </p>    </td>    <td>               <p>      287,74%     </p>    </td>    <td>               <p>      353,75%     </p>    </td>   </tr><tr><td>               <p>      RS     </p>    </td>    <td>               <p>      241,74%     </p>    </td>    <td>               <p>      286,08%     </p>    </td>   </tr><tr><td>               <p>      SC     </p>    </td>    <td>               <p>      252,46%     </p>    </td>    <td>               <p>      294,84%     </p>    </td>   </tr><tr><td>               <p>      SE     </p>    </td>    <td>               <p>      228,55%     </p>    </td>    <td>               <p>      268,06%     </p>    </td>   </tr><tr><td>               <p>      SP     </p>    </td>    <td>               <p>      230,29%     </p>    </td>    <td>               <p>      270,01%     </p>    </td>   </tr><tr><td>               <p>      TO     </p>    </td>    <td>               <p>      323,29%     </p>    </td>    <td>               <p>      374,20%     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">Gás Liqüefeito de Petróleo</td></tr>
+<tr><td>Unidades Federadas</td><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>AC</td><td>362,62%</td><td>441,38%</td></tr>
+<tr><td>AL</td><td>248,54%</td><td>290,46%</td></tr>
+<tr><td>AM</td><td>253,62%</td><td>313,83%</td></tr>
+<tr><td>AP</td><td>353,72%</td><td>408,28%</td></tr>
+<tr><td>BA</td><td>251,59%</td><td>293,87%</td></tr>
+<tr><td>CE</td><td>244,05%</td><td>302,63%</td></tr>
+<tr><td>DF</td><td>282,88%</td><td>328,92%</td></tr>
+<tr><td>ES</td><td>259,41%</td><td>302,63%</td></tr>
+<tr><td>GO</td><td>293,74%</td><td>341,09%</td></tr>
+<tr><td>MA</td><td>256,53%</td><td>317,23%</td></tr>
+<tr><td>MG</td><td>250,72%</td><td>292,89%</td></tr>
+<tr><td>MS</td><td>310,26%</td><td>359,59%</td></tr>
+<tr><td>MT</td><td>329,34%</td><td>402,43%</td></tr>
+<tr><td>PA</td><td>272,88%</td><td>317,72%</td></tr>
+<tr><td>PB</td><td>262,77%</td><td>324,54%</td></tr>
+<tr><td>PE</td><td>237,24%</td><td>277,80%</td></tr>
+<tr><td>PI</td><td>287,74%</td><td>353,75%</td></tr>
+<tr><td>PR</td><td>238,98%</td><td>279,75%</td></tr>
+<tr><td>RJ</td><td>224,64%</td><td>263,68%</td></tr>
+<tr><td>RN</td><td>243,64%</td><td>302,14%</td></tr>
+<tr><td>RO</td><td>321,56%</td><td>372,25%</td></tr>
+<tr><td>RR</td><td>287,74%</td><td>353,75%</td></tr>
+<tr><td>RS</td><td>241,74%</td><td>286,08%</td></tr>
+<tr><td>SC</td><td>252,46%</td><td>294,84%</td></tr>
+<tr><td>SE</td><td>228,55%</td><td>268,06%</td></tr>
+<tr><td>SP</td><td>230,29%</td><td>270,01%</td></tr>
+<tr><td>TO</td><td>323,29%</td><td>374,20%</td></tr>
+</table>
 
 Obs: Quando o sujeito passivo por substituição for estabelecimento distribuidor a margem de valor agregado será fixada pela unidade federada de destino.

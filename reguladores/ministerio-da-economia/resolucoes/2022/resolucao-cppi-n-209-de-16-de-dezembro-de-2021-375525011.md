@@ -41,4 +41,6 @@ Secretária Especial do Programa de Parcerias de Investimentos do Ministério da
 
 CRONOGRAMA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nova Concessão</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de publicação de edital</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de leilão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BR-101/RJ - trecho entre a divisa dos Estados do Rio de Janeiro e Espírito Santo até a Ponte Presidente Costa e Silva</p></td>      <td rowspan="1" colspan="1"><p>3º Trimestre de 2023</p></td>      <td rowspan="1" colspan="1"><p>4º Trimestre de 2023</p></td>     </tr>    </tbody>   </table>
+| Nova Concessão | Estimativa de publicação de edital | Estimativa de leilão |
+| --- | --- | --- |
+| BR-101/RJ - trecho entre a divisa dos Estados do Rio de Janeiro e Espírito Santo até a Ponte Presidente Costa e Silva | 3º Trimestre de 2023 | 4º Trimestre de 2023 |

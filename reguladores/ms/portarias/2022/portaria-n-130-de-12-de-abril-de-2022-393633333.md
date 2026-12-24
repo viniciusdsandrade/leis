@@ -39,7 +39,15 @@ BANCO DE TECIDO MÚSCULO ESQUELÉTICO: 24.15
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 52 05 SP 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Irmandade Santa Casa de Misericórdia de São Paulo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 62.779.145/0001-90.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2688689.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Dr. Cesário Mota Júnior - Vila Buarque - CEP 01221-020 - São Paulo - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 52 05 SP 17
+
+I - Denominação: Irmandade Santa Casa de Misericórdia de São Paulo.
+
+II - CNPJ: 62.779.145/0001-90.
+
+III - CNES: 2688689.
+
+IV - Endereço: Rua Dr. Cesário Mota Júnior - Vila Buarque - CEP 01221-020 - São Paulo - SP.
 
 **Art. 2°** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos.
 

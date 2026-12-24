@@ -37,7 +37,15 @@ CORAÇÃO: 24.11
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 03 04 PR 01</p></td></tr><tr><td><p>I - denominação: Instituto Policlínica PB/ Policlínica Pato Branco</p></td></tr><tr><td><p>II - CNPJ: 12.651.010/0001-76</p></td></tr><tr><td><p>III - CNES: 0017868</p></td></tr><tr><td><p>IV - endereço: Rua Pedro Ramires de Mello, nº 361, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250.</p></td></tr></table>
+Nº do SNT: 2 03 04 PR 01
+
+I - denominação: Instituto Policlínica PB/ Policlínica Pato Branco
+
+II - CNPJ: 12.651.010/0001-76
+
+III - CNES: 0017868
+
+IV - endereço: Rua Pedro Ramires de Mello, nº 361, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,23 @@ CORAÇÃO: 24.11
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 03 04 PR 01</p></td></tr><tr><td><p>I - responsável técnico: Paulo Giublin, cirurgião cardiovascular, CRM 9449;</p></td></tr><tr><td><p>II - membro: Rinaldo Wolker, cirurgião vascular, CRM 14714;</p></td></tr><tr><td><p>III - membro: Almir Antônio Molossi, anestesiologista, CRM 10630;</p></td></tr><tr><td><p>IV - membro: Ivaí Saião Aranha Falcão Azevedo, anestesiologista, CRM 18429;</p></td></tr><tr><td><p>V - membro: Paulo Tarso Furtado, cardiologista, CRM 7241;</p></td></tr><tr><td><p>VI - membro: Luiz Fernando Morrone, hemodinamicista, CRM 15442;</p></td></tr><tr><td><p>VII - membro: Caetano Sartori, hemodinamicista, CRM 15666;</p></td></tr><tr><td><p>VIII - membro: Fernando Florentino Ferreira, anestesiologista, CRM 28093.</p></td></tr></table>
+Nº do SNT: 1 03 04 PR 01
+
+I - responsável técnico: Paulo Giublin, cirurgião cardiovascular, CRM 9449;
+
+II - membro: Rinaldo Wolker, cirurgião vascular, CRM 14714;
+
+III - membro: Almir Antônio Molossi, anestesiologista, CRM 10630;
+
+IV - membro: Ivaí Saião Aranha Falcão Azevedo, anestesiologista, CRM 18429;
+
+V - membro: Paulo Tarso Furtado, cardiologista, CRM 7241;
+
+VI - membro: Luiz Fernando Morrone, hemodinamicista, CRM 15442;
+
+VII - membro: Caetano Sartori, hemodinamicista, CRM 15666;
+
+VIII - membro: Fernando Florentino Ferreira, anestesiologista, CRM 28093.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

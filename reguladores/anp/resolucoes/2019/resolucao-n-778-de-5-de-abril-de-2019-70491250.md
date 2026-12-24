@@ -299,31 +299,284 @@ Especificações dos combustíveis de aviação
 
 Tabela I - Especificação do QAV-1 e QAV-C (1).
 
-<table><tr></tr><tr><td><p>CARACTERÍSTICA</p></td><td><p>UNIDADE</p></td><td><p>LIMITE</p></td><td><p>MÉTODOS</p></td></tr><tr><td></td><td></td><td></td><td><p>ABNT NBR</p></td><td><p>EI</p></td><td><p>ASTM</p></td></tr><tr><td><p>APARÊNCIA</p></td><td></td></tr><tr><td><p>Aspecto</p></td><td><p>-</p></td><td><p>claro, límpido e isento de água não dissolvida e material sólido à temperatura ambiente</p></td><td><p>14954 (2)</p></td><td></td><td><p>D4176 (2)</p></td></tr><tr><td><p>Cor (3)</p></td><td><p>-</p></td><td><p>Anotar</p></td><td><p>14921</p><p>-</p></td><td></td><td><p>D156</p><p>D6045</p></td></tr><tr><td><p>Partículas contaminantes, máx. (4)</p></td><td><p>mg/l</p></td><td><p>1,0</p></td><td><p>-</p></td><td><p>IP 423</p><p>IP 216</p></td><td><p>D5452</p><p>D2276</p></td></tr><tr><td><p>COMPOSIÇÃO</p></td></tr><tr><td><p>Acidez total, máx.</p></td><td><p>mgKOH/g</p></td><td><p>0,015</p></td><td><p>-</p></td><td><p>IP 354</p></td><td><p>D3242</p></td></tr><tr><td><p>Aromáticos, máx.</p><p>(5)</p></td><td><p>% volume</p></td><td><p>25,0</p></td><td><p>14932</p></td><td><p>IP 156</p></td><td><p>D1319</p></td></tr><tr><td></td><td><p>% volume</p></td><td><p>26,5</p></td><td><p>-</p></td><td><p>IP 436</p></td><td><p>D6379</p></td></tr><tr><td><p>Enxofre total, máx.</p></td><td><p>% massa</p></td><td><p>0,30</p></td><td><p>14533</p></td><td><p>IP 336</p></td><td><p>D1266</p><p>D2622</p><p>D4294</p><p>D5453</p></td></tr><tr><td><p>Enxofre mercaptídico, máx. ou</p><p>Ensaio Doctor (6)</p></td><td><p>% massa</p></td><td><p>0,0030</p></td><td><p>6298</p></td><td><p>IP 342</p></td><td><p>D3227</p></td></tr><tr><td></td><td><p>-</p></td><td><p>negativo</p></td><td><p>5275</p></td><td></td><td><p>D4952</p></td></tr><tr><td><p>COMPONENTES NA EXPEDIÇÃO DA REFINARIA PRODUTORA (7)</p></td></tr><tr><td><p>Fração hidroprocessada</p></td><td><p>% volume</p></td><td><p>anotar</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Fração severamente hidroprocessada (8)</p></td><td><p>% volume</p></td><td><p>anotar</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>VOLATILIDADE</p></td><td></td></tr><tr><td><p>Destilação</p></td><td><p>°C</p></td><td></td><td><p>9619</p></td><td><p>IP 123 (9)</p><p>IP 406 (10)</p></td><td><p>D86 (9)</p><p>D2887 (10)</p><p>D7345 (10)</p><p>D7344 (10)</p></td></tr><tr><td><p>P.I.E. (Ponto Inicial de Ebulição)</p></td><td></td><td><p>anotar</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>10% vol. recuperados, máx.</p></td><td></td><td><p>205,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>50% vol. recuperados</p></td><td></td><td><p>anotar</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>90% vol. recuperados</p></td><td></td><td><p>anotar</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>P.F.E. (Ponto Final de Ebulição), máx.</p></td><td></td><td><p>300,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Resíduo, máx.</p></td><td><p>% volume</p></td><td><p>1,5</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Perda, máx. (11)</p></td><td><p>% volume</p></td><td><p>1,5</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Ponto de fulgor, mín. (12)</p></td><td><p>°C</p></td><td><p>38,0</p></td><td><p>7974</p></td><td><p>IP 170</p><p>IP 523</p></td><td><p>D56</p><p>D93</p><p>D3828</p></td></tr><tr><td><p>Massa específica a 20°C</p></td><td><p>kg/m3</p></td><td><p>771,3 - 836,6</p></td><td><p>7148</p><p>14065</p></td><td><p>IP 160</p><p>IP 365</p></td><td><p>D1298</p><p>D4052</p></td></tr><tr><td><p>FLUIDEZ</p></td></tr><tr><td><p>Ponto de congelamento, máx. (13)</p></td><td><p>°C</p></td><td><p>- 47</p></td><td><p>7975</p></td><td><p>IP 16</p><p>IP 435</p><p>IP 529</p><p>IP 528</p></td><td><p>D2386</p><p>D5972</p><p>D7153</p><p>D7154</p></td></tr><tr><td><p>Viscosidade a -20°C, máx.</p></td><td><p>mm²/s</p></td><td><p>8,0</p></td><td><p>10441</p></td><td><p>IP 71 (14)</p></td><td><p>D445 (14)</p><p>D7042 (14)</p><p>D7945</p></td></tr><tr><td><p>COMBUSTÃO</p></td></tr><tr><td><p>Poder calorífico inferior, mín.</p></td><td><p>MJ/kg</p></td><td><p>42,8</p></td><td><p>-</p></td><td><p>IP 12</p></td><td><p>D4529</p><p>D3338</p><p>D4809</p></td></tr><tr><td><p>Ponto de fuligem, mín. ou</p><p>Ponto de fuligem, mín. e Naftalenos, máx. (15)</p></td><td><p>mm</p></td><td><p>25,0</p></td><td><p>11909</p></td><td><p>IP 598</p></td><td><p>D1322</p></td></tr><tr><td></td><td><p>mm</p><p>% volume</p></td><td><p>18,0</p><p>3,00</p></td><td><p>11909</p></td><td><p>IP 598</p></td><td><p>D1322</p><p>D1840</p></td></tr><tr><td><p>CORROSÃO</p></td></tr><tr><td><p>Corrosividade ao cobre (2h a 100°C), máx.</p></td><td><p>-</p></td><td><p>1</p></td><td><p>14359</p></td><td><p>IP 154</p></td><td><p>D130</p></td></tr><tr><td><p>ESTABILIDADE</p></td><td></td></tr><tr><td><p>Estabilidade térmica 2,5h - mín. 260°C</p></td></tr><tr><td><p>queda de pressão no filtro, máx.</p></td><td><p>mmHg</p></td><td><p>25,0</p></td><td><p>-</p></td><td><p>IP 323</p></td><td><p>D3241</p></td></tr><tr><td><p>depósito no tubo (16) (17)</p></td><td><p>-</p></td><td><p>&lt;3 (sem depósito de cor anormal ou de pavão)</p></td><td></td><td></td><td></td></tr><tr><td><p>Depósito no tubo - método instrumental, máx. (16) (18)</p></td><td></td><td><p>85</p></td><td></td><td></td><td></td></tr><tr><td><p>CONTAMINANTES</p></td></tr><tr><td><p>Goma atual, máx. (19)</p></td><td><p>mg/100 ml</p></td><td><p>7</p></td><td><p>14525</p></td><td><p>IP 540</p></td><td><p>D381</p></td></tr><tr><td><p>Chumbo, máx. (40)</p></td><td><p>g/l</p></td><td><p>0,005</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D3237</p></td></tr><tr><td><p>Índice de separação de água, MSEP (20)</p></td></tr><tr><td><p>com dissipador de cargas estáticas, mín.</p></td><td><p>-</p></td><td><p>70</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D3948</p><p>D7224 (39)</p></td></tr><tr><td><p>sem dissipador de cargas estáticas, mín.</p></td><td><p>-</p></td><td><p>85</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D3948</p></td></tr><tr><td><p>CONDUTIVIDADE</p></td><td></td></tr><tr><td><p>Condutividade elétrica (21)</p></td><td><p>pS/m</p></td><td><p>50 - 600</p></td><td><p>-</p></td><td><p>IP 274</p></td><td><p>D2624</p></td></tr><tr><td><p>LUBRICIDADE</p></td></tr><tr><td><p>Lubricidade, BOCLE máx. (22)</p></td><td><p>mm</p></td><td><p>0,85</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D5001</p></td></tr><tr><td><p>ADITIVOS (23)</p></td><td></td><td></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Antioxidante, máx. (24)</p></td><td><p>mg/l</p></td><td><p>24,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Desativador de metal (aditivação inicial), máx. (25)</p></td><td><p>mg/l</p></td><td><p>2,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Desativador de metal (aditivação cumulativa), máx. (25)</p></td><td><p>mg/l</p></td><td><p>5,7</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Dissipador de cargas estáticas, (aditivação inicial) máx. (26)</p></td><td><p>mg/l</p></td><td><p>3,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Dissipador de cargas estáticas, (aditivação cumulativa), máx. (26)</p></td><td><p>mg/l</p></td><td><p>5,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Inibidor de formação de gelo</p></td><td><p>% volume</p></td><td><p>0,07- 0,15</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Detector de vazamentos, máx. (27)</p></td><td><p>mg/kg</p></td><td><p>1,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Melhorador da lubricidade, máx. (28)</p></td><td><p>mg/l</p></td><td><p>23</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>ENSAIOS COMPLEMENTARES (29)</p></td></tr><tr><td><p>Teor de biodiesel, máx. (30)</p></td><td><p>mg/kg</p></td><td><p>50</p></td><td><p>-</p></td><td><p>IP 583</p><p>IP585</p><p>IP 590</p><p>IP 599</p></td><td><p>D7797</p></td></tr><tr><td><p>Aditivo redutor de arrasto em dutos (DRA), máx.</p></td><td><p>μg/l</p></td><td><p>72</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D7872</p></td></tr></table>
+| CARACTERÍSTICA | UNIDADE | LIMITE | MÉTODOS |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | ABNT NBR | EI | ASTM |
+| APARÊNCIA |  |  |  |  |  |
+| Aspecto | - | claro, límpido e isento de água não dissolvida e material sólido à temperatura ambiente | 14954 (2) |  | D4176 (2) |
+| Cor (3) | - | Anotar | 14921<br>- |  | D156<br>D6045 |
+| Partículas contaminantes, máx. (4) | mg/l | 1,0 | - | IP 423<br>IP 216 | D5452<br>D2276 |
+| COMPOSIÇÃO |  |  |  |  |  |
+| Acidez total, máx. | mgKOH/g | 0,015 | - | IP 354 | D3242 |
+| Aromáticos, máx.<br>(5) | % volume | 25,0 | 14932 | IP 156 | D1319 |
+|  | % volume | 26,5 | - | IP 436 | D6379 |
+| Enxofre total, máx. | % massa | 0,30 | 14533 | IP 336 | D1266<br>D2622<br>D4294<br>D5453 |
+| Enxofre mercaptídico, máx. ou<br>Ensaio Doctor (6) | % massa | 0,0030 | 6298 | IP 342 | D3227 |
+|  | - | negativo | 5275 |  | D4952 |
+| COMPONENTES NA EXPEDIÇÃO DA REFINARIA PRODUTORA (7) |  |  |  |  |  |
+| Fração hidroprocessada | % volume | anotar | - | - | - |
+| Fração severamente hidroprocessada (8) | % volume | anotar | - | - | - |
+| VOLATILIDADE |  |  |  |  |  |
+| Destilação | °C |  | 9619 | IP 123 (9)<br>IP 406 (10) | D86 (9)<br>D2887 (10)<br>D7345 (10)<br>D7344 (10) |
+| P.I.E. (Ponto Inicial de Ebulição) |  | anotar | - | - | - |
+| 10% vol. recuperados, máx. |  | 205,0 | - | - | - |
+| 50% vol. recuperados |  | anotar | - | - | - |
+| 90% vol. recuperados |  | anotar | - | - | - |
+| P.F.E. (Ponto Final de Ebulição), máx. |  | 300,0 | - | - | - |
+| Resíduo, máx. | % volume | 1,5 | - | - | - |
+| Perda, máx. (11) | % volume | 1,5 | - | - | - |
+| Ponto de fulgor, mín. (12) | °C | 38,0 | 7974 | IP 170<br>IP 523 | D56<br>D93<br>D3828 |
+| Massa específica a 20°C | kg/m3 | 771,3 - 836,6 | 7148<br>14065 | IP 160<br>IP 365 | D1298<br>D4052 |
+| FLUIDEZ |  |  |  |  |  |
+| Ponto de congelamento, máx. (13) | °C | - 47 | 7975 | IP 16<br>IP 435<br>IP 529<br>IP 528 | D2386<br>D5972<br>D7153<br>D7154 |
+| Viscosidade a -20°C, máx. | mm²/s | 8,0 | 10441 | IP 71 (14) | D445 (14)<br>D7042 (14)<br>D7945 |
+| COMBUSTÃO |  |  |  |  |  |
+| Poder calorífico inferior, mín. | MJ/kg | 42,8 | - | IP 12 | D4529<br>D3338<br>D4809 |
+| Ponto de fuligem, mín. ou<br>Ponto de fuligem, mín. e Naftalenos, máx. (15) | mm | 25,0 | 11909 | IP 598 | D1322 |
+|  | mm<br>% volume | 18,0<br>3,00 | 11909 | IP 598 | D1322<br>D1840 |
+| CORROSÃO |  |  |  |  |  |
+| Corrosividade ao cobre (2h a 100°C), máx. | - | 1 | 14359 | IP 154 | D130 |
+| ESTABILIDADE |  |  |  |  |  |
+| Estabilidade térmica 2,5h - mín. 260°C |  |  |  |  |  |
+| queda de pressão no filtro, máx. | mmHg | 25,0 | - | IP 323 | D3241 |
+| depósito no tubo (16) (17) | - | &lt;3 (sem depósito de cor anormal ou de pavão) |  |  |  |
+| Depósito no tubo - método instrumental, máx. (16) (18) |  | 85 |  |  |  |
+| CONTAMINANTES |  |  |  |  |  |
+| Goma atual, máx. (19) | mg/100 ml | 7 | 14525 | IP 540 | D381 |
+| Chumbo, máx. (40) | g/l | 0,005 | - | - | D3237 |
+| Índice de separação de água, MSEP (20) |  |  |  |  |  |
+| com dissipador de cargas estáticas, mín. | - | 70 | - | - | D3948<br>D7224 (39) |
+| sem dissipador de cargas estáticas, mín. | - | 85 | - | - | D3948 |
+| CONDUTIVIDADE |  |  |  |  |  |
+| Condutividade elétrica (21) | pS/m | 50 - 600 | - | IP 274 | D2624 |
+| LUBRICIDADE |  |  |  |  |  |
+| Lubricidade, BOCLE máx. (22) | mm | 0,85 | - | - | D5001 |
+| ADITIVOS (23) |  |  | - | - | - |
+| Antioxidante, máx. (24) | mg/l | 24,0 | - | - | - |
+| Desativador de metal (aditivação inicial), máx. (25) | mg/l | 2,0 | - | - | - |
+| Desativador de metal (aditivação cumulativa), máx. (25) | mg/l | 5,7 | - | - | - |
+| Dissipador de cargas estáticas, (aditivação inicial) máx. (26) | mg/l | 3,0 | - | - | - |
+| Dissipador de cargas estáticas, (aditivação cumulativa), máx. (26) | mg/l | 5,0 | - | - | - |
+| Inibidor de formação de gelo | % volume | 0,07- 0,15 | - | - | - |
+| Detector de vazamentos, máx. (27) | mg/kg | 1,0 | - | - | - |
+| Melhorador da lubricidade, máx. (28) | mg/l | 23 | - | - | - |
+| ENSAIOS COMPLEMENTARES (29) |  |  |  |  |  |
+| Teor de biodiesel, máx. (30) | mg/kg | 50 | - | IP 583<br>IP585<br>IP 590<br>IP 599 | D7797 |
+| Aditivo redutor de arrasto em dutos (DRA), máx. | μg/l | 72 | - | - | D7872 |
 
 Tabela II - Requisitos adicionais da especificação do QAV-C (1).
 
-<table><tr></tr><tr><td><p>CARACTERÍSTICA</p></td><td><p>UNIDADE</p></td><td><p>LIMITE</p></td><td><p>MÉTODO</p></td></tr><tr><td></td><td></td><td></td><td><p>ABNT</p><p>NBR</p></td><td><p>EI</p></td><td><p>ASTM</p></td></tr><tr><td><p>COMPOSIÇÃO</p></td><td></td><td></td></tr><tr><td><p>Aromáticos, mín. (31)</p></td><td><p>% volume</p></td><td><p>8,0</p></td><td><p>14932</p></td><td><p>IP156</p></td><td><p>D1319</p></td></tr><tr><td></td><td></td><td><p>8,4</p></td><td><p>-</p></td><td><p>IP436</p></td><td><p>D6379</p></td></tr><tr><td><p>VOLATILIDADE</p></td></tr><tr><td><p>Destilação</p></td></tr><tr><td><p>T50 (50% vol. Recuperados) - T10 (10% vol. Recuperados), °C, mín.</p></td><td><p>°C</p></td><td><p>15,0</p></td><td><p>9619</p></td><td><p>IP123 (9)</p><p>IP406 (10)</p></td><td></td></tr><tr><td><p>T90 (90% vol. Recuperados) - T10 (10% vol. Recuperados), °C, mín.</p></td><td></td><td><p>40,0</p></td><td></td><td></td><td><p>D2887 (10)</p><p>D86 (9)</p></td></tr><tr><td><p>LUBRICIDADE</p></td></tr><tr><td><p>Lubricidade, BOCLE, máx.</p></td><td><p>mm</p></td><td><p>0,85</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D5001</p></td></tr><tr><td><p>FLUIDEZ</p></td></tr><tr><td><p>Viscosidade a -40 °C, máx. (32)</p></td><td><p>mm²/s</p></td><td><p>12</p></td><td><p>10441</p></td><td><p>IP 71 (14)</p></td><td><p>D445 (14)</p><p>D7945</p></td></tr></table>
+| CARACTERÍSTICA | UNIDADE | LIMITE | MÉTODO |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | ABNT<br>NBR | EI | ASTM |
+| COMPOSIÇÃO |  |  |  |  |  |
+| Aromáticos, mín. (31) | % volume | 8,0 | 14932 | IP156 | D1319 |
+|  |  | 8,4 | - | IP436 | D6379 |
+| VOLATILIDADE |  |  |  |  |  |
+| Destilação |  |  |  |  |  |
+| T50 (50% vol. Recuperados) - T10 (10% vol. Recuperados), °C, mín. | °C | 15,0 | 9619 | IP123 (9)<br>IP406 (10) |  |
+| T90 (90% vol. Recuperados) - T10 (10% vol. Recuperados), °C, mín. |  | 40,0 |  |  | D2887 (10)<br>D86 (9) |
+| LUBRICIDADE |  |  |  |  |  |
+| Lubricidade, BOCLE, máx. | mm | 0,85 | - | - | D5001 |
+| FLUIDEZ |  |  |  |  |  |
+| Viscosidade a -40 °C, máx. (32) | mm²/s | 12 | 10441 | IP 71 (14) | D445 (14)<br>D7945 |
 
 Tabela III - Requisitos adicionais da especificação do QAV-1 formulado a partir do coprocessamento de mono-, di- e triglicerídeos, ácidos graxos livres e ésteres de ácidos graxos (1).
 
-<table><tr></tr><tr><td><p>CARACTERÍSTICA</p></td><td><p>UNIDADE</p></td><td><p>LIMITE</p></td><td><p>MÉTODO</p></td></tr><tr><td></td><td></td><td></td><td><p>ABNT NBR</p></td><td><p>EI</p></td><td><p>ASTM</p></td></tr><tr><td><p>ESTABILIDADE</p></td></tr><tr><td><p>Estabilidade térmica 2,5h - mín. 280°C</p></td></tr><tr><td><p>Queda de pressão no filtro, máx.</p></td><td><p>mmHg</p></td><td><p>25,0</p></td><td><p>-</p></td><td><p>323</p></td><td><p>D3241</p></td></tr><tr><td><p>Depósito no tubo - método visual (16) (17)</p></td><td><p>-</p></td><td><p>&lt;3 (sem depósito de cor anormal ou de pavão)</p></td><td></td><td></td><td></td></tr><tr><td><p>Depósito no tubo - método instrumental, máx. (16) (18)</p></td><td><p>-</p></td><td><p>85</p></td><td></td><td></td><td></td></tr><tr><td><p>FLUIDEZ</p></td></tr><tr><td><p>Viscosidade a -40 °C, máx.</p></td><td><p>mm²/s</p></td><td><p>12</p></td><td><p>10441</p></td><td><p>IP171</p></td><td><p>D445</p><p>D7945</p></td></tr><tr><td><p>Ésteres e ácidos graxos não convertidos, máx.</p></td><td><p>mg/kg</p></td><td><p>15</p></td><td><p>-</p></td><td><p>583</p></td><td><p>D7797</p></td></tr></table>
+| CARACTERÍSTICA | UNIDADE | LIMITE | MÉTODO |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | ABNT NBR | EI | ASTM |
+| ESTABILIDADE |  |  |  |  |  |
+| Estabilidade térmica 2,5h - mín. 280°C |  |  |  |  |  |
+| Queda de pressão no filtro, máx. | mmHg | 25,0 | - | 323 | D3241 |
+| Depósito no tubo - método visual (16) (17) | - | &lt;3 (sem depósito de cor anormal ou de pavão) |  |  |  |
+| Depósito no tubo - método instrumental, máx. (16) (18) | - | 85 |  |  |  |
+| FLUIDEZ |  |  |  |  |  |
+| Viscosidade a -40 °C, máx. | mm²/s | 12 | 10441 | IP171 | D445<br>D7945 |
+| Ésteres e ácidos graxos não convertidos, máx. | mg/kg | 15 | - | 583 | D7797 |
 
 Tabela IV - Especificação dos querosenes de aviação alternativos SPK-FT e SPK-HEFA (1).
 
-<table><tr></tr><tr><td><p>CARACTERÍSTICA</p></td><td><p>UNIDADE</p></td><td><p>LIMITE</p></td><td><p>MÉTODO</p></td></tr><tr><td></td><td></td><td></td><td><p>ABNT NBR</p></td><td><p>EI</p></td><td><p>ASTM</p></td></tr><tr><td><p>COMPOSIÇÃO</p></td></tr><tr><td><p>Acidez total, máx.</p></td><td><p>mgKOH/g</p></td><td><p>0,015</p></td><td></td><td><p>354</p></td><td><p>D3242</p></td></tr><tr><td><p>VOLATILIDADE</p></td></tr><tr><td><p>Destilação Física</p></td></tr><tr><td><p>P.I.E. (Ponto Inicial de Ebulição)</p></td><td><p>°C</p></td><td><p>anotar</p></td><td><p>9619 (9)</p></td><td><p>123 (9)</p></td><td><p>D86 (9)</p><p>D7345 (10)</p></td></tr><tr><td><p>10% vol. recuperados, máx.</p></td><td></td><td><p>205,0</p></td><td></td><td></td><td></td></tr><tr><td><p>50% vol. recuperados</p></td><td></td><td><p>anotar</p></td><td></td><td></td><td></td></tr><tr><td><p>90% vol. recuperados</p></td><td></td><td><p>anotar</p></td><td></td><td></td><td></td></tr><tr><td><p>P.F.E. (Ponto Final de Ebulição), máx.</p></td><td></td><td><p>300,0</p></td><td></td><td></td><td></td></tr><tr><td><p>(90% vol. Recuperados) T90 - (10% vol. Recuperados) T10, mín.</p></td><td></td><td><p>22,0</p></td><td></td><td></td><td></td></tr><tr><td><p>Resíduo, máx.</p></td><td><p>% volume</p></td><td><p>1,5</p></td><td></td><td></td><td></td></tr><tr><td><p>Perda, máx. (11)</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Destilação Simulada</p></td></tr><tr><td><p>10% vol. Recuperados (T10)</p></td><td><p>°C</p></td><td><p>anotar</p></td><td><p>-</p></td><td><p>406</p></td><td><p>D2887</p></td></tr><tr><td><p>50% vol. Recuperados (T50)</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>90% vol. Recuperados (T90)</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>P.F.E. (Ponto Final de Ebulição), máx.</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Ponto de fulgor (12), mín.</p></td><td><p>°C</p></td><td><p>38,0</p></td><td><p>7974</p></td><td><p>170</p><p>523</p></td><td><p>D56</p><p>D3828</p></td></tr><tr><td><p>Massa específica a 20°C</p></td><td><p>kg/m³</p></td><td><p>725,9 - 766,2</p></td><td><p>7148</p><p>14065</p></td><td><p>160</p><p>365</p></td><td><p>D1298</p><p>D4052</p></td></tr><tr><td><p>FLUIDEZ</p></td></tr><tr><td><p>Ponto de congelamento (13), máx.</p></td><td><p>°C</p></td><td><p>- 40,0</p></td><td><p>7975</p></td><td><p>16</p><p>435</p><p>529</p><p>528</p></td><td><p>D2386</p><p>D5972</p><p>D7153</p><p>D7154</p></td></tr><tr><td><p>ESTABILIDADE</p></td></tr><tr><td><p>Estabilidade térmica 2,5h - mín. 325°C</p></td></tr><tr><td><p>Queda de pressão no filtro, máx.</p></td><td><p>mmHg</p></td><td><p>25,0</p></td><td><p>-</p></td><td><p>323</p></td><td><p>D3241</p></td></tr><tr><td><p>Depósito no tubo - método visual (16) (17)</p></td><td><p>-</p></td><td><p>&lt;3 (sem depósito de cor anormal ou de pavão)</p></td><td></td><td></td><td></td></tr><tr><td><p>Depósito no tubo - método instrumental (16) (18), máx.</p></td><td><p>-</p></td><td><p>85</p></td><td></td><td></td><td></td></tr><tr><td><p>CONTAMINANTE</p></td></tr><tr><td><p>Goma atual, máx. (19) (33)</p></td><td><p>mg/100 ml</p></td><td><p>7,0</p></td><td><p>14525</p></td><td><p>540</p></td><td><p>D381</p></td></tr><tr><td><p>Teor de biodiesel, máx. (33)</p></td><td><p>mg/kg</p></td><td><p>5</p></td><td><p>-</p></td><td><p>585</p><p>590</p></td><td><p>-</p></td></tr><tr><td><p>ADITIVOS</p></td></tr><tr><td><p>Antioxidante (34) (35)</p></td><td><p>mg/l</p></td><td><p>17,0 a 24,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>COMPOSIÇÃO DE HIDROCARBONETOS</p></td></tr><tr><td><p>Cicloparafinas, máx.</p></td><td><p>%(m/m)</p></td><td><p>15</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D2425</p></td></tr><tr><td><p>Aromáticos, máx.</p></td><td><p>%(m/m)</p></td><td><p>0,5</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D2425</p></td></tr><tr><td><p>Parafinas</p></td><td><p>%(m/m)</p></td><td><p>anotar</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D2425</p></td></tr><tr><td><p>Carbono e hidrogênio, mín.</p></td><td><p>%(m/m)</p></td><td><p>99,5</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D5291</p></td></tr><tr><td><p>COMPOSIÇÃO DE NÃO-HIDROCARBONETOS</p></td></tr><tr><td><p>Nitrogênio, máx.</p></td><td><p>mg/kg</p></td><td><p>2</p></td><td><p>-</p></td><td><p>379</p></td><td><p>D4629</p></td></tr><tr><td><p>Água, máx.</p></td><td><p>mg/kg</p></td><td><p>75</p></td><td><p>-</p></td><td><p>438</p></td><td><p>D6304</p></td></tr><tr><td><p>Enxofre, máx. (36)</p></td><td><p>mg/kg</p></td><td><p>15</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D5453 D2622</p></td></tr><tr><td><p>Metais (Al, Ca, Co, Cr, Cu, Fe, K, Li, Mg, Mn, Mo, Na, Ni, P, Pb, Pd, Pt, Sn, Sr, Ti, V, Zn), máx. (37)</p></td><td><p>mg/kg</p></td><td><p>0,1 por metal</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D7111</p><p>UOP 389</p></td></tr><tr><td><p>Halogênios, máx.</p></td><td><p>mg/kg</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D7359</p></td></tr></table>
+| CARACTERÍSTICA | UNIDADE | LIMITE | MÉTODO |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | ABNT NBR | EI | ASTM |
+| COMPOSIÇÃO |  |  |  |  |  |
+| Acidez total, máx. | mgKOH/g | 0,015 |  | 354 | D3242 |
+| VOLATILIDADE |  |  |  |  |  |
+| Destilação Física |  |  |  |  |  |
+| P.I.E. (Ponto Inicial de Ebulição) | °C | anotar | 9619 (9) | 123 (9) | D86 (9)<br>D7345 (10) |
+| 10% vol. recuperados, máx. |  | 205,0 |  |  |  |
+| 50% vol. recuperados |  | anotar |  |  |  |
+| 90% vol. recuperados |  | anotar |  |  |  |
+| P.F.E. (Ponto Final de Ebulição), máx. |  | 300,0 |  |  |  |
+| (90% vol. Recuperados) T90 - (10% vol. Recuperados) T10, mín. |  | 22,0 |  |  |  |
+| Resíduo, máx. | % volume | 1,5 |  |  |  |
+| Perda, máx. (11) |  |  |  |  |  |
+| Destilação Simulada |  |  |  |  |  |
+| 10% vol. Recuperados (T10) | °C | anotar | - | 406 | D2887 |
+| 50% vol. Recuperados (T50) |  |  |  |  |  |
+| 90% vol. Recuperados (T90) |  |  |  |  |  |
+| P.F.E. (Ponto Final de Ebulição), máx. |  |  |  |  |  |
+| Ponto de fulgor (12), mín. | °C | 38,0 | 7974 | 170<br>523 | D56<br>D3828 |
+| Massa específica a 20°C | kg/m³ | 725,9 - 766,2 | 7148<br>14065 | 160<br>365 | D1298<br>D4052 |
+| FLUIDEZ |  |  |  |  |  |
+| Ponto de congelamento (13), máx. | °C | - 40,0 | 7975 | 16<br>435<br>529<br>528 | D2386<br>D5972<br>D7153<br>D7154 |
+| ESTABILIDADE |  |  |  |  |  |
+| Estabilidade térmica 2,5h - mín. 325°C |  |  |  |  |  |
+| Queda de pressão no filtro, máx. | mmHg | 25,0 | - | 323 | D3241 |
+| Depósito no tubo - método visual (16) (17) | - | &lt;3 (sem depósito de cor anormal ou de pavão) |  |  |  |
+| Depósito no tubo - método instrumental (16) (18), máx. | - | 85 |  |  |  |
+| CONTAMINANTE |  |  |  |  |  |
+| Goma atual, máx. (19) (33) | mg/100 ml | 7,0 | 14525 | 540 | D381 |
+| Teor de biodiesel, máx. (33) | mg/kg | 5 | - | 585<br>590 | - |
+| ADITIVOS |  |  |  |  |  |
+| Antioxidante (34) (35) | mg/l | 17,0 a 24,0 | - | - | - |
+| COMPOSIÇÃO DE HIDROCARBONETOS |  |  |  |  |  |
+| Cicloparafinas, máx. | %(m/m) | 15 | - | - | D2425 |
+| Aromáticos, máx. | %(m/m) | 0,5 | - | - | D2425 |
+| Parafinas | %(m/m) | anotar | - | - | D2425 |
+| Carbono e hidrogênio, mín. | %(m/m) | 99,5 | - | - | D5291 |
+| COMPOSIÇÃO DE NÃO-HIDROCARBONETOS |  |  |  |  |  |
+| Nitrogênio, máx. | mg/kg | 2 | - | 379 | D4629 |
+| Água, máx. | mg/kg | 75 | - | 438 | D6304 |
+| Enxofre, máx. (36) | mg/kg | 15 | - | - | D5453 D2622 |
+| Metais (Al, Ca, Co, Cr, Cu, Fe, K, Li, Mg, Mn, Mo, Na, Ni, P, Pb, Pd, Pt, Sn, Sr, Ti, V, Zn), máx. (37) | mg/kg | 0,1 por metal | - | - | D7111<br>UOP 389 |
+| Halogênios, máx. | mg/kg | 1 | - | - | D7359 |
 
 Tabela V - Especificação do querosene de aviação alternativo SIP (1).
 
-<table><tr></tr><tr><td><p>CARACTERÍSTICA</p></td><td><p>UNIDADE</p></td><td><p>LIMITE</p></td><td><p>MÉTODO</p></td></tr><tr><td></td><td></td><td></td><td><p>ABNT NBR</p></td><td><p>EI</p></td><td><p>ASTM</p></td></tr><tr><td><p>COMPOSIÇÃO</p></td></tr><tr><td><p>Acidez total, máx.</p></td><td><p>mgKOH/g</p></td><td><p>0,015</p></td><td><p>-</p></td><td><p>354</p></td><td><p>D3242</p></td></tr><tr><td><p>Hidrocarbonetos saturados, mín.</p></td><td><p>% (m/m)</p></td><td><p>98</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D7974</p></td></tr><tr><td><p>Farnesano, mín.</p></td><td><p>% (m/m)</p></td><td><p>97</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D7974</p></td></tr><tr><td><p>Hexahidroxifarnesol, máx.</p></td><td><p>% (m/m)</p></td><td><p>1,5</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D7974</p></td></tr><tr><td><p>Olefinas, máx.</p></td><td><p>mgBr2/100 g</p></td><td><p>300</p></td><td><p>-</p></td><td><p>299</p></td><td><p>D2710</p></td></tr><tr><td><p>Aromáticos, máx.</p></td><td><p>% (m/m)</p></td><td><p>0,5</p></td><td><p>-</p></td><td></td><td><p>D2425</p></td></tr><tr><td><p>Carbono e hidrogênio, mín.</p></td><td><p>% (m/m)</p></td><td><p>99,5</p></td><td><p>-</p></td><td></td><td><p>D5291</p></td></tr><tr><td><p>Nitrogênio, máx.</p></td><td><p>mg/kg</p></td><td><p>2</p></td><td><p>-</p></td><td><p>379</p></td><td><p>D4629</p></td></tr><tr><td><p>Água, máx.</p></td><td><p>mg/kg</p></td><td><p>75</p></td><td><p>-</p></td><td><p>438</p></td><td><p>D6304</p></td></tr><tr><td><p>Enxofre (36), máx.</p></td><td><p>mg/kg</p></td><td><p>2</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D5453</p><p>D2622</p></td></tr><tr><td><p>Metais (Al, Ca, Co, Cr, Cu, Fe, K, Li, Mg, Mn, Mo, Na, Ni, P, Pb, Pd, Pt, Sn, Sr, Ti, V e Zn), máx.</p></td><td><p>mg/kg</p></td><td><p>0,1 por metal</p></td><td><p>-</p></td><td><p>-</p></td><td><p>UOP389</p><p>D7111</p></td></tr><tr><td><p>Halogênios, máx.</p></td><td><p>mg/kg</p></td><td><p>1 por halogênio</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D7359</p></td></tr><tr><td><p>VOLATILIDADE</p></td></tr><tr><td><p>Destilação Física</p></td></tr><tr><td><p>P.I.E. (Ponto Inicial de Ebulição)</p></td><td><p>°C</p></td><td><p>anotar</p></td><td><p>9619 (9)</p></td><td><p>123 (9)</p></td><td><p>D86 (9)</p></td></tr><tr><td><p>10% vol. recuperados, máx.</p></td><td></td><td><p>250,0</p></td><td></td><td></td><td></td></tr><tr><td><p>50% vol. recuperados</p></td><td></td><td><p>anotar</p></td><td></td><td></td><td></td></tr><tr><td><p>90% vol. recuperados</p></td><td></td><td><p>anotar</p></td><td></td><td></td><td></td></tr><tr><td><p>P.F.E. (Ponto Final de Ebulição), máx.</p></td><td></td><td><p>255,0</p></td><td></td><td></td><td></td></tr><tr><td><p>(90% vol. Recuperados) T90 - (10% vol. Recuperados) T10, máx.</p></td><td></td><td><p>5,0</p></td><td></td><td></td><td></td></tr><tr><td><p>Resíduo, máx.</p></td><td><p>% volume</p></td><td><p>1,5</p></td><td></td><td></td><td></td></tr><tr><td><p>Perda, máx. (11)</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Ponto de fulgor, mín.</p></td><td><p>°C</p></td><td><p>100</p></td><td><p>-</p></td><td><p>34</p><p>523</p></td><td><p>D93</p><p>D3828</p></td></tr><tr><td><p>Massa específica a 20°C</p></td><td><p>kg/m³</p></td><td><p>761,2 - 776,3</p></td><td><p>7148</p><p>14065</p></td><td><p>160</p><p>365</p></td><td><p>D1298</p><p>D4052</p></td></tr><tr><td><p>FLUIDEZ</p></td></tr><tr><td><p>Ponto de congelamento (12), máx.</p></td><td><p>°C</p></td><td><p>- 60,0</p></td><td><p>7975</p></td><td><p>435</p><p>529</p><p>528</p><p>16</p></td><td><p>D2386</p><p>D5972</p><p>D7153</p><p>D7154</p></td></tr><tr><td><p>ESTABILIDADE</p></td></tr><tr><td><p>Estabilidade térmica 2,5h - mín. 355°C</p></td></tr><tr><td><p>Queda de pressão no filtro, máx.</p></td><td><p>mmHg</p></td><td><p>25,0</p></td><td><p>-</p></td><td><p>323</p></td><td><p>D3241</p></td></tr><tr><td><p>Depósito no tubo - método visual (16) (17)</p></td><td><p>-</p></td><td><p>&lt;3 (sem depósito de cor anormal ou de pavão)</p></td><td></td><td></td><td></td></tr><tr><td><p>Depósito no tubo - método instrumental (16) (18), máx.</p></td><td><p>-</p></td><td><p>85</p></td><td></td><td></td><td></td></tr><tr><td><p>CONTAMINANTE</p></td></tr><tr><td><p>Goma atual, máx. (19)</p></td><td><p>mg/100 mL</p></td><td><p>7</p></td><td><p>14525</p></td><td><p>540</p></td><td><p>D381</p></td></tr><tr><td><p>Índice de separação de água, MSEP</p><p>sem dissipador de cargas estáticas, mín.</p></td><td><p>-</p></td><td><p>85</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D3948</p></td></tr><tr><td><p>COMBUSTÃO</p></td></tr><tr><td><p>Entalpia de combustão (38), mín.</p></td><td><p>MJ/kg</p></td><td><p>43,5</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D3338</p><p>D4809</p></td></tr><tr><td><p>ADITIVOS</p></td></tr><tr><td><p>Antioxidante (34) (35)</p></td><td><p>mg/l</p></td><td><p>17,0 a 24,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| CARACTERÍSTICA | UNIDADE | LIMITE | MÉTODO |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | ABNT NBR | EI | ASTM |
+| COMPOSIÇÃO |  |  |  |  |  |
+| Acidez total, máx. | mgKOH/g | 0,015 | - | 354 | D3242 |
+| Hidrocarbonetos saturados, mín. | % (m/m) | 98 | - | - | D7974 |
+| Farnesano, mín. | % (m/m) | 97 | - | - | D7974 |
+| Hexahidroxifarnesol, máx. | % (m/m) | 1,5 | - | - | D7974 |
+| Olefinas, máx. | mgBr2/100 g | 300 | - | 299 | D2710 |
+| Aromáticos, máx. | % (m/m) | 0,5 | - |  | D2425 |
+| Carbono e hidrogênio, mín. | % (m/m) | 99,5 | - |  | D5291 |
+| Nitrogênio, máx. | mg/kg | 2 | - | 379 | D4629 |
+| Água, máx. | mg/kg | 75 | - | 438 | D6304 |
+| Enxofre (36), máx. | mg/kg | 2 | - | - | D5453<br>D2622 |
+| Metais (Al, Ca, Co, Cr, Cu, Fe, K, Li, Mg, Mn, Mo, Na, Ni, P, Pb, Pd, Pt, Sn, Sr, Ti, V e Zn), máx. | mg/kg | 0,1 por metal | - | - | UOP389<br>D7111 |
+| Halogênios, máx. | mg/kg | 1 por halogênio | - | - | D7359 |
+| VOLATILIDADE |  |  |  |  |  |
+| Destilação Física |  |  |  |  |  |
+| P.I.E. (Ponto Inicial de Ebulição) | °C | anotar | 9619 (9) | 123 (9) | D86 (9) |
+| 10% vol. recuperados, máx. |  | 250,0 |  |  |  |
+| 50% vol. recuperados |  | anotar |  |  |  |
+| 90% vol. recuperados |  | anotar |  |  |  |
+| P.F.E. (Ponto Final de Ebulição), máx. |  | 255,0 |  |  |  |
+| (90% vol. Recuperados) T90 - (10% vol. Recuperados) T10, máx. |  | 5,0 |  |  |  |
+| Resíduo, máx. | % volume | 1,5 |  |  |  |
+| Perda, máx. (11) |  |  |  |  |  |
+| Ponto de fulgor, mín. | °C | 100 | - | 34<br>523 | D93<br>D3828 |
+| Massa específica a 20°C | kg/m³ | 761,2 - 776,3 | 7148<br>14065 | 160<br>365 | D1298<br>D4052 |
+| FLUIDEZ |  |  |  |  |  |
+| Ponto de congelamento (12), máx. | °C | - 60,0 | 7975 | 435<br>529<br>528<br>16 | D2386<br>D5972<br>D7153<br>D7154 |
+| ESTABILIDADE |  |  |  |  |  |
+| Estabilidade térmica 2,5h - mín. 355°C |  |  |  |  |  |
+| Queda de pressão no filtro, máx. | mmHg | 25,0 | - | 323 | D3241 |
+| Depósito no tubo - método visual (16) (17) | - | &lt;3 (sem depósito de cor anormal ou de pavão) |  |  |  |
+| Depósito no tubo - método instrumental (16) (18), máx. | - | 85 |  |  |  |
+| CONTAMINANTE |  |  |  |  |  |
+| Goma atual, máx. (19) | mg/100 mL | 7 | 14525 | 540 | D381 |
+| Índice de separação de água, MSEP<br>sem dissipador de cargas estáticas, mín. | - | 85 | - | - | D3948 |
+| COMBUSTÃO |  |  |  |  |  |
+| Entalpia de combustão (38), mín. | MJ/kg | 43,5 | - | - | D3338<br>D4809 |
+| ADITIVOS |  |  |  |  |  |
+| Antioxidante (34) (35) | mg/l | 17,0 a 24,0 | - | - | - |
 
 Tabela VI- Especificação do querosene de aviação alternativo SPK/A (1).
 
-<table><tr></tr><tr><td><p>CARACTERÍSTICA</p></td><td><p>UNIDADE</p></td><td><p>LIMITE</p></td><td><p>MÉTODO</p></td></tr><tr><td></td><td></td><td></td><td><p>ABNT NBR</p></td><td><p>EI</p></td><td><p>ASTM</p></td></tr><tr><td><p>COMPOSIÇÃO</p></td></tr><tr><td><p>Acidez total, máx.</p></td><td><p>mgKOH/g</p></td><td><p>0,015</p></td><td><p>-</p></td><td><p>354</p></td><td><p>D3242</p></td></tr><tr><td><p>Teor de aromáticos, máx.</p></td><td><p>% volume</p></td><td><p>20</p></td><td><p>-</p></td><td><p>156</p></td><td><p>D1319</p></td></tr><tr><td></td><td></td><td><p>21,2</p></td><td><p>-</p></td><td><p>436</p></td><td><p>D6379</p></td></tr><tr><td><p>VOLATILIDADE</p></td></tr><tr><td><p>Destilação Física</p></td></tr><tr><td><p>P.I.E. (Ponto Inicial de Ebulição)</p></td><td><p>°C</p></td><td><p>anotar</p></td><td><p>-</p></td><td><p>123 (9)</p></td><td><p>D86 (9)</p></td></tr><tr><td><p>10% vol. recuperados, máx.</p></td><td></td><td><p>205,0</p></td><td></td><td></td><td></td></tr><tr><td><p>50% vol. recuperados</p></td><td></td><td><p>anotar</p></td><td></td><td></td><td></td></tr><tr><td><p>90% vol. recuperados</p></td><td></td><td><p>anotar</p></td><td></td><td></td><td></td></tr><tr><td><p>P.F.E. (Ponto Final de Ebulição), máx.</p></td><td></td><td><p>300,0</p></td><td></td><td></td><td></td></tr><tr><td><p>(90% vol. Recuperados) T90 - (10% vol. Recuperados) T10, mín.</p></td><td></td><td><p>22,0</p></td><td></td><td></td><td></td></tr><tr><td><p>Resíduo, máx.</p></td><td><p>% volume</p></td><td><p>1,5</p></td><td></td><td></td><td></td></tr><tr><td><p>Perda, máx. (11)</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Destilação Simulada</p></td></tr><tr><td><p>10% vol. Recuperados (T10)</p></td><td><p>°C</p></td><td><p>anotar</p></td><td><p>-</p></td><td></td><td><p>D2887</p></td></tr><tr><td><p>50% vol. Recuperados (T50)</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>90% vol. Recuperados (T90)</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>P.F.E. (Ponto Final de Ebulição), máx.</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Ponto de fulgor (12), mín.</p></td><td><p>°C</p></td><td><p>38,0</p></td><td><p>7974</p></td><td><p>170</p><p>523</p></td><td><p>D56</p><p>D3828</p></td></tr><tr><td><p>Massa específica a 20°C</p></td><td><p>kg/m³</p></td><td><p>751,1 - 796,5</p></td><td><p>7148</p><p>14065</p></td><td><p>160</p><p>365</p></td><td><p>D1298</p><p>D4052</p></td></tr><tr><td><p>FLUIDEZ</p></td></tr><tr><td><p>Ponto de congelamento (13), máx.</p></td><td><p>°C</p></td><td><p>- 40,0</p></td><td><p>7975</p></td><td><p>16</p><p>435</p><p>529</p><p>528</p></td><td><p>D2386</p><p>D5972</p><p>D7153</p><p>D7154</p></td></tr><tr><td><p>ESTABILIDADE</p></td></tr><tr><td><p>Estabilidade térmica 2,5h - mín. 325°C</p></td></tr><tr><td><p>Queda de pressão no filtro, máx.</p></td><td><p>mmHg</p></td><td><p>25,0</p></td><td><p>-</p></td><td><p>323</p></td><td><p>D3241</p></td></tr><tr><td><p>Depósito no tubo - método visual (16) (17)</p></td><td><p>-</p></td><td><p>&lt;3 (sem depósito de cor anormal ou de pavão)</p></td><td></td><td></td><td></td></tr><tr><td><p>Depósito no tubo - método instrumental (16) (18), máx.</p></td><td></td><td><p>85</p></td><td></td><td></td><td></td></tr><tr><td><p>CONTAMINANTE</p></td></tr><tr><td><p>Goma atual, máx. (19)</p></td><td><p>mg/100 ml</p></td><td><p>4,0</p></td><td><p>14525</p></td><td><p>540</p></td><td><p>D381</p></td></tr><tr><td><p>Índice de separação de água, MSEP</p><p>sem dissipador de cargas estáticas, mín.</p></td><td><p>mg/100ml</p></td><td><p>90</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D3948</p></td></tr><tr><td><p>ADITIVOS</p></td></tr><tr><td><p>Antioxidante (34) (35)</p></td><td><p>mg/l</p></td><td><p>17,0 a 24,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>COMPOSIÇÃO DE HIDROCARBONETOS</p></td></tr><tr><td><p>Cicloparafinas, máx.</p></td><td><p>%(m/m)</p></td><td><p>15</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D2425</p></td></tr><tr><td><p>Aromáticos, máx.</p></td><td><p>%(m/m)</p></td><td><p>20</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D2425</p></td></tr><tr><td><p>Parafinas</p></td><td><p>%(m/m)</p></td><td><p>anotar</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D2425</p></td></tr><tr><td><p>Carbono e hidrogênio, mín.</p></td><td><p>%(m/m)</p></td><td><p>99,5</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D5291</p></td></tr><tr><td><p>COMPOSIÇÃO DE NÃO-HIDROCARBONETOS</p></td></tr><tr><td><p>Nitrogênio, máx.</p></td><td><p>mg/kg</p></td><td><p>2</p></td><td><p>-</p></td><td><p>379</p></td><td><p>D4629</p></td></tr><tr><td><p>Água, máx.</p></td><td><p>mg/kg</p></td><td><p>75</p></td><td><p>-</p></td><td><p>438</p></td><td><p>D6304</p></td></tr><tr><td><p>Enxofre, máx. (36)</p></td><td><p>mg/kg</p></td><td><p>15</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D5453 D2622</p></td></tr><tr><td><p>Metais (Al, Ca, Co, Cr, Cu, Fe, K, Mg, Mn, Mo, Na, Ni, P, Pb, Pd, Pt, Sn, Sr, Ti, V, Zn), máx.</p></td><td><p>mg/kg</p></td><td><p>0,1 por metal</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D7111</p><p>UOP 389</p></td></tr><tr><td><p>Halogênios, máx.</p></td><td><p>mg/kg</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D7359</p></td></tr></table>
+| CARACTERÍSTICA | UNIDADE | LIMITE | MÉTODO |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | ABNT NBR | EI | ASTM |
+| COMPOSIÇÃO |  |  |  |  |  |
+| Acidez total, máx. | mgKOH/g | 0,015 | - | 354 | D3242 |
+| Teor de aromáticos, máx. | % volume | 20 | - | 156 | D1319 |
+|  |  | 21,2 | - | 436 | D6379 |
+| VOLATILIDADE |  |  |  |  |  |
+| Destilação Física |  |  |  |  |  |
+| P.I.E. (Ponto Inicial de Ebulição) | °C | anotar | - | 123 (9) | D86 (9) |
+| 10% vol. recuperados, máx. |  | 205,0 |  |  |  |
+| 50% vol. recuperados |  | anotar |  |  |  |
+| 90% vol. recuperados |  | anotar |  |  |  |
+| P.F.E. (Ponto Final de Ebulição), máx. |  | 300,0 |  |  |  |
+| (90% vol. Recuperados) T90 - (10% vol. Recuperados) T10, mín. |  | 22,0 |  |  |  |
+| Resíduo, máx. | % volume | 1,5 |  |  |  |
+| Perda, máx. (11) |  |  |  |  |  |
+| Destilação Simulada |  |  |  |  |  |
+| 10% vol. Recuperados (T10) | °C | anotar | - |  | D2887 |
+| 50% vol. Recuperados (T50) |  |  |  |  |  |
+| 90% vol. Recuperados (T90) |  |  |  |  |  |
+| P.F.E. (Ponto Final de Ebulição), máx. |  |  |  |  |  |
+| Ponto de fulgor (12), mín. | °C | 38,0 | 7974 | 170<br>523 | D56<br>D3828 |
+| Massa específica a 20°C | kg/m³ | 751,1 - 796,5 | 7148<br>14065 | 160<br>365 | D1298<br>D4052 |
+| FLUIDEZ |  |  |  |  |  |
+| Ponto de congelamento (13), máx. | °C | - 40,0 | 7975 | 16<br>435<br>529<br>528 | D2386<br>D5972<br>D7153<br>D7154 |
+| ESTABILIDADE |  |  |  |  |  |
+| Estabilidade térmica 2,5h - mín. 325°C |  |  |  |  |  |
+| Queda de pressão no filtro, máx. | mmHg | 25,0 | - | 323 | D3241 |
+| Depósito no tubo - método visual (16) (17) | - | &lt;3 (sem depósito de cor anormal ou de pavão) |  |  |  |
+| Depósito no tubo - método instrumental (16) (18), máx. |  | 85 |  |  |  |
+| CONTAMINANTE |  |  |  |  |  |
+| Goma atual, máx. (19) | mg/100 ml | 4,0 | 14525 | 540 | D381 |
+| Índice de separação de água, MSEP<br>sem dissipador de cargas estáticas, mín. | mg/100ml | 90 | - | - | D3948 |
+| ADITIVOS |  |  |  |  |  |
+| Antioxidante (34) (35) | mg/l | 17,0 a 24,0 | - | - | - |
+| COMPOSIÇÃO DE HIDROCARBONETOS |  |  |  |  |  |
+| Cicloparafinas, máx. | %(m/m) | 15 | - | - | D2425 |
+| Aromáticos, máx. | %(m/m) | 20 | - | - | D2425 |
+| Parafinas | %(m/m) | anotar | - | - | D2425 |
+| Carbono e hidrogênio, mín. | %(m/m) | 99,5 | - | - | D5291 |
+| COMPOSIÇÃO DE NÃO-HIDROCARBONETOS |  |  |  |  |  |
+| Nitrogênio, máx. | mg/kg | 2 | - | 379 | D4629 |
+| Água, máx. | mg/kg | 75 | - | 438 | D6304 |
+| Enxofre, máx. (36) | mg/kg | 15 | - | - | D5453 D2622 |
+| Metais (Al, Ca, Co, Cr, Cu, Fe, K, Mg, Mn, Mo, Na, Ni, P, Pb, Pd, Pt, Sn, Sr, Ti, V, Zn), máx. | mg/kg | 0,1 por metal | - | - | D7111<br>UOP 389 |
+| Halogênios, máx. | mg/kg | 1 | - | - | D7359 |
 
 Tabela VII - Especificação do Querosene de aviação alternativo SPK-ATJ (1).
 
-<table><tr></tr><tr><td><p>CARACTERÍSTICA</p></td><td><p>UNIDADE</p></td><td><p>LIMITE</p></td><td><p>MÉTODO</p></td></tr><tr><td></td><td></td><td></td><td><p>ABNT NBR</p></td><td><p>EI</p></td><td><p>ASTM</p></td></tr><tr><td><p>COMPOSIÇÃO</p></td></tr><tr><td><p>Acidez total, máx.</p></td><td><p>mgKOH/g</p></td><td><p>0,015</p></td><td><p>-</p></td><td><p>354</p></td><td><p>D3242</p></td></tr><tr><td><p>VOLATILIDADE</p></td></tr><tr><td><p>Destilação Física</p></td></tr><tr><td><p>P.I.E. (Ponto Inicial de Ebulição)</p></td><td><p>°C</p></td><td><p>anotar</p></td><td></td><td><p>123 (9)</p></td><td><p>D86 (9)</p></td></tr><tr><td><p>10% vol. recuperados, máx.</p></td><td></td><td><p>205,0</p></td><td></td><td></td><td></td></tr><tr><td><p>50% vol. recuperados</p></td><td></td><td><p>Anotar</p></td><td></td><td></td><td></td></tr><tr><td><p>90% vol. recuperados</p></td><td></td><td><p>Anotar</p></td><td></td><td></td><td></td></tr><tr><td><p>P.F.E. (Ponto Final de Ebulição), máx.</p></td><td></td><td><p>300,0</p></td><td></td><td></td><td></td></tr><tr><td><p>(90% vol. Recuperados) T90 - (10% vol. Recuperados) T10, mín.</p></td><td></td><td><p>21,0</p></td><td></td><td></td><td></td></tr><tr><td><p>Resíduo, máx.</p></td><td><p>% volume</p></td><td><p>1,5</p></td><td></td><td></td><td></td></tr><tr><td><p>Perda, máx. (11)</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Ponto de fulgor, mín. (12)</p></td><td><p>°C</p></td><td><p>38,0</p></td><td><p>7974</p></td><td><p>170</p><p>523</p></td><td><p>D56</p><p>D3828</p></td></tr><tr><td><p>Massa específica a 20°C</p></td><td><p>kg/m³</p></td><td><p>725,9 - 766,2</p></td><td><p>7148</p><p>14065</p></td><td><p>160</p><p>365</p></td><td><p>D1298</p><p>D4052</p></td></tr><tr><td><p>FLUIDEZ</p></td></tr><tr><td><p>Ponto de congelamento (13), máx.</p></td><td><p>°C</p></td><td><p>- 40,0</p></td><td><p>7975</p></td><td><p>16</p><p>435</p><p>529</p><p>528</p></td><td><p>D2386</p><p>D5972</p><p>D7153</p><p>D7154</p></td></tr><tr><td><p>ESTABILIDADE</p></td></tr><tr><td><p>Estabilidade térmica 2,5h - mín. 325°C</p></td></tr><tr><td><p>Queda de pressão no filtro, máx.</p></td><td><p>mm Hg</p></td><td><p>25,0</p></td><td><p>-</p></td><td><p>323</p></td><td><p>D3241</p></td></tr><tr><td><p>Depósito no tubo - método visual (16) (17)</p></td><td><p>-</p></td><td><p>&lt;3 (sem depósito de cor anormal ou de pavão)</p></td><td></td><td></td><td></td></tr><tr><td><p>Depósito no tubo - método instrumental, máx. (16) (18)</p></td><td><p>-</p></td><td><p>85</p></td><td></td><td></td><td></td></tr><tr><td><p>ADITIVOS</p></td></tr><tr><td><p>Antioxidante (34) (35)</p></td><td><p>mg/l</p></td><td><p>17,0 a 24,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>COMPOSIÇÃO DE HIDROCARBONETOS</p></td></tr><tr><td><p>Cicloparafinas, máx.</p></td><td><p>% (m/m)</p></td><td><p>15</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D2425</p></td></tr><tr><td><p>Aromáticos, máx.</p></td><td><p>% (m/m)</p></td><td><p>0,5</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D2425</p></td></tr><tr><td><p>Parafinas</p></td><td><p>%(m/m)</p></td><td><p>anotar</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D2425</p></td></tr><tr><td><p>Carbono e hidrogênio, mín.</p></td><td><p>%(m/m)</p></td><td><p>99,5</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D5291</p></td></tr><tr><td><p>COMPOSIÇÃO DE NÃO-HIDROCARBONETOS</p></td></tr><tr><td><p>Nitrogênio, máx.</p></td><td><p>mg/kg</p></td><td><p>2</p></td><td><p>-</p></td><td><p>379</p></td><td><p>D4629</p></td></tr><tr><td><p>Água, máx.</p></td><td><p>mg/kg</p></td><td><p>75</p></td><td><p>-</p></td><td><p>438</p></td><td><p>D6304</p></td></tr><tr><td><p>Enxofre, máx. (36)</p></td><td><p>mg/kg</p></td><td><p>15</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D5453 D2622</p></td></tr><tr><td><p>Metais (Al, Ca, Co, Cr, Cu, Fe, K, Li, Mg, Mn, Mo, Na, Ni, P, Pb, Pd, Pt, Sn, Sr, Ti, V, Zn), máx.</p></td><td><p>mg/kg</p></td><td><p>0,1 por metal</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D7111</p><p>UOP 389</p></td></tr><tr><td><p>Halogênios, máx.</p></td><td><p>mg/kg</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td><td><p>D7359</p></td></tr></table>
+| CARACTERÍSTICA | UNIDADE | LIMITE | MÉTODO |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | ABNT NBR | EI | ASTM |
+| COMPOSIÇÃO |  |  |  |  |  |
+| Acidez total, máx. | mgKOH/g | 0,015 | - | 354 | D3242 |
+| VOLATILIDADE |  |  |  |  |  |
+| Destilação Física |  |  |  |  |  |
+| P.I.E. (Ponto Inicial de Ebulição) | °C | anotar |  | 123 (9) | D86 (9) |
+| 10% vol. recuperados, máx. |  | 205,0 |  |  |  |
+| 50% vol. recuperados |  | Anotar |  |  |  |
+| 90% vol. recuperados |  | Anotar |  |  |  |
+| P.F.E. (Ponto Final de Ebulição), máx. |  | 300,0 |  |  |  |
+| (90% vol. Recuperados) T90 - (10% vol. Recuperados) T10, mín. |  | 21,0 |  |  |  |
+| Resíduo, máx. | % volume | 1,5 |  |  |  |
+| Perda, máx. (11) |  |  |  |  |  |
+| Ponto de fulgor, mín. (12) | °C | 38,0 | 7974 | 170<br>523 | D56<br>D3828 |
+| Massa específica a 20°C | kg/m³ | 725,9 - 766,2 | 7148<br>14065 | 160<br>365 | D1298<br>D4052 |
+| FLUIDEZ |  |  |  |  |  |
+| Ponto de congelamento (13), máx. | °C | - 40,0 | 7975 | 16<br>435<br>529<br>528 | D2386<br>D5972<br>D7153<br>D7154 |
+| ESTABILIDADE |  |  |  |  |  |
+| Estabilidade térmica 2,5h - mín. 325°C |  |  |  |  |  |
+| Queda de pressão no filtro, máx. | mm Hg | 25,0 | - | 323 | D3241 |
+| Depósito no tubo - método visual (16) (17) | - | &lt;3 (sem depósito de cor anormal ou de pavão) |  |  |  |
+| Depósito no tubo - método instrumental, máx. (16) (18) | - | 85 |  |  |  |
+| ADITIVOS |  |  |  |  |  |
+| Antioxidante (34) (35) | mg/l | 17,0 a 24,0 | - | - | - |
+| COMPOSIÇÃO DE HIDROCARBONETOS |  |  |  |  |  |
+| Cicloparafinas, máx. | % (m/m) | 15 | - | - | D2425 |
+| Aromáticos, máx. | % (m/m) | 0,5 | - | - | D2425 |
+| Parafinas | %(m/m) | anotar | - | - | D2425 |
+| Carbono e hidrogênio, mín. | %(m/m) | 99,5 | - | - | D5291 |
+| COMPOSIÇÃO DE NÃO-HIDROCARBONETOS |  |  |  |  |  |
+| Nitrogênio, máx. | mg/kg | 2 | - | 379 | D4629 |
+| Água, máx. | mg/kg | 75 | - | 438 | D6304 |
+| Enxofre, máx. (36) | mg/kg | 15 | - | - | D5453 D2622 |
+| Metais (Al, Ca, Co, Cr, Cu, Fe, K, Li, Mg, Mn, Mo, Na, Ni, P, Pb, Pd, Pt, Sn, Sr, Ti, V, Zn), máx. | mg/kg | 0,1 por metal | - | - | D7111<br>UOP 389 |
+| Halogênios, máx. | mg/kg | 1 | - | - | D7359 |
 
 Notas:
 

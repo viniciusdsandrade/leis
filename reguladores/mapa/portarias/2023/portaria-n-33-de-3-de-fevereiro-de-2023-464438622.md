@@ -27,4 +27,14 @@ José Ricardo de Matos Cunha
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JENIFFER RUTKOSKI SCHULZ</p></td>      <td rowspan="1" colspan="1"><p>20793</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FERNANDA PIVETA</p></td>      <td rowspan="1" colspan="1"><p>11893</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUIS HENRIQUE LOTTERMANN</p></td>      <td rowspan="1" colspan="1"><p>20891</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LIDIANE RODRIGUES CARDOZO</p></td>      <td rowspan="1" colspan="1"><p>11673</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANTONIO MORAIS DOS SANTOS JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>20863</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VINICIUS ANTONIO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>20233</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAICON SCHERNER</p></td>      <td rowspan="1" colspan="1"><p>20357</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA CLARA GUTKOSKI</p></td>      <td rowspan="1" colspan="1"><p>21162</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRUNA MORTARI MAROBIN</p></td>      <td rowspan="1" colspan="1"><p>15618</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| JENIFFER RUTKOSKI SCHULZ | 20793 | RS |
+| FERNANDA PIVETA | 11893 | RS |
+| LUIS HENRIQUE LOTTERMANN | 20891 | RS |
+| LIDIANE RODRIGUES CARDOZO | 11673 | RS |
+| ANTONIO MORAIS DOS SANTOS JUNIOR | 20863 | RS |
+| VINICIUS ANTONIO DA SILVA | 20233 | RS |
+| MAICON SCHERNER | 20357 | RS |
+| ANA CLARA GUTKOSKI | 21162 | RS |
+| BRUNA MORTARI MAROBIN | 15618 | RS |

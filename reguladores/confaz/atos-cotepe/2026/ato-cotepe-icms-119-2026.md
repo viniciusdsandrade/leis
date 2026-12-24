@@ -31,7 +31,12 @@ I – os itens 12 e 13 ao campo referente ao Estado do Espírito Santo:
 
 “**Anexo Único**
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada</strong>:<strong> ESPÍRITO SANTO</strong></p> </td> </tr><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>UF</strong></p> </td> <td> <p><strong>CNPJ</strong></p> </td> <td> <p><strong>INSCRIÇÃO ESTADUAL</strong></p> </td> <td> <p><strong>RAZÃO SOCIAL</strong></p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>ES</p> </td> <td> <p>09.589.793/0006-05</p> </td> <td> <p>084.957.48-4</p> </td> <td> <p>ENAUTA PETRÓLEO E GÁS LTDA</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>ES</p> </td> <td> <p>09.589.793/0004-43</p> </td> <td> <p>084.957.49-2</p> </td> <td> <p>ENAUTA PETRÓLEO E GÁS LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada</strong>: <strong>ESPÍRITO SANTO</strong></td></tr>
+<tr><td><strong>ITEM</strong></td><td><strong>UF</strong></td><td><strong>CNPJ</strong></td><td><strong>INSCRIÇÃO ESTADUAL</strong></td><td><strong>RAZÃO SOCIAL</strong></td></tr>
+<tr><td>12</td><td>ES</td><td>09.589.793/0006-05</td><td>084.957.48-4</td><td>ENAUTA PETRÓLEO E GÁS LTDA</td></tr>
+<tr><td>13</td><td>ES</td><td>09.589.793/0004-43</td><td>084.957.49-2</td><td>ENAUTA PETRÓLEO E GÁS LTDA</td></tr>
+</table>
 
 ”;
 
@@ -39,7 +44,11 @@ II – o item 11 ao campo referente ao Estado de Santa Catarina:
 
 “**Anexo Único**
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada</strong>:<strong> SANTA CATARINA</strong></p> </td> </tr><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>UF</strong></p> </td> <td> <p><strong>CNPJ</strong></p> </td> <td> <p><strong>INSCRIÇÃO ESTADUAL</strong></p> </td> <td> <p><strong>RAZÃO SOCIAL</strong></p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>SC</p> </td> <td> <p>01.891.441/0027-22</p> </td> <td> <p>26.195.643-4</p> </td> <td> <p>TRANSPORTADORA BRASILEIRA GASODUTO BOLIVIA-BRASIL S/A</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada</strong>: <strong>SANTA CATARINA</strong></td></tr>
+<tr><td><strong>ITEM</strong></td><td><strong>UF</strong></td><td><strong>CNPJ</strong></td><td><strong>INSCRIÇÃO ESTADUAL</strong></td><td><strong>RAZÃO SOCIAL</strong></td></tr>
+<tr><td>11</td><td>SC</td><td>01.891.441/0027-22</td><td>26.195.643-4</td><td>TRANSPORTADORA BRASILEIRA GASODUTO BOLIVIA-BRASIL S/A</td></tr>
+</table>
 
 ”;
 

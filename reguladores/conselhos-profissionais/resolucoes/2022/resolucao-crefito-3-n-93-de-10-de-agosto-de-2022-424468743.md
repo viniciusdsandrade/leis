@@ -145,7 +145,13 @@ Os Programas de Avaliação de Desempenho Profissional e de Avaliação de Conhe
 
 **Art. 8º** - O anexo IV da Resolução CREFITO-3 nº 49/2017 passa a vigorar conforme o disposto a seguir:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p><strong>Código</strong></p></td><td rowspan="1" colspan="1"><p><strong>Função</strong></p></td><td rowspan="1" colspan="1"><p><strong>Quantidade</strong></p></td></tr><tr><td rowspan="1" colspan="1"><p>FC-3</p></td><td rowspan="1" colspan="1"><p>Presidente de CPL</p></td><td rowspan="1" colspan="1"><p><strong>1</strong></p></td></tr><tr><td rowspan="1" colspan="1"><p>FC-2</p></td><td rowspan="1" colspan="1"><p>Gestor de projeto</p></td><td rowspan="1" colspan="1"><p><strong>6</strong></p></td></tr><tr><td rowspan="1" colspan="1"><p>FC-2</p></td><td rowspan="1" colspan="1"><p>Auxiliar de Agente de Contratação da CPL</p></td><td rowspan="1" colspan="1"><p><strong>2</strong></p></td></tr><tr><td rowspan="1" colspan="1"><p>FC-1</p></td><td rowspan="1" colspan="1"><p>Membro de CPL</p></td><td rowspan="1" colspan="1"><p><strong>4</strong></p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p><strong>TOTAL</strong></p></td><td rowspan="1" colspan="1"><p><strong>13</strong></p></td></tr></table>
+| **Código** | **Função** | **Quantidade** |
+| --- | --- | --- |
+| FC-3 | Presidente de CPL | **1** |
+| FC-2 | Gestor de projeto | **6** |
+| FC-2 | Auxiliar de Agente de Contratação da CPL | **2** |
+| FC-1 | Membro de CPL | **4** |
+|  | **TOTAL** | **13** |
 
 **Art. 9º** - O subcapítulo 5.2.1.1 do Anexo I da Resolução CREFITO-3 nº 40/2013 passa a vigorar com a seguinte redação:
 

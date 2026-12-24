@@ -33,7 +33,13 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital das Clínicas da UNICAMP</p></td></tr><tr><td><p>II - CNPJ: 46.068.425/0001-33</p></td></tr><tr><td><p>III - CNES: 2079798</p></td></tr><tr><td><p>IV - endereço: Rua Vital Brasil, n° 251, Bairro: Barão Geraldo, Campinas/SP, CEP: 13.024-500.</p></td></tr></table>
+I - denominação: Hospital das Clínicas da UNICAMP
+
+II - CNPJ: 46.068.425/0001-33
+
+III - CNES: 2079798
+
+IV - endereço: Rua Vital Brasil, n° 251, Bairro: Barão Geraldo, Campinas/SP, CEP: 13.024-500.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

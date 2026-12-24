@@ -31,7 +31,9 @@ CÓRNEA/ESCLERA: 24.07
 
 BAHIA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 12 BA 07</p></td></tr><tr><td><p>II - membro: Rodrigo Reis de Oliveira, oftalmologista, CRM 21691.</p></td></tr></table>
+I - Nº do SNT 1 11 12 BA 07
+
+II - membro: Rodrigo Reis de Oliveira, oftalmologista, CRM 21691.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 978/SAS/MS, de 15 de agosto de 2016, publicada no Diário Oficial da União nº 157, de 16 de agosto de 2016, Seção 1, página 28, o membro a seguir:
 
@@ -39,7 +41,9 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 02 MG 52</p></td></tr><tr><td><p>II - membro: Isadora Mota Aguiar, cirurgiã geral, CRM 60138.</p></td></tr></table>
+I - Nº do SNT 1 01 02 MG 52
+
+II - membro: Isadora Mota Aguiar, cirurgiã geral, CRM 60138.
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação.
 

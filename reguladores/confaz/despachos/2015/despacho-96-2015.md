@@ -27,14 +27,20 @@ baixado_em: 2026-11-28
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>G&amp;M Soluções Ltda</p> <p> </p> </td> <td> <p>02.787.690/0001-04</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0812015, nome: Quick Ticket, versão: 4.8.16, código MD-5:</p> <p>C4A5D1A94449A0A9C7F4EE348071F5C7</p> <p>* QUICKTICKETCLIENT</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| G&amp;M Soluções Ltda | 02.787.690/0001-04 | Laudo de Análise Funcional de PAF-ECF número: POL0812015, nome: Quick Ticket, versão: 4.8.16, código MD-5:<br>C4A5D1A94449A0A9C7F4EE348071F5C7<br>\* QUICKTICKETCLIENT |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Lanzoni e Dai Prá Tecnologia da Informação Ltda.</p> </td> <td> <p>10.247.342/0001-64</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0112015, nome: Sismec, versão: 4, código MD-5:</p> <p>8389a5f27cf8bc7e85a591af520c263e</p> <p>*Vendas</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Lanzoni e Dai Prá Tecnologia da Informação Ltda. | 10.247.342/0001-64 | Laudo de Análise Funcional de PAF-ECF número: PRS0112015, nome: Sismec, versão: 4, código MD-5:<br>8389a5f27cf8bc7e85a591af520c263e<br>\*Vendas |
 
 3\. Centro Universitário Filadelfia – UNIFIL - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>INFOMASTER EQUIP E SERV P/ INFORMATICA LTDA ME</p> <p> </p> </td> <td> <p> </p> <p>02.895.627/0001-83</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número IFL0122015, nome: MASTER, versão: 1.4, código MD-5:</p> <p>ADE1013C22835F63705EDF232F8B74E9</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INFOMASTER EQUIP E SERV P/ INFORMATICA LTDA ME | 02.895.627/0001-83 | Laudo de Análise Funcional de PAF-ECF número IFL0122015, nome: MASTER, versão: 1.4, código MD-5:<br>ADE1013C22835F63705EDF232F8B74E9 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

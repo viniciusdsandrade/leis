@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39986/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39986/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39986"
-sha256_texto: "2e165279fbb3893bcf36d8aee2efaa710335e9e1324175cf1d643d5879001b6a"
+sha256_texto: "9218742b84a380020b5c1a2b6f66e28eab7f0d33331ec8ea660b4404288f1b6f"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/BHE nº 27, de 5 de março de 2013
@@ -25,7 +25,11 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM BELO HORIZONTE/MG, tendo em vista a 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, combinado com o art. 3º, inciso VI, da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 01 de abril de 2013, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>02.822.219/0001-00 </p>    </td>    <td>    <p>DV Group Ltda </p>    </td>    <td>    <p>10680.720561/2013-01 </p>    </td>   </tr>   <tr>    <td>    <p>65.235.087/0001-21 </p>    </td>    <td>    <p>DISTAC - Distribuidora Atacadista Congonhas Ltda -    ME </p>    </td>    <td>    <p>10680.720562/2013-48 </p>    </td>   </tr>   <tr>    <td>    <p>42.956.201/0001-07 </p>    </td>    <td>    <p>Hering Controlls Comércio Ltda -    ME </p>    </td>    <td>    <p>10680.720564/2013-37 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 02.822.219/0001-00 | DV Group Ltda | 10680.720561/2013-01 |
+| 65.235.087/0001-21 | DISTAC - Distribuidora Atacadista Congonhas Ltda - ME | 10680.720562/2013-48 |
+| 42.956.201/0001-07 | Hering Controlls Comércio Ltda - ME | 10680.720564/2013-37 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

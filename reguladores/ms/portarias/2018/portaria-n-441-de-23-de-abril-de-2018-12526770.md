@@ -37,11 +37,15 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>HEMOCE - Centro de Hematologia e Hemoterapia do Ceará</p></td><td><p>CNPJ: 07.954.571/0114-91</p><p>CNES: 2479958</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| HEMOCE - Centro de Hematologia e Hemoterapia do Ceará | CNPJ: 07.954.571/0114-91<br>CNES: 2479958 |
 
 MATO GROSSO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética e Biologia Molecular - Hospital Geral e Maternidade de Cuiabá</p></td><td><p>CNPJ: 03.468.485/0001-30</p><p>CNES: 2659107</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética e Biologia Molecular - Hospital Geral e Maternidade de Cuiabá | CNPJ: 03.468.485/0001-30<br>CNES: 2659107 |
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -49,11 +53,15 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>HEMOCE - Centro de Hematologia e Hemoterapia do Ceará</p></td><td><p>CNPJ: 07.954.571/0114-91</p><p>CNES: 2479958</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| HEMOCE - Centro de Hematologia e Hemoterapia do Ceará | CNPJ: 07.954.571/0114-91<br>CNES: 2479958 |
 
 MATO GROSSO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética e Biologia Molecular - Hospital Geral e Maternidade de Cuiabá</p></td><td><p>CNPJ: 03.468.485/0001-30</p><p>CNES: 2659107</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética e Biologia Molecular - Hospital Geral e Maternidade de Cuiabá | CNPJ: 03.468.485/0001-30<br>CNES: 2659107 |
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

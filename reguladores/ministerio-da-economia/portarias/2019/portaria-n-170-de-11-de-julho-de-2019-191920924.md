@@ -29,4 +29,9 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td><p>53000</p></td><td><p>Ministério do Desenvolvimento Regional</p></td><td><p>280.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>280.000.000</p></td></tr><tr><td><p></p></td><td><p>TOTAL</p></td><td><p>280.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>280.000.000</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 53000 | Ministério do Desenvolvimento Regional | 280.000.000 | 0 | 0 | 0 | 280.000.000 |
+|  | TOTAL | 280.000.000 | 0 | 0 | 0 | 280.000.000 |

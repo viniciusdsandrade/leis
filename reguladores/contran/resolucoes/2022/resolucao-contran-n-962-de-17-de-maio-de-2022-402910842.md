@@ -71,4 +71,12 @@ p/ Ministério da Economia
 
 CRONOGRAMA PARA RENOVAÇÃO DAS CNH E ACC
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Data de vencimento</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Período de renovação</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março a dezembro de 2020</p></td>      <td rowspan="1" colspan="1"><p>até 31 de maio de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro a Junho de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 31 de julho de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julho a dezembro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até 30 de setembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro a abril de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 31 de outubro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio a agosto de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 30 de novembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro a novembro de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 31 de dezembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro de 2022</p></td>      <td rowspan="1" colspan="1"><p>até 31 de janeiro de 2023</p></td>     </tr>    </tbody>   </table>
+| **Data de vencimento** | **Período de renovação** |
+| --- | --- |
+| Março a dezembro de 2020 | até 31 de maio de 2022 |
+| Janeiro a Junho de 2021 | até 31 de julho de 2022 |
+| Julho a dezembro de 2021 | até 30 de setembro de 2022 |
+| Janeiro a abril de 2022 | até 31 de outubro de 2022 |
+| Maio a agosto de 2022 | até 30 de novembro de 2022 |
+| Setembro a novembro de 2022 | até 31 de dezembro de 2022 |
+| Dezembro de 2022 | até 31 de janeiro de 2023 |

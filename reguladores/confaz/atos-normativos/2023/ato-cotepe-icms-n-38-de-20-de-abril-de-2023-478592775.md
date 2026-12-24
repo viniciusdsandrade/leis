@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda do Estado de Sant
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>02.691.745/0004-12</p></td>      <td rowspan="1" colspan="1"><p>26.195.574-8</p></td>      <td rowspan="1" colspan="1"><p>TRADENER LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SANTA CATARINA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>6</td><td>SC</td><td>02.691.745/0004-12</td><td>26.195.574-8</td><td>TRADENER LTDA</td></tr>
+</table>
 
 ".
 

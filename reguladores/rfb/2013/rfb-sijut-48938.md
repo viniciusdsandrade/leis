@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48938/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48938/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48938"
-sha256_texto: "26b12ec505c9aece04bc662fa04af1bcfc91470ea33734f88076cae834cbf748"
+sha256_texto: "4c73687e1862c947a4c3b6c6f592655953381b5b7558965126ea01541219b499"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 154, de 26 de dezembro de 2013
@@ -25,7 +25,10 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** PROMOVER A BAIXA DE OFÍCIO das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme artigos 27 - inciso IV (com registro cancelado no respectivo órgão de registro) e 31, da Instrução Normativa RFB nº 1183:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO N°</p>    </td>    <td>    <p>INSCRIÇÃO CNPJ</p>    </td>    <td>    <p>NOME EMPRESARIAL</p>    </td>   </tr>   <tr>    <td>    <p>16646.720287/2012-84</p>    </td>    <td>    <p>28.169.613/0001-76</p>    </td>    <td>    <p>C 4 COMUNICAÇÃO VISUAL LTDA.</p>    </td>   </tr>   <tr>    <td>    <p>12448.730773/2013-77</p>    </td>    <td>    <p>00.119.949/0001-05</p>    </td>    <td>    <p>CAVALCANTI BARROS &amp; CIA LTDA. - ME</p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO N° | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 16646.720287/2012-84 | 28.169.613/0001-76 | C 4 COMUNICAÇÃO VISUAL LTDA. |
+| 12448.730773/2013-77 | 00.119.949/0001-05 | CAVALCANTI BARROS &amp; CIA LTDA. - ME |
 
 A presente baixa de ofício baseia-se em informação do órgão de registro competente, Junta Comercial do Estado do Rio de Janeiro, no qual as sociedades encontram-se inativas, conforme o artigo 60 da Lei 8934/94. As devidas apurações constam dos processos administrativos relacionados.
 

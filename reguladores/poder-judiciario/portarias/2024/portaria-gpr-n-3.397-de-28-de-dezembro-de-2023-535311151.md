@@ -23,7 +23,12 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, em 
 
 **Art. 1º** Remanejar as funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Código FC</p></td>      <td rowspan="1" colspan="1"><p>Origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>Destino (nível, descrição e localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7771</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Presidência - PR</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Vara Cível do Recanto das Emas- VCREM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7772</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Presidência - PR</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Vara de Família e de Órfãos e Sucessões do Recanto das Emas - VFOSREM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>7773</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Presidência - PR</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Auditoria Militar e Vara de Precatórias do Distrito Federal - VAMRECDF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>7774</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Presidência - PR</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Auditoria Militar e Vara de Precatórias do Distrito Federal- VAMRECDF</p></td>     </tr>    </tbody>   </table>
+| Item | Código FC | Origem (nível, descrição e localização FC) | Destino (nível, descrição e localização FC) |
+| --- | --- | --- | --- |
+| 1 | 7771 | FC-05 da Presidência - PR | FC-05 da Vara Cível do Recanto das Emas- VCREM |
+| 2 | 7772 | FC-05 da Presidência - PR | FC-05 da Vara de Família e de Órfãos e Sucessões do Recanto das Emas - VFOSREM |
+| 3 | 7773 | FC-05 da Presidência - PR | FC-05 da Auditoria Militar e Vara de Precatórias do Distrito Federal - VAMRECDF |
+| 4 | 7774 | FC-05 da Presidência - PR | FC-05 da Auditoria Militar e Vara de Precatórias do Distrito Federal- VAMRECDF |
 
 **Art. 2º** A destinação de funções comissionadas não implica em aumento da lotação de referência das unidades.
 

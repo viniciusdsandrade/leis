@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42720/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42720/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42720"
-sha256_texto: "a483e59ce8ad42f9a6db1ef73ae1f27be96169b4776c21246055d8f0b23d6eba"
+sha256_texto: "bc26e21932a376860fbfa969179e7d4f89a3fe3d57b1750b4b8fd974772df3f5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 71, de 7 de junho de 2013
@@ -25,7 +25,10 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das at
 
 **Art. 1º** - Autorizado o fornecimento de 10.320 (dez mil trezentos e vinte) selos de controle com selagem no exterior, Código 9829-14, Tipo uísque, cor amarelo, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>QUANTIDADE - CAIXAS</p>    </td>    <td>    <p>QUANTIDADE - UNIDADES</p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO </p>    </td>   </tr>   <tr>    <td>    <p>Jack Daniel's </p>    </td>    <td>    <p>500 </p>    </td>    <td>    <p>6.000 </p>    </td>    <td>    <p>Uísque, origem USA, em caixas de 12 garrafas de    1000 ml , graduação alcoólica de 40 GL. </p>    </td>   </tr>   <tr>    <td>    <p>Jack Daniel's Single Barrel</p>    </td>    <td>    <p>720 </p>    </td>    <td>    <p>4.320 </p>    </td>    <td>    <p>Uísque, origem USA, em caixas de 6 garrafas de 750    ml, graduação alcoólica de 47 GL. </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | QUANTIDADE - CAIXAS | QUANTIDADE - UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| Jack Daniel's | 500 | 6.000 | Uísque, origem USA, em caixas de 12 garrafas de 1000 ml , graduação alcoólica de 40 GL. |
+| Jack Daniel's Single Barrel | 720 | 4.320 | Uísque, origem USA, em caixas de 6 garrafas de 750 ml, graduação alcoólica de 47 GL. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

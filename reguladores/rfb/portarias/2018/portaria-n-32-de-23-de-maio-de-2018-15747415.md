@@ -23,7 +23,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ , tendo em vista a competên
 
 **Art.1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive os com vencimento após 29 de fevereiro de 2000 - a pessoa jurídica a seguir relacionada, conforme proposta exarada no processo administrativo indicado.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>46.817.052/0001-56</p></td><td><p>DROGARIA UBATUBA LTDA</p></td><td><p>11483.000248/2009-58</p></td></tr></table>
+| CNPJ | NOME | PROCESSO |
+| --- | --- | --- |
+| 46.817.052/0001-56 | DROGARIA UBATUBA LTDA | 11483.000248/2009-58 |
 
 **Art. 2º** A exclusão de que trata o art. 1º produz efeitos a partir de 1º de junho de 2018, nos termos do art. 9º da Resolução CG/REFIS nº 9, de 12 de janeiro de 2001.
 

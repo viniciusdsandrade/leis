@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49765/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49765/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49765"
-sha256_texto: "b0fb0001c2b188df350e4f629fcc2e760ff9558bd07f69c357748a1bbc07c067"
+sha256_texto: "c826e001953a9f11c79dd45a146a9383b078fba4fcd7b5b029cd92b71d647fbc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 24, de 3 de fevereiro de 2014
@@ -25,6 +25,8 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso das 
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, tendo em vista a constatação de vício no ato de inscrição praticado perante o CNPJ, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>KENNI ROGERS CLOSS 05284367910 </p>    </td>    <td>    <p>12.612.856/0001-05 </p>    </td>    <td>    <p>19985.721181/2013-26 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| KENNI ROGERS CLOSS 05284367910 | 12.612.856/0001-05 | 19985.721181/2013-26 |
 
 EDAIR RIBEIRO DA SILVA

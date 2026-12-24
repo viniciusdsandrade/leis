@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47602/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47602/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47602"
-sha256_texto: "894d2653ada3915cebb022d27f4a462052756b55058cde6d72bdd6bb1750b154"
+sha256_texto: "e7cb46b9dd7bb9ec8b7a50c6004fa692daeb4ab8f257e47971d2c90b659ee32d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 13, de 6 de novembro de 2013
@@ -43,4 +43,5 @@ Três meses consecutivos ou seis alternados sem recolhimento das obrigações co
 
 CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>00.337.607/0001-61    </p>    </td>    <td>    <p>88.775.473/0001-01    </p>    </td>    <td>    <p>89.989.123/0001-00    </p>    </td>    <td>    <p>90.322.579/0001-00    </p>    </td>    <td>    <p>90.659.426/0001-44    </p>    </td>    <td>    <p>93.128.668/0001-08    </p>    </td>   </tr>  </table>
+| 00.337.607/0001-61 | 88.775.473/0001-01 | 89.989.123/0001-00 | 90.322.579/0001-00 | 90.659.426/0001-44 | 93.128.668/0001-08 |
+| --- | --- | --- | --- | --- | --- |

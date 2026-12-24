@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69465/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69465/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69465"
-sha256_texto: "8b3ab51ee68990ae72395cda91d665775eb27bbc4b69e40854421538e3c33da9"
+sha256_texto: "9702bd6a437283c8975542df2c7febe33636be0a2c1085f49827d246aedb047a"
 baixado_em: "2026-10-21"
 ---
 # Portaria Derat/SPO nº 330, de 4 de setembro de 2012
@@ -27,7 +27,9 @@ Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal – REFIS, por estar co
 
 Novo segmento
 
-<table>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  		<td>  			<p>DT.  			EFEITO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>46.565.909/0001-98  			  			</p>  		</td>  		<td>  			<p>RITAS  			DO BRASIL INDÚSTRIA E COMÉRCIO DE AVIAMENTOS LTDA   			</p>  		</td>  		<td>  			<p>10880.004788/2003-70  			  			</p>  		</td>  		<td>  			<p>01/10/2012  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 46.565.909/0001-98 | RITAS DO BRASIL INDÚSTRIA E COMÉRCIO DE AVIAMENTOS LTDA | 10880.004788/2003-70 | 01/10/2012 |
 
 II – inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 

@@ -39,8 +39,83 @@ LEONARDO JOSÉ MATTOS SULTANI
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número do Ato</p></td>      <td rowspan="1" colspan="1"><p>Espécie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>105-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>    </tbody>   </table>
+| Número do Ato | Espécie |
+| --- | --- |
+| 105-1991 | Orientação Normativa |
+| 39-1991 | Orientação Normativa |
+| 61-1991 | Orientação Normativa |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número do Ato</p></td>      <td rowspan="1" colspan="1"><p>Espécie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>985-1990</p></td>      <td rowspan="1" colspan="1"><p>Ofício-Circular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>980-2019</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>972-2003</p></td>      <td rowspan="1" colspan="1"><p>Ofício</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>892-2015</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>881-2015</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>84-2009</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>811-2012</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>80-2013</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>701-2009</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>67-1999</p></td>      <td rowspan="1" colspan="1"><p>Ofício</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>605-2011</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.811-2016</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56-2012</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>538-2011</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53-2014</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53-2011</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>509-2010</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49-2013</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>450-2018</p></td>      <td rowspan="1" colspan="1"><p>Ofício-Circular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42-2001</p></td>      <td rowspan="1" colspan="1"><p>Ofício-Circular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>402-2011</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.586-2016</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>391-2018</p></td>      <td rowspan="1" colspan="1"><p>Ofício-Circular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>387-2013</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37-1998</p></td>      <td rowspan="1" colspan="1"><p>Orientação Consultiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>363-2001</p></td>      <td rowspan="1" colspan="1"><p>Ofício</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>360-2014</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>335-2010</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33-2016</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>313-2013</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>301-2010</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>299-2013</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>294-2012</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29-1997</p></td>      <td rowspan="1" colspan="1"><p>Orientação Consultiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>271-2019</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica Conjunta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27.523-2018</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>264-2011</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26-2019</p></td>      <td rowspan="1" colspan="1"><p>Ofício-Circular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>252-2012</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25-1990</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>243-2010</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23-2010</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>223-2001</p></td>      <td rowspan="1" colspan="1"><p>Ofício</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-2010</p></td>      <td rowspan="1" colspan="1"><p>Instrução Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-2010</p></td>      <td rowspan="1" colspan="1"><p>Ofício-Circular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>213-2010</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21.544-2018</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>203-2001</p></td>      <td rowspan="1" colspan="1"><p>Ofício</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>199-2014</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19-1997</p></td>      <td rowspan="1" colspan="1"><p>Orientação Consultiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>175-2013</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>167-2014</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>167-2010</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>166-2011</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>162-2014</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16.749-2016</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>157-2014</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>157-2009</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>126-2014</p></td>      <td rowspan="1" colspan="1"><p>Nota Informativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>121-2003</p></td>      <td rowspan="1" colspan="1"><p>Ofício</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1-2012</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1-2010</p></td>      <td rowspan="1" colspan="1"><p>Ofício-Circular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>119-2003</p></td>      <td rowspan="1" colspan="1"><p>Ofício</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>115-2014</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>115-2012</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>112-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11.888-2016</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10-1995</p></td>      <td rowspan="1" colspan="1"><p>Ofício-Circular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.010-2010</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>    </tbody>   </table>
+| Número do Ato | Espécie |
+| --- | --- |
+| 985-1990 | Ofício-Circular |
+| 980-2019 | Nota Técnica |
+| 972-2003 | Ofício |
+| 892-2015 | Nota Técnica |
+| 881-2015 | Nota Informativa |
+| 84-2009 | Nota Informativa |
+| 811-2012 | Nota Informativa |
+| 80-2013 | Nota Informativa |
+| 701-2009 | Nota Técnica |
+| 67-1999 | Ofício |
+| 605-2011 | Portaria |
+| 6.811-2016 | Nota Técnica |
+| 56-2012 | Nota Técnica |
+| 538-2011 | Nota Técnica |
+| 53-2014 | Nota Técnica |
+| 53-2011 | Nota Técnica |
+| 509-2010 | Nota Técnica |
+| 49-2013 | Nota Técnica |
+| 450-2018 | Ofício-Circular |
+| 42-2001 | Ofício-Circular |
+| 42-1991 | Orientação Normativa |
+| 402-2011 | Nota Informativa |
+| 4.586-2016 | Nota Técnica |
+| 391-2018 | Ofício-Circular |
+| 387-2013 | Nota Informativa |
+| 37-1998 | Orientação Consultiva |
+| 363-2001 | Ofício |
+| 360-2014 | Nota Informativa |
+| 335-2010 | Nota Informativa |
+| 33-2016 | Nota Informativa |
+| 313-2013 | Nota Técnica |
+| 301-2010 | Nota Informativa |
+| 299-2013 | Nota Informativa |
+| 294-2012 | Nota Técnica |
+| 29-1997 | Orientação Consultiva |
+| 271-2019 | Nota Técnica Conjunta |
+| 27.523-2018 | Nota Técnica |
+| 264-2011 | Nota Técnica |
+| 26-2019 | Ofício-Circular |
+| 252-2012 | Nota Técnica |
+| 25-1990 | Orientação Normativa |
+| 243-2010 | Nota Técnica |
+| 23-2010 | Nota Técnica |
+| 223-2001 | Ofício |
+| 2-2010 | Instrução Normativa |
+| 2-2010 | Ofício-Circular |
+| 213-2010 | Nota Técnica |
+| 21.544-2018 | Nota Técnica |
+| 203-2001 | Ofício |
+| 199-2014 | Nota Informativa |
+| 19-1997 | Orientação Consultiva |
+| 175-2013 | Nota Informativa |
+| 167-2014 | Nota Informativa |
+| 167-2010 | Nota Informativa |
+| 166-2011 | Nota Técnica |
+| 162-2014 | Nota Informativa |
+| 16.749-2016 | Nota Técnica |
+| 157-2014 | Nota Técnica |
+| 157-2009 | Portaria |
+| 126-2014 | Nota Informativa |
+| 121-2003 | Ofício |
+| 1-2012 | Nota Técnica |
+| 1-2010 | Ofício-Circular |
+| 119-2003 | Ofício |
+| 115-2014 | Nota Técnica |
+| 115-2012 | Nota Técnica |
+| 112-1991 | Orientação Normativa |
+| 11.888-2016 | Nota Técnica |
+| 10-1995 | Ofício-Circular |
+| 1.010-2010 | Nota Técnica |

@@ -29,4 +29,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>NO_PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR_PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CODIGO_EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR_PARLAMENTAR</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL_PROGRAMATICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>AMONTADA</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DE AMONTADA</p></td>      <td rowspan="1" colspan="1"><p>36000366679202100</p></td>      <td rowspan="1" colspan="1"><p>700.000,00</p></td>      <td rowspan="1" colspan="1"><p>20700024</p></td>      <td rowspan="1" colspan="1"><p>700.000,00</p></td>      <td rowspan="1" colspan="1"><p>11030150192E890023</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | MUNICIPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CODIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMATICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | AMONTADA | FUNDO MUNICIPAL DE SAUDE DE AMONTADA | 36000366679202100 | 700.000,00 | 20700024 | 700.000,00 | 11030150192E890023 |

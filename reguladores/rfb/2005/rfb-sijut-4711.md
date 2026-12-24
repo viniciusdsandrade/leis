@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4711/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4711/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4711"
-sha256_texto: "e096ec64f604e19d757433b48592ec4f87862087b7d3c1f4ec5f9d646a8ebd7b"
+sha256_texto: "102956704a1bd2550de264a81fb326ce49ef1c54d91d0daf66db9aa6f1070f72"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 43, de 12 de julho de 2005
@@ -27,6 +27,12 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL, no uso da competência subdelegada pel
 
 CNPJ MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRAMENTO (letra) 2000 a 2002 2003 em diante 00383178000169 Fogg De 181 a 375 2208.70.00 F M 00383178000169 Fogg De 376 a 670 2208.70.00 I P
 
-<table>   <tbody><tr>    <td rowspan="3">    <p>CNPJ</p>       </td>    <td rowspan="3">    <p>MARCA    COMERCIAL</p>      </td>    <td rowspan="3">    <p>CAPACIDADE</p>      <p>(mililitros)</p>       </td>    <td rowspan="3">    <p>CÓDIGO    TIPI</p>      </td>    <td colspan="2" rowspan="2">    <p>ENQUADRAMENTO</p>      <p>(letra)</p>       </td>    <td></td>       </tr>   <tr>    <td></td>       </tr>   <tr>     <td>    <p>2000 a 2002 </p>      </td>    <td>    <p>2003 em </p>      <p>diante </p>      </td>     <td></td>       </tr>   <tr>    <td>    <p>00383178000169    </p>      </td>    <td>     <p>Fogg </p>      </td>    <td>    <p>De 181 a    375 </p>      </td>    <td>    <p>2208.70.00 </p>       </td>    <td>    <p>F</p>      </td>    <td>    <p>M</p>      </td>    <td></td>        </tr>   <tr>    <td>    <p>00383178000169 </p>      </td>    <td>    <p>Fogg </p>       </td>    <td>    <p>De 376 a    670 </p>      </td>    <td>    <p>2208.70.00    </p>      </td>    <td>     <p>I</p>      </td>    <td>    <p>P</p>      </td>    <td></td>       </tr>   </tbody></table>
+<table>
+<tr><td rowspan="3">CNPJ</td><td rowspan="3">MARCA COMERCIAL</td><td rowspan="3">CAPACIDADE<br>(mililitros)</td><td rowspan="3">CÓDIGO TIPI</td><td colspan="2" rowspan="2">ENQUADRAMENTO<br>(letra)</td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>2000 a 2002</td><td>2003 em<br>diante</td><td></td></tr>
+<tr><td>00383178000169</td><td>Fogg</td><td>De 181 a 375</td><td>2208.70.00</td><td>F</td><td>M</td><td></td></tr>
+<tr><td>00383178000169</td><td>Fogg</td><td>De 376 a 670</td><td>2208.70.00</td><td>I</td><td>P</td><td></td></tr>
+</table>
 
 PAULO RICARDO DE SOUZA CARDOSO

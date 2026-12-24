@@ -29,7 +29,8 @@ baixado_em: 2026-11-23
 
 “(...)
 
-<table><tr><td>      <p>               4818.20.00        </p><p></p>                  </td>     <td>      <p>               Papel toalha de uso institucional    do tipo comercializado em rolos acima de 100 m e do tipo                                  comercializado em folhas intercaladas        </p><p></p>                  </td>     <td>      <p>               48,62        </p><p></p>                  </td>    </tr></table>
+| 4818.20.00 | Papel toalha de uso institucional do tipo comercializado em rolos acima de 100 m e do tipo comercializado em folhas intercaladas | 48,62 |
+| --- | --- | --- |
 
 (...)”
 

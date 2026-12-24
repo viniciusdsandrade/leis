@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria SDCI/MDIC nº 56, de 12 de junho de 2018, os respectivos modelos de produto:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>PRODUTO</p> 			</td> 			<td> 			<p>MODELOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Controle remoto digital por radiofrequência (RF), para acionamento de abertura de portões, baseado em técnica digital</p> 			</td> 			<td> 			<p>TX NTX; TX MC;</p> 			</td> 		</tr> 	</tbody> </table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Controle remoto digital por radiofrequência (RF), para acionamento de abertura de portões, baseado em técnica digital | TX NTX; TX MC; |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

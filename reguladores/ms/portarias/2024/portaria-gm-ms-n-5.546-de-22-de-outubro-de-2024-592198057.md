@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL A SER SUSPENSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>5107859</p></td>      <td rowspan="1" colspan="1"><p>São Félix do Araguaia</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>Hospital Municipal Prefeito João Abreu Luz</p></td>      <td rowspan="1" colspan="1"><p>2604426</p></td>      <td rowspan="1" colspan="1"><p>R$ 152.999,97</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | NOME DO ESTABELECIMENTO | CNES | VALOR ANUAL A SER SUSPENSO |
+| --- | --- | --- | --- | --- | --- | --- |
+| MT | 5107859 | São Félix do Araguaia | Municipal | Hospital Municipal Prefeito João Abreu Luz | 2604426 | R$ 152.999,97 |

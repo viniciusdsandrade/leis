@@ -39,7 +39,17 @@ Mudanças em Passivos por Desativação, Restauração e Outros Passivos Similar
 
 Correlação às Normas Internacionais de Contabilidade - IFRIC 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Índice</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTEXTO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESTÃO</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSENSO</p></td>      <td rowspan="1" colspan="1"><p>4 - 8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EXEMPLOS ILUSTRATIVOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fatos comuns</p></td>      <td rowspan="1" colspan="1"><p>EI1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 1: Modelo de custo</p></td>      <td rowspan="1" colspan="1"><p>EI2 - EI5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 2: Modelo de reavaliação</p></td>      <td rowspan="1" colspan="1"><p>EI6 - EI12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 3: Transição</p></td>      <td rowspan="1" colspan="1"><p>EI13 - EI18</p></td>     </tr>    </tbody>   </table>
+| Índice | Item |
+| --- | --- |
+| CONTEXTO | 1 |
+| ALCANCE | 2 |
+| QUESTÃO | 3 |
+| CONSENSO | 4 - 8 |
+| EXEMPLOS ILUSTRATIVOS |  |
+| Fatos comuns | EI1 |
+| Exemplo 1: Modelo de custo | EI2 - EI5 |
+| Exemplo 2: Modelo de reavaliação | EI6 - EI12 |
+| Exemplo 3: Transição | EI13 - EI18 |
 
 Contexto
 
@@ -109,7 +119,10 @@ EI2 Em 31 de dezembro de 2009, a usina tem 10 anos de idade. A depreciação acu
 
 EI3 Em 31 de dezembro de 2009, a taxa de desconto não se alterou. Entretanto, a entidade estima que, como resultado dos avanços tecnológicos, o valor presente líquido do passivo por desativação tenha diminuído em $ 8.000. Consequentemente, a entidade ajusta o passivo por desativação de $ 16.300 para $ 8.300. Nessa data, a entidade realiza o seguinte lançamento para refletir a mudança:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D - Passivo por desativação</p></td>      <td rowspan="1" colspan="1"><p>8.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Custo do ativo</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>8.000</p></td>     </tr>    </tbody>   </table>
+|  | $ | $ |
+| --- | --- | --- |
+| D - Passivo por desativação | 8.000 |  |
+| C - Custo do ativo |  | 8.000 |
 
 EI4 Após esse ajuste, o valor contábil do ativo é de $ 82.000 ($ 120.000 - $ 8.000 - $ 30.000), que será depreciado ao longo dos 30 anos restantes da vida do ativo, resultando na despesa de depreciação para o próximo exercício de $ 2.733 ($ 82.000 ÷ 30). O custo financeiro da reversão do desconto para o próximo exercício será de $ 415 ($ 8.300 x 5%).
 
@@ -127,7 +140,14 @@ EI7 Ao contabilizar ativos reavaliados aos quais correspondem passivos por desat
 
 EI8 Assuma-se que a avaliação de fluxo de caixa descontado com base em mercado de $ 115.000 seja obtida em 31 de dezembro de 2002. Ela inclui a provisão de $ 11.600 para custos de desativação, o que não representa nenhuma alteração à estimativa original, após a reversão do desconto de três anos. Os valores incluídos no balanço patrimonial em 31 de dezembro de 2002 são, portanto:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativo (1)</p></td>      <td rowspan="1" colspan="1"><p>126.600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação acumulada</p></td>      <td rowspan="1" colspan="1"><p>Nada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo por desativação</p></td>      <td rowspan="1" colspan="1"><p>(11.600)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos líquidos</p></td>      <td rowspan="1" colspan="1"><p>115.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucros acumulados (2)</p></td>      <td rowspan="1" colspan="1"><p>(10.600)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reservade reavaliação (3)</p></td>      <td rowspan="1" colspan="1"><p>15.600</p></td>     </tr>    </tbody>   </table>
+|  | $ |
+| --- | --- |
+| Ativo (1) | 126.600 |
+| Depreciação acumulada | Nada |
+| Passivo por desativação | (11.600) |
+| Ativos líquidos | 115.000 |
+| Lucros acumulados (2) | (10.600) |
+| Reservade reavaliação (3) | 15.600 |
 
 Notas:
 
@@ -141,11 +161,19 @@ EI9 A despesa de depreciação de 2003 é, portanto, $ 3.420 ($ 126.600 x 1/37) 
 
 EI10 O total desse ajuste é lançado em reserva de reavaliação, pois ele não excede o valor contábil que teria sido reconhecido caso o ativo tivesse sido lançado de acordo com o método do custo. Se isso tivesse ocorrido, o excedente teria sido lançado no resultado de acordo com o item 6(b). A entidade faz o seguinte lançamento para refletir a mudança:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D - Passivo por desativação</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Reserva de reavaliação</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>     </tr>    </tbody>   </table>
+|  | $ | $ |
+| --- | --- | --- |
+| D - Passivo por desativação | 5.000 |  |
+| C - Reserva de reavaliação |  | 5.000 |
 
 EI11 A entidade decide que uma avaliação total do ativo é necessária em 31 de dezembro de 2003, para garantir que o valor contábil não difira significativamente do valor justo. Suponha-se que o ativo agora seja avaliado em $ 107.000, que é líquido da provisão de $ 7.200 para a obrigação por desativação reduzida que deve ser reconhecida como passivo separado. A avaliação do ativo para fins de demonstrações contábeis, antes de deduzir essa provisão, é, portanto, $ 114.200. É necessário o seguinte lançamento adicional:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D - Depreciação acumulada (1)</p></td>      <td rowspan="1" colspan="1"><p>3.420</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Ativo</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3.420</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D - Reserva de reavaliação (2)</p></td>      <td rowspan="1" colspan="1"><p>8.980</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Ativo (3)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>8.980</p></td>     </tr>    </tbody>   </table>
+|  | $ | $ |
+| --- | --- | --- |
+| D - Depreciação acumulada (1) | 3.420 |  |
+| C - Ativo |  | 3.420 |
+| D - Reserva de reavaliação (2) | 8.980 |  |
+| C - Ativo (3) |  | 8.980 |
 
 Notas:
 
@@ -157,7 +185,14 @@ Notas:
 
 EI12 Após essa avaliação, os valores incluídos no balanço patrimonial são:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativo</p></td>      <td rowspan="1" colspan="1"><p>114.200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação acumulada</p></td>      <td rowspan="1" colspan="1"><p>nada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo por desativação</p></td>      <td rowspan="1" colspan="1"><p>(7.200)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos líquidos</p></td>      <td rowspan="1" colspan="1"><p>107.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucros acumulados (1)</p></td>      <td rowspan="1" colspan="1"><p>(14.620)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reserva de reavaliação (2)</p></td>      <td rowspan="1" colspan="1"><p>11.620</p></td>     </tr>    </tbody>   </table>
+|  | $ |
+| --- | --- |
+| Ativo | 114.200 |
+| Depreciação acumulada | nada |
+| Passivo por desativação | (7.200) |
+| Ativos líquidos | 107.000 |
+| Lucros acumulados (1) | (14.620) |
+| Reserva de reavaliação (2) | 11.620 |
 
 Notas:
 
@@ -177,7 +212,11 @@ EI14 Em 31 de dezembro de 2005, por causa da reversão do desconto (5%) por um a
 
 EI15 Em 1º de janeiro de 2010, a entidade faz o seguinte lançamento para refletir a adoção da Interpretação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D - Ativo</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Depreciação acumulada</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>154</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Lucros ou prejuízos acumulados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.346</p></td>     </tr>    </tbody>   </table>
+|  | $ | $ |
+| --- | --- | --- |
+| D - Ativo | 1.500 |  |
+| C - Depreciação acumulada |  | 154 |
+| C - Lucros ou prejuízos acumulados |  | 1.346 |
 
 EI16 O custo do ativo é ajustado para o que teria sido se o aumento no valor estimado de custos de desativação em 31 de dezembro de 2005 tivesse sido capitalizado nessa data. Esse custo adicional seria depreciado ao longo de 39 anos. Portanto, a depreciação acumulada sobre esse valor em 31 de dezembro de 2009 seria $ 154 ($ 1.500 x 4/39 anos).
 
@@ -185,6 +224,10 @@ EI17 Considerando que, antes de adotar a Interpretação em 1º de janeiro de 20
 
 EI18 O Pronunciamento Técnico CPC 23 - Políticas Contábeis, Mudança de Estimativa e Retificação de Erro requer que as demonstrações contábeis comparativas sejam reapresentadas e os ajustes aos lucros acumulados de abertura no início do período comparativo sejam divulgados. Os lançamentos equivalentes em 1º de janeiro de 2009 são mostrados abaixo. Além disso, a despesa de depreciação para o exercício findo em 31 de dezembro de 2009 é aumentada em $ 39 em relação ao valor informado anteriormente:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D - Ativo</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Depreciação acumulada</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>115</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Lucros ou prejuízos acumulados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.385</p></td>     </tr>    </tbody>   </table>
+|  | $ | $ |
+| --- | --- | --- |
+| D - Ativo | 1.500 |  |
+| C - Depreciação acumulada |  | 115 |
+| C - Lucros ou prejuízos acumulados |  | 1.385 |
 
 (1) Para exemplos desse princípio, ver Pronunciamento Técnico CPC 01 - Redução no Valor Recuperável de Ativos e Pronunciamento Técnico CPC 28 - Propriedade para Investimento.

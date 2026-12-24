@@ -47,4 +47,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>330430</p></td><td><p>RJ</p></td><td><p>RIO BONITO</p></td><td><p>5316324</p></td><td><p>USA</p></td><td><p>MUNICIPAL</p></td><td><p>114339</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td><td><p>R$ 116.652,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7273487</p></td><td><p>USB</p></td><td></td><td></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 222.180,00</p></td></tr></table>
+| IBGE | UF | Município | CNES | Descrição | Gestão | Proposta | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330430 | RJ | RIO BONITO | 5316324 | USA | MUNICIPAL | 114339 | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS | R$ 116.652,00 |
+|  |  |  | 7273487 | USB |  |  |  | R$ 105.528,00 |
+| TOTAL | R$ 222.180,00 |  |  |  |  |  |  |  |

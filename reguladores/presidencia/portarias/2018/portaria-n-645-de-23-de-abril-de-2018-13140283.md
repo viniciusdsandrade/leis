@@ -37,6 +37,11 @@ LEONARDO GÓES SILVA
 
 ## ANEXO I — Metas Globais para o 8º Ciclo de Avaliação de Desempenho Institucional - 01/05/2018 a 30/04/2019
 
-<table><tr></tr><tr><td><p>Descrição</p></td><td><p>Unidade</p></td><td><p>Diretoria</p></td><td><p>Meta 8º Ciclo</p></td></tr><tr><td><p>Número de famílias com novo crédito instalação da Reforma Agrária concedido</p></td><td><p>Família</p></td><td><p>DD</p></td><td><p>15.909</p></td></tr><tr><td><p>Número de atualizações cadastrais realizadas no SNCR</p></td><td><p>Imóvel</p></td><td><p>DF</p></td><td><p>320.400</p></td></tr><tr><td><p>Número de documentos expedidos para Titulação, Concessão e Destinação de Imóveis Rurais em Projetos de Assentamento</p></td><td><p>documentoexpedido</p></td><td><p>DD</p></td><td><p>53.376</p></td></tr><tr><td><p>Número de imóveis certificados</p></td><td><p>Imóvel</p></td><td><p>DF</p></td><td><p>87.365</p></td></tr></table>
+| Descrição | Unidade | Diretoria | Meta 8º Ciclo |
+| --- | --- | --- | --- |
+| Número de famílias com novo crédito instalação da Reforma Agrária concedido | Família | DD | 15.909 |
+| Número de atualizações cadastrais realizadas no SNCR | Imóvel | DF | 320.400 |
+| Número de documentos expedidos para Titulação, Concessão e Destinação de Imóveis Rurais em Projetos de Assentamento | documentoexpedido | DD | 53.376 |
+| Número de imóveis certificados | Imóvel | DF | 87.365 |
 
 Obs.: As Metas para os Indicadores Globais foram definidas mediante comparação entre os valores estabelecidos na proposta de Plano de Metas 2018, em relação ao limite inferior da faixa estabelecida a partir da média de execução 2014-2017, com peso 2 para 2017, que desconta no cálculo o desvio-padrão ou até 25% da média verificada, prevalecendo o que for menor.

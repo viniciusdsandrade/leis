@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45230/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45230/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45230"
-sha256_texto: "d41685641387877d97757ad045f4c439e9ebc0c868aca30bc8d84e7c6e63ab9b"
+sha256_texto: "b4b187a162b911be90449028bafb164e7d283e921b1f9c38477c367c83b8c239"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STM nº 29, de 26 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTA MARIA-RS, no uso de suas atribu
 
 **Art. 1º** - Restabelecer a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da pessoa jurídica abaixo relacionada, conforme art. 29, parágrafo 4º da Instrução Normativa RFB nº 1.183/2011.
 
-<table>   <tr>    <td>    <p>NOME DA EMPRESA</p>    </td>    <td>    <p>CNPJ</p>    </td>   </tr>   <tr>    <td>    <p>Ecotires Soluções Ambientais Ltda.</p>    </td>    <td>    <p>15.560.389/0001-05</p>    </td>   </tr>  </table>
+| NOME DA EMPRESA | CNPJ |
+| --- | --- |
+| Ecotires Soluções Ambientais Ltda. | 15.560.389/0001-05 |
 
 **Art. 2º** - Este ADE entra em vigor da data de sua publicação.
 

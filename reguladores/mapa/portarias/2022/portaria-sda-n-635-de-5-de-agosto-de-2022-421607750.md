@@ -145,4 +145,7 @@ JOSÉ GUILHERME TOLLSTADIUS LEAL
 
 Tabela única: limites máximos de tolerância dos requisitos mínimos, expresso em % número de produto ou em peso.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Total dos defeitos mofado, ardido ou rançoso ou azedo, germinado, danificado e chocho ou imaturo</p></td>      <td rowspan="1" colspan="1"><p>menor ou igual a 5,0%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do defeito mofado isoladamente</p></td>      <td rowspan="1" colspan="1"><p>menor ou igual 0,5%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de impurezas</p></td>      <td rowspan="1" colspan="1"><p>menor ou igual 1,0%</p></td>     </tr>    </tbody>   </table>
+| Total dos defeitos mofado, ardido ou rançoso ou azedo, germinado, danificado e chocho ou imaturo | menor ou igual a 5,0% |
+| --- | --- |
+| Total do defeito mofado isoladamente | menor ou igual 0,5% |
+| Total de impurezas | menor ou igual 1,0% |

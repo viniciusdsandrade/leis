@@ -33,7 +33,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir descrito, como Unidade de Assistência de Alta Complexidade em Terapia Nutricional Enteral/Parenteral:
 
-<table><tr></tr><tr><td><p>Nome fantasia/Razão Social/Município</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital de Câncer de Pernambuco/Sociedade Pernambucana do Combate ao Câncer/Recife</p></td><td><p>0000582</p></td><td><p>10.894.988/0001-33</p></td></tr></table>
+| Nome fantasia/Razão Social/Município | CNES | CNPJ |
+| --- | --- | --- |
+| Hospital de Câncer de Pernambuco/Sociedade Pernambucana do Combate ao Câncer/Recife | 0000582 | 10.894.988/0001-33 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 514.077,57 (quinhentos e quatorze mil setenta e sete reais e cinquenta e sete centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de Pernambuco.
 

@@ -33,13 +33,25 @@ NÍVEL C: 24.28
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital São Vicente de Paulo</p></td></tr><tr><td><p>II - CNPJ: 92.021.062/0001-06</p></td></tr><tr><td><p>III - CNES: 2246988</p></td></tr><tr><td><p>IV - endereço: Avenida Teixeira Soares, n° 808, Bairro: Centro, Passo Fundo/RS, CEP: 99.010-080.</p></td></tr></table>
+I - denominação: Hospital São Vicente de Paulo
+
+II - CNPJ: 92.021.062/0001-06
+
+III - CNES: 2246988
+
+IV - endereço: Avenida Teixeira Soares, n° 808, Bairro: Centro, Passo Fundo/RS, CEP: 99.010-080.
 
 NÍVEL D: 24.29
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - denominação: Instituto de Cardiologia</p></td></tr><tr><td><p>II - CNPJ: 92.898.550/0001-98</p></td></tr><tr><td><p>III - CNES: 2237849</p></td></tr><tr><td><p>IV - endereço: Avenida Princesa Isabel, n° 395, Bairro: Azenha, Porto Alegre/RS, CEP: 90.620-001.</p></td></tr></table>
+I - denominação: Instituto de Cardiologia
+
+II - CNPJ: 92.898.550/0001-98
+
+III - CNES: 2237849
+
+IV - endereço: Avenida Princesa Isabel, n° 395, Bairro: Azenha, Porto Alegre/RS, CEP: 90.620-001.
 
 **Art. 2º** As classificações concedidas para o estabelecimento de saúde por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

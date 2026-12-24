@@ -29,7 +29,35 @@ FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 19 RJ 02</p></td></tr><tr><td><p>II - responsável técnico: Lúcio Filgueiras Pacheco Moreira, cirurgião geral, CRM 52597798;</p></td></tr><tr><td><p>III - membro: Elizabeth Balbi, hepatologista, CRM 52576939;</p></td></tr><tr><td><p>IV - membro: Lucio José Auler de Faria, anestesiologista, CRM 52668877;</p></td></tr><tr><td><p>V - membro: Bianca Guaraldi Couto, hepatologista, CRM 52739677;</p></td></tr><tr><td><p>VI - membro: Joyce Roma Lucas de Silva, hepatologista, CRM 52752452;</p></td></tr><tr><td><p>VII - membro: Lívia Barroso Victor, hepatologista, CRM 52920452;</p></td></tr><tr><td><p>VIII - membro: Laura Cristina Machado Pinto, hepatologista, CRM 52755770;</p></td></tr><tr><td><p>IX - membro: Lucas Demétrio Domingues de Souza, cirurgião geral, CRM 52856215;</p></td></tr><tr><td><p>X - membro: Luciana Pereira Carius, hepatologista, CRM 52781266;</p></td></tr><tr><td><p>XI - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 52964735;</p></td></tr><tr><td><p>XII - membro: Marcia Halpern, infectologista, CRM 52538850;</p></td></tr><tr><td><p>XIII - membro: Renato Toledo Maciel, anestesiologista, CRM 52760803;</p></td></tr><tr><td><p>XIV - membro: Victor Hugo Ribeiro Vieira, cirurgião geral, CRM 52968200;</p></td></tr><tr><td><p>XV - membro: Thiago Pereira Belinha, cirurgião geral, CRM 52865079.</p></td></tr></table>
+I - Nº do SNT: 1 02 19 RJ 02
+
+II - responsável técnico: Lúcio Filgueiras Pacheco Moreira, cirurgião geral, CRM 52597798;
+
+III - membro: Elizabeth Balbi, hepatologista, CRM 52576939;
+
+IV - membro: Lucio José Auler de Faria, anestesiologista, CRM 52668877;
+
+V - membro: Bianca Guaraldi Couto, hepatologista, CRM 52739677;
+
+VI - membro: Joyce Roma Lucas de Silva, hepatologista, CRM 52752452;
+
+VII - membro: Lívia Barroso Victor, hepatologista, CRM 52920452;
+
+VIII - membro: Laura Cristina Machado Pinto, hepatologista, CRM 52755770;
+
+IX - membro: Lucas Demétrio Domingues de Souza, cirurgião geral, CRM 52856215;
+
+X - membro: Luciana Pereira Carius, hepatologista, CRM 52781266;
+
+XI - membro: Marcela Arruda Saboia Nogueira dos Santos, cirurgiã geral, CRM 52964735;
+
+XII - membro: Marcia Halpern, infectologista, CRM 52538850;
+
+XIII - membro: Renato Toledo Maciel, anestesiologista, CRM 52760803;
+
+XIV - membro: Victor Hugo Ribeiro Vieira, cirurgião geral, CRM 52968200;
+
+XV - membro: Thiago Pereira Belinha, cirurgião geral, CRM 52865079.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

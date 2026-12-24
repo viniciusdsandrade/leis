@@ -21,7 +21,9 @@ O SUPERINTENDENTE DE INFRAESTRUTURA AEROPORTUÁRIA SUBSTITUTO, no uso da atribui
 
 **Art. 1º** Alterar o Anexo da Portaria nº 908/SIA, de 13 de abril de 2016, publicada no Diário Oficial da União de 14 de abril de 2016, Seção 1, página 9, que define as aeronaves críticas e as respectivas frequências semanais de operação para aeródromos civis públicos brasileiros, para excluir o Aeroporto Brigadeiro Lysias Rodrigues (Código OACI: SBPJ), localizado em Palmas (TO), com as seguintes informações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Aeronave crítica</p></td>      <td rowspan="1" colspan="1"><p>Tipo de aproximação</p></td>      <td rowspan="1" colspan="1"><p>Frequência semanal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBPJ</p></td>      <td rowspan="1" colspan="1"><p>Brigadeiro Lysias Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>Palmas</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>4C</p></td>      <td rowspan="1" colspan="1"><p>NPA</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>     </tr>    </tbody>   </table>
+| Código | Nome | Município | UF | Aeronave crítica | Tipo de aproximação | Frequência semanal |
+| --- | --- | --- | --- | --- | --- | --- |
+| SBPJ | Brigadeiro Lysias Rodrigues | Palmas | TO | 4C | NPA | 38 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

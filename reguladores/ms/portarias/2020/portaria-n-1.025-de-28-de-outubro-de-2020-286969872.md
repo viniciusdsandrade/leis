@@ -39,11 +39,27 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 16 PR 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Holhos Prime - Hospital Oftalmológico Centro Avançado da Visão Ltda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 19.834.836/0001-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 7611986</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Tancredo Neves, nº 684, Bairro: Centro, Cascavel/PR, CEP 85.805-000</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 16 PR 06
+
+I - denominação: Holhos Prime - Hospital Oftalmológico Centro Avançado da Visão Ltda
+
+II - CNPJ: 19.834.836/0001-10
+
+III - CNES: 7611986
+
+IV - endereço: Avenida Tancredo Neves, nº 684, Bairro: Centro, Cascavel/PR, CEP 85.805-000
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 04 PR 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto de Oftalmologia de Curitiba Ltda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 72.443.153/0001-14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3046524</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Brigadeiro Franco, nº 2848, Bairro: Água Verde, Curitiba/PR, CEP 80.250-042</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 04 PR 11
+
+I - denominação: Instituto de Oftalmologia de Curitiba Ltda
+
+II - CNPJ: 72.443.153/0001-14
+
+III - CNES: 3046524
+
+IV - endereço: Rua Brigadeiro Franco, nº 2848, Bairro: Água Verde, Curitiba/PR, CEP 80.250-042
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -51,11 +67,33 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 16 PR 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Cassio Tokuji Tsujiguchi, oftalmologista, CRM 13632 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Clodomir Salgueiro Cordeiro de Carvalho, oftalmologista, CRM 25133 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Danilo Araujo Micheletto, oftalmologista, CRM 27017 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Daniel Traumann, oftalmologista, CRM 28521 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Lícia Deon Weirich, oftalmologista, CRM 35721 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Marcelo Moresco, oftalmologista, CRM 29311 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Marcos Solano Vale, anestesiologista, CRM 12627 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Saulo Marcel Diaz Henriquez, anestesiologista, CRM 37732 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 16 PR 06
+
+I - responsável técnico: Cassio Tokuji Tsujiguchi, oftalmologista, CRM 13632 - PR;
+
+II - membro: Clodomir Salgueiro Cordeiro de Carvalho, oftalmologista, CRM 25133 - PR;
+
+III - membro: Danilo Araujo Micheletto, oftalmologista, CRM 27017 - PR;
+
+IV - membro: Daniel Traumann, oftalmologista, CRM 28521 - PR;
+
+V - membro: Lícia Deon Weirich, oftalmologista, CRM 35721 - PR;
+
+VI - membro: Marcelo Moresco, oftalmologista, CRM 29311 - PR;
+
+VII - membro: Marcos Solano Vale, anestesiologista, CRM 12627 - PR;
+
+VIII - membro: Saulo Marcel Diaz Henriquez, anestesiologista, CRM 37732 - PR.
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 04 PR 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Luiz Geraldo Simões de Assis, oftalmologista, CRM 8808 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Edson Kazuo Ando, oftalmologista, CRM 17115 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Luiz Fernando Fajardo de Andrade Lima, oftalmologista, CRM 19469 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 04 PR 12
+
+I - responsável técnico: Luiz Geraldo Simões de Assis, oftalmologista, CRM 8808 - PR;
+
+II - membro: Edson Kazuo Ando, oftalmologista, CRM 17115 - PR;
+
+III - membro: Luiz Fernando Fajardo de Andrade Lima, oftalmologista, CRM 19469 - PR.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

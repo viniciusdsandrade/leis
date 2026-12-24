@@ -451,7 +451,29 @@ k) Sistema de Planejamento do Desporto Militar (SISATLETA).
 
 3.3 GRADE CURRICULAR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Módulos</p></td>      <td rowspan="1" colspan="1"><p>Disciplinas Curriculares</p></td>      <td rowspan="1" colspan="1"><p>CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Básico</p></td>      <td rowspan="1" colspan="1"><p>1. História e Condecorações do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2. Orçamento, Estrutura e Legislação Normativa do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>8 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3. Organismos Internacionais e Relações Institucionais do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>4 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Avaliação Somativa do Módulo Básico (AS1)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Soma</p></td>      <td rowspan="1" colspan="1"><p>16 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Específico</p></td>      <td rowspan="1" colspan="1"><p>4. Esporte de Participação e de Corpo de Tropa</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5. Esporte Educacional</p></td>      <td rowspan="1" colspan="1"><p>3 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6. Esporte de Rendimento</p></td>      <td rowspan="1" colspan="1"><p>3 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>7. Sistema SISATLETA</p></td>      <td rowspan="1" colspan="1"><p>0,5 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Atividade síncrona (apresentação do SISATLETA)</p></td>      <td rowspan="1" colspan="1"><p>2,5 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Avaliação Somativa do Módulo Básico (AS2)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Soma</p></td>      <td rowspan="1" colspan="1"><p>13 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complementação de Ensino</p></td>      <td rowspan="1" colspan="1"><p>Aula Inaugural</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>8. Trabalho de Conclusão de Curso (TCC)</p></td>      <td rowspan="1" colspan="1"><p>10 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Atividade síncrona (orientação, introdução e apresentação do TCC)</p></td>      <td rowspan="1" colspan="1"><p>4,5 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Avaliação Formativa do Curso</p></td>      <td rowspan="1" colspan="1"><p>1 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Encerramento</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Soma</p></td>      <td rowspan="1" colspan="1"><p>19,5 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Carga Horária Total</p></td>      <td rowspan="1" colspan="1"><p>48,5 h</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Módulos</td><td>Disciplinas Curriculares</td><td>CH</td></tr>
+<tr><td>Básico</td><td>1. História e Condecorações do Desporto Militar</td><td>2 h</td></tr>
+<tr><td></td><td>2. Orçamento, Estrutura e Legislação Normativa do Desporto Militar</td><td>8 h</td></tr>
+<tr><td></td><td>3. Organismos Internacionais e Relações Institucionais do Desporto Militar</td><td>4 h</td></tr>
+<tr><td></td><td>Avaliação Somativa do Módulo Básico (AS1)</td><td>2 h</td></tr>
+<tr><td></td><td>Soma</td><td>16 h</td></tr>
+<tr><td>Específico</td><td>4. Esporte de Participação e de Corpo de Tropa</td><td>2 h</td></tr>
+<tr><td></td><td>5. Esporte Educacional</td><td>3 h</td></tr>
+<tr><td></td><td>6. Esporte de Rendimento</td><td>3 h</td></tr>
+<tr><td></td><td>7. Sistema SISATLETA</td><td>0,5 h</td></tr>
+<tr><td></td><td>Atividade síncrona (apresentação do SISATLETA)</td><td>2,5 h</td></tr>
+<tr><td></td><td>Avaliação Somativa do Módulo Básico (AS2)</td><td>2 h</td></tr>
+<tr><td></td><td>Soma</td><td>13 h</td></tr>
+<tr><td>Complementação de Ensino</td><td>Aula Inaugural</td><td>2 h</td></tr>
+<tr><td></td><td>8. Trabalho de Conclusão de Curso (TCC)</td><td>10 h</td></tr>
+<tr><td></td><td>Atividade síncrona (orientação, introdução e apresentação do TCC)</td><td>4,5 h</td></tr>
+<tr><td></td><td>Avaliação Formativa do Curso</td><td>1 h</td></tr>
+<tr><td></td><td>Encerramento</td><td>2 h</td></tr>
+<tr><td></td><td>Soma</td><td>19,5 h</td></tr>
+<tr><td colspan="2">Carga Horária Total</td><td>48,5 h</td></tr>
+</table>
 
 3.4 PERFIL PROFISSIOGRÁFICO
 
@@ -479,23 +501,125 @@ c) Capacidade de interpretação lógico-sistemática.
 
 3.5 QUADRO DE DISTRIBUIÇÃO (QDT)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Semana</p></td>      <td rowspan="1" colspan="2"><p>Dias</p></td>      <td rowspan="1" colspan="2"><p>Disciplinas Curriculares</p></td>      <td rowspan="1" colspan="1"><p>CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª</p></td>      <td rowspan="1" colspan="2"><p>Segunda-feira</p></td>      <td rowspan="1" colspan="2"><p>Aula Inaugural</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Terça-feira</p></td>      <td rowspan="1" colspan="2"><p>História e Condecorações do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Quarta-feira</p></td>      <td rowspan="1" colspan="2"><p>Orçamento do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"><p>Webconferência 1 - Orientações Gerais e Introdução ao TCC</p></td>      <td rowspan="1" colspan="1"><p>1,5 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Quinta-feira</p></td>      <td rowspan="1" colspan="2"><p>Orçamento do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="2"><p>Estrutura do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Soma</p></td>      <td rowspan="1" colspan="1"><p>11,5 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="2"><p>Segunda-feira</p></td>      <td rowspan="1" colspan="2"><p>Legislação Normativa do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Terça-feira</p></td>      <td rowspan="1" colspan="2"><p>Organismos Internacionais do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Quarta-feira</p></td>      <td rowspan="1" colspan="2"><p>Relações Institucionais do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Quinta-feira</p></td>      <td rowspan="1" colspan="2"><p>Avaliação Somativa do Módulo Básico (AS1)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="2"><p>Esporte de Participação e de Corpo de Tropa</p></td>      <td rowspan="1" colspan="1"><p>2h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Soma</p></td>      <td rowspan="1" colspan="1"><p>10 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="2"><p>Segunda-feira</p></td>      <td rowspan="1" colspan="2"><p>Esporte Educacional</p></td>      <td rowspan="1" colspan="1"><p>2h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Terça-feira</p></td>      <td rowspan="1" colspan="2"><p>Esporte Educacional</p></td>      <td rowspan="1" colspan="1"><p>1 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"><p>Esporte de Rendimento</p></td>      <td rowspan="1" colspan="1"><p>1 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Quarta-feira</p></td>      <td rowspan="1" colspan="2"><p>Esporte de Rendimento</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"><p>Sistema SISATLETA</p></td>      <td rowspan="1" colspan="1"><p>0,5 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Quinta-feira</p></td>      <td rowspan="1" colspan="2"><p>Atividade síncrona (apresentação do SISATLETA)</p></td>      <td rowspan="1" colspan="1"><p>2,5 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"><p>Avaliação Somativa do Módulo Específico (AS2)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="2"><p>Webconferência 2 - Orientação ao TCC</p></td>      <td rowspan="1" colspan="1"><p>1,5 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Soma</p></td>      <td rowspan="1" colspan="1"><p>12,5 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª</p></td>      <td rowspan="1" colspan="2"><p>Segunda-feira</p></td>      <td rowspan="1" colspan="2"><p>Trabalho de Conclusão de Curso (TCC)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Terça-feira</p></td>      <td rowspan="1" colspan="2"><p>Trabalho de Conclusão de Curso (TCC)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Quarta-feira</p></td>      <td rowspan="1" colspan="2"><p>Trabalho de Conclusão de Curso (TCC)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Quinta-feira</p></td>      <td rowspan="1" colspan="2"><p>Trabalho de Conclusão de Curso (TCC)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="2"><p>Trabalho de Conclusão de Curso (TCC)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Soma</p></td>      <td rowspan="1" colspan="1"><p>10 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>45ª</p></td>      <td rowspan="1" colspan="2"><p>Segunda-feira</p></td>      <td rowspan="1" colspan="1"><p>Correção de TCC</p></td>      <td rowspan="1" colspan="1"><p>0 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"><p>Terça-feira</p></td>      <td rowspan="1" colspan="1"><p>Correção de TCC</p></td>      <td rowspan="1" colspan="1"><p>0 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"><p>Quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>Webconferência 3 - Apresentação do TCC</p></td>      <td rowspan="1" colspan="1"><p>1,5 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Avaliação Formativa do Curso</p></td>      <td rowspan="1" colspan="1"><p>1 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Encerramento</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Soma</p></td>      <td rowspan="1" colspan="1"><p>4,5 h</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Semana</td><td colspan="2">Dias</td><td colspan="2">Disciplinas Curriculares</td><td>CH</td></tr>
+<tr><td>1ª</td><td colspan="2">Segunda-feira</td><td colspan="2">Aula Inaugural</td><td>2 h</td></tr>
+<tr><td></td><td colspan="2">Terça-feira</td><td colspan="2">História e Condecorações do Desporto Militar</td><td>2 h</td></tr>
+<tr><td></td><td colspan="2">Quarta-feira</td><td colspan="2">Orçamento do Desporto Militar</td><td>2 h</td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2">Webconferência 1 - Orientações Gerais e Introdução ao TCC</td><td>1,5 h</td></tr>
+<tr><td></td><td colspan="2">Quinta-feira</td><td colspan="2">Orçamento do Desporto Militar</td><td>2 h</td></tr>
+<tr><td></td><td colspan="2">Sexta-feira</td><td colspan="2">Estrutura do Desporto Militar</td><td>2 h</td></tr>
+<tr><td colspan="5">Soma</td><td>11,5 h</td></tr>
+<tr><td>2ª</td><td colspan="2">Segunda-feira</td><td colspan="2">Legislação Normativa do Desporto Militar</td><td>2 h</td></tr>
+<tr><td></td><td colspan="2">Terça-feira</td><td colspan="2">Organismos Internacionais do Desporto Militar</td><td>2 h</td></tr>
+<tr><td></td><td colspan="2">Quarta-feira</td><td colspan="2">Relações Institucionais do Desporto Militar</td><td>2 h</td></tr>
+<tr><td></td><td colspan="2">Quinta-feira</td><td colspan="2">Avaliação Somativa do Módulo Básico (AS1)</td><td>2 h</td></tr>
+<tr><td></td><td colspan="2">Sexta-feira</td><td colspan="2">Esporte de Participação e de Corpo de Tropa</td><td>2h</td></tr>
+<tr><td colspan="5">Soma</td><td>10 h</td></tr>
+<tr><td>3ª</td><td colspan="2">Segunda-feira</td><td colspan="2">Esporte Educacional</td><td>2h</td></tr>
+<tr><td></td><td colspan="2">Terça-feira</td><td colspan="2">Esporte Educacional</td><td>1 h</td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2">Esporte de Rendimento</td><td>1 h</td></tr>
+<tr><td></td><td colspan="2">Quarta-feira</td><td colspan="2">Esporte de Rendimento</td><td>2 h</td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2">Sistema SISATLETA</td><td>0,5 h</td></tr>
+<tr><td></td><td colspan="2">Quinta-feira</td><td colspan="2">Atividade síncrona (apresentação do SISATLETA)</td><td>2,5 h</td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2">Avaliação Somativa do Módulo Específico (AS2)</td><td>2 h</td></tr>
+<tr><td></td><td colspan="2">Sexta-feira</td><td colspan="2">Webconferência 2 - Orientação ao TCC</td><td>1,5 h</td></tr>
+<tr><td colspan="5">Soma</td><td>12,5 h</td></tr>
+<tr><td>4ª</td><td colspan="2">Segunda-feira</td><td colspan="2">Trabalho de Conclusão de Curso (TCC)</td><td>2 h</td></tr>
+<tr><td></td><td colspan="2">Terça-feira</td><td colspan="2">Trabalho de Conclusão de Curso (TCC)</td><td>2 h</td></tr>
+<tr><td></td><td colspan="2">Quarta-feira</td><td colspan="2">Trabalho de Conclusão de Curso (TCC)</td><td>2 h</td></tr>
+<tr><td></td><td colspan="2">Quinta-feira</td><td colspan="2">Trabalho de Conclusão de Curso (TCC)</td><td>2 h</td></tr>
+<tr><td></td><td colspan="2">Sexta-feira</td><td colspan="2">Trabalho de Conclusão de Curso (TCC)</td><td>2 h</td></tr>
+<tr><td colspan="5">Soma</td><td>10 h</td></tr>
+<tr><td colspan="2">45ª</td><td colspan="2">Segunda-feira</td><td>Correção de TCC</td><td>0 h</td></tr>
+<tr><td colspan="2"></td><td colspan="2">Terça-feira</td><td>Correção de TCC</td><td>0 h</td></tr>
+<tr><td colspan="2"></td><td colspan="2">Quarta-feira</td><td>Webconferência 3 - Apresentação do TCC</td><td>1,5 h</td></tr>
+<tr><td colspan="2"></td><td colspan="2"></td><td>Avaliação Formativa do Curso</td><td>1 h</td></tr>
+<tr><td colspan="2"></td><td colspan="2"></td><td>Encerramento</td><td>2 h</td></tr>
+<tr><td colspan="5">Soma</td><td>4,5 h</td></tr>
+</table>
 
 CORPO DOCENTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>Coordenação Pedagógica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>A SER DEFINIDO PELA CDMB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Professores</p><p>Conteudistas/Tutores</p></td>      <td rowspan="1" colspan="3"><p>Corpo Docente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>História e Condecorações do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>Orçamento, Estrutura e Legislação</p></td>      <td rowspan="1" colspan="1"><p>Organismos Internacionais e Relações</p></td>      <td rowspan="1" colspan="1"><p>Esporte de Participação e de Corpo de Tropa</p></td>      <td rowspan="1" colspan="1"><p>Esporte Educacional</p></td>      <td rowspan="1" colspan="1"><p>Esporte de Rendimento</p></td>      <td rowspan="1" colspan="1"><p>Sistema SISATLETA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Normativa do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>Institucionais do desporto Militar</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>A SER DEFINIDO PELA CDMB</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">Coordenação Pedagógica</td></tr>
+<tr><td colspan="7">A SER DEFINIDO PELA CDMB</td></tr>
+<tr><td colspan="4">Professores<br>Conteudistas/Tutores</td><td colspan="3">Corpo Docente</td></tr>
+<tr><td>História e Condecorações do Desporto Militar</td><td>Orçamento, Estrutura e Legislação</td><td>Organismos Internacionais e Relações</td><td>Esporte de Participação e de Corpo de Tropa</td><td>Esporte Educacional</td><td>Esporte de Rendimento</td><td>Sistema SISATLETA</td></tr>
+<tr><td></td><td>Normativa do Desporto Militar</td><td>Institucionais do desporto Militar</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="7">A SER DEFINIDO PELA CDMB</td></tr>
+</table>
 
 3.6 - QUADRO DE TRABALHO SEMANAL (QTS)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>QTS - FAEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Semana 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dia</p></td>      <td rowspan="1" colspan="1"><p>Disciplinas Curriculares</p></td>      <td rowspan="1" colspan="1"><p>CH</p></td>      <td rowspan="1" colspan="1"><p>Público-Alvo</p></td>      <td rowspan="1" colspan="1"><p>Tutor</p></td>      <td rowspan="1" colspan="1"><p>Horário (tutoria)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segunda-feira</p></td>      <td rowspan="1" colspan="1"><p>Aula Inaugural</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"><p>Todos os Alunos</p></td>      <td rowspan="1" colspan="1"><p>A ser definido pela CDMB</p></td>      <td rowspan="1" colspan="1"><p>A ser definido pelo Aluno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Terça-feira</p></td>      <td rowspan="1" colspan="1"><p>História e Condecorações do Desporto Militar:</p><p>UD I - Origem e Evolução Histórica do Desporto Militar no Brasil</p><p>UD II - Condecorações do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>Orçamento, Estrutura e Legislação Normativa do Desporto Militar:</p><p>UD I - Orçamento do Desporto Militar.</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Webconferência 1</p><p>- Orientações Gerais e Introdução ao TCC</p></td>      <td rowspan="1" colspan="1"><p>1,5 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>09:30h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>Orçamento, Estrutura e Legislação Normativa do Desporto Militar:</p><p>UD I - Orçamento do Desporto Militar.</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>A ser definido pelo Aluno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>Orçamento, Estrutura e Legislação Normativa do Desporto Militar:</p><p>UD II - Estrutura da CDMB.</p><p>UD III - Estrutura das CDs</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">QTS - FAEM</td></tr>
+<tr><td colspan="6">Semana 1</td></tr>
+<tr><td>Dia</td><td>Disciplinas Curriculares</td><td>CH</td><td>Público-Alvo</td><td>Tutor</td><td>Horário (tutoria)</td></tr>
+<tr><td>Segunda-feira</td><td>Aula Inaugural</td><td>2 h</td><td>Todos os Alunos</td><td>A ser definido pela CDMB</td><td>A ser definido pelo Aluno</td></tr>
+<tr><td>Terça-feira</td><td>História e Condecorações do Desporto Militar:<br>UD I - Origem e Evolução Histórica do Desporto Militar no Brasil<br>UD II - Condecorações do Desporto Militar</td><td>2 h</td><td></td><td></td><td></td></tr>
+<tr><td>Quarta-feira</td><td>Orçamento, Estrutura e Legislação Normativa do Desporto Militar:<br>UD I - Orçamento do Desporto Militar.</td><td>2 h</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>Webconferência 1<br>- Orientações Gerais e Introdução ao TCC</td><td>1,5 h</td><td></td><td></td><td>09:30h</td></tr>
+<tr><td>Quinta-feira</td><td>Orçamento, Estrutura e Legislação Normativa do Desporto Militar:<br>UD I - Orçamento do Desporto Militar.</td><td>2 h</td><td></td><td></td><td>A ser definido pelo Aluno</td></tr>
+<tr><td>Sexta-feira</td><td>Orçamento, Estrutura e Legislação Normativa do Desporto Militar:<br>UD II - Estrutura da CDMB.<br>UD III - Estrutura das CDs</td><td>2 h</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>QTS - FAEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Semana 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dia</p></td>      <td rowspan="1" colspan="1"><p>Disciplinas Curriculares</p></td>      <td rowspan="1" colspan="1"><p>CH</p></td>      <td rowspan="1" colspan="1"><p>Público-Alvo</p></td>      <td rowspan="1" colspan="1"><p>Tutores</p></td>      <td rowspan="1" colspan="1"><p>Horário (tutoria)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segunda-feira</p></td>      <td rowspan="1" colspan="1"><p>Orçamento, Estrutura e Legislação Normativa do Desporto Militar:</p><p>UD IV - Legislação Normativa do Desporto Militar.</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"><p>Todos os Alunos</p></td>      <td rowspan="1" colspan="1"><p>A ser definido pela CDMB</p></td>      <td rowspan="1" colspan="1"><p>A ser definido pelo Aluno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Terça-feira</p></td>      <td rowspan="1" colspan="1"><p>Organismos Internacionais e Relações Institucionais do desporto Militar:</p><p>UD I - Organismos Internacionais do Desporto Militar - CISM</p></td>      <td rowspan="1" colspan="1"><p>1 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Organismos Internacionais e Relações Institucionais do desporto Militar:</p><p>UD I - Organismos Internacionais do Desporto Militar - UDMSA</p></td>      <td rowspan="1" colspan="1"><p>1h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>Organismos Internacionais e Relações Institucionais do desporto Militar:</p><p>UD III - Relações Institucionais do Desporto Militar.</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>Avaliação Somativa do Módulo Básico (AS1)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexta -feira</p></td>      <td rowspan="1" colspan="1"><p>Esporte de Participação e de Corpo de Tropa:</p><p>UD I - Esporte de Participação</p><p>UD II - Esporte de Corpo de Tropa</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">QTS - FAEM</td></tr>
+<tr><td colspan="6">Semana 2</td></tr>
+<tr><td>Dia</td><td>Disciplinas Curriculares</td><td>CH</td><td>Público-Alvo</td><td>Tutores</td><td>Horário (tutoria)</td></tr>
+<tr><td>Segunda-feira</td><td>Orçamento, Estrutura e Legislação Normativa do Desporto Militar:<br>UD IV - Legislação Normativa do Desporto Militar.</td><td>2 h</td><td>Todos os Alunos</td><td>A ser definido pela CDMB</td><td>A ser definido pelo Aluno</td></tr>
+<tr><td>Terça-feira</td><td>Organismos Internacionais e Relações Institucionais do desporto Militar:<br>UD I - Organismos Internacionais do Desporto Militar - CISM</td><td>1 h</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>Organismos Internacionais e Relações Institucionais do desporto Militar:<br>UD I - Organismos Internacionais do Desporto Militar - UDMSA</td><td>1h</td><td></td><td></td><td></td></tr>
+<tr><td>Quarta-feira</td><td>Organismos Internacionais e Relações Institucionais do desporto Militar:<br>UD III - Relações Institucionais do Desporto Militar.</td><td>2 h</td><td></td><td></td><td></td></tr>
+<tr><td>Quinta-feira</td><td>Avaliação Somativa do Módulo Básico (AS1)</td><td>2 h</td><td></td><td></td><td></td></tr>
+<tr><td>Sexta -feira</td><td>Esporte de Participação e de Corpo de Tropa:<br>UD I - Esporte de Participação<br>UD II - Esporte de Corpo de Tropa</td><td>2 h</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>QTS - FAEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Semana 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dia</p></td>      <td rowspan="1" colspan="1"><p>Disciplinas Curriculares</p></td>      <td rowspan="1" colspan="1"><p>CH</p></td>      <td rowspan="1" colspan="1"><p>Público-Alvo</p></td>      <td rowspan="1" colspan="1"><p>Tutores</p></td>      <td rowspan="1" colspan="1"><p>Horário (tutoria)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segunda-feira</p></td>      <td rowspan="1" colspan="1"><p>Esporte Educacional:</p><p>UD I - O Esporte Educacional nas Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>1 h</p></td>      <td rowspan="1" colspan="1"><p>Todos os Alunos</p></td>      <td rowspan="1" colspan="1"><p>A ser definido pela CDMB</p></td>      <td rowspan="1" colspan="1"><p>A ser definido pelo Aluno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Esporte Educacional:</p><p>UD II - NAVAMAER, NAE e MAREXAER</p></td>      <td rowspan="1" colspan="1"><p>1 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Terça -feira</p></td>      <td rowspan="1" colspan="1"><p>Esporte Educacional:</p><p>UD II - NAVAMAER, NAE e MAREXAER</p></td>      <td rowspan="1" colspan="1"><p>1 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Esporte de Rendimento:</p><p>UD I - O Programa de Atletas de Alto Rendimento (PAAR)</p></td>      <td rowspan="1" colspan="1"><p>1 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>Esporte de Rendimento:</p><p>UD II - A Contribuição do PAAR para o Desporto Nacional</p></td>      <td rowspan="1" colspan="1"><p>1 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Esporte de Rendimento:</p><p>UD III - A Participação do Militar de Carreira no Esporte Militar.</p></td>      <td rowspan="1" colspan="1"><p>1 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Sistema SISATLETA</p></td>      <td rowspan="1" colspan="1"><p>0,5 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>Atividade síncrona (apresentação do SISATLETA)</p></td>      <td rowspan="1" colspan="1"><p>2,5 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>09:30h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Avaliação Somativa do Módulo Específico (AS2)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>A partir das 12:00h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>Webconferência 2:</p><p>- Orientação ao TCC</p></td>      <td rowspan="1" colspan="1"><p>1,5 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>09:30h</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">QTS - FAEM</td></tr>
+<tr><td colspan="6">Semana 3</td></tr>
+<tr><td>Dia</td><td>Disciplinas Curriculares</td><td>CH</td><td>Público-Alvo</td><td>Tutores</td><td>Horário (tutoria)</td></tr>
+<tr><td>Segunda-feira</td><td>Esporte Educacional:<br>UD I - O Esporte Educacional nas Forças Armadas</td><td>1 h</td><td>Todos os Alunos</td><td>A ser definido pela CDMB</td><td>A ser definido pelo Aluno</td></tr>
+<tr><td></td><td>Esporte Educacional:<br>UD II - NAVAMAER, NAE e MAREXAER</td><td>1 h</td><td></td><td></td><td></td></tr>
+<tr><td>Terça -feira</td><td>Esporte Educacional:<br>UD II - NAVAMAER, NAE e MAREXAER</td><td>1 h</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>Esporte de Rendimento:<br>UD I - O Programa de Atletas de Alto Rendimento (PAAR)</td><td>1 h</td><td></td><td></td><td></td></tr>
+<tr><td>Quarta-feira</td><td>Esporte de Rendimento:<br>UD II - A Contribuição do PAAR para o Desporto Nacional</td><td>1 h</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>Esporte de Rendimento:<br>UD III - A Participação do Militar de Carreira no Esporte Militar.</td><td>1 h</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>Sistema SISATLETA</td><td>0,5 h</td><td></td><td></td><td></td></tr>
+<tr><td>Quinta-feira</td><td>Atividade síncrona (apresentação do SISATLETA)</td><td>2,5 h</td><td></td><td></td><td>09:30h</td></tr>
+<tr><td></td><td>Avaliação Somativa do Módulo Específico (AS2)</td><td>2 h</td><td></td><td></td><td>A partir das 12:00h</td></tr>
+<tr><td>Sexta-feira</td><td>Webconferência 2:<br>- Orientação ao TCC</td><td>1,5 h</td><td></td><td></td><td>09:30h</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>QTS - FAEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Semana 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dia</p></td>      <td rowspan="1" colspan="1"><p>Disciplinas Curriculares</p></td>      <td rowspan="1" colspan="1"><p>CH</p></td>      <td rowspan="1" colspan="1"><p>Público-Alvo</p></td>      <td rowspan="1" colspan="1"><p>Tutores</p></td>      <td rowspan="1" colspan="1"><p>Horário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segunda-feira</p></td>      <td rowspan="1" colspan="1"><p>Trabalho de Conclusão de Curso (TCC)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"><p>Todos os Alunos</p></td>      <td rowspan="1" colspan="1"><p>A ser definido pela CDMB</p></td>      <td rowspan="1" colspan="1"><p>A ser definido pelo Aluno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Terça-feira</p></td>      <td rowspan="1" colspan="1"><p>Trabalho de Conclusão de Curso (TCC)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>Trabalho de Conclusão de Curso (TCC)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quinta-feira</p></td>      <td rowspan="1" colspan="1"><p>Trabalho de Conclusão de Curso (TCC)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>Trabalho de Conclusão de Curso (TCC)</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">QTS - FAEM</td></tr>
+<tr><td colspan="6">Semana 4</td></tr>
+<tr><td>Dia</td><td>Disciplinas Curriculares</td><td>CH</td><td>Público-Alvo</td><td>Tutores</td><td>Horário</td></tr>
+<tr><td>Segunda-feira</td><td>Trabalho de Conclusão de Curso (TCC)</td><td>2 h</td><td>Todos os Alunos</td><td>A ser definido pela CDMB</td><td>A ser definido pelo Aluno</td></tr>
+<tr><td>Terça-feira</td><td>Trabalho de Conclusão de Curso (TCC)</td><td>2 h</td><td></td><td></td><td></td></tr>
+<tr><td>Quarta-feira</td><td>Trabalho de Conclusão de Curso (TCC)</td><td>2 h</td><td></td><td></td><td></td></tr>
+<tr><td>Quinta-feira</td><td>Trabalho de Conclusão de Curso (TCC)</td><td>2 h</td><td></td><td></td><td></td></tr>
+<tr><td>Sexta-feira</td><td>Trabalho de Conclusão de Curso (TCC)</td><td>2 h</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>QTS - FAEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Semana 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dia</p></td>      <td rowspan="1" colspan="1"><p>Disciplinas Curriculares</p></td>      <td rowspan="1" colspan="1"><p>CH</p></td>      <td rowspan="1" colspan="1"><p>Público-Alvo</p></td>      <td rowspan="1" colspan="1"><p>Tutores</p></td>      <td rowspan="1" colspan="1"><p>Horário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segunda-feira</p></td>      <td rowspan="1" colspan="1"><p>Correção do Trabalho de Conclusão de Curso (TCC) - a cargo da CDMB</p></td>      <td rowspan="1" colspan="1"><p>0 h</p></td>      <td rowspan="1" colspan="1"><p>Todos os Grupos de Alunos</p></td>      <td rowspan="1" colspan="1"><p>A ser definido pela CDMB</p></td>      <td rowspan="1" colspan="1"><p>A ser definido pelo Tutor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Terça-feira</p></td>      <td rowspan="1" colspan="1"><p>Correção do Trabalho de Conclusão de Curso (TCC) - a cargo da CDMB</p></td>      <td rowspan="1" colspan="1"><p>0 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>Webconferência 3 - Apresentação do TCC</p></td>      <td rowspan="1" colspan="1"><p>1,5 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>09:00h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Avaliação Formativa do Curso</p></td>      <td rowspan="1" colspan="1"><p>1 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>15:30h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Encerramento</p></td>      <td rowspan="1" colspan="1"><p>2 h</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>A ser definido pelo Aluno</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">QTS - FAEM</td></tr>
+<tr><td colspan="6">Semana 5</td></tr>
+<tr><td>Dia</td><td>Disciplinas Curriculares</td><td>CH</td><td>Público-Alvo</td><td>Tutores</td><td>Horário</td></tr>
+<tr><td>Segunda-feira</td><td>Correção do Trabalho de Conclusão de Curso (TCC) - a cargo da CDMB</td><td>0 h</td><td>Todos os Grupos de Alunos</td><td>A ser definido pela CDMB</td><td>A ser definido pelo Tutor</td></tr>
+<tr><td>Terça-feira</td><td>Correção do Trabalho de Conclusão de Curso (TCC) - a cargo da CDMB</td><td>0 h</td><td></td><td></td><td></td></tr>
+<tr><td>Quarta-feira</td><td>Webconferência 3 - Apresentação do TCC</td><td>1,5 h</td><td></td><td></td><td>09:00h</td></tr>
+<tr><td></td><td>Avaliação Formativa do Curso</td><td>1 h</td><td></td><td></td><td>15:30h</td></tr>
+<tr><td></td><td>Encerramento</td><td>2 h</td><td></td><td></td><td>A ser definido pelo Aluno</td></tr>
+</table>
 
 3.7 MEDIDAS DE AVALIAÇÃO DA APRENDIZAGEM
 
@@ -561,135 +685,443 @@ PLANO DE DISCIPLINAS - FAEM
 
 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR (FAEM)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2021</p><p>DISCIPLINA 1: Histórico e Condecorações do Desporto Militar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>PLANO DE DISCIPLINAS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR (FAEM)</td><td></td><td>2021<br>DISCIPLINA 1: Histórico e Condecorações do Desporto Militar</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">PLANO DE DISCIPLINAS</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2021</p></td>     </tr>    </tbody>   </table>
+| CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR | 2021 |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>HISTÓRICO E CONDECORAÇÕES DO DESPORTO MILITAR - MÓDULO BÁSICO</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA: 2 HORAS</p></td>     </tr>    </tbody>   </table>
+| HISTÓRICO E CONDECORAÇÕES DO DESPORTO MILITAR - MÓDULO BÁSICO | CARGA HORÁRIA: 2 HORAS |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. OBJETIVO GERAL DA DISCIPINA</p><p>Descrever a principais etapas da evolução do desporto militar no Brasil, identificando suas principais condecorações e premiações surgidas ao longo dessa trajetória.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. OBJETIVOS PARTICULARES DA DISCIPLINA</p><p>Conhecer a gênese do desporto militar.</p><p>Identificar as fases do processo de evolução do desporto militar no Brasil.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Citar os principais agentes na transformação do desporto militar no Brasil.</p><p>Identificar as principais condecorações ofertados pelo desporto militar, a nível nacional e internacional.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificar os critérios para concessão e formas de escolha de agraciados para as principais condecorações do desporto militar, a nível nacional e internacional.</p></td>     </tr>    </tbody>   </table>
+OBJETIVOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p> CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR </p></td>     </tr>    </tbody>   </table>
+1. OBJETIVO GERAL DA DISCIPINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADES DIDÁTICAS</p></td>     </tr>    </tbody>   </table>
+Descrever a principais etapas da evolução do desporto militar no Brasil, identificando suas principais condecorações e premiações surgidas ao longo dessa trajetória.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UD</p></td>      <td rowspan="1" colspan="1"><p>HISTÓRICO E CONDECORAÇÕES DO DESPORTO MILITAR - MÓDULO BÁSICO</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Origem e Evolução Histórica do Desporto Militar no Brasil</p></td>      <td rowspan="1" colspan="1"><p>1h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Condecorações do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>1h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2h</p></td>     </tr>    </tbody>   </table>
+2. OBJETIVOS PARTICULARES DA DISCIPLINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>UNIDADE DIDÁTICA I - ORIGEM E EVOLUÇÃO HISTÓRICA DO DESPORTO MILITAR NO BRASIL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÓDULO</p></td>      <td rowspan="1" colspan="1"><p>ASSUNTOS</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>MEIOS AUXILIARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Básico</p></td>      <td rowspan="1" colspan="1"><p>1. História do Desporto Militar no Brasil;</p><p>2. História da Comissão Desportiva do Brasil (CDMB)</p></td>      <td rowspan="1" colspan="1"><p>Não presencial</p><p>(videoaulas e encontros tutoriais)</p></td>      <td rowspan="1" colspan="1"><p>Dispositivos eletrônicos de recebimento e processamento de informações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3. História das Comissões Desportivas das FFAA (CDs); e</p><p>4. Principais ícones do Desporto Militar.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Conhecer a gênese do desporto militar.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>UNIDADE DIDÁTICA II - CONDECORAÇÕES DO DESPORTO MILITAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÓDULO</p></td>      <td rowspan="1" colspan="1"><p>ASSUNTO</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>MEIOS AUXILIARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Básico</p></td>      <td rowspan="1" colspan="1"><p>1. Medalha do Mérito Desportivo - Principais Particularidades e Critérios de Concessão;</p><p>2. Medalha do Conselho Internacional de Desporto Militar (CISM) - Principais Particularidades e Critérios de Concessão; e</p><p>3. Medalha da União Desportiva Militar Sul-</p></td>      <td rowspan="1" colspan="1"><p>Não presencial</p></td>      <td rowspan="1" colspan="1"><p>Dispositivos eletrônicos de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>recebimento e processamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(videoaulas e encontros tutoriais)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>de informações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Americana (UDMSA) - Principais Particularidades e Critérios de Concessão.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Identificar as fases do processo de evolução do desporto militar no Brasil.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Fontes de Consulta</p></td>      <td rowspan="1" colspan="1"><p>Nota de Aula nº 1 - Origem e Evolução Histórica do Desporto Militar no Brasil.</p><p>Apresentação em powerpoint nº 1: História do Desporto Militar- História da Comissão Desportiva do Brasil (CDMB) - História das Comissões Desportivas das FFAA (CDs).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nota de Aula nº 2 - Condecorações do Desporto Militar.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Apresentação em powerpoint nº 2: Medalha do Mérito Desportivo - Principais Particularidades e Critérios de Concessão; Medalha do Conselho Internacional de Desporto Militar (CISM) - Principais Particularidades e Critérios de Concessão e Medalha da União Desportiva Militar Sul- Americana (UDMSA) - Principais Particularidades e Critérios de Concessão.</p></td>     </tr>    </tbody>   </table>
+Citar os principais agentes na transformação do desporto militar no Brasil.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR (FAEM)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2021</p><p>DISCIPLINA 2: Orçamento, Estrutura e Legislação Normativa do Desporto Militar</p></td>     </tr>    </tbody>   </table>
+Identificar as principais condecorações ofertados pelo desporto militar, a nível nacional e internacional.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PLANO</p><p>DE DISCIPLINAS</p></td>     </tr>    </tbody>   </table>
+Identificar os critérios para concessão e formas de escolha de agraciados para as principais condecorações do desporto militar, a nível nacional e internacional.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2021</p></td>     </tr>    </tbody>   </table>
+CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ORÇAMENTO, ESTRUTURA E LEGISLAÇÃO NORMATIVA DO DESPORTO MILITAR</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA: 8 HORAS</p></td>     </tr>    </tbody>   </table>
+UNIDADES DIDÁTICAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>OBJETIVOS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>1. OBJETIVO GERAL DA DISCIPINA</strong></p><p>- Conhecer a origem dos recursos, a estrutura dos principais órgãos e a legislação atinente ao desporto militar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. OBJETIVOS PARTICULARES DA DISCIPLINA</p><p>- Apresentar as origens dos recursos orçamentários e financeiros que subsidiam as atividades do desporto Militar.</p><p>- Identificar os principais órgãos que compõem a estrutura organizacional do desporto militar.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Citar as principais atividades desenvolvidas pelos órgãos que compõem a estrutura organizacional do desporto militar.</p><p>- Apresentar arcabouço jurídico regulamentador das atividades do desporto militar.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Identificar as atribuições da Comissão Desportiva Militar do Brasil (CDMB) e das Comissões Desportivas das Forças Armadas (CDs).</p><p>- Conhecer a Portaria Normativa 107/GM/MD, de 2 de dezembro de 2019.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UD</td><td>HISTÓRICO E CONDECORAÇÕES DO DESPORTO MILITAR - MÓDULO BÁSICO</td><td>CARGA HORÁRIA</td></tr>
+<tr><td>I</td><td>Origem e Evolução Histórica do Desporto Militar no Brasil</td><td>1h</td></tr>
+<tr><td>II</td><td>Condecorações do Desporto Militar</td><td>1h</td></tr>
+<tr><td colspan="2">TOTAL</td><td>2h</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">UNIDADE DIDÁTICA I - ORIGEM E EVOLUÇÃO HISTÓRICA DO DESPORTO MILITAR NO BRASIL</td></tr>
+<tr><td>MÓDULO</td><td>ASSUNTOS</td><td>TIPO DE ATIVIDADE</td><td>MEIOS AUXILIARES</td></tr>
+<tr><td>Básico</td><td>1. História do Desporto Militar no Brasil;<br>2. História da Comissão Desportiva do Brasil (CDMB)</td><td>Não presencial<br>(videoaulas e encontros tutoriais)</td><td>Dispositivos eletrônicos de recebimento e processamento de informações</td></tr>
+<tr><td></td><td>3. História das Comissões Desportivas das FFAA (CDs); e<br>4. Principais ícones do Desporto Militar.</td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADES DIDÁTICAS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">UNIDADE DIDÁTICA II - CONDECORAÇÕES DO DESPORTO MILITAR</td></tr>
+<tr><td>MÓDULO</td><td>ASSUNTO</td><td>TIPO DE ATIVIDADE</td><td>MEIOS AUXILIARES</td></tr>
+<tr><td>Básico</td><td>1. Medalha do Mérito Desportivo - Principais Particularidades e Critérios de Concessão;<br>2. Medalha do Conselho Internacional de Desporto Militar (CISM) - Principais Particularidades e Critérios de Concessão; e<br>3. Medalha da União Desportiva Militar Sul-</td><td>Não presencial</td><td>Dispositivos eletrônicos de</td></tr>
+<tr><td></td><td></td><td></td><td>recebimento e processamento</td></tr>
+<tr><td></td><td></td><td>(videoaulas e encontros tutoriais)</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>de informações</td></tr>
+<tr><td></td><td>Americana (UDMSA) - Principais Particularidades e Critérios de Concessão.</td><td></td><td></td></tr>
+</table>
+
+| Fontes de Consulta | Nota de Aula nº 1 - Origem e Evolução Histórica do Desporto Militar no Brasil.<br>Apresentação em powerpoint nº 1: História do Desporto Militar- História da Comissão Desportiva do Brasil (CDMB) - História das Comissões Desportivas das FFAA (CDs). |
+| --- | --- |
+|  | Nota de Aula nº 2 - Condecorações do Desporto Militar. |
+|  | Apresentação em powerpoint nº 2: Medalha do Mérito Desportivo - Principais Particularidades e Critérios de Concessão; Medalha do Conselho Internacional de Desporto Militar (CISM) - Principais Particularidades e Critérios de Concessão e Medalha da União Desportiva Militar Sul- Americana (UDMSA) - Principais Particularidades e Critérios de Concessão. |
+
+| CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR (FAEM) | 2021<br>DISCIPLINA 2: Orçamento, Estrutura e Legislação Normativa do Desporto Militar |
+| --- | --- |
+
+PLANO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UD</p></td>      <td rowspan="1" colspan="1"><p>ORÇAMENTO, ESTRUTURA E LEGISLAÇÃO NORMATIVA DO DESPORTO MILITAR - MÓDULO BÁSICO</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Orçamento do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>4h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Estrutura da CDMB</p></td>      <td rowspan="1" colspan="1"><p>1h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Estrutura das CDs</p></td>      <td rowspan="1" colspan="1"><p>1h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>Legislação Normativa do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>2h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>8h</p></td>     </tr>    </tbody>   </table>
+DE DISCIPLINAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>UNIDADE DIDÁTICA I - Orçamento do Desporto Militar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÓDULO</p></td>      <td rowspan="1" colspan="1"><p>ASSUNTOS</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>MEIOS AUXILIARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Básico</p></td>      <td rowspan="1" colspan="1"><p>1. Orçamento originário do Ministério da Defesa, Ministério da Cidadania e de emendas parlamentares;</p><p>2. Planos orçamentários da Ação 21BJ; e</p></td>      <td rowspan="1" colspan="1"><p>Não presencial</p></td>      <td rowspan="1" colspan="1"><p>Dispositivos eletrônicos de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>recebimento e processamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3. Portaria Normativa n° 5, de 20 de janeiro de 2020.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(videoaulas e encontros tutoriais)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>de informações</p></td>     </tr>    </tbody>   </table>
+| CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR | 2021 |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>UNIDADE DIDÁTICA II - Estrutura da CDMB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÓDULO</p></td>      <td rowspan="1" colspan="1"><p>ASSUNTO</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>MEIOS AUXILIARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Básico</p></td>      <td rowspan="1" colspan="1"><p>1. CDMB: missão, visão e valores - estrutura organizacional e ligações técnico-funcionais;</p><p>2. CDMB: principais atribuições e atividades desenvolvidas; e</p></td>      <td rowspan="1" colspan="1"><p>Não presencial</p><p>(videoaulas e</p></td>      <td rowspan="1" colspan="1"><p>Dispositivos eletrônicos de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>recebime nto e processamento de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>encontros tutoriais)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3. Decreto n° 9.570, de 20 e novembro de 2018 -Art 47. e Portaria Normativa n° 12, de 14 de fevereiro de 2019 Art 23.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>informaç ões</p></td>     </tr>    </tbody>   </table>
+| ORÇAMENTO, ESTRUTURA E LEGISLAÇÃO NORMATIVA DO DESPORTO MILITAR | CARGA HORÁRIA: 8 HORAS |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>UNIDADE DIDÁTICA III - Estrutura das CDs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÓDULO</p></td>      <td rowspan="1" colspan="1"><p>ASSUNTO</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>MEIOS AUXILIARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Básico</p></td>      <td rowspan="1" colspan="1"><p>1. CDs: missão, visão e valores - estrutura organizacional e ligações técnico-funcionais; e</p><p>2. CDS: principais atribuições e atividades desenvolvidas.</p></td>      <td rowspan="1" colspan="1"><p>Não presencial</p></td>      <td rowspan="1" colspan="1"><p>Dispositivos eletrônicos de recebime</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>nto e processamento de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(videoaulas e encontros tutoriais)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>informaç ões</p></td>     </tr>    </tbody>   </table>
+**OBJETIVOS**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>UNIDADE DIDÁTICA IV - Legislação Normativa do Desporto Militar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÓDULO</p></td>      <td rowspan="1" colspan="1"><p>ASSUNTO</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>MEIOS AUXILIARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Básico</p></td>      <td rowspan="1" colspan="1"><p>1. Legislação Normativa do Desporto Militar - Portaria Normativa 107/GM/MD, de 2 de dezembro de 2019.</p></td>      <td rowspan="1" colspan="1"><p>Não presencial</p></td>      <td rowspan="1" colspan="1"><p>Dispositivos eletrônicos de recebim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ento e processamento de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(videoaulas e encontros tutoriais)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>informações</p></td>     </tr>    </tbody>   </table>
+**1. OBJETIVO GERAL DA DISCIPINA**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Fontes de Consulta</p></td>      <td rowspan="1" colspan="1"><p>Nota de Aula nº 3 - Orçamento do Desporto Militar.</p><p>Apresentação em Powerpoint nº 3: Orçamento originário do Ministério da Defesa - Planos orçamentários da Ação 21BJ.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Apresentação em Powerpoint nº 4: Orçamento originário do Ministério da Cidadania - Orçamento originário de emendas parlamentares.</p><p>Nota de Aula nº 4 - Estrutura da CDMB</p><p>Apresentação em powerpoint nº 5: CDMB: missão, visão e valores - estrutura organizacional e ligações técnico-funcionais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Apresentação em powerpoint nº 6: CDMB: principais atribuições e atividades desenvolvidas.</p><p>Decreto n° 9.570, de 20 de novembro de 2018 - https://www.gov.br/defesa/pt-br/arquivos/esporte/2020/legislacao-cdmb/deca_na_9.570a_20a_nova_2018.pdf</p><p>Nota de Aula nº 5 - Estrutura das CDs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Apresentação em powerpoint nº 7: CDs: missão, visão e valores - estrutura organizacional e ligações técnico-funcionais / CDs: principais atribuições e atividades desenvolvidas.</p><p>Site da CDM - https://www.marinha.mil.br/om/comissao-de-desportos-da-marinha </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Site da CDE - http://www.cde.eb.mil.br/ </p><p>Site da CDA - https://www2.fab.mil.br/cda/ </p><p>Nota de Aula nº 6 - Legislação Normativa do Desporto Militar</p><p>Apresentação em powerpoint nº 8: A Legislação Normativa do Desporto Militar</p><p>Apresentação em powerpoint nº 9: Portaria Ministerial N° 107/GM-MD/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Todas as legislações do desporto Militar encontram-se disponíveis no Site do Ministério da Defesa</p><p>Portaria Normativa n° 107/GM-MD/2019 - https://www.gov.br/defesa/pt-br/assuntos/esporte/legislacao-2 </p><p>Dicionário Online de Português - https://www.dicio.com.br/lei/; e</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SILVA, a, s, DIEGO, Evolução Histórica da Legislação Esportiva Brasileira: Do Estado Novo ao Século XXI. Revista Brasileira de Educação Física, Esporte, Lazer e Dança, v.3. n.3, p. 69-78, set 2008.</p></td>     </tr>    </tbody>   </table>
+- Conhecer a origem dos recursos, a estrutura dos principais órgãos e a legislação atinente ao desporto militar
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR (FAEM)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2021</p><p>DISCIPLINA 3:</p><p>Organismos Internacionais e Relações Institucionais do Desporto Militar.</p></td>     </tr>    </tbody>   </table>
+2. OBJETIVOS PARTICULARES DA DISCIPLINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PLANO DE DISCIPLINA</p></td>     </tr>    </tbody>   </table>
+- Apresentar as origens dos recursos orçamentários e financeiros que subsidiam as atividades do desporto Militar.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2021</p></td>     </tr>    </tbody>   </table>
+- Identificar os principais órgãos que compõem a estrutura organizacional do desporto militar.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ORGANISMOS INTERNACIONAIS E RELAÇÕES INSTITUCIONAIS DO DESPORTO MILITAR</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA: 4 HORAS</p></td>     </tr>    </tbody>   </table>
+- Citar as principais atividades desenvolvidas pelos órgãos que compõem a estrutura organizacional do desporto militar.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. OBJETIVO GERAL DA DISCIPINA</p><p>- Conhecer os órgãos internacionais vinculados à CDMB e suas relações institucionais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. OBJETIVOS PARTICULARES DA DISCIPLINA</p><p>- Conhecer a origem do Conselho Internacional do Esporte Militar (CISM) e da União Desportiva Militar Sul-Americana (UDMSA);</p><p>- Compreender as características e os modelos de gestão dos organismos internacionais do desporto militar (CISM e UDMSA);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Distinguir as características das diferentes estruturas dos organismos internacionais do desporto militar (CISM e UDMSA)</p><p>- Descrever as principais atividades do CISM e da UDMSA, bem como as respectivas ligações técnico-funcionais estabelecidas com a CDMB.</p><p>- Identificar os principais cargos e funções da estrutura do CISM e na UDMSA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Descrever as principais características das relações institucionais estabelecidas entre a CDMB e o Ministério da Cidadania (MC), Comitê Olímpico do Brasil (COB), Comitê Paralímpico Brasileiro (CPB) e a Confederação Brasileira do Desporto Universitário (CBDU).</p></td>     </tr>    </tbody>   </table>
+- Apresentar arcabouço jurídico regulamentador das atividades do desporto militar.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p> CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR </p></td>     </tr>    </tbody>   </table>
+- Identificar as atribuições da Comissão Desportiva Militar do Brasil (CDMB) e das Comissões Desportivas das Forças Armadas (CDs).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADES DIDÁTICAS</p></td>     </tr>    </tbody>   </table>
+- Conhecer a Portaria Normativa 107/GM/MD, de 2 de dezembro de 2019.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UD</p></td>      <td rowspan="1" colspan="1"><p>ORGANISMO INTERNACIONAIS E RELAÇÕES INSTITUCIONAIS - MÓDULO BÁSICO</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Origem, Evolução Histórica, Estrutura e Principais Eventos do CISM</p></td>      <td rowspan="1" colspan="1"><p>1h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Origem e Evolução Histórica da UDMSA</p></td>      <td rowspan="1" colspan="1"><p>1h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Relações Institucionais do Desporto Militar</p></td>      <td rowspan="1" colspan="1"><p>2h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4h</p></td>     </tr>    </tbody>   </table>
+CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR
+
+UNIDADES DIDÁTICAS
+
+<table>
+<tr></tr>
+<tr><td>UD</td><td>ORÇAMENTO, ESTRUTURA E LEGISLAÇÃO NORMATIVA DO DESPORTO MILITAR - MÓDULO BÁSICO</td><td>CARGA HORÁRIA</td></tr>
+<tr><td>I</td><td>Orçamento do Desporto Militar</td><td>4h</td></tr>
+<tr><td>II</td><td>Estrutura da CDMB</td><td>1h</td></tr>
+<tr><td>III</td><td>Estrutura das CDs</td><td>1h</td></tr>
+<tr><td>IV</td><td>Legislação Normativa do Desporto Militar</td><td>2h</td></tr>
+<tr><td colspan="2">TOTAL</td><td>8h</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td colspan="4">UNIDADE DIDÁTICA I - Orçamento do Desporto Militar</td></tr>
+<tr><td>MÓDULO</td><td>ASSUNTOS</td><td>TIPO DE ATIVIDADE</td><td>MEIOS AUXILIARES</td></tr>
+<tr><td>Básico</td><td>1. Orçamento originário do Ministério da Defesa, Ministério da Cidadania e de emendas parlamentares;<br>2. Planos orçamentários da Ação 21BJ; e</td><td>Não presencial</td><td>Dispositivos eletrônicos de</td></tr>
+<tr><td></td><td></td><td></td><td>recebimento e processamento</td></tr>
+<tr><td></td><td>3. Portaria Normativa n° 5, de 20 de janeiro de 2020.</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>(videoaulas e encontros tutoriais)</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>de informações</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td colspan="4">UNIDADE DIDÁTICA II - Estrutura da CDMB</td></tr>
+<tr><td>MÓDULO</td><td>ASSUNTO</td><td>TIPO DE ATIVIDADE</td><td>MEIOS AUXILIARES</td></tr>
+<tr><td>Básico</td><td>1. CDMB: missão, visão e valores - estrutura organizacional e ligações técnico-funcionais;<br>2. CDMB: principais atribuições e atividades desenvolvidas; e</td><td>Não presencial<br>(videoaulas e</td><td>Dispositivos eletrônicos de</td></tr>
+<tr><td></td><td></td><td></td><td>recebime nto e processamento de</td></tr>
+<tr><td></td><td></td><td>encontros tutoriais)</td><td></td></tr>
+<tr><td></td><td>3. Decreto n° 9.570, de 20 e novembro de 2018 -Art 47. e Portaria Normativa n° 12, de 14 de fevereiro de 2019 Art 23.</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td>informaç ões</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td colspan="4">UNIDADE DIDÁTICA III - Estrutura das CDs</td></tr>
+<tr><td>MÓDULO</td><td>ASSUNTO</td><td>TIPO DE ATIVIDADE</td><td>MEIOS AUXILIARES</td></tr>
+<tr><td>Básico</td><td>1. CDs: missão, visão e valores - estrutura organizacional e ligações técnico-funcionais; e<br>2. CDS: principais atribuições e atividades desenvolvidas.</td><td>Não presencial</td><td>Dispositivos eletrônicos de recebime</td></tr>
+<tr><td></td><td></td><td></td><td>nto e processamento de</td></tr>
+<tr><td></td><td></td><td>(videoaulas e encontros tutoriais)</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>informaç ões</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td colspan="4">UNIDADE DIDÁTICA IV - Legislação Normativa do Desporto Militar</td></tr>
+<tr><td>MÓDULO</td><td>ASSUNTO</td><td>TIPO DE ATIVIDADE</td><td>MEIOS AUXILIARES</td></tr>
+<tr><td>Básico</td><td>1. Legislação Normativa do Desporto Militar - Portaria Normativa 107/GM/MD, de 2 de dezembro de 2019.</td><td>Não presencial</td><td>Dispositivos eletrônicos de recebim</td></tr>
+<tr><td></td><td></td><td></td><td>ento e processamento de</td></tr>
+<tr><td></td><td></td><td>(videoaulas e encontros tutoriais)</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>informações</td></tr>
+</table>
+
+| Fontes de Consulta | Nota de Aula nº 3 - Orçamento do Desporto Militar.<br>Apresentação em Powerpoint nº 3: Orçamento originário do Ministério da Defesa - Planos orçamentários da Ação 21BJ. |
+| --- | --- |
+|  | Apresentação em Powerpoint nº 4: Orçamento originário do Ministério da Cidadania - Orçamento originário de emendas parlamentares.<br>Nota de Aula nº 4 - Estrutura da CDMB<br>Apresentação em powerpoint nº 5: CDMB: missão, visão e valores - estrutura organizacional e ligações técnico-funcionais |
+|  | Apresentação em powerpoint nº 6: CDMB: principais atribuições e atividades desenvolvidas.<br>Decreto n° 9.570, de 20 de novembro de 2018 - https://www.gov.br/defesa/pt-br/arquivos/esporte/2020/legislacao-cdmb/deca\_na\_9.570a\_20a\_nova\_2018.pdf<br>Nota de Aula nº 5 - Estrutura das CDs |
+|  | Apresentação em powerpoint nº 7: CDs: missão, visão e valores - estrutura organizacional e ligações técnico-funcionais / CDs: principais atribuições e atividades desenvolvidas.<br>Site da CDM - https://www.marinha.mil.br/om/comissao-de-desportos-da-marinha |
+|  | Site da CDE - http://www.cde.eb.mil.br/<br>Site da CDA - https://www2.fab.mil.br/cda/<br>Nota de Aula nº 6 - Legislação Normativa do Desporto Militar<br>Apresentação em powerpoint nº 8: A Legislação Normativa do Desporto Militar<br>Apresentação em powerpoint nº 9: Portaria Ministerial N° 107/GM-MD/2019 |
+|  | Todas as legislações do desporto Militar encontram-se disponíveis no Site do Ministério da Defesa<br>Portaria Normativa n° 107/GM-MD/2019 - https://www.gov.br/defesa/pt-br/assuntos/esporte/legislacao-2<br>Dicionário Online de Português - https://www.dicio.com.br/lei/; e |
+|  | SILVA, a, s, DIEGO, Evolução Histórica da Legislação Esportiva Brasileira: Do Estado Novo ao Século XXI. Revista Brasileira de Educação Física, Esporte, Lazer e Dança, v.3. n.3, p. 69-78, set 2008. |
+
+| CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR (FAEM) | 2021<br>DISCIPLINA 3:<br>Organismos Internacionais e Relações Institucionais do Desporto Militar. |
+| --- | --- |
+
+PLANO DE DISCIPLINA
+
+| CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR | 2021 |
+| --- | --- |
+
+| ORGANISMOS INTERNACIONAIS E RELAÇÕES INSTITUCIONAIS DO DESPORTO MILITAR | CARGA HORÁRIA: 4 HORAS |
+| --- | --- |
+
+OBJETIVOS
+
+1. OBJETIVO GERAL DA DISCIPINA
+
+- Conhecer os órgãos internacionais vinculados à CDMB e suas relações institucionais.
+
+2. OBJETIVOS PARTICULARES DA DISCIPLINA
+
+- Conhecer a origem do Conselho Internacional do Esporte Militar (CISM) e da União Desportiva Militar Sul-Americana (UDMSA);
+
+- Compreender as características e os modelos de gestão dos organismos internacionais do desporto militar (CISM e UDMSA);
+
+- Distinguir as características das diferentes estruturas dos organismos internacionais do desporto militar (CISM e UDMSA)
+
+- Descrever as principais atividades do CISM e da UDMSA, bem como as respectivas ligações técnico-funcionais estabelecidas com a CDMB.
+
+- Identificar os principais cargos e funções da estrutura do CISM e na UDMSA.
+
+- Descrever as principais características das relações institucionais estabelecidas entre a CDMB e o Ministério da Cidadania (MC), Comitê Olímpico do Brasil (COB), Comitê Paralímpico Brasileiro (CPB) e a Confederação Brasileira do Desporto Universitário (CBDU).
+
+CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR
+
+UNIDADES DIDÁTICAS
+
+<table>
+<tr></tr>
+<tr><td>UD</td><td>ORGANISMO INTERNACIONAIS E RELAÇÕES INSTITUCIONAIS - MÓDULO BÁSICO</td><td>CARGA HORÁRIA</td></tr>
+<tr><td>I</td><td>Origem, Evolução Histórica, Estrutura e Principais Eventos do CISM</td><td>1h</td></tr>
+<tr><td>II</td><td>Origem e Evolução Histórica da UDMSA</td><td>1h</td></tr>
+<tr><td>III</td><td>Relações Institucionais do Desporto Militar</td><td>2h</td></tr>
+<tr><td colspan="2">TOTAL</td><td>4h</td></tr>
+</table>
+
+<table>
+<tr><td colspan="4">UNIDADE DIDÁTICA I - Origem, Evolução Histórica, Estrutura e Principais Eventos do CISM</td></tr>
+<tr><td>MÓDULO</td><td>ASSUNTOS</td><td>TIPO DE ATIVIDADE</td><td>MEIOS AUXILIARES</td></tr>
+<tr><td>Básico</td><td>1. História do CISM;<br>2. Os Jogos Mundiais Militares de Verão;<br>3. A estrutura organizacional do CISM;</td><td>Não presencial<br>(videoaulas e</td><td>Dispositivos eletrônicos de</td></tr>
+<tr><td></td><td></td><td></td><td>recebimento e processamento de</td></tr>
+<tr><td></td><td>4. Principais eventos e atividades do CISM; e<br>5. A contribuição brasileira para o CISM.</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>encontros tutoriais)</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>informações</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td colspan="4">UNIDADE DIDÁTICA II - ORIGEM E EVOLUÇÃO HISTÓRICA DA UDMSA</td></tr>
+<tr><td>MÓDULO</td><td>ASSUNTO</td><td>TIPO DE ATIVIDADE</td><td>MEIOS AUXILIARES</td></tr>
+<tr><td>Básico</td><td>1. História da UDMSA;<br>2. Principais atividades da UDMSA e ligações técnico-funcionais com a CDMB;<br>3. Principais cargos e funções desempenhadas por</td><td>Não presencia</td><td>Dispositivos eletrônic os</td></tr>
+<tr><td></td><td></td><td>l<br>(videoaulas e encontros tutoriais)</td><td>de recebimento e processamento de informações</td></tr>
+<tr><td></td><td>militares brasileiros na UDMA; e<br>4. Estatuto e Regulamento da UDMSA.</td><td></td><td></td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td colspan="4">UNIDADE DIDÁTICA III - Relações Institucionais do Desporto Militar</td></tr>
+<tr><td>MÓDULO</td><td>ASSUNTO</td><td>TIPO DE ATIVIDADE</td><td>MEIOS AUXILIARES</td></tr>
+<tr><td>Básico</td><td>1. Relações institucionais estabelecidas pela CDMB com o MC, COB, CPB e CBDU - principais<br>Características; e</td><td>Não presencial<br>(videoaulas e</td><td>Dispositivos eletrônicos de recebimento e</td></tr>
+<tr><td></td><td>2. Portaria Normativa Interministerial n° 68/MD?MC, de 9 de agosto de 2019.</td><td></td><td>processamento de informações</td></tr>
+<tr><td></td><td></td><td>encontros tutoriais)</td><td></td></tr>
+<tr><td>Fontes de Consulta</td><td colspan="3">Nota de Aula nº 7 - Origem, Evolução Histórica, Estrutura e Principais Eventos do CISM<br>Apresentação em powerpoint nº 10: História do CISM; Os Jogos Mundiais Militares de Verão; A estrutura organizacional do CISM; Principais</td></tr>
+<tr><td></td><td colspan="3">eventos e atividades do CISM; e A contribuição brasileira para o CISM.<br>Site do CISM - https://www.milsport.one/<br>Nota de Aula nº 8 - Origem e Evolução Histórica do UDMSA.<br>Apresentação em powerpoint nº 11: História da UDMSA - Principais</td></tr>
+<tr><td></td><td colspan="3">atividades do UDMSA e ligações técnico-funcionais com a CDMB - Principais cargos e funções desempenhadas por militares brasileiros na UDMSA.</td></tr>
+<tr><td></td><td colspan="3"></td></tr>
+<tr><td></td><td colspan="3">Regulamento e Estatuto da UDMSA - https://www.gov.br/mwg-internal/de5fs23hu73ds/progress?id=yED1FukMDoN6niPyglls-UClRjInd7NOls4g6drCrbk,</td></tr>
+<tr><td></td><td colspan="3">Nota de Aula nº 9 - Relações Institucionais do Desporto Militar<br>Apresentação em powerpoint nº 12: Relações institucionais estabelecidas pela CDMB com o MC, COB, CPB e CBDU - principais características.</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="4"><p>UNIDADE DIDÁTICA I - Origem, Evolução Histórica, Estrutura e Principais Eventos do CISM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÓDULO</p></td>      <td rowspan="1" colspan="1"><p>ASSUNTOS</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>MEIOS AUXILIARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Básico</p></td>      <td rowspan="1" colspan="1"><p>1. História do CISM;</p><p>2. Os Jogos Mundiais Militares de Verão;</p><p>3. A estrutura organizacional do CISM;</p></td>      <td rowspan="1" colspan="1"><p>Não presencial</p><p>(videoaulas e</p></td>      <td rowspan="1" colspan="1"><p>Dispositivos eletrônicos de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>recebimento e processamento de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4. Principais eventos e atividades do CISM; e</p><p>5. A contribuição brasileira para o CISM.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>encontros tutoriais)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>informações</p></td>     </tr>    </tbody>   </table>
+| CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR (FAEM) | 2021<br>DISCIPLINA 4:<br>Esporte de Participação e de Corpo de Tropa |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>UNIDADE DIDÁTICA II - ORIGEM E EVOLUÇÃO HISTÓRICA DA UDMSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÓDULO</p></td>      <td rowspan="1" colspan="1"><p>ASSUNTO</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>MEIOS AUXILIARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Básico</p></td>      <td rowspan="1" colspan="1"><p>1. História da UDMSA;</p><p>2. Principais atividades da UDMSA e ligações técnico-funcionais com a CDMB;</p><p>3. Principais cargos e funções desempenhadas por</p></td>      <td rowspan="1" colspan="1"><p>Não presencia</p></td>      <td rowspan="1" colspan="1"><p>Dispositivos eletrônic os</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>l</p><p>(videoaulas e encontros tutoriais)</p></td>      <td rowspan="1" colspan="1"><p>de recebimento e processamento de informações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>militares brasileiros na UDMA; e</p><p>4. Estatuto e Regulamento da UDMSA.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+PLANO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>UNIDADE DIDÁTICA III - Relações Institucionais do Desporto Militar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÓDULO</p></td>      <td rowspan="1" colspan="1"><p>ASSUNTO</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>MEIOS AUXILIARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Básico</p></td>      <td rowspan="1" colspan="1"><p>1. Relações institucionais estabelecidas pela CDMB com o MC, COB, CPB e CBDU - principais</p><p>Características; e</p></td>      <td rowspan="1" colspan="1"><p>Não presencial</p><p>(videoaulas e</p></td>      <td rowspan="1" colspan="1"><p>Dispositivos eletrônicos de recebimento e</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2. Portaria Normativa Interministerial n° 68/MD?MC, de 9 de agosto de 2019.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>processamento de informações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>encontros tutoriais)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fontes de Consulta</p></td>      <td rowspan="1" colspan="3"><p>Nota de Aula nº 7 - Origem, Evolução Histórica, Estrutura e Principais Eventos do CISM</p><p>Apresentação em powerpoint nº 10: História do CISM; Os Jogos Mundiais Militares de Verão; A estrutura organizacional do CISM; Principais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>eventos e atividades do CISM; e A contribuição brasileira para o CISM.</p><p>Site do CISM - https://www.milsport.one/</p><p>Nota de Aula nº 8 - Origem e Evolução Histórica do UDMSA.</p><p>Apresentação em powerpoint nº 11: História da UDMSA - Principais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>atividades do UDMSA e ligações técnico-funcionais com a CDMB - Principais cargos e funções desempenhadas por militares brasileiros na UDMSA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>Regulamento e Estatuto da UDMSA - https://www.gov.br/mwg-internal/de5fs23hu73ds/progress?id=yED1FukMDoN6niPyglls-UClRjInd7NOls4g6drCrbk, </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>Nota de Aula nº 9 - Relações Institucionais do Desporto Militar</p><p>Apresentação em powerpoint nº 12: Relações institucionais estabelecidas pela CDMB com o MC, COB, CPB e CBDU - principais características.</p></td>     </tr>    </tbody>   </table>
+DE DISCIPLINAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR (FAEM)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2021</p><p>DISCIPLINA 4:</p><p>Esporte de Participação e de Corpo de Tropa</p></td>     </tr>    </tbody>   </table>
+| CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR | 2021 |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PLANO</p><p>DE DISCIPLINAS</p></td>     </tr>    </tbody>   </table>
+| ESPORTE DE PARTICIPAÇÃO E DE CORPO DE TROPA - MÓDULO ESPECÍFICO | CARGA HORÁRIA: 2 HORAS |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2021</p></td>     </tr>    </tbody>   </table>
+OBJETIVOS
+
+1. OBJETIVO GERAL DA DISCIPINA
+
+- Conhecer as principais características do Esporte de Participação e de Corpo de Tropa
+
+2. OBJETIVOS PARTICULARES DA DISCIPLINA
+
+- Definir Esporte de Participação.
+
+- Definir Esporte de Corpo de Tropa.
+
+- Citar as principais particularidades técnicas e competições do Esporte de Participação.
+
+- Citar as principais particularidades técnicas e competições do Esporte de Corpo de Tropa.
+
+CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR
+
+UNIDADES DIDÁTICAS
+
+<table>
+<tr></tr>
+<tr><td>UD</td><td>ESPORTE DE PARTICIPAÇÃO MILITAR E DE CORPO DE TROPA - MÓDULO ESPECÍFICO</td><td>CARGA HORÁRIA</td></tr>
+<tr><td>I</td><td>Esporte de Participação</td><td>1h</td></tr>
+<tr><td>II</td><td>Esporte de Corpo de Tropa</td><td>1h</td></tr>
+<tr><td colspan="2">TOTAL</td><td>2h</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td colspan="4">UNIDADE DIDÁTICA I - ESPORTE DE PARTICIPAÇÃO MILITAR</td></tr>
+<tr><td>MÓDULO</td><td>ASSUNTOS</td><td>TIPO DE ATIVIDADE</td><td>MEIOS AUXILIARES</td></tr>
+<tr><td>Específico</td><td>1 - Definição e principais particularidades técnicas do Esporte de Participação; e<br>2 - Principais competições do Esporte de Participação.</td><td>Não presencial</td><td>Dispositivos eletrônicos de recebime</td></tr>
+<tr><td></td><td></td><td></td><td>nto e processamento de</td></tr>
+<tr><td></td><td></td><td>(videoaulas e encontros tutoriais)</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>informações</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td colspan="4">UNIDADE DIDÁTICA II - ESPORTE DE CORPO DE TROPA</td></tr>
+<tr><td>MÓDULO</td><td>ASSUNTO</td><td>TIPO DE ATIVIDADE</td><td>MEIOS AUXILIARES</td></tr>
+<tr><td>Específico</td><td>1. Definição e principais particularidades técnicas do Esporte de Corpo de Tropa; e<br>2. Principais competições do Esporte de Corpo de Tropa.</td><td>Não presencial</td><td>Dispositivos eletrônicos de</td></tr>
+<tr><td></td><td></td><td></td><td>recebime nto e processamento</td></tr>
+<tr><td></td><td></td><td>(videoaulas e encontros tutoriais)</td><td></td></tr>
+<tr><td></td><td></td><td></td><td>de</td></tr>
+<tr><td></td><td></td><td></td><td>informações</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPORTE DE PARTICIPAÇÃO E DE CORPO DE TROPA - MÓDULO ESPECÍFICO</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA: 2 HORAS</p></td>     </tr>    </tbody>   </table>
+| Fontes de Consulta | Nota de Aula nº 10 - Esporte de Participação e de Corpo de Tropa<br>Apresentação em powerpoint nº 13: Definição, principais particularidades técnicas e competições do Esporte de Participação e de Corpo de Tropa |
+| --- | --- |
+|  | Lei nº 9.615 de 24 de março de 1998. "Lei Pelé"; e<br>Portaria Normativa nº 107/GM-MD, de 02 de dezembro de 2019. - https://www.gov.br/defesa/pt-br/assuntos/esporte/legislacao-2. |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. OBJETIVO GERAL DA DISCIPINA</p><p>- Conhecer as principais características do Esporte de Participação e de Corpo de Tropa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. OBJETIVOS PARTICULARES DA DISCIPLINA</p><p>- Definir Esporte de Participação.</p><p>- Definir Esporte de Corpo de Tropa.</p><p>- Citar as principais particularidades técnicas e competições do Esporte de Participação.</p><p>- Citar as principais particularidades técnicas e competições do Esporte de Corpo de Tropa.</p></td>     </tr>    </tbody>   </table>
+| CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR (FAEM) | 2021<br>DISCIPLINA 5:<br>Esporte Educacional |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p> CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR </p></td>     </tr>    </tbody>   </table>
+PLANO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADES DIDÁTICAS</p></td>     </tr>    </tbody>   </table>
+DE DISCIPLINAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UD</p></td>      <td rowspan="1" colspan="1"><p>ESPORTE DE PARTICIPAÇÃO MILITAR E DE CORPO DE TROPA - MÓDULO ESPECÍFICO</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Esporte de Participação</p></td>      <td rowspan="1" colspan="1"><p>1h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Esporte de Corpo de Tropa</p></td>      <td rowspan="1" colspan="1"><p>1h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2h</p></td>     </tr>    </tbody>   </table>
+| CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR | 2021 |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>UNIDADE DIDÁTICA I - ESPORTE DE PARTICIPAÇÃO MILITAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÓDULO</p></td>      <td rowspan="1" colspan="1"><p>ASSUNTOS</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>MEIOS AUXILIARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Específico</p></td>      <td rowspan="1" colspan="1"><p>1 - Definição e principais particularidades técnicas do Esporte de Participação; e</p><p>2 - Principais competições do Esporte de Participação.</p></td>      <td rowspan="1" colspan="1"><p>Não presencial</p></td>      <td rowspan="1" colspan="1"><p>Dispositivos eletrônicos de recebime</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>nto e processamento de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(videoaulas e encontros tutoriais)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>informações</p></td>     </tr>    </tbody>   </table>
+| ESPORTE EDUCACIONAL | CARGA HORÁRIA: 3 HORAS |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>UNIDADE DIDÁTICA II - ESPORTE DE CORPO DE TROPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÓDULO</p></td>      <td rowspan="1" colspan="1"><p>ASSUNTO</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>MEIOS AUXILIARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Específico</p></td>      <td rowspan="1" colspan="1"><p>1. Definição e principais particularidades técnicas do Esporte de Corpo de Tropa; e</p><p>2. Principais competições do Esporte de Corpo de Tropa.</p></td>      <td rowspan="1" colspan="1"><p>Não presencial</p></td>      <td rowspan="1" colspan="1"><p>Dispositivos eletrônicos de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>recebime nto e processamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(videoaulas e encontros tutoriais)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>informações</p></td>     </tr>    </tbody>   </table>
+OBJETIVOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Fontes de Consulta</p></td>      <td rowspan="1" colspan="1"><p>Nota de Aula nº 10 - Esporte de Participação e de Corpo de Tropa</p><p>Apresentação em powerpoint nº 13: Definição, principais particularidades técnicas e competições do Esporte de Participação e de Corpo de Tropa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Lei nº 9.615 de 24 de março de 1998. "Lei Pelé"; e</p><p>Portaria Normativa nº 107/GM-MD, de 02 de dezembro de 2019. - https://www.gov.br/defesa/pt-br/assuntos/esporte/legislacao-2.</p></td>     </tr>    </tbody>   </table>
+1. OBJETIVO GERAL DA DISCIPINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR (FAEM)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2021</p><p>DISCIPLINA 5:</p><p>Esporte Educacional</p></td>     </tr>    </tbody>   </table>
+- Conhecer as principais características do Esporte Educacional, suas especificidades técnicas e legislação normativa.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PLANO</p><p>DE DISCIPLINAS</p></td>     </tr>    </tbody>   </table>
+2. OBJETIVOS PARTICULARES DA DISCIPLINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2021</p></td>     </tr>    </tbody>   </table>
+- Definir Esporte Educacional Militar.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPORTE EDUCACIONAL</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA: 3 HORAS</p></td>     </tr>    </tbody>   </table>
+- Citar as principais particularidades técnicas do Esporte Educacional.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. OBJETIVO GERAL DA DISCIPINA</p><p>- Conhecer as principais características do Esporte Educacional, suas especificidades técnicas e legislação normativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. OBJETIVOS PARTICULARES DA DISCIPLINA</p><p>- Definir Esporte Educacional Militar.</p><p>- Citar as principais particularidades técnicas do Esporte Educacional.</p><p>- Identificar as especificidades técnicas da NAVAMAER e legislação regulamentadora.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Identificar as especificidades técnicas da NAE e legislação regulamentadora.</p><p>- Identificar as especificidades técnicas da MAREXAER e legislação regulamentadora.</p></td>     </tr>    </tbody>   </table>
+- Identificar as especificidades técnicas da NAVAMAER e legislação regulamentadora.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR</p></td>     </tr>    </tbody>   </table>
+- Identificar as especificidades técnicas da NAE e legislação regulamentadora.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADES DIDÁTICAS</p></td>     </tr>    </tbody>   </table>
+- Identificar as especificidades técnicas da MAREXAER e legislação regulamentadora.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UD</p></td>      <td rowspan="1" colspan="1"><p>ESPORTE EDUCACIONAL - MÓDULO ESPECÍFICO</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>O Esporte Educacional nas Forças Armadas</p></td>      <td rowspan="1" colspan="1"><p>1h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>NAVAMAER, NAE e MAREXAER</p></td>      <td rowspan="1" colspan="1"><p>2h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3h</p></td>     </tr>    </tbody>   </table>
+CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>UNIDADE DIDÁTICA I - O Esporte Educacional nas Forças Armadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÓDULO</p></td>      <td rowspan="1" colspan="1"><p>ASSUNTOS</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>MEIOS AUXILIARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Específico</p></td>      <td rowspan="1" colspan="1"><p>1. Definição e principais particularidades técnicas do Esporte Educacional; e</p><p>2. Principais competições do Esporte Educacional nas Forças Armadas.</p></td>      <td rowspan="1" colspan="1"><p>Não presencial</p><p>(videoaulas</p></td>      <td rowspan="1" colspan="1"><p>Dispositivos eletrônicos de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>recebimento e</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>processamento de informações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>e encontros tutoriais)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+UNIDADES DIDÁTICAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>UNIDADE DIDÁTICA II - NAVAMAER, NAE e MAREXAER</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÓDULO</p></td>      <td rowspan="1" colspan="1"><p>ASSUNTOS</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>MEIOS AUXILIARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Específico</p></td>      <td rowspan="1" colspan="1"><p>1. Participantes, modalidades e regulamento da NAVAMAER;</p><p>2. Participantes, modalidades e regulamento da NAE; e</p><p>3. Participantes, modalidades e regulamento da MAREXAER.</p></td>      <td rowspan="1" colspan="1"><p>Não presencial</p><p>(videoaulas e encontros tutoriais)</p></td>      <td rowspan="1" colspan="1"><p>Dispositivos eletrônicos</p><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>e recebimento e processamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>D e informações</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UD</td><td>ESPORTE EDUCACIONAL - MÓDULO ESPECÍFICO</td><td>CARGA HORÁRIA</td></tr>
+<tr><td>I</td><td>O Esporte Educacional nas Forças Armadas</td><td>1h</td></tr>
+<tr><td>II</td><td>NAVAMAER, NAE e MAREXAER</td><td>2h</td></tr>
+<tr><td colspan="2">TOTAL</td><td>3h</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Fontes de Consulta</p></td>      <td rowspan="1" colspan="1"><p>Nota de Aula nº 11 - O Esporte Educacional nas Forças Armadas</p><p>Apresentação em powerpoint nº 14: Definição, principais particularidades técnicas e competições do Esporte Educacional nas Forças Armadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nota de Aula nº 12 - NAVAMAER</p><p>Apresentação em powerpoint nº 15: Participantes, modalidades e regulamento da NAVAMAER.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Regulamento da NAVAMAER - https://www.gov.br/mwg-internal/de5fs23hu73ds/progress?id=vhP8Agq_ZFfxBIUWK93YHTo_KTn6C-_9rLp4f79Xoww,</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nota de Aula nº 13 - NAE</p><p>Apresentação em powerpoint nº 16: Participantes, modalidades e regulamento da NAE.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Regulamento da NAE - https://www.gov.br/mwg-internal/de5fs23hu73ds/progress?id=6F-3r7wXWnrtnvgIzRcehK_6KMc2QIcQsMqiXhLoB1Q, </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nota de Aula nº 14 - MAREXAER</p><p>Apresentação em powerpoint nº 17: Participantes, modalidades e regulamento da MAREXAER.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Regulamento da MAREXAER - https://www.gov.br/mwg-internal/de5fs23hu73ds/progress?id=KFtBmFOMYM9voJ12WMmVKkfEzRw4BiVMsAmjwJoTGD4, </p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">UNIDADE DIDÁTICA I - O Esporte Educacional nas Forças Armadas</td></tr>
+<tr><td>MÓDULO</td><td>ASSUNTOS</td><td>TIPO DE ATIVIDADE</td><td>MEIOS AUXILIARES</td></tr>
+<tr><td>Específico</td><td>1. Definição e principais particularidades técnicas do Esporte Educacional; e<br>2. Principais competições do Esporte Educacional nas Forças Armadas.</td><td>Não presencial<br>(videoaulas</td><td>Dispositivos eletrônicos de</td></tr>
+<tr><td></td><td></td><td></td><td>recebimento e</td></tr>
+<tr><td></td><td></td><td></td><td>processamento de informações</td></tr>
+<tr><td></td><td></td><td>e encontros tutoriais)</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR (FAEM)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2021</p><p>DISCIPLINA 6:</p><p>Esporte de Rendimento</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">UNIDADE DIDÁTICA II - NAVAMAER, NAE e MAREXAER</td></tr>
+<tr><td>MÓDULO</td><td>ASSUNTOS</td><td>TIPO DE ATIVIDADE</td><td>MEIOS AUXILIARES</td></tr>
+<tr><td>Específico</td><td>1. Participantes, modalidades e regulamento da NAVAMAER;<br>2. Participantes, modalidades e regulamento da NAE; e<br>3. Participantes, modalidades e regulamento da MAREXAER.</td><td>Não presencial<br>(videoaulas e encontros tutoriais)</td><td>Dispositivos eletrônicos<br>D</td></tr>
+<tr><td></td><td></td><td></td><td>e recebimento e processamento</td></tr>
+<tr><td></td><td></td><td></td><td>D e informações</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PLANO</p><p>DE DISCIPLINAS</p></td>     </tr>    </tbody>   </table>
+| Fontes de Consulta | Nota de Aula nº 11 - O Esporte Educacional nas Forças Armadas<br>Apresentação em powerpoint nº 14: Definição, principais particularidades técnicas e competições do Esporte Educacional nas Forças Armadas |
+| --- | --- |
+|  | Nota de Aula nº 12 - NAVAMAER<br>Apresentação em powerpoint nº 15: Participantes, modalidades e regulamento da NAVAMAER. |
+|  | Regulamento da NAVAMAER - https://www.gov.br/mwg-internal/de5fs23hu73ds/progress?id=vhP8Agq\_ZFfxBIUWK93YHTo\_KTn6C-\_9rLp4f79Xoww, |
+|  | Nota de Aula nº 13 - NAE<br>Apresentação em powerpoint nº 16: Participantes, modalidades e regulamento da NAE. |
+|  | Regulamento da NAE - https://www.gov.br/mwg-internal/de5fs23hu73ds/progress?id=6F-3r7wXWnrtnvgIzRcehK\_6KMc2QIcQsMqiXhLoB1Q, |
+|  | Nota de Aula nº 14 - MAREXAER<br>Apresentação em powerpoint nº 17: Participantes, modalidades e regulamento da MAREXAER. |
+|  | Regulamento da MAREXAER - https://www.gov.br/mwg-internal/de5fs23hu73ds/progress?id=KFtBmFOMYM9voJ12WMmVKkfEzRw4BiVMsAmjwJoTGD4, |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR</p></td>      <td rowspan="1" colspan="1"><p>Quebra</p><p></p><p></p></td>     </tr>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ESPORTE DE RENDIMENTO - Módulo Específico</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA: 3 HORAS</p></td>     </tr>    </tbody>   </table>
+| CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR (FAEM) | 2021<br>DISCIPLINA 6:<br>Esporte de Rendimento |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. OBJETIVO GERAL DA DISCIPINA</p><p>- Conhecer as principais características do Esporte de Rendimento, suas especificidades técnicas e legislação normativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. OBJETIVOS PARTICULARES DA DISCIPLINA</p><p>- Definir Esporte de Rendimento.</p><p>- Citar as principais particularidades técnicas do Esporte de Rendimento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Identificar as características do Programa de Atletas de Alto Rendimento (PAAR).</p><p>- Descrever a sistemática de funcionamento do PAAR.</p><p>- Citar a contribuição da PAAR para o Desporto Militar.</p></td>     </tr>    </tbody>   </table>
+PLANO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR (FAEM)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2021</p><p>DISCIPLINA 7:</p><p>Sistema de Planejamento do Deporto Militar</p></td>     </tr>    </tbody>   </table>
+DE DISCIPLINAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PLANO</p><p>DE DISCIPLINAS</p></td>     </tr>    </tbody>   </table>
+| CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR | Quebra |
+| --- | --- |
+| ESPORTE DE RENDIMENTO - Módulo Específico | CARGA HORÁRIA: 3 HORAS |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2021</p></td>     </tr>    </tbody>   </table>
+OBJETIVOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SISTEMA DE PLANEJAMENTO DO DESPORTO MILITAR - Módulo Específico</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA: 3 HORAS</p></td>     </tr>    </tbody>   </table>
+1. OBJETIVO GERAL DA DISCIPINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. OBJETIVO GERAL DA DISCIPINA</p><p>- Conhecer os aspectos relacionados à concepção e ao desenvolvimento do Sistema de Planejamento do Desporto Militar, SISATLETA 2.0, assim como as funcionalidades do sistema.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. OBJETIVOS PARTICULARES DA DISCIPLINA</p><p>- Apresentar o histórico de desenvolvimento do SISATLETA.</p><p>- Apresentar como se deu a concepção do SISATLETA.</p><p>- Apresentar o cronograma e a forma de implantação do SISATLETA.</p><p>- Apresentar o SISATLETA em tela de sistema e navegar pelas suas funcionalidades.</p></td>     </tr>    </tbody>   </table>
+- Conhecer as principais características do Esporte de Rendimento, suas especificidades técnicas e legislação normativa.
+
+2. OBJETIVOS PARTICULARES DA DISCIPLINA
+
+- Definir Esporte de Rendimento.
+
+- Citar as principais particularidades técnicas do Esporte de Rendimento.
+
+- Identificar as características do Programa de Atletas de Alto Rendimento (PAAR).
+
+- Descrever a sistemática de funcionamento do PAAR.
+
+- Citar a contribuição da PAAR para o Desporto Militar.
+
+| CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR (FAEM) | 2021<br>DISCIPLINA 7:<br>Sistema de Planejamento do Deporto Militar |
+| --- | --- |
+
+PLANO
+
+DE DISCIPLINAS
+
+| CURSO DE FUNDAMENTOS DA ADMINISTRAÇÃO ESPORTIVA MILITAR | 2021 |
+| --- | --- |
+
+| SISTEMA DE PLANEJAMENTO DO DESPORTO MILITAR - Módulo Específico | CARGA HORÁRIA: 3 HORAS |
+| --- | --- |
+
+OBJETIVOS
+
+1. OBJETIVO GERAL DA DISCIPINA
+
+- Conhecer os aspectos relacionados à concepção e ao desenvolvimento do Sistema de Planejamento do Desporto Militar, SISATLETA 2.0, assim como as funcionalidades do sistema.
+
+2. OBJETIVOS PARTICULARES DA DISCIPLINA
+
+- Apresentar o histórico de desenvolvimento do SISATLETA.
+
+- Apresentar como se deu a concepção do SISATLETA.
+
+- Apresentar o cronograma e a forma de implantação do SISATLETA.
+
+- Apresentar o SISATLETA em tela de sistema e navegar pelas suas funcionalidades.
 
 MINISTÉRIO DA DEFESA
 

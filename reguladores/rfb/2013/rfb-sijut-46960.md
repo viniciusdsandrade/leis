@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46960/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46960/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46960"
-sha256_texto: "143e377b285de4718091619b85bcbdae6b3519c530241148317527db8277591a"
+sha256_texto: "be029ac5bb5f1129d83347a402ba67072a997f7770af441d68514e6d5ce576fc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CVL nº 25, de 14 de outubro de 2013
@@ -39,4 +39,9 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>72.453.129/0001-66 </p>    </td>    <td>    <p>TRAGO BOM </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>72.453.129/0001-66 </p>    </td>    <td>    <p>TRAGO BOM GENGIBRE </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>72.453.129/0001-66 </p>    </td>    <td>    <p>CANJIBRINA LAGEADÃO </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>72.453.129/0001-66 </p>    </td>    <td>    <p>CANJIBRINA LAGEADÃO GENGIBRE    </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>H </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 72.453.129/0001-66 | TRAGO BOM | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 72.453.129/0001-66 | TRAGO BOM GENGIBRE | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 72.453.129/0001-66 | CANJIBRINA LAGEADÃO | Acima de 1000ml | 2206.00.90 Ex 01 | H |
+| 72.453.129/0001-66 | CANJIBRINA LAGEADÃO GENGIBRE | Acima de 1000ml | 2206.00.90 Ex 01 | H |

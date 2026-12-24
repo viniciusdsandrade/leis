@@ -37,6 +37,10 @@ II - à declaração do ordenador de despesa responsável, quando do provimento 
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Cargos</p> 			</td> 			<td> 			<p>Escolaridade</p> 			</td> 			<td> 			<p>Quantitativos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Analista I</p> 			</td> 			<td> 			<p>Nível Superior</p> 			</td> 			<td> 			<p>104</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Técnico I</p> 			</td> 			<td> 			<p>Nível Superior</p> 			</td> 			<td> 			<p>176</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Auxiliar Institucional I</p> 			</td> 			<td> 			<p>Nível Intermediário</p> 			</td> 			<td> 			<p>131</p> 			</td> 		</tr> 	</tbody> </table>
+| Cargos | Escolaridade | Quantitativos |
+| --- | --- | --- |
+| Analista I | Nível Superior | 104 |
+| Técnico I | Nível Superior | 176 |
+| Auxiliar Institucional I | Nível Intermediário | 131 |
 
 ESTEVES PEDRO COLNAGO JÚNIOR

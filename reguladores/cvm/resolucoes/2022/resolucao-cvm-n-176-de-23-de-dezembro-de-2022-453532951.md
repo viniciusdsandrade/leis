@@ -33,7 +33,7 @@ COMITÊ DE PRONUNCIAMENTOS CONTÁBEIS
 
 REVISÃO DE PRONUNCIAMENTOS TÉCNICOS - Nº 21/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Este documento de revisão apresenta alterações nos Pronunciamentos Técnicos: CPC 37 (R1), CPC 15 (R1), CPC 31, CPC 40 (R1), CPC 48, CPC 47, CPC 26 (R1), CPC 03 (R2), CPC 27, CPC 33 (R1), CPC 18 (R2), CPC 39, CPC 01 (R1), CPC 25, CPC 04 (R1), CPC 28 e CPC 50.</p></td>     </tr>    </tbody>   </table>
+Este documento de revisão apresenta alterações nos Pronunciamentos Técnicos: CPC 37 (R1), CPC 15 (R1), CPC 31, CPC 40 (R1), CPC 48, CPC 47, CPC 26 (R1), CPC 03 (R2), CPC 27, CPC 33 (R1), CPC 18 (R2), CPC 39, CPC 01 (R1), CPC 25, CPC 04 (R1), CPC 28 e CPC 50.
 
 Este documento estabelece alterações em Pronunciamentos Técnicos decorrentes da emissão do CPC 50 - Contratos de Seguro, ou seja, IFRS 17 (2017), Amendments to IFRS 17 (2020) e Initial Application of IFRS 17 and IFRS 9-Comparative Information (2021). A vigência dessas alterações será estabelecida pelos órgãos reguladores que o aprovarem, sendo que, para o pleno atendimento às IFRSs, as alterações devem ser adotadas nos períodos anuais com início em, ou após, 1º de janeiro de 2023.
 

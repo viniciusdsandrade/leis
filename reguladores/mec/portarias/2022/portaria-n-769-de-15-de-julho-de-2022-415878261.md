@@ -31,4 +31,6 @@ MICHELINE SILVEIRA FORTE
 
 ANEXO (Reconhecimento de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201800925</p></td>      <td rowspan="1" colspan="1"><p>Física</p><p>(Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>44 (quarenta e quatro)</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Pelotas</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Pelotas</p></td>      <td rowspan="1" colspan="1"><p>Campus Universitário s/nº, Capão do Leão/RS</p></td>     </tr>    </tbody>   </table>
+| Nº de ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 201800925 | Física<br>(Bacharelado) | 44 (quarenta e quatro) | Universidade Federal de Pelotas | Universidade Federal de Pelotas | Campus Universitário s/nº, Capão do Leão/RS |

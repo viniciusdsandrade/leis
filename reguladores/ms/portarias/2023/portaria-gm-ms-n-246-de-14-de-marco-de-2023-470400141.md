@@ -49,4 +49,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430160</p></td>      <td rowspan="1" colspan="1"><p>BAGÉ</p></td>      <td rowspan="1" colspan="1"><p>OFICINA ORTOPEDICA</p></td>      <td rowspan="1" colspan="1"><p>2824264</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>FIXA</p></td>      <td rowspan="1" colspan="1"><p>162655</p></td>      <td rowspan="1" colspan="1"><p>82.34 - OFICINA ORTOPEDICA FIXA</p></td>      <td rowspan="1" colspan="1"><p>R$ 648.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 430160 | BAGÉ | OFICINA ORTOPEDICA | 2824264 | ESTADUAL | FIXA | 162655 | 82.34 - OFICINA ORTOPEDICA FIXA | R$ 648.000,00 |

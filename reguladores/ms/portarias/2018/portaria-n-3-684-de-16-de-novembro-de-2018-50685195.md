@@ -29,7 +29,9 @@ Considerando a Nota Técnica nº 251/2018, constante do NUP-SEI 25000.113763/201
 
 **Art. 1º** Fica revogada, por solicitação do proponente, a habilitação da Unidade de Pronto Atendimento (UPA 24h, Porte I Ampliada) do Município de Realeza (PR), constante no Anexo da Portaria nº 1.406/GM/MS, de 5 de julho de 2012, publicada no Diário Oficial da União (DOU) nº 130, de 6 de julho de 2012, Seção 1, página 61, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>PROGRAMA</p></td><td><p>CATEGORIA</p></td><td><p>PORTE</p></td><td><p>PROPOSTA</p></td><td><p>NUP-SEI</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>VALOR DA PROPOSTA (R$)</p></td><td><p>VALOR REPASSADO (R$)</p></td></tr><tr><td><p>PR</p></td><td><p>Realeza</p></td><td><p>2012</p></td><td><p>Ampliada</p></td><td><p>I</p></td><td><p>09158.413000/1120-01</p></td><td><p>25000.113763/2012-92</p></td><td><p>Portaria nº 1.406/GM/MS DOU 5/7/2012</p></td><td><p>35.700,00</p></td><td><p>35.700,00</p></td></tr></table>
+| UF | MUNICÍPIO | PROGRAMA | CATEGORIA | PORTE | PROPOSTA | NUP-SEI | PORTARIA DE HABILITAÇÃO | VALOR DA PROPOSTA (R$) | VALOR REPASSADO (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | Realeza | 2012 | Ampliada | I | 09158.413000/1120-01 | 25000.113763/2012-92 | Portaria nº 1.406/GM/MS DOU 5/7/2012 | 35.700,00 | 35.700,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

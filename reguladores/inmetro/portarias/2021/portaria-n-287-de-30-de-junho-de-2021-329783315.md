@@ -33,11 +33,19 @@ Considerando o que consta no processo SEI nº 0052600.006389/2021-74, resolve:
 
 Quadro 1. Bolsistas Cancelados
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Katherine Santos de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eliana Oliveira de Souza</p></td>      <td rowspan="1" colspan="1"><p>DCT-5A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rosimeiry Belém Dutra Viegas</p></td>      <td rowspan="1" colspan="1"><p>DCT-5A 100%</p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa |
+| --- | --- |
+| Maria Katherine Santos de Oliveira | DCT-3A 100% |
+| Eliana Oliveira de Souza | DCT-5A 100% |
+| Rosimeiry Belém Dutra Viegas | DCT-5A 100% |
 
 Quadro 2. Candidatos para substituição de bolsistas cancelados
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do candidato</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Oneide Silva de Moraes</p></td>      <td rowspan="1" colspan="1"><p>DCT-4B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suelen Cristina de Sousa Lima</p></td>      <td rowspan="1" colspan="1"><p>DCT-4B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vanessa Leal de Queiroz Hermino</p></td>      <td rowspan="1" colspan="1"><p>DCT-4B 100%</p></td>     </tr>    </tbody>   </table>
+| Nome do candidato | Nível da Bolsa |
+| --- | --- |
+| Maria Oneide Silva de Moraes | DCT-4B 100% |
+| Suelen Cristina de Sousa Lima | DCT-4B 100% |
+| Vanessa Leal de Queiroz Hermino | DCT-4B 100% |
 
 **Art. 2º** O período de vigência das bolsas será de 4 (quatro) meses, a contar de 01/07/2021, em conformidade com a vigência das bolsas atualmente implementadas, com possibilidade de renovação mediante aprovação de relatório técnico-científico parcial de atividades a ser apresentado pelos(as) bolsistas, condicionada à disponibilidade orçamentária e financeira do Termo de Execução Descentralizada nº 04/2019/Suframa/Inmetro.
 

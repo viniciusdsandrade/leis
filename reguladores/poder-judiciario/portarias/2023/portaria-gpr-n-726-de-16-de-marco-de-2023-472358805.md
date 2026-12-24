@@ -21,7 +21,10 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar as Funções Comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6550</p></td>      <td rowspan="1" colspan="1"><p>FC-03 do Núcleo de Teleinformação ao Cidadão - NUTIC</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Coordenadoria de Relacionamento com o Usuário - COREU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>6986</p></td>      <td rowspan="1" colspan="1"><p>FC-02 da Secretaria da Ouvidoria-Geral - SEOVG</p></td>      <td rowspan="1" colspan="1"><p>FC-02 do Núcleo de Teleinformação ao Cidadão - NUTIC</p></td>     </tr>    </tbody>   </table>
+| item | código FC | origem (nível, descrição e localização FC) | destino (nível, descrição e localização FC) |
+| --- | --- | --- | --- |
+| 1 | 6550 | FC-03 do Núcleo de Teleinformação ao Cidadão - NUTIC | FC-03 da Coordenadoria de Relacionamento com o Usuário - COREU |
+| 2 | 6986 | FC-02 da Secretaria da Ouvidoria-Geral - SEOVG | FC-02 do Núcleo de Teleinformação ao Cidadão - NUTIC |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

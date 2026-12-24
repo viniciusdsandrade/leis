@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40505/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40505/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40505"
-sha256_texto: "706febf8f3352d2ce3cc57889ba21085c3a5910c5b8f4a74ba2e78fac2344b25"
+sha256_texto: "3dfbc3a79420faff1f6edf5c971eb5ef1cef41dda16015196b56454dc732fafe"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Corat nº 97, de 15 de dezembro de 2006
@@ -81,8 +81,48 @@ Nota: Republicado por ter saído, no DOU de 22-1-2007, Seção 1, pág.7, com in
 
 ## ANEXO I
 
-<table>   <tr>    <td>    <p>Item</p>    </td>    <td>    <p>Código de Receita</p>    </td>    <td>    <p>Especificação    da Receita</p>    </td>   </tr>   <tr>    <td>    <p>1</p>    </td>    <td>    <p>4275</p>    </td>    <td>    <p>CPSSS -    Contribuição Patronal do Servidor Civil</p>    </td>   </tr>   <tr>    <td>    <p>2</p>    </td>    <td>    <p>5530</p>    </td>    <td>    <p>CPSSS -    Contribuição do Pensionista Civil</p>    </td>   </tr>   <tr>    <td>    <p>3</p>    </td>    <td>    <p>7120</p>    </td>    <td>    <p>CPSSS -    Lançamento de Ofício</p>    </td>   </tr>   <tr>    <td>    <p>4</p>    </td>    <td>    <p>8564</p>    </td>    <td>    <p>CPSSS -    Contribuição do Militar na Ativa</p>    </td>   </tr>   <tr>    <td>    <p>5</p>    </td>    <td>    <p>8577</p>    </td>    <td>    <p>CPSSS -    Contribuição do Militar da Reserva ou Reformado e de Pensionista Militar</p>    </td>   </tr>   <tr>    <td>    <p>6</p>    </td>    <td>    <p>8592</p>    </td>    <td>    <p>CPSSS -    Contribuição do Servidor Civil Inativo</p>    </td>   </tr>  </table>
+| Item | Código de Receita | Especificação da Receita |
+| --- | --- | --- |
+| 1 | 4275 | CPSSS - Contribuição Patronal do Servidor Civil |
+| 2 | 5530 | CPSSS - Contribuição do Pensionista Civil |
+| 3 | 7120 | CPSSS - Lançamento de Ofício |
+| 4 | 8564 | CPSSS - Contribuição do Militar na Ativa |
+| 5 | 8577 | CPSSS - Contribuição do Militar da Reserva ou Reformado e de Pensionista Militar |
+| 6 | 8592 | CPSSS - Contribuição do Servidor Civil Inativo |
 
 ## ANEXO II
 
-<table>   <tr>    <td>    <p>Item</p>    </td>    <td>    <p>Código de Receita</p>    </td>    <td>    <p>Especificação    da Receita</p>    </td>   </tr>   <tr>    <td>    <p>1</p>    </td>    <td>    <p>1425</p>    </td>    <td>    <p>Emolumentos    Consulares - PAIS</p>    </td>   </tr>   <tr>    <td>    <p>2</p>    </td>    <td>    <p>1433</p>    </td>    <td>    <p>Emolumentos    da Justiça do Distrito Federal</p>    </td>   </tr>   <tr>    <td>    <p>3</p>    </td>    <td>    <p>1484</p>    </td>    <td>    <p>Taxa    Judicial da Justiça do Distrito Federal</p>    </td>   </tr>   <tr>    <td>    <p>4</p>    </td>    <td>    <p>1492</p>    </td>    <td>    <p>Custas    da Justiça do Distrito Federal</p>    </td>   </tr>   <tr>    <td>    <p>5</p>    </td>    <td>    <p>1572</p>    </td>    <td>    <p>Montepio    Civil</p>    </td>   </tr>   <tr>    <td>    <p>6</p>    </td>    <td>    <p>1635</p>    </td>    <td>    <p>CPSSS -    Contribuição do Servidor Civil Ativo</p>    </td>   </tr>   <tr>    <td>    <p>7</p>    </td>    <td>    <p>1652</p>    </td>    <td>    <p>Taxas    para Certidão Quitação CLT</p>    </td>   </tr>   <tr>    <td>    <p>8</p>    </td>    <td>    <p>2217</p>    </td>    <td>    <p>Juros    Títulos de Renda - Outros</p>    </td>   </tr>   <tr>    <td>    <p>9</p>    </td>    <td>    <p>2321</p>    </td>    <td>    <p>Outras    Receitas Patrimoniais</p>    </td>   </tr>   <tr>    <td>    <p>10</p>    </td>    <td>    <p>2583</p>    </td>    <td>    <p>Multa da    Susep</p>    </td>   </tr>   <tr>    <td>    <p>11</p>    </td>    <td>    <p>2655</p>    </td>    <td>    <p>Cota-Parte    Adicional Frete Renovação Marinha Mercante</p>    </td>   </tr>   <tr>    <td>    <p>12</p>    </td>    <td>    <p>2663</p>    </td>    <td>    <p>Outros    Serviços Administrativos</p>    </td>   </tr>   <tr>    <td>    <p>13</p>    </td>    <td>    <p>3498</p>    </td>    <td>    <p>Indenizações    - Demais</p>    </td>   </tr>   <tr>    <td>    <p>14</p>    </td>    <td>    <p>3607</p>    </td>    <td>    <p>Restituições    - Outras</p>    </td>   </tr>   <tr>    <td>    <p>15</p>    </td>    <td>    <p>4250</p>    </td>    <td>    <p>Aneel -    Parcelas da Reserva Global Reversão</p>    </td>   </tr>   <tr>    <td>    <p>16</p>    </td>    <td>    <p>4298</p>    </td>    <td>    <p>Alienação    Outros Bens Móveis - Outros</p>    </td>   </tr>   <tr>    <td>    <p>17</p>    </td>    <td>    <p>4335</p>    </td>    <td>    <p>Muldi -    Alienação Outros Bens Imóveis-Demais</p>    </td>   </tr>   <tr>    <td>    <p>18</p>    </td>    <td>    <p>4810</p>    </td>    <td>    <p>Ressarcimento    Financeiro (Decreto n<del>º</del> 97459/89)</p>    </td>   </tr>   <tr>    <td>    <p>19</p>    </td>    <td>    <p>5506</p>    </td>    <td>    <p>Outras    Contribuições Econômicas</p>    </td>   </tr>   <tr>    <td>    <p>20</p>    </td>    <td>    <p>6402</p>    </td>    <td>    <p>Multa do    TCU</p>    </td>   </tr>   <tr>    <td>    <p>21</p>    </td>    <td>    <p>7092</p>    </td>    <td>    <p>Juros    Contribuição PSSS (Art.43 Lei n<del>º</del> 9430/96)</p>    </td>   </tr>   <tr>    <td>    <p>22</p>    </td>    <td>    <p>7117</p>    </td>    <td>    <p>Multa    Isolada Contribuição PSSS (Art.43 Lei n<del>º</del> 9430/96)</p>    </td>   </tr>   <tr>    <td>    <p>23</p>    </td>    <td>    <p>7186</p>    </td>    <td>    <p>Multas    Operação do Transporte Rodoviário</p>    </td>   </tr>   <tr>    <td>    <p>24</p>    </td>    <td>    <p>7384</p>    </td>    <td>    <p>Cota-Parte    de Contribuição Sindical - Desvinculação de Receitas da União</p>    </td>   </tr>   <tr>    <td>    <p>25</p>    </td>    <td>    <p>7728</p>    </td>    <td>    <p>Receita    Consignação Pagamento Servidor Público (Art. 12 Decreto n<del>º</del> 2784/98)</p>    </td>   </tr>   <tr>    <td>    <p>26</p>    </td>    <td>    <p>7865</p>    </td>    <td>    <p>Tarifa e    Adicional sobre Passagem Aérea Internacional (MP n<del>º</del> 1792/98)</p>    </td>   </tr>   <tr>    <td>    <p>27</p>    </td>    <td>    <p>8021</p>    </td>    <td>    <p>Porte de    Remessas dos Autos</p>    </td>   </tr>   <tr>    <td>    <p>28</p>    </td>    <td>    <p>8510</p>    </td>    <td>    <p>Multa    Vale Pedágio</p>    </td>   </tr>   <tr>    <td>    <p>29</p>    </td>    <td>    <p>8539</p>    </td>    <td>    <p>Emolumentos    Consulares - Exterior</p>    </td>   </tr>   <tr>    <td>    <p>30</p>    </td>    <td>    <p>8617</p>    </td>    <td>    <p>Receita    Diretamente Arrecadada - STN</p>    </td>   </tr>   <tr>    <td>    <p>31</p>    </td>    <td>    <p>8993</p>    </td>    <td>    <p>Tarifa    Emissão Certificado ( Port ITI n<del>º</del> 12/02)</p>    </td>   </tr>   <tr>    <td>    <p>32</p>    </td>    <td>    <p>9494</p>    </td>    <td>    <p>Outras    Receitas - Capital</p>    </td>   </tr>  </table>
+| Item | Código de Receita | Especificação da Receita |
+| --- | --- | --- |
+| 1 | 1425 | Emolumentos Consulares - PAIS |
+| 2 | 1433 | Emolumentos da Justiça do Distrito Federal |
+| 3 | 1484 | Taxa Judicial da Justiça do Distrito Federal |
+| 4 | 1492 | Custas da Justiça do Distrito Federal |
+| 5 | 1572 | Montepio Civil |
+| 6 | 1635 | CPSSS - Contribuição do Servidor Civil Ativo |
+| 7 | 1652 | Taxas para Certidão Quitação CLT |
+| 8 | 2217 | Juros Títulos de Renda - Outros |
+| 9 | 2321 | Outras Receitas Patrimoniais |
+| 10 | 2583 | Multa da Susep |
+| 11 | 2655 | Cota-Parte Adicional Frete Renovação Marinha Mercante |
+| 12 | 2663 | Outros Serviços Administrativos |
+| 13 | 3498 | Indenizações - Demais |
+| 14 | 3607 | Restituições - Outras |
+| 15 | 4250 | Aneel - Parcelas da Reserva Global Reversão |
+| 16 | 4298 | Alienação Outros Bens Móveis - Outros |
+| 17 | 4335 | Muldi - Alienação Outros Bens Imóveis-Demais |
+| 18 | 4810 | Ressarcimento Financeiro (Decreto n~~º~~ 97459/89) |
+| 19 | 5506 | Outras Contribuições Econômicas |
+| 20 | 6402 | Multa do TCU |
+| 21 | 7092 | Juros Contribuição PSSS (Art.43 Lei n~~º~~ 9430/96) |
+| 22 | 7117 | Multa Isolada Contribuição PSSS (Art.43 Lei n~~º~~ 9430/96) |
+| 23 | 7186 | Multas Operação do Transporte Rodoviário |
+| 24 | 7384 | Cota-Parte de Contribuição Sindical - Desvinculação de Receitas da União |
+| 25 | 7728 | Receita Consignação Pagamento Servidor Público (Art. 12 Decreto n~~º~~ 2784/98) |
+| 26 | 7865 | Tarifa e Adicional sobre Passagem Aérea Internacional (MP n~~º~~ 1792/98) |
+| 27 | 8021 | Porte de Remessas dos Autos |
+| 28 | 8510 | Multa Vale Pedágio |
+| 29 | 8539 | Emolumentos Consulares - Exterior |
+| 30 | 8617 | Receita Diretamente Arrecadada - STN |
+| 31 | 8993 | Tarifa Emissão Certificado ( Port ITI n~~º~~ 12/02) |
+| 32 | 9494 | Outras Receitas - Capital |

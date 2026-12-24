@@ -41,7 +41,10 @@ Considerando a necessidade de estruturação das Centrais de Regulação do Aces
 
 **Art. 1º** Fica habilitado Município de Ponta Grossa (PR) a receber incentivo financeiro de investimento e de custeio (reforma), destinado à implantação e/ou implementação das Centrais de Regulação de Consultas e Exames e das Centrais de Regulação de Internações Hospitalares e implementação de Unidade Solicitante no âmbito do Sistema Único de Saúde - SUS, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Entidade</p></td><td><p>Estados/Municípios</p></td><td><p>Investimento</p><p>Valor (R$)</p></td></tr><tr><td><p>PR</p></td><td><p>411990</p></td><td><p>SMS</p></td><td><p>PONTA GROSSA</p></td><td><p>327.285,27</p></td></tr><tr><td><p>TOTAL</p></td><td><p>327.285,27</p></td></tr></table>
+| UF | IBGE | Entidade | Estados/Municípios | Investimento<br>Valor (R$) |
+| --- | --- | --- | --- | --- |
+| PR | 411990 | SMS | PONTA GROSSA | 327.285,27 |
+| TOTAL | 327.285,27 |  |  |  |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias à transferência dos recursos financeiros de que trata esta Portaria, considerando o disposto no § 1 do art. 8º da Portaria nº 2.923/GM/MS, 28 de novembro de 2013.
 

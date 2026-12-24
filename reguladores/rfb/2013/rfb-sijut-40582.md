@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40582/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40582/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40582"
-sha256_texto: "91da7bce9c0297c24de4fc3b2e56ce968391e4927c49e8302f3e7d4a81552321"
+sha256_texto: "a17c3d309aa00b629f61d76b93eaadb9bf3b474076da9c2badfa87c3d706f4de"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 32, de 27 de março de 2013
@@ -35,4 +35,21 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>CASARAO</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>FORNOV    MARACUJA</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>FORNOV    BLUEBERRY</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>FORNOV CITRUS</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>FORNOV RED FRUITS</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>FORNOV</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2208.60.00</p>    </td>    <td>    <p>L</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>JURAVIDA    SHOW DO NORTE</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>BOITE    SHOW MENTA</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>I</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>BOITE    SHOW LIMAO</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>BOITE    SHOW PEPPERMINT</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>I</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>BOITE    SHOW CANELA</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>BOITE    SHOW FOGO BRASIL</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>I</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>BOITE    SHOW</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>I</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>FIORELLO</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>FIORELLO    RED</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>12.808.338/0001-53</p>    </td>    <td>    <p>CHUPA    CABRA</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90 Ex 01</p>    </td>    <td>    <p>H</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 12.808.338/0001-53 | CASARAO | De 671ml até 1000ml | 2206.00.90 | D |
+| 12.808.338/0001-53 | FORNOV MARACUJA | De 671ml até 1000ml | 2206.00.90 | D |
+| 12.808.338/0001-53 | FORNOV BLUEBERRY | De 671ml até 1000ml | 2206.00.90 | D |
+| 12.808.338/0001-53 | FORNOV CITRUS | De 671ml até 1000ml | 2206.00.90 | D |
+| 12.808.338/0001-53 | FORNOV RED FRUITS | De 671ml até 1000ml | 2206.00.90 | D |
+| 12.808.338/0001-53 | FORNOV | De 671ml até 1000ml | 2208.60.00 | L |
+| 12.808.338/0001-53 | JURAVIDA SHOW DO NORTE | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 12.808.338/0001-53 | BOITE SHOW MENTA | De 671ml até 1000ml | 2206.00.90 Ex 01 | I |
+| 12.808.338/0001-53 | BOITE SHOW LIMAO | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 12.808.338/0001-53 | BOITE SHOW PEPPERMINT | De 671ml até 1000ml | 2206.00.90 Ex 01 | I |
+| 12.808.338/0001-53 | BOITE SHOW CANELA | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 12.808.338/0001-53 | BOITE SHOW FOGO BRASIL | De 671ml até 1000ml | 2206.00.90 Ex 01 | I |
+| 12.808.338/0001-53 | BOITE SHOW | De 671ml até 1000ml | 2206.00.90 Ex 01 | I |
+| 12.808.338/0001-53 | FIORELLO | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 12.808.338/0001-53 | FIORELLO RED | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 12.808.338/0001-53 | CHUPA CABRA | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |

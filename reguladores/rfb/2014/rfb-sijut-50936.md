@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50936/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50936/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50936"
-sha256_texto: "fc89c52b5cf0d6f44290e05ca0dce649243f133c580326eb878783577b8d9e78"
+sha256_texto: "0e77218f7abaf68d85fa50a0bde1a46cb8c7c9b776566e97b2cf4542ea7d3dba"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 13, de 20 de março de 2014
@@ -25,7 +25,9 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 Art.1º.- Inscrita no Registro Especial sob o nº 06104/181, a empresa BERLIM AGROPECUÁRIA LTDA, CNPJ 07.493.825/0001-34, situada na Fazenda Santa Bárbara, s/nº, Zona Rural, Dom Silvério - MG, não alcançando este registro qualquer outro estabelecimento da mesma empresa, que exerce a atividade de engarrafador de aguardente de cana da marca comercial e em recipiente abaixo discriminado:
 
-<table>  	<colgroup></colgroup>  	<colgroup></colgroup>  	<tr>  		<td>MARCA COMERCIAL</td>  		<td>CAPACIDADE DO RECIPIENTE (ml)</td>  	</tr>  	<tr>  		<td>J5</td>  		<td>700</td>  	</tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE (ml) |
+| --- | --- |
+| J5 | 700 |
 
 **Art. 2º** - O estabelecimento acima deverá cumprir as obrigações citadas na IN/RFB nº 1.432/2013, sob pena de suspensão ou cancelamento da inscrição.
 

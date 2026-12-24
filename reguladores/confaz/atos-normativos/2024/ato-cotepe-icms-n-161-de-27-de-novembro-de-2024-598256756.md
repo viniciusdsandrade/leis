@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>37.543.498/0002-20</p></td>      <td rowspan="1" colspan="1"><p>15.041.30-7</p></td>      <td rowspan="1" colspan="1"><p>VOQEN ENERGIA LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>31</td><td>RJ</td><td>37.543.498/0002-20</td><td>15.041.30-7</td><td>VOQEN ENERGIA LTDA.</td></tr>
+</table>
 
 ".
 

@@ -23,7 +23,12 @@ O SECRETÁRIO DE EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA DO MINISTÉRIO DA EDUCA�
 
 **Art. 1º** Estabelecer o valor a ser empenhado e transferido pelo Fundo Nacional de Desenvolvimento da Educação (FNDE), conforme quadro abaixo, à instituição de ensino que teve o projeto piloto aprovado para o fomento à implementação do itinerário da formação técnica e profissional no Novo Ensino Médio. O valor a ser repassado é referente à execução da oferta de cursos técnicos e de formação inicial e continuada ou qualificação profissional na ação da Bolsa-Formação, prevista na Lei nº 12.513, de 26 de outubro de 2011:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>Secretaria de Estado de Educação do Distrito Federal</p></td>      <td rowspan="1" colspan="1"><p>00.394.676/0001-07</p></td>      <td rowspan="1" colspan="1"><p>23000.031192/2021-34</p></td>      <td rowspan="1" colspan="1"><p>R$ 184.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 184.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>Instituição</td><td>CNPJ</td><td>Processo</td><td>Total</td></tr>
+<tr><td>DF</td><td>Secretaria de Estado de Educação do Distrito Federal</td><td>00.394.676/0001-07</td><td>23000.031192/2021-34</td><td>R$ 184.000,00</td></tr>
+<tr><td colspan="4">Total</td><td>R$ 184.000,00</td></tr>
+</table>
 
 **Art. 2º** O empenho e a transferência de que se tratam o art. 1º desta Portaria deverão ser emitidos à conta da Classificação Funcional Programática: 12.363.5012.21B4.26298.0001 - Apoio à Formação Profissional e Tecnológica - Plano Interno LFP06M1905N Novos Caminhos - Vagas - transferência estados e municípios, Plano Orçamentário 0002.
 

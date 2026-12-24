@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47234/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47234/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47234"
-sha256_texto: "2c5a476496650781e3453437871ea2e52f608b2f4517f53d5e166a996aaaf123"
+sha256_texto: "aaae4747485dc2acaa1a79121054a306c8626180def7c0d5d5407882e0f947f6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 67, de 22 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>02.309.486/0001-70 </p>    </td>    <td>    <p>PLANALTO CONSERVAÇÃO DE    IMÓVEIS E SERVIÇOS LTDA </p>    </td>    <td>    <p>10580.729.277/2013-11 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 02.309.486/0001-70 | PLANALTO CONSERVAÇÃO DE IMÓVEIS E SERVIÇOS LTDA | 10580.729.277/2013-11 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

@@ -33,4 +33,119 @@ O MINISTRO DE ESTADO DA INFRAESTRUTURA, no uso da competência que lhe foi deleg
 
 TARCISIO GOMES DE FREITAS
 
-<table><tr></tr><tr><td><p>ANEXO I - Porto de Areia Branca - Terrestre + canal de acesso</p></td></tr><tr><td><p>Vértices</p></td><td><p>Coordenadas geodésicas (SIRGAS 2000)</p></td></tr><tr><td></td><td><p>Latitude</p></td><td><p>Longitude</p></td></tr><tr><td><p>ARE-001</p></td><td><p>-4,9411387°</p></td><td><p>-37,1524767°</p></td></tr><tr><td><p>ARE-002</p></td><td><p>-4,9377815°</p></td><td><p>-37,1542622°</p></td></tr><tr><td><p>ARE-003</p></td><td><p>-4,9186457°</p></td><td><p>-37,1566740°</p></td></tr><tr><td><p>ARE-004</p></td><td><p>-4,9186479°</p></td><td><p>-37,1592818°</p></td></tr><tr><td><p>ARE-005</p></td><td><p>-4,9379828°</p></td><td><p>-37,1573201°</p></td></tr><tr><td><p>ARE-006</p></td><td><p>-4,9433592°</p></td><td><p>-37,1544983°</p></td></tr><tr><td><p>ARE-007</p></td><td><p>-4,9469506°</p></td><td><p>-37,1457228°</p></td></tr><tr><td><p>ARE-008</p></td><td><p>-4,9489433°</p></td><td><p>-37,1418617°</p></td></tr><tr><td><p>ARE-009</p></td><td><p>-4,9512964°</p></td><td><p>-37,1401786°</p></td></tr><tr><td><p>ARE-010</p></td><td><p>-4,9536019°</p></td><td><p>-37,1397169°</p></td></tr><tr><td><p>ARE-011</p></td><td><p>-4,9564342°</p></td><td><p>-37,1402510°</p></td></tr><tr><td><p>ARE-012</p></td><td><p>-4,9590285°</p></td><td><p>-37,1413253°</p></td></tr><tr><td><p>ARE-013</p></td><td><p>-4,9606828°</p></td><td><p>-37,1379926°</p></td></tr><tr><td><p>ARE-014</p></td><td><p>-4,9606883°</p></td><td><p>-37,1372905°</p></td></tr><tr><td><p>ARE-015</p></td><td><p>-4,9604695°</p></td><td><p>-37,1370267°</p></td></tr><tr><td><p>ARE-016</p></td><td><p>-4,9597228°</p></td><td><p>-37,1369242°</p></td></tr><tr><td><p>ARE-017</p></td><td><p>-4,9590346°</p></td><td><p>-37,1366337°</p></td></tr><tr><td><p>ARE-018</p></td><td><p>-4,9579903°</p></td><td><p>-37,1383292°</p></td></tr><tr><td><p>ARE-019</p></td><td><p>-4,9575254°</p></td><td><p>-37,1380715°</p></td></tr><tr><td><p>ARE-020</p></td><td><p>-4,9570945°</p></td><td><p>-37,1378724°</p></td></tr><tr><td><p>ARE-021</p></td><td><p>-4,9566456°</p></td><td><p>-37,1376774°</p></td></tr><tr><td><p>ARE-022</p></td><td><p>-4,9562580°</p></td><td><p>-37,1375241°</p></td></tr><tr><td><p>ARE-023</p></td><td><p>-4,9559350°</p></td><td><p>-37,1373943°</p></td></tr><tr><td><p>ARE-024</p></td><td><p>-4,9556113°</p></td><td><p>-37,1372713°</p></td></tr><tr><td><p>ARE-025</p></td><td><p>-4,9553829°</p></td><td><p>-37,1371790°</p></td></tr><tr><td><p>ARE-026</p></td><td><p>-4,9551372°</p></td><td><p>-37,1370800°</p></td></tr><tr><td><p>ARE-027</p></td><td><p>-4,9547896°</p></td><td><p>-37,1369748°</p></td></tr><tr><td><p>ARE-028</p></td><td><p>-4,9543169°</p></td><td><p>-37,1368244°</p></td></tr><tr><td><p>ARE-029</p></td><td><p>-4,9540810°</p></td><td><p>-37,1367484°</p></td></tr><tr><td><p>ARE-030</p></td><td><p>-4,9537410°</p></td><td><p>-37,1366498°</p></td></tr><tr><td><p>ARE-031</p></td><td><p>-4,9530273°</p></td><td><p>-37,1366933°</p></td></tr><tr><td><p>ARE-032</p></td><td><p>-4,9528995°</p></td><td><p>-37,1367134°</p></td></tr><tr><td><p>ARE-033</p></td><td><p>-4,9524582°</p></td><td><p>-37,1367447°</p></td></tr><tr><td><p>ARE-034</p></td><td><p>-4,9520872°</p></td><td><p>-37,1368459°</p></td></tr><tr><td><p>ARE-035</p></td><td><p>-4,9516853°</p></td><td><p>-37,1368981°</p></td></tr><tr><td><p>ARE-036</p></td><td><p>-4,9510590°</p></td><td><p>-37,1368320°</p></td></tr><tr><td><p>ARE-037</p></td><td><p>-4,9504536°</p></td><td><p>-37,1369743°</p></td></tr><tr><td><p>ARE-038</p></td><td><p>-4,9488408°</p></td><td><p>-37,1373761°</p></td></tr><tr><td><p>ARE-039</p></td><td><p>-4,9471818°</p></td><td><p>-37,1381148°</p></td></tr><tr><td><p>ARE-040</p></td><td><p>-4,9462205°</p></td><td><p>-37,1386269°</p></td></tr><tr><td><p>ARE-041</p></td><td><p>-4,9455155°</p></td><td><p>-37,1393426°</p></td></tr><tr><td><p>ARE-042</p></td><td><p>-4,9443170°</p></td><td><p>-37,1405783°</p></td></tr><tr><td><p>ARE-043</p></td><td><p>-4,9432643°</p></td><td><p>-37,1421060°</p></td></tr><tr><td><p>ARE-044</p></td><td><p>-4,9429204°</p></td><td><p>-37,1431186°</p></td></tr><tr><td><p>ARE-045</p></td><td><p>-4,9427144°</p></td><td><p>-37,1440260°</p></td></tr><tr><td><p>ARE-046</p></td><td><p>-4,9426593°</p></td><td><p>-37,1448502°</p></td></tr><tr><td><p>ARE-047</p></td><td><p>-4,9423245°</p></td><td><p>-37,1463519°</p></td></tr><tr><td><p>ARE-048</p></td><td><p>-4,9420013°</p></td><td><p>-37,1473765°</p></td></tr><tr><td><p>ARE-049</p></td><td><p>-4,9418797°</p></td><td><p>-37,1482499°</p></td></tr><tr><td><p>ARE-050</p></td><td><p>-4,9418728°</p></td><td><p>-37,1490115°</p></td></tr><tr><td><p>ARE-051</p></td><td><p>-4,9421819°</p></td><td><p>-37,1501104°</p></td></tr><tr><td><p>ANEXO II - TERMISA - Terrestre + canal de acesso</p></td></tr><tr><td><p>Vértices</p></td><td><p>Coordenadas geodésicas (SIRGAS 2000)</p></td></tr><tr><td></td><td><p>Latitude</p></td><td><p>Longitude</p></td></tr><tr><td><p>ARE-052</p></td><td><p>-4,8161115°</p></td><td><p>-37,0445978°</p></td></tr><tr><td><p>ARE-053</p></td><td><p>-4,8165643°</p></td><td><p>-37,0460250°</p></td></tr><tr><td><p>ARE-054</p></td><td><p>-4,8219583°</p></td><td><p>-37,0443016°</p></td></tr><tr><td><p>ARE-055</p></td><td><p>-4,8219583°</p></td><td><p>-37,0461891°</p></td></tr><tr><td><p>ARE-056</p></td><td><p>-4,8291442°</p></td><td><p>-37,0461891°</p></td></tr><tr><td><p>ARE-057</p></td><td><p>-4,8291442°</p></td><td><p>-37,0356463°</p></td></tr><tr><td><p>ARE-058</p></td><td><p>-4,8249045°</p></td><td><p>-37,0301061°</p></td></tr><tr><td><p>ARE-059</p></td><td><p>-4,8160314°</p></td><td><p>-37,0126254°</p></td></tr><tr><td><p>ARE-060</p></td><td><p>-4,8137496°</p></td><td><p>-37,0084031°</p></td></tr><tr><td><p>ARE-061</p></td><td><p>-4,8112337°</p></td><td><p>-37,0034241°</p></td></tr><tr><td><p>ARE-062</p></td><td><p>-4,7944574°</p></td><td><p>-36,9896704°</p></td></tr><tr><td><p>ARE-063</p></td><td><p>-4,7879020°</p></td><td><p>-36,9862390°</p></td></tr><tr><td><p>ARE-064</p></td><td><p>-4,7773388°</p></td><td><p>-36,9752680°</p></td></tr><tr><td><p>ARE-065</p></td><td><p>-4,7686023°</p></td><td><p>-36,9721531°</p></td></tr><tr><td><p>ARE-066</p></td><td><p>-4,7622170°</p></td><td><p>-36,9676087°</p></td></tr><tr><td><p>ARE-067</p></td><td><p>-4,7520890°</p></td><td><p>-36,9550513°</p></td></tr><tr><td><p>ARE-068</p></td><td><p>-4,7428477°</p></td><td><p>-36,9436906°</p></td></tr><tr><td><p>ARE-069</p></td><td><p>-4,7280043°</p></td><td><p>-36,9255747°</p></td></tr><tr><td><p>ARE-070</p></td><td><p>-4,7270274°</p></td><td><p>-36,9250251°</p></td></tr><tr><td><p>ARE-071</p></td><td><p>-4,7260268°</p></td><td><p>-36,9251448°</p></td></tr><tr><td><p>ARE-072</p></td><td><p>-4,7253599°</p></td><td><p>-36,9258382°</p></td></tr><tr><td><p>ARE-073</p></td><td><p>-4,7252171°</p></td><td><p>-36,9263881°</p></td></tr><tr><td><p>ARE-074</p></td><td><p>-4,7252648°</p></td><td><p>-36,9270574°</p></td></tr><tr><td><p>ARE-075</p></td><td><p>-4,7259321°</p></td><td><p>-36,9279657°</p></td></tr><tr><td><p>ARE-076</p></td><td><p>-4,7333888°</p></td><td><p>-36,9370937°</p></td></tr><tr><td><p>ARE-077</p></td><td><p>-4,7521076°</p></td><td><p>-36,9584786°</p></td></tr><tr><td><p>ARE-078</p></td><td><p>-4,7595535°</p></td><td><p>-36,9676908°</p></td></tr><tr><td><p>ARE-079</p></td><td><p>-4,7631513°</p></td><td><p>-36,9739768°</p></td></tr><tr><td><p>ARE-080</p></td><td><p>-4,7969088°</p></td><td><p>-37,0037053°</p></td></tr><tr><td><p>ARE-081</p></td><td><p>-4,8008700°</p></td><td><p>-37,0067018°</p></td></tr><tr><td><p>ARE-082</p></td><td><p>-4,8063195°</p></td><td><p>-37,0109712°</p></td></tr><tr><td><p>ARE-083</p></td><td><p>-4,8220681°</p></td><td><p>-37,0307082°</p></td></tr><tr><td><p>ARE-084</p></td><td><p>-4,8259395°</p></td><td><p>-37,0373326°</p></td></tr><tr><td><p>ARE-085</p></td><td><p>-4,8219583°</p></td><td><p>-37,0408667°</p></td></tr><tr><td><p>ARE-086</p></td><td><p>-4,8219583°</p></td><td><p>-37,0433928°</p></td></tr><tr><td><p>ARE-087</p></td><td><p>-4,8188725°</p></td><td><p>-37,0443785°</p></td></tr><tr><td><p>ARE-088</p></td><td><p>-4,8186816°</p></td><td><p>-37,0437767°</p></td></tr><tr><td><p>ANEXO III - Fundeadouro 1 - Para navios de qualquer valor de arqueação bruta aguardando visita das autoridades portuárias ou atracação, em reparos ou de quarentena</p></td></tr><tr><td><p>Vértices</p></td><td><p>Coordenadas geodésicas (SIRGAS 2000)</p></td></tr><tr><td></td><td><p>Latitude</p></td><td><p>Longitude</p></td></tr><tr><td><p>ARE-089</p></td><td><p>-4,8217001°</p></td><td><p>-37,0483777°</p></td></tr><tr><td><p>ARE-090</p></td><td><p>-4,8217001°</p></td><td><p>-37,0633290°</p></td></tr><tr><td><p>ARE-091</p></td><td><p>-4,8300649°</p></td><td><p>-37,0633290°</p></td></tr><tr><td><p>ARE-092</p></td><td><p>-4,8300649°</p></td><td><p>-37,0483777°</p></td></tr><tr><td><p>ANEXO IV - Fundeadouro 2 - Para navios com calado de até 6,71 m (22 pés) que vão receber sal diretamente das barcaças, quando o terminal não estiver operando</p></td></tr><tr><td><p>Vértices</p></td><td><p>Coordenadas geodésicas (SIRGAS 2000)</p></td></tr><tr><td></td><td><p>Latitude</p></td><td><p>Longitude</p></td></tr><tr><td><p>ARE-093</p></td><td><p>-4,8535012°</p></td><td><p>-37,0609958°</p></td></tr><tr><td><p>ARE-094</p></td><td><p>-4,8535012°</p></td><td><p>-37,0810127°</p></td></tr><tr><td><p>ARE-095</p></td><td><p>-4,8666526°</p></td><td><p>-37,0810127°</p></td></tr><tr><td><p>ARE-096</p></td><td><p>-4,8666526°</p></td><td><p>-37,0609958°</p></td></tr><tr><td><p>ANEXO V - Fundeadouro 3 - Para navios com calado até 3,66 m (12 pés) que vão receber sal diretamente das barcaças, quando o terminal não estiver operando, e para embarcações de esporte e recreio</p></td></tr><tr><td><p>Vértices</p></td><td><p>Coordenadas geodésicas (SIRGAS 2000)</p></td></tr><tr><td></td><td><p>Latitude</p></td><td><p>Longitude</p></td></tr><tr><td><p>ARE-097</p></td><td><p>-4,9000432°</p></td><td><p>-37,1233312°</p></td></tr><tr><td><p>ARE-098</p></td><td><p>-4,9000432°</p></td><td><p>-37,1366946°</p></td></tr><tr><td><p>ARE-099</p></td><td><p>-4,9048678°</p></td><td><p>-37,1366946°</p></td></tr><tr><td><p>ARE-100</p></td><td><p>-4,9048678°</p></td><td><p>-37,1233312°</p></td></tr></table>
+| ANEXO I - Porto de Areia Branca - Terrestre + canal de acesso |  |  |
+| --- | --- | --- |
+| Vértices | Coordenadas geodésicas (SIRGAS 2000) |  |
+|  | Latitude | Longitude |
+| ARE-001 | -4,9411387° | -37,1524767° |
+| ARE-002 | -4,9377815° | -37,1542622° |
+| ARE-003 | -4,9186457° | -37,1566740° |
+| ARE-004 | -4,9186479° | -37,1592818° |
+| ARE-005 | -4,9379828° | -37,1573201° |
+| ARE-006 | -4,9433592° | -37,1544983° |
+| ARE-007 | -4,9469506° | -37,1457228° |
+| ARE-008 | -4,9489433° | -37,1418617° |
+| ARE-009 | -4,9512964° | -37,1401786° |
+| ARE-010 | -4,9536019° | -37,1397169° |
+| ARE-011 | -4,9564342° | -37,1402510° |
+| ARE-012 | -4,9590285° | -37,1413253° |
+| ARE-013 | -4,9606828° | -37,1379926° |
+| ARE-014 | -4,9606883° | -37,1372905° |
+| ARE-015 | -4,9604695° | -37,1370267° |
+| ARE-016 | -4,9597228° | -37,1369242° |
+| ARE-017 | -4,9590346° | -37,1366337° |
+| ARE-018 | -4,9579903° | -37,1383292° |
+| ARE-019 | -4,9575254° | -37,1380715° |
+| ARE-020 | -4,9570945° | -37,1378724° |
+| ARE-021 | -4,9566456° | -37,1376774° |
+| ARE-022 | -4,9562580° | -37,1375241° |
+| ARE-023 | -4,9559350° | -37,1373943° |
+| ARE-024 | -4,9556113° | -37,1372713° |
+| ARE-025 | -4,9553829° | -37,1371790° |
+| ARE-026 | -4,9551372° | -37,1370800° |
+| ARE-027 | -4,9547896° | -37,1369748° |
+| ARE-028 | -4,9543169° | -37,1368244° |
+| ARE-029 | -4,9540810° | -37,1367484° |
+| ARE-030 | -4,9537410° | -37,1366498° |
+| ARE-031 | -4,9530273° | -37,1366933° |
+| ARE-032 | -4,9528995° | -37,1367134° |
+| ARE-033 | -4,9524582° | -37,1367447° |
+| ARE-034 | -4,9520872° | -37,1368459° |
+| ARE-035 | -4,9516853° | -37,1368981° |
+| ARE-036 | -4,9510590° | -37,1368320° |
+| ARE-037 | -4,9504536° | -37,1369743° |
+| ARE-038 | -4,9488408° | -37,1373761° |
+| ARE-039 | -4,9471818° | -37,1381148° |
+| ARE-040 | -4,9462205° | -37,1386269° |
+| ARE-041 | -4,9455155° | -37,1393426° |
+| ARE-042 | -4,9443170° | -37,1405783° |
+| ARE-043 | -4,9432643° | -37,1421060° |
+| ARE-044 | -4,9429204° | -37,1431186° |
+| ARE-045 | -4,9427144° | -37,1440260° |
+| ARE-046 | -4,9426593° | -37,1448502° |
+| ARE-047 | -4,9423245° | -37,1463519° |
+| ARE-048 | -4,9420013° | -37,1473765° |
+| ARE-049 | -4,9418797° | -37,1482499° |
+| ARE-050 | -4,9418728° | -37,1490115° |
+| ARE-051 | -4,9421819° | -37,1501104° |
+| ANEXO II - TERMISA - Terrestre + canal de acesso |  |  |
+| Vértices | Coordenadas geodésicas (SIRGAS 2000) |  |
+|  | Latitude | Longitude |
+| ARE-052 | -4,8161115° | -37,0445978° |
+| ARE-053 | -4,8165643° | -37,0460250° |
+| ARE-054 | -4,8219583° | -37,0443016° |
+| ARE-055 | -4,8219583° | -37,0461891° |
+| ARE-056 | -4,8291442° | -37,0461891° |
+| ARE-057 | -4,8291442° | -37,0356463° |
+| ARE-058 | -4,8249045° | -37,0301061° |
+| ARE-059 | -4,8160314° | -37,0126254° |
+| ARE-060 | -4,8137496° | -37,0084031° |
+| ARE-061 | -4,8112337° | -37,0034241° |
+| ARE-062 | -4,7944574° | -36,9896704° |
+| ARE-063 | -4,7879020° | -36,9862390° |
+| ARE-064 | -4,7773388° | -36,9752680° |
+| ARE-065 | -4,7686023° | -36,9721531° |
+| ARE-066 | -4,7622170° | -36,9676087° |
+| ARE-067 | -4,7520890° | -36,9550513° |
+| ARE-068 | -4,7428477° | -36,9436906° |
+| ARE-069 | -4,7280043° | -36,9255747° |
+| ARE-070 | -4,7270274° | -36,9250251° |
+| ARE-071 | -4,7260268° | -36,9251448° |
+| ARE-072 | -4,7253599° | -36,9258382° |
+| ARE-073 | -4,7252171° | -36,9263881° |
+| ARE-074 | -4,7252648° | -36,9270574° |
+| ARE-075 | -4,7259321° | -36,9279657° |
+| ARE-076 | -4,7333888° | -36,9370937° |
+| ARE-077 | -4,7521076° | -36,9584786° |
+| ARE-078 | -4,7595535° | -36,9676908° |
+| ARE-079 | -4,7631513° | -36,9739768° |
+| ARE-080 | -4,7969088° | -37,0037053° |
+| ARE-081 | -4,8008700° | -37,0067018° |
+| ARE-082 | -4,8063195° | -37,0109712° |
+| ARE-083 | -4,8220681° | -37,0307082° |
+| ARE-084 | -4,8259395° | -37,0373326° |
+| ARE-085 | -4,8219583° | -37,0408667° |
+| ARE-086 | -4,8219583° | -37,0433928° |
+| ARE-087 | -4,8188725° | -37,0443785° |
+| ARE-088 | -4,8186816° | -37,0437767° |
+| ANEXO III - Fundeadouro 1 - Para navios de qualquer valor de arqueação bruta aguardando visita das autoridades portuárias ou atracação, em reparos ou de quarentena |  |  |
+| Vértices | Coordenadas geodésicas (SIRGAS 2000) |  |
+|  | Latitude | Longitude |
+| ARE-089 | -4,8217001° | -37,0483777° |
+| ARE-090 | -4,8217001° | -37,0633290° |
+| ARE-091 | -4,8300649° | -37,0633290° |
+| ARE-092 | -4,8300649° | -37,0483777° |
+| ANEXO IV - Fundeadouro 2 - Para navios com calado de até 6,71 m (22 pés) que vão receber sal diretamente das barcaças, quando o terminal não estiver operando |  |  |
+| Vértices | Coordenadas geodésicas (SIRGAS 2000) |  |
+|  | Latitude | Longitude |
+| ARE-093 | -4,8535012° | -37,0609958° |
+| ARE-094 | -4,8535012° | -37,0810127° |
+| ARE-095 | -4,8666526° | -37,0810127° |
+| ARE-096 | -4,8666526° | -37,0609958° |
+| ANEXO V - Fundeadouro 3 - Para navios com calado até 3,66 m (12 pés) que vão receber sal diretamente das barcaças, quando o terminal não estiver operando, e para embarcações de esporte e recreio |  |  |
+| Vértices | Coordenadas geodésicas (SIRGAS 2000) |  |
+|  | Latitude | Longitude |
+| ARE-097 | -4,9000432° | -37,1233312° |
+| ARE-098 | -4,9000432° | -37,1366946° |
+| ARE-099 | -4,9048678° | -37,1366946° |
+| ARE-100 | -4,9048678° | -37,1233312° |

@@ -41,7 +41,15 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 02 22 SP 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericórdia de Marília</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 52.049.244/0001-62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2083116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Vicente Ferreira, nº 828, Bairro: Cascata, Marília/SP, CEP: 17.515-900.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 02 22 SP 02
+
+I - denominação: Irmandade da Santa Casa de Misericórdia de Marília
+
+II - CNPJ: 52.049.244/0001-62
+
+III - CNES: 2083116
+
+IV - endereço: Avenida Vicente Ferreira, nº 828, Bairro: Cascata, Marília/SP, CEP: 17.515-900.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,23 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 22 SP 21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Francisco Antonio Sergi Filho, cirurgião do aparelho digestivo, CRM 146990 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Juan Rafael Brañez Pereira, cirurgião do aparelho digestivo, CRM 131363 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Leonardo Toledo Mota, cirurgião geral, CRM 103122 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Beimar Edmundo Zeballos Sempertegui, cirurgião geral, CRM 132247 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Fernanda Ribeiro Danziere, cirurgiã geral, CRM 155698 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Regina Gomes dos Santos, gastroenterologista, CRM 84691 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Teofilo Augusto Araujo Tiradentes, anestesiologista, CRM 159664 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Victor Cappia, anestesiologista, CRM 145178 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 22 SP 21
+
+I - responsável técnico: Francisco Antonio Sergi Filho, cirurgião do aparelho digestivo, CRM 146990 - SP;
+
+II - membro: Juan Rafael Brañez Pereira, cirurgião do aparelho digestivo, CRM 131363 - SP;
+
+III - membro: Leonardo Toledo Mota, cirurgião geral, CRM 103122 - SP;
+
+IV - membro: Beimar Edmundo Zeballos Sempertegui, cirurgião geral, CRM 132247 - SP;
+
+V - membro: Fernanda Ribeiro Danziere, cirurgiã geral, CRM 155698 - SP;
+
+VI - membro: Regina Gomes dos Santos, gastroenterologista, CRM 84691 - SP;
+
+VII - membro: Teofilo Augusto Araujo Tiradentes, anestesiologista, CRM 159664 - SP;
+
+VIII - membro: Victor Cappia, anestesiologista, CRM 145178 - SP.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

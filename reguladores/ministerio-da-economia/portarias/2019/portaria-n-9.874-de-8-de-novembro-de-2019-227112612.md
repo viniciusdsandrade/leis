@@ -31,7 +31,12 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>55000</p></td><td><p>Ministério da Cidadania</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>21.350.000</p></td><td><p>21.350.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>21.350.000</p></td><td><p>21.350.000</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 55000 | Ministério da Cidadania | 0 | 0 | 0 | 21.350.000 | 21.350.000 |
+| TOTAL |  | 0 | 0 | 0 | 21.350.000 | 21.350.000 |
 
 ## ANEXO II — ACRÉSCIMO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO
 
@@ -39,4 +44,9 @@ R$ 1,00
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>55000</p></td><td><p>Ministério da Cidadania</p></td><td><p>21.350.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>21.350.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>21.350.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>21.350.000</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 55000 | Ministério da Cidadania | 21.350.000 | 0 | 0 | 0 | 21.350.000 |
+| TOTAL |  | 21.350.000 | 0 | 0 | 0 | 21.350.000 |

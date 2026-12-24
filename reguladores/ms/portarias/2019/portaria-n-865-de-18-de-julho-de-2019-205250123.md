@@ -35,7 +35,13 @@ NÍVEL A: 24.26
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital de Clínicas Universidade Federal do Paraná</p></td></tr><tr><td><p>II - CNPJ: 75.095.679/0002-20</p></td></tr><tr><td><p>III - CNES: 2384299</p></td></tr><tr><td><p>IV - endereço: Rua General Carneiro, n° 181, Bairro: Centro, Curitiba/PR, CEP: 80.060-900.</p></td></tr></table>
+I - denominação: Hospital de Clínicas Universidade Federal do Paraná
+
+II - CNPJ: 75.095.679/0002-20
+
+III - CNES: 2384299
+
+IV - endereço: Rua General Carneiro, n° 181, Bairro: Centro, Curitiba/PR, CEP: 80.060-900.
 
 **Art. 2º** A classificação concedida para estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

@@ -39,17 +39,41 @@ QUALIDOT NÍVEL B: 24.32
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: SPDM Associação Paulista para o Desenvolvimento da Medicina - Hospital São Paulo Hospital de Ensino da Unifesp São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 61.699.567/0001-92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2077485</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Napoleão de Barros, nº 715, Bairro: Vila Clementino, São Paulo/SP, CEP: 04.024-002.</p></td>     </tr>    </tbody>   </table>
+I - denominação: SPDM Associação Paulista para o Desenvolvimento da Medicina - Hospital São Paulo Hospital de Ensino da Unifesp São Paulo
+
+II - CNPJ: 61.699.567/0001-92
+
+III - CNES: 2077485
+
+IV - endereço: Rua Napoleão de Barros, nº 715, Bairro: Vila Clementino, São Paulo/SP, CEP: 04.024-002.
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital São Carlos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 11.794.674/0001-21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3189546</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Pontes Vieira, nº 2.531, Bairro: Dionísio Torres, Fortaleza/CE, CEP: 60.135-237.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital São Carlos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Walter Cantídio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 07.272.636/0002-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2561492</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Pastor Samuel Munguba, nº 1.290, Bairro: Rodolfo Teófilo, Fortaleza/CE, CEP: 60.430-380.</p></td>     </tr>    </tbody>   </table>
+II - CNPJ: 11.794.674/0001-21
+
+III - CNES: 3189546
+
+IV - endereço: Avenida Pontes Vieira, nº 2.531, Bairro: Dionísio Torres, Fortaleza/CE, CEP: 60.135-237.
+
+I - denominação: Hospital Universitário Walter Cantídio
+
+II - CNPJ: 07.272.636/0002-12
+
+III - CNES: 2561492
+
+IV - endereço: Rua Pastor Samuel Munguba, nº 1.290, Bairro: Rodolfo Teófilo, Fortaleza/CE, CEP: 60.430-380.
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Pio Sodalicio das Damas de Caridade de Caxias do Sul - Hospital Pompeia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 88.633.227/0001-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2223546</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Julio de Castilhos, nº 2.163, Bairro: Centro, Caxias do Sul/RS, CEP: 95.010-005.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Pio Sodalicio das Damas de Caridade de Caxias do Sul - Hospital Pompeia
+
+II - CNPJ: 88.633.227/0001-15
+
+III - CNES: 2223546
+
+IV - endereço: Avenida Julio de Castilhos, nº 2.163, Bairro: Centro, Caxias do Sul/RS, CEP: 95.010-005.
 
 **Art. 2º** Ficam classificados, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), os estabelecimentos de saúde a seguir identificados:
 
@@ -57,11 +81,23 @@ QUALIDOT NÍVEL C: 24.33
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Sociedade Beneficencia e Caridade de Lajeado - Hospital Bruno Born</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 91.162.511/0001-65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2252287</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Benjamin Constant, nº 881, Bairro: Centro, Lajeado/RS, CEP: 95.900-010.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Sociedade Beneficencia e Caridade de Lajeado - Hospital Bruno Born
+
+II - CNPJ: 91.162.511/0001-65
+
+III - CNES: 2252287
+
+IV - endereço: Avenida Benjamin Constant, nº 881, Bairro: Centro, Lajeado/RS, CEP: 95.900-010.
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: HGF Hospital Geral de Fortaleza - Secretaria Estadual de Saúde do Ceará</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 07.954.571/0014-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2497654</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Avila Goulart, nº 900, Bairro: Papicu, Fortaleza/CE, CEP: 60.175-295.</p></td>     </tr>    </tbody>   </table>
+I - denominação: HGF Hospital Geral de Fortaleza - Secretaria Estadual de Saúde do Ceará
+
+II - CNPJ: 07.954.571/0014-29
+
+III - CNES: 2497654
+
+IV - endereço: Rua Avila Goulart, nº 900, Bairro: Papicu, Fortaleza/CE, CEP: 60.175-295.
 
 **Art. 3º** Fica classificado, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), o estabelecimento de saúde a seguir identificado:
 
@@ -69,7 +105,13 @@ QUALIDOT NÍVEL D: 24.34
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: União Brasileira de Educação e Assistência - Hospital São Lucas da PUCRS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 88.630.413/0007-96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2262568</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Ipiranga, nº 6.690, Bairro: Jardim Botânico, Porto Alegre/RS, CEP: 90.610-000.</p></td>     </tr>    </tbody>   </table>
+I - denominação: União Brasileira de Educação e Assistência - Hospital São Lucas da PUCRS
+
+II - CNPJ: 88.630.413/0007-96
+
+III - CNES: 2262568
+
+IV - endereço: Avenida Ipiranga, nº 6.690, Bairro: Jardim Botânico, Porto Alegre/RS, CEP: 90.610-000.
 
 **Art. 4º** As classificações concedidas aos estabelecimentos de saúde por meio desta Portaria, em conformidade com o § 2º do art. 4º da Portaria GM/MS nº 3.265, de 11 de agosto de 2022, terão duração de 2 (dois) anos.
 

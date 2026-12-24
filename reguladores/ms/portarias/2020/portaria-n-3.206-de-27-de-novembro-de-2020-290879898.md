@@ -41,4 +41,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA HABILITAÇÃO EM CUSTEIO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO REPASSE A SER SUSPENSO (ANUAL R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220590</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>MANOEL EMÍDIO</p></td>      <td rowspan="1" colspan="1"><p>7350708</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 1.656/GM/MS, DE 7 DE AGOSTO DE 2013</p></td>      <td rowspan="1" colspan="1"><p>157.500,00</p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | PORTARIA HABILITAÇÃO EM CUSTEIO | VALOR DO REPASSE A SER SUSPENSO (ANUAL R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 220590 | PI | MANOEL EMÍDIO | 7350708 | MUNICIPAL | USB | PORTARIA Nº 1.656/GM/MS, DE 7 DE AGOSTO DE 2013 | 157.500,00 |

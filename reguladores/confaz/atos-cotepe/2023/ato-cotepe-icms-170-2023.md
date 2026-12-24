@@ -33,7 +33,10 @@ I - o item 115 ao campo referente ao Estado do Rio de Janeiro:
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>115.</p> </td> <td> <p>BLUE AIR TAXI AEREO LTDA</p> <p>CNPJ: 07.875.653/0001-63</p> <p>IE: 12.018.59-2</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>RIO DE JANEIRO</strong></td></tr>
+<tr><td>115.</td><td>BLUE AIR TAXI AEREO LTDA<br>CNPJ: 07.875.653/0001-63<br>IE: 12.018.59-2</td></tr>
+</table>
 
 ”;
 
@@ -41,7 +44,10 @@ II - o item 13 ao campo referente ao Estado de Rondônia:
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>RONDÔNIA</strong></p> </td> </tr><tr><td> <p>13.</p> </td> <td> <p>PATAGONIA COMERCIAL IMPORTADORA E EXPORTADORA LTDA</p> <p>CNPJ: 21.110.545/0002-01</p> <p>IE: 4360109</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>RONDÔNIA</strong></td></tr>
+<tr><td>13.</td><td>PATAGONIA COMERCIAL IMPORTADORA E EXPORTADORA LTDA<br>CNPJ: 21.110.545/0002-01<br>IE: 4360109</td></tr>
+</table>
 
 ”.
 

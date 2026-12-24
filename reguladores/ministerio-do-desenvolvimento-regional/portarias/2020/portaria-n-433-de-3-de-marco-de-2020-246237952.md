@@ -21,7 +21,23 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Aracatu</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>001</p></td><td><p>14/01/2020</p></td><td><p>59051.007966/2020-77</p></td></tr><tr><td><p>ES</p></td><td><p>Ibatiba</p></td><td><p>Tempestade Local Convectiva/ChuvasIntensas - 1.3.2.1.4</p></td><td><p>025</p></td><td><p>13/02/2020</p></td><td><p>59051.007943/2020-62</p></td></tr><tr><td><p>ES</p></td><td><p>João Neiva</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>7.228</p></td><td><p>11/02/2020</p></td><td><p>59051.007995/2020-39</p></td></tr><tr><td><p>MG</p></td><td><p>Machado</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>6.286</p></td><td><p>12/02/2020</p></td><td><p>59051.008001/2020-00</p></td></tr><tr><td><p>MG</p></td><td><p>Salinas</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>8.690</p></td><td><p>17/12/2019</p></td><td><p>59051.008036/2020-31</p></td></tr><tr><td><p>PE</p></td><td><p>Caruaru</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>006</p></td><td><p>22/01/2020</p></td><td><p>59051.007988/2020-37</p></td></tr><tr><td><p>RS</p></td><td><p>Coxilha</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1.669</p></td><td><p>30/01/2020</p></td><td><p>59051.008040/2020-07</p></td></tr><tr><td><p>RS</p></td><td><p>Salto do Jacuí</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3037</p></td><td><p>16/01/2020</p></td><td><p>59051.008011/2020-37</p></td></tr><tr><td><p>RS</p></td><td><p>São Lourenço do Sul</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>5.260</p></td><td><p>09/01/2020</p></td><td><p>59051.008008/2020-13</p></td></tr><tr><td><p>RS</p></td><td><p>São Martinho da Serra</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3893</p></td><td><p>17/01/2020</p></td><td><p>59051.008051/2020-89</p></td></tr><tr><td><p>RS</p></td><td><p>Soledade</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>12.921</p></td><td><p>13/01/2020</p></td><td><p>59051.007987/2020-92</p></td></tr><tr><td><p>SC</p></td><td><p>Arvoredo</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2.414</p></td><td><p>28/01/2020</p></td><td><p>59051.008009/2020-68</p></td></tr><tr><td><p>SE</p></td><td><p>Nossa Senhora Aparecida</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>02</p></td><td><p>23/01/2020</p></td><td><p>59051.007945/2020-51</p></td></tr><tr><td><p>SP</p></td><td><p>Bebedouro</p></td><td><p>Tempestade Local Convectiva/ChuvasIntensas - 1.3.2.1.4</p></td><td><p>13.967</p></td><td><p>24/01/2020</p></td><td><p>59051.007949/2020-30</p></td></tr><tr><td><p>SP</p></td><td><p>Salto</p></td><td><p>Tempestade Local Convectiva/ChuvasIntensas - 1.3.2.1.4</p></td><td><p>031</p></td><td><p>04/02/2020</p></td><td><p>59051.007967/2020-11</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Aracatu | Estiagem - 1.4.1.1.0 | 001 | 14/01/2020 | 59051.007966/2020-77 |
+| ES | Ibatiba | Tempestade Local Convectiva/ChuvasIntensas - 1.3.2.1.4 | 025 | 13/02/2020 | 59051.007943/2020-62 |
+| ES | João Neiva | Inundações - 1.2.1.0.0 | 7.228 | 11/02/2020 | 59051.007995/2020-39 |
+| MG | Machado | Inundações - 1.2.1.0.0 | 6.286 | 12/02/2020 | 59051.008001/2020-00 |
+| MG | Salinas | Seca - 1.4.1.2.0 | 8.690 | 17/12/2019 | 59051.008036/2020-31 |
+| PE | Caruaru | Estiagem - 1.4.1.1.0 | 006 | 22/01/2020 | 59051.007988/2020-37 |
+| RS | Coxilha | Estiagem - 1.4.1.1.0 | 1.669 | 30/01/2020 | 59051.008040/2020-07 |
+| RS | Salto do Jacuí | Estiagem - 1.4.1.1.0 | 3037 | 16/01/2020 | 59051.008011/2020-37 |
+| RS | São Lourenço do Sul | Estiagem - 1.4.1.1.0 | 5.260 | 09/01/2020 | 59051.008008/2020-13 |
+| RS | São Martinho da Serra | Estiagem - 1.4.1.1.0 | 3893 | 17/01/2020 | 59051.008051/2020-89 |
+| RS | Soledade | Estiagem - 1.4.1.1.0 | 12.921 | 13/01/2020 | 59051.007987/2020-92 |
+| SC | Arvoredo | Estiagem - 1.4.1.1.0 | 2.414 | 28/01/2020 | 59051.008009/2020-68 |
+| SE | Nossa Senhora Aparecida | Estiagem - 1.4.1.1.0 | 02 | 23/01/2020 | 59051.007945/2020-51 |
+| SP | Bebedouro | Tempestade Local Convectiva/ChuvasIntensas - 1.3.2.1.4 | 13.967 | 24/01/2020 | 59051.007949/2020-30 |
+| SP | Salto | Tempestade Local Convectiva/ChuvasIntensas - 1.3.2.1.4 | 031 | 04/02/2020 | 59051.007967/2020-11 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -37,7 +37,11 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 PARANÁ
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2"> 			<p>RAZÃO SOCIAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Laboratório de Imunogenética do Complexo do Hospital de Clínicas da UFPR</p> 			</td> 			<td> 			<p>CNPJ: 75.095.679/0002-20</p>  			<p>CNES: 2384299</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Laboratório de Imunogenética do Complexo do Hospital de Clínicas da UFPR</td><td>CNPJ: 75.095.679/0002-20<br>CNES: 2384299</td></tr>
+</table>
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -45,7 +49,11 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 PARANÁ
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2"> 			<p>RAZÃO SOCIAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Laboratório de Imunogenética do Complexo do Hospital de Clínicas da UFPR</p> 			</td> 			<td> 			<p>CNPJ: 75.095.679/0002-20</p>  			<p>CNES: 2384299</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Laboratório de Imunogenética do Complexo do Hospital de Clínicas da UFPR</td><td>CNPJ: 75.095.679/0002-20<br>CNES: 2384299</td></tr>
+</table>
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

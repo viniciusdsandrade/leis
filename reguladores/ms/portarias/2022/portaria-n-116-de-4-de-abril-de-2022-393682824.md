@@ -43,7 +43,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 03 ES 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Banco de Olhos do Espírito Santo - Hospital Universitário Cassiano Antônio Moraes HUCAM EBSERH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.126.437/0006-58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 4044916</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Avenida Marechal Campos, nº 1.355, Bairro: Santa Cecília, Vitória/ES, CEP: 29.043-260.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 03 ES 01
+
+I - Denominação: Banco de Olhos do Espírito Santo - Hospital Universitário Cassiano Antônio Moraes HUCAM EBSERH
+
+II - CNPJ: 15.126.437/0006-58
+
+III - CNES: 4044916
+
+IV - Endereço: Avenida Marechal Campos, nº 1.355, Bairro: Santa Cecília, Vitória/ES, CEP: 29.043-260.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos.
 

@@ -29,7 +29,16 @@ Considerando o Titulo I, Capítulo III, Seção I da Portaria de Consolidação 
 
 **Art. 1º** Ficam habilitados os Municípios, descritos a seguir, no Programa "De Volta Para Casa".
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td></tr><tr><td><p>MG</p></td><td><p>Berizal</p></td><td><p>310665</p></td></tr><tr><td><p>PR</p></td><td><p>Iracema do Oeste</p></td><td><p>411065</p></td></tr><tr><td><p>RJ</p></td><td><p>Itatiaia</p></td><td><p>330225</p></td></tr><tr><td><p>RS</p></td><td><p>Jaguari</p></td><td><p>431110</p></td></tr><tr><td><p>RS</p></td><td><p>Parobé</p></td><td><p>431405</p></td></tr><tr><td><p>RS</p></td><td><p>Santo Ângelo</p></td><td><p>431750</p></td></tr><tr><td><p>RS</p></td><td><p>São Pedro do Sul</p></td><td><p>431940</p></td></tr><tr><td><p>SP</p></td><td><p>Guará</p></td><td><p>351770</p></td></tr></table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| MG | Berizal | 310665 |
+| PR | Iracema do Oeste | 411065 |
+| RJ | Itatiaia | 330225 |
+| RS | Jaguari | 431110 |
+| RS | Parobé | 431405 |
+| RS | Santo Ângelo | 431750 |
+| RS | São Pedro do Sul | 431940 |
+| SP | Guará | 351770 |
 
 **Art. 2º** Fica estabelecido o prazo de 30 (trinta) dias, contados a partir da publicação desta Portaria, para formalizar a adesão do Município ao Programa "De Volta para Casa" junto à Secretaria de Atenção Primária à Saúde/Ministério da Saúde.
 

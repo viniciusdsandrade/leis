@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64268/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64268/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64268"
-sha256_texto: "611a322830f994ababcf3d1c5e399d40ffbf33774d1a4a0946b462cac2202642"
+sha256_texto: "9655ccd6f4b678a87db76c6c5eb8c845e78773cb5134d14f7d6356d15bdf3360"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 38, de 14 de maio de 2015
@@ -31,4 +31,11 @@ MAURÍCIO SOUZA ARGOLLO
 
 ## ANEXO
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica Titular</p>  		</td>  		<td>  			<p>Parque  			Eólico Curral de Pedras III SA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>19.959.505/0001-06</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI  			(Cadastro Específico do INSS)</p>  		</td>  		<td>  			<p>51.228.69381/76</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Projeto  			  			</p>  		</td>  		<td>  			<p>Projeto  			da Central Geradora Eólica – EOL Curral de Pedras  			III.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Aprovação</p>  		</td>  		<td>  			<p>Portaria  			Nº 386, de 18 de Dezembro de 2014, do Ministério de  			Minas e Energia, publicada no Diário Oficial da União  			em 22 de Dezembro de 2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			Favorecido</p>  		</td>  		<td>  			<p>Geração  			de Energia Elétrica   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado para Execução da Obra</p>  		</td>  		<td>  			<p>30  			meses</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica Titular | Parque Eólico Curral de Pedras III SA |
+| --- | --- |
+| CNPJ | 19.959.505/0001-06 |
+| CEI (Cadastro Específico do INSS) | 51.228.69381/76 |
+| Projeto | Projeto da Central Geradora Eólica – EOL Curral de Pedras III. |
+| Nº da Portaria de Aprovação | Portaria Nº 386, de 18 de Dezembro de 2014, do Ministério de Minas e Energia, publicada no Diário Oficial da União em 22 de Dezembro de 2014. |
+| Setor Favorecido | Geração de Energia Elétrica |
+| Prazo Estimado para Execução da Obra | 30 meses |

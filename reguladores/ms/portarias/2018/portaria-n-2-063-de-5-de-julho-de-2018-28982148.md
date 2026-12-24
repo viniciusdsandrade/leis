@@ -29,11 +29,16 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Tratamento Intensivo, Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 31.573</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2078252</p></td><td><p>Santa Casa de Birigui - Irmandade da Santa Casa de Misericórdia de Birigui - Birigui/SP</p></td><td><p>10</p></td></tr></table>
+| Proposta SAIPS: 31.573 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2078252 | Santa Casa de Birigui - Irmandade da Santa Casa de Misericórdia de Birigui - Birigui/SP | 10 |
 
 **Art. 2º** Fica desabilitado o número de leitos da Unidade de Tratamento Intensivo, Tipo I, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2078252</p></td><td><p>Santa Casa de Birigui - Irmandade da Santa Casa de Misericórdia de Birigui - Birigui/SP</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.96 Adulto I</p></td><td><p></p></td><td><p>06</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2078252 | Santa Casa de Birigui - Irmandade da Santa Casa de Misericórdia de Birigui - Birigui/SP |  |
+| Leito: 26.96 Adulto I |  | 06 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 
@@ -51,4 +56,8 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Proposta SAIPS</p></td><td><p>LEITOS NOVOS UTI TIPO II</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>SP</p></td><td><p>BIRIGUI</p></td><td><p>Santa Casa de Birigui</p></td><td><p>2078252</p></td><td><p>Municipal</p></td><td><p>31.573*</p></td><td><p>10</p></td><td><p>R$ 1.397.862,40</p></td></tr><tr><td><p>TOTAL IMPACTO FINANCEIRO</p></td><td><p>10</p></td><td><p>R$ 1.397.862,40</p></td></tr><tr><td><p>*Leitos novos: Cálculo realizado, considerando uma taxa de ocupação de 80%, com diária de custeio no valor de R$ 478,72</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Proposta SAIPS | LEITOS NOVOS UTI TIPO II | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | BIRIGUI | Santa Casa de Birigui | 2078252 | Municipal | 31.573\* | 10 | R$ 1.397.862,40 |
+| TOTAL IMPACTO FINANCEIRO | 10 | R$ 1.397.862,40 |  |  |  |  |  |
+| \*Leitos novos: Cálculo realizado, considerando uma taxa de ocupação de 80%, com diária de custeio no valor de R$ 478,72 |  |  |  |  |  |  |  |

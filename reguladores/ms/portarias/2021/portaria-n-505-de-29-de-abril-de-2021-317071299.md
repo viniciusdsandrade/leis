@@ -39,7 +39,13 @@ NÍVEL D: 24.29
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericórdia de São José Campos / Santa Casa de Misericórdia de São José dos Campos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 45.186.053/0001-87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2748029</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dolzani Ricardo, nº 620, Bairro: Centro, São José dos Campos/SP, CEP: 12.210-110.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade da Santa Casa de Misericórdia de São José Campos / Santa Casa de Misericórdia de São José dos Campos
+
+II - CNPJ: 45.186.053/0001-87
+
+III - CNES: 2748029
+
+IV - endereço: Rua Dolzani Ricardo, nº 620, Bairro: Centro, São José dos Campos/SP, CEP: 12.210-110.
 
 **Art. 2º** A classificação concedida para estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, terá validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

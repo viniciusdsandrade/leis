@@ -29,4 +29,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR EMENDA (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL POR PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>SERRA NEGRA DO NORTE</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAÚDE DE SERRA - RN</p></td>      <td rowspan="1" colspan="1"><p>36000608328202400</p></td>      <td rowspan="1" colspan="1"><p>41420002</p></td>      <td rowspan="1" colspan="1"><p>R$ 404.522,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 404.522,00</p></td>      <td rowspan="1" colspan="1"><p>1030151192E890024</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR EMENDA (R$) | VALOR TOTAL POR PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | SERRA NEGRA DO NORTE | FUNDO MUNICIPAL DE SAÚDE DE SERRA - RN | 36000608328202400 | 41420002 | R$ 404.522,00 | R$ 404.522,00 | 1030151192E890024 |

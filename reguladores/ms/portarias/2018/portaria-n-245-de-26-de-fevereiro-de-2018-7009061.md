@@ -31,7 +31,11 @@ Considerando os dados e documentos encaminhados pela Secretaria de Estado da Sa�
 
 **§ 1º** O total do recurso MAC anual do Estado do Espirito Santo fica assim distribuído:
 
-<table><tr></tr><tr><td><p>Destinação</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>Fundo Estadual de Saúde</p></td><td><p>499.695.820,75</p></td></tr><tr><td><p>Fundos Municipais de Saúde</p></td><td><p>236.516.302,81</p></td></tr><tr><td><p>TOTAL</p></td><td><p>736.212.123,56</p></td></tr></table>
+| Destinação | Valor Anual (R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | 499.695.820,75 |
+| Fundos Municipais de Saúde | 236.516.302,81 |
+| TOTAL | 736.212.123,56 |
 
 **§ 2º** O estado e os municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br
 

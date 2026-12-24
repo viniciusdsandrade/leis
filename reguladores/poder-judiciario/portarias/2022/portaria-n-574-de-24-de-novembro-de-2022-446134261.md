@@ -25,7 +25,19 @@ O SECRETÁRIO-GERAL DO CONSELHO DA JUSTIÇA FEDERAL, no uso das suas atribuiçõ
 
 **Art. 1º** Estabelecer as datas das sessões ordinárias presenciais e virtuais do Plenário do Conselho da Justiça Federal para o ano de 2023, da seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Mês</strong></p></td>      <td rowspan="1" colspan="1"><p>Data das Sessões do CJF</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fevereiro</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 13, às 14h</p></td>      <td rowspan="1" colspan="1"><p>TRF3 - São Paulo/SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 20, às 14h</p></td>      <td rowspan="1" colspan="1"><p>TRF5 - Recife/PE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abril</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 17, às 14h</p></td>      <td rowspan="1" colspan="1"><p>CJF - Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 29, às 14h</p></td>      <td rowspan="1" colspan="1"><p>TRF4 - Porto Alegre/RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 26, às 14h</p></td>      <td rowspan="1" colspan="1"><p>CJF - Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agosto</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária virtual: iniciando no dia 2, às 9h, e encerrando no dia 4, às 18h</p></td>      <td rowspan="1" colspan="1"><p>Virtual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 28, às 14h</p></td>      <td rowspan="1" colspan="1"><p>CJF - Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 25, às 14h</p></td>      <td rowspan="1" colspan="1"><p>TRF2- Rio de Janeiro/RJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outubro</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 23, às 14h</p></td>      <td rowspan="1" colspan="1"><p>CJF - Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 20, às 14h</p></td>      <td rowspan="1" colspan="1"><p>TRF6 - Belo Horizonte/MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro</p></td>      <td rowspan="1" colspan="1"><p>Sessão ordinária presencial: dia 11, às 14h</p></td>      <td rowspan="1" colspan="1"><p>CJF - Brasília/DF</p></td>     </tr>    </tbody>   </table>
+| **Mês** | Data das Sessões do CJF | Local |
+| --- | --- | --- |
+| Fevereiro | Sessão ordinária presencial: dia 13, às 14h | TRF3 - São Paulo/SP |
+| Março | Sessão ordinária presencial: dia 20, às 14h | TRF5 - Recife/PE |
+| Abril | Sessão ordinária presencial: dia 17, às 14h | CJF - Brasília/DF |
+| Maio | Sessão ordinária presencial: dia 29, às 14h | TRF4 - Porto Alegre/RS |
+| Junho | Sessão ordinária presencial: dia 26, às 14h | CJF - Brasília/DF |
+| Agosto | Sessão ordinária virtual: iniciando no dia 2, às 9h, e encerrando no dia 4, às 18h | Virtual |
+|  | Sessão ordinária presencial: dia 28, às 14h | CJF - Brasília/DF |
+| Setembro | Sessão ordinária presencial: dia 25, às 14h | TRF2- Rio de Janeiro/RJ |
+| Outubro | Sessão ordinária presencial: dia 23, às 14h | CJF - Brasília/DF |
+| Novembro | Sessão ordinária presencial: dia 20, às 14h | TRF6 - Belo Horizonte/MG |
+| Dezembro | Sessão ordinária presencial: dia 11, às 14h | CJF - Brasília/DF |
 
 **Art. 2º** Os dias, horários e locais das sessões poderão ser alterados, caso haja necessidade.
 

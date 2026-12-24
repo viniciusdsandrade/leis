@@ -39,7 +39,15 @@ FÍGADO: 24.09
 
 ALAGOAS
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 01 20 AL 01</p></td></tr><tr><td><p>I - denominação: Santa Casa de Misericórdia de Maceió</p></td></tr><tr><td><p>II - CNPJ: 12.307.187/0001-50</p></td></tr><tr><td><p>III - CNES: 2007037</p></td></tr><tr><td><p>IV - endereço: Rua Barão de Maceió, n° 346, Bairro: Centro, Maceió/AL, CEP: 57.020-360.</p></td></tr></table>
+Nº do SNT: 2 01 20 AL 01
+
+I - denominação: Santa Casa de Misericórdia de Maceió
+
+II - CNPJ: 12.307.187/0001-50
+
+III - CNES: 2007037
+
+IV - endereço: Rua Barão de Maceió, n° 346, Bairro: Centro, Maceió/AL, CEP: 57.020-360.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -47,7 +55,19 @@ FÍGADO: 24.09
 
 ALAGOAS
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 20 AL 01</p></td></tr><tr><td><p>I - responsável técnico: Oscar Cavalcante Ferro Neto, cirurgião do aparelho digestivo, CRM 6160;</p></td></tr><tr><td><p>II - membro: Filipe augusto Porto Farias de Oliveira, cirurgião geral, CRM 4746;</p></td></tr><tr><td><p>III - membro: Leonardo Wanderley Soutinho, cirurgião do aparelho digestivo, CRM 5592;</p></td></tr><tr><td><p>IV - membro: Fernando Gomes de Barros Costa, gastroenterologista, CRM 5341;</p></td></tr><tr><td><p>V - membro: Nélio Ernane Monteiro da Silva, anestesiologista, CRM 6197;</p></td></tr><tr><td><p>VI - membro: Cira Queiroz da Cunha, anestesiologista, CRM 6387.</p></td></tr></table>
+Nº do SNT: 1 01 20 AL 01
+
+I - responsável técnico: Oscar Cavalcante Ferro Neto, cirurgião do aparelho digestivo, CRM 6160;
+
+II - membro: Filipe augusto Porto Farias de Oliveira, cirurgião geral, CRM 4746;
+
+III - membro: Leonardo Wanderley Soutinho, cirurgião do aparelho digestivo, CRM 5592;
+
+IV - membro: Fernando Gomes de Barros Costa, gastroenterologista, CRM 5341;
+
+V - membro: Nélio Ernane Monteiro da Silva, anestesiologista, CRM 6197;
+
+VI - membro: Cira Queiroz da Cunha, anestesiologista, CRM 6387.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

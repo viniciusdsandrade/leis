@@ -25,7 +25,18 @@ O Plenário do Conselho Regional de Farmácia do Estado de São Paulo (CRF-SP), 
 
 **Parágrafo único.** As pessoas físicas e jurídicas optantes do Débito Direto Autorizado (DDA) também terão acesso aos boletos pelo canal do banco de seu relacionamento, conforme adesão previamente realizada com seu banco.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PESSOA</p></td>      <td rowspan="1" colspan="1"><p>CAPITAL SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA ANUIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FÍSICA NÍVEL SUPERIOR</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>R$ 543,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FÍSICA NÍVEL MÉDIO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>R$ 271,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECÉM INSCRITO (1ª INSCRIÇÃO)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>50% dos respectivos valores para nível superior e para nível médio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JURÍDICA</p></td>      <td rowspan="1" colspan="1"><p>Até 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 754,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 50.000,00 até 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.508,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 200.000,00 até 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.262,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 500.000,00 até 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.017,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 1.000.000,00 até 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.771,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 2.000.000,00 até 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.525,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Acima de 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.034,41</p></td>     </tr>    </tbody>   </table>
+| PESSOA | CAPITAL SOCIAL | VALOR DA ANUIDADE |
+| --- | --- | --- |
+| FÍSICA NÍVEL SUPERIOR | - | R$ 543,08 |
+| FÍSICA NÍVEL MÉDIO | - | R$ 271,53 |
+| RECÉM INSCRITO (1ª INSCRIÇÃO) | - | 50% dos respectivos valores para nível superior e para nível médio |
+| JURÍDICA | Até 50.000,00 | R$ 754,29 |
+|  | Acima de 50.000,00 até 200.000,00 | R$ 1.508,61 |
+|  | Acima de 200.000,00 até 500.000,00 | R$ 2.262,90 |
+|  | Acima de 500.000,00 até 1.000.000,00 | R$ 3.017,20 |
+|  | Acima de 1.000.000,00 até 2.000.000,00 | R$ 3.771,53 |
+|  | Acima de 2.000.000,00 até 10.000.000,00 | R$ 4.525,82 |
+|  | Acima de 10.000.000,00 | R$ 6.034,41 |
 
 **Art. 2º.** O pagamento das anuidades das pessoas físicas e jurídicas, seja matriz ou filial, deverão ser efetuados ao CRF-SP, por intermédio de parcela única, até o dia 31 de março de 2022, podendo ser pago com desconto de:
 

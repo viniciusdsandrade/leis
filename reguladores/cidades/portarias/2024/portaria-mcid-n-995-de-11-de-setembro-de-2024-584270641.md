@@ -31,4 +31,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 SELEÇÃO NOVO PAC - MOBILIDADE URBANA EIXO RENOVAÇÃO DE FROTA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porto Alegre</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Empresa Companhia Carris Porto-Alegrense - CARRIS</p></td>      <td rowspan="1" colspan="1"><p>92.675.255/0001-72</p></td>      <td rowspan="1" colspan="1"><p>Aquisição de Ônibus para Transporte Público Coletivo Urbano</p></td>      <td rowspan="1" colspan="1"><p>Banco Mercedes Benz do Brasil S/A</p></td>      <td rowspan="1" colspan="1"><p>R$ 25.493.107,50</p></td>     </tr>    </tbody>   </table>
+| Municípios | UF | Empresa | CNPJ | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Porto Alegre | RS | Empresa Companhia Carris Porto-Alegrense - CARRIS | 92.675.255/0001-72 | Aquisição de Ônibus para Transporte Público Coletivo Urbano | Banco Mercedes Benz do Brasil S/A | R$ 25.493.107,50 |

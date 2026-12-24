@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154389
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154389/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154389"
-sha256_texto: "38916f239c956ba77e255ead1c72274b517b478e1d16924d494d3d2bde297413"
+sha256_texto: "258e02dd9fdcd86a3f5631e70d3de2c278c48e4c82dcd391432d96fd4f9511ec"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 35, de 3 de novembro de 2026
@@ -27,19 +27,27 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS/SC, no uso da 
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>Unidades</p>    </td>    <td>    <p>Caixas</p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>23.040</p>    </td>    <td>    <p>1.920</p>    </td>    <td>    <p>Famous    Grouse</p>    </td>    <td>    <p>Caixa com    12 garrafas de Uísque com 700ml cada, graduação alcoólica 40%.</p>    </td>   </tr>   <tr>    <td>    <p>9.000</p>    </td>    <td>    <p>1.500</p>    </td>    <td>    <p>Monkey    Shoulder</p>    </td>    <td>    <p>Caixa com    06 garrafas de Uísque com 750ml cada, graduação alcoólica 40%.</p>    </td>   </tr>  </table>
+| Unidades | Caixas | Marca Comercial | Características do produto |
+| --- | --- | --- | --- |
+| 23.040 | 1.920 | Famous Grouse | Caixa com 12 garrafas de Uísque com 700ml cada, graduação alcoólica 40%. |
+| 9.000 | 1.500 | Monkey Shoulder | Caixa com 06 garrafas de Uísque com 750ml cada, graduação alcoólica 40%. |
 
 **Art. 2º** Autorizado o fornecimento de 28.680 (vinte e oito mil, seiscentas e oitenta) unidades de selos de controle tipo e cor UÍSQUE AMARELO, para produto estrangeiro a ser selado no exterior, relativo aos pedidos de compra Proforma Invoices nº C367909 e C367912, especificações e quantidades abaixo indicadas:
 
 Art. 2º
 
-<table>   <tr>    <td>    <p>Unidades</p>    </td>    <td>    <p>Caixas</p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>28.680</p>    </td>    <td>    <p>2.390</p>    </td>    <td>    <p>GRANTS    Triple Wood</p>    </td>    <td>    <p>Caixa com    12 garrafas de Uísque com 1L cada, graduação alcoólica 40%.</p>    </td>   </tr>  </table>
+| Unidades | Caixas | Marca Comercial | Características do produto |
+| --- | --- | --- | --- |
+| 28.680 | 2.390 | GRANTS Triple Wood | Caixa com 12 garrafas de Uísque com 1L cada, graduação alcoólica 40%. |
 
 **Art. 3º** Autorizado o fornecimento de 14.586 (quatorze mil, quinhentas e oitenta e seis) unidades de selos de controle tipo e cor UÍSQUE AMARELO, para produto estrangeiro a ser selado no exterior, relativo aos pedidos de compra Proforma Invoices nº C375599 e C385116, especificações e quantidades abaixo indicadas:
 
 Art. 3º
 
-<table>   <tr>    <td>    <p>Unidades</p>    </td>    <td>    <p>Caixas</p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>14.520</p>    </td>    <td>    <p>1.210</p>    </td>    <td>    <p>GRANTS    Triple Wood</p>    </td>    <td>    <p>Caixa com    12 garrafas de Uísque com 1L cada, graduação alcoólica 40%.</p>    </td>   </tr>   <tr>    <td>    <p>66</p>    </td>    <td>    <p>03</p>    </td>    <td>    <p>Glenfiddich21    GranRes</p>    </td>    <td>    <p>Caixa com    03 garrafas de Uísque com 750ml cada, graduação alcoólica 40%.</p>    </td>   </tr>  </table>
+| Unidades | Caixas | Marca Comercial | Características do produto |
+| --- | --- | --- | --- |
+| 14.520 | 1.210 | GRANTS Triple Wood | Caixa com 12 garrafas de Uísque com 1L cada, graduação alcoólica 40%. |
+| 66 | 03 | Glenfiddich21 GranRes | Caixa com 03 garrafas de Uísque com 750ml cada, graduação alcoólica 40%. |
 
 **Art. 4º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no DOU.
 

@@ -31,7 +31,10 @@ I – os subitens 18.12.1 e 18.12.2, como detalhamento do produto controlado con
 
 “
 
-<table><tr><td>      <p>                        </p><p></p>                  </td>     <td>      <p>               NCM        </p><p></p>                  </td>     <td>      <p>               PRODUTO        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.12.1        </p><p></p>                  </td>     <td>      <p>               2902.19.10                                          </p><p></p>                  </td>     <td>      <p>               Limoneno        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.12.2        </p><p></p>                  </td>     <td>      <p>               2902.19.90                                          </p><p></p>                  </td>     <td>      <p>               Outros    hidrocarbonetos cíclicos        </p><p></p>                  </td>    </tr></table>
+|  | NCM | PRODUTO |
+| --- | --- | --- |
+| 18.12.1 | 2902.19.10 | Limoneno |
+| 18.12.2 | 2902.19.90 | Outros hidrocarbonetos cíclicos |
 
 ”;
 
@@ -39,7 +42,12 @@ II – os subitens 18.15.1, 18.15.2, 18.15.3 e 18.15.4, como detalhamento do pro
 
 “
 
-<table><tr><td>      <p>                        </p><p></p>                  </td>     <td>      <p>               NCM        </p><p></p>                  </td>     <td>      <p>               PRODUTO        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.15.1        </p><p></p>                  </td>     <td>      <p>               2902.41.00                                          </p><p></p>                  </td>     <td>      <p>               o-Xileno        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.15.2        </p><p></p>                  </td>     <td>      <p>               2902.42.00                                          </p><p></p>                  </td>     <td>      <p>               m-Xileno        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.15.3        </p><p></p>                  </td>     <td>      <p>               2902.43.00                                           </p><p></p>                  </td>     <td>      <p>               p-Xileno        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.15.4        </p><p></p>                  </td>     <td>      <p>               2902.44.00                                                                    </p><p></p>                  </td>     <td>      <p>               Mistura    de isômeros do xileno        </p><p></p>                  </td>    </tr></table>
+|  | NCM | PRODUTO |
+| --- | --- | --- |
+| 18.15.1 | 2902.41.00 | o-Xileno |
+| 18.15.2 | 2902.42.00 | m-Xileno |
+| 18.15.3 | 2902.43.00 | p-Xileno |
+| 18.15.4 | 2902.44.00 | Mistura de isômeros do xileno |
 
 ”;
 
@@ -47,7 +55,20 @@ III – os subitens 18.17 a 18.29:
 
 “
 
-<table><tr><td>      <p>                        </p><p></p>                  </td>     <td>      <p>               NCM        </p><p></p>                  </td>     <td>      <p>               PRODUTO        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.17        </p><p></p>                  </td>     <td>      <p>               2710.11.21                                        </p><p></p>                  </td>     <td>      <p>               Diisobutileno        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.18        </p><p></p>                  </td>     <td>      <p>               2710.11.29                                        </p><p></p>                  </td>     <td>      <p>               Outras    misturas de alquilídeos        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.19        </p><p></p>                  </td>     <td>      <p>               2710.11.41                                        </p><p></p>                  </td>     <td>      <p>               Naftas    para petroquímica        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.20        </p><p></p>                  </td>     <td>      <p>               2902.50.00                                                                    </p><p></p>                  </td>     <td>      <p>               Estireno        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.21        </p><p></p>                  </td>     <td>      <p>               2902.60.00                                           </p><p></p>                  </td>     <td>      <p>               Etilbenzeno        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.22        </p><p></p>                  </td>     <td>      <p>               2902.70.00                                           </p><p></p>                  </td>     <td>      <p>               Cumeno        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.23        </p><p></p>                  </td>     <td>      <p>               2902.90.10                                            </p><p></p>                  </td>     <td>      <p>               Difenila        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.24        </p><p></p>                  </td>     <td>      <p>               2902.90.20                                            </p><p></p>                  </td>     <td>      <p>               Naftaleno                 (Hidrocarbonetos Cíclicos)                </p><p></p>                  </td>    </tr><tr><td>      <p>               18.25        </p><p></p>                  </td>     <td>      <p>               2902.90.30                                            </p><p></p>                  </td>     <td>      <p>               Antraceno        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.26        </p><p></p>                  </td>     <td>      <p>               2902.90.40                                            </p><p></p>                  </td>     <td>      <p>               alfa-Metilestireno        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.27        </p><p></p>                  </td>     <td>      <p>               3817.00.10                                              </p><p></p>                  </td>     <td>      <p>               Misturas    de alquilbenzenos        </p><p></p>                  </td>    </tr><tr><td>      <p>               18.28        </p><p></p>                  </td>     <td>      <p>               3817.00.20                                              </p><p></p>                  </td>     <td>      <p>               Misturas    de alquilnaftalenos                                   </p><p></p>                  </td>    </tr></table>
+|  | NCM | PRODUTO |
+| --- | --- | --- |
+| 18.17 | 2710.11.21 | Diisobutileno |
+| 18.18 | 2710.11.29 | Outras misturas de alquilídeos |
+| 18.19 | 2710.11.41 | Naftas para petroquímica |
+| 18.20 | 2902.50.00 | Estireno |
+| 18.21 | 2902.60.00 | Etilbenzeno |
+| 18.22 | 2902.70.00 | Cumeno |
+| 18.23 | 2902.90.10 | Difenila |
+| 18.24 | 2902.90.20 | Naftaleno (Hidrocarbonetos Cíclicos) |
+| 18.25 | 2902.90.30 | Antraceno |
+| 18.26 | 2902.90.40 | alfa-Metilestireno |
+| 18.27 | 3817.00.10 | Misturas de alquilbenzenos |
+| 18.28 | 3817.00.20 | Misturas de alquilnaftalenos |
 
 ”;
 
@@ -55,7 +76,10 @@ IV – os itens 19 e 20:
 
 “
 
-<table><tr><td>      <p>                        </p><p></p>                  </td>     <td>      <p>               NCM        </p><p></p>                  </td>     <td>      <p>               PRODUTO        </p><p></p>                  </td>    </tr><tr><td>      <p>               19        </p><p></p>                  </td>     <td>      <p>               2711.19.10        </p><p></p>                  </td>     <td>      <p>               GLP – gás    liquefeito de petróleo        </p><p></p>                  </td>    </tr><tr><td>      <p>               20        </p><p></p>                  </td>     <td>      <p>               2711.11.00        </p><p></p>                  </td>     <td>      <p>               GLGN –    gás liquefeito de gás natural        </p><p></p>                  </td>    </tr></table>
+|  | NCM | PRODUTO |
+| --- | --- | --- |
+| 19 | 2711.19.10 | GLP – gás liquefeito de petróleo |
+| 20 | 2711.11.00 | GLGN – gás liquefeito de gás natural |
 
 ”.
 

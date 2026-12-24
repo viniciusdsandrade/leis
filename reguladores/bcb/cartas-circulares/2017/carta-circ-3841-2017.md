@@ -18,4 +18,4 @@ baixado_em: 2026-11-20
 ---
 # Carta Circular nº 3.841, de 14 de setembro de 2017
 
-<table> 	<tbody> 		<tr> 			<td> 				 </td> 		</tr> 		<tr> 			<td> 				 </td> 		</tr> 	</tbody> 	<tbody> 		<tr> 			<td> 				             Observação: o inteiro teor desta carta circular está disponível no endereço eletrônico http://www.bcb.gov.br/?ESPECIALNOR.</td> 		</tr> 	</tbody> </table>
+Observação: o inteiro teor desta carta circular está disponível no endereço eletrônico http://www.bcb.gov.br/?ESPECIALNOR.

@@ -31,7 +31,9 @@ A Diretoria Colegiada da Agência Nacional de Transportes Terrestres - ANTT, no 
 
 **Art. 6º** Manter, na forma da tabela a seguir, a Tarifa Básica de Pedágio reajustada, após arredondamento, para a categoria de veículo 1, em R$ 2,60 (dois reais e sessenta centavos), nas praças de pedágio P1 e P2, e em R$ 4,50 (quatro reais e cinquenta centavos), nas praças de pedágio P3, P4, P5, P6 e P7:
 
-<table><tr></tr><tr><td><p>Praça de Pedágio</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td><td><p>P6</p></td><td><p>P7</p></td></tr><tr><td><p>Tarifa aprovada - categoria 1 (R$)</p></td><td><p>2,60</p></td><td><p>2,60</p></td><td><p>4,50</p></td><td><p>4,50</p></td><td><p>4,50</p></td><td><p>4,50</p></td><td><p>4,50</p></td></tr></table>
+| Praça de Pedágio | P1 | P2 | P3 | P4 | P5 | P6 | P7 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Tarifa aprovada - categoria 1 (R$) | 2,60 | 2,60 | 4,50 | 4,50 | 4,50 | 4,50 | 4,50 |
 
 **Art. 7º** Em razão da Liminar deferida no Processo Judicial nº 1023220-63.2019.4.01.3400, ficam mantidas as tarifas aprovadas por meio da Resolução nº 5.656, de 25 de janeiro de 2018, publicada no D.O.U. de 26 de janeiro de 2018, que aprovou a 7ª Revisão Ordinária, a 10ª Revisão Extraordinária, a aplicação do Desconto de Reequilíbrio e o Reajuste da Tarifa Básica de Pedágio da Concessionária, na forma das tabelas anexas, enquanto vigente a referida decisão judicial.
 
@@ -47,8 +49,34 @@ TABELAS DE TARIFAS
 
 Praças P1 e P2
 
-<table><tr></tr><tr><td><p>Categoria de Veículo</p></td><td><p>Tipo de Veículo</p></td><td><p>Nº de Eixos</p></td><td><p>Multiplicador da Tarifa</p></td><td><p>Valores a serem Praticados</p></td></tr><tr><td><p>1</p></td><td><p>Automóvel, caminhonete e furgão</p></td><td><p>2</p></td><td><p>1</p></td><td><p>2,60</p></td></tr><tr><td><p>2</p></td><td><p>Caminhão leve, ônibus, caminhão-trator e furgão com rodagem dupla</p></td><td><p>2</p></td><td><p>2</p></td><td><p>5,20</p></td></tr><tr><td><p>3</p></td><td><p>Caminhão, caminhão-trator, caminhão-trator com semi-reboque e ônibus</p></td><td><p>3</p></td><td><p>3</p></td><td><p>7,80</p></td></tr><tr><td><p>4</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>4</p></td><td><p>4</p></td><td><p>10,40</p></td></tr><tr><td><p>5</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>5</p></td><td><p>5</p></td><td><p>13,00</p></td></tr><tr><td><p>6</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>6</p></td><td><p>6</p></td><td><p>15,60</p></td></tr><tr><td><p>7</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>7</p></td><td><p>7</p></td><td><p>18,20</p></td></tr><tr><td><p>8</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>8</p></td><td><p>8</p></td><td><p>20,80</p></td></tr><tr><td><p>9</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>9</p></td><td><p>9</p></td><td><p>23,40</p></td></tr><tr><td><p>10</p></td><td><p>Automóvel com semi-reboque, caminhonete com semi-reboque</p></td><td><p>3</p></td><td><p>1,5</p></td><td><p>3,90</p></td></tr><tr><td><p>11</p></td><td><p>Automóvel com reboque, caminhonete com reboque</p></td><td><p>4</p></td><td><p>2</p></td><td><p>5,20</p></td></tr><tr><td><p>12</p></td><td><p>Motocicletas, motonetas e bicicletas moto</p></td><td><p>2</p></td><td><p>0,5</p></td><td><p>1,30</p></td></tr></table>
+| Categoria de Veículo | Tipo de Veículo | Nº de Eixos | Multiplicador da Tarifa | Valores a serem Praticados |
+| --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | 1 | 2,60 |
+| 2 | Caminhão leve, ônibus, caminhão-trator e furgão com rodagem dupla | 2 | 2 | 5,20 |
+| 3 | Caminhão, caminhão-trator, caminhão-trator com semi-reboque e ônibus | 3 | 3 | 7,80 |
+| 4 | Caminhão com reboque e caminhão-trator com semi-reboque | 4 | 4 | 10,40 |
+| 5 | Caminhão com reboque e caminhão-trator com semi-reboque | 5 | 5 | 13,00 |
+| 6 | Caminhão com reboque e caminhão-trator com semi-reboque | 6 | 6 | 15,60 |
+| 7 | Caminhão com reboque e caminhão-trator com semi-reboque | 7 | 7 | 18,20 |
+| 8 | Caminhão com reboque e caminhão-trator com semi-reboque | 8 | 8 | 20,80 |
+| 9 | Caminhão com reboque e caminhão-trator com semi-reboque | 9 | 9 | 23,40 |
+| 10 | Automóvel com semi-reboque, caminhonete com semi-reboque | 3 | 1,5 | 3,90 |
+| 11 | Automóvel com reboque, caminhonete com reboque | 4 | 2 | 5,20 |
+| 12 | Motocicletas, motonetas e bicicletas moto | 2 | 0,5 | 1,30 |
 
 Praças P3, P4, P5, P6 e P7
 
-<table><tr></tr><tr><td><p>Categoria de Veículo</p></td><td><p>Tipo de Veículo</p></td><td><p>Nº de Eixos</p></td><td><p>Multiplicador da Tarifa</p></td><td><p>Valores a serem Praticados</p></td></tr><tr><td><p>1</p></td><td><p>Automóvel, caminhonete e furgão</p></td><td><p>2</p></td><td><p>1</p></td><td><p>4,50</p></td></tr><tr><td><p>2</p></td><td><p>Caminhão leve, ônibus, caminhão-trator e furgão com rodagem dupla</p></td><td><p>2</p></td><td><p>2</p></td><td><p>9,00</p></td></tr><tr><td><p>3</p></td><td><p>Caminhão, caminhão-trator, caminhão-trator com semi-reboque e ônibus</p></td><td><p>3</p></td><td><p>3</p></td><td><p>13,50</p></td></tr><tr><td><p>4</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>4</p></td><td><p>4</p></td><td><p>18,00</p></td></tr><tr><td><p>5</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>5</p></td><td><p>5</p></td><td><p>22,50</p></td></tr><tr><td><p>6</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>6</p></td><td><p>6</p></td><td><p>27,00</p></td></tr><tr><td><p>7</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>7</p></td><td><p>7</p></td><td><p>31,50</p></td></tr><tr><td><p>8</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>8</p></td><td><p>8</p></td><td><p>36,00</p></td></tr><tr><td><p>9</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>9</p></td><td><p>9</p></td><td><p>40,50</p></td></tr><tr><td><p>10</p></td><td><p>Automóvel com semi-reboque, caminhonete com semi-reboque</p></td><td><p>3</p></td><td><p>1,5</p></td><td><p>6,75</p></td></tr><tr><td><p>11</p></td><td><p>Automóvel com reboque, caminhonete com reboque</p></td><td><p>4</p></td><td><p>2</p></td><td><p>9,00</p></td></tr><tr><td><p>12</p></td><td><p>Motocicletas, motonetas e bicicletas moto</p></td><td><p>2</p></td><td><p>0,5</p></td><td><p>2,25</p><p></p></td></tr></table>
+| Categoria de Veículo | Tipo de Veículo | Nº de Eixos | Multiplicador da Tarifa | Valores a serem Praticados |
+| --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | 1 | 4,50 |
+| 2 | Caminhão leve, ônibus, caminhão-trator e furgão com rodagem dupla | 2 | 2 | 9,00 |
+| 3 | Caminhão, caminhão-trator, caminhão-trator com semi-reboque e ônibus | 3 | 3 | 13,50 |
+| 4 | Caminhão com reboque e caminhão-trator com semi-reboque | 4 | 4 | 18,00 |
+| 5 | Caminhão com reboque e caminhão-trator com semi-reboque | 5 | 5 | 22,50 |
+| 6 | Caminhão com reboque e caminhão-trator com semi-reboque | 6 | 6 | 27,00 |
+| 7 | Caminhão com reboque e caminhão-trator com semi-reboque | 7 | 7 | 31,50 |
+| 8 | Caminhão com reboque e caminhão-trator com semi-reboque | 8 | 8 | 36,00 |
+| 9 | Caminhão com reboque e caminhão-trator com semi-reboque | 9 | 9 | 40,50 |
+| 10 | Automóvel com semi-reboque, caminhonete com semi-reboque | 3 | 1,5 | 6,75 |
+| 11 | Automóvel com reboque, caminhonete com reboque | 4 | 2 | 9,00 |
+| 12 | Motocicletas, motonetas e bicicletas moto | 2 | 0,5 | 2,25 |

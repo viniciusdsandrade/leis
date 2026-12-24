@@ -25,7 +25,13 @@ CONSIDERANDO o constante dos autos do processo nº 47648.001862/2021-41, resolve
 
 **Art. 1º** O quadro do art. 1º da Portaria nº 778, de 25 de fevereiro de 2022, passa a vigorar com a seguinte alteração:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Descrição das Metas Globais</strong></p></td>      <td rowspan="1" colspan="1"><p>Valor Numérico a ser Atingido no Final do Período de Avaliação</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Medida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>..............</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>..............</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>..............</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Retomar o serviço de apoio administrativo</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>..............</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| **Descrição das Metas Globais** | Valor Numérico a ser Atingido no Final do Período de Avaliação | Unidade de Medida |
+| --- | --- | --- |
+| .............. |  |  |
+| .............. |  |  |
+| .............. |  |  |
+| Retomar o serviço de apoio administrativo | 100 | Percentual |
+| .............. |  |  |
 
 **Art. 2.** Esta Portaria entra em vigor na data de sua publicação.
 

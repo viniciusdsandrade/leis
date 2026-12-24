@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62622/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62622/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62622"
-sha256_texto: "0cfb05785b72279a89ab9a9c0a0e15d5f630214d8dcc47070d15b59c1fc6cfcd"
+sha256_texto: "baf38effa12701f8f0ceca414f7bfaafff8db3a58d950e7a6ddb2c4731fa40e5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 58, de 30 de março de 2015
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NUTRIZINCO  			COMÉRCIO DE METAIS LTDA - EPP</p>  		</td>  		<td>  			<p>10.207.805/0001-64</p>  		</td>  		<td>  			<p>19515.721506/2014-98</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| NUTRIZINCO COMÉRCIO DE METAIS LTDA - EPP | 10.207.805/0001-64 | 19515.721506/2014-98 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 4, de 21 de janeiro de 2015, publicado no DOU nº 16, de 23 de janeiro de 2015, pág.100, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

@@ -59,4 +59,8 @@ JORGE ANTONIO DEHER RACHID
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td></td><td><p>Descrição</p></td><td><p>Origem</p></td></tr><tr><td><p>1</p></td><td><p>Veículos automotores em geral, motocicletas, motonetas, bicicletas com motor, motores para embarcação, motos aquáticas e similares, casas rodantes (motor homes), aeronaves e embarcações de todo tipo.</p></td><td><p>Qualquer</p></td></tr><tr><td><p>2</p></td><td><p>Combustíveis, óleos lubrificantes, partes e peças dos bens relacionados no item 1.</p></td><td><p>Qualquer</p></td></tr><tr><td><p>3</p></td><td><p>Produtos sujeitos à aplicação de direitos antidumping ou compensatórios, definidos em Resolução da Câmara de Comércio Exterior (Camex) publicada no Diário Oficial da União.</p></td><td><p>Qualquer</p></td></tr></table>
+|  | Descrição | Origem |
+| --- | --- | --- |
+| 1 | Veículos automotores em geral, motocicletas, motonetas, bicicletas com motor, motores para embarcação, motos aquáticas e similares, casas rodantes (motor homes), aeronaves e embarcações de todo tipo. | Qualquer |
+| 2 | Combustíveis, óleos lubrificantes, partes e peças dos bens relacionados no item 1. | Qualquer |
+| 3 | Produtos sujeitos à aplicação de direitos antidumping ou compensatórios, definidos em Resolução da Câmara de Comércio Exterior (Camex) publicada no Diário Oficial da União. | Qualquer |

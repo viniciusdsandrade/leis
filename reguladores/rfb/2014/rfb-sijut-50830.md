@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50830/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50830/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50830"
-sha256_texto: "55f28be4f3ee0bd8b68acb6ae8d3745b427fb96053a055948b7bf187101f0be7"
+sha256_texto: "7ee8720d8589d085d31e69a48b33701d088281aa718048fb72e2da71fb2639bf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 33, de 18 de março de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>50.757.640/0001-19 </p>    </td>   </tr>   <tr>    <td>    <p>52.676.780/0001-98 </p>    </td>   </tr>  </table>
+50.757.640/0001-19
+
+52.676.780/0001-98

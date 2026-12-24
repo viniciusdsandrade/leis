@@ -39,7 +39,33 @@ CONTRATOS DE SEGURO
 
 Correlação às Normas Internacionais de Contabilidade - IFRS 4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2 - 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Derivativo embutido</p></td>      <td rowspan="1" colspan="1"><p>7 - 9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Separação dos componentes de depósito</p></td>      <td rowspan="1" colspan="1"><p>10 - 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO E MENSURAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>13 - 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exceções temporárias a outros pronunciamentos</p></td>      <td rowspan="1" colspan="1"><p>13 - 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Teste de adequação do passivo</p></td>      <td rowspan="1" colspan="1"><p>15 - 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Redução ao valor recuperável dos ativos por contrato de resseguro</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança nas políticas contábeis</p></td>      <td rowspan="1" colspan="1"><p>21 - 25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxa de juros de mercado correntes</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Continuação de práticas existentes</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prudência</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Margem futura de investimento</p></td>      <td rowspan="1" colspan="1"><p>27 - 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Shadow accounting</em></p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contratos de seguro adquiridos em combinação de negócios ou transferência de carteira</p></td>      <td rowspan="1" colspan="1"><p>31 - 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Característica de participação discricionária em contratos de seguro</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Característica de participação discricionária em instrumentos financeiros</p></td>      <td rowspan="1" colspan="1"><p>35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>36 - 39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Explicação dos valores reconhecidos</p></td>      <td rowspan="1" colspan="1"><p>36 - 37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza e extensão dos riscos originados por contratos de seguro</p></td>      <td rowspan="1" colspan="1"><p>38 - 39A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA DE INÍCIO DE APLICAÇÃO E TRANSIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>40 - 45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação</p></td>      <td rowspan="1" colspan="1"><p>42 - 44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nova designação para ativos financeiros</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apêndice A - Definições</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apêndice B - Definição de contratos de seguro</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 - 12 |
+| Derivativo embutido | 7 - 9 |
+| Separação dos componentes de depósito | 10 - 12 |
+| RECONHECIMENTO E MENSURAÇÃO | 13 - 35 |
+| Exceções temporárias a outros pronunciamentos | 13 - 20 |
+| Teste de adequação do passivo | 15 - 19 |
+| Redução ao valor recuperável dos ativos por contrato de resseguro | 20 |
+| Mudança nas políticas contábeis | 21 - 25 |
+| Taxa de juros de mercado correntes | 24 |
+| Continuação de práticas existentes | 25 |
+| Prudência | 26 |
+| Margem futura de investimento | 27 - 29 |
+| *Shadow accounting* | 30 |
+| Contratos de seguro adquiridos em combinação de negócios ou transferência de carteira | 31 - 33 |
+| Característica de participação discricionária em contratos de seguro | 34 |
+| Característica de participação discricionária em instrumentos financeiros | 35 |
+| DIVULGAÇÃO | 36 - 39 |
+| Explicação dos valores reconhecidos | 36 - 37 |
+| Natureza e extensão dos riscos originados por contratos de seguro | 38 - 39A |
+| DATA DE INÍCIO DE APLICAÇÃO E TRANSIÇÃO | 40 - 45 |
+| Divulgação | 42 - 44 |
+| Nova designação para ativos financeiros | 45 |
+| Apêndice A - Definições |  |
+| Apêndice B - Definição de contratos de seguro |  |
 
 Objetivo
 

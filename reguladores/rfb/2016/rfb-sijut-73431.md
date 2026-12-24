@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73431/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73431/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73431"
-sha256_texto: "c481e8ba3d9ea1166afd8221db18a592684762b3f97b5d523d3195e915f2af28"
+sha256_texto: "02a104f5d9fc491c074617797d8930be55a75545958795469b03e781c561347a"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/AQA nº 5, de 2 de maio de 2016
@@ -39,4 +39,7 @@ Relação das pessoas físicas jurídicas excluídas do Parcelamento Especial (P
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>02.484.702/0001-13</p>  		</td>  		<td>  			<p>53.744.751/0001-89</p>  		</td>  		<td>  			<p>61.950.317/0001-83</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>43.976.356/0001-78</p>  		</td>  		<td>  			<p>55.990.683/0001-63</p>  		</td>  		<td>  			<p>020.286.878-86    			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>45.277.209/0001-35  			  			</p>  		</td>  		<td>  			<p><br>   			</p>  		</td>  		<td>  			<p><br>   			</p>  		</td>  	</tr>  </table>
+| 02.484.702/0001-13 | 53.744.751/0001-89 | 61.950.317/0001-83 |
+| --- | --- | --- |
+| 43.976.356/0001-78 | 55.990.683/0001-63 | 020.286.878-86 |
+| 45.277.209/0001-35 |  |  |

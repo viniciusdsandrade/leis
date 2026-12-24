@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "XCIX - Resolução CAMEX nº 98, de 7 de dezembro de 2018, publicada no D.O.U. de 10 de dezembro de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3908.10.24</p></td><td><p>Poliamida 6, ou poliamida-6,6, sem carga</p></td><td><p>2%</p></td><td><p>7.200 toneladas</p></td><td><p>10/12/2018 a 09/12/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Poliamida 6, sem carga, com viscosidade relativa superior ou igual a 2,38 e inferior ou igual a 2,46.</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3908.10.24 | Poliamida 6, ou poliamida-6,6, sem carga | 2% | 7.200 toneladas | 10/12/2018 a 09/12/2019 |
+|  | Ex 001 - Poliamida 6, sem carga, com viscosidade relativa superior ou igual a 2,38 e inferior ou igual a 2,46. |  |  |  |
 
 ....................................................................
 
@@ -37,7 +40,10 @@ c) será concedida inicialmente a cada empresa uma cota máxima de 1.000 tonelad
 
 "CV - Resolução CAMEX nº 98, de 7 de dezembro de 2018, publicada no D.O.U. de 10 de dezembro de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3908.10.24</p></td><td><p>Poliamida 6, ou poliamida-6,6, sem carga</p></td><td><p>2%</p></td><td><p>7.000 toneladas</p></td><td><p>10/12/2018 a 09/12/2019</p></td></tr><tr><td></td><td><p>Ex 002 - Poliamida-6, com viscosidade, em ácido sulfúrico, superior ou igual a 128 cm3/g e inferior ou igual a 154 cm3/g.</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3908.10.24 | Poliamida 6, ou poliamida-6,6, sem carga | 2% | 7.000 toneladas | 10/12/2018 a 09/12/2019 |
+|  | Ex 002 - Poliamida-6, com viscosidade, em ácido sulfúrico, superior ou igual a 128 cm3/g e inferior ou igual a 154 cm3/g. |  |  |  |
 
 ....................................................................
 
@@ -49,7 +55,9 @@ b) quando de pedido de LI, o importador deverá fazer constar, no campo "Especif
 
 "CXXXII - Resolução CAMEX nº 98, de 7 de dezembro de 2018, publicada no D.O.U. de 10 de dezembro de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2833.29.60</p></td><td><p>De cromo</p></td><td><p>2%</p></td><td><p>50.000 toneladas</p></td><td><p>10/12/2018 a 09/12/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2833.29.60 | De cromo | 2% | 50.000 toneladas | 10/12/2018 a 09/12/2019 |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

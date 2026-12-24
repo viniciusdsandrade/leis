@@ -29,4 +29,8 @@ EROS SILVA SPALLA
 
 Área de Estudo/Disciplina: ELÉTRICA- 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Eduardo dos Santos Caetano</p></td>      <td rowspan="1" colspan="1"><p>66,80</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Solivan Altoé</p></td>      <td rowspan="1" colspan="1"><p>62,20</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Antonio Carlos de Souza filho</p></td>      <td rowspan="1" colspan="1"><p>56,20</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 2 | Eduardo dos Santos Caetano | 66,80 | 1° |
+| 4 | Solivan Altoé | 62,20 | 2° |
+| 6 | Antonio Carlos de Souza filho | 56,20 | 3º |

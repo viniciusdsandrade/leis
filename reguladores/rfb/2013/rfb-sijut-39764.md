@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39764/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39764/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39764"
-sha256_texto: "dfc8a0b17e65bfb750834fc651a0b80d0bdf5a7c722d9d78b8cc48ee19ad5b93"
+sha256_texto: "3da1d7fe560b895b630b4383b21c2ec295028043a42f528d727e9238c919a497"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/BHE nº 5, de 22 de fevereiro de 2013
@@ -25,7 +25,12 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL EM BELO HORIZONTE, no uso das atri
 
 **Art. 1º** Incluídas no Registro de Ajudante de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME: </p>    </td>    <td>    <p>CPF/Nº REGISTRO:    </p>    </td>    <td>    <p>Nº ROCESSO: </p>    </td>   </tr>   <tr>    <td>    <p>CAROLINA DE FIGUEIREDO    FERREIRA GOMES </p>    </td>    <td>    <p>086.745.056-86 </p>    </td>    <td>    <p>10611.000200/2012-70 </p>    </td>   </tr>   <tr>    <td>    <p>DANIELE ALVARENGA BRAGA </p>    </td>    <td>    <p>080.257.676-12 </p>    </td>    <td>    <p>10611.000193/2012-14 </p>    </td>   </tr>   <tr>    <td>    <p>ERICA DE SOUZA REIS </p>    </td>    <td>    <p>067.909.866-69 </p>    </td>    <td>    <p>10611.000198/2012-39 </p>    </td>   </tr>   <tr>    <td>    <p>JULIA LUDIMILA DE MOURA LUZ    </p>    </td>    <td>    <p>089.393.376-70 </p>    </td>    <td>    <p>10611.000199/2012-83 </p>    </td>   </tr>  </table>
+| NOME: | CPF/Nº REGISTRO: | Nº ROCESSO: |
+| --- | --- | --- |
+| CAROLINA DE FIGUEIREDO FERREIRA GOMES | 086.745.056-86 | 10611.000200/2012-70 |
+| DANIELE ALVARENGA BRAGA | 080.257.676-12 | 10611.000193/2012-14 |
+| ERICA DE SOUZA REIS | 067.909.866-69 | 10611.000198/2012-39 |
+| JULIA LUDIMILA DE MOURA LUZ | 089.393.376-70 | 10611.000199/2012-83 |
 
 **Art. 2º** Os interessados relacionados no art. 1º deverão se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudantes de Despachante Aduaneiro, por meio do Sistema CADADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º e 2º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

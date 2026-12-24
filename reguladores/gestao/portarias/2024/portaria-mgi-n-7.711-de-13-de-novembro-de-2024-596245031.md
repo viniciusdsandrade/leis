@@ -51,4 +51,8 @@ ESTHER DWECK
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Escolaridade</p></td>      <td rowspan="1" colspan="1"><p>Vagas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista I</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico em Assuntos Culturais</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>     </tr>    </tbody>   </table>
+| Cargo | Escolaridade | Vagas |
+| --- | --- | --- |
+| Analista I | Nível Superior | 13 |
+| Técnico em Assuntos Culturais | Nível Superior | 15 |
+| Total | - | 28 |

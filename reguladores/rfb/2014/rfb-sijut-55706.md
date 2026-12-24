@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55706/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55706/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55706"
-sha256_texto: "556e8eb6635b090dc7707651dc5fa220ec34b778825e49f77b6d83f77c8362b5"
+sha256_texto: "5003fef17d285aa1b4305608cc89332d41ea524167e158ac622c3060e56ff54e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 138, de 29 de agosto de 2014
@@ -23,6 +23,33 @@ Determina o cancelamento de NIRF nos termos da Instrução Normativa n.º 1467, 
 
 A Delegada da Receita Federal do Brasil em Belo Horizonte, no uso das atribuições que lhe são conferidas pelo art. 302 do Regimento Interno da Secretaria da Receita Federal do Brasil, aprovado pela Portaria MF nº 203, de 14 de maio de 2012, publicada no DOU de 17/05/2012, e tendo em vista o disposto no art. 25 da Instrução Normativa SRF n.º 1467, de 22 de maio de 2014, resolve cancelar, de ofício as inscrições no Cadastro de Imóveis Rurais da Receita Federal (NIRF) abaixo relacionadas, todas constando no cadastro como localizadas no município de Belo Horizonte, quando toda a área do município foi declarada como Zona Urbana (Processo n.º 10680.722976/2014-92):
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NIRF</p>  			</td>  			<td>  				<p>Nome</p>  			</td>  			<td>  				<p>Área  				(ha)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.235.658-7</p>  			</td>  			<td>  				<p>Hospital  				Inconfidência S/C</p>  			</td>  			<td>  				<p>1,0</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.246.064-3</p>  			</td>  			<td>  				<p>Fazenda  				Bom Retiro</p>  			</td>  			<td>  				<p>52,1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.267.987-4</p>  			</td>  			<td>  				<p>Newton  				Paiva Ferreira Filho</p>  			</td>  			<td>  				<p>37,0</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.558.606-0</p>  			</td>  			<td>  				<p>Sítio  				do Gentio</p>  			</td>  			<td>  				<p>3,0</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.563.963-6</p>  			</td>  			<td>  				<p>Borges</p>  			</td>  			<td>  				<p>1,5</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.564.068-5</p>  			</td>  			<td>  				<p>Estância  				do Tico Tico Referência Gleba 15</p>  			</td>  			<td>  				<p>2,3</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.565.344-2</p>  			</td>  			<td>  				<p>Moreira  				Adelaide I</p>  			</td>  			<td>  				<p>0,7</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.569.813-6</p>  			</td>  			<td>  				<p>Granja  				Verde</p>  			</td>  			<td>  				<p>13,6</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.655.551-7</p>  			</td>  			<td>  				<p>Moreira  				Adelaide II</p>  			</td>  			<td>  				<p>0,5</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.729.662-0</p>  			</td>  			<td>  				<p>Fazenda  				Boa Vista</p>  			</td>  			<td>  				<p>20,3</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.782.953-0</p>  			</td>  			<td>  				<p>Sítio  				Jatobá 1</p>  			</td>  			<td>  				<p>5,9</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.920.821-4</p>  			</td>  			<td>  				<p>Sítio  				Jatobá 01</p>  			</td>  			<td>  				<p>5,9</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.920.948-2</p>  			</td>  			<td>  				<p>Fazenda  				Boa Vista</p>  			</td>  			<td>  				<p>4,3</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.920.949-0</p>  			</td>  			<td>  				<p>Sítio  				João Ribeiro</p>  			</td>  			<td>  				<p>4,0</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.921.584-9</p>  			</td>  			<td>  				<p>Bosque  				das Caviúnas</p>  			</td>  			<td>  				<p>2,0</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>3.955.562-3</p>  			</td>  			<td>  				<p>Bandeirinha</p>  			</td>  			<td>  				<p>0,3</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>4.049.702-0</p>  			</td>  			<td>  				<p>Olhos  				D`água</p>  			</td>  			<td>  				<p>1,0</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>4.064.961-0</p>  			</td>  			<td>  				<p>Borges</p>  			</td>  			<td>  				<p>0,6</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>4.064.962-8</p>  			</td>  			<td>  				<p>Sem  				nome</p>  			</td>  			<td>  				<p>0,2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>4.192.687-0</p>  			</td>  			<td>  				<p>Sítio  				Jatobá</p>  			</td>  			<td>  				<p>5,9</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>4.192.688-9</p>  			</td>  			<td>  				<p>Sítio  				João Ribeiro</p>  			</td>  			<td>  				<p>4,0</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>4.192.689-7</p>  			</td>  			<td>  				<p>Fazenda  				Boa Vista</p>  			</td>  			<td>  				<p>4,3</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>4.254.300-2</p>  			</td>  			<td>  				<p>Fazenda  				S.José – GL 14 Divisão BHTE</p>  			</td>  			<td>  				<p>23,5</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>4.254.301-0</p>  			</td>  			<td>  				<p>5</p>  			</td>  			<td>  				<p>13,2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>4.254.302-9</p>  			</td>  			<td>  				<p>Fazenda  				São José – Gleba 01 da Divisão</p>  			</td>  			<td>  				<p>10,0</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>4.254.303-7</p>  			</td>  			<td>  				<p>Fazenda  				São José – Gleba 02 da Divisão</p>  			</td>  			<td>  				<p>17,1</p>  			</td>  		</tr>  	</table>
+| NIRF | Nome | Área (ha) |
+| --- | --- | --- |
+| 3.235.658-7 | Hospital Inconfidência S/C | 1,0 |
+| 3.246.064-3 | Fazenda Bom Retiro | 52,1 |
+| 3.267.987-4 | Newton Paiva Ferreira Filho | 37,0 |
+| 3.558.606-0 | Sítio do Gentio | 3,0 |
+| 3.563.963-6 | Borges | 1,5 |
+| 3.564.068-5 | Estância do Tico Tico Referência Gleba 15 | 2,3 |
+| 3.565.344-2 | Moreira Adelaide I | 0,7 |
+| 3.569.813-6 | Granja Verde | 13,6 |
+| 3.655.551-7 | Moreira Adelaide II | 0,5 |
+| 3.729.662-0 | Fazenda Boa Vista | 20,3 |
+| 3.782.953-0 | Sítio Jatobá 1 | 5,9 |
+| 3.920.821-4 | Sítio Jatobá 01 | 5,9 |
+| 3.920.948-2 | Fazenda Boa Vista | 4,3 |
+| 3.920.949-0 | Sítio João Ribeiro | 4,0 |
+| 3.921.584-9 | Bosque das Caviúnas | 2,0 |
+| 3.955.562-3 | Bandeirinha | 0,3 |
+| 4.049.702-0 | Olhos D\`água | 1,0 |
+| 4.064.961-0 | Borges | 0,6 |
+| 4.064.962-8 | Sem nome | 0,2 |
+| 4.192.687-0 | Sítio Jatobá | 5,9 |
+| 4.192.688-9 | Sítio João Ribeiro | 4,0 |
+| 4.192.689-7 | Fazenda Boa Vista | 4,3 |
+| 4.254.300-2 | Fazenda S.José – GL 14 Divisão BHTE | 23,5 |
+| 4.254.301-0 | 5 | 13,2 |
+| 4.254.302-9 | Fazenda São José – Gleba 01 da Divisão | 10,0 |
+| 4.254.303-7 | Fazenda São José – Gleba 02 da Divisão | 17,1 |
 
 REGINA CÉLIA BATISTA CORDEIRO

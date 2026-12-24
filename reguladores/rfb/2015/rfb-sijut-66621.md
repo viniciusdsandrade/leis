@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66621/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66621/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66621"
-sha256_texto: "a237fe8200d77658bd2d16b702cf99a62c404547d748ca8e924117e344c95953"
+sha256_texto: "a24925f903639712779e61accd25de9898b237356e48d8ef1c8339de9ccc2895"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF08 nº 96, de 16 de julho de 2015
@@ -35,4 +35,109 @@ JOSÉ GUILHERME ANTUNES DE VASCONCELOS
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>FAMÍLIA</p>  		</td>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Origem</p>  		</td>  		<td>  			<p>CNPJ  			básico</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>008647566124090313042300</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>57.859.274</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>107550668524090313040788</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>57.859.274</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>179741239424090313045400</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>57.859.274</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>326574711924090313040855</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>57.859.274</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>145173043422090313041072</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>58.002.726</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>182146439722090313045274</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>58.002.726</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>206480881922090313041438</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>58.002.726</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>291983655822090313044601</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>58.002.726</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>129716552026080313040502</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>58.871.351</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>274894495531070313045780</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>58.871.351</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>301682540731070313045415</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>58.871.351</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>322816621531070313045170</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>58.871.351</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>060718410914080313041004</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>09.516.422</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>080161399614080313044106</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>09.516.422</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>157527009714080313048922</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>09.516.422</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>220621748114080313040451</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>09.516.422</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>019079002826060313047965</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.739.828</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>188251023826060313041517</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.739.828</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>246083009026060313042594</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.739.828</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>426894660826060313041733</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.739.828</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>030935600311070313045808</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>68.971.910</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>096697605211070313046150</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>68.971.910</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>238055263911070313044465</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>68.971.910</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>373536651411070313046615</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>68.971.910</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>002200446525090313025246</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>86.865.953</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>002200446525090313025246</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>86.865.953</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>002200446525090313025246</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>86.865.953</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>002200446525090313025246</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>86.865.953</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>034306298503060313041000</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02.344.518</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>054282893103060313040814</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02.344.518</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>309109313903060313047275</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02.344.518</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>348729881503060313046014</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02.344.518</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>350742484403060313047496</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02.344.518</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>141169523329100317043071</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>54.604.343</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>230516083113100317044823</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>54.604.343</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>314487144129100317047734</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>54.604.343</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>387648827028100317044799</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>54.604.343</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>425441820528100317041101</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>54.604.343</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>013166046507080313047246</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>55.270.888</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>057391567005090313047108</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>55.270.888</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>231970364909100313040248</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>55.270.888</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>365188229404070313041821</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>55.270.888</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>374442997609100313049785</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>55.270.888</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>057160220802090313045355</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>55.307.136</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>140718832602090313043650</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>55.307.136</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>167458106802090313047802</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>55.307.136</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>299657818702090313044045</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>55.307.136</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>399301212502090313045414</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>55.307.136</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>008447374917090317041499</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02.804.955</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>050557344217090317048003</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02.804.955</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>306250992417090317046060</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02.804.955</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>308312002717090317045904</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02.804.955</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>313396090316090317041676</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02.804.955</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>422996392717090317045056</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02.804.955</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>006659240128060313047031</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>04.318.114</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>011099954826060313045304</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>04.318.114</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>062325635926060313049141</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>04.318.114</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>346038556426060313044272</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>04.318.114</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>355068322826060313045600</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>04.318.114</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>412328667428060313043559</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>04.318.114</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>026914455621070313046729</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>05.446.231</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>228266113514080313048501</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>05.446.231</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>277965509414080313042790</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>05.446.231</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>287499639014080313048988</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>05.446.231</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>291491494221070313046834</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>05.446.231</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>369544003614080313048999</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>05.446.231</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>052236550823100313046257</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>46.345.567</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>074413349223100317040064</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>46.345.567</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>076469611122100317040180</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>46.345.567</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>121800000823100317046062</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>46.345.567</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>391506542822100317044015</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>46.345.567</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>416402868922100317045100</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>46.345.567</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>049241021406080313042200</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>46.686.465</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>180249841515050313047915</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>46.686.465</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>194126964306080313042074</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>46.686.465</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>296642091015050313040023</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>46.686.465</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>338256578706080313045821</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>46.686.465</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>409230897206080317046331</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>46.686.465</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>038187887506080313046029</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.701.273</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>185966761508080313047959</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.701.273</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>281813898804080313042202</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.701.273</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>330047906206080313049924</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.701.273</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>342983342904080313042873</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.701.273</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>346372362104080313042683</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>60.701.273</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>096151902430050313040484</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>61.378.212</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>195910027630050313044102</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>61.378.212</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>198784653802060317047329</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>61.378.212</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>265969017030050313040030</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>61.378.212</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>366444093302060313042997</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>61.378.212</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>401437251102060313046151</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>61.378.212</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>044195157129100313049781</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>01.498.650</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>047195528729100313043460</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>01.498.650</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>120154718429100313042884</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>01.498.650</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>204915910529100313043306</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>01.498.650</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>351100685829100313047780</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>01.498.650</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>374055388929100313040140</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>01.498.650</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>391193695629100313046480</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>01.498.650</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>065876298026090313040077</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>43.710.946</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>182827286326090313048588</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>43.710.946</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>186056101526090313043109</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>43.710.946</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>193987122626090313044500</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>43.710.946</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>272554671626090313040305</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>43.710.946</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>326613258126090313042960</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>43.710.946</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>328083948126090313047020</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>43.710.946</p>  		</td>  	</tr>  </table>
+| FAMÍLIA | Delegacia da Receita Federal do Brasil de Origem | CNPJ básico |
+| --- | --- | --- |
+| 008647566124090313042300 | Derat - São Paulo | 57.859.274 |
+| 107550668524090313040788 | Derat - São Paulo | 57.859.274 |
+| 179741239424090313045400 | Derat - São Paulo | 57.859.274 |
+| 326574711924090313040855 | Derat - São Paulo | 57.859.274 |
+| 145173043422090313041072 | Derat - São Paulo | 58.002.726 |
+| 182146439722090313045274 | Derat - São Paulo | 58.002.726 |
+| 206480881922090313041438 | Derat - São Paulo | 58.002.726 |
+| 291983655822090313044601 | Derat - São Paulo | 58.002.726 |
+| 129716552026080313040502 | Derat - São Paulo | 58.871.351 |
+| 274894495531070313045780 | Derat - São Paulo | 58.871.351 |
+| 301682540731070313045415 | Derat - São Paulo | 58.871.351 |
+| 322816621531070313045170 | Derat - São Paulo | 58.871.351 |
+| 060718410914080313041004 | Derat - São Paulo | 09.516.422 |
+| 080161399614080313044106 | Derat - São Paulo | 09.516.422 |
+| 157527009714080313048922 | Derat - São Paulo | 09.516.422 |
+| 220621748114080313040451 | Derat - São Paulo | 09.516.422 |
+| 019079002826060313047965 | Derat - São Paulo | 60.739.828 |
+| 188251023826060313041517 | Derat - São Paulo | 60.739.828 |
+| 246083009026060313042594 | Derat - São Paulo | 60.739.828 |
+| 426894660826060313041733 | Derat - São Paulo | 60.739.828 |
+| 030935600311070313045808 | Derat - São Paulo | 68.971.910 |
+| 096697605211070313046150 | Derat - São Paulo | 68.971.910 |
+| 238055263911070313044465 | Derat - São Paulo | 68.971.910 |
+| 373536651411070313046615 | Derat - São Paulo | 68.971.910 |
+| 002200446525090313025246 | Derat - São Paulo | 86.865.953 |
+| 002200446525090313025246 | Derat - São Paulo | 86.865.953 |
+| 002200446525090313025246 | Derat - São Paulo | 86.865.953 |
+| 002200446525090313025246 | Derat - São Paulo | 86.865.953 |
+| 034306298503060313041000 | Derat - São Paulo | 02.344.518 |
+| 054282893103060313040814 | Derat - São Paulo | 02.344.518 |
+| 309109313903060313047275 | Derat - São Paulo | 02.344.518 |
+| 348729881503060313046014 | Derat - São Paulo | 02.344.518 |
+| 350742484403060313047496 | Derat - São Paulo | 02.344.518 |
+| 141169523329100317043071 | Derat - São Paulo | 54.604.343 |
+| 230516083113100317044823 | Derat - São Paulo | 54.604.343 |
+| 314487144129100317047734 | Derat - São Paulo | 54.604.343 |
+| 387648827028100317044799 | Derat - São Paulo | 54.604.343 |
+| 425441820528100317041101 | Derat - São Paulo | 54.604.343 |
+| 013166046507080313047246 | Derat - São Paulo | 55.270.888 |
+| 057391567005090313047108 | Derat - São Paulo | 55.270.888 |
+| 231970364909100313040248 | Derat - São Paulo | 55.270.888 |
+| 365188229404070313041821 | Derat - São Paulo | 55.270.888 |
+| 374442997609100313049785 | Derat - São Paulo | 55.270.888 |
+| 057160220802090313045355 | Derat - São Paulo | 55.307.136 |
+| 140718832602090313043650 | Derat - São Paulo | 55.307.136 |
+| 167458106802090313047802 | Derat - São Paulo | 55.307.136 |
+| 299657818702090313044045 | Derat - São Paulo | 55.307.136 |
+| 399301212502090313045414 | Derat - São Paulo | 55.307.136 |
+| 008447374917090317041499 | Derat - São Paulo | 02.804.955 |
+| 050557344217090317048003 | Derat - São Paulo | 02.804.955 |
+| 306250992417090317046060 | Derat - São Paulo | 02.804.955 |
+| 308312002717090317045904 | Derat - São Paulo | 02.804.955 |
+| 313396090316090317041676 | Derat - São Paulo | 02.804.955 |
+| 422996392717090317045056 | Derat - São Paulo | 02.804.955 |
+| 006659240128060313047031 | Derat - São Paulo | 04.318.114 |
+| 011099954826060313045304 | Derat - São Paulo | 04.318.114 |
+| 062325635926060313049141 | Derat - São Paulo | 04.318.114 |
+| 346038556426060313044272 | Derat - São Paulo | 04.318.114 |
+| 355068322826060313045600 | Derat - São Paulo | 04.318.114 |
+| 412328667428060313043559 | Derat - São Paulo | 04.318.114 |
+| 026914455621070313046729 | Derat - São Paulo | 05.446.231 |
+| 228266113514080313048501 | Derat - São Paulo | 05.446.231 |
+| 277965509414080313042790 | Derat - São Paulo | 05.446.231 |
+| 287499639014080313048988 | Derat - São Paulo | 05.446.231 |
+| 291491494221070313046834 | Derat - São Paulo | 05.446.231 |
+| 369544003614080313048999 | Derat - São Paulo | 05.446.231 |
+| 052236550823100313046257 | Derat - São Paulo | 46.345.567 |
+| 074413349223100317040064 | Derat - São Paulo | 46.345.567 |
+| 076469611122100317040180 | Derat - São Paulo | 46.345.567 |
+| 121800000823100317046062 | Derat - São Paulo | 46.345.567 |
+| 391506542822100317044015 | Derat - São Paulo | 46.345.567 |
+| 416402868922100317045100 | Derat - São Paulo | 46.345.567 |
+| 049241021406080313042200 | Derat - São Paulo | 46.686.465 |
+| 180249841515050313047915 | Derat - São Paulo | 46.686.465 |
+| 194126964306080313042074 | Derat - São Paulo | 46.686.465 |
+| 296642091015050313040023 | Derat - São Paulo | 46.686.465 |
+| 338256578706080313045821 | Derat - São Paulo | 46.686.465 |
+| 409230897206080317046331 | Derat - São Paulo | 46.686.465 |
+| 038187887506080313046029 | Derat - São Paulo | 60.701.273 |
+| 185966761508080313047959 | Derat - São Paulo | 60.701.273 |
+| 281813898804080313042202 | Derat - São Paulo | 60.701.273 |
+| 330047906206080313049924 | Derat - São Paulo | 60.701.273 |
+| 342983342904080313042873 | Derat - São Paulo | 60.701.273 |
+| 346372362104080313042683 | Derat - São Paulo | 60.701.273 |
+| 096151902430050313040484 | Derat - São Paulo | 61.378.212 |
+| 195910027630050313044102 | Derat - São Paulo | 61.378.212 |
+| 198784653802060317047329 | Derat - São Paulo | 61.378.212 |
+| 265969017030050313040030 | Derat - São Paulo | 61.378.212 |
+| 366444093302060313042997 | Derat - São Paulo | 61.378.212 |
+| 401437251102060313046151 | Derat - São Paulo | 61.378.212 |
+| 044195157129100313049781 | Derat - São Paulo | 01.498.650 |
+| 047195528729100313043460 | Derat - São Paulo | 01.498.650 |
+| 120154718429100313042884 | Derat - São Paulo | 01.498.650 |
+| 204915910529100313043306 | Derat - São Paulo | 01.498.650 |
+| 351100685829100313047780 | Derat - São Paulo | 01.498.650 |
+| 374055388929100313040140 | Derat - São Paulo | 01.498.650 |
+| 391193695629100313046480 | Derat - São Paulo | 01.498.650 |
+| 065876298026090313040077 | Derat - São Paulo | 43.710.946 |
+| 182827286326090313048588 | Derat - São Paulo | 43.710.946 |
+| 186056101526090313043109 | Derat - São Paulo | 43.710.946 |
+| 193987122626090313044500 | Derat - São Paulo | 43.710.946 |
+| 272554671626090313040305 | Derat - São Paulo | 43.710.946 |
+| 326613258126090313042960 | Derat - São Paulo | 43.710.946 |
+| 328083948126090313047020 | Derat - São Paulo | 43.710.946 |

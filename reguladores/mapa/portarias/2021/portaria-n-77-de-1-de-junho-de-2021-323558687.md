@@ -25,7 +25,9 @@ O SECRETÁRIO DE INOVAÇÃO, DESENVOLVIMENTO RURAL E IRRIGAÇÃO, no uso das atr
 
 **Art. 3°** A manifestação de que trata o artigo 2° desta Portaria deve ser apresentada no formato de planilha editável, conforme exemplo abaixo, devendo ser enviada para o e-mail: turfe.cbpa@agricultura.gov.br.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Identificação do artigo, parágrafo, inciso e alínea</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Texto atual</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Proposta de alteração ou inclusão</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Justificativa técnica e legal para a alteração</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Dados do Contribuinte</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>XXXXXXXXXXX</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>XXXXXXX</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>XXXXXXXX</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>XXXXXXXXXXX</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>XXXXXXXXXXX</p> 			</td> 		</tr> 	</tbody> </table>
+| Identificação do artigo, parágrafo, inciso e alínea | Texto atual | Proposta de alteração ou inclusão | Justificativa técnica e legal para a alteração | Dados do Contribuinte |
+| --- | --- | --- | --- | --- |
+| XXXXXXXXXXX | XXXXXXX | XXXXXXXX | XXXXXXXXXXX | XXXXXXXXXXX |
 
 **§ 1°** Os critérios para aceitação das sugestões de alteração, inclusão ou exclusão nos textos levarão em conta a observância aos demais ditames legais e acordos internacionais dos quais o Brasil é signatário.
 

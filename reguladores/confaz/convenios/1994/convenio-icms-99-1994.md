@@ -39,19 +39,22 @@ I - a **cláusula nona** :
 
 II - o item XI do Anexo:
 
-<table><tr><td>               <p>      "XI – Impermeabilizantes     </p>    </td>    <td>               <p>      2715.00.0100     </p>     <p>      2715.00.0200     </p>     <p>      2715.00.9900     </p>     <p>      3214.90.9900     </p>     <p>      3823.40.0100"     </p>    </td>   </tr></table>
+| "XI – Impermeabilizantes | 2715.00.0100<br>2715.00.0200<br>2715.00.9900<br>3214.90.9900<br>3823.40.0100" |
+| --- | --- |
 
 **Cláusula segunda**
 
 Passam a vigorar com a seguinte redação os incisos V e XI da relação dos produtos da cláusula primeira do Convênio ICMS 76/94 , de 29 de junho de 1994:
 
-<table><tr><td>               <p>      "V - Absorventes higiênicos, de uso interno ou externo     </p>     <p>      "XI - Agulhas para seringas     </p>    </td>    <td>               <p>      4818     </p>     <p>      5601"     </p>     <p>      9018.32.02"     </p>    </td>   </tr></table>
+| "V - Absorventes higiênicos, de uso interno ou externo<br>"XI - Agulhas para seringas | 4818<br>5601"<br>9018.32.02" |
+| --- | --- |
 
 **Cláusula terceira**
 
 Fica acrescentado o item XV à relação de produtos indicados na cláusula primeira do Convênio ICMS 76/94 , de 29 de junho de 1994:
 
-<table><tr><td>               <p>      "XV - fraldas descartáveis ou não     </p>    </td>    <td>               <p>      4818     </p>     <p>      5601     </p>     <p>      6111     </p>     <p>      6209"     </p>    </td>   </tr></table>
+| "XV - fraldas descartáveis ou não | 4818<br>5601<br>6111<br>6209" |
+| --- | --- |
 
 **Cláusula quarta**
 

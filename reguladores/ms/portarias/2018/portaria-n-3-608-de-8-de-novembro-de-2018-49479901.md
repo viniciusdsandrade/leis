@@ -63,4 +63,8 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>ITIUBA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE - FUMSAUDE</p></td><td><p>36000226214201800</p></td><td><p>36940011</p></td><td><p>205.000,00</p></td><td><p>205.000,00</p></td><td><p>10122201545250029</p></td></tr><tr><td><p>SP</p></td><td><p>ANHUMAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE ANHUMAS</p></td><td><p>36000227917201800</p></td><td><p>28160003</p></td><td><p>10.081,00</p></td><td><p>10.081,00</p></td><td><p>10122201545250035</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>215.081,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | ITIUBA | FUNDO MUNICIPAL DE SAUDE - FUMSAUDE | 36000226214201800 | 36940011 | 205.000,00 | 205.000,00 | 10122201545250029 |
+| SP | ANHUMAS | FUNDO MUNICIPAL DE SAUDE DE ANHUMAS | 36000227917201800 | 28160003 | 10.081,00 | 10.081,00 | 10122201545250035 |
+| TOTAL | 2 PROPOSTAS |  | 215.081,00 |  |  |  |  |

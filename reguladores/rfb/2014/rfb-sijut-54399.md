@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54399/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54399/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54399"
-sha256_texto: "6e3cdbdbec8345df46aa3dae26b09b7681dfd695da722993db4cdb749cd5d25b"
+sha256_texto: "d21c04d0169df8675997fdb1e509e7fe91eb66fca7039c94d28b0c1ca99a8629"
 baixado_em: "2026-10-20"
 ---
 # Portaria MF nº 320, de 22 de julho de 2014
@@ -39,4 +39,31 @@ ANEXO ÚNICO
 
 Relação de cidades gêmeas de cidade estrangeira na linha de fronteira do Brasil (Anexo à Portaria MF 307, de 17 de julho de 2014, incluído pela Portaria MF 320 , de 22 de julho de 2014)
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Municípios</p>  		</td>  		<td>  			<p>Estado</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Assis  			Brasil</p>  		</td>  		<td>  			<p>Acre</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Brasiléia</p>  		</td>  		<td>  			<p>Acre</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Epitaciolândia</p>  		</td>  		<td>  			<p>Acre</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Tabatinga</p>  		</td>  		<td>  			<p>Amazonas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Oiapoque</p>  		</td>  		<td>  			<p>Amapá</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bela  			Vista</p>  		</td>  		<td>  			<p>Mato  			Grosso do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Corumbá</p>  		</td>  		<td>  			<p>Mato  			Grosso do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Mundo  			Novo</p>  		</td>  		<td>  			<p>Mato  			Grosso do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ponta  			Porã</p>  		</td>  		<td>  			<p>Mato  			Grosso do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ponto  			Murtinho</p>  		</td>  		<td>  			<p>Mato  			Grosso do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Foz  			do Iguaçu</p>  		</td>  		<td>  			<p>Paraná</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Guaíra</p>  		</td>  		<td>  			<p>Paraná</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Guajará  			– Mirim</p>  		</td>  		<td>  			<p>Rondônia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bonfim</p>  		</td>  		<td>  			<p>Roraima</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Pacaraima</p>  		</td>  		<td>  			<p>Roraima</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Aceguá</p>  		</td>  		<td>  			<p>Rio  			Grande do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Barra  			do Quaraí</p>  		</td>  		<td>  			<p>Rio  			Grande do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chuí</p>  		</td>  		<td>  			<p>Rio  			Grande do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Itaqui</p>  		</td>  		<td>  			<p>Rio  			Grande do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Jaguarão</p>  		</td>  		<td>  			<p>Rio  			Grande do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Porto  			Xavier</p>  		</td>  		<td>  			<p>Rio  			Grande do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Quaraí</p>  		</td>  		<td>  			<p>Rio  			Grande do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Santana  			do Livramento</p>  		</td>  		<td>  			<p>Rio  			Grande do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>São  			Borja</p>  		</td>  		<td>  			<p>Rio  			Grande do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Uruguaiana</p>  		</td>  		<td>  			<p>Rio  			Grande do Sul</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Dionísio  			Cerqueira</p>  		</td>  		<td>  			<p>Santa  			Catarina</p>  		</td>  	</tr>  </table>
+| Municípios | Estado |
+| --- | --- |
+| Assis Brasil | Acre |
+| Brasiléia | Acre |
+| Epitaciolândia | Acre |
+| Tabatinga | Amazonas |
+| Oiapoque | Amapá |
+| Bela Vista | Mato Grosso do Sul |
+| Corumbá | Mato Grosso do Sul |
+| Mundo Novo | Mato Grosso do Sul |
+| Ponta Porã | Mato Grosso do Sul |
+| Ponto Murtinho | Mato Grosso do Sul |
+| Foz do Iguaçu | Paraná |
+| Guaíra | Paraná |
+| Guajará – Mirim | Rondônia |
+| Bonfim | Roraima |
+| Pacaraima | Roraima |
+| Aceguá | Rio Grande do Sul |
+| Barra do Quaraí | Rio Grande do Sul |
+| Chuí | Rio Grande do Sul |
+| Itaqui | Rio Grande do Sul |
+| Jaguarão | Rio Grande do Sul |
+| Porto Xavier | Rio Grande do Sul |
+| Quaraí | Rio Grande do Sul |
+| Santana do Livramento | Rio Grande do Sul |
+| São Borja | Rio Grande do Sul |
+| Uruguaiana | Rio Grande do Sul |
+| Dionísio Cerqueira | Santa Catarina |

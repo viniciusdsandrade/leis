@@ -23,7 +23,12 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa GLOBAL ELETRONICS - INDUSTRIA, COMERCIO, IMPORTACAO E EXPORTACAO LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 13.156.619/0001-31, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Terminal para entrada e saída de dados para uso em veículos automotores (interface homem-máquina), baseado em técnica digital</p></td><td><p>EQUIPAMENTO SAFE DRIVE (DCE)</p></td></tr><tr><td><p>Aparelho para leitura, sem contato, de dados em barramentos com transmissão para computador de bordo de veículos automotores</p></td><td><p>EQUIPAMENTO CBR_02</p></td></tr><tr><td><p>Aparelho para detecção de acionamento de limpador de parabrisa, para veículos automotores, baseado em técnica digital</p></td><td><p>EQUIPAMENTO SENSOR DE CHUVA (ALP_02)</p></td></tr><tr><td><p>Terminal portátil para entrada e saída de dados para uso em veículos automotores (interface homem-máquina), baseado em técnica digital</p></td><td><p>EQUIPAMENTO TECLADO JORNADA (TSP)</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Terminal para entrada e saída de dados para uso em veículos automotores (interface homem-máquina), baseado em técnica digital | EQUIPAMENTO SAFE DRIVE (DCE) |
+| Aparelho para leitura, sem contato, de dados em barramentos com transmissão para computador de bordo de veículos automotores | EQUIPAMENTO CBR\_02 |
+| Aparelho para detecção de acionamento de limpador de parabrisa, para veículos automotores, baseado em técnica digital | EQUIPAMENTO SENSOR DE CHUVA (ALP\_02) |
+| Terminal portátil para entrada e saída de dados para uso em veículos automotores (interface homem-máquina), baseado em técnica digital | EQUIPAMENTO TECLADO JORNADA (TSP) |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

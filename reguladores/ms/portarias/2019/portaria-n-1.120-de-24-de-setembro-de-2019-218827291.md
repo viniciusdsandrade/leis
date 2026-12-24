@@ -37,11 +37,20 @@ Considerando as informações da Nota técnica nº655/2019-CGEAF/DAF/SCTIE/MS, d
 
 **Art.1º** Fica alterado o atributo referente a CID-10, dos medicamentos do CEAF conforme se segue.
 
-<table><tr></tr><tr><td><p>Código/Nome</p></td><td><p>Alterações</p></td></tr><tr><td><p>06.04.39.001-7 ALFAINTERFERONA 2B 3.000.000 UI INJETÁVEL (POR FRASCO AMPOLA)</p></td><td><p>Excluir CID-10: B17.1</p></td></tr><tr><td><p>06.04.39.002-5 ALFAINTERFERONA 2B 5.000.000 UI INJETÁVEL (POR FRASCO AMPOLA)</p></td><td><p>Excluir CID-10: B17.1</p></td></tr><tr><td><p>06.04.38.006-2 ADALIMUMABE 40 MG INJETÁVEL (POR SERINGA PREENCHIDA)</p></td><td><p>Incluir CID-10: L40.0, L40.1, L40.4, L40.8</p></td></tr><tr><td><p>06.04.38.002-0 ETANERCEPTE 25 MG INJETÁVEL (POR FRASCO AMPOLA)</p></td><td><p>Incluir CID-10: L40.0, L40.1, L40.4, L40.8</p></td></tr><tr><td><p>06.04.38.003-8 ETANERCEPTE 50 MG INJETÁVEL (POR FRASCO AMPOLA OU SERINGA PREENCHIDA)</p></td><td><p>Incluir CID-10: L40.0, L40.1, L40.4, L40.8</p></td></tr><tr><td><p>06.04.69.002-9 SECUQUINUMABE 150MG/ML SOLUÇÃO INJETÁVEL (POR SERINGA PREENCHIDA)</p></td><td><p>Incluir CID-10: L40.0, L40.1, L40.4, L40.8</p></td></tr></table>
+| Código/Nome | Alterações |
+| --- | --- |
+| 06.04.39.001-7 ALFAINTERFERONA 2B 3.000.000 UI INJETÁVEL (POR FRASCO AMPOLA) | Excluir CID-10: B17.1 |
+| 06.04.39.002-5 ALFAINTERFERONA 2B 5.000.000 UI INJETÁVEL (POR FRASCO AMPOLA) | Excluir CID-10: B17.1 |
+| 06.04.38.006-2 ADALIMUMABE 40 MG INJETÁVEL (POR SERINGA PREENCHIDA) | Incluir CID-10: L40.0, L40.1, L40.4, L40.8 |
+| 06.04.38.002-0 ETANERCEPTE 25 MG INJETÁVEL (POR FRASCO AMPOLA) | Incluir CID-10: L40.0, L40.1, L40.4, L40.8 |
+| 06.04.38.003-8 ETANERCEPTE 50 MG INJETÁVEL (POR FRASCO AMPOLA OU SERINGA PREENCHIDA) | Incluir CID-10: L40.0, L40.1, L40.4, L40.8 |
+| 06.04.69.002-9 SECUQUINUMABE 150MG/ML SOLUÇÃO INJETÁVEL (POR SERINGA PREENCHIDA) | Incluir CID-10: L40.0, L40.1, L40.4, L40.8 |
 
 Art . 2º Fica alterado o atributo referente a Idade Máxima do medicamento, a seguir relacionado, pertencente ao CEAF.
 
-<table><tr></tr><tr><td><p>Código/Nome</p></td><td><p>Alterações</p></td></tr><tr><td><p>06.04.38.002-0 ETANERCEPTE 25 MG INJETÁVEL (POR FRASCO AMPOLA)</p></td><td><p>Idade Máxima:18 Anos</p></td></tr></table>
+| Código/Nome | Alterações |
+| --- | --- |
+| 06.04.38.002-0 ETANERCEPTE 25 MG INJETÁVEL (POR FRASCO AMPOLA) | Idade Máxima:18 Anos |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS a partir da competência outubro de 2019.
 

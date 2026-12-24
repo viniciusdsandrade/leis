@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55257/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55257/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55257"
-sha256_texto: "398da3c701d632ff7ea114c51e2e7c470eed0b9b0dbf5358cbedc836325af98b"
+sha256_texto: "20db33be0a8cfc6a3f8cc82015a0b41c27c937ff49f87f52a5d5ae572bfcbb1f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BAU nº 14, de 15 de agosto de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BAURU - SP, no uso de suas atribuiç�
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro, a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME  			  			</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>375.309.858-25</p>  		</td>  		<td>  			<p>LUAN  			SANT'ANA DA SILVA</p>  		</td>  		<td>  			<p>10825.721.714/2014-19</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 375.309.858-25 | LUAN SANT'ANA DA SILVA | 10825.721.714/2014-19 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

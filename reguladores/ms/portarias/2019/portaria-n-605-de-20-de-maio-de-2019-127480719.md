@@ -37,7 +37,15 @@ BANCO DE PELE: 24.19
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 53 17 RJ 07</p></td></tr><tr><td><p>II - Denominação: Banco de Pele do Instituto Nacional de Traumatologia e Ortopedia Jamil Haddad - MS</p></td></tr><tr><td><p>III - CNPJ: 00.394.544/0212-63</p></td></tr><tr><td><p>IV - CNES: 2273276</p></td></tr><tr><td><p>V - Endereço: Avenida Brasil, nº 500, Bairro: São Cristóvão, Rio de Janeiro/RJ, CEP: 20.940-070.</p></td></tr></table>
+I - Nº do SNT 3 53 17 RJ 07
+
+II - Denominação: Banco de Pele do Instituto Nacional de Traumatologia e Ortopedia Jamil Haddad - MS
+
+III - CNPJ: 00.394.544/0212-63
+
+IV - CNES: 2273276
+
+V - Endereço: Avenida Brasil, nº 500, Bairro: São Cristóvão, Rio de Janeiro/RJ, CEP: 20.940-070.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

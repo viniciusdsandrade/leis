@@ -29,4 +29,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR DA PROPOSTA (R$)</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR PARLAMENTAR (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PA</p></td><td><p>PORTO DE MOZ</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE PORTO DE MOZ</p></td><td><p>36000302864202000</p></td><td><p>1.985.039,00</p></td><td><p>40270006</p></td><td><p>1.985.039,00</p></td><td><p>1030150192E890015</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR DA PROPOSTA (R$) | CÓD. EMENDA | VALOR PARLAMENTAR (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | PORTO DE MOZ | FUNDO MUNICIPAL DE SAÚDE DE PORTO DE MOZ | 36000302864202000 | 1.985.039,00 | 40270006 | 1.985.039,00 | 1030150192E890015 |

@@ -31,7 +31,9 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado leito da Unidade de Terapia Intensiva (UTI) Pediátrica Tipo I, do estabelecimento de saúde a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS SUS A DESABILITAR</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE LEITOS UTI HABILITADOS SUS REMANESCENTES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>330455</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MARIO KROEFF</p></td>      <td rowspan="1" colspan="1"><p>2269899</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>26.98 - UTI PEDIÁTRICA TIPO I</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS SUS A DESABILITAR | TOTAL DE LEITOS UTI HABILITADOS SUS REMANESCENTES |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330455 | RIO DE JANEIRO | HOSPITAL MARIO KROEFF | 2269899 | MUNICIPAL | 26.98 - UTI PEDIÁTRICA TIPO I | 1 | 0 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

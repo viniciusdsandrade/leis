@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65718/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65718/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65718"
-sha256_texto: "e193c485c4e7f909de5f8faaeba47b10e2ad61deb4550092a52da7d0d87c44fc"
+sha256_texto: "7453985a325e1cfa199d4a311c62766b3cacf86bd2e2dd5fb70f98a8165cbf8f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BVT nº 3, de 17 de junho de 2015
@@ -25,7 +25,9 @@ O Delegado da Receita Federal do Brasil em Boa Vista-RR, no uso da competência 
 
 **Art. 1º** – Nos termos do que dispõem os §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, fica inscrito no Registro de Ajudante de Despachante Aduaneiro, mantido pela Secretaria da Receita Federal do Brasil, o interessado abaixo identificado:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			do Interessado</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nº  			do Processo Administrativo</p>  		</td>  		<td>  			<p>Nº  			de Inscrição no Registro de Ajudante</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROSILENE  			SILVA SOUZA</p>  		</td>  		<td>  			<p>837.386.062-20</p>  		</td>  		<td>  			<p>10245.720970/2015-09</p>  		</td>  		<td>  			<p>837.386.062-20</p>  		</td>  	</tr>  </table>
+| Nome do Interessado | CPF | Nº do Processo Administrativo | Nº de Inscrição no Registro de Ajudante |
+| --- | --- | --- | --- |
+| ROSILENE SILVA SOUZA | 837.386.062-20 | 10245.720970/2015-09 | 837.386.062-20 |
 
 **Art. 2º** – O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachantes Aduaneiro, de acordo com a Instrução Normativa RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 16, de 08 de junho de 2012.
 

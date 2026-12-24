@@ -27,4 +27,8 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IDIO JERÔNIMO ROBASKIEVICZ</p></td>      <td rowspan="1" colspan="1"><p>9633</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARLANE GERIBONE SEEGER</p></td>      <td rowspan="1" colspan="1"><p>15101</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATEUS FERNANDES RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>10144</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| IDIO JERÔNIMO ROBASKIEVICZ | 9633 | RS |
+| MARLANE GERIBONE SEEGER | 15101 | RS |
+| MATEUS FERNANDES RODRIGUES | 10144 | RS |

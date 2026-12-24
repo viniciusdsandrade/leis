@@ -31,11 +31,15 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitado o estabelecimento a seguir descrito, como Unidade de Alta Complexidade Cardiovascular (Cód. 08.05 e Cód. 08.06):
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>TIPO DE HABILITAÇÃO</p></td><td><p>CÓDIGO DA HABILITAÇÃO</p></td></tr><tr><td><p>BIOCOR INSTITUTO/ BIOCOR HOSPITAL DE DOENCAS CARDIOVASCULARES LTDA / BELO HORIZONTE/MG</p></td><td><p>2695634</p></td><td><p>20.294.088/0001-09</p></td><td><p>Unidade de Alta Complexidade Cardiovascular.</p></td><td><p>08.05 - Serviço de Assistência de alta complexidade em cirurgia vascular;</p><p>08.06 - Serviço de Assistência de alta complexidade em procedimentos Endovasculares Extracardíacos</p></td></tr></table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| BIOCOR INSTITUTO/ BIOCOR HOSPITAL DE DOENCAS CARDIOVASCULARES LTDA / BELO HORIZONTE/MG | 2695634 | 20.294.088/0001-09 | Unidade de Alta Complexidade Cardiovascular. | 08.05 - Serviço de Assistência de alta complexidade em cirurgia vascular;<br>08.06 - Serviço de Assistência de alta complexidade em procedimentos Endovasculares Extracardíacos |
 
 **Art. 2º** Fica habilitado o estabelecimento a seguir descrito, como Unidade de Assistência em Alta Complexidade Cardiovascular (Cód. 08.05 e Cód. 08.06):
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>TIPO DE HABILITAÇÃO</p></td><td><p>CÓDIGO DA HABILITAÇÃO</p></td></tr><tr><td><p>HOSPITAL METROPOLITANO DOUTOR CELIO DE CASTRO HMDCC / SERVICO SOCIAL AUTONOMO HOSPITAL METROPOLITANO DOUTOR CELIO / BELO HORIZONTE /MG</p></td><td><p>7866801</p></td><td><p>22.012.907/0001-03</p></td><td><p>Unidade de Alta Complexidade Cardiovascular.</p></td><td><p>08.05 - Serviço de Assistência de Alta Complexidade em cirurgia vascular;</p><p>08.06. - Serviço de Assistência de alta complexidade em procedimentos Endovasculares Extracardíacos</p></td></tr></table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| HOSPITAL METROPOLITANO DOUTOR CELIO DE CASTRO HMDCC / SERVICO SOCIAL AUTONOMO HOSPITAL METROPOLITANO DOUTOR CELIO / BELO HORIZONTE /MG | 7866801 | 22.012.907/0001-03 | Unidade de Alta Complexidade Cardiovascular. | 08.05 - Serviço de Assistência de Alta Complexidade em cirurgia vascular;<br>08.06. - Serviço de Assistência de alta complexidade em procedimentos Endovasculares Extracardíacos |
 
 **Art. 3°** Fica estabelecido que o custeio dessa habilitação dar-se-á por meio dos recursos já incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Belo Horizonte/MG, em virtude da desabilitação do BIOCOR Hospital de Doenças Cardiovasculares LTDA, como Unidade de Alta Complexidade Cardiovascular (Cód. 08.05 e cód. 08.06).
 

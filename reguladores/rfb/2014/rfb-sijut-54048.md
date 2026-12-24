@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54048/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54048/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54048"
-sha256_texto: "d497f67147afdb6b0314286e4719483903d43845a768cdef22976c91572198fb"
+sha256_texto: "291868d6ee5c369c6025f99035bdb1cd7893670d05a708200ba53d57fdb1b723"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 32, de 11 de julho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.310.328/0001-44</p>  		</td>  		<td>  			<p>SCALA  			ASSESSORIA E REPRESENTAÇÕES LTDA</p>  		</td>  		<td>  			<p>10580.724822/2014-63</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 16.310.328/0001-44 | SCALA ASSESSORIA E REPRESENTAÇÕES LTDA | 10580.724822/2014-63 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

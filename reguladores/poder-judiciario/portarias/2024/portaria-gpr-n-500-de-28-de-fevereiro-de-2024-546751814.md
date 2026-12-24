@@ -21,7 +21,10 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, em 
 
 **Art. 1º** Remanejar as funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Código FC</p></td>      <td rowspan="1" colspan="1"><p>Origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>Destino (nível, descrição e localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7865</p></td>      <td rowspan="1" colspan="1"><p>FC-03 do 4º Núcleo Virtual de Mediação e Conciliação - 4NUVIMEC</p></td>      <td rowspan="1" colspan="1"><p>FC-03 de Encarregado do Centro Judiciário de Solução de Conflitos e de Cidadania Superendividados - CEJUSC-SUPER</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7866</p></td>      <td rowspan="1" colspan="1"><p>FC-01 do 4º Núcleo Virtual de Mediação e Conciliação - 4NUVIMEC</p></td>      <td rowspan="1" colspan="1"><p>FC-01 do Centro Judiciário de Solução de Conflitos e de Cidadania Superendividados - CEJUSC-SUPER</p></td>     </tr>    </tbody>   </table>
+| Item | Código FC | Origem (nível, descrição e localização FC) | Destino (nível, descrição e localização FC) |
+| --- | --- | --- | --- |
+| 1 | 7865 | FC-03 do 4º Núcleo Virtual de Mediação e Conciliação - 4NUVIMEC | FC-03 de Encarregado do Centro Judiciário de Solução de Conflitos e de Cidadania Superendividados - CEJUSC-SUPER |
+| 2 | 7866 | FC-01 do 4º Núcleo Virtual de Mediação e Conciliação - 4NUVIMEC | FC-01 do Centro Judiciário de Solução de Conflitos e de Cidadania Superendividados - CEJUSC-SUPER |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

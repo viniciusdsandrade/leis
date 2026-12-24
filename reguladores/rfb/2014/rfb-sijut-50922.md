@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50922/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50922/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50922"
-sha256_texto: "1f2427bb5628c7e6fb2068f888eb20142a0ba0af8eb849c483877e7b1cdd2c04"
+sha256_texto: "1c05223af64ae6d54e7a214ccce9a68e08acd1044dd475b2762fc43a39c53832"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 147, de 18 de março de 2014
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Tornar insubsistente a exclusão da pessoa jurídica, TOWER BRASIL PETROLEO LTDA, CNPJ: 68.110.501/0001-64, efetuada pela portaria DERAT nº 521, de 6 de dezembro de 2.013, publicada no DOU de 11 de dezembro de 2.013, conforme despacho decisório exarado no processo administrativo nº 12971-720.098/2013-40.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>68.110.501/0001-64 </p>    </td>    <td>    <p>TOWER BRASIL PETROLEO LTDA </p>    </td>    <td>    <p>12971-720.098/2013-40 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 68.110.501/0001-64 | TOWER BRASIL PETROLEO LTDA | 12971-720.098/2013-40 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

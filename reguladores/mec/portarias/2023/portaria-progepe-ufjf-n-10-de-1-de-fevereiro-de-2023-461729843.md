@@ -27,7 +27,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 64: Departamento Materno Infantil - Processo nº 23071.941036/2022-21 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>VINÍCIUS MARINHO MANTINI</p></td>      <td rowspan="1" colspan="1"><p>7,35</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | VINÍCIUS MARINHO MANTINI | 7,35 |
 
 2 - Edital nº 08/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +37,7 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 07: Departamento de Medicina - Processo nº 23071.946106/2022-37 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATOS INSCRITOS</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATOS INSCRITOS
 
 3 - Edital nº 09/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +45,7 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 08: Departamento de Medicina - Processo nº 23071.946250/2022-73 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATOS INSCRITOS</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATOS INSCRITOS
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

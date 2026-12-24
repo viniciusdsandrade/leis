@@ -75,23 +75,58 @@ Os encontros são destinados aos técnicos e gestores do SUAS no intuito de qual
 
 1.1 Gestão do SUAS
 
-<table><tr></tr><tr><td><p>Regulação do SUAS</p></td><td><p>a) Organização da estrutura administrativa e atribuições da gestão do SUAS nos estados e municípios;</p><p>b) Elaboração de normativas e adequações locais alternativas à minuta de Lei do SUAS disponibilizada pelo MDS;</p><p>c) Marco Regulatório das Organizações da Sociedade Civil - MROSC;</p></td></tr><tr><td><p>Planejamento</p></td><td><p>d) Utilização de Instrumentos de Planejamento no SUAS e papel das equipes no fomento da participação nas atividades de planejamento das Secretarias;</p></td></tr><tr><td><p>Vigilância Socioassistencial</p></td><td><p>e) Implantação e implementação da vigilância socioassistencial e como essa área subsidia as atividades na gestão e nos serviços;</p><p>f) Elaboração de diagnóstico socioassistencial, indicadores e monitoramento no SUAS;</p><p>g) Registro Mensal de Atendimento - RMA;</p></td></tr><tr><td><p>Gestão do Trabalho</p></td><td><p>h) Supervisão técnica;</p><p>i) Implantação e funcionamento do Núcleo de Educação Permanente;</p><p>j) Metodologia do trabalho interdisciplinar e intersetorial no SUAS;</p><p>k) Implantação de mesas de negociação do trabalho</p></td></tr><tr><td><p>Gestão Descentralizada e participação</p></td><td><p>l) Controle social e Participação (atribuições dos conselheiros, representação e representatividade);</p><p>m) Estrutura e papel das Secretarias Executivas dos Conselhos de Assistência Social;</p><p>n) Implementação das Resoluções nº 6 e 11 de 2015 do CNAS para fomentar a participação dos usuários e trabalhadores nos Conselhos de Assistência Social;</p></td></tr><tr><td><p>Rede SUAS</p></td><td><p>o) Prontuário Eletrônico com participação das diferentes áreas (Gestão SUAS, Proteção Social Básica e Especial)</p></td></tr></table>
+| Regulação do SUAS | a) Organização da estrutura administrativa e atribuições da gestão do SUAS nos estados e municípios;<br>b) Elaboração de normativas e adequações locais alternativas à minuta de Lei do SUAS disponibilizada pelo MDS;<br>c) Marco Regulatório das Organizações da Sociedade Civil - MROSC; |
+| --- | --- |
+| Planejamento | d) Utilização de Instrumentos de Planejamento no SUAS e papel das equipes no fomento da participação nas atividades de planejamento das Secretarias; |
+| Vigilância Socioassistencial | e) Implantação e implementação da vigilância socioassistencial e como essa área subsidia as atividades na gestão e nos serviços;<br>f) Elaboração de diagnóstico socioassistencial, indicadores e monitoramento no SUAS;<br>g) Registro Mensal de Atendimento - RMA; |
+| Gestão do Trabalho | h) Supervisão técnica;<br>i) Implantação e funcionamento do Núcleo de Educação Permanente;<br>j) Metodologia do trabalho interdisciplinar e intersetorial no SUAS;<br>k) Implantação de mesas de negociação do trabalho |
+| Gestão Descentralizada e participação | l) Controle social e Participação (atribuições dos conselheiros, representação e representatividade);<br>m) Estrutura e papel das Secretarias Executivas dos Conselhos de Assistência Social;<br>n) Implementação das Resoluções nº 6 e 11 de 2015 do CNAS para fomentar a participação dos usuários e trabalhadores nos Conselhos de Assistência Social; |
+| Rede SUAS | o) Prontuário Eletrônico com participação das diferentes áreas (Gestão SUAS, Proteção Social Básica e Especial) |
 
 1.2 Proteção Social Básica
 
-<table><tr></tr><tr><td><p>a) Alinhamento entre estados e equipe técnica da SNAS com foco na diferenciação entre as atribuições do PAIF e SCFV e a identificação de necessidade de atendimento ou acompanhamento em oficinas colaborativas;</p></td></tr><tr><td><p>b) Atendimento do serviço no domicílio para idosos e PCD;</p></td></tr><tr><td><p>c) Metodologia de trabalho social integrado PAIF e PAEFI;</p></td></tr><tr><td><p>d) Como utilizar o RMA no planejamento das ações do CRAS;</p></td></tr><tr><td><p>e) Acessuas Trabalho;</p></td></tr><tr><td><p>f) Metodologia de trabalho Social com GPTEs;</p></td></tr></table>
+a) Alinhamento entre estados e equipe técnica da SNAS com foco na diferenciação entre as atribuições do PAIF e SCFV e a identificação de necessidade de atendimento ou acompanhamento em oficinas colaborativas;
+
+b) Atendimento do serviço no domicílio para idosos e PCD;
+
+c) Metodologia de trabalho social integrado PAIF e PAEFI;
+
+d) Como utilizar o RMA no planejamento das ações do CRAS;
+
+e) Acessuas Trabalho;
+
+f) Metodologia de trabalho Social com GPTEs;
 
 1.3 Proteção Social Especial
 
-<table><tr></tr><tr><td><p>a) Protocolos, normativas e definição de fluxos nacionais entre SUAS e Sistema de Justiça;</p></td></tr><tr><td><p>b) Procedimentos a serem adotados no acolhimento para crianças e adolescentes ameaçados de morte;</p></td></tr><tr><td><p>c) Trabalho interdisciplinar nos serviços de PSE;</p></td></tr><tr><td><p>d) Competências das equipes de referência de PSE, no órgão gestor , conforme Protocolo de Gestão Integrada de Serviços e Benefícios;</p></td></tr><tr><td><p>e) Papel da Assistência Social na concretização da escuta especializada prevista na Lei Federal 13.431/2017 e na Resolução Conjunta nº 1, de 7 de novembro de 2018, que qualifica o atendimento socioassistencial às famílias de pessoas encarceradas e egressas do Sistema Penitenciário no Sistema Único de Assistência Social - SUAS;</p></td></tr><tr><td><p>f) Operacionalização metodológica da oferta dos serviços de PSW: PAEFI, Abordagem Social, Serviço Especializado para População em Situação de Rua, Acolhimento para todos os públicos;</p></td></tr><tr><td><p>g) Construção e utilização ID Acolhimento;</p></td></tr><tr><td><p>h) Operacionalização das ações estratégicas do PETI;</p></td></tr><tr><td><p>i) Municipalização, regionalização e reordenamento de serviços de alta complexidade, tipificados ou não, sob execução dos Estados;</p></td></tr></table>
+a) Protocolos, normativas e definição de fluxos nacionais entre SUAS e Sistema de Justiça;
+
+b) Procedimentos a serem adotados no acolhimento para crianças e adolescentes ameaçados de morte;
+
+c) Trabalho interdisciplinar nos serviços de PSE;
+
+d) Competências das equipes de referência de PSE, no órgão gestor , conforme Protocolo de Gestão Integrada de Serviços e Benefícios;
+
+e) Papel da Assistência Social na concretização da escuta especializada prevista na Lei Federal 13.431/2017 e na Resolução Conjunta nº 1, de 7 de novembro de 2018, que qualifica o atendimento socioassistencial às famílias de pessoas encarceradas e egressas do Sistema Penitenciário no Sistema Único de Assistência Social - SUAS;
+
+f) Operacionalização metodológica da oferta dos serviços de PSW: PAEFI, Abordagem Social, Serviço Especializado para População em Situação de Rua, Acolhimento para todos os públicos;
+
+g) Construção e utilização ID Acolhimento;
+
+h) Operacionalização das ações estratégicas do PETI;
+
+i) Municipalização, regionalização e reordenamento de serviços de alta complexidade, tipificados ou não, sob execução dos Estados;
 
 1.4 Benefícios Assistenciais e Previdenciários
 
-<table><tr></tr><tr><td><p>a) Orientações sobre oferta de benefícios eventuais;</p></td></tr><tr><td><p>b) Orientações técnicas acerca do Sistema BPC na escola;</p></td></tr></table>
+a) Orientações sobre oferta de benefícios eventuais;
+
+b) Orientações técnicas acerca do Sistema BPC na escola;
 
 1.5 Fundo Nacional de Assistência Social
 
-<table><tr></tr><tr><td><p>Gestão Financeira e Orçamentária</p></td><td><p>a) Nivelamento de informações sobre gastos, prestação de contas e transparência;</p><p>b) Organização do fundo estadual e normativas do reordenamento para o cofinanciamento por meio de blocos de financiamento;</p></td></tr></table>
+| Gestão Financeira e Orçamentária | a) Nivelamento de informações sobre gastos, prestação de contas e transparência;<br>b) Organização do fundo estadual e normativas do reordenamento para o cofinanciamento por meio de blocos de financiamento; |
+| --- | --- |
 
 2\. Apoio Técnico individualizado, quando demandado pelos entes federados, ou ainda, quando identificada a necessidade através das ações de acompanhamento.
 

@@ -29,6 +29,9 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Raphael Novaresi Darella Lorenzin Leopoldo</p></td>      <td rowspan="1" colspan="1"><p>9,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Carlos Eduardo da Silva</p></td>      <td rowspan="1" colspan="1"><p>8,29</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Raphael Novaresi Darella Lorenzin Leopoldo | 9,39 |
+| 2º | Carlos Eduardo da Silva | 8,29 |
 
 CARLA CERDOTE DA SILVA

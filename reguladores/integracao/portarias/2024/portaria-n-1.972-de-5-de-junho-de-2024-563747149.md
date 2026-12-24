@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Marechal Cândido Rondon</p></td>      <td rowspan="1" colspan="1"><p>Doenças infecciosas virais - 1.5.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>175</p></td>      <td rowspan="1" colspan="1"><p>09/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.034227/2024-81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Quinta do Sol</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>058</p></td>      <td rowspan="1" colspan="1"><p>07/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.034010/2024-71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Siqueira Campos</p></td>      <td rowspan="1" colspan="1"><p>Doenças infecciosas virais - 1.5.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>10/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.034267/2024-23</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Marechal Cândido Rondon | Doenças infecciosas virais - 1.5.1.1.0 | 175 | 09/05/2024 | 59051.034227/2024-81 |
+| PR | Quinta do Sol | Estiagem - 1.4.1.1.0 | 058 | 07/05/2024 | 59051.034010/2024-71 |
+| PR | Siqueira Campos | Doenças infecciosas virais - 1.5.1.1.0 | 50 | 10/05/2024 | 59051.034267/2024-23 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

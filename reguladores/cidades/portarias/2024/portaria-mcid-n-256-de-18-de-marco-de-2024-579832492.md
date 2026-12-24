@@ -31,4 +31,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 EMPREENDIMENTO SELECIONADO NO PROCESSO SELETIVO - Instrução Normativa nº 30, de 2022, do Ministério do Desenvolvimento Regional
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município Beneficiado</p></td>      <td rowspan="1" colspan="1"><p>Carta-consulta</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>Chapadão do Sul</p></td>      <td rowspan="1" colspan="1"><p>2914.1.0610/2023</p></td>      <td rowspan="1" colspan="1"><p>Empresa de Saneamento de Mato Grosso do Sul S.A - SANESUL</p></td>      <td rowspan="1" colspan="1"><p>Abastecimento de Água</p></td>      <td rowspan="1" colspan="1"><p>Ampliação e melhoria do SAA na sede municipal</p></td>     </tr>    </tbody>   </table>
+| UF | Município Beneficiado | Carta-consulta | Proponente | Modalidade | Empreendimento |
+| --- | --- | --- | --- | --- | --- |
+| MS | Chapadão do Sul | 2914.1.0610/2023 | Empresa de Saneamento de Mato Grosso do Sul S.A - SANESUL | Abastecimento de Água | Ampliação e melhoria do SAA na sede municipal |

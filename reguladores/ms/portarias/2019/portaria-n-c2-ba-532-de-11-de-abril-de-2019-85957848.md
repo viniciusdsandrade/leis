@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIOS HABILITADOS - EQUIPE DE SAÚDE QUE ATUA NO SISTEMA PRISIONAL
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>INE</p></td><td><p>EQUIPE</p></td><td><p>VALOR</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>SC</p></td><td><p>RIO DO SUL</p></td><td><p>421480</p></td><td><p>9035842</p></td><td><p>1609173</p></td><td><p>52</p></td><td><p>R$ 25.141,06</p></td><td><p>MUNICIPAL</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | INE | EQUIPE | VALOR | GESTÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | RIO DO SUL | 421480 | 9035842 | 1609173 | 52 | R$ 25.141,06 | MUNICIPAL |

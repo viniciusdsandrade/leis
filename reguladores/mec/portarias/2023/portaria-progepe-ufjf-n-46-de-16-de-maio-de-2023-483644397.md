@@ -27,7 +27,10 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 1.1.1 - Seleção nº 47: Departamento de Técnicas Profissionais e Conteúdos Estratégicos - Processo nº 23071.903949/2023-20 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RENATA VENISE VARGAS PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>8,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>GUSTAVO TEIXEIRA DE FARIA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,24</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | RENATA VENISE VARGAS PEREIRA | 8,20 |
+| 2º | GUSTAVO TEIXEIRA DE FARIA PEREIRA | 7,24 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

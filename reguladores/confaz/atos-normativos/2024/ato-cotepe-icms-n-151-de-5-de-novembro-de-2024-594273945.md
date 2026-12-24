@@ -29,7 +29,13 @@ I - os itens 18 e 19 ao campo referente ao Estado da Bahia:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>16.328.932/0015-01</p></td>      <td rowspan="1" colspan="1"><p>108.995.990</p></td>      <td rowspan="1" colspan="1"><p>HALLIBURTON PRODUTOS LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>16.328.932/0017-65</p></td>      <td rowspan="1" colspan="1"><p>108.996.241</p></td>      <td rowspan="1" colspan="1"><p>HALLIBURTON PRODUTOS LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>18</td><td>BA</td><td>16.328.932/0015-01</td><td>108.995.990</td><td>HALLIBURTON PRODUTOS LTDA.</td></tr>
+<tr><td>19</td><td>BA</td><td>16.328.932/0017-65</td><td>108.996.241</td><td>HALLIBURTON PRODUTOS LTDA.</td></tr>
+</table>
 
 ";
 
@@ -37,7 +43,12 @@ II - o item 112 ao campo referente ao Estado do Rio de Janeiro:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>112</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>02.873.528/0016-87</p></td>      <td rowspan="1" colspan="1"><p>14.781.730</p></td>      <td rowspan="1" colspan="1"><p>BP ENERGY DO BRASIL LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>112</td><td>RJ</td><td>02.873.528/0016-87</td><td>14.781.730</td><td>BP ENERGY DO BRASIL LTDA</td></tr>
+</table>
 
 ".
 

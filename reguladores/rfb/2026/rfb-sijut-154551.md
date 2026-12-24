@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154551
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154551/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154551"
-sha256_texto: "2813d069e1289777abfe64b2e6b9382d25d976093748571c417d8c41bfee454c"
+sha256_texto: "a22587fb7805cf741a78950825c0c38c5e354bcf3538b321277e6e501dcd25bb"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo ALF/SPO nº 45, de 12 de novembro de 2026
@@ -29,7 +29,11 @@ A AUDITORA-FISCAL DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que lhe
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF    Anonimizado</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>GUILHERME    INACIO SANTOS DA SILVA</p>    </td>    <td>    <p>***.    786.408-**</p>    </td>    <td>    <p>15771.721496/2026-42</p>    </td>   </tr>   <tr>    <td>    <p>JOAO    VITOR RIGHETTI VITKAUSKAS</p>    </td>    <td>    <p>***.    391.008-**</p>    </td>    <td>    <p>15771.721808/2026-18</p>    </td>   </tr>   <tr>    <td>    <p>LUCAS    AGUIAR DA SILVA</p>    </td>    <td>    <p>***.    814.948-**</p>    </td>    <td>    <p>15771.721796/2026-21</p>    </td>   </tr>  </table>
+| NOME | CPF Anonimizado | PROCESSO |
+| --- | --- | --- |
+| GUILHERME INACIO SANTOS DA SILVA | \*\*\*. 786.408-\*\* | 15771.721496/2026-42 |
+| JOAO VITOR RIGHETTI VITKAUSKAS | \*\*\*. 391.008-\*\* | 15771.721808/2026-18 |
+| LUCAS AGUIAR DA SILVA | \*\*\*. 814.948-\*\* | 15771.721796/2026-21 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

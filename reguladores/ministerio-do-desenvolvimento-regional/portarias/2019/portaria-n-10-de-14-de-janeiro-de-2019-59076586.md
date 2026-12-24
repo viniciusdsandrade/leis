@@ -23,7 +23,30 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de SECA, COBRADE: 1.4.1.2.0 a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>01</p></td><td><p>Aracati</p></td></tr><tr><td><p>02</p></td><td><p>Assaré</p></td></tr><tr><td><p>03</p></td><td><p>Caririaçu</p></td></tr><tr><td><p>04</p></td><td><p>Cariús</p></td></tr><tr><td><p>05</p></td><td><p>Cascavel</p></td></tr><tr><td><p>06</p></td><td><p>Catarina</p></td></tr><tr><td><p>07</p></td><td><p>Cedro</p></td></tr><tr><td><p>08</p></td><td><p>Crateús</p></td></tr><tr><td><p>09</p></td><td><p>Icó</p></td></tr><tr><td><p>10</p></td><td><p>Irauçuba</p></td></tr><tr><td><p>11</p></td><td><p>Jaguaribara</p></td></tr><tr><td><p>12</p></td><td><p>Jaguaribe</p></td></tr><tr><td><p>13</p></td><td><p>Lavras da Mangabeira</p></td></tr><tr><td><p>14</p></td><td><p>Madalena</p></td></tr><tr><td><p>15</p></td><td><p>Palmácia</p></td></tr><tr><td><p>16</p></td><td><p>Paramoti</p></td></tr><tr><td><p>17</p></td><td><p>São Gonçalo do Amarante</p></td></tr><tr><td><p>18</p></td><td><p>São Luís do Curu</p></td></tr><tr><td><p>19</p></td><td><p>Tabuleiro do Norte</p></td></tr><tr><td><p>20</p></td><td><p>Tarrafas</p></td></tr><tr><td><p>21</p></td><td><p>Tejuçuoca</p></td></tr><tr><td><p>22</p></td><td><p>Umari</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 01 | Aracati |
+| 02 | Assaré |
+| 03 | Caririaçu |
+| 04 | Cariús |
+| 05 | Cascavel |
+| 06 | Catarina |
+| 07 | Cedro |
+| 08 | Crateús |
+| 09 | Icó |
+| 10 | Irauçuba |
+| 11 | Jaguaribara |
+| 12 | Jaguaribe |
+| 13 | Lavras da Mangabeira |
+| 14 | Madalena |
+| 15 | Palmácia |
+| 16 | Paramoti |
+| 17 | São Gonçalo do Amarante |
+| 18 | São Luís do Curu |
+| 19 | Tabuleiro do Norte |
+| 20 | Tarrafas |
+| 21 | Tejuçuoca |
+| 22 | Umari |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -27,20 +27,29 @@ I - Não constatado “não conformidade”:
 
 a) Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PrismaFive Informática Ltda EPP</p> <p>José Siqueira, 740, Sala 201, Ressacada</p> <p>Itajaí/SC</p> <p>CEP: 88.307-311</p> </td> <td> <p>72.216.518/0001-78</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0672018</p> <p>Nome: FARMAFACIL MANIPULACAO E DROGARIA</p> <p>Versão: 18.01</p> <p>Código MD5: AAD3EEE4A6B9CDF16620843872889B8A *PRISMA5_MD</p> <p>Data do término da análise: 05/09/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PrismaFive Informática Ltda EPP<br>José Siqueira, 740, Sala 201, Ressacada<br>Itajaí/SC<br>CEP: 88.307-311 | 72.216.518/0001-78 | Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0672018<br>Nome: FARMAFACIL MANIPULACAO E DROGARIA<br>Versão: 18.01<br>Código MD5: AAD3EEE4A6B9CDF16620843872889B8A \*PRISMA5\_MD<br>Data do término da análise: 05/09/2018 |
 
 b) Pontifícia Universidade Católica do Rio Grande do Sul – PUC/RS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Inovar Informática Ltda</p> <p>Rua Alticimo Tournier, 312, Sala 01</p> <p>Ararangua/SC</p> <p>CEP: 88.906-720</p> </td> <td> <p>04.617.343/0001-50</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0172018</p> <p>Nome: Inovar Vendas</p> <p>Versão: 5.7.0</p> <p>Código MD5: 3c31359e1083eb704a7510f975289141 *Vendas</p> <p>Data do término da análise: 17/08/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Inovar Informática Ltda<br>Rua Alticimo Tournier, 312, Sala 01<br>Ararangua/SC<br>CEP: 88.906-720 | 04.617.343/0001-50 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0172018<br>Nome: Inovar Vendas<br>Versão: 5.7.0<br>Código MD5: 3c31359e1083eb704a7510f975289141 \*Vendas<br>Data do término da análise: 17/08/2018 |
 
 c) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Spectrum Informática Eireli ME AV. Rio Branco, 817, Centro</p> <p>Florianópolis/SC</p> <p>CEP: 88.015-200</p> <p> </p> </td> <td> <p>95.830.048/0001-33</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0382018</p> <p>Nome: SPECTRUM FRENTE DE CAIXA<br> Versão: 11.0<br> Código MD5: 4e35bf1b3633e57a98a95ca98939b5bf CAIXA</p> <p>Data do término da análise: 19/09/2018</p> </td> </tr><tr><td> <p>Eugênio Raulino Koerich S/A Com. e Indústria</p> <p>Rua Deodoro, 190, Centro</p> <p>Florianópolis/SC</p> <p>CEP: 88.010-020</p> <p> </p> </td> <td> <p>86.184.074/0018-99</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0392018</p> <p>Nome: Kaixa<br> Versão: 4.00<br> Código MD5: fc1576f8ee16873981458edb9536f173 kpafapp</p> <p>Data do término da análise: 20/09/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Spectrum Informática Eireli ME AV. Rio Branco, 817, Centro<br>Florianópolis/SC<br>CEP: 88.015-200 | 95.830.048/0001-33 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0382018<br>Nome: SPECTRUM FRENTE DE CAIXA<br>Versão: 11.0<br>Código MD5: 4e35bf1b3633e57a98a95ca98939b5bf CAIXA<br>Data do término da análise: 19/09/2018 |
+| Eugênio Raulino Koerich S/A Com. e Indústria<br>Rua Deodoro, 190, Centro<br>Florianópolis/SC<br>CEP: 88.010-020 | 86.184.074/0018-99 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0392018<br>Nome: Kaixa<br>Versão: 4.00<br>Código MD5: fc1576f8ee16873981458edb9536f173 kpafapp<br>Data do término da análise: 20/09/2018 |
 
 II - Constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Hilton J Menezes Sistemas</p> <p>AV. Prefeito Osmar Cunha, 183, Centro</p> <p>Florianópolis/SC</p> <p>CEP: 88.015-100</p> </td> <td> <p>72.432.545/0001-88</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0372018</p> <p>Nome: WINLOJAS</p> <p>Versão: 4.0</p> <p>Código MD5: 2ff809aafdb7c8a5d113f3bf478680a5 PdvWinLojas</p> <p>Data do término da análise: 14/09/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Hilton J Menezes Sistemas<br>AV. Prefeito Osmar Cunha, 183, Centro<br>Florianópolis/SC<br>CEP: 88.015-100 | 72.432.545/0001-88 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0372018<br>Nome: WINLOJAS<br>Versão: 4.0<br>Código MD5: 2ff809aafdb7c8a5d113f3bf478680a5 PdvWinLojas<br>Data do término da análise: 14/09/2018 |
 
 BRUNO PESSANHA NEGRIS

@@ -21,6 +21,12 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 01/2021, publicado no DOU de 04/08/2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Escola Politécnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Engenharia Mecânica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Dinâmica das Máquinas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.019958/2022-29</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Vergílio Torezan Silingardi Del Claro</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Escola Politécnica |
+| --- | --- |
+| Departamento: Engenharia Mecânica | Área de Conhecimento: Dinâmica das Máquinas |
+| Classe: Adjunto A | Regime de Trabalho: DE |
+| Processo: 23066.019958/2022-29 | Vagas: 01 |
+| Ord Classif Geral | Nome |
+| 1º | Vergílio Torezan Silingardi Del Claro |
 
 DENISE VIEIRA DA SILVA

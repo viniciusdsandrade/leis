@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69430/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69430/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69430"
-sha256_texto: "663f0115f7e6077fc8f6c4dea707b53523c94b85efbd7c0c12ca943308932936"
+sha256_texto: "38d4a06402c4c929687805217fd2a1d6db70ad3d8af3291a88872341123b7230"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 201, de 11 de novembro de 2015
@@ -29,7 +29,13 @@ Art. 1~~º~~ O artigo 2~~º~~ do Ato Declaratório Executivo DRF/CXL n~~º~~ 57,
 
 a
 
-<table>  						<col>  						<col>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>Descrição  								do Produto</p>  							</td>  							<td>  								<p>Marca  								Comercial</p>  							</td>  							<td>  								<p>Classificação  								Fiscal</p>  							</td>  							<td>  								<p>Tipo  								do Recipiente</p>  							</td>  							<td>  								<p>Capacidade  								do Recipiente</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Coquetel  								Alcoólico com Malt Whiski</p>  							</td>  							<td>  								<p>Claiber</p>  							</td>  							<td>  								<p>2206.00.90</p>  							</td>  							<td>  								<p>não  								retornável</p>  							</td>  							<td>  								<p>1.000  								ml</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Cachaça  								Adoçada</p>  							</td>  							<td>  								<p>Galos  								da Serra</p>  							</td>  							<td>  								<p>2208.40.00</p>  							</td>  							<td>  								<p>não  								retornável</p>  							</td>  							<td>  								<p>900  								ml</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Caipirinha</p>  							</td>  							<td>  								<p>Galos  								da Serra</p>  							</td>  							<td>  								<p>2208.90.00</p>  							</td>  							<td>  								<p>não  								retornável</p>  							</td>  							<td>  								<p>900  								ml</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Bebida  								Alcoólica Mista</p>  							</td>  							<td>  								<p>Hup  								Ice</p>  							</td>  							<td>  								<p>2208.90.00</p>  							</td>  							<td>  								<p>não  								retornável</p>  							</td>  							<td>  								<p>275  								ml</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Vodca</p>  							</td>  							<td>  								<p>Oksana</p>  							</td>  							<td>  								<p>2208.60.00</p>  							</td>  							<td>  								<p>não  								retornável</p>  							</td>  							<td>  								<p>950  								ml</p>  							</td>  						</tr>  					</table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Coquetel Alcoólico com Malt Whiski | Claiber | 2206.00.90 | não retornável | 1.000 ml |
+| Cachaça Adoçada | Galos da Serra | 2208.40.00 | não retornável | 900 ml |
+| Caipirinha | Galos da Serra | 2208.90.00 | não retornável | 900 ml |
+| Bebida Alcoólica Mista | Hup Ice | 2208.90.00 | não retornável | 275 ml |
+| Vodca | Oksana | 2208.60.00 | não retornável | 950 ml |
 
 ”
 

@@ -83,7 +83,13 @@ TERMO DE EXECUÇÃO DO COMPONENTE CRÉDITOS FINANCEIROS DO PROGRAMA AGORA TEM ES
 
 DADOS DOS CELEBRANTES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Celebrante 1</p></td>      <td rowspan="1" colspan="1"><p>Celebrante 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C.N.P.J: ___________________________</p></td>      <td rowspan="1" colspan="1"><p>C.N.P.J: ___________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço: _________________________</p></td>      <td rowspan="1" colspan="1"><p>Endereço: _________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cidade - UF - CEP: _________________</p></td>      <td rowspan="1" colspan="1"><p>Cidade - UF - CEP: _________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço Eletrônico (e-mail): ________</p></td>      <td rowspan="1" colspan="1"><p>Endereço Eletrônico (e-mail): ________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone: __________________________</p></td>      <td rowspan="1" colspan="1"><p>Telefone: __________________________</p></td>     </tr>    </tbody>   </table>
+| Celebrante 1 | Celebrante 2 |
+| --- | --- |
+| C.N.P.J: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | C.N.P.J: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Endereço: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | Endereço: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Cidade - UF - CEP: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | Cidade - UF - CEP: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Endereço Eletrônico (e-mail): \_\_\_\_\_\_\_\_ | Endereço Eletrônico (e-mail): \_\_\_\_\_\_\_\_ |
+| Telefone: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | Telefone: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
 
 1\. CONTEXTO
 
@@ -93,7 +99,14 @@ O Componente Créditos Financeiros do Programa Agora Tem Especialistas tem como 
 
 2.1. Celebração de termo de execução e respectivo aditamento entre o (ente federado) e o estabelecimento de saúde (qualificação completa) para execução dos procedimentos dispostos na matriz de oferta atualizada:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO SIGTAP</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO PROCEDIMENTO</p></td>      <td rowspan="1" colspan="1"><p>VALOR UNITÁRIO</p></td>      <td rowspan="1" colspan="1"><p>QTDE ANUAL</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL MENSAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL ANUAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CÓDIGO SIGTAP</td><td>DESCRIÇÃO DO PROCEDIMENTO</td><td>VALOR UNITÁRIO</td><td>QTDE ANUAL</td><td>VALOR TOTAL ANUAL</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>TOTAL MENSAL</td><td></td><td colspan="3"></td></tr>
+<tr><td>TOTAL ANUAL</td><td></td><td colspan="3"></td></tr>
+</table>
 
 2.2. O contratante poderá revisar, a cada 180 (cento e oitenta) dias, a oferta disposta no quadro acima, sem alteração dos valores, de forma a adequá-la à sua demanda assistencial.
 
@@ -165,7 +178,13 @@ TERMO DE EXECUÇÃO DO COMPONENTE RESSARCIMENTO AO SUS DO PROGRAMA AGORA TEM ESP
 
 DADOS DOS CELEBRANTES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Celebrante 1</p></td>      <td rowspan="1" colspan="1"><p>Celebrante 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C.N.P.J: ___________________________</p></td>      <td rowspan="1" colspan="1"><p>C.N.P.J: ___________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço: _________________________</p></td>      <td rowspan="1" colspan="1"><p>Endereço: _________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cidade - UF - CEP: _________________</p></td>      <td rowspan="1" colspan="1"><p>Cidade - UF - CEP: _________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço Eletrônico (e-mail): ________</p></td>      <td rowspan="1" colspan="1"><p>Endereço Eletrônico (e-mail): ________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone: __________________________</p></td>      <td rowspan="1" colspan="1"><p>Telefone: __________________________</p></td>     </tr>    </tbody>   </table>
+| Celebrante 1 | Celebrante 2 |
+| --- | --- |
+| C.N.P.J: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | C.N.P.J: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Endereço: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | Endereço: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Cidade - UF - CEP: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | Cidade - UF - CEP: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Endereço Eletrônico (e-mail): \_\_\_\_\_\_\_\_ | Endereço Eletrônico (e-mail): \_\_\_\_\_\_\_\_ |
+| Telefone: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | Telefone: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
 
 1\. CONTEXTO
 
@@ -175,7 +194,14 @@ O Componente Ressarcimento ao SUS do Programa Agora Tem Especialistas tem como o
 
 2.1. Celebração de termo de execução e respectivo aditamento entre o (ente federado) e a operadora de plano privado de assistência à saúde (qualificação completa) para execução dos procedimentos dispostos na matriz de oferta atualizada:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO SIGTAP</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO PROCEDIMENTO</p></td>      <td rowspan="1" colspan="1"><p>VALOR UNITÁRIO</p></td>      <td rowspan="1" colspan="1"><p>QTDE ANUAL</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL MENSAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL ANUAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CÓDIGO SIGTAP</td><td>DESCRIÇÃO DO PROCEDIMENTO</td><td>VALOR UNITÁRIO</td><td>QTDE ANUAL</td><td>VALOR TOTAL ANUAL</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>TOTAL MENSAL</td><td></td><td colspan="3"></td></tr>
+<tr><td>TOTAL ANUAL</td><td></td><td colspan="3"></td></tr>
+</table>
 
 2.2. O contratante poderá revisar, a cada 180 (cento e oitenta) dias, a oferta disposta no quadro acima, sem alteração dos valores, de forma a adequá-la à sua demanda assistencial.
 

@@ -65,15 +65,463 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>População</p></td><td><p>Estrato</p></td><td><p>Valor (R$)</p></td></tr><tr><td><p>AC</p></td><td><p>120020</p></td><td><p>Cruzeiro do Sul</p></td><td><p>87.673</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>AC</p></td><td><p>120030</p></td><td><p>Feijó</p></td><td><p>34.675</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>AC</p></td><td><p>120033</p></td><td><p>Mâncio Lima</p></td><td><p>18.638</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>AC</p></td><td><p>120042</p></td><td><p>Rodrigues Alves</p></td><td><p>18.504</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270630</p></td><td><p>Palmeira dos Índios</p></td><td><p>73.096</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270940</p></td><td><p>Viçosa</p></td><td><p>25.773</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270490</p></td><td><p>Mar Vermelho</p></td><td><p>3.534</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>Manaus</p></td><td><p>2.145.444</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130120</p></td><td><p>Coari</p></td><td><p>84.272</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130420</p></td><td><p>Tefé</p></td><td><p>60.154</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130270</p></td><td><p>Manicoré</p></td><td><p>54.907</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130170</p></td><td><p>Humaitá</p></td><td><p>54.001</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130240</p></td><td><p>Lábrea</p></td><td><p>45.245</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130380</p></td><td><p>São Gabriel da Cachoeira</p></td><td><p>44.816</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130180</p></td><td><p>Ipixuna</p></td><td><p>28.933</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130100</p></td><td><p>Carauari</p></td><td><p>28.076</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130040</p></td><td><p>Barcelos</p></td><td><p>27.364</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130330</p></td><td><p>Novo Aripuanã</p></td><td><p>25.237</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130360</p></td><td><p>Santa Isabel do Rio Negro</p></td><td><p>24.436</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130020</p></td><td><p>Atalaia do Norte</p></td><td><p>19.438</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130410</p></td><td><p>Tapauá</p></td><td><p>17.299</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130090</p></td><td><p>Canutama</p></td><td><p>15.450</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>130230</p></td><td><p>Jutaí</p></td><td><p>14.753</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>AP</p></td><td><p>160060</p></td><td><p>Santana</p></td><td><p>119.610</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>AP</p></td><td><p>160053</p></td><td><p>Porto Grande</p></td><td><p>21.484</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>AP</p></td><td><p>160040</p></td><td><p>Mazagão</p></td><td><p>21.206</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>AP</p></td><td><p>160015</p></td><td><p>Pedra Branca do Amapari</p></td><td><p>15.931</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290070</p></td><td><p>Alagoinhas</p></td><td><p>150.832</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292870</p></td><td><p>Santo Antônio de Jesus</p></td><td><p>100.605</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291750</p></td><td><p>Jacobina</p></td><td><p>80.394</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290720</p></td><td><p>Casa Nova</p></td><td><p>71.366</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290600</p></td><td><p>Campo Formoso</p></td><td><p>70.912</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290390</p></td><td><p>Bom Jesus da Lapa</p></td><td><p>68.609</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291470</p></td><td><p>Itaberaba</p></td><td><p>64.325</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290750</p></td><td><p>Catu</p></td><td><p>54.424</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291760</p></td><td><p>Jaguaquara</p></td><td><p>54.163</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291390</p></td><td><p>Ipiaú</p></td><td><p>45.823</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292060</p></td><td><p>Maragogipe</p></td><td><p>44.555</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292700</p></td><td><p>Rio Real</p></td><td><p>40.475</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291060</p></td><td><p>Esplanada</p></td><td><p>36.882</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292170</p></td><td><p>Morro do Chapéu</p></td><td><p>35.383</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292640</p></td><td><p>Riacho de Santana</p></td><td><p>35.240</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290490</p></td><td><p>Cachoeira</p></td><td><p>33.861</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292630</p></td><td><p>Riachão do Jacuípe</p></td><td><p>33.403</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290930</p></td><td><p>Correntina</p></td><td><p>32.081</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292370</p></td><td><p>Paratinga</p></td><td><p>31.853</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292720</p></td><td><p>Ruy Barbosa</p></td><td><p>30.767</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290590</p></td><td><p>Campo Alegre de Lourdes</p></td><td><p>28.844</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291915</p></td><td><p>Lapão</p></td><td><p>27.170</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292210</p></td><td><p>Mundo Novo</p></td><td><p>26.575</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292120</p></td><td><p>Miguel Calmon</p></td><td><p>26.159</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290620</p></td><td><p>Canarana</p></td><td><p>26.020</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291440</p></td><td><p>Iraquara</p></td><td><p>24.942</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292620</p></td><td><p>Riachão das Neves</p></td><td><p>22.343</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292240</p></td><td><p>Mutuípe</p></td><td><p>22.156</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290410</p></td><td><p>Boquira</p></td><td><p>21.520</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>293280</p></td><td><p>Utinga</p></td><td><p>19.098</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290810</p></td><td><p>Cocos</p></td><td><p>18.746</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290530</p></td><td><p>Cafarnaum</p></td><td><p>18.356</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291240</p></td><td><p>Ibipeba</p></td><td><p>18.097</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292960</p></td><td><p>Sapeaçu</p></td><td><p>17.387</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290830</p></td><td><p>Conceição do Almeida</p></td><td><p>17.332</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291310</p></td><td><p>Ibititá</p></td><td><p>17.150</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>293130</p></td><td><p>Tapiramutá</p></td><td><p>17.046</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>293080</p></td><td><p>Souto Soares</p></td><td><p>16.905</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292020</p></td><td><p>Malhada</p></td><td><p>16.830</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290405</p></td><td><p>Bonito</p></td><td><p>16.637</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291340</p></td><td><p>Igaporã</p></td><td><p>15.630</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292905</p></td><td><p>São Félix do Coribe</p></td><td><p>15.310</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292560</p></td><td><p>Presidente Dutra</p></td><td><p>15.121</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291820</p></td><td><p>Jiquiriçá</p></td><td><p>14.516</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290660</p></td><td><p>Candiba</p></td><td><p>14.268</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290970</p></td><td><p>Cristópolis</p></td><td><p>13.872</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>293060</p></td><td><p>Serrolândia</p></td><td><p>13.347</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290130</p></td><td><p>Andaraí</p></td><td><p>13.153</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292980</p></td><td><p>Saúde</p></td><td><p>12.883</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>293345</p></td><td><p>Wanderley</p></td><td><p>12.299</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292105</p></td><td><p>Matina</p></td><td><p>12.116</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292690</p></td><td><p>Rio do Pires</p></td><td><p>11.645</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291960</p></td><td><p>Macajuba</p></td><td><p>11.364</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292205</p></td><td><p>Mulungu do Morro</p></td><td><p>11.114</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291733</p></td><td><p>Iuiú</p></td><td><p>10.969</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290050</p></td><td><p>Érico Cardoso</p></td><td><p>10.662</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290510</p></td><td><p>Caém</p></td><td><p>9.372</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>293340</p></td><td><p>Wagner</p></td><td><p>9.347</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290755</p></td><td><p>Caturama</p></td><td><p>9.340</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>293310</p></td><td><p>Várzea do Poço</p></td><td><p>9.130</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290230</p></td><td><p>Aratuípe</p></td><td><p>8.813</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>291735</p></td><td><p>Jaborandi</p></td><td><p>8.496</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292935</p></td><td><p>São José da Vitória</p></td><td><p>5.710</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290950</p></td><td><p>Cravolândia</p></td><td><p>5.349</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>290740</p></td><td><p>Catolândia</p></td><td><p>3.555</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230440</p></td><td><p>Fortaleza</p></td><td><p>2.643.247</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230370</p></td><td><p>Caucaia</p></td><td><p>363.982</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230730</p></td><td><p>Juazeiro do Norte</p></td><td><p>271.926</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230640</p></td><td><p>Itapipoca</p></td><td><p>128.135</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>231180</p></td><td><p>Russas</p></td><td><p>76.884</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>230190</p></td><td><p>Barbalha</p></td><td><p>60.155</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>DF</p></td><td><p>530010</p></td><td><p>Brasília</p></td><td><p>2.974.703</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>320080</p></td><td><p>Baixo Guandu</p></td><td><p>30.862</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>ES</p></td><td><p>320405</p></td><td><p>Pedro Canário</p></td><td><p>25.982</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520110</p></td><td><p>Anápolis</p></td><td><p>381.970</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520800</p></td><td><p>Formosa</p></td><td><p>119.506</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521150</p></td><td><p>Itumbiara</p></td><td><p>103.652</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520860</p></td><td><p>Goianésia</p></td><td><p>69.072</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521180</p></td><td><p>Jaraguá</p></td><td><p>49.667</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521830</p></td><td><p>Posse</p></td><td><p>36.375</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520910</p></td><td><p>Goiatuba</p></td><td><p>33.986</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr></table>
+| UF | IBGE | Município | População | Estrato | Valor (R$) |
+| --- | --- | --- | --- | --- | --- |
+| AC | 120020 | Cruzeiro do Sul | 87.673 | 2 | 80.000,00 |
+| AC | 120030 | Feijó | 34.675 | 3 | 30.000,00 |
+| AC | 120033 | Mâncio Lima | 18.638 | 4 | 10.000,00 |
+| AC | 120042 | Rodrigues Alves | 18.504 | 4 | 10.000,00 |
+| AL | 270630 | Palmeira dos Índios | 73.096 | 2 | 80.000,00 |
+| AL | 270940 | Viçosa | 25.773 | 3 | 30.000,00 |
+| AL | 270490 | Mar Vermelho | 3.534 | 4 | 10.000,00 |
+| AM | 130260 | Manaus | 2.145.444 | 1 | 450.000,00 |
+| AM | 130120 | Coari | 84.272 | 2 | 80.000,00 |
+| AM | 130420 | Tefé | 60.154 | 2 | 80.000,00 |
+| AM | 130270 | Manicoré | 54.907 | 2 | 80.000,00 |
+| AM | 130170 | Humaitá | 54.001 | 2 | 80.000,00 |
+| AM | 130240 | Lábrea | 45.245 | 3 | 30.000,00 |
+| AM | 130380 | São Gabriel da Cachoeira | 44.816 | 3 | 30.000,00 |
+| AM | 130180 | Ipixuna | 28.933 | 3 | 30.000,00 |
+| AM | 130100 | Carauari | 28.076 | 3 | 30.000,00 |
+| AM | 130040 | Barcelos | 27.364 | 3 | 30.000,00 |
+| AM | 130330 | Novo Aripuanã | 25.237 | 3 | 30.000,00 |
+| AM | 130360 | Santa Isabel do Rio Negro | 24.436 | 3 | 30.000,00 |
+| AM | 130020 | Atalaia do Norte | 19.438 | 4 | 10.000,00 |
+| AM | 130410 | Tapauá | 17.299 | 4 | 10.000,00 |
+| AM | 130090 | Canutama | 15.450 | 4 | 10.000,00 |
+| AM | 130230 | Jutaí | 14.753 | 4 | 10.000,00 |
+| AP | 160060 | Santana | 119.610 | 1 | 450.000,00 |
+| AP | 160053 | Porto Grande | 21.484 | 3 | 30.000,00 |
+| AP | 160040 | Mazagão | 21.206 | 3 | 30.000,00 |
+| AP | 160015 | Pedra Branca do Amapari | 15.931 | 4 | 10.000,00 |
+| BA | 290070 | Alagoinhas | 150.832 | 1 | 450.000,00 |
+| BA | 292870 | Santo Antônio de Jesus | 100.605 | 1 | 450.000,00 |
+| BA | 291750 | Jacobina | 80.394 | 2 | 80.000,00 |
+| BA | 290720 | Casa Nova | 71.366 | 2 | 80.000,00 |
+| BA | 290600 | Campo Formoso | 70.912 | 2 | 80.000,00 |
+| BA | 290390 | Bom Jesus da Lapa | 68.609 | 2 | 80.000,00 |
+| BA | 291470 | Itaberaba | 64.325 | 2 | 80.000,00 |
+| BA | 290750 | Catu | 54.424 | 2 | 80.000,00 |
+| BA | 291760 | Jaguaquara | 54.163 | 2 | 80.000,00 |
+| BA | 291390 | Ipiaú | 45.823 | 3 | 30.000,00 |
+| BA | 292060 | Maragogipe | 44.555 | 3 | 30.000,00 |
+| BA | 292700 | Rio Real | 40.475 | 3 | 30.000,00 |
+| BA | 291060 | Esplanada | 36.882 | 3 | 30.000,00 |
+| BA | 292170 | Morro do Chapéu | 35.383 | 3 | 30.000,00 |
+| BA | 292640 | Riacho de Santana | 35.240 | 3 | 30.000,00 |
+| BA | 290490 | Cachoeira | 33.861 | 3 | 30.000,00 |
+| BA | 292630 | Riachão do Jacuípe | 33.403 | 3 | 30.000,00 |
+| BA | 290930 | Correntina | 32.081 | 3 | 30.000,00 |
+| BA | 292370 | Paratinga | 31.853 | 3 | 30.000,00 |
+| BA | 292720 | Ruy Barbosa | 30.767 | 3 | 30.000,00 |
+| BA | 290590 | Campo Alegre de Lourdes | 28.844 | 3 | 30.000,00 |
+| BA | 291915 | Lapão | 27.170 | 3 | 30.000,00 |
+| BA | 292210 | Mundo Novo | 26.575 | 3 | 30.000,00 |
+| BA | 292120 | Miguel Calmon | 26.159 | 3 | 30.000,00 |
+| BA | 290620 | Canarana | 26.020 | 3 | 30.000,00 |
+| BA | 291440 | Iraquara | 24.942 | 3 | 30.000,00 |
+| BA | 292620 | Riachão das Neves | 22.343 | 3 | 30.000,00 |
+| BA | 292240 | Mutuípe | 22.156 | 3 | 30.000,00 |
+| BA | 290410 | Boquira | 21.520 | 3 | 30.000,00 |
+| BA | 293280 | Utinga | 19.098 | 4 | 10.000,00 |
+| BA | 290810 | Cocos | 18.746 | 4 | 10.000,00 |
+| BA | 290530 | Cafarnaum | 18.356 | 4 | 10.000,00 |
+| BA | 291240 | Ibipeba | 18.097 | 4 | 10.000,00 |
+| BA | 292960 | Sapeaçu | 17.387 | 4 | 10.000,00 |
+| BA | 290830 | Conceição do Almeida | 17.332 | 4 | 10.000,00 |
+| BA | 291310 | Ibititá | 17.150 | 4 | 10.000,00 |
+| BA | 293130 | Tapiramutá | 17.046 | 4 | 10.000,00 |
+| BA | 293080 | Souto Soares | 16.905 | 4 | 10.000,00 |
+| BA | 292020 | Malhada | 16.830 | 4 | 10.000,00 |
+| BA | 290405 | Bonito | 16.637 | 4 | 10.000,00 |
+| BA | 291340 | Igaporã | 15.630 | 4 | 10.000,00 |
+| BA | 292905 | São Félix do Coribe | 15.310 | 4 | 10.000,00 |
+| BA | 292560 | Presidente Dutra | 15.121 | 4 | 10.000,00 |
+| BA | 291820 | Jiquiriçá | 14.516 | 4 | 10.000,00 |
+| BA | 290660 | Candiba | 14.268 | 4 | 10.000,00 |
+| BA | 290970 | Cristópolis | 13.872 | 4 | 10.000,00 |
+| BA | 293060 | Serrolândia | 13.347 | 4 | 10.000,00 |
+| BA | 290130 | Andaraí | 13.153 | 4 | 10.000,00 |
+| BA | 292980 | Saúde | 12.883 | 4 | 10.000,00 |
+| BA | 293345 | Wanderley | 12.299 | 4 | 10.000,00 |
+| BA | 292105 | Matina | 12.116 | 4 | 10.000,00 |
+| BA | 292690 | Rio do Pires | 11.645 | 4 | 10.000,00 |
+| BA | 291960 | Macajuba | 11.364 | 4 | 10.000,00 |
+| BA | 292205 | Mulungu do Morro | 11.114 | 4 | 10.000,00 |
+| BA | 291733 | Iuiú | 10.969 | 4 | 10.000,00 |
+| BA | 290050 | Érico Cardoso | 10.662 | 4 | 10.000,00 |
+| BA | 290510 | Caém | 9.372 | 4 | 10.000,00 |
+| BA | 293340 | Wagner | 9.347 | 4 | 10.000,00 |
+| BA | 290755 | Caturama | 9.340 | 4 | 10.000,00 |
+| BA | 293310 | Várzea do Poço | 9.130 | 4 | 10.000,00 |
+| BA | 290230 | Aratuípe | 8.813 | 4 | 10.000,00 |
+| BA | 291735 | Jaborandi | 8.496 | 4 | 10.000,00 |
+| BA | 292935 | São José da Vitória | 5.710 | 4 | 10.000,00 |
+| BA | 290950 | Cravolândia | 5.349 | 4 | 10.000,00 |
+| BA | 290740 | Catolândia | 3.555 | 4 | 10.000,00 |
+| CE | 230440 | Fortaleza | 2.643.247 | 1 | 450.000,00 |
+| CE | 230370 | Caucaia | 363.982 | 1 | 450.000,00 |
+| CE | 230730 | Juazeiro do Norte | 271.926 | 1 | 450.000,00 |
+| CE | 230640 | Itapipoca | 128.135 | 1 | 450.000,00 |
+| CE | 231180 | Russas | 76.884 | 2 | 80.000,00 |
+| CE | 230190 | Barbalha | 60.155 | 2 | 80.000,00 |
+| DF | 530010 | Brasília | 2.974.703 | 1 | 450.000,00 |
+| ES | 320080 | Baixo Guandu | 30.862 | 3 | 30.000,00 |
+| ES | 320405 | Pedro Canário | 25.982 | 3 | 30.000,00 |
+| GO | 520110 | Anápolis | 381.970 | 1 | 450.000,00 |
+| GO | 520800 | Formosa | 119.506 | 1 | 450.000,00 |
+| GO | 521150 | Itumbiara | 103.652 | 1 | 450.000,00 |
+| GO | 520860 | Goianésia | 69.072 | 2 | 80.000,00 |
+| GO | 521180 | Jaraguá | 49.667 | 3 | 30.000,00 |
+| GO | 521830 | Posse | 36.375 | 3 | 30.000,00 |
+| GO | 520910 | Goiatuba | 33.986 | 3 | 30.000,00 |
 
-<table><tr></tr><tr><td><p>GO</p></td><td><p>522010</p></td><td><p>São Luís de Montes Belos</p></td><td><p>33.470</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520551</p></td><td><p>Cocalzinho de Goiás</p></td><td><p>19.971</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520990</p></td><td><p>Iaciara</p></td><td><p>13.808</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521860</p></td><td><p>Rialma</p></td><td><p>10.896</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521270</p></td><td><p>Mambaí</p></td><td><p>8.680</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521900</p></td><td><p>Sanclerlândia</p></td><td><p>7.642</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>522068</p></td><td><p>Simolândia</p></td><td><p>6.832</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520830</p></td><td><p>Divinópolis de Goiás</p></td><td><p>4.830</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520940</p></td><td><p>Guarani de Goiás</p></td><td><p>3.940</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521935</p></td><td><p>Santa Isabel</p></td><td><p>3.803</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>522108</p></td><td><p>Teresina de Goiás</p></td><td><p>3.416</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>520670</p></td><td><p>Damianópolis</p></td><td><p>3.315</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521490</p></td><td><p>Nova Roma</p></td><td><p>3.293</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>521015</p></td><td><p>Ipiranga de Goiás</p></td><td><p>2.893</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>211130</p></td><td><p>São Luís</p></td><td><p>1.094.667</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210530</p></td><td><p>Imperatriz</p></td><td><p>258.016</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>211120</p></td><td><p>São José de Ribamar</p></td><td><p>176.321</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>211220</p></td><td><p>Timon</p></td><td><p>167.973</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210300</p></td><td><p>Caxias</p></td><td><p>164.224</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210330</p></td><td><p>Codó</p></td><td><p>122.597</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210005</p></td><td><p>Açailândia</p></td><td><p>111.757</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210140</p></td><td><p>Balsas</p></td><td><p>93.826</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210990</p></td><td><p>Santa Inês</p></td><td><p>88.590</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210160</p></td><td><p>Barra do Corda</p></td><td><p>87.794</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210320</p></td><td><p>Chapadinha</p></td><td><p>79.145</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210232</p></td><td><p>Buriticupu</p></td><td><p>71.723</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210480</p></td><td><p>Grajaú</p></td><td><p>68.876</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210540</p></td><td><p>Itapecuru Mirim</p></td><td><p>67.673</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>211400</p></td><td><p>Zé Doca</p></td><td><p>51.471</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210340</p></td><td><p>Coelho Neto</p></td><td><p>49.246</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210060</p></td><td><p>Amarante do Maranhão</p></td><td><p>41.136</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>211070</p></td><td><p>São Domingos do Maranhão</p></td><td><p>34.368</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210203</p></td><td><p>Bom Jesus das Selvas</p></td><td><p>33.479</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>211110</p></td><td><p>São João dos Patos</p></td><td><p>25.860</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>211245</p></td><td><p>Turilândia</p></td><td><p>25.365</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210825</p></td><td><p>Pedro do Rosário</p></td><td><p>24.930</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210230</p></td><td><p>Buriti Bravo</p></td><td><p>23.827</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210790</p></td><td><p>Passagem Franca</p></td><td><p>18.898</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210547</p></td><td><p>Jenipapo dos Vieiras</p></td><td><p>16.432</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210390</p></td><td><p>Duque Bacelar</p></td><td><p>11.296</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>211167</p></td><td><p>São Roberto</p></td><td><p>6.649</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>210010</p></td><td><p>Afonso Cunha</p></td><td><p>6.469</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310620</p></td><td><p>Belo Horizonte</p></td><td><p>2.501.576</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>317020</p></td><td><p>Uberlândia</p></td><td><p>683.247</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>Contagem</p></td><td><p>659.070</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314330</p></td><td><p>Montes Claros</p></td><td><p>404.804</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315460</p></td><td><p>Ribeirão das Neves</p></td><td><p>331.045</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312770</p></td><td><p>Governador Valadares</p></td><td><p>278.685</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313130</p></td><td><p>Ipatinga</p></td><td><p>261.344</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314800</p></td><td><p>Patos de Minas</p></td><td><p>150.833</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310350</p></td><td><p>Araguari</p></td><td><p>116.691</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314790</p></td><td><p>Passos</p></td><td><p>113.998</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311940</p></td><td><p>Coronel Fabriciano</p></td><td><p>109.405</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313420</p></td><td><p>Ituiutaba</p></td><td><p>104.067</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314700</p></td><td><p>Paracatu</p></td><td><p>92.430</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314810</p></td><td><p>Patrocínio</p></td><td><p>90.041</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>317040</p></td><td><p>Unaí</p></td><td><p>83.808</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312090</p></td><td><p>Curvelo</p></td><td><p>79.625</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313510</p></td><td><p>Janaúba</p></td><td><p>71.265</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312610</p></td><td><p>Formiga</p></td><td><p>67.540</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312710</p></td><td><p>Frutal</p></td><td><p>58.962</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315120</p></td><td><p>Pirapora</p></td><td><p>56.208</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316110</p></td><td><p>São Francisco</p></td><td><p>56.163</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310730</p></td><td><p>Bocaiúva</p></td><td><p>49.942</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314310</p></td><td><p>Monte Carmelo</p></td><td><p>47.682</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312160</p></td><td><p>Diamantina</p></td><td><p>47.617</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313440</p></td><td><p>Iturama</p></td><td><p>38.822</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313505</p></td><td><p>Jaíba</p></td><td><p>38.413</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315220</p></td><td><p>Porteirinha</p></td><td><p>37.950</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310340</p></td><td><p>Araçuaí</p></td><td><p>36.705</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313250</p></td><td><p>Itamarandiba</p></td><td><p>34.527</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315150</p></td><td><p>Piumhi</p></td><td><p>34.456</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310860</p></td><td><p>Brasília de Minas</p></td><td><p>32.288</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316935</p></td><td><p>Três Marias</p></td><td><p>31.984</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312430</p></td><td><p>Espinosa</p></td><td><p>31.624</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314530</p></td><td><p>Novo Cruzeiro</p></td><td><p>31.326</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315560</p></td><td><p>Rio Pardo de Minas</p></td><td><p>30.779</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311430</p></td><td><p>Carmo do Paranaíba</p></td><td><p>30.324</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311730</p></td><td><p>Conceição das Alagoas</p></td><td><p>27.425</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312670</p></td><td><p>Francisco Sá</p></td><td><p>26.181</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315690</p></td><td><p>Sacramento</p></td><td><p>25.989</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316240</p></td><td><p>São João da Ponte</p></td><td><p>25.235</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310930</p></td><td><p>Buritis</p></td><td><p>24.663</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311910</p></td><td><p>Corinto</p></td><td><p>23.797</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310020</p></td><td><p>Abaeté</p></td><td><p>23.223</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313270</p></td><td><p>Itambacuri</p></td><td><p>23.212</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313350</p></td><td><p>Itapecerica</p></td><td><p>21.763</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314320</p></td><td><p>Monte Santo de Minas</p></td><td><p>21.534</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314290</p></td><td><p>Monte Azul</p></td><td><p>21.017</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314280</p></td><td><p>Monte Alegre de Minas</p></td><td><p>20.999</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314410</p></td><td><p>Muzambinho</p></td><td><p>20.594</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>317100</p></td><td><p>Vazante</p></td><td><p>20.537</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311110</p></td><td><p>Campina Verde</p></td><td><p>19.738</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313120</p></td><td><p>Ipanema</p></td><td><p>19.717</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315340</p></td><td><p>Presidente Olegário</p></td><td><p>19.377</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>317090</p></td><td><p>Varzelândia</p></td><td><p>19.335</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313930</p></td><td><p>Manga</p></td><td><p>18.594</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313880</p></td><td><p>Luz</p></td><td><p>18.172</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313210</p></td><td><p>Itacarambi</p></td><td><p>18.142</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311510</p></td><td><p>Cássia</p></td><td><p>17.739</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315240</p></td><td><p>Poté</p></td><td><p>16.491</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314980</p></td><td><p>Perdizes</p></td><td><p>16.009</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312780</p></td><td><p>Grão Mogol</p></td><td><p>15.779</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314500</p></td><td><p>Nova Ponte</p></td><td><p>15.280</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314270</p></td><td><p>Montalvânia</p></td><td><p>15.012</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313400</p></td><td><p>Itinga</p></td><td><p>14.956</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>317160</p></td><td><p>Virgem da Lapa</p></td><td><p>13.764</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315770</p></td><td><p>Santa Juliana</p></td><td><p>13.743</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316245</p></td><td><p>São João das Missões</p></td><td><p>12.899</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314100</p></td><td><p>Mato Verde</p></td><td><p>12.508</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>317000</p></td><td><p>Ubaí</p></td><td><p>12.466</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316420</p></td><td><p>São Romão</p></td><td><p>12.139</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310650</p></td><td><p>Berilo</p></td><td><p>11.995</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313005</p></td><td><p>Icaraí de Minas</p></td><td><p>11.879</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316680</p></td><td><p>Serra do Salitre</p></td><td><p>11.493</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311710</p></td><td><p>Conceição da Aparecida</p></td><td><p>10.261</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313290</p></td><td><p>Itamogi</p></td><td><p>10.229</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315450</p></td><td><p>Riacho dos Machados</p></td><td><p>9.487</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>317103</p></td><td><p>Verdelândia</p></td><td><p>9.265</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313865</p></td><td><p>Lontra</p></td><td><p>9.008</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315050</p></td><td><p>Pimenta</p></td><td><p>8.631</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311280</p></td><td><p>Capitólio</p></td><td><p>8.601</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312960</p></td><td><p>Ibiaí</p></td><td><p>8.351</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312480</p></td><td><p>Estrela do Sul</p></td><td><p>7.936</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310500</p></td><td><p>Baldim</p></td><td><p>7.851</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313480</p></td><td><p>Jacuí</p></td><td><p>7.681</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313710</p></td><td><p>Lagamar</p></td><td><p>7.627</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313560</p></td><td><p>Jequitaí</p></td><td><p>7.597</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>311650</p></td><td><p>Claro dos Poções</p></td><td><p>7.590</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313862</p></td><td><p>Limeira do Oeste</p></td><td><p>7.481</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316220</p></td><td><p>São João Batista do Glória</p></td><td><p>7.407</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316294</p></td><td><p>São José da Barra</p></td><td><p>7.371</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312380</p></td><td><p>Engenheiro Navarro</p></td><td><p>7.244</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>317075</p></td><td><p>Varjão de Minas</p></td><td><p>7.071</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316430</p></td><td><p>São Roque de Minas</p></td><td><p>7.026</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313868</p></td><td><p>Luislândia</p></td><td><p>6.680</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313925</p></td><td><p>Mamonas</p></td><td><p>6.532</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314625</p></td><td><p>Padre Carvalho</p></td><td><p>6.332</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314655</p></td><td><p>Pai Pedro</p></td><td><p>6.084</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314545</p></td><td><p>Olhos-d'Água</p></td><td><p>6.018</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312030</p></td><td><p>Cristália</p></td><td><p>5.960</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312680</p></td><td><p>Frei Gaspar</p></td><td><p>5.891</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312707</p></td><td><p>Fruta de Leite</p></td><td><p>5.441</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>314537</p></td><td><p>Novorizonte</p></td><td><p>5.273</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312733</p></td><td><p>Gameleiras</p></td><td><p>5.122</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312825</p></td><td><p>Guaraciama</p></td><td><p>4.954</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316225</p></td><td><p>São João da Lagoa</p></td><td><p>4.896</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316695</p></td><td><p>Serranópolis de Minas</p></td><td><p>4.752</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316265</p></td><td><p>São João do Pacuí</p></td><td><p>4.389</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>317043</p></td><td><p>União de Minas</p></td><td><p>4.325</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315213</p></td><td><p>Ponto Chique</p></td><td><p>4.237</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>313140</p></td><td><p>Ipiaçu</p></td><td><p>4.217</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315760</p></td><td><p>Santa Fé de Minas</p></td><td><p>3.866</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312247</p></td><td><p>Dom Bosco</p></td><td><p>3.699</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315320</p></td><td><p>Presidente Juscelino</p></td><td><p>3.676</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>310240</p></td><td><p>Alvorada de Minas</p></td><td><p>3.606</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315640</p></td><td><p>Romaria</p></td><td><p>3.547</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>312735</p></td><td><p>Glaucilândia</p></td><td><p>3.136</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>316820</p></td><td><p>Tapiraí</p></td><td><p>1.879</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500270</p></td><td><p>Campo Grande</p></td><td><p>885.711</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500830</p></td><td><p>Três Lagoas</p></td><td><p>119.465</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>500320</p></td><td><p>Corumbá</p></td><td><p>110.806</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>MT</p></td><td><p>510325</p></td><td><p>Colniza</p></td><td><p>37.280</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>MT</p></td><td><p>510020</p></td><td><p>Água Boa</p></td><td><p>25.229</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr></table>
+| GO | 522010 | São Luís de Montes Belos | 33.470 | 3 | 30.000,00 |
+| --- | --- | --- | --- | --- | --- |
+| GO | 520551 | Cocalzinho de Goiás | 19.971 | 4 | 10.000,00 |
+| GO | 520990 | Iaciara | 13.808 | 4 | 10.000,00 |
+| GO | 521860 | Rialma | 10.896 | 4 | 10.000,00 |
+| GO | 521270 | Mambaí | 8.680 | 4 | 10.000,00 |
+| GO | 521900 | Sanclerlândia | 7.642 | 4 | 10.000,00 |
+| GO | 522068 | Simolândia | 6.832 | 4 | 10.000,00 |
+| GO | 520830 | Divinópolis de Goiás | 4.830 | 4 | 10.000,00 |
+| GO | 520940 | Guarani de Goiás | 3.940 | 4 | 10.000,00 |
+| GO | 521935 | Santa Isabel | 3.803 | 4 | 10.000,00 |
+| GO | 522108 | Teresina de Goiás | 3.416 | 4 | 10.000,00 |
+| GO | 520670 | Damianópolis | 3.315 | 4 | 10.000,00 |
+| GO | 521490 | Nova Roma | 3.293 | 4 | 10.000,00 |
+| GO | 521015 | Ipiranga de Goiás | 2.893 | 4 | 10.000,00 |
+| MA | 211130 | São Luís | 1.094.667 | 1 | 450.000,00 |
+| MA | 210530 | Imperatriz | 258.016 | 1 | 450.000,00 |
+| MA | 211120 | São José de Ribamar | 176.321 | 1 | 450.000,00 |
+| MA | 211220 | Timon | 167.973 | 1 | 450.000,00 |
+| MA | 210300 | Caxias | 164.224 | 1 | 450.000,00 |
+| MA | 210330 | Codó | 122.597 | 1 | 450.000,00 |
+| MA | 210005 | Açailândia | 111.757 | 1 | 450.000,00 |
+| MA | 210140 | Balsas | 93.826 | 2 | 80.000,00 |
+| MA | 210990 | Santa Inês | 88.590 | 2 | 80.000,00 |
+| MA | 210160 | Barra do Corda | 87.794 | 2 | 80.000,00 |
+| MA | 210320 | Chapadinha | 79.145 | 2 | 80.000,00 |
+| MA | 210232 | Buriticupu | 71.723 | 2 | 80.000,00 |
+| MA | 210480 | Grajaú | 68.876 | 2 | 80.000,00 |
+| MA | 210540 | Itapecuru Mirim | 67.673 | 2 | 80.000,00 |
+| MA | 211400 | Zé Doca | 51.471 | 2 | 80.000,00 |
+| MA | 210340 | Coelho Neto | 49.246 | 3 | 30.000,00 |
+| MA | 210060 | Amarante do Maranhão | 41.136 | 3 | 30.000,00 |
+| MA | 211070 | São Domingos do Maranhão | 34.368 | 3 | 30.000,00 |
+| MA | 210203 | Bom Jesus das Selvas | 33.479 | 3 | 30.000,00 |
+| MA | 211110 | São João dos Patos | 25.860 | 3 | 30.000,00 |
+| MA | 211245 | Turilândia | 25.365 | 3 | 30.000,00 |
+| MA | 210825 | Pedro do Rosário | 24.930 | 3 | 30.000,00 |
+| MA | 210230 | Buriti Bravo | 23.827 | 3 | 30.000,00 |
+| MA | 210790 | Passagem Franca | 18.898 | 4 | 10.000,00 |
+| MA | 210547 | Jenipapo dos Vieiras | 16.432 | 4 | 10.000,00 |
+| MA | 210390 | Duque Bacelar | 11.296 | 4 | 10.000,00 |
+| MA | 211167 | São Roberto | 6.649 | 4 | 10.000,00 |
+| MA | 210010 | Afonso Cunha | 6.469 | 4 | 10.000,00 |
+| MG | 310620 | Belo Horizonte | 2.501.576 | 1 | 450.000,00 |
+| MG | 317020 | Uberlândia | 683.247 | 1 | 450.000,00 |
+| MG | 311860 | Contagem | 659.070 | 1 | 450.000,00 |
+| MG | 314330 | Montes Claros | 404.804 | 1 | 450.000,00 |
+| MG | 315460 | Ribeirão das Neves | 331.045 | 1 | 450.000,00 |
+| MG | 312770 | Governador Valadares | 278.685 | 1 | 450.000,00 |
+| MG | 313130 | Ipatinga | 261.344 | 1 | 450.000,00 |
+| MG | 314800 | Patos de Minas | 150.833 | 1 | 450.000,00 |
+| MG | 310350 | Araguari | 116.691 | 1 | 450.000,00 |
+| MG | 314790 | Passos | 113.998 | 1 | 450.000,00 |
+| MG | 311940 | Coronel Fabriciano | 109.405 | 1 | 450.000,00 |
+| MG | 313420 | Ituiutaba | 104.067 | 1 | 450.000,00 |
+| MG | 314700 | Paracatu | 92.430 | 2 | 80.000,00 |
+| MG | 314810 | Patrocínio | 90.041 | 2 | 80.000,00 |
+| MG | 317040 | Unaí | 83.808 | 2 | 80.000,00 |
+| MG | 312090 | Curvelo | 79.625 | 2 | 80.000,00 |
+| MG | 313510 | Janaúba | 71.265 | 2 | 80.000,00 |
+| MG | 312610 | Formiga | 67.540 | 2 | 80.000,00 |
+| MG | 312710 | Frutal | 58.962 | 2 | 80.000,00 |
+| MG | 315120 | Pirapora | 56.208 | 2 | 80.000,00 |
+| MG | 316110 | São Francisco | 56.163 | 2 | 80.000,00 |
+| MG | 310730 | Bocaiúva | 49.942 | 3 | 30.000,00 |
+| MG | 314310 | Monte Carmelo | 47.682 | 3 | 30.000,00 |
+| MG | 312160 | Diamantina | 47.617 | 3 | 30.000,00 |
+| MG | 313440 | Iturama | 38.822 | 3 | 30.000,00 |
+| MG | 313505 | Jaíba | 38.413 | 3 | 30.000,00 |
+| MG | 315220 | Porteirinha | 37.950 | 3 | 30.000,00 |
+| MG | 310340 | Araçuaí | 36.705 | 3 | 30.000,00 |
+| MG | 313250 | Itamarandiba | 34.527 | 3 | 30.000,00 |
+| MG | 315150 | Piumhi | 34.456 | 3 | 30.000,00 |
+| MG | 310860 | Brasília de Minas | 32.288 | 3 | 30.000,00 |
+| MG | 316935 | Três Marias | 31.984 | 3 | 30.000,00 |
+| MG | 312430 | Espinosa | 31.624 | 3 | 30.000,00 |
+| MG | 314530 | Novo Cruzeiro | 31.326 | 3 | 30.000,00 |
+| MG | 315560 | Rio Pardo de Minas | 30.779 | 3 | 30.000,00 |
+| MG | 311430 | Carmo do Paranaíba | 30.324 | 3 | 30.000,00 |
+| MG | 311730 | Conceição das Alagoas | 27.425 | 3 | 30.000,00 |
+| MG | 312670 | Francisco Sá | 26.181 | 3 | 30.000,00 |
+| MG | 315690 | Sacramento | 25.989 | 3 | 30.000,00 |
+| MG | 316240 | São João da Ponte | 25.235 | 3 | 30.000,00 |
+| MG | 310930 | Buritis | 24.663 | 3 | 30.000,00 |
+| MG | 311910 | Corinto | 23.797 | 3 | 30.000,00 |
+| MG | 310020 | Abaeté | 23.223 | 3 | 30.000,00 |
+| MG | 313270 | Itambacuri | 23.212 | 3 | 30.000,00 |
+| MG | 313350 | Itapecerica | 21.763 | 3 | 30.000,00 |
+| MG | 314320 | Monte Santo de Minas | 21.534 | 3 | 30.000,00 |
+| MG | 314290 | Monte Azul | 21.017 | 3 | 30.000,00 |
+| MG | 314280 | Monte Alegre de Minas | 20.999 | 3 | 30.000,00 |
+| MG | 314410 | Muzambinho | 20.594 | 3 | 30.000,00 |
+| MG | 317100 | Vazante | 20.537 | 3 | 30.000,00 |
+| MG | 311110 | Campina Verde | 19.738 | 4 | 10.000,00 |
+| MG | 313120 | Ipanema | 19.717 | 4 | 10.000,00 |
+| MG | 315340 | Presidente Olegário | 19.377 | 4 | 10.000,00 |
+| MG | 317090 | Varzelândia | 19.335 | 4 | 10.000,00 |
+| MG | 313930 | Manga | 18.594 | 4 | 10.000,00 |
+| MG | 313880 | Luz | 18.172 | 4 | 10.000,00 |
+| MG | 313210 | Itacarambi | 18.142 | 4 | 10.000,00 |
+| MG | 311510 | Cássia | 17.739 | 4 | 10.000,00 |
+| MG | 315240 | Poté | 16.491 | 4 | 10.000,00 |
+| MG | 314980 | Perdizes | 16.009 | 4 | 10.000,00 |
+| MG | 312780 | Grão Mogol | 15.779 | 4 | 10.000,00 |
+| MG | 314500 | Nova Ponte | 15.280 | 4 | 10.000,00 |
+| MG | 314270 | Montalvânia | 15.012 | 4 | 10.000,00 |
+| MG | 313400 | Itinga | 14.956 | 4 | 10.000,00 |
+| MG | 317160 | Virgem da Lapa | 13.764 | 4 | 10.000,00 |
+| MG | 315770 | Santa Juliana | 13.743 | 4 | 10.000,00 |
+| MG | 316245 | São João das Missões | 12.899 | 4 | 10.000,00 |
+| MG | 314100 | Mato Verde | 12.508 | 4 | 10.000,00 |
+| MG | 317000 | Ubaí | 12.466 | 4 | 10.000,00 |
+| MG | 316420 | São Romão | 12.139 | 4 | 10.000,00 |
+| MG | 310650 | Berilo | 11.995 | 4 | 10.000,00 |
+| MG | 313005 | Icaraí de Minas | 11.879 | 4 | 10.000,00 |
+| MG | 316680 | Serra do Salitre | 11.493 | 4 | 10.000,00 |
+| MG | 311710 | Conceição da Aparecida | 10.261 | 4 | 10.000,00 |
+| MG | 313290 | Itamogi | 10.229 | 4 | 10.000,00 |
+| MG | 315450 | Riacho dos Machados | 9.487 | 4 | 10.000,00 |
+| MG | 317103 | Verdelândia | 9.265 | 4 | 10.000,00 |
+| MG | 313865 | Lontra | 9.008 | 4 | 10.000,00 |
+| MG | 315050 | Pimenta | 8.631 | 4 | 10.000,00 |
+| MG | 311280 | Capitólio | 8.601 | 4 | 10.000,00 |
+| MG | 312960 | Ibiaí | 8.351 | 4 | 10.000,00 |
+| MG | 312480 | Estrela do Sul | 7.936 | 4 | 10.000,00 |
+| MG | 310500 | Baldim | 7.851 | 4 | 10.000,00 |
+| MG | 313480 | Jacuí | 7.681 | 4 | 10.000,00 |
+| MG | 313710 | Lagamar | 7.627 | 4 | 10.000,00 |
+| MG | 313560 | Jequitaí | 7.597 | 4 | 10.000,00 |
+| MG | 311650 | Claro dos Poções | 7.590 | 4 | 10.000,00 |
+| MG | 313862 | Limeira do Oeste | 7.481 | 4 | 10.000,00 |
+| MG | 316220 | São João Batista do Glória | 7.407 | 4 | 10.000,00 |
+| MG | 316294 | São José da Barra | 7.371 | 4 | 10.000,00 |
+| MG | 312380 | Engenheiro Navarro | 7.244 | 4 | 10.000,00 |
+| MG | 317075 | Varjão de Minas | 7.071 | 4 | 10.000,00 |
+| MG | 316430 | São Roque de Minas | 7.026 | 4 | 10.000,00 |
+| MG | 313868 | Luislândia | 6.680 | 4 | 10.000,00 |
+| MG | 313925 | Mamonas | 6.532 | 4 | 10.000,00 |
+| MG | 314625 | Padre Carvalho | 6.332 | 4 | 10.000,00 |
+| MG | 314655 | Pai Pedro | 6.084 | 4 | 10.000,00 |
+| MG | 314545 | Olhos-d'Água | 6.018 | 4 | 10.000,00 |
+| MG | 312030 | Cristália | 5.960 | 4 | 10.000,00 |
+| MG | 312680 | Frei Gaspar | 5.891 | 4 | 10.000,00 |
+| MG | 312707 | Fruta de Leite | 5.441 | 4 | 10.000,00 |
+| MG | 314537 | Novorizonte | 5.273 | 4 | 10.000,00 |
+| MG | 312733 | Gameleiras | 5.122 | 4 | 10.000,00 |
+| MG | 312825 | Guaraciama | 4.954 | 4 | 10.000,00 |
+| MG | 316225 | São João da Lagoa | 4.896 | 4 | 10.000,00 |
+| MG | 316695 | Serranópolis de Minas | 4.752 | 4 | 10.000,00 |
+| MG | 316265 | São João do Pacuí | 4.389 | 4 | 10.000,00 |
+| MG | 317043 | União de Minas | 4.325 | 4 | 10.000,00 |
+| MG | 315213 | Ponto Chique | 4.237 | 4 | 10.000,00 |
+| MG | 313140 | Ipiaçu | 4.217 | 4 | 10.000,00 |
+| MG | 315760 | Santa Fé de Minas | 3.866 | 4 | 10.000,00 |
+| MG | 312247 | Dom Bosco | 3.699 | 4 | 10.000,00 |
+| MG | 315320 | Presidente Juscelino | 3.676 | 4 | 10.000,00 |
+| MG | 310240 | Alvorada de Minas | 3.606 | 4 | 10.000,00 |
+| MG | 315640 | Romaria | 3.547 | 4 | 10.000,00 |
+| MG | 312735 | Glaucilândia | 3.136 | 4 | 10.000,00 |
+| MG | 316820 | Tapiraí | 1.879 | 4 | 10.000,00 |
+| MS | 500270 | Campo Grande | 885.711 | 1 | 450.000,00 |
+| MS | 500830 | Três Lagoas | 119.465 | 1 | 450.000,00 |
+| MS | 500320 | Corumbá | 110.806 | 1 | 450.000,00 |
+| MT | 510325 | Colniza | 37.280 | 3 | 30.000,00 |
+| MT | 510020 | Água Boa | 25.229 | 3 | 30.000,00 |
 
-<table><tr></tr><tr><td><p>MT</p></td><td><p>510360</p></td><td><p>Dom Aquino</p></td><td><p>8.199</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150420</p></td><td><p>Marabá</p></td><td><p>275.086</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150553</p></td><td><p>Parauapebas</p></td><td><p>202.882</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150010</p></td><td><p>Abaetetuba</p></td><td><p>156.292</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150210</p></td><td><p>Cametá</p></td><td><p>136.390</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150130</p></td><td><p>Barcarena</p></td><td><p>122.294</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150180</p></td><td><p>Breves</p></td><td><p>101.891</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150360</p></td><td><p>Itaituba</p></td><td><p>101.097</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150613</p></td><td><p>Redenção</p></td><td><p>83.997</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150470</p></td><td><p>Moju</p></td><td><p>80.988</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150800</p></td><td><p>Tomé-Açu</p></td><td><p>62.854</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150330</p></td><td><p>Igarapé-Miri</p></td><td><p>62.355</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150040</p></td><td><p>Alenquer</p></td><td><p>56.480</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150020</p></td><td><p>Acará</p></td><td><p>55.513</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150270</p></td><td><p>Conceição do Araguaia</p></td><td><p>47.734</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150840</p></td><td><p>Xinguara</p></td><td><p>44.410</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150490</p></td><td><p>Muaná</p></td><td><p>39.783</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150030</p></td><td><p>Afuá</p></td><td><p>38.863</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150215</p></td><td><p>Canaã dos Carajás</p></td><td><p>36.050</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150280</p></td><td><p>Curralinho</p></td><td><p>33.893</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150295</p></td><td><p>Eldorado do Carajás</p></td><td><p>33.674</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150520</p></td><td><p>Oeiras do Pará</p></td><td><p>32.168</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150720</p></td><td><p>São Domingos do Capim</p></td><td><p>31.837</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150570</p></td><td><p>Ponta de Pedras</p></td><td><p>30.608</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150110</p></td><td><p>Bagre</p></td><td><p>30.009</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150070</p></td><td><p>Anajás</p></td><td><p>28.859</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150190</p></td><td><p>Bujaru</p></td><td><p>28.832</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150400</p></td><td><p>Limoeiro do Ajuru</p></td><td><p>28.583</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150450</p></td><td><p>Melgaço</p></td><td><p>27.415</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150770</p></td><td><p>São Sebastião da Boa Vista</p></td><td><p>26.301</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150715</p></td><td><p>São Domingos do Araguaia</p></td><td><p>25.358</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150745</p></td><td><p>São Geraldo do Araguaia</p></td><td><p>24.991</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150277</p></td><td><p>Curionópolis</p></td><td><p>18.014</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150375</p></td><td><p>Jacareacanga</p></td><td><p>8.899</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PA</p></td><td><p>150555</p></td><td><p>Pau D'Arco</p></td><td><p>5.557</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PB</p></td><td><p>251630</p></td><td><p>Sumé</p></td><td><p>16.864</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>261090</p></td><td><p>Pesqueira</p></td><td><p>67.047</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260280</p></td><td><p>Buíque</p></td><td><p>57.825</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>261410</p></td><td><p>Sertânia</p></td><td><p>35.761</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>261290</p></td><td><p>São Benedito do Sul</p></td><td><p>15.717</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>261570</p></td><td><p>Triunfo</p></td><td><p>15.265</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PE</p></td><td><p>260920</p></td><td><p>Maraial</p></td><td><p>11.473</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>Teresina</p></td><td><p>861.442</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220800</p></td><td><p>Picos</p></td><td><p>78.002</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220120</p></td><td><p>Barras</p></td><td><p>46.941</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220700</p></td><td><p>Oeiras</p></td><td><p>36.971</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>221060</p></td><td><p>São Raimundo Nonato</p></td><td><p>34.535</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220190</p></td><td><p>Bom Jesus</p></td><td><p>24.960</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>221070</p></td><td><p>Simões</p></td><td><p>14.615</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220110</p></td><td><p>Avelino Lopes</p></td><td><p>11.252</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220760</p></td><td><p>Parnaguá</p></td><td><p>10.762</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220440</p></td><td><p>Gilbués</p></td><td><p>10.686</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220660</p></td><td><p>Monte Alegre do Piauí</p></td><td><p>10.611</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220345</p></td><td><p>Dom Inocêncio</p></td><td><p>9.546</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220870</p></td><td><p>Redenção do Gurguéia</p></td><td><p>8.758</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220277</p></td><td><p>Colônia do Piauí</p></td><td><p>7.651</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220605</p></td><td><p>Massapê do Piauí</p></td><td><p>6.434</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220970</p></td><td><p>São Francisco do Piauí</p></td><td><p>6.425</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220910</p></td><td><p>Santa Cruz do Piauí</p></td><td><p>6.232</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220210</p></td><td><p>Campinas do Piauí</p></td><td><p>5.603</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220285</p></td><td><p>Coronel José Dias</p></td><td><p>4.678</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220665</p></td><td><p>Morro Cabeça no Tempo</p></td><td><p>4.533</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>221170</p></td><td><p>Wall Ferraz</p></td><td><p>4.454</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220785</p></td><td><p>Pavussu</p></td><td><p>3.685</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>220385</p></td><td><p>Floresta do Piauí</p></td><td><p>2.556</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411460</p></td><td><p>Marechal Cândido Rondon</p></td><td><p>52.379</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411180</p></td><td><p>Jacarezinho</p></td><td><p>39.435</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410200</p></td><td><p>Assis Chateaubriand</p></td><td><p>33.397</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411210</p></td><td><p>Jandaia do Sul</p></td><td><p>21.122</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>412800</p></td><td><p>Ubiratã</p></td><td><p>21.119</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>412660</p></td><td><p>Siqueira Campos</p></td><td><p>20.778</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>412850</p></td><td><p>Wenceslau Braz</p></td><td><p>19.444</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>412740</p></td><td><p>Terra Roxa</p></td><td><p>17.439</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410190</p></td><td><p>Assaí</p></td><td><p>15.289</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>410390</p></td><td><p>Campina da Lagoa</p></td><td><p>14.366</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>412500</p></td><td><p>São João do Ivaí</p></td><td><p>10.386</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>412250</p></td><td><p>Roncador</p></td><td><p>10.058</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411275</p></td><td><p>Jesuítas</p></td><td><p>8.495</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>412780</p></td><td><p>Tomazina</p></td><td><p>8.032</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>412540</p></td><td><p>São José da Boa Vista</p></td><td><p>6.254</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>412535</p></td><td><p>São Jorge do Patrocínio</p></td><td><p>5.698</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411170</p></td><td><p>Jaboti</p></td><td><p>5.244</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>412290</p></td><td><p>Salto do Itararé</p></td><td><p>4.973</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>411290</p></td><td><p>Jundiaí do Sul</p></td><td><p>3.315</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>RN</p></td><td><p>240230</p></td><td><p>Caraúbas</p></td><td><p>20.443</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>RN</p></td><td><p>240730</p></td><td><p>Marcelino Vieira</p></td><td><p>8.358</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>RO</p></td><td><p>110020</p></td><td><p>Porto Velho</p></td><td><p>519.531</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>RO</p></td><td><p>110080</p></td><td><p>Candeias do Jamari</p></td><td><p>25.983</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>RR</p></td><td><p>140047</p></td><td><p>Rorainópolis</p></td><td><p>29.533</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>RR</p></td><td><p>140020</p></td><td><p>Caracaraí</p></td><td><p>21.564</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>RR</p></td><td><p>140017</p></td><td><p>Cantá</p></td><td><p>17.868</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>RR</p></td><td><p>140030</p></td><td><p>Mucajaí</p></td><td><p>17.528</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>RR</p></td><td><p>140005</p></td><td><p>Alto Alegre</p></td><td><p>15.638</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>RR</p></td><td><p>140045</p></td><td><p>Pacaraima</p></td><td><p>15.580</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>RR</p></td><td><p>140002</p></td><td><p>Amajari</p></td><td><p>12.394</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>RR</p></td><td><p>140028</p></td><td><p>Iracema</p></td><td><p>11.600</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>RR</p></td><td><p>140070</p></td><td><p>Uiramutã</p></td><td><p>10.325</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431740</p></td><td><p>Santiago</p></td><td><p>49.493</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>430690</p></td><td><p>Encruzilhada do Sul</p></td><td><p>25.791</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431150</p></td><td><p>Lavras do Sul</p></td><td><p>7.516</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SE</p></td><td><p>280030</p></td><td><p>Aracaju</p></td><td><p>648.939</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354980</p></td><td><p>São José do Rio Preto</p></td><td><p>456.245</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350600</p></td><td><p>Bauru</p></td><td><p>374.272</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354890</p></td><td><p>São Carlos</p></td><td><p>249.415</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350280</p></td><td><p>Araçatuba</p></td><td><p>195.874</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354910</p></td><td><p>São João da Boa Vista</p></td><td><p>90.637</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351550</p></td><td><p>Fernandópolis</p></td><td><p>68.823</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353030</p></td><td><p>Mirassol</p></td><td><p>59.333</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353390</p></td><td><p>Olímpia</p></td><td><p>54.406</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352480</p></td><td><p>Jales</p></td><td><p>49.011</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353430</p></td><td><p>Orlândia</p></td><td><p>43.687</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355450</p></td><td><p>Tietê</p></td><td><p>41.622</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352010</p></td><td><p>Igarapava</p></td><td><p>30.246</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353880</p></td><td><p>Piraju</p></td><td><p>29.741</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354760</p></td><td><p>Santa Rosa de Viterbo</p></td><td><p>26.322</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>355340</p></td><td><p>Tanabi</p></td><td><p>25.830</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353140</p></td><td><p>Monte Aprazível</p></td><td><p>24.794</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352970</p></td><td><p>Miguelópolis</p></td><td><p>22.093</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350810</p></td><td><p>Buritama</p></td><td><p>17.003</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352280</p></td><td><p>Itaporanga</p></td><td><p>15.125</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350420</p></td><td><p>Auriflama</p></td><td><p>15.123</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354420</p></td><td><p>Riolândia</p></td><td><p>12.342</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351070</p></td><td><p>Cardoso</p></td><td><p>12.303</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351690</p></td><td><p>General Salgado</p></td><td><p>10.876</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351980</p></td><td><p>Icém</p></td><td><p>8.181</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354790</p></td><td><p>Santo Antônio da Alegria</p></td><td><p>6.880</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354570</p></td><td><p>Santa Albertina</p></td><td><p>5.993</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354350</p></td><td><p>Riversul</p></td><td><p>5.607</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353270</p></td><td><p>Nipoã</p></td><td><p>5.126</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352070</p></td><td><p>Indiaporã</p></td><td><p>3.908</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352820</p></td><td><p>Macedônia</p></td><td><p>3.704</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352830</p></td><td><p>Magda</p></td><td><p>3.136</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353000</p></td><td><p>Mira Estrela</p></td><td><p>3.066</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>351090</p></td><td><p>Cássia dos Coqueiros</p></td><td><p>2.542</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354740</p></td><td><p>Santa Rita d'Oeste</p></td><td><p>2.510</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353690</p></td><td><p>Pedranópolis</p></td><td><p>2.508</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>353284</p></td><td><p>Nova Canaã Paulista</p></td><td><p>1.911</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352965</p></td><td><p>Mesópolis</p></td><td><p>1.910</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350395</p></td><td><p>Aspásia</p></td><td><p>1.825</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354765</p></td><td><p>Santa Salete</p></td><td><p>1.539</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>354720</p></td><td><p>Santana da Ponte Pensa</p></td><td><p>1.507</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>172100</p></td><td><p>Palmas</p></td><td><p>291.855</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170210</p></td><td><p>Araguaína</p></td><td><p>177.517</p></td><td><p>1</p></td><td><p>450.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170950</p></td><td><p>Gurupi</p></td><td><p>85.737</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>171820</p></td><td><p>Porto Nacional</p></td><td><p>52.700</p></td><td><p>2</p></td><td><p>80.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170550</p></td><td><p>Colinas do Tocantins</p></td><td><p>34.990</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>172120</p></td><td><p>Tocantinópolis</p></td><td><p>22.896</p></td><td><p>3</p></td><td><p>30.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>171320</p></td><td><p>Miracema do Tocantins</p></td><td><p>18.566</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>172090</p></td><td><p>Taguatinga</p></td><td><p>16.538</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170240</p></td><td><p>Arraias</p></td><td><p>10.601</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>171620</p></td><td><p>Paranã</p></td><td><p>10.461</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170290</p></td><td><p>Axixá do Tocantins</p></td><td><p>9.725</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170100</p></td><td><p>Ananás</p></td><td><p>9.607</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170650</p></td><td><p>Darcinópolis</p></td><td><p>6.018</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170215</p></td><td><p>Araguanã</p></td><td><p>5.663</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170600</p></td><td><p>Couto Magalhães</p></td><td><p>5.536</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170110</p></td><td><p>Aparecida do Rio Negro</p></td><td><p>4.741</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170307</p></td><td><p>Barra do Ouro</p></td><td><p>4.549</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>171090</p></td><td><p>Itapiratins</p></td><td><p>3.758</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170388</p></td><td><p>Carmolândia</p></td><td><p>2.556</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>170460</p></td><td><p>Chapada de Areia</p></td><td><p>1.401</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>171550</p></td><td><p>Oliveira de Fátima</p></td><td><p>1.106</p></td><td><p>4</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TOTAL:</p></td><td><p>32.190.000,00</p></td></tr></table>
+| MT | 510360 | Dom Aquino | 8.199 | 4 | 10.000,00 |
+| --- | --- | --- | --- | --- | --- |
+| PA | 150420 | Marabá | 275.086 | 1 | 450.000,00 |
+| PA | 150553 | Parauapebas | 202.882 | 1 | 450.000,00 |
+| PA | 150010 | Abaetetuba | 156.292 | 1 | 450.000,00 |
+| PA | 150210 | Cametá | 136.390 | 1 | 450.000,00 |
+| PA | 150130 | Barcarena | 122.294 | 1 | 450.000,00 |
+| PA | 150180 | Breves | 101.891 | 1 | 450.000,00 |
+| PA | 150360 | Itaituba | 101.097 | 1 | 450.000,00 |
+| PA | 150613 | Redenção | 83.997 | 2 | 80.000,00 |
+| PA | 150470 | Moju | 80.988 | 2 | 80.000,00 |
+| PA | 150800 | Tomé-Açu | 62.854 | 2 | 80.000,00 |
+| PA | 150330 | Igarapé-Miri | 62.355 | 2 | 80.000,00 |
+| PA | 150040 | Alenquer | 56.480 | 2 | 80.000,00 |
+| PA | 150020 | Acará | 55.513 | 2 | 80.000,00 |
+| PA | 150270 | Conceição do Araguaia | 47.734 | 3 | 30.000,00 |
+| PA | 150840 | Xinguara | 44.410 | 3 | 30.000,00 |
+| PA | 150490 | Muaná | 39.783 | 3 | 30.000,00 |
+| PA | 150030 | Afuá | 38.863 | 3 | 30.000,00 |
+| PA | 150215 | Canaã dos Carajás | 36.050 | 3 | 30.000,00 |
+| PA | 150280 | Curralinho | 33.893 | 3 | 30.000,00 |
+| PA | 150295 | Eldorado do Carajás | 33.674 | 3 | 30.000,00 |
+| PA | 150520 | Oeiras do Pará | 32.168 | 3 | 30.000,00 |
+| PA | 150720 | São Domingos do Capim | 31.837 | 3 | 30.000,00 |
+| PA | 150570 | Ponta de Pedras | 30.608 | 3 | 30.000,00 |
+| PA | 150110 | Bagre | 30.009 | 3 | 30.000,00 |
+| PA | 150070 | Anajás | 28.859 | 3 | 30.000,00 |
+| PA | 150190 | Bujaru | 28.832 | 3 | 30.000,00 |
+| PA | 150400 | Limoeiro do Ajuru | 28.583 | 3 | 30.000,00 |
+| PA | 150450 | Melgaço | 27.415 | 3 | 30.000,00 |
+| PA | 150770 | São Sebastião da Boa Vista | 26.301 | 3 | 30.000,00 |
+| PA | 150715 | São Domingos do Araguaia | 25.358 | 3 | 30.000,00 |
+| PA | 150745 | São Geraldo do Araguaia | 24.991 | 3 | 30.000,00 |
+| PA | 150277 | Curionópolis | 18.014 | 4 | 10.000,00 |
+| PA | 150375 | Jacareacanga | 8.899 | 4 | 10.000,00 |
+| PA | 150555 | Pau D'Arco | 5.557 | 4 | 10.000,00 |
+| PB | 251630 | Sumé | 16.864 | 4 | 10.000,00 |
+| PE | 261090 | Pesqueira | 67.047 | 2 | 80.000,00 |
+| PE | 260280 | Buíque | 57.825 | 2 | 80.000,00 |
+| PE | 261410 | Sertânia | 35.761 | 3 | 30.000,00 |
+| PE | 261290 | São Benedito do Sul | 15.717 | 4 | 10.000,00 |
+| PE | 261570 | Triunfo | 15.265 | 4 | 10.000,00 |
+| PE | 260920 | Maraial | 11.473 | 4 | 10.000,00 |
+| PI | 221100 | Teresina | 861.442 | 1 | 450.000,00 |
+| PI | 220800 | Picos | 78.002 | 2 | 80.000,00 |
+| PI | 220120 | Barras | 46.941 | 3 | 30.000,00 |
+| PI | 220700 | Oeiras | 36.971 | 3 | 30.000,00 |
+| PI | 221060 | São Raimundo Nonato | 34.535 | 3 | 30.000,00 |
+| PI | 220190 | Bom Jesus | 24.960 | 3 | 30.000,00 |
+| PI | 221070 | Simões | 14.615 | 4 | 10.000,00 |
+| PI | 220110 | Avelino Lopes | 11.252 | 4 | 10.000,00 |
+| PI | 220760 | Parnaguá | 10.762 | 4 | 10.000,00 |
+| PI | 220440 | Gilbués | 10.686 | 4 | 10.000,00 |
+| PI | 220660 | Monte Alegre do Piauí | 10.611 | 4 | 10.000,00 |
+| PI | 220345 | Dom Inocêncio | 9.546 | 4 | 10.000,00 |
+| PI | 220870 | Redenção do Gurguéia | 8.758 | 4 | 10.000,00 |
+| PI | 220277 | Colônia do Piauí | 7.651 | 4 | 10.000,00 |
+| PI | 220605 | Massapê do Piauí | 6.434 | 4 | 10.000,00 |
+| PI | 220970 | São Francisco do Piauí | 6.425 | 4 | 10.000,00 |
+| PI | 220910 | Santa Cruz do Piauí | 6.232 | 4 | 10.000,00 |
+| PI | 220210 | Campinas do Piauí | 5.603 | 4 | 10.000,00 |
+| PI | 220285 | Coronel José Dias | 4.678 | 4 | 10.000,00 |
+| PI | 220665 | Morro Cabeça no Tempo | 4.533 | 4 | 10.000,00 |
+| PI | 221170 | Wall Ferraz | 4.454 | 4 | 10.000,00 |
+| PI | 220785 | Pavussu | 3.685 | 4 | 10.000,00 |
+| PI | 220385 | Floresta do Piauí | 2.556 | 4 | 10.000,00 |
+| PR | 411460 | Marechal Cândido Rondon | 52.379 | 2 | 80.000,00 |
+| PR | 411180 | Jacarezinho | 39.435 | 3 | 30.000,00 |
+| PR | 410200 | Assis Chateaubriand | 33.397 | 3 | 30.000,00 |
+| PR | 411210 | Jandaia do Sul | 21.122 | 3 | 30.000,00 |
+| PR | 412800 | Ubiratã | 21.119 | 3 | 30.000,00 |
+| PR | 412660 | Siqueira Campos | 20.778 | 3 | 30.000,00 |
+| PR | 412850 | Wenceslau Braz | 19.444 | 4 | 10.000,00 |
+| PR | 412740 | Terra Roxa | 17.439 | 4 | 10.000,00 |
+| PR | 410190 | Assaí | 15.289 | 4 | 10.000,00 |
+| PR | 410390 | Campina da Lagoa | 14.366 | 4 | 10.000,00 |
+| PR | 412500 | São João do Ivaí | 10.386 | 4 | 10.000,00 |
+| PR | 412250 | Roncador | 10.058 | 4 | 10.000,00 |
+| PR | 411275 | Jesuítas | 8.495 | 4 | 10.000,00 |
+| PR | 412780 | Tomazina | 8.032 | 4 | 10.000,00 |
+| PR | 412540 | São José da Boa Vista | 6.254 | 4 | 10.000,00 |
+| PR | 412535 | São Jorge do Patrocínio | 5.698 | 4 | 10.000,00 |
+| PR | 411170 | Jaboti | 5.244 | 4 | 10.000,00 |
+| PR | 412290 | Salto do Itararé | 4.973 | 4 | 10.000,00 |
+| PR | 411290 | Jundiaí do Sul | 3.315 | 4 | 10.000,00 |
+| RN | 240230 | Caraúbas | 20.443 | 3 | 30.000,00 |
+| RN | 240730 | Marcelino Vieira | 8.358 | 4 | 10.000,00 |
+| RO | 110020 | Porto Velho | 519.531 | 1 | 450.000,00 |
+| RO | 110080 | Candeias do Jamari | 25.983 | 3 | 30.000,00 |
+| RR | 140047 | Rorainópolis | 29.533 | 3 | 30.000,00 |
+| RR | 140020 | Caracaraí | 21.564 | 3 | 30.000,00 |
+| RR | 140017 | Cantá | 17.868 | 4 | 10.000,00 |
+| RR | 140030 | Mucajaí | 17.528 | 4 | 10.000,00 |
+| RR | 140005 | Alto Alegre | 15.638 | 4 | 10.000,00 |
+| RR | 140045 | Pacaraima | 15.580 | 4 | 10.000,00 |
+| RR | 140002 | Amajari | 12.394 | 4 | 10.000,00 |
+| RR | 140028 | Iracema | 11.600 | 4 | 10.000,00 |
+| RR | 140070 | Uiramutã | 10.325 | 4 | 10.000,00 |
+| RS | 431740 | Santiago | 49.493 | 3 | 30.000,00 |
+| RS | 430690 | Encruzilhada do Sul | 25.791 | 3 | 30.000,00 |
+| RS | 431150 | Lavras do Sul | 7.516 | 4 | 10.000,00 |
+| SE | 280030 | Aracaju | 648.939 | 1 | 450.000,00 |
+| SP | 354980 | São José do Rio Preto | 456.245 | 1 | 450.000,00 |
+| SP | 350600 | Bauru | 374.272 | 1 | 450.000,00 |
+| SP | 354890 | São Carlos | 249.415 | 1 | 450.000,00 |
+| SP | 350280 | Araçatuba | 195.874 | 1 | 450.000,00 |
+| SP | 354910 | São João da Boa Vista | 90.637 | 2 | 80.000,00 |
+| SP | 351550 | Fernandópolis | 68.823 | 2 | 80.000,00 |
+| SP | 353030 | Mirassol | 59.333 | 2 | 80.000,00 |
+| SP | 353390 | Olímpia | 54.406 | 2 | 80.000,00 |
+| SP | 352480 | Jales | 49.011 | 3 | 30.000,00 |
+| SP | 353430 | Orlândia | 43.687 | 3 | 30.000,00 |
+| SP | 355450 | Tietê | 41.622 | 3 | 30.000,00 |
+| SP | 352010 | Igarapava | 30.246 | 3 | 30.000,00 |
+| SP | 353880 | Piraju | 29.741 | 3 | 30.000,00 |
+| SP | 354760 | Santa Rosa de Viterbo | 26.322 | 3 | 30.000,00 |
+| SP | 355340 | Tanabi | 25.830 | 3 | 30.000,00 |
+| SP | 353140 | Monte Aprazível | 24.794 | 3 | 30.000,00 |
+| SP | 352970 | Miguelópolis | 22.093 | 3 | 30.000,00 |
+| SP | 350810 | Buritama | 17.003 | 4 | 10.000,00 |
+| SP | 352280 | Itaporanga | 15.125 | 4 | 10.000,00 |
+| SP | 350420 | Auriflama | 15.123 | 4 | 10.000,00 |
+| SP | 354420 | Riolândia | 12.342 | 4 | 10.000,00 |
+| SP | 351070 | Cardoso | 12.303 | 4 | 10.000,00 |
+| SP | 351690 | General Salgado | 10.876 | 4 | 10.000,00 |
+| SP | 351980 | Icém | 8.181 | 4 | 10.000,00 |
+| SP | 354790 | Santo Antônio da Alegria | 6.880 | 4 | 10.000,00 |
+| SP | 354570 | Santa Albertina | 5.993 | 4 | 10.000,00 |
+| SP | 354350 | Riversul | 5.607 | 4 | 10.000,00 |
+| SP | 353270 | Nipoã | 5.126 | 4 | 10.000,00 |
+| SP | 352070 | Indiaporã | 3.908 | 4 | 10.000,00 |
+| SP | 352820 | Macedônia | 3.704 | 4 | 10.000,00 |
+| SP | 352830 | Magda | 3.136 | 4 | 10.000,00 |
+| SP | 353000 | Mira Estrela | 3.066 | 4 | 10.000,00 |
+| SP | 351090 | Cássia dos Coqueiros | 2.542 | 4 | 10.000,00 |
+| SP | 354740 | Santa Rita d'Oeste | 2.510 | 4 | 10.000,00 |
+| SP | 353690 | Pedranópolis | 2.508 | 4 | 10.000,00 |
+| SP | 353284 | Nova Canaã Paulista | 1.911 | 4 | 10.000,00 |
+| SP | 352965 | Mesópolis | 1.910 | 4 | 10.000,00 |
+| SP | 350395 | Aspásia | 1.825 | 4 | 10.000,00 |
+| SP | 354765 | Santa Salete | 1.539 | 4 | 10.000,00 |
+| SP | 354720 | Santana da Ponte Pensa | 1.507 | 4 | 10.000,00 |
+| TO | 172100 | Palmas | 291.855 | 1 | 450.000,00 |
+| TO | 170210 | Araguaína | 177.517 | 1 | 450.000,00 |
+| TO | 170950 | Gurupi | 85.737 | 2 | 80.000,00 |
+| TO | 171820 | Porto Nacional | 52.700 | 2 | 80.000,00 |
+| TO | 170550 | Colinas do Tocantins | 34.990 | 3 | 30.000,00 |
+| TO | 172120 | Tocantinópolis | 22.896 | 3 | 30.000,00 |
+| TO | 171320 | Miracema do Tocantins | 18.566 | 4 | 10.000,00 |
+| TO | 172090 | Taguatinga | 16.538 | 4 | 10.000,00 |
+| TO | 170240 | Arraias | 10.601 | 4 | 10.000,00 |
+| TO | 171620 | Paranã | 10.461 | 4 | 10.000,00 |
+| TO | 170290 | Axixá do Tocantins | 9.725 | 4 | 10.000,00 |
+| TO | 170100 | Ananás | 9.607 | 4 | 10.000,00 |
+| TO | 170650 | Darcinópolis | 6.018 | 4 | 10.000,00 |
+| TO | 170215 | Araguanã | 5.663 | 4 | 10.000,00 |
+| TO | 170600 | Couto Magalhães | 5.536 | 4 | 10.000,00 |
+| TO | 170110 | Aparecida do Rio Negro | 4.741 | 4 | 10.000,00 |
+| TO | 170307 | Barra do Ouro | 4.549 | 4 | 10.000,00 |
+| TO | 171090 | Itapiratins | 3.758 | 4 | 10.000,00 |
+| TO | 170388 | Carmolândia | 2.556 | 4 | 10.000,00 |
+| TO | 170460 | Chapada de Areia | 1.401 | 4 | 10.000,00 |
+| TO | 171550 | Oliveira de Fátima | 1.106 | 4 | 10.000,00 |
+| TOTAL: | 32.190.000,00 |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>IBGE</p></td><td><p>Recurso para custeio por município em reais (R$)</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>337.478,00</p></td></tr><tr><td><p>BA</p></td><td><p>290000</p></td><td><p>337.478,00</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>337.478,00</p></td></tr><tr><td><p>PA</p></td><td><p>150000</p></td><td><p>337.478,00</p></td></tr><tr><td><p>MA</p></td><td><p>210000</p></td><td><p>337.478,00</p></td></tr><tr><td><p>PI</p></td><td><p>220000</p></td><td><p>337.478,00</p></td></tr><tr><td><p>GO</p></td><td><p>520000</p></td><td><p>337.478,00</p></td></tr><tr><td><p>TO</p></td><td><p>170000</p></td><td><p>337.478,00</p></td></tr><tr><td><p>PR</p></td><td><p>410000</p></td><td><p>337.478,00</p></td></tr><tr><td><p>AM</p></td><td><p>130000</p></td><td><p>337.478,00</p></td></tr><tr><td><p>TOTAL:</p></td><td><p>3.374.780,00</p></td></tr></table>
+| Estado | IBGE | Recurso para custeio por município em reais (R$) |
+| --- | --- | --- |
+| MG | 310000 | 337.478,00 |
+| BA | 290000 | 337.478,00 |
+| SP | 350000 | 337.478,00 |
+| PA | 150000 | 337.478,00 |
+| MA | 210000 | 337.478,00 |
+| PI | 220000 | 337.478,00 |
+| GO | 520000 | 337.478,00 |
+| TO | 170000 | 337.478,00 |
+| PR | 410000 | 337.478,00 |
+| AM | 130000 | 337.478,00 |
+| TOTAL: | 3.374.780,00 |  |
 
 ## ANEXO III
 

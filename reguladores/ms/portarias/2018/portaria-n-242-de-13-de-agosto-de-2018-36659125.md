@@ -29,4 +29,7 @@ ROGÉRIO LUIZ ZERAIK ABDALL
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.006711/2017-75</p></td><td><p>LISANDRA JIMENEZ PEREZ</p></td><td><p>5000263</p></td><td><p>MS</p></td><td><p>CORONEL SAPUCAIA</p></td></tr><tr><td><p>25000.005792/2017-96</p></td><td><p>LOURDES ESTRELLA PELLICER COLAS</p></td><td><p>5000264</p></td><td><p>MS</p></td><td><p>DEODÁPOLIS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.006711/2017-75 | LISANDRA JIMENEZ PEREZ | 5000263 | MS | CORONEL SAPUCAIA |
+| 25000.005792/2017-96 | LOURDES ESTRELLA PELLICER COLAS | 5000264 | MS | DEODÁPOLIS |

@@ -23,7 +23,9 @@ O Presidente da COFIEX, no uso de suas atribuições conferidas pelo Parágrafo 
 
 Autorizar, com as ressalvas estipuladas, a preparação do Projeto, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Nome: Projeto de Ampliação e Modernização da Infraestrutura e da Oferta Educacional para Garantia do Direito de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aprender no Pará</p></td>     </tr>    </tbody>   </table>
+1. Nome: Projeto de Ampliação e Modernização da Infraestrutura e da Oferta Educacional para Garantia do Direito de
+
+Aprender no Pará
 
 2\. Mutuário: Estado do Pará
 

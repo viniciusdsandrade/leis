@@ -43,7 +43,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica habilitado, para realização do Tratamento do Glaucoma com Medicamentos no âmbito da Política Nacional de Atenção Oftalmológica, o estabelecimento de saúde descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO DE SAÚDE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (Código CNES)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (Descrição)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>RECIFE</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>COPE - CENTRO OFTALMOLÓGICO DE PERNAMBUCO/RECIFE/PE</p></td>      <td rowspan="1" colspan="1"><p>3546039</p></td>      <td rowspan="1" colspan="1"><p>05.06</p></td>      <td rowspan="1" colspan="1"><p>TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO ÂMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | GESTÃO | ESTABELECIMENTO DE SAÚDE | CNES | TIPO DE HABILITAÇÃO (Código CNES) | TIPO DE HABILITAÇÃO (Descrição) |
+| --- | --- | --- | --- | --- | --- | --- |
+| PE | RECIFE | ESTADUAL | COPE - CENTRO OFTALMOLÓGICO DE PERNAMBUCO/RECIFE/PE | 3546039 | 05.06 | TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO ÂMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA |
 
 **Parágrafo único.** A referida habilitação será custeada com recursos do limite financeiro de Média e Alta Complexidade (MAC), do Estado de Pernambuco, de acordo com o Ofício SERS nº 07/2021, de 6 de janeiro de 2021, da Secretaria Executiva de Regulação em Saúde.
 

@@ -25,25 +25,36 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DO MINISTÉRIO DA INDÚSTRIA, C
 
 "XV - Resolução CAMEX nº 35, de 24 de maio de 2018, publicada no D.O.U. de 25 de maio de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3920.20.19</p></td><td><p>Outras</p></td><td><p>2%</p></td><td><p>600 toneladas</p></td><td><p>25/05/2018 a 24/05/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Filme de polipropileno com largura superior a 50 cm e máxima de 100 cm, com espessura inferior ou igual a 15 micrômetros (microns), com uma ou ambas as faces rugosas de rugosidade</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>relativa (relação entre a espessura média e a máxima) superior ou igual a 6%, de rigidez dielétrica superior ou igual a 500 V/micrômetro (Norma ASTM D 3755-97), em rolos.</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3920.20.19 | Outras | 2% | 600 toneladas | 25/05/2018 a 24/05/2019 |
+|  | Ex 001 - Filme de polipropileno com largura superior a 50 cm e máxima de 100 cm, com espessura inferior ou igual a 15 micrômetros (microns), com uma ou ambas as faces rugosas de rugosidade |  |  |  |
+|  | relativa (relação entre a espessura média e a máxima) superior ou igual a 6%, de rigidez dielétrica superior ou igual a 500 V/micrômetro (Norma ASTM D 3755-97), em rolos. |  |  |  |
 
 .........................................................................." (NR)
 
 "LXXXI - Resolução CAMEX nº 35, de 24 de maio de 2018, publicada no D.O.U. de 25 de maio de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3909.31.00</p></td><td><p>-- Poli(isocianato de fenil metileno) (MDI bruto, MDI polimérico)</p></td><td><p>2%</p></td><td><p>105.000 toneladas</p></td><td><p>25/05/2018 a 24/05/2019</p></td></tr><tr><td></td><td><p>Ex 001 - MDI polimérico, apresentado na forma líquida, sem carga</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3909.31.00 | -- Poli(isocianato de fenil metileno) (MDI bruto, MDI polimérico) | 2% | 105.000 toneladas | 25/05/2018 a 24/05/2019 |
+|  | Ex 001 - MDI polimérico, apresentado na forma líquida, sem carga |  |  |  |
 
 .........................................................................." (NR)
 
 "LXXXV - Resolução CAMEX nº 35, de 24 de maio de 2018, publicada no D.O.U. de 25 de maio de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2929.10.10</p></td><td><p>Diisocianato de difenilmetano</p></td><td><p>2%</p></td><td><p>23.000 toneladas</p></td><td><p>25/05/2018 a 24/05/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2929.10.10 | Diisocianato de difenilmetano | 2% | 23.000 toneladas | 25/05/2018 a 24/05/2019 |
 
 .........................................................................." (NR)
 
 "CII - Resolução CAMEX nº 35, de 24 de maio de 2018, publicada no D.O.U. de 25 de maio de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2915.40.10</p></td><td><p>Ácido monocloroacético</p></td><td><p>2%</p></td><td><p>4.500 toneladas</p></td><td><p>25/05/2018 a 24/05/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2915.40.10 | Ácido monocloroacético | 2% | 4.500 toneladas | 25/05/2018 a 24/05/2019 |
 
 .....................................................................................
 
@@ -53,7 +64,10 @@ b) será concedida inicialmente a cada empresa uma cota máxima de 675 toneladas
 
 "CIV- Resolução CAMEX nº 35, de 24 de maio de 2018, publicada no D.O.U. de 25 de maio de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3904.90.00</p></td><td><p>- Outros</p></td><td><p>2%</p></td><td><p>3.794 toneladas</p></td><td><p>25/05/2018 a 24/05/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Poli(cloreto de vinila) clorado, em pó</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3904.90.00 | - Outros | 2% | 3.794 toneladas | 25/05/2018 a 24/05/2019 |
+|  | Ex 001 - Poli(cloreto de vinila) clorado, em pó |  |  |  |
 
 .....................................................................................
 
@@ -67,7 +81,10 @@ e) caso seja constatado o esgotamento da cota global, o DECEX não emitirá nova
 
 "CXXI - Resolução CAMEX nº 35, de 24 de maio de 2018, publicada no D.O.U. de 25 de maio de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3302.90.90</p></td><td><p>Outras</p></td><td><p>2%</p></td><td><p>1.250 toneladas</p></td><td><p>25/05/2018 a 24/05/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Misturas à base de substâncias odoríferas, apresentadas sob a forma de microcápsulas, dos tipos utilizados como matérias-primas nas indústrias de produtos para cuidados pessoais e de limpeza</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3302.90.90 | Outras | 2% | 1.250 toneladas | 25/05/2018 a 24/05/2019 |
+|  | Ex 001 - Misturas à base de substâncias odoríferas, apresentadas sob a forma de microcápsulas, dos tipos utilizados como matérias-primas nas indústrias de produtos para cuidados pessoais e de limpeza |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 
@@ -81,7 +98,11 @@ e) caso seja constatado o esgotamento da cota global, o DECEX não emitirá nova
 
 CXXII - Resolução CAMEX nº 35, de 24 de maio de 2018, publicada no D.O.U. de 25 de maio de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3919.90.90</p></td><td><p>Outras</p></td><td><p>2%</p></td><td><p>200 toneladas</p></td><td><p>25/05/2018 a 24/05/2019</p></td></tr><tr><td></td><td><p>Ex 001 - Laminados de politereftalato de etileno, auto-adesivos, em rolos de largura superior ou igual a 920 mm, mas inferior ou igual a 1.820 mm, com tratamento de superfície para proporcionar controle</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>térmico, controle de luminosidade e filtragem de raios UVA e UVB, concebidos para revestimento de vidros dos tipos utilizados em veículos automóveis ou na construção civil</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3919.90.90 | Outras | 2% | 200 toneladas | 25/05/2018 a 24/05/2019 |
+|  | Ex 001 - Laminados de politereftalato de etileno, auto-adesivos, em rolos de largura superior ou igual a 920 mm, mas inferior ou igual a 1.820 mm, com tratamento de superfície para proporcionar controle |  |  |  |
+|  | térmico, controle de luminosidade e filtragem de raios UVA e UVB, concebidos para revestimento de vidros dos tipos utilizados em veículos automóveis ou na construção civil |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

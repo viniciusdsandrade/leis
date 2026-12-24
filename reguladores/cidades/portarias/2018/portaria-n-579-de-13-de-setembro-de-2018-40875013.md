@@ -37,4 +37,8 @@ ALEXANDRE BALDY
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Prefeitura Municipal de Campo Magro/PR</p></td><td><p>1589.2.2401/2018</p></td><td><p>Obras de Qualificação Viária do Município de Campo Magro/PR</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>R$ 2.470.000,00</p></td></tr><tr><td><p>Prefeitura Municipal de Cocal do Sul/SC</p></td><td><p>243.24.2408/2017</p></td><td><p>Obras de Qualificação Viária do Município de Cocal do Sul/SC</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>R$ 4.691.130,59</p></td></tr><tr><td><p>Prefeitura Municipal de Concórdia/SC</p></td><td><p>22.2.0108/2017</p></td><td><p>Obras de Qualificação Viária do Município de Concórdia/SC</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>R$ 2.247.523,33</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de Campo Magro/PR | 1589.2.2401/2018 | Obras de Qualificação Viária do Município de Campo Magro/PR | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 2.470.000,00 |
+| Prefeitura Municipal de Cocal do Sul/SC | 243.24.2408/2017 | Obras de Qualificação Viária do Município de Cocal do Sul/SC | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 4.691.130,59 |
+| Prefeitura Municipal de Concórdia/SC | 22.2.0108/2017 | Obras de Qualificação Viária do Município de Concórdia/SC | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 2.247.523,33 |

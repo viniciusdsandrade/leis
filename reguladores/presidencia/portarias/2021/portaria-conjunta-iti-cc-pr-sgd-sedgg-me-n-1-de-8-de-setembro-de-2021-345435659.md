@@ -325,7 +325,20 @@ d) aes256WithECIES512Encryption.
 
 2.13.1 Tabela de parâmetros e valores correspondentes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Parâmetros</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>p</p></td>      <td rowspan="1" colspan="1"><p>P da E-521(i.e.,2^521 - 1)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b</p></td>      <td rowspan="1" colspan="1"><p>528</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Codificação do GF(p)</p></td>      <td rowspan="1" colspan="1"><p>527-bit codificação litlle-endian de {0,1...,p-1}</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>H(x)</p></td>      <td rowspan="1" colspan="1"><p>SHAKE256(dom5(phflag,context)||x, 132)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>phflag</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c</p></td>      <td rowspan="1" colspan="1"><p>Logaritmo base 2 do cofator da E-521(i.e.,2)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n</p></td>      <td rowspan="1" colspan="1"><p>520</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d</p></td>      <td rowspan="1" colspan="1"><p>D da E-521(i.e., - 376014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>(X(P),Y(P)) da E-521 (i.e., (15710548 94184995387535939749894317568645297350402905821437625 18115230499438118852963259119606760410077267392791511 4267193389905003276673749012051148356041324, 12))</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>L</p></td>      <td rowspan="1" colspan="1"><p>ordem da E-521 (i.e., 171619941503265242874 54751997703483043173588250358263523486158647963857958 49413675475876651663657849636693659065234142604319282 948702542317993421293670108523)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PH (X)</p></td>      <td rowspan="1" colspan="1"><p>x (i.e., a função identidade)</p></td>     </tr>    </tbody>   </table>
+| Parâmetros | Valor |
+| --- | --- |
+| p | P da E-521(i.e.,2^521 - 1) |
+| b | 528 |
+| Codificação do GF(p) | 527-bit codificação litlle-endian de {0,1...,p-1} |
+| H(x) | SHAKE256(dom5(phflag,context)\|\|x, 132) |
+| phflag | 0 |
+| c | Logaritmo base 2 do cofator da E-521(i.e.,2) |
+| n | 520 |
+| d | D da E-521(i.e., - 376014) |
+| a | 1 |
+| B | (X(P),Y(P)) da E-521 (i.e., (15710548 94184995387535939749894317568645297350402905821437625 18115230499438118852963259119606760410077267392791511 4267193389905003276673749012051148356041324, 12)) |
+| L | ordem da E-521 (i.e., 171619941503265242874 54751997703483043173588250358263523486158647963857958 49413675475876651663657849636693659065234142604319282 948702542317993421293670108523) |
+| PH (X) | x (i.e., a função identidade) |
 
 2.13.2. Ed521ph é o mesmo, mas com PH sendo SHA-3 (512 bits) ou SHAKE256(x, 64) e phflag sendo 1, i.e., é feito um hash antes da assinatura com Ed521, com a constante hash modificada.
 
@@ -417,7 +430,30 @@ CN = (i) se certificado de AC = nome da AC titular do certificado; (ii) se certi
 
 4.5.2. além dos caracteres alfanuméricos, poderão ser utilizados somente os seguintes caracteres especiais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Caractere</p></td>      <td rowspan="1" colspan="1"><p>Código NBR9611 (hexadecimal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Branco</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>!</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>"</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>#</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>%</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&amp;</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>'</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>)</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*</p></td>      <td rowspan="1" colspan="1"><p>2A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>+</p></td>      <td rowspan="1" colspan="1"><p>2B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>,</p></td>      <td rowspan="1" colspan="1"><p>2C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>2D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>.</p></td>      <td rowspan="1" colspan="1"><p>2E</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>/</p></td>      <td rowspan="1" colspan="1"><p>2F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>:</p></td>      <td rowspan="1" colspan="1"><p>3A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>;</p></td>      <td rowspan="1" colspan="1"><p>3B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>=</p></td>      <td rowspan="1" colspan="1"><p>3D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>?</p></td>      <td rowspan="1" colspan="1"><p>3F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>@</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>\</p></td>      <td rowspan="1" colspan="1"><p>5C</p></td>     </tr>    </tbody>   </table>
+| Caractere | Código NBR9611 (hexadecimal) |
+| --- | --- |
+| Branco | 20 |
+| ! | 21 |
+| " | 22 |
+| # | 23 |
+| $ | 24 |
+| % | 25 |
+| &amp; | 26 |
+| ' | 27 |
+| ( | 28 |
+| ) | 29 |
+| \* | 2A |
+| + | 2B |
+| , | 2C |
+| - | 2D |
+| . | 2E |
+| / | 2F |
+| : | 3A |
+| ; | 3B |
+| = | 3D |
+| ? | 3F |
+| @ | 40 |
+| \ | 5C |
 
 5\. PERFIL DE LCR
 

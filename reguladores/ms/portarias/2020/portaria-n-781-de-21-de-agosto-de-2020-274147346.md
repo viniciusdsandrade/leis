@@ -33,7 +33,15 @@ RIM: 24.08
 
 MATO GROSSO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 18 MT 01</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Santa Rosa S.A./Hospital de Medicina Especializada S.A.</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 70.524.145/0001-77</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2604388</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Ria Adel Maluf, nº 119, Bairro: Jardim Mariana, Cuiabá/MT, CEP: 78.040-783.</p></td></tr></table>
+Nº do SNT: 2 01 18 MT 01
+
+I - denominação: Hospital Santa Rosa S.A./Hospital de Medicina Especializada S.A.
+
+II - CNPJ: 70.524.145/0001-77
+
+III - CNES: 2604388
+
+IV - endereço: Ria Adel Maluf, nº 119, Bairro: Jardim Mariana, Cuiabá/MT, CEP: 78.040-783.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

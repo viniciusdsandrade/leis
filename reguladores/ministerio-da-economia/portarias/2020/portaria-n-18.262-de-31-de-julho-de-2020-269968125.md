@@ -37,52 +37,1020 @@ Superintendência Regional do Trabalho no Rio Grande do Sul:
 
 Porto Alegre:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1 Alvorada</p></td></tr><tr><td rowspan="1" colspan="1"><p>2 Arroio do Sal</p></td></tr><tr><td rowspan="1" colspan="1"><p>3 Arroio dos Ratos</p></td></tr><tr><td rowspan="1" colspan="1"><p>4 Balneário Pinhal</p></td></tr><tr><td rowspan="1" colspan="1"><p>5 Barão do Triunfo</p></td></tr><tr><td rowspan="1" colspan="1"><p>6 Barra do Ribeiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>7 Butiá</p></td></tr><tr><td rowspan="1" colspan="1"><p>8 Cachoeirinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>9 Canoas</p></td></tr><tr><td rowspan="1" colspan="1"><p>10 Capão da Canoa</p></td></tr><tr><td rowspan="1" colspan="1"><p>11 Capivari do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>12 Caraá</p></td></tr><tr><td rowspan="1" colspan="1"><p>13 Cerro Grande do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>14 Charqueadas</p></td></tr><tr><td rowspan="1" colspan="1"><p>15 Cidreira</p></td></tr><tr><td rowspan="1" colspan="1"><p>16 Dom Pedro de Alcântara</p></td></tr><tr><td rowspan="1" colspan="1"><p>17 Eldorado do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>18 Encruzilhada do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>19 Esteio</p></td></tr><tr><td rowspan="1" colspan="1"><p>20 General Câmara</p></td></tr><tr><td rowspan="1" colspan="1"><p>21 Glorinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>22 Gravataí</p></td></tr><tr><td rowspan="1" colspan="1"><p>23 Guaíba</p></td></tr><tr><td rowspan="1" colspan="1"><p>24 Imbé</p></td></tr><tr><td rowspan="1" colspan="1"><p>25 Itati</p></td></tr><tr><td rowspan="1" colspan="1"><p>26 Mampituba</p></td></tr><tr><td rowspan="1" colspan="1"><p>27 Maquiné</p></td></tr><tr><td rowspan="1" colspan="1"><p>28 Mariana Pimentel</p></td></tr><tr><td rowspan="1" colspan="1"><p>29 Minas do Leão</p></td></tr><tr><td rowspan="1" colspan="1"><p>30 Morrinhos do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>31 Mostardas</p></td></tr><tr><td rowspan="1" colspan="1"><p>32 Nova Santa Rita</p></td></tr><tr><td rowspan="1" colspan="1"><p>33 Osório</p></td></tr><tr><td rowspan="1" colspan="1"><p>34 Palmares do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>35 Porto Alegre</p></td></tr><tr><td rowspan="1" colspan="1"><p>36 Santo Antônio da Patrulha</p></td></tr><tr><td rowspan="1" colspan="1"><p>37 São Jerônimo</p></td></tr><tr><td rowspan="1" colspan="1"><p>38 Sentinela do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>39 Sertão Santana</p></td></tr><tr><td rowspan="1" colspan="1"><p>40 Tapes</p></td></tr><tr><td rowspan="1" colspan="1"><p>41 Tavares</p></td></tr><tr><td rowspan="1" colspan="1"><p>42 Terra de Areia</p></td></tr><tr><td rowspan="1" colspan="1"><p>43 Torres</p></td></tr><tr><td rowspan="1" colspan="1"><p>44 Tramandaí</p></td></tr><tr><td rowspan="1" colspan="1"><p>45 Três Cachoeiras</p></td></tr><tr><td rowspan="1" colspan="1"><p>46 Três Forquilhas</p></td></tr><tr><td rowspan="1" colspan="1"><p>47 Triunfo</p></td></tr><tr><td rowspan="1" colspan="1"><p>48 Vale Verde</p></td></tr><tr><td rowspan="1" colspan="1"><p>49 Viamão</p></td></tr><tr><td rowspan="1" colspan="1"><p>50 Xangri-Lá</p></td></tr></table>
+1 Alvorada
+
+2 Arroio do Sal
+
+3 Arroio dos Ratos
+
+4 Balneário Pinhal
+
+5 Barão do Triunfo
+
+6 Barra do Ribeiro
+
+7 Butiá
+
+8 Cachoeirinha
+
+9 Canoas
+
+10 Capão da Canoa
+
+11 Capivari do Sul
+
+12 Caraá
+
+13 Cerro Grande do Sul
+
+14 Charqueadas
+
+15 Cidreira
+
+16 Dom Pedro de Alcântara
+
+17 Eldorado do Sul
+
+18 Encruzilhada do Sul
+
+19 Esteio
+
+20 General Câmara
+
+21 Glorinha
+
+22 Gravataí
+
+23 Guaíba
+
+24 Imbé
+
+25 Itati
+
+26 Mampituba
+
+27 Maquiné
+
+28 Mariana Pimentel
+
+29 Minas do Leão
+
+30 Morrinhos do Sul
+
+31 Mostardas
+
+32 Nova Santa Rita
+
+33 Osório
+
+34 Palmares do Sul
+
+35 Porto Alegre
+
+36 Santo Antônio da Patrulha
+
+37 São Jerônimo
+
+38 Sentinela do Sul
+
+39 Sertão Santana
+
+40 Tapes
+
+41 Tavares
+
+42 Terra de Areia
+
+43 Torres
+
+44 Tramandaí
+
+45 Três Cachoeiras
+
+46 Três Forquilhas
+
+47 Triunfo
+
+48 Vale Verde
+
+49 Viamão
+
+50 Xangri-Lá
 
 Gerência Regional do Trabalho em Bagé:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1 Bagé</p></td></tr><tr><td rowspan="1" colspan="1"><p>2 Dom Pedrito</p></td></tr><tr><td rowspan="1" colspan="1"><p>3 Santana do Livramento</p></td></tr></table>
+1 Bagé
+
+2 Dom Pedrito
+
+3 Santana do Livramento
 
 Gerência Regional do Trabalho em Caxias do Sul:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1 Alto Feliz</p></td></tr><tr><td rowspan="1" colspan="1"><p>2 Antonio Prado</p></td></tr><tr><td rowspan="1" colspan="1"><p>3 Barão</p></td></tr><tr><td rowspan="1" colspan="1"><p>4 Bento Gonçalves</p></td></tr><tr><td rowspan="1" colspan="1"><p>5 Boa Vista do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>6 Bom Jesus</p></td></tr><tr><td rowspan="1" colspan="1"><p>7 Cambará do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>8 Campestre da Serra</p></td></tr><tr><td rowspan="1" colspan="1"><p>9 Canela</p></td></tr><tr><td rowspan="1" colspan="1"><p>10 Carlos Barbosa</p></td></tr><tr><td rowspan="1" colspan="1"><p>11 Caxias do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>12 Coronel Pilar</p></td></tr><tr><td rowspan="1" colspan="1"><p>13 Cotiporã</p></td></tr><tr><td rowspan="1" colspan="1"><p>14 Esmeralda</p></td></tr><tr><td rowspan="1" colspan="1"><p>15 Fagundes Varela</p></td></tr><tr><td rowspan="1" colspan="1"><p>16 Farroupilha</p></td></tr><tr><td rowspan="1" colspan="1"><p>17 Flores da Cunha</p></td></tr><tr><td rowspan="1" colspan="1"><p>18 Garibaldi</p></td></tr><tr><td rowspan="1" colspan="1"><p>19 Gramado</p></td></tr><tr><td rowspan="1" colspan="1"><p>20 Ipê</p></td></tr><tr><td rowspan="1" colspan="1"><p>21 Jaquirana</p></td></tr><tr><td rowspan="1" colspan="1"><p>22 Monte Alegre dos Campos</p></td></tr><tr><td rowspan="1" colspan="1"><p>23 Monte Belo do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>24 Muitos Capões</p></td></tr><tr><td rowspan="1" colspan="1"><p>25 Nova Bassano</p></td></tr><tr><td rowspan="1" colspan="1"><p>26 Nova Pádua</p></td></tr><tr><td rowspan="1" colspan="1"><p>27 Nova Petrópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>28 Nova Prata</p></td></tr><tr><td rowspan="1" colspan="1"><p>29 Nova Roma do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>30 Pinhal da Serra</p></td></tr><tr><td rowspan="1" colspan="1"><p>31 Pinto Bandeira</p></td></tr><tr><td rowspan="1" colspan="1"><p>32 Protásio Alves</p></td></tr><tr><td rowspan="1" colspan="1"><p>33 Santa Tereza</p></td></tr><tr><td rowspan="1" colspan="1"><p>34 São Francisco de Paula</p></td></tr><tr><td rowspan="1" colspan="1"><p>35 São José dos Ausentes</p></td></tr><tr><td rowspan="1" colspan="1"><p>36 São Marcos</p></td></tr><tr><td rowspan="1" colspan="1"><p>37 São Vendelino</p></td></tr><tr><td rowspan="1" colspan="1"><p>38 Vacaria</p></td></tr><tr><td rowspan="1" colspan="1"><p>39 Vale Real</p></td></tr><tr><td rowspan="1" colspan="1"><p>40 Veranópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>41 Vila Flores</p></td></tr><tr><td rowspan="1" colspan="1"><p>42 Vista Alegre do Prata</p></td></tr></table>
+1 Alto Feliz
+
+2 Antonio Prado
+
+3 Barão
+
+4 Bento Gonçalves
+
+5 Boa Vista do Sul
+
+6 Bom Jesus
+
+7 Cambará do Sul
+
+8 Campestre da Serra
+
+9 Canela
+
+10 Carlos Barbosa
+
+11 Caxias do Sul
+
+12 Coronel Pilar
+
+13 Cotiporã
+
+14 Esmeralda
+
+15 Fagundes Varela
+
+16 Farroupilha
+
+17 Flores da Cunha
+
+18 Garibaldi
+
+19 Gramado
+
+20 Ipê
+
+21 Jaquirana
+
+22 Monte Alegre dos Campos
+
+23 Monte Belo do Sul
+
+24 Muitos Capões
+
+25 Nova Bassano
+
+26 Nova Pádua
+
+27 Nova Petrópolis
+
+28 Nova Prata
+
+29 Nova Roma do Sul
+
+30 Pinhal da Serra
+
+31 Pinto Bandeira
+
+32 Protásio Alves
+
+33 Santa Tereza
+
+34 São Francisco de Paula
+
+35 São José dos Ausentes
+
+36 São Marcos
+
+37 São Vendelino
+
+38 Vacaria
+
+39 Vale Real
+
+40 Veranópolis
+
+41 Vila Flores
+
+42 Vista Alegre do Prata
 
 Gerência Regional do Trabalho em Lajeado:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1 Anta Gorda</p></td></tr><tr><td rowspan="1" colspan="1"><p>2 Arroio do Meio</p></td></tr><tr><td rowspan="1" colspan="1"><p>3 Arvorezinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>4 Barros Cassal</p></td></tr><tr><td rowspan="1" colspan="1"><p>5 Bom Retiro do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>6 Boqueirão do Leão</p></td></tr><tr><td rowspan="1" colspan="1"><p>7 Candelária</p></td></tr><tr><td rowspan="1" colspan="1"><p>8 Canudos do Vale</p></td></tr><tr><td rowspan="1" colspan="1"><p>9 Capitão</p></td></tr><tr><td rowspan="1" colspan="1"><p>10 Colinas</p></td></tr><tr><td rowspan="1" colspan="1"><p>11 Coqueiro Baixo</p></td></tr><tr><td rowspan="1" colspan="1"><p>12 Cruzeiro Do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>13 Dois Lajeados</p></td></tr><tr><td rowspan="1" colspan="1"><p>14 Doutor Ricardo</p></td></tr><tr><td rowspan="1" colspan="1"><p>15 Encantado</p></td></tr><tr><td rowspan="1" colspan="1"><p>16 Estrela</p></td></tr><tr><td rowspan="1" colspan="1"><p>17 Fazenda Vilanova</p></td></tr><tr><td rowspan="1" colspan="1"><p>18 Fontoura Xavier</p></td></tr><tr><td rowspan="1" colspan="1"><p>19 Forquetinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>20 Gramado Xavier</p></td></tr><tr><td rowspan="1" colspan="1"><p>21 Herveiras</p></td></tr><tr><td rowspan="1" colspan="1"><p>22 Ilópolis</p></td></tr><tr><td rowspan="1" colspan="1"><p>23 Imigrante</p></td></tr><tr><td rowspan="1" colspan="1"><p>24 Itapuca</p></td></tr><tr><td rowspan="1" colspan="1"><p>25 Lagoão</p></td></tr><tr><td rowspan="1" colspan="1"><p>26 Lajeado</p></td></tr><tr><td rowspan="1" colspan="1"><p>27 Marques de Souza</p></td></tr><tr><td rowspan="1" colspan="1"><p>28 Mato Leitão</p></td></tr><tr><td rowspan="1" colspan="1"><p>29 Muçum</p></td></tr><tr><td rowspan="1" colspan="1"><p>30 Nova Bréscia</p></td></tr><tr><td rowspan="1" colspan="1"><p>31 Pantano Grande</p></td></tr><tr><td rowspan="1" colspan="1"><p>32 Passa Sete</p></td></tr><tr><td rowspan="1" colspan="1"><p>33 Passo do Sobrado</p></td></tr><tr><td rowspan="1" colspan="1"><p>34 Paverama</p></td></tr><tr><td rowspan="1" colspan="1"><p>35 Poço das Antas</p></td></tr><tr><td rowspan="1" colspan="1"><p>36 Pouso Novo</p></td></tr><tr><td rowspan="1" colspan="1"><p>37 Progresso</p></td></tr><tr><td rowspan="1" colspan="1"><p>38 Putinga</p></td></tr><tr><td rowspan="1" colspan="1"><p>39 Relvado</p></td></tr><tr><td rowspan="1" colspan="1"><p>40 Rio Pardo</p></td></tr><tr><td rowspan="1" colspan="1"><p>41 Roca Sales</p></td></tr><tr><td rowspan="1" colspan="1"><p>42 Santa Clara do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>43 São José do Herval</p></td></tr><tr><td rowspan="1" colspan="1"><p>44 São Valentim do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>45 Segredo</p></td></tr><tr><td rowspan="1" colspan="1"><p>46 Sério</p></td></tr><tr><td rowspan="1" colspan="1"><p>47 Sinimbu</p></td></tr><tr><td rowspan="1" colspan="1"><p>48 Taquari</p></td></tr><tr><td rowspan="1" colspan="1"><p>49 Teutônia</p></td></tr><tr><td rowspan="1" colspan="1"><p>50 Travesseiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>51 Tunas</p></td></tr><tr><td rowspan="1" colspan="1"><p>52 Vale Do Sol</p></td></tr><tr><td rowspan="1" colspan="1"><p>53 Venâncio Aires</p></td></tr><tr><td rowspan="1" colspan="1"><p>54 Vera Cruz</p></td></tr><tr><td rowspan="1" colspan="1"><p>55 Vespasiano Correa</p></td></tr><tr><td rowspan="1" colspan="1"><p>56 Westfália</p></td></tr></table>
+1 Anta Gorda
+
+2 Arroio do Meio
+
+3 Arvorezinha
+
+4 Barros Cassal
+
+5 Bom Retiro do Sul
+
+6 Boqueirão do Leão
+
+7 Candelária
+
+8 Canudos do Vale
+
+9 Capitão
+
+10 Colinas
+
+11 Coqueiro Baixo
+
+12 Cruzeiro Do Sul
+
+13 Dois Lajeados
+
+14 Doutor Ricardo
+
+15 Encantado
+
+16 Estrela
+
+17 Fazenda Vilanova
+
+18 Fontoura Xavier
+
+19 Forquetinha
+
+20 Gramado Xavier
+
+21 Herveiras
+
+22 Ilópolis
+
+23 Imigrante
+
+24 Itapuca
+
+25 Lagoão
+
+26 Lajeado
+
+27 Marques de Souza
+
+28 Mato Leitão
+
+29 Muçum
+
+30 Nova Bréscia
+
+31 Pantano Grande
+
+32 Passa Sete
+
+33 Passo do Sobrado
+
+34 Paverama
+
+35 Poço das Antas
+
+36 Pouso Novo
+
+37 Progresso
+
+38 Putinga
+
+39 Relvado
+
+40 Rio Pardo
+
+41 Roca Sales
+
+42 Santa Clara do Sul
+
+43 São José do Herval
+
+44 São Valentim do Sul
+
+45 Segredo
+
+46 Sério
+
+47 Sinimbu
+
+48 Taquari
+
+49 Teutônia
+
+50 Travesseiro
+
+51 Tunas
+
+52 Vale Do Sol
+
+53 Venâncio Aires
+
+54 Vera Cruz
+
+55 Vespasiano Correa
+
+56 Westfália
 
 Gerência Regional do Trabalho em Novo Hamburgo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1 Araricá</p></td></tr><tr><td rowspan="1" colspan="1"><p>2 Bom Princípio</p></td></tr><tr><td rowspan="1" colspan="1"><p>3 Brochier</p></td></tr><tr><td rowspan="1" colspan="1"><p>4 Campo Bom</p></td></tr><tr><td rowspan="1" colspan="1"><p>5 Capela de Santana</p></td></tr><tr><td rowspan="1" colspan="1"><p>6 Dois Irmãos</p></td></tr><tr><td rowspan="1" colspan="1"><p>7 Estância Velha</p></td></tr><tr><td rowspan="1" colspan="1"><p>8 Feliz</p></td></tr><tr><td rowspan="1" colspan="1"><p>9 Harmonia</p></td></tr><tr><td rowspan="1" colspan="1"><p>10 Igrejinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>11 Ivoti</p></td></tr><tr><td rowspan="1" colspan="1"><p>12 Lindolfo Collor</p></td></tr><tr><td rowspan="1" colspan="1"><p>13 Linha Nova</p></td></tr><tr><td rowspan="1" colspan="1"><p>14 Maratá</p></td></tr><tr><td rowspan="1" colspan="1"><p>15 Montenegro</p></td></tr><tr><td rowspan="1" colspan="1"><p>16 Morro Reuter</p></td></tr><tr><td rowspan="1" colspan="1"><p>17 Nova Hartz</p></td></tr><tr><td rowspan="1" colspan="1"><p>18 Novo Hamburgo</p></td></tr><tr><td rowspan="1" colspan="1"><p>19 Pareci Novo</p></td></tr><tr><td rowspan="1" colspan="1"><p>20 Parobé</p></td></tr><tr><td rowspan="1" colspan="1"><p>21 Picada Café</p></td></tr><tr><td rowspan="1" colspan="1"><p>22 Portão</p></td></tr><tr><td rowspan="1" colspan="1"><p>23 Presidente Lucena</p></td></tr><tr><td rowspan="1" colspan="1"><p>24 Riozinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>25 Rolante</p></td></tr><tr><td rowspan="1" colspan="1"><p>26 Salvador do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>27 Santa Maria do Herval</p></td></tr><tr><td rowspan="1" colspan="1"><p>28 São José do Hortêncio</p></td></tr><tr><td rowspan="1" colspan="1"><p>29 São José do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>30 São Pedro da Serra</p></td></tr><tr><td rowspan="1" colspan="1"><p>31 São Sebastião do Caí</p></td></tr><tr><td rowspan="1" colspan="1"><p>32 Sapiranga</p></td></tr><tr><td rowspan="1" colspan="1"><p>33 Sapucaia do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>34 Tabaí</p></td></tr><tr><td rowspan="1" colspan="1"><p>35 Taquara</p></td></tr><tr><td rowspan="1" colspan="1"><p>36 Três Coroas</p></td></tr><tr><td rowspan="1" colspan="1"><p>37 Tupandi</p></td></tr></table>
+1 Araricá
+
+2 Bom Princípio
+
+3 Brochier
+
+4 Campo Bom
+
+5 Capela de Santana
+
+6 Dois Irmãos
+
+7 Estância Velha
+
+8 Feliz
+
+9 Harmonia
+
+10 Igrejinha
+
+11 Ivoti
+
+12 Lindolfo Collor
+
+13 Linha Nova
+
+14 Maratá
+
+15 Montenegro
+
+16 Morro Reuter
+
+17 Nova Hartz
+
+18 Novo Hamburgo
+
+19 Pareci Novo
+
+20 Parobé
+
+21 Picada Café
+
+22 Portão
+
+23 Presidente Lucena
+
+24 Riozinho
+
+25 Rolante
+
+26 Salvador do Sul
+
+27 Santa Maria do Herval
+
+28 São José do Hortêncio
+
+29 São José do Sul
+
+30 São Pedro da Serra
+
+31 São Sebastião do Caí
+
+32 Sapiranga
+
+33 Sapucaia do Sul
+
+34 Tabaí
+
+35 Taquara
+
+36 Três Coroas
+
+37 Tupandi
 
 Gerência Regional do Trabalho em Passo Fundo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1 Água Santa</p></td></tr><tr><td rowspan="1" colspan="1"><p>2 Almirante Tamandaré do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>3 Alpestre</p></td></tr><tr><td rowspan="1" colspan="1"><p>4 Alto Alegre</p></td></tr><tr><td rowspan="1" colspan="1"><p>5 Ametista do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>6 André da Rocha</p></td></tr><tr><td rowspan="1" colspan="1"><p>7 Aratiba</p></td></tr><tr><td rowspan="1" colspan="1"><p>8 Áurea</p></td></tr><tr><td rowspan="1" colspan="1"><p>9 Barão de Cotegipe</p></td></tr><tr><td rowspan="1" colspan="1"><p>10 Barra do Guarita</p></td></tr><tr><td rowspan="1" colspan="1"><p>11 Barra do Rio Azul</p></td></tr><tr><td rowspan="1" colspan="1"><p>12 Barra Funda</p></td></tr><tr><td rowspan="1" colspan="1"><p>13 Barracão</p></td></tr><tr><td rowspan="1" colspan="1"><p>14 Benjamin Constant do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>15 Boa Vista das Missões</p></td></tr><tr><td rowspan="1" colspan="1"><p>16 Braga</p></td></tr><tr><td rowspan="1" colspan="1"><p>17 Cacique Doble</p></td></tr><tr><td rowspan="1" colspan="1"><p>18 Caiçara</p></td></tr><tr><td rowspan="1" colspan="1"><p>19 Camargo</p></td></tr><tr><td rowspan="1" colspan="1"><p>20 Campinas Do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>21 Campos Borges</p></td></tr><tr><td rowspan="1" colspan="1"><p>22 Capão Bonito Do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>23 Carazinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>24 Carlos Gomes</p></td></tr><tr><td rowspan="1" colspan="1"><p>25 Casca</p></td></tr><tr><td rowspan="1" colspan="1"><p>26 Caseiros</p></td></tr><tr><td rowspan="1" colspan="1"><p>27 Centenário</p></td></tr><tr><td rowspan="1" colspan="1"><p>28 Cerro Grande</p></td></tr><tr><td rowspan="1" colspan="1"><p>29 Chapada</p></td></tr><tr><td rowspan="1" colspan="1"><p>30 Charrua</p></td></tr><tr><td rowspan="1" colspan="1"><p>31 Ciríaco</p></td></tr><tr><td rowspan="1" colspan="1"><p>32 Colorado</p></td></tr><tr><td rowspan="1" colspan="1"><p>33 Constantina</p></td></tr><tr><td rowspan="1" colspan="1"><p>34 Coqueiros do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>35 Coxilha</p></td></tr><tr><td rowspan="1" colspan="1"><p>36 Cristal do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>37 Cruzaltense</p></td></tr><tr><td rowspan="1" colspan="1"><p>38 David Canabarro</p></td></tr><tr><td rowspan="1" colspan="1"><p>39 Derrubadas</p></td></tr><tr><td rowspan="1" colspan="1"><p>40 Dois Irmãos das Missões</p></td></tr><tr><td rowspan="1" colspan="1"><p>41 Engenho Velho</p></td></tr><tr><td rowspan="1" colspan="1"><p>42 Entre Rios do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>43 Erebango</p></td></tr><tr><td rowspan="1" colspan="1"><p>44 Erechim</p></td></tr><tr><td rowspan="1" colspan="1"><p>45 Ernestina</p></td></tr><tr><td rowspan="1" colspan="1"><p>46 Erval Grande</p></td></tr><tr><td rowspan="1" colspan="1"><p>47 Erval Seco</p></td></tr><tr><td rowspan="1" colspan="1"><p>48 Espumoso</p></td></tr><tr><td rowspan="1" colspan="1"><p>49 Estação</p></td></tr><tr><td rowspan="1" colspan="1"><p>50 Faxinalzinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>51 Floriano Peixoto</p></td></tr><tr><td rowspan="1" colspan="1"><p>52 Fortaleza dos Valos</p></td></tr><tr><td rowspan="1" colspan="1"><p>53 Frederico Westphalen</p></td></tr><tr><td rowspan="1" colspan="1"><p>54 Gaurama</p></td></tr><tr><td rowspan="1" colspan="1"><p>55 Gentil</p></td></tr><tr><td rowspan="1" colspan="1"><p>56 Getúlio Vargas</p></td></tr><tr><td rowspan="1" colspan="1"><p>57 Gramado dos Loureiros</p></td></tr><tr><td rowspan="1" colspan="1"><p>58 Guabiju</p></td></tr><tr><td rowspan="1" colspan="1"><p>59 Guaporé</p></td></tr><tr><td rowspan="1" colspan="1"><p>60 Ibiacá</p></td></tr><tr><td rowspan="1" colspan="1"><p>61 Ibiraiaras</p></td></tr><tr><td rowspan="1" colspan="1"><p>62 Ibirapuitã</p></td></tr><tr><td rowspan="1" colspan="1"><p>63 Ibirubá</p></td></tr><tr><td rowspan="1" colspan="1"><p>64 Ipiranga do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>65 Iraí</p></td></tr><tr><td rowspan="1" colspan="1"><p>66 Itatiba do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>67 Jaboticaba</p></td></tr><tr><td rowspan="1" colspan="1"><p>68 Jacuizinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>69 Jacutinga</p></td></tr><tr><td rowspan="1" colspan="1"><p>70 Lagoa dos Três Cantos</p></td></tr><tr><td rowspan="1" colspan="1"><p>71 Lagoa Vermelha</p></td></tr><tr><td rowspan="1" colspan="1"><p>72 Lajeado do Bugre</p></td></tr><tr><td rowspan="1" colspan="1"><p>73 Liberato Salzano</p></td></tr><tr><td rowspan="1" colspan="1"><p>74 Machadinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>75 Marau</p></td></tr><tr><td rowspan="1" colspan="1"><p>76 Marcelino Ramos</p></td></tr><tr><td rowspan="1" colspan="1"><p>77 Mariano Moro</p></td></tr><tr><td rowspan="1" colspan="1"><p>78 Mato Castelhano</p></td></tr><tr><td rowspan="1" colspan="1"><p>79 Maximiliano de Almeida</p></td></tr><tr><td rowspan="1" colspan="1"><p>80 Miraguaí</p></td></tr><tr><td rowspan="1" colspan="1"><p>81 Montauri</p></td></tr><tr><td rowspan="1" colspan="1"><p>82 Mormaço</p></td></tr><tr><td rowspan="1" colspan="1"><p>83 Muliterno</p></td></tr><tr><td rowspan="1" colspan="1"><p>84 Não-Me-Toque</p></td></tr><tr><td rowspan="1" colspan="1"><p>85 Nicolau Vergueiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>86 Nonoai</p></td></tr><tr><td rowspan="1" colspan="1"><p>87 Nova Alvorada</p></td></tr><tr><td rowspan="1" colspan="1"><p>88 Nova Araçá</p></td></tr><tr><td rowspan="1" colspan="1"><p>89 Nova Boa Vista</p></td></tr><tr><td rowspan="1" colspan="1"><p>90 Novo Barreiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>91 Novo Tiradentes</p></td></tr><tr><td rowspan="1" colspan="1"><p>92 Novo Xingu</p></td></tr><tr><td rowspan="1" colspan="1"><p>93 Paim Filho</p></td></tr><tr><td rowspan="1" colspan="1"><p>94 Palmeira Das Missões</p></td></tr><tr><td rowspan="1" colspan="1"><p>95 Palmitinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>96 Paraí</p></td></tr><tr><td rowspan="1" colspan="1"><p>97 Passo Fundo</p></td></tr><tr><td rowspan="1" colspan="1"><p>98 Paulo Bento</p></td></tr><tr><td rowspan="1" colspan="1"><p>99 Pinhal</p></td></tr><tr><td rowspan="1" colspan="1"><p>100 Pinheirinho do Vale</p></td></tr><tr><td rowspan="1" colspan="1"><p>101 Planalto</p></td></tr><tr><td rowspan="1" colspan="1"><p>102 Pontão</p></td></tr><tr><td rowspan="1" colspan="1"><p>103 Ponte Preta</p></td></tr><tr><td rowspan="1" colspan="1"><p>104 Quatro Irmãos</p></td></tr><tr><td rowspan="1" colspan="1"><p>105 Quinze de Novembro</p></td></tr><tr><td rowspan="1" colspan="1"><p>106 Redentora</p></td></tr><tr><td rowspan="1" colspan="1"><p>107 Rio dos Índios</p></td></tr><tr><td rowspan="1" colspan="1"><p>108 Rodeio Bonito</p></td></tr><tr><td rowspan="1" colspan="1"><p>109 Ronda Alta</p></td></tr><tr><td rowspan="1" colspan="1"><p>110 Rondinha</p></td></tr><tr><td rowspan="1" colspan="1"><p>111 Sagrada Família</p></td></tr><tr><td rowspan="1" colspan="1"><p>112 Saldanha Marinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>113 Salto do Jacuí</p></td></tr><tr><td rowspan="1" colspan="1"><p>114 Sananduva</p></td></tr><tr><td rowspan="1" colspan="1"><p>115 Santa Bárbara do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>116 Santa Cecília do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>117 Santo Antônio do Palma</p></td></tr><tr><td rowspan="1" colspan="1"><p>118 Santo Antônio do Planalto</p></td></tr><tr><td rowspan="1" colspan="1"><p>119 Santo Expedito do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>120 São Domingos do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>121 São João da Urtiga</p></td></tr><tr><td rowspan="1" colspan="1"><p>122 São Jorge</p></td></tr><tr><td rowspan="1" colspan="1"><p>123 São José das Missões</p></td></tr><tr><td rowspan="1" colspan="1"><p>124 São José do Ouro</p></td></tr><tr><td rowspan="1" colspan="1"><p>125 São Pedro das Missões</p></td></tr><tr><td rowspan="1" colspan="1"><p>126 São Valentim</p></td></tr><tr><td rowspan="1" colspan="1"><p>127 Sarandi</p></td></tr><tr><td rowspan="1" colspan="1"><p>128 Seberi</p></td></tr><tr><td rowspan="1" colspan="1"><p>129 Selbach</p></td></tr><tr><td rowspan="1" colspan="1"><p>130 Serafina Corrêa</p></td></tr><tr><td rowspan="1" colspan="1"><p>131 Sertão</p></td></tr><tr><td rowspan="1" colspan="1"><p>132 Severiano de Almeida</p></td></tr><tr><td rowspan="1" colspan="1"><p>133 Soledade</p></td></tr><tr><td rowspan="1" colspan="1"><p>134 Tapejara</p></td></tr><tr><td rowspan="1" colspan="1"><p>135 Tapera</p></td></tr><tr><td rowspan="1" colspan="1"><p>136 Taquaruçu do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>137 Tenente Portela</p></td></tr><tr><td rowspan="1" colspan="1"><p>138 Tio Hugo</p></td></tr><tr><td rowspan="1" colspan="1"><p>139 Três Arroios</p></td></tr><tr><td rowspan="1" colspan="1"><p>140 Três Palmeiras</p></td></tr><tr><td rowspan="1" colspan="1"><p>141 Trindade do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>142 Tupanci do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>143 União da Serra</p></td></tr><tr><td rowspan="1" colspan="1"><p>144 Vanini</p></td></tr><tr><td rowspan="1" colspan="1"><p>145 Viadutos</p></td></tr><tr><td rowspan="1" colspan="1"><p>146 Vicente Dutra</p></td></tr><tr><td rowspan="1" colspan="1"><p>147 Victor Graeff</p></td></tr><tr><td rowspan="1" colspan="1"><p>148 Vila Lângaro</p></td></tr><tr><td rowspan="1" colspan="1"><p>149 Vila Maria</p></td></tr><tr><td rowspan="1" colspan="1"><p>150 Vista Alegre</p></td></tr><tr><td rowspan="1" colspan="1"><p>151 Vista Gaúcha</p></td></tr></table>
+1 Água Santa
+
+2 Almirante Tamandaré do Sul
+
+3 Alpestre
+
+4 Alto Alegre
+
+5 Ametista do Sul
+
+6 André da Rocha
+
+7 Aratiba
+
+8 Áurea
+
+9 Barão de Cotegipe
+
+10 Barra do Guarita
+
+11 Barra do Rio Azul
+
+12 Barra Funda
+
+13 Barracão
+
+14 Benjamin Constant do Sul
+
+15 Boa Vista das Missões
+
+16 Braga
+
+17 Cacique Doble
+
+18 Caiçara
+
+19 Camargo
+
+20 Campinas Do Sul
+
+21 Campos Borges
+
+22 Capão Bonito Do Sul
+
+23 Carazinho
+
+24 Carlos Gomes
+
+25 Casca
+
+26 Caseiros
+
+27 Centenário
+
+28 Cerro Grande
+
+29 Chapada
+
+30 Charrua
+
+31 Ciríaco
+
+32 Colorado
+
+33 Constantina
+
+34 Coqueiros do Sul
+
+35 Coxilha
+
+36 Cristal do Sul
+
+37 Cruzaltense
+
+38 David Canabarro
+
+39 Derrubadas
+
+40 Dois Irmãos das Missões
+
+41 Engenho Velho
+
+42 Entre Rios do Sul
+
+43 Erebango
+
+44 Erechim
+
+45 Ernestina
+
+46 Erval Grande
+
+47 Erval Seco
+
+48 Espumoso
+
+49 Estação
+
+50 Faxinalzinho
+
+51 Floriano Peixoto
+
+52 Fortaleza dos Valos
+
+53 Frederico Westphalen
+
+54 Gaurama
+
+55 Gentil
+
+56 Getúlio Vargas
+
+57 Gramado dos Loureiros
+
+58 Guabiju
+
+59 Guaporé
+
+60 Ibiacá
+
+61 Ibiraiaras
+
+62 Ibirapuitã
+
+63 Ibirubá
+
+64 Ipiranga do Sul
+
+65 Iraí
+
+66 Itatiba do Sul
+
+67 Jaboticaba
+
+68 Jacuizinho
+
+69 Jacutinga
+
+70 Lagoa dos Três Cantos
+
+71 Lagoa Vermelha
+
+72 Lajeado do Bugre
+
+73 Liberato Salzano
+
+74 Machadinho
+
+75 Marau
+
+76 Marcelino Ramos
+
+77 Mariano Moro
+
+78 Mato Castelhano
+
+79 Maximiliano de Almeida
+
+80 Miraguaí
+
+81 Montauri
+
+82 Mormaço
+
+83 Muliterno
+
+84 Não-Me-Toque
+
+85 Nicolau Vergueiro
+
+86 Nonoai
+
+87 Nova Alvorada
+
+88 Nova Araçá
+
+89 Nova Boa Vista
+
+90 Novo Barreiro
+
+91 Novo Tiradentes
+
+92 Novo Xingu
+
+93 Paim Filho
+
+94 Palmeira Das Missões
+
+95 Palmitinho
+
+96 Paraí
+
+97 Passo Fundo
+
+98 Paulo Bento
+
+99 Pinhal
+
+100 Pinheirinho do Vale
+
+101 Planalto
+
+102 Pontão
+
+103 Ponte Preta
+
+104 Quatro Irmãos
+
+105 Quinze de Novembro
+
+106 Redentora
+
+107 Rio dos Índios
+
+108 Rodeio Bonito
+
+109 Ronda Alta
+
+110 Rondinha
+
+111 Sagrada Família
+
+112 Saldanha Marinho
+
+113 Salto do Jacuí
+
+114 Sananduva
+
+115 Santa Bárbara do Sul
+
+116 Santa Cecília do Sul
+
+117 Santo Antônio do Palma
+
+118 Santo Antônio do Planalto
+
+119 Santo Expedito do Sul
+
+120 São Domingos do Sul
+
+121 São João da Urtiga
+
+122 São Jorge
+
+123 São José das Missões
+
+124 São José do Ouro
+
+125 São Pedro das Missões
+
+126 São Valentim
+
+127 Sarandi
+
+128 Seberi
+
+129 Selbach
+
+130 Serafina Corrêa
+
+131 Sertão
+
+132 Severiano de Almeida
+
+133 Soledade
+
+134 Tapejara
+
+135 Tapera
+
+136 Taquaruçu do Sul
+
+137 Tenente Portela
+
+138 Tio Hugo
+
+139 Três Arroios
+
+140 Três Palmeiras
+
+141 Trindade do Sul
+
+142 Tupanci do Sul
+
+143 União da Serra
+
+144 Vanini
+
+145 Viadutos
+
+146 Vicente Dutra
+
+147 Victor Graeff
+
+148 Vila Lângaro
+
+149 Vila Maria
+
+150 Vista Alegre
+
+151 Vista Gaúcha
 
 Gerência Regional do Trabalho em Pelotas:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1 Aceguá</p></td></tr><tr><td rowspan="1" colspan="1"><p>2 Amaral Ferrador</p></td></tr><tr><td rowspan="1" colspan="1"><p>3 Arambaré</p></td></tr><tr><td rowspan="1" colspan="1"><p>4 Arroio do Padre</p></td></tr><tr><td rowspan="1" colspan="1"><p>5 Arroio Grande</p></td></tr><tr><td rowspan="1" colspan="1"><p>6 Camaquã</p></td></tr><tr><td rowspan="1" colspan="1"><p>7 Candiota</p></td></tr><tr><td rowspan="1" colspan="1"><p>8 Canguçu</p></td></tr><tr><td rowspan="1" colspan="1"><p>9 Capão do Leão</p></td></tr><tr><td rowspan="1" colspan="1"><p>10 Cerrito</p></td></tr><tr><td rowspan="1" colspan="1"><p>11 Chuí</p></td></tr><tr><td rowspan="1" colspan="1"><p>12 Chuvisca</p></td></tr><tr><td rowspan="1" colspan="1"><p>13 Cristal</p></td></tr><tr><td rowspan="1" colspan="1"><p>14 Dom Feliciano</p></td></tr><tr><td rowspan="1" colspan="1"><p>15 Herval</p></td></tr><tr><td rowspan="1" colspan="1"><p>16 Hulha Negra</p></td></tr><tr><td rowspan="1" colspan="1"><p>17 Jaguarão</p></td></tr><tr><td rowspan="1" colspan="1"><p>18 Morro Redondo</p></td></tr><tr><td rowspan="1" colspan="1"><p>19 Pedras Altas</p></td></tr><tr><td rowspan="1" colspan="1"><p>20 Pedro Osório</p></td></tr><tr><td rowspan="1" colspan="1"><p>21 Pelotas</p></td></tr><tr><td rowspan="1" colspan="1"><p>22 Pinheiro Machado</p></td></tr><tr><td rowspan="1" colspan="1"><p>23 Piratini</p></td></tr><tr><td rowspan="1" colspan="1"><p>24 Santa Vitória do Palmar</p></td></tr><tr><td rowspan="1" colspan="1"><p>25 Santana da Boa Vista</p></td></tr><tr><td rowspan="1" colspan="1"><p>26 São José do Norte</p></td></tr><tr><td rowspan="1" colspan="1"><p>27 São Lourenço do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>28 Turuçu</p></td></tr></table>
+1 Aceguá
+
+2 Amaral Ferrador
+
+3 Arambaré
+
+4 Arroio do Padre
+
+5 Arroio Grande
+
+6 Camaquã
+
+7 Candiota
+
+8 Canguçu
+
+9 Capão do Leão
+
+10 Cerrito
+
+11 Chuí
+
+12 Chuvisca
+
+13 Cristal
+
+14 Dom Feliciano
+
+15 Herval
+
+16 Hulha Negra
+
+17 Jaguarão
+
+18 Morro Redondo
+
+19 Pedras Altas
+
+20 Pedro Osório
+
+21 Pelotas
+
+22 Pinheiro Machado
+
+23 Piratini
+
+24 Santa Vitória do Palmar
+
+25 Santana da Boa Vista
+
+26 São José do Norte
+
+27 São Lourenço do Sul
+
+28 Turuçu
 
 Gerência Regional do Trabalho em Rio Grande:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1 Rio Grande</p></td></tr></table>
+1 Rio Grande
 
 Gerência Regional do Trabalho em Santa Cruz do Sul:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1 Santa Cruz do Sul</p></td></tr></table>
+1 Santa Cruz do Sul
 
 Gerência Regional do Trabalho em Santa Maria:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1 Agudo</p></td></tr><tr><td rowspan="1" colspan="1"><p>2 Arroio do Tigre</p></td></tr><tr><td rowspan="1" colspan="1"><p>3 Caçapava do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>4 Cacequi</p></td></tr><tr><td rowspan="1" colspan="1"><p>5 Cachoeira do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>6 Capão do Cipó</p></td></tr><tr><td rowspan="1" colspan="1"><p>7 Cerro Branco</p></td></tr><tr><td rowspan="1" colspan="1"><p>8 Dilermando de Aguiar</p></td></tr><tr><td rowspan="1" colspan="1"><p>9 Dona Francisca</p></td></tr><tr><td rowspan="1" colspan="1"><p>10 Estrela Velha</p></td></tr><tr><td rowspan="1" colspan="1"><p>11 Faxinal do Soturno</p></td></tr><tr><td rowspan="1" colspan="1"><p>12 Formigueiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>13 Ibarama</p></td></tr><tr><td rowspan="1" colspan="1"><p>14 Itaara</p></td></tr><tr><td rowspan="1" colspan="1"><p>15 Ivorá</p></td></tr><tr><td rowspan="1" colspan="1"><p>16 Jaguari</p></td></tr><tr><td rowspan="1" colspan="1"><p>17 Jari</p></td></tr><tr><td rowspan="1" colspan="1"><p>18 Julio de Castilhos</p></td></tr><tr><td rowspan="1" colspan="1"><p>19 Lagoa Bonita do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>20 Lavras do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>21 Mata</p></td></tr><tr><td rowspan="1" colspan="1"><p>22 Nova Esperança do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>23 Nova Palma</p></td></tr><tr><td rowspan="1" colspan="1"><p>24 Novo Cabrais</p></td></tr><tr><td rowspan="1" colspan="1"><p>25 Paraíso do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>26 Pinhal Grande</p></td></tr><tr><td rowspan="1" colspan="1"><p>27 Quevedos</p></td></tr><tr><td rowspan="1" colspan="1"><p>28 Restinga Seca</p></td></tr><tr><td rowspan="1" colspan="1"><p>29 Rosário do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>30 Santa Margarida do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>31 Santa Maria</p></td></tr><tr><td rowspan="1" colspan="1"><p>32 Santiago</p></td></tr><tr><td rowspan="1" colspan="1"><p>33 São Francisco de Assis</p></td></tr><tr><td rowspan="1" colspan="1"><p>34 São Gabriel</p></td></tr><tr><td rowspan="1" colspan="1"><p>35 São João do Polesine</p></td></tr><tr><td rowspan="1" colspan="1"><p>36 São Martinho da Serra</p></td></tr><tr><td rowspan="1" colspan="1"><p>37 São Pedro do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>38 São Sepé</p></td></tr><tr><td rowspan="1" colspan="1"><p>39 São Vicente do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>40 Silveira Martins</p></td></tr><tr><td rowspan="1" colspan="1"><p>41 Sobradinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>42 Toropi</p></td></tr><tr><td rowspan="1" colspan="1"><p>43 Tupanciretã</p></td></tr><tr><td rowspan="1" colspan="1"><p>44 Unistalda</p></td></tr><tr><td rowspan="1" colspan="1"><p>45 Vila Nova do Sul</p></td></tr></table>
+1 Agudo
+
+2 Arroio do Tigre
+
+3 Caçapava do Sul
+
+4 Cacequi
+
+5 Cachoeira do Sul
+
+6 Capão do Cipó
+
+7 Cerro Branco
+
+8 Dilermando de Aguiar
+
+9 Dona Francisca
+
+10 Estrela Velha
+
+11 Faxinal do Soturno
+
+12 Formigueiro
+
+13 Ibarama
+
+14 Itaara
+
+15 Ivorá
+
+16 Jaguari
+
+17 Jari
+
+18 Julio de Castilhos
+
+19 Lagoa Bonita do Sul
+
+20 Lavras do Sul
+
+21 Mata
+
+22 Nova Esperança do Sul
+
+23 Nova Palma
+
+24 Novo Cabrais
+
+25 Paraíso do Sul
+
+26 Pinhal Grande
+
+27 Quevedos
+
+28 Restinga Seca
+
+29 Rosário do Sul
+
+30 Santa Margarida do Sul
+
+31 Santa Maria
+
+32 Santiago
+
+33 São Francisco de Assis
+
+34 São Gabriel
+
+35 São João do Polesine
+
+36 São Martinho da Serra
+
+37 São Pedro do Sul
+
+38 São Sepé
+
+39 São Vicente do Sul
+
+40 Silveira Martins
+
+41 Sobradinho
+
+42 Toropi
+
+43 Tupanciretã
+
+44 Unistalda
+
+45 Vila Nova do Sul
 
 Gerência Regional do Trabalho em Santo Ângelo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1 Ajuricaba</p></td></tr><tr><td rowspan="1" colspan="1"><p>2 Alecrim</p></td></tr><tr><td rowspan="1" colspan="1"><p>3 Alegria</p></td></tr><tr><td rowspan="1" colspan="1"><p>4 Augusto Pestana</p></td></tr><tr><td rowspan="1" colspan="1"><p>5 Boa Vista do Buricá</p></td></tr><tr><td rowspan="1" colspan="1"><p>6 Boa Vista do Cadeado</p></td></tr><tr><td rowspan="1" colspan="1"><p>7 Boa Vista do Incra</p></td></tr><tr><td rowspan="1" colspan="1"><p>8 Bom Progresso</p></td></tr><tr><td rowspan="1" colspan="1"><p>9 Bossoroca</p></td></tr><tr><td rowspan="1" colspan="1"><p>10 Bozano</p></td></tr><tr><td rowspan="1" colspan="1"><p>11 Caibaté</p></td></tr><tr><td rowspan="1" colspan="1"><p>12 Campina das Missões</p></td></tr><tr><td rowspan="1" colspan="1"><p>13 Campo Novo</p></td></tr><tr><td rowspan="1" colspan="1"><p>14 Candido Godói</p></td></tr><tr><td rowspan="1" colspan="1"><p>15 Catuípe</p></td></tr><tr><td rowspan="1" colspan="1"><p>16 Cerro Largo</p></td></tr><tr><td rowspan="1" colspan="1"><p>17 Chiapetta</p></td></tr><tr><td rowspan="1" colspan="1"><p>18 Condor</p></td></tr><tr><td rowspan="1" colspan="1"><p>19 Coronel Barros</p></td></tr><tr><td rowspan="1" colspan="1"><p>20 Coronel Bicaco</p></td></tr><tr><td rowspan="1" colspan="1"><p>21 Crissiumal</p></td></tr><tr><td rowspan="1" colspan="1"><p>22 Cruz Alta</p></td></tr><tr><td rowspan="1" colspan="1"><p>23 Dezesseis de Novembro</p></td></tr><tr><td rowspan="1" colspan="1"><p>24 Doutor Maurício Cardoso</p></td></tr><tr><td rowspan="1" colspan="1"><p>25 Entre Ijuís</p></td></tr><tr><td rowspan="1" colspan="1"><p>26 Esperança do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>27 Eugênio de Castro</p></td></tr><tr><td rowspan="1" colspan="1"><p>28 Garruchos</p></td></tr><tr><td rowspan="1" colspan="1"><p>29 Giruá</p></td></tr><tr><td rowspan="1" colspan="1"><p>30 Guarani das Missões</p></td></tr><tr><td rowspan="1" colspan="1"><p>31 Horizontina</p></td></tr><tr><td rowspan="1" colspan="1"><p>32 Humaitá</p></td></tr><tr><td rowspan="1" colspan="1"><p>33 Ijuí</p></td></tr><tr><td rowspan="1" colspan="1"><p>34 Independência</p></td></tr><tr><td rowspan="1" colspan="1"><p>35 Inhacorá</p></td></tr><tr><td rowspan="1" colspan="1"><p>36 Jóia</p></td></tr><tr><td rowspan="1" colspan="1"><p>37 Mato Queimado</p></td></tr><tr><td rowspan="1" colspan="1"><p>38 Nova Candelária</p></td></tr><tr><td rowspan="1" colspan="1"><p>39 Nova Ramada</p></td></tr><tr><td rowspan="1" colspan="1"><p>40 Novo Machado</p></td></tr><tr><td rowspan="1" colspan="1"><p>41 Panambi</p></td></tr><tr><td rowspan="1" colspan="1"><p>42 Pejuçara</p></td></tr><tr><td rowspan="1" colspan="1"><p>43 Pirapó</p></td></tr><tr><td rowspan="1" colspan="1"><p>44 Porto Lucena</p></td></tr><tr><td rowspan="1" colspan="1"><p>45 Porto Mauá</p></td></tr><tr><td rowspan="1" colspan="1"><p>46 Porto Vera Cruz</p></td></tr><tr><td rowspan="1" colspan="1"><p>47 Porto Xavier</p></td></tr><tr><td rowspan="1" colspan="1"><p>48 Rolador</p></td></tr><tr><td rowspan="1" colspan="1"><p>49 Roque Gonzales</p></td></tr><tr><td rowspan="1" colspan="1"><p>50 Salvador das Missões</p></td></tr><tr><td rowspan="1" colspan="1"><p>51 Santa Rosa</p></td></tr><tr><td rowspan="1" colspan="1"><p>52 Santo Ângelo</p></td></tr><tr><td rowspan="1" colspan="1"><p>53 Santo Antônio das Missões</p></td></tr><tr><td rowspan="1" colspan="1"><p>54 Santo Augusto</p></td></tr><tr><td rowspan="1" colspan="1"><p>55 Santo Cristo</p></td></tr><tr><td rowspan="1" colspan="1"><p>56 São José do Inhacorá</p></td></tr><tr><td rowspan="1" colspan="1"><p>57 São Luiz Gonzaga</p></td></tr><tr><td rowspan="1" colspan="1"><p>58 São Martinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>59 São Miguel das Missões</p></td></tr><tr><td rowspan="1" colspan="1"><p>60 São Nicolau</p></td></tr><tr><td rowspan="1" colspan="1"><p>61 São Paulo das Missões</p></td></tr><tr><td rowspan="1" colspan="1"><p>62 São Pedro do Butiá</p></td></tr><tr><td rowspan="1" colspan="1"><p>63 São Valério do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>64 Sede Nova</p></td></tr><tr><td rowspan="1" colspan="1"><p>65 Senador Salgado Filho</p></td></tr><tr><td rowspan="1" colspan="1"><p>66 Sete de Setembro</p></td></tr><tr><td rowspan="1" colspan="1"><p>67 Tiradentes do Sul</p></td></tr><tr><td rowspan="1" colspan="1"><p>68 Três de Maio</p></td></tr><tr><td rowspan="1" colspan="1"><p>69 Três Passos</p></td></tr><tr><td rowspan="1" colspan="1"><p>70 Tucunduva</p></td></tr><tr><td rowspan="1" colspan="1"><p>71 Tuparendi</p></td></tr><tr><td rowspan="1" colspan="1"><p>72 Ubiretama</p></td></tr><tr><td rowspan="1" colspan="1"><p>73 Vitória das Missões</p></td></tr></table>
+1 Ajuricaba
+
+2 Alecrim
+
+3 Alegria
+
+4 Augusto Pestana
+
+5 Boa Vista do Buricá
+
+6 Boa Vista do Cadeado
+
+7 Boa Vista do Incra
+
+8 Bom Progresso
+
+9 Bossoroca
+
+10 Bozano
+
+11 Caibaté
+
+12 Campina das Missões
+
+13 Campo Novo
+
+14 Candido Godói
+
+15 Catuípe
+
+16 Cerro Largo
+
+17 Chiapetta
+
+18 Condor
+
+19 Coronel Barros
+
+20 Coronel Bicaco
+
+21 Crissiumal
+
+22 Cruz Alta
+
+23 Dezesseis de Novembro
+
+24 Doutor Maurício Cardoso
+
+25 Entre Ijuís
+
+26 Esperança do Sul
+
+27 Eugênio de Castro
+
+28 Garruchos
+
+29 Giruá
+
+30 Guarani das Missões
+
+31 Horizontina
+
+32 Humaitá
+
+33 Ijuí
+
+34 Independência
+
+35 Inhacorá
+
+36 Jóia
+
+37 Mato Queimado
+
+38 Nova Candelária
+
+39 Nova Ramada
+
+40 Novo Machado
+
+41 Panambi
+
+42 Pejuçara
+
+43 Pirapó
+
+44 Porto Lucena
+
+45 Porto Mauá
+
+46 Porto Vera Cruz
+
+47 Porto Xavier
+
+48 Rolador
+
+49 Roque Gonzales
+
+50 Salvador das Missões
+
+51 Santa Rosa
+
+52 Santo Ângelo
+
+53 Santo Antônio das Missões
+
+54 Santo Augusto
+
+55 Santo Cristo
+
+56 São José do Inhacorá
+
+57 São Luiz Gonzaga
+
+58 São Martinho
+
+59 São Miguel das Missões
+
+60 São Nicolau
+
+61 São Paulo das Missões
+
+62 São Pedro do Butiá
+
+63 São Valério do Sul
+
+64 Sede Nova
+
+65 Senador Salgado Filho
+
+66 Sete de Setembro
+
+67 Tiradentes do Sul
+
+68 Três de Maio
+
+69 Três Passos
+
+70 Tucunduva
+
+71 Tuparendi
+
+72 Ubiretama
+
+73 Vitória das Missões
 
 Gerência Regional do Trabalho em São Leopoldo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1 São Leopoldo</p></td></tr></table>
+1 São Leopoldo
 
 Gerência Regional do Trabalho em Uruguaiana:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>1 Alegrete</p></td></tr><tr><td rowspan="1" colspan="1"><p>2 Barra do Quaraí</p></td></tr><tr><td rowspan="1" colspan="1"><p>3 Itacurubi</p></td></tr><tr><td rowspan="1" colspan="1"><p>4 Itaqui</p></td></tr><tr><td rowspan="1" colspan="1"><p>5 Macambará</p></td></tr><tr><td rowspan="1" colspan="1"><p>6 Manoel Viana</p></td></tr><tr><td rowspan="1" colspan="1"><p>7 Quaraí</p></td></tr><tr><td rowspan="1" colspan="1"><p>8 São Borja</p></td></tr><tr><td rowspan="1" colspan="1"><p>9 Uruguaiana</p></td></tr></table>
+1 Alegrete
+
+2 Barra do Quaraí
+
+3 Itacurubi
+
+4 Itaqui
+
+5 Macambará
+
+6 Manoel Viana
+
+7 Quaraí
+
+8 São Borja
+
+9 Uruguaiana

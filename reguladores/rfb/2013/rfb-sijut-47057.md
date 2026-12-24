@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47057/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47057/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47057"
-sha256_texto: "51b4b8a8d9355239e75dc421f95e0cbb3c5b70096cb2e06e3480e275199acd35"
+sha256_texto: "cbbe8aa96d14441b96484e2361b1053edb9a55ff8cdc2e4eeb99128109454888"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 423, de 4 de outubro de 2013
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei no 9.964, de 10 de abril de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DT. EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>43.441.005/0001-62</p>    </td>    <td>    <p>CLEANING STAR COM SERV LIMP TEC HOSP E SOCIAL LTDA</p>    </td>    <td>    <p>19839-002707/2012-78</p>    </td>    <td>    <p>01/11/2013 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 43.441.005/0001-62 | CLEANING STAR COM SERV LIMP TEC HOSP E SOCIAL LTDA | 19839-002707/2012-78 | 01/11/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

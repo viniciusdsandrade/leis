@@ -29,4 +29,10 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>28.413.401/0001-92</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO DE GESTAO EDUCACIONAL E VALORIZACAO DO ENSINO - IGEVE</p></td>      <td rowspan="1" colspan="1"><p>Campinas-SP</p></td>      <td rowspan="1" colspan="1"><p>23000.013138/2021-15</p></td>      <td rowspan="1" colspan="1"><p>380/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>50.830.389/0001-70</p></td>      <td rowspan="1" colspan="1"><p>CRECHE BERCARIO ERNESTO QUAGGIO</p></td>      <td rowspan="1" colspan="1"><p>Bauru/SP</p></td>      <td rowspan="1" colspan="1"><p>23000.020485/2020-13</p></td>      <td rowspan="1" colspan="1"><p>369/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>00.093.278/0001-50</p></td>      <td rowspan="1" colspan="1"><p>ASSOCIACAO EDUCATIVA E ASSISTENCIAL MADRE CARMEN SALLES</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>      <td rowspan="1" colspan="1"><p>23000.041634/2018-55</p></td>      <td rowspan="1" colspan="1"><p>402/2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CNPJ</td><td>Nome da Entidade</td><td>Local</td><td>Nº do Processo</td><td>Nota Técnica</td></tr>
+<tr><td>1</td><td>28.413.401/0001-92</td><td>INSTITUTO DE GESTAO EDUCACIONAL E VALORIZACAO DO ENSINO - IGEVE</td><td>Campinas-SP</td><td>23000.013138/2021-15</td><td>380/2022</td></tr>
+<tr><td>2</td><td>50.830.389/0001-70</td><td>CRECHE BERCARIO ERNESTO QUAGGIO</td><td>Bauru/SP</td><td>23000.020485/2020-13</td><td>369/2022</td></tr>
+<tr><td>3</td><td>00.093.278/0001-50</td><td>ASSOCIACAO EDUCATIVA E ASSISTENCIAL MADRE CARMEN SALLES</td><td>Brasília/DF</td><td>23000.041634/2018-55</td><td>402/2022</td></tr>
+</table>

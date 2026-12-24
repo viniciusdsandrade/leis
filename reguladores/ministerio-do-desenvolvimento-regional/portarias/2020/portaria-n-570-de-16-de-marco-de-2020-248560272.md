@@ -23,7 +23,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de TRANSPORTE PASSAGEIROS E CARGAS NÃO PERIGOSAS/AQUAVIÁRIO, COBRADE: 2.5.5.0.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>1</p></td><td><p>Macapá/AP</p></td></tr><tr><td><p>2</p></td><td><p>Santana/AP</p></td></tr><tr><td><p>3</p></td><td><p>Vitória do Jari/AP</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 1 | Macapá/AP |
+| 2 | Santana/AP |
+| 3 | Vitória do Jari/AP |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

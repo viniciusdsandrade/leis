@@ -37,4 +37,67 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td></tr><tr><td><p>AC</p></td><td><p>120032</p></td><td><p>Jordão</p></td></tr><tr><td><p>AC</p></td><td><p>120033</p></td><td><p>Mâncio Lima</p></td></tr><tr><td><p>AC</p></td><td><p>120035</p></td><td><p>Marechal Thaumaturgo</p></td></tr><tr><td><p>AC</p></td><td><p>120039</p></td><td><p>Porto Walter</p></td></tr><tr><td><p>AC</p></td><td><p>120042</p></td><td><p>Rodrigues Alves</p></td></tr><tr><td><p>AC</p></td><td><p>120043</p></td><td><p>Santa Rosa do Purus</p></td></tr><tr><td><p>AL</p></td><td><p>270890</p></td><td><p>Satuba</p></td></tr><tr><td><p>BA</p></td><td><p>290650</p></td><td><p>Candeias</p></td></tr><tr><td><p>BA</p></td><td><p>292105</p></td><td><p>Matina</p></td></tr><tr><td><p>MA</p></td><td><p>210055</p></td><td><p>Amapá do Maranhão</p></td></tr><tr><td><p>MG</p></td><td><p>310445</p></td><td><p>Aricanduva</p></td></tr><tr><td><p>MG</p></td><td><p>311990</p></td><td><p>Córrego do Bom Jesus</p></td></tr><tr><td><p>MG</p></td><td><p>313500</p></td><td><p>Jaguaraçu</p></td></tr><tr><td><p>MG</p></td><td><p>315935</p></td><td><p>Santa Rita de Minas</p></td></tr><tr><td><p>MG</p></td><td><p>315950</p></td><td><p>Santa Rita do Itueto</p></td></tr><tr><td><p>MG</p></td><td><p>312550</p></td><td><p>São Gonçalo do Rio Preto</p></td></tr><tr><td><p>MG</p></td><td><p>316320</p></td><td><p>São José do Alegre</p></td></tr><tr><td><p>MT</p></td><td><p>510310</p></td><td><p>Cocalinho</p></td></tr><tr><td><p>MT</p></td><td><p>510380</p></td><td><p>Figueirópolis D'Oeste</p></td></tr><tr><td><p>MT</p></td><td><p>510500</p></td><td><p>Jauru</p></td></tr><tr><td><p>MT</p></td><td><p>510530</p></td><td><p>Luciara</p></td></tr><tr><td><p>MT</p></td><td><p>510631</p></td><td><p>Novo Santo Antônio</p></td></tr><tr><td><p>MT</p></td><td><p>510677</p></td><td><p>Porto Alegre do Norte</p></td></tr><tr><td><p>MT</p></td><td><p>510706</p></td><td><p>Querência</p></td></tr><tr><td><p>MT</p></td><td><p>510718</p></td><td><p>Ribeirão Cascalheira</p></td></tr><tr><td><p>MT</p></td><td><p>510774</p></td><td><p>Santa Cruz do Xingu</p></td></tr><tr><td><p>MT</p></td><td><p>510777</p></td><td><p>Santa Terezinha</p></td></tr><tr><td><p>MT</p></td><td><p>510779</p></td><td><p>Santo Antônio do Leste</p></td></tr><tr><td><p>MT</p></td><td><p>510735</p></td><td><p>São José do Xingu</p></td></tr><tr><td><p>PA</p></td><td><p>150030</p></td><td><p>Afuá</p></td></tr><tr><td><p>PA</p></td><td><p>150200</p></td><td><p>Cachoeira do Arari</p></td></tr><tr><td><p>PA</p></td><td><p>150250</p></td><td><p>Chaves</p></td></tr><tr><td><p>PA</p></td><td><p>150307</p></td><td><p>Garrafão do Norte</p></td></tr><tr><td><p>PA</p></td><td><p>150400</p></td><td><p>Limoeiro do Ajuru</p></td></tr><tr><td><p>PA</p></td><td><p>150450</p></td><td><p>Melgaço</p></td></tr><tr><td><p>PA</p></td><td><p>150640</p></td><td><p>Santa Cruz do Arari</p></td></tr><tr><td><p>PR</p></td><td><p>412175</p></td><td><p>Reserva do Iguaçu</p></td></tr><tr><td><p>PR</p></td><td><p>412550</p></td><td><p>São José dos Pinhais</p></td></tr><tr><td><p>RS</p></td><td><p>430215</p></td><td><p>Boa Vista das Missões</p></td></tr><tr><td><p>RS</p></td><td><p>431213</p></td><td><p>Mato Castelhano</p></td></tr><tr><td><p>RS</p></td><td><p>431308</p></td><td><p>Nova Pádua</p></td></tr><tr><td><p>RS</p></td><td><p>431555</p></td><td><p>Rio dos Índios</p></td></tr><tr><td><p>SE</p></td><td><p>280260</p></td><td><p>Gracho Cardoso</p></td></tr><tr><td><p>SE</p></td><td><p>280380</p></td><td><p>Malhada dos Bois</p></td></tr><tr><td><p>SE</p></td><td><p>280700</p></td><td><p>São Miguel do Aleixo</p></td></tr><tr><td><p>SP</p></td><td><p>350660</p></td><td><p>Biritiba-Mirim</p></td></tr><tr><td><p>SP</p></td><td><p>350960</p></td><td><p>Campo Limpo Paulista</p></td></tr><tr><td><p>SP</p></td><td><p>351300</p></td><td><p>Cotia</p></td></tr><tr><td><p>SP</p></td><td><p>351480</p></td><td><p>Eldorado</p></td></tr><tr><td><p>SP</p></td><td><p>351510</p></td><td><p>Embu-Guaçu</p></td></tr><tr><td><p>SP</p></td><td><p>352042</p></td><td><p>Ilha Comprida</p></td></tr><tr><td><p>SP</p></td><td><p>352110</p></td><td><p>Ipeúna</p></td></tr><tr><td><p>SP</p></td><td><p>352120</p></td><td><p>Iporanga</p></td></tr><tr><td><p>SP</p></td><td><p>352330</p></td><td><p>Itariri</p></td></tr><tr><td><p>SP</p></td><td><p>352350</p></td><td><p>Itatinga</p></td></tr><tr><td><p>SP</p></td><td><p>352460</p></td><td><p>Jacupiranga</p></td></tr><tr><td><p>SP</p></td><td><p>353560</p></td><td><p>Paraibuna</p></td></tr><tr><td><p>SP</p></td><td><p>354210</p></td><td><p>Rafard</p></td></tr><tr><td><p>SP</p></td><td><p>354515</p></td><td><p>Saltinho</p></td></tr><tr><td><p>SP</p></td><td><p>355475</p></td><td><p>Trabiju</p></td></tr><tr><td><p>TO</p></td><td><p>170310</p></td><td><p>Barrolândia</p></td></tr><tr><td><p>TO</p></td><td><p>171620</p></td><td><p>Paranã</p></td></tr></table>
+| UF | IBGE | Município |
+| --- | --- | --- |
+| AC | 120032 | Jordão |
+| AC | 120033 | Mâncio Lima |
+| AC | 120035 | Marechal Thaumaturgo |
+| AC | 120039 | Porto Walter |
+| AC | 120042 | Rodrigues Alves |
+| AC | 120043 | Santa Rosa do Purus |
+| AL | 270890 | Satuba |
+| BA | 290650 | Candeias |
+| BA | 292105 | Matina |
+| MA | 210055 | Amapá do Maranhão |
+| MG | 310445 | Aricanduva |
+| MG | 311990 | Córrego do Bom Jesus |
+| MG | 313500 | Jaguaraçu |
+| MG | 315935 | Santa Rita de Minas |
+| MG | 315950 | Santa Rita do Itueto |
+| MG | 312550 | São Gonçalo do Rio Preto |
+| MG | 316320 | São José do Alegre |
+| MT | 510310 | Cocalinho |
+| MT | 510380 | Figueirópolis D'Oeste |
+| MT | 510500 | Jauru |
+| MT | 510530 | Luciara |
+| MT | 510631 | Novo Santo Antônio |
+| MT | 510677 | Porto Alegre do Norte |
+| MT | 510706 | Querência |
+| MT | 510718 | Ribeirão Cascalheira |
+| MT | 510774 | Santa Cruz do Xingu |
+| MT | 510777 | Santa Terezinha |
+| MT | 510779 | Santo Antônio do Leste |
+| MT | 510735 | São José do Xingu |
+| PA | 150030 | Afuá |
+| PA | 150200 | Cachoeira do Arari |
+| PA | 150250 | Chaves |
+| PA | 150307 | Garrafão do Norte |
+| PA | 150400 | Limoeiro do Ajuru |
+| PA | 150450 | Melgaço |
+| PA | 150640 | Santa Cruz do Arari |
+| PR | 412175 | Reserva do Iguaçu |
+| PR | 412550 | São José dos Pinhais |
+| RS | 430215 | Boa Vista das Missões |
+| RS | 431213 | Mato Castelhano |
+| RS | 431308 | Nova Pádua |
+| RS | 431555 | Rio dos Índios |
+| SE | 280260 | Gracho Cardoso |
+| SE | 280380 | Malhada dos Bois |
+| SE | 280700 | São Miguel do Aleixo |
+| SP | 350660 | Biritiba-Mirim |
+| SP | 350960 | Campo Limpo Paulista |
+| SP | 351300 | Cotia |
+| SP | 351480 | Eldorado |
+| SP | 351510 | Embu-Guaçu |
+| SP | 352042 | Ilha Comprida |
+| SP | 352110 | Ipeúna |
+| SP | 352120 | Iporanga |
+| SP | 352330 | Itariri |
+| SP | 352350 | Itatinga |
+| SP | 352460 | Jacupiranga |
+| SP | 353560 | Paraibuna |
+| SP | 354210 | Rafard |
+| SP | 354515 | Saltinho |
+| SP | 355475 | Trabiju |
+| TO | 170310 | Barrolândia |
+| TO | 171620 | Paranã |

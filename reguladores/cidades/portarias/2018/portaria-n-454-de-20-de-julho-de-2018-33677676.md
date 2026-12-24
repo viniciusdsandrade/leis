@@ -37,4 +37,6 @@ SILVANI ALVES PEREIRA
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Prefeitura Municipal de Siderópolis/SC</p></td><td><p>1107.2.1711/2017</p></td><td><p>Obras de Qualificação Viária no Município de Siderópolis/SC</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>R$ 5.000.000,00</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de Siderópolis/SC | 1107.2.1711/2017 | Obras de Qualificação Viária no Município de Siderópolis/SC | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 5.000.000,00 |

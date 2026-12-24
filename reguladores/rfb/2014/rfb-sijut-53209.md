@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53209/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53209/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53209"
-sha256_texto: "06f329d79ad15a001de71194075267db1a02a6523541050efcbc6f5ea83bf587"
+sha256_texto: "46101ee7366afcba093a1b947078243c84dda93e08dcb9e9045a744451edd0db"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 46, de 9 de junho de 2014
@@ -25,7 +25,10 @@ A Chefe do SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA RECEITA FEDERAL 
 
 **Art. 1º** CANCELADAS, por motivo de multiplicidade no Cadastro de Pessoas Físicas – CPF, as inscrições:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nome  			contribuinte   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>692.836.996-53</p>  		</td>  		<td>  			<p>Jobson  			Furbino Teixeira</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>041.204.731-47</p>  		</td>  		<td>  			<p>Jobson  			Furbino Tavares Teixeira</p>  		</td>  	</tr>  </table>
+| CPF | Nome contribuinte |
+| --- | --- |
+| 692.836.996-53 | Jobson Furbino Teixeira |
+| 041.204.731-47 | Jobson Furbino Tavares Teixeira |
 
 **Art. 2º** Permanece ativa para o contribuinte a inscrição do CPF nº 702.367.891-39.
 

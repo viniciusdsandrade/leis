@@ -27,4 +27,7 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATIA DAL BELLO GIACOMET</p></td>      <td rowspan="1" colspan="1"><p>17689</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LEONARDO DIAS CASSEL</p></td>      <td rowspan="1" colspan="1"><p>19726</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| CATIA DAL BELLO GIACOMET | 17689 | RS |
+| LEONARDO DIAS CASSEL | 19726 | RS |

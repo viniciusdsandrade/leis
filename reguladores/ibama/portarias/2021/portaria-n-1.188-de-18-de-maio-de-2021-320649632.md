@@ -23,7 +23,9 @@ O PRESIDENTE DO INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RE
 
 **Art. 1º** Fica autorizado o parceiro mencionado abaixo a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (Plataforma +Brasil) no instrumento de ajuste firmado com a União, por intermédio do Ibama, com base em prévia análise técnica sobre a necessidade da medida e o montante financeiro envolvido:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenente</p></td>      <td rowspan="1" colspan="1"><p>Nº do Convênio - Plataforma +Brasil</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Valor acréscimo OBTV ao convenente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Instituto de Apoio ao Ensino, Pesquisa e Extenso do CAV - FIEPE/CAV</p></td>      <td rowspan="1" colspan="1"><p>905925/2020</p></td>      <td rowspan="1" colspan="1"><p>02001.017096/2020-12</p></td>      <td rowspan="1" colspan="1"><p>R$ 91.362,45</p></td>     </tr>    </tbody>   </table>
+| Convenente | Nº do Convênio - Plataforma +Brasil | Processo | Valor acréscimo OBTV ao convenente |
+| --- | --- | --- | --- |
+| Fundação Instituto de Apoio ao Ensino, Pesquisa e Extenso do CAV - FIEPE/CAV | 905925/2020 | 02001.017096/2020-12 | R$ 91.362,45 |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de sua publicação.
 

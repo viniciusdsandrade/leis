@@ -25,7 +25,17 @@ O MINISTRO DE ESTADO DO TRABALHO E PREVIDÊNCIA, no uso das atribuições que lh
 
 "Art. 4º. O subitem 14.1 do Anexo IV da NR-20 entrará em vigor conforme cronograma de implementação disposto abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Cronograma de implantação para subitem 14.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano de fabricação da bomba de combustível</p></td>      <td rowspan="1" colspan="1"><p>Data limite para instalação do sistema de recuperação de vapor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 2019 a 2022</p></td>      <td rowspan="1" colspan="1"><p>31 de dezembro de 2033</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 2016 a 2018</p></td>      <td rowspan="1" colspan="1"><p>31 de dezembro de 2030</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 2012 a 2015</p></td>      <td rowspan="1" colspan="1"><p>31 de dezembro de 2029</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 2008 a 2011</p></td>      <td rowspan="1" colspan="1"><p>31 de dezembro de 2028</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 2005 a 2007</p></td>      <td rowspan="1" colspan="1"><p>31 de dezembro de 2026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 2004</p></td>      <td rowspan="1" colspan="1"><p>31 de dezembro de 2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Cronograma de implantação para subitem 14.1</td></tr>
+<tr><td>Ano de fabricação da bomba de combustível</td><td>Data limite para instalação do sistema de recuperação de vapor</td></tr>
+<tr><td>De 2019 a 2022</td><td>31 de dezembro de 2033</td></tr>
+<tr><td>De 2016 a 2018</td><td>31 de dezembro de 2030</td></tr>
+<tr><td>De 2012 a 2015</td><td>31 de dezembro de 2029</td></tr>
+<tr><td>De 2008 a 2011</td><td>31 de dezembro de 2028</td></tr>
+<tr><td>De 2005 a 2007</td><td>31 de dezembro de 2026</td></tr>
+<tr><td>Até 2004</td><td>31 de dezembro de 2024</td></tr>
+</table>
 
 "(NR)
 

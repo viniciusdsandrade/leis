@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71703/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71703/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71703"
-sha256_texto: "33923a777b6b1e67111e569bb0ec2e32503dbcb0fd8f4cffcb47b35e71085159"
+sha256_texto: "2e1c322c35ebd5ef913a856ac99fb7e5fdb4e1a072d210462832f6a6054a1c40"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 5, de 19 de fevereiro de 2016
@@ -29,7 +29,16 @@ O ASSISTENTE DO DELEGADO DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td rowspan="3">  			<p>Projeto</p>  		</td>  		<td>  			<p>Central  			Geradora Eólica denominada EOL Ico, compreendendo:</p>  			<p>I  			- quatro Unidades Geradoras de 2.700 kW, totalizando 10.800 kW de  			capacidade instalada; e</p>  			<p>II  			- Sistema de Transmissão de Interesse Restrito, constituído  			de uma Subestação Coletora A11.1, 34,5/230 kV, com  			uma Seção de Barramento de 34,5 kV, na configuração  			de Arranjo em Barra   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Simples,  			um dos dois Transformadores e uma Seção de  			Barramento de 230 kV, na configuração de Arranjo em  			Barra Principal e Transferência, compartilhada pelas EOL  			Ico, EOL Imburana Macho, EOL Tamboril e EOL Macambira, uma Linha  			de Transmissão, em 230 kV, Circuito Simples, com cerca de  			quatorze quilômetros de extensão que interliga a  			Subestação A11.1 à Subestação  			A12.1, e por fim, uma</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Linha  			de Transmissão, em 500 kV, com cerca de sete quilômetros  			de extensão, Circuito Simples, que interliga a Subestação  			A12.1 à Subestação Igaporã III, de  			propriedade da Companhia Hidro Elétrica do São  			Francisco - Chesf, compartilhada pelas EOL Ico, EOL Imburana  			Macho, EOL Tamboril e EOL Macambira.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Pessoa  			Jurídica Titular</p>  		</td>  		<td>  			<p>Centrais  			Eólicas Ico S.A.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			nº</p>  		</td>  		<td>  			<p>19.502.841/0001-25</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de aprovação</p>  		</td>  		<td>  			<p>SPE/MME  			nº 228, de 13 de julho de 2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido</p>  		</td>  		<td>  			<p>Energia  			elétrica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			estimado para execução da obra</p>  		</td>  		<td>  			<p>De  			08/07/2015 a 02/12/2016</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td rowspan="3">Projeto</td><td>Central Geradora Eólica denominada EOL Ico, compreendendo:<br>I - quatro Unidades Geradoras de 2.700 kW, totalizando 10.800 kW de capacidade instalada; e<br>II - Sistema de Transmissão de Interesse Restrito, constituído de uma Subestação Coletora A11.1, 34,5/230 kV, com uma Seção de Barramento de 34,5 kV, na configuração de Arranjo em Barra</td></tr>
+<tr><td>Simples, um dos dois Transformadores e uma Seção de Barramento de 230 kV, na configuração de Arranjo em Barra Principal e Transferência, compartilhada pelas EOL Ico, EOL Imburana Macho, EOL Tamboril e EOL Macambira, uma Linha de Transmissão, em 230 kV, Circuito Simples, com cerca de quatorze quilômetros de extensão que interliga a Subestação A11.1 à Subestação A12.1, e por fim, uma</td></tr>
+<tr><td>Linha de Transmissão, em 500 kV, com cerca de sete quilômetros de extensão, Circuito Simples, que interliga a Subestação A12.1 à Subestação Igaporã III, de propriedade da Companhia Hidro Elétrica do São Francisco - Chesf, compartilhada pelas EOL Ico, EOL Imburana Macho, EOL Tamboril e EOL Macambira.</td></tr>
+<tr><td>Pessoa Jurídica Titular</td><td>Centrais Eólicas Ico S.A.</td></tr>
+<tr><td>CNPJ nº</td><td>19.502.841/0001-25</td></tr>
+<tr><td>Nº da Portaria de aprovação</td><td>SPE/MME nº 228, de 13 de julho de 2015</td></tr>
+<tr><td>Setor de infraestrutura favorecido</td><td>Energia elétrica</td></tr>
+<tr><td>Prazo estimado para execução da obra</td><td>De 08/07/2015 a 02/12/2016</td></tr>
+</table>
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -35,4 +35,8 @@ CAIO MARIO PAES DE ANDRADE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>ESCOLARIDADE</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auditor Federal de Finanças e Controle</p></td>      <td rowspan="1" colspan="1"><p>NS</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico Federal de Finanças e Controle</p></td>      <td rowspan="1" colspan="1"><p>NI</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>375</p></td>     </tr>    </tbody>   </table>
+| CARGO | ESCOLARIDADE | QUANTIDADE |
+| --- | --- | --- |
+| Auditor Federal de Finanças e Controle | NS | 300 |
+| Técnico Federal de Finanças e Controle | NI | 75 |
+| TOTAL |  | 375 |

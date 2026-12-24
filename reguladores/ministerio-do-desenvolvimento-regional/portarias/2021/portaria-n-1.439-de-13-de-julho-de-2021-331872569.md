@@ -21,7 +21,9 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL, substituta, no uso da compe
 
 **Art. 1º** Reconhecer a Situação de Emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Couto Magalhães</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>30/06/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.012284/2021-67</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| TO | Couto Magalhães | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 19 | 30/06/2021 | 59051.012284/2021-67 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

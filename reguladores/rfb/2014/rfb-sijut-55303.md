@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55303/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55303/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55303"
-sha256_texto: "48da2133bb3c843040306d0b37b79b8c6d316329cf3a6587a8d47d845cf6d348"
+sha256_texto: "e6e2fb5c0fb930f5d246988033125ae07247ebaf98147c525e47b75f0d15c52b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 181, de 13 de agosto de 2014
@@ -25,6 +25,8 @@ DANIEL DE SOUZA DE TRIGUEIRO, Chefe Substituto da Seção de Programação, Aval
 
 Autorizar o fornecimento de 20.268(vinte mil, duzentos e sessenta e oito) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0003-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JW  			RED LABEL</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 500 ml, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>20.268</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| JW RED LABEL | Caixas de 12 garrafas de 500 ml, 40 GL, idade até 8 anos | 20.268 |
 
 DANIEL DE SOUZA DE TRIGUEIRO

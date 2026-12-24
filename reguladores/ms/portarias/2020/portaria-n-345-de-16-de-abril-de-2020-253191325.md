@@ -35,7 +35,13 @@ NÍVEL D: 24.29
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - denominação: UCPEL Hospital Universitário São Francisco de Paula/Associação Pelotense de Assistência e Cultura</p></td></tr><tr><td><p>II - CNPJ: 92.238.914/0002-94</p></td></tr><tr><td><p>III - CNES: 2253046</p></td></tr><tr><td><p>IV - endereço: Rua Marechal Deodoro, n° 1123, Bairro: Centro, Pelotas/RS, CEP: 96.020-220.</p></td></tr></table>
+I - denominação: UCPEL Hospital Universitário São Francisco de Paula/Associação Pelotense de Assistência e Cultura
+
+II - CNPJ: 92.238.914/0002-94
+
+III - CNES: 2253046
+
+IV - endereço: Rua Marechal Deodoro, n° 1123, Bairro: Centro, Pelotas/RS, CEP: 96.020-220.
 
 **Art. 2º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -43,7 +49,13 @@ NÍVEL C: 24.28
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Santa Casa de Montes Claros</p></td></tr><tr><td><p>II - CNPJ: 22.669.931/0001-10</p></td></tr><tr><td><p>III - CNES: 2149990</p></td></tr><tr><td><p>IV - endereço: Praça Honorato Alves, n° 22, Bairro: Centro, Montes Claros /MG, CEP: 39400-103.</p></td></tr></table>
+I - denominação: Hospital Santa Casa de Montes Claros
+
+II - CNPJ: 22.669.931/0001-10
+
+III - CNES: 2149990
+
+IV - endereço: Praça Honorato Alves, n° 22, Bairro: Centro, Montes Claros /MG, CEP: 39400-103.
 
 **Art. 3º** As classificações concedidas para os estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

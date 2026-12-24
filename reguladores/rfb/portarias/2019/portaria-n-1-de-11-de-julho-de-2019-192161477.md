@@ -23,7 +23,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CAMPINAS/SP, tendo em vista a compet
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplemento de parcelas - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarados nos processos administrativos a seguir indicados.
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>CNPJ</p></td></tr><tr><td><p>10830.721681/2019-42</p></td><td><p>UNIFORCE SERVICOS DE ARQUIVO EIRELI</p></td><td><p>67.154.674/0001-11</p></td></tr></table>
+| PROCESSO | NOME | CNPJ |
+| --- | --- | --- |
+| 10830.721681/2019-42 | UNIFORCE SERVICOS DE ARQUIVO EIRELI | 67.154.674/0001-11 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63617/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63617/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63617"
-sha256_texto: "48ab133b5ef760443f9ac74b8be822deebe427f97bb72ba68bd10529a13bb049"
+sha256_texto: "17f9a7ad8bde0915292f8149ee88a20bbeefb0953da79f612d2d45dea2b81bdb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 3, de 28 de abril de 2015
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no us
 
 **Art. 1º.** INCLUIR no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11077.720.170/2015-21</p>  		</td>  		<td>  			<p>MAICON  			CACCIAMANI SCHERDIEN</p>  		</td>  		<td>  			<p>810.070.510-00</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11077.720.170/2015-21 | MAICON CACCIAMANI SCHERDIEN | 810.070.510-00 |
 
 Art 2º. CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachante Aduaneiro,da seguinte pessoa.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10A.02.903</p>  		</td>  		<td>  			<p>MAICON  			CACCIAMANI SCHERDIEN</p>  		</td>  		<td>  			<p>810.070.510-00</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.02.903 | MAICON CACCIAMANI SCHERDIEN | 810.070.510-00 |
 
 **Art. 3º.** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

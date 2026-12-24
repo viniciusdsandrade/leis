@@ -35,8 +35,58 @@ Diretora Secretária
 
 ## ANEXO I
 
-<table><tr><td><p>CRFa. 1ª Região</p></td><td></td><td></td><td></td></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>3.000.000,00</p></td><td><p>Despesas Correntes</p></td><td><p>3.000.000,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>100.000,00</p></td><td><p>Despesas de Capital</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>3.100.000,00</p></td><td><p>Total Geral</p></td><td><p>3.100.000,00</p></td></tr><tr><td><p>CRFa. 2ª Região</p></td><td></td><td></td><td></td></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>8.000.000,00</p></td><td><p>Despesas Correntes</p></td><td><p>7.900.000,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>13.000.000,00</p></td><td><p>Despesas de Capital</p></td><td><p>13.100.000,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>21.000.000,00</p></td><td><p>Total Geral</p></td><td><p>21.000.000,00</p></td></tr><tr><td><p>CRFa. 3ª Região</p></td><td></td><td></td><td></td></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>1.793.650,00</p></td><td><p>Despesas Correntes</p></td><td><p>1.740.950,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>0,00</p></td><td><p>Despesas de Capital</p></td><td><p>52.700,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>1.793.650,00</p></td><td><p>Total Geral</p></td><td><p>1.793.650,00</p></td></tr><tr><td><p>CRFa. 4ª Região</p></td><td></td><td></td><td></td></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>2.197.294,23</p></td><td><p>Despesas Correntes</p></td><td><p>2.155.094,23</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>0,00</p></td><td><p>Despesas de Capital</p></td><td><p>42.200,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>2.197.294,23</p></td><td><p>Total Geral</p></td><td><p>2.197.294,23</p></td></tr><tr><td><p>CRFa. 5ª Região</p></td><td></td><td></td><td></td></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>1.400.000,00</p></td><td><p>Despesas Correntes</p></td><td><p>1.390.000,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>0,00</p></td><td><p>Despesas de Capital</p></td><td><p>10.000,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>1.400.000,00</p></td><td><p>Total Geral</p></td><td><p>1.400.000,00</p></td></tr><tr><td><p>CRFa. 6ª Região</p></td><td></td><td></td><td></td></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>2.248.260,00</p></td><td><p>Despesas Correntes</p></td><td><p>2.248.260,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>0,00</p></td><td><p>Despesas de Capital</p></td><td><p>0,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>2.248.260,00</p></td><td><p>Total Geral</p></td><td><p>2.248.260,00</p></td></tr></table>
+| CRFa. 1ª Região |  |  |  |
+| --- | --- | --- | --- |
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| Receitas Correntes | 3.000.000,00 | Despesas Correntes | 3.000.000,00 |
+| Receitas de Capital | 100.000,00 | Despesas de Capital | 100.000,00 |
+| Total Geral | 3.100.000,00 | Total Geral | 3.100.000,00 |
+| CRFa. 2ª Região |  |  |  |
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| Receitas Correntes | 8.000.000,00 | Despesas Correntes | 7.900.000,00 |
+| Receitas de Capital | 13.000.000,00 | Despesas de Capital | 13.100.000,00 |
+| Total Geral | 21.000.000,00 | Total Geral | 21.000.000,00 |
+| CRFa. 3ª Região |  |  |  |
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| Receitas Correntes | 1.793.650,00 | Despesas Correntes | 1.740.950,00 |
+| Receitas de Capital | 0,00 | Despesas de Capital | 52.700,00 |
+| Total Geral | 1.793.650,00 | Total Geral | 1.793.650,00 |
+| CRFa. 4ª Região |  |  |  |
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| Receitas Correntes | 2.197.294,23 | Despesas Correntes | 2.155.094,23 |
+| Receitas de Capital | 0,00 | Despesas de Capital | 42.200,00 |
+| Total Geral | 2.197.294,23 | Total Geral | 2.197.294,23 |
+| CRFa. 5ª Região |  |  |  |
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| Receitas Correntes | 1.400.000,00 | Despesas Correntes | 1.390.000,00 |
+| Receitas de Capital | 0,00 | Despesas de Capital | 10.000,00 |
+| Total Geral | 1.400.000,00 | Total Geral | 1.400.000,00 |
+| CRFa. 6ª Região |  |  |  |
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| Receitas Correntes | 2.248.260,00 | Despesas Correntes | 2.248.260,00 |
+| Receitas de Capital | 0,00 | Despesas de Capital | 0,00 |
+| Total Geral | 2.248.260,00 | Total Geral | 2.248.260,00 |
 
-<table><tr><td><p>CRFa. 7ª Região</p></td><td></td><td></td><td></td></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>1.145.680,00</p></td><td><p>Despesas Correntes</p></td><td><p>1.145.680,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>30.000,00</p></td><td><p>Despesas de Capital</p></td><td><p>30.000,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>1.175.680,00</p></td><td><p>Total Geral</p></td><td><p>1.175.680,00</p></td></tr><tr><td><p>CRFa. 8ª Região</p></td><td></td><td></td><td></td></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>1.300.000,00</p></td><td><p>Despesas Correntes</p></td><td><p>1.273.500,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>0,00</p></td><td><p>Despesas de Capital</p></td><td><p>26.500,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>1.300.000,00</p></td><td><p>Total Geral</p></td><td><p>1.300.000,00</p></td></tr><tr><td><p>CRFa. 9ª Região</p></td><td></td><td></td><td></td></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>789.080,80,00</p></td><td><p>Despesas Correntes</p></td><td><p>1712.802,92</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>0,00</p></td><td><p>Despesas de Capital</p></td><td><p>76.277,88</p></td></tr><tr><td><p>Total Geral</p></td><td><p>789.080,80</p></td><td><p>Total Geral</p></td><td><p>789.080,80</p></td></tr></table>
+| CRFa. 7ª Região |  |  |  |
+| --- | --- | --- | --- |
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| Receitas Correntes | 1.145.680,00 | Despesas Correntes | 1.145.680,00 |
+| Receitas de Capital | 30.000,00 | Despesas de Capital | 30.000,00 |
+| Total Geral | 1.175.680,00 | Total Geral | 1.175.680,00 |
+| CRFa. 8ª Região |  |  |  |
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| Receitas Correntes | 1.300.000,00 | Despesas Correntes | 1.273.500,00 |
+| Receitas de Capital | 0,00 | Despesas de Capital | 26.500,00 |
+| Total Geral | 1.300.000,00 | Total Geral | 1.300.000,00 |
+| CRFa. 9ª Região |  |  |  |
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| Receitas Correntes | 789.080,80,00 | Despesas Correntes | 1712.802,92 |
+| Receitas de Capital | 0,00 | Despesas de Capital | 76.277,88 |
+| Total Geral | 789.080,80 | Total Geral | 789.080,80 |
 
-<table><tr><td><p>CFFa</p></td><td></td><td></td><td></td></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>4.941.000,00</p></td><td><p>Despesas Correntes</p></td><td><p>4.941.000,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>100.000,00</p></td><td><p>Despesas de Capital</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>5.041.000,00</p></td><td><p>Total Geral</p></td><td><p>5.041.000,00</p></td></tr></table>
+| CFFa |  |  |  |
+| --- | --- | --- | --- |
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| Receitas Correntes | 4.941.000,00 | Despesas Correntes | 4.941.000,00 |
+| Receitas de Capital | 100.000,00 | Despesas de Capital | 100.000,00 |
+| Total Geral | 5.041.000,00 | Total Geral | 5.041.000,00 |

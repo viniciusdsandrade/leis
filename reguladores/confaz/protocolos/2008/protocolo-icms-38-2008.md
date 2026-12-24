@@ -81,8 +81,15 @@ II - o estabelecimento depositário poderá ter sua autorização cancelada.
 
 **ANEXO ÚNICO**
 
-<table><tr><td>     <p>             </p><p>                </p>               </td>    <td>     <p>             NOME DA EMPRESA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             INSCRIÇÃO ESTADUAL       </p><p></p>               </td>   </tr><tr><td>     <p>                     1                          </p><p></p>               </td>    <td>     <p>             CONPANHIA VALE DO RIO DOCE       </p><p></p>               </td>    <td>     <p>             33.952.510/0164-09       </p><p></p>               </td>    <td>     <p>             317.024161-1253       </p><p></p>               </td>   </tr><tr><td>     <p>                     2                          </p><p></p>               </td>    <td>     <p>             GERDAU AÇOMINAS S/A       </p><p></p>               </td>    <td>     <p>             17.227.422/0001-05       </p><p></p>               </td>    <td>     <p>             459.018168-0017       </p><p></p>               </td>   </tr></table>
+|  | NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| 1 | CONPANHIA VALE DO RIO DOCE | 33.952.510/0164-09 | 317.024161-1253 |
+| 2 | GERDAU AÇOMINAS S/A | 17.227.422/0001-05 | 459.018168-0017 |
 
 **Acrescidos os itens 3 a 6 pelo Prot. ICMS 60/08, efeitos a partir de 14.07.08** .
 
-<table><tr><td>     <p>                     3                          </p><p></p>               </td>    <td>     <p>             ARCELORMITTAL BRASIL S/A       </p><p></p>               </td>    <td>     <p>             17.469.701/0032-73       </p><p></p>               </td>    <td>     <p>             567.09400707-29       </p><p></p>               </td>   </tr><tr><td>     <p>                     4                          </p><p></p>               </td>    <td>     <p>             ARCELORMITTAL BRASIL S/A       </p><p></p>               </td>    <td>     <p>             17.469.701/0034-35       </p><p></p>               </td>    <td>     <p>             367.09400703-33       </p><p></p>               </td>   </tr><tr><td>     <p>                     5                          </p><p></p>               </td>    <td>     <p>             ARCELORMITTAL BRASIL S/A       </p><p></p>               </td>    <td>     <p>             17.469.701/0066-12       </p><p></p>               </td>    <td>     <p>             362.09400713-72       </p><p></p>               </td>   </tr><tr><td>     <p>                     6                          </p><p></p>               </td>    <td>     <p>             ARCELORMITTAL INOX BRASIL S/A       </p><p></p>               </td>    <td>     <p>             33.390.170/0013-12       </p><p></p>               </td>    <td>     <p>             687.013342-0352       </p><p></p>               </td>   </tr></table>
+| 3 | ARCELORMITTAL BRASIL S/A | 17.469.701/0032-73 | 567.09400707-29 |
+| --- | --- | --- | --- |
+| 4 | ARCELORMITTAL BRASIL S/A | 17.469.701/0034-35 | 367.09400703-33 |
+| 5 | ARCELORMITTAL BRASIL S/A | 17.469.701/0066-12 | 362.09400713-72 |
+| 6 | ARCELORMITTAL INOX BRASIL S/A | 33.390.170/0013-12 | 687.013342-0352 |

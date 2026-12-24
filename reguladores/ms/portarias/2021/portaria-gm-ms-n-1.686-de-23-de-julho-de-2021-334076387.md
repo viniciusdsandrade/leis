@@ -37,4 +37,25 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>IBGE</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>IBIAÇÁ</p></td>      <td rowspan="1" colspan="1"><p>4309803</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>PIRAÍ</p></td>      <td rowspan="1" colspan="1"><p>3304003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>RIO MARIA</p></td>      <td rowspan="1" colspan="1"><p>1506161</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>CAMPESTRE</p></td>      <td rowspan="1" colspan="1"><p>3111002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>CONCEIÇÃO DO ARAGUAIA</p></td>      <td rowspan="1" colspan="1"><p>1502707</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>SÃO FRANCISCO DO GLÓRIA</p></td>      <td rowspan="1" colspan="1"><p>3161403</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>MOREILÂNDIA</p></td>      <td rowspan="1" colspan="1"><p>2614303</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>SANTA TEREZINHA</p></td>      <td rowspan="1" colspan="1"><p>2612802</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>RURÓPOLIS</p></td>      <td rowspan="1" colspan="1"><p>1506195</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>TUPARETAMA</p></td>      <td rowspan="1" colspan="1"><p>2615904</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>PITANGA</p></td>      <td rowspan="1" colspan="1"><p>4119608</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>AREAL</p></td>      <td rowspan="1" colspan="1"><p>3300225</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>XINGUARA</p></td>      <td rowspan="1" colspan="1"><p>1508407</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOSÉ DO EGITO</p></td>      <td rowspan="1" colspan="1"><p>2613602</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>MIRAVÂNIA</p></td>      <td rowspan="1" colspan="1"><p>3142254</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>OURO FINO</p></td>      <td rowspan="1" colspan="1"><p>3146008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>CARIRA</p></td>      <td rowspan="1" colspan="1"><p>2801405</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>CIDADE OCIDENTAL</p></td>      <td rowspan="1" colspan="1"><p>5205497</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>ITUIUTABA</p></td>      <td rowspan="1" colspan="1"><p>3134202</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>IBERTIOGA</p></td>      <td rowspan="1" colspan="1"><p>3129400</p></td>     </tr>    </tbody>   </table>
+| **UF** | **MUNICÍPIO** | **IBGE** |
+| --- | --- | --- |
+| RS | IBIAÇÁ | 4309803 |
+| RJ | PIRAÍ | 3304003 |
+| PA | RIO MARIA | 1506161 |
+| MG | CAMPESTRE | 3111002 |
+| PA | CONCEIÇÃO DO ARAGUAIA | 1502707 |
+| MG | SÃO FRANCISCO DO GLÓRIA | 3161403 |
+| PE | MOREILÂNDIA | 2614303 |
+| PE | SANTA TEREZINHA | 2612802 |
+| PA | RURÓPOLIS | 1506195 |
+| PE | TUPARETAMA | 2615904 |
+| PR | PITANGA | 4119608 |
+| RJ | AREAL | 3300225 |
+| PA | XINGUARA | 1508407 |
+| PE | SÃO JOSÉ DO EGITO | 2613602 |
+| MG | MIRAVÂNIA | 3142254 |
+| MG | OURO FINO | 3146008 |
+| SE | CARIRA | 2801405 |
+| GO | CIDADE OCIDENTAL | 5205497 |
+| MG | ITUIUTABA | 3134202 |
+| MG | IBERTIOGA | 3129400 |

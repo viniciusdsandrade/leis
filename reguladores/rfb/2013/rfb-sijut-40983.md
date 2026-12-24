@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40983/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40983/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40983"
-sha256_texto: "2ff8a7605e900920524609c832c43186cc163d28f292f45db918c6e45e62810f"
+sha256_texto: "41825609466561cfba3951eebe46ffe935e722a805336a3b0606f3a716438ae2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 7, de 10 de abril de 2013
@@ -43,8 +43,13 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>043.069.508-08 </p>    </td>   </tr>   <tr>    <td>    <p>134.413.298-72 </p>    </td>   </tr>  </table>
+043.069.508-08
+
+134.413.298-72
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.137.435/0001-82 </p>    </td>    <td>    <p>00.999.743/0001-17 </p>    </td>    <td>    <p>01.448.126/0001-96 </p>    </td>   </tr>   <tr>    <td>    <p>04.020.926/0001-08 </p>    </td>    <td>    <p>65.699.761/0001-29 </p>    </td>    <td>    <p>67.609.248/0001-25 </p>    </td>   </tr>   <tr>    <td>    <p>69.126.001/0001-83 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.137.435/0001-82 | 00.999.743/0001-17 | 01.448.126/0001-96 |
+| --- | --- | --- |
+| 04.020.926/0001-08 | 65.699.761/0001-29 | 67.609.248/0001-25 |
+| 69.126.001/0001-83 |  |  |

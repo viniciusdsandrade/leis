@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69674/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69674/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69674"
-sha256_texto: "a73451ac59881a83ce8c6649ac536b3b89c66ddd9a3a0288e7d1b9adea72a88b"
+sha256_texto: "50ef3078ffee20eb143a423386035496c6bfd07e119b4a108ae9d37fd3485b58"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 486, de 18 de novembro de 2015
@@ -41,4 +41,30 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ/CPF</p>  			</td>  			<td>  				<p>CONTRIBUINTE</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.240.282/0001-02</p>  			</td>  			<td>  				<p>COMERCIAL  				ELETRICA MARTINS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.497.623/0001-11</p>  			</td>  			<td>  				<p>WHITE  				LINE MODAS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.532.943/0001-65</p>  			</td>  			<td>  				<p>COSMOSERV  				COMERCIO E SERVICOS LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>01.073.437/0001-18</p>  			</td>  			<td>  				<p>ESPACO  				CULTURAL RETIRO DAS ARTES LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>30.035.398/0001-62</p>  			</td>  			<td>  				<p>LOJAS  				HADDAD ARTIGOS DE VESTUARIOS LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>31.154.800/0001-90</p>  			</td>  			<td>  				<p>GOVERNADOR  				IATE CLUBE</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>32.235.749/0001-04</p>  			</td>  			<td>  				<p>CRN  				PARTICIPACOES E EMPREENDIMENTOS LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>33.601.014/0001-10</p>  			</td>  			<td>  				<p>M  				T GAZELLE</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>39.106.398/0001-80</p>  			</td>  			<td>  				<p>L-CRISTHIAN  				COMERCIO INTERNACIONAL LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>68.718.378/0001-69</p>  			</td>  			<td>  				<p>GRAPHSTYLE  				COMUNICACAO E COMPUTACAO LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>68.733.427/0001-32</p>  			</td>  			<td>  				<p>SAMARITIMA  				SHIPPING CONSULT DE NAV E REPRESENTACAO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>003.472.307-25</p>  			</td>  			<td>  				<p>HAROLDO  				PRADEL DE AZAMBUJA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>009.453.747-04</p>  			</td>  			<td>  				<p>HAROLDO  				DO PRADO AZAMBUJA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>040.441.777-91</p>  			</td>  			<td>  				<p>CARMEN  				PINTO VIANA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>041.578.697-53</p>  			</td>  			<td>  				<p>IRAJA  				DOMINGUES DA SILVA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>048.233.467-34</p>  			</td>  			<td>  				<p>ISMAEL  				DA SILVA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>103.670.477-72</p>  			</td>  			<td>  				<p>RAIMUNDO  				VIEIRA CHAVES</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>185.975.487-20</p>  			</td>  			<td>  				<p>CARLOS  				LUIZ PEREIRA BOHRER</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>245.903.127-00</p>  			</td>  			<td>  				<p>GILSON  				AVILA DE FIGUEIREDO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>289.861.307-00</p>  			</td>  			<td>  				<p>FERNANDO  				RODRIGUES DE ALMEIDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>304.086.367-34</p>  			</td>  			<td>  				<p>MARIO  				MANUEL BRANDAO DE SA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>404.810.857-34</p>  			</td>  			<td>  				<p>CESAR  				GALINDO DE MELO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>467.313.777-91</p>  			</td>  			<td>  				<p>CARLOS  				ALBERTO COELHO MALHEIRO GOMES</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>598.242.397-15</p>  			</td>  			<td>  				<p>RONALDO  				BASTOS ANTUNES</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>609.511.927-87</p>  			</td>  			<td>  				<p>MARIA  				LAURA RAMALHO VASQUEZ</p>  			</td>  		</tr>  	</table>
+| CNPJ/CPF | CONTRIBUINTE |
+| --- | --- |
+| 00.240.282/0001-02 | COMERCIAL ELETRICA MARTINS LTDA - ME |
+| 00.497.623/0001-11 | WHITE LINE MODAS LTDA - ME |
+| 00.532.943/0001-65 | COSMOSERV COMERCIO E SERVICOS LTDA |
+| 01.073.437/0001-18 | ESPACO CULTURAL RETIRO DAS ARTES LTDA - ME |
+| 30.035.398/0001-62 | LOJAS HADDAD ARTIGOS DE VESTUARIOS LTDA |
+| 31.154.800/0001-90 | GOVERNADOR IATE CLUBE |
+| 32.235.749/0001-04 | CRN PARTICIPACOES E EMPREENDIMENTOS LTDA |
+| 33.601.014/0001-10 | M T GAZELLE |
+| 39.106.398/0001-80 | L-CRISTHIAN COMERCIO INTERNACIONAL LTDA |
+| 68.718.378/0001-69 | GRAPHSTYLE COMUNICACAO E COMPUTACAO LTDA |
+| 68.733.427/0001-32 | SAMARITIMA SHIPPING CONSULT DE NAV E REPRESENTACAO |
+| 003.472.307-25 | HAROLDO PRADEL DE AZAMBUJA |
+| 009.453.747-04 | HAROLDO DO PRADO AZAMBUJA |
+| 040.441.777-91 | CARMEN PINTO VIANA |
+| 041.578.697-53 | IRAJA DOMINGUES DA SILVA |
+| 048.233.467-34 | ISMAEL DA SILVA |
+| 103.670.477-72 | RAIMUNDO VIEIRA CHAVES |
+| 185.975.487-20 | CARLOS LUIZ PEREIRA BOHRER |
+| 245.903.127-00 | GILSON AVILA DE FIGUEIREDO |
+| 289.861.307-00 | FERNANDO RODRIGUES DE ALMEIDA |
+| 304.086.367-34 | MARIO MANUEL BRANDAO DE SA |
+| 404.810.857-34 | CESAR GALINDO DE MELO |
+| 467.313.777-91 | CARLOS ALBERTO COELHO MALHEIRO GOMES |
+| 598.242.397-15 | RONALDO BASTOS ANTUNES |
+| 609.511.927-87 | MARIA LAURA RAMALHO VASQUEZ |

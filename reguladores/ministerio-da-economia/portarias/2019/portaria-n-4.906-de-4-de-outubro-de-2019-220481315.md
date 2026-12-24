@@ -31,7 +31,13 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emenda Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>39000</p></td><td><p>Ministério da Infraestrutura</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>450.000.000</p></td><td><p>450.000.000</p></td></tr><tr><td><p>39250</p></td><td><p>Agência Nacional de Transportes Terrestres - ANTT</p></td><td><p>14.100.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>14.100.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>14.100.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>450.000.000</p></td><td><p>464.100.000</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emenda Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 39000 | Ministério da Infraestrutura | 0 | 0 | 0 | 450.000.000 | 450.000.000 |
+| 39250 | Agência Nacional de Transportes Terrestres - ANTT | 14.100.000 | 0 | 0 | 0 | 14.100.000 |
+| TOTAL |  | 14.100.000 | 0 | 0 | 450.000.000 | 464.100.000 |
 
 ## ANEXO II — ACRÉSCIMO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
@@ -39,4 +45,10 @@ R$ 1,00
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>39000</p></td><td><p>Ministério da Infraestrutura</p></td><td><p>457.500.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>457.500.000</p></td></tr><tr><td><p>39254</p></td><td><p>Agência Nacional de Aviação Civil - ANAC</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6.600.000</p></td><td><p>6.600.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>457.500.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6.600.000</p></td><td><p>464.100.000</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 39000 | Ministério da Infraestrutura | 457.500.000 | 0 | 0 | 0 | 457.500.000 |
+| 39254 | Agência Nacional de Aviação Civil - ANAC | 0 | 0 | 0 | 6.600.000 | 6.600.000 |
+| TOTAL |  | 457.500.000 | 0 | 0 | 6.600.000 | 464.100.000 |

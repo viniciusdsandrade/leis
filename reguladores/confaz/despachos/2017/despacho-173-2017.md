@@ -29,23 +29,37 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Sebastião de Oliveira Pessoa - Microinformática - ME</p> </td> <td> <p>04.241.966/0001-71</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1202017R1,nome: Salc, versão: 12.17, código MD-5:</p> <p>303686071E872255C4AF57639D465EB7</p> <p>* SALC</p> </td> </tr><tr><td> <p>Intelidata Informática Ltda</p> </td> <td> <p>01.212.344/0001-27</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1232017,nome: UNIPAF, versão: 7.5.1, código MD-5:</p> <p>DC5E28B05C428F9967DFE683AB8AE41E *UNIPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Sebastião de Oliveira Pessoa - Microinformática - ME | 04.241.966/0001-71 | Laudo de Análise Funcional de PAF-ECF número:POL1202017R1,nome: Salc, versão: 12.17, código MD-5:<br>303686071E872255C4AF57639D465EB7<br>\* SALC |
+| Intelidata Informática Ltda | 01.212.344/0001-27 | Laudo de Análise Funcional de PAF-ECF número:POL1232017,nome: UNIPAF, versão: 7.5.1, código MD-5:<br>DC5E28B05C428F9967DFE683AB8AE41E \*UNIPAF |
 
 2\. Pontifícia Universidade Católica de São Paulo – PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>LINX  SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PSP0202017,nome:SV01 LINUX, versão: 15.00.00, código MD-5:</p> <p>E7E9EBB0B79BC3D63047F0DF916D328E</p> </td> </tr><tr><td> <p> </p> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PSP0212017,nome: SV02, versão: 14.00.00, código MD-5:</p> <p>23224E4E839D0241169E37ECEBA12F0F</p> </td> </tr><tr><td> <p> </p> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PSP0222017,nome: SV03, versão: 14.01.12, código MD-5:</p> <p>A48B08064E67C3376B359CAB9F4899AC</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PSP0232017,nome: SV01 WINDOWS, versão: 15.00.00, código MD-5:</p> <p>EAE7552E4FF8313C36C9D481E82C5682</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número:PSP0202017,nome:SV01 LINUX, versão: 15.00.00, código MD-5:<br>E7E9EBB0B79BC3D63047F0DF916D328E |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número:PSP0212017,nome: SV02, versão: 14.00.00, código MD-5:<br>23224E4E839D0241169E37ECEBA12F0F |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número:PSP0222017,nome: SV03, versão: 14.01.12, código MD-5:<br>A48B08064E67C3376B359CAB9F4899AC |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número:PSP0232017,nome: SV01 WINDOWS, versão: 15.00.00, código MD-5:<br>EAE7552E4FF8313C36C9D481E82C5682 |
 
 3\. Instituto Filadélfia de Londrina
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>MERCODATA ENGENHARIA DE</p> <p>SISTEMAS LTDA</p> <p> </p> </td> <td> <p> </p> <p>00.606.458/0001.99</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:IFL0162017Rn01,nome:ECOPAF, versão: 1.5, código MD-5:</p> <p>11200C16EE8B80CF99F6E76D9ED23219</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MERCODATA ENGENHARIA DE<br>SISTEMAS LTDA | 00.606.458/0001.99 | Laudo de Análise Funcional de PAF-ECF número:IFL0162017Rn01,nome:ECOPAF, versão: 1.5, código MD-5:<br>11200C16EE8B80CF99F6E76D9ED23219 |
 
 4\. FUNDAÇÃO VISCONDE DE CAIRU –FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PROINFO SISTEMAS E SERVIÇOS LTDA</p> </td> <td> <p>12.594.503/0001-11  </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:FVC0612017R1,nome: SIV-SISTEMA INTEGRADO DE VENDAS, versão: 3.3.7  , código MD-5:</p> <p>160B4D27B0354FF64DFB2080C9339B0F</p> <p>VCAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PROINFO SISTEMAS E SERVIÇOS LTDA | 12.594.503/0001-11 | Laudo de Análise Funcional de PAF-ECF número:FVC0612017R1,nome: SIV-SISTEMA INTEGRADO DE VENDAS, versão: 3.3.7 , código MD-5:<br>160B4D27B0354FF64DFB2080C9339B0F<br>VCAIXA |
 
 5\. Fundação Universitária do Desenvolvimento do Oeste – UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Harro Roberto Gutz - Me</p> </td> <td> <p> </p> <p>23.078.797/0001-45</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:UNO2702017,nome: Script ECF, versão: 2.0, código MD-5:</p> <p>8E6E548DDF8C5256C7EBD9068FA0ACC0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Harro Roberto Gutz - Me | 23.078.797/0001-45 | Laudo de Análise Funcional de PAF-ECF número:UNO2702017,nome: Script ECF, versão: 2.0, código MD-5:<br>8E6E548DDF8C5256C7EBD9068FA0ACC0 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA.
 

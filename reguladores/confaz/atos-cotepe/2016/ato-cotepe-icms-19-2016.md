@@ -27,7 +27,9 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 “
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>EMPRESA</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>C.N.P.J.</p> </td> <td> <p>COR DOS ”PALETES” E “CONTENTORES”</p> </td> <td> <p>MARCA DISTINTIVA</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>GEE</p> <p>Gestão Eficiente de Embalagens Ltda-ME</p> </td> <td> <p>Estrada Municipal Imperial, 2016, Araçariguama - SP.</p> <p>CEP 18147-000</p> </td> <td> <p>734.010.789.110</p> </td> <td> <p>11.438.953/0001-52</p> </td> <td> <p>vermelha</p> </td> <td> <p>GEE</p> </td> </tr></tbody></table>
+|  | EMPRESA | ENDEREÇO | INSCRIÇÃO ESTADUAL | C.N.P.J. | COR DOS ”PALETES” E “CONTENTORES” | MARCA DISTINTIVA |
+| --- | --- | --- | --- | --- | --- | --- |
+| 13 | GEE<br>Gestão Eficiente de Embalagens Ltda-ME | Estrada Municipal Imperial, 2016, Araçariguama - SP.<br>CEP 18147-000 | 734.010.789.110 | 11.438.953/0001-52 | vermelha | GEE |
 
 ”.
 

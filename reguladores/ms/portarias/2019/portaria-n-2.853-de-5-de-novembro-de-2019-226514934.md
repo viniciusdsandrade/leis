@@ -49,4 +49,9 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIO CREDENCIADO - EQUIPE DE CONSULTÓRIO NA RUA
 
-<table><tr></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>ECnR I</p></td><td><p>ECnR I</p></td><td><p>ECnR I</p></td></tr><tr><td><p>Estado</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CnR I - Novo</p></td><td><p>CnR I - Total Atual</p></td><td><p>CnR II - Novo</p></td><td><p>CnR II - Total Atual</p></td><td><p>CnR III - Novo</p></td><td><p>CnR III - Total Atual</p></td></tr><tr><td><p>ES</p></td><td><p>320500</p></td><td><p>Serra</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>MG</p></td><td><p>314800</p></td><td><p>Patos de Minas</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>RS</p></td><td><p>431490</p></td><td><p>Porto Alegre</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>3</p></td></tr></table>
+|  |  |  | ECnR I | ECnR I | ECnR I |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Estado | IBGE | Município | CnR I - Novo | CnR I - Total Atual | CnR II - Novo | CnR II - Total Atual | CnR III - Novo | CnR III - Total Atual |
+| ES | 320500 | Serra | 0 | 0 | 0 | 0 | 2 | 2 |
+| MG | 314800 | Patos de Minas | 1 | 1 | 0 | 0 | 0 | 0 |
+| RS | 431490 | Porto Alegre | 0 | 0 | 0 | 1 | 1 | 3 |

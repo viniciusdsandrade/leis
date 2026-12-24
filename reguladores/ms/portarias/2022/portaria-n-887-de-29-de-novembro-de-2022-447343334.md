@@ -223,4 +223,68 @@ MAÍRA BATISTA BOTELHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TERMO DE CIÊNCIA E RESPONSABILIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pelo presente Termo de Ciência e Responsabilidade, em razão da solicitação de adesão ao Programa de Gestão e Desempenho da ______________________________________________,do Ministério da Saúde eu ______________________________</p><p>DECLARO que:</p><p>I- atendo às condições para participação no Programa de Gestão da Secretaria de Atenção Especializada.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II- estou ciente do prazo de antecedência mínima de convocação de 72 horas para comparecimento pessoal à unidade, quando houver interesse fundamentado da Administração e pendência que não possa ser solucionada por meios telemáticos ou informatizados, conforme estabelecido no §7º, do Art. 5º da Portaria SAES/MS Nº 316, de 2 de agosto de 2022.</p><p>III- estou ciente de todas as minhas atribuições e responsabilidades previstas no art. 22 daInstrução Normativa SGP/SEDGG/ME nº 65, de 30 de julho de 2020,e conforme transcrito abaixo:</p><p>a)cumprir o estabelecido no plano de trabalho;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) atender às convocações para comparecimento à unidade sempre que sua presença física for necessária e houver interesse da Administração Pública, mediante convocação com antecedência mínima prevista na norma de procedimentos gerais e desde que devidamente justificado pela chefia imediata;</p><p>c) manter dados cadastrais e de contato, especialmente telefônicos, permanentemente atualizados e ativos;</p><p>d) consultar diariamente a sua caixa postal individual de correio eletrônico institucional, a Intranet e demais formas de comunicação do órgão ou entidade de exercício;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) permanecer em disponibilidade constante para contato por telefonia fixa ou móvel pelo período acordado com a chefia, não podendo extrapolar o horário de funcionamento da unidade;</p><p>f) manter o chefe imediato informado, de forma periódica, e sempre que demandado, por meio de mensagem de correio eletrônico institucional, ou outra forma de comunicação previamente acordada, acerca da evolução do trabalho, bem como indicar eventual dificuldade, dúvida ou informação que possa atrasar ou prejudicar o seu andamento;</p><p>g) comunicar a chefia imediata a ocorrência de afastamentos, licenças ou outros impedimentos para eventual adequação das metas e prazos ou possível redistribuição do trabalho;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) zelar pelas informações acessadas de forma remota, mediante observância às normas internas e externas de segurança da informação; e</p><p>i) retirar processos e demais documentos das dependências da unidade, quando necessários à realização das atividades, observando os procedimentos relacionados à segurança da informação e à guarda documental, constantes de regulamentação própria, quando houver, e mediante termo de recebimento</p><p>IV- disponho de infraestrutura necessária para o exercício das minhas atribuições em teletrabalho, inclusive aquelas relacionadas à segurança da informação;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - estou ciente que a minha participação no Programa de Gestão desta unidade organizacional não constitui direito adquirido e nem dever, podendo ser desligado nas condições estabelecidas no Capítulo III daInstrução Normativa SGP/SEDGG/ME nº 65, de 2020;</p><p>VI - estou ciente quanto à vedação de pagamento das vantagens a que se referem os arts. 29 a 36 daInstrução Normativa SGP/SEDGG/ME nº 65, de 2020;</p><p>VII - estou ciente quanto à vedação de utilização de terceiros para a execução dos trabalhos acordados como parte das metas;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - estou ciente quanto ao dever de observar as disposições constantes daLei nº 13.709, de14 e agosto de 2018,Lei Geral de Proteção de Dados Pessoais (LGPD), no que couber;</p><p>IX - estou ciente quanto às orientações da Portaria n° 15.543/SEDGG/ME, de 2 de julho de 2020,que divulga o Manual de Conduta do Agente Público Civil do Poder Executivo Federal;</p><p>X - estou ciente que devo manter as estruturas físicas e tecnológicas necessárias, mediante a utilização de equipamentos e mobiliários adequados e ergonômicos, assumindo, inclusive, os custos referentes à conexão de internet, de energia elétrica e de telefone, entre outras despesas decorrentes do exercício das atribuições;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - estou ciente que quando ocorrer o desligamento do programa de gestão deverei retornar ao controle de frequência dentro do prazo estipulado pela unidade, não podendo este ser menor que 10 (dez) dias, após o ato de notificação;</p><p>XII - estou ciente que a chefia imediata poderá redefinir minhas metas por necessidade do serviço, na hipótese de surgimento de demanda prioritária cujas atividades não tenham sido previamente acordadas;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - estou ciente que a chefia imediata e o dirigente da unidade organizacional deverão acompanhar a qualidade e a adaptação dos participantes do Programa de Gestão;</p><p>XIV - estou ciente que a chefia imediata deverá manter contato permanente com os participantes do Programa de Gestão para repassar instruções de serviço e manifestar considerações sobre sua atuação;</p><p>XV - estou ciente que a chefia imediata deverá aferir o cumprimento das metas estabelecidas bem como avaliar a qualidade das entregas;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - autorizo o fornecimento do número de telefone, fixo ou celular, para contato;</p><p>XVII - comprometo-me a estar operante, disponível e acessível para a ___________________, durante toda a jornada de teletrabalho, com acesso ao e-mail institucional e ao telefone, nos termos dos artigos 22 e 23 daInstrução Normativa SGP/SEDGG/ME nº 65, de 2020;e</p><p>XVIII - os meus números de telefone estão ativos e atualizados.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasília, __/__/__</p><p>____________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assinatura e Matrícula do Servidor</p></td>     </tr>    </tbody>   </table>
+TERMO DE CIÊNCIA E RESPONSABILIDADE
+
+Pelo presente Termo de Ciência e Responsabilidade, em razão da solicitação de adesão ao Programa de Gestão e Desempenho da \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_,do Ministério da Saúde eu \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+DECLARO que:
+
+I- atendo às condições para participação no Programa de Gestão da Secretaria de Atenção Especializada.
+
+II- estou ciente do prazo de antecedência mínima de convocação de 72 horas para comparecimento pessoal à unidade, quando houver interesse fundamentado da Administração e pendência que não possa ser solucionada por meios telemáticos ou informatizados, conforme estabelecido no §7º, do Art. 5º da Portaria SAES/MS Nº 316, de 2 de agosto de 2022.
+
+III- estou ciente de todas as minhas atribuições e responsabilidades previstas no art. 22 daInstrução Normativa SGP/SEDGG/ME nº 65, de 30 de julho de 2020,e conforme transcrito abaixo:
+
+a)cumprir o estabelecido no plano de trabalho;
+
+b) atender às convocações para comparecimento à unidade sempre que sua presença física for necessária e houver interesse da Administração Pública, mediante convocação com antecedência mínima prevista na norma de procedimentos gerais e desde que devidamente justificado pela chefia imediata;
+
+c) manter dados cadastrais e de contato, especialmente telefônicos, permanentemente atualizados e ativos;
+
+d) consultar diariamente a sua caixa postal individual de correio eletrônico institucional, a Intranet e demais formas de comunicação do órgão ou entidade de exercício;
+
+e) permanecer em disponibilidade constante para contato por telefonia fixa ou móvel pelo período acordado com a chefia, não podendo extrapolar o horário de funcionamento da unidade;
+
+f) manter o chefe imediato informado, de forma periódica, e sempre que demandado, por meio de mensagem de correio eletrônico institucional, ou outra forma de comunicação previamente acordada, acerca da evolução do trabalho, bem como indicar eventual dificuldade, dúvida ou informação que possa atrasar ou prejudicar o seu andamento;
+
+g) comunicar a chefia imediata a ocorrência de afastamentos, licenças ou outros impedimentos para eventual adequação das metas e prazos ou possível redistribuição do trabalho;
+
+h) zelar pelas informações acessadas de forma remota, mediante observância às normas internas e externas de segurança da informação; e
+
+i) retirar processos e demais documentos das dependências da unidade, quando necessários à realização das atividades, observando os procedimentos relacionados à segurança da informação e à guarda documental, constantes de regulamentação própria, quando houver, e mediante termo de recebimento
+
+IV- disponho de infraestrutura necessária para o exercício das minhas atribuições em teletrabalho, inclusive aquelas relacionadas à segurança da informação;
+
+V - estou ciente que a minha participação no Programa de Gestão desta unidade organizacional não constitui direito adquirido e nem dever, podendo ser desligado nas condições estabelecidas no Capítulo III daInstrução Normativa SGP/SEDGG/ME nº 65, de 2020;
+
+VI - estou ciente quanto à vedação de pagamento das vantagens a que se referem os arts. 29 a 36 daInstrução Normativa SGP/SEDGG/ME nº 65, de 2020;
+
+VII - estou ciente quanto à vedação de utilização de terceiros para a execução dos trabalhos acordados como parte das metas;
+
+VIII - estou ciente quanto ao dever de observar as disposições constantes daLei nº 13.709, de14 e agosto de 2018,Lei Geral de Proteção de Dados Pessoais (LGPD), no que couber;
+
+IX - estou ciente quanto às orientações da Portaria n° 15.543/SEDGG/ME, de 2 de julho de 2020,que divulga o Manual de Conduta do Agente Público Civil do Poder Executivo Federal;
+
+X - estou ciente que devo manter as estruturas físicas e tecnológicas necessárias, mediante a utilização de equipamentos e mobiliários adequados e ergonômicos, assumindo, inclusive, os custos referentes à conexão de internet, de energia elétrica e de telefone, entre outras despesas decorrentes do exercício das atribuições;
+
+XI - estou ciente que quando ocorrer o desligamento do programa de gestão deverei retornar ao controle de frequência dentro do prazo estipulado pela unidade, não podendo este ser menor que 10 (dez) dias, após o ato de notificação;
+
+XII - estou ciente que a chefia imediata poderá redefinir minhas metas por necessidade do serviço, na hipótese de surgimento de demanda prioritária cujas atividades não tenham sido previamente acordadas;
+
+XIII - estou ciente que a chefia imediata e o dirigente da unidade organizacional deverão acompanhar a qualidade e a adaptação dos participantes do Programa de Gestão;
+
+XIV - estou ciente que a chefia imediata deverá manter contato permanente com os participantes do Programa de Gestão para repassar instruções de serviço e manifestar considerações sobre sua atuação;
+
+XV - estou ciente que a chefia imediata deverá aferir o cumprimento das metas estabelecidas bem como avaliar a qualidade das entregas;
+
+XVI - autorizo o fornecimento do número de telefone, fixo ou celular, para contato;
+
+XVII - comprometo-me a estar operante, disponível e acessível para a \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, durante toda a jornada de teletrabalho, com acesso ao e-mail institucional e ao telefone, nos termos dos artigos 22 e 23 daInstrução Normativa SGP/SEDGG/ME nº 65, de 2020;e
+
+XVIII - os meus números de telefone estão ativos e atualizados.
+
+Brasília, \_\_/\_\_/\_\_
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Assinatura e Matrícula do Servidor

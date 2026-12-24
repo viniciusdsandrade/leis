@@ -45,8 +45,56 @@ MAÍRA BATISTA BOTELHO
 
 INCLUSÃO DE PROCEDIMENTOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.11.007-3 - TRIPTORRELINA 22,5 MG INJETÁVEL (POR FRASCO-AMPOLA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>06 - APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC - Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>02 - Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>2 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Ambulatorial (SA)</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.073,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Hospitalar (SH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Profissional (SP)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Hospitalar (TH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10 Principal</p></td>      <td rowspan="1" colspan="1"><p>E22.8 Outras hiperfunções da hipófise - puberdade precoce central</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação</p></td>      <td rowspan="1" colspan="1"><p>125 - Serviço de Farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p><p></p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.11.007-3 - TRIPTORRELINA 22,5 MG INJETÁVEL (POR FRASCO-AMPOLA) |
+| --- | --- |
+| Instrumento de Registro | 06 - APAC (Proc. Principal) |
+| Modalidade de Atendimento | 01 - Ambulatorial |
+| Complexidade | AC - Alta Complexidade |
+| Tipo de Financiamento | 02 - Assistência Farmacêutica |
+| Quantidade máxima | 1 |
+| Sexo | Ambos |
+| Idade Mínima | 2 anos |
+| Idade Máxima | 130 anos |
+| Valor do Serviço Ambulatorial (SA) | R$ 3.073,36 |
+| Valor do Serviço Hospitalar (SH) | R$ 0,00 |
+| Valor do Serviço Profissional (SP) | R$ 0,00 |
+| Total Hospitalar (TH) | R$ 0,00 |
+| CID-10 Principal | E22.8 Outras hiperfunções da hipófise - puberdade precoce central |
+| Serviço/classificação | 125 - Serviço de Farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica |
+| Atributo Complementar | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.11.008-1 LEUPRORRELINA 45 MG INJETÁVEL (SERINGA PREENCHIDA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>06 - APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC - Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>02 - Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>2 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Ambulatorial (SA)</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.335,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Hospitalar (SH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Profissional (SP)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Hospitalar (TH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10 Principal</p></td>      <td rowspan="1" colspan="1"><p>E22.8 Outras hiperfunções da hipófise - puberdade precoce central</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação</p></td>      <td rowspan="1" colspan="1"><p>125 - Serviço de Farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.11.008-1 LEUPRORRELINA 45 MG INJETÁVEL (SERINGA PREENCHIDA) |
+| --- | --- |
+| Instrumento de Registro | 06 - APAC (Proc. Principal) |
+| Modalidade de Atendimento | 01 - Ambulatorial |
+| Complexidade | AC - Alta Complexidade |
+| Tipo de Financiamento | 02 - Assistência Farmacêutica |
+| Quantidade máxima | 1 |
+| Sexo | Ambos |
+| Idade Mínima | 2 anos |
+| Idade Máxima | 130 anos |
+| Valor do Serviço Ambulatorial (SA) | R$ 1.335,37 |
+| Valor do Serviço Hospitalar (SH) | R$ 0,00 |
+| Valor do Serviço Profissional (SP) | R$ 0,00 |
+| Total Hospitalar (TH) | R$ 0,00 |
+| CID-10 Principal | E22.8 Outras hiperfunções da hipófise - puberdade precoce central |
+| Serviço/classificação | 125 - Serviço de Farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica |
+| Atributo Complementar | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.32.021-3 - ECULIZUMABE 10 MG/ML SOLUÇÃO INJETÁVEL (FRASCO COM 30 ML)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>06 - APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC - Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>02 - Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>14 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Ambulatorial (SA)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Hospitalar (SH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Serviço Profissional (SP)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Hospitalar (TH)</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10 Principal</p></td>      <td rowspan="1" colspan="1"><p>D59.5 Hemoglobinúria Paroxística Noturna (Marchiafava-Micheli)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação</p></td>      <td rowspan="1" colspan="1"><p>125 - Serviço de Farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.32.021-3 - ECULIZUMABE 10 MG/ML SOLUÇÃO INJETÁVEL (FRASCO COM 30 ML) |
+| --- | --- |
+| Instrumento de Registro | 06 - APAC (Proc. Principal) |
+| Modalidade de Atendimento | 01 - Ambulatorial |
+| Complexidade | AC - Alta Complexidade |
+| Tipo de Financiamento | 02 - Assistência Farmacêutica |
+| Quantidade máxima | 11 |
+| Sexo | Ambos |
+| Idade Mínima | 14 anos |
+| Idade Máxima | 130 anos |
+| Valor do Serviço Ambulatorial (SA) | R$ 0,00 |
+| Valor do Serviço Hospitalar (SH) | R$ 0,00 |
+| Valor do Serviço Profissional (SP) | R$ 0,00 |
+| Total Hospitalar (TH) | R$ 0,00 |
+| CID-10 Principal | D59.5 Hemoglobinúria Paroxística Noturna (Marchiafava-Micheli) |
+| Serviço/classificação | 125 - Serviço de Farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica |
+| Atributo Complementar | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |

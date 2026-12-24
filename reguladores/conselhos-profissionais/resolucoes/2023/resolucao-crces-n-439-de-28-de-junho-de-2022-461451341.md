@@ -29,11 +29,22 @@ Art. 1°- Aprovar a abertura de crédito adicional suplementar ao orçamento do 
 
 Parágrafo Único - Para a abertura do presente Crédito Adicional Suplementar será utilizado recurso proveniente de excesso de arrecadação de auxílio financeiro do CFC, conforme especificado abaixo:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>SUPLEMENTAÇÃO DA RECEITAS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.3.1.4.01.01.001</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Subvenções</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>R$ 100.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td colspan="2"></td><td colspan="3">SUPLEMENTAÇÃO DA RECEITAS</td><td></td><td></td></tr>
+<tr><td>CONTA</td><td colspan="2"></td><td colspan="2">DESCRIÇÃO</td><td colspan="2"></td><td>VALOR</td></tr>
+<tr><td colspan="2">6.3.1.4.01.01.001</td><td colspan="2"></td><td>Subvenções</td><td colspan="2"></td><td>R$ 100.000,00</td></tr>
+</table>
 
 TOTAL DA SUPLEMENTAÇÃO R$ 100.000,00
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="4"><p>SUPLEMENTAÇÃO DA DESPESAS</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="4"><p>PROJETO</p></td>      <td rowspan="1" colspan="2"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.3.1.3.02.01.007</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>Serviço de copa e cozinha 3013</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>R$ 56.494,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>Locação de Bens móveis e equip. 3013</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>R$ 23.505,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>6.3.1.3.02.01.027</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>Locação de Bens imóveis 3013</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"><p>R$ 20.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>6.3.2.1.03.01.003</p></td>      <td rowspan="1" colspan="4"><p>Instalações 5009</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="3"><p>R$ 40.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td colspan="2"></td><td colspan="4">SUPLEMENTAÇÃO DA DESPESAS</td><td colspan="2"></td><td colspan="3"></td></tr>
+<tr><td>CONTA</td><td colspan="2"></td><td colspan="3">DESCRIÇÃO</td><td colspan="4">PROJETO</td><td colspan="2">VALOR</td></tr>
+<tr><td colspan="2">6.3.1.3.02.01.007</td><td colspan="2"></td><td colspan="3">Serviço de copa e cozinha 3013</td><td colspan="2"></td><td colspan="3">R$ 56.494,70</td></tr>
+<tr><td colspan="2">6.3.1.3.02.01.026</td><td colspan="2"></td><td colspan="3">Locação de Bens móveis e equip. 3013</td><td colspan="2"></td><td colspan="3">R$ 23.505,30</td></tr>
+<tr><td colspan="3">6.3.1.3.02.01.027</td><td colspan="2"></td><td colspan="3">Locação de Bens imóveis 3013</td><td colspan="2"></td><td colspan="2">R$ 20.000,00</td></tr>
+<tr><td colspan="3">6.3.2.1.03.01.003</td><td colspan="4">Instalações 5009</td><td colspan="2"></td><td colspan="3">R$ 40.000,00</td></tr>
+</table>
 
 TOTAL DA SUPLEMENTAÇÃO R$ 100.000,00
 

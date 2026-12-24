@@ -31,11 +31,17 @@ CONSIDERANDO o constante dos autos do processo nº 01416.003671/2019-21, resolve
 
 I -Pela inexecução parcial ou total de contrato - Lei n.º 8.666, de 1993:
 
-<table><tr></tr><tr><td><p>Sanção</p></td><td><p>Aplicação da Sanção</p></td><td><p>Julgamento do Recurso</p></td></tr><tr><td><p>Advertência (Art. 87, I)</p></td><td><p>Gerente de Administração</p></td><td><p>Secretário de Gestão Interna</p></td></tr><tr><td><p>Multa (Art. 87, II)</p></td><td><p>Gerente de Administração</p></td><td><p>Secretário de Gestão Interna</p></td></tr><tr><td><p>Suspensão temporária de participação em licitação e impedimento de contratar com a Administração, por prazo não superior a 2 (dois) anos. (Art. 87, III)</p></td><td><p>Secretário de Gestão Interna</p></td><td><p>Diretor-Presidente</p></td></tr></table>
+| Sanção | Aplicação da Sanção | Julgamento do Recurso |
+| --- | --- | --- |
+| Advertência (Art. 87, I) | Gerente de Administração | Secretário de Gestão Interna |
+| Multa (Art. 87, II) | Gerente de Administração | Secretário de Gestão Interna |
+| Suspensão temporária de participação em licitação e impedimento de contratar com a Administração, por prazo não superior a 2 (dois) anos. (Art. 87, III) | Secretário de Gestão Interna | Diretor-Presidente |
 
 II - Pela prática de conduta vedada na Lei nº 10.520, de 2002:
 
-<table><tr></tr><tr><td><p>Sanção</p></td><td><p>Aplicação da Sanção</p></td><td><p>Julgamento do Recurso</p></td></tr><tr><td><p>Impedimento de licitar e contratar com a União, Estados, Distrito Federal ou Municípios e descre-denciamento no Sicaf ou nos sistemas de cadastramento de fornecedores, pelo prazo de até 5 anos. (Art. 7º)</p></td><td><p>Secretário de Gestão Interna</p></td><td><p>Diretor-Presidente</p></td></tr></table>
+| Sanção | Aplicação da Sanção | Julgamento do Recurso |
+| --- | --- | --- |
+| Impedimento de licitar e contratar com a União, Estados, Distrito Federal ou Municípios e descre-denciamento no Sicaf ou nos sistemas de cadastramento de fornecedores, pelo prazo de até 5 anos. (Art. 7º) | Secretário de Gestão Interna | Diretor-Presidente |
 
 **§1º** Ficam atribuídas as seguintes responsabilidades pela instauração do processo sancionador:
 

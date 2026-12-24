@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63024/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63024/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63024"
-sha256_texto: "0eeaa8bf6603a3a62271a07e174e75ea14b6c925c23696eb753ebbb13fe40b42"
+sha256_texto: "3f8d9bd5b0c31c6994f10c0efefd448dad7339f1da65d3363096ec97f69fb325"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 100, de 6 de abril de 2015
@@ -25,7 +25,12 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - PROMOVER A BAIXA DE OFÍCIO da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme artigos 27 - inciso IV (com registro cancelado no respectivo órgão de registro) e 31 da Instrução Normativa RFB nº 1.470:
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>10166.721430/2012-71</p>  			</td>  			<td>  				<p>42.339.622/0001-99</p>  			</td>  			<td>  				<p>ÂNCORA  				REPAROS NAVAIS LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10166.721430/2012-71</p>  			</td>  			<td>  				<p>27.865.799/0001-35</p>  			</td>  			<td>  				<p>QUADRA  				CINCO BOUTIQUE LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>12448.725173/2014-78</p>  			</td>  			<td>  				<p>28.214.799/0001-38</p>  			</td>  			<td>  				<p>CAULA  				ARAUJO CONSTRUÇÕES E ENGENHARIA LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>19740.000157/2005-12</p>  			</td>  			<td>  				<p>27.683.465/0001-40</p>  			</td>  			<td>  				<p>HOT  				DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S/A</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 10166.721430/2012-71 | 42.339.622/0001-99 | ÂNCORA REPAROS NAVAIS LTDA |
+| 10166.721430/2012-71 | 27.865.799/0001-35 | QUADRA CINCO BOUTIQUE LTDA - ME |
+| 12448.725173/2014-78 | 28.214.799/0001-38 | CAULA ARAUJO CONSTRUÇÕES E ENGENHARIA LTDA - ME |
+| 19740.000157/2005-12 | 27.683.465/0001-40 | HOT DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S/A |
 
 A presente baixa de ofício baseia-se em informação do órgão de registro competente, Junta Comercial do Estado do Rio de Janeiro, no qual as sociedades encontram-se inativas, conforme o artigo 60 da Lei 8934/94. As devidas apurações constam dos processos administrativos relacionados.
 

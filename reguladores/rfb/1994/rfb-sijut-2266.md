@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2266/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2266/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2266"
-sha256_texto: "a68f350f12a06f77dcbad571a599e4be9182e914cbff4df18b6caf8bd2086149"
+sha256_texto: "30e154ff1346d59871daa16be163093f23d5252990b92fdebf01a55ed01533cc"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 72, de 26 de maio de 1994
@@ -27,8 +27,6 @@ Declara a expressão monetária da UFIR diária para o dia 30 de maio de 1994:
 
 DIA CR$ 30/05/94 1.029,33
 
-<table>    <tbody>      <tr>        <td>                         DIA                   CR$               30/05/94              1.029,33          </td>      </tr>    </tbody>  </table>
-
-<table>    <tbody>      <tr>        <td></td>      </tr>    </tbody>  </table>
+DIA CR$ 30/05/94 1.029,33
 
 OSIRIS DE AZEVEDO LOPES FILHO

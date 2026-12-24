@@ -23,11 +23,24 @@ A PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMET
 
 Quadro 1- Mestrado Profissional em Metrologia e Qualidade
 
-<table><tr></tr><tr><td><p>Aluno Bolsista</p></td><td><p>Nível de Bolsa</p></td></tr><tr><td><p>Andreia Queiroz de Almeida Maia</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Bruno da Silva Nogueira</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Bruno Santos de Oliveira</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Carla Costa Gomes</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Gisele Morgado de Almeida</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Mônica Azevedo Monteiro</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>William de Paiva Santos</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Desireé de Souza Gonçalves</p></td><td><p>DCT-7A 100%</p></td></tr></table>
+| Aluno Bolsista | Nível de Bolsa |
+| --- | --- |
+| Andreia Queiroz de Almeida Maia | DCT-7A 100% |
+| Bruno da Silva Nogueira | DCT-7A 100% |
+| Bruno Santos de Oliveira | DCT-7A 100% |
+| Carla Costa Gomes | DCT-7A 100% |
+| Gisele Morgado de Almeida | DCT-7A 100% |
+| Mônica Azevedo Monteiro | DCT-7A 100% |
+| William de Paiva Santos | DCT-7A 100% |
+| Desireé de Souza Gonçalves | DCT-7A 100% |
 
 Quadro 2 - Doutorado em Biotecnologia
 
-<table><tr></tr><tr><td><p>Aluno Bolsista</p></td><td><p>Nível de Bolsa</p></td></tr><tr><td><p>Luths Raquel de Oliveira Geaquinto</p></td><td><p>DCT-5B 100%</p></td></tr><tr><td><p>Raquel Monteiro Souza</p></td><td><p>DCT-5B 100%</p></td></tr><tr><td><p>Tamara Silva</p></td><td><p>DCT-5B 100%</p></td></tr></table>
+| Aluno Bolsista | Nível de Bolsa |
+| --- | --- |
+| Luths Raquel de Oliveira Geaquinto | DCT-5B 100% |
+| Raquel Monteiro Souza | DCT-5B 100% |
+| Tamara Silva | DCT-5B 100% |
 
 **Art. 2º** As bolsas terão duração de até 12 (doze) meses, a contar de 01/05/2019, para cumprimento do cronograma de atividades dos cursos.
 

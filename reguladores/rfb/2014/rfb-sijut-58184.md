@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58184/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58184/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58184"
-sha256_texto: "0d74dc6d37dbd5813b67cb5d8d748e9cde7c31ab4eea6bdaf66bb879de9c37b7"
+sha256_texto: "07d2bc7ec9586a78f5fcf9001095005ce42dcdee1fed8fe104929bb4b4d3ee8a"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/SJR nº 89, de 11 de novembro de 2014
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SÃO JOSÉ DO RIO PRETO/SP, tendo em 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5o da Lei no 9.964, de 10 de abril de 2000 – Inadimplência, por três meses consecutivos ou seis meses alternados, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DT.  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>55.475.826/0001-07</p>  		</td>  		<td>  			<p>THALASSA  			LOCADORA DE MAQUINAS E EQUIPAMENTOS LTDA - ME</p>  		</td>  		<td>  			<p>10850.720035/2013-34</p>  		</td>  		<td>  			<p>01/12/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>52.440.310/0001-20</p>  		</td>  		<td>  			<p>GRACIANI  			CIA LTDA – ME</p>  		</td>  		<td>  			<p>10850.721628/2014-07</p>  		</td>  		<td>  			<p>01/12/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>67.449.405/0001-82</p>  		</td>  		<td>  			<p>COTAFE  			COMERCIAL TARRAF FERNANDOPOLIS LTDA – ME</p>  		</td>  		<td>  			<p>10850.724302/2014-23</p>  		</td>  		<td>  			<p>01/12/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>68.992.734/0001-38</p>  		</td>  		<td>  			<p>METALMAQUINAS  			COMERCIO E REPRESENTAÇÕES LTDA – EPP</p>  		</td>  		<td>  			<p>10850.724303/2014-78</p>  		</td>  		<td>  			<p>01/12/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>46.895.090/0001-27</p>  		</td>  		<td>  			<p>PROJETO  			ALCUCAR CURSOS PROFISSIONALIZANTES LTDA – ME</p>  		</td>  		<td>  			<p>10850.724304/2014-12</p>  		</td>  		<td>  			<p>01/12/2014</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 55.475.826/0001-07 | THALASSA LOCADORA DE MAQUINAS E EQUIPAMENTOS LTDA - ME | 10850.720035/2013-34 | 01/12/2014 |
+| 52.440.310/0001-20 | GRACIANI CIA LTDA – ME | 10850.721628/2014-07 | 01/12/2014 |
+| 67.449.405/0001-82 | COTAFE COMERCIAL TARRAF FERNANDOPOLIS LTDA – ME | 10850.724302/2014-23 | 01/12/2014 |
+| 68.992.734/0001-38 | METALMAQUINAS COMERCIO E REPRESENTAÇÕES LTDA – EPP | 10850.724303/2014-78 | 01/12/2014 |
+| 46.895.090/0001-27 | PROJETO ALCUCAR CURSOS PROFISSIONALIZANTES LTDA – ME | 10850.724304/2014-12 | 01/12/2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

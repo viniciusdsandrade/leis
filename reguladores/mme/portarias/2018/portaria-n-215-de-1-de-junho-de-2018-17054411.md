@@ -115,14 +115,48 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Renato Volponi Lício.</p></td><td><p>CPF: 245.721.287-15.</p></td></tr><tr><td><p>Representante legal: Filipe Alves Domingues.</p></td><td><p>CPF: 068.779.441-27.</p></td></tr><tr><td><p>Responsável técnico: Gustavo Mallet Gaspar.</p></td><td><p>CPF: 360.029.548-99.</p></td></tr><tr><td><p>Contador: Alfredo Antonio Tessari Neto.</p></td><td><p>CPF: 162.979.298-58.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>122.443.000,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>23.632.000,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>7.772.000,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>153.847.000,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>111.117.000,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>21.446.000,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>7.771.000,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>140.334.000,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de outubro de 2021 a 1º de janeiro de 2023.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Renato Volponi Lício. | CPF: 245.721.287-15. |
+| Representante legal: Filipe Alves Domingues. | CPF: 068.779.441-27. |
+| Responsável técnico: Gustavo Mallet Gaspar. | CPF: 360.029.548-99. |
+| Contador: Alfredo Antonio Tessari Neto. | CPF: 162.979.298-58. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 122.443.000,00. |
+| Serviços | 23.632.000,00. |
+| Outros | 7.772.000,00. |
+| Total (1) | 153.847.000,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 111.117.000,00. |
+| Serviços | 21.446.000,00. |
+| Outros | 7.771.000,00. |
+| Total (2) | 140.334.000,00. |
+| Período de execução do projeto: De 1º de outubro de 2021 a 1º de janeiro de 2023. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>EDP Renováveis Brasil S.A.</p><p>Casa dos Ventos Energias Renováveis S.A.</p></td><td><p>CNPJ</p><p>09.334.083/0001-20</p><p>10.772.867/0001-19.</p></td><td><p>Participação</p><p>99,99 %</p><p>0,01 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>EDP Renováveis Brasil S.A.<br>Casa dos Ventos Energias Renováveis S.A. | CNPJ<br>09.334.083/0001-20<br>10.772.867/0001-19. | Participação<br>99,99 %<br>0,01 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Aventura IV</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>192489</p></td><td><p>9409195</p></td></tr><tr><td><p>2</p></td><td><p>192263</p></td><td><p>9409008</p></td></tr><tr><td><p>3</p></td><td><p>192024</p></td><td><p>9408824</p></td></tr><tr><td><p>4</p></td><td><p>189233</p></td><td><p>9411029</p></td></tr><tr><td><p>5</p></td><td><p>188994</p></td><td><p>9410844</p></td></tr><tr><td><p>6</p></td><td><p>190334</p></td><td><p>9410133</p></td></tr><tr><td><p>7</p></td><td><p>190099</p></td><td><p>9409945</p></td></tr><tr><td><p>8</p></td><td><p>189864</p></td><td><p>9409758</p></td></tr><tr><td><p>9</p></td><td><p>189631</p></td><td><p>9409568</p></td></tr><tr><td><p>10</p></td><td><p>188087</p></td><td><p>9410636</p></td></tr><tr><td><p>11</p></td><td><p>187864</p></td><td><p>9410459</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Aventura IV |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 192489 | 9409195 |
+| 2 | 192263 | 9409008 |
+| 3 | 192024 | 9408824 |
+| 4 | 189233 | 9411029 |
+| 5 | 188994 | 9410844 |
+| 6 | 190334 | 9410133 |
+| 7 | 190099 | 9409945 |
+| 8 | 189864 | 9409758 |
+| 9 | 189631 | 9409568 |
+| 10 | 188087 | 9410636 |
+| 11 | 187864 | 9410459 |
 
 Fuso/Datum: 25S/SIRGAS2000.

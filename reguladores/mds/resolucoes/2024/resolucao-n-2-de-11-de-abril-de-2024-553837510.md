@@ -23,7 +23,9 @@ A SECRETÁRIA NACIONAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL, no uso das atribui
 
 **Art. 1º** Homologar a solicitação de adesão à Rede Brasileira de Bancos de Alimentos listada abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>REDE</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>MARÍLIA</p></td>      <td rowspan="1" colspan="1"><p>PÚBLICO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>44.477.909/0001-00</p></td>      <td rowspan="1" colspan="1"><p>71000.090729/2023-11</p></td>     </tr>    </tbody>   </table>
+| Nº | UF | MUNICÍPIO | CLASSIFICAÇÃO | REDE | CNPJ | PROCESSO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | SP | MARÍLIA | PÚBLICO | - | 44.477.909/0001-00 | 71000.090729/2023-11 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

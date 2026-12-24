@@ -21,7 +21,19 @@ O SECRETÁRIO DE COMUNICAÇÃO SOCIAL ELETRÔNICA, no uso da atribuição que lh
 
 Art 1º Alterar os integrantes do Grupo de Trabalho TV 3.0, anteriormente discriminados no art. 3º da Portaria nº 9.893, de 4 de julho de 2023, publicada no DOU em 11 de julho de 2023, conforme a tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>TITULAR</p></td>      <td rowspan="1" colspan="1"><p>SUPLENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidente do GT TV 3.0</p></td>      <td rowspan="1" colspan="1"><p>Wilson Diniz Wellisch</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretário Executivo do GT TV 3.0</p></td>      <td rowspan="1" colspan="1"><p>Tawfic Awwad Júnior</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante da Agência Nacional de Telecomunicações</p></td>      <td rowspan="1" colspan="1"><p>Vinícius Oliveira Caram Guimarães</p></td>      <td rowspan="1" colspan="1"><p>Paulo Eduardo dos Reis Cardoso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante do Ministério da Ciência, Tecnologia e Inovação</p></td>      <td rowspan="1" colspan="1"><p>Guilherme de Paula Correa</p></td>      <td rowspan="1" colspan="1"><p>Fábio Henrique de Oliveira da Costa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante do Ministério da Fazenda</p></td>      <td rowspan="1" colspan="1"><p>Mariana Piccoli Lins Cavalcanti</p></td>      <td rowspan="1" colspan="1"><p>Heber Moura Trigueiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representantes das entidades representativas do setor de radiodifusão</p></td>      <td rowspan="1" colspan="1"><p>Cristiano Lobato Flores</p></td>      <td rowspan="1" colspan="1"><p>Luiz Carlos Abrahão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Samir Amando Granja Nobre Maia</p></td>      <td rowspan="1" colspan="1"><p>José Marcelo do Amaral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Carlos Eduardo Neiva Melo</p></td>      <td rowspan="1" colspan="1"><p>Audrim Marques de Souza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Maria Carneiro Bittencourt Maia</p></td>      <td rowspan="1" colspan="1"><p>Vancarlos de Oliveira Alves</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Carlos Fini</p></td>      <td rowspan="1" colspan="1"><p>Roberto Dias Lima Franco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante do Fórum SBTVD</p></td>      <td rowspan="1" colspan="1"><p>Raymundo Costa Barros</p></td>      <td rowspan="1" colspan="1"><p>Marcio Rogerio Herman</p></td>     </tr>    </tbody>   </table>
+| FUNÇÃO | TITULAR | SUPLENTE |
+| --- | --- | --- |
+| Presidente do GT TV 3.0 | Wilson Diniz Wellisch | - |
+| Secretário Executivo do GT TV 3.0 | Tawfic Awwad Júnior | - |
+| Representante da Agência Nacional de Telecomunicações | Vinícius Oliveira Caram Guimarães | Paulo Eduardo dos Reis Cardoso |
+| Representante do Ministério da Ciência, Tecnologia e Inovação | Guilherme de Paula Correa | Fábio Henrique de Oliveira da Costa |
+| Representante do Ministério da Fazenda | Mariana Piccoli Lins Cavalcanti | Heber Moura Trigueiro |
+| Representantes das entidades representativas do setor de radiodifusão | Cristiano Lobato Flores | Luiz Carlos Abrahão |
+|  | Samir Amando Granja Nobre Maia | José Marcelo do Amaral |
+|  | Carlos Eduardo Neiva Melo | Audrim Marques de Souza |
+|  | Maria Carneiro Bittencourt Maia | Vancarlos de Oliveira Alves |
+|  | Carlos Fini | Roberto Dias Lima Franco |
+| Representante do Fórum SBTVD | Raymundo Costa Barros | Marcio Rogerio Herman |
 
 **Art.2º** Esta Portaria entra em vigor na data de sua publicação.
 

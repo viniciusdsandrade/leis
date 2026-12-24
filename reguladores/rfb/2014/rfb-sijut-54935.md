@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54935/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54935/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54935"
-sha256_texto: "bb02af105537720dc34941b84e85e426fd5610486406e48fec32ce8888bc8369"
+sha256_texto: "3a79c543e7b6022920f6e34428afaed36f0e49fe5d9170f61388c3155001e019"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 25, de 7 de agosto de 2014
@@ -27,7 +27,26 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.988.765/0001-07</p>  		</td>  		<td>  			<p>RAINHA  			DA LAGOA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.428.191/0001-85</p>  		</td>  		<td>  			<p>DUQUE  			PRATA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.098.576/0001-57</p>  		</td>  		<td>  			<p>CACHACA  			FAZENDA JEREMIAS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.098.576/0001-57</p>  		</td>  		<td>  			<p>CACHACA  			FAZENDA JEREMIAS</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.656.740/0001-02</p>  		</td>  		<td>  			<p>VELHO  			FERREIRA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06.168.855/0001-02</p>  		</td>  		<td>  			<p>CACHAÇA  			RAINHA DA CANA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06.168.855/0001-02</p>  		</td>  		<td>  			<p>BARRIQUINHA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.493.825/0001-34</p>  		</td>  		<td>  			<p>J5</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.669.584/0001-46</p>  		</td>  		<td>  			<p>VALE  			OURO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.338.576/0001-42</p>  		</td>  		<td>  			<p>CACHAÇA  			DUQUESA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.107.742/0001-62</p>  		</td>  		<td>  			<p>XIQUE  			DE MINAS</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.871.618/0001-67</p>  		</td>  		<td>  			<p>MISS  			WHITE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.871.618/0001-67</p>  		</td>  		<td>  			<p>GUARACIABA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00-02</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.871.618/0001-67</p>  		</td>  		<td>  			<p>GUARACIABA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.871.618/0001-67</p>  		</td>  		<td>  			<p>GUARACIABA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>21.492.004/0001-04</p>  		</td>  		<td>  			<p>TIRA  			MÁGOA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>21.492.004/0001-04</p>  		</td>  		<td>  			<p>JEQUERI</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>41.681.396/0004-00</p>  		</td>  		<td>  			<p>TURCANA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00-03</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 02.988.765/0001-07 | RAINHA DA LAGOA | De 671ml até 1000ml | 2208.40.00-03 | L |
+| 03.428.191/0001-85 | DUQUE PRATA | De 671ml até 1000ml | 2208.40.00-03 | P |
+| 05.098.576/0001-57 | CACHACA FAZENDA JEREMIAS | De 671ml até 1000ml | 2208.40.00-03 | Q |
+| 05.098.576/0001-57 | CACHACA FAZENDA JEREMIAS | De 376ml até 670ml | 2208.40.00-03 | M |
+| 05.656.740/0001-02 | VELHO FERREIRA | De 671ml até 1000ml | 2208.40.00-03 | Q |
+| 06.168.855/0001-02 | CACHAÇA RAINHA DA CANA | De 671ml até 1000ml | 2208.40.00-03 | L |
+| 06.168.855/0001-02 | BARRIQUINHA | De 376ml até 670ml | 2208.40.00-03 | F |
+| 07.493.825/0001-34 | J5 | De 376ml até 670ml | 2208.40.00-03 | M |
+| 10.669.584/0001-46 | VALE OURO | De 671ml até 1000ml | 2208.40.00-03 | M |
+| 12.338.576/0001-42 | CACHAÇA DUQUESA | De 376ml até 670ml | 2208.40.00-03 | N |
+| 13.107.742/0001-62 | XIQUE DE MINAS | De 376ml até 670ml | 2208.40.00-03 | N |
+| 16.871.618/0001-67 | MISS WHITE | De 671ml até 1000ml | 2208.40.00-03 | Q |
+| 16.871.618/0001-67 | GUARACIABA | De 671ml até 1000ml | 2208.40.00-02 | K |
+| 16.871.618/0001-67 | GUARACIABA | De 181ml até 375ml | 2208.40.00-03 | I |
+| 16.871.618/0001-67 | GUARACIABA | De 376ml até 670ml | 2208.40.00-03 | L |
+| 21.492.004/0001-04 | TIRA MÁGOA | De 181ml até 375ml | 2208.40.00-03 | J |
+| 21.492.004/0001-04 | JEQUERI | De 181ml até 375ml | 2208.40.00-03 | J |
+| 41.681.396/0004-00 | TURCANA | De 671ml até 1000ml | 2208.40.00-03 | P |
 
 Art. 2º- Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

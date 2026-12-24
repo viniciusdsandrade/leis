@@ -31,7 +31,12 @@ C O N V Ê N I O
 
 **Cláusula primeira** O Anexo Único do Convênio ICMS 87/02 , de 28 de junho de 2002, fica acrescido dos itens 193 e 194, com a seguinte redação:
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td> <p>193</p> </td> <td> <p>Bosentana</p> </td> <td> <p> 2935.00.19 </p> </td> <td> <p>Bosentana – concentrações 62,5mg e 125mg, caixa com 60 comprimidos</p> </td> <td> <p> 3004.90.79 </p> </td> </tr><tr><td> <p>194</p> </td> <td> <p>Ambrisentana</p> </td> <td> <p> 2933.59.49 </p> </td> <td> <p>Ambrisentana - concentrações 5mg e 10mg, caixa com 30 comprimidos</p> </td> <td> <p>3004.90.79</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td>193</td><td>Bosentana</td><td>2935.00.19</td><td>Bosentana – concentrações 62,5mg e 125mg, caixa com 60 comprimidos</td><td>3004.90.79</td></tr>
+<tr><td>194</td><td>Ambrisentana</td><td>2933.59.49</td><td>Ambrisentana - concentrações 5mg e 10mg, caixa com 30 comprimidos</td><td>3004.90.79</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional.
 
@@ -45,7 +50,12 @@ Na cláusula primeira do Convênio ICMS 20/14, de 21 de março de 2014, publicad
 
 “...
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td> <p>193</p> </td> <td> <p>Bosentana</p> </td> <td> <p>  </p><p></p> </td> <td> <p>Bosentana – concentrações 62,5mg e 125mg, caixa com 60 comprimidos</p> </td> <td> <p> 2935.00.19 </p> </td> </tr><tr><td> <p>194</p> </td> <td> <p>Ambrisentana</p> </td> <td> <p>  </p><p></p> </td> <td> <p>Ambrisentana - concentrações 5mg e 10mg, caixa com 30 comprimidos</p> </td> <td> <p>3004.90.79</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td>193</td><td>Bosentana</td><td></td><td>Bosentana – concentrações 62,5mg e 125mg, caixa com 60 comprimidos</td><td>2935.00.19</td></tr>
+<tr><td>194</td><td>Ambrisentana</td><td></td><td>Ambrisentana - concentrações 5mg e 10mg, caixa com 30 comprimidos</td><td>3004.90.79</td></tr>
+</table>
 
 ...”,
 
@@ -53,6 +63,11 @@ Na cláusula primeira do Convênio ICMS 20/14, de 21 de março de 2014, publicad
 
 “...
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td> <p>193</p> </td> <td> <p>Bosentana</p> </td> <td> <p> 2935.00.19 </p> </td> <td> <p>Bosentana – concentrações 62,5mg e 125mg, caixa com 60 comprimidos</p> </td> <td> <p>3004.90.79</p> </td> </tr><tr><td> <p>194</p> </td> <td> <p>Ambrisentana</p> </td> <td> <p>2933.59.49</p> </td> <td> <p>Ambrisentana - concentrações 5mg e 10mg, caixa com 30 comprimidos</p> </td> <td> <p>3004.90.79</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td>193</td><td>Bosentana</td><td>2935.00.19</td><td>Bosentana – concentrações 62,5mg e 125mg, caixa com 60 comprimidos</td><td>3004.90.79</td></tr>
+<tr><td>194</td><td>Ambrisentana</td><td>2933.59.49</td><td>Ambrisentana - concentrações 5mg e 10mg, caixa com 30 comprimidos</td><td>3004.90.79</td></tr>
+</table>
 
 ...”.

@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria SDIC/ME nº 05, de 16 de janeiro de 2019, os respectivos modelos de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Antena com refletor parabólico para transmissão e recepção de dados ponto a ponto</p></td><td><p>PS-2150-23-09-DP</p><p>PS-2150-19-06-DP</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Antena com refletor parabólico para transmissão e recepção de dados ponto a ponto | PS-2150-23-09-DP<br>PS-2150-19-06-DP |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

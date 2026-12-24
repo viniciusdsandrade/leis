@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66799/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66799/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66799"
-sha256_texto: "dbf70db751e2220059f498792105bb1aa474b9cefbaeab2957720829e69f7fb6"
+sha256_texto: "282c2d2410c743e9f79b61fe194d933ea06a7426049717d93cdccf28941a5427"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 283, de 30 de julho de 2015
@@ -41,4 +41,6 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NI</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.645.164/0001-00</p>  		</td>  		<td>  			<p>MASTERGRAPH  			GRAFICA, COMUNICACAO E EDITORA CAMPOS</p>  		</td>  	</tr>  </table>
+| NI | NOME |
+| --- | --- |
+| 02.645.164/0001-00 | MASTERGRAPH GRAFICA, COMUNICACAO E EDITORA CAMPOS |

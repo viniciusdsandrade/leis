@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58626/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58626/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58626"
-sha256_texto: "3b39a8bc9dd335d5757ab856682457a59d239a9e9c6c50d8f16f8dec617ca889"
+sha256_texto: "afda151eb987da41ac3f90a55a7fe20f9ca714253b16a2adc32967a09d62a604"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 71, de 24 de novembro de 2014
@@ -37,4 +37,11 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.808.338/0001-53</p>  		</td>  		<td>  			<p>CACAUPINGA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.808.338/0001-53</p>  		</td>  		<td>  			<p>CANEPINGA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.808.338/0001-53</p>  		</td>  		<td>  			<p>MELPINGA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.808.338/0001-53</p>  		</td>  		<td>  			<p>MENTAPINGA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.808.338/0001-53</p>  		</td>  		<td>  			<p>COCOPINGA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.808.338/0001-53</p>  		</td>  		<td>  			<p>AMENDOPINGA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 12.808.338/0001-53 | CACAUPINGA | De 376ml até 670ml | 2206.00.90 Ex 01 | E |
+| 12.808.338/0001-53 | CANEPINGA | De 376ml até 670ml | 2206.00.90 Ex 01 | E |
+| 12.808.338/0001-53 | MELPINGA | De 376ml até 670ml | 2206.00.90 Ex 01 | E |
+| 12.808.338/0001-53 | MENTAPINGA | De 376ml até 670ml | 2206.00.90 Ex 01 | E |
+| 12.808.338/0001-53 | COCOPINGA | De 376ml até 670ml | 2206.00.90 Ex 01 | E |
+| 12.808.338/0001-53 | AMENDOPINGA | De 376ml até 670ml | 2206.00.90 Ex 01 | E |

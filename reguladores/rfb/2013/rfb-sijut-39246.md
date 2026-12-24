@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39246/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39246/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39246"
-sha256_texto: "cc6fcb4b75ac2a487cf66d328c8ccfeaf50fc36caf98fa4ed1423d372853ac06"
+sha256_texto: "e72d8da1d0dac24081e36a1a2b5a24f48d2e7db20910c07271a7bbea21cb12d2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cofis nº 1, de 2 de janeiro de 2013
@@ -25,7 +25,13 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO SUBSTITUTO, no uso da atribuição que lhe
 
 **Art. 1º** Fica o estabelecimento da empresa Souza Cruz S.A, inscrito no CNPJ 33.009.911/0018-87, autorizado a exportar cigarros, dispensadas as exigências de que tratam os arts. 3º e 4º da Instrução Normativa RFB nº 1.155, de 2011, de acordo com as especificações descritas abaixo.
 
-<table>   <tr>    <td>    <p>1) Importador no exterior</p>    </td>    <td>    <p>British American Tobacco    Chile Operaciones S.A, sediada em Av. Isidora Goyenechea 3000, Piso 19 - Las    Condes - Casilla 267-V - Santiago, Chile.</p>    </td>   </tr>   <tr>    <td>    <p>2) País de destino dos    produtos</p>    </td>    <td>    <p>Chile</p>    </td>   </tr>   <tr>    <td>    <p>3) Características dos    Produtos</p>    </td>    <td>    <p>Cigarros em embalagem rígida</p>    </td>   </tr>   <tr>    <td>    <p>4) Marca comercial</p>    </td>    <td>    <p>Código de Barras</p>    </td>   </tr>   <tr>    <td>    <p>4.1) Pall Mall - versão Blue</p>    </td>    <td>    <p>78007673</p>    </td>   </tr>   <tr>    <td>    <p>5) Unidade da RFB para    iniciar o processo do Despacho de Exportação</p>    </td>    <td>    <p>Delegacia da Receita Federal    do Brasil em Uberlândia/MG</p>    </td>   </tr>  </table>
+| 1) Importador no exterior | British American Tobacco Chile Operaciones S.A, sediada em Av. Isidora Goyenechea 3000, Piso 19 - Las Condes - Casilla 267-V - Santiago, Chile. |
+| --- | --- |
+| 2) País de destino dos produtos | Chile |
+| 3) Características dos Produtos | Cigarros em embalagem rígida |
+| 4) Marca comercial | Código de Barras |
+| 4.1) Pall Mall - versão Blue | 78007673 |
+| 5) Unidade da RFB para iniciar o processo do Despacho de Exportação | Delegacia da Receita Federal do Brasil em Uberlândia/MG |
 
 **Art. 2º** A autorização de que trata o art. 1º fica condicionada a comprovação referida no art. 5º, inciso II, da Instrução Normativa RFB nº 1.155, de 2011.
 

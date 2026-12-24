@@ -29,4 +29,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.219143/2018-51</p></td>      <td rowspan="1" colspan="1"><p>XXX.203.332.XX</p></td>      <td rowspan="1" colspan="1"><p>TUANNI LOPES DA COSTA</p></td>      <td rowspan="1" colspan="1"><p>1100595</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>DSEI VILHENA</p></td>      <td rowspan="1" colspan="1"><p>20/03/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.219143/2018-51 | XXX.203.332.XX | TUANNI LOPES DA COSTA | 1100595 | RO | DSEI VILHENA | 20/03/2023 |

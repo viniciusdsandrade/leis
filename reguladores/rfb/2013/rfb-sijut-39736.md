@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39736/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39736/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39736"
-sha256_texto: "1007709b90df1956bea6d89fd64f3fe925ba010691196efc62f7d57a30e19232"
+sha256_texto: "7a433f23a2b8305994dd33afafcf1ccc799cd4a3410660e5319fb55d885ebd10"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 5, de 26 de fevereiro de 2013
@@ -27,7 +27,18 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>03.209.157/0001-10 </p>    </td>    <td>    <p>ME LEVA </p>    </td>    <td>    <p>DE 181 ml até 375ml </p>    </td>    <td>    <p>2208-40-00-03 </p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>03.209.157/0001-10 </p>    </td>    <td>    <p>ME LEVA </p>    </td>    <td>    <p>DE 376 ml até 670ml </p>    </td>    <td>    <p>2208-40-00-03 </p>    </td>    <td>    <p>M</p>    </td>   </tr>   <tr>    <td>    <p>03.209.157/0001-10 </p>    </td>    <td>    <p>ME LEVA </p>    </td>    <td>    <p>DE 671 ml até 1000ml </p>    </td>    <td>    <p>2208-40-00-03 </p>    </td>    <td>    <p>O</p>    </td>   </tr>   <tr>    <td>    <p>03.428.191/0001-85 </p>    </td>    <td>    <p>DUQUE CARVALHO OURO </p>    </td>    <td>    <p>DE 671 ml até 1000ml </p>    </td>    <td>    <p>2208-40-00-03 </p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>03.428.191/0001-85 </p>    </td>    <td>    <p>DUQUE AMBURANA OURO </p>    </td>    <td>    <p>DE 671 ml até 1000ml </p>    </td>    <td>    <p>2208-40-00-03 </p>    </td>    <td>    <p>P</p>    </td>   </tr>   <tr>    <td>    <p>04.496.422/0001-50 </p>    </td>    <td>    <p>FLOR DE AMOR (AGUARDENTE    COMPOSTA) </p>    </td>    <td>    <p>DE 671 ml até 1000ml </p>    </td>    <td>    <p>2208-90-00-07 </p>    </td>    <td>    <p>I</p>    </td>   </tr>   <tr>    <td>    <p>04.496.422/0001-50 </p>    </td>    <td>    <p>COQUINHO DA FLORESTA    (AGUARDENTE COMPOSTA) </p>    </td>    <td>    <p>DE 376 ml até 670ml </p>    </td>    <td>    <p>2208-90-00-07 </p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>06.540.313/0001-19 </p>    </td>    <td>    <p>CACHAÇA MACENA </p>    </td>    <td>    <p>DE 181 ml até 375ml </p>    </td>    <td>    <p>2208-40-00-03 </p>    </td>    <td>    <p>K</p>    </td>   </tr>   <tr>    <td>    <p>13.205.341/0001-45 </p>    </td>    <td>    <p>CACHAÇA CASA SETTE </p>    </td>    <td>    <p>DE 376 ml até 670ml </p>    </td>    <td>    <p>2208.40-00-02 </p>    </td>    <td>    <p>L</p>    </td>   </tr>   <tr>    <td>    <p>13.205.341/0001-45 </p>    </td>    <td>    <p>CACHAÇA CASA SETTE OURO    (JÈQUITIBÁ) </p>    </td>    <td>    <p>DE 376 ml até 670ml </p>    </td>    <td>    <p>2208.40-00-02 </p>    </td>    <td>    <p>M</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.209.157/0001-10 | ME LEVA | DE 181 ml até 375ml | 2208-40-00-03 | J |
+| 03.209.157/0001-10 | ME LEVA | DE 376 ml até 670ml | 2208-40-00-03 | M |
+| 03.209.157/0001-10 | ME LEVA | DE 671 ml até 1000ml | 2208-40-00-03 | O |
+| 03.428.191/0001-85 | DUQUE CARVALHO OURO | DE 671 ml até 1000ml | 2208-40-00-03 | N |
+| 03.428.191/0001-85 | DUQUE AMBURANA OURO | DE 671 ml até 1000ml | 2208-40-00-03 | P |
+| 04.496.422/0001-50 | FLOR DE AMOR (AGUARDENTE COMPOSTA) | DE 671 ml até 1000ml | 2208-90-00-07 | I |
+| 04.496.422/0001-50 | COQUINHO DA FLORESTA (AGUARDENTE COMPOSTA) | DE 376 ml até 670ml | 2208-90-00-07 | F |
+| 06.540.313/0001-19 | CACHAÇA MACENA | DE 181 ml até 375ml | 2208-40-00-03 | K |
+| 13.205.341/0001-45 | CACHAÇA CASA SETTE | DE 376 ml até 670ml | 2208.40-00-02 | L |
+| 13.205.341/0001-45 | CACHAÇA CASA SETTE OURO (JÈQUITIBÁ) | DE 376 ml até 670ml | 2208.40-00-02 | M |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58266/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58266/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58266"
-sha256_texto: "7e471b09cd1535e207cc5d5e7f35c56da79503401e37cf594c9d7d7e608356bf"
+sha256_texto: "e05cf2769e3ab2bed15e584e4ffe899aa579004bfd597086110eabdec6792b86"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MRA nº 25, de 14 de novembro de 2014
@@ -41,4 +41,6 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>46.842.894/0001-68</p>  		</td>  		<td>  			<p>OLD  			KINGS (Recipiente Não-Retornável)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.30.20</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 46.842.894/0001-68 | OLD KINGS (Recipiente Não-Retornável) | De 671ml até 1000ml | 2208.30.20 | P |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55115/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55115/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55115"
-sha256_texto: "c96a548dcb051adddb468ca4fe9a09a62015f2354aaf391f45adf99c7ceb53d5"
+sha256_texto: "d1bfa473f3939ba5351d3e6ce79dc3bf611ff72cbd96d2b8a4385b569c124eaa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 36, de 7 de julho de 2014
@@ -25,7 +25,9 @@ O AUDITOR-FISCAL DA DELEGACIA DA RECEITA FEDERAL DO BRASIL em Joaçaba-SC abaixo
 
 **Art. 1º.** A pessoa jurídica abaixo identificada fica excluída da sistemática de pagamento de impostos e contribuições de que tratam os artigos 12 e 13 da Lei Complementar nº 123 / 2006, denominada Simples Nacional, em virtude de possuir débitos com a Fazenda Pública Federal, com exigibilidade não suspensa, conforme disposto no artigo 17, inciso V, da supracitada lei, observadas as alterações posteriores e de acordo com o disciplinamento constante da Resolução CGSN nº 94 / 2011.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica</p>  		</td>  		<td>  			<p>CNPJ  			N.º</p>  		</td>  		<td>  			<p>Data  			de início dos Efeitos da Exclusão</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRASCON  			CONTABILIDADE SS LTDA   			</p>  		</td>  		<td>  			<p>78.497.237/0001-17  			  			</p>  		</td>  		<td>  			<p>01/01/2015  			  			</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica | CNPJ N.º | Data de início dos Efeitos da Exclusão |
+| --- | --- | --- |
+| BRASCON CONTABILIDADE SS LTDA | 78.497.237/0001-17 | 01/01/2015 |
 
 **Parágrafo único.** Os débitos estão relacionados nos documentos (Informação e / ou Despacho Decisório) que embasam este Ato Declaratório Executivo (ADE).
 

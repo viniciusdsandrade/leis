@@ -39,7 +39,13 @@ NÍVEL D: 24.29
 
 BAHIA
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Ana Nery/Bahia Secretaria de Saúde do Estado</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 02.466.144/0001-63</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 0003875</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rua Saldanha Marinho, S/N, Bairro: Caixa D'Água, Salvador/BA, CEP: 40.320-010.</p></td></tr></table>
+I - denominação: Hospital Ana Nery/Bahia Secretaria de Saúde do Estado
+
+II - CNPJ: 02.466.144/0001-63
+
+III - CNES: 0003875
+
+IV - endereço: Rua Saldanha Marinho, S/N, Bairro: Caixa D'Água, Salvador/BA, CEP: 40.320-010.
 
 **Art. 2º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL D: 24.29
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Regional do Oeste/ Associação Hospitalar Lenoir Vargas Ferreira</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 02.122.913/0001-06</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2537788</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rua Florianópolis, N° 1448, Bairro: Santa Maria, Chapecó/SC, CEP: 89.812-505.</p></td></tr></table>
+I - denominação: Hospital Regional do Oeste/ Associação Hospitalar Lenoir Vargas Ferreira
+
+II - CNPJ: 02.122.913/0001-06
+
+III - CNES: 2537788
+
+IV - endereço: Rua Florianópolis, N° 1448, Bairro: Santa Maria, Chapecó/SC, CEP: 89.812-505.
 
 **Art. 3º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +67,13 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Fundação Faculdade de Medicina / Hospital das Clínicas São Paulo - HC da FMUSP</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 56.577.059/0001-00</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2078015</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rua Dr. Ovidio Pires de Campos, Nº 225, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 05.403-010.</p></td></tr></table>
+I - denominação: Fundação Faculdade de Medicina / Hospital das Clínicas São Paulo - HC da FMUSP
+
+II - CNPJ: 56.577.059/0001-00
+
+III - CNES: 2078015
+
+IV - endereço: Rua Dr. Ovidio Pires de Campos, Nº 225, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 05.403-010.
 
 **Art. 4º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

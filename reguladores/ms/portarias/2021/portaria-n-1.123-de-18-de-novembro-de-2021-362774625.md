@@ -41,7 +41,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica habilitado, para Tratamento do Glaucoma com Medicamentos, no âmbito da Política Nacional de Atenção Oftalmológica, o estabelecimento descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (CÓDIGO DO CNES)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (DESCRIÇÃO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NEO OFTALMOLOGIA UBERLÂNDIA- UBERLÂNDIA/MG</p></td>      <td rowspan="1" colspan="1"><p>7803850</p></td>      <td rowspan="1" colspan="1"><p>19.634.108/0001-64</p></td>      <td rowspan="1" colspan="1"><p>05.06</p></td>      <td rowspan="1" colspan="1"><p>TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO ÂMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO (CÓDIGO DO CNES) | TIPO DE HABILITAÇÃO (DESCRIÇÃO) |
+| --- | --- | --- | --- | --- |
+| NEO OFTALMOLOGIA UBERLÂNDIA- UBERLÂNDIA/MG | 7803850 | 19.634.108/0001-64 | 05.06 | TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO ÂMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA |
 
 **Art. 2º** A habilitação não acarretará impacto financeiro, tendo em vista que o recurso já foi alocado em sua totalidade no Teto Financeiro de Média e Alta Complexidade do gestor estadual.
 

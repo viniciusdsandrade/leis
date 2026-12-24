@@ -25,7 +25,12 @@ CONSIDERANDO a solicitação da Secretaria de Fazenda do Estado do Mato Grosso d
 
 **Art. 1º** O item 6 fica acrescido no campo referente ao Estado do Mato Grosso do Sul do Anexo Único do Ato COTEPE/ICMS nº 2, de 03 de janeiro de 2020, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>UnidadeFederada: MATO GROSSO DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>33.458.723/0003-50</p></td>      <td rowspan="1" colspan="1"><p>28.450.071-2</p></td>      <td rowspan="1" colspan="1"><p>GAS BRIDGE COMERCIALIZADORA SA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">UnidadeFederada: MATO GROSSO DO SUL</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>6</td><td>MS</td><td>33.458.723/0003-50</td><td>28.450.071-2</td><td>GAS BRIDGE COMERCIALIZADORA SA</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

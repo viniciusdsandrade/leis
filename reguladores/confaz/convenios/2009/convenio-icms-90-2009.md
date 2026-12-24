@@ -31,7 +31,20 @@ C O N V Ê N I O
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> Item </p><p></p>  </td> <td> <p>NCM/SH</p> </td> <td> <p> Medicamentos e Reagentes Químicos </p><p></p>  </td> </tr><tr><td> <p> 1 </p><p></p>  </td> <td> <p> 3002.10.39 </p><p></p>  </td> <td> <p> CERA 1000 mcg </p><p></p>  </td> </tr><tr><td> <p> 2 </p><p></p>  </td> <td> <p> 3002.10.39 </p><p></p>  </td> <td> <p> CERA 400 mcg </p><p></p>  </td> </tr><tr><td> <p> 3 </p><p></p>  </td> <td> <p> 3002.10.39 </p><p></p>  </td> <td> <p> CERA 200 mcg </p><p></p>  </td> </tr><tr><td> <p> 4 </p><p></p>  </td> <td> <p> 3002.10.39 </p><p></p>  </td> <td> <p> CERA 100 mcg </p><p></p>  </td> </tr><tr><td> <p> 5 </p><p></p>  </td> <td> <p> 3002.10.39 </p><p></p>  </td> <td> <p> CERA 50 mcg </p><p></p>  </td> </tr><tr><td> <p> 12 </p><p></p>  </td> <td> <p> 3002.10.38 </p><p></p>  </td> <td> <p> Bevacizumab 100 mg </p><p></p>  </td> </tr><tr><td> <p> 15 </p><p></p>  </td> <td> <p> 3004.90.59 </p><p></p>  </td> <td> <p> Docetaxel 20 mg </p><p></p>  </td> </tr><tr><td> <p> 16 </p><p></p>  </td> <td> <p> 3004.90.59 </p><p></p>  </td> <td> <p> Docetaxel 80 mg </p><p></p>  </td> </tr><tr><td> <p> 21 </p><p></p>  </td> <td> <p> 3004.90.99 </p><p></p>  </td> <td> <p> Cisplatina 50 mg </p><p></p>  </td> </tr><tr><td> <p> 22 </p><p></p>  </td> <td> <p> 3002.10.38 </p><p></p>  </td> <td> <p> Rituximab 100 mg </p><p></p>  </td> </tr><tr><td> <p> 23 </p><p></p>  </td> <td> <p> 3002.10.38 </p><p></p>  </td> <td> <p> Rituximab 500 mg </p><p></p>  </td> </tr><tr><td> <p> 30 </p><p></p>  </td> <td> <p> 3002.10.39 </p><p></p>  </td> <td> <p> Tocilizumab 200 mg </p><p></p>  </td> </tr></tbody></table>
+| Item | NCM/SH | Medicamentos e Reagentes Químicos |
+| --- | --- | --- |
+| 1 | 3002.10.39 | CERA 1000 mcg |
+| 2 | 3002.10.39 | CERA 400 mcg |
+| 3 | 3002.10.39 | CERA 200 mcg |
+| 4 | 3002.10.39 | CERA 100 mcg |
+| 5 | 3002.10.39 | CERA 50 mcg |
+| 12 | 3002.10.38 | Bevacizumab 100 mg |
+| 15 | 3004.90.59 | Docetaxel 20 mg |
+| 16 | 3004.90.59 | Docetaxel 80 mg |
+| 21 | 3004.90.99 | Cisplatina 50 mg |
+| 22 | 3002.10.38 | Rituximab 100 mg |
+| 23 | 3002.10.38 | Rituximab 500 mg |
+| 30 | 3002.10.39 | Tocilizumab 200 mg |
 
 ”.
 
@@ -39,7 +52,33 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p> Item </p><p></p>  </td> <td> <p> NCM/SH </p><p></p>  </td> <td> <p> Medicamentos   e Reagentes Químicos </p><p></p>  </td> </tr><tr><td> <p> 44 </p><p></p>  </td> <td> <p> 3004.31.00 </p><p></p>  </td> <td> <p> Insulina Glargina 100 unidades/ml </p><p></p>  </td> </tr><tr><td> <p> 45 </p><p></p>  </td> <td> <p> 3004.90.99 </p><p></p>  </td> <td> <p> RO4998452 - 2,5 mg </p><p></p>  </td> </tr><tr><td> <p> 46 </p><p></p>  </td> <td> <p> 3004.90.99 </p><p></p>  </td> <td> <p> RO4998452 - 10 mg </p><p></p>  </td> </tr><tr><td> <p> 47 </p><p></p>  </td> <td> <p> 3004.90.99 </p><p></p>  </td> <td> <p> RO4998452 - 20 mg </p><p></p>  </td> </tr><tr><td> <p> 48 </p><p></p>  </td> <td> <p> 3004.90.99 </p><p></p>  </td> <td> <p> RO4998452 ou placebo </p><p></p>  </td> </tr><tr><td> <p> 49 </p><p></p>  </td> <td> <p> 3004.90.99 </p><p></p>  </td> <td> <p> RO4998452 inibidor SGLT2 </p><p></p>  </td> </tr><tr><td> <p> 50 </p><p></p>  </td> <td> <p> 3004.90.39 </p><p></p>  </td> <td> <p> Taspoglutida - 10 mg </p><p></p>  </td> </tr><tr><td> <p> 51 </p><p></p>  </td> <td> <p> 3004.90.39 </p><p></p>  </td> <td> <p> Taspoglutida - 20 mg </p><p></p>  </td> </tr><tr><td> <p> 52 </p><p></p>  </td> <td> <p> 3004.90.39 </p><p></p>  </td> <td> <p> Taspoglutida ou placebo </p><p></p>  </td> </tr><tr><td> <p> 53 </p><p></p>  </td> <td> <p> 3004.90.79 </p><p></p>  </td> <td> <p> Aleglitazar </p><p></p>  </td> </tr><tr><td> <p> 54 </p><p></p>  </td> <td> <p> 3004.90.79 </p><p></p>  </td> <td> <p> RO5072759 - 50 mg </p><p></p>  </td> </tr><tr><td> <p> 55 </p><p></p>  </td> <td> <p> 3004.90.79 </p><p></p>  </td> <td> <p> Pioglitazona - 45 mg </p><p></p>  </td> </tr><tr><td> <p> 56 </p><p></p>  </td> <td> <p> 3004.90.79 </p><p></p>  </td> <td> <p> Pioglitazona - 30 mg </p><p></p>  </td> </tr><tr><td> <p> 57 </p><p></p>  </td> <td> <p> 3004.90.79 </p><p></p>  </td> <td> <p> Pioglitazona ou placebo </p><p></p>  </td> </tr><tr><td> <p> 58 </p><p></p>  </td> <td> <p> 3004.90.99 </p><p></p>  </td> <td> <p> Erlotinib ou placebo </p><p></p>  </td> </tr><tr><td> <p> 59 </p><p></p>  </td> <td> <p> 3004.90.99 </p><p></p>  </td> <td> <p> Erlotinib 150 mg </p><p></p>  </td> </tr><tr><td> <p> 60 </p><p></p>  </td> <td> <p> 3002.10.38 </p><p></p>  </td> <td> <p> Trastuzumab MCC DMI 160 mg liofilisado </p><p></p>  </td> </tr><tr><td> <p> 61 </p><p></p>  </td> <td> <p> 3004.90.79 </p><p></p>  </td> <td> <p> Lapatinib 250 mg </p><p></p>  </td> </tr><tr><td> <p> 62 </p><p></p>  </td> <td> <p> 3002.10.38 </p><p></p>  </td> <td> <p> Trastuzumab 120 mg + rHuPH20 2000 unidades </p><p></p>  </td> </tr><tr><td> <p> 63 </p><p></p>  </td> <td> <p> 3002.10.38 </p><p></p>  </td> <td> <p> Rituximab 1200 mg + rHuPH20 2000 unidades </p><p></p>  </td> </tr><tr><td> <p> 64 </p><p></p>  </td> <td> <p> 3004.90.69 </p><p></p>  </td> <td> <p> Fluorouracil </p><p></p>  </td> </tr><tr><td> <p> 65 </p><p></p>  </td> <td> <p> 3002.10.39 </p><p></p>  </td> <td> <p> Tocilizumab </p><p></p>  </td> </tr><tr><td> <p> 66 </p><p></p>  </td> <td> <p> 3002.10.39 </p><p></p>  </td> <td> <p> Pertuzumab </p><p></p>  </td> </tr><tr><td> <p> 67 </p><p></p>  </td> <td> <p> 3002.10.39 </p><p></p>  </td> <td> <p> Ocrelizumab </p><p></p>  </td> </tr><tr><td> <p> 68 </p><p></p>  </td> <td> <p> 3004.90.99 </p><p></p>  </td> <td> <p> DPP - IV inhibitor </p><p></p>  </td> </tr></tbody></table>
+| Item | NCM/SH | Medicamentos e Reagentes Químicos |
+| --- | --- | --- |
+| 44 | 3004.31.00 | Insulina Glargina 100 unidades/ml |
+| 45 | 3004.90.99 | RO4998452 - 2,5 mg |
+| 46 | 3004.90.99 | RO4998452 - 10 mg |
+| 47 | 3004.90.99 | RO4998452 - 20 mg |
+| 48 | 3004.90.99 | RO4998452 ou placebo |
+| 49 | 3004.90.99 | RO4998452 inibidor SGLT2 |
+| 50 | 3004.90.39 | Taspoglutida - 10 mg |
+| 51 | 3004.90.39 | Taspoglutida - 20 mg |
+| 52 | 3004.90.39 | Taspoglutida ou placebo |
+| 53 | 3004.90.79 | Aleglitazar |
+| 54 | 3004.90.79 | RO5072759 - 50 mg |
+| 55 | 3004.90.79 | Pioglitazona - 45 mg |
+| 56 | 3004.90.79 | Pioglitazona - 30 mg |
+| 57 | 3004.90.79 | Pioglitazona ou placebo |
+| 58 | 3004.90.99 | Erlotinib ou placebo |
+| 59 | 3004.90.99 | Erlotinib 150 mg |
+| 60 | 3002.10.38 | Trastuzumab MCC DMI 160 mg liofilisado |
+| 61 | 3004.90.79 | Lapatinib 250 mg |
+| 62 | 3002.10.38 | Trastuzumab 120 mg + rHuPH20 2000 unidades |
+| 63 | 3002.10.38 | Rituximab 1200 mg + rHuPH20 2000 unidades |
+| 64 | 3004.90.69 | Fluorouracil |
+| 65 | 3002.10.39 | Tocilizumab |
+| 66 | 3002.10.39 | Pertuzumab |
+| 67 | 3002.10.39 | Ocrelizumab |
+| 68 | 3004.90.99 | DPP - IV inhibitor |
 
 “
 
@@ -53,12 +92,14 @@ Na cláusula segunda do Convênio ICMS 90/09, de 25 de setembro de 2009, publica
 
 a) **onde se lê:** “...
 
-<table><tbody><tr><td> <p> 64 </p><p></p>  </td> <td> <p> 3004.90.69 </p><p></p>  </td> <td> <p> Pluorouracil </p><p></p>  </td> </tr></tbody></table>
+| 64 | 3004.90.69 | Pluorouracil |
+| --- | --- | --- |
 
 ...”,
 
 **leia-se:** “...
 
-<table><tbody><tr><td> <p> 64 </p><p></p>  </td> <td> <p> 3004.90.69 </p><p></p>  </td> <td> <p> Fluorouracil </p><p></p>  </td> </tr></tbody></table>
+| 64 | 3004.90.69 | Fluorouracil |
+| --- | --- | --- |
 
 ...”.

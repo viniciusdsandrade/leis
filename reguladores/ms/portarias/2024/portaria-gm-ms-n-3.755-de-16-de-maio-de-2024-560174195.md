@@ -39,4 +39,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código do IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Nº Propostas SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>Tipo SRT</p></td>      <td rowspan="1" colspan="1"><p>Parcela única</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431710</p></td>      <td rowspan="1" colspan="1"><p>Sant'ana do Livramento</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>170802</p></td>      <td rowspan="1" colspan="1"><p>2247917</p></td>      <td rowspan="1" colspan="1"><p>SRT I</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | Código do IBGE | Município | Gestão | Nº Propostas SAIPS | CNES | Tipo SRT | Parcela única |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 431710 | Sant'ana do Livramento | Municipal | 170802 | 2247917 | SRT I | R$ 20.000,00 |

@@ -43,4 +43,6 @@ JOÃO GABARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>150080</p></td><td><p>PA</p></td><td><p>Ananindeua</p></td><td><p>7112831</p></td><td><p>Municipal</p></td><td><p>107634</p></td><td><p>Opção VIII</p></td><td><p>82.03 - QUALIFICAÇÃO UPA 24h - OPÇÃO VIII</p></td><td><p>SIM</p></td><td><p>3.900.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CUSTEIO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | AMAZÔNIA LEGAL | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 150080 | PA | Ananindeua | 7112831 | Municipal | 107634 | Opção VIII | 82.03 - QUALIFICAÇÃO UPA 24h - OPÇÃO VIII | SIM | 3.900.000,00 |

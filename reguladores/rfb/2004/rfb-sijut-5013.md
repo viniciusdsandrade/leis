@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5013/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5013/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5013"
-sha256_texto: "2c25fdc37f35194ec405884a55d4a561f2c7faab07dbdff450dca0ab701a4355"
+sha256_texto: "53914566ae5a71b6508615f263948b093b6a85e64c510253745c04beecbbb682"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 58, de 16 de dezembro de 2004
@@ -35,4 +35,6 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VIGÊNCIA I VS 25/10/2004
 
-<table>   <tbody><tr>    <td>    <p>CLASSE FISCAL</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>     <td>    <p>VIGÊNCIA</p>    </td>    </tr>   <tr>    <td>    <p>I</p>    </td>     <td>    <p>VS</p>    </td>    <td>    <p>25/10/2004</p>    </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VIGÊNCIA |
+| --- | --- | --- |
+| I | VS | 25/10/2004 |

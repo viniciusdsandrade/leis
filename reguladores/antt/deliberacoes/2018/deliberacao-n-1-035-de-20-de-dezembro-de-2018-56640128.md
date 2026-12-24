@@ -31,4 +31,27 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>RAZÃO SOCIAL</strong></p></td><td><p><strong>TAF</strong></p></td><td><p><strong>CNPJ</strong></p></td></tr><tr><td><p>AZEVEDO TURISMO E LOCADORA DE AUTOMÓVEIS LTDA. - ME</p></td><td><p>31.9120</p></td><td><p>05.952.424/0001-70</p></td></tr><tr><td><p>BASÍLIO &amp; BASÍLIO LTDA. ME</p></td><td><p>14.9133</p></td><td><p>08.430.408/0001-05</p></td></tr><tr><td><p>BERNATUR AGÊNCIA DE VIAGENS LTDA. EPP</p></td><td><p>42.2576</p></td><td><p>81.872.673/0001-33</p></td></tr><tr><td><p>COLOMBI VIAGENS E TRANSPORTE EIRELI - ME</p></td><td><p>42.9208</p></td><td><p>21.980.116/0001-04</p></td></tr><tr><td><p>DOMINTUR TRANSPORTADORA TURÍSTICA LTDA.</p></td><td><p>31.9138</p></td><td><p>23.199.564/0001-09</p></td></tr><tr><td><p>EMPRESA DE ÔNIBUS E TURISMO PEDRO ANTÔNIO LTDA.</p></td><td><p>33.5645</p></td><td><p>32.403.537/0001-99</p></td></tr><tr><td><p>FREITAS AUTOLOCADORA DE LAJE DE MURIAÉ LTDA. - ME</p></td><td><p>33.9158</p></td><td><p>09.542.140/0001-66</p></td></tr><tr><td><p>L &amp; J TRANSPORTE RODOVIÁRIO DE PASSAGEIROS LTDA.</p></td><td><p>31.9064</p></td><td><p>18.126.246/0001-70</p></td></tr><tr><td><p>LDL TURISMO EIRELI</p></td><td><p>42.5422</p></td><td><p>02.771.146/0001-66</p></td></tr><tr><td><p>M A AZEVEDO DO VALE EIRELI</p></td><td><p>31.8998</p></td><td><p>17.533.509/0001-00</p></td></tr><tr><td><p>MV MELCHIOR &amp; CIA LTDA.</p></td><td><p>43.1725</p></td><td><p>02.787.510/0001-86</p></td></tr><tr><td><p>OLIVER TRANSPORTE, LOCAÇÃO E TURISMO LTDA. - ME</p></td><td><p>33.6237</p></td><td><p>10.530.485/0001-89</p></td></tr><tr><td><p>PAPA-LÉGUAS TURISMO LTDA.</p></td><td><p>21.6420</p></td><td><p>10.530.257/0001-09</p></td></tr><tr><td><p>RAMOS TRANSPORTES E TURISMO LTDA.</p></td><td><p>31.9097</p></td><td><p>21.158.130/0001-27</p></td></tr><tr><td><p>RTT REINERT TRANSPORTE TURISMO LTDA.</p></td><td><p>42.6968</p></td><td><p>02.552.760/0001-37</p></td></tr><tr><td><p>SILVA TRANSPORTE RODOVIÁRIO EIRELI - ME</p></td><td><p>25.1283</p></td><td><p>24.289.464/0001-28</p></td></tr><tr><td><p>STRIK TURISMO E LOCAÇÃO LTDA. - ME</p></td><td><p>41.4388</p></td><td><p>05.139.490/0001-25</p></td></tr><tr><td><p>TRANSPORTADORA TURÍSTICA TECNOVAN LTDA. - ME</p></td><td><p>33.3178</p></td><td><p>04.368.089/0001-02</p></td></tr><tr><td><p>TRANSPORTES CARDOSO LTDA.</p></td><td><p>31.0673</p></td><td><p>16.969.180/0001-54</p></td></tr><tr><td><p>VEJA BRASIL VIAGENS &amp; TRANSPORTES LTDA. - ME</p></td><td><p>31.1601</p></td><td><p>02.194.755/0001-08</p></td></tr><tr><td><p>YOKOTA TRANSPORTE DE PASSAGEIROS LTDA. - EPP</p></td><td><p>41.9151</p></td><td><p>04.787.874/0001-91</p></td></tr><tr><td><p>ZANG TRANSPORTES LTDA.</p></td><td><p>41.4416</p></td><td><p>04.355.214/0001-31</p></td></tr></table>
+| **RAZÃO SOCIAL** | **TAF** | **CNPJ** |
+| --- | --- | --- |
+| AZEVEDO TURISMO E LOCADORA DE AUTOMÓVEIS LTDA. - ME | 31.9120 | 05.952.424/0001-70 |
+| BASÍLIO &amp; BASÍLIO LTDA. ME | 14.9133 | 08.430.408/0001-05 |
+| BERNATUR AGÊNCIA DE VIAGENS LTDA. EPP | 42.2576 | 81.872.673/0001-33 |
+| COLOMBI VIAGENS E TRANSPORTE EIRELI - ME | 42.9208 | 21.980.116/0001-04 |
+| DOMINTUR TRANSPORTADORA TURÍSTICA LTDA. | 31.9138 | 23.199.564/0001-09 |
+| EMPRESA DE ÔNIBUS E TURISMO PEDRO ANTÔNIO LTDA. | 33.5645 | 32.403.537/0001-99 |
+| FREITAS AUTOLOCADORA DE LAJE DE MURIAÉ LTDA. - ME | 33.9158 | 09.542.140/0001-66 |
+| L &amp; J TRANSPORTE RODOVIÁRIO DE PASSAGEIROS LTDA. | 31.9064 | 18.126.246/0001-70 |
+| LDL TURISMO EIRELI | 42.5422 | 02.771.146/0001-66 |
+| M A AZEVEDO DO VALE EIRELI | 31.8998 | 17.533.509/0001-00 |
+| MV MELCHIOR &amp; CIA LTDA. | 43.1725 | 02.787.510/0001-86 |
+| OLIVER TRANSPORTE, LOCAÇÃO E TURISMO LTDA. - ME | 33.6237 | 10.530.485/0001-89 |
+| PAPA-LÉGUAS TURISMO LTDA. | 21.6420 | 10.530.257/0001-09 |
+| RAMOS TRANSPORTES E TURISMO LTDA. | 31.9097 | 21.158.130/0001-27 |
+| RTT REINERT TRANSPORTE TURISMO LTDA. | 42.6968 | 02.552.760/0001-37 |
+| SILVA TRANSPORTE RODOVIÁRIO EIRELI - ME | 25.1283 | 24.289.464/0001-28 |
+| STRIK TURISMO E LOCAÇÃO LTDA. - ME | 41.4388 | 05.139.490/0001-25 |
+| TRANSPORTADORA TURÍSTICA TECNOVAN LTDA. - ME | 33.3178 | 04.368.089/0001-02 |
+| TRANSPORTES CARDOSO LTDA. | 31.0673 | 16.969.180/0001-54 |
+| VEJA BRASIL VIAGENS &amp; TRANSPORTES LTDA. - ME | 31.1601 | 02.194.755/0001-08 |
+| YOKOTA TRANSPORTE DE PASSAGEIROS LTDA. - EPP | 41.9151 | 04.787.874/0001-91 |
+| ZANG TRANSPORTES LTDA. | 41.4416 | 04.355.214/0001-31 |

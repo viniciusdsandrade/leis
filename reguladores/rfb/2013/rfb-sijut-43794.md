@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43794/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43794/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43794"
-sha256_texto: "db214ea61492eb2d107cf2e13b70278ac142ff78a32db0a2ba78309487b71403"
+sha256_texto: "93796138724ebeed7bb894425699669ba10a941660bf85a481856af539b9e2f4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 39, de 10 de julho de 2013
@@ -41,4 +41,8 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento de IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>49.235.583/0001-29 </p>    </td>    <td>    <p>OMAROLO (SANGRIA) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00</p>    </td>    <td>    <p>M</p>    </td>   </tr>   <tr>    <td>    <p>56.925.019/0001-01 </p>    </td>    <td>    <p>SKARLOFF SEVEN FRUTAS VERMELHAS</p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>56.925.019/0001-01 </p>    </td>    <td>    <p>SKARLOFF SEVEN MAÇÃ VERDE </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>G</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 49.235.583/0001-29 | OMAROLO (SANGRIA) | De 671ml até 1000ml | 2208.90.00 | M |
+| 56.925.019/0001-01 | SKARLOFF SEVEN FRUTAS VERMELHAS | De 671ml até 1000ml | 2206.00.90 | G |
+| 56.925.019/0001-01 | SKARLOFF SEVEN MAÇÃ VERDE | De 671ml até 1000ml | 2206.00.90 | G |

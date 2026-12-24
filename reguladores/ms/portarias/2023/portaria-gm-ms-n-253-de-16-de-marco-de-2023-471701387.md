@@ -39,4 +39,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL INCORPORADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>421010</p></td>      <td rowspan="1" colspan="1"><p>MAFRA</p></td>      <td rowspan="1" colspan="1"><p>CAPS I - GRUPO ESPERANCA CASA AZUL</p></td>      <td rowspan="1" colspan="1"><p>5047102</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 339.660,00</p></td>     </tr>    </tbody>   </table>
+| IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR ANUAL INCORPORADO |
+| --- | --- | --- | --- | --- | --- |
+| 421010 | MAFRA | CAPS I - GRUPO ESPERANCA CASA AZUL | 5047102 | MUNICIPAL | R$ 339.660,00 |

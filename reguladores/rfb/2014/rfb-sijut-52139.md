@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52139/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52139/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52139"
-sha256_texto: "5794f63801e43359ea6d4c4af3c80e14fc53ee057e6d560f4f97958f5969de23"
+sha256_texto: "b7ca044f8c08520f313bd91496b04110b3b3dda35e0f60d952b40a8d5bff4399"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/STM nº 19, de 28 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTA MARIA/RS, tendo em vista a comp
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, a pedido, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme registrado nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DE EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>90.334.574/0001-99</p>    </td>    <td>    <p>TRANSPORTES DE CARGAS CACHOEIRA LTDA - ME</p>    </td>    <td>    <p>11060.720952/2014-69</p>    </td>    <td>    <p>20/02/2014</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 90.334.574/0001-99 | TRANSPORTES DE CARGAS CACHOEIRA LTDA - ME | 11060.720952/2014-69 | 20/02/2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

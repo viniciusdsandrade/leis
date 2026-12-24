@@ -41,7 +41,65 @@ C O N V Ê N I O
 
 **Cláusula terceira** O Anexo único do Convênio ICMS 54/2012 , de 25 de maio de 2012, passa a vigorar acrescido dos seguintes municípios, relativamente ao Estado de Pernambuco:
 
-<table><tbody><tr><td> <p>ESTADO</p> <p>Decreto Estadual</p> <p>Final da vigência</p> </td> <td> <p>MUNICÍPIO</p> </td> </tr><tr><td rowspan="56"> <p>Pernambuco</p> <p>- Decreto nº 38.556, de 23.08.2012</p> <p>- Vigente até 31.12.2012</p> </td> <td> <p>Afogados da Ingazeira </p> </td> </tr><tr><td> <p>Afrânio </p> </td> </tr><tr><td> <p>Araripina </p> </td> </tr><tr><td> <p>Arcoverde </p> </td> </tr><tr><td> <p>Belém do São Francisco </p> </td> </tr><tr><td> <p>Betânia </p> </td> </tr><tr><td> <p>Bodocó </p> </td> </tr><tr><td> <p>Brejinho </p> </td> </tr><tr><td> <p>Cabrobó </p> </td> </tr><tr><td> <p>Calumbi </p> </td> </tr><tr><td> <p>Carnaíba </p> </td> </tr><tr><td> <p>Carnaubeira da Penha </p> </td> </tr><tr><td> <p>Cedro </p> </td> </tr><tr><td> <p>Custódia </p> </td> </tr><tr><td> <p>Dormentes </p> </td> </tr><tr><td> <p>Exu </p> </td> </tr><tr><td> <p>Flores </p> </td> </tr><tr><td> <p>Floresta </p> </td> </tr><tr><td> <p>Granito </p> </td> </tr><tr><td> <p>Ibimirim </p> </td> </tr><tr><td> <p>Iguaracy </p> </td> </tr><tr><td> <p>Inajá </p> </td> </tr><tr><td> <p>Ingazeira </p> </td> </tr><tr><td> <p>Ipubi </p> </td> </tr><tr><td> <p>Itacuruba </p> </td> </tr><tr><td> <p>Itapetim </p> </td> </tr><tr><td> <p>Jatobá </p> </td> </tr><tr><td> <p>Lagoa Grande </p> </td> </tr><tr><td> <p>Manari</p> </td> </tr><tr><td> <p>Mirandiba</p> </td> </tr><tr><td> <p>Moreilândia</p> </td> </tr><tr><td> <p>Orocó</p> </td> </tr><tr><td> <p>Ouricuri</p> </td> </tr><tr><td> <p>Parnamirim</p> </td> </tr><tr><td> <p>Petrolândia</p> </td> </tr><tr><td> <p>Petrolina</p> </td> </tr><tr><td> <p>Quixaba</p> </td> </tr><tr><td> <p>Salgueiro</p> </td> </tr><tr><td> <p>Santa Cruz</p> </td> </tr><tr><td> <p>Santa Cruz da Baixa Verde</p> </td> </tr><tr><td> <p>Santa Filomena</p> </td> </tr><tr><td> <p>Santa Maria da Boa Vista</p> </td> </tr><tr><td> <p>Santa Terezinha</p> </td> </tr><tr><td> <p>São José do Belmonte</p> </td> </tr><tr><td> <p>São José do Egito</p> </td> </tr><tr><td> <p>Serra Talhada</p> </td> </tr><tr><td> <p>Serrita</p> </td> </tr><tr><td> <p>Sertânia</p> </td> </tr><tr><td> <p>Solidão</p> </td> </tr><tr><td> <p>Tabira</p> </td> </tr><tr><td> <p>Tacaratu</p> </td> </tr><tr><td> <p>Terra Nova</p> </td> </tr><tr><td> <p>Trindade</p> </td> </tr><tr><td> <p>Triunfo</p> </td> </tr><tr><td> <p>Tuparetama</p> </td> </tr><tr><td> <p>Verdejante</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ESTADO<br>Decreto Estadual<br>Final da vigência</td><td>MUNICÍPIO</td></tr>
+<tr><td rowspan="56">Pernambuco<br>- Decreto nº 38.556, de 23.08.2012<br>- Vigente até 31.12.2012</td><td>Afogados da Ingazeira</td></tr>
+<tr><td>Afrânio</td></tr>
+<tr><td>Araripina</td></tr>
+<tr><td>Arcoverde</td></tr>
+<tr><td>Belém do São Francisco</td></tr>
+<tr><td>Betânia</td></tr>
+<tr><td>Bodocó</td></tr>
+<tr><td>Brejinho</td></tr>
+<tr><td>Cabrobó</td></tr>
+<tr><td>Calumbi</td></tr>
+<tr><td>Carnaíba</td></tr>
+<tr><td>Carnaubeira da Penha</td></tr>
+<tr><td>Cedro</td></tr>
+<tr><td>Custódia</td></tr>
+<tr><td>Dormentes</td></tr>
+<tr><td>Exu</td></tr>
+<tr><td>Flores</td></tr>
+<tr><td>Floresta</td></tr>
+<tr><td>Granito</td></tr>
+<tr><td>Ibimirim</td></tr>
+<tr><td>Iguaracy</td></tr>
+<tr><td>Inajá</td></tr>
+<tr><td>Ingazeira</td></tr>
+<tr><td>Ipubi</td></tr>
+<tr><td>Itacuruba</td></tr>
+<tr><td>Itapetim</td></tr>
+<tr><td>Jatobá</td></tr>
+<tr><td>Lagoa Grande</td></tr>
+<tr><td>Manari</td></tr>
+<tr><td>Mirandiba</td></tr>
+<tr><td>Moreilândia</td></tr>
+<tr><td>Orocó</td></tr>
+<tr><td>Ouricuri</td></tr>
+<tr><td>Parnamirim</td></tr>
+<tr><td>Petrolândia</td></tr>
+<tr><td>Petrolina</td></tr>
+<tr><td>Quixaba</td></tr>
+<tr><td>Salgueiro</td></tr>
+<tr><td>Santa Cruz</td></tr>
+<tr><td>Santa Cruz da Baixa Verde</td></tr>
+<tr><td>Santa Filomena</td></tr>
+<tr><td>Santa Maria da Boa Vista</td></tr>
+<tr><td>Santa Terezinha</td></tr>
+<tr><td>São José do Belmonte</td></tr>
+<tr><td>São José do Egito</td></tr>
+<tr><td>Serra Talhada</td></tr>
+<tr><td>Serrita</td></tr>
+<tr><td>Sertânia</td></tr>
+<tr><td>Solidão</td></tr>
+<tr><td>Tabira</td></tr>
+<tr><td>Tacaratu</td></tr>
+<tr><td>Terra Nova</td></tr>
+<tr><td>Trindade</td></tr>
+<tr><td>Triunfo</td></tr>
+<tr><td>Tuparetama</td></tr>
+<tr><td>Verdejante</td></tr>
+</table>
 
 **Cláusula quarta** Este convênio entra em vigor na data de sua ratificação nacional, produzindo efeitos a partir do dia 30 de agosto de 2012
 
@@ -53,6 +111,67 @@ No Anexo Único do Convênio ICMS 86/12, de 31 de agosto de 2012, publicado no D
 
 **onde se lê** : “...
 
-<table><tbody><tr><td rowspan="3"> <p>Pernambuco</p> <p>- Decreto nº 38.556, de 23.08.2012</p> <p>- Vigente até 31.12.2012</p> </td> <td> <p>57. Afogados da Ingazeira </p> </td> </tr><tr><td> <p>...</p> </td> </tr><tr><td> <p>112.Verdejante</p> </td> </tr><tr><td colspan="2"> <p>“,</p> <p>  </p><p></p> <p><strong> leia-se: </strong> “...</p> <p>  </p><p></p> </td> </tr><tr><td rowspan="56"> <p>Pernambuco</p> <p>- Decreto nº 38.556, de 23.08.2012</p> <p>- Vigente até 31.12.2012</p> </td> <td> <p>57. Agrestina</p> </td> </tr><tr><td> <p>58. Águas Belas</p> </td> </tr><tr><td> <p>59. Alagoinha</p> </td> </tr><tr><td> <p>60. Altinho</p> </td> </tr><tr><td> <p>61. Angelim</p> </td> </tr><tr><td> <p>62. Belo Jardim</p> </td> </tr><tr><td> <p>63. Bezerros</p> </td> </tr><tr><td> <p>64. Bom Conselho</p> </td> </tr><tr><td> <p>65. Bom Jardim</p> </td> </tr><tr><td> <p>66. Brejão</p> </td> </tr><tr><td> <p>67. Brejo da Madre de Deus</p> </td> </tr><tr><td> <p>68. Buíque</p> </td> </tr><tr><td> <p>69. Cachoeirinha</p> </td> </tr><tr><td> <p>70. Caetés</p> </td> </tr><tr><td> <p>71. Calçado</p> </td> </tr><tr><td> <p>72. Canhotinho</p> </td> </tr><tr><td> <p>73.  Capoeiras</p> </td> </tr><tr><td> <p>74.  Caruaru</p> </td> </tr><tr><td> <p>75.  Casinhas</p> </td> </tr><tr><td> <p>76.  Correntes</p> </td> </tr><tr><td> <p>77.  Cumaru</p> </td> </tr><tr><td> <p>78.  Cupira</p> </td> </tr><tr><td> <p>79.  Frei Miguelinho</p> </td> </tr><tr><td> <p>80.  Garanhuns</p> </td> </tr><tr><td> <p>81.  Iati</p> </td> </tr><tr><td> <p>82.  Ibirajuba</p> </td> </tr><tr><td> <p>83.  Itaíba</p> </td> </tr><tr><td> <p>84.  Jataúba</p> </td> </tr><tr><td> <p>85.  Jucati</p> </td> </tr><tr><td> <p>86.  Jupi</p> </td> </tr><tr><td> <p>87.  Jurema</p> </td> </tr><tr><td> <p>88.  Lagoa do Ouro</p> </td> </tr><tr><td> <p>89.  Lajedo</p> </td> </tr><tr><td> <p>90.  Orobó</p> </td> </tr><tr><td> <p>91.  Panelas</p> </td> </tr><tr><td> <p>92.  Paranatama</p> </td> </tr><tr><td> <p>93.  Passira</p> </td> </tr><tr><td> <p>94.  Pedra</p> </td> </tr><tr><td> <p>95.  Pesqueira</p> </td> </tr><tr><td> <p>96.  Poção</p> </td> </tr><tr><td> <p>97.  Riacho das Almas</p> </td> </tr><tr><td> <p>98.  Salgadinho</p> </td> </tr><tr><td> <p>99.  Saloá</p> </td> </tr><tr><td> <p>100.  Sanharó</p> </td> </tr><tr><td> <p>101.  Santa Cruz do Capibaribe</p> </td> </tr><tr><td> <p>102.  Santa Maria do Cambucá</p> </td> </tr><tr><td> <p>103.  São Bento do Una</p> </td> </tr><tr><td> <p>104.  São Caetano</p> </td> </tr><tr><td> <p>105.  São João</p> </td> </tr><tr><td> <p>106.  Surubim</p> </td> </tr><tr><td> <p>107.  Tacaimbó</p> </td> </tr><tr><td> <p>108.  Taquaritinga do Norte</p> </td> </tr><tr><td> <p>109.  Terezinha</p> </td> </tr><tr><td> <p>110.  Tupanatinga</p> </td> </tr><tr><td> <p>111.  Venturosa</p> </td> </tr><tr><td> <p>112.  Vertentes</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="3">Pernambuco<br>- Decreto nº 38.556, de 23.08.2012<br>- Vigente até 31.12.2012</td><td>57. Afogados da Ingazeira</td></tr>
+<tr><td>...</td></tr>
+<tr><td>112.Verdejante</td></tr>
+<tr><td colspan="2">“,<br><strong>leia-se:</strong> “...</td></tr>
+<tr><td rowspan="56">Pernambuco<br>- Decreto nº 38.556, de 23.08.2012<br>- Vigente até 31.12.2012</td><td>57. Agrestina</td></tr>
+<tr><td>58. Águas Belas</td></tr>
+<tr><td>59. Alagoinha</td></tr>
+<tr><td>60. Altinho</td></tr>
+<tr><td>61. Angelim</td></tr>
+<tr><td>62. Belo Jardim</td></tr>
+<tr><td>63. Bezerros</td></tr>
+<tr><td>64. Bom Conselho</td></tr>
+<tr><td>65. Bom Jardim</td></tr>
+<tr><td>66. Brejão</td></tr>
+<tr><td>67. Brejo da Madre de Deus</td></tr>
+<tr><td>68. Buíque</td></tr>
+<tr><td>69. Cachoeirinha</td></tr>
+<tr><td>70. Caetés</td></tr>
+<tr><td>71. Calçado</td></tr>
+<tr><td>72. Canhotinho</td></tr>
+<tr><td>73. Capoeiras</td></tr>
+<tr><td>74. Caruaru</td></tr>
+<tr><td>75. Casinhas</td></tr>
+<tr><td>76. Correntes</td></tr>
+<tr><td>77. Cumaru</td></tr>
+<tr><td>78. Cupira</td></tr>
+<tr><td>79. Frei Miguelinho</td></tr>
+<tr><td>80. Garanhuns</td></tr>
+<tr><td>81. Iati</td></tr>
+<tr><td>82. Ibirajuba</td></tr>
+<tr><td>83. Itaíba</td></tr>
+<tr><td>84. Jataúba</td></tr>
+<tr><td>85. Jucati</td></tr>
+<tr><td>86. Jupi</td></tr>
+<tr><td>87. Jurema</td></tr>
+<tr><td>88. Lagoa do Ouro</td></tr>
+<tr><td>89. Lajedo</td></tr>
+<tr><td>90. Orobó</td></tr>
+<tr><td>91. Panelas</td></tr>
+<tr><td>92. Paranatama</td></tr>
+<tr><td>93. Passira</td></tr>
+<tr><td>94. Pedra</td></tr>
+<tr><td>95. Pesqueira</td></tr>
+<tr><td>96. Poção</td></tr>
+<tr><td>97. Riacho das Almas</td></tr>
+<tr><td>98. Salgadinho</td></tr>
+<tr><td>99. Saloá</td></tr>
+<tr><td>100. Sanharó</td></tr>
+<tr><td>101. Santa Cruz do Capibaribe</td></tr>
+<tr><td>102. Santa Maria do Cambucá</td></tr>
+<tr><td>103. São Bento do Una</td></tr>
+<tr><td>104. São Caetano</td></tr>
+<tr><td>105. São João</td></tr>
+<tr><td>106. Surubim</td></tr>
+<tr><td>107. Tacaimbó</td></tr>
+<tr><td>108. Taquaritinga do Norte</td></tr>
+<tr><td>109. Terezinha</td></tr>
+<tr><td>110. Tupanatinga</td></tr>
+<tr><td>111. Venturosa</td></tr>
+<tr><td>112. Vertentes</td></tr>
+</table>
 
 ...”.

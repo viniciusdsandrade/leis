@@ -35,7 +35,9 @@ Considerando que a Ação Civil Pública nº 0001867-48.2016.8.19.0071 que trami
 
 **Art. 1º** Ficam desabilitados os leitos psiquiátricos da Clínica Vale do Paraíba - CLIPAVA, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>CGC/ CNPJ</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td><td><p>Quantidade de Leitos</p></td></tr><tr><td><p>RJ</p></td><td><p>Leitos Psiquiatria - 47</p></td><td><p>2272490</p></td><td><p>28.692.606/0001-54</p></td><td><p>Quatis</p></td><td><p>330412</p></td><td><p>Municipal</p></td><td><p>156</p></td></tr></table>
+| UF | Tipo | CNES | CGC/ CNPJ | Município | IBGE | Gestão | Quantidade de Leitos |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Leitos Psiquiatria - 47 | 2272490 | 28.692.606/0001-54 | Quatis | 330412 | Municipal | 156 |
 
 **Art. 2º** O município de Quatis - RJ, através da Comissão Intergestores Bipartite do Estado do Rio de Janeiro, deve informar à Coordenação Geral de Saúde Mental, Álcool e outras Drogas do Ministério da Saúde sobre o destino dos recursos correspondentes ao financiamento do equipamento ora desabilitado, que deverão ser aplicados na sua rede de atenção psicossocial, para homologação ou repactuação, no prazo de 90 (noventa) dias.
 

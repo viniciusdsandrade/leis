@@ -35,12 +35,30 @@ Diretor-Geral Em exercício
 
 ANEXO 1 - ÁREA 03
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Segmento</p></td>      <td rowspan="1" colspan="1"><p>Coord. Leste</p></td>      <td rowspan="1" colspan="1"><p>Coord. Norte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3-01</p></td>      <td rowspan="1" colspan="1"><p>354.722,714</p></td>      <td rowspan="1" colspan="1"><p>7.358.035,816</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3-02</p></td>      <td rowspan="1" colspan="1"><p>354.714,805</p></td>      <td rowspan="1" colspan="1"><p>7.358.072,251</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3-03</p></td>      <td rowspan="1" colspan="1"><p>354.698,732</p></td>      <td rowspan="1" colspan="1"><p>7.358.030,760</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área total (m²)</p></td>      <td rowspan="1" colspan="1"><p>458,0</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Segmento | Coord. Leste | Coord. Norte |
+| --- | --- | --- |
+| 3-01 | 354.722,714 | 7.358.035,816 |
+| 3-02 | 354.714,805 | 7.358.072,251 |
+| 3-03 | 354.698,732 | 7.358.030,760 |
+| Área total (m²) | 458,0 |  |
 
 ANEXO 2 - ÁREA 04
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Segmento</p></td>      <td rowspan="1" colspan="1"><p>Coord. Leste</p></td>      <td rowspan="1" colspan="1"><p>Coord. Norte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4-01</p></td>      <td rowspan="1" colspan="1"><p>354.719,070</p></td>      <td rowspan="1" colspan="1"><p>7.358.082,457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4-02</p></td>      <td rowspan="1" colspan="1"><p>354.772,289</p></td>      <td rowspan="1" colspan="1"><p>7.358.093,169</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4-03</p></td>      <td rowspan="1" colspan="1"><p>354.767,752</p></td>      <td rowspan="1" colspan="1"><p>7.358.115,172</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4-04</p></td>      <td rowspan="1" colspan="1"><p>354.730,921</p></td>      <td rowspan="1" colspan="1"><p>7.358.108,299</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área total (m²)</p></td>      <td rowspan="1" colspan="1"><p>1.057,0</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Segmento | Coord. Leste | Coord. Norte |
+| --- | --- | --- |
+| 4-01 | 354.719,070 | 7.358.082,457 |
+| 4-02 | 354.772,289 | 7.358.093,169 |
+| 4-03 | 354.767,752 | 7.358.115,172 |
+| 4-04 | 354.730,921 | 7.358.108,299 |
+| Área total (m²) | 1.057,0 |  |
 
 ANEXO 3 - ÁREA 06
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Segmento</p></td>      <td rowspan="1" colspan="1"><p>Coord. Leste</p></td>      <td rowspan="1" colspan="1"><p>Coord. Norte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6-01</p></td>      <td rowspan="1" colspan="1"><p>354.957,910</p></td>      <td rowspan="1" colspan="1"><p>7.358.638,053</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6-02</p></td>      <td rowspan="1" colspan="1"><p>354.964,493</p></td>      <td rowspan="1" colspan="1"><p>7.358.640,859</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6-03</p></td>      <td rowspan="1" colspan="1"><p>354.959,077</p></td>      <td rowspan="1" colspan="1"><p>7.358.658,862</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6-04</p></td>      <td rowspan="1" colspan="1"><p>354.953,108</p></td>      <td rowspan="1" colspan="1"><p>7.358.664,775</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6-05</p></td>      <td rowspan="1" colspan="1"><p>354.954,101</p></td>      <td rowspan="1" colspan="1"><p>7.358.644,354</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área total (m²)</p></td>      <td rowspan="1" colspan="1"><p>127,0</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Segmento | Coord. Leste | Coord. Norte |
+| --- | --- | --- |
+| 6-01 | 354.957,910 | 7.358.638,053 |
+| 6-02 | 354.964,493 | 7.358.640,859 |
+| 6-03 | 354.959,077 | 7.358.658,862 |
+| 6-04 | 354.953,108 | 7.358.664,775 |
+| 6-05 | 354.954,101 | 7.358.644,354 |
+| Área total (m²) | 127,0 |  |

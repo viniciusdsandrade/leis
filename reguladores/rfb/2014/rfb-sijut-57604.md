@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57604/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57604/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57604"
-sha256_texto: "4e84599c4de33ea16a68e1cfbd524c2fd94eb3903f2159091d14fd39d492fcee"
+sha256_texto: "de5df2e7c672f26bd8eaed588f62bcbd7306ee6a7911c3b0918823323633dc09"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 24, de 22 de outubro de 2014
@@ -25,7 +25,15 @@ O Delegado da Receita Federal do Brasil em Natal-RN, no uso da atribuição que 
 
 **Art. 1º** Os produtos relacionados neste Ato Declaratório Executivo (ADE), para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI) de que trata o art. 1º da Lei nº 7.798, de 10 de julho de 1989, passam a serem classificados conforme os seguintes enquadramentos:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade  			(mililitros)</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  		<td>  			<p>Enquadramento  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.736.825/0001-20</p>  		</td>  		<td>  			<p>MARIA  			BOA</p>  		</td>  		<td>  			<p>De  			1 a 180 ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.736.825/0001-20</p>  		</td>  		<td>  			<p>MARIA  			BOA</p>  		</td>  		<td>  			<p>De  			181 a 375 ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.736.825/0001-20</p>  		</td>  		<td>  			<p>MARIA  			BOA</p>  		</td>  		<td>  			<p>De  			376 até 670 ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.736.825/0001-20</p>  		</td>  		<td>  			<p>MARIA  			BOA</p>  		</td>  		<td>  			<p>De  			376 até 670 ml</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.736.825/0001-20</p>  		</td>  		<td>  			<p>MUCAMBO</p>  		</td>  		<td>  			<p>De  			1 a 180 ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.736.825/0001-20</p>  		</td>  		<td>  			<p>MUCAMBO</p>  		</td>  		<td>  			<p>De  			181 a 375 ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.736.825/0001-20</p>  		</td>  		<td>  			<p>MUCAMBO</p>  		</td>  		<td>  			<p>De  			671 até 1000 ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  </table>
+| CNPJ | Marca Comercial | Capacidade (mililitros) | Código TIPI | Enquadramento (letra) |
+| --- | --- | --- | --- | --- |
+| 04.736.825/0001-20 | MARIA BOA | De 1 a 180 ml | 2208.40.00 | G |
+| 04.736.825/0001-20 | MARIA BOA | De 181 a 375 ml | 2208.40.00 | K |
+| 04.736.825/0001-20 | MARIA BOA | De 376 até 670 ml | 2208.40.00 | N |
+| 04.736.825/0001-20 | MARIA BOA | De 376 até 670 ml | 2208.70.00 | M |
+| 04.736.825/0001-20 | MUCAMBO | De 1 a 180 ml | 2208.40.00 | G |
+| 04.736.825/0001-20 | MUCAMBO | De 181 a 375 ml | 2208.40.00 | K |
+| 04.736.825/0001-20 | MUCAMBO | De 671 até 1000 ml | 2208.40.00 | Q |
 
 **Art. 2º** As classes de enquadramentos previstas neste ADE, salvo nos casos expressamente definidos, referem-se aos produtos comercializados somente em vasilhame do tipo não retornável.
 

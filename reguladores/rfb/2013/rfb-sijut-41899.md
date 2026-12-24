@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41899/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41899/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41899"
-sha256_texto: "8f93adb2fcaae1896ff1112e5a666f3942e9793e1cf433b5770cf3c3cb034d72"
+sha256_texto: "f7449b02d03f3dfccdccfcb3ba5543bafad1cfc8ace9f405151dc0f6902bc9ad"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 2, de 13 de maio de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no us
 
 **Art. 1º.** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11077.720.204/2013-16 </p>    </td>    <td>    <p>Ricardo Machado Damasceno </p>    </td>    <td>    <p>021.076.150-47 </p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11077.720.204/2013-16 | Ricardo Machado Damasceno | 021.076.150-47 |
 
 **Art. 2º.** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

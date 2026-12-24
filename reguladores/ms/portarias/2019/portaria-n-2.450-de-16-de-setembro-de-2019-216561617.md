@@ -53,8 +53,96 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Municípios</p> 			</td> 			<td> 			<p>VALOR R$</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>292740</p> 			</td> 			<td> 			<p>Salvador</p> 			</td> 			<td> 			<p>859.687,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DF</p> 			</td> 			<td> 			<p>530010</p> 			</td> 			<td> 			<p>Brasília</p> 			</td> 			<td> 			<p>631.529,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ES</p> 			</td> 			<td> 			<p>320130</p> 			</td> 			<td> 			<p>Cariacica</p> 			</td> 			<td> 			<p>125.707,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>520060</p> 			</td> 			<td> 			<p>Alto Paraíso de Goiás</p> 			</td> 			<td> 			<p>4.558,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>211300</p> 			</td> 			<td> 			<p>Vitorino Freire</p> 			</td> 			<td> 			<p>14.362,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>261160</p> 			</td> 			<td> 			<p>Recife</p> 			</td> 			<td> 			<p>523.194,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>260410</p> 			</td> 			<td> 			<p>Caruaru</p> 			</td> 			<td> 			<p>104.834,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>261500</p> 			</td> 			<td> 			<p>Taquaritinga do Norte</p> 			</td> 			<td> 			<p>6.203,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>220213</p> 			</td> 			<td> 			<p>Campo Grande do Piauí</p> 			</td> 			<td> 			<p>1.581,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PR</p> 			</td> 			<td> 			<p>410400</p> 			</td> 			<td> 			<p>Campina Grande do Sul</p> 			</td> 			<td> 			<p>7.293,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>330170</p> 			</td> 			<td> 			<p>Duque de Caxias</p> 			</td> 			<td> 			<p>257.363,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>330380</p> 			</td> 			<td> 			<p>Paraty</p> 			</td> 			<td> 			<p>11.196,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>330455</p> 			</td> 			<td> 			<p>Rio de janeiro</p> 			</td> 			<td> 			<p>1.773.028,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>330510</p> 			</td> 			<td> 			<p>São João de Meriti</p> 			</td> 			<td> 			<p>132.258,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>330320</p> 			</td> 			<td> 			<p>Nilópolis</p> 			</td> 			<td> 			<p>43.479,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RN</p> 			</td> 			<td> 			<p>240810</p> 			</td> 			<td> 			<p>Natal</p> 			</td> 			<td> 			<p>265.479,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SC</p> 			</td> 			<td> 			<p>420540</p> 			</td> 			<td> 			<p>Florianópolis</p> 			</td> 			<td> 			<p>95.597,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SE</p> 			</td> 			<td> 			<p>280210</p> 			</td> 			<td> 			<p>Estância</p> 			</td> 			<td> 			<p>19.763,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>350160</p> 			</td> 			<td> 			<p>Americana</p> 			</td> 			<td> 			<p>34.717,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>350275</p> 			</td> 			<td> 			<p>Araçariguama</p> 			</td> 			<td> 			<p>2.432,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>350380</p> 			</td> 			<td> 			<p>Artur Nogueira</p> 			</td> 			<td> 			<p>7.777,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>350600</p> 			</td> 			<td> 			<p>Bauru</p> 			</td> 			<td> 			<p>65.284,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>350650</p> 			</td> 			<td> 			<p>Birigui</p> 			</td> 			<td> 			<p>17.728,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>350920</p> 			</td> 			<td> 			<p>Cajamar</p> 			</td> 			<td> 			<p>12.402,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>351110</p> 			</td> 			<td> 			<p>Catanduva</p> 			</td> 			<td> 			<p>18.049,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>351300</p> 			</td> 			<td> 			<p>Cotia</p> 			</td> 			<td> 			<p>35.936,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>351510</p> 			</td> 			<td> 			<p>Embu-Guaçu</p> 			</td> 			<td> 			<p>10.765,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>351520</p> 			</td> 			<td> 			<p>Estrela d'Oeste</p> 			</td> 			<td> 			<p>1.172,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>351570</p> 			</td> 			<td> 			<p>Ferraz de Vasconcelos</p> 			</td> 			<td> 			<p>31.296,24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>351620</p> 			</td> 			<td> 			<p>Franca</p> 			</td> 			<td> 			<p>54.310,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>351640</p> 			</td> 			<td> 			<p>Franco da Rocha</p> 			</td> 			<td> 			<p>25.510,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>351830</p> 			</td> 			<td> 			<p>Guararema</p> 			</td> 			<td> 			<p>4.419,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>351840</p> 			</td> 			<td> 			<p>Guaratinguetá</p> 			</td> 			<td> 			<p>17.490,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352210</p> 			</td> 			<td> 			<p>Itanhaém</p> 			</td> 			<td> 			<p>13.667,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352220</p> 			</td> 			<td> 			<p>Itapecerica da Serra</p> 			</td> 			<td> 			<p>28.493,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352230</p> 			</td> 			<td> 			<p>Itapetininga</p> 			</td> 			<td> 			<p>25.361,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352250</p> 			</td> 			<td> 			<p>Itapevi</p> 			</td> 			<td> 			<p>43.753,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352390</p> 			</td> 			<td> 			<p>Itu</p> 			</td> 			<td> 			<p>25.679,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352400</p> 			</td> 			<td> 			<p>Itupeva</p> 			</td> 			<td> 			<p>6.509,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352440</p> 			</td> 			<td> 			<p>Jacareí</p> 			</td> 			<td> 			<p>33.111,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352470</p> 			</td> 			<td> 			<p>Jaguariúna</p> 			</td> 			<td> 			<p>7.833,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352500</p> 			</td> 			<td> 			<p>Jandira</p> 			</td> 			<td> 			<p>24.916,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352560</p> 			</td> 			<td> 			<p>João Ramalho</p> 			</td> 			<td> 			<p>1.312,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352570</p> 			</td> 			<td> 			<p>Jose Bonifácio</p> 			</td> 			<td> 			<p>4.275,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352730</p> 			</td> 			<td> 			<p>Louveira</p> 			</td> 			<td> 			<p>6.025,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352820</p> 			</td> 			<td> 			<p>Macedônia</p> 			</td> 			<td> 			<p>1.085,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352900</p> 			</td> 			<td> 			<p>Marília</p> 			</td> 			<td> 			<p>37.049,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>352960</p> 			</td> 			<td> 			<p>Meridiano</p> 			</td> 			<td> 			<p>1.148,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>353390</p> 			</td> 			<td> 			<p>Olímpia</p> 			</td> 			<td> 			<p>7.250,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>353650</p> 			</td> 			<td> 			<p>Paulínia</p> 			</td> 			<td> 			<p>14.244,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>353720</p> 			</td> 			<td> 			<p>Pedro de Toledo</p> 			</td> 			<td> 			<p>1.120,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>353730</p> 			</td> 			<td> 			<p>Penápolis</p> 			</td> 			<td> 			<p>9.483,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>353780</p> 			</td> 			<td> 			<p>Piedade</p> 			</td> 			<td> 			<p>6.365,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>353800</p> 			</td> 			<td> 			<p>Pindamonhangaba</p> 			</td> 			<td> 			<p>24.470,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>353860</p> 			</td> 			<td> 			<p>Piracaia</p> 			</td> 			<td> 			<p>3.011,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>353930</p> 			</td> 			<td> 			<p>Pirassununga</p> 			</td> 			<td> 			<p>8.661,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>353980</p> 			</td> 			<td> 			<p>Poá</p> 			</td> 			<td> 			<p>18.644,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>354130</p> 			</td> 			<td> 			<p>Presidente Epitácio</p> 			</td> 			<td> 			<p>6.417,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>354150</p> 			</td> 			<td> 			<p>Presidente Venceslau</p> 			</td> 			<td> 			<p>5.702,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>354410</p> 			</td> 			<td> 			<p>Rio Grande da Serra</p> 			</td> 			<td> 			<p>7.974,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>354680</p> 			</td> 			<td> 			<p>Santa Isabel</p> 			</td> 			<td> 			<p>8.597,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>354730</p> 			</td> 			<td> 			<p>Santana de Parnaíba</p> 			</td> 			<td> 			<p>19.753,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>354890</p> 			</td> 			<td> 			<p>São Carlos</p> 			</td> 			<td> 			<p>31.127,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>355170</p> 			</td> 			<td> 			<p>Sertãozinho</p> 			</td> 			<td> 			<p>16.972,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>355220</p> 			</td> 			<td> 			<p>Sorocaba</p> 			</td> 			<td> 			<p>102.780,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>355250</p> 			</td> 			<td> 			<p>Suzano</p> 			</td> 			<td> 			<p>46.134,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>355370</p> 			</td> 			<td> 			<p>Taquaritinga</p> 			</td> 			<td> 			<p>6.871,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>355410</p> 			</td> 			<td> 			<p>Taubaté</p> 			</td> 			<td> 			<p>47.522,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>355670</p> 			</td> 			<td> 			<p>Vinhedo</p> 			</td> 			<td> 			<p>10.572,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TOTAL</p> 			</td> 			<td> 			<p>5.880.318,60</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Municípios</td><td>VALOR R$</td></tr>
+<tr><td>BA</td><td>292740</td><td>Salvador</td><td>859.687,40</td></tr>
+<tr><td>DF</td><td>530010</td><td>Brasília</td><td>631.529,46</td></tr>
+<tr><td>ES</td><td>320130</td><td>Cariacica</td><td>125.707,23</td></tr>
+<tr><td>GO</td><td>520060</td><td>Alto Paraíso de Goiás</td><td>4.558,28</td></tr>
+<tr><td>MA</td><td>211300</td><td>Vitorino Freire</td><td>14.362,45</td></tr>
+<tr><td>PE</td><td>261160</td><td>Recife</td><td>523.194,89</td></tr>
+<tr><td>PE</td><td>260410</td><td>Caruaru</td><td>104.834,40</td></tr>
+<tr><td>PE</td><td>261500</td><td>Taquaritinga do Norte</td><td>6.203,26</td></tr>
+<tr><td>PI</td><td>220213</td><td>Campo Grande do Piauí</td><td>1.581,77</td></tr>
+<tr><td>PR</td><td>410400</td><td>Campina Grande do Sul</td><td>7.293,94</td></tr>
+<tr><td>RJ</td><td>330170</td><td>Duque de Caxias</td><td>257.363,68</td></tr>
+<tr><td>RJ</td><td>330380</td><td>Paraty</td><td>11.196,64</td></tr>
+<tr><td>RJ</td><td>330455</td><td>Rio de janeiro</td><td>1.773.028,32</td></tr>
+<tr><td>RJ</td><td>330510</td><td>São João de Meriti</td><td>132.258,56</td></tr>
+<tr><td>RJ</td><td>330320</td><td>Nilópolis</td><td>43.479,52</td></tr>
+<tr><td>RN</td><td>240810</td><td>Natal</td><td>265.479,50</td></tr>
+<tr><td>SC</td><td>420540</td><td>Florianópolis</td><td>95.597,81</td></tr>
+<tr><td>SE</td><td>280210</td><td>Estância</td><td>19.763,52</td></tr>
+<tr><td>SP</td><td>350160</td><td>Americana</td><td>34.717,96</td></tr>
+<tr><td>SP</td><td>350275</td><td>Araçariguama</td><td>2.432,72</td></tr>
+<tr><td>SP</td><td>350380</td><td>Artur Nogueira</td><td>7.777,80</td></tr>
+<tr><td>SP</td><td>350600</td><td>Bauru</td><td>65.284,16</td></tr>
+<tr><td>SP</td><td>350650</td><td>Birigui</td><td>17.728,94</td></tr>
+<tr><td>SP</td><td>350920</td><td>Cajamar</td><td>12.402,93</td></tr>
+<tr><td>SP</td><td>351110</td><td>Catanduva</td><td>18.049,34</td></tr>
+<tr><td>SP</td><td>351300</td><td>Cotia</td><td>35.936,15</td></tr>
+<tr><td>SP</td><td>351510</td><td>Embu-Guaçu</td><td>10.765,94</td></tr>
+<tr><td>SP</td><td>351520</td><td>Estrela d'Oeste</td><td>1.172,67</td></tr>
+<tr><td>SP</td><td>351570</td><td>Ferraz de Vasconcelos</td><td>31.296,24</td></tr>
+<tr><td>SP</td><td>351620</td><td>Franca</td><td>54.310,50</td></tr>
+<tr><td>SP</td><td>351640</td><td>Franco da Rocha</td><td>25.510,12</td></tr>
+<tr><td>SP</td><td>351830</td><td>Guararema</td><td>4.419,56</td></tr>
+<tr><td>SP</td><td>351840</td><td>Guaratinguetá</td><td>17.490,00</td></tr>
+<tr><td>SP</td><td>352210</td><td>Itanhaém</td><td>13.667,94</td></tr>
+<tr><td>SP</td><td>352220</td><td>Itapecerica da Serra</td><td>28.493,64</td></tr>
+<tr><td>SP</td><td>352230</td><td>Itapetininga</td><td>25.361,76</td></tr>
+<tr><td>SP</td><td>352250</td><td>Itapevi</td><td>43.753,48</td></tr>
+<tr><td>SP</td><td>352390</td><td>Itu</td><td>25.679,40</td></tr>
+<tr><td>SP</td><td>352400</td><td>Itupeva</td><td>6.509,50</td></tr>
+<tr><td>SP</td><td>352440</td><td>Jacareí</td><td>33.111,00</td></tr>
+<tr><td>SP</td><td>352470</td><td>Jaguariúna</td><td>7.833,60</td></tr>
+<tr><td>SP</td><td>352500</td><td>Jandira</td><td>24.916,97</td></tr>
+<tr><td>SP</td><td>352560</td><td>João Ramalho</td><td>1.312,15</td></tr>
+<tr><td>SP</td><td>352570</td><td>Jose Bonifácio</td><td>4.275,37</td></tr>
+<tr><td>SP</td><td>352730</td><td>Louveira</td><td>6.025,87</td></tr>
+<tr><td>SP</td><td>352820</td><td>Macedônia</td><td>1.085,36</td></tr>
+<tr><td>SP</td><td>352900</td><td>Marília</td><td>37.049,75</td></tr>
+<tr><td>SP</td><td>352960</td><td>Meridiano</td><td>1.148,26</td></tr>
+<tr><td>SP</td><td>353390</td><td>Olímpia</td><td>7.250,33</td></tr>
+<tr><td>SP</td><td>353650</td><td>Paulínia</td><td>14.244,60</td></tr>
+<tr><td>SP</td><td>353720</td><td>Pedro de Toledo</td><td>1.120,48</td></tr>
+<tr><td>SP</td><td>353730</td><td>Penápolis</td><td>9.483,48</td></tr>
+<tr><td>SP</td><td>353780</td><td>Piedade</td><td>6.365,68</td></tr>
+<tr><td>SP</td><td>353800</td><td>Pindamonhangaba</td><td>24.470,40</td></tr>
+<tr><td>SP</td><td>353860</td><td>Piracaia</td><td>3.011,29</td></tr>
+<tr><td>SP</td><td>353930</td><td>Pirassununga</td><td>8.661,60</td></tr>
+<tr><td>SP</td><td>353980</td><td>Poá</td><td>18.644,78</td></tr>
+<tr><td>SP</td><td>354130</td><td>Presidente Epitácio</td><td>6.417,00</td></tr>
+<tr><td>SP</td><td>354150</td><td>Presidente Venceslau</td><td>5.702,86</td></tr>
+<tr><td>SP</td><td>354410</td><td>Rio Grande da Serra</td><td>7.974,61</td></tr>
+<tr><td>SP</td><td>354680</td><td>Santa Isabel</td><td>8.597,48</td></tr>
+<tr><td>SP</td><td>354730</td><td>Santana de Parnaíba</td><td>19.753,43</td></tr>
+<tr><td>SP</td><td>354890</td><td>São Carlos</td><td>31.127,38</td></tr>
+<tr><td>SP</td><td>355170</td><td>Sertãozinho</td><td>16.972,92</td></tr>
+<tr><td>SP</td><td>355220</td><td>Sorocaba</td><td>102.780,43</td></tr>
+<tr><td>SP</td><td>355250</td><td>Suzano</td><td>46.134,94</td></tr>
+<tr><td>SP</td><td>355370</td><td>Taquaritinga</td><td>6.871,04</td></tr>
+<tr><td>SP</td><td>355410</td><td>Taubaté</td><td>47.522,16</td></tr>
+<tr><td>SP</td><td>355670</td><td>Vinhedo</td><td>10.572,00</td></tr>
+<tr><td colspan="3">TOTAL</td><td>5.880.318,60</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>Código</p> 			</td> 			<td> 			<p>Ente Federado</p> 			</td> 			<td> 			<p>Valor</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>290000</p> 			</td> 			<td> 			<p>SES/SP</p> 			</td> 			<td> 			<p>950.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ES</p> 			</td> 			<td> 			<p>320000</p> 			</td> 			<td> 			<p>SES/ES</p> 			</td> 			<td> 			<p>200.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>520000</p> 			</td> 			<td> 			<p>SES/GO</p> 			</td> 			<td> 			<p>260.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>210000</p> 			</td> 			<td> 			<p>SES/MA</p> 			</td> 			<td> 			<p>600.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>260000</p> 			</td> 			<td> 			<p>SES/PE</p> 			</td> 			<td> 			<p>700.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>220000</p> 			</td> 			<td> 			<p>SES/PI</p> 			</td> 			<td> 			<p>150.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PR</p> 			</td> 			<td> 			<p>410000</p> 			</td> 			<td> 			<p>SES/PR</p> 			</td> 			<td> 			<p>400.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>330000</p> 			</td> 			<td> 			<p>SES/RJ</p> 			</td> 			<td> 			<p>800.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RN</p> 			</td> 			<td> 			<p>240000</p> 			</td> 			<td> 			<p>SES/RN</p> 			</td> 			<td> 			<p>200.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SC</p> 			</td> 			<td> 			<p>420000</p> 			</td> 			<td> 			<p>SES/SC</p> 			</td> 			<td> 			<p>230.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SE</p> 			</td> 			<td> 			<p>280000</p> 			</td> 			<td> 			<p>SES/SE</p> 			</td> 			<td> 			<p>150.000,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TOTAL</p> 			</td> 			<td> 			<p>4.640.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>Código</td><td>Ente Federado</td><td>Valor</td></tr>
+<tr><td>BA</td><td>290000</td><td>SES/SP</td><td>950.000,00</td></tr>
+<tr><td>ES</td><td>320000</td><td>SES/ES</td><td>200.000,00</td></tr>
+<tr><td>GO</td><td>520000</td><td>SES/GO</td><td>260.000,00</td></tr>
+<tr><td>MA</td><td>210000</td><td>SES/MA</td><td>600.000,00</td></tr>
+<tr><td>PE</td><td>260000</td><td>SES/PE</td><td>700.000,00</td></tr>
+<tr><td>PI</td><td>220000</td><td>SES/PI</td><td>150.000,00</td></tr>
+<tr><td>PR</td><td>410000</td><td>SES/PR</td><td>400.000,00</td></tr>
+<tr><td>RJ</td><td>330000</td><td>SES/RJ</td><td>800.000,00</td></tr>
+<tr><td>RN</td><td>240000</td><td>SES/RN</td><td>200.000,00</td></tr>
+<tr><td>SC</td><td>420000</td><td>SES/SC</td><td>230.000,00</td></tr>
+<tr><td>SE</td><td>280000</td><td>SES/SE</td><td>150.000,00</td></tr>
+<tr><td colspan="3">TOTAL</td><td>4.640.000,00</td></tr>
+</table>

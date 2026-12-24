@@ -67,7 +67,18 @@ Os valores unitários de referência para celebração de parcerias no âmbito d
 
 Tabela 1: Valor unitário de referência da tecnologia (considerando a alíquota máxima do ISSQN)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Valor Unitário de Referência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alagoas</p></td>      <td rowspan="1" colspan="1"><p>80.433,81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>79.934,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>76.508,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>85.333,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>86.079,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>80.246,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>81.255,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>81.388,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>80.059,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sergipe</p></td>      <td rowspan="1" colspan="1"><p>73.641,99</p></td>     </tr>    </tbody>   </table>
+| UF | Valor Unitário de Referência |
+| --- | --- |
+| Alagoas | 80.433,81 |
+| Bahia | 79.934,18 |
+| Ceará | 76.508,34 |
+| Maranhão | 85.333,28 |
+| Minas Gerais | 86.079,08 |
+| Paraíba | 80.246,85 |
+| Pernambuco | 81.255,68 |
+| Piauí | 81.388,72 |
+| Rio Grande do Norte | 80.059,68 |
+| Sergipe | 73.641,99 |
 
 Os valores unitários de referência da tecnologia incluem recursos para adimplemento do Imposto Sobre Serviços de Qualquer Natureza (ISSQN) e, com vistas à garantia da exequibilidade nos diferentes municípios, preveem a exação fiscal mais onerosa possível - alíquota máxima de 5% e base de cálculo aferida sem deduções, sendo que a definição dos valores unitários efetivos a serem estabelecidos nos editais de chamada pública e nos contratos celebrados deve considerar a exação efetiva do ISS a qual cada entidade executora está submetida.
 

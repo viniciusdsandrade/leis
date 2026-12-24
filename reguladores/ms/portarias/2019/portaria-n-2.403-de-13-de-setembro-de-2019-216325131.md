@@ -45,4 +45,9 @@ JOÃO GABBARDO DOS REIS
 
 UNIDADE MÓVEL (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>DESCRIÇÃO</p></td><td><p>PORTARIA HABILITAÇÃO EM CUSTEIO</p></td><td><p>GESTÃO</p></td><td><p>VALOR ANUAL DO REPASSE DO CUSTEIO DA HABILITAÇÃO R$</p></td><td><p>VALOR ANUAL DO REPASSE A SER SUSPENSO R$</p></td></tr><tr><td><p>RS</p></td><td><p></p><p>Taquara</p><p></p></td><td><p>432120</p></td><td><p>7842953</p></td><td><p>USA</p></td><td><p>Portaria nº 2.957/GM/MS, de 25 de novembro de 2009</p></td><td><p>Municipal</p></td><td><p>462.000,00</p></td><td><p>462.000,00</p></td></tr><tr><td><p>RS</p></td><td><p></p><p>Taquara</p><p></p></td><td><p>432120</p></td><td><p>7842120</p></td><td><p>USB</p></td><td><p>Portaria nº 2.957/GM/MS, de 25 de novembro de 2009</p></td><td><p>Municipal</p></td><td><p>157.500,00</p></td><td><p>157.500,00</p></td></tr><tr><td><p>RS</p></td><td><p></p><p>Taquara</p><p></p></td><td><p>432120</p></td><td><p>7763824</p></td><td><p>MOTO</p></td><td><p>Portaria nº 3.278/GM/MS, de 29 de dezembro de 2016</p></td><td><p>Municipal</p></td><td><p>84.000,00</p></td><td><p>84.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | DESCRIÇÃO | PORTARIA HABILITAÇÃO EM CUSTEIO | GESTÃO | VALOR ANUAL DO REPASSE DO CUSTEIO DA HABILITAÇÃO R$ | VALOR ANUAL DO REPASSE A SER SUSPENSO R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Taquara | 432120 | 7842953 | USA | Portaria nº 2.957/GM/MS, de 25 de novembro de 2009 | Municipal | 462.000,00 | 462.000,00 |
+| RS | Taquara | 432120 | 7842120 | USB | Portaria nº 2.957/GM/MS, de 25 de novembro de 2009 | Municipal | 157.500,00 | 157.500,00 |
+| RS | Taquara | 432120 | 7763824 | MOTO | Portaria nº 3.278/GM/MS, de 29 de dezembro de 2016 | Municipal | 84.000,00 | 84.000,00 |
+| TOTAL |  |  |  |  |  |  |  |  |

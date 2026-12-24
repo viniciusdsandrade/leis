@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59773/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59773/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59773"
-sha256_texto: "7e9a31fe0dad574de0aaf294e7ac5c8898706ab6c12ab1455dddf623d2fcb52b"
+sha256_texto: "37bf073bd8040aaf448b27814d5302ad3254265a049804f9c727ec9d449ca87d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 32, de 24 de dezembro de 2014
@@ -27,7 +27,9 @@ O Delegado da Receita Federal do Brasil em Natal-RN, no uso da atribuição que 
 
 . GINGA IND E COM DE IMP E EXP DE BEBIDAS LTDA - CNPJ: 10.677.757/0001-78
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Capacidade</p>  				<p>(mililitros)</p>  			</td>  			<td>  				<p>Código  				TIPI</p>  			</td>  			<td>  				<p>Enquadramento</p>  				<p>(letra)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CANINHA  				10  (Recipiente não retornável)</p>  			</td>  			<td>  				<p>De  				671 a 1000 ml</p>  			</td>  			<td>  				<p>22.08.40.03</p>  			</td>  			<td>  				<p>J</p>  			</td>  		</tr>  	</table>
+| Marca Comercial | Capacidade<br>(mililitros) | Código TIPI | Enquadramento<br>(letra) |
+| --- | --- | --- | --- |
+| CANINHA 10 (Recipiente não retornável) | De 671 a 1000 ml | 22.08.40.03 | J |
 
 **Art. 2º** As classes de enquadramento previstas neste ADE, salvo nos casos expressamente definidos, referem-se a produtos comercializados em qualquer tipo de vasilhame.
 

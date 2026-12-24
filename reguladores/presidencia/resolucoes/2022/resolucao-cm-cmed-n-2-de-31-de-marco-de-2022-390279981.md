@@ -55,7 +55,14 @@ III - Nível 3: 10,89% (dez inteiros e oitenta e nove centésimos por cento).
 
 **Art. 5º** O Preço Máximo ao Consumidor (PMC) será obtido por meio da divisão do Preço Fábrica (PF) pelos fatores constantes da tabela abaixo, observadas as cargas tributárias do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual, Intermunicipal e de Comunicação (ICMS) praticadas nos Estados de destino e a incidência da contribuição ao Programa de Integração Social (PIS), ao Programa de Formação do Patrimônio do Servidor Público (PASEP) e da Contribuição para Financiamento da Seguridade Social (COFINS), conforme o disposto na Lei nº 10.147, de 21 de dezembro de 2000.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ICMS</p></td>      <td rowspan="1" colspan="1"><p>Lista Positiva</p></td>      <td rowspan="1" colspan="1"><p>Lista Negativa</p></td>      <td rowspan="1" colspan="1"><p>Lista Neutra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>0,723358</p></td>      <td rowspan="1" colspan="1"><p>0,745454</p></td>      <td rowspan="1" colspan="1"><p>0,740214</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12%</p></td>      <td rowspan="1" colspan="1"><p>0,723358</p></td>      <td rowspan="1" colspan="1"><p>0,748624</p></td>      <td rowspan="1" colspan="1"><p>0,742604</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17%</p></td>      <td rowspan="1" colspan="1"><p>0,723358</p></td>      <td rowspan="1" colspan="1"><p>0,750230</p></td>      <td rowspan="1" colspan="1"><p>0,743812</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17,5%</p></td>      <td rowspan="1" colspan="1"><p>0,723358</p></td>      <td rowspan="1" colspan="1"><p>0,750402</p></td>      <td rowspan="1" colspan="1"><p>0,743942</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18%</p></td>      <td rowspan="1" colspan="1"><p>0,723358</p></td>      <td rowspan="1" colspan="1"><p>0,750577</p></td>      <td rowspan="1" colspan="1"><p>0,744072</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20%</p></td>      <td rowspan="1" colspan="1"><p>0,723358</p></td>      <td rowspan="1" colspan="1"><p>0,751296</p></td>      <td rowspan="1" colspan="1"><p>0,744613</p></td>     </tr>    </tbody>   </table>
+| ICMS | Lista Positiva | Lista Negativa | Lista Neutra |
+| --- | --- | --- | --- |
+| 0% | 0,723358 | 0,745454 | 0,740214 |
+| 12% | 0,723358 | 0,748624 | 0,742604 |
+| 17% | 0,723358 | 0,750230 | 0,743812 |
+| 17,5% | 0,723358 | 0,750402 | 0,743942 |
+| 18% | 0,723358 | 0,750577 | 0,744072 |
+| 20% | 0,723358 | 0,751296 | 0,744613 |
 
 **Parágrafo único.** Nos Estados de destino onde a carga tributária do ICMS for diferente das previstas na tabela acima, o Preço Máximo ao Consumidor (PMC) deverá ser calculado de acordo com os fatores de conversão divulgados em Resolução da CMED.
 

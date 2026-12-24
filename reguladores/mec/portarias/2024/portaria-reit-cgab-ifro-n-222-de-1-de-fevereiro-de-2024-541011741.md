@@ -23,7 +23,9 @@ O REITOR SUBSTITUTO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE
 
 **Art. 1º** Fica homologada a atualização da estrutura organizacional do Campus Porto Velho Calama, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Setor - Estrutura Organizacional</p></td>      <td rowspan="1" colspan="1"><p>Código/Função</p></td>      <td rowspan="1" colspan="1"><p>Código/Função (alteração)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus Porto Velho Calama</p></td>      <td rowspan="1" colspan="1"><p>Chefia de Gabinete (CGAB)</p></td>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>CD-4</p></td>     </tr>    </tbody>   </table>
+| Unidade | Setor - Estrutura Organizacional | Código/Função | Código/Função (alteração) |
+| --- | --- | --- | --- |
+| Campus Porto Velho Calama | Chefia de Gabinete (CGAB) | FG-1 | CD-4 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

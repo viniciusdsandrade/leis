@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54991/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54991/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54991"
-sha256_texto: "2ba190ebebc1794c762c765989947a29f52a63f8e8b21d27977a17d7a6eb0161"
+sha256_texto: "bfbf2345435ca73eb6efd9396b4d103e2172ce4b430d8ff786821aee4389d51e"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/BAU nº 80, de 7 de agosto de 2014
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BAURU/SP, tendo em vista a competênc
 
 **Art. 1°** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 2º, § 4º e art. 5º, inciso II da Lei nº 9.964, de 10 de abril de 2000, inadimplência em razão de pagamento de valores irrisórios a título de prestação mensal, de acordo com o entendimento disposto no Parecer PGFN/CDA nº 1.206/2013, as pessoas jurídicas relacionadas no quadro abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>49.372.154/0001-01</p>  		</td>  		<td>  			<p>TAB  			CONSTRUÇÕES E EMPREENDIMENTOS IMOBILIÁRIOS  			LTDA.</p>  		</td>  		<td>  			<p>13827.720306/2014-18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>49.123.821/0001-04</p>  		</td>  		<td>  			<p>GRÁFICA  			COLETTA LTDA. - EPP</p>  		</td>  		<td>  			<p>13827.720307/2014-62</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>52.539.269/0001-44</p>  		</td>  		<td>  			<p>RUBBO  			MAGAZINE LTDA. - ME</p>  		</td>  		<td>  			<p>13827.720509/2014-12</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 49.372.154/0001-01 | TAB CONSTRUÇÕES E EMPREENDIMENTOS IMOBILIÁRIOS LTDA. | 13827.720306/2014-18 |
+| 49.123.821/0001-04 | GRÁFICA COLETTA LTDA. - EPP | 13827.720307/2014-62 |
+| 52.539.269/0001-44 | RUBBO MAGAZINE LTDA. - ME | 13827.720509/2014-12 |
 
 **Art. 2°** Esta Portaria entra em vigor na data de sua publicação.
 

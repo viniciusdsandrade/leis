@@ -37,4 +37,18 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>GO</p></td><td><p>5201108</p></td><td><p>Anápolis</p></td></tr><tr><td><p>GO</p></td><td><p>5206404</p></td><td><p>Crixás</p></td></tr><tr><td><p>GO</p></td><td><p>5211909</p></td><td><p>Jataí</p></td></tr><tr><td><p>MG</p></td><td><p>3118007</p></td><td><p>Congonhas</p></td></tr><tr><td><p>MG</p></td><td><p>3127701</p></td><td><p>Governador Valadares</p></td></tr><tr><td><p>MG</p></td><td><p>3139201</p></td><td><p>Malacacheta</p></td></tr><tr><td><p>MG</p></td><td><p>3144300</p></td><td><p>Nanuque</p></td></tr><tr><td><p>MG</p></td><td><p>3155603</p></td><td><p>Rio Pardo de Minas</p></td></tr><tr><td><p>MG</p></td><td><p>3163706</p></td><td><p>São Lourenço</p></td></tr><tr><td><p>MG</p></td><td><p>3168002</p></td><td><p>Taiobeiras</p></td></tr><tr><td><p>MG</p></td><td><p>3170107</p></td><td><p>Uberaba</p></td></tr><tr><td><p>RS</p></td><td><p>4308508</p></td><td><p>Frederico Westphalen</p></td></tr><tr><td><p>SE</p></td><td><p>2806701</p></td><td><p>São Cristóvão</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| GO | 5201108 | Anápolis |
+| GO | 5206404 | Crixás |
+| GO | 5211909 | Jataí |
+| MG | 3118007 | Congonhas |
+| MG | 3127701 | Governador Valadares |
+| MG | 3139201 | Malacacheta |
+| MG | 3144300 | Nanuque |
+| MG | 3155603 | Rio Pardo de Minas |
+| MG | 3163706 | São Lourenço |
+| MG | 3168002 | Taiobeiras |
+| MG | 3170107 | Uberaba |
+| RS | 4308508 | Frederico Westphalen |
+| SE | 2806701 | São Cristóvão |

@@ -59,6 +59,35 @@ GILBERTO OCCHI
 
 ## ANEXO I — Repasse de recursos financeiros no 4º Trimestre de 2018
 
-<table><tr></tr><tr><td><p>Unidade da Federação</p></td><td><p>Valor médio mensal aprovado em junho, julho e agosto de 2018.</p></td><td><p>Ajuste Mensal a Maior (1)</p></td><td><p>Ressarcimento de estoque Toxina Botulínica 500UI</p></td><td><p>Valor de pagamento de outubro, novembro e dezembro (R$)</p></td></tr><tr><td><p>Acre</p></td><td><p>R$ 33.094,79</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 33.094,79</p></td></tr><tr><td><p>Alagoas</p></td><td><p>R$ 132.965,94</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.178,84</p></td><td><p>R$ 134.144,78</p></td></tr><tr><td><p>Amapá</p></td><td><p>R$ 37.563,30</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 37.563,30</p></td></tr><tr><td><p>Amazonas</p></td><td><p>R$ 431.529,40</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 431.529,40</p></td></tr><tr><td><p>Bahia</p></td><td><p>R$ 1.338.866,74</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.338.866,74</p></td></tr><tr><td><p>Ceará</p></td><td><p>R$ 1.604.185,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.604.185,00</p></td></tr><tr><td><p>Distrito Federal</p></td><td><p>R$ 1.070.855,27</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.070.855,27</p></td></tr><tr><td><p>Espirito Santo</p></td><td><p>R$ 1.803.800,86</p></td><td><p>R$ 0,00</p></td><td><p>R$ 45.680,05</p></td><td><p>R$ 1.849.480,91</p></td></tr><tr><td><p>Goiás</p></td><td><p>R$ 2.138.462,13</p></td><td><p>R$ 0,00</p></td><td><p>R$ 396.384,95</p></td><td><p>R$ 2.534.847,08</p></td></tr><tr><td><p>Maranhão</p></td><td><p>R$ 627.526,17</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 627.526,17</p></td></tr><tr><td><p>Mato Grosso</p></td><td><p>R$ 509.447,17</p></td><td><p>R$ 0,00</p></td><td><p>R$ 61.299,68</p></td><td><p>R$ 570.746,85</p></td></tr><tr><td><p>Mato Grosso do Sul</p></td><td><p>R$ 1.193.451,02</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.193.451,02</p></td></tr><tr><td><p>Minas Gerais</p></td><td><p>R$ 5.556.706,91</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 5.556.706,91</p></td></tr><tr><td><p>Pará</p></td><td><p>R$ 597.942,63</p></td><td><p>R$ 0,00</p></td><td><p>R$ 5.304,78</p></td><td><p>R$ 603.247,41</p></td></tr><tr><td><p>Paraíba</p></td><td><p>R$ 961.909,28</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 961.909,28</p></td></tr><tr><td><p>Paraná</p></td><td><p>R$ 5.009.578,03</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 5.009.578,03</p></td></tr><tr><td><p>Pernambuco</p></td><td><p>R$ 1.291.879,42</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.291.879,42</p></td></tr><tr><td><p>Piauí</p></td><td><p>R$ 381.333,46</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 381.333,46</p></td></tr><tr><td><p>Rio de Janeiro</p></td><td><p>R$ 1.874.632,27</p></td><td><p>R$ 0,00</p></td><td><p>R$ 307.382,53</p></td><td><p>R$ 2.182.014,80</p></td></tr><tr><td><p>Rio Grande do Norte</p></td><td><p>R$ 300.531,95</p></td><td><p>R$ 203.334,19</p></td><td><p>R$ 0,00</p></td><td><p>R$ 503.866,14</p></td></tr><tr><td><p>Rio Grande do Sul</p></td><td><p>R$ 2.248.811,49</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 2.248.811,49</p></td></tr><tr><td><p>Rondônia</p></td><td><p>R$ 190.876,600</p></td><td><p>R$ 52.540,270</p></td><td><p>R$ 45.090,630</p></td><td><p>R$ 288.507,50</p></td></tr><tr><td><p>Roraima</p></td><td><p>R$ 2.514,01</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 2.514,01</p></td></tr><tr><td><p>Santa Catarina</p></td><td><p>R$ 3.007.424,37</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 3.007.424,37</p></td></tr><tr><td><p>São Paulo</p></td><td><p>R$ 23.533.462,48</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.246.328,59</p></td><td><p>R$ 24.779.791,07</p></td></tr><tr><td><p>Sergipe</p></td><td><p>R$ 351.392,68</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 351.392,68</p></td></tr><tr><td><p>Tocantins</p></td><td><p>R$ 190.412,26</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 190.412,26</p></td></tr><tr><td><p>TOTAL MENSAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 58.785.680,14</p></td></tr></table>
+| Unidade da Federação | Valor médio mensal aprovado em junho, julho e agosto de 2018. | Ajuste Mensal a Maior (1) | Ressarcimento de estoque Toxina Botulínica 500UI | Valor de pagamento de outubro, novembro e dezembro (R$) |
+| --- | --- | --- | --- | --- |
+| Acre | R$ 33.094,79 | R$ 0,00 | R$ 0,00 | R$ 33.094,79 |
+| Alagoas | R$ 132.965,94 | R$ 0,00 | R$ 1.178,84 | R$ 134.144,78 |
+| Amapá | R$ 37.563,30 | R$ 0,00 | R$ 0,00 | R$ 37.563,30 |
+| Amazonas | R$ 431.529,40 | R$ 0,00 | R$ 0,00 | R$ 431.529,40 |
+| Bahia | R$ 1.338.866,74 | R$ 0,00 | R$ 0,00 | R$ 1.338.866,74 |
+| Ceará | R$ 1.604.185,00 | R$ 0,00 | R$ 0,00 | R$ 1.604.185,00 |
+| Distrito Federal | R$ 1.070.855,27 | R$ 0,00 | R$ 0,00 | R$ 1.070.855,27 |
+| Espirito Santo | R$ 1.803.800,86 | R$ 0,00 | R$ 45.680,05 | R$ 1.849.480,91 |
+| Goiás | R$ 2.138.462,13 | R$ 0,00 | R$ 396.384,95 | R$ 2.534.847,08 |
+| Maranhão | R$ 627.526,17 | R$ 0,00 | R$ 0,00 | R$ 627.526,17 |
+| Mato Grosso | R$ 509.447,17 | R$ 0,00 | R$ 61.299,68 | R$ 570.746,85 |
+| Mato Grosso do Sul | R$ 1.193.451,02 | R$ 0,00 | R$ 0,00 | R$ 1.193.451,02 |
+| Minas Gerais | R$ 5.556.706,91 | R$ 0,00 | R$ 0,00 | R$ 5.556.706,91 |
+| Pará | R$ 597.942,63 | R$ 0,00 | R$ 5.304,78 | R$ 603.247,41 |
+| Paraíba | R$ 961.909,28 | R$ 0,00 | R$ 0,00 | R$ 961.909,28 |
+| Paraná | R$ 5.009.578,03 | R$ 0,00 | R$ 0,00 | R$ 5.009.578,03 |
+| Pernambuco | R$ 1.291.879,42 | R$ 0,00 | R$ 0,00 | R$ 1.291.879,42 |
+| Piauí | R$ 381.333,46 | R$ 0,00 | R$ 0,00 | R$ 381.333,46 |
+| Rio de Janeiro | R$ 1.874.632,27 | R$ 0,00 | R$ 307.382,53 | R$ 2.182.014,80 |
+| Rio Grande do Norte | R$ 300.531,95 | R$ 203.334,19 | R$ 0,00 | R$ 503.866,14 |
+| Rio Grande do Sul | R$ 2.248.811,49 | R$ 0,00 | R$ 0,00 | R$ 2.248.811,49 |
+| Rondônia | R$ 190.876,600 | R$ 52.540,270 | R$ 45.090,630 | R$ 288.507,50 |
+| Roraima | R$ 2.514,01 | R$ 0,00 | R$ 0,00 | R$ 2.514,01 |
+| Santa Catarina | R$ 3.007.424,37 | R$ 0,00 | R$ 0,00 | R$ 3.007.424,37 |
+| São Paulo | R$ 23.533.462,48 | R$ 0,00 | R$ 1.246.328,59 | R$ 24.779.791,07 |
+| Sergipe | R$ 351.392,68 | R$ 0,00 | R$ 0,00 | R$ 351.392,68 |
+| Tocantins | R$ 190.412,26 | R$ 0,00 | R$ 0,00 | R$ 190.412,26 |
+| TOTAL MENSAL |  |  |  | R$ 58.785.680,14 |
 
 1.Conforme § 2, § 3º e § 4º do artigo 1º;

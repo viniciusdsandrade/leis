@@ -23,11 +23,21 @@ CONSIDERANDO a necessidade de suprir dotações orçamentárias, resolve:
 
 **Art. 1º** - Fica aberto o crédito adicional suplementar no valor de R$ 74.800,00 (setenta e quatro mil e oitocentos reais) para as seguintes dotações orçamentárias em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>COMBUSTÍVEIS E LUBRIFICANTES</p></td>      <td rowspan="1" colspan="1"><p>2.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>IMPRESSOS, FORMULÁRIOS E PAPÉIS</p></td>      <td rowspan="1" colspan="1"><p>1.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>4.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.018</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO DE DIVULG.INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>56.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.031</p></td>      <td rowspan="1" colspan="1"><p>MANUT E CONSERV. DE VEÍCULOS</p></td>      <td rowspan="1" colspan="1"><p>3.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.001</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - FUNCIONÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.001</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - FUNCIONÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>74.800,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.3.01.02.001 | COMBUSTÍVEIS E LUBRIFICANTES | 2.300,00 |
+| --- | --- | --- |
+| 6.3.1.3.01.01.002 | IMPRESSOS, FORMULÁRIOS E PAPÉIS | 1.300,00 |
+| 6.3.1.3.02.01.022 | DEMAIS SERVIÇOS PROFISSIONAIS | 4.000,00 |
+| 6.3.1.3.02.01.018 | SERVIÇO DE DIVULG.INSTITUCIONAL | 56.000,00 |
+| 6.3.1.3.02.01.031 | MANUT E CONSERV. DE VEÍCULOS | 3.200,00 |
+| 6.3.1.3.02.03.001 | DIÁRIAS - FUNCIONÁRIOS | 3.000,00 |
+| 6.3.1.3.02.04.001 | PASSAGENS - FUNCIONÁRIOS | 5.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 74.800,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação parcial da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>COTA PARTE</p></td>      <td rowspan="1" colspan="1"><p>74.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>74.800,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.6.01.02.001 | COTA PARTE | 74.800,00 |
+| --- | --- | --- |
+|  | TOTAL ANULAÇÃO | 74.800,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

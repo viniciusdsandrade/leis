@@ -23,7 +23,12 @@ O PRESIDENTE DO CONSELHO DELIBERATIVO DO DESENVOLVIMENTO DO CENTRO-OESTE, no uso
 
 **Art. 1º** Aprovar o calendário proposto pela Secretaria-Executiva, nos termos do Parecer Condel/Sudeco n. 13/2020, de 1º/12/2020, para a realização das reuniões ordinárias do Conselho no exercício de 2021, nas datas previstas na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Reunião</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Dia</p></td>      <td rowspan="1" colspan="1"><p>Local/UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>17.03.2021</p></td>      <td rowspan="1" colspan="1"><p>Quarta-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>16.06.2021</p></td>      <td rowspan="1" colspan="1"><p>Quarta-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>15.09.2021</p></td>      <td rowspan="1" colspan="1"><p>Quarta-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>08.12.2021</p></td>      <td rowspan="1" colspan="1"><p>Quarta-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>    </tbody>   </table>
+| Reunião | Data | Dia | Local/UF |
+| --- | --- | --- | --- |
+| 15ª Reunião Ordinária | 17.03.2021 | Quarta-Feira | Brasília/DF |
+| 16ª Reunião Ordinária | 16.06.2021 | Quarta-Feira | Brasília/DF |
+| 17ª Reunião Ordinária | 15.09.2021 | Quarta-Feira | Brasília/DF |
+| 18ª Reunião Ordinária | 08.12.2021 | Quarta-Feira | Brasília/DF |
 
 **Art. 2º** Ocorrendo problemas de natureza operacional ou legal, impeditivos do cumprimento do calendário anual fixado, ficará a Secretaria-Executiva autorizada a suspender, antecipar ou adiar as reuniões programadas, cientificando os Conselheiros, conforme o § 4º do art. 18 do Regimento Interno.
 

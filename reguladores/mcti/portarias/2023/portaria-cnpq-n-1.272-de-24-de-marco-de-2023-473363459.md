@@ -27,6 +27,11 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO 
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECPG</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO DE CADASTRO E PAGAMENTO DE PESSOAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COSIS</p></td>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO DE SISTEMAS E SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONAE</p></td>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO DE NEGOCIAÇÃO, ASSESSORAMENTO E ESTUDOS INTERNACIONAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COCIF</p></td>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO DE CREDENCIAMENTO À IMPORTAÇÃO E INCENTIVO FISCAL</p></td>     </tr>    </tbody>   </table>
+| SIGLA | UNIDADE |
+| --- | --- |
+| SECPG | SERVIÇO DE CADASTRO E PAGAMENTO DE PESSOAL |
+| COSIS | COORDENAÇÃO DE SISTEMAS E SOLUÇÕES DE TECNOLOGIA DA INFORMAÇÃO |
+| CONAE | COORDENAÇÃO DE NEGOCIAÇÃO, ASSESSORAMENTO E ESTUDOS INTERNACIONAIS |
+| COCIF | COORDENAÇÃO DE CREDENCIAMENTO À IMPORTAÇÃO E INCENTIVO FISCAL |
 
 Ricardo Magnus Osório Galvão

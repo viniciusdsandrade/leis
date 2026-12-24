@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63074/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63074/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63074"
-sha256_texto: "3fc75d407be210a366354896aa1c1783ab16199d2dc82e50d9ab2d8cfca989c1"
+sha256_texto: "8cd89d9ab436cfefabeaeca012cb72d69251c0b4ce3a83674676d4285e502192"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 66, de 7 de abril de 2015
@@ -25,7 +25,10 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 **Artigo 1º** – Autorizar o fornecimento de 18.000 (dezoito mil) selos de controle de IPI tipo vinho, cor amarelo, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa SLENA SALAZAR IMPORTADORA E EXPORTADORA PARTICIPAÇÕES LTDA, CNPJ 13.792.634/0001-76, detentora do registro especial de importador nº 08190/153, para os produtos e quantidades abaixo informados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial   			</p>  		</td>  		<td>  			<p>Características  			  			</p>  		</td>  		<td>  			<p>Total  			de Un.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SLENA  			SALAZAR VARIETAL   			</p>  		</td>  		<td>  			<p>2.650  			Caixas com 6 garrafas de 750 ml</p>  		</td>  		<td>  			<p>15.900</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SLENA  			SALAZAR GRAN RESERVA</p>  		</td>  		<td>  			<p>350  			Caixas com 6 garrafas de 750 ml</p>  		</td>  		<td>  			<p>2.100</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características | Total de Un. |
+| --- | --- | --- |
+| SLENA SALAZAR VARIETAL | 2.650 Caixas com 6 garrafas de 750 ml | 15.900 |
+| SLENA SALAZAR GRAN RESERVA | 350 Caixas com 6 garrafas de 750 ml | 2.100 |
 
 **Artigo 2º** – O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

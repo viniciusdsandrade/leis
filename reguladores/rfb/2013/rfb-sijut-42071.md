@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42071/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42071/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42071"
-sha256_texto: "7e991af735e09afb1e3ef1f3dde815c198e06b4444c93213ff3b75d04c645fb9"
+sha256_texto: "3dfb844728bacb3c0ef158ce4f7e5168fb3cb2628b5fea9a85f01093960e9bed"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 19, de 17 de maio de 2013
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE MANAUS/A
 
 Canceladas, a pedido, nos Registros de Despachante e Ajudante de Despachante Aduaneiro, as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Processo </p>    </td>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Inscrição </p>    </td>    <td>    <p>Ato de Inscrição </p>    </td>    <td>    <p>Data da Publicação </p>    </td>   </tr>   <tr>    <td>    <p>10283.011539/99-12 </p>    </td>    <td>    <p>RALINGTON FERREIRA LÊDO </p>    </td>    <td>    <p>384.628.692-34 </p>    </td>    <td>    <p>2A/00.388 </p>    </td>    <td>    <p>ADE 003 </p>    </td>    <td>    <p>16/02/2000 </p>    </td>   </tr>   <tr>    <td>    <p>10283.003469/95-41 </p>    </td>    <td>    <p>WALDEMIR FERREIRA LÊDO </p>    </td>    <td>    <p>052.775.232-00 </p>    </td>    <td>    <p>2D/00.129 </p>    </td>    <td>    <p>ADE 012 </p>    </td>    <td>    <p>01/11/1995 </p>    </td>   </tr>  </table>
+| Processo | Nome | CPF | Inscrição | Ato de Inscrição | Data da Publicação |
+| --- | --- | --- | --- | --- | --- |
+| 10283.011539/99-12 | RALINGTON FERREIRA LÊDO | 384.628.692-34 | 2A/00.388 | ADE 003 | 16/02/2000 |
+| 10283.003469/95-41 | WALDEMIR FERREIRA LÊDO | 052.775.232-00 | 2D/00.129 | ADE 012 | 01/11/1995 |
 
 Este(s) ato(s) entra(m) em vigor na data de sua publicação no Diário Oficial da União.
 

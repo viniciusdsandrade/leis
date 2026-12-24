@@ -239,7 +239,8 @@ I - sem prejuízo da responsabilidade penal e civil, e de outras infrações dis
 
 II - constitui descumprimento de normas legais e regulamentares e quebra de sigilo funcional divulgar dados obtidos dos sistemas aos quais tenho acesso para pessoas não envolvidas nos trabalhos executados;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>E-mail Institucional</p></td>      <td rowspan="1" colspan="1"><p>Data de Nascimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nome | CPF | E-mail Institucional | Data de Nascimento |
+| --- | --- | --- | --- |
 
 A chefia imediata do solicitante:
 

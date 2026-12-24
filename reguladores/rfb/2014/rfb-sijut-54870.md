@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54870/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54870/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54870"
-sha256_texto: "3f0ad38c77863a7c104b4eb71c83ab641f95c98f61d3fdcafdafe6b36a34a6d5"
+sha256_texto: "f8bd1e8b8675aa184dce912f83c00422b515d1f601e3efbf8c6dd6c70c649b7c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CVL nº 9, de 5 de agosto de 2014
@@ -25,6 +25,11 @@ O CHEFE DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DELEGACIA DA RECE
 
 **Art. 1º** - Inaptas as inscrições no Cadastro Nacional das Pessoas Jurídicas (CNPJ) abaixo identificadas, conforme constatado nos respectivos Processos Administrativos Fiscais, caracterizando as empresas como não localizadas.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CORREAS  			&amp; SILVA LTDA - ME</p>  		</td>  		<td>  			<p>16.905.581/0001-40</p>  		</td>  		<td>  			<p>10935.721273/2014-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ELIANE  			DA SILVA - PAPELARIA - ME</p>  		</td>  		<td>  			<p>19.367.719/0001-93</p>  		</td>  		<td>  			<p>10935.721275/2014-05</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINICIUS  			MARTINS DA SILVA 08454912967</p>  		</td>  		<td>  			<p>18.169.119/0001-58</p>  		</td>  		<td>  			<p>10935.721549/2014-58</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FORTDISK  			COMERCIAL, IMPORTACAO E EXPORTACAO LTDA - EPP</p>  		</td>  		<td>  			<p>04.623.424/0001-63</p>  		</td>  		<td>  			<p>10935.721573/2014-97</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| CORREAS &amp; SILVA LTDA - ME | 16.905.581/0001-40 | 10935.721273/2014-16 |
+| ELIANE DA SILVA - PAPELARIA - ME | 19.367.719/0001-93 | 10935.721275/2014-05 |
+| VINICIUS MARTINS DA SILVA 08454912967 | 18.169.119/0001-58 | 10935.721549/2014-58 |
+| FORTDISK COMERCIAL, IMPORTACAO E EXPORTACAO LTDA - EPP | 04.623.424/0001-63 | 10935.721573/2014-97 |
 
 CLAIR MARCOS LARSEN

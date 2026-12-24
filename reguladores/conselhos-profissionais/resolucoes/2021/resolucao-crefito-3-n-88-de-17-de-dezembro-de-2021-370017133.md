@@ -27,11 +27,59 @@ O Plenário do Conselho Regional de Fisioterapia e Terapia Ocupacional da 3ª Re
 
 **Art. 3º** Para fins de equilíbrio orçamentário, será utilizado o montante de R$ 19.750.539,10 (dezenove milhões, setecentos e cinquenta mil, quinhentos e trinta e nove reais e dez centavos) de Recursos Arrecadados em Exercícios Anteriores para elaboração deste Orçamento Programa, conforme MCASP.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Execução da Receita</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>71.698.018,18</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Receita a Realizar</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>71.698.018,18</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Receitas Correntes</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>51.947.479,08</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Contribuições</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>31.608.508,65</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anuidades</p></td>      <td rowspan="1" colspan="1"><p>31.608.508,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Receita de Serviços</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>2.487.395,54</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emolumentos com Inscrições</p></td>      <td rowspan="1" colspan="1"><p>1.250.118,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emolumentos com Expedições de Carteiras</p></td>      <td rowspan="1" colspan="1"><p>1.008.298,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emolumentos com Expedições de Certificados</p></td>      <td rowspan="1" colspan="1"><p>216.512,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emolumentos com Apostilamentos</p></td>      <td rowspan="1" colspan="1"><p>12.465,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Financeiras</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>2.376.062,90</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juros de Mora</p></td>      <td rowspan="1" colspan="1"><p>364.642,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atualização Monetária</p></td>      <td rowspan="1" colspan="1"><p>704.751,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multas sobre Anuidades</p></td>      <td rowspan="1" colspan="1"><p>205.941,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Remuneração de Dep. Banc. E Aplicações Financeiras</p></td>      <td rowspan="1" colspan="1"><p>1.100.727,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Outras Receitas Correntes</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>15.475.511,99</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dívida Ativa</p></td>      <td rowspan="1" colspan="1"><p>15.475.511,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Multas de Infrações</p></td>      <td rowspan="1" colspan="1"><p>5.217,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas não Identificadas</p></td>      <td rowspan="1" colspan="1"><p>21.259,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Recursos Arrecadados em Exercícios Anteriores</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>19.750.539,10</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>TOTAL DA RECEITA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>71.698.018,18</strong></p></td>     </tr>    </tbody>   </table>
+| **Execução da Receita** | **71.698.018,18** |
+| --- | --- |
+| **Receita a Realizar** | **71.698.018,18** |
+| **Receitas Correntes** | **51.947.479,08** |
+| **Contribuições** | **31.608.508,65** |
+| Anuidades | 31.608.508,65 |
+| **Receita de Serviços** | **2.487.395,54** |
+| Emolumentos com Inscrições | 1.250.118,54 |
+| Emolumentos com Expedições de Carteiras | 1.008.298,77 |
+| Emolumentos com Expedições de Certificados | 216.512,26 |
+| Emolumentos com Apostilamentos | 12.465,97 |
+| **Financeiras** | **2.376.062,90** |
+| Juros de Mora | 364.642,19 |
+| Atualização Monetária | 704.751,85 |
+| Multas sobre Anuidades | 205.941,52 |
+| Remuneração de Dep. Banc. E Aplicações Financeiras | 1.100.727,34 |
+| **Outras Receitas Correntes** | **15.475.511,99** |
+| Dívida Ativa | 15.475.511,99 |
+| Multas de Infrações | 5.217,91 |
+| Receitas não Identificadas | 21.259,95 |
+| **Recursos Arrecadados em Exercícios Anteriores** | **19.750.539,10** |
+| **TOTAL DA RECEITA** | **71.698.018,18** |
 
 **Art. 4º** A despesa será realizada em observância do seguinte desdobramento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Execução da Despesa</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>71.698.018,18</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Crédito Disponível da Despesa</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>71.698.018,18</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Crédito Disponível da Despesa Corrente</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>51.947.479,08</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Pessoal e Encargos Sociais</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>20.835.585,23</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Remuneração Pessoal</p></td>      <td rowspan="1" colspan="1"><p>15.991.967,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Encargos Patronais</p></td>      <td rowspan="1" colspan="1"><p>4.843.617,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Outras Despesas Correntes</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>31.111.893,85</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benefícios a Pessoal</p></td>      <td rowspan="1" colspan="1"><p>3.605.964,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benefícios Assistenciais</p></td>      <td rowspan="1" colspan="1"><p>310.263,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Uso de Bens e Serviços</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>5.991.037,92</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Material de Consumo</p></td>      <td rowspan="1" colspan="1"><p>1.653.285,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços Terceiros - Pessoas Físicas</p></td>      <td rowspan="1" colspan="1"><p>17.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diárias/Auxílios Representações e Jetons</p></td>      <td rowspan="1" colspan="1"><p>4.252.143,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa com Locomoção</p></td>      <td rowspan="1" colspan="1"><p>68.009,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Serviços Terceiros - Pessoas Jurídicas</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>9.402.721,40</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Tributárias e Contributivas</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>10.314.009,80</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributos</p></td>      <td rowspan="1" colspan="1"><p>144.659,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contribuições</p></td>      <td rowspan="1" colspan="1"><p>10.169.350,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Demais Despesas Correntes</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>469.554,43</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Serviços Bancários</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>730.341,56</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Subvenções Sociais</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>288.000,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Crédito Disponível da Despesa de Capital</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>19.750.539,10</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Investimentos</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>9.550.539,10</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipamentos e Materiais Permanentes</p></td>      <td rowspan="1" colspan="1"><p>9.550.539,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Inversões Financeiras</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>10.200.000,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aquisições de Imóveis</p></td>      <td rowspan="1" colspan="1"><p>10.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>TOTAL DA DESPESA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>71.698.018,18</strong></p></td>     </tr>    </tbody>   </table>
+| **Execução da Despesa** | **71.698.018,18** |
+| --- | --- |
+| **Crédito Disponível da Despesa** | **71.698.018,18** |
+| **Crédito Disponível da Despesa Corrente** | **51.947.479,08** |
+| **Pessoal e Encargos Sociais** | **20.835.585,23** |
+| Remuneração Pessoal | 15.991.967,83 |
+| Encargos Patronais | 4.843.617,40 |
+| **Outras Despesas Correntes** | **31.111.893,85** |
+| Benefícios a Pessoal | 3.605.964,79 |
+| Benefícios Assistenciais | 310.263,95 |
+| **Uso de Bens e Serviços** | **5.991.037,92** |
+| Material de Consumo | 1.653.285,13 |
+| Serviços Terceiros - Pessoas Físicas | 17.600,00 |
+| Diárias/Auxílios Representações e Jetons | 4.252.143,20 |
+| Despesa com Locomoção | 68.009,59 |
+| **Serviços Terceiros - Pessoas Jurídicas** | **9.402.721,40** |
+| **Tributárias e Contributivas** | **10.314.009,80** |
+| Tributos | 144.659,45 |
+| Contribuições | 10.169.350,35 |
+| **Demais Despesas Correntes** | **469.554,43** |
+| **Serviços Bancários** | **730.341,56** |
+| **Subvenções Sociais** | **288.000,00** |
+| **Crédito Disponível da Despesa de Capital** | **19.750.539,10** |
+| **Investimentos** | **9.550.539,10** |
+| Equipamentos e Materiais Permanentes | 9.550.539,10 |
+| **Inversões Financeiras** | **10.200.000,00** |
+| Aquisições de Imóveis | 10.200.000,00 |
+| **TOTAL DA DESPESA** | **71.698.018,18** |
 
 **Art. 5º** Esta Resolução entra em vigor a partir de 1º (primeiro) de janeiro de 2022.
 

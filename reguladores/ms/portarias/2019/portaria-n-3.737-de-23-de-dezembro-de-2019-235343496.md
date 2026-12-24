@@ -29,4 +29,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>NO_PROPOSTA</p></td><td><p>VALOR_PROPOSTA</p></td><td><p>CÓDIGO_EMENDA</p></td><td><p>VALOR_PARLAMENTAR</p></td><td><p>FUNCIONAL_PROGRAMÁTICA</p></td></tr><tr><td><p>MA</p></td><td><p>ITINGA DO MARANHAO</p></td><td><p>MUNICÍPIO DE ITINGA DO MARANHAO - FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000280694201900</p></td><td><p>4.030,00</p></td><td><p>30460001</p></td><td><p>4.030,00</p></td><td><p>1030120152E890021</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CÓDIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | ITINGA DO MARANHAO | MUNICÍPIO DE ITINGA DO MARANHAO - FUNDO MUNICIPAL DE SAÚDE | 36000280694201900 | 4.030,00 | 30460001 | 4.030,00 | 1030120152E890021 |

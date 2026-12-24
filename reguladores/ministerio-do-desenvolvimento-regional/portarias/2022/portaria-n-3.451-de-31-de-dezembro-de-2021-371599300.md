@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Quixadá</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>71</p></td>      <td rowspan="1" colspan="1"><p>03/12/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.014109/2021-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Crissiumal</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>276</p></td>      <td rowspan="1" colspan="1"><p>22/12/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.014180/2021-97</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| CE | Quixadá | Seca - 1.4.1.2.0 | 71 | 03/12/2021 | 59051.014109/2021-12 |
+| RS | Crissiumal | Estiagem - 1.4.1.1.0 | 276 | 22/12/2021 | 59051.014180/2021-97 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

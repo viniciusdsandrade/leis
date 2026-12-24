@@ -25,7 +25,12 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 2º** Ficam excluídos os seguintes Ex-tarifários do Anexo Único da Resolução Nº 17 do Comitê-Executivo de Gestão da Câmara de Comércio Exterior, de 17 de março de 2020:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td></tr><tr><td><p>2939.19.00</p></td><td><p>Ex 001 - Atracúrio</p></td></tr><tr><td><p>3003.49.90</p></td><td><p>Ex 001 - Contendo atracúrio</p></td></tr><tr><td><p>3004.49.90</p></td><td><p>Ex 001 - Contendo atracúrio</p></td></tr><tr><td><p>3004.90.99</p></td><td><p>Ex 037 - Solução injetável, contendo glicose</p></td></tr></table>
+| NCM | Descrição |
+| --- | --- |
+| 2939.19.00 | Ex 001 - Atracúrio |
+| 3003.49.90 | Ex 001 - Contendo atracúrio |
+| 3004.49.90 | Ex 001 - Contendo atracúrio |
+| 3004.90.99 | Ex 037 - Solução injetável, contendo glicose |
 
 **Art. 3º** Esta Resolução entrará em vigor no dia seguinte à data de sua publicação.
 
@@ -35,4 +40,14 @@ Presidente do Comitê-Executivo de Gestão Substituto
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td></tr><tr><td><p>2933.49.90</p></td><td><p>Ex 005 - Atracúrio</p></td></tr><tr><td><p>3003.90.79</p></td><td><p>Ex 012 - Contendo atracúrio</p></td></tr><tr><td><p>3004.90.69</p></td><td><p>Ex 067 - Contendo atracúrio</p></td></tr><tr><td><p>5603.12.10</p></td><td><p>Ex 001 - Falsos tecidos, mesmo impregnados, revestidos, recobertos ou estratificados, de polietileno de alta densidade, com peso superior a 25 g/m², mas não superior a 70 g/m²</p></td></tr><tr><td><p>8525.80.29</p></td><td><p>Ex 001 - Câmera termográfica própria para medição de temperatura combinando a imagem térmica com a imagem óptica, composta por sensor óptico com resolução de imagem de 2 MP, 5 MP ou 8 MP e resolução de vídeo de 640 x 480 elementos de imagem (pixels) ativos e por módulo térmico, com resolução de 160 x 120 elementos de imagem (pixels) ativos, que capta imagens no espectro infravermelho de comprimento de onda igual</p></td></tr><tr><td></td><td><p>ou superior a 8 micrômetros (mícrons) e inferior ou igual a 14 micrômetros (mícrons).</p></td></tr><tr><td><p>9018.90.99</p></td><td><p>Ex 031 - Circuito para anestesia extensível, estéril e de uso único, com tubo extensor de 180 cm, para conduzir gases medicinais do sistema de anestesia ao paciente</p></td></tr><tr><td></td><td><p>Ex 032 - Filtro respiratório plissado trocador de calor e umidade (HME) pediátrico, estéril e de uso único, apresentado em embalagem individual com uma camada plástica e outra camada de papel grau cirúrgico, para uso em sistema de anestesia ou em circuito respiratório de ventilação mecânica</p></td></tr><tr><td></td><td><p>Ex 033 - Filtro respiratório, estéril e de uso único, apresentado em embalagem individual com uma camada plástica e outra camada de papel grau cirúrgico, para uso em sistema de anestesia ou em circuito respiratório de ventilação mecânica</p></td></tr></table>
+| NCM | Descrição |
+| --- | --- |
+| 2933.49.90 | Ex 005 - Atracúrio |
+| 3003.90.79 | Ex 012 - Contendo atracúrio |
+| 3004.90.69 | Ex 067 - Contendo atracúrio |
+| 5603.12.10 | Ex 001 - Falsos tecidos, mesmo impregnados, revestidos, recobertos ou estratificados, de polietileno de alta densidade, com peso superior a 25 g/m², mas não superior a 70 g/m² |
+| 8525.80.29 | Ex 001 - Câmera termográfica própria para medição de temperatura combinando a imagem térmica com a imagem óptica, composta por sensor óptico com resolução de imagem de 2 MP, 5 MP ou 8 MP e resolução de vídeo de 640 x 480 elementos de imagem (pixels) ativos e por módulo térmico, com resolução de 160 x 120 elementos de imagem (pixels) ativos, que capta imagens no espectro infravermelho de comprimento de onda igual |
+|  | ou superior a 8 micrômetros (mícrons) e inferior ou igual a 14 micrômetros (mícrons). |
+| 9018.90.99 | Ex 031 - Circuito para anestesia extensível, estéril e de uso único, com tubo extensor de 180 cm, para conduzir gases medicinais do sistema de anestesia ao paciente |
+|  | Ex 032 - Filtro respiratório plissado trocador de calor e umidade (HME) pediátrico, estéril e de uso único, apresentado em embalagem individual com uma camada plástica e outra camada de papel grau cirúrgico, para uso em sistema de anestesia ou em circuito respiratório de ventilação mecânica |
+|  | Ex 033 - Filtro respiratório, estéril e de uso único, apresentado em embalagem individual com uma camada plástica e outra camada de papel grau cirúrgico, para uso em sistema de anestesia ou em circuito respiratório de ventilação mecânica |

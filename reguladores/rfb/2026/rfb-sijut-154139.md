@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154139
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154139/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154139"
-sha256_texto: "d8d6ef47d9c6605cc151e63948a4a29e4fa9ee01e34fcb5ca710d7104aa2adb9"
+sha256_texto: "57f695dfddd25253e55515f347dc2c40f3e56b507c92b87771282f46d913fccf"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 64, de 13 de outubro de 2026
@@ -27,7 +27,9 @@ O DELEGADO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE MANAUS/AM, no 
 
 Art. 1º
 
-<table><tr></tr><tr><td colspan="1" rowspan="1">NOME</td><td colspan="1" rowspan="1">PROCESSO</td></tr><tr><td colspan="1" rowspan="1">ALLECY PEREIRA DA SILVA</td><td colspan="1" rowspan="1">13042.134155/2026-41</td></tr></table>
+| NOME | PROCESSO |
+| --- | --- |
+| ALLECY PEREIRA DA SILVA | 13042.134155/2026-41 |
 
 **Art. 2º** - O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, m ediante utilização de certificado digital, no Cadastro Aduaneiro informatizado de Intervenientes no Comércio Exterior - sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 16, de 08 de junho de 2012.
 

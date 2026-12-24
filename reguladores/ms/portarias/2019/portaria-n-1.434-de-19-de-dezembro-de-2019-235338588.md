@@ -33,7 +33,11 @@ Considerando os dados e os documentos encaminhados pela Secretaria de Estado da 
 
 **§ 1º** O total do recurso MAC anual do Estado do Ceará fica assim distribuído:
 
-<table><tr></tr><tr><td><p>Destinação</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>Fundo Estadual de Saúde</p></td><td><p>474.228.132,39</p></td></tr><tr><td><p>Fundos Municipais de Saúde</p></td><td><p>1.469.094.571,62</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.943.322.704,01</p></td></tr></table>
+| Destinação | Valor Anual (R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | 474.228.132,39 |
+| Fundos Municipais de Saúde | 1.469.094.571,62 |
+| TOTAL | 1.943.322.704,01 |
 
 **§ 2º** O estado e os municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos), dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br.
 

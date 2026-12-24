@@ -35,7 +35,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 01 RJ 07</p></td></tr><tr><td><p>II - membro: Rodrigo Carvalhosa Ramos, oftalmologista, CRM 52660906.</p></td></tr></table>
+I - Nº do SNT: 1 11 01 RJ 07
+
+II - membro: Rodrigo Carvalhosa Ramos, oftalmologista, CRM 52660906.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

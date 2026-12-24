@@ -33,7 +33,9 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 99 RJ 02</p><p>II - membro: Leonardo Rodrigues Gentile, urologista, CRM 52841498.</p></td></tr></table>
+I - Nº do SNT: 1 01 99 RJ 02
+
+II - membro: Leonardo Rodrigues Gentile, urologista, CRM 52841498.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 788/SAS/MS, de 1º de junho de 2018, publicada no Diário Oficial da União nº 109, de 8 de junho de 2018, Seção 1, página 156, o membro a seguir:
 
@@ -41,7 +43,9 @@ CORAÇÃO: 24.11
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 03 99 RS 01</p></td></tr><tr><td><p>II - membro: Vinícius Bressani Alves, anestesiologista, CRM 32060.</p></td></tr></table>
+I - Nº do SNT: 1 03 99 RS 01
+
+II - membro: Vinícius Bressani Alves, anestesiologista, CRM 32060.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 5/SAS/MS, de 2 de janeiro de 2017, publicada no Diário Oficial da União nº 5, de 6 de janeiro de 2017, Seção 1, página 34, os membros a seguir:
 
@@ -49,7 +53,11 @@ CÓRNEA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 14 SP 50</p></td></tr><tr><td><p>II - membro: Jorge Selem Haddad Neto, oftalmologista, CRM 140736;</p><p>III - membro: Luciane Nunes de Sousa, oftalmologista, CRM 179797.</p></td></tr></table>
+I - Nº do SNT: 1 11 14 SP 50
+
+II - membro: Jorge Selem Haddad Neto, oftalmologista, CRM 140736;
+
+III - membro: Luciane Nunes de Sousa, oftalmologista, CRM 179797.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -27,4 +27,25 @@ ANTÔNIO AUGUSTO BRANDÃO DE ARAS
 
 ## ANEXO
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="3"><p>34000 - MINISTÉRIO PÚBLICO DA UNIÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>PESSOAL E ENCARGOS SOCIAIS / OUTRAS DESPESAS CORRENTES E DE CAPITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS DESPESAS CORRENTES E DE CAPITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>882.883.735</p></td>      <td rowspan="1" colspan="1"><p>120.280.240</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p>1.433.453.909</p></td>      <td rowspan="1" colspan="1"><p>277.072.388</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ MARÇO</p></td>      <td rowspan="1" colspan="1"><p>1.959.679.190</p></td>      <td rowspan="1" colspan="1"><p>433.864.537</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ ABRIL</p></td>      <td rowspan="1" colspan="1"><p>2.485.904.470</p></td>      <td rowspan="1" colspan="1"><p>590.656.685</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ MAIO</p></td>      <td rowspan="1" colspan="1"><p>3.012.129.751</p></td>      <td rowspan="1" colspan="1"><p>747.448.833</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ JUNHO</p></td>      <td rowspan="1" colspan="1"><p>3.538.355.032</p></td>      <td rowspan="1" colspan="1"><p>904.240.982</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ JULHO</p></td>      <td rowspan="1" colspan="1"><p>4.064.580.313</p></td>      <td rowspan="1" colspan="1"><p>1.061.033.130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ AGOSTO</p></td>      <td rowspan="1" colspan="1"><p>4.590.805.594</p></td>      <td rowspan="1" colspan="1"><p>1.217.825.279</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>5.117.030.875</p></td>      <td rowspan="1" colspan="1"><p>1.374.617.427</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>5.643.256.156</p></td>      <td rowspan="1" colspan="1"><p>1.531.409.575</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>6.145.136.545</p></td>      <td rowspan="1" colspan="1"><p>1.688.201.724</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ DEZEMBRO</p></td>      <td rowspan="1" colspan="1"><p>6.155.136.545</p></td>      <td rowspan="1" colspan="1"><p>1.844.993.872</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nota: Esta programação não contém créditos especiais reabertos, e poderá sofrer alterações em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação de empenho ou créditos adicionais.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="3">34000 - MINISTÉRIO PÚBLICO DA UNIÃO</td></tr>
+<tr><td colspan="3">CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2022</td></tr>
+<tr><td colspan="3">PESSOAL E ENCARGOS SOCIAIS / OUTRAS DESPESAS CORRENTES E DE CAPITAL</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>R$1,00</td></tr>
+<tr><td>MÊS</td><td>PESSOAL E ENCARGOS SOCIAIS</td><td>OUTRAS DESPESAS CORRENTES E DE CAPITAL</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>JANEIRO</td><td>882.883.735</td><td>120.280.240</td></tr>
+<tr><td>ATÉ FEVEREIRO</td><td>1.433.453.909</td><td>277.072.388</td></tr>
+<tr><td>ATÉ MARÇO</td><td>1.959.679.190</td><td>433.864.537</td></tr>
+<tr><td>ATÉ ABRIL</td><td>2.485.904.470</td><td>590.656.685</td></tr>
+<tr><td>ATÉ MAIO</td><td>3.012.129.751</td><td>747.448.833</td></tr>
+<tr><td>ATÉ JUNHO</td><td>3.538.355.032</td><td>904.240.982</td></tr>
+<tr><td>ATÉ JULHO</td><td>4.064.580.313</td><td>1.061.033.130</td></tr>
+<tr><td>ATÉ AGOSTO</td><td>4.590.805.594</td><td>1.217.825.279</td></tr>
+<tr><td>ATÉ SETEMBRO</td><td>5.117.030.875</td><td>1.374.617.427</td></tr>
+<tr><td>ATÉ OUTUBRO</td><td>5.643.256.156</td><td>1.531.409.575</td></tr>
+<tr><td>ATÉ NOVEMBRO</td><td>6.145.136.545</td><td>1.688.201.724</td></tr>
+<tr><td>ATÉ DEZEMBRO</td><td>6.155.136.545</td><td>1.844.993.872</td></tr>
+<tr><td colspan="3">Nota: Esta programação não contém créditos especiais reabertos, e poderá sofrer alterações em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação de empenho ou créditos adicionais.</td></tr>
+</table>

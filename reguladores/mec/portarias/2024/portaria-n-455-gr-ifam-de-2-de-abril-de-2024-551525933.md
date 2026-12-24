@@ -21,15 +21,28 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO AMAZONAS -
 
 **Art. 1º** VINCULAR, na Estrutura Organizacional do Campus Lábrea do Instituto Federal de Educação Ciência e Tecnologia do Amazonas, os setores, conforme especificação a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão de Pessoas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Integração Empresa Escola</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Extensão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Gerenciamento da Merenda Escolar</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Administração</p></td>     </tr>    </tbody>   </table>
+| VINCULAÇÃO |  |
+| --- | --- |
+| Protocolo | Coordenação de Gestão de Pessoas |
+| Coordenação de Integração Empresa Escola | Coordenação de Extensão |
+| Coordenação de Gerenciamento da Merenda Escolar | Departamento de Administração |
 
 **Art. 2º** ALTERAR na estrutura organizacional do Campus Lábrea do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="2"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>De</p></td>      <td rowspan="1" colspan="1"><p>Para</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Extensão</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Pesquisa e Inovação</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>      <td rowspan="1" colspan="1"><p>S/N</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Geral de Cursos</p></td>      <td rowspan="1" colspan="1"><p>S/N</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>NOMENCLATURA</td><td colspan="2">CÓDIGO</td></tr>
+<tr><td></td><td>De</td><td>Para</td></tr>
+<tr><td>Coordenação de Extensão</td><td>FG-04</td><td>S/F</td></tr>
+<tr><td>Coordenação de Pesquisa e Inovação</td><td>FG-02</td><td>S/N</td></tr>
+<tr><td>Coordenação Geral de Cursos</td><td>S/N</td><td>FG-02</td></tr>
+</table>
 
 **Art. 3º** CRIAR na estrutura organizacional do Campus Lábrea, do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Gerenciamento da Merenda Escolar</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Administração</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação de Gerenciamento da Merenda Escolar | Departamento de Administração | FG-04 |
 
 **Art. 4º** Os efeitos desta Portaria retroagem a 1º/02/2024.
 

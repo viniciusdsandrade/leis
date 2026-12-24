@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48837/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48837/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48837"
-sha256_texto: "ade7f74b264e514e4ee64a16fb3724acdef27e1e1ec20ec81ed45a446bbe8689"
+sha256_texto: "b51dfc0c52ef586ab2063b1b19ddfe7749f2dce029452675d6850523aa2638da"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 39, de 4 de dezembro de 2013
@@ -31,4 +31,7 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>08.606.544/0001-03</p>    </td>    <td>    <p>CAMBUCY DA    SERRA (AGUARDENTE COMPOSTA)</p>    </td>    <td>    <p>De 376ml    até 670ml</p>    </td>    <td>    <p>2208.90.00</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>08.606.544/0001-03</p>    </td>    <td>    <p>CAMBUCY DA    SERRA (AGUARDENTE COMPOSTA)</p>    </td>    <td>    <p>Até 180ml</p>    </td>    <td>    <p>2208.90.00</p>    </td>    <td>    <p>G</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 08.606.544/0001-03 | CAMBUCY DA SERRA (AGUARDENTE COMPOSTA) | De 376ml até 670ml | 2208.90.00 | N |
+| 08.606.544/0001-03 | CAMBUCY DA SERRA (AGUARDENTE COMPOSTA) | Até 180ml | 2208.90.00 | G |

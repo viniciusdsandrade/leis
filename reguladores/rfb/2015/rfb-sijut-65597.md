@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65597/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65597/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65597"
-sha256_texto: "b82c34998c421eb858b0ae44e2a41002832b1e85112901901735483731be1ca3"
+sha256_texto: "d9780e2a3b866c12fd7cfdc850ad0692d32eea8db2e283d8b3fbf82d47467222"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 31, de 25 de junho de 2015
@@ -27,7 +27,11 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das at
 
 **Art. 2º** Vincular a concessão ao projeto descrito abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Projeto</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>I  			– construção da Linha de Transmissão  			Marimbondo II – Assis, em 500 kV, Circuito Simples, Com  			extensão aproximada de duzentos e noventa e seis  			quilômetros, com origem na Subestação  			Marimbondo II e término na Subestação Assis.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de aprovação</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>130,  			de 23 de dezembro de 2013</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>Energia  			elétrica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			estimado para execução da obra</p>  		</td>  		<td>  			<p>:</p>  		</td>  		<td>  			<p>Vinte  			e oito meses</p>  		</td>  	</tr>  </table>
+| Projeto | : | I – construção da Linha de Transmissão Marimbondo II – Assis, em 500 kV, Circuito Simples, Com extensão aproximada de duzentos e noventa e seis quilômetros, com origem na Subestação Marimbondo II e término na Subestação Assis. |
+| --- | --- | --- |
+| Nº da Portaria de aprovação | : | 130, de 23 de dezembro de 2013 |
+| Setor de infraestrutura favorecido | : | Energia elétrica |
+| Prazo estimado para execução da obra | : | Vinte e oito meses |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

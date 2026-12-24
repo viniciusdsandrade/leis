@@ -23,7 +23,13 @@ A DIRETORIA COLEGIADA DA SUPERINTENDÊNCIA DO DESENVOLVIMENTO DA AMAZÔNIA (SUDA
 
 **Art. 1º** - Homologar o resultado do desempenho institucional relativo ao exercício de 2023, detalhado nas metas intermediárias, constantes no Anexo (SEI 0567719), para fins de pagamento da parcela institucional da Gratificação de Desempenho do Plano Geral de Cargos do Poder Executivo (GDPGPE) e Gratificação de Desempenho de Atividades de Cargos Específicos - GDACE, devida aos servidores ocupantes de cargo efetivo que se encontrem nas situações descritas no iniciso I do artigo 1° do Decreto n° 7.133, de 19 de março de 2010, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>META GLOBAL</p></td>      <td rowspan="1" colspan="1"><p>PESO DA META GLOBAL</p></td>      <td rowspan="1" colspan="1"><p>ÍNDICE DE DESEMPENHO DA META GLOBAL*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desenvolver ações que elevem os resultados institucionais da Sudam para a sociedade</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>0,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aprimorar os processos internos</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>0,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ampliar o aprendizado e crescimento do capital humano</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>0,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modernizar a infraestrutura física e tecnológica</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>0,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>0,89</p></td>     </tr>    </tbody>   </table>
+| META GLOBAL | PESO DA META GLOBAL | ÍNDICE DE DESEMPENHO DA META GLOBAL\* |
+| --- | --- | --- |
+| Desenvolver ações que elevem os resultados institucionais da Sudam para a sociedade | 60 | 0,58 |
+| Aprimorar os processos internos | 20 | 0,18 |
+| Ampliar o aprendizado e crescimento do capital humano | 10 | 0,05 |
+| Modernizar a infraestrutura física e tecnológica | 10 | 0,08 |
+| TOTAL | 100 | 0,89 |
 
 \*Valores arredondados para duas casas decimais
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1576/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1576/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1576"
-sha256_texto: "948e3b6859f6db51d37ae2e961e669ab336a234e18ac4c4f8aeba5a3ae7983f5"
+sha256_texto: "4033098aa6fc0594f0f6887e0e51171c1062fdc50fe93d3487e78bc2f4827149"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 32, de 12 de maio de 2000
@@ -29,4 +29,4 @@ ANEXO ÚNICO
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Nome do veículo: Besta Versão: GS Grand Capacidade de transporte: 16 (dezesseis) pessoas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.957 cm³ Marca: Kia Fabricante: Kia Ano/modelo: 2000 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-<table>        <tbody>          <tr>            <td>              ___________________________________________________              Nome do veículo: Besta              Versão: GS Grand              Capacidade de transporte: 16 (dezesseis) pessoas,              incluindo o motorista              Tipo de Ignição: por compressão a diesel              Cilindradas: 2.957 cm³              Marca: Kia              Fabricante: Kia              Ano/modelo: 2000              ____________________________________________________            </td>          </tr>        </tbody>      </table>
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Nome do veículo: Besta Versão: GS Grand Capacidade de transporte: 16 (dezesseis) pessoas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.957 cm³ Marca: Kia Fabricante: Kia Ano/modelo: 2000 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_

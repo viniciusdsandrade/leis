@@ -29,4 +29,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>ENTIDADE</p></td><td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td><td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td><td rowspan="1" colspan="1"><p>VALOR POR PARLAMENTAR (R$)</p></td><td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>VALOR</p></td></tr><tr><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>ITAPORANGA</p></td><td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DE ITAPORANGA</p></td><td rowspan="1" colspan="1"><p>36000321438202000</p></td><td rowspan="1" colspan="1"><p>150.000,00</p></td><td rowspan="1" colspan="1"><p>37590002</p></td><td rowspan="1" colspan="1"><p>150.000,00</p></td><td rowspan="1" colspan="1"><p>1030250182E900035</p></td><td rowspan="1" colspan="1"><p>2751674</p></td><td rowspan="1" colspan="1"><p>150.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | ITAPORANGA | FUNDO MUNICIPAL DE SAUDE DE ITAPORANGA | 36000321438202000 | 150.000,00 | 37590002 | 150.000,00 | 1030250182E900035 | 2751674 | 150.000,00 |

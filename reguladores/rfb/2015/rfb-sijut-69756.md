@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69756/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69756/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69756"
-sha256_texto: "2a3b30b0d6976b7b54131e6606f3c2dd85c26fd14dc77f83da070b6c8fa1bc67"
+sha256_texto: "884c1538484dc59ca3e815bffe37bf9208e9446147328249c275e6964ea5d0ce"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 221, de 23 de novembro de 2015
@@ -39,4 +39,13 @@ ANEXO ÚNICO
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADE  				(mililitros)</p>  			</td>  			<td>  				<p>CÓDIGO  				TIPI</p>  			</td>  			<td>  				<p>ENQUADRAMENTO  				(letra)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>04.092.058/0001-63</p>  			</td>  			<td>  				<p>CACHAÇA  				BUCCO AMBURANA</p>  			</td>  			<td>  				<p>De  				376ml até 670ml</p>  			</td>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>N</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>04.092.058/0001-63</p>  			</td>  			<td>  				<p>CACHAÇA  				BUCCO BALSAMO</p>  			</td>  			<td>  				<p>De  				376ml até 670ml</p>  			</td>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>N</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>15.635.613/0001-72</p>  			</td>  			<td>  				<p>DESTILADOS  				SANTIN</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2208.70.00</p>  			</td>  			<td>  				<p>Q</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>15.635.613/0001-72</p>  			</td>  			<td>  				<p>DESTILADOS  				SANTIN</p>  			</td>  			<td>  				<p>De  				181ml até 375ml</p>  			</td>  			<td>  				<p>2208.70.00</p>  			</td>  			<td>  				<p>M</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>15.635.613/0001-72</p>  			</td>  			<td>  				<p>DESTILADOS  				SANTIN</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2208.20.00</p>  			</td>  			<td>  				<p>Q</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>15.635.613/0001-72</p>  			</td>  			<td>  				<p>DESTILADOS  				SANTIN</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>P</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>91.319.392/0001-01</p>  			</td>  			<td>  				<p>CASA  				PERINI</p>  			</td>  			<td>  				<p>De  				181ml até 375ml</p>  			</td>  			<td>  				<p>2204.21.00</p>  			</td>  			<td>  				<p>F</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>91.319.392/0001-01</p>  			</td>  			<td>  				<p>CASA  				PERINI</p>  			</td>  			<td>  				<p>Acima  				de 1000ml</p>  			</td>  			<td>  				<p>2204.10.10</p>  			</td>  			<td>  				<p>Q</p>  			</td>  		</tr>  	</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 04.092.058/0001-63 | CACHAÇA BUCCO AMBURANA | De 376ml até 670ml | 2208.40.00 | N |
+| 04.092.058/0001-63 | CACHAÇA BUCCO BALSAMO | De 376ml até 670ml | 2208.40.00 | N |
+| 15.635.613/0001-72 | DESTILADOS SANTIN | De 671ml até 1000ml | 2208.70.00 | Q |
+| 15.635.613/0001-72 | DESTILADOS SANTIN | De 181ml até 375ml | 2208.70.00 | M |
+| 15.635.613/0001-72 | DESTILADOS SANTIN | De 671ml até 1000ml | 2208.20.00 | Q |
+| 15.635.613/0001-72 | DESTILADOS SANTIN | De 671ml até 1000ml | 2208.40.00 | P |
+| 91.319.392/0001-01 | CASA PERINI | De 181ml até 375ml | 2204.21.00 | F |
+| 91.319.392/0001-01 | CASA PERINI | Acima de 1000ml | 2204.10.10 | Q |

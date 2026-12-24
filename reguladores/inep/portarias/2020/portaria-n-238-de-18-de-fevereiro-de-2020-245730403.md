@@ -75,4 +75,34 @@ ALEXANDRE RIBEIRO PEREIRA LOPES
 
 ## ANEXO I — VALORES MÁXIMOS A SEREM REPASSADOS AO PROPONENTE POR UF
 
-<table><tr></tr><tr><td><p>Região</p></td><td><p>UF</p></td><td><p>2020-2022</p></td></tr><tr><td><p>Centro-Oeste</p></td><td><p>DF</p></td><td><p>R$ 313.547,70</p></td></tr><tr><td></td><td><p>GO</p></td><td><p>R$ 1.587.789,63</p></td></tr><tr><td></td><td><p>MS</p></td><td><p>R$ 1.005.725,64</p></td></tr><tr><td></td><td><p>MT</p></td><td><p>R$ 1.197.321,02</p></td></tr><tr><td><p>Nordeste</p></td><td><p>AL</p></td><td><p>R$ 606.720,00</p></td></tr><tr><td></td><td><p>BA</p></td><td><p>R$ 3.199.008,73</p></td></tr><tr><td></td><td><p>CE</p></td><td><p>R$ 2.269.756,37</p></td></tr><tr><td></td><td><p>MA</p></td><td><p>R$ 1.427.171,40</p></td></tr><tr><td></td><td><p>PB</p></td><td><p>R$ 1.300.000,00</p></td></tr><tr><td></td><td><p>PE</p></td><td><p>R$ 1.946.400,00</p></td></tr><tr><td></td><td><p>PI</p></td><td><p>R$ 996.890,00</p></td></tr><tr><td></td><td><p>RN</p></td><td><p>R$ 1.552.257,00</p></td></tr><tr><td></td><td><p>SE</p></td><td><p>R$ 580.644,29</p></td></tr><tr><td><p>Norte</p></td><td><p>AC</p></td><td><p>R$ 711.429,11</p></td></tr><tr><td></td><td><p>AM</p></td><td><p>R$ 1.047.885,52</p></td></tr><tr><td></td><td><p>AP</p></td><td><p>R$ 343.557,00</p></td></tr><tr><td></td><td><p>PA</p></td><td><p>R$ 2.636.642,93</p></td></tr><tr><td></td><td><p>RO</p></td><td><p>R$ 751.846,56</p></td></tr><tr><td></td><td><p>RR</p></td><td><p>R$ 321.000,00</p></td></tr><tr><td></td><td><p>TO</p></td><td><p>R$ 751.518,98</p></td></tr><tr><td><p>Sudeste</p></td><td><p>ES</p></td><td><p>R$ 817.725,50</p></td></tr><tr><td></td><td><p>MG</p></td><td><p>R$ 3.843.080,00</p></td></tr><tr><td></td><td><p>RJ</p></td><td><p>R$ 1.689.504,90</p></td></tr><tr><td></td><td><p>RJ - CBMERJ</p></td><td><p>R$ 388.763,10</p></td></tr><tr><td></td><td><p>SP</p></td><td><p>R$ 4.516.075,93</p></td></tr><tr><td><p>Sul</p></td><td><p>PR</p></td><td><p>R$ 1.622.256,51</p></td></tr><tr><td></td><td><p>RS</p></td><td><p>R$ 1.805.542,78</p></td></tr><tr><td></td><td><p>SC</p></td><td><p>R$ 862.647,27</p></td></tr><tr><td><p>Brasil</p></td><td><p>Total</p></td><td><p>R$ 40.092.707,87</p></td></tr></table>
+| Região | UF | 2020-2022 |
+| --- | --- | --- |
+| Centro-Oeste | DF | R$ 313.547,70 |
+|  | GO | R$ 1.587.789,63 |
+|  | MS | R$ 1.005.725,64 |
+|  | MT | R$ 1.197.321,02 |
+| Nordeste | AL | R$ 606.720,00 |
+|  | BA | R$ 3.199.008,73 |
+|  | CE | R$ 2.269.756,37 |
+|  | MA | R$ 1.427.171,40 |
+|  | PB | R$ 1.300.000,00 |
+|  | PE | R$ 1.946.400,00 |
+|  | PI | R$ 996.890,00 |
+|  | RN | R$ 1.552.257,00 |
+|  | SE | R$ 580.644,29 |
+| Norte | AC | R$ 711.429,11 |
+|  | AM | R$ 1.047.885,52 |
+|  | AP | R$ 343.557,00 |
+|  | PA | R$ 2.636.642,93 |
+|  | RO | R$ 751.846,56 |
+|  | RR | R$ 321.000,00 |
+|  | TO | R$ 751.518,98 |
+| Sudeste | ES | R$ 817.725,50 |
+|  | MG | R$ 3.843.080,00 |
+|  | RJ | R$ 1.689.504,90 |
+|  | RJ - CBMERJ | R$ 388.763,10 |
+|  | SP | R$ 4.516.075,93 |
+| Sul | PR | R$ 1.622.256,51 |
+|  | RS | R$ 1.805.542,78 |
+|  | SC | R$ 862.647,27 |
+| Brasil | Total | R$ 40.092.707,87 |

@@ -33,4 +33,6 @@ Diretor-Geral
 
 Nº de Acidentes por Milhão de Trem km
 
-<table><tr></tr><tr><td><p>Ano</p></td><td><p>2018</p></td><td><p>2019</p></td><td><p>2020</p></td><td><p>2021</p></td><td><p>2022</p></td></tr><tr><td><p>Meta de</p><p>Segurança</p></td><td><p>24,60</p></td><td><p>23,69</p></td><td><p>22,82</p></td><td><p>21,98</p></td><td><p>21,18</p></td></tr></table>
+| Ano | 2018 | 2019 | 2020 | 2021 | 2022 |
+| --- | --- | --- | --- | --- | --- |
+| Meta de<br>Segurança | 24,60 | 23,69 | 22,82 | 21,98 | 21,18 |

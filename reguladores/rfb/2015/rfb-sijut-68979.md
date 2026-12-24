@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68979/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68979/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68979"
-sha256_texto: "5bcadf6d38c7451e4e3754ff31247d131c31c6f39db38f7fd22e2c3a40765aee"
+sha256_texto: "1d42b2db44c274c3e0d7410f75cbb384123c99c17304c73813c6fb19aeb2e2d1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LAG nº 9, de 26 de outubro de 2015
@@ -43,8 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJs das pessoas jurídicas excluídas
 
-<table>  	<col>  	<tr>  		<td>  			<p>79.821.831/0001-84</p>  		</td>  	</tr>  </table>
+79.821.831/0001-84
 
 Relação dos CPFs das pessoas físicas excluídas
 
-<table>  	<col>  	<tr>  		<td>  			<p>295.845.909-87</p>  		</td>  	</tr>  </table>
+295.845.909-87

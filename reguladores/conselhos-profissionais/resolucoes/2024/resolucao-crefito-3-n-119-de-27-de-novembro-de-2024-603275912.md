@@ -31,13 +31,43 @@ CONSIDERANDO os termos do Artigo 43, Parágrafo 1º, Inciso I, da Lei nº 4320, 
 
 SUPLEMENTAR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01.10 - Serviços Extraordinários</p></td>      <td rowspan="1" colspan="1"><p>R$ 98.105,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03 - USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.006 - DIÁRIAS/AUXÍLIOS REPRESENTAÇÕES E JETONS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.006.001 - Diárias a Funcionários</p></td>      <td rowspan="1" colspan="1"><p>R$ 63.419,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04 - SERVICOS TERCEIROS - PESSOAS JURIDICAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.013 - Passagens Aéreas, Terrestres e Marítimas</p></td>      <td rowspan="1" colspan="1"><p>R$ 66.206,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.04.030 - Serviços de Medicina do Trabalho</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.999,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.05 - TRIBUTARIAS E CONTRIBUTIVAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.05.002 - CONTRIBUIÇÕES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.05.002.001 - Cota Parte</p></td>      <td rowspan="1" colspan="1"><p>R$ 111.392,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.06 - DEMAIS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.06.004 - Despesas Miúdas de Pronto Pagamento</p></td>      <td rowspan="1" colspan="1"><p>R$ 29.897,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.07 - SERVIÇOS BANCÁRIOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.07.002 - Tarifas sobre Cobrança</p></td>      <td rowspan="1" colspan="1"><p>R$ 117.574,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 495.593,64</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| --- | --- |
+| 6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS |  |
+| 6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL |  |
+| 6.2.2.1.1.01.01.01.10 - Serviços Extraordinários | R$ 98.105,07 |
+| 6.2.2.1.1.01.04.03 - USO DE BENS E SERVIÇOS |  |
+| 6.2.2.1.1.01.04.03.006 - DIÁRIAS/AUXÍLIOS REPRESENTAÇÕES E JETONS |  |
+| 6.2.2.1.1.01.04.03.006.001 - Diárias a Funcionários | R$ 63.419,55 |
+| 6.2.2.1.1.01.04.04 - SERVICOS TERCEIROS - PESSOAS JURIDICAS |  |
+| 6.2.2.1.1.01.04.04.013 - Passagens Aéreas, Terrestres e Marítimas | R$ 66.206,00 |
+| 6.2.2.1.1.01.04.04.030 - Serviços de Medicina do Trabalho | R$ 8.999,62 |
+| 6.2.2.1.1.01.04.05 - TRIBUTARIAS E CONTRIBUTIVAS |  |
+| 6.2.2.1.1.01.04.05.002 - CONTRIBUIÇÕES |  |
+| 6.2.2.1.1.01.04.05.002.001 - Cota Parte | R$ 111.392,03 |
+| 6.2.2.1.1.01.04.06 - DEMAIS DESPESAS CORRENTES |  |
+| 6.2.2.1.1.01.04.06.004 - Despesas Miúdas de Pronto Pagamento | R$ 29.897,03 |
+| 6.2.2.1.1.01.04.07 - SERVIÇOS BANCÁRIOS |  |
+| 6.2.2.1.1.01.04.07.002 - Tarifas sobre Cobrança | R$ 117.574,34 |
+| TOTAL | R$ 495.593,64 |
 
 **Artigo 2º** - Aprovar a anulação de dotação orçamentária do exercício de 2024, do Conselho Regional de Fisioterapia e Terapia Ocupacional da 3ª Região, no valor de R$ 495.593,64 (quatrocentos e noventa e cinco mil quinhentos e noventa e três reais e sessenta e quatro centavos), nas seguintes dotações:
 
 ANULAÇÃO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.01.01.01 - Salários</p></td>      <td rowspan="1" colspan="1"><p>R$ 98.105,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03 - USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.006 - DIÁRIAS/AUXÍLIOS REPRESENTAÇÕES E JETONS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.01.04.03.006.002 - Diárias a Conselheiros</p></td>      <td rowspan="1" colspan="1"><p>R$ 63.419,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02 - CRÉDITO DISPONÍVEL DESPESA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.02 - INVERSÕES FINANCEIRAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.02.02 - AQUISIÇÃO DE IMOVEIS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.02.02.001 - Aquisição de Imóveis</p></td>      <td rowspan="1" colspan="1"><p>R$ 334.069,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 495.593,64</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.1.01 - CRÉDITO DISPONÍVEL DESPESA CORRENTE |  |
+| --- | --- |
+| 6.2.2.1.1.01.01 - PESSOAL E ENCARGOS SOCIAIS |  |
+| 6.2.2.1.1.01.01.01 - REMUNERAÇÃO PESSOAL |  |
+| 6.2.2.1.1.01.01.01.01 - Salários | R$ 98.105,07 |
+| 6.2.2.1.1.01.04.03 - USO DE BENS E SERVIÇOS |  |
+| 6.2.2.1.1.01.04.03.006 - DIÁRIAS/AUXÍLIOS REPRESENTAÇÕES E JETONS |  |
+| 6.2.2.1.1.01.04.03.006.002 - Diárias a Conselheiros | R$ 63.419,55 |
+| 6.2.2.1.1.02 - CRÉDITO DISPONÍVEL DESPESA DE CAPITAL |  |
+| 6.2.2.1.1.02.02 - INVERSÕES FINANCEIRAS |  |
+| 6.2.2.1.1.02.02.02 - AQUISIÇÃO DE IMOVEIS |  |
+| 6.2.2.1.1.02.02.02.001 - Aquisição de Imóveis | R$ 334.069,02 |
+| TOTAL | R$ 495.593,64 |
 
 **Artigo 3º** - Os valores dos presentes créditos serão cobertos com recursos provenientes da anulação que trata o Artigo 2º.
 

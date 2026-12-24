@@ -311,7 +311,20 @@ III - a boa-fé do signatário." (NR)
 
 Quadro I - Fator de ponderação da pena-base de multa aplicável
 
-<table><tr></tr><tr><td><p>Tipo de instituição ou de atividade</p></td><td><p>Fator de ponderação (PJ)</p></td><td><p>Fator de ponderação (administradores, membros da diretoria, do conselho de administração, do conselho fiscal, do comitê de auditoria e de outros órgãos previstos no estatuto ou no contrato social de instituição)</p></td><td></td></tr><tr><td><p>Banco Múltiplo, Banco Comercial, Banco de Investimento, Banco de Câmbio e Caixa Econômica que integre conglomerado prudencial enquadrado no Segmento 1 (S1), nos termos da Resolução nº 4.553, de 2017.</p></td><td><p>100</p></td><td><p>5</p></td><td></td></tr><tr><td><p>Banco Múltiplo, Banco Comercial, Banco de Investimento, Banco de Câmbio, Banco de Desenvolvimento e Caixa Econômica, exceto as instituições que integrem conglomerado prudencial enquadrado no Segmento 1 (S1), e Instituidor de Arranjo de Pagamento.</p></td><td><p>10</p></td><td><p>3</p></td><td></td></tr><tr><td><p>Instituição de pagamento.</p></td><td><p>6</p></td><td><p>1</p></td><td></td></tr><tr><td><p>Sociedade de Arrendamento Mercantil e Associação de Poupança e Empréstimo.</p></td><td><p>4</p></td><td><p>1</p></td><td></td></tr><tr><td><p>Cooperativa de Crédito - Confederação e Cooperativa de Crédito - Central.</p></td><td><p>3</p></td><td><p>1</p></td><td></td></tr><tr><td><p>Agência de Fomento, Sociedade de Crédito, Financiamento e Investimento, Sociedade Corretora de Títulos e Valores Mobiliários, Cooperativa de Crédito Plena.</p></td><td><p>2</p></td><td><p>0,5</p></td><td></td></tr><tr><td><p>Administradora de Consórcio - bens imóveis.</p></td><td><p>2</p></td><td><p>0,5</p></td><td></td></tr><tr><td><p>Sociedade Distribuidora de Títulos e Valores Mobiliários e Administradora de Consórcio - bens móveis e serviços.</p></td><td><p>2</p></td><td><p>0, 5</p></td><td></td></tr><tr><td><p>Companhia Hipotecária.</p></td><td><p>2</p></td><td><p>0,5</p></td><td></td></tr><tr><td><p>Sociedade de Crédito Direto e Sociedade de Empréstimos entre Pessoas</p></td><td><p>2</p></td><td><p>0,5</p></td><td></td></tr><tr><td><p>Agente Fiduciário em emissão de Letra Imobiliária de Crédito</p></td><td><p>2</p></td><td><p>0, 5</p></td><td></td></tr><tr><td><p>Outras instituições ou atividades supervisionadas</p></td><td><p>2</p></td><td><p>0, 5</p></td><td><p>" (NR)</p></td></tr></table>
+| Tipo de instituição ou de atividade | Fator de ponderação (PJ) | Fator de ponderação (administradores, membros da diretoria, do conselho de administração, do conselho fiscal, do comitê de auditoria e de outros órgãos previstos no estatuto ou no contrato social de instituição) |  |
+| --- | --- | --- | --- |
+| Banco Múltiplo, Banco Comercial, Banco de Investimento, Banco de Câmbio e Caixa Econômica que integre conglomerado prudencial enquadrado no Segmento 1 (S1), nos termos da Resolução nº 4.553, de 2017. | 100 | 5 |  |
+| Banco Múltiplo, Banco Comercial, Banco de Investimento, Banco de Câmbio, Banco de Desenvolvimento e Caixa Econômica, exceto as instituições que integrem conglomerado prudencial enquadrado no Segmento 1 (S1), e Instituidor de Arranjo de Pagamento. | 10 | 3 |  |
+| Instituição de pagamento. | 6 | 1 |  |
+| Sociedade de Arrendamento Mercantil e Associação de Poupança e Empréstimo. | 4 | 1 |  |
+| Cooperativa de Crédito - Confederação e Cooperativa de Crédito - Central. | 3 | 1 |  |
+| Agência de Fomento, Sociedade de Crédito, Financiamento e Investimento, Sociedade Corretora de Títulos e Valores Mobiliários, Cooperativa de Crédito Plena. | 2 | 0,5 |  |
+| Administradora de Consórcio - bens imóveis. | 2 | 0,5 |  |
+| Sociedade Distribuidora de Títulos e Valores Mobiliários e Administradora de Consórcio - bens móveis e serviços. | 2 | 0, 5 |  |
+| Companhia Hipotecária. | 2 | 0,5 |  |
+| Sociedade de Crédito Direto e Sociedade de Empréstimos entre Pessoas | 2 | 0,5 |  |
+| Agente Fiduciário em emissão de Letra Imobiliária de Crédito | 2 | 0, 5 |  |
+| Outras instituições ou atividades supervisionadas | 2 | 0, 5 | " (NR) |
 
 **Art. 2º** Ficam revogados os seguintes dispositivos da Circular nº 3.857, de 2017:
 

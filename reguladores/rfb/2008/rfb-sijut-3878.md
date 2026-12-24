@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3878/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3878/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3878"
-sha256_texto: "26349fc75cde9d12c936237cfd1260511146a68f8767e9d671a9f74997171dff"
+sha256_texto: "fc976aef46d9dc2804cab66bcab50e61418e86c2d180c0b124e190fbddbb139e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 17, de 24 de abril de 2008
@@ -27,7 +27,9 @@ O SECRETÁRIO ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência III - R Rígida Free Fresh KS/SC 19/12/2007
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal                    </p>          <div>          </div>        </td>        <td>          <p>Embalagem                    </p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial                    </p>          <div>          </div>        </td>        <td>          <p>Versão                    </p>          <div>          </div>        </td>        <td>          <p>Vigência                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III           - R                    </p>          <div>          </div>        </td>        <td>          <p>Rígida                                        </p>          <div>          </div>        </td>        <td>          <p>Free           Fresh                                        </p>          <div>          </div>        </td>        <td>          <p>KS/SC                                        </p>          <div>          </div>        </td>        <td>          <p>19/12/2007                    </p>          <div>          </div>        </td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III - R | Rígida | Free Fresh | KS/SC | 19/12/2007 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

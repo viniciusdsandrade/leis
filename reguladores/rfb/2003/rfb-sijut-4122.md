@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4122/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4122/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4122"
-sha256_texto: "b9e0be149711b994ab1faa934e76545c61bf510f5cc69b7ebeadfafbe89c87ce"
+sha256_texto: "28a7a52b3598319d3d26683e9baa76387ae6887e3cced68eaf5942f4e11270bd"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 24, de 23 de abril de 2003
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome do veículo: PEUGEOT BOXER 10 LUG Versão: Combinato Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Peugeot Fabricante: Iveco Fiat Brasil Ltda - Brasil Ano/modelo: 2003
 
-<table>   <tbody><tr>    <td>     <p>Nome do veículo: PEUGEOT    BOXER 10 LUG</p>    <p>Versão: Combinato</p>    <p>Capacidade de transporte:    10 (dez) pessoas sentadas, incluindo o motorista</p>    <p>Tipo de Ignição: por    compressão </p>    <p>Cilindradas: 2.800cm³</p>    <p>Marca: Peugeot</p>     <p>Fabricante: Iveco Fiat    Brasil Ltda - Brasil</p>    <p>Ano/modelo: 2003</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: PEUGEOT BOXER 10 LUG
+
+Versão: Combinato
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Peugeot
+
+Fabricante: Iveco Fiat Brasil Ltda - Brasil
+
+Ano/modelo: 2003

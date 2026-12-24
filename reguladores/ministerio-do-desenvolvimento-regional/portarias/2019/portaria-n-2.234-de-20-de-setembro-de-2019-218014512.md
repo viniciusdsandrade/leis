@@ -21,7 +21,24 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Novo Horizonte</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>62</p></td><td><p>01/08/2019</p></td><td><p>59051.007358/2019-29</p></td></tr><tr><td><p>BA</p></td><td><p>Macururé</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>048</p></td><td><p>08/08/2019</p></td><td><p>59051.007332/2019-81</p></td></tr><tr><td><p>BA</p></td><td><p>Capela do Alto Alegre</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>099</p></td><td><p>12/08/2019</p></td><td><p>59051.007360/2019-06</p></td></tr><tr><td><p>BA</p></td><td><p>Boa Nova</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>095</p></td><td><p>19/08/2019</p></td><td><p>59051.007329/2019-67</p></td></tr><tr><td><p>BA</p></td><td><p>Muquém de São Francisco</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>032</p></td><td><p>26/08/2019</p></td><td><p>59051.007352/2019-51</p></td></tr><tr><td><p>BA</p></td><td><p>Coronel João Sá</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>150</p></td><td><p>26/08/2019</p></td><td><p>59051.007366/2019-75</p></td></tr><tr><td><p>BA</p></td><td><p>Tanhaçu</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>434</p></td><td><p>02/09/2019</p></td><td><p>59051.007365/2019-21</p></td></tr><tr><td><p>BA</p></td><td><p>Piripá</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>095</p></td><td><p>05/09/2019</p></td><td><p>59051.007361/2019-42</p></td></tr><tr><td><p>MG</p></td><td><p>Buenópolis</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>193</p></td><td><p>09/07/2019</p></td><td><p>59051.007209/2019-60</p></td></tr><tr><td><p>MG</p></td><td><p>Itaobim</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>121</p></td><td><p>13/08/2019</p></td><td><p>59051.007355/2019-95</p></td></tr><tr><td><p>MG</p></td><td><p>Veredinha</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>779</p></td><td><p>04/09/2019</p></td><td><p>59051.007351/2019-15</p></td></tr><tr><td><p>PI</p></td><td><p>Curimatá</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>013</p></td><td><p>05/07/2019</p></td><td><p>59051.007271/2019-51</p></td></tr><tr><td><p>PI</p></td><td><p>Assunção do Piauí</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>04</p></td><td><p>22/07/2019</p></td><td><p>59051.007241/2019-45</p></td></tr><tr><td><p>PI</p></td><td><p>Santana do Piauí</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>018</p></td><td><p>05/08/2019</p></td><td><p>59051.007325/2019-89</p></td></tr><tr><td><p>SC</p></td><td><p>Balneário Piçarras</p></td><td><p>Erosão costeira/Marinha - 1.1.4.1.0</p></td><td><p>039</p></td><td><p>21/07/2019</p></td><td><p>59051.007316/2019-98</p></td></tr><tr><td><p>SC</p></td><td><p>Itapoá</p></td><td><p>Erosão costeira/Marinha - 1.1.4.1.0</p></td><td><p>4085</p></td><td><p>05/08/2019</p></td><td><p>59051.007319/2019-21</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Novo Horizonte | Estiagem - 1.4.1.1.0 | 62 | 01/08/2019 | 59051.007358/2019-29 |
+| BA | Macururé | Estiagem - 1.4.1.1.0 | 048 | 08/08/2019 | 59051.007332/2019-81 |
+| BA | Capela do Alto Alegre | Estiagem - 1.4.1.1.0 | 099 | 12/08/2019 | 59051.007360/2019-06 |
+| BA | Boa Nova | Estiagem - 1.4.1.1.0 | 095 | 19/08/2019 | 59051.007329/2019-67 |
+| BA | Muquém de São Francisco | Estiagem - 1.4.1.1.0 | 032 | 26/08/2019 | 59051.007352/2019-51 |
+| BA | Coronel João Sá | Estiagem - 1.4.1.1.0 | 150 | 26/08/2019 | 59051.007366/2019-75 |
+| BA | Tanhaçu | Estiagem - 1.4.1.1.0 | 434 | 02/09/2019 | 59051.007365/2019-21 |
+| BA | Piripá | Estiagem - 1.4.1.1.0 | 095 | 05/09/2019 | 59051.007361/2019-42 |
+| MG | Buenópolis | Seca - 1.4.1.2.0 | 193 | 09/07/2019 | 59051.007209/2019-60 |
+| MG | Itaobim | Estiagem - 1.4.1.1.0 | 121 | 13/08/2019 | 59051.007355/2019-95 |
+| MG | Veredinha | Seca - 1.4.1.2.0 | 779 | 04/09/2019 | 59051.007351/2019-15 |
+| PI | Curimatá | Estiagem - 1.4.1.1.0 | 013 | 05/07/2019 | 59051.007271/2019-51 |
+| PI | Assunção do Piauí | Seca - 1.4.1.2.0 | 04 | 22/07/2019 | 59051.007241/2019-45 |
+| PI | Santana do Piauí | Estiagem - 1.4.1.1.0 | 018 | 05/08/2019 | 59051.007325/2019-89 |
+| SC | Balneário Piçarras | Erosão costeira/Marinha - 1.1.4.1.0 | 039 | 21/07/2019 | 59051.007316/2019-98 |
+| SC | Itapoá | Erosão costeira/Marinha - 1.1.4.1.0 | 4085 | 05/08/2019 | 59051.007319/2019-21 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

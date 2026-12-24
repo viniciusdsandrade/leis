@@ -31,7 +31,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>194</p> </td> <td> <p>9021.29.00</p> <p>9021.10.10 9021.10.20</p> </td> <td> <p> Implantes ósseo integráveis, na forma de parafuso, e seus componentes manufaturados, tais como tampas de proteção, montadores, conjuntos, pilares (cicatrizador, conector, de transferência ou temporário), cilindros, seus acessórios, destinados  a sustentar, amparar, acoplar ou fixar próteses dentárias.</p> </td> </tr></tbody></table>
+| 194 | 9021.29.00<br>9021.10.10 9021.10.20 | Implantes ósseo integráveis, na forma de parafuso, e seus componentes manufaturados, tais como tampas de proteção, montadores, conjuntos, pilares (cicatrizador, conector, de transferência ou temporário), cilindros, seus acessórios, destinados a sustentar, amparar, acoplar ou fixar próteses dentárias. |
+| --- | --- | --- |
 
 .”.
 

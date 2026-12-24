@@ -29,7 +29,9 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>CEST</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> </tr><tr><td> <p>13.0</p> </td> <td> <p>20.013.00</p> </td> <td> <p>3304.91.00</p> </td> <td> <p>Pós, incluídos os compactos</p> </td> </tr></tbody></table>
+| **ITEM** | **CEST** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- | --- |
+| 13.0 | 20.013.00 | 3304.91.00 | Pós, incluídos os compactos |
 
 “.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50507/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50507/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50507"
-sha256_texto: "93ca55e128080e98951f2ad4ec8c81089ae8a0be8ed376a03d4cf316380dea90"
+sha256_texto: "c5eb2cd2a0911f86a875bbdc511747607854b01aa514e28715ae2e32843eace4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 1, de 6 de março de 2014
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJs das pessoas jurídicas e CPF da pessoas física:
 
-<table>   <tr>    <td>    <p>01.047.776/0001-20 </p>    </td>    <td>    <p>ANKARA COMÉRCIO E IMPORTAÇÃO    LTDA-ME </p>    </td>   </tr>   <tr>    <td>    <p>87.124.582/0001-04 </p>    </td>    <td>    <p>PROCERGS-CIA DE    PROCESSAMENTO DE DADOS </p>    </td>   </tr>   <tr>    <td>    <p>92.759.141/0001-00 </p>    </td>    <td>    <p>RITTER ENGENHARIA INDÚSTRIA    E COMÉRCIO </p>    </td>   </tr>   <tr>    <td>    <p>541.853.190-53 </p>    </td>    <td>    <p>AILTON BATISTA DOS SANTOS </p>    </td>   </tr>  </table>
+| 01.047.776/0001-20 | ANKARA COMÉRCIO E IMPORTAÇÃO LTDA-ME |
+| --- | --- |
+| 87.124.582/0001-04 | PROCERGS-CIA DE PROCESSAMENTO DE DADOS |
+| 92.759.141/0001-00 | RITTER ENGENHARIA INDÚSTRIA E COMÉRCIO |
+| 541.853.190-53 | AILTON BATISTA DOS SANTOS |

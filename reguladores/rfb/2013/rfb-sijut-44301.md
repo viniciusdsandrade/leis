@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44301/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44301/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44301"
-sha256_texto: "be5b0121c0156b97c4403cacd4c24850343d75b28139020f404fa9eeb66bbbf9"
+sha256_texto: "4774694100c6f8f0fdeadec486a4a61d9353fbc88ae125b4cc1d49cf37c005b4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 13, de 25 de julho de 2013
@@ -25,6 +25,17 @@ O CHEFE SUBSTITUTO DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO – SACAT
 
 Artigo único. Declarar o cancelamento no Cadastro de Pessoas Físicas (CPF) das inscrições abaixo identificadas, por constatar multiplicidade de inscrição apurada nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>ANDRE    DIAS DE MORAES</p>    </td>    <td>    <p>095.770.919-62 </p>    </td>    <td>    <p>10940.720885/2013-23</p>    </td>   </tr>   <tr>    <td>    <p>JOÃO    BATISTA PEREIRA</p>    </td>    <td>    <p>095.819.989-26</p>    </td>    <td>    <p>10940.721062/2013-15</p>    </td>   </tr>   <tr>    <td>    <p>ELAINE    DA SILVA BETIM</p>    </td>    <td>    <p>094.660.189-57 </p>    </td>    <td>    <p>10940.721164/2013-31</p>    </td>   </tr>   <tr>    <td>    <p>JAIME CHOCRALLAD OJAIMI</p>    </td>    <td>    <p>092.460.529-43</p>    </td>    <td>    <p>10940.721165/2013-85</p>    </td>   </tr>   <tr>    <td>    <p>JAIME CHOUCRALLAD OJAIMI</p>    </td>    <td>    <p>095.282.099-47</p>    </td>    <td>    <p>10940.721165/2013-85</p>    </td>   </tr>   <tr>    <td>    <p>JAIME CHOUCRALLAD OJAIMI</p>    </td>    <td>    <p>099.019.279-27</p>    </td>    <td>    <p>10940.721165/2013-85</p>    </td>   </tr>   <tr>    <td>    <p>JEAN    FELIPE KOSKOSKI MEDEIROS</p>    </td>    <td>    <p>098.676.899-50</p>    </td>    <td>    <p>10940.721166/2013-20</p>    </td>   </tr>   <tr>    <td>    <p>RENATO    ANTONIO DALAGO JUNIOR</p>    </td>    <td>    <p>097.843.109-02</p>    </td>    <td>    <p>10940.721167/2013-14</p>    </td>   </tr>   <tr>    <td>    <p>VALDEMAR    DA SILVA</p>    </td>    <td>    <p>087.573.939-31</p>    </td>    <td>    <p>10940.721169/2013-63</p>    </td>   </tr>   <tr>    <td>    <p>VALDEMAR    DA SILVA</p>    </td>    <td>    <p>095.671.749-70</p>    </td>    <td>    <p>10940.721169/2013-63</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| ANDRE DIAS DE MORAES | 095.770.919-62 | 10940.720885/2013-23 |
+| JOÃO BATISTA PEREIRA | 095.819.989-26 | 10940.721062/2013-15 |
+| ELAINE DA SILVA BETIM | 094.660.189-57 | 10940.721164/2013-31 |
+| JAIME CHOCRALLAD OJAIMI | 092.460.529-43 | 10940.721165/2013-85 |
+| JAIME CHOUCRALLAD OJAIMI | 095.282.099-47 | 10940.721165/2013-85 |
+| JAIME CHOUCRALLAD OJAIMI | 099.019.279-27 | 10940.721165/2013-85 |
+| JEAN FELIPE KOSKOSKI MEDEIROS | 098.676.899-50 | 10940.721166/2013-20 |
+| RENATO ANTONIO DALAGO JUNIOR | 097.843.109-02 | 10940.721167/2013-14 |
+| VALDEMAR DA SILVA | 087.573.939-31 | 10940.721169/2013-63 |
+| VALDEMAR DA SILVA | 095.671.749-70 | 10940.721169/2013-63 |
 
 RUBEN EPITÁCIO BARROS DA SILVA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43228/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43228/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43228"
-sha256_texto: "7de10bb530fa00c78df801595df8114d93d2a65b059434b28f8346adbc935adc"
+sha256_texto: "edba7a330e3ea52fca9a9ae7e98ed42b4bb53c79677b5c2bba89ddeb0bfb67bf"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/MGA nº 2, de 21 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MARINGÁ/PR, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso VII do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - prática de qualquer procedimento tendente a subtrair receita da optante, mediante simulação de ato - as pessoas jurídicas relacionadas no quadro abaixo, conforme os fatos relatados nos processos administrativos respectivos, com efeitos a partir de 1º de fevereiro de 2008:
 
-<table>   <tr>    <td>    <p>Razão Social </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>COMÉRCIO DE PRODUTOS AGRICOLAS CAMPOS VERDES LTDA </p>    </td>    <td>    <p>01.019.008/0001-62 </p>    </td>    <td>    <p>10950.720.188/2013-53 </p>    </td>   </tr>  </table>
+| Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| COMÉRCIO DE PRODUTOS AGRICOLAS CAMPOS VERDES LTDA | 01.019.008/0001-62 | 10950.720.188/2013-53 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -23,10 +23,40 @@ Homologar o resultado final de aprovados no XVII CURSO DE FORMAÇÃO PROFISSIONA
 
 Aprovados em situação REGULAR
 
-<table><tr></tr><tr><td></td><td><p>#NOME</p></td></tr><tr><td><p>1</p></td><td><p>ALISSON VIEIRA NASCIMENTO</p></td></tr><tr><td><p>2</p></td><td><p>BRUNA TOZETTO MENON</p></td></tr><tr><td><p>3</p></td><td><p>BRUNO DRUMMOND RODRIGUES</p></td></tr><tr><td><p>4</p></td><td><p>CAROLINE PEREIRA MARTENDAL</p></td></tr><tr><td><p>5</p></td><td><p>CRISTOFHER GUIDONI BONDAN</p></td></tr><tr><td><p>6</p></td><td><p>DOUGLAS MENIN DE OLIVEIRA</p></td></tr><tr><td><p>7</p></td><td><p>EVELINE QUEIROZ DE PINHO TAVARES</p></td></tr><tr><td><p>8</p></td><td><p>FELIPE PRAXEDES DE SOUZA ESTEVES</p></td></tr><tr><td><p>9</p></td><td><p>FREDERICO AZEREDO BORGES</p></td></tr><tr><td><p>10</p></td><td><p>GLAUCO MEDEIROS VOLPE</p></td></tr><tr><td><p>11</p></td><td><p>HARNYSEN DANTAS AMORIM</p></td></tr><tr><td><p>12</p></td><td><p>HEITOR FAGUNDES RAMOS</p></td></tr><tr><td><p>13</p></td><td><p>HENRIQUE DE OLIVEIRA BIANCHI</p></td></tr><tr><td><p>14</p></td><td><p>JOSE EDUARDO CARDOSO</p></td></tr><tr><td><p>15</p></td><td><p>LEANDRO AUGUSTO SILVEIRA ARTESE</p></td></tr><tr><td><p>16</p></td><td><p>LUCAS RODRIGUES BEZERRA GOMES</p></td></tr><tr><td><p>17</p></td><td><p>LUCAS VIANA GONCALVES</p></td></tr><tr><td><p>18</p></td><td><p>LUIZA MARIA DE ARAUJO</p></td></tr><tr><td><p>19</p></td><td><p>MANOEL ANTONIO PEREIRA DOS SANTOS</p></td></tr><tr><td><p>20</p></td><td><p>MAXSANDER LUIZ DE ALMEIDA</p></td></tr><tr><td><p>21</p></td><td><p>MAYKON ANDERSON DE SOUZA SOARES</p></td></tr><tr><td><p>22</p></td><td><p>NATALIA ESPINOLA DI LORENZO</p></td></tr><tr><td><p>23</p></td><td><p>RAFAELA OLIVEIRA LLORENTE BARRIO</p></td></tr><tr><td><p>24</p></td><td><p>RICARDO TAFARELO MORENO ARAUJO</p></td></tr><tr><td><p>25</p></td><td><p>RODRIGO AUGUSTO BONATTO CORDOURO</p></td></tr><tr><td><p>26</p></td><td><p>VICTOR HUGO DE AGUIAR ARRUDA</p></td></tr><tr><td><p>27</p></td><td><p>VITOR FONSECA FARAGE</p></td></tr></table>
+|  | #NOME |
+| --- | --- |
+| 1 | ALISSON VIEIRA NASCIMENTO |
+| 2 | BRUNA TOZETTO MENON |
+| 3 | BRUNO DRUMMOND RODRIGUES |
+| 4 | CAROLINE PEREIRA MARTENDAL |
+| 5 | CRISTOFHER GUIDONI BONDAN |
+| 6 | DOUGLAS MENIN DE OLIVEIRA |
+| 7 | EVELINE QUEIROZ DE PINHO TAVARES |
+| 8 | FELIPE PRAXEDES DE SOUZA ESTEVES |
+| 9 | FREDERICO AZEREDO BORGES |
+| 10 | GLAUCO MEDEIROS VOLPE |
+| 11 | HARNYSEN DANTAS AMORIM |
+| 12 | HEITOR FAGUNDES RAMOS |
+| 13 | HENRIQUE DE OLIVEIRA BIANCHI |
+| 14 | JOSE EDUARDO CARDOSO |
+| 15 | LEANDRO AUGUSTO SILVEIRA ARTESE |
+| 16 | LUCAS RODRIGUES BEZERRA GOMES |
+| 17 | LUCAS VIANA GONCALVES |
+| 18 | LUIZA MARIA DE ARAUJO |
+| 19 | MANOEL ANTONIO PEREIRA DOS SANTOS |
+| 20 | MAXSANDER LUIZ DE ALMEIDA |
+| 21 | MAYKON ANDERSON DE SOUZA SOARES |
+| 22 | NATALIA ESPINOLA DI LORENZO |
+| 23 | RAFAELA OLIVEIRA LLORENTE BARRIO |
+| 24 | RICARDO TAFARELO MORENO ARAUJO |
+| 25 | RODRIGO AUGUSTO BONATTO CORDOURO |
+| 26 | VICTOR HUGO DE AGUIAR ARRUDA |
+| 27 | VITOR FONSECA FARAGE |
 
 Aprovados em situação SUB JUDICE
 
-<table><tr></tr><tr><td></td><td><p>#NOME</p></td></tr><tr><td><p>1</p></td><td><p>AMANDA LUCILA MEDEIROS DA SILVA</p></td></tr></table>
+|  | #NOME |
+| --- | --- |
+| 1 | AMANDA LUCILA MEDEIROS DA SILVA |
 
 VANESSA GONÇALVES LEITE DE SOUZA

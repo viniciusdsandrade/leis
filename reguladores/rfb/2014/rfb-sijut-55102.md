@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55102/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55102/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55102"
-sha256_texto: "c888c7b6326979cd854722e3e0e005d55bdc3755fbc789126679c121cd0b08fd"
+sha256_texto: "663997387632dc471b979637b17ab8c5147138a343e1ecf77d8995d5515710cc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 180, de 13 de agosto de 2014
@@ -25,6 +25,9 @@ DANIEL DE SOUZA DE TRIGUEIROS, Chefe Substituto da Seção de Programação, Ava
 
 Autorizar o fornecimento de 7.242(sete mil, duzentos e quarenta e dois ) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0003-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JW  			BLACK LABEL</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 750 ml, 40 GL, idade acima de 12 anos</p>  		</td>  		<td>  			<p>1.212</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JW  			BLACK LABEL</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 1.500 ml, 40 GL, idade acima de 12 anos</p>  		</td>  		<td>  			<p>6.030</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| JW BLACK LABEL | Caixas de 12 garrafas de 750 ml, 40 GL, idade acima de 12 anos | 1.212 |
+| JW BLACK LABEL | Caixas de 6 garrafas de 1.500 ml, 40 GL, idade acima de 12 anos | 6.030 |
 
 DANIEL DE SOUZA DE TRIGUEIROS

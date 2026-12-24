@@ -29,10 +29,18 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Helena Mendes Abelaira</p></td>      <td rowspan="1" colspan="1"><p>8,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Giovana Pascoali Rodovanski</p></td>      <td rowspan="1" colspan="1"><p>8,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Maria Cristine Campos</p></td>      <td rowspan="1" colspan="1"><p>8,81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Ana Elisa Speck Aguiar</p></td>      <td rowspan="1" colspan="1"><p>8,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Helena Trevisan Schroeder</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Helena Mendes Abelaira | 8,96 |
+| 2º | Giovana Pascoali Rodovanski | 8,85 |
+| 3º | Maria Cristine Campos | 8,81 |
+| 4º | Ana Elisa Speck Aguiar | 8,75 |
+| 5º | Helena Trevisan Schroeder | 8,33 |
 
 Lista de pessoas candidatas com deficiência:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Fabiana Quartiero Pereira</p></td>      <td rowspan="1" colspan="1"><p>8,20</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Fabiana Quartiero Pereira | 8,20 |
 
 CARLA CERDOTE DA SILVA

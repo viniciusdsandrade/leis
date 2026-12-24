@@ -41,4 +41,6 @@ ANEXO II DA RESOLUÇÃO NORMATIVA Nº 465/2021
 
 64\. TERAPIA ANTINEOPLÁSICA ORAL PARA TRATAMENTO DO CÂNCER
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSTÂNCIA</p></td>      <td rowspan="1" colspan="1"><p>LOCALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>INDICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olaparibe</p></td>      <td rowspan="1" colspan="1"><p>Mama</p></td>      <td rowspan="1" colspan="1"><p>Tratamento adjuvante de pacientes adultos com câncer de mama inicial de alto risco HER2 negativo, com mutação BRCA, que foram previamente tratados com quimioterapia neoadjuvante ou adjuvante</p></td>     </tr>    </tbody>   </table>
+| SUBSTÂNCIA | LOCALIZAÇÃO | INDICAÇÃO |
+| --- | --- | --- |
+| Olaparibe | Mama | Tratamento adjuvante de pacientes adultos com câncer de mama inicial de alto risco HER2 negativo, com mutação BRCA, que foram previamente tratados com quimioterapia neoadjuvante ou adjuvante |

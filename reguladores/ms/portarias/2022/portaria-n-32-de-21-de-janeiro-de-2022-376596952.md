@@ -37,7 +37,21 @@ RIM: 24.08
 
 ALAGOAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 99 AL 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Wellington Rodrigues Porciuncula Junior, cirurgião geral e urologista, CRM 5667 - AL;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Rogerio Cesar Correia Bernardo, cirurgião geral e urologista, CRM 4193 - AL;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Elton Correia Alves, cirurgião vascular, CRM 5599 - AL;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Bruno Leonardo de Freitas Soares, cirurgião vascular, CRM 6653 - AL;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Andre Gustavo Correia Pinto, cirurgião geral e urologista, CRM 6207 - AL;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Ayrla Paulina Barbosa Lira, nefrologista, CRM 7173 - AL;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Flora Braga Vaz, nefrologista, CRM 7294 - AL.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 99 AL 03
+
+XI - membro: Wellington Rodrigues Porciuncula Junior, cirurgião geral e urologista, CRM 5667 - AL;
+
+XII - membro: Rogerio Cesar Correia Bernardo, cirurgião geral e urologista, CRM 4193 - AL;
+
+XIII - membro: Elton Correia Alves, cirurgião vascular, CRM 5599 - AL;
+
+XIV - membro: Bruno Leonardo de Freitas Soares, cirurgião vascular, CRM 6653 - AL;
+
+XV - membro: Andre Gustavo Correia Pinto, cirurgião geral e urologista, CRM 6207 - AL;
+
+XVI - membro: Ayrla Paulina Barbosa Lira, nefrologista, CRM 7173 - AL;
+
+XVII - membro: Flora Braga Vaz, nefrologista, CRM 7294 - AL.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada no art. 9° da Portaria SAS/MS nº 139, de 28 de janeiro de 2019, publicada no Diário Oficial da União nº 23, de 1º de fevereiro de 2019, seção 1, páginas 60 e 61, os membros a seguir:
 
@@ -45,7 +59,11 @@ CORAÇÃO: 24.11
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 01 MG 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX - membro: Juliana Rodrigues Soares Oliveira, cardiologista, CRM 46687 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XX - membro: Andre Silva Rodrigues, cardiologista, CRM 61384 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 01 MG 02
+
+XIX - membro: Juliana Rodrigues Soares Oliveira, cardiologista, CRM 46687 - MG;
+
+XX - membro: Andre Silva Rodrigues, cardiologista, CRM 61384 - MG.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 9° da Portaria SAES/MS nº 750, de 11 de junho de 2019, publicada no Diário Oficial da União nº 114, de 14 de junho de 2019, seção 1, páginas 89 e 90, o membro a seguir:
 
@@ -53,7 +71,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 14 SC 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Marlon Araujo Ramos, ortopedista e traumatologista, CRM 17066 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 14 SC 06
+
+XVI - membro: Marlon Araujo Ramos, ortopedista e traumatologista, CRM 17066 - SC.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

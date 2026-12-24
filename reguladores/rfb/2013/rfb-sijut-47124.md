@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47124/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47124/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47124"
-sha256_texto: "3852e35a59fb728f8d7c186cea33c2246e1b27ca972cb2d5d6554551f90856df"
+sha256_texto: "810b28a9064088327d02d74fbb57386de16b65a84b69d289f0df36735084474e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 349, de 10 de outubro de 2013
@@ -25,7 +25,9 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIRO, no us
 
 **Art. 1º** Incluído como Ajudante de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>ANDRE LUIS DE SOUZA </p>    </td>    <td>    <p>026.272.677-79 </p>    </td>    <td>    <p>10074.722480/2013-86 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| ANDRE LUIS DE SOUZA | 026.272.677-79 | 10074.722480/2013-86 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

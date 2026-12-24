@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44509/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44509/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44509"
-sha256_texto: "d27cb967f842262c6c5425d89dde471ff2b0e232fe1e7875cb486178b70c4d8d"
+sha256_texto: "22b8436b40fc1dfd943a95f93cd33c97a1b5db4455583f744fa72fb42fcfbd9c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF04 nº 12, de 5 de agosto de 2013
@@ -27,11 +27,19 @@ A SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 4ª REGIÃO FISCAL, no uso da 
 
 **Art. 2º.** Aplica-se o regime aos produtos abaixo relacionados, os quais serão remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição    do Produto </p>    </td>    <td>    <p>Código/TIPI    </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Filme    Metalizado </p>    </td>    <td>    <p>3920.20.19    </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Filme    Transparente </p>    </td>    <td>    <p>3920.20.19    </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Filme    Pérola </p>    </td>    <td>    <p>3920.20.19    </p>    </td>    <td>    <p>15% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| Filme Metalizado | 3920.20.19 | 15% |
+| Filme Transparente | 3920.20.19 | 15% |
+| Filme Pérola | 3920.20.19 | 15% |
 
 **Art. 3º.** Os produtos constantes do art. 2º serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos seguintes produtos:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Finalidade </p>    </td>    <td>    <p>Código/TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Filme Técnico Bopp Laminado </p>    </td>    <td>    <p>Fabricação de embalagens de material plástico </p>    </td>    <td>    <p>3923.21.90 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Filme Técnico Laminado </p>    </td>    <td>    <p>Fabricação de embalagens de material plástico </p>    </td>    <td>    <p>3923.21.90 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Filme Técnico Bopp </p>    </td>    <td>    <p>Fabricação de embalagens de material plástico </p>    </td>    <td>    <p>3923.21.90 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código/TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Filme Técnico Bopp Laminado | Fabricação de embalagens de material plástico | 3923.21.90 | 15% |
+| Filme Técnico Laminado | Fabricação de embalagens de material plástico | 3923.21.90 | 15% |
+| Filme Técnico Bopp | Fabricação de embalagens de material plástico | 3923.21.90 | 15% |
 
 **Art. 4º.** Este ADE não convalida a classificação fiscal nem a correspondente alíquota dos produtos mencionados nos arts. 2º e 3º.
 

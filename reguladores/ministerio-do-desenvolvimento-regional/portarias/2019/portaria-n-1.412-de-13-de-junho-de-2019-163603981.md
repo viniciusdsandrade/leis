@@ -37,4 +37,6 @@ GUSTAVO H. RIGODANZO CANUTO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 02) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Prefeitura Municipal de Cascavel-PR</p></td><td><p>3495.5.1107/2018</p></td><td><p>Elaboração do Plano de Mobilidade Urbana e do Projeto de Ação Imediata no Trânsito (PAIT) do Município de Cascavel-PR</p></td><td><p>Caixa Econômica Federal</p></td><td><p>R$ 3.515.000,00</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de Cascavel-PR | 3495.5.1107/2018 | Elaboração do Plano de Mobilidade Urbana e do Projeto de Ação Imediata no Trânsito (PAIT) do Município de Cascavel-PR | Caixa Econômica Federal | R$ 3.515.000,00 |

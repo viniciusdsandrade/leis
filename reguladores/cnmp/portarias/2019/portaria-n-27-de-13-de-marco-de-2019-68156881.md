@@ -31,8 +31,34 @@ RAQUEL ELIAS FERREIRA DODGE
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 59000 - Conselho Nacional do Ministério Público</p></td></tr><tr><td><p>UNIDADE: 59101 - Conselho Nacional do Ministério Público</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2100</p></td><td><p>Aprimoramento do Ministério Público</p></td><td><p>75.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>03 122</p></td><td><p>2100 216H</p></td><td><p>Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>75.000</p></td></tr><tr><td><p>03 122</p></td><td><p>2100 216H 5664</p></td><td><p>Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos - Em Brasília - DF</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>75.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>75.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>75.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>75.000</p></td></tr></table>
+| ÓRGÃO: 59000 - Conselho Nacional do Ministério Público |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 59101 - Conselho Nacional do Ministério Público |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2100 | Aprimoramento do Ministério Público | 75.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 122 | 2100 216H | Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos |  |  |  |  |  |  | 75.000 |
+| 03 122 | 2100 216H 5664 | Ajuda de Custo para Moradia ou Auxílio-Moradia a Agentes Públicos - Em Brasília - DF |  |  |  |  |  |  | 75.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 75.000 |
+| TOTAL - FISCAL | 75.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 75.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 59000 - Conselho Nacional do Ministério Público</p></td></tr><tr><td><p>UNIDADE: 59101 - Conselho Nacional do Ministério Público</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2100</p></td><td><p>Aprimoramento do Ministério Público</p></td><td><p>75.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>03 032</p></td><td><p>2100 8010</p></td><td><p>Atuação Estratégica para Controle e Fortalecimento do Ministério Público</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>75.000</p></td></tr><tr><td><p>03 032</p></td><td><p>2100 8010 0001</p></td><td><p>Atuação Estratégica para Controle e Fortalecimento do Ministério Público - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>75.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>75.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>75.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>75.000</p></td></tr></table>
+| ÓRGÃO: 59000 - Conselho Nacional do Ministério Público |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 59101 - Conselho Nacional do Ministério Público |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2100 | Aprimoramento do Ministério Público | 75.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 032 | 2100 8010 | Atuação Estratégica para Controle e Fortalecimento do Ministério Público |  |  |  |  |  |  | 75.000 |
+| 03 032 | 2100 8010 0001 | Atuação Estratégica para Controle e Fortalecimento do Ministério Público - Nacional |  |  |  |  |  |  | 75.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 75.000 |
+| TOTAL - FISCAL | 75.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 75.000 |  |  |  |  |  |  |  |  |

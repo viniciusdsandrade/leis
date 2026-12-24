@@ -47,4 +47,10 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td><td rowspan="1" colspan="1"><p>COMPETÊNCIA APRESENTADA</p><p>(2020)</p></td><td rowspan="1" colspan="1"><p>EMAD I</p></td><td rowspan="1" colspan="1"><p>VALOR (R$)</p><p>EMAD I</p></td><td rowspan="1" colspan="1"><p>VALOR (R$)</p><p>A SER PAGO EM PARCELA ÚNICA</p></td></tr><tr><td rowspan="1" colspan="1"><p>MS</p></td><td rowspan="1" colspan="1"><p>500270</p></td><td rowspan="1" colspan="1"><p>CAMPO GRANDE</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td><td rowspan="1" colspan="1"><p>FEVEREIRO</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>50.000,00</p></td><td rowspan="1" colspan="1"><p>50.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>MS</p></td><td rowspan="1" colspan="1"><p>500270</p></td><td rowspan="1" colspan="1"><p>CAMPO GRANDE</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td><td rowspan="1" colspan="1"><p>MARÇO</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>50.000,00</p></td><td rowspan="1" colspan="1"><p>50.000,00</p></td></tr><tr><td rowspan="1" colspan="5"><p>TOTAL</p></td><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>100.000,00</p></td><td rowspan="1" colspan="1"><p>100.000,00</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>COMPETÊNCIA APRESENTADA<br>(2020)</td><td>EMAD I</td><td>VALOR (R$)<br>EMAD I</td><td>VALOR (R$)<br>A SER PAGO EM PARCELA ÚNICA</td></tr>
+<tr><td>MS</td><td>500270</td><td>CAMPO GRANDE</td><td>MUNICIPAL</td><td>FEVEREIRO</td><td>1</td><td>50.000,00</td><td>50.000,00</td></tr>
+<tr><td>MS</td><td>500270</td><td>CAMPO GRANDE</td><td>MUNICIPAL</td><td>MARÇO</td><td>1</td><td>50.000,00</td><td>50.000,00</td></tr>
+<tr><td colspan="5">TOTAL</td><td>2</td><td>100.000,00</td><td>100.000,00</td></tr>
+</table>

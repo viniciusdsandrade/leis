@@ -21,7 +21,9 @@ O SECRETÁRIO DE PLANEJAMENTO, ORÇAMENTO E ADMINISTRAÇÃO SUBSTITITO, DO MINIS
 
 **Art. 1º** Autorizar a Associação Para Conservação das Aves do Brasil- SAVE Brasil mencionada abaixo, a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (Plataforma +Brasil) no instrumento de ajuste firmado com a União, por intermédio do Ministério do Meio Ambiente, com base em prévia análise técnica sobre a necessidade da medida e o montante financeiro envolvido:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenente (CNPJ)</p></td>      <td rowspan="1" colspan="1"><p>Nº Termo de Fomento (Plataforma + Brasil)</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Valor Limite OBTV ao Convenente (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Associação Para Conservação das Aves do Brasil- SAVE Brasil (07.117.000/0001-15)</p></td>      <td rowspan="1" colspan="1"><p>900971/2020</p></td>      <td rowspan="1" colspan="1"><p>02000.001826/2020-73</p></td>      <td rowspan="1" colspan="1"><p>89.116,20</p></td>     </tr>    </tbody>   </table>
+| Convenente (CNPJ) | Nº Termo de Fomento (Plataforma + Brasil) | Processo | Valor Limite OBTV ao Convenente (R$) |
+| --- | --- | --- | --- |
+| Associação Para Conservação das Aves do Brasil- SAVE Brasil (07.117.000/0001-15) | 900971/2020 | 02000.001826/2020-73 | 89.116,20 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

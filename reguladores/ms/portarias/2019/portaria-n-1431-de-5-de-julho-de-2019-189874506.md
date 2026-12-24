@@ -51,12 +51,24 @@ JOAO GABBARDO DOS REIS
 
 ## ANEXO I — Municípios com mudança de tipo de ESF para ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1507300</p></td><td><p>São Félix do Xingu</p></td><td><p>1</p></td></tr><tr><td><p>AP</p></td><td><p>1600709</p></td><td><p>Tartarugalzinho</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td><p><strong>-</strong></p></td><td><p>3</p></td><td><p>3</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| PA | 1501709 | Bragança | 1 |
+| PA | 1507300 | São Félix do Xingu | 1 |
+| AP | 1600709 | Tartarugalzinho | 1 |
+| Total | **-** | 3 | 3 |
 
 ## ANEXO II — Embarcações de pequeno porte e Unidades de Apoio das ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da ESFR</p></td><td><p>Número de Unidade de Apoio</p></td><td><p>Número de Embarcação</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>0000020850</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1507300</p></td><td><p>São Félix do Xingu</p></td><td><p>0001655043</p></td><td><p>4</p></td><td><p>1</p></td></tr><tr><td><p>AP</p></td><td><p>1600709</p></td><td><p>Tartarugalzinho</p></td><td><p>0001601229</p></td><td><p>4</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Número de Unidade de Apoio | Número de Embarcação |
+| --- | --- | --- | --- | --- | --- |
+| PA | 1501709 | Bragança | 0000020850 | 1 | 1 |
+| PA | 1507300 | São Félix do Xingu | 0001655043 | 4 | 1 |
+| AP | 1600709 | Tartarugalzinho | 0001601229 | 4 | 2 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da ESFR</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>0000020850</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1507300</p></td><td><p>São Félix do Xingu</p></td><td><p>0001655043</p></td><td><p>-</p></td><td><p>4</p></td><td><p>3</p></td><td><p>1</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 1501709 | Bragança | 0000020850 | - | - | 1 | - | 1 |
+| PA | 1507300 | São Félix do Xingu | 0001655043 | - | 4 | 3 | 1 | 2 |

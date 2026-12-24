@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55301/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55301/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55301"
-sha256_texto: "725834211d6aaefe547fa4a329a5b9a3a32f06354a3cea031df2456242e19c7c"
+sha256_texto: "0b6d75bc20dc09b43f3e401e254f8fc4d0cf61ebd101cc9c5abdc8cfd32394ca"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 6, de 18 de agosto de 2014
@@ -25,7 +25,12 @@ O Inspetor - Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortal
 
 **Art. 1º** Incluídos no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUCIMÁRIO  			FRANCISCO COSTA BRASIL</p>  		</td>  		<td>  			<p>038.042.923-30</p>  		</td>  		<td>  			<p>11131.720793/2014-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MAGDIEL  			DOS SANTOS PAIXÃO AUGUSTO   			</p>  		</td>  		<td>  			<p>049.363.553-05</p>  		</td>  		<td>  			<p>11131.720803/2014-19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PEDRO  			HENRIQUE CORREIA DA SILVEIRA</p>  		</td>  		<td>  			<p>051.129.063-24</p>  		</td>  		<td>  			<p>11131.720789/2014-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>auriclécia  			gomes FERREIRA</p>  		</td>  		<td>  			<p>033.304.673-04</p>  		</td>  		<td>  			<p>11131.720916/2014-14</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| LUCIMÁRIO FRANCISCO COSTA BRASIL | 038.042.923-30 | 11131.720793/2014-11 |
+| MAGDIEL DOS SANTOS PAIXÃO AUGUSTO | 049.363.553-05 | 11131.720803/2014-19 |
+| PEDRO HENRIQUE CORREIA DA SILVEIRA | 051.129.063-24 | 11131.720789/2014-53 |
+| auriclécia gomes FERREIRA | 033.304.673-04 | 11131.720916/2014-14 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados deverão, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Despachante Aduaneiro e Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 08/06/2012, publicado no DOU de 11/06/2012, alterado pelo ADE-COANA nº 27, de 17 de setembro de 2013.
 

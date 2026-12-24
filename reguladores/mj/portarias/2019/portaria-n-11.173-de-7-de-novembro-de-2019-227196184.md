@@ -23,10 +23,93 @@ Homologar o resultado final de aprovados no XXXIX CURSO DE FORMAÇÃO PROFISSION
 
 Aprovados em situação REGULAR
 
-<table><tr></tr><tr><td></td><td><p>#NOME</p></td></tr><tr><td><p>1</p></td><td><p>AIRTON BARBOSA DIAS JUNIOR</p></td></tr><tr><td><p>2</p></td><td><p>ALEXANDRE CESAR DE OLIVEIRA</p></td></tr><tr><td><p>3</p></td><td><p>ALEXANDRE MAGNO MOREIRA</p></td></tr><tr><td><p>4</p></td><td><p>ALINE JESSICA KNORST</p></td></tr><tr><td><p>5</p></td><td><p>AMILTON CESAR VANDERLEI HACK</p></td></tr><tr><td><p>6</p></td><td><p>ANA CAROLINA SCHWANKE</p></td></tr><tr><td><p>7</p></td><td><p>ANDRE DE OLIVEIRA GURGEL</p></td></tr><tr><td><p>8</p></td><td><p>ANDRE VELLOSO MARTINS</p></td></tr><tr><td><p>9</p></td><td><p>BARBARA LINDENMEYER KEITEL</p></td></tr><tr><td><p>10</p></td><td><p>BRUNO DE CASTRO NOGUEIRA VIEIRA</p></td></tr><tr><td><p>11</p></td><td><p>BRUNO FERNANDO RODRIGUES DINIZ</p></td></tr><tr><td><p>12</p></td><td><p>CARLOS MANOEL GRATEX RIBEIRO</p></td></tr><tr><td><p>13</p></td><td><p>CLAUDIA DE OLIVEIRA DIAZ</p></td></tr><tr><td><p>14</p></td><td><p>DANIEL BARROSO DE CARVALHO</p></td></tr><tr><td><p>15</p></td><td><p>DANIEL MURILLO</p></td></tr><tr><td><p>16</p></td><td><p>DANIEL ROSA SANTOS</p></td></tr><tr><td><p>17</p></td><td><p>DANIELE DO NASCIMENTO SILVA</p></td></tr><tr><td><p>18</p></td><td><p>DAVID FIUZA FIALHO</p></td></tr><tr><td><p>19</p></td><td><p>DIEGO QUEIROZ DE OLIVEIRA</p></td></tr><tr><td><p>20</p></td><td><p>EDCARLOS ALVES DA CUNHA</p></td></tr><tr><td><p>21</p></td><td><p>EDILMAR MOREIRA</p></td></tr><tr><td><p>22</p></td><td><p>EZEQUIEL GENEZINI</p></td></tr><tr><td><p>23</p></td><td><p>FERNANDA MUNIZ BENI</p></td></tr><tr><td><p>24</p></td><td><p>FILIPE FERNANDES LOPES</p></td></tr><tr><td><p>25</p></td><td><p>FRANCILEUDO ALMEIDA RODRIGUES</p></td></tr><tr><td><p>26</p></td><td><p>FREDERICO COTA PACHECO</p></td></tr><tr><td><p>27</p></td><td><p>GIANPAOLO LUCHETI FASANELLA</p></td></tr><tr><td><p>28</p></td><td><p>GUILHERME ANTONIO GONZATTO</p></td></tr><tr><td><p>29</p></td><td><p>GUILHERME MONTEIRO VIEIRA</p></td></tr><tr><td><p>30</p></td><td><p>GUSTAVO IGLESIAS ROSA</p></td></tr><tr><td><p>31</p></td><td><p>HUGO BOTELHO DE CARVALHO</p></td></tr><tr><td><p>32</p></td><td><p>IGOR RODRIGUES CHAMADOIRA MARTINS</p></td></tr><tr><td><p>33</p></td><td><p>JAMIL PAULO MENEZES DE LUCENA</p></td></tr><tr><td><p>34</p></td><td><p>JOAO ROBERTO FERREIRA DE MELO</p></td></tr><tr><td><p>35</p></td><td><p>JOSE CARLOS DOS SANTOS</p></td></tr><tr><td><p>36</p></td><td><p>JOSE FERNANDO XAVIER JUNIOR</p></td></tr><tr><td><p>37</p></td><td><p>JOSE FRANCISCO MADERNAS FILHO</p></td></tr><tr><td><p>38</p></td><td><p>JOSE ULISSES SILVEIRA LIRA JUNIOR</p></td></tr><tr><td><p>39</p></td><td><p>JUAREZ RAMOS DA GAMA JUNIOR</p></td></tr><tr><td><p>40</p></td><td><p>KAROLINE BROTTO MONTAGNER</p></td></tr><tr><td><p>41</p></td><td><p>LEONARDO SILVA VALENGA</p></td></tr><tr><td><p>42</p></td><td><p>LUIZ ENEIAS ZANETTI CARDOSO</p></td></tr><tr><td><p>43</p></td><td><p>LUIZ HENRIQUE CARVALHO DE MIRANDA FILHO</p></td></tr><tr><td><p>44</p></td><td><p>MARCELA LORENZONI DE SOUZA</p></td></tr><tr><td><p>45</p></td><td><p>MARCOS ANTONIO MARCELINO PINHEIRO JUNIOR</p></td></tr><tr><td><p>46</p></td><td><p>MATHEUS MELGACO OLIVEIRA SANTOS</p></td></tr><tr><td><p>47</p></td><td><p>MATHEUS MORAES KAVALCO</p></td></tr><tr><td><p>48</p></td><td><p>MATHEUS SANTANA BORJAILLE BOTELHO</p></td></tr><tr><td><p>49</p></td><td><p>MAURICIO PIVOTTO VIERA</p></td></tr><tr><td><p>50</p></td><td><p>MAYCO MARTINS SANTOS</p></td></tr><tr><td><p>51</p></td><td><p>MICHAEL HENRIQUE FLOES</p></td></tr><tr><td><p>52</p></td><td><p>MIZRAIM RAABE NAUMANN CERQUEIRA LEITE</p></td></tr><tr><td><p>53</p></td><td><p>MOYSES YOCHIHAKI NOGUCHI JUNIOR</p></td></tr><tr><td><p>54</p></td><td><p>NATALIA LAISE MACHADO SERAFIM</p></td></tr><tr><td><p>55</p></td><td><p>NATAN FELIPE MARANHO</p></td></tr><tr><td><p>56</p></td><td><p>NATHALIA CINTRA MANSSANO PERES</p></td></tr><tr><td><p>57</p></td><td><p>NICOLE BISCAIA DA SILVA</p></td></tr><tr><td><p>58</p></td><td><p>NYCOLLAS PASCHOAL</p></td></tr><tr><td><p>59</p></td><td><p>PEDRO RIBEIRO SILVEIRA</p></td></tr><tr><td><p>60</p></td><td><p>RAFAEL FRANÇA NOGUEIRA</p></td></tr><tr><td><p>61</p></td><td><p>RAFAEL RODRIGUES DO PRADO</p></td></tr><tr><td><p>62</p></td><td><p>REGIS MATHEUS DE ANDRADE</p></td></tr><tr><td><p>63</p></td><td><p>RICARDO ALEXANDRE DE OLIVEIRA SOUZA</p></td></tr><tr><td><p>64</p></td><td><p>RICARDO FILIPE RIFFEL</p></td></tr><tr><td><p>65</p></td><td><p>RODRIGO MENDES LOMBA PINHO</p></td></tr><tr><td><p>66</p></td><td><p>ROGER LISBOA MOTHCY</p></td></tr><tr><td><p>67</p></td><td><p>SAMMY OVIO MOLINARI OLIVEIRA</p></td></tr><tr><td><p>68</p></td><td><p>SORAIA DE CASTRO DOMINGUES</p></td></tr><tr><td><p>69</p></td><td><p>THIAGO PEDROSA CORTEZ</p></td></tr><tr><td><p>70</p></td><td><p>VERENA FURST GIESBRECHT GOMES BRANDAO</p></td></tr><tr><td><p>71</p></td><td><p>VICTOR AFONSO MEDRADO MASCARENHAS</p></td></tr><tr><td><p>72</p></td><td><p>VINICIUS GONCALVES</p></td></tr><tr><td><p>73</p></td><td><p>VITOR AUGUSTO GIRARDI NOGAROLI</p></td></tr><tr><td><p>74</p></td><td><p>WELLINGTON FRANCISCO RIOS</p></td></tr></table>
+|  | #NOME |
+| --- | --- |
+| 1 | AIRTON BARBOSA DIAS JUNIOR |
+| 2 | ALEXANDRE CESAR DE OLIVEIRA |
+| 3 | ALEXANDRE MAGNO MOREIRA |
+| 4 | ALINE JESSICA KNORST |
+| 5 | AMILTON CESAR VANDERLEI HACK |
+| 6 | ANA CAROLINA SCHWANKE |
+| 7 | ANDRE DE OLIVEIRA GURGEL |
+| 8 | ANDRE VELLOSO MARTINS |
+| 9 | BARBARA LINDENMEYER KEITEL |
+| 10 | BRUNO DE CASTRO NOGUEIRA VIEIRA |
+| 11 | BRUNO FERNANDO RODRIGUES DINIZ |
+| 12 | CARLOS MANOEL GRATEX RIBEIRO |
+| 13 | CLAUDIA DE OLIVEIRA DIAZ |
+| 14 | DANIEL BARROSO DE CARVALHO |
+| 15 | DANIEL MURILLO |
+| 16 | DANIEL ROSA SANTOS |
+| 17 | DANIELE DO NASCIMENTO SILVA |
+| 18 | DAVID FIUZA FIALHO |
+| 19 | DIEGO QUEIROZ DE OLIVEIRA |
+| 20 | EDCARLOS ALVES DA CUNHA |
+| 21 | EDILMAR MOREIRA |
+| 22 | EZEQUIEL GENEZINI |
+| 23 | FERNANDA MUNIZ BENI |
+| 24 | FILIPE FERNANDES LOPES |
+| 25 | FRANCILEUDO ALMEIDA RODRIGUES |
+| 26 | FREDERICO COTA PACHECO |
+| 27 | GIANPAOLO LUCHETI FASANELLA |
+| 28 | GUILHERME ANTONIO GONZATTO |
+| 29 | GUILHERME MONTEIRO VIEIRA |
+| 30 | GUSTAVO IGLESIAS ROSA |
+| 31 | HUGO BOTELHO DE CARVALHO |
+| 32 | IGOR RODRIGUES CHAMADOIRA MARTINS |
+| 33 | JAMIL PAULO MENEZES DE LUCENA |
+| 34 | JOAO ROBERTO FERREIRA DE MELO |
+| 35 | JOSE CARLOS DOS SANTOS |
+| 36 | JOSE FERNANDO XAVIER JUNIOR |
+| 37 | JOSE FRANCISCO MADERNAS FILHO |
+| 38 | JOSE ULISSES SILVEIRA LIRA JUNIOR |
+| 39 | JUAREZ RAMOS DA GAMA JUNIOR |
+| 40 | KAROLINE BROTTO MONTAGNER |
+| 41 | LEONARDO SILVA VALENGA |
+| 42 | LUIZ ENEIAS ZANETTI CARDOSO |
+| 43 | LUIZ HENRIQUE CARVALHO DE MIRANDA FILHO |
+| 44 | MARCELA LORENZONI DE SOUZA |
+| 45 | MARCOS ANTONIO MARCELINO PINHEIRO JUNIOR |
+| 46 | MATHEUS MELGACO OLIVEIRA SANTOS |
+| 47 | MATHEUS MORAES KAVALCO |
+| 48 | MATHEUS SANTANA BORJAILLE BOTELHO |
+| 49 | MAURICIO PIVOTTO VIERA |
+| 50 | MAYCO MARTINS SANTOS |
+| 51 | MICHAEL HENRIQUE FLOES |
+| 52 | MIZRAIM RAABE NAUMANN CERQUEIRA LEITE |
+| 53 | MOYSES YOCHIHAKI NOGUCHI JUNIOR |
+| 54 | NATALIA LAISE MACHADO SERAFIM |
+| 55 | NATAN FELIPE MARANHO |
+| 56 | NATHALIA CINTRA MANSSANO PERES |
+| 57 | NICOLE BISCAIA DA SILVA |
+| 58 | NYCOLLAS PASCHOAL |
+| 59 | PEDRO RIBEIRO SILVEIRA |
+| 60 | RAFAEL FRANÇA NOGUEIRA |
+| 61 | RAFAEL RODRIGUES DO PRADO |
+| 62 | REGIS MATHEUS DE ANDRADE |
+| 63 | RICARDO ALEXANDRE DE OLIVEIRA SOUZA |
+| 64 | RICARDO FILIPE RIFFEL |
+| 65 | RODRIGO MENDES LOMBA PINHO |
+| 66 | ROGER LISBOA MOTHCY |
+| 67 | SAMMY OVIO MOLINARI OLIVEIRA |
+| 68 | SORAIA DE CASTRO DOMINGUES |
+| 69 | THIAGO PEDROSA CORTEZ |
+| 70 | VERENA FURST GIESBRECHT GOMES BRANDAO |
+| 71 | VICTOR AFONSO MEDRADO MASCARENHAS |
+| 72 | VINICIUS GONCALVES |
+| 73 | VITOR AUGUSTO GIRARDI NOGAROLI |
+| 74 | WELLINGTON FRANCISCO RIOS |
 
 Aprovados em situação SUB JUDICE
 
-<table><tr></tr><tr><td></td><td><p>#NOME</p></td></tr><tr><td><p>1</p></td><td><p>CLAUDIA ALMEIDA TARREGA</p></td></tr><tr><td><p>2</p></td><td><p>DOUGLAS HENRIQUE ALGAYER</p></td></tr><tr><td><p>3</p></td><td><p>FREDERICO JOAO MASSIGNAN FILHO</p></td></tr><tr><td><p>4</p></td><td><p>INA RACHEL DE FARIA VIANA</p></td></tr><tr><td><p>5</p></td><td><p>JOSE EDUARDO DE FARIA MORANDINI</p></td></tr><tr><td><p>6</p></td><td><p>JULIO GLEY DA SILVA</p></td></tr><tr><td><p>7</p></td><td><p>MARCIO COSTA ARMOND</p></td></tr></table>
+|  | #NOME |
+| --- | --- |
+| 1 | CLAUDIA ALMEIDA TARREGA |
+| 2 | DOUGLAS HENRIQUE ALGAYER |
+| 3 | FREDERICO JOAO MASSIGNAN FILHO |
+| 4 | INA RACHEL DE FARIA VIANA |
+| 5 | JOSE EDUARDO DE FARIA MORANDINI |
+| 6 | JULIO GLEY DA SILVA |
+| 7 | MARCIO COSTA ARMOND |
 
 VANESSA GONÇALVES LEITE DE SOUZA

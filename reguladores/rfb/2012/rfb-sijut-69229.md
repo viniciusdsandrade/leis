@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69229/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69229/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69229"
-sha256_texto: "025e924132cb2061c241811bf9ceb41bb0464460a63bba4ba9a2f573a95a31c1"
+sha256_texto: "2292b7ab99642769ac3714b3f4003334351270fccf1e5a16646eb8b7964af718"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/SCS nº 42, de 25 de setembro de 2012
@@ -27,7 +27,11 @@ Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal – REFIS, por estar co
 
 .
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ  				  				</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL   				</p>  			</td>  			<td>  				<p>PROCESSO  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>87.335.709/0001-26  				  				</p>  			</td>  			<td>  				<p>Alcemar  				C. Soares   				</p>  			</td>  			<td>  				<p>13005.722459/2012-10  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>87.723.649/0001-19  				  				</p>  			</td>  			<td>  				<p>Bender  				&amp; Oliveira Ltda.   				</p>  			</td>  			<td>  				<p>13005.722439/2012-31  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>92.638.261/0001-50  				  				</p>  			</td>  			<td>  				<p>J.  				A. A. da Costa   				</p>  			</td>  			<td>  				<p>13005.722448/2012-21  				  				</p>  			</td>  		</tr>  	</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 87.335.709/0001-26 | Alcemar C. Soares | 13005.722459/2012-10 |
+| 87.723.649/0001-19 | Bender &amp; Oliveira Ltda. | 13005.722439/2012-31 |
+| 92.638.261/0001-50 | J. A. A. da Costa | 13005.722448/2012-21 |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

@@ -25,11 +25,19 @@ A Presidenta do Conselho Federal de Nutrição (CFN), no exercício das competê
 
 CRN-5 - PROPOSTA ORÇAMENTÁRIA - 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 7.450.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 7.450.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 5.226.452,63</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 5.226.452,63</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 7.450.000,00 | Despesa Corrente: 7.450.000,00 |
+| Receita Capital: 50.000,00 | Despesa Capital: 50.000,00 |
+| TOTAL: 5.226.452,63 | TOTAL: 5.226.452,63 |
 
 CRN-8 - PROPOSTA ORÇAMENTÁRIA - 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 5.893.400,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 5.893.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 1.758.670,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 1.758.670,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 7.652.070,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 7.652.070,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 5.893.400,00 | Despesa Corrente: 5.893.400,00 |
+| Receita Capital: 1.758.670,00 | Despesa Capital: 1.758.670,00 |
+| TOTAL: 7.652.070,00 | TOTAL: 7.652.070,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -29,7 +29,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Fazenda de Mato
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>Unidade Federada: MATO GROSSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="2"><p>TIPO DE ETANOL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>EHC</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>46.710.597/0002-40</p></td>      <td rowspan="1" colspan="1"><p>13.952.525-4</p></td>      <td rowspan="1" colspan="1"><p>FS I INDUSTRIA DE ETANOL S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">Unidade Federada: MATO GROSSO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td colspan="2">TIPO DE ETANOL</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td></td><td></td><td>EAC</td><td>EHC</td><td></td><td></td><td></td></tr>
+<tr><td>13</td><td>MT</td><td>SIM</td><td>SIM</td><td>46.710.597/0002-40</td><td>13.952.525-4</td><td>FS I INDUSTRIA DE ETANOL S.A.</td></tr>
+</table>
 
 ".
 

@@ -45,4 +45,7 @@ LILIAN DOS SANTOS RAHAL
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ente Federativo</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Limite financeiro de pagamentos a fornecedores pelo Governo Federal</p></td>      <td rowspan="1" colspan="1"><p>Número Mínimo de Beneficiários Fornecedores</p></td>      <td rowspan="1" colspan="1"><p>Percentual de Mulheres</p></td>      <td rowspan="1" colspan="1"><p>Percentual de Fornecedores no CadÚnico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dom Macedo Costa</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>R$ 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>     </tr>    </tbody>   </table>
+| Ente Federativo | UF | Limite financeiro de pagamentos a fornecedores pelo Governo Federal | Número Mínimo de Beneficiários Fornecedores | Percentual de Mulheres | Percentual de Fornecedores no CadÚnico |
+| --- | --- | --- | --- | --- | --- |
+| Bahia | BA | R$ 500.000,00 | 34 | 50% | 60% |
+| Dom Macedo Costa | BA | R$ 200.000,00 | 14 | 50% | 60% |

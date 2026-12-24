@@ -37,4 +37,9 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="11"><p>DESABILITAÇÃO DE LEITOS DE UTI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS A DESABILITAR</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE LEITOS HABILITADOS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO E CUSTEIO</p></td>      <td rowspan="1" colspan="1"><p>CUSTEIO/ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431340</p></td>      <td rowspan="1" colspan="1"><p>NOVO HAMBURGO</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL REGINA NOVO HAMBURGO</p></td>      <td rowspan="1" colspan="1"><p>2232057</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>01 LEITO DE UTI ADULTO I</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>      <td rowspan="1" colspan="1"><p>26.96</p></td>      <td rowspan="1" colspan="1"><p>anterior a 1998</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="11">DESABILITAÇÃO DE LEITOS DE UTI</td></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>ESTABELECIMENTO</td><td>CNES</td><td>GESTÃO</td><td>Nº LEITOS A DESABILITAR</td><td>TOTAL DE LEITOS HABILITADOS</td><td>CÓDIGO</td><td>PORTARIA DE HABILITAÇÃO E CUSTEIO</td><td>CUSTEIO/ANO</td></tr>
+<tr><td>RS</td><td>431340</td><td>NOVO HAMBURGO</td><td>HOSPITAL REGINA NOVO HAMBURGO</td><td>2232057</td><td>MUNICIPAL</td><td>01 LEITO DE UTI ADULTO I</td><td>00</td><td>26.96</td><td>anterior a 1998</td><td>0,00</td></tr>
+</table>

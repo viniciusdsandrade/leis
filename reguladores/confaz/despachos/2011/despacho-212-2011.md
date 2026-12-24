@@ -23,6 +23,10 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 212 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que está habilitado a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) oseguinte estabelecimento:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>   </tr><tr><td>     <p>      Mario Roberto Marinho Galvão Dos Santos ME     </p>    </td>    <td>     <p>      14.146.731/0001-54     </p>    </td>    <td>     <p>      R Joao da Silva Moraes n, 603     </p>     <p>      Centro     </p>     <p>      Ilha da Croa - AL     </p>     <p>      CEP 57.925-000     </p>    </td>   </tr><tr><td>     <p>      Kato &amp; Rabelo Ltda     </p>    </td>    <td>     <p>      10.493.825/0001-49     </p>    </td>    <td>     <p>      R. São Paulo, 635 Loja 01     </p>     <p>      Centro     </p>     <p>      Poços de Caldas - Minas Gerais     </p>     <p>      CEP 37701-012     </p>    </td>   </tr><tr><td>     <p>      Invicta Tecnologia Informática Ltda     </p>    </td>    <td>     <p>      06.919.603/0001-78     </p>    </td>    <td>     <p>      Av. Orlando Rodrigues da Cunha, 155, Bairro:  Leblon,     </p>     <p>      Uberaba - MG     </p>     <p>      Cep: 38030-100     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| Mario Roberto Marinho Galvão Dos Santos ME | 14.146.731/0001-54 | R Joao da Silva Moraes n, 603<br>Centro<br>Ilha da Croa - AL<br>CEP 57.925-000 |
+| Kato &amp; Rabelo Ltda | 10.493.825/0001-49 | R. São Paulo, 635 Loja 01<br>Centro<br>Poços de Caldas - Minas Gerais<br>CEP 37701-012 |
+| Invicta Tecnologia Informática Ltda | 06.919.603/0001-78 | Av. Orlando Rodrigues da Cunha, 155, Bairro: Leblon,<br>Uberaba - MG<br>Cep: 38030-100 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

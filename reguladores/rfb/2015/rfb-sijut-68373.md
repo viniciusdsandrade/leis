@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68373/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68373/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68373"
-sha256_texto: "bc1dd220b06c419ee4b5041badddbd1d0d1286b55d438dfb3d3ac1b1120e84ea"
+sha256_texto: "d0a429952c4fc0e024f6735974091c5d26e58b25a86f2597e21422a49df32b81"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 138, de 6 de outubro de 2015
@@ -25,6 +25,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 1\. Autorizar o fornecimento de 9.210 (nove mil, duzentos e dez) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHIVAS  			REGAL 18 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 750 ml, 40 GL, idade 18 anos</p>  		</td>  		<td>  			<p>6.240</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROYAL  			SALUTE 21 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 700 ml, 40 GL, idade 21 anos</p>  		</td>  		<td>  			<p>2.970</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| CHIVAS REGAL 18 YEARS | Caixas de 6 garrafas de 750 ml, 40 GL, idade 18 anos | 6.240 |
+| ROYAL SALUTE 21 YEARS | Caixas de 6 garrafas de 700 ml, 40 GL, idade 21 anos | 2.970 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

@@ -33,26 +33,45 @@ CARLOS ALBERTO FRANCO FRANÇA
 
 "...............................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Canadá</p></td>      <td rowspan="1" colspan="1"><p>Montreal - FCG</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ottawa</p></td>      <td rowspan="1" colspan="1"><p>46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Toronto</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Vancouver</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>    </tbody>   </table>
+| Canadá | Montreal - FCG | 49 |
+| --- | --- | --- |
+|  | Ottawa | 46 |
+|  | Toronto | 53 |
+|  | Vancouver | 53 |
 
 ...........
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Congo</p></td>      <td rowspan="1" colspan="1"><p>Brazzaville</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>     </tr>    </tbody>   </table>
+| Congo | Brazzaville | 58 |
+| --- | --- | --- |
 
 ...........
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EUA</p></td>      <td rowspan="1" colspan="1"><p>Atlanta</p></td>      <td rowspan="1" colspan="1"><p>46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Boston - FCG</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Chicago</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Hartford</p></td>      <td rowspan="1" colspan="1"><p>47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Houston</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Los Angeles</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Miami</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nova York</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Orlando</p></td>      <td rowspan="1" colspan="1"><p>44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>São Francisco</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Washington</p></td>      <td rowspan="1" colspan="1"><p>47</p></td>     </tr>    </tbody>   </table>
+| EUA | Atlanta | 46 |
+| --- | --- | --- |
+|  | Boston - FCG | 53 |
+|  | Chicago | 73 |
+|  | Hartford | 47 |
+|  | Houston | 49 |
+|  | Los Angeles | 73 |
+|  | Miami | 53 |
+|  | Nova York | 80 |
+|  | Orlando | 44 |
+|  | São Francisco | 73 |
+|  | Washington | 47 |
 
 ............
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Israel</p></td>      <td rowspan="1" colspan="1"><p>Tel Aviv</p></td>      <td rowspan="1" colspan="1"><p>82</p></td>     </tr>    </tbody>   </table>
+| Israel | Tel Aviv | 82 |
+| --- | --- | --- |
 
 ...........
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nova Zelândia</p></td>      <td rowspan="1" colspan="1"><p>Wellington</p></td>      <td rowspan="1" colspan="1"><p>44</p></td>     </tr>    </tbody>   </table>
+| Nova Zelândia | Wellington | 44 |
+| --- | --- | --- |
 
 ..........
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Suriname</p></td>      <td rowspan="1" colspan="1"><p>Paramaribo</p></td>      <td rowspan="1" colspan="1"><p>44</p></td>     </tr>    </tbody>   </table>
+| Suriname | Paramaribo | 44 |
+| --- | --- | --- |
 
 .........

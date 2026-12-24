@@ -27,7 +27,9 @@ Considerando o constante dos autos do processo nº 25000.010034/2024-19, resolve
 
 Unimed Nacional - Cooperativa Central ANS 33967-9
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Franciane Pereira Favero</p></td>      <td rowspan="1" colspan="1"><p>349.790.418-09</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 351.464</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Franciane Pereira Favero | 349.790.418-09 | COREN - SP 351.464 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

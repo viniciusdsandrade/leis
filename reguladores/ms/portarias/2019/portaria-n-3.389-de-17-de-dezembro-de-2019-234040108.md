@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Município de Campinas/SP na Prop
 
 **Art. 1º** Ficam habilitados os leitos da Unidade de Terapia Intensiva - UTI Adulto, Tipo II, do estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO LEITOS NOVOS (R$ ANO)</p></td></tr><tr><td><p>350950</p></td><td><p>SP</p></td><td><p>CAMPINAS</p></td><td><p>HOSPITAL E MATERNIDADE CELSO PIERRO</p></td><td><p>2082128</p></td><td><p>MUNICIPAL</p></td><td><p>86.575</p></td><td><p>UTI ADULTO TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>2</p></td><td><p>17</p></td><td><p>279.572,48</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO LEITOS NOVOS (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350950 | SP | CAMPINAS | HOSPITAL E MATERNIDADE CELSO PIERRO | 2082128 | MUNICIPAL | 86.575 | UTI ADULTO TIPO II | 26.01 - UTI II ADULTO | 2 | 17 | 279.572,48 |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde - SAES/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

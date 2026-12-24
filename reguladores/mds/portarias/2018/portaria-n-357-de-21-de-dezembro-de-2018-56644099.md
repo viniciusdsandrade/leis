@@ -43,4 +43,6 @@ ANTONIO JOSÉ GONÇALVES HENRIQUES
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO/ESTADO</p></td><td><p>ENTE</p></td><td><p>CNPJ</p></td><td><p>NÚMERO PROGRAMAÇÃO</p></td><td><p>EMENDA PARLAMENTAR</p></td><td><p>AÇÃO ORÇAMENTÁRIA</p></td><td><p>VALOR DE CUSTEIO</p></td><td><p>VALOR DE INVESTIMENTO</p></td><td><p>VALOR TOTAL DA PROGRAMAÇÃO</p></td></tr><tr><td><p>RS</p></td><td><p>CHAPADA</p></td><td><p>FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL</p></td><td><p>14.308.499/0001-03</p></td><td><p>40530620180002</p></td><td><p>-----------</p></td><td><p>2B30</p></td><td><p>R$ 150.000,00</p></td><td><p>R$ -</p></td><td><p>R$ 150.000,00</p></td></tr></table>
+| UF | MUNICÍPIO/ESTADO | ENTE | CNPJ | NÚMERO PROGRAMAÇÃO | EMENDA PARLAMENTAR | AÇÃO ORÇAMENTÁRIA | VALOR DE CUSTEIO | VALOR DE INVESTIMENTO | VALOR TOTAL DA PROGRAMAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | CHAPADA | FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL | 14.308.499/0001-03 | 40530620180002 | ----------- | 2B30 | R$ 150.000,00 | R$ - | R$ 150.000,00 |

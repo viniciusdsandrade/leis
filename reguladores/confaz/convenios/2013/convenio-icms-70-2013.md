@@ -31,7 +31,8 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>32.17</p> </td> <td> <p>Máquinas de impressão por jato de tinta, de     uso industrial</p> </td> <td> <p>8443.39.10</p> </td> </tr></tbody></table>
+| 32.17 | Máquinas de impressão por jato de tinta, de uso industrial | 8443.39.10 |
+| --- | --- | --- |
 
 ”.
 

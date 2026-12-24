@@ -33,7 +33,15 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA SANEAMENTO PARA TODOS E OPERAÇÕES DE MERCADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Geográfica</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE</p></td>      <td rowspan="1" colspan="1"><p>195.117</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE</p></td>      <td rowspan="1" colspan="1"><p>1.566.407</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>727.770</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUL</p></td>      <td rowspan="1" colspan="1"><p>562.619</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CENTRO-OESTE</p></td>      <td rowspan="1" colspan="1"><p>948.087</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRASIL</p></td>      <td rowspan="1" colspan="1"><p>4.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OPERAÇÕES DE MERCADO</p></td>      <td rowspan="1" colspan="1"><p>700.000</p></td>     </tr>    </tbody>   </table>
+| Região Geográfica | Valor (R$ 1.000,00) |
+| --- | --- |
+| NORTE | 195.117 |
+| NORDESTE | 1.566.407 |
+| SUDESTE | 727.770 |
+| SUL | 562.619 |
+| CENTRO-OESTE | 948.087 |
+| BRASIL | 4.000.000 |
+| OPERAÇÕES DE MERCADO | 700.000 |
 
 ....... "
 

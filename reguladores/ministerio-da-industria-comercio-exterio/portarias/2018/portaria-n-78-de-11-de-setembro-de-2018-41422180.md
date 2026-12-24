@@ -23,7 +23,9 @@ A SECRETÁRIA DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL - SUBSTITUTA, no u
 
 Art. 1oHabilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa KHOMP INDÚSTRIA E COMÉRCIO LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o no01.277.298/0001-44, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pela habilitação definitiva em vigor, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Aparelhos para recepção de imagem e transmissão de dados em rede com fio.</p></td><td><p>Leitor QR 101 e Leitor QR RFID 101.</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Aparelhos para recepção de imagem e transmissão de dados em rede com fio. | Leitor QR 101 e Leitor QR RFID 101. |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2333/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2333/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2333"
-sha256_texto: "c8756dc341a2edb6b3ce052c4948ce2b56282b6626044b26f3c9f289d53aa106"
+sha256_texto: "613772c0c09a8d03c7ecc1e7290409d6bff6094bec659b60d6f0765006feab61"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 77, de 1º de junho de 1994
@@ -27,7 +27,7 @@ I - Os valores de ressarcimento dos selos de controle das bebidas e dos relógio
 
 GRUPO SUBGRUPO SELO VALOR POR MILHEIRO (CR$) Verde Escuro 43.612,00 Uísque Marrom Escuro 63.254,00 Vermelho 70.359,00 Verde Escuro 16.428,00 Uísque-Miniatura Marrom Escuro 24.729,00 Vermelho 31.274,00 Laranja 26.920,00 BEBIDAS Cinza 26.291,00 Bebidas Alcoólicas Marrom 28.911,00 Verde 23.442,00 Vermelho 70.359,00 bebidas alcoólicas verde 16.428,00 miniatura vermelho 31.274,00 Laranja 18.245,00 aguardente azul 21.807,00 violeta 16.294,00 verde 23.947,00 RELóGIOS vermelho 43.872,00 azul 23.947,00 marrom 43.872,00
 
-<table>  <tr>  <td>                GRUPO         SUBGRUPO          SELO        VALOR POR MILHEIRO                                                    (CR$)                              Verde Escuro        43.612,00                 Uísque       Marrom Escuro       63.254,00                                Vermelho          70.359,00                              Verde Escuro        16.428,00            Uísque-Miniatura  Marrom Escuro       24.729,00                                Vermelho          31.274,00                                Laranja           26.920,00  BEBIDAS                        Cinza            26.291,00           Bebidas Alcoólicas    Marrom           28.911,00                                 Verde            23.442,00                               Vermelho           70.359,00           bebidas alcoólicas    verde            16.428,00               miniatura       vermelho           31.274,00                               Laranja            18.245,00               aguardente        azul             21.807,00                               violeta            16.294,00                                verde             23.947,00  RELóGIOS                    vermelho            43.872,00                                azul              23.947,00                               marrom             43.872,00                </td>  </tr>  </table>
+GRUPO SUBGRUPO SELO VALOR POR MILHEIRO (CR$) Verde Escuro 43.612,00 Uísque Marrom Escuro 63.254,00 Vermelho 70.359,00 Verde Escuro 16.428,00 Uísque-Miniatura Marrom Escuro 24.729,00 Vermelho 31.274,00 Laranja 26.920,00 BEBIDAS Cinza 26.291,00 Bebidas Alcoólicas Marrom 28.911,00 Verde 23.442,00 Vermelho 70.359,00 bebidas alcoólicas verde 16.428,00 miniatura vermelho 31.274,00 Laranja 18.245,00 aguardente azul 21.807,00 violeta 16.294,00 verde 23.947,00 RELóGIOS vermelho 43.872,00 azul 23.947,00 marrom 43.872,00
 
 II - Os estabelecimentos que possuam, à data de vigência deste Ato Declaratório, estoque dos selos referidos no item anterior, poderão utilizá-los, sem ônus de ressarcimento da diferença de valor entre o preço de aquisição dos selos e os novos valores fixados.
 

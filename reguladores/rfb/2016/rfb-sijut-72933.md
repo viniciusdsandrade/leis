@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72933/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72933/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72933"
-sha256_texto: "59427969cc22b6b4fced11cfea0607a0d9aebfb1d3ae6b15dc2da6fd4f381fdd"
+sha256_texto: "ac87720ef340ab7bb56cf543113cf5d1c0db5a4dc6fba16bcd4cb916391e4d1d"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FSA nº 1, de 11 de abril de 2016
@@ -45,4 +45,5 @@ Relação dos CNPJ das pessoas jurídicas excluídas
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>00.696.766/0001-52</p>  		</td>  		<td>  			<p>14.679.492/0001-06</p>  		</td>  		<td>  			<p>15.252.216/0001-11</p>  		</td>  	</tr>  </table>
+| 00.696.766/0001-52 | 14.679.492/0001-06 | 15.252.216/0001-11 |
+| --- | --- | --- |

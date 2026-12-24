@@ -23,7 +23,13 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 176ª reunião ord
 
 **Art. 1º** Fica alterado o Anexo Único do Ato COTEPE/ICMS 48/18, de 20 de setembro de 2018, na coluna referente ao "Mês de Transmissão" de "Julho", que passa a vigorar com a seguinte redação:
 
-<table><tr></tr><tr><td><p>CALENDÁRIO 2019</p></td></tr><tr><td><p>Contribuintes a que se refere o § 2º da cláusula oitava</p></td><td><p>MÊS DE TRANSMISSÃO</p></td></tr><tr><td></td><td><p>JUL</p></td></tr><tr><td><p>Distribuidores que adquiriram combustível de contribuinte substituído</p></td><td><p>2 e 3</p></td></tr><tr><td><p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p></td><td><p>4</p></td></tr><tr><td><p>Refinarias</p></td><td><p>Até dia 13</p></td></tr></table>
+| CALENDÁRIO 2019 |  |
+| --- | --- |
+| Contribuintes a que se refere o § 2º da cláusula oitava | MÊS DE TRANSMISSÃO |
+|  | JUL |
+| Distribuidores que adquiriram combustível de contribuinte substituído | 2 e 3 |
+| Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período. | 4 |
+| Refinarias | Até dia 13 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

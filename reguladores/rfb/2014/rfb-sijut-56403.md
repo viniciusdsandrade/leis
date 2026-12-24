@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56403/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56403/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56403"
-sha256_texto: "0363caab2677bed9530fbec9150ce5d3b2afbc55c6b08d6099f26e56546de6f2"
+sha256_texto: "ddc5ea808ef844049c0d6b007610ff02c18ab6cc846ff0437f927e4b4367e18f"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/AQA nº 46, de 11 de setembro de 2014
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM ARARAQUARA/SP, tendo em vista a compe
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, nos termos da Lei nº 9.964, de 10 de abril de 2000 – a pessoa jurídica relacionada no quadro abaixo, conforme manifestação dessa, para fins de adesão ao parcelamento especial instituído pela Lei nº 12.996/2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			ou Razão Social</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRAZCON  			ASSESSORIA CONTABIL SS LTDA</p>  		</td>  		<td>  			<p>56.888.324/0001-62</p>  		</td>  		<td>  			<p>13851.721194/2014-15</p>  		</td>  	</tr>  </table>
+| Nome ou Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| BRAZCON ASSESSORIA CONTABIL SS LTDA | 56.888.324/0001-62 | 13851.721194/2014-15 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

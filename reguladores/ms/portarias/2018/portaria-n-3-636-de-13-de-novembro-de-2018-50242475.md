@@ -61,4 +61,8 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO REFORMA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>FUNDO ESTADUAL DE SAUDE - FES</p></td><td><p>06023708000118011</p></td><td><p>219.960,00</p></td><td><p>0000</p></td><td><p>10302201520R40001</p></td></tr><tr><td><p>PI</p></td><td><p>TERESINA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE TERESINA</p></td><td><p>11273170000118007</p></td><td><p>219.600,00</p></td><td><p>0000</p></td><td><p>10302201520R40001</p></td></tr><tr><td></td><td></td><td><p>TOTAL</p></td><td><p>2 PROPOSTA(S)</p></td><td><p>439.560,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | MANAUS | FUNDO ESTADUAL DE SAUDE - FES | 06023708000118011 | 219.960,00 | 0000 | 10302201520R40001 |
+| PI | TERESINA | FUNDO MUNICIPAL DE SAUDE DE TERESINA | 11273170000118007 | 219.600,00 | 0000 | 10302201520R40001 |
+|  |  | TOTAL | 2 PROPOSTA(S) | 439.560,00 |  |  |

@@ -29,4 +29,6 @@ ALLAN ROGÉRIO DE ALVARENGA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>PERÍODO DE SEMEADURA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ACRE</p></td>      <td rowspan="1" colspan="1"><p>21 de setembro de 2023 a 28 de janeiro de 2024</p></td>     </tr>    </tbody>   </table>
+| UF | PERÍODO DE SEMEADURA |
+| --- | --- |
+| ACRE | 21 de setembro de 2023 a 28 de janeiro de 2024 |

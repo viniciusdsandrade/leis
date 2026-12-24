@@ -35,11 +35,43 @@ Considerando a avaliação técnica do Departamento de Atenção Especializada e
 
 **Art. 1º** Fica incluído na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS o procedimento a seguir relacionado, especificamente para utilização no âmbito da Central Nacional de Regulação de Alta Complexidade (CNRAC):
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>03.04.01.035-9 - INTERNAÇÃO VIA CNRAC PARA RADIOCIRURGIA OU RADIOTERAPIA ESTEREOTÁXICA FRACIONADA</p></td></tr><tr><td><p>Descrição:</p></td><td><p>Internação de doente (criança, adolescente e adulto) forâneo para radio cirurgia ou radioterapia estereotáxica fracionada encaminhado de um estado a outro por meio da Central Nacional de Regulação</p></td></tr><tr><td></td><td><p>de Alta Complexidade (CNRAC). Admite registro e cobrança concomitantes com o procedimento 03.04.01.021-9 - Radiocirurgia - um isocentro ou com o procedimento 03.04.01.024-3 - Radioterapia</p></td></tr><tr><td></td><td><p>estereotáxica fracionada, em APAC. Excludente com o procedimento 03.04.01.011-1 - Internação p/ radioterapia externa (cobaltoterapia /acelerador linear).</p></td></tr><tr><td><p>Origem:</p></td><td><p></p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>02 - Hospitalar</p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>03 - AIH (Proc. Principal)</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>04 - Fundo de Ações Estratégicas e Compensação (FAEC)</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 10,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$ 13,08</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>23,08</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>006- CNRAC, 007 - Permanência por dia, 009 - Exige CNS</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>12 anos</p></td></tr><tr><td><p>Idade Máxima:</p></td><td><p>130 anos</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>31</p></td></tr><tr><td><p>Pontos:</p></td><td><p>80</p></td></tr><tr><td><p>Especialidade do Leito:</p></td><td><p>03 - Clínico, 07 - Pediátricos</p></td></tr><tr><td><p>CBO:</p></td><td><p>225112, 225121, 225122, 225125, 225330, 225260.</p></td></tr><tr><td><p>CID:</p></td><td><p>C710, C711, C712, C713, C714, C715, C716, C717, C718, C793, D430, D431, D433, D443, Q281,</p><p>Q282.</p></td></tr><tr><td><p>Habilitação:</p></td><td><p>1707 - UNACON com serviço de radioterapia, 1712 - CACON, 1713 - CACON com serviço de oncologia pediátrica.</p></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>105 - Serviço de Atenção em Neurologia/ Neurocirurgia - 003 - Tumores do sistema nervoso, 105 - Serviço de Atenção em Neurologia/ Neurocirurgia - 004 - Neurocirurgia vascular, 132 -</p></td></tr><tr><td></td><td><p>Serviço de Oncologia - 001 - Oncologia pediátrica, 132 - Serviço de Oncologia - 003 - Oncologia clínica, 132 - Serviço de Oncologia - 004 - Radioterapia</p></td></tr><tr><td><p>Renases</p></td><td><p>123</p></td></tr></table>
+| Procedimento: | 03.04.01.035-9 - INTERNAÇÃO VIA CNRAC PARA RADIOCIRURGIA OU RADIOTERAPIA ESTEREOTÁXICA FRACIONADA |
+| --- | --- |
+| Descrição: | Internação de doente (criança, adolescente e adulto) forâneo para radio cirurgia ou radioterapia estereotáxica fracionada encaminhado de um estado a outro por meio da Central Nacional de Regulação |
+|  | de Alta Complexidade (CNRAC). Admite registro e cobrança concomitantes com o procedimento 03.04.01.021-9 - Radiocirurgia - um isocentro ou com o procedimento 03.04.01.024-3 - Radioterapia |
+|  | estereotáxica fracionada, em APAC. Excludente com o procedimento 03.04.01.011-1 - Internação p/ radioterapia externa (cobaltoterapia /acelerador linear). |
+| Origem: |  |
+| Complexidade: | AC - Alta Complexidade |
+| Modalidade: | 02 - Hospitalar |
+| Instrumento de Registro: | 03 - AIH (Proc. Principal) |
+| Tipo de Financiamento: | 04 - Fundo de Ações Estratégicas e Compensação (FAEC) |
+| Valor Ambulatorial SA: | 0,00 |
+| Valor Ambulatorial Total: | 0,00 |
+| Valor Hospitalar SP: | R$ 10,00 |
+| Valor Hospitalar SH: | R$ 13,08 |
+| Valor Hospitalar Total: | 23,08 |
+| Atributo Complementar: | 006- CNRAC, 007 - Permanência por dia, 009 - Exige CNS |
+| Sexo: | Ambos |
+| Idade Mínima | 12 anos |
+| Idade Máxima: | 130 anos |
+| Quantidade Máxima: | 31 |
+| Pontos: | 80 |
+| Especialidade do Leito: | 03 - Clínico, 07 - Pediátricos |
+| CBO: | 225112, 225121, 225122, 225125, 225330, 225260. |
+| CID: | C710, C711, C712, C713, C714, C715, C716, C717, C718, C793, D430, D431, D433, D443, Q281,<br>Q282. |
+| Habilitação: | 1707 - UNACON com serviço de radioterapia, 1712 - CACON, 1713 - CACON com serviço de oncologia pediátrica. |
+| Serviço / Classificação: | 105 - Serviço de Atenção em Neurologia/ Neurocirurgia - 003 - Tumores do sistema nervoso, 105 - Serviço de Atenção em Neurologia/ Neurocirurgia - 004 - Neurocirurgia vascular, 132 - |
+|  | Serviço de Oncologia - 001 - Oncologia pediátrica, 132 - Serviço de Oncologia - 003 - Oncologia clínica, 132 - Serviço de Oncologia - 004 - Radioterapia |
+| Renases | 123 |
 
 **Art. 2º** Ficam incluídos na tabela de procedimentos do SUS atributos para o procedimento 03.04.01.010-3 - Implantação de halo para radiocirurgia conforme se segue:
 
-<table><tr></tr><tr><td><p>Atributos</p></td><td><p></p></td></tr><tr><td><p>Instrumento de registro</p></td><td><p>04- AIH procedimento especial</p></td></tr><tr><td><p>Valor Hospitalar (SH)</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar (SP)</p></td><td><p>R$ 35,00</p></td></tr><tr><td><p>Valor Hospitalar Total</p></td><td><p>R$ 35,00</p></td></tr></table>
+| Atributos |  |
+| --- | --- |
+| Instrumento de registro | 04- AIH procedimento especial |
+| Valor Hospitalar (SH) | R$ 0,00 |
+| Valor Hospitalar (SP) | R$ 35,00 |
+| Valor Hospitalar Total | R$ 35,00 |
 
 **Art. 3º** Fica estabelecida a compatibilidade do procedimento principal 03.04.01.035-9 - Internação via CNRAC para radiocirurgia ou radioterapia estereotáxica fracionada com o procedimento especial 03.04.01.010-3 Implantação de halo para radiocirurgia.
 

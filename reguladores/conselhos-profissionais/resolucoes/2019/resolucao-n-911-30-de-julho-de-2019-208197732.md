@@ -35,8 +35,51 @@ JOSIANE SOARES SANTOS
 
 Quadro de Valores das Referências Salariais
 
-<table><tr></tr><tr><td></td><td><p><strong>Valor</strong></p></td><td></td><td><p>Valor</p></td></tr><tr><td><p>Referência</p></td><td><p>maio/2019</p></td><td><p>Referência</p></td><td><p>maio/2019</p></td></tr><tr><td><p>1</p></td><td><p>1.167,52</p></td><td><p>37</p></td><td><p>4.791,45</p></td></tr><tr><td><p>2</p></td><td><p>1.214,20</p></td><td><p>38</p></td><td><p>4.983,13</p></td></tr><tr><td><p>3</p></td><td><p>1.262,81</p></td><td><p>39</p></td><td><p>5.182,43</p></td></tr><tr><td><p>4</p></td><td><p>1.313,34</p></td><td><p>40</p></td><td><p>5.384,83</p></td></tr><tr><td><p>5</p></td><td><p>1.365,84</p></td><td><p>41</p></td><td><p>5.605,34</p></td></tr><tr><td><p>6</p></td><td><p>1.420,48</p></td><td><p>42</p></td><td><p>5.829,53</p></td></tr><tr><td><p>7</p></td><td><p>1.477,30</p></td><td><p>43</p></td><td><p>6.062,71</p></td></tr><tr><td><p>8</p></td><td><p>1.536,36</p></td><td><p>44</p></td><td><p>6.305,23</p></td></tr><tr><td><p>9</p></td><td><p>1.597,86</p></td><td><p>45</p></td><td><p>6.557,48</p></td></tr><tr><td><p>10</p></td><td><p>1.661,75</p></td><td><p>46</p></td><td><p>6.819,79</p></td></tr><tr><td><p>11</p></td><td><p>1.728,21</p></td><td><p>47</p></td><td><p>7.092,53</p></td></tr><tr><td><p>12</p></td><td><p>1.797,34</p></td><td><p>48</p></td><td><p>7.376,24</p></td></tr><tr><td><p>13</p></td><td><p>1.869,22</p></td><td><p>49</p></td><td><p>7.671,25</p></td></tr><tr><td><p>14</p></td><td><p>1.944,01</p></td><td><p>50</p></td><td><p>7.978,11</p></td></tr><tr><td><p>15</p></td><td><p>2.021,77</p></td><td><p>51</p></td><td><p>8.297,26</p></td></tr><tr><td><p>16</p></td><td><p>2.102,68</p></td><td><p>52</p></td><td><p>8.629,12</p></td></tr><tr><td><p>17</p></td><td><p>2.186,71</p></td><td><p>53</p></td><td><p>8.974,31</p></td></tr><tr><td><p>18</p></td><td><p>2.274,20</p></td><td><p>54</p></td><td><p>9.333,30</p></td></tr><tr><td><p>19</p></td><td><p>2.365,20</p></td><td><p>55</p></td><td><p>9.706,65</p></td></tr><tr><td><p>20</p></td><td><p>2.459,83</p></td><td><p>56</p></td><td><p>10.094,88</p></td></tr><tr><td><p>21</p></td><td><p>2.558,19</p></td><td><p>57</p></td><td><p>10.498,70</p></td></tr><tr><td><p>22</p></td><td><p>2.660,54</p></td><td><p>58</p></td><td><p>10.918,61</p></td></tr><tr><td><p>23</p></td><td><p>2.766,96</p></td><td><p>59</p></td><td><p>11.355,36</p></td></tr><tr><td><p>24</p></td><td><p>2.877,64</p></td><td><p>60</p></td><td><p>11.809,58</p></td></tr><tr><td><p>25</p></td><td><p>2.992,70</p></td><td><p>61</p></td><td><p>12.281,94</p></td></tr><tr><td><p>26</p></td><td><p>3.112,44</p></td><td><p>62</p></td><td><p>12.773,27</p></td></tr><tr><td><p>27</p></td><td><p>3.236,95</p></td><td><p>63</p></td><td><p>13.284,15</p></td></tr><tr><td><p>28</p></td><td><p>3.363,35</p></td><td><p>64</p></td><td><p>13.815,51</p></td></tr><tr><td><p>29</p></td><td><p>3.501,05</p></td><td><p>65</p></td><td><p>14.368,17</p></td></tr><tr><td><p>30</p></td><td><p>3.641,09</p></td><td><p>66</p></td><td><p>14.942,88</p></td></tr><tr><td><p>31</p></td><td><p>3.786,77</p></td><td><p>67</p></td><td><p>15.540,62</p></td></tr><tr><td><p>32</p></td><td><p>3.938,22</p></td><td><p>68</p></td><td><p>16.162,21</p></td></tr><tr><td><p>33</p></td><td><p>4.095,75</p></td><td><p>69</p></td><td><p>16.808,68</p></td></tr><tr><td><p>34</p></td><td><p>4.259,57</p></td><td><p>70</p></td><td><p>17.481,86</p></td></tr><tr><td><p>35</p></td><td><p>4.429,98</p></td><td><p>71</p></td><td><p>18.180,26</p></td></tr><tr><td><p>36</p></td><td><p>4.607,18</p></td><td></td><td></td></tr></table>
+|  | **Valor** |  | Valor |
+| --- | --- | --- | --- |
+| Referência | maio/2019 | Referência | maio/2019 |
+| 1 | 1.167,52 | 37 | 4.791,45 |
+| 2 | 1.214,20 | 38 | 4.983,13 |
+| 3 | 1.262,81 | 39 | 5.182,43 |
+| 4 | 1.313,34 | 40 | 5.384,83 |
+| 5 | 1.365,84 | 41 | 5.605,34 |
+| 6 | 1.420,48 | 42 | 5.829,53 |
+| 7 | 1.477,30 | 43 | 6.062,71 |
+| 8 | 1.536,36 | 44 | 6.305,23 |
+| 9 | 1.597,86 | 45 | 6.557,48 |
+| 10 | 1.661,75 | 46 | 6.819,79 |
+| 11 | 1.728,21 | 47 | 7.092,53 |
+| 12 | 1.797,34 | 48 | 7.376,24 |
+| 13 | 1.869,22 | 49 | 7.671,25 |
+| 14 | 1.944,01 | 50 | 7.978,11 |
+| 15 | 2.021,77 | 51 | 8.297,26 |
+| 16 | 2.102,68 | 52 | 8.629,12 |
+| 17 | 2.186,71 | 53 | 8.974,31 |
+| 18 | 2.274,20 | 54 | 9.333,30 |
+| 19 | 2.365,20 | 55 | 9.706,65 |
+| 20 | 2.459,83 | 56 | 10.094,88 |
+| 21 | 2.558,19 | 57 | 10.498,70 |
+| 22 | 2.660,54 | 58 | 10.918,61 |
+| 23 | 2.766,96 | 59 | 11.355,36 |
+| 24 | 2.877,64 | 60 | 11.809,58 |
+| 25 | 2.992,70 | 61 | 12.281,94 |
+| 26 | 3.112,44 | 62 | 12.773,27 |
+| 27 | 3.236,95 | 63 | 13.284,15 |
+| 28 | 3.363,35 | 64 | 13.815,51 |
+| 29 | 3.501,05 | 65 | 14.368,17 |
+| 30 | 3.641,09 | 66 | 14.942,88 |
+| 31 | 3.786,77 | 67 | 15.540,62 |
+| 32 | 3.938,22 | 68 | 16.162,21 |
+| 33 | 4.095,75 | 69 | 16.808,68 |
+| 34 | 4.259,57 | 70 | 17.481,86 |
+| 35 | 4.429,98 | 71 | 18.180,26 |
+| 36 | 4.607,18 |  |  |
 
 Tabela de Remuneração dos Cargos em Comissão
 
-<table><tr></tr><tr><td><p><strong>Código</strong></p></td><td><p>Nomenclatura</p></td><td><p>Salário maio/2019</p></td></tr><tr><td><p>CCG</p></td><td><p>Coordenador Executivo</p></td><td><p>10.799,63</p></td></tr><tr><td><p>CFO</p></td><td><p>Coordenador Financeiro</p></td><td><p>10.799,63</p></td></tr><tr><td><p>CCA</p></td><td><p>Assessor Especial</p></td><td><p>10.799,63</p></td></tr><tr><td><p>CCA</p></td><td><p>Assessor de Comunicação Social</p></td><td><p>10.799,63</p></td></tr></table>
+| **Código** | Nomenclatura | Salário maio/2019 |
+| --- | --- | --- |
+| CCG | Coordenador Executivo | 10.799,63 |
+| CFO | Coordenador Financeiro | 10.799,63 |
+| CCA | Assessor Especial | 10.799,63 |
+| CCA | Assessor de Comunicação Social | 10.799,63 |

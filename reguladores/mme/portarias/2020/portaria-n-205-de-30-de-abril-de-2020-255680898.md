@@ -107,7 +107,12 @@ II - 5% (cinco por cento) do investimento estimado para implantação do empreen
 
 III - até 5% (cinco por cento) do investimento estimado para implantação de empreendimento, aplicada de forma progressiva, aumentando à medida que, de acordo com a fiscalização, ocorrerem atrasos injustificados superiores a 60 (sessenta) dias nos marcos do cronograma de implantação do empreendimento indicados no Quadro a seguir, e observado que:
 
-<table><tr></tr><tr><td><p>Marco do cronograma</p></td><td><p>Período de atraso</p></td><td><p>Multa editalícia/contratual</p></td></tr><tr><td></td><td></td><td><p>% do investimento</p></td><td><p>Valor (R$)</p></td></tr><tr><td><p>Início das Obras Civis das Estruturas*</p></td><td><p>&gt; 60 dias</p></td><td><p>1,25%</p></td><td><p>1.899.670,63</p></td></tr><tr><td><p>Início da Operação Comercial da Última Unidade Geradora</p></td><td></td><td><p>2,5% a 5,0%</p></td><td><p>3.799.341,25 a 7.598.682,50</p></td></tr><tr><td><p>Limite de Cumulação de Multas Editalícias/Contratuais</p></td><td><p>-</p></td><td><p>5,0%</p></td><td><p>7.598.682,50</p></td></tr></table>
+| Marco do cronograma | Período de atraso | Multa editalícia/contratual |  |
+| --- | --- | --- | --- |
+|  |  | % do investimento | Valor (R$) |
+| Início das Obras Civis das Estruturas\* | &gt; 60 dias | 1,25% | 1.899.670,63 |
+| Início da Operação Comercial da Última Unidade Geradora |  | 2,5% a 5,0% | 3.799.341,25 a 7.598.682,50 |
+| Limite de Cumulação de Multas Editalícias/Contratuais | - | 5,0% | 7.598.682,50 |
 
 \*Não se limita à infraestrutura de canteiro de obras e acessos.
 
@@ -187,8 +192,28 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Robert David Klein</p></td><td><p>CPF: 056.185.937-00</p></td></tr><tr><td><p>Representante legal: Nicolas Paul Antoine Thouverez</p></td><td><p>CPF: 233.971.118-54</p></td></tr><tr><td><p>Responsável técnico: Vitor Rodrigo Alves Emerenciano</p></td><td><p>CPF: 046.596.904-66</p></td></tr><tr><td><p>Contador: Olivia Raquel Vieira dos Santos</p></td><td><p>CPF: 118.055.627-54</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>118.587.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>8.055.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>25.331.650,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>151.973.650,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>107.617.970,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>7.309.910,00</p></td></tr><tr><td><p>Outros</p></td><td><p>22.988.470,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>137.916.350,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de fevereiro de 2023 a 1º de dezembro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Robert David Klein | CPF: 056.185.937-00 |
+| Representante legal: Nicolas Paul Antoine Thouverez | CPF: 233.971.118-54 |
+| Responsável técnico: Vitor Rodrigo Alves Emerenciano | CPF: 046.596.904-66 |
+| Contador: Olivia Raquel Vieira dos Santos | CPF: 118.055.627-54 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 118.587.000,00 |
+| Serviços | 8.055.000,00 |
+| Outros | 25.331.650,00 |
+| Total (1) | 151.973.650,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 107.617.970,00 |
+| Serviços | 7.309.910,00 |
+| Outros | 22.988.470,00 |
+| Total (2) | 137.916.350,00 |
+| Período de execução do projeto: De 1º de fevereiro de 2023 a 1º de dezembro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Voltalia Energia do Brasil Ltda.</p></td><td><p>CNPJ</p><p>08.351.042/0001-89</p></td><td><p>Participação</p><p>100%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Voltalia Energia do Brasil Ltda. | CNPJ<br>08.351.042/0001-89 | Participação<br>100% |

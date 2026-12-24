@@ -31,8 +31,15 @@ AYRTON GALICIANI MARTINELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p><strong>PRONAC</strong></p></td><td><p><strong>PROJETO</strong></p></td><td><p><strong>PROPONENTE</strong></p></td><td><p><strong>RESUMO DO PROJETO</strong></p></td><td><p><strong>VALOR CAPTADO (R$)</strong></p></td></tr><tr><td><p>185044</p></td><td><p>Festival de Joinville 2019</p></td><td><p>Instituto Festival de Dança de Joinville</p></td><td><p>Realizar todos os anos, no mês de julho, o Festival de Dança de Joinville e todas as atividades simultâneas que compõem o evento.</p></td><td><p>1.294.000,00</p></td></tr><tr><td><p>184677</p></td><td><p>Circuito TIC</p></td><td><p>Invento Criações e Produções de Eventos LTDA ME</p></td><td><p>Circulação de atrações artísticas do Festival Internacional de Teatro Infantil do Ceará (TIC) em periferias de centros urbanos.</p></td><td><p>404.001,68</p></td></tr><tr><td><p>078859</p></td><td><p>Rondon e a Cartografia</p></td><td><p>Edson de Souza (Cacá de Souza)</p></td><td><p>Produção de um filme, média metragem, com a duração de 18 minutos, em vídeo, sobre o Marechal Rondon, considerado o PAI DAS COMUNICAÇÕES.</p></td><td><p>200.000,00</p></td></tr></table>
+| **PRONAC** | **PROJETO** | **PROPONENTE** | **RESUMO DO PROJETO** | **VALOR CAPTADO (R$)** |
+| --- | --- | --- | --- | --- |
+| 185044 | Festival de Joinville 2019 | Instituto Festival de Dança de Joinville | Realizar todos os anos, no mês de julho, o Festival de Dança de Joinville e todas as atividades simultâneas que compõem o evento. | 1.294.000,00 |
+| 184677 | Circuito TIC | Invento Criações e Produções de Eventos LTDA ME | Circulação de atrações artísticas do Festival Internacional de Teatro Infantil do Ceará (TIC) em periferias de centros urbanos. | 404.001,68 |
+| 078859 | Rondon e a Cartografia | Edson de Souza (Cacá de Souza) | Produção de um filme, média metragem, com a duração de 18 minutos, em vídeo, sobre o Marechal Rondon, considerado o PAI DAS COMUNICAÇÕES. | 200.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p><strong>PRONAC</strong></p></td><td><p><strong>PROJETO</strong></p></td><td><p><strong>PROPONENTE</strong></p></td><td><p><strong>RESUMO DO PROJETO</strong></p></td><td><p><strong>VALOR CAPTADO (R$)</strong></p></td></tr><tr><td><p>185579</p></td><td><p>26º Porto Alegre em Cena</p></td><td><p>Primeira Fila Produções EIRELI</p></td><td><p>Espetáculos locais, nacionais e internacionais na capital do Rio Grande do Sul. Além disso, inclui atividades formativas paralelas.</p></td><td><p>550.240,00</p></td></tr><tr><td><p>153746</p></td><td><p>Natal da Cidade 2015</p></td><td><p>Associação Fabricarte Soluções Culturais</p></td><td><p>Auto de Natal celebrando o período de festas na cidade de Niterói - RJ.</p></td><td><p>200.000,00</p></td></tr></table>
+| **PRONAC** | **PROJETO** | **PROPONENTE** | **RESUMO DO PROJETO** | **VALOR CAPTADO (R$)** |
+| --- | --- | --- | --- | --- |
+| 185579 | 26º Porto Alegre em Cena | Primeira Fila Produções EIRELI | Espetáculos locais, nacionais e internacionais na capital do Rio Grande do Sul. Além disso, inclui atividades formativas paralelas. | 550.240,00 |
+| 153746 | Natal da Cidade 2015 | Associação Fabricarte Soluções Culturais | Auto de Natal celebrando o período de festas na cidade de Niterói - RJ. | 200.000,00 |

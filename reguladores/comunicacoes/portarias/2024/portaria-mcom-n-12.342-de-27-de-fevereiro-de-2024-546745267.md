@@ -29,4 +29,7 @@ JUSCELINO FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal</p></td>      <td rowspan="1" colspan="1"><p>Classe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.022763/2023-85</p></td>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>Laranjal do Jari</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.033384/2023-11</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Imperatriz</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>    </tbody>   </table>
+| Processo | UF | Município | Canal | Classe |
+| --- | --- | --- | --- | --- |
+| 53115.022763/2023-85 | AP | Laranjal do Jari | 10 | C |
+| 53115.033384/2023-11 | MA | Imperatriz | 10 | B |

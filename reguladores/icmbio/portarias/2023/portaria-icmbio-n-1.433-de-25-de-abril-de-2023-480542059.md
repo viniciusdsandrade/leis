@@ -31,7 +31,10 @@ Considerando a Portaria ICMBio nº 1270, de 29 de setembro de 2022, que Aprova o
 
 **Art. 1º.** Alterar o Anexo III da Portaria nº 713, de 14 de agosto de 2018, na forma abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>BASES AVANÇADAS - BAV</p></td>      <td rowspan="1" colspan="1"><p>UNIDADES DE VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO/UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(...)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>BAV/Porto de Pedras</p></td>      <td rowspan="1" colspan="1"><p>Centro Nacional de Pesquisa e Conservação de Mamíferos Aquáticos - CMA/ICMBio</p></td>      <td rowspan="1" colspan="1"><p>Porto de Pedras/AL</p></td>     </tr>    </tbody>   </table>
+|  | BASES AVANÇADAS - BAV | UNIDADES DE VINCULAÇÃO | MUNICÍPIO/UF |
+| --- | --- | --- | --- |
+| (...) |  |  |  |
+| 37 | BAV/Porto de Pedras | Centro Nacional de Pesquisa e Conservação de Mamíferos Aquáticos - CMA/ICMBio | Porto de Pedras/AL |
 
 **Art. 2°** Esta Portaria entrará em vigor na data de sua publicação.
 

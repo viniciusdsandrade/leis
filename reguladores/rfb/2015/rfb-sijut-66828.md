@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66828/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66828/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66828"
-sha256_texto: "287c8a7e917a48bbb500e85a836999817f0b9855f44b800870fe37467ff01c0a"
+sha256_texto: "3287afc8dff66f5c8a6aa5ceb70671577ea778f31367e81a00c0254ffedf4836"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 179, de 31 de julho de 2015
@@ -31,4 +31,15 @@ SÍLVIA MARIA PÁDOVA
 
 ## ANEXO I
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Termo  			de Guarda Nº</p>  		</td>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF/CNPJ  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>13150.720169/2015-01</p>  		</td>  		<td>  			<p>0130100/SIANA000106/2015</p>  		</td>  		<td>  			<p>André  			Nelson Garcia</p>  		</td>  		<td>  			<p>005.027.851-79</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>13150.720169/2015-01</p>  		</td>  		<td>  			<p>0130100/SIANA000106/2015</p>  		</td>  		<td>  			<p>Gustavo  			Moura Sobrinho   			</p>  		</td>  		<td>  			<p>043.195.281-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>13150.720169/2015-01</p>  		</td>  		<td>  			<p>0130100/SIANA000106/2015</p>  		</td>  		<td>  			<p>Paulo  			Cesar Gomes Meira</p>  		</td>  		<td>  			<p>907.562.821-87</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04</p>  		</td>  		<td>  			<p>13150.720169/2015-01</p>  		</td>  		<td>  			<p>0130100/SIANA000106/2015</p>  		</td>  		<td>  			<p>Robson   			de Brito   			</p>  		</td>  		<td>  			<p>698.173.241-68</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05</p>  		</td>  		<td>  			<p>13150.720169/2015-01</p>  		</td>  		<td>  			<p>0130100/SIANA000106/2015</p>  		</td>  		<td>  			<p>Silvano  			Aparecido Nunes</p>  		</td>  		<td>  			<p>570.368.611-34</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06</p>  		</td>  		<td>  			<p>13150.720164/2015-70</p>  		</td>  		<td>  			<p>0130100/SIANA000104/2015</p>  		</td>  		<td>  			<p>Luiz  			Ricardo de Araújo</p>  		</td>  		<td>  			<p>996.876.151-68</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07</p>  		</td>  		<td>  			<p>13150.720153/2015-90</p>  		</td>  		<td>  			<p>0130100/SIANA000102/2015</p>  		</td>  		<td>  			<p>Patrick  			Charlles Oliveira</p>  		</td>  		<td>  			<p>023.501.681-07</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08</p>  		</td>  		<td>  			<p>13150.720149/2015-21</p>  		</td>  		<td>  			<p>0130100/SIANA000101/2015</p>  		</td>  		<td>  			<p>Lucelia  			Cristina Leal da Silva</p>  		</td>  		<td>  			<p>842.074.501-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09</p>  		</td>  		<td>  			<p>13150.000008/2015-99</p>  		</td>  		<td>  			<p>0130100/SIANA000100/2015</p>  		</td>  		<td>  			<p>David  			Cesar Canaviri</p>  		</td>  		<td>  			<p>-------------------</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10</p>  		</td>  		<td>  			<p>13150.000006/2015-08</p>  		</td>  		<td>  			<p>0130100/SIANA000099/2015</p>  		</td>  		<td>  			<p>Leonardo  			Pedraza Farias</p>  		</td>  		<td>  			<p>--------------------</p>  		</td>  	</tr>  </table>
+| Seq | Processo | Termo de Guarda Nº | Interessado | CPF/CNPJ Nº |
+| --- | --- | --- | --- | --- |
+| 01 | 13150.720169/2015-01 | 0130100/SIANA000106/2015 | André Nelson Garcia | 005.027.851-79 |
+| 02 | 13150.720169/2015-01 | 0130100/SIANA000106/2015 | Gustavo Moura Sobrinho | 043.195.281-74 |
+| 03 | 13150.720169/2015-01 | 0130100/SIANA000106/2015 | Paulo Cesar Gomes Meira | 907.562.821-87 |
+| 04 | 13150.720169/2015-01 | 0130100/SIANA000106/2015 | Robson de Brito | 698.173.241-68 |
+| 05 | 13150.720169/2015-01 | 0130100/SIANA000106/2015 | Silvano Aparecido Nunes | 570.368.611-34 |
+| 06 | 13150.720164/2015-70 | 0130100/SIANA000104/2015 | Luiz Ricardo de Araújo | 996.876.151-68 |
+| 07 | 13150.720153/2015-90 | 0130100/SIANA000102/2015 | Patrick Charlles Oliveira | 023.501.681-07 |
+| 08 | 13150.720149/2015-21 | 0130100/SIANA000101/2015 | Lucelia Cristina Leal da Silva | 842.074.501-49 |
+| 09 | 13150.000008/2015-99 | 0130100/SIANA000100/2015 | David Cesar Canaviri | ------------------- |
+| 10 | 13150.000006/2015-08 | 0130100/SIANA000099/2015 | Leonardo Pedraza Farias | -------------------- |

@@ -27,26 +27,45 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MASTERMAQ SOFTWARES LTDA</p> </td> <td> <p>41.858.275/0001-48</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3152013, nome: NGPDV, versão: 5.00, código: MD-5: A81278CC4050C0C0100A258140C8ECDA *NGPDV</p> </td> </tr><tr><td> <p>EVRON CONSULTORIA EM ADMINISTRAÇÃO EM FINANÇAS LTDA</p> </td> <td> <p>07.783.011/0001-34</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3072013, nome: Sysfrontpdv, versão: 5.00 REV 0, código: MD-5: 4c51ca2b7ef2d6f783a2115dcd1317c5 * SYSFRONTPDV</p> </td> </tr><tr><td> <p>EVERTON PATRICIO PEREIRA ME</p> </td> <td> <p>12.981.373/0001-70</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2962013, nome: IMPERIO PDV, versão: 1.0.0, código: MD-5: AA27A19A9167AC40DF2057F15963B64D *IMPERIOPDV</p> </td> </tr><tr><td> <p>NW SOFTWARE TECNOLOGIA INFORMAÇÃO LTDA</p> </td> <td> <p>13.693.708/0001-17</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3092013, nome: NW PDV, versão: 2013.10.00, código: MD-5: D404A01949F9BEE39B520A0DF98312BB *NWPDV</p> </td> </tr><tr><td> <p>MI 2000 DESENVOLVIMENTO DE SISTEMAS LTDA</p> </td> <td> <p>01.928.055/0001-29</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3032013, nome: MI 2000 DESENVOLVIMENTO DE SISTEMAS LTDA, versão: 2.0, código: MD-5: AB8CCA2890E04DF3467F285F34B4E661 *OMEGA</p> </td> </tr><tr><td> <p>AERO INFORMATICA LTDA</p> </td> <td> <p>03.181.718/0001-10</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2932013, nome: AGSEVEN, versão: 1.0, código: MD-5: 6A6AE2A3913F912D56B9670474CB4812 *AGSEVEN</p> </td> </tr><tr><td> <p>ADAPTIVE TECNOLOGIA DA INFORMAÇÃO LTDA</p> </td> <td> <p>06.173.891/0001-64</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3112013, nome: Petros, versão: 2.04.01, código:             MD-5: 6478E1B209ABF586E5451951F31A69D7 *FRENTECAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MASTERMAQ SOFTWARES LTDA | 41.858.275/0001-48 | Laudo de Análise Funcional de PAF-ECF número: POL3152013, nome: NGPDV, versão: 5.00, código: MD-5: A81278CC4050C0C0100A258140C8ECDA \*NGPDV |
+| EVRON CONSULTORIA EM ADMINISTRAÇÃO EM FINANÇAS LTDA | 07.783.011/0001-34 | Laudo de Análise Funcional de PAF-ECF número: POL3072013, nome: Sysfrontpdv, versão: 5.00 REV 0, código: MD-5: 4c51ca2b7ef2d6f783a2115dcd1317c5 \* SYSFRONTPDV |
+| EVERTON PATRICIO PEREIRA ME | 12.981.373/0001-70 | Laudo de Análise Funcional de PAF-ECF número: POL2962013, nome: IMPERIO PDV, versão: 1.0.0, código: MD-5: AA27A19A9167AC40DF2057F15963B64D \*IMPERIOPDV |
+| NW SOFTWARE TECNOLOGIA INFORMAÇÃO LTDA | 13.693.708/0001-17 | Laudo de Análise Funcional de PAF-ECF número: POL3092013, nome: NW PDV, versão: 2013.10.00, código: MD-5: D404A01949F9BEE39B520A0DF98312BB \*NWPDV |
+| MI 2000 DESENVOLVIMENTO DE SISTEMAS LTDA | 01.928.055/0001-29 | Laudo de Análise Funcional de PAF-ECF número: POL3032013, nome: MI 2000 DESENVOLVIMENTO DE SISTEMAS LTDA, versão: 2.0, código: MD-5: AB8CCA2890E04DF3467F285F34B4E661 \*OMEGA |
+| AERO INFORMATICA LTDA | 03.181.718/0001-10 | Laudo de Análise Funcional de PAF-ECF número: POL2932013, nome: AGSEVEN, versão: 1.0, código: MD-5: 6A6AE2A3913F912D56B9670474CB4812 \*AGSEVEN |
+| ADAPTIVE TECNOLOGIA DA INFORMAÇÃO LTDA | 06.173.891/0001-64 | Laudo de Análise Funcional de PAF-ECF número: POL3112013, nome: Petros, versão: 2.04.01, código: MD-5: 6478E1B209ABF586E5451951F31A69D7 \*FRENTECAIXA |
 
 2\. Universidade Potiguar - UNP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LUNAR TECNOLOGIA DA INFORMAÇÃO LTDA -  ME</p> </td> <td> <p>06.369.445/0001-20</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número UNP0972013, nome: NF-e / PAF-ECF Lunar, versão: 4.1, código MD-5:  2af229cd7b1a7d5fb3f66b6fedbb565d* NFE_LUNAR</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LUNAR TECNOLOGIA DA INFORMAÇÃO LTDA - ME | 06.369.445/0001-20 | Laudo de Análise Funcional de PAF-ECF número UNP0972013, nome: NF-e / PAF-ECF Lunar, versão: 4.1, código MD-5: 2af229cd7b1a7d5fb3f66b6fedbb565d\* NFE\_LUNAR |
 
 3\. Fundação Educacional Serra dos Órgãos - FESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CRIAR CPS SISTEMAS LTDA ME</p> </td> <td> <p>04.320.125/0001-50</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FSO0342013, nome: CIV-PDV, versão: 12.5.3, código: MD-5: 5FF1592D7E6398EDEB108EED4BF54E9A</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CRIAR CPS SISTEMAS LTDA ME | 04.320.125/0001-50 | Laudo de Análise Funcional de PAF-ECF número: FSO0342013, nome: CIV-PDV, versão: 12.5.3, código: MD-5: 5FF1592D7E6398EDEB108EED4BF54E9A |
 
 4\. Fundação Visconde de Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>RN COMERCIO VAREJISTA S/A</p> </td> <td> <p>13.481.309/0001-92</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número FVC0402013, nome: RNV PDV, versão: 2.0.0.9, código MD-5:  ecc2abed8ce99a63f8231d39d2be1334</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RN COMERCIO VAREJISTA S/A | 13.481.309/0001-92 | Laudo de Análise Funcional de PAF-ECF número FVC0402013, nome: RNV PDV, versão: 2.0.0.9, código MD-5: ecc2abed8ce99a63f8231d39d2be1334 |
 
 5\. Fundação São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SOCIEDADE FOGÁS LTDA</p> </td> <td> <p>04.563.672/0001-66</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0032013, nome: Fogás PAF-ECF, versão: 02.00 código:  MD-5: 28A4C26713F0B3F9D288F9C90F04A3A2</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0212013, nome: LINXPOS, versão: 7.0, código:  MD-5: 2817FC94767C33F502EC73F814BD3E17</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOCIEDADE FOGÁS LTDA | 04.563.672/0001-66 | Laudo de Análise Funcional de PAF-ECF número: PSP0032013, nome: Fogás PAF-ECF, versão: 02.00 código: MD-5: 28A4C26713F0B3F9D288F9C90F04A3A2 |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: PSP0212013, nome: LINXPOS, versão: 7.0, código: MD-5: 2817FC94767C33F502EC73F814BD3E17 |
 
 6\. Universidade Comunitária da Região de Chapecó - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CLEVERSON DE ALMEIDA MANJINSKI – ME</p> </td> <td> <p>05.853.402/0001-52</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número UNO1272013, nome: EMPSIS, versão: 1.0, código MD-5: 533C1B2BBB5CA3F9433588410BE7B107 - EMPPAFECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CLEVERSON DE ALMEIDA MANJINSKI – ME | 05.853.402/0001-52 | Laudo de Análise Funcional de PAF-ECF número UNO1272013, nome: EMPSIS, versão: 1.0, código MD-5: 533C1B2BBB5CA3F9433588410BE7B107 - EMPPAFECF |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -25,7 +25,9 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 2º** Fica incluído no Anexo Único da Resolução nº 17, de 2020, do Comitê-Executivo de Gestão da Câmara de Comércio Exterior, o seguinte Ex-tarifário:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3004.90.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 056 - Emulsão de alimentação parenteral, apresentada em bolsa com 3 compartimentos, contendo cada um: emulsão lipídica, solução de aminoácidos com eletrólitos e solução de glicose</p></td>     </tr>    </tbody>   </table>
+| NCM | Descrição |
+| --- | --- |
+| 3004.90.99 | Ex 056 - Emulsão de alimentação parenteral, apresentada em bolsa com 3 compartimentos, contendo cada um: emulsão lipídica, solução de aminoácidos com eletrólitos e solução de glicose |
 
 **Art. 3º** Esta Resolução entrará em vigor no dia seguinte à sua data de publicação.
 

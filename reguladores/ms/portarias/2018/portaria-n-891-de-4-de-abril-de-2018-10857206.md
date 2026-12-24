@@ -61,4 +61,8 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CENTRO DE ATENÇÃO PSICOSSOCIAL
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AM</p></td><td><p>PARINTINS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11429713000118005</p></td><td><p>37940007</p></td><td><p>1.313.000,00</p></td><td><p>1.313.000,00</p></td><td><p>10302201520B00013</p></td></tr><tr><td><p>RR</p></td><td><p>BOA VISTA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE BOA VISTA</p></td><td><p>13464636000118003</p></td><td><p>11240015</p></td><td><p>1.313.000,00</p></td><td><p>1.313.000,00</p></td><td><p>10302201520B00238</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>2.626.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | PARINTINS | FUNDO MUNICIPAL DE SAUDE | 11429713000118005 | 37940007 | 1.313.000,00 | 1.313.000,00 | 10302201520B00013 |
+| RR | BOA VISTA | FUNDO MUNICIPAL DE SAUDE DE BOA VISTA | 13464636000118003 | 11240015 | 1.313.000,00 | 1.313.000,00 | 10302201520B00238 |
+| TOTAL | 2 PROPOSTAS |  | 2.626.000,00 |  |  |  |  |

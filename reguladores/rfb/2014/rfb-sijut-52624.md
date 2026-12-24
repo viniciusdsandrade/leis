@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52624/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52624/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52624"
-sha256_texto: "b840bd83d38b4d24fb14e03b13de6b2e1e39c2226f929b37fe08a5e7f5d58da6"
+sha256_texto: "edb5530acca348995a70e7c25582694b2bfdb729afff1e403d855c46755d78ba"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VRA nº 5, de 19 de maio de 2014
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>02.963.314/0001-15</p>    </td>    <td>    <p>27.698.133/0001-30</p>    </td>    <td>    <p>29.283.926/0001-13</p>    </td>   </tr>   <tr>    <td>    <p>29.830.791/0001-69</p>    </td>    <td>    <p>30.534.747/0001-90</p>    </td>    <td>    <p>39.160.734/0001-73</p>    </td>   </tr>   <tr>    <td>    <p>39.201.322/0001-34</p>    </td>    <td>    <p>40.446.270/0001-45</p>    </td>    <td>    <p>68.611.326/0001-99</p>    </td>   </tr>   <tr>    <td>    <p>72.050.156/0001-98</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 02.963.314/0001-15 | 27.698.133/0001-30 | 29.283.926/0001-13 |
+| --- | --- | --- |
+| 29.830.791/0001-69 | 30.534.747/0001-90 | 39.160.734/0001-73 |
+| 39.201.322/0001-34 | 40.446.270/0001-45 | 68.611.326/0001-99 |
+| 72.050.156/0001-98 |  |  |

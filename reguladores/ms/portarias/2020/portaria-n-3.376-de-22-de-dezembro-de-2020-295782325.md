@@ -57,4 +57,7 @@ EDUARDO PAZUELLO
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA OR<strong>Ç</strong>AMENTÁRIO</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>TANHACU</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DE TANHACU</p></td>      <td rowspan="1" colspan="1"><p>13860869000120001</p></td>      <td rowspan="1" colspan="1"><p>765.000,00</p></td>      <td rowspan="1" colspan="1"><p>0000</p></td>      <td rowspan="1" colspan="1"><p>10301501985810001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTA(S)</p></td>      <td rowspan="1" colspan="1"><p>765.000,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA OR**Ç**AMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | TANHACU | FUNDO MUNICIPAL DE SAUDE DE TANHACU | 13860869000120001 | 765.000,00 | 0000 | 10301501985810001 |
+|  |  | TOTAL | 1 PROPOSTA(S) | 765.000,00 |  |  |

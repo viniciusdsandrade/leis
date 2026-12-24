@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/614/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/614/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "614"
-sha256_texto: "5bf5fdad52045d7188e0774ae631c8f28ec3cd9bca2c78cb4b6cfb1c752e8cfc"
+sha256_texto: "77fe8b73d88639a75e0d86b2adad73fddac0ee136d619da881f676b22d685617"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CSAR nº 7, de 31 de dezembro de 1990
@@ -27,6 +27,18 @@ O COORDENADOR DO SISTEMA DE ARRECADAÇÃO, no uso de suas atribuições regiment
 
 Tabela
 
-<table>   <tr>    <td rowspan="2">    <p>CATEGORIA</p>    </td>    <td rowspan="2">    <p>DESCRIÇÃO</p>    </td>    <td rowspan="2">    <p>Nº    DE EIXOS</p>    </td>    <td colspan="2">    <p>ANO    DE FABRICAÇÃO</p>    </td>   </tr>   <tr>    <td>    <p>A    PARTIR DE 1984</p>    </td>    <td>    <p>ATÉ    1983</p>    </td>   </tr>   <tr>    <td>    <p>1</p>    </td>    <td>    <p>Motocicleta</p>    </td>    <td>    <p>2</p>    </td>    <td>    <p>89,80</p>    </td>    <td>    <p>29,70</p>    </td>   </tr>   <tr>    <td>    <p>2</p>    </td>    <td>    <p>Automóvel,caminhonete,furgão</p>    </td>    <td>    <p>2</p>    </td>    <td>    <p>179,50</p>    </td>    <td>    <p>59,00</p>    </td>   </tr>   <tr>    <td>    <p>3</p>    </td>    <td>    <p>Ônibus e caminhão    leves</p>    </td>    <td>    <p>2</p>    </td>    <td>    <p>359,00</p>    </td>    <td>    <p>118,00</p>    </td>   </tr>   <tr>    <td>    <p>4</p>    </td>    <td>    <p>Ônibus e caminhão    médios</p>    </td>    <td>    <p>3</p>    </td>    <td>    <p>897,50</p>    </td>    <td>    <p>295,00</p>    </td>   </tr>   <tr>    <td>    <p>5</p>    </td>    <td>    <p>Ônibus e caminhão    pesados Semi-reboque</p>    </td>    <td>    <p>4</p>    </td>    <td>    <p>1.077,00</p>    </td>    <td>    <p>354,00</p>    </td>   </tr>   <tr>    <td>    <p>6</p>    </td>    <td>    <p>Ônibus e caminhão    pesados Semi-reboque</p>    </td>    <td>    <p>5    ou mais</p>    </td>    <td>    <p>1.436,00</p>    </td>    <td>    <p>472,00</p>    </td>   </tr>   <tr>    <td>    <p>7</p>    </td>    <td>    <p>Trailer</p>    </td>    <td>    <p>1</p>    </td>    <td>    <p>179,50</p>    </td>    <td>    <p>59,00</p>    </td>   </tr>   <tr>    <td>    <p>8</p>    </td>    <td>    <p>Trailer</p>    </td>    <td>    <p>2</p>    </td>    <td>    <p>538,50</p>    </td>    <td>    <p>177,00</p>    </td>   </tr>   <tr>    <td>    <p>9</p>    </td>    <td>    <p>Trailer</p>    </td>    <td>    <p>3</p>    </td>    <td>    <p>718,00</p>    </td>    <td>    <p>236,00</p>    </td>   </tr>  </table>
+<table>
+<tr><td rowspan="2">CATEGORIA</td><td rowspan="2">DESCRIÇÃO</td><td rowspan="2">Nº DE EIXOS</td><td colspan="2">ANO DE FABRICAÇÃO</td></tr>
+<tr><td>A PARTIR DE 1984</td><td>ATÉ 1983</td></tr>
+<tr><td>1</td><td>Motocicleta</td><td>2</td><td>89,80</td><td>29,70</td></tr>
+<tr><td>2</td><td>Automóvel,caminhonete,furgão</td><td>2</td><td>179,50</td><td>59,00</td></tr>
+<tr><td>3</td><td>Ônibus e caminhão leves</td><td>2</td><td>359,00</td><td>118,00</td></tr>
+<tr><td>4</td><td>Ônibus e caminhão médios</td><td>3</td><td>897,50</td><td>295,00</td></tr>
+<tr><td>5</td><td>Ônibus e caminhão pesados Semi-reboque</td><td>4</td><td>1.077,00</td><td>354,00</td></tr>
+<tr><td>6</td><td>Ônibus e caminhão pesados Semi-reboque</td><td>5 ou mais</td><td>1.436,00</td><td>472,00</td></tr>
+<tr><td>7</td><td>Trailer</td><td>1</td><td>179,50</td><td>59,00</td></tr>
+<tr><td>8</td><td>Trailer</td><td>2</td><td>538,50</td><td>177,00</td></tr>
+<tr><td>9</td><td>Trailer</td><td>3</td><td>718,00</td><td>236,00</td></tr>
+</table>
 
 JOÃO GOMES GONÇALVES

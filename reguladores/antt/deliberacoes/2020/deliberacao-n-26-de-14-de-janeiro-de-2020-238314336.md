@@ -31,4 +31,11 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAF</p></td></tr><tr><td><p>CRISTAL TURISMO E TRANSPORTES EIRELI</p></td><td><p>74.195.900/0001-78</p></td><td><p>42.1447</p></td></tr><tr><td><p>D' CAMPO BELO VIAGENS E TURISMO LTDA - ME</p></td><td><p>01.102.424/0001-20</p></td><td><p>31.2231</p></td></tr><tr><td><p>EXPRESSO UNIR LTDA</p></td><td><p>23.452.196/0001-50</p></td><td><p>31.1538</p></td></tr><tr><td><p>JOSÉ A A DE ALMEIDA TRANSPORTES LTDA</p></td><td><p>12.571.887/0001-57</p></td><td><p>35.1347</p></td></tr><tr><td><p>L B DE MORAES EIRELI</p></td><td><p>22.465.986/0001-08</p></td><td><p>50.1240</p></td></tr><tr><td><p>S. SABAS LOCADORA DE VEÍCULOS EIRELI</p></td><td><p>72.819.089/0001-23</p></td><td><p>35.0679</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAF |
+| --- | --- | --- |
+| CRISTAL TURISMO E TRANSPORTES EIRELI | 74.195.900/0001-78 | 42.1447 |
+| D' CAMPO BELO VIAGENS E TURISMO LTDA - ME | 01.102.424/0001-20 | 31.2231 |
+| EXPRESSO UNIR LTDA | 23.452.196/0001-50 | 31.1538 |
+| JOSÉ A A DE ALMEIDA TRANSPORTES LTDA | 12.571.887/0001-57 | 35.1347 |
+| L B DE MORAES EIRELI | 22.465.986/0001-08 | 50.1240 |
+| S. SABAS LOCADORA DE VEÍCULOS EIRELI | 72.819.089/0001-23 | 35.0679 |

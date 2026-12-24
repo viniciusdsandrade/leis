@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.016639/2017-94</p></td><td><p>GRETHER MAITEE MEDINA BRAVO</p></td><td><p>3101474</p></td><td><p>MG</p></td><td><p>JAIBA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.016639/2017-94 | GRETHER MAITEE MEDINA BRAVO | 3101474 | MG | JAIBA |

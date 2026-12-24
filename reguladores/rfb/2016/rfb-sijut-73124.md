@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73124/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73124/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73124"
-sha256_texto: "3cfdafec23499da102b1e572797b17d11c50cfc4b18aff66b019387fc9be592b"
+sha256_texto: "4b3bb1030ee7ae0d4c7b79d6c689d238dbc2921cfb56316b6febedf310c97c0b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 48, de 19 de abril de 2016
@@ -27,6 +27,13 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			  			Marca  			Comercial  		</td>  		<td>  			  			Características  			do Produto  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			  			BEEFEATER  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 750 ml, 45 GL  		</td>  		<td>  			<p>27.000</p>  		</td>  	</tr>  	<tr>  		<td>  			  			BALLANTINES  			FINEST  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos  		</td>  		<td>  			<p>115.200</p>  		</td>  	</tr>  	<tr>  		<td>  			  			BALLANTINES  			FINEST  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 750 ml, 40 GL, idade 3 anos  		</td>  		<td>  			<p>100.848</p>  		</td>  	</tr>  	<tr>  		<td>  			  			BALLANTINES  			12 YEARS  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos  		</td>  		<td>  			<p>9.000</p>  		</td>  	</tr>  	<tr>  		<td>  			  			BALLANTINES  			12 YERAS  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 750 ml, 40 GL, idade 12 anos  		</td>  		<td>  			<p>18.012</p>  		</td>  	</tr>  	<tr>  		<td>  			  			CHIVAS  			REGAL 18 YEARS  		</td>  		<td>  			  			Caixas  			de 6 garrafas de 750 ml, 40 GL, idade 18 anos  		</td>  		<td>  			<p>5.400</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| BEEFEATER | Caixas de 12 garrafas de 750 ml, 45 GL | 27.000 |
+| BALLANTINES FINEST | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos | 115.200 |
+| BALLANTINES FINEST | Caixas de 12 garrafas de 750 ml, 40 GL, idade 3 anos | 100.848 |
+| BALLANTINES 12 YEARS | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos | 9.000 |
+| BALLANTINES 12 YERAS | Caixas de 12 garrafas de 750 ml, 40 GL, idade 12 anos | 18.012 |
+| CHIVAS REGAL 18 YEARS | Caixas de 6 garrafas de 750 ml, 40 GL, idade 18 anos | 5.400 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

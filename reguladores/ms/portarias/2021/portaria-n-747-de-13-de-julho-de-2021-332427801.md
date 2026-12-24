@@ -37,7 +37,15 @@ PÂNCREAS: 24.04
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 32 15 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro Nestor Saucedo Saucedo Júnior, cirurgião geral, CRM 22900;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Fabiana Loss de Carvalho Contieri, nefrologista, CRM 19082;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Cristina Clebis Martins, anestesiologista, CRM 23711;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Raquel Yukie Casado, anestesiologista, CRM 28526.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 32 15 PR 05
+
+IV - membro Nestor Saucedo Saucedo Júnior, cirurgião geral, CRM 22900;
+
+VII - membro: Fabiana Loss de Carvalho Contieri, nefrologista, CRM 19082;
+
+IX - membro: Cristina Clebis Martins, anestesiologista, CRM 23711;
+
+X - membro: Raquel Yukie Casado, anestesiologista, CRM 28526.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada no art. 13 da Portaria SAES/MS nº 1.117, de 24 de setembro de 2019, publicada no Diário Oficial da União (DOU) nº 189, de 30 de setembro de 2019, seção 1, página 101, os membros a seguir:
 
@@ -45,7 +53,15 @@ RIM/PÂNCREAS: 24.05
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 31 15 PR 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro Nestor Saucedo Saucedo Júnior, cirurgião geral, CRM 22900;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Fabiana Loss de Carvalho Contieri, nefrologista, CRM 19082;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Cristina Clebis Martins, anestesiologista, CRM 23711;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Raquel Yukie Casado, anestesiologista, CRM 28526.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 31 15 PR 10
+
+IV - membro Nestor Saucedo Saucedo Júnior, cirurgião geral, CRM 22900;
+
+VII - membro: Fabiana Loss de Carvalho Contieri, nefrologista, CRM 19082;
+
+IX - membro: Cristina Clebis Martins, anestesiologista, CRM 23711;
+
+X - membro: Raquel Yukie Casado, anestesiologista, CRM 28526.
 
 **Art. 3º** Fica excluído da equipe de transplante habilitada no art. 12 da Portaria SAS/MS nº 1790, de 24 de novembro de 2017, publicada no Diário Oficial da União (DOU) nº 226, de 27 de novembro de 2017, seção 1, página 118, o membro a seguir:
 
@@ -57,7 +73,9 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 07 SP 55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Paulo Henrique dos Santos Klinger, cancerologiasta pediátrico, CRM 148288-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 07 SP 55
+
+VI - membro: Paulo Henrique dos Santos Klinger, cancerologiasta pediátrico, CRM 148288-SP.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -33,4 +33,6 @@ ANTONIO BARRA TORRES
 
 ## ANEXO I — RELAÇÃO DE CONTRATOS SUB-ROGADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Estado</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UASG</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº. Contrato</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Fornecedor</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Objeto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>253027</p></td>      <td rowspan="1" colspan="1"><p>0014/2022/NORTE</p></td>      <td rowspan="1" colspan="1"><p>CONCESSIONÁRIA DOS AEROPORTOS DA AMAZÔNIA S.A</p></td>      <td rowspan="1" colspan="1"><p>42.548.035/0007-03</p></td>      <td rowspan="1" colspan="1"><p>Cessão de Uso de área no Aeroporto de Boa Vista</p></td>     </tr>    </tbody>   </table>
+| **Estado** | **UASG** | **Nº. Contrato** | **Fornecedor** | **CNPJ** | **Objeto** |
+| --- | --- | --- | --- | --- | --- |
+| Roraima | 253027 | 0014/2022/NORTE | CONCESSIONÁRIA DOS AEROPORTOS DA AMAZÔNIA S.A | 42.548.035/0007-03 | Cessão de Uso de área no Aeroporto de Boa Vista |

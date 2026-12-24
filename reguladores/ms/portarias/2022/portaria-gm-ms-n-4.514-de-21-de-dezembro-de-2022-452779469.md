@@ -49,4 +49,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>411400</p></td>      <td rowspan="1" colspan="1"><p>MAMBORÊ</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DE OLHOS DOUTOR PRIME</p></td>      <td rowspan="1" colspan="1"><p>0869899</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>154694</p></td>      <td rowspan="1" colspan="1"><p>05.03 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM OFTALMOLOGIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 542.248,91</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 411400 | MAMBORÊ | HOSPITAL DE OLHOS DOUTOR PRIME | 0869899 | MUNICIPAL | 154694 | 05.03 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM OFTALMOLOGIA | R$ 542.248,91 |

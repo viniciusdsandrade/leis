@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO</p></td></tr><tr><td><p>2290000</p></td><td><p>BA</p></td><td><p>Euclides da Cunha</p></td><td><p>Clínica de Nefrologia de Euclides da Cunha</p></td><td><p>9358722</p></td><td><p>Estadual</p></td><td><p>98950</p></td><td><p>15.04<strong>-</strong>Unidade de Assistência de Alta Complexidade em Nefrologia com Hemodiálise - 15.05 -Unidade de Assistência de Alta Complexidade em Nefrologia em Diálise Peritoneal- 15.06 - Unidade Especializada em DRC.</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2290000 | BA | Euclides da Cunha | Clínica de Nefrologia de Euclides da Cunha | 9358722 | Estadual | 98950 | 15.04**-**Unidade de Assistência de Alta Complexidade em Nefrologia com Hemodiálise - 15.05 -Unidade de Assistência de Alta Complexidade em Nefrologia em Diálise Peritoneal- 15.06 - Unidade Especializada em DRC. |

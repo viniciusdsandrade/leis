@@ -39,7 +39,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 21 20 RS 02</p></td></tr><tr><td><p>I - denominação: Hospital Mãe de Deus/Associação Educadora São Carlos AESC</p></td></tr><tr><td><p>II - CNPJ: 88.625.686/0024-43</p></td></tr><tr><td><p>III- CNES: 3007847</p></td></tr><tr><td><p>IV - endereço: Rua José de Alencar, nº 286, Bairro: Menino de Deus, Porto Alegre/RS, CEP: 90.880-480.</p></td></tr></table>
+Nº do SNT: 2 21 20 RS 02
+
+I - denominação: Hospital Mãe de Deus/Associação Educadora São Carlos AESC
+
+II - CNPJ: 88.625.686/0024-43
+
+III- CNES: 3007847
+
+IV - endereço: Rua José de Alencar, nº 286, Bairro: Menino de Deus, Porto Alegre/RS, CEP: 90.880-480.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -47,7 +55,17 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 21 20 RS 02</p></td></tr><tr><td><p>I - responsável técnico: Caroline Pellicioli Brun, hematologista e hemoterapeuta, CRM 26244;</p></td></tr><tr><td><p>II - membro: Marcelo Eduardo Zanella Capra, hematologista e hemoterapeuta, CRM 22834;</p></td></tr><tr><td><p>III - membro: Gustavo Brandão Fischer, hematologista e hemoterapeuta, CRM 24290;</p></td></tr><tr><td><p>IV - membro: Laura Maria Flogiatto, hematologista e hemoterapeuta, CRM 18079;</p></td></tr><tr><td><p>V - membro: Juliana Harres, enfermeira, COREN 54524.</p></td></tr></table>
+Nº do SNT: 1 21 20 RS 02
+
+I - responsável técnico: Caroline Pellicioli Brun, hematologista e hemoterapeuta, CRM 26244;
+
+II - membro: Marcelo Eduardo Zanella Capra, hematologista e hemoterapeuta, CRM 22834;
+
+III - membro: Gustavo Brandão Fischer, hematologista e hemoterapeuta, CRM 24290;
+
+IV - membro: Laura Maria Flogiatto, hematologista e hemoterapeuta, CRM 18079;
+
+V - membro: Juliana Harres, enfermeira, COREN 54524.
 
 **Art. 3º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

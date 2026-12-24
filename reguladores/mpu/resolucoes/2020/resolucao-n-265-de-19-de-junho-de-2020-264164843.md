@@ -47,7 +47,9 @@ ANEXO VIII - UNIDADE: SAMAMBAIA
 
 #### CAPÍTULO I — DAS PROMOTORIAS DE JUSTIÇA CRIMINAIS
 
-<table><tr></tr><tr><td><p>promotoria de justiça</p></td><td><p>Atribuições/ distribuição de feitos</p></td><td><p>audiências</p></td><td><p>Controle externo/ fiscalização/ inspeção</p></td></tr><tr><td><p>1ª A 5ª PJ</p><p>CRIMINAIS</p></td><td><p>- Feitos das Varas Criminais de Samambaia distribuídos de forma equitativa.</p><p>- A 5ª PJ Criminal poderá ser deslocada em razão de desmembramento na circunscrição, podendo suas atribuições serem alteradas por determinação do Procurador-Geral de Justiça, ouvido o CSMPDFT.</p></td><td><p>- Distribuídas de forma equitativa.</p></td><td><p>-Visita técnica à unidade policial indicada em ato da Procuradoria-Geral de Justiça.</p></td></tr></table>
+| promotoria de justiça | Atribuições/ distribuição de feitos | audiências | Controle externo/ fiscalização/ inspeção |
+| --- | --- | --- | --- |
+| 1ª A 5ª PJ<br>CRIMINAIS | - Feitos das Varas Criminais de Samambaia distribuídos de forma equitativa.<br>- A 5ª PJ Criminal poderá ser deslocada em razão de desmembramento na circunscrição, podendo suas atribuições serem alteradas por determinação do Procurador-Geral de Justiça, ouvido o CSMPDFT. | - Distribuídas de forma equitativa. | -Visita técnica à unidade policial indicada em ato da Procuradoria-Geral de Justiça. |
 
 (...)
 
@@ -55,4 +57,6 @@ ANEXO XVII - UNIDADE: RECANTO DAS EMAS
 
 #### CAPÍTULO I — DAS PROMOTORIAS DE JUSTIÇA CRIMINAL E DO TRIBUNAL DO JÚRI
 
-<table><tr></tr><tr><td><p>promotoria de justiça</p></td><td><p>Atribuições/ distribuição de feitos</p></td><td><p>audiências</p></td><td><p>Controle externo/ fiscalização/ inspeção</p></td></tr><tr><td><p>1ª A 4ª PJ</p><p>CRIMINAL E DO TRIBUNAL DO JÚRI</p></td><td><p>- Feitos da Vara Criminal e do Tribunal do Júri do Recanto das Emas distribuídos de forma equitativa.</p><p>- As atribuições da 4ª PJ Criminal e do Tribunal do Júri poderão ser alteradas por determinação do Procurador-Geral de Justiça, ouvido o Conselho Superior do MPDFT.</p></td><td><p>- Distribuídas de forma equitativa.</p></td><td><p>- Visita técnica à unidade policial indicada em ato da Procuradoria-Geral de Justiça.</p></td></tr></table>
+| promotoria de justiça | Atribuições/ distribuição de feitos | audiências | Controle externo/ fiscalização/ inspeção |
+| --- | --- | --- | --- |
+| 1ª A 4ª PJ<br>CRIMINAL E DO TRIBUNAL DO JÚRI | - Feitos da Vara Criminal e do Tribunal do Júri do Recanto das Emas distribuídos de forma equitativa.<br>- As atribuições da 4ª PJ Criminal e do Tribunal do Júri poderão ser alteradas por determinação do Procurador-Geral de Justiça, ouvido o Conselho Superior do MPDFT. | - Distribuídas de forma equitativa. | - Visita técnica à unidade policial indicada em ato da Procuradoria-Geral de Justiça. |

@@ -23,6 +23,8 @@ O SECRETÁRIO DE RADIODIFUSÃO, no uso de suas atribuições, observados os crit
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° do Processo</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Sanção</p></td>      <td rowspan="1" colspan="1"><p>Enquadramento Legal</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>      <td rowspan="1" colspan="1"><p>Embasamento da Portaria de Multa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53900.023474/2016-18</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO JEAN CAVALCANTE</p></td>      <td rowspan="1" colspan="1"><p>RADCOM</p></td>      <td rowspan="1" colspan="1"><p>Potiretama</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Multa e revogação de autorização</p></td>      <td rowspan="1" colspan="1"><p>Art. 40, XXIX, do Decreto nº 2.615/98</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERAD n° 3323/2021 de 11/01/2024</p></td>      <td rowspan="1" colspan="1"><p>Portaria MC n° 112/2013</p><p>Portaria MC n° 294/2015</p></td>     </tr>    </tbody>   </table>
+| N° do Processo | Entidade | Serviço | Município | UF | Sanção | Enquadramento Legal | Portaria | Embasamento da Portaria de Multa |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 53900.023474/2016-18 | FUNDAÇÃO JEAN CAVALCANTE | RADCOM | Potiretama | CE | Multa e revogação de autorização | Art. 40, XXIX, do Decreto nº 2.615/98 | Portaria SERAD n° 3323/2021 de 11/01/2024 | Portaria MC n° 112/2013<br>Portaria MC n° 294/2015 |
 
 MAXIMILIANO SALVADORI MARTINHÃO

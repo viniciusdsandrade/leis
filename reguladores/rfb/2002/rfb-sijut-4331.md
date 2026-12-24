@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4331/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4331/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4331"
-sha256_texto: "a4c4c113132d1e9ba9844b8fa6cd81646f7d5e4b63dddaa81b9f5dcd49e2320b"
+sha256_texto: "f7cddf1bf82850976d1c92682e7473a16064f72b7046724c277089b4a74db008"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 30, de 17 de junho de 2002
@@ -29,19 +29,22 @@ Produtos Classificados na Letra E
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>   <tbody><tr>    <td>     <p>CNPJ </p>      </td>    <td>    <p>MARCA    COMERCIAL </p>      </td>    <td>    <p>CÓD.    TIPI/NCM </p>       </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CÓD. TIPI/NCM |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 181 ml a 375 ml
 
 02.295.098/0001-87 Romanoff Ice 2208.90.00 Ex 02
 
-<table>    <tbody><tr>    <td>    <p>02.295.098/0001-87    </p>      </td>    <td>    <p>Romanoff    Ice </p>      </td>    <td>     <p>2208.90.00    Ex 02 </p>      </td>    </tr>  </tbody></table>
+| 02.295.098/0001-87 | Romanoff Ice | 2208.90.00 Ex 02 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra G
 
 62.166.848/0002-23 59.104.737/0001-05 Smirnoff Ice Bacardi Breezer 2208.90.00 Ex 02 2208.90.00 Ex 02
 
-<table>   <tbody><tr>    <td>    <p>62.166.848/0002-23</p>      <p>59.104.737/0001-05 </p>      </td>    <td>    <p>Smirnoff Ice </p>       <p>Bacardi Breezer </p>      </td>    <td>    <p>2208.90.00    Ex 02 </p>      <p>2208.90.00    Ex 02</p>           </td>     </tr>  </tbody></table>
+| 62.166.848/0002-23<br>59.104.737/0001-05 | Smirnoff Ice<br>Bacardi Breezer | 2208.90.00 Ex 02<br>2208.90.00 Ex 02 |
+| --- | --- | --- |
 
 **Art. 2º** O disposto neste Ato Declaratório produz efeitos a partir de 1º de julho de 2002.
 

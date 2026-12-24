@@ -43,7 +43,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 05 SP 24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Pedro Amoedo Fernandes, hematologista, CRM 158827-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Lauro Augusto Caetano Leite, hematologista e hemoterapeuta, CRM 186000-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Guilherme Gradim Fabbron, hematologista e hemoterapeuta, CRM 176906-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Carmen Laura Sejas Soliz, hematologista e hemoterapeuta, CRM 170224-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 05 SP 24
+
+IV - membro: Pedro Amoedo Fernandes, hematologista, CRM 158827-SP;
+
+V - membro: Lauro Augusto Caetano Leite, hematologista e hemoterapeuta, CRM 186000-SP;
+
+VI - membro: Guilherme Gradim Fabbron, hematologista e hemoterapeuta, CRM 176906-SP;
+
+VII - membro: Carmen Laura Sejas Soliz, hematologista e hemoterapeuta, CRM 170224-SP.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada no art. 6º da Portaria SAES/MS nº 1.180, de 09 de outubro de 2019, publicada no Diário Oficial da União nº 197, de 10 de outubro de 2019, seção 1, páginas 111 e 112, os membros a seguir:
 
@@ -51,7 +59,19 @@ CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 13 SP 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXI - membro: Ranieri Meirelis Rocha, cirurgião cardiovascular, CRM 93935-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXII - membro: Shirlyne Fabianni Dias Gaspar, cirurgiã cardiovascular, CRM 165949-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIII - membro: Luiz Guilherme Villares da Costa, anestesista, CRM 104364-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIV - membro: Marcos Naoyuki Samano, cirurgião torácico, CRM 90833-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXV - membro: Thales Abreu Tedoldi, anestesista, CRM 147559-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVI - membro: Domingos Dias Lourenco Filho, cirurgião cardiovascular, CRM 55913-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 13 SP 03
+
+XXI - membro: Ranieri Meirelis Rocha, cirurgião cardiovascular, CRM 93935-SP;
+
+XXII - membro: Shirlyne Fabianni Dias Gaspar, cirurgiã cardiovascular, CRM 165949-SP;
+
+XXIII - membro: Luiz Guilherme Villares da Costa, anestesista, CRM 104364-SP;
+
+XXIV - membro: Marcos Naoyuki Samano, cirurgião torácico, CRM 90833-SP;
+
+XXV - membro: Thales Abreu Tedoldi, anestesista, CRM 147559-SP;
+
+XXVI - membro: Domingos Dias Lourenco Filho, cirurgião cardiovascular, CRM 55913-SP.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 6º da Portaria SAS/MS nº 860, de 18 de maio de 2019, publicada no Diário Oficial da União nº 139, de 22 de julho de 2019, seção 1, página 66, o membro a seguir:
 
@@ -59,7 +79,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 07 SP 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Flavio Augusto Schiave Germano, oftalmologista, CRM 192136-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 07 SP 34
+
+IV - membro: Flavio Augusto Schiave Germano, oftalmologista, CRM 192136-SP.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

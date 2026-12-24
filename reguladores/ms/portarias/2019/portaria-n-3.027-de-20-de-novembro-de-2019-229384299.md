@@ -43,4 +43,10 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td><td><p>PEDIDO</p></td><td><p>IMPACTO FINANCEIRO (PARCELA ÚNICA)</p></td></tr><tr><td><p>160015</p></td><td><p>AP</p></td><td><p>PEDRA BRANCA DO AMAPARI</p></td><td><p></p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td><td><p>ANTECIPAÇÃO/IMPLANTAÇÃO</p></td><td><p>R$ 75.000,00</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA (Hospital Regional do Gama)</p></td><td><p></p></td><td><p>2</p></td><td><p>ESTADUAL</p></td><td><p>ANTECIPAÇÃO/IMPLANTAÇÃO</p></td><td><p>R$ 75.000,00</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA (Hospital Regional do Guará)</p></td><td><p></p></td><td><p>1</p></td><td><p>ESTADUAL</p></td><td><p>ANTECIPAÇÃO/IMPLANTAÇÃO</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA (Hospital Regional Leste)</p></td><td><p></p></td><td><p>1</p></td><td><p>ESTADUAL</p></td><td><p>ANTECIPAÇÃO/IMPLANTAÇÃO</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>521000</p></td><td><p>GO</p></td><td><p>INHUMAS</p></td><td><p></p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ANTECIPAÇÃO/IMPLANTAÇÃO</p></td><td><p>R$ 60.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO | PEDIDO | IMPACTO FINANCEIRO (PARCELA ÚNICA) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 160015 | AP | PEDRA BRANCA DO AMAPARI |  | 2 | MUNICIPAL | ANTECIPAÇÃO/IMPLANTAÇÃO | R$ 75.000,00 |
+| 530010 | DF | BRASÍLIA (Hospital Regional do Gama) |  | 2 | ESTADUAL | ANTECIPAÇÃO/IMPLANTAÇÃO | R$ 75.000,00 |
+| 530010 | DF | BRASÍLIA (Hospital Regional do Guará) |  | 1 | ESTADUAL | ANTECIPAÇÃO/IMPLANTAÇÃO | R$ 60.000,00 |
+| 530010 | DF | BRASÍLIA (Hospital Regional Leste) |  | 1 | ESTADUAL | ANTECIPAÇÃO/IMPLANTAÇÃO | R$ 60.000,00 |
+| 521000 | GO | INHUMAS |  | 1 | MUNICIPAL | ANTECIPAÇÃO/IMPLANTAÇÃO | R$ 60.000,00 |

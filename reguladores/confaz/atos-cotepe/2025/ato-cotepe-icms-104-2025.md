@@ -31,7 +31,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda e Planejamento do
 
 “ANEXO IV
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (EAC)</p> </td> <td> <p>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</p> </td> <td> <p>51.843.514/0001-40</p> </td> <td> <p>505.000.323.110</p> </td> <td> <p>TIETE AGROINDUSTRIAL S.A</p> </td> <td> <p>3.07.2025</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</p> </td> <td> <p>51.843.514/0096-00</p> </td> <td> <p>765.052.980.115</p> </td> <td> <p>TIETE AGROINDUSTRIAL S.A</p> </td> <td> <p>3.07.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>4</td><td>SP</td><td>EAC</td><td>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</td><td>51.843.514/0001-40</td><td>505.000.323.110</td><td>TIETE AGROINDUSTRIAL S.A</td><td>3.07.2025</td></tr>
+<tr><td>5</td><td>SP</td><td>EAC</td><td>OPERAÇÃO INTERNA E INTERESTADUAL ARMAZENAGEM</td><td>51.843.514/0096-00</td><td>765.052.980.115</td><td>TIETE AGROINDUSTRIAL S.A</td><td>3.07.2025</td></tr>
+</table>
 
 ”.”.
 

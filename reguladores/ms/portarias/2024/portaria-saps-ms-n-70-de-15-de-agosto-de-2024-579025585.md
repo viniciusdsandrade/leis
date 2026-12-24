@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.142126/2023-86</p></td>      <td rowspan="1" colspan="1"><p>XXX.084.061-XX</p></td>      <td rowspan="1" colspan="1"><p>ALEXANDRO EDUARDO ZANK</p></td>      <td rowspan="1" colspan="1"><p>3506389</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>SUZANO</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.142126/2023-86 | XXX.084.061-XX | ALEXANDRO EDUARDO ZANK | 3506389 | SP | SUZANO | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.142126/2023-86</p></td>      <td rowspan="1" colspan="1"><p>XXX.084.061-XX</p></td>      <td rowspan="1" colspan="1"><p>ALEXANDRO EDUARDO ZANK</p></td>      <td rowspan="1" colspan="1"><p>5005742</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>NOVA ALVORADA DO SUL</p></td>      <td rowspan="1" colspan="1"><p>09/08/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.142126/2023-86 | XXX.084.061-XX | ALEXANDRO EDUARDO ZANK | 5005742 | MS | NOVA ALVORADA DO SUL | 09/08/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

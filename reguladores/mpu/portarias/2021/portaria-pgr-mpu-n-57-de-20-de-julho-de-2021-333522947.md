@@ -21,11 +21,19 @@ O PROCURADOR-GERAL DA REPÚBLICA, no uso de suas atribuições e da competência
 
 **Art. 1º** Autorizar, até 31 de dezembro de 2021, a manutenção da transferência dos cargos em comissão e das funções de confiança do Ministério Público do Distrito Federal e Territórios para o Ministério Público Federal, para atendimento do Protocolo de Cooperação, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Retribuição</p></td>      <td rowspan="1" colspan="1"><p>Quantitativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CC-2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CC-1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FC-2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>    </tbody>   </table>
+| Retribuição | Quantitativo |
+| --- | --- |
+| CC-2 | 2 |
+| CC-1 | 2 |
+| FC-2 | 3 |
 
 **Art. 2º** Autorizar, até 31 de dezembro de 2021, o efetivo exercício, no Ministério Público Federal, de 14 (catorze) servidores do Ministério Público do Distrito Federal e Territórios ocupantes dos cargos efetivos listados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo Efetivo</p></td>      <td rowspan="1" colspan="1"><p>Quantitativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista do MPU/Clínica Médica</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista do MPU/Gestão Pública</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico do MPU/Administração</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>    </tbody>   </table>
+| Cargo Efetivo | Quantitativo |
+| --- | --- |
+| Analista do MPU/Clínica Médica | 1 |
+| Analista do MPU/Gestão Pública | 1 |
+| Técnico do MPU/Administração | 12 |
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação.
 

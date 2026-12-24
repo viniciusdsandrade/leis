@@ -29,10 +29,33 @@ DAMARES REGINA ALVES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Meta Institucional Global do Ministério da Mulher, da Família e dos Direitos Humanos</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fórmula de Cálculo</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Medida</p></td>      <td rowspan="1" colspan="1"><p>Meta Prevista (anual)</p></td>      <td rowspan="1" colspan="1"><p>Meta Prevista 1ª etapa (março 2021 a setembro 2021)</p></td>      <td rowspan="1" colspan="1"><p>Meta Apurada (1ª etapa)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média aritmética dos resultados alcançados nas metas institucionais intermediárias</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Meta Institucional Global do Ministério da Mulher, da Família e dos Direitos Humanos</td></tr>
+<tr><td>Fórmula de Cálculo</td><td>Unidade de Medida</td><td>Meta Prevista (anual)</td><td>Meta Prevista 1ª etapa (março 2021 a setembro 2021)</td><td>Meta Apurada (1ª etapa)</td></tr>
+<tr><td>Média aritmética dos resultados alcançados nas metas institucionais intermediárias</td><td>Percentual</td><td>100%</td><td>50%</td><td>50%</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Finalidade</p></td>      <td rowspan="1" colspan="1"><p>Fórmula de cálculo</p></td>      <td rowspan="1" colspan="1"><p>Unidade de medida</p></td>      <td rowspan="1" colspan="1"><p>Meta Prevista 1ª etapa (março de 2021 a setembro de 2021)</p></td>      <td rowspan="1" colspan="1"><p>Apuração da Meta Intermediária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meta Intermediária Realizada</p></td>      <td rowspan="1" colspan="1"><p>Avaliação Estratégica MMFDH</p></td>      <td rowspan="1" colspan="1"><p>Monitoramento dos indicadores estratégicos realizado</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meta Intermediária Realizada</p></td>      <td rowspan="1" colspan="1"><p>Implementação do Programa de Integridade</p></td>      <td rowspan="1" colspan="1"><p>Somatório (Adesão institucional às ações de Treinamento e Comunicação = 50% + Planos de tratamento de riscos unidades finalísticas = 50%)</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>30%</p></td>      <td rowspan="1" colspan="1"><p>30%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meta Intermediária Realizada</p></td>      <td rowspan="1" colspan="1"><p>Ações de Desenvolvimento, Capacitação ou Treinamento</p></td>      <td rowspan="1" colspan="1"><p>Número de participações nas ações de desenvolvimento, capacitação ou treinamento</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>      <td rowspan="1" colspan="1"><p>3.397</p></td>     </tr>    </tbody>   </table>
+| Indicador | Finalidade | Fórmula de cálculo | Unidade de medida | Meta Prevista 1ª etapa (março de 2021 a setembro de 2021) | Apuração da Meta Intermediária |
+| --- | --- | --- | --- | --- | --- |
+| Meta Intermediária Realizada | Avaliação Estratégica MMFDH | Monitoramento dos indicadores estratégicos realizado | Unidade | 2 | 2 |
+| Meta Intermediária Realizada | Implementação do Programa de Integridade | Somatório (Adesão institucional às ações de Treinamento e Comunicação = 50% + Planos de tratamento de riscos unidades finalísticas = 50%) | Percentual | 30% | 30% |
+| Meta Intermediária Realizada | Ações de Desenvolvimento, Capacitação ou Treinamento | Número de participações nas ações de desenvolvimento, capacitação ou treinamento | Unidade | 600 | 3.397 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>REFERENCIAL DE INFORMAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliação Estratégica MMFDH</p></td>      <td rowspan="1" colspan="1"><p>Processo SEI nº 00135.221621/2019-18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Integridade</p></td>      <td rowspan="1" colspan="1"><p> https://www.mdh.gov.br/todas-as-noticias/2019/junho/ministerio-lanca-plano-de-integridade-visando-o-combate-a-corrupcao </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plano de Desenvolvimento de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>Processo SEI nº 00135.217406/2020-56</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">REFERENCIAL DE INFORMAÇÃO</td></tr>
+<tr><td>Avaliação Estratégica MMFDH</td><td>Processo SEI nº 00135.221621/2019-18</td></tr>
+<tr><td>Programa de Integridade</td><td>https://www.mdh.gov.br/todas-as-noticias/2019/junho/ministerio-lanca-plano-de-integridade-visando-o-combate-a-corrupcao</td></tr>
+<tr><td>Plano de Desenvolvimento de Pessoas</td><td>Processo SEI nº 00135.217406/2020-56</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentual Alcançado (%)</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Atribuída à Meta Global (MG)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75 &lt; X £ 100%</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>65 &lt; X £ 75%</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55 &lt; X £ 65%</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45 &lt; X £ 55%</p></td>      <td rowspan="1" colspan="1"><p>51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35 &lt; X £ 45%</p></td>      <td rowspan="1" colspan="1"><p>42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25 &lt; X £ 35%</p></td>      <td rowspan="1" colspan="1"><p>33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0 &lt; X £ 25%</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>    </tbody>   </table>
+| Percentual Alcançado (%) | Pontuação Atribuída à Meta Global (MG) |
+| --- | --- |
+| 75 &lt; X £ 100% | 80 |
+| 65 &lt; X £ 75% | 70 |
+| 55 &lt; X £ 65% | 60 |
+| 45 &lt; X £ 55% | 51 |
+| 35 &lt; X £ 45% | 42 |
+| 25 &lt; X £ 35% | 33 |
+| 0 &lt; X £ 25% | 24 |

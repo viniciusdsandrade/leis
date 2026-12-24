@@ -29,7 +29,9 @@ Considerando a solicitação da Secretaria de Fazenda do Estado da Bahia, regist
 
 ## ANEXO IV — BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ITEM</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RAZÃO SOCIAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CNPJ</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>MERCON BRASIL COMÉRCIO DE CAFÉ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>16.921.431/0005-54</p></td>     </tr>    </tbody>   </table>
+| **ITEM** | **RAZÃO SOCIAL** | **CNPJ** |
+| --- | --- | --- |
+| 8 | MERCON BRASIL COMÉRCIO DE CAFÉ LTDA. | 16.921.431/0005-54 |
 
 ".
 

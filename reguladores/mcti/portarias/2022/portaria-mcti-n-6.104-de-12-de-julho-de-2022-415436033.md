@@ -37,6 +37,21 @@ QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DO MI
 
 ..............................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE EMPREENDEDORISMO E INOVAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="2"><p>DAS 101.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE CIÊNCIA, TECNOLOGIA E INOVAÇÃO DIGITAL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="2"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Inovação Digital</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="2"><p>FCPE 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="2"><p>FCPE 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE EMPREENDEDORISMO INOVADOR</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Ambientes Inovadores e Startups</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>SECRETARIA DE EMPREENDEDORISMO E INOVAÇÃO</td><td>1</td><td>Secretário</td><td colspan="2">DAS 101.6</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>DEPARTAMENTO DE CIÊNCIA, TECNOLOGIA E INOVAÇÃO DIGITAL</td><td>1</td><td>Diretor</td><td colspan="2">DAS 101.5</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>Coordenação-Geral de Inovação Digital</td><td>1</td><td>Coordenador-Geral</td><td colspan="2">FCPE 101.4</td></tr>
+<tr><td>Coordenação</td><td>2</td><td>Coordenador</td><td colspan="2">FCPE 101.3</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>DEPARTAMENTO DE EMPREENDEDORISMO INOVADOR</td><td>1</td><td>Diretor</td><td>DAS 101.5</td></tr>
+<tr><td colspan="4">(...)</td></tr>
+<tr><td>Coordenação-Geral de Ambientes Inovadores e Startups</td><td>1</td><td>Coordenador-Geral</td><td>DAS 101.4</td></tr>
+<tr><td>Coordenação</td><td>1</td><td>Coordenador</td><td>DAS 101.3</td></tr>
+<tr><td colspan="4">(...)</td></tr>
+</table>
 
 ...................................................................................................................."(NR).

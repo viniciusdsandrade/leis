@@ -21,9 +21,22 @@ A Diretoria Colegiada da Agência Nacional de Transportes Terrestres - ANTT, no 
 
 **Art. 1º** Declarar de utilidade pública, para efeito de desapropriação, em favor da União, o(s) bem(ns) imóvel(is) alcançados pelas coordenadas planas a seguir descritas, as quais definem a(s) poligonal(is) de utilidade pública necessária(s) à execução das obras de implantação de passeio na Praça de Pedágio 03, situado na BR-153/GO, no km 553+100m.
 
-<table><tr></tr><tr><td><p>QUADRO DE COORDENADAS</p></td></tr><tr><td><p>TÍTULO DA OBRA:</p></td><td><p>IMPLANTAÇÃO DE CICLOVIA - PRAÇA DE PEDÁGIO 03</p></td></tr><tr><td><p>SISTEMA GEODÉSICO DE REFERÊNCIA:</p></td><td><p>SIRGAS 2000</p></td></tr><tr><td><p>FUSO:</p></td><td><p>22K</p></td></tr><tr><td><p>SISTEMA DE COORDENADAS:</p></td><td><p>UTM</p></td></tr></table>
+| QUADRO DE COORDENADAS |  |
+| --- | --- |
+| TÍTULO DA OBRA: | IMPLANTAÇÃO DE CICLOVIA - PRAÇA DE PEDÁGIO 03 |
+| SISTEMA GEODÉSICO DE REFERÊNCIA: | SIRGAS 2000 |
+| FUSO: | 22K |
+| SISTEMA DE COORDENADAS: | UTM |
 
-<table><tr></tr><tr><td><p>PERÍMETRO</p></td></tr><tr><td><p>VÉRTICES</p></td><td><p>AZIMUTE</p></td><td><p>DISTÂNCIA(m)</p></td><td><p>ÁREA DA POLIGONAL DE DUP (m²)</p></td></tr><tr><td><p>PONTOS</p></td><td><p>COORDENADAS</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>N</p></td><td><p>E</p></td><td></td><td></td><td></td></tr><tr><td><p>1</p></td><td><p>8.101.432,667</p></td><td><p>690.144,944</p></td><td><p>77,8358°</p></td><td><p>3,00</p></td><td><p>550,8</p></td></tr><tr><td><p>2</p></td><td><p>8.101.433,299</p></td><td><p>690.147,876</p></td><td><p>347,9595°</p></td><td><p>183,62</p></td><td></td></tr><tr><td><p>3</p></td><td><p>8.101.612,881</p></td><td><p>690.109,571</p></td><td><p>257,9595°</p></td><td><p>3,00</p></td><td></td></tr><tr><td><p>4</p></td><td><p>8.101.612,249</p></td><td><p>690.106,639</p></td><td><p>167,9590°</p></td><td><p>183,62</p></td><td></td></tr></table>
+| PERÍMETRO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| VÉRTICES | AZIMUTE | DISTÂNCIA(m) | ÁREA DA POLIGONAL DE DUP (m²) |  |  |
+| PONTOS | COORDENADAS |  |  |  |  |
+|  | N | E |  |  |  |
+| 1 | 8.101.432,667 | 690.144,944 | 77,8358° | 3,00 | 550,8 |
+| 2 | 8.101.433,299 | 690.147,876 | 347,9595° | 183,62 |  |
+| 3 | 8.101.612,881 | 690.109,571 | 257,9595° | 3,00 |  |
+| 4 | 8.101.612,249 | 690.106,639 | 167,9590° | 183,62 |  |
 
 **Art. 2º** Fica a TRIUNFO CONCEBRA autorizada a promover as desapropriações necessárias à implantação da obra referenciada pelo art.1º, na forma da legislação e regulamentos vigentes.
 

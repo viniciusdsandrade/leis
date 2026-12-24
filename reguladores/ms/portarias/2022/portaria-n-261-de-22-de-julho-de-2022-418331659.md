@@ -41,7 +41,13 @@ NÍVEL A: 24.26
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Sociedade Hospitalar Angelina Caron</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 07.088.017/0001-91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0013633</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rodovia do Caqui, nº 1.150, Bairro: Araçatuba, Campina Grande do Sul/PR, CEP: 83.430-000.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Sociedade Hospitalar Angelina Caron
+
+II - CNPJ: 07.088.017/0001-91
+
+III - CNES: 0013633
+
+IV - endereço: Rodovia do Caqui, nº 1.150, Bairro: Araçatuba, Campina Grande do Sul/PR, CEP: 83.430-000.
 
 **Art. 2º** Fica concedida a renovação da classificação, de acordo com a complexidade tecnológica, aos estabelecimentos de saúde a seguir identificados:
 
@@ -49,15 +55,33 @@ NÍVEL D: 24.29
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Evangélica Beneficente de Londrina - Hospital Evangélico de Londrina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 78.613.841/0001-61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2550792</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Bandeirantes, nº 618, Bairro: Jardim Londrilar, Londrina/PR, CEP: 86.015-900.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Evangélica Beneficente de Londrina - Hospital Evangélico de Londrina
+
+II - CNPJ: 78.613.841/0001-61
+
+III - CNES: 2550792
+
+IV - endereço: Avenida Bandeirantes, nº 618, Bairro: Jardim Londrilar, Londrina/PR, CEP: 86.015-900.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericórdia de Marília</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 52.049.244/0001-62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2083116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Vicente Ferreira, n° 828, Bairro: Cascata, Marília/SP, CEP: 17.515-900.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade da Santa Casa de Misericórdia de Marília
+
+II - CNPJ: 52.049.244/0001-62
+
+III - CNES: 2083116
+
+IV - endereço: Avenida Vicente Ferreira, n° 828, Bairro: Cascata, Marília/SP, CEP: 17.515-900.
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Hospitalar Lenoir Vargas Ferreira - Hospital Regional do Oeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 02.122.913/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2537788</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Florianópolis, nº 1.448, Bairro: Santa Maria, Chapecó/SC, CEP: 89.812-505.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Hospitalar Lenoir Vargas Ferreira - Hospital Regional do Oeste
+
+II - CNPJ: 02.122.913/0001-06
+
+III - CNES: 2537788
+
+IV - endereço: Rua Florianópolis, nº 1.448, Bairro: Santa Maria, Chapecó/SC, CEP: 89.812-505.
 
 **Art. 3º** As renovações das classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de consolidação GM/MS nº 6, de 28 de setembro de 2017, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

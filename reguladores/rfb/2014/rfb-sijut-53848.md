@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53848/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53848/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53848"
-sha256_texto: "6562ea88f63e1817f31f89f192efbc7d1da88e8e2b53b54f10aa9630d40dcc51"
+sha256_texto: "c6261c555ac59479316a8de03111565f0e7c1824e2333c96222ce29935e16731"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 31, de 4 de julho de 2014
@@ -29,6 +29,13 @@ O Auditor Fiscal da Receita Federal do Brasil Raimundo Brasileiro Filho, matríc
 
 **Art. 3º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.463.953/0001-00</p>  		</td>  		<td>  			<p>SÂO  			JORGE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00  			Ex 02</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.463.953/0001-00</p>  		</td>  		<td>  			<p>SAO  			JORGE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.463.953/0001-00</p>  		</td>  		<td>  			<p>SAO  			JORGE</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>B</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.463.953/0001-00</p>  		</td>  		<td>  			<p>SELEÇÃO  			SÃO JORGE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.463.953/0001-00</p>  		</td>  		<td>  			<p>COQUETEL  			SÃO JORGE</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.463.953/0001-00</p>  		</td>  		<td>  			<p>COQUETEL  			SÃO JORGE</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>B</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.463.953/0001-00 | SÂO JORGE | De 671ml até 1000ml | 2208.90.00 Ex 02 | I |
+| 05.463.953/0001-00 | SAO JORGE | De 671ml até 1000ml | 2204.21.00 | G |
+| 05.463.953/0001-00 | SAO JORGE | De 181ml até 375ml | 2206.00.90 | B |
+| 05.463.953/0001-00 | SELEÇÃO SÃO JORGE | De 671ml até 1000ml | 2204.21.00 | G |
+| 05.463.953/0001-00 | COQUETEL SÃO JORGE | De 181ml até 375ml | 2208.90.00 | F |
+| 05.463.953/0001-00 | COQUETEL SÃO JORGE | De 181ml até 375ml | 2206.00.90 | B |
 
 RAIMUNDO BRASILEIRO FILHO

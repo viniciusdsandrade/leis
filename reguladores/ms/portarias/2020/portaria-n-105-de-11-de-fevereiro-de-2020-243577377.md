@@ -27,7 +27,9 @@ Considerando a Nota Técnica nº 53/2018, constante no NUP 25000.209786/2018-97,
 
 **Art. 1º** Fica habilitada, no código 12.02- Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 4 leitos, em regime de Hospital Dia, a unidade de saúde a seguir identificada:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>PI</p></td><td><p>Teresina</p></td><td><p>3285391</p></td><td><p></p><p>15.126.437/0002-24</p><p></p></td><td><p></p><p>Hospital Universitário (HU-UFPI)</p><p></p></td><td><p>Municipal</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| PI | Teresina | 3285391 | 15.126.437/0002-24 | Hospital Universitário (HU-UFPI) | Municipal |
 
 **Art. 2º** A habilitação concedida por esta Portaria, não acarretará alteração no teto financeiro do Município de Teresina (PI).
 

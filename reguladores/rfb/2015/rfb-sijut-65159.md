@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65159/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65159/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65159"
-sha256_texto: "6e3e8743ceb32d4c654eb4027d4a26211f1adefbdd3b0386e340e50674b4524f"
+sha256_texto: "95ae12ac092154ba76419398f82dcd8475a57ab3114b994b9af44f4c62f84a0f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CRU nº 4, de 15 de junho de 2015
@@ -43,4 +43,202 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas no Lote 59:
 
-<table>  		<col>  		<tr>  			<td>  				<p>  				004.510.454-91  				JOSE ROSADO NETO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>  				005.800.744-04  				ALVANDIR SARMENTO DE OLIVEIRA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>  				007.848.464-21  				ALDEMIR LEONIDAS DA CRUZ</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>  				009.165.104-25  				ULISSES LEANDRO DOS SANTOS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>  				013.206.964-49  				JOSE DE SA PARENTE</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>  				013.603.294-04  				JOSE RAMALHO FILHO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>015.112.544-91  				ROSENDO FERREIRA DA SILVA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>015.915.253-49  				VALTER GONCALVES DE OLIVEIRA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>022.154.674-01  				MARIA DO CARMO PASSOS DE CARVALHO FLORENCIO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>024.753.594-04  				FRANCISCO MODESTO GRANJA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>032.427.654-00  				JOAO GAUDENCIO FREIRE</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>054.873.584-00  				VALDON PEREIRA CAVALCANTI</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>055.035.744-00  				ABENICIO ROZENDO DA SILVA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>079.597.884-72  				FRANCISCO ROCHA NETO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>089.866.654-68  				GERALDO DE SA LEAL</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>099.642.074-68  				DJAIR ELIAS DE MELO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>100.604.134-68  				JOAO DE CARVALHO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>104.606.677-34  				VICENTE ALMEIDA DOS SANTOS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>114.535.164-68  				LIGIA MARIA MOXOTO MOURA LIMA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>119.521.148-10  				RAIMUNDO NONATO FONTELES</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>124.481.414-87  				MARIA JOANICE CAMPOS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>125.499.914-00  				GERALDO TRANQUILINO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>170.205.494-20  				TEOFILO ALVES DE SOUZA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>183.698.804-44  				FERNANDO JOSE DO NASCIMENTO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>213.941.304-06  				ROBSON PINTO DE OLIVEIRA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>269.770.604-68  				JOAO BELARMINO DE ARAUJO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>315.000.804-20  				MANOEL CAMILO DE SOUZA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>326.036.304-15  				MARIA ALVES CAVALCANTI DE MOURA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>385.769.614-15  				ALBINO SALUSTRIANO DE LIMA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>449.927.424-91  				DENIVAL LEITE DE ARAUJO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>484.504.644-04  				MARIA JOSE TOLENTINO FONSECA LIMA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>550.135.974-04  				MARIA DE LOURDES FERREIRA CAMPOS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>572.229.594-91  				HERICKS MONSUETT FILGUEIRA DE ARAUJO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>582.233.474-15  				ABNAIR REMIGIO NUNES</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>624.611.504-78  				MARIA DO SOCORRO SANTANA CONSERVA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>695.174.014-34  				INACIA FERREIRA DA SILVA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>774.791.304-49  				ANDREA BORGES MARIANO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>775.265.544-91  				JEANNE BEZERRA LUSTOSA ANGELIM MORAES</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Relação  				dos CNPJ das pessoas jurídicas excluídas no Lote  				59:</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.252.396/0001-64  				EBAVES LTDA - EPP</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.327.633/0001-09  				EDVANEIDE A DE LIMA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.438.953/0001-36  				INDUSTRIA ALIMENTICIA BOM SABOR LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.606.693/0001-60  				CARUARU MALHAS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.823.356/0001-25  				S C P AFONSO FERREIRA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>01.151.252/0001-84  				GAZZETA EDITORA E SERVICOS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>01.531.002/0001-70  				ALEXANDRE ANTONIO MARTINS DE BARROS - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>01.568.143/0001-67  				MARIA DE FATIMA DE SOUZA SILVA ARMARINHO - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>01.636.272/0001-45  				MARIA DO CARMO BRITO RICARDO-COM.DE ROUPAS - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>01.772.688/0001-90  				PANIFICADORA MONTSINAI LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>01.840.233/0001-65  				MARIA DO S. F. DE MENEZES - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>02.076.954/0001-03  				J. A. ARANTES - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>02.086.367/0001-03  				FARMACIA OLIVEIRA CRUZ LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>02.286.251/0001-00  				JOSE B.DA SILVA MADEIRAS - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>02.433.801/0001-76  				EVECAL COMERCIO DE MAQUINAS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>02.569.729/0001-09  				JAB - SERVICOS TECNICOS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>02.755.812/0001-72  				LUIZA CALCADOS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>02.930.559/0001-46  				JULIA C NASCIMENTO NETA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>02.988.108/0001-60  				A. A. CONFECCOES LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.061.043/0001-75  				SAMUEL NOVAIS DE OLIVEIRA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.096.867/0001-80  				L. W. F. REPRESENTACOES LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.104.367/0001-43  				VALENCA CONSTRUCOES LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.129.543/0001-00  				MONICA MARIA PEREIRA DOS SANTOS - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.284.172/0001-22  				JANAINA MARIA F. B. ALENCAR E SILVA - EPP</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.456.094/0001-04  				ESCOLA SANTO EXPEDITO LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.565.253/0001-09  				IGREJA ASSEMBLEIA DE DEUS DO PENTECOSTE.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.839.893/0001-51  				J. EDUARDO DOS SANTOS AGUIAR - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.957.385/0001-78  				ANTONIO MAGALHAES MACIEL - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.980.689/0001-56  				MIRTES MOEMA MOURA BARBOZA DE LIMA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>04.059.873/0001-20  				SEBASTIAO DE ARAUJO PIRES - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>04.186.432/0001-90  				ERDNA ENGENHARIA LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>04.559.265/0001-85  				COMERCIAL LAILEINE LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>05.073.867/0001-90  				MARCOS JOAQUIM DA SILVA COMBUSTIVEIS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>08.006.025/0001-04  				ALUIZIO RODRIGUES DOS SANTOS MERCEARIA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>08.771.982/0001-27  				LOBEL - LOJA DO BEBE LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>08.794.042/0001-53  				MINERADORA CAMPEVI LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>09.024.712/0001-15  				LUCENA VEICULOS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>09.034.190/0001-32  				AGROPECUARIA MACHADO LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>09.556.853/0001-89  				JOSE MARIANO DE SA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11.150.133/0001-60  				A OLIVEIRA &amp; FILHOS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11.262.813/0001-76  				INDUSTRIA DE GESSO SERRA BRANCA LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11.361.300/0001-12  				AURENIA BARBOSA MATIAS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11.944.527/0001-90  				SERGIO CABRAL E CIA LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11.946.357/0001-83  				M JANICLEIDE NEVES - EPP</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>12.579.413/0001-51  				JOSEFA DE OLIVEIRA PESSOA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>24.340.010/0001-34  				AGROPOLI LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>24.379.398/0001-87  				CARLOS AFONSO AZEVEDO DUARTE - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>35.401.173/0001-04  				R &amp; R BARROS COMERCIO REPRESENTACOES LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>35.532.258/0001-13  				CENTRO EDUCATIVO DE CARUARU LTDA - EPP</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>35.696.145/0001-53  				J P DANTAS - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>35.704.717/0001-07  				NINO CEREAIS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>40.840.688/0001-32  				SPACE OTICA LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>41.072.810/0001-30  				SEBASTIAO A TORRES TECIDOS - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>41.104.720/0001-84  				ANA M SA MORAIS - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>69.909.182/0001-14  				S L TURISMO LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>69.923.860/0001-01  				MIRANDA TECIDOS COMERCIO VAREJISTA LTDA - EPP</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>69.930.832/0001-03  				AMARO CORDEIRO LIMA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>70.054.002/0001-49  				LOCIO BEZERRA LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>70.066.949/0001-70  				ORLANDO JOSE DA SILVA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>70.208.376/0001-71  				CONSTRUTORA MONTE COLUMINHO LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>70.226.675/0001-39  				OFICINA DO BORDADO LTDA</p>  			</td>  		</tr>  	</table>
+004.510.454-91 JOSE ROSADO NETO
+
+005.800.744-04 ALVANDIR SARMENTO DE OLIVEIRA
+
+007.848.464-21 ALDEMIR LEONIDAS DA CRUZ
+
+009.165.104-25 ULISSES LEANDRO DOS SANTOS
+
+013.206.964-49 JOSE DE SA PARENTE
+
+013.603.294-04 JOSE RAMALHO FILHO
+
+015.112.544-91 ROSENDO FERREIRA DA SILVA
+
+015.915.253-49 VALTER GONCALVES DE OLIVEIRA
+
+022.154.674-01 MARIA DO CARMO PASSOS DE CARVALHO FLORENCIO
+
+024.753.594-04 FRANCISCO MODESTO GRANJA
+
+032.427.654-00 JOAO GAUDENCIO FREIRE
+
+054.873.584-00 VALDON PEREIRA CAVALCANTI
+
+055.035.744-00 ABENICIO ROZENDO DA SILVA
+
+079.597.884-72 FRANCISCO ROCHA NETO
+
+089.866.654-68 GERALDO DE SA LEAL
+
+099.642.074-68 DJAIR ELIAS DE MELO
+
+100.604.134-68 JOAO DE CARVALHO
+
+104.606.677-34 VICENTE ALMEIDA DOS SANTOS
+
+114.535.164-68 LIGIA MARIA MOXOTO MOURA LIMA
+
+119.521.148-10 RAIMUNDO NONATO FONTELES
+
+124.481.414-87 MARIA JOANICE CAMPOS
+
+125.499.914-00 GERALDO TRANQUILINO
+
+170.205.494-20 TEOFILO ALVES DE SOUZA
+
+183.698.804-44 FERNANDO JOSE DO NASCIMENTO
+
+213.941.304-06 ROBSON PINTO DE OLIVEIRA
+
+269.770.604-68 JOAO BELARMINO DE ARAUJO
+
+315.000.804-20 MANOEL CAMILO DE SOUZA
+
+326.036.304-15 MARIA ALVES CAVALCANTI DE MOURA
+
+385.769.614-15 ALBINO SALUSTRIANO DE LIMA
+
+449.927.424-91 DENIVAL LEITE DE ARAUJO
+
+484.504.644-04 MARIA JOSE TOLENTINO FONSECA LIMA
+
+550.135.974-04 MARIA DE LOURDES FERREIRA CAMPOS
+
+572.229.594-91 HERICKS MONSUETT FILGUEIRA DE ARAUJO
+
+582.233.474-15 ABNAIR REMIGIO NUNES
+
+624.611.504-78 MARIA DO SOCORRO SANTANA CONSERVA
+
+695.174.014-34 INACIA FERREIRA DA SILVA
+
+774.791.304-49 ANDREA BORGES MARIANO
+
+775.265.544-91 JEANNE BEZERRA LUSTOSA ANGELIM MORAES
+
+Relação dos CNPJ das pessoas jurídicas excluídas no Lote 59:
+
+00.252.396/0001-64 EBAVES LTDA - EPP
+
+00.327.633/0001-09 EDVANEIDE A DE LIMA - ME
+
+00.438.953/0001-36 INDUSTRIA ALIMENTICIA BOM SABOR LTDA - ME
+
+00.606.693/0001-60 CARUARU MALHAS LTDA - ME
+
+00.823.356/0001-25 S C P AFONSO FERREIRA - ME
+
+01.151.252/0001-84 GAZZETA EDITORA E SERVICOS LTDA - ME
+
+01.531.002/0001-70 ALEXANDRE ANTONIO MARTINS DE BARROS - ME
+
+01.568.143/0001-67 MARIA DE FATIMA DE SOUZA SILVA ARMARINHO - ME
+
+01.636.272/0001-45 MARIA DO CARMO BRITO RICARDO-COM.DE ROUPAS - ME
+
+01.772.688/0001-90 PANIFICADORA MONTSINAI LTDA - ME
+
+01.840.233/0001-65 MARIA DO S. F. DE MENEZES - ME
+
+02.076.954/0001-03 J. A. ARANTES - ME
+
+02.086.367/0001-03 FARMACIA OLIVEIRA CRUZ LTDA - ME
+
+02.286.251/0001-00 JOSE B.DA SILVA MADEIRAS - ME
+
+02.433.801/0001-76 EVECAL COMERCIO DE MAQUINAS LTDA - ME
+
+02.569.729/0001-09 JAB - SERVICOS TECNICOS LTDA - ME
+
+02.755.812/0001-72 LUIZA CALCADOS LTDA - ME
+
+02.930.559/0001-46 JULIA C NASCIMENTO NETA - ME
+
+02.988.108/0001-60 A. A. CONFECCOES LTDA - ME
+
+03.061.043/0001-75 SAMUEL NOVAIS DE OLIVEIRA - ME
+
+03.096.867/0001-80 L. W. F. REPRESENTACOES LTDA
+
+03.104.367/0001-43 VALENCA CONSTRUCOES LTDA
+
+03.129.543/0001-00 MONICA MARIA PEREIRA DOS SANTOS - ME
+
+03.284.172/0001-22 JANAINA MARIA F. B. ALENCAR E SILVA - EPP
+
+03.456.094/0001-04 ESCOLA SANTO EXPEDITO LTDA - ME
+
+03.565.253/0001-09 IGREJA ASSEMBLEIA DE DEUS DO PENTECOSTE.
+
+03.839.893/0001-51 J. EDUARDO DOS SANTOS AGUIAR - ME
+
+03.957.385/0001-78 ANTONIO MAGALHAES MACIEL - ME
+
+03.980.689/0001-56 MIRTES MOEMA MOURA BARBOZA DE LIMA - ME
+
+04.059.873/0001-20 SEBASTIAO DE ARAUJO PIRES - ME
+
+04.186.432/0001-90 ERDNA ENGENHARIA LTDA
+
+04.559.265/0001-85 COMERCIAL LAILEINE LTDA
+
+05.073.867/0001-90 MARCOS JOAQUIM DA SILVA COMBUSTIVEIS
+
+08.006.025/0001-04 ALUIZIO RODRIGUES DOS SANTOS MERCEARIA
+
+08.771.982/0001-27 LOBEL - LOJA DO BEBE LTDA - ME
+
+08.794.042/0001-53 MINERADORA CAMPEVI LTDA - ME
+
+09.024.712/0001-15 LUCENA VEICULOS LTDA - ME
+
+09.034.190/0001-32 AGROPECUARIA MACHADO LTDA - ME
+
+09.556.853/0001-89 JOSE MARIANO DE SA - ME
+
+11.150.133/0001-60 A OLIVEIRA &amp; FILHOS LTDA - ME
+
+11.262.813/0001-76 INDUSTRIA DE GESSO SERRA BRANCA LTDA - ME
+
+11.361.300/0001-12 AURENIA BARBOSA MATIAS
+
+11.944.527/0001-90 SERGIO CABRAL E CIA LTDA - ME
+
+11.946.357/0001-83 M JANICLEIDE NEVES - EPP
+
+12.579.413/0001-51 JOSEFA DE OLIVEIRA PESSOA - ME
+
+24.340.010/0001-34 AGROPOLI LTDA - ME
+
+24.379.398/0001-87 CARLOS AFONSO AZEVEDO DUARTE - ME
+
+35.401.173/0001-04 R &amp; R BARROS COMERCIO REPRESENTACOES LTDA - ME
+
+35.532.258/0001-13 CENTRO EDUCATIVO DE CARUARU LTDA - EPP
+
+35.696.145/0001-53 J P DANTAS - ME
+
+35.704.717/0001-07 NINO CEREAIS LTDA - ME
+
+40.840.688/0001-32 SPACE OTICA LTDA - ME
+
+41.072.810/0001-30 SEBASTIAO A TORRES TECIDOS - ME
+
+41.104.720/0001-84 ANA M SA MORAIS - ME
+
+69.909.182/0001-14 S L TURISMO LTDA - ME
+
+69.923.860/0001-01 MIRANDA TECIDOS COMERCIO VAREJISTA LTDA - EPP
+
+69.930.832/0001-03 AMARO CORDEIRO LIMA - ME
+
+70.054.002/0001-49 LOCIO BEZERRA LTDA - ME
+
+70.066.949/0001-70 ORLANDO JOSE DA SILVA - ME
+
+70.208.376/0001-71 CONSTRUTORA MONTE COLUMINHO LTDA - ME
+
+70.226.675/0001-39 OFICINA DO BORDADO LTDA

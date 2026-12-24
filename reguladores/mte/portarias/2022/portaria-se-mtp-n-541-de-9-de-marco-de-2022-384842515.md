@@ -73,4 +73,14 @@ BRUNO SILVA DALCOLMO
 
 LIMITES ANUAIS DE REEMBOLSO COM CESSÕES, REQUISIÇÕES E PARA COMPOR FORÇA DE TRABALHO NATUREZA DE DESPESA 31.90.96.XX e 31.90.92.96, DO GRUPO DE NATUREZA DE DESPESA 1 - DESPESAS COM PESSOAL E ENCARGOS SOCIAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UNIDADE</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DISPONIBILIDADE ORÇAMENTÁRIA (R$1,00)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete do Ministro¹</p></td>      <td rowspan="1" colspan="1"><p>19.008.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Previdência</p></td>      <td rowspan="1" colspan="1"><p>2.880.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Trabalho</p></td>      <td rowspan="1" colspan="1"><p>2.880.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto Nacional do Seguro Social</p></td>      <td rowspan="1" colspan="1"><p>46.080.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Jorge Duprat Figueiredo, de Segurança e Medicina do Trabalho</p></td>      <td rowspan="1" colspan="1"><p>576.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendência Nacional de Previdência Complementar</p></td>      <td rowspan="1" colspan="1"><p>576.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>¹Abrange a Secretaria-Executiva e as Superintendências Regionais do Trabalho</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>UNIDADE</strong></td><td><strong>DISPONIBILIDADE ORÇAMENTÁRIA (R$1,00)</strong></td></tr>
+<tr><td>Gabinete do Ministro¹</td><td>19.008.000</td></tr>
+<tr><td>Secretaria de Previdência</td><td>2.880.000</td></tr>
+<tr><td>Secretaria de Trabalho</td><td>2.880.000</td></tr>
+<tr><td>Instituto Nacional do Seguro Social</td><td>46.080.000</td></tr>
+<tr><td>Fundação Jorge Duprat Figueiredo, de Segurança e Medicina do Trabalho</td><td>576.000</td></tr>
+<tr><td>Superintendência Nacional de Previdência Complementar</td><td>576.000</td></tr>
+<tr><td colspan="2">¹Abrange a Secretaria-Executiva e as Superintendências Regionais do Trabalho</td></tr>
+</table>

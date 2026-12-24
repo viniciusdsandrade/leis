@@ -35,4 +35,13 @@ ONYX DORNELLES LORENZONI
 
 ALTERAÇÕES DO QUADRO DEMONSTRATIVO DE CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DO MINISTÉRIO DA CIDADANIA
 
-<table><tr></tr><tr><td><p>DE</p></td><td><p>PARA</p></td></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO</p></td><td><p>DENOMINAÇÃO</p></td><td><p>DAS/FCPE/FG</p></td><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO</p></td><td><p>DENOMINAÇÃO</p></td><td><p>DAS/FCPE/FG</p></td></tr><tr><td><p>SECRETARIA-EXECUTIVA</p></td><td></td><td></td><td></td><td><p>SECRETARIA-EXECUTIVA</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>DIRETORIA DE ASSUNTOS INTERNACIONAIS</p></td><td></td><td></td><td></td><td><p>DIRETORIA DE ASSUNTOS INTERNACIONAIS</p></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Gestão Interna</p></td><td></td><td></td><td></td><td><p>Coordenação-Geral de Gestão Interna</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td><td></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>SUBSECRETARIA DE TECNOLOGIA DA INFORMAÇÃO</p></td><td></td><td></td><td></td><td><p>SUBSECRETARIA DE TECNOLOGIA DA INFORMAÇÃO</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Coordenação-Geral de Infraestrutura</p></td><td></td><td></td><td></td><td><p>Coordenação-Geral de Infraestrutura</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td><td></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr></table>
+| DE | PARA |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE | CARGO/FUNÇÃO | DENOMINAÇÃO | DAS/FCPE/FG | UNIDADE | CARGO/FUNÇÃO | DENOMINAÇÃO | DAS/FCPE/FG |
+| SECRETARIA-EXECUTIVA |  |  |  | SECRETARIA-EXECUTIVA |  |  |  |
+| DIRETORIA DE ASSUNTOS INTERNACIONAIS |  |  |  | DIRETORIA DE ASSUNTOS INTERNACIONAIS |  |  |  |
+| Coordenação-Geral de Gestão Interna |  |  |  | Coordenação-Geral de Gestão Interna |  |  |  |
+|  | 1 | Coordenador | FCPE 101.3 |  | 1 | Coordenador | DAS 101.3 |
+| SUBSECRETARIA DE TECNOLOGIA DA INFORMAÇÃO |  |  |  | SUBSECRETARIA DE TECNOLOGIA DA INFORMAÇÃO |  |  |  |
+| Coordenação-Geral de Infraestrutura |  |  |  | Coordenação-Geral de Infraestrutura |  |  |  |
+|  | 1 | Coordenador | DAS 101.3 |  | 1 | Coordenador | FCPE 101.3 |

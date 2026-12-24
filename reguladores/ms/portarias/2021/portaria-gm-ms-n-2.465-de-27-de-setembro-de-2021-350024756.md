@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA SAÚDE, SUBSTITUTO, no uso das atribuições que lhe con
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código/Nome Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>Alterações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07.01.03.032-1 - SISTEMA DE FREQUÊNCIA MODULADA PESSOAL</p></td>      <td rowspan="1" colspan="1"><p>Idade Mínima:0 mês</p><p>Idade Máxima:130 anos</p></td>     </tr>    </tbody>   </table>
+| Código/Nome Procedimento: | Alterações |
+| --- | --- |
+| 07.01.03.032-1 - SISTEMA DE FREQUÊNCIA MODULADA PESSOAL | Idade Mínima:0 mês<br>Idade Máxima:130 anos |
 
 ## ANEXO II — NORMAS PARA PRESCRIÇÃO DE SISTEMA DE FREQUÊNCIA MODULADA PESSOAL (FM)
 

@@ -35,13 +35,25 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: Fundação Pio XII Barretos</p></td></tr><tr><td><p>II - CNPJ: 49.150.352/0001-12</p></td></tr><tr><td><p>III - CNES: 2090236</p></td></tr><tr><td><p>IV - endereço: Rua 20, n° 221, Bairro: Centro, Barretos/SP, CEP: 14.780-070.</p></td></tr></table>
+I - denominação: Fundação Pio XII Barretos
+
+II - CNPJ: 49.150.352/0001-12
+
+III - CNES: 2090236
+
+IV - endereço: Rua 20, n° 221, Bairro: Centro, Barretos/SP, CEP: 14.780-070.
 
 NÍVEL D: 24.29
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Cura Dars</p></td></tr><tr><td><p>II - CNPJ: 60.975.737/0035-09</p></td></tr><tr><td><p>III - CNES: 2611686</p></td></tr><tr><td><p>IV - endereço: Rua Costa Barros, n° 833, Bairro: Centro, Fortaleza/CE, CEP: 60.160-280.</p></td></tr></table>
+I - denominação: Hospital Cura Dars
+
+II - CNPJ: 60.975.737/0035-09
+
+III - CNES: 2611686
+
+IV - endereço: Rua Costa Barros, n° 833, Bairro: Centro, Fortaleza/CE, CEP: 60.160-280.
 
 **Art. 2º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

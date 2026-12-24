@@ -35,14 +35,24 @@ QUADRO DEMONSTRATIVO DE CARGOS EM COMISSÃO E DE CARGOS COMISSIONADOS TÉCNICOS 
 
 (Anexo III da Resolução de Diretoria Colegiada-RDC nº 255, de 10 de dezembro de 2018)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>ÓRGÃO/UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>SIGLAS</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>    </tbody>   </table>
+| Nº | ÓRGÃO/UNIDADE | SIGLAS | QUANTIDADE | DENOMINAÇÃO | CARGO |
+| --- | --- | --- | --- | --- | --- |
 
 ......
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>Gabinete do Diretor Presidente</p></td>      <td rowspan="1" colspan="1"><p>Gadip</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>CGE I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>CA I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>CA III</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>CCT IV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>CCT I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Gerente de projeto</p></td>      <td rowspan="1" colspan="1"><p>CGE IV</p></td>     </tr>    </tbody>   </table>
+| 2. | Gabinete do Diretor Presidente | Gadip | 1 | Chefe de Gabinete | CGE I |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | 1 | Assessor | CA I |
+|  |  |  | 1 | Assessor | CA III |
+|  |  |  | 5 | Assessor | CCT IV |
+|  |  |  | 1 | Assistente | CCT I |
+|  |  |  | 1 | Gerente de projeto | CGE IV |
 
 ........................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>8.</p></td>      <td rowspan="1" colspan="1"><p>Segunda Diretoria</p></td>      <td rowspan="1" colspan="1"><p>DIRE 2</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor Adjunto</p></td>      <td rowspan="1" colspan="1"><p>CGE I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>CA II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>CCT IV</p></td>     </tr>    </tbody>   </table>
+| 8. | Segunda Diretoria | DIRE 2 | 1 | Diretor Adjunto | CGE I |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | 2 | Assessor | CA II |
+|  |  |  | 4 | Assessor | CCT IV |
 
 ......"(NR)

@@ -39,4 +39,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 CENTRO DE ESPECIALIDADES ODONTOLÓGICAS COM ADESÃO CANCELADA À REDE DE CUIDADOS À PESSOA COM DEFICIÊNCIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>TIPO CEO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Cancela o incentivo CEO II Rede de Cuidados à Pessoa com Deficiência código CNES</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>ARAUCÁRIA</p></td>      <td rowspan="1" colspan="1"><p>410180</p></td>      <td rowspan="1" colspan="1"><p>2753146</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>8232</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICIPIO | IBGE | CNES | TIPO CEO | GESTÃO | Cancela o incentivo CEO II Rede de Cuidados à Pessoa com Deficiência código CNES |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | ARAUCÁRIA | 410180 | 2753146 | 2 | MUNICIPAL | 8232 |

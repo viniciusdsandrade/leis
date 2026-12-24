@@ -23,7 +23,10 @@ O Presidente Substituto do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TE
 
 **Art. 2º** As atividades de coleta e remessa de dados científicos estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Richard Brown Pace</p></td>      <td rowspan="1" colspan="1"><p>Americano</p></td>      <td rowspan="1" colspan="1"><p>Middle Tennessee State University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Micah Ellise Steinborn</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>Middle Tennessee State University</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Richard Brown Pace | Americano | Middle Tennessee State University |
+| Micah Ellise Steinborn | Americana | Middle Tennessee State University |
 
 **Art. 3º** As atividades de coleta com finalidade científica têm aprovação do Conselho de Ética em Pesquisa (CEP) Parecer nº 6.894.630, para as seguintes localidades (UF - município):
 

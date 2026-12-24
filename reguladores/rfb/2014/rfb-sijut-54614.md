@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54614/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54614/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54614"
-sha256_texto: "1a0b57073cdee2992e8a8dc87907f202aea92ff0da0d7ab8b257698159123cac"
+sha256_texto: "e9123338588760ed6f2767285a4f38bf6bc56755ef3506edc4277a22c22662f6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 5, de 30 de julho de 2014
@@ -43,8 +43,10 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CNPJ da pessoas jurídica excluída
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>12.822.102/0001-71</p>  		</td>  		<td>  			<p>SURUBIM  			GAS LTDA - EPP</p>  		</td>  	</tr>  </table>
+| 12.822.102/0001-71 | SURUBIM GAS LTDA - EPP |
+| --- | --- |
 
 Relação do CPF da pessoa física excluída
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>000.450.714-20</p>  		</td>  		<td>  			<p>MAURICIO  			GUILHERME FERREIRA DOS SANTOS</p>  		</td>  	</tr>  </table>
+| 000.450.714-20 | MAURICIO GUILHERME FERREIRA DOS SANTOS |
+| --- | --- |

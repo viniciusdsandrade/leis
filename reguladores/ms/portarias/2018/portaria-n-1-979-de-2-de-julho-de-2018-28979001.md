@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art.1º** Fica habilitado o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 15.222</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2005050</p></td><td><p>Hospital Regional de Arapiraca - Arapiraca/AL</p></td><td><p></p></td></tr><tr><td><p>Leito: 28.02 UCINCo</p></td><td><p></p></td><td><p>04</p></td></tr></table>
+| Proposta SAIPS: 15.222 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2005050 | Hospital Regional de Arapiraca - Arapiraca/AL |  |
+| Leito: 28.02 UCINCo |  | 04 |
 
 **Art. 2º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título IV da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

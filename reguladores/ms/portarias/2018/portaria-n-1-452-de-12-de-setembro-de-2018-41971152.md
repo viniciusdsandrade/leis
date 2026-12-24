@@ -43,4 +43,9 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 Maranhão
 
-<table><tr></tr><tr><td><p>Resolução CIB/MA</p></td><td><p>Município/UF</p></td><td><p>Gestão</p></td><td><p>Laboratório</p></td><td><p>Número de Cadastros de DVMO/ano</p></td></tr><tr><td><p>Nº 27/2018</p></td><td><p>São Luís/MA</p></td><td><p>Municipal</p></td><td><p>Laboratório de Estudos Genômicos e de Histocompatibilidade (LEGH) do Hospital</p></td><td><p>7.750</p></td></tr><tr><td></td><td></td><td></td><td><p>Universitário da Universidade Federal do Maranhão (HUUFMA)</p><p>CNES: 2726653</p></td><td></td></tr><tr><td></td><td><p>Teresina/PI</p></td><td><p>Municipal</p></td><td><p>Laboratório de Imunogenética e</p></td><td><p>7.750</p></td></tr><tr><td></td><td></td><td></td><td><p>Biologia Molecular da Universidade Federal do Piauí (LIB/UFPI)</p><p>CNES: 2406748</p></td><td></td></tr></table>
+| Resolução CIB/MA | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 27/2018 | São Luís/MA | Municipal | Laboratório de Estudos Genômicos e de Histocompatibilidade (LEGH) do Hospital | 7.750 |
+|  |  |  | Universitário da Universidade Federal do Maranhão (HUUFMA)<br>CNES: 2726653 |  |
+|  | Teresina/PI | Municipal | Laboratório de Imunogenética e | 7.750 |
+|  |  |  | Biologia Molecular da Universidade Federal do Piauí (LIB/UFPI)<br>CNES: 2406748 |  |

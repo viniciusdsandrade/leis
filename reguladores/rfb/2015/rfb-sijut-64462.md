@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64462/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64462/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64462"
-sha256_texto: "2f6040ed064a0a6b53ae1fc6f7995152cc06e0865223a9c0baac4483fa2000ba"
+sha256_texto: "8b00b045f012f42a86af31e0b80e43c910b1aa78479f44f0698ba2609b75f204"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VCP nº 9, de 22 de maio de 2015
@@ -25,19 +25,40 @@ O Inspetor-Chefe da Alfândega da Receita Federal do Brasil no Aeroporto Interna
 
 **Art. 1º** Canceladas, no Registro de Ajudantes de Despachante Aduaneiros, em razão de inclusão no Registro de Despachantes Aduaneiros, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8A.09.403</p>  		</td>  		<td>  			<p>CARLOS  			EDUARDO PINTIJA</p>  		</td>  		<td>  			<p>297.511.138-06</p>  		</td>  		<td>  			<p>10831.721856/2015-88</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8A.05.030</p>  		</td>  		<td>  			<p>HUGO  			CESAR DE BAPTISTA CAVALETTI</p>  		</td>  		<td>  			<p>016.265.068-09</p>  		</td>  		<td>  			<p>10831.721097/2015-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8A.11.252</p>  		</td>  		<td>  			<p>MARCIUS  			VINICIUS REOLON</p>  		</td>  		<td>  			<p>158.522.408-18</p>  		</td>  		<td>  			<p>10831.721553/2015-65</p>  		</td>  	</tr>  </table>
+| REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 8A.09.403 | CARLOS EDUARDO PINTIJA | 297.511.138-06 | 10831.721856/2015-88 |
+| 8A.05.030 | HUGO CESAR DE BAPTISTA CAVALETTI | 016.265.068-09 | 10831.721097/2015-53 |
+| 8A.11.252 | MARCIUS VINICIUS REOLON | 158.522.408-18 | 10831.721553/2015-65 |
 
 Art 2º Incluídas, no Registro de Despachantes Aduaneiros, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLOS  			EDUARDO PINTIJA</p>  		</td>  		<td>  			<p>297.511.138-06</p>  		</td>  		<td>  			<p>10831.721856/2015-88</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HUGO  			CESAR DE BAPTISTA CAVALETTI</p>  		</td>  		<td>  			<p>016.265.068-09</p>  		</td>  		<td>  			<p>10831.721097/2015-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCIUS  			VINICIUS REOLON</p>  		</td>  		<td>  			<p>158.522.408-18</p>  		</td>  		<td>  			<p>10831.721553/2015-65</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| CARLOS EDUARDO PINTIJA | 297.511.138-06 | 10831.721856/2015-88 |
+| HUGO CESAR DE BAPTISTA CAVALETTI | 016.265.068-09 | 10831.721097/2015-53 |
+| MARCIUS VINICIUS REOLON | 158.522.408-18 | 10831.721553/2015-65 |
 
 **Art. 3º** Incluídas, no Registro de Ajudantes de Despachantes Aduaneiros, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADRIANA  			MATOS LIMA</p>  		</td>  		<td>  			<p>398.078.158-51</p>  		</td>  		<td>  			<p>10831.721849/2015-86</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARTHUR  			DIAS LEMOS SANTOS   			</p>  		</td>  		<td>  			<p>412.507.428-38  			  			</p>  		</td>  		<td>  			<p>10830.721464/2015-29  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DIOGO  			EDUARDO DE ARAUJO</p>  		</td>  		<td>  			<p>335.146.508-45</p>  		</td>  		<td>  			<p>10831.721471/2015-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HELOISA  			DIAS PASCHOINI</p>  		</td>  		<td>  			<p>419.492.228-02</p>  		</td>  		<td>  			<p>10831.721858/2015-77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSE  			ROBERTO DE ARANTES   			</p>  		</td>  		<td>  			<p>043.940.948-95  			  			</p>  		</td>  		<td>  			<p>10831.724532/2014-11  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSUEL  			DE PAULA GONCALVES   			</p>  		</td>  		<td>  			<p>432.217.768-96  			  			</p>  		</td>  		<td>  			<p>10831.721271/2015-68  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LETICIA  			SONCIN TINELLI</p>  		</td>  		<td>  			<p>415.760.328-17</p>  		</td>  		<td>  			<p>10831.721857/2015-22</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MONICA  			JUNQUEIRA ATILIO</p>  		</td>  		<td>  			<p>311.107.528-14</p>  		</td>  		<td>  			<p>10831.721855/2015-33</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RENAN  			CESAR NASCIMENTO   			</p>  		</td>  		<td>  			<p>386.128.458-82  			  			</p>  		</td>  		<td>  			<p>10831.721098/2015-06  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THIAGO  			AUGUSTO DE MELO</p>  		</td>  		<td>  			<p>360.603.798-85</p>  		</td>  		<td>  			<p>10831.721205/2015-98</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ADRIANA MATOS LIMA | 398.078.158-51 | 10831.721849/2015-86 |
+| ARTHUR DIAS LEMOS SANTOS | 412.507.428-38 | 10830.721464/2015-29 |
+| DIOGO EDUARDO DE ARAUJO | 335.146.508-45 | 10831.721471/2015-11 |
+| HELOISA DIAS PASCHOINI | 419.492.228-02 | 10831.721858/2015-77 |
+| JOSE ROBERTO DE ARANTES | 043.940.948-95 | 10831.724532/2014-11 |
+| JOSUEL DE PAULA GONCALVES | 432.217.768-96 | 10831.721271/2015-68 |
+| LETICIA SONCIN TINELLI | 415.760.328-17 | 10831.721857/2015-22 |
+| MONICA JUNQUEIRA ATILIO | 311.107.528-14 | 10831.721855/2015-33 |
+| RENAN CESAR NASCIMENTO | 386.128.458-82 | 10831.721098/2015-06 |
+| THIAGO AUGUSTO DE MELO | 360.603.798-85 | 10831.721205/2015-98 |
 
 **Art. 4º** Cassada a inscrição no Registro de Despachantes Aduaneiros, como resultado da análise do processo administrativo abaixo descrito:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8D.02.093</p>  		</td>  		<td>  			<p>SEBASTIÃO  			DOMINGOS DAS NEVES FILHO</p>  		</td>  		<td>  			<p>024.630.928-82</p>  		</td>  		<td>  			<p>11829.720010/2014-51</p>  		</td>  	</tr>  </table>
+| REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 8D.02.093 | SEBASTIÃO DOMINGOS DAS NEVES FILHO | 024.630.928-82 | 11829.720010/2014-51 |
 
 **Art. 5º** Este ato entrará em vigor na data de sua publicação no Diário Oficial da União. Os profissionais ora nomeados deverão realizar os procedimentos de inclusão no sistema informatizado de que trata a Instrução Normativa RFB 1.273/2012, publicada no DOU de 08/06/2012.
 

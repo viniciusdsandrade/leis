@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48675/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48675/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48675"
-sha256_texto: "62562bf3f6feecbf9eee6fdf4210509c0a4490e60cc5288348089267fca71631"
+sha256_texto: "81b9ba74b3d5de5a86df97e45329c64e1d939d99c790c99bed814837c16b9696"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 267, de 17 de dezembro de 2013
@@ -25,7 +25,11 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das at
 
 **Art. 1º** - Autorizado o fornecimento de 9.942 (nove mil, novecentos e quarenta e dois) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade </p>    </td>    <td>    <p>Caixa </p>    </td>    <td>    <p>Marca comercial </p>    </td>    <td>    <p>Características do produto </p>    </td>   </tr>   <tr>    <td>    <p>3.696 </p>    </td>    <td>    <p>308 </p>    </td>    <td>    <p>GROUSE </p>    </td>    <td>    <p>Uísque escocês, em caixas de    12 garrafas de 1000 ml 40 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>3.696 </p>    </td>    <td>    <p>308 </p>    </td>    <td>    <p>BLACK GROUSE </p>    </td>    <td>    <p>Uísque escocês, em caixas de    06 garrafas de 1000 ml 40 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>2.550 </p>    </td>    <td>    <p>425 </p>    </td>    <td>    <p>GOLD RESERVE </p>    </td>    <td>    <p>Uísque escocês, em caixas de    06 garrafas de 1000 ml 43 GL idade até 8 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 3.696 | 308 | GROUSE | Uísque escocês, em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 3.696 | 308 | BLACK GROUSE | Uísque escocês, em caixas de 06 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 2.550 | 425 | GOLD RESERVE | Uísque escocês, em caixas de 06 garrafas de 1000 ml 43 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

@@ -27,11 +27,19 @@ CONSIDERANDO a solicitação encaminhada pelo Comando da Aeronáutica do Minist�
 
 I - o item 16 no campo referente ao Estado de Santa Catarina:
 
-<table><tr></tr><tr><td rowspan="1" colspan="2"><p>SANTA CATARINA</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>LÍDER TÁXI AÉREO S.A. - AIR BRASIL</p><p>CNPJ: 17.162.579/0020-54</p><p>IE: 255.113.81</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SANTA CATARINA</td></tr>
+<tr><td>16</td><td>LÍDER TÁXI AÉREO S.A. - AIR BRASIL<br>CNPJ: 17.162.579/0020-54<br>IE: 255.113.81</td></tr>
+</table>
 
 II - o item 159 no campo referente ao Estado de São Paulo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="2"><p>SÃO PAULO</p></td></tr><tr><td rowspan="1" colspan="1"><p>159</p></td><td rowspan="1" colspan="1"><p>EMBRAER GPX LTDA</p><p>CNPJ: 08.497.572/0003-00</p><p>IE: 645.299.437.114</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>159</td><td>EMBRAER GPX LTDA<br>CNPJ: 08.497.572/0003-00<br>IE: 645.299.437.114</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

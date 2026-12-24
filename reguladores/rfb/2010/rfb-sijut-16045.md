@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/16045/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/16045/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "16045"
-sha256_texto: "e023305792e06703ef42da3b7167e96b67ded5c60059637c7148b40425e44213"
+sha256_texto: "136694e782bc2fd66789a96d8af16e71f55c88659fb917fb38a0a77ab591c1e9"
 baixado_em: "2026-10-21"
 ---
 # Instrução Normativa RFB nº 1078, de 29 de outubro de 2010
@@ -66,4 +66,12 @@ CLASSIFICAÇÃO FISCAL DOS PRODUTOS IMPORTADOS SOB O REPEX CÓDIGO NCM DESCRIÇ�
 
 Anexo Único
 
-<table>   <tbody><tr>    <td>    <p>CÓDIGO NCM</p>    </td>    <td>     <p>DESCRIÇÃO</p>    </td>    </tr>   <tr>    <td>    <p>2709.00.10</p>    </td>    <td>     <p>Óleos brutos de petróleo</p>    </td>    </tr>   <tr>    <td>    <p>2710.11.59</p>    </td>    <td>     <p>Gasolina automotiva</p>    </td>    </tr>   <tr>    <td>    <p>2710.19.11</p>    </td>    <td>     <p>Querosene de aviação</p>    </td>    </tr>   <tr>    <td>    <p>2710.19.21</p>    </td>    <td>     <p>"Gasoleo" (óleo    diesel)</p>    </td>    </tr>   <tr>    <td>    <p>2710.19.22</p>    </td>    <td>     <p>"Fuel-Oil" (óleo    combustível)</p>    </td>    </tr>   <tr>    <td>    <p>2710.19.29</p>    </td>    <td>     <p>Outros óleos combustíveis</p>    </td>    </tr>   <tr>    <td>    <p>2711.19.10</p>    </td>    <td>     <p>Gás liqüefeito de petróleo    (GLP)</p>    </td>    </tr>  </tbody></table>
+| CÓDIGO NCM | DESCRIÇÃO |
+| --- | --- |
+| 2709.00.10 | Óleos brutos de petróleo |
+| 2710.11.59 | Gasolina automotiva |
+| 2710.19.11 | Querosene de aviação |
+| 2710.19.21 | "Gasoleo" (óleo diesel) |
+| 2710.19.22 | "Fuel-Oil" (óleo combustível) |
+| 2710.19.29 | Outros óleos combustíveis |
+| 2711.19.10 | Gás liqüefeito de petróleo (GLP) |

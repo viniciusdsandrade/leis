@@ -39,4 +39,45 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ANEXO - I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciados</p></td><td><p>UOM Descredenciado Atual</p></td></tr><tr><td><p>AL</p></td><td><p>270320</p></td><td><p>Igreja Nova</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>ANEXO - II</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciados</p></td><td><p>UOM Descredenciado Atual</p></td></tr><tr><td><p>BA</p></td><td><p>290250</p></td><td><p>Baianópolis</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>290740</p></td><td><p>Catolândia</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>292890</p></td><td><p>São Desidério</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>293345</p></td><td><p>Wanderley</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>ANEXO - III</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciados</p></td><td><p>UOM Descredenciado Atual</p></td></tr><tr><td><p>DF</p></td><td><p>530010</p></td><td><p>Brasília</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>ANEXO - IV</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciados</p></td><td><p>UOM Descredenciado Atual</p></td></tr><tr><td><p>MA</p></td><td><p>210250</p></td><td><p>Cajari</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210710</p></td><td><p>Morros</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210927</p></td><td><p>Presidente Sarney</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>211240</p></td><td><p>Turiaçu</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>ANEXO - V</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciados</p></td><td><p>UOM Descredenciado Atual</p></td></tr><tr><td><p>PA</p></td><td><p>150110</p></td><td><p>Bagre</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150285</p></td><td><p>Curuá</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150815</p></td><td><p>Uruará</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>ANEXO - VI</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciados</p></td><td><p>UOM Descredenciado Atual</p></td></tr><tr><td><p>PI</p></td><td><p>220191</p></td><td><p>Bom Princípio do Piauí</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>PI</p></td><td><p>220217</p></td><td><p>Campo Largo do Piauí</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>PI</p></td><td><p>220660</p></td><td><p>Monte Alegre do Piauí</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>ANEXO - VII</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciados</p></td><td><p>UOM Descredenciado Atual</p></td></tr><tr><td><p>PR</p></td><td><p>410470</p></td><td><p>Carlópolis</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>ANEXO - VIII</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciados</p></td><td><p>UOM Descredenciado Atual</p></td></tr><tr><td><p>RJ</p></td><td><p>330205</p></td><td><p>Italva</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>ANEXO - IX</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciados</p></td><td><p>UOM Descredenciado Atual</p></td></tr><tr><td><p>RS</p></td><td><p>431460</p></td><td><p>Piratini</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>RS</p></td><td><p>431940</p></td><td><p>São Pedro do Sul</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>ANEXO - X</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM Descredenciados</p></td><td><p>UOM Descredenciado Atual</p></td></tr><tr><td><p>SP</p></td><td><p>352170</p></td><td><p>Itaberá</p></td><td><p>1</p></td><td><p>0</p></td></tr></table>
+| ANEXO - I |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| UF | IBGE | Município | UOM Descredenciados | UOM Descredenciado Atual |
+| AL | 270320 | Igreja Nova | 1 | 0 |
+| ANEXO - II |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciados | UOM Descredenciado Atual |
+| BA | 290250 | Baianópolis | 1 | 0 |
+| BA | 290740 | Catolândia | 1 | 0 |
+| BA | 292890 | São Desidério | 1 | 0 |
+| BA | 293345 | Wanderley | 1 | 0 |
+| ANEXO - III |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciados | UOM Descredenciado Atual |
+| DF | 530010 | Brasília | 1 | 0 |
+| ANEXO - IV |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciados | UOM Descredenciado Atual |
+| MA | 210250 | Cajari | 1 | 0 |
+| MA | 210710 | Morros | 1 | 0 |
+| MA | 210927 | Presidente Sarney | 1 | 0 |
+| MA | 211240 | Turiaçu | 1 | 0 |
+| ANEXO - V |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciados | UOM Descredenciado Atual |
+| PA | 150110 | Bagre | 1 | 0 |
+| PA | 150285 | Curuá | 1 | 0 |
+| PA | 150815 | Uruará | 1 | 0 |
+| ANEXO - VI |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciados | UOM Descredenciado Atual |
+| PI | 220191 | Bom Princípio do Piauí | 1 | 0 |
+| PI | 220217 | Campo Largo do Piauí | 1 | 0 |
+| PI | 220660 | Monte Alegre do Piauí | 1 | 0 |
+| ANEXO - VII |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciados | UOM Descredenciado Atual |
+| PR | 410470 | Carlópolis | 1 | 0 |
+| ANEXO - VIII |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciados | UOM Descredenciado Atual |
+| RJ | 330205 | Italva | 1 | 0 |
+| ANEXO - IX |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciados | UOM Descredenciado Atual |
+| RS | 431460 | Piratini | 1 | 0 |
+| RS | 431940 | São Pedro do Sul | 1 | 0 |
+| ANEXO - X |  |  |  |  |
+| UF | IBGE | Município | UOM Descredenciados | UOM Descredenciado Atual |
+| SP | 352170 | Itaberá | 1 | 0 |

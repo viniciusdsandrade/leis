@@ -29,4 +29,7 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNUCÍPIO</p></td></tr><tr><td><p>25000.046687/2014-64</p></td><td><p>OMAR CALVO LEON</p></td><td><p>1300850</p></td><td><p>AM</p></td><td><p>DISTRITO SANITARIO ESPECIAL INDIGENA ALTO SOLIMOES</p></td></tr><tr><td><p>25000.047334/2014-81</p></td><td><p>VICTOR DE JESUS LEGRA DEL VAL</p></td><td><p>1700256</p></td><td><p>TO</p></td><td><p>DISTRITO SANITARIO ESPECIAL INDIGENA TOCANTINS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNUCÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.046687/2014-64 | OMAR CALVO LEON | 1300850 | AM | DISTRITO SANITARIO ESPECIAL INDIGENA ALTO SOLIMOES |
+| 25000.047334/2014-81 | VICTOR DE JESUS LEGRA DEL VAL | 1700256 | TO | DISTRITO SANITARIO ESPECIAL INDIGENA TOCANTINS |

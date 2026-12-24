@@ -21,7 +21,9 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observad
 
 **Art. 1º** Fica outorgada autorização ao TVCI TV COMUNICAÇÕES INTERATIVAS LTDA., pessoa jurídica inscrita no CNPJ sob o nº 01.871.985/0001-93, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, em caráter primário e com tecnologia digital, utilizando a capacidade ociosa no Programa Digitaliza Brasil, na localidade indicada na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CANAL DIGITAL</p></td>      <td rowspan="1" colspan="1"><p>MANIFESTAÇÃO DE INTERESSE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>AROEIRAS</p></td>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>87365</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CANAL DIGITAL | MANIFESTAÇÃO DE INTERESSE |
+| --- | --- | --- | --- |
+| PB | AROEIRAS | 41 | 87365 |
 
 **Art. 2º** A autorização ora outorgada tem caráter precário e tem por objetivo a retransmissão dos sinais provenientes da TVCI TV COMUNICAÇÕES INTERATIVAS LTDA., pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 01.871.985/0001-93, cuja outorga foi deferida por meio do Decreto s/nº de 11 de outubro de 2000, publicado no Diário Oficial da União de 13 de outubro de 2000, e ratificado por meio do Decreto Legislativo nº 191, de 8 de agosto de 2002, publicado no Diário Oficial de 9 de agosto de 2002, para execução do serviço no município de Paranaguá, estado do Paraná.
 

@@ -57,8 +57,14 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERADO/CNPJ</p></td><td><p>AÇÕES E SERVIÇOS</p></td><td><p>GESTÃO</p></td><td><p>VALOR MENSAL (R$)</p></td></tr><tr><td><p>SP</p></td><td><p>350950</p></td><td><p>SMS/Campinas</p></td><td><p>VIGILÂNCIA SENTINELA DA INFLUENZA</p></td><td><p>Municipal</p></td><td><p>3.000,00</p></td></tr><tr><td><p>TOTAL MENSAL:</p></td><td><p>3.000,00</p></td></tr></table>
+| UF | IBGE | ENTE FEDERADO/CNPJ | AÇÕES E SERVIÇOS | GESTÃO | VALOR MENSAL (R$) |
+| --- | --- | --- | --- | --- | --- |
+| SP | 350950 | SMS/Campinas | VIGILÂNCIA SENTINELA DA INFLUENZA | Municipal | 3.000,00 |
+| TOTAL MENSAL: | 3.000,00 |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>ENTE FEDERADO</p></td><td><p>GESTÃO</p></td><td><p>VALOR MENSAL (R$)</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>SP</p></td><td><p>350950</p></td><td><p>SMS/Campinas</p></td><td><p>Municipal</p></td><td><p>34.000,00</p></td><td><p>408.000,00</p></td></tr><tr><td><p>TOTAL:</p></td><td><p>34.000,00</p></td><td><p>408.000,00</p></td></tr></table>
+| UF | IBGE | ENTE FEDERADO | GESTÃO | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- |
+| SP | 350950 | SMS/Campinas | Municipal | 34.000,00 | 408.000,00 |
+| TOTAL: | 34.000,00 | 408.000,00 |  |  |  |

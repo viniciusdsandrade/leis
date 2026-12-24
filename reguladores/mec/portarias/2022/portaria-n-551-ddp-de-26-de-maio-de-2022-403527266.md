@@ -27,6 +27,12 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Amábili Fraga</p></td>      <td rowspan="1" colspan="1"><p>9,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Morgana Welter</p></td>      <td rowspan="1" colspan="1"><p>8,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Raoni Borges</p></td>      <td rowspan="1" colspan="1"><p>8,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Michelle de Oliveira Borgett</p></td>      <td rowspan="1" colspan="1"><p>7,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Sibele Tayná Coelho Lima</p></td>      <td rowspan="1" colspan="1"><p>7,08</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Amábili Fraga | 9,26 |
+| 2º | Morgana Welter | 8,97 |
+| 3º | Raoni Borges | 8,53 |
+| 4º | Michelle de Oliveira Borgett | 7,10 |
+| 5º | Sibele Tayná Coelho Lima | 7,08 |
 
 ELIETE WARQUEN BAHIA COSTA

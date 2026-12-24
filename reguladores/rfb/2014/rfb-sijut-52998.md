@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52998/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52998/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52998"
-sha256_texto: "da001a3c461289797001c642799f90c694282b739d1ea7f99009bac623f5ca1d"
+sha256_texto: "865f7fdf45bd4f07fab3276c3cfb7feafc309b8734aa779f4915b0acc4cb3ba5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 42, de 2 de junho de 2014
@@ -27,7 +27,12 @@ RESOLVE:
 
 **Art. 1º** Incluir no Registro de Ajudante de Despachante Aduaneiro, as seguintes inscrições:
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>NOME</p>  							</td>  							<td>  								<p>CPF</p>  							</td>  							<td>  								<p>PROCESSO</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>CAMILA  								DE PAULA XIMENES MOREIRA</p>  							</td>  							<td>  								<p>143.042.537-78</p>  							</td>  							<td>  								<p>12749.720009/2013-07</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>GUSTAVO  								RIBEIRO VIEIRA DE ANDRADE   								</p>  							</td>  							<td>  								<p>127.459.437-58</p>  							</td>  							<td>  								<p>10735.722456/2013-16</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>JONATHAN  								OLIVEIRA FRANCISCO</p>  							</td>  							<td>  								<p>127.704.807-07</p>  							</td>  							<td>  								<p>10074.720576/2014-91</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>JORDAN  								SEBASTIAN TARCIZO DOS SANTOS CARVALHOSA</p>  							</td>  							<td>  								<p>145.747.537-57</p>  							</td>  							<td>  								<p>10735.720532/2014-30</p>  							</td>  						</tr>  					</table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| CAMILA DE PAULA XIMENES MOREIRA | 143.042.537-78 | 12749.720009/2013-07 |
+| GUSTAVO RIBEIRO VIEIRA DE ANDRADE | 127.459.437-58 | 10735.722456/2013-16 |
+| JONATHAN OLIVEIRA FRANCISCO | 127.704.807-07 | 10074.720576/2014-91 |
+| JORDAN SEBASTIAN TARCIZO DOS SANTOS CARVALHOSA | 145.747.537-57 | 10735.720532/2014-30 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

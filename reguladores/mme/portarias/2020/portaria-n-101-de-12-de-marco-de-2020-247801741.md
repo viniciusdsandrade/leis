@@ -31,4 +31,18 @@ BENTO ALBUQUERQUE
 
 Sistemas Isolados a serem Interligados ao SIN
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>Município</p></td><td><p>Sistema Isolado</p></td><td><p>Investimentos Estimados para a Interligação ao SIN (em milhões)</p></td><td><p>Prazo para Interligação</p></td><td><p>Distribuidora Responsável pela Execução</p></td></tr><tr><td><p>Pará</p></td><td><p>Almeirim</p></td><td><p>Almeirim</p></td><td><p>R$ 21,9</p></td><td><p>jan/2022</p></td><td><p>Centrais Elétricas do Pará S.A.</p></td></tr><tr><td></td><td><p>Aveiro</p></td><td><p>Aveiro</p></td><td><p>R$ 13,9</p></td><td><p>set/2024</p></td><td></td></tr><tr><td></td><td><p>Belém</p></td><td><p>Cotijuba</p></td><td><p>R$ 13,6</p></td><td><p>set/2023</p></td><td></td></tr><tr><td></td><td><p>Faro</p></td><td><p>Faro</p></td><td><p>R$ 13,5</p></td><td><p>jan/2025</p></td><td></td></tr><tr><td></td><td><p>Gurupá</p></td><td><p>Gurupá</p></td><td><p>R$ 35,9</p></td><td><p>mai/2026</p></td><td></td></tr><tr><td></td><td><p>Jacareacanga</p></td><td><p>Jacareacanga</p></td><td><p>R$ 164,9</p></td><td><p>jan/2026</p></td><td></td></tr><tr><td></td><td><p>Juruti</p></td><td><p>Juruti</p></td><td><p>R$ 18,1</p></td><td><p>jan/2022</p></td><td></td></tr><tr><td></td><td><p>Oeiras do Pará</p></td><td><p>Oeiras do Pará</p></td><td><p>R$ 22,2</p></td><td><p>jan/2024</p></td><td></td></tr><tr><td></td><td><p>Porto de Moz</p></td><td><p>Porto de Moz</p></td><td><p>R$ 98,3</p></td><td><p>jan/2025</p></td><td></td></tr><tr><td></td><td><p>Prainha</p></td><td><p>Prainha</p></td><td><p>R$ 40,7</p></td><td><p>jan/2024</p></td><td></td></tr><tr><td></td><td><p>Santana do Araguaia</p></td><td><p>Santana do Araguaia</p></td><td><p>R$ 21,3</p></td><td><p>nov/2020</p></td><td></td></tr><tr><td></td><td><p>Terra Santa</p></td><td><p>Terra Santa</p></td><td><p>R$ 82,8</p></td><td><p>jan/2025</p></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 547,1</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Estado | Município | Sistema Isolado | Investimentos Estimados para a Interligação ao SIN (em milhões) | Prazo para Interligação | Distribuidora Responsável pela Execução |
+| --- | --- | --- | --- | --- | --- |
+| Pará | Almeirim | Almeirim | R$ 21,9 | jan/2022 | Centrais Elétricas do Pará S.A. |
+|  | Aveiro | Aveiro | R$ 13,9 | set/2024 |  |
+|  | Belém | Cotijuba | R$ 13,6 | set/2023 |  |
+|  | Faro | Faro | R$ 13,5 | jan/2025 |  |
+|  | Gurupá | Gurupá | R$ 35,9 | mai/2026 |  |
+|  | Jacareacanga | Jacareacanga | R$ 164,9 | jan/2026 |  |
+|  | Juruti | Juruti | R$ 18,1 | jan/2022 |  |
+|  | Oeiras do Pará | Oeiras do Pará | R$ 22,2 | jan/2024 |  |
+|  | Porto de Moz | Porto de Moz | R$ 98,3 | jan/2025 |  |
+|  | Prainha | Prainha | R$ 40,7 | jan/2024 |  |
+|  | Santana do Araguaia | Santana do Araguaia | R$ 21,3 | nov/2020 |  |
+|  | Terra Santa | Terra Santa | R$ 82,8 | jan/2025 |  |
+| TOTAL | R$ 547,1 | - | - |  |  |

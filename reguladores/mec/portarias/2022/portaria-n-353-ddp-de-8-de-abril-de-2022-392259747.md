@@ -31,7 +31,10 @@ Classe/Denominação/Nível: A/Auxiliar/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TAMIRIS DAL BÓ MARTINELLO</p></td>      <td rowspan="1" colspan="1"><p>8,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CAUE GEORGE AGARDI</p></td>      <td rowspan="1" colspan="1"><p>8,01</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | TAMIRIS DAL BÓ MARTINELLO | 8,84 |
+| 2º | CAUE GEORGE AGARDI | 8,01 |
 
 Lista de Pessoas com Deficiência:
 

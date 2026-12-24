@@ -25,7 +25,9 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art.1º.** Fica acrescido do item 109, com a seguinte redação, o Anexo Único do Ato COTEPE ICMS 10/08 , de 23 de abril de 2008:
 
-<table><tr><td>      <p>       ITEM      </p>     </td>     <td>      <p>       EMPRESA      </p>     </td>     <td>      <p>       CNPJ DA MATRIZ      </p>     </td>     <td>      <p>       SEDE      </p>     </td>     <td>      <p>       ÁREA DE ATUAÇÃO      </p>     </td>    </tr><tr><td>      <p>       109      </p>     </td>     <td>      <p>       GRANDI SISTEMAS DE INFORMAÇÕES LTDA.      </p>     </td>     <td>      <p>       08.339.512/0001-99      </p>     </td>     <td>      <p>       Presidente Prudente - SP      </p>     </td>     <td>      <p>       Todo o território nacional (STFC Local, LDN, LDI)      </p>     </td>    </tr></table>
+| ITEM | EMPRESA | CNPJ DA MATRIZ | SEDE | ÁREA DE ATUAÇÃO |
+| --- | --- | --- | --- | --- |
+| 109 | GRANDI SISTEMAS DE INFORMAÇÕES LTDA. | 08.339.512/0001-99 | Presidente Prudente - SP | Todo o território nacional (STFC Local, LDN, LDI) |
 
 **Art. 2º.** Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

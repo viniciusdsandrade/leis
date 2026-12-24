@@ -25,7 +25,13 @@ O SECRETÁRIO DA SECRETARIA DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS
 
 **Parágrafo único.** Do total de 66 vagas, 28 possuem prazos de vigência limitados, e serão extintas conforme o cronograma de redução estabelecido no quadro abaixo:
 
-<table><tr></tr><tr><td><p>Prazo de Vigência</p></td><td><p>Limite Máximo para o Quadro de Pessoal</p></td></tr><tr><td><p>A partir da data de publicação desta Portaria</p></td><td><p>66</p></td></tr><tr><td><p>A partir de 1º.10.2022</p></td><td><p>59</p></td></tr><tr><td><p>A partir de 1º.11.2022</p></td><td><p>52</p></td></tr><tr><td><p>a partir de 3.2.2023</p></td><td><p>47</p></td></tr><tr><td><p>a partir de 1º.4.2023</p></td><td><p>38</p></td></tr></table>
+| Prazo de Vigência | Limite Máximo para o Quadro de Pessoal |
+| --- | --- |
+| A partir da data de publicação desta Portaria | 66 |
+| A partir de 1º.10.2022 | 59 |
+| A partir de 1º.11.2022 | 52 |
+| a partir de 3.2.2023 | 47 |
+| a partir de 1º.4.2023 | 38 |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas são considerados:
 

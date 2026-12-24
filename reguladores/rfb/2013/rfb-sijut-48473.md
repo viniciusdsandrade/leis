@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48473/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48473/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48473"
-sha256_texto: "0102a7a8f828237ca454084c03731ebbaac1967291ea3c0a8f9474f0021cf9f8"
+sha256_texto: "f55e80d6eaa8cb263b321bfec58edb6b72802cb4422d9e065e06ebdb60d240bd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 77, de 2 de dezembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribui�
 
 \- Baixa, de ofício, da empresa abaixo relacionada, por inexistência de fato:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>05.579.251/0001-96 </p>    </td>    <td>    <p>PAPEL. COM COMÉRCIO LTDA-ME </p>    </td>    <td>    <p>18050.003.824/2009-58    </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 05.579.251/0001-96 | PAPEL. COM COMÉRCIO LTDA-ME | 18050.003.824/2009-58 |
 
 CRISTIANO RIBEIRO SAMPAIO
 

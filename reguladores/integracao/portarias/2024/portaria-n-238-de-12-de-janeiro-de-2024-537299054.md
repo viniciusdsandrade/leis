@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Canindé</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>043</p></td>      <td rowspan="1" colspan="1"><p>22/11/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.026667/2024-65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Bagre</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>063</p></td>      <td rowspan="1" colspan="1"><p>27/11/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.026573/2024-96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Monte Alegre</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>050</p></td>      <td rowspan="1" colspan="1"><p>29/11/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.026627/2024-13</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| CE | Canindé | Estiagem - 1.4.1.1.0 | 043 | 22/11/2023 | 59051.026667/2024-65 |
+| PA | Bagre | Estiagem - 1.4.1.1.0 | 063 | 27/11/2023 | 59051.026573/2024-96 |
+| RN | Monte Alegre | Chuvas Intensas - 1.3.2.1.4 | 050 | 29/11/2023 | 59051.026627/2024-13 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

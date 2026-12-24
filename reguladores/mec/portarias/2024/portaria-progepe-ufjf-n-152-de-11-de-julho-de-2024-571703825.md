@@ -31,7 +31,9 @@ A - CAMPUS JUIZ DE FORA
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>THIAGO GOMES DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>8,68</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | THIAGO GOMES DE ALMEIDA | 8,68 |
 
 2- FACULDADE DE MEDICINA
 
@@ -41,7 +43,7 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Assistente A, Nível 1 - Regime de Trabalho: 40 horas semanais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATO APROVADO
 
 2.2 DEPARTAMENTO MATERNO INFANTIL
 
@@ -49,7 +51,7 @@ Classe A, Professor Assistente A, Nível 1 - Regime de Trabalho: 40 horas semana
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATO APROVADO
 
 3- FACULDADE DE ODONTOLOGIA
 
@@ -61,11 +63,16 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 a) Relação de Candidatos: Ampla Concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>DANIEL AMARAL ALVES MARLIÈRE</p></td>      <td rowspan="1" colspan="1"><p>8,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARCELO SANTOS BAHIA</p></td>      <td rowspan="1" colspan="1"><p>7,03</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | DANIEL AMARAL ALVES MARLIÈRE | 8,37 |
+| 2º | MARCELO SANTOS BAHIA | 7,03 |
 
 b) Relação de Candidatos: Pessoa com deficiência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>DANIEL AMARAL ALVES MARLIÈRE</p></td>      <td rowspan="1" colspan="1"><p>8,37</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | DANIEL AMARAL ALVES MARLIÈRE | 8,37 |
 
 4- INSTITUTO DE CIÊNCIAS EXATAS
 
@@ -75,7 +82,10 @@ b) Relação de Candidatos: Pessoa com deficiência
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TIBÉRIO DE PAULA NETTO</p></td>      <td rowspan="1" colspan="1"><p>8,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>BRENO LOUREIRO GIACCHINI</p></td>      <td rowspan="1" colspan="1"><p>8,29</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | TIBÉRIO DE PAULA NETTO | 8,42 |
+| 2º | BRENO LOUREIRO GIACCHINI | 8,29 |
 
 4.2 - DEPARTAMENTO DE MATEMÁTICA
 
@@ -83,7 +93,10 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>DAFNE CAMPOS LIMA BESSADES PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>8,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LUIS ALBERTO GARCIA SANTISTEBAN</p></td>      <td rowspan="1" colspan="1"><p>8,44</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | DAFNE CAMPOS LIMA BESSADES PEREIRA | 8,56 |
+| 2º | LUIS ALBERTO GARCIA SANTISTEBAN | 8,44 |
 
 B - CAMPUS GOVERNADOR VALADARES
 
@@ -95,7 +108,9 @@ B - CAMPUS GOVERNADOR VALADARES
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ÍBIS ARIANA PEÑA DE MORAES</p></td>      <td rowspan="1" colspan="1"><p>8,02</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | ÍBIS ARIANA PEÑA DE MORAES | 8,02 |
 
 2- INSTITUTO DE CIÊNCIAS SOCIAIS APLICADAS
 
@@ -105,7 +120,9 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RODOLFO VIEIRA NUNES</p></td>      <td rowspan="1" colspan="1"><p>8,11</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | RODOLFO VIEIRA NUNES | 8,11 |
 
 2.2 - DEPARTAMENTO DE DIREITO
 
@@ -113,13 +130,16 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>HELRISON SILVA COSTA</p></td>      <td rowspan="1" colspan="1"><p>8,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>SILVANIR DESTEFANI SARTORI</p></td>      <td rowspan="1" colspan="1"><p>7,58</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | HELRISON SILVA COSTA | 8,30 |
+| 2º | SILVANIR DESTEFANI SARTORI | 7,58 |
 
 2.2.2 - Concurso nº 30 - Processo nº 23071.949993/2023-86 (01 vaga)
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATO APROVADO
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Município de Serra (ES) em propo
 
 **Art. 1º** Fica renovada a qualificação da Unidade de Pronto Atendimento - UPA 24h, Nova (Carapina), localizada no Município de Serra (ES), conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>320500</p></td><td><p>ES</p></td><td><p>Serra</p></td><td><p>5387582</p></td><td><p>Municipal</p></td><td><p>16217</p></td><td><p>Opção VIII</p></td><td><p>82.03 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO VIII</p></td><td><p>NÃO</p></td><td><p>R$ 3.000.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CUSTEIO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | AMAZÔNIA LEGAL | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 320500 | ES | Serra | 5387582 | Municipal | 16217 | Opção VIII | 82.03 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO VIII | NÃO | R$ 3.000.000,00 |
 
 **Parágrafo único.** A qualificação será válida por três anos, podendo ser renovada mediante novo processo de avaliação, conforme § 1º do Inciso V do art. 83, do Capítulo V, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 

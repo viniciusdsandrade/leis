@@ -29,16 +29,39 @@ EDUARDO REFINETTI GUARDIA
 
 REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS - ANEXO II DO DECRETO Nº 9.276, DE 2 DE FEVEREIRO DE 2018(1)(2)
 
-<table><tr><td><p>RS mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Dez</p></td></tr><tr><td><p>39000 Ministério dos Transportes, Portos e Aviação Civil</p></td><td><p>200.000</p></td></tr><tr><td><p>Total</p></td><td><p>200.000</p></td></tr><tr><td><p>1. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 293, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.</p><p>2. Exclui PAC e emendas impositivas individuais (RP6) e emendas impositivas de bancada (RP7).</p></td></tr></table>
+| RS mil |  |
+| --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Dez |
+| 39000 Ministério dos Transportes, Portos e Aviação Civil | 200.000 |
+| Total | 200.000 |
+| 1. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 293, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.<br>2. Exclui PAC e emendas impositivas individuais (RP6) e emendas impositivas de bancada (RP7). |  |
 
 ## ANEXO II
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS - ANEXO II DO DECRETO Nº 9.276, DE 2 DE FEVEREIRO DE 2018(1)(2)
 
-<table><tr><td><p>RS mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Dez</p></td></tr><tr><td><p>24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>200.000</p></td></tr><tr><td><p>26000 Ministério da Educação</p></td><td><p>300.000</p></td></tr><tr><td><p>35000 Ministério das Relações Exteriores</p></td><td><p>118.151</p></td></tr><tr><td><p>36000 Ministério da Saúde</p></td><td><p>1.747.837</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>695.161</p></td></tr><tr><td><p>71101 Encargos Financeiros da União - MF</p></td><td><p>945.500</p></td></tr><tr><td><p>71102 Encargos Financeiros da União - MPDG</p></td><td><p>594.000</p></td></tr><tr><td><p>Total</p></td><td><p>4.600.649</p></td></tr><tr><td><p>1. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 293, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.</p><p>2. Exclui PAC e emendas impositivas individuais (RP6) e emendas impositivas de bancada (RP7).</p></td></tr></table>
+| RS mil |  |
+| --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Dez |
+| 24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações | 200.000 |
+| 26000 Ministério da Educação | 300.000 |
+| 35000 Ministério das Relações Exteriores | 118.151 |
+| 36000 Ministério da Saúde | 1.747.837 |
+| 52000 Ministério da Defesa | 695.161 |
+| 71101 Encargos Financeiros da União - MF | 945.500 |
+| 71102 Encargos Financeiros da União - MPDG | 594.000 |
+| Total | 4.600.649 |
+| 1. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 293, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.<br>2. Exclui PAC e emendas impositivas individuais (RP6) e emendas impositivas de bancada (RP7). |  |
 
 ## ANEXO III
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR - PROGRAMA DE ACELERAÇÃO DO CRESCIMENTO - PAC - ANEXO IV DO DECRETO Nº 9.276, DE 02 DE FEVEREIRO DE 2018(1)
 
-<table><tr><td><p>RS mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Dez</p></td></tr><tr><td><p>24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>70.000</p></td></tr><tr><td><p>39000 Ministério dos Transportes, Portos e Aviação Civil</p></td><td><p>200.000</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>741.800</p></td></tr><tr><td><p>Total</p></td><td><p>1.011.800</p></td></tr><tr><td><p>1. Não inclui emendas impositivas individuais e emendas impositivas de bancada.</p></td></tr></table>
+| RS mil |  |
+| --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Dez |
+| 24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações | 70.000 |
+| 39000 Ministério dos Transportes, Portos e Aviação Civil | 200.000 |
+| 52000 Ministério da Defesa | 741.800 |
+| Total | 1.011.800 |
+| 1. Não inclui emendas impositivas individuais e emendas impositivas de bancada. |  |

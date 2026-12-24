@@ -27,14 +27,21 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     PL SISTEMAS DE INFORMÁTICA LTDA.    </p>   </td>   <td>    <p>     10.791.509/0001-53    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número: POL0802014,  nome: Sistema Comanda Ideal, versão: 4.00, código MD-5:  860B3536D50EEEF4F6F83C801977EC3D *COMIDEAL2012    </p>   </td>  </tr><tr><td>    <p>     LJ SISTEMAS LTDA.    </p>   </td>   <td>    <p>     05.679.193/0001-72    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0862014, nome: SIGECF, versão: 1.7.0, código MD-5: 9c9c2b920ca7353eea7d2404b2861c84  *SIGECF    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PL SISTEMAS DE INFORMÁTICA LTDA. | 10.791.509/0001-53 | Laudo de Análise Funcional de PAF-ECF número: POL0802014, nome: Sistema Comanda Ideal, versão: 4.00, código MD-5: 860B3536D50EEEF4F6F83C801977EC3D \*COMIDEAL2012 |
+| LJ SISTEMAS LTDA. | 05.679.193/0001-72 | Laudo de Análise Funcional de PAF-ECF número: POL0862014, nome: SIGECF, versão: 1.7.0, código MD-5: 9c9c2b920ca7353eea7d2404b2861c84 \*SIGECF |
 
 2\. Faculdades Integradas Espírito-Santenses - FAESA
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     MR CONSULTORIA E SISTEMA LTDA    </p>   </td>   <td>    <p>     05.339.132/0001-66    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  FAE0082014, nome: SYSCOM - PDV, versão: 4.0, código MD-5:                      929B655385A543D09D440AEE7A5AEC5A    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MR CONSULTORIA E SISTEMA LTDA | 05.339.132/0001-66 | Laudo de Análise Funcional de PAF-ECF número: FAE0082014, nome: SYSCOM - PDV, versão: 4.0, código MD-5: 929B655385A543D09D440AEE7A5AEC5A |
 
 3\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     MESTRE SISTEMAS LTDA - ME    </p>   </td>   <td>    <p>     72.105.794/0001-69    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  TEC0062014, nome: Mestre PDV, versão:5.0, código MD-5:  B8E28B6EF62213FEDA36287590DD66E5    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MESTRE SISTEMAS LTDA - ME | 72.105.794/0001-69 | Laudo de Análise Funcional de PAF-ECF número: TEC0062014, nome: Mestre PDV, versão:5.0, código MD-5: B8E28B6EF62213FEDA36287590DD66E5 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -86,7 +86,14 @@ III - “ALQ intra” é o coeficiente correspondente à alíquota interna ou pe
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO DAS MERCADORIAS</p> </td> <td> <p>NCM/SH</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado</p> </td> <td> <p>92.01</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Outros instrumentos musicais de cordas (por exemplo: guitarras (violões), violinos, harpas)</p> </td> <td> <p>92.02</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Outros instrumentos musicais de sopro (por exemplo: clarinetes, trompetes, gaitas de foles)</p> </td> <td> <p>92.05</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Instrumentos musicais de percussão (por exemplo: tambores, caixas, xilofones, pratos, castanholas, maracás)</p> </td> <td> <p>92.06.00.00</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Instrumentos musicais cujo som é produzido ou deva ser amplificado por meios elétricos (por exemplo: órgãos, guitarras, acordeões)</p> </td> <td> <p>92.07</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Partes (mecanismos de caixas de música, por exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os tipos.</p> </td> <td> <p>92.09</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO DAS MERCADORIAS | NCM/SH |
+| --- | --- | --- |
+| 1 | Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado | 92.01 |
+| 2 | Outros instrumentos musicais de cordas (por exemplo: guitarras (violões), violinos, harpas) | 92.02 |
+| 3 | Outros instrumentos musicais de sopro (por exemplo: clarinetes, trompetes, gaitas de foles) | 92.05 |
+| 4 | Instrumentos musicais de percussão (por exemplo: tambores, caixas, xilofones, pratos, castanholas, maracás) | 92.06.00.00 |
+| 5 | Instrumentos musicais cujo som é produzido ou deva ser amplificado por meios elétricos (por exemplo: órgãos, guitarras, acordeões) | 92.07 |
+| 6 | Partes (mecanismos de caixas de música, por exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os tipos. | 92.09 |
 
 RETIFICAÇÃO
 

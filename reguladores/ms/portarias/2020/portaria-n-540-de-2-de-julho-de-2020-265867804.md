@@ -43,7 +43,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 21 05 PR 01</p></td></tr><tr><td><p>I - denominação: Hospital Nossa Senhora das Graças</p></td></tr><tr><td><p>II - CNPJ: 76.562.198/0001-69</p></td></tr><tr><td><p>III - CNES: 0015318</p></td></tr><tr><td><p>IV - endereço: Rua Alcides Munhoz, Nº 433, Bairro:Mercês,Curitiba/PR, CEP: 80.810-040.</p></td></tr></table>
+Nº do SNT: 2 21 05 PR 01
+
+I - denominação: Hospital Nossa Senhora das Graças
+
+II - CNPJ: 76.562.198/0001-69
+
+III - CNES: 0015318
+
+IV - endereço: Rua Alcides Munhoz, Nº 433, Bairro:Mercês,Curitiba/PR, CEP: 80.810-040.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -55,7 +63,29 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 21 05 PR 01</p></td></tr><tr><td><p>I - responsável técnico: Ricardo Pasquini, hematologista hemoterapeuta, CRM 1348;</p></td></tr><tr><td><p>II - membro: Carmem Maria Sales Bonfim, hematologista hemoterapeuta, CRM 11616;</p></td></tr><tr><td><p>III - membro: Caroline Bonamin dos Santos Sola, hematologista hemoterapeuta, CRM 19943;</p></td></tr><tr><td><p>IV - membro: Elenaide Coutinho Nunes, hematologista hemoterapeuta, CRM 20105;</p></td></tr><tr><td><p>V - membro: Samantha Nichele, hematologista hemoterapeuta, CRM 21917;</p><p></p></td></tr><tr><td><p>VI - membro: Paulo Tadeu Rodrigues de Almeida, hematologista, e hemoterapeuta, CRM 8877;</p></td></tr><tr><td><p>VII - membro: Vaneuza Araújo Moreira Funke, hematologista hemoterapeuta, CRM 15219;</p></td></tr><tr><td><p>VIII - membro: Samir Kanaan Nabhan, hematologista hemoterapeuta, CRM 20084;</p></td></tr><tr><td><p>IX - membro: Johny Bard de Carvalho, hematologista e hemoterapeuta, CRM 35542;</p></td></tr><tr><td><p>X - membro: Larissa da Costa, hematologista e hemoterapeuta, CRM 33854;</p></td></tr><tr><td><p>XI - membro: Gláucia Tagliari, hematologista e hemoterapeuta, CRM 37419.</p></td></tr></table>
+Nº do SNT: 1 21 05 PR 01
+
+I - responsável técnico: Ricardo Pasquini, hematologista hemoterapeuta, CRM 1348;
+
+II - membro: Carmem Maria Sales Bonfim, hematologista hemoterapeuta, CRM 11616;
+
+III - membro: Caroline Bonamin dos Santos Sola, hematologista hemoterapeuta, CRM 19943;
+
+IV - membro: Elenaide Coutinho Nunes, hematologista hemoterapeuta, CRM 20105;
+
+V - membro: Samantha Nichele, hematologista hemoterapeuta, CRM 21917;
+
+VI - membro: Paulo Tadeu Rodrigues de Almeida, hematologista, e hemoterapeuta, CRM 8877;
+
+VII - membro: Vaneuza Araújo Moreira Funke, hematologista hemoterapeuta, CRM 15219;
+
+VIII - membro: Samir Kanaan Nabhan, hematologista hemoterapeuta, CRM 20084;
+
+IX - membro: Johny Bard de Carvalho, hematologista e hemoterapeuta, CRM 35542;
+
+X - membro: Larissa da Costa, hematologista e hemoterapeuta, CRM 33854;
+
+XI - membro: Gláucia Tagliari, hematologista e hemoterapeuta, CRM 37419.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado à equipe de saúde a seguir identificada:
 
@@ -65,7 +95,23 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 21 12 PR 11</p></td></tr><tr><td><p>I - responsável técnico: Michel Michels de Oliveira, hematologista e hemoterapeuta, CRM 18284;</p></td></tr><tr><td><p>II - membro: Daniela Carinhanha Setubal, hematologista e hemoterapeuta, CRM 18419;</p></td></tr><tr><td><p>III - membro: Euripides Ferreira, hematologista e hemoterapeuta, CRM 1722;</p></td></tr><tr><td><p>IV - membro: Selmo Minucelli, hematologista e hemoterapeuta, CRM 16897;</p></td></tr><tr><td><p>V - membro: Karina Costa Maia Viana, hematologista e hemoterapeuta, CRM 17900;</p></td></tr><tr><td><p>VI - membro: José Zanis Neto, hematologista e hemoterapeuta, CRM 7320;</p></td></tr><tr><td><p>VII - membro: Joao Samuel de Holanda Farias, hematologista e hemoterapeuta, CRM 27413;</p></td></tr><tr><td><p>VIII - membro: Bruno Francisco Buzetti Spinelli, hematologista e hemoterapeuta, CRM 28314.</p></td></tr></table>
+Nº do SNT: 1 21 12 PR 11
+
+I - responsável técnico: Michel Michels de Oliveira, hematologista e hemoterapeuta, CRM 18284;
+
+II - membro: Daniela Carinhanha Setubal, hematologista e hemoterapeuta, CRM 18419;
+
+III - membro: Euripides Ferreira, hematologista e hemoterapeuta, CRM 1722;
+
+IV - membro: Selmo Minucelli, hematologista e hemoterapeuta, CRM 16897;
+
+V - membro: Karina Costa Maia Viana, hematologista e hemoterapeuta, CRM 17900;
+
+VI - membro: José Zanis Neto, hematologista e hemoterapeuta, CRM 7320;
+
+VII - membro: Joao Samuel de Holanda Farias, hematologista e hemoterapeuta, CRM 27413;
+
+VIII - membro: Bruno Francisco Buzetti Spinelli, hematologista e hemoterapeuta, CRM 28314.
 
 **Art. 4º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimento de saúde - terão validade de três anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

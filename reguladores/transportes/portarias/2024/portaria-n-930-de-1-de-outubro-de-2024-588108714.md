@@ -35,14 +35,27 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Amazonas</p><p>Processo nº 50000.033713/2023-22</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Amazonas
+
+Processo nº 50000.033713/2023-22
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
 Relação dos Empreendimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="1"><p>Investimento</p></td>      <td rowspan="1" colspan="1"><p>Proposta Aprovada da 1ª Alteração 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Programa de manutenção, recuperação e conservação de rodovias</p></td>      <td rowspan="1" colspan="1"><p>Serviços de manutenção, conservação e recuperação da RODOVIA AM-352 (Estrada de Novo Airão).</p><p>Trecho: Km 0 (Km 89 da AM-070) ao Km 93,8 (Sede do Município de Novo Airão).</p></td>      <td rowspan="1" colspan="1"><p>7.523.215,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>7.523.215,38</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Programa</td><td>Investimento</td><td>Proposta Aprovada da 1ª Alteração 2024</td></tr>
+<tr><td>1</td><td>Programa de manutenção, recuperação e conservação de rodovias</td><td>Serviços de manutenção, conservação e recuperação da RODOVIA AM-352 (Estrada de Novo Airão).<br>Trecho: Km 0 (Km 89 da AM-070) ao Km 93,8 (Sede do Município de Novo Airão).</td><td>7.523.215,38</td></tr>
+<tr><td colspan="3">Total do Programa</td><td>7.523.215,38</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programas</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de manutenção, recuperação e conservação de rodovias</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>7.573.215,38</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>7.740.175,21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total da Unidade da Federação</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>7.573.215,38</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>7.573.215,38</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Programas</td><td colspan="4">Trimestre</td><td>Total (R$)</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Programa de manutenção, recuperação e conservação de rodovias</td><td>-</td><td>-</td><td>7.573.215,38</td><td>-</td><td>7.740.175,21</td></tr>
+<tr><td>Total da Unidade da Federação</td><td>-</td><td>-</td><td>7.573.215,38</td><td>-</td><td>7.573.215,38</td></tr>
+</table>

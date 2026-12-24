@@ -51,4 +51,6 @@ NELSON TEICH
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>PARCELA ÚNICA R$</p></td></tr><tr><td><p>MS</p></td><td><p>500295</p></td><td><p>CHAPADÃO DO SUL</p></td><td><p>HOSPITAL MUNICIPAL DE CHAPADÃO DO SUL</p></td><td><p>2536293</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO II - COVID19</p></td><td><p>26.12 - UTI ADULTO II - COVID 19</p></td><td><p>5</p></td><td><p>5</p></td><td><p>720.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | PARCELA ÚNICA R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MS | 500295 | CHAPADÃO DO SUL | HOSPITAL MUNICIPAL DE CHAPADÃO DO SUL | 2536293 | MUNICIPAL | UTI ADULTO II - COVID19 | 26.12 - UTI ADULTO II - COVID 19 | 5 | 5 | 720.000,00 |

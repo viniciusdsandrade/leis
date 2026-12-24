@@ -62,4 +62,8 @@ Endereço Eletrônico para Solução de Dúvidas sobre a Remessa e Preenchimento
 
 Origem do Documento:
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					Código Cadoc</p> 			</td> 			<td> 				<p> 					Segmentos</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					20.1.4.002-9</p> 			</td> 			<td> 				<p> 					Bancos Comerciais</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					26.1.4.002-3</p> 			</td> 			<td> 				<p> 					Bancos Múltiplos</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					38.0.4.002-5</p> 			</td> 			<td> 				<p> 					Caixa Econômica Federal</p> 			</td> 		</tr> 	</tbody> </table>
+| Código Cadoc | Segmentos |
+| --- | --- |
+| 20.1.4.002-9 | Bancos Comerciais |
+| 26.1.4.002-3 | Bancos Múltiplos |
+| 38.0.4.002-5 | Caixa Econômica Federal |

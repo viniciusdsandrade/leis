@@ -29,7 +29,13 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 **Art. 1º** Fica atualizada a habilitação do estabelecimento de saúde a seguir descrito como Referência Hospitalar na Atenção à Saúde em GAR - Tipo 2 (30 leitos):
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>Brasília/DF</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Hospital Materno Infantil de Brasília</p></td></tr><tr><td><p>CNES</p></td><td><p>0010537</p></td></tr><tr><td><p>Nível de Referência</p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Código de Habilitação</p></td><td><p>14.14</p></td></tr><tr><td><p>Nº de leitos GAR</p></td><td><p>30</p></td></tr></table>
+| Município | Brasília/DF |
+| --- | --- |
+| Estabelecimento de Saúde | Hospital Materno Infantil de Brasília |
+| CNES | 0010537 |
+| Nível de Referência | Tipo 2 |
+| Código de Habilitação | 14.14 |
+| Nº de leitos GAR | 30 |
 
 **Parágrafo único.** O estabelecimento de saúde está sujeito à avaliação por técnicos da Secretaria de Atenção à Saúde (SAS/MS) e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, poderá ter suspensos os efeitos de sua habilitação.
 

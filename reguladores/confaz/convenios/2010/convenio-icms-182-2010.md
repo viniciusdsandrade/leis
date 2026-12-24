@@ -33,7 +33,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>1.3</p> </td> <td> <p>Reservatórios, tambores, latas e recipientes semelhantes, de ferro fundido, ferro ou aço, de capacidade não superior a 300 litros, para transporte de leite</p> </td> <td> <p>7310.10.90,</p> <p>7310.29.10 e</p> <p>7310.29.90</p> </td> </tr></tbody></table>
+| 1.3 | Reservatórios, tambores, latas e recipientes semelhantes, de ferro fundido, ferro ou aço, de capacidade não superior a 300 litros, para transporte de leite | 7310.10.90,<br>7310.29.10 e<br>7310.29.90 |
+| --- | --- | --- |
 
 .”.
 

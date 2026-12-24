@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4172/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4172/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4172"
-sha256_texto: "1c67ea848b903a0ac07de6f5eacb80f53d9b8d7ff123a245e78e3d478c4ce326"
+sha256_texto: "a29a34e0b7624b0069e58b17f074fa0bf66d9109a08d2825beaeef8664ec1041"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 25, de 9 de junho de 2008
@@ -27,7 +27,9 @@ O SECRETÁRIO ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência III-R Rígida Lucky Strike Nites KS/HL 05/06/2008
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal                    </p>          <div>          </div>        </td>        <td>          <p>Embalagem                    </p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial                    </p>          <div>          </div>        </td>        <td>          <p>Versão                    </p>          <div>          </div>        </td>        <td>          <p>Vigência                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III-R                    </p>          <div>          </div>        </td>        <td>          <p>Rígida                    </p>          <div>          </div>        </td>        <td>          <p>Lucky           Strike                                        </p></td>        <td>          <p>Nites           KS/HL                                        </p>          <div>          </div>        </td>        <td>          <p>05/06/2008                    </p></td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-R | Rígida | Lucky Strike | Nites KS/HL | 05/06/2008 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

@@ -21,7 +21,12 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** Divulgar a relação das empresas selecionadas, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Festival Internacional de Cinema de Toronto", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 27-E de 15 de janeiro de 2019, conforme abaixo discriminado, segundo os critérios do regulamento do Programa de Apoio à Participação Brasileira em Eventos Internacionais 2019:
 
-<table><tr></tr><tr><td><p>PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS INTERNACIONAIS 2019 - FESTIVAL INTERNACIONAL DE CINEMA DE TORONTO</p><p></p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO</p><p></p></td></tr><tr><td><p>1</p></td><td><p>3 Moinhos Produções Artísticas</p></td></tr><tr><td><p>2</p></td><td><p>Aquarela Produções Culturais Ltda.</p></td></tr><tr><td><p>3</p></td><td><p>34 Filmes LTDA ME</p></td></tr></table>
+| PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS INTERNACIONAIS 2019 - FESTIVAL INTERNACIONAL DE CINEMA DE TORONTO |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | 3 Moinhos Produções Artísticas |
+| 2 | Aquarela Produções Culturais Ltda. |
+| 3 | 34 Filmes LTDA ME |
 
 **Art.2°** Esta Portaria entra em vigor na data de sua publicação.
 

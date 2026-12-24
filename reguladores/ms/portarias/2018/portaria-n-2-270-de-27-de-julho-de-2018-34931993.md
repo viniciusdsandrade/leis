@@ -53,16 +53,41 @@ GILBERTO OCCHI
 
 ## ANEXO I — Municípios com credenciamento de ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>AM</p></td><td><p>1300060</p></td><td><p>Amaturá</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1300409</p></td><td><p>Barcelos</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1502855</p></td><td><p>Curuá</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1503606</p></td><td><p>Itaituba</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1505106</p></td><td><p>Óbidos</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td><p>-</p></td><td><p>6</p></td><td><p>7</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| AM | 1300060 | Amaturá | 1 |
+| AM | 1300409 | Barcelos | 1 |
+| AM | 1301159 | Careiro da Várzea | 1 |
+| AM | 1301159 | Careiro da Várzea | 1 |
+| PA | 1502855 | Curuá | 1 |
+| PA | 1503606 | Itaituba | 1 |
+| PA | 1505106 | Óbidos | 1 |
+| Total | - | 6 | 7 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Número de Unidade de Apoio</p></td><td><p>Número de Embarcação</p></td><td><p>Custeio mensal das embarcações</p></td></tr><tr><td><p>AM</p></td><td><p>1300060</p></td><td><p>Amaturá</p></td><td><p>1</p></td><td><p>6904</p></td><td><p>3</p></td><td><p>2</p></td><td><p>R$ 5.347,50</p></td></tr><tr><td><p>AM</p></td><td><p>1300409</p></td><td><p>Barcelos</p></td><td><p>1</p></td><td><p>7358</p></td><td><p>4</p></td><td><p>2</p></td><td><p>R$ 5.347,50</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td><td><p>1633562</p></td><td><p>2</p></td><td><p>1</p></td><td><p>R$ 2.673,75</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td><td><p>1662708</p></td><td><p>1</p></td><td><p>1 porte diferenciado*</p></td><td><p>R$ 10.695,00*</p></td></tr><tr><td><p>PA</p></td><td><p>1502855</p></td><td><p>Curuá</p></td><td><p>1</p></td><td><p>23523</p></td><td><p>3</p></td><td><p>2</p></td><td><p>R$ 5.347,50</p></td></tr><tr><td><p>PA</p></td><td><p>1503606</p></td><td><p>Itaituba</p></td><td><p>1</p></td><td><p>24910</p></td><td><p>4</p></td><td><p>2</p></td><td><p>R$ 5.347,50</p></td></tr><tr><td><p>PA</p></td><td><p>1505106</p></td><td><p>Óbidos</p></td><td><p>1</p></td><td><p>27359</p></td><td><p>4</p></td><td><p>2</p></td><td><p>R$ 5.347,50</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Número de Unidade de Apoio | Número de Embarcação | Custeio mensal das embarcações |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1300060 | Amaturá | 1 | 6904 | 3 | 2 | R$ 5.347,50 |
+| AM | 1300409 | Barcelos | 1 | 7358 | 4 | 2 | R$ 5.347,50 |
+| AM | 1301159 | Careiro da Várzea | 1 | 1633562 | 2 | 1 | R$ 2.673,75 |
+| AM | 1301159 | Careiro da Várzea | 1 | 1662708 | 1 | 1 porte diferenciado\* | R$ 10.695,00\* |
+| PA | 1502855 | Curuá | 1 | 23523 | 3 | 2 | R$ 5.347,50 |
+| PA | 1503606 | Itaituba | 1 | 24910 | 4 | 2 | R$ 5.347,50 |
+| PA | 1505106 | Óbidos | 1 | 27359 | 4 | 2 | R$ 5.347,50 |
 
 (\*) Conforme estabelece os §§ 1º e 2º do art. 72 da Seção IX da Portaria de Consolidação nº 6 de 28 de setembro de 2017.
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1300060</p></td><td><p>Amaturá</p></td><td><p>1</p></td><td><p>6904</p></td><td><p>6</p></td><td><p>-</p></td><td><p>1</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1300409</p></td><td><p>Barcelos</p></td><td><p>1</p></td><td><p>7358</p></td><td><p>6</p></td><td><p>-</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td><td><p>1633562</p></td><td><p>1</p></td><td><p>-</p></td><td><p>8</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301159</p></td><td><p>Careiro da Várzea</p></td><td><p>1</p></td><td><p>1662708</p></td><td><p>3</p></td><td><p>2</p></td><td><p>9</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1502855</p></td><td><p>Curuá</p></td><td><p>1</p></td><td><p>23523</p></td><td><p>-</p></td><td><p>2</p></td><td><p>4</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1503606</p></td><td><p>Itaituba</p></td><td><p>1</p></td><td><p>24910</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1505106</p></td><td><p>Óbidos</p></td><td><p>1</p></td><td><p>27359</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3</p></td><td><p>-</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1300060 | Amaturá | 1 | 6904 | 6 | - | 1 | - | 2 |
+| AM | 1300409 | Barcelos | 1 | 7358 | 6 | - | 2 | - | 2 |
+| AM | 1301159 | Careiro da Várzea | 1 | 1633562 | 1 | - | 8 | - | 2 |
+| AM | 1301159 | Careiro da Várzea | 1 | 1662708 | 3 | 2 | 9 | - | 2 |
+| PA | 1502855 | Curuá | 1 | 23523 | - | 2 | 4 | - | 1 |
+| PA | 1503606 | Itaituba | 1 | 24910 | - | - | 2 | - | 1 |
+| PA | 1505106 | Óbidos | 1 | 27359 | - | - | 3 | - | 1 |
 
 (\*) Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFR já se encontram credenciados para o respectivo município.

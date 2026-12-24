@@ -23,7 +23,10 @@ A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR 
 
 **Art. 1º** Estabelecer o calendário para o preenchimento do Coleta ano base 2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ATIVIDADE</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DATA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2021</p><p> Preenchimento e chancela dos dados </p><p>- dados cadastrais do programa;</p><p>- docentes;</p><p>- discentes e</p><p>- trabalhos de conclusão</p></td>      <td rowspan="1" colspan="1"><p>Até 31/03/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2021</p><p> Preenchimento e chancela dos dados </p><p>- projetos e linhas de pesquisa;</p><p>- disciplinas e</p><p>- produção intelectual</p></td>      <td rowspan="1" colspan="1"><p>Até 31/03/2023</p></td>     </tr>    </tbody>   </table>
+| **ATIVIDADE** | **DATA** |
+| --- | --- |
+| COLETA - ano base 2021<br>Preenchimento e chancela dos dados<br>- dados cadastrais do programa;<br>- docentes;<br>- discentes e<br>- trabalhos de conclusão | Até 31/03/2022 |
+| COLETA - ano base 2021<br>Preenchimento e chancela dos dados<br>- projetos e linhas de pesquisa;<br>- disciplinas e<br>- produção intelectual | Até 31/03/2023 |
 
 **Art. 2º** Esta portaria entra em vigor no dia 1º de dezembro de 2021.
 

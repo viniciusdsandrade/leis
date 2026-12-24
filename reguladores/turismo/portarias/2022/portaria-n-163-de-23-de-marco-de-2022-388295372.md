@@ -27,4 +27,10 @@ ANDRÉ PORCIUNCULA ALAY ESTEVES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>ÁREA</p></td>      <td rowspan="1" colspan="1"><p>SEGMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ERNESTO DE SOUSA GADELHA COSTA</p></td>      <td rowspan="1" colspan="1"><p>23354259353</p></td>      <td rowspan="1" colspan="1"><p>Artes Cênicas</p></td>      <td rowspan="1" colspan="1"><p>Dança</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIELA DE ALMEIDA APOLONIO</p></td>      <td rowspan="1" colspan="1"><p>02678773400</p></td>      <td rowspan="1" colspan="1"><p>Música</p></td>      <td rowspan="1" colspan="1"><p>Música em geral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ISMAR ANDRE SMITH RACHMANN</p></td>      <td rowspan="1" colspan="1"><p>28123474814</p></td>      <td rowspan="1" colspan="1"><p>Artes Cênicas</p></td>      <td rowspan="1" colspan="1"><p>Ações de capacitação e treinamento de pessoal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Teatro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDUARDO KATZ</p></td>      <td rowspan="1" colspan="1"><p>08448431723</p></td>      <td rowspan="1" colspan="1"><p>Artes Cênicas</p></td>      <td rowspan="1" colspan="1"><p>Teatro de formas animadas, de mamulengos, bonecos e congêneres</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | ÁREA | SEGMENTO |
+| --- | --- | --- | --- |
+| ERNESTO DE SOUSA GADELHA COSTA | 23354259353 | Artes Cênicas | Dança |
+| GABRIELA DE ALMEIDA APOLONIO | 02678773400 | Música | Música em geral |
+| ISMAR ANDRE SMITH RACHMANN | 28123474814 | Artes Cênicas | Ações de capacitação e treinamento de pessoal |
+|  |  |  | Teatro |
+| EDUARDO KATZ | 08448431723 | Artes Cênicas | Teatro de formas animadas, de mamulengos, bonecos e congêneres |

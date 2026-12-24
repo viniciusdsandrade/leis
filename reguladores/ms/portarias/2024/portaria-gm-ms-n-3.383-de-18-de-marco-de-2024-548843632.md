@@ -39,8 +39,12 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I — VALORES DESTINADOS AOS ESTADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>350000</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.645.804,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO ESTADUAL | IBGE | Total |
+| --- | --- | --- | --- |
+| SP | São Paulo | 350000 | R$ 8.645.804,00 |
 
 ## ANEXO II — VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Maravilhas</p></td>      <td rowspan="1" colspan="1"><p>313970</p></td>      <td rowspan="1" colspan="1"><p>R$ 16.549,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | Total |
+| --- | --- | --- | --- |
+| MG | Maravilhas | 313970 | R$ 16.549,00 |

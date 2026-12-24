@@ -53,7 +53,15 @@ A SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, na forma do disposto no art. 36
 
 "Art. 47. Os prêmios tarifários, por categoria, ficam estabelecidos conforme tabela a seguir:
 
-<table><tr></tr><tr><td><p>Categoria</p></td><td><p>Valores de Prêmio Tarifário (R$)</p></td></tr><tr><td><p>1</p></td><td><p>12,00</p></td></tr><tr><td><p>2</p></td><td><p>12,00</p></td></tr><tr><td><p>3</p></td><td><p>33,61</p></td></tr><tr><td><p>4</p></td><td><p>20,84</p></td></tr><tr><td><p>8</p></td><td><p>15,43</p></td></tr><tr><td><p>9</p></td><td><p>80,11</p></td></tr><tr><td><p>10</p></td><td><p>12,56</p></td></tr></table>
+| Categoria | Valores de Prêmio Tarifário (R$) |
+| --- | --- |
+| 1 | 12,00 |
+| 2 | 12,00 |
+| 3 | 33,61 |
+| 4 | 20,84 |
+| 8 | 15,43 |
+| 9 | 80,11 |
+| 10 | 12,56 |
 
 **§ 1º** (...)
 
@@ -67,7 +75,14 @@ A SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, na forma do disposto no art. 36
 
 "Art. 49. Os percentuais de repasse dos prêmios tarifários arrecadados, na forma da legislação vigente, ficam estabelecidos conforme tabela a seguir:
 
-<table><tr></tr><tr><td><p>Componentes</p></td><td><p>Percentuais (%)</p></td></tr><tr><td><p>SUS</p></td><td><p>45,00</p></td></tr><tr><td><p>DENATRAN</p></td><td><p>5,00</p></td></tr><tr><td><p>Despesas Administrativas</p></td><td><p>11,87</p></td></tr><tr><td><p>Margem de Resultado</p></td><td><p>2,00</p></td></tr><tr><td><p>Corretagem média: categorias 3 e 4 (0,01%) e demais categorias (0,01% Fundo de Desenvolvimento Educacional do Seguro, art. 19 da Lei nº 4.594/1964</p></td><td><p>0,01</p></td></tr><tr><td><p>Prêmio puro + IBNR</p></td><td><p>36,12</p></td></tr></table>
+| Componentes | Percentuais (%) |
+| --- | --- |
+| SUS | 45,00 |
+| DENATRAN | 5,00 |
+| Despesas Administrativas | 11,87 |
+| Margem de Resultado | 2,00 |
+| Corretagem média: categorias 3 e 4 (0,01%) e demais categorias (0,01% Fundo de Desenvolvimento Educacional do Seguro, art. 19 da Lei nº 4.594/1964 | 0,01 |
+| Prêmio puro + IBNR | 36,12 |
 
 **§1º.** O valor a ser acumulado mensalmente a título de Provisão de Sinistros Ocorridos e Não Avisados - IBNR, para as categorias de que trata o caput, será equivalente à diferença entre a parcela de 36,12% sobre os prêmios tarifários arrecadados e o somatório dos sinistros efetivamente pagos.
 

@@ -37,4 +37,14 @@ ALEXANDRE BALDY
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Prefeitura Municipal de Paraíso das Águas/MS</p></td><td><p>3192.2.2703/2018</p></td><td><p>Obras de Qualificação Viária no</p></td><td><p>Caixa Econômica Federal - CAIXA</p></td><td><p>R$ 5.000.000,00</p></td></tr><tr><td></td><td></td><td><p>Município de Paraíso das Águas/MS</p></td><td></td><td></td></tr><tr><td><p>Prefeitura Municipal de Panambi/RS</p></td><td><p>195.2.2208/2017</p></td><td><p>Obras de Qualificação Viária do</p></td><td><p>Caixa Econômica Federal - CAIXA</p></td><td><p>R$ 14.249.348,57</p></td></tr><tr><td></td><td></td><td><p>Município de Panambi/RS</p></td><td></td><td></td></tr><tr><td><p>Prefeitura Municipal de Cotiporã/RS</p></td><td><p>643.2.2609/2017</p></td><td><p>Obras de Qualificação Viária do</p></td><td><p>Caixa Econômica Federal - CAIXA</p></td><td><p>R$ 2.827.300,88</p></td></tr><tr><td></td><td></td><td><p>Município de Cotiporã/RS</p></td><td></td><td></td></tr><tr><td><p>Prefeitura Municipal de São Gabriel do Oeste/MS</p></td><td><p>1636.2.0203/2018</p></td><td><p>Obras de Qualificação Viária no</p></td><td><p>Caixa Econômica Federal - CAIXA</p></td><td><p>R$ 4.999.763,91</p></td></tr><tr><td><p>Prefeitura Municipal de Doutor Ricardo/RS</p></td><td><p>689.2.2809/2017</p></td><td><p>Obras de Qualificação Viária do</p></td><td><p>Caixa Econômica Federal - CAIXA</p></td><td><p>R$ 1.549.649,68</p></td></tr><tr><td></td><td></td><td><p>Município de Doutor Ricardo/RS</p></td><td></td><td></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de Paraíso das Águas/MS | 3192.2.2703/2018 | Obras de Qualificação Viária no | Caixa Econômica Federal - CAIXA | R$ 5.000.000,00 |
+|  |  | Município de Paraíso das Águas/MS |  |  |
+| Prefeitura Municipal de Panambi/RS | 195.2.2208/2017 | Obras de Qualificação Viária do | Caixa Econômica Federal - CAIXA | R$ 14.249.348,57 |
+|  |  | Município de Panambi/RS |  |  |
+| Prefeitura Municipal de Cotiporã/RS | 643.2.2609/2017 | Obras de Qualificação Viária do | Caixa Econômica Federal - CAIXA | R$ 2.827.300,88 |
+|  |  | Município de Cotiporã/RS |  |  |
+| Prefeitura Municipal de São Gabriel do Oeste/MS | 1636.2.0203/2018 | Obras de Qualificação Viária no | Caixa Econômica Federal - CAIXA | R$ 4.999.763,91 |
+| Prefeitura Municipal de Doutor Ricardo/RS | 689.2.2809/2017 | Obras de Qualificação Viária do | Caixa Econômica Federal - CAIXA | R$ 1.549.649,68 |
+|  |  | Município de Doutor Ricardo/RS |  |  |

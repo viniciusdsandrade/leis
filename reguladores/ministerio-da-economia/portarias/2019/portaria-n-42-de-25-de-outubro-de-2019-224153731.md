@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DA SECRETARIA ESPECIAL DE COMÉ
 
 "XXI - Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior nº 5, de 23 de outubro de 2019, publicada no D.O.U. de 25 de outubro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2933.71.00</p></td><td><p>-- 6-Hexanolactama (epsilon-caprolactama)</p></td><td><p>2%</p></td><td><p>667 toneladas</p></td><td><p>29/10/2019 a 13/01/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2933.71.00 | -- 6-Hexanolactama (epsilon-caprolactama) | 2% | 667 toneladas | 29/10/2019 a 13/01/2020 |
 
 ..........................................................................................................
 
@@ -33,7 +35,10 @@ d) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CXXII - Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior nº 5, de 23 de outubro de 2019, publicada no D.O.U. de 25 de outubro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3919.90.90</p></td><td><p>Outras</p></td><td><p>2%</p></td><td><p>200 toneladas</p></td><td><p>29/10/2019 a 28/10/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Laminados de politereftalato de etileno, autoadesivos, em rolos de largura igual ou superior a 910 mm, mas inferior ou igual a 1.830 mm, com tratamento de superfície para proporcionar controle térmico, controle de luminosidade e filtragem de raios UVA e UVB, concebidos para revestimento de vidros dos tipos utilizados em veículos automóveis ou na construção civil</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3919.90.90 | Outras | 2% | 200 toneladas | 29/10/2019 a 28/10/2020 |
+|  | Ex 001 - Laminados de politereftalato de etileno, autoadesivos, em rolos de largura igual ou superior a 910 mm, mas inferior ou igual a 1.830 mm, com tratamento de superfície para proporcionar controle térmico, controle de luminosidade e filtragem de raios UVA e UVB, concebidos para revestimento de vidros dos tipos utilizados em veículos automóveis ou na construção civil |  |  |  |
 
 ..........................................................................................................
 
@@ -45,7 +50,9 @@ e) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CXXV - Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior nº 5, de 23 de outubro de 2019, publicada no D.O.U. de 25 de outubro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2921.51.33</p></td><td><p>N-(1,3-Dimetilbutil)-N'-fenil-p-fenilenodiamina</p></td><td><p>2%</p></td><td><p>10.440 toneladas</p></td><td><p>29/10/2019 a 28/10/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2921.51.33 | N-(1,3-Dimetilbutil)-N'-fenil-p-fenilenodiamina | 2% | 10.440 toneladas | 29/10/2019 a 28/10/2020 |
 
 ..........................................................................................................
 
@@ -55,7 +62,9 @@ d) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CXLI - Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior nº 6, de 23 de outubro de 2019, publicada no D.O.U. de 25 de outubro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2903.15.00</p></td><td><p>--Dicloreto de etileno (ISO) (1,2-dicloroetano)</p></td><td><p>2%</p></td><td><p>400.000 toneladas</p></td><td><p>29/10/2019 a 25/04/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2903.15.00 | --Dicloreto de etileno (ISO) (1,2-dicloroetano) | 2% | 400.000 toneladas | 29/10/2019 a 25/04/2020 |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX; e
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42793/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42793/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42793"
-sha256_texto: "daf99287fbd7b1d476a308f644342f15815c8f05f305ebed9c3634425cce46eb"
+sha256_texto: "43720790cac4c05ce6e06d908604bb5fea757120c9dda18adf1eb2299ed35eca"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 15, de 10 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das 
 
 **Art. 1º** Declarar NULO o CPF abaixo relacionado por ter sido constatada fraude na inscrição:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROC. ADMINISTRATIVO </p>    </td>   </tr>   <tr>    <td>    <p>034.682.941-07 </p>    </td>    <td>    <p>ANTONIO GIMENES </p>    </td>    <td>    <p>13161.720994/2011-44 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 034.682.941-07 | ANTONIO GIMENES | 13161.720994/2011-44 |
 
 ELVIS CAIÇARA DA SILVA
 

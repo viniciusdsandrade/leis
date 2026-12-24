@@ -27,4 +27,11 @@ MARIÂNGELA ABRÃO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>CPF</p></td><td><p>NOME</p></td></tr><tr><td><p>010.438.914-12</p></td><td><p>Andre Luiz Ferreira De Oliveira</p></td></tr><tr><td><p>901.593.909-82</p></td><td><p>Fabio Rafael Segundo</p></td></tr><tr><td><p>068.227.054-73</p></td><td><p>Maria Cristina Tenorio Cavalcante Escarpini</p></td></tr><tr><td><p>916.801.402-30</p></td><td><p>Paulo Robson Campelo Malcher</p></td></tr><tr><td><p>096.064.876-36</p></td><td><p>Tabata Fernandes Pereira</p></td></tr><tr><td><p>121.714.978-31</p></td><td><p>Ubirajara Martin Coelho</p></td></tr></table>
+| CPF | NOME |
+| --- | --- |
+| 010.438.914-12 | Andre Luiz Ferreira De Oliveira |
+| 901.593.909-82 | Fabio Rafael Segundo |
+| 068.227.054-73 | Maria Cristina Tenorio Cavalcante Escarpini |
+| 916.801.402-30 | Paulo Robson Campelo Malcher |
+| 096.064.876-36 | Tabata Fernandes Pereira |
+| 121.714.978-31 | Ubirajara Martin Coelho |

@@ -23,7 +23,12 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS - SEST, no us
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio do Grupo Hospitalar Conceição - GHC em 10.704 (dez mil, setecentos e quatro) vagas, conforme discriminado no Quadro abaixo:
 
-<table><tr></tr><tr><td><p>QUADRO DE PESSOAL PRÓPRIO DO GHC</p></td></tr><tr><td><p>TIPO</p></td><td><p>QUANTIDADE</p></td><td><p>PRAZO</p></td></tr><tr><td><p>Quadro Próprio permanente</p></td><td><p>9.204</p></td><td><p>Indeterminado</p></td></tr><tr><td><p>Quadro Temporário - Demanda Emergencial Covid-19</p></td><td><p>1.500</p></td><td><p>28.2.2021</p></td></tr><tr><td><p>TOTAL</p></td><td><p>10.704</p></td></tr></table>
+| QUADRO DE PESSOAL PRÓPRIO DO GHC |  |  |
+| --- | --- | --- |
+| TIPO | QUANTIDADE | PRAZO |
+| Quadro Próprio permanente | 9.204 | Indeterminado |
+| Quadro Temporário - Demanda Emergencial Covid-19 | 1.500 | 28.2.2021 |
+| TOTAL | 10.704 |  |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal da empresa pública federal são considerados:
 

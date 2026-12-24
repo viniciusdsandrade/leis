@@ -25,11 +25,18 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, no Anexo da Portaria SOF nº 45, de 26 de agosto de 2015, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.2.1.01.2.0</p></td>      <td rowspan="1" colspan="1"><p>Taxa de Utilização do Sistema Integrado de Comércio Exterior - SISCOMEX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.1.9.99.3.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Contribuições Sociais - Arrecadadas e Projetadas pela RFB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.2.0.99.2.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Contribuições Econômicas - Arrecadadas e Projetadas pela RFB</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.1.2.1.01.2.0 | Taxa de Utilização do Sistema Integrado de Comércio Exterior - SISCOMEX |
+| 1.2.1.9.99.3.0 | Outras Contribuições Sociais - Arrecadadas e Projetadas pela RFB |
+| 1.2.2.0.99.2.0 | Outras Contribuições Econômicas - Arrecadadas e Projetadas pela RFB |
 
 **Art. 2º** Modificar, no Anexo mencionado no art. 1º, a especificação das seguintes naturezas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.1.9.99.1.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Contribuições Sociais - Não Arrecadadas e Não Projetadas pela RFB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.2.0.99.1.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Contribuições Econômicas - Não Arrecadadas e Não Projetadas pela RFB</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.2.1.9.99.1.0 | Outras Contribuições Sociais - Não Arrecadadas e Não Projetadas pela RFB |
+| 1.2.2.0.99.1.0 | Outras Contribuições Econômicas - Não Arrecadadas e Não Projetadas pela RFB |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação, com efeitos a partir de 1ode janeiro de 2021.
 

@@ -27,6 +27,8 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 N°de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Maria Cristina de Souza Santos</p></td>      <td rowspan="1" colspan="1"><p>8,85</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Maria Cristina de Souza Santos | 8,85 |
 
 ELIETE WARQUEN BAHIA COSTA

@@ -39,4 +39,15 @@ TABELA DE TARIFAS
 
 Praças de Pedágio P1, P4, P5, P6 e P7
 
-<table><tr></tr><tr><td><p>Categoria de veículo</p></td><td><p>Tipos de veículos</p></td><td><p>Número de eixos</p></td><td><p>Rodagem</p></td><td><p>Multiplicador da Tarifa</p></td><td><p>Valores a serem praticados</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>1</p></td><td><p>Automóvel, caminhonete e furgão</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>1</p></td><td><p>4,40</p></td></tr><tr><td><p>2</p></td><td><p>Caminhão leve, ônibus, caminhão-trator e furgão</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>2</p></td><td><p>8,80</p></td></tr><tr><td><p>3</p></td><td><p>Automóvel e caminhonete com semirreboque</p></td><td><p>3</p></td><td><p>Simples</p></td><td><p>1,5</p></td><td><p>6,60</p></td></tr><tr><td><p>4</p></td><td><p>Caminhão, caminhão-trator, caminhão-trator com semirreboque e ônibus</p></td><td><p>3</p></td><td><p>Dupla</p></td><td><p>3</p></td><td><p>13,20</p></td></tr><tr><td><p>5</p></td><td><p>Automóvel e caminhonete com reboque</p></td><td><p>4</p></td><td><p>Simples</p></td><td><p>2</p></td><td><p>8,80</p></td></tr><tr><td><p>6</p></td><td><p>Caminhão com reboque, caminhão-trator com semi-reboque</p></td><td><p>4</p></td><td><p>Dupla</p></td><td><p>4</p></td><td><p>17,60</p></td></tr><tr><td><p>7</p></td><td><p>Caminhão com reboque, caminhão-trator com semi-reboque</p></td><td><p>5</p></td><td><p>Dupla</p></td><td><p>5</p></td><td><p>22,00</p></td></tr><tr><td><p>8</p></td><td><p>Caminhão com reboque, caminhão-trator com semi-reboque</p></td><td><p>6</p></td><td><p>Dupla</p></td><td><p>6</p></td><td><p>26,40</p></td></tr><tr><td><p>9</p></td><td><p>Motocicletas, motonetas e bicicletas moto</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>0,5</p></td><td><p>2,20</p></td></tr><tr><td><p>10</p></td><td><p>Veículos oficiais e do Corpo Diplomático</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Categoria de veículo | Tipos de veículos | Número de eixos | Rodagem | Multiplicador da Tarifa | Valores a serem praticados |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | Simples | 1 | 4,40 |
+| 2 | Caminhão leve, ônibus, caminhão-trator e furgão | 2 | Dupla | 2 | 8,80 |
+| 3 | Automóvel e caminhonete com semirreboque | 3 | Simples | 1,5 | 6,60 |
+| 4 | Caminhão, caminhão-trator, caminhão-trator com semirreboque e ônibus | 3 | Dupla | 3 | 13,20 |
+| 5 | Automóvel e caminhonete com reboque | 4 | Simples | 2 | 8,80 |
+| 6 | Caminhão com reboque, caminhão-trator com semi-reboque | 4 | Dupla | 4 | 17,60 |
+| 7 | Caminhão com reboque, caminhão-trator com semi-reboque | 5 | Dupla | 5 | 22,00 |
+| 8 | Caminhão com reboque, caminhão-trator com semi-reboque | 6 | Dupla | 6 | 26,40 |
+| 9 | Motocicletas, motonetas e bicicletas moto | 2 | Simples | 0,5 | 2,20 |
+| 10 | Veículos oficiais e do Corpo Diplomático | - | - | - | - |

@@ -23,7 +23,9 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR , no uso das atr
 
 **Art. 1º** Reaplicar o direito antidumping definitivo, que havia sido aplicado por um prazo de até 5 (cinco) anos e suspenso, às importações brasileiras de cadeados, comumente classificados no subitem 8301.10.00 da Nomenclatura Comum do MERCOSUL - NCM, originárias da China, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por quilograma a ser aplicada sobre o valor aduaneiro da mercadoria, nos montantes abaixo especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping Definitivo (em US$/kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>todos</p></td>      <td rowspan="1" colspan="1"><p>10,11</p></td>     </tr>    </tbody>   </table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo (em US$/kg) |
+| --- | --- | --- |
+| China | todos | 10,11 |
 
 **Art. 2º** O disposto no art. 1º não se aplica aos cadeados para uso em bicicletas, motocicletas e notebooks, classificados no código 8301.10.00 da NCM.
 
@@ -115,7 +117,9 @@ Convém relembrar que as exportações da China para o Brasil efetuadas de P1 a 
 
 18\. Para fins de apuração dos volumes de cadeados importados pelo Brasil no período considerado, foram utilizados os dados de importação referentes ao item tarifário 8301.10.00 da NCM, fornecidos pela Secretaria Especial da Receita Federal do Brasil - RFB. Conforme o quadro a seguir, nesse subitem classificam-se as importações dos seguintes produtos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Subitem da NCM</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8301.10.00</p></td>      <td rowspan="1" colspan="1"><p>Cadeados</p></td>     </tr>    </tbody>   </table>
+| Subitem da NCM | Descrição |
+| --- | --- |
+| 8301.10.00 | Cadeados |
 
 Fonte: Tarifa Externa Comum - TEC
 
@@ -141,7 +145,17 @@ c) aquele para freio a disco, com bloqueio por pino com acionamento manual.
 
 Importações em unidades [RESTRITO]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Outras Origens</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/19</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jan/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>fev/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mar/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>abr/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mai/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jun/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jul/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>    </tbody>   </table>
+|  | China | Outras Origens | Total |
+| --- | --- | --- | --- |
+| dez/19 | [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| jan/20 | [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| fev/20 | [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| mar/20 | [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| abr/20 | [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| mai/20 | [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| jun/20 | [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| jul/20 | [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| Total | [RESTRITO] | [RESTRITO] | [RESTRITO] |
 
 Fonte: RFB
 
@@ -151,7 +165,11 @@ Elaboração: SDCOM
 
 Importações em unidades (última revisão) [RESTRITO]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>P1</p></td>      <td rowspan="1" colspan="1"><p>P2</p></td>      <td rowspan="1" colspan="1"><p>P3</p></td>      <td rowspan="1" colspan="1"><p>P4</p></td>      <td rowspan="1" colspan="1"><p>P5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>100,0</p></td>      <td rowspan="1" colspan="1"><p>115,1</p></td>      <td rowspan="1" colspan="1"><p>95,4</p></td>      <td rowspan="1" colspan="1"><p>41,2</p></td>      <td rowspan="1" colspan="1"><p>46,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras Origens</p></td>      <td rowspan="1" colspan="1"><p>100,0</p></td>      <td rowspan="1" colspan="1"><p>83,3</p></td>      <td rowspan="1" colspan="1"><p>73,8</p></td>      <td rowspan="1" colspan="1"><p>72,7</p></td>      <td rowspan="1" colspan="1"><p>99,9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>100,0</p></td>      <td rowspan="1" colspan="1"><p>84,8</p></td>      <td rowspan="1" colspan="1"><p>74,8</p></td>      <td rowspan="1" colspan="1"><p>71,2</p></td>      <td rowspan="1" colspan="1"><p>97,4</p></td>     </tr>    </tbody>   </table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| China | 100,0 | 115,1 | 95,4 | 41,2 | 46,5 |
+| Outras Origens | 100,0 | 83,3 | 73,8 | 72,7 | 99,9 |
+| Total | 100,0 | 84,8 | 74,8 | 71,2 | 97,4 |
 
 Fonte: RFB
 
@@ -177,9 +195,29 @@ Elaboração: SDCOM
 
 Evolução dos Preços Médios das Importações [RESTRITO]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>US$ CIF/kg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/19</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jan/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>fev/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mar/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>abr/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mai/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jun/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jul/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/19 a jul/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>    </tbody>   </table>
+|  | US$ CIF/kg |
+| --- | --- |
+| dez/19 | [RESTRITO] |
+| jan/20 | [RESTRITO] |
+| fev/20 | [RESTRITO] |
+| mar/20 | [RESTRITO] |
+| abr/20 | [RESTRITO] |
+| mai/20 | [RESTRITO] |
+| jun/20 | [RESTRITO] |
+| jul/20 | [RESTRITO] |
+| dez/19 a jul/20 | [RESTRITO] |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>US$ CIF/unidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/19</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jan/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>fev/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mar/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>abr/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mai/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jun/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jul/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/19 a jul/20</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>    </tbody>   </table>
+|  | US$ CIF/unidade |
+| --- | --- |
+| dez/19 | [RESTRITO] |
+| jan/20 | [RESTRITO] |
+| fev/20 | [RESTRITO] |
+| mar/20 | [RESTRITO] |
+| abr/20 | [RESTRITO] |
+| mai/20 | [RESTRITO] |
+| jun/20 | [RESTRITO] |
+| jul/20 | [RESTRITO] |
+| dez/19 a jul/20 | [RESTRITO] |
 
 30\. Observa-se que a redução ocorre tanto quando se analisam os preços em termos de dólares por quilograma como em termos de dólares por unidade de cadeado importado da China.
 
@@ -187,7 +225,13 @@ Evolução dos Preços Médios das Importações [RESTRITO]
 
 Exportações - China
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Exportações de Cadeados - China</p></td>      <td rowspan="1" colspan="1"><p>Volume (kg)</p></td>      <td rowspan="1" colspan="1"><p>US$ 1.000 FOB</p></td>      <td rowspan="1" colspan="1"><p>Preço US$ / kg</p></td>      <td rowspan="1" colspan="1"><p>Preço Importações Brasileiras da China US$ / kg (Número Índice)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P1</p></td>      <td rowspan="1" colspan="1"><p>150.413.970</p></td>      <td rowspan="1" colspan="1"><p>610.229</p></td>      <td rowspan="1" colspan="1"><p>4,06</p></td>      <td rowspan="1" colspan="1"><p>100,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P2</p></td>      <td rowspan="1" colspan="1"><p>148.350.712</p></td>      <td rowspan="1" colspan="1"><p>688.322</p></td>      <td rowspan="1" colspan="1"><p>4,64</p></td>      <td rowspan="1" colspan="1"><p>107,3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P3</p></td>      <td rowspan="1" colspan="1"><p>138.730.468</p></td>      <td rowspan="1" colspan="1"><p>821.913</p></td>      <td rowspan="1" colspan="1"><p>5,92</p></td>      <td rowspan="1" colspan="1"><p>114,8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P4</p></td>      <td rowspan="1" colspan="1"><p>139.885.551</p></td>      <td rowspan="1" colspan="1"><p>743.188</p></td>      <td rowspan="1" colspan="1"><p>5,31</p></td>      <td rowspan="1" colspan="1"><p>112,3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P5</p></td>      <td rowspan="1" colspan="1"><p>142.528.902</p></td>      <td rowspan="1" colspan="1"><p>721.451</p></td>      <td rowspan="1" colspan="1"><p>5,06</p></td>      <td rowspan="1" colspan="1"><p>111,9</p></td>     </tr>    </tbody>   </table>
+| Exportações de Cadeados - China | Volume (kg) | US$ 1.000 FOB | Preço US$ / kg | Preço Importações Brasileiras da China US$ / kg (Número Índice) |
+| --- | --- | --- | --- | --- |
+| P1 | 150.413.970 | 610.229 | 4,06 | 100,0 |
+| P2 | 148.350.712 | 688.322 | 4,64 | 107,3 |
+| P3 | 138.730.468 | 821.913 | 5,92 | 114,8 |
+| P4 | 139.885.551 | 743.188 | 5,31 | 112,3 |
+| P5 | 142.528.902 | 721.451 | 5,06 | 111,9 |
 
 Observação: o ITC não divulga a quantidade exportada em unidades.
 
@@ -213,7 +257,14 @@ Vendas Internas da Indústria Doméstica [CONFIDENCIAL]
 
 Em unidades
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>dez/19</p></td>      <td rowspan="1" colspan="1"><p>[CONFIDENCIAL]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jan/20</p></td>      <td rowspan="1" colspan="1"><p>[CONFIDENCIAL]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>fev/20</p></td>      <td rowspan="1" colspan="1"><p>[CONFIDENCIAL]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mar/20</p></td>      <td rowspan="1" colspan="1"><p>[CONFIDENCIAL]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>abr/20</p></td>      <td rowspan="1" colspan="1"><p>[CONFIDENCIAL]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mai/20</p></td>      <td rowspan="1" colspan="1"><p>[CONFIDENCIAL]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jun/20</p></td>      <td rowspan="1" colspan="1"><p>[CONFIDENCIAL]</p></td>     </tr>    </tbody>   </table>
+| dez/19 | [CONFIDENCIAL] |
+| --- | --- |
+| jan/20 | [CONFIDENCIAL] |
+| fev/20 | [CONFIDENCIAL] |
+| mar/20 | [CONFIDENCIAL] |
+| abr/20 | [CONFIDENCIAL] |
+| mai/20 | [CONFIDENCIAL] |
+| jun/20 | [CONFIDENCIAL] |
 
 Fonte: Indústria doméstica
 
@@ -227,7 +278,16 @@ Elaboração: SDCOM
 
 Mercado Brasileiro em unidades [RESTRITO]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>fev/20 a jul/20</p></td>      <td rowspan="1" colspan="1"><p>dez/19 a jul/20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1-Vendas Internas Indústria Doméstica</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Outros Produtores Nacionais</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3-Vendas Internas Totais (1+2)</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4-Importações China</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5-Importações Outras Origens</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6-Importações Totais (4+5)</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mercado Brasileiro (3+6)</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estimativa do Mercado para 12 meses</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>    </tbody>   </table>
+|  | fev/20 a jul/20 | dez/19 a jul/20 |
+| --- | --- | --- |
+| 1-Vendas Internas Indústria Doméstica | [RESTRITO] | [RESTRITO] |
+| 2-Outros Produtores Nacionais | [RESTRITO] | [RESTRITO] |
+| 3-Vendas Internas Totais (1+2) | [RESTRITO] | [RESTRITO] |
+| 4-Importações China | [RESTRITO] | [RESTRITO] |
+| 5-Importações Outras Origens | [RESTRITO] | [RESTRITO] |
+| 6-Importações Totais (4+5) | [RESTRITO] | [RESTRITO] |
+| Mercado Brasileiro (3+6) | [RESTRITO] | [RESTRITO] |
+| Estimativa do Mercado para 12 meses | [RESTRITO] | [RESTRITO] |
 
 Fonte: RFB
 
@@ -239,7 +299,9 @@ Mercado Brasileiro em unidades (última revisão) [RESTRITO]
 
 (Em número índice)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>P1</p></td>      <td rowspan="1" colspan="1"><p>P2</p></td>      <td rowspan="1" colspan="1"><p>P3</p></td>      <td rowspan="1" colspan="1"><p>P4</p></td>      <td rowspan="1" colspan="1"><p>P5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mercado Brasileiro</p></td>      <td rowspan="1" colspan="1"><p>100,0</p></td>      <td rowspan="1" colspan="1"><p>100,4</p></td>      <td rowspan="1" colspan="1"><p>86,7</p></td>      <td rowspan="1" colspan="1"><p>80,7</p></td>      <td rowspan="1" colspan="1"><p>81,5</p></td>     </tr>    </tbody>   </table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Mercado Brasileiro | 100,0 | 100,4 | 86,7 | 80,7 | 81,5 |
 
 Fonte: RFB
 
@@ -249,7 +311,13 @@ Elaboração: SDCOM
 
 Participação das Importações no Mercado Brasileiro [RESTRITO]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>fev/20 a jul/20</p></td>      <td rowspan="1" colspan="1"><p>dez/19 a jul/20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A-Mercado Brasileiro (em unidades)</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B-Importações China (em unidades)</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação (B/A)</p></td>      <td rowspan="1" colspan="1"><p>10,7%</p></td>      <td rowspan="1" colspan="1"><p>8,0%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C-Importações Totais (em unidades)</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação (C/A)</p></td>      <td rowspan="1" colspan="1"><p>12,7%</p></td>      <td rowspan="1" colspan="1"><p>10,6%</p></td>     </tr>    </tbody>   </table>
+|  | fev/20 a jul/20 | dez/19 a jul/20 |
+| --- | --- | --- |
+| A-Mercado Brasileiro (em unidades) | [RESTRITO] | RESTRITO] |
+| B-Importações China (em unidades) | [RESTRITO] | RESTRITO] |
+| Participação (B/A) | 10,7% | 8,0% |
+| C-Importações Totais (em unidades) | [RESTRITO] | [RESTRITO] |
+| Participação (C/A) | 12,7% | 10,6% |
 
 Fonte: RFB
 
@@ -265,7 +333,14 @@ Importações brasileiras em termos absolutos e relativos (última revisão)
 
 Em unidades
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>P1</p></td>      <td rowspan="1" colspan="1"><p>P2</p></td>      <td rowspan="1" colspan="1"><p>P3</p></td>      <td rowspan="1" colspan="1"><p>P4</p></td>      <td rowspan="1" colspan="1"><p>P5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mercado Brasileiro</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Importações China</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação no Mercado</p></td>      <td rowspan="1" colspan="1"><p>0,2%</p></td>      <td rowspan="1" colspan="1"><p>0,2%</p></td>      <td rowspan="1" colspan="1"><p>0,2%</p></td>      <td rowspan="1" colspan="1"><p>0,1%</p></td>      <td rowspan="1" colspan="1"><p>0,1%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Importações Totais</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação no Mercado</p></td>      <td rowspan="1" colspan="1"><p>4,0%</p></td>      <td rowspan="1" colspan="1"><p>3,4%</p></td>      <td rowspan="1" colspan="1"><p>3,5%</p></td>      <td rowspan="1" colspan="1"><p>3,5%</p></td>      <td rowspan="1" colspan="1"><p>4,8%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média Mensal</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>    </tbody>   </table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Mercado Brasileiro | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| Importações China | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| Participação no Mercado | 0,2% | 0,2% | 0,2% | 0,1% | 0,1% |
+| Importações Totais | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| Participação no Mercado | 4,0% | 3,4% | 3,5% | 3,5% | 4,8% |
+| Média Mensal | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] |
 
 Fonte: RFB
 
@@ -283,7 +358,14 @@ Importações brasileiras em termos absolutos e relativos (penúltima revisão) 
 
 Em unidades
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>P1</p></td>      <td rowspan="1" colspan="1"><p>P2</p></td>      <td rowspan="1" colspan="1"><p>P3</p></td>      <td rowspan="1" colspan="1"><p>P4</p></td>      <td rowspan="1" colspan="1"><p>P5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mercado Brasileiro</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Importações China e Malásia</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação no Mercado</p></td>      <td rowspan="1" colspan="1"><p>3,4%</p></td>      <td rowspan="1" colspan="1"><p>5,1%</p></td>      <td rowspan="1" colspan="1"><p>4,7%</p></td>      <td rowspan="1" colspan="1"><p>4,0%</p></td>      <td rowspan="1" colspan="1"><p>4,4%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Importações Totais</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação no Mercado</p></td>      <td rowspan="1" colspan="1"><p>5,8%</p></td>      <td rowspan="1" colspan="1"><p>8,1%</p></td>      <td rowspan="1" colspan="1"><p>7,3%</p></td>      <td rowspan="1" colspan="1"><p>9,9%</p></td>      <td rowspan="1" colspan="1"><p>8,8%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média Mensal</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>    </tbody>   </table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Mercado Brasileiro | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| Importações China e Malásia | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| Participação no Mercado | 3,4% | 5,1% | 4,7% | 4,0% | 4,4% |
+| Importações Totais | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| Participação no Mercado | 5,8% | 8,1% | 7,3% | 9,9% | 8,8% |
+| Média Mensal | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] | [RESTRITO] |
 
 Fonte: RFB
 
@@ -301,7 +383,10 @@ Estimativas de volume importado para 12 meses de suspensão do direito [RESTRITO
 
 Em unidades
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Período base da estimativa</p></td>      <td rowspan="1" colspan="1"><p>fev/20 a jul/20</p></td>      <td rowspan="1" colspan="1"><p>dez/19 a jul/20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Importações China 12 meses</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Importações Totais 12 meses</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>    </tbody>   </table>
+| Período base da estimativa | fev/20 a jul/20 | dez/19 a jul/20 |
+| --- | --- | --- |
+| Importações China 12 meses | [RESTRITO] | [RESTRITO] |
+| Importações Totais 12 meses | [RESTRITO] | [RESTRITO] |
 
 Fonte: RFB
 
@@ -319,7 +404,10 @@ Elaboração: SDCOM
 
 Em número índice de unidades
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1R</p></td>      <td rowspan="1" colspan="1"><p>2R</p></td>      <td rowspan="1" colspan="1"><p>3R</p></td>      <td rowspan="1" colspan="1"><p>4R</p></td>      <td rowspan="1" colspan="1"><p>PS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>100,0</p></td>      <td rowspan="1" colspan="1"><p>62,1</p></td>      <td rowspan="1" colspan="1"><p>113,1</p></td>      <td rowspan="1" colspan="1"><p>4,2</p></td>      <td rowspan="1" colspan="1"><p>241,7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>100,0</p></td>      <td rowspan="1" colspan="1"><p>70,3</p></td>      <td rowspan="1" colspan="1"><p>106,2</p></td>      <td rowspan="1" colspan="1"><p>48,1</p></td>      <td rowspan="1" colspan="1"><p>144,5</p></td>     </tr>    </tbody>   </table>
+|  | 1R | 2R | 3R | 4R | PS |
+| --- | --- | --- | --- | --- | --- |
+| China | 100,0 | 62,1 | 113,1 | 4,2 | 241,7 |
+| Total | 100,0 | 70,3 | 106,2 | 48,1 | 144,5 |
 
 1R - Primeira Revisão (janeiro de 1996 a dezembro de 2000)
 
@@ -413,7 +501,15 @@ PS - Período Pós-supensão (fevereiro de 2020 a julho de 2020)
 
 Importações Brasileiras no Período Pós-suspensão e nas Últimas Revisões [RESTRITO]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p>Participação Média no Mercado Brasileiro</p></td>      <td rowspan="1" colspan="2"><p>Volume Médio Mensal em unidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Importações da China</p></td>      <td rowspan="1" colspan="1"><p>Importações Totais</p></td>      <td rowspan="1" colspan="1"><p>Importações da China</p></td>      <td rowspan="1" colspan="1"><p>Importações Totais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Penúltima Revisão*</p></td>      <td rowspan="1" colspan="1"><p>4,3%</p></td>      <td rowspan="1" colspan="1"><p>8,1%</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Última Revisão</p></td>      <td rowspan="1" colspan="1"><p>0,2%</p></td>      <td rowspan="1" colspan="1"><p>3,8%</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pós-suspensão</p></td>      <td rowspan="1" colspan="1"><p>fev/20 a jul/20</p></td>      <td rowspan="1" colspan="1"><p>10,7%</p></td>      <td rowspan="1" colspan="1"><p>12,7%</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>dez/19 a jul/20</p></td>      <td rowspan="1" colspan="1"><p>8,0%</p></td>      <td rowspan="1" colspan="1"><p>10,6%</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td></td><td colspan="2">Participação Média no Mercado Brasileiro</td><td colspan="2">Volume Médio Mensal em unidades</td></tr>
+<tr><td></td><td></td><td>Importações da China</td><td>Importações Totais</td><td>Importações da China</td><td>Importações Totais</td></tr>
+<tr><td colspan="2">Penúltima Revisão*</td><td>4,3%</td><td>8,1%</td><td>[RESTRITO]</td><td>[RESTRITO]</td></tr>
+<tr><td colspan="2">Última Revisão</td><td>0,2%</td><td>3,8%</td><td>[RESTRITO]</td><td>[RESTRITO]</td></tr>
+<tr><td>Pós-suspensão</td><td>fev/20 a jul/20</td><td>10,7%</td><td>12,7%</td><td>[RESTRITO]</td><td>[RESTRITO]</td></tr>
+<tr><td></td><td>dez/19 a jul/20</td><td>8,0%</td><td>10,6%</td><td>[RESTRITO]</td><td>[RESTRITO]</td></tr>
+</table>
 
 \* Revisão em que se constatou dano à indústria doméstica decorrente das importações.
 
@@ -481,4 +577,6 @@ exclusivamente, à autoridade investigadora, e que não há outros elementos a r
 
 116\. Assim, nos termos do parágrafo único do art. 109 do Decreto no8.058, de 2013, recomenda-se a imediata retomada da cobrança do direito antidumping nas importações brasileiras de cadeados da China, suspensa pela Resolução CAMEX no9, de 2019, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por quilograma, no montante abaixo especificado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>País</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping Definitivo (em US$/kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>10,11 (dez dólares estadunidenses e onze centavos)</p></td>     </tr>    </tbody>   </table>
+| País | Direito Antidumping Definitivo (em US$/kg) |
+| --- | --- |
+| China | 10,11 (dez dólares estadunidenses e onze centavos) |

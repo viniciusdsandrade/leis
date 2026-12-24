@@ -41,13 +41,52 @@ Considerando a portaria nº 19 de 07 de dezembro de 2012 do CFF, acerca de porte
 
 **Art. 1º** - Dar publicidade aos valores correspondentes aos custos de serviços e expedição de documentos para o exercício de 2020, conforme descrito abaixo:
 
-<table><tr></tr><tr><td><p>ESPÉCIE DE TAXAS</p></td><td><p>VALOR (R$)</p></td></tr><tr><td><p>Pessoa Jurídica</p></td><td></td></tr><tr><td><p>Inscrição ou Reativação PJ</p></td><td><p>61,18</p></td></tr><tr><td><p>Porte de Remessa</p></td><td><p>Vide tabela abaixo*</p></td></tr><tr><td><p>Certificado de Regularidade Impresso em Papel Moeda</p></td><td><p>18,35</p></td></tr><tr><td><p>2ª Via Certificado de Regularidade Impresso em Papel Moeda</p></td><td><p>30,59</p></td></tr><tr><td></td></tr><tr><td><p>Certidão para Fins de Licitação</p></td><td><p>18,35</p></td></tr><tr><td><p>Certidão de Entrega de Documento de Assunção de Responsabilidade Técnica</p></td><td><p>18,35</p></td></tr><tr><td><p>Certidão de Entrega de Documento de Cancelamento de Inscrição</p></td><td><p>18,35</p></td></tr><tr><td><p>Certidão de Entrega de Documento de Alteração Contratual</p></td><td><p>18,35</p></td></tr><tr><td><p>Pessoa Física</p></td><td></td></tr><tr><td><p>Inscrição ou Reabertura de Processo - Nível Superior</p></td><td><p>30,59</p></td></tr><tr><td><p>Inscrição ou Reabertura de Processo - Nível Médio</p></td><td><p>15,29</p></td></tr><tr><td><p>1ª Inscrição - Recém-inscrito - nível superior</p></td><td><p>15,29</p></td></tr><tr><td><p>1ª Inscrição - Recém-inscrito - nível médio</p></td><td><p>7,66</p></td></tr><tr><td><p>Carteira/Cédula de Identidade Profissional</p></td><td><p>18,35</p></td></tr><tr><td><p>Substituição ou 2ª via de Carteira/Cédula de Identidade Profissional</p></td><td><p>30,59</p></td></tr><tr><td><p>Certidão de Regularidade de Inscrição de Consultório de Profissional Liberal</p></td><td><p>18,35</p></td></tr><tr><td><p>Certidão de Regularidade de Profissional</p></td><td><p>18,35</p></td></tr><tr><td><p>Certidão de Habilidade Técnica</p></td><td><p>18,35</p></td></tr><tr><td><p>Certidão para Fins de Aposentadoria</p></td><td><p>18,35</p></td></tr><tr><td><p>Certidão para Fins de Inscrição Secundária em outro Regional</p></td><td><p>18,35</p></td></tr><tr><td><p>Certidão para Fins de Visto Temporário</p></td><td><p>18,35</p></td></tr><tr><td><p>Certidão para Fins de Transferência em outro Regional</p></td><td><p>18,35</p></td></tr><tr><td><p>Certidão de Anotação de Atividade Profissional Farmacêutica a partir da 11ª (décima primeira) emissão anual</p></td><td><p>9,17</p><p></p></td></tr><tr><td><p>Certidões de outra natureza</p></td><td><p>18,35</p></td></tr><tr><td><p>Registro de Diploma, Especializações, Mestrados, Doutorados e Pós-Doutorados</p></td><td><p>-</p></td></tr><tr><td><p>Inscrições de Órgãos Públicos e Consultórios Farmacêuticos</p></td><td><p>-</p></td></tr><tr><td><p>Cópias de processo (por folha, a partir de 50 folhas)</p></td><td><p>0,20</p></td></tr></table>
+| ESPÉCIE DE TAXAS | VALOR (R$) |
+| --- | --- |
+| Pessoa Jurídica |  |
+| Inscrição ou Reativação PJ | 61,18 |
+| Porte de Remessa | Vide tabela abaixo\* |
+| Certificado de Regularidade Impresso em Papel Moeda | 18,35 |
+| 2ª Via Certificado de Regularidade Impresso em Papel Moeda | 30,59 |
+| Certidão para Fins de Licitação | 18,35 |
+| Certidão de Entrega de Documento de Assunção de Responsabilidade Técnica | 18,35 |
+| Certidão de Entrega de Documento de Cancelamento de Inscrição | 18,35 |
+| Certidão de Entrega de Documento de Alteração Contratual | 18,35 |
+| Pessoa Física |  |
+| Inscrição ou Reabertura de Processo - Nível Superior | 30,59 |
+| Inscrição ou Reabertura de Processo - Nível Médio | 15,29 |
+| 1ª Inscrição - Recém-inscrito - nível superior | 15,29 |
+| 1ª Inscrição - Recém-inscrito - nível médio | 7,66 |
+| Carteira/Cédula de Identidade Profissional | 18,35 |
+| Substituição ou 2ª via de Carteira/Cédula de Identidade Profissional | 30,59 |
+| Certidão de Regularidade de Inscrição de Consultório de Profissional Liberal | 18,35 |
+| Certidão de Regularidade de Profissional | 18,35 |
+| Certidão de Habilidade Técnica | 18,35 |
+| Certidão para Fins de Aposentadoria | 18,35 |
+| Certidão para Fins de Inscrição Secundária em outro Regional | 18,35 |
+| Certidão para Fins de Visto Temporário | 18,35 |
+| Certidão para Fins de Transferência em outro Regional | 18,35 |
+| Certidão de Anotação de Atividade Profissional Farmacêutica a partir da 11ª (décima primeira) emissão anual | 9,17 |
+| Certidões de outra natureza | 18,35 |
+| Registro de Diploma, Especializações, Mestrados, Doutorados e Pós-Doutorados | - |
+| Inscrições de Órgãos Públicos e Consultórios Farmacêuticos | - |
+| Cópias de processo (por folha, a partir de 50 folhas) | 0,20 |
 
 \*Anexo I da Portaria 19/2012 CFF:
 
 ## ANEXO I — PORTE DE REMESSA E RETORNO DOS AUTOS
 
-<table><tr></tr><tr><td><p>CRF/ N° DE FOLHAS (Kg)</p></td><td><p>DF</p></td><td><p>GO</p><p>MG</p><p>TO</p></td><td><p>MT</p><p>MS</p><p>RJ</p><p>SP</p></td><td><p>BA</p><p>ES</p><p>PR</p><p>PI</p><p>SC</p><p>SE</p></td><td><p>AL</p><p>MA</p><p>PA</p><p>RS</p></td><td><p>AP</p><p>AM</p><p>CE</p><p>PB</p><p>PE</p><p>RN</p><p>RO</p></td><td><p>AC</p><p>RR</p></td></tr><tr><td></td><td><p>R$</p></td><td><p>R$</p></td><td><p>R$</p></td><td><p>R$</p></td><td><p>R$</p></td><td><p>R$</p></td><td><p>R$</p></td></tr><tr><td><p>Até 180 (1Kg)</p></td><td><p>30,80</p></td><td><p>47,00</p></td><td><p>64,00</p></td><td><p>78,00</p></td><td><p>87,00</p></td><td><p>93,80</p></td><td><p>111,40</p></td></tr><tr><td><p>181 a 360 (2Kg)</p></td><td><p>33,60</p></td><td><p>55,60</p></td><td><p>73,40</p></td><td><p>93,40</p></td><td><p>104,00</p></td><td><p>113,20</p></td><td><p>139,00</p></td></tr><tr><td><p>361 a 540 (3Kg)</p></td><td><p>36,20</p></td><td><p>64,00</p></td><td><p>84,20</p></td><td><p>109,80</p></td><td><p>121,40</p></td><td><p>133,80</p></td><td><p>168,80</p></td></tr><tr><td><p>541 a 720 (4Kg)</p></td><td><p>39,20</p></td><td><p>72,40</p></td><td><p>93,00</p></td><td><p>125,80</p></td><td><p>139,00</p></td><td><p>154,60</p></td><td><p>198,60</p></td></tr><tr><td><p>721 a 900 (5Kg)</p></td><td><p>41,40</p></td><td><p>79,40</p></td><td><p>102,60</p></td><td><p>140,80</p></td><td><p>156,20</p></td><td><p>174,40</p></td><td><p>227,40</p></td></tr><tr><td><p>901 a 1.080 (6Kg)</p></td><td><p>44,00</p></td><td><p>86,40</p></td><td><p>112,60</p></td><td><p>153,00</p></td><td><p>171,20</p></td><td><p>194,40</p></td><td><p>252,20</p></td></tr><tr><td><p>1.081 a 1.260 (7Kg)</p></td><td><p>46,80</p></td><td><p>94,80</p></td><td><p>124,00</p></td><td><p>170,20</p></td><td><p>191,60</p></td><td><p>216,80</p></td><td><p>280,00</p></td></tr><tr><td><p>Acima de 1.260, por lote adicional de 180 folhas</p></td><td><p>2,80</p></td><td><p>8,40</p></td><td><p>11,40</p></td><td><p>17,20</p></td><td><p>20,40</p></td><td><p>22,40</p></td><td><p>27,80</p></td></tr></table>
+| CRF/ N° DE FOLHAS (Kg) | DF | GO<br>MG<br>TO | MT<br>MS<br>RJ<br>SP | BA<br>ES<br>PR<br>PI<br>SC<br>SE | AL<br>MA<br>PA<br>RS | AP<br>AM<br>CE<br>PB<br>PE<br>RN<br>RO | AC<br>RR |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | R$ | R$ | R$ | R$ | R$ | R$ | R$ |
+| Até 180 (1Kg) | 30,80 | 47,00 | 64,00 | 78,00 | 87,00 | 93,80 | 111,40 |
+| 181 a 360 (2Kg) | 33,60 | 55,60 | 73,40 | 93,40 | 104,00 | 113,20 | 139,00 |
+| 361 a 540 (3Kg) | 36,20 | 64,00 | 84,20 | 109,80 | 121,40 | 133,80 | 168,80 |
+| 541 a 720 (4Kg) | 39,20 | 72,40 | 93,00 | 125,80 | 139,00 | 154,60 | 198,60 |
+| 721 a 900 (5Kg) | 41,40 | 79,40 | 102,60 | 140,80 | 156,20 | 174,40 | 227,40 |
+| 901 a 1.080 (6Kg) | 44,00 | 86,40 | 112,60 | 153,00 | 171,20 | 194,40 | 252,20 |
+| 1.081 a 1.260 (7Kg) | 46,80 | 94,80 | 124,00 | 170,20 | 191,60 | 216,80 | 280,00 |
+| Acima de 1.260, por lote adicional de 180 folhas | 2,80 | 8,40 | 11,40 | 17,20 | 20,40 | 22,40 | 27,80 |
 
 **Art. 2º** - O pagamento dos valores estabelecidos na tabela acima será feito via boleto bancário.
 

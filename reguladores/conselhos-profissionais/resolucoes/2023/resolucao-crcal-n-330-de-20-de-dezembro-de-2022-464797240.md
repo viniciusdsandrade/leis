@@ -23,11 +23,39 @@ O Plenário do Conselho Regional de Contabilidade do Estado de Alagoas, no uso d
 
 **Art. 1º** - Aprovar, a Abertura de Crédito Adicional Suplementar ao orçamento do Conselho Regional de Contabilidade do Estado de Alagoas, para o exercício de 2022, no valor de R$ 939.264,74 (Novecentos e trinta e nove mil, duzentos e sessenta e quatro reais e setenta e quatro centavos) nas seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>R$ 939.264,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td>      <td rowspan="1" colspan="1"><p>R$ 939.264,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td>      <td rowspan="1" colspan="1"><p>R$ 939.264,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>Remuneração Pessoal</p></td>      <td rowspan="1" colspan="1"><p>R$ 786.034,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Salários</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.772,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.003</p></td>      <td rowspan="1" colspan="1"><p>Gratificação por Exercício de Cargos</p></td>      <td rowspan="1" colspan="1"><p>R$ 447,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>Gratificação de Natal - 13º Salário</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.103,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.005</p></td>      <td rowspan="1" colspan="1"><p>Férias</p></td>      <td rowspan="1" colspan="1"><p>R$ 40.476,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.010</p></td>      <td rowspan="1" colspan="1"><p>Indenizações Trabalhistas</p></td>      <td rowspan="1" colspan="1"><p>R$ 716.233,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>Encargos Patronais</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.438,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>INSS Entidade</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.304,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.002</p></td>      <td rowspan="1" colspan="1"><p>FGTS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.436,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.003</p></td>      <td rowspan="1" colspan="1"><p>PIS sobre Folha de Pagamento</p></td>      <td rowspan="1" colspan="1"><p>R$ 698,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03</p></td>      <td rowspan="1" colspan="1"><p>Benefícios a Pessoal</p></td>      <td rowspan="1" colspan="1"><p>R$ 144.791,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.003</p></td>      <td rowspan="1" colspan="1"><p>Plano de Saúde</p></td>      <td rowspan="1" colspan="1"><p>R$ 144.791,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 939.264,74</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CONTA</td><td>DESCRIÇÃO</td><td>VALOR</td></tr>
+<tr><td>6.3.1</td><td>Despesas Correntes</td><td>R$ 939.264,74</td></tr>
+<tr><td>6.3.1.1</td><td>Pessoal e Encargos</td><td>R$ 939.264,74</td></tr>
+<tr><td>6.3.1.1.01</td><td>Pessoal e Encargos</td><td>R$ 939.264,74</td></tr>
+<tr><td>6.3.1.1.01.01</td><td>Remuneração Pessoal</td><td>R$ 786.034,39</td></tr>
+<tr><td>6.3.1.1.01.01.001</td><td>Salários</td><td>R$ 8.772,62</td></tr>
+<tr><td>6.3.1.1.01.01.003</td><td>Gratificação por Exercício de Cargos</td><td>R$ 447,39</td></tr>
+<tr><td>6.3.1.1.01.01.004</td><td>Gratificação de Natal - 13º Salário</td><td>R$ 20.103,91</td></tr>
+<tr><td>6.3.1.1.01.01.005</td><td>Férias</td><td>R$ 40.476,64</td></tr>
+<tr><td>6.3.1.1.01.01.010</td><td>Indenizações Trabalhistas</td><td>R$ 716.233,83</td></tr>
+<tr><td>6.3.1.1.01.02</td><td>Encargos Patronais</td><td>R$ 8.438,83</td></tr>
+<tr><td>6.3.1.1.01.02.001</td><td>INSS Entidade</td><td>R$ 6.304,64</td></tr>
+<tr><td>6.3.1.1.01.02.002</td><td>FGTS</td><td>R$ 1.436,19</td></tr>
+<tr><td>6.3.1.1.01.02.003</td><td>PIS sobre Folha de Pagamento</td><td>R$ 698,00</td></tr>
+<tr><td>6.3.1.1.01.03</td><td>Benefícios a Pessoal</td><td>R$ 144.791,52</td></tr>
+<tr><td>6.3.1.1.01.03.003</td><td>Plano de Saúde</td><td>R$ 144.791,52</td></tr>
+<tr><td colspan="2">Total</td><td>R$ 939.264,74</td></tr>
+</table>
 
 **Art. 2º** - Os recursos a serem utilizados para a cobertura do Crédito Adicional Suplementar por excesso de arrecadação no valor de R$ 939.264,74 (Novecentos e trinta e nove mil, duzentos e sessenta e quatro reais e setenta e quatro centavos) são oriundos do repasse a ser efetuado pelo CFC, em decorrência da concessão de auxílio em forma de subvenção conforme Deliberação CDO N° 209/2022 CFC de 07 de novembro de 2022, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1</p></td>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>R$ 939.264,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>Transferências</p></td>      <td rowspan="1" colspan="1"><p>R$ 939.264,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4.01</p></td>      <td rowspan="1" colspan="1"><p>Transferências</p></td>      <td rowspan="1" colspan="1"><p>R$ 939.264,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4.01.01</p></td>      <td rowspan="1" colspan="1"><p>Transferências</p></td>      <td rowspan="1" colspan="1"><p>R$ 939.264,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Subvenções</p></td>      <td rowspan="1" colspan="1"><p>R$ 939.264,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 939.264,74</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CONTA</td><td>DESCRIÇÃO</td><td>VALOR</td></tr>
+<tr><td>6.2.1</td><td>Receitas Correntes</td><td>R$ 939.264,74</td></tr>
+<tr><td>6.2.1.4</td><td>Transferências</td><td>R$ 939.264,74</td></tr>
+<tr><td>6.2.1.4.01</td><td>Transferências</td><td>R$ 939.264,74</td></tr>
+<tr><td>6.2.1.4.01.01</td><td>Transferências</td><td>R$ 939.264,74</td></tr>
+<tr><td>6.2.1.4.01.01.001</td><td>Subvenções</td><td>R$ 939.264,74</td></tr>
+<tr><td colspan="2">Total</td><td>R$ 939.264,74</td></tr>
+</table>
 
 **Art. 3º** - Esta Resolução entra em vigor a partir da data da sua assinatura.
 

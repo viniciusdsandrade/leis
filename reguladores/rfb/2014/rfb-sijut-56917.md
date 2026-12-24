@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56917/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56917/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56917"
-sha256_texto: "f567c321c542c010e2495e2c50984e17a6e899ffe7369c6eb8a32ec2e1f83627"
+sha256_texto: "c512a7f705eec6ced05a13fe9c3126d23f31c74441ac9e332ffa2e76ddaed4f5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 302, de 3 de outubro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 102 (cento e dois) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>102</p>  		</td>  		<td>  			<p>34</p>  		</td>  		<td>  			<p>Johnnie  			Walker Private Collection</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 3 garrafas de 700 ml 47 GL idade acima  			de 12 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 102 | 34 | Johnnie Walker Private Collection | Uísque escocês em caixas com 3 garrafas de 700 ml 47 GL idade acima de 12 anos. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

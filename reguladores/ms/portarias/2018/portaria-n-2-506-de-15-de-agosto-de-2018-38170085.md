@@ -41,7 +41,9 @@ Considerando o monitoramento realizado pela Coordenação-Geral de Saúde da Pes
 
 **Art. 1º** Fica desabilitado, como Centro Especializado em Reabilitação (CER III), nas modalidades Auditiva, Física e Visual, o estabelecimento de saúde a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Código e Descrição das Habilitações</p></td><td><p>Código e Descrição dos Incentivos</p></td><td><p>Custeio anual (R$)</p></td><td><p>Custeio mensal</p><p>(R$)</p></td><td><p>CNPJ do Fundo de Saúde</p></td></tr><tr><td><p>PR</p></td><td><p>Curitiba</p></td><td><p>Associação Paranaense de Reabilitação</p></td><td><p>0015970</p></td><td><p>Municipal</p></td><td><p>22.08 - Física</p><p>22.10 - Auditiva</p><p>22.11 - Visual</p></td><td><p>82.24 CER III</p></td><td><p>2.400.000,00</p></td><td><p>200.000,00</p></td><td><p>24.039.073/0001-55</p></td></tr></table>
+| UF | Município | Estabelecimento | CNES | Gestão | Código e Descrição das Habilitações | Código e Descrição dos Incentivos | Custeio anual (R$) | Custeio mensal<br>(R$) | CNPJ do Fundo de Saúde |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | Curitiba | Associação Paranaense de Reabilitação | 0015970 | Municipal | 22.08 - Física<br>22.10 - Auditiva<br>22.11 - Visual | 82.24 CER III | 2.400.000,00 | 200.000,00 | 24.039.073/0001-55 |
 
 **Parágrafo único.** A desabilitação se refere ao estabelecimento de saúde que apresentou irregularidade na prestação do serviço de reabilitação, constatada no monitoramento realizado pela Coordenação-Geral de Saúde da Pessoa com Deficiência - CGSPCD/DAPES/SAS/MS.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48048/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48048/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48048"
-sha256_texto: "e7b1e4ac23829f5e88d3fafa9c35d973a6def75cf1a3bc2eb21d932b524497c3"
+sha256_texto: "562e6996a8125f482ebf035e849031a60ab4bdaae324acd54209471773adc2ee"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 302, de 21 de novembro de 2013
@@ -25,7 +25,16 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA, no uso das atribuições qu
 
 **Art. 1º** Autorizar o fornecimento de 5.360 selos de controle tipo Vinho, cor amarela, para selagem pelo fabricante no exterior, à empresa Importadora de Alimentos Mendoza LTDA, CNPJ nº 09.030.447/0001-88, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 09101/0119, na categoria de Importador, conforme discriminado abaixo:
 
-<table>   <tr>    <td>    <p>Produto (em garrafas de vidro)    Características físicas</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>QTDE.</p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 750 ml vinho    CARMINE GRANATA PINOT NEGRO 2011</p>    </td>    <td>    <p>CARMINE GRANATA</p>    </td>    <td>    <p>450</p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 750 ml     vinho NICOLAS GRANATA Malbec 2003</p>    </td>    <td>    <p>CARMINE GRANATA</p>    </td>    <td>    <p>900</p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 750 ml vinho NICOLAS    GRANATA Malbec 2003</p>    </td>    <td>    <p>CARMINE GRANATA</p>    </td>    <td>    <p>360</p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 750 ml vinho    NICOLAS GRANATA Malbec 1999</p>    </td>    <td>    <p>CARMINE GRANATA</p>    </td>    <td>    <p>50</p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 750 ml vinho    CARMINE GRANATA Malbec G. Reserva 2009</p>    </td>    <td>    <p>CARMINE GRANATA</p>    </td>    <td>    <p>1.800</p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 750 ml vinho    CARMINE GRANATA Cabernet Sauvignon 2011</p>    </td>    <td>    <p>CARMINE GRANATA</p>    </td>    <td>    <p>900</p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 750 ml vinho    CARMINE GRANATA MALBEC OAK 2011</p>    </td>    <td>    <p>CARMINE GRANATA</p>    </td>    <td>    <p>444</p>    </td>   </tr>   <tr>    <td>    <p>Garrafas de 750 ml vinho    CARMINE GRANATA MALBEC 2011</p>    </td>    <td>    <p>CARMINE GRANATA</p>    </td>    <td>    <p>456</p>    </td>   </tr>  </table>
+| Produto (em garrafas de vidro) Características físicas | MARCA COMERCIAL | QTDE. |
+| --- | --- | --- |
+| Garrafas de 750 ml vinho CARMINE GRANATA PINOT NEGRO 2011 | CARMINE GRANATA | 450 |
+| Garrafas de 750 ml vinho NICOLAS GRANATA Malbec 2003 | CARMINE GRANATA | 900 |
+| Garrafas de 750 ml vinho NICOLAS GRANATA Malbec 2003 | CARMINE GRANATA | 360 |
+| Garrafas de 750 ml vinho NICOLAS GRANATA Malbec 1999 | CARMINE GRANATA | 50 |
+| Garrafas de 750 ml vinho CARMINE GRANATA Malbec G. Reserva 2009 | CARMINE GRANATA | 1.800 |
+| Garrafas de 750 ml vinho CARMINE GRANATA Cabernet Sauvignon 2011 | CARMINE GRANATA | 900 |
+| Garrafas de 750 ml vinho CARMINE GRANATA MALBEC OAK 2011 | CARMINE GRANATA | 444 |
+| Garrafas de 750 ml vinho CARMINE GRANATA MALBEC 2011 | CARMINE GRANATA | 456 |
 
 **Art. 3º** Os presentes Atos Declaratórios entram em vigor na data de sua publicação no Diário Oficial da União.
 

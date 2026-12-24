@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57652/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57652/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57652"
-sha256_texto: "cc1385496074068acca347c751c4ad725bdd982ae4baf958013adf859308ea1a"
+sha256_texto: "ebf7a2cfcafaed922478c33dd5a0f254e460178f0dc0bda3e875eaf318b868d4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 131, de 24 de outubro de 2014
@@ -25,7 +25,29 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art.1°- Habilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações posteriores, nos exatos termos da Portaria SPEDE MME nº 150, de 28 de maio de 2014,, publicada no D.O.U de 29 de maio de 2014.
 
-<table>  	<col>  	<tbody>  		<tr>  			<td>  				<p>EMPRESA: COPEL GERAÇÃO  				E TRANSMISSÃO S/A</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>CNPJ  				: 04.370.282/0001-70</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>CEI:  				51.224.86734/74  - Linhas de transmissão Bateias  				Curitiba  Norte ( de responsabilidade da empresa contratada)  				51.223.79122/77 – Subestação Curitiba Norte ,  				230/138 kv – 300 MVA (de responsabilidade da empresa  				contratada)</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>NOME  				DO PROJETO: Projeto de Transmissão de Energia Elétrica,  				relativo ao Lote F do Leilão ANEEL, compreendendo:</p>  				<p>I  				– Linha de Transmissão Bateias – Curitiba  				Norte, em 230 kv, Circuito Simples, com extensão  				aproximada de trinta e três quilômetros , com origem  				na Subestação  Bateias e término na  				Subestação Curitiba Norte;</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>II  				– Subestação 230/138 kv Curitiba Norte -300  				MVA; </p>  				<p>III  				– respectivas Conexões de Unidades Transformadoras,  				Entradas de Linha , Interligações de Barramentos,  				Barramentos, instalações vinculadas e demais  				instalações necessárias às funções  				de medida, supervisão, proteção, comando,  				controle, telecomunicação, administração  				e apoio; </p>  			</td>  		</tr>  		<tr>  			<td>  				<p>IV  				– implementação de um Trecho de Linha de  				Transmissão, em 230 kv, Circuito Duplo, entre o Ponto de  				Seccionamento da Linha de Transmissão, em 230 kv  				Pilarzinho – CCPR  e a Subestação  				Curitiba – Norte; e </p>  			</td>  		</tr>  		<tr>  			<td>  				<p>V  				-  duas Entradas de Linha correspondentes na Subestação  				Curitiba Norte, a aquisição dos Equipamentos  				necessários às modificações ,  				substituições e adequações na Entrada  				de Linha da Subestação Pilarzinho</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>ATO  				AUTORIZATIVO: Contrato de Concessão nº 05/2014 –  				ANEEL, celebrado em 29 de Janeiro de 2014.</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>PRAZO  				ESTIMADO DE EXECUÇÃO: 29/02/2014 s 29/08/2016</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>SETOR  				DE INFRAESTRUTURA: Energia Elétrica.</p>  			</td>  		</tr>  	</tbody>  </table>
+EMPRESA: COPEL GERAÇÃO E TRANSMISSÃO S/A
+
+CNPJ : 04.370.282/0001-70
+
+CEI: 51.224.86734/74 - Linhas de transmissão Bateias Curitiba Norte ( de responsabilidade da empresa contratada) 51.223.79122/77 – Subestação Curitiba Norte , 230/138 kv – 300 MVA (de responsabilidade da empresa contratada)
+
+NOME DO PROJETO: Projeto de Transmissão de Energia Elétrica, relativo ao Lote F do Leilão ANEEL, compreendendo:
+
+I – Linha de Transmissão Bateias – Curitiba Norte, em 230 kv, Circuito Simples, com extensão aproximada de trinta e três quilômetros , com origem na Subestação Bateias e término na Subestação Curitiba Norte;
+
+II – Subestação 230/138 kv Curitiba Norte -300 MVA;
+
+III – respectivas Conexões de Unidades Transformadoras, Entradas de Linha , Interligações de Barramentos, Barramentos, instalações vinculadas e demais instalações necessárias às funções de medida, supervisão, proteção, comando, controle, telecomunicação, administração e apoio;
+
+IV – implementação de um Trecho de Linha de Transmissão, em 230 kv, Circuito Duplo, entre o Ponto de Seccionamento da Linha de Transmissão, em 230 kv Pilarzinho – CCPR e a Subestação Curitiba – Norte; e
+
+V - duas Entradas de Linha correspondentes na Subestação Curitiba Norte, a aquisição dos Equipamentos necessários às modificações , substituições e adequações na Entrada de Linha da Subestação Pilarzinho
+
+ATO AUTORIZATIVO: Contrato de Concessão nº 05/2014 – ANEEL, celebrado em 29 de Janeiro de 2014.
+
+PRAZO ESTIMADO DE EXECUÇÃO: 29/02/2014 s 29/08/2016
+
+SETOR DE INFRAESTRUTURA: Energia Elétrica.
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

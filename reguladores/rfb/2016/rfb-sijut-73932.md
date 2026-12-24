@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73932/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73932/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73932"
-sha256_texto: "ce782143ed1b3bd378e4c4f6a091b41ba1ebe82e2958b0e1238d0044625b9d55"
+sha256_texto: "97e8478d482dc181ec1529b65099230c36530e6b89ea4b981f8f41ce470e04d6"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 41, de 11 de maio de 2016
@@ -25,7 +25,14 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIRO, no us
 
 Art. 1~~º~~ Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALEX  			PINTO DE MESQUITA</p>  		</td>  		<td>  			<p>052.368.057-08</p>  		</td>  		<td>  			<p>10074.720157/2016-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLA  			ALVES FERREIRA PINTO</p>  		</td>  		<td>  			<p>021.579.317-08</p>  		</td>  		<td>  			<p>10074.720187/2016-27</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FERNANDO  			FRANCISCO DOS SANTOS FILHO</p>  		</td>  		<td>  			<p>052.935.387-30</p>  		</td>  		<td>  			<p>10074.720202/2016-37</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JONATHAN  			GUEDES DE OLIVEIRA AUGUSTO</p>  		</td>  		<td>  			<p>132.000.257-94</p>  		</td>  		<td>  			<p>10074.720292/2015-85</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROMULO  			TEIXEIRA MACEDO</p>  		</td>  		<td>  			<p>105.409.377-62</p>  		</td>  		<td>  			<p>10074.720173/2016-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WALLACE  			MARTINS</p>  		</td>  		<td>  			<p>129.432.297-41</p>  		</td>  		<td>  			<p>10074.720184/2016-93</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| ALEX PINTO DE MESQUITA | 052.368.057-08 | 10074.720157/2016-11 |
+| CARLA ALVES FERREIRA PINTO | 021.579.317-08 | 10074.720187/2016-27 |
+| FERNANDO FRANCISCO DOS SANTOS FILHO | 052.935.387-30 | 10074.720202/2016-37 |
+| JONATHAN GUEDES DE OLIVEIRA AUGUSTO | 132.000.257-94 | 10074.720292/2015-85 |
+| ROMULO TEIXEIRA MACEDO | 105.409.377-62 | 10074.720173/2016-11 |
+| WALLACE MARTINS | 129.432.297-41 | 10074.720184/2016-93 |
 
 Art. 2~~º~~ Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4271/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4271/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4271"
-sha256_texto: "44e4b6971182a923b919e0de733c2d274074164736daf9f7aef80fcf82c86dd9"
+sha256_texto: "919e38d9f5dee89bd00e041b3a30555092733c5e10b6f929611a93e1fa45aea9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 28, de 6 de junho de 2005
@@ -29,7 +29,17 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA III-R KENT GOLD INFINA KS 18/05/2005 III-R KENT BLUE FUTURA KS 18/05/2005 III-R KENT SILVER ADVANT KS 18/05/2005 III-R LUCKY STRIKE RED KS 12/05/2005 III-R LUCKY STRIKE SILVER KS 12/05/2005 III-R CAMEL BOX KS 14/04/2005 III-M CAMEL SC KS 14/04/2005 I HILTON GOLD LS SC 08/03/2005 II HILTON GOLD SLS SC 08/03/2005
 
-<table>   <tbody><tr>     <td>    <p>CLASSE    FISCAL </p>      </td>    <td>    <p>MARCA COMERCIAL </p>      </td>    <td>    <p>VERSÃO </p>       </td>    <td>    <p>VIGÊNCIA </p>      </td>    </tr>   <tr>    <td>    <p>III-R </p>       </td>    <td>    <p>KENT </p>      </td>    <td>    <p>GOLD INFINA KS </p>      </td>    <td>     <p>18/05/2005 </p>      </td>    </tr>   <tr>    <td>    <p>III-R </p>      </td>    <td>     <p>KENT </p>      </td>    <td>    <p>BLUE FUTURA KS </p>      </td>    <td>    <p>18/05/2005 </p>       </td>    </tr>   <tr>    <td>    <p>III-R </p>      </td>    <td>    <p>KENT </p>       </td>    <td>    <p>SILVER ADVANT KS </p>      </td>    <td>    <p>18/05/2005 </p>      </td>    </tr>    <tr>    <td>    <p>III-R </p>      </td>    <td>    <p>LUCKY STRIKE </p>      </td>    <td>     <p>RED KS </p>      </td>    <td>    <p>12/05/2005 </p>      </td>    </tr>   <tr>    <td>     <p>III-R </p>      </td>    <td>    <p>LUCKY STRIKE </p>      </td>    <td>    <p>SILVER KS    </p>       </td>    <td>    <p>12/05/2005 </p>      </td>    </tr>   <tr>    <td>    <p>III-R </p>       </td>    <td>    <p>CAMEL </p>      </td>    <td>    <p>BOX KS </p>      </td>    <td>     <p>14/04/2005 </p>      </td>    </tr>   <tr>    <td>    <p>III-M </p>      </td>    <td>     <p>CAMEL </p>      </td>    <td>    <p>SC KS </p>      </td>    <td>    <p>14/04/2005 </p>       </td>    </tr>   <tr>    <td>    <p>I </p>      </td>    <td>    <p>HILTON </p>       </td>    <td>    <p>GOLD LS SC </p>      </td>    <td>    <p>08/03/2005 </p>      </td>    </tr>    <tr>    <td>    <p>II </p>      </td>    <td>    <p>HILTON </p>      </td>    <td>     <p>GOLD SLS SC </p>      </td>    <td>    <p>08/03/2005 </p>           </td>    </tr>   </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| III-R | KENT | GOLD INFINA KS | 18/05/2005 |
+| III-R | KENT | BLUE FUTURA KS | 18/05/2005 |
+| III-R | KENT | SILVER ADVANT KS | 18/05/2005 |
+| III-R | LUCKY STRIKE | RED KS | 12/05/2005 |
+| III-R | LUCKY STRIKE | SILVER KS | 12/05/2005 |
+| III-R | CAMEL | BOX KS | 14/04/2005 |
+| III-M | CAMEL | SC KS | 14/04/2005 |
+| I | HILTON | GOLD LS SC | 08/03/2005 |
+| II | HILTON | GOLD SLS SC | 08/03/2005 |
 
 **Art. 2º** Os enquadramentos a que se refere o artigo anterior foram comunicados à Secretaria da Receita Federal pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

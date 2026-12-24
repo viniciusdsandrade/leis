@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71456/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71456/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71456"
-sha256_texto: "ea48c4209fbb67658377199546a40bc39054d7d0c02cf0875fb17eeff29e0413"
+sha256_texto: "1970b211d8825eda03c6fa3a8c2610b2d26a427af5b34623c4517a7560df784e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 2, de 13 de janeiro de 2016
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJs das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>78.527.587/0001-89</p>  		</td>  		<td>  			<p>COMERCIO  			DE AUTOPECAS E MECANICA BERTELLI LTDA - EPP</p>  		</td>  	</tr>  </table>
+| 78.527.587/0001-89 | COMERCIO DE AUTOPECAS E MECANICA BERTELLI LTDA - EPP |
+| --- | --- |

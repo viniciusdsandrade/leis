@@ -35,7 +35,9 @@ CLÁUSULA PRIMEIRA DO CONVÊNIO ICMS 52/91
 
 MÁQUINAS, APARELHOS E EQUIPAMENTOS INDUSTRIAIS
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>   </tr><tr><td>     <p>      14.3     </p>    </td>    <td>     <p>      Resfriadores de leite     </p>    </td>    <td>     <p>      8418.69.20     </p>    </td>   </tr></table>
+| ITEM | DESCRIÇÃO | NCM/SH |
+| --- | --- | --- |
+| 14.3 | Resfriadores de leite | 8418.69.20 |
 
 .”.
 

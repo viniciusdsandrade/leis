@@ -123,13 +123,17 @@ b) Nota Fiscal para o ENCOMENDANTE, sem destaque do valor do ICMS, exceto em rel
 
 **ANEXO I - ESTABELECIMENTO ENCOMENDANTE (MATO GROSSO)**
 
-<table><tr><td>      <p>       RAZÃO SOCIAL      </p>     </td>     <td>      <p>       MUNÍCIPIO      </p>     </td>     <td>      <p>       I.E.      </p>     </td>     <td>      <p>       C.N.P.J.      </p>     </td>    </tr><tr><td>      <p>       SEMENTES SELECTA S.A.      </p>     </td>     <td>      <p>       Alto Garças - MT      </p>     </td>     <td>      <p>       13.401.201-1      </p>     </td>     <td>      <p>       00.969.790/0018-66      </p>     </td>    </tr></table>
+| RAZÃO SOCIAL | MUNÍCIPIO | I.E. | C.N.P.J. |
+| --- | --- | --- | --- |
+| SEMENTES SELECTA S.A. | Alto Garças - MT | 13.401.201-1 | 00.969.790/0018-66 |
 
 Endereço: Ave. Sete de Setembro, S/Nº, Quadra P-1, Lote 1, Centro, CEP: 78.770-000 – Alto Garças - MT.
 
 **ANEXO II - ESTABELECIMENTO INDUSTRIALIZADOR (MINAS GERAIS)**
 
-<table><tr><td>      <p>       RAZÃO SOCIAL      </p>     </td>     <td>      <p>       MUNÍCIPIO      </p>     </td>     <td>      <p>       I.E.      </p>     </td>     <td>      <p>       C.N.P.J.      </p>     </td>    </tr><tr><td>      <p>       SEMENTES SELECTA S.A.      </p>     </td>     <td>      <p>       Araguari – MG      </p>     </td>     <td>      <p>       035193694.00-64       </p>     </td>     <td>      <p>       00.969.790/0005-41      </p>     </td>    </tr></table>
+| RAZÃO SOCIAL | MUNÍCIPIO | I.E. | C.N.P.J. |
+| --- | --- | --- | --- |
+| SEMENTES SELECTA S.A. | Araguari – MG | 035193694.00-64 | 00.969.790/0005-41 |
 
 Endereço: Rod. MG 029, S/Nº, Km 2,6, Distrito Industrial, CEP: 38.446-306 – Araguari - MG.
 

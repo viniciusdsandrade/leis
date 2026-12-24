@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72269/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72269/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72269"
-sha256_texto: "c25a1c71068be6b04eb9b23567f9a614babd5cd401faca93ff52c69d39e6c5d6"
+sha256_texto: "7c2d2c8b5930a3913be4461a022e5042e4e946ba0ff36bf15dbbc5baa3149b4e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 3, de 14 de março de 2016
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARTHUR  			BERNARDO B. NUNES DE RESENDE</p>  		</td>  		<td>  			<p>102.861.207-98</p>  		</td>  		<td>  			<p>12466.724716/2012-50</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ARTHUR BERNARDO B. NUNES DE RESENDE | 102.861.207-98 | 12466.724716/2012-50 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

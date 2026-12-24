@@ -39,7 +39,9 @@ FÍGADO: 24.09
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 01 BA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Andrea Ribeiro Cavalcanti, gastroenterologista, CRM 9958 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 01 BA 01
+
+VI - membro: Andrea Ribeiro Cavalcanti, gastroenterologista, CRM 9958 - BA.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada pelo art. 1º, da Portaria SAES/MS nº 1.117, de 6 de dezembro de 2020, publicada no Diário Oficial da União (DOU) nº 236, de 10 de dezembro de 2020, seção 1, página 174, o membro a seguir:
 
@@ -47,7 +49,9 @@ FÍGADO: 24.09
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 01 BA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Andre Luiz Aleluia da Silva, cirurgião geral e cirurgião do aparelho digestivo, CRM 16638 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 01 BA 01
+
+X - membro: Andre Luiz Aleluia da Silva, cirurgião geral e cirurgião do aparelho digestivo, CRM 16638 - BA.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

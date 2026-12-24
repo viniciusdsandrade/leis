@@ -41,7 +41,15 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 23 RS 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Hospital Bom Pastor Ijuí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 92.004.225/0001-34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2261030</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Theodorico Fricke, nº 300, Bairro: São Geraldo, Ijuí/RS, CEP: 98.700-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 23 RS 03
+
+I - denominação: Associação Hospital Bom Pastor Ijuí
+
+II - CNPJ: 92.004.225/0001-34
+
+III - CNES: 2261030
+
+IV - endereço: Rua Theodorico Fricke, nº 300, Bairro: São Geraldo, Ijuí/RS, CEP: 98.700-000.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 23 RS 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Heron Gomes Correia, oftalmologista, CRM 43888 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 23 RS 03
+
+I - responsável técnico: Heron Gomes Correia, oftalmologista, CRM 43888 - RS.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54529/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54529/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54529"
-sha256_texto: "b7d1fdc41ec5391bae2663a365160d56afa5464ef825d90ac9e0df4d32279d29"
+sha256_texto: "c5915230e0758046e1db82d699dc1297918a9ee5878daa50c78b863950c73e39"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 3, de 22 de maio de 2014
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CNPJ da pessoas jurídica excluída
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>11.521.259/0001-02</p>  		</td>  		<td>  			<p>GILBERTO  			LIRA REPRESENTAÇÕES LTDA-ME</p>  		</td>  	</tr>  </table>
+| 11.521.259/0001-02 | GILBERTO LIRA REPRESENTAÇÕES LTDA-ME |
+| --- | --- |

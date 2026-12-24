@@ -29,4 +29,6 @@ MARTA ABRAMO
 
 (Autorização de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202205111</p></td>      <td rowspan="1" colspan="1"><p>AGRONOMIA (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE TECNOLOGICA DE CAÇU</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO EDUCACIONAL TECNOLOGICO DE CURSOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>AV PEDRO PACHECO, 385, LOTEAMENTO MUNICIPAL, CAÇU/GO</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202205111 | AGRONOMIA (Bacharelado) | 100 | FACULDADE TECNOLOGICA DE CAÇU | INSTITUTO EDUCACIONAL TECNOLOGICO DE CURSOS LTDA | AV PEDRO PACHECO, 385, LOTEAMENTO MUNICIPAL, CAÇU/GO |

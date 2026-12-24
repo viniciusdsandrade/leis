@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, SUBSTITUTO, no uso da compe
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Prata</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>4152</p></td>      <td rowspan="1" colspan="1"><p>11/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037527/2024-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Indiana</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>04/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037449/2024-56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Valentim Gentil</p></td>      <td rowspan="1" colspan="1"><p>Incêndio Florestal - 1.4.1.3.2</p></td>      <td rowspan="1" colspan="1"><p>68.805</p></td>      <td rowspan="1" colspan="1"><p>24/08/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037450/2024-81</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MG | Prata | Seca - 1.4.1.2.0 | 4152 | 11/09/2024 | 59051.037527/2024-12 |
+| SP | Indiana | Estiagem - 1.4.1.1.0 | 62 | 04/09/2024 | 59051.037449/2024-56 |
+| SP | Valentim Gentil | Incêndio Florestal - 1.4.1.3.2 | 68.805 | 24/08/2024 | 59051.037450/2024-81 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

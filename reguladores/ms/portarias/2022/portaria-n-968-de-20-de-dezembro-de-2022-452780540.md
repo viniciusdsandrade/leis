@@ -37,7 +37,13 @@ QUALIDOT NÍVEL B: 24.32
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto das Pequenas Missionárias de Maria Imaculada - Hospital e Maternidade Marieta Konder Bornhausen</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.194.990/0022-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2522691</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Coronel Marcos Konder, nº 1.111, Bairro: Centro, Itajaí/SC, CEP: 88.301-303.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Instituto das Pequenas Missionárias de Maria Imaculada - Hospital e Maternidade Marieta Konder Bornhausen
+
+II - CNPJ: 60.194.990/0022-00
+
+III - CNES: 2522691
+
+IV - endereço: Avenida Coronel Marcos Konder, nº 1.111, Bairro: Centro, Itajaí/SC, CEP: 88.301-303.
 
 **Art. 2º** Fica classificado, no 1º Ciclo do Programa de Qualidade no Processo de Doação e Transplantes (QUALIDOT), o estabelecimento de saúde a seguir identificado:
 
@@ -45,7 +51,13 @@ QUALIDOT NÍVEL D: 24.34
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Univ Professor Polydoro Ernani de São Thiago - EBSERH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.126.437/0034-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3157245</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Professor Maria Flora Pausewang, S/N, Bairro: Trindade, Florianópolis/SC, CEP: 88.036-800.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Univ Professor Polydoro Ernani de São Thiago - EBSERH
+
+II - CNPJ: 15.126.437/0034-01
+
+III - CNES: 3157245
+
+IV - endereço: Rua Professor Maria Flora Pausewang, S/N, Bairro: Trindade, Florianópolis/SC, CEP: 88.036-800.
 
 **Art. 3º** As adesões e classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 4º, § 2º da Portaria GM/MS nº 3.265, de 11 de agosto de 2022, terão duração de 2 (dois) anos.
 

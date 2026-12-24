@@ -55,4 +55,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO ACRÉSCIMO DO CUSTEIO ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>432145</p></td>      <td rowspan="1" colspan="1"><p>TEUTÔNIA</p></td>      <td rowspan="1" colspan="1"><p>4674138</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>202675</p></td>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>06.16 - CAPS I</p></td>      <td rowspan="1" colspan="1"><p>431.736,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR DO ACRÉSCIMO DO CUSTEIO ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 432145 | TEUTÔNIA | 4674138 | MUNICIPAL | 202675 | I | 06.16 - CAPS I | 431.736,00 |

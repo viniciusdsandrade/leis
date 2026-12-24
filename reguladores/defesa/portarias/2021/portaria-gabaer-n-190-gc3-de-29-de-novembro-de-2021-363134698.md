@@ -41,10 +41,28 @@ Tabela 1 - Tarifa de Uso das Comunicações e dos Auxílios à Navegação Aére
 
 Grupo I - Voos Domésticos
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Região de Informação de Voo (FIR)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Voos Domésticos (Valores em R$)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>FIR Brasília</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,97</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>FIR Curitiba</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,97</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>FIR Recife</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,97</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>FIR Amazônica</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,97</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>FIR Atlântico</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,52</p> 			</td> 		</tr> 	</tbody> </table>
+| Região de Informação de Voo (FIR) | Voos Domésticos (Valores em R$) |
+| --- | --- |
+| FIR Brasília | 0,97 |
+| FIR Curitiba | 0,97 |
+| FIR Recife | 0,97 |
+| FIR Amazônica | 0,97 |
+| FIR Atlântico | 0,52 |
 
 Tabela 2 - Tarifa de Uso das Comunicações e dos Auxílios à Navegação Aérea em Rota (TAN)
 
 Grupo II - Voos Domésticos
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Faixa de PMD (ton.)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Voos Domésticos (Valores em R$)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Até 1</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>38,57</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mais de 1 até 2</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>55,13</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mais de 2 até 4</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>86,18</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mais de 4 até 6</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>114,15</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mais de 6 até 12</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>228,58</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mais de 12 até 24</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>457,49</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mais de 24 até 48</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>914,71</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mais de 48 até 100</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1.715,18</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mais de 100 até 200</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3.430,53</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mais de 200 até 300</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>6.523,16</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mais de 300</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>7.936,65</p> 			</td> 		</tr> 	</tbody> </table>
+| Faixa de PMD (ton.) | Voos Domésticos (Valores em R$) |
+| --- | --- |
+| Até 1 | 38,57 |
+| Mais de 1 até 2 | 55,13 |
+| Mais de 2 até 4 | 86,18 |
+| Mais de 4 até 6 | 114,15 |
+| Mais de 6 até 12 | 228,58 |
+| Mais de 12 até 24 | 457,49 |
+| Mais de 24 até 48 | 914,71 |
+| Mais de 48 até 100 | 1.715,18 |
+| Mais de 100 até 200 | 3.430,53 |
+| Mais de 200 até 300 | 6.523,16 |
+| Mais de 300 | 7.936,65 |

@@ -27,7 +27,9 @@ CONSIDERANDO as manifestações das unidades federadas registradas no processo S
 
 **Art. 1º** Fica alterado o item 272 no campo referente ao Estado de São Paulo, do Anexo Único do Ato COTEPE/ICMS 67/19, de 3 de dezembro de 2019, que passa a vigorar com a seguinte redação:
 
-<table><tr></tr><tr><td><p>SÃO PAULO</p></td></tr><tr><td><p>272.</p></td><td><p>LIEBHERR AEROSPACE BRASIL INDÚSTRIA E COMÉRCIO DE EQUIPAMENTOS AERONÁUTICOS EIRELI</p><p>CNPJ: 07.419.960/0001-30</p><p>IE: 332.151.052.118</p></td></tr></table>
+| SÃO PAULO |  |
+| --- | --- |
+| 272. | LIEBHERR AEROSPACE BRASIL INDÚSTRIA E COMÉRCIO DE EQUIPAMENTOS AERONÁUTICOS EIRELI<br>CNPJ: 07.419.960/0001-30<br>IE: 332.151.052.118 |
 
 **Art. 2º** Ficam incluídos no Anexo Único do Ato COTEPE/ICMS 67/19, os itens relacionados no Anexo Único deste ato.
 
@@ -37,12 +39,23 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>ACRE</p></td></tr><tr><td><p>3.</p></td><td><p>AEROLUB COMERCIO DE LUBRIFICANTES EIRELI</p><p>CNPJ: 35.690.389/0001-29</p><p>IE: 01.063.003/001-10</p></td></tr></table>
+| ACRE |  |
+| --- | --- |
+| 3. | AEROLUB COMERCIO DE LUBRIFICANTES EIRELI<br>CNPJ: 35.690.389/0001-29<br>IE: 01.063.003/001-10 |
 
-<table><tr></tr><tr><td><p>PARÁ</p></td></tr><tr><td><p>13.</p></td><td><p>CABAÇA AVIACÃO AGRÍCOLA LTDA</p><p>CNPJ: 15.771.154/0001-54</p><p>IE: 15.682.781-6</p></td></tr></table>
+| PARÁ |  |
+| --- | --- |
+| 13. | CABAÇA AVIACÃO AGRÍCOLA LTDA<br>CNPJ: 15.771.154/0001-54<br>IE: 15.682.781-6 |
 
-<table><tr></tr><tr><td><p>PARANÁ</p></td></tr><tr><td><p>53.</p></td><td><p>AEROSUL TAXI AÉREO LTDA</p><p>CNPJ: 27.315.694/0001-02</p><p>IE: 90815855-52</p></td></tr><tr><td><p>54.</p></td><td><p>PLANAVE PECAS AERONAUTICAS LTDA</p><p>CNPJ: 10.308.612/0001-08</p><p>IE: 90841011-49</p></td></tr></table>
+| PARANÁ |  |
+| --- | --- |
+| 53. | AEROSUL TAXI AÉREO LTDA<br>CNPJ: 27.315.694/0001-02<br>IE: 90815855-52 |
+| 54. | PLANAVE PECAS AERONAUTICAS LTDA<br>CNPJ: 10.308.612/0001-08<br>IE: 90841011-49 |
 
-<table><tr></tr><tr><td><p>RIO DE JANEIRO</p></td></tr><tr><td><p>97.</p></td><td><p>QUARTZO ENGENHARIA DE DEFESA, INDÚSTRIA E COMÉRCIO LTDA</p><p>CNPJ: 05.316.271/0001-74</p><p>IE: 77.834.680</p></td></tr></table>
+| RIO DE JANEIRO |  |
+| --- | --- |
+| 97. | QUARTZO ENGENHARIA DE DEFESA, INDÚSTRIA E COMÉRCIO LTDA<br>CNPJ: 05.316.271/0001-74<br>IE: 77.834.680 |
 
-<table><tr></tr><tr><td><p>SÃO PAULO</p></td></tr><tr><td><p>538.</p></td><td><p>EZ DO BRASIL LTDA.</p><p>CNPJ: 02.950.644/0001-76</p><p>IE: 148.544.688.111</p></td></tr></table>
+| SÃO PAULO |  |
+| --- | --- |
+| 538. | EZ DO BRASIL LTDA.<br>CNPJ: 02.950.644/0001-76<br>IE: 148.544.688.111 |

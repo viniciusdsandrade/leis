@@ -223,37 +223,117 @@ MARCELO AUGUSTO XAVIER DA SILVA
 
 a) Instrutoria em curso de formação, de desenvolvimento ou de treinamento para servidores, regularmente instituído no âmbito da administração pública federal
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Encargo correspondente</p></td>      <td rowspan="1" colspan="1"><p>% para pagamento da GECC na Funai</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrutoria em curso de formação de carreiras</p></td>      <td rowspan="1" colspan="1"><p>Instrutor em curso de formação profissional</p></td>      <td rowspan="1" colspan="1"><p>0,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrutoria em curso de desenvolvimento e aperfeiçoamento</p></td>      <td rowspan="1" colspan="1"><p>Instrutor em curso de desenvolvimento e aperfeiçoamento</p></td>      <td rowspan="1" colspan="1"><p>0,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrutoria em curso de treinamento</p></td>      <td rowspan="1" colspan="1"><p>Instrutor em atividade de treinamento</p></td>      <td rowspan="1" colspan="1"><p>0,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrutoria em curso gerencial</p></td>      <td rowspan="1" colspan="1"><p>Instrutor em curso de qualificação continuada na área de Gestão</p></td>      <td rowspan="1" colspan="1"><p>0,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Monitoria em curso presencial</p></td>      <td rowspan="1" colspan="1"><p>Monitor em curso presencial</p></td>      <td rowspan="1" colspan="1"><p>0,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tutoria em curso a distância</p></td>      <td rowspan="1" colspan="1"><p>Tutor em EaD</p></td>      <td rowspan="1" colspan="1"><p>0,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação técnica e pedagógica</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Curso</p></td>      <td rowspan="1" colspan="1"><p>0,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de material didático</p></td>      <td rowspan="1" colspan="1"><p>Conteudista</p></td>      <td rowspan="1" colspan="1"><p>a) 0,45 - quando o servidor atuar sozinho na elaboração do material</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>b) 0,35 - quando o servidor atuar na elaboração do material em conjunto com um ou mais conteudistas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>c) 0,25 - quando se tratar de atualização do material</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de material multimídia para curso a distância</p></td>      <td rowspan="1" colspan="1"><p>Conteudista</p></td>      <td rowspan="1" colspan="1"><p>a) 0,55 - quando o servidor atuar sozinho na elaboração do material multimídia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>b) 0,45 - quando o servidor atuar na elaboração do material em conjunto com um ou mais profissionais de multimídia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>c) 0,35 - quando se tratar de atualização do material</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade de conferencista e de palestrante em ação de desenvolvimento</p></td>      <td rowspan="1" colspan="1"><p>Palestrante</p></td>      <td rowspan="1" colspan="1"><p>0,65</p></td>     </tr>    </tbody>   </table>
+| Atividade | Encargo correspondente | % para pagamento da GECC na Funai |
+| --- | --- | --- |
+| Instrutoria em curso de formação de carreiras | Instrutor em curso de formação profissional | 0,55 |
+| Instrutoria em curso de desenvolvimento e aperfeiçoamento | Instrutor em curso de desenvolvimento e aperfeiçoamento | 0,55 |
+| Instrutoria em curso de treinamento | Instrutor em atividade de treinamento | 0,45 |
+| Instrutoria em curso gerencial | Instrutor em curso de qualificação continuada na área de Gestão | 0,55 |
+| Monitoria em curso presencial | Monitor em curso presencial | 0,25 |
+| Tutoria em curso a distância | Tutor em EaD | 0,35 |
+| Coordenação técnica e pedagógica | Coordenador de Curso | 0,45 |
+| Elaboração de material didático | Conteudista | a) 0,45 - quando o servidor atuar sozinho na elaboração do material |
+|  |  | b) 0,35 - quando o servidor atuar na elaboração do material em conjunto com um ou mais conteudistas |
+|  |  | c) 0,25 - quando se tratar de atualização do material |
+| Elaboração de material multimídia para curso a distância | Conteudista | a) 0,55 - quando o servidor atuar sozinho na elaboração do material multimídia |
+|  |  | b) 0,45 - quando o servidor atuar na elaboração do material em conjunto com um ou mais profissionais de multimídia |
+|  |  | c) 0,35 - quando se tratar de atualização do material |
+| Atividade de conferencista e de palestrante em ação de desenvolvimento | Palestrante | 0,65 |
 
 b) Participação em banca examinadora ou em comissão para exame oral, para análise curricular, para correção de prova discursiva, para elaboração de questão de prova ou para julgamento de recurso intentado por candidato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>Atividade correspondente</p></td>      <td rowspan="1" colspan="1"><p>% para pagamento da GECC na Funai</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exame oral</p></td>      <td rowspan="1" colspan="1"><p>Exame oral</p></td>      <td rowspan="1" colspan="1"><p>0,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise curricular</p></td>      <td rowspan="1" colspan="1"><p>Análise curricular</p></td>      <td rowspan="1" colspan="1"><p>0,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correção de prova discursiva</p></td>      <td rowspan="1" colspan="1"><p>Correção de prova discursiva</p></td>      <td rowspan="1" colspan="1"><p>0,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>0,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamento de recurso</p></td>      <td rowspan="1" colspan="1"><p>Julgamento de recurso</p></td>      <td rowspan="1" colspan="1"><p>0,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prova prática</p></td>      <td rowspan="1" colspan="1"><p>Prova prática</p></td>      <td rowspan="1" colspan="1"><p>0,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise crítica de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>Análise crítica de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>0,10</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADE | Atividade correspondente | % para pagamento da GECC na Funai |
+| --- | --- | --- |
+| Exame oral | Exame oral | 0,55 |
+| Análise curricular | Análise curricular | 0,30 |
+| Correção de prova discursiva | Correção de prova discursiva | 0,10 |
+| Elaboração de questão de prova | Elaboração de questão de prova | 0,10 |
+| Julgamento de recurso | Julgamento de recurso | 0,10 |
+| Prova prática | Prova prática | 0,55 |
+| Análise crítica de questão de prova | Análise crítica de questão de prova | 0,10 |
 
 c) Logística de preparação e de realização de curso, de concurso público ou de exame vestibular - planejamento, coordenação, supervisão ou execução
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>Encargo correspondente</p></td>      <td rowspan="1" colspan="1"><p>% para pagamento da GECC na Funai</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Planejamento</p></td>      <td rowspan="1" colspan="1"><p>Gestor de curso</p></td>      <td rowspan="1" colspan="1"><p>0,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>0,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisão</p></td>      <td rowspan="1" colspan="1"><p>Supervisor</p></td>      <td rowspan="1" colspan="1"><p>0,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Execução</p></td>      <td rowspan="1" colspan="1"><p>Apoio</p></td>      <td rowspan="1" colspan="1"><p>0,30</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADE | Encargo correspondente | % para pagamento da GECC na Funai |
+| --- | --- | --- |
+| Planejamento | Gestor de curso | 0,60 |
+| Coordenação | Coordenador | 0,50 |
+| Supervisão | Supervisor | 0,40 |
+| Execução | Apoio | 0,30 |
 
 d) Aplicação, fiscalização ou supervisão de prova de exame vestibular ou de concurso público
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>Encargo/atividade correspondente</p></td>      <td rowspan="1" colspan="1"><p>% para pagamento da GECC na Funai</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aplicação</p></td>      <td rowspan="1" colspan="1"><p>Aplicação ou aplicador</p></td>      <td rowspan="1" colspan="1"><p>0,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fiscalização</p></td>      <td rowspan="1" colspan="1"><p>Fiscal</p></td>      <td rowspan="1" colspan="1"><p>0,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisão</p></td>      <td rowspan="1" colspan="1"><p>Supervisão ou supervisor</p></td>      <td rowspan="1" colspan="1"><p>0,50</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADE | Encargo/atividade correspondente | % para pagamento da GECC na Funai |
+| --- | --- | --- |
+| Aplicação | Aplicação ou aplicador | 0,10 |
+| Fiscalização | Fiscal | 0,40 |
+| Supervisão | Supervisão ou supervisor | 0,50 |
 
 ## ANEXO II — AUTORIZAÇÃO PARA COMPENSAÇÃO DE HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>AUTORIZAÇÃO PARA AUSÊNCIA E COMPENSAÇÃO DE HORAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Matrícula:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo efetivo:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Cargo/Função:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de lotação</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Unidade de exercício:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Órgão de origem:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação:</p></td>      <td rowspan="1" colspan="5"><p><em>(curso ou outra ação de capacitação a ser ministrada)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="3"><p>Carga horária:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">AUTORIZAÇÃO PARA AUSÊNCIA E COMPENSAÇÃO DE HORAS</td></tr>
+<tr><td>Nome:</td><td></td><td>Matrícula:</td><td></td><td>CPF:</td><td></td></tr>
+<tr><td>Cargo efetivo:</td><td></td><td>Cargo/Função:</td><td colspan="3"></td></tr>
+<tr><td>Unidade de lotação</td><td></td><td>Unidade de exercício:</td><td></td><td>Órgão de origem:</td><td></td></tr>
+<tr><td>Ação:</td><td colspan="5"><em>(curso ou outra ação de capacitação a ser ministrada)</em></td></tr>
+<tr><td>Período:</td><td></td><td colspan="3">Carga horária:</td><td></td></tr>
+</table>
 
 Solicito autorização para ausentar-me do trabalho para realizar a ação de capacitação acima descrita, pelo período abaixo discriminado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="2"><p>Horário</p></td>      <td rowspan="1" colspan="1"><p>Quantidade (horas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Início</p></td>      <td rowspan="1" colspan="1"><p>Fim</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dd/mm/aaaa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dd/mm/aaaa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dd/mm/aaaa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dd/mm/aaaa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dd/mm/aaaa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dd/mm/aaaa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dd/mm/aaaa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL DE HORAS DE AUSÊNCIA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Data</td><td colspan="2">Horário</td><td>Quantidade (horas)</td></tr>
+<tr><td></td><td>Início</td><td>Fim</td><td></td></tr>
+<tr><td>dd/mm/aaaa</td><td></td><td></td><td></td></tr>
+<tr><td>dd/mm/aaaa</td><td></td><td></td><td></td></tr>
+<tr><td>dd/mm/aaaa</td><td></td><td></td><td></td></tr>
+<tr><td>dd/mm/aaaa</td><td></td><td></td><td></td></tr>
+<tr><td>dd/mm/aaaa</td><td></td><td></td><td></td></tr>
+<tr><td>dd/mm/aaaa</td><td></td><td></td><td></td></tr>
+<tr><td>dd/mm/aaaa</td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">TOTAL DE HORAS DE AUSÊNCIA</td><td></td></tr>
+</table>
 
 Informo ainda que a compensação das horas não trabalhadas ocorrerá na forma apresentada no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="2"><p>Horário</p></td>      <td rowspan="1" colspan="1"><p>Quantidade (horas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Início</p></td>      <td rowspan="1" colspan="1"><p>Fim</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dd/mm/aaaa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dd/mm/aaaa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dd/mm/aaaa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dd/mm/aaaa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dd/mm/aaaa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dd/mm/aaaa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dd/mm/aaaa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL DE HORAS A COMPENSAR</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Data</td><td colspan="2">Horário</td><td>Quantidade (horas)</td></tr>
+<tr><td></td><td>Início</td><td>Fim</td><td></td></tr>
+<tr><td>dd/mm/aaaa</td><td></td><td></td><td></td></tr>
+<tr><td>dd/mm/aaaa</td><td></td><td></td><td></td></tr>
+<tr><td>dd/mm/aaaa</td><td></td><td></td><td></td></tr>
+<tr><td>dd/mm/aaaa</td><td></td><td></td><td></td></tr>
+<tr><td>dd/mm/aaaa</td><td></td><td></td><td></td></tr>
+<tr><td>dd/mm/aaaa</td><td></td><td></td><td></td></tr>
+<tr><td>dd/mm/aaaa</td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">TOTAL DE HORAS A COMPENSAR</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DECLARAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Com base na solicitação acima, declaro que:</p><p>i) tenho ciência de todas as obrigações administrativas decorrentes da legislação de capacitação da Funai e da legislação infraconstitucional de regência (Lei nº 8.112, de 1990, Decreto nº 6.114, de 2007, Decreto nº 9.991, de 2019, Instrução Normativa nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>201/2019/ME e demais), consequentes da percepção da Gratificação por Encargo de Curso ou Concurso (GECC);</p><p>ii) tenho ciência de que caso não efetue a compensação de horas no prazo máximo estipulado em Lei, deverei ressarcir ao erário o proporcional às horas restantes; e</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>iii) tenho ciência de que deverei apresentar à Administração, no prazo máximo de 05 (cinco) dias úteis após a realização das atividades ensejadoras do pagamento de GECC, o relatório das atividades de instrutoria desenvolvidas.</p></td>     </tr>    </tbody>   </table>
+DECLARAÇÃO
+
+Com base na solicitação acima, declaro que:
+
+i) tenho ciência de todas as obrigações administrativas decorrentes da legislação de capacitação da Funai e da legislação infraconstitucional de regência (Lei nº 8.112, de 1990, Decreto nº 6.114, de 2007, Decreto nº 9.991, de 2019, Instrução Normativa nº
+
+201/2019/ME e demais), consequentes da percepção da Gratificação por Encargo de Curso ou Concurso (GECC);
+
+ii) tenho ciência de que caso não efetue a compensação de horas no prazo máximo estipulado em Lei, deverei ressarcir ao erário o proporcional às horas restantes; e
+
+iii) tenho ciência de que deverei apresentar à Administração, no prazo máximo de 05 (cinco) dias úteis após a realização das atividades ensejadoras do pagamento de GECC, o relatório das atividades de instrutoria desenvolvidas.
 
 De acordo com a demanda, ratifico a proposta e autorizo a participação do(a) servidor(a) na(s) ação(ões) acima descrita(s).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>CHEFIA IMEDIATA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Cargo/Função:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Unidade:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">CHEFIA IMEDIATA</td></tr>
+<tr><td>Nome:</td><td colspan="3"></td></tr>
+<tr><td>Matrícula:</td><td></td><td>Cargo/Função:</td><td></td></tr>
+<tr><td>Órgão:</td><td></td><td>Unidade:</td><td></td></tr>
+</table>
 
 (O formulário deverá conter as assinaturas eletrônicas do(a) servidor(a) e da chefia imediata)
 
@@ -261,11 +341,28 @@ De acordo com a demanda, ratifico a proposta e autorizo a participação do(a) s
 
 Pela presente Declaração de Execução de Atividades, eu:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="3"><p></p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo Efetivo</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Cargo/Função</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Órgão de origem</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de lotação</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p>Unidade de exercício</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nome</td><td colspan="3"></td><td>Matrícula</td><td colspan="2"></td></tr>
+<tr><td>Cargo Efetivo</td><td></td><td>Cargo/Função</td><td colspan="2"></td><td>Órgão de origem</td><td></td></tr>
+<tr><td>Unidade de lotação</td><td colspan="2"></td><td colspan="2">Unidade de exercício</td><td colspan="2"></td></tr>
+</table>
 
 Declaro ter participado, neste exercício, das seguintes atividades relacionadas a curso, concurso público ou exame vestibular, previstas no art. 76-A da Lei n° 8.112, de 11 de dezembro de 1990, e no Decreto nº 6.114, de 15 de maio de 2007:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Horas trabalhadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DE HORAS TRABALHADAS NO ANO EM CURSO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Atividades</td><td>Instituição</td><td>Horas trabalhadas</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="2">TOTAL DE HORAS TRABALHADAS NO ANO EM CURSO</td><td></td></tr>
+</table>
 
 Declaro ainda, sob minha inteira responsabilidade, serem exatas e verdadeiras as informações aqui prestadas, sob pena de responsabilidades administrativa, civil e penal.
 
@@ -273,14 +370,35 @@ Declaro ainda, sob minha inteira responsabilidade, serem exatas e verdadeiras as
 
 ## ANEXO IV — RELATÓRIO DE ATIVIDADE DE INSTRUTORIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="3"><p></p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo Efetivo</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Cargo/Função</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Órgão de origem</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de lotação</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p>Unidade de exercício</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nome</td><td colspan="3"></td><td>Matrícula</td><td colspan="2"></td></tr>
+<tr><td>Cargo Efetivo</td><td></td><td>Cargo/Função</td><td colspan="2"></td><td>Órgão de origem</td><td></td></tr>
+<tr><td>Unidade de lotação</td><td colspan="2"></td><td colspan="2">Unidade de exercício</td><td colspan="2"></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>RELATÓRIO DE ATIVIDADES DESENVOLVIDAS<em>(descreva as atividades desenvolvidas em cada dia)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| DATA | RELATÓRIO DE ATIVIDADES DESENVOLVIDAS*(descreva as atividades desenvolvidas em cada dia)* |
+| --- | --- |
 
 (O formulário deverá conter a assinatura eletrônica do(a) servidor(a))
 
 ## ANEXO V — Termo de Entrega e Recebimento de Material DIDÁTICO/MULTIMÍDIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="3"><p></p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo Efetivo</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Cargo/Função</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Órgão de origem</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de lotação</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p>Unidade de exercício</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nome</td><td colspan="3"></td><td>Matrícula</td><td colspan="2"></td></tr>
+<tr><td>Cargo Efetivo</td><td></td><td>Cargo/Função</td><td colspan="2"></td><td>Órgão de origem</td><td></td></tr>
+<tr><td>Unidade de lotação</td><td colspan="2"></td><td colspan="2">Unidade de exercício</td><td colspan="2"></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso de referência</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Carga horária do curso</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Material entregue</p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>( )</p><p>Didático</p></td>      <td rowspan="1" colspan="1"><p>( ) texto</p><p>( ) apostila</p><p>( ) exercícios</p></td>      <td rowspan="1" colspan="1"><p>( )</p><p>Multimídia</p></td>      <td rowspan="1" colspan="1"><p>( ) organização, produção e interpretação de roteiros</p><p>( ) produção audiovisual</p><p>( ) produção de objetos de aprendizagem e de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>( ) concepção de atividades práticas</p><p>( ) provas, exames e afins</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>interatividade</p><p>( ) edição de imagens e sons</p><p>( ) design gráfico, animação, gamificação e atividades afins.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Características do material</p></td>      <td rowspan="1" colspan="4"><p>Descreva nesse campo as principais características do material, tais como: se é texto, apostila, exercícios, atividades práticas, provas, exames e afins, editor utilizado (Word ou Libre Office Write), extensão (rtf., doc., odt. ), fonte utilizada e tamanho (Times New Romam ou Arial, tamanho 12), espaçamento, quantidade de páginas, se possui ilustrações, tabelas, gráficos, plataformas e programas utilizados, etc</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Forma de entrega</p></td>      <td rowspan="1" colspan="4"><p>( ) virtual - envio de e-mail para a Codep</p><p>( ) presencial - entregue pessoalmente na Codep</p><p>( ) digital - pendrive, armazenamento em nuvem, etc</p><p>( ) outros - especificar:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>CLÁUSULAS DO TERMO</p><p>Cláusula Primeira - Declaro que a obra, objeto desta cessão, é de minha exclusiva autoria e é uma obra inédita, responsabilizando-me por eventuais questionamentos judiciais ou extrajudiciais em decorrência de sua divulgação.</p><p>Parágrafo único - Por inédita entende-se a obra autoral que não foi cedida, anteriormente, a qualquer título para outro titular, e que não foi publicada ou utilizada (na forma como ora é</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>apresentada) por outra pessoa que não o seu próprio autor.</p><p>Cláusula Segunda - Declaro, na condição de proprietário/proprietária dos direitos autorais do conteúdo especificado neste termo, que cedo os Direitos Autorais à Fundação Nacional do Índio que poderá fazer uso do referido conteúdo, bem como alterações que porventura considerar necessárias e pelo tempo que lhe convier.</p><p>Parágrafo único. Esta cessão, acordada neste documento, é de caráter irrevogável e irretratável, com base na Lei nº 9.610, de 19 de fevereiro de 1998 e na legislação civil aplicável à espécie.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Cláusula Terceira - Este instrumento vigorará pelo prazo de um ano, contado da data de sua assinatura, período no qual o elaborador ficará à disposição para dirimir dúvidas de conteúdo, revisar e/ou atualizar o material, a pedido da Codep.</p><p>Parágrafo único. As atividades de revisão e/ou atualização do material realizadas no período de vigência do Termo não ensejarão pagamento de GECC</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Curso de referência</td><td colspan="2"></td><td>Carga horária do curso</td><td></td></tr>
+<tr><td>Material entregue</td><td>( )<br>Didático</td><td>( ) texto<br>( ) apostila<br>( ) exercícios</td><td>( )<br>Multimídia</td><td>( ) organização, produção e interpretação de roteiros<br>( ) produção audiovisual<br>( ) produção de objetos de aprendizagem e de</td></tr>
+<tr><td></td><td></td><td>( ) concepção de atividades práticas<br>( ) provas, exames e afins</td><td></td><td>interatividade<br>( ) edição de imagens e sons<br>( ) design gráfico, animação, gamificação e atividades afins.</td></tr>
+<tr><td>Características do material</td><td colspan="4">Descreva nesse campo as principais características do material, tais como: se é texto, apostila, exercícios, atividades práticas, provas, exames e afins, editor utilizado (Word ou Libre Office Write), extensão (rtf., doc., odt. ), fonte utilizada e tamanho (Times New Romam ou Arial, tamanho 12), espaçamento, quantidade de páginas, se possui ilustrações, tabelas, gráficos, plataformas e programas utilizados, etc</td></tr>
+<tr><td>Forma de entrega</td><td colspan="4">( ) virtual - envio de e-mail para a Codep<br>( ) presencial - entregue pessoalmente na Codep<br>( ) digital - pendrive, armazenamento em nuvem, etc<br>( ) outros - especificar:</td></tr>
+<tr><td colspan="5">CLÁUSULAS DO TERMO<br>Cláusula Primeira - Declaro que a obra, objeto desta cessão, é de minha exclusiva autoria e é uma obra inédita, responsabilizando-me por eventuais questionamentos judiciais ou extrajudiciais em decorrência de sua divulgação.<br>Parágrafo único - Por inédita entende-se a obra autoral que não foi cedida, anteriormente, a qualquer título para outro titular, e que não foi publicada ou utilizada (na forma como ora é</td></tr>
+<tr><td colspan="5">apresentada) por outra pessoa que não o seu próprio autor.<br>Cláusula Segunda - Declaro, na condição de proprietário/proprietária dos direitos autorais do conteúdo especificado neste termo, que cedo os Direitos Autorais à Fundação Nacional do Índio que poderá fazer uso do referido conteúdo, bem como alterações que porventura considerar necessárias e pelo tempo que lhe convier.<br>Parágrafo único. Esta cessão, acordada neste documento, é de caráter irrevogável e irretratável, com base na Lei nº 9.610, de 19 de fevereiro de 1998 e na legislação civil aplicável à espécie.</td></tr>
+<tr><td colspan="5">Cláusula Terceira - Este instrumento vigorará pelo prazo de um ano, contado da data de sua assinatura, período no qual o elaborador ficará à disposição para dirimir dúvidas de conteúdo, revisar e/ou atualizar o material, a pedido da Codep.<br>Parágrafo único. As atividades de revisão e/ou atualização do material realizadas no período de vigência do Termo não ensejarão pagamento de GECC</td></tr>
+</table>

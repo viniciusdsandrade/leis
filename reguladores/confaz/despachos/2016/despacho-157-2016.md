@@ -27,14 +27,23 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>AUTOCOM INFORMATICA-SIS E AUT EIRELI - EPP</p> </td> <td> <p>80.449.374/0001-28</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1562016, nomeALL Commerce ECF, versão: 05.00.00, código MD5:</p> <p>EA9BA563F9E5191E8B9C0018EC85E967 *PAFECF</p> </td> </tr><tr><td> <p>INGRESSO.COM LTDA</p> </td> <td> <p>00.860.640/0001-71</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1522016R1, nome: Arena, versão: 02.23.14.0, código MD5:</p> <p>A4230AC134FDCA22124F169E632CD047 * INGRESSO.PDV.UI</p> </td> </tr><tr><td> <p>INTUICTIVE SISTEMAS LTDA</p> </td> <td> <p>03.548.819/0001-86</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1382016, nome: Intuictive, versão: 3.066, código MD5: 989F959A7F4D8DBF03400396BE5AB71F *INTLOGON.FMX</p> </td> </tr><tr><td> <p>OLDX SISTEMAS CORPORATIVOS LTDA EPP</p> </td> <td> <p>15.519.365/0001-02</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1482016, nome: Smart PDV, versão: 1.0.0, código MD5:</p> <p>BC28C5ABE9A102E359A1F00F65EF4E7D *SMART_PDV.JAR</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| AUTOCOM INFORMATICA-SIS E AUT EIRELI - EPP | 80.449.374/0001-28 | Laudo de Análise Funcional PAF-ECF número: POL1562016, nomeALL Commerce ECF, versão: 05.00.00, código MD5:<br>EA9BA563F9E5191E8B9C0018EC85E967 \*PAFECF |
+| INGRESSO.COM LTDA | 00.860.640/0001-71 | Laudo de Análise Funcional PAF-ECF número: POL1522016R1, nome: Arena, versão: 02.23.14.0, código MD5:<br>A4230AC134FDCA22124F169E632CD047 \* INGRESSO.PDV.UI |
+| INTUICTIVE SISTEMAS LTDA | 03.548.819/0001-86 | Laudo de Análise Funcional PAF-ECF número: POL1382016, nome: Intuictive, versão: 3.066, código MD5: 989F959A7F4D8DBF03400396BE5AB71F \*INTLOGON.FMX |
+| OLDX SISTEMAS CORPORATIVOS LTDA EPP | 15.519.365/0001-02 | Laudo de Análise Funcional PAF-ECF número: POL1482016, nome: Smart PDV, versão: 1.0.0, código MD5:<br>BC28C5ABE9A102E359A1F00F65EF4E7D \*SMART\_PDV.JAR |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>EDUARDO MARCOS DE BONA</p> </td> <td> <p>95.059.390/0001-81</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PRS0212016, nome:</p> <p>GPAF, versão: 4.5, código MD5:</p> <p>cb2f59baa28dd3ef5842d5add8c7719b *GPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EDUARDO MARCOS DE BONA | 95.059.390/0001-81 | Laudo de Análise Funcional PAF-ECF número: PRS0212016, nome:<br>GPAF, versão: 4.5, código MD5:<br>cb2f59baa28dd3ef5842d5add8c7719b \*GPAF |
 
 3\. Fundação Instituto Nacional de Telecomunicações – INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>RJ CONSULTORES E INFORMÁTICA LTDA</p> </td> <td> <p>00.073.778/0001-20</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0142016, nome: TOTAL BUS, versão:</p> <p>2.0.0, código MD5:</p> <p>F315C16FC27303FE66C6A1286D5E930A</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RJ CONSULTORES E INFORMÁTICA LTDA | 00.073.778/0001-20 | Laudo de Análise Funcional PAF-ECF número: INA0142016, nome: TOTAL BUS, versão:<br>2.0.0, código MD5:<br>F315C16FC27303FE66C6A1286D5E930A |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64572/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64572/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64572"
-sha256_texto: "ac080e5199f0b9118cf7d543deb634c13958b78e6e62313f6b95cac3ca548af3"
+sha256_texto: "b2512553a2da1a96e82bb8740a9fd68fd15abfdd27e3fc97292d2ad9de8c383b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 16, de 26 de maio de 2015
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuiç�
 
 **Art. 1º** - Excluir do Regime Especial Unificado de Arrecadação de Tributos e Contribuições Devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), a pessoa jurídica a seguir identificada, nos termos do inciso X do artigo 29 da Lei Complementar nº 123/2006, por ter sido verificado que as aquisições das mercadorias para comercialização efetuadas no mês de Jan/2011 foram superiores a 80% dos ingressos dos recursos no mesmo mês, conforme constatado no processo administrativo nº 15983.720025/2015-79:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>F.  			F. L. COMÉRCIO, INSTALAÇÃO E MANUNTENÇÃO  			DE AR-CONDICIONADO LTDA ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>07.583.036/0001-94</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | F. F. L. COMÉRCIO, INSTALAÇÃO E MANUNTENÇÃO DE AR-CONDICIONADO LTDA ME |
+| --- | --- |
+| CNPJ | 07.583.036/0001-94 |
 
 **Art. 2º** - Os efeitos da exclusão dar-se-ão a partir de dia 01/01/2011, impedindo nova opção pelo Simples Nacional pelos 3 (três) anos-calendário subsequentes, conforme o disposto no § 1º artigo 29, da Lei Complementar nº 123/2006 e no artigo 76, inciso IV, alínea “i”, da Resolução Comitê Gestor do Simples Nacional nº 94, de 29 de novembro de 2011.
 

@@ -27,7 +27,9 @@ O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 BAHIA
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td></tr><tr><td><p>5</p></td><td><p>EISA - EMPRESA INTERAGRÍCOLA S/A</p></td><td><p>62.356.878/0019-40</p></td></tr></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 5 | EISA - EMPRESA INTERAGRÍCOLA S/A | 62.356.878/0019-40 |
 
 "
 

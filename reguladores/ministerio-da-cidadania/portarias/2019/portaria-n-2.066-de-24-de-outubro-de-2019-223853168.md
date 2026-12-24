@@ -35,4 +35,12 @@ WELINGTON COIMBRA
 
 ALTERAÇÕES DO QUADRO DEMONSTRATIVO DE CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DO MINISTÉRIO DA CIDADANIA
 
-<table><tr></tr><tr><td><p>DE</p></td><td><p>PARA</p></td></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO</p></td><td><p>DENOMINAÇÃO</p></td><td><p>DAS/FCPE/FG</p></td><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO</p></td><td><p>DENOMINAÇÃO</p></td><td><p>DAS/FCPE/FG</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>SECRETARIA-EXECUTIVA</p></td><td></td><td></td><td></td><td><p>SECRETARIA-EXECUTIVA</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>SUBSECRETARIA DE PLANEJAMENTO, ORÇAMENTO E GOVERNANÇA</p></td><td></td><td></td><td></td><td><p>SUBSECRETARIA DE PLANEJAMENTO, ORÇAMENTO E GOVERNANÇA</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td><td></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>FCPE 102.4</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>SECRETARIA DE GESTÃO DE FUNDOS E TRANSFERÊNCIAS</p></td><td></td><td></td><td><p></p></td><td><p>SECRETARIA DE GESTÃO DE FUNDOS E TRANSFERÊNCIAS</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>DIRETORIA-EXECUTIVA DO FUNDO NACIONAL DE CULTURA</p></td><td></td><td></td><td></td><td><p>DIRETORIA-EXECUTIVA DO FUNDO NACIONAL DE CULTURA</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>FCPE 102.4</p></td><td><p></p></td><td><p>1</p></td><td><p>Assessor</p></td><td><p>DAS 102.4</p></td></tr></table>
+| DE | PARA |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE | CARGO/FUNÇÃO | DENOMINAÇÃO | DAS/FCPE/FG | UNIDADE | CARGO/FUNÇÃO | DENOMINAÇÃO | DAS/FCPE/FG |
+| SECRETARIA-EXECUTIVA |  |  |  | SECRETARIA-EXECUTIVA |  |  |  |
+| SUBSECRETARIA DE PLANEJAMENTO, ORÇAMENTO E GOVERNANÇA |  |  |  | SUBSECRETARIA DE PLANEJAMENTO, ORÇAMENTO E GOVERNANÇA |  |  |  |
+|  | 1 | Assessor | DAS 102.4 |  | 1 | Assessor | FCPE 102.4 |
+| SECRETARIA DE GESTÃO DE FUNDOS E TRANSFERÊNCIAS |  |  |  | SECRETARIA DE GESTÃO DE FUNDOS E TRANSFERÊNCIAS |  |  |  |
+| DIRETORIA-EXECUTIVA DO FUNDO NACIONAL DE CULTURA |  |  |  | DIRETORIA-EXECUTIVA DO FUNDO NACIONAL DE CULTURA |  |  |  |
+|  | 1 | Assessor | FCPE 102.4 |  | 1 | Assessor | DAS 102.4 |

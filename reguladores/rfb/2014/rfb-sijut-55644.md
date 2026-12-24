@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55644/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55644/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55644"
-sha256_texto: "45c808d679101911a002acb7db636c2f672658dc46c24bd1c51350044fc68b7b"
+sha256_texto: "22d111c75d999b4df2e86a021f1faa9c981fb5b664c6b41107283d226eb4b035"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 55, de 27 de agosto de 2014
@@ -27,7 +27,13 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das atribuições
 
 **Art. 2º** Vincular a concessão aos projetos descritos abaixo:
 
-<table>  	<col>  	<col>  	<tbody>  		<tr>  			<td rowspan="2">  				<p>Projetos</p>  			</td>  			<td>  				<p>I  				– Linha de Transmissão em 500 kV, Circuito Simples  				(C1 e C2), com extensão aproximada de sessenta e sete  				quilômetros cada circuito, com origem na Subestação  				Luziânia e término na Subestação  				Brasília Leste;</p>  				<p>II  				– Linha de Transmissão em 345 kV, Circuito Simples e  				Circuito Duplo (C3) com extensão aproximada de quatorze  				quilômetros, com origem na Subestação  				Samambaia e término na Subestação</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Brasília  				Sul;</p>  				<p>III  				– Linha de Transmissão subterrânea em 230 kV,  				Circuito Simples (C3) com extensão aproximada de treze  				quilômetros e quinhentos metros, com origem na Subestação  				Brasília Sul e término na Subestação  				Brasília Geral.</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>Nº  				da Portaria de aprovação</p>  			</td>  			<td>  				<p>21,  				de 21 de janeiro de 2014</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>Setor  				de infraestrutura favorecido</p>  			</td>  			<td>  				<p>Energia  				elétrica</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>Prazo  				estimado para execução da obra</p>  			</td>  			<td>  				<p>Vinte  				e quatro meses</p>  			</td>  		</tr>  	</tbody>  </table>
+<table>
+<tr><td rowspan="2">Projetos</td><td>I – Linha de Transmissão em 500 kV, Circuito Simples (C1 e C2), com extensão aproximada de sessenta e sete quilômetros cada circuito, com origem na Subestação Luziânia e término na Subestação Brasília Leste;<br>II – Linha de Transmissão em 345 kV, Circuito Simples e Circuito Duplo (C3) com extensão aproximada de quatorze quilômetros, com origem na Subestação Samambaia e término na Subestação</td></tr>
+<tr><td>Brasília Sul;<br>III – Linha de Transmissão subterrânea em 230 kV, Circuito Simples (C3) com extensão aproximada de treze quilômetros e quinhentos metros, com origem na Subestação Brasília Sul e término na Subestação Brasília Geral.</td></tr>
+<tr><td>Nº da Portaria de aprovação</td><td>21, de 21 de janeiro de 2014</td></tr>
+<tr><td>Setor de infraestrutura favorecido</td><td>Energia elétrica</td></tr>
+<tr><td>Prazo estimado para execução da obra</td><td>Vinte e quatro meses</td></tr>
+</table>
 
 **Art. 3º** Em atendimento ao artigo 11, parágrafo 5º, da Instrução Normativa RFB nº 758/2007, alterada pela IN RFB nº 955/2009, cabe destacar que a requerente forma consórcio com a empresa PROCABLE ENERGIA E TELECOMUNICAÇÕES S.A, CNPJ nº 02.513.112/0001-71.
 

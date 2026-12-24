@@ -27,6 +27,11 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Priscila Costa Rezende</p></td>      <td rowspan="1" colspan="1"><p>9,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Eliziane Silva Vieira</p></td>      <td rowspan="1" colspan="1"><p>9,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Sunshine de Avila Simas</p></td>      <td rowspan="1" colspan="1"><p>8,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Paula Brando de Medeiros</p></td>      <td rowspan="1" colspan="1"><p>8,42</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Priscila Costa Rezende | 9,39 |
+| 2º | Eliziane Silva Vieira | 9,17 |
+| 3º | Sunshine de Avila Simas | 8,96 |
+| 4º | Paula Brando de Medeiros | 8,42 |
 
 ELIETE WARQUEN BAHIA COSTA

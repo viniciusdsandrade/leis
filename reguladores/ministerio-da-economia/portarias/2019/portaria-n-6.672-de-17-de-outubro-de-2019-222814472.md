@@ -31,8 +31,34 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td></tr><tr><td><p>UNIDADE: 24201 - Conselho Nacional de Desenvolvimento Científico e Tecnológico</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2021</p></td><td><p>Ciência, Tecnologia e Inovação</p></td><td><p>156.957.523</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>19 571</p></td><td><p>2021 00LV</p></td><td><p>Formação, Capacitação e Expansão de Pessoal Qualificado em Ciência, Tecnologia e Inovação</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>156.957.523</p></td></tr><tr><td><p>19 571</p></td><td><p>2021 00LV 0001</p></td><td><p>Formação, Capacitação e Expansão de Pessoal Qualificado em Ciência, Tecnologia e Inovação - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>156.957.523</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>121</p></td><td><p>156.957.523</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>156.957.523</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>156.957.523</p><p></p></td></tr></table>
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 24201 - Conselho Nacional de Desenvolvimento Científico e Tecnológico |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2021 | Ciência, Tecnologia e Inovação | 156.957.523 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 19 571 | 2021 00LV | Formação, Capacitação e Expansão de Pessoal Qualificado em Ciência, Tecnologia e Inovação |  |  |  |  |  |  | 156.957.523 |
+| 19 571 | 2021 00LV 0001 | Formação, Capacitação e Expansão de Pessoal Qualificado em Ciência, Tecnologia e Inovação - Nacional |  |  |  |  |  |  | 156.957.523 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 121 | 156.957.523 |
+| TOTAL - FISCAL | 156.957.523 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 156.957.523 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25917 - Fundo do Regime Geral de Previdência Social</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2061</p></td><td><p>Previdência Social</p></td><td><p>156.957.523</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E82</p></td><td><p>Benefícios Previdenciários Rurais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>156.957.523</p></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E82 0001</p></td><td><p>Benefícios Previdenciários Rurais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>156.957.523</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>154</p></td><td><p>156.957.523</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>156.957.523</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>156.957.523</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25917 - Fundo do Regime Geral de Previdência Social |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2061 | Previdência Social | 156.957.523 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 271 | 2061 0E82 | Benefícios Previdenciários Rurais |  |  |  |  |  |  | 156.957.523 |
+| 09 271 | 2061 0E82 0001 | Benefícios Previdenciários Rurais - Nacional |  |  |  |  |  |  | 156.957.523 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 154 | 156.957.523 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 156.957.523 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 156.957.523 |  |  |  |  |  |  |  |  |

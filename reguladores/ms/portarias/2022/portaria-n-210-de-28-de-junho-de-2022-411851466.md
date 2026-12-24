@@ -41,7 +41,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT 3 51 12 SC 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II -Denominação: Associação Hospitalar Lenoir Vargas Ferreira/ Hospital Regional do Oeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 02.122.913./0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 2537788</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Rua Florianópolis, nº 1.448 - E, Bairro: Santa Maria , Chapecó/SC, CEP: 89.812-150.</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT 3 51 12 SC 02
+
+II -Denominação: Associação Hospitalar Lenoir Vargas Ferreira/ Hospital Regional do Oeste
+
+III - CNPJ: 02.122.913./0001-06
+
+IV - CNES: 2537788
+
+V - Endereço: Rua Florianópolis, nº 1.448 - E, Bairro: Santa Maria , Chapecó/SC, CEP: 89.812-150.
 
 **Art. 2°** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos.
 

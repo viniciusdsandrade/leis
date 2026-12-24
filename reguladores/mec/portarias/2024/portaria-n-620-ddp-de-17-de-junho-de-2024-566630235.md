@@ -29,10 +29,17 @@ Nº de Vagas: 01 (uma)
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Costa Vianna Mucciolo</p></td>      <td rowspan="1" colspan="1"><p>9,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Gabriel de Freitas Gimenes</p></td>      <td rowspan="1" colspan="1"><p>8,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Willamys da Costa Melo</p></td>      <td rowspan="1" colspan="1"><p>8,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Benilde da Silva Portuguez</p></td>      <td rowspan="1" colspan="1"><p>7,98</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Daniel Costa Vianna Mucciolo | 9,12 |
+| 2º | Gabriel de Freitas Gimenes | 8,78 |
+| 3º | Willamys da Costa Melo | 8,11 |
+| 4º | Benilde da Silva Portuguez | 7,98 |
 
 Lista de pessoas candidatas negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Benilde da Silva Portuguez</p></td>      <td rowspan="1" colspan="1"><p>7,98</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Benilde da Silva Portuguez | 7,98 |
 
 CARLA CERDOTE DA SILVA

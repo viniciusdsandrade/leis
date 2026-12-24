@@ -23,7 +23,9 @@ O SECRETÁRIO DE ORÇAMENTO FEDERAL, substituto, no uso das atribuições estabe
 
 **Art. 1º** Incluir, na alínea "a" do Anexo II da Portaria SOF/ME nº 14.956, de 21 de dezembro de 2021, a seguinte Fonte/Destinação de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>140</p></td>      <td rowspan="1" colspan="1"><p>Recursos para a implementação de ações relacionadas ao modal aéreo e para o incremento do turismo</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 140 | Recursos para a implementação de ações relacionadas ao modal aéreo e para o incremento do turismo |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se os seus efeitos a partir de 26 de junho de 2024.
 

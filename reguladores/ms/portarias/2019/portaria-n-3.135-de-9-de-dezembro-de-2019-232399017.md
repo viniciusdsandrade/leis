@@ -39,4 +39,10 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td><td><p>PEDIDO</p></td><td><p>IMPACTO FINANCEIRO POR MÊS</p></td></tr><tr><td><p>310620</p></td><td><p>MG</p></td><td><p>BELO HORIZONTE</p></td><td><p>6753108</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td><td><p>ALTERAÇÃO DE TIPO II PARA III</p></td><td><p>R$ 8.250,00</p></td></tr><tr><td><p>317010</p></td><td><p>MG</p></td><td><p>UBERABA</p></td><td><p>2195585</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>ALTERAÇÃO DE TIPO I PARA II</p></td><td><p>R$ 2.750,00</p></td></tr><tr><td><p>420200</p></td><td><p>SC</p></td><td><p>BALNEÁRIO CAMBORIÚ</p></td><td><p>3566080</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td><td><p>ALTERAÇÃO DE TIPO II PARA III</p></td><td><p>R$ 8.250,00</p></td></tr><tr><td><p>354390</p></td><td><p>SP</p></td><td><p>RIO CLARO</p></td><td><p>2033194</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td><td><p>ALTERAÇÃO DE TIPO II PARA III</p></td><td><p>R$ 8.250,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>R$ 27.500,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO | PEDIDO | IMPACTO FINANCEIRO POR MÊS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 310620 | MG | BELO HORIZONTE | 6753108 | 2 | MUNICIPAL | ALTERAÇÃO DE TIPO II PARA III | R$ 8.250,00 |
+| 317010 | MG | UBERABA | 2195585 | 1 | MUNICIPAL | ALTERAÇÃO DE TIPO I PARA II | R$ 2.750,00 |
+| 420200 | SC | BALNEÁRIO CAMBORIÚ | 3566080 | 2 | MUNICIPAL | ALTERAÇÃO DE TIPO II PARA III | R$ 8.250,00 |
+| 354390 | SP | RIO CLARO | 2033194 | 2 | MUNICIPAL | ALTERAÇÃO DE TIPO II PARA III | R$ 8.250,00 |
+| TOTAL | 4 | - | - | - | R$ 27.500,00 |  |  |

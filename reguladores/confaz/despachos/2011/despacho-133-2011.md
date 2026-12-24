@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 Sociedade Goiana de Cultura - UCG
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Mac’Sistem  Equipamentos e Máquinas para Escritário Ltda       </p><p></p>               </td>    <td>     <p>             03.880.267/0001-09       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número UCG0072011, nome: SyMAC PAF PDV,  versão: 4.1, código MD-5: 16EED67DF6D964BA1373D1D998E21141       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Mac’Sistem Equipamentos e Máquinas para Escritário Ltda | 03.880.267/0001-09 | Laudo de Análise Funcional de PAF-ECF número UCG0072011, nome: SyMAC PAF PDV, versão: 4.1, código MD-5: 16EED67DF6D964BA1373D1D998E21141 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

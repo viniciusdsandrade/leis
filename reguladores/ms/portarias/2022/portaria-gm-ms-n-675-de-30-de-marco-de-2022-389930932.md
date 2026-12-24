@@ -43,4 +43,9 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO NUP-SEI</p></td>      <td rowspan="1" colspan="1"><p>SAIPS</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>AMAZÔNIA LEGAL</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL DO CUSTEIO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>355090</p></td>      <td rowspan="1" colspan="1"><p>SÃO SIMÃO</p></td>      <td rowspan="1" colspan="1"><p>7253028</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>25000.052920/2019-52</p></td>      <td rowspan="1" colspan="1"><p>145501</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 105.528,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 105.528,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td><td>DESCRIÇÃO</td><td>PROCESSO NUP-SEI</td><td>SAIPS</td><td>GESTÃO</td><td>AMAZÔNIA LEGAL</td><td>CÓDIGO E DESCRIÇÃO DO INCENTIVO</td><td>VALOR ANUAL DO CUSTEIO (R$)</td></tr>
+<tr><td>SP</td><td>355090</td><td>SÃO SIMÃO</td><td>7253028</td><td>USB</td><td>25000.052920/2019-52</td><td>145501</td><td>MUNICIPAL</td><td>NÃO</td><td>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS</td><td>R$ 105.528,00</td></tr>
+<tr><td colspan="10">TOTAL</td><td>R$ 105.528,00</td></tr>
+</table>

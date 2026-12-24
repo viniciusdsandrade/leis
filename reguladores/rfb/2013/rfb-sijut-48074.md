@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48074/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48074/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48074"
-sha256_texto: "065b8a43fd6eb9692016cec02515a591894670efaeaa6a38f5a3af13775bcc48"
+sha256_texto: "c34942ffc5bd55b20972590018dd1cbb290b3760f6007cd38d19c5f698ef8637"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 31, de 22 de novembro de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SÃO BERNARDO DO CAMPO, SP, no uso da
 
 **Art. 1º** - Autorizado o fornecimento de 9.600 (nove mil e seiscentos) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9729-14, Tipo UÍSQUE, Cor AMARELO, para os produtos e quantidades a seguir especificados:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO </p>    </td>    <td>    <p>QUANT. CAIXAS</p>    </td>    <td>    <p>QUANT. UNIDADES</p>    </td>   </tr>   <tr>    <td>    <p>DEWAR'S WHITE LABEL SCOTCH WHISKY    </p>    </td>    <td>    <p>Caixa com 12 garrafas de 1 litro, 40 GL, idade até 8 anos</p>    </td>    <td>    <p>600 </p>    </td>    <td>    <p>7.200 </p>    </td>   </tr>   <tr>    <td>    <p>DEWAR'S SPECIAL RESERVE 12 YEARS    SCOTCH WHISKY</p>    </td>    <td>    <p>Caixa com 6 garrafas de 1 litro, 40 GL, idade até 12 anos</p>    </td>    <td>    <p>400 </p>    </td>    <td>    <p>2.400 </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICA DO PRODUTO | QUANT. CAIXAS | QUANT. UNIDADES |
+| --- | --- | --- | --- |
+| DEWAR'S WHITE LABEL SCOTCH WHISKY | Caixa com 12 garrafas de 1 litro, 40 GL, idade até 8 anos | 600 | 7.200 |
+| DEWAR'S SPECIAL RESERVE 12 YEARS SCOTCH WHISKY | Caixa com 6 garrafas de 1 litro, 40 GL, idade até 12 anos | 400 | 2.400 |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

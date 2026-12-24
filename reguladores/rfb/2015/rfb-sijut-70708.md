@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70708/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70708/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70708"
-sha256_texto: "b33fd14927eb54375d3a3a9cb40f99305d475d697c3d9c00aca7be2232904615"
+sha256_texto: "c348a8ddc8bd19abb018ad3f56dcd88bcc11acb4d848ba5e3a7db19e438be708"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 24, de 28 de dezembro de 2015
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERABA (MG), no uso de suas atribui�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NI-CPF</p>  		</td>  		<td>  			<p>NOME  			DO CONTRIBUINTE</p>  		</td>  		<td>  			<p>DATA  			DE INSCRIÇÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>110.627.296-09</p>  		</td>  		<td>  			<p>Carlos  			Martins Borges Junior</p>  		</td>  		<td>  			<p>07/06/2008</p>  		</td>  	</tr>  </table>
+| NI-CPF | NOME DO CONTRIBUINTE | DATA DE INSCRIÇÃO |
+| --- | --- | --- |
+| 110.627.296-09 | Carlos Martins Borges Junior | 07/06/2008 |
 
 **Art. 2º.** Atribuir ao CPF 781.078.901-59 de Carlos Martins Borges Junior a condição de ponta de cadeia do CPF que será anulado.
 

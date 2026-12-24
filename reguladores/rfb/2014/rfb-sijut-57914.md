@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57914/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57914/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57914"
-sha256_texto: "418a39cd3c7e73601ce9a91df1d7235f6b908a03be12b1ce40c624ef41865435"
+sha256_texto: "e6c456df8129ba88a5a6f276681c05e7539a7c7aad115534d1573abbcace2474"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 64, de 5 de novembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionadas, por não terem sido localizadas no endereço informado no CNPJ.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Empresa  			- Nome Empresarial</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.774.847/0001-02</p>  		</td>  		<td>  			<p>AVANTH  			INDUSTRIA E COMERCIO DE PECAS E ACESSORIOS VEICULARES LTDA - EPP</p>  		</td>  	</tr>  </table>
+| CNPJ | Empresa - Nome Empresarial |
+| --- | --- |
+| 12.774.847/0001-02 | AVANTH INDUSTRIA E COMERCIO DE PECAS E ACESSORIOS VEICULARES LTDA - EPP |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

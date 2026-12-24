@@ -41,7 +41,15 @@ TRANSPLANTE DE PÂNCREAS ISOLADO: 24.04
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 32 23 GO 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Estadual Dr. Alberto Rassi HGG - Secretaria de Estado da Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 02.529.964/0007-42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2338734</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Anhanguera, nº 4.379, Bairro: Oeste, Goiânia/GO, CEP: 74.125-015.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 32 23 GO 02
+
+I - denominação: Hospital Estadual Dr. Alberto Rassi HGG - Secretaria de Estado da Saúde
+
+II - CNPJ: 02.529.964/0007-42
+
+III - CNES: 2338734
+
+IV - endereço: Avenida Anhanguera, nº 4.379, Bairro: Oeste, Goiânia/GO, CEP: 74.125-015.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de rim e pâncreas conjugado ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ TRANSPLANTE CONJUGADO RIM E PÂNCREAS: 24.05
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 31 23 GO 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Estadual Dr. Alberto Rassi HGG - Secretaria de Estado da Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 02.529.964/0007-42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2338734</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Anhanguera, nº 4.379, Bairro: Oeste, Goiânia/GO, CEP: 74.125-015.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 31 23 GO 03
+
+I - denominação: Hospital Estadual Dr. Alberto Rassi HGG - Secretaria de Estado da Saúde
+
+II - CNPJ: 02.529.964/0007-42
+
+III - CNES: 2338734
+
+IV - endereço: Avenida Anhanguera, nº 4.379, Bairro: Oeste, Goiânia/GO, CEP: 74.125-015.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de pâncreas isolado à equipe de saúde a seguir identificada:
 
@@ -59,7 +75,23 @@ TRANSPLANTE DE PÂNCREAS ISOLADO: 24.04
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 32 23 GO 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Braulio Ludovico Martins, nefrologista, CRM 10588 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Juliana de Oliveira Barbosa, nefrologista, CRM 16209 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Afonso Lucas Oliveira Nascimento, nefrologista, CRM 15603 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Nelson Rassi, endocrinologista e metabologista, CRM 3572 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Jose Fernando Bastos Folgosi, anestesiologista, CRM 6676 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Flávio Carvalho Mendonça, cirurgião geral e urologista, CRM 9962 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Paulo Reis Esselin de Melo, cirurgião geral, CRM 9595 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Marcus Vinicius de Andrade Chalar da Silva, cirurgião geral, CRM 10406 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 32 23 GO 03
+
+I - responsável técnico: Braulio Ludovico Martins, nefrologista, CRM 10588 - GO;
+
+II - membro: Juliana de Oliveira Barbosa, nefrologista, CRM 16209 - GO;
+
+III - membro: Afonso Lucas Oliveira Nascimento, nefrologista, CRM 15603 - GO;
+
+IV - membro: Nelson Rassi, endocrinologista e metabologista, CRM 3572 - GO;
+
+V - membro: Jose Fernando Bastos Folgosi, anestesiologista, CRM 6676 - GO;
+
+VI - membro: Flávio Carvalho Mendonça, cirurgião geral e urologista, CRM 9962 - GO;
+
+VII - membro: Paulo Reis Esselin de Melo, cirurgião geral, CRM 9595 - GO;
+
+VIII - membro: Marcus Vinicius de Andrade Chalar da Silva, cirurgião geral, CRM 10406 - GO.
 
 **Art. 4º** Fica concedida autorização para realizar retirada e transplante de rim e pâncreas conjugado à equipe de saúde a seguir identificada:
 
@@ -67,7 +99,23 @@ TRANSPLANTE CONJUGADO RIM E PÂNCREAS: 24.05
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 31 23 GO 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Braulio Ludovico Martins, nefrologista, CRM 10588 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Juliana de Oliveira Barbosa, nefrologista, CRM 16209 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Afonso Lucas Oliveira Nascimento, nefrologista, CRM 15603 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Nelson Rassi, endocrinologista e metabologista, CRM 3572 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Jose Fernando Bastos Folgosi, anestesiologista, CRM 6676 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Flávio Carvalho Mendonça, cirurgião geral e urologista, CRM 9962 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Paulo Reis Esselin de Melo, cirurgião geral, CRM 9595 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Marcus Vinicius de Andrade Chalar da Silva, cirurgião geral, CRM 10406 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 31 23 GO 04
+
+I - responsável técnico: Braulio Ludovico Martins, nefrologista, CRM 10588 - GO;
+
+II - membro: Juliana de Oliveira Barbosa, nefrologista, CRM 16209 - GO;
+
+III - membro: Afonso Lucas Oliveira Nascimento, nefrologista, CRM 15603 - GO;
+
+IV - membro: Nelson Rassi, endocrinologista e metabologista, CRM 3572 - GO;
+
+V - membro: Jose Fernando Bastos Folgosi, anestesiologista, CRM 6676 - GO;
+
+VI - membro: Flávio Carvalho Mendonça, cirurgião geral e urologista, CRM 9962 - GO;
+
+VII - membro: Paulo Reis Esselin de Melo, cirurgião geral, CRM 9595 - GO;
+
+VIII - membro: Marcus Vinicius de Andrade Chalar da Silva, cirurgião geral, CRM 10406 - GO.
 
 **Art. 5º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimento de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

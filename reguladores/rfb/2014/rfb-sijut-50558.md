@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50558/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50558/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50558"
-sha256_texto: "7a00345ea80bcd89863110d5f3ad28535224f70062043c1e05608866d6ba61bb"
+sha256_texto: "7c2146551e296c41fccdcfd64cd5ac302c2b0113e24ef7c4ce3ba7f87291a29a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 23, de 11 de março de 2014
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 RELAÇÃO DOS CNPJ das PESSOAS JURÍDICAS EXCLUÍDAS (DRF 07108) LOTE 52
 
-<table>   <tr>    <td>    <p>00.993.689/0001-00 </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>42.539.684/0001-44 </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>68.647.262/0001-86 </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+00.993.689/0001-00
+
+42.539.684/0001-44
+
+68.647.262/0001-86

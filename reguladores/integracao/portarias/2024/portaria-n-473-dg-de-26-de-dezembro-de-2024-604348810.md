@@ -23,8 +23,19 @@ Art. 1º- Fixar, para o exercício de 2024/2025, os valores da tarifa de água (
 
 Art. 2º- A presente Portaria entra em vigor na data de sua publicação; Assina: Fernando Marcondes de Araújo Leão, Diretor Geral do DNOCS, Processo nº 59402.003234/2024-12.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p><p>CEST/CE</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K2.1 (R$/1000m3)</p></td>      <td rowspan="1" colspan="1"><p>K2.2 (R$/ha/mês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Jaguaribe Apodi(Peq Produtores Técnicos</p></td>      <td rowspan="1" colspan="1"><p>R$ 107.17</p></td>      <td rowspan="1" colspan="1"><p>24.50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Jaguaribe Apodi (Empresários)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>33.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Jaguaribe Apodi (Empresários Adjacentes)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>41.99</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria<br>CEST/CE</td><td>Projeto de Irrigação</td><td colspan="2">Tarifa d'água K2</td></tr>
+<tr><td></td><td></td><td>K2.1 (R$/1000m3)</td><td>K2.2 (R$/ha/mês)</td></tr>
+<tr><td></td><td>Jaguaribe Apodi(Peq Produtores Técnicos</td><td>R$ 107.17</td><td>24.50</td></tr>
+<tr><td></td><td>Jaguaribe Apodi (Empresários)</td><td></td><td>33.15</td></tr>
+<tr><td></td><td>Jaguaribe Apodi (Empresários Adjacentes)</td><td></td><td>41.99</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Jaguaribe</p><p>Apodi</p></td>      <td rowspan="1" colspan="1"><p>7.540.668,24</p></td>      <td rowspan="1" colspan="1"><p>2.852.283,64</p></td>      <td rowspan="1" colspan="1"><p>10.392.951,88</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="3">Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$</td></tr>
+<tr><td>CEST-CE</td><td>Jaguaribe<br>Apodi</td><td>7.540.668,24</td><td>2.852.283,64</td><td>10.392.951,88</td></tr>
+</table>
 
 FERNANDES MARCONDES DE ARAÚJO LEÃO

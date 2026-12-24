@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71290/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71290/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71290"
-sha256_texto: "8cbb6488380817f035301928c268b21a37bebbf92edee464612604f22c446f7b"
+sha256_texto: "ac43069728fde212ac635dd96fba47e6cb284d3bf2e2d8936fb601b4d44acf2b"
 baixado_em: "2026-10-16"
 ---
 # Portaria Sutri nº 136, de 29 de janeiro de 2016
@@ -33,4 +33,9 @@ LUIZ FERNANDO TEIXEIRA NUNES
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<tbody>  		<tr>  			<td>  				<p>Delegacia  				de Julgamento</p>  			</td>  			<td>  				<p>Ganho  				de produtividade alcançado pelos julgadores que se  				encontram em Teletrabalho - 4º trimestre de 2015</p>  			</td>  			<td>  				<p> </p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>Rio  				de Janeiro</p>  			</td>  			<td>  				<p>2,43%</p>  			</td>  			<td>  				<p> </p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Salvador</p>  			</td>  			<td>  				<p>14,59%</p>  			</td>  			<td>  				<p> </p>  			</td>  		</tr>  		<tr>  			<td>  				<p>São  				Paulo</p>  			</td>  			<td>  				<p>25,79%</p>  			</td>  			<td>  				<p> </p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nacional</p>  			</td>  			<td>  				<p>20,07%</p>  			</td>  			<td>  				<p> </p>  			</td>  		</tr>  	</tbody>  </table>
+| Delegacia de Julgamento | Ganho de produtividade alcançado pelos julgadores que se encontram em Teletrabalho - 4º trimestre de 2015 |
+| --- | --- |
+| Rio de Janeiro | 2,43% |
+| Salvador | 14,59% |
+| São Paulo | 25,79% |
+| Nacional | 20,07% |

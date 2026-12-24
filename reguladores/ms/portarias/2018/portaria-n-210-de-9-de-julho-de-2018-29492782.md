@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>RAMON ROSENDO RODRIGUEZ</p></td><td><p>V993630V</p></td><td><p>2300576</p></td><td><p>25000.047175/2014-15</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| RAMON ROSENDO RODRIGUEZ | V993630V | 2300576 | 25000.047175/2014-15 |

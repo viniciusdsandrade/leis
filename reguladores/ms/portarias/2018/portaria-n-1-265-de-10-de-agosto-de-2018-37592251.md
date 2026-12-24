@@ -37,11 +37,27 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 11 GO 01</p></td></tr><tr><td><p>II - Denominação: Banco de Olhos do Hospital de Clínicas da Universidade Federal de Goiás - UFG</p></td></tr><tr><td><p>III - CNPJ: 01.567.601/0002-24</p><p>IV - CNES: 2338424</p><p>V - Endereço: Primeira Avenida, s/n°, Bairro: Setor Leste, Goiânia/GO, CEP: 74.605-050.</p></td></tr></table>
+I - Nº do SNT 3 51 11 GO 01
+
+II - Denominação: Banco de Olhos do Hospital de Clínicas da Universidade Federal de Goiás - UFG
+
+III - CNPJ: 01.567.601/0002-24
+
+IV - CNES: 2338424
+
+V - Endereço: Primeira Avenida, s/n°, Bairro: Setor Leste, Goiânia/GO, CEP: 74.605-050.
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 05 RS 10</p></td></tr><tr><td><p>II - Denominação: Irmandade Santa Casa de Misericória de Porto Alegre</p></td></tr><tr><td><p>III - CNPJ: 92.815.000/0001-68</p><p>IV - CNES: 2237253</p><p>V - Endereço: Rua Prof. Annes Dias n° 295, Bairro: Centro, Porto Alegre/RS, CEP: 90.020-090.</p></td></tr></table>
+I - Nº do SNT 3 51 05 RS 10
+
+II - Denominação: Irmandade Santa Casa de Misericória de Porto Alegre
+
+III - CNPJ: 92.815.000/0001-68
+
+IV - CNES: 2237253
+
+V - Endereço: Rua Prof. Annes Dias n° 295, Bairro: Centro, Porto Alegre/RS, CEP: 90.020-090.
 
 **Art. 2º** As renovações de autorização concedidas por meio desta Portaria terão validade de quatro anos a contar desta publicação.
 

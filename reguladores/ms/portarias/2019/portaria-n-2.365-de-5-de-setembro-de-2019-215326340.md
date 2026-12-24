@@ -73,8 +73,72 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Plano de Metas 1º ciclo 2019</p></td></tr><tr><td><p>1º de abril a 30 de setembro de 2019</p></td></tr><tr><td><p>UF</p></td><td><p>Pontos</p><p>Atividades de promoção do SNA</p></td><td><p>Pontos (somatório dos pontos correspondentes às atividades de auditorias, monitoramento, verificação de TAS e visitas técnicas)</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>AC</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>AL</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>AM</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>AP</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>BA</p></td><td><p>2</p></td><td><p>11</p></td></tr><tr><td><p>CE</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>DF</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>ES</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>GO</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>MA</p></td><td><p>2</p></td><td><p>10</p></td></tr><tr><td><p>MG</p></td><td><p>2</p></td><td><p>10</p></td></tr><tr><td><p>MS</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>MT</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>PA</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>PB</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>PE</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>PI</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>PR</p></td><td><p>2</p></td><td><p>9</p></td></tr><tr><td><p>RJ</p></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td><p>RN</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>RO</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>RR</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>RS</p></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td><p>SC</p></td><td><p>2</p></td><td><p>9</p></td></tr><tr><td><p>SE</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>SP</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>TO</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>TOTAL</p></td><td><p>54</p></td><td><p>157</p></td></tr><tr><td><p>SOMA</p></td><td><p>211</p></td></tr></table>
+| Plano de Metas 1º ciclo 2019 |  |  |
+| --- | --- | --- |
+| 1º de abril a 30 de setembro de 2019 |  |  |
+| UF | Pontos<br>Atividades de promoção do SNA | Pontos (somatório dos pontos correspondentes às atividades de auditorias, monitoramento, verificação de TAS e visitas técnicas) |
+| AC | 2 | 3 |
+| AL | 2 | 5 |
+| AM | 2 | 2 |
+| AP | 2 | 1 |
+| BA | 2 | 11 |
+| CE | 2 | 6 |
+| DF | 2 | 3 |
+| ES | 2 | 6 |
+| GO | 2 | 6 |
+| MA | 2 | 10 |
+| MG | 2 | 10 |
+| MS | 2 | 8 |
+| MT | 2 | 3 |
+| PA | 2 | 6 |
+| PB | 2 | 6 |
+| PE | 2 | 5 |
+| PI | 2 | 3 |
+| PR | 2 | 9 |
+| RJ | 2 | 7 |
+| RN | 2 | 5 |
+| RO | 2 | 3 |
+| RR | 2 | 2 |
+| RS | 2 | 7 |
+| SC | 2 | 9 |
+| SE | 2 | 5 |
+| SP | 2 | 13 |
+| TO | 2 | 3 |
+| TOTAL | 54 | 157 |
+| SOMA | 211 |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Plano de Metas 2º ciclo 2019</p></td></tr><tr><td><p>1º de outubro de 2019 a 30 de março de 2020</p></td></tr><tr><td><p>UF</p></td><td><p>Pontos</p><p>Atividades de promoção do SNA</p></td><td><p>Pontos (somatório dos pontos correspondentes às atividades de auditorias, monitoramento, verificação de TAS e visitas técnicas)</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>AC</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>AL</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>AM</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>AP</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>BA</p></td><td><p>2</p></td><td><p>10</p></td></tr><tr><td><p>CE</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>DF</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>ES</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>GO</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>MA</p></td><td><p>2</p></td><td><p>10</p></td></tr><tr><td><p>MG</p></td><td><p>2</p></td><td><p>10</p></td></tr><tr><td><p>MS</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>MT</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>PA</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>PB</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>PE</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>PI</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>PR</p></td><td><p>2</p></td><td><p>9</p></td></tr><tr><td><p>RJ</p></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td><p>RN</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>RO</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>RR</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>RS</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>SC</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>SE</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>SP</p></td><td><p>2</p></td><td><p>13</p></td></tr><tr><td><p>TO</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>TOTAL</p></td><td><p>53</p></td><td><p>151</p></td></tr><tr><td><p>SOMA</p></td><td><p>204</p></td></tr></table>
+| Plano de Metas 2º ciclo 2019 |  |  |
+| --- | --- | --- |
+| 1º de outubro de 2019 a 30 de março de 2020 |  |  |
+| UF | Pontos<br>Atividades de promoção do SNA | Pontos (somatório dos pontos correspondentes às atividades de auditorias, monitoramento, verificação de TAS e visitas técnicas) |
+| AC | 2 | 3 |
+| AL | 2 | 5 |
+| AM | 2 | 2 |
+| AP | 1 | 1 |
+| BA | 2 | 10 |
+| CE | 2 | 6 |
+| DF | 2 | 3 |
+| ES | 2 | 5 |
+| GO | 2 | 5 |
+| MA | 2 | 10 |
+| MG | 2 | 10 |
+| MS | 2 | 8 |
+| MT | 2 | 3 |
+| PA | 2 | 5 |
+| PB | 2 | 6 |
+| PE | 2 | 5 |
+| PI | 2 | 3 |
+| PR | 2 | 9 |
+| RJ | 2 | 7 |
+| RN | 2 | 5 |
+| RO | 2 | 3 |
+| RR | 2 | 2 |
+| RS | 2 | 6 |
+| SC | 2 | 8 |
+| SE | 2 | 5 |
+| SP | 2 | 13 |
+| TO | 2 | 3 |
+| TOTAL | 53 | 151 |
+| SOMA | 204 |  |

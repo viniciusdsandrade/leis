@@ -53,11 +53,31 @@ III - capital de giro isolado.
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>ANEXO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>CONTROLE DE CONFORMIDADE DAS PROPOSTAS DE FINANCIAMENTOS - COP 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>DADOS DA PROPOSTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº da Proposta:</p></td>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente financeiro:</p></td>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Proponente:</p></td>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ:</p></td>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município:</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"><p>Estado:</p></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código CNAE:</p></td>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porte Empresa:</p></td>      <td rowspan="1" colspan="1"><p>( ) Microempresa</p></td>      <td rowspan="1" colspan="2"><p>( ) Pequena</p></td>      <td rowspan="1" colspan="2"><p>( ) Média</p></td>      <td rowspan="1" colspan="2"><p>( ) Grande</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Finalidade do Financiamento:</p></td>      <td rowspan="1" colspan="2"><p>( ) Obras ( ) Obras/Capital de Giro Associado</p></td>      <td rowspan="1" colspan="2"><p>( ) Bens ( ) Bens/Capital de Giro Associado</p></td>      <td rowspan="1" colspan="3"><p>( ) Capital de Giro Isolado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor previsto:</p></td>      <td rowspan="1" colspan="7"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valores previsto para obra até R$ 30 milhões:</p></td>      <td rowspan="1" colspan="7"><p>( ) sim ( ) não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa possui certificado válido no CADASTUR?</p></td>      <td rowspan="1" colspan="7"><p>( ) sim ( ) não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de vigência do certificado do CADASTUR?</p></td>      <td rowspan="1" colspan="7"><p>de / / até / /</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O recurso disponível no agente financeiro é compatível com o montante de recursos a contratar?</p></td>      <td rowspan="1" colspan="7"><p>( ) sim ( ) não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O proponente situa-se em município no Estado do Pará?</p></td>      <td rowspan="1" colspan="7"><p>( ) sim ( ) não</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">ANEXO</td></tr>
+<tr><td colspan="8">CONTROLE DE CONFORMIDADE DAS PROPOSTAS DE FINANCIAMENTOS - COP 30</td></tr>
+<tr><td colspan="8">DADOS DA PROPOSTA</td></tr>
+<tr><td>Nº da Proposta:</td><td colspan="7"></td></tr>
+<tr><td>Agente financeiro:</td><td colspan="7"></td></tr>
+<tr><td>Proponente:</td><td colspan="7"></td></tr>
+<tr><td>CNPJ:</td><td colspan="7"></td></tr>
+<tr><td>Município:</td><td colspan="2"></td><td colspan="2">Estado:</td><td colspan="3"></td></tr>
+<tr><td>Código CNAE:</td><td colspan="7"></td></tr>
+<tr><td>Porte Empresa:</td><td>( ) Microempresa</td><td colspan="2">( ) Pequena</td><td colspan="2">( ) Média</td><td colspan="2">( ) Grande</td></tr>
+<tr><td>Finalidade do Financiamento:</td><td colspan="2">( ) Obras ( ) Obras/Capital de Giro Associado</td><td colspan="2">( ) Bens ( ) Bens/Capital de Giro Associado</td><td colspan="3">( ) Capital de Giro Isolado</td></tr>
+<tr><td>Valor previsto:</td><td colspan="7">R$</td></tr>
+<tr><td>Valores previsto para obra até R$ 30 milhões:</td><td colspan="7">( ) sim ( ) não</td></tr>
+<tr><td>Empresa possui certificado válido no CADASTUR?</td><td colspan="7">( ) sim ( ) não</td></tr>
+<tr><td>Data de vigência do certificado do CADASTUR?</td><td colspan="7">de / / até / /</td></tr>
+<tr><td>O recurso disponível no agente financeiro é compatível com o montante de recursos a contratar?</td><td colspan="7">( ) sim ( ) não</td></tr>
+<tr><td>O proponente situa-se em município no Estado do Pará?</td><td colspan="7">( ) sim ( ) não</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Em conformidade:</p></td>      <td rowspan="1" colspan="1"><p>( ) sim ( ) não ( ) recurso em diligência</p></td>     </tr>    </tbody>   </table>
+| Em conformidade: | ( ) sim ( ) não ( ) recurso em diligência |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Motivo do indeferimento/diligência:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Motivo do indeferimento/diligência:
 
 Brasília, DF, XX de XXXXXX de XXXX.
 

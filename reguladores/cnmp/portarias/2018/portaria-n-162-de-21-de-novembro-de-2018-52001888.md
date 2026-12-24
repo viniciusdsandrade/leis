@@ -143,4 +143,12 @@ RAQUEL ELIAS FERREIRA DODGE
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>Distância rodoviária entre as cidades de origem e de destino (em KM)</p> 			</td> 			<td colspan="3"> 			<p>Percentual incidente sobre o Vencimento + GAMPU do último padrão da classe "C" do cargo de Analista do CNMP</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Servidor</p> 			</td> 			<td> 			<p>Com 1 (um) dependente</p> 			</td> 			<td> 			<p>Com 2 (dois) ou mais dependentes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>De 0 a 500</p> 			</td> 			<td> 			<p>8,33%</p> 			</td> 			<td> 			<p>16,67%</p> 			</td> 			<td> 			<p>25,00%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acima de 500 a 1500</p> 			</td> 			<td> 			<p>16,67%</p> 			</td> 			<td> 			<p>33,33%</p> 			</td> 			<td> 			<p>50,00%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acima de 1500 a 3000</p> 			</td> 			<td> 			<p>25,00%</p> 			</td> 			<td> 			<p>50,00%</p> 			</td> 			<td> 			<p>75,00%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acima de 3000</p> 			</td> 			<td> 			<p>33,33%</p> 			</td> 			<td> 			<p>66,67%</p> 			</td> 			<td> 			<p>100,00%</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td rowspan="2">Distância rodoviária entre as cidades de origem e de destino (em KM)</td><td colspan="3">Percentual incidente sobre o Vencimento + GAMPU do último padrão da classe "C" do cargo de Analista do CNMP</td></tr>
+<tr><td>Servidor</td><td>Com 1 (um) dependente</td><td>Com 2 (dois) ou mais dependentes</td></tr>
+<tr><td>De 0 a 500</td><td>8,33%</td><td>16,67%</td><td>25,00%</td></tr>
+<tr><td>Acima de 500 a 1500</td><td>16,67%</td><td>33,33%</td><td>50,00%</td></tr>
+<tr><td>Acima de 1500 a 3000</td><td>25,00%</td><td>50,00%</td><td>75,00%</td></tr>
+<tr><td>Acima de 3000</td><td>33,33%</td><td>66,67%</td><td>100,00%</td></tr>
+</table>

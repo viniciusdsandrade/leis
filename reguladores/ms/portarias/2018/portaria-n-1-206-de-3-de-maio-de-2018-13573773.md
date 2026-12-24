@@ -41,4 +41,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Gestão</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor Mensal a ser suspenso a partir da publicação da Portaria</p></td><td><p>SIPAR</p></td><td><p>Programa de trabalho</p></td></tr><tr><td><p>SE</p></td><td><p>Simão Dias</p></td><td><p>280710</p></td><td><p>2546000</p></td><td><p>UPA 24h Porte I</p></td><td><p>Estadual</p></td><td><p>Nº 4.122/GM/MS de 17/12/2010</p></td><td><p>R$ 100.000,00</p></td><td><p>25000.214776/2010-16</p></td><td><p>10.302.2015.8585.0028</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | Gestão | Portaria de Habilitação | Valor Mensal a ser suspenso a partir da publicação da Portaria | SIPAR | Programa de trabalho |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SE | Simão Dias | 280710 | 2546000 | UPA 24h Porte I | Estadual | Nº 4.122/GM/MS de 17/12/2010 | R$ 100.000,00 | 25000.214776/2010-16 | 10.302.2015.8585.0028 |

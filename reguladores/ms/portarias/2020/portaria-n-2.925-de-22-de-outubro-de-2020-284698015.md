@@ -41,4 +41,10 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO EM CUSTEIO</p></td>      <td rowspan="1" colspan="1"><p>INCENTIVO FINANCEIRO DE CUSTEIO ANUAL R$</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO REPASSE A SER SUSPENSO ANUAL R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>353440</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>OSASCO</p></td>      <td rowspan="1" colspan="1"><p>0008052</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 3.124/2016/GM/MS</p></td>      <td rowspan="1" colspan="1"><p>3.600.000,00</p></td>      <td rowspan="1" colspan="1"><p>3.600.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>351060</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CARAPICUÍBA</p></td>      <td rowspan="1" colspan="1"><p>2792168</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2.400.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>6.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>6.000.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>IBGE</td><td>UF</td><td>MUNICIPIO</td><td>CNES</td><td>GESTÃO</td><td>PORTARIA DE HABILITAÇÃO EM CUSTEIO</td><td>INCENTIVO FINANCEIRO DE CUSTEIO ANUAL R$</td><td>VALOR DO REPASSE A SER SUSPENSO ANUAL R$</td></tr>
+<tr><td>353440</td><td>SP</td><td>OSASCO</td><td>0008052</td><td>ESTADUAL</td><td>PORTARIA Nº 3.124/2016/GM/MS</td><td>3.600.000,00</td><td>3.600.000,00</td></tr>
+<tr><td>351060</td><td></td><td>CARAPICUÍBA</td><td>2792168</td><td></td><td></td><td>2.400.000,00</td><td>2.400.000,00</td></tr>
+<tr><td colspan="6">TOTAL</td><td>6.000.000,00</td><td>6.000.000,00</td></tr>
+</table>

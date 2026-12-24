@@ -31,4 +31,30 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>TAF</p></td><td><p>CNPJ</p></td></tr><tr><td><p>AJSP EMPRESA DE TRANSPORTE E TURISMO LTDA - ME</p></td><td><p>33.9391</p></td><td><p>11.233.211/0001-90</p></td></tr><tr><td><p>BRISATUR TRANSPORTADORA TURISTICA LTDA - ME</p></td><td><p>41.8081</p></td><td><p>16.797.220/0001-28</p></td></tr><tr><td><p>EXPRESSO DE PRATA LTDA</p></td><td><p>35.1019</p></td><td><p>45.007.937/0001-27</p></td></tr><tr><td><p>EXPRESSO ITAMARATI S.A.</p></td><td><p>35.0163</p></td><td><p>59.965.038/0001-41</p></td></tr><tr><td><p>FERNANDES E LIMA TURISMO LTDA - ME</p></td><td><p>31.9318</p></td><td><p>23.976.007/0001-49</p></td></tr><tr><td><p>FERREIRA E CRUZ LTDA - ME</p></td><td><p>41.9328</p></td><td><p>00.247.455/0001-06</p></td></tr><tr><td><p>FRANSOUZA TURISMO LTDA</p></td><td><p>31.3273</p></td><td><p>05.883.773/0001-87</p></td></tr><tr><td><p>J M FREIRE &amp; FREIRE LTDA - ME</p></td><td><p>41.9284</p></td><td><p>07.363.299/0001-98</p></td></tr><tr><td><p>JR TURISMO LTDA</p></td><td><p>35.0748</p></td><td><p>60.414.133/0001-36</p></td></tr><tr><td><p>MACAIZE TURISMO LTDA</p></td><td><p>43.3998</p></td><td><p>90.149.956/0001-42</p></td></tr><tr><td><p>MARCUS RAMON AFONSO EIRELI</p></td><td><p>31.9215</p></td><td><p>17.281.242/0001-01</p></td></tr><tr><td><p>PASS TRANSPORTES RODOVIARIOS LTDA</p></td><td><p>35.9195</p></td><td><p>06.922.869/0001-70</p></td></tr><tr><td><p>PERGHER TRANSPORTES E TURISMO LTDA</p></td><td><p>43.6321</p></td><td><p>06.239.531/0001-18</p></td></tr><tr><td><p>RANNO &amp; RANNO LTDA</p></td><td><p>41.5468</p></td><td><p>03.812.903/0001-65</p></td></tr><tr><td><p>RAPIDO GOIASNORTE LTDA</p></td><td><p>52.1926</p></td><td><p>02.441.400/0001-68</p></td></tr><tr><td><p>REALEZA TRANSPORTE E TURISMO LTDA - ME</p></td><td><p>24.1790</p></td><td><p>03.499.970/0001-71</p></td></tr><tr><td><p>RICARDO MARTINS DA SILVA EIRELI - ME</p></td><td><p>24.4534</p></td><td><p>07.368.520/0001-09</p></td></tr><tr><td><p>ROMA TURISMO AGENCIA DE VIAGENS E TURISMO LTDA</p></td><td><p>33.6443</p></td><td><p>08.947.621/0001-99</p></td></tr><tr><td><p>ROTAS DE VIAÇÃO DO TRIÂNGULO LTDA</p></td><td><p>31.1136</p></td><td><p>18.449.504/0001-59</p></td></tr><tr><td><p>S T LEMOS DA COSTA TRANSPORTE EIRELI</p></td><td><p>15.9310</p></td><td><p>23.717.122/0001-07</p></td></tr><tr><td><p>SATURNINO TURISMO LTDA - ME</p></td><td><p>29.2872</p></td><td><p>01.001.266/0001-11</p></td></tr><tr><td><p>SBJ TRANSPORTES COLETIVOS LTDA - ME</p></td><td><p>31.9288</p></td><td><p>05.405.210/0001-83</p></td></tr><tr><td><p>TRANSBRAZ LTDA EPP</p></td><td><p>26.0776</p></td><td><p>03.456.707/0001-03</p></td></tr><tr><td><p>TRANSTOP LOCAÇÃO DE VEÍCULOS E MÁQUINAS LTDA</p></td><td><p>28.6748</p></td><td><p>01.488.787/0001-45</p></td></tr><tr><td><p>VANS D'MINAS TRANSPORTE E TURISMO LTDA</p></td><td><p>31.9233</p></td><td><p>18.914.410/0001-03</p></td></tr></table>
+| RAZÃO SOCIAL | TAF | CNPJ |
+| --- | --- | --- |
+| AJSP EMPRESA DE TRANSPORTE E TURISMO LTDA - ME | 33.9391 | 11.233.211/0001-90 |
+| BRISATUR TRANSPORTADORA TURISTICA LTDA - ME | 41.8081 | 16.797.220/0001-28 |
+| EXPRESSO DE PRATA LTDA | 35.1019 | 45.007.937/0001-27 |
+| EXPRESSO ITAMARATI S.A. | 35.0163 | 59.965.038/0001-41 |
+| FERNANDES E LIMA TURISMO LTDA - ME | 31.9318 | 23.976.007/0001-49 |
+| FERREIRA E CRUZ LTDA - ME | 41.9328 | 00.247.455/0001-06 |
+| FRANSOUZA TURISMO LTDA | 31.3273 | 05.883.773/0001-87 |
+| J M FREIRE &amp; FREIRE LTDA - ME | 41.9284 | 07.363.299/0001-98 |
+| JR TURISMO LTDA | 35.0748 | 60.414.133/0001-36 |
+| MACAIZE TURISMO LTDA | 43.3998 | 90.149.956/0001-42 |
+| MARCUS RAMON AFONSO EIRELI | 31.9215 | 17.281.242/0001-01 |
+| PASS TRANSPORTES RODOVIARIOS LTDA | 35.9195 | 06.922.869/0001-70 |
+| PERGHER TRANSPORTES E TURISMO LTDA | 43.6321 | 06.239.531/0001-18 |
+| RANNO &amp; RANNO LTDA | 41.5468 | 03.812.903/0001-65 |
+| RAPIDO GOIASNORTE LTDA | 52.1926 | 02.441.400/0001-68 |
+| REALEZA TRANSPORTE E TURISMO LTDA - ME | 24.1790 | 03.499.970/0001-71 |
+| RICARDO MARTINS DA SILVA EIRELI - ME | 24.4534 | 07.368.520/0001-09 |
+| ROMA TURISMO AGENCIA DE VIAGENS E TURISMO LTDA | 33.6443 | 08.947.621/0001-99 |
+| ROTAS DE VIAÇÃO DO TRIÂNGULO LTDA | 31.1136 | 18.449.504/0001-59 |
+| S T LEMOS DA COSTA TRANSPORTE EIRELI | 15.9310 | 23.717.122/0001-07 |
+| SATURNINO TURISMO LTDA - ME | 29.2872 | 01.001.266/0001-11 |
+| SBJ TRANSPORTES COLETIVOS LTDA - ME | 31.9288 | 05.405.210/0001-83 |
+| TRANSBRAZ LTDA EPP | 26.0776 | 03.456.707/0001-03 |
+| TRANSTOP LOCAÇÃO DE VEÍCULOS E MÁQUINAS LTDA | 28.6748 | 01.488.787/0001-45 |
+| VANS D'MINAS TRANSPORTE E TURISMO LTDA | 31.9233 | 18.914.410/0001-03 |

@@ -39,7 +39,32 @@ Resultado por Ação
 
 Correlação às Normas Internacionais de Contabilidade - IAS 33
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2 - 4A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>5 - 8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MENSURAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>9 - 63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado básico por ação</p></td>      <td rowspan="1" colspan="1"><p>9 - 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado</p></td>      <td rowspan="1" colspan="1"><p>12 - 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações</p></td>      <td rowspan="1" colspan="1"><p>19 - 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado diluído por ação</p></td>      <td rowspan="1" colspan="1"><p>30 - 63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado</p></td>      <td rowspan="1" colspan="1"><p>33 - 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações</p></td>      <td rowspan="1" colspan="1"><p>36 - 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações ordinárias potenciais diluidoras</p></td>      <td rowspan="1" colspan="1"><p>41 - 44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Opções, bônus de subscrição e seus equivalentes</p></td>      <td rowspan="1" colspan="1"><p>45 - 48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumentos conversíveis</p></td>      <td rowspan="1" colspan="1"><p>49 - 51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações emissíveis sob condição</p></td>      <td rowspan="1" colspan="1"><p>52 - 57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contratos que possam ser liquidados em ações ordinárias ou dinheiro</p></td>      <td rowspan="1" colspan="1"><p>58 - 61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Opções compradas</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Opções put subscritas</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AJUSTE RETROSPECTIVO</p></td>      <td rowspan="1" colspan="1"><p>64 - 65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>66 - 69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>70 - 73A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE A1 - Guia de aplicação</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE A2 - Orientações específicas e guia de implementação</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE B - Exemplos ilustrativos</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE C - Outros exemplos</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 - 4A |
+| DEFINIÇÕES | 5 - 8 |
+| MENSURAÇÃO | 9 - 63 |
+| Resultado básico por ação | 9 - 29 |
+| Resultado | 12 - 18 |
+| Ações | 19 - 29 |
+| Resultado diluído por ação | 30 - 63 |
+| Resultado | 33 - 35 |
+| Ações | 36 - 40 |
+| Ações ordinárias potenciais diluidoras | 41 - 44 |
+| Opções, bônus de subscrição e seus equivalentes | 45 - 48 |
+| Instrumentos conversíveis | 49 - 51 |
+| Ações emissíveis sob condição | 52 - 57 |
+| Contratos que possam ser liquidados em ações ordinárias ou dinheiro | 58 - 61 |
+| Opções compradas | 62 |
+| Opções put subscritas | 63 |
+| AJUSTE RETROSPECTIVO | 64 - 65 |
+| APRESENTAÇÃO | 66 - 69 |
+| DIVULGAÇÃO | 70 - 73A |
+| APÊNDICE A1 - Guia de aplicação |  |
+| APÊNDICE A2 - Orientações específicas e guia de implementação |  |
+| APÊNDICE B - Exemplos ilustrativos |  |
+| APÊNDICE C - Outros exemplos |  |
 
 Objetivo
 
@@ -543,7 +568,20 @@ Apêndice B - Exemplos ilustrativos
 
 Este apêndice acompanha, mas não faz parte do Pronunciamento.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 1</p></td>      <td rowspan="1" colspan="1"><p>Ação preferencial com taxa crescente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 2</p></td>      <td rowspan="1" colspan="1"><p>Número médio ponderado de ações ordinárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 3</p></td>      <td rowspan="1" colspan="1"><p>Emissão de bônus</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 4</p></td>      <td rowspan="1" colspan="1"><p>Emissão de direitos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 5</p></td>      <td rowspan="1" colspan="1"><p>Efeito de opção de ação no lucro por ação diluído</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 5A</p></td>      <td rowspan="1" colspan="1"><p>Determinação do preço de exercício de opção de ações de empregados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 6</p></td>      <td rowspan="1" colspan="1"><p>Bônus conversível</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 7</p></td>      <td rowspan="1" colspan="1"><p>Ação de emissão contingencial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 8</p></td>      <td rowspan="1" colspan="1"><p>Bônus conversível liquidado em ações ou em dinheiro de acordo com a opção do emissor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 9</p></td>      <td rowspan="1" colspan="1"><p>Cálculo do número médio ponderado de ações ordinárias: determinação da ordem em que os instrumentos diluidores devem ser incluídos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 10</p></td>      <td rowspan="1" colspan="1"><p>Instrumentos de controlada: cálculo do lucro por ação básico e diluído</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 11</p></td>      <td rowspan="1" colspan="1"><p>Instrumentos patrimoniais que participam nos dividendos e ações ordinárias de duas classes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo 12</p></td>      <td rowspan="1" colspan="1"><p>Cálculo e apresentação do lucro por ação básico e diluído (exemplo abrangente)</p></td>     </tr>    </tbody>   </table>
+| Exemplo 1 | Ação preferencial com taxa crescente |
+| --- | --- |
+| Exemplo 2 | Número médio ponderado de ações ordinárias |
+| Exemplo 3 | Emissão de bônus |
+| Exemplo 4 | Emissão de direitos |
+| Exemplo 5 | Efeito de opção de ação no lucro por ação diluído |
+| Exemplo 5A | Determinação do preço de exercício de opção de ações de empregados |
+| Exemplo 6 | Bônus conversível |
+| Exemplo 7 | Ação de emissão contingencial |
+| Exemplo 8 | Bônus conversível liquidado em ações ou em dinheiro de acordo com a opção do emissor |
+| Exemplo 9 | Cálculo do número médio ponderado de ações ordinárias: determinação da ordem em que os instrumentos diluidores devem ser incluídos |
+| Exemplo 10 | Instrumentos de controlada: cálculo do lucro por ação básico e diluído |
+| Exemplo 11 | Instrumentos patrimoniais que participam nos dividendos e ações ordinárias de duas classes |
+| Exemplo 12 | Cálculo e apresentação do lucro por ação básico e diluído (exemplo abrangente) |
 
 Exemplo 1 - Ação preferencial com taxa crescente
 
@@ -557,13 +595,24 @@ Entretanto, em contrapartida dos termos de pagamento do dividendo, as ações pr
 
 Em razão de as ações serem classificadas como patrimônio líquido, o desconto original da emissão deve ser amortizado contra lucros acumulados, utilizando-se o método da taxa efetiva de juros, sendo tratado como dividendo preferencial para os propósitos de lucro por ação. Para se calcular o lucro por ação básico, o dividendo imputado por ação preferencial classe A é deduzido de modo a se determinar o lucro líquido atribuível aos detentores de ações ordinárias da entidade controladora:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Valor contábil das ações preferenciais classe A em 1º de janeiro</p></td>      <td rowspan="1" colspan="1"><p>Dividendo imputado [1]</p></td>      <td rowspan="1" colspan="1"><p>Valor contábil das ações preferenciais classe A em 31 de dezembro [2]</p></td>      <td rowspan="1" colspan="1"><p>Dividendo pago</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>81,63</p></td>      <td rowspan="1" colspan="1"><p>5,71</p></td>      <td rowspan="1" colspan="1"><p>87,34</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X2</p></td>      <td rowspan="1" colspan="1"><p>87,34</p></td>      <td rowspan="1" colspan="1"><p>6,12</p></td>      <td rowspan="1" colspan="1"><p>93,46</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X3</p></td>      <td rowspan="1" colspan="1"><p>93,46</p></td>      <td rowspan="1" colspan="1"><p>6,54</p></td>      <td rowspan="1" colspan="1"><p>100,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depois</p></td>      <td rowspan="1" colspan="1"><p>100,00</p></td>      <td rowspan="1" colspan="1"><p>7,00</p></td>      <td rowspan="1" colspan="1"><p>107,00</p></td>      <td rowspan="1" colspan="1"><p>(7,00)</p></td>     </tr>    </tbody>   </table>
+| Ano | Valor contábil das ações preferenciais classe A em 1º de janeiro | Dividendo imputado [1] | Valor contábil das ações preferenciais classe A em 31 de dezembro [2] | Dividendo pago |
+| --- | --- | --- | --- | --- |
+|  | $ | $ | $ | $ |
+| 20X1 | 81,63 | 5,71 | 87,34 | - |
+| 20X2 | 87,34 | 6,12 | 93,46 | - |
+| 20X3 | 93,46 | 6,54 | 100,00 | - |
+| Depois | 100,00 | 7,00 | 107,00 | (7,00) |
 
 Exemplo 2 - Número médio ponderado de ações ordinárias
 
 Referência: Pronunciamento Técnico CPC 41, itens 19 a 21
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ações emitidas</p></td>      <td rowspan="1" colspan="1"><p>Ações em tesouraria [3]</p></td>      <td rowspan="1" colspan="1"><p>Ações em poder dos acionistas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro 20X1</p></td>      <td rowspan="1" colspan="1"><p>Saldo no início do ano</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>1.700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31 de maio 20X1</p></td>      <td rowspan="1" colspan="1"><p>Emissão de novas ações em dinheiro</p></td>      <td rowspan="1" colspan="1"><p>800</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>2.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de dezembro 20X1</p></td>      <td rowspan="1" colspan="1"><p>Compra de ações em tesouraria por caixa</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>2.250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31 de dezembro 20X1</p></td>      <td rowspan="1" colspan="1"><p>Saldo no final do ano</p></td>      <td rowspan="1" colspan="1"><p>2.800</p></td>      <td rowspan="1" colspan="1"><p>550</p></td>      <td rowspan="1" colspan="1"><p>2.250</p></td>     </tr>    </tbody>   </table>
+|  |  | Ações emitidas | Ações em tesouraria [3] | Ações em poder dos acionistas |
+| --- | --- | --- | --- | --- |
+| 1º de janeiro 20X1 | Saldo no início do ano | 2.000 | 300 | 1.700 |
+| 31 de maio 20X1 | Emissão de novas ações em dinheiro | 800 | - | 2.500 |
+| 1º de dezembro 20X1 | Compra de ações em tesouraria por caixa | - | 250 | 2.250 |
+| 31 de dezembro 20X1 | Saldo no final do ano | 2.800 | 550 | 2.250 |
 
 Cálculo da média ponderada
 
@@ -601,7 +650,9 @@ Exemplo 4 - Emissão de direitos
 
 Referência: PRONUNCIAMENTO TÉCNICO CPC 41, itens 26, 27(b) e A2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>20X0</p></td>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>20X2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado atribuível aos detentores de ações ordinárias da controladora</p></td>      <td rowspan="1" colspan="1"><p>$ 1.100</p></td>      <td rowspan="1" colspan="1"><p>$ 1.500</p></td>      <td rowspan="1" colspan="1"><p>$ 1.800</p></td>     </tr>    </tbody>   </table>
+|  | 20X0 | 20X1 | 20X2 |
+| --- | --- | --- | --- |
+| Resultado atribuível aos detentores de ações ordinárias da controladora | $ 1.100 | $ 1.500 | $ 1.800 |
 
 Ações em poder dos acionistas antes da emissão dos direitos: 500 ações
 
@@ -759,11 +810,11 @@ $ 2.900.000 em 31 de dezembro de 20X1
 
 Lucro por ação básico
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Primeiro trimestre</p></td>      <td rowspan="1" colspan="1"><p>Segundo</p><p>trimestre</p></td>      <td rowspan="1" colspan="1"><p>Terceiro trimestre</p></td>      <td rowspan="1" colspan="1"><p>Quarto</p><p>trimestre</p></td>      <td rowspan="1" colspan="1"><p>Anual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Numerador ($)</p></td>      <td rowspan="1" colspan="1"><p>1.100.000</p></td>      <td rowspan="1" colspan="1"><p>1.200.000</p></td>      <td rowspan="1" colspan="1"><p>(400.000)</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>2.900.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominador:</p><p>Ações ordinárias em poder dos acionistas</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contingência lojas de varejo</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3.333 [6]</p></td>      <td rowspan="1" colspan="1"><p>6.667[7] <sup></sup> </p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>5.000 [8]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contingência - lucros [9]</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de ações</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>1.003.333</p></td>      <td rowspan="1" colspan="1"><p>1.006.667</p></td>      <td rowspan="1" colspan="1"><p>1.010.000</p></td>      <td rowspan="1" colspan="1"><p>1.005.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro por ação básico ($)</p></td>      <td rowspan="1" colspan="1"><p>1,10</p></td>      <td rowspan="1" colspan="1"><p>1,20</p></td>      <td rowspan="1" colspan="1"><p>(0,40)</p></td>      <td rowspan="1" colspan="1"><p>0,99</p></td>      <td rowspan="1" colspan="1"><p>2,89</p></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr></tr> <tr> <td rowspan="1" colspan="1"></td> <td rowspan="1" colspan="1"><p>Primeiro trimestre</p></td> <td rowspan="1" colspan="1"><p>Segundo</p><p>trimestre</p></td> <td rowspan="1" colspan="1"><p>Terceiro trimestre</p></td> <td rowspan="1" colspan="1"><p>Quarto</p><p>trimestre</p></td> <td rowspan="1" colspan="1"><p>Anual</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Numerador ($)</p></td> <td rowspan="1" colspan="1"><p>1.100.000</p></td> <td rowspan="1" colspan="1"><p>1.200.000</p></td> <td rowspan="1" colspan="1"><p>(400.000)</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> <td rowspan="1" colspan="1"><p>2.900.000</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Denominador:</p><p>Ações ordinárias em poder dos acionistas</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Contingência lojas de varejo</p></td> <td rowspan="1" colspan="1"><p>-</p></td> <td rowspan="1" colspan="1"><p>3.333 [6]</p></td> <td rowspan="1" colspan="1"><p>6.667[7] <sup></sup> </p></td> <td rowspan="1" colspan="1"><p>10.000</p></td> <td rowspan="1" colspan="1"><p>5.000 [8]</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Contingência - lucros [9]</p></td> <td rowspan="1" colspan="1"><p>-</p></td> <td rowspan="1" colspan="1"><p>-</p></td> <td rowspan="1" colspan="1"><p>-</p></td> <td rowspan="1" colspan="1"><p>-</p></td> <td rowspan="1" colspan="1"><p>-</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Total de ações</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> <td rowspan="1" colspan="1"><p>1.003.333</p></td> <td rowspan="1" colspan="1"><p>1.006.667</p></td> <td rowspan="1" colspan="1"><p>1.010.000</p></td> <td rowspan="1" colspan="1"><p>1.005.000</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Lucro por ação básico ($)</p></td> <td rowspan="1" colspan="1"><p>1,10</p></td> <td rowspan="1" colspan="1"><p>1,20</p></td> <td rowspan="1" colspan="1"><p>(0,40)</p></td> <td rowspan="1" colspan="1"><p>0,99</p></td> <td rowspan="1" colspan="1"><p>2,89</p></td> </tr> </tbody> </table>
 
 Lucro por ação diluído
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Primeiro trimestre</p></td>      <td rowspan="1" colspan="1"><p>Segundo</p><p>trimestre</p></td>      <td rowspan="1" colspan="1"><p>Terceiro trimestre</p></td>      <td rowspan="1" colspan="1"><p>Quarto</p><p>trimestre</p></td>      <td rowspan="1" colspan="1"><p>Anual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Numerador ($)</p></td>      <td rowspan="1" colspan="1"><p>1.100.000</p></td>      <td rowspan="1" colspan="1"><p>1.200.000</p></td>      <td rowspan="1" colspan="1"><p>(400.000)</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>2.900.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominador:</p><p>Ações ordinárias em poder dos acionistas</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contingência - lojas de varejo</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contingência - lucros <sup>9</sup> </p></td>      <td rowspan="1" colspan="1"><p>- [10]</p></td>      <td rowspan="1" colspan="1"><p>300.000 [11]</p></td>      <td rowspan="1" colspan="1"><p>- [12]</p></td>      <td rowspan="1" colspan="1"><p>900.000 [13]</p></td>      <td rowspan="1" colspan="1"><p>900.000 [14]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de ações</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>1.305.000</p></td>      <td rowspan="1" colspan="1"><p>1.010.000</p></td>      <td rowspan="1" colspan="1"><p>1.910.000</p></td>      <td rowspan="1" colspan="1"><p>1.910.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro por ação diluído ($)</p></td>      <td rowspan="1" colspan="1"><p>1,10</p></td>      <td rowspan="1" colspan="1"><p>0,92</p></td>      <td rowspan="1" colspan="1"><p>(0,40) [15]</p></td>      <td rowspan="1" colspan="1"><p>0,52</p></td>      <td rowspan="1" colspan="1"><p>1,52</p></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr></tr> <tr> <td rowspan="1" colspan="1"></td> <td rowspan="1" colspan="1"><p>Primeiro trimestre</p></td> <td rowspan="1" colspan="1"><p>Segundo</p><p>trimestre</p></td> <td rowspan="1" colspan="1"><p>Terceiro trimestre</p></td> <td rowspan="1" colspan="1"><p>Quarto</p><p>trimestre</p></td> <td rowspan="1" colspan="1"><p>Anual</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Numerador ($)</p></td> <td rowspan="1" colspan="1"><p>1.100.000</p></td> <td rowspan="1" colspan="1"><p>1.200.000</p></td> <td rowspan="1" colspan="1"><p>(400.000)</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> <td rowspan="1" colspan="1"><p>2.900.000</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Denominador:</p><p>Ações ordinárias em poder dos acionistas</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Contingência - lojas de varejo</p></td> <td rowspan="1" colspan="1"><p>-</p></td> <td rowspan="1" colspan="1"><p>5.000</p></td> <td rowspan="1" colspan="1"><p>10.000</p></td> <td rowspan="1" colspan="1"><p>10.000</p></td> <td rowspan="1" colspan="1"><p>10.000</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Contingência - lucros <sup>9</sup> </p></td> <td rowspan="1" colspan="1"><p>- [10]</p></td> <td rowspan="1" colspan="1"><p>300.000 [11]</p></td> <td rowspan="1" colspan="1"><p>- [12]</p></td> <td rowspan="1" colspan="1"><p>900.000 [13]</p></td> <td rowspan="1" colspan="1"><p>900.000 [14]</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Total de ações</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> <td rowspan="1" colspan="1"><p>1.305.000</p></td> <td rowspan="1" colspan="1"><p>1.010.000</p></td> <td rowspan="1" colspan="1"><p>1.910.000</p></td> <td rowspan="1" colspan="1"><p>1.910.000</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Lucro por ação diluído ($)</p></td> <td rowspan="1" colspan="1"><p>1,10</p></td> <td rowspan="1" colspan="1"><p>0,92</p></td> <td rowspan="1" colspan="1"><p>(0,40) [15]</p></td> <td rowspan="1" colspan="1"><p>0,52</p></td> <td rowspan="1" colspan="1"><p>1,52</p></td> </tr> </tbody> </table>
 
 Exemplo 8 - Bônus conversível liquidado em ações ou em dinheiro de acordo com a opção do emissor
 
@@ -805,7 +856,15 @@ Referência principal: Pronunciamento Técnico CPC 41, item 44
 
 Referência secundária: Pronunciamento Técnico CPC 41, itens 10, 12, 19, 31 a 33, 36, 41 a 47, 49 e 50
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucros</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado das operações em continuidade atribuível à controladora</p></td>      <td rowspan="1" colspan="1"><p>16.400.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Menos dividendos de ações preferenciais</p></td>      <td rowspan="1" colspan="1"><p>(6.400.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora</p></td>      <td rowspan="1" colspan="1"><p>10.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prejuízo das operações descontinuadas atribuível à controladora</p></td>      <td rowspan="1" colspan="1"><p>(4.000.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado atribuível aos detentores de ações ordinárias da controladora</p></td>      <td rowspan="1" colspan="1"><p>6.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações ordinárias em poder dos acionistas</p></td>      <td rowspan="1" colspan="1"><p>2.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Preço médio de mercado da ação ordinária durante o ano</p></td>      <td rowspan="1" colspan="1"><p>75,00</p></td>     </tr>    </tbody>   </table>
+| Lucros | $ |
+| --- | --- |
+| Resultado das operações em continuidade atribuível à controladora | 16.400.000 |
+| Menos dividendos de ações preferenciais | (6.400.000) |
+| Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora | 10.000.000 |
+| Prejuízo das operações descontinuadas atribuível à controladora | (4.000.000) |
+| Resultado atribuível aos detentores de ações ordinárias da controladora | 6.000.000 |
+| Ações ordinárias em poder dos acionistas | 2.000.000 |
+| Preço médio de mercado da ação ordinária durante o ano | 75,00 |
 
 Ações ordinárias potenciais
 
@@ -819,7 +878,14 @@ Alíquota de imposto: 40%
 
 Aumento no lucro atribuível aos detentores de ações ordinárias provenientes da conversão de ações ordinárias potenciais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Aumento nos lucros $</p></td>      <td rowspan="1" colspan="1"><p>Aumento no número de ações ordinárias</p></td>      <td rowspan="1" colspan="1"><p>Lucro por ação incremental $</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Opções</p><p>Aumento nos lucros</p><p>Ações adicionais emitidas sem recebimento</p></td>      <td rowspan="1" colspan="1"><p>Zero</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>Zero</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100.000 × ($ 75 - $ 60) ÷ $ 75</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações preferenciais conversíveis</p><p>Aumento no resultado: $ 800.000 × 100 × 0,08</p><p>Ações adicionais:</p></td>      <td rowspan="1" colspan="1"><p>6.400.000</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 × 800.000</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.600.000</p></td>      <td rowspan="1" colspan="1"><p>4,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bônus conversíveis de 5%</p><p>Aumento no resultado: $ 100.000.000 × 0,05 × (1 - 0,40)</p></td>      <td rowspan="1" colspan="1"><p>3.000.000</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações adicionais: 100.000 × 20</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2.000.000</p></td>      <td rowspan="1" colspan="1"><p>1,50</p></td>     </tr>    </tbody>   </table>
+|  | Aumento nos lucros $ | Aumento no número de ações ordinárias | Lucro por ação incremental $ |
+| --- | --- | --- | --- |
+| Opções<br>Aumento nos lucros<br>Ações adicionais emitidas sem recebimento | Zero | 20.000 | Zero |
+| 100.000 × ($ 75 - $ 60) ÷ $ 75 |  |  |  |
+| Ações preferenciais conversíveis<br>Aumento no resultado: $ 800.000 × 100 × 0,08<br>Ações adicionais: | 6.400.000 |  |  |
+| 2 × 800.000 |  | 1.600.000 | 4,00 |
+| Bônus conversíveis de 5%<br>Aumento no resultado: $ 100.000.000 × 0,05 × (1 - 0,40) | 3.000.000 |  |  |
+| Ações adicionais: 100.000 × 20 |  | 2.000.000 | 1,50 |
 
 Portanto, a ordem para inclusão dos instrumentos diluidores é:
 
@@ -831,11 +897,23 @@ Portanto, a ordem para inclusão dos instrumentos diluidores é:
 
 Cálculo do lucro por ação diluído
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora (número de controle) - $</p></td>      <td rowspan="1" colspan="1"><p>Ações ordinárias</p></td>      <td rowspan="1" colspan="1"><p>Por ação $</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conforme divulgado</p></td>      <td rowspan="1" colspan="1"><p>10.000.000</p></td>      <td rowspan="1" colspan="1"><p>2.000.000</p></td>      <td rowspan="1" colspan="1"><p>5,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Opções</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>10.000.000</p></td>      <td rowspan="1" colspan="1"><p>2.020.000</p></td>      <td rowspan="1" colspan="1"><p>4,95 diluído</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bônus conversíveis de 5%</p></td>      <td rowspan="1" colspan="1"><p>3.000.000</p></td>      <td rowspan="1" colspan="1"><p>2.000.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>13.000.000</p></td>      <td rowspan="1" colspan="1"><p>4.020.000</p></td>      <td rowspan="1" colspan="1"><p>3,23</p><p>diluído</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ações preferenciais conversíveis</p></td>      <td rowspan="1" colspan="1"><p>6.400.000</p></td>      <td rowspan="1" colspan="1"><p>1.600.000</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>19.400.000</p></td>      <td rowspan="1" colspan="1"><p>5.620.000</p></td>      <td rowspan="1" colspan="1"><p>3,45 Antidiluidor</p></td>     </tr>    </tbody>   </table>
+|  | Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora (número de controle) - $ | Ações ordinárias | Por ação $ |
+| --- | --- | --- | --- |
+| Conforme divulgado | 10.000.000 | 2.000.000 | 5,00 |
+| Opções | - | 20.000 |  |
+|  | 10.000.000 | 2.020.000 | 4,95 diluído |
+| Bônus conversíveis de 5% | 3.000.000 | 2.000.000 |  |
+|  | 13.000.000 | 4.020.000 | 3,23<br>diluído |
+| Ações preferenciais conversíveis | 6.400.000 | 1.600.000 |  |
+|  | 19.400.000 | 5.620.000 | 3,45 Antidiluidor |
 
 Em razão de o lucro por ação diluído aumentar ao se levar em consideração as ações preferenciais conversíveis (de $ 3,23 para $ 3,45), as ações preferenciais conversíveis são antidiluidores e são desconsideradas no cálculo do lucro por ação diluído. Portanto, o lucro por ação diluído das operações em continuidade é de $ 3,23:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>LPA básico ($)</p></td>      <td rowspan="1" colspan="1"><p>LPA diluído ($)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora</p></td>      <td rowspan="1" colspan="1"><p>5,00</p></td>      <td rowspan="1" colspan="1"><p>3,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prejuízo das operações descontinuadas atribuível aos detentores de ações ordinárias da controladora</p></td>      <td rowspan="1" colspan="1"><p>(2,00) [20]</p></td>      <td rowspan="1" colspan="1"><p>(0,99) [21]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado atribuível aos detentores de ações ordinárias da controladora</p></td>      <td rowspan="1" colspan="1"><p>3,00 [22]</p></td>      <td rowspan="1" colspan="1"><p>2,24[23]</p></td>     </tr>    </tbody>   </table>
+|  | LPA básico ($) | LPA diluído ($) |
+| --- | --- | --- |
+| Resultado das operações em continuidade atribuível aos detentores de ações ordinárias da controladora | 5,00 | 3,23 |
+| Prejuízo das operações descontinuadas atribuível aos detentores de ações ordinárias da controladora | (2,00) [20] | (0,99) [21] |
+| Resultado atribuível aos detentores de ações ordinárias da controladora | 3,00 [22] | 2,24[23] |
 
 Exemplo 10 - Instrumentos de controlada: cálculo do lucro por ação básico e diluído [24]
 
@@ -907,7 +985,13 @@ Dividendos pagos para as ações ordinárias: $ 21.000 ($ 2,10 por ação)
 
 Lucro por ação básico é calculado da seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado atribuível aos detentores de ações da controladora</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Menos dividendos pagos:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Preferenciais</p></td>      <td rowspan="1" colspan="1"><p>(33.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordinárias</p></td>      <td rowspan="1" colspan="1"><p>(21.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucros não distribuídos</p></td>      <td rowspan="1" colspan="1"><p>46.000</p></td>     </tr>    </tbody>   </table>
+|  | $ |
+| --- | --- |
+| Resultado atribuível aos detentores de ações da controladora | 100.000 |
+| Menos dividendos pagos: |  |
+| Preferenciais | (33.000) |
+| Ordinárias | (21.000) |
+| Lucros não distribuídos | 46.000 |
 
 Alocação dos lucros não distribuídos:
 
@@ -927,7 +1011,11 @@ B = $ 1,00
 
 Valores por ação básicos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ações preferenciais</p></td>      <td rowspan="1" colspan="1"><p>Ações ordinárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucros distribuídos</p></td>      <td rowspan="1" colspan="1"><p>$ 5,50</p></td>      <td rowspan="1" colspan="1"><p>$ 2,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucros não distribuídos</p></td>      <td rowspan="1" colspan="1"><p>$ 1,00</p></td>      <td rowspan="1" colspan="1"><p>$ 4,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Totais</p></td>      <td rowspan="1" colspan="1"><p>$ 6,50</p></td>      <td rowspan="1" colspan="1"><p>$ 6,10</p></td>     </tr>    </tbody>   </table>
+|  | Ações preferenciais | Ações ordinárias |
+| --- | --- | --- |
+| Lucros distribuídos | $ 5,50 | $ 2,10 |
+| Lucros não distribuídos | $ 1,00 | $ 4,00 |
+| Totais | $ 6,50 | $ 6,10 |
 
 Exemplo 12 - Cálculo e apresentação do lucro por ação básico e diluído (exemplo abrangente) [38]
 
@@ -957,7 +1045,7 @@ Opções: Opções para comprar 1.500.000 ações ordinárias no valor de $ 75 p
 
 Alíquota de impostos: A alíquota de impostos era de 40% no ano de 20X1.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>Lucro (prejuízo) das operações em continuidade atribuível à controladora <sup></sup> [39]</p></td>      <td rowspan="1" colspan="1"><p>Lucro (prejuízo) atribuível à controladora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Primeiro trimestre</p></td>      <td rowspan="1" colspan="1"><p>5.000.000</p></td>      <td rowspan="1" colspan="1"><p>5.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segundo trimestre</p></td>      <td rowspan="1" colspan="1"><p>6.500.000</p></td>      <td rowspan="1" colspan="1"><p>6.500.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Terceiro trimestre</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>(1.000.000) <sup></sup> [40]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quarto trimestre</p></td>      <td rowspan="1" colspan="1"><p>(700.000)</p></td>      <td rowspan="1" colspan="1"><p>(700.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anual</p></td>      <td rowspan="1" colspan="1"><p>11.800.000</p></td>      <td rowspan="1" colspan="1"><p>9.800.000</p></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr></tr> <tr> <td rowspan="1" colspan="1"><p>20X1</p></td> <td rowspan="1" colspan="1"><p>Lucro (prejuízo) das operações em continuidade atribuível à controladora <sup></sup> [39]</p></td> <td rowspan="1" colspan="1"><p>Lucro (prejuízo) atribuível à controladora</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Primeiro trimestre</p></td> <td rowspan="1" colspan="1"><p>5.000.000</p></td> <td rowspan="1" colspan="1"><p>5.000.000</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Segundo trimestre</p></td> <td rowspan="1" colspan="1"><p>6.500.000</p></td> <td rowspan="1" colspan="1"><p>6.500.000</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Terceiro trimestre</p></td> <td rowspan="1" colspan="1"><p>1.000.000</p></td> <td rowspan="1" colspan="1"><p>(1.000.000) <sup></sup> [40]</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Quarto trimestre</p></td> <td rowspan="1" colspan="1"><p>(700.000)</p></td> <td rowspan="1" colspan="1"><p>(700.000)</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Anual</p></td> <td rowspan="1" colspan="1"><p>11.800.000</p></td> <td rowspan="1" colspan="1"><p>9.800.000</p></td> </tr> </tbody> </table>
 
 Primeiro trimestre de 20X1
 
@@ -969,7 +1057,13 @@ Menos: dividendos das ações preferenciais: ($ 40.000 ) [41]
 
 Resultado atribuível aos detentores de ações ordinárias da controladora: $ 4.960.000
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas</p></td>      <td rowspan="1" colspan="1"><p>Ações em poder dos acionistas</p></td>      <td rowspan="1" colspan="1"><p>Fração do período</p></td>      <td rowspan="1" colspan="1"><p>Média ponderada de ações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro - 28 de fevereiro</p></td>      <td rowspan="1" colspan="1"><p>5.000.000</p></td>      <td rowspan="1" colspan="1"><p>2/3</p></td>      <td rowspan="1" colspan="1"><p>3.333.333</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emissão de ações em 1º de março</p></td>      <td rowspan="1" colspan="1"><p>200.000</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de março - 31 de março</p></td>      <td rowspan="1" colspan="1"><p>5.200.000</p></td>      <td rowspan="1" colspan="1"><p>1/3</p></td>      <td rowspan="1" colspan="1"><p>1.733.333</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de ações</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5.066.666</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LPA básico</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$ 0,98</p></td>     </tr>    </tbody>   </table>
+| Datas | Ações em poder dos acionistas | Fração do período | Média ponderada de ações |
+| --- | --- | --- | --- |
+| 1º de janeiro - 28 de fevereiro | 5.000.000 | 2/3 | 3.333.333 |
+| Emissão de ações em 1º de março | 200.000 |  |  |
+| 1º de março - 31 de março | 5.200.000 | 1/3 | 1.733.333 |
+| Média ponderada de ações |  |  | 5.066.666 |
+| LPA básico |  |  | $ 0,98 |
 
 Cálculo do LPA diluído
 
@@ -1011,7 +1105,15 @@ Menos: dividendos das ações preferenciais: ($ 10.000) [45]
 
 Resultado atribuível aos detentores de ações ordinárias da controladora: $ 6.490.000
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas</p></td>      <td rowspan="1" colspan="1"><p>Ações em poder dos acionistas</p></td>      <td rowspan="1" colspan="1"><p>Fração do período</p></td>      <td rowspan="1" colspan="1"><p>Média ponderada de ações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de abril</p></td>      <td rowspan="1" colspan="1"><p>5.200.000</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conversão de bônus de 5% em 1º de abril</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de abril - 31 de maio</p></td>      <td rowspan="1" colspan="1"><p>5.680.000</p></td>      <td rowspan="1" colspan="1"><p>2/3</p></td>      <td rowspan="1" colspan="1"><p>3.786.666</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conversão de ações preferenciais em 1º de junho</p></td>      <td rowspan="1" colspan="1"><p>600.000</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de junho - 30 de junho</p></td>      <td rowspan="1" colspan="1"><p>6.280.000</p></td>      <td rowspan="1" colspan="1"><p>1/3</p></td>      <td rowspan="1" colspan="1"><p>2.093.333</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de ações</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5.880.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LPA básico</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$ 1,10</p></td>     </tr>    </tbody>   </table>
+| Datas | Ações em poder dos acionistas | Fração do período | Média ponderada de ações |
+| --- | --- | --- | --- |
+| 1º de abril | 5.200.000 |  |  |
+| Conversão de bônus de 5% em 1º de abril | 480.000 |  |  |
+| 1º de abril - 31 de maio | 5.680.000 | 2/3 | 3.786.666 |
+| Conversão de ações preferenciais em 1º de junho | 600.000 |  |  |
+| 1º de junho - 30 de junho | 6.280.000 | 1/3 | 2.093.333 |
+| Média ponderada de ações |  |  | 5.880.000 |
+| LPA básico |  |  | $ 1,10 |
 
 Cálculo do LPA diluído
 
@@ -1053,7 +1155,12 @@ Prejuízo proveniente de operações descontinuadas atribuível à controladora:
 
 Prejuízo atribuível aos detentores de ações ordinárias da controladora: ($ 1.010.000)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas</p></td>      <td rowspan="1" colspan="1"><p>Ações em poder dos acionistas</p></td>      <td rowspan="1" colspan="1"><p>Fração do período</p></td>      <td rowspan="1" colspan="1"><p>Média ponderada de ações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de julho - 31 de agosto</p></td>      <td rowspan="1" colspan="1"><p>6.280.000</p></td>      <td rowspan="1" colspan="1"><p>2/3</p></td>      <td rowspan="1" colspan="1"><p>4.186.666</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exercício de warrants em 1º de setembro</p></td>      <td rowspan="1" colspan="1"><p>600.000</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de setembro - 31 de setembro</p></td>      <td rowspan="1" colspan="1"><p>6.880.000</p></td>      <td rowspan="1" colspan="1"><p>1/3</p></td>      <td rowspan="1" colspan="1"><p>2.293.333</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de ações</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6.480.000</p></td>     </tr>    </tbody>   </table>
+| Datas | Ações em poder dos acionistas | Fração do período | Média ponderada de ações |
+| --- | --- | --- | --- |
+| 1º de julho - 31 de agosto | 6.280.000 | 2/3 | 4.186.666 |
+| Exercício de warrants em 1º de setembro | 600.000 |  |  |
+| 1º de setembro - 31 de setembro | 6.880.000 | 1/3 | 2.293.333 |
+| Média ponderada de ações |  |  | 6.480.000 |
 
 LPA básico
 
@@ -1111,7 +1218,10 @@ Mais: dividendos das ações preferenciais: ($ 10.000)
 
 Prejuízo atribuível aos detentores de ações ordinárias da controladora: ($ 710.000)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas</p></td>      <td rowspan="1" colspan="1"><p>Ações em poder dos acionistas</p></td>      <td rowspan="1" colspan="1"><p>Fração do período</p></td>      <td rowspan="1" colspan="1"><p>Média ponderada de ações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outubro - 31 de dezembro</p></td>      <td rowspan="1" colspan="1"><p>6.880.000</p></td>      <td rowspan="1" colspan="1"><p>3/3</p></td>      <td rowspan="1" colspan="1"><p>6.880.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de ações</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6.880.000</p></td>     </tr>    </tbody>   </table>
+| Datas | Ações em poder dos acionistas | Fração do período | Média ponderada de ações |
+| --- | --- | --- | --- |
+| Outubro - 31 de dezembro | 6.880.000 | 3/3 | 6.880.000 |
+| Média ponderada de ações |  |  | 6.880.000 |
 
 LPA básico e diluído
 
@@ -1133,7 +1243,18 @@ Prejuízo proveniente de operações descontinuadas atribuível a controladora: 
 
 Resultado atribuível aos detentores de ações ordinárias da controladora: $ 9.730.000
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas</p></td>      <td rowspan="1" colspan="1"><p>Ações em poder dos acionistas</p></td>      <td rowspan="1" colspan="1"><p>Fração do período</p></td>      <td rowspan="1" colspan="1"><p>Média ponderada de ações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de janeiro - 28 de fevereiro</p></td>      <td rowspan="1" colspan="1"><p>5.000.000</p></td>      <td rowspan="1" colspan="1"><p>2/12</p></td>      <td rowspan="1" colspan="1"><p>833.333</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emissão de ações em 1º de março</p></td>      <td rowspan="1" colspan="1"><p>200.000</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de março - 31 de março</p></td>      <td rowspan="1" colspan="1"><p>5.200.000</p></td>      <td rowspan="1" colspan="1"><p>1/12</p></td>      <td rowspan="1" colspan="1"><p>433.333</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conversão de bônus de 5% em 1º de abril</p></td>      <td rowspan="1" colspan="1"><p>480.000</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de abril - 31 de maio</p></td>      <td rowspan="1" colspan="1"><p>5.680.000</p></td>      <td rowspan="1" colspan="1"><p>2/12</p></td>      <td rowspan="1" colspan="1"><p>946.667</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conversão de ações preferenciais em 1º de junho</p></td>      <td rowspan="1" colspan="1"><p>600.000</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 º de junho - 31 de agosto</p></td>      <td rowspan="1" colspan="1"><p>6.280.000</p></td>      <td rowspan="1" colspan="1"><p>3/12</p></td>      <td rowspan="1" colspan="1"><p>1.570.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exercício de warrants em 1º de setembro</p></td>      <td rowspan="1" colspan="1"><p>600.000</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º de setembro - 31 de dezembro</p></td>      <td rowspan="1" colspan="1"><p>6.880.000</p></td>      <td rowspan="1" colspan="1"><p>4/12</p></td>      <td rowspan="1" colspan="1"><p>2.293.333</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de ações</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>6.076.667</p></td>     </tr>    </tbody>   </table>
+| Datas | Ações em poder dos acionistas | Fração do período | Média ponderada de ações |
+| --- | --- | --- | --- |
+| 1º de janeiro - 28 de fevereiro | 5.000.000 | 2/12 | 833.333 |
+| Emissão de ações em 1º de março | 200.000 |  |  |
+| 1º de março - 31 de março | 5.200.000 | 1/12 | 433.333 |
+| Conversão de bônus de 5% em 1º de abril | 480.000 |  |  |
+| 1º de abril - 31 de maio | 5.680.000 | 2/12 | 946.667 |
+| Conversão de ações preferenciais em 1º de junho | 600.000 |  |  |
+| 1 º de junho - 31 de agosto | 6.280.000 | 3/12 | 1.570.000 |
+| Exercício de warrants em 1º de setembro | 600.000 |  |  |
+| 1º de setembro - 31 de dezembro | 6.880.000 | 4/12 | 2.293.333 |
+| Média ponderada de ações |  |  | 6.076.667 |
 
 LPA básico
 
@@ -1205,7 +1326,16 @@ Resultado: $ 1,48
 
 A tabela a seguir inclui os dados de lucro por ação, por trimestre e anual, para a Companhia A. O objetivo desta tabela é ilustrar que a soma dos quatro lucros por ação trimestrais não é necessariamente igual ao lucro por ação anual. O Pronunciamento não exige a divulgação dessa informação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Primeiro trimestre</p></td>      <td rowspan="1" colspan="1"><p>Segundo trimestre</p></td>      <td rowspan="1" colspan="1"><p>Terceiro trimestre</p></td>      <td rowspan="1" colspan="1"><p>Quarto trimestre</p></td>      <td rowspan="1" colspan="1"><p>Anual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LPA básico</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro (prejuízo) das operações em continuidade</p></td>      <td rowspan="1" colspan="1"><p>0,98</p></td>      <td rowspan="1" colspan="1"><p>1,10</p></td>      <td rowspan="1" colspan="1"><p>0,15</p></td>      <td rowspan="1" colspan="1"><p>(0,10)</p></td>      <td rowspan="1" colspan="1"><p>1,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prejuízo das operações descontinuadas</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>(0,31)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>(0,33)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro (prejuízo)</p></td>      <td rowspan="1" colspan="1"><p>0,98</p></td>      <td rowspan="1" colspan="1"><p>1,10</p></td>      <td rowspan="1" colspan="1"><p>(0,16)</p></td>      <td rowspan="1" colspan="1"><p>(0,10)</p></td>      <td rowspan="1" colspan="1"><p>1,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LPA diluído</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro (prejuízo) das operações em continuidade</p></td>      <td rowspan="1" colspan="1"><p>0,80</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>0,15</p></td>      <td rowspan="1" colspan="1"><p>(0,10)</p></td>      <td rowspan="1" colspan="1"><p>1,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prejuízo das operações descontinuadas</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>(0,30)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>(0,30)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro (prejuízo)</p></td>      <td rowspan="1" colspan="1"><p>0,80</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>(0,15)</p></td>      <td rowspan="1" colspan="1"><p>(0,10)</p></td>      <td rowspan="1" colspan="1"><p>1,48</p></td>     </tr>    </tbody>   </table>
+|  | Primeiro trimestre | Segundo trimestre | Terceiro trimestre | Quarto trimestre | Anual |
+| --- | --- | --- | --- | --- | --- |
+| LPA básico | $ | $ | $ | $ | $ |
+| Lucro (prejuízo) das operações em continuidade | 0,98 | 1,10 | 0,15 | (0,10) | 1,93 |
+| Prejuízo das operações descontinuadas | - | - | (0,31) | - | (0,33) |
+| Lucro (prejuízo) | 0,98 | 1,10 | (0,16) | (0,10) | 1,60 |
+| LPA diluído |  |  |  |  |  |
+| Lucro (prejuízo) das operações em continuidade | 0,80 | 1,00 | 0,15 | (0,10) | 1,78 |
+| Prejuízo das operações descontinuadas | - | - | (0,30) | - | (0,30) |
+| Lucro (prejuízo) | 0,80 | 1,00 | (0,15) | (0,10) | 1,48 |
 
 Apêndice C - Outros exemplos
 
@@ -1221,11 +1351,24 @@ O capital social da Companhia Alfa, em 20X1, é representado por 3.194.196 açõ
 
 Memória de cálculo do resultado por ação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Lucro líquido do exercício</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de</p><p>ações ordinárias</p></td>      <td rowspan="1" colspan="1"><p>Resultado por ação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>7.379</p></td>      <td rowspan="1" colspan="1"><p>3.194</p></td>      <td rowspan="1" colspan="1"><p>2,3101</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X0</p></td>      <td rowspan="1" colspan="1"><p>6.785</p></td>      <td rowspan="1" colspan="1"><p>3.194</p></td>      <td rowspan="1" colspan="1"><p>2,1242</p></td>     </tr>    </tbody>   </table>
+| Ano | Lucro líquido do exercício | Quantidade de<br>ações ordinárias | Resultado por ação |
+| --- | --- | --- | --- |
+| 20X1 | 7.379 | 3.194 | 2,3101 |
+| 20X0 | 6.785 | 3.194 | 2,1242 |
 
 Divulgação na Demonstração do Resultado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Demonstração do Resultado Consolidado</p><p>Para os exercícios findos em 31 de dezembro de 20X1 e 20X0</p><p>(Valores expressos em milhares, exceto lucro por ação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>20X0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido do exercício</p></td>      <td rowspan="1" colspan="1"><p>$ 7.379</p></td>      <td rowspan="1" colspan="1"><p>$ 6.785</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de ações ordinárias</p></td>      <td rowspan="1" colspan="1"><p>3.194.196</p></td>      <td rowspan="1" colspan="1"><p>3.194.196</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido básico e diluído por ação</p></td>      <td rowspan="1" colspan="1"><p>$ 2,310</p></td>      <td rowspan="1" colspan="1"><p>$ 2,124</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Demonstração do Resultado Consolidado<br>Para os exercícios findos em 31 de dezembro de 20X1 e 20X0<br>(Valores expressos em milhares, exceto lucro por ação)</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td>20X1</td><td>20X0</td></tr>
+<tr><td>Lucro líquido do exercício</td><td>$ 7.379</td><td>$ 6.785</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Quantidade de ações ordinárias</td><td>3.194.196</td><td>3.194.196</td></tr>
+<tr><td>Lucro líquido básico e diluído por ação</td><td>$ 2,310</td><td>$ 2,124</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 Comentários:
 
@@ -1239,7 +1382,10 @@ Utilizando as informações apresentadas no exemplo 1A, considere ainda, para c�
 
 Memória de cálculo do resultado por ação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Lucro líquido do exercício em $ mil</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de ações ordinárias</p></td>      <td rowspan="1" colspan="1"><p>Resultado por ação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>$ 7.379</p></td>      <td rowspan="1" colspan="1"><p>9.582.588</p></td>      <td rowspan="1" colspan="1"><p>$ 0,770</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X0</p></td>      <td rowspan="1" colspan="1"><p>$ 6.785</p></td>      <td rowspan="1" colspan="1"><p>9.582.588</p></td>      <td rowspan="1" colspan="1"><p>$ 0,708</p></td>     </tr>    </tbody>   </table>
+| Ano | Lucro líquido do exercício em $ mil | Quantidade de ações ordinárias | Resultado por ação |
+| --- | --- | --- | --- |
+| 20X1 | $ 7.379 | 9.582.588 | $ 0,770 |
+| 20X0 | $ 6.785 | 9.582.588 | $ 0,708 |
 
 (\*) 3.194.196 x 3 = 9.582.588 ações ordinárias (após desdobramento)
 
@@ -1271,29 +1417,75 @@ O Conselho de Administração aprovou o encerramento do programa em 15 de abril 
 
 A companhia evidenciou a seguinte movimentação na quantidade de ações para os exercícios findos em 31 de dezembro de 20X1 e 20X0:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Nota - Capital Social - Movimentação na quantidade de ações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Ações emitidas</p></td>      <td rowspan="1" colspan="1"><p>Ações em tesouraria</p></td>      <td rowspan="1" colspan="1"><p>Ações totais com os acionistas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo no início do ano</p></td>      <td rowspan="1" colspan="1"><p>1/1/20X0</p></td>      <td rowspan="1" colspan="1"><p>78.921.345</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>78.921.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emissão de novas ações</p></td>      <td rowspan="1" colspan="1"><p>19/3/20X0</p></td>      <td rowspan="1" colspan="1"><p>6.374.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.374.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Compra de ações próprias</p></td>      <td rowspan="1" colspan="1"><p>31/7/20X0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>(2.300.000)</p></td>      <td rowspan="1" colspan="1"><p>(2.300.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo no final do ano</p></td>      <td rowspan="1" colspan="1"><p>31/12/20X0</p></td>      <td rowspan="1" colspan="1"><p>85.295.345</p></td>      <td rowspan="1" colspan="1"><p>(2.300.000)</p></td>      <td rowspan="1" colspan="1"><p>82.995.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emissão de novas ações</p></td>      <td rowspan="1" colspan="1"><p>25/3/20X1</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>(3.000.000)</p></td>      <td rowspan="1" colspan="1"><p>(3.000.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo no final do ano</p></td>      <td rowspan="1" colspan="1"><p>31/12/20X1</p></td>      <td rowspan="1" colspan="1"><p>85.295.345</p></td>      <td rowspan="1" colspan="1"><p>(5.300.000)</p></td>      <td rowspan="1" colspan="1"><p>79.995.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Nota - Capital Social - Movimentação na quantidade de ações</td></tr>
+<tr><td></td><td>Data</td><td>Ações emitidas</td><td>Ações em tesouraria</td><td>Ações totais com os acionistas</td></tr>
+<tr><td>Saldo no início do ano</td><td>1/1/20X0</td><td>78.921.345</td><td>-</td><td>78.921.345</td></tr>
+<tr><td>Emissão de novas ações</td><td>19/3/20X0</td><td>6.374.000</td><td>-</td><td>6.374.000</td></tr>
+<tr><td>Compra de ações próprias</td><td>31/7/20X0</td><td>-</td><td>(2.300.000)</td><td>(2.300.000)</td></tr>
+<tr><td>Saldo no final do ano</td><td>31/12/20X0</td><td>85.295.345</td><td>(2.300.000)</td><td>82.995.345</td></tr>
+<tr><td>Emissão de novas ações</td><td>25/3/20X1</td><td>-</td><td>(3.000.000)</td><td>(3.000.000)</td></tr>
+<tr><td>Saldo no final do ano</td><td>31/12/20X1</td><td>85.295.345</td><td>(5.300.000)</td><td>79.995.345</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Memória de cálculo da média ponderada do número de ações:
 
 Exercício de 20X0:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de ações</p></td>      <td rowspan="1" colspan="1"><p>Número de dias - %</p></td>      <td rowspan="1" colspan="1"><p>Média ponderada de ações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1/1/20X0</p></td>      <td rowspan="1" colspan="1"><p>78.921.345</p></td>      <td rowspan="1" colspan="1"><p>365 - 100%</p></td>      <td rowspan="1" colspan="1"><p>78.921.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19/3/20X0</p></td>      <td rowspan="1" colspan="1"><p>6.374.000</p></td>      <td rowspan="1" colspan="1"><p>287 - 78,630%</p></td>      <td rowspan="1" colspan="1"><p>5.011.885</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31/7/20X0</p></td>      <td rowspan="1" colspan="1"><p>(2.300.000)</p></td>      <td rowspan="1" colspan="1"><p>153 - 41,918%</p></td>      <td rowspan="1" colspan="1"><p>(964.110)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>82.995.345</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>82.969.120</p></td>     </tr>    </tbody>   </table>
+| Data | Quantidade de ações | Número de dias - % | Média ponderada de ações |
+| --- | --- | --- | --- |
+| 1/1/20X0 | 78.921.345 | 365 - 100% | 78.921.345 |
+| 19/3/20X0 | 6.374.000 | 287 - 78,630% | 5.011.885 |
+| 31/7/20X0 | (2.300.000) | 153 - 41,918% | (964.110) |
+|  | 82.995.345 |  | 82.969.120 |
 
 Exercício de 20X1:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de</p><p>ações</p></td>      <td rowspan="1" colspan="1"><p>Numero de dias</p></td>      <td rowspan="1" colspan="1"><p>Média ponderada</p><p>de ações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1/1/20X1</p></td>      <td rowspan="1" colspan="1"><p>82.995.345</p></td>      <td rowspan="1" colspan="1"><p>365 - 100%</p></td>      <td rowspan="1" colspan="1"><p>82.995.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25/3/20X1</p></td>      <td rowspan="1" colspan="1"><p>(3.000.000)</p></td>      <td rowspan="1" colspan="1"><p>281 - 76,986%</p></td>      <td rowspan="1" colspan="1"><p>(2.309.589)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>79.995.345</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>80.685.756</p></td>     </tr>    </tbody>   </table>
+| Data | Quantidade de<br>ações | Numero de dias | Média ponderada<br>de ações |
+| --- | --- | --- | --- |
+| 1/1/20X1 | 82.995.345 | 365 - 100% | 82.995.345 |
+| 25/3/20X1 | (3.000.000) | 281 - 76,986% | (2.309.589) |
+|  | 79.995.345 |  | 80.685.756 |
 
 Memória de cálculo do resultado por ação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Lucro (prejuízo) líquido do exercício em $ mil</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de ações</p></td>      <td rowspan="1" colspan="1"><p>Resultado por ação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>$ 125.935</p></td>      <td rowspan="1" colspan="1"><p>80.685.756</p></td>      <td rowspan="1" colspan="1"><p>$ 1,561</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X0</p></td>      <td rowspan="1" colspan="1"><p>$ (12.701)</p></td>      <td rowspan="1" colspan="1"><p>82.969.120</p></td>      <td rowspan="1" colspan="1"><p>$ (0,153)</p></td>     </tr>    </tbody>   </table>
+| Ano | Lucro (prejuízo) líquido do exercício em $ mil | Quantidade de ações | Resultado por ação |
+| --- | --- | --- | --- |
+| 20X1 | $ 125.935 | 80.685.756 | $ 1,561 |
+| 20X0 | $ (12.701) | 82.969.120 | $ (0,153) |
 
 Divulgação na Demonstração do Resultado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Demonstração do Resultado</p><p>Para os exercícios findos em 31 de dezembro de 20X1 e 20X0</p><p>Valores expressos em milhares, exceto lucro por ação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>20X0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro (prejuízo) líquido do exercício</p></td>      <td rowspan="1" colspan="1"><p>$ 125.935</p></td>      <td rowspan="1" colspan="1"><p>$ (12.701)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro (prejuízo) básico e diluído por ação</p></td>      <td rowspan="1" colspan="1"><p>$ 1,561</p></td>      <td rowspan="1" colspan="1"><p>$ (0,153)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Demonstração do Resultado<br>Para os exercícios findos em 31 de dezembro de 20X1 e 20X0<br>Valores expressos em milhares, exceto lucro por ação)</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td>20X1</td><td>20X0</td></tr>
+<tr><td>Lucro (prejuízo) líquido do exercício</td><td>$ 125.935</td><td>$ (12.701)</td></tr>
+<tr><td>Lucro (prejuízo) básico e diluído por ação</td><td>$ 1,561</td><td>$ (0,153)</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 Divulgação em notas explicativas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota - Resultado por ação</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>A tabela a seguir estabelece o cálculo do lucro (prejuízo) líquido por ação para os exercícios findos em 31 de dezembro de 20X1 e 20X0 (em milhares, exceto valor por ação):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Numerador</p></td>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>20X0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro (prejuízo) líquido do exercício</p></td>      <td rowspan="1" colspan="1"><p>$ 125.935</p></td>      <td rowspan="1" colspan="1"><p>$ (12.701)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominador</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada do número de ações ordinárias</p></td>      <td rowspan="1" colspan="1"><p>80.685.756</p></td>      <td rowspan="1" colspan="1"><p>82.969.120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro (prejuízo) básico e diluído por ação ordinária</p></td>      <td rowspan="1" colspan="1"><p>$ 1,561</p></td>      <td rowspan="1" colspan="1"><p>$ (0,153)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nota - Resultado por ação</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">A tabela a seguir estabelece o cálculo do lucro (prejuízo) líquido por ação para os exercícios findos em 31 de dezembro de 20X1 e 20X0 (em milhares, exceto valor por ação):</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Numerador</td><td>20X1</td><td>20X0</td></tr>
+<tr><td>Lucro (prejuízo) líquido do exercício</td><td>$ 125.935</td><td>$ (12.701)</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Denominador</td><td></td><td></td></tr>
+<tr><td>Média ponderada do número de ações ordinárias</td><td>80.685.756</td><td>82.969.120</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Lucro (prejuízo) básico e diluído por ação ordinária</td><td>$ 1,561</td><td>$ (0,153)</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 Comentários:
 
@@ -1317,7 +1509,16 @@ O capital subscrito e integralizado da companhia é composto de ações ordinár
 
 A companhia evidenciou as seguintes informações em notas explicativas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Nota 5 - Patrimônio líquido - Capital social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Exercícios findos em 31 de dezembro de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital total em ações</p></td>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>20X0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ordinárias</p></td>      <td rowspan="1" colspan="1"><p>137.232.198</p></td>      <td rowspan="1" colspan="1"><p>137.232.198</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Preferenciais</p></td>      <td rowspan="1" colspan="1"><p>269.619.276</p></td>      <td rowspan="1" colspan="1"><p>213.245.276</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>406.851.474</p></td>      <td rowspan="1" colspan="1"><p>350.477.474</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Nota 5 - Patrimônio líquido - Capital social</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td colspan="2">Exercícios findos em 31 de dezembro de</td></tr>
+<tr><td>Capital total em ações</td><td>20X1</td><td>20X0</td></tr>
+<tr><td>- Ordinárias</td><td>137.232.198</td><td>137.232.198</td></tr>
+<tr><td>- Preferenciais</td><td>269.619.276</td><td>213.245.276</td></tr>
+<tr><td></td><td>406.851.474</td><td>350.477.474</td></tr>
+</table>
 
 Em Assembleia Geral Extraordinária aprovou o aumento de capital de $ 3.340.000 com a emissão (em dinheiro) de 56.374.000 ações preferenciais escriturais, todas nominativas e sem valor nominal. A oferta pública de ações ocorreu em 30 de junho de 20X1. Não ocorreu alteração na quantidade de ações no exercício de 20X0.
 
@@ -1325,33 +1526,101 @@ Memória de cálculo da média ponderada do número de ações:
 
 Exercício de 20X1:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p><p>de ações preferenciais</p></td>      <td rowspan="1" colspan="1"><p>Número de dias</p></td>      <td rowspan="1" colspan="1"><p>Média ponderada de ações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1/1/20X1</p></td>      <td rowspan="1" colspan="1"><p>213.245.276</p></td>      <td rowspan="1" colspan="1"><p>365</p></td>      <td rowspan="1" colspan="1"><p>213.245.276</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30/6/20X1</p></td>      <td rowspan="1" colspan="1"><p>56.374.000</p></td>      <td rowspan="1" colspan="1"><p>184</p></td>      <td rowspan="1" colspan="1"><p>28.418.674</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>269.619.276</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>241.663.950</p></td>     </tr>    </tbody>   </table>
+| Data | Quantidade<br>de ações preferenciais | Número de dias | Média ponderada de ações |
+| --- | --- | --- | --- |
+| 1/1/20X1 | 213.245.276 | 365 | 213.245.276 |
+| 30/6/20X1 | 56.374.000 | 184 | 28.418.674 |
+|  | 269.619.276 |  | 241.663.950 |
 
 Memória de cálculo do número teórico de ações, conforme rentabilidade específica das ações preferenciais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Quantidade média de ações preferenciais</p></td>      <td rowspan="1" colspan="1"><p>Fator de ajuste *</p></td>      <td rowspan="1" colspan="1"><p>Quant. média de ações preferenciais ajustadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>241.663.950</p></td>      <td rowspan="1" colspan="1"><p>1,10</p></td>      <td rowspan="1" colspan="1"><p>265.830.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X0</p></td>      <td rowspan="1" colspan="1"><p>213.245.276</p></td>      <td rowspan="1" colspan="1"><p>1,10</p></td>      <td rowspan="1" colspan="1"><p>234.569.804</p></td>     </tr>    </tbody>   </table>
+| Ano | Quantidade média de ações preferenciais | Fator de ajuste \* | Quant. média de ações preferenciais ajustadas |
+| --- | --- | --- | --- |
+| 20X1 | 241.663.950 | 1,10 | 265.830.345 |
+| 20X0 | 213.245.276 | 1,10 | 234.569.804 |
 
 \* Remuneração 10% acima das ações ordinárias
 
 Memória de cálculo do resultado por ação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Lucro líquido</p><p>do exercício</p><p>em $ mil (a)</p></td>      <td rowspan="1" colspan="1"><p>Quant. média de ações</p><p>após ajuste</p><p>(b)</p></td>      <td rowspan="1" colspan="1"><p>Resultado por</p><p>ação ordinária <sup>1</sup> </p><p>(a/b=c)</p></td>      <td rowspan="1" colspan="1"><p>Resultado por ação preferencial</p><p>(c x 1,1)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>$ 763.258</p></td>      <td rowspan="1" colspan="1"><p>403.062.543</p></td>      <td rowspan="1" colspan="1"><p>$ 1,894</p></td>      <td rowspan="1" colspan="1"><p>$ 2,083</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X0</p></td>      <td rowspan="1" colspan="1"><p>$ 238.839</p></td>      <td rowspan="1" colspan="1"><p>371.802.002</p></td>      <td rowspan="1" colspan="1"><p>$ 0,642</p></td>      <td rowspan="1" colspan="1"><p>$ 0,707</p></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr></tr> <tr> <td rowspan="1" colspan="1"><p>Ano</p></td> <td rowspan="1" colspan="1"><p>Lucro líquido</p><p>do exercício</p><p>em $ mil (a)</p></td> <td rowspan="1" colspan="1"><p>Quant. média de ações</p><p>após ajuste</p><p>(b)</p></td> <td rowspan="1" colspan="1"><p>Resultado por</p><p>ação ordinária <sup>1</sup> </p><p>(a/b=c)</p></td> <td rowspan="1" colspan="1"><p>Resultado por ação preferencial</p><p>(c x 1,1)</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>20X1</p></td> <td rowspan="1" colspan="1"><p>$ 763.258</p></td> <td rowspan="1" colspan="1"><p>403.062.543</p></td> <td rowspan="1" colspan="1"><p>$ 1,894</p></td> <td rowspan="1" colspan="1"><p>$ 2,083</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>20X0</p></td> <td rowspan="1" colspan="1"><p>$ 238.839</p></td> <td rowspan="1" colspan="1"><p>371.802.002</p></td> <td rowspan="1" colspan="1"><p>$ 0,642</p></td> <td rowspan="1" colspan="1"><p>$ 0,707</p></td> </tr> </tbody> </table>
 
 (1) Em 20X1: 137.232.198 ações ordinárias e 265.830.345 ações preferenciais. Em 20X0: 137.232.198 ações ordinárias e 234.569.804 ações preferenciais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="3"><p>Lucro atribuível aos acionistas em $ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ordinárias</p></td>      <td rowspan="1" colspan="1"><p>Preferenciais</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>$ 259.869</p></td>      <td rowspan="1" colspan="1"><p>$ 503.389</p></td>      <td rowspan="1" colspan="1"><p>$ 763.258</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X0</p></td>      <td rowspan="1" colspan="1"><p>$ 88.156</p></td>      <td rowspan="1" colspan="1"><p>$ 150.683</p></td>      <td rowspan="1" colspan="1"><p>$ 238.839</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Ano</td><td colspan="3">Lucro atribuível aos acionistas em $ mil</td></tr>
+<tr><td></td><td>Ordinárias</td><td>Preferenciais</td><td>Total</td></tr>
+<tr><td>20X1</td><td>$ 259.869</td><td>$ 503.389</td><td>$ 763.258</td></tr>
+<tr><td>20X0</td><td>$ 88.156</td><td>$ 150.683</td><td>$ 238.839</td></tr>
+</table>
 
 Divulgação na Demonstração do Resultado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Demonstração do Resultado</p><p>Para os exercícios findos em 31 de dezembro de 20X1 e 20X0</p><p>(Valores expressos em milhares, exceto lucro por ação)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>20X0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro (prejuízo) líquido do exercício</p></td>      <td rowspan="1" colspan="1"><p>$ 763.258</p></td>      <td rowspan="1" colspan="1"><p>$ 238.839</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Resultado básico e diluído por ação atribuído</p><p>aos acionistas da companhia</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>por ação preferencial</p></td>      <td rowspan="1" colspan="1"><p>$ 2,083</p></td>      <td rowspan="1" colspan="1"><p>$ 0,707</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>por ação ordinária</p></td>      <td rowspan="1" colspan="1"><p>$ 1,894</p></td>      <td rowspan="1" colspan="1"><p>$ 0,642</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Demonstração do Resultado<br>Para os exercícios findos em 31 de dezembro de 20X1 e 20X0<br>(Valores expressos em milhares, exceto lucro por ação)</td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td>20X1</td><td>20X0</td></tr>
+<tr><td>Lucro (prejuízo) líquido do exercício</td><td>$ 763.258</td><td>$ 238.839</td></tr>
+<tr><td colspan="2">Resultado básico e diluído por ação atribuído<br>aos acionistas da companhia</td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>por ação preferencial</td><td>$ 2,083</td><td>$ 0,707</td></tr>
+<tr><td>por ação ordinária</td><td>$ 1,894</td><td>$ 0,642</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 Divulgação em notas explicativas: (modelo padrão)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nota - Resultado por ação</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>A tabela a seguir estabelece o cálculo de lucros por ação para os exercícios findos em 31 de dezembro de 20X1 e 20X0 (em milhares, exceto valor por ação):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Exercícios findos em 31 de dezembro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Numerador</p></td>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>20X0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Lucro líquido do exercício atribuído aos acionistas</p><p>da companhia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro disponível aos acionistas preferenciais</p></td>      <td rowspan="1" colspan="1"><p>$ 503.389</p></td>      <td rowspan="1" colspan="1"><p>$ 150.683</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro disponível aos acionistas ordinários</p></td>      <td rowspan="1" colspan="1"><p>$ 259.869</p></td>      <td rowspan="1" colspan="1"><p>$ 88.156</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$ 763.258</p></td>      <td rowspan="1" colspan="1"><p>$ 238.839</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Denominador (em milhares de ações)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de número de ações preferenciais</p></td>      <td rowspan="1" colspan="1"><p>241.663.950</p></td>      <td rowspan="1" colspan="1"><p>213.245.276</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de número de ações ordinárias</p></td>      <td rowspan="1" colspan="1"><p>137.232.198</p></td>      <td rowspan="1" colspan="1"><p>137.232.198</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>378.896.148</p></td>      <td rowspan="1" colspan="1"><p>350.477.474</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Resultado básico e diluído por ação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação preferencial</p></td>      <td rowspan="1" colspan="1"><p>$ 2,083</p></td>      <td rowspan="1" colspan="1"><p>$ 0,707</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação ordinária</p></td>      <td rowspan="1" colspan="1"><p>$ 1,894</p></td>      <td rowspan="1" colspan="1"><p>$ 0,642</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nota - Resultado por ação</td><td></td></tr>
+<tr><td colspan="3">A tabela a seguir estabelece o cálculo de lucros por ação para os exercícios findos em 31 de dezembro de 20X1 e 20X0 (em milhares, exceto valor por ação):</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td colspan="2">Exercícios findos em 31 de dezembro</td></tr>
+<tr><td>Numerador</td><td>20X1</td><td>20X0</td></tr>
+<tr><td colspan="3">Lucro líquido do exercício atribuído aos acionistas<br>da companhia</td></tr>
+<tr><td>Lucro disponível aos acionistas preferenciais</td><td>$ 503.389</td><td>$ 150.683</td></tr>
+<tr><td>Lucro disponível aos acionistas ordinários</td><td>$ 259.869</td><td>$ 88.156</td></tr>
+<tr><td></td><td>$ 763.258</td><td>$ 238.839</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Denominador (em milhares de ações)</td></tr>
+<tr><td>Média ponderada de número de ações preferenciais</td><td>241.663.950</td><td>213.245.276</td></tr>
+<tr><td>Média ponderada de número de ações ordinárias</td><td>137.232.198</td><td>137.232.198</td></tr>
+<tr><td>Total</td><td>378.896.148</td><td>350.477.474</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Resultado básico e diluído por ação</td></tr>
+<tr><td>Ação preferencial</td><td>$ 2,083</td><td>$ 0,707</td></tr>
+<tr><td>Ação ordinária</td><td>$ 1,894</td><td>$ 0,642</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 Divulgação em notas explicativas: (modelo alternativo)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nota - Resultado por ação</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>A tabela a seguir estabelece o cálculo de lucros por ação para os exercícios findos em 31 de dezembro de 20X1 e 20X0 (em milhares, exceto valor por ação):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Exercícios findos em 31 de dezembro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Numerador</p></td>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>20X0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido do exercício disponível aos acionistas</p></td>      <td rowspan="1" colspan="1"><p>$ 763.258</p></td>      <td rowspan="1" colspan="1"><p>$ 238.839</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominador</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada do número de ações ordinárias</p></td>      <td rowspan="1" colspan="1"><p>137.232.198</p></td>      <td rowspan="1" colspan="1"><p>137.232.198</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada do número de ações preferenciais</p></td>      <td rowspan="1" colspan="1"><p>241.663.950</p></td>      <td rowspan="1" colspan="1"><p>213.245.276</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Remuneração adicional das ações preferenciais (10%)</p></td>      <td rowspan="1" colspan="1"><p>1,10</p></td>      <td rowspan="1" colspan="1"><p>1,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada do número de ações preferenciais ajustadas</p></td>      <td rowspan="1" colspan="1"><p>265.830.345</p></td>      <td rowspan="1" colspan="1"><p>234.569.804</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominador para lucros básicos por ação</p></td>      <td rowspan="1" colspan="1"><p>403.062.543</p></td>      <td rowspan="1" colspan="1"><p>371.802.002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro básico e diluído por ação ordinária</p></td>      <td rowspan="1" colspan="1"><p>$ 1,894</p></td>      <td rowspan="1" colspan="1"><p>$ 0,642</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10% - Ações preferenciais</p></td>      <td rowspan="1" colspan="1"><p>1,10</p></td>      <td rowspan="1" colspan="1"><p>1,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro básico e diluído por ação preferencial</p></td>      <td rowspan="1" colspan="1"><p>$ 2,083</p></td>      <td rowspan="1" colspan="1"><p>$ 0,707</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nota - Resultado por ação</td><td></td></tr>
+<tr><td colspan="3">A tabela a seguir estabelece o cálculo de lucros por ação para os exercícios findos em 31 de dezembro de 20X1 e 20X0 (em milhares, exceto valor por ação):</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td colspan="2">Exercícios findos em 31 de dezembro</td></tr>
+<tr><td>Numerador</td><td>20X1</td><td>20X0</td></tr>
+<tr><td>Lucro líquido do exercício disponível aos acionistas</td><td>$ 763.258</td><td>$ 238.839</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Denominador</td><td></td><td></td></tr>
+<tr><td>Média ponderada do número de ações ordinárias</td><td>137.232.198</td><td>137.232.198</td></tr>
+<tr><td>Média ponderada do número de ações preferenciais</td><td>241.663.950</td><td>213.245.276</td></tr>
+<tr><td>Remuneração adicional das ações preferenciais (10%)</td><td>1,10</td><td>1,10</td></tr>
+<tr><td>Média ponderada do número de ações preferenciais ajustadas</td><td>265.830.345</td><td>234.569.804</td></tr>
+<tr><td>Denominador para lucros básicos por ação</td><td>403.062.543</td><td>371.802.002</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Lucro básico e diluído por ação ordinária</td><td>$ 1,894</td><td>$ 0,642</td></tr>
+<tr><td>10% - Ações preferenciais</td><td>1,10</td><td>1,10</td></tr>
+<tr><td>Lucro básico e diluído por ação preferencial</td><td>$ 2,083</td><td>$ 0,707</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 Comentários:
 
@@ -1385,27 +1654,43 @@ Memória de cálculo do resultado básico por ação:
 
 1 o Passo: Determinar o resultado líquido atribuível aos acionistas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>20X1 em $ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido do exercício</p></td>      <td rowspan="1" colspan="1"><p>$ 1.484.763</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(+) Perdas em operações descontinuadas</p></td>      <td rowspan="1" colspan="1"><p>$ 150.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido atribuível aos acionistas da companhia</p></td>      <td rowspan="1" colspan="1"><p>$ 1.634.763</p></td>     </tr>    </tbody>   </table>
+|  | 20X1 em $ mil |
+| --- | --- |
+| Lucro líquido do exercício | $ 1.484.763 |
+| (+) Perdas em operações descontinuadas | $ 150.000 |
+| Lucro líquido atribuível aos acionistas da companhia | $ 1.634.763 |
 
 2 o Passo: Calcular o número teórico de ações, conforme rentabilidade específica das ações preferenciais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Quantidade média de ações preferenciais</p></td>      <td rowspan="1" colspan="1"><p>Fator de ajuste *</p></td>      <td rowspan="1" colspan="1"><p>Quant. média de ações preferenciais ajustadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>108.649.976</p></td>      <td rowspan="1" colspan="1"><p>1,06</p></td>      <td rowspan="1" colspan="1"><p>115.168.975</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>* Remuneração acima das ações ordinárias.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Ano</td><td>Quantidade média de ações preferenciais</td><td>Fator de ajuste *</td><td>Quant. média de ações preferenciais ajustadas</td></tr>
+<tr><td>20X1</td><td>108.649.976</td><td>1,06</td><td>115.168.975</td></tr>
+<tr><td colspan="3">* Remuneração acima das ações ordinárias.</td><td></td></tr>
+</table>
 
 3º Passo: Calcular o resultado básico por ação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Lucro líquido do exercício</p><p>(a)</p></td>      <td rowspan="1" colspan="1"><p>Quant. média de ações após ajuste <sup>1</sup> (b)</p></td>      <td rowspan="1" colspan="1"><p>Resultado por ação ordinária (a / b = c)</p></td>      <td rowspan="1" colspan="1"><p>Resultado por ação preferencial</p><p>(c x 1,06)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>$ 1.634.763</p></td>      <td rowspan="1" colspan="1"><p>371.431.147</p></td>      <td rowspan="1" colspan="1"><p>$ 4,401</p></td>      <td rowspan="1" colspan="1"><p>$ 4,665</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>(1) Em 20X1: 256.262.172 ações ordinárias e 115.168.975 ações preferenciais = 371.431.147</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="5"><p>Lucro atribuível aos acionistas em $ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="2"><p>Ordinárias</p></td>      <td rowspan="1" colspan="1"><p>Preferenciais</p></td>      <td rowspan="1" colspan="2"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="2"><p>$ 1.127.875</p></td>      <td rowspan="1" colspan="1"><p>$ 506.888</p></td>      <td rowspan="1" colspan="2"><p>$ 1.634.763</p></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr></tr> <tr> <td rowspan="1" colspan="2"><p>Ano</p></td> <td rowspan="1" colspan="1"><p>Lucro líquido do exercício</p><p>(a)</p></td> <td rowspan="1" colspan="1"><p>Quant. média de ações após ajuste <sup>1</sup> (b)</p></td> <td rowspan="1" colspan="1"><p>Resultado por ação ordinária (a / b = c)</p></td> <td rowspan="1" colspan="1"><p>Resultado por ação preferencial</p><p>(c x 1,06)</p></td> </tr> <tr> <td rowspan="1" colspan="2"><p>20X1</p></td> <td rowspan="1" colspan="1"><p>$ 1.634.763</p></td> <td rowspan="1" colspan="1"><p>371.431.147</p></td> <td rowspan="1" colspan="1"><p>$ 4,401</p></td> <td rowspan="1" colspan="1"><p>$ 4,665</p></td> </tr> <tr> <td rowspan="1" colspan="6"><p>(1) Em 20X1: 256.262.172 ações ordinárias e 115.168.975 ações preferenciais = 371.431.147</p></td> </tr> <tr> <td rowspan="1" colspan="1"></td> <td rowspan="1" colspan="5"><p>Lucro atribuível aos acionistas em $ mil</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Ano</p></td> <td rowspan="1" colspan="2"><p>Ordinárias</p></td> <td rowspan="1" colspan="1"><p>Preferenciais</p></td> <td rowspan="1" colspan="2"><p>Total</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>20X1</p></td> <td rowspan="1" colspan="2"><p>$ 1.127.875</p></td> <td rowspan="1" colspan="1"><p>$ 506.888</p></td> <td rowspan="1" colspan="2"><p>$ 1.634.763</p></td> </tr> </tbody> </table>
 
 Memória de cálculo do resultado diluído por ação:
 
 1 o Passo: Determinar o resultado líquido atribuível aos acionistas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>20X1 em $ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido do exercício</p></td>      <td rowspan="1" colspan="1"><p>$ 1.484.763</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(+) Perdas em operações descontinuadas</p></td>      <td rowspan="1" colspan="1"><p>$ 150.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(+) Juros aos detentores de instrumentos conversíveis (*)</p></td>      <td rowspan="1" colspan="1"><p>$ 12.600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido atribuível aos acionistas da companhia</p></td>      <td rowspan="1" colspan="1"><p>$ 1.647.363</p></td>     </tr>    </tbody>   </table>
+|  | 20X1 em $ mil |
+| --- | --- |
+| Lucro líquido do exercício | $ 1.484.763 |
+| (+) Perdas em operações descontinuadas | $ 150.000 |
+| (+) Juros aos detentores de instrumentos conversíveis (\*) | $ 12.600 |
+| Lucro líquido atribuível aos acionistas da companhia | $ 1.647.363 |
 
 (\*) Rendimento líquido de imposto de renda (alíquota de 30%, por exemplo) [$ 200 milhões x 9% x 0,7].
 
 2 o Passo: Calcular o número teórico de ações, conforme rentabilidade específica das ações preferenciais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Quantidade média de ações preferenciais (**)</p></td>      <td rowspan="1" colspan="1"><p>Fator de ajuste (*)</p></td>      <td rowspan="1" colspan="1"><p>Quant. média</p><p>de ações preferenciais</p><p>ajustadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>148.649.976</p></td>      <td rowspan="1" colspan="1"><p>1,06</p></td>      <td rowspan="1" colspan="1"><p>157.568.975</p></td>     </tr>    </tbody>   </table>
+| Ano | Quantidade média de ações preferenciais (\*\*) | Fator de ajuste (\*) | Quant. média<br>de ações preferenciais<br>ajustadas |
+| --- | --- | --- | --- |
+| 20X1 | 148.649.976 | 1,06 | 157.568.975 |
 
 (\*) Remuneração 6% acima das ações ordinárias
 
@@ -1413,15 +1698,81 @@ Memória de cálculo do resultado diluído por ação:
 
 3 o Passo: Calcular o resultado diluído por ação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Lucro líquido</p><p>do exercício ajustado I</p><p>(a) em $ mil</p></td>      <td rowspan="1" colspan="2"><p>Quant. média</p><p>de ações</p><p>após ajuste</p><p>(b)</p></td>      <td rowspan="1" colspan="2"><p>Resultado por</p><p>ação ordinária <sup>1</sup> </p><p>(a/b=c)</p></td>      <td rowspan="1" colspan="2"><p>Resultado por</p><p>ação preferencial</p><p>antes da alocação</p><p>específica</p><p>(c x 1,06)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>$ 1.634.763</p></td>      <td rowspan="1" colspan="2"><p>413.831</p></td>      <td rowspan="1" colspan="2"><p>$ 3,950</p></td>      <td rowspan="1" colspan="2"><p>$ 4,187</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>(1) Em 20X1: 256.262.172 ações ordinárias e 157.568.975 ações preferenciais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>      <td rowspan="1" colspan="5"><p>Lucro Atribuível aos acionistas em $ mil (exceto resultado por ação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>      <td rowspan="1" colspan="2"><p>Ordinárias</p></td>      <td rowspan="1" colspan="2"><p>Preferenciais</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Lucro líquido do exercício ajustado I</p></td>      <td rowspan="1" colspan="2"><p>$ 1.012.316</p></td>      <td rowspan="1" colspan="2"><p>$ 622.447</p></td>      <td rowspan="1" colspan="1"><p>$ 1.634.763</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Juros aos detentores de instrumentos conversíveis</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p>$ 12.600</p></td>      <td rowspan="1" colspan="1"><p>$ 12.600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Lucro líquido do exercício ajustado II</p></td>      <td rowspan="1" colspan="2"><p>$ 1.012.316</p></td>      <td rowspan="1" colspan="2"><p>$ 635.047</p></td>      <td rowspan="1" colspan="1"><p>$ 1.647.363</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Quantidade de ações</p></td>      <td rowspan="1" colspan="2"><p>256.262.172</p></td>      <td rowspan="1" colspan="2"><p>148.649.976</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Resultado diluído por ação</p></td>      <td rowspan="1" colspan="2"><p>$ 3,950</p></td>      <td rowspan="1" colspan="2"><p>$ 4,272</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr></tr> <tr> <td rowspan="1" colspan="1"><p>Ano</p></td> <td rowspan="1" colspan="1"><p>Lucro líquido</p><p>do exercício ajustado I</p><p>(a) em $ mil</p></td> <td rowspan="1" colspan="2"><p>Quant. média</p><p>de ações</p><p>após ajuste</p><p>(b)</p></td> <td rowspan="1" colspan="2"><p>Resultado por</p><p>ação ordinária <sup>1</sup> </p><p>(a/b=c)</p></td> <td rowspan="1" colspan="2"><p>Resultado por</p><p>ação preferencial</p><p>antes da alocação</p><p>específica</p><p>(c x 1,06)</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>20X1</p></td> <td rowspan="1" colspan="1"><p>$ 1.634.763</p></td> <td rowspan="1" colspan="2"><p>413.831</p></td> <td rowspan="1" colspan="2"><p>$ 3,950</p></td> <td rowspan="1" colspan="2"><p>$ 4,187</p></td> </tr> <tr> <td rowspan="1" colspan="8"><p>(1) Em 20X1: 256.262.172 ações ordinárias e 157.568.975 ações preferenciais.</p></td> </tr> <tr> <td rowspan="1" colspan="3"></td> <td rowspan="1" colspan="5"><p>Lucro Atribuível aos acionistas em $ mil (exceto resultado por ação)</p></td> </tr> <tr> <td rowspan="1" colspan="3"></td> <td rowspan="1" colspan="2"><p>Ordinárias</p></td> <td rowspan="1" colspan="2"><p>Preferenciais</p></td> <td rowspan="1" colspan="1"><p>Total</p></td> </tr> <tr> <td rowspan="1" colspan="3"><p>Lucro líquido do exercício ajustado I</p></td> <td rowspan="1" colspan="2"><p>$ 1.012.316</p></td> <td rowspan="1" colspan="2"><p>$ 622.447</p></td> <td rowspan="1" colspan="1"><p>$ 1.634.763</p></td> </tr> <tr> <td rowspan="1" colspan="3"><p>Juros aos detentores de instrumentos conversíveis</p></td> <td rowspan="1" colspan="2"><p></p></td> <td rowspan="1" colspan="2"><p>$ 12.600</p></td> <td rowspan="1" colspan="1"><p>$ 12.600</p></td> </tr> <tr> <td rowspan="1" colspan="3"><p>Lucro líquido do exercício ajustado II</p></td> <td rowspan="1" colspan="2"><p>$ 1.012.316</p></td> <td rowspan="1" colspan="2"><p>$ 635.047</p></td> <td rowspan="1" colspan="1"><p>$ 1.647.363</p></td> </tr> <tr> <td rowspan="1" colspan="3"><p>Quantidade de ações</p></td> <td rowspan="1" colspan="2"><p>256.262.172</p></td> <td rowspan="1" colspan="2"><p>148.649.976</p></td> <td rowspan="1" colspan="1"></td> </tr> <tr> <td rowspan="1" colspan="3"><p>Resultado diluído por ação</p></td> <td rowspan="1" colspan="2"><p>$ 3,950</p></td> <td rowspan="1" colspan="2"><p>$ 4,272</p></td> <td rowspan="1" colspan="1"></td> </tr> </tbody> </table>
 
 Divulgação na Demonstração do Resultado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Demonstração do Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Para o exercício findo em 31 de dezembro de 20X1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>(Valores expressos em milhares, exceto lucro por ação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>20X1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido do exercício</p></td>      <td rowspan="1" colspan="1"><p>$ 1.484.763</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Resultado básico por ação atribuído aos acionistas da companhia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>por ação preferencial</p></td>      <td rowspan="1" colspan="1"><p>$ 4,665</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>por ação ordinária</p></td>      <td rowspan="1" colspan="1"><p>$ 4,401</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Resultado diluído por ação atribuído aos acionistas da companhia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>por ação preferencial</p></td>      <td rowspan="1" colspan="1"><p>$ 4,272</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>por ação ordinária</p></td>      <td rowspan="1" colspan="1"><p>$ 3,950</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Demonstração do Resultado</td></tr>
+<tr><td colspan="2">Para o exercício findo em 31 de dezembro de 20X1</td></tr>
+<tr><td colspan="2">(Valores expressos em milhares, exceto lucro por ação)</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td>20X1</td></tr>
+<tr><td>Lucro líquido do exercício</td><td>$ 1.484.763</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2">Resultado básico por ação atribuído aos acionistas da companhia</td></tr>
+<tr><td>por ação preferencial</td><td>$ 4,665</td></tr>
+<tr><td>por ação ordinária</td><td>$ 4,401</td></tr>
+<tr><td colspan="2">Resultado diluído por ação atribuído aos acionistas da companhia</td></tr>
+<tr><td>por ação preferencial</td><td>$ 4,272</td></tr>
+<tr><td>por ação ordinária</td><td>$ 3,950</td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 Divulgação em notas explicativas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nota - Resultado por ação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>A tabela a seguir estabelece o cálculo de lucros por ação para o exercício findo em 31 de dezembro de 20X1 (em milhares, exceto valor por ação):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado básico por ação</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Exercício findo em 31 de dezembro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido atribuível aos acionistas da companhia</p></td>      <td rowspan="1" colspan="1"><p>20X1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido do exercício</p></td>      <td rowspan="1" colspan="1"><p>$ 1.484.763</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(+) Perdas em operações descontinuadas</p></td>      <td rowspan="1" colspan="1"><p>$ 150.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido do período ajustado</p></td>      <td rowspan="1" colspan="1"><p>$ 1.634.763</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Numerador</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Lucro líquido do exercício atribuído aos acionistas da companhia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro disponível aos acionistas preferenciais</p></td>      <td rowspan="1" colspan="1"><p>$ 506.888</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro disponível aos acionistas ordinários</p></td>      <td rowspan="1" colspan="1"><p>$ 1.127.875</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$ 1.634.763</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominador (em milhares de ações)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de número de ações preferenciais</p></td>      <td rowspan="1" colspan="1"><p>108.649.976</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de número de ações ordinárias</p></td>      <td rowspan="1" colspan="1"><p>256.262.172</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>364.912.148</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Resultado básico por ação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação preferencial</p></td>      <td rowspan="1" colspan="1"><p>$ 4,665</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação ordinária</p></td>      <td rowspan="1" colspan="1"><p>$ 4,401</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado diluído por ação:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Exercício findo em 31 de dezembro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido atribuível aos acionistas da companhia</p></td>      <td rowspan="1" colspan="1"><p>20X1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido do exercício</p></td>      <td rowspan="1" colspan="1"><p>$ 1.484.763</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(+) Perdas em operações descontinuadas</p></td>      <td rowspan="1" colspan="1"><p>$ 150.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(+) Juros aos detentores de instrumentos conversíveis (9% ao ano)</p></td>      <td rowspan="1" colspan="1"><p>$ 12.600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido do período ajustado</p></td>      <td rowspan="1" colspan="1"><p>$ 1.647.363</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Numerador</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Lucro líquido do exercício atribuído aos acionistas da companhia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro disponível aos acionistas preferenciais</p></td>      <td rowspan="1" colspan="1"><p>$ 635.047</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro disponível aos acionistas ordinários</p></td>      <td rowspan="1" colspan="1"><p>$ 1.012.316</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$ 1.647.363</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominador (em milhares de ações)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de número de ações preferenciais</p></td>      <td rowspan="1" colspan="1"><p>148.649.976</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de número de ações ordinárias</p></td>      <td rowspan="1" colspan="1"><p>256.262.172</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>404.912.148</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Resultado diluído por ação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação preferencial</p></td>      <td rowspan="1" colspan="1"><p>$ 4,272</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação ordinária</p></td>      <td rowspan="1" colspan="1"><p>$ 3,950</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nota - Resultado por ação</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">A tabela a seguir estabelece o cálculo de lucros por ação para o exercício findo em 31 de dezembro de 20X1 (em milhares, exceto valor por ação):</td></tr>
+<tr><td>Resultado básico por ação</td><td></td></tr>
+<tr><td></td><td>Exercício findo em 31 de dezembro</td></tr>
+<tr><td>Lucro líquido atribuível aos acionistas da companhia</td><td>20X1</td></tr>
+<tr><td>Lucro líquido do exercício</td><td>$ 1.484.763</td></tr>
+<tr><td>(+) Perdas em operações descontinuadas</td><td>$ 150.000</td></tr>
+<tr><td>Lucro líquido do período ajustado</td><td>$ 1.634.763</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Numerador</td><td></td></tr>
+<tr><td colspan="2">Lucro líquido do exercício atribuído aos acionistas da companhia</td></tr>
+<tr><td>Lucro disponível aos acionistas preferenciais</td><td>$ 506.888</td></tr>
+<tr><td>Lucro disponível aos acionistas ordinários</td><td>$ 1.127.875</td></tr>
+<tr><td></td><td>$ 1.634.763</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2">Denominador (em milhares de ações)</td></tr>
+<tr><td>Média ponderada de número de ações preferenciais</td><td>108.649.976</td></tr>
+<tr><td>Média ponderada de número de ações ordinárias</td><td>256.262.172</td></tr>
+<tr><td>Total</td><td>364.912.148</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2">Resultado básico por ação</td></tr>
+<tr><td>Ação preferencial</td><td>$ 4,665</td></tr>
+<tr><td>Ação ordinária</td><td>$ 4,401</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Resultado diluído por ação:</td><td></td></tr>
+<tr><td></td><td>Exercício findo em 31 de dezembro</td></tr>
+<tr><td>Lucro líquido atribuível aos acionistas da companhia</td><td>20X1</td></tr>
+<tr><td>Lucro líquido do exercício</td><td>$ 1.484.763</td></tr>
+<tr><td>(+) Perdas em operações descontinuadas</td><td>$ 150.000</td></tr>
+<tr><td>(+) Juros aos detentores de instrumentos conversíveis (9% ao ano)</td><td>$ 12.600</td></tr>
+<tr><td>Lucro líquido do período ajustado</td><td>$ 1.647.363</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Numerador</td><td></td></tr>
+<tr><td colspan="2">Lucro líquido do exercício atribuído aos acionistas da companhia</td></tr>
+<tr><td>Lucro disponível aos acionistas preferenciais</td><td>$ 635.047</td></tr>
+<tr><td>Lucro disponível aos acionistas ordinários</td><td>$ 1.012.316</td></tr>
+<tr><td></td><td>$ 1.647.363</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2">Denominador (em milhares de ações)</td></tr>
+<tr><td>Média ponderada de número de ações preferenciais</td><td>148.649.976</td></tr>
+<tr><td>Média ponderada de número de ações ordinárias</td><td>256.262.172</td></tr>
+<tr><td>Total</td><td>404.912.148</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2">Resultado diluído por ação</td></tr>
+<tr><td>Ação preferencial</td><td>$ 4,272</td></tr>
+<tr><td>Ação ordinária</td><td>$ 3,950</td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 Comentários:
 
@@ -1455,33 +1806,105 @@ Memória de cálculo do resultado básico por ação:
 
 1 o Passo: Calcular o número teórico de ações, conforme rentabilidade específica das ações preferenciais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Quantidade média de ações preferenciais</p></td>      <td rowspan="1" colspan="1"><p>Fator de ajuste *</p></td>      <td rowspan="1" colspan="1"><p>Quant. média de ações preferenciais ajustadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>9.800.000</p></td>      <td rowspan="1" colspan="1"><p>1,05</p></td>      <td rowspan="1" colspan="1"><p>10.290.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>* Remuneração 5% acima das ações ordinárias.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Ano</td><td>Quantidade média de ações preferenciais</td><td>Fator de ajuste *</td><td>Quant. média de ações preferenciais ajustadas</td></tr>
+<tr><td>20X1</td><td>9.800.000</td><td>1,05</td><td>10.290.000</td></tr>
+<tr><td colspan="3">* Remuneração 5% acima das ações ordinárias.</td><td></td></tr>
+</table>
 
 2 o Passo: Calcular o resultado básico por ação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Ano</p></td>      <td rowspan="1" colspan="2"><p>Lucro líquido do exercício (a) em $ mil</p></td>      <td rowspan="1" colspan="2"><p>Quant. média de ações após ajuste <sup>1</sup> (b) em $ mil</p></td>      <td rowspan="1" colspan="2"><p>Resultado por ação ordinária (a/b=c)</p></td>      <td rowspan="1" colspan="1"><p>Resultado por ação preferencial</p><p>(c x 1,05)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>20X1</p></td>      <td rowspan="1" colspan="2"><p>$ 384.583</p></td>      <td rowspan="1" colspan="2"><p>67.833</p></td>      <td rowspan="1" colspan="2"><p>$ 5,670</p></td>      <td rowspan="1" colspan="1"><p>$ 5,953</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>(1) Em 20X1: 57.542.982 ações ordinárias e 10.290.000 ações preferenciais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="8"><p>Lucro atribuível aos acionistas em $ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Ordinárias</p></td>      <td rowspan="1" colspan="2"><p>Preferenciais</p></td>      <td rowspan="1" colspan="4"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="2"><p>$ 326.243</p></td>      <td rowspan="1" colspan="2"><p>$ 58.340</p></td>      <td rowspan="1" colspan="4"><p>$ 384.583</p></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr></tr> <tr> <td rowspan="1" colspan="2"><p>Ano</p></td> <td rowspan="1" colspan="2"><p>Lucro líquido do exercício (a) em $ mil</p></td> <td rowspan="1" colspan="2"><p>Quant. média de ações após ajuste <sup>1</sup> (b) em $ mil</p></td> <td rowspan="1" colspan="2"><p>Resultado por ação ordinária (a/b=c)</p></td> <td rowspan="1" colspan="1"><p>Resultado por ação preferencial</p><p>(c x 1,05)</p></td> </tr> <tr> <td rowspan="1" colspan="2"><p>20X1</p></td> <td rowspan="1" colspan="2"><p>$ 384.583</p></td> <td rowspan="1" colspan="2"><p>67.833</p></td> <td rowspan="1" colspan="2"><p>$ 5,670</p></td> <td rowspan="1" colspan="1"><p>$ 5,953</p></td> </tr> <tr> <td rowspan="1" colspan="9"><p>(1) Em 20X1: 57.542.982 ações ordinárias e 10.290.000 ações preferenciais.</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>Ano</p></td> <td rowspan="1" colspan="8"><p>Lucro atribuível aos acionistas em $ mil</p></td> </tr> <tr> <td rowspan="1" colspan="1"></td> <td rowspan="1" colspan="2"><p>Ordinárias</p></td> <td rowspan="1" colspan="2"><p>Preferenciais</p></td> <td rowspan="1" colspan="4"><p>Total</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>20X1</p></td> <td rowspan="1" colspan="2"><p>$ 326.243</p></td> <td rowspan="1" colspan="2"><p>$ 58.340</p></td> <td rowspan="1" colspan="4"><p>$ 384.583</p></td> </tr> </tbody> </table>
 
 Memória de cálculo do resultado diluído por ação:
 
 1 o Passo: Calcular o número médio ponderado de ações que teriam sido emitidas ao preço médio de mercado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Número médio ponderado de ações sob opções</p><p>( a )</p></td>      <td rowspan="1" colspan="1"><p>Preço de exercício para as ações sujeitas a opções - $</p><p>(b)</p></td>      <td rowspan="1" colspan="1"><p>Preço médio de mercado de uma ação ordinária durante o ano $</p><p>(c)</p></td>      <td rowspan="1" colspan="1"><p>Número médio ponderado de ações</p><p>(a - a x b / c)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>5.000.000</p></td>      <td rowspan="1" colspan="1"><p>$ 6,00</p></td>      <td rowspan="1" colspan="1"><p>$ 8,00</p></td>      <td rowspan="1" colspan="1"><p>1.250.000</p></td>     </tr>    </tbody>   </table>
+| Ano | Número médio ponderado de ações sob opções<br>( a ) | Preço de exercício para as ações sujeitas a opções - $<br>(b) | Preço médio de mercado de uma ação ordinária durante o ano $<br>(c) | Número médio ponderado de ações<br>(a - a x b / c) |
+| --- | --- | --- | --- | --- |
+| 20X1 | 5.000.000 | $ 6,00 | $ 8,00 | 1.250.000 |
 
 2º Passo: Calcular o resultado diluído por ação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Lucro líquido do</p><p>exercício</p><p>(a) em $ mil</p></td>      <td rowspan="1" colspan="1"><p>Quant. média de ações após ajuste (b) em $ mil</p></td>      <td rowspan="1" colspan="1"><p>Resultado por</p><p>ação ordinária <sup>1</sup> </p><p>(a/b=c)</p></td>      <td rowspan="1" colspan="1"><p>Resultado por ação preferencial (c x 1,05)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>$ 384.583</p></td>      <td rowspan="1" colspan="1"><p>69.083</p></td>      <td rowspan="1" colspan="1"><p>$ 5,567</p></td>      <td rowspan="1" colspan="1"><p>$ 5,845</p></td>     </tr>    </tbody>   </table>
+<table> <tbody> <tr></tr> <tr> <td rowspan="1" colspan="1"><p>Ano</p></td> <td rowspan="1" colspan="1"><p>Lucro líquido do</p><p>exercício</p><p>(a) em $ mil</p></td> <td rowspan="1" colspan="1"><p>Quant. média de ações após ajuste (b) em $ mil</p></td> <td rowspan="1" colspan="1"><p>Resultado por</p><p>ação ordinária <sup>1</sup> </p><p>(a/b=c)</p></td> <td rowspan="1" colspan="1"><p>Resultado por ação preferencial (c x 1,05)</p></td> </tr> <tr> <td rowspan="1" colspan="1"><p>20X1</p></td> <td rowspan="1" colspan="1"><p>$ 384.583</p></td> <td rowspan="1" colspan="1"><p>69.083</p></td> <td rowspan="1" colspan="1"><p>$ 5,567</p></td> <td rowspan="1" colspan="1"><p>$ 5,845</p></td> </tr> </tbody> </table>
 
 (1) Em 20X1: 58.792.982 (57.542.982 + 1.250.000) ações ordinárias e 10.290.000 ações preferenciais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="3"><p>Lucro atribuível aos acionistas em $ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ordinárias</p></td>      <td rowspan="1" colspan="1"><p>Preferenciais</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20X1</p></td>      <td rowspan="1" colspan="1"><p>$ 327.299</p></td>      <td rowspan="1" colspan="1"><p>$ 57.284</p></td>      <td rowspan="1" colspan="1"><p>$ 384.583</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Ano</td><td colspan="3">Lucro atribuível aos acionistas em $ mil</td></tr>
+<tr><td></td><td>Ordinárias</td><td>Preferenciais</td><td>Total</td></tr>
+<tr><td>20X1</td><td>$ 327.299</td><td>$ 57.284</td><td>$ 384.583</td></tr>
+</table>
 
 Divulgação na Demonstração do Resultado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Demonstração do Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Para o exercício findo em 31 de dezembro de 20X1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>(Valores expressos em milhares, exceto lucro por ação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>20X1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido do exercício</p></td>      <td rowspan="1" colspan="1"><p>$ 384.583</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Resultado básico por ação atribuído aos acionistas da companhia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>por ação preferencial</p></td>      <td rowspan="1" colspan="1"><p>$ 5,953</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>por ação ordinária</p></td>      <td rowspan="1" colspan="1"><p>$ 5,670</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Resultado diluído por ação atribuído aos acionistas da companhia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>por ação preferencial</p></td>      <td rowspan="1" colspan="1"><p>$ 5,567</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>por ação ordinária</p></td>      <td rowspan="1" colspan="1"><p>$ 5,845</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Demonstração do Resultado</td></tr>
+<tr><td colspan="2">Para o exercício findo em 31 de dezembro de 20X1</td></tr>
+<tr><td colspan="2">(Valores expressos em milhares, exceto lucro por ação)</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td>20X1</td></tr>
+<tr><td>Lucro líquido do exercício</td><td>$ 384.583</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2">Resultado básico por ação atribuído aos acionistas da companhia</td></tr>
+<tr><td>por ação preferencial</td><td>$ 5,953</td></tr>
+<tr><td>por ação ordinária</td><td>$ 5,670</td></tr>
+<tr><td colspan="2">Resultado diluído por ação atribuído aos acionistas da companhia</td></tr>
+<tr><td>por ação preferencial</td><td>$ 5,567</td></tr>
+<tr><td>por ação ordinária</td><td>$ 5,845</td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 Divulgação em notas explicativas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nota - Resultado por ação</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>A tabela a seguir estabelece o cálculo de lucros por ação para o exercício findo em 31 de dezembro de 20X1 (em milhares, exceto valor por ação):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado básico por ação</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Exercício findo em 31 de dezembro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>20X1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Numerador</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido do exercício atribuído aos acionistas da companhia</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro disponível aos acionistas preferenciais</p></td>      <td rowspan="1" colspan="1"><p>$ 58.340</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro disponível aos acionistas ordinários</p></td>      <td rowspan="1" colspan="1"><p>$ 326.243</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$ 384.583</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominador (em milhares de ações)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de numero de ações preferenciais</p></td>      <td rowspan="1" colspan="1"><p>9.800.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de número de ações ordinárias</p></td>      <td rowspan="1" colspan="1"><p>57.542.982</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>67.342.982</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado básico por ação</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação preferencial</p></td>      <td rowspan="1" colspan="1"><p>$ 5,953</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação ordinária</p></td>      <td rowspan="1" colspan="1"><p>$ 5,670</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado diluído por ação</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Exercício findo em 31 de dezembro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>20X1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Numerador</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro líquido do exercício atribuído aos acionistas da companhia</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro disponível aos acionistas preferenciais</p></td>      <td rowspan="1" colspan="1"><p>$ 57.284</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro disponível aos acionistas ordinárias</p></td>      <td rowspan="1" colspan="1"><p>$ 327.299</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$ 384.583</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominador (em milhares de ações)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de número de ações preferenciais</p></td>      <td rowspan="1" colspan="1"><p>$ 9.800.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média ponderada de número de ações ordinárias</p></td>      <td rowspan="1" colspan="1"><p>$ 58.792.982</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>$ 68.592.982</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado diluído por ação</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação preferencial</p></td>      <td rowspan="1" colspan="1"><p>$ 5,845</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação ordinária</p></td>      <td rowspan="1" colspan="1"><p>$ 5,567</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nota - Resultado por ação</td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2">A tabela a seguir estabelece o cálculo de lucros por ação para o exercício findo em 31 de dezembro de 20X1 (em milhares, exceto valor por ação):</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Resultado básico por ação</td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td>Exercício findo em 31 de dezembro</td></tr>
+<tr><td></td><td>20X1</td></tr>
+<tr><td>Numerador</td><td></td></tr>
+<tr><td>Lucro líquido do exercício atribuído aos acionistas da companhia</td><td></td></tr>
+<tr><td>Lucro disponível aos acionistas preferenciais</td><td>$ 58.340</td></tr>
+<tr><td>Lucro disponível aos acionistas ordinários</td><td>$ 326.243</td></tr>
+<tr><td></td><td>$ 384.583</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Denominador (em milhares de ações)</td><td></td></tr>
+<tr><td>Média ponderada de numero de ações preferenciais</td><td>9.800.000</td></tr>
+<tr><td>Média ponderada de número de ações ordinárias</td><td>57.542.982</td></tr>
+<tr><td>Total</td><td>67.342.982</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Resultado básico por ação</td><td></td></tr>
+<tr><td>Ação preferencial</td><td>$ 5,953</td></tr>
+<tr><td>Ação ordinária</td><td>$ 5,670</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Resultado diluído por ação</td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td>Exercício findo em 31 de dezembro</td></tr>
+<tr><td></td><td>20X1</td></tr>
+<tr><td>Numerador</td><td></td></tr>
+<tr><td>Lucro líquido do exercício atribuído aos acionistas da companhia</td><td></td></tr>
+<tr><td>Lucro disponível aos acionistas preferenciais</td><td>$ 57.284</td></tr>
+<tr><td>Lucro disponível aos acionistas ordinárias</td><td>$ 327.299</td></tr>
+<tr><td></td><td>$ 384.583</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Denominador (em milhares de ações)</td><td></td></tr>
+<tr><td>Média ponderada de número de ações preferenciais</td><td>$ 9.800.000</td></tr>
+<tr><td>Média ponderada de número de ações ordinárias</td><td>$ 58.792.982</td></tr>
+<tr><td>Total</td><td>$ 68.592.982</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Resultado diluído por ação</td><td></td></tr>
+<tr><td>Ação preferencial</td><td>$ 5,845</td></tr>
+<tr><td>Ação ordinária</td><td>$ 5,567</td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 Comentários:
 

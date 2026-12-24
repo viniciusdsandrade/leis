@@ -37,7 +37,9 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 PARÁ
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética da Fundação Centro de Hematologia e Hemoterapia do Pará - HEMOPA</p></td><td><p>CNPJ: 05.837.521/0001-11</p><p>CNES: 2752697</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética da Fundação Centro de Hematologia e Hemoterapia do Pará - HEMOPA | CNPJ: 05.837.521/0001-11<br>CNES: 2752697 |
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -45,7 +47,9 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 PARÁ
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética da Fundação Centro de Hematologia e Hemoterapia do Pará - HEMOPA</p></td><td><p>CNPJ: 05.837.521/0001-11</p><p>CNES: 2752697</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética da Fundação Centro de Hematologia e Hemoterapia do Pará - HEMOPA | CNPJ: 05.837.521/0001-11<br>CNES: 2752697 |
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

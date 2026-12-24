@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72978/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72978/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72978"
-sha256_texto: "5033b30d8264f4fed1c739af1463551e1dc9b901c898297a814e9b2b09514fb1"
+sha256_texto: "485eeaa532b142b3405f2c98248316a9f994c01c4c08bb2e133014418bfe79ae"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/AQA nº 1, de 11 de abril de 2016
@@ -59,4 +59,6 @@ Número ADE de Publicação no DOU: 0
 
 Data de Publicação no DOU: 0
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.040.385/0001-95</p>  		</td>  		<td>  			<p>DONA  			FINA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 09.040.385/0001-95 | DONA FINA | De 671ml até 1000ml | 2208.40.00 | Q |

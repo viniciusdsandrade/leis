@@ -81,4 +81,15 @@ Salvador, BA, 4 de abril de 2003.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>PRINCÍPIO ATIVO</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Iressa</p> </td> <td> <p>Gefitinibe</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Faslodex</p> </td> <td> <p>Fulvestrant</p> </td> </tr><tr><td colspan="3"> <p>Acrescido os itens 03,04,05,06,07,08 pelo Conv.ICMS 104/04 efeitos a partir de 19.10.04</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p> </p> <p>-</p> </td> <td> <p>Anticorpo monoclonal humanizado com afinidade específica ao antígeno - CD-52 - Aletuzumab</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>-</p> </td> <td> <p>Atazanavir</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>-</p> </td> <td> <p>Bevacizumab</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>-</p> </td> <td> <p>Erlotinib</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>-</p> </td> <td> <p>Imunoglobulina - IGG1</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>-</p> </td> <td> <p>Tipranavir</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>PRODUTO</td><td>PRINCÍPIO ATIVO</td></tr>
+<tr><td>01</td><td>Iressa</td><td>Gefitinibe</td></tr>
+<tr><td>02</td><td>Faslodex</td><td>Fulvestrant</td></tr>
+<tr><td colspan="3">Acrescido os itens 03,04,05,06,07,08 pelo Conv.ICMS 104/04 efeitos a partir de 19.10.04</td></tr>
+<tr><td>03</td><td>-</td><td>Anticorpo monoclonal humanizado com afinidade específica ao antígeno - CD-52 - Aletuzumab</td></tr>
+<tr><td>04</td><td>-</td><td>Atazanavir</td></tr>
+<tr><td>05</td><td>-</td><td>Bevacizumab</td></tr>
+<tr><td>06</td><td>-</td><td>Erlotinib</td></tr>
+<tr><td>07</td><td>-</td><td>Imunoglobulina - IGG1</td></tr>
+<tr><td>08</td><td>-</td><td>Tipranavir</td></tr>
+</table>

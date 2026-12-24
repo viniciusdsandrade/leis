@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4995/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4995/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4995"
-sha256_texto: "738241888e8cc9c2250fd1f6c7e320e8fd1dfe9741e3813c57c73ba3911c80d1"
+sha256_texto: "ff62f384cab4036df7879d2a450ba1ec8048c422a76f52fe1a5998483bf5d0f4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 57, de 16 de dezembro de 2004
@@ -35,4 +35,17 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VIGÊNCIA Especial (Exportação) Gothan Soft Menthol 0 1/ 11/ 2 0 0 4 Especial (Exportação) Gothan Soft Menthol 100's 0 1/ 11/ 2 0 0 4 Especial (Exportação) Gothan Soft Full Flavor 0 1/ 11/ 2 0 0 4 Especial (Exportação) Gothan Soft Full Flavor 100's 0 1/ 11/ 2 0 0 4 Especial (Exportação) Gothan Soft Mild 0 1/ 11/ 2 0 0 4 Especial (Exportação) Gothan Soft Mild 100's 0 1/ 11/ 2 0 0 4 Especial (Exportação) Gothan Box Menthol 0 1/ 11/ 2 0 0 4 Especial (Exportação) Gothan Box Mild 0 1/ 11/ 2 0 0 4 Especial (Exportação) Gothan Box Full Flavor 0 1/ 11/ 2 0 0 4 Especial (Exportação) Copacabana Box Rouge 0 1/ 11/ 2 0 0 4 Especial (Exportação) Yes Brasil Box 0 1/ 11/ 2 0 0 4 Especial (Exportação) Carnaval Soft King Size 0 1/ 11/ 2 0 0 4
 
-<table>   <tbody><tr>    <td>     <p>CLASSE    FISCAL </p>    </td>    <td>    <p>MARCA    COMERCIAL </p>    </td>    <td>    <p>VIGÊNCIA </p>     </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação) </p>    </td>    <td>    <p>Gothan Soft Menthol </p>     </td>    <td>    <p>0 1/ 11/    2 0 0 4 </p>    </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação) </p>     </td>    <td>    <p>Gothan    Soft Menthol 100's </p>    </td>    <td>    <p>0 1/ 11/    2 0 0 4 </p>    </td>    </tr>    <tr>    <td>    <p>Especial (Exportação) </p>    </td>    <td>    <p>Gothan Soft Full Flavor </p>    </td>    <td>     <p>0 1/ 11/ 2 0 0 4 </p>    </td>    </tr>   <tr>    <td>    <p>Especial (Exportação) </p>    </td>    <td>     <p>Gothan Soft Full Flavor 100's </p>    </td>    <td>    <p>0 1/ 11/    2 0 0 4 </p>    </td>    </tr>   <tr>    <td>     <p>Especial    (Exportação) </p>    </td>    <td>    <p>Gothan    Soft Mild </p>    </td>    <td>    <p>0 1/ 11/    2 0 0 4 </p>     </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação) </p>    </td>    <td>    <p>Gothan Soft Mild 100's </p>     </td>    <td>    <p>0 1/ 11/    2 0 0 4 </p>    </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação) </p>     </td>    <td>    <p>Gothan    Box Menthol </p>    </td>    <td>    <p>0 1/ 11/    2 0 0 4 </p>    </td>    </tr>    <tr>    <td>    <p>Especial    (Exportação) </p>    </td>    <td>    <p>Gothan Box Mild </p>    </td>    <td>     <p>0 1/ 11/ 2 0 0 4 </p>    </td>    </tr>   <tr>    <td>    <p>Especial (Exportação) </p>    </td>    <td>     <p>Gothan Box Full Flavor </p>    </td>    <td>    <p>0 1/ 11/    2 0 0 4 </p>    </td>    </tr>   <tr>    <td>     <p>Especial    (Exportação) </p>    </td>    <td>    <p>Copacabana    Box Rouge </p>    </td>    <td>    <p>0 1/ 11/    2 0 0 4 </p>     </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação) </p>    </td>    <td>    <p>Yes    Brasil Box </p>     </td>    <td>    <p>0 1/ 11/    2 0 0 4 </p>    </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação) </p>     </td>    <td>    <p>Carnaval    Soft King Size </p>    </td>    <td>    <p>0 1/ 11/    2 0 0 4 </p>    </td>    </tr>   </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VIGÊNCIA |
+| --- | --- | --- |
+| Especial (Exportação) | Gothan Soft Menthol | 0 1/ 11/ 2 0 0 4 |
+| Especial (Exportação) | Gothan Soft Menthol 100's | 0 1/ 11/ 2 0 0 4 |
+| Especial (Exportação) | Gothan Soft Full Flavor | 0 1/ 11/ 2 0 0 4 |
+| Especial (Exportação) | Gothan Soft Full Flavor 100's | 0 1/ 11/ 2 0 0 4 |
+| Especial (Exportação) | Gothan Soft Mild | 0 1/ 11/ 2 0 0 4 |
+| Especial (Exportação) | Gothan Soft Mild 100's | 0 1/ 11/ 2 0 0 4 |
+| Especial (Exportação) | Gothan Box Menthol | 0 1/ 11/ 2 0 0 4 |
+| Especial (Exportação) | Gothan Box Mild | 0 1/ 11/ 2 0 0 4 |
+| Especial (Exportação) | Gothan Box Full Flavor | 0 1/ 11/ 2 0 0 4 |
+| Especial (Exportação) | Copacabana Box Rouge | 0 1/ 11/ 2 0 0 4 |
+| Especial (Exportação) | Yes Brasil Box | 0 1/ 11/ 2 0 0 4 |
+| Especial (Exportação) | Carnaval Soft King Size | 0 1/ 11/ 2 0 0 4 |

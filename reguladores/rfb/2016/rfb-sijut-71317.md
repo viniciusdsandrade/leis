@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71317/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71317/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71317"
-sha256_texto: "a488217913683fb001676ad6cdc93d99dbacf8f2f85edbbed2ed003f98bf2571"
+sha256_texto: "981fb8b9ce23e8ce0a46af4919963f093eb3f83c6c3479204e971ef2175ea79f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 11, de 1º de fevereiro de 2016
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das 
 
 **Art. 1º** Fica autorizado o fornecimento de 264 (duzentos e sessenta e quatro) selos de controle de Uísque Amarelo ao estabelecimento importador Möet Hennessy do Brasil - Vinhos e Destilados Ltda, inscrito no CNPJ sob nº 43.993.591/0004-09 e Registro Especial de Importador nº 10106/067, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por MacDonald & Muir Ltd, localizado em The Alba Campus, Livingston, West Lothian EH547LW, Scotland, UK:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto  			 </p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Glenmorangie  			uísque malte puro, Nectar D”Or Malt Scotch Whisky</p>  		</td>  		<td>  			<p>Glenmorangie</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>46%</p>  		</td>  		<td>  			<p>264</p>  		</td>  	</tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- |
+| Glenmorangie uísque malte puro, Nectar D”Or Malt Scotch Whisky | Glenmorangie | 750 ml | 46% | 264 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

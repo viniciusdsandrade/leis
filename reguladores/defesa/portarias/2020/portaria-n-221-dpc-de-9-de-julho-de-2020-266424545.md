@@ -23,7 +23,9 @@ O DIRETOR DE PORTOS E COSTAS, no uso das atribuições que lhe são conferidas p
 
 Art. 1oDispensar da obrigatoriedade do Serviço de Praticagem a embarcação empregada na navegação de apoio marítimo, abaixo listada, comandada pelo Capitão de Longo Curso GILMAR SILVA DE LIMA (CIR: 381P2001241971) e pelo Capitão de Cabotagem FRANCISCO BELCHIOR SANTANA SOUZA FILHO (CIR: 021P2002003017), com arqueação bruta (AB) acima de 3.000 e menor ou igual a 5.000, que atende ao preconizado no inciso 5, da alínea c, do item 0404 das Normas da Autoridade Marítima para o Serviço da Praticagem - NORMAM-12/DPC (1aRevisão):
 
-<table><tr></tr><tr><td><p>NOME DA EMBARCAÇÃO</p></td><td><p>NÚMERO DE INSCRIÇÃO</p></td><td><p>LOCAL DE INSCRIÇÃO</p></td><td><p>PORTOS DE OPERAÇÃO AUTORIZADOS</p></td></tr><tr><td><p>CBO PARINTINS</p></td><td><p>3813909875</p></td><td><p>Capitania dos Portos do Rio de Janeiro</p></td><td><p>Rio de Janeiro, Niterói, Sepetiba, Ilha Guaíba, Ilha Grande (TEBIG), Angra dos Reis e Forno (RJ)</p></td></tr></table>
+| NOME DA EMBARCAÇÃO | NÚMERO DE INSCRIÇÃO | LOCAL DE INSCRIÇÃO | PORTOS DE OPERAÇÃO AUTORIZADOS |
+| --- | --- | --- | --- |
+| CBO PARINTINS | 3813909875 | Capitania dos Portos do Rio de Janeiro | Rio de Janeiro, Niterói, Sepetiba, Ilha Guaíba, Ilha Grande (TEBIG), Angra dos Reis e Forno (RJ) |
 
 Art. 2oA dispensa da obrigatoriedade do Serviço de Praticagem está limitada aos portos e terminais mencionados, devendo ser respeitadas as restrições operacionais e características dos respectivos portos e terminais.
 

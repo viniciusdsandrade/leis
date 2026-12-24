@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70964/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70964/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70964"
-sha256_texto: "599914d298952758b2cee2b50ce2c6aa04773b7ae35f330327910399dbb0cca6"
+sha256_texto: "051b84baa0caa0b59f68df4a0f12b9b173f806b0ecfe9bf8504fff1603c172ca"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 2, de 11 de janeiro de 2016
@@ -33,7 +33,17 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVA IGUAÇU, de acordo com o dispost
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PRODUTO</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de Vinho</p>  		</td>  		<td>  			<p>Cantina  			Velhos Amigos</p>  		</td>  		<td>  			<p>900,  			1.500 e 4.600 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de Vinho</p>  		</td>  		<td>  			<p>Morandi</p>  		</td>  		<td>  			<p>900,  			1.500 e 4.600 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Coquetel  			de Vinho</p>  		</td>  		<td>  			<p>Belong  			Moscatel</p>  		</td>  		<td>  			<p>900  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida</p>  		</td>  		<td>  			<p>Darkoff  			Apple</p>  		</td>  		<td>  			<p>960  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida  			  			</p>  		</td>  		<td>  			<p>Darkoff   			Frutas Vermelhas</p>  		</td>  		<td>  			<p>960  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida</p>  		</td>  		<td>  			<p>Darkoff   			Maracujá</p>  		</td>  		<td>  			<p>960  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida</p>  		</td>  		<td>  			<p>Darkoff  			Blue</p>  		</td>  		<td>  			<p>960  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vodka</p>  		</td>  		<td>  			<p>Darkoff</p>  		</td>  		<td>  			<p>960  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Refrescante</p>  		</td>  		<td>  			<p>One  			Ice</p>  		</td>  		<td>  			<p>300  			ml</p>  		</td>  	</tr>  </table>
+| PRODUTO | Marca Comercial | Capacidade do Recipiente |
+| --- | --- | --- |
+| Coquetel de Vinho | Cantina Velhos Amigos | 900, 1.500 e 4.600 ml |
+| Coquetel de Vinho | Morandi | 900, 1.500 e 4.600 ml |
+| Coquetel de Vinho | Belong Moscatel | 900 ml |
+| Batida | Darkoff Apple | 960 ml |
+| Batida | Darkoff Frutas Vermelhas | 960 ml |
+| Batida | Darkoff Maracujá | 960 ml |
+| Batida | Darkoff Blue | 960 ml |
+| Vodka | Darkoff | 960 ml |
+| Bebida Refrescante | One Ice | 300 ml |
 
 **Art. 2º** - Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54953/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54953/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54953"
-sha256_texto: "742dc45885cf172472aaecdc0cbce77095a3db7a5a37763567b2adb2b5e8bced"
+sha256_texto: "d57c5f90b7cab3b34a6e94109c3b1acec042614643370f867a512a41ce6585cb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 213, de 6 de agosto de 2014
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>STRIPS  			DO BRASIL COMERCIAL IMPORTADORA E EXPORTADORA LTDA.</p>  		</td>  		<td>  			<p>07.973.516/0001-61</p>  		</td>  		<td>  			<p>19515.720532/2014-07</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| STRIPS DO BRASIL COMERCIAL IMPORTADORA E EXPORTADORA LTDA. | 07.973.516/0001-61 | 19515.720532/2014-07 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 25, de 2 de junho de 2014, publicado no DOU nº 108, de 9 de junho de 2014, pág. 122-123, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

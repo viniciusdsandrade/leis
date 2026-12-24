@@ -29,7 +29,11 @@ AJUSTE
 
 “Tabela B - Tributação pelo ICMS
 
-<table><tbody><tr><td> <p>02</p> </td> <td> <p>Tributação monofásica própria sobre combustíveis</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Tributação monofásica própria e com responsabilidade pela retenção sobre combustíveis</p> </td> </tr><tr><td> <p>53</p> </td> <td> <p>Tributação monofásica sobre combustíveis com recolhimento diferido</p> </td> </tr><tr><td> <p>61</p> </td> <td> <p>Tributação monofásica sobre combustíveis cobrada anteriormente</p> </td> </tr></tbody></table>
+| 02 | Tributação monofásica própria sobre combustíveis |
+| --- | --- |
+| 15 | Tributação monofásica própria e com responsabilidade pela retenção sobre combustíveis |
+| 53 | Tributação monofásica sobre combustíveis com recolhimento diferido |
+| 61 | Tributação monofásica sobre combustíveis cobrada anteriormente |
 
 ”.
 

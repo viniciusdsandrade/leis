@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58495/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58495/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58495"
-sha256_texto: "e7cf0d33ecbe515620e1e141e5db190947373f6ef645d184bbccd30cde3f7608"
+sha256_texto: "361fe4815ed5873724e1b3f43bbf060750692da32bfd6fccaf9d350d6055d554"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 53, de 19 de novembro de 2014
@@ -31,4 +31,7 @@ JOSÉ HONORATO DE SOUZA
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.928.331/0001-00</p>  		</td>  		<td>  			<p>SERRA  			DE AREIA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.928.331/0001-00</p>  		</td>  		<td>  			<p>SERRA  			DE AREIA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.928.331/0001-00 | SERRA DE AREIA | De 671ml até 1000ml | 2208.40.00 | I |
+| 05.928.331/0001-00 | SERRA DE AREIA | De 181ml até 375ml | 2208.40.00 | D |

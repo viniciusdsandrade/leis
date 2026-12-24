@@ -21,7 +21,12 @@ A DIRETORA-GERAL SUBSTITUTA DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, n
 
 **Art.1º** Fixar as vagas por classe para os cargos das carreiras de Especialista em Regulação de Serviços Públicos de Energia, Analista Administrativo e Técnico Administrativo, do quadro de pessoal da ANEEL, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Classe</strong></p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Padrão</p></td>      <td rowspan="1" colspan="1"><p>I, II, III, IV e V</p></td>      <td rowspan="1" colspan="1"><p>I, II, III, IV e V</p></td>      <td rowspan="1" colspan="1"><p>I, II e III</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista Administrativo</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>135</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especialista em Regulação</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>115</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>365</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico Administrativo</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>    </tbody>   </table>
+| **Classe** | A | B | E | TOTAL |
+| --- | --- | --- | --- | --- |
+| Padrão | I, II, III, IV e V | I, II, III, IV e V | I, II e III |  |
+| Analista Administrativo | 10 | 55 | 135 | 200 |
+| Especialista em Regulação | 0 | 115 | 250 | 365 |
+| Técnico Administrativo | 0 | 50 | 150 | 200 |
 
 **Art. 2º** Revogar a Portaria nº 6.677, de 28 de junho de 2021.
 

@@ -39,4 +39,7 @@ LUIZ HENRIQUE MADETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>MG</p></td><td><p>316620</p></td><td><p>Senhora dos Remédios</p></td></tr><tr><td><p>PI</p></td><td><p>220665</p></td><td><p>Morro Cabeça no Tempo</p></td></tr></table>
+| UF | CÓDIGO IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| MG | 316620 | Senhora dos Remédios |
+| PI | 220665 | Morro Cabeça no Tempo |

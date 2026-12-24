@@ -31,6 +31,9 @@ Presidente do Comitê
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Alíquota</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>      <td rowspan="1" colspan="1"><p>Início da Vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da Vigência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2933.99.19</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>10,8%</p></td>      <td rowspan="1" colspan="1"><p>Triptofano</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>01/03/2024</p></td>      <td rowspan="1" colspan="1"><p>28/02/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2922.50.99</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>10,8%</p></td>      <td rowspan="1" colspan="1"><p>Treonina</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>01/03/2024</p></td>      <td rowspan="1" colspan="1"><p>28/02/2025</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Alíquota | Descrição | Quota | Início da Vigência | Término da Vigência |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2933.99.19 | 001 | 10,8% | Triptofano | - | 01/03/2024 | 28/02/2025 |
+| 2922.50.99 | 001 | 10,8% | Treonina | - | 01/03/2024 | 28/02/2025 |
 
 Republicada por ter saído com incorreção de informação em seu Anexo Único, no DOU de 21/02/2024, Edição 35, Seção 1, página 2.

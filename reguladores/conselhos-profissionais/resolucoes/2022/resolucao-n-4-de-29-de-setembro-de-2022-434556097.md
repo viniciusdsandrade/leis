@@ -47,7 +47,13 @@ II - JETON: é o valor pago pela participação presencial ou por meio de videoc
 
 nicas, internas e externas, limitado a um jeton por período (matutino, vespertino ou noturno) não podendo ultrapassar o total de 22 (vinte e dois) jetons/mês.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITENS</p></td>      <td rowspan="1" colspan="1"><p>MOTIVAÇAO</p></td>      <td rowspan="1" colspan="1"><p>QTDE/DIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Sessâo Plenária</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ll</p></td>      <td rowspan="1" colspan="1"><p>Reunião de Diretoria</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Atividade Judicante</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>Comissões e Cámaras Técnicas</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>Encontros Nacionais dos Conselhos de Medicina</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| ITENS | MOTIVAÇAO | QTDE/DIA |
+| --- | --- | --- |
+| I | Sessâo Plenária | 3 |
+| ll | Reunião de Diretoria | 3 |
+| III | Atividade Judicante | 3 |
+| IV | Comissões e Cámaras Técnicas | 2 |
+| V | Encontros Nacionais dos Conselhos de Medicina | 2 |
 
 **§ 1º** O conselheiro designado para a realização de atividades judicantes fará jus à percepção de 01 (um) jeton quando da apresentação do Relatório Conclusivo da Sindicância, dos trabalhos de instrução processual e relatoria de processo ético-profissional;
 
@@ -65,7 +71,13 @@ Parágrafo Único - O pagamento do auxílio de representação ficará vinculado
 
 **Art. 2º.** Os conselheiros regionais, funcionários e demais convidados, quando em viagem estadual ou interestadual, farão jus à percepção de diária nos valores demonstrados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITENS</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIA</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Diária para conselheiros efetivos e suplentes por deslocamento interestadual</p></td>      <td rowspan="1" colspan="1"><p>R$ 900,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Diária para conselheiros efetivos e suplentes por deslocamento estadual</p></td>      <td rowspan="1" colspan="1"><p>R$ 810,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Diária para convocados e palestrantes</p></td>      <td rowspan="1" colspan="1"><p>R$ 800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>Diária para consultores, assessores, empregados e médicos convidados por deslocamento interestadual</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>Diária para consultores, assessores, empregados e médicos convidados por deslocamento estadual</p></td>      <td rowspan="1" colspan="1"><p>R$ 540,00</p></td>     </tr>    </tbody>   </table>
+| ITENS | DIÁRIA | VALOR |
+| --- | --- | --- |
+| I | Diária para conselheiros efetivos e suplentes por deslocamento interestadual | R$ 900,00 |
+| II | Diária para conselheiros efetivos e suplentes por deslocamento estadual | R$ 810,00 |
+| III | Diária para convocados e palestrantes | R$ 800,00 |
+| IV | Diária para consultores, assessores, empregados e médicos convidados por deslocamento interestadual | R$ 600,00 |
+| V | Diária para consultores, assessores, empregados e médicos convidados por deslocamento estadual | R$ 540,00 |
 
 § Único - Quando a locomoção, via intermunicipal, ocorrer por meio próprio, será ressarcida mediante requerimento e autorização do tesoureiro/presidente, desde que obedecidos os seguintes critérios:
 
@@ -157,33 +169,91 @@ Tesoureiro
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO MARANHÃO CNPJ: 06.353.247/0001-78
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATO DE CONCESSÃO INDIVIDUALIZADO</p><p>Nº ____/2017</p><p>PROJETO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SOLICITANTE:</p><p>PARTICIPANTE:</p><p>OBJETIVO DA VIAGEM:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRECHO:</p><p>São Luís(MA)/Brasília(DF)/São Luís(MA)</p><p>LOCAL:</p><p>Sede do CRM-MA de 00/00/2022 00:00 ATÉ 00/00/2022 00:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROVIDÊNCIAR:</p><p>(X) Diária Nacional (período: 00/00/2022 à 00/00/2022</p><p>(X) Jeton</p><p>(X) Passagem aérea</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBSERVAÇÃO DA SOLICITAÇÃO:</p><p>São Luís-MA, 00/00/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXXXXXXX - Funcionário</p><p>FRANCISCO AMAZONAS DE A MELLO JOSÉ CARLOS FIGUEIREDO FERNANDES</p><p>Tesoureiro Presidente em Exercício</p></td>     </tr>    </tbody>   </table>
+ATO DE CONCESSÃO INDIVIDUALIZADO
+
+Nº \_\_\_\_/2017
+
+PROJETO:
+
+SOLICITANTE:
+
+PARTICIPANTE:
+
+OBJETIVO DA VIAGEM:
+
+TRECHO:
+
+São Luís(MA)/Brasília(DF)/São Luís(MA)
+
+LOCAL:
+
+Sede do CRM-MA de 00/00/2022 00:00 ATÉ 00/00/2022 00:00
+
+PROVIDÊNCIAR:
+
+(X) Diária Nacional (período: 00/00/2022 à 00/00/2022
+
+(X) Jeton
+
+(X) Passagem aérea
+
+OBSERVAÇÃO DA SOLICITAÇÃO:
+
+São Luís-MA, 00/00/2022
+
+XXXXXXXX - Funcionário
+
+FRANCISCO AMAZONAS DE A MELLO JOSÉ CARLOS FIGUEIREDO FERNANDES
+
+Tesoureiro Presidente em Exercício
 
 ## Anexo II — CONSELHO REGIONAL DE MEDICINA DO ESTADO DO MARANHÃO CNPJ: 06.353.247/0001-78
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECIBO DIÁRIA/JETON/AUXÍLIO DE REPRESENTAÇÃO</p></td>     </tr>    </tbody>   </table>
+RECIBO DIÁRIA/JETON/AUXÍLIO DE REPRESENTAÇÃO
 
 Nº 00000/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>Processo nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo/Função:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Evento(s):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Observação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roteiro Viagem:</p></td>      <td rowspan="1" colspan="2"><p>Período:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SLS/BSB/SLS</p></td>      <td rowspan="1" colspan="2"><p>00/00/2022 a 00/00/2022 - Nº Dias:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome:</td><td>Processo nº</td></tr>
+<tr><td colspan="2">Cargo/Função:</td><td>CPF:</td></tr>
+<tr><td colspan="3">Evento(s):</td></tr>
+<tr><td colspan="3">Observação:</td></tr>
+<tr><td>Roteiro Viagem:</td><td colspan="2">Período:</td></tr>
+<tr><td>SLS/BSB/SLS</td><td colspan="2">00/00/2022 a 00/00/2022 - Nº Dias:</td></tr>
+</table>
 
 DESCRIÇÃO DA DESPESA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor unitário</p></td>      <td rowspan="1" colspan="4"><p>Quantidade</p></td>      <td rowspan="1" colspan="2"><p>Total em R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="4"><p>0</p></td>      <td rowspan="1" colspan="2"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da Despesa</p></td>      <td rowspan="1" colspan="1"><p>Vl Unitário</p></td>      <td rowspan="1" colspan="4"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Total em R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diária Nacional</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="4"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Pagamento:</p><p>Efetuado o pagamento de 0,00 ( ), referente a(s) despesa(s) acima autorizada(s) através de crédito em c/c: banco xxxx, Ag. xxxx, conta: xxxx.</p><p>Data do pagamento:</p></td>      <td rowspan="1" colspan="3"><p>JOSÉ CARLOS F FERNANDES</p><p>Presidente em Exercício</p><p>FRANCISCO AMAZONAS</p><p>Tesoureiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Recebi a importância acima, e declaro que a utilizei para os fins descritos.</p></td>      <td rowspan="1" colspan="4"><p>____________</p><p>Conselheiro/convidado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Valor unitário</td><td colspan="4">Quantidade</td><td colspan="2">Total em R$</td></tr>
+<tr><td>0,00</td><td colspan="4">0</td><td colspan="2">0,00</td></tr>
+<tr><td colspan="5">Total</td><td colspan="2">0,00</td></tr>
+<tr><td>Descrição da Despesa</td><td>Vl Unitário</td><td colspan="4">Quantidade</td><td>Total em R$</td></tr>
+<tr><td>Diária Nacional</td><td>0,00</td><td colspan="4">0</td><td>0,00</td></tr>
+<tr><td colspan="4">Pagamento:<br>Efetuado o pagamento de 0,00 ( ), referente a(s) despesa(s) acima autorizada(s) através de crédito em c/c: banco xxxx, Ag. xxxx, conta: xxxx.<br>Data do pagamento:</td><td colspan="3">JOSÉ CARLOS F FERNANDES<br>Presidente em Exercício<br>FRANCISCO AMAZONAS<br>Tesoureiro</td></tr>
+<tr><td colspan="3">Recebi a importância acima, e declaro que a utilizei para os fins descritos.</td><td colspan="4">____________<br>Conselheiro/convidado</td></tr>
+</table>
 
 ## Anexo III — RELATÓRIO DE ATIVIDADE
 
 1 - Identificação do passageiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>    </tbody>   </table>
+Nome:
 
 2 - Objetivo da viagem
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Descrição:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Trecho:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de saída:</p></td>      <td rowspan="1" colspan="1"><p>Data de retorno:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Descrição:</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Trecho:</td></tr>
+<tr><td>Data de saída:</td><td>Data de retorno:</td></tr>
+</table>
 
 3 - Descrição das atividades desenvolvidas:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 Cidade/Estado Data
 

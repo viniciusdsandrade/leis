@@ -41,7 +41,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 22 SP 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericórdia de São José dos Campos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 45.186.053/0001-87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2748029</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dolzani Ricardo, nº 620, Bairro: Centro, São José dos Campos/SP, CEP: 12.210-110.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 22 SP 03
+
+I - denominação: Irmandade da Santa Casa de Misericórdia de São José dos Campos
+
+II - CNPJ: 45.186.053/0001-87
+
+III - CNES: 2748029
+
+IV - endereço: Rua Dolzani Ricardo, nº 620, Bairro: Centro, São José dos Campos/SP, CEP: 12.210-110.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,13 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 22 SP 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Fernando Callera, hematologista e hemoterapeuta, CRM 74971 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Evandro Secchi Rosa, hematologista e hemoterapeuta, CRM 87757 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Pablo Hernesto Tarram Via, hematologista e hemoterapeuta, CRM 164535 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 22 SP 22
+
+I - responsável técnico: Fernando Callera, hematologista e hemoterapeuta, CRM 74971 - SP;
+
+II - membro: Evandro Secchi Rosa, hematologista e hemoterapeuta, CRM 87757 - SP;
+
+III - membro: Pablo Hernesto Tarram Via, hematologista e hemoterapeuta, CRM 164535 - SP.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento de saúde e equipe especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

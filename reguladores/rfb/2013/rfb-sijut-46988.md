@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46988/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46988/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46988"
-sha256_texto: "22129c50127e1985429ffa0802884d709e106899452a727c0144b487ec215a5b"
+sha256_texto: "dcff8b30b058b990a6361f5cc0acd3d7fc85403a6d7d6171785fc3dd51e9cff9"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 62, de 14 de outubro de 2013
@@ -27,7 +27,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, no uso
 
 Parágrafo Único – A exclusão de que trata este artigo produzirá efeitos a partir de 1º de novembro de 2013, conforme o disposto no § 2º, artigo 5º, da Lei 9.964/2000.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>RAZÃO    SOCIAL</p>    </td>   </tr>   <tr>    <td>    <p>54.780.937/0001-56</p>    </td>    <td>    <p>PRISCON    CONSTRUTORA LTDA</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL |
+| --- | --- |
+| 54.780.937/0001-56 | PRISCON CONSTRUTORA LTDA |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -35,6 +35,87 @@ HALIM ANTONIO GIRADE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Data de adesão</p></td><td><p>Quantidade mensal de vagas aceitas</p></td></tr><tr><td><p>AL</p></td><td><p>Canapi</p></td><td><p>02/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>AL</p></td><td><p>Novo Lino</p></td><td><p>24/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>AL</p></td><td><p>Paulo Jacinto</p></td><td><p>15/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Arataca</p></td><td><p>13/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Cocos</p></td><td><p>31/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Correntina</p></td><td><p>17/01/2018</p></td><td><p>150</p></td></tr><tr><td><p>BA</p></td><td><p>Ibipeba</p></td><td><p>18/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>João Dourado</p></td><td><p>19/01/2018</p></td><td><p>300</p></td></tr><tr><td><p>BA</p></td><td><p>Malhada</p></td><td><p>31/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Morro do Chapéu</p></td><td><p>01/02/2018</p></td><td><p>300</p></td></tr><tr><td><p>BA</p></td><td><p>Muritiba</p></td><td><p>27/01/2018</p></td><td><p>300</p></td></tr><tr><td><p>BA</p></td><td><p>Pedro Alexandre</p></td><td><p>19/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>BA</p></td><td><p>Souto Soares</p></td><td><p>22/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>CE</p></td><td><p>Amontada</p></td><td><p>05/02/2018</p></td><td><p>200</p></td></tr><tr><td><p>CE</p></td><td><p>Caridade</p></td><td><p>16/01/2018</p></td><td><p>300</p></td></tr><tr><td><p>CE</p></td><td><p>Pacajus</p></td><td><p>31/01/2018</p></td><td><p>200</p></td></tr><tr><td><p>CE</p></td><td><p>Pacujá</p></td><td><p>08/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>GO</p></td><td><p>Água Fria de Goiás</p></td><td><p>31/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>GO</p></td><td><p>Catalão</p></td><td><p>25/01/2018</p></td><td><p>200</p></td></tr><tr><td><p>GO</p></td><td><p>Mundo Novo</p></td><td><p>22/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>GO</p></td><td><p>Posse</p></td><td><p>18/01/2018</p></td><td><p>150</p></td></tr><tr><td><p>MA</p></td><td><p>Altamira do Maranhão</p></td><td><p>08/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>Arame</p></td><td><p>25/01/2018</p></td><td><p>150</p></td></tr><tr><td><p>MA</p></td><td><p>Arari</p></td><td><p>10/01/2018</p></td><td><p>300</p></td></tr><tr><td><p>MA</p></td><td><p>Barra do Corda</p></td><td><p>22/01/2018</p></td><td><p>600</p></td></tr><tr><td><p>MA</p></td><td><p>Cachoeira Grande</p></td><td><p>05/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>Cururupu</p></td><td><p>12/01/2018</p></td><td><p>150</p></td></tr><tr><td><p>MA</p></td><td><p>Governador Edison Lobão</p></td><td><p>30/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>MA</p></td><td><p>Governador Nunes Freire</p></td><td><p>24/01/2018</p></td><td><p>150</p></td></tr><tr><td><p>MA</p></td><td><p>Pinheiro</p></td><td><p>08/01/2018</p></td><td><p>600</p></td></tr><tr><td><p>MA</p></td><td><p>Santa Luzia</p></td><td><p>30/01/2018</p></td><td><p>600</p></td></tr><tr><td><p>MA</p></td><td><p>São Luís Gonzaga do Maranhão</p></td><td><p>17/01/2018</p></td><td><p>150</p></td></tr><tr><td><p>MA</p></td><td><p>Zé Doca</p></td><td><p>24/01/2018</p></td><td><p>400</p></td></tr><tr><td><p>MG</p></td><td><p>Buritis</p></td><td><p>24/01/2018</p></td><td><p>150</p></td></tr><tr><td><p>MG</p></td><td><p>Carlos Chagas</p></td><td><p>22/01/2018</p></td><td><p>150</p></td></tr><tr><td><p>MG</p></td><td><p>Imbé de Minas</p></td><td><p>08/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Machacalis</p></td><td><p>11/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Mirabela</p></td><td><p>17/01/2018</p></td><td><p>200</p></td></tr><tr><td><p>MG</p></td><td><p>Piraúba</p></td><td><p>24/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>Sabará</p></td><td><p>25/01/2018</p></td><td><p>1000</p></td></tr><tr><td><p>MG</p></td><td><p>Santa Efigênia de Minas</p></td><td><p>25/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>MG</p></td><td><p>São João Del Rei</p></td><td><p>31/01/2018</p></td><td><p>800</p></td></tr><tr><td><p>MG</p></td><td><p>Ubaí</p></td><td><p>15/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>MS</p></td><td><p>Dois Irmãos do Buriti</p></td><td><p>10/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>MS</p></td><td><p>Jardim</p></td><td><p>02/02/2018</p></td><td><p>150</p></td></tr><tr><td><p>PA</p></td><td><p>Capanema</p></td><td><p>17/01/2018</p></td><td><p>400</p></td></tr><tr><td><p>PA</p></td><td><p>Ipixuna do Pará</p></td><td><p>29/01/2018</p></td><td><p>200</p></td></tr><tr><td><p>PA</p></td><td><p>Ourém</p></td><td><p>12/01/2018</p></td><td><p>200</p></td></tr><tr><td><p>PA</p></td><td><p>Portel</p></td><td><p>05/02/2018</p></td><td><p>400</p></td></tr><tr><td><p>PA</p></td><td><p>São Sebastião da Boa Vista</p></td><td><p>31/01/2018</p></td><td><p>300</p></td></tr><tr><td><p>PA</p></td><td><p>Tucuruí</p></td><td><p>25/01/2018</p></td><td><p>200</p></td></tr><tr><td><p>PA</p></td><td><p>Vigia</p></td><td><p>16/01/2018</p></td><td><p>300</p></td></tr><tr><td><p>PA</p></td><td><p>Viseu</p></td><td><p>15/01/2018</p></td><td><p>400</p></td></tr><tr><td><p>PB</p></td><td><p>Caraúbas</p></td><td><p>10/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>Condado</p></td><td><p>30/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>Livramento</p></td><td><p>09/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>PB</p></td><td><p>Pedras de Fogo</p></td><td><p>15/01/2018</p></td><td><p>150</p></td></tr><tr><td><p>PE</p></td><td><p>Belo Jardim</p></td><td><p>22/01/2018</p></td><td><p>400</p></td></tr><tr><td><p>PE</p></td><td><p>Bezerros</p></td><td><p>26/12/2017</p></td><td><p>800</p></td></tr><tr><td><p>PE</p></td><td><p>Cumaru</p></td><td><p>10/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>PE</p></td><td><p>Garanhuns</p></td><td><p>02/02/2018</p></td><td><p>1200</p></td></tr><tr><td><p>PE</p></td><td><p>Nazaré da Mata</p></td><td><p>31/01/2018</p></td><td><p>150</p></td></tr><tr><td><p>PE</p></td><td><p>Orocó</p></td><td><p>12/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>PE</p></td><td><p>Tupanatinga</p></td><td><p>11/01/2018</p></td><td><p>150</p></td></tr><tr><td><p>PI</p></td><td><p>Pavussu</p></td><td><p>18/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>PI</p></td><td><p>São Gonçalo do Piauí</p></td><td><p>06/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>PR</p></td><td><p>Palmas</p></td><td><p>19/01/2018</p></td><td><p>300</p></td></tr><tr><td><p>RN</p></td><td><p>Várzea</p></td><td><p>30/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>RO</p></td><td><p>São Miguel do Guaporé</p></td><td><p>30/01/2018</p></td><td><p>150</p></td></tr><tr><td><p>RS</p></td><td><p>Rio Pardo</p></td><td><p>09/01/2018</p></td><td><p>300</p></td></tr><tr><td><p>RS</p></td><td><p>São Francisco de Paula</p></td><td><p>09/01/2018</p></td><td><p>150</p></td></tr><tr><td><p>RS</p></td><td><p>Vacaria</p></td><td><p>22/01/2018</p></td><td><p>200</p></td></tr><tr><td><p>SC</p></td><td><p>Monte Castelo</p></td><td><p>19/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>SE</p></td><td><p>Feira Nova</p></td><td><p>22/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>SE</p></td><td><p>Santa Luzia do Itanhy</p></td><td><p>10/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>SP</p></td><td><p>Barra do Turvo</p></td><td><p>23/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>SP</p></td><td><p>Elias Fausto</p></td><td><p>29/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>SP</p></td><td><p>Leme</p></td><td><p>24/01/2018</p></td><td><p>600</p></td></tr><tr><td><p>SP</p></td><td><p>Riolândia</p></td><td><p>31/01/2018</p></td><td><p>100</p></td></tr><tr><td><p>SP</p></td><td><p>Santa Branca</p></td><td><p>05/02/2018</p></td><td><p>100</p></td></tr></table>
+| UF | Município | Data de adesão | Quantidade mensal de vagas aceitas |
+| --- | --- | --- | --- |
+| AL | Canapi | 02/02/2018 | 100 |
+| AL | Novo Lino | 24/01/2018 | 100 |
+| AL | Paulo Jacinto | 15/01/2018 | 100 |
+| BA | Arataca | 13/01/2018 | 100 |
+| BA | Cocos | 31/01/2018 | 100 |
+| BA | Correntina | 17/01/2018 | 150 |
+| BA | Ibipeba | 18/01/2018 | 100 |
+| BA | João Dourado | 19/01/2018 | 300 |
+| BA | Malhada | 31/01/2018 | 100 |
+| BA | Morro do Chapéu | 01/02/2018 | 300 |
+| BA | Muritiba | 27/01/2018 | 300 |
+| BA | Pedro Alexandre | 19/01/2018 | 100 |
+| BA | Souto Soares | 22/01/2018 | 100 |
+| CE | Amontada | 05/02/2018 | 200 |
+| CE | Caridade | 16/01/2018 | 300 |
+| CE | Pacajus | 31/01/2018 | 200 |
+| CE | Pacujá | 08/01/2018 | 100 |
+| GO | Água Fria de Goiás | 31/01/2018 | 100 |
+| GO | Catalão | 25/01/2018 | 200 |
+| GO | Mundo Novo | 22/01/2018 | 100 |
+| GO | Posse | 18/01/2018 | 150 |
+| MA | Altamira do Maranhão | 08/01/2018 | 100 |
+| MA | Arame | 25/01/2018 | 150 |
+| MA | Arari | 10/01/2018 | 300 |
+| MA | Barra do Corda | 22/01/2018 | 600 |
+| MA | Cachoeira Grande | 05/02/2018 | 100 |
+| MA | Cururupu | 12/01/2018 | 150 |
+| MA | Governador Edison Lobão | 30/01/2018 | 100 |
+| MA | Governador Nunes Freire | 24/01/2018 | 150 |
+| MA | Pinheiro | 08/01/2018 | 600 |
+| MA | Santa Luzia | 30/01/2018 | 600 |
+| MA | São Luís Gonzaga do Maranhão | 17/01/2018 | 150 |
+| MA | Zé Doca | 24/01/2018 | 400 |
+| MG | Buritis | 24/01/2018 | 150 |
+| MG | Carlos Chagas | 22/01/2018 | 150 |
+| MG | Imbé de Minas | 08/01/2018 | 100 |
+| MG | Machacalis | 11/01/2018 | 100 |
+| MG | Mirabela | 17/01/2018 | 200 |
+| MG | Piraúba | 24/01/2018 | 100 |
+| MG | Sabará | 25/01/2018 | 1000 |
+| MG | Santa Efigênia de Minas | 25/01/2018 | 100 |
+| MG | São João Del Rei | 31/01/2018 | 800 |
+| MG | Ubaí | 15/01/2018 | 100 |
+| MS | Dois Irmãos do Buriti | 10/01/2018 | 100 |
+| MS | Jardim | 02/02/2018 | 150 |
+| PA | Capanema | 17/01/2018 | 400 |
+| PA | Ipixuna do Pará | 29/01/2018 | 200 |
+| PA | Ourém | 12/01/2018 | 200 |
+| PA | Portel | 05/02/2018 | 400 |
+| PA | São Sebastião da Boa Vista | 31/01/2018 | 300 |
+| PA | Tucuruí | 25/01/2018 | 200 |
+| PA | Vigia | 16/01/2018 | 300 |
+| PA | Viseu | 15/01/2018 | 400 |
+| PB | Caraúbas | 10/01/2018 | 100 |
+| PB | Condado | 30/01/2018 | 100 |
+| PB | Livramento | 09/01/2018 | 100 |
+| PB | Pedras de Fogo | 15/01/2018 | 150 |
+| PE | Belo Jardim | 22/01/2018 | 400 |
+| PE | Bezerros | 26/12/2017 | 800 |
+| PE | Cumaru | 10/01/2018 | 100 |
+| PE | Garanhuns | 02/02/2018 | 1200 |
+| PE | Nazaré da Mata | 31/01/2018 | 150 |
+| PE | Orocó | 12/01/2018 | 100 |
+| PE | Tupanatinga | 11/01/2018 | 150 |
+| PI | Pavussu | 18/01/2018 | 100 |
+| PI | São Gonçalo do Piauí | 06/01/2018 | 100 |
+| PR | Palmas | 19/01/2018 | 300 |
+| RN | Várzea | 30/01/2018 | 100 |
+| RO | São Miguel do Guaporé | 30/01/2018 | 150 |
+| RS | Rio Pardo | 09/01/2018 | 300 |
+| RS | São Francisco de Paula | 09/01/2018 | 150 |
+| RS | Vacaria | 22/01/2018 | 200 |
+| SC | Monte Castelo | 19/01/2018 | 100 |
+| SE | Feira Nova | 22/01/2018 | 100 |
+| SE | Santa Luzia do Itanhy | 10/01/2018 | 100 |
+| SP | Barra do Turvo | 23/01/2018 | 100 |
+| SP | Elias Fausto | 29/01/2018 | 100 |
+| SP | Leme | 24/01/2018 | 600 |
+| SP | Riolândia | 31/01/2018 | 100 |
+| SP | Santa Branca | 05/02/2018 | 100 |
 
 Republicada por ter saído no DOU Nº 32, de 16-02-2018, Seção I, página 67, com incorreção no original.

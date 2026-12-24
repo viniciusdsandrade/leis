@@ -47,8 +47,12 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412820</p></td>      <td rowspan="1" colspan="1"><p>UNIÃO DA VITÓRIA</p></td>      <td rowspan="1" colspan="1"><p>CLINICA DE DOENCAS RENAIS DO VALE DO IGUACU EPP</p></td>      <td rowspan="1" colspan="1"><p>2568810</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | 412820 | UNIÃO DA VITÓRIA | CLINICA DE DOENCAS RENAIS DO VALE DO IGUACU EPP | 2568810 | ESTADUAL | 15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412820</p></td>      <td rowspan="1" colspan="1"><p>UNIÃO DA VITÓRIA</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL REGIONAL DE CARIDADE NOSSA SRA APARECIDA</p></td>      <td rowspan="1" colspan="1"><p>2568349</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>190289</p></td>      <td rowspan="1" colspan="1"><p>15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 412820 | UNIÃO DA VITÓRIA | HOSPITAL REGIONAL DE CARIDADE NOSSA SRA APARECIDA | 2568349 | ESTADUAL | 190289 | 15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE |

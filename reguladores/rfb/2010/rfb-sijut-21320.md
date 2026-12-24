@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/21320/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/21320/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "21320"
-sha256_texto: "2149c9aee593be4497fab85afba7a7d456a47b8ca2f646f9a1465e5022358ade"
+sha256_texto: "faf5b2fdb51061898d86094ced5d718c73a226042b27345da10405cbbe7b97ac"
 baixado_em: "2026-10-21"
 ---
 # Portaria Conjunta PGFN / RFB nº 21, de 24 de novembro de 2010
@@ -87,11 +87,26 @@ DEMONSTRATIVO DE DÉBITOS PASSÍVEIS DE COMPENSAÇÃO NOS TERMOS DOS §§ 9~~º~
 
 1 - IDENTIFICAÇÃO DO sujeito passivo:
 
-<table>   <tbody><tr>    <td>    <p>NOME: </p>    </td>    <td>     <p>CPF/CNPJ: </p>    </td>    </tr>  </tbody></table>
+| NOME: | CPF/CNPJ: |
+| --- | --- |
 
 2 - DÉBITOS:
 
-<table>   <tbody><tr>    <td>    <p>DESCRIÇÃO*    </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>CÓDIGO DA    RECEITA/N<del>º</del> DO PROCESSO </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>PERÍODO    DE APURAÇÃO/COMPETÊNCIA </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>VALOR DO    PRINCIPAL </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>VALOR DA    MULTA DE OFÍCIO </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>VALOR DA    MULTA DE MORA </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>VALOR DOS    JUROS DE MORA </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>VALOR TOTAL - ATUALIZADO    ATÉ &lt;dd/mm/aaaa&gt; </p>     </td>    <td>    <p> </p>    </td>    </tr>  </tbody></table>
+DESCRIÇÃO\*
+
+CÓDIGO DA RECEITA/N~~º~~ DO PROCESSO
+
+PERÍODO DE APURAÇÃO/COMPETÊNCIA
+
+VALOR DO PRINCIPAL
+
+VALOR DA MULTA DE OFÍCIO
+
+VALOR DA MULTA DE MORA
+
+VALOR DOS JUROS DE MORA
+
+VALOR TOTAL - ATUALIZADO ATÉ &lt;dd/mm/aaaa&gt;
 
 \*NOME DO TRIBUTO OU PROCESSO
 
@@ -107,11 +122,28 @@ DEMONSTRATIVO DE DÉBITOS PASSÍVEIS DE COMPENSA-ÇÃO NOS TERMOS DOS §§ 9º E
 
 1 - IDENTIFICAÇÃO DO DEVEDOR:
 
-<table>   <tbody><tr>    <td>    <p>NOME: </p>    </td>    <td>    <p>CPF/CNPJ:    </p>     </td>    </tr>  </tbody></table>
+| NOME: | CPF/CNPJ: |
+| --- | --- |
 
 2 - DÉBITOS:
 
-<table>   <tbody><tr>    <td>    <p>DESCRIÇÃO    DA RECEITA </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>CÓDIGO DA    RECEITA </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>NÚMERO DA    INSCRIÇÃO </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>VALOR DO    PRINCIPAL </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>VALOR DA    MULTA DE OFÍCIO </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>VALOR DA    MULTA DE MORA </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>VALOR DOS    JUROS DE MORA </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>ENCARGO    LEGAL </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>VALOR    TOTAL - ATUALIZADO ATÉ &lt;dd/mm/aaa&gt; </p>     </td>    <td>    <p> </p>    </td>    </tr>  </tbody></table>
+DESCRIÇÃO DA RECEITA
+
+CÓDIGO DA RECEITA
+
+NÚMERO DA INSCRIÇÃO
+
+VALOR DO PRINCIPAL
+
+VALOR DA MULTA DE OFÍCIO
+
+VALOR DA MULTA DE MORA
+
+VALOR DOS JUROS DE MORA
+
+ENCARGO LEGAL
+
+VALOR TOTAL - ATUALIZADO ATÉ &lt;dd/mm/aaa&gt;
 
 OBS:
 
@@ -127,11 +159,18 @@ DEMONSTRATIVO DE DÉBITOS PASSÍVEIS DE COMPENSAÇÃO NOS TERMOS DOS §§ 9~~º~
 
 1 - IDENTIFICAÇÃO DO DEVEDOR:
 
-<table>   <tbody><tr>    <td>    <p>NOME: </p>    </td>    <td>     <p>CPF/CNPJ: </p>    </td>    </tr>  </tbody></table>
+| NOME: | CPF/CNPJ: |
+| --- | --- |
 
 2 - DÉBITOS parcelados:
 
-<table>   <tbody><tr>    <td>    <p>REGIME DE    PARCELAMENTO &lt;fundamento legal&gt; </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>INSCRIÇÕES EM PARCELAMENTO </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>(descrição da receita,    código da receita e número da inscrição&gt;</p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>SALDO DEVEDOR ATUALIZADO    ATÉ &lt;dd/mm/aaaa&gt; </p>     </td>    <td>    <p> </p>    </td>    </tr>  </tbody></table>
+REGIME DE PARCELAMENTO &lt;fundamento legal&gt;
+
+INSCRIÇÕES EM PARCELAMENTO
+
+(descrição da receita, código da receita e número da inscrição&gt;
+
+SALDO DEVEDOR ATUALIZADO ATÉ &lt;dd/mm/aaaa&gt;
 
 OBS.:
 

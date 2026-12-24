@@ -49,4 +49,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>BRASÍLIA</p></td><td><p>7990804</p></td><td><p>ESTADUAL</p></td><td><p>118998</p></td><td><p>USA</p></td><td><p>NÃO</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA</p></td><td><p>R$ 116.652,00</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>BRASÍLIA</p></td><td><p>7991452</p></td><td><p>ESTADUAL</p></td><td><p>118999</p></td><td><p>USA</p></td><td><p>NÃO</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA</p></td><td><p>R$ 116.652,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 233.304,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530000 | BRASÍLIA | 7990804 | ESTADUAL | 118998 | USA | NÃO | 82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA | R$ 116.652,00 |
+| DF | 530000 | BRASÍLIA | 7991452 | ESTADUAL | 118999 | USA | NÃO | 82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA | R$ 116.652,00 |
+| TOTAL | R$ 233.304,00 |  |  |  |  |  |  |  |  |

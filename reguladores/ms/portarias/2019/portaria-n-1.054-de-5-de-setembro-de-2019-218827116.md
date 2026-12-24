@@ -29,7 +29,15 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado o número de leitos de Unidade de Terapia Intensiva (UTI), do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>RJ</p></td></tr><tr><td><p>MUNICÍPIO</p></td><td><p>SANTO ANTONIO DE PÁDUA</p></td></tr><tr><td><p>ESTABELECIMENTO</p></td><td><p>CASA DE SAÚDE PIO XII</p></td></tr><tr><td><p>GESTÃO</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>CNES</p></td><td><p>2275244</p></td></tr><tr><td><p>TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO</p></td><td><p>04 LEITOS UTI ADULTO - Cód. 26.96</p></td></tr><tr><td><p>Nº DE LEITO SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO</p></td><td><p>04 LEITOS UTI ADULTO - Cód. 26.96</p></td></tr><tr><td><p>TOTAL DE LEITOS DE UTI HABILITADOS SUS REMANESCENTES</p></td><td><p>00 LEITOS ADULTO - Cód. 26.96</p></td></tr></table>
+| UF | RJ |
+| --- | --- |
+| MUNICÍPIO | SANTO ANTONIO DE PÁDUA |
+| ESTABELECIMENTO | CASA DE SAÚDE PIO XII |
+| GESTÃO | MUNICIPAL |
+| CNES | 2275244 |
+| TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO | 04 LEITOS UTI ADULTO - Cód. 26.96 |
+| Nº DE LEITO SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO | 04 LEITOS UTI ADULTO - Cód. 26.96 |
+| TOTAL DE LEITOS DE UTI HABILITADOS SUS REMANESCENTES | 00 LEITOS ADULTO - Cód. 26.96 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

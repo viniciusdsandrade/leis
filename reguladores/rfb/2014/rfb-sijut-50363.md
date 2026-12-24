@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50363/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50363/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50363"
-sha256_texto: "a9ef43adc46ca2f685726138ded4cd39f1f3d9e88ac91eef5c487fb4b729d033"
+sha256_texto: "4fa1f3a99e02074a404799dcd9233bd13a737af584b9fd508311d5d3f6f246d1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 13, de 26 de fevereiro de 2014
@@ -35,4 +35,18 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>62.423.439/0001-84 </p>    </td>    <td>    <p>ANFYBIO </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>I </p>    </td>   </tr>   <tr>    <td>    <p>62.423.439/0001-84 </p>    </td>    <td>    <p>X FLAVORS MELON </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>I </p>    </td>   </tr>   <tr>    <td>    <p>62.423.439/0001-84 </p>    </td>    <td>    <p>X FLAVORS APPLE </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>I </p>    </td>   </tr>   <tr>    <td>    <p>62.423.439/0001-84 </p>    </td>    <td>    <p>X FLAVORS RED FRUIT </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>I </p>    </td>   </tr>   <tr>    <td>    <p>62.423.439/0001-84 </p>    </td>    <td>    <p>X FLAVORS LEMON </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>I </p>    </td>   </tr>   <tr>    <td>    <p>62.423.439/0001-84 </p>    </td>    <td>    <p>BARBA NEGRA LEMON (BATIDAS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>   <tr>    <td>    <p>62.423.439/0001-84 </p>    </td>    <td>    <p>BARBA NEGRA RED FRUIT (BATIDAS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>   <tr>    <td>    <p>62.423.439/0001-84 </p>    </td>    <td>    <p>BARBA NEGRA APPLE (BATIDAS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>   <tr>    <td>    <p>62.423.439/0001-84 </p>    </td>    <td>    <p>BARBA NEGRA MELON (BATIDAS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>   <tr>    <td>    <p>62.423.439/0001-84 </p>    </td>    <td>    <p>X FLAVOR MELON (CAIPIROSKA)    (APERITIVOS E AMARGOS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>   <tr>    <td>    <p>62.423.439/0001-84 </p>    </td>    <td>    <p>X FLAVOR LEMON (CAIPIROSKA)    (APERITIVOS E AMARGOS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>   <tr>    <td>    <p>62.423.439/0001-84 </p>    </td>    <td>    <p>X FLAVOR MARACUJÁ    (CAIPIROSKA) (APERITIVOS E AMARGOS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>   <tr>    <td>    <p>62.423.439/0001-84 </p>    </td>    <td>    <p>X FLAVOR RED FRUIT    (CAIPIROSKA) (APERITIVOS E AMARGOS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 62.423.439/0001-84 | ANFYBIO | De 671ml até 1000ml | 2206.00.90 Ex 01 | I |
+| 62.423.439/0001-84 | X FLAVORS MELON | De 671ml até 1000ml | 2206.00.90 Ex 01 | I |
+| 62.423.439/0001-84 | X FLAVORS APPLE | De 671ml até 1000ml | 2206.00.90 Ex 01 | I |
+| 62.423.439/0001-84 | X FLAVORS RED FRUIT | De 671ml até 1000ml | 2206.00.90 Ex 01 | I |
+| 62.423.439/0001-84 | X FLAVORS LEMON | De 671ml até 1000ml | 2206.00.90 Ex 01 | I |
+| 62.423.439/0001-84 | BARBA NEGRA LEMON (BATIDAS) | De 671ml até 1000ml | 2208.90.00 | K |
+| 62.423.439/0001-84 | BARBA NEGRA RED FRUIT (BATIDAS) | De 671ml até 1000ml | 2208.90.00 | K |
+| 62.423.439/0001-84 | BARBA NEGRA APPLE (BATIDAS) | De 671ml até 1000ml | 2208.90.00 | K |
+| 62.423.439/0001-84 | BARBA NEGRA MELON (BATIDAS) | De 671ml até 1000ml | 2208.90.00 | K |
+| 62.423.439/0001-84 | X FLAVOR MELON (CAIPIROSKA) (APERITIVOS E AMARGOS) | De 671ml até 1000ml | 2208.90.00 | K |
+| 62.423.439/0001-84 | X FLAVOR LEMON (CAIPIROSKA) (APERITIVOS E AMARGOS) | De 671ml até 1000ml | 2208.90.00 | K |
+| 62.423.439/0001-84 | X FLAVOR MARACUJÁ (CAIPIROSKA) (APERITIVOS E AMARGOS) | De 671ml até 1000ml | 2208.90.00 | K |
+| 62.423.439/0001-84 | X FLAVOR RED FRUIT (CAIPIROSKA) (APERITIVOS E AMARGOS) | De 671ml até 1000ml | 2208.90.00 | K |

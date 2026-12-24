@@ -29,4 +29,73 @@ JEFFERSON CORITEAC
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td></tr><tr><td><p>BA</p></td><td><p>Abaré</p></td><td><p>2900207</p></td></tr><tr><td><p>BA</p></td><td><p>América Dourada</p></td><td><p>2901155</p></td></tr><tr><td><p>BA</p></td><td><p>Botuporã</p></td><td><p>2904209</p></td></tr><tr><td><p>BA</p></td><td><p>Brotas de Macaúbas</p></td><td><p>2904506</p></td></tr><tr><td><p>BA</p></td><td><p>Cafarnaum</p></td><td><p>2905305</p></td></tr><tr><td><p>BA</p></td><td><p>Cananara</p></td><td><p>2906204</p></td></tr><tr><td><p>BA</p></td><td><p>Caturama</p></td><td><p>2907558</p></td></tr><tr><td><p>BA</p></td><td><p>Dom Basílio</p></td><td><p>2910107</p></td></tr><tr><td><p>BA</p></td><td><p>Érico Cardoso</p></td><td><p>2900504</p></td></tr><tr><td><p>BA</p></td><td><p>Gentio do Ouro</p></td><td><p>2911303</p></td></tr><tr><td><p>BA</p></td><td><p>Guajeru</p></td><td><p>2911659</p></td></tr><tr><td><p>BA</p></td><td><p>Ibipeba</p></td><td><p>2912400</p></td></tr><tr><td><p>BA</p></td><td><p>Ibipitanga</p></td><td><p>2912509</p></td></tr><tr><td><p>BA</p></td><td><p>Igaporã</p></td><td><p>2913408</p></td></tr><tr><td><p>BA</p></td><td><p>Itaguaçu da Bahia</p></td><td><p>2915353</p></td></tr><tr><td><p>BA</p></td><td><p>Jacaraci</p></td><td><p>2917409</p></td></tr><tr><td><p>BA</p></td><td><p>Jussara</p></td><td><p>2918506</p></td></tr><tr><td><p>BA</p></td><td><p>Jussiape</p></td><td><p>2918605</p></td></tr><tr><td><p>BA</p></td><td><p>Livramento de Nossa Senhora</p></td><td><p>2919504</p></td></tr><tr><td><p>BA</p></td><td><p>Macaúbas</p></td><td><p>2919801</p></td></tr><tr><td><p>BA</p></td><td><p>Maetinga</p></td><td><p>2919959</p></td></tr><tr><td><p>BA</p></td><td><p>Malhada de Pedras</p></td><td><p>2920304</p></td></tr><tr><td><p>BA</p></td><td><p>Marcionílio Souza</p></td><td><p>2920809</p></td></tr><tr><td><p>BA</p></td><td><p>Mirangaba</p></td><td><p>2921401</p></td></tr><tr><td><p>BA</p></td><td><p>Mirante</p></td><td><p>2921450</p></td></tr><tr><td><p>BA</p></td><td><p>Morro do Chapéu</p></td><td><p>2921708</p></td></tr><tr><td><p>BA</p></td><td><p>Muquém de São Francisco</p></td><td><p>2922250</p></td></tr><tr><td><p>BA</p></td><td><p>Oliveira dos Brejinhos</p></td><td><p>2923209</p></td></tr><tr><td><p>BA</p></td><td><p>Palmas de Monte Alto</p></td><td><p>2923407</p></td></tr><tr><td><p>BA</p></td><td><p>Paramirim</p></td><td><p>2923605</p></td></tr><tr><td><p>BA</p></td><td><p>Paratinga</p></td><td><p>2913704</p></td></tr><tr><td><p>BA</p></td><td><p>Presidente Jânio Quadros</p></td><td><p>2925709</p></td></tr><tr><td><p>BA</p></td><td><p>Riacho de Santana</p></td><td><p>2926400</p></td></tr><tr><td><p>BA</p></td><td><p>Rio de Contas</p></td><td><p>2926707</p></td></tr><tr><td><p>BA</p></td><td><p>Rio do Antônio</p></td><td><p>2926806</p></td></tr><tr><td><p>BA</p></td><td><p>Rio do Pires</p></td><td><p>2926905</p></td></tr><tr><td><p>BA</p></td><td><p>São Félix do Coribe</p></td><td><p>2929057</p></td></tr><tr><td><p>BA</p></td><td><p>Sebastião Laranjeiras</p></td><td><p>2930006</p></td></tr><tr><td><p>BA</p></td><td><p>Serra do Ramalho</p></td><td><p>2930154</p></td></tr><tr><td><p>BA</p></td><td><p>Sobradinho</p></td><td><p>2930774</p></td></tr><tr><td><p>BA</p></td><td><p>Tabocas do Brejo Velho</p></td><td><p>2930907</p></td></tr><tr><td><p>BA</p></td><td><p>Tanque Novo</p></td><td><p>2931053</p></td></tr><tr><td><p>BA</p></td><td><p>Umburanas</p></td><td><p>2932457</p></td></tr><tr><td><p>BA</p></td><td><p>Xique-Xique</p></td><td><p>2933604</p></td></tr><tr><td><p>CE</p></td><td><p>Deputado irapuan Pinheiro</p></td><td><p>2304269</p></td></tr><tr><td><p>CE</p></td><td><p>Mombaça</p></td><td><p>2308500</p></td></tr><tr><td><p>CE</p></td><td><p>Banabuiú</p></td><td><p>2301851</p></td></tr><tr><td><p>CE</p></td><td><p>Limoeiro do Norte</p></td><td><p>2307601</p></td></tr><tr><td><p>CE</p></td><td><p>Palhano</p></td><td><p>2310001</p></td></tr><tr><td><p>CE</p></td><td><p>Quixeré</p></td><td><p>2311504</p></td></tr><tr><td><p>CE</p></td><td><p>São João do Jaguaribe</p></td><td><p>2312502</p></td></tr><tr><td><p>MG</p></td><td><p>Águas Vermelhas</p></td><td><p>3101003</p></td></tr><tr><td><p>MG</p></td><td><p>Coração de Jesus</p></td><td><p>3118809</p></td></tr><tr><td><p>MG</p></td><td><p>Divisa Alegre</p></td><td><p>3122355</p></td></tr><tr><td><p>MG</p></td><td><p>Francisco Sá</p></td><td><p>3126703</p></td></tr><tr><td><p>MG</p></td><td><p>Gameleiras</p></td><td><p>3127339</p></td></tr><tr><td><p>MG</p></td><td><p>Ibiracatu</p></td><td><p>3129657</p></td></tr><tr><td><p>MG</p></td><td><p>Jaíba</p></td><td><p>3135050</p></td></tr><tr><td><p>MG</p></td><td><p>Japonvar</p></td><td><p>3135357</p></td></tr><tr><td><p>MG</p></td><td><p>Manga</p></td><td><p>3139300</p></td></tr><tr><td><p>MG</p></td><td><p>Mirabela</p></td><td><p>3142007</p></td></tr><tr><td><p>MG</p></td><td><p>Patis</p></td><td><p>3147956</p></td></tr><tr><td><p>MG</p></td><td><p>Riacho dos Machados</p></td><td><p>3154507</p></td></tr><tr><td><p>MG</p></td><td><p>São João da Lagoa</p></td><td><p>3162252</p></td></tr><tr><td><p>MG</p></td><td><p>Serranópolis de Minas</p></td><td><p>3166956</p></td></tr><tr><td><p>MG</p></td><td><p>Verdelândia</p></td><td><p>3171030</p></td></tr><tr><td><p>SE</p></td><td><p>Canindé de São Francisco</p></td><td><p>2801207</p></td></tr><tr><td><p>SE</p></td><td><p>Ribeirópolis</p></td><td><p>2806008</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE |
+| --- | --- | --- |
+| BA | Abaré | 2900207 |
+| BA | América Dourada | 2901155 |
+| BA | Botuporã | 2904209 |
+| BA | Brotas de Macaúbas | 2904506 |
+| BA | Cafarnaum | 2905305 |
+| BA | Cananara | 2906204 |
+| BA | Caturama | 2907558 |
+| BA | Dom Basílio | 2910107 |
+| BA | Érico Cardoso | 2900504 |
+| BA | Gentio do Ouro | 2911303 |
+| BA | Guajeru | 2911659 |
+| BA | Ibipeba | 2912400 |
+| BA | Ibipitanga | 2912509 |
+| BA | Igaporã | 2913408 |
+| BA | Itaguaçu da Bahia | 2915353 |
+| BA | Jacaraci | 2917409 |
+| BA | Jussara | 2918506 |
+| BA | Jussiape | 2918605 |
+| BA | Livramento de Nossa Senhora | 2919504 |
+| BA | Macaúbas | 2919801 |
+| BA | Maetinga | 2919959 |
+| BA | Malhada de Pedras | 2920304 |
+| BA | Marcionílio Souza | 2920809 |
+| BA | Mirangaba | 2921401 |
+| BA | Mirante | 2921450 |
+| BA | Morro do Chapéu | 2921708 |
+| BA | Muquém de São Francisco | 2922250 |
+| BA | Oliveira dos Brejinhos | 2923209 |
+| BA | Palmas de Monte Alto | 2923407 |
+| BA | Paramirim | 2923605 |
+| BA | Paratinga | 2913704 |
+| BA | Presidente Jânio Quadros | 2925709 |
+| BA | Riacho de Santana | 2926400 |
+| BA | Rio de Contas | 2926707 |
+| BA | Rio do Antônio | 2926806 |
+| BA | Rio do Pires | 2926905 |
+| BA | São Félix do Coribe | 2929057 |
+| BA | Sebastião Laranjeiras | 2930006 |
+| BA | Serra do Ramalho | 2930154 |
+| BA | Sobradinho | 2930774 |
+| BA | Tabocas do Brejo Velho | 2930907 |
+| BA | Tanque Novo | 2931053 |
+| BA | Umburanas | 2932457 |
+| BA | Xique-Xique | 2933604 |
+| CE | Deputado irapuan Pinheiro | 2304269 |
+| CE | Mombaça | 2308500 |
+| CE | Banabuiú | 2301851 |
+| CE | Limoeiro do Norte | 2307601 |
+| CE | Palhano | 2310001 |
+| CE | Quixeré | 2311504 |
+| CE | São João do Jaguaribe | 2312502 |
+| MG | Águas Vermelhas | 3101003 |
+| MG | Coração de Jesus | 3118809 |
+| MG | Divisa Alegre | 3122355 |
+| MG | Francisco Sá | 3126703 |
+| MG | Gameleiras | 3127339 |
+| MG | Ibiracatu | 3129657 |
+| MG | Jaíba | 3135050 |
+| MG | Japonvar | 3135357 |
+| MG | Manga | 3139300 |
+| MG | Mirabela | 3142007 |
+| MG | Patis | 3147956 |
+| MG | Riacho dos Machados | 3154507 |
+| MG | São João da Lagoa | 3162252 |
+| MG | Serranópolis de Minas | 3166956 |
+| MG | Verdelândia | 3171030 |
+| SE | Canindé de São Francisco | 2801207 |
+| SE | Ribeirópolis | 2806008 |

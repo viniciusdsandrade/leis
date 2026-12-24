@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Fazenda do Estado do
 
 **Art. 1º** Ficam incluídos no Anexo Único do Ato COTEPE/ICMS 67/19, de 3 de dezembro de 2019, os itens 100 e 101, no campo referente ao Estado do Rio de Janeiro, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>RIO DE JANEIRO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100.</p></td>      <td rowspan="1" colspan="1"><p>HELISTAR TÁXI AÉREO ESCOLA DE PILOTAGEM E ASSESSORIA AERONÁUTICA LTDA</p><p>CNPJ: 00.249.803/0001-84</p><p>IE: 77.425.969</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101.</p></td>      <td rowspan="1" colspan="1"><p>SANTOS LAB PARTICIPAÇÕES, COMERCIO E INDUSTRIA AEROESPACIAL S.A.</p><p>CNPJ: 08.884.097/0001-54</p><p>IE: 78.484.314</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>RIO DE JANEIRO</strong></td></tr>
+<tr><td>100.</td><td>HELISTAR TÁXI AÉREO ESCOLA DE PILOTAGEM E ASSESSORIA AERONÁUTICA LTDA<br>CNPJ: 00.249.803/0001-84<br>IE: 77.425.969</td></tr>
+<tr><td>101.</td><td>SANTOS LAB PARTICIPAÇÕES, COMERCIO E INDUSTRIA AEROESPACIAL S.A.<br>CNPJ: 08.884.097/0001-54<br>IE: 78.484.314</td></tr>
+</table>
 
 ".
 

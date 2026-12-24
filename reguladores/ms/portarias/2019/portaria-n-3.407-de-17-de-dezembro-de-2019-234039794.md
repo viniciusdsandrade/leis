@@ -29,7 +29,11 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Ficam habilitados leitos da Unidade de Terapia Intensiva Neonatal - UTIN Tipo II e leitos da Unidade de Cuidado Intermediário Neonatal Canguru - UCINCa, dos estabelecimentos descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>ARAÇATUBA</p></td><td><p>SANTA CASA DE ARAÇATUBA</p></td><td><p>2078775</p></td><td><p>ESTADUAL</p></td><td><p>102676</p></td><td><p>UTIN TIPO II</p></td><td><p>26.10 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II</p></td><td><p>7</p></td><td><p>17</p></td><td><p>978.503,68</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>SÃO PAULO</p></td><td><p>HOSPITAL ESTADUAL DE SAPOPEMBA</p></td><td><p>2743590</p></td><td><p>ESTADUAL</p></td><td><p>99874</p></td><td><p>UCINCa</p></td><td><p>28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA)</p></td><td><p>2</p></td><td><p>2</p></td><td><p>98.550,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>9</p></td><td><p>19</p></td><td><p>1.077.053,68</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 350000 | ARAÇATUBA | SANTA CASA DE ARAÇATUBA | 2078775 | ESTADUAL | 102676 | UTIN TIPO II | 26.10 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II | 7 | 17 | 978.503,68 |
+| SP | 350000 | SÃO PAULO | HOSPITAL ESTADUAL DE SAPOPEMBA | 2743590 | ESTADUAL | 99874 | UCINCa | 28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA) | 2 | 2 | 98.550,00 |
+| TOTAL | 9 | 19 | 1.077.053,68 |  |  |  |  |  |  |  |  |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde - SAES/MS e, no caso de descumprimento dos requisitos estabelecidos, no Título X da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

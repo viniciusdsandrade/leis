@@ -31,7 +31,13 @@ Classe/Nível: D I/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CAMILA COSTA ZANETTA</p></td>      <td rowspan="1" colspan="1"><p>9,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MAIRA ANA KANDLER</p></td>      <td rowspan="1" colspan="1"><p>8,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ÉVERTON VASCONCELOS DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>8,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>PEDRO HENRIQUE OLIVEIRA MARTINS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>7,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>RENATA CECILIA DE LIMA OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,92</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | CAMILA COSTA ZANETTA | 9,02 |
+| 2º | MAIRA ANA KANDLER | 8,89 |
+| 3º | ÉVERTON VASCONCELOS DE ALMEIDA | 8,22 |
+| 4º | PEDRO HENRIQUE OLIVEIRA MARTINS DA SILVA | 7,94 |
+| 5º | RENATA CECILIA DE LIMA OLIVEIRA | 7,92 |
 
 Lista de Pessoas com Deficiência:
 
@@ -39,6 +45,8 @@ NÃO HOUVE CANDIDATO APROVADO
 
 Lista de Pessoas Negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RENATA CECILIA DE LIMA OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,92</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | RENATA CECILIA DE LIMA OLIVEIRA | 7,92 |
 
 ELIETE WARQUEN BAHIA COSTA

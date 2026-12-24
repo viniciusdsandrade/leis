@@ -53,33 +53,81 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 “(...)
 
-<table><tbody><tr><td colspan="2"> <p><strong>Chocolates</strong></p> </td> <td> <p> </p> </td> </tr><tr><td> <p><strong>Código NCM/SH</strong></p> </td> <td> <p><strong>Descrição</strong></p> </td> <td> <p><strong>MVA (%) ORIGINAL</strong></p> </td> </tr><tr><td> <p>1704.90.10</p> </td> <td> <p>Chocolate branco em embalagens de conteúdo inferior ou igual a1 kg</p> </td> <td> <p>43,23</p> </td> </tr><tr><td> <p>1806.31.10 1806.31.20</p> </td> <td> <p>Chocolates contendo cacau, em embalagens de conteúdo inferior ou igual a1 kg</p> </td> <td> <p>43,23</p> </td> </tr><tr><td> <p>1806.32.10 1806.32.20</p> </td> <td> <p>Chocolate em barras, tabletes ou blocos ou no estado líquido, em pasta, em pó, grânulos ou formas semelhantes, em recipientes ou embalagens imediatas de conteúdo igual ou inferior a2 kg</p> </td> <td> <p>43,23</p> </td> </tr><tr><td> <p>1806.90</p> </td> <td> <p>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo igual ou inferior a1 kg, excluídos os achocolatados em pó</p> </td> <td> <p>43,23</p> </td> </tr><tr><td> <p>1806.90</p> </td> <td> <p>Achocolatados em pó, em embalagens de conteúdo igual ou inferior a1 kg</p> </td> <td> <p>24,37</p> </td> </tr><tr><td> <p>1806.90.00</p> </td> <td> <p>Caixas de bombons contendo cacau, em embalagens de conteúdo entre 400g a1 kg</p> </td> <td> <p>24,37</p> </td> </tr><tr><td> <p>1704.90.20 1704.90.90</p> </td> <td> <p>Bombons, inclusive à base de chocolate branco, caramelos, confeitos, pastilhas e outros produtos de confeitaria, sem cacau</p> </td> <td> <p>43,23</p> </td> </tr><tr><td> <p>1704.10.00 2106.90.50</p> </td> <td> <p>Gomas de mascar com ou sem açúcar</p> </td> <td> <p>57,33</p> </td> </tr><tr><td> <p>1806.90.00</p> </td> <td> <p>Bombons, balas, caramelos, confeitos, pastilhas e outros produtos de confeitaria, contendo cacau</p> </td> <td> <p>43,23</p> </td> </tr><tr><td> <p>2106.90.60 2106.90.90</p> </td> <td> <p>Balas, caramelos, confeitos, pastilhas e produtos semelhantes sem açúcar</p> </td> <td> <p>57,33</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>Chocolates</strong></td><td></td></tr>
+<tr><td><strong>Código NCM/SH</strong></td><td><strong>Descrição</strong></td><td><strong>MVA (%) ORIGINAL</strong></td></tr>
+<tr><td>1704.90.10</td><td>Chocolate branco em embalagens de conteúdo inferior ou igual a1 kg</td><td>43,23</td></tr>
+<tr><td>1806.31.10 1806.31.20</td><td>Chocolates contendo cacau, em embalagens de conteúdo inferior ou igual a1 kg</td><td>43,23</td></tr>
+<tr><td>1806.32.10 1806.32.20</td><td>Chocolate em barras, tabletes ou blocos ou no estado líquido, em pasta, em pó, grânulos ou formas semelhantes, em recipientes ou embalagens imediatas de conteúdo igual ou inferior a2 kg</td><td>43,23</td></tr>
+<tr><td>1806.90</td><td>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo igual ou inferior a1 kg, excluídos os achocolatados em pó</td><td>43,23</td></tr>
+<tr><td>1806.90</td><td>Achocolatados em pó, em embalagens de conteúdo igual ou inferior a1 kg</td><td>24,37</td></tr>
+<tr><td>1806.90.00</td><td>Caixas de bombons contendo cacau, em embalagens de conteúdo entre 400g a1 kg</td><td>24,37</td></tr>
+<tr><td>1704.90.20 1704.90.90</td><td>Bombons, inclusive à base de chocolate branco, caramelos, confeitos, pastilhas e outros produtos de confeitaria, sem cacau</td><td>43,23</td></tr>
+<tr><td>1704.10.00 2106.90.50</td><td>Gomas de mascar com ou sem açúcar</td><td>57,33</td></tr>
+<tr><td>1806.90.00</td><td>Bombons, balas, caramelos, confeitos, pastilhas e outros produtos de confeitaria, contendo cacau</td><td>43,23</td></tr>
+<tr><td>2106.90.60 2106.90.90</td><td>Balas, caramelos, confeitos, pastilhas e produtos semelhantes sem açúcar</td><td>57,33</td></tr>
+</table>
 
 (...)
 
-<table><tbody><tr><td colspan="2"> <p><strong>Laticínios e matinais</strong></p> </td> <td> <p> </p> </td> </tr><tr><td> <p><strong>Código NCM/SH</strong></p> </td> <td> <p><strong>Descrição</strong></p> </td> <td> <p><strong>MVA (%) ORIGINAL</strong></p> </td> </tr><tr><td> <p>0402.1</p> <p>0402.2</p> <p>0402.9</p> </td> <td> <p>Leite em pó, blocos ou grânulos, exceto creme de leite</p> </td> <td> <p>20,23</p> </td> </tr><tr><td> <p>1702.90.00</p> </td> <td> <p>Preparações em pó para elaboração de bebidas instantâneas, em embalagens de conteúdo inferior a1 kg</p> </td> <td> <p>24,73</p> </td> </tr><tr><td> <p>1901.10.10</p> </td> <td> <p>Leite modificado para alimentação de lactentes</p> </td> <td> <p>43,65</p> </td> </tr><tr><td> <p>1901.10.20</p> </td> <td> <p>Farinha láctea</p> </td> <td> <p>49,87</p> </td> </tr><tr><td> <p>1901.10.90</p> <p>1901.10.30</p> </td> <td> <p>Preparações para alimentação infantil à base de farinhas, grumos, sêmolas ou amidos e outros </p> </td> <td> <p>49,87</p> </td> </tr><tr><td> <p>04.02</p> <p>04.01</p> </td> <td> <p>Creme de Leite, em recipiente inferior ou igual a1 kg</p> </td> <td> <p>18,44</p> </td> </tr><tr><td> <p>04.03</p> </td> <td> <p>Iogurte e Leite Fermentado, em recipiente de conteúdo inferior ou igual a2 litros</p> </td> <td> <p>20,81</p> </td> </tr><tr><td> <p>04.04</p> <p>04.06</p> </td> <td> <p>Requeijão e similares em recipiente de conteúdo inferior ou igual a1 kg,</p> </td> <td> <p>31,34</p> </td> </tr><tr><td> <p>04.05</p> </td> <td> <p>Manteiga em embalagem de conteúdo inferior ou igual a1 kg</p> </td> <td> <p>44,61</p> </td> </tr><tr><td> <p>15.16</p> <p>15.17</p> </td> <td> <p>Margarina e creme vegetal, em recipiente de conteúdo inferior ou igual a1 kg</p> </td> <td> <p>23,00</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>Laticínios e matinais</strong></td><td></td></tr>
+<tr><td><strong>Código NCM/SH</strong></td><td><strong>Descrição</strong></td><td><strong>MVA (%) ORIGINAL</strong></td></tr>
+<tr><td>0402.1<br>0402.2<br>0402.9</td><td>Leite em pó, blocos ou grânulos, exceto creme de leite</td><td>20,23</td></tr>
+<tr><td>1702.90.00</td><td>Preparações em pó para elaboração de bebidas instantâneas, em embalagens de conteúdo inferior a1 kg</td><td>24,73</td></tr>
+<tr><td>1901.10.10</td><td>Leite modificado para alimentação de lactentes</td><td>43,65</td></tr>
+<tr><td>1901.10.20</td><td>Farinha láctea</td><td>49,87</td></tr>
+<tr><td>1901.10.90<br>1901.10.30</td><td>Preparações para alimentação infantil à base de farinhas, grumos, sêmolas ou amidos e outros</td><td>49,87</td></tr>
+<tr><td>04.02<br>04.01</td><td>Creme de Leite, em recipiente inferior ou igual a1 kg</td><td>18,44</td></tr>
+<tr><td>04.03</td><td>Iogurte e Leite Fermentado, em recipiente de conteúdo inferior ou igual a2 litros</td><td>20,81</td></tr>
+<tr><td>04.04<br>04.06</td><td>Requeijão e similares em recipiente de conteúdo inferior ou igual a1 kg,</td><td>31,34</td></tr>
+<tr><td>04.05</td><td>Manteiga em embalagem de conteúdo inferior ou igual a1 kg</td><td>44,61</td></tr>
+<tr><td>15.16<br>15.17</td><td>Margarina e creme vegetal, em recipiente de conteúdo inferior ou igual a1 kg</td><td>23,00</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="3"> <p><strong>Snacks, cereais e Congêneres</strong></p> </td> </tr><tr><td> <p><strong>Código NCM/SH</strong></p> </td> <td> <p><strong>Descrição</strong></p> </td> <td> <p><strong>MVA (%) ORIGINAL</strong></p> </td> </tr><tr><td> <p>1904.10.00  1904.90.00</p> </td> <td> <p>Produtos à base de cereais, obtidos por expansão ou torrefação</p> </td> <td> <p>37,27</p> </td> </tr><tr><td> <p>1905.90.90</p> </td> <td> <p>Salgadinhos diversos</p> </td> <td> <p>37,27</p> </td> </tr><tr><td> <p>2005.20.00 2005.9</p> </td> <td> <p>Batata frita, inhame e mandioca fritos</p> </td> <td> <p>37,27</p> </td> </tr><tr><td> <p>2008.1</p> </td> <td> <p>Amendoim e castanha aperitivo em embalagem de conteúdo igual ou inferior a1 kg</p> </td> <td> <p>55,00</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3"><strong>Snacks, cereais e Congêneres</strong></td></tr>
+<tr><td><strong>Código NCM/SH</strong></td><td><strong>Descrição</strong></td><td><strong>MVA (%) ORIGINAL</strong></td></tr>
+<tr><td>1904.10.00 1904.90.00</td><td>Produtos à base de cereais, obtidos por expansão ou torrefação</td><td>37,27</td></tr>
+<tr><td>1905.90.90</td><td>Salgadinhos diversos</td><td>37,27</td></tr>
+<tr><td>2005.20.00 2005.9</td><td>Batata frita, inhame e mandioca fritos</td><td>37,27</td></tr>
+<tr><td>2008.1</td><td>Amendoim e castanha aperitivo em embalagem de conteúdo igual ou inferior a1 kg</td><td>55,00</td></tr>
+</table>
 
 (...)
 
-<table><tbody><tr><td colspan="2"> <p><strong>Produtos à base de trigo e farinhas</strong></p> </td> <td> <p> </p> </td> </tr><tr><td> <p><strong>Código NCM/SH</strong></p> </td> <td> <p><strong>Descrição</strong></p> </td> <td> <p><strong>MVA (%) ORIGINAL</strong></p> </td> </tr><tr><td> <p>19.02</p> </td> <td> <p>Massas alimentícias, cozidas ou recheadas (de carne ou de outras substâncias) ou preparadas de outro modo, inclusive macarrão pré-cozido (instantâneo)</p> </td> <td> <p>30,24</p> </td> </tr><tr><td> <p>1905.10.00</p> </td> <td> <p>Pão denominado knackebrot</p> </td> <td> <p>26,78</p> </td> </tr><tr><td> <p>1905.20</p> </td> <td> <p>Bolo de forma, pães industrializados, inclusive de especiarias</p> </td> <td> <p>26,78</p> </td> </tr><tr><td> <p>1905.31</p> </td> <td> <p>Biscoitos e bolachas, exceto os derivados do trigo , dos tipos "cream cracker", "água e sal", "maisena", "maria" e outros de consumo popular, classificados na posição 1905.31 da  NCM/SH, desde que não sejam adicionados de cacau, recheados, cobertos ou amanteigados, independentemente de sua denominação comercial</p> </td> <td> <p>37,88</p> </td> </tr><tr><td> <p>1905.32</p> </td> <td> <p>“Waffles” e “wafers”</p> </td> <td> <p>51,23</p> </td> </tr><tr><td> <p>1905.40</p> </td> <td> <p>Torradas, pão torrado e produtos semelhantes torrados</p> </td> <td> <p>26,78</p> </td> </tr><tr><td> <p>1905.90.10</p> </td> <td> <p>Outros pães de forma</p> </td> <td> <p>26,78</p> </td> </tr><tr><td> <p>1905.90.20</p> </td> <td> <p>Outras bolachas, exceto casquinhas para sorvete</p> </td> <td> <p>26,78</p> </td> </tr><tr><td> <p>1905.90.90</p> </td> <td> <p>Outros pães e bolos industrializados e produtos de panificação não especificados anteriormente, exceto casquinhas para sorvete</p> </td> <td> <p>26,78</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>Produtos à base de trigo e farinhas</strong></td><td></td></tr>
+<tr><td><strong>Código NCM/SH</strong></td><td><strong>Descrição</strong></td><td><strong>MVA (%) ORIGINAL</strong></td></tr>
+<tr><td>19.02</td><td>Massas alimentícias, cozidas ou recheadas (de carne ou de outras substâncias) ou preparadas de outro modo, inclusive macarrão pré-cozido (instantâneo)</td><td>30,24</td></tr>
+<tr><td>1905.10.00</td><td>Pão denominado knackebrot</td><td>26,78</td></tr>
+<tr><td>1905.20</td><td>Bolo de forma, pães industrializados, inclusive de especiarias</td><td>26,78</td></tr>
+<tr><td>1905.31</td><td>Biscoitos e bolachas, exceto os derivados do trigo , dos tipos "cream cracker", "água e sal", "maisena", "maria" e outros de consumo popular, classificados na posição 1905.31 da NCM/SH, desde que não sejam adicionados de cacau, recheados, cobertos ou amanteigados, independentemente de sua denominação comercial</td><td>37,88</td></tr>
+<tr><td>1905.32</td><td>“Waffles” e “wafers”</td><td>51,23</td></tr>
+<tr><td>1905.40</td><td>Torradas, pão torrado e produtos semelhantes torrados</td><td>26,78</td></tr>
+<tr><td>1905.90.10</td><td>Outros pães de forma</td><td>26,78</td></tr>
+<tr><td>1905.90.20</td><td>Outras bolachas, exceto casquinhas para sorvete</td><td>26,78</td></tr>
+<tr><td>1905.90.90</td><td>Outros pães e bolos industrializados e produtos de panificação não especificados anteriormente, exceto casquinhas para sorvete</td><td>26,78</td></tr>
+</table>
 
 (...)”
 
 **Cláusula quinta** O grupo “Óleos” do Anexo Único do Protocolo ICMS 28/09 passa a vigorar acrescido da mercadoria “misturas de óleos refinados (...)”, com a seguinte redação:
 
-<table><tbody><tr><td> <p>1517.90.10</p> </td> <td> <p>Misturas de óleos refinados, para consumo humano, em recipientes com capacidade inferior ou igual a5 litros</p> </td> <td> <p>41,22</p> </td> </tr></tbody></table>
+| 1517.90.10 | Misturas de óleos refinados, para consumo humano, em recipientes com capacidade inferior ou igual a5 litros | 41,22 |
+| --- | --- | --- |
 
 **Cláusula sexta** O grupo “Outros” do Anexo Único do Protocolo ICMS 28/09 passa a vigorar acrescido da mercadoria “pós (...) para fabricação de (...)”, com a seguinte redação:
 
-<table><tbody><tr><td> <p>2106.90.2</p> </td> <td> <p>Pós, inclusive com adição de açúcar ou outro edulcorante, para a fabricação de pudins, cremes, sorvetes, flans, gelatinas ou preparações similares, de conteúdo inferior ou igual a500 g.</p> </td> <td> <p>57,33</p> </td> </tr></tbody></table>
+| 2106.90.2 | Pós, inclusive com adição de açúcar ou outro edulcorante, para a fabricação de pudins, cremes, sorvetes, flans, gelatinas ou preparações similares, de conteúdo inferior ou igual a500 g. | 57,33 |
+| --- | --- | --- |
 
 **Cláusula sétima** O item relativo à mercadoria “Vinagres e seus sucedâneos (...)” do grupo “Molhos, Temperos e Condimentos” do Anexo Único do Protocolo ICMS 28/09 passa a vigorar com a seguinte redação:
 
 “(...)
 
-<table><tbody><tr><td> <p>2209.00.00</p> </td> <td> <p>Vinagres e seus sucedâneos obtidos a partir do ácido acético, para usos alimentares, em embalagens imediatas de conteúdo inferior ou igual a1 litro</p> </td> <td> <p>46,85</p> </td> </tr></tbody></table>
+| 2209.00.00 | Vinagres e seus sucedâneos obtidos a partir do ácido acético, para usos alimentares, em embalagens imediatas de conteúdo inferior ou igual a1 litro | 46,85 |
+| --- | --- | --- |
 
 (...)”
 

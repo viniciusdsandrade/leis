@@ -41,4 +41,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Portaria de habilitação em custeio</p></td><td><p>Portaria de qualificação</p></td><td><p>Gestão</p></td><td><p>Custeio Anual</p></td><td><p>Qualificação Anual R$</p></td><td><p>Total de custeio anual repassado</p></td></tr><tr><td><p>PR</p></td><td><p>Foz do Iguaçu</p></td><td><p>410830</p></td><td><p>6613136</p></td><td><p>PORTARIA Nº 3.463/GM/MS, DE 11 DE NOVEMBRO DE 2010</p></td><td><p>PORTARIA Nº 383/SAS/MS, DE 2 DE MAIO DE 2012 e PORTARIA Nº 1.155/GM/MS, DE 5 DE JUNHO DE 2012</p></td><td><p>Municipal</p></td><td><p>R$ 3.000.000,00</p></td><td><p>R$ 3.000.000,00</p></td><td><p>R$ 6.000.000,00</p></td></tr><tr><td><p>PR</p></td><td><p>União da Vitória</p></td><td><p>412820</p></td><td><p>9125582</p></td><td><p>PT 322/GM/MS de 15/02/2018</p></td><td><p>-</p></td><td><p>Municipal</p></td><td><p>R$ 600.000,00</p></td><td><p>-</p></td><td><p>R$ 600.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Portaria de habilitação em custeio | Portaria de qualificação | Gestão | Custeio Anual | Qualificação Anual R$ | Total de custeio anual repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | Foz do Iguaçu | 410830 | 6613136 | PORTARIA Nº 3.463/GM/MS, DE 11 DE NOVEMBRO DE 2010 | PORTARIA Nº 383/SAS/MS, DE 2 DE MAIO DE 2012 e PORTARIA Nº 1.155/GM/MS, DE 5 DE JUNHO DE 2012 | Municipal | R$ 3.000.000,00 | R$ 3.000.000,00 | R$ 6.000.000,00 |
+| PR | União da Vitória | 412820 | 9125582 | PT 322/GM/MS de 15/02/2018 | - | Municipal | R$ 600.000,00 | - | R$ 600.000,00 |

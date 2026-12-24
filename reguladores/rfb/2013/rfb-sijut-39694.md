@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39694/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39694/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39694"
-sha256_texto: "61cb13fdb48316b71134e3f87829361ccd9728b4edf82392549d5278d7e87458"
+sha256_texto: "a43f11bdc94b5bacbabbda63105b0d5059d64b700dd446dc769102cdf97a91ba"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CGZ nº 3, de 20 de fevereiro de 2013
@@ -39,4 +39,10 @@ QUEOPS MONTEIRO DA SILVA
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>02.219.457/0001-17 </p>    </td>    <td>    <p>SOARINA ( OURO )    (RECIPIENTE NAO-RETORNAL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>02.219.457/0001-17 </p>    </td>    <td>    <p>SOARINA ( OURO )    (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>E </p>    </td>   </tr>   <tr>    <td>    <p>02.219.457/0001-17 </p>    </td>    <td>    <p>SOARINA ( PRATA )    (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>   <tr>    <td>    <p>02.219.457/0001-17 </p>    </td>    <td>    <p>SOARINA ( PRATA )    (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>02.219.457/0001-17 </p>    </td>    <td>    <p>SOARINA (OURO) (RECIPIENTE    RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>I </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 02.219.457/0001-17 | SOARINA ( OURO ) (RECIPIENTE NAO-RETORNAL) | De 376ml até 670ml | 2208.40.00 | N |
+| 02.219.457/0001-17 | SOARINA ( OURO ) (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | E |
+| 02.219.457/0001-17 | SOARINA ( PRATA ) (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | J |
+| 02.219.457/0001-17 | SOARINA ( PRATA ) (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | D |
+| 02.219.457/0001-17 | SOARINA (OURO) (RECIPIENTE RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | I |

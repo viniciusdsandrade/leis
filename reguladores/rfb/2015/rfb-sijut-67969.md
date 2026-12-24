@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67969/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67969/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67969"
-sha256_texto: "19c462772bc5e14217c91ee17535984c6b3203543082f88942413514395bce31"
+sha256_texto: "d8927789f3d902843213c7ea5a48176382a1a8a13ba66f91ef28025b5dfb2c88"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 130, de 16 de setembro de 2015
@@ -25,6 +25,10 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 1\. . Autorizar o fornecimento de 226.416 (duzentos e vinte e seis mil, quatrocentos e dezesseis) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0003-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHITE  			HORSE</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>75.264</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JW  			BLACK LABEL</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade acima de 12 anos</p>  		</td>  		<td>  			<p>15.684</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GRAND  			OLD PARR</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>135.468</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| WHITE HORSE | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 75.264 |
+| JW BLACK LABEL | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade acima de 12 anos | 15.684 |
+| GRAND OLD PARR | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 135.468 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

@@ -51,4 +51,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>CUSTEIO</p></td><td><p>CÓD</p></td><td><p>NUP-SEI</p></td><td><p>VALOR ANUAL DE RENOVAÇÃO (R$)</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA</p></td></tr><tr><td><p>BA</p></td><td><p>Prado</p></td><td><p>292550</p></td><td><p>7126816</p></td><td><p>Opção VIII</p></td><td><p>82.03</p></td><td><p>25000.084046/2015-99</p></td><td><p>3.000.000,00</p></td><td><p>Municipal</p></td><td><p>43674</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | CUSTEIO | CÓD | NUP-SEI | VALOR ANUAL DE RENOVAÇÃO (R$) | GESTÃO | PROPOSTA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Prado | 292550 | 7126816 | Opção VIII | 82.03 | 25000.084046/2015-99 | 3.000.000,00 | Municipal | 43674 |

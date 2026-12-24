@@ -23,7 +23,22 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a renovação de bolsas concedidas no âmbito do Edital nº 1/2021, aos pesquisadores e técnicos listados no quadro abaixo, por um período de até 12 (doze) meses, a contar de 01 de dezembro de 2024, condicionada à disponibilidade orçamentária e financeira, objetivando a continuidade das atividades de pesquisa e desenvolvimento em Infraestrutura da Qualidade, no Inmetro.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>BOLSISTA</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL DA BOLSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alexander Martins da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-3 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Claudia Cipriano Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>DCT-3 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fábio André Ludolf Cacais</p></td>      <td rowspan="1" colspan="1"><p>DCT-3 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Glauber Cristovam Ferreira</p></td>      <td rowspan="1" colspan="1"><p>DCT-4 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leonardo da Silva Pardellas</p></td>      <td rowspan="1" colspan="1"><p>DCT-3 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Márcia Silva da Rocha</p></td>      <td rowspan="1" colspan="1"><p>DCT-2A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Raquel Soares da Cunha</p></td>      <td rowspan="1" colspan="1"><p>DCT-4 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sidney Pereira Sobra</p></td>      <td rowspan="1" colspan="1"><p>DCT-3 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tatiane dos Santos Mazioli</p></td>      <td rowspan="1" colspan="1"><p>DCT-4 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vanderson Morgado Teixeira</p></td>      <td rowspan="1" colspan="1"><p>DCT-3 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vanessa Henriques Frazão</p></td>      <td rowspan="1" colspan="1"><p>DCT-4 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Verônica da Silva Ferreira</p></td>      <td rowspan="1" colspan="1"><p>DCT-4 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Viviane Fernandes Mello</p></td>      <td rowspan="1" colspan="1"><p>DCT-3 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Walter Franklin Marques Correia</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 40%</p></td>     </tr>    </tbody>   </table>
+| BOLSISTA | NÍVEL DA BOLSA |
+| --- | --- |
+| Alexander Martins da Silva | DCT-3 100% |
+| Claudia Cipriano Ribeiro | DCT-3 100% |
+| Fábio André Ludolf Cacais | DCT-3 100% |
+| João Glauber Cristovam Ferreira | DCT-4 100% |
+| Leonardo da Silva Pardellas | DCT-3 100% |
+| Márcia Silva da Rocha | DCT-2A 100% |
+| Raquel Soares da Cunha | DCT-4 100% |
+| Sidney Pereira Sobra | DCT-3 100% |
+| Tatiane dos Santos Mazioli | DCT-4 100% |
+| Vanderson Morgado Teixeira | DCT-3 100% |
+| Vanessa Henriques Frazão | DCT-4 100% |
+| Verônica da Silva Ferreira | DCT-4 100% |
+| Viviane Fernandes Mello | DCT-3 100% |
+| Walter Franklin Marques Correia | DCT-3A 40% |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

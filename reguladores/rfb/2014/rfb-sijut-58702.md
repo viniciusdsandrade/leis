@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58702/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58702/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58702"
-sha256_texto: "643c2924a9bc0a8875ce2b49dcefc295016141add9d263d56a133b105f5d1719"
+sha256_texto: "4bdcd92b0968fce3b46b62b319557e2001dce4f6e0e31694a12e850a748bed99"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 11, de 26 de novembro de 2014
@@ -25,7 +25,10 @@ O Inspetor - Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortal
 
 **Art. 1º** Incluídos no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>REGISLANE  			FERREIRA LIMA</p>  		</td>  		<td>  			<p>062.499.833-92</p>  		</td>  		<td>  			<p>11131.721363/2014-17</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HELTON  			MOREIRA DA SILVA</p>  		</td>  		<td>  			<p>057.901.143-77  			  			</p>  		</td>  		<td>  			<p>11131.721393/2014-23  			  			</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| REGISLANE FERREIRA LIMA | 062.499.833-92 | 11131.721363/2014-17 |
+| HELTON MOREIRA DA SILVA | 057.901.143-77 | 11131.721393/2014-23 |
 
 **Art. 2º** Os Ajudantes de Despachantes Aduaneiros retromencionados deverão, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012, alterado pelo ADE-COANA nº 27, de 17 de setembro de 2013.
 

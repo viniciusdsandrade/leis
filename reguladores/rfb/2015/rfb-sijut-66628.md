@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66628/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66628/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66628"
-sha256_texto: "51df080693cc66e2f17bf4733a01a3f3e9bf9bf24220d0f6fe65f829c55db2e9"
+sha256_texto: "5c8e4a0f128b07e9a27804a550fb311210c98de13c2b2197d6359621fb4f180f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 72, de 28 de julho de 2015
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ de pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>00.329.165/0001-01</p>  		</td>  		<td>  			<p>01.556.718/0001-21</p>  		</td>  		<td>  			<p>01.682.906/0001-04</p>  		</td>  		<td>  			<p>76.748.763/0001-87</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>95.363.651/0001-52</p>  		</td>  		<td>  			<p>95.387.742/0001-28</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+| 00.329.165/0001-01 | 01.556.718/0001-21 | 01.682.906/0001-04 | 76.748.763/0001-87 |
+| --- | --- | --- | --- |
+| 95.363.651/0001-52 | 95.387.742/0001-28 |  |  |

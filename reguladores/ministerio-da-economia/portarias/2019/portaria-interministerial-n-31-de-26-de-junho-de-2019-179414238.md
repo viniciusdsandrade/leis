@@ -23,7 +23,16 @@ O SECRETÁRIO ESPECIAL DE PRODUTIVIDADE, EMPREGO E COMPETITIVIDADE DO MINISTÉRI
 
 **Art. 1º** O processo Produtivo Básico para o produto CABO ÓPTICO, industrializado na Zona Franca de Manaus, estabelecido pela Portaria Interministerial MDIC/MCTI nº 253, de 18 de setembro de 2014, passa a ser o seguinte:
 
-<table><tr></tr><tr><td><p>Inciso</p></td><td><p>Etapas produtivas</p></td><td><p>Pontos Totais</p></td></tr><tr><td><p>I</p></td><td><p>Projeto de Desenvolvimento no País, atendendo às exigências estabelecidas na Portaria MCT nº 950, de 12 de dezembro de 2006.</p></td><td><p>10</p></td></tr><tr><td><p>II</p></td><td><p>Investimento adicional em P&amp;D, valendo 2 pontos para cada 1% investido adicionalmente em P&amp;D, limitado a um máximo de 8 pontos.</p></td><td><p>8</p></td></tr><tr><td><p>III</p></td><td><p>Processamento físico-químico que resulte na obtenção da pré-forma e puxamento da fibra.</p></td><td><p>47</p></td></tr><tr><td><p>IV</p></td><td><p>Pintura e/ou revestimento das fibras.</p></td><td><p>10</p></td></tr><tr><td><p>V</p></td><td><p>Extrusão dos tubos de proteção interna da fibra óptica (tubo "<em>loose</em>"-polimérico, metálico), micromódulo ou revestimento "<em>tight</em>", dentre outros tipos de proteções.</p></td><td><p>20</p></td></tr><tr><td><p>VI</p></td><td><p>Agrupamento de fibras e proteções adicionais do núcleo do cabo.</p></td><td><p>10</p></td></tr><tr><td><p>VII</p></td><td><p>Extrusão da capa de proteção externa do cabo ou aplicação de armação metálica ou elementos de tração e marcação.</p></td><td><p>10</p></td></tr><tr><td><p>VIII</p></td><td><p>Testes do cabo.</p></td><td><p>5</p></td></tr></table>
+| Inciso | Etapas produtivas | Pontos Totais |
+| --- | --- | --- |
+| I | Projeto de Desenvolvimento no País, atendendo às exigências estabelecidas na Portaria MCT nº 950, de 12 de dezembro de 2006. | 10 |
+| II | Investimento adicional em P&amp;D, valendo 2 pontos para cada 1% investido adicionalmente em P&amp;D, limitado a um máximo de 8 pontos. | 8 |
+| III | Processamento físico-químico que resulte na obtenção da pré-forma e puxamento da fibra. | 47 |
+| IV | Pintura e/ou revestimento das fibras. | 10 |
+| V | Extrusão dos tubos de proteção interna da fibra óptica (tubo "*loose*"-polimérico, metálico), micromódulo ou revestimento "*tight*", dentre outros tipos de proteções. | 20 |
+| VI | Agrupamento de fibras e proteções adicionais do núcleo do cabo. | 10 |
+| VII | Extrusão da capa de proteção externa do cabo ou aplicação de armação metálica ou elementos de tração e marcação. | 10 |
+| VIII | Testes do cabo. | 5 |
 
 **§ 1º** Os pontos totais serão atribuídos a cada etapa de produção realizada, conforme o disposto nos incisos do art. 1º, sendo que a empresa deverá acumular no mínimo 93 pontos por ano calendário.
 

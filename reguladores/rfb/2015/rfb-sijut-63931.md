@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63931/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63931/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63931"
-sha256_texto: "8757d396f833c57e0da1c6ddaf8ff2b43045c5d7686276f32d660e0172d76bff"
+sha256_texto: "2289656ff412d5e89212c542f91f75c82fae0c69363a806ce5a392c5bbbff391"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 151, de 30 de abril de 2015
@@ -31,7 +31,11 @@ DATA INÍCIO VIGÊNCIA: 20/04/2015
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>AMANDA  			CLAIRE HOLLAND</p>  		</td>  		<td>  			<p>063.217.907-45</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARK  			ANTHONY KAUFMANN</p>  		</td>  		<td>  			<p>063.217.857-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RODDIE  			MCVAKE</p>  		</td>  		<td>  			<p>063.217.847-70</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| AMANDA CLAIRE HOLLAND | 063.217.907-45 |
+| MARK ANTHONY KAUFMANN | 063.217.857-41 |
+| RODDIE MCVAKE | 063.217.847-70 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, indicada acima e 31 de dezembro de 2017.
 

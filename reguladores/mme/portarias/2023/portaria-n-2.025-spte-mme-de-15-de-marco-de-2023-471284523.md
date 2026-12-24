@@ -91,7 +91,13 @@ II - 5% (cinco por cento) do investimento estimado para implantação do empreen
 
 III - até 5% (cinco por cento) do investimento estimado para implantação de empreendimento, aplicada de forma progressiva, aumentando à medida que, de acordo com a fiscalização, ocorrerem atrasos injustificados superiores a 90 (noventa) dias nos marcos do cronograma de implantação do empreendimento indicados no Quadro a seguir, e observado que:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Marco do cronograma</p></td>      <td rowspan="1" colspan="1"><p>Período de atraso</p></td>      <td rowspan="1" colspan="2"><p>Multa editalícia/contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>% do investimento</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Início das Obras Civis das Estruturas*</p></td>      <td rowspan="1" colspan="1"><p>&gt; 90 dias</p></td>      <td rowspan="1" colspan="1"><p>1,25%</p></td>      <td rowspan="1" colspan="1"><p>750.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Início da Operação Comercial da Última Unidade Geradora</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2,5% a 5,0%</p></td>      <td rowspan="1" colspan="1"><p>1.500.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Marco do cronograma</td><td>Período de atraso</td><td colspan="2">Multa editalícia/contratual</td></tr>
+<tr><td></td><td></td><td>% do investimento</td><td>Valor (R$)</td></tr>
+<tr><td>Início das Obras Civis das Estruturas*</td><td>&gt; 90 dias</td><td>1,25%</td><td>750.000,00</td></tr>
+<tr><td>Início da Operação Comercial da Última Unidade Geradora</td><td></td><td>2,5% a 5,0%</td><td>1.500.000,00</td></tr>
+</table>
 
 \*Não se limita à infraestrutura de canteiro de obras e acessos.
 
@@ -177,8 +183,27 @@ THIAGO VASCONCELLOS BARRAL FERREIRA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>60.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>12.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>12.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total (1)</p></td>      <td rowspan="1" colspan="1"><p>60.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>32.670.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>10.890.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>10.890.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total (2)</p></td>      <td rowspan="1" colspan="1"><p>54.450.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de execução do projeto: De 1º de janeiro de 2024 a 1º de agosto de 2025.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>60.000.000,00</td></tr>
+<tr><td>Serviços</td><td>12.000.000,00</td></tr>
+<tr><td>Outros</td><td>12.000.000,00</td></tr>
+<tr><td>Total (1)</td><td>60.000.000,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>32.670.000,00</td></tr>
+<tr><td>Serviços</td><td>10.890.000,00</td></tr>
+<tr><td>Outros</td><td>10.890.000,00</td></tr>
+<tr><td>Total (2)</td><td>54.450.000,00</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 1º de janeiro de 2024 a 1º de agosto de 2025.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social ou Nome de Pessoa Física</p><p>Ipiranga Agroindustrial S.A.</p><p>Leopoldo Tittoto</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p><p>07.280.328/0001-58</p><p>***.083.938-**</p></td>      <td rowspan="1" colspan="1"><p>Participação</p><p>99,97%</p><p>0,03%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</td></tr>
+<tr><td>Razão Social ou Nome de Pessoa Física<br>Ipiranga Agroindustrial S.A.<br>Leopoldo Tittoto</td><td>CNPJ<br>07.280.328/0001-58<br>***.083.938-**</td><td>Participação<br>99,97%<br>0,03%</td></tr>
+</table>

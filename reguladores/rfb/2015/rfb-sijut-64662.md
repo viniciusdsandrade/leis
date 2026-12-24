@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64662/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64662/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64662"
-sha256_texto: "e0f3b3126540acd0cde80a6ad75b06eba65cfa9d7703eb62ed12e799669c90d7"
+sha256_texto: "2d6fde24b5e67298d38a9b4eb51e9d623abb3f1c51bc733cdd20254a75cb89c7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 33, de 14 de maio de 2015
@@ -27,7 +27,23 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NITERÓI, no exercício das atribuiç
 
 **Art. 2º** A habilitação acima concedida fica vinculada ao projeto aprovado pela Portaria nº 88, emitida pela Secretaria de Planejamento e Desenvolvimento Energético do Ministério de Minas e Energia (SPDEMME) em 26 de fevereiro de 2015 e publicada no DOU nº 39, Seção I, páginas 151/152, em 27 de fevereiro de 2015.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica Titular: ENEL SOLUÇÕES ENERGÉTICAS  			LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:   			18.303.676/0001-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Matrícula  			CEI: 51.230.05863/77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de Infraestrutura: Energia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto: UFV Fontes Solar II</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Tipo:  			Central Geradora Solar Fotovoltaica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ato  			Autorizativo: Portaria nº 88, emitida pela Secretaria de  			Planejamento e Desenvolvimento Energético do Ministério  			de Minas e Energia (SPDEMME) em 26/02/2015 e publicada no DOU nº  			39,  Seção I, páginas 151/152, em  			27/02/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Localização:  			Município de Tacaratu, Estado de Pernambuco</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			estimado de execução:  1º/setembro/2014 a  			1º/julho/2015</p>  		</td>  	</tr>  </table>
+Pessoa Jurídica Titular: ENEL SOLUÇÕES ENERGÉTICAS LTDA
+
+CNPJ: 18.303.676/0001-10
+
+Matrícula CEI: 51.230.05863/77
+
+Setor de Infraestrutura: Energia
+
+Nome do Projeto: UFV Fontes Solar II
+
+Tipo: Central Geradora Solar Fotovoltaica
+
+Ato Autorizativo: Portaria nº 88, emitida pela Secretaria de Planejamento e Desenvolvimento Energético do Ministério de Minas e Energia (SPDEMME) em 26/02/2015 e publicada no DOU nº 39, Seção I, páginas 151/152, em 27/02/2015
+
+Localização: Município de Tacaratu, Estado de Pernambuco
+
+Prazo estimado de execução: 1º/setembro/2014 a 1º/julho/2015
 
 **Art. 3º** Os benefícios do REIDI poderão ser usufruídos nas aquisições e importações realizadas no período de 05 (cinco) anos, contados da data da habilitação da pessoa jurídica, titular do projeto de infraestrutura (art. 5º da Lei nº 11.488/2007 c/c art. 3º do Decreto nº 6.144/2007).
 

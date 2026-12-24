@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41421/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41421/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41421"
-sha256_texto: "49313ad10121d98083b12ab066bc3f52c463123be322530c0a12df4d8d23cb89"
+sha256_texto: "51358ed0b793e720b8fff65a6060aa65984074da46b72342712762dfd698106c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 132, de 25 de abril de 2013
@@ -43,4 +43,5 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>42.966.945/0001-02 </p>    </td>    <td>    <p>64.382.823/0001-01 </p>    </td>   </tr>  </table>
+| 42.966.945/0001-02 | 64.382.823/0001-01 |
+| --- | --- |

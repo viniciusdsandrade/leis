@@ -31,7 +31,9 @@ O SECRETÁRIO DE AQUICULTURA E PESCA SUBSTITUTO DO MINISTÉRIO DA AGRICULTURA, P
 
 **Art. 3º** As sugestões de que trata o Art. 2° desta Portaria, tecnicamente fundamentadas, deverão ser apresentadas no formato de planilha editável, conforme exemplo abaixo, e deverão ser enviados para o e-mail: pescasudestesul.sap@agricultura.gov.br.
 
-<table><tr></tr><tr><td><p>Identificação do artigo e/ou parágrafo</p></td><td><p>Texto atual da minuta</p></td><td><p>Redação proposta</p></td><td><p>Justificativa</p></td><td><p>Nome da Pessoa/Instituição contribuinte</p></td><td><p>E-mail/telefone para contato</p></td></tr><tr><td><p>XXXXXXXXXXXXXXXXXXXX</p></td><td><p>XXXXXXXXXXX</p></td><td><p>XXXXXX</p></td><td><p>XXXXXXXXX</p></td><td><p>XXXXXXXXXXXXXX</p></td><td><p>XXXXXXXXXXXX</p></td></tr></table>
+| Identificação do artigo e/ou parágrafo | Texto atual da minuta | Redação proposta | Justificativa | Nome da Pessoa/Instituição contribuinte | E-mail/telefone para contato |
+| --- | --- | --- | --- | --- | --- |
+| XXXXXXXXXXXXXXXXXXXX | XXXXXXXXXXX | XXXXXX | XXXXXXXXX | XXXXXXXXXXXXXX | XXXXXXXXXXXX |
 
 **§ 1°** Os critérios para aceitação das sugestões de alteração, inclusão ou exclusão nos textos levarão em conta a obediência aos demais ditames legais e acordos internacionais dos quais o Brasil é signatário.
 

@@ -29,4 +29,21 @@ JOSÉ GUTMAN
 
 ## ANEXO I — QUADRO QUANTITATIVO DE CARGOS COMISSIONADOS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Cargo em Comissão</p></td><td rowspan="1" colspan="1"><p></p><p>Valor Unitário de Remuneração do Cargo (R$)</p><p></p></td><td rowspan="1" colspan="1"><p>Quantitativo</p></td></tr><tr><td rowspan="1" colspan="1"><p>CD I</p></td><td rowspan="1" colspan="1"><p>17.432,15</p></td><td rowspan="1" colspan="1"><p>1</p></td></tr><tr><td rowspan="1" colspan="1"><p>CD II</p></td><td rowspan="1" colspan="1"><p>16.560,54</p></td><td rowspan="1" colspan="1"><p>4</p></td></tr><tr><td rowspan="1" colspan="1"><p>CGE I</p></td><td rowspan="1" colspan="1"><p>15.688,92</p></td><td rowspan="1" colspan="1"><p>23</p></td></tr><tr><td rowspan="1" colspan="1"><p>CGE II</p></td><td rowspan="1" colspan="1"><p>13.945,71</p></td><td rowspan="1" colspan="1"><p>4</p></td></tr><tr><td rowspan="1" colspan="1"><p>CGE III</p></td><td rowspan="1" colspan="1"><p>13.074,10</p></td><td rowspan="1" colspan="1"><p>26</p></td></tr><tr><td rowspan="1" colspan="1"><p>CGE IV</p></td><td rowspan="1" colspan="1"><p>8.716,06</p></td><td rowspan="1" colspan="1"><p>22</p></td></tr><tr><td rowspan="1" colspan="1"><p>CA I</p></td><td rowspan="1" colspan="1"><p>13.945,71</p></td><td rowspan="1" colspan="1"><p>11</p></td></tr><tr><td rowspan="1" colspan="1"><p>CA II</p></td><td rowspan="1" colspan="1"><p>13.074,10</p></td><td rowspan="1" colspan="1"><p>5</p></td></tr><tr><td rowspan="1" colspan="1"><p>CA III</p></td><td rowspan="1" colspan="1"><p>3.639,84</p></td><td rowspan="1" colspan="1"><p>15</p></td></tr><tr><td rowspan="1" colspan="1"><p>CAS I</p></td><td rowspan="1" colspan="1"><p>2.753,42</p></td><td rowspan="1" colspan="1"><p>19</p></td></tr><tr><td rowspan="1" colspan="1"><p>CAS II</p></td><td rowspan="1" colspan="1"><p>2.386,29</p></td><td rowspan="1" colspan="1"><p>17</p></td></tr><tr><td rowspan="1" colspan="1"><p>CCT V</p></td><td rowspan="1" colspan="1"><p>3.314,30</p></td><td rowspan="1" colspan="1"><p>53</p></td></tr><tr><td rowspan="1" colspan="1"><p>CCT IV</p></td><td rowspan="1" colspan="1"><p>2.421,96</p></td><td rowspan="1" colspan="1"><p>70</p></td></tr><tr><td rowspan="1" colspan="1"><p>CCT III</p></td><td rowspan="1" colspan="1"><p>1.228,94</p></td><td rowspan="1" colspan="1"><p>110</p></td></tr><tr><td rowspan="1" colspan="1"><p>CCT II</p></td><td rowspan="1" colspan="1"><p>1.083,38</p></td><td rowspan="1" colspan="1"><p>12</p></td></tr><tr><td rowspan="1" colspan="1"><p>CCT I</p></td><td rowspan="1" colspan="1"><p>959,29</p></td><td rowspan="1" colspan="1"><p>7</p></td></tr></table>
+| Cargo em Comissão | Valor Unitário de Remuneração do Cargo (R$) | Quantitativo |
+| --- | --- | --- |
+| CD I | 17.432,15 | 1 |
+| CD II | 16.560,54 | 4 |
+| CGE I | 15.688,92 | 23 |
+| CGE II | 13.945,71 | 4 |
+| CGE III | 13.074,10 | 26 |
+| CGE IV | 8.716,06 | 22 |
+| CA I | 13.945,71 | 11 |
+| CA II | 13.074,10 | 5 |
+| CA III | 3.639,84 | 15 |
+| CAS I | 2.753,42 | 19 |
+| CAS II | 2.386,29 | 17 |
+| CCT V | 3.314,30 | 53 |
+| CCT IV | 2.421,96 | 70 |
+| CCT III | 1.228,94 | 110 |
+| CCT II | 1.083,38 | 12 |
+| CCT I | 959,29 | 7 |

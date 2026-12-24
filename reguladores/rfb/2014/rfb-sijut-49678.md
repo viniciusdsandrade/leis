@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49678/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49678/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49678"
-sha256_texto: "4c47e1c1054618b80c362b659a49f7ebde8d44c32296f2e2a18faf8c94658dff"
+sha256_texto: "d46ad124d79478de5ac6ad550f718e31644910928b77bb68d0633d9c519a7eb9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SCS nº 2, de 31 de janeiro de 2014
@@ -41,4 +41,16 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>08.929.429/0001-70 </p>    </td>    <td>    <p>SAQUE FUSHIMI </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>08.929.429/0001-70 </p>    </td>    <td>    <p>SEQUE FUSHIMI </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>08.929.429/0001-70 </p>    </td>    <td>    <p>SAQUE FUSHIMI </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>08.929.429/0001-70 </p>    </td>    <td>    <p>SAQUE FUSHIMI </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>I </p>    </td>   </tr>   <tr>    <td>    <p>08.929.429/0001-70 </p>    </td>    <td>    <p>SAQUE FUSHIMI </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>F </p>    </td>   </tr>   <tr>    <td>    <p>08.929.429/0001-70 </p>    </td>    <td>    <p>SAQUE SECO FUSHIMI </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>08.929.429/0001-70 </p>    </td>    <td>    <p>SAQUE SECO FUSHIMI </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>08.929.429/0001-70 </p>    </td>    <td>    <p>SAQUE SECO FUSHIMI </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>08.929.429/0001-70 </p>    </td>    <td>    <p>SAQUE SECO FUSHIMI </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>I </p>    </td>   </tr>   <tr>    <td>    <p>08.929.429/0001-70 </p>    </td>    <td>    <p>SAQUE SECO FUSHIMI </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>F </p>    </td>   </tr>   <tr>    <td>    <p>90.586.405/0001-46 </p>    </td>    <td>    <p>SAMBA SUL NINNOFF BIG APPLE </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 08.929.429/0001-70 | SAQUE FUSHIMI | Acima de 1000ml | 2206.00.90 Ex 01 | M |
+| 08.929.429/0001-70 | SEQUE FUSHIMI | Acima de 1000ml | 2206.00.90 Ex 01 | M |
+| 08.929.429/0001-70 | SAQUE FUSHIMI | De 671ml até 1000ml | 2206.00.90 Ex 01 | L |
+| 08.929.429/0001-70 | SAQUE FUSHIMI | De 376ml até 670ml | 2206.00.90 Ex 01 | I |
+| 08.929.429/0001-70 | SAQUE FUSHIMI | De 181ml até 375ml | 2206.00.90 Ex 01 | F |
+| 08.929.429/0001-70 | SAQUE SECO FUSHIMI | Acima de 1000ml | 2206.00.90 Ex 01 | M |
+| 08.929.429/0001-70 | SAQUE SECO FUSHIMI | Acima de 1000ml | 2206.00.90 Ex 01 | M |
+| 08.929.429/0001-70 | SAQUE SECO FUSHIMI | De 671ml até 1000ml | 2206.00.90 Ex 01 | L |
+| 08.929.429/0001-70 | SAQUE SECO FUSHIMI | De 376ml até 670ml | 2206.00.90 Ex 01 | I |
+| 08.929.429/0001-70 | SAQUE SECO FUSHIMI | De 181ml até 375ml | 2206.00.90 Ex 01 | F |
+| 90.586.405/0001-46 | SAMBA SUL NINNOFF BIG APPLE | De 671ml até 1000ml | 2206.00.90 | D |

@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "LXVI - Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior nº 27, de 30 de dezembro de 2019, publicada no D.O.U. de 09 de janeiro de 2020, retificada no D.O.U. de 13 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2815.12.00</p></td><td><p>-- Em solução aquosa (lixívia de soda cáustica)</p></td><td><p>2%</p></td><td><p>88.000 toneladas (base úmida)</p></td><td><p>28/12/2019 a 27/12/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Para uso exclusivo na produção de alumina (ou óxido de alumínio)</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2815.12.00 | -- Em solução aquosa (lixívia de soda cáustica) | 2% | 88.000 toneladas (base úmida) | 28/12/2019 a 27/12/2020 |
+|  | Ex 001 - Para uso exclusivo na produção de alumina (ou óxido de alumínio) |  |  |  |
 
 ...................................
 

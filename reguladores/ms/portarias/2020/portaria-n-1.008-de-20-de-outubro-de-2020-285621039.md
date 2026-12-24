@@ -27,7 +27,10 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art.1º** Fica alterado na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o atributo referente à quantidade máxima do medicamento relacionado a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO/NOME</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.24.002-3 ALFATALIGLICERASE 200 UI INJETÁVEL (POR FRASCO AMPOLA)</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE MÁXIMA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DE: 48 PARA: 60</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO/NOME | ALTERAÇÃO |
+| --- | --- |
+| 06.04.24.002-3 ALFATALIGLICERASE 200 UI INJETÁVEL (POR FRASCO AMPOLA) | QUANTIDADE MÁXIMA: |
+|  | DE: 48 PARA: 60 |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde - CGSI/DRAC/SAES/MS, a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (SIGTAP) e o Repositório de Terminologias em Saúde (RTS), com vistas a implantar as alterações definidas nesta Portaria.
 

@@ -39,4 +39,8 @@ CAIO MARIO PAES DE ANDRADE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Escolaridade</p></td>      <td rowspan="1" colspan="1"><p>Vagas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Auditor-Fiscal da Receita Federal do Brasil</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>230</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista-Tributário da Receita Federal do Brasil</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>469</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>699</p></td>     </tr>    </tbody>   </table>
+| Cargo | Escolaridade | Vagas |
+| --- | --- | --- |
+| Auditor-Fiscal da Receita Federal do Brasil | Nível Superior | 230 |
+| Analista-Tributário da Receita Federal do Brasil | Nível Superior | 469 |
+| Total |  | 699 |

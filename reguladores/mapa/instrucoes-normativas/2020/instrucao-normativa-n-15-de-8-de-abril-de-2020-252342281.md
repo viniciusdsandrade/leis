@@ -25,7 +25,12 @@ O SECRETÁRIO DE DEFESA AGROPECUÁRIA, DO MINISTÉRIO DA AGRICULTURA, PECUÁRIA 
 
 **Art. 2º** Alterar o ANEXO II da Instrução Normativa SDA/MAPA nº 12, de 12 de julho de 2015, que passará a vigorar com a seguinte redação:
 
-<table><tr></tr><tr><td><p>País de Origem</p></td><td><p>Produtos (Categoria 2, Classe 10) (Categoria 3, Classe 10)</p></td><td><p>Declaração Adicional</p></td></tr><tr><td><p>Argentina</p></td><td><p>Nozes (<em>Juglans regia</em>) com e sem casca</p></td><td><p>DA1</p></td></tr><tr><td><p>Bulgária</p></td><td><p>Nozes (<em>Juglans regia</em>) sem casca</p></td><td><p>DA1</p></td></tr><tr><td><p>China</p></td><td><p>Nozes (<em>Juglans regia</em>) sem casca</p></td><td><p>DA1</p></td></tr><tr><td><p>EUA</p></td><td><p>Nozes (<em>Juglans regia</em>) com e sem casca</p></td><td><p>DA1</p></td></tr></table>
+| País de Origem | Produtos (Categoria 2, Classe 10) (Categoria 3, Classe 10) | Declaração Adicional |
+| --- | --- | --- |
+| Argentina | Nozes (*Juglans regia*) com e sem casca | DA1 |
+| Bulgária | Nozes (*Juglans regia*) sem casca | DA1 |
+| China | Nozes (*Juglans regia*) sem casca | DA1 |
+| EUA | Nozes (*Juglans regia*) com e sem casca | DA1 |
 
 **Art. 3º** Esta Instrução Normativa entra em vigor em 04 de maio de 2020.
 

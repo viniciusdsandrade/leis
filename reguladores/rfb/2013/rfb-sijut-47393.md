@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47393/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47393/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47393"
-sha256_texto: "60d6f3b723a2cc26555167aac8a5234d71f32581b8db1b378ce2dcc2477c4345"
+sha256_texto: "599a1c7c3eff5ae113f3512944bfd40e64e441f5c77d96eb128403b89c7e3fa8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 229, de 29 de outubro de 2013
@@ -25,6 +25,11 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso
 
 Artigo único. Fica autorizado o fornecimento de 3.360 selos de controle Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Gabriel Blanco Mairena Wines, Federico Serpa 658 - Lujan de Cuyo, Mendoza, Argentina 5507 - Cuit : 20-12813723-9:
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade </p>    </td>    <td>    <p>Graduação Alcoólica </p>    </td>    <td>    <p>Safra </p>    </td>    <td>    <p>Unidades Importadas </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Fino    Sauvignon Blanc </p>    </td>    <td>    <p>Mairena </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>13,9º </p>    </td>    <td>    <p>20132 </p>    </td>    <td>    <p>1.680 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Fino    Torrontes </p>    </td>    <td>    <p>Mairena </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>14,4º </p>    </td>    <td>    <p>2013 </p>    </td>    <td>    <p>540 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino    Bonarda </p>    </td>    <td>    <p>Mairena </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>13,8º </p>    </td>    <td>    <p>2011 </p>    </td>    <td>    <p>300 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Rosado Seco Fino    Malbec </p>    </td>    <td>    <p>Mairena </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>14º </p>    </td>    <td>    <p>2012 </p>    </td>    <td>    <p>840 </p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Safra | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco Seco Fino Sauvignon Blanc | Mairena | 750 ml | 13,9º | 20132 | 1.680 |
+| Vinho Branco Seco Fino Torrontes | Mairena | 750 ml | 14,4º | 2013 | 540 |
+| Vinho Tinto Seco Fino Bonarda | Mairena | 750 ml | 13,8º | 2011 | 300 |
+| Vinho Rosado Seco Fino Malbec | Mairena | 750 ml | 14º | 2012 | 840 |
 
 VALMOR JOSÉ LÁZZARI

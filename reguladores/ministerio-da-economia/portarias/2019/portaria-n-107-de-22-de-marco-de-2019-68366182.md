@@ -43,4 +43,9 @@ PAULO GUEDES
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Função</p></td><td><p>Quantidade</p></td></tr><tr><td><p>Agente Censitário Municipal</p></td><td><p>4</p></td></tr><tr><td><p>Agente Censitário Supervisor</p></td><td><p>25</p></td></tr><tr><td><p>Recenseador</p></td><td><p>180</p></td></tr><tr><td><p>Total</p></td><td><p>209</p></td></tr></table>
+| Função | Quantidade |
+| --- | --- |
+| Agente Censitário Municipal | 4 |
+| Agente Censitário Supervisor | 25 |
+| Recenseador | 180 |
+| Total | 209 |

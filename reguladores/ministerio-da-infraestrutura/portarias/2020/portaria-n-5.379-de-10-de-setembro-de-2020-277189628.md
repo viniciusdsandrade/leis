@@ -31,6 +31,88 @@ Considerando a aprovação do Relato nº. 98/2020/DIREX/DNIT SEDE, incluído na 
 
 ## ANEXO I — LISTAGEM DOS ATOS NORMATIVOS INFERIORES A DECRETO REVOGADOS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Ano</p></td><td rowspan="1" colspan="1"><p>NORMATIVO</p></td></tr><tr><td rowspan="1" colspan="1"><p>2001</p></td><td rowspan="1" colspan="1"><p>Resolução 3/CA/DNER, de 21/05/2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>2002</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 2/DAF, de 10/07/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>2002</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 3/DG, de 08/10/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>2002</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 3/DAF, de 10/09/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>2002</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 4/DAF, de 04/10/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>2002</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 2/PGE, de 05/08/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>2002</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 3/PGE, de 05/08/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>2002</p></td><td rowspan="1" colspan="1"><p>Portaria 154/2002 DG</p></td></tr><tr><td rowspan="1" colspan="1"><p>2002</p></td><td rowspan="1" colspan="1"><p>Resolução 4/CA/DNIT, de 09/07/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>2002</p></td><td rowspan="1" colspan="1"><p>Resolução 1/CA/DNIT, de 02/05/2002</p></td></tr><tr><td rowspan="1" colspan="1"><p>2003</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 8/DG, de 06/06/2003</p></td></tr><tr><td rowspan="1" colspan="1"><p>2003</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 10/DG, de 25/07/2003</p></td></tr><tr><td rowspan="1" colspan="1"><p>2003</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 1/PGE, de 31/01/2003</p></td></tr><tr><td rowspan="1" colspan="1"><p>2003</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 14/DG, de 19/11/2003</p></td></tr><tr><td rowspan="1" colspan="1"><p>2003</p></td><td rowspan="1" colspan="1"><p>Resolução 8/DIREX, de 23/10/2003</p></td></tr><tr><td rowspan="1" colspan="1"><p>2004</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 2/DIT, de 13/10/2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>2004</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 1/DIT de 15/09/2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>2004</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 1/DAF, de 05/05/2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>2004</p></td><td rowspan="1" colspan="1"><p>Resolução 4/DIREX, de 13/04/2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>2006</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 1/DG, de 05/01/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>2006</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 10/DG, de 20/07/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>2006</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 11/DG, de 29/08/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>2006</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 2/DG, de 07/01/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>2006</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 14/DG, de 08/12/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>2006</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 15/DG, de 20/12/2006</p></td></tr><tr><td rowspan="1" colspan="1"><p>2007</p></td><td rowspan="1" colspan="1"><p>Portaria 410/DIRCOLEG de 21/03/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>2007</p></td><td rowspan="1" colspan="1"><p>Resolução 10/CA/DNIT, de 31/01/2007</p></td></tr><tr><td rowspan="1" colspan="1"><p>2008</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 14/DG, de 28/11/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>2008</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 1/PFE, de 05/08/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>2008</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 2/PFE, de 11/08/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>2008</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 4/PFE, de 27/08/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>2008</p></td><td rowspan="1" colspan="1"><p>Resolução 1/DIRCOLEG, de 29/04/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>2009</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 1/PFE, de 06/01/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>2009</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 3/PFE, de 02/003/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>2009</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 4/PFE, de 15/06/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>2009</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 5/PFE, de 29/06/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>2009</p></td><td rowspan="1" colspan="1"><p>Resolução 12/CA/DNIT, de 26/01/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>2010</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 24/DG, de 29/12/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>2010</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 1/PFE, de 14/04/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>2010</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 3/PFE, de 10/11/2010</p></td></tr><tr><td rowspan="1" colspan="1"><p>2010</p></td><td rowspan="1" colspan="1"><p>Nota 1/2010/DES/DPP</p></td></tr><tr><td rowspan="1" colspan="1"><p>2010</p></td><td rowspan="1" colspan="1"><p>Nota 2/2010/DES/DPP</p></td></tr><tr><td rowspan="1" colspan="1"><p>2011</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 9/DG, de 27/04/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>2011</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 2/PFE, de 08/02/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>2011</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 4/PFE, de 30/05/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>2011</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 7/PFE, de 25/07/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>2011</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 9/PFE, de 19/08/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>2011</p></td><td rowspan="1" colspan="1"><p>Ordem de Serviço 001/2011/DG, de 05/01/2011</p></td></tr><tr><td rowspan="1" colspan="1"><p>2012</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 10/DG, de 15/08/2012</p></td></tr><tr><td rowspan="1" colspan="1"><p>2013</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 11/DG/DIREX, de 02/10/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>2013</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 1/PFE, de 05/03/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>2014</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 11/DG, de 13/10/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>2014</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 4/PFE, de 05/11/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>2014</p></td><td rowspan="1" colspan="1"><p>Memorando-Circular 5/2014/CGCONT/DIR</p></td></tr><tr><td rowspan="1" colspan="1"><p>2015</p></td><td rowspan="1" colspan="1"><p>Memorando-Circular 10/DG, de 01/04/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>2016</p></td><td rowspan="1" colspan="1"><p>Memorando-Circular 18/DIREX, de 22/09/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>Instrução Normativa 3/DIRCOLEG, de 04/07/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>Instrução Normativa 6/DIRCOLEG, de 21/07/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 6/COLEG, de 20/07/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>Memorando 33/2017/DIREX</p></td></tr><tr><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>Memorando 13/2017/CGMRR/DIR</p></td></tr><tr><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>Memorando-Circular 1520/CGMRR/DIR, de 19/12/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>Memorando-Circular 918/CGMRR/DIR, de 11/10/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>Portaria 1713/DG, de 14/09/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>2017</p></td><td rowspan="1" colspan="1"><p>Portaria 332/COLEG de 21/02/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 16/COLEG, de 25/10/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 9/COLEG, de 05/07/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>Memorando-Circular 2926/CGMRR/DIR, de 04/09/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>Memorando-Circular 3520/CGMRR/DIR, de 30/11/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>Portaria 969/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>Portaria 6246/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>Portaria 90/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>2018</p></td><td rowspan="1" colspan="1"><p>Portaria 2472/DIRCOLEG, de 22/05/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>2019</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 7/COLEG, de 12/03/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>2019</p></td><td rowspan="1" colspan="1"><p>Instrução de Serviço 5/DIRCOLEG, de 18/02/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>2019</p></td><td rowspan="1" colspan="1"><p>Ofício-Circular 1095/2019/AJEX/DIREX</p></td></tr><tr><td rowspan="1" colspan="1"><p>2019</p></td><td rowspan="1" colspan="1"><p>Ofício 59048/COMEC/CGMRR, de 03/07/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>2019</p></td><td rowspan="1" colspan="1"><p>Ofício 95509/COMEC/CGMRR, de 01/10/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>2019</p></td><td rowspan="1" colspan="1"><p>Ofício-Circular 1310/CGMRR/DIR, de 30/04/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>2019</p></td><td rowspan="1" colspan="1"><p>Portaria 1533/DIRCOLEG, de 08/03/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>2020</p></td><td rowspan="1" colspan="1"><p>Instrução Normativa 1/DIRCOLEG, de 27/01/2020</p></td></tr></table>
+| Ano | NORMATIVO |
+| --- | --- |
+| 2001 | Resolução 3/CA/DNER, de 21/05/2001 |
+| 2002 | Instrução de Serviço 2/DAF, de 10/07/2002 |
+| 2002 | Instrução de Serviço 3/DG, de 08/10/2002 |
+| 2002 | Instrução de Serviço 3/DAF, de 10/09/2002 |
+| 2002 | Instrução de Serviço 4/DAF, de 04/10/2002 |
+| 2002 | Instrução de Serviço 2/PGE, de 05/08/2002 |
+| 2002 | Instrução de Serviço 3/PGE, de 05/08/2002 |
+| 2002 | Portaria 154/2002 DG |
+| 2002 | Resolução 4/CA/DNIT, de 09/07/2002 |
+| 2002 | Resolução 1/CA/DNIT, de 02/05/2002 |
+| 2003 | Instrução de Serviço 8/DG, de 06/06/2003 |
+| 2003 | Instrução de Serviço 10/DG, de 25/07/2003 |
+| 2003 | Instrução de Serviço 1/PGE, de 31/01/2003 |
+| 2003 | Instrução de Serviço 14/DG, de 19/11/2003 |
+| 2003 | Resolução 8/DIREX, de 23/10/2003 |
+| 2004 | Instrução de Serviço 2/DIT, de 13/10/2004 |
+| 2004 | Instrução de Serviço 1/DIT de 15/09/2004 |
+| 2004 | Instrução de Serviço 1/DAF, de 05/05/2004 |
+| 2004 | Resolução 4/DIREX, de 13/04/2004 |
+| 2006 | Instrução de Serviço 1/DG, de 05/01/2006 |
+| 2006 | Instrução de Serviço 10/DG, de 20/07/2006 |
+| 2006 | Instrução de Serviço 11/DG, de 29/08/2006 |
+| 2006 | Instrução de Serviço 2/DG, de 07/01/2006 |
+| 2006 | Instrução de Serviço 14/DG, de 08/12/2006 |
+| 2006 | Instrução de Serviço 15/DG, de 20/12/2006 |
+| 2007 | Portaria 410/DIRCOLEG de 21/03/2007 |
+| 2007 | Resolução 10/CA/DNIT, de 31/01/2007 |
+| 2008 | Instrução de Serviço 14/DG, de 28/11/2008 |
+| 2008 | Instrução de Serviço 1/PFE, de 05/08/2008 |
+| 2008 | Instrução de Serviço 2/PFE, de 11/08/2008 |
+| 2008 | Instrução de Serviço 4/PFE, de 27/08/2008 |
+| 2008 | Resolução 1/DIRCOLEG, de 29/04/2008 |
+| 2009 | Instrução de Serviço 1/PFE, de 06/01/2009 |
+| 2009 | Instrução de Serviço 3/PFE, de 02/003/2009 |
+| 2009 | Instrução de Serviço 4/PFE, de 15/06/2009 |
+| 2009 | Instrução de Serviço 5/PFE, de 29/06/2009 |
+| 2009 | Resolução 12/CA/DNIT, de 26/01/2009 |
+| 2010 | Instrução de Serviço 24/DG, de 29/12/2010 |
+| 2010 | Instrução de Serviço 1/PFE, de 14/04/2010 |
+| 2010 | Instrução de Serviço 3/PFE, de 10/11/2010 |
+| 2010 | Nota 1/2010/DES/DPP |
+| 2010 | Nota 2/2010/DES/DPP |
+| 2011 | Instrução de Serviço 9/DG, de 27/04/2011 |
+| 2011 | Instrução de Serviço 2/PFE, de 08/02/2011 |
+| 2011 | Instrução de Serviço 4/PFE, de 30/05/2011 |
+| 2011 | Instrução de Serviço 7/PFE, de 25/07/2011 |
+| 2011 | Instrução de Serviço 9/PFE, de 19/08/2011 |
+| 2011 | Ordem de Serviço 001/2011/DG, de 05/01/2011 |
+| 2012 | Instrução de Serviço 10/DG, de 15/08/2012 |
+| 2013 | Instrução de Serviço 11/DG/DIREX, de 02/10/2013 |
+| 2013 | Instrução de Serviço 1/PFE, de 05/03/2013 |
+| 2014 | Instrução de Serviço 11/DG, de 13/10/2014 |
+| 2014 | Instrução de Serviço 4/PFE, de 05/11/2014 |
+| 2014 | Memorando-Circular 5/2014/CGCONT/DIR |
+| 2015 | Memorando-Circular 10/DG, de 01/04/2015 |
+| 2016 | Memorando-Circular 18/DIREX, de 22/09/2016 |
+| 2017 | Instrução Normativa 3/DIRCOLEG, de 04/07/2017 |
+| 2017 | Instrução Normativa 6/DIRCOLEG, de 21/07/2017 |
+| 2017 | Instrução de Serviço 6/COLEG, de 20/07/2017 |
+| 2017 | Memorando 33/2017/DIREX |
+| 2017 | Memorando 13/2017/CGMRR/DIR |
+| 2017 | Memorando-Circular 1520/CGMRR/DIR, de 19/12/2017 |
+| 2017 | Memorando-Circular 918/CGMRR/DIR, de 11/10/2017 |
+| 2017 | Portaria 1713/DG, de 14/09/2017 |
+| 2017 | Portaria 332/COLEG de 21/02/2017 |
+| 2018 | Instrução de Serviço 16/COLEG, de 25/10/2018 |
+| 2018 | Instrução de Serviço 9/COLEG, de 05/07/2018 |
+| 2018 | Memorando-Circular 2926/CGMRR/DIR, de 04/09/2018 |
+| 2018 | Memorando-Circular 3520/CGMRR/DIR, de 30/11/2018 |
+| 2018 | Portaria 969/2018 |
+| 2018 | Portaria 6246/2018 |
+| 2018 | Portaria 90/2018 |
+| 2018 | Portaria 2472/DIRCOLEG, de 22/05/2018 |
+| 2019 | Instrução de Serviço 7/COLEG, de 12/03/2019 |
+| 2019 | Instrução de Serviço 5/DIRCOLEG, de 18/02/2019 |
+| 2019 | Ofício-Circular 1095/2019/AJEX/DIREX |
+| 2019 | Ofício 59048/COMEC/CGMRR, de 03/07/2019 |
+| 2019 | Ofício 95509/COMEC/CGMRR, de 01/10/2019 |
+| 2019 | Ofício-Circular 1310/CGMRR/DIR, de 30/04/2019 |
+| 2019 | Portaria 1533/DIRCOLEG, de 08/03/2019 |
+| 2020 | Instrução Normativa 1/DIRCOLEG, de 27/01/2020 |
 
 ANTÔNIO LEITE DOS SANTOS FILHO

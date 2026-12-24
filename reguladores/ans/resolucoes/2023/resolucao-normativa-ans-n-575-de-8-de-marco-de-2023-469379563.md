@@ -63,4 +63,6 @@ Método de análise espectrometria de massas em tandem qualitativo e quantitativ
 
 158\. TERAPIA MEDICAMENTOSA INJETÁVEL AMBULATORIAL (COM DIRETRIZ DE UTILIZAÇÃO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSTÂNCIA</p><p></p></td>      <td rowspan="1" colspan="1"><p>INDICAÇÃO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alfaepoetina</p><p></p></td>      <td rowspan="1" colspan="1"><p>Tratamento em primeira linha de pacientes adultos com Síndrome Mielodisplásica de Baixo Risco com anemia sintomática (Hb menor ou igual a 10 g/L) e antes da dependência transfusional estabelecida.</p><p></p></td>     </tr>    </tbody>   </table>
+| SUBSTÂNCIA | INDICAÇÃO |
+| --- | --- |
+| Alfaepoetina | Tratamento em primeira linha de pacientes adultos com Síndrome Mielodisplásica de Baixo Risco com anemia sintomática (Hb menor ou igual a 10 g/L) e antes da dependência transfusional estabelecida. |

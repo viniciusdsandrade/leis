@@ -31,4 +31,6 @@ MARTA ABRAMO
 
 ANEXO (Reconhecimento de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202021781</p></td>      <td rowspan="1" colspan="1"><p>MANUTENÇÃO INDUSTRIAL (Tecnológico)</p></td>      <td rowspan="1" colspan="1"><p>80 (oitenta)</p></td>      <td rowspan="1" colspan="1"><p>Faculdade de Tecnologia SENAI Dourados</p></td>      <td rowspan="1" colspan="1"><p>SENAI-SERVICO NACIONAL DE APRENDIZAGEM INDUSTRIAL</p></td>      <td rowspan="1" colspan="1"><p>RUA 20 DE DEZEMBRO, 2445, , JARDIM RASSLEM, DOURADOS/MS</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202021781 | MANUTENÇÃO INDUSTRIAL (Tecnológico) | 80 (oitenta) | Faculdade de Tecnologia SENAI Dourados | SENAI-SERVICO NACIONAL DE APRENDIZAGEM INDUSTRIAL | RUA 20 DE DEZEMBRO, 2445, , JARDIM RASSLEM, DOURADOS/MS |

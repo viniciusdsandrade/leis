@@ -47,8 +47,12 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>210860</p></td>      <td rowspan="1" colspan="1"><p>PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MACRORREGIONAL DA BAIXADA DR JACKSON LAGO</p></td>      <td rowspan="1" colspan="1"><p>7826060</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>188840</p></td>      <td rowspan="1" colspan="1"><p>15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | 210860 | PINHEIRO | HOSPITAL MACRORREGIONAL DA BAIXADA DR JACKSON LAGO | 7826060 | ESTADUAL | 188840 | 15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>210860</p></td>      <td rowspan="1" colspan="1"><p>PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>CENTRO DE HEMODIÁLISE DE PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>0452033</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE</p><p>15.06 - ATENÇÃO ESPECIALIZADA EM DRC NOS ESTAGIOS 4 e 5 (PRÉ-DIALÍTICO)</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| MA | 210860 | PINHEIRO | CENTRO DE HEMODIÁLISE DE PINHEIRO | 0452033 | ESTADUAL | 15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE<br>15.06 - ATENÇÃO ESPECIALIZADA EM DRC NOS ESTAGIOS 4 e 5 (PRÉ-DIALÍTICO) |

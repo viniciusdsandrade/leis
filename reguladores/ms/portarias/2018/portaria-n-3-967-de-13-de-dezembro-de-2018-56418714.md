@@ -33,7 +33,9 @@ Considerando as documentações apresentadas pelos Municípios de Serra Branca/P
 
 **Art. 1º** Fica habilitado o Centro de Atenção Psicossocial a seguir relacionado, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Gestão</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>PB</p></td><td><p>Serra Branca</p></td><td><p>251550</p></td><td><p>CAPS I</p></td><td><p>9245332</p></td><td><p>05.456.092/0001-32</p></td><td><p>Municipal</p></td><td><p>16030</p></td><td><p>R$ 339.660,00</p></td></tr></table>
+| UF | Município | Código do IBGE | Tipo | CNES | CNPJ | Gestão | Número da Proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | Serra Branca | 251550 | CAPS I | 9245332 | 05.456.092/0001-32 | Municipal | 16030 | R$ 339.660,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 339.660,00 (trezentos e trinta e nove mil e seiscentos e sessenta reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado da Paraíba e Município de Serra Branca.
 

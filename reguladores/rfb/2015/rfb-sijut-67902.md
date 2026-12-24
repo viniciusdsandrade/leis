@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67902/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67902/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67902"
-sha256_texto: "a825ceaa5b348982380deb24fb01ac267f387262073d982f89bb004e4f15af07"
+sha256_texto: "8820f9dea027202cf2f6ab56c412903ab10463507c112c95f6aff6f4a2e26c7a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 12, de 16 de setembro de 2015
@@ -25,11 +25,21 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANÁLISE TRIBUTÁRIA DA DELEGACIA DA RECEI
 
 **Art. 1°** Fica inscrito no Registro Especial de que trata a Instrução Normativa SRF nº 976/09, o contribuinte aqui relacionado para o desenvolvimento das atividades específicas abaixo discriminadas:
 
-<table>  		<col>  		<tr>  			<td>  				<p>Nome  				Empresarial: AVERY DENNISON DO BRASIL LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ:  				43.999.630/0001-24</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Processo:  				10830.723556/2014-62</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Endereço:  				Rodovia Vinhedo –Viracopos, Km 77 – s/n Distrito  				Industrial – Vinhedo – SP – CEP 13280-000</p>  			</td>  		</tr>  	</table>
+Nome Empresarial: AVERY DENNISON DO BRASIL LTDA
 
-<table>  		<col>  		<tr>  			<td>  				<p>Atividade:  				FABRICANTE DE PAPEL (FP)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nº  				do Registro Especial: FP8104/0002</p>  			</td>  		</tr>  	</table>
+CNPJ: 43.999.630/0001-24
 
-<table>  		<col>  		<tr>  			<td>  				<p>Atividade:  				IMPORTADOR (IP)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nº  				do Registro Especial: IP8104/00213</p>  			</td>  		</tr>  	</table>
+Processo: 10830.723556/2014-62
+
+Endereço: Rodovia Vinhedo –Viracopos, Km 77 – s/n Distrito Industrial – Vinhedo – SP – CEP 13280-000
+
+Atividade: FABRICANTE DE PAPEL (FP)
+
+Nº do Registro Especial: FP8104/0002
+
+Atividade: IMPORTADOR (IP)
+
+Nº do Registro Especial: IP8104/00213
 
 **Art. 2°** As presentes autorizações poderão ser cassadas a qualquer tempo em caso de descumprimento das normas de controle relativas à matéria, em especial a ocorrência de uma das hipóteses previstas no art. 7º da IN SRF 976/09.
 

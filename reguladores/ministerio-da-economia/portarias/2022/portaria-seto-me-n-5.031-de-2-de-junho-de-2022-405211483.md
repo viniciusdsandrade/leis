@@ -33,7 +33,9 @@ REDUÇÃO NO ANEXO X DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORES
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>     </tr>    </tbody>   </table>
+| Órgão | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 53000 Ministério do Desenvolvimento Regional | 50.000 | 50.000 | 50.000 | 50.000 | 50.000 | 50.000 | 50.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -43,6 +45,8 @@ ACRÉSCIMO AO ANEXO X DO DECRETO Nº 10.961, DE 11 DE FEVEREIRO DE 2022 - VALORE
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000 Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>     </tr>    </tbody>   </table>
+| Órgão | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 54000 Ministério do Turismo | 50.000 | 50.000 | 50.000 | 50.000 | 50.000 | 50.000 | 50.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

@@ -31,7 +31,12 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>20000 Presidência da República</p></td><td><p>45.000</p></td><td><p>45.000</p></td><td><p>45.000</p></td><td><p>45.000</p></td><td><p>45.000</p></td><td><p>45.000</p></td></tr><tr><td><p>25000 Ministério da Economia</p></td><td><p>191.037</p></td><td><p>159.911</p></td><td><p>158.948</p></td><td><p>142.449</p></td><td><p>171.024</p></td><td><p>251.422</p></td></tr><tr><td><p>32000 Ministério de Minas e Energia</p></td><td><p>10.000</p></td><td><p>20.000</p></td><td><p>30.000</p></td><td><p>40.000</p></td><td><p>40.000</p></td><td><p>40.000</p></td></tr><tr><td><p>Total</p></td><td><p>246.037</p></td><td><p>224.911</p></td><td><p>233.948</p></td><td><p>227.449</p></td><td><p>256.024</p></td><td><p>336.422</p></td></tr></table>
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 20000 Presidência da República | 45.000 | 45.000 | 45.000 | 45.000 | 45.000 | 45.000 |
+| 25000 Ministério da Economia | 191.037 | 159.911 | 158.948 | 142.449 | 171.024 | 251.422 |
+| 32000 Ministério de Minas e Energia | 10.000 | 20.000 | 30.000 | 40.000 | 40.000 | 40.000 |
+| Total | 246.037 | 224.911 | 233.948 | 227.449 | 256.024 | 336.422 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -43,7 +48,9 @@ REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇ
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>25000 Ministério da Economia</p></td><td><p>191.037</p></td><td><p>159.911</p></td><td><p>158.948</p></td><td><p>142.449</p></td><td><p>171.024</p></td><td><p>251.422</p></td></tr></table>
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000 Ministério da Economia | 191.037 | 159.911 | 158.948 | 142.449 | 171.024 | 251.422 |
 
 1\. Fontes: 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -55,7 +62,9 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>32000 Ministério de Minas e Energia</p></td><td><p>80.000</p></td><td><p>160.000</p></td><td><p>240.000</p></td><td><p>310.000</p></td><td><p>310.000</p></td><td><p>310.000</p></td></tr></table>
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 32000 Ministério de Minas e Energia | 80.000 | 160.000 | 240.000 | 310.000 | 310.000 | 310.000 |
 
 1\. Fontes: 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

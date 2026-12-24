@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70406/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70406/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70406"
-sha256_texto: "f90512b772e0571976617636bfa028798a20db60ef93054467e5a7d1cf9eb592"
+sha256_texto: "dedeec167521fb6e5410f36e9a77bfb615fcc6e604187868d4458c70a2cc49ed"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/CAB nº 2, de 16 de dezembro de 2015
@@ -25,7 +25,9 @@ O INSPETOR DA RECEITA FEDERAL DO BRASIL EM CABEDELO - PB, no uso da competência
 
 Art. 1~~º~~ - Nos termos do que dispõem os §§ 4~~º~~ e 5~~º~~ do artigo 810 do Regulamento Aduaneiro, fica inscrito no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, o interessado abaixo identificado:
 
-<table>  		<tr>  			<td>  				<p>Nº  				Inscrição</p>  			</td>  			<td>  				<p>Nome  				do Interessado</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>4A0653</p>  			</td>  			<td>  				<p>Rodrigo  				Rolim Brandão</p>  			</td>  			<td>  				<p>074.030.854-85</p>  			</td>  		</tr>  	</table>
+| Nº Inscrição | Nome do Interessado | CPF |
+| --- | --- | --- |
+| 4A0653 | Rodrigo Rolim Brandão | 074.030.854-85 |
 
 Art. 2~~º~~ - Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

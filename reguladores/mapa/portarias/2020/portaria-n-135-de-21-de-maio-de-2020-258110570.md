@@ -65,11 +65,20 @@ Não são indicadas para o cultivo:
 
 3\. TABELA DE PERÍODOS DE SEMEADURA
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td><td><p>9</p></td><td><p>10</p></td><td><p>11</p></td><td><p>12</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>28</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td></tr><tr><td><p>Meses</p></td><td><p>Janeiro</p></td><td><p>Fevereiro</p></td><td><p>Março</p></td><td><p>Abril</p></td></tr></table>
+| Períodos | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>28 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 |
+| Meses | Janeiro | Fevereiro | Março | Abril |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>13</p></td><td><p>14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>18</p></td><td><p>19</p></td><td><p>20</p></td><td><p>21</p></td><td><p>22</p></td><td><p>23</p></td><td><p>24</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Maio</p></td><td><p>Junho</p></td><td><p>Julho</p></td><td><p>Agosto</p></td></tr></table>
+| Períodos | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Maio | Junho | Julho | Agosto |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>25</p></td><td><p>26</p></td><td><p>27</p></td><td><p>28</p></td><td><p>29</p></td><td><p>30</p></td><td><p>31</p></td><td><p>32</p></td><td><p>33</p></td><td><p>34</p></td><td><p>35</p></td><td><p>36</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Setembro</p></td><td><p>Outubro</p></td><td><p>Novembro</p></td><td><p>Dezembro</p></td></tr></table>
+| Períodos | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Setembro | Outubro | Novembro | Dezembro |  |  |  |  |  |  |  |  |
 
 4\. CULTIVARES INDICADAS
 
@@ -103,8 +112,471 @@ Notas:
 
 5\. RELAÇÃO DOS MUNICÍPIOS APTOS AO CULTIVO E PERÍODOS INDICADOS PARA SEMEADURA
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES GRUPO I</p></td></tr><tr><td></td><td><p>SOLO TIPO 1</p></td><td><p>SOLO TIPO 2</p></td><td><p>SOLO TIPO 3</p></td></tr><tr><td><p>Agricolândia</p></td><td><p>32 a 3</p></td><td><p>31 a 4</p></td><td><p>30 a 6</p></td></tr><tr><td><p>Água Branca</p></td><td><p>32 a 3</p></td><td><p>31 a 4</p></td><td><p>31 a 5</p></td></tr><tr><td><p>Alto Longá</p></td><td><p>32 a 3</p></td><td><p>31 a 5</p></td><td><p>31 a 5</p></td></tr><tr><td><p>Altos</p></td><td><p>32 a 4</p></td><td><p>31 a 5</p></td><td><p>31 a 6</p></td></tr><tr><td><p>Alvorada do Gurguéia</p></td><td></td><td><p>33 a 36</p></td><td><p>31 a 1</p></td></tr><tr><td><p>Amarante</p></td><td><p>31 a 4</p></td><td><p>30 a 5</p></td><td><p>29 a 6</p></td></tr><tr><td><p>Angical do Piauí</p></td><td><p>31 a 3</p></td><td><p>31 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Antônio Almeida</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td><td><p>28 a 6</p></td></tr><tr><td><p>Aroazes</p></td><td></td><td></td><td><p>33 a 3</p></td></tr><tr><td><p>Arraial</p></td><td></td><td><p>32 a 1</p></td><td><p>31 a 3</p></td></tr><tr><td><p>Assunção do Piauí</p></td><td></td><td></td><td><p>35 a 3</p></td></tr><tr><td><p>Avelino Lopes</p></td><td></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Baixa Grande do Ribeiro</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Barra d'Alcântara</p></td><td></td><td><p>32 a 36</p></td><td><p>31 a 1</p></td></tr><tr><td><p>Barras</p></td><td><p>33 a 6</p></td><td><p>31 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Barreiras do Piauí</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Barro Duro</p></td><td><p>32 a 3</p></td><td><p>31 a 4</p></td><td><p>31 a 5</p></td></tr><tr><td><p>Batalha</p></td><td><p>35 a 6</p></td><td><p>33 a 7</p></td><td><p>32 a 8</p></td></tr><tr><td><p>Beneditinos</p></td><td><p>32 a 4</p></td><td><p>31 a 5</p></td><td><p>31 a 6</p></td></tr><tr><td><p>Bertolínia</p></td><td></td><td><p>31 a 36</p></td><td><p>28 a 3</p></td></tr><tr><td><p>Boa Hora</p></td><td><p>35 a 4</p></td><td><p>33 a 6</p></td><td><p>32 a 7</p></td></tr><tr><td><p>Bom Jesus</p></td><td></td><td><p>31 a 34</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Bom Princípio do Piauí</p></td><td><p>1 a 4</p></td><td><p>36 a 5</p></td><td><p>35 a 7</p></td></tr><tr><td><p>Boqueirão do Piauí</p></td><td><p>34 a 4</p></td><td><p>32 a 6</p></td><td><p>32 a 7</p></td></tr><tr><td><p>Brasileira</p></td><td><p>36 a 2</p></td><td><p>34 a 5</p></td><td><p>34 a 6</p></td></tr><tr><td><p>Buriti dos Lopes</p></td><td><p>36 a 6</p></td><td><p>35 a 7</p></td><td><p>35 a 8</p></td></tr><tr><td><p>Buriti dos Montes</p></td><td></td><td><p>1 a 2</p></td><td><p>35 a 4</p></td></tr><tr><td><p>Cabeceiras do Piauí</p></td><td><p>32 a 6</p></td><td><p>31 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Cajazeiras do Piauí</p></td><td></td><td><p>33 a 36</p></td><td><p>31 a 1</p></td></tr><tr><td><p>Cajueiro da Praia</p></td><td><p>1 a 4</p></td><td><p>36 a 5</p></td><td><p>35 a 7</p></td></tr><tr><td><p>Campo Largo do Piauí</p></td><td><p>33 a 7</p></td><td><p>32 a 8</p></td><td><p>32 a 8</p></td></tr><tr><td><p>Campo Maior</p></td><td><p>32 a 5</p></td><td><p>31 a 5</p></td><td><p>31 a 7</p></td></tr><tr><td><p>Canavieira</p></td><td><p>31 a 3</p></td><td><p>30 a 4</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Canto do Buriti</p></td><td></td><td></td><td><p>33 a 35</p></td></tr><tr><td><p>Capitão de Campos</p></td><td><p>36 a 1</p></td><td><p>35 a 4</p></td><td><p>34 a 6</p></td></tr><tr><td><p>Caraúbas do Piauí</p></td><td><p>35 a 5</p></td><td><p>33 a 7</p></td><td><p>33 a 8</p></td></tr><tr><td><p>Castelo do Piauí</p></td><td></td><td><p>35 a 3</p></td><td><p>33 a 4</p></td></tr><tr><td><p>Caxingó</p></td><td><p>35 a 5</p></td><td><p>34 a 7</p></td><td><p>34 a 8</p></td></tr><tr><td><p>Cocal</p></td><td><p>36 a 4</p></td><td><p>36 a 5</p></td><td><p>35 a 7</p></td></tr><tr><td><p>Cocal de Telha</p></td><td><p>35 a 4</p></td><td><p>33 a 5</p></td><td><p>32 a 6</p></td></tr><tr><td><p>Cocal dos Alves</p></td><td><p>36 a 4</p></td><td><p>35 a 6</p></td><td><p>34 a 7</p></td></tr><tr><td><p>Coivaras</p></td><td><p>32 a 4</p></td><td><p>31 a 5</p></td><td><p>31 a 6</p></td></tr><tr><td><p>Colônia do Gurguéia</p></td><td></td><td></td><td><p>32 a 35</p></td></tr><tr><td><p>Colônia do Piauí</p></td><td></td><td></td><td><p>34 a 36</p></td></tr><tr><td><p>Corrente</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Cristalândia do Piauí</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Cristino Castro</p></td><td></td><td><p>34 a 35</p></td><td><p>32 a 36</p></td></tr><tr><td><p>Curimatá</p></td><td></td><td><p>28 a 1</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Currais</p></td><td></td><td><p>31 a 36</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Curralinhos</p></td><td><p>31 a 4</p></td><td><p>31 a 5</p></td><td><p>30 a 6</p></td></tr><tr><td><p>Demerval Lobão</p></td><td><p>32 a 4</p></td><td><p>31 a 5</p></td><td><p>31 a 6</p></td></tr><tr><td><p>Dom Expedito Lopes</p></td><td></td><td></td><td><p>34 a 35</p></td></tr><tr><td><p>Domingos Mourão</p></td><td></td><td><p>35 a 4</p></td><td><p>35 a 5</p></td></tr><tr><td><p>Elesbão Veloso</p></td><td><p>35 a 36</p></td><td><p>31 a 3</p></td><td><p>31 a 4</p></td></tr><tr><td><p>Eliseu Martins</p></td><td></td><td></td><td><p>31 a 35</p></td></tr><tr><td><p>Esperantina</p></td><td><p>33 a 6</p></td><td><p>32 a 8</p></td><td><p>32 a 8</p></td></tr><tr><td><p>Flores do Piauí</p></td><td></td><td></td><td><p>34 a 35</p></td></tr><tr><td><p>Floriano</p></td><td><p>28 a 3</p></td><td><p>28 a 5</p></td><td><p>28 a 6</p></td></tr><tr><td><p>Francinópolis</p></td><td></td><td><p>31 a 36</p></td><td><p>31 a 2</p></td></tr><tr><td><p>Francisco Ayres</p></td><td></td><td><p>32 a 2</p></td><td><p>31 a 3</p></td></tr><tr><td><p>Gilbués</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Guadalupe</p></td><td><p>28 a 3</p></td><td><p>28 a 5</p></td><td><p>28 a 6</p></td></tr><tr><td><p>Guaribas</p></td><td></td><td></td><td><p>33 a 36</p></td></tr><tr><td><p>Hugo Napoleão</p></td><td><p>32 a 3</p></td><td><p>31 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Ilha Grande</p></td><td><p>1 a 5</p></td><td><p>36 a 6</p></td><td><p>35 a 7</p></td></tr><tr><td><p>Inhuma</p></td><td></td><td></td><td><p>32 a 36</p></td></tr><tr><td><p>Ipiranga do Piauí</p></td><td></td><td></td><td><p>33 a 35</p></td></tr><tr><td><p>Itaueira</p></td><td></td><td><p>30 a 36</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Jardim do Mulato</p></td><td><p>31 a 3</p></td><td><p>31 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Jatobá do Piauí</p></td><td><p>35 a 1</p></td><td><p>32 a 5</p></td><td><p>32 a 5</p></td></tr><tr><td><p>Jerumenha</p></td><td><p>28 a 3</p></td><td><p>28 a 5</p></td><td><p>28 a 6</p></td></tr><tr><td><p>Joaquim Pires</p></td><td><p>34 a 7</p></td><td><p>33 a 8</p></td><td><p>32 a 8</p></td></tr><tr><td><p>Joca Marques</p></td><td><p>33 a 7</p></td><td><p>33 a 8</p></td><td><p>32 a 8</p></td></tr><tr><td><p>José de Freitas</p></td><td><p>32 a 5</p></td><td><p>31 a 6</p></td><td><p>31 a 7</p></td></tr><tr><td><p>Juazeiro do Piauí</p></td><td></td><td><p>35 a 3</p></td><td><p>34 a 4</p></td></tr><tr><td><p>Júlio Borges</p></td><td></td><td><p>28 a 1</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Lagoa Alegre</p></td><td><p>32 a 5</p></td><td><p>31 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Lagoa de São Francisco</p></td><td></td><td><p>35 a 4</p></td><td><p>34 a 5</p></td></tr><tr><td><p>Lagoa do Piauí</p></td><td><p>32 a 4</p></td><td><p>31 a 5</p></td><td><p>31 a 6</p></td></tr><tr><td><p>Lagoa do Sítio</p></td><td></td><td></td><td><p>32 a 1</p></td></tr><tr><td><p>Lagoinha do Piauí</p></td><td><p>32 a 3</p></td><td><p>31 a 4</p></td><td><p>31 a 5</p></td></tr><tr><td><p>Landri Sales</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td><td><p>28 a 6</p></td></tr><tr><td><p>Luís Correia</p></td><td><p>1 a 4</p></td><td><p>36 a 5</p></td><td><p>35 a 7</p></td></tr><tr><td><p>Luzilândia</p></td><td><p>33 a 7</p></td><td><p>32 a 8</p></td><td><p>32 a 8</p></td></tr><tr><td><p>Madeiro</p></td><td><p>33 a 7</p></td><td><p>32 a 8</p></td><td><p>32 a 8</p></td></tr><tr><td><p>Manoel Emídio</p></td><td></td><td><p>31 a 36</p></td><td><p>31 a 2</p></td></tr><tr><td><p>Marcos Parente</p></td><td><p>28 a 3</p></td><td><p>28 a 5</p></td><td><p>28 a 6</p></td></tr><tr><td><p>Matias Olímpio</p></td><td><p>33 a 7</p></td><td><p>32 a 8</p></td><td><p>32 a 8</p></td></tr><tr><td><p>Miguel Alves</p></td><td><p>32 a 7</p></td><td><p>31 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Miguel Leão</p></td><td><p>31 a 4</p></td><td><p>31 a 5</p></td><td><p>30 a 6</p></td></tr><tr><td><p>Milton Brandão</p></td><td></td><td><p>35 a 4</p></td><td><p>34 a 5</p></td></tr><tr><td><p>Monsenhor Gil</p></td><td><p>32 a 4</p></td><td><p>31 a 5</p></td><td><p>30 a 6</p></td></tr><tr><td><p>Monte Alegre do Piauí</p></td><td></td><td><p>28 a 1</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Morro Cabeça no Tempo</p></td><td></td><td></td><td><p>28 a 2</p></td></tr><tr><td><p>Morro do Chapéu do Piauí</p></td><td><p>33 a 7</p></td><td><p>33 a 8</p></td><td><p>32 a 8</p></td></tr><tr><td><p>Murici dos Portelas</p></td><td><p>34 a 6</p></td><td><p>34 a 7</p></td><td><p>33 a 8</p></td></tr><tr><td><p>Nazaré do Piauí</p></td><td></td><td><p>32 a 36</p></td><td><p>31 a 2</p></td></tr><tr><td><p>Nossa Senhora de Nazaré</p></td><td><p>32 a 5</p></td><td><p>31 a 6</p></td><td><p>31 a 7</p></td></tr><tr><td><p>Nossa Senhora dos Remédios</p></td><td><p>33 a 7</p></td><td><p>32 a 7</p></td><td><p>32 a 8</p></td></tr><tr><td><p>Novo Oriente do Piauí</p></td><td></td><td></td><td><p>31 a 1</p></td></tr><tr><td><p>Novo Santo Antônio</p></td><td></td><td><p>33 a 3</p></td><td><p>33 a 4</p></td></tr><tr><td><p>Oeiras</p></td><td></td><td><p>33 a 35</p></td><td><p>31 a 1</p></td></tr><tr><td><p>Olho d'Água do Piauí</p></td><td><p>32 a 3</p></td><td><p>31 a 4</p></td><td><p>31 a 5</p></td></tr><tr><td><p>Palmeira do Piauí</p></td><td></td><td><p>31 a 36</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Palmeirais</p></td><td><p>31 a 4</p></td><td><p>30 a 5</p></td><td><p>30 a 6</p></td></tr><tr><td><p>Paquetá</p></td><td></td><td></td><td><p>35 a 1</p></td></tr><tr><td><p>Parnaguá</p></td><td><p>28 a 29</p></td><td><p>28 a 2</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Parnaíba</p></td><td><p>1 a 5</p></td><td><p>35 a 6</p></td><td><p>35 a 7</p></td></tr><tr><td><p>Passagem Franca do Piauí</p></td><td><p>32 a 3</p></td><td><p>31 a 4</p></td><td><p>31 a 5</p></td></tr><tr><td><p>Pau d'Arco do Piauí</p></td><td><p>32 a 4</p></td><td><p>31 a 5</p></td><td><p>31 a 6</p></td></tr><tr><td><p>Pavussu</p></td><td></td><td></td><td><p>32 a 36</p></td></tr><tr><td><p>Pedro II</p></td><td></td><td><p>35 a 4</p></td><td><p>35 a 5</p></td></tr><tr><td><p>Picos</p></td><td></td><td></td><td><p>1</p></td></tr><tr><td><p>Pimenteiras</p></td><td></td><td></td><td><p>33 a 2</p></td></tr><tr><td><p>Pio IX</p></td><td></td><td></td><td><p>1 a 2</p></td></tr><tr><td><p>Piracuruca</p></td><td><p>35 a 5</p></td><td><p>34 a 6</p></td><td><p>33 a 7</p></td></tr><tr><td><p>Piripiri</p></td><td><p>36 a 2</p></td><td><p>34 a 4</p></td><td><p>33 a 6</p></td></tr><tr><td><p>Porto</p></td><td><p>33 a 7</p></td><td><p>32 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Porto Alegre do Piauí</p></td><td><p>28 a 3</p></td><td><p>28 a 5</p></td><td><p>28 a 6</p></td></tr><tr><td><p>Prata do Piauí</p></td><td><p>32 a 3</p></td><td><p>31 a 4</p></td><td><p>31 a 5</p></td></tr><tr><td><p>Redenção do Gurguéia</p></td><td></td><td><p>28 a 34</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Regeneração</p></td><td><p>31 a 2</p></td><td><p>31 a 3</p></td><td><p>30 a 4</p></td></tr><tr><td><p>Riacho Frio</p></td><td></td><td><p>28 a 1</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Ribeiro Gonçalves</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Rio Grande do Piauí</p></td><td></td><td></td><td><p>35 a 36</p></td></tr><tr><td><p>Santa Cruz do Piauí</p></td><td></td><td></td><td><p>34 a 1</p></td></tr><tr><td><p>Santa Cruz dos Milagres</p></td><td></td><td></td><td><p>31 a 4</p></td></tr><tr><td><p>Santa Filomena</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Santa Luz</p></td><td></td><td><p>34 a 36</p></td><td><p>32 a 1</p></td></tr><tr><td><p>Santa Rosa do Piauí</p></td><td></td><td><p>33 a 35</p></td><td><p>31 a 1</p></td></tr><tr><td><p>Santo Antônio dos Milagres</p></td><td><p>31 a 3</p></td><td><p>31 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>São Félix do Piauí</p></td><td></td><td><p>32 a 3</p></td><td><p>31 a 4</p></td></tr><tr><td><p>São Francisco do Piauí</p></td><td></td><td></td><td><p>31 a 36</p></td></tr><tr><td><p>São Gonçalo do Gurguéia</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td><td><p>28 a 4</p></td></tr><tr><td><p>São Gonçalo do Piauí</p></td><td><p>31 a 3</p></td><td><p>31 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>São João da Canabrava</p></td><td></td><td></td><td><p>35 a 36</p></td></tr><tr><td><p>São João da Fronteira</p></td><td><p>1 a 2</p></td><td><p>35 a 5</p></td><td><p>34 a 5</p></td></tr><tr><td><p>São João da Serra</p></td><td></td><td><p>35 a 3</p></td><td><p>33 a 4</p></td></tr><tr><td><p>São João da Varjota</p></td><td></td><td></td><td><p>33 a 35</p></td></tr><tr><td><p>São João do Arraial</p></td><td><p>33 a 7</p></td><td><p>32 a 8</p></td><td><p>32 a 8</p></td></tr><tr><td><p>São José do Divino</p></td><td><p>34 a 5</p></td><td><p>33 a 7</p></td><td><p>33 a 8</p></td></tr><tr><td><p>São José do Peixe</p></td><td></td><td></td><td><p>33 a 35</p></td></tr><tr><td><p>São Miguel da Baixa Grande</p></td><td><p>32 a 3</p></td><td><p>31 a 4</p></td><td><p>31 a 5</p></td></tr><tr><td><p>São Miguel do Tapuio</p></td><td></td><td><p>33 a 3</p></td><td><p>32 a 4</p></td></tr><tr><td><p>São Pedro do Piauí</p></td><td><p>31 a 4</p></td><td><p>31 a 4</p></td><td><p>30 a 6</p></td></tr><tr><td><p>Sebastião Barros</p></td><td><p>28 a 34</p></td><td><p>28 a 2</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Sebastião Leal</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td><td><p>28 a 6</p></td></tr><tr><td><p>Sigefredo Pacheco</p></td><td></td><td><p>33 a 4</p></td><td><p>33 a 5</p></td></tr><tr><td><p>Tanque do Piauí</p></td><td></td><td><p>32 a 36</p></td><td><p>31 a 1</p></td></tr><tr><td><p>Teresina</p></td><td><p>31 a 5</p></td><td><p>31 a 5</p></td><td><p>30 a 6</p></td></tr><tr><td><p>União</p></td><td><p>32 a 6</p></td><td><p>31 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Uruçuí</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Valença do Piauí</p></td><td></td><td><p>32 a 36</p></td><td><p>31 a 2</p></td></tr><tr><td><p>Várzea Grande</p></td><td></td><td><p>31 a 1</p></td><td><p>31 a 1</p></td></tr><tr><td><p>Wall Ferraz</p></td><td></td><td></td><td><p>34 a 35</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES GRUPO I |  |  |
+| --- | --- | --- | --- |
+|  | SOLO TIPO 1 | SOLO TIPO 2 | SOLO TIPO 3 |
+| Agricolândia | 32 a 3 | 31 a 4 | 30 a 6 |
+| Água Branca | 32 a 3 | 31 a 4 | 31 a 5 |
+| Alto Longá | 32 a 3 | 31 a 5 | 31 a 5 |
+| Altos | 32 a 4 | 31 a 5 | 31 a 6 |
+| Alvorada do Gurguéia |  | 33 a 36 | 31 a 1 |
+| Amarante | 31 a 4 | 30 a 5 | 29 a 6 |
+| Angical do Piauí | 31 a 3 | 31 a 4 | 30 a 5 |
+| Antônio Almeida | 28 a 3 | 28 a 4 | 28 a 6 |
+| Aroazes |  |  | 33 a 3 |
+| Arraial |  | 32 a 1 | 31 a 3 |
+| Assunção do Piauí |  |  | 35 a 3 |
+| Avelino Lopes |  | 28 a 36 | 28 a 2 |
+| Baixa Grande do Ribeiro | 28 a 3 | 28 a 4 | 28 a 5 |
+| Barra d'Alcântara |  | 32 a 36 | 31 a 1 |
+| Barras | 33 a 6 | 31 a 7 | 31 a 8 |
+| Barreiras do Piauí | 28 a 36 | 28 a 2 | 28 a 4 |
+| Barro Duro | 32 a 3 | 31 a 4 | 31 a 5 |
+| Batalha | 35 a 6 | 33 a 7 | 32 a 8 |
+| Beneditinos | 32 a 4 | 31 a 5 | 31 a 6 |
+| Bertolínia |  | 31 a 36 | 28 a 3 |
+| Boa Hora | 35 a 4 | 33 a 6 | 32 a 7 |
+| Bom Jesus |  | 31 a 34 | 28 a 2 |
+| Bom Princípio do Piauí | 1 a 4 | 36 a 5 | 35 a 7 |
+| Boqueirão do Piauí | 34 a 4 | 32 a 6 | 32 a 7 |
+| Brasileira | 36 a 2 | 34 a 5 | 34 a 6 |
+| Buriti dos Lopes | 36 a 6 | 35 a 7 | 35 a 8 |
+| Buriti dos Montes |  | 1 a 2 | 35 a 4 |
+| Cabeceiras do Piauí | 32 a 6 | 31 a 7 | 31 a 8 |
+| Cajazeiras do Piauí |  | 33 a 36 | 31 a 1 |
+| Cajueiro da Praia | 1 a 4 | 36 a 5 | 35 a 7 |
+| Campo Largo do Piauí | 33 a 7 | 32 a 8 | 32 a 8 |
+| Campo Maior | 32 a 5 | 31 a 5 | 31 a 7 |
+| Canavieira | 31 a 3 | 30 a 4 | 28 a 5 |
+| Canto do Buriti |  |  | 33 a 35 |
+| Capitão de Campos | 36 a 1 | 35 a 4 | 34 a 6 |
+| Caraúbas do Piauí | 35 a 5 | 33 a 7 | 33 a 8 |
+| Castelo do Piauí |  | 35 a 3 | 33 a 4 |
+| Caxingó | 35 a 5 | 34 a 7 | 34 a 8 |
+| Cocal | 36 a 4 | 36 a 5 | 35 a 7 |
+| Cocal de Telha | 35 a 4 | 33 a 5 | 32 a 6 |
+| Cocal dos Alves | 36 a 4 | 35 a 6 | 34 a 7 |
+| Coivaras | 32 a 4 | 31 a 5 | 31 a 6 |
+| Colônia do Gurguéia |  |  | 32 a 35 |
+| Colônia do Piauí |  |  | 34 a 36 |
+| Corrente | 28 a 36 | 28 a 2 | 28 a 4 |
+| Cristalândia do Piauí | 28 a 36 | 28 a 2 | 28 a 4 |
+| Cristino Castro |  | 34 a 35 | 32 a 36 |
+| Curimatá |  | 28 a 1 | 28 a 2 |
+| Currais |  | 31 a 36 | 28 a 2 |
+| Curralinhos | 31 a 4 | 31 a 5 | 30 a 6 |
+| Demerval Lobão | 32 a 4 | 31 a 5 | 31 a 6 |
+| Dom Expedito Lopes |  |  | 34 a 35 |
+| Domingos Mourão |  | 35 a 4 | 35 a 5 |
+| Elesbão Veloso | 35 a 36 | 31 a 3 | 31 a 4 |
+| Eliseu Martins |  |  | 31 a 35 |
+| Esperantina | 33 a 6 | 32 a 8 | 32 a 8 |
+| Flores do Piauí |  |  | 34 a 35 |
+| Floriano | 28 a 3 | 28 a 5 | 28 a 6 |
+| Francinópolis |  | 31 a 36 | 31 a 2 |
+| Francisco Ayres |  | 32 a 2 | 31 a 3 |
+| Gilbués | 28 a 36 | 28 a 2 | 28 a 4 |
+| Guadalupe | 28 a 3 | 28 a 5 | 28 a 6 |
+| Guaribas |  |  | 33 a 36 |
+| Hugo Napoleão | 32 a 3 | 31 a 4 | 30 a 5 |
+| Ilha Grande | 1 a 5 | 36 a 6 | 35 a 7 |
+| Inhuma |  |  | 32 a 36 |
+| Ipiranga do Piauí |  |  | 33 a 35 |
+| Itaueira |  | 30 a 36 | 28 a 2 |
+| Jardim do Mulato | 31 a 3 | 31 a 4 | 30 a 5 |
+| Jatobá do Piauí | 35 a 1 | 32 a 5 | 32 a 5 |
+| Jerumenha | 28 a 3 | 28 a 5 | 28 a 6 |
+| Joaquim Pires | 34 a 7 | 33 a 8 | 32 a 8 |
+| Joca Marques | 33 a 7 | 33 a 8 | 32 a 8 |
+| José de Freitas | 32 a 5 | 31 a 6 | 31 a 7 |
+| Juazeiro do Piauí |  | 35 a 3 | 34 a 4 |
+| Júlio Borges |  | 28 a 1 | 28 a 4 |
+| Lagoa Alegre | 32 a 5 | 31 a 7 | 31 a 8 |
+| Lagoa de São Francisco |  | 35 a 4 | 34 a 5 |
+| Lagoa do Piauí | 32 a 4 | 31 a 5 | 31 a 6 |
+| Lagoa do Sítio |  |  | 32 a 1 |
+| Lagoinha do Piauí | 32 a 3 | 31 a 4 | 31 a 5 |
+| Landri Sales | 28 a 3 | 28 a 4 | 28 a 6 |
+| Luís Correia | 1 a 4 | 36 a 5 | 35 a 7 |
+| Luzilândia | 33 a 7 | 32 a 8 | 32 a 8 |
+| Madeiro | 33 a 7 | 32 a 8 | 32 a 8 |
+| Manoel Emídio |  | 31 a 36 | 31 a 2 |
+| Marcos Parente | 28 a 3 | 28 a 5 | 28 a 6 |
+| Matias Olímpio | 33 a 7 | 32 a 8 | 32 a 8 |
+| Miguel Alves | 32 a 7 | 31 a 7 | 31 a 8 |
+| Miguel Leão | 31 a 4 | 31 a 5 | 30 a 6 |
+| Milton Brandão |  | 35 a 4 | 34 a 5 |
+| Monsenhor Gil | 32 a 4 | 31 a 5 | 30 a 6 |
+| Monte Alegre do Piauí |  | 28 a 1 | 28 a 2 |
+| Morro Cabeça no Tempo |  |  | 28 a 2 |
+| Morro do Chapéu do Piauí | 33 a 7 | 33 a 8 | 32 a 8 |
+| Murici dos Portelas | 34 a 6 | 34 a 7 | 33 a 8 |
+| Nazaré do Piauí |  | 32 a 36 | 31 a 2 |
+| Nossa Senhora de Nazaré | 32 a 5 | 31 a 6 | 31 a 7 |
+| Nossa Senhora dos Remédios | 33 a 7 | 32 a 7 | 32 a 8 |
+| Novo Oriente do Piauí |  |  | 31 a 1 |
+| Novo Santo Antônio |  | 33 a 3 | 33 a 4 |
+| Oeiras |  | 33 a 35 | 31 a 1 |
+| Olho d'Água do Piauí | 32 a 3 | 31 a 4 | 31 a 5 |
+| Palmeira do Piauí |  | 31 a 36 | 28 a 2 |
+| Palmeirais | 31 a 4 | 30 a 5 | 30 a 6 |
+| Paquetá |  |  | 35 a 1 |
+| Parnaguá | 28 a 29 | 28 a 2 | 28 a 5 |
+| Parnaíba | 1 a 5 | 35 a 6 | 35 a 7 |
+| Passagem Franca do Piauí | 32 a 3 | 31 a 4 | 31 a 5 |
+| Pau d'Arco do Piauí | 32 a 4 | 31 a 5 | 31 a 6 |
+| Pavussu |  |  | 32 a 36 |
+| Pedro II |  | 35 a 4 | 35 a 5 |
+| Picos |  |  | 1 |
+| Pimenteiras |  |  | 33 a 2 |
+| Pio IX |  |  | 1 a 2 |
+| Piracuruca | 35 a 5 | 34 a 6 | 33 a 7 |
+| Piripiri | 36 a 2 | 34 a 4 | 33 a 6 |
+| Porto | 33 a 7 | 32 a 7 | 31 a 8 |
+| Porto Alegre do Piauí | 28 a 3 | 28 a 5 | 28 a 6 |
+| Prata do Piauí | 32 a 3 | 31 a 4 | 31 a 5 |
+| Redenção do Gurguéia |  | 28 a 34 | 28 a 2 |
+| Regeneração | 31 a 2 | 31 a 3 | 30 a 4 |
+| Riacho Frio |  | 28 a 1 | 28 a 4 |
+| Ribeiro Gonçalves | 28 a 3 | 28 a 4 | 28 a 5 |
+| Rio Grande do Piauí |  |  | 35 a 36 |
+| Santa Cruz do Piauí |  |  | 34 a 1 |
+| Santa Cruz dos Milagres |  |  | 31 a 4 |
+| Santa Filomena | 28 a 3 | 28 a 4 | 28 a 4 |
+| Santa Luz |  | 34 a 36 | 32 a 1 |
+| Santa Rosa do Piauí |  | 33 a 35 | 31 a 1 |
+| Santo Antônio dos Milagres | 31 a 3 | 31 a 4 | 30 a 5 |
+| São Félix do Piauí |  | 32 a 3 | 31 a 4 |
+| São Francisco do Piauí |  |  | 31 a 36 |
+| São Gonçalo do Gurguéia | 28 a 36 | 28 a 2 | 28 a 4 |
+| São Gonçalo do Piauí | 31 a 3 | 31 a 4 | 30 a 5 |
+| São João da Canabrava |  |  | 35 a 36 |
+| São João da Fronteira | 1 a 2 | 35 a 5 | 34 a 5 |
+| São João da Serra |  | 35 a 3 | 33 a 4 |
+| São João da Varjota |  |  | 33 a 35 |
+| São João do Arraial | 33 a 7 | 32 a 8 | 32 a 8 |
+| São José do Divino | 34 a 5 | 33 a 7 | 33 a 8 |
+| São José do Peixe |  |  | 33 a 35 |
+| São Miguel da Baixa Grande | 32 a 3 | 31 a 4 | 31 a 5 |
+| São Miguel do Tapuio |  | 33 a 3 | 32 a 4 |
+| São Pedro do Piauí | 31 a 4 | 31 a 4 | 30 a 6 |
+| Sebastião Barros | 28 a 34 | 28 a 2 | 28 a 4 |
+| Sebastião Leal | 28 a 3 | 28 a 4 | 28 a 6 |
+| Sigefredo Pacheco |  | 33 a 4 | 33 a 5 |
+| Tanque do Piauí |  | 32 a 36 | 31 a 1 |
+| Teresina | 31 a 5 | 31 a 5 | 30 a 6 |
+| União | 32 a 6 | 31 a 7 | 31 a 8 |
+| Uruçuí | 28 a 3 | 28 a 4 | 28 a 5 |
+| Valença do Piauí |  | 32 a 36 | 31 a 2 |
+| Várzea Grande |  | 31 a 1 | 31 a 1 |
+| Wall Ferraz |  |  | 34 a 35 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES GRUPO II</p></td></tr><tr><td></td><td><p>SOLO TIPO 1</p></td><td><p>SOLO TIPO 2</p></td><td><p>SOLO TIPO 3</p></td></tr><tr><td><p>Agricolândia</p></td><td><p>31 a 3</p></td><td><p>30 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Água Branca</p></td><td><p>31 a 3</p></td><td><p>30 a 3</p></td><td><p>30 a 4</p></td></tr><tr><td><p>Alto Longá</p></td><td><p>31 a 3</p></td><td><p>30 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Altos</p></td><td><p>31 a 3</p></td><td><p>30 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Alvorada do Gurguéia</p></td><td></td><td><p>31 a 35</p></td><td><p>30 a 1</p></td></tr><tr><td><p>Amarante</p></td><td><p>30 a 3</p></td><td><p>29 a 4</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Angical do Piauí</p></td><td><p>30 a 3</p></td><td><p>30 a 4</p></td><td><p>29 a 4</p></td></tr><tr><td><p>Antônio Almeida</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Aroazes</p></td><td></td><td><p>32 a 36</p></td><td><p>31 a 2</p></td></tr><tr><td><p>Arraial</p></td><td></td><td><p>31 a 1</p></td><td><p>30 a 3</p></td></tr><tr><td><p>Assunção do Piauí</p></td><td></td><td></td><td><p>33 a 2</p></td></tr><tr><td><p>Avelino Lopes</p></td><td></td><td><p>28 a 36</p></td><td><p>28 a 1</p></td></tr><tr><td><p>Baixa Grande do Ribeiro</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Barra d'Alcântara</p></td><td></td><td><p>31 a 36</p></td><td><p>30 a 1</p></td></tr><tr><td><p>Barras</p></td><td><p>31 a 6</p></td><td><p>30 a 7</p></td><td><p>30 a 8</p></td></tr><tr><td><p>Barreiras do Piauí</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td></tr><tr><td><p>Barro Duro</p></td><td><p>31 a 2</p></td><td><p>30 a 3</p></td><td><p>30 a 4</p></td></tr><tr><td><p>Batalha</p></td><td><p>33 a 5</p></td><td><p>32 a 7</p></td><td><p>31 a 7</p></td></tr><tr><td><p>Beneditinos</p></td><td><p>30 a 3</p></td><td><p>30 a 4</p></td><td><p>30 a 6</p></td></tr><tr><td><p>Bertolínia</p></td><td></td><td><p>30 a 36</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Boa Hora</p></td><td><p>33 a 4</p></td><td><p>32 a 5</p></td><td><p>31 a 6</p></td></tr><tr><td><p>Bom Jesus</p></td><td><p>31 a 32</p></td><td><p>28 a 35</p></td><td><p>28 a 1</p></td></tr><tr><td><p>Bom Princípio do Piauí</p></td><td><p>36 a 4</p></td><td><p>35 a 5</p></td><td><p>34 a 6</p></td></tr><tr><td><p>Boqueirão do Piauí</p></td><td><p>32 a 4</p></td><td><p>31 a 5</p></td><td><p>31 a 6</p></td></tr><tr><td><p>Brasileira</p></td><td><p>35 a 3</p></td><td><p>33 a 4</p></td><td><p>33 a 5</p></td></tr><tr><td><p>Buriti dos Lopes</p></td><td><p>35 a 5</p></td><td><p>34 a 6</p></td><td><p>34 a 7</p></td></tr><tr><td><p>Buriti dos Montes</p></td><td></td><td><p>34 a 1</p></td><td><p>33 a 3</p></td></tr><tr><td><p>Cabeceiras do Piauí</p></td><td><p>31 a 5</p></td><td><p>30 a 6</p></td><td><p>30 a 7</p></td></tr><tr><td><p>Cajazeiras do Piauí</p></td><td></td><td><p>32 a 36</p></td><td><p>30 a 1</p></td></tr><tr><td><p>Cajueiro da Praia</p></td><td><p>36 a 4</p></td><td><p>35 a 4</p></td><td><p>35 a 6</p></td></tr><tr><td><p>Campo Largo do Piauí</p></td><td><p>32 a 6</p></td><td><p>31 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Campo Maior</p></td><td><p>31 a 4</p></td><td><p>31 a 5</p></td><td><p>31 a 6</p></td></tr><tr><td><p>Canavieira</p></td><td><p>29 a 2</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Canto do Buriti</p></td><td></td><td></td><td><p>32 a 35</p></td></tr><tr><td><p>Capitão de Campos</p></td><td><p>35 a 1</p></td><td><p>33 a 4</p></td><td><p>33 a 5</p></td></tr><tr><td><p>Caraúbas do Piauí</p></td><td><p>34 a 4</p></td><td><p>32 a 6</p></td><td><p>32 a 7</p></td></tr><tr><td><p>Castelo do Piauí</p></td><td></td><td><p>34 a 2</p></td><td><p>32 a 3</p></td></tr><tr><td><p>Caxingó</p></td><td><p>34 a 5</p></td><td><p>33 a 6</p></td><td><p>33 a 7</p></td></tr><tr><td><p>Cocal</p></td><td><p>35 a 4</p></td><td><p>34 a 5</p></td><td><p>34 a 6</p></td></tr><tr><td><p>Cocal de Telha</p></td><td><p>34 a 1</p></td><td><p>32 a 4</p></td><td><p>31 a 5</p></td></tr><tr><td><p>Cocal dos Alves</p></td><td><p>35 a 4</p></td><td><p>34 a 5</p></td><td><p>33 a 6</p></td></tr><tr><td><p>Coivaras</p></td><td><p>31 a 3</p></td><td><p>30 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Colônia do Gurguéia</p></td><td></td><td></td><td><p>31 a 35</p></td></tr><tr><td><p>Colônia do Piauí</p></td><td></td><td></td><td><p>32 a 35</p></td></tr><tr><td><p>Corrente</p></td><td><p>28 a 36</p></td><td><p>28 a 1</p></td><td><p>28 a 3</p></td></tr><tr><td><p>Cristalândia do Piauí</p></td><td><p>28 a 35</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Cristino Castro</p></td><td></td><td><p>33 a 35</p></td><td><p>31 a 36</p></td></tr><tr><td><p>Curimatá</p></td><td></td><td><p>28 a 36</p></td><td><p>28 a 1</p></td></tr><tr><td><p>Currais</p></td><td></td><td><p>30 a 35</p></td><td><p>28 a 1</p></td></tr><tr><td><p>Curralinhos</p></td><td><p>30 a 3</p></td><td><p>30 a 4</p></td><td><p>29 a 5</p></td></tr><tr><td><p>Demerval Lobão</p></td><td><p>31 a 4</p></td><td><p>30 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Dom Expedito Lopes</p></td><td></td><td></td><td><p>33 a 34</p></td></tr><tr><td><p>Domingos Mourão</p></td><td></td><td><p>34 a 1</p></td><td><p>33 a 4</p></td></tr><tr><td><p>Elesbão Veloso</p></td><td><p>32 a 36</p></td><td><p>30 a 3</p></td><td><p>30 a 3</p></td></tr><tr><td><p>Eliseu Martins</p></td><td></td><td><p>31 a 32</p></td><td><p>30 a 35</p></td></tr><tr><td><p>Esperantina</p></td><td><p>32 a 6</p></td><td><p>32 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Flores do Piauí</p></td><td></td><td></td><td><p>32 a 34</p></td></tr><tr><td><p>Floriano</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Francinópolis</p></td><td><p>32</p></td><td><p>31 a 36</p></td><td><p>30 a 2</p></td></tr><tr><td><p>Francisco Ayres</p></td><td><p>33 a 36</p></td><td><p>30 a 2</p></td><td><p>30 a 3</p></td></tr><tr><td><p>Gilbués</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td></tr><tr><td><p>Guadalupe</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Guaribas</p></td><td></td><td></td><td><p>32 a 35</p></td></tr><tr><td><p>Hugo Napoleão</p></td><td><p>31 a 2</p></td><td><p>30 a 3</p></td><td><p>30 a 4</p></td></tr><tr><td><p>Ilha Grande</p></td><td><p>2 a 5</p></td><td><p>35 a 5</p></td><td><p>34 a 6</p></td></tr><tr><td><p>Inhuma</p></td><td></td><td><p>33 a 34</p></td><td><p>32 a 35</p></td></tr><tr><td><p>Ipiranga do Piauí</p></td><td></td><td><p>33 a 34</p></td><td><p>32 a 35</p></td></tr><tr><td><p>Itaueira</p></td><td><p>30 a 34</p></td><td><p>28 a 35</p></td><td><p>28 a 1</p></td></tr><tr><td><p>Jardim do Mulato</p></td><td><p>30 a 2</p></td><td><p>30 a 3</p></td><td><p>29 a 4</p></td></tr><tr><td><p>Jatobá do Piauí</p></td><td><p>33 a 2</p></td><td><p>31 a 4</p></td><td><p>31 a 5</p></td></tr><tr><td><p>Jerumenha</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Joaquim Pires</p></td><td><p>33 a 6</p></td><td><p>32 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Joca Marques</p></td><td><p>32 a 6</p></td><td><p>32 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>José de Freitas</p></td><td><p>31 a 4</p></td><td><p>30 a 5</p></td><td><p>30 a 6</p></td></tr><tr><td><p>Juazeiro do Piauí</p></td><td></td><td><p>34 a 2</p></td><td><p>33 a 3</p></td></tr><tr><td><p>Júlio Borges</p></td><td><p>28 a 34</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Lagoa Alegre</p></td><td><p>31 a 5</p></td><td><p>30 a 6</p></td><td><p>30 a 7</p></td></tr><tr><td><p>Lagoa de São Francisco</p></td><td><p>35 a 2</p></td><td><p>34 a 4</p></td><td><p>33 a 4</p></td></tr><tr><td><p>Lagoa do Piauí</p></td><td><p>31 a 4</p></td><td><p>30 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Lagoa do Sítio</p></td><td></td><td></td><td><p>31 a 1</p></td></tr><tr><td><p>Lagoinha do Piauí</p></td><td><p>31 a 3</p></td><td><p>30 a 3</p></td><td><p>30 a 4</p></td></tr><tr><td><p>Landri Sales</p></td><td><p>28 a 2</p></td><td><p>28 a 4</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Luís Correia</p></td><td><p>36 a 4</p></td><td><p>35 a 5</p></td><td><p>34 a 6</p></td></tr><tr><td><p>Luzilândia</p></td><td><p>32 a 7</p></td><td><p>31 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Madeiro</p></td><td><p>32 a 7</p></td><td><p>31 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Manoel Emídio</p></td><td></td><td><p>31 a 35</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Marcos Parente</p></td><td><p>28 a 2</p></td><td><p>28 a 4</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Matias Olímpio</p></td><td><p>32 a 7</p></td><td><p>31 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Miguel Alves</p></td><td><p>31 a 6</p></td><td><p>30 a 7</p></td><td><p>30 a 8</p></td></tr><tr><td><p>Miguel Leão</p></td><td><p>31 a 3</p></td><td><p>30 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Milton Brandão</p></td><td><p>35 a 36</p></td><td><p>34 a 2</p></td><td><p>33 a 4</p></td></tr><tr><td><p>Monsenhor Gil</p></td><td><p>31 a 4</p></td><td><p>30 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Monte Alegre do Piauí</p></td><td><p>31 a 32</p></td><td><p>28 a 36</p></td><td><p>28 a 1</p></td></tr><tr><td><p>Morro Cabeça no Tempo</p></td><td></td><td><p>32 a 35</p></td><td><p>28 a 1</p></td></tr><tr><td><p>Morro do Chapéu do Piauí</p></td><td><p>32 a 7</p></td><td><p>32 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Murici dos Portelas</p></td><td><p>34 a 5</p></td><td><p>33 a 6</p></td><td><p>32 a 7</p></td></tr><tr><td><p>Nazaré do Piauí</p></td><td></td><td><p>31 a 35</p></td><td><p>30 a 2</p></td></tr><tr><td><p>Nossa Senhora de Nazaré</p></td><td><p>31 a 4</p></td><td><p>31 a 5</p></td><td><p>30 a 6</p></td></tr><tr><td><p>Nossa Senhora dos Remédios</p></td><td><p>32 a 6</p></td><td><p>31 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Novo Oriente do Piauí</p></td><td></td><td><p>32 a 34</p></td><td><p>30 a 36</p></td></tr><tr><td><p>Novo Santo Antônio</p></td><td></td><td><p>32 a 2</p></td><td><p>32 a 4</p></td></tr><tr><td><p>Oeiras</p></td><td></td><td><p>32 a 34</p></td><td><p>30 a 36</p></td></tr><tr><td><p>Olho d'Água do Piauí</p></td><td><p>31 a 2</p></td><td><p>30 a 3</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Palmeira do Piauí</p></td><td></td><td><p>30 a 36</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Palmeirais</p></td><td><p>30 a 3</p></td><td><p>30 a 4</p></td><td><p>29 a 5</p></td></tr><tr><td><p>Paquetá</p></td><td></td><td></td><td><p>34 a 1</p></td></tr><tr><td><p>Parnaguá</p></td><td><p>28 a 33</p></td><td><p>28 a 1</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Parnaíba</p></td><td><p>36 a 5</p></td><td><p>34 a 5</p></td><td><p>34 a 6</p></td></tr><tr><td><p>Passagem Franca do Piauí</p></td><td><p>30 a 3</p></td><td><p>30 a 4</p></td><td><p>30 a 4</p></td></tr><tr><td><p>Pau d'Arco do Piauí</p></td><td><p>31 a 3</p></td><td><p>30 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Pavussu</p></td><td></td><td></td><td><p>31 a 36</p></td></tr><tr><td><p>Pedro II</p></td><td></td><td><p>34 a 1</p></td><td><p>33 a 4</p></td></tr><tr><td><p>Picos</p></td><td></td><td></td><td><p>36 a 1</p></td></tr><tr><td><p>Pimenteiras</p></td><td></td><td></td><td><p>32 a 1</p></td></tr><tr><td><p>Pio IX</p></td><td></td><td></td><td><p>36 a 1</p></td></tr><tr><td><p>Piracuruca</p></td><td><p>34 a 4</p></td><td><p>33 a 5</p></td><td><p>33 a 6</p></td></tr><tr><td><p>Piripiri</p></td><td><p>35 a 2</p></td><td><p>33 a 4</p></td><td><p>33 a 5</p></td></tr><tr><td><p>Porto</p></td><td><p>32 a 6</p></td><td><p>31 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>Porto Alegre do Piauí</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Prata do Piauí</p></td><td><p>30 a 3</p></td><td><p>30 a 3</p></td><td><p>30 a 4</p></td></tr><tr><td><p>Redenção do Gurguéia</p></td><td></td><td><p>28 a 35</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Regeneração</p></td><td><p>30 a 1</p></td><td><p>30 a 3</p></td><td><p>29 a 4</p></td></tr><tr><td><p>Riacho Frio</p></td><td><p>31 a 32</p></td><td><p>28 a 36</p></td><td><p>28 a 1</p></td></tr><tr><td><p>Ribeiro Gonçalves</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Rio Grande do Piauí</p></td><td></td><td></td><td><p>31 a 35</p></td></tr><tr><td><p>Santa Cruz do Piauí</p></td><td></td><td></td><td><p>33 a 1</p></td></tr><tr><td><p>Santa Cruz dos Milagres</p></td><td></td><td><p>32 a 36</p></td><td><p>31 a 3</p></td></tr><tr><td><p>Santa Filomena</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Santa Luz</p></td><td></td><td><p>33 a 35</p></td><td><p>31 a 36</p></td></tr><tr><td><p>Santa Rosa do Piauí</p></td><td></td><td><p>32 a 34</p></td><td><p>30 a 36</p></td></tr><tr><td><p>Santo Antônio dos Milagres</p></td><td><p>31 a 3</p></td><td><p>30 a 3</p></td><td><p>29 a 4</p></td></tr><tr><td><p>São Félix do Piauí</p></td><td><p>32 a 36</p></td><td><p>31 a 3</p></td><td><p>30 a 4</p></td></tr><tr><td><p>São Francisco do Piauí</p></td><td></td><td><p>32 a 34</p></td><td><p>31 a 36</p></td></tr><tr><td><p>São Gonçalo do Gurguéia</p></td><td><p>28 a 36</p></td><td><p>28 a 1</p></td><td><p>28 a 3</p></td></tr><tr><td><p>São Gonçalo do Piauí</p></td><td><p>31 a 3</p></td><td><p>30 a 3</p></td><td><p>29 a 4</p></td></tr><tr><td><p>São João da Canabrava</p></td><td></td><td></td><td><p>33 a 35</p></td></tr><tr><td><p>São João da Fronteira</p></td><td><p>35 a 3</p></td><td><p>34 a 4</p></td><td><p>33 a 5</p></td></tr><tr><td><p>São João da Serra</p></td><td></td><td><p>32 a 1</p></td><td><p>31 a 3</p></td></tr><tr><td><p>São João da Varjota</p></td><td></td><td></td><td><p>33 a 1</p></td></tr><tr><td><p>São João do Arraial</p></td><td><p>32 a 6</p></td><td><p>31 a 7</p></td><td><p>31 a 8</p></td></tr><tr><td><p>São José do Divino</p></td><td><p>33 a 5</p></td><td><p>32 a 6</p></td><td><p>32 a 7</p></td></tr><tr><td><p>São José do Peixe</p></td><td></td><td></td><td><p>32 a 34</p></td></tr><tr><td><p>São Miguel da Baixa Grande</p></td><td><p>30 a 3</p></td><td><p>30 a 3</p></td><td><p>30 a 4</p></td></tr><tr><td><p>São Miguel do Tapuio</p></td><td><p>35 a 36</p></td><td><p>32 a 36</p></td><td><p>31 a 3</p></td></tr><tr><td><p>São Pedro do Piauí</p></td><td><p>30 a 3</p></td><td><p>30 a 4</p></td><td><p>29 a 5</p></td></tr><tr><td><p>Sebastião Barros</p></td><td><p>28 a 34</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Sebastião Leal</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Sigefredo Pacheco</p></td><td><p>35 a 1</p></td><td><p>32 a 3</p></td><td><p>32 a 4</p></td></tr><tr><td><p>Tanque do Piauí</p></td><td></td><td><p>31 a 36</p></td><td><p>30 a 1</p></td></tr><tr><td><p>Teresina</p></td><td><p>30 a 4</p></td><td><p>30 a 5</p></td><td><p>30 a 6</p></td></tr><tr><td><p>União</p></td><td><p>31 a 5</p></td><td><p>30 a 6</p></td><td><p>30 a 7</p></td></tr><tr><td><p>Uruçuí</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td><td><p>28 a 5</p></td></tr><tr><td><p>Valença do Piauí</p></td><td></td><td><p>31 a 35</p></td><td><p>30 a 1</p></td></tr><tr><td><p>Várzea Grande</p></td><td></td><td><p>30 a 36</p></td><td><p>30 a 1</p></td></tr><tr><td><p>Wall Ferraz</p></td><td></td><td></td><td><p>33 a 1</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES GRUPO II |  |  |
+| --- | --- | --- | --- |
+|  | SOLO TIPO 1 | SOLO TIPO 2 | SOLO TIPO 3 |
+| Agricolândia | 31 a 3 | 30 a 4 | 30 a 5 |
+| Água Branca | 31 a 3 | 30 a 3 | 30 a 4 |
+| Alto Longá | 31 a 3 | 30 a 4 | 30 a 5 |
+| Altos | 31 a 3 | 30 a 4 | 30 a 5 |
+| Alvorada do Gurguéia |  | 31 a 35 | 30 a 1 |
+| Amarante | 30 a 3 | 29 a 4 | 28 a 5 |
+| Angical do Piauí | 30 a 3 | 30 a 4 | 29 a 4 |
+| Antônio Almeida | 28 a 2 | 28 a 3 | 28 a 5 |
+| Aroazes |  | 32 a 36 | 31 a 2 |
+| Arraial |  | 31 a 1 | 30 a 3 |
+| Assunção do Piauí |  |  | 33 a 2 |
+| Avelino Lopes |  | 28 a 36 | 28 a 1 |
+| Baixa Grande do Ribeiro | 28 a 2 | 28 a 3 | 28 a 4 |
+| Barra d'Alcântara |  | 31 a 36 | 30 a 1 |
+| Barras | 31 a 6 | 30 a 7 | 30 a 8 |
+| Barreiras do Piauí | 28 a 36 | 28 a 2 | 28 a 3 |
+| Barro Duro | 31 a 2 | 30 a 3 | 30 a 4 |
+| Batalha | 33 a 5 | 32 a 7 | 31 a 7 |
+| Beneditinos | 30 a 3 | 30 a 4 | 30 a 6 |
+| Bertolínia |  | 30 a 36 | 28 a 2 |
+| Boa Hora | 33 a 4 | 32 a 5 | 31 a 6 |
+| Bom Jesus | 31 a 32 | 28 a 35 | 28 a 1 |
+| Bom Princípio do Piauí | 36 a 4 | 35 a 5 | 34 a 6 |
+| Boqueirão do Piauí | 32 a 4 | 31 a 5 | 31 a 6 |
+| Brasileira | 35 a 3 | 33 a 4 | 33 a 5 |
+| Buriti dos Lopes | 35 a 5 | 34 a 6 | 34 a 7 |
+| Buriti dos Montes |  | 34 a 1 | 33 a 3 |
+| Cabeceiras do Piauí | 31 a 5 | 30 a 6 | 30 a 7 |
+| Cajazeiras do Piauí |  | 32 a 36 | 30 a 1 |
+| Cajueiro da Praia | 36 a 4 | 35 a 4 | 35 a 6 |
+| Campo Largo do Piauí | 32 a 6 | 31 a 7 | 31 a 8 |
+| Campo Maior | 31 a 4 | 31 a 5 | 31 a 6 |
+| Canavieira | 29 a 2 | 28 a 3 | 28 a 4 |
+| Canto do Buriti |  |  | 32 a 35 |
+| Capitão de Campos | 35 a 1 | 33 a 4 | 33 a 5 |
+| Caraúbas do Piauí | 34 a 4 | 32 a 6 | 32 a 7 |
+| Castelo do Piauí |  | 34 a 2 | 32 a 3 |
+| Caxingó | 34 a 5 | 33 a 6 | 33 a 7 |
+| Cocal | 35 a 4 | 34 a 5 | 34 a 6 |
+| Cocal de Telha | 34 a 1 | 32 a 4 | 31 a 5 |
+| Cocal dos Alves | 35 a 4 | 34 a 5 | 33 a 6 |
+| Coivaras | 31 a 3 | 30 a 4 | 30 a 5 |
+| Colônia do Gurguéia |  |  | 31 a 35 |
+| Colônia do Piauí |  |  | 32 a 35 |
+| Corrente | 28 a 36 | 28 a 1 | 28 a 3 |
+| Cristalândia do Piauí | 28 a 35 | 28 a 36 | 28 a 2 |
+| Cristino Castro |  | 33 a 35 | 31 a 36 |
+| Curimatá |  | 28 a 36 | 28 a 1 |
+| Currais |  | 30 a 35 | 28 a 1 |
+| Curralinhos | 30 a 3 | 30 a 4 | 29 a 5 |
+| Demerval Lobão | 31 a 4 | 30 a 4 | 30 a 5 |
+| Dom Expedito Lopes |  |  | 33 a 34 |
+| Domingos Mourão |  | 34 a 1 | 33 a 4 |
+| Elesbão Veloso | 32 a 36 | 30 a 3 | 30 a 3 |
+| Eliseu Martins |  | 31 a 32 | 30 a 35 |
+| Esperantina | 32 a 6 | 32 a 7 | 31 a 8 |
+| Flores do Piauí |  |  | 32 a 34 |
+| Floriano | 28 a 3 | 28 a 4 | 28 a 5 |
+| Francinópolis | 32 | 31 a 36 | 30 a 2 |
+| Francisco Ayres | 33 a 36 | 30 a 2 | 30 a 3 |
+| Gilbués | 28 a 36 | 28 a 2 | 28 a 3 |
+| Guadalupe | 28 a 3 | 28 a 4 | 28 a 5 |
+| Guaribas |  |  | 32 a 35 |
+| Hugo Napoleão | 31 a 2 | 30 a 3 | 30 a 4 |
+| Ilha Grande | 2 a 5 | 35 a 5 | 34 a 6 |
+| Inhuma |  | 33 a 34 | 32 a 35 |
+| Ipiranga do Piauí |  | 33 a 34 | 32 a 35 |
+| Itaueira | 30 a 34 | 28 a 35 | 28 a 1 |
+| Jardim do Mulato | 30 a 2 | 30 a 3 | 29 a 4 |
+| Jatobá do Piauí | 33 a 2 | 31 a 4 | 31 a 5 |
+| Jerumenha | 28 a 3 | 28 a 4 | 28 a 5 |
+| Joaquim Pires | 33 a 6 | 32 a 7 | 31 a 8 |
+| Joca Marques | 32 a 6 | 32 a 7 | 31 a 8 |
+| José de Freitas | 31 a 4 | 30 a 5 | 30 a 6 |
+| Juazeiro do Piauí |  | 34 a 2 | 33 a 3 |
+| Júlio Borges | 28 a 34 | 28 a 36 | 28 a 2 |
+| Lagoa Alegre | 31 a 5 | 30 a 6 | 30 a 7 |
+| Lagoa de São Francisco | 35 a 2 | 34 a 4 | 33 a 4 |
+| Lagoa do Piauí | 31 a 4 | 30 a 4 | 30 a 5 |
+| Lagoa do Sítio |  |  | 31 a 1 |
+| Lagoinha do Piauí | 31 a 3 | 30 a 3 | 30 a 4 |
+| Landri Sales | 28 a 2 | 28 a 4 | 28 a 5 |
+| Luís Correia | 36 a 4 | 35 a 5 | 34 a 6 |
+| Luzilândia | 32 a 7 | 31 a 7 | 31 a 8 |
+| Madeiro | 32 a 7 | 31 a 7 | 31 a 8 |
+| Manoel Emídio |  | 31 a 35 | 28 a 2 |
+| Marcos Parente | 28 a 2 | 28 a 4 | 28 a 5 |
+| Matias Olímpio | 32 a 7 | 31 a 7 | 31 a 8 |
+| Miguel Alves | 31 a 6 | 30 a 7 | 30 a 8 |
+| Miguel Leão | 31 a 3 | 30 a 4 | 30 a 5 |
+| Milton Brandão | 35 a 36 | 34 a 2 | 33 a 4 |
+| Monsenhor Gil | 31 a 4 | 30 a 4 | 30 a 5 |
+| Monte Alegre do Piauí | 31 a 32 | 28 a 36 | 28 a 1 |
+| Morro Cabeça no Tempo |  | 32 a 35 | 28 a 1 |
+| Morro do Chapéu do Piauí | 32 a 7 | 32 a 7 | 31 a 8 |
+| Murici dos Portelas | 34 a 5 | 33 a 6 | 32 a 7 |
+| Nazaré do Piauí |  | 31 a 35 | 30 a 2 |
+| Nossa Senhora de Nazaré | 31 a 4 | 31 a 5 | 30 a 6 |
+| Nossa Senhora dos Remédios | 32 a 6 | 31 a 7 | 31 a 8 |
+| Novo Oriente do Piauí |  | 32 a 34 | 30 a 36 |
+| Novo Santo Antônio |  | 32 a 2 | 32 a 4 |
+| Oeiras |  | 32 a 34 | 30 a 36 |
+| Olho d'Água do Piauí | 31 a 2 | 30 a 3 | 30 a 5 |
+| Palmeira do Piauí |  | 30 a 36 | 28 a 2 |
+| Palmeirais | 30 a 3 | 30 a 4 | 29 a 5 |
+| Paquetá |  |  | 34 a 1 |
+| Parnaguá | 28 a 33 | 28 a 1 | 28 a 4 |
+| Parnaíba | 36 a 5 | 34 a 5 | 34 a 6 |
+| Passagem Franca do Piauí | 30 a 3 | 30 a 4 | 30 a 4 |
+| Pau d'Arco do Piauí | 31 a 3 | 30 a 4 | 30 a 5 |
+| Pavussu |  |  | 31 a 36 |
+| Pedro II |  | 34 a 1 | 33 a 4 |
+| Picos |  |  | 36 a 1 |
+| Pimenteiras |  |  | 32 a 1 |
+| Pio IX |  |  | 36 a 1 |
+| Piracuruca | 34 a 4 | 33 a 5 | 33 a 6 |
+| Piripiri | 35 a 2 | 33 a 4 | 33 a 5 |
+| Porto | 32 a 6 | 31 a 7 | 31 a 8 |
+| Porto Alegre do Piauí | 28 a 3 | 28 a 4 | 28 a 5 |
+| Prata do Piauí | 30 a 3 | 30 a 3 | 30 a 4 |
+| Redenção do Gurguéia |  | 28 a 35 | 28 a 36 |
+| Regeneração | 30 a 1 | 30 a 3 | 29 a 4 |
+| Riacho Frio | 31 a 32 | 28 a 36 | 28 a 1 |
+| Ribeiro Gonçalves | 28 a 2 | 28 a 3 | 28 a 4 |
+| Rio Grande do Piauí |  |  | 31 a 35 |
+| Santa Cruz do Piauí |  |  | 33 a 1 |
+| Santa Cruz dos Milagres |  | 32 a 36 | 31 a 3 |
+| Santa Filomena | 28 a 2 | 28 a 3 | 28 a 4 |
+| Santa Luz |  | 33 a 35 | 31 a 36 |
+| Santa Rosa do Piauí |  | 32 a 34 | 30 a 36 |
+| Santo Antônio dos Milagres | 31 a 3 | 30 a 3 | 29 a 4 |
+| São Félix do Piauí | 32 a 36 | 31 a 3 | 30 a 4 |
+| São Francisco do Piauí |  | 32 a 34 | 31 a 36 |
+| São Gonçalo do Gurguéia | 28 a 36 | 28 a 1 | 28 a 3 |
+| São Gonçalo do Piauí | 31 a 3 | 30 a 3 | 29 a 4 |
+| São João da Canabrava |  |  | 33 a 35 |
+| São João da Fronteira | 35 a 3 | 34 a 4 | 33 a 5 |
+| São João da Serra |  | 32 a 1 | 31 a 3 |
+| São João da Varjota |  |  | 33 a 1 |
+| São João do Arraial | 32 a 6 | 31 a 7 | 31 a 8 |
+| São José do Divino | 33 a 5 | 32 a 6 | 32 a 7 |
+| São José do Peixe |  |  | 32 a 34 |
+| São Miguel da Baixa Grande | 30 a 3 | 30 a 3 | 30 a 4 |
+| São Miguel do Tapuio | 35 a 36 | 32 a 36 | 31 a 3 |
+| São Pedro do Piauí | 30 a 3 | 30 a 4 | 29 a 5 |
+| Sebastião Barros | 28 a 34 | 28 a 36 | 28 a 2 |
+| Sebastião Leal | 28 a 2 | 28 a 3 | 28 a 5 |
+| Sigefredo Pacheco | 35 a 1 | 32 a 3 | 32 a 4 |
+| Tanque do Piauí |  | 31 a 36 | 30 a 1 |
+| Teresina | 30 a 4 | 30 a 5 | 30 a 6 |
+| União | 31 a 5 | 30 a 6 | 30 a 7 |
+| Uruçuí | 28 a 2 | 28 a 3 | 28 a 5 |
+| Valença do Piauí |  | 31 a 35 | 30 a 1 |
+| Várzea Grande |  | 30 a 36 | 30 a 1 |
+| Wall Ferraz |  |  | 33 a 1 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Agricolândia</p></td><td><p>30 a 2</p></td><td><p>29 a 3</p></td><td><p>29 a 3</p></td></tr><tr><td><p>Água Branca</p></td><td><p>30 a 2</p></td><td><p>29 a 2</p></td><td><p>29 a 3</p></td></tr><tr><td><p>Alto Longá</p></td><td><p>32 a 2</p></td><td><p>30 a 3</p></td><td><p>30 a 4</p></td></tr><tr><td><p>Altos</p></td><td><p>30 a 2</p></td><td><p>30 a 3</p></td><td><p>29 a 4</p></td></tr><tr><td><p>Alvorada do Gurguéia</p></td><td></td><td><p>31 a 34</p></td><td><p>30 a 35</p></td></tr><tr><td><p>Amarante</p></td><td><p>29 a 2</p></td><td><p>29 a 3</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Angical do Piauí</p></td><td><p>30 a 2</p></td><td><p>29 a 3</p></td><td><p>28 a 3</p></td></tr><tr><td><p>Antônio Almeida</p></td><td><p>28 a 1</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td></tr><tr><td><p>Aroazes</p></td><td></td><td></td><td><p>31 a 1</p></td></tr><tr><td><p>Arraial</p></td><td></td><td><p>31 a 35</p></td><td><p>30 a 1</p></td></tr><tr><td><p>Assunção do Piauí</p></td><td></td><td></td><td><p>34 a 36</p></td></tr><tr><td><p>Avelino Lopes</p></td><td></td><td><p>28 a 35</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Baixa Grande do Ribeiro</p></td><td><p>28 a 2</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td></tr><tr><td><p>Barra d'Alcântara</p></td><td></td><td><p>31 a 33</p></td><td><p>30 a 36</p></td></tr><tr><td><p>Barras</p></td><td><p>32 a 5</p></td><td><p>30 a 6</p></td><td><p>30 a 7</p></td></tr><tr><td><p>Barreiras do Piauí</p></td><td><p>28 a 35</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Barro Duro</p></td><td><p>30 a 1</p></td><td><p>29 a 2</p></td><td><p>29 a 3</p></td></tr><tr><td><p>Batalha</p></td><td><p>32 a 4</p></td><td><p>31 a 5</p></td><td><p>31 a 6</p></td></tr><tr><td><p>Beneditinos</p></td><td><p>30 a 2</p></td><td><p>29 a 4</p></td><td><p>29 a 4</p></td></tr><tr><td><p>Bertolínia</p></td><td></td><td><p>29 a 35</p></td><td><p>28 a 1</p></td></tr><tr><td><p>Boa Hora</p></td><td><p>33 a 2</p></td><td><p>32 a 4</p></td><td><p>31 a 5</p></td></tr><tr><td><p>Bom Jesus</p></td><td></td><td><p>28 a 34</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bom Princípio do Piauí</p></td><td><p>1 a 2</p></td><td><p>34 a 4</p></td><td><p>34 a 4</p></td></tr><tr><td><p>Boqueirão do Piauí</p></td><td><p>32 a 1</p></td><td><p>31 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Brasileira</p></td><td><p>34 a 36</p></td><td><p>33 a 3</p></td><td><p>32 a 4</p></td></tr><tr><td><p>Buriti dos Lopes</p></td><td><p>34 a 4</p></td><td><p>34 a 5</p></td><td><p>33 a 6</p></td></tr><tr><td><p>Buriti dos Montes</p></td><td></td><td></td><td><p>34 a 1</p></td></tr><tr><td><p>Cabeceiras do Piauí</p></td><td><p>32 a 4</p></td><td><p>30 a 5</p></td><td><p>30 a 6</p></td></tr><tr><td><p>Cajazeiras do Piauí</p></td><td></td><td><p>32 a 34</p></td><td><p>30 a 36</p></td></tr><tr><td><p>Cajueiro da Praia</p></td><td><p>35 a 2</p></td><td><p>34 a 4</p></td><td><p>34 a 4</p></td></tr><tr><td><p>Campo Largo do Piauí</p></td><td><p>32 a 5</p></td><td><p>31 a 6</p></td><td><p>30 a 7</p></td></tr><tr><td><p>Campo Maior</p></td><td><p>32 a 2</p></td><td><p>30 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Canavieira</p></td><td><p>30 a 1</p></td><td><p>28 a 1</p></td><td><p>28 a 3</p></td></tr><tr><td><p>Canto do Buriti</p></td><td></td><td></td><td><p>32 a 34</p></td></tr><tr><td><p>Capitão de Campos</p></td><td><p>34 a 36</p></td><td><p>33 a 2</p></td><td><p>32 a 4</p></td></tr><tr><td><p>Caraúbas do Piauí</p></td><td><p>34 a 3</p></td><td><p>32 a 4</p></td><td><p>31 a 6</p></td></tr><tr><td><p>Castelo do Piauí</p></td><td></td><td><p>35 a 1</p></td><td><p>32 a 2</p></td></tr><tr><td><p>Caxingó</p></td><td><p>34 a 3</p></td><td><p>33 a 5</p></td><td><p>32 a 6</p></td></tr><tr><td><p>Cocal</p></td><td><p>35 a 2</p></td><td><p>34 a 4</p></td><td><p>34 a 5</p></td></tr><tr><td><p>Cocal de Telha</p></td><td><p>34 a 36</p></td><td><p>32 a 3</p></td><td><p>31 a 4</p></td></tr><tr><td><p>Cocal dos Alves</p></td><td><p>35 a 2</p></td><td><p>34 a 4</p></td><td><p>33 a 5</p></td></tr><tr><td><p>Coivaras</p></td><td><p>32 a 2</p></td><td><p>30 a 3</p></td><td><p>30 a 4</p></td></tr><tr><td><p>Colônia do Gurguéia</p></td><td></td><td></td><td><p>31 a 34</p></td></tr><tr><td><p>Colônia do Piauí</p></td><td></td><td></td><td><p>32 a 34</p></td></tr><tr><td><p>Corrente</p></td><td><p>28 a 35</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Cristalândia do Piauí</p></td><td><p>28 a 34</p></td><td><p>28 a 36</p></td><td><p>28 a 1</p></td></tr><tr><td><p>Cristino Castro</p></td><td></td><td></td><td><p>31 a 34</p></td></tr><tr><td><p>Curimatá</p></td><td></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Currais</p></td><td></td><td><p>30 a 34</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Curralinhos</p></td><td><p>30 a 2</p></td><td><p>29 a 3</p></td><td><p>29 a 4</p></td></tr><tr><td><p>Demerval Lobão</p></td><td><p>30 a 2</p></td><td><p>30 a 3</p></td><td><p>29 a 4</p></td></tr><tr><td><p>Domingos Mourão</p></td><td></td><td><p>34 a 36</p></td><td><p>33 a 3</p></td></tr><tr><td><p>Elesbão Veloso</p></td><td><p>32 a 34</p></td><td><p>30 a 1</p></td><td><p>30 a 2</p></td></tr><tr><td><p>Eliseu Martins</p></td><td></td><td></td><td><p>30 a 34</p></td></tr><tr><td><p>Esperantina</p></td><td><p>32 a 4</p></td><td><p>31 a 6</p></td><td><p>31 a 7</p></td></tr><tr><td><p>Floriano</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Francinópolis</p></td><td></td><td><p>31 a 35</p></td><td><p>30 a 36</p></td></tr><tr><td><p>Francisco Ayres</p></td><td></td><td><p>30 a 1</p></td><td><p>29 a 2</p></td></tr><tr><td><p>Gilbués</p></td><td><p>28 a 35</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Guadalupe</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Guaribas</p></td><td></td><td></td><td><p>31 a 34</p></td></tr><tr><td><p>Hugo Napoleão</p></td><td><p>30 a 1</p></td><td><p>29 a 2</p></td><td><p>29 a 3</p></td></tr><tr><td><p>Ilha Grande</p></td><td></td><td><p>34 a 4</p></td><td><p>34 a 5</p></td></tr><tr><td><p>Inhuma</p></td><td></td><td></td><td><p>31 a 34</p></td></tr><tr><td><p>Ipiranga do Piauí</p></td><td></td><td></td><td><p>32 a 33</p></td></tr><tr><td><p>Itaueira</p></td><td></td><td><p>28 a 34</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jardim do Mulato</p></td><td><p>30 a 1</p></td><td><p>29 a 2</p></td><td><p>29 a 3</p></td></tr><tr><td><p>Jatobá do Piauí</p></td><td><p>33 a 36</p></td><td><p>31 a 2</p></td><td><p>31 a 4</p></td></tr><tr><td><p>Jerumenha</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Joaquim Pires</p></td><td><p>32 a 5</p></td><td><p>31 a 6</p></td><td><p>31 a 7</p></td></tr><tr><td><p>Joca Marques</p></td><td><p>32 a 5</p></td><td><p>31 a 6</p></td><td><p>31 a 7</p></td></tr><tr><td><p>José de Freitas</p></td><td><p>32 a 3</p></td><td><p>30 a 4</p></td><td><p>30 a 4</p></td></tr><tr><td><p>Juazeiro do Piauí</p></td><td></td><td><p>34 a 36</p></td><td><p>32 a 2</p></td></tr><tr><td><p>Júlio Borges</p></td><td></td><td><p>28 a 35</p></td><td><p>28 a 1</p></td></tr><tr><td><p>Lagoa Alegre</p></td><td><p>32 a 4</p></td><td><p>30 a 5</p></td><td><p>30 a 6</p></td></tr><tr><td><p>Lagoa de São Francisco</p></td><td></td><td><p>33 a 36</p></td><td><p>33 a 3</p></td></tr><tr><td><p>Lagoa do Piauí</p></td><td><p>30 a 2</p></td><td><p>29 a 3</p></td><td><p>29 a 4</p></td></tr><tr><td><p>Lagoa do Sítio</p></td><td></td><td></td><td><p>31 a 35</p></td></tr><tr><td><p>Lagoinha do Piauí</p></td><td><p>30 a 1</p></td><td><p>29 a 2</p></td><td><p>29 a 3</p></td></tr><tr><td><p>Landri Sales</p></td><td><p>28 a 1</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Luís Correia</p></td><td><p>36 a 2</p></td><td><p>34 a 4</p></td><td><p>34 a 4</p></td></tr><tr><td><p>Luzilândia</p></td><td><p>32 a 5</p></td><td><p>31 a 6</p></td><td><p>31 a 7</p></td></tr><tr><td><p>Madeiro</p></td><td><p>32 a 5</p></td><td><p>31 a 7</p></td><td><p>31 a 7</p></td></tr><tr><td><p>Manoel Emídio</p></td><td></td><td><p>31 a 34</p></td><td><p>30 a 36</p></td></tr><tr><td><p>Marcos Parente</p></td><td><p>28 a 1</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Matias Olímpio</p></td><td><p>32 a 5</p></td><td><p>31 a 7</p></td><td><p>30 a 7</p></td></tr><tr><td><p>Miguel Alves</p></td><td><p>30 a 5</p></td><td><p>30 a 6</p></td><td><p>30 a 7</p></td></tr><tr><td><p>Miguel Leão</p></td><td><p>30 a 2</p></td><td><p>29 a 3</p></td><td><p>29 a 4</p></td></tr><tr><td><p>Milton Brandão</p></td><td></td><td><p>33 a 36</p></td><td><p>32 a 3</p></td></tr><tr><td><p>Monsenhor Gil</p></td><td><p>30 a 2</p></td><td><p>29 a 3</p></td><td><p>29 a 4</p></td></tr><tr><td><p>Monte Alegre do Piauí</p></td><td></td><td><p>28 a 35</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Morro Cabeça no Tempo</p></td><td></td><td></td><td><p>28 a 36</p></td></tr><tr><td><p>Morro do Chapéu do Piauí</p></td><td><p>32 a 5</p></td><td><p>31 a 6</p></td><td><p>31 a 7</p></td></tr><tr><td><p>Murici dos Portelas</p></td><td><p>33 a 4</p></td><td><p>32 a 5</p></td><td><p>32 a 6</p></td></tr><tr><td><p>Nazaré do Piauí</p></td><td></td><td><p>32 a 34</p></td><td><p>30 a 36</p></td></tr><tr><td><p>Nossa Senhora de Nazaré</p></td><td><p>32 a 1</p></td><td><p>30 a 4</p></td><td><p>30 a 5</p></td></tr><tr><td><p>Nossa Senhora dos Remédios</p></td><td><p>32 a 5</p></td><td><p>31 a 6</p></td><td><p>30 a 7</p></td></tr><tr><td><p>Novo Oriente do Piauí</p></td><td></td><td></td><td><p>31 a 35</p></td></tr><tr><td><p>Novo Santo Antônio</p></td><td></td><td><p>32 a 1</p></td><td><p>31 a 2</p></td></tr><tr><td><p>Oeiras</p></td><td></td><td><p>32 a 33</p></td><td><p>30 a 35</p></td></tr><tr><td><p>Olho d'Água do Piauí</p></td><td><p>30 a 1</p></td><td><p>29 a 2</p></td><td><p>29 a 3</p></td></tr><tr><td><p>Palmeira do Piauí</p></td><td></td><td><p>31 a 34</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Palmeirais</p></td><td><p>29 a 2</p></td><td><p>29 a 3</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Parnaguá</p></td><td><p>28 a 34</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td></tr><tr><td><p>Parnaíba</p></td><td><p>1 a 2</p></td><td><p>34 a 4</p></td><td><p>34 a 5</p></td></tr><tr><td><p>Passagem Franca do Piauí</p></td><td><p>30 a 2</p></td><td><p>29 a 3</p></td><td><p>29 a 3</p></td></tr><tr><td><p>Pau d'Arco do Piauí</p></td><td><p>30 a 2</p></td><td><p>30 a 3</p></td><td><p>29 a 4</p></td></tr><tr><td><p>Pavussu</p></td><td></td><td></td><td><p>30 a 34</p></td></tr><tr><td><p>Pedro II</p></td><td></td><td><p>33 a 36</p></td><td><p>33 a 3</p></td></tr><tr><td><p>Pimenteiras</p></td><td></td><td></td><td><p>33 a 35</p></td></tr><tr><td><p>Piracuruca</p></td><td><p>34 a 3</p></td><td><p>33 a 4</p></td><td><p>32 a 5</p></td></tr><tr><td><p>Piripiri</p></td><td><p>35 a 36</p></td><td><p>33 a 3</p></td><td><p>32 a 4</p></td></tr><tr><td><p>Porto</p></td><td><p>32 a 5</p></td><td><p>30 a 6</p></td><td><p>30 a 7</p></td></tr><tr><td><p>Porto Alegre do Piauí</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Prata do Piauí</p></td><td><p>31 a 2</p></td><td><p>29 a 3</p></td><td><p>29 a 3</p></td></tr><tr><td><p>Redenção do Gurguéia</p></td><td></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Regeneração</p></td><td><p>30 a 36</p></td><td><p>29 a 2</p></td><td><p>29 a 3</p></td></tr><tr><td><p>Riacho Frio</p></td><td></td><td><p>28 a 35</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeiro Gonçalves</p></td><td><p>28 a 2</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td></tr><tr><td><p>Santa Cruz do Piauí</p></td><td></td><td></td><td><p>36 a 1</p></td></tr><tr><td><p>Santa Cruz dos Milagres</p></td><td></td><td></td><td><p>30 a 2</p></td></tr><tr><td><p>Santa Filomena</p></td><td><p>28 a 2</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td></tr><tr><td><p>Santa Luz</p></td><td></td><td></td><td><p>30 a 35</p></td></tr><tr><td><p>Santa Rosa do Piauí</p></td><td></td><td></td><td><p>31 a 35</p></td></tr><tr><td><p>Santo Antônio dos Milagres</p></td><td><p>30 a 2</p></td><td><p>29 a 3</p></td><td><p>29 a 3</p></td></tr><tr><td><p>São Félix do Piauí</p></td><td></td><td><p>30 a 1</p></td><td><p>30 a 3</p></td></tr><tr><td><p>São Francisco do Piauí</p></td><td></td><td></td><td><p>30 a 35</p></td></tr><tr><td><p>São Gonçalo do Gurguéia</p></td><td><p>28 a 35</p></td><td><p>28 a 36</p></td><td><p>28 a 2</p></td></tr><tr><td><p>São Gonçalo do Piauí</p></td><td><p>30 a 2</p></td><td><p>29 a 2</p></td><td><p>29 a 3</p></td></tr><tr><td><p>São João da Fronteira</p></td><td><p>35 a 36</p></td><td><p>34 a 3</p></td><td><p>33 a 4</p></td></tr><tr><td><p>São João da Serra</p></td><td></td><td></td><td><p>31 a 1</p></td></tr><tr><td><p>São João da Varjota</p></td><td></td><td></td><td><p>32 a 33</p></td></tr><tr><td><p>São João do Arraial</p></td><td><p>32 a 5</p></td><td><p>31 a 6</p></td><td><p>31 a 7</p></td></tr><tr><td><p>São José do Divino</p></td><td><p>33 a 3</p></td><td><p>31 a 5</p></td><td><p>31 a 6</p></td></tr><tr><td><p>São José do Peixe</p></td><td></td><td></td><td><p>32 a 33</p></td></tr><tr><td><p>São Miguel da Baixa Grande</p></td><td><p>31 a 2</p></td><td><p>29 a 3</p></td><td><p>29 a 3</p></td></tr><tr><td><p>São Miguel do Tapuio</p></td><td></td><td></td><td><p>31 a 36</p></td></tr><tr><td><p>São Pedro do Piauí</p></td><td><p>30 a 2</p></td><td><p>29 a 3</p></td><td><p>29 a 3</p></td></tr><tr><td><p>Sebastião Barros</p></td><td><p>28 a 33</p></td><td><p>28 a 36</p></td><td><p>28 a 1</p></td></tr><tr><td><p>Sebastião Leal</p></td><td><p>28 a 1</p></td><td><p>28 a 2</p></td><td><p>28 a 4</p></td></tr><tr><td><p>Sigefredo Pacheco</p></td><td></td><td><p>32 a 1</p></td><td><p>31 a 3</p></td></tr><tr><td><p>Tanque do Piauí</p></td><td></td><td><p>31 a 34</p></td><td><p>30 a 36</p></td></tr><tr><td><p>Teresina</p></td><td><p>30 a 3</p></td><td><p>29 a 4</p></td><td><p>29 a 5</p></td></tr><tr><td><p>União</p></td><td><p>30 a 4</p></td><td><p>30 a 5</p></td><td><p>30 a 6</p></td></tr><tr><td><p>Uruçuí</p></td><td><p>28 a 2</p></td><td><p>28 a 2</p></td><td><p>28 a 3</p></td></tr><tr><td><p>Valença do Piauí</p></td><td></td><td><p>30 a 34</p></td><td><p>30 a 36</p></td></tr><tr><td><p>Várzea Grande</p></td><td></td><td><p>31 a 35</p></td><td><p>30 a 36</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Agricolândia | 30 a 2 | 29 a 3 | 29 a 3 |
+| Água Branca | 30 a 2 | 29 a 2 | 29 a 3 |
+| Alto Longá | 32 a 2 | 30 a 3 | 30 a 4 |
+| Altos | 30 a 2 | 30 a 3 | 29 a 4 |
+| Alvorada do Gurguéia |  | 31 a 34 | 30 a 35 |
+| Amarante | 29 a 2 | 29 a 3 | 28 a 4 |
+| Angical do Piauí | 30 a 2 | 29 a 3 | 28 a 3 |
+| Antônio Almeida | 28 a 1 | 28 a 2 | 28 a 3 |
+| Aroazes |  |  | 31 a 1 |
+| Arraial |  | 31 a 35 | 30 a 1 |
+| Assunção do Piauí |  |  | 34 a 36 |
+| Avelino Lopes |  | 28 a 35 | 28 a 36 |
+| Baixa Grande do Ribeiro | 28 a 2 | 28 a 2 | 28 a 3 |
+| Barra d'Alcântara |  | 31 a 33 | 30 a 36 |
+| Barras | 32 a 5 | 30 a 6 | 30 a 7 |
+| Barreiras do Piauí | 28 a 35 | 28 a 36 | 28 a 2 |
+| Barro Duro | 30 a 1 | 29 a 2 | 29 a 3 |
+| Batalha | 32 a 4 | 31 a 5 | 31 a 6 |
+| Beneditinos | 30 a 2 | 29 a 4 | 29 a 4 |
+| Bertolínia |  | 29 a 35 | 28 a 1 |
+| Boa Hora | 33 a 2 | 32 a 4 | 31 a 5 |
+| Bom Jesus |  | 28 a 34 | 28 a 36 |
+| Bom Princípio do Piauí | 1 a 2 | 34 a 4 | 34 a 4 |
+| Boqueirão do Piauí | 32 a 1 | 31 a 4 | 30 a 5 |
+| Brasileira | 34 a 36 | 33 a 3 | 32 a 4 |
+| Buriti dos Lopes | 34 a 4 | 34 a 5 | 33 a 6 |
+| Buriti dos Montes |  |  | 34 a 1 |
+| Cabeceiras do Piauí | 32 a 4 | 30 a 5 | 30 a 6 |
+| Cajazeiras do Piauí |  | 32 a 34 | 30 a 36 |
+| Cajueiro da Praia | 35 a 2 | 34 a 4 | 34 a 4 |
+| Campo Largo do Piauí | 32 a 5 | 31 a 6 | 30 a 7 |
+| Campo Maior | 32 a 2 | 30 a 4 | 30 a 5 |
+| Canavieira | 30 a 1 | 28 a 1 | 28 a 3 |
+| Canto do Buriti |  |  | 32 a 34 |
+| Capitão de Campos | 34 a 36 | 33 a 2 | 32 a 4 |
+| Caraúbas do Piauí | 34 a 3 | 32 a 4 | 31 a 6 |
+| Castelo do Piauí |  | 35 a 1 | 32 a 2 |
+| Caxingó | 34 a 3 | 33 a 5 | 32 a 6 |
+| Cocal | 35 a 2 | 34 a 4 | 34 a 5 |
+| Cocal de Telha | 34 a 36 | 32 a 3 | 31 a 4 |
+| Cocal dos Alves | 35 a 2 | 34 a 4 | 33 a 5 |
+| Coivaras | 32 a 2 | 30 a 3 | 30 a 4 |
+| Colônia do Gurguéia |  |  | 31 a 34 |
+| Colônia do Piauí |  |  | 32 a 34 |
+| Corrente | 28 a 35 | 28 a 36 | 28 a 2 |
+| Cristalândia do Piauí | 28 a 34 | 28 a 36 | 28 a 1 |
+| Cristino Castro |  |  | 31 a 34 |
+| Curimatá |  | 28 a 35 | 28 a 35 |
+| Currais |  | 30 a 34 | 28 a 36 |
+| Curralinhos | 30 a 2 | 29 a 3 | 29 a 4 |
+| Demerval Lobão | 30 a 2 | 30 a 3 | 29 a 4 |
+| Domingos Mourão |  | 34 a 36 | 33 a 3 |
+| Elesbão Veloso | 32 a 34 | 30 a 1 | 30 a 2 |
+| Eliseu Martins |  |  | 30 a 34 |
+| Esperantina | 32 a 4 | 31 a 6 | 31 a 7 |
+| Floriano | 28 a 2 | 28 a 3 | 28 a 4 |
+| Francinópolis |  | 31 a 35 | 30 a 36 |
+| Francisco Ayres |  | 30 a 1 | 29 a 2 |
+| Gilbués | 28 a 35 | 28 a 36 | 28 a 2 |
+| Guadalupe | 28 a 2 | 28 a 3 | 28 a 4 |
+| Guaribas |  |  | 31 a 34 |
+| Hugo Napoleão | 30 a 1 | 29 a 2 | 29 a 3 |
+| Ilha Grande |  | 34 a 4 | 34 a 5 |
+| Inhuma |  |  | 31 a 34 |
+| Ipiranga do Piauí |  |  | 32 a 33 |
+| Itaueira |  | 28 a 34 | 28 a 36 |
+| Jardim do Mulato | 30 a 1 | 29 a 2 | 29 a 3 |
+| Jatobá do Piauí | 33 a 36 | 31 a 2 | 31 a 4 |
+| Jerumenha | 28 a 2 | 28 a 3 | 28 a 4 |
+| Joaquim Pires | 32 a 5 | 31 a 6 | 31 a 7 |
+| Joca Marques | 32 a 5 | 31 a 6 | 31 a 7 |
+| José de Freitas | 32 a 3 | 30 a 4 | 30 a 4 |
+| Juazeiro do Piauí |  | 34 a 36 | 32 a 2 |
+| Júlio Borges |  | 28 a 35 | 28 a 1 |
+| Lagoa Alegre | 32 a 4 | 30 a 5 | 30 a 6 |
+| Lagoa de São Francisco |  | 33 a 36 | 33 a 3 |
+| Lagoa do Piauí | 30 a 2 | 29 a 3 | 29 a 4 |
+| Lagoa do Sítio |  |  | 31 a 35 |
+| Lagoinha do Piauí | 30 a 1 | 29 a 2 | 29 a 3 |
+| Landri Sales | 28 a 1 | 28 a 3 | 28 a 4 |
+| Luís Correia | 36 a 2 | 34 a 4 | 34 a 4 |
+| Luzilândia | 32 a 5 | 31 a 6 | 31 a 7 |
+| Madeiro | 32 a 5 | 31 a 7 | 31 a 7 |
+| Manoel Emídio |  | 31 a 34 | 30 a 36 |
+| Marcos Parente | 28 a 1 | 28 a 3 | 28 a 4 |
+| Matias Olímpio | 32 a 5 | 31 a 7 | 30 a 7 |
+| Miguel Alves | 30 a 5 | 30 a 6 | 30 a 7 |
+| Miguel Leão | 30 a 2 | 29 a 3 | 29 a 4 |
+| Milton Brandão |  | 33 a 36 | 32 a 3 |
+| Monsenhor Gil | 30 a 2 | 29 a 3 | 29 a 4 |
+| Monte Alegre do Piauí |  | 28 a 35 | 28 a 36 |
+| Morro Cabeça no Tempo |  |  | 28 a 36 |
+| Morro do Chapéu do Piauí | 32 a 5 | 31 a 6 | 31 a 7 |
+| Murici dos Portelas | 33 a 4 | 32 a 5 | 32 a 6 |
+| Nazaré do Piauí |  | 32 a 34 | 30 a 36 |
+| Nossa Senhora de Nazaré | 32 a 1 | 30 a 4 | 30 a 5 |
+| Nossa Senhora dos Remédios | 32 a 5 | 31 a 6 | 30 a 7 |
+| Novo Oriente do Piauí |  |  | 31 a 35 |
+| Novo Santo Antônio |  | 32 a 1 | 31 a 2 |
+| Oeiras |  | 32 a 33 | 30 a 35 |
+| Olho d'Água do Piauí | 30 a 1 | 29 a 2 | 29 a 3 |
+| Palmeira do Piauí |  | 31 a 34 | 28 a 36 |
+| Palmeirais | 29 a 2 | 29 a 3 | 28 a 4 |
+| Parnaguá | 28 a 34 | 28 a 36 | 28 a 2 |
+| Parnaíba | 1 a 2 | 34 a 4 | 34 a 5 |
+| Passagem Franca do Piauí | 30 a 2 | 29 a 3 | 29 a 3 |
+| Pau d'Arco do Piauí | 30 a 2 | 30 a 3 | 29 a 4 |
+| Pavussu |  |  | 30 a 34 |
+| Pedro II |  | 33 a 36 | 33 a 3 |
+| Pimenteiras |  |  | 33 a 35 |
+| Piracuruca | 34 a 3 | 33 a 4 | 32 a 5 |
+| Piripiri | 35 a 36 | 33 a 3 | 32 a 4 |
+| Porto | 32 a 5 | 30 a 6 | 30 a 7 |
+| Porto Alegre do Piauí | 28 a 2 | 28 a 3 | 28 a 4 |
+| Prata do Piauí | 31 a 2 | 29 a 3 | 29 a 3 |
+| Redenção do Gurguéia |  | 28 a 36 | 28 a 36 |
+| Regeneração | 30 a 36 | 29 a 2 | 29 a 3 |
+| Riacho Frio |  | 28 a 35 | 28 a 36 |
+| Ribeiro Gonçalves | 28 a 2 | 28 a 2 | 28 a 3 |
+| Santa Cruz do Piauí |  |  | 36 a 1 |
+| Santa Cruz dos Milagres |  |  | 30 a 2 |
+| Santa Filomena | 28 a 2 | 28 a 2 | 28 a 3 |
+| Santa Luz |  |  | 30 a 35 |
+| Santa Rosa do Piauí |  |  | 31 a 35 |
+| Santo Antônio dos Milagres | 30 a 2 | 29 a 3 | 29 a 3 |
+| São Félix do Piauí |  | 30 a 1 | 30 a 3 |
+| São Francisco do Piauí |  |  | 30 a 35 |
+| São Gonçalo do Gurguéia | 28 a 35 | 28 a 36 | 28 a 2 |
+| São Gonçalo do Piauí | 30 a 2 | 29 a 2 | 29 a 3 |
+| São João da Fronteira | 35 a 36 | 34 a 3 | 33 a 4 |
+| São João da Serra |  |  | 31 a 1 |
+| São João da Varjota |  |  | 32 a 33 |
+| São João do Arraial | 32 a 5 | 31 a 6 | 31 a 7 |
+| São José do Divino | 33 a 3 | 31 a 5 | 31 a 6 |
+| São José do Peixe |  |  | 32 a 33 |
+| São Miguel da Baixa Grande | 31 a 2 | 29 a 3 | 29 a 3 |
+| São Miguel do Tapuio |  |  | 31 a 36 |
+| São Pedro do Piauí | 30 a 2 | 29 a 3 | 29 a 3 |
+| Sebastião Barros | 28 a 33 | 28 a 36 | 28 a 1 |
+| Sebastião Leal | 28 a 1 | 28 a 2 | 28 a 4 |
+| Sigefredo Pacheco |  | 32 a 1 | 31 a 3 |
+| Tanque do Piauí |  | 31 a 34 | 30 a 36 |
+| Teresina | 30 a 3 | 29 a 4 | 29 a 5 |
+| União | 30 a 4 | 30 a 5 | 30 a 6 |
+| Uruçuí | 28 a 2 | 28 a 2 | 28 a 3 |
+| Valença do Piauí |  | 30 a 34 | 30 a 36 |
+| Várzea Grande |  | 31 a 35 | 30 a 36 |

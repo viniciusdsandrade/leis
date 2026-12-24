@@ -33,4 +33,8 @@ Wilson Diniz Wellisch
 
 ## ANEXO I — RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>FORMIGA</p></td>      <td rowspan="1" colspan="1"><p>33 (trinta e três)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R05101</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>PARÁ DE MINAS</p></td>      <td rowspan="1" colspan="1"><p>44 (quarenta e quatro)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>Petição (6118839)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>ARCOVERDE</p></td>      <td rowspan="1" colspan="1"><p>30 (trinta)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>Petição (6118878)</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| MG | FORMIGA | 33 (trinta e três) | Primário | SEQ-R05101 |
+| MG | PARÁ DE MINAS | 44 (quarenta e quatro) | Primário | Petição (6118839) |
+| PE | ARCOVERDE | 30 (trinta) | Primário | Petição (6118878) |

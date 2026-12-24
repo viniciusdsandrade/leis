@@ -37,7 +37,13 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL: Fundação de Hematologia e Hemoterapia de Pernambuco - HEMOPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 10.564.953/0001-36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0000809</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Joaquim Nabuco, nº 171, Bairro: Graças, Recife/PE, CEP: 52.010-300</p></td>     </tr>    </tbody>   </table>
+RAZÃO SOCIAL: Fundação de Hematologia e Hemoterapia de Pernambuco - HEMOPE
+
+II - CNPJ: 10.564.953/0001-36
+
+III - CNES: 0000809
+
+IV - Endereço: Rua Joaquim Nabuco, nº 171, Bairro: Graças, Recife/PE, CEP: 52.010-300
 
 **Art. 2º** A renovação de autorização e habilitações concedidas por meio desta Portaria terão validade de 4 (quatro) anos, renováveis por períodos iguais e sucessivos.
 

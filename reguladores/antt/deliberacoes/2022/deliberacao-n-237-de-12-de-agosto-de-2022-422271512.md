@@ -29,4 +29,1012 @@ Diretor-Geral
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>LICENÇAS ORIGINÁRIAS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TNT MERCÚRIO CARGAS E ENCOMENDAS EXPRESSAS LTDA</p><p>Código: 9</p><p>Destino: Peru</p><p>Licença Originária: 4322/10</p><p>Data de emissão: 13/08/2020</p><p>Prazo de 300 dias: 09/06/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TCM - LOGÍSTICA, TRANSPORTES &amp; ARMAZÉNS GERAIS LTDA</p><p>Código: 637</p><p>Destino: Argentina</p><p>Licença Originária: 6726/21</p><p>Data de emissão: 16/04/2021</p><p>Prazo de 300 dias: 10/02/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TCM - LOGÍSTICA, TRANSPORTES &amp; ARMAZÉNS GERAIS LTDA</p><p>Código: 637</p><p>Destino: Bolívia</p><p>Licença Originária: 6727/21</p><p>Data de emissão: 16/04/2021</p><p>Prazo de 300 dias: 10/02/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TCM - LOGÍSTICA, TRANSPORTES &amp; ARMAZÉNS GERAIS LTDA</p><p>Código: 637</p><p>Destino: Chile</p><p>Licença Originária: 6728/21</p><p>Data de emissão: 16/04/2021</p><p>Prazo de 300 dias: 10/02/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TCM - LOGÍSTICA, TRANSPORTES &amp; ARMAZÉNS GERAIS LTDA</p><p>Código: 637</p><p>Destino: Paraguai</p><p>Licença Originária: 6729/21</p><p>Data de emissão: 16/04/2021</p><p>Prazo de 300 dias: 10/02/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TCM - LOGÍSTICA, TRANSPORTES &amp; ARMAZÉNS GERAIS LTDA</p><p>Código: 637</p><p>Destino: Uruguai</p><p>Licença Originária: 6730/21</p><p>Data de emissão: 16/04/2021</p><p>Prazo de 300 dias: 10/02/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSPORTES FROLI LTDA</p><p>Código: 1081</p><p>Destino: Peru</p><p>Licença Originária: 4393/11</p><p>Data de emissão: 16/03/2021</p><p>Prazo de 300 dias: 10/01/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSPORTES SILVIO LTDA</p><p>Código: 2531</p><p>Destino: Bolívia</p><p>Licença Originária: 6787/21</p><p>Data de emissão: 23/07/2021</p><p>Prazo de 300 dias: 19/05/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSPORTES AZZOLINI LTDA</p><p>Código: 3424</p><p>Destino: Paraguai</p><p>Licença Originária: 6814/21</p><p>Data de emissão: 12/08/2021</p><p>Prazo de 300 dias: 08/06/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANS KOTHE TRANSPORTES RODOVIÁRIOS S.A.</p><p>Código: 3676</p><p>Destino: Bolívia</p><p>Licença Originária: 6644/20</p><p>Data de emissão: 17/12/2020</p><p>Prazo de 300 dias: 13/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: GLOBOAVES SÃO PAULO AGROAVICOLA LTDA - EM RECUPERAÇÃO JUDICIAL</p><p>Código: 3704</p><p>Destino: Peru</p><p>Licença Originária: 6709/21</p><p>Data de emissão: 24/03/2021</p><p>Prazo de 300 dias: 18/01/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSTASSI LTDA</p><p>Código: 3933</p><p>Destino: Argentina</p><p>Licença Originária: 4254/10</p><p>Data de emissão: 07/07/2021</p><p>Prazo de 300 dias: 03/05/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSTASSI LTDA</p><p>Código: 3933</p><p>Destino: Paraguai</p><p>Licença Originária: 4255/10</p><p>Data de emissão: 07/07/2021</p><p>Prazo de 300 dias: 03/05/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: VITRASA TRANSPORTES LTDA</p><p>Código: 4008</p><p>Destino: Bolívia</p><p>Licença Originária: 4346/10</p><p>Data de emissão: 05/01/2021</p><p>Prazo de 300 dias: 01/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSMAAS TRANSPORTES NACIONAIS E INTERNACIONAIS LTDA</p><p>Código: 4100</p><p>Destino: Paraguai</p><p>Licença Originária: 4644/12</p><p>Data de emissão: 18/03/2021</p><p>Prazo de 300 dias: 12/01/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TAPECARIA VIP COURO LTDA</p><p>Código: 4409</p><p>Destino: Bolívia</p><p>Licença Originária: 6810/21</p><p>Data de emissão: 10/08/2021</p><p>Prazo de 300 dias: 06/06/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: PLATAFORMA TRANSPORTES E ARMAZENAGENS S.A.</p><p>Código: 5010</p><p>Destino: Uruguai</p><p>Licença Originária: 6747/21</p><p>Data de emissão: 04/05/2021</p><p>Prazo de 300 dias: 28/02/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: BOZZI LOGÍSTICA E TRANSPORTE LTDA</p><p>Código: 5111</p><p>Destino: Paraguai</p><p>Licença Originária: 6576/20</p><p>Data de emissão: 03/09/2020</p><p>Prazo de 300 dias: 30/06/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: CESLOG - CESARI LOGÍSTICA LTDA</p><p>Código: 5168</p><p>Destino: Venezuela</p><p>Licença Originária: 6628/20</p><p>Data de emissão: 07/12/2020</p><p>Prazo de 300 dias: 03/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: DALANEMA TRANSPORTES DO BRASIL LTDA</p><p>Código: 5298</p><p>Destino: Paraguai</p><p>Licença Originária: 6724/21</p><p>Data de emissão: 16/04/2021</p><p>Prazo de 300 dias: 10/02/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: DALANEMA TRANSPORTES DO BRASIL LTDA</p><p>Código: 5298</p><p>Destino: Uruguai</p><p>Licença Originária: 6725/21</p><p>Data de emissão: 16/04/2021</p><p>Prazo de 300 dias: 10/02/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: OSSOVALE TRANSPORTES LTDA</p><p>Código: 7354</p><p>Destino: Argentina</p><p>Licença Originária: 6568/20</p><p>Data de emissão: 10/08/2020</p><p>Prazo de 300 dias: 06/06/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: DVM TRANSPORTES LTDA</p><p>Código: 8371</p><p>Destino: Bolívia</p><p>Licença Originária: 6670/21</p><p>Data de emissão: 25/01/2021</p><p>Prazo de 300 dias: 21/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: RODOMAIOR TRANSPORTES LTDA</p><p>Código: 8397</p><p>Destino: Argentina</p><p>Licença Originária: 6610/20</p><p>Data de emissão: 11/11/2020</p><p>Prazo de 300 dias: 07/09/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: RODOMAIOR TRANSPORTES LTDA</p><p>Código: 8397</p><p>Destino: Paraguai</p><p>Licença Originária: 6611/20</p><p>Data de emissão: 11/11/2020</p><p>Prazo de 300 dias: 07/09/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: RODOMAIOR TRANSPORTES LTDA</p><p>Código: 8397</p><p>Destino: Uruguai</p><p>Licença Originária: 6612/20</p><p>Data de emissão: 11/11/2020</p><p>Prazo de 300 dias: 07/09/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: SA DESPACHOS ADUANEIROS E TRANSPORTES LTDA</p><p>Código: 8402</p><p>Destino: Chile</p><p>Licença Originária: 6812/21</p><p>Data de emissão: 12/08/2021</p><p>Prazo de 300 dias: 08/06/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: SÉRGIO NAVA &amp; CIA LTDA</p><p>Código: 8408</p><p>Destino: Bolívia</p><p>Licença Originária: 6597/20</p><p>Data de emissão: 05/10/2020</p><p>Prazo de 300 dias: 01/08/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: SÉRGIO NAVA &amp; CIA LTDA</p><p>Código: 8408</p><p>Destino: Paraguai</p><p>Licença Originária: 6598/20</p><p>Data de emissão: 05/10/2020</p><p>Prazo de 300 dias: 01/08/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: MARIMEX DESPACHOS TRANSPORTES E SERVIÇOS LTDA</p><p>Código: 8517</p><p>Destino: Chile</p><p>Licença Originária: 6582/20</p><p>Data de emissão: 15/09/2020</p><p>Prazo de 300 dias: 12/07/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: MARIMEX DESPACHOS TRANSPORTES E SERVIÇOS LTDA</p><p>Código: 8517</p><p>Destino: Uruguai</p><p>Licença Originária: 6584/20</p><p>Data de emissão: 15/09/2020</p><p>Prazo de 300 dias: 12/07/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: S. J. A. MENDES PEIXARIA</p><p>Código: 8673</p><p>Destino: Uruguai</p><p>Licença Originária: 6595/20</p><p>Data de emissão: 28/09/2020</p><p>Prazo de 300 dias: 25/07/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSPORTADORA BARBARENSE LTDA</p><p>Código: 8728</p><p>Destino: Uruguai</p><p>Licença Originária: 6623/20</p><p>Data de emissão: 04/12/2020</p><p>Prazo de 300 dias: 30/09/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSPOLI TRANSPORTES EIRELI</p><p>Código: 8806</p><p>Destino: Paraguai</p><p>Licença Originária: 6567/20</p><p>Data de emissão: 13/08/2020</p><p>Prazo de 300 dias: 09/06/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: A C X DE OLIVEIRA TRANSPORTE RODOVIÁRIO INTERNACIONAL EIRELI</p><p>Código: 8813</p><p>Destino: Bolívia</p><p>Licença Originária: 6579/20</p><p>Data de emissão: 18/09/2020</p><p>Prazo de 300 dias: 15/07/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: PARIMA DISTRIBUIDORA LTDA</p><p>Código: 8815</p><p>Destino: Venezuela</p><p>Licença Originária: 6590/20</p><p>Data de emissão: 14/10/2020</p><p>Prazo de 300 dias: 10/08/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSPORTADORA SIDER LIMEIRA EIRELI - SUB JUDICE</p><p>Código: 8817</p><p>Destino: Bolívia</p><p>Licença Originária: 6592/20</p><p>Data de emissão: 28/09/2020</p><p>Prazo de 300 dias: 25/07/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSPORTADORA SIDER LIMEIRA EIRELI - SUB JUDICE</p><p>Código: 8817</p><p>Destino: Uruguai</p><p>Licença Originária: 6594/20</p><p>Data de emissão: 28/09/2020</p><p>Prazo de 300 dias: 25/07/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: ATENA TRANSPORTES E ARMAZENAGENS LTDA</p><p>Código: 8830</p><p>Destino: Chile</p><p>Licença Originária: 6769/21</p><p>Data de emissão: 14/06/2021</p><p>Prazo de 300 dias: 10/04/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSPORTADORA BARTOLONI DO BRASIL LTDA</p><p>Código: 8831</p><p>Destino: Chile</p><p>Licença Originária: 6696/21</p><p>Data de emissão: 01/03/2021</p><p>Prazo de 300 dias: 26/12/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: LF CARGO TRANSPORTES RODOVIÁRIOS DE CARGAS LTDA</p><p>Código: 8843</p><p>Destino: Uruguai</p><p>Licença Originária: 6607/20</p><p>Data de emissão: 28/10/2020</p><p>Prazo de 300 dias: 24/08/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: JG TRANSPORTES DE CARGAS EIRELI</p><p>Código: 8870</p><p>Destino: Venezuela</p><p>Licença Originária: 6634/20</p><p>Data de emissão: 15/12/2020</p><p>Prazo de 300 dias: 11/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSPORTES MATTE E DANIEL LTDA</p><p>Código: 8871</p><p>Destino: Argentina</p><p>Licença Originária: 6635/20</p><p>Data de emissão: 14/12/2020</p><p>Prazo de 300 dias: 10/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSPORTES MATTE E DANIEL LTDA</p><p>Código: 8871</p><p>Destino: Chile</p><p>Licença Originária: 6636/20</p><p>Data de emissão: 14/12/2020</p><p>Prazo de 300 dias: 10/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSPORTES MATTE E DANIEL LTDA</p><p>Código: 8871</p><p>Destino: Paraguai</p><p>Licença Originária: 6637/20</p><p>Data de emissão: 14/12/2020</p><p>Prazo de 300 dias: 10/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSPORTES MATTE E DANIEL LTDA</p><p>Código: 8871</p><p>Destino: Uruguai</p><p>Licença Originária: 6638/20</p><p>Data de emissão: 14/12/2020</p><p>Prazo de 300 dias: 10/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: FLEX SOLUÇÕES INTEGRADAS LIMITADA</p><p>Código: 8882</p><p>Destino: Paraguai</p><p>Licença Originária: 6647/20</p><p>Data de emissão: 31/12/2020</p><p>Prazo de 300 dias: 27/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: COOPERATIVA COOTRANINT DE TRANSPORTES DE CARGAS NACIONAL E INTERNACIONAL LTDA</p><p>Código: 8883</p><p>Destino: Argentina</p><p>Licença Originária: 6648/20</p><p>Data de emissão: 24/12/2020</p><p>Prazo de 300 dias: 20/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: BOIKO TRANSPORTES E LOGÍSTICA EIRELI</p><p>Código: 8885</p><p>Destino: Bolívia</p><p>Licença Originária: 6655/20</p><p>Data de emissão: 29/12/2020</p><p>Prazo de 300 dias: 25/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: BOIKO TRANSPORTES E LOGÍSTICA EIRELI</p><p>Código: 8885</p><p>Destino: Chile</p><p>Licença Originária: 6656/20</p><p>Data de emissão: 29/12/2020</p><p>Prazo de 300 dias: 25/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: BOIKO TRANSPORTES E LOGÍSTICA EIRELI</p><p>Código: 8885</p><p>Destino: Paraguai</p><p>Licença Originária: 6657/20</p><p>Data de emissão: 29/12/2020</p><p>Prazo de 300 dias: 25/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TENORA LOGÍSTICA INTERNACIONAL LTDA</p><p>Código: 8895</p><p>Destino: Bolívia</p><p>Licença Originária: 6667/21</p><p>Data de emissão: 25/01/2021</p><p>Prazo de 300 dias: 21/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TENORA LOGÍSTICA INTERNACIONAL LTDA</p><p>Código: 8895</p><p>Destino: Uruguai</p><p>Licença Originária: 6669/21</p><p>Data de emissão: 25/01/2021</p><p>Prazo de 300 dias: 21/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: HV EMPREENDIMENTOS IMOBILIÁRIOS LTDA</p><p>Código: 8909</p><p>Destino: Paraguai</p><p>Licença Originária: 6684/21</p><p>Data de emissão: 12/02/2021</p><p>Prazo de 300 dias: 09/12/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: DUPLAQUÍMICA COMÉRCIO E TRANSPORTE DE PRODUTOS QUÍMICOS LTDA</p><p>Código: 8913</p><p>Destino: Paraguai</p><p>Licença Originária: 6686/21</p><p>Data de emissão: 11/02/2021</p><p>Prazo de 300 dias: 08/12/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: BARRETOS DISTRIBUIDORA DE ALIMENTOS LTDA</p><p>Código: 8916</p><p>Destino: Argentina</p><p>Licença Originária: 6687/21</p><p>Data de emissão: 22/02/2021</p><p>Prazo de 300 dias: 19/12/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: NOVATRANS MOVIMENTACOES INTEGRADAS EM TRANSPORTE EIRELI</p><p>Código: 8919</p><p>Destino: Argentina</p><p>Licença Originária: 6689/21</p><p>Data de emissão: 22/02/2021</p><p>Prazo de 300 dias: 19/12/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: LMG TRANSPORTES - EIRELI</p><p>Código: 8927</p><p>Destino: Argentina</p><p>Licença Originária: 6700/21</p><p>Data de emissão: 16/03/2021</p><p>Prazo de 300 dias: 10/01/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: VALDECIR DIONIZIO DOS REIS TRANSPORTES EIRELI</p><p>Código: 8946</p><p>Destino: Argentina</p><p>Licença Originária: 6718/21</p><p>Data de emissão: 05/04/2021</p><p>Prazo de 300 dias: 30/01/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: VALDECIR DIONIZIO DOS REIS TRANSPORTES EIRELI</p><p>Código: 8946</p><p>Destino: Paraguai</p><p>Licença Originária: 6719/21</p><p>Data de emissão: 05/04/2021</p><p>Prazo de 300 dias: 30/01/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSCOL TRANSPORTES E LOGÍSTICA LTDA</p><p>Código: 8947</p><p>Destino: Argentina</p><p>Licença Originária: 6720/21</p><p>Data de emissão: 06/04/2021</p><p>Prazo de 300 dias: 31/01/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSCOL TRANSPORTES E LOGÍSTICA LTDA</p><p>Código: 8947</p><p>Destino: Bolívia</p><p>Licença Originária: 6741/21</p><p>Data de emissão: 06/05/2021</p><p>Prazo de 300 dias: 02/03/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSCOL TRANSPORTES E LOGÍSTICA LTDA</p><p>Código: 8947</p><p>Destino: Chile</p><p>Licença Originária: 6721/21</p><p>Data de emissão: 06/04/2021</p><p>Prazo de 300 dias: 31/01/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSCOL TRANSPORTES E LOGÍSTICA LTDA</p><p>Código: 8947</p><p>Destino: Paraguai</p><p>Licença Originária: 6742/21</p><p>Data de emissão: 06/05/2021</p><p>Prazo de 300 dias: 02/03/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: GDF AGRO TRANSPORTES LTDA</p><p>Código: 8948</p><p>Destino: Paraguai</p><p>Licença Originária: 6722/21</p><p>Data de emissão: 09/04/2021</p><p>Prazo de 300 dias: 03/02/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSMARINE SOLUÇÕES LOGÍSTICAS LTDA</p><p>Código: 8992</p><p>Destino: Argentina</p><p>Licença Originária: 6764/21</p><p>Data de emissão: 08/06/2021</p><p>Prazo de 300 dias: 04/04/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSMARINE SOLUÇÕES LOGÍSTICAS LTDA</p><p>Código: 8992</p><p>Destino: Bolívia</p><p>Licença Originária: 6765/21</p><p>Data de emissão: 08/06/2021</p><p>Prazo de 300 dias: 04/04/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSMARINE SOLUÇÕES LOGÍSTICAS LTDA</p><p>Código: 8992</p><p>Destino: Chile</p><p>Licença Originária: 6766/21</p><p>Data de emissão: 08/06/2021</p><p>Prazo de 300 dias: 04/04/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: TRANSMARINE SOLUÇÕES LOGÍSTICAS LTDA</p><p>Código: 8992</p><p>Destino: Uruguai</p><p>Licença Originária: 6768/21</p><p>Data de emissão: 08/06/2021</p><p>Prazo de 300 dias: 04/04/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: SIEMBRA TRANSPORTES E DEPOSITO DE CARGAS INTERNACIONAIS LTDA</p><p>Código: 9017</p><p>Destino: Argentina</p><p>Licença Originária: 6785/21</p><p>Data de emissão: 15/07/2021</p><p>Prazo de 300 dias: 11/05/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: SUZANLOG LOGISTICA LTDA</p><p>Código: 9033</p><p>Destino: Argentina</p><p>Licença Originária: 6792/21</p><p>Data de emissão: 27/07/2021</p><p>Prazo de 300 diasS: 23/05/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: SUZANLOG LOGISTICA LTDA</p><p>Código: 9033</p><p>Destino: Bolívia</p><p>Licença Originária: 6793/21</p><p>Data de emissão: 27/07/2021</p><p>Prazo de 300 dias: 23/05/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: SUZANLOG LOGISTICA LTDA</p><p>Código: 9033</p><p>Destino: Chile</p><p>Licença Originária: 6794/21</p><p>Data de emissão: 27/07/2021</p><p>Prazo de 300 dias: 23/05/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: SUZANLOG LOGISTICA LTDA</p><p>Código: 9033</p><p>Destino: Paraguai</p><p>Licença Originária: 6795/21</p><p>Data de emissão: 27/07/2021</p><p>Prazo de 300 dias: 23/05/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: SUZANLOG LOGISTICA LTDA</p><p>Código: 9033</p><p>Destino: Uruguai</p><p>Licença Originária: 6796/21</p><p>Data de emissão: 27/07/2021</p><p>Prazo de 300 dias: 23/05/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: BRLOGIS TRANSPORTE DE VEÍCULOS LTDA</p><p>Código: 9043</p><p>Destino: Bolívia</p><p>Licença Originária: 6803/21</p><p>Data de emissão: 26/08/2021</p><p>Prazo de 300 dias: 22/06/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: BRLOGIS TRANSPORTE DE VEÍCULOS LTDA</p><p>Código: 9043</p><p>Destino: Paraguai</p><p>Licença Originária: 6805/21</p><p>Data de emissão: 26/08/2021</p><p>Prazo de 300 dias: 22/06/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: BRLOGIS TRANSPORTE DE VEÍCULOS LTDA</p><p>Código: 9043</p><p>Destino: Uruguai</p><p>Licença Originária: 6806/21</p><p>Data de emissão: 26/08/2021</p><p>Prazo de 300 dias: 22/06/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: S &amp; J BRASIL, LOGISTICA E LOCACOES LTDA</p><p>Código: 9056</p><p>Destino: Argentina</p><p>Licença Originária: 6819/21</p><p>Data de emissão: 19/08/2021</p><p>Prazo de 300 dias: 15/06/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: S &amp; J BRASIL, LOGISTICA E LOCACOES LTDA</p><p>Código: 9056</p><p>Destino: Bolívia</p><p>Licença Originária: 6820/21</p><p>Data de emissão: 19/08/2021</p><p>Prazo de 300 dias: 15/06/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: S &amp; J BRASIL, LOGISTICA E LOCACOES LTDA</p><p>Código: 9056</p><p>Destino: Uruguai</p><p>Licença Originária: 6821/21</p><p>Data de emissão: 19/08/2021</p><p>Prazo de 300 dias: 15/06/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: RODOVIÁRIO MONTE SERENO LTDA</p><p>Código: 9060</p><p>Destino: Argentina</p><p>Licença Originária: 6827/21</p><p>Data de emissão: 03/09/2021</p><p>Prazo de 300 dias: 30/06/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: RODOVIÁRIO MONTE SERENO LTDA</p><p>Código: 9060</p><p>Destino: Chile</p><p>Licença Originária: 6828/21</p><p>Data de emissão: 03/09/2021</p><p>Prazo de 300 dias: 30/06/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Interessado: RODOVIÁRIO MONTE SERENO LTDA</p><p>Código: 9060</p><p>Destino: Uruguai</p><p>Licença Originária: 6829/21</p><p>Data de emissão: 03/09/2021</p><p>Prazo de 300 dias: 30/06/2022</p></td>     </tr>    </tbody>   </table>
+**LICENÇAS ORIGINÁRIAS**
+
+Interessado: TNT MERCÚRIO CARGAS E ENCOMENDAS EXPRESSAS LTDA
+
+Código: 9
+
+Destino: Peru
+
+Licença Originária: 4322/10
+
+Data de emissão: 13/08/2020
+
+Prazo de 300 dias: 09/06/2021
+
+Interessado: TCM - LOGÍSTICA, TRANSPORTES &amp; ARMAZÉNS GERAIS LTDA
+
+Código: 637
+
+Destino: Argentina
+
+Licença Originária: 6726/21
+
+Data de emissão: 16/04/2021
+
+Prazo de 300 dias: 10/02/2022
+
+Interessado: TCM - LOGÍSTICA, TRANSPORTES &amp; ARMAZÉNS GERAIS LTDA
+
+Código: 637
+
+Destino: Bolívia
+
+Licença Originária: 6727/21
+
+Data de emissão: 16/04/2021
+
+Prazo de 300 dias: 10/02/2022
+
+Interessado: TCM - LOGÍSTICA, TRANSPORTES &amp; ARMAZÉNS GERAIS LTDA
+
+Código: 637
+
+Destino: Chile
+
+Licença Originária: 6728/21
+
+Data de emissão: 16/04/2021
+
+Prazo de 300 dias: 10/02/2022
+
+Interessado: TCM - LOGÍSTICA, TRANSPORTES &amp; ARMAZÉNS GERAIS LTDA
+
+Código: 637
+
+Destino: Paraguai
+
+Licença Originária: 6729/21
+
+Data de emissão: 16/04/2021
+
+Prazo de 300 dias: 10/02/2022
+
+Interessado: TCM - LOGÍSTICA, TRANSPORTES &amp; ARMAZÉNS GERAIS LTDA
+
+Código: 637
+
+Destino: Uruguai
+
+Licença Originária: 6730/21
+
+Data de emissão: 16/04/2021
+
+Prazo de 300 dias: 10/02/2022
+
+Interessado: TRANSPORTES FROLI LTDA
+
+Código: 1081
+
+Destino: Peru
+
+Licença Originária: 4393/11
+
+Data de emissão: 16/03/2021
+
+Prazo de 300 dias: 10/01/2022
+
+Interessado: TRANSPORTES SILVIO LTDA
+
+Código: 2531
+
+Destino: Bolívia
+
+Licença Originária: 6787/21
+
+Data de emissão: 23/07/2021
+
+Prazo de 300 dias: 19/05/2022
+
+Interessado: TRANSPORTES AZZOLINI LTDA
+
+Código: 3424
+
+Destino: Paraguai
+
+Licença Originária: 6814/21
+
+Data de emissão: 12/08/2021
+
+Prazo de 300 dias: 08/06/2022
+
+Interessado: TRANS KOTHE TRANSPORTES RODOVIÁRIOS S.A.
+
+Código: 3676
+
+Destino: Bolívia
+
+Licença Originária: 6644/20
+
+Data de emissão: 17/12/2020
+
+Prazo de 300 dias: 13/10/2021
+
+Interessado: GLOBOAVES SÃO PAULO AGROAVICOLA LTDA - EM RECUPERAÇÃO JUDICIAL
+
+Código: 3704
+
+Destino: Peru
+
+Licença Originária: 6709/21
+
+Data de emissão: 24/03/2021
+
+Prazo de 300 dias: 18/01/2022
+
+Interessado: TRANSTASSI LTDA
+
+Código: 3933
+
+Destino: Argentina
+
+Licença Originária: 4254/10
+
+Data de emissão: 07/07/2021
+
+Prazo de 300 dias: 03/05/2022
+
+Interessado: TRANSTASSI LTDA
+
+Código: 3933
+
+Destino: Paraguai
+
+Licença Originária: 4255/10
+
+Data de emissão: 07/07/2021
+
+Prazo de 300 dias: 03/05/2022
+
+Interessado: VITRASA TRANSPORTES LTDA
+
+Código: 4008
+
+Destino: Bolívia
+
+Licença Originária: 4346/10
+
+Data de emissão: 05/01/2021
+
+Prazo de 300 dias: 01/11/2021
+
+Interessado: TRANSMAAS TRANSPORTES NACIONAIS E INTERNACIONAIS LTDA
+
+Código: 4100
+
+Destino: Paraguai
+
+Licença Originária: 4644/12
+
+Data de emissão: 18/03/2021
+
+Prazo de 300 dias: 12/01/2022
+
+Interessado: TAPECARIA VIP COURO LTDA
+
+Código: 4409
+
+Destino: Bolívia
+
+Licença Originária: 6810/21
+
+Data de emissão: 10/08/2021
+
+Prazo de 300 dias: 06/06/2022
+
+Interessado: PLATAFORMA TRANSPORTES E ARMAZENAGENS S.A.
+
+Código: 5010
+
+Destino: Uruguai
+
+Licença Originária: 6747/21
+
+Data de emissão: 04/05/2021
+
+Prazo de 300 dias: 28/02/2022
+
+Interessado: BOZZI LOGÍSTICA E TRANSPORTE LTDA
+
+Código: 5111
+
+Destino: Paraguai
+
+Licença Originária: 6576/20
+
+Data de emissão: 03/09/2020
+
+Prazo de 300 dias: 30/06/2021
+
+Interessado: CESLOG - CESARI LOGÍSTICA LTDA
+
+Código: 5168
+
+Destino: Venezuela
+
+Licença Originária: 6628/20
+
+Data de emissão: 07/12/2020
+
+Prazo de 300 dias: 03/10/2021
+
+Interessado: DALANEMA TRANSPORTES DO BRASIL LTDA
+
+Código: 5298
+
+Destino: Paraguai
+
+Licença Originária: 6724/21
+
+Data de emissão: 16/04/2021
+
+Prazo de 300 dias: 10/02/2022
+
+Interessado: DALANEMA TRANSPORTES DO BRASIL LTDA
+
+Código: 5298
+
+Destino: Uruguai
+
+Licença Originária: 6725/21
+
+Data de emissão: 16/04/2021
+
+Prazo de 300 dias: 10/02/2022
+
+Interessado: OSSOVALE TRANSPORTES LTDA
+
+Código: 7354
+
+Destino: Argentina
+
+Licença Originária: 6568/20
+
+Data de emissão: 10/08/2020
+
+Prazo de 300 dias: 06/06/2021
+
+Interessado: DVM TRANSPORTES LTDA
+
+Código: 8371
+
+Destino: Bolívia
+
+Licença Originária: 6670/21
+
+Data de emissão: 25/01/2021
+
+Prazo de 300 dias: 21/11/2021
+
+Interessado: RODOMAIOR TRANSPORTES LTDA
+
+Código: 8397
+
+Destino: Argentina
+
+Licença Originária: 6610/20
+
+Data de emissão: 11/11/2020
+
+Prazo de 300 dias: 07/09/2021
+
+Interessado: RODOMAIOR TRANSPORTES LTDA
+
+Código: 8397
+
+Destino: Paraguai
+
+Licença Originária: 6611/20
+
+Data de emissão: 11/11/2020
+
+Prazo de 300 dias: 07/09/2021
+
+Interessado: RODOMAIOR TRANSPORTES LTDA
+
+Código: 8397
+
+Destino: Uruguai
+
+Licença Originária: 6612/20
+
+Data de emissão: 11/11/2020
+
+Prazo de 300 dias: 07/09/2021
+
+Interessado: SA DESPACHOS ADUANEIROS E TRANSPORTES LTDA
+
+Código: 8402
+
+Destino: Chile
+
+Licença Originária: 6812/21
+
+Data de emissão: 12/08/2021
+
+Prazo de 300 dias: 08/06/2022
+
+Interessado: SÉRGIO NAVA &amp; CIA LTDA
+
+Código: 8408
+
+Destino: Bolívia
+
+Licença Originária: 6597/20
+
+Data de emissão: 05/10/2020
+
+Prazo de 300 dias: 01/08/2021
+
+Interessado: SÉRGIO NAVA &amp; CIA LTDA
+
+Código: 8408
+
+Destino: Paraguai
+
+Licença Originária: 6598/20
+
+Data de emissão: 05/10/2020
+
+Prazo de 300 dias: 01/08/2021
+
+Interessado: MARIMEX DESPACHOS TRANSPORTES E SERVIÇOS LTDA
+
+Código: 8517
+
+Destino: Chile
+
+Licença Originária: 6582/20
+
+Data de emissão: 15/09/2020
+
+Prazo de 300 dias: 12/07/2021
+
+Interessado: MARIMEX DESPACHOS TRANSPORTES E SERVIÇOS LTDA
+
+Código: 8517
+
+Destino: Uruguai
+
+Licença Originária: 6584/20
+
+Data de emissão: 15/09/2020
+
+Prazo de 300 dias: 12/07/2021
+
+Interessado: S. J. A. MENDES PEIXARIA
+
+Código: 8673
+
+Destino: Uruguai
+
+Licença Originária: 6595/20
+
+Data de emissão: 28/09/2020
+
+Prazo de 300 dias: 25/07/2021
+
+Interessado: TRANSPORTADORA BARBARENSE LTDA
+
+Código: 8728
+
+Destino: Uruguai
+
+Licença Originária: 6623/20
+
+Data de emissão: 04/12/2020
+
+Prazo de 300 dias: 30/09/2021
+
+Interessado: TRANSPOLI TRANSPORTES EIRELI
+
+Código: 8806
+
+Destino: Paraguai
+
+Licença Originária: 6567/20
+
+Data de emissão: 13/08/2020
+
+Prazo de 300 dias: 09/06/2021
+
+Interessado: A C X DE OLIVEIRA TRANSPORTE RODOVIÁRIO INTERNACIONAL EIRELI
+
+Código: 8813
+
+Destino: Bolívia
+
+Licença Originária: 6579/20
+
+Data de emissão: 18/09/2020
+
+Prazo de 300 dias: 15/07/2021
+
+Interessado: PARIMA DISTRIBUIDORA LTDA
+
+Código: 8815
+
+Destino: Venezuela
+
+Licença Originária: 6590/20
+
+Data de emissão: 14/10/2020
+
+Prazo de 300 dias: 10/08/2021
+
+Interessado: TRANSPORTADORA SIDER LIMEIRA EIRELI - SUB JUDICE
+
+Código: 8817
+
+Destino: Bolívia
+
+Licença Originária: 6592/20
+
+Data de emissão: 28/09/2020
+
+Prazo de 300 dias: 25/07/2021
+
+Interessado: TRANSPORTADORA SIDER LIMEIRA EIRELI - SUB JUDICE
+
+Código: 8817
+
+Destino: Uruguai
+
+Licença Originária: 6594/20
+
+Data de emissão: 28/09/2020
+
+Prazo de 300 dias: 25/07/2021
+
+Interessado: ATENA TRANSPORTES E ARMAZENAGENS LTDA
+
+Código: 8830
+
+Destino: Chile
+
+Licença Originária: 6769/21
+
+Data de emissão: 14/06/2021
+
+Prazo de 300 dias: 10/04/2022
+
+Interessado: TRANSPORTADORA BARTOLONI DO BRASIL LTDA
+
+Código: 8831
+
+Destino: Chile
+
+Licença Originária: 6696/21
+
+Data de emissão: 01/03/2021
+
+Prazo de 300 dias: 26/12/2021
+
+Interessado: LF CARGO TRANSPORTES RODOVIÁRIOS DE CARGAS LTDA
+
+Código: 8843
+
+Destino: Uruguai
+
+Licença Originária: 6607/20
+
+Data de emissão: 28/10/2020
+
+Prazo de 300 dias: 24/08/2021
+
+Interessado: JG TRANSPORTES DE CARGAS EIRELI
+
+Código: 8870
+
+Destino: Venezuela
+
+Licença Originária: 6634/20
+
+Data de emissão: 15/12/2020
+
+Prazo de 300 dias: 11/10/2021
+
+Interessado: TRANSPORTES MATTE E DANIEL LTDA
+
+Código: 8871
+
+Destino: Argentina
+
+Licença Originária: 6635/20
+
+Data de emissão: 14/12/2020
+
+Prazo de 300 dias: 10/10/2021
+
+Interessado: TRANSPORTES MATTE E DANIEL LTDA
+
+Código: 8871
+
+Destino: Chile
+
+Licença Originária: 6636/20
+
+Data de emissão: 14/12/2020
+
+Prazo de 300 dias: 10/10/2021
+
+Interessado: TRANSPORTES MATTE E DANIEL LTDA
+
+Código: 8871
+
+Destino: Paraguai
+
+Licença Originária: 6637/20
+
+Data de emissão: 14/12/2020
+
+Prazo de 300 dias: 10/10/2021
+
+Interessado: TRANSPORTES MATTE E DANIEL LTDA
+
+Código: 8871
+
+Destino: Uruguai
+
+Licença Originária: 6638/20
+
+Data de emissão: 14/12/2020
+
+Prazo de 300 dias: 10/10/2021
+
+Interessado: FLEX SOLUÇÕES INTEGRADAS LIMITADA
+
+Código: 8882
+
+Destino: Paraguai
+
+Licença Originária: 6647/20
+
+Data de emissão: 31/12/2020
+
+Prazo de 300 dias: 27/10/2021
+
+Interessado: COOPERATIVA COOTRANINT DE TRANSPORTES DE CARGAS NACIONAL E INTERNACIONAL LTDA
+
+Código: 8883
+
+Destino: Argentina
+
+Licença Originária: 6648/20
+
+Data de emissão: 24/12/2020
+
+Prazo de 300 dias: 20/10/2021
+
+Interessado: BOIKO TRANSPORTES E LOGÍSTICA EIRELI
+
+Código: 8885
+
+Destino: Bolívia
+
+Licença Originária: 6655/20
+
+Data de emissão: 29/12/2020
+
+Prazo de 300 dias: 25/10/2021
+
+Interessado: BOIKO TRANSPORTES E LOGÍSTICA EIRELI
+
+Código: 8885
+
+Destino: Chile
+
+Licença Originária: 6656/20
+
+Data de emissão: 29/12/2020
+
+Prazo de 300 dias: 25/10/2021
+
+Interessado: BOIKO TRANSPORTES E LOGÍSTICA EIRELI
+
+Código: 8885
+
+Destino: Paraguai
+
+Licença Originária: 6657/20
+
+Data de emissão: 29/12/2020
+
+Prazo de 300 dias: 25/10/2021
+
+Interessado: TENORA LOGÍSTICA INTERNACIONAL LTDA
+
+Código: 8895
+
+Destino: Bolívia
+
+Licença Originária: 6667/21
+
+Data de emissão: 25/01/2021
+
+Prazo de 300 dias: 21/11/2021
+
+Interessado: TENORA LOGÍSTICA INTERNACIONAL LTDA
+
+Código: 8895
+
+Destino: Uruguai
+
+Licença Originária: 6669/21
+
+Data de emissão: 25/01/2021
+
+Prazo de 300 dias: 21/11/2021
+
+Interessado: HV EMPREENDIMENTOS IMOBILIÁRIOS LTDA
+
+Código: 8909
+
+Destino: Paraguai
+
+Licença Originária: 6684/21
+
+Data de emissão: 12/02/2021
+
+Prazo de 300 dias: 09/12/2021
+
+Interessado: DUPLAQUÍMICA COMÉRCIO E TRANSPORTE DE PRODUTOS QUÍMICOS LTDA
+
+Código: 8913
+
+Destino: Paraguai
+
+Licença Originária: 6686/21
+
+Data de emissão: 11/02/2021
+
+Prazo de 300 dias: 08/12/2021
+
+Interessado: BARRETOS DISTRIBUIDORA DE ALIMENTOS LTDA
+
+Código: 8916
+
+Destino: Argentina
+
+Licença Originária: 6687/21
+
+Data de emissão: 22/02/2021
+
+Prazo de 300 dias: 19/12/2021
+
+Interessado: NOVATRANS MOVIMENTACOES INTEGRADAS EM TRANSPORTE EIRELI
+
+Código: 8919
+
+Destino: Argentina
+
+Licença Originária: 6689/21
+
+Data de emissão: 22/02/2021
+
+Prazo de 300 dias: 19/12/2021
+
+Interessado: LMG TRANSPORTES - EIRELI
+
+Código: 8927
+
+Destino: Argentina
+
+Licença Originária: 6700/21
+
+Data de emissão: 16/03/2021
+
+Prazo de 300 dias: 10/01/2022
+
+Interessado: VALDECIR DIONIZIO DOS REIS TRANSPORTES EIRELI
+
+Código: 8946
+
+Destino: Argentina
+
+Licença Originária: 6718/21
+
+Data de emissão: 05/04/2021
+
+Prazo de 300 dias: 30/01/2022
+
+Interessado: VALDECIR DIONIZIO DOS REIS TRANSPORTES EIRELI
+
+Código: 8946
+
+Destino: Paraguai
+
+Licença Originária: 6719/21
+
+Data de emissão: 05/04/2021
+
+Prazo de 300 dias: 30/01/2022
+
+Interessado: TRANSCOL TRANSPORTES E LOGÍSTICA LTDA
+
+Código: 8947
+
+Destino: Argentina
+
+Licença Originária: 6720/21
+
+Data de emissão: 06/04/2021
+
+Prazo de 300 dias: 31/01/2022
+
+Interessado: TRANSCOL TRANSPORTES E LOGÍSTICA LTDA
+
+Código: 8947
+
+Destino: Bolívia
+
+Licença Originária: 6741/21
+
+Data de emissão: 06/05/2021
+
+Prazo de 300 dias: 02/03/2022
+
+Interessado: TRANSCOL TRANSPORTES E LOGÍSTICA LTDA
+
+Código: 8947
+
+Destino: Chile
+
+Licença Originária: 6721/21
+
+Data de emissão: 06/04/2021
+
+Prazo de 300 dias: 31/01/2022
+
+Interessado: TRANSCOL TRANSPORTES E LOGÍSTICA LTDA
+
+Código: 8947
+
+Destino: Paraguai
+
+Licença Originária: 6742/21
+
+Data de emissão: 06/05/2021
+
+Prazo de 300 dias: 02/03/2022
+
+Interessado: GDF AGRO TRANSPORTES LTDA
+
+Código: 8948
+
+Destino: Paraguai
+
+Licença Originária: 6722/21
+
+Data de emissão: 09/04/2021
+
+Prazo de 300 dias: 03/02/2022
+
+Interessado: TRANSMARINE SOLUÇÕES LOGÍSTICAS LTDA
+
+Código: 8992
+
+Destino: Argentina
+
+Licença Originária: 6764/21
+
+Data de emissão: 08/06/2021
+
+Prazo de 300 dias: 04/04/2022
+
+Interessado: TRANSMARINE SOLUÇÕES LOGÍSTICAS LTDA
+
+Código: 8992
+
+Destino: Bolívia
+
+Licença Originária: 6765/21
+
+Data de emissão: 08/06/2021
+
+Prazo de 300 dias: 04/04/2022
+
+Interessado: TRANSMARINE SOLUÇÕES LOGÍSTICAS LTDA
+
+Código: 8992
+
+Destino: Chile
+
+Licença Originária: 6766/21
+
+Data de emissão: 08/06/2021
+
+Prazo de 300 dias: 04/04/2022
+
+Interessado: TRANSMARINE SOLUÇÕES LOGÍSTICAS LTDA
+
+Código: 8992
+
+Destino: Uruguai
+
+Licença Originária: 6768/21
+
+Data de emissão: 08/06/2021
+
+Prazo de 300 dias: 04/04/2022
+
+Interessado: SIEMBRA TRANSPORTES E DEPOSITO DE CARGAS INTERNACIONAIS LTDA
+
+Código: 9017
+
+Destino: Argentina
+
+Licença Originária: 6785/21
+
+Data de emissão: 15/07/2021
+
+Prazo de 300 dias: 11/05/2022
+
+Interessado: SUZANLOG LOGISTICA LTDA
+
+Código: 9033
+
+Destino: Argentina
+
+Licença Originária: 6792/21
+
+Data de emissão: 27/07/2021
+
+Prazo de 300 diasS: 23/05/2022
+
+Interessado: SUZANLOG LOGISTICA LTDA
+
+Código: 9033
+
+Destino: Bolívia
+
+Licença Originária: 6793/21
+
+Data de emissão: 27/07/2021
+
+Prazo de 300 dias: 23/05/2022
+
+Interessado: SUZANLOG LOGISTICA LTDA
+
+Código: 9033
+
+Destino: Chile
+
+Licença Originária: 6794/21
+
+Data de emissão: 27/07/2021
+
+Prazo de 300 dias: 23/05/2022
+
+Interessado: SUZANLOG LOGISTICA LTDA
+
+Código: 9033
+
+Destino: Paraguai
+
+Licença Originária: 6795/21
+
+Data de emissão: 27/07/2021
+
+Prazo de 300 dias: 23/05/2022
+
+Interessado: SUZANLOG LOGISTICA LTDA
+
+Código: 9033
+
+Destino: Uruguai
+
+Licença Originária: 6796/21
+
+Data de emissão: 27/07/2021
+
+Prazo de 300 dias: 23/05/2022
+
+Interessado: BRLOGIS TRANSPORTE DE VEÍCULOS LTDA
+
+Código: 9043
+
+Destino: Bolívia
+
+Licença Originária: 6803/21
+
+Data de emissão: 26/08/2021
+
+Prazo de 300 dias: 22/06/2022
+
+Interessado: BRLOGIS TRANSPORTE DE VEÍCULOS LTDA
+
+Código: 9043
+
+Destino: Paraguai
+
+Licença Originária: 6805/21
+
+Data de emissão: 26/08/2021
+
+Prazo de 300 dias: 22/06/2022
+
+Interessado: BRLOGIS TRANSPORTE DE VEÍCULOS LTDA
+
+Código: 9043
+
+Destino: Uruguai
+
+Licença Originária: 6806/21
+
+Data de emissão: 26/08/2021
+
+Prazo de 300 dias: 22/06/2022
+
+Interessado: S &amp; J BRASIL, LOGISTICA E LOCACOES LTDA
+
+Código: 9056
+
+Destino: Argentina
+
+Licença Originária: 6819/21
+
+Data de emissão: 19/08/2021
+
+Prazo de 300 dias: 15/06/2022
+
+Interessado: S &amp; J BRASIL, LOGISTICA E LOCACOES LTDA
+
+Código: 9056
+
+Destino: Bolívia
+
+Licença Originária: 6820/21
+
+Data de emissão: 19/08/2021
+
+Prazo de 300 dias: 15/06/2022
+
+Interessado: S &amp; J BRASIL, LOGISTICA E LOCACOES LTDA
+
+Código: 9056
+
+Destino: Uruguai
+
+Licença Originária: 6821/21
+
+Data de emissão: 19/08/2021
+
+Prazo de 300 dias: 15/06/2022
+
+Interessado: RODOVIÁRIO MONTE SERENO LTDA
+
+Código: 9060
+
+Destino: Argentina
+
+Licença Originária: 6827/21
+
+Data de emissão: 03/09/2021
+
+Prazo de 300 dias: 30/06/2022
+
+Interessado: RODOVIÁRIO MONTE SERENO LTDA
+
+Código: 9060
+
+Destino: Chile
+
+Licença Originária: 6828/21
+
+Data de emissão: 03/09/2021
+
+Prazo de 300 dias: 30/06/2022
+
+Interessado: RODOVIÁRIO MONTE SERENO LTDA
+
+Código: 9060
+
+Destino: Uruguai
+
+Licença Originária: 6829/21
+
+Data de emissão: 03/09/2021
+
+Prazo de 300 dias: 30/06/2022

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53874/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53874/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53874"
-sha256_texto: "7c20431edc67b0e796403f32729323cc2d083f126a908e4ac85e3e3ff7164cb1"
+sha256_texto: "d827db4379eb191457878e924fdb297d6b22afb83458e351117aabc746bb140f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SLS nº 8, de 27 de junho de 2014
@@ -47,4 +47,11 @@ Lote: 00068
 
 NI
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>00.985.834/0001-01</p>  		</td>  		<td>  			<p>11.013.539/0001-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.026.844/0001-74</p>  		</td>  		<td>  			<p>11.096.484/0001-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.213.889/0001-10</p>  		</td>  		<td>  			<p>12.111.019/0001-94</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.284.257/0001-48</p>  		</td>  		<td>  			<p>12.546.057/0001-70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.168.016/0001-57</p>  		</td>  		<td>  			<p>63.416.879/0001-77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.352.453/0001-26</p>  		</td>  		<td>  			<p>63.428.841/0001-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.376.635/0001-37</p>  		</td>  		<td>  			<p>63.435.259/0001-85</p>  		</td>  	</tr>  </table>
+| 00.985.834/0001-01 | 11.013.539/0001-00 |
+| --- | --- |
+| 01.026.844/0001-74 | 11.096.484/0001-30 |
+| 02.213.889/0001-10 | 12.111.019/0001-94 |
+| 02.284.257/0001-48 | 12.546.057/0001-70 |
+| 07.168.016/0001-57 | 63.416.879/0001-77 |
+| 07.352.453/0001-26 | 63.428.841/0001-14 |
+| 07.376.635/0001-37 | 63.435.259/0001-85 |

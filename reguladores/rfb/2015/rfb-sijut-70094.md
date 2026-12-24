@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70094/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70094/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70094"
-sha256_texto: "728a1eb9473478000409eb2ff4d72dcbaf64dda8bab892162a34feb2f093ac23"
+sha256_texto: "a76a410b3faf7d33ca9d0a5b961cf15903521ec959475180bc7dd79802acb3d6"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/BAU nº 32, de 3 de dezembro de 2015
@@ -27,7 +27,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM BAURU/SP, no uso de suas a
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>309.049.418-33</p>  			</td>  			<td>  				<p>THIAGO  				HENRIQUE DOS SANTOS</p>  			</td>  			<td>  				<p>10825.722745/2015-78</p>  			</td>  		</tr>  	</table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 309.049.418-33 | THIAGO HENRIQUE DOS SANTOS | 10825.722745/2015-78 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

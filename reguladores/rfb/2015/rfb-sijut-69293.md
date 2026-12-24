@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69293/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69293/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69293"
-sha256_texto: "7ff52b13b0c3d2299f3cd1838159b2ade8368fded872dca7d3faddd30fb1a0e6"
+sha256_texto: "19cabb58469ef2872a4694d6c9599f6b3e6dcc4ea12fa818a377d04f0ccc7cea"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 199, de 6 de novembro de 2015
@@ -29,7 +29,9 @@ Art. 1~~º~~ O artigo 2~~º~~ do Ato Declaratório Executivo DRF/CXL n~~º~~ 125
 
 a
 
-<table>  						<col>  						<col>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>Descrição  								do Produto</p>  							</td>  							<td>  								<p>Marca  								Comercial</p>  							</td>  							<td>  								<p>Classificação  								Fiscal</p>  							</td>  							<td>  								<p>Tipo  								do Recipiente</p>  							</td>  							<td>  								<p>Capacidade  								do Recipiente</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Brandy</p>  							</td>  							<td>  								<p>Luiz  								Argenta</p>  							</td>  							<td>  								<p>2208.20.00</p>  							</td>  							<td>  								<p>não  								retornável</p>  							</td>  							<td>  								<p>750  								ml</p>  							</td>  						</tr>  					</table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Brandy | Luiz Argenta | 2208.20.00 | não retornável | 750 ml |
 
 “
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154375
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154375/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154375"
-sha256_texto: "0b67c361b6213df79fc88ecf37d099d717e1872dc827fa67336e2ff1dc160dd7"
+sha256_texto: "c61456ed8f347e3217ca104734971028dd20cddf0e756c0c25c922f982272499"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 65, de 27 de outubro de 2026
@@ -27,7 +27,9 @@ O DELEGADO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE MANAUS/AM, no 
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>13042.143615/2026-22    NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>JUSSARA    LUISA CAMPELO BORGES</p>    </td>    <td>    <p>13042.143615/2026-22</p>    </td>   </tr>  </table>
+| 13042.143615/2026-22 NOME | PROCESSO |
+| --- | --- |
+| JUSSARA LUISA CAMPELO BORGES | 13042.143615/2026-22 |
 
 **Art. 2º** - O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro informatizado de Intervenientes no Comércio Exterior - sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 16, de 08 de junho de 2012.
 

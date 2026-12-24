@@ -55,4 +55,10 @@ NÍSIA TRINDADE LIMA
 
 IDENTIFICAÇÕES NACIONAIS DE EQUIPE - INE POR MUNICÍPIO REFERENTE ÀS EQUIPES DE SAÚDE BUCAL - ESB CARGA HORÁRIA DIFERENCIADA PARA FINS DA TRANSFERÊNCIA DOS INCENTIVOS DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430676</p></td>      <td rowspan="1" colspan="1"><p>ELDORADO DO SUL</p></td>      <td rowspan="1" colspan="1"><p>0002403846</p></td>      <td rowspan="1" colspan="1"><p>ESB 40h - Equipe de Saúde Bucal de 40 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430865</p></td>      <td rowspan="1" colspan="1"><p>GARRUCHOS</p></td>      <td rowspan="1" colspan="1"><p>0002464217</p></td>      <td rowspan="1" colspan="1"><p>ESB 40h - Equipe de Saúde Bucal de 40 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>2 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="2"><p>2 eSB 40H</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>INE</td><td>DESCRIÇÃO</td></tr>
+<tr><td>RS</td><td>430676</td><td>ELDORADO DO SUL</td><td>0002403846</td><td>ESB 40h - Equipe de Saúde Bucal de 40 horas</td></tr>
+<tr><td>RS</td><td>430865</td><td>GARRUCHOS</td><td>0002464217</td><td>ESB 40h - Equipe de Saúde Bucal de 40 horas</td></tr>
+<tr><td colspan="3">2 MUNICÍPIOS</td><td colspan="2">2 eSB 40H</td></tr>
+</table>

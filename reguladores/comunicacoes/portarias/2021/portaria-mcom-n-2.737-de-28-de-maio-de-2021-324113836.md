@@ -33,4 +33,6 @@ FÁBIO FARIA
 
 ANEXO I - Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª Posição</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO, TV E JORNAL IMPRESSO AMAZÔNIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA)</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1ª Posição | RÁDIO, TV E JORNAL IMPRESSO AMAZÔNIA LTDA | HABILITADA) |

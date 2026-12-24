@@ -31,7 +31,11 @@ Os percentuais constantes do Anexo II do Convênio ICMS 03/99 , de 16 de abril d
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">                  <p>       UF      </p>     </td>     <td colspan="2">                  <p>       Gasolina Automotiva      </p>     </td>     <td colspan="2">                  <p>       Óleo Diesel      </p>     </td>     <td colspan="2">                  <p>       GLP      </p>     </td>     <td colspan="2">                  <p>       Óleo Combustível      </p>     </td>    </tr><tr><td>                  <p>       Internas      </p>     </td>     <td>                  <p>       Interesta      </p>      <p>       duais      </p>     </td>     <td>                  <p>       Internas      </p>     </td>     <td>                  <p>       Interesta      </p>      <p>       duais      </p>     </td>     <td>                  <p>       Internas      </p>     </td>     <td>                  <p>       Interesta      </p>      <p>       duais      </p>     </td>     <td>                  <p>       Internas      </p>     </td>     <td>                  <p>       Interesta      </p>      <p>       duais      </p>     </td>    </tr><tr><td>                  <p>       RJ      </p>     </td>     <td>                  <p>       145,98%      </p>     </td>     <td>                  <p>       251,40%      </p>     </td>     <td>                  <p>       69,24%      </p>     </td>     <td>                  <p>       92,32%      </p>     </td>     <td>                  <p>       178,97%      </p>     </td>     <td>                  <p>       217,01%      </p>     </td>     <td>                  <p>       41,75%      </p>     </td>     <td>                  <p>       72,86%      </p>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">GLP</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td>Internas</td><td>Interesta<br>duais</td><td>Internas</td><td>Interesta<br>duais</td><td>Internas</td><td>Interesta<br>duais</td><td>Internas</td><td>Interesta<br>duais</td></tr>
+<tr><td>RJ</td><td>145,98%</td><td>251,40%</td><td>69,24%</td><td>92,32%</td><td>178,97%</td><td>217,01%</td><td>41,75%</td><td>72,86%</td></tr>
+</table>
 
 Cláusula segunda
 
@@ -39,7 +43,11 @@ Os percentuais constantes do Anexo II do Convênio ICMS 37/00 , de 26 de junho d
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td>                  <p>       UF      </p>     </td>     <td colspan="2">                  <p>       Gasolina Automotiva      </p>     </td>     <td colspan="2">                  <p>       Óleo Diesel      </p>     </td>     <td colspan="2">                  <p>       GLP      </p>     </td>     <td colspan="2">                  <p>       Óleo Combustível      </p>     </td>    </tr><tr><td>      <p>      </p>     </td>     <td>                  <p>       Internas      </p>     </td>     <td>                  <p>       Interesta      </p>      <p>       duais      </p>     </td>     <td>                  <p>       Internas      </p>     </td>     <td>                  <p>       Interesta      </p>      <p>       duais      </p>     </td>     <td>                  <p>       Internas      </p>     </td>     <td>                  <p>       Interesta      </p>      <p>       duais      </p>     </td>     <td>                  <p>       Internas      </p>     </td>     <td>                  <p>       Interesta      </p>      <p>       duais      </p>     </td>    </tr><tr><td>                  <p>       RJ      </p>     </td>     <td>                  <p>       103,73%      </p>     </td>     <td>                  <p>       191,04%      </p>     </td>     <td>                  <p>       48,16%      </p>     </td>     <td>                  <p>       68,36%      </p>     </td>     <td>                  <p>       139,98%      </p>     </td>     <td>                  <p>       172,70%      </p>     </td>     <td>                  <p>       41,75%      </p>     </td>     <td>                  <p>       72,86%      </p>     </td>    </tr></table>
+<table>
+<tr><td>UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">GLP</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td></td><td>Internas</td><td>Interesta<br>duais</td><td>Internas</td><td>Interesta<br>duais</td><td>Internas</td><td>Interesta<br>duais</td><td>Internas</td><td>Interesta<br>duais</td></tr>
+<tr><td>RJ</td><td>103,73%</td><td>191,04%</td><td>48,16%</td><td>68,36%</td><td>139,98%</td><td>172,70%</td><td>41,75%</td><td>72,86%</td></tr>
+</table>
 
 **Cláusula terceira**
 
@@ -47,7 +55,11 @@ Os percentuais constantes do Anexo III do Convênio ICMS 03/99 , de 16 de abril 
 
 ## ANEXO III — OPERAÇÕES REALIZADAS POR IMPORTADORES
 
-<table><tr><td>                  <p>       UF      </p>     </td>     <td colspan="2">                  <p>       Gasolina Automotiva      </p>     </td>     <td colspan="2">                  <p>       Óleo Diesel      </p>     </td>     <td colspan="2">                  <p>       GLP      </p>     </td>     <td colspan="2">                  <p>       QAV      </p>     </td>    </tr><tr><td>            </td>     <td>                  <p>       Internas      </p>     </td>     <td>                  <p>       Interesta      </p>      <p>       Duais      </p>     </td>     <td>                  <p>       Internas      </p>     </td>     <td>                  <p>       Interesta      </p>      <p>       duais      </p>     </td>     <td>                  <p>       Internas      </p>     </td>     <td>                  <p>       Interesta      </p>      <p>       Duais      </p>     </td>     <td>                  <p>       Internas      </p>     </td>     <td>                  <p>       Interesta      </p>      <p>       duais      </p>     </td>    </tr><tr><td>                  <p>       RJ      </p>     </td>     <td>                  <p>       108,57%      </p>     </td>     <td>                  <p>       197,95%      </p>     </td>     <td>                  <p>       59,55%      </p>     </td>     <td>                  <p>       81,31%      </p>     </td>     <td>                  <p>       163,31%      </p>     </td>     <td>                  <p>       199,22%      </p>     </td>     <td>                  <p>       75,84%      </p>     </td>     <td>                  <p>       119,80%      </p>     </td>    </tr></table>
+<table>
+<tr><td>UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">GLP</td><td colspan="2">QAV</td></tr>
+<tr><td></td><td>Internas</td><td>Interesta<br>Duais</td><td>Internas</td><td>Interesta<br>duais</td><td>Internas</td><td>Interesta<br>Duais</td><td>Internas</td><td>Interesta<br>duais</td></tr>
+<tr><td>RJ</td><td>108,57%</td><td>197,95%</td><td>59,55%</td><td>81,31%</td><td>163,31%</td><td>199,22%</td><td>75,84%</td><td>119,80%</td></tr>
+</table>
 
 **Cláusula quarta**
 

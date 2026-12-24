@@ -31,7 +31,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p> 34 </p><p></p>  </td> <td> <p> 3004.90.78 </p><p></p>  </td> <td> <p> Tacrolimo </p><p></p>  </td> </tr></tbody></table>
+| 34 | 3004.90.78 | Tacrolimo |
+| --- | --- | --- |
 
 ”.
 

@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oHabilitar provisoriamente, nos termos do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa ACUMULADORES MOURA S/A, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o no09.811.654/0010-60, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p><strong>PRODUTO</strong></p></td><td><p><strong>MODELOS</strong></p></td></tr><tr><td><p>ACUMULADOR ELETRICO PARA EQUIPAMENTOS DE TELECOMUNICAOES E CONVERSORES ESTATICOS (NO BREAKS)</p></td><td><p>12MF26; 12MF30; 12MF36; 12MF45; 12MF55; 12MF63; 12MF80; 12MF105; 12MF150; 12MF175; 12MF220; 12MF100; 12MF170; 12MF200; 12MN30; 12MN36; 12MN45; 12MN55; 12MN63; 12MN80; 12MN105; 12MN150; 12MN175; 12MN220</p></td></tr></table>
+| **PRODUTO** | **MODELOS** |
+| --- | --- |
+| ACUMULADOR ELETRICO PARA EQUIPAMENTOS DE TELECOMUNICAOES E CONVERSORES ESTATICOS (NO BREAKS) | 12MF26; 12MF30; 12MF36; 12MF45; 12MF55; 12MF63; 12MF80; 12MF105; 12MF150; 12MF175; 12MF220; 12MF100; 12MF170; 12MF200; 12MN30; 12MN36; 12MN45; 12MN55; 12MN63; 12MN80; 12MN105; 12MN150; 12MN175; 12MN220 |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

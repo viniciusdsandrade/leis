@@ -27,6 +27,7 @@ baixado_em: 2026-11-28
 
 1\. **Escola Politécnica de Minas Gerais – POLIMIG**
 
-<table><tr><td>    <p>           One System Ltda ME      </p><p></p>            </td>   <td>    <p>           03.774.367/0001-50      </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número POL0482012, nome: Loja One, versão: 2.03, código  MD-5:      </p><p></p>             <p>           2D711FFC496B40F9E0ACD522466764F6  *LojaOne                </p><p></p>            </td>  </tr></table>
+| One System Ltda ME | 03.774.367/0001-50 | Laudo de Análise Funcional de PAF-ECF número POL0482012, nome: Loja One, versão: 2.03, código MD-5:<br>2D711FFC496B40F9E0ACD522466764F6 \*LojaOne |
+| --- | --- | --- |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -33,13 +33,17 @@ Considerando a manifestação favorável das respectivas Secretarias Estaduais d
 
 CÓRNEA/ESCLERA: 24.07
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 01 SP 44</p></td></tr><tr><td><p>II - membro: Lucas Vieira Bueno Rossi, oftalmologista, CRM 121953.</p></td></tr></table>
+I - Nº do SNT: 1 11 01 SP 44
+
+II - membro: Lucas Vieira Bueno Rossi, oftalmologista, CRM 121953.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.737/SAS/MS, de 1 de novembro de 2018, publicada no Diário Oficial da União - DOU nº 216, de 9 de novembro de 2018, seção 1, páginas 85 e 86 o membro a seguir:
 
 RIM: 24.08
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 16 DF 08</p></td></tr><tr><td><p>II - membro: Giuseppe Cesare Gatto, oftalmologista, CRM 13009.</p></td></tr></table>
+I - Nº do SNT: 1 01 16 DF 08
+
+II - membro: Giuseppe Cesare Gatto, oftalmologista, CRM 13009.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

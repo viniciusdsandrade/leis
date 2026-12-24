@@ -37,4 +37,8 @@ ALEXANDRE BALDY
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p><strong>Proponente</strong></p></td><td><p><strong>Protocolo</strong></p></td><td><p><strong>Objeto</strong></p></td><td><p><strong>Agente Financeiro</strong></p></td><td><p><strong>Valor de Financiamento</strong></p></td></tr><tr><td><p>Prefeitura Municipal de Alfenas/MG</p></td><td><p>578.24.2009/2017</p></td><td><p>Obras de Qualificação Viária, Elaboração de Estudos e Projetos do Município de Alfenas/MG</p></td><td><p>Caixa Econômica Federal - CAIXA</p></td><td><p>R$ 17.005.717,17</p></td></tr><tr><td><p>Prefeitura Municipal de Bom Retiro do Sul/RS</p></td><td><p>1506.2.0801/2018</p></td><td><p>Obras de Qualificação Viária do Município de Bom Retiro do Sul/RS</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>R$ 4.534.909,17</p></td></tr><tr><td><p>Prefeitura Municipal de São José do Sul/RS</p></td><td><p>1408.2.2612/2017</p></td><td><p>Obras de Qualificação Viária do Município de São José do Sul/RS</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>R$ 2.405.392,34</p></td></tr></table>
+| **Proponente** | **Protocolo** | **Objeto** | **Agente Financeiro** | **Valor de Financiamento** |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de Alfenas/MG | 578.24.2009/2017 | Obras de Qualificação Viária, Elaboração de Estudos e Projetos do Município de Alfenas/MG | Caixa Econômica Federal - CAIXA | R$ 17.005.717,17 |
+| Prefeitura Municipal de Bom Retiro do Sul/RS | 1506.2.0801/2018 | Obras de Qualificação Viária do Município de Bom Retiro do Sul/RS | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 4.534.909,17 |
+| Prefeitura Municipal de São José do Sul/RS | 1408.2.2612/2017 | Obras de Qualificação Viária do Município de São José do Sul/RS | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 2.405.392,34 |

@@ -27,7 +27,10 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art.1º** Fica alterado, na Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do SUS, o atributo referente a valor dos medicamentos, a seguir relacionados:
 
-<table><tr></tr><tr><td><p>CÓDIGOS/NOMES</p></td><td><p>ALTERAÇÕES</p></td></tr><tr><td><p>06.04.35.002-3 SILDENAFILA 25mg (POR COMPRIMIDO)</p></td><td><p>De: R$ 4,85 Para: R$ 0,00</p></td></tr><tr><td><p>06.04.35.003-1 SILDENAFILA 50mg (POR COMPRIMIDO)</p></td><td><p>De: R$ 5,32 Para: R$ 0,00</p></td></tr></table>
+| CÓDIGOS/NOMES | ALTERAÇÕES |
+| --- | --- |
+| 06.04.35.002-3 SILDENAFILA 25mg (POR COMPRIMIDO) | De: R$ 4,85 Para: R$ 0,00 |
+| 06.04.35.003-1 SILDENAFILA 50mg (POR COMPRIMIDO) | De: R$ 5,32 Para: R$ 0,00 |
 
 **Art. 2º** Caberá à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde - CGSI/DRAC/SAES/MS, a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do SUS (SIGTAP), e o Repositório de Terminologia em Saúde (RTS), conforme disposto nesta Portaria.
 

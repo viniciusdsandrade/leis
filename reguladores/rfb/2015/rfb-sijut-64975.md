@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64975/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64975/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64975"
-sha256_texto: "c368417992c1d61204cce880da24ab16209d41919872252340e08e7408fb00e1"
+sha256_texto: "9646f7dc13151f04c89977afb930d166f00b13d4ff2f8e24cbafc351d40a486f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 16, de 8 de junho de 2015
@@ -35,4 +35,14 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.313.372/0001-91</p>  		</td>  		<td>  			<p>CANINHA  			MINEIRA OURO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.313.372/0001-91</p>  		</td>  		<td>  			<p>CANINHA  			MINEIRA OURO</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.313.372/0001-91</p>  		</td>  		<td>  			<p>CANINHA  			MINEIRA OURO</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>B</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.313.372/0001-91</p>  		</td>  		<td>  			<p>CANINHA  			MINEIRA OURO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.313.372/0001-91</p>  		</td>  		<td>  			<p>CANINHA  			MINEIRA PRATA</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>B</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.313.372/0001-91</p>  		</td>  		<td>  			<p>CANINHA  			MINEIRA PRATA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.313.372/0001-91</p>  		</td>  		<td>  			<p>CANINHA  			MINEIRA PRATA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.313.372/0001-91</p>  		</td>  		<td>  			<p>CANINHA  			MINEIRA PRATA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14.417.774/0001-27</p>  		</td>  		<td>  			<p>CACHAÇA  			SOUZA PAIOL AMBURANA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.313.372/0001-91 | CANINHA MINEIRA OURO | De 671ml até 1000ml | 2208.40.00 | K |
+| 05.313.372/0001-91 | CANINHA MINEIRA OURO | De 181ml até 375ml | 2208.40.00 | D |
+| 05.313.372/0001-91 | CANINHA MINEIRA OURO | Até 180ml | 2208.40.00 | B |
+| 05.313.372/0001-91 | CANINHA MINEIRA OURO | De 376ml até 670ml | 2208.40.00 | I |
+| 05.313.372/0001-91 | CANINHA MINEIRA PRATA | Até 180ml | 2208.40.00 | B |
+| 05.313.372/0001-91 | CANINHA MINEIRA PRATA | De 181ml até 375ml | 2208.40.00 | D |
+| 05.313.372/0001-91 | CANINHA MINEIRA PRATA | De 376ml até 670ml | 2208.40.00 | I |
+| 05.313.372/0001-91 | CANINHA MINEIRA PRATA | De 671ml até 1000ml | 2208.40.00 | K |
+| 14.417.774/0001-27 | CACHAÇA SOUZA PAIOL AMBURANA | De 376ml até 670ml | 2208.40.00 | J |

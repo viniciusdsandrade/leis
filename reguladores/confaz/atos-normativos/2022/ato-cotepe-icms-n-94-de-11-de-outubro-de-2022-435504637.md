@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Sant
 
 **Art. 1º** O item 5 fica acrescido ao campo referente ao Estado de Santa Catarina do Anexo Único do Ato COTEPE/ICMS nº 2, de 3 de janeiro de 2020, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>24.588.716/0001-10</p></td>      <td rowspan="1" colspan="1"><p>25.811.377-4</p></td>      <td rowspan="1" colspan="1"><p>BLUESHIFT GERAÇÃO E COMERCIALIZAÇÃO DE ENERGIA LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SANTA CATARINA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>5</td><td>SC</td><td>24.588.716/0001-10</td><td>25.811.377-4</td><td>BLUESHIFT GERAÇÃO E COMERCIALIZAÇÃO DE ENERGIA LTDA</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

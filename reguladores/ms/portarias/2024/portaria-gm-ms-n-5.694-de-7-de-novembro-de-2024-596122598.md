@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL A SER SUSPENSO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>1304062</p></td>      <td rowspan="1" colspan="1"><p>Tabatinga</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>Hospital de Guarnição de Tabatinga</p></td>      <td rowspan="1" colspan="1"><p>2016125</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.272.000,00</p></td>      <td rowspan="1" colspan="1"><p>Portaria GM/MS nº 1.429 de 27 de maio de 2020</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | NOME DO ESTABELECIMENTO | CNES | VALOR ANUAL A SER SUSPENSO | PORTARIA DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1304062 | Tabatinga | ESTADUAL | Hospital de Guarnição de Tabatinga | 2016125 | R$ 1.272.000,00 | Portaria GM/MS nº 1.429 de 27 de maio de 2020 |

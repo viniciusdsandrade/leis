@@ -31,7 +31,9 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>EQUIPAMENTOS E INSUMOS</p> </td> </tr><tr><td> <p>14.19</p> </td> <td> <p>8467.89.00</p> </td> <td> <p>Roçadeiras e podadores com motor elétrico  ou  não  elétrico incorporado,  de uso manual.</p> </td> </tr></tbody></table>
+| ITEM | NCM | EQUIPAMENTOS E INSUMOS |
+| --- | --- | --- |
+| 14.19 | 8467.89.00 | Roçadeiras e podadores com motor elétrico ou não elétrico incorporado, de uso manual. |
 
 ”.
 

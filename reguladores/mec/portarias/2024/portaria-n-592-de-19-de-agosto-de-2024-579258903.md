@@ -21,10 +21,34 @@ O Reitor da Universidade Federal de Viçosa, no uso de suas atribuições, confe
 
 1\. extinguir os seguintes cargos de direção e funções gratificadas, da Pró-Reitoria de Extensão e Cultura:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomenclatura</p></td>      <td rowspan="1" colspan="1"><p>Nível</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessora Especial</p></td>      <td rowspan="1" colspan="1"><p>CD-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessora Especial</p></td>      <td rowspan="1" colspan="1"><p>CD-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe da Divisão de Assuntos Culturais</p></td>      <td rowspan="1" colspan="1"><p>FG-1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção-Impressão</p></td>      <td rowspan="1" colspan="1"><p>FG-7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção-Editorial EDT</p></td>      <td rowspan="1" colspan="1"><p>FG-6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Serviço-Estágios - DEX</p></td>      <td rowspan="1" colspan="1"><p>FG-5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção - Apoio Técnico</p></td>      <td rowspan="1" colspan="1"><p>FG-7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção - Expediente da Divisão de Assuntos Culturais</p></td>      <td rowspan="1" colspan="1"><p>FG-7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção - Secretaria Conselho Editorial da Editora UFV</p></td>      <td rowspan="1" colspan="1"><p>FG-7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Apoio - Semana do Fazendeiro</p></td>      <td rowspan="1" colspan="1"><p>FG-5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setor - Apoio Técnico</p></td>      <td rowspan="1" colspan="1"><p>FG-7</p></td>     </tr>    </tbody>   </table>
+| Nomenclatura | Nível |
+| --- | --- |
+| Assessora Especial | CD-4 |
+| Assessora Especial | CD-4 |
+| Chefe da Divisão de Assuntos Culturais | FG-1 |
+| Chefe de Seção-Impressão | FG-7 |
+| Chefe de Seção-Editorial EDT | FG-6 |
+| Chefe de Serviço-Estágios - DEX | FG-5 |
+| Chefe de Seção - Apoio Técnico | FG-7 |
+| Chefe de Seção - Expediente da Divisão de Assuntos Culturais | FG-7 |
+| Chefe de Seção - Secretaria Conselho Editorial da Editora UFV | FG-7 |
+| Serviço de Apoio - Semana do Fazendeiro | FG-5 |
+| Setor - Apoio Técnico | FG-7 |
 
 2\. criar os seguintes cargos de direção e funções gratificadas, da Pró-Reitoria de Extensão e Cultura:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomenclatura</p></td>      <td rowspan="1" colspan="1"><p>Sigla</p></td>      <td rowspan="1" colspan="1"><p>Nível</p></td>      <td rowspan="1" colspan="1"><p>Código Siorg</p></td>      <td rowspan="1" colspan="1"><p>Código Siape</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor de Arte, Cultura e Eventos</p></td>      <td rowspan="1" colspan="1"><p>DIC</p></td>      <td rowspan="1" colspan="1"><p>CD-04</p></td>      <td rowspan="1" colspan="1"><p>422349</p></td>      <td rowspan="1" colspan="1"><p>1194</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe da Divisão de Arte Cultura</p></td>      <td rowspan="1" colspan="1"><p>DAC</p></td>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>422351</p></td>      <td rowspan="1" colspan="1"><p>1197</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção - Expediente da DAC</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FG-7</p></td>      <td rowspan="1" colspan="1"><p>422352</p></td>      <td rowspan="1" colspan="1"><p>1200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção - Casa UFV de Música</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FG-7</p></td>      <td rowspan="1" colspan="1"><p>422353</p></td>      <td rowspan="1" colspan="1"><p>1201</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção - Casa Arthur Bernardes</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FG-7</p></td>      <td rowspan="1" colspan="1"><p>422354</p></td>      <td rowspan="1" colspan="1"><p>1199</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção - Controle e Manutenção de Equipamentos e Auditórios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FG-7</p></td>      <td rowspan="1" colspan="1"><p>422410</p></td>      <td rowspan="1" colspan="1"><p>1203</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor de Extensão</p></td>      <td rowspan="1" colspan="1"><p>DIX</p></td>      <td rowspan="1" colspan="1"><p>CD-04</p></td>      <td rowspan="1" colspan="1"><p>422350</p></td>      <td rowspan="1" colspan="1"><p>1193</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Serviço - Cursos e Eventos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FG-5</p></td>      <td rowspan="1" colspan="1"><p>422369</p></td>      <td rowspan="1" colspan="1"><p>1202</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Serviço - Estágios</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FG-5</p></td>      <td rowspan="1" colspan="1"><p>422370</p></td>      <td rowspan="1" colspan="1"><p>1198</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção - Acabamento</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FG-7</p></td>      <td rowspan="1" colspan="1"><p>422409</p></td>      <td rowspan="1" colspan="1"><p>1195</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção - Editorial e Arte</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FG-6</p></td>      <td rowspan="1" colspan="1"><p>422429</p></td>      <td rowspan="1" colspan="1"><p>1196</p></td>     </tr>    </tbody>   </table>
+| Nomenclatura | Sigla | Nível | Código Siorg | Código Siape |
+| --- | --- | --- | --- | --- |
+| Diretor de Arte, Cultura e Eventos | DIC | CD-04 | 422349 | 1194 |
+| Chefe da Divisão de Arte Cultura | DAC | FG-1 | 422351 | 1197 |
+| Chefe de Seção - Expediente da DAC |  | FG-7 | 422352 | 1200 |
+| Chefe de Seção - Casa UFV de Música |  | FG-7 | 422353 | 1201 |
+| Chefe de Seção - Casa Arthur Bernardes |  | FG-7 | 422354 | 1199 |
+| Chefe de Seção - Controle e Manutenção de Equipamentos e Auditórios |  | FG-7 | 422410 | 1203 |
+| Diretor de Extensão | DIX | CD-04 | 422350 | 1193 |
+| Chefe de Serviço - Cursos e Eventos |  | FG-5 | 422369 | 1202 |
+| Chefe de Serviço - Estágios |  | FG-5 | 422370 | 1198 |
+| Chefe de Seção - Acabamento |  | FG-7 | 422409 | 1195 |
+| Chefe de Seção - Editorial e Arte |  | FG-6 | 422429 | 1196 |
 
 DEMETRIUS DAVID DA SILVA

@@ -27,4 +27,6 @@ MARCELO HENRIQUE DE MELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RG</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>ISADORA COSTA SANTOS VILLEGAS</p></td><td><p>1417012</p></td><td><p>2800112</p></td><td><p>25000.081456/2014-05</p></td></tr></table>
+| NOME | RG | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| ISADORA COSTA SANTOS VILLEGAS | 1417012 | 2800112 | 25000.081456/2014-05 |

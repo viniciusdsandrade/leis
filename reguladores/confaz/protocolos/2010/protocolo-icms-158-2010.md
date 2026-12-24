@@ -61,7 +61,9 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota interna ou 
 
 **“ANEXO ÚNICO**
 
-<table><tr><td>      <p>               <strong>         Item         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         Código    NCM/SH         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         Descrição         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         MVA-ST    Original (%)         </strong></p><p></p>                          </td>    </tr><tr><td>      <p>               1        </p><p></p>                  </td>     <td>      <p>               9503.00        </p><p></p>                  </td>     <td>      <p>               Triciclos, patinetes, carros de pedais e outros brinquedos    semelhantes de rodas; carrinhos para bonecos, bonecos, outros brinquedos,    modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e    quebra-cabeças (“puzzles”) de qualquer tipo.        </p><p></p>                  </td>     <td>      <p>               57        </p><p></p>                  </td>    </tr></table>
+| **Item** | **Código NCM/SH** | **Descrição** | **MVA-ST Original (%)** |
+| --- | --- | --- | --- |
+| 1 | 9503.00 | Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos, bonecos, outros brinquedos, modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e quebra-cabeças (“puzzles”) de qualquer tipo. | 57 |
 
 ”
 

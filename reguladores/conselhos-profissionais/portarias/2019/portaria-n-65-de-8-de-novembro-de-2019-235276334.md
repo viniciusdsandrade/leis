@@ -25,13 +25,66 @@ O Presidente em Exercício do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE D
 
 SUPLEMENTA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>34.410,50</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>34.410,50</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>3.641,50</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>Pessoal e Encargos</p></td><td><p>3.641,50</p></td></tr><tr><td><p>6.3.1.1.01.01</p></td><td><p>Remuneração Pessoal</p></td><td><p>3.632,00</p></td></tr><tr><td><p>6.3.1.1.01.01.005</p></td><td><p>Férias</p></td><td><p>3.632,00</p></td></tr><tr><td><p>6.3.1.1.01.03</p></td><td><p>Benefícios a Pessoal</p></td><td><p>9,50</p></td></tr><tr><td><p>6.3.1.1.01.03.004</p></td><td><p>Plano odontológico</p></td><td><p>9,50</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>10.769,00</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>Material de Consumo</p></td><td><p>2.435,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>Material de Consumo</p></td><td><p>2.435,00</p></td></tr><tr><td><p>6.3.1.3.01.01.009</p></td><td><p>Aquisição de Softwares de Base</p></td><td><p>2.435,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>8.334,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>6.884,00</p></td></tr><tr><td><p>6.3.1.3.02.01.004</p></td><td><p>Serviços de Instrutores</p></td><td><p>2.848,00</p></td></tr><tr><td><p>6.3.1.3.02.01.005</p></td><td><p>Serviços de Informática</p></td><td><p>420,00</p></td></tr><tr><td><p>6.3.1.3.02.01.022</p></td><td><p>Demais Serviços Profissionais</p></td><td><p>3.177,00</p></td></tr><tr><td><p>6.3.1.3.02.01.026</p></td><td><p>Loc. de Bens Móveis, Máquinas e Equip.</p></td><td><p>20,00</p></td></tr><tr><td><p>6.3.1.3.02.01.029</p></td><td><p>Manutenção de Conservação Bens Móveis</p></td><td><p>419,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>Diárias</p></td><td><p>1.450,00</p></td></tr><tr><td><p>6.3.1.3.02.03.002</p></td><td><p>Conselheiros</p></td><td><p>1.450,00</p></td></tr><tr><td><p>6.3.1.6</p></td><td><p>Tributárias e Contributivas</p></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.1.6.01</p></td><td><p>Tributárias e Contributivas</p></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.1.6.01.02</p></td><td><p>Contribuições</p></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.1.6.01.02.001</p></td><td><p>Cota Parte</p></td><td><p>20.000,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 34.410,50 |
+| 6.3.1 | Despesas Correntes | 34.410,50 |
+| 6.3.1.1 | Pessoal e Encargos | 3.641,50 |
+| 6.3.1.1.01 | Pessoal e Encargos | 3.641,50 |
+| 6.3.1.1.01.01 | Remuneração Pessoal | 3.632,00 |
+| 6.3.1.1.01.01.005 | Férias | 3.632,00 |
+| 6.3.1.1.01.03 | Benefícios a Pessoal | 9,50 |
+| 6.3.1.1.01.03.004 | Plano odontológico | 9,50 |
+| 6.3.1.3 | Uso de Bens e Serviços | 10.769,00 |
+| 6.3.1.3.01 | Material de Consumo | 2.435,00 |
+| 6.3.1.3.01.01 | Material de Consumo | 2.435,00 |
+| 6.3.1.3.01.01.009 | Aquisição de Softwares de Base | 2.435,00 |
+| 6.3.1.3.02 | Serviços | 8.334,00 |
+| 6.3.1.3.02.01 | Serviços | 6.884,00 |
+| 6.3.1.3.02.01.004 | Serviços de Instrutores | 2.848,00 |
+| 6.3.1.3.02.01.005 | Serviços de Informática | 420,00 |
+| 6.3.1.3.02.01.022 | Demais Serviços Profissionais | 3.177,00 |
+| 6.3.1.3.02.01.026 | Loc. de Bens Móveis, Máquinas e Equip. | 20,00 |
+| 6.3.1.3.02.01.029 | Manutenção de Conservação Bens Móveis | 419,00 |
+| 6.3.1.3.02.03 | Diárias | 1.450,00 |
+| 6.3.1.3.02.03.002 | Conselheiros | 1.450,00 |
+| 6.3.1.6 | Tributárias e Contributivas | 20.000,00 |
+| 6.3.1.6.01 | Tributárias e Contributivas | 20.000,00 |
+| 6.3.1.6.01.02 | Contribuições | 20.000,00 |
+| 6.3.1.6.01.02.001 | Cota Parte | 20.000,00 |
 
 Parágrafo Único. Os Recursos para a cobertura do crédito serão provenientes da anulação parcial (total) das seguintes dotações:
 
 ANULA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>34.410,50</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>31.545,50</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>3.685,00</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>Material de Consumo</p></td><td><p>3.685,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>Material de Consumo</p></td><td><p>3.685,00</p></td></tr><tr><td><p>6.3.1.3.01.01.002</p></td><td><p>Impressos, Formulários e Papeis</p></td><td><p>1.600,00</p></td></tr><tr><td><p>6.3.1.3.01.01.005</p></td><td><p>Bandeiras, Flâmulas e Placas</p></td><td><p>122,56</p></td></tr><tr><td><p>6.3.1.3.01.01.007</p></td><td><p>Material para Divulgação</p></td><td><p>1.962,44</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>27.860,50</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>25.160,50</p></td></tr><tr><td><p>6.3.1.3.02.01.008</p></td><td><p>Serv. De Limpeza, Conserv. E Jardinagem</p></td><td><p>254,46</p></td></tr><tr><td><p>6.3.1.3.02.01.009</p></td><td><p>Seguros de Bens Móveis</p></td><td><p>1.900,00</p></td></tr><tr><td><p>6.3.1.3.02.01.024</p></td><td><p>Seguros de Bens Imóveis</p></td><td><p>1.368,62</p></td></tr><tr><td><p>6.3.1.3.02.01.027</p></td><td><p>Locações de Bens Imóveis</p></td><td><p>660,00</p></td></tr><tr><td><p>6.3.1.3.02.01.030</p></td><td><p>Manutenção e Conservação Bens Imóveis</p></td><td><p>20.977,42</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>Diárias</p></td><td><p>2.700,00</p></td></tr><tr><td><p>6.3.1.3.02.03.001</p></td><td><p>Funcionários</p></td><td><p>1.300,00</p></td></tr><tr><td><p>6.3.1.3.02.03.002</p></td><td><p>Conselheiros</p></td><td><p>1.250,00</p></td></tr><tr><td><p>6.3.1.3.02.03.003</p></td><td><p>Colaboradores</p></td><td><p>150,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>Despesas de Capital</p></td><td><p>2.865,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>Investimentos</p></td><td><p>2.865,00</p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>2.865,00</p></td></tr><tr><td><p>6.3.2.1.03.01</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>2.865,00</p></td></tr><tr><td><p>6.3.2.1.03.01.001</p></td><td><p>Móveis e Utensílios de Escritório</p></td><td><p>10,00</p></td></tr><tr><td><p>6.3.2.1.03.01.003</p></td><td><p>Instalações</p></td><td><p>420,00</p></td></tr><tr><td><p>6.3.2.1.03.01.007</p></td><td><p>Sistemas de Proc. De Dados-Software</p></td><td><p>2.435,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 34.410,50 |
+| 6.3.1 | Despesas Correntes | 31.545,50 |
+| 6.3.1.3 | Uso de Bens e Serviços | 3.685,00 |
+| 6.3.1.3.01 | Material de Consumo | 3.685,00 |
+| 6.3.1.3.01.01 | Material de Consumo | 3.685,00 |
+| 6.3.1.3.01.01.002 | Impressos, Formulários e Papeis | 1.600,00 |
+| 6.3.1.3.01.01.005 | Bandeiras, Flâmulas e Placas | 122,56 |
+| 6.3.1.3.01.01.007 | Material para Divulgação | 1.962,44 |
+| 6.3.1.3.02 | Serviços | 27.860,50 |
+| 6.3.1.3.02.01 | Serviços | 25.160,50 |
+| 6.3.1.3.02.01.008 | Serv. De Limpeza, Conserv. E Jardinagem | 254,46 |
+| 6.3.1.3.02.01.009 | Seguros de Bens Móveis | 1.900,00 |
+| 6.3.1.3.02.01.024 | Seguros de Bens Imóveis | 1.368,62 |
+| 6.3.1.3.02.01.027 | Locações de Bens Imóveis | 660,00 |
+| 6.3.1.3.02.01.030 | Manutenção e Conservação Bens Imóveis | 20.977,42 |
+| 6.3.1.3.02.03 | Diárias | 2.700,00 |
+| 6.3.1.3.02.03.001 | Funcionários | 1.300,00 |
+| 6.3.1.3.02.03.002 | Conselheiros | 1.250,00 |
+| 6.3.1.3.02.03.003 | Colaboradores | 150,00 |
+| 6.3.2 | Despesas de Capital | 2.865,00 |
+| 6.3.2.1 | Investimentos | 2.865,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 2.865,00 |
+| 6.3.2.1.03.01 | Equipamentos e Materiais Permanentes | 2.865,00 |
+| 6.3.2.1.03.01.001 | Móveis e Utensílios de Escritório | 10,00 |
+| 6.3.2.1.03.01.003 | Instalações | 420,00 |
+| 6.3.2.1.03.01.007 | Sistemas de Proc. De Dados-Software | 2.435,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua assinatura, revogando-se as disposições em contrário.
 

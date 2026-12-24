@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Belo Monte</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>043</p></td>      <td rowspan="1" colspan="1"><p>02/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037989/2024-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Olho D`Água das Flores</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>012</p></td>      <td rowspan="1" colspan="1"><p>17/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037827/2024-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Aparecida</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>1154</p></td>      <td rowspan="1" colspan="1"><p>24/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037915/2024-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Sanharó</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>04/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037717/2024-30</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AL | Belo Monte | Estiagem - 1.4.1.1.0 | 043 | 02/10/2024 | 59051.037989/2024-30 |
+| AL | Olho D\`Água das Flores | Estiagem - 1.4.1.1.0 | 012 | 17/09/2024 | 59051.037827/2024-00 |
+| PB | Aparecida | Estiagem - 1.4.1.1.0 | 1154 | 24/09/2024 | 59051.037915/2024-01 |
+| PE | Sanharó | Estiagem - 1.4.1.1.0 | 31 | 04/09/2024 | 59051.037717/2024-30 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

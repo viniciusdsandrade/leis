@@ -41,6 +41,15 @@ Diretor-Secretário
 
 TABELA DE VALORES
 
-<table><tr></tr><tr><td><p>CATEGORIA</p></td><td><p>VALORES</p></td></tr><tr><td><p>JETON</p></td><td><p>R$ 350,00</p></td></tr><tr><td><p>DIÁRIA DE CONSELHEIROS</p></td><td><p>R$ 700,00</p></td></tr><tr><td><p>DIÁRIA DE CONSELHEIROS DE REGIONAL</p></td><td><p>R$ 600,00</p></td></tr><tr><td><p>DIÁRIA DE NÃO CONSELHEIROS</p></td><td><p>R$ 500,00</p></td></tr><tr><td><p>DIÁRIA INTERNACIONAL (AMÉRICA DO SUL)</p></td><td><p>US$ 400,00 (DÓLAR AMERICANO</p></td></tr><tr><td><p>DIÁRIA INTERNACIONAL (DEMAIS PAÍSES)</p></td><td><p>US$ 600,00 (DÓLAR AMERICANO)</p></td></tr><tr><td><p>DIÁRIA DE AGENTE FISCAL</p></td><td><p>R$ 400,00</p></td></tr><tr><td><p>AUXÍLIO DE REPRESENTAÇÃO</p></td><td><p>R$ 280,00</p></td></tr></table>
+| CATEGORIA | VALORES |
+| --- | --- |
+| JETON | R$ 350,00 |
+| DIÁRIA DE CONSELHEIROS | R$ 700,00 |
+| DIÁRIA DE CONSELHEIROS DE REGIONAL | R$ 600,00 |
+| DIÁRIA DE NÃO CONSELHEIROS | R$ 500,00 |
+| DIÁRIA INTERNACIONAL (AMÉRICA DO SUL) | US$ 400,00 (DÓLAR AMERICANO |
+| DIÁRIA INTERNACIONAL (DEMAIS PAÍSES) | US$ 600,00 (DÓLAR AMERICANO) |
+| DIÁRIA DE AGENTE FISCAL | R$ 400,00 |
+| AUXÍLIO DE REPRESENTAÇÃO | R$ 280,00 |
 
 (\*) Atualização da diária de fiscal, aprovado na XII Sessão da VII Reunião Plenária Extraordinária do 7º Corpo de Conselheiros do Conselho Nacional de Técnicos em Radiologia, ocorrida no dia 15 de dezembro de 2.018.

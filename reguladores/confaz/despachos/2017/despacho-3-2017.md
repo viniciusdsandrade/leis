@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VVS SISTEMAS COMÉRCIO E SERVIÇOS DE INFORMÁTICA LTDA - ME</p> </td> <td> <p>06.022.681/0001-75</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2212016, nome: C-Plus PDV versão: 1.0.12.1, código MD-5: 88CF56B6AF4800F085A8010B2B9190C6 *CPLUSPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VVS SISTEMAS COMÉRCIO E SERVIÇOS DE INFORMÁTICA LTDA - ME | 06.022.681/0001-75 | Laudo de Análise Funcional de PAF-ECF número: POL2212016, nome: C-Plus PDV versão: 1.0.12.1, código MD-5: 88CF56B6AF4800F085A8010B2B9190C6 \*CPLUSPDV |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

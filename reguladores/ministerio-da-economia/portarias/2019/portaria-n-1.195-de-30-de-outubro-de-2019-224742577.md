@@ -185,4 +185,30 @@ ROGÉRIO MARINHO
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Motivo do afastamento</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Aposentadoria por invalidez.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cárcere.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cargo Eletivo - Candidato a cargo eletivo.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cessão / Requisição.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Licença Maternidade inclusive suas antecipações e prorrogações</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Licença não remunerada ou sem vencimento</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Mandato Eleitoral - Afastamento temporário para o exercício de mandato eleitoral, com ou sem remuneração.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Mandato Sindical - Afastamento temporário para exercício de mandato sindical.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Violência doméstica e familiar.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Participação no Conselho Nacional de Previdência Social-CNPS.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Qualificação - Afastamento por suspensão do contrato</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Representação Sindical.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Serviço Militar - Afastamento temporário para prestar serviço militar obrigatório.</p> 			</td> 		</tr> 	</tbody> </table>
+Motivo do afastamento
+
+Aposentadoria por invalidez.
+
+Cárcere.
+
+Cargo Eletivo - Candidato a cargo eletivo.
+
+Cessão / Requisição.
+
+Licença Maternidade inclusive suas antecipações e prorrogações
+
+Licença não remunerada ou sem vencimento
+
+Mandato Eleitoral - Afastamento temporário para o exercício de mandato eleitoral, com ou sem remuneração.
+
+Mandato Sindical - Afastamento temporário para exercício de mandato sindical.
+
+Violência doméstica e familiar.
+
+Participação no Conselho Nacional de Previdência Social-CNPS.
+
+Qualificação - Afastamento por suspensão do contrato
+
+Representação Sindical.
+
+Serviço Militar - Afastamento temporário para prestar serviço militar obrigatório.

@@ -23,10 +23,38 @@ O PRESIDENTE DO CONSELHO FEDERAL DE CONTABILIDADE, no uso de suas atribuições 
 
 **Art. 1º** Fica aprovado crédito adicional suplementar no orçamento do CFC para o exercício financeiro de 2024, no valor de R$ 303.000,00 (trezentos e três mil reais) para as seguintes rubricas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução Da Despesa</p></td>      <td rowspan="1" colspan="1"><p>303.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>303.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal E Encargos</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>Pessoal E Encargos</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03</p></td>      <td rowspan="1" colspan="1"><p>Benefícios A Pessoal</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.004</p></td>      <td rowspan="1" colspan="1"><p>Plano Odontológico</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso De Bens E Serviços</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.040</p></td>      <td rowspan="1" colspan="1"><p>Publicações Técnicas</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>303.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução Da Despesa</td><td>303.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas Correntes</td><td>303.000,00</td></tr>
+<tr><td>6.3.1.1</td><td>Pessoal E Encargos</td><td>3.000,00</td></tr>
+<tr><td>6.3.1.1.01</td><td>Pessoal E Encargos</td><td>3.000,00</td></tr>
+<tr><td>6.3.1.1.01.03</td><td>Benefícios A Pessoal</td><td>3.000,00</td></tr>
+<tr><td>6.3.1.1.01.03.004</td><td>Plano Odontológico</td><td>3.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso De Bens E Serviços</td><td>300.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>300.000,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>Serviços</td><td>300.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.040</td><td>Publicações Técnicas</td><td>300.000,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>303.000,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos oriundos da Anulação Parcial de Dotações Orçamentária:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução Da Despesa</p></td>      <td rowspan="1" colspan="1"><p>303.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>303.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal E Encargos</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>Pessoal E Encargos</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03</p></td>      <td rowspan="1" colspan="1"><p>Benefícios A Pessoal</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.003</p></td>      <td rowspan="1" colspan="1"><p>Plano De Saúde</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso De Bens E Serviços</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>Loc. De Bens Móveis, Máquinas E Equip.</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das anulações</p></td>      <td rowspan="1" colspan="1"><p>303.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução Da Despesa</td><td>303.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas Correntes</td><td>303.000,00</td></tr>
+<tr><td>6.3.1.1</td><td>Pessoal E Encargos</td><td>3.000,00</td></tr>
+<tr><td>6.3.1.1.01</td><td>Pessoal E Encargos</td><td>3.000,00</td></tr>
+<tr><td>6.3.1.1.01.03</td><td>Benefícios A Pessoal</td><td>3.000,00</td></tr>
+<tr><td>6.3.1.1.01.03.003</td><td>Plano De Saúde</td><td>3.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso De Bens E Serviços</td><td>300.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>300.000,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>Serviços</td><td>300.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.026</td><td>Loc. De Bens Móveis, Máquinas E Equip.</td><td>300.000,00</td></tr>
+<tr><td colspan="2">Total das anulações</td><td>303.000,00</td></tr>
+</table>
 
 Aécio Prado Dantas Júnior

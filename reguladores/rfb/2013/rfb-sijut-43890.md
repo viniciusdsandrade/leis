@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43890/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43890/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43890"
-sha256_texto: "c85c91bfd258e7cb8619813d6b83288faaf30778d7a0c69e069c878c2ba69c02"
+sha256_texto: "659ec8364a9c968e2084a6e2076b0bd407b75e0b661afff535d0b2af00bb60d7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 15, de 4 de julho de 2013
@@ -37,4 +37,6 @@ ANEXO ÚNICO
 
 Enquadramento de produto para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>06.337.425/0001-77</p>    </td>    <td>    <p>VINHOS TURRA (VINHO COMUM)</p>    </td>    <td>    <p>Acima de 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>E</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 06.337.425/0001-77 | VINHOS TURRA (VINHO COMUM) | Acima de 1000ml | 2204.21.00 | E |

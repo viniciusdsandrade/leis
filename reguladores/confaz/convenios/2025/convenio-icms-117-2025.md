@@ -123,8 +123,18 @@ V - outros critérios que considerar necessários para controle do parcelamento.
 
 ## ANEXO I
 
-<table><tbody><tr><td colspan="5"> <p>PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS</p> <p>COMPOSTOS DE IMPOSTO E MULTA</p> </td> </tr><tr><td colspan="5"> <p>PRAZO DE PAGAMENTO</p> </td> </tr><tr><td> <p>À VISTA</p> </td> <td> <p>ATÉ 3 PARCELAS</p> </td> <td> <p>DE 4 A 12 PARCELAS</p> </td> <td> <p>DE 13 A 30 PARCELAS</p> </td> <td> <p>DE 31 A 60 PARCELAS</p> </td> </tr><tr><td> <p>100%</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>75%</p> </td> <td> <p>65%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5">PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS<br>COMPOSTOS DE IMPOSTO E MULTA</td></tr>
+<tr><td colspan="5">PRAZO DE PAGAMENTO</td></tr>
+<tr><td>À VISTA</td><td>ATÉ 3 PARCELAS</td><td>DE 4 A 12 PARCELAS</td><td>DE 13 A 30 PARCELAS</td><td>DE 31 A 60 PARCELAS</td></tr>
+<tr><td>100%</td><td>90%</td><td>85%</td><td>75%</td><td>65%</td></tr>
+</table>
 
 ## ANEXO II
 
-<table><tbody><tr><td colspan="5"> <p>PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS</p> <p>COMPOSTOS APENAS DE MULTA</p> </td> </tr><tr><td colspan="5"> <p>PRAZO DE PAGAMENTO</p> </td> </tr><tr><td> <p>À VISTA</p> </td> <td> <p>ATÉ 3 PARCELAS</p> </td> <td> <p>DE 4 A 12 PARCELAS</p> </td> <td> <p>DE 13 A 30 PARCELAS</p> </td> <td> <p>DE 31 A 60 PARCELAS</p> </td> </tr><tr><td> <p>80%</p> </td> <td> <p>75%</p> </td> <td> <p>70%</p> </td> <td> <p>65%</p> </td> <td> <p>55%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5">PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS<br>COMPOSTOS APENAS DE MULTA</td></tr>
+<tr><td colspan="5">PRAZO DE PAGAMENTO</td></tr>
+<tr><td>À VISTA</td><td>ATÉ 3 PARCELAS</td><td>DE 4 A 12 PARCELAS</td><td>DE 13 A 30 PARCELAS</td><td>DE 31 A 60 PARCELAS</td></tr>
+<tr><td>80%</td><td>75%</td><td>70%</td><td>65%</td><td>55%</td></tr>
+</table>

@@ -27,9 +27,33 @@ CONSIDERANDO o excesso de arrecadação até o mês de junho de 2021 e o prováv
 
 Parágrafo Único. Para a abertura do presente Crédito Adicional Suplementar será utilizado recurso proveniente de excesso de arrecadação, conforme especificado abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>SUPLEMENTAÇÃO DA RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Profissionais</p></td>      <td rowspan="1" colspan="1"><p>234.765.80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>Organizações contábeis</p></td>      <td rowspan="1" colspan="1"><p>32.285.84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2.02.01.001</p></td>      <td rowspan="1" colspan="1"><p>Profissionais</p></td>      <td rowspan="1" colspan="1"><p>12.772.94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2.02.01.002</p></td>      <td rowspan="1" colspan="1"><p>Organizações contábeis</p></td>      <td rowspan="1" colspan="1"><p>20.828.87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2.02.09.007</p></td>      <td rowspan="1" colspan="1"><p>Receita de ônus de sucumbência</p></td>      <td rowspan="1" colspan="1"><p>6.280.42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2.02.09.008</p></td>      <td rowspan="1" colspan="1"><p>Custas processuais</p></td>      <td rowspan="1" colspan="1"><p>1.327.74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.02.01.001</p></td>      <td rowspan="1" colspan="1"><p>Profissionais</p></td>      <td rowspan="1" colspan="1"><p>51.722.82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.03.01.001</p></td>      <td rowspan="1" colspan="1"><p>Profissionais</p></td>      <td rowspan="1" colspan="1"><p>5.377.23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.04.01.001</p></td>      <td rowspan="1" colspan="1"><p>Profissionais</p></td>      <td rowspan="1" colspan="1"><p>25.533.50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Profissionais</p></td>      <td rowspan="1" colspan="1"><p>27.181.92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>Profissionais</p></td>      <td rowspan="1" colspan="1"><p>10.922.92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DA SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>429.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">SUPLEMENTAÇÃO DA RECEITA</td></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.2.1.1.01.01.001</td><td>Profissionais</td><td>234.765.80</td></tr>
+<tr><td>6.2.1.1.01.01.002</td><td>Organizações contábeis</td><td>32.285.84</td></tr>
+<tr><td>6.2.1.2.02.01.001</td><td>Profissionais</td><td>12.772.94</td></tr>
+<tr><td>6.2.1.2.02.01.002</td><td>Organizações contábeis</td><td>20.828.87</td></tr>
+<tr><td>6.2.1.2.02.09.007</td><td>Receita de ônus de sucumbência</td><td>6.280.42</td></tr>
+<tr><td>6.2.1.2.02.09.008</td><td>Custas processuais</td><td>1.327.74</td></tr>
+<tr><td>6.2.1.3.02.01.001</td><td>Profissionais</td><td>51.722.82</td></tr>
+<tr><td>6.2.1.3.03.01.001</td><td>Profissionais</td><td>5.377.23</td></tr>
+<tr><td>6.2.1.3.04.01.001</td><td>Profissionais</td><td>25.533.50</td></tr>
+<tr><td>6.2.1.9.01.01.001</td><td>Profissionais</td><td>27.181.92</td></tr>
+<tr><td>6.2.1.9.01.02.001</td><td>Profissionais</td><td>10.922.92</td></tr>
+<tr><td colspan="2">TOTAL DA SUPLEMENTAÇÃO</td><td>429.000,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>SUPLEMENTAÇÃO DA DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01.02.002</p></td>      <td rowspan="1" colspan="1"><p>Despesas com cobrança</p></td>      <td rowspan="1" colspan="1"><p>10.000.00</p></td>      <td rowspan="1" colspan="1"><p>5015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>Cota parte</p></td>      <td rowspan="1" colspan="1"><p>365.000,00</p></td>      <td rowspan="1" colspan="1"><p>5014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>Indenizações, restituições e reposições</p></td>      <td rowspan="1" colspan="1"><p>54.000,00</p></td>      <td rowspan="1" colspan="1"><p>1005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DA SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="2"><p>429.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">SUPLEMENTAÇÃO DA DESPESA</td></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td><td>Projeto</td></tr>
+<tr><td>6.3.1.4.01.02.002</td><td>Despesas com cobrança</td><td>10.000.00</td><td>5015</td></tr>
+<tr><td>6.3.1.6.01.02.001</td><td>Cota parte</td><td>365.000,00</td><td>5014</td></tr>
+<tr><td>6.3.1.9.01.01.002</td><td>Indenizações, restituições e reposições</td><td>54.000,00</td><td>1005</td></tr>
+<tr><td colspan="2">TOTAL DA SUPLEMENTAÇÃO</td><td colspan="2">429.000,00</td></tr>
+</table>
 
 **Art. 2º.** Esta Resolução entra em vigor nesta data.
 

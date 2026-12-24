@@ -37,7 +37,9 @@ Considerando a documentação apresentada pelo Município de Capanema (PA) em pr
 
 **Art. 1º** Fica renovada a qualificação da Unidade de Pronto Atendimento - UPA 24h, Nova (Manoel Maria Serrão Valente), localizada no Município de Capanema (PA), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>150220</p></td><td><p>PA</p></td><td><p>Capanema</p></td><td><p>6947077</p></td><td><p>Municipal</p></td><td><p>56953</p></td><td><p>Opção V</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO V</p></td><td><p>SIM</p></td><td><p>R$ 1.950.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CUSTEIO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | AMAZÔNIA LEGAL | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 150220 | PA | Capanema | 6947077 | Municipal | 56953 | Opção V | 82.02 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO V | SIM | R$ 1.950.000,00 |
 
 **Parágrafo único.** A qualificação será válida por três anos, podendo ser renovada mediante novo processo de avaliação, conforme § 1º do Inciso V do art. 83, do Capítulo V, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 

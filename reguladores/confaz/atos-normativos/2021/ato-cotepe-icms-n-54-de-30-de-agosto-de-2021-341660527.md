@@ -25,7 +25,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Mato
 
 **Art. 1º** Os itens 7 e 8 ficam acrescidos no campo referente ao Estado do Mato Grosso do Sul do Anexo Único do Ato COTEPE/ICMS nº 2, de 03 de janeiro de 2020, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: MATO GROSSO DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>14.194.451/0001-11</p></td>      <td rowspan="1" colspan="1"><p>28.460.832-7</p></td>      <td rowspan="1" colspan="1"><p>DELTA COMERCIALIZADORA DE GÁS LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>13.787.764/0001-10</p></td>      <td rowspan="1" colspan="1"><p>28.455.291-7</p></td>      <td rowspan="1" colspan="1"><p>DELTA GERAÇÃO DE ENERGIA INVESTIMENTO E PARTICIPAÇÕES LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: MATO GROSSO DO SUL</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>7</td><td>MS</td><td>14.194.451/0001-11</td><td>28.460.832-7</td><td>DELTA COMERCIALIZADORA DE GÁS LTDA.</td></tr>
+<tr><td>8</td><td>MS</td><td>13.787.764/0001-10</td><td>28.455.291-7</td><td>DELTA GERAÇÃO DE ENERGIA INVESTIMENTO E PARTICIPAÇÕES LTDA.</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

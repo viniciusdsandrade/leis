@@ -33,7 +33,10 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitado, como Unidade de Atenção Especializada em DRC com Hemodiálise, código 15.04 e com Diálise Peritoneal, código 15.05, o estabelecimento de saúde a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>SALVADOR</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL SAO RAFAEL S.A/HOSPITAL SAO RAFAEL/SALVADOR/BA</p></td>      <td rowspan="1" colspan="1"><p>0003808</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>27.372.066/0001-69</p></td>      <td rowspan="1" colspan="1"><p>ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE</p></td>      <td rowspan="1" colspan="1"><p>15.04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>ATENÇÃO ESPECIALIZADA EM DRC COM DIÁLISE PERITONEAL</p></td>      <td rowspan="1" colspan="1"><p>15.05</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | RAZÃO SOCIAL/NOME FANTASIA | CNES | GESTÃO | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | SALVADOR | HOSPITAL SAO RAFAEL S.A/HOSPITAL SAO RAFAEL/SALVADOR/BA | 0003808 | MUNICIPAL | 27.372.066/0001-69 | ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE | 15.04 |
+|  |  |  |  |  |  | ATENÇÃO ESPECIALIZADA EM DRC COM DIÁLISE PERITONEAL | 15.05 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

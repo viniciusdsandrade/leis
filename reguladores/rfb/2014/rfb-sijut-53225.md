@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53225/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53225/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53225"
-sha256_texto: "51e4c6e0aaea18b60865cb8fa07167d9e082f11030ef74e29b74942c9167c28b"
+sha256_texto: "9a2c016966de77cd960d41b1ecbb941ffb51b1bd6fe9195b10b50319ed76da50"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 35, de 10 de junho de 2014
@@ -27,7 +27,17 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PIRACICABA – S.P., no uso das atrib
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PRODUTO</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>TIPO  			DE RECIPIENTE</p>  		</td>  		<td>  			<p>CAPACIDADE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica de óleos essenciais de frutas</p>  		</td>  		<td>  			<p>D'Gusta  			Bananinha</p>  		</td>  		<td>  			<p>Não  			Retornável</p>  		</td>  		<td>  			<p>670  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica de óleos essenciais de frutas</p>  		</td>  		<td>  			<p>D'Gusta  			Bananinha</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica de óleos essenciais de frutas</p>  		</td>  		<td>  			<p>D'Gusta  			Canelinha</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>670  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica de óleos essenciais de frutas</p>  		</td>  		<td>  			<p>D'Gusta  			Canelinha</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica de óleos essenciais de frutas</p>  		</td>  		<td>  			<p>D'Gusta  			Coquinho</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>670  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica de óleos essenciais de frutas</p>  		</td>  		<td>  			<p>D'Gusta  			Coquinho</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>D'  			Gusta Prata</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>670  			e 750 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>D'Gusta   			Carvalho</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>670  			e 750 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cachaça</p>  		</td>  		<td>  			<p>D'Gusta  			Carvalho Reserva</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>670  			e 750 ml</p>  		</td>  	</tr>  </table>
+| PRODUTO | MARCA COMERCIAL | TIPO DE RECIPIENTE | CAPACIDADE |
+| --- | --- | --- | --- |
+| Bebida Alcoólica de óleos essenciais de frutas | D'Gusta Bananinha | Não Retornável | 670 ml |
+| Bebida Alcoólica de óleos essenciais de frutas | D'Gusta Bananinha | Não retornável | 750 ml |
+| Bebida Alcoólica de óleos essenciais de frutas | D'Gusta Canelinha | Não retornável | 670 ml |
+| Bebida Alcoólica de óleos essenciais de frutas | D'Gusta Canelinha | Não retornável | 750 ml |
+| Bebida Alcoólica de óleos essenciais de frutas | D'Gusta Coquinho | Não retornável | 670 ml |
+| Bebida Alcoólica de óleos essenciais de frutas | D'Gusta Coquinho | Não retornável | 750 ml |
+| Cachaça | D' Gusta Prata | Não retornável | 670 e 750 ml |
+| Cachaça | D'Gusta Carvalho | Não retornável | 670 e 750 ml |
+| Cachaça | D'Gusta Carvalho Reserva | Não retornável | 670 e 750 ml |
 
 LUIZ ANTONIO ARTHUSO
 

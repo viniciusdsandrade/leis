@@ -45,9 +45,29 @@ CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 01 PE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Inst de Olhos Vale do São Francisco / Clínica Médica Oftalmológica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 01.929.606/0001-79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2429985</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Guararapes, nº 1.702, Bairro: Centro, Petrolina/PE, CEP: 56.302- 970.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 01 PE 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 PE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - responsável técnico: Julio Emilio Lossio de Macedo, oftalmologista, CRM 11273;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Francisco Henrique Ferraz, oftalmologista, CRM 15672;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Germana Tereza Freitas Mourao, oftalmologista, CRM 18318;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: João Yure Duarte, oftalmologista, CRM 13950;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Igor Barbosa Mendes, oftalmologista, CRM 21181;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Monica de Farias Pombo Hilarião Pacheco, oftalmologista, CRM 21692.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Inst de Olhos Vale do São Francisco / Clínica Médica Oftalmológica
+
+II - CNPJ: 01.929.606/0001-79
+
+III - CNES: 2429985
+
+IV - endereço: Avenida Guararapes, nº 1.702, Bairro: Centro, Petrolina/PE, CEP: 56.302- 970.
+
+Nº do SNT: 1 11 01 PE 01
+
+II - responsável técnico: Julio Emilio Lossio de Macedo, oftalmologista, CRM 11273;
+
+III - membro: Francisco Henrique Ferraz, oftalmologista, CRM 15672;
+
+IV - membro: Germana Tereza Freitas Mourao, oftalmologista, CRM 18318;
+
+V - membro: João Yure Duarte, oftalmologista, CRM 13950;
+
+VI - membro: Igor Barbosa Mendes, oftalmologista, CRM 21181;
+
+VII - membro: Monica de Farias Pombo Hilarião Pacheco, oftalmologista, CRM 21692.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3541/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3541/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3541"
-sha256_texto: "87f1091c6853272a9550e55f1845d5f104b4e856cedb501f127c2d618c694b74"
+sha256_texto: "1a90259e54fe022584fa2bc13d84077441cfe5f8d41dedfadf6f393e6888d4cb"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 9, de 15 de fevereiro de 2002
@@ -33,4 +33,14 @@ EVERARDO MACIEL
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p><strong>Nº</strong></p>    </td>    <td>    <p><strong>DOCUMENTO</strong><br><strong>    DE OUTORGA</strong></p>    </td>    <td>    <p><strong>NOME DA    USINA</strong></p>    </td>    <td>    <p><strong>PROPRIETÁRIO</strong></p>    </td>   </tr>   <tr>    <td>    <p>001</p>    </td>    <td>    <p>Resol. n<del>º</del> 403, de 2001</p>    </td>    <td>    <p>UTE – Santo Antônio<br>    Sertãozinho/SP</p>    </td>    <td>    <p>Bioenergia Cogeradora Ltda.<br>    CNPJ/04.250.671/0001-61</p>    </td>   </tr>   <tr>    <td>    <p>002</p>    </td>    <td>    <p>Resol. n<del>º</del> 404, de 2001</p>    </td>    <td>    <p>UTE – São Francisco<br>    Sertãozinho/SP</p>    </td>    <td>    <p>Bioenergia Cogeradora Ltda.<br>    CNPJ/04.250.671/0001-61</p>    </td>   </tr>   <tr>    <td>    <p>003</p>    </td>    <td>    <p>Resol. n<del>º</del> 521, de 2001</p>    </td>    <td>    <p>UTE – Gramame<br>    Pedras de Fogo/PB</p>    </td>    <td>    <p>Gramame Industrial e Agrícola S/A.<br>    CNPJ/08.867.368/0001-63</p>    </td>   </tr>   <tr>    <td>    <p>004</p>    </td>    <td>    <p>Resol. n<del>º</del> 522, de 2001</p>    </td>    <td>    <p>UTE – JB<br>    Vitória de Santo Antão/PE</p>    </td>    <td>    <p>Destilaria JB Ltda.<br>    CNPJ/11.427.572/0001-78</p>    </td>   </tr>   <tr>    <td>    <p>005</p>    </td>    <td>    <p>Resol. n<del>º</del> 030, de 2002</p>    </td>    <td>    <p>EOL – Pirauá<br>    Macaparana/PE</p>    </td>    <td>    <p>Cooperativa de Energia, Comunicação e Desenvolvimento do    Vale do Sirigi Ltda. – CERSIL<br>    CNPJ/11.854.353/0001-75</p>    </td>   </tr>   <tr>    <td>    <p>006</p>    </td>    <td>    <p>Resol. n<del>º</del> 033, de 2002</p>    </td>    <td>    <p>PCH – Cabixi II<br>    Comodoro/MT</p>    </td>    <td>    <p>Cassol Indústria e Comércio de Madeiras Ltda.<br>    CNPJ/22845.499/0001-70</p>    </td>   </tr>   <tr>    <td>    <p>007</p>    </td>    <td>    <p>Resol. n<del>º</del> 034, de 2002</p>    </td>    <td>    <p>PCH – Capivari<br>    São Bonifácio/SC, São Martinho/SC</p>    </td>    <td>    <p>Cooperativa de Eletrificação Rural de Braço Norte Ltda.<br>    CNPJ/86.433.042/0001-31</p>    </td>   </tr>   <tr>    <td>    <p>008</p>    </td>    <td>    <p>Resol. n<del>º</del> 069, de 2002</p>    </td>    <td>    <p>UTE – Jacuí<br>    Charqueadas/RS</p>    </td>    <td>    <p>Centrais Geradoras do Sul do Brasil S/A. – GERASUL<br>    CNPJ/02.474.103/0001-19</p>    </td>   </tr>   <tr>    <td>    <p>009</p>    </td>    <td>    <p>Despacho    n<del>º</del> 057, de 06.02.2002</p>    </td>    <td>    <p>UTE – Mat-Prima<br>    Divinópolis/MG</p>    </td>    <td>    <p>Mat-Prima Comércio de Metais Ltda.<br>    CNPJ/01.089.814/0001-07</p>    </td>   </tr>  </table>
+| **Nº** | **DOCUMENTO**<br>**DE OUTORGA** | **NOME DA USINA** | **PROPRIETÁRIO** |
+| --- | --- | --- | --- |
+| 001 | Resol. n~~º~~ 403, de 2001 | UTE – Santo Antônio<br>Sertãozinho/SP | Bioenergia Cogeradora Ltda.<br>CNPJ/04.250.671/0001-61 |
+| 002 | Resol. n~~º~~ 404, de 2001 | UTE – São Francisco<br>Sertãozinho/SP | Bioenergia Cogeradora Ltda.<br>CNPJ/04.250.671/0001-61 |
+| 003 | Resol. n~~º~~ 521, de 2001 | UTE – Gramame<br>Pedras de Fogo/PB | Gramame Industrial e Agrícola S/A.<br>CNPJ/08.867.368/0001-63 |
+| 004 | Resol. n~~º~~ 522, de 2001 | UTE – JB<br>Vitória de Santo Antão/PE | Destilaria JB Ltda.<br>CNPJ/11.427.572/0001-78 |
+| 005 | Resol. n~~º~~ 030, de 2002 | EOL – Pirauá<br>Macaparana/PE | Cooperativa de Energia, Comunicação e Desenvolvimento do Vale do Sirigi Ltda. – CERSIL<br>CNPJ/11.854.353/0001-75 |
+| 006 | Resol. n~~º~~ 033, de 2002 | PCH – Cabixi II<br>Comodoro/MT | Cassol Indústria e Comércio de Madeiras Ltda.<br>CNPJ/22845.499/0001-70 |
+| 007 | Resol. n~~º~~ 034, de 2002 | PCH – Capivari<br>São Bonifácio/SC, São Martinho/SC | Cooperativa de Eletrificação Rural de Braço Norte Ltda.<br>CNPJ/86.433.042/0001-31 |
+| 008 | Resol. n~~º~~ 069, de 2002 | UTE – Jacuí<br>Charqueadas/RS | Centrais Geradoras do Sul do Brasil S/A. – GERASUL<br>CNPJ/02.474.103/0001-19 |
+| 009 | Despacho n~~º~~ 057, de 06.02.2002 | UTE – Mat-Prima<br>Divinópolis/MG | Mat-Prima Comércio de Metais Ltda.<br>CNPJ/01.089.814/0001-07 |

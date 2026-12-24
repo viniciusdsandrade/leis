@@ -39,7 +39,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 ESPIRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 ES 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Leila Correia Bragança, oftalmologista, CRM 9875 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 ES 02
+
+I - responsável técnico: Leila Correia Bragança, oftalmologista, CRM 9875 - ES.
 
 **Art. 2º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

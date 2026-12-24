@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      AIBM Brasil – Indústria, Máquinas e Serviços Ltda     </p>    </td>    <td>     <p>      33.372.251/0001-56     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  POL6082010, nome: IBM SurePOS ACE Brazil, versão: SUREPOS ACE D036F BEZ  11/18/10, código MD-5: fac9ec6f448875ff2567b81ae3fc881e *ACETSFSL.386     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| AIBM Brasil – Indústria, Máquinas e Serviços Ltda | 33.372.251/0001-56 | Laudo de Análise Funcional de PAF-ECF número POL6082010, nome: IBM SurePOS ACE Brazil, versão: SUREPOS ACE D036F BEZ 11/18/10, código MD-5: fac9ec6f448875ff2567b81ae3fc881e \*ACETSFSL.386 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

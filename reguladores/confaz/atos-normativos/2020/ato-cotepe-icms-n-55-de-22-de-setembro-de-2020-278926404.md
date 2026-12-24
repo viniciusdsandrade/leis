@@ -27,7 +27,9 @@ Considerando a solicitação da Secretaria de Fazenda do Estado de Minas Gerais,
 
 ## ANEXO I — MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>ITEM</p></td><td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td><td rowspan="1" colspan="1"><p>CNPJ</p></td></tr><tr><td rowspan="1" colspan="1"><p>120</p></td><td rowspan="1" colspan="1"><p>COOPERATIVA REGIONAL DOS CAFEICULTORES DO VALE DO RIO VERDE LTDA. - COCARIVE</p></td><td rowspan="1" colspan="1"><p>19.424.159/0001-61</p></td></tr></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 120 | COOPERATIVA REGIONAL DOS CAFEICULTORES DO VALE DO RIO VERDE LTDA. - COCARIVE | 19.424.159/0001-61 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

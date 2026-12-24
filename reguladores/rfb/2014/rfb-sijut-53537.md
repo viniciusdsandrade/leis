@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53537/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53537/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53537"
-sha256_texto: "3d9598819ac26f67cf34add58ed1523d1ce2c76f954e89230488dbb43d7cd25b"
+sha256_texto: "f355a3e77af038fb7731335381b8d5412554a8088ca631a0700a4496c6e766fd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 23, de 23 de junho de 2014
@@ -43,4 +43,4 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>67.257.667/0001-45</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+67.257.667/0001-45

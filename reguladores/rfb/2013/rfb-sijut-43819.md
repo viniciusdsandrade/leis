@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43819/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43819/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43819"
-sha256_texto: "663f5030c8fcaa86e307957f91b3b313f7b7a9102e6d1f01f4946829f807217b"
+sha256_texto: "6ab3edf806113b8f109fabf300eb98843d22e6be5d0a88cf15e26c774ff155d3"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/AJU nº 38, de 11 de julho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM ARACAJU/SE, tendo em vista a competê
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000 – inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive os com vencimento após 29 de fevereiro de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de 01 de agosto de 2013, conforme proposta de exclusão do Procurador-Chefe da Procuradoria da Fazenda Nacional em Sergipe nos autos do processo administrativo a seguir indicado:
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME    EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>13.367.990/0001-42</p>    </td>    <td>    <p>DISTRIBUIDORA    DA GAMA LTDA</p>    </td>    <td>    <p>10510.722061/2013-58</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 13.367.990/0001-42 | DISTRIBUIDORA DA GAMA LTDA | 10510.722061/2013-58 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

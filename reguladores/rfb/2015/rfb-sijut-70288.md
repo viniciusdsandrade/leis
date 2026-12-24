@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70288/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70288/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70288"
-sha256_texto: "1da74f08b2765464e1ed718f9fc30364b3bae3ab8236689116d774a61cb02fee"
+sha256_texto: "9261b58cd63586e59e9364f7af53a14eed9269c4dd0ac4c04249d87df98e4f8b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 366, de 11 de dezembro de 2015
@@ -27,7 +27,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das at
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Unidade</p>  			</td>  			<td>  				<p>Caixa</p>  			</td>  			<td>  				<p>Marca  				comercial</p>  			</td>  			<td>  				<p>Características  				do produto</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>14.328</p>  			</td>  			<td>  				<p>1.194</p>  			</td>  			<td>  				<p>Bulleit  				Bourbon</p>  			</td>  			<td>  				<p>Uísque  				americano, em caixas de 12 garrafas de 750 ml 40 GL idade até  				8 anos.</p>  			</td>  		</tr>  	</table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 14.328 | 1.194 | Bulleit Bourbon | Uísque americano, em caixas de 12 garrafas de 750 ml 40 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

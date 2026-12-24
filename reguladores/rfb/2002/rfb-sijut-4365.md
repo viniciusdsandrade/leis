@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4365/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4365/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4365"
-sha256_texto: "bb7805d43a1e5d3bc1261bb37ae1182911256dcd62fa71901313454ce4b589aa"
+sha256_texto: "3046ffdbcc82939b5440aaa2c6d2c22fac9e153e8fa2c5f46089ed841d296e18"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 31, de 3 de julho de 2002
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome do veículo: MASTER 2.8 dTi MINIBUS Versão: Micro-ônibus Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.799cm³ Marca: Renault Fabricante: Renault do Brasil S/A Ano/modelo: 2002
 
-<table>   <tbody><tr>    <td>    <p>Nome do    veículo: MASTER 2.8 dTi MINIBUS</p>    <p>Versão:    Micro-ônibus</p>     <p>Capacidade    de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista</p>    <p>Tipo de    Ignição: por compressão a diesel</p>    <p>Cilindradas:    2.799cm³</p>    <p> Marca: Renault</p>    <p>Fabricante:    Renault do Brasil S/A</p>    <p>Ano/modelo:    2002 </p>     </td>    </tr>  </tbody></table>
+Nome do veículo: MASTER 2.8 dTi MINIBUS
+
+Versão: Micro-ônibus
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.799cm³
+
+Marca: Renault
+
+Fabricante: Renault do Brasil S/A
+
+Ano/modelo: 2002

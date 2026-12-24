@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50115/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50115/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50115"
-sha256_texto: "54284ba94c82e383cb97091473d860deb4c8d45df75961a48e453171c93af0d9"
+sha256_texto: "433492cc9695d1e752e6ea4a56ccd500408fabaf8cfe640df56a938f7bf14ab2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 8, de 18 de fevereiro de 2014
@@ -39,4 +39,5 @@ ANEXO ÚNICO
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.960.887/0001-60</p>    </td>    <td>    <p>58.776.303/0001-80</p>    </td>   </tr>  </table>
+| 00.960.887/0001-60 | 58.776.303/0001-80 |
+| --- | --- |

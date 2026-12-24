@@ -57,4 +57,9 @@ NÍSIA TRINDADE LIMA
 
 IDENTIFICAÇÕES NACIONAIS DE EQUIPE - INE POR MUNICÍPIO REFERENTE ÀS EQUIPES MULTIPROFISSIONAIS - EMULTI PARA FINS DA TRANSFERÊNCIA DOS INCENTIVOS DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430460</p></td>      <td rowspan="1" colspan="1"><p>CANOAS</p></td>      <td rowspan="1" colspan="1"><p>0002359634</p></td>      <td rowspan="1" colspan="1"><p>eMulti Estratégica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>1 MUNICÍPIO</p></td>      <td rowspan="1" colspan="2"><p>1 eMULTI</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>INE</td><td>DESCRIÇÃO</td></tr>
+<tr><td>RS</td><td>430460</td><td>CANOAS</td><td>0002359634</td><td>eMulti Estratégica</td></tr>
+<tr><td colspan="3">1 MUNICÍPIO</td><td colspan="2">1 eMULTI</td></tr>
+</table>

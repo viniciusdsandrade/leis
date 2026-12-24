@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46012/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46012/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46012"
-sha256_texto: "557956ce98e770d33026b591650c1723a65c6f12c0e3ee701746d603a191f430"
+sha256_texto: "8d70f50eb04faac08c3ca3174aa7f715eebf8ef5746fda715c79227a88ca8dbf"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/LON nº 2, de 6 de setembro de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM LONDRINA/PR, tendo em vista a compet�
 
 **Art. 1º** EXCLUIR do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964 de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, as pessoas jurídicas abaixo indicadas, com efeitos a partir de 1° de outubro de 2013, conforme os fatos relatados e proposta exarada nos respectivos processos administrativos.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>49.595.879/0001-50</p>    </td>    <td>    <p>HF IND.E COM. DE BATERIAS LTDA</p>    </td>    <td>    <p>10930.722255/2013-11</p>    </td>   </tr>   <tr>    <td>    <p>85.447.043/0001-72</p>    </td>    <td>    <p>SPLASH CENTRO AQUATICO LTDA - ME</p>    </td>    <td>    <p>10930.722257/2013-00</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 49.595.879/0001-50 | HF IND.E COM. DE BATERIAS LTDA | 10930.722255/2013-11 |
+| 85.447.043/0001-72 | SPLASH CENTRO AQUATICO LTDA - ME | 10930.722257/2013-00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

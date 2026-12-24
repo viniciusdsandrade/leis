@@ -39,7 +39,9 @@ TRANSPLANTE DE RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 24 RJ 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Otávio Silva Fonseca, nefrologista, CRM 855820-RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 24 RJ 04
+
+VI - membro: Otávio Silva Fonseca, nefrologista, CRM 855820-RJ.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 5°, da Portaria SAES/MS nº 1.576, de 02 de abril de 2024, publicada no Diário Oficial da União nº 68, de 09 de abril de 2023, seção 1, página 81, o membro a seguir:
 
@@ -47,7 +49,11 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PARAÍBA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 17 PB 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Bianca Ribeiro Siqueira Pedrosa, oftalmologista, CRM 11278-PB;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Carlos Magalhães Franca Filho, oftalmologista, CRM 11055-PB.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 17 PB 04
+
+V - membro: Bianca Ribeiro Siqueira Pedrosa, oftalmologista, CRM 11278-PB;
+
+VI - membro: Carlos Magalhães Franca Filho, oftalmologista, CRM 11055-PB.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 6°, da Portaria SAES/MS nº 1.605, de 17 de abril de 2024, publicada no Diário Oficial da União nº 77, de 22 de abril de 2024, seção 1, página 175, o membro a seguir:
 
@@ -55,7 +61,9 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 24 SP 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Luís Fernando Bernal da Costa Seguro, cardiologista, CRM 108296 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 24 SP 02
+
+IX - membro: Luís Fernando Bernal da Costa Seguro, cardiologista, CRM 108296 - SP.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

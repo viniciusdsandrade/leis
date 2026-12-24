@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61080/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61080/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61080"
-sha256_texto: "c442d0b6adf736505d4c41bf91f46c254e1401e795f692e02872bd4937d9ec2c"
+sha256_texto: "7865850c6d58dd8b83bffd35d3c4ba7f5125d06c777a3aaa6ef2aff6f459c163"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 7, de 11 de fevereiro de 2015
@@ -37,4 +37,7 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADE  				(mililitros)</p>  			</td>  			<td>  				<p>CÓDIGO  				TIPI</p>  			</td>  			<td>  				<p>ENQUADRAMENTO  				(letra)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>44.698.041/0001-79</p>  			</td>  			<td>  				<p>DO  				GRAN NONNO PRATA</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>Q</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>44.698.041/0001-79</p>  			</td>  			<td>  				<p>FLOR  				DA MONTANHA</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>Q</p>  			</td>  		</tr>  	</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 44.698.041/0001-79 | DO GRAN NONNO PRATA | De 671ml até 1000ml | 2208.40.00 | Q |
+| 44.698.041/0001-79 | FLOR DA MONTANHA | De 671ml até 1000ml | 2208.40.00 | Q |

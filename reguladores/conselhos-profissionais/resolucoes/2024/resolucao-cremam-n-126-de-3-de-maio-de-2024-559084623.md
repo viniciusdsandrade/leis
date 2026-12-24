@@ -43,7 +43,13 @@ I - DIÁRIA: é a indenização para cobertura de despesas com pernoite, locomo�
 
 II - JETON: é o valor pago pelo comparecimento dos conselheiros efetivos em sessões plenárias, reuniões de diretoria, encontros nacionais dos Conselhos de Medicina, atividades judicantes, reuniões e atividades individuais dos membros das comissões e câmaras técnicas, internas e externas, limitado a um jeton por período (matutino, vespertino ou noturno) e nas quantidades abaixo, não podendo ultrapassar o total de 22 (vinte e dois) jetons/mês:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Itens</p></td>      <td rowspan="1" colspan="1"><p>MOTIVAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE/DIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Sessão Plenária</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Reunião de Diretoria</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Encontro Nacional dos Conselhos de Medicina</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>Atividade Judicante</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>Comissões e Câmaras Técnicas</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| Itens | MOTIVAÇÃO | QUANTIDADE/DIA |
+| --- | --- | --- |
+| I | Sessão Plenária | 3 |
+| II | Reunião de Diretoria | 3 |
+| III | Encontro Nacional dos Conselhos de Medicina | 2 |
+| IV | Atividade Judicante | 3 |
+| V | Comissões e Câmaras Técnicas | 2 |
 
 **§ 1°** É condição para o pagamento de jeton referente aos itens "I" a "IV" a apresentação de lista de presença. Quanto ao item "V" deverá ser apresentado o relatório de atividades e/ou lista de presença.
 
@@ -65,7 +71,10 @@ III - AUXÍLIO DE REPRESENTAÇÃO: é a indenização para cobertura de despesas
 
 **Art. 2°** Os conselheiros efetivos e suplentes, funcionários e demais convidados, quando em viagem nacional, nos moldes do inciso I do art. 1°, desta resolução, farão jus à percepção de diária nos valores demonstrados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Itens</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIA NACIONAL</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Para conselheiros efetivos e suplentes do CREMAM</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Para empregados, assessores e demais convidados</p></td>      <td rowspan="1" colspan="1"><p>R$ 700,00</p></td>     </tr>    </tbody>   </table>
+| Itens | DIÁRIA NACIONAL | VALOR |
+| --- | --- | --- |
+| I | Para conselheiros efetivos e suplentes do CREMAM | R$ 1.000,00 |
+| II | Para empregados, assessores e demais convidados | R$ 700,00 |
 
 § Único - Quando a locomoção, via intermunicipal, ocorrer por meio próprio, será ressarcida mediante requerimento e autorização do tesoureiro/presidente, desde que obedecidos os seguintes critérios:
 
@@ -79,9 +88,21 @@ c) No caso da existência de pedágios e outras tarifas no trajeto, os mesmos se
 
 **Art. 4°** Os conselheiros efetivos e suplentes, empregados e demais convidados, quando em viagem internacional, nos moldes do inciso I do art. 1°, desta resolução, farão jus à percepção de diária, nos valores e condições a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Conselheiros efetivos e suplentes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itens</p></td>      <td rowspan="1" colspan="1"><p>DESTINOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>África, Asia, Europa, Oceania e Oriente Médio.</p></td>      <td rowspan="1" colspan="1"><p>€ 522.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Demais destinos</p></td>      <td rowspan="1" colspan="1"><p>US$ 522.00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Conselheiros efetivos e suplentes</td></tr>
+<tr><td>Itens</td><td>DESTINOS</td><td>VALOR</td></tr>
+<tr><td>I</td><td>África, Asia, Europa, Oceania e Oriente Médio.</td><td>€ 522.00</td></tr>
+<tr><td>II</td><td>Demais destinos</td><td>US$ 522.00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Empregados e demais convidados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itens</p></td>      <td rowspan="1" colspan="1"><p>DESTINOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>África, Asia, Europa, Oceania e Oriente Médio.</p></td>      <td rowspan="1" colspan="1"><p>€ 434.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Demais destinos</p></td>      <td rowspan="1" colspan="1"><p>US$ 434.00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Empregados e demais convidados</td></tr>
+<tr><td>Itens</td><td>DESTINOS</td><td>VALOR</td></tr>
+<tr><td>I</td><td>África, Asia, Europa, Oceania e Oriente Médio.</td><td>€ 434.00</td></tr>
+<tr><td>II</td><td>Demais destinos</td><td>US$ 434.00</td></tr>
+</table>
 
 **§ 1°** As diárias internacionais serão pagas em moeda corrente do país, conforme cotação do dia do pagamento.
 

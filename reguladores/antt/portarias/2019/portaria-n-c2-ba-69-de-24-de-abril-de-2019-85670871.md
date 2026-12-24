@@ -35,6 +35,12 @@ O SUPERINTENDENTE DE INFRAESTRUTURA E SERVIÇOS DE TRANSPORTE FERROVIÁRIO DE CA
 
 Quadro 1 - Orçamentos dos projetos
 
-<table><tr></tr><tr><td><p>Obra</p></td><td><p>Município/UF</p></td><td><p>Valor</p></td><td><p>Data-base</p></td></tr><tr><td><p>Ampliação do Pátio de Jardim do Ingá</p></td><td><p>Luziânia/GO</p></td><td><p>R$ 2.501.472,35</p></td><td><p>Maio de 2017</p></td></tr><tr><td><p>Ampliação do Pátio de Vai-Vem</p></td><td><p>Ipameri/GO</p></td><td><p>R$ 3.554.022,77</p></td><td><p>Maio de 2017</p></td></tr><tr><td><p>Ampliação do Pátio de Ipameri</p></td><td><p>Ipameri/GO</p></td><td><p>R$ 4.307.794,23</p></td><td><p>Maio de 2017</p></td></tr><tr><td><p>Ampliação do Pátio de Engenheiro Amorim</p></td><td><p>Orizona/GO</p></td><td><p>R$ 4.243.845,61</p></td><td><p>Maio de 2017</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>R$ 14.607.134,96</p></td><td><p></p></td></tr></table>
+| Obra | Município/UF | Valor | Data-base |
+| --- | --- | --- | --- |
+| Ampliação do Pátio de Jardim do Ingá | Luziânia/GO | R$ 2.501.472,35 | Maio de 2017 |
+| Ampliação do Pátio de Vai-Vem | Ipameri/GO | R$ 3.554.022,77 | Maio de 2017 |
+| Ampliação do Pátio de Ipameri | Ipameri/GO | R$ 4.307.794,23 | Maio de 2017 |
+| Ampliação do Pátio de Engenheiro Amorim | Orizona/GO | R$ 4.243.845,61 | Maio de 2017 |
+| TOTAL |  | R$ 14.607.134,96 |  |
 
 ALEXANDRE PORTO MENDES DE SOUZA

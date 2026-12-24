@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58620/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58620/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58620"
-sha256_texto: "bc2fbf8b64f159b1dbace2134f2f2ecd4d0677db6d81de1ad14856a48a4be7ae"
+sha256_texto: "04bcbdefcaa13b572896cedc75e9442824e7748cf255a029729d433b215e2706"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 159, de 25 de novembro de 2014
@@ -25,7 +25,11 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO II, no uso 
 
 **Art. 1º** Autorizar o fornecimento de 4.200 (quatro mil e duzentos) selos de controle, Código 9822-12, tipo Vinho Importação, Cor Amarela, para selagem no exterior, requerido no processo administrativo n° 10010.039844/1014-35, pela empresa GRENACHE IMPORTAÇÃO EXPORTAÇÃO E COMERCIO DE BEBIDAS E ALIMENTOS LTDA, CNPJ 09.025.005/0001-43, situada na Rua Gildásio Amado, n° 55 , SL 1609, Barra da Tijuca – Rio de janeiro -RJ, CEP 22631-020, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob n° 07109-001, na categoria de Importador, de acordo com os seguintes elementos discriminados, marca comercial, características e quantidades:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>QUANT/CAIXA</p>  		</td>  		<td>  			<p>QUANT./GARRAFAS/VOLUME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CASA  			LA PRIMAVERA MALBEC</p>  		</td>  		<td>  			<p>6</p>  		</td>  		<td>  			<p>3.360/750ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CASA  			LA PRIMAVERA BONARDA</p>  		</td>  		<td>  			<p>6</p>  		</td>  		<td>  			<p>840/750ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>TOTAL  			4.200</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | QUANT/CAIXA | QUANT./GARRAFAS/VOLUME |
+| --- | --- | --- |
+| CASA LA PRIMAVERA MALBEC | 6 | 3.360/750ml |
+| CASA LA PRIMAVERA BONARDA | 6 | 840/750ml |
+|  |  | TOTAL 4.200 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação.
 

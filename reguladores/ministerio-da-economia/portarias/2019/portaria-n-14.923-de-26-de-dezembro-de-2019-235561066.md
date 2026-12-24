@@ -33,7 +33,14 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p><strong>ÓRGÃOS</strong></p></td><td><p><strong>Até Dez</strong></p></td></tr><tr><td><p>22000 Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>250.000</p></td></tr><tr><td><p>26000 Ministério da Educação</p></td><td><p>1.001.942</p></td></tr><tr><td><p>44000 Ministério do Meio Ambiente</p></td><td><p>280.000</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>494.000</p></td></tr><tr><td><p>55000 Ministério da Cidadania</p></td><td><p>175.000</p></td></tr><tr><td><p><strong>Total</strong></p></td><td><p><strong>2.200.942</strong></p></td></tr></table>
+| **ÓRGÃOS** | **Até Dez** |
+| --- | --- |
+| 22000 Ministério da Agricultura, Pecuária e Abastecimento | 250.000 |
+| 26000 Ministério da Educação | 1.001.942 |
+| 44000 Ministério do Meio Ambiente | 280.000 |
+| 52000 Ministério da Defesa | 494.000 |
+| 55000 Ministério da Cidadania | 175.000 |
+| **Total** | **2.200.942** |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

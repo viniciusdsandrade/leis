@@ -29,11 +29,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado o número de leitos da Unidade de Tratamento Intensivo - UTI Tipo II do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2080672</p></td><td><p>Hospital São Francisco Tupã - Sociedade Beneficente São Francisco de Assis de Tupã - Tupã/SP</p></td><td></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td></td><td><p>04</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2080672 | Hospital São Francisco Tupã - Sociedade Beneficente São Francisco de Assis de Tupã - Tupã/SP |  |
+| Leito: 26.01 Adulto |  | 04 |
 
 **Art. 2º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo - UTI Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS</p><p>20.549</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2080664</p></td><td><p>Santa Casa de Tupã - Santa Casa de Misericórdia de Tupã - Tupã/SP</p></td><td></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td></td><td><p>14</p></td></tr></table>
+| Proposta SAIPS<br>20.549 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2080664 | Santa Casa de Tupã - Santa Casa de Misericórdia de Tupã - Tupã/SP |  |
+| Leito: 26.01 Adulto |  | 14 |
 
 **Art. 3º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/M S, de 28 de setembro de 2017, título X - Do Cuidado Progressivo ao Paciente Critico ou Grave, terão suspensos os efeitos de seu cadastramento.
 

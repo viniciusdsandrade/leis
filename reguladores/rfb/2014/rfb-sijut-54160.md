@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54160/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54160/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54160"
-sha256_texto: "0ffb0ca1c4466f6db047d2332c18a6ed6b2f29034fffb8ac5e81ae27021741dd"
+sha256_texto: "fc5c895b0dd2dea95ea75047c933d45dac4b4665899d4d858bf2b9277d8d54b1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 13, de 1º de julho de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso da compe
 
 **Art. 1º** Conceder Registro de Ajudante de Despachante Aduaneiro, em razão da solicitação do interessado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>e-PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>047.560.749-01  			  			</p>  		</td>  		<td>  			<p>Izabela  			Neliete Andrade   			</p>  		</td>  		<td>  			<p>12719.720673/2014-86  			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | e-PROCESSO |
+| --- | --- | --- |
+| 047.560.749-01 | Izabela Neliete Andrade | 12719.720673/2014-86 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

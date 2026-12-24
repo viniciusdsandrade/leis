@@ -29,4 +29,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>NO_PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR_PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CODIGO_EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR_PARLAMENTAR</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL_PROGRAMATICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>VILA NOVA DOS MARTIRIOS</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO DE VILA NOVA DOS MARTIRIOS - FUNDO MUNICIPAL DE SAUDE</p></td>      <td rowspan="1" colspan="1"><p>36000392971202100</p></td>      <td rowspan="1" colspan="1"><p>625.363,00</p></td>      <td rowspan="1" colspan="1"><p>71110008</p></td>      <td rowspan="1" colspan="1"><p>625.363,00</p></td>      <td rowspan="1" colspan="1"><p>1030150192E890021</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICIPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CODIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMATICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | VILA NOVA DOS MARTIRIOS | MUNICIPIO DE VILA NOVA DOS MARTIRIOS - FUNDO MUNICIPAL DE SAUDE | 36000392971202100 | 625.363,00 | 71110008 | 625.363,00 | 1030150192E890021 |

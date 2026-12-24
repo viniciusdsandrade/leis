@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56247/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56247/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56247"
-sha256_texto: "c6942843036f164189bc90bf1f56a38ed5f7cc8395fbca10b9681fa55924e949"
+sha256_texto: "62d11cf43ae1b7370d956e0be894fef2b67cc70a60b6ca9e30548deadb476d15"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 31, de 15 de setembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuiç�
 
 **Art. 1º.** Fica baixada a inscrição no CNPJ da pessoa jurídica a seguir identificada, considerada inexistente de fato nos termos da alínea “b” do inciso II do artigo 27, da Instrução Normativa RFB nº 1.470, de 30 de maio de 2014, pelo fato de não ser localizada em seu endereço constante do CNPJ, além de não serem localizados os seus representantes legais. Conforme constatado no processo administrativo nº 10845.723762/2014-11:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			NO CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANCRISA  			– COMÉRCIO DE ALIMENTOS E GORDURAS - EIRELI</p>  		</td>  		<td>  			<p>15.123.405/0001-94</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | INSCRIÇÃO NO CNPJ |
+| --- | --- |
+| ANCRISA – COMÉRCIO DE ALIMENTOS E GORDURAS - EIRELI | 15.123.405/0001-94 |
 
 RENATO CESAR LEITE

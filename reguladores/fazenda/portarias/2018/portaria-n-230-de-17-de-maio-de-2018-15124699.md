@@ -31,7 +31,9 @@ REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇ
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos e/Ou Unidades Orçamentárias</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>20000 Presidência da República</p></td><td><p>6.000</p></td><td><p>6.000</p></td><td><p>6.000</p></td><td><p>6.000</p></td><td><p>6.000</p></td><td><p>6.000</p></td><td><p>6.000</p></td><td><p>6.000</p></td></tr></table>
+| Órgãos e/Ou Unidades Orçamentárias | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 20000 Presidência da República | 6.000 | 6.000 | 6.000 | 6.000 | 6.000 | 6.000 | 6.000 | 6.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -43,7 +45,12 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos e/Ou Unidades Orçamentárias</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>22000 Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>14.511</p></td><td><p>17.092</p></td><td><p>35.278</p></td><td><p>54.997</p></td><td><p>81.102</p></td><td><p>54.102</p></td><td><p>27.102</p></td><td><p>-</p></td></tr><tr><td><p>25000 Ministério da Fazenda</p></td><td><p>8.333</p></td><td><p>15.018</p></td><td><p>18.009</p></td><td><p>24.880</p></td><td><p>118.893</p></td><td><p>137.142</p></td><td><p>122.380</p></td><td><p>105.185</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>25.000</p></td><td><p>55.000</p></td><td><p>55.000</p></td><td><p>55.000</p></td><td><p>55.000</p></td><td><p>55.000</p></td><td><p>55.000</p></td><td><p>55.000</p></td></tr><tr><td><p>Total</p></td><td><p>47.844</p></td><td><p>87.110</p></td><td><p>108.287</p></td><td><p>134.877</p></td><td><p>254.995</p></td><td><p>246.244</p></td><td><p>204.482</p></td><td><p>160.185</p></td></tr></table>
+| Órgãos e/Ou Unidades Orçamentárias | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 22000 Ministério da Agricultura, Pecuária e Abastecimento | 14.511 | 17.092 | 35.278 | 54.997 | 81.102 | 54.102 | 27.102 | - |
+| 25000 Ministério da Fazenda | 8.333 | 15.018 | 18.009 | 24.880 | 118.893 | 137.142 | 122.380 | 105.185 |
+| 52000 Ministério da Defesa | 25.000 | 55.000 | 55.000 | 55.000 | 55.000 | 55.000 | 55.000 | 55.000 |
+| Total | 47.844 | 87.110 | 108.287 | 134.877 | 254.995 | 246.244 | 204.482 | 160.185 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -55,7 +62,11 @@ REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇ
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos e/Ou Unidades Orçamentárias</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>25000 Ministério da Fazenda</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>35.113</p></td><td><p>81.856</p></td><td><p>76.732</p></td><td><p>105.185</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>25.000</p></td><td><p>55.000</p></td><td><p>55.000</p></td><td><p>55.000</p></td><td><p>55.000</p></td><td><p>55.000</p></td><td><p>55.000</p></td><td><p>55.000</p></td></tr><tr><td><p>Total</p></td><td><p>25.000</p></td><td><p>55.000</p></td><td><p>55.000</p></td><td><p>55.000</p></td><td><p>90.113</p></td><td><p>136.856</p></td><td><p>131.732</p></td><td><p>160.185</p></td></tr></table>
+| Órgãos e/Ou Unidades Orçamentárias | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 25000 Ministério da Fazenda | - | - | - | - | 35.113 | 81.856 | 76.732 | 105.185 |
+| 52000 Ministério da Defesa | 25.000 | 55.000 | 55.000 | 55.000 | 55.000 | 55.000 | 55.000 | 55.000 |
+| Total | 25.000 | 55.000 | 55.000 | 55.000 | 90.113 | 136.856 | 131.732 | 160.185 |
 
 1\. Fontes: 150, 163, 180, 250, 263, 280 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -67,7 +78,11 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos e/Ou Unidades Orçamentárias</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>20000 Presidência da República</p></td><td><p>6.000</p></td><td><p>6.000</p></td><td><p>6.000</p></td><td><p>6.000</p></td><td><p>6.000</p></td><td><p>6.000</p></td><td><p>6.000</p></td><td><p>6.000</p></td></tr><tr><td><p>25000 Ministério da Fazenda</p></td><td><p>20.331</p></td><td><p>27.153</p></td><td><p>37.668</p></td><td><p>44.303</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Total</p></td><td><p>26.331</p></td><td><p>33.153</p></td><td><p>43.668</p></td><td><p>50.303</p></td><td><p>6.000</p></td><td><p>6.000</p></td><td><p>6.000</p></td><td><p>6.000</p></td></tr></table>
+| Órgãos e/Ou Unidades Orçamentárias | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 20000 Presidência da República | 6.000 | 6.000 | 6.000 | 6.000 | 6.000 | 6.000 | 6.000 | 6.000 |
+| 25000 Ministério da Fazenda | 20.331 | 27.153 | 37.668 | 44.303 | - | - | - | - |
+| Total | 26.331 | 33.153 | 43.668 | 50.303 | 6.000 | 6.000 | 6.000 | 6.000 |
 
 1\. Fontes: 150, 163, 180, 250, 263, 280 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -79,6 +94,10 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>Órgãos e/Ou Unidades Orçamentárias</p></td><td><p>Até Mai</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>20000 Presidência da República</p></td><td><p>4.000</p></td><td><p>3.428</p></td><td><p>2.857</p></td><td><p>2.286</p></td><td><p>1.715</p></td><td><p>1.143</p></td><td><p>572</p></td><td><p>-</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>520.002</p></td><td><p>520.002</p></td><td><p>433.335</p></td><td><p>346.668</p></td><td><p>260.001</p></td><td><p>173.334</p></td><td><p>86.667</p></td><td><p>-</p></td></tr><tr><td><p>Total</p></td><td><p>524.002</p></td><td><p>523.430</p></td><td><p>436.192</p></td><td><p>348.954</p></td><td><p>261.716</p></td><td><p>174.477</p></td><td><p>87.239</p></td><td><p>-</p></td></tr></table>
+| Órgãos e/Ou Unidades Orçamentárias | Até Mai | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 20000 Presidência da República | 4.000 | 3.428 | 2.857 | 2.286 | 1.715 | 1.143 | 572 | - |
+| 52000 Ministério da Defesa | 520.002 | 520.002 | 433.335 | 346.668 | 260.001 | 173.334 | 86.667 | - |
+| Total | 524.002 | 523.430 | 436.192 | 348.954 | 261.716 | 174.477 | 87.239 | - |
 
 (1) Não inclui Emendas PAC.

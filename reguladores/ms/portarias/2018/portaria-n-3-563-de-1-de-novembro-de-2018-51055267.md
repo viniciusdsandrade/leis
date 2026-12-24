@@ -49,4 +49,7 @@ GILBERTO OCCHI
 
 MUNICÍPIOS CREDENCIADOS - UNIDADE ODONTOLÓGICA MÓVEL
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM- Novo Credenciamento</p></td><td><p>UOM-Total após credenciamento</p></td></tr><tr><td><p>PA</p></td><td><p>150495</p></td><td><p>Nova Esperança do Piriá</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>150835</p></td><td><p>Vitória do Xingu</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | UOM- Novo Credenciamento | UOM-Total após credenciamento |
+| --- | --- | --- | --- | --- |
+| PA | 150495 | Nova Esperança do Piriá | 1 | 1 |
+| PA | 150835 | Vitória do Xingu | 1 | 1 |

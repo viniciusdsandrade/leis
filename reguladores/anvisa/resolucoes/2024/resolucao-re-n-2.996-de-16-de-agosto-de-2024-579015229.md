@@ -27,4 +27,6 @@ CLAUDIOSVAM MARTINS ALVES DE SOUSA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social - CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nº de Processo</p></td>      <td rowspan="1" colspan="1"><p>Expediente da petição/Processo</p></td>      <td rowspan="1" colspan="1"><p>Expediente do Pedido de Suspensão Temporária</p></td>      <td rowspan="1" colspan="1"><p>Assunto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56.994.502/0001-30</p></td>      <td rowspan="1" colspan="1"><p>25351.840658/2023-01</p></td>      <td rowspan="1" colspan="1"><p>1412201/23-4</p></td>      <td rowspan="1" colspan="1"><p></p><p>1114640/24-7</p></td>      <td rowspan="1" colspan="1"><p>10479 - ENSAIOS CLÍNICOS - Anuência em Processo de Pesquisa Clínica - Produtos Biológicos</p></td>     </tr>    </tbody>   </table>
+| Razão Social - CNPJ | Nº de Processo | Expediente da petição/Processo | Expediente do Pedido de Suspensão Temporária | Assunto |
+| --- | --- | --- | --- | --- |
+| 56.994.502/0001-30 | 25351.840658/2023-01 | 1412201/23-4 | 1114640/24-7 | 10479 - ENSAIOS CLÍNICOS - Anuência em Processo de Pesquisa Clínica - Produtos Biológicos |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51411/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51411/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51411"
-sha256_texto: "3481b1dc6899ac114b481d20b943667493e9f63dfd49b95657c0afa71d70090e"
+sha256_texto: "b2f76c748263a4231c0e238155b66f9448dc2a8b505294ef05cd92ff210c304a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 86, de 4 de abril de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 10.140 (dez mil, cento e quarenta) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca comercial</p>    </td>    <td>    <p>Características do produto</p>    </td>   </tr>   <tr>    <td>    <p>7.740</p>    </td>    <td>    <p>645</p>    </td>    <td>    <p>Jack    Daniel´s </p>    </td>    <td>    <p>Uísque americano, em caixas de 12 garrafas de 1000    ml 40 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>2.400</p>    </td>    <td>    <p>400</p>    </td>    <td>    <p>JD Sinatra    Select Tennessee</p>    </td>    <td>    <p>Uísque americano, em caixas de 06 garrafas de 1000    ml 45 GL idade até 8 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 7.740 | 645 | Jack Daniel´s | Uísque americano, em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 2.400 | 400 | JD Sinatra Select Tennessee | Uísque americano, em caixas de 06 garrafas de 1000 ml 45 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

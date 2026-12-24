@@ -67,11 +67,70 @@ A DIRETORIA DA AGÊNCIA NACIONAL DE TRANSPORTES AQUAVIÁRIOS - ANTAQ, no uso das
 
 ANEXO IEtapas de planejamento, desenvolvimento e aprovação dos estudos/pesquisas da ANTAQ.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Etapa</p></td>      <td rowspan="1" colspan="1"><p>Procedimentos</p></td>      <td rowspan="1" colspan="1"><p>Responsável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROSPECÇÃO DE DEMANDAS</p></td>      <td rowspan="1" colspan="1"><p>Consultar as unidades organizacionais da ANTAQ acerca de demandas de estudos e/ou pesquisas</p></td>      <td rowspan="1" colspan="1"><p>SDS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSOLIDAÇÃO, PRIORIZAÇÃO DE PROJETOS E ELABORAÇÃO DA AGENDA DE ESTUDOS</p></td>      <td rowspan="1" colspan="1"><p>Consolidar e priorizar os estudos e/ou pesquisas solicitados pelas áreas demandantes</p></td>      <td rowspan="1" colspan="1"><p>GDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APROVAÇÃO DO AGENDA DE ESTUDOS</p></td>      <td rowspan="1" colspan="1"><p>Deliberar sobre a aprovação da Agenda Plurianual de Estudos</p></td>      <td rowspan="1" colspan="1"><p>Diretoria Colegiada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EXECUÇÃO DO ESTUDO/PESQUISA</p></td>      <td rowspan="1" colspan="1"><p>Elaborar o relatório final do estudo/pesquisa</p></td>      <td rowspan="1" colspan="1"><p>GDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APROVAÇÃO DO ESTUDO/PESQUISA</p></td>      <td rowspan="1" colspan="1"><p>Deliberar sobre a aprovação do relatório final do estudo/pesquisa</p></td>      <td rowspan="1" colspan="1"><p>Diretoria Colegiada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO DO ESTUDO/PESQUISA</p></td>      <td rowspan="1" colspan="1"><p>Promover a divulgação do relatório final do estudo/pesquisa</p></td>      <td rowspan="1" colspan="1"><p>ASCOM, CITAQ, GDE</p></td>     </tr>    </tbody>   </table>
+| Etapa | Procedimentos | Responsável |
+| --- | --- | --- |
+| PROSPECÇÃO DE DEMANDAS | Consultar as unidades organizacionais da ANTAQ acerca de demandas de estudos e/ou pesquisas | SDS |
+| CONSOLIDAÇÃO, PRIORIZAÇÃO DE PROJETOS E ELABORAÇÃO DA AGENDA DE ESTUDOS | Consolidar e priorizar os estudos e/ou pesquisas solicitados pelas áreas demandantes | GDE |
+| APROVAÇÃO DO AGENDA DE ESTUDOS | Deliberar sobre a aprovação da Agenda Plurianual de Estudos | Diretoria Colegiada |
+| EXECUÇÃO DO ESTUDO/PESQUISA | Elaborar o relatório final do estudo/pesquisa | GDE |
+| APROVAÇÃO DO ESTUDO/PESQUISA | Deliberar sobre a aprovação do relatório final do estudo/pesquisa | Diretoria Colegiada |
+| DIVULGAÇÃO DO ESTUDO/PESQUISA | Promover a divulgação do relatório final do estudo/pesquisa | ASCOM, CITAQ, GDE |
 
 ANEXO II Modelo de Termo de Abertura de Projetos de Estudos e Pesquisas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>1. NOME DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>2. GESTOR DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>E-MAIL</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE DE LOTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3. LÍDER DO PROJETO (RESPONSÁVEL TÉCNICO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>E-MAIL</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE DE LOTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>4. PROPÓSITO (OBJETIVO ESTRATÉGICO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>5. OBJETIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Verbo no infinitivo + produto ou serviço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>6. CARACTERÍSTICAS DO PRODUTO/ SERVIÇO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>7. DESCRIÇÃO DO PROBLEMA REGULATÓRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>8. ENQUADRAMENTO LEGAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>9. BENEFÍCIOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>10. ESCOPO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>11. NÃO ESCOPO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>12. STAKEHOLDERS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>EQUIPE GDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL</p></td>      <td rowspan="1" colspan="1"><p>E-MAIL</p></td>      <td rowspan="1" colspan="1"><p>CONTATO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>UNIDADE ORGANIZACIONAL PARTICIPANTE</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PONTO FOCAL</p></td>      <td rowspan="1" colspan="1"><p>E-MAIL</p></td>      <td rowspan="1" colspan="1"><p>CONTATO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>13. PREMISSAS E RESTRIÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>14. RISCOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>15. ESTUDOS REALIZADOS OU RELACIONADOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>16. ENTREGAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>17. DATA PREVISTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>18. INSTRUMENTOS ESTRATÉGICOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>18.1 PLANO ESTRATÉGICO 2021-2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>INICIATIVAS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) I5 - Desenvolver metodologia para coleta, tratamento e publicação dos dados das instalações portuárias especiais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) I6 - Promover interfaces com órgãos externos para recebimento de documentos eletrônicos relacionados ao setor aquaviário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) I7 - Expandir o conjunto de dados relacionados ao SDP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) I8 - Incorporar ao SDP informações sobre o transporte de cargas perigosas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) I9 - Incorporar ao SDP informações sobre movimentação de resíduos das embarcações nas instalações portuárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) I10 - Estudar os riscos associados às mudanças climáticas no setor portuário nacional, seus impactos e medidas de adaptação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) I11 - Expandir o índice de desempenho ambiental para outros entes regulados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) I32 - Definir metodologia e elaborar projeto de Gestão do Conhecimento para a Antaq</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>PROJETOS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) P4 - Monitorar os esquemas operacionais das EBN na navegação interior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) P7 - Universalizar a pesquisa de satisfação de usuários dos serviços regulados pela Antaq com garantia de sua continuidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) P8 - Propor metodologia para aferição da eficiência técnica das instalações portuárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) P9 - Definir indicadores de prestação de serviço adequado na área portuária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) P13 - Desenvolver critérios ambientais e de segurança para certificação de embarcações outorgadas pela Antaq na navegação interior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>18.2 AGENDA PLURIANUAL DE ESTUDOS DA ANTAQ 2021-2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>18.3 AGENDA REGULATÓRIA DA ANTAQ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Incluir os temas atualizados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>18.4 AGENDA AMBIENTAL E DE SEGURANÇA AQUAVIÁRIA BIENAL DA ANTAQ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>19. JUSTIFICATIVA/ MOTIVAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>APROVAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GERENTE DE DESENVOLVIMENTO E ESTUDOS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>SUPERINTENDENTE DA UNIDADE ORGANIZACIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>SUPERINTENDENTE DE DESENVOLVIMENTO, DESEMPENHO E SUSTENTABILIDADE</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GESTOR DO PROJETO</p></td>      <td rowspan="1" colspan="1"><p>PATROCINADOR DO PROJETO</p></td>      <td rowspan="1" colspan="1"><p>PARTICIPANTE</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">1. NOME DO PROJETO</td></tr>
+<tr><td colspan="3">2. GESTOR DO PROJETO</td></tr>
+<tr><td>NOME</td><td>E-MAIL</td><td>UNIDADE DE LOTAÇÃO</td></tr>
+<tr><td colspan="3">3. LÍDER DO PROJETO (RESPONSÁVEL TÉCNICO)</td></tr>
+<tr><td>NOME</td><td>E-MAIL</td><td>UNIDADE DE LOTAÇÃO</td></tr>
+<tr><td colspan="3">4. PROPÓSITO (OBJETIVO ESTRATÉGICO)</td></tr>
+<tr><td colspan="3">5. OBJETIVO</td></tr>
+<tr><td colspan="3">Verbo no infinitivo + produto ou serviço</td></tr>
+<tr><td colspan="3">6. CARACTERÍSTICAS DO PRODUTO/ SERVIÇO</td></tr>
+<tr><td colspan="3">7. DESCRIÇÃO DO PROBLEMA REGULATÓRIO</td></tr>
+<tr><td colspan="3">8. ENQUADRAMENTO LEGAL</td></tr>
+<tr><td colspan="3">9. BENEFÍCIOS</td></tr>
+<tr><td colspan="3">10. ESCOPO</td></tr>
+<tr><td colspan="3">11. NÃO ESCOPO</td></tr>
+<tr><td colspan="3">12. STAKEHOLDERS</td></tr>
+<tr><td colspan="3">EQUIPE GDE</td></tr>
+<tr><td>RESPONSÁVEL</td><td>E-MAIL</td><td>CONTATO</td></tr>
+<tr><td colspan="2">UNIDADE ORGANIZACIONAL PARTICIPANTE</td><td></td></tr>
+<tr><td>PONTO FOCAL</td><td>E-MAIL</td><td>CONTATO</td></tr>
+<tr><td colspan="3">13. PREMISSAS E RESTRIÇÕES</td></tr>
+<tr><td colspan="3">14. RISCOS</td></tr>
+<tr><td colspan="3">15. ESTUDOS REALIZADOS OU RELACIONADOS</td></tr>
+<tr><td colspan="3">16. ENTREGAS</td></tr>
+<tr><td colspan="3">17. DATA PREVISTA</td></tr>
+<tr><td colspan="3">18. INSTRUMENTOS ESTRATÉGICOS</td></tr>
+<tr><td colspan="3">18.1 PLANO ESTRATÉGICO 2021-2024</td></tr>
+<tr><td colspan="3">INICIATIVAS:</td></tr>
+<tr><td colspan="3">( ) I5 - Desenvolver metodologia para coleta, tratamento e publicação dos dados das instalações portuárias especiais</td></tr>
+<tr><td colspan="3">( ) I6 - Promover interfaces com órgãos externos para recebimento de documentos eletrônicos relacionados ao setor aquaviário</td></tr>
+<tr><td colspan="3">( ) I7 - Expandir o conjunto de dados relacionados ao SDP</td></tr>
+<tr><td colspan="3">( ) I8 - Incorporar ao SDP informações sobre o transporte de cargas perigosas</td></tr>
+<tr><td colspan="3">( ) I9 - Incorporar ao SDP informações sobre movimentação de resíduos das embarcações nas instalações portuárias</td></tr>
+<tr><td colspan="3">( ) I10 - Estudar os riscos associados às mudanças climáticas no setor portuário nacional, seus impactos e medidas de adaptação</td></tr>
+<tr><td colspan="3">( ) I11 - Expandir o índice de desempenho ambiental para outros entes regulados</td></tr>
+<tr><td colspan="3">( ) I32 - Definir metodologia e elaborar projeto de Gestão do Conhecimento para a Antaq</td></tr>
+<tr><td colspan="3">PROJETOS:</td></tr>
+<tr><td colspan="3">( ) P4 - Monitorar os esquemas operacionais das EBN na navegação interior</td></tr>
+<tr><td colspan="3">( ) P7 - Universalizar a pesquisa de satisfação de usuários dos serviços regulados pela Antaq com garantia de sua continuidade</td></tr>
+<tr><td colspan="3">( ) P8 - Propor metodologia para aferição da eficiência técnica das instalações portuárias</td></tr>
+<tr><td colspan="3">( ) P9 - Definir indicadores de prestação de serviço adequado na área portuária</td></tr>
+<tr><td colspan="3">( ) P13 - Desenvolver critérios ambientais e de segurança para certificação de embarcações outorgadas pela Antaq na navegação interior</td></tr>
+<tr><td colspan="3">18.2 AGENDA PLURIANUAL DE ESTUDOS DA ANTAQ 2021-2024</td></tr>
+<tr><td colspan="3">18.3 AGENDA REGULATÓRIA DA ANTAQ</td></tr>
+<tr><td colspan="3">Incluir os temas atualizados</td></tr>
+<tr><td colspan="3">18.4 AGENDA AMBIENTAL E DE SEGURANÇA AQUAVIÁRIA BIENAL DA ANTAQ</td></tr>
+<tr><td colspan="3">19. JUSTIFICATIVA/ MOTIVAÇÃO</td></tr>
+<tr><td colspan="3">APROVAÇÃO</td></tr>
+<tr><td>GERENTE DE DESENVOLVIMENTO E ESTUDOS</td><td></td><td>SUPERINTENDENTE DA UNIDADE ORGANIZACIONAL</td></tr>
+<tr><td></td><td>SUPERINTENDENTE DE DESENVOLVIMENTO, DESEMPENHO E SUSTENTABILIDADE</td><td></td></tr>
+<tr><td>GESTOR DO PROJETO</td><td>PATROCINADOR DO PROJETO</td><td>PARTICIPANTE</td></tr>
+</table>
 
 EDUARDO NERY MACHADO FILHO
 

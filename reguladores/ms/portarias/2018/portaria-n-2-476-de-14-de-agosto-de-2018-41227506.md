@@ -29,11 +29,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Tratamento Intensivo - UTI Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS</p><p>28.513</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2399741</p></td><td><p>Fundação Napoleão Laureano - João Pessoa /PB</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.03 Pediátrico</p></td><td><p></p></td><td><p>06</p></td></tr></table>
+| Proposta SAIPS<br>28.513 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2399741 | Fundação Napoleão Laureano - João Pessoa /PB |  |
+| Leito: 26.03 Pediátrico |  | 06 |
 
 **Art. 2º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo - UTI Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS</p><p>29.413</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2399741</p></td><td><p>Fundação Napoleão Laureano - João Pessoa /PB</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>10</p></td></tr></table>
+| Proposta SAIPS<br>29.413 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2399741 | Fundação Napoleão Laureano - João Pessoa /PB |  |
+| Leito: 26.01 Adulto |  | 10 |
 
 **Art. 3º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017 - Título X - Do Cuidado Progressivo ao Paciente Critico ou Grave, terão suspensos os efeitos de seu cadastramento.
 

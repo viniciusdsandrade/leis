@@ -36,11 +36,20 @@ II - transmissão de comandos das operações registradas.
 
 I - até dezembro de 2017, o valor é calculado mediante utilização da seguinte tabela:
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					Base de cálculo</p> 			</td> 			<td> 				<p> 					Alíquota</p> 			</td> 			<td> 				<p> 					Adicional</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Até R$5.000.000.000,00</p> 			</td> 			<td> 				<p> 					0,00035%</p> 			</td> 			<td> 				<p> 					-</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					De R$5.000.000.000,01 a R$10.000.000.000,00</p> 			</td> 			<td> 				<p> 					0,00023%</p> 			</td> 			<td> 				<p> 					R$6.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Acima de R$10.000.000.000,00</p> 			</td> 			<td> 				<p> 					0,00015%</p> 			</td> 			<td> 				<p> 					R$14.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+| Base de cálculo | Alíquota | Adicional |
+| --- | --- | --- |
+| Até R$5.000.000.000,00 | 0,00035% | - |
+| De R$5.000.000.000,01 a R$10.000.000.000,00 | 0,00023% | R$6.000,00 |
+| Acima de R$10.000.000.000,00 | 0,00015% | R$14.000,00 |
 
 II - a partir de janeiro de 2018, o valor é calculado mediante utilização da seguinte tabela:
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					Base de cálculo</p> 			</td> 			<td> 				<p> 					Alíquota</p> 			</td> 			<td> 				<p> 					Adicional</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Até R$20.000.000,00</p> 			</td> 			<td> 				<p> 					0,00050%</p> 			</td> 			<td> 				<p> 					-</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					De R$20.000.000,01 a R$5.000.000.000,00</p> 			</td> 			<td> 				<p> 					0,00035%</p> 			</td> 			<td> 				<p> 					R$30,00</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					De R$5.000.000.000,01 a R$10.000.000.000,00</p> 			</td> 			<td> 				<p> 					0,00023%</p> 			</td> 			<td> 				<p> 					R$6.030,00</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Acima de R$10.000.000.000,00</p> 			</td> 			<td> 				<p> 					0,00015%</p> 			</td> 			<td> 				<p> 					R$14.030,00</p> 			</td> 		</tr> 	</tbody> </table>
+| Base de cálculo | Alíquota | Adicional |
+| --- | --- | --- |
+| Até R$20.000.000,00 | 0,00050% | - |
+| De R$20.000.000,01 a R$5.000.000.000,00 | 0,00035% | R$30,00 |
+| De R$5.000.000.000,01 a R$10.000.000.000,00 | 0,00023% | R$6.030,00 |
+| Acima de R$10.000.000.000,00 | 0,00015% | R$14.030,00 |
 
 **§ 1º** A tabela é aplicada sobre os títulos:
 

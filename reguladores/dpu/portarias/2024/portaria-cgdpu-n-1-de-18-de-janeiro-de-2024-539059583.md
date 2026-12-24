@@ -23,7 +23,16 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidades</p></td>      <td rowspan="1" colspan="1"><p>Datas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juiz de Fora/MG</p></td>      <td rowspan="1" colspan="1"><p>11 e 12 de março de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vitória da Conquista/BA</p></td>      <td rowspan="1" colspan="1"><p>11 e 12 de março de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Governador Valadares/MG</p></td>      <td rowspan="1" colspan="1"><p>13 e 14 de março de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Umuarama/PR</p></td>      <td rowspan="1" colspan="1"><p>02 e 03 de abril de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande/RS</p></td>      <td rowspan="1" colspan="1"><p>08 e 09 de abril de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pelotas/RS</p></td>      <td rowspan="1" colspan="1"><p>10 e 11 de abril de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorocaba/SP</p></td>      <td rowspan="1" colspan="1"><p>22 e 23 de abril de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondonópolis/MT</p></td>      <td rowspan="1" colspan="1"><p>24 de abril de 2024</p></td>     </tr>    </tbody>   </table>
+| Unidades | Datas |
+| --- | --- |
+| Juiz de Fora/MG | 11 e 12 de março de 2024 |
+| Vitória da Conquista/BA | 11 e 12 de março de 2024 |
+| Governador Valadares/MG | 13 e 14 de março de 2024 |
+| Umuarama/PR | 02 e 03 de abril de 2024 |
+| Rio Grande/RS | 08 e 09 de abril de 2024 |
+| Pelotas/RS | 10 e 11 de abril de 2024 |
+| Sorocaba/SP | 22 e 23 de abril de 2024 |
+| Rondonópolis/MT | 24 de abril de 2024 |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

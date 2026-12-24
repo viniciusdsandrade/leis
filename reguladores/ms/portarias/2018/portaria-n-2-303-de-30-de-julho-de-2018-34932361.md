@@ -57,4 +57,33 @@ GILBERTO OCCHI
 
 ## ANEXO I — Repasse de recursos financeiros no 3º Trimestre de 2018
 
-<table><tr></tr><tr><td><p>Unidade da Federação</p></td><td><p>Valor médio mensal aprovado em março, abril e maio de 2018.</p></td><td><p>Ajuste Mensal a Maior (1)</p></td><td><p>Valor de pagamento de julho, agosto e setembro (R$)</p></td></tr><tr><td><p>Acre</p></td><td><p>R$ 40.517,16</p></td><td><p>R$ 0,00</p></td><td><p>R$ 40.517,16</p></td></tr><tr><td><p>Alagoas</p></td><td><p>R$ 364.299,59</p></td><td><p>R$ 0,00</p></td><td><p>R$ 364.299,59</p></td></tr><tr><td><p>Amapá</p></td><td><p>R$ 34.625,53</p></td><td><p>R$ 16.756,19</p></td><td><p>R$ 51.381,72</p></td></tr><tr><td><p>Amazonas</p></td><td><p>R$ 388.671,60</p></td><td><p>R$ 0,00</p></td><td><p>R$ 388.671,60</p></td></tr><tr><td><p>Bahia</p></td><td><p>R$ 1.480.369,94</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.480.369,94</p></td></tr><tr><td><p>Ceará</p></td><td><p>R$ 1.796.643,94</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.796.643,94</p></td></tr><tr><td><p>Distrito Federal</p></td><td><p>R$ 1.002.456,15</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.002.456,15</p></td></tr><tr><td><p>Espírito Santo</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Goiás</p></td><td><p>R$ 2.086.668,50</p></td><td><p>R$ 0,00</p></td><td><p>R$ 2.086.668,50</p></td></tr><tr><td><p>Maranhão</p></td><td><p>R$ 598.301,87</p></td><td><p>R$ 184.693,24</p></td><td><p>R$ 782.995,11</p></td></tr><tr><td><p>Mato Grosso</p></td><td><p>R$ 565.802,24</p></td><td><p>R$ 0,00</p></td><td><p>R$ 565.802,24</p></td></tr><tr><td><p>Mato Grosso do Sul</p></td><td><p>R$ 1.279.579,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.279.579,00</p></td></tr><tr><td><p>Minas Gerais</p></td><td><p>R$ 4.267.290,16</p></td><td><p>R$ 0,00</p></td><td><p>R$ 4.267.290,16</p></td></tr><tr><td><p>Pará</p></td><td><p>R$ 649.474,50</p></td><td><p>R$ 0,00</p></td><td><p>R$ 649.474,50</p></td></tr><tr><td><p>Paraíba</p></td><td><p>R$ 938.524,65</p></td><td><p>R$ 0,00</p></td><td><p>R$ 938.524,65</p></td></tr><tr><td><p>Paraná</p></td><td><p>R$ 4.859.097,15</p></td><td><p>R$ 0,00</p></td><td><p>R$ 4.859.097,15</p></td></tr><tr><td><p>Pernambuco</p></td><td><p>R$ 1.252.974,36</p></td><td><p>R$ 0,00</p></td><td><p>R$ 1.252.974,36</p></td></tr><tr><td><p>Piauí</p></td><td><p>R$ 414.259,26</p></td><td><p>R$ 0,00</p></td><td><p>R$ 414.259,26</p></td></tr><tr><td><p>Rio de Janeiro</p></td><td><p>R$ 2.064.010,29</p></td><td><p>R$ 0,00</p></td><td><p>R$ 2.064.010,29</p></td></tr><tr><td><p>Rio Grande do Norte</p></td><td><p>R$ 95.320,58</p></td><td><p>R$ 0,00</p></td><td><p>R$ 95.320,58</p></td></tr><tr><td><p>Rio Grande do Sul</p></td><td><p>R$ 2.235.871,14</p></td><td><p>R$ 0,00</p></td><td><p>R$ 2.235.871,14</p></td></tr><tr><td><p>Rondônia</p></td><td><p>R$ 148.012,26</p></td><td><p>R$ 168.169,05</p></td><td><p>R$ 316.181,31</p></td></tr><tr><td><p>Roraima</p></td><td><p>R$ 4.486,14</p></td><td><p>R$ 0,00</p></td><td><p>R$ 4.486,14</p></td></tr><tr><td><p>Santa Catarina</p></td><td><p>R$ 2.659.708,79</p></td><td><p>R$ 0,00</p></td><td><p>R$ 2.659.708,79</p></td></tr><tr><td><p>São Paulo</p></td><td><p>R$ 27.216.141,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 27.216.141,00</p></td></tr><tr><td><p>Sergipe</p></td><td><p>R$ 501.095,93</p></td><td><p>R$ 0,00</p></td><td><p>R$ 501.095,93</p></td></tr><tr><td><p>Tocantins</p></td><td><p>R$ 140.860,00</p></td><td><p>R$ 0,00</p></td><td><p>R$ 140.860,00</p></td></tr><tr><td><p>Total</p></td><td><p>R$ 57.085.061,73</p></td><td><p>R$ 369.618,48</p></td><td><p>R$ 57.454.680,21</p></td></tr></table>
+| Unidade da Federação | Valor médio mensal aprovado em março, abril e maio de 2018. | Ajuste Mensal a Maior (1) | Valor de pagamento de julho, agosto e setembro (R$) |
+| --- | --- | --- | --- |
+| Acre | R$ 40.517,16 | R$ 0,00 | R$ 40.517,16 |
+| Alagoas | R$ 364.299,59 | R$ 0,00 | R$ 364.299,59 |
+| Amapá | R$ 34.625,53 | R$ 16.756,19 | R$ 51.381,72 |
+| Amazonas | R$ 388.671,60 | R$ 0,00 | R$ 388.671,60 |
+| Bahia | R$ 1.480.369,94 | R$ 0,00 | R$ 1.480.369,94 |
+| Ceará | R$ 1.796.643,94 | R$ 0,00 | R$ 1.796.643,94 |
+| Distrito Federal | R$ 1.002.456,15 | R$ 0,00 | R$ 1.002.456,15 |
+| Espírito Santo | R$ 0,00 | R$ 0,00 | R$ 0,00 |
+| Goiás | R$ 2.086.668,50 | R$ 0,00 | R$ 2.086.668,50 |
+| Maranhão | R$ 598.301,87 | R$ 184.693,24 | R$ 782.995,11 |
+| Mato Grosso | R$ 565.802,24 | R$ 0,00 | R$ 565.802,24 |
+| Mato Grosso do Sul | R$ 1.279.579,00 | R$ 0,00 | R$ 1.279.579,00 |
+| Minas Gerais | R$ 4.267.290,16 | R$ 0,00 | R$ 4.267.290,16 |
+| Pará | R$ 649.474,50 | R$ 0,00 | R$ 649.474,50 |
+| Paraíba | R$ 938.524,65 | R$ 0,00 | R$ 938.524,65 |
+| Paraná | R$ 4.859.097,15 | R$ 0,00 | R$ 4.859.097,15 |
+| Pernambuco | R$ 1.252.974,36 | R$ 0,00 | R$ 1.252.974,36 |
+| Piauí | R$ 414.259,26 | R$ 0,00 | R$ 414.259,26 |
+| Rio de Janeiro | R$ 2.064.010,29 | R$ 0,00 | R$ 2.064.010,29 |
+| Rio Grande do Norte | R$ 95.320,58 | R$ 0,00 | R$ 95.320,58 |
+| Rio Grande do Sul | R$ 2.235.871,14 | R$ 0,00 | R$ 2.235.871,14 |
+| Rondônia | R$ 148.012,26 | R$ 168.169,05 | R$ 316.181,31 |
+| Roraima | R$ 4.486,14 | R$ 0,00 | R$ 4.486,14 |
+| Santa Catarina | R$ 2.659.708,79 | R$ 0,00 | R$ 2.659.708,79 |
+| São Paulo | R$ 27.216.141,00 | R$ 0,00 | R$ 27.216.141,00 |
+| Sergipe | R$ 501.095,93 | R$ 0,00 | R$ 501.095,93 |
+| Tocantins | R$ 140.860,00 | R$ 0,00 | R$ 140.860,00 |
+| Total | R$ 57.085.061,73 | R$ 369.618,48 | R$ 57.454.680,21 |

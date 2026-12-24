@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40763/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40763/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40763"
-sha256_texto: "bfc73aef348758ec14598b193202327fda202daf46f990b34466cdfd554bfa0e"
+sha256_texto: "1da5ec72f50a4c1f3cfac1475ceaf49cbcb7d5d5378fcb072cdebee4a0a3f6b9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 12, de 3 de abril de 2013
@@ -25,7 +25,9 @@ O CHEFE DO SERVIÇO DE DESPACHO ADUANEIRO DA INSPETORIA DA RECEITA FEDERAL DO BR
 
 **Art. 1º** Habilitar a empresa NISSAN DO BRASIL AUTOMÓVEIS LTDA., estabelecida na Avenida Renault, 1300 - parte, Bairro Borda do Campo, São José dos Pinhais – Paraná, inscrita no CNPJ sob nº 04.104.117/0001-76, a utilizar o procedimento simplificado de concessão e de controle do regime aduaneiro especial de importação temporária, previsto na IN RFB nº 747, de 14 de junho de 2.007, no despacho aduaneiro de Rack Metálico, sem tampa, embalagem retornável para transporte de mercadorias, NCM 7326.90.90, conforme descrição abaixo:
 
-<table>   <tr>    <td>    <p>Produto/Código</p>    </td>    <td>    <p>Dimensões (LxCxA)    mm</p>    </td>    <td>    <p>Peso (Kg)</p>    </td>   </tr>   <tr>    <td>    <p>- Rack    Metálico, sem tampa/RWB</p>    </td>    <td>    <p>1325x1150x660</p>    </td>    <td>    <p>72,00</p>    </td>   </tr>  </table>
+| Produto/Código | Dimensões (LxCxA) mm | Peso (Kg) |
+| --- | --- | --- |
+| - Rack Metálico, sem tampa/RWB | 1325x1150x660 | 72,00 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

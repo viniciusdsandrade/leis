@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71575/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71575/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71575"
-sha256_texto: "68fe6349e69cbf4901acd07f0d7587b6995a7278b6b06a7c5302b8da5520d90a"
+sha256_texto: "d65bed9b5a2f80e53d64bed2db13ee4920e995249d175b28b2b8008746143e3f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 11, de 16 de fevereiro de 2016
@@ -46,4 +46,5 @@ Relação dos CNPJ das pessoas jurídicas excluídas:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>01.444.649/0001-64     			  			</p>  		</td>  		<td>  			<p>00.914.712/0001-16  			  			</p>  		</td>  		<td>  			<p>73.355.174/0001-40</p>  		</td>  	</tr>  </table>
+| 01.444.649/0001-64 | 00.914.712/0001-16 | 73.355.174/0001-40 |
+| --- | --- | --- |

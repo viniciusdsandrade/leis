@@ -155,14 +155,46 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Paulo Alexandre Coelho Abranches</p></td><td><p>CPF: 063.234.517-94</p></td></tr><tr><td><p>Responsável técnico: Anderson Bragagnolo</p></td><td><p>CPF: 042.487.109-27</p></td></tr><tr><td><p>Contador: Uipiquer Gomes dos Santos</p></td><td><p>CPF: 110.910.958-09</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>120.985.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>15.571.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>6.177.000,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>142.733.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>109.860.860,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>15.095.110,00</p></td></tr><tr><td><p>Outros</p></td><td><p>6.177.000,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>131.132.970,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de junho de 2023 a 1º de dezembro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Paulo Alexandre Coelho Abranches | CPF: 063.234.517-94 |
+| Responsável técnico: Anderson Bragagnolo | CPF: 042.487.109-27 |
+| Contador: Uipiquer Gomes dos Santos | CPF: 110.910.958-09 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 120.985.000,00 |
+| Serviços | 15.571.000,00 |
+| Outros | 6.177.000,00 |
+| Total (1) | 142.733.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 109.860.860,00 |
+| Serviços | 15.095.110,00 |
+| Outros | 6.177.000,00 |
+| Total (2) | 131.132.970,00 |
+| Período de execução do projeto: De 1º de junho de 2023 a 1º de dezembro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>EDF EN do Brasil Participações Ltda.</p><p>Pec Energia S.A.</p></td><td><p>CNPJ</p><p>21.812.954/0001-79</p><p>07.157.459/0001-42</p></td><td><p>Participação</p><p>99,99%</p><p>0,01%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>EDF EN do Brasil Participações Ltda.<br>Pec Energia S.A. | CNPJ<br>21.812.954/0001-79<br>07.157.459/0001-42 | Participação<br>99,99%<br>0,01% |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Serra do Seridó IV</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>744.137</p></td><td><p>9.229.322</p></td></tr><tr><td><p>2</p></td><td><p>743.783</p></td><td><p>9.229.096</p></td></tr><tr><td><p>3</p></td><td><p>743.430</p></td><td><p>9.228.906</p></td></tr><tr><td><p>4</p></td><td><p>743.102</p></td><td><p>9.228.675</p></td></tr><tr><td><p>5</p></td><td><p>742.912</p></td><td><p>9.228.206</p></td></tr><tr><td><p>6</p></td><td><p>742.634</p></td><td><p>9.227.846</p></td></tr><tr><td><p>7</p></td><td><p>742.449</p></td><td><p>9.227.414</p></td></tr><tr><td><p>8</p></td><td><p>742.063</p></td><td><p>9.227.286</p></td></tr><tr><td><p>9</p></td><td><p>741.695</p></td><td><p>9.227.115</p></td></tr><tr><td><p>10</p></td><td><p>741.236</p></td><td><p>9.226.901</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Serra do Seridó IV |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 744.137 | 9.229.322 |
+| 2 | 743.783 | 9.229.096 |
+| 3 | 743.430 | 9.228.906 |
+| 4 | 743.102 | 9.228.675 |
+| 5 | 742.912 | 9.228.206 |
+| 6 | 742.634 | 9.227.846 |
+| 7 | 742.449 | 9.227.414 |
+| 8 | 742.063 | 9.227.286 |
+| 9 | 741.695 | 9.227.115 |
+| 10 | 741.236 | 9.226.901 |
 
 Fuso/Datum: 24S/SIRGAS2000.

@@ -29,4 +29,7 @@ Diretor-Geral Substituto
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>DESCRIÇÃO</p></td><td><p>VIDA ÚTIL (ANOS)</p></td><td><p>TAXA ANUAL DE DEPRECIAÇÃO</p></td></tr><tr><td><p>SUPERESTRUTURA</p></td></tr><tr><td><p>01</p></td><td><p>TRILHOS</p></td><td><p>5,5</p></td><td><p>18,18%</p></td></tr></table>
+| ITEM | DESCRIÇÃO | VIDA ÚTIL (ANOS) | TAXA ANUAL DE DEPRECIAÇÃO |
+| --- | --- | --- | --- |
+| SUPERESTRUTURA |  |  |  |
+| 01 | TRILHOS | 5,5 | 18,18% |

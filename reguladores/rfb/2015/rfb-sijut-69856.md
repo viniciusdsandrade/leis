@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69856/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69856/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69856"
-sha256_texto: "61dd22a2b11f1416fd5187f66e686e23f61e99fa2a09864d5fcee3268ff89f49"
+sha256_texto: "5e9183a0c9feca4119e04297b5f34d7a6b0d4772481a58829abd7a993cefd27d"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 102, de 25 de novembro de 2015
@@ -27,6 +27,8 @@ Artigo único. Declarar nula a inscrição no Cadastro Nacional da Pessoa Juríd
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CONTRIBUINTE</p>  			</td>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>F.  				DA ROSA INFORMÁTICA – ME</p>  			</td>  			<td>  				<p>19.389.427/0001-51</p>  			</td>  			<td>  				<p>13971.722050/2015-09</p>  			</td>  		</tr>  	</table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| F. DA ROSA INFORMÁTICA – ME | 19.389.427/0001-51 | 13971.722050/2015-09 |
 
 ARTHUR CEZAR ROCHA CAZELLA

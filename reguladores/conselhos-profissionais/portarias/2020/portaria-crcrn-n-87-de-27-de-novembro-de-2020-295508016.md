@@ -25,11 +25,27 @@ O Presidente em Exercício do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE D
 
 SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VALOR R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da Despesa</p></td>      <td rowspan="1" colspan="1"><p>10.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>10.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>10.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>10.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>10.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.010</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Medicina do Trabalho</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.032</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Energia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.033</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Água e Esgoto</p></td>      <td rowspan="1" colspan="1"><p>4.500,00</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 10.100,00 |
+| 6.3.1 | Despesas Correntes | 10.100,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 10.100,00 |
+| 6.3.1.3.02 | Serviços | 10.100,00 |
+| 6.3.1.3.02.01 | Serviços | 10.100,00 |
+| 6.3.1.3.02.01.010 | Serviços de Medicina do Trabalho | 600,00 |
+| 6.3.1.3.02.01.032 | Serviços de Energia Elétrica | 5.000,00 |
+| 6.3.1.3.02.01.033 | Serviços de Água e Esgoto | 4.500,00 |
 
 Parágrafo Único. Os Recursos para a cobertura do crédito serão provenientes da anulação parcial (total) das seguintes dotações: ANULA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VALOR R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da Despesa</p></td>      <td rowspan="1" colspan="1"><p>10.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>10.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>10.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>10.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>10.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.008</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Limpeza, Conservação e Jardinagem</p></td>      <td rowspan="1" colspan="1"><p>10.100,00</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 10.100,00 |
+| 6.3.1 | Despesas Correntes | 10.100,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 10.100,00 |
+| 6.3.1.3.02 | Serviços | 10.100,00 |
+| 6.3.1.3.02.01 | Serviços | 10.100,00 |
+| 6.3.1.3.02.01.008 | Serviços de Limpeza, Conservação e Jardinagem | 10.100,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua assinatura.
 

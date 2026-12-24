@@ -37,7 +37,11 @@ RIM: 24.08
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 00 SC 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Silvio Schmitz, nefrologista, CRM 2017 - SC;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Vicente Codagnone Neto, urologista, CRM 16406 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 00 SC 03
+
+IV - membro: Silvio Schmitz, nefrologista, CRM 2017 - SC;
+
+XIII - membro: Vicente Codagnone Neto, urologista, CRM 16406 - SC.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada no art. 12 da Portaria nº 1.404/SAS/MS, de 5 de setembro de 2018, publicada no Diário Oficial da União nº 177, de 13 de setembro de 2018, Seção 1, páginas 81 e 82, o membro a seguir:
 
@@ -49,7 +53,9 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 10 SP 24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Viviane Mayumi Endo Takeda, hematologista e hemoterapeuta, CRM 152753 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 10 SP 24
+
+VI - membro: Viviane Mayumi Endo Takeda, hematologista e hemoterapeuta, CRM 152753 - SP.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

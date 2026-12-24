@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54728/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54728/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54728"
-sha256_texto: "e308ec63ad8a4d054e5539040ba6be44b8dd604606e640a0587a0dec955f2f8a"
+sha256_texto: "8892c1eacfeae4d1ed8aacaf88c96b7e22a7cb31e82376225498cb60d3ff4240"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FSA nº 15, de 1º de agosto de 2014
@@ -43,8 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>599.066.424-91</p>  		</td>  		<td>  			<p></p>  		</td>  	</tr>  </table>
+599.066.424-91
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>    <tbody>    <tr>      <td>        <p>02.421.902/0001-27</p></td>      <td>        <p>14.895.510/0001-89</p></td></tr></tbody></table>
+| 02.421.902/0001-27 | 14.895.510/0001-89 |
+| --- | --- |

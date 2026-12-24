@@ -37,4 +37,7 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>4108809</p></td>      <td rowspan="1" colspan="1"><p>Guaíra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>4205407</p></td>      <td rowspan="1" colspan="1"><p>Florianópolis</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| PR | 4108809 | Guaíra |
+| SC | 4205407 | Florianópolis |

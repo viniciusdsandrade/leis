@@ -37,7 +37,9 @@ Considerando a avaliação da Coordenação-Geral de Saúde Mental, Álcool e Ou
 
 **Art. 1º** Fica habilitado o Serviço Hospitalar de Referência para atenção às pessoas com sofrimento ou transtorno mental e com necessidades de saúde decorrentes do uso de álcool, crack e outras drogas no município a seguir descrito, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde (SUS):
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Nº Leitos</p></td><td><p>Razão Social</p></td><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Habilitação</p></td><td><p>Número proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>RS</p></td><td><p>Ijui</p></td><td><p>431020</p></td><td><p>8</p></td><td><p>ASSOCIAÇÃO HOSPITAL DE CARIDADE IJUI</p></td><td><p>87.182.846/0001-78</p></td><td><p>2261057</p></td><td><p>Estadual</p></td><td><p>636</p></td><td><p>38274</p></td><td><p>538.570,56</p></td></tr></table>
+| UF | Município | Código do IBGE | Nº Leitos | Razão Social | CNPJ | CNES | Gestão | Habilitação | Número proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Ijui | 431020 | 8 | ASSOCIAÇÃO HOSPITAL DE CARIDADE IJUI | 87.182.846/0001-78 | 2261057 | Estadual | 636 | 38274 | 538.570,56 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC, no montante anual de R$ 538.570,56 (quinhentos e trinta e oito mil quinhentos e setenta reais e cinquenta e seis centavos) a ser incorporado ao Limite Financeiro de Média e Alta Complexidade-MAC, do Estado do Rio Grande do Sul.
 

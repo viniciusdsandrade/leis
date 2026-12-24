@@ -25,7 +25,10 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir no Anexo da Portaria SOF nº 45, de 26 de agosto de 2015, as seguintes naturezas de receita:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO</p></td><td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>1.9.9.0.17.0.0</p></td><td rowspan="1" colspan="1"><p>Receitas Comerciais</p></td></tr><tr><td rowspan="1" colspan="1"><p>1.9.9.0.17.1.0</p></td><td rowspan="1" colspan="1"><p>Alienação de Estoques da Política de Garantia de Preços Mínimos - PGPM</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.9.9.0.17.0.0 | Receitas Comerciais |
+| 1.9.9.0.17.1.0 | Alienação de Estoques da Política de Garantia de Preços Mínimos - PGPM |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, operando efeitos a partir do exercício financeiro de 2021, inclusive no que se refere à elaboração do respectivo Projeto de Lei Orçamentária Anual - PLOA-2021.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45905/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45905/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45905"
-sha256_texto: "9b5a9681f3689b3a6b19e8a0725244d5198a1b1f46f2e0330a3433ad49b5b06c"
+sha256_texto: "659440b3153a5ddc5d68e6e446e435cd8110168872a50f12c2285fb86bfe7edb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 303, de 6 de setembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluído como Ajudante de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>MARCIA COUTINHO RODRIGUES    PINHO </p>    </td>    <td>    <p>083.598.417-64 </p>    </td>    <td>    <p>10074.722472/2013-30 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| MARCIA COUTINHO RODRIGUES PINHO | 083.598.417-64 | 10074.722472/2013-30 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

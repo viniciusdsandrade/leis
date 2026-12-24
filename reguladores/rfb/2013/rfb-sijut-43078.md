@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43078/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43078/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43078"
-sha256_texto: "2c5daf74a4e3b6fb3b995376f6f75cb356629e6297a33a91d02c9995a9ddf673"
+sha256_texto: "5d587a951dcd0006f625fc562913e6864084a67ce6a3f4996aa1cec7d13e9905"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 19, de 14 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>11.020.640/0001-80 </p>    </td>    <td>    <p>MONT SERVICE ADMINISTRAÇÃO DE MÃO DE OBRA E    PRESTAÇÃO DE SERVIÇOS LTDA- ME </p>    </td>    <td>    <p>10580.724.230/2013-61 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 11.020.640/0001-80 | MONT SERVICE ADMINISTRAÇÃO DE MÃO DE OBRA E PRESTAÇÃO DE SERVIÇOS LTDA- ME | 10580.724.230/2013-61 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

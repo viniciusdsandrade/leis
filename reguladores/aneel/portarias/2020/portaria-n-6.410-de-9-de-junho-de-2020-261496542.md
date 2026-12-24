@@ -27,4 +27,27 @@ ANDRÉ PEPITONE DA NÓBREGA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Tipo</p></td></tr><tr><td><p>Finalístico</p></td></tr><tr><td><p>Alinhamento com o Planejamento Estratégico</p></td></tr><tr><td><p>OE 6 - Otimizar os processos de fiscalização com foco no monitoramento, na prevenção e na melhoria da qualidade do serviço prestado.</p></td></tr><tr><td><p>Ação</p></td></tr><tr><td><p>3 - Fiscalizar os Serviços de Energia Elétrica</p></td></tr><tr><td><p>Resultados Esperados</p></td></tr><tr><td><p>Verificar o cumprimento das obrigações constituídas aos agentes nos atos de outorgas e em dispositivos regulamentares, visando garantir o atendimento aos consumidores, em padrões de qualidade, custo, prazo e segurança, compatíveis com os requisitos adequados à finalidade dos serviços.</p></td></tr><tr><td><p>Meta Anual (unidade)</p></td></tr><tr><td><p>1.716</p></td></tr><tr><td><p>Indicador</p></td></tr><tr><td><p>Quantidade de monitoramentos, ações à distância e em campo realizadas</p></td></tr><tr><td><p>Orçamento</p></td></tr><tr><td><p>R$43.529.659,00</p></td></tr><tr><td><p>Cronograma de desembolso</p></td></tr><tr><td><p>UORG</p></td><td><p>1º Trimestre</p></td><td><p>2º Trimestre</p></td><td><p>3º Trimestre</p></td><td><p>4º Trimestre</p></td><td><p>Total</p></td></tr><tr><td><p>SFF</p></td><td><p>R$388.294,30</p></td><td><p>R$1.164.882,90</p></td><td><p>R$2.718.060,10</p></td><td><p>R$3.494.648,70</p></td><td><p>R$7.765.886,00</p></td></tr><tr><td><p>SFE</p></td><td><p>R$4.681.742,75</p></td><td><p>R$5.131.742,75</p></td><td><p>R$5.081.742,75</p></td><td><p>R$5.081.742,75</p></td><td><p>R$19.976.971,00</p></td></tr><tr><td><p>SFG</p></td><td><p>R$951.937,95</p></td><td><p>R$1.903.875,90</p></td><td><p>R$1.903.875,90</p></td><td><p>R$1.586.563,25</p></td><td><p>R$6.346.253,00</p></td></tr><tr><td><p>SGE</p></td><td><p>R$494.039,00</p></td><td><p>R$494.039,00</p></td><td><p>R$494.039,00</p></td><td><p>R$494.039,00</p></td><td><p>R$1.976.156,00</p></td></tr><tr><td><p>SAF</p></td><td><p>R$200.000,00</p></td><td><p>R$350.000,00</p></td><td><p>R$350.000,00</p></td><td><p>R$200.000,00</p></td><td><p>R$1.100.000,00</p></td></tr><tr><td><p>SGI</p></td><td><p>R$1.266.098,25</p></td><td><p>R$1.266.098,25</p></td><td><p>R$1.266.098,25</p></td><td><p>R$2.566.098,25</p></td><td><p>R$6.364.393,00</p></td></tr><tr><td><p>Total</p></td><td><p>R$7.982.112,25</p></td><td><p>R$10.310.638,80</p></td><td><p>R$11.813.816,00</p></td><td><p>R$13.423.091,95</p></td><td><p>R$43.529.659,00</p></td></tr></table>
+| Tipo |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Finalístico |  |  |  |  |  |
+| Alinhamento com o Planejamento Estratégico |  |  |  |  |  |
+| OE 6 - Otimizar os processos de fiscalização com foco no monitoramento, na prevenção e na melhoria da qualidade do serviço prestado. |  |  |  |  |  |
+| Ação |  |  |  |  |  |
+| 3 - Fiscalizar os Serviços de Energia Elétrica |  |  |  |  |  |
+| Resultados Esperados |  |  |  |  |  |
+| Verificar o cumprimento das obrigações constituídas aos agentes nos atos de outorgas e em dispositivos regulamentares, visando garantir o atendimento aos consumidores, em padrões de qualidade, custo, prazo e segurança, compatíveis com os requisitos adequados à finalidade dos serviços. |  |  |  |  |  |
+| Meta Anual (unidade) |  |  |  |  |  |
+| 1.716 |  |  |  |  |  |
+| Indicador |  |  |  |  |  |
+| Quantidade de monitoramentos, ações à distância e em campo realizadas |  |  |  |  |  |
+| Orçamento |  |  |  |  |  |
+| R$43.529.659,00 |  |  |  |  |  |
+| Cronograma de desembolso |  |  |  |  |  |
+| UORG | 1º Trimestre | 2º Trimestre | 3º Trimestre | 4º Trimestre | Total |
+| SFF | R$388.294,30 | R$1.164.882,90 | R$2.718.060,10 | R$3.494.648,70 | R$7.765.886,00 |
+| SFE | R$4.681.742,75 | R$5.131.742,75 | R$5.081.742,75 | R$5.081.742,75 | R$19.976.971,00 |
+| SFG | R$951.937,95 | R$1.903.875,90 | R$1.903.875,90 | R$1.586.563,25 | R$6.346.253,00 |
+| SGE | R$494.039,00 | R$494.039,00 | R$494.039,00 | R$494.039,00 | R$1.976.156,00 |
+| SAF | R$200.000,00 | R$350.000,00 | R$350.000,00 | R$200.000,00 | R$1.100.000,00 |
+| SGI | R$1.266.098,25 | R$1.266.098,25 | R$1.266.098,25 | R$2.566.098,25 | R$6.364.393,00 |
+| Total | R$7.982.112,25 | R$10.310.638,80 | R$11.813.816,00 | R$13.423.091,95 | R$43.529.659,00 |

@@ -29,8 +29,16 @@ NELSON VIEIRA FRAGA FILHO
 
 ## ANEXO I — ESTRUTURA ATUAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE DA SUPERINTENDÊNCIA</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Assuntos Correcionais</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Assuntos Correcionais</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Serviço</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.05</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | CARGO/FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- |
+| GABINETE DA SUPERINTENDÊNCIA |  |  |  |
+| Coordenação de Assuntos Correcionais | 1 | Coordenador | FCE 1.10 |
+| Serviço de Assuntos Correcionais | 1 | Chefe de Serviço | FCE 1.05 |
 
 ## ANEXO II — ESTRUTURA PROPOSTA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUPERINTENDÊNCIA</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Assuntos Correcionais</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Assuntos Correcionais</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Serviço</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | CARGO/FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- |
+| SUPERINTENDÊNCIA |  |  |  |
+| Coordenação de Assuntos Correcionais | 1 | Coordenador | FCE 1.10 |
+| Serviço de Assuntos Correcionais | 1 | Chefe de Serviço | FCE 1.10 |

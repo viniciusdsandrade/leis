@@ -27,8 +27,19 @@ Luiz Hernani de Carvalho Júnior
 
 ## Anexo I — Valor da Tarifa d água, parcela k2, para o Projeto Público de Irrigação do DNOCS - Plano Operativo de 2023/2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K2.1 (R$/1000m³)</p></td>      <td rowspan="1" colspan="1"><p>K2.2 (R$/ha/mês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Baixo Acaraú (pequenos produtores e técnicos)</p></td>      <td rowspan="1" colspan="1"><p>22,00</p></td>      <td rowspan="1" colspan="1"><p>40,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Baixo Acaraú (empresa e propriedades adjacentes)</p></td>      <td rowspan="1" colspan="1"><p>25,00</p></td>      <td rowspan="1" colspan="1"><p>40,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="2">Tarifa d'água K2</td></tr>
+<tr><td></td><td></td><td>K2.1 (R$/1000m³)</td><td>K2.2 (R$/ha/mês)</td></tr>
+<tr><td>CEST-CE</td><td>Baixo Acaraú (pequenos produtores e técnicos)</td><td>22,00</td><td>40,00</td></tr>
+<tr><td></td><td>Baixo Acaraú (empresa e propriedades adjacentes)</td><td>25,00</td><td>40,00</td></tr>
+</table>
 
 ## Anexo II — Previsão de Arrecadamento da Tarifa k2 do Projeto Público de Irrigação do DNOCS - Plano Operativo de 2023/2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Com K2.1 (R$)</p></td>      <td rowspan="1" colspan="1"><p>Com K2.2 (R$)</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Baixo Acaraú</p></td>      <td rowspan="1" colspan="1"><p>2.018.996,40</p></td>      <td rowspan="1" colspan="1"><p>4.285.282,08</p></td>      <td rowspan="1" colspan="1"><p>6.304.278,48</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="3">Arrecadação</td></tr>
+<tr><td></td><td></td><td>Com K2.1 (R$)</td><td>Com K2.2 (R$)</td><td>Total (R$)</td></tr>
+<tr><td>CEST-CE</td><td>Baixo Acaraú</td><td>2.018.996,40</td><td>4.285.282,08</td><td>6.304.278,48</td></tr>
+</table>

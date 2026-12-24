@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4190/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4190/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4190"
-sha256_texto: "830406ffdff24ae6d4ac5884347f3826534f21cbd745e18a9f6d59f80ce14e64"
+sha256_texto: "0a9b652647877a3eef90dec3d29b0c107beffd4de12e825127d46a9da2dab372"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 26, de 16 de julho de 2001
@@ -31,4 +31,18 @@ JORGE ANTONIO DEHER RACHID
 
 Nome do veículo: Istana Prime Versão: Prime Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: de 2.874cm³ Marca: Ssangyong Fabricante: Ssangyong Motor Co.Ano/modelo: 2001
 
-<table>   <tr>    <td>    <p>Nome do veículo: Istana    Prime<br>    Versão: Prime <br>    Capacidade de transporte: 15    (quinze) pessoas sentadas, incluindo o motorista<br>    Tipo de Ignição: por compressão a diesel<br>    Cilindradas: de 2.874cm³<br>    Marca: Ssangyong<br>    Fabricante: Ssangyong Motor Co.<br>    Ano/modelo: 2001</p>    </td>   </tr>  </table>
+Nome do veículo: Istana Prime
+
+Versão: Prime
+
+Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: de 2.874cm³
+
+Marca: Ssangyong
+
+Fabricante: Ssangyong Motor Co.
+
+Ano/modelo: 2001

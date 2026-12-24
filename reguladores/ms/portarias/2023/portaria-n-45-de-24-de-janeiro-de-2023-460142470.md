@@ -39,7 +39,9 @@ CÓRNEA/ESCLERA: 24.07
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 19 DF 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Leonardo Vaz Rodrigues, oftalmologista, CRM 23817 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 19 DF 10
+
+II - membro: Leonardo Vaz Rodrigues, oftalmologista, CRM 23817 - DF.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 12 da Portaria SAES/MS nº 927, de 15 de setembro de 2021, publicada no Diário Oficial da União nº 177, de 17 de setembro de 2021, Seção 1, páginas 97 e 98, o membro a seguir:
 
@@ -47,7 +49,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 PR 21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Leonardo Mancini Volpini, oftalmologista, CRM 37249 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 01 PR 21
+
+XII - membro: Leonardo Mancini Volpini, oftalmologista, CRM 37249 - PR.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 4º da Portaria SAS/MS nº 509, de 17 de abril de 2019, publicada no Diário Oficial da União nº 79, de 25 de abril de 2019, Seção 1, páginas 50 e 51, o membro a seguir:
 
@@ -55,7 +59,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 19 RS 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Marina Brasil Cirilo da Silva, oftalmologista, CRM 52183 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 19 RS 05
+
+III - membro: Marina Brasil Cirilo da Silva, oftalmologista, CRM 52183 - RS.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41337/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41337/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41337"
-sha256_texto: "8dd90a1dfc72a4621c443409e8c6e286771e3b01569d2fdf60c519ef4bbb1367"
+sha256_texto: "61c3d1f9631739386d85f9afb34e870937d154059fe297d1ee8d3f59290d0cc1"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/GOI nº 2, de 24 de abril de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GOIÂNIA/GO, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme registrado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DATA DE EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>00.136.069/0001-47 </p>    </td>    <td>    <p>BRAS APARECIDO PRAXEDES - EPP </p>    </td>    <td>    <p>10120-723664/2013-61 </p>    </td>    <td>    <p>01/05/2013 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 00.136.069/0001-47 | BRAS APARECIDO PRAXEDES - EPP | 10120-723664/2013-61 | 01/05/2013 |
 
 **Art. 2º** A exclusão deve-se ao fato de que foi caracterizada a incidência na hipótese prevista no art. 5º, I, da Lei nº 9.964, de 2000 (art. 5º, I: inobservância de qualquer das exigências estabelecidas nos incisos I a V do caput do art. 3º; descumprimento do inciso V do art. 3º: cumprimento regular das obrigações para com o Fundo de Garantia do Tempo de Serviço - FGTS e para com o ITR). Tal ocorrência consta detalhada na “Representação para Exclusão do Refis” no processo acima discriminado.
 

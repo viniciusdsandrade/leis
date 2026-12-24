@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41403/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41403/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41403"
-sha256_texto: "e1cea60ca4f2685b40fa02ba2bd7c791fcf5ac4edcaac386c1cc1de5009f0815"
+sha256_texto: "704dc04bce230906fcf0c8610650cb19c53b9248024543e2482a193a895b5c8b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/LAG nº 3, de 24 de abril de 2013
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJs das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>79.937.785/0001-83</p>    </td>    <td>    <p>02.651.141/0001-08</p>    </td>   </tr>   <tr>    <td>    <p>83.750.968/0001-62</p>    </td>    <td>    <p>03.240.390/0001-65</p>    </td>   </tr>  </table>
+| 79.937.785/0001-83 | 02.651.141/0001-08 |
+| --- | --- |
+| 83.750.968/0001-62 | 03.240.390/0001-65 |

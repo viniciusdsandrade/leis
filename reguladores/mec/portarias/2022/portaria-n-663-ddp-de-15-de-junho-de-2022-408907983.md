@@ -27,6 +27,9 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Ludmilla Maria Lima Santos</p></td>      <td rowspan="1" colspan="1"><p>9,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Ana Carla Werneque Ribas</p></td>      <td rowspan="1" colspan="1"><p>7,85</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Ludmilla Maria Lima Santos | 9,20 |
+| 2º | Ana Carla Werneque Ribas | 7,85 |
 
 ELIETE WARQUEN BAHIA COSTA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44610/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44610/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44610"
-sha256_texto: "5e9314676db880849370a6c051c94cff0232372465157262600b51474b1011d7"
+sha256_texto: "11047162a289b103339304eec2e3acd271064f01ccfd553505f52fbdfb5fb9b2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 21, de 31 de julho de 2013
@@ -39,8 +39,9 @@ ANEXO ÚNICO
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>60.095.361/0001-90 </p>    </td>    <td>    <p>68.915.958/0001-46 </p>    </td>   </tr>  </table>
+| 60.095.361/0001-90 | 68.915.958/0001-46 |
+| --- | --- |
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>273.512.976-49    </p>    </td>   </tr>  </table>
+273.512.976-49

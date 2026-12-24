@@ -23,7 +23,10 @@ O SUPERINTENDENTE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL DA 3ª REGIÃO FISCAL,
 
 **Art. 1º** Alterar o Anexo Único da Portaria SRRF03 nº 503, de 31 de agosto de 2020, publicada no DOU de 1º de setembro de 2020, que determina sobre o horário de funcionamento, de atendimento e jornada de trabalho da Agência da Receita Federal do Brasil em Iguatu - CE e do Posto de Atendimento da Receita Federal do Brasil no Crato - CE, que será cumprido conforme determinado abaixo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UNIDADE</p></td><td rowspan="1" colspan="1"><p>Unidade</p></td><td rowspan="1" colspan="1"><p>Horário de Funcionamento</p></td><td rowspan="1" colspan="1"><p>Jornada de Trabalho</p></td><td rowspan="1" colspan="1"><p>Horário de Atendimento</p></td><td rowspan="1" colspan="1"><p>Período diário de Atendimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>DRF/JNE</p></td><td rowspan="1" colspan="1"><p>ARF - Iguatu (CE)</p></td><td rowspan="1" colspan="1"><p>07:30 às 17:00</p></td><td rowspan="1" colspan="1"><p>07:30 às 11:30</p><p>13:00 às 17:00</p></td><td rowspan="1" colspan="1"><p>07:30 às 11:30</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Posto Crato - CE</p></td><td rowspan="1" colspan="1"><p>08:00 às 17:00</p></td><td rowspan="1" colspan="1"><p>08:00 às 12:00</p><p>13:00 às 17:00</p></td><td rowspan="1" colspan="1"><p>08:00 às 12:00</p></td><td rowspan="1" colspan="1"><p>4 horas</p></td></tr></table>
+| UNIDADE | Unidade | Horário de Funcionamento | Jornada de Trabalho | Horário de Atendimento | Período diário de Atendimento |
+| --- | --- | --- | --- | --- | --- |
+| DRF/JNE | ARF - Iguatu (CE) | 07:30 às 17:00 | 07:30 às 11:30<br>13:00 às 17:00 | 07:30 às 11:30 | 4 horas |
+|  | Posto Crato - CE | 08:00 às 17:00 | 08:00 às 12:00<br>13:00 às 17:00 | 08:00 às 12:00 | 4 horas |
 
 **Art. 2º** Publique-se no Diário Oficial da União.
 

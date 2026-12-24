@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/15576/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/15576/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "15576"
-sha256_texto: "a6f884c2c6d1b65f80b6065f8339498c1c8e867c2e401f9d10459854971eb194"
+sha256_texto: "dd20f7fc7e6acf5c3262cb47bb5cf0ac58c9424beb589da8740d7ffe6a27d8ce"
 baixado_em: "2026-10-21"
 ---
 # Instrução Normativa SRF nº 638, de 24 de março de 2006
@@ -27,7 +27,10 @@ O SECRETÁRIO RECEITA FEDERAL, no uso da atribuição que lhe confere o inciso I
 
 Art. 1º
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NCM</p>  		</td>  		<td>  			<p><br>   			</p>  		</td>  		<td>  			<p>PRODUTO</p>  		</td>  		<td>  			<p>UNIDADE  			DE MEDIDA ESTATÍSTICA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NCM</p>  			<p>2707.50.00</p>  		</td>  		<td>  			<p>DC  			801</p>  		</td>  		<td>  			<p>Alquibenzeno  			9 - AB9</p>  		</td>  		<td>  			<p>kg  			líquido</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NCM</p>  			<p>2707.99.00</p>  		</td>  		<td>  			<p>DC  			801</p>  		</td>  		<td>  			<p>Alquibenzeno  			9 - AB9</p>  		</td>  		<td>  			<p>kg  			líquido</p>  		</td>  	</tr>  </table>
+| NCM |  | PRODUTO | UNIDADE DE MEDIDA ESTATÍSTICA |
+| --- | --- | --- | --- |
+| NCM<br>2707.50.00 | DC 801 | Alquibenzeno 9 - AB9 | kg líquido |
+| NCM<br>2707.99.00 | DC 801 | Alquibenzeno 9 - AB9 | kg líquido |
 
 **Art. 2º** Esta Instrução Normativa entra em vigor na data de sua publicação.
 

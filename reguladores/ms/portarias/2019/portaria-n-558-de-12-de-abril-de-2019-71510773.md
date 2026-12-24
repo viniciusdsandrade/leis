@@ -33,7 +33,11 @@ Considerando o Ofício nº 11/2019/GAB/SES, de 05 de abril de 2019, da Secretari
 
 **Art. 1º** Ficam estabelecidos recursos financeiros do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 49.800.000,00 (quarenta e nove milhões e oitocentos mil reais), a serem incorporados ao Limite Financeiro de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar-MAC do Estado de Goiás, conforme abaixo:
 
-<table><tr></tr><tr><td><p>Estado/Município</p></td><td><p>Gestão</p></td><td><p>Valor anual</p></td></tr><tr><td><p>Aparecidade de Goiânia</p></td><td><p>Municipal</p></td><td><p>R$ 9.600.000,00</p></td></tr><tr><td><p>Goiás</p></td><td><p>Estadual</p></td><td><p>R$ 40.200.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 49.800.000,00</p></td></tr></table>
+| Estado/Município | Gestão | Valor anual |
+| --- | --- | --- |
+| Aparecidade de Goiânia | Municipal | R$ 9.600.000,00 |
+| Goiás | Estadual | R$ 40.200.000,00 |
+| TOTAL | R$ 49.800.000,00 |  |
 
 **Art. 2º** Determinar que o Fundo Nacional de Saúde adote as medidas necessárias para a transferência do montante estabelecido no art. 1º, aos Fundos Estadual e Municipal de Saúde de Goiás e Aparecida de Goiânia, em parcelas mensais, de forma regular e automática, mediante processo autorizativo encaminhado pela Secretaria responsável pelo Programa de Trabalho.
 

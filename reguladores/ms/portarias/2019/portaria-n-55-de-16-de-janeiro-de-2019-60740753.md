@@ -27,7 +27,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado o número de leitos de Cuidados Intermediários, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES:</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2560852</p></td><td><p>Hospital Maternidade Madalena Nunes - Sociedade Beneficente São Camilo - Tianguá/CE</p></td><td><p></p></td></tr><tr><td><p>Leito: 28.01</p></td><td><p></p></td><td><p>06</p></td></tr></table>
+| CNES: | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2560852 | Hospital Maternidade Madalena Nunes - Sociedade Beneficente São Camilo - Tianguá/CE |  |
+| Leito: 28.01 |  | 06 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

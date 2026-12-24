@@ -27,6 +27,9 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Wilson Cesar Savegnago</p> <p>Rua Florianópolis, 2801, Pioneiro</p> <p>Pinhalzinho /SC</p> <p>CEP: 89.870-000</p> </td> <td> <p>09.363.232/0001-89</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3672020</p> <p>Nome: ZETTAPAF</p> <p>Versão: 6.4</p> <p>Código MD5: DD13EDF5B069D24DF0ACB5735E2C7DE9</p> <p>Data do término da análise: 10/11/2020</p> </td> </tr><tr><td> <p>IGEST Software Ltda ME</p> <p>Rua José Firmo Bernardi, 167, Flor da Serra</p> <p>Joaçaba/SC</p> <p>CEP: 89.600-000</p> </td> <td> <p>02.312.501/0001-39</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3682020</p> <p>Nome: GENESIS PDV</p> <p>Versão: 3.8.0</p> <p>Código MD5: 1A2ACCCECE87DD947D00C7E9E78B7879</p> <p>Data do término da análise: 13/11/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Wilson Cesar Savegnago<br>Rua Florianópolis, 2801, Pioneiro<br>Pinhalzinho /SC<br>CEP: 89.870-000 | 09.363.232/0001-89 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3672020<br>Nome: ZETTAPAF<br>Versão: 6.4<br>Código MD5: DD13EDF5B069D24DF0ACB5735E2C7DE9<br>Data do término da análise: 10/11/2020 |
+| IGEST Software Ltda ME<br>Rua José Firmo Bernardi, 167, Flor da Serra<br>Joaçaba/SC<br>CEP: 89.600-000 | 02.312.501/0001-39 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3682020<br>Nome: GENESIS PDV<br>Versão: 3.8.0<br>Código MD5: 1A2ACCCECE87DD947D00C7E9E78B7879<br>Data do término da análise: 13/11/2020 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

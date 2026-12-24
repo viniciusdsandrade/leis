@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44452/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44452/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44452"
-sha256_texto: "9e5ef846c8ce65b6822258ec896eb9b4636494c44f6217f50616c61f1c316845"
+sha256_texto: "ef3383952db88a329679260065524bb06854ef53b3b4fbf626fdbaa758d093c3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 31, de 1º de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA SC, no uso da competência c
 
 **Art. 1º** Com fundamento no art. 810 do Decreto nº 6.759, de 2009, fica inscrita no Registro de Despachantes Aduaneiros, com automática exclusão do Registro de Ajudante de Despachantes Aduaneiros, a seguinte pessoa física:
 
-<table>   <tr>    <td>    <p>CPF</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>028.983.529-18</p>    </td>    <td>    <p>JEFFERSON ROCKENBACH</p>    </td>    <td>    <p>10926.721098/201387</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 028.983.529-18 | JEFFERSON ROCKENBACH | 10926.721098/201387 |
 
 **Art. 2º** O presente Ato entrará em vigor na data de sua publicação.
 

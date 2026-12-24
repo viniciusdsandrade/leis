@@ -19,6 +19,12 @@ CIRCULAR Nº 7, DE 14 DE FEVEREIRO DE 2019
 
 O SECRETÁRIO DE COMÉRCIO EXTERIOR DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIOR E ASSUNTOS INTERNACIONAIS DO MINISTÉRIO DA ECONOMIA, nos termos do Acordo sobre a Implementação do Artigo VI do Acordo Geral sobre Tarifas e Comércio - GATT 1994, aprovado pelo Decreto Legislativo no30, de 15 de dezembro de 1994, e promulgado pelo Decreto no1.355, de 30 de dezembro de 1994, de acordo com o disposto nos arts. 59 a 63 do Decreto no8.058, de 26 de julho de 2013, e tendo em vista o que consta do Processo SECEX 52272.001954/2018-71, decide tornar públicos os prazos que servirão de parâmetro para o restante da revisão da medida antidumping instituída pela Resolução CAMEX nº 99, de 25 de novembro de 2013, aplicada às importações brasileiras de escovas para cabelo, comumente classificadas no item 9603.29.00 da Nomenclatura Comum do MERCOSUL - NCM, originárias da China:
 
-<table><tr></tr><tr><td><p>Disposição legal - Decreto n o 8.058, de 2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>art.59</p></td><td><p>Encerramento da fase probatória da investigação</p></td><td><p>27 de maio de 2019</p></td></tr><tr><td><p>art. 60</p></td><td><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p></td><td><p>17 de junho de 2019</p></td></tr><tr><td><p>art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td><td><p>04 de julho de 2019</p></td></tr><tr><td><p>art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td><td><p>24 de julho de 2019</p></td></tr><tr><td><p>art. 63</p></td><td><p>Expedição, pelo DECOM, do parecer de determinação final</p></td><td><p>13 de agosto de 2019</p></td></tr></table>
+| Disposição legal - Decreto n o 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art.59 | Encerramento da fase probatória da investigação | 27 de maio de 2019 |
+| art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 17 de junho de 2019 |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 04 de julho de 2019 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 24 de julho de 2019 |
+| art. 63 | Expedição, pelo DECOM, do parecer de determinação final | 13 de agosto de 2019 |
 
 LUCAS FERRAZ

@@ -27,7 +27,10 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 02 (duas), sendo uma destas, preferencialmente, reservada para pessoas candidatas com deficiência, conforme o item 2 do editalLista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Paula Moreira de Souza Dias</p></td>      <td rowspan="1" colspan="1"><p>8,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Boaventura dos Santos</p></td>      <td rowspan="1" colspan="1"><p>7,40</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Paula Moreira de Souza Dias | 8,24 |
+| 2º | Fernanda Boaventura dos Santos | 7,40 |
 
 Lista de pessoas candidatas com deficiência:
 

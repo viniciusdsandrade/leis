@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154149
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154149/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154149"
-sha256_texto: "4a6de8a8580bec0db8fab0d597d4b34cc7f5c93d7071d65cca2280f393c8eabe"
+sha256_texto: "eb26f47168248a989b55d1e9fa69c86cec344609856f9648cd6507f2b781c147"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SAN nº 1, de 15 de outubro de 2026
@@ -35,4 +35,10 @@ ANEXO ÚNICO
 
 Anexo Único
 
-<table>   <tr>    <td>    <p>Especialidade</p>    </td>    <td>    <p>Nome</p>    </td>    <td>    <p>Processo    Dossiê</p>    </td>    <td>    <p>Classificação</p>    </td>   </tr>   <tr>    <td>    <p>Agronomia</p>    </td>    <td>    <p>Percy    jacobs filho</p>    </td>    <td>    <p>13042.100634/2026-64</p>    </td>    <td>    <p>1º</p>    </td>   </tr>   <tr>    <td rowspan="3">    <p>Química</p>    </td>    <td>    <p>Vinicius    de Veredas</p>    </td>    <td>    <p>13042.100645/2026-44</p>    </td>    <td>    <p>1º</p>    </td>   </tr>   <tr>    <td>    <p>LEANDRO    LUÍS SILVA DOS SANTOS</p>    </td>    <td>    <p>13042.101074/2026-65</p>    </td>    <td>    <p>2º</p>    </td>   </tr>   <tr>    <td>    <p>ANA    CAROLINA BARROS DE GENNARO VEREDAS</p>    </td>    <td>    <p>13042.101068/2026-16</p>    </td>    <td>    <p>3º</p>    </td>   </tr>  </table>
+<table>
+<tr><td>Especialidade</td><td>Nome</td><td>Processo Dossiê</td><td>Classificação</td></tr>
+<tr><td>Agronomia</td><td>Percy jacobs filho</td><td>13042.100634/2026-64</td><td>1º</td></tr>
+<tr><td rowspan="3">Química</td><td>Vinicius de Veredas</td><td>13042.100645/2026-44</td><td>1º</td></tr>
+<tr><td>LEANDRO LUÍS SILVA DOS SANTOS</td><td>13042.101074/2026-65</td><td>2º</td></tr>
+<tr><td>ANA CAROLINA BARROS DE GENNARO VEREDAS</td><td>13042.101068/2026-16</td><td>3º</td></tr>
+</table>

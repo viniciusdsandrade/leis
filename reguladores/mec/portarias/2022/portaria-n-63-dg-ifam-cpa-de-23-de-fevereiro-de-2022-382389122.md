@@ -23,11 +23,17 @@ I - RETIFICAR a Portaria nº 042 - DG/IFAM CPA, de 18 de fevereiro de 2022.
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação do Curso Técnico de Nível Médio Subsequente em Informática - CCTSINFO</p></td>      <td rowspan="1" colspan="1"><p><strong>DEPEP</strong></p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação do Curso Técnico de Nível Médio Subsequente em Agropecuária - CCTSAGRO</p></td>      <td rowspan="1" colspan="1"><p>DEPEP</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação do Curso Técnico de Nível Médio Subsequente em Informática - CCTSINFO | **DEPEP** | FCC |
+| Coordenação do Curso Técnico de Nível Médio Subsequente em Agropecuária - CCTSAGRO | DEPEP | FCC |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação do Curso Técnico de Nível Médio Subsequente em Informática - CCTSINFO</p></td>      <td rowspan="1" colspan="1"><p>CGE</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação do Curso Técnico de Nível Médio Subsequente em Agropecuária - CCTSAGRO</p></td>      <td rowspan="1" colspan="1"><p>CGE</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação do Curso Técnico de Nível Médio Subsequente em Informática - CCTSINFO | CGE | FCC |
+| Coordenação do Curso Técnico de Nível Médio Subsequente em Agropecuária - CCTSAGRO | CGE | FCC |
 
 II - Esta portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

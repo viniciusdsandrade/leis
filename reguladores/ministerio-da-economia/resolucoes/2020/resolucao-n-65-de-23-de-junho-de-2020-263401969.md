@@ -23,7 +23,9 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Fica alterada para dois por cento a alíquota ad valorem do Imposto de Importação da mercadoria classificada no código da Nomenclatura Comum do MERCOSUL - NCM, pelo prazo de doze meses, conforme quota e prazo discriminado na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td><td><p>PRAZO</p></td></tr><tr><td><p>3904.10.20</p></td><td><p>Obtido por processo de emulsão</p></td><td><p>12.000 toneladas</p></td><td><p>A partir de 26/07/2020</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA | PRAZO |
+| --- | --- | --- | --- |
+| 3904.10.20 | Obtido por processo de emulsão | 12.000 toneladas | A partir de 26/07/2020 |
 
 **Art. 2º** A alíquota correspondente ao código acima, da Nomenclatura Comum do MERCOSUL - NCM, fica assinalada com o sinal gráfico \*\*, enquanto vigorar a referida redução tarifária.
 

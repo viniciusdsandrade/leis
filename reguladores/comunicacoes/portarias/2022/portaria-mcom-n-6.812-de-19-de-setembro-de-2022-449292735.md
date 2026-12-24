@@ -33,4 +33,8 @@ FÁBIO FARIA
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO FRONTEIRA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>REDE SANMORI DE RÁDIO E TELEVISÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>SOCIEDADE DE CULTURA RÁDIO PARECIS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° LUGAR | RÁDIO FRONTEIRA LTDA. | HABILITADA |
+| 2° LUGAR | REDE SANMORI DE RÁDIO E TELEVISÃO LTDA. | HABILITADA |
+| 3° LUGAR | SOCIEDADE DE CULTURA RÁDIO PARECIS LTDA. | HABILITADA |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40982/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40982/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40982"
-sha256_texto: "e552b157b156008e0bc95c24bbd6533d42310262ac47954911198922723b9fd3"
+sha256_texto: "3d630bb5438bdee55501444ad863d734debbe3e65c0ebe6353047e4c83468874"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 30, de 8 de abril de 2013
@@ -27,6 +27,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, usando de suas atri
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação, produzindo efeitos a partir das datas abaixo.
 
-<table>   <tr>    <td>    <p>Processo Administrativo </p>    </td>    <td>    <p>NI-CNPJ </p>    </td>    <td>    <p>Nome Empresarial </p>    </td>    <td>    <p>Data de efeito</p>    </td>   </tr>   <tr>    <td>    <p>13780.720121/2012-25 </p>    </td>    <td>    <p>02.193.669/0001-72 </p>    </td>    <td>    <p>JOVAL SUPRIMENTOS E SERVIÇOS TÉCNICOS LTDA. </p>    </td>    <td>    <p>13/10/1997 </p>    </td>   </tr>   <tr>    <td>    <p>12448.723423/2013-54 </p>    </td>    <td>    <p>40.392.417/0001-61 </p>    </td>    <td>    <p>MEDHEMO MATERIAL CIRÚRGICO LTDA. </p>    </td>    <td>    <p>20/02/1992 </p>    </td>   </tr>  </table>
+| Processo Administrativo | NI-CNPJ | Nome Empresarial | Data de efeito |
+| --- | --- | --- | --- |
+| 13780.720121/2012-25 | 02.193.669/0001-72 | JOVAL SUPRIMENTOS E SERVIÇOS TÉCNICOS LTDA. | 13/10/1997 |
+| 12448.723423/2013-54 | 40.392.417/0001-61 | MEDHEMO MATERIAL CIRÚRGICO LTDA. | 20/02/1992 |
 
 MÔNICA PAES BARRETO

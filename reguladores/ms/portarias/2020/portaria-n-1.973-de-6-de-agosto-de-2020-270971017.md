@@ -41,4 +41,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICIPIO</p></td><td rowspan="1" colspan="1"><p>TIPO CEO</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td><td rowspan="1" colspan="1"><p>PEDIDO</p></td><td rowspan="1" colspan="1"><p>PARCELA ÚNICA</p></td></tr><tr><td rowspan="1" colspan="1"><p>330093</p></td><td rowspan="1" colspan="1"><p>RJ</p></td><td rowspan="1" colspan="1"><p>CARAPEBUS</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td><td rowspan="1" colspan="1"><p>IMPLANTAÇÃO</p></td><td rowspan="1" colspan="1"><p>R$ 60.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>330170</p></td><td rowspan="1" colspan="1"><p>RJ</p></td><td rowspan="1" colspan="1"><p>DUQUE DE CAXIAS</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td><td rowspan="1" colspan="1"><p>IMPLANTAÇÃO</p></td><td rowspan="1" colspan="1"><p>R$ 60.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>353130</p></td><td rowspan="1" colspan="1"><p>SP</p></td><td rowspan="1" colspan="1"><p>MONTE ALTO</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td><td rowspan="1" colspan="1"><p>IMPLANTAÇÃO</p></td><td rowspan="1" colspan="1"><p>R$ 60.000,00</p><p></p></td></tr></table>
+| IBGE | UF | MUNICIPIO | TIPO CEO | GESTÃO | PEDIDO | PARCELA ÚNICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| 330093 | RJ | CARAPEBUS | 1 | MUNICIPAL | IMPLANTAÇÃO | R$ 60.000,00 |
+| 330170 | RJ | DUQUE DE CAXIAS | 1 | MUNICIPAL | IMPLANTAÇÃO | R$ 60.000,00 |
+| 353130 | SP | MONTE ALTO | 1 | MUNICIPAL | IMPLANTAÇÃO | R$ 60.000,00 |

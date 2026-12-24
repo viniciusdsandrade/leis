@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5226/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5226/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5226"
-sha256_texto: "d6ce166e450e86a9d84cabb3935ddbb3d41495ebf1d8a966badcf30d692fb20e"
+sha256_texto: "5e01472231ab42949fe7461cb1f88975c47b7ea5fd22f4ea07510f7ca8ee9dcd"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 73, de 17 de dezembro de 2003
@@ -37,4 +37,6 @@ CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA III-R U5 BOX 20/10/2003
 
-<table>   <tbody><tr>     <td>    <p> CLASSE    FISCAL</p>    </td>    <td>    MARCA COMERCIAL    </td>    <td>     VERSÃO    </td>    <td>    <p>VIGÊNCIA</p>    </td>    </tr>   <tr>    <td>     <p>III-R</p>    </td>    <td>    <p>U5</p>    </td>    <td>    <p>BOX</p>     </td>    <td>    <p>20/10/2003</p>    </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| III-R | U5 | BOX | 20/10/2003 |

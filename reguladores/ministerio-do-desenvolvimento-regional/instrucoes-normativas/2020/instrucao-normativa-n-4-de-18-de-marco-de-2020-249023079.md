@@ -79,7 +79,12 @@ Dispositivo específicos do Procedimento Simplificado
 
 **Art. 13** Para os instrumentos de transferência voluntária enquadrados no Procedimento Simplificado, o cronograma de desembolso a ser aprovado no Plano de Trabalho deverá estar em consonância com as metas e fases ou etapas da execução do objeto do instrumento, conforme §1º, do art. 41, da Portaria Interministerial n. 424/2016, e as parcelas deverão estar limitadas aos valores máximos do quadro a seguir.
 
-<table><tr></tr><tr><td><p>Nível (PI 424, art. 3º)</p></td><td><p>Valor máximo de repasse da parcela do cronograma de desembolso</p></td></tr><tr><td><p>I</p></td><td><p>20% do valor de repasse na primeira parcela;</p></td></tr><tr><td></td><td><p>40% do valor de repasse na segunda parcela; e</p></td></tr><tr><td></td><td><p>40% do valor de repasse na terceira parcela.</p></td></tr><tr><td><p>I-A</p></td><td><p>20,00% do valor de repasse</p></td></tr></table>
+| Nível (PI 424, art. 3º) | Valor máximo de repasse da parcela do cronograma de desembolso |
+| --- | --- |
+| I | 20% do valor de repasse na primeira parcela; |
+|  | 40% do valor de repasse na segunda parcela; e |
+|  | 40% do valor de repasse na terceira parcela. |
+| I-A | 20,00% do valor de repasse |
 
 Seção 2
 
@@ -87,7 +92,12 @@ Dispositivo específicos do Procedimento Padrão (Não Simplificado)
 
 **Art. 14** Para os instrumentos de transferência voluntária não enquadrados no Procedimento Simplificado, o cronograma de desembolso a ser aprovado no Plano de Trabalho deverá estar em consonância com as metas e fases ou etapas da execução do objeto do instrumento, conforme §1º, do art. 41, da Portaria Interministerial n. 424/2016, e as parcelas deverão estar limitadas aos valores máximos do quadro a seguir.
 
-<table><tr></tr><tr><td><p>Nível (PI 424, art. 3º)</p></td><td><p>Valor máximo de repasse da parcela do cronograma de desembolso</p></td></tr><tr><td><p>II</p></td><td><p>10,00% do valor de repasse</p></td></tr><tr><td><p>III-A</p></td><td><p>5,00% do valor de repasse</p></td></tr><tr><td><p>III-B</p></td><td><p>2,50% do valor de repasse</p></td></tr><tr><td><p>III-C</p></td><td><p>1,25% do valor de repasse</p></td></tr></table>
+| Nível (PI 424, art. 3º) | Valor máximo de repasse da parcela do cronograma de desembolso |
+| --- | --- |
+| II | 10,00% do valor de repasse |
+| III-A | 5,00% do valor de repasse |
+| III-B | 2,50% do valor de repasse |
+| III-C | 1,25% do valor de repasse |
 
 #### CAPÍTULO V — AUTORIZAÇÃO DE INÍCIO DA EXECUÇÃO DO OBJETO
 

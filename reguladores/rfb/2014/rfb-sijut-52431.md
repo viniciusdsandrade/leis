@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52431/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52431/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52431"
-sha256_texto: "72958e9ef56f00d0f7030f9f865efc34200dd1ecb2b07575f173087490952ea2"
+sha256_texto: "faa84b2694b69b94a1d195077257c533c2821041e6263f22a3ba547cdea1545a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 19, de 13 de maio de 2014
@@ -35,4 +35,15 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22</p>    </td>    <td>    <p> DO    DEDÉ-CARVALHO</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>M</p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22</p>    </td>    <td>    <p> DO DEDÉ</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>M</p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22</p>    </td>    <td>    <p> DO DEDÉ -    AMBURANA</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>L</p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22</p>    </td>    <td>    <p> O ANDANTE -    CARVALHO</p>    </td>    <td>    <p>De 376ml até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>M</p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22</p>    </td>    <td>    <p> O ANDANTE -    CARVALHO</p>    </td>    <td>    <p>De 181ml até 375ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22</p>    </td>    <td>    <p> FAMOSINHA DE    MINAS - EXPORT - AMBURANA</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>O</p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22</p>    </td>    <td>    <p> FAMOSINHA DE    MINAS</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>M</p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22</p>    </td>    <td>    <p> DONA BRANCA    - EXPORT</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>O</p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22</p>    </td>    <td>    <p> SANTUARIO DE    MINAS - EXPORT - CARVALHO</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>O</p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22</p>    </td>    <td>    <p> BURITI DE    MINAS - EXPORT - CARVALHO</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>O</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 13.085.837/0001-22 | DO DEDÉ-CARVALHO | De 671ml até 1000ml | 2208.40.00 | M |
+| 13.085.837/0001-22 | DO DEDÉ | De 671ml até 1000ml | 2208.40.00 | M |
+| 13.085.837/0001-22 | DO DEDÉ - AMBURANA | De 671ml até 1000ml | 2208.40.00 | L |
+| 13.085.837/0001-22 | O ANDANTE - CARVALHO | De 376ml até 670ml | 2208.40.00 | M |
+| 13.085.837/0001-22 | O ANDANTE - CARVALHO | De 181ml até 375ml | 2208.40.00 | H |
+| 13.085.837/0001-22 | FAMOSINHA DE MINAS - EXPORT - AMBURANA | De 671ml até 1000ml | 2208.40.00 | O |
+| 13.085.837/0001-22 | FAMOSINHA DE MINAS | De 671ml até 1000ml | 2208.40.00 | M |
+| 13.085.837/0001-22 | DONA BRANCA - EXPORT | De 671ml até 1000ml | 2208.40.00 | O |
+| 13.085.837/0001-22 | SANTUARIO DE MINAS - EXPORT - CARVALHO | De 671ml até 1000ml | 2208.40.00 | O |
+| 13.085.837/0001-22 | BURITI DE MINAS - EXPORT - CARVALHO | De 671ml até 1000ml | 2208.40.00 | O |

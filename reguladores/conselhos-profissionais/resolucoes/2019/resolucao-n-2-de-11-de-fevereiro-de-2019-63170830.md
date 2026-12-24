@@ -29,7 +29,13 @@ CONSIDERANDO decisão do Plenário do Conselho Federal de Psicologia no dia 26 d
 
 **Art. 1°** Fixar os valores das taxas, multas e emolumentos, consoante os percentuais e valores contidos no quadro abaixo:
 
-<table><tr></tr><tr><td><p>Taxas, Multas e Emolumentos</p></td><td><p>Percentuais sobre as Anuidades (Mínimo e Máximo)</p></td></tr><tr><td><p>Taxa de Inscrição Pessoa Física</p></td><td><p>10% a 50%</p></td></tr><tr><td><p>2ª Via da Carteira Pessoa Física</p></td><td><p>4% a 30%</p></td></tr><tr><td><p>Taxa de Registro Pessoa Jurídica</p></td><td><p>25% a 95%</p></td></tr><tr><td><p>Taxa de Emissão de Certificado Pessoa Física e Jurídica</p></td><td><p>10% a 50%</p></td></tr><tr><td><p>Multa Eleitoral</p></td><td><p>R$ 3,51</p></td></tr></table>
+| Taxas, Multas e Emolumentos | Percentuais sobre as Anuidades (Mínimo e Máximo) |
+| --- | --- |
+| Taxa de Inscrição Pessoa Física | 10% a 50% |
+| 2ª Via da Carteira Pessoa Física | 4% a 30% |
+| Taxa de Registro Pessoa Jurídica | 25% a 95% |
+| Taxa de Emissão de Certificado Pessoa Física e Jurídica | 10% a 50% |
+| Multa Eleitoral | R$ 3,51 |
 
 **Art. 2º** A multa eleitoral poderá ser cobrada na oportunidade da cobrança da anuidade, compreendendo o mesmo boleto, até o ano do próximo pleito eleitoral.
 

@@ -35,4 +35,6 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (CÓDIGO DO CNES)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (DESCRIÇÃO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hospital Português/ Real Sociedade Portuguesa de Beneficência</p></td>      <td rowspan="1" colspan="1"><p>0004251</p></td>      <td rowspan="1" colspan="1"><p>15.166.416/0001-51</p></td>      <td rowspan="1" colspan="1"><p>17.04</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO ISOLADO DE RADIOTERAÍA</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO (CÓDIGO DO CNES) | TIPO DE HABILITAÇÃO (DESCRIÇÃO) |
+| --- | --- | --- | --- | --- |
+| Hospital Português/ Real Sociedade Portuguesa de Beneficência | 0004251 | 15.166.416/0001-51 | 17.04 | SERVIÇO ISOLADO DE RADIOTERAÍA |

@@ -23,7 +23,9 @@ A COMISSÃO ORGANIZADORA DA IV CONFERÊNCIA NACIONAL DE ECONOMIA SOLIDÁRIA, no 
 
 **Art. 1º** - Alterar o Cronograma com Prazos de convocação das Conferências Preparatórias Estaduais e Locais (municipais ou intermunicipais) de Economia Solidária, para prorrogação do prazo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Período Previsto</p></td>      <td rowspan="1" colspan="1"><p>Período Prorrogado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Convocação de Conferências Estaduais e Locais (municipais ou intermunicipais)</p></td>      <td rowspan="1" colspan="1"><p>até 15 de julho de 2024</p></td>      <td rowspan="1" colspan="1"><p>até 16 de agosto de 2024</p></td>     </tr>    </tbody>   </table>
+| Atividade | Período Previsto | Período Prorrogado |
+| --- | --- | --- |
+| Convocação de Conferências Estaduais e Locais (municipais ou intermunicipais) | até 15 de julho de 2024 | até 16 de agosto de 2024 |
 
 **Art. 2º** Fica facultada a realização de encontros temáticos que poderão ocorrer entre as conferências municipais e as estaduais, ou conferências livres, vedada a realização de conferências temáticas estaduais.
 

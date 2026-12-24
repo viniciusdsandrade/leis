@@ -31,8 +31,34 @@ JOSÉ MUCIO MONTEIRO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 03000 - Tribunal de Contas da União</p></td></tr><tr><td><p>UNIDADE: 03101 - Tribunal de Contas da União</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0089</p></td><td><p>Previdência de Inativos e Pensionistas da União</p></td><td><p>30.000.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 272</p></td><td><p>0089 0181</p></td><td><p>Aposentadorias e Pensões Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>30.000.000</p></td></tr><tr><td><p>09 272</p></td><td><p>0089 0181 0001</p></td><td><p>Aposentadorias e Pensões Civis da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>30.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>30.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>30.000.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>30.000.000</p></td></tr></table>
+| ÓRGÃO: 03000 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 03101 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0089 | Previdência de Inativos e Pensionistas da União | 30.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 272 | 0089 0181 | Aposentadorias e Pensões Civis da União |  |  |  |  |  |  | 30.000.000 |
+| 09 272 | 0089 0181 0001 | Aposentadorias e Pensões Civis da União - Nacional |  |  |  |  |  |  | 30.000.000 |
+|  |  |  | S | 1 | 1 | 90 | 0 | 100 | 30.000.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 30.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 30.000.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXOS II
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 03000 - Tribunal de Contas da União</p></td></tr><tr><td><p>UNIDADE: 03101 - Tribunal de Contas da União</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0550</p></td><td><p>Controle Externo</p></td><td><p>30.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>01 122</p></td><td><p>0550 20TP</p></td><td><p>Ativos Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>30.000.000</p></td></tr><tr><td><p>01 122</p></td><td><p>0550 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>30.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>30.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>30.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>30.000.000</p></td></tr></table>
+| ÓRGÃO: 03000 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 03101 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0550 | Controle Externo | 30.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 01 122 | 0550 20TP | Ativos Civis da União |  |  |  |  |  |  | 30.000.000 |
+| 01 122 | 0550 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 30.000.000 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 30.000.000 |
+| TOTAL - FISCAL | 30.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 30.000.000 |  |  |  |  |  |  |  |  |

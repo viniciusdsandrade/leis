@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57532/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57532/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57532"
-sha256_texto: "a3517f22bcaa718e1d1761f62a46882cc0aaa4f133dbb5d1e89a4dd757e86191"
+sha256_texto: "ffb4178e19daa694f9a45cece9852dd053a21173adedb24c585983535f892136"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 130, de 21 de outubro de 2014
@@ -25,7 +25,19 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações posteriores, nos exatos termos da Portaria nº 130, de 23 de dezembro de 2013, do Ministério das Minas e Energia, publicada no D.O.U de 24 de dezembro de 2013.
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			GEO ENERGIA SOLUÇOES DE SISTEMAS DE ENERGIA LTDA,    			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			: 09.014.782/0001-92</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:   			51.223.19134/71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NOME  			DO PROJETO:  Projeto de Transmissão de Energia  			Elétrica relativo à Linha de Transmissão  			Marimbondo II – Assis, em 500 Kv, (descrição  			completa no anexo I da Portaria SPDE MME nº 130 de 23 de  			dezembro de 2013), de titularidade da empresa TRIANGULO MINEIRO  			TRANSMISSORA S/A, CNPJ 17.261.505/0001-02,  habilitada ao  			REIDI  pelo Ato Declaratório Executivo da Delegacia da  			Receita Federal do Brasil no Rio de Janeiro  nº 168, de  			01 de julho de 2014, publicado no DOU de 03 de julho de 2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ATO  			AUTORIZATIVO:  Contrato de concessão ANEEL 004/2013-  			Lote D com a Triangulo Mineiro S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: de 14/08/2013 até  			13/08/2015 ( 24 meses contados da assinatura do contrato com a  			TRIANGULO MINEIRO TRANSMISSORA  S/A )</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA: Energia Elétrica.</p>  		</td>  	</tr>  </table>
+EMPRESA: GEO ENERGIA SOLUÇOES DE SISTEMAS DE ENERGIA LTDA,
+
+CNPJ : 09.014.782/0001-92
+
+CEI: 51.223.19134/71
+
+NOME DO PROJETO: Projeto de Transmissão de Energia Elétrica relativo à Linha de Transmissão Marimbondo II – Assis, em 500 Kv, (descrição completa no anexo I da Portaria SPDE MME nº 130 de 23 de dezembro de 2013), de titularidade da empresa TRIANGULO MINEIRO TRANSMISSORA S/A, CNPJ 17.261.505/0001-02, habilitada ao REIDI pelo Ato Declaratório Executivo da Delegacia da Receita Federal do Brasil no Rio de Janeiro nº 168, de 01 de julho de 2014, publicado no DOU de 03 de julho de 2014.
+
+ATO AUTORIZATIVO: Contrato de concessão ANEEL 004/2013- Lote D com a Triangulo Mineiro S/A
+
+PRAZO ESTIMADO DE EXECUÇÃO: de 14/08/2013 até 13/08/2015 ( 24 meses contados da assinatura do contrato com a TRIANGULO MINEIRO TRANSMISSORA S/A )
+
+SETOR DE INFRAESTRUTURA: Energia Elétrica.
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

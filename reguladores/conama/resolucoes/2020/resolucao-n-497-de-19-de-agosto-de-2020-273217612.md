@@ -75,7 +75,18 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe s�
 
 ## ANEXO II
 
-<table><tr></tr><tr><td rowspan="1" colspan="4"><p>Coeficiente de Rendimento Volumétrico (CRV)</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Matéria-prima</p></td><td rowspan="1" colspan="1"><p>Unid.</p></td><td rowspan="1" colspan="1"><p>Produto</p></td><td rowspan="1" colspan="1"><p>Unid.</p></td><td rowspan="1" colspan="1"><p>CRV (%)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Lenha</p></td><td rowspan="1" colspan="1"><p>st</p></td><td rowspan="1" colspan="1"><p>Carvão Vegetal</p></td><td rowspan="1" colspan="1"><p>MDC</p></td><td rowspan="1" colspan="1"><p>33,33</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resíduo de Serraria</p></td><td rowspan="1" colspan="1"><p>M³</p></td><td rowspan="1" colspan="1"><p>Carvão Vegetal de Resíduos</p></td><td rowspan="1" colspan="1"><p>MDC</p></td><td rowspan="1" colspan="1"><p>50</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tora/Torete</p></td><td rowspan="1" colspan="1"><p>M³</p></td><td rowspan="1" colspan="1"><p>Madeira Serrada</p></td><td rowspan="1" colspan="1"><p>M³</p></td><td rowspan="1" colspan="1"><p>35</p></td></tr><tr><td rowspan="1" colspan="1"><p>Madeira Serrada</p></td><td rowspan="1" colspan="1"><p>M³</p></td><td rowspan="1" colspan="1"><p>Madeira Beneficiada</p></td><td rowspan="1" colspan="1"><p>M³</p></td><td rowspan="1" colspan="1"><p>82</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tora/Torete</p></td><td rowspan="1" colspan="1"><p>M³</p></td><td rowspan="1" colspan="1"><p>Lâmina Faqueada</p></td><td rowspan="1" colspan="1"><p>M³</p></td><td rowspan="1" colspan="1"><p>45</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tora/Torete</p></td><td rowspan="1" colspan="1"><p>M³</p></td><td rowspan="1" colspan="1"><p>Lâmina Torneada</p></td><td rowspan="1" colspan="1"><p>M³</p></td><td rowspan="1" colspan="1"><p>55</p></td></tr><tr><td rowspan="1" colspan="1"><p>Madeira em geral</p></td><td rowspan="1" colspan="1"><p>M³</p></td><td rowspan="1" colspan="1"><p>Carvão Vegetal</p></td><td rowspan="1" colspan="1"><p>MDC</p></td><td rowspan="1" colspan="1"><p>50</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Coeficiente de Rendimento Volumétrico (CRV)</td><td></td></tr>
+<tr><td>Matéria-prima</td><td>Unid.</td><td>Produto</td><td>Unid.</td><td>CRV (%)</td></tr>
+<tr><td>Lenha</td><td>st</td><td>Carvão Vegetal</td><td>MDC</td><td>33,33</td></tr>
+<tr><td>Resíduo de Serraria</td><td>M³</td><td>Carvão Vegetal de Resíduos</td><td>MDC</td><td>50</td></tr>
+<tr><td>Tora/Torete</td><td>M³</td><td>Madeira Serrada</td><td>M³</td><td>35</td></tr>
+<tr><td>Madeira Serrada</td><td>M³</td><td>Madeira Beneficiada</td><td>M³</td><td>82</td></tr>
+<tr><td>Tora/Torete</td><td>M³</td><td>Lâmina Faqueada</td><td>M³</td><td>45</td></tr>
+<tr><td>Tora/Torete</td><td>M³</td><td>Lâmina Torneada</td><td>M³</td><td>55</td></tr>
+<tr><td>Madeira em geral</td><td>M³</td><td>Carvão Vegetal</td><td>MDC</td><td>50</td></tr>
+</table>
 
 ..................................................................................................................................
 

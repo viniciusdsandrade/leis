@@ -33,7 +33,10 @@ Considerando a avaliação da Coordenação-Geral da Atenção Especializada do 
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir, como Unidade de Assistência em Alta Complexidade Cardiovascular (0801), para realizar procedimentos nos serviços especificados:
 
-<table><tr></tr><tr><td><p>Hospital/Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital Santa Casa de Vitória/Vitória/ES</p></td><td><p>0011746</p></td><td><p>28.141.190/0002-67</p></td></tr><tr><td><p>Cirurgia Cardiovascular e Procedimentos da Cardiologia Intervencionista (0803), Procedimentos Endovasculares Extracardíacos (0806), Laboratório de Eletrofisiologia, Cirurgia Cardiovascular e Procedimentos da Cardiologia Intervencionista (0807)</p></td></tr></table>
+| Hospital/Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| Hospital Santa Casa de Vitória/Vitória/ES | 0011746 | 28.141.190/0002-67 |
+| Cirurgia Cardiovascular e Procedimentos da Cardiologia Intervencionista (0803), Procedimentos Endovasculares Extracardíacos (0806), Laboratório de Eletrofisiologia, Cirurgia Cardiovascular e Procedimentos da Cardiologia Intervencionista (0807) |  |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 4.322.741,09 (quatro milhões trezentos e vinte e dois mil setecentos e quarenta e um reais e nove centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Espírito Santo.
 

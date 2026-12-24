@@ -35,7 +35,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 01 SC 03</p><p>II - membro: Ana Luiza Mylla Boso, oftalmologista, CRM 18722.</p></td></tr></table>
+I - Nº do SNT: 1 11 01 SC 03
+
+II - membro: Ana Luiza Mylla Boso, oftalmologista, CRM 18722.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 252/SAS/MS, de 27 de fevereiro de 2018, publicada no Diário Oficial da União nº 43, de 5 de março de 2018, Seção 1, página 54 e 55, o membro a seguir:
 
@@ -43,7 +45,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 10 SC 01</p><p>II - membro: Hamilton Camargo Ribas Filho, ortopedista e traumatologista, CRM 5472.</p></td></tr></table>
+I - Nº do SNT: 1 12 10 SC 01
+
+II - membro: Hamilton Camargo Ribas Filho, ortopedista e traumatologista, CRM 5472.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.962/SAS/MS, de 19 de dezembro de 2017, publicada no Diário Oficial da União nº 246, de 26 de dezembro de 2017, Seção 1, página 947 e 948, o membro a seguir:
 
@@ -51,7 +55,9 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 99 SP 60</p></td></tr><tr><td><p>II - membro: Daniel Borges Drumond, nefrologista, CRM 166566.</p></td></tr></table>
+I - Nº do SNT: 1 01 99 SP 60
+
+II - membro: Daniel Borges Drumond, nefrologista, CRM 166566.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -31,4 +31,27 @@ CARLOS HENRIQUE COSTA DE OLIVEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE PESSOAL DO PRESIDENTE DA REPÚBLICA</p></td>      <td rowspan="1" colspan="1"><p>GPPR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE ADJUNTO DE GESTÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p>GAGI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Administração Interna</p></td>      <td rowspan="1" colspan="1"><p>CGAI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Pessoal e Logística</p></td>      <td rowspan="1" colspan="1"><p>Copel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Pessoal</p></td>      <td rowspan="1" colspan="1"><p>DPe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Diárias e Passagens</p></td>      <td rowspan="1" colspan="1"><p>DDP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Logística</p></td>      <td rowspan="1" colspan="1"><p>DLog</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Documentação Institucional e Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Codip</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Documentação Institucional</p></td>      <td rowspan="1" colspan="1"><p>DDI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Protocolo</p></td>      <td rowspan="1" colspan="1"><p>DPro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE ADJUNTO DE DOCUMENTAÇÃO HISTÓRICA</p></td>      <td rowspan="1" colspan="1"><p>GADH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Documentação Histórica</p></td>      <td rowspan="1" colspan="1"><p>CGDH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação dos Acervos Arquivístico e Bibliográfico</p></td>      <td rowspan="1" colspan="1"><p>CAAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Administração</p></td>      <td rowspan="1" colspan="1"><p>CA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação do Acervo Museológico</p></td>      <td rowspan="1" colspan="1"><p>CAM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Documentação do Acervo Museológico</p></td>      <td rowspan="1" colspan="1"><p>DDAM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Documentação do Acervo Museológico</p></td>      <td rowspan="1" colspan="1"><p>SDAM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE REGIONAL DO RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>GRRJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AJUDÂNCIA DE ORDENS</p></td>      <td rowspan="1" colspan="1"><p>AjO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE ADJUNTO DE AGENDA</p></td>      <td rowspan="1" colspan="1"><p>GAA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE ADJUNTO DE INFORMAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>GAI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CERIMONIAL DA PRESIDÊNCIA DA REPÚBLICA</p></td>      <td rowspan="1" colspan="1"><p>CPR</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | SIGLA |
+| --- | --- |
+| GABINETE PESSOAL DO PRESIDENTE DA REPÚBLICA | GPPR |
+| GABINETE ADJUNTO DE GESTÃO INTERNA | GAGI |
+| Coordenação-Geral de Administração Interna | CGAI |
+| Coordenação de Pessoal e Logística | Copel |
+| Divisão de Pessoal | DPe |
+| Divisão de Diárias e Passagens | DDP |
+| Divisão de Logística | DLog |
+| Coordenação de Documentação Institucional e Protocolo | Codip |
+| Divisão de Documentação Institucional | DDI |
+| Divisão de Protocolo | DPro |
+| GABINETE ADJUNTO DE DOCUMENTAÇÃO HISTÓRICA | GADH |
+| Coordenação-Geral de Documentação Histórica | CGDH |
+| Coordenação dos Acervos Arquivístico e Bibliográfico | CAAB |
+| Coordenação de Administração | CA |
+| Coordenação do Acervo Museológico | CAM |
+| Divisão de Documentação do Acervo Museológico | DDAM |
+| Serviço de Documentação do Acervo Museológico | SDAM |
+| GABINETE REGIONAL DO RIO DE JANEIRO | GRRJ |
+| AJUDÂNCIA DE ORDENS | AjO |
+| GABINETE ADJUNTO DE AGENDA | GAA |
+| GABINETE ADJUNTO DE INFORMAÇÕES | GAI |
+| CERIMONIAL DA PRESIDÊNCIA DA REPÚBLICA | CPR |

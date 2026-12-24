@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50422/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50422/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50422"
-sha256_texto: "8444a3e24a030acfe75ff34c6d96ca9300a0bcb93ecdebef9de07a47517cf0a9"
+sha256_texto: "20941aafe5503b02fc91a483e2e7ccaed061a0b276a18331405a4bbd88622373"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 9, de 6 de março de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ/SP, no uso das atribuições
 
 **Artigo 1º** - Autorizar o fornecimento de 8.400 (oito mil e quatrocentos) selos de controle “Uísque importação amarelo”, para produto estrangeiro a ser selado no exterior, conforme pedido protocolado em 25/02/2014, ao contribuinte PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA, CNPJ nº 33.856.394/0018-81, inscrito no Registro Especial para atividade de Importador de bebidas alcoólicas, sob nº 08124/060 - ADE nº 22, de 14 de abril de 2011, conforme tabela abaixo:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do produto </p>    </td>    <td>    <p>Unidades </p>    </td>    <td>    <p>Caixas </p>    </td>   </tr>   <tr>    <td>    <p>Whiskey Jim Beam White </p>    </td>    <td>    <p>Caixas com 12 garrafas de 1 litro de uísque americano, de graduação alcoólica    de 40%, classe de enquadramento X </p>    </td>    <td>    <p>8.400 </p>    </td>    <td>    <p>700 </p>    </td>   </tr>  </table>
+| Marca Comercial | Características do produto | Unidades | Caixas |
+| --- | --- | --- | --- |
+| Whiskey Jim Beam White | Caixas com 12 garrafas de 1 litro de uísque americano, de graduação alcoólica de 40%, classe de enquadramento X | 8.400 | 700 |
 
 **Artigo 2º** - O importador terá o prazo de quinze dias, contados da publicação deste Ato Declaratório Executivo, para efetuar o pagamento dos selos e retirá-los nesta Delegacia da Receita Federal do Brasil.
 

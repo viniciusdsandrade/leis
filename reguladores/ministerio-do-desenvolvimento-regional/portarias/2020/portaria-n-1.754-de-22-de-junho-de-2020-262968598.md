@@ -21,7 +21,15 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>PE</p></td><td><p>Pedra</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>021</p></td><td><p>17/04/2020</p></td><td><p>59051.008463/2020-19</p></td></tr><tr><td><p>PI</p></td><td><p>São Francisco de Assis do Piauí</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>017</p></td><td><p>22/05/2020</p></td><td><p>59051.008995/2020-56</p></td></tr><tr><td><p>RS</p></td><td><p>Novo Hamburgo</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>9.236</p></td><td><p>14/05/2020</p></td><td><p>59051.009155/2020-19</p></td></tr><tr><td><p>RS</p></td><td><p>Santo Antônio da Patrulha</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>136</p></td><td><p>08/06/2020</p></td><td><p>59051.009175/2020-81</p></td></tr><tr><td><p>RS</p></td><td><p>Sério</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1412</p></td><td><p>07/04/2020</p></td><td><p>59051.009176/2020-26</p></td></tr><tr><td><p>SC</p></td><td><p>Arabutã</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2582</p></td><td><p>19/03/2020</p></td><td><p>59051.009159/2020-99</p></td></tr><tr><td><p>SC</p></td><td><p>Saudades</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>01</p></td><td><p>08/01/2020</p></td><td><p>59051.009094/2020-81</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PE | Pedra | Chuvas Intensas - 1.3.2.1.4 | 021 | 17/04/2020 | 59051.008463/2020-19 |
+| PI | São Francisco de Assis do Piauí | Estiagem - 1.4.1.1.0 | 017 | 22/05/2020 | 59051.008995/2020-56 |
+| RS | Novo Hamburgo | Estiagem - 1.4.1.1.0 | 9.236 | 14/05/2020 | 59051.009155/2020-19 |
+| RS | Santo Antônio da Patrulha | Estiagem - 1.4.1.1.0 | 136 | 08/06/2020 | 59051.009175/2020-81 |
+| RS | Sério | Estiagem - 1.4.1.1.0 | 1412 | 07/04/2020 | 59051.009176/2020-26 |
+| SC | Arabutã | Estiagem - 1.4.1.1.0 | 2582 | 19/03/2020 | 59051.009159/2020-99 |
+| SC | Saudades | Estiagem - 1.4.1.1.0 | 01 | 08/01/2020 | 59051.009094/2020-81 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -25,7 +25,9 @@ Considerando a solicitação da Secretaria de Fazenda do Estado de Minas Gerais,
 
 **Art. 1º** Fica acrescido o item 115 ao Anexo I do Ato COTEPE/ICMS 26/16, de 27 de outubro de 2016, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td></tr><tr><td><p>115</p></td><td><p>TRISTÃO COMPANHIA DE COMÉRCIO EXTERIOR</p></td><td><p>27.001.247/0037-90</p></td></tr></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 115 | TRISTÃO COMPANHIA DE COMÉRCIO EXTERIOR | 27.001.247/0037-90 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

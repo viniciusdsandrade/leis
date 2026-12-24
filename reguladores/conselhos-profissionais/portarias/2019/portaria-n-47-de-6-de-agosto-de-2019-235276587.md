@@ -25,13 +25,70 @@ O Presidente em Exercício do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE D
 
 SUPLEMENTA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>43.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>42.000,00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>4.669,00</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>Pessoal e Encargos</p></td><td><p>4.669,00</p></td></tr><tr><td><p>6.3.1.1.01.01</p></td><td><p>Remuneração Pessoal</p></td><td><p>4.669,00</p></td></tr><tr><td><p>6.3.1.1.01.01.010</p></td><td><p>Indenizações Trabalhistas</p></td><td><p>4.669,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>20.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.032</p></td><td><p>Serviços de Energia Elétrica</p></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.034</p></td><td><p>Postagem de Correspondência de Cobrança</p></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.4</p></td><td><p>Financeiras</p></td><td><p>17.331,00</p></td></tr><tr><td><p>6.3.1.4.01</p></td><td><p>Financeiras</p></td><td><p>17.331,00</p></td></tr><tr><td><p>6.3.1.4.01.02</p></td><td><p>Serviços Bancários</p></td><td><p>17.331,00</p></td></tr><tr><td><p>6.3.1.4.01.02.001</p></td><td><p>Taxa Sobre Serviços Bancários</p></td><td><p>2.331,00</p></td></tr><tr><td><p>6.3.1.4.01.02.002</p></td><td><p>Despesas com Cobrança</p></td><td><p>15.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>Despesas de Capital</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>Investimentos</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01.001</p></td><td><p>Móveis e Utensílios de Escritórios</p></td><td><p>1.000,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 43.000,00 |
+| 6.3.1 | Despesas Correntes | 42.000,00 |
+| 6.3.1.1 | Pessoal e Encargos | 4.669,00 |
+| 6.3.1.1.01 | Pessoal e Encargos | 4.669,00 |
+| 6.3.1.1.01.01 | Remuneração Pessoal | 4.669,00 |
+| 6.3.1.1.01.01.010 | Indenizações Trabalhistas | 4.669,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 20.000,00 |
+| 6.3.1.3.02 | Serviços | 20.000,00 |
+| 6.3.1.3.02.01 | Serviços | 20.000,00 |
+| 6.3.1.3.02.01.032 | Serviços de Energia Elétrica | 10.000,00 |
+| 6.3.1.3.02.01.034 | Postagem de Correspondência de Cobrança | 10.000,00 |
+| 6.3.1.4 | Financeiras | 17.331,00 |
+| 6.3.1.4.01 | Financeiras | 17.331,00 |
+| 6.3.1.4.01.02 | Serviços Bancários | 17.331,00 |
+| 6.3.1.4.01.02.001 | Taxa Sobre Serviços Bancários | 2.331,00 |
+| 6.3.1.4.01.02.002 | Despesas com Cobrança | 15.000,00 |
+| 6.3.2 | Despesas de Capital | 1.000,00 |
+| 6.3.2.1 | Investimentos | 1.000,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 1.000,00 |
+| 6.3.2.1.03.01 | Equipamentos e Materiais Permanentes | 1.000,00 |
+| 6.3.2.1.03.01.001 | Móveis e Utensílios de Escritórios | 1.000,00 |
 
 Parágrafo Único. Os Recursos para a cobertura do crédito serão provenientes da anulação parcial (total) das seguintes dotações:
 
 ANULA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>43.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>41.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>39.500,00</p></td></tr><tr><td><p>6.3.1.3.01</p></td><td><p>Material de Consumo</p></td><td><p>2.366,00</p></td></tr><tr><td><p>6.3.1.3.01.01</p></td><td><p>Material de Consumo</p></td><td><p>2.366,00</p></td></tr><tr><td><p>6.3.1.3.01.01.002</p></td><td><p>Impressos, Formulários e Papéis</p></td><td><p>300,00</p></td></tr><tr><td><p>6.3.1.3.01.01.015</p></td><td><p>Gêneros de Alimentação</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.1.3.01.01.016</p></td><td><p>Mat. de Higiene, Limpeza e Conservação</p></td><td><p>66,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>37.134,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>23.834,00</p></td></tr><tr><td><p>6.3.1.3.02.01.005</p></td><td><p>Serviços de Informática</p></td><td><p>11.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.010</p></td><td><p>Serviços de Medicina do Trabalho</p></td><td><p>300,00</p></td></tr><tr><td><p>6.3.1.3.02.01.026</p></td><td><p>Loc. de Bens Móveis, Máquinas e Equip.</p></td><td><p>1.550,00</p></td></tr><tr><td><p>6.3.1.3.02.01.027</p></td><td><p>Locação de Bens Imóveis</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.036</p></td><td><p>Serviços de Telecomunicações</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.037</p></td><td><p>Serviços de Internet</p></td><td><p>5.484,00</p></td></tr><tr><td><p>6.3.1.3.02.01.047</p></td><td><p>Inscrições</p></td><td><p>2.500,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>Diárias</p></td><td><p>13.300,00</p></td></tr><tr><td><p>6.3.1.3.02.03.001</p></td><td><p>Diárias - Funcionários</p></td><td><p>7.300,00</p></td></tr><tr><td><p>6.3.1.3.02.03.002</p></td><td><p>Diárias - Conselheiros</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03.003</p></td><td><p>Diárias - Colaboradores</p></td><td><p>5.000,00</p></td></tr><tr><td><p>6.3.1.6</p></td><td><p>Tributárias e Contributivas</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.6.01</p></td><td><p>Tributárias e Contributivas</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.6.01.01</p></td><td><p>Tributos</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.6.01.01.003</p></td><td><p>Despesas Judiciais</p></td><td><p>1.000,00</p></td></tr><tr><td><p>6.3.1.9</p></td><td><p>Outras Despesas Correntes</p></td><td><p>500,00</p></td></tr><tr><td><p>6.3.1.9.01</p></td><td><p>Outras Despesas Correntes</p></td><td><p>500,00</p></td></tr><tr><td><p>6.3.1.9.01.01</p></td><td><p>Demais Despesas Correntes</p></td><td><p>500,00</p></td></tr><tr><td><p>6.3.1.9.01.01.004</p></td><td><p>Despesas Miúdas de Pronto Pagamento</p></td><td><p>500,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>Despesas de Capital</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>Investimentos</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01</p></td><td><p>Equipamentos e Materiais Permanentes</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01.007</p></td><td><p>Sistemas de Proc. de Dados-Software</p></td><td><p>2.000,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 43.000,00 |
+| 6.3.1 | Despesas Correntes | 41.000,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 39.500,00 |
+| 6.3.1.3.01 | Material de Consumo | 2.366,00 |
+| 6.3.1.3.01.01 | Material de Consumo | 2.366,00 |
+| 6.3.1.3.01.01.002 | Impressos, Formulários e Papéis | 300,00 |
+| 6.3.1.3.01.01.015 | Gêneros de Alimentação | 2.000,00 |
+| 6.3.1.3.01.01.016 | Mat. de Higiene, Limpeza e Conservação | 66,00 |
+| 6.3.1.3.02 | Serviços | 37.134,00 |
+| 6.3.1.3.02.01 | Serviços | 23.834,00 |
+| 6.3.1.3.02.01.005 | Serviços de Informática | 11.000,00 |
+| 6.3.1.3.02.01.010 | Serviços de Medicina do Trabalho | 300,00 |
+| 6.3.1.3.02.01.026 | Loc. de Bens Móveis, Máquinas e Equip. | 1.550,00 |
+| 6.3.1.3.02.01.027 | Locação de Bens Imóveis | 1.000,00 |
+| 6.3.1.3.02.01.036 | Serviços de Telecomunicações | 2.000,00 |
+| 6.3.1.3.02.01.037 | Serviços de Internet | 5.484,00 |
+| 6.3.1.3.02.01.047 | Inscrições | 2.500,00 |
+| 6.3.1.3.02.03 | Diárias | 13.300,00 |
+| 6.3.1.3.02.03.001 | Diárias - Funcionários | 7.300,00 |
+| 6.3.1.3.02.03.002 | Diárias - Conselheiros | 1.000,00 |
+| 6.3.1.3.02.03.003 | Diárias - Colaboradores | 5.000,00 |
+| 6.3.1.6 | Tributárias e Contributivas | 1.000,00 |
+| 6.3.1.6.01 | Tributárias e Contributivas | 1.000,00 |
+| 6.3.1.6.01.01 | Tributos | 1.000,00 |
+| 6.3.1.6.01.01.003 | Despesas Judiciais | 1.000,00 |
+| 6.3.1.9 | Outras Despesas Correntes | 500,00 |
+| 6.3.1.9.01 | Outras Despesas Correntes | 500,00 |
+| 6.3.1.9.01.01 | Demais Despesas Correntes | 500,00 |
+| 6.3.1.9.01.01.004 | Despesas Miúdas de Pronto Pagamento | 500,00 |
+| 6.3.2 | Despesas de Capital | 2.000,00 |
+| 6.3.2.1 | Investimentos | 2.000,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 2.000,00 |
+| 6.3.2.1.03.01 | Equipamentos e Materiais Permanentes | 2.000,00 |
+| 6.3.2.1.03.01.007 | Sistemas de Proc. de Dados-Software | 2.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua assinatura, revogando-se as disposições em contrário.
 

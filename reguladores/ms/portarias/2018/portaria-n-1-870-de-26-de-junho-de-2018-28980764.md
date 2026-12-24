@@ -49,4 +49,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>SIPAR</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>BA</p></td><td><p>Cruz das Almas</p></td><td><p>290980</p></td><td><p>7111606</p></td><td><p>41033</p></td><td><p>Opção III</p></td><td><p>82.01</p></td><td><p>25000.223808/2014-06</p></td><td><p>R$ 840.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | CÓD | SIPAR | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Cruz das Almas | 290980 | 7111606 | 41033 | Opção III | 82.01 | 25000.223808/2014-06 | R$ 840.000,00 | Municipal |

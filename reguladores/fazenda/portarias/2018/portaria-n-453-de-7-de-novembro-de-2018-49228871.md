@@ -29,7 +29,10 @@ ANA PAULA VITALI JANES VESCOVI
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS - ANEXO II DO DECRETO Nº 9.276, DE 2 DE FEVEREIRO DE 2018 (1)(2)
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>26000 Ministério da Educação</p></td><td><p>500.000</p></td><td><p>-</p></td></tr></table>
+| R$ mil |  |  |
+| --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Nov | Até Dez |
+| 26000 Ministério da Educação | 500.000 | - |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 293, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

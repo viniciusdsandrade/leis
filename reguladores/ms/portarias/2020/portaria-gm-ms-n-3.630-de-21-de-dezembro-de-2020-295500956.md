@@ -55,4 +55,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>NU_PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VL_PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA ORÇAMENTÁRIO</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>VITORIA</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE</p></td>      <td rowspan="1" colspan="1"><p>06893466000120009</p></td>      <td rowspan="1" colspan="1"><p>R$ 203.508,00</p></td>      <td rowspan="1" colspan="1"><p>000C</p></td>      <td rowspan="1" colspan="1"><p>10.302.5018.8535.0001.</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | MUNICIPIO | ENTIDADE | NU\_PROPOSTA | VL\_PROPOSTA | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| ES | VITORIA | FUNDO MUNICIPAL DE SAUDE | 06893466000120009 | R$ 203.508,00 | 000C | 10.302.5018.8535.0001. |

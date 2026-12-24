@@ -29,10 +29,36 @@ WALDERY RODRIGUES JÚNIOR
 
 (Anexo I ao Decreto nº 9.711, de 15 de fevereiro de 2019)
 
-<table><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emenda Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td><p>Reserva para Emendas Impositivas Individuais</p></td><td><p>0</p></td><td><p>7.150.073.487</p></td><td><p>0</p></td><td><p>0</p></td><td><p>7.150.073.487</p></td></tr><tr><td><p>Reserva para Emendas Impositivas de Bancada</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3.589.322.544</p></td><td><p>0</p></td><td><p>3.589.322.544</p></td></tr><tr><td><p>TOTAL</p></td><td><p>0</p></td><td><p>7.150.073.487</p></td><td><p>3.589.322.544</p></td><td><p>0</p></td><td><p>10.739.396.031</p></td></tr></table>
+| R$ 1,00 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Órgão | Despesas Discricionárias |  |  |  |  |
+|  | PAC | Emenda Impositivas | Demais | Total |  |
+|  |  | Individuais | Bancada |  |  |
+| Reserva para Emendas Impositivas Individuais | 0 | 7.150.073.487 | 0 | 0 | 7.150.073.487 |
+| Reserva para Emendas Impositivas de Bancada | 0 | 0 | 3.589.322.544 | 0 | 3.589.322.544 |
+| TOTAL | 0 | 7.150.073.487 | 3.589.322.544 | 0 | 10.739.396.031 |
 
 ## ANEXO II — ACRÉSCIMO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 (Anexo I ao Decreto nº 9.711, de 15 de fevereiro de 2019)
 
-<table><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td><p>20000</p></td><td><p>Presidência da República</p></td><td><p>0</p></td><td><p>625.187</p></td><td><p>0</p></td><td><p>0</p></td><td><p>625.187</p></td></tr><tr><td><p>22000</p></td><td><p>Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>0</p></td><td><p>355.589.944</p></td><td><p>129.315.900</p></td><td><p>0</p></td><td><p>484.905.844</p></td></tr><tr><td><p>24000</p></td><td><p>Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>0</p></td><td><p>19.106.344</p></td><td><p>0</p></td><td><p>0</p></td><td><p>19.106.344</p></td></tr><tr><td><p>25000</p></td><td><p>Ministério da Economia</p></td><td><p>0</p></td><td><p>9.592.787</p></td><td><p>0</p></td><td><p>0</p></td><td><p>9.592.787</p></td></tr><tr><td><p>26000</p></td><td><p>Ministério da Educação</p></td><td><p>0</p></td><td><p>298.905.650</p></td><td><p>748.091.696</p></td><td><p>0</p></td><td><p>1.046.997.346</p></td></tr><tr><td><p>30000</p></td><td><p>Ministério da Justiça e Segurança Pública</p></td><td><p>0</p></td><td><p>84.037.966</p></td><td><p>452.194.600</p></td><td><p>0</p></td><td><p>536.232.566</p></td></tr><tr><td><p>36000</p></td><td><p>Ministério da Saúde</p></td><td><p>0</p></td><td><p>4.287.763.426</p></td><td><p>1.482.382.196</p></td><td><p>0</p></td><td><p>5.770.145.622</p></td></tr><tr><td><p>39000</p></td><td><p>Ministério da Infraestrutura</p></td><td><p>0</p></td><td><p>284.800</p></td><td><p>212.355.869</p></td><td><p>0</p></td><td><p>212.640.669</p></td></tr><tr><td><p>44000</p></td><td><p>Ministério do Meio Ambiente</p></td><td><p>0</p></td><td><p>1.935.110</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.935.110</p></td></tr><tr><td><p>52000</p></td><td><p>Ministério da Defesa</p></td><td><p>0</p></td><td><p>190.595.642</p></td><td><p>0</p></td><td><p>0</p></td><td><p>190.595.642</p></td></tr><tr><td><p>53000</p></td><td><p>Ministério do Desenvolvimento Regional</p></td><td><p>0</p></td><td><p>1.260.932.703</p></td><td><p>529.139.043</p></td><td><p>0</p></td><td><p>1.790.071.746</p></td></tr><tr><td><p>54000</p></td><td><p>Ministério do Turismo</p></td><td><p>0</p></td><td><p>158.772.814</p></td><td><p>8.500.000</p></td><td><p>0</p></td><td><p>167.272.814</p></td></tr><tr><td><p>55000</p></td><td><p>Ministério da Cidadania</p></td><td><p>0</p></td><td><p>443.677.073</p></td><td><p>19.506.240</p></td><td><p>0</p></td><td><p>463.183.313</p></td></tr><tr><td><p>56000</p></td><td><p>Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>0</p></td><td><p>38.254.041</p></td><td><p>7.837.000</p></td><td><p>0</p></td><td><p>46.091.041</p></td></tr><tr><td><p>TOTAL</p></td><td><p>0</p></td><td><p>7.150.073.487</p></td><td><p>3.589.322.544</p></td><td><p>0</p></td><td><p>10.739.396.031</p></td></tr></table>
+| R$ 1,00 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 20000 | Presidência da República | 0 | 625.187 | 0 | 0 | 625.187 |
+| 22000 | Ministério da Agricultura, Pecuária e Abastecimento | 0 | 355.589.944 | 129.315.900 | 0 | 484.905.844 |
+| 24000 | Ministério da Ciência, Tecnologia, Inovações e Comunicações | 0 | 19.106.344 | 0 | 0 | 19.106.344 |
+| 25000 | Ministério da Economia | 0 | 9.592.787 | 0 | 0 | 9.592.787 |
+| 26000 | Ministério da Educação | 0 | 298.905.650 | 748.091.696 | 0 | 1.046.997.346 |
+| 30000 | Ministério da Justiça e Segurança Pública | 0 | 84.037.966 | 452.194.600 | 0 | 536.232.566 |
+| 36000 | Ministério da Saúde | 0 | 4.287.763.426 | 1.482.382.196 | 0 | 5.770.145.622 |
+| 39000 | Ministério da Infraestrutura | 0 | 284.800 | 212.355.869 | 0 | 212.640.669 |
+| 44000 | Ministério do Meio Ambiente | 0 | 1.935.110 | 0 | 0 | 1.935.110 |
+| 52000 | Ministério da Defesa | 0 | 190.595.642 | 0 | 0 | 190.595.642 |
+| 53000 | Ministério do Desenvolvimento Regional | 0 | 1.260.932.703 | 529.139.043 | 0 | 1.790.071.746 |
+| 54000 | Ministério do Turismo | 0 | 158.772.814 | 8.500.000 | 0 | 167.272.814 |
+| 55000 | Ministério da Cidadania | 0 | 443.677.073 | 19.506.240 | 0 | 463.183.313 |
+| 56000 | Ministério da Mulher, da Família e dos Direitos Humanos | 0 | 38.254.041 | 7.837.000 | 0 | 46.091.041 |
+| TOTAL | 0 | 7.150.073.487 | 3.589.322.544 | 0 | 10.739.396.031 |  |

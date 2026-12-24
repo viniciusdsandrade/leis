@@ -61,4 +61,28 @@ ETEVALDO INÁCIO OLIVEIRA CARNEIRO
 
 (MODELO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>TERMO DE VALORES ARRECADADOS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>1 - IDENTIFICAÇÃO DO RESPONSÁVEL (COLETOR)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>      <td rowspan="1" colspan="2"><p>UNIDADE DE EXERCÍCIO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELEFONE:</p></td>      <td rowspan="1" colspan="2"><p>E-MAIL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>2 - LOCAL DA COLETA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>3 - DATA DA COLETA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>4 - MOEDA NACIONAL</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>VALOR TOTAL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>5 - MOEDAS ESTRANGEIRAS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME:</p></td>      <td rowspan="1" colspan="1"><p>VALOR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME:</p></td>      <td rowspan="1" colspan="1"><p>VALOR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME:</p></td>      <td rowspan="1" colspan="1"><p>VALOR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>6 - MOEDAS FORA DE CIRCULAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) SIM ( ) NÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>LOCAL E DATA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Brasília, DF, _____ de ______________ de 20__.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>_______________________________________</p><p>ASSINATURA DO SERVIDOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3"><strong>TERMO DE VALORES ARRECADADOS</strong></td></tr>
+<tr><td colspan="3"><strong>1 - IDENTIFICAÇÃO DO RESPONSÁVEL (COLETOR)</strong></td></tr>
+<tr><td colspan="3">NOME:</td></tr>
+<tr><td>SIAPE:</td><td colspan="2">UNIDADE DE EXERCÍCIO:</td></tr>
+<tr><td>TELEFONE:</td><td colspan="2">E-MAIL:</td></tr>
+<tr><td colspan="3"><strong>2 - LOCAL DA COLETA</strong></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"><strong>3 - DATA DA COLETA</strong></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"><strong>4 - MOEDA NACIONAL</strong></td></tr>
+<tr><td colspan="3">VALOR TOTAL:</td></tr>
+<tr><td colspan="3"><strong>5 - MOEDAS ESTRANGEIRAS</strong></td></tr>
+<tr><td colspan="2">NOME:</td><td>VALOR:</td></tr>
+<tr><td colspan="2">NOME:</td><td>VALOR:</td></tr>
+<tr><td colspan="2">NOME:</td><td>VALOR:</td></tr>
+<tr><td colspan="3"><strong>6 - MOEDAS FORA DE CIRCULAÇÃO</strong></td></tr>
+<tr><td colspan="3">( ) SIM ( ) NÃO</td></tr>
+<tr><td colspan="3">Descrição:</td></tr>
+<tr><td colspan="3"><strong>LOCAL E DATA</strong></td></tr>
+<tr><td colspan="3">Brasília, DF, _____ de ______________ de 20__.</td></tr>
+<tr><td colspan="3">_______________________________________<br>ASSINATURA DO SERVIDOR</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>

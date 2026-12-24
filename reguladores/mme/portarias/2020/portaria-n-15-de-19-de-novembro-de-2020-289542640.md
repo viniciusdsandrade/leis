@@ -43,4 +43,84 @@ JOSÉ MAURO FERREIRA COELHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Razão Social, Endereço, Telefone e CNPJ da Sociedade Titular do Projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social: Eneva S.A.</p><p>Endereço da Sede: Praia de Botafogo, nº 501, bloco I, 4º e 6º andares, Botafogo, CEP 22.250- 040, no Município do Rio de Janeiro, Estado do Rio de Janeiro.</p><p>Telefone: + 55 21 3721-3319.</p><p>CNPJ: 04.423.567/0001-21.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Relação de Pessoas Jurídicas que Integram a Sociedade Titular do Projeto, com Respectivos CNPJ e Percentuais de Participação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eneva Fundo de Investimento em Ações (CNPJ/MF no 19.250.704/0001-40) - 22,931%;</p><p>BANCO BTG PACTUAL S.A. (CNPJ/MF no 30.306.294/0001-45) - 22,931%;</p><p>Atmos Capital Gestão de Recursos Ltda (10.957.035/0001-77) - 5,002%;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VELT Partners Gestão de Recursos Ltda. (23.862.803/0001-50) - 5,595%;</p><p>Dynamo Administracao de Recursos Ltda. (72.116.353/0001-62) - 5,021%; e</p><p>Outros (Participação Acionaria Pulverizada, sendo que, individualmente, nenhum detentor possui mais de 5% das ações da Eneva S.A. - 38,520%.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Representante(s) Legal(is) da Sociedade Titular do Projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PEDRO ZINNER, Diretor Presidente e Diretor de Relação com Investidores - brasileiro, casado, economista, portador da cédula de identidade nº 09.370.074-8, emitida pelo IFP/RJ, inscrito no CPF sob o nº 034.007.097-86. Endereço eletrônico: Pedro.zinner@eneva.com.br. Telefone: +55 21 3721-3000.</p><p>LINO LOPES CANÇADO, Diretor - brasileiro, casado, engenheiro, portador da cédula de identidade nº 07.924.465-3, emitida pelo IFP/RJ, inscrito no CPF sob o nº 012.321.167-00.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço eletrônico: lino.cancado@eneva.com.br. Telefone: +55 21 3721-3000.</p><p>LUÍS ALFREDO DE PAULA VASCONCELOS, Diretor - brasileiro, casado, químico, portador da cédula de identidade nº 07.212.047-0, emitida pelo IFP/RJ, inscrito no CPF sob o nº 887.221.717-20. Endereço eletrônico: luis.vasconcelos@eneva.com.br. Telefone: +55 21 3721-3000.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCELO CAMPOS HABIBE, Diretor - brasileiro, casado, economista, portador da cédula de identidade nº 11.856849, emitida pela SSP/RJ, inscrito no CPF sob o nº 052.949.797-21. Endereço eletrônico: Marcelo.habibe@eneva.com.br Telefone: +55 21 3721-3000.</p><p>Todos residentes e domiciliados na Cidade e Estado do Rio de Janeiro, com Escritório na Praia de Botafogo, nº 501, Bloco I, 4º e 6º Andares, Botafogo, CEP: 22.250-040.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Denominação do Projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Projeto de Produção de Gás Natural de Azulão.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Número e Data do Ato de Outorga de Autorização, Concessão ou Ato Administrativo Equivalente Emitido pela ANP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contato de Concessão celebrado com a ANP nº 48000-003460/1997-02A (BA-3A).</p><p>Processo Administrativo nº 48610.209898/2019.</p><p>Resolução de Diretoria Colegiada nº 679/2019.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Localização do Projeto (Município(s) e Unidade(s) da Federação):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bacia Sedimentar do Amazonas.</p><p>Estado do Amazonas: Municípios de Silves e Itapiranga.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Descrição do Projeto e Indicação dos Principais Elementos Constitutivos e Características:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O Escopo do Projeto abrange Atividades de Desenvolvimento para Produção de Hidrocarbonetos no Campo de Azulão, cabendo destacar que o mesmo é classificado enquanto Campo de Gás Natural Não-Associado.</p><p>O Campo contará com um Cluster de Produção, a ser construído dentro da área da Unidade de Tratamento de Gás Natural de Azulão (UTG - Azulão). Três novos Poços foram</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>perfurados no CAMPO (7-AZU-3-AM, 7-AZU-4D-AM e 7-AZU-2D-AM) e estão localizados no Cluster 1. A UTG Azulão será composta pelo Cluster 1, pela Unidade de Tratamento Primário (UTP) e pela Unidade de Liquefação de Gás Natural (UGNL).</p><p>Na UTG Azulão, mais precisamente na entrada da UTP, haverá um Manifold para receber toda a produção do Campo. As Linhas de Surgência dos três Poços serão interligadas a</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>esse Manifold. Deste Manifold, a produção do Campo de Azulão seguirá para tratamento na Unidade de Tratamento Primário (UTP), para, depois, seguir para a Unidade de Liquefação de Gás Natural (UGNL). A produção de Gás tratada na UTP será entregue na Unidade de Liquefação (UGNL).</p><p>A UTP será projetada para receber a produção dos Poços do Campo e terá a capacidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de separar, testar, filtrar e medir o Gás; separar, estabilizar, armazenar e vender o condensado; separar, tratar e descartar a água. O Gás livre dos líquidos (condensado e água) será enviado para a UGNL onde será liquefeito, armazenado e transferido para os Caminhões Tanque (Carretas Criogênicas).</p><p>As Carretas Criogênicas transportarão o Gás Natural Liquefeito para geração de energia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>elétrica na Unidade Termelétrica Jaguatirica II ("UTE Jaguatirica II"), localizada no Município de Boa Vista, Roraima.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Prazo Previsto para Entrada em Operação Comercial (Data do 1º Gás):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data Prevista para Divulgação do Primeiro Gás, Marco Necessário ao Comissionamento das Instalações: 1º/6/2021.</p><p>Data de Operação Comercial: 8/6/2021.</p></td>     </tr>    </tbody>   </table>
+1. Razão Social, Endereço, Telefone e CNPJ da Sociedade Titular do Projeto:
+
+Razão Social: Eneva S.A.
+
+Endereço da Sede: Praia de Botafogo, nº 501, bloco I, 4º e 6º andares, Botafogo, CEP 22.250- 040, no Município do Rio de Janeiro, Estado do Rio de Janeiro.
+
+Telefone: + 55 21 3721-3319.
+
+CNPJ: 04.423.567/0001-21.
+
+2. Relação de Pessoas Jurídicas que Integram a Sociedade Titular do Projeto, com Respectivos CNPJ e Percentuais de Participação:
+
+Eneva Fundo de Investimento em Ações (CNPJ/MF no 19.250.704/0001-40) - 22,931%;
+
+BANCO BTG PACTUAL S.A. (CNPJ/MF no 30.306.294/0001-45) - 22,931%;
+
+Atmos Capital Gestão de Recursos Ltda (10.957.035/0001-77) - 5,002%;
+
+VELT Partners Gestão de Recursos Ltda. (23.862.803/0001-50) - 5,595%;
+
+Dynamo Administracao de Recursos Ltda. (72.116.353/0001-62) - 5,021%; e
+
+Outros (Participação Acionaria Pulverizada, sendo que, individualmente, nenhum detentor possui mais de 5% das ações da Eneva S.A. - 38,520%.
+
+3. Representante(s) Legal(is) da Sociedade Titular do Projeto:
+
+PEDRO ZINNER, Diretor Presidente e Diretor de Relação com Investidores - brasileiro, casado, economista, portador da cédula de identidade nº 09.370.074-8, emitida pelo IFP/RJ, inscrito no CPF sob o nº 034.007.097-86. Endereço eletrônico: Pedro.zinner@eneva.com.br. Telefone: +55 21 3721-3000.
+
+LINO LOPES CANÇADO, Diretor - brasileiro, casado, engenheiro, portador da cédula de identidade nº 07.924.465-3, emitida pelo IFP/RJ, inscrito no CPF sob o nº 012.321.167-00.
+
+Endereço eletrônico: lino.cancado@eneva.com.br. Telefone: +55 21 3721-3000.
+
+LUÍS ALFREDO DE PAULA VASCONCELOS, Diretor - brasileiro, casado, químico, portador da cédula de identidade nº 07.212.047-0, emitida pelo IFP/RJ, inscrito no CPF sob o nº 887.221.717-20. Endereço eletrônico: luis.vasconcelos@eneva.com.br. Telefone: +55 21 3721-3000.
+
+MARCELO CAMPOS HABIBE, Diretor - brasileiro, casado, economista, portador da cédula de identidade nº 11.856849, emitida pela SSP/RJ, inscrito no CPF sob o nº 052.949.797-21. Endereço eletrônico: Marcelo.habibe@eneva.com.br Telefone: +55 21 3721-3000.
+
+Todos residentes e domiciliados na Cidade e Estado do Rio de Janeiro, com Escritório na Praia de Botafogo, nº 501, Bloco I, 4º e 6º Andares, Botafogo, CEP: 22.250-040.
+
+4. Denominação do Projeto:
+
+Projeto de Produção de Gás Natural de Azulão.
+
+5. Número e Data do Ato de Outorga de Autorização, Concessão ou Ato Administrativo Equivalente Emitido pela ANP:
+
+Contato de Concessão celebrado com a ANP nº 48000-003460/1997-02A (BA-3A).
+
+Processo Administrativo nº 48610.209898/2019.
+
+Resolução de Diretoria Colegiada nº 679/2019.
+
+6. Localização do Projeto (Município(s) e Unidade(s) da Federação):
+
+Bacia Sedimentar do Amazonas.
+
+Estado do Amazonas: Municípios de Silves e Itapiranga.
+
+7. Descrição do Projeto e Indicação dos Principais Elementos Constitutivos e Características:
+
+O Escopo do Projeto abrange Atividades de Desenvolvimento para Produção de Hidrocarbonetos no Campo de Azulão, cabendo destacar que o mesmo é classificado enquanto Campo de Gás Natural Não-Associado.
+
+O Campo contará com um Cluster de Produção, a ser construído dentro da área da Unidade de Tratamento de Gás Natural de Azulão (UTG - Azulão). Três novos Poços foram
+
+perfurados no CAMPO (7-AZU-3-AM, 7-AZU-4D-AM e 7-AZU-2D-AM) e estão localizados no Cluster 1. A UTG Azulão será composta pelo Cluster 1, pela Unidade de Tratamento Primário (UTP) e pela Unidade de Liquefação de Gás Natural (UGNL).
+
+Na UTG Azulão, mais precisamente na entrada da UTP, haverá um Manifold para receber toda a produção do Campo. As Linhas de Surgência dos três Poços serão interligadas a
+
+esse Manifold. Deste Manifold, a produção do Campo de Azulão seguirá para tratamento na Unidade de Tratamento Primário (UTP), para, depois, seguir para a Unidade de Liquefação de Gás Natural (UGNL). A produção de Gás tratada na UTP será entregue na Unidade de Liquefação (UGNL).
+
+A UTP será projetada para receber a produção dos Poços do Campo e terá a capacidade
+
+de separar, testar, filtrar e medir o Gás; separar, estabilizar, armazenar e vender o condensado; separar, tratar e descartar a água. O Gás livre dos líquidos (condensado e água) será enviado para a UGNL onde será liquefeito, armazenado e transferido para os Caminhões Tanque (Carretas Criogênicas).
+
+As Carretas Criogênicas transportarão o Gás Natural Liquefeito para geração de energia
+
+elétrica na Unidade Termelétrica Jaguatirica II ("UTE Jaguatirica II"), localizada no Município de Boa Vista, Roraima.
+
+8. Prazo Previsto para Entrada em Operação Comercial (Data do 1º Gás):
+
+Data Prevista para Divulgação do Primeiro Gás, Marco Necessário ao Comissionamento das Instalações: 1º/6/2021.
+
+Data de Operação Comercial: 8/6/2021.

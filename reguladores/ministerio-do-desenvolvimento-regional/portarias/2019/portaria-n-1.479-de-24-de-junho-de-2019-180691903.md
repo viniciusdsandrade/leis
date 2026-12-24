@@ -37,4 +37,6 @@ GUSTAVO H. RIGODANZO CANUTO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 02) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Prefeitura Municipal de Cascavel-PR</p></td><td><p>3257.235.1505/2018</p></td><td><p>Implantação e Modernização da Infraestrutura do Transporte Público Coletivo e Medidas de Moderação de Tráfego</p></td><td><p>Caixa Econômica Federal</p></td><td><p>R$ 34.055.338,75</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de Cascavel-PR | 3257.235.1505/2018 | Implantação e Modernização da Infraestrutura do Transporte Público Coletivo e Medidas de Moderação de Tráfego | Caixa Econômica Federal | R$ 34.055.338,75 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56043/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56043/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56043"
-sha256_texto: "8273ad2ac95598de2f997717933405d93b0661ce99fa9bf631c7bda9548b74ec"
+sha256_texto: "5baca9b6323e34bd57d21fdedc909cf0b437d85e504f0dc214d2018b85e88d8e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 19, de 5 de setembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DE PONTA GROSSA – PR, no uso das atribuições q
 
 Artigo único. Declarar nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por vício no ato cadastral, conforme disposto no artigo 33, inciso II, da IN RFB nº 1.183/2011 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GELSON  			C CHAGAS COMERCIO DE CONFECCOES E TRANSPORTES - EPP</p>  		</td>  		<td>  			<p>14.123.242/0001-87</p>  		</td>  		<td>  			<p>13931.720250/2014-12</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO Nº |
+| --- | --- | --- |
+| GELSON C CHAGAS COMERCIO DE CONFECCOES E TRANSPORTES - EPP | 14.123.242/0001-87 | 13931.720250/2014-12 |
 
 GUSTAVO LUIS HORN

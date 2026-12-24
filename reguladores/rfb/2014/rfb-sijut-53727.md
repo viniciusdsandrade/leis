@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53727/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53727/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53727"
-sha256_texto: "9583a0fff97a4764ad7f6a90b9e5ed98d4c6918762f8490d56e6e591e05148a2"
+sha256_texto: "9dd55b8b9fe428d4b59909841a3172e89df71f7d916ad6f67a24f2ce5c4699ba"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 41, de 30 de junho de 2014
@@ -39,4 +39,10 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.408.722/0001-78</p>  		</td>  		<td>  			<p>KISLLA  			VDK</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.408.722/0001-78</p>  		</td>  		<td>  			<p>KISLLA  			VDK FLAVOR BIG APPLE GOLD WHITE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.408.722/0001-78</p>  		</td>  		<td>  			<p>VDK  			KATHASSA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.408.722/0001-78</p>  		</td>  		<td>  			<p>VDK  			KATHASSA BIG APPLE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.408.722/0001-78</p>  		</td>  		<td>  			<p>VDK  			KATHASSA LEMON</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.408.722/0001-78 | KISLLA VDK | De 671ml até 1000ml | 2206.00.90 | D |
+| 03.408.722/0001-78 | KISLLA VDK FLAVOR BIG APPLE GOLD WHITE | De 671ml até 1000ml | 2206.00.90 | D |
+| 03.408.722/0001-78 | VDK KATHASSA | De 671ml até 1000ml | 2206.00.90 | D |
+| 03.408.722/0001-78 | VDK KATHASSA BIG APPLE | De 671ml até 1000ml | 2206.00.90 | D |
+| 03.408.722/0001-78 | VDK KATHASSA LEMON | De 671ml até 1000ml | 2206.00.90 | D |

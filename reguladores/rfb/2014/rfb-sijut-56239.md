@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56239/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56239/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56239"
-sha256_texto: "c51d7a5932e8e6d091829e7cefcfeebdea7b83f7749f4035f20aed0568f8a69f"
+sha256_texto: "ad3b1e7abc48cddef2ce4ec6d5afc3944cf37b9e3f6c2b34011f8ae5be4ec37e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 44, de 12 de setembro de 2014
@@ -25,7 +25,10 @@ DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições que 
 
 – Nulidade da inscrição no CPF dos contribuintes abaixo relacionados, em razão da constatação de fraude:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>056.693.485-08</p>  		</td>  		<td>  			<p>EDUARDO  			DA SILVA ROZENDO</p>  		</td>  		<td>  			<p>10580.733947/2011-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>056.190.455-36</p>  		</td>  		<td>  			<p>PETRUCIO  			DE MELO</p>  		</td>  		<td>  			<p>10580.733474/2011-72</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 056.693.485-08 | EDUARDO DA SILVA ROZENDO | 10580.733947/2011-31 |
+| 056.190.455-36 | PETRUCIO DE MELO | 10580.733474/2011-72 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.055825/2020- 44</p></td>      <td rowspan="1" colspan="1"><p>XXX.943.212- XX</p></td>      <td rowspan="1" colspan="1"><p>ARCANGELA CARDOSO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>5000281</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>DOURADOS</p></td>      <td rowspan="1" colspan="1"><p>01/06/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.099683/2023-70</p></td>      <td rowspan="1" colspan="1"><p>XXX.771.942-XX</p></td>      <td rowspan="1" colspan="1"><p>CARLOS AFONSO DE OLIVEIRA NERY</p></td>      <td rowspan="1" colspan="1"><p>1305624</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>MANAUS</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.055825/2020- 44 | XXX.943.212- XX | ARCANGELA CARDOSO DOS SANTOS | 5000281 | MS | DOURADOS | 01/06/2023 |
+| 25000.099683/2023-70 | XXX.771.942-XX | CARLOS AFONSO DE OLIVEIRA NERY | 1305624 | AM | MANAUS | 04/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.055825/2020- 44</p></td>      <td rowspan="1" colspan="1"><p>XXX.943.212- XX</p></td>      <td rowspan="1" colspan="1"><p>ARCANGELA CARDOSO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>1306192</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>MANAUS</p></td>      <td rowspan="1" colspan="1"><p>19/09/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.099683/2023-70</p></td>      <td rowspan="1" colspan="1"><p>XXX.771.942-XX</p></td>      <td rowspan="1" colspan="1"><p>CARLOS AFONSO DE OLIVEIRA NERY</p></td>      <td rowspan="1" colspan="1"><p>5005746</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>DOURADOS</p></td>      <td rowspan="1" colspan="1"><p>19/09/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.055825/2020- 44 | XXX.943.212- XX | ARCANGELA CARDOSO DOS SANTOS | 1306192 | AM | MANAUS | 19/09/2024 |
+| 25000.099683/2023-70 | XXX.771.942-XX | CARLOS AFONSO DE OLIVEIRA NERY | 5005746 | MS | DOURADOS | 19/09/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

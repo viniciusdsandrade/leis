@@ -45,4 +45,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>TIPO</p></td><td><p>IBGE</p></td><td><p>GESTÃO</p></td><td><p>PO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>VALOR (R$)</p></td></tr><tr><td><p>MG</p></td><td><p>Barbacena</p></td><td><p>CAPS I</p></td><td><p>310560</p></td><td><p>Municipal</p></td><td><p>0</p></td><td><p>32554</p></td><td><p>30.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | TIPO | IBGE | GESTÃO | PO | Nº PROPOSTA SAIPS | VALOR (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Barbacena | CAPS I | 310560 | Municipal | 0 | 32554 | 30.000,00 |

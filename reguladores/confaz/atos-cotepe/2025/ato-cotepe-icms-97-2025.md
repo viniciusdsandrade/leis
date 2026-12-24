@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda do Estado do Amazonas, re
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>AMAZONAS</strong></p> </td> </tr><tr><td> <p>31.</p> </td> <td> <p>A. R. T. TÁXI AEREO LTDA - EPP</p> <p>CNPJ: 10.441.464/0002-78</p> <p>IE: 05.379.827-9</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>AMAZONAS</strong></td></tr>
+<tr><td>31.</td><td>A. R. T. TÁXI AEREO LTDA - EPP<br>CNPJ: 10.441.464/0002-78<br>IE: 05.379.827-9</td></tr>
+</table>
 
 "
 

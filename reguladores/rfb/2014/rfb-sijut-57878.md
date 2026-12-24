@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57878/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57878/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57878"
-sha256_texto: "1aa986ee29fe0ed359fb959287e0f1e61e932bbb39533186fe42bb533330481d"
+sha256_texto: "fe0885926b82cabdf7fd3ca2d1b13ed9ba407370656541c05f957a975ee9f369"
 baixado_em: "2026-10-20"
 ---
 # Portaria RFB nº 1885, de 31 de outubro de 2014
@@ -27,7 +27,67 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confe
 
 Anexo IX – Chefes de Equipe
 
-<table>  	<colgroup>  		<col>  		<col>  	</colgroup>  	<colgroup>  		<col>  	</colgroup>  	<colgroup>  		<col>  		<col>  	</colgroup>  	<tbody>  		<tr>  			<td>  				<p>2a.</p>  			</td>  			<td>  				<p>SRRF  				- 2ª RF</p>  			</td>  			<td>  				<p>EAC</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EAD</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ECD</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EFI</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EGP</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ELG</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ERA</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ELG</p>  			</td>  			<td>  				<p>DAS-1</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>DRF  				- Belém (PA)</p>  			</td>  			<td>  				<p>EAC</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>6</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-2</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EFI</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>6</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ELG</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>DRF  				- Boa Vista (RR)</p>  			</td>  			<td>  				<p>EAC</p>  			</td>  			<td>  				<p>FG-2</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EFI</p>  			</td>  			<td>  				<p>FG-2</p>  			</td>  			<td>  				<p>3</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>DRF  				- Ji-Paraná (RO)</p>  			</td>  			<td>  				<p>EAC</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EFI</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>DRF  				- Macapá (AP)</p>  			</td>  			<td>  				<p>EAC</p>  			</td>  			<td>  				<p>FG-2</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EAD</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EFI</p>  			</td>  			<td>  				<p>FG-2</p>  			</td>  			<td>  				<p>3</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>DRF  				- Manaus (AM)</p>  			</td>  			<td>  				<p>EAC</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>6</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>FG-2</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EFI</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>6</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ELG</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>DRF  				- Marabá (PA)</p>  			</td>  			<td>  				<p>EAC</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EFI</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>DRF  				- Porto Velho (RO)</p>  			</td>  			<td>  				<p>EAC</p>  			</td>  			<td>  				<p>FG-2</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EFI</p>  			</td>  			<td>  				<p>FG-2</p>  			</td>  			<td>  				<p>3</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>DRF  				- Rio Branco (AC)</p>  			</td>  			<td>  				<p>EAC</p>  			</td>  			<td>  				<p>FG-2</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>2</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EFI</p>  			</td>  			<td>  				<p>FG-2</p>  			</td>  			<td>  				<p>3</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ERA</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>DRF  				- Santarém (PA)</p>  			</td>  			<td>  				<p>EAD</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ARF  				- Abaetetuba (PA)</p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ARF  				- Altamira (PA)</p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ARF  				- Ananindeua (PA)</p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ARF  				- Ariquemes (RO)</p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ARF  				- Cacoal (RO)</p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ARF  				- Capanema (PA)</p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ARF  				- Castanhal (PA)</p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ARF  				- Redenção (PA)</p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ARF  				- Tucuruí (PA)</p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ALF  				- Aeroporto Internacional de Belém (PA)</p>  			</td>  			<td>  				<p>EAD</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ALF  				- Aeroporto Internacional Eduardo Gomes (AM)</p>  			</td>  			<td>  				<p>EAD</p>  			</td>  			<td>  				<p>FG-2</p>  			</td>  			<td>  				<p>4</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ALF  				- Porto de Belém (PA)</p>  			</td>  			<td>  				<p>EAD</p>  			</td>  			<td>  				<p>FG-2</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ALF  				- Porto de Manaus (AM)</p>  			</td>  			<td>  				<p>EAD</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>12</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p> </p>  			</td>  			<td>  				<p>ERA</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>IRF  				- Almerim (PA)</p>  			</td>  			<td>  				<p>EAD</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>IRF  				- Guajará-Mirim (RO)</p>  			</td>  			<td>  				<p>EAD</p>  			</td>  			<td>  				<p>FG-1</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>IRF  				- Pacaraima (RR)</p>  			</td>  			<td>  				<p>EAD</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>IRF  				Tabatinga (AM)</p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  		<tr>  			<td>  				<p> </p>  			</td>  			<td>  				<p>IRF  				- Vilhena (RO)</p>  			</td>  			<td>  				<p>EAT</p>  			</td>  			<td>  				<p>FG-3</p>  			</td>  			<td>  				<p>1</p>  			</td>  		</tr>  	</tbody>  </table>
+| 2a. | SRRF - 2ª RF | EAC | FG-1 | 1 |
+| --- | --- | --- | --- | --- |
+|  |  | EAD | FG-1 | 1 |
+|  |  | EAT | FG-1 | 1 |
+|  |  | ECD | FG-1 | 1 |
+|  |  | EFI | FG-1 | 1 |
+|  |  | EGP | FG-1 | 1 |
+|  |  | ELG | FG-1 | 1 |
+|  |  | ERA | FG-1 | 1 |
+|  |  | ELG | DAS-1 | 1 |
+|  | DRF - Belém (PA) | EAC | FG-1 | 6 |
+|  |  | EAT | FG-2 | 2 |
+|  |  | EFI | FG-1 | 6 |
+|  |  | ELG | FG-1 | 1 |
+|  | DRF - Boa Vista (RR) | EAC | FG-2 | 2 |
+|  |  | EAT | FG-3 | 2 |
+|  |  | EFI | FG-2 | 3 |
+|  | DRF - Ji-Paraná (RO) | EAC | FG-3 | 2 |
+|  |  | EAT | FG-3 | 2 |
+|  |  | EFI | FG-3 | 2 |
+|  | DRF - Macapá (AP) | EAC | FG-2 | 2 |
+|  |  | EAD | FG-3 | 1 |
+|  |  | EAT | FG-3 | 2 |
+|  |  | EFI | FG-2 | 3 |
+|  | DRF - Manaus (AM) | EAC | FG-1 | 6 |
+|  |  | EAT | FG-1 | 2 |
+|  |  |  | FG-2 | 2 |
+|  |  | EFI | FG-1 | 6 |
+|  |  | ELG | FG-1 | 1 |
+|  | DRF - Marabá (PA) | EAC | FG-3 | 2 |
+|  |  | EAT | FG-3 | 2 |
+|  |  | EFI | FG-3 | 2 |
+|  | DRF - Porto Velho (RO) | EAC | FG-2 | 2 |
+|  |  | EAT | FG-3 | 2 |
+|  |  | EFI | FG-2 | 3 |
+|  | DRF - Rio Branco (AC) | EAC | FG-2 | 2 |
+|  |  | EAT | FG-3 | 2 |
+|  |  | EFI | FG-2 | 3 |
+|  |  | ERA | FG-1 | 1 |
+|  | DRF - Santarém (PA) | EAD | FG-3 | 1 |
+|  |  | EAT | FG-3 | 1 |
+|  | ARF - Abaetetuba (PA) | EAT | FG-3 | 1 |
+|  | ARF - Altamira (PA) | EAT | FG-3 | 1 |
+|  | ARF - Ananindeua (PA) | EAT | FG-3 | 1 |
+|  | ARF - Ariquemes (RO) | EAT | FG-3 | 1 |
+|  | ARF - Cacoal (RO) | EAT | FG-3 | 1 |
+|  | ARF - Capanema (PA) | EAT | FG-3 | 1 |
+|  | ARF - Castanhal (PA) | EAT | FG-3 | 1 |
+|  | ARF - Redenção (PA) | EAT | FG-3 | 1 |
+|  | ARF - Tucuruí (PA) | EAT | FG-3 | 1 |
+|  | ALF - Aeroporto Internacional de Belém (PA) | EAD | FG-3 | 1 |
+|  | ALF - Aeroporto Internacional Eduardo Gomes (AM) | EAD | FG-2 | 4 |
+|  | ALF - Porto de Belém (PA) | EAD | FG-2 | 1 |
+|  |  |  | FG-3 | 1 |
+|  | ALF - Porto de Manaus (AM) | EAD | FG-1 | 12 |
+|  |  | ERA | FG-1 | 1 |
+|  | IRF - Almerim (PA) | EAD | FG-3 | 1 |
+|  | IRF - Guajará-Mirim (RO) | EAD | FG-1 | 1 |
+|  | IRF - Pacaraima (RR) | EAD | FG-3 | 1 |
+|  | IRF Tabatinga (AM) | EAT | FG-3 | 1 |
+|  | IRF - Vilhena (RO) | EAT | FG-3 | 1 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

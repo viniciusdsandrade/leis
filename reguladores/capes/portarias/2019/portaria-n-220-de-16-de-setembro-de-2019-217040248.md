@@ -25,7 +25,63 @@ O PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR-
 
 **Art. 1º** Integrar ao conjunto de Instituições Públicas de Ensino Superior do Sistema Universidade Aberta do Brasil (UAB) as seguintes instituições:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p><strong>INSTITUIÇÕES PÚBLICAS DE ENSINO SUPERIOR</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal Goiano - IFGoiano</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal de Educação, Ciência e Tecnologia de Goiás - IFG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul - IFMS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal de Brasília<em>- IFB</em></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Universidade Regional do Cariri - URCA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Universidade Estadual Vale do Acaraú - UVA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Universidade Estadual de Roraima - UERR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Universidade Federal Rural da Amazônia - UFRA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal de Educação, Ciência e Tecnologia do Acre - IFAC</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal de Educação, Ciência e Tecnologia de Rondônia - IFRO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal de Educação, Ciência e Tecnologia do Amapá - IFAP</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais - IFSULMinas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais - IFMG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Centro Universitário de Mineiros - UNIFIMES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal de Educação, Ciência e Tecnologia de São Paulo - IFSP</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal do Sudeste de Minas Gerais - IFSEMG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro - IFRJ</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal de Educação, Ciência e Tecnologia Fluminense - IFFluminense</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Colégio Pedro II</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal de Educação, Ciência e Tecnologia Farroupilha - IFFFarroupilha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul - IFRS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Universidade Estadual do Amazonas - UEA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal de Educação, Ciência e Tecnologia do Sertão Pernambucano - IF Sertão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Federal Catarinense - IFC</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Universidade Federal do Sul e Sudeste do Pará - UNIFESSPA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Universidade Federal do Cariri - UFCA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Universidade Federal da Integração Latino-Americano - UNILA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituto Nacional de Educação de Surdos - INES</p> 			</td> 		</tr> 	</tbody> </table>
+**INSTITUIÇÕES PÚBLICAS DE ENSINO SUPERIOR**
+
+Instituto Federal Goiano - IFGoiano
+
+Instituto Federal de Educação, Ciência e Tecnologia de Goiás - IFG
+
+Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul - IFMS
+
+Instituto Federal de Brasília*- IFB*
+
+Universidade Regional do Cariri - URCA
+
+Universidade Estadual Vale do Acaraú - UVA
+
+Universidade Estadual de Roraima - UERR
+
+Universidade Federal Rural da Amazônia - UFRA
+
+Instituto Federal de Educação, Ciência e Tecnologia do Acre - IFAC
+
+Instituto Federal de Educação, Ciência e Tecnologia de Rondônia - IFRO
+
+Instituto Federal de Educação, Ciência e Tecnologia do Amapá - IFAP
+
+Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais - IFSULMinas
+
+Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais - IFMG
+
+Centro Universitário de Mineiros - UNIFIMES
+
+Instituto Federal de Educação, Ciência e Tecnologia de São Paulo - IFSP
+
+Instituto Federal do Sudeste de Minas Gerais - IFSEMG
+
+Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro - IFRJ
+
+Instituto Federal de Educação, Ciência e Tecnologia Fluminense - IFFluminense
+
+Colégio Pedro II
+
+Instituto Federal de Educação, Ciência e Tecnologia Farroupilha - IFFFarroupilha
+
+Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul - IFRS
+
+Universidade Estadual do Amazonas - UEA
+
+Instituto Federal de Educação, Ciência e Tecnologia do Sertão Pernambucano - IF Sertão
+
+Instituto Federal Catarinense - IFC
+
+Universidade Federal do Sul e Sudeste do Pará - UNIFESSPA
+
+Universidade Federal do Cariri - UFCA
+
+Universidade Federal da Integração Latino-Americano - UNILA
+
+Instituto Nacional de Educação de Surdos - INES
 
 **Art. 2º** O pleno gozo das prerrogativas de integração ao Sistema UAB fica condicionado ao atendimento das diretrizes da Diretoria de Educação a Distância da CAPES para articulação e oferta de cursos e dos demais órgãos do MEC no que concerne a regulação e supervisão do Ensino Superior.
 

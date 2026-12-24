@@ -33,7 +33,9 @@ Considerando a Nota Técnica n° 134/2022-CGSNT/DAET/SAES/MS, constante no NUP/S
 
 1º Fica substituído o responsável técnico da equipe de transplante autorizada pelo art. 8º da Portaria SAES/MS nº 934, de 16 de setembro de 2021, publicada no Diário Oficial da União nº 179, de 21 de setembro de 2021, seção 1, páginas 84 e 85, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 19 PB 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: André Cunha Pereira de Oliveira, hematologista e hemoterapeuta, CRM 6687 - PB.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 19 PB 03
+
+I - responsável técnico: André Cunha Pereira de Oliveira, hematologista e hemoterapeuta, CRM 6687 - PB.
 
 **Parágrafo único.** Luís Fábio Barbosa Botêlho, hematologista e hemoterapeuta, CRM 7146 - PB, será excluído da referida equipe de transplante.
 

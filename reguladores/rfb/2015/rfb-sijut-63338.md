@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63338/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63338/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63338"
-sha256_texto: "206badfa309f57b5934c9e4a826ece91a6c24cebe5b0d8d1b62f91dd8f64c870"
+sha256_texto: "697f395534728b56aec58725e110630bcab4c88bf800cb6bbae1963795cf6403"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/AQA nº 3, de 13 de abril de 2015
@@ -35,7 +35,13 @@ Setor de Infraestrutura Favorecido: ENERGIA
 
 N° da Portaria de Aprovação dos Projetos: Portaria nº 149, de 28 de Maio de 2014.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			do Projeto</p>  		</td>  		<td>  			<p>Prazo  			Estimado da Obra</p>  		</td>  		<td>  			<p>N°  			de matrícula CEI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SE  			Pinhalzinho</p>  		</td>  		<td>  			<p>Abril/2015  			a Março/2016</p>  		</td>  		<td>  			<p>51.225.56884/72</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SE  			Santa Maria 3</p>  		</td>  		<td>  			<p>Outubro/2014  			a Agosto/2015</p>  		</td>  		<td>  			<p>51.225.19397/74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SE  			Foz de Chapecó</p>  		</td>  		<td>  			<p>Abril/2015  			a Novembro/2015</p>  		</td>  		<td>  			<p>51.225.56879/77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SE  			Santo Ângelo</p>  		</td>  		<td>  			<p>Fevereiro/2015  			a Agosto/2015</p>  		</td>  		<td>  			<p>51.225.57009/71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SE  			Maçambara</p>  		</td>  		<td>  			<p>Março/2015  			a Outubro/2015</p>  		</td>  		<td>  			<p>51.225.56891/72</p>  		</td>  	</tr>  </table>
+| Nome do Projeto | Prazo Estimado da Obra | N° de matrícula CEI |
+| --- | --- | --- |
+| SE Pinhalzinho | Abril/2015 a Março/2016 | 51.225.56884/72 |
+| SE Santa Maria 3 | Outubro/2014 a Agosto/2015 | 51.225.19397/74 |
+| SE Foz de Chapecó | Abril/2015 a Novembro/2015 | 51.225.56879/77 |
+| SE Santo Ângelo | Fevereiro/2015 a Agosto/2015 | 51.225.57009/71 |
+| SE Maçambara | Março/2015 a Outubro/2015 | 51.225.56891/72 |
 
 **Art. 3°** O presente Ato Declaratório Executivo, de numeração exclusiva da Seção de Orientação e Análise Tributária – SAORT, entra em vigor na data de sua publicação.
 

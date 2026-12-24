@@ -41,33 +41,63 @@ ANEXO ÚNICO
 
 II - SUCOS e BEBIDAS
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      "6     </p>    </td>    <td>     <p>      2009.8     </p>    </td>    <td>     <p>      Água de coco     </p>    </td>   </tr><tr><td>     <p>      7     </p>    </td>    <td>     <p>      2202.90.00     </p>    </td>    <td>     <p>      Néctares de frutas e outras bebidas não    alcoólicas prontas para beber, exceto isotônicos"     </p>    </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "6 | 2009.8 | Água de coco |
+| 7 | 2202.90.00 | Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto isotônicos" |
 
 III - LATICÍNIOS e MATINAIS
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      "9     </p>    </td>    <td>     <p>      04.04     </p>     <p>      04.06     </p>    </td>    <td>     <p>      Requeijão e similares, em recipiente de    conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de    conteúdo igual ou inferior a 10 gramas     </p>    </td>   </tr><tr><td>     <p>      10     </p>    </td>    <td>     <p>      04.05     </p>    </td>    <td>     <p>      Manteiga, em embalagem de conteúdo inferior ou    igual a 1 kg, exceto as embalagens individuais de conteúdo igual ou inferior    a 10 gramas     </p>    </td>   </tr><tr><td>     <p>      11     </p>    </td>    <td>     <p>      15.16     </p>     <p>      15.17     </p>    </td>    <td>     <p>      Margarina e creme vegetal, em recipiente de    conteúdo inferior a 1 kg, exceto as embalagens individuais de conteúdo igual    ou inferior a 10 gramas"     </p>    </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "9 | 04.04<br>04.06 | Requeijão e similares, em recipiente de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo igual ou inferior a 10 gramas |
+| 10 | 04.05 | Manteiga, em embalagem de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo igual ou inferior a 10 gramas |
+| 11 | 15.16<br>15.17 | Margarina e creme vegetal, em recipiente de conteúdo inferior a 1 kg, exceto as embalagens individuais de conteúdo igual ou inferior a 10 gramas" |
 
 V - MOLHOS, TEMPEROS e CONDIMENTOS
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      "1     </p>    </td>    <td>     <p>      2103.20.10     </p>    </td>    <td>     <p>      Catchup em embalagens imediatas de conteúdo    inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes    individualizados (sachês) de conteúdo igual ou inferior a 10 gramas"     </p>    </td>   </tr><tr><td>     <p>      "3     </p>    </td>    <td>     <p>      2103.10.10     </p>    </td>    <td>     <p>      Molhos de soja preparados em embalagens    imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens    contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a    10 gramas"     </p>    </td>   </tr><tr><td>     <p>      "5     </p>    </td>    <td>     <p>      2103.30.21     </p>    </td>    <td>     <p>      Mostarda preparada em embalagens imediatas de    conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo    envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas     </p>    </td>   </tr><tr><td>     <p>      6     </p>    </td>    <td>     <p>      2103.90.11     </p>    </td>    <td>     <p>      Maionese em embalagens imediatas de conteúdo    inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes    individualizados (sachês) de conteúdo igual ou inferior a 10 gramas"     </p>    </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "1 | 2103.20.10 | Catchup em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas" |
+| "3 | 2103.10.10 | Molhos de soja preparados em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas" |
+| "5 | 2103.30.21 | Mostarda preparada em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas |
+| 6 | 2103.90.11 | Maionese em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas" |
 
 VIII - ÓLEOS
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      "1     </p>    </td>    <td>     <p>      1507.90.11     </p>    </td>    <td>     <p>      Óleo de soja refinado, em recipientes com    capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de    conteúdo igual ou inferior a 15 mililitros     </p>    </td>   </tr><tr><td>     <p>      2     </p>    </td>    <td>     <p>      15.08     </p>    </td>    <td>     <p>      Óleo de amendoim refinado, em recipientes com    capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de    conteúdo igual ou inferior a 15 mililitros     </p>    </td>   </tr><tr><td>     <p>      3     </p>    </td>    <td>     <p>      15.09     </p>    </td>    <td>     <p>      Azeites de oliva, em recipientes com    capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de    conteúdo igual ou inferior a 15 mililitros     </p>    </td>   </tr><tr><td>     <p>      4     </p>    </td>    <td>     <p>      1510.00.00     </p>    </td>    <td>     <p>      Outros óleos e respectivas frações, obtidos    exclusivamente a partir de azeitonas, mesmo refinados, mas não quimicamente    modificados, e misturas desses óleos ou frações com óleos ou frações da    posição 15.09, em recipientes com capacidade inferior ou igual a 5 litros,    exceto as embalagens individuais de conteúdo igual ou inferior a 15    mililitros     </p>    </td>   </tr><tr><td>     <p>      5     </p>    </td>    <td>     <p>      1512.19.11 1512.29.10     </p>    </td>    <td>     <p>      Óleo de girassol ou de algodão refinado, em    recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens    individuais de conteúdo igual ou inferior a 15 mililitros     </p>    </td>   </tr><tr><td>     <p>      6     </p>    </td>    <td>     <p>      1514.1     </p>    </td>    <td>     <p>      Óleo de canola, em recipientes com capacidade    inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo    igual ou inferior a 15 mililitros     </p>    </td>   </tr><tr><td>     <p>      7     </p>    </td>    <td>     <p>      1515.19.00     </p>    </td>    <td>     <p>      Óleo de linhaça refinado, em recipientes com    capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de    conteúdo igual ou inferior a 15 mililitros     </p>    </td>   </tr><tr><td>     <p>      8     </p>    </td>    <td>     <p>      1515.29.10     </p>    </td>    <td>     <p>      Óleo de milho refinado, em recipientes com    capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de    conteúdo igual ou inferior a 15 mililitros     </p>    </td>   </tr><tr><td>     <p>      9     </p>    </td>    <td>     <p>      1512.29.90 1515.90.22     </p>    </td>    <td>     <p>      Outros óleos refinados, em recipientes com    capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de    conteúdo igual ou inferior a 15 mililitros     </p>    </td>   </tr><tr><td>     <p>      10     </p>    </td>    <td>     <p>      1517.90.10     </p>    </td>    <td>     <p>      Misturas de óleos refinados, para consumo    humano, em recipientes com capacidade inferior ou igual a 5 litros, exceto as    embalagens individuais de conteúdo igual ou inferior a 15 mililitros"     </p>    </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "1 | 1507.90.11 | Óleo de soja refinado, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros |
+| 2 | 15.08 | Óleo de amendoim refinado, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros |
+| 3 | 15.09 | Azeites de oliva, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros |
+| 4 | 1510.00.00 | Outros óleos e respectivas frações, obtidos exclusivamente a partir de azeitonas, mesmo refinados, mas não quimicamente modificados, e misturas desses óleos ou frações com óleos ou frações da posição 15.09, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros |
+| 5 | 1512.19.11 1512.29.10 | Óleo de girassol ou de algodão refinado, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros |
+| 6 | 1514.1 | Óleo de canola, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros |
+| 7 | 1515.19.00 | Óleo de linhaça refinado, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros |
+| 8 | 1515.29.10 | Óleo de milho refinado, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros |
+| 9 | 1512.29.90 1515.90.22 | Outros óleos refinados, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros |
+| 10 | 1517.90.10 | Misturas de óleos refinados, para consumo humano, em recipientes com capacidade inferior ou igual a 5 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros" |
 
 X - PRODUTOS HORTÍCULAS e FRUTAS
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      "8     </p>    </td>    <td>     <p>      20.07     </p>    </td>    <td>     <p>      Doces, geleias, "marmelades", purês    e pastas de frutas, obtidos por cozimento, com ou sem adição de açúcar ou de    outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg,    exceto as embalagens individuais de conteúdo igual ou inferior a 10 gramas"     </p>    </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "8 | 20.07 | Doces, geleias, "marmelades", purês e pastas de frutas, obtidos por cozimento, com ou sem adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo igual ou inferior a 10 gramas" |
 
 XI - OUTROS
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      "9     </p>    </td>    <td>     <p>      1701.1     </p>     <p>      1701.99     </p>    </td>    <td>     <p>      Açúcar, em embalagens de conteúdo inferior ou    igual a 5 kg, exceto as embalagens contendo envelopes individualizados    (sachês) de conteúdo igual ou inferior a 10 gramas (nas saídas com destino    aos estados do Rio Grande do Sul e Santa Catarina)"     </p>    </td>   </tr><tr><td>     <p>      "14     </p>    </td>    <td>     <p>      2924.29.91 2925.11.00 2929.90.11 2905.43.00    2905.44.00 2940.00.93 1702.19.00 1702.30.19 2106.90.302106.90.90 3824.90.89     </p>    </td>    <td>     <p>      Edulcorantes em geral em embalagem de conteúdo    igual ou inferior a 5 litros ou a 5 kg"     </p>    </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "9 | 1701.1<br>1701.99 | Açúcar, em embalagens de conteúdo inferior ou igual a 5 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas (nas saídas com destino aos estados do Rio Grande do Sul e Santa Catarina)" |
+| "14 | 2924.29.91 2925.11.00 2929.90.11 2905.43.00 2905.44.00 2940.00.93 1702.19.00 1702.30.19 2106.90.302106.90.90 3824.90.89 | Edulcorantes em geral em embalagem de conteúdo igual ou inferior a 5 litros ou a 5 kg" |
 
 **Cláusula quarta** Fica acrescentado o item 11 ao grupo VII do Anexo Único do Protocolo ICMS 188/09 , de 11de dezembro de 2009:
 
 VII - PRODUTOS a BASE DE TRIGO e FARINHAS
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      "11     </p>    </td>    <td>     <p>      1902.30.00     </p>    </td>    <td>     <p>      Massas alimentícias tipo instantâneas"     </p>    </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "11 | 1902.30.00 | Massas alimentícias tipo instantâneas" |
 
 **Cláusula quinta** Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir da data prevista em Decreto do Poder Executivo.
 

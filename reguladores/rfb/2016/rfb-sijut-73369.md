@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73369/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73369/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73369"
-sha256_texto: "56a1076ce62dfeb2da568397d705d6822b31ac1c1ee8dd19b0d88a2eae6f81f2"
+sha256_texto: "3e4ac8a241e59bff6594fea69940e7dbf40f441f031d656f76b1e4335c73cae4"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 26, de 29 de abril de 2016
@@ -27,7 +27,12 @@ O Chefe do Serviço de Controle e Acompanhamento Tributário da Delegacia da Rec
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14.316.515/0001-00</p>  		</td>  		<td>  			<p>M&amp;C  			CONSULT LTDA – ME</p>  		</td>  		<td>  			<p>10010.009635/0715-33</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.679.553/0001-00</p>  		</td>  		<td>  			<p>ARTMANI  			TRANSPORTES LTDA – ME       			</p>  		</td>  		<td>  			<p>10010.009632/0715-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17.020.591/0001-61</p>  		</td>  		<td>  			<p>ZAAD  			COMERCIO DE METAIS E PLASTICOS</p>  		</td>  		<td>  			<p>10010.009579/0715-37</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.995.528/0001-76</p>  		</td>  		<td>  			<p>LUIZ  			GUILHERME DIAS FIGUEIRAS - ME</p>  		</td>  		<td>  			<p>10010.009653/0715-15</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 14.316.515/0001-00 | M&amp;C CONSULT LTDA – ME | 10010.009635/0715-33 |
+| 03.679.553/0001-00 | ARTMANI TRANSPORTES LTDA – ME | 10010.009632/0715-08 |
+| 17.020.591/0001-61 | ZAAD COMERCIO DE METAIS E PLASTICOS | 10010.009579/0715-37 |
+| 19.995.528/0001-76 | LUIZ GUILHERME DIAS FIGUEIRAS - ME | 10010.009653/0715-15 |
 
 Efeito da inaptidão a partir da data da publicação deste Ato no Diário Oficial da União.
 

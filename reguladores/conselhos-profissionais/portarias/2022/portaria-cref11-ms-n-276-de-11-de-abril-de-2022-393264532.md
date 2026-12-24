@@ -39,13 +39,24 @@ Onde se lê:
 
 Anexo I - VALOR DE INDENIZAÇÃO DE DIÁRIAS NACIONAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CARGO/FUNÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>DESLOC. PARA BRASÍLIA/MANAUS/</p><p>RIO DE JANEIRO (R$)</p></td>      <td rowspan="1" colspan="1"><p>DESLO. PARA BELO HORIZONTE/ FORTALEZA/ PORTO ALEGRE/ RECIFE/ SALVADOR/ SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>DESLOC. PARA OUTRAS CAPITAIS DE ESTADO</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS DESLOCAMENTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>321,10</p></td>      <td rowspan="1" colspan="1"><p>304,20</p></td>      <td rowspan="1" colspan="1"><p>287,30</p></td>      <td rowspan="1" colspan="1"><p>253,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNCIONÁRIOS COMISSIONADOS</p></td>      <td rowspan="1" colspan="1"><p>267,90</p></td>      <td rowspan="1" colspan="1"><p>253,80</p></td>      <td rowspan="1" colspan="1"><p>239,70</p></td>      <td rowspan="1" colspan="1"><p>211,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGOS NÍVEL SUPERIOR</p></td>      <td rowspan="1" colspan="1"><p>224,20</p></td>      <td rowspan="1" colspan="1"><p>212,40</p></td>      <td rowspan="1" colspan="1"><p>200,60</p></td>      <td rowspan="1" colspan="1"><p>177,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGOS DE NÍVEL MÉDIO</p></td>      <td rowspan="1" colspan="1"><p>224,20</p></td>      <td rowspan="1" colspan="1"><p>212,40</p></td>      <td rowspan="1" colspan="1"><p>200,60</p></td>      <td rowspan="1" colspan="1"><p>177,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLABORADOR EVENTUAL</p></td>      <td rowspan="1" colspan="1"><p>224,20</p></td>      <td rowspan="1" colspan="1"><p>212,40</p></td>      <td rowspan="1" colspan="1"><p>200,60</p></td>      <td rowspan="1" colspan="1"><p>177,00</p></td>     </tr>    </tbody>   </table>
+| **CARGO/FUNÇÃO** | DESLOC. PARA BRASÍLIA/MANAUS/<br>RIO DE JANEIRO (R$) | DESLO. PARA BELO HORIZONTE/ FORTALEZA/ PORTO ALEGRE/ RECIFE/ SALVADOR/ SÃO PAULO | DESLOC. PARA OUTRAS CAPITAIS DE ESTADO | DEMAIS DESLOCAMENTOS |
+| --- | --- | --- | --- | --- |
+| CONSELHEIROS | 321,10 | 304,20 | 287,30 | 253,50 |
+| FUNCIONÁRIOS COMISSIONADOS | 267,90 | 253,80 | 239,70 | 211,50 |
+| CARGOS NÍVEL SUPERIOR | 224,20 | 212,40 | 200,60 | 177,00 |
+| CARGOS DE NÍVEL MÉDIO | 224,20 | 212,40 | 200,60 | 177,00 |
+| COLABORADOR EVENTUAL | 224,20 | 212,40 | 200,60 | 177,00 |
 
 Leia-se:
 
 Anexo I - VALOR DE INDENIZAÇÃO DE DIÁRIAS NACIONAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DESLOC. PARA BRASÍLIA/MANAUS/</p><p>RIO DE JANEIRO (R$)</p></td>      <td rowspan="1" colspan="1"><p>DESLO. PARA BELO HORIZONTE/ FORTALEZA/ PORTO ALEGRE/ RECIFE/ SALVADOR/ SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>DESLOC. PARA OUTRAS CAPITAIS DE ESTADO</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS DESLOCAMENTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>321,10</p></td>      <td rowspan="1" colspan="1"><p>304,20</p></td>      <td rowspan="1" colspan="1"><p>287,30</p></td>      <td rowspan="1" colspan="1"><p>253,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNCIONÁRIOS COMISSIONADOS E CARGOS DE NÍVEL SUPERIOR</p></td>      <td rowspan="1" colspan="1"><p>267,90</p></td>      <td rowspan="1" colspan="1"><p>253,80</p></td>      <td rowspan="1" colspan="1"><p>239,70</p></td>      <td rowspan="1" colspan="1"><p>211,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGOS DE NÍVEL MÉDIO</p></td>      <td rowspan="1" colspan="1"><p>224,20</p></td>      <td rowspan="1" colspan="1"><p>212,40</p></td>      <td rowspan="1" colspan="1"><p>200,60</p></td>      <td rowspan="1" colspan="1"><p>177,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLABORADOR EVENTUAL</p></td>      <td rowspan="1" colspan="1"><p>224,20</p></td>      <td rowspan="1" colspan="1"><p>212,40</p></td>      <td rowspan="1" colspan="1"><p>200,60</p></td>      <td rowspan="1" colspan="1"><p>177,00</p></td>     </tr>    </tbody>   </table>
+| CARGO/FUNÇÃO | DESLOC. PARA BRASÍLIA/MANAUS/<br>RIO DE JANEIRO (R$) | DESLO. PARA BELO HORIZONTE/ FORTALEZA/ PORTO ALEGRE/ RECIFE/ SALVADOR/ SÃO PAULO | DESLOC. PARA OUTRAS CAPITAIS DE ESTADO | DEMAIS DESLOCAMENTOS |
+| --- | --- | --- | --- | --- |
+| CONSELHEIROS | 321,10 | 304,20 | 287,30 | 253,50 |
+| FUNCIONÁRIOS COMISSIONADOS E CARGOS DE NÍVEL SUPERIOR | 267,90 | 253,80 | 239,70 | 211,50 |
+| CARGOS DE NÍVEL MÉDIO | 224,20 | 212,40 | 200,60 | 177,00 |
+| COLABORADOR EVENTUAL | 224,20 | 212,40 | 200,60 | 177,00 |
 
 Art.2º- Esta Resolução entra em vigor na data de sua publicação.
 

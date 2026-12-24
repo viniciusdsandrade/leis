@@ -43,7 +43,9 @@ ANEXO II DA RESOLUÇÃO NORMATIVA Nº 465/2021
 
 64\. TERAPIA ANTINEOPLÁSICA ORAL PARA TRATAMENTO DO CÂNCER
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSTÂNCIA</p></td>      <td rowspan="1" colspan="1"><p>LOCALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>INDICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ibrutinibe</p></td>      <td rowspan="1" colspan="1"><p>LLC - Leucemia Linfocítica Crônica</p></td>      <td rowspan="1" colspan="1"><p>Em combinação com venetoclax, para pacientes adultos com leucemia linfocítica crônica/linfoma linfocítico de pequenas células (LLC/LLPC) em primeira linha de tratamento.</p></td>     </tr>    </tbody>   </table>
+| SUBSTÂNCIA | LOCALIZAÇÃO | INDICAÇÃO |
+| --- | --- | --- |
+| Ibrutinibe | LLC - Leucemia Linfocítica Crônica | Em combinação com venetoclax, para pacientes adultos com leucemia linfocítica crônica/linfoma linfocítico de pequenas células (LLC/LLPC) em primeira linha de tratamento. |
 
 65\. TERAPIA IMUNOBIOLÓGICA ENDOVENOSA, INTRAMUSCULAR OU SUBCUTÂNEA (COM DIRETRIZ DE UTILIZAÇÃO)
 

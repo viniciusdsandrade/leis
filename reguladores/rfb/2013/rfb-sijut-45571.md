@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45571/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45571/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45571"
-sha256_texto: "db77c03076edd418e19fff766fb1f8d7bf8e0bbfff1b1096468319c4341fc449"
+sha256_texto: "54a24143e0115f314b8516c201c6a068e129eb274a5ec704a24f693fe9557752"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 174, de 4 de setembro de 2013
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Prorrogo por 90 dias o prazo para registro de declaração de importação relativo aos produtos constantes do Ato Declaratório Executivo nº 71, de 7 de junho de 2013, publicado no Diário Oficial da União Nº 109, do dia 10 de junho de 2013, Seção 1, página 27, a saber:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>QUANTIDADE CAIXAS </p>    </td>    <td>    <p>QUANTIDADE UNIDADES </p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO </p>    </td>   </tr>   <tr>    <td>    <p>Jack Daniel's </p>    </td>    <td>    <p>500 </p>    </td>    <td>    <p>6.000 </p>    </td>    <td>    <p>Uísque, origem USA, em caixas de 12 garrafas de 1000 ml , graduação    alcoólica de 40 GL.</p>    </td>   </tr>   <tr>    <td>    <p>Jack Daniel's Single Barrel </p>    </td>    <td>    <p>720 </p>    </td>    <td>    <p>4.320 </p>    </td>    <td>    <p>Uísque, origem USA, em caixas de 6 garrafas de 750 ml, graduação    alcoólica de 47 GL.</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | QUANTIDADE CAIXAS | QUANTIDADE UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| Jack Daniel's | 500 | 6.000 | Uísque, origem USA, em caixas de 12 garrafas de 1000 ml , graduação alcoólica de 40 GL. |
+| Jack Daniel's Single Barrel | 720 | 4.320 | Uísque, origem USA, em caixas de 6 garrafas de 750 ml, graduação alcoólica de 47 GL. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

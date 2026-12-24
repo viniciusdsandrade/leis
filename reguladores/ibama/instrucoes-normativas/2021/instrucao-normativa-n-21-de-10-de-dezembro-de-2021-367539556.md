@@ -65,11 +65,21 @@ PARTE 2 - DOS VALORES DE MÁXIMA REATIVIDADE ESPECÍFICA
 
 Tabela 2A (NR)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="5"><p>Tabela 2A (NR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="3"><p>NONMHC</p></td>      <td rowspan="1" colspan="1"><p>NMOGA22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Gasool A22</p></td>      <td rowspan="1" colspan="1"><p>Gasool A11H50</p></td>      <td rowspan="1" colspan="1"><p>EHR</p></td>      <td rowspan="1" colspan="1"><p>Gasool A22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Máxima reatividade</p><p>(g de O3/g composto orgânico)</p></td>      <td rowspan="1" colspan="1"><p>3,69</p></td>      <td rowspan="1" colspan="1"><p>4,63</p></td>      <td rowspan="1" colspan="1"><p>4,82</p></td>      <td rowspan="1" colspan="1"><p>3,91</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="5">Tabela 2A (NR)</td></tr>
+<tr><td></td><td colspan="3">NONMHC</td><td>NMOGA22</td></tr>
+<tr><td></td><td>Gasool A22</td><td>Gasool A11H50</td><td>EHR</td><td>Gasool A22</td></tr>
+<tr><td>Máxima reatividade<br>(g de O3/g composto orgânico)</td><td>3,69</td><td>4,63</td><td>4,82</td><td>3,91</td></tr>
+</table>
 
 Tabela 2B (NR)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="5"><p>Tabela 2B (NR)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="3"><p>NONMHC</p></td>      <td rowspan="1" colspan="1"><p>NMOGA22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Gasool A22</p></td>      <td rowspan="1" colspan="1"><p>Gasool A11H50</p></td>      <td rowspan="1" colspan="1"><p>EHR</p></td>      <td rowspan="1" colspan="1"><p>Gasool A22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Máxima reatividade</p><p>(g de O3/g composto orgânico)</p></td>      <td rowspan="1" colspan="1"><p>3,69</p></td>      <td rowspan="1" colspan="1"><p>4,63</p></td>      <td rowspan="1" colspan="1"><p>5,57</p></td>      <td rowspan="1" colspan="1"><p>3,91</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="5">Tabela 2B (NR)</td></tr>
+<tr><td></td><td colspan="3">NONMHC</td><td>NMOGA22</td></tr>
+<tr><td></td><td>Gasool A22</td><td>Gasool A11H50</td><td>EHR</td><td>Gasool A22</td></tr>
+<tr><td>Máxima reatividade<br>(g de O3/g composto orgânico)</td><td>3,69</td><td>4,63</td><td>5,57</td><td>3,91</td></tr>
+</table>
 
 **Art. 2º** Esta Instrução Normativa entra em vigor em 31 de dezembro de 2021.
 

@@ -31,4 +31,14 @@ Diretor-GeralEm Exercício
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>TAF</p></td><td><p>CNPJ</p></td></tr><tr><td><p>AURORA TRANSPORTES E TURISMO LTDA</p></td><td><p>42.6075</p></td><td><p>10.324.001/0001-45</p></td></tr><tr><td><p>CARAVAGGIO TRANSPORTE E TURISMO LTDA-ME</p></td><td><p>42.7160</p></td><td><p>13.392.545/0001-32</p></td></tr><tr><td><p>F R V TRASNPORTES EIRELI-ME</p></td><td><p>31.1481</p></td><td><p>25.533.859/0001-97</p></td></tr><tr><td><p>KYOODAI JCCC TRANSPORTES, FRETAMENTO E LOCAÇÃO LTDA</p></td><td><p>35.2335</p></td><td><p>09.011.161/0001-55</p></td></tr><tr><td><p>LUMA TURISMO E VIAGENS LTDA</p></td><td><p>31.0435</p></td><td><p>01.528.055/0001-31</p></td></tr><tr><td><p>PHP TRANSPORTES LTDA-ME</p></td><td><p>41.8749</p></td><td><p>10.014.409/0001-10</p></td></tr><tr><td><p>REALIDADE TRANSPORTE E TURISMO LTDA</p></td><td><p>35.1882</p></td><td><p>69.224.434/0001-71</p></td></tr><tr><td><p>S. AMORIM DOS SANTOSLOCAÇÃO E TURISMO EIRELI</p></td><td><p>21.8604</p></td><td><p>00.968.345/0001-33</p></td></tr><tr><td><p>TRANSPORTE COLETIVO DUARTE LTDA</p></td><td><p>52.6802</p></td><td><p>02.851.400/0001-36</p></td></tr></table>
+| RAZÃO SOCIAL | TAF | CNPJ |
+| --- | --- | --- |
+| AURORA TRANSPORTES E TURISMO LTDA | 42.6075 | 10.324.001/0001-45 |
+| CARAVAGGIO TRANSPORTE E TURISMO LTDA-ME | 42.7160 | 13.392.545/0001-32 |
+| F R V TRASNPORTES EIRELI-ME | 31.1481 | 25.533.859/0001-97 |
+| KYOODAI JCCC TRANSPORTES, FRETAMENTO E LOCAÇÃO LTDA | 35.2335 | 09.011.161/0001-55 |
+| LUMA TURISMO E VIAGENS LTDA | 31.0435 | 01.528.055/0001-31 |
+| PHP TRANSPORTES LTDA-ME | 41.8749 | 10.014.409/0001-10 |
+| REALIDADE TRANSPORTE E TURISMO LTDA | 35.1882 | 69.224.434/0001-71 |
+| S. AMORIM DOS SANTOSLOCAÇÃO E TURISMO EIRELI | 21.8604 | 00.968.345/0001-33 |
+| TRANSPORTE COLETIVO DUARTE LTDA | 52.6802 | 02.851.400/0001-36 |

@@ -31,7 +31,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Esp�
 
 ESPÍRITO SANTO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>ORTELAN CAFÉ COMÉRCIO EXPORTAÇÃO E IMPORTAÇÃO LTDA</p> </td> <td> <p>20.777.824/0001-80</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 58 | ORTELAN CAFÉ COMÉRCIO EXPORTAÇÃO E IMPORTAÇÃO LTDA | 20.777.824/0001-80 |
 
 ”.
 

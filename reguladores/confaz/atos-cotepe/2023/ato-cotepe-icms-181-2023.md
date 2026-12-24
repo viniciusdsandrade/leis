@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda e Planejamento do
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>SP</p> </td> <td> <p>01.128.316/0001-26</p> </td> <td> <p>688.133.753.110</p> </td> <td> <p>CONE – INDÚSTRIA, COMÉRCIO E MANUTENÇÕES LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>18</td><td>SP</td><td>01.128.316/0001-26</td><td>688.133.753.110</td><td>CONE – INDÚSTRIA, COMÉRCIO E MANUTENÇÕES LTDA</td></tr>
+</table>
 
 ”.
 

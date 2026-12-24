@@ -29,4 +29,13 @@ CLAUDIO SECCHIN
 
 Modelos de Registradores Eletrônicos de Ponto
 
-<table><tr></tr><tr><td><p>Número de Registro MTE</p></td><td><p>Modelo</p></td></tr><tr><td><p>506</p></td><td><p>MD EVO II A</p></td></tr><tr><td><p>507</p></td><td><p>MD EVO II B</p></td></tr><tr><td><p>508</p></td><td><p>MD EVO II C</p></td></tr><tr><td><p>509</p></td><td><p>MD EVO II D</p></td></tr><tr><td><p>510</p></td><td><p>MD EVO II E</p></td></tr><tr><td><p>511</p></td><td><p>MD EVO II F</p></td></tr><tr><td><p>512</p></td><td><p>MD EVO II G</p></td></tr><tr><td><p>513</p></td><td><p>MD EVO II H</p></td></tr></table>
+| Número de Registro MTE | Modelo |
+| --- | --- |
+| 506 | MD EVO II A |
+| 507 | MD EVO II B |
+| 508 | MD EVO II C |
+| 509 | MD EVO II D |
+| 510 | MD EVO II E |
+| 511 | MD EVO II F |
+| 512 | MD EVO II G |
+| 513 | MD EVO II H |

@@ -39,4 +39,8 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>TAR</p></td><td><p>CNPJ</p></td></tr><tr><td><p>THS TRANSPORTES EIRELI</p></td><td><p>306</p></td><td><p>23.495.281/0001-04</p></td></tr><tr><td><p>TRANSPORTES E TURISMO ESTRELA DE RONDONIA SERVIÇO DE TRANSPORTES DE PASSAGEIRO EIRELI</p></td><td><p>307</p></td><td><p>01.557.408/0001-21</p></td></tr><tr><td><p>ALMEIDA E SANTOS TRANSPORTE E TURISMO LTDA</p></td><td><p>308</p></td><td><p>10.647.838/0001-25</p></td></tr></table>
+| RAZÃO SOCIAL | TAR | CNPJ |
+| --- | --- | --- |
+| THS TRANSPORTES EIRELI | 306 | 23.495.281/0001-04 |
+| TRANSPORTES E TURISMO ESTRELA DE RONDONIA SERVIÇO DE TRANSPORTES DE PASSAGEIRO EIRELI | 307 | 01.557.408/0001-21 |
+| ALMEIDA E SANTOS TRANSPORTE E TURISMO LTDA | 308 | 10.647.838/0001-25 |

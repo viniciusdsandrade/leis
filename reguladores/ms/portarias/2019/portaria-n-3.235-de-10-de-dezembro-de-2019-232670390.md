@@ -53,22 +53,1186 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXOS
 
-<table><tr></tr><tr><td><p>ANEXO I</p></td></tr><tr><td><p>UF</p></td><td><p>Resolução CIB</p></td></tr><tr><td><p>GO</p></td><td><p>Resolução nº 214, de 14 de novembro de 2019</p></td></tr><tr><td><p>MT</p></td><td><p>Resolução nº 91, de 07 de novembro de 2019</p></td></tr><tr><td><p>PA</p></td><td><p>Resolução nº 125, de 18 de novembro de 2019</p></td></tr><tr><td><p>RN</p></td><td><p>Resolução nº 1607, de 16 de outubro de 2019</p></td></tr><tr><td><p>SC</p></td><td><p>Resolução nº 235, de 21 de novembro de 2019</p></td></tr><tr><td><p>TO</p></td><td><p>Resolução n 137, de 12 de novembro de 2019</p></td></tr><tr><td><p>ANEXO II</p></td></tr><tr><td><p>UF</p></td><td><p>CÓD. IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>PFVS ANUAL (R$)</p></td></tr><tr><td><p>GO</p></td><td><p>520000</p></td><td><p>SES/GO</p></td><td><p>5.826.985,17</p></td></tr><tr><td><p>GO</p></td><td><p>520005</p></td><td><p>Abadia de Goiás</p></td><td><p>36.535,74</p></td></tr><tr><td><p>GO</p></td><td><p>520010</p></td><td><p>Abadiânia</p></td><td><p>61.078,30</p></td></tr><tr><td><p>GO</p></td><td><p>520013</p></td><td><p>Acreúna</p></td><td><p>71.410,43</p></td></tr><tr><td><p>GO</p></td><td><p>520015</p></td><td><p>Adelândia</p></td><td><p>10.337,87</p></td></tr><tr><td><p>GO</p></td><td><p>520017</p></td><td><p>Água Fria de Goiás</p></td><td><p>19.881,24</p></td></tr><tr><td><p>GO</p></td><td><p>520020</p></td><td><p>Água Limpa</p></td><td><p>8.469,26</p></td></tr><tr><td><p>GO</p></td><td><p>520025</p></td><td><p>Águas Lindas de Goiás</p></td><td><p>615.197,85</p></td></tr><tr><td><p>GO</p></td><td><p>520030</p></td><td><p>Alexânia</p></td><td><p>86.102,65</p></td></tr><tr><td><p>GO</p></td><td><p>520050</p></td><td><p>Aloândia</p></td><td><p>8.794,78</p></td></tr><tr><td><p>GO</p></td><td><p>520055</p></td><td><p>Alto Horizonte</p></td><td><p>20.416,47</p></td></tr><tr><td><p>GO</p></td><td><p>520060</p></td><td><p>Alto Paraíso de Goiás</p></td><td><p>25.831,37</p></td></tr><tr><td><p>GO</p></td><td><p>520080</p></td><td><p>Alvorada do Norte</p></td><td><p>29.371,40</p></td></tr><tr><td><p>GO</p></td><td><p>520082</p></td><td><p>Amaralina</p></td><td><p>14.062,57</p></td></tr><tr><td><p>GO</p></td><td><p>520085</p></td><td><p>Americano do Brasil</p></td><td><p>21.148,89</p></td></tr><tr><td><p>GO</p></td><td><p>520090</p></td><td><p>Amorinópolis</p></td><td><p>40.359,35</p></td></tr><tr><td><p>GO</p></td><td><p>520110</p></td><td><p>Anápolis</p></td><td><p>1.728.507,01</p></td></tr><tr><td><p>GO</p></td><td><p>520120</p></td><td><p>Anhanguera</p></td><td><p>5.836,93</p></td></tr><tr><td><p>GO</p></td><td><p>520130</p></td><td><p>Anicuns</p></td><td><p>70.377,53</p></td></tr><tr><td><p>GO</p></td><td><p>520140</p></td><td><p>Aparecida de Goiânia</p></td><td><p>2.298.827,82</p></td></tr><tr><td><p>GO</p></td><td><p>520145</p></td><td><p>Aparecida do Rio Doce</p></td><td><p>10.190,76</p></td></tr><tr><td><p>GO</p></td><td><p>520150</p></td><td><p>Aporé</p></td><td><p>15.280,14</p></td></tr><tr><td><p>GO</p></td><td><p>520160</p></td><td><p>Araçu</p></td><td><p>13.990,58</p></td></tr><tr><td><p>GO</p></td><td><p>520170</p></td><td><p>Aragarças</p></td><td><p>64.549,47</p></td></tr><tr><td><p>GO</p></td><td><p>520180</p></td><td><p>Aragoiânia</p></td><td><p>43.032,60</p></td></tr><tr><td><p>GO</p></td><td><p>520215</p></td><td><p>Araguapaz</p></td><td><p>26.920,61</p></td></tr><tr><td><p>GO</p></td><td><p>520235</p></td><td><p>Arenópolis</p></td><td><p>11.567,96</p></td></tr><tr><td><p>GO</p></td><td><p>520250</p></td><td><p>Aruanã</p></td><td><p>30.914,49</p></td></tr><tr><td><p>GO</p></td><td><p>520260</p></td><td><p>Aurilândia</p></td><td><p>42.506,89</p></td></tr><tr><td><p>GO</p></td><td><p>520280</p></td><td><p>Avelinópolis</p></td><td><p>10.118,77</p></td></tr><tr><td><p>GO</p></td><td><p>520310</p></td><td><p>Baliza</p></td><td><p>16.951,56</p></td></tr><tr><td><p>GO</p></td><td><p>520320</p></td><td><p>Barro Alto</p></td><td><p>34.974,10</p></td></tr><tr><td><p>GO</p></td><td><p>520330</p></td><td><p>Bela Vista de Goiás</p></td><td><p>121.215,93</p></td></tr><tr><td><p>GO</p></td><td><p>520340</p></td><td><p>Bom Jardim de Goiás</p></td><td><p>30.157,03</p></td></tr><tr><td><p>GO</p></td><td><p>520350</p></td><td><p>Bom Jesus de Goiás</p></td><td><p>77.426,29</p></td></tr><tr><td><p>GO</p></td><td><p>520355</p></td><td><p>Bonfinópolis</p></td><td><p>40.059,39</p></td></tr><tr><td><p>GO</p></td><td><p>520357</p></td><td><p>Bonópolis</p></td><td><p>64.656,61</p></td></tr><tr><td><p>GO</p></td><td><p>520360</p></td><td><p>Brazabrantes</p></td><td><p>17.341,23</p></td></tr><tr><td><p>GO</p></td><td><p>520380</p></td><td><p>Britânia</p></td><td><p>20.519,76</p></td></tr><tr><td><p>GO</p></td><td><p>520390</p></td><td><p>Buriti Alegre</p></td><td><p>32.157,10</p></td></tr><tr><td><p>GO</p></td><td><p>520393</p></td><td><p>Buriti de Goiás</p></td><td><p>10.397,34</p></td></tr><tr><td><p>GO</p></td><td><p>520396</p></td><td><p>Buritinópolis</p></td><td><p>12.920,12</p></td></tr><tr><td><p>GO</p></td><td><p>520400</p></td><td><p>Cabeceiras</p></td><td><p>27.149,10</p></td></tr><tr><td><p>GO</p></td><td><p>520410</p></td><td><p>Cachoeira Alta</p></td><td><p>39.878,81</p></td></tr><tr><td><p>GO</p></td><td><p>520420</p></td><td><p>Cachoeira de Goiás</p></td><td><p>6.738,37</p></td></tr><tr><td><p>GO</p></td><td><p>520425</p></td><td><p>Cachoeira Dourada</p></td><td><p>28.463,70</p></td></tr><tr><td><p>GO</p></td><td><p>520430</p></td><td><p>Caçu</p></td><td><p>50.160,86</p></td></tr><tr><td><p>GO</p></td><td><p>520440</p></td><td><p>Caiapônia</p></td><td><p>60.233,20</p></td></tr><tr><td><p>GO</p></td><td><p>520450</p></td><td><p>Caldas Novas</p></td><td><p>688.049,55</p></td></tr><tr><td><p>GO</p></td><td><p>520455</p></td><td><p>Caldazinha</p></td><td><p>17.754,06</p></td></tr><tr><td><p>GO</p></td><td><p>520460</p></td><td><p>Campestre de Goiás</p></td><td><p>13.649,41</p></td></tr><tr><td><p>GO</p></td><td><p>520465</p></td><td><p>Campinaçu</p></td><td><p>14.018,75</p></td></tr><tr><td><p>GO</p></td><td><p>520470</p></td><td><p>Campinorte</p></td><td><p>40.877,28</p></td></tr><tr><td><p>GO</p></td><td><p>520480</p></td><td><p>Campo Alegre de Goiás</p></td><td><p>24.688,92</p></td></tr><tr><td><p>GO</p></td><td><p>520485</p></td><td><p>Campo Limpo de Goiás</p></td><td><p>25.302,40</p></td></tr><tr><td><p>GO</p></td><td><p>520490</p></td><td><p>Campos Belos</p></td><td><p>64.242,73</p></td></tr><tr><td><p>GO</p></td><td><p>520495</p></td><td><p>Campos Verdes</p></td><td><p>12.951,42</p></td></tr><tr><td><p>GO</p></td><td><p>520500</p></td><td><p>Carmo do Rio Verde</p></td><td><p>33.180,61</p></td></tr><tr><td><p>GO</p></td><td><p>520505</p></td><td><p>Castelândia</p></td><td><p>13.611,85</p></td></tr><tr><td><p>GO</p></td><td><p>520510</p></td><td><p>Catalão</p></td><td><p>322.802,64</p></td></tr><tr><td><p>GO</p></td><td><p>520520</p></td><td><p>Caturaí</p></td><td><p>23.333,52</p></td></tr><tr><td><p>GO</p></td><td><p>520530</p></td><td><p>Cavalcante</p></td><td><p>33.077,32</p></td></tr><tr><td><p>GO</p></td><td><p>520540</p></td><td><p>Ceres</p></td><td><p>491.657,70</p></td></tr><tr><td><p>GO</p></td><td><p>520545</p></td><td><p>Cezarina</p></td><td><p>28.560,73</p></td></tr><tr><td><p>GO</p></td><td><p>520547</p></td><td><p>Chapadão do Céu</p></td><td><p>93.170,30</p></td></tr><tr><td><p>GO</p></td><td><p>520549</p></td><td><p>Cidade Ocidental</p></td><td><p>211.324,56</p></td></tr><tr><td><p>GO</p></td><td><p>520551</p></td><td><p>Cocalzinho de Goiás</p></td><td><p>63.607,34</p></td></tr><tr><td><p>GO</p></td><td><p>520552</p></td><td><p>Colinas do Sul</p></td><td><p>61.403,47</p></td></tr><tr><td><p>GO</p></td><td><p>520570</p></td><td><p>Córrego do Ouro</p></td><td><p>10.181,37</p></td></tr><tr><td><p>GO</p></td><td><p>520580</p></td><td><p>Corumbá de Goiás</p></td><td><p>37.011,73</p></td></tr><tr><td><p>GO</p></td><td><p>520590</p></td><td><p>Corumbaíba</p></td><td><p>31.521,71</p></td></tr><tr><td><p>GO</p></td><td><p>520620</p></td><td><p>Cristalina</p></td><td><p>175.548,66</p></td></tr><tr><td><p>GO</p></td><td><p>520630</p></td><td><p>Cristianópolis</p></td><td><p>11.793,32</p></td></tr><tr><td><p>GO</p></td><td><p>520640</p></td><td><p>Crixás</p></td><td><p>55.187,64</p></td></tr><tr><td><p>GO</p></td><td><p>520650</p></td><td><p>Cromínia</p></td><td><p>13.599,33</p></td></tr><tr><td><p>GO</p></td><td><p>520660</p></td><td><p>Cumari</p></td><td><p>11.624,30</p></td></tr><tr><td><p>GO</p></td><td><p>520670</p></td><td><p>Damianópolis</p></td><td><p>12.920,12</p></td></tr><tr><td><p>GO</p></td><td><p>520680</p></td><td><p>Damolândia</p></td><td><p>37.035,66</p></td></tr><tr><td><p>GO</p></td><td><p>520690</p></td><td><p>Davinópolis</p></td><td><p>8.988,84</p></td></tr><tr><td><p>GO</p></td><td><p>520710</p></td><td><p>Diorama</p></td><td><p>45.080,22</p></td></tr></table>
+| ANEXO I |  |  |  |
+| --- | --- | --- | --- |
+| UF | Resolução CIB |  |  |
+| GO | Resolução nº 214, de 14 de novembro de 2019 |  |  |
+| MT | Resolução nº 91, de 07 de novembro de 2019 |  |  |
+| PA | Resolução nº 125, de 18 de novembro de 2019 |  |  |
+| RN | Resolução nº 1607, de 16 de outubro de 2019 |  |  |
+| SC | Resolução nº 235, de 21 de novembro de 2019 |  |  |
+| TO | Resolução n 137, de 12 de novembro de 2019 |  |  |
+| ANEXO II |  |  |  |
+| UF | CÓD. IBGE | ENTE FEDERATIVO | PFVS ANUAL (R$) |
+| GO | 520000 | SES/GO | 5.826.985,17 |
+| GO | 520005 | Abadia de Goiás | 36.535,74 |
+| GO | 520010 | Abadiânia | 61.078,30 |
+| GO | 520013 | Acreúna | 71.410,43 |
+| GO | 520015 | Adelândia | 10.337,87 |
+| GO | 520017 | Água Fria de Goiás | 19.881,24 |
+| GO | 520020 | Água Limpa | 8.469,26 |
+| GO | 520025 | Águas Lindas de Goiás | 615.197,85 |
+| GO | 520030 | Alexânia | 86.102,65 |
+| GO | 520050 | Aloândia | 8.794,78 |
+| GO | 520055 | Alto Horizonte | 20.416,47 |
+| GO | 520060 | Alto Paraíso de Goiás | 25.831,37 |
+| GO | 520080 | Alvorada do Norte | 29.371,40 |
+| GO | 520082 | Amaralina | 14.062,57 |
+| GO | 520085 | Americano do Brasil | 21.148,89 |
+| GO | 520090 | Amorinópolis | 40.359,35 |
+| GO | 520110 | Anápolis | 1.728.507,01 |
+| GO | 520120 | Anhanguera | 5.836,93 |
+| GO | 520130 | Anicuns | 70.377,53 |
+| GO | 520140 | Aparecida de Goiânia | 2.298.827,82 |
+| GO | 520145 | Aparecida do Rio Doce | 10.190,76 |
+| GO | 520150 | Aporé | 15.280,14 |
+| GO | 520160 | Araçu | 13.990,58 |
+| GO | 520170 | Aragarças | 64.549,47 |
+| GO | 520180 | Aragoiânia | 43.032,60 |
+| GO | 520215 | Araguapaz | 26.920,61 |
+| GO | 520235 | Arenópolis | 11.567,96 |
+| GO | 520250 | Aruanã | 30.914,49 |
+| GO | 520260 | Aurilândia | 42.506,89 |
+| GO | 520280 | Avelinópolis | 10.118,77 |
+| GO | 520310 | Baliza | 16.951,56 |
+| GO | 520320 | Barro Alto | 34.974,10 |
+| GO | 520330 | Bela Vista de Goiás | 121.215,93 |
+| GO | 520340 | Bom Jardim de Goiás | 30.157,03 |
+| GO | 520350 | Bom Jesus de Goiás | 77.426,29 |
+| GO | 520355 | Bonfinópolis | 40.059,39 |
+| GO | 520357 | Bonópolis | 64.656,61 |
+| GO | 520360 | Brazabrantes | 17.341,23 |
+| GO | 520380 | Britânia | 20.519,76 |
+| GO | 520390 | Buriti Alegre | 32.157,10 |
+| GO | 520393 | Buriti de Goiás | 10.397,34 |
+| GO | 520396 | Buritinópolis | 12.920,12 |
+| GO | 520400 | Cabeceiras | 27.149,10 |
+| GO | 520410 | Cachoeira Alta | 39.878,81 |
+| GO | 520420 | Cachoeira de Goiás | 6.738,37 |
+| GO | 520425 | Cachoeira Dourada | 28.463,70 |
+| GO | 520430 | Caçu | 50.160,86 |
+| GO | 520440 | Caiapônia | 60.233,20 |
+| GO | 520450 | Caldas Novas | 688.049,55 |
+| GO | 520455 | Caldazinha | 17.754,06 |
+| GO | 520460 | Campestre de Goiás | 13.649,41 |
+| GO | 520465 | Campinaçu | 14.018,75 |
+| GO | 520470 | Campinorte | 40.877,28 |
+| GO | 520480 | Campo Alegre de Goiás | 24.688,92 |
+| GO | 520485 | Campo Limpo de Goiás | 25.302,40 |
+| GO | 520490 | Campos Belos | 64.242,73 |
+| GO | 520495 | Campos Verdes | 12.951,42 |
+| GO | 520500 | Carmo do Rio Verde | 33.180,61 |
+| GO | 520505 | Castelândia | 13.611,85 |
+| GO | 520510 | Catalão | 322.802,64 |
+| GO | 520520 | Caturaí | 23.333,52 |
+| GO | 520530 | Cavalcante | 33.077,32 |
+| GO | 520540 | Ceres | 491.657,70 |
+| GO | 520545 | Cezarina | 28.560,73 |
+| GO | 520547 | Chapadão do Céu | 93.170,30 |
+| GO | 520549 | Cidade Ocidental | 211.324,56 |
+| GO | 520551 | Cocalzinho de Goiás | 63.607,34 |
+| GO | 520552 | Colinas do Sul | 61.403,47 |
+| GO | 520570 | Córrego do Ouro | 10.181,37 |
+| GO | 520580 | Corumbá de Goiás | 37.011,73 |
+| GO | 520590 | Corumbaíba | 31.521,71 |
+| GO | 520620 | Cristalina | 175.548,66 |
+| GO | 520630 | Cristianópolis | 11.793,32 |
+| GO | 520640 | Crixás | 55.187,64 |
+| GO | 520650 | Cromínia | 13.599,33 |
+| GO | 520660 | Cumari | 11.624,30 |
+| GO | 520670 | Damianópolis | 12.920,12 |
+| GO | 520680 | Damolândia | 37.035,66 |
+| GO | 520690 | Davinópolis | 8.988,84 |
+| GO | 520710 | Diorama | 45.080,22 |
 
-<table><tr></tr><tr><td><p>GO</p></td><td><p>520725</p></td><td><p>Doverlândia</p><p>26.570,05</p></td></tr><tr><td><p>GO</p></td><td><p>520735</p></td><td><p>Edealina</p><p>14.234,72</p></td></tr><tr><td><p>GO</p></td><td><p>520740</p></td><td><p>Edéia</p><p>40.595,58</p></td></tr><tr><td><p>GO</p></td><td><p>520750</p></td><td><p>Estrela do Norte</p><p>12.888,82</p></td></tr><tr><td><p>GO</p></td><td><p>520753</p></td><td><p>Faina</p><p>24.056,66</p></td></tr><tr><td><p>GO</p></td><td><p>520760</p></td><td><p>Fazenda Nova</p><p>62.672,41</p></td></tr><tr><td><p>GO</p></td><td><p>520780</p></td><td><p>Firminópolis</p><p>42.761,54</p></td></tr><tr><td><p>GO</p></td><td><p>520790</p></td><td><p>Flores de Goiás</p><p>49.609,98</p></td></tr><tr><td><p>GO</p></td><td><p>520800</p></td><td><p>Formosa</p><p>784.732,12</p></td></tr><tr><td><p>GO</p></td><td><p>520810</p></td><td><p>Formoso</p><p>16.782,54</p></td></tr><tr><td><p>GO</p></td><td><p>520815</p></td><td><p>Gameleira de Goiás</p><p>14.134,56</p></td></tr><tr><td><p>GO</p></td><td><p>520830</p></td><td><p>Divinópolis de Goiás</p><p>17.946,90</p></td></tr><tr><td><p>GO</p></td><td><p>520840</p></td><td><p>Goianápolis</p><p>50.146,62</p></td></tr><tr><td><p>GO</p></td><td><p>520850</p></td><td><p>Goiandira</p><p>19.856,20</p></td></tr><tr><td><p>GO</p></td><td><p>520860</p></td><td><p>Goianésia</p><p>213.609,46</p></td></tr><tr><td><p>GO</p></td><td><p>520870</p></td><td><p>Goiânia</p><p>7.003.970,40</p></td></tr><tr><td><p>GO</p></td><td><p>520880</p></td><td><p>Goianira</p><p>173.987,28</p></td></tr><tr><td><p>GO</p></td><td><p>520890</p></td><td><p>Goiás</p><p>77.754,94</p></td></tr><tr><td><p>GO</p></td><td><p>520910</p></td><td><p>Goiatuba</p><p>109.709,11</p></td></tr><tr><td><p>GO</p></td><td><p>520915</p></td><td><p>Gouvelândia</p><p>20.015,83</p></td></tr><tr><td><p>GO</p></td><td><p>520920</p></td><td><p>Guapó</p><p>62.702,49</p></td></tr><tr><td><p>GO</p></td><td><p>520929</p></td><td><p>Guaraíta</p><p>49.794,97</p></td></tr><tr><td><p>GO</p></td><td><p>520940</p></td><td><p>Guarani de Goiás</p><p>15.286,40</p></td></tr><tr><td><p>GO</p></td><td><p>520945</p></td><td><p>Guarinos</p><p>8.735,31</p></td></tr><tr><td><p>GO</p></td><td><p>520960</p></td><td><p>Heitoraí</p><p>14.071,96</p></td></tr><tr><td><p>GO</p></td><td><p>520970</p></td><td><p>Hidrolândia</p><p>87.680,79</p></td></tr><tr><td><p>GO</p></td><td><p>520980</p></td><td><p>Hidrolina</p><p>43.153,27</p></td></tr><tr><td><p>GO</p></td><td><p>520990</p></td><td><p>Iaciara</p><p>45.115,30</p></td></tr><tr><td><p>GO</p></td><td><p>520993</p></td><td><p>Inaciolândia</p><p>21.555,79</p></td></tr><tr><td><p>GO</p></td><td><p>520995</p></td><td><p>Indiara</p><p>49.929,24</p></td></tr><tr><td><p>GO</p></td><td><p>521000</p></td><td><p>Inhumas</p><p>220.449,42</p></td></tr><tr><td><p>GO</p></td><td><p>521010</p></td><td><p>Ipameri</p><p>86.030,66</p></td></tr><tr><td><p>GO</p></td><td><p>521015</p></td><td><p>Ipiranga de Goiás</p><p>11.539,79</p></td></tr><tr><td><p>GO</p></td><td><p>521020</p></td><td><p>Iporá</p><p>103.230,01</p></td></tr><tr><td><p>GO</p></td><td><p>521030</p></td><td><p>Israelândia</p><p>42.488,22</p></td></tr><tr><td><p>GO</p></td><td><p>521040</p></td><td><p>Itaberaí</p><p>130.241,91</p></td></tr><tr><td><p>GO</p></td><td><p>521056</p></td><td><p>Itaguari</p><p>17.117,45</p></td></tr><tr><td><p>GO</p></td><td><p>521060</p></td><td><p>Itaguaru</p><p>19.389,83</p></td></tr><tr><td><p>GO</p></td><td><p>521080</p></td><td><p>Itajá</p><p>17.574,43</p></td></tr><tr><td><p>GO</p></td><td><p>521090</p></td><td><p>Itapaci</p><p>70.205,38</p></td></tr><tr><td><p>GO</p></td><td><p>521100</p></td><td><p>Itapirapuã</p><p>22.069,11</p></td></tr><tr><td><p>GO</p></td><td><p>521120</p></td><td><p>Itapuranga</p><p>85.526,73</p></td></tr><tr><td><p>GO</p></td><td><p>521130</p></td><td><p>Itarumã</p><p>24.216,29</p></td></tr><tr><td><p>GO</p></td><td><p>521140</p></td><td><p>Itauçu</p><p>30.542,02</p></td></tr><tr><td><p>GO</p></td><td><p>521150</p></td><td><p>Itumbiara</p><p>323.178,24</p></td></tr><tr><td><p>GO</p></td><td><p>521160</p></td><td><p>Ivolândia</p><p>10.306,57</p></td></tr><tr><td><p>GO</p></td><td><p>521170</p></td><td><p>Jandaia</p><p>21.887,57</p></td></tr><tr><td><p>GO</p></td><td><p>521180</p></td><td><p>Jaraguá</p><p>153.228,63</p></td></tr><tr><td><p>GO</p></td><td><p>521190</p></td><td><p>Jataí</p><p>333.453,19</p></td></tr><tr><td><p>GO</p></td><td><p>521200</p></td><td><p>Jaupaci</p><p>44.950,34</p></td></tr><tr><td><p>GO</p></td><td><p>521205</p></td><td><p>Jesúpolis</p><p>10.062,43</p></td></tr><tr><td><p>GO</p></td><td><p>521210</p></td><td><p>Joviânia</p><p>25.687,39</p></td></tr><tr><td><p>GO</p></td><td><p>521220</p></td><td><p>Jussara</p><p>62.530,62</p></td></tr><tr><td><p>GO</p></td><td><p>521225</p></td><td><p>Lagoa Santa</p><p>6.976,25</p></td></tr><tr><td><p>GO</p></td><td><p>521230</p></td><td><p>Leopoldo de Bulhões</p><p>26.642,04</p></td></tr><tr><td><p>GO</p></td><td><p>521250</p></td><td><p>Luziânia</p><p>1.167.107,50</p></td></tr><tr><td><p>GO</p></td><td><p>521260</p></td><td><p>Mairipotaba</p><p>9.924,71</p></td></tr><tr><td><p>GO</p></td><td><p>521270</p></td><td><p>Mambaí</p><p>28.200,78</p></td></tr><tr><td><p>GO</p></td><td><p>521280</p></td><td><p>Mara Rosa</p><p>34.326,19</p></td></tr><tr><td><p>GO</p></td><td><p>521290</p></td><td><p>Marzagão</p><p>40.985,04</p></td></tr><tr><td><p>GO</p></td><td><p>521295</p></td><td><p>Matrinchã</p><p>16.366,25</p></td></tr><tr><td><p>GO</p></td><td><p>521300</p></td><td><p>Maurilândia</p><p>44.188,82</p></td></tr><tr><td><p>GO</p></td><td><p>521305</p></td><td><p>Mimoso de Goiás</p><p>10.769,81</p></td></tr><tr><td><p>GO</p></td><td><p>521308</p></td><td><p>Minaçu</p><p>98.391,03</p></td></tr><tr><td><p>GO</p></td><td><p>521310</p></td><td><p>Mineiros</p><p>198.720,05</p></td></tr><tr><td><p>GO</p></td><td><p>521340</p></td><td><p>Moiporá</p><p>7.527,13</p></td></tr><tr><td><p>GO</p></td><td><p>521350</p></td><td><p>Monte Alegre de Goiás</p><p>28.804,87</p></td></tr><tr><td><p>GO</p></td><td><p>521370</p></td><td><p>Montes Claros de Goiás</p><p>28.091,23</p></td></tr><tr><td><p>GO</p></td><td><p>521375</p></td><td><p>Montividiu</p><p>41.644,13</p></td></tr><tr><td><p>GO</p></td><td><p>521377</p></td><td><p>Montividiu do Norte</p><p>64.906,99</p></td></tr><tr><td><p>GO</p></td><td><p>521380</p></td><td><p>Morrinhos</p><p>144.358,21</p></td></tr><tr><td><p>GO</p></td><td><p>521385</p></td><td><p>Morro Agudo de Goiás</p><p>9.671,18</p></td></tr><tr><td><p>GO</p></td><td><p>521390</p></td><td><p>Mossâmedes</p><p>17.023,55</p></td></tr><tr><td><p>GO</p></td><td><p>521400</p></td><td><p>Mozarlândia</p><p>49.653,80</p></td></tr><tr><td><p>GO</p></td><td><p>521405</p></td><td><p>Mundo Novo</p><p>20.031,48</p></td></tr><tr><td><p>GO</p></td><td><p>521410</p></td><td><p>Mutunópolis</p><p>14.538,33</p></td></tr><tr><td><p>GO</p></td><td><p>521440</p></td><td><p>Nazário</p><p>30.013,05</p></td></tr><tr><td><p>GO</p></td><td><p>521450</p></td><td><p>Nerópolis</p><p>120.202,62</p></td></tr><tr><td><p>GO</p></td><td><p>521460</p></td><td><p>Niquelândia</p><p>146.020,24</p></td></tr><tr><td><p>GO</p></td><td><p>521470</p></td><td><p>Nova América</p><p>9.740,04</p></td></tr><tr><td><p>GO</p></td><td><p>521480</p></td><td><p>Nova Aurora</p><p>9.217,33</p></td></tr><tr><td><p>GO</p></td><td><p>521483</p></td><td><p>Nova Crixás</p><p>42.407,85</p></td></tr><tr><td><p>GO</p></td><td><p>521486</p></td><td><p>Nova Glória</p><p>28.983,28</p></td></tr><tr><td><p>GO</p></td><td><p>521487</p></td><td><p>Nova Iguaçu de Goiás</p><p>11.580,48</p></td></tr><tr><td><p>GO</p></td><td><p>521490</p></td><td><p>Nova Roma</p><p>13.070,36</p></td></tr><tr><td><p>GO</p></td><td><p>521500</p></td><td><p>Nova Veneza</p><p>41.464,68</p></td></tr><tr><td><p>GO</p></td><td><p>521520</p></td><td><p>Novo Brasil</p><p>12.460,01</p></td></tr><tr><td><p>GO</p></td><td><p>521523</p></td><td><p>Novo Gama</p><p>346.913,03</p></td></tr><tr><td><p>GO</p></td><td><p>521525</p></td><td><p>Novo Planalto</p><p>16.043,86</p></td></tr><tr><td><p>GO</p></td><td><p>521530</p></td><td><p>Orizona</p><p>50.739,91</p></td></tr><tr><td><p>GO</p></td><td><p>521540</p></td><td><p>Ouro Verde de Goiás</p><p>14.741,78</p></td></tr><tr><td><p>GO</p></td><td><p>521550</p></td><td><p>Ouvidor</p><p>22.156,75</p></td></tr><tr><td><p>GO</p></td><td><p>521560</p></td><td><p>Padre Bernardo</p><p>102.935,79</p></td></tr><tr><td><p>GO</p></td><td><p>521565</p></td><td><p>Palestina de Goiás</p><p>13.311,37</p></td></tr><tr><td><p>GO</p></td><td><p>521570</p></td><td><p>Palmeiras de Goiás</p><p>87.774,07</p></td></tr><tr><td><p>GO</p></td><td><p>521580</p></td><td><p>Palmelo</p><p>9.899,67</p></td></tr><tr><td><p>GO</p></td><td><p>521590</p></td><td><p>Palminópolis</p><p>13.790,26</p></td></tr><tr><td><p>GO</p></td><td><p>521600</p></td><td><p>Panamá</p><p>10.801,11</p></td></tr><tr><td><p>GO</p></td><td><p>521630</p></td><td><p>Paranaiguara</p><p>33.359,02</p></td></tr><tr><td><p>GO</p></td><td><p>521640</p></td><td><p>Paraúna</p><p>37.434,28</p></td></tr><tr><td><p>GO</p></td><td><p>521645</p></td><td><p>Perolândia</p><p>12.125,10</p></td></tr><tr><td><p>GO</p></td><td><p>521680</p></td><td><p>Petrolina de Goiás</p><p>35.327,79</p></td></tr><tr><td><p>GO</p></td><td><p>521690</p></td><td><p>Pilar de Goiás</p><p>44.411,70</p></td></tr><tr><td><p>GO</p></td><td><p>521710</p></td><td><p>Piracanjuba</p><p>80.202,60</p></td></tr><tr><td><p>GO</p></td><td><p>521720</p></td><td><p>Piranhas</p><p>36.811,41</p></td></tr><tr><td><p>GO</p></td><td><p>521730</p></td><td><p>Pirenópolis</p><p>79.814,48</p></td></tr><tr><td><p>GO</p></td><td><p>521740</p></td><td><p>Pires do Rio</p><p>99.815,18</p></td></tr><tr><td><p>GO</p></td><td><p>521760</p></td><td><p>Planaltina</p><p>280.453,74</p></td></tr><tr><td><p>GO</p></td><td><p>521770</p></td><td><p>Pontalina</p><p>58.624,38</p></td></tr><tr><td><p>GO</p></td><td><p>521800</p></td><td><p>Porangatu</p><p>144.117,20</p></td></tr><tr><td><p>GO</p></td><td><p>521805</p></td><td><p>Porteirão</p><p>14.075,09</p></td></tr><tr><td><p>GO</p></td><td><p>521810</p></td><td><p>Portelândia</p><p>14.970,27</p></td></tr><tr><td><p>GO</p></td><td><p>521830</p></td><td><p>Posse</p><p>113.659,17</p></td></tr><tr><td><p>GO</p></td><td><p>521839</p></td><td><p>Professor Jamil</p><p>12.829,35</p></td></tr><tr><td><p>GO</p></td><td><p>521850</p></td><td><p>Quirinópolis</p><p>154.142,59</p></td></tr><tr><td><p>GO</p></td><td><p>521860</p></td><td><p>Rialma</p><p>36.855,23</p></td></tr><tr><td><p>GO</p></td><td><p>521870</p></td><td><p>Rianápolis</p><p>17.424,19</p></td></tr><tr><td><p>GO</p></td><td><p>521878</p></td><td><p>Rio Quente</p><p>15.183,11</p></td></tr><tr><td><p>GO</p></td><td><p>521880</p></td><td><p>Rio Verde</p><p>1.161.672,79</p></td></tr><tr><td><p>GO</p></td><td><p>521890</p></td><td><p>Rubiataba</p><p>64.893,77</p></td></tr><tr><td><p>GO</p></td><td><p>521900</p></td><td><p>Sanclerlândia</p><p>26.720,29</p></td></tr><tr><td><p>GO</p></td><td><p>521910</p></td><td><p>Santa Bárbara de Goiás</p><p>28.971,36</p></td></tr><tr><td><p>GO</p></td><td><p>521920</p></td><td><p>Santa Cruz de Goiás</p><p>11.852,79</p></td></tr><tr><td><p>GO</p></td><td><p>521925</p></td><td><p>Santa Fé de Goiás</p><p>57.704,15</p></td></tr></table>
+| GO | 520725 | Doverlândia<br>26.570,05 |
+| --- | --- | --- |
+| GO | 520735 | Edealina<br>14.234,72 |
+| GO | 520740 | Edéia<br>40.595,58 |
+| GO | 520750 | Estrela do Norte<br>12.888,82 |
+| GO | 520753 | Faina<br>24.056,66 |
+| GO | 520760 | Fazenda Nova<br>62.672,41 |
+| GO | 520780 | Firminópolis<br>42.761,54 |
+| GO | 520790 | Flores de Goiás<br>49.609,98 |
+| GO | 520800 | Formosa<br>784.732,12 |
+| GO | 520810 | Formoso<br>16.782,54 |
+| GO | 520815 | Gameleira de Goiás<br>14.134,56 |
+| GO | 520830 | Divinópolis de Goiás<br>17.946,90 |
+| GO | 520840 | Goianápolis<br>50.146,62 |
+| GO | 520850 | Goiandira<br>19.856,20 |
+| GO | 520860 | Goianésia<br>213.609,46 |
+| GO | 520870 | Goiânia<br>7.003.970,40 |
+| GO | 520880 | Goianira<br>173.987,28 |
+| GO | 520890 | Goiás<br>77.754,94 |
+| GO | 520910 | Goiatuba<br>109.709,11 |
+| GO | 520915 | Gouvelândia<br>20.015,83 |
+| GO | 520920 | Guapó<br>62.702,49 |
+| GO | 520929 | Guaraíta<br>49.794,97 |
+| GO | 520940 | Guarani de Goiás<br>15.286,40 |
+| GO | 520945 | Guarinos<br>8.735,31 |
+| GO | 520960 | Heitoraí<br>14.071,96 |
+| GO | 520970 | Hidrolândia<br>87.680,79 |
+| GO | 520980 | Hidrolina<br>43.153,27 |
+| GO | 520990 | Iaciara<br>45.115,30 |
+| GO | 520993 | Inaciolândia<br>21.555,79 |
+| GO | 520995 | Indiara<br>49.929,24 |
+| GO | 521000 | Inhumas<br>220.449,42 |
+| GO | 521010 | Ipameri<br>86.030,66 |
+| GO | 521015 | Ipiranga de Goiás<br>11.539,79 |
+| GO | 521020 | Iporá<br>103.230,01 |
+| GO | 521030 | Israelândia<br>42.488,22 |
+| GO | 521040 | Itaberaí<br>130.241,91 |
+| GO | 521056 | Itaguari<br>17.117,45 |
+| GO | 521060 | Itaguaru<br>19.389,83 |
+| GO | 521080 | Itajá<br>17.574,43 |
+| GO | 521090 | Itapaci<br>70.205,38 |
+| GO | 521100 | Itapirapuã<br>22.069,11 |
+| GO | 521120 | Itapuranga<br>85.526,73 |
+| GO | 521130 | Itarumã<br>24.216,29 |
+| GO | 521140 | Itauçu<br>30.542,02 |
+| GO | 521150 | Itumbiara<br>323.178,24 |
+| GO | 521160 | Ivolândia<br>10.306,57 |
+| GO | 521170 | Jandaia<br>21.887,57 |
+| GO | 521180 | Jaraguá<br>153.228,63 |
+| GO | 521190 | Jataí<br>333.453,19 |
+| GO | 521200 | Jaupaci<br>44.950,34 |
+| GO | 521205 | Jesúpolis<br>10.062,43 |
+| GO | 521210 | Joviânia<br>25.687,39 |
+| GO | 521220 | Jussara<br>62.530,62 |
+| GO | 521225 | Lagoa Santa<br>6.976,25 |
+| GO | 521230 | Leopoldo de Bulhões<br>26.642,04 |
+| GO | 521250 | Luziânia<br>1.167.107,50 |
+| GO | 521260 | Mairipotaba<br>9.924,71 |
+| GO | 521270 | Mambaí<br>28.200,78 |
+| GO | 521280 | Mara Rosa<br>34.326,19 |
+| GO | 521290 | Marzagão<br>40.985,04 |
+| GO | 521295 | Matrinchã<br>16.366,25 |
+| GO | 521300 | Maurilândia<br>44.188,82 |
+| GO | 521305 | Mimoso de Goiás<br>10.769,81 |
+| GO | 521308 | Minaçu<br>98.391,03 |
+| GO | 521310 | Mineiros<br>198.720,05 |
+| GO | 521340 | Moiporá<br>7.527,13 |
+| GO | 521350 | Monte Alegre de Goiás<br>28.804,87 |
+| GO | 521370 | Montes Claros de Goiás<br>28.091,23 |
+| GO | 521375 | Montividiu<br>41.644,13 |
+| GO | 521377 | Montividiu do Norte<br>64.906,99 |
+| GO | 521380 | Morrinhos<br>144.358,21 |
+| GO | 521385 | Morro Agudo de Goiás<br>9.671,18 |
+| GO | 521390 | Mossâmedes<br>17.023,55 |
+| GO | 521400 | Mozarlândia<br>49.653,80 |
+| GO | 521405 | Mundo Novo<br>20.031,48 |
+| GO | 521410 | Mutunópolis<br>14.538,33 |
+| GO | 521440 | Nazário<br>30.013,05 |
+| GO | 521450 | Nerópolis<br>120.202,62 |
+| GO | 521460 | Niquelândia<br>146.020,24 |
+| GO | 521470 | Nova América<br>9.740,04 |
+| GO | 521480 | Nova Aurora<br>9.217,33 |
+| GO | 521483 | Nova Crixás<br>42.407,85 |
+| GO | 521486 | Nova Glória<br>28.983,28 |
+| GO | 521487 | Nova Iguaçu de Goiás<br>11.580,48 |
+| GO | 521490 | Nova Roma<br>13.070,36 |
+| GO | 521500 | Nova Veneza<br>41.464,68 |
+| GO | 521520 | Novo Brasil<br>12.460,01 |
+| GO | 521523 | Novo Gama<br>346.913,03 |
+| GO | 521525 | Novo Planalto<br>16.043,86 |
+| GO | 521530 | Orizona<br>50.739,91 |
+| GO | 521540 | Ouro Verde de Goiás<br>14.741,78 |
+| GO | 521550 | Ouvidor<br>22.156,75 |
+| GO | 521560 | Padre Bernardo<br>102.935,79 |
+| GO | 521565 | Palestina de Goiás<br>13.311,37 |
+| GO | 521570 | Palmeiras de Goiás<br>87.774,07 |
+| GO | 521580 | Palmelo<br>9.899,67 |
+| GO | 521590 | Palminópolis<br>13.790,26 |
+| GO | 521600 | Panamá<br>10.801,11 |
+| GO | 521630 | Paranaiguara<br>33.359,02 |
+| GO | 521640 | Paraúna<br>37.434,28 |
+| GO | 521645 | Perolândia<br>12.125,10 |
+| GO | 521680 | Petrolina de Goiás<br>35.327,79 |
+| GO | 521690 | Pilar de Goiás<br>44.411,70 |
+| GO | 521710 | Piracanjuba<br>80.202,60 |
+| GO | 521720 | Piranhas<br>36.811,41 |
+| GO | 521730 | Pirenópolis<br>79.814,48 |
+| GO | 521740 | Pires do Rio<br>99.815,18 |
+| GO | 521760 | Planaltina<br>280.453,74 |
+| GO | 521770 | Pontalina<br>58.624,38 |
+| GO | 521800 | Porangatu<br>144.117,20 |
+| GO | 521805 | Porteirão<br>14.075,09 |
+| GO | 521810 | Portelândia<br>14.970,27 |
+| GO | 521830 | Posse<br>113.659,17 |
+| GO | 521839 | Professor Jamil<br>12.829,35 |
+| GO | 521850 | Quirinópolis<br>154.142,59 |
+| GO | 521860 | Rialma<br>36.855,23 |
+| GO | 521870 | Rianápolis<br>17.424,19 |
+| GO | 521878 | Rio Quente<br>15.183,11 |
+| GO | 521880 | Rio Verde<br>1.161.672,79 |
+| GO | 521890 | Rubiataba<br>64.893,77 |
+| GO | 521900 | Sanclerlândia<br>26.720,29 |
+| GO | 521910 | Santa Bárbara de Goiás<br>28.971,36 |
+| GO | 521920 | Santa Cruz de Goiás<br>11.852,79 |
+| GO | 521925 | Santa Fé de Goiás<br>57.704,15 |
 
-<table><tr></tr><tr><td><p>GO</p></td><td><p>521930</p></td><td><p>Santa Helena de Goiás</p><p>123.578,14</p></td></tr><tr><td><p>GO</p></td><td><p>521935</p></td><td><p>Santa Isabel</p><p>14.384,96</p></td></tr><tr><td><p>GO</p></td><td><p>521940</p></td><td><p>Santa Rita do Araguaia</p><p>28.034,89</p></td></tr><tr><td><p>GO</p></td><td><p>521945</p></td><td><p>Santa Rita do Novo Destino</p><p>12.826,22</p></td></tr><tr><td><p>GO</p></td><td><p>521950</p></td><td><p>Santa Rosa de Goiás</p><p>10.531,93</p></td></tr><tr><td><p>GO</p></td><td><p>521960</p></td><td><p>Santa Tereza de Goiás</p><p>13.924,85</p></td></tr><tr><td><p>GO</p></td><td><p>521970</p></td><td><p>Santa Terezinha de Goiás</p><p>32.429,41</p></td></tr><tr><td><p>GO</p></td><td><p>521971</p></td><td><p>Santo Antônio da Barra</p><p>17.273,95</p></td></tr><tr><td><p>GO</p></td><td><p>521973</p></td><td><p>Santo Antônio de Goiás</p><p>26.444,34</p></td></tr><tr><td><p>GO</p></td><td><p>521975</p></td><td><p>Santo Antônio do Descoberto</p><p>227.318,86</p></td></tr><tr><td><p>GO</p></td><td><p>521980</p></td><td><p>São Domingos</p><p>41.703,60</p></td></tr><tr><td><p>GO</p></td><td><p>521990</p></td><td><p>São Francisco de Goiás</p><p>22.238,13</p></td></tr><tr><td><p>GO</p></td><td><p>522000</p></td><td><p>São João d'Aliança</p><p>41.885,14</p></td></tr><tr><td><p>GO</p></td><td><p>522005</p></td><td><p>São João da Paraúna</p><p>7.154,66</p></td></tr><tr><td><p>GO</p></td><td><p>522010</p></td><td><p>São Luís de Montes Belos</p><p>105.971,89</p></td></tr><tr><td><p>GO</p></td><td><p>522015</p></td><td><p>São Luiz do Norte</p><p>49.434,21</p></td></tr><tr><td><p>GO</p></td><td><p>522020</p></td><td><p>São Miguel do Araguaia</p><p>73.313,47</p></td></tr><tr><td><p>GO</p></td><td><p>522026</p></td><td><p>São Miguel do Passa Quatro</p><p>14.948,36</p></td></tr><tr><td><p>GO</p></td><td><p>522028</p></td><td><p>São Patrício</p><p>8.791,65</p></td></tr><tr><td><p>GO</p></td><td><p>522040</p></td><td><p>São Simão</p><p>63.964,16</p></td></tr><tr><td><p>GO</p></td><td><p>522045</p></td><td><p>Senador Canedo</p><p>442.076,58</p></td></tr><tr><td><p>GO</p></td><td><p>522050</p></td><td><p>Serranópolis</p><p>125.992,03</p></td></tr><tr><td><p>GO</p></td><td><p>522060</p></td><td><p>Silvânia</p><p>66.408,69</p></td></tr><tr><td><p>GO</p></td><td><p>522068</p></td><td><p>Simolândia</p><p>23.881,38</p></td></tr><tr><td><p>GO</p></td><td><p>522070</p></td><td><p>Sítio d'Abadia</p><p>11.696,29</p></td></tr><tr><td><p>GO</p></td><td><p>522100</p></td><td><p>Taquaral de Goiás</p><p>13.658,80</p></td></tr><tr><td><p>GO</p></td><td><p>522108</p></td><td><p>Teresina de Goiás</p><p>179.029,51</p></td></tr><tr><td><p>GO</p></td><td><p>522119</p></td><td><p>Terezópolis de Goiás</p><p>34.146,33</p></td></tr><tr><td><p>GO</p></td><td><p>522130</p></td><td><p>Três Ranchos</p><p>11.389,55</p></td></tr><tr><td><p>GO</p></td><td><p>522140</p></td><td><p>Trindade</p><p>507.991,77</p></td></tr><tr><td><p>GO</p></td><td><p>522145</p></td><td><p>Trombas</p><p>13.489,78</p></td></tr><tr><td><p>GO</p></td><td><p>522150</p></td><td><p>Turvânia</p><p>17.392,89</p></td></tr><tr><td><p>GO</p></td><td><p>522155</p></td><td><p>Turvelândia</p><p>55.952,98</p></td></tr><tr><td><p>GO</p></td><td><p>522157</p></td><td><p>Uirapuru</p><p>11.580,48</p></td></tr><tr><td><p>GO</p></td><td><p>522160</p></td><td><p>Uruaçu</p><p>547.769,21</p></td></tr><tr><td><p>GO</p></td><td><p>522170</p></td><td><p>Uruana</p><p>46.742,90</p></td></tr><tr><td><p>GO</p></td><td><p>522180</p></td><td><p>Urutaí</p><p>12.184,57</p></td></tr><tr><td><p>GO</p></td><td><p>522185</p></td><td><p>Valparaíso de Goiás</p><p>501.547,55</p></td></tr><tr><td><p>GO</p></td><td><p>522190</p></td><td><p>Varjão</p><p>44.266,52</p></td></tr><tr><td><p>GO</p></td><td><p>522200</p></td><td><p>Vianópolis</p><p>45.115,30</p></td></tr><tr><td><p>GO</p></td><td><p>522205</p></td><td><p>Vicentinópolis</p><p>28.595,16</p></td></tr><tr><td><p>GO</p></td><td><p>522220</p></td><td><p>Vila Boa</p><p>20.250,58</p></td></tr><tr><td><p>GO</p></td><td><p>522230</p></td><td><p>Vila Propício</p><p>20.122,25</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>TOTAL</p><p>35.381.732,19</p></td></tr><tr><td><p>ANEXO III</p></td></tr><tr><td><p>UF</p></td><td><p>CÓD. IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>PFVS ANUAL (R$)</p></td></tr><tr><td><p>MT</p></td><td><p>510000</p></td><td><p>SES/MT</p></td><td><p>7.781.227,42</p></td></tr><tr><td><p>MT</p></td><td><p>510010</p></td><td><p>Acorizal</p></td><td><p>17.651,15</p></td></tr><tr><td><p>MT</p></td><td><p>510020</p></td><td><p>Água Boa</p></td><td><p>82.078,35</p></td></tr><tr><td><p>MT</p></td><td><p>510025</p></td><td><p>Alta Floresta</p></td><td><p>258.473,35</p></td></tr><tr><td><p>MT</p></td><td><p>510030</p></td><td><p>Alto Araguaia</p></td><td><p>60.849,40</p></td></tr><tr><td><p>MT</p></td><td><p>510035</p></td><td><p>Alto Boa Vista</p></td><td><p>33.299,90</p></td></tr><tr><td><p>MT</p></td><td><p>510040</p></td><td><p>Alto Garças</p></td><td><p>38.632,20</p></td></tr><tr><td><p>MT</p></td><td><p>510050</p></td><td><p>Alto Paraguai</p></td><td><p>36.585,35</p></td></tr><tr><td><p>MT</p></td><td><p>510060</p></td><td><p>Alto Taquari</p></td><td><p>34.324,10</p></td></tr><tr><td><p>MT</p></td><td><p>510080</p></td><td><p>Apiacás</p></td><td><p>49.924,10</p></td></tr><tr><td><p>MT</p></td><td><p>510100</p></td><td><p>Araguaiana</p></td><td><p>10.170,60</p></td></tr><tr><td><p>MT</p></td><td><p>510120</p></td><td><p>Araguainha</p></td><td><p>3.118,85</p></td></tr><tr><td><p>MT</p></td><td><p>510125</p></td><td><p>Araputanga</p></td><td><p>54.347,05</p></td></tr><tr><td><p>MT</p></td><td><p>510130</p></td><td><p>Arenápolis</p></td><td><p>31.674,25</p></td></tr><tr><td><p>MT</p></td><td><p>510140</p></td><td><p>Aripuanã</p></td><td><p>109.988,55</p></td></tr><tr><td><p>MT</p></td><td><p>510160</p></td><td><p>Barão de Melgaço</p></td><td><p>26.371,20</p></td></tr><tr><td><p>MT</p></td><td><p>510170</p></td><td><p>Barra do Bugres</p></td><td><p>112.707,40</p></td></tr><tr><td><p>MT</p></td><td><p>510180</p></td><td><p>Barra do Garças</p></td><td><p>197.562,90</p></td></tr><tr><td><p>MT</p></td><td><p>510185</p></td><td><p>Bom Jesus do Araguaia</p></td><td><p>32.269,90</p></td></tr><tr><td><p>MT</p></td><td><p>510190</p></td><td><p>Brasnorte</p></td><td><p>96.243,20</p></td></tr><tr><td><p>MT</p></td><td><p>510250</p></td><td><p>Cáceres</p></td><td><p>305.757,85</p></td></tr><tr><td><p>MT</p></td><td><p>510260</p></td><td><p>Campinápolis</p></td><td><p>51.543,10</p></td></tr><tr><td><p>MT</p></td><td><p>510263</p></td><td><p>Campo Novo do Parecis</p></td><td><p>112.395,85</p></td></tr><tr><td><p>MT</p></td><td><p>510267</p></td><td><p>Campo Verde</p></td><td><p>133.775,55</p></td></tr><tr><td><p>MT</p></td><td><p>510268</p></td><td><p>Campos de Júlio</p></td><td><p>33.536,80</p></td></tr><tr><td><p>MT</p></td><td><p>510269</p></td><td><p>Canabrava do Norte</p></td><td><p>23.844,50</p></td></tr><tr><td><p>MT</p></td><td><p>510270</p></td><td><p>Canarana</p></td><td><p>106.641,05</p></td></tr><tr><td><p>MT</p></td><td><p>510279</p></td><td><p>Carlinda</p></td><td><p>52.200,40</p></td></tr><tr><td><p>MT</p></td><td><p>510285</p></td><td><p>Castanheira</p></td><td><p>43.538,10</p></td></tr><tr><td><p>MT</p></td><td><p>510300</p></td><td><p>Chapada dos Guimarães</p></td><td><p>63.814,15</p></td></tr><tr><td><p>MT</p></td><td><p>510305</p></td><td><p>Cláudia</p></td><td><p>60.337,40</p></td></tr><tr><td><p>MT</p></td><td><p>510310</p></td><td><p>Cocalinho</p></td><td><p>28.505,25</p></td></tr><tr><td><p>MT</p></td><td><p>510320</p></td><td><p>Colíder</p></td><td><p>166.334,70</p></td></tr><tr><td><p>MT</p></td><td><p>510325</p></td><td><p>Colniza</p></td><td><p>186.229,15</p></td></tr><tr><td><p>MT</p></td><td><p>510330</p></td><td><p>Comodoro</p></td><td><p>102.649,80</p></td></tr><tr><td><p>MT</p></td><td><p>510335</p></td><td><p>Confresa</p></td><td><p>151.775,65</p></td></tr><tr><td><p>MT</p></td><td><p>510336</p></td><td><p>Conquista D'Oeste</p></td><td><p>12.931,00</p></td></tr><tr><td><p>MT</p></td><td><p>510337</p></td><td><p>Cotriguaçu</p></td><td><p>96.248,35</p></td></tr><tr><td><p>MT</p></td><td><p>510340</p></td><td><p>Cuiabá</p></td><td><p>2.637.827,46</p></td></tr><tr><td><p>MT</p></td><td><p>510343</p></td><td><p>Curvelândia</p></td><td><p>16.914,15</p></td></tr><tr><td><p>MT</p></td><td><p>510345</p></td><td><p>Denise</p></td><td><p>30.535,25</p></td></tr><tr><td><p>MT</p></td><td><p>510350</p></td><td><p>Diamantino</p></td><td><p>71.334,90</p></td></tr><tr><td><p>MT</p></td><td><p>510360</p></td><td><p>Dom Aquino</p></td><td><p>26.722,95</p></td></tr><tr><td><p>MT</p></td><td><p>510370</p></td><td><p>Feliz Natal</p></td><td><p>69.272,65</p></td></tr><tr><td><p>MT</p></td><td><p>510380</p></td><td><p>Figueirópolis d'Oeste</p></td><td><p>11.537,40</p></td></tr><tr><td><p>MT</p></td><td><p>510385</p></td><td><p>Gaúcha do Norte</p></td><td><p>37.574,40</p></td></tr><tr><td><p>MT</p></td><td><p>510390</p></td><td><p>General Carneiro</p></td><td><p>17.865,55</p></td></tr><tr><td><p>MT</p></td><td><p>510395</p></td><td><p>Glória d'Oeste</p></td><td><p>9.929,40</p></td></tr><tr><td><p>MT</p></td><td><p>510410</p></td><td><p>Guarantã do Norte</p></td><td><p>177.675,00</p></td></tr><tr><td><p>MT</p></td><td><p>510420</p></td><td><p>Guiratinga</p></td><td><p>48.960,25</p></td></tr><tr><td><p>MT</p></td><td><p>510450</p></td><td><p>Indiavaí</p></td><td><p>8.870,80</p></td></tr><tr><td><p>MT</p></td><td><p>510452</p></td><td><p>Ipiranga do Norte</p></td><td><p>24.022,85</p></td></tr><tr><td><p>MT</p></td><td><p>510454</p></td><td><p>Itanhangá</p></td><td><p>21.426,60</p></td></tr><tr><td><p>MT</p></td><td><p>510455</p></td><td><p>Itaúba</p></td><td><p>19.570,00</p></td></tr><tr><td><p>MT</p></td><td><p>510460</p></td><td><p>Itiquira</p></td><td><p>42.843,15</p></td></tr><tr><td><p>MT</p></td><td><p>510480</p></td><td><p>Jaciara</p></td><td><p>89.220,55</p></td></tr><tr><td><p>MT</p></td><td><p>510490</p></td><td><p>Jangada</p></td><td><p>26.786,60</p></td></tr><tr><td><p>MT</p></td><td><p>510500</p></td><td><p>Jauru</p></td><td><p>29.399,60</p></td></tr><tr><td><p>MT</p></td><td><p>510510</p></td><td><p>Juara</p></td><td><p>174.332,65</p></td></tr><tr><td><p>MT</p></td><td><p>510515</p></td><td><p>Juína</p></td><td><p>204.861,85</p></td></tr><tr><td><p>MT</p></td><td><p>510517</p></td><td><p>Juruena</p></td><td><p>76.801,95</p></td></tr><tr><td><p>MT</p></td><td><p>510520</p></td><td><p>Juscimeira</p></td><td><p>36.752,85</p></td></tr><tr><td><p>MT</p></td><td><p>510523</p></td><td><p>Lambari d'Oeste</p></td><td><p>19.721,45</p></td></tr><tr><td><p>MT</p></td><td><p>510525</p></td><td><p>Lucas do Rio Verde</p></td><td><p>316.802,25</p></td></tr><tr><td><p>MT</p></td><td><p>510530</p></td><td><p>Luciára</p></td><td><p>10.521,45</p></td></tr><tr><td><p>MT</p></td><td><p>510550</p></td><td><p>Vila Bela da Santíssima Trindade</p></td><td><p>52.038,90</p></td></tr><tr><td><p>MT</p></td><td><p>510558</p></td><td><p>Marcelândia</p></td><td><p>53.673,30</p></td></tr><tr><td><p>MT</p></td><td><p>510560</p></td><td><p>Matupá</p></td><td><p>81.730,50</p></td></tr><tr><td><p>MT</p></td><td><p>510562</p></td><td><p>Mirassol d'Oeste</p></td><td><p>89.672,80</p></td></tr><tr><td><p>MT</p></td><td><p>510590</p></td><td><p>Nobres</p></td><td><p>49.971,95</p></td></tr><tr><td><p>MT</p></td><td><p>510600</p></td><td><p>Nortelândia</p></td><td><p>19.748,25</p></td></tr><tr><td><p>MT</p></td><td><p>510610</p></td><td><p>Nossa Senhora do Livramento</p></td><td><p>41.821,40</p></td></tr><tr><td><p>MT</p></td><td><p>510615</p></td><td><p>Nova Bandeirantes</p></td><td><p>74.535,95</p></td></tr><tr><td><p>MT</p></td><td><p>510617</p></td><td><p>Nova Nazaré</p></td><td><p>12.244,25</p></td></tr><tr><td><p>MT</p></td><td><p>510618</p></td><td><p>Nova Lacerda</p></td><td><p>21.232,30</p></td></tr><tr><td><p>MT</p></td><td><p>510619</p></td><td><p>Nova Santa Helena</p></td><td><p>12.046,60</p></td></tr><tr><td><p>MT</p></td><td><p>510620</p></td><td><p>Nova Brasilândia</p></td><td><p>12.820,45</p></td></tr><tr><td><p>MT</p></td><td><p>510621</p></td><td><p>Nova Canaã do Norte</p></td><td><p>63.798,20</p></td></tr></table>
+| GO | 521930 | Santa Helena de Goiás<br>123.578,14 |  |
+| --- | --- | --- | --- |
+| GO | 521935 | Santa Isabel<br>14.384,96 |  |
+| GO | 521940 | Santa Rita do Araguaia<br>28.034,89 |  |
+| GO | 521945 | Santa Rita do Novo Destino<br>12.826,22 |  |
+| GO | 521950 | Santa Rosa de Goiás<br>10.531,93 |  |
+| GO | 521960 | Santa Tereza de Goiás<br>13.924,85 |  |
+| GO | 521970 | Santa Terezinha de Goiás<br>32.429,41 |  |
+| GO | 521971 | Santo Antônio da Barra<br>17.273,95 |  |
+| GO | 521973 | Santo Antônio de Goiás<br>26.444,34 |  |
+| GO | 521975 | Santo Antônio do Descoberto<br>227.318,86 |  |
+| GO | 521980 | São Domingos<br>41.703,60 |  |
+| GO | 521990 | São Francisco de Goiás<br>22.238,13 |  |
+| GO | 522000 | São João d'Aliança<br>41.885,14 |  |
+| GO | 522005 | São João da Paraúna<br>7.154,66 |  |
+| GO | 522010 | São Luís de Montes Belos<br>105.971,89 |  |
+| GO | 522015 | São Luiz do Norte<br>49.434,21 |  |
+| GO | 522020 | São Miguel do Araguaia<br>73.313,47 |  |
+| GO | 522026 | São Miguel do Passa Quatro<br>14.948,36 |  |
+| GO | 522028 | São Patrício<br>8.791,65 |  |
+| GO | 522040 | São Simão<br>63.964,16 |  |
+| GO | 522045 | Senador Canedo<br>442.076,58 |  |
+| GO | 522050 | Serranópolis<br>125.992,03 |  |
+| GO | 522060 | Silvânia<br>66.408,69 |  |
+| GO | 522068 | Simolândia<br>23.881,38 |  |
+| GO | 522070 | Sítio d'Abadia<br>11.696,29 |  |
+| GO | 522100 | Taquaral de Goiás<br>13.658,80 |  |
+| GO | 522108 | Teresina de Goiás<br>179.029,51 |  |
+| GO | 522119 | Terezópolis de Goiás<br>34.146,33 |  |
+| GO | 522130 | Três Ranchos<br>11.389,55 |  |
+| GO | 522140 | Trindade<br>507.991,77 |  |
+| GO | 522145 | Trombas<br>13.489,78 |  |
+| GO | 522150 | Turvânia<br>17.392,89 |  |
+| GO | 522155 | Turvelândia<br>55.952,98 |  |
+| GO | 522157 | Uirapuru<br>11.580,48 |  |
+| GO | 522160 | Uruaçu<br>547.769,21 |  |
+| GO | 522170 | Uruana<br>46.742,90 |  |
+| GO | 522180 | Urutaí<br>12.184,57 |  |
+| GO | 522185 | Valparaíso de Goiás<br>501.547,55 |  |
+| GO | 522190 | Varjão<br>44.266,52 |  |
+| GO | 522200 | Vianópolis<br>45.115,30 |  |
+| GO | 522205 | Vicentinópolis<br>28.595,16 |  |
+| GO | 522220 | Vila Boa<br>20.250,58 |  |
+| GO | 522230 | Vila Propício<br>20.122,25 |  |
+|  |  | TOTAL<br>35.381.732,19 |  |
+| ANEXO III |  |  |  |
+| UF | CÓD. IBGE | ENTE FEDERATIVO | PFVS ANUAL (R$) |
+| MT | 510000 | SES/MT | 7.781.227,42 |
+| MT | 510010 | Acorizal | 17.651,15 |
+| MT | 510020 | Água Boa | 82.078,35 |
+| MT | 510025 | Alta Floresta | 258.473,35 |
+| MT | 510030 | Alto Araguaia | 60.849,40 |
+| MT | 510035 | Alto Boa Vista | 33.299,90 |
+| MT | 510040 | Alto Garças | 38.632,20 |
+| MT | 510050 | Alto Paraguai | 36.585,35 |
+| MT | 510060 | Alto Taquari | 34.324,10 |
+| MT | 510080 | Apiacás | 49.924,10 |
+| MT | 510100 | Araguaiana | 10.170,60 |
+| MT | 510120 | Araguainha | 3.118,85 |
+| MT | 510125 | Araputanga | 54.347,05 |
+| MT | 510130 | Arenápolis | 31.674,25 |
+| MT | 510140 | Aripuanã | 109.988,55 |
+| MT | 510160 | Barão de Melgaço | 26.371,20 |
+| MT | 510170 | Barra do Bugres | 112.707,40 |
+| MT | 510180 | Barra do Garças | 197.562,90 |
+| MT | 510185 | Bom Jesus do Araguaia | 32.269,90 |
+| MT | 510190 | Brasnorte | 96.243,20 |
+| MT | 510250 | Cáceres | 305.757,85 |
+| MT | 510260 | Campinápolis | 51.543,10 |
+| MT | 510263 | Campo Novo do Parecis | 112.395,85 |
+| MT | 510267 | Campo Verde | 133.775,55 |
+| MT | 510268 | Campos de Júlio | 33.536,80 |
+| MT | 510269 | Canabrava do Norte | 23.844,50 |
+| MT | 510270 | Canarana | 106.641,05 |
+| MT | 510279 | Carlinda | 52.200,40 |
+| MT | 510285 | Castanheira | 43.538,10 |
+| MT | 510300 | Chapada dos Guimarães | 63.814,15 |
+| MT | 510305 | Cláudia | 60.337,40 |
+| MT | 510310 | Cocalinho | 28.505,25 |
+| MT | 510320 | Colíder | 166.334,70 |
+| MT | 510325 | Colniza | 186.229,15 |
+| MT | 510330 | Comodoro | 102.649,80 |
+| MT | 510335 | Confresa | 151.775,65 |
+| MT | 510336 | Conquista D'Oeste | 12.931,00 |
+| MT | 510337 | Cotriguaçu | 96.248,35 |
+| MT | 510340 | Cuiabá | 2.637.827,46 |
+| MT | 510343 | Curvelândia | 16.914,15 |
+| MT | 510345 | Denise | 30.535,25 |
+| MT | 510350 | Diamantino | 71.334,90 |
+| MT | 510360 | Dom Aquino | 26.722,95 |
+| MT | 510370 | Feliz Natal | 69.272,65 |
+| MT | 510380 | Figueirópolis d'Oeste | 11.537,40 |
+| MT | 510385 | Gaúcha do Norte | 37.574,40 |
+| MT | 510390 | General Carneiro | 17.865,55 |
+| MT | 510395 | Glória d'Oeste | 9.929,40 |
+| MT | 510410 | Guarantã do Norte | 177.675,00 |
+| MT | 510420 | Guiratinga | 48.960,25 |
+| MT | 510450 | Indiavaí | 8.870,80 |
+| MT | 510452 | Ipiranga do Norte | 24.022,85 |
+| MT | 510454 | Itanhangá | 21.426,60 |
+| MT | 510455 | Itaúba | 19.570,00 |
+| MT | 510460 | Itiquira | 42.843,15 |
+| MT | 510480 | Jaciara | 89.220,55 |
+| MT | 510490 | Jangada | 26.786,60 |
+| MT | 510500 | Jauru | 29.399,60 |
+| MT | 510510 | Juara | 174.332,65 |
+| MT | 510515 | Juína | 204.861,85 |
+| MT | 510517 | Juruena | 76.801,95 |
+| MT | 510520 | Juscimeira | 36.752,85 |
+| MT | 510523 | Lambari d'Oeste | 19.721,45 |
+| MT | 510525 | Lucas do Rio Verde | 316.802,25 |
+| MT | 510530 | Luciára | 10.521,45 |
+| MT | 510550 | Vila Bela da Santíssima Trindade | 52.038,90 |
+| MT | 510558 | Marcelândia | 53.673,30 |
+| MT | 510560 | Matupá | 81.730,50 |
+| MT | 510562 | Mirassol d'Oeste | 89.672,80 |
+| MT | 510590 | Nobres | 49.971,95 |
+| MT | 510600 | Nortelândia | 19.748,25 |
+| MT | 510610 | Nossa Senhora do Livramento | 41.821,40 |
+| MT | 510615 | Nova Bandeirantes | 74.535,95 |
+| MT | 510617 | Nova Nazaré | 12.244,25 |
+| MT | 510618 | Nova Lacerda | 21.232,30 |
+| MT | 510619 | Nova Santa Helena | 12.046,60 |
+| MT | 510620 | Nova Brasilândia | 12.820,45 |
+| MT | 510621 | Nova Canaã do Norte | 63.798,20 |
 
-<table><tr></tr><tr><td><p>MT</p></td><td><p>510622</p></td><td><p>Nova Mutum</p></td><td><p>142.733,45</p></td></tr><tr><td><p>MT</p></td><td><p>510623</p></td><td><p>Nova Olímpia</p></td><td><p>65.207,75</p></td></tr><tr><td><p>MT</p></td><td><p>510624</p></td><td><p>Nova Ubiratã</p></td><td><p>58.462,80</p></td></tr><tr><td><p>MT</p></td><td><p>510625</p></td><td><p>Nova Xavantina</p></td><td><p>69.140,65</p></td></tr><tr><td><p>MT</p></td><td><p>510626</p></td><td><p>Novo Mundo</p></td><td><p>44.959,50</p></td></tr><tr><td><p>MT</p></td><td><p>510627</p></td><td><p>Novo Horizonte do Norte</p></td><td><p>19.961,40</p></td></tr><tr><td><p>MT</p></td><td><p>510628</p></td><td><p>Novo São Joaquim</p></td><td><p>16.971,10</p></td></tr><tr><td><p>MT</p></td><td><p>510629</p></td><td><p>Paranaíta</p></td><td><p>56.052,60</p></td></tr><tr><td><p>MT</p></td><td><p>510630</p></td><td><p>Paranatinga</p></td><td><p>111.301,80</p></td></tr><tr><td><p>MT</p></td><td><p>510631</p></td><td><p>Novo Santo Antônio</p></td><td><p>12.864,70</p></td></tr><tr><td><p>MT</p></td><td><p>510637</p></td><td><p>Pedra Preta</p></td><td><p>56.832,75</p></td></tr><tr><td><p>MT</p></td><td><p>510642</p></td><td><p>Peixoto de Azevedo</p></td><td><p>173.194,50</p></td></tr><tr><td><p>MT</p></td><td><p>510645</p></td><td><p>Planalto da Serra</p></td><td><p>8.723,40</p></td></tr><tr><td><p>MT</p></td><td><p>510650</p></td><td><p>Poconé</p></td><td><p>108.007,35</p></td></tr><tr><td><p>MT</p></td><td><p>510665</p></td><td><p>Pontal do Araguaia</p></td><td><p>21.396,45</p></td></tr><tr><td><p>MT</p></td><td><p>510670</p></td><td><p>Ponte Branca</p></td><td><p>5.226,00</p></td></tr><tr><td><p>MT</p></td><td><p>510675</p></td><td><p>Pontes e Lacerda</p></td><td><p>146.837,20</p></td></tr><tr><td><p>MT</p></td><td><p>510677</p></td><td><p>Porto Alegre do Norte</p></td><td><p>61.774,25</p></td></tr><tr><td><p>MT</p></td><td><p>510680</p></td><td><p>Porto dos Gaúchos</p></td><td><p>27.207,45</p></td></tr><tr><td><p>MT</p></td><td><p>510682</p></td><td><p>Porto Esperidião</p></td><td><p>38.870,05</p></td></tr><tr><td><p>MT</p></td><td><p>510685</p></td><td><p>Porto Estrela</p></td><td><p>9.959,55</p></td></tr><tr><td><p>MT</p></td><td><p>510700</p></td><td><p>Poxoréo</p></td><td><p>53.549,75</p></td></tr><tr><td><p>MT</p></td><td><p>510704</p></td><td><p>Primavera do Leste</p></td><td><p>198.631,55</p></td></tr><tr><td><p>MT</p></td><td><p>510706</p></td><td><p>Querência</p></td><td><p>85.036,80</p></td></tr><tr><td><p>MT</p></td><td><p>510710</p></td><td><p>São José dos Quatro Marcos</p></td><td><p>61.814,20</p></td></tr><tr><td><p>MT</p></td><td><p>510715</p></td><td><p>Reserva do Cabaçal</p></td><td><p>8.864,10</p></td></tr><tr><td><p>MT</p></td><td><p>510718</p></td><td><p>Ribeirão Cascalheira</p></td><td><p>50.449,40</p></td></tr><tr><td><p>MT</p></td><td><p>510719</p></td><td><p>Ribeirãozinho</p></td><td><p>7.772,00</p></td></tr><tr><td><p>MT</p></td><td><p>510720</p></td><td><p>Rio Branco</p></td><td><p>16.813,65</p></td></tr><tr><td><p>MT</p></td><td><p>510724</p></td><td><p>Santa Carmem</p></td><td><p>22.454,00</p></td></tr><tr><td><p>MT</p></td><td><p>510726</p></td><td><p>Santo Afonso</p></td><td><p>10.217,50</p></td></tr><tr><td><p>MT</p></td><td><p>510729</p></td><td><p>São José do Povo</p></td><td><p>13.091,80</p></td></tr><tr><td><p>MT</p></td><td><p>510730</p></td><td><p>São José do Rio Claro</p></td><td><p>66.088,80</p></td></tr><tr><td><p>MT</p></td><td><p>510735</p></td><td><p>São José do Xingu</p></td><td><p>27.892,40</p></td></tr><tr><td><p>MT</p></td><td><p>510740</p></td><td><p>São Pedro da Cipa</p></td><td><p>15.212,35</p></td></tr><tr><td><p>MT</p></td><td><p>510757</p></td><td><p>Rondolândia</p></td><td><p>19.848,10</p></td></tr><tr><td><p>MT</p></td><td><p>510760</p></td><td><p>Rondonópolis</p></td><td><p>744.758,60</p></td></tr><tr><td><p>MT</p></td><td><p>510770</p></td><td><p>Rosário Oeste</p></td><td><p>56.641,80</p></td></tr><tr><td><p>MT</p></td><td><p>510774</p></td><td><p>Santa Cruz do Xingu</p></td><td><p>12.468,15</p></td></tr><tr><td><p>MT</p></td><td><p>510775</p></td><td><p>Salto do Céu</p></td><td><p>11.212,45</p></td></tr><tr><td><p>MT</p></td><td><p>510776</p></td><td><p>Santa Rita do Trivelato</p></td><td><p>10.823,85</p></td></tr><tr><td><p>MT</p></td><td><p>510777</p></td><td><p>Santa Terezinha</p></td><td><p>41.452,35</p></td></tr><tr><td><p>MT</p></td><td><p>510779</p></td><td><p>Santo Antônio do Leste</p></td><td><p>16.331,25</p></td></tr><tr><td><p>MT</p></td><td><p>510780</p></td><td><p>Santo Antônio do Leverger</p></td><td><p>61.613,20</p></td></tr><tr><td><p>MT</p></td><td><p>510785</p></td><td><p>São Félix do Araguaia</p></td><td><p>58.143,50</p></td></tr><tr><td><p>MT</p></td><td><p>510787</p></td><td><p>Sapezal</p></td><td><p>125.170,75</p></td></tr><tr><td><p>MT</p></td><td><p>510788</p></td><td><p>Serra Nova Dourada</p></td><td><p>8.111,25</p></td></tr><tr><td><p>MT</p></td><td><p>510790</p></td><td><p>Sinop</p></td><td><p>699.751,10</p></td></tr><tr><td><p>MT</p></td><td><p>510792</p></td><td><p>Sorriso</p></td><td><p>438.898,45</p></td></tr><tr><td><p>MT</p></td><td><p>510794</p></td><td><p>Tabaporã</p></td><td><p>47.941,35</p></td></tr><tr><td><p>MT</p></td><td><p>510795</p></td><td><p>Tangará da Serra</p></td><td><p>331.073,80</p></td></tr><tr><td><p>MT</p></td><td><p>510800</p></td><td><p>Tapurah</p></td><td><p>66.780,05</p></td></tr><tr><td><p>MT</p></td><td><p>510805</p></td><td><p>Terra Nova do Norte</p></td><td><p>49.470,90</p></td></tr><tr><td><p>MT</p></td><td><p>510810</p></td><td><p>Tesouro</p></td><td><p>12.334,70</p></td></tr><tr><td><p>MT</p></td><td><p>510820</p></td><td><p>Torixoréu</p></td><td><p>11.979,60</p></td></tr><tr><td><p>MT</p></td><td><p>510830</p></td><td><p>União do Sul</p></td><td><p>17.860,20</p></td></tr><tr><td><p>MT</p></td><td><p>510835</p></td><td><p>Vale de São Domingos</p></td><td><p>10.187,35</p></td></tr><tr><td><p>MT</p></td><td><p>510840</p></td><td><p>Várzea Grande</p></td><td><p>1.224.838,11</p></td></tr><tr><td><p>MT</p></td><td><p>510850</p></td><td><p>Vera</p></td><td><p>56.140,15</p></td></tr><tr><td><p>MT</p></td><td><p>510860</p></td><td><p>Vila Rica</p></td><td><p>127.900,25</p></td></tr><tr><td><p>MT</p></td><td><p>510880</p></td><td><p>Nova Guarita</p></td><td><p>22.953,55</p></td></tr><tr><td><p>MT</p></td><td><p>510885</p></td><td><p>Nova Marilândia</p></td><td><p>10.582,65</p></td></tr><tr><td><p>MT</p></td><td><p>510890</p></td><td><p>Nova Maringá</p></td><td><p>42.137,30</p></td></tr><tr><td><p>MT</p></td><td><p>510895</p></td><td><p>Nova Monte Verde</p></td><td><p>45.433,30</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>TOTAL</p></td><td><p>21.919.387,74</p></td></tr><tr><td><p>ANEXO IV</p></td></tr><tr><td><p>UF</p></td><td><p>CÓD. IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>PFVS ANUAL (R$)</p></td></tr><tr><td><p>PA</p></td><td><p>150000</p></td><td><p>SES/PA</p></td><td><p>16.209.581,25</p></td></tr><tr><td><p>PA</p></td><td><p>150010</p></td><td><p>Abaetetuba</p></td><td><p>876.290,60</p></td></tr><tr><td><p>PA</p></td><td><p>150013</p></td><td><p>Abel Figueiredo</p></td><td><p>41.312,13</p></td></tr><tr><td><p>PA</p></td><td><p>150020</p></td><td><p>Acará</p></td><td><p>415.352,09</p></td></tr><tr><td><p>PA</p></td><td><p>150030</p></td><td><p>Afuá</p></td><td><p>291.957,12</p></td></tr><tr><td><p>PA</p></td><td><p>150034</p></td><td><p>Água Azul do Norte</p></td><td><p>211.315,92</p></td></tr><tr><td><p>PA</p></td><td><p>150040</p></td><td><p>Alenquer</p></td><td><p>315.631,43</p></td></tr><tr><td><p>PA</p></td><td><p>150050</p></td><td><p>Almeirim</p></td><td><p>267.448,44</p></td></tr><tr><td><p>PA</p></td><td><p>150060</p></td><td><p>Altamira</p></td><td><p>1.004.084,04</p></td></tr><tr><td><p>PA</p></td><td><p>150070</p></td><td><p>Anajás</p></td><td><p>162.631,93</p></td></tr><tr><td><p>PA</p></td><td><p>150080</p></td><td><p>Ananindeua</p></td><td><p>3.540.151,02</p></td></tr><tr><td><p>PA</p></td><td><p>150085</p></td><td><p>Anapu</p></td><td><p>154.804,85</p></td></tr><tr><td><p>PA</p></td><td><p>150090</p></td><td><p>Augusto Corrêa</p></td><td><p>368.957,04</p></td></tr><tr><td><p>PA</p></td><td><p>150095</p></td><td><p>Aurora do Pará</p></td><td><p>218.894,83</p></td></tr><tr><td><p>PA</p></td><td><p>150100</p></td><td><p>Aveiro</p></td><td><p>94.961,60</p></td></tr><tr><td><p>PA</p></td><td><p>150110</p></td><td><p>Bagre</p></td><td><p>170.299,05</p></td></tr><tr><td><p>PA</p></td><td><p>150120</p></td><td><p>Baião</p></td><td><p>263.435,64</p></td></tr><tr><td><p>PA</p></td><td><p>150125</p></td><td><p>Bannach</p></td><td><p>19.304,90</p></td></tr><tr><td><p>PA</p></td><td><p>150130</p></td><td><p>Barcarena</p></td><td><p>826.221,17</p></td></tr><tr><td><p>PA</p></td><td><p>150140</p></td><td><p>Belém</p></td><td><p>10.214.606,50</p></td></tr><tr><td><p>PA</p></td><td><p>150145</p></td><td><p>Belterra</p></td><td><p>107.244,96</p></td></tr><tr><td><p>PA</p></td><td><p>150150</p></td><td><p>Benevides</p></td><td><p>495.246,72</p></td></tr><tr><td><p>PA</p></td><td><p>150157</p></td><td><p>Bom Jesus do Tocantins</p></td><td><p>100.274,85</p></td></tr><tr><td><p>PA</p></td><td><p>150160</p></td><td><p>Bonito</p></td><td><p>93.771,33</p></td></tr><tr><td><p>PA</p></td><td><p>150170</p></td><td><p>Bragança</p></td><td><p>709.488,01</p></td></tr><tr><td><p>PA</p></td><td><p>150172</p></td><td><p>Brasil Novo</p></td><td><p>114.015,12</p></td></tr><tr><td><p>PA</p></td><td><p>150175</p></td><td><p>Brejo Grande do Araguaia</p></td><td><p>55.212,96</p></td></tr><tr><td><p>PA</p></td><td><p>150178</p></td><td><p>Breu Branco</p></td><td><p>366.753,15</p></td></tr><tr><td><p>PA</p></td><td><p>150180</p></td><td><p>Breves</p></td><td><p>737.459,64</p></td></tr><tr><td><p>PA</p></td><td><p>150190</p></td><td><p>Bujaru</p></td><td><p>269.767,68</p></td></tr><tr><td><p>PA</p></td><td><p>150195</p></td><td><p>Cachoeira do Piriá</p></td><td><p>178.650,24</p></td></tr><tr><td><p>PA</p></td><td><p>150200</p></td><td><p>Cachoeira do Arari</p></td><td><p>250.207,08</p></td></tr><tr><td><p>PA</p></td><td><p>150210</p></td><td><p>Cametá</p></td><td><p>766.140,10</p></td></tr><tr><td><p>PA</p></td><td><p>150215</p></td><td><p>Canaã dos Carajás</p></td><td><p>205.829,44</p></td></tr><tr><td><p>PA</p></td><td><p>150220</p></td><td><p>Capanema</p></td><td><p>383.641,36</p></td></tr><tr><td><p>PA</p></td><td><p>150230</p></td><td><p>Capitão Poço</p></td><td><p>317.882,94</p></td></tr><tr><td><p>PA</p></td><td><p>150240</p></td><td><p>Castanhal</p></td><td><p>1.859.199,00</p></td></tr><tr><td><p>PA</p></td><td><p>150250</p></td><td><p>Chaves</p></td><td><p>191.134,32</p></td></tr><tr><td><p>PA</p></td><td><p>150260</p></td><td><p>Colares</p></td><td><p>67.181,51</p></td></tr><tr><td><p>PA</p></td><td><p>150270</p></td><td><p>Conceição do Araguaia</p></td><td><p>266.069,43</p></td></tr><tr><td><p>PA</p></td><td><p>150275</p></td><td><p>Concórdia do Pará</p></td><td><p>251.465,16</p></td></tr><tr><td><p>PA</p></td><td><p>150276</p></td><td><p>Cumaru do Norte</p></td><td><p>74.802,91</p></td></tr><tr><td><p>PA</p></td><td><p>150277</p></td><td><p>Curionópolis</p></td><td><p>103.454,62</p></td></tr><tr><td><p>PA</p></td><td><p>150280</p></td><td><p>Curralinho</p></td><td><p>191.335,06</p></td></tr><tr><td><p>PA</p></td><td><p>150285</p></td><td><p>Curuá</p></td><td><p>79.961,92</p></td></tr><tr><td><p>PA</p></td><td><p>150290</p></td><td><p>Curuçá</p></td><td><p>271.217,58</p></td></tr><tr><td><p>PA</p></td><td><p>150293</p></td><td><p>Dom Eliseu</p></td><td><p>331.771,22</p></td></tr><tr><td><p>PA</p></td><td><p>150295</p></td><td><p>Eldorado dos Carajás</p></td><td><p>187.918,56</p></td></tr><tr><td><p>PA</p></td><td><p>150300</p></td><td><p>Faro</p></td><td><p>98.863,95</p></td></tr><tr><td><p>PA</p></td><td><p>150304</p></td><td><p>Floresta do Araguaia</p></td><td><p>188.021,28</p></td></tr><tr><td><p>PA</p></td><td><p>150307</p></td><td><p>Garrafão do Norte</p></td><td><p>170.256,45</p></td></tr><tr><td><p>PA</p></td><td><p>150309</p></td><td><p>Goianésia do Pará</p></td><td><p>246.459,72</p></td></tr><tr><td><p>PA</p></td><td><p>150310</p></td><td><p>Gurupá</p></td><td><p>237.815,05</p></td></tr><tr><td><p>PA</p></td><td><p>150320</p></td><td><p>Igarapé-Açu</p></td><td><p>231.234,00</p></td></tr><tr><td><p>PA</p></td><td><p>150330</p></td><td><p>Igarapé-Miri</p></td><td><p>367.034,85</p></td></tr><tr><td><p>PA</p></td><td><p>150340</p></td><td><p>Inhangapi</p></td><td><p>65.061,91</p></td></tr><tr><td><p>PA</p></td><td><p>150345</p></td><td><p>Ipixuna do Pará</p></td><td><p>355.572,41</p></td></tr></table>
+| MT | 510622 | Nova Mutum | 142.733,45 |
+| --- | --- | --- | --- |
+| MT | 510623 | Nova Olímpia | 65.207,75 |
+| MT | 510624 | Nova Ubiratã | 58.462,80 |
+| MT | 510625 | Nova Xavantina | 69.140,65 |
+| MT | 510626 | Novo Mundo | 44.959,50 |
+| MT | 510627 | Novo Horizonte do Norte | 19.961,40 |
+| MT | 510628 | Novo São Joaquim | 16.971,10 |
+| MT | 510629 | Paranaíta | 56.052,60 |
+| MT | 510630 | Paranatinga | 111.301,80 |
+| MT | 510631 | Novo Santo Antônio | 12.864,70 |
+| MT | 510637 | Pedra Preta | 56.832,75 |
+| MT | 510642 | Peixoto de Azevedo | 173.194,50 |
+| MT | 510645 | Planalto da Serra | 8.723,40 |
+| MT | 510650 | Poconé | 108.007,35 |
+| MT | 510665 | Pontal do Araguaia | 21.396,45 |
+| MT | 510670 | Ponte Branca | 5.226,00 |
+| MT | 510675 | Pontes e Lacerda | 146.837,20 |
+| MT | 510677 | Porto Alegre do Norte | 61.774,25 |
+| MT | 510680 | Porto dos Gaúchos | 27.207,45 |
+| MT | 510682 | Porto Esperidião | 38.870,05 |
+| MT | 510685 | Porto Estrela | 9.959,55 |
+| MT | 510700 | Poxoréo | 53.549,75 |
+| MT | 510704 | Primavera do Leste | 198.631,55 |
+| MT | 510706 | Querência | 85.036,80 |
+| MT | 510710 | São José dos Quatro Marcos | 61.814,20 |
+| MT | 510715 | Reserva do Cabaçal | 8.864,10 |
+| MT | 510718 | Ribeirão Cascalheira | 50.449,40 |
+| MT | 510719 | Ribeirãozinho | 7.772,00 |
+| MT | 510720 | Rio Branco | 16.813,65 |
+| MT | 510724 | Santa Carmem | 22.454,00 |
+| MT | 510726 | Santo Afonso | 10.217,50 |
+| MT | 510729 | São José do Povo | 13.091,80 |
+| MT | 510730 | São José do Rio Claro | 66.088,80 |
+| MT | 510735 | São José do Xingu | 27.892,40 |
+| MT | 510740 | São Pedro da Cipa | 15.212,35 |
+| MT | 510757 | Rondolândia | 19.848,10 |
+| MT | 510760 | Rondonópolis | 744.758,60 |
+| MT | 510770 | Rosário Oeste | 56.641,80 |
+| MT | 510774 | Santa Cruz do Xingu | 12.468,15 |
+| MT | 510775 | Salto do Céu | 11.212,45 |
+| MT | 510776 | Santa Rita do Trivelato | 10.823,85 |
+| MT | 510777 | Santa Terezinha | 41.452,35 |
+| MT | 510779 | Santo Antônio do Leste | 16.331,25 |
+| MT | 510780 | Santo Antônio do Leverger | 61.613,20 |
+| MT | 510785 | São Félix do Araguaia | 58.143,50 |
+| MT | 510787 | Sapezal | 125.170,75 |
+| MT | 510788 | Serra Nova Dourada | 8.111,25 |
+| MT | 510790 | Sinop | 699.751,10 |
+| MT | 510792 | Sorriso | 438.898,45 |
+| MT | 510794 | Tabaporã | 47.941,35 |
+| MT | 510795 | Tangará da Serra | 331.073,80 |
+| MT | 510800 | Tapurah | 66.780,05 |
+| MT | 510805 | Terra Nova do Norte | 49.470,90 |
+| MT | 510810 | Tesouro | 12.334,70 |
+| MT | 510820 | Torixoréu | 11.979,60 |
+| MT | 510830 | União do Sul | 17.860,20 |
+| MT | 510835 | Vale de São Domingos | 10.187,35 |
+| MT | 510840 | Várzea Grande | 1.224.838,11 |
+| MT | 510850 | Vera | 56.140,15 |
+| MT | 510860 | Vila Rica | 127.900,25 |
+| MT | 510880 | Nova Guarita | 22.953,55 |
+| MT | 510885 | Nova Marilândia | 10.582,65 |
+| MT | 510890 | Nova Maringá | 42.137,30 |
+| MT | 510895 | Nova Monte Verde | 45.433,30 |
+|  |  | TOTAL | 21.919.387,74 |
+| ANEXO IV |  |  |  |
+| UF | CÓD. IBGE | ENTE FEDERATIVO | PFVS ANUAL (R$) |
+| PA | 150000 | SES/PA | 16.209.581,25 |
+| PA | 150010 | Abaetetuba | 876.290,60 |
+| PA | 150013 | Abel Figueiredo | 41.312,13 |
+| PA | 150020 | Acará | 415.352,09 |
+| PA | 150030 | Afuá | 291.957,12 |
+| PA | 150034 | Água Azul do Norte | 211.315,92 |
+| PA | 150040 | Alenquer | 315.631,43 |
+| PA | 150050 | Almeirim | 267.448,44 |
+| PA | 150060 | Altamira | 1.004.084,04 |
+| PA | 150070 | Anajás | 162.631,93 |
+| PA | 150080 | Ananindeua | 3.540.151,02 |
+| PA | 150085 | Anapu | 154.804,85 |
+| PA | 150090 | Augusto Corrêa | 368.957,04 |
+| PA | 150095 | Aurora do Pará | 218.894,83 |
+| PA | 150100 | Aveiro | 94.961,60 |
+| PA | 150110 | Bagre | 170.299,05 |
+| PA | 150120 | Baião | 263.435,64 |
+| PA | 150125 | Bannach | 19.304,90 |
+| PA | 150130 | Barcarena | 826.221,17 |
+| PA | 150140 | Belém | 10.214.606,50 |
+| PA | 150145 | Belterra | 107.244,96 |
+| PA | 150150 | Benevides | 495.246,72 |
+| PA | 150157 | Bom Jesus do Tocantins | 100.274,85 |
+| PA | 150160 | Bonito | 93.771,33 |
+| PA | 150170 | Bragança | 709.488,01 |
+| PA | 150172 | Brasil Novo | 114.015,12 |
+| PA | 150175 | Brejo Grande do Araguaia | 55.212,96 |
+| PA | 150178 | Breu Branco | 366.753,15 |
+| PA | 150180 | Breves | 737.459,64 |
+| PA | 150190 | Bujaru | 269.767,68 |
+| PA | 150195 | Cachoeira do Piriá | 178.650,24 |
+| PA | 150200 | Cachoeira do Arari | 250.207,08 |
+| PA | 150210 | Cametá | 766.140,10 |
+| PA | 150215 | Canaã dos Carajás | 205.829,44 |
+| PA | 150220 | Capanema | 383.641,36 |
+| PA | 150230 | Capitão Poço | 317.882,94 |
+| PA | 150240 | Castanhal | 1.859.199,00 |
+| PA | 150250 | Chaves | 191.134,32 |
+| PA | 150260 | Colares | 67.181,51 |
+| PA | 150270 | Conceição do Araguaia | 266.069,43 |
+| PA | 150275 | Concórdia do Pará | 251.465,16 |
+| PA | 150276 | Cumaru do Norte | 74.802,91 |
+| PA | 150277 | Curionópolis | 103.454,62 |
+| PA | 150280 | Curralinho | 191.335,06 |
+| PA | 150285 | Curuá | 79.961,92 |
+| PA | 150290 | Curuçá | 271.217,58 |
+| PA | 150293 | Dom Eliseu | 331.771,22 |
+| PA | 150295 | Eldorado dos Carajás | 187.918,56 |
+| PA | 150300 | Faro | 98.863,95 |
+| PA | 150304 | Floresta do Araguaia | 188.021,28 |
+| PA | 150307 | Garrafão do Norte | 170.256,45 |
+| PA | 150309 | Goianésia do Pará | 246.459,72 |
+| PA | 150310 | Gurupá | 237.815,05 |
+| PA | 150320 | Igarapé-Açu | 231.234,00 |
+| PA | 150330 | Igarapé-Miri | 367.034,85 |
+| PA | 150340 | Inhangapi | 65.061,91 |
+| PA | 150345 | Ipixuna do Pará | 355.572,41 |
 
-<table><tr></tr><tr><td><p>PA</p></td><td><p>150350</p></td><td><p>Irituia</p></td><td><p>230.340,27</p></td></tr><tr><td><p>PA</p></td><td><p>150360</p></td><td><p>Itaituba</p></td><td><p>562.881,60</p></td></tr><tr><td><p>PA</p></td><td><p>150370</p></td><td><p>Itupiranga</p></td><td><p>351.072,84</p></td></tr><tr><td><p>PA</p></td><td><p>150375</p></td><td><p>Jacareacanga</p></td><td><p>323.789,16</p></td></tr><tr><td><p>PA</p></td><td><p>150380</p></td><td><p>Jacundá</p></td><td><p>419.512,44</p></td></tr><tr><td><p>PA</p></td><td><p>150390</p></td><td><p>Juruti</p></td><td><p>450.826,63</p></td></tr><tr><td><p>PA</p></td><td><p>150400</p></td><td><p>Limoeiro do Ajuru</p></td><td><p>196.680,01</p></td></tr><tr><td><p>PA</p></td><td><p>150405</p></td><td><p>Mãe do Rio</p></td><td><p>167.168,22</p></td></tr><tr><td><p>PA</p></td><td><p>150410</p></td><td><p>Magalhães Barata</p></td><td><p>47.510,96</p></td></tr><tr><td><p>PA</p></td><td><p>150420</p></td><td><p>Marabá</p></td><td><p>1.574.367,96</p></td></tr><tr><td><p>PA</p></td><td><p>150430</p></td><td><p>Maracanã</p></td><td><p>163.848,85</p></td></tr><tr><td><p>PA</p></td><td><p>150440</p></td><td><p>Marapanim</p></td><td><p>157.507,20</p></td></tr><tr><td><p>PA</p></td><td><p>150442</p></td><td><p>Marituba</p></td><td><p>877.105,88</p></td></tr><tr><td><p>PA</p></td><td><p>150445</p></td><td><p>Medicilândia</p></td><td><p>178.572,94</p></td></tr><tr><td><p>PA</p></td><td><p>150450</p></td><td><p>Melgaço</p></td><td><p>153.667,92</p></td></tr><tr><td><p>PA</p></td><td><p>150460</p></td><td><p>Mocajuba</p></td><td><p>172.978,53</p></td></tr><tr><td><p>PA</p></td><td><p>150470</p></td><td><p>Moju</p></td><td><p>560.593,56</p></td></tr><tr><td><p>PA</p></td><td><p>150475</p></td><td><p>Mojuí dos Campos</p></td><td><p>89.388,70</p></td></tr><tr><td><p>PA</p></td><td><p>150480</p></td><td><p>Monte Alegre</p></td><td><p>323.919,23</p></td></tr><tr><td><p>PA</p></td><td><p>150490</p></td><td><p>Muaná</p></td><td><p>345.057,48</p></td></tr><tr><td><p>PA</p></td><td><p>150495</p></td><td><p>Nova Esperança do Piriá</p></td><td><p>169.452,84</p></td></tr><tr><td><p>PA</p></td><td><p>150497</p></td><td><p>Nova Ipixuna</p></td><td><p>140.206,32</p></td></tr><tr><td><p>PA</p></td><td><p>150500</p></td><td><p>Nova Timboteua</p></td><td><p>85.366,62</p></td></tr><tr><td><p>PA</p></td><td><p>150503</p></td><td><p>Novo Progresso</p></td><td><p>240.444,99</p></td></tr><tr><td><p>PA</p></td><td><p>150506</p></td><td><p>Novo Repartimento</p></td><td><p>460.492,62</p></td></tr><tr><td><p>PA</p></td><td><p>150510</p></td><td><p>Óbidos</p></td><td><p>312.022,48</p></td></tr><tr><td><p>PA</p></td><td><p>150520</p></td><td><p>Oeiras do Pará</p></td><td><p>180.645,65</p></td></tr><tr><td><p>PA</p></td><td><p>150530</p></td><td><p>Oriximiná</p></td><td><p>627.525,23</p></td></tr><tr><td><p>PA</p></td><td><p>150540</p></td><td><p>Ourém</p></td><td><p>108.263,81</p></td></tr><tr><td><p>PA</p></td><td><p>150543</p></td><td><p>Ourilândia do Norte</p></td><td><p>182.371,03</p></td></tr><tr><td><p>PA</p></td><td><p>150548</p></td><td><p>Pacajá</p></td><td><p>264.995,34</p></td></tr><tr><td><p>PA</p></td><td><p>150549</p></td><td><p>Palestina do Pará</p></td><td><p>56.831,64</p></td></tr><tr><td><p>PA</p></td><td><p>150550</p></td><td><p>Paragominas</p></td><td><p>628.600,53</p></td></tr><tr><td><p>PA</p></td><td><p>150553</p></td><td><p>Parauapebas</p></td><td><p>1.156.100,27</p></td></tr><tr><td><p>PA</p></td><td><p>150555</p></td><td><p>Pau d'Arco</p></td><td><p>55.884,60</p></td></tr><tr><td><p>PA</p></td><td><p>150560</p></td><td><p>Peixe-Boi</p></td><td><p>45.071,43</p></td></tr><tr><td><p>PA</p></td><td><p>150563</p></td><td><p>Piçarra</p></td><td><p>72.671,89</p></td></tr><tr><td><p>PA</p></td><td><p>150565</p></td><td><p>Placas</p></td><td><p>215.447,88</p></td></tr><tr><td><p>PA</p></td><td><p>150570</p></td><td><p>Ponta de Pedras</p></td><td><p>172.647,18</p></td></tr><tr><td><p>PA</p></td><td><p>150580</p></td><td><p>Portel</p></td><td><p>446.136,00</p></td></tr><tr><td><p>PA</p></td><td><p>150590</p></td><td><p>Porto de Moz</p></td><td><p>266.794,28</p></td></tr><tr><td><p>PA</p></td><td><p>150600</p></td><td><p>Prainha</p></td><td><p>236.644,44</p></td></tr><tr><td><p>PA</p></td><td><p>150610</p></td><td><p>Primavera</p></td><td><p>60.182,83</p></td></tr><tr><td><p>PA</p></td><td><p>150611</p></td><td><p>Quatipuru</p></td><td><p>75.625,61</p></td></tr><tr><td><p>PA</p></td><td><p>150613</p></td><td><p>Redenção</p></td><td><p>471.133,31</p></td></tr><tr><td><p>PA</p></td><td><p>150616</p></td><td><p>Rio Maria</p></td><td><p>101.546,41</p></td></tr><tr><td><p>PA</p></td><td><p>150618</p></td><td><p>Rondon do Pará</p></td><td><p>290.944,69</p></td></tr><tr><td><p>PA</p></td><td><p>150619</p></td><td><p>Rurópolis</p></td><td><p>396.213,48</p></td></tr><tr><td><p>PA</p></td><td><p>150620</p></td><td><p>Salinópolis</p></td><td><p>226.065,60</p></td></tr><tr><td><p>PA</p></td><td><p>150630</p></td><td><p>Salvaterra</p></td><td><p>131.952,05</p></td></tr><tr><td><p>PA</p></td><td><p>150635</p></td><td><p>Santa Bárbara do Pará</p></td><td><p>166.624,80</p></td></tr><tr><td><p>PA</p></td><td><p>150640</p></td><td><p>Santa Cruz do Arari</p></td><td><p>56.246,44</p></td></tr><tr><td><p>PA</p></td><td><p>150650</p></td><td><p>Santa Isabel do Pará</p></td><td><p>393.273,82</p></td></tr><tr><td><p>PA</p></td><td><p>150655</p></td><td><p>Santa Luzia do Pará</p></td><td><p>185.250,48</p></td></tr><tr><td><p>PA</p></td><td><p>150658</p></td><td><p>Santa Maria das Barreiras</p></td><td><p>155.774,04</p></td></tr><tr><td><p>PA</p></td><td><p>150660</p></td><td><p>Santa Maria do Pará</p></td><td><p>138.179,44</p></td></tr><tr><td><p>PA</p></td><td><p>150670</p></td><td><p>Santana do Araguaia</p></td><td><p>474.314,76</p></td></tr><tr><td><p>PA</p></td><td><p>150680</p></td><td><p>Santarém</p></td><td><p>1.716.832,57</p></td></tr><tr><td><p>PA</p></td><td><p>150690</p></td><td><p>Santarém Novo</p></td><td><p>37.284,33</p></td></tr><tr><td><p>PA</p></td><td><p>150700</p></td><td><p>Santo Antônio do Tauá</p></td><td><p>177.477,91</p></td></tr><tr><td><p>PA</p></td><td><p>150710</p></td><td><p>São Caetano de Odivelas</p></td><td><p>100.340,91</p></td></tr><tr><td><p>PA</p></td><td><p>150715</p></td><td><p>São Domingos do Araguaia</p></td><td><p>142.024,42</p></td></tr><tr><td><p>PA</p></td><td><p>150720</p></td><td><p>São Domingos do Capim</p></td><td><p>225.103,20</p></td></tr><tr><td><p>PA</p></td><td><p>150730</p></td><td><p>São Félix do Xingu</p></td><td><p>817.902,71</p></td></tr><tr><td><p>PA</p></td><td><p>150740</p></td><td><p>São Francisco do Pará</p></td><td><p>90.152,96</p></td></tr><tr><td><p>PA</p></td><td><p>150745</p></td><td><p>São Geraldo do Araguaia</p></td><td><p>144.412,55</p></td></tr><tr><td><p>PA</p></td><td><p>150746</p></td><td><p>São João da Ponta</p></td><td><p>34.107,78</p></td></tr><tr><td><p>PA</p></td><td><p>150747</p></td><td><p>São João de Pirabas</p></td><td><p>128.061,36</p></td></tr><tr><td><p>PA</p></td><td><p>150750</p></td><td><p>São João do Araguaia</p></td><td><p>77.790,92</p></td></tr><tr><td><p>PA</p></td><td><p>150760</p></td><td><p>São Miguel do Guamá</p></td><td><p>327.731,99</p></td></tr><tr><td><p>PA</p></td><td><p>150770</p></td><td><p>São Sebastião da Boa Vista</p></td><td><p>147.994,71</p></td></tr><tr><td><p>PA</p></td><td><p>150775</p></td><td><p>Sapucaia</p></td><td><p>32.942,29</p></td></tr><tr><td><p>PA</p></td><td><p>150780</p></td><td><p>Senador José Porfírio</p></td><td><p>72.220,56</p></td></tr><tr><td><p>PA</p></td><td><p>150790</p></td><td><p>Soure</p></td><td><p>141.013,18</p></td></tr><tr><td><p>PA</p></td><td><p>150795</p></td><td><p>Tailândia</p></td><td><p>590.293,51</p></td></tr><tr><td><p>PA</p></td><td><p>150796</p></td><td><p>Terra Alta</p></td><td><p>65.124,75</p></td></tr><tr><td><p>PA</p></td><td><p>150797</p></td><td><p>Terra Santa</p></td><td><p>131.093,04</p></td></tr><tr><td><p>PA</p></td><td><p>150800</p></td><td><p>Tomé-Açu</p></td><td><p>352.555,84</p></td></tr><tr><td><p>PA</p></td><td><p>150803</p></td><td><p>Tracuateua</p></td><td><p>215.438,34</p></td></tr><tr><td><p>PA</p></td><td><p>150805</p></td><td><p>Trairão</p></td><td><p>147.361,80</p></td></tr><tr><td><p>PA</p></td><td><p>150808</p></td><td><p>Tucumã</p></td><td><p>220.003,88</p></td></tr><tr><td><p>PA</p></td><td><p>150810</p></td><td><p>Tucuruí</p></td><td><p>631.399,99</p></td></tr><tr><td><p>PA</p></td><td><p>150812</p></td><td><p>Ulianópolis</p></td><td><p>376.753,02</p></td></tr><tr><td><p>PA</p></td><td><p>150815</p></td><td><p>Uruará</p></td><td><p>255.557,14</p></td></tr><tr><td><p>PA</p></td><td><p>150820</p></td><td><p>Vigia</p></td><td><p>298.320,44</p></td></tr><tr><td><p>PA</p></td><td><p>150830</p></td><td><p>Viseu</p></td><td><p>568.796,64</p></td></tr><tr><td><p>PA</p></td><td><p>150835</p></td><td><p>Vitória do Xingu</p></td><td><p>84.092,56</p></td></tr><tr><td><p>PA</p></td><td><p>150840</p></td><td><p>Xinguara</p></td><td><p>248.695,57</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>TOTAL</p></td><td><p>72.048.274,12</p></td></tr><tr><td><p>ANEXO V</p></td></tr><tr><td><p>UF</p></td><td><p>CÓD. IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>PFVS ANUAL (R$)</p></td></tr><tr><td><p>RN</p></td><td><p>240000</p></td><td><p>SES/RN</p></td><td><p>4.548.957,61</p></td></tr><tr><td><p>RN</p></td><td><p>240010</p></td><td><p>Acari</p></td><td><p>36.265,60</p></td></tr><tr><td><p>RN</p></td><td><p>240020</p></td><td><p>Açu</p></td><td><p>186.185,60</p></td></tr><tr><td><p>RN</p></td><td><p>240030</p></td><td><p>Afonso Bezerra</p></td><td><p>35.875,20</p></td></tr><tr><td><p>RN</p></td><td><p>240040</p></td><td><p>Água Nova</p></td><td><p>17.962,56</p></td></tr><tr><td><p>RN</p></td><td><p>240050</p></td><td><p>Alexandria</p></td><td><p>44.246,40</p></td></tr><tr><td><p>RN</p></td><td><p>240060</p></td><td><p>Almino Afonso</p></td><td><p>15.532,80</p></td></tr><tr><td><p>RN</p></td><td><p>240070</p></td><td><p>Alto do Rodrigues</p></td><td><p>45.968,00</p></td></tr><tr><td><p>RN</p></td><td><p>240080</p></td><td><p>Angicos</p></td><td><p>38.108,80</p></td></tr><tr><td><p>RN</p></td><td><p>240090</p></td><td><p>Antônio Martins</p></td><td><p>23.158,40</p></td></tr><tr><td><p>RN</p></td><td><p>240100</p></td><td><p>Apodi</p></td><td><p>116.233,60</p></td></tr><tr><td><p>RN</p></td><td><p>240110</p></td><td><p>Areia Branca</p></td><td><p>87.683,20</p></td></tr><tr><td><p>RN</p></td><td><p>240120</p></td><td><p>Arês</p></td><td><p>45.782,40</p></td></tr><tr><td><p>RN</p></td><td><p>240130</p></td><td><p>Augusto Severo</p></td><td><p>31.257,60</p></td></tr><tr><td><p>RN</p></td><td><p>240140</p></td><td><p>Baía Formosa</p></td><td><p>29.788,80</p></td></tr><tr><td><p>RN</p></td><td><p>240145</p></td><td><p>Baraúna</p></td><td><p>89.872,00</p></td></tr><tr><td><p>RN</p></td><td><p>240150</p></td><td><p>Barcelona</p></td><td><p>13.004,80</p></td></tr><tr><td><p>RN</p></td><td><p>240160</p></td><td><p>Bento Fernandes</p></td><td><p>17.686,40</p></td></tr><tr><td><p>RN</p></td><td><p>240165</p></td><td><p>Bodó</p></td><td><p>7.382,40</p></td></tr><tr><td><p>RN</p></td><td><p>240170</p></td><td><p>Bom Jesus</p></td><td><p>32.812,80</p></td></tr><tr><td><p>RN</p></td><td><p>240180</p></td><td><p>Brejinho</p></td><td><p>40.704,00</p></td></tr><tr><td><p>RN</p></td><td><p>240185</p></td><td><p>Caiçara do Norte</p></td><td><p>36.498,24</p></td></tr><tr><td><p>RN</p></td><td><p>240190</p></td><td><p>Caiçara do Rio do Vento</p></td><td><p>11.776,00</p></td></tr><tr><td><p>RN</p></td><td><p>240200</p></td><td><p>Caicó</p></td><td><p>218.310,40</p></td></tr><tr><td><p>RN</p></td><td><p>240210</p></td><td><p>Campo Redondo</p></td><td><p>35.980,80</p></td></tr><tr><td><p>RN</p></td><td><p>240220</p></td><td><p>Canguaretama</p></td><td><p>109.654,40</p></td></tr><tr><td><p>RN</p></td><td><p>240230</p></td><td><p>Caraúbas</p></td><td><p>66.262,40</p></td></tr><tr><td><p>RN</p></td><td><p>240240</p></td><td><p>Carnaúba dos Dantas</p></td><td><p>26.201,60</p></td></tr><tr><td><p>RN</p></td><td><p>240250</p></td><td><p>Carnaubais</p></td><td><p>59.287,56</p></td></tr><tr><td><p>RN</p></td><td><p>240260</p></td><td><p>Ceará-Mirim</p></td><td><p>236.316,80</p></td></tr><tr><td><p>RN</p></td><td><p>240270</p></td><td><p>Cerro Corá</p></td><td><p>36.300,80</p></td></tr><tr><td><p>RN</p></td><td><p>240280</p></td><td><p>Coronel Ezequiel</p></td><td><p>17.897,60</p></td></tr><tr><td><p>RN</p></td><td><p>240290</p></td><td><p>Coronel João Pessoa</p></td><td><p>15.936,00</p></td></tr></table>
+| PA | 150350 | Irituia | 230.340,27 |
+| --- | --- | --- | --- |
+| PA | 150360 | Itaituba | 562.881,60 |
+| PA | 150370 | Itupiranga | 351.072,84 |
+| PA | 150375 | Jacareacanga | 323.789,16 |
+| PA | 150380 | Jacundá | 419.512,44 |
+| PA | 150390 | Juruti | 450.826,63 |
+| PA | 150400 | Limoeiro do Ajuru | 196.680,01 |
+| PA | 150405 | Mãe do Rio | 167.168,22 |
+| PA | 150410 | Magalhães Barata | 47.510,96 |
+| PA | 150420 | Marabá | 1.574.367,96 |
+| PA | 150430 | Maracanã | 163.848,85 |
+| PA | 150440 | Marapanim | 157.507,20 |
+| PA | 150442 | Marituba | 877.105,88 |
+| PA | 150445 | Medicilândia | 178.572,94 |
+| PA | 150450 | Melgaço | 153.667,92 |
+| PA | 150460 | Mocajuba | 172.978,53 |
+| PA | 150470 | Moju | 560.593,56 |
+| PA | 150475 | Mojuí dos Campos | 89.388,70 |
+| PA | 150480 | Monte Alegre | 323.919,23 |
+| PA | 150490 | Muaná | 345.057,48 |
+| PA | 150495 | Nova Esperança do Piriá | 169.452,84 |
+| PA | 150497 | Nova Ipixuna | 140.206,32 |
+| PA | 150500 | Nova Timboteua | 85.366,62 |
+| PA | 150503 | Novo Progresso | 240.444,99 |
+| PA | 150506 | Novo Repartimento | 460.492,62 |
+| PA | 150510 | Óbidos | 312.022,48 |
+| PA | 150520 | Oeiras do Pará | 180.645,65 |
+| PA | 150530 | Oriximiná | 627.525,23 |
+| PA | 150540 | Ourém | 108.263,81 |
+| PA | 150543 | Ourilândia do Norte | 182.371,03 |
+| PA | 150548 | Pacajá | 264.995,34 |
+| PA | 150549 | Palestina do Pará | 56.831,64 |
+| PA | 150550 | Paragominas | 628.600,53 |
+| PA | 150553 | Parauapebas | 1.156.100,27 |
+| PA | 150555 | Pau d'Arco | 55.884,60 |
+| PA | 150560 | Peixe-Boi | 45.071,43 |
+| PA | 150563 | Piçarra | 72.671,89 |
+| PA | 150565 | Placas | 215.447,88 |
+| PA | 150570 | Ponta de Pedras | 172.647,18 |
+| PA | 150580 | Portel | 446.136,00 |
+| PA | 150590 | Porto de Moz | 266.794,28 |
+| PA | 150600 | Prainha | 236.644,44 |
+| PA | 150610 | Primavera | 60.182,83 |
+| PA | 150611 | Quatipuru | 75.625,61 |
+| PA | 150613 | Redenção | 471.133,31 |
+| PA | 150616 | Rio Maria | 101.546,41 |
+| PA | 150618 | Rondon do Pará | 290.944,69 |
+| PA | 150619 | Rurópolis | 396.213,48 |
+| PA | 150620 | Salinópolis | 226.065,60 |
+| PA | 150630 | Salvaterra | 131.952,05 |
+| PA | 150635 | Santa Bárbara do Pará | 166.624,80 |
+| PA | 150640 | Santa Cruz do Arari | 56.246,44 |
+| PA | 150650 | Santa Isabel do Pará | 393.273,82 |
+| PA | 150655 | Santa Luzia do Pará | 185.250,48 |
+| PA | 150658 | Santa Maria das Barreiras | 155.774,04 |
+| PA | 150660 | Santa Maria do Pará | 138.179,44 |
+| PA | 150670 | Santana do Araguaia | 474.314,76 |
+| PA | 150680 | Santarém | 1.716.832,57 |
+| PA | 150690 | Santarém Novo | 37.284,33 |
+| PA | 150700 | Santo Antônio do Tauá | 177.477,91 |
+| PA | 150710 | São Caetano de Odivelas | 100.340,91 |
+| PA | 150715 | São Domingos do Araguaia | 142.024,42 |
+| PA | 150720 | São Domingos do Capim | 225.103,20 |
+| PA | 150730 | São Félix do Xingu | 817.902,71 |
+| PA | 150740 | São Francisco do Pará | 90.152,96 |
+| PA | 150745 | São Geraldo do Araguaia | 144.412,55 |
+| PA | 150746 | São João da Ponta | 34.107,78 |
+| PA | 150747 | São João de Pirabas | 128.061,36 |
+| PA | 150750 | São João do Araguaia | 77.790,92 |
+| PA | 150760 | São Miguel do Guamá | 327.731,99 |
+| PA | 150770 | São Sebastião da Boa Vista | 147.994,71 |
+| PA | 150775 | Sapucaia | 32.942,29 |
+| PA | 150780 | Senador José Porfírio | 72.220,56 |
+| PA | 150790 | Soure | 141.013,18 |
+| PA | 150795 | Tailândia | 590.293,51 |
+| PA | 150796 | Terra Alta | 65.124,75 |
+| PA | 150797 | Terra Santa | 131.093,04 |
+| PA | 150800 | Tomé-Açu | 352.555,84 |
+| PA | 150803 | Tracuateua | 215.438,34 |
+| PA | 150805 | Trairão | 147.361,80 |
+| PA | 150808 | Tucumã | 220.003,88 |
+| PA | 150810 | Tucuruí | 631.399,99 |
+| PA | 150812 | Ulianópolis | 376.753,02 |
+| PA | 150815 | Uruará | 255.557,14 |
+| PA | 150820 | Vigia | 298.320,44 |
+| PA | 150830 | Viseu | 568.796,64 |
+| PA | 150835 | Vitória do Xingu | 84.092,56 |
+| PA | 150840 | Xinguara | 248.695,57 |
+|  |  | TOTAL | 72.048.274,12 |
+| ANEXO V |  |  |  |
+| UF | CÓD. IBGE | ENTE FEDERATIVO | PFVS ANUAL (R$) |
+| RN | 240000 | SES/RN | 4.548.957,61 |
+| RN | 240010 | Acari | 36.265,60 |
+| RN | 240020 | Açu | 186.185,60 |
+| RN | 240030 | Afonso Bezerra | 35.875,20 |
+| RN | 240040 | Água Nova | 17.962,56 |
+| RN | 240050 | Alexandria | 44.246,40 |
+| RN | 240060 | Almino Afonso | 15.532,80 |
+| RN | 240070 | Alto do Rodrigues | 45.968,00 |
+| RN | 240080 | Angicos | 38.108,80 |
+| RN | 240090 | Antônio Martins | 23.158,40 |
+| RN | 240100 | Apodi | 116.233,60 |
+| RN | 240110 | Areia Branca | 87.683,20 |
+| RN | 240120 | Arês | 45.782,40 |
+| RN | 240130 | Augusto Severo | 31.257,60 |
+| RN | 240140 | Baía Formosa | 29.788,80 |
+| RN | 240145 | Baraúna | 89.872,00 |
+| RN | 240150 | Barcelona | 13.004,80 |
+| RN | 240160 | Bento Fernandes | 17.686,40 |
+| RN | 240165 | Bodó | 7.382,40 |
+| RN | 240170 | Bom Jesus | 32.812,80 |
+| RN | 240180 | Brejinho | 40.704,00 |
+| RN | 240185 | Caiçara do Norte | 36.498,24 |
+| RN | 240190 | Caiçara do Rio do Vento | 11.776,00 |
+| RN | 240200 | Caicó | 218.310,40 |
+| RN | 240210 | Campo Redondo | 35.980,80 |
+| RN | 240220 | Canguaretama | 109.654,40 |
+| RN | 240230 | Caraúbas | 66.262,40 |
+| RN | 240240 | Carnaúba dos Dantas | 26.201,60 |
+| RN | 240250 | Carnaubais | 59.287,56 |
+| RN | 240260 | Ceará-Mirim | 236.316,80 |
+| RN | 240270 | Cerro Corá | 36.300,80 |
+| RN | 240280 | Coronel Ezequiel | 17.897,60 |
+| RN | 240290 | Coronel João Pessoa | 15.936,00 |
 
-<table><tr></tr><tr><td><p>RN</p></td><td><p>240300</p></td><td><p>Cruzeta</p></td><td><p>26.070,40</p></td></tr><tr><td><p>RN</p></td><td><p>240310</p></td><td><p>Currais Novos</p></td><td><p>144.729,60</p></td></tr><tr><td><p>RN</p></td><td><p>240320</p></td><td><p>Doutor Severiano</p></td><td><p>23.008,00</p></td></tr><tr><td><p>RN</p></td><td><p>240325</p></td><td><p>Parnamirim</p></td><td><p>1.062.136,53</p></td></tr><tr><td><p>RN</p></td><td><p>240330</p></td><td><p>Encanto</p></td><td><p>31.219,56</p></td></tr><tr><td><p>RN</p></td><td><p>240340</p></td><td><p>Equador</p></td><td><p>19.580,80</p></td></tr><tr><td><p>RN</p></td><td><p>240350</p></td><td><p>Espírito Santo</p></td><td><p>34.246,40</p></td></tr><tr><td><p>RN</p></td><td><p>240360</p></td><td><p>Extremoz</p></td><td><p>118.140,27</p></td></tr><tr><td><p>RN</p></td><td><p>240370</p></td><td><p>Felipe Guerra</p></td><td><p>19.366,40</p></td></tr><tr><td><p>RN</p></td><td><p>240375</p></td><td><p>Fernando Pedroza</p></td><td><p>9.830,40</p></td></tr><tr><td><p>RN</p></td><td><p>240380</p></td><td><p>Florânia</p></td><td><p>29.638,40</p></td></tr><tr><td><p>RN</p></td><td><p>240390</p></td><td><p>Francisco Dantas</p></td><td><p>16.138,68</p></td></tr><tr><td><p>RN</p></td><td><p>240400</p></td><td><p>Frutuoso Gomes</p></td><td><p>13.376,00</p></td></tr><tr><td><p>RN</p></td><td><p>240410</p></td><td><p>Galinhos</p></td><td><p>8.688,00</p></td></tr><tr><td><p>RN</p></td><td><p>240420</p></td><td><p>Goianinha</p></td><td><p>83.417,60</p></td></tr><tr><td><p>RN</p></td><td><p>240430</p></td><td><p>Governador Dix-Sept Rosado</p></td><td><p>42.102,40</p></td></tr><tr><td><p>RN</p></td><td><p>240440</p></td><td><p>Grossos</p></td><td><p>33.235,20</p></td></tr><tr><td><p>RN</p></td><td><p>240450</p></td><td><p>Guamaré</p></td><td><p>48.988,80</p></td></tr><tr><td><p>RN</p></td><td><p>240460</p></td><td><p>Ielmo Marinho</p></td><td><p>43.884,80</p></td></tr><tr><td><p>RN</p></td><td><p>240470</p></td><td><p>Ipanguaçu</p></td><td><p>49.484,80</p></td></tr><tr><td><p>RN</p></td><td><p>240480</p></td><td><p>Ipueira</p></td><td><p>7.203,20</p></td></tr><tr><td><p>RN</p></td><td><p>240485</p></td><td><p>Itajá</p></td><td><p>41.716,20</p></td></tr><tr><td><p>RN</p></td><td><p>240490</p></td><td><p>Itaú</p></td><td><p>18.976,00</p></td></tr><tr><td><p>RN</p></td><td><p>240500</p></td><td><p>Jaçanã</p></td><td><p>29.017,60</p></td></tr><tr><td><p>RN</p></td><td><p>240510</p></td><td><p>Jandaíra</p></td><td><p>39.424,32</p></td></tr><tr><td><p>RN</p></td><td><p>240520</p></td><td><p>Janduís</p></td><td><p>17.235,20</p></td></tr><tr><td><p>RN</p></td><td><p>240530</p></td><td><p>Januário Cicco</p></td><td><p>32.307,20</p></td></tr><tr><td><p>RN</p></td><td><p>240540</p></td><td><p>Japi</p></td><td><p>16.790,40</p></td></tr><tr><td><p>RN</p></td><td><p>240550</p></td><td><p>Jardim de Angicos</p></td><td><p>8.521,60</p></td></tr><tr><td><p>RN</p></td><td><p>240560</p></td><td><p>Jardim de Piranhas</p></td><td><p>47.545,60</p></td></tr><tr><td><p>RN</p></td><td><p>240570</p></td><td><p>Jardim do Seridó</p></td><td><p>40.252,80</p></td></tr><tr><td><p>RN</p></td><td><p>240580</p></td><td><p>João Câmara</p></td><td><p>193.329,36</p></td></tr><tr><td><p>RN</p></td><td><p>240590</p></td><td><p>João Dias</p></td><td><p>8.624,00</p></td></tr><tr><td><p>RN</p></td><td><p>240600</p></td><td><p>José da Penha</p></td><td><p>19.360,00</p></td></tr><tr><td><p>RN</p></td><td><p>240610</p></td><td><p>Jucurutu</p></td><td><p>59.296,00</p></td></tr><tr><td><p>RN</p></td><td><p>240615</p></td><td><p>Jundiá</p></td><td><p>12.512,00</p></td></tr><tr><td><p>RN</p></td><td><p>240620</p></td><td><p>Lagoa d'Anta</p></td><td><p>21.737,60</p></td></tr><tr><td><p>RN</p></td><td><p>240630</p></td><td><p>Lagoa de Pedras</p></td><td><p>24.252,80</p></td></tr><tr><td><p>RN</p></td><td><p>240640</p></td><td><p>Lagoa de Velhos</p></td><td><p>8.867,20</p></td></tr><tr><td><p>RN</p></td><td><p>240650</p></td><td><p>Lagoa Nova</p></td><td><p>49.888,00</p></td></tr><tr><td><p>RN</p></td><td><p>240660</p></td><td><p>Lagoa Salgada</p></td><td><p>26.460,80</p></td></tr><tr><td><p>RN</p></td><td><p>240670</p></td><td><p>Lajes</p></td><td><p>36.211,20</p></td></tr><tr><td><p>RN</p></td><td><p>240680</p></td><td><p>Lajes Pintadas</p></td><td><p>15.430,40</p></td></tr><tr><td><p>RN</p></td><td><p>240690</p></td><td><p>Lucrécia</p></td><td><p>12.806,40</p></td></tr><tr><td><p>RN</p></td><td><p>240700</p></td><td><p>Luís Gomes</p></td><td><p>32.675,20</p></td></tr><tr><td><p>RN</p></td><td><p>240710</p></td><td><p>Macaíba</p></td><td><p>333.729,27</p></td></tr><tr><td><p>RN</p></td><td><p>240720</p></td><td><p>Macau</p></td><td><p>101.948,80</p></td></tr><tr><td><p>RN</p></td><td><p>240725</p></td><td><p>Major Sales</p></td><td><p>12.806,40</p></td></tr><tr><td><p>RN</p></td><td><p>240730</p></td><td><p>Marcelino Vieira</p></td><td><p>27.174,40</p></td></tr><tr><td><p>RN</p></td><td><p>240740</p></td><td><p>Martins</p></td><td><p>28.137,60</p></td></tr><tr><td><p>RN</p></td><td><p>240750</p></td><td><p>Maxaranguape</p></td><td><p>67.348,68</p></td></tr><tr><td><p>RN</p></td><td><p>240760</p></td><td><p>Messias Targino</p></td><td><p>14.745,60</p></td></tr><tr><td><p>RN</p></td><td><p>240770</p></td><td><p>Montanhas</p></td><td><p>36.809,60</p></td></tr><tr><td><p>RN</p></td><td><p>240780</p></td><td><p>Monte Alegre</p></td><td><p>71.878,40</p></td></tr><tr><td><p>RN</p></td><td><p>240790</p></td><td><p>Monte das Gameleiras</p></td><td><p>12.458,04</p></td></tr><tr><td><p>RN</p></td><td><p>240800</p></td><td><p>Mossoró</p></td><td><p>1.425.980,80</p></td></tr><tr><td><p>RN</p></td><td><p>240810</p></td><td><p>Natal</p></td><td><p>3.931.200,60</p></td></tr><tr><td><p>RN</p></td><td><p>240820</p></td><td><p>Nísia Floresta</p></td><td><p>87.590,40</p></td></tr><tr><td><p>RN</p></td><td><p>240830</p></td><td><p>Nova Cruz</p></td><td><p>120.624,00</p></td></tr><tr><td><p>RN</p></td><td><p>240840</p></td><td><p>Olho-d'Água do Borges</p></td><td><p>13.916,80</p></td></tr><tr><td><p>RN</p></td><td><p>240850</p></td><td><p>Ouro Branco</p></td><td><p>15.622,40</p></td></tr><tr><td><p>RN</p></td><td><p>240860</p></td><td><p>Paraná</p></td><td><p>23.560,68</p></td></tr><tr><td><p>RN</p></td><td><p>240870</p></td><td><p>Paraú</p></td><td><p>12.348,80</p></td></tr><tr><td><p>RN</p></td><td><p>240880</p></td><td><p>Parazinho</p></td><td><p>16.825,60</p></td></tr><tr><td><p>RN</p></td><td><p>240890</p></td><td><p>Parelhas</p></td><td><p>69.340,80</p></td></tr><tr><td><p>RN</p></td><td><p>240895</p></td><td><p>Rio do Fogo</p></td><td><p>34.883,20</p></td></tr><tr><td><p>RN</p></td><td><p>240910</p></td><td><p>Passa e Fica</p></td><td><p>41.916,80</p></td></tr><tr><td><p>RN</p></td><td><p>240920</p></td><td><p>Passagem</p></td><td><p>17.130,48</p></td></tr><tr><td><p>RN</p></td><td><p>240930</p></td><td><p>Patu</p></td><td><p>41.100,80</p></td></tr><tr><td><p>RN</p></td><td><p>240933</p></td><td><p>Santa Maria</p></td><td><p>30.304,92</p></td></tr><tr><td><p>RN</p></td><td><p>240940</p></td><td><p>Pau dos Ferros</p></td><td><p>97.446,40</p></td></tr><tr><td><p>RN</p></td><td><p>240950</p></td><td><p>Pedra Grande</p></td><td><p>19.312,44</p></td></tr><tr><td><p>RN</p></td><td><p>240960</p></td><td><p>Pedra Preta</p></td><td><p>14.364,48</p></td></tr><tr><td><p>RN</p></td><td><p>240970</p></td><td><p>Pedro Avelino</p></td><td><p>22.201,60</p></td></tr><tr><td><p>RN</p></td><td><p>240980</p></td><td><p>Pedro Velho</p></td><td><p>82.396,44</p></td></tr><tr><td><p>RN</p></td><td><p>240990</p></td><td><p>Pendências</p></td><td><p>48.265,60</p></td></tr><tr><td><p>RN</p></td><td><p>241000</p></td><td><p>Pilões</p></td><td><p>12.275,20</p></td></tr><tr><td><p>RN</p></td><td><p>241010</p></td><td><p>Poço Branco</p></td><td><p>49.337,60</p></td></tr><tr><td><p>RN</p></td><td><p>241020</p></td><td><p>Portalegre</p></td><td><p>25.308,80</p></td></tr><tr><td><p>RN</p></td><td><p>241025</p></td><td><p>Porto do Mangue</p></td><td><p>21.724,80</p></td></tr><tr><td><p>RN</p></td><td><p>241030</p></td><td><p>Presidente Juscelino</p></td><td><p>32.316,80</p></td></tr><tr><td><p>RN</p></td><td><p>241040</p></td><td><p>Pureza</p></td><td><p>52.719,60</p></td></tr><tr><td><p>RN</p></td><td><p>241050</p></td><td><p>Rafael Fernandes</p></td><td><p>16.368,00</p></td></tr><tr><td><p>RN</p></td><td><p>241060</p></td><td><p>Rafael Godeiro</p></td><td><p>10.348,80</p></td></tr><tr><td><p>RN</p></td><td><p>241070</p></td><td><p>Riacho da Cruz</p></td><td><p>11.411,20</p></td></tr><tr><td><p>RN</p></td><td><p>241080</p></td><td><p>Riacho de Santana</p></td><td><p>13.686,40</p></td></tr><tr><td><p>RN</p></td><td><p>241090</p></td><td><p>Riachuelo</p></td><td><p>25.840,00</p></td></tr><tr><td><p>RN</p></td><td><p>241100</p></td><td><p>Rodolfo Fernandes</p></td><td><p>14.544,00</p></td></tr><tr><td><p>RN</p></td><td><p>241105</p></td><td><p>Tibau</p></td><td><p>13.120,00</p></td></tr><tr><td><p>RN</p></td><td><p>241110</p></td><td><p>Ruy Barbosa</p></td><td><p>11.740,80</p></td></tr><tr><td><p>RN</p></td><td><p>241120</p></td><td><p>Santa Cruz</p></td><td><p>126.934,40</p></td></tr><tr><td><p>RN</p></td><td><p>241140</p></td><td><p>Santana do Matos</p></td><td><p>42.524,80</p></td></tr><tr><td><p>RN</p></td><td><p>241142</p></td><td><p>Santana do Seridó</p></td><td><p>8.643,20</p></td></tr><tr><td><p>RN</p></td><td><p>241150</p></td><td><p>Santo Antônio</p></td><td><p>77.504,00</p></td></tr><tr><td><p>RN</p></td><td><p>241160</p></td><td><p>São Bento do Norte</p></td><td><p>16.348,08</p></td></tr><tr><td><p>RN</p></td><td><p>241170</p></td><td><p>São Bento do Trairí</p></td><td><p>14.160,00</p></td></tr><tr><td><p>RN</p></td><td><p>241180</p></td><td><p>São Fernando</p></td><td><p>11.574,40</p></td></tr><tr><td><p>RN</p></td><td><p>241190</p></td><td><p>São Francisco do Oeste</p></td><td><p>13.561,60</p></td></tr><tr><td><p>RN</p></td><td><p>241200</p></td><td><p>São Gonçalo do Amarante</p></td><td><p>423.221,64</p></td></tr><tr><td><p>RN</p></td><td><p>241210</p></td><td><p>São João do Sabugi</p></td><td><p>20.032,00</p></td></tr><tr><td><p>RN</p></td><td><p>241220</p></td><td><p>São José de Mipibu</p></td><td><p>140.784,00</p></td></tr><tr><td><p>RN</p></td><td><p>241230</p></td><td><p>São José do Campestre</p></td><td><p>41.622,40</p></td></tr><tr><td><p>RN</p></td><td><p>241240</p></td><td><p>São José do Seridó</p></td><td><p>14.857,60</p></td></tr><tr><td><p>RN</p></td><td><p>241250</p></td><td><p>São Miguel</p></td><td><p>75.552,00</p></td></tr><tr><td><p>RN</p></td><td><p>241255</p></td><td><p>São Miguel do Gostoso</p></td><td><p>30.739,20</p></td></tr><tr><td><p>RN</p></td><td><p>241260</p></td><td><p>São Paulo do Potengi</p></td><td><p>56.230,40</p></td></tr><tr><td><p>RN</p></td><td><p>241270</p></td><td><p>São Pedro</p></td><td><p>19.644,80</p></td></tr><tr><td><p>RN</p></td><td><p>241280</p></td><td><p>São Rafael</p></td><td><p>26.697,60</p></td></tr><tr><td><p>RN</p></td><td><p>241290</p></td><td><p>São Tomé</p></td><td><p>35.913,60</p></td></tr><tr><td><p>RN</p></td><td><p>241300</p></td><td><p>São Vicente</p></td><td><p>20.700,80</p></td></tr><tr><td><p>RN</p></td><td><p>241310</p></td><td><p>Senador Elói de Souza</p></td><td><p>19.801,60</p></td></tr><tr><td><p>RN</p></td><td><p>241320</p></td><td><p>Senador Georgino Avelino</p></td><td><p>14.153,60</p></td></tr><tr><td><p>RN</p></td><td><p>241330</p></td><td><p>Serra de São Bento</p></td><td><p>18.784,00</p></td></tr><tr><td><p>RN</p></td><td><p>241335</p></td><td><p>Serra do Mel</p></td><td><p>37.881,60</p></td></tr><tr><td><p>RN</p></td><td><p>241340</p></td><td><p>Serra Negra do Norte</p></td><td><p>26.160,00</p></td></tr><tr><td><p>RN</p></td><td><p>241350</p></td><td><p>Serrinha</p></td><td><p>20.550,40</p></td></tr><tr><td><p>RN</p></td><td><p>241355</p></td><td><p>Serrinha dos Pintos</p></td><td><p>15.491,20</p></td></tr><tr><td><p>RN</p></td><td><p>241360</p></td><td><p>Severiano Melo</p></td><td><p>10.080,00</p></td></tr><tr><td><p>RN</p></td><td><p>241370</p></td><td><p>Sítio Novo</p></td><td><p>17.689,60</p></td></tr><tr><td><p>RN</p></td><td><p>241380</p></td><td><p>Taboleiro Grande</p></td><td><p>8.211,20</p></td></tr><tr><td><p>RN</p></td><td><p>241390</p></td><td><p>Taipu</p></td><td><p>39.769,60</p></td></tr><tr><td><p>RN</p></td><td><p>241400</p></td><td><p>Tangará</p></td><td><p>50.771,20</p></td></tr><tr><td><p>RN</p></td><td><p>241410</p></td><td><p>Tenente Ananias</p></td><td><p>34.604,80</p></td></tr><tr><td><p>RN</p></td><td><p>241415</p></td><td><p>Tenente Laurentino Cruz</p></td><td><p>18.918,40</p></td></tr><tr><td><p>RN</p></td><td><p>241420</p></td><td><p>Tibau do Sul</p></td><td><p>44.464,00</p></td></tr><tr><td><p>RN</p></td><td><p>241430</p></td><td><p>Timbaúba dos Batistas</p></td><td><p>13.427,76</p></td></tr><tr><td><p>RN</p></td><td><p>241440</p></td><td><p>Touros</p></td><td><p>187.576,92</p></td></tr><tr><td><p>RN</p></td><td><p>241445</p></td><td><p>Triunfo Potiguar</p></td><td><p>18.767,04</p></td></tr><tr><td><p>RN</p></td><td><p>241450</p></td><td><p>Umarizal</p></td><td><p>60.020,40</p></td></tr><tr><td><p>RN</p></td><td><p>241460</p></td><td><p>Upanema</p></td><td><p>87.296,88</p></td></tr><tr><td><p>RN</p></td><td><p>241470</p></td><td><p>Várzea</p></td><td><p>17.772,80</p></td></tr><tr><td><p>RN</p></td><td><p>241475</p></td><td><p>Venha-Ver</p></td><td><p>13.398,40</p></td></tr><tr><td><p>RN</p></td><td><p>241480</p></td><td><p>Vera Cruz</p></td><td><p>39.587,20</p></td></tr><tr><td><p>RN</p></td><td><p>241490</p></td><td><p>Viçosa</p></td><td><p>5.539,20</p></td></tr><tr><td><p>RN</p></td><td><p>241500</p></td><td><p>Vila Flor</p></td><td><p>10.153,60</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>TOTAL</p></td><td><p>18.284.846,44</p></td></tr></table>
+| RN | 240300 | Cruzeta | 26.070,40 |
+| --- | --- | --- | --- |
+| RN | 240310 | Currais Novos | 144.729,60 |
+| RN | 240320 | Doutor Severiano | 23.008,00 |
+| RN | 240325 | Parnamirim | 1.062.136,53 |
+| RN | 240330 | Encanto | 31.219,56 |
+| RN | 240340 | Equador | 19.580,80 |
+| RN | 240350 | Espírito Santo | 34.246,40 |
+| RN | 240360 | Extremoz | 118.140,27 |
+| RN | 240370 | Felipe Guerra | 19.366,40 |
+| RN | 240375 | Fernando Pedroza | 9.830,40 |
+| RN | 240380 | Florânia | 29.638,40 |
+| RN | 240390 | Francisco Dantas | 16.138,68 |
+| RN | 240400 | Frutuoso Gomes | 13.376,00 |
+| RN | 240410 | Galinhos | 8.688,00 |
+| RN | 240420 | Goianinha | 83.417,60 |
+| RN | 240430 | Governador Dix-Sept Rosado | 42.102,40 |
+| RN | 240440 | Grossos | 33.235,20 |
+| RN | 240450 | Guamaré | 48.988,80 |
+| RN | 240460 | Ielmo Marinho | 43.884,80 |
+| RN | 240470 | Ipanguaçu | 49.484,80 |
+| RN | 240480 | Ipueira | 7.203,20 |
+| RN | 240485 | Itajá | 41.716,20 |
+| RN | 240490 | Itaú | 18.976,00 |
+| RN | 240500 | Jaçanã | 29.017,60 |
+| RN | 240510 | Jandaíra | 39.424,32 |
+| RN | 240520 | Janduís | 17.235,20 |
+| RN | 240530 | Januário Cicco | 32.307,20 |
+| RN | 240540 | Japi | 16.790,40 |
+| RN | 240550 | Jardim de Angicos | 8.521,60 |
+| RN | 240560 | Jardim de Piranhas | 47.545,60 |
+| RN | 240570 | Jardim do Seridó | 40.252,80 |
+| RN | 240580 | João Câmara | 193.329,36 |
+| RN | 240590 | João Dias | 8.624,00 |
+| RN | 240600 | José da Penha | 19.360,00 |
+| RN | 240610 | Jucurutu | 59.296,00 |
+| RN | 240615 | Jundiá | 12.512,00 |
+| RN | 240620 | Lagoa d'Anta | 21.737,60 |
+| RN | 240630 | Lagoa de Pedras | 24.252,80 |
+| RN | 240640 | Lagoa de Velhos | 8.867,20 |
+| RN | 240650 | Lagoa Nova | 49.888,00 |
+| RN | 240660 | Lagoa Salgada | 26.460,80 |
+| RN | 240670 | Lajes | 36.211,20 |
+| RN | 240680 | Lajes Pintadas | 15.430,40 |
+| RN | 240690 | Lucrécia | 12.806,40 |
+| RN | 240700 | Luís Gomes | 32.675,20 |
+| RN | 240710 | Macaíba | 333.729,27 |
+| RN | 240720 | Macau | 101.948,80 |
+| RN | 240725 | Major Sales | 12.806,40 |
+| RN | 240730 | Marcelino Vieira | 27.174,40 |
+| RN | 240740 | Martins | 28.137,60 |
+| RN | 240750 | Maxaranguape | 67.348,68 |
+| RN | 240760 | Messias Targino | 14.745,60 |
+| RN | 240770 | Montanhas | 36.809,60 |
+| RN | 240780 | Monte Alegre | 71.878,40 |
+| RN | 240790 | Monte das Gameleiras | 12.458,04 |
+| RN | 240800 | Mossoró | 1.425.980,80 |
+| RN | 240810 | Natal | 3.931.200,60 |
+| RN | 240820 | Nísia Floresta | 87.590,40 |
+| RN | 240830 | Nova Cruz | 120.624,00 |
+| RN | 240840 | Olho-d'Água do Borges | 13.916,80 |
+| RN | 240850 | Ouro Branco | 15.622,40 |
+| RN | 240860 | Paraná | 23.560,68 |
+| RN | 240870 | Paraú | 12.348,80 |
+| RN | 240880 | Parazinho | 16.825,60 |
+| RN | 240890 | Parelhas | 69.340,80 |
+| RN | 240895 | Rio do Fogo | 34.883,20 |
+| RN | 240910 | Passa e Fica | 41.916,80 |
+| RN | 240920 | Passagem | 17.130,48 |
+| RN | 240930 | Patu | 41.100,80 |
+| RN | 240933 | Santa Maria | 30.304,92 |
+| RN | 240940 | Pau dos Ferros | 97.446,40 |
+| RN | 240950 | Pedra Grande | 19.312,44 |
+| RN | 240960 | Pedra Preta | 14.364,48 |
+| RN | 240970 | Pedro Avelino | 22.201,60 |
+| RN | 240980 | Pedro Velho | 82.396,44 |
+| RN | 240990 | Pendências | 48.265,60 |
+| RN | 241000 | Pilões | 12.275,20 |
+| RN | 241010 | Poço Branco | 49.337,60 |
+| RN | 241020 | Portalegre | 25.308,80 |
+| RN | 241025 | Porto do Mangue | 21.724,80 |
+| RN | 241030 | Presidente Juscelino | 32.316,80 |
+| RN | 241040 | Pureza | 52.719,60 |
+| RN | 241050 | Rafael Fernandes | 16.368,00 |
+| RN | 241060 | Rafael Godeiro | 10.348,80 |
+| RN | 241070 | Riacho da Cruz | 11.411,20 |
+| RN | 241080 | Riacho de Santana | 13.686,40 |
+| RN | 241090 | Riachuelo | 25.840,00 |
+| RN | 241100 | Rodolfo Fernandes | 14.544,00 |
+| RN | 241105 | Tibau | 13.120,00 |
+| RN | 241110 | Ruy Barbosa | 11.740,80 |
+| RN | 241120 | Santa Cruz | 126.934,40 |
+| RN | 241140 | Santana do Matos | 42.524,80 |
+| RN | 241142 | Santana do Seridó | 8.643,20 |
+| RN | 241150 | Santo Antônio | 77.504,00 |
+| RN | 241160 | São Bento do Norte | 16.348,08 |
+| RN | 241170 | São Bento do Trairí | 14.160,00 |
+| RN | 241180 | São Fernando | 11.574,40 |
+| RN | 241190 | São Francisco do Oeste | 13.561,60 |
+| RN | 241200 | São Gonçalo do Amarante | 423.221,64 |
+| RN | 241210 | São João do Sabugi | 20.032,00 |
+| RN | 241220 | São José de Mipibu | 140.784,00 |
+| RN | 241230 | São José do Campestre | 41.622,40 |
+| RN | 241240 | São José do Seridó | 14.857,60 |
+| RN | 241250 | São Miguel | 75.552,00 |
+| RN | 241255 | São Miguel do Gostoso | 30.739,20 |
+| RN | 241260 | São Paulo do Potengi | 56.230,40 |
+| RN | 241270 | São Pedro | 19.644,80 |
+| RN | 241280 | São Rafael | 26.697,60 |
+| RN | 241290 | São Tomé | 35.913,60 |
+| RN | 241300 | São Vicente | 20.700,80 |
+| RN | 241310 | Senador Elói de Souza | 19.801,60 |
+| RN | 241320 | Senador Georgino Avelino | 14.153,60 |
+| RN | 241330 | Serra de São Bento | 18.784,00 |
+| RN | 241335 | Serra do Mel | 37.881,60 |
+| RN | 241340 | Serra Negra do Norte | 26.160,00 |
+| RN | 241350 | Serrinha | 20.550,40 |
+| RN | 241355 | Serrinha dos Pintos | 15.491,20 |
+| RN | 241360 | Severiano Melo | 10.080,00 |
+| RN | 241370 | Sítio Novo | 17.689,60 |
+| RN | 241380 | Taboleiro Grande | 8.211,20 |
+| RN | 241390 | Taipu | 39.769,60 |
+| RN | 241400 | Tangará | 50.771,20 |
+| RN | 241410 | Tenente Ananias | 34.604,80 |
+| RN | 241415 | Tenente Laurentino Cruz | 18.918,40 |
+| RN | 241420 | Tibau do Sul | 44.464,00 |
+| RN | 241430 | Timbaúba dos Batistas | 13.427,76 |
+| RN | 241440 | Touros | 187.576,92 |
+| RN | 241445 | Triunfo Potiguar | 18.767,04 |
+| RN | 241450 | Umarizal | 60.020,40 |
+| RN | 241460 | Upanema | 87.296,88 |
+| RN | 241470 | Várzea | 17.772,80 |
+| RN | 241475 | Venha-Ver | 13.398,40 |
+| RN | 241480 | Vera Cruz | 39.587,20 |
+| RN | 241490 | Viçosa | 5.539,20 |
+| RN | 241500 | Vila Flor | 10.153,60 |
+|  |  | TOTAL | 18.284.846,44 |
 
-<table><tr></tr><tr><td><p>ANEXO VI</p></td></tr><tr><td><p>UF</p></td><td><p>CÓD. IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>PFVS ANUAL (R$)</p></td></tr><tr><td><p>SC</p></td><td><p>420000</p></td><td><p>SES/SC</p></td><td><p>5.816.815,87</p></td></tr><tr><td><p>SC</p></td><td><p>420005</p></td><td><p>Abdon Batista</p></td><td><p>8.356,92</p></td></tr><tr><td><p>SC</p></td><td><p>420010</p></td><td><p>Abelardo Luz</p></td><td><p>36.407,88</p></td></tr><tr><td><p>SC</p></td><td><p>420020</p></td><td><p>Agrolândia</p></td><td><p>21.585,24</p></td></tr><tr><td><p>SC</p></td><td><p>420030</p></td><td><p>Agronômica</p></td><td><p>11.091,48</p></td></tr><tr><td><p>SC</p></td><td><p>420040</p></td><td><p>Água Doce</p></td><td><p>14.594,16</p></td></tr><tr><td><p>SC</p></td><td><p>420050</p></td><td><p>Águas de Chapecó</p></td><td><p>13.147,80</p></td></tr><tr><td><p>SC</p></td><td><p>420055</p></td><td><p>Águas Frias</p></td><td><p>8.268,84</p></td></tr><tr><td><p>SC</p></td><td><p>420060</p></td><td><p>Águas Mornas</p></td><td><p>17.130,56</p></td></tr><tr><td><p>SC</p></td><td><p>420070</p></td><td><p>Alfredo Wagner</p></td><td><p>20.318,40</p></td></tr><tr><td><p>SC</p></td><td><p>420075</p></td><td><p>Alto Bela Vista</p></td><td><p>8.088,72</p></td></tr><tr><td><p>SC</p></td><td><p>420080</p></td><td><p>Anchieta</p></td><td><p>11.897,28</p></td></tr><tr><td><p>SC</p></td><td><p>420090</p></td><td><p>Angelina</p></td><td><p>10.083,72</p></td></tr><tr><td><p>SC</p></td><td><p>420100</p></td><td><p>Anita Garibaldi</p></td><td><p>15.375,48</p></td></tr><tr><td><p>SC</p></td><td><p>420110</p></td><td><p>Anitápolis</p></td><td><p>8.656,80</p></td></tr><tr><td><p>SC</p></td><td><p>420120</p></td><td><p>Antônio Carlos</p></td><td><p>22.649,44</p></td></tr><tr><td><p>SC</p></td><td><p>420125</p></td><td><p>Apiúna</p></td><td><p>21.505,68</p></td></tr><tr><td><p>SC</p></td><td><p>420127</p></td><td><p>Arabutã</p></td><td><p>9.114,72</p></td></tr><tr><td><p>SC</p></td><td><p>420130</p></td><td><p>Araquari</p></td><td><p>71.946,72</p></td></tr><tr><td><p>SC</p></td><td><p>420140</p></td><td><p>Araranguá</p></td><td><p>136.904,40</p></td></tr><tr><td><p>SC</p></td><td><p>420150</p></td><td><p>Armazém</p></td><td><p>17.380,80</p></td></tr><tr><td><p>SC</p></td><td><p>420160</p></td><td><p>Arroio Trinta</p></td><td><p>8.798,76</p></td></tr><tr><td><p>SC</p></td><td><p>420165</p></td><td><p>Arvoredo</p></td><td><p>8.230,56</p></td></tr><tr><td><p>SC</p></td><td><p>420170</p></td><td><p>Ascurra</p></td><td><p>16.069,08</p></td></tr><tr><td><p>SC</p></td><td><p>420180</p></td><td><p>Atalanta</p></td><td><p>8.634,00</p></td></tr><tr><td><p>SC</p></td><td><p>420190</p></td><td><p>Aurora</p></td><td><p>11.603,52</p></td></tr><tr><td><p>SC</p></td><td><p>420195</p></td><td><p>Balneário Arroio do Silva</p></td><td><p>25.181,76</p></td></tr><tr><td><p>SC</p></td><td><p>420200</p></td><td><p>Balneário Camboriú</p></td><td><p>275.946,72</p></td></tr><tr><td><p>SC</p></td><td><p>420205</p></td><td><p>Balneário Barra do Sul</p></td><td><p>21.046,68</p></td></tr><tr><td><p>SC</p></td><td><p>420207</p></td><td><p>Balneário Gaivota</p></td><td><p>21.242,52</p></td></tr><tr><td><p>SC</p></td><td><p>420208</p></td><td><p>Bandeirante</p></td><td><p>8.386,56</p></td></tr><tr><td><p>SC</p></td><td><p>420209</p></td><td><p>Barra Bonita</p></td><td><p>7.967,16</p></td></tr><tr><td><p>SC</p></td><td><p>420210</p></td><td><p>Barra Velha</p></td><td><p>56.673,24</p></td></tr><tr><td><p>SC</p></td><td><p>420213</p></td><td><p>Bela Vista do Toldo</p></td><td><p>12.860,16</p></td></tr><tr><td><p>SC</p></td><td><p>420215</p></td><td><p>Belmonte</p></td><td><p>8.501,28</p></td></tr><tr><td><p>SC</p></td><td><p>420220</p></td><td><p>Benedito Novo</p></td><td><p>23.307,00</p></td></tr><tr><td><p>SC</p></td><td><p>420230</p></td><td><p>Biguaçu</p></td><td><p>184.998,36</p></td></tr><tr><td><p>SC</p></td><td><p>420240</p></td><td><p>Blumenau</p></td><td><p>913.936,56</p></td></tr><tr><td><p>SC</p></td><td><p>420243</p></td><td><p>Bocaina do Sul</p></td><td><p>8.939,28</p></td></tr><tr><td><p>SC</p></td><td><p>420245</p></td><td><p>Bombinhas</p></td><td><p>37.990,92</p></td></tr><tr><td><p>SC</p></td><td><p>420250</p></td><td><p>Bom Jardim da Serra</p></td><td><p>9.575,76</p></td></tr><tr><td><p>SC</p></td><td><p>420253</p></td><td><p>Bom Jesus</p></td><td><p>9.294,96</p></td></tr><tr><td><p>SC</p></td><td><p>420257</p></td><td><p>Bom Jesus do Oeste</p></td><td><p>8.195,64</p></td></tr><tr><td><p>SC</p></td><td><p>420260</p></td><td><p>Bom Retiro</p></td><td><p>19.983,84</p></td></tr><tr><td><p>SC</p></td><td><p>420270</p></td><td><p>Botuverá</p></td><td><p>10.404,00</p></td></tr><tr><td><p>SC</p></td><td><p>420280</p></td><td><p>Braço do Norte</p></td><td><p>66.601,92</p></td></tr><tr><td><p>SC</p></td><td><p>420285</p></td><td><p>Braço do Trombudo</p></td><td><p>9.169,80</p></td></tr><tr><td><p>SC</p></td><td><p>420287</p></td><td><p>Brunópolis</p></td><td><p>8.350,08</p></td></tr><tr><td><p>SC</p></td><td><p>420290</p></td><td><p>Brusque</p></td><td><p>319.898,76</p></td></tr><tr><td><p>SC</p></td><td><p>420300</p></td><td><p>Caçador</p></td><td><p>193.858,32</p></td></tr><tr><td><p>SC</p></td><td><p>420310</p></td><td><p>Caibi</p></td><td><p>12.674,52</p></td></tr><tr><td><p>SC</p></td><td><p>420315</p></td><td><p>Calmon</p></td><td><p>8.701,68</p></td></tr><tr><td><p>SC</p></td><td><p>420320</p></td><td><p>Camboriú</p></td><td><p>176.575,68</p></td></tr><tr><td><p>SC</p></td><td><p>420325</p></td><td><p>Capão Alto</p></td><td><p>8.323,20</p></td></tr><tr><td><p>SC</p></td><td><p>420330</p></td><td><p>Campo Alegre</p></td><td><p>24.504,48</p></td></tr><tr><td><p>SC</p></td><td><p>420340</p></td><td><p>Campo Belo do Sul</p></td><td><p>14.641,08</p></td></tr><tr><td><p>SC</p></td><td><p>420350</p></td><td><p>Campo Erê</p></td><td><p>17.925,48</p></td></tr><tr><td><p>SC</p></td><td><p>420360</p></td><td><p>Campos Novos</p></td><td><p>72.848,40</p></td></tr><tr><td><p>SC</p></td><td><p>420370</p></td><td><p>Canelinha</p></td><td><p>24.365,76</p></td></tr><tr><td><p>SC</p></td><td><p>420380</p></td><td><p>Canoinhas</p></td><td><p>123.723,12</p></td></tr><tr><td><p>SC</p></td><td><p>420390</p></td><td><p>Capinzal</p></td><td><p>45.948,96</p></td></tr><tr><td><p>SC</p></td><td><p>420395</p></td><td><p>Capivari de Baixo</p></td><td><p>49.567,92</p></td></tr><tr><td><p>SC</p></td><td><p>420400</p></td><td><p>Catanduvas</p></td><td><p>21.689,28</p></td></tr><tr><td><p>SC</p></td><td><p>420410</p></td><td><p>Caxambu do Sul</p></td><td><p>8.973,12</p></td></tr><tr><td><p>SC</p></td><td><p>420415</p></td><td><p>Celso Ramos</p></td><td><p>8.439,36</p></td></tr><tr><td><p>SC</p></td><td><p>420417</p></td><td><p>Cerro Negro</p></td><td><p>8.650,20</p></td></tr><tr><td><p>SC</p></td><td><p>420419</p></td><td><p>Chapadão do Lageado</p></td><td><p>8.835,00</p></td></tr><tr><td><p>SC</p></td><td><p>420420</p></td><td><p>Chapecó</p></td><td><p>495.089,16</p></td></tr><tr><td><p>SC</p></td><td><p>420425</p></td><td><p>Cocal do Sul</p></td><td><p>33.549,84</p></td></tr><tr><td><p>SC</p></td><td><p>420430</p></td><td><p>Concórdia</p></td><td><p>160.687,80</p></td></tr><tr><td><p>SC</p></td><td><p>420435</p></td><td><p>Cordilheira Alta</p></td><td><p>9.830,04</p></td></tr><tr><td><p>SC</p></td><td><p>420440</p></td><td><p>Coronel Freitas</p></td><td><p>20.665,20</p></td></tr><tr><td><p>SC</p></td><td><p>420445</p></td><td><p>Coronel Martins</p></td><td><p>8.485,20</p></td></tr><tr><td><p>SC</p></td><td><p>420450</p></td><td><p>Corupá</p></td><td><p>47.555,40</p></td></tr><tr><td><p>SC</p></td><td><p>420455</p></td><td><p>Correia Pinto</p></td><td><p>29.957,76</p></td></tr><tr><td><p>SC</p></td><td><p>420460</p></td><td><p>Criciúma</p></td><td><p>507.953,40</p></td></tr><tr><td><p>SC</p></td><td><p>420470</p></td><td><p>Cunha Porã</p></td><td><p>22.556,28</p></td></tr><tr><td><p>SC</p></td><td><p>420475</p></td><td><p>Cunhataí</p></td><td><p>8.249,16</p></td></tr><tr><td><p>SC</p></td><td><p>420480</p></td><td><p>Curitibanos</p></td><td><p>92.571,96</p></td></tr><tr><td><p>SC</p></td><td><p>420490</p></td><td><p>Descanso</p></td><td><p>17.133,96</p></td></tr><tr><td><p>SC</p></td><td><p>420500</p></td><td><p>Dionísio Cerqueira</p></td><td><p>31.518,00</p></td></tr><tr><td><p>SC</p></td><td><p>420510</p></td><td><p>Dona Emma</p></td><td><p>9.454,68</p></td></tr><tr><td><p>SC</p></td><td><p>420515</p></td><td><p>Doutor Pedrinho</p></td><td><p>9.577,56</p></td></tr><tr><td><p>SC</p></td><td><p>420517</p></td><td><p>Entre Rios</p></td><td><p>8.849,04</p></td></tr><tr><td><p>SC</p></td><td><p>420519</p></td><td><p>Ermo</p></td><td><p>8.173,92</p></td></tr><tr><td><p>SC</p></td><td><p>420520</p></td><td><p>Erval Velho</p></td><td><p>9.244,44</p></td></tr><tr><td><p>SC</p></td><td><p>420530</p></td><td><p>Faxinal dos Guedes</p></td><td><p>21.919,80</p></td></tr><tr><td><p>SC</p></td><td><p>420535</p></td><td><p>Flor do Sertão</p></td><td><p>7.955,28</p></td></tr><tr><td><p>SC</p></td><td><p>420540</p></td><td><p>Florianópolis</p></td><td><p>1.835.682,36</p></td></tr><tr><td><p>SC</p></td><td><p>420543</p></td><td><p>Formosa do Sul</p></td><td><p>8.333,40</p></td></tr><tr><td><p>SC</p></td><td><p>420545</p></td><td><p>Forquilhinha</p></td><td><p>65.273,28</p></td></tr><tr><td><p>SC</p></td><td><p>420550</p></td><td><p>Fraiburgo</p></td><td><p>110.958,60</p></td></tr><tr><td><p>SC</p></td><td><p>420555</p></td><td><p>Frei Rogério</p></td><td><p>8.193,24</p></td></tr><tr><td><p>SC</p></td><td><p>420560</p></td><td><p>Galvão</p></td><td><p>8.629,08</p></td></tr><tr><td><p>SC</p></td><td><p>420570</p></td><td><p>Garopaba</p></td><td><p>45.047,28</p></td></tr><tr><td><p>SC</p></td><td><p>420580</p></td><td><p>Garuva</p></td><td><p>35.657,16</p></td></tr><tr><td><p>SC</p></td><td><p>420590</p></td><td><p>Gaspar</p></td><td><p>137.479,68</p></td></tr><tr><td><p>SC</p></td><td><p>420600</p></td><td><p>Governador Celso Ramos</p></td><td><p>38.702,88</p></td></tr><tr><td><p>SC</p></td><td><p>420610</p></td><td><p>Grão Pará</p></td><td><p>13.335,48</p></td></tr><tr><td><p>SC</p></td><td><p>420620</p></td><td><p>Gravatal</p></td><td><p>23.243,76</p></td></tr><tr><td><p>SC</p></td><td><p>420630</p></td><td><p>Guabiruba</p></td><td><p>46.373,28</p></td></tr><tr><td><p>SC</p></td><td><p>420640</p></td><td><p>Guaraciaba</p></td><td><p>20.928,36</p></td></tr><tr><td><p>SC</p></td><td><p>420650</p></td><td><p>Guaramirim</p></td><td><p>88.438,32</p></td></tr><tr><td><p>SC</p></td><td><p>420660</p></td><td><p>Guarujá do Sul</p></td><td><p>10.483,56</p></td></tr><tr><td><p>SC</p></td><td><p>420665</p></td><td><p>Guatambú</p></td><td><p>9.655,32</p></td></tr><tr><td><p>SC</p></td><td><p>420670</p></td><td><p>Herval d'Oeste</p></td><td><p>45.783,72</p></td></tr><tr><td><p>SC</p></td><td><p>420675</p></td><td><p>Ibiam</p></td><td><p>8.124,24</p></td></tr><tr><td><p>SC</p></td><td><p>420680</p></td><td><p>Ibicaré</p></td><td><p>8.629,44</p></td></tr><tr><td><p>SC</p></td><td><p>420690</p></td><td><p>Ibirama</p></td><td><p>38.190,84</p></td></tr><tr><td><p>SC</p></td><td><p>420700</p></td><td><p>Içara</p></td><td><p>111.883,80</p></td></tr></table>
+| ANEXO VI |  |  |  |
+| --- | --- | --- | --- |
+| UF | CÓD. IBGE | ENTE FEDERATIVO | PFVS ANUAL (R$) |
+| SC | 420000 | SES/SC | 5.816.815,87 |
+| SC | 420005 | Abdon Batista | 8.356,92 |
+| SC | 420010 | Abelardo Luz | 36.407,88 |
+| SC | 420020 | Agrolândia | 21.585,24 |
+| SC | 420030 | Agronômica | 11.091,48 |
+| SC | 420040 | Água Doce | 14.594,16 |
+| SC | 420050 | Águas de Chapecó | 13.147,80 |
+| SC | 420055 | Águas Frias | 8.268,84 |
+| SC | 420060 | Águas Mornas | 17.130,56 |
+| SC | 420070 | Alfredo Wagner | 20.318,40 |
+| SC | 420075 | Alto Bela Vista | 8.088,72 |
+| SC | 420080 | Anchieta | 11.897,28 |
+| SC | 420090 | Angelina | 10.083,72 |
+| SC | 420100 | Anita Garibaldi | 15.375,48 |
+| SC | 420110 | Anitápolis | 8.656,80 |
+| SC | 420120 | Antônio Carlos | 22.649,44 |
+| SC | 420125 | Apiúna | 21.505,68 |
+| SC | 420127 | Arabutã | 9.114,72 |
+| SC | 420130 | Araquari | 71.946,72 |
+| SC | 420140 | Araranguá | 136.904,40 |
+| SC | 420150 | Armazém | 17.380,80 |
+| SC | 420160 | Arroio Trinta | 8.798,76 |
+| SC | 420165 | Arvoredo | 8.230,56 |
+| SC | 420170 | Ascurra | 16.069,08 |
+| SC | 420180 | Atalanta | 8.634,00 |
+| SC | 420190 | Aurora | 11.603,52 |
+| SC | 420195 | Balneário Arroio do Silva | 25.181,76 |
+| SC | 420200 | Balneário Camboriú | 275.946,72 |
+| SC | 420205 | Balneário Barra do Sul | 21.046,68 |
+| SC | 420207 | Balneário Gaivota | 21.242,52 |
+| SC | 420208 | Bandeirante | 8.386,56 |
+| SC | 420209 | Barra Bonita | 7.967,16 |
+| SC | 420210 | Barra Velha | 56.673,24 |
+| SC | 420213 | Bela Vista do Toldo | 12.860,16 |
+| SC | 420215 | Belmonte | 8.501,28 |
+| SC | 420220 | Benedito Novo | 23.307,00 |
+| SC | 420230 | Biguaçu | 184.998,36 |
+| SC | 420240 | Blumenau | 913.936,56 |
+| SC | 420243 | Bocaina do Sul | 8.939,28 |
+| SC | 420245 | Bombinhas | 37.990,92 |
+| SC | 420250 | Bom Jardim da Serra | 9.575,76 |
+| SC | 420253 | Bom Jesus | 9.294,96 |
+| SC | 420257 | Bom Jesus do Oeste | 8.195,64 |
+| SC | 420260 | Bom Retiro | 19.983,84 |
+| SC | 420270 | Botuverá | 10.404,00 |
+| SC | 420280 | Braço do Norte | 66.601,92 |
+| SC | 420285 | Braço do Trombudo | 9.169,80 |
+| SC | 420287 | Brunópolis | 8.350,08 |
+| SC | 420290 | Brusque | 319.898,76 |
+| SC | 420300 | Caçador | 193.858,32 |
+| SC | 420310 | Caibi | 12.674,52 |
+| SC | 420315 | Calmon | 8.701,68 |
+| SC | 420320 | Camboriú | 176.575,68 |
+| SC | 420325 | Capão Alto | 8.323,20 |
+| SC | 420330 | Campo Alegre | 24.504,48 |
+| SC | 420340 | Campo Belo do Sul | 14.641,08 |
+| SC | 420350 | Campo Erê | 17.925,48 |
+| SC | 420360 | Campos Novos | 72.848,40 |
+| SC | 420370 | Canelinha | 24.365,76 |
+| SC | 420380 | Canoinhas | 123.723,12 |
+| SC | 420390 | Capinzal | 45.948,96 |
+| SC | 420395 | Capivari de Baixo | 49.567,92 |
+| SC | 420400 | Catanduvas | 21.689,28 |
+| SC | 420410 | Caxambu do Sul | 8.973,12 |
+| SC | 420415 | Celso Ramos | 8.439,36 |
+| SC | 420417 | Cerro Negro | 8.650,20 |
+| SC | 420419 | Chapadão do Lageado | 8.835,00 |
+| SC | 420420 | Chapecó | 495.089,16 |
+| SC | 420425 | Cocal do Sul | 33.549,84 |
+| SC | 420430 | Concórdia | 160.687,80 |
+| SC | 420435 | Cordilheira Alta | 9.830,04 |
+| SC | 420440 | Coronel Freitas | 20.665,20 |
+| SC | 420445 | Coronel Martins | 8.485,20 |
+| SC | 420450 | Corupá | 47.555,40 |
+| SC | 420455 | Correia Pinto | 29.957,76 |
+| SC | 420460 | Criciúma | 507.953,40 |
+| SC | 420470 | Cunha Porã | 22.556,28 |
+| SC | 420475 | Cunhataí | 8.249,16 |
+| SC | 420480 | Curitibanos | 92.571,96 |
+| SC | 420490 | Descanso | 17.133,96 |
+| SC | 420500 | Dionísio Cerqueira | 31.518,00 |
+| SC | 420510 | Dona Emma | 9.454,68 |
+| SC | 420515 | Doutor Pedrinho | 9.577,56 |
+| SC | 420517 | Entre Rios | 8.849,04 |
+| SC | 420519 | Ermo | 8.173,92 |
+| SC | 420520 | Erval Velho | 9.244,44 |
+| SC | 420530 | Faxinal dos Guedes | 21.919,80 |
+| SC | 420535 | Flor do Sertão | 7.955,28 |
+| SC | 420540 | Florianópolis | 1.835.682,36 |
+| SC | 420543 | Formosa do Sul | 8.333,40 |
+| SC | 420545 | Forquilhinha | 65.273,28 |
+| SC | 420550 | Fraiburgo | 110.958,60 |
+| SC | 420555 | Frei Rogério | 8.193,24 |
+| SC | 420560 | Galvão | 8.629,08 |
+| SC | 420570 | Garopaba | 45.047,28 |
+| SC | 420580 | Garuva | 35.657,16 |
+| SC | 420590 | Gaspar | 137.479,68 |
+| SC | 420600 | Governador Celso Ramos | 38.702,88 |
+| SC | 420610 | Grão Pará | 13.335,48 |
+| SC | 420620 | Gravatal | 23.243,76 |
+| SC | 420630 | Guabiruba | 46.373,28 |
+| SC | 420640 | Guaraciaba | 20.928,36 |
+| SC | 420650 | Guaramirim | 88.438,32 |
+| SC | 420660 | Guarujá do Sul | 10.483,56 |
+| SC | 420665 | Guatambú | 9.655,32 |
+| SC | 420670 | Herval d'Oeste | 45.783,72 |
+| SC | 420675 | Ibiam | 8.124,24 |
+| SC | 420680 | Ibicaré | 8.629,44 |
+| SC | 420690 | Ibirama | 38.190,84 |
+| SC | 420700 | Içara | 111.883,80 |
 
-<table><tr></tr><tr><td><p>SC</p></td><td><p>420710</p></td><td><p>Ilhota</p></td><td><p>28.268,28</p></td></tr><tr><td><p>SC</p></td><td><p>420720</p></td><td><p>Imaruí</p></td><td><p>21.564,84</p></td></tr><tr><td><p>SC</p></td><td><p>420730</p></td><td><p>Imbituba</p></td><td><p>89.915,04</p></td></tr><tr><td><p>SC</p></td><td><p>420740</p></td><td><p>Imbuia</p></td><td><p>12.511,32</p></td></tr><tr><td><p>SC</p></td><td><p>420750</p></td><td><p>Indaial</p></td><td><p>135.653,88</p></td></tr><tr><td><p>SC</p></td><td><p>420757</p></td><td><p>Iomerê</p></td><td><p>8.795,16</p></td></tr><tr><td><p>SC</p></td><td><p>420760</p></td><td><p>Ipira</p></td><td><p>9.306,48</p></td></tr><tr><td><p>SC</p></td><td><p>420765</p></td><td><p>Iporã do Oeste</p></td><td><p>18.217,20</p></td></tr><tr><td><p>SC</p></td><td><p>420768</p></td><td><p>Ipuaçu</p></td><td><p>15.096,00</p></td></tr><tr><td><p>SC</p></td><td><p>420770</p></td><td><p>Ipumirim</p></td><td><p>15.424,44</p></td></tr><tr><td><p>SC</p></td><td><p>420775</p></td><td><p>Iraceminha</p></td><td><p>8.960,88</p></td></tr><tr><td><p>SC</p></td><td><p>420780</p></td><td><p>Irani</p></td><td><p>20.981,40</p></td></tr><tr><td><p>SC</p></td><td><p>420785</p></td><td><p>Irati</p></td><td><p>8.055,72</p></td></tr><tr><td><p>SC</p></td><td><p>420790</p></td><td><p>Irineópolis</p></td><td><p>22.711,32</p></td></tr><tr><td><p>SC</p></td><td><p>420800</p></td><td><p>Itá</p></td><td><p>12.801,00</p></td></tr><tr><td><p>SC</p></td><td><p>420810</p></td><td><p>Itaiópolis</p></td><td><p>65.808,36</p></td></tr><tr><td><p>SC</p></td><td><p>420820</p></td><td><p>Itajaí</p></td><td><p>433.734,60</p></td></tr><tr><td><p>SC</p></td><td><p>420830</p></td><td><p>Itapema</p></td><td><p>124.821,48</p></td></tr><tr><td><p>SC</p></td><td><p>420840</p></td><td><p>Itapiranga</p></td><td><p>34.033,32</p></td></tr><tr><td><p>SC</p></td><td><p>420845</p></td><td><p>Itapoá</p></td><td><p>39.484,20</p></td></tr><tr><td><p>SC</p></td><td><p>420850</p></td><td><p>Ituporanga</p></td><td><p>50.228,88</p></td></tr><tr><td><p>SC</p></td><td><p>420860</p></td><td><p>Jaborá</p></td><td><p>8.949,48</p></td></tr><tr><td><p>SC</p></td><td><p>420870</p></td><td><p>Jacinto Machado</p></td><td><p>21.499,56</p></td></tr><tr><td><p>SC</p></td><td><p>420880</p></td><td><p>Jaguaruna</p></td><td><p>39.835,08</p></td></tr><tr><td><p>SC</p></td><td><p>420890</p></td><td><p>Jaraguá do Sul</p></td><td><p>423.548,40</p></td></tr><tr><td><p>SC</p></td><td><p>420895</p></td><td><p>Jardinópolis</p></td><td><p>7.917,00</p></td></tr><tr><td><p>SC</p></td><td><p>420900</p></td><td><p>Joaçaba</p></td><td><p>60.400,32</p></td></tr><tr><td><p>SC</p></td><td><p>420910</p></td><td><p>Joinville</p></td><td><p>2.061.762,00</p></td></tr><tr><td><p>SC</p></td><td><p>420915</p></td><td><p>José Boiteux</p></td><td><p>9.969,48</p></td></tr><tr><td><p>SC</p></td><td><p>420917</p></td><td><p>Jupiá</p></td><td><p>8.160,72</p></td></tr><tr><td><p>SC</p></td><td><p>420920</p></td><td><p>Lacerdópolis</p></td><td><p>8.288,76</p></td></tr><tr><td><p>SC</p></td><td><p>420930</p></td><td><p>Lages</p></td><td><p>357.036,12</p></td></tr><tr><td><p>SC</p></td><td><p>420940</p></td><td><p>Laguna</p></td><td><p>92.434,44</p></td></tr><tr><td><p>SC</p></td><td><p>420945</p></td><td><p>Lajeado Grande</p></td><td><p>7.864,80</p></td></tr><tr><td><p>SC</p></td><td><p>420950</p></td><td><p>Laurentino</p></td><td><p>13.851,60</p></td></tr><tr><td><p>SC</p></td><td><p>420960</p></td><td><p>Lauro Muller</p></td><td><p>32.105,88</p></td></tr><tr><td><p>SC</p></td><td><p>420970</p></td><td><p>Lebon Régis</p></td><td><p>24.751,32</p></td></tr><tr><td><p>SC</p></td><td><p>420980</p></td><td><p>Leoberto Leal</p></td><td><p>8.569,92</p></td></tr><tr><td><p>SC</p></td><td><p>420985</p></td><td><p>Lindóia do Sul</p></td><td><p>9.414,60</p></td></tr><tr><td><p>SC</p></td><td><p>420990</p></td><td><p>Lontras</p></td><td><p>24.018,96</p></td></tr><tr><td><p>SC</p></td><td><p>421000</p></td><td><p>Luiz Alves</p></td><td><p>25.322,52</p></td></tr><tr><td><p>SC</p></td><td><p>421003</p></td><td><p>Luzerna</p></td><td><p>11.638,20</p></td></tr><tr><td><p>SC</p></td><td><p>421005</p></td><td><p>Macieira</p></td><td><p>8.021,52</p></td></tr><tr><td><p>SC</p></td><td><p>421010</p></td><td><p>Mafra</p></td><td><p>156.825,36</p></td></tr><tr><td><p>SC</p></td><td><p>421020</p></td><td><p>Major Gercino</p></td><td><p>8.901,00</p></td></tr><tr><td><p>SC</p></td><td><p>421030</p></td><td><p>Major Vieira</p></td><td><p>16.350,60</p></td></tr><tr><td><p>SC</p></td><td><p>421040</p></td><td><p>Maracajá</p></td><td><p>14.563,56</p></td></tr><tr><td><p>SC</p></td><td><p>421050</p></td><td><p>Maravilha</p></td><td><p>51.155,04</p></td></tr><tr><td><p>SC</p></td><td><p>421055</p></td><td><p>Marema</p></td><td><p>8.084,28</p></td></tr><tr><td><p>SC</p></td><td><p>421060</p></td><td><p>Massaranduba</p></td><td><p>50.352,24</p></td></tr><tr><td><p>SC</p></td><td><p>421070</p></td><td><p>Matos Costa</p></td><td><p>8.352,60</p></td></tr><tr><td><p>SC</p></td><td><p>421080</p></td><td><p>Meleiro</p></td><td><p>14.375,88</p></td></tr><tr><td><p>SC</p></td><td><p>421085</p></td><td><p>Mirim Doce</p></td><td><p>8.225,52</p></td></tr><tr><td><p>SC</p></td><td><p>421090</p></td><td><p>Modelo</p></td><td><p>9.164,04</p></td></tr><tr><td><p>SC</p></td><td><p>421100</p></td><td><p>Mondaí</p></td><td><p>23.451,84</p></td></tr><tr><td><p>SC</p></td><td><p>421105</p></td><td><p>Monte Carlo</p></td><td><p>19.961,40</p></td></tr><tr><td><p>SC</p></td><td><p>421110</p></td><td><p>Monte Castelo</p></td><td><p>17.280,84</p></td></tr><tr><td><p>SC</p></td><td><p>421120</p></td><td><p>Morro da Fumaça</p></td><td><p>39.397,92</p></td></tr><tr><td><p>SC</p></td><td><p>421125</p></td><td><p>Morro Grande</p></td><td><p>8.517,00</p></td></tr><tr><td><p>SC</p></td><td><p>421130</p></td><td><p>Navegantes</p></td><td><p>171.571,92</p></td></tr><tr><td><p>SC</p></td><td><p>421140</p></td><td><p>Nova Erechim</p></td><td><p>10.029,24</p></td></tr><tr><td><p>SC</p></td><td><p>421145</p></td><td><p>Nova Itaberaba</p></td><td><p>9.114,36</p></td></tr><tr><td><p>SC</p></td><td><p>421150</p></td><td><p>Nova Trento</p></td><td><p>28.761,96</p></td></tr><tr><td><p>SC</p></td><td><p>421160</p></td><td><p>Nova Veneza</p></td><td><p>45.401,16</p></td></tr><tr><td><p>SC</p></td><td><p>421165</p></td><td><p>Novo Horizonte</p></td><td><p>8.316,60</p></td></tr><tr><td><p>SC</p></td><td><p>421170</p></td><td><p>Orleans</p></td><td><p>69.532,32</p></td></tr><tr><td><p>SC</p></td><td><p>421175</p></td><td><p>Otacílio Costa</p></td><td><p>37.358,52</p></td></tr><tr><td><p>SC</p></td><td><p>421180</p></td><td><p>Ouro</p></td><td><p>15.020,52</p></td></tr><tr><td><p>SC</p></td><td><p>421185</p></td><td><p>Ouro Verde</p></td><td><p>8.214,48</p></td></tr><tr><td><p>SC</p></td><td><p>421187</p></td><td><p>Paial</p></td><td><p>7.912,08</p></td></tr><tr><td><p>SC</p></td><td><p>421189</p></td><td><p>Painel</p></td><td><p>8.291,52</p></td></tr><tr><td><p>SC</p></td><td><p>421190</p></td><td><p>Palhoça</p></td><td><p>634.965,00</p></td></tr><tr><td><p>SC</p></td><td><p>421200</p></td><td><p>Palma Sola</p></td><td><p>15.418,32</p></td></tr><tr><td><p>SC</p></td><td><p>421205</p></td><td><p>Palmeira</p></td><td><p>8.796,36</p></td></tr><tr><td><p>SC</p></td><td><p>421210</p></td><td><p>Palmitos</p></td><td><p>33.156,12</p></td></tr><tr><td><p>SC</p></td><td><p>421220</p></td><td><p>Papanduva</p></td><td><p>58.185,84</p></td></tr><tr><td><p>SC</p></td><td><p>421223</p></td><td><p>Paraíso</p></td><td><p>8.844,36</p></td></tr><tr><td><p>SC</p></td><td><p>421225</p></td><td><p>Passo de Torres</p></td><td><p>17.074,80</p></td></tr><tr><td><p>SC</p></td><td><p>421227</p></td><td><p>Passos Maia</p></td><td><p>9.037,56</p></td></tr><tr><td><p>SC</p></td><td><p>421230</p></td><td><p>Paulo Lopes</p></td><td><p>15.014,40</p></td></tr><tr><td><p>SC</p></td><td><p>421240</p></td><td><p>Pedras Grandes</p></td><td><p>8.958,00</p></td></tr><tr><td><p>SC</p></td><td><p>421250</p></td><td><p>Penha</p></td><td><p>63.291,00</p></td></tr><tr><td><p>SC</p></td><td><p>421260</p></td><td><p>Peritiba</p></td><td><p>8.439,24</p></td></tr><tr><td><p>SC</p></td><td><p>421265</p></td><td><p>Pescaria Brava</p></td><td><p>20.359,20</p></td></tr><tr><td><p>SC</p></td><td><p>421270</p></td><td><p>Petrolândia</p></td><td><p>12.282,84</p></td></tr><tr><td><p>SC</p></td><td><p>421280</p></td><td><p>Balneário Piçarras</p></td><td><p>44.643,36</p></td></tr><tr><td><p>SC</p></td><td><p>421290</p></td><td><p>Pinhalzinho</p></td><td><p>39.802,44</p></td></tr><tr><td><p>SC</p></td><td><p>421300</p></td><td><p>Pinheiro Preto</p></td><td><p>9.295,20</p></td></tr><tr><td><p>SC</p></td><td><p>421310</p></td><td><p>Piratuba</p></td><td><p>9.117,60</p></td></tr><tr><td><p>SC</p></td><td><p>421315</p></td><td><p>Planalto Alegre</p></td><td><p>8.803,80</p></td></tr><tr><td><p>SC</p></td><td><p>421320</p></td><td><p>Pomerode</p></td><td><p>70.442,04</p></td></tr><tr><td><p>SC</p></td><td><p>421330</p></td><td><p>Ponte Alta</p></td><td><p>9.724,68</p></td></tr><tr><td><p>SC</p></td><td><p>421335</p></td><td><p>Ponte Alta do Norte</p></td><td><p>8.823,60</p></td></tr><tr><td><p>SC</p></td><td><p>421340</p></td><td><p>Ponte Serrada</p></td><td><p>23.551,80</p></td></tr><tr><td><p>SC</p></td><td><p>421350</p></td><td><p>Porto Belo</p></td><td><p>41.399,76</p></td></tr><tr><td><p>SC</p></td><td><p>421360</p></td><td><p>Porto União</p></td><td><p>71.822,28</p></td></tr><tr><td><p>SC</p></td><td><p>421370</p></td><td><p>Pouso Redondo</p></td><td><p>37.638,36</p></td></tr><tr><td><p>SC</p></td><td><p>421380</p></td><td><p>Praia Grande</p></td><td><p>15.022,56</p></td></tr><tr><td><p>SC</p></td><td><p>421390</p></td><td><p>Presidente Castello Branco</p></td><td><p>7.902,60</p></td></tr><tr><td><p>SC</p></td><td><p>421400</p></td><td><p>Presidente Getúlio</p></td><td><p>34.671,84</p></td></tr><tr><td><p>SC</p></td><td><p>421410</p></td><td><p>Presidente Nereu</p></td><td><p>8.262,12</p></td></tr><tr><td><p>SC</p></td><td><p>421415</p></td><td><p>Princesa</p></td><td><p>8.729,40</p></td></tr><tr><td><p>SC</p></td><td><p>421420</p></td><td><p>Quilombo</p></td><td><p>20.489,76</p></td></tr><tr><td><p>SC</p></td><td><p>421430</p></td><td><p>Rancho Queimado</p></td><td><p>8.664,60</p></td></tr><tr><td><p>SC</p></td><td><p>421440</p></td><td><p>Rio das Antas</p></td><td><p>12.741,84</p></td></tr><tr><td><p>SC</p></td><td><p>421450</p></td><td><p>Rio do Campo</p></td><td><p>12.327,72</p></td></tr><tr><td><p>SC</p></td><td><p>421460</p></td><td><p>Rio do Oeste</p></td><td><p>15.224,52</p></td></tr><tr><td><p>SC</p></td><td><p>421470</p></td><td><p>Rio dos Cedros</p></td><td><p>23.319,24</p></td></tr><tr><td><p>SC</p></td><td><p>421480</p></td><td><p>Rio do Sul</p></td><td><p>141.143,52</p></td></tr><tr><td><p>SC</p></td><td><p>421490</p></td><td><p>Rio Fortuna</p></td><td><p>9.396,24</p></td></tr><tr><td><p>SC</p></td><td><p>421500</p></td><td><p>Rio Negrinho</p></td><td><p>85.739,16</p></td></tr><tr><td><p>SC</p></td><td><p>421505</p></td><td><p>Rio Rufino</p></td><td><p>8.375,04</p></td></tr><tr><td><p>SC</p></td><td><p>421507</p></td><td><p>Riqueza</p></td><td><p>9.526,80</p></td></tr><tr><td><p>SC</p></td><td><p>421510</p></td><td><p>Rodeio</p></td><td><p>23.435,52</p></td></tr><tr><td><p>SC</p></td><td><p>421520</p></td><td><p>Romelândia</p></td><td><p>10.244,88</p></td></tr><tr><td><p>SC</p></td><td><p>421530</p></td><td><p>Salete</p></td><td><p>15.573,36</p></td></tr><tr><td><p>SC</p></td><td><p>421535</p></td><td><p>Saltinho</p></td><td><p>8.874,84</p></td></tr><tr><td><p>SC</p></td><td><p>421540</p></td><td><p>Salto Veloso</p></td><td><p>9.612,60</p></td></tr><tr><td><p>SC</p></td><td><p>421545</p></td><td><p>Sangão</p></td><td><p>24.955,32</p></td></tr><tr><td><p>SC</p></td><td><p>421550</p></td><td><p>Santa Cecília</p></td><td><p>36.855,00</p></td></tr><tr><td><p>SC</p></td><td><p>421555</p></td><td><p>Santa Helena</p></td><td><p>8.183,76</p></td></tr><tr><td><p>SC</p></td><td><p>421560</p></td><td><p>Santa Rosa de Lima</p></td><td><p>8.311,20</p></td></tr><tr><td><p>SC</p></td><td><p>421565</p></td><td><p>Santa Rosa do Sul</p></td><td><p>17.046,24</p></td></tr><tr><td><p>SC</p></td><td><p>421567</p></td><td><p>Santa Terezinha</p></td><td><p>18.045,84</p></td></tr></table>
+| SC | 420710 | Ilhota | 28.268,28 |
+| --- | --- | --- | --- |
+| SC | 420720 | Imaruí | 21.564,84 |
+| SC | 420730 | Imbituba | 89.915,04 |
+| SC | 420740 | Imbuia | 12.511,32 |
+| SC | 420750 | Indaial | 135.653,88 |
+| SC | 420757 | Iomerê | 8.795,16 |
+| SC | 420760 | Ipira | 9.306,48 |
+| SC | 420765 | Iporã do Oeste | 18.217,20 |
+| SC | 420768 | Ipuaçu | 15.096,00 |
+| SC | 420770 | Ipumirim | 15.424,44 |
+| SC | 420775 | Iraceminha | 8.960,88 |
+| SC | 420780 | Irani | 20.981,40 |
+| SC | 420785 | Irati | 8.055,72 |
+| SC | 420790 | Irineópolis | 22.711,32 |
+| SC | 420800 | Itá | 12.801,00 |
+| SC | 420810 | Itaiópolis | 65.808,36 |
+| SC | 420820 | Itajaí | 433.734,60 |
+| SC | 420830 | Itapema | 124.821,48 |
+| SC | 420840 | Itapiranga | 34.033,32 |
+| SC | 420845 | Itapoá | 39.484,20 |
+| SC | 420850 | Ituporanga | 50.228,88 |
+| SC | 420860 | Jaborá | 8.949,48 |
+| SC | 420870 | Jacinto Machado | 21.499,56 |
+| SC | 420880 | Jaguaruna | 39.835,08 |
+| SC | 420890 | Jaraguá do Sul | 423.548,40 |
+| SC | 420895 | Jardinópolis | 7.917,00 |
+| SC | 420900 | Joaçaba | 60.400,32 |
+| SC | 420910 | Joinville | 2.061.762,00 |
+| SC | 420915 | José Boiteux | 9.969,48 |
+| SC | 420917 | Jupiá | 8.160,72 |
+| SC | 420920 | Lacerdópolis | 8.288,76 |
+| SC | 420930 | Lages | 357.036,12 |
+| SC | 420940 | Laguna | 92.434,44 |
+| SC | 420945 | Lajeado Grande | 7.864,80 |
+| SC | 420950 | Laurentino | 13.851,60 |
+| SC | 420960 | Lauro Muller | 32.105,88 |
+| SC | 420970 | Lebon Régis | 24.751,32 |
+| SC | 420980 | Leoberto Leal | 8.569,92 |
+| SC | 420985 | Lindóia do Sul | 9.414,60 |
+| SC | 420990 | Lontras | 24.018,96 |
+| SC | 421000 | Luiz Alves | 25.322,52 |
+| SC | 421003 | Luzerna | 11.638,20 |
+| SC | 421005 | Macieira | 8.021,52 |
+| SC | 421010 | Mafra | 156.825,36 |
+| SC | 421020 | Major Gercino | 8.901,00 |
+| SC | 421030 | Major Vieira | 16.350,60 |
+| SC | 421040 | Maracajá | 14.563,56 |
+| SC | 421050 | Maravilha | 51.155,04 |
+| SC | 421055 | Marema | 8.084,28 |
+| SC | 421060 | Massaranduba | 50.352,24 |
+| SC | 421070 | Matos Costa | 8.352,60 |
+| SC | 421080 | Meleiro | 14.375,88 |
+| SC | 421085 | Mirim Doce | 8.225,52 |
+| SC | 421090 | Modelo | 9.164,04 |
+| SC | 421100 | Mondaí | 23.451,84 |
+| SC | 421105 | Monte Carlo | 19.961,40 |
+| SC | 421110 | Monte Castelo | 17.280,84 |
+| SC | 421120 | Morro da Fumaça | 39.397,92 |
+| SC | 421125 | Morro Grande | 8.517,00 |
+| SC | 421130 | Navegantes | 171.571,92 |
+| SC | 421140 | Nova Erechim | 10.029,24 |
+| SC | 421145 | Nova Itaberaba | 9.114,36 |
+| SC | 421150 | Nova Trento | 28.761,96 |
+| SC | 421160 | Nova Veneza | 45.401,16 |
+| SC | 421165 | Novo Horizonte | 8.316,60 |
+| SC | 421170 | Orleans | 69.532,32 |
+| SC | 421175 | Otacílio Costa | 37.358,52 |
+| SC | 421180 | Ouro | 15.020,52 |
+| SC | 421185 | Ouro Verde | 8.214,48 |
+| SC | 421187 | Paial | 7.912,08 |
+| SC | 421189 | Painel | 8.291,52 |
+| SC | 421190 | Palhoça | 634.965,00 |
+| SC | 421200 | Palma Sola | 15.418,32 |
+| SC | 421205 | Palmeira | 8.796,36 |
+| SC | 421210 | Palmitos | 33.156,12 |
+| SC | 421220 | Papanduva | 58.185,84 |
+| SC | 421223 | Paraíso | 8.844,36 |
+| SC | 421225 | Passo de Torres | 17.074,80 |
+| SC | 421227 | Passos Maia | 9.037,56 |
+| SC | 421230 | Paulo Lopes | 15.014,40 |
+| SC | 421240 | Pedras Grandes | 8.958,00 |
+| SC | 421250 | Penha | 63.291,00 |
+| SC | 421260 | Peritiba | 8.439,24 |
+| SC | 421265 | Pescaria Brava | 20.359,20 |
+| SC | 421270 | Petrolândia | 12.282,84 |
+| SC | 421280 | Balneário Piçarras | 44.643,36 |
+| SC | 421290 | Pinhalzinho | 39.802,44 |
+| SC | 421300 | Pinheiro Preto | 9.295,20 |
+| SC | 421310 | Piratuba | 9.117,60 |
+| SC | 421315 | Planalto Alegre | 8.803,80 |
+| SC | 421320 | Pomerode | 70.442,04 |
+| SC | 421330 | Ponte Alta | 9.724,68 |
+| SC | 421335 | Ponte Alta do Norte | 8.823,60 |
+| SC | 421340 | Ponte Serrada | 23.551,80 |
+| SC | 421350 | Porto Belo | 41.399,76 |
+| SC | 421360 | Porto União | 71.822,28 |
+| SC | 421370 | Pouso Redondo | 37.638,36 |
+| SC | 421380 | Praia Grande | 15.022,56 |
+| SC | 421390 | Presidente Castello Branco | 7.902,60 |
+| SC | 421400 | Presidente Getúlio | 34.671,84 |
+| SC | 421410 | Presidente Nereu | 8.262,12 |
+| SC | 421415 | Princesa | 8.729,40 |
+| SC | 421420 | Quilombo | 20.489,76 |
+| SC | 421430 | Rancho Queimado | 8.664,60 |
+| SC | 421440 | Rio das Antas | 12.741,84 |
+| SC | 421450 | Rio do Campo | 12.327,72 |
+| SC | 421460 | Rio do Oeste | 15.224,52 |
+| SC | 421470 | Rio dos Cedros | 23.319,24 |
+| SC | 421480 | Rio do Sul | 141.143,52 |
+| SC | 421490 | Rio Fortuna | 9.396,24 |
+| SC | 421500 | Rio Negrinho | 85.739,16 |
+| SC | 421505 | Rio Rufino | 8.375,04 |
+| SC | 421507 | Riqueza | 9.526,80 |
+| SC | 421510 | Rodeio | 23.435,52 |
+| SC | 421520 | Romelândia | 10.244,88 |
+| SC | 421530 | Salete | 15.573,36 |
+| SC | 421535 | Saltinho | 8.874,84 |
+| SC | 421540 | Salto Veloso | 9.612,60 |
+| SC | 421545 | Sangão | 24.955,32 |
+| SC | 421550 | Santa Cecília | 36.855,00 |
+| SC | 421555 | Santa Helena | 8.183,76 |
+| SC | 421560 | Santa Rosa de Lima | 8.311,20 |
+| SC | 421565 | Santa Rosa do Sul | 17.046,24 |
+| SC | 421567 | Santa Terezinha | 18.045,84 |
 
-<table><tr></tr><tr><td><p>SC</p></td><td><p>421568</p></td><td><p>Santa Terezinha do Progresso</p></td><td><p>8.366,64</p></td></tr><tr><td><p>SC</p></td><td><p>421569</p></td><td><p>Santiago do Sul</p></td><td><p>7.792,44</p></td></tr><tr><td><p>SC</p></td><td><p>421570</p></td><td><p>Santo Amaro da Imperatriz</p></td><td><p>87.044,64</p></td></tr><tr><td><p>SC</p></td><td><p>421575</p></td><td><p>São Bernardino</p></td><td><p>8.307,84</p></td></tr><tr><td><p>SC</p></td><td><p>421580</p></td><td><p>São Bento do Sul</p></td><td><p>189.281,76</p></td></tr><tr><td><p>SC</p></td><td><p>421590</p></td><td><p>São Bonifácio</p></td><td><p>8.466,48</p></td></tr><tr><td><p>SC</p></td><td><p>421600</p></td><td><p>São Carlos</p></td><td><p>22.709,28</p></td></tr><tr><td><p>SC</p></td><td><p>421605</p></td><td><p>São Cristovão do Sul</p></td><td><p>11.146,56</p></td></tr><tr><td><p>SC</p></td><td><p>421610</p></td><td><p>São Domingos</p></td><td><p>19.384,08</p></td></tr><tr><td><p>SC</p></td><td><p>421620</p></td><td><p>São Francisco do Sul</p></td><td><p>103.430,04</p></td></tr><tr><td><p>SC</p></td><td><p>421625</p></td><td><p>São João do Oeste</p></td><td><p>12.870,36</p></td></tr><tr><td><p>SC</p></td><td><p>421630</p></td><td><p>São João Batista</p></td><td><p>71.532,60</p></td></tr><tr><td><p>SC</p></td><td><p>421635</p></td><td><p>São João do Itaperiú</p></td><td><p>9.168,72</p></td></tr><tr><td><p>SC</p></td><td><p>421640</p></td><td><p>São João do Sul</p></td><td><p>14.826,72</p></td></tr><tr><td><p>SC</p></td><td><p>421650</p></td><td><p>São Joaquim</p></td><td><p>67.286,76</p></td></tr><tr><td><p>SC</p></td><td><p>421660</p></td><td><p>São José</p></td><td><p>800.942,64</p></td></tr><tr><td><p>SC</p></td><td><p>421670</p></td><td><p>São José do Cedro</p></td><td><p>28.349,88</p></td></tr><tr><td><p>SC</p></td><td><p>421680</p></td><td><p>São José do Cerrito</p></td><td><p>17.519,52</p></td></tr><tr><td><p>SC</p></td><td><p>421690</p></td><td><p>São Lourenço do Oeste</p></td><td><p>48.343,92</p></td></tr><tr><td><p>SC</p></td><td><p>421700</p></td><td><p>São Ludgero</p></td><td><p>26.385,36</p></td></tr><tr><td><p>SC</p></td><td><p>421710</p></td><td><p>São Martinho</p></td><td><p>8.628,72</p></td></tr><tr><td><p>SC</p></td><td><p>421715</p></td><td><p>São Miguel da Boa Vista</p></td><td><p>8.023,56</p></td></tr><tr><td><p>SC</p></td><td><p>421720</p></td><td><p>São Miguel do Oeste</p></td><td><p>81.177,72</p></td></tr><tr><td><p>SC</p></td><td><p>421725</p></td><td><p>São Pedro de Alcântara</p></td><td><p>15.237,44</p></td></tr><tr><td><p>SC</p></td><td><p>421730</p></td><td><p>Saudades</p></td><td><p>19.714,56</p></td></tr><tr><td><p>SC</p></td><td><p>421740</p></td><td><p>Schroeder</p></td><td><p>47.240,64</p></td></tr><tr><td><p>SC</p></td><td><p>421750</p></td><td><p>Seara</p></td><td><p>35.753,04</p></td></tr><tr><td><p>SC</p></td><td><p>421755</p></td><td><p>Serra Alta</p></td><td><p>8.672,28</p></td></tr><tr><td><p>SC</p></td><td><p>421760</p></td><td><p>Siderópolis</p></td><td><p>28.294,80</p></td></tr><tr><td><p>SC</p></td><td><p>421770</p></td><td><p>Sombrio</p></td><td><p>60.608,40</p></td></tr><tr><td><p>SC</p></td><td><p>421775</p></td><td><p>Sul Brasil</p></td><td><p>8.323,56</p></td></tr><tr><td><p>SC</p></td><td><p>421780</p></td><td><p>Taió</p></td><td><p>55.878,60</p></td></tr><tr><td><p>SC</p></td><td><p>421790</p></td><td><p>Tangará</p></td><td><p>17.825,52</p></td></tr><tr><td><p>SC</p></td><td><p>421795</p></td><td><p>Tigrinhos</p></td><td><p>7.951,80</p></td></tr><tr><td><p>SC</p></td><td><p>421800</p></td><td><p>Tijucas</p></td><td><p>75.339,24</p></td></tr><tr><td><p>SC</p></td><td><p>421810</p></td><td><p>Timbé do Sul</p></td><td><p>10.969,08</p></td></tr><tr><td><p>SC</p></td><td><p>421820</p></td><td><p>Timbó</p></td><td><p>88.221,00</p></td></tr><tr><td><p>SC</p></td><td><p>421825</p></td><td><p>Timbó Grande</p></td><td><p>15.844,68</p></td></tr><tr><td><p>SC</p></td><td><p>421830</p></td><td><p>Três Barras</p></td><td><p>39.057,84</p></td></tr><tr><td><p>SC</p></td><td><p>421835</p></td><td><p>Treviso</p></td><td><p>9.357,60</p></td></tr><tr><td><p>SC</p></td><td><p>421840</p></td><td><p>Treze de Maio</p></td><td><p>14.479,92</p></td></tr><tr><td><p>SC</p></td><td><p>421850</p></td><td><p>Treze Tílias</p></td><td><p>15.391,80</p></td></tr><tr><td><p>SC</p></td><td><p>421860</p></td><td><p>Trombudo Central</p></td><td><p>14.710,44</p></td></tr><tr><td><p>SC</p></td><td><p>421870</p></td><td><p>Tubarão</p></td><td><p>331.436,76</p></td></tr><tr><td><p>SC</p></td><td><p>421875</p></td><td><p>Tunápolis</p></td><td><p>9.377,88</p></td></tr><tr><td><p>SC</p></td><td><p>421880</p></td><td><p>Turvo</p></td><td><p>26.001,84</p></td></tr><tr><td><p>SC</p></td><td><p>421885</p></td><td><p>União do Oeste</p></td><td><p>8.374,92</p></td></tr><tr><td><p>SC</p></td><td><p>421890</p></td><td><p>Urubici</p></td><td><p>22.829,64</p></td></tr><tr><td><p>SC</p></td><td><p>421895</p></td><td><p>Urupema</p></td><td><p>8.328,00</p></td></tr><tr><td><p>SC</p></td><td><p>421900</p></td><td><p>Urussanga</p></td><td><p>64.801,56</p></td></tr><tr><td><p>SC</p></td><td><p>421910</p></td><td><p>Vargeão</p></td><td><p>8.802,48</p></td></tr><tr><td><p>SC</p></td><td><p>421915</p></td><td><p>Vargem</p></td><td><p>8.336,88</p></td></tr><tr><td><p>SC</p></td><td><p>421917</p></td><td><p>Vargem Bonita</p></td><td><p>9.377,88</p></td></tr><tr><td><p>SC</p></td><td><p>421920</p></td><td><p>Vidal Ramos</p></td><td><p>12.966,24</p></td></tr><tr><td><p>SC</p></td><td><p>421930</p></td><td><p>Videira</p></td><td><p>130.821,96</p></td></tr><tr><td><p>SC</p></td><td><p>421935</p></td><td><p>Vitor Meireles</p></td><td><p>10.314,24</p></td></tr><tr><td><p>SC</p></td><td><p>421940</p></td><td><p>Witmarsum</p></td><td><p>9.330,00</p></td></tr><tr><td><p>SC</p></td><td><p>421950</p></td><td><p>Xanxerê</p></td><td><p>101.465,52</p></td></tr><tr><td><p>SC</p></td><td><p>421960</p></td><td><p>Xavantina</p></td><td><p>8.944,20</p></td></tr><tr><td><p>SC</p></td><td><p>421970</p></td><td><p>Xaxim</p></td><td><p>57.548,40</p></td></tr><tr><td><p>SC</p></td><td><p>421985</p></td><td><p>Zortéa</p></td><td><p>9.166,56</p></td></tr><tr><td><p>SC</p></td><td><p>422000</p></td><td><p>Balneário Rincão</p></td><td><p>25.302,12</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>TOTAL</p></td><td><p>23.854.527,63</p></td></tr><tr><td><p>ANEXO VII</p></td></tr><tr><td><p>UF</p></td><td><p>CÓD. IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>PFVS ANUAL (R$)</p></td></tr><tr><td><p>TO</p></td><td><p>170000</p></td><td><p>SES/TO</p></td><td><p>4.527.675,08</p></td></tr><tr><td><p>TO</p></td><td><p>170025</p></td><td><p>Abreulândia</p></td><td><p>13.214,94</p></td></tr><tr><td><p>TO</p></td><td><p>170030</p></td><td><p>Aguiarnópolis</p></td><td><p>33.204,40</p></td></tr><tr><td><p>TO</p></td><td><p>170035</p></td><td><p>Aliança do Tocantins</p></td><td><p>28.408,78</p></td></tr><tr><td><p>TO</p></td><td><p>170040</p></td><td><p>Almas</p></td><td><p>37.383,22</p></td></tr><tr><td><p>TO</p></td><td><p>170070</p></td><td><p>Alvorada</p></td><td><p>43.772,24</p></td></tr><tr><td><p>TO</p></td><td><p>170100</p></td><td><p>Ananás</p></td><td><p>50.109,86</p></td></tr><tr><td><p>TO</p></td><td><p>170105</p></td><td><p>Angico</p></td><td><p>17.594,22</p></td></tr><tr><td><p>TO</p></td><td><p>170110</p></td><td><p>Aparecida do Rio Negro</p></td><td><p>24.291,64</p></td></tr><tr><td><p>TO</p></td><td><p>170130</p></td><td><p>Aragominas</p></td><td><p>30.146,10</p></td></tr><tr><td><p>TO</p></td><td><p>170190</p></td><td><p>Araguacema</p></td><td><p>35.995,42</p></td></tr><tr><td><p>TO</p></td><td><p>170200</p></td><td><p>Araguaçu</p></td><td><p>44.676,88</p></td></tr><tr><td><p>TO</p></td><td><p>170210</p></td><td><p>Araguaína</p></td><td><p>904.434,40</p></td></tr><tr><td><p>TO</p></td><td><p>170215</p></td><td><p>Araguanã</p></td><td><p>29.015,30</p></td></tr><tr><td><p>TO</p></td><td><p>170220</p></td><td><p>Araguatins</p></td><td><p>181.010,24</p></td></tr><tr><td><p>TO</p></td><td><p>170230</p></td><td><p>Arapoema</p></td><td><p>34.725,84</p></td></tr><tr><td><p>TO</p></td><td><p>170240</p></td><td><p>Arraias</p></td><td><p>55.136,78</p></td></tr><tr><td><p>TO</p></td><td><p>170255</p></td><td><p>Augustinópolis</p></td><td><p>92.977,46</p></td></tr><tr><td><p>TO</p></td><td><p>170270</p></td><td><p>Aurora do Tocantins</p></td><td><p>29.667,56</p></td></tr><tr><td><p>TO</p></td><td><p>170290</p></td><td><p>Axixá do Tocantins</p></td><td><p>50.248,64</p></td></tr><tr><td><p>TO</p></td><td><p>170300</p></td><td><p>Babaçulândia</p></td><td><p>55.265,28</p></td></tr><tr><td><p>TO</p></td><td><p>170305</p></td><td><p>Bandeirantes do Tocantins</p></td><td><p>17.990,00</p></td></tr><tr><td><p>TO</p></td><td><p>170307</p></td><td><p>Barra do Ouro</p></td><td><p>23.356,16</p></td></tr><tr><td><p>TO</p></td><td><p>170310</p></td><td><p>Barrolândia</p></td><td><p>29.005,02</p></td></tr><tr><td><p>TO</p></td><td><p>170320</p></td><td><p>Bernardo Sayão</p></td><td><p>35.207,00</p></td></tr><tr><td><p>TO</p></td><td><p>170330</p></td><td><p>Bom Jesus do Tocantins</p></td><td><p>24.158,00</p></td></tr><tr><td><p>TO</p></td><td><p>170360</p></td><td><p>Brasilândia do Tocantins</p></td><td><p>12.094,50</p></td></tr><tr><td><p>TO</p></td><td><p>170370</p></td><td><p>Brejinho de Nazaré</p></td><td><p>28.264,86</p></td></tr><tr><td><p>TO</p></td><td><p>170380</p></td><td><p>Buriti do Tocantins</p></td><td><p>57.233,90</p></td></tr><tr><td><p>TO</p></td><td><p>170382</p></td><td><p>Cachoeirinha</p></td><td><p>12.518,00</p></td></tr><tr><td><p>TO</p></td><td><p>170384</p></td><td><p>Campos Lindos</p></td><td><p>50.346,30</p></td></tr><tr><td><p>TO</p></td><td><p>170386</p></td><td><p>Cariri do Tocantins</p></td><td><p>22.081,44</p></td></tr><tr><td><p>TO</p></td><td><p>170388</p></td><td><p>Carmolândia</p></td><td><p>13.132,70</p></td></tr><tr><td><p>TO</p></td><td><p>170389</p></td><td><p>Carrasco Bonito</p></td><td><p>20.842,70</p></td></tr><tr><td><p>TO</p></td><td><p>170390</p></td><td><p>Caseara</p></td><td><p>27.062,10</p></td></tr><tr><td><p>TO</p></td><td><p>170410</p></td><td><p>Centenário</p></td><td><p>14.731,24</p></td></tr><tr><td><p>TO</p></td><td><p>170460</p></td><td><p>Chapada de Areia</p></td><td><p>25.106,29</p></td></tr><tr><td><p>TO</p></td><td><p>170510</p></td><td><p>Chapada da Natividade</p></td><td><p>17.290,96</p></td></tr><tr><td><p>TO</p></td><td><p>170550</p></td><td><p>Colinas do Tocantins</p></td><td><p>179.072,46</p></td></tr><tr><td><p>TO</p></td><td><p>170555</p></td><td><p>Combinado</p></td><td><p>25.052,36</p></td></tr><tr><td><p>TO</p></td><td><p>170560</p></td><td><p>Conceição do Tocantins</p></td><td><p>21.480,06</p></td></tr><tr><td><p>TO</p></td><td><p>170600</p></td><td><p>Couto de Magalhães</p></td><td><p>42.272,87</p></td></tr><tr><td><p>TO</p></td><td><p>170610</p></td><td><p>Cristalândia</p></td><td><p>37.902,36</p></td></tr><tr><td><p>TO</p></td><td><p>170625</p></td><td><p>Crixás do Tocantins</p></td><td><p>13.664,00</p></td></tr><tr><td><p>TO</p></td><td><p>170650</p></td><td><p>Darcinópolis</p></td><td><p>46.220,71</p></td></tr><tr><td><p>TO</p></td><td><p>170700</p></td><td><p>Dianópolis</p></td><td><p>111.733,32</p></td></tr><tr><td><p>TO</p></td><td><p>170710</p></td><td><p>Divinópolis do Tocantins</p></td><td><p>52.014,54</p></td></tr><tr><td><p>TO</p></td><td><p>170720</p></td><td><p>Dois Irmãos do Tocantins</p></td><td><p>37.450,04</p></td></tr><tr><td><p>TO</p></td><td><p>170730</p></td><td><p>Dueré</p></td><td><p>24.296,78</p></td></tr><tr><td><p>TO</p></td><td><p>170740</p></td><td><p>Esperantina</p></td><td><p>55.476,02</p></td></tr><tr><td><p>TO</p></td><td><p>170755</p></td><td><p>Fátima</p></td><td><p>19.938,06</p></td></tr><tr><td><p>TO</p></td><td><p>170765</p></td><td><p>Figueirópolis</p></td><td><p>27.509,28</p></td></tr><tr><td><p>TO</p></td><td><p>170770</p></td><td><p>Filadélfia</p></td><td><p>66.724,01</p></td></tr><tr><td><p>TO</p></td><td><p>170820</p></td><td><p>Formoso do Araguaia</p></td><td><p>96.035,76</p></td></tr><tr><td><p>TO</p></td><td><p>170825</p></td><td><p>Fortaleza do Tabocão</p></td><td><p>13.281,76</p></td></tr><tr><td><p>TO</p></td><td><p>170830</p></td><td><p>Goianorte</p></td><td><p>26.486,42</p></td></tr><tr><td><p>TO</p></td><td><p>170900</p></td><td><p>Goiatins</p></td><td><p>66.681,22</p></td></tr><tr><td><p>TO</p></td><td><p>170930</p></td><td><p>Guaraí</p></td><td><p>131.799,88</p></td></tr><tr><td><p>TO</p></td><td><p>170950</p></td><td><p>Gurupi</p></td><td><p>439.588,22</p></td></tr></table>
+| SC | 421568 | Santa Terezinha do Progresso | 8.366,64 |
+| --- | --- | --- | --- |
+| SC | 421569 | Santiago do Sul | 7.792,44 |
+| SC | 421570 | Santo Amaro da Imperatriz | 87.044,64 |
+| SC | 421575 | São Bernardino | 8.307,84 |
+| SC | 421580 | São Bento do Sul | 189.281,76 |
+| SC | 421590 | São Bonifácio | 8.466,48 |
+| SC | 421600 | São Carlos | 22.709,28 |
+| SC | 421605 | São Cristovão do Sul | 11.146,56 |
+| SC | 421610 | São Domingos | 19.384,08 |
+| SC | 421620 | São Francisco do Sul | 103.430,04 |
+| SC | 421625 | São João do Oeste | 12.870,36 |
+| SC | 421630 | São João Batista | 71.532,60 |
+| SC | 421635 | São João do Itaperiú | 9.168,72 |
+| SC | 421640 | São João do Sul | 14.826,72 |
+| SC | 421650 | São Joaquim | 67.286,76 |
+| SC | 421660 | São José | 800.942,64 |
+| SC | 421670 | São José do Cedro | 28.349,88 |
+| SC | 421680 | São José do Cerrito | 17.519,52 |
+| SC | 421690 | São Lourenço do Oeste | 48.343,92 |
+| SC | 421700 | São Ludgero | 26.385,36 |
+| SC | 421710 | São Martinho | 8.628,72 |
+| SC | 421715 | São Miguel da Boa Vista | 8.023,56 |
+| SC | 421720 | São Miguel do Oeste | 81.177,72 |
+| SC | 421725 | São Pedro de Alcântara | 15.237,44 |
+| SC | 421730 | Saudades | 19.714,56 |
+| SC | 421740 | Schroeder | 47.240,64 |
+| SC | 421750 | Seara | 35.753,04 |
+| SC | 421755 | Serra Alta | 8.672,28 |
+| SC | 421760 | Siderópolis | 28.294,80 |
+| SC | 421770 | Sombrio | 60.608,40 |
+| SC | 421775 | Sul Brasil | 8.323,56 |
+| SC | 421780 | Taió | 55.878,60 |
+| SC | 421790 | Tangará | 17.825,52 |
+| SC | 421795 | Tigrinhos | 7.951,80 |
+| SC | 421800 | Tijucas | 75.339,24 |
+| SC | 421810 | Timbé do Sul | 10.969,08 |
+| SC | 421820 | Timbó | 88.221,00 |
+| SC | 421825 | Timbó Grande | 15.844,68 |
+| SC | 421830 | Três Barras | 39.057,84 |
+| SC | 421835 | Treviso | 9.357,60 |
+| SC | 421840 | Treze de Maio | 14.479,92 |
+| SC | 421850 | Treze Tílias | 15.391,80 |
+| SC | 421860 | Trombudo Central | 14.710,44 |
+| SC | 421870 | Tubarão | 331.436,76 |
+| SC | 421875 | Tunápolis | 9.377,88 |
+| SC | 421880 | Turvo | 26.001,84 |
+| SC | 421885 | União do Oeste | 8.374,92 |
+| SC | 421890 | Urubici | 22.829,64 |
+| SC | 421895 | Urupema | 8.328,00 |
+| SC | 421900 | Urussanga | 64.801,56 |
+| SC | 421910 | Vargeão | 8.802,48 |
+| SC | 421915 | Vargem | 8.336,88 |
+| SC | 421917 | Vargem Bonita | 9.377,88 |
+| SC | 421920 | Vidal Ramos | 12.966,24 |
+| SC | 421930 | Videira | 130.821,96 |
+| SC | 421935 | Vitor Meireles | 10.314,24 |
+| SC | 421940 | Witmarsum | 9.330,00 |
+| SC | 421950 | Xanxerê | 101.465,52 |
+| SC | 421960 | Xavantina | 8.944,20 |
+| SC | 421970 | Xaxim | 57.548,40 |
+| SC | 421985 | Zortéa | 9.166,56 |
+| SC | 422000 | Balneário Rincão | 25.302,12 |
+|  |  | TOTAL | 23.854.527,63 |
+| ANEXO VII |  |  |  |
+| UF | CÓD. IBGE | ENTE FEDERATIVO | PFVS ANUAL (R$) |
+| TO | 170000 | SES/TO | 4.527.675,08 |
+| TO | 170025 | Abreulândia | 13.214,94 |
+| TO | 170030 | Aguiarnópolis | 33.204,40 |
+| TO | 170035 | Aliança do Tocantins | 28.408,78 |
+| TO | 170040 | Almas | 37.383,22 |
+| TO | 170070 | Alvorada | 43.772,24 |
+| TO | 170100 | Ananás | 50.109,86 |
+| TO | 170105 | Angico | 17.594,22 |
+| TO | 170110 | Aparecida do Rio Negro | 24.291,64 |
+| TO | 170130 | Aragominas | 30.146,10 |
+| TO | 170190 | Araguacema | 35.995,42 |
+| TO | 170200 | Araguaçu | 44.676,88 |
+| TO | 170210 | Araguaína | 904.434,40 |
+| TO | 170215 | Araguanã | 29.015,30 |
+| TO | 170220 | Araguatins | 181.010,24 |
+| TO | 170230 | Arapoema | 34.725,84 |
+| TO | 170240 | Arraias | 55.136,78 |
+| TO | 170255 | Augustinópolis | 92.977,46 |
+| TO | 170270 | Aurora do Tocantins | 29.667,56 |
+| TO | 170290 | Axixá do Tocantins | 50.248,64 |
+| TO | 170300 | Babaçulândia | 55.265,28 |
+| TO | 170305 | Bandeirantes do Tocantins | 17.990,00 |
+| TO | 170307 | Barra do Ouro | 23.356,16 |
+| TO | 170310 | Barrolândia | 29.005,02 |
+| TO | 170320 | Bernardo Sayão | 35.207,00 |
+| TO | 170330 | Bom Jesus do Tocantins | 24.158,00 |
+| TO | 170360 | Brasilândia do Tocantins | 12.094,50 |
+| TO | 170370 | Brejinho de Nazaré | 28.264,86 |
+| TO | 170380 | Buriti do Tocantins | 57.233,90 |
+| TO | 170382 | Cachoeirinha | 12.518,00 |
+| TO | 170384 | Campos Lindos | 50.346,30 |
+| TO | 170386 | Cariri do Tocantins | 22.081,44 |
+| TO | 170388 | Carmolândia | 13.132,70 |
+| TO | 170389 | Carrasco Bonito | 20.842,70 |
+| TO | 170390 | Caseara | 27.062,10 |
+| TO | 170410 | Centenário | 14.731,24 |
+| TO | 170460 | Chapada de Areia | 25.106,29 |
+| TO | 170510 | Chapada da Natividade | 17.290,96 |
+| TO | 170550 | Colinas do Tocantins | 179.072,46 |
+| TO | 170555 | Combinado | 25.052,36 |
+| TO | 170560 | Conceição do Tocantins | 21.480,06 |
+| TO | 170600 | Couto de Magalhães | 42.272,87 |
+| TO | 170610 | Cristalândia | 37.902,36 |
+| TO | 170625 | Crixás do Tocantins | 13.664,00 |
+| TO | 170650 | Darcinópolis | 46.220,71 |
+| TO | 170700 | Dianópolis | 111.733,32 |
+| TO | 170710 | Divinópolis do Tocantins | 52.014,54 |
+| TO | 170720 | Dois Irmãos do Tocantins | 37.450,04 |
+| TO | 170730 | Dueré | 24.296,78 |
+| TO | 170740 | Esperantina | 55.476,02 |
+| TO | 170755 | Fátima | 19.938,06 |
+| TO | 170765 | Figueirópolis | 27.509,28 |
+| TO | 170770 | Filadélfia | 66.724,01 |
+| TO | 170820 | Formoso do Araguaia | 96.035,76 |
+| TO | 170825 | Fortaleza do Tabocão | 13.281,76 |
+| TO | 170830 | Goianorte | 26.486,42 |
+| TO | 170900 | Goiatins | 66.681,22 |
+| TO | 170930 | Guaraí | 131.799,88 |
+| TO | 170950 | Gurupi | 439.588,22 |
 
-<table><tr></tr><tr><td><p>TO</p></td><td><p>170980</p></td><td><p>Ipueiras</p></td><td><p>27.422,54</p></td></tr><tr><td><p>TO</p></td><td><p>171050</p></td><td><p>Itacajá</p></td><td><p>38.323,84</p></td></tr><tr><td><p>TO</p></td><td><p>171070</p></td><td><p>Itaguatins</p></td><td><p>30.737,20</p></td></tr><tr><td><p>TO</p></td><td><p>171090</p></td><td><p>Itapiratins</p></td><td><p>29.889,72</p></td></tr><tr><td><p>TO</p></td><td><p>171110</p></td><td><p>Itaporã do Tocantins</p></td><td><p>24.532,45</p></td></tr><tr><td><p>TO</p></td><td><p>171150</p></td><td><p>Jaú do Tocantins</p></td><td><p>19.639,94</p></td></tr><tr><td><p>TO</p></td><td><p>171180</p></td><td><p>Juarina</p></td><td><p>24.498,19</p></td></tr><tr><td><p>TO</p></td><td><p>171190</p></td><td><p>Lagoa da Confusão</p></td><td><p>65.833,12</p></td></tr><tr><td><p>TO</p></td><td><p>171195</p></td><td><p>Lagoa do Tocantins</p></td><td><p>32.928,29</p></td></tr><tr><td><p>TO</p></td><td><p>171200</p></td><td><p>Lajeado</p></td><td><p>15.892,88</p></td></tr><tr><td><p>TO</p></td><td><p>171215</p></td><td><p>Lavandeira</p></td><td><p>13.875,00</p></td></tr><tr><td><p>TO</p></td><td><p>171240</p></td><td><p>Lizarda</p></td><td><p>19.465,18</p></td></tr><tr><td><p>TO</p></td><td><p>171245</p></td><td><p>Luzinópolis</p></td><td><p>15.615,32</p></td></tr><tr><td><p>TO</p></td><td><p>171250</p></td><td><p>Marianópolis do Tocantins</p></td><td><p>25.977,56</p></td></tr><tr><td><p>TO</p></td><td><p>171270</p></td><td><p>Mateiros</p></td><td><p>35.329,64</p></td></tr><tr><td><p>TO</p></td><td><p>171280</p></td><td><p>Maurilândia do Tocantins</p></td><td><p>17.522,26</p></td></tr><tr><td><p>TO</p></td><td><p>171320</p></td><td><p>Miracema do Tocantins</p></td><td><p>97.942,70</p></td></tr><tr><td><p>TO</p></td><td><p>171330</p></td><td><p>Miranorte</p></td><td><p>69.009,64</p></td></tr><tr><td><p>TO</p></td><td><p>171360</p></td><td><p>Monte do Carmo</p></td><td><p>39.937,80</p></td></tr><tr><td><p>TO</p></td><td><p>171370</p></td><td><p>Monte Santo do Tocantins</p></td><td><p>12.452,00</p></td></tr><tr><td><p>TO</p></td><td><p>171380</p></td><td><p>Palmeiras do Tocantins</p></td><td><p>33.589,90</p></td></tr><tr><td><p>TO</p></td><td><p>171395</p></td><td><p>Muricilândia</p></td><td><p>18.025,98</p></td></tr><tr><td><p>TO</p></td><td><p>171420</p></td><td><p>Natividade</p></td><td><p>47.863,68</p></td></tr><tr><td><p>TO</p></td><td><p>171430</p></td><td><p>Nazaré</p></td><td><p>20.868,40</p></td></tr><tr><td><p>TO</p></td><td><p>171488</p></td><td><p>Nova Olinda</p></td><td><p>60.215,10</p></td></tr><tr><td><p>TO</p></td><td><p>171500</p></td><td><p>Nova Rosalândia</p></td><td><p>21.603,42</p></td></tr><tr><td><p>TO</p></td><td><p>171510</p></td><td><p>Novo Acordo</p></td><td><p>21.932,38</p></td></tr><tr><td><p>TO</p></td><td><p>171515</p></td><td><p>Novo Alegre</p></td><td><p>12.094,42</p></td></tr><tr><td><p>TO</p></td><td><p>171525</p></td><td><p>Novo Jardim</p></td><td><p>13.862,58</p></td></tr><tr><td><p>TO</p></td><td><p>171550</p></td><td><p>Oliveira de Fátima</p></td><td><p>12.765,00</p></td></tr><tr><td><p>TO</p></td><td><p>171570</p></td><td><p>Palmeirante</p></td><td><p>30.115,26</p></td></tr><tr><td><p>TO</p></td><td><p>171575</p></td><td><p>Palmeirópolis</p></td><td><p>39.511,18</p></td></tr><tr><td><p>TO</p></td><td><p>171610</p></td><td><p>Paraíso do Tocantins</p></td><td><p>258.850,40</p></td></tr><tr><td><p>TO</p></td><td><p>171620</p></td><td><p>Paranã</p></td><td><p>54.288,68</p></td></tr><tr><td><p>TO</p></td><td><p>171630</p></td><td><p>Pau d'Arco</p></td><td><p>24.944,42</p></td></tr><tr><td><p>TO</p></td><td><p>171650</p></td><td><p>Pedro Afonso</p></td><td><p>68.300,32</p></td></tr><tr><td><p>TO</p></td><td><p>171660</p></td><td><p>Peixe</p></td><td><p>59.577,74</p></td></tr><tr><td><p>TO</p></td><td><p>171665</p></td><td><p>Pequizeiro</p></td><td><p>28.028,42</p></td></tr><tr><td><p>TO</p></td><td><p>171670</p></td><td><p>Colméia</p></td><td><p>43.222,26</p></td></tr><tr><td><p>TO</p></td><td><p>171700</p></td><td><p>Pindorama do Tocantins</p></td><td><p>23.232,80</p></td></tr><tr><td><p>TO</p></td><td><p>171720</p></td><td><p>Piraquê</p></td><td><p>15.646,16</p></td></tr><tr><td><p>TO</p></td><td><p>171750</p></td><td><p>Pium</p></td><td><p>38.735,04</p></td></tr><tr><td><p>TO</p></td><td><p>171780</p></td><td><p>Ponte Alta do Bom Jesus</p></td><td><p>23.875,30</p></td></tr><tr><td><p>TO</p></td><td><p>171790</p></td><td><p>Ponte Alta do Tocantins</p></td><td><p>40.857,86</p></td></tr><tr><td><p>TO</p></td><td><p>171800</p></td><td><p>Porto Alegre do Tocantins</p></td><td><p>15.944,28</p></td></tr><tr><td><p>TO</p></td><td><p>171820</p></td><td><p>Porto Nacional</p></td><td><p>271.535,92</p></td></tr><tr><td><p>TO</p></td><td><p>171830</p></td><td><p>Praia Norte</p></td><td><p>42.996,10</p></td></tr><tr><td><p>TO</p></td><td><p>171840</p></td><td><p>Presidente Kennedy</p></td><td><p>19.187,62</p></td></tr><tr><td><p>TO</p></td><td><p>171845</p></td><td><p>Pugmil</p></td><td><p>13.621,00</p></td></tr><tr><td><p>TO</p></td><td><p>171850</p></td><td><p>Recursolândia</p></td><td><p>21.742,20</p></td></tr><tr><td><p>TO</p></td><td><p>171855</p></td><td><p>Riachinho</p></td><td><p>23.649,14</p></td></tr><tr><td><p>TO</p></td><td><p>171865</p></td><td><p>Rio da Conceição</p></td><td><p>12.159,90</p></td></tr><tr><td><p>TO</p></td><td><p>171870</p></td><td><p>Rio dos Bois</p></td><td><p>14.443,40</p></td></tr><tr><td><p>TO</p></td><td><p>171875</p></td><td><p>Rio Sono</p></td><td><p>49.939,84</p></td></tr><tr><td><p>TO</p></td><td><p>171880</p></td><td><p>Sampaio</p></td><td><p>23.536,06</p></td></tr><tr><td><p>TO</p></td><td><p>171884</p></td><td><p>Sandolândia</p></td><td><p>17.527,40</p></td></tr><tr><td><p>TO</p></td><td><p>171886</p></td><td><p>Santa Fé do Araguaia</p></td><td><p>38.046,28</p></td></tr><tr><td><p>TO</p></td><td><p>171888</p></td><td><p>Santa Maria do Tocantins</p></td><td><p>17.249,84</p></td></tr><tr><td><p>TO</p></td><td><p>171889</p></td><td><p>Santa Rita do Tocantins</p></td><td><p>12.043,02</p></td></tr><tr><td><p>TO</p></td><td><p>171890</p></td><td><p>Santa Rosa do Tocantins</p></td><td><p>24.841,62</p></td></tr><tr><td><p>TO</p></td><td><p>171900</p></td><td><p>Santa Tereza do Tocantins</p></td><td><p>26.228,22</p></td></tr><tr><td><p>TO</p></td><td><p>172000</p></td><td><p>Santa Terezinha do Tocantins</p></td><td><p>13.107,00</p></td></tr><tr><td><p>TO</p></td><td><p>172010</p></td><td><p>São Bento do Tocantins</p></td><td><p>26.887,34</p></td></tr><tr><td><p>TO</p></td><td><p>172015</p></td><td><p>São Félix do Tocantins</p></td><td><p>13.981,90</p></td></tr><tr><td><p>TO</p></td><td><p>172020</p></td><td><p>São Miguel do Tocantins</p></td><td><p>61.196,84</p></td></tr><tr><td><p>TO</p></td><td><p>172025</p></td><td><p>São Salvador do Tocantins</p></td><td><p>15.851,76</p></td></tr><tr><td><p>TO</p></td><td><p>172030</p></td><td><p>São Sebastião do Tocantins</p></td><td><p>24.409,86</p></td></tr><tr><td><p>TO</p></td><td><p>172049</p></td><td><p>São Valério da Natividade</p></td><td><p>21.130,54</p></td></tr><tr><td><p>TO</p></td><td><p>172065</p></td><td><p>Silvanópolis</p></td><td><p>27.750,86</p></td></tr><tr><td><p>TO</p></td><td><p>172080</p></td><td><p>Sítio Novo do Tocantins</p></td><td><p>47.246,88</p></td></tr><tr><td><p>TO</p></td><td><p>172085</p></td><td><p>Sucupira</p></td><td><p>26.126,74</p></td></tr><tr><td><p>TO</p></td><td><p>172090</p></td><td><p>Taguatinga</p></td><td><p>84.964,20</p></td></tr><tr><td><p>TO</p></td><td><p>172093</p></td><td><p>Taipas do Tocantins</p></td><td><p>12.567,00</p></td></tr><tr><td><p>TO</p></td><td><p>172097</p></td><td><p>Talismã</p></td><td><p>14.273,78</p></td></tr><tr><td><p>TO</p></td><td><p>172100</p></td><td><p>Palmas</p></td><td><p>1.967.358,82</p></td></tr><tr><td><p>TO</p></td><td><p>172110</p></td><td><p>Tocantínia</p></td><td><p>38.344,40</p></td></tr><tr><td><p>TO</p></td><td><p>172120</p></td><td><p>Tocantinópolis</p></td><td><p>118.831,66</p></td></tr><tr><td><p>TO</p></td><td><p>172125</p></td><td><p>Tupirama</p></td><td><p>27.069,76</p></td></tr><tr><td><p>TO</p></td><td><p>172130</p></td><td><p>Tupiratins</p></td><td><p>27.978,25</p></td></tr><tr><td><p>TO</p></td><td><p>172208</p></td><td><p>Wanderlândia</p></td><td><p>60.019,78</p></td></tr><tr><td><p>TO</p></td><td><p>172210</p></td><td><p>Xambioá</p></td><td><p>60.050,62</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>TOTAL</p></td><td><p>13.286.727,38</p></td></tr></table>
+| TO | 170980 | Ipueiras | 27.422,54 |
+| --- | --- | --- | --- |
+| TO | 171050 | Itacajá | 38.323,84 |
+| TO | 171070 | Itaguatins | 30.737,20 |
+| TO | 171090 | Itapiratins | 29.889,72 |
+| TO | 171110 | Itaporã do Tocantins | 24.532,45 |
+| TO | 171150 | Jaú do Tocantins | 19.639,94 |
+| TO | 171180 | Juarina | 24.498,19 |
+| TO | 171190 | Lagoa da Confusão | 65.833,12 |
+| TO | 171195 | Lagoa do Tocantins | 32.928,29 |
+| TO | 171200 | Lajeado | 15.892,88 |
+| TO | 171215 | Lavandeira | 13.875,00 |
+| TO | 171240 | Lizarda | 19.465,18 |
+| TO | 171245 | Luzinópolis | 15.615,32 |
+| TO | 171250 | Marianópolis do Tocantins | 25.977,56 |
+| TO | 171270 | Mateiros | 35.329,64 |
+| TO | 171280 | Maurilândia do Tocantins | 17.522,26 |
+| TO | 171320 | Miracema do Tocantins | 97.942,70 |
+| TO | 171330 | Miranorte | 69.009,64 |
+| TO | 171360 | Monte do Carmo | 39.937,80 |
+| TO | 171370 | Monte Santo do Tocantins | 12.452,00 |
+| TO | 171380 | Palmeiras do Tocantins | 33.589,90 |
+| TO | 171395 | Muricilândia | 18.025,98 |
+| TO | 171420 | Natividade | 47.863,68 |
+| TO | 171430 | Nazaré | 20.868,40 |
+| TO | 171488 | Nova Olinda | 60.215,10 |
+| TO | 171500 | Nova Rosalândia | 21.603,42 |
+| TO | 171510 | Novo Acordo | 21.932,38 |
+| TO | 171515 | Novo Alegre | 12.094,42 |
+| TO | 171525 | Novo Jardim | 13.862,58 |
+| TO | 171550 | Oliveira de Fátima | 12.765,00 |
+| TO | 171570 | Palmeirante | 30.115,26 |
+| TO | 171575 | Palmeirópolis | 39.511,18 |
+| TO | 171610 | Paraíso do Tocantins | 258.850,40 |
+| TO | 171620 | Paranã | 54.288,68 |
+| TO | 171630 | Pau d'Arco | 24.944,42 |
+| TO | 171650 | Pedro Afonso | 68.300,32 |
+| TO | 171660 | Peixe | 59.577,74 |
+| TO | 171665 | Pequizeiro | 28.028,42 |
+| TO | 171670 | Colméia | 43.222,26 |
+| TO | 171700 | Pindorama do Tocantins | 23.232,80 |
+| TO | 171720 | Piraquê | 15.646,16 |
+| TO | 171750 | Pium | 38.735,04 |
+| TO | 171780 | Ponte Alta do Bom Jesus | 23.875,30 |
+| TO | 171790 | Ponte Alta do Tocantins | 40.857,86 |
+| TO | 171800 | Porto Alegre do Tocantins | 15.944,28 |
+| TO | 171820 | Porto Nacional | 271.535,92 |
+| TO | 171830 | Praia Norte | 42.996,10 |
+| TO | 171840 | Presidente Kennedy | 19.187,62 |
+| TO | 171845 | Pugmil | 13.621,00 |
+| TO | 171850 | Recursolândia | 21.742,20 |
+| TO | 171855 | Riachinho | 23.649,14 |
+| TO | 171865 | Rio da Conceição | 12.159,90 |
+| TO | 171870 | Rio dos Bois | 14.443,40 |
+| TO | 171875 | Rio Sono | 49.939,84 |
+| TO | 171880 | Sampaio | 23.536,06 |
+| TO | 171884 | Sandolândia | 17.527,40 |
+| TO | 171886 | Santa Fé do Araguaia | 38.046,28 |
+| TO | 171888 | Santa Maria do Tocantins | 17.249,84 |
+| TO | 171889 | Santa Rita do Tocantins | 12.043,02 |
+| TO | 171890 | Santa Rosa do Tocantins | 24.841,62 |
+| TO | 171900 | Santa Tereza do Tocantins | 26.228,22 |
+| TO | 172000 | Santa Terezinha do Tocantins | 13.107,00 |
+| TO | 172010 | São Bento do Tocantins | 26.887,34 |
+| TO | 172015 | São Félix do Tocantins | 13.981,90 |
+| TO | 172020 | São Miguel do Tocantins | 61.196,84 |
+| TO | 172025 | São Salvador do Tocantins | 15.851,76 |
+| TO | 172030 | São Sebastião do Tocantins | 24.409,86 |
+| TO | 172049 | São Valério da Natividade | 21.130,54 |
+| TO | 172065 | Silvanópolis | 27.750,86 |
+| TO | 172080 | Sítio Novo do Tocantins | 47.246,88 |
+| TO | 172085 | Sucupira | 26.126,74 |
+| TO | 172090 | Taguatinga | 84.964,20 |
+| TO | 172093 | Taipas do Tocantins | 12.567,00 |
+| TO | 172097 | Talismã | 14.273,78 |
+| TO | 172100 | Palmas | 1.967.358,82 |
+| TO | 172110 | Tocantínia | 38.344,40 |
+| TO | 172120 | Tocantinópolis | 118.831,66 |
+| TO | 172125 | Tupirama | 27.069,76 |
+| TO | 172130 | Tupiratins | 27.978,25 |
+| TO | 172208 | Wanderlândia | 60.019,78 |
+| TO | 172210 | Xambioá | 60.050,62 |
+|  |  | TOTAL | 13.286.727,38 |

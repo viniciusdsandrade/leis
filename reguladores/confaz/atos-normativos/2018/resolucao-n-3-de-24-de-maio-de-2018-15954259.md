@@ -31,4 +31,7 @@ ANEXO ÚNICO
 
 I - MARANHÃO
 
-<table><tr></tr><tr><td><p>APÊNDICE I</p></td></tr><tr><td><p>ATOS (3)</p></td><td><p>NÚMERO (4)</p></td><td><p>EMENTA OU ASSUNTO (5)</p></td><td><p>DISPOSITIVO ESPECÍFICO (6)</p></td><td><p>DATA DA PUBLICAÇÃO NO DOE (7)</p></td><td><p>TERMO INICIAL (8)</p></td><td><p>OBSERVAÇÕES (9)</p></td></tr><tr><td><p>DECRETO</p></td><td><p>30.724/15</p></td><td><p>Altera o Anexo 4.11 do Regulamento do ICMS, aprovado pelo Decreto nº 19.714, de 10 de julho de 2003.</p></td><td><p>RICMS, art. 21-A, do Anexo 4.11 do Regulamento do ICMS, aprovado pelo Decreto 19.714/03</p></td><td><p>16/04/15</p></td><td><p>16/04/15</p></td><td><p>Diferimento do imposto operações com AEAC</p></td></tr></table>
+| APÊNDICE I |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| ATOS (3) | NÚMERO (4) | EMENTA OU ASSUNTO (5) | DISPOSITIVO ESPECÍFICO (6) | DATA DA PUBLICAÇÃO NO DOE (7) | TERMO INICIAL (8) | OBSERVAÇÕES (9) |
+| DECRETO | 30.724/15 | Altera o Anexo 4.11 do Regulamento do ICMS, aprovado pelo Decreto nº 19.714, de 10 de julho de 2003. | RICMS, art. 21-A, do Anexo 4.11 do Regulamento do ICMS, aprovado pelo Decreto 19.714/03 | 16/04/15 | 16/04/15 | Diferimento do imposto operações com AEAC |

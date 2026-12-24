@@ -152,7 +152,10 @@ ANEXO ÚNICO
 
 ESTABELECIMENTOS ENCOMENDANTES (MATO GROSSO)
 
-<table><tbody><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>I.E.</p> </td> <td> <p>C.N.P.J.</p> </td> </tr><tr><td> <p>SEMENTES SELECTA S.A.</p> </td> <td> <p>Diamantino – MT</p> </td> <td> <p>13.401.201-1</p> </td> <td> <p>00.969.790/0018-66</p> </td> </tr><tr><td> <p>SEMENTES SELECTA S.A.</p> </td> <td> <p>Querência – MT</p> </td> <td> <p>13.426.111-9</p> </td> <td> <p>00.969.790/0019-47</p> </td> </tr></tbody></table>
+| RAZÃO SOCIAL | MUNICÍPIO | I.E. | C.N.P.J. |
+| --- | --- | --- | --- |
+| SEMENTES SELECTA S.A. | Diamantino – MT | 13.401.201-1 | 00.969.790/0018-66 |
+| SEMENTES SELECTA S.A. | Querência – MT | 13.426.111-9 | 00.969.790/0019-47 |
 
 Endereço: Ave. das Palmeiras, nº 1310, Quadra 06, Lote 10, sala 05, Novo Diamantino, CEP: 78.400-000 – Diamantino – MT.
 
@@ -162,7 +165,10 @@ Redação original, efeitos até 09.08.16.
 
 ## ANEXO I — ESTABELECIMENTOS ENCOMENDANTES (MATO GROSSO)
 
-<table><tbody><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>I.E.</p> </td> <td> <p>C.N.P.J.</p> </td> </tr><tr><td> <p>SEMENTES SELECTA S.A.</p> </td> <td> <p>Alto Garças – MT</p> </td> <td> <p>13.401.201-1</p> </td> <td> <p>00.969.790/0018-66</p> </td> </tr><tr><td> <p>SEMENTES SELECTA S.A.</p> </td> <td> <p>Querência – MT</p> </td> <td> <p>13.426.111-9</p> </td> <td> <p>00.969.790/0019-47</p> </td> </tr></tbody></table>
+| RAZÃO SOCIAL | MUNICÍPIO | I.E. | C.N.P.J. |
+| --- | --- | --- | --- |
+| SEMENTES SELECTA S.A. | Alto Garças – MT | 13.401.201-1 | 00.969.790/0018-66 |
+| SEMENTES SELECTA S.A. | Querência – MT | 13.426.111-9 | 00.969.790/0019-47 |
 
 Endereço: Ave. Sete de Setembro, S/Nº, Quadra P-1, Lote 1, Centro, CEP: 78.770-000 – Alto Garças – MT.
 
@@ -170,6 +176,8 @@ Endereço: Ave. Central, nº 1235, Quadra 01, Lote 01, sala 05, Galeria Mil, Set
 
 ## ANEXO II — ESTABELECIMENTO INDUSTRIALIZADOR (MINAS GERAIS)
 
-<table><tbody><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>I.E.</p> </td> <td> <p>C.N.P.J.</p> </td> </tr><tr><td> <p>SEMENTES SELECTA S.A.</p> </td> <td> <p>Araguari – MG</p> </td> <td> <p>035193694.00-64</p> </td> <td> <p>00.969.790/0005-41</p> </td> </tr></tbody></table>
+| RAZÃO SOCIAL | MUNICÍPIO | I.E. | C.N.P.J. |
+| --- | --- | --- | --- |
+| SEMENTES SELECTA S.A. | Araguari – MG | 035193694.00-64 | 00.969.790/0005-41 |
 
 Endereço: Rod. MG 029, S/Nº, Km 2,6, Distrito Industrial, CEP: 38.446-306 – Araguari – MG.

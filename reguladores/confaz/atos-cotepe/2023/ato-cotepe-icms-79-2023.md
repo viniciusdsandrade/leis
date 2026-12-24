@@ -31,7 +31,15 @@ I – os itens 3 a 7 ao campo referente ao Estado da Bahia:
 
 “
 
-<table><tbody><tr><td colspan="9"> <p><strong>BAHIA</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>BA</p> </td> <td> <p>DIESEL, GLP E GASOLINA</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>41.777.706/0001-41</p> </td> <td> <p>179315648</p> </td> <td> <p>REFINARIA DE MATARIPE S/A. </p> </td> <td> <p>1º.05.2023</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>BA</p> </td> <td> <p>DIESEL, GLP E GASOLINA</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>41.777.706/0002-22</p> </td> <td> <p>182068438</p> </td> <td> <p>REFINARIA DE MATARIPE S/A. </p> </td> <td> <p>1º.05.2023</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>BA</p> </td> <td> <p>DIESEL, GLP E GASOLINA</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>41.777.706/0003-03</p> </td> <td> <p>182068654</p> </td> <td> <p>REFINARIA DE MATARIPE S/A. </p> </td> <td> <p>1º.05.2023</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>BA</p> </td> <td> <p>DIESEL, GLP E GASOLINA</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>41.777.706/0004-94</p> </td> <td> <p>182068546</p> </td> <td> <p>REFINARIA DE MATARIPE S/A. </p> </td> <td> <p>1º.05.2023</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>BA</p> </td> <td> <p>DIESEL, GLP E GASOLINA</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>41.777.706/0005-75</p> </td> <td> <p>182068762</p> </td> <td> <p>REFINARIA DE MATARIPE S/A. </p> </td> <td> <p>1º.05.2023</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="9"><strong>BAHIA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td><td></td></tr>
+<tr><td>3</td><td>BA</td><td>DIESEL, GLP E GASOLINA</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>41.777.706/0001-41</td><td>179315648</td><td>REFINARIA DE MATARIPE S/A.</td><td>1º.05.2023</td><td></td></tr>
+<tr><td>4</td><td>BA</td><td>DIESEL, GLP E GASOLINA</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>41.777.706/0002-22</td><td>182068438</td><td>REFINARIA DE MATARIPE S/A.</td><td>1º.05.2023</td><td></td></tr>
+<tr><td>5</td><td>BA</td><td>DIESEL, GLP E GASOLINA</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>41.777.706/0003-03</td><td>182068654</td><td>REFINARIA DE MATARIPE S/A.</td><td>1º.05.2023</td><td></td></tr>
+<tr><td>6</td><td>BA</td><td>DIESEL, GLP E GASOLINA</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>41.777.706/0004-94</td><td>182068546</td><td>REFINARIA DE MATARIPE S/A.</td><td>1º.05.2023</td><td></td></tr>
+<tr><td>7</td><td>BA</td><td>DIESEL, GLP E GASOLINA</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>41.777.706/0005-75</td><td>182068762</td><td>REFINARIA DE MATARIPE S/A.</td><td>1º.05.2023</td><td></td></tr>
+</table>
 
 ”;
 
@@ -39,7 +47,12 @@ II – os itens 2 e 3 ao campo referente ao Estado de Goiás:
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>GOIÁS</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>GO</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA</p> </td> <td> <p>12.103.781/0003-90</p> </td> <td> <p>10.779163-3</p> </td> <td> <p>BCI COMERCIALIZADORA LTDA</p> </td> <td> <p>1º.06.2023</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>GO</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO INTERNA</p> </td> <td> <p>07.308.871/0003-88</p> </td> <td> <p>10.801073-2</p> </td> <td> <p>BCI COMERCIALIZADORA LTDA</p> </td> <td> <p>1º.06.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>GOIÁS</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>2</td><td>GO</td><td>EAC</td><td>OPERAÇÃO INTERNA</td><td>12.103.781/0003-90</td><td>10.779163-3</td><td>BCI COMERCIALIZADORA LTDA</td><td>1º.06.2023</td></tr>
+<tr><td>3</td><td>GO</td><td>EAC</td><td>OPERAÇÃO INTERNA</td><td>07.308.871/0003-88</td><td>10.801073-2</td><td>BCI COMERCIALIZADORA LTDA</td><td>1º.06.2023</td></tr>
+</table>
 
 ”.
 

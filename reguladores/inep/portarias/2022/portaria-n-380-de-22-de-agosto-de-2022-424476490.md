@@ -33,4 +33,244 @@ CARLOS EDUARDO MORENO SAMPAIO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p><strong>CODIGO IES NO E-MEC</strong></p></td><td rowspan="1" colspan="1"><p>NOME DA IES</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>UNIVERSIDADE FEDERAL DO PIAUÍ</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>CENTRO DE EDUCAÇÃO TÉCNICA DA UTRAMIG</p></td></tr><tr><td rowspan="1" colspan="1"><p>55</p></td><td rowspan="1" colspan="1"><p>UNIVERSIDADE DE SÃO PAULO</p></td></tr><tr><td rowspan="1" colspan="1"><p>84</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE FILOSOFIA CIÊNCIAS E LETRAS DE MACAÉ</p></td></tr><tr><td rowspan="1" colspan="1"><p>131</p></td><td rowspan="1" colspan="1"><p>Faculdades Integradas do Estado de São Paulo</p></td></tr><tr><td rowspan="1" colspan="1"><p>225</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE SANTO ANDRÉ</p></td></tr><tr><td rowspan="1" colspan="1"><p>267</p></td><td rowspan="1" colspan="1"><p>CENTRO UNIVERSITÁRIO ESPÍRITO-SANTENSE/FAESA</p></td></tr><tr><td rowspan="1" colspan="1"><p>321</p></td><td rowspan="1" colspan="1"><p>FACULDADE UNIDAS DE TATUI</p></td></tr><tr><td rowspan="1" colspan="1"><p>399</p></td><td rowspan="1" colspan="1"><p>ESCOLA DE ENGENHARIA DE AGRIMENSURA</p></td></tr><tr><td rowspan="1" colspan="1"><p>405</p></td><td rowspan="1" colspan="1"><p>FOCCA - FACULDADE DE OLINDA</p></td></tr><tr><td rowspan="1" colspan="1"><p>409</p></td><td rowspan="1" colspan="1"><p>UNIVERSIDADE DE PERNAMBUCO</p></td></tr><tr><td rowspan="1" colspan="1"><p>543</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE CIÊNCIAS DA FUNDAÇÃO INSTITUTO TECNOLÓGICO DE OSASCO</p></td></tr><tr><td rowspan="1" colspan="1"><p>589</p></td><td rowspan="1" colspan="1"><p>UNIVERSIDADE FEDERAL RURAL DO SEMI-ÁRIDO</p></td></tr><tr><td rowspan="1" colspan="1"><p>605</p></td><td rowspan="1" colspan="1"><p>UNIVERSIDADE MUNICIPAL DE SÃO CAETANO DO SUL</p></td></tr><tr><td rowspan="1" colspan="1"><p>608</p></td><td rowspan="1" colspan="1"><p>ESCOLA SUPERIOR DE CRUZEIRO "PREFEITO HAMILTON VIEIRA MENDES"</p></td></tr><tr><td rowspan="1" colspan="1"><p>622</p></td><td rowspan="1" colspan="1"><p>FACULDADES INTEGRADAS SILVA E SOUZA</p></td></tr><tr><td rowspan="1" colspan="1"><p>700</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE EDUCAÇÃO DE ITABORAÍ</p></td></tr><tr><td rowspan="1" colspan="1"><p>706</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE ARTES DULCINA DE MORAES</p></td></tr><tr><td rowspan="1" colspan="1"><p>719</p></td><td rowspan="1" colspan="1"><p>Universidade do Estado de Mato Grosso Carlos Alberto Reyes Maldonado - UNEMAT</p></td></tr><tr><td rowspan="1" colspan="1"><p>743</p></td><td rowspan="1" colspan="1"><p>ESCOLA SUPERIOR DE ENSINO HELENA ANTIPOFF</p></td></tr><tr><td rowspan="1" colspan="1"><p>797</p></td><td rowspan="1" colspan="1"><p>Faculdade AVEC de Vilhena</p></td></tr><tr><td rowspan="1" colspan="1"><p>831</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE CIÊNCIAS HUMANAS DO VALE DO RIO GRANDE</p></td></tr><tr><td rowspan="1" colspan="1"><p>833</p></td><td rowspan="1" colspan="1"><p>FACULDADES INTEGRADAS DE ARIQUEMES</p></td></tr><tr><td rowspan="1" colspan="1"><p>837</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE CIÊNCIAS HUMANAS DE FORTALEZA</p></td></tr><tr><td rowspan="1" colspan="1"><p>874</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE ESTUDOS SOCIAIS APLICADOS DE VIANA</p></td></tr><tr><td rowspan="1" colspan="1"><p>909</p></td><td rowspan="1" colspan="1"><p>Faculdade Fernanda Bicchieri</p></td></tr><tr><td rowspan="1" colspan="1"><p>985</p></td><td rowspan="1" colspan="1"><p>FACULDADE EVANGÉLICA DE RUBIATABA</p></td></tr><tr><td rowspan="1" colspan="1"><p>1036</p></td><td rowspan="1" colspan="1"><p>UNIVERSIDADE DO ESTADO DE MINAS GERAIS</p></td></tr><tr><td rowspan="1" colspan="1"><p>1125</p></td><td rowspan="1" colspan="1"><p>FACULDADES INTEGRADAS ESPÍRITA</p></td></tr><tr><td rowspan="1" colspan="1"><p>1192</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE CIÊNCIAS DA SAÚDE DE SÃO PAULO</p></td></tr><tr><td rowspan="1" colspan="1"><p>1295</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE EDUCAÇÃO E TECNOLOGIA IRACEMA</p></td></tr><tr><td rowspan="1" colspan="1"><p>1302</p></td><td rowspan="1" colspan="1"><p>FACULDADE BATISTA BRASILEIRA</p></td></tr><tr><td rowspan="1" colspan="1"><p>1303</p></td><td rowspan="1" colspan="1"><p>INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA GOIANO</p></td></tr><tr><td rowspan="1" colspan="1"><p>1314</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE CIÊNCIAS SOCIAIS APLICADAS DE MINAS GERAIS</p></td></tr><tr><td rowspan="1" colspan="1"><p>1333</p></td><td rowspan="1" colspan="1"><p>FACULDADE CECAP DO LAGO NORTE</p></td></tr><tr><td rowspan="1" colspan="1"><p>1350</p></td><td rowspan="1" colspan="1"><p>CENTRO UNIVERSITÁRIO DO VALE DO JAGUARIBE</p></td></tr><tr><td rowspan="1" colspan="1"><p>1411</p></td><td rowspan="1" colspan="1"><p>FACULDADE DOIS DE JULHO</p></td></tr><tr><td rowspan="1" colspan="1"><p>1413</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE PRIMAVERA</p></td></tr><tr><td rowspan="1" colspan="1"><p>1424</p></td><td rowspan="1" colspan="1"><p>FACULDADE PIO XII</p></td></tr><tr><td rowspan="1" colspan="1"><p>1428</p></td><td rowspan="1" colspan="1"><p>INSTITUTO DE ENSINO SUPERIOR PLANALTO</p></td></tr><tr><td rowspan="1" colspan="1"><p>1429</p></td><td rowspan="1" colspan="1"><p>FACULDADE BATISTA DO RIO DE JANEIRO</p></td></tr><tr><td rowspan="1" colspan="1"><p>1432</p></td><td rowspan="1" colspan="1"><p>FACULDADE BERTIOGA</p></td></tr><tr><td rowspan="1" colspan="1"><p>1523</p></td><td rowspan="1" colspan="1"><p>Centro de Ensino Superior CESUL</p></td></tr><tr><td rowspan="1" colspan="1"><p>1614</p></td><td rowspan="1" colspan="1"><p>FACULDADE ASTORGA</p></td></tr><tr><td rowspan="1" colspan="1"><p>1628</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE CIÊNCIAS HUMANAS DE AGUAÍ</p></td></tr><tr><td rowspan="1" colspan="1"><p>1655</p></td><td rowspan="1" colspan="1"><p>FACULDADE CENECISTA DE SETE LAGOAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>1657</p></td><td rowspan="1" colspan="1"><p>CENTRO UNIVERSITÁRIO UNISEP</p></td></tr><tr><td rowspan="1" colspan="1"><p>1676</p></td><td rowspan="1" colspan="1"><p>CENTRO UNIVERSITÁRIO SÃO MIGUEL</p></td></tr><tr><td rowspan="1" colspan="1"><p>1697</p></td><td rowspan="1" colspan="1"><p>CENTRO UNIVERSITÁRIO FACOL</p></td></tr><tr><td rowspan="1" colspan="1"><p>1728</p></td><td rowspan="1" colspan="1"><p>FACULDADE INTERAMERICANA DE PORTO VELHO</p></td></tr><tr><td rowspan="1" colspan="1"><p>1788</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE ADMINISTRAÇÃO E ARTES DE LIMEIRA</p></td></tr><tr><td rowspan="1" colspan="1"><p>1821</p></td><td rowspan="1" colspan="1"><p>FACULDADE LIONS</p></td></tr><tr><td rowspan="1" colspan="1"><p>1832</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE JABOTICABAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>1853</p></td><td rowspan="1" colspan="1"><p>Centro Universitário UNIBTA</p></td></tr><tr><td rowspan="1" colspan="1"><p>1865</p></td><td rowspan="1" colspan="1"><p>Faculdade Alvorada Paulista</p></td></tr><tr><td rowspan="1" colspan="1"><p>1879</p></td><td rowspan="1" colspan="1"><p>Centro Universitário UNIFACEAR</p></td></tr><tr><td rowspan="1" colspan="1"><p>1894</p></td><td rowspan="1" colspan="1"><p>FACULDADE EUROPÉIA DE TECNOLOGIA E CIÊNCIAS HUMANAS - EUROTECH</p></td></tr><tr><td rowspan="1" colspan="1"><p>1902</p></td><td rowspan="1" colspan="1"><p>FACULDADE SANTO AGOSTINHO</p></td></tr><tr><td rowspan="1" colspan="1"><p>1937</p></td><td rowspan="1" colspan="1"><p>FACULDADE EVANGÉLICA DE SALVADOR</p></td></tr><tr><td rowspan="1" colspan="1"><p>1944</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE TECNOLOGIA IBRATEC</p></td></tr><tr><td rowspan="1" colspan="1"><p>1951</p></td><td rowspan="1" colspan="1"><p>INSTITUTO DE EDUCAÇÃO E ENSINO SUPERIOR DE SAMAMBAIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>2098</p></td><td rowspan="1" colspan="1"><p>FACULDADE EXCELÊNCIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>2156</p></td><td rowspan="1" colspan="1"><p>FACULDADE SÃO TOMÁS DE AQUINO</p></td></tr><tr><td rowspan="1" colspan="1"><p>2163</p></td><td rowspan="1" colspan="1"><p>FACULDADE EUGÊNIO GOMES</p></td></tr><tr><td rowspan="1" colspan="1"><p>2233</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE CIÊNCIAS SOCIAIS APLICADAS DE BELO HORIZONTE</p></td></tr><tr><td rowspan="1" colspan="1"><p>2247</p></td><td rowspan="1" colspan="1"><p>Faculdade Paulista São José</p></td></tr><tr><td rowspan="1" colspan="1"><p>2308</p></td><td rowspan="1" colspan="1"><p>FACULDADE GEREMÁRIO DANTAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>2312</p></td><td rowspan="1" colspan="1"><p>FACULDADE LUTERANA RUI BARBOSA</p></td></tr><tr><td rowspan="1" colspan="1"><p>2332</p></td><td rowspan="1" colspan="1"><p>Faculdade Ibero Americana de São Paulo</p></td></tr><tr><td rowspan="1" colspan="1"><p>2334</p></td><td rowspan="1" colspan="1"><p>FACULDADE CNEC RIO DAS OSTRAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>2342</p></td><td rowspan="1" colspan="1"><p>INSTITUTO SUPERIOR DE EDUCAÇÃO CERES</p></td></tr><tr><td rowspan="1" colspan="1"><p>2346</p></td><td rowspan="1" colspan="1"><p>INSTITUTO SUPERIOR DE FILOSOFIA BERTHIER</p></td></tr><tr><td rowspan="1" colspan="1"><p>2350</p></td><td rowspan="1" colspan="1"><p>ESCOLA SUPERIOR MADRE CELESTE</p></td></tr><tr><td rowspan="1" colspan="1"><p>2352</p></td><td rowspan="1" colspan="1"><p>INSTITUTO DE EDUCAÇÃO SUPERIOR PIO XII</p></td></tr><tr><td rowspan="1" colspan="1"><p>2423</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE CIÊNCIA E TECNOLOGIA DE MONTES CLAROS</p></td></tr><tr><td rowspan="1" colspan="1"><p>2436</p></td><td rowspan="1" colspan="1"><p>Instituto de Ensino Superior Brasileiro</p></td></tr><tr><td rowspan="1" colspan="1"><p>2488</p></td><td rowspan="1" colspan="1"><p>FACULDADE ANGLICANA DE ERECHIM</p></td></tr><tr><td rowspan="1" colspan="1"><p>2491</p></td><td rowspan="1" colspan="1"><p>INSTITUTO SUPERIOR DE EDUCAÇÃO DO CECAP</p></td></tr><tr><td rowspan="1" colspan="1"><p>2497</p></td><td rowspan="1" colspan="1"><p>CENTRO UNIVERSITÁRIO ATENEU</p></td></tr><tr><td rowspan="1" colspan="1"><p>2572</p></td><td rowspan="1" colspan="1"><p>FACULDADE REGIONAL DE FILOSOFIA, CIÊNCIAS E LETRAS DE CANDEIAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>2575</p></td><td rowspan="1" colspan="1"><p>FACULDADES INTEGRADAS SOARES DE OLIVEIRA</p></td></tr><tr><td rowspan="1" colspan="1"><p>2623</p></td><td rowspan="1" colspan="1"><p>FACULDADE DO TAPAJÓS</p></td></tr><tr><td rowspan="1" colspan="1"><p>2677</p></td><td rowspan="1" colspan="1"><p>INSTITUTO SUPERIOR DE EDUCAÇÃO SÃO JUDAS TADEU</p></td></tr><tr><td rowspan="1" colspan="1"><p>2744</p></td><td rowspan="1" colspan="1"><p>INSTITUTO SUPERIOR DE EDUCAÇÃO VERA CRUZ</p></td></tr><tr><td rowspan="1" colspan="1"><p>2766</p></td><td rowspan="1" colspan="1"><p>FACULDADE EMPRESARIAL DE CHAPECÓ</p></td></tr><tr><td rowspan="1" colspan="1"><p>2779</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE INFORMÁTICA DE OURO PRETO DO OESTE</p></td></tr><tr><td rowspan="1" colspan="1"><p>2805</p></td><td rowspan="1" colspan="1"><p>FACULDADE MODELO</p></td></tr><tr><td rowspan="1" colspan="1"><p>2841</p></td><td rowspan="1" colspan="1"><p>FACULDADE PARANAPANEMA</p></td></tr><tr><td rowspan="1" colspan="1"><p>2886</p></td><td rowspan="1" colspan="1"><p>FACULDADE ZUMBI DOS PALMARES</p></td></tr><tr><td rowspan="1" colspan="1"><p>2895</p></td><td rowspan="1" colspan="1"><p>Faculdade liberdade - Educação e Tecnologia</p></td></tr><tr><td rowspan="1" colspan="1"><p>2922</p></td><td rowspan="1" colspan="1"><p>INSTITUTO SUPERIOR DE EDUCAÇÃO DE BARRETOS</p></td></tr><tr><td rowspan="1" colspan="1"><p>3004</p></td><td rowspan="1" colspan="1"><p>INSTITUTO DE ENSINO SUPERIOR SANTA CECÍLIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>3008</p></td><td rowspan="1" colspan="1"><p>FACULDADE DO INSTITUTO NACIONAL DE PÓS-GRADUAÇÃO DE SÃO JOSÉ DOS CAMPOS</p></td></tr><tr><td rowspan="1" colspan="1"><p>3164</p></td><td rowspan="1" colspan="1"><p>INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE MATO GROSSO</p></td></tr><tr><td rowspan="1" colspan="1"><p>3299</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE TECNOLOGIA INFORMÁTICA</p></td></tr><tr><td rowspan="1" colspan="1"><p>3371</p></td><td rowspan="1" colspan="1"><p>CENTRO UNIVERSITÁRIO DE PATOS DE MINAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>3525</p></td><td rowspan="1" colspan="1"><p>FACULDADE EVANGÉLICA DE TECNOLOGIA, CIÊNCIAS E BIOTECNOLOGIA DA CGADB</p></td></tr><tr><td rowspan="1" colspan="1"><p>3530</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE NANUQUE</p></td></tr><tr><td rowspan="1" colspan="1"><p>3663</p></td><td rowspan="1" colspan="1"><p>FACULDADE FORTIUM DE BRASÍLIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>3769</p></td><td rowspan="1" colspan="1"><p>FACULDADE MADRE TEREZA</p></td></tr><tr><td rowspan="1" colspan="1"><p>3770</p></td><td rowspan="1" colspan="1"><p>FACULDADE TEOLÓGICA BATISTA DE SÃO PAULO</p></td></tr><tr><td rowspan="1" colspan="1"><p>3775</p></td><td rowspan="1" colspan="1"><p>INSTITUTO UVB.BR</p></td></tr><tr><td rowspan="1" colspan="1"><p>3835</p></td><td rowspan="1" colspan="1"><p>UNIVERSIDADE VIRTUAL DO ESTADO DO MARANHÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>3866</p></td><td rowspan="1" colspan="1"><p>FACULDADE BRASILEIRA DE EDUCAÇÃO E CULTURA</p></td></tr><tr><td rowspan="1" colspan="1"><p>3878</p></td><td rowspan="1" colspan="1"><p>FACULDADE DECISION DE NEGÓCIOS</p></td></tr><tr><td rowspan="1" colspan="1"><p>3992</p></td><td rowspan="1" colspan="1"><p>FACULDADE JK - PLANO PILOTO</p></td></tr><tr><td rowspan="1" colspan="1"><p>4007</p></td><td rowspan="1" colspan="1"><p>FATECE - FACULDADE DE TECNOLOGIA, CIÊNCIAS E EDUCAÇÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>4026</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE TECNOLOGIA ZONA LESTE</p></td></tr><tr><td rowspan="1" colspan="1"><p>4126</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE CIÊNCIAS SOCIAIS APLICADAS E DE TECNOLOGIAS DE AGUA BOA</p></td></tr><tr><td rowspan="1" colspan="1"><p>4167</p></td><td rowspan="1" colspan="1"><p>INSTITUTO DE ENSINO SUPERIOR DA FUPESP</p></td></tr><tr><td rowspan="1" colspan="1"><p>4204</p></td><td rowspan="1" colspan="1"><p>Faculdade de Tecnologia e Ciências de Minas Gerais</p></td></tr><tr><td rowspan="1" colspan="1"><p>4329</p></td><td rowspan="1" colspan="1"><p>FACULDADE DO CENTRO EDUCACIONAL MINEIRO - FACEM</p></td></tr><tr><td rowspan="1" colspan="1"><p>4355</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE TECNOLOGIA DE PALMAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>4518</p></td><td rowspan="1" colspan="1"><p>FACULDADE REGIONAL PALMITOS</p></td></tr><tr><td rowspan="1" colspan="1"><p>4584</p></td><td rowspan="1" colspan="1"><p>Faculdade FACESE</p></td></tr><tr><td rowspan="1" colspan="1"><p>4629</p></td><td rowspan="1" colspan="1"><p>Faculdade Innovare</p></td></tr><tr><td rowspan="1" colspan="1"><p>4729</p></td><td rowspan="1" colspan="1"><p>FACULDADE CENECISTA DE RIO BONITO</p></td></tr><tr><td rowspan="1" colspan="1"><p>4740</p></td><td rowspan="1" colspan="1"><p>Faculdade de Tecnologia e Ciências do Alto Paranaíba</p></td></tr><tr><td rowspan="1" colspan="1"><p>4793</p></td><td rowspan="1" colspan="1"><p>FACULDADES INTEGRADAS DE ITARARÉ</p></td></tr><tr><td rowspan="1" colspan="1"><p>4917</p></td><td rowspan="1" colspan="1"><p>FACULDADE ANGLO</p></td></tr><tr><td rowspan="1" colspan="1"><p>5015</p></td><td rowspan="1" colspan="1"><p>INSTITUTO SUPERIOR DE TECNOLOGIA EM HORTICULTURA</p></td></tr><tr><td rowspan="1" colspan="1"><p>5019</p></td><td rowspan="1" colspan="1"><p>INSTITUTO SUPERIOR DE EDUCAÇÃO DA ZONA OESTE</p></td></tr><tr><td rowspan="1" colspan="1"><p>5054</p></td><td rowspan="1" colspan="1"><p>INSTITUTO SUPERIOR DE EDUCAÇÃO DO SERTÃO DO PAJEÚ</p></td></tr><tr><td rowspan="1" colspan="1"><p>5204</p></td><td rowspan="1" colspan="1"><p>INSTITUTO SUPERIOR DE EDUCAÇÃO ANTONINO FREIRE - ISEAF</p></td></tr><tr><td rowspan="1" colspan="1"><p>5277</p></td><td rowspan="1" colspan="1"><p>FACULDADE FORTIUM</p></td></tr><tr><td rowspan="1" colspan="1"><p>5591</p></td><td rowspan="1" colspan="1"><p>FACULDADES INTEGRADAS CAMÕES</p></td></tr><tr><td rowspan="1" colspan="1"><p>5669</p></td><td rowspan="1" colspan="1"><p>CENTRO UNIVERSITÁRIO ETEP</p></td></tr><tr><td rowspan="1" colspan="1"><p>5701</p></td><td rowspan="1" colspan="1"><p>UNIVERSIDADE DO ESTADO DO AMAPÁ</p></td></tr><tr><td rowspan="1" colspan="1"><p>5706</p></td><td rowspan="1" colspan="1"><p>FACULDADE MUNICIPAL DE PALHOÇA</p></td></tr><tr><td rowspan="1" colspan="1"><p>6528</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE CIÊNCIAS APLICADAS DE LIMOEIRO</p></td></tr><tr><td rowspan="1" colspan="1"><p>10016</p></td><td rowspan="1" colspan="1"><p>FACULDADE OBOÉ - FACO</p></td></tr><tr><td rowspan="1" colspan="1"><p>10058</p></td><td rowspan="1" colspan="1"><p>FACULDADE DA FRATERNIDADE DE VALENÇA</p></td></tr><tr><td rowspan="1" colspan="1"><p>12229</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE TECNOLOGIA FAESA - VILA VELHA</p></td></tr><tr><td rowspan="1" colspan="1"><p>12410</p></td><td rowspan="1" colspan="1"><p>INSTITUTO SUPERIOR DO MINISTERIO PUBLICO</p></td></tr><tr><td rowspan="1" colspan="1"><p>12748</p></td><td rowspan="1" colspan="1"><p>FETAC - FACULDADE DE EDUCAÇÃO, TECNOLOGIA E ADMINISTRAÇÃO DE CAARAPÓ</p></td></tr><tr><td rowspan="1" colspan="1"><p>12869</p></td><td rowspan="1" colspan="1"><p>FACULDADES JOÃO PAULO II</p></td></tr><tr><td rowspan="1" colspan="1"><p>13300</p></td><td rowspan="1" colspan="1"><p>FACULDADE ADJETIVO CETEP</p></td></tr><tr><td rowspan="1" colspan="1"><p>13631</p></td><td rowspan="1" colspan="1"><p>Faculdade de Ciências, Educação, Saúde, Pesquisa e Gestão</p></td></tr><tr><td rowspan="1" colspan="1"><p>13728</p></td><td rowspan="1" colspan="1"><p>FACULDADE DOS CARAJÁS</p></td></tr><tr><td rowspan="1" colspan="1"><p>13749</p></td><td rowspan="1" colspan="1"><p>FACULDADE EDUCACIONAL ARAUCÁRIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>13897</p></td><td rowspan="1" colspan="1"><p>FACULDADE LABORO</p></td></tr><tr><td rowspan="1" colspan="1"><p>13944</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE ADMINISTRAÇÃO E NEGÓCIOS</p></td></tr><tr><td rowspan="1" colspan="1"><p>14095</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE TECNOLOGIA FUTURO</p></td></tr><tr><td rowspan="1" colspan="1"><p>14860</p></td><td rowspan="1" colspan="1"><p>FACULDADE TECNOLÓGICA DENTAL CEEO</p></td></tr><tr><td rowspan="1" colspan="1"><p>14882</p></td><td rowspan="1" colspan="1"><p>FACULDADE HORIZONTE</p></td></tr><tr><td rowspan="1" colspan="1"><p>15383</p></td><td rowspan="1" colspan="1"><p>FACULDADE PARA O DESENVOLVIMENTO SUSTENTÁVEL DA AMAZÔNIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>15581</p></td><td rowspan="1" colspan="1"><p>Faculdade de Tecnologia de São José dos Campos - Jessen Vidal</p></td></tr><tr><td rowspan="1" colspan="1"><p>15714</p></td><td rowspan="1" colspan="1"><p>Fatec Arthur Azevedo - Mogi Mirim</p></td></tr><tr><td rowspan="1" colspan="1"><p>15833</p></td><td rowspan="1" colspan="1"><p>FACULDADE 2001</p></td></tr><tr><td rowspan="1" colspan="1"><p>15873</p></td><td rowspan="1" colspan="1"><p>Faculdade Itaquá</p></td></tr><tr><td rowspan="1" colspan="1"><p>16525</p></td><td rowspan="1" colspan="1"><p>FACULDADE DUARTE COELHO</p></td></tr><tr><td rowspan="1" colspan="1"><p>16602</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE EDUCAÇÃO ELIÂ</p></td></tr><tr><td rowspan="1" colspan="1"><p>16901</p></td><td rowspan="1" colspan="1"><p>INSTITUTO EDUCATIE</p></td></tr><tr><td rowspan="1" colspan="1"><p>17269</p></td><td rowspan="1" colspan="1"><p>INSTITUTO DE EDUCAÇÃO SUPERIOR E INOVAÇÃO PERSONA</p></td></tr><tr><td rowspan="1" colspan="1"><p>17558</p></td><td rowspan="1" colspan="1"><p>Faculdade Santo André</p></td></tr><tr><td rowspan="1" colspan="1"><p>17715</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE EDUCAÇÃO SUPERIOR DE PERNAMBUCO</p></td></tr><tr><td rowspan="1" colspan="1"><p>17765</p></td><td rowspan="1" colspan="1"><p>Faculdade Santa Maria</p></td></tr><tr><td rowspan="1" colspan="1"><p>17783</p></td><td rowspan="1" colspan="1"><p>Faculdade de Mediação Ívia Corneli</p></td></tr><tr><td rowspan="1" colspan="1"><p>17830</p></td><td rowspan="1" colspan="1"><p>Faculdade Católica de Abaetetuba</p></td></tr><tr><td rowspan="1" colspan="1"><p>18039</p></td><td rowspan="1" colspan="1"><p>Faculdade Capacitar</p></td></tr><tr><td rowspan="1" colspan="1"><p>18048</p></td><td rowspan="1" colspan="1"><p>Faculdade Vértix Trirriense</p></td></tr><tr><td rowspan="1" colspan="1"><p>18167</p></td><td rowspan="1" colspan="1"><p>Faculdade CEPEP</p></td></tr><tr><td rowspan="1" colspan="1"><p>18319</p></td><td rowspan="1" colspan="1"><p>FACULDADES INTEGRADAS VITAL BRAZIL</p></td></tr><tr><td rowspan="1" colspan="1"><p>18509</p></td><td rowspan="1" colspan="1"><p>FACULDADE SOLIDÁRIA DE SOBRADINHO</p></td></tr><tr><td rowspan="1" colspan="1"><p>18620</p></td><td rowspan="1" colspan="1"><p>FACULDADE DA CONSTRUÇÃO E DO TRABALHO</p></td></tr><tr><td rowspan="1" colspan="1"><p>18681</p></td><td rowspan="1" colspan="1"><p>FACULDADE VERBO EDUCACIONAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>18700</p></td><td rowspan="1" colspan="1"><p>Faculdade AGES de Jeremoabo</p></td></tr><tr><td rowspan="1" colspan="1"><p>18799</p></td><td rowspan="1" colspan="1"><p>Faculdade Itataia</p></td></tr><tr><td rowspan="1" colspan="1"><p>18812</p></td><td rowspan="1" colspan="1"><p>UNIVERSIDADE FEDERAL DO SUL DA BAHIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>19198</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE TECNOLOGIA E EDUCAÇÃO DE GOIÁS</p></td></tr><tr><td rowspan="1" colspan="1"><p>19252</p></td><td rowspan="1" colspan="1"><p>FACULDADE ITEQ ESCOLAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>19277</p></td><td rowspan="1" colspan="1"><p>FACULDADE CAMPOS BELOS</p></td></tr><tr><td rowspan="1" colspan="1"><p>19371</p></td><td rowspan="1" colspan="1"><p>Faculdade Adelina Moura - FAADEMA</p></td></tr><tr><td rowspan="1" colspan="1"><p>19517</p></td><td rowspan="1" colspan="1"><p>FACULDADE DO CENTRO EDUCACIONAL SANTA ISABEL</p></td></tr><tr><td rowspan="1" colspan="1"><p>19542</p></td><td rowspan="1" colspan="1"><p>FACULDADES JOÃO PAULO II - Campus Porto Alegre</p></td></tr><tr><td rowspan="1" colspan="1"><p>19587</p></td><td rowspan="1" colspan="1"><p>FACULDADES JOÃO PAULO II - PELOTAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>19851</p></td><td rowspan="1" colspan="1"><p>FACULDADE MAURÍCIO DE NASSAU DE SÃO JOSÉ DOS CAMPOS</p></td></tr><tr><td rowspan="1" colspan="1"><p>19952</p></td><td rowspan="1" colspan="1"><p>FACULDADE DE GESTAO E NEGOCIOS DE CACHOEIRINHA</p></td></tr><tr><td rowspan="1" colspan="1"><p>20096</p></td><td rowspan="1" colspan="1"><p>Faculdade INPG de Blumenau</p></td></tr><tr><td rowspan="1" colspan="1"><p>20122</p></td><td rowspan="1" colspan="1"><p>FACULDADE DOMUS SAPIENS</p></td></tr><tr><td rowspan="1" colspan="1"><p>20410</p></td><td rowspan="1" colspan="1"><p>Faculdade de Indiara</p></td></tr><tr><td rowspan="1" colspan="1"><p>20534</p></td><td rowspan="1" colspan="1"><p>Centro de Ensino Superior Riograndense Guapore</p></td></tr><tr><td rowspan="1" colspan="1"><p>20537</p></td><td rowspan="1" colspan="1"><p>FACULDADE BAIANA DO SENHOR DO BONFIM</p></td></tr><tr><td rowspan="1" colspan="1"><p>20563</p></td><td rowspan="1" colspan="1"><p>FACULDADES JOÃO PAULO II - RIO GRANDE</p></td></tr><tr><td rowspan="1" colspan="1"><p>20584</p></td><td rowspan="1" colspan="1"><p>FACULDADE SANTANA</p></td></tr><tr><td rowspan="1" colspan="1"><p>20651</p></td><td rowspan="1" colspan="1"><p>Faculdades IDAAM</p></td></tr><tr><td rowspan="1" colspan="1"><p>20663</p></td><td rowspan="1" colspan="1"><p>FACULDADE INNOVATE DE ANÁPOLIS</p></td></tr><tr><td rowspan="1" colspan="1"><p>20685</p></td><td rowspan="1" colspan="1"><p>FACULDADE HOSPITAL SÃO PAULO DE MURIAÉ</p></td></tr><tr><td rowspan="1" colspan="1"><p>20709</p></td><td rowspan="1" colspan="1"><p>Faculdade Fecomercio Roraima</p></td></tr><tr><td rowspan="1" colspan="1"><p>21103</p></td><td rowspan="1" colspan="1"><p>FIEP - FACULDADE INTERNACIONAL DE EVOLUÇÃO PROFISSIONAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>21165</p></td><td rowspan="1" colspan="1"><p>FACULDADE EASE BRASIL</p></td></tr><tr><td rowspan="1" colspan="1"><p>21362</p></td><td rowspan="1" colspan="1"><p>Faculdade Centro Oeste Catanduvas</p></td></tr><tr><td rowspan="1" colspan="1"><p>21371</p></td><td rowspan="1" colspan="1"><p>Faculdade Univeritas Universus Veritas de Joinville</p></td></tr><tr><td rowspan="1" colspan="1"><p>21399</p></td><td rowspan="1" colspan="1"><p>Faculdade Uninassau Patos</p></td></tr><tr><td rowspan="1" colspan="1"><p>21411</p></td><td rowspan="1" colspan="1"><p>Faculdade Uninassau Cuiabá</p></td></tr><tr><td rowspan="1" colspan="1"><p>21415</p></td><td rowspan="1" colspan="1"><p>FACULDADE UNA DE NOVA SERRANA</p></td></tr><tr><td rowspan="1" colspan="1"><p>21485</p></td><td rowspan="1" colspan="1"><p>Faculdade de Ensino Paschoal Dantas</p></td></tr><tr><td rowspan="1" colspan="1"><p>21505</p></td><td rowspan="1" colspan="1"><p>FACULDADE PRISMA DE APUCARANA</p></td></tr><tr><td rowspan="1" colspan="1"><p>21514</p></td><td rowspan="1" colspan="1"><p>FACULDADE DO SERTÃO DO SÃO FRANCISCO</p></td></tr><tr><td rowspan="1" colspan="1"><p>21586</p></td><td rowspan="1" colspan="1"><p>Faculdade Maurício de Nassau de Betim</p></td></tr><tr><td rowspan="1" colspan="1"><p>21587</p></td><td rowspan="1" colspan="1"><p>Faculdade Maurício de Nassau de Uberlândia</p></td></tr><tr><td rowspan="1" colspan="1"><p>21675</p></td><td rowspan="1" colspan="1"><p>FACULDADE CIDADE DE APARECIDA DE GOIÂNIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>21685</p></td><td rowspan="1" colspan="1"><p>Faculdade Gil Gal</p></td></tr><tr><td rowspan="1" colspan="1"><p>21885</p></td><td rowspan="1" colspan="1"><p>FACULDADE IBAM</p></td></tr><tr><td rowspan="1" colspan="1"><p>21935</p></td><td rowspan="1" colspan="1"><p>Fundação Escola Lince Kempim</p></td></tr><tr><td rowspan="1" colspan="1"><p>21977</p></td><td rowspan="1" colspan="1"><p>Faculdade Poliensino - FP</p></td></tr><tr><td rowspan="1" colspan="1"><p>21982</p></td><td rowspan="1" colspan="1"><p>Faculdade Integrada CETE</p></td></tr><tr><td rowspan="1" colspan="1"><p>22089</p></td><td rowspan="1" colspan="1"><p>INSTED - INSTITUTO AVANÇADO DE ENSINO SUPERIOR E DESENVOLVIMENTO HUMANO</p></td></tr><tr><td rowspan="1" colspan="1"><p>22204</p></td><td rowspan="1" colspan="1"><p>Faculdade de Matupá</p></td></tr><tr><td rowspan="1" colspan="1"><p>22267</p></td><td rowspan="1" colspan="1"><p>Faculdade HONPAR</p></td></tr><tr><td rowspan="1" colspan="1"><p>22327</p></td><td rowspan="1" colspan="1"><p>Faculdade São Tomás de Aquino de Nova Lima</p></td></tr><tr><td rowspan="1" colspan="1"><p>22470</p></td><td rowspan="1" colspan="1"><p>Faculdade Universalis</p></td></tr><tr><td rowspan="1" colspan="1"><p>22578</p></td><td rowspan="1" colspan="1"><p>FACULDADE CENSUPEG</p></td></tr><tr><td rowspan="1" colspan="1"><p>22636</p></td><td rowspan="1" colspan="1"><p>Faculdade São Francisco Xavier</p></td></tr><tr><td rowspan="1" colspan="1"><p>22769</p></td><td rowspan="1" colspan="1"><p>Gaia</p></td></tr><tr><td rowspan="1" colspan="1"><p>22811</p></td><td rowspan="1" colspan="1"><p>Complexo de Ensino Superior de Palmas</p></td></tr><tr><td rowspan="1" colspan="1"><p>22966</p></td><td rowspan="1" colspan="1"><p>Faculdade Instituto Brasileiro de Ensino</p></td></tr><tr><td rowspan="1" colspan="1"><p>23012</p></td><td rowspan="1" colspan="1"><p>Faculdade Liber de Porangatu</p></td></tr><tr><td rowspan="1" colspan="1"><p>23023</p></td><td rowspan="1" colspan="1"><p>FACULDADE TECNOLOGICA ANTHROPOS</p></td></tr><tr><td rowspan="1" colspan="1"><p>23066</p></td><td rowspan="1" colspan="1"><p>FACULDADE METROPOLITANA DE DIAS D'ÀVILA</p></td></tr><tr><td rowspan="1" colspan="1"><p>23146</p></td><td rowspan="1" colspan="1"><p>Faculdade Dominius</p></td></tr><tr><td rowspan="1" colspan="1"><p>23162</p></td><td rowspan="1" colspan="1"><p>Centro de Ensino Superior de Contagem</p></td></tr><tr><td rowspan="1" colspan="1"><p>23168</p></td><td rowspan="1" colspan="1"><p>Centro de Estudos Superiores de Jataí</p></td></tr><tr><td rowspan="1" colspan="1"><p>23174</p></td><td rowspan="1" colspan="1"><p>Centro de Ensino Superior de Nova Serrana</p></td></tr><tr><td rowspan="1" colspan="1"><p>23194</p></td><td rowspan="1" colspan="1"><p>Faculdade PSICOLOG</p></td></tr><tr><td rowspan="1" colspan="1"><p>23215</p></td><td rowspan="1" colspan="1"><p>Faculdade Gennari &amp; Peartree</p></td></tr><tr><td rowspan="1" colspan="1"><p>23236</p></td><td rowspan="1" colspan="1"><p>Escola Superior São Judas de Guarulhos</p></td></tr><tr><td rowspan="1" colspan="1"><p>23242</p></td><td rowspan="1" colspan="1"><p>Escola Superior São Judas de São Bernardo do Campo</p></td></tr><tr><td rowspan="1" colspan="1"><p>23273</p></td><td rowspan="1" colspan="1"><p>Faculdade UNA de Itumbiara</p></td></tr><tr><td rowspan="1" colspan="1"><p>23322</p></td><td rowspan="1" colspan="1"><p>Faculdade Menna Barreto</p></td></tr><tr><td rowspan="1" colspan="1"><p>23383</p></td><td rowspan="1" colspan="1"><p>FACULDADE NACIONAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>23733</p></td><td rowspan="1" colspan="1"><p>FACULDADE RIO GUARIBAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>23798</p></td><td rowspan="1" colspan="1"><p>Faculdade de Ciências e Educação em Saúde</p></td></tr><tr><td rowspan="1" colspan="1"><p>23890</p></td><td rowspan="1" colspan="1"><p>FACULDADES INTEGRADAS DE SAÚDE E EDUCAÇÃO DO BRASIL</p></td></tr><tr><td rowspan="1" colspan="1"><p>24066</p></td><td rowspan="1" colspan="1"><p>Faculdade Cristã da Cidade</p></td></tr><tr><td rowspan="1" colspan="1"><p>24290</p></td><td rowspan="1" colspan="1"><p>Faculdade Andreotti de Maringá</p></td></tr><tr><td rowspan="1" colspan="1"><p>24400</p></td><td rowspan="1" colspan="1"><p>FACULDADE DOCTUM DE SETE LAGOAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>24403</p></td><td rowspan="1" colspan="1"><p>FACULDADE ATENAS SUL DE MINAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>24405</p></td><td rowspan="1" colspan="1"><p>INSTITUTO DE DESENVOLVIMENTO EDUCACIONAL DA AMAZÔNIA</p></td></tr></table>
+| **CODIGO IES NO E-MEC** | NOME DA IES |
+| --- | --- |
+| 5 | UNIVERSIDADE FEDERAL DO PIAUÍ |
+| 31 | CENTRO DE EDUCAÇÃO TÉCNICA DA UTRAMIG |
+| 55 | UNIVERSIDADE DE SÃO PAULO |
+| 84 | FACULDADE DE FILOSOFIA CIÊNCIAS E LETRAS DE MACAÉ |
+| 131 | Faculdades Integradas do Estado de São Paulo |
+| 225 | FACULDADE DE SANTO ANDRÉ |
+| 267 | CENTRO UNIVERSITÁRIO ESPÍRITO-SANTENSE/FAESA |
+| 321 | FACULDADE UNIDAS DE TATUI |
+| 399 | ESCOLA DE ENGENHARIA DE AGRIMENSURA |
+| 405 | FOCCA - FACULDADE DE OLINDA |
+| 409 | UNIVERSIDADE DE PERNAMBUCO |
+| 543 | FACULDADE DE CIÊNCIAS DA FUNDAÇÃO INSTITUTO TECNOLÓGICO DE OSASCO |
+| 589 | UNIVERSIDADE FEDERAL RURAL DO SEMI-ÁRIDO |
+| 605 | UNIVERSIDADE MUNICIPAL DE SÃO CAETANO DO SUL |
+| 608 | ESCOLA SUPERIOR DE CRUZEIRO "PREFEITO HAMILTON VIEIRA MENDES" |
+| 622 | FACULDADES INTEGRADAS SILVA E SOUZA |
+| 700 | FACULDADE DE EDUCAÇÃO DE ITABORAÍ |
+| 706 | FACULDADE DE ARTES DULCINA DE MORAES |
+| 719 | Universidade do Estado de Mato Grosso Carlos Alberto Reyes Maldonado - UNEMAT |
+| 743 | ESCOLA SUPERIOR DE ENSINO HELENA ANTIPOFF |
+| 797 | Faculdade AVEC de Vilhena |
+| 831 | FACULDADE DE CIÊNCIAS HUMANAS DO VALE DO RIO GRANDE |
+| 833 | FACULDADES INTEGRADAS DE ARIQUEMES |
+| 837 | FACULDADE DE CIÊNCIAS HUMANAS DE FORTALEZA |
+| 874 | FACULDADE DE ESTUDOS SOCIAIS APLICADOS DE VIANA |
+| 909 | Faculdade Fernanda Bicchieri |
+| 985 | FACULDADE EVANGÉLICA DE RUBIATABA |
+| 1036 | UNIVERSIDADE DO ESTADO DE MINAS GERAIS |
+| 1125 | FACULDADES INTEGRADAS ESPÍRITA |
+| 1192 | FACULDADE DE CIÊNCIAS DA SAÚDE DE SÃO PAULO |
+| 1295 | FACULDADE DE EDUCAÇÃO E TECNOLOGIA IRACEMA |
+| 1302 | FACULDADE BATISTA BRASILEIRA |
+| 1303 | INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA GOIANO |
+| 1314 | FACULDADE DE CIÊNCIAS SOCIAIS APLICADAS DE MINAS GERAIS |
+| 1333 | FACULDADE CECAP DO LAGO NORTE |
+| 1350 | CENTRO UNIVERSITÁRIO DO VALE DO JAGUARIBE |
+| 1411 | FACULDADE DOIS DE JULHO |
+| 1413 | FACULDADE DE PRIMAVERA |
+| 1424 | FACULDADE PIO XII |
+| 1428 | INSTITUTO DE ENSINO SUPERIOR PLANALTO |
+| 1429 | FACULDADE BATISTA DO RIO DE JANEIRO |
+| 1432 | FACULDADE BERTIOGA |
+| 1523 | Centro de Ensino Superior CESUL |
+| 1614 | FACULDADE ASTORGA |
+| 1628 | FACULDADE DE CIÊNCIAS HUMANAS DE AGUAÍ |
+| 1655 | FACULDADE CENECISTA DE SETE LAGOAS |
+| 1657 | CENTRO UNIVERSITÁRIO UNISEP |
+| 1676 | CENTRO UNIVERSITÁRIO SÃO MIGUEL |
+| 1697 | CENTRO UNIVERSITÁRIO FACOL |
+| 1728 | FACULDADE INTERAMERICANA DE PORTO VELHO |
+| 1788 | FACULDADE DE ADMINISTRAÇÃO E ARTES DE LIMEIRA |
+| 1821 | FACULDADE LIONS |
+| 1832 | FACULDADE DE JABOTICABAL |
+| 1853 | Centro Universitário UNIBTA |
+| 1865 | Faculdade Alvorada Paulista |
+| 1879 | Centro Universitário UNIFACEAR |
+| 1894 | FACULDADE EUROPÉIA DE TECNOLOGIA E CIÊNCIAS HUMANAS - EUROTECH |
+| 1902 | FACULDADE SANTO AGOSTINHO |
+| 1937 | FACULDADE EVANGÉLICA DE SALVADOR |
+| 1944 | FACULDADE DE TECNOLOGIA IBRATEC |
+| 1951 | INSTITUTO DE EDUCAÇÃO E ENSINO SUPERIOR DE SAMAMBAIA |
+| 2098 | FACULDADE EXCELÊNCIA |
+| 2156 | FACULDADE SÃO TOMÁS DE AQUINO |
+| 2163 | FACULDADE EUGÊNIO GOMES |
+| 2233 | FACULDADE DE CIÊNCIAS SOCIAIS APLICADAS DE BELO HORIZONTE |
+| 2247 | Faculdade Paulista São José |
+| 2308 | FACULDADE GEREMÁRIO DANTAS |
+| 2312 | FACULDADE LUTERANA RUI BARBOSA |
+| 2332 | Faculdade Ibero Americana de São Paulo |
+| 2334 | FACULDADE CNEC RIO DAS OSTRAS |
+| 2342 | INSTITUTO SUPERIOR DE EDUCAÇÃO CERES |
+| 2346 | INSTITUTO SUPERIOR DE FILOSOFIA BERTHIER |
+| 2350 | ESCOLA SUPERIOR MADRE CELESTE |
+| 2352 | INSTITUTO DE EDUCAÇÃO SUPERIOR PIO XII |
+| 2423 | FACULDADE DE CIÊNCIA E TECNOLOGIA DE MONTES CLAROS |
+| 2436 | Instituto de Ensino Superior Brasileiro |
+| 2488 | FACULDADE ANGLICANA DE ERECHIM |
+| 2491 | INSTITUTO SUPERIOR DE EDUCAÇÃO DO CECAP |
+| 2497 | CENTRO UNIVERSITÁRIO ATENEU |
+| 2572 | FACULDADE REGIONAL DE FILOSOFIA, CIÊNCIAS E LETRAS DE CANDEIAS |
+| 2575 | FACULDADES INTEGRADAS SOARES DE OLIVEIRA |
+| 2623 | FACULDADE DO TAPAJÓS |
+| 2677 | INSTITUTO SUPERIOR DE EDUCAÇÃO SÃO JUDAS TADEU |
+| 2744 | INSTITUTO SUPERIOR DE EDUCAÇÃO VERA CRUZ |
+| 2766 | FACULDADE EMPRESARIAL DE CHAPECÓ |
+| 2779 | FACULDADE DE INFORMÁTICA DE OURO PRETO DO OESTE |
+| 2805 | FACULDADE MODELO |
+| 2841 | FACULDADE PARANAPANEMA |
+| 2886 | FACULDADE ZUMBI DOS PALMARES |
+| 2895 | Faculdade liberdade - Educação e Tecnologia |
+| 2922 | INSTITUTO SUPERIOR DE EDUCAÇÃO DE BARRETOS |
+| 3004 | INSTITUTO DE ENSINO SUPERIOR SANTA CECÍLIA |
+| 3008 | FACULDADE DO INSTITUTO NACIONAL DE PÓS-GRADUAÇÃO DE SÃO JOSÉ DOS CAMPOS |
+| 3164 | INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE MATO GROSSO |
+| 3299 | FACULDADE DE TECNOLOGIA INFORMÁTICA |
+| 3371 | CENTRO UNIVERSITÁRIO DE PATOS DE MINAS |
+| 3525 | FACULDADE EVANGÉLICA DE TECNOLOGIA, CIÊNCIAS E BIOTECNOLOGIA DA CGADB |
+| 3530 | FACULDADE DE NANUQUE |
+| 3663 | FACULDADE FORTIUM DE BRASÍLIA |
+| 3769 | FACULDADE MADRE TEREZA |
+| 3770 | FACULDADE TEOLÓGICA BATISTA DE SÃO PAULO |
+| 3775 | INSTITUTO UVB.BR |
+| 3835 | UNIVERSIDADE VIRTUAL DO ESTADO DO MARANHÃO |
+| 3866 | FACULDADE BRASILEIRA DE EDUCAÇÃO E CULTURA |
+| 3878 | FACULDADE DECISION DE NEGÓCIOS |
+| 3992 | FACULDADE JK - PLANO PILOTO |
+| 4007 | FATECE - FACULDADE DE TECNOLOGIA, CIÊNCIAS E EDUCAÇÃO |
+| 4026 | FACULDADE DE TECNOLOGIA ZONA LESTE |
+| 4126 | FACULDADE DE CIÊNCIAS SOCIAIS APLICADAS E DE TECNOLOGIAS DE AGUA BOA |
+| 4167 | INSTITUTO DE ENSINO SUPERIOR DA FUPESP |
+| 4204 | Faculdade de Tecnologia e Ciências de Minas Gerais |
+| 4329 | FACULDADE DO CENTRO EDUCACIONAL MINEIRO - FACEM |
+| 4355 | FACULDADE DE TECNOLOGIA DE PALMAS |
+| 4518 | FACULDADE REGIONAL PALMITOS |
+| 4584 | Faculdade FACESE |
+| 4629 | Faculdade Innovare |
+| 4729 | FACULDADE CENECISTA DE RIO BONITO |
+| 4740 | Faculdade de Tecnologia e Ciências do Alto Paranaíba |
+| 4793 | FACULDADES INTEGRADAS DE ITARARÉ |
+| 4917 | FACULDADE ANGLO |
+| 5015 | INSTITUTO SUPERIOR DE TECNOLOGIA EM HORTICULTURA |
+| 5019 | INSTITUTO SUPERIOR DE EDUCAÇÃO DA ZONA OESTE |
+| 5054 | INSTITUTO SUPERIOR DE EDUCAÇÃO DO SERTÃO DO PAJEÚ |
+| 5204 | INSTITUTO SUPERIOR DE EDUCAÇÃO ANTONINO FREIRE - ISEAF |
+| 5277 | FACULDADE FORTIUM |
+| 5591 | FACULDADES INTEGRADAS CAMÕES |
+| 5669 | CENTRO UNIVERSITÁRIO ETEP |
+| 5701 | UNIVERSIDADE DO ESTADO DO AMAPÁ |
+| 5706 | FACULDADE MUNICIPAL DE PALHOÇA |
+| 6528 | FACULDADE DE CIÊNCIAS APLICADAS DE LIMOEIRO |
+| 10016 | FACULDADE OBOÉ - FACO |
+| 10058 | FACULDADE DA FRATERNIDADE DE VALENÇA |
+| 12229 | FACULDADE DE TECNOLOGIA FAESA - VILA VELHA |
+| 12410 | INSTITUTO SUPERIOR DO MINISTERIO PUBLICO |
+| 12748 | FETAC - FACULDADE DE EDUCAÇÃO, TECNOLOGIA E ADMINISTRAÇÃO DE CAARAPÓ |
+| 12869 | FACULDADES JOÃO PAULO II |
+| 13300 | FACULDADE ADJETIVO CETEP |
+| 13631 | Faculdade de Ciências, Educação, Saúde, Pesquisa e Gestão |
+| 13728 | FACULDADE DOS CARAJÁS |
+| 13749 | FACULDADE EDUCACIONAL ARAUCÁRIA |
+| 13897 | FACULDADE LABORO |
+| 13944 | FACULDADE DE ADMINISTRAÇÃO E NEGÓCIOS |
+| 14095 | FACULDADE DE TECNOLOGIA FUTURO |
+| 14860 | FACULDADE TECNOLÓGICA DENTAL CEEO |
+| 14882 | FACULDADE HORIZONTE |
+| 15383 | FACULDADE PARA O DESENVOLVIMENTO SUSTENTÁVEL DA AMAZÔNIA |
+| 15581 | Faculdade de Tecnologia de São José dos Campos - Jessen Vidal |
+| 15714 | Fatec Arthur Azevedo - Mogi Mirim |
+| 15833 | FACULDADE 2001 |
+| 15873 | Faculdade Itaquá |
+| 16525 | FACULDADE DUARTE COELHO |
+| 16602 | FACULDADE DE EDUCAÇÃO ELIÂ |
+| 16901 | INSTITUTO EDUCATIE |
+| 17269 | INSTITUTO DE EDUCAÇÃO SUPERIOR E INOVAÇÃO PERSONA |
+| 17558 | Faculdade Santo André |
+| 17715 | FACULDADE DE EDUCAÇÃO SUPERIOR DE PERNAMBUCO |
+| 17765 | Faculdade Santa Maria |
+| 17783 | Faculdade de Mediação Ívia Corneli |
+| 17830 | Faculdade Católica de Abaetetuba |
+| 18039 | Faculdade Capacitar |
+| 18048 | Faculdade Vértix Trirriense |
+| 18167 | Faculdade CEPEP |
+| 18319 | FACULDADES INTEGRADAS VITAL BRAZIL |
+| 18509 | FACULDADE SOLIDÁRIA DE SOBRADINHO |
+| 18620 | FACULDADE DA CONSTRUÇÃO E DO TRABALHO |
+| 18681 | FACULDADE VERBO EDUCACIONAL |
+| 18700 | Faculdade AGES de Jeremoabo |
+| 18799 | Faculdade Itataia |
+| 18812 | UNIVERSIDADE FEDERAL DO SUL DA BAHIA |
+| 19198 | FACULDADE DE TECNOLOGIA E EDUCAÇÃO DE GOIÁS |
+| 19252 | FACULDADE ITEQ ESCOLAS |
+| 19277 | FACULDADE CAMPOS BELOS |
+| 19371 | Faculdade Adelina Moura - FAADEMA |
+| 19517 | FACULDADE DO CENTRO EDUCACIONAL SANTA ISABEL |
+| 19542 | FACULDADES JOÃO PAULO II - Campus Porto Alegre |
+| 19587 | FACULDADES JOÃO PAULO II - PELOTAS |
+| 19851 | FACULDADE MAURÍCIO DE NASSAU DE SÃO JOSÉ DOS CAMPOS |
+| 19952 | FACULDADE DE GESTAO E NEGOCIOS DE CACHOEIRINHA |
+| 20096 | Faculdade INPG de Blumenau |
+| 20122 | FACULDADE DOMUS SAPIENS |
+| 20410 | Faculdade de Indiara |
+| 20534 | Centro de Ensino Superior Riograndense Guapore |
+| 20537 | FACULDADE BAIANA DO SENHOR DO BONFIM |
+| 20563 | FACULDADES JOÃO PAULO II - RIO GRANDE |
+| 20584 | FACULDADE SANTANA |
+| 20651 | Faculdades IDAAM |
+| 20663 | FACULDADE INNOVATE DE ANÁPOLIS |
+| 20685 | FACULDADE HOSPITAL SÃO PAULO DE MURIAÉ |
+| 20709 | Faculdade Fecomercio Roraima |
+| 21103 | FIEP - FACULDADE INTERNACIONAL DE EVOLUÇÃO PROFISSIONAL |
+| 21165 | FACULDADE EASE BRASIL |
+| 21362 | Faculdade Centro Oeste Catanduvas |
+| 21371 | Faculdade Univeritas Universus Veritas de Joinville |
+| 21399 | Faculdade Uninassau Patos |
+| 21411 | Faculdade Uninassau Cuiabá |
+| 21415 | FACULDADE UNA DE NOVA SERRANA |
+| 21485 | Faculdade de Ensino Paschoal Dantas |
+| 21505 | FACULDADE PRISMA DE APUCARANA |
+| 21514 | FACULDADE DO SERTÃO DO SÃO FRANCISCO |
+| 21586 | Faculdade Maurício de Nassau de Betim |
+| 21587 | Faculdade Maurício de Nassau de Uberlândia |
+| 21675 | FACULDADE CIDADE DE APARECIDA DE GOIÂNIA |
+| 21685 | Faculdade Gil Gal |
+| 21885 | FACULDADE IBAM |
+| 21935 | Fundação Escola Lince Kempim |
+| 21977 | Faculdade Poliensino - FP |
+| 21982 | Faculdade Integrada CETE |
+| 22089 | INSTED - INSTITUTO AVANÇADO DE ENSINO SUPERIOR E DESENVOLVIMENTO HUMANO |
+| 22204 | Faculdade de Matupá |
+| 22267 | Faculdade HONPAR |
+| 22327 | Faculdade São Tomás de Aquino de Nova Lima |
+| 22470 | Faculdade Universalis |
+| 22578 | FACULDADE CENSUPEG |
+| 22636 | Faculdade São Francisco Xavier |
+| 22769 | Gaia |
+| 22811 | Complexo de Ensino Superior de Palmas |
+| 22966 | Faculdade Instituto Brasileiro de Ensino |
+| 23012 | Faculdade Liber de Porangatu |
+| 23023 | FACULDADE TECNOLOGICA ANTHROPOS |
+| 23066 | FACULDADE METROPOLITANA DE DIAS D'ÀVILA |
+| 23146 | Faculdade Dominius |
+| 23162 | Centro de Ensino Superior de Contagem |
+| 23168 | Centro de Estudos Superiores de Jataí |
+| 23174 | Centro de Ensino Superior de Nova Serrana |
+| 23194 | Faculdade PSICOLOG |
+| 23215 | Faculdade Gennari &amp; Peartree |
+| 23236 | Escola Superior São Judas de Guarulhos |
+| 23242 | Escola Superior São Judas de São Bernardo do Campo |
+| 23273 | Faculdade UNA de Itumbiara |
+| 23322 | Faculdade Menna Barreto |
+| 23383 | FACULDADE NACIONAL |
+| 23733 | FACULDADE RIO GUARIBAS |
+| 23798 | Faculdade de Ciências e Educação em Saúde |
+| 23890 | FACULDADES INTEGRADAS DE SAÚDE E EDUCAÇÃO DO BRASIL |
+| 24066 | Faculdade Cristã da Cidade |
+| 24290 | Faculdade Andreotti de Maringá |
+| 24400 | FACULDADE DOCTUM DE SETE LAGOAS |
+| 24403 | FACULDADE ATENAS SUL DE MINAS |
+| 24405 | INSTITUTO DE DESENVOLVIMENTO EDUCACIONAL DA AMAZÔNIA |

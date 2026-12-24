@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65428/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65428/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65428"
-sha256_texto: "b65e36892d55e01b645437723f3f28c6ef386fcca84ba9c540943ddfdeea419d"
+sha256_texto: "e0d9ee922eb3b9868636bf44904c3fc74396cec1e5189319fd0c597c0464296d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 96, de 22 de junho de 2015
@@ -25,7 +25,9 @@ O CHEFE-SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 **Artigo 1º** – Autorizar o fornecimento de 2.640 (dois mil, seiscentos e quarenta) selos de controle de IPI, cor amarelo, tipo Uísque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa TRADBRAS IMPORTAÇÃO E EXPORTAÇÃO LTDA, CNPJ 60.836.798/0001-38, detentora do registro especial nº 08190/027, para os produtos e quantidades abaixo informados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial   			</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Qtde  			de Caixas</p>  		</td>  		<td>  			<p>Total  			de Un.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHISKY  			KAKUBIN</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 700 ml</p>  		</td>  		<td>  			<p>220  			caixas</p>  		</td>  		<td>  			<p>2.640</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Qtde de Caixas | Total de Un. |
+| --- | --- | --- | --- |
+| WHISKY KAKUBIN | Caixas com 12 garrafas de 700 ml | 220 caixas | 2.640 |
 
 **Artigo 2º** – O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

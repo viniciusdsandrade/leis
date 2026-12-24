@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43389/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43389/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43389"
-sha256_texto: "67943deeaf19be4bba8e82ba60651b6689f5656099fb04ab832e0a5e34c89b79"
+sha256_texto: "bc74f30ca3256f1e788a122642ffabc9c4bcf67157b2f6d3715c2c08508ebb03"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 167, de 28 de junho de 2013
@@ -25,7 +25,9 @@ O CHEFE DA DIVISÃO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVIDADE FISCAL
 
 **Artigo 1º** – Autorizar o fornecimento de 5.400 (cinco mil e quatrocentos) selos de controle código TIPI 2208.30, cor amarelo, tipo Uísque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa TRADBRAS IMPORTAÇÃO E EXPORTAÇÃO LTDA, CNPJ 60.836.798/0001-38, para os produtos e quantidades abaixo informados:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Qtde de Caixas</p>    </td>    <td>    <p>Total de Un.</p>    </td>   </tr>   <tr>    <td>    <p>WHISKY KAKUBIN</p>    </td>    <td>    <p>Caixas com 12 garrafas de 700 ml</p>    </td>    <td>    <p>450 caixas</p>    </td>    <td>    <p>5.400</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Qtde de Caixas | Total de Un. |
+| --- | --- | --- | --- |
+| WHISKY KAKUBIN | Caixas com 12 garrafas de 700 ml | 450 caixas | 5.400 |
 
 **Artigo 2º** – O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

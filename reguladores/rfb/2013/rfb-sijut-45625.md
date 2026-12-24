@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45625/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45625/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45625"
-sha256_texto: "a7683b401678d42e1b83c93e89e06626e7ddf2d91977cfe4f0aea55952949c8f"
+sha256_texto: "bf4d18fe3dbfb53519359c7c5464fe61bb4013b56e8431803bd00aa2374f7590"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 100, de 4 de setembro de 2013
@@ -25,7 +25,16 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art.1º** - TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 22 e 39, inciso I, da Instrução Normativa RFB nº 1.183, em virtude de não terem sido localizadas em seus respectivos domicílios tributários:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO</p>    </td>    <td>    <p>INSCRIÇÃO CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>12448.731364/2012-15 </p>    </td>    <td>    <p>34.144.279/0001-07 </p>    </td>    <td>    <p>CREMEFI CENTRO DE    RECUPERAÇÃO E MEDICINA FÍSICA </p>    </td>   </tr>   <tr>    <td>    <p>11707.720482/2013-18 </p>    </td>    <td>    <p>34.095.018/0001-36 </p>    </td>    <td>    <p>ADMINISTRADORA PROFETISA S C    LTDA. - ME </p>    </td>   </tr>   <tr>    <td>    <p>11707.720001/2013-66 </p>    </td>    <td>    <p>04.868.939/0001-23 </p>    </td>    <td>    <p>BOUSTEAD INTERNATIONAL HEATERS DO BRASIL LTDA. -ME </p>    </td>   </tr>   <tr>    <td>    <p>16680.000145/2008-02 </p>    </td>    <td>    <p>01.716.096/0001-51 </p>    </td>    <td>    <p>TEAM DO BRASIL LTDA. </p>    </td>   </tr>   <tr>    <td>    <p>10735.721667/2013-31 </p>    </td>    <td>    <p>00.770.722/0001-25 </p>    </td>    <td>    <p>MUDAR CONSTRUTORA E EMPREENDIMENTOS    IMOBILIÁRIOS LTDA.</p>    </td>   </tr>   <tr>    <td>    <p>12448.735786/2012-51 </p>    </td>    <td>    <p>29.008.968/0001-46 </p>    </td>    <td>    <p>VIVEIROS &amp; ASSOCIADOS    ASSESSORIA E VENDAS LTDA. </p>    </td>   </tr>   <tr>    <td>    <p>12448.737012/2012-65 </p>    </td>    <td>    <p>06.959.734/0001-89 </p>    </td>    <td>    <p>ARLEIDOSOM INSTALAÇÃO DE SOM    PARA VEÍCULOS LTDA. - ME</p>    </td>   </tr>   <tr>    <td>    <p>11707.720328/2013-38 </p>    </td>    <td>    <p>02.233.644/0001-55 </p>    </td>    <td>    <p>SCANTECH INFORMÁTICA LTDA. </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 12448.731364/2012-15 | 34.144.279/0001-07 | CREMEFI CENTRO DE RECUPERAÇÃO E MEDICINA FÍSICA |
+| 11707.720482/2013-18 | 34.095.018/0001-36 | ADMINISTRADORA PROFETISA S C LTDA. - ME |
+| 11707.720001/2013-66 | 04.868.939/0001-23 | BOUSTEAD INTERNATIONAL HEATERS DO BRASIL LTDA. -ME |
+| 16680.000145/2008-02 | 01.716.096/0001-51 | TEAM DO BRASIL LTDA. |
+| 10735.721667/2013-31 | 00.770.722/0001-25 | MUDAR CONSTRUTORA E EMPREENDIMENTOS IMOBILIÁRIOS LTDA. |
+| 12448.735786/2012-51 | 29.008.968/0001-46 | VIVEIROS &amp; ASSOCIADOS ASSESSORIA E VENDAS LTDA. |
+| 12448.737012/2012-65 | 06.959.734/0001-89 | ARLEIDOSOM INSTALAÇÃO DE SOM PARA VEÍCULOS LTDA. - ME |
+| 11707.720328/2013-38 | 02.233.644/0001-55 | SCANTECH INFORMÁTICA LTDA. |
 
 **Art.2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

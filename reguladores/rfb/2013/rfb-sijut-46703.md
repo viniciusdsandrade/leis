@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46703/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46703/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46703"
-sha256_texto: "a8ce5c7e5dcee5377a2f92a6db111051f0a3bca2e64aefb9e3df9ff45b79a479"
+sha256_texto: "6b12e62523715f00cf927c3e81047b4a7b428cd17cc4e18a7b7ce2bfffe20b8d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 339, de 2 de outubro de 2013
@@ -25,7 +25,11 @@ A INSPETORA-CHEFE ADJUNTA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso
 
 **Art. 1º** Incluído como Ajudante de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>MATHEUS FERREIRA DOS SANTOS</p>    </td>    <td>    <p>151.348.297-13</p>    </td>    <td>    <p>10074.722642/2013-86</p>    </td>   </tr>   <tr>    <td>    <p>WILLIAM    DAN ROTH JUNIOR</p>    </td>    <td>    <p>135.370.797-02</p>    </td>    <td>    <p>10074.722676/2013-71</p>    </td>   </tr>   <tr>    <td>    <p>ISABELA DE AZEVEDO COUTO</p>    </td>    <td>    <p>134.933.037-00</p>    </td>    <td>    <p>10074.722773/2013-63</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| MATHEUS FERREIRA DOS SANTOS | 151.348.297-13 | 10074.722642/2013-86 |
+| WILLIAM DAN ROTH JUNIOR | 135.370.797-02 | 10074.722676/2013-71 |
+| ISABELA DE AZEVEDO COUTO | 134.933.037-00 | 10074.722773/2013-63 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -41,7 +41,15 @@ CORAÇÃO: 24.11
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 03 21 DF 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Rede Dor São Luiz SA / Hospital do Coração do Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 06.047.087/0042-07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 5027438</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: SHLS Quadra 716, Conjunto G, nº 06, Bairro: Asa Sul, Brasília/DF, CEP: 70.100-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 03 21 DF 01
+
+I - denominação: Rede Dor São Luiz SA / Hospital do Coração do Brasil
+
+II - CNPJ: 06.047.087/0042-07
+
+III - CNES: 5027438
+
+IV - endereço: SHLS Quadra 716, Conjunto G, nº 06, Bairro: Asa Sul, Brasília/DF, CEP: 70.100-000.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de rim ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ RIM: 24.08
 
 RONDÔNIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 21 RO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Gate Servicos Medico Hospitalares Ltda / Hospital das Clinicas Porto Velho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 84.715.051/0001-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2515458</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua João Goulart, nº 2.164, Bairro: São Cristovão, Porto Velho/RO, CEP: 76.804-034.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 21 RO 01
+
+I - Denominação: Gate Servicos Medico Hospitalares Ltda / Hospital das Clinicas Porto Velho
+
+II - CNPJ: 84.715.051/0001-90
+
+III - CNES: 2515458
+
+IV - Endereço: Rua João Goulart, nº 2.164, Bairro: São Cristovão, Porto Velho/RO, CEP: 76.804-034.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -59,7 +75,17 @@ CORAÇÃO: 24.11
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 21 DF 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Viviane Vidal Sabatoski Moura, cardiologista, CRM 23112 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Manoel Camelo de Paiva Neto, anestesiologista, CRM 16874 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Gesiel Barreto Luz, anestesiologista, CRM 14556 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Fernando Antibas Atik, cirurgião geral e cirurgião cardiovascular, CRM 14789 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Claudio Ribeiro da Cunha, cirurgião torácico e cirurgião cardiovascular, CRM 9010 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 21 DF 01
+
+I - responsável técnico: Viviane Vidal Sabatoski Moura, cardiologista, CRM 23112 - DF;
+
+II - membro: Manoel Camelo de Paiva Neto, anestesiologista, CRM 16874 - DF;
+
+III - membro: Gesiel Barreto Luz, anestesiologista, CRM 14556 - DF;
+
+IV - membro: Fernando Antibas Atik, cirurgião geral e cirurgião cardiovascular, CRM 14789 - DF;
+
+V - membro: Claudio Ribeiro da Cunha, cirurgião torácico e cirurgião cardiovascular, CRM 9010 - DF.
 
 **Art. 4º** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -67,7 +93,19 @@ RIM: 24.08
 
 RONDÔNIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 21 RO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ana Karoline Nóbrega Cavalcanti, nefrologista, CRM 3491 - RO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Achiles Queiroz Monteiro de Rezende, cirurgião geral e cirurgião do aparelho digestivo, CRM 5372 - RO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Alber Pessoa de Figueiredo, cirurgião geral, CRM 2680 - RO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Nídia Aparecida Miranda de Abreu, nefrologista, CRM 3397 - RO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Leonardo Toledo Mota, cirurgião geral, CRM 3793 - RO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Alexandre Batista Falqueti, cirurgião geral e urologista, CRM 4240 - RO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 21 RO 01
+
+I - responsável técnico: Ana Karoline Nóbrega Cavalcanti, nefrologista, CRM 3491 - RO;
+
+II - membro: Achiles Queiroz Monteiro de Rezende, cirurgião geral e cirurgião do aparelho digestivo, CRM 5372 - RO;
+
+III - membro: Alber Pessoa de Figueiredo, cirurgião geral, CRM 2680 - RO;
+
+IV - membro: Nídia Aparecida Miranda de Abreu, nefrologista, CRM 3397 - RO;
+
+V - membro: Leonardo Toledo Mota, cirurgião geral, CRM 3793 - RO;
+
+VI - membro: Alexandre Batista Falqueti, cirurgião geral e urologista, CRM 4240 - RO.
 
 **Art. 5°** As autorizações concedidas por meio desta Portaria - para estabelecimentos de saúde e equipes especializadas - terão validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

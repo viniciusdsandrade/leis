@@ -117,7 +117,8 @@ I - A análise dos seguintes processos ou pedidos de restituição no âmbito da
 
 II - A revisão dos seguintes débitos relativos a contribuições previdenciárias, considerados prescritos pela Súmula Vinculante nº 8 do STF:
 
-<table><tr></tr><tr><td><p>Nº DEBCAD/ PROCESSO</p></td><td><p>VALOR</p></td></tr><tr><td></td><td></td></tr></table>
+| Nº DEBCAD/ PROCESSO | VALOR |
+| --- | --- |
 
 III - A revisão dos seguintes débitos, para os quais estão juntados em anexo os documentos de que trata o § 3º do art. 1º da Portaria RFB nº 754, de 21 de maio de 2018.
 
@@ -129,7 +130,8 @@ Obs: utilizar um quadro para indicação de cada débito.
 
 \*se o valor da exclusão se referir a mais de hipótese do § 1º do art. 1º da Portaria RFB nº 754, de 21 de maio de 2018, discriminar o valor referente a cada hipótese e o fundamento legal correspondente.
 
-<table><tr></tr><tr><td><p>Nº DEBCAD/</p><p>PROCESSO</p></td><td><p>Competência (xx/xxxx)</p></td><td><p>Rubrica</p><p>(patronal/segurado/terceiros)</p></td><td><p>Valor original de principal de cada competência</p></td><td><p>Valor de principal a ser excluído de cada competência</p></td><td><p>Detalhamento do valor da exclusão *</p></td><td><p>Fundamento legal do pedido de exclusão</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| Nº DEBCAD/<br>PROCESSO | Competência (xx/xxxx) | Rubrica<br>(patronal/segurado/terceiros) | Valor original de principal de cada competência | Valor de principal a ser excluído de cada competência | Detalhamento do valor da exclusão \* | Fundamento legal do pedido de exclusão |
+| --- | --- | --- | --- | --- | --- | --- |
 
 2\_ Débitos identificados por processo administrativo
 
@@ -139,7 +141,8 @@ Obs: utilizar um quadro para indicação de cada débito.
 
 \*se o valor da exclusão se referir a mais de hipótese do parágrafo único do art. 1º da Portaria RFB nº 754, de 21 de maio de 2018, discriminar o valor referente a cada hipótese e o fundamento legal correspondente.
 
-<table><tr></tr><tr><td><p>Nº PROCESSO</p></td><td><p>Código de receita</p></td><td><p>Competência (xx/xxxx )</p></td><td><p>Valor original de principal lançado/glosado</p></td><td><p>Valor de principal a ser excluído</p></td><td><p>Detalhamento do valor da exclusão *</p></td><td><p>Fundamento legal do pedido de exclusão</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| Nº PROCESSO | Código de receita | Competência (xx/xxxx ) | Valor original de principal lançado/glosado | Valor de principal a ser excluído | Detalhamento do valor da exclusão \* | Fundamento legal do pedido de exclusão |
+| --- | --- | --- | --- | --- | --- | --- |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

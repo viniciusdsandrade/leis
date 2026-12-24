@@ -29,4 +29,6 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.160887/2016-91</p></td><td><p>YANISLEY RODRIGUEZ DE LA CRUZ</p></td><td><p>4200772</p></td><td><p>SC</p></td><td><p>CORREIA PINTO/SC</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.160887/2016-91 | YANISLEY RODRIGUEZ DE LA CRUZ | 4200772 | SC | CORREIA PINTO/SC |

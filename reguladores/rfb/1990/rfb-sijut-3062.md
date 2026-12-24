@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3062/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3062/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3062"
-sha256_texto: "f948dc5e0bf416ebb8c423de2bb98ab4f2ced09034eb57ca5e1b0968aa23b8db"
+sha256_texto: "b423683b6073f9746643df3095091e60c7937f17903635b9816cbbe8052de926"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 214, de 7 de dezembro de 1990
@@ -27,7 +27,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO EM EXERCÍCIO, no uso de suas atribuiç
 
 DECLARA que o valor do BTN Fiscal, no período de 04 a 10 de dezembro de 1990 é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>04/12/90</p>    </td>    <td>    <p>89,0140</p>    </td>   </tr>   <tr>    <td>    <p>05/12/90</p>    </td>    <td>    <p>89,6382</p>    </td>   </tr>   <tr>    <td>    <p>06/12/90</p>    </td>    <td>    <p>90,2668</p>    </td>   </tr>   <tr>    <td>    <p>07/12/90</p>    </td>    <td>    <p>90,8998</p>    </td>   </tr>   <tr>    <td>    <p>08/12/90</p>    </td>    <td>    <p>91,5372</p>    </td>   </tr>   <tr>    <td>    <p>09/12/90</p>    </td>    <td>    <p>91,5372</p>    </td>   </tr>   <tr>    <td>    <p>10/12/90</p>    </td>    <td>    <p>91,5372</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 04/12/90 | 89,0140 |
+| 05/12/90 | 89,6382 |
+| 06/12/90 | 90,2668 |
+| 07/12/90 | 90,8998 |
+| 08/12/90 | 91,5372 |
+| 09/12/90 | 91,5372 |
+| 10/12/90 | 91,5372 |
 
 PAULO BALTAZAR CARNEIRO
 

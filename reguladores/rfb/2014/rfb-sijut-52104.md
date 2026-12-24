@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52104/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52104/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52104"
-sha256_texto: "b98946de9a5687befda10fc70baad73488ae66ee93d5c3abd09f207034dfc64a"
+sha256_texto: "1f1e9bb33e0e229a7d22a2d8ad8f84fcde47a0e092b6c0d386303cf78302d964"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 65, de 15 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro nos artigos 27, IV, 31 e 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>METALGEAR FERRAGENS LTDA.</p>    </td>    <td>    <p>02.512.030/0001-02</p>    </td>    <td>    <p>19515.720335/2014-80</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| METALGEAR FERRAGENS LTDA. | 02.512.030/0001-02 | 19515.720335/2014-80 |
 
 **Art. 2º** A presente baixa de ofício baseia-se em informação do órgão de registro competente – Junta Comercial do Estado de São Paulo, no qual o registro foi cancelado, em 21/09/2012, por determinado judicial contida no processo judicial 0004518-62.2009.4058400, em trâmite na 1ª Vara Federal da Justiça Federal de Natal (RN).
 

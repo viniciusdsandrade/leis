@@ -19,7 +19,21 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas e das suplentes, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Game Connection America e GDC", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 64 de 09 de janeiro de 2018, conforme abaixo discriminado e obedecendo a ordem de pontuação segundo os critérios expostos no mesmo regulamento:
 
-<table><tr></tr><tr><td><p>AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA</p><p>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS</p><p>INTERNACIONAIS-2018</p><p>Game Connection America e GDC</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Webcore Serviços Ltda.</p></td></tr><tr><td><p>2</p></td><td><p>Flux Game Studio Jogos Digitais LTDA</p></td></tr><tr><td><p>3</p></td><td><p>Oktagon Desenvolvimento de Jogos Eletrônicos S/A</p></td></tr><tr><td><p>4</p></td><td><p>Medialab Criação, Produções Cinematográficas e Software Ltda. - ME</p></td></tr><tr><td><p>5</p></td><td><p>Sunland Estúdios de Entretenimento Ltda.</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Cat Nigiri Ltda ME</p></td></tr><tr><td><p>2</p></td><td><p>Rogue Snail Criação de Jogos LTDA ME</p></td></tr><tr><td><p>3</p></td><td><p>Elevation Tecnologia &amp; Comunicação LTDA</p></td></tr><tr><td><p>4</p></td><td><p>Rockhead Serviços em Informática LTDA</p></td></tr><tr><td><p>5</p></td><td><p>TGF Experiências Interativas LTDA</p></td></tr><tr><td><p>6</p></td><td><p>A.H.J. Kim Desenvolvimento e Licenciamento de Jogos Eletrônicos - ME</p></td></tr></table>
+| AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS<br>INTERNACIONAIS-2018<br>Game Connection America e GDC |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Webcore Serviços Ltda. |
+| 2 | Flux Game Studio Jogos Digitais LTDA |
+| 3 | Oktagon Desenvolvimento de Jogos Eletrônicos S/A |
+| 4 | Medialab Criação, Produções Cinematográficas e Software Ltda. - ME |
+| 5 | Sunland Estúdios de Entretenimento Ltda. |
+| RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Cat Nigiri Ltda ME |
+| 2 | Rogue Snail Criação de Jogos LTDA ME |
+| 3 | Elevation Tecnologia &amp; Comunicação LTDA |
+| 4 | Rockhead Serviços em Informática LTDA |
+| 5 | TGF Experiências Interativas LTDA |
+| 6 | A.H.J. Kim Desenvolvimento e Licenciamento de Jogos Eletrônicos - ME |
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

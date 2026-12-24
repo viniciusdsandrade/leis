@@ -27,6 +27,11 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Giovanni Maria Arrigone</p></td>      <td rowspan="1" colspan="1"><p>9,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Gustavo Henrique Müller</p></td>      <td rowspan="1" colspan="1"><p>8,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>João Figueiredo Penaforte</p></td>      <td rowspan="1" colspan="1"><p>8,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Rafael Borges de Souza</p></td>      <td rowspan="1" colspan="1"><p>7,45</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Giovanni Maria Arrigone | 9,26 |
+| 2º | Gustavo Henrique Müller | 8,44 |
+| 3º | João Figueiredo Penaforte | 8,34 |
+| 4º | Rafael Borges de Souza | 7,45 |
 
 CARLA CERDOTE DA SILVA

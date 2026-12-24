@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52775/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52775/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52775"
-sha256_texto: "9ec38e3ad1a29d3c9ed5c879d074ebf98f3d48a42682866f708b3035d6e1d7a2"
+sha256_texto: "72fb5bab501c8741643dfc499306614e07cc8aa8f91c20d01dc35c350869c812"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 273, de 22 de maio de 2014
@@ -25,7 +25,14 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  					<col>  					<col>  					<col>  					<tr>  						<td>  							<p>CNPJ</p>  						</td>  						<td>  							<p>NOME  							EMPRESARIAL</p>  						</td>  						<td>  							<p>PROCESSO</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>00.305.606/0001-35</p>  						</td>  						<td>  							<p>ZERBI  							COMERCIO DE PRODUTOS ALIMENTICIOS LTDA – ME</p>  						</td>  						<td>  							<p>16152-720.101/2014-14</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>62.873.047/0001-17</p>  						</td>  						<td>  							<p>LIVRARIA  							BRASILIENSE EDITORA LTDA – EPP</p>  						</td>  						<td>  							<p>16152-720.102/2014-55</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>60.184.728/0001-42</p>  						</td>  						<td>  							<p>OTICA  							TIMES LTDA</p>  						</td>  						<td>  							<p>16152-720.103/2014-08</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>50.663.947/0001-50</p>  						</td>  						<td>  							<p>LUCAPE  							ENGENHARIA E CONSTRUÇÕES EIRELI</p>  						</td>  						<td>  							<p>16152-720.104/2014-44</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>61.594.731/0001-43</p>  						</td>  						<td>  							<p>TRANSLEITE  							GOUVEIA LTDA. - ME</p>  						</td>  						<td>  							<p>16152-720.105/2014-99</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>53.237.442/0001-12</p>  						</td>  						<td>  							<p>EMBRAFAS  							COMERCIAL DE PAPEIS E EMBALAGENS LTDA –ME</p>  						</td>  						<td>  							<p>16152-720.106/2014-33</p>  						</td>  					</tr>  				</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 00.305.606/0001-35 | ZERBI COMERCIO DE PRODUTOS ALIMENTICIOS LTDA – ME | 16152-720.101/2014-14 |
+| 62.873.047/0001-17 | LIVRARIA BRASILIENSE EDITORA LTDA – EPP | 16152-720.102/2014-55 |
+| 60.184.728/0001-42 | OTICA TIMES LTDA | 16152-720.103/2014-08 |
+| 50.663.947/0001-50 | LUCAPE ENGENHARIA E CONSTRUÇÕES EIRELI | 16152-720.104/2014-44 |
+| 61.594.731/0001-43 | TRANSLEITE GOUVEIA LTDA. - ME | 16152-720.105/2014-99 |
+| 53.237.442/0001-12 | EMBRAFAS COMERCIAL DE PAPEIS E EMBALAGENS LTDA –ME | 16152-720.106/2014-33 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

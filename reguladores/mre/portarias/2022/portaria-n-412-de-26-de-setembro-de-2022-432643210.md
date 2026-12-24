@@ -83,7 +83,16 @@ FERNANDO SIMAS MAGALHÃES
 
 ## ANEXO I — PERCENTUAIS DE REMUNERAÇÃO PELOS SERVIÇOS PRESTADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Descrição do serviço</strong></p></td>      <td rowspan="1" colspan="1"><p>Porcentagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrutoria em cursos de formação, desenvolvimento ou aperfeiçoamento</p></td>      <td rowspan="1" colspan="1"><p>1,28%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrutoria em cursos de treinamento</p></td>      <td rowspan="1" colspan="1"><p>0,97%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correção de prova discursiva</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamento de recurso</p></td>      <td rowspan="1" colspan="1"><p>0,73%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palestra em evento de capacitação</p></td>      <td rowspan="1" colspan="1"><p>1,28%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de material didático</p></td>      <td rowspan="1" colspan="1"><p>0,46%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de material multimídia para curso a distância</p></td>      <td rowspan="1" colspan="1"><p>0,46%</p></td>     </tr>    </tbody>   </table>
+| **Descrição do serviço** | Porcentagem |
+| --- | --- |
+| Instrutoria em cursos de formação, desenvolvimento ou aperfeiçoamento | 1,28% |
+| Instrutoria em cursos de treinamento | 0,97% |
+| Elaboração de questão de prova | 0,73% |
+| Correção de prova discursiva | 0,73% |
+| Julgamento de recurso | 0,73% |
+| Palestra em evento de capacitação | 1,28% |
+| Elaboração de material didático | 0,46% |
+| Elaboração de material multimídia para curso a distância | 0,46% |
 
 ## ANEXO II — MODELO DE DECLARAÇÃO DE EXECUÇÃO DE ATIVIDADES
 
@@ -93,7 +102,13 @@ Declaração de Execução de Atividades
 
 1\. Eu, [nome completo], matrícula SIAPE nº [número], ocupante do cargo de [denominação], do Quadro de Pessoal do [órgão público de origem], em exercício no(a) [órgão público de exercício], declaro ter participado, no ano em curso, das seguintes atividades relacionadas a curso previstas no artigo 76-A da Lei nº 8.112/1990, regulamentado pelo Decreto nº 11.069/2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Horas trabalhadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total de horas trabalhadas no ano em curso</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Atividades</td><td>Instituição</td><td>Horas trabalhadas</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Total de horas trabalhadas no ano em curso</td><td></td></tr>
+</table>
 
 2\. Declaro ter ciência de que as atividades realizadas serão remuneradas por meio da Gratificação por Encargo de Curso ou Concurso (GECC), prevista no artigo 76-A da Lei nº 8.112/1990, regulamentado pelo Decreto nº 11.069/2022. Estou também ciente de que o pagamento se dará após a comprovação da efetiva execução dos serviços, devidamente atestada pelo servidor responsável por seu acompanhamento, e ocorrerá por meio do sistema de processamento de folha de pagamento até o quinto dia útil do mês seguinte ao de realização da atividade ou, na impossibilidade desse, por ordem bancária via Sistema Integrado de Administração Financeira do Governo Federal (Siafi) em até 30 dias após a entrega dos serviços.
 
@@ -119,15 +134,34 @@ Brasília, \_\_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ de \_\_\_\_\_\_\_.
 
 ## ANEXO III — MODELO DE TABELA DE COMPENSAÇÃO DE HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo nº:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo:</p></td>      <td rowspan="1" colspan="1"><p>Órgão:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Processo nº:</td></tr>
+<tr><td>Nome:</td><td>SIAPE:</td></tr>
+<tr><td>Cargo:</td><td>Órgão:</td></tr>
+</table>
 
 A) Horas trabalhadas durante a jornada de trabalho
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Horário de início da atividade durante a jornada de trabalho</p></td>      <td rowspan="1" colspan="1"><p>Horário de término da atividade durante a jornada de trabalho</p></td>      <td rowspan="1" colspan="1"><p>Total diário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total de horas trabalhadas durante a jornada de trabalho com o recebimento de GECC</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Data</td><td>Horário de início da atividade durante a jornada de trabalho</td><td>Horário de término da atividade durante a jornada de trabalho</td><td>Total diário</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Total de horas trabalhadas durante a jornada de trabalho com o recebimento de GECC</td><td></td></tr>
+</table>
 
 B) Horas compensadas fora da jornada de trabalho
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Horário de início da compensação fora da jornada de trabalho</p></td>      <td rowspan="1" colspan="1"><p>Horário de término da compensação fora da jornada de trabalho</p></td>      <td rowspan="1" colspan="1"><p>Total diário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total de horas compensadas fora da jornada de trabalho</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Data</td><td>Horário de início da compensação fora da jornada de trabalho</td><td>Horário de término da compensação fora da jornada de trabalho</td><td>Total diário</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Total de horas compensadas fora da jornada de trabalho</td><td></td></tr>
+</table>
 
 Data: \_\_/ \_\_ / \_\_\_\_
 

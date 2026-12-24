@@ -37,4 +37,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEDUZIDO (R$ ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>352940</p></td>      <td rowspan="1" colspan="1"><p>MAUA</p></td>      <td rowspan="1" colspan="1"><p>SANTA CASA DE MAUA</p></td>      <td rowspan="1" colspan="1"><p>2751747</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>105.780,24</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR A SER DEDUZIDO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | 352940 | MAUA | SANTA CASA DE MAUA | 2751747 | MUNICIPAL | 105.780,24 |

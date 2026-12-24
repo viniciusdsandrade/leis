@@ -43,7 +43,9 @@ Considerando proposta SAIPS aprovada nº 17249, constante do NUP/SEI nº 25000.0
 
 **Art. 2º** Ficam mantidos os recursos do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 840.000,00 (oitocentos e quarenta mil reais) a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado da Bahia e Município de Capim Grosso (BA), para o custeio da qualificação da Unidade prevista no art. 1º, conforme tabela a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>SIPAR</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>BA</p></td><td><p>Capim Grosso</p></td><td><p>290687</p></td><td><p>7148984</p></td><td><p>Opção III</p></td><td><p>82.01</p></td><td><p>25000.044987/2014-17</p></td><td><p>R$ 840.000,00</p></td><td><p>Municipal</p></td><td><p>17249</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | CÓD | SIPAR | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Capim Grosso | 290687 | 7148984 | Opção III | 82.01 | 25000.044987/2014-17 | R$ 840.000,00 | Municipal | 17249 |
 
 **Art. 3º** O Fundo Nacional de Saúde adotará as medidas necessárias para a continuidade da transferência, regular e automática, do montante estabelecido no artigo 2º desta Portaria, em parcelas mensais, para o Fundo Municipal de Saúde de Capim Grosso (BA).
 

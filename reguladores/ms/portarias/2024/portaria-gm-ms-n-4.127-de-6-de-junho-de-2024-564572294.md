@@ -51,4 +51,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431680</p></td>      <td rowspan="1" colspan="1"><p>SANTA CRUZ DO SUL</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL ANA NERY</p></td>      <td rowspan="1" colspan="1"><p>2255936</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>200891</p></td>      <td rowspan="1" colspan="1"><p>23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL</p><p></p><p>23.03 - ENTERAL</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE MUNICÍPIO | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DO HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 431680 | SANTA CRUZ DO SUL | HOSPITAL ANA NERY | 2255936 | MUNICIPAL | 200891 | 23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL<br>23.03 - ENTERAL |

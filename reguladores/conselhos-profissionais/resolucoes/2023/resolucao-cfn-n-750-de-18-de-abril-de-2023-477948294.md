@@ -23,7 +23,11 @@ O Presidente do Conselho Federal de Nutricionistas (CFN), no exercício das comp
 
 **Art. 1º** Aprovar a 1ª REFORMULAÇÃO ORÇAMENTÁRIA do Conselho Federal de Nutricionistas (CFN), para o exercício de 2023, na forma do resumo abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 21.114.334,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 21.114.334,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 9.687.066,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 9.687.066,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 28.001.400,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 28.001.400,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 21.114.334,00 | Despesa Corrente: 21.114.334,00 |
+| Receita Capital: 9.687.066,00 | Despesa Capital: 9.687.066,00 |
+| TOTAL: 28.001.400,00 | TOTAL: 28.001.400,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE SUBSTITUTO, no uso da atribuiçã
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.146485/2023-11</p></td>      <td rowspan="1" colspan="1"><p>XXX.417.341-XX</p></td>      <td rowspan="1" colspan="1"><p>BRUNNA DE CAMPOS PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>2305651</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>CARIDADE</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.146485/2023-11 | XXX.417.341-XX | BRUNNA DE CAMPOS PINHEIRO | 2305651 | CE | CARIDADE | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.146485/2023-11</p></td>      <td rowspan="1" colspan="1"><p>XXX.417.341-XX</p></td>      <td rowspan="1" colspan="1"><p>BRUNNA DE CAMPOS PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>5105779</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>VÁRZEA GRANDE</p></td>      <td rowspan="1" colspan="1"><p>02/10/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.146485/2023-11 | XXX.417.341-XX | BRUNNA DE CAMPOS PINHEIRO | 5105779 | MT | VÁRZEA GRANDE | 02/10/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

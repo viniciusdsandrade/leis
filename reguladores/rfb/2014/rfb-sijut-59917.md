@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59917/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59917/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59917"
-sha256_texto: "dddeb35571df0312e34ff1f6c6dbdf847b5942e70495c0ea7a7171951e262de3"
+sha256_texto: "db55520982e0e27ba219299e8050a9d8993ea853b783a156db98dc03cb042fab"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 72, de 30 de dezembro de 2014
@@ -35,4 +35,6 @@ SAULO DE TARSO CASTRO PESSOA
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.472.346/0001-02</p>  		</td>  		<td>  			<p>CEU  			DE MINAS PRATA 700 ML</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>O</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 08.472.346/0001-02 | CEU DE MINAS PRATA 700 ML | De 671ml até 1000ml | 2208.40.00 | O |

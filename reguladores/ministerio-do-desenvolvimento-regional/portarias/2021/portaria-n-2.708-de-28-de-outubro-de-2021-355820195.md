@@ -307,4 +307,13 @@ ROGÉRIO MARINHO
 
 Quadro de Unidades Gestoras
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE PERTENCENTE A ÓRGÃOS DE ASSISTÊNCIA DIRETA E IMEDIATA AO MINISTRO</p></td>      <td rowspan="1" colspan="1"><p>UG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria de Administração</p></td>      <td rowspan="1" colspan="1"><p>530001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃOS ESPECÍFICOS SINGULARES</p></td>      <td rowspan="1" colspan="1"><p>UG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Proteção e Defesa Civil</p></td>      <td rowspan="1" colspan="1"><p>530012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Segurança Hídrica</p></td>      <td rowspan="1" colspan="1"><p>530013, 530016 e 530021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Mobilidade e Desenvolvimento Regional e Urbano</p></td>      <td rowspan="1" colspan="1"><p>530023, 560008 e 560007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Habitação</p></td>      <td rowspan="1" colspan="1"><p>560005, 560012, 560015 e 560017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Saneamento</p></td>      <td rowspan="1" colspan="1"><p>560006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Fomento e Parcerias com o Setor Privado</p></td>      <td rowspan="1" colspan="1"><p>530024</p></td>     </tr>    </tbody>   </table>
+| UNIDADE PERTENCENTE A ÓRGÃOS DE ASSISTÊNCIA DIRETA E IMEDIATA AO MINISTRO | UG |
+| --- | --- |
+| Diretoria de Administração | 530001 |
+| ÓRGÃOS ESPECÍFICOS SINGULARES | UG |
+| Secretaria Nacional de Proteção e Defesa Civil | 530012 |
+| Secretaria Nacional de Segurança Hídrica | 530013, 530016 e 530021 |
+| Secretaria Nacional de Mobilidade e Desenvolvimento Regional e Urbano | 530023, 560008 e 560007 |
+| Secretaria Nacional de Habitação | 560005, 560012, 560015 e 560017 |
+| Secretaria Nacional de Saneamento | 560006 |
+| Secretaria de Fomento e Parcerias com o Setor Privado | 530024 |

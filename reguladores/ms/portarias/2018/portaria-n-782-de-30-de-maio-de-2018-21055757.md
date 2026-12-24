@@ -31,7 +31,12 @@ Considerando a Deliberação nº 2.657, de 27 de dezembro de 2017, da Comissão 
 
 **Art. 1º** Fica remanejado recurso do limite financeiro anual do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação- FAEC, no Estado de Minas Gerais, conforme discriminado no quadro a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>Estado/Município</p></td><td><p>Valor alterado</p></td></tr><tr><td></td><td></td><td><p>anual (R$)</p></td></tr><tr><td><p>310000</p></td><td><p>Gestão Estadual MG</p></td><td><p>(6.578.278,80)</p></td></tr><tr><td><p>316930</p></td><td><p>Três Corações</p></td><td><p>3.299.361,12</p></td></tr><tr><td><p>317040</p></td><td><p>Unaí</p></td><td><p>3.278.917,68</p></td></tr></table>
+| IBGE | Estado/Município | Valor alterado |
+| --- | --- | --- |
+|  |  | anual (R$) |
+| 310000 | Gestão Estadual MG | (6.578.278,80) |
+| 316930 | Três Corações | 3.299.361,12 |
+| 317040 | Unaí | 3.278.917,68 |
 
 **§ 2º** O estado e os municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br
 

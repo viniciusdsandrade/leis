@@ -41,4 +41,7 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>TRANSPORTADORA TURÍSTICA SUZANO LTDA.</p></td><td><p>52.406.329/0001-50</p></td><td><p>244</p></td><td><p>50501.100226/2018-74</p></td></tr><tr><td><p>VIAÇÃO SÃO GERALDO SACRAMENTO LTDA. - EPP</p></td><td><p>17.997.420/0001-97</p></td><td><p>245</p></td><td><p>50501.303835/2018-83</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR | PROCESSO |
+| --- | --- | --- | --- |
+| TRANSPORTADORA TURÍSTICA SUZANO LTDA. | 52.406.329/0001-50 | 244 | 50501.100226/2018-74 |
+| VIAÇÃO SÃO GERALDO SACRAMENTO LTDA. - EPP | 17.997.420/0001-97 | 245 | 50501.303835/2018-83 |

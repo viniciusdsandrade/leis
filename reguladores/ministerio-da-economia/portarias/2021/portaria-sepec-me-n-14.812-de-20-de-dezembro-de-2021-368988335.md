@@ -39,7 +39,36 @@ Unidade: Serviço Brasileiro de Apoio às Micro e Pequenas Empresas
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1000.00.00</p></td>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>3.506.012.032,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1200.00.00</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Contribuições</p></td>      <td rowspan="1" colspan="1"><p>3.100.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1210.00.00</p></td>      <td rowspan="1" colspan="1"><p>Contribuições Sociais</p></td>      <td rowspan="1" colspan="1"><p>3.100.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1210.99.00</p></td>      <td rowspan="1" colspan="1"><p>Contribuição para o SEBRAE</p></td>      <td rowspan="1" colspan="1"><p>3.100.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1300.00.00</p></td>      <td rowspan="1" colspan="1"><p>Receitas Patrimonial</p></td>      <td rowspan="1" colspan="1"><p>125.519.238,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1320.00.00</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Valores Mobiliários</p></td>      <td rowspan="1" colspan="1"><p>125.519.238,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1325.00.00</p></td>      <td rowspan="1" colspan="1"><p>Remuneração de Depósitos Bancários - Sebrae</p></td>      <td rowspan="1" colspan="1"><p>125.519.238,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1600.00.00</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Serviços</p></td>      <td rowspan="1" colspan="1"><p>202.849.796,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1600.20.00</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Consultoria, Assistência Técnica e Análise de Projetos</p></td>      <td rowspan="1" colspan="1"><p>202.849.796,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1700.00.00</p></td>      <td rowspan="1" colspan="1"><p>Transferências Correntes</p></td>      <td rowspan="1" colspan="1"><p>51.262.473,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1760.00.00</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Convênios</p></td>      <td rowspan="1" colspan="1"><p>51.262.473,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1764.00.00</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Convênios de Instituições Privadas</p></td>      <td rowspan="1" colspan="1"><p>51.262.473,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1900.00.00</p></td>      <td rowspan="1" colspan="1"><p>Receitas Diversas</p></td>      <td rowspan="1" colspan="1"><p>26.380.525,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1990.99.00</p></td>      <td rowspan="1" colspan="1"><p>Outras Receitas</p></td>      <td rowspan="1" colspan="1"><p>26.380.525,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2000.00.00</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>65.966.567,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2100.00.00</p></td>      <td rowspan="1" colspan="1"><p>Operações de Crédito</p></td>      <td rowspan="1" colspan="1"><p>65.966.567,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2110.00.00</p></td>      <td rowspan="1" colspan="1"><p>Operações de Crédito Interna</p></td>      <td rowspan="1" colspan="1"><p>65.966.567,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9999.99.99</p></td>      <td rowspan="1" colspan="1"><p>Saldos Exercícios Anteriores - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>983.997.543,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL:</p></td>      <td rowspan="1" colspan="1"><p>4.555.976.142,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Código</td><td>Especificação</td><td>Valor</td></tr>
+<tr><td>1000.00.00</td><td>Receitas Correntes</td><td>3.506.012.032,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>1200.00.00</td><td>Receitas de Contribuições</td><td>3.100.000.000,00</td></tr>
+<tr><td>1210.00.00</td><td>Contribuições Sociais</td><td>3.100.000.000,00</td></tr>
+<tr><td>1210.99.00</td><td>Contribuição para o SEBRAE</td><td>3.100.000.000,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>1300.00.00</td><td>Receitas Patrimonial</td><td>125.519.238,00</td></tr>
+<tr><td>1320.00.00</td><td>Receitas de Valores Mobiliários</td><td>125.519.238,00</td></tr>
+<tr><td>1325.00.00</td><td>Remuneração de Depósitos Bancários - Sebrae</td><td>125.519.238,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>1600.00.00</td><td>Receitas de Serviços</td><td>202.849.796,00</td></tr>
+<tr><td>1600.20.00</td><td>Serviços de Consultoria, Assistência Técnica e Análise de Projetos</td><td>202.849.796,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>1700.00.00</td><td>Transferências Correntes</td><td>51.262.473,00</td></tr>
+<tr><td>1760.00.00</td><td>Transferências de Convênios</td><td>51.262.473,00</td></tr>
+<tr><td>1764.00.00</td><td>Transferências de Convênios de Instituições Privadas</td><td>51.262.473,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>1900.00.00</td><td>Receitas Diversas</td><td>26.380.525,00</td></tr>
+<tr><td>1990.99.00</td><td>Outras Receitas</td><td>26.380.525,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>2000.00.00</td><td>Receitas de Capital</td><td>65.966.567,00</td></tr>
+<tr><td>2100.00.00</td><td>Operações de Crédito</td><td>65.966.567,00</td></tr>
+<tr><td>2110.00.00</td><td>Operações de Crédito Interna</td><td>65.966.567,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>9999.99.99</td><td>Saldos Exercícios Anteriores - Recursos Próprios</td><td>983.997.543,00</td></tr>
+<tr><td colspan="2">TOTAL:</td><td>4.555.976.142,00</td></tr>
+</table>
 
 ## ANEXO II — DETALHAMENTO DAS DESPESAS POR PROGRAMA ORÇAMENTÁRIO
 
@@ -55,7 +84,14 @@ Subfunção: (122) - Administração Geral
 
 Programa (2810) - Programa de Gestão e Ações Administrativas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO GERAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Propiciar infraestrutura adequada para o desenvolvimento das atividades e viabilizar a eficiência, eficácia e efetividade aos sistemas de gerenciamento interno do Sebrae.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AÇÃO</p></td>      <td rowspan="1" colspan="1"><p>TÍTULO</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVOS ESPECÍFICOS</p></td>      <td rowspan="1" colspan="1"><p>META</p></td>      <td rowspan="1" colspan="1"><p>GRUPO DE NATUREZA DA DESPESA</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$ 1,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2811</p></td>      <td rowspan="1" colspan="1"><p>Ações administrativas e de gestão do Sebrae.</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Pessoal</p></td>      <td rowspan="1" colspan="1"><p>266.276.958,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Custeio e Serviços</p></td>      <td rowspan="1" colspan="1"><p>186.624.602,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Tributos e Operações Financeiras</p></td>      <td rowspan="1" colspan="1"><p>953.358,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>453.854.919,00</p></td>     </tr>    </tbody>   </table>
+| OBJETIVO GERAL |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Propiciar infraestrutura adequada para o desenvolvimento das atividades e viabilizar a eficiência, eficácia e efetividade aos sistemas de gerenciamento interno do Sebrae. |  |  |  |  |  |
+| AÇÃO | TÍTULO | OBJETIVOS ESPECÍFICOS | META | GRUPO DE NATUREZA DA DESPESA | VALOR (R$ 1,00) |
+| 2811 | Ações administrativas e de gestão do Sebrae. | - | - | Pessoal | 266.276.958,00 |
+|  |  |  |  | Custeio e Serviços | 186.624.602,91 |
+|  |  |  |  | Tributos e Operações Financeiras | 953.358,09 |
+|  |  |  |  | Total | 453.854.919,00 |
 
 2.2. Investimentos
 
@@ -69,7 +105,13 @@ Subfunção: (122) - Administração Geral
 
 Programa (2820) - Investimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO GERAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Propiciar infraestrutura adequada para o desenvolvimento das atividades e viabilizar a eficiência, eficácia e efetividade aos sistemas de gerenciamento interno do Sebrae.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AÇÃO</p></td>      <td rowspan="1" colspan="1"><p>TÍTULO</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVOS ESPECÍFICOS</p></td>      <td rowspan="1" colspan="1"><p>META</p></td>      <td rowspan="1" colspan="1"><p>GRUPO DE NATUREZA DA DESPESA</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$ 1,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2821</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Máquinas e Equipamentos</p></td>      <td rowspan="1" colspan="1"><p>24.400.630,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Direito de Uso de Software</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>24.400.630,00</p></td>     </tr>    </tbody>   </table>
+| OBJETIVO GERAL |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Propiciar infraestrutura adequada para o desenvolvimento das atividades e viabilizar a eficiência, eficácia e efetividade aos sistemas de gerenciamento interno do Sebrae. |  |  |  |  |  |
+| AÇÃO | TÍTULO | OBJETIVOS ESPECÍFICOS | META | GRUPO DE NATUREZA DA DESPESA | VALOR (R$ 1,00) |
+| 2821 | Investimentos | - | - | Máquinas e Equipamentos | 24.400.630,00 |
+|  |  |  |  | Direito de Uso de Software | - |
+|  |  |  |  | Total | 24.400.630,00 |
 
 2.3. Programa de Promoção do Desenvolvimento de Mircro e Pequena Empresa
 
@@ -83,9 +125,17 @@ Subfunção: (691) - Promoção Comercial
 
 Programa (2047) - Programa de Simplificação da Vida da Empresa e do Cidadão: Bem Mais Simples
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO GERAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Promover o acesso das MPEs a mercados, especialmente os de compras públicas e exportação, e no acesso à inovação, à tecnologia, à capacitação e ao crédito</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AÇÃO</p></td>      <td rowspan="1" colspan="1"><p>TÍTULO</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVOS ESPECÍFICOS</p></td>      <td rowspan="1" colspan="1"><p>META</p></td>      <td rowspan="1" colspan="1"><p>GRUPO DE NATUREZA DA DESPESA</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$ 1,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2047</p></td>      <td rowspan="1" colspan="1"><p>Ações de Promoção do Desenvolvimento de Micro e Pequena Empresa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Pessoal</p></td>      <td rowspan="1" colspan="1"><p>1.030.863.371,00</p></td>     </tr>    </tbody>   </table>
+| OBJETIVO GERAL |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Promover o acesso das MPEs a mercados, especialmente os de compras públicas e exportação, e no acesso à inovação, à tecnologia, à capacitação e ao crédito |  |  |  |  |  |
+| AÇÃO | TÍTULO | OBJETIVOS ESPECÍFICOS | META | GRUPO DE NATUREZA DA DESPESA | VALOR (R$ 1,00) |
+| 2047 | Ações de Promoção do Desenvolvimento de Micro e Pequena Empresa |  |  | Pessoal | 1.030.863.371,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Custeio e Serviços</p></td>      <td rowspan="1" colspan="1"><p>2.568.208.104,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Tributos e Operações Financeiras</p></td>      <td rowspan="1" colspan="1"><p>159.959.280,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Inversões Financeiras</p></td>      <td rowspan="1" colspan="1"><p>133.851.088,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>3.892.881.844,00</p></td>     </tr>    </tbody>   </table>
+| Custeio e Serviços | 2.568.208.104,09 |
+| --- | --- |
+| Tributos e Operações Financeiras | 159.959.280,91 |
+| Inversões Financeiras | 133.851.088,00 |
+| Total | 3.892.881.844,00 |
 
 2.4. Reservas e Provisões
 
@@ -99,11 +149,26 @@ Subfunção: (999) - Reserva de Contingência e Provisões
 
 Programa (2840) - Reserva de Contingência e Provisões
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO GERAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Garantir reserva de recursos que permita ao SEBRAE planejar ações de longo prazo, bem como a viabilidade financeira da entidade, tendo em vista as incertezas decorrentes de processos jurídicos e do cenário econômico mundial</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AÇÃO</p></td>      <td rowspan="1" colspan="1"><p>TÍTULO</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVOS ESPECÍFICOS</p></td>      <td rowspan="1" colspan="1"><p>META</p></td>      <td rowspan="1" colspan="1"><p>GRUPO DE NATUREZA DA DESPESA</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$ 1,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2841</p></td>      <td rowspan="1" colspan="1"><p>Reserva de recursos</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Reserva de Contingência</p></td>      <td rowspan="1" colspan="1"><p>184.838.749,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Provisão da Taxa de Administração</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Reserva para Contingências Jurídicas</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>184.838.749,00</p></td>     </tr>    </tbody>   </table>
+| OBJETIVO GERAL |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Garantir reserva de recursos que permita ao SEBRAE planejar ações de longo prazo, bem como a viabilidade financeira da entidade, tendo em vista as incertezas decorrentes de processos jurídicos e do cenário econômico mundial |  |  |  |  |  |
+| AÇÃO | TÍTULO | OBJETIVOS ESPECÍFICOS | META | GRUPO DE NATUREZA DA DESPESA | VALOR (R$ 1,00) |
+| 2841 | Reserva de recursos | - | - | Reserva de Contingência | 184.838.749,00 |
+|  |  |  |  | Provisão da Taxa de Administração |  |
+|  |  |  |  | Reserva para Contingências Jurídicas |  |
+|  |  |  |  | Total | 184.838.749,00 |
 
 Quadro de indicadores e metas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicadores de Planejamento</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Metas 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Clientes atendidos por meio de serviços digitais</p></td>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>3.019.337</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Clientes com garantia do FAMPE assistidos na fase pós-crédito</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>57%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobertura do Atendimento (ME+EPP)</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>16,9%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pequenos Negócios atendidos (MEI, ME, EPP)</p></td>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>2.853.246</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pequenos negócios atendidos com soluções de inovação</p></td>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>371.209</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Professores atendidos em soluções de educação empreendedora</p></td>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>102.348</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomendação do Sebrae (NPS)</p></td>      <td rowspan="1" colspan="1"><p>Pontos (-100 a +100)</p></td>      <td rowspan="1" colspan="1"><p>75,5</p></td>     </tr>    </tbody>   </table>
+| Indicadores de Planejamento | Unidade | Metas 2021 |
+| --- | --- | --- |
+| Clientes atendidos por meio de serviços digitais | Número | 3.019.337 |
+| Clientes com garantia do FAMPE assistidos na fase pós-crédito | Percentual | 57% |
+| Cobertura do Atendimento (ME+EPP) | Percentual | 16,9% |
+| Pequenos Negócios atendidos (MEI, ME, EPP) | Número | 2.853.246 |
+| Pequenos negócios atendidos com soluções de inovação | Número | 371.209 |
+| Professores atendidos em soluções de educação empreendedora | Número | 102.348 |
+| Recomendação do Sebrae (NPS) | Pontos (-100 a +100) | 75,5 |
 
 ## ANEXO III — SÍNTESE DE DESPESA POR FUNÇÃO, SUBFUNÇÃO E PROGRAMA
 
@@ -113,7 +178,15 @@ Unidade: Serviço de Apoio às Micro e Pequenas Empresas - SEBRAE
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Subfunção</p></td>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>122</p></td>      <td rowspan="1" colspan="1"><p>Programa: (2810) - Programa de Gestão e Ações Administrativas (PAA)</p></td>      <td rowspan="1" colspan="1"><p>453.854.919,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>122</p></td>      <td rowspan="1" colspan="1"><p>Programa: (2820) - Investimento</p></td>      <td rowspan="1" colspan="1"><p>24.400.630,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>691</p></td>      <td rowspan="1" colspan="1"><p>Programa: (2047) - Programa de Simplificação da Vida da Empresa e do Cidadão: Bem Mais Simples</p></td>      <td rowspan="1" colspan="1"><p>3.892.881.844,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>99</p></td>      <td rowspan="1" colspan="1"><p>999</p></td>      <td rowspan="1" colspan="1"><p>Programa: (2840) - Reservas de Contingência e Provisões</p></td>      <td rowspan="1" colspan="1"><p>184.838.749,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.555.976.142,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Função</td><td>Subfunção</td><td>Programa</td><td>Valor</td></tr>
+<tr><td>4</td><td>122</td><td>Programa: (2810) - Programa de Gestão e Ações Administrativas (PAA)</td><td>453.854.919,00</td></tr>
+<tr><td>4</td><td>122</td><td>Programa: (2820) - Investimento</td><td>24.400.630,00</td></tr>
+<tr><td>23</td><td>691</td><td>Programa: (2047) - Programa de Simplificação da Vida da Empresa e do Cidadão: Bem Mais Simples</td><td>3.892.881.844,00</td></tr>
+<tr><td>99</td><td>999</td><td>Programa: (2840) - Reservas de Contingência e Provisões</td><td>184.838.749,00</td></tr>
+<tr><td colspan="3">TOTAL</td><td>4.555.976.142,00</td></tr>
+</table>
 
 ## ANEXO IV — GRUPO DE NATUREZA DE DESPESA
 
@@ -121,7 +194,18 @@ R$ 1,00
 
 Unidade: Serviço de Apoio às Micro e Pequenas Empresas - SEBRAE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ID</p></td>      <td rowspan="1" colspan="1"><p>Grupo de Despesa</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos Sociais</p></td>      <td rowspan="1" colspan="1"><p>1.297.140.329,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Juros e Encargos da Dívida</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Outras Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>2.915.745.346,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>24.400.630,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Inversões Financeiras</p></td>      <td rowspan="1" colspan="1"><p>133.851.088,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Amortização da Dívida</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Reservas e Provisões</p></td>      <td rowspan="1" colspan="1"><p>184.838.749,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.555.976.142,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ID</td><td>Grupo de Despesa</td><td>Valor</td></tr>
+<tr><td>1</td><td>Pessoal e Encargos Sociais</td><td>1.297.140.329,00</td></tr>
+<tr><td>2</td><td>Juros e Encargos da Dívida</td><td>0,00</td></tr>
+<tr><td>3</td><td>Outras Despesas Correntes</td><td>2.915.745.346,00</td></tr>
+<tr><td>4</td><td>Investimentos</td><td>24.400.630,00</td></tr>
+<tr><td>5</td><td>Inversões Financeiras</td><td>133.851.088,00</td></tr>
+<tr><td>6</td><td>Amortização da Dívida</td><td>-</td></tr>
+<tr><td>7</td><td>Reservas e Provisões</td><td>184.838.749,00</td></tr>
+<tr><td colspan="2">TOTAL</td><td>4.555.976.142,00</td></tr>
+</table>
 
 ## ANEXO V — DEMONSTRATIVO DA RECEITA E DA DESPESA SEGUNDO AS CATEGORIAS ECONÔMICAS
 
@@ -129,7 +213,14 @@ Unidade: Serviço de Apoio às Micro e Pequenas Empresas - SEBRAE
 
 Unidade: Serviço de Apoio às Micro e Pequenas Empresas - SEBRAE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>RECEITA</p></td>      <td rowspan="1" colspan="3"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especificações</p></td>      <td rowspan="1" colspan="1"><p>Parcial</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Especificações</p></td>      <td rowspan="1" colspan="1"><p>Parcial</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>4.490.009.575,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>4.212.885.674,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>65.966.567,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>158.251.719,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>4.555.976.142,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>4.555.976.142,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">RECEITA</td><td colspan="3">DESPESA</td></tr>
+<tr><td>Especificações</td><td>Parcial</td><td>Valor</td><td>Especificações</td><td>Parcial</td><td>Valor</td></tr>
+<tr><td>Receitas Correntes</td><td>-</td><td>4.490.009.575,00</td><td>Despesas Correntes</td><td>-</td><td>4.212.885.674,00</td></tr>
+<tr><td>Receitas de Capital</td><td>-</td><td>65.966.567,00</td><td>Despesas de Capital</td><td>-</td><td>158.251.719,00</td></tr>
+<tr><td>TOTAL</td><td>-</td><td>4.555.976.142,00</td><td>TOTAL</td><td>-</td><td>4.555.976.142,00</td></tr>
+</table>
 
 ## ANEXO VI — QUADRO RESUMO DE RECEITA E DE DESPESA
 
@@ -137,4 +228,20 @@ Unidade: Serviço de Apoio às Micro e Pequenas Empresas - SEBRAE
 
 Unidade: Serviço de Apoio às Micro e Pequenas Empresas - SEBRAE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITA</p></td>      <td rowspan="1" colspan="2"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especificações</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Especificações</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Contribuição Social</p></td>      <td rowspan="1" colspan="1"><p>3.100.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Pessoal</p></td>      <td rowspan="1" colspan="1"><p>1.297.140.329,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Transferências Intergovernamentais</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Custeio e Serviços</p></td>      <td rowspan="1" colspan="1"><p>2.754.832.707,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Aplicações Financeiras</p></td>      <td rowspan="1" colspan="1"><p>125.519.238,00</p></td>      <td rowspan="1" colspan="1"><p>Tributos e Operações Financeiras</p></td>      <td rowspan="1" colspan="1"><p>160.912.639,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Serviços</p></td>      <td rowspan="1" colspan="1"><p>202.849.796,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras Receitas</p></td>      <td rowspan="1" colspan="1"><p>26.380.525,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo de Exercício Anterior - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>983.997.543,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo de Exercício Anterior - Transferências Intergovernamentais</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Transferências de Convênios</p></td>      <td rowspan="1" colspan="1"><p>51.262.473,00</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>158.251.718,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Aplicações Financeiras de Convênios</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Reservas e Provisões</p></td>      <td rowspan="1" colspan="1"><p>184.838.749,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saldo de Exercício Anterior - Convênios</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>65.966.567,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.555.976.142,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.555.976.142,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITA</td><td colspan="2">DESPESA</td></tr>
+<tr><td>Especificações</td><td>Valor</td><td>Especificações</td><td>Valor</td></tr>
+<tr><td>Receitas de Contribuição Social</td><td>3.100.000.000,00</td><td>Pessoal</td><td>1.297.140.329,00</td></tr>
+<tr><td>Receitas de Transferências Intergovernamentais</td><td>-</td><td>Custeio e Serviços</td><td>2.754.832.707,00</td></tr>
+<tr><td>Receita de Aplicações Financeiras</td><td>125.519.238,00</td><td>Tributos e Operações Financeiras</td><td>160.912.639,00</td></tr>
+<tr><td>Receitas de Serviços</td><td>202.849.796,00</td><td>-</td><td>-</td></tr>
+<tr><td>Outras Receitas</td><td>26.380.525,00</td><td>-</td><td>-</td></tr>
+<tr><td>Saldo de Exercício Anterior - Recursos Próprios</td><td>983.997.543,00</td><td>-</td><td>-</td></tr>
+<tr><td>Saldo de Exercício Anterior - Transferências Intergovernamentais</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Receitas de Transferências de Convênios</td><td>51.262.473,00</td><td>Investimentos</td><td>158.251.718,00</td></tr>
+<tr><td>Receitas de Aplicações Financeiras de Convênios</td><td>-</td><td>Reservas e Provisões</td><td>184.838.749,00</td></tr>
+<tr><td>Saldo de Exercício Anterior - Convênios</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Receitas de Capital</td><td>65.966.567,00</td><td>-</td><td>-</td></tr>
+<tr><td>TOTAL</td><td>4.555.976.142,00</td><td>TOTAL</td><td>4.555.976.142,00</td></tr>
+</table>

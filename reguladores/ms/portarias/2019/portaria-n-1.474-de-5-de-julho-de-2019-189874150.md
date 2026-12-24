@@ -45,4 +45,6 @@ JOÃO GABBARDO DOS REIS
 
 Unidade Móvel (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Descrição</p></td><td><p>CNES</p></td><td><p>Portaria Habilitação em custeio</p></td><td><p>Portaria Qualificação em custeio</p></td><td><p>Valor anual do repasse do custeio da habilitação</p></td><td><p>Valor anual do repasse do custeio da qualificação</p></td><td><p>Valor anual do repasse a ser suspenso</p></td><td><p>Gestão</p></td></tr><tr><td><p>BA</p></td><td><p>Guanambi</p></td><td><p>291170</p></td><td><p>CRU</p></td><td><p>6950558</p></td><td><p>Portaria nº 1.188/GM/MS de 17 de junho de 2008</p></td><td><p>Portaria n° 1.759/GM/MS, de 18 de junho de 2018</p></td><td><p>R$ 823.200,00</p></td><td><p>R$ 207.858,00</p></td><td><p>R$ 1.031.058,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | Descrição | CNES | Portaria Habilitação em custeio | Portaria Qualificação em custeio | Valor anual do repasse do custeio da habilitação | Valor anual do repasse do custeio da qualificação | Valor anual do repasse a ser suspenso | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Guanambi | 291170 | CRU | 6950558 | Portaria nº 1.188/GM/MS de 17 de junho de 2008 | Portaria n° 1.759/GM/MS, de 18 de junho de 2018 | R$ 823.200,00 | R$ 207.858,00 | R$ 1.031.058,00 | Municipal |

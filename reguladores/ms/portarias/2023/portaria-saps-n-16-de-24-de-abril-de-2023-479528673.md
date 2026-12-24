@@ -31,4 +31,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.010107/2018-24</p></td>      <td rowspan="1" colspan="1"><p>XXX.282.392.XX</p></td>      <td rowspan="1" colspan="1"><p>CAROLINE BRAGA PALACIO</p></td>      <td rowspan="1" colspan="1"><p>1400392</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>DSEI LESTE RORAIMA/RR</p></td>      <td rowspan="1" colspan="1"><p>28/03/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.010107/2018-24 | XXX.282.392.XX | CAROLINE BRAGA PALACIO | 1400392 | AM | DSEI LESTE RORAIMA/RR | 28/03/2023 |

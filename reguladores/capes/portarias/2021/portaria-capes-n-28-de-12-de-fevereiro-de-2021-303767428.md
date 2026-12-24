@@ -99,26 +99,732 @@ BENEDITO GUIMARÃES AGUIAR NETO
 
 ## ANEXO I — QUANTITATIVO INICIAL por colégio
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tabela 1. Quantitativo inicial de bolsas ou unidades de benefício para cursos de pós-graduação pertencentes ao Colégio de Exatas, Tecnológicas e Multidisciplinar - composto pelas áreas de avaliação relacionadas no art. 5º da Portaria nº 194, de 27 de agosto de 2019.</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Nota</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mestrado</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Doutorado</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>A</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>-</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>9</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>12</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>11</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>16</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>14</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>19</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>7</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>15</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>21</p>  			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+Tabela 1. Quantitativo inicial de bolsas ou unidades de benefício para cursos de pós-graduação pertencentes ao Colégio de Exatas, Tecnológicas e Multidisciplinar - composto pelas áreas de avaliação relacionadas no art. 5º da Portaria nº 194, de 27 de agosto de 2019.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tabela 2. Quantitativo inicial de bolsas ou unidades de benefício para cursos de pós-graduação pertencentes ao Colégio de Humanidades - composto pelas áreas de avaliação relacionadas no art. 5º da Portaria nº 195, de 27 de agosto de 2019.</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Nota</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mestrado</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Doutorado</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>A</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>-</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>10</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>11</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>15</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>13</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>18</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>7</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>14</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>20</p>  			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+Nota
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tabela 3. Quantitativo inicial de bolsas ou unidades de benefício para cursos de pós-graduação pertencentes ao Colégio Ciências da Vida - composto pelas áreas de avaliação relacionadas no art. 5º da Portaria nº 196, de 27 de agosto de 2019.</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Nota</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mestrado</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Doutorado</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>A</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>-</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>12</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>11</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>16</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>13</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>19</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>7</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>14</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>21</p>  			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+Mestrado
+
+Doutorado
+
+A
+
+3
+
+6
+
+3
+
+4
+
+-
+
+4
+
+9
+
+12
+
+5
+
+11
+
+16
+
+6
+
+14
+
+19
+
+7
+
+15
+
+21
+
+Tabela 2. Quantitativo inicial de bolsas ou unidades de benefício para cursos de pós-graduação pertencentes ao Colégio de Humanidades - composto pelas áreas de avaliação relacionadas no art. 5º da Portaria nº 195, de 27 de agosto de 2019.
+
+Nota
+
+Mestrado
+
+Doutorado
+
+A
+
+3
+
+6
+
+3
+
+4
+
+-
+
+4
+
+8
+
+10
+
+5
+
+11
+
+15
+
+6
+
+13
+
+18
+
+7
+
+14
+
+20
+
+Tabela 3. Quantitativo inicial de bolsas ou unidades de benefício para cursos de pós-graduação pertencentes ao Colégio Ciências da Vida - composto pelas áreas de avaliação relacionadas no art. 5º da Portaria nº 196, de 27 de agosto de 2019.
+
+Nota
+
+Mestrado
+
+Doutorado
+
+A
+
+3
+
+6
+
+3
+
+4
+
+-
+
+4
+
+8
+
+12
+
+5
+
+11
+
+16
+
+6
+
+13
+
+19
+
+7
+
+14
+
+21
 
 ## ANEXO II — fator idhm
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tabela 1. Pesos associados ao IDHM do município de oferta do curso.</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Classificação</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>IDHM</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Peso</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>IDHM 1</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>0,500 £ IDHM £ 0,599</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,50</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>IDHM 2</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>0,600 £ IDHM £ 0,649</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,00</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>IDHM 3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>0,650 £ IDHM £ 0,699</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1,75</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>IDHM 4</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>0,700 £ IDHM £ 0,749</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1,50</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>IDHM 5</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>0,750 £ IDHM £ 0,799</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1,25</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>IDHM 6</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>IDHM ³ 0,800</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1,00</p>  			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+Tabela 1. Pesos associados ao IDHM do município de oferta do curso.
+
+Classificação
+
+IDHM
+
+Peso
+
+IDHM 1
+
+0,500 £ IDHM £ 0,599
+
+2,50
+
+IDHM 2
+
+0,600 £ IDHM £ 0,649
+
+2,00
+
+IDHM 3
+
+0,650 £ IDHM £ 0,699
+
+1,75
+
+IDHM 4
+
+0,700 £ IDHM £ 0,749
+
+1,50
+
+IDHM 5
+
+0,750 £ IDHM £ 0,799
+
+1,25
+
+IDHM 6
+
+IDHM ³ 0,800
+
+1,00
 
 ## ANEXO III — fator tmc
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tabela 1. Pesos associados à TMC (x04 representa a titulação média anual dos cursos pertencentes a uma mesma área de avaliação e &lt;3 o seu desvio padrão)</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Classificação</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TMC</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Peso</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TMC 1</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TMC &lt;x04 - 1&lt;3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>0,75</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TMC 2</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>x04 - 1&lt;3 £ TMC &lt;x04 + 1&lt;3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1,00</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TMC 3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>x04 + 1&lt;3 £ TMC &lt;x04 + 2&lt;3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1,25</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TMC 4</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>x04 + 2&lt;3 £ TMC &lt;x04 + 3&lt;3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1,50</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TMC 5</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>x04 + 3&lt;3 £ TMC &lt;x04 + 4&lt;3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1,75</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TMC 6</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>x04 + 4&lt;3 £ TMC &lt;x04 + 5&lt;3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,00</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TMC 7</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>x04 + 5&lt;3 £ TMC &lt;x04 + 6&lt;3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,25</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TMC 8</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>x04 + 6&lt;3 £ TMC &lt;x04 + 7&lt;3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,50</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TMC 9</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>x04 + 7&lt;3 £ TMC &lt;x04 + 8&lt;3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,75</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TMC 10</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TMC ³ x04 + 8&lt;3</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,00</p>  			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+Tabela 1. Pesos associados à TMC (x04 representa a titulação média anual dos cursos pertencentes a uma mesma área de avaliação e &lt;3 o seu desvio padrão)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tabela 2. Titulação média anual (x05) e desvio padrão (&lt;3) para cada área de avaliação pertencente ao Colégio de Exatas, Tecnológicas e Multidisciplinar, no período de 2016 a 2019, por nível.</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Área de Avaliação</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>x05 (mestrado)</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>&lt;3 (mestrado)</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>x05 (doutorado)</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>&lt;3 (doutorado)</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Astronomia / Física</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>7,855</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,554</p>  			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+Classificação
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,605</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,809</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Biotecnologia</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>9,008</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,191</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>7,615</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,604</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Ciência da Computação</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>18,726</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,613</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>10,854</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5,807</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Ciências Ambientais</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>13,342</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,586</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,528</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,325</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Engenharias I</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>15,613</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6,548</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>7,542</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,714</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Engenharias II</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>15,334</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>7,354</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>13,068</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6,035</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Engenharias III</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>16,905</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6,989</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>11,266</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5,739</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Engenharias IV</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>16,840</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>7,828</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>12,225</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>7,073</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Ensino</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>14,347</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6,214</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>11,135</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,660</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Geociências</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>12,622</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6,398</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6,474</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,304</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Interdisciplinar</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>13,990</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5,203</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,797</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,653</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Matemática / Probabilidade e Estatística</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,689</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,699</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6,902</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,573</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Materiais</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>12,278</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,056</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,217</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,507</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Química</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>15,362</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,300</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>14,652</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,532</p>  			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+TMC
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tabela 3. Titulação média anual (x05) e desvio padrão (&lt;3) para cada área de avaliação pertencente ao Colégio de Humanidades, no período de 2016 a 2019, por nível.</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Área de Avaliação</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>x05 (mestrado)</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>&lt;3 (mestrado)</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>x05 (doutorado)</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>&lt;3 (doutorado)</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Administração Pública e de Empresas, Ciências Contábeis e Turismo</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>14,623</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,848</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>9,804</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,982</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Antropologia / Arqueologia</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>11,303</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,479</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,938</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,756</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Arquitetura, Urbanismo e Design</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>14,351</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5,078</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>10,144</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,390</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Artes / Música</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>14,712</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,650</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>11,833</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,645</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Ciência Política e Relações Internacionais</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>12,381</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,546</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,365</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,871</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Ciências da Religião e Teologia</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>14,039</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,933</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>9,969</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,557</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Comunicação e Informação</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>15,389</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5,025</p>  			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+Peso
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>10,669</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,036</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Direito</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>23,356</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>10,090</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>13,454</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6,939</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Economia</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>10,383</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,059</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,650</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,230</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Educação</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>23,720</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,651</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>17,568</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,745</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Filosofia</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>11,278</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,131</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>10,508</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5,241</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Geografia</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>14,202</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,757</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>12,583</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,488</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>História</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>15,951</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,214</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>11,947</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,911</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Linguística e Literatura</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>17,386</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6,321</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>12,708</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5,190</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Planejamento Urbano e Regional / Demografia</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>13,376</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,454</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>7,222</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,265</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Psicologia</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>17,353</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,759</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>10,822</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,356</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Serviço Social</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>11,321</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1,927</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,077</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,181</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Sociologia</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>13,672</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,636</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>12,016</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,821</p>  			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+TMC 1
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tabela 4. Titulação média anual (x05) e desvio padrão (&lt;3) para cada área de avaliação pertencente ao Colégio Ciências da Vida, no período de 2016 a 2019, por nível.</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Área de Avaliação</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>x05 (mestrado)</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>&lt;3 (mestrado)</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>x05 (doutorado)</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>&lt;3 (doutorado)</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Biodiversidade</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>10,689</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,620</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,320</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,824</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Ciência de Alimentos</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>11,962</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,015</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>9,938</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2,857</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Ciências Agrárias I</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>13,354</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5,044</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>11,004</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,741</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Ciências Biológicas I</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>11,694</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,580</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>11,641</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,258</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Ciências Biológicas II</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,886</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5,147</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>10,303</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6,067</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Ciências Biológicas III</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>10,852</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,268</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>9,561</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,899</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Educação Física</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>15,820</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5,442</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>9,869</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,067</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Enfermagem</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>17,564</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6,437</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>13,833</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6,165</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Farmácia</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>12,073</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,463</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,877</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5,018</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Medicina I</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>15,202</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>6,585</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>12,524</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>7,119</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Medicina II</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>12,266</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5,119</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>9,085</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,847</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Medicina III</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>9,485</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4,939</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>8,828</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3,393</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Medicina Veterinária</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>14,160</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5,202</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+TMC &lt;x04 - 1&lt;3
+
+0,75
+
+TMC 2
+
+x04 - 1&lt;3 £ TMC &lt;x04 + 1&lt;3
+
+1,00
+
+TMC 3
+
+x04 + 1&lt;3 £ TMC &lt;x04 + 2&lt;3
+
+1,25
+
+TMC 4
+
+x04 + 2&lt;3 £ TMC &lt;x04 + 3&lt;3
+
+1,50
+
+TMC 5
+
+x04 + 3&lt;3 £ TMC &lt;x04 + 4&lt;3
+
+1,75
+
+TMC 6
+
+x04 + 4&lt;3 £ TMC &lt;x04 + 5&lt;3
+
+2,00
+
+TMC 7
+
+x04 + 5&lt;3 £ TMC &lt;x04 + 6&lt;3
+
+2,25
+
+TMC 8
+
+x04 + 6&lt;3 £ TMC &lt;x04 + 7&lt;3
+
+2,50
+
+TMC 9
+
+x04 + 7&lt;3 £ TMC &lt;x04 + 8&lt;3
+
+2,75
+
+TMC 10
+
+TMC ³ x04 + 8&lt;3
+
+3,00
+
+Tabela 2. Titulação média anual (x05) e desvio padrão (&lt;3) para cada área de avaliação pertencente ao Colégio de Exatas, Tecnológicas e Multidisciplinar, no período de 2016 a 2019, por nível.
+
+Área de Avaliação
+
+x05 (mestrado)
+
+&lt;3 (mestrado)
+
+x05 (doutorado)
+
+&lt;3 (doutorado)
+
+Astronomia / Física
+
+7,855
+
+3,554
+
+8,605
+
+3,809
+
+Biotecnologia
+
+9,008
+
+3,191
+
+7,615
+
+3,604
+
+Ciência da Computação
+
+18,726
+
+8,613
+
+10,854
+
+5,807
+
+Ciências Ambientais
+
+13,342
+
+3,586
+
+8,528
+
+3,325
+
+Engenharias I
+
+15,613
+
+6,548
+
+7,542
+
+3,714
+
+Engenharias II
+
+15,334
+
+7,354
+
+13,068
+
+6,035
+
+Engenharias III
+
+16,905
+
+6,989
+
+11,266
+
+5,739
+
+Engenharias IV
+
+16,840
+
+7,828
+
+12,225
+
+7,073
+
+Ensino
+
+14,347
+
+6,214
+
+11,135
+
+4,660
+
+Geociências
+
+12,622
+
+6,398
+
+6,474
+
+2,304
+
+Interdisciplinar
+
+13,990
+
+5,203
+
+8,797
+
+3,653
+
+Matemática / Probabilidade e Estatística
+
+8,689
+
+2,699
+
+6,902
+
+3,573
+
+Materiais
+
+12,278
+
+4,056
+
+8,217
+
+3,507
+
+Química
+
+15,362
+
+8,300
+
+14,652
+
+8,532
+
+Tabela 3. Titulação média anual (x05) e desvio padrão (&lt;3) para cada área de avaliação pertencente ao Colégio de Humanidades, no período de 2016 a 2019, por nível.
+
+Área de Avaliação
+
+x05 (mestrado)
+
+&lt;3 (mestrado)
+
+x05 (doutorado)
+
+&lt;3 (doutorado)
+
+Administração Pública e de Empresas, Ciências Contábeis e Turismo
+
+14,623
+
+4,848
+
+9,804
+
+4,982
+
+Antropologia / Arqueologia
+
+11,303
+
+3,479
+
+8,938
+
+3,756
+
+Arquitetura, Urbanismo e Design
+
+14,351
+
+5,078
+
+10,144
+
+3,390
+
+Artes / Música
+
+14,712
+
+4,650
+
+11,833
+
+3,645
+
+Ciência Política e Relações Internacionais
+
+12,381
+
+2,546
+
+8,365
+
+2,871
+
+Ciências da Religião e Teologia
+
+14,039
+
+3,933
+
+9,969
+
+2,557
+
+Comunicação e Informação
+
+15,389
+
+5,025
+
+10,669
+
+4,036
+
+Direito
+
+23,356
+
+10,090
+
+13,454
+
+6,939
+
+Economia
+
+10,383
+
+3,059
+
+8,650
+
+3,230
+
+Educação
+
+23,720
+
+8,651
+
+17,568
+
+8,745
+
+Filosofia
+
+11,278
+
+3,131
+
+10,508
+
+5,241
+
+Geografia
+
+14,202
+
+3,757
+
+12,583
+
+4,488
+
+História
+
+15,951
+
+4,214
+
+11,947
+
+4,911
+
+Linguística e Literatura
+
+17,386
+
+6,321
+
+12,708
+
+5,190
+
+Planejamento Urbano e Regional / Demografia
+
+13,376
+
+4,454
+
+7,222
+
+2,265
+
+Psicologia
+
+17,353
+
+4,759
+
+10,822
+
+4,356
+
+Serviço Social
+
+11,321
+
+1,927
+
+8,077
+
+3,181
+
+Sociologia
+
+13,672
+
+3,636
+
+12,016
+
+3,821
+
+Tabela 4. Titulação média anual (x05) e desvio padrão (&lt;3) para cada área de avaliação pertencente ao Colégio Ciências da Vida, no período de 2016 a 2019, por nível.
+
+Área de Avaliação
+
+x05 (mestrado)
+
+&lt;3 (mestrado)
+
+x05 (doutorado)
+
+&lt;3 (doutorado)
+
+Biodiversidade
+
+10,689
+
+3,620
+
+8,320
+
+2,824
+
+Ciência de Alimentos
+
+11,962
+
+3,015
+
+9,938
+
+2,857
+
+Ciências Agrárias I
+
+13,354
+
+5,044
+
+11,004
+
+4,741
+
+Ciências Biológicas I
+
+11,694
+
+3,580
+
+11,641
+
+4,258
+
+Ciências Biológicas II
+
+8,886
+
+5,147
+
+10,303
+
+6,067
+
+Ciências Biológicas III
+
+10,852
+
+3,268
+
+9,561
+
+3,899
+
+Educação Física
+
+15,820
+
+5,442
+
+9,869
+
+4,067
+
+Enfermagem
+
+17,564
+
+6,437
+
+13,833
+
+6,165
+
+Farmácia
+
+12,073
+
+4,463
+
+8,877
+
+5,018
+
+Medicina I
+
+15,202
+
+6,585
+
+12,524
+
+7,119
+
+Medicina II
+
+12,266
+
+5,119
+
+9,085
+
+3,847
+
+Medicina III
+
+9,485
+
+4,939
+
+8,828
+
+3,393
+
+Medicina Veterinária
+
+14,160
+
+5,202

@@ -23,7 +23,13 @@ BEMATECH - Identificação eletrônica de arquivos do eECFc
 
 **Nº 237 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ** ,no uso de suas atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho e em conformidade com o disposto no inciso I do art.3º do Ato COTEPE/ICMS nº 10/09,de 19de março de 2009 , divulga a identificação eletrônica por meio do códigoMD-5 (Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demaisarquivos auxiliares necessários ao funcionamento do programa eECFc com osequipamentos ECF da marca BEMATECH, fabricados pela Bematech S/A, CNPJ nº82.373.077/0001-71, ficando cancelado o Despacho170, de 15 de setembro de 2011 :
 
-<table><tr><td>     <p>                          NOME     </p>    </td>    <td>     <p>      DATA     </p>    </td>    <td>     <p>      AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5)     </p>    </td>   </tr><tr><td>     <p>      Bematech.dll     </p>    </td>    <td>     <p>      02/10/2012     </p>    </td>    <td>     <p>      7C96DC7F9AE8C41A7A076B0B754B469D     </p>    </td>   </tr><tr><td>     <p>      BemaMFD2.dll     </p>    </td>    <td>     <p>      17/10/2012     </p>    </td>    <td>     <p>      54C039FBF7163A30950C0DC529DD3309     </p>    </td>   </tr><tr><td>     <p>      BemaFI32.dll     </p>    </td>    <td>     <p>      25/09/2012     </p>    </td>    <td>     <p>      1FEAC40F25356D713B602CB2715C32DC     </p>    </td>   </tr><tr><td>     <p>      BemaMFD.dll     </p>    </td>    <td>     <p>      02/10/2012     </p>    </td>    <td>     <p>      8896B9D8ADF0D083DF025E0F9BFCFA59     </p>    </td>   </tr><tr><td>     <p>      BemaMFD2_MP4000THFI.dll     </p>    </td>    <td>     <p>      17/10/2012     </p>    </td>    <td>     <p>      54C039FBF7163A30950C0DC529DD3309     </p>    </td>   </tr></table>
+| NOME | DATA | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- | --- |
+| Bematech.dll | 02/10/2012 | 7C96DC7F9AE8C41A7A076B0B754B469D |
+| BemaMFD2.dll | 17/10/2012 | 54C039FBF7163A30950C0DC529DD3309 |
+| BemaFI32.dll | 25/09/2012 | 1FEAC40F25356D713B602CB2715C32DC |
+| BemaMFD.dll | 02/10/2012 | 8896B9D8ADF0D083DF025E0F9BFCFA59 |
+| BemaMFD2\_MP4000THFI.dll | 17/10/2012 | 54C039FBF7163A30950C0DC529DD3309 |
 
 Informa, também, a chave pública correspondente a chaveprivada de assinatura dos arquivos eletrônicos gerados programa eECFc e modelosdos equipamentos a que se aplica, conforme especificado abaixo:
 

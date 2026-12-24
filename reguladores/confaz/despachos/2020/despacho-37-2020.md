@@ -27,6 +27,9 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Hextor Sistemas Ltda Epp</p> <p>Av. Marechal Deodoro, 1180-D, Maria Goretti</p> <p>Chapecó/SC</p> <p>CEP: 89.801-061</p> </td> <td> <p>08.234.944/0001-35</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3462020</p> <p>Nome: Raffinato</p> <p>Versão: 3.7.0.0</p> <p>Código MD5: 931E89AA16C6D5F3AED4663D8FB60DA2</p> <p>Data do término da análise: 18/05/2020</p> </td> </tr><tr><td> <p>Sysmo Sistemas Ltda</p> <p>Rua São Cristovão Colombo, 234, Estrela</p> <p>São Miguel do Oeste/SC</p> <p>CEP: 89.900-000</p> </td> <td> <p>81.342.172/0001-45</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3472020</p> <p>Nome: PDVSYSMO</p> <p>Versão: 3.10.0.0</p> <p>Código MD5: BA84A55B425ABDC7E3955FC7676FA6B9</p> <p>Data do término da análise: 19/05/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Hextor Sistemas Ltda Epp<br>Av. Marechal Deodoro, 1180-D, Maria Goretti<br>Chapecó/SC<br>CEP: 89.801-061 | 08.234.944/0001-35 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3462020<br>Nome: Raffinato<br>Versão: 3.7.0.0<br>Código MD5: 931E89AA16C6D5F3AED4663D8FB60DA2<br>Data do término da análise: 18/05/2020 |
+| Sysmo Sistemas Ltda<br>Rua São Cristovão Colombo, 234, Estrela<br>São Miguel do Oeste/SC<br>CEP: 89.900-000 | 81.342.172/0001-45 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3472020<br>Nome: PDVSYSMO<br>Versão: 3.10.0.0<br>Código MD5: BA84A55B425ABDC7E3955FC7676FA6B9<br>Data do término da análise: 19/05/2020 |
 
 BRUNO PESSANHA NEGRIS

@@ -31,4 +31,12 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>EMPRESA UNIÃO DE TRANSPORTE LTDA</p></td><td><p>82.563.891/0001-59</p></td><td><p>14</p></td></tr><tr><td><p>EXPRESSO MARLY LTDA</p></td><td><p>01.026.921/0001-96</p></td><td><p>52</p></td></tr><tr><td><p>PLANALTO TRANSPORTES LTDA</p></td><td><p>95.592.077/0001-04</p></td><td><p>22</p></td></tr><tr><td><p>REALMAIA TURISMO E CARGAS LTDA</p></td><td><p>10.257.014/0001-49</p></td><td><p>54</p></td></tr><tr><td><p>VIAÇÃO PRETTI LTDA</p></td><td><p>27.488.725/0001-27</p></td><td><p>60</p></td></tr><tr><td><p>VIAÇÃO SÃO CRISTÓVÃO LTDA.</p></td><td><p>20.146.015/0001-70</p></td><td><p>107</p></td></tr><tr><td><p>VIAÇÃO UMUARAMA LTDA</p></td><td><p>76.354.281/0001-42</p></td><td><p>29</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| EMPRESA UNIÃO DE TRANSPORTE LTDA | 82.563.891/0001-59 | 14 |
+| EXPRESSO MARLY LTDA | 01.026.921/0001-96 | 52 |
+| PLANALTO TRANSPORTES LTDA | 95.592.077/0001-04 | 22 |
+| REALMAIA TURISMO E CARGAS LTDA | 10.257.014/0001-49 | 54 |
+| VIAÇÃO PRETTI LTDA | 27.488.725/0001-27 | 60 |
+| VIAÇÃO SÃO CRISTÓVÃO LTDA. | 20.146.015/0001-70 | 107 |
+| VIAÇÃO UMUARAMA LTDA | 76.354.281/0001-42 | 29 |

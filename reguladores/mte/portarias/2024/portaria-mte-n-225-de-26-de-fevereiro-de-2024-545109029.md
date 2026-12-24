@@ -25,11 +25,22 @@ O MINISTRO DE ESTADO DO TRABALHO E EMPREGO, no uso da atribuição que lhe confe
 
 **Art. 2º** Determinar, conforme previsto nos arts. 117 e 118 da Portaria MTP nº 672, de 8 de novembro de 2021, que a NR-22 e seus anexos sejam interpretados conforme o disposto na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Regulamento</p></td>      <td rowspan="1" colspan="1"><p>Tipificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NR-22</p></td>      <td rowspan="1" colspan="1"><p>NR Setorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo I</p></td>      <td rowspan="1" colspan="1"><p>Tipo 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo II</p></td>      <td rowspan="1" colspan="1"><p>Tipo 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo III</p></td>      <td rowspan="1" colspan="1"><p>Tipo 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo IV</p></td>      <td rowspan="1" colspan="1"><p>Tipo 1</p></td>     </tr>    </tbody>   </table>
+| Regulamento | Tipificação |
+| --- | --- |
+| NR-22 | NR Setorial |
+| Anexo I | Tipo 2 |
+| Anexo II | Tipo 1 |
+| Anexo III | Tipo 2 |
+| Anexo IV | Tipo 1 |
 
 **Art. 3º** Estabelecer o cronograma e as condições de implementação para entrada em vigor, após a publicação desta Portaria, dos seguintes itens:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item / Subitem</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Condição de implementação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Item 22.7.4</p></td>      <td rowspan="1" colspan="1"><p>5 anos</p></td>      <td rowspan="1" colspan="1"><p>- Para instalações de tratamento de minério já em operação ou comprovação técnica no caso de inviabilidade de implementação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Item 22.7.12</p></td>      <td rowspan="1" colspan="1"><p>5 anos</p></td>      <td rowspan="1" colspan="1"><p>- Para minas que utilizam vagonetas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Item 22.12.11 e subitem 22.12.11.1</p></td>      <td rowspan="1" colspan="1"><p>36 meses</p></td>      <td rowspan="1" colspan="1"><p>- Para máquinas autopropelidas novas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5 anos</p></td>      <td rowspan="1" colspan="1"><p>- Para máquinas autopropelidas usadas</p></td>     </tr>    </tbody>   </table>
+| Item / Subitem | Data | Condição de implementação |
+| --- | --- | --- |
+| Item 22.7.4 | 5 anos | - Para instalações de tratamento de minério já em operação ou comprovação técnica no caso de inviabilidade de implementação |
+| Item 22.7.12 | 5 anos | - Para minas que utilizam vagonetas |
+| Item 22.12.11 e subitem 22.12.11.1 | 36 meses | - Para máquinas autopropelidas novas |
+|  | 5 anos | - Para máquinas autopropelidas usadas |
 
 **Art. 4º** Na data da entrada em vigor desta Portaria ficam revogados os seguintes dispositivos:
 
@@ -869,7 +880,18 @@ c) possuir sistemas que renovem periodicamente o ar.
 
 22.16.2.1 Não existindo na mina código padronizado para o sistema de comunicação, o código de sinais básicos, sonoros e luminosos, deve observar a sistemática constante na tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÚMERO DE TOQUES</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE TOQUE</p></td>      <td rowspan="1" colspan="1"><p>AÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Longo</p></td>      <td rowspan="1" colspan="1"><p>Parar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Curto</p></td>      <td rowspan="1" colspan="1"><p>Subir</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Curto</p></td>      <td rowspan="1" colspan="1"><p>Descer</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Curto</p></td>      <td rowspan="1" colspan="1"><p>Entrada ou saída de pessoas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3+3+2</p></td>      <td rowspan="1" colspan="1"><p>Curto</p></td>      <td rowspan="1" colspan="1"><p>Descer lentamente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3+3+1</p></td>      <td rowspan="1" colspan="1"><p>Curto</p></td>      <td rowspan="1" colspan="1"><p>Subir lentamente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Curto</p></td>      <td rowspan="1" colspan="1"><p>Início do transporte de pessoas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4+4</p></td>      <td rowspan="1" colspan="1"><p>Curto</p></td>      <td rowspan="1" colspan="1"><p>Fim do transporte de pessoas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Curto</p></td>      <td rowspan="1" colspan="1"><p>O sinalizador vai entrar na gaiola</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Contínuo</p></td>      <td rowspan="1" colspan="1"><p>Emergência</p></td>     </tr>    </tbody>   </table>
+| NÚMERO DE TOQUES | TIPO DE TOQUE | AÇÃO |
+| --- | --- | --- |
+| 1 | Longo | Parar |
+| 1 | Curto | Subir |
+| 2 | Curto | Descer |
+| 3 | Curto | Entrada ou saída de pessoas |
+| 3+3+2 | Curto | Descer lentamente |
+| 3+3+1 | Curto | Subir lentamente |
+| 4 | Curto | Início do transporte de pessoas |
+| 4+4 | Curto | Fim do transporte de pessoas |
+| 5 | Curto | O sinalizador vai entrar na gaiola |
+| 1 | Contínuo | Emergência |
 
 22.16.2.2 O código padronizado do sistema de comunicação deve estar afixado em local visível, em todos os pontos de parada e nos postos de operação do sistema de transporte.
 
@@ -2295,15 +2317,78 @@ Quadros
 
 Quadro I - Determinação da vazão de ar fresco
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Cálculo da vazão de ar fresco em função do número máximo de pessoas e máquinas com motores a combustão a óleo diesel:</p><p>QT = (Q1 x n1) + (Q2 x n2)</p><p>onde:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QT = vazão total de ar fresco em m³/min</p><p>Q1 = quantidade de ar por pessoa em m³/min (em minas de carvão = 6,0 m³/min; em outras minas = 2,0 m³/min)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n1 = número de pessoas no turno de trabalho</p><p>Q2 = 2,65 m³/min/cv (cavalo vapor) dos motores a óleo diesel</p><p>n2 = número total de cavalo-vapor dos motores a óleo diesel em operação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Cálculo da vazão de ar fresco em função do consumo de explosivos:</p><p>QT =0,5 x A x V</p><p>t</p><p>onde:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QT = vazão total de ar fresco em m³/min</p><p>A = quantidade total em quilogramas de explosivos empregados por desmonte</p><p>V = volume gasoso gerado por quilo de explosivo em m³/Kg</p><p>t = tempo de aeração (reentrada) da frente em minutos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Cálculo da vazão de ar fresco em função da tonelagem mensal desmontada:</p><p>QT = q x T</p><p>onde:</p><p>QT = vazão total de ar fresco em m³/min</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A = quantidade total em quilogramas de explosivos empregados por desmonte</p><p>q = vazão de ar em m³/min para 1.000 toneladas desmontadas por mês (mínimo de 190 m³/min/1.000 toneladas/mês)</p><p>T = produção em toneladas desmontadas por mês</p></td>     </tr>    </tbody>   </table>
+a) Cálculo da vazão de ar fresco em função do número máximo de pessoas e máquinas com motores a combustão a óleo diesel:
+
+QT = (Q1 x n1) + (Q2 x n2)
+
+onde:
+
+QT = vazão total de ar fresco em m³/min
+
+Q1 = quantidade de ar por pessoa em m³/min (em minas de carvão = 6,0 m³/min; em outras minas = 2,0 m³/min)
+
+n1 = número de pessoas no turno de trabalho
+
+Q2 = 2,65 m³/min/cv (cavalo vapor) dos motores a óleo diesel
+
+n2 = número total de cavalo-vapor dos motores a óleo diesel em operação
+
+b) Cálculo da vazão de ar fresco em função do consumo de explosivos:
+
+QT =0,5 x A x V
+
+t
+
+onde:
+
+QT = vazão total de ar fresco em m³/min
+
+A = quantidade total em quilogramas de explosivos empregados por desmonte
+
+V = volume gasoso gerado por quilo de explosivo em m³/Kg
+
+t = tempo de aeração (reentrada) da frente em minutos
+
+c) Cálculo da vazão de ar fresco em função da tonelagem mensal desmontada:
+
+QT = q x T
+
+onde:
+
+QT = vazão total de ar fresco em m³/min
+
+A = quantidade total em quilogramas de explosivos empregados por desmonte
+
+q = vazão de ar em m³/min para 1.000 toneladas desmontadas por mês (mínimo de 190 m³/min/1.000 toneladas/mês)
+
+T = produção em toneladas desmontadas por mês
 
 Quadro II - Dimensionamento da CIPAMIN
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de empregados no estabelecimento</p></td>      <td rowspan="1" colspan="1"><p>15 a 30</p></td>      <td rowspan="1" colspan="1"><p>31 a 50</p></td>      <td rowspan="1" colspan="1"><p>51 a 100</p></td>      <td rowspan="1" colspan="1"><p>101 a 250</p></td>      <td rowspan="1" colspan="1"><p>251 a 500</p></td>      <td rowspan="1" colspan="1"><p>501 a 1.000</p></td>      <td rowspan="1" colspan="1"><p>1.001 a 2.500</p></td>      <td rowspan="1" colspan="1"><p>2.501 a 5.000</p></td>      <td rowspan="1" colspan="1"><p>Acima de 5.000 para cada grupo de 500 acrescentar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de representantes titulares do empregador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>---</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de representantes suplentes do empregador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>---</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de representantes titulares dos empregados</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de representantes suplentes dos empregados</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| Nº de empregados no estabelecimento | 15 a 30 | 31 a 50 | 51 a 100 | 101 a 250 | 251 a 500 | 501 a 1.000 | 1.001 a 2.500 | 2.501 a 5.000 | Acima de 5.000 para cada grupo de 500 acrescentar |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Nº de representantes titulares do empregador | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | --- |
+| Nº de representantes suplentes do empregador | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | --- |
+| Nº de representantes titulares dos empregados | 1 | 2 | 3 | 4 | 5 | 6 | 9 | 12 | 4 |
+| Nº de representantes suplentes dos empregados | 1 | 1 | 1 | 1 | 2 | 2 | 3 | 4 | 2 |
 
 QUADRO III - Número de trabalhadores a serem amostrados em função do número de trabalhadores do Grupo de Exposição Similar
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N*</p></td>      <td rowspan="1" colspan="1"><p>n</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11-12</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13-14</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15-17</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18-20</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21-24</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25-29</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70-27</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38-49</p></td>      <td rowspan="1" colspan="1"><p>17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ACIMA DE 50</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>    </tbody>   </table>
+| N\* | n |
+| --- | --- |
+| 8 | 7 |
+| 9 | 8 |
+| 10 | 9 |
+| 11-12 | 10 |
+| 13-14 | 11 |
+| 15-17 | 12 |
+| 18-20 | 13 |
+| 21-24 | 14 |
+| 25-29 | 15 |
+| 70-27 | 16 |
+| 38-49 | 17 |
+| 50 | 18 |
+| ACIMA DE 50 | 22 |
 
 Onde:
 

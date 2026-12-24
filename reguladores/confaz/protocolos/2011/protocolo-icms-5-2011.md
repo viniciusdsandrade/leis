@@ -51,11 +51,43 @@ II - de veículos, máquinas e equipamentos agrícolas ou rodoviários, para est
 
 IV - os itens 30, 46, 62, 76, 77 e 99:
 
-<table><tr><td>     <p>       ITEM     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>   </tr><tr><td>     <p>      30     </p>    </td>    <td>     <p>      Motores hidráulicos     </p>    </td>    <td>     <p>      8412.2     </p>    </td>   </tr><tr><td>     <p>      46     </p>    </td>    <td>     <p>      Válvulas para transmissão óleo-hidráulicas ou    pneumáticas     </p>    </td>    <td>     <p>      8481.2     </p>    </td>   </tr><tr><td>     <p>      62     </p>    </td>    <td>     <p>      Interruptores e seccionadores e comutadores     </p>    </td>    <td>     <p>      8535.30     </p>     <p>      8536.5     </p>    </td>   </tr><tr><td>     <p>      76     </p>    </td>    <td>     <p>      Medidores de nível; Medidores de vazão     </p>    </td>    <td>     <p>      9026.10     </p>    </td>   </tr><tr><td>     <p>      77     </p>    </td>    <td>     <p>      Aparelhos para medida ou controle da pressão     </p>    </td>    <td>     <p>      9026.20     </p>    </td>   </tr><tr><td>     <p>      99     </p>    </td>    <td>     <p>      Instrumentos p/regulação de grandezas não    elétricas     </p>    </td>    <td>     <p>      9032.89.8     </p>     <p>      9032.89.9     </p>    </td>   </tr></table>
+| ITEM | DESCRIÇÃO | NCM/SH |
+| --- | --- | --- |
+| 30 | Motores hidráulicos | 8412.2 |
+| 46 | Válvulas para transmissão óleo-hidráulicas ou pneumáticas | 8481.2 |
+| 62 | Interruptores e seccionadores e comutadores | 8535.30<br>8536.5 |
+| 76 | Medidores de nível; Medidores de vazão | 9026.10 |
+| 77 | Aparelhos para medida ou controle da pressão | 9026.20 |
+| 99 | Instrumentos p/regulação de grandezas não elétricas | 9032.89.8<br>9032.89.9 |
 
 **Cláusula segunda** Ficam acrescentados os itens 101 a 124 ao Anexo Único do Protocolo ICMS 41/08 , conforme segue:
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>             Descrição           </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>   </tr><tr><td>     <p>      101     </p>    </td>    <td>     <p>      Perfilados de borracha vulcanizada não endurecida     </p>    </td>    <td>     <p>      4008.11.00     </p>    </td>   </tr><tr><td>     <p>      102     </p>    </td>    <td>     <p>      Catálogos contendo informações relativas a    veículos     </p>    </td>    <td>     <p>      4911.10.10     </p>    </td>   </tr><tr><td>     <p>      103     </p>    </td>    <td>     <p>      Artefatos de pasta de fibra p/ uso automotivo     </p>    </td>    <td>     <p>      5601.22.19     </p>    </td>   </tr><tr><td>     <p>      104     </p>    </td>    <td>     <p>      Tapetes/carpetes - naylon     </p>    </td>    <td>     <p>      5703.20.00     </p>    </td>   </tr><tr><td>     <p>      105     </p>    </td>    <td>     <p>      Tapetes mat. têxteis sintéticas     </p>    </td>    <td>     <p>      5703.30.00     </p>    </td>   </tr><tr><td>     <p>      106     </p>    </td>    <td>     <p>      Forração interior capacete     </p>    </td>    <td>     <p>      5911.90.00     </p>    </td>   </tr><tr><td>     <p>      107     </p>    </td>    <td>     <p>      Outros pára-brisas     </p>    </td>    <td>     <p>      6903.90.99     </p>    </td>   </tr><tr><td>     <p>      108     </p>    </td>    <td>     <p>      Moldura com espelho     </p>    </td>    <td>     <p>      7007.29.00     </p>    </td>   </tr><tr><td>     <p>      109     </p>    </td>    <td>     <p>      Corrente de transmissão     </p>    </td>    <td>     <p>      7314.50.00     </p>    </td>   </tr><tr><td>     <p>      110     </p>    </td>    <td>     <p>      Corrente transmissão     </p>    </td>    <td>     <p>      7315.11.00     </p>    </td>   </tr><tr><td>     <p>      111     </p>    </td>    <td>     <p>      Condensador tubular metálico     </p>    </td>    <td>     <p>      8418.99.00     </p>    </td>   </tr><tr><td>     <p>      112     </p>    </td>    <td>     <p>      Trocadores de calor     </p>    </td>    <td>     <p>      8419.50     </p>    </td>   </tr><tr><td>     <p>      113     </p>    </td>    <td>     <p>      Partes de aparelhos mecânicos de pulverizar ou    dispersar     </p>    </td>    <td>     <p>      8424.90.90     </p>    </td>   </tr><tr><td>     <p>      114     </p>    </td>    <td>     <p>      Macacos hidráulicos para veículos     </p>    </td>    <td>     <p>      8425.49.10     </p>    </td>   </tr><tr><td>     <p>      115     </p>    </td>    <td>     <p>      Caçambas, pás, ganchos e tenazes p/máquinas    rodoviárias     </p>    </td>    <td>     <p>      8431.41.00     </p>    </td>   </tr><tr><td>     <p>      116     </p>    </td>    <td>     <p>      Geradores de corr. Alternada potencia não superior    a 75 kva     </p>    </td>    <td>     <p>      8501.61.00     </p>    </td>   </tr><tr><td>     <p>      117     </p>    </td>    <td>     <p>      Aparelhos elétricos para alarme de uso automotivo     </p>    </td>    <td>     <p>      8531.10.90     </p>    </td>   </tr><tr><td>     <p>      118     </p>    </td>    <td>     <p>      Bússolas     </p>    </td>    <td>     <p>      9014.10.00     </p>    </td>   </tr><tr><td>     <p>      119     </p>    </td>    <td>     <p>      Indicadores de temperatura     </p>    </td>    <td>     <p>      9025.19.90     </p>    </td>   </tr><tr><td>     <p>      120     </p>    </td>    <td>     <p>      Partes de indicadores de temperatura     </p>    </td>    <td>     <p>      9025.90.10     </p>    </td>   </tr><tr><td>     <p>      121     </p>    </td>    <td>     <p>      Partes de aparelhos de medida ou controle     </p>    </td>    <td>     <p>      9026.90     </p>    </td>   </tr><tr><td>     <p>      122     </p>    </td>    <td>     <p>      Termostatos     </p>    </td>    <td>     <p>      9032.10.10     </p>    </td>   </tr><tr><td>     <p>      123     </p>    </td>    <td>     <p>      Instrumentos e aparelhos para regulação     </p>    </td>    <td>     <p>      9032.10.90     </p>    </td>   </tr><tr><td>     <p>      124     </p>    </td>    <td>     <p>      Pressostatos     </p>    </td>    <td>     <p>      9032.20.00     </p>    </td>   </tr></table>
+| ITEM | Descrição | NCM/SH |
+| --- | --- | --- |
+| 101 | Perfilados de borracha vulcanizada não endurecida | 4008.11.00 |
+| 102 | Catálogos contendo informações relativas a veículos | 4911.10.10 |
+| 103 | Artefatos de pasta de fibra p/ uso automotivo | 5601.22.19 |
+| 104 | Tapetes/carpetes - naylon | 5703.20.00 |
+| 105 | Tapetes mat. têxteis sintéticas | 5703.30.00 |
+| 106 | Forração interior capacete | 5911.90.00 |
+| 107 | Outros pára-brisas | 6903.90.99 |
+| 108 | Moldura com espelho | 7007.29.00 |
+| 109 | Corrente de transmissão | 7314.50.00 |
+| 110 | Corrente transmissão | 7315.11.00 |
+| 111 | Condensador tubular metálico | 8418.99.00 |
+| 112 | Trocadores de calor | 8419.50 |
+| 113 | Partes de aparelhos mecânicos de pulverizar ou dispersar | 8424.90.90 |
+| 114 | Macacos hidráulicos para veículos | 8425.49.10 |
+| 115 | Caçambas, pás, ganchos e tenazes p/máquinas rodoviárias | 8431.41.00 |
+| 116 | Geradores de corr. Alternada potencia não superior a 75 kva | 8501.61.00 |
+| 117 | Aparelhos elétricos para alarme de uso automotivo | 8531.10.90 |
+| 118 | Bússolas | 9014.10.00 |
+| 119 | Indicadores de temperatura | 9025.19.90 |
+| 120 | Partes de indicadores de temperatura | 9025.90.10 |
+| 121 | Partes de aparelhos de medida ou controle | 9026.90 |
+| 122 | Termostatos | 9032.10.10 |
+| 123 | Instrumentos e aparelhos para regulação | 9032.10.90 |
+| 124 | Pressostatos | 9032.20.00 |
 
 **Cláusula terceira** Fica revogado o item 67 do Anexo Único do Protocolo ICMS 41/08.
 

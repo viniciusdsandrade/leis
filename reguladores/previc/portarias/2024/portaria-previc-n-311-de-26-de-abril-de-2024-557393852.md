@@ -129,8 +129,44 @@ Guilherme Capriata Vaccaro Campelo Bezerra
 
 ## ANEXO I — ALÇADAS DOS REQUERIMENTOS DE OPERAÇÕES RELACIONADAS A ENTIDADE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRITÉRIOS</p></td>      <td rowspan="1" colspan="1"><p>ALÇADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segmento da EFPC</p></td>      <td rowspan="1" colspan="1"><p>Convenente Predominante</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Patrocinador Público</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Patrocinador Privado</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituidor</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Patrocinador Público</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Patrocinador Privado</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituidor</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Patrocinador Público</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Patrocinador Privado</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituidor</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Patrocinador Público</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Patrocinador Privado</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituidor</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRITÉRIOS</td><td>ALÇADA</td></tr>
+<tr><td>Segmento da EFPC</td><td>Convenente Predominante</td><td></td></tr>
+<tr><td>1</td><td>Patrocinador Público</td><td>A</td></tr>
+<tr><td></td><td>Patrocinador Privado</td><td>A</td></tr>
+<tr><td></td><td>Instituidor</td><td>B</td></tr>
+<tr><td>2</td><td>Patrocinador Público</td><td>A</td></tr>
+<tr><td></td><td>Patrocinador Privado</td><td>A</td></tr>
+<tr><td></td><td>Instituidor</td><td>B</td></tr>
+<tr><td>3</td><td>Patrocinador Público</td><td>B</td></tr>
+<tr><td></td><td>Patrocinador Privado</td><td>B</td></tr>
+<tr><td></td><td>Instituidor</td><td>C</td></tr>
+<tr><td>4</td><td>Patrocinador Público</td><td>B</td></tr>
+<tr><td></td><td>Patrocinador Privado</td><td>C</td></tr>
+<tr><td></td><td>Instituidor</td><td>C</td></tr>
+</table>
 
 ## ANEXO II — ALÇADAS DOS REQUERIMENTOS DE OPERAÇÕES RELACIONADAS A PLANO DE BENEFÍCIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CRITÉRIOS</p></td>      <td rowspan="1" colspan="1"><p>ALÇADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenentes</p></td>      <td rowspan="1" colspan="1"><p>Risco Mutualista</p></td>      <td rowspan="1" colspan="1"><p>População/Provisões Matemáticas (quartil)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Patrocinador Público</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Patrocinador Privado/ Instituidor</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CRITÉRIOS</td><td>ALÇADA</td></tr>
+<tr><td>Convenentes</td><td>Risco Mutualista</td><td>População/Provisões Matemáticas (quartil)</td><td></td></tr>
+<tr><td>Patrocinador Público</td><td>Sim</td><td>4</td><td>A</td></tr>
+<tr><td></td><td></td><td>3</td><td>A</td></tr>
+<tr><td></td><td></td><td>2</td><td>B</td></tr>
+<tr><td></td><td></td><td>1</td><td>B</td></tr>
+<tr><td></td><td>Não</td><td>4</td><td>A</td></tr>
+<tr><td></td><td></td><td>3</td><td>B</td></tr>
+<tr><td></td><td></td><td>2</td><td>B</td></tr>
+<tr><td></td><td></td><td>1</td><td>B</td></tr>
+<tr><td>Patrocinador Privado/ Instituidor</td><td>Sim</td><td>4</td><td>A</td></tr>
+<tr><td></td><td></td><td>3</td><td>B</td></tr>
+<tr><td></td><td></td><td>2</td><td>C</td></tr>
+<tr><td></td><td></td><td>1</td><td>C</td></tr>
+<tr><td></td><td>Não</td><td>4</td><td>B</td></tr>
+<tr><td></td><td></td><td>3</td><td>C</td></tr>
+<tr><td></td><td></td><td>2</td><td>C</td></tr>
+<tr><td></td><td></td><td>1</td><td>C</td></tr>
+</table>

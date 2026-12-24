@@ -45,6 +45,70 @@ Considerando a responsabilidade do Ministério da Saúde pelo monitoramento da u
 
 GILBERTO OCCHI
 
-<table><tr></tr><tr><td><p>Anexo I - Municípios Bloqueados quanto ao cadastro no CNES - monitoramento 25.06.2018</p></td></tr><tr><td><p>BAHIA</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Iramaia</p></td><td><p>291430</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td></tr><tr><td></td><td></td></tr><tr><td><p>GOIÁS</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Aragarcas</p></td><td><p>520170</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td></tr><tr><td></td><td></td></tr><tr><td><p>MINAS GERAIS</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Douradoquara</p></td><td><p>312350</p></td></tr><tr><td><p>Patis</p></td><td><p>314795</p></td></tr><tr><td><p>Umburatiba</p></td><td><p>317030</p></td></tr><tr><td><p>Dores do Turvo</p></td><td><p>312330</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4</p></td></tr><tr><td></td><td></td></tr><tr><td><p>PIAUÍ</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Dom Inocencio</p></td><td><p>220345</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td></tr><tr><td></td><td></td></tr><tr><td><p>RIO GRANDE DO SUL</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Itacurubi</p></td><td><p>431055</p></td></tr><tr><td><p>Manoel Viana</p></td><td><p>431175</p></td></tr><tr><td><p>Hulha Negra</p></td><td><p>430965</p></td></tr><tr><td><p>Santana da Boa Vista</p></td><td><p>431700</p></td></tr><tr><td><p>Tenente Portela</p></td><td><p>432140</p></td></tr><tr><td><p>TOTAL</p></td><td><p>5</p></td></tr><tr><td></td><td></td></tr><tr><td><p>RORAIMA</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Caroebe</p></td><td><p>140023</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td></tr><tr><td></td><td></td></tr><tr><td><p>PARANÁ</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Paranapoema</p></td><td><p>411830</p></td></tr><tr><td><p>Nova America da Colina</p></td><td><p>411660</p></td></tr><tr><td><p>Santa Amelia</p></td><td><p>412310</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3</p></td></tr><tr><td></td><td></td></tr><tr><td><p>SANTA CATARINA</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Timbé do Sul</p></td><td><p>421810</p></td></tr><tr><td><p>Pinhalzinho</p></td><td><p>421290</p></td></tr><tr><td><p>Praia Grande</p></td><td><p>421380</p></td></tr><tr><td><p>Cerro Negro</p></td><td><p>420417</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>20</p></td></tr></table>
+| Anexo I - Municípios Bloqueados quanto ao cadastro no CNES - monitoramento 25.06.2018 |  |
+| --- | --- |
+| BAHIA | Cód IBGE |
+| Iramaia | 291430 |
+| TOTAL | 1 |
+| GOIÁS | Cód IBGE |
+| Aragarcas | 520170 |
+| TOTAL | 1 |
+| MINAS GERAIS | Cód IBGE |
+| Douradoquara | 312350 |
+| Patis | 314795 |
+| Umburatiba | 317030 |
+| Dores do Turvo | 312330 |
+| TOTAL | 4 |
+| PIAUÍ | Cód IBGE |
+| Dom Inocencio | 220345 |
+| TOTAL | 1 |
+| RIO GRANDE DO SUL | Cód IBGE |
+| Itacurubi | 431055 |
+| Manoel Viana | 431175 |
+| Hulha Negra | 430965 |
+| Santana da Boa Vista | 431700 |
+| Tenente Portela | 432140 |
+| TOTAL | 5 |
+| RORAIMA | Cód IBGE |
+| Caroebe | 140023 |
+| TOTAL | 1 |
+| PARANÁ | Cód IBGE |
+| Paranapoema | 411830 |
+| Nova America da Colina | 411660 |
+| Santa Amelia | 412310 |
+| TOTAL | 3 |
+| SANTA CATARINA | Cód IBGE |
+| Timbé do Sul | 421810 |
+| Pinhalzinho | 421290 |
+| Praia Grande | 421380 |
+| Cerro Negro | 420417 |
+| TOTAL | 4 |
+| TOTAL | 20 |
 
-<table><tr></tr><tr><td><p>Anexo II - Municípios Desbloqueados quanto ao cadastro no CNES - monitoramento 25.06.2018</p></td></tr><tr><td><p>BAHIA</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Boa Vista do Tupim</p></td><td><p>290380</p></td></tr><tr><td><p>Canápolis</p></td><td><p>290610</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2</p></td></tr><tr><td></td><td></td></tr><tr><td><p>GOIÁS</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Rianápolis</p></td><td><p>521870</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td></tr><tr><td></td><td></td></tr><tr><td><p>MINAS GERAIS</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Gonçalves</p></td><td><p>312740</p></td></tr><tr><td><p>Perdigão</p></td><td><p>314970</p></td></tr><tr><td><p>Piraúba</p></td><td><p>315130</p></td></tr><tr><td><p>São Thomé das Letras</p></td><td><p>316520</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4</p></td></tr><tr><td></td><td></td></tr><tr><td><p>PARAÍBA</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Riacho dos Cavalos</p></td><td><p>251280</p></td></tr><tr><td><p>São José do Bonfim</p></td><td><p>251460</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2</p></td></tr><tr><td></td><td></td></tr><tr><td><p>RIO GRANDE DO SUL</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Porto Mauá</p></td><td><p>431505</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td></tr><tr><td></td><td></td></tr><tr><td><p>PARANÁ</p></td><td><p>Cód IBGE</p></td></tr><tr><td><p>Mandaguari</p></td><td><p>411420</p></td></tr><tr><td><p>Quinta do Sol</p></td><td><p>412110</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2</p></td></tr><tr><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>12</p></td></tr></table>
+| Anexo II - Municípios Desbloqueados quanto ao cadastro no CNES - monitoramento 25.06.2018 |  |
+| --- | --- |
+| BAHIA | Cód IBGE |
+| Boa Vista do Tupim | 290380 |
+| Canápolis | 290610 |
+| TOTAL | 2 |
+| GOIÁS | Cód IBGE |
+| Rianápolis | 521870 |
+| TOTAL | 1 |
+| MINAS GERAIS | Cód IBGE |
+| Gonçalves | 312740 |
+| Perdigão | 314970 |
+| Piraúba | 315130 |
+| São Thomé das Letras | 316520 |
+| TOTAL | 4 |
+| PARAÍBA | Cód IBGE |
+| Riacho dos Cavalos | 251280 |
+| São José do Bonfim | 251460 |
+| TOTAL | 2 |
+| RIO GRANDE DO SUL | Cód IBGE |
+| Porto Mauá | 431505 |
+| TOTAL | 1 |
+| PARANÁ | Cód IBGE |
+| Mandaguari | 411420 |
+| Quinta do Sol | 412110 |
+| TOTAL | 2 |
+| TOTAL | 12 |

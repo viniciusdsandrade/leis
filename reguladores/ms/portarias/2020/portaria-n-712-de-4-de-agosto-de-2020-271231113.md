@@ -39,7 +39,25 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 20 SP 26</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Braulio Ludovico Martins, nefrologista, CRM 100926;</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - membro: Bruno Piubelli Biluca, nefrologista, CRM 151041;</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - membro: Carlos Roberto Barros Rocha, urologista, CRM 124701;</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - membro: Mauro Miguel de Lima Sousa Barbosa, urologista, CRM 119604;</p></td></tr><tr><td rowspan="1" colspan="1"><p>V - membro: Sergio Felix Ximenes, urologista, CRM 76085;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VI - membro: Wilson Ferreira Aguiar, urologista, CRM 83638;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VII - membro: Marcus Vinicius Paiva Cavalcanti Moreira, nefrologista, CRM 136033;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VIII - membro: Patricia Maria Pereira de Albuquerque, nefrologista, CRM 93628;</p></td></tr><tr><td rowspan="1" colspan="1"><p>IX - membro: Liliana Braga Fonseca, nefrologista pediátrica, CRM 142991.</p></td></tr></table>
+Nº do SNT: 1 01 20 SP 26
+
+I - responsável técnico: Braulio Ludovico Martins, nefrologista, CRM 100926;
+
+II - membro: Bruno Piubelli Biluca, nefrologista, CRM 151041;
+
+III - membro: Carlos Roberto Barros Rocha, urologista, CRM 124701;
+
+IV - membro: Mauro Miguel de Lima Sousa Barbosa, urologista, CRM 119604;
+
+V - membro: Sergio Felix Ximenes, urologista, CRM 76085;
+
+VI - membro: Wilson Ferreira Aguiar, urologista, CRM 83638;
+
+VII - membro: Marcus Vinicius Paiva Cavalcanti Moreira, nefrologista, CRM 136033;
+
+VIII - membro: Patricia Maria Pereira de Albuquerque, nefrologista, CRM 93628;
+
+IX - membro: Liliana Braga Fonseca, nefrologista pediátrica, CRM 142991.
 
 **Art. 2º** A autorização concedida por meio desta Portaria - à equipe de saúde especializada - terá validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

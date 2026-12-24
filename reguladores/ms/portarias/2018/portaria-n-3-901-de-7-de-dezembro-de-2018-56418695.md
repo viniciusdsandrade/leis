@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>NUP SEI</p></td><td><p>Valor repassado anualmente</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>SP</p></td><td><p>Presidente Prudente</p></td><td><p>354140</p></td><td><p>9545328</p></td><td><p>Opção V</p></td><td><p>82.42</p></td><td><p>25000.132490/2018-71</p></td><td><p>R$ 2.100.000,00</p></td><td><p>Municipal</p></td><td><p>54758</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | CÓD | NUP SEI | Valor repassado anualmente | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Presidente Prudente | 354140 | 9545328 | Opção V | 82.42 | 25000.132490/2018-71 | R$ 2.100.000,00 | Municipal | 54758 |

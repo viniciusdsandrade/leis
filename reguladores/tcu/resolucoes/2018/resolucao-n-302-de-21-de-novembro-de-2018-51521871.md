@@ -39,4 +39,6 @@ Presidente do Tribunal
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Cargo</p></td><td><p>Área</p></td><td><p>Especialidade</p></td><td><p>Quantidade</p></td></tr><tr><td><p>Auditor Federal de Controle Externo</p></td><td><p>Apoio Técnico e Administrativo</p></td><td><p>Medicina</p></td><td><p>7</p></td></tr></table>
+| Cargo | Área | Especialidade | Quantidade |
+| --- | --- | --- | --- |
+| Auditor Federal de Controle Externo | Apoio Técnico e Administrativo | Medicina | 7 |

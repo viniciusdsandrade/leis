@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71952/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71952/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71952"
-sha256_texto: "c8d18a216021595b8560fe8329961f54f386fcc455ec91a68b871e8fde62f47e"
+sha256_texto: "b62f9b9cd83a48ce57a93f3403c42d27ad2161c2eff1cb2b4f852b9e7be1b241"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 10, de 29 de fevereiro de 2016
@@ -31,4 +31,14 @@ SÍLVIA MARIA PÁDOVA
 
 ## ANEXO I
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Termo  			de Guarda nº   			</p>  		</td>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF/CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>13150.7200321/2015-47</p>  		</td>  		<td>  			<p>0130100/SIANA000155/2015</p>  		</td>  		<td>  			<p>Adilson  			Aragan</p>  		</td>  		<td>  			<p>383.406.661-34</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>13150.7200321/2015-47</p>  		</td>  		<td>  			<p>0130100/SIANA000155/2015</p>  		</td>  		<td>  			<p>Ferro  			Velho do Xaropinho Ltda</p>  		</td>  		<td>  			<p>09182548/0001-74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>13150.7200321/2015-47</p>  		</td>  		<td>  			<p>0130100/SIANA000155/2015</p>  		</td>  		<td>  			<p>Lourenço  			Viana  Espirito Santo</p>  		</td>  		<td>  			<p>570.351.721-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04</p>  		</td>  		<td>  			<p>13150.7200321/2015-47</p>  		</td>  		<td>  			<p>0130100/SIANA000155/2015</p>  		</td>  		<td>  			<p>Nilo  			Batista Algarasaz</p>  		</td>  		<td>  			<p>706.374.961-75</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05</p>  		</td>  		<td>  			<p>13150.7200307/2015-43</p>  		</td>  		<td>  			<p>0130100/SIANA000143/2015</p>  		</td>  		<td>  			<p>Auto  			Socorro Guaporé Ltda EPP</p>  		</td>  		<td>  			<p>03601677/0001-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06</p>  		</td>  		<td>  			<p>13150.7200307/2015-43</p>  		</td>  		<td>  			<p>0130100/SIANA000143/2015</p>  		</td>  		<td>  			<p>Valdecir  			dos Reis Lima</p>  		</td>  		<td>  			<p>405.865.701-44</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07</p>  		</td>  		<td>  			<p>13150.7200306/2015-07</p>  		</td>  		<td>  			<p>0130100/SIANA000142/2015</p>  		</td>  		<td>  			<p>Auto  			Socorro Guaporé Ltda EPP</p>  		</td>  		<td>  			<p>03601677/0001-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08</p>  		</td>  		<td>  			<p>13150.7200306/2015-07</p>  		</td>  		<td>  			<p>0130100/SIANA000142/2015</p>  		</td>  		<td>  			<p>Mauro  			Gouveia de Moraes</p>  		</td>  		<td>  			<p>570.343.976-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09</p>  		</td>  		<td>  			<p>13150.7200306/2015-07</p>  		</td>  		<td>  			<p>0130100/SIANA000142/2015</p>  		</td>  		<td>  			<p>Valdecir  			dos Reis Lima</p>  		</td>  		<td>  			<p>405.865.701-44</p>  		</td>  	</tr>  </table>
+| Seq | Processo | Termo de Guarda nº | Interessado | CPF/CNPJ |
+| --- | --- | --- | --- | --- |
+| 01 | 13150.7200321/2015-47 | 0130100/SIANA000155/2015 | Adilson Aragan | 383.406.661-34 |
+| 02 | 13150.7200321/2015-47 | 0130100/SIANA000155/2015 | Ferro Velho do Xaropinho Ltda | 09182548/0001-74 |
+| 03 | 13150.7200321/2015-47 | 0130100/SIANA000155/2015 | Lourenço Viana Espirito Santo | 570.351.721-49 |
+| 04 | 13150.7200321/2015-47 | 0130100/SIANA000155/2015 | Nilo Batista Algarasaz | 706.374.961-75 |
+| 05 | 13150.7200307/2015-43 | 0130100/SIANA000143/2015 | Auto Socorro Guaporé Ltda EPP | 03601677/0001-73 |
+| 06 | 13150.7200307/2015-43 | 0130100/SIANA000143/2015 | Valdecir dos Reis Lima | 405.865.701-44 |
+| 07 | 13150.7200306/2015-07 | 0130100/SIANA000142/2015 | Auto Socorro Guaporé Ltda EPP | 03601677/0001-73 |
+| 08 | 13150.7200306/2015-07 | 0130100/SIANA000142/2015 | Mauro Gouveia de Moraes | 570.343.976-00 |
+| 09 | 13150.7200306/2015-07 | 0130100/SIANA000142/2015 | Valdecir dos Reis Lima | 405.865.701-44 |

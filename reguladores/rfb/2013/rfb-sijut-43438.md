@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43438/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43438/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43438"
-sha256_texto: "133de6b648d4fe7271b7a204702289cae5325f6d24f05aac60106050937403d3"
+sha256_texto: "c2aea9a9f771ccd6d385c2e2c6bc65b440ecd0fda2f0215d1c7b66c5f869a6c4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 104, de 28 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 840 (oitocentos e quarenta) selos de controle, para produto estrangeiro a ser selado no exterior, 9822-13, Tipo VINHO, Cor AMARELO, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p> Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>420</p>    </td>    <td>    <p>70</p>    </td>    <td>    <p>CINCO    TIERRAS </p>    </td>    <td>    <p>Vinho argentino, Malbec, em caixas com 6 garrafas de    750 ml, Safra 2011  - Alc. 14.2%.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 420 | 70 | CINCO TIERRAS | Vinho argentino, Malbec, em caixas com 6 garrafas de 750 ml, Safra 2011 - Alc. 14.2%. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

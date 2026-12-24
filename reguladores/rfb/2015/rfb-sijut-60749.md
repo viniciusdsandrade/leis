@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60749/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60749/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60749"
-sha256_texto: "248cef86539f48f83fa6e26e4367aa47c872ec40b1d21749c5fb7d9c519be662"
+sha256_texto: "0e2946f20291e16aeffa072ec6454bf39f98eeca60f6001e86daf9fe9ba35a3b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 4, de 2 de fevereiro de 2015
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Nulidade das empresas abaixo relacionadas, em razão de multiplicidade de inscrição:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>RAZÃO  				SOCIAL</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>08.189.322/0001-32</p>  			</td>  			<td>  				<p>OK  				SERVIÇOS E SOLUÇÕES DIGITAIS LTDA</p>  			</td>  			<td>  				<p>10580.010806/2006-80</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.627.418/0001-11</p>  			</td>  			<td>  				<p>MUDE  				SALVADOR – MOVIMENTO DE UNIDADE DEMOCRATICA DE SALVADOR</p>  			</td>  			<td>  				<p>10580.012277/2008-11</p>  			</td>  		</tr>  	</table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 08.189.322/0001-32 | OK SERVIÇOS E SOLUÇÕES DIGITAIS LTDA | 10580.010806/2006-80 |
+| 03.627.418/0001-11 | MUDE SALVADOR – MOVIMENTO DE UNIDADE DEMOCRATICA DE SALVADOR | 10580.012277/2008-11 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

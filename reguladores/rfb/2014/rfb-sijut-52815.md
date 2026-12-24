@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52815/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52815/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52815"
-sha256_texto: "64c0a7d0112f61efc9820d44d46fc893f1676cc319b6466c67cbfdde25720038"
+sha256_texto: "1634061fd1e05f9ad357bc1de6a26aa53e24fd9bcb8b3c8584736c98a893a591"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 2, de 22 de maio de 2014
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no us
 
 **Art. 1º.** INCLUIR no Registro de Despachantes Aduaneiros a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11077.720300/2014-45</p>    </td>    <td>    <p>ALVARO MUNARI ALMEIDA</p>    </td>    <td>    <p>762.168.960-91</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11077.720300/2014-45 | ALVARO MUNARI ALMEIDA | 762.168.960-91 |
 
 **Art. 2º.** CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>10A.02.193</p>    </td>    <td>    <p>ALVARO MUNARI ALMEIDA</p>    </td>    <td>    <p>762.168.960-91</p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.02.193 | ALVARO MUNARI ALMEIDA | 762.168.960-91 |
 
 **Art. 3º.** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

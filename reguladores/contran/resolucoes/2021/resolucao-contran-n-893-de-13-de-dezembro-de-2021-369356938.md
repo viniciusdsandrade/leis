@@ -111,4 +111,18 @@ Ministério das Relações Exteriores
 
 CRONOGRAMA PARA RENOVAÇÃO DAS CNH E ACC
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Data de vencimento</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Período de renovação</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março, abril e maio de 2020</p></td>      <td rowspan="1" colspan="1"><p>até dezembro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho, julho e agosto de 2020</p></td>      <td rowspan="1" colspan="1"><p>até janeiro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro, outubro, novembro e dezembro de 2020</p></td>      <td rowspan="1" colspan="1"><p>até fevereiro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro e fevereiro e março de 2021</p></td>      <td rowspan="1" colspan="1"><p>até março 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abril de 2021</p></td>      <td rowspan="1" colspan="1"><p>até abril 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio de 2021</p></td>      <td rowspan="1" colspan="1"><p>até maio 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho de 2021</p></td>      <td rowspan="1" colspan="1"><p>até junho 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julho de 2021</p></td>      <td rowspan="1" colspan="1"><p>até julho 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agosto de 2021</p></td>      <td rowspan="1" colspan="1"><p>até agosto 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até setembro 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outubro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até outubro 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até novembro 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro de 2021</p></td>      <td rowspan="1" colspan="1"><p>até dezembro 2022</p></td>     </tr>    </tbody>   </table>
+| **Data de vencimento** | **Período de renovação** |
+| --- | --- |
+| Março, abril e maio de 2020 | até dezembro de 2021 |
+| Junho, julho e agosto de 2020 | até janeiro de 2022 |
+| Setembro, outubro, novembro e dezembro de 2020 | até fevereiro de 2022 |
+| Janeiro e fevereiro e março de 2021 | até março 2022 |
+| Abril de 2021 | até abril 2022 |
+| Maio de 2021 | até maio 2022 |
+| Junho de 2021 | até junho 2022 |
+| Julho de 2021 | até julho 2022 |
+| Agosto de 2021 | até agosto 2022 |
+| Setembro de 2021 | até setembro 2022 |
+| Outubro de 2021 | até outubro 2022 |
+| Novembro de 2021 | até novembro 2022 |
+| Dezembro de 2021 | até dezembro 2022 |

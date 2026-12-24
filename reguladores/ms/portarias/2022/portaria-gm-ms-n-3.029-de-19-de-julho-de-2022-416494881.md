@@ -37,4 +37,9 @@ MARCELO ANTONIO CARTAXO QUEIROGA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>4318705</p></td>      <td rowspan="1" colspan="1"><p>São Leopoldo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>4320008</p></td>      <td rowspan="1" colspan="1"><p>Sapucaia do Sul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>4311304</p></td>      <td rowspan="1" colspan="1"><p>Lagoa Vermelha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>4316907</p></td>      <td rowspan="1" colspan="1"><p>Santa Maria</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| RS | 4318705 | São Leopoldo |
+| RS | 4320008 | Sapucaia do Sul |
+| RS | 4311304 | Lagoa Vermelha |
+| RS | 4316907 | Santa Maria |

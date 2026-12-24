@@ -21,6 +21,11 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 PRORROGAR por 02 (dois) anos, a validade do Concurso Público para provimento de vagas de cargos na Carreira de Magistério Superior, objeto do Edital n° 031 de 01/12/2020, publicado no DOU em 02/12/2020, na seguinte área de conhecimento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 384/2022</p></td>      <td rowspan="1" colspan="2"><p>Prorrogação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (inicial)</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (final)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FEFF</p></td>      <td rowspan="1" colspan="1"><p>Atividade Física, Esporte e Saúde</p></td>      <td rowspan="1" colspan="1"><p>07/03/2022 a 07/03/2024</p></td>      <td rowspan="1" colspan="1"><p>08/03/2024</p></td>      <td rowspan="1" colspan="1"><p>08/03/2026</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Unidade</td><td>Área de Conhecimento</td><td>Portaria nº 384/2022</td><td colspan="2">Prorrogação</td></tr>
+<tr><td></td><td></td><td></td><td>Prazo de validade (inicial)</td><td>Prazo de validade (final)</td></tr>
+<tr><td>FEFF</td><td>Atividade Física, Esporte e Saúde</td><td>07/03/2022 a 07/03/2024</td><td>08/03/2024</td><td>08/03/2026</td></tr>
+</table>
 
 SYLVIO MÁRIO PUGA FERREIRA

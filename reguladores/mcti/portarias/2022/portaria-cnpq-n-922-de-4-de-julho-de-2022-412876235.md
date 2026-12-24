@@ -23,7 +23,10 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material biológico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antoine Fouquet</p></td>      <td rowspan="1" colspan="1"><p>Francesa</p></td>      <td rowspan="1" colspan="1"><p>Centro Nacional Francês de Pesquisa Científica (CNRS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agustin Camacho Guerrero</p></td>      <td rowspan="1" colspan="1"><p>Espanhola</p></td>      <td rowspan="1" colspan="1"><p>Estación Biológica de Doñana (EBD-CSIC)</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Antoine Fouquet | Francesa | Centro Nacional Francês de Pesquisa Científica (CNRS) |
+| Agustin Camacho Guerrero | Espanhola | Estación Biológica de Doñana (EBD-CSIC) |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para a localidade dos municípios da região de Santa Isabel do Rio Negro e São Gabriel da Cachoeira; com autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO Nº 81845-1.
 

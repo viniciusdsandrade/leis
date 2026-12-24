@@ -23,7 +23,16 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam incluídos no Anexo III da Resolução da Câmara de Comércio Exterior nº 125, de 15 de dezembro de 2016, os produtos conforme descrições e alíquotas a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8471.60.52</p></td>      <td rowspan="1" colspan="1"><p>Teclados</p></td>      <td rowspan="1" colspan="1"><p>12BIT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 004 - Teclado alternativo e programável</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 005 - Teclado especial com possibilidade de reversão de função mouse/teclado</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 006 - Teclado ampliado</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8473.30.99</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>8BIT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 031 - Lâminas de adequação de teclado colmeias ou máscaras de teclado</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8523.51.10</p></td>      <td rowspan="1" colspan="1"><p>Cartões de memória (memory cards)</p></td>      <td rowspan="1" colspan="1"><p>2BIT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 008 - Softwares de teclado virtual com dispositivo de varredura - somente se apresentado em memory card</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | ALÍQUOTA |
+| --- | --- | --- |
+| 8471.60.52 | Teclados | 12BIT |
+|  | Ex 004 - Teclado alternativo e programável | 0 |
+|  | Ex 005 - Teclado especial com possibilidade de reversão de função mouse/teclado | 0 |
+|  | Ex 006 - Teclado ampliado | 0 |
+| 8473.30.99 | Outros | 8BIT |
+|  | Ex 031 - Lâminas de adequação de teclado colmeias ou máscaras de teclado | 0 |
+| 8523.51.10 | Cartões de memória (memory cards) | 2BIT |
+|  | Ex 008 - Softwares de teclado virtual com dispositivo de varredura - somente se apresentado em memory card | 0 |
 
 **Art. 2º** No Anexo I da Resolução da Câmara de Comércio Exterior nº 125, de 15 de dezembro de 2016, as alíquotas correspondentes aos códigos 8471.60.52, 8473.30.99 e 8523.51.10 passam a ser assinaladas com o sinal gráfico "§", enquanto vigorar a referida alteração tarifária.
 

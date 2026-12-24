@@ -33,7 +33,8 @@ C O N V Ê N I O
 
 I - o código 60 à Tabela de Modelos de Documentos Fiscais do subitem 3.3.1:
 
-<table><tbody><tr><td> <p>60</p> </td> <td> <p> Cupom Fiscal Eletrônico, CF-e- ECF, modelo 60 </p><p></p>  </td> </tr></tbody></table>
+| 60 | Cupom Fiscal Eletrônico, CF-e- ECF, modelo 60 |
+| --- | --- |
 
 **Cláusula segunda** Os dispositivos a seguir indicados do Manual de Orientação do Convênio ICMS 57/95 passam a vigorar com a seguinte redação:
 

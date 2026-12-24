@@ -45,4 +45,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>292120</p></td>      <td rowspan="1" colspan="1"><p>MIGUEL CALMON</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL PORTUGUES PADRE PAULO FELBER</p></td>      <td rowspan="1" colspan="1"><p>2498421</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>125214</p></td>      <td rowspan="1" colspan="1"><p>R$ 622.627,56</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | PROPOSTA SAIPS | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 292120 | MIGUEL CALMON | HOSPITAL PORTUGUES PADRE PAULO FELBER | 2498421 | ESTADUAL | 125214 | R$ 622.627,56 |

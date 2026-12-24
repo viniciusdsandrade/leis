@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56182/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56182/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56182"
-sha256_texto: "4598deaf28c94e4c6362b1d31fa9d3cb6bc5ec41bc123f214d359b81249e3706"
+sha256_texto: "ab363c730e20506bb1803133e7e505e882672b0246affbcfd9cc098b9eb190fb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 112, de 5 de setembro de 2014
@@ -25,7 +25,17 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações, nos exatos termos da Portaria MME nº 653, de 14 de dezembro de 2011, do Ministério das Minas e Energia, publicada no D.O.U de 15 de dezembro de 2011.
 
-<table>  		<col>  		<tr>  			<td>  				<p>EMPRESA:  				CONCRETIZAR CONSTRUTORA DE OBRAS LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				: 05.778.762/0001-37</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CEI:  				51.223.86983/77   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>NOME  				DO PROJETO: PCH Xavantina, relativo à construção  				de uma pequena central hidrelétrica nos termos da Portaria  				nº MME nº 653, de 14 de dezembro de 2011, de  				titularidade da empresa Xavantina Energética S.A., CNPJ  				08.988.322/0001-00, habilitada ao REIDI pelo Ato Declaratório  				Executivo da Delegacia da Receita Federal do Brasil em Joaçaba,  				nº 14, de 30 de março de 2012,publicado no DOU de 20  				de abril de 2012.   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PRAZO  				ESTIMADO DE EXECUÇÃO: término previsto para  				junho/2015, conforme cláusula 10 do Contrato de  				Construção, podendo ser prorrogado nas hipóteses  				do item “c” da mesma cláusula.   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>SETOR  				DE INFRAESTRUTURA: Geração de Energia Elétrica.</p>  			</td>  		</tr>  	</table>
+EMPRESA: CONCRETIZAR CONSTRUTORA DE OBRAS LTDA
+
+CNPJ : 05.778.762/0001-37
+
+CEI: 51.223.86983/77
+
+NOME DO PROJETO: PCH Xavantina, relativo à construção de uma pequena central hidrelétrica nos termos da Portaria nº MME nº 653, de 14 de dezembro de 2011, de titularidade da empresa Xavantina Energética S.A., CNPJ 08.988.322/0001-00, habilitada ao REIDI pelo Ato Declaratório Executivo da Delegacia da Receita Federal do Brasil em Joaçaba, nº 14, de 30 de março de 2012,publicado no DOU de 20 de abril de 2012.
+
+PRAZO ESTIMADO DE EXECUÇÃO: término previsto para junho/2015, conforme cláusula 10 do Contrato de Construção, podendo ser prorrogado nas hipóteses do item “c” da mesma cláusula.
+
+SETOR DE INFRAESTRUTURA: Geração de Energia Elétrica.
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

@@ -23,7 +23,9 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta de dados científicos estão autorizadas para a pesquisadora estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Beatrice Elizabeth Minogue Addis</p></td>      <td rowspan="1" colspan="1"><p>Britânica</p></td>      <td rowspan="1" colspan="1"><p>Washington University in St. Louis</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Beatrice Elizabeth Minogue Addis | Britânica | Washington University in St. Louis |
 
 **Art. 3º** As atividades de coleta com finalidade científica têm Aprovação do Conselho de Ética em Pesquisa (CEP) da Universidade Federal de Goiás - UFG, Parecer nº 6926751 e Ato de Anuência Prévia nº 32 do Conselho de Defesa Nacional (CDN) publicado no Diário Oficial da União em 15 de março de 2024, na Seção 1, página 6, para as seguintes localidades (UF - município - latitude/longitude):
 

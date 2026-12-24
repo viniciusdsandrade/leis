@@ -163,14 +163,40 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: José Roberto de Moraes</p></td><td><p>CPF: 007.481.418-47</p></td></tr><tr><td><p>Representante legal: Gabriel Luaces Fernandez</p></td><td><p>CPF: 012.979.739-17</p></td></tr><tr><td><p>Responsável técnico: Armando Correia de Barros</p></td><td><p>CPF: 702.040.351-47</p></td></tr><tr><td><p>Contador: Vagner Garcia Toneli</p></td><td><p>CPF: 040.786.629-94</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>48.615.460,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>10.020.900,00</p></td></tr><tr><td><p>Outros</p></td><td><p>241.480,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>58.877.840,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>44.499.280,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>9.668.020,00</p></td></tr><tr><td><p>Outros</p></td><td><p>232.960,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>54.400.260,00</p></td></tr><tr><td><p>Período de execução do projeto: De 29 de agosto de 2023 a 29 de dezembro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: José Roberto de Moraes | CPF: 007.481.418-47 |
+| Representante legal: Gabriel Luaces Fernandez | CPF: 012.979.739-17 |
+| Responsável técnico: Armando Correia de Barros | CPF: 702.040.351-47 |
+| Contador: Vagner Garcia Toneli | CPF: 040.786.629-94 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 48.615.460,00 |
+| Serviços | 10.020.900,00 |
+| Outros | 241.480,00 |
+| Total (1) | 58.877.840,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 44.499.280,00 |
+| Serviços | 9.668.020,00 |
+| Outros | 232.960,00 |
+| Total (2) | 54.400.260,00 |
+| Período de execução do projeto: De 29 de agosto de 2023 a 29 de dezembro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Complexo Tanque Novo Energias Renováveis S.A.</p></td><td><p>CNPJ</p><p>35.481.793/0001-92</p></td><td><p>Participação</p><p>100%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Complexo Tanque Novo Energias Renováveis S.A. | CNPJ<br>35.481.793/0001-92 | Participação<br>100% |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Aura Tanque Novo 03</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>762.331</p></td><td><p>8.501.890</p></td></tr><tr><td><p>2</p></td><td><p>762.471</p></td><td><p>8.501.624</p></td></tr><tr><td><p>3</p></td><td><p>762.615</p></td><td><p>8.501.360</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Aura Tanque Novo 03 |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 762.331 | 8.501.890 |
+| 2 | 762.471 | 8.501.624 |
+| 3 | 762.615 | 8.501.360 |
 
 Fuso/Datum: 23S/SIRGAS2000.

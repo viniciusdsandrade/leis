@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47209/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47209/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47209"
-sha256_texto: "55c9664b2781b5a0531482cc926044db2b84047025c6085e3cf4df1e7fc76c81"
+sha256_texto: "423338857d19b4beaee84633f610f3103be5d370cbba8119475a4f899f89f6d4"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/PPE nº 43, de 21 de outubro de 2013
@@ -25,7 +25,10 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM PRESIDENTE PRUDENTE/SP, tendo
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do artigo 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência por três meses consecutivos ou seis alternados, relativamente aos pagamentos das prestações do refis, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 1º de novembro de 2013, conforme despachos decisórios exarados nos processos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>59.118.232/0001-91 </p>    </td>    <td>    <p>ITAPUA DRACENA SERVIÇOS    ADMINISTRATIVOS LTDA. </p>    </td>    <td>    <p>14135.003824/2010-09 </p>    </td>   </tr>   <tr>    <td>    <p>56.551.278/0001-01 </p>    </td>    <td>    <p>LUIZ ADOLPHO PAVANELLI    PRESIDENTE PRUDENTE - ME </p>    </td>    <td>    <p>14135.000484/2013-07 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 59.118.232/0001-91 | ITAPUA DRACENA SERVIÇOS ADMINISTRATIVOS LTDA. | 14135.003824/2010-09 |
+| 56.551.278/0001-01 | LUIZ ADOLPHO PAVANELLI PRESIDENTE PRUDENTE - ME | 14135.000484/2013-07 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

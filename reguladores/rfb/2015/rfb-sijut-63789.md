@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63789/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63789/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63789"
-sha256_texto: "e1366e818114848dea51531600182bbb907324f446686558a13a9750c09512ea"
+sha256_texto: "31eb3d43a33a176de138b29450fb22bb88d14d508d1df5409691d7e22c0bac3b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 8, de 4 de maio de 2015
@@ -25,7 +25,9 @@ O Delegado-Adjunto da Receita Federal do Brasil em Santo Ângelo, no uso da atri
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SCHANA  			ELIAS</p>  		</td>  		<td>  			<p>002.037.400-33  			  			</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| SCHANA ELIAS | 002.037.400-33 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

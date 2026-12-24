@@ -29,4 +29,22 @@ ANTÔNIO AUGUSTO BRANDÃO DE ARAS
 
 59000 - CONSELHO NACIONAL DO MINISTÉRIO PÚBLICO CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2021 PESSOAL E ENCARGOS SOCIAIS / OUTRAS DESPESAS CORRENTES E DE CAPITAL
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="2"><p>DESEMBOLSO ACUMULADO DOS MESES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PESSOAL E ENCARGOS SOCIAIS</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS DESPESAS CORRENTES E CAPITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>4.720.000</p></td>      <td rowspan="1" colspan="1"><p>3.076.560</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FEVEREIRO</p></td>      <td rowspan="1" colspan="1"><p>10.297.413</p></td>      <td rowspan="1" colspan="1"><p>6.055.343</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARÇO</p></td>      <td rowspan="1" colspan="1"><p>14.704.700</p></td>      <td rowspan="1" colspan="1"><p>8.925.806</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ABRIL</p></td>      <td rowspan="1" colspan="1"><p>19.111.400</p></td>      <td rowspan="1" colspan="1"><p>11.866.406</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAIO</p></td>      <td rowspan="1" colspan="1"><p>23.179.474</p></td>      <td rowspan="1" colspan="1"><p>15.273.341</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JUNHO</p></td>      <td rowspan="1" colspan="1"><p>27.140.537</p></td>      <td rowspan="1" colspan="1"><p>18.680.276</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULHO</p></td>      <td rowspan="1" colspan="1"><p>31.101.600</p></td>      <td rowspan="1" colspan="1"><p>22.087.211</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AGOSTO</p></td>      <td rowspan="1" colspan="1"><p>35.062.663</p></td>      <td rowspan="1" colspan="1"><p>25.494.145</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>39.023.726</p></td>      <td rowspan="1" colspan="1"><p>28.901.079</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OUTUBRO</p></td>      <td rowspan="1" colspan="1"><p>42.984.789</p></td>      <td rowspan="1" colspan="1"><p>32.308.013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>51.157.154</p></td>      <td rowspan="1" colspan="1"><p>35.714.947</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEZEMBRO</p></td>      <td rowspan="1" colspan="1"><p>53.769.816</p></td>      <td rowspan="1" colspan="1"><p>38.497.233</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nota: Esta programação poderá sofrer alterações, em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação e recomposição de limitação de empenho e/ou créditos adicionais.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td></td><td>R$1,00</td></tr>
+<tr><td>MÊS</td><td colspan="2">DESEMBOLSO ACUMULADO DOS MESES</td></tr>
+<tr><td></td><td>PESSOAL E ENCARGOS SOCIAIS</td><td>OUTRAS DESPESAS CORRENTES E CAPITAL</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>JANEIRO</td><td>4.720.000</td><td>3.076.560</td></tr>
+<tr><td>FEVEREIRO</td><td>10.297.413</td><td>6.055.343</td></tr>
+<tr><td>MARÇO</td><td>14.704.700</td><td>8.925.806</td></tr>
+<tr><td>ABRIL</td><td>19.111.400</td><td>11.866.406</td></tr>
+<tr><td>MAIO</td><td>23.179.474</td><td>15.273.341</td></tr>
+<tr><td>JUNHO</td><td>27.140.537</td><td>18.680.276</td></tr>
+<tr><td>JULHO</td><td>31.101.600</td><td>22.087.211</td></tr>
+<tr><td>AGOSTO</td><td>35.062.663</td><td>25.494.145</td></tr>
+<tr><td>SETEMBRO</td><td>39.023.726</td><td>28.901.079</td></tr>
+<tr><td>OUTUBRO</td><td>42.984.789</td><td>32.308.013</td></tr>
+<tr><td>NOVEMBRO</td><td>51.157.154</td><td>35.714.947</td></tr>
+<tr><td>DEZEMBRO</td><td>53.769.816</td><td>38.497.233</td></tr>
+<tr><td colspan="3">Nota: Esta programação poderá sofrer alterações, em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação e recomposição de limitação de empenho e/ou créditos adicionais.</td></tr>
+</table>

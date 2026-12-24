@@ -29,7 +29,11 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>STEPHANIE THIESEN</p></td>      <td rowspan="1" colspan="1"><p>8,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>WILLIAM HIDEKI ITO</p></td>      <td rowspan="1" colspan="1"><p>8,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>GUSTAVO GARCIA OTTO</p></td>      <td rowspan="1" colspan="1"><p>7,92</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | STEPHANIE THIESEN | 8,99 |
+| 2º | WILLIAM HIDEKI ITO | 8,11 |
+| 3º | GUSTAVO GARCIA OTTO | 7,92 |
 
 Lista de Pessoas com Deficiência:
 

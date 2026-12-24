@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53309/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53309/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53309"
-sha256_texto: "c251a08a2499b372d125984f54375fb34b060926ad0415eb22c260a31d4e7cac"
+sha256_texto: "2635ca3db44308f60ade984e6b89d2cb1e270eb9f57c847c5ea2601c85af3978"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCS nº 13, de 13 de junho de 2014
@@ -33,4 +33,8 @@ LUIZ GONZAGA VENTURA LEITE JÚNIOR
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.729.469/0001-04</p>  		</td>  		<td>  			<p>MARCA  			BELOTO - VINHO TINTO DE MESA SUAVE</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.729.469/0001-04</p>  		</td>  		<td>  			<p>MARCA  			BELOTO - VINHO TINTO DE MESA SUAVE</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.730.137/0001-31</p>  		</td>  		<td>  			<p>BLACK  			OLD ALBA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 16.729.469/0001-04 | MARCA BELOTO - VINHO TINTO DE MESA SUAVE | De 181ml até 375ml | 2204.21.00 | A |
+| 16.729.469/0001-04 | MARCA BELOTO - VINHO TINTO DE MESA SUAVE | De 181ml até 375ml | 2204.21.00 | A |
+| 16.730.137/0001-31 | BLACK OLD ALBA | De 671ml até 1000ml | 2208.90.00 | I |

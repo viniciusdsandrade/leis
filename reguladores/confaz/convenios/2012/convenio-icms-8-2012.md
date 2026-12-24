@@ -29,7 +29,9 @@ C O N V Ê N I O
 
 **Cláusula primeira** Os itens III e VIII do Anexo do Convênio ICMS 74/94 , de 30 de junho de 1994, passam a vigorar com a seguinte redação:
 
-<table><tbody><tr><td> <p> III </p> </td> <td> <p> Massas, pastas, ceras, encáusticas, líquidos, preparações e outros para dar brilho, limpeza, polimento ou conservação </p> </td> <td> <p> 3404, 3405.20, 3405.30, 3405.90, 3905, 3907, 3910, 2710 </p> </td> </tr><tr><td> <p> VIII </p> </td> <td> <p> Preparações iniciadoras ou aceleradoras de reação, preparações catalísticas, aglutinantes, aditivos, agentes de cura para aplicação em tintas, vernizes, bases, cimentos, concretos, rebocos e argamassas </p> </td> <td> <p> 3208, 3815, 3824, 3909 e 3911 </p> </td> </tr></tbody></table>
+| III | Massas, pastas, ceras, encáusticas, líquidos, preparações e outros para dar brilho, limpeza, polimento ou conservação | 3404, 3405.20, 3405.30, 3405.90, 3905, 3907, 3910, 2710 |
+| --- | --- | --- |
+| VIII | Preparações iniciadoras ou aceleradoras de reação, preparações catalísticas, aglutinantes, aditivos, agentes de cura para aplicação em tintas, vernizes, bases, cimentos, concretos, rebocos e argamassas | 3208, 3815, 3824, 3909 e 3911 |
 
 **Cláusula segunda** Este convênio entra em vigor na data de sua publicação no Diário Oficial da União produzindo efeitos a partir do dia 1º de julho de 2012.
 

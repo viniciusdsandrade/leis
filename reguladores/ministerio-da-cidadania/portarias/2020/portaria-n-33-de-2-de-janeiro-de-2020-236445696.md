@@ -29,4 +29,7 @@ MARCELO TERRA CAMARGO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>10 2776</p></td><td><p>Plano Anual Instituto de Arte Contemporânea - 2012</p></td><td><p>Instituto de Arte Contemporânea</p></td><td><p>realizar as atividades culturais do Instituto de Arte Contemporânea - IAC durante o segundo semestre de 2010.</p></td><td><p>R$ 600.000,00</p></td></tr><tr><td><p>11 14619</p></td><td><p>Circuito das Frutas</p></td><td><p>Raiz Produtora de Video e Eventos Culturais</p></td><td><p>Documentário de 20 minutos sobre o Circuito das Frutas, um polo formado por dez municípios no interior de São Paulo.</p></td><td><p>R$ 47.200,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 10 2776 | Plano Anual Instituto de Arte Contemporânea - 2012 | Instituto de Arte Contemporânea | realizar as atividades culturais do Instituto de Arte Contemporânea - IAC durante o segundo semestre de 2010. | R$ 600.000,00 |
+| 11 14619 | Circuito das Frutas | Raiz Produtora de Video e Eventos Culturais | Documentário de 20 minutos sobre o Circuito das Frutas, um polo formado por dez municípios no interior de São Paulo. | R$ 47.200,00 |

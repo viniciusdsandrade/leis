@@ -27,4 +27,14 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENAN CORDEIRO GUEDES</p></td>      <td rowspan="1" colspan="1"><p>20078</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUÍS EDUARDO ALGERI</p></td>      <td rowspan="1" colspan="1"><p>19722</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LOREANE ROSA DA ROSA</p></td>      <td rowspan="1" colspan="1"><p>16073</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIEL BORTOLOTTO PETERS</p></td>      <td rowspan="1" colspan="1"><p>14783</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ERNESTO CALIXTO DE QUADROS</p></td>      <td rowspan="1" colspan="1"><p>19494</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VANUSA DOS SANTOS RAMOS</p></td>      <td rowspan="1" colspan="1"><p>18160</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NATÁLIE RODRIGUES MARTINS</p></td>      <td rowspan="1" colspan="1"><p>19920</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GUILHERME RECH</p></td>      <td rowspan="1" colspan="1"><p>18265</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAROLINA SLEUTJES MACHADO</p></td>      <td rowspan="1" colspan="1"><p>18571</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| RENAN CORDEIRO GUEDES | 20078 | RS |
+| LUÍS EDUARDO ALGERI | 19722 | RS |
+| LOREANE ROSA DA ROSA | 16073 | RS |
+| GABRIEL BORTOLOTTO PETERS | 14783 | RS |
+| ERNESTO CALIXTO DE QUADROS | 19494 | RS |
+| VANUSA DOS SANTOS RAMOS | 18160 | RS |
+| NATÁLIE RODRIGUES MARTINS | 19920 | RS |
+| GUILHERME RECH | 18265 | RS |
+| CAROLINA SLEUTJES MACHADO | 18571 | RS |

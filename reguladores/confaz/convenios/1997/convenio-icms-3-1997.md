@@ -165,17 +165,36 @@ Inscrição Estadual:
 
 Estado: xxxxxxx
 
-<table><tr><td>        </td>   <td>            <p>     BC da Substituição    </p>   </td>   <td>            <p>     Alíquota    </p>   </td>   <td>            <p>     Valor Retido    </p>   </td>   <td>            <p>     Total    </p>   </td>  </tr><tr><td>            <p>     Vendas a consumidores    </p>   </td>   <td>            <p>     999,99 (valor da oper.)    </p>   </td>   <td>            <p>     %    </p>   </td>   <td>            <p>     99,99    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     Vendas a contribuintes    </p>   </td>   <td>            <p>     999,99 (valor do fornec.)    </p>   </td>   <td>            <p>     %    </p>   </td>   <td>            <p>     99,99    </p>   </td>   <td>        </td>  </tr><tr><td colspan="4">            <p>     Valor a ser repassado para o Estado xxxxxxx    </p>   </td>   <td>            <p>     999,99    </p>   </td>  </tr><tr><td colspan="5">            <p>     (de acordo com os documentos fiscais lançados no Livro Reg. de Saídas nº .....Fl.000)    </p>   </td>  </tr></table>
+<table>
+<tr><td></td><td>BC da Substituição</td><td>Alíquota</td><td>Valor Retido</td><td>Total</td></tr>
+<tr><td>Vendas a consumidores</td><td>999,99 (valor da oper.)</td><td>%</td><td>99,99</td><td></td></tr>
+<tr><td>Vendas a contribuintes</td><td>999,99 (valor do fornec.)</td><td>%</td><td>99,99</td><td></td></tr>
+<tr><td colspan="4">Valor a ser repassado para o Estado xxxxxxx</td><td>999,99</td></tr>
+<tr><td colspan="5">(de acordo com os documentos fiscais lançados no Livro Reg. de Saídas nº .....Fl.000)</td></tr>
+</table>
 
 Estado: yyyyyyy
 
-<table><tr><td>        </td>   <td>            <p>     BC da Substituição    </p>   </td>   <td>            <p>     Alíquota    </p>   </td>   <td>            <p>     Valor retido    </p>   </td>   <td>            <p>     Total    </p>   </td>  </tr><tr><td>            <p>     Vendas a Consumidores    </p>   </td>   <td>            <p>     999,99 (valor da oper.)    </p>   </td>   <td>            <p>     %    </p>   </td>   <td>            <p>     99,99    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     Vendas a contribuintes    </p>   </td>   <td>            <p>     999,99 (valor do fornec.)    </p>   </td>   <td>            <p>     %    </p>   </td>   <td>            <p>     99,99    </p>   </td>   <td>        </td>  </tr><tr><td colspan="4">            <p>     Valor a ser repassado para o Estado xxxxxxx    </p>   </td>   <td>            <p>     999,99    </p>   </td>  </tr><tr><td colspan="5">            <p>     (de acordo com os documentos fiscais lançados no Livro Reg. de Saídas nº .....Fl.000)    </p>   </td>  </tr></table>
+<table>
+<tr><td></td><td>BC da Substituição</td><td>Alíquota</td><td>Valor retido</td><td>Total</td></tr>
+<tr><td>Vendas a Consumidores</td><td>999,99 (valor da oper.)</td><td>%</td><td>99,99</td><td></td></tr>
+<tr><td>Vendas a contribuintes</td><td>999,99 (valor do fornec.)</td><td>%</td><td>99,99</td><td></td></tr>
+<tr><td colspan="4">Valor a ser repassado para o Estado xxxxxxx</td><td>999,99</td></tr>
+<tr><td colspan="5">(de acordo com os documentos fiscais lançados no Livro Reg. de Saídas nº .....Fl.000)</td></tr>
+</table>
 
-<table><tr><td>            <p>     Valor total a ser repassado para outros Estados           Þ          999,99 (1)    </p>   </td>  </tr></table>
+Valor total a ser repassado para outros Estados Þ 999,99 (1)
 
 2\. Dedução do Estado remetente
 
-<table><tr><td>        </td>   <td>            <p>     qtde vendida (3)    </p>   </td>   <td>            <p>     Valor aquisição (4)    </p>   </td>   <td>            <p>     BC Substituição (3 x 4 + 2   5)    </p>   </td>   <td>            <p>     Valor retido (6)    </p>   </td>  </tr><tr><td>            <p>     1. Mercadoria xxxx    </p>   </td>   <td>            <p>     000    </p>   </td>   <td>            <p>     999,99    </p>   </td>   <td>            <p>     999,99    </p>   </td>   <td>            <p>     99,99    </p>   </td>  </tr><tr><td>            <p>     Alíquota           =          %    (1)    </p>   </td>   <td>            <p>     Margem           =          %   (2)    </p>   </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     2. Mercadoria xxxx    </p>   </td>   <td>            <p>     0000    </p>   </td>   <td>            <p>     999,99    </p>   </td>   <td>            <p>     999,99    </p>   </td>   <td>            <p>     99,99    </p>   </td>  </tr><tr><td>            <p>     Alíquota           =          %    (1)    </p>   </td>   <td>            <p>     Margem           =          %   (2)    </p>   </td>   <td>        </td>   <td>        </td>   <td>        </td>  </tr><tr><td colspan="5">            <p>     Valor total a ser deduzido deste Estado           Þ          999,99 (2)    </p>    <p>     (de acordo com os docs. fiscais de aquisição lançados no Livro Reg. de Entradas nº ..... F. 000)    </p>   </td>  </tr></table>
+<table>
+<tr><td></td><td>qtde vendida (3)</td><td>Valor aquisição (4)</td><td>BC Substituição (3 x 4 + 2 5)</td><td>Valor retido (6)</td></tr>
+<tr><td>1. Mercadoria xxxx</td><td>000</td><td>999,99</td><td>999,99</td><td>99,99</td></tr>
+<tr><td>Alíquota = % (1)</td><td>Margem = % (2)</td><td></td><td></td><td></td></tr>
+<tr><td>2. Mercadoria xxxx</td><td>0000</td><td>999,99</td><td>999,99</td><td>99,99</td></tr>
+<tr><td>Alíquota = % (1)</td><td>Margem = % (2)</td><td></td><td></td><td></td></tr>
+<tr><td colspan="5">Valor total a ser deduzido deste Estado Þ 999,99 (2)<br>(de acordo com os docs. fiscais de aquisição lançados no Livro Reg. de Entradas nº ..... F. 000)</td></tr>
+</table>
 
 3\. Complemento/Ressarcimento
 

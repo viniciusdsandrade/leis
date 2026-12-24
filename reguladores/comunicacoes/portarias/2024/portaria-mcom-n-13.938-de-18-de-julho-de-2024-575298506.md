@@ -35,4 +35,7 @@ JUSCELINO FILHO
 
 RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Reuso de Canal</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>MALLET</p></td>      <td rowspan="1" colspan="1"><p>36 (trinta e seis)</p></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>Petição (11530942)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOÃO DO TRIUNFO</p></td>      <td rowspan="1" colspan="1"><p>38 (trinta e oito)</p></td>      <td rowspan="1" colspan="1"><p>Não</p></td>      <td rowspan="1" colspan="1"><p>Petição (11530942)</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Reuso de Canal | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| PR | MALLET | 36 (trinta e seis) | Não | Petição (11530942) |
+| PR | SÃO JOÃO DO TRIUNFO | 38 (trinta e oito) | Não | Petição (11530942) |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56084/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56084/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56084"
-sha256_texto: "a1b68c85a71f2578bfeab241f2f7d7a6abc9bb79caf3735e002f9050e302422e"
+sha256_texto: "0dff19e8d226a8829bb383ccf3be8030f65d66527d95542f57b9aa3dfd9d64fa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 68, de 8 de setembro de 2014
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NITERÓI, no uso da competência que 
 
 **Art. 1°** Incluir no Registro de Ajudantes de Despachante Aduaneiro, as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VANESSA  			DA SILVA MELO</p>  		</td>  		<td>  			<p>117.561.587-03</p>  		</td>  		<td>  			<p>10730.722273/2014-21</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GUSTAVO  			DE ALMEIDA MUNIZ COUTINHO</p>  		</td>  		<td>  			<p>122.040.327-00</p>  		</td>  		<td>  			<p>10730.720382/2014-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>KEILA  			SUZANE DE OLIVEIRA LINS</p>  		</td>  		<td>  			<p>055.326.627-62</p>  		</td>  		<td>  			<p>10074.721441/2014-42</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MAURO  			SERGIO COLASSE SILVA</p>  		</td>  		<td>  			<p>004.839.067-43</p>  		</td>  		<td>  			<p>10730.722025/2014-81</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CREMILDO  			CANDIDO DA SILVA</p>  		</td>  		<td>  			<p>004.938.097-40</p>  		</td>  		<td>  			<p>10074.721517/2014-30</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| VANESSA DA SILVA MELO | 117.561.587-03 | 10730.722273/2014-21 |
+| GUSTAVO DE ALMEIDA MUNIZ COUTINHO | 122.040.327-00 | 10730.720382/2014-12 |
+| KEILA SUZANE DE OLIVEIRA LINS | 055.326.627-62 | 10074.721441/2014-42 |
+| MAURO SERGIO COLASSE SILVA | 004.839.067-43 | 10730.722025/2014-81 |
+| CREMILDO CANDIDO DA SILVA | 004.938.097-40 | 10074.721517/2014-30 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

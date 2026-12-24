@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Estado de São Paulo na Proposta 
 
 **Art. 1º** Ficam habilitados leitos da Unidade de Terapia Intensiva (UTI) Adulto, Tipo II, do estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO LEITOS NOVOS (R$ ANO)</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>MOGI DAS CRUZES</p></td><td><p>CENTRO ESP. EM REABILITAÇÃO DR. ARNALDO PEZZUTI CAVALCANTI</p></td><td><p>2084236</p></td><td><p>ESTADUAL</p></td><td><p>100226</p></td><td><p>UTI ADULTO TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>8</p></td><td><p>8</p></td><td><p>1.118.289,92</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO LEITOS NOVOS (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | MOGI DAS CRUZES | CENTRO ESP. EM REABILITAÇÃO DR. ARNALDO PEZZUTI CAVALCANTI | 2084236 | ESTADUAL | 100226 | UTI ADULTO TIPO II | 26.01 - UTI II ADULTO | 8 | 8 | 1.118.289,92 |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde - SAES/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

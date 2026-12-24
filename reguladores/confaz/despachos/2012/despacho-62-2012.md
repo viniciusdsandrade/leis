@@ -27,14 +27,21 @@ baixado_em: 2026-11-28
 
 **1.Escola Politécnica de Minas Gerais –POLIMIG**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           RJ Consultores e  Informática Ltda                </p><p></p>            </td>   <td>    <p>           00.073.778/0001-20                </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL1302012, nome:                SRVP                , versão:                7.0.9                , código MD-5:                5d812a6391cc3522a4b429f1477833cd *srvp_pv                </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      FVP  Informática Ltda      </strong></p><p></p>            </td>   <td>    <p>           05.464.669/0001-58      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL1352012, nome:                WTM                ,  versão:                2.0                , código MD-5: E96D04B6071B3FD20595C2AC41DD872F  *PDV2      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RJ Consultores e Informática Ltda | 00.073.778/0001-20 | Laudo de Análise Funcional de PAF-ECF número POL1302012, nome: SRVP , versão: 7.0.9 , código MD-5: 5d812a6391cc3522a4b429f1477833cd \*srvp\_pv |
+| **FVP Informática Ltda** | 05.464.669/0001-58 | Laudo de Análise Funcional de PAF-ECF número POL1352012, nome: WTM , versão: 2.0 , código MD-5: E96D04B6071B3FD20595C2AC41DD872F \*PDV2 |
 
 2\. Universidade Católica Dom Bosco – UDB
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>                  </p><p></p>             <p>           Q-Soft Brasil  Tecnologias da Informação Ltda      </p><p></p>             <p>                  </p><p></p>             <p>                 </p><p></p>            </td>   <td>    <p>           12.444.052/001-36      </p><p></p>            </td>   <td>    <p>           Laudo de Análise Funcional de PAF-ECF número  UDB0072012, nome: PAF-ECF QVET, versão: 1.0, código MD-5: A606125E8957FD16F9D68C422A028ECD                </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Q-Soft Brasil Tecnologias da Informação Ltda | 12.444.052/001-36 | Laudo de Análise Funcional de PAF-ECF número UDB0072012, nome: PAF-ECF QVET, versão: 1.0, código MD-5: A606125E8957FD16F9D68C422A028ECD |
 
 3\. CentroUniversitário Filadélfia – UniFil
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES  DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Emilia Yoshiko Takakura  Omori Computadores ME      </p><p></p>            </td>   <td>    <p>     <strong>      67.049.932/0001-08      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de  Análise Funcional de PAF-ECF número IFL017     </strong>     <strong>      2012     </strong>     <strong>      , nome:     </strong>           Posto Forte          <strong>      versão:     </strong>           2.2          <strong>      , código MD-5:     </strong>           ff989e68246accec1b2c8e705ad2948b                                                                                                                                                                                                                                                                                                                                                           </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Emilia Yoshiko Takakura Omori Computadores ME | **67.049.932/0001-08** | **Laudo de Análise Funcional de PAF-ECF número IFL017 2012 , nome:** Posto Forte **versão:** 2.2 **, código MD-5:** ff989e68246accec1b2c8e705ad2948b |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

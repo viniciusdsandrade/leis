@@ -53,6 +53,12 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota interna ou 
 
 ANEXO ÚNICO
 
-<table><tr><td>      <p>       Item      </p>     </td>     <td>      <p>       Código NCM/SH      </p>     </td>     <td>      <p>       Descrição      </p>     </td>    </tr><tr><td>      <p>       1      </p>     </td>     <td>      <p>       8712.00      </p>     </td>     <td>      <p>       Bicicletas e outros ciclos (incluídos os    triciclos) sem motor.      </p>     </td>    </tr><tr><td>      <p>       2      </p>     </td>     <td>      <p>       4011.50.00      </p>     </td>     <td>      <p>       Pneus novos de borracha dos tipos utilizados em    bicicletas      </p>     </td>    </tr><tr><td>      <p>       3      </p>     </td>     <td>      <p>       4013.20.00      </p>     </td>     <td>      <p>       Câmaras de ar de borracha novas dos tipos utilizados    em bicicletas      </p>     </td>    </tr><tr><td>      <p>       4      </p>     </td>     <td>      <p>       8512.10.00      </p>     </td>     <td>      <p>       Aparelhos de iluminação ou de sinalização visual    dos tipos utilizados em bicicletas      </p>     </td>    </tr><tr><td>      <p>       5      </p>     </td>     <td>      <p>       8714.9      </p>     </td>     <td>      <p>       Partes e acessórios das bicicletas      </p>     </td>    </tr></table>
+| Item | Código NCM/SH | Descrição |
+| --- | --- | --- |
+| 1 | 8712.00 | Bicicletas e outros ciclos (incluídos os triciclos) sem motor. |
+| 2 | 4011.50.00 | Pneus novos de borracha dos tipos utilizados em bicicletas |
+| 3 | 4013.20.00 | Câmaras de ar de borracha novas dos tipos utilizados em bicicletas |
+| 4 | 8512.10.00 | Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas |
+| 5 | 8714.9 | Partes e acessórios das bicicletas |
 
 **Cláusula quinta** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de outubro de 2012.

@@ -31,4 +31,47 @@ JOSÉ ANGELO MAZZILLO JÚNIOR
 
 (Safra 2018/2019)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td></tr><tr><td><p>AL</p></td><td><p>Belo Monte</p></td><td><p>2700904</p></td></tr><tr><td><p>AL</p></td><td><p>Delmiro Gouveia</p></td><td><p>2702405</p></td></tr><tr><td><p>AL</p></td><td><p>Estrela de Alagoas</p></td><td><p>2702553</p></td></tr><tr><td><p>AL</p></td><td><p>Maravilha</p></td><td><p>2704609</p></td></tr><tr><td><p>AL</p></td><td><p>Piranhas</p></td><td><p>2707107</p></td></tr><tr><td><p>AL</p></td><td><p>Santana do Ipanema</p></td><td><p>2708006</p></td></tr><tr><td><p>AL</p></td><td><p>Senador Rui Palmeira</p></td><td><p>2708956</p></td></tr><tr><td><p>MG</p></td><td><p>Miravânia</p></td><td><p>3142254</p></td></tr><tr><td><p>PB</p></td><td><p>Aroeiras</p></td><td><p>2501302</p></td></tr><tr><td><p>PB</p></td><td><p>Barra de Santa Rosa</p></td><td><p>2501609</p></td></tr><tr><td><p>PB</p></td><td><p>Boa Vista</p></td><td><p>2502151</p></td></tr><tr><td><p>PB</p></td><td><p>Cacimba de Dentro</p></td><td><p>2503506</p></td></tr><tr><td><p>PB</p></td><td><p>Casserengue</p></td><td><p>2504157</p></td></tr><tr><td><p>PB</p></td><td><p>Esperança</p></td><td><p>2506004</p></td></tr><tr><td><p>PB</p></td><td><p>Juarez Távora</p></td><td><p>2507606</p></td></tr><tr><td><p>PB</p></td><td><p>Natuba</p></td><td><p>2509909</p></td></tr><tr><td><p>PB</p></td><td><p>Pocinhos</p></td><td><p>2512002</p></td></tr><tr><td><p>PE</p></td><td><p>Betânia</p></td><td><p>2601805</p></td></tr><tr><td><p>PE</p></td><td><p>Cabrobó</p></td><td><p>2603009</p></td></tr><tr><td><p>PE</p></td><td><p>Custódia</p></td><td><p>2605103</p></td></tr><tr><td><p>PE</p></td><td><p>Floresta</p></td><td><p>2605707</p></td></tr><tr><td><p>PE</p></td><td><p>Ibimirim</p></td><td><p>2606606</p></td></tr><tr><td><p>PE</p></td><td><p>Itacuruba</p></td><td><p>2607406</p></td></tr><tr><td><p>PE</p></td><td><p>Jatobá</p></td><td><p>2608057</p></td></tr><tr><td><p>PE</p></td><td><p>Lagoa Grande</p></td><td><p>2608750</p></td></tr><tr><td><p>PE</p></td><td><p>Petrolina</p></td><td><p>2611101</p></td></tr><tr><td><p>PE</p></td><td><p>Salgueiro</p></td><td><p>2612208</p></td></tr><tr><td><p>PE</p></td><td><p>Santa Maria da Boa Vista</p></td><td><p>2612604</p></td></tr><tr><td><p>PE</p></td><td><p>Verdejante</p></td><td><p>2616100</p></td></tr><tr><td><p>PE</p></td><td><p>Alagoinha</p></td><td><p>2600609</p></td></tr><tr><td><p>PE</p></td><td><p>Arcoverde</p></td><td><p>2601201</p></td></tr><tr><td><p>PE</p></td><td><p>Brejo da Madre de Deus</p></td><td><p>2602605</p></td></tr><tr><td><p>PE</p></td><td><p>Casinhas</p></td><td><p>2604155</p></td></tr><tr><td><p>PE</p></td><td><p>Gravatá</p></td><td><p>2606408</p></td></tr><tr><td><p>PE</p></td><td><p>Iati</p></td><td><p>2606507</p></td></tr><tr><td><p>PE</p></td><td><p>Pesqueira</p></td><td><p>2610905</p></td></tr><tr><td><p>PE</p></td><td><p>Sanharó</p></td><td><p>2612406</p></td></tr><tr><td><p>PE</p></td><td><p>Santa Cruz do Capibaribe</p></td><td><p>2612505</p></td></tr><tr><td><p>PE</p></td><td><p>Santa Maria do Cambucá</p></td><td><p>2612703</p></td></tr><tr><td><p>PE</p></td><td><p>Surubim</p></td><td><p>2614501</p></td></tr><tr><td><p>PE</p></td><td><p>Taquaritinga do Norte</p></td><td><p>2615003</p></td></tr><tr><td><p>SE</p></td><td><p>Porto da Folha</p></td><td><p>2805604</p></td></tr></table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| AL | Belo Monte | 2700904 |
+| AL | Delmiro Gouveia | 2702405 |
+| AL | Estrela de Alagoas | 2702553 |
+| AL | Maravilha | 2704609 |
+| AL | Piranhas | 2707107 |
+| AL | Santana do Ipanema | 2708006 |
+| AL | Senador Rui Palmeira | 2708956 |
+| MG | Miravânia | 3142254 |
+| PB | Aroeiras | 2501302 |
+| PB | Barra de Santa Rosa | 2501609 |
+| PB | Boa Vista | 2502151 |
+| PB | Cacimba de Dentro | 2503506 |
+| PB | Casserengue | 2504157 |
+| PB | Esperança | 2506004 |
+| PB | Juarez Távora | 2507606 |
+| PB | Natuba | 2509909 |
+| PB | Pocinhos | 2512002 |
+| PE | Betânia | 2601805 |
+| PE | Cabrobó | 2603009 |
+| PE | Custódia | 2605103 |
+| PE | Floresta | 2605707 |
+| PE | Ibimirim | 2606606 |
+| PE | Itacuruba | 2607406 |
+| PE | Jatobá | 2608057 |
+| PE | Lagoa Grande | 2608750 |
+| PE | Petrolina | 2611101 |
+| PE | Salgueiro | 2612208 |
+| PE | Santa Maria da Boa Vista | 2612604 |
+| PE | Verdejante | 2616100 |
+| PE | Alagoinha | 2600609 |
+| PE | Arcoverde | 2601201 |
+| PE | Brejo da Madre de Deus | 2602605 |
+| PE | Casinhas | 2604155 |
+| PE | Gravatá | 2606408 |
+| PE | Iati | 2606507 |
+| PE | Pesqueira | 2610905 |
+| PE | Sanharó | 2612406 |
+| PE | Santa Cruz do Capibaribe | 2612505 |
+| PE | Santa Maria do Cambucá | 2612703 |
+| PE | Surubim | 2614501 |
+| PE | Taquaritinga do Norte | 2615003 |
+| SE | Porto da Folha | 2805604 |

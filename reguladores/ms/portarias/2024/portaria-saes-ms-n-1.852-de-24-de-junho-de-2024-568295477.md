@@ -35,7 +35,9 @@ Considerando a manifestação favorável da respectiva Secretaria Estadual de Sa
 
 1º Fica substituído o responsável técnico da equipe de transplante autorizada pelo art. 9º da Portaria SAES/MS nº 379, de 28 de abril de 2023, publicada no Diário Oficial da União nº 84, de 4 de maio de 2023, Seção 1, páginas 67 a 69, pelo que se segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 03 GO 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Luís Gustavo Ferreira dos Santos, ortopedista e traumatologista, CRM 11492-GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 03 GO 04
+
+I - responsável técnico: Luís Gustavo Ferreira dos Santos, ortopedista e traumatologista, CRM 11492-GO.
 
 **Parágrafo único.** Flávio Dorcilo Rabelo, ortopedista e traumatologista, CRM 1888-GO, será excluído da referida equipe de transplante.
 

@@ -55,4 +55,9 @@ MARCELO ANTONIO CARTAXO QUEIROGA LOPES
 
 Entes habilitados a receberem recursos federais destinados à execução de obras Fundo a Fundo de construção.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR PARLAMENTAR (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>NATAL</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE</p></td>      <td rowspan="1" colspan="1"><p>19376335000121011</p></td>      <td rowspan="1" colspan="1"><p>42020002</p></td>      <td rowspan="1" colspan="1"><p>1.399.994,00</p></td>      <td rowspan="1" colspan="1"><p>1.399.994,00</p></td>      <td rowspan="1" colspan="1"><p>10302501885351262</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTAS</p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>1.399.994,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR PARLAMENTAR (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>RN</td><td>NATAL</td><td>FUNDO MUNICIPAL DE SAUDE</td><td>19376335000121011</td><td>42020002</td><td>1.399.994,00</td><td>1.399.994,00</td><td>10302501885351262</td></tr>
+<tr><td colspan="3">TOTAL</td><td>1 PROPOSTAS</td><td colspan="2"></td><td>1.399.994,00</td><td></td></tr>
+</table>

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55613/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55613/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55613"
-sha256_texto: "0f7db765f6dfadf54aad955fec07a81ffbb16f6515703dc7785b6867d43675d3"
+sha256_texto: "878cbe189abaea5c2eada22757a3452d35aab1a6395dde3d2665c86c82ce4ea3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/PPA nº 10, de 28 de agosto de 2014
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM PONTA PORÃ/MS, no uso das atri
 
 **Art. 1º** - Autorizar os procedimentos diferenciados aplicados à admissão temporária na hipótese prevista no inciso I, do caput do art. 2º da Instrução Normativa RFB 1361/13, quando o local da primeira entrada dos bens no País for o município de Ponta Porã/MS, nos termos do art. 48 Instrução Normativa RFB 1361, de 21 de Maio de 2013, enfatizando-se que o órgão solicitante, Federação Paranaense de Motociclismo, CNPJ 76.659.572/0001-49 , ficará responsável pelo cumprimento das exigências e formalidades estabelecidas na Instrução Normativa citada.
 
-<table>   <tr>    <td>    <p>Piloto</p>    </td>    <td>    <p>Dados do Veículo</p>    </td>    <td>    <p>Data do Evento</p>    </td>    <td>    <p>Local do Evento</p>    </td>   </tr>   <tr>    <td>    <p>Marcelo Augusto Arredondo    Areco</p>    </td>    <td>    <p>Moto KTM 50SX</p>    </td>    <td>    <p>30/08/2014 e 31/08/2014</p>    </td>    <td>    <p>Cidade Gaúcha/PR</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Chassi: VBKMRA231EM093694</p>    </td>    <td>    <p>06/09/2014 e 07/09/2014</p>    </td>    <td>    <p>Ibiratã/PR</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>20/09/2014 e 21/09/2014</p>    </td>    <td>    <p>Nova Aurora/PR</p>    </td>   </tr>  </table>
+| Piloto | Dados do Veículo | Data do Evento | Local do Evento |
+| --- | --- | --- | --- |
+| Marcelo Augusto Arredondo Areco | Moto KTM 50SX | 30/08/2014 e 31/08/2014 | Cidade Gaúcha/PR |
+|  | Chassi: VBKMRA231EM093694 | 06/09/2014 e 07/09/2014 | Ibiratã/PR |
+|  |  | 20/09/2014 e 21/09/2014 | Nova Aurora/PR |
 
 **Art. 2º** - Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

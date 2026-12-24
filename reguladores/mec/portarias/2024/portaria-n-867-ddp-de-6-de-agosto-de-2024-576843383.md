@@ -29,11 +29,15 @@ Nº de Vagas: 03 (três), sendo uma destas, preferencialmente, reservada para pe
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Jean Murilo Patricio da Assunção</p></td>      <td rowspan="1" colspan="1"><p>7,19</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Jean Murilo Patricio da Assunção | 7,19 |
 
 Lista de pessoas candidatas com deficiência:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Jean Murilo Patricio da Assunção</p></td>      <td rowspan="1" colspan="1"><p>7,19</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Jean Murilo Patricio da Assunção | 7,19 |
 
 Lista de pessoas candidatas negras:
 

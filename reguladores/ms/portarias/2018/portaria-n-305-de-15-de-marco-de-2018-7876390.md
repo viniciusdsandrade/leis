@@ -41,10 +41,179 @@ Art 4º Fica revogada a Portaria nº 119/SAS/MS de 24 de janeiro de 2018, public
 
 FRANCISCO DE ASSIS FIGUEIREDO
 
-<table><tr></tr><tr><td><p>ANEXO I</p><p>CIB-AD nº 055/2017 - de 30 de outubro de 2017 - Estado de Alagoas</p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>GESTÃO</p></td><td><p>TETO ATUAL</p></td></tr><tr><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 1.545.302,15</p></td></tr><tr><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 800.000,00</p></td></tr><tr><td><p>270240</p></td><td><p>DELMIRO GOUVEIA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 385.800,00</p></td></tr><tr><td><p>270630</p></td><td><p>PALMEIRA DOS INDIOS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 269.814,52</p></td></tr><tr><td><p>270640</p></td><td><p>PAO DE ACUCAR</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 27.704,26</p></td></tr><tr><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 726.858,90</p></td></tr><tr><td><p>270860</p></td><td><p>SAO MIGUEL DOS CAMPOS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 212.747,58</p></td></tr><tr><td><p>270930</p></td><td><p>UNIAO DOS PALMARES</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 105.928,04</p></td></tr></table>
+| ANEXO I<br>CIB-AD nº 055/2017 - de 30 de outubro de 2017 - Estado de Alagoas |  |  |  |
+| --- | --- | --- | --- |
+| IBGE | MUNICIPIO | GESTÃO | TETO ATUAL |
+| 270030 | ARAPIRACA | MUNICIPAL | R$ 1.545.302,15 |
+| 270230 | CORURIPE | MUNICIPAL | R$ 800.000,00 |
+| 270240 | DELMIRO GOUVEIA | MUNICIPAL | R$ 385.800,00 |
+| 270630 | PALMEIRA DOS INDIOS | MUNICIPAL | R$ 269.814,52 |
+| 270640 | PAO DE ACUCAR | MUNICIPAL | R$ 27.704,26 |
+| 270800 | SANTANA DO IPANEMA | MUNICIPAL | R$ 726.858,90 |
+| 270860 | SAO MIGUEL DOS CAMPOS | MUNICIPAL | R$ 212.747,58 |
+| 270930 | UNIAO DOS PALMARES | MUNICIPAL | R$ 105.928,04 |
 
-<table><tr></tr><tr><td><p>ANEXO II -</p><p>CIB nº 16 de 02 de março de 2017 - Estado do Pará</p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>GESTÃO</p></td><td><p>TETO ATUAL</p></td></tr><tr><td><p>150000</p></td><td><p>PARA</p></td><td><p>ESTADUAL</p></td><td><p>R$ 1.801.751,34</p></td></tr><tr><td><p>150010</p></td><td><p>ABAETETUBA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 64.300,00</p></td></tr><tr><td><p>150013</p></td><td><p>ABEL FIGUEIREDO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 20.972,73</p></td></tr><tr><td><p>150034</p></td><td><p>AGUA AZUL DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 17.708,03</p></td></tr><tr><td><p>150080</p></td><td><p>ANANINDEUA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 850.000,00</p></td></tr><tr><td><p>150130</p></td><td><p>BARCARENA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 227.954,19</p></td></tr><tr><td><p>150140</p></td><td><p>BELEM</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 3.199.229,65</p></td></tr><tr><td><p>150178</p></td><td><p>BREU BRANCO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 19.908,03</p></td></tr><tr><td><p>150180</p></td><td><p>BREVES</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 78.747,79</p></td></tr><tr><td><p>150220</p></td><td><p>CAPANEMA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 100.000,00</p></td></tr><tr><td><p>150230</p></td><td><p>CAPITAO POCO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 26.395,52</p></td></tr><tr><td><p>150240</p></td><td><p>CASTANHAL</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 27.760,53</p></td></tr><tr><td><p>150270</p></td><td><p>CONCEICAO DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 82.571,20</p></td></tr><tr><td><p>150277</p></td><td><p>CURIONOPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 37.930,92</p></td></tr><tr><td><p>150293</p></td><td><p>DOM ELISEU</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 37.486,71</p></td></tr><tr><td><p>150295</p></td><td><p>ELDORADO DOS CARAJAS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 42.364,75</p></td></tr><tr><td><p>150309</p></td><td><p>GOIANESIA DO PARA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 35.076,48</p></td></tr><tr><td><p>150360</p></td><td><p>ITAITUBA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 64.300,00</p></td></tr><tr><td><p>150370</p></td><td><p>ITUPIRANGA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 113.136,25</p></td></tr><tr><td><p>150380</p></td><td><p>JACUNDA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 26.460,36</p></td></tr><tr><td><p>150420</p></td><td><p>MARABA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 513.063,16</p></td></tr><tr><td><p>150442</p></td><td><p>MARITUBA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 72.372,83</p></td></tr><tr><td><p>150445</p></td><td><p>MEDICILANDIA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 34.664,33</p></td></tr><tr><td><p>150480</p></td><td><p>MONTE ALEGRE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 214.390,49</p></td></tr><tr><td><p>150506</p></td><td><p>NOVO REPARTIMENTO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 67.922,16</p></td></tr><tr><td><p>150530</p></td><td><p>ORIXIMINA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 64.300,00</p></td></tr><tr><td><p>150543</p></td><td><p>OURILANDIA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 113.282,11</p></td></tr><tr><td><p>150550</p></td><td><p>PARAGOMINAS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 26.912,43</p></td></tr><tr><td><p>150553</p></td><td><p>PARAUAPEBAS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 203.431,96</p></td></tr><tr><td><p>150613</p></td><td><p>REDENCAO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 115.095,72</p></td></tr><tr><td><p>150616</p></td><td><p>RIO MARIA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 56.871,97</p></td></tr><tr><td><p>150670</p></td><td><p>SANTANA DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 45.180,92</p></td></tr><tr><td><p>150680</p></td><td><p>SANTAREM</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 858.896,39</p></td></tr><tr><td><p>150715</p></td><td><p>SAO DOMINGOS DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 17.234,83</p></td></tr><tr><td><p>150730</p></td><td><p>SAO FELIX DO XINGU</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.965,27</p></td></tr><tr><td><p>150745</p></td><td><p>SAO GERALDO DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 18.916,39</p></td></tr><tr><td><p>150797</p></td><td><p>TERRA SANTA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 38.620,20</p></td></tr><tr><td><p>150808</p></td><td><p>TUCUMA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 332.951,10</p></td></tr><tr><td><p>150810</p></td><td><p>TUCURUI</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 106.214,73</p></td></tr><tr><td><p>150815</p></td><td><p>URUARA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 32.123,69</p></td></tr><tr><td><p>150835</p></td><td><p>VITORIA DO XINGU</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 90.063,00</p></td></tr><tr><td><p>150840</p></td><td><p>XINGUARA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 163.212,95</p></td></tr></table>
+| ANEXO II -<br>CIB nº 16 de 02 de março de 2017 - Estado do Pará |  |  |  |
+| --- | --- | --- | --- |
+| IBGE | MUNICIPIO | GESTÃO | TETO ATUAL |
+| 150000 | PARA | ESTADUAL | R$ 1.801.751,34 |
+| 150010 | ABAETETUBA | MUNICIPAL | R$ 64.300,00 |
+| 150013 | ABEL FIGUEIREDO | MUNICIPAL | R$ 20.972,73 |
+| 150034 | AGUA AZUL DO NORTE | MUNICIPAL | R$ 17.708,03 |
+| 150080 | ANANINDEUA | MUNICIPAL | R$ 850.000,00 |
+| 150130 | BARCARENA | MUNICIPAL | R$ 227.954,19 |
+| 150140 | BELEM | MUNICIPAL | R$ 3.199.229,65 |
+| 150178 | BREU BRANCO | MUNICIPAL | R$ 19.908,03 |
+| 150180 | BREVES | MUNICIPAL | R$ 78.747,79 |
+| 150220 | CAPANEMA | MUNICIPAL | R$ 100.000,00 |
+| 150230 | CAPITAO POCO | MUNICIPAL | R$ 26.395,52 |
+| 150240 | CASTANHAL | MUNICIPAL | R$ 27.760,53 |
+| 150270 | CONCEICAO DO ARAGUAIA | MUNICIPAL | R$ 82.571,20 |
+| 150277 | CURIONOPOLIS | MUNICIPAL | R$ 37.930,92 |
+| 150293 | DOM ELISEU | MUNICIPAL | R$ 37.486,71 |
+| 150295 | ELDORADO DOS CARAJAS | MUNICIPAL | R$ 42.364,75 |
+| 150309 | GOIANESIA DO PARA | MUNICIPAL | R$ 35.076,48 |
+| 150360 | ITAITUBA | MUNICIPAL | R$ 64.300,00 |
+| 150370 | ITUPIRANGA | MUNICIPAL | R$ 113.136,25 |
+| 150380 | JACUNDA | MUNICIPAL | R$ 26.460,36 |
+| 150420 | MARABA | MUNICIPAL | R$ 513.063,16 |
+| 150442 | MARITUBA | MUNICIPAL | R$ 72.372,83 |
+| 150445 | MEDICILANDIA | MUNICIPAL | R$ 34.664,33 |
+| 150480 | MONTE ALEGRE | MUNICIPAL | R$ 214.390,49 |
+| 150506 | NOVO REPARTIMENTO | MUNICIPAL | R$ 67.922,16 |
+| 150530 | ORIXIMINA | MUNICIPAL | R$ 64.300,00 |
+| 150543 | OURILANDIA DO NORTE | MUNICIPAL | R$ 113.282,11 |
+| 150550 | PARAGOMINAS | MUNICIPAL | R$ 26.912,43 |
+| 150553 | PARAUAPEBAS | MUNICIPAL | R$ 203.431,96 |
+| 150613 | REDENCAO | MUNICIPAL | R$ 115.095,72 |
+| 150616 | RIO MARIA | MUNICIPAL | R$ 56.871,97 |
+| 150670 | SANTANA DO ARAGUAIA | MUNICIPAL | R$ 45.180,92 |
+| 150680 | SANTAREM | MUNICIPAL | R$ 858.896,39 |
+| 150715 | SAO DOMINGOS DO ARAGUAIA | MUNICIPAL | R$ 17.234,83 |
+| 150730 | SAO FELIX DO XINGU | MUNICIPAL | R$ 13.965,27 |
+| 150745 | SAO GERALDO DO ARAGUAIA | MUNICIPAL | R$ 18.916,39 |
+| 150797 | TERRA SANTA | MUNICIPAL | R$ 38.620,20 |
+| 150808 | TUCUMA | MUNICIPAL | R$ 332.951,10 |
+| 150810 | TUCURUI | MUNICIPAL | R$ 106.214,73 |
+| 150815 | URUARA | MUNICIPAL | R$ 32.123,69 |
+| 150835 | VITORIA DO XINGU | MUNICIPAL | R$ 90.063,00 |
+| 150840 | XINGUARA | MUNICIPAL | R$ 163.212,95 |
 
-<table><tr></tr><tr><td><p>ANEXO III</p><p>CIB-AD-PE nº 4033/2018 - de 15 de fevereiro de 2018 - Estado de Pernambuco</p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>GESTÃO</p></td><td><p>TETO ATUAL</p></td></tr><tr><td><p>260000</p></td><td><p>PERNAMBUCO</p></td><td><p>ESTADUAL</p></td><td><p>R$ 2.017.033,70</p></td></tr><tr><td><p>260005</p></td><td><p>ABREU E LIMA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 162.785,27</p></td></tr><tr><td><p>260010</p></td><td><p>AFOGADOS DA INGAZEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 76.898,47</p></td></tr><tr><td><p>260020</p></td><td><p>AFRANIO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 15.123,23</p></td></tr><tr><td><p>260050</p></td><td><p>AGUAS BELAS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 4.914,01</p></td></tr><tr><td><p>260060</p></td><td><p>ALAGOINHA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 2.481,69</p></td></tr><tr><td><p>260070</p></td><td><p>ALIANCA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 12.049,92</p></td></tr><tr><td><p>260080</p></td><td><p>ALTINHO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.068,02</p></td></tr><tr><td><p>260105</p></td><td><p>ARACOIABA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 30.419,83</p></td></tr><tr><td><p>260110</p></td><td><p>ARARIPINA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 180.826,32</p></td></tr><tr><td><p>260170</p></td><td><p>BELO JARDIM</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 51.436,15</p></td></tr><tr><td><p>260190</p></td><td><p>BEZERROS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 90.213,48</p></td></tr><tr><td><p>260210</p></td><td><p>BOM CONSELHO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 22.540,83</p></td></tr><tr><td><p>260240</p></td><td><p>BREJAO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 486,19</p></td></tr><tr><td><p>260250</p></td><td><p>BREJINHO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 6.240,83</p></td></tr><tr><td><p>260260</p></td><td><p>BREJO DA MADRE DE DEUS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 25.836,42</p></td></tr><tr><td><p>260270</p></td><td><p>BUENOS AIRES</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 4.693,47</p></td></tr><tr><td><p>260290</p></td><td><p>CABO DE SANTO AGOSTINHO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 42.449,05</p></td></tr><tr><td><p>260300</p></td><td><p>CABROBO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 30.691,35</p></td></tr><tr><td><p>260310</p></td><td><p>CACHOEIRINHA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 30.113,10</p></td></tr><tr><td><p>260320</p></td><td><p>CAETES</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 15.013,94</p></td></tr><tr><td><p>260345</p></td><td><p>CAMARAGIBE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 64.607,81</p></td></tr><tr><td><p>260350</p></td><td><p>CAMOCIM DE SAO FELIX</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 35.702,78</p></td></tr><tr><td><p>260360</p></td><td><p>CAMUTANGA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 6.319,71</p></td></tr><tr><td><p>260370</p></td><td><p>CANHOTINHO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 22.985,38</p></td></tr><tr><td><p>260380</p></td><td><p>CAPOEIRAS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 385,81</p></td></tr><tr><td><p>260390</p></td><td><p>CARNAIBA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 32.580,77</p></td></tr><tr><td><p>260392</p></td><td><p>CARNAUBEIRA DA PENHA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 1.941,86</p></td></tr><tr><td><p>260400</p></td><td><p>CARPINA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 894,01</p></td></tr><tr><td><p>260410</p></td><td><p>CARUARU</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 516.596,02</p></td></tr><tr><td><p>260415</p></td><td><p>CASINHAS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 515,58</p></td></tr><tr><td><p>260430</p></td><td><p>CEDRO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 8.985,39</p></td></tr><tr><td><p>260470</p></td><td><p>CORRENTES</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 323,50</p></td></tr><tr><td><p>260480</p></td><td><p>CORTES</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 266.971,24</p></td></tr><tr><td><p>260490</p></td><td><p>CUMARU</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 3.681,74</p></td></tr><tr><td><p>260515</p></td><td><p>DORMENTES</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 319,91</p></td></tr><tr><td><p>260540</p></td><td><p>FEIRA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 6.082,12</p></td></tr><tr><td><p>260550</p></td><td><p>FERREIROS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 48.970,71</p></td></tr><tr><td><p>260560</p></td><td><p>FLORES</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 4.510,42</p></td></tr><tr><td><p>260600</p></td><td><p>GARANHUNS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 289.053,49</p></td></tr><tr><td><p>260620</p></td><td><p>GOIANA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 38.796,23</p></td></tr><tr><td><p>260640</p></td><td><p>GRAVATA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 103.243,75</p></td></tr><tr><td><p>260650</p></td><td><p>IATI</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 25.290,56</p></td></tr><tr><td><p>260670</p></td><td><p>IBIRAJUBA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 12.299,13</p></td></tr><tr><td><p>260680</p></td><td><p>IGARASSU</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 56.872,38</p></td></tr><tr><td><p>260690</p></td><td><p>IGUARACY</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 7.106,08</p></td></tr><tr><td><p>260710</p></td><td><p>INGAZEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 2.028,99</p></td></tr><tr><td><p>260740</p></td><td><p>ITACURUBA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 2.387,72</p></td></tr><tr><td><p>260760</p></td><td><p>ILHA DE ITAMARACA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 7.066,46</p></td></tr><tr><td><p>260765</p></td><td><p>ITAMBE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 8.218,45</p></td></tr><tr><td><p>260775</p></td><td><p>ITAPISSUMA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 30.146,46</p></td></tr><tr><td><p>260780</p></td><td><p>ITAQUITINGA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 4.761,67</p></td></tr><tr><td><p>260790</p></td><td><p>JABOATAO DOS GUARARAPES</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 443.669,22</p></td></tr><tr><td><p>260795</p></td><td><p>JAQUEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 81.699,70</p></td></tr><tr><td><p>260800</p></td><td><p>JATAUBA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 12.577,87</p></td></tr><tr><td><p>260810</p></td><td><p>JOAO ALFREDO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 14.613,26</p></td></tr><tr><td><p>260825</p></td><td><p>JUCATI</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 6.878,13</p></td></tr><tr><td><p>260830</p></td><td><p>JUPI</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 6.179,85</p></td></tr><tr><td><p>260840</p></td><td><p>JUREMA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 12.017,68</p></td></tr><tr><td><p>260850</p></td><td><p>LAGOA DE ITAENGA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 7.245,96</p></td></tr><tr><td><p>260860</p></td><td><p>LAGOA DO OURO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 27.860,58</p></td></tr><tr><td><p>260890</p></td><td><p>LIMOEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 4.034,66</p></td></tr><tr><td><p>260900</p></td><td><p>MACAPARANA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 11.099,58</p></td></tr><tr><td><p>260910</p></td><td><p>MACHADOS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 2.730,96</p></td></tr><tr><td><p>260930</p></td><td><p>MIRANDIBA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 6.508,12</p></td></tr><tr><td><p>260940</p></td><td><p>MORENO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 3.652,90</p></td></tr><tr><td><p>260950</p></td><td><p>NAZARE DA MATA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 1.869,69</p></td></tr><tr><td><p>260970</p></td><td><p>OROBO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 2.345,99</p></td></tr><tr><td><p>261000</p></td><td><p>PALMARES</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 251.643,93</p></td></tr><tr><td><p>261050</p></td><td><p>PASSIRA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 18.040,75</p></td></tr><tr><td><p>261060</p></td><td><p>PAUDALHO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 11.515,46</p></td></tr><tr><td><p>261070</p></td><td><p>PAULISTA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 291.825,60</p></td></tr><tr><td><p>261090</p></td><td><p>PESQUEIRA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 18.809,54</p></td></tr><tr><td><p>261110</p></td><td><p>PETROLINA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 622.457,61</p></td></tr><tr><td><p>261120</p></td><td><p>POÇAO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.932,37</p></td></tr><tr><td><p>261153</p></td><td><p>QUIXABA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 2.506,83</p></td></tr><tr><td><p>261160</p></td><td><p>RECIFE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 4.517.697,30</p></td></tr><tr><td><p>261170</p></td><td><p>RIACHO DAS ALMAS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 22.430,99</p></td></tr><tr><td><p>261200</p></td><td><p>SAIRE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 10.525,42</p></td></tr><tr><td><p>261220</p></td><td><p>SALGUEIRO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 551,70</p></td></tr><tr><td><p>261230</p></td><td><p>SALOA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 6.827,42</p></td></tr><tr><td><p>261240</p></td><td><p>SANHARO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 55.298,66</p></td></tr><tr><td><p>261250</p></td><td><p>SANTA CRUZ DO CAPIBARIBE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.989,36</p></td></tr><tr><td><p>261260</p></td><td><p>SANTA MARIA DA BOA VISTA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 23.647,66</p></td></tr><tr><td><p>261300</p></td><td><p>SAO BENTO DO UNA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 41.284,06</p></td></tr><tr><td><p>261310</p></td><td><p>SAO CAITANO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 55.781,71</p></td></tr><tr><td><p>261330</p></td><td><p>SAO JOAQUIM DO MONTE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 34.267,56</p></td></tr><tr><td><p>261360</p></td><td><p>SAO JOSE DO EGITO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 28.992,52</p></td></tr><tr><td><p>261380</p></td><td><p>SAO VICENTE FERRER</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 11.428,29</p></td></tr><tr><td><p>261390</p></td><td><p>SERRA TALHADA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 139.087,20</p></td></tr><tr><td><p>261400</p></td><td><p>SERRITA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 2.558,96</p></td></tr><tr><td><p>261440</p></td><td><p>SOLIDAO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 812,74</p></td></tr><tr><td><p>261500</p></td><td><p>TAQUARITINGA DO NORTE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 13.624,93</p></td></tr><tr><td><p>261520</p></td><td><p>TERRA NOVA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 275,85</p></td></tr><tr><td><p>261530</p></td><td><p>TIMBAUBA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 51.308,07</p></td></tr><tr><td><p>261540</p></td><td><p>TORITAMA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 17.112,78</p></td></tr><tr><td><p>261570</p></td><td><p>TRIUNFO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 4.457,90</p></td></tr><tr><td><p>261640</p></td><td><p>VITORIA DE SANTO ANTAO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 32.766,57</p></td></tr><tr><td><p>261650</p></td><td><p>XEXEU</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 8.585,17</p></td></tr></table>
+| ANEXO III<br>CIB-AD-PE nº 4033/2018 - de 15 de fevereiro de 2018 - Estado de Pernambuco |  |  |  |
+| --- | --- | --- | --- |
+| IBGE | MUNICIPIO | GESTÃO | TETO ATUAL |
+| 260000 | PERNAMBUCO | ESTADUAL | R$ 2.017.033,70 |
+| 260005 | ABREU E LIMA | MUNICIPAL | R$ 162.785,27 |
+| 260010 | AFOGADOS DA INGAZEIRA | MUNICIPAL | R$ 76.898,47 |
+| 260020 | AFRANIO | MUNICIPAL | R$ 15.123,23 |
+| 260050 | AGUAS BELAS | MUNICIPAL | R$ 4.914,01 |
+| 260060 | ALAGOINHA | MUNICIPAL | R$ 2.481,69 |
+| 260070 | ALIANCA | MUNICIPAL | R$ 12.049,92 |
+| 260080 | ALTINHO | MUNICIPAL | R$ 13.068,02 |
+| 260105 | ARACOIABA | MUNICIPAL | R$ 30.419,83 |
+| 260110 | ARARIPINA | MUNICIPAL | R$ 180.826,32 |
+| 260170 | BELO JARDIM | MUNICIPAL | R$ 51.436,15 |
+| 260190 | BEZERROS | MUNICIPAL | R$ 90.213,48 |
+| 260210 | BOM CONSELHO | MUNICIPAL | R$ 22.540,83 |
+| 260240 | BREJAO | MUNICIPAL | R$ 486,19 |
+| 260250 | BREJINHO | MUNICIPAL | R$ 6.240,83 |
+| 260260 | BREJO DA MADRE DE DEUS | MUNICIPAL | R$ 25.836,42 |
+| 260270 | BUENOS AIRES | MUNICIPAL | R$ 4.693,47 |
+| 260290 | CABO DE SANTO AGOSTINHO | MUNICIPAL | R$ 42.449,05 |
+| 260300 | CABROBO | MUNICIPAL | R$ 30.691,35 |
+| 260310 | CACHOEIRINHA | MUNICIPAL | R$ 30.113,10 |
+| 260320 | CAETES | MUNICIPAL | R$ 15.013,94 |
+| 260345 | CAMARAGIBE | MUNICIPAL | R$ 64.607,81 |
+| 260350 | CAMOCIM DE SAO FELIX | MUNICIPAL | R$ 35.702,78 |
+| 260360 | CAMUTANGA | MUNICIPAL | R$ 6.319,71 |
+| 260370 | CANHOTINHO | MUNICIPAL | R$ 22.985,38 |
+| 260380 | CAPOEIRAS | MUNICIPAL | R$ 385,81 |
+| 260390 | CARNAIBA | MUNICIPAL | R$ 32.580,77 |
+| 260392 | CARNAUBEIRA DA PENHA | MUNICIPAL | R$ 1.941,86 |
+| 260400 | CARPINA | MUNICIPAL | R$ 894,01 |
+| 260410 | CARUARU | MUNICIPAL | R$ 516.596,02 |
+| 260415 | CASINHAS | MUNICIPAL | R$ 515,58 |
+| 260430 | CEDRO | MUNICIPAL | R$ 8.985,39 |
+| 260470 | CORRENTES | MUNICIPAL | R$ 323,50 |
+| 260480 | CORTES | MUNICIPAL | R$ 266.971,24 |
+| 260490 | CUMARU | MUNICIPAL | R$ 3.681,74 |
+| 260515 | DORMENTES | MUNICIPAL | R$ 319,91 |
+| 260540 | FEIRA NOVA | MUNICIPAL | R$ 6.082,12 |
+| 260550 | FERREIROS | MUNICIPAL | R$ 48.970,71 |
+| 260560 | FLORES | MUNICIPAL | R$ 4.510,42 |
+| 260600 | GARANHUNS | MUNICIPAL | R$ 289.053,49 |
+| 260620 | GOIANA | MUNICIPAL | R$ 38.796,23 |
+| 260640 | GRAVATA | MUNICIPAL | R$ 103.243,75 |
+| 260650 | IATI | MUNICIPAL | R$ 25.290,56 |
+| 260670 | IBIRAJUBA | MUNICIPAL | R$ 12.299,13 |
+| 260680 | IGARASSU | MUNICIPAL | R$ 56.872,38 |
+| 260690 | IGUARACY | MUNICIPAL | R$ 7.106,08 |
+| 260710 | INGAZEIRA | MUNICIPAL | R$ 2.028,99 |
+| 260740 | ITACURUBA | MUNICIPAL | R$ 2.387,72 |
+| 260760 | ILHA DE ITAMARACA | MUNICIPAL | R$ 7.066,46 |
+| 260765 | ITAMBE | MUNICIPAL | R$ 8.218,45 |
+| 260775 | ITAPISSUMA | MUNICIPAL | R$ 30.146,46 |
+| 260780 | ITAQUITINGA | MUNICIPAL | R$ 4.761,67 |
+| 260790 | JABOATAO DOS GUARARAPES | MUNICIPAL | R$ 443.669,22 |
+| 260795 | JAQUEIRA | MUNICIPAL | R$ 81.699,70 |
+| 260800 | JATAUBA | MUNICIPAL | R$ 12.577,87 |
+| 260810 | JOAO ALFREDO | MUNICIPAL | R$ 14.613,26 |
+| 260825 | JUCATI | MUNICIPAL | R$ 6.878,13 |
+| 260830 | JUPI | MUNICIPAL | R$ 6.179,85 |
+| 260840 | JUREMA | MUNICIPAL | R$ 12.017,68 |
+| 260850 | LAGOA DE ITAENGA | MUNICIPAL | R$ 7.245,96 |
+| 260860 | LAGOA DO OURO | MUNICIPAL | R$ 27.860,58 |
+| 260890 | LIMOEIRO | MUNICIPAL | R$ 4.034,66 |
+| 260900 | MACAPARANA | MUNICIPAL | R$ 11.099,58 |
+| 260910 | MACHADOS | MUNICIPAL | R$ 2.730,96 |
+| 260930 | MIRANDIBA | MUNICIPAL | R$ 6.508,12 |
+| 260940 | MORENO | MUNICIPAL | R$ 3.652,90 |
+| 260950 | NAZARE DA MATA | MUNICIPAL | R$ 1.869,69 |
+| 260970 | OROBO | MUNICIPAL | R$ 2.345,99 |
+| 261000 | PALMARES | MUNICIPAL | R$ 251.643,93 |
+| 261050 | PASSIRA | MUNICIPAL | R$ 18.040,75 |
+| 261060 | PAUDALHO | MUNICIPAL | R$ 11.515,46 |
+| 261070 | PAULISTA | MUNICIPAL | R$ 291.825,60 |
+| 261090 | PESQUEIRA | MUNICIPAL | R$ 18.809,54 |
+| 261110 | PETROLINA | MUNICIPAL | R$ 622.457,61 |
+| 261120 | POÇAO | MUNICIPAL | R$ 13.932,37 |
+| 261153 | QUIXABA | MUNICIPAL | R$ 2.506,83 |
+| 261160 | RECIFE | MUNICIPAL | R$ 4.517.697,30 |
+| 261170 | RIACHO DAS ALMAS | MUNICIPAL | R$ 22.430,99 |
+| 261200 | SAIRE | MUNICIPAL | R$ 10.525,42 |
+| 261220 | SALGUEIRO | MUNICIPAL | R$ 551,70 |
+| 261230 | SALOA | MUNICIPAL | R$ 6.827,42 |
+| 261240 | SANHARO | MUNICIPAL | R$ 55.298,66 |
+| 261250 | SANTA CRUZ DO CAPIBARIBE | MUNICIPAL | R$ 13.989,36 |
+| 261260 | SANTA MARIA DA BOA VISTA | MUNICIPAL | R$ 23.647,66 |
+| 261300 | SAO BENTO DO UNA | MUNICIPAL | R$ 41.284,06 |
+| 261310 | SAO CAITANO | MUNICIPAL | R$ 55.781,71 |
+| 261330 | SAO JOAQUIM DO MONTE | MUNICIPAL | R$ 34.267,56 |
+| 261360 | SAO JOSE DO EGITO | MUNICIPAL | R$ 28.992,52 |
+| 261380 | SAO VICENTE FERRER | MUNICIPAL | R$ 11.428,29 |
+| 261390 | SERRA TALHADA | MUNICIPAL | R$ 139.087,20 |
+| 261400 | SERRITA | MUNICIPAL | R$ 2.558,96 |
+| 261440 | SOLIDAO | MUNICIPAL | R$ 812,74 |
+| 261500 | TAQUARITINGA DO NORTE | MUNICIPAL | R$ 13.624,93 |
+| 261520 | TERRA NOVA | MUNICIPAL | R$ 275,85 |
+| 261530 | TIMBAUBA | MUNICIPAL | R$ 51.308,07 |
+| 261540 | TORITAMA | MUNICIPAL | R$ 17.112,78 |
+| 261570 | TRIUNFO | MUNICIPAL | R$ 4.457,90 |
+| 261640 | VITORIA DE SANTO ANTAO | MUNICIPAL | R$ 32.766,57 |
+| 261650 | XEXEU | MUNICIPAL | R$ 8.585,17 |
 
-<table><tr></tr><tr><td><p>ANEXO IV</p><p>CIB-RN nº 1421/2017 - de 6 de março de 2018 - Estado do Rio Grande do Norte</p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>GESTÃO</p></td><td><p>TETO ATUAL</p></td></tr><tr><td><p>240000</p></td><td><p>RIO GRANDE DO NORTE</p></td><td><p>ESTADUAL</p></td><td><p>R$ 446.235,48</p></td></tr><tr><td><p>240020</p></td><td><p>AÇU</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 434.367,68</p></td></tr><tr><td><p>240050</p></td><td><p>ALEXANDRIA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 221.532,98</p></td></tr><tr><td><p>240200</p></td><td><p>CAICO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 1.053.714,14</p></td></tr><tr><td><p>240420</p></td><td><p>GOIANINHA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 212.863,00</p></td></tr><tr><td><p>240580</p></td><td><p>JOAO CAMARA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 90.011,66</p></td></tr><tr><td><p>240800</p></td><td><p>MOSSORO</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 114.409,31</p></td></tr><tr><td><p>240810</p></td><td><p>NATAL</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 408.962,40</p></td></tr><tr><td><p>240325</p></td><td><p>PARNAMIRIM</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 376.798,00</p></td></tr><tr><td><p>240940</p></td><td><p>PAU DOS FERROS</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 231.050,71</p></td></tr><tr><td><p>241120</p></td><td><p>SANTA CRUZ</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 275.169,34</p></td></tr><tr><td><p>241200</p></td><td><p>SAO GONCALO DO AMARANTE</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 349.782,00</p></td></tr></table>
+| ANEXO IV<br>CIB-RN nº 1421/2017 - de 6 de março de 2018 - Estado do Rio Grande do Norte |  |  |  |
+| --- | --- | --- | --- |
+| IBGE | MUNICIPIO | GESTÃO | TETO ATUAL |
+| 240000 | RIO GRANDE DO NORTE | ESTADUAL | R$ 446.235,48 |
+| 240020 | AÇU | MUNICIPAL | R$ 434.367,68 |
+| 240050 | ALEXANDRIA | MUNICIPAL | R$ 221.532,98 |
+| 240200 | CAICO | MUNICIPAL | R$ 1.053.714,14 |
+| 240420 | GOIANINHA | MUNICIPAL | R$ 212.863,00 |
+| 240580 | JOAO CAMARA | MUNICIPAL | R$ 90.011,66 |
+| 240800 | MOSSORO | MUNICIPAL | R$ 114.409,31 |
+| 240810 | NATAL | MUNICIPAL | R$ 408.962,40 |
+| 240325 | PARNAMIRIM | MUNICIPAL | R$ 376.798,00 |
+| 240940 | PAU DOS FERROS | MUNICIPAL | R$ 231.050,71 |
+| 241120 | SANTA CRUZ | MUNICIPAL | R$ 275.169,34 |
+| 241200 | SAO GONCALO DO AMARANTE | MUNICIPAL | R$ 349.782,00 |

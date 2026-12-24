@@ -57,7 +57,8 @@ II - Declaração Única de Exportação (DU-E), descritas no Anexo Único da In
 
 "ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CIE</p></td>      <td rowspan="1" colspan="1"><p>Registro</p></td>      <td rowspan="1" colspan="1"><p>Agente Autorizado</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Registrado no SISCOMEX como anexo da DUIMP ou da DUE</p></td>     </tr>    </tbody>   </table>
+| CIE | Registro | Agente Autorizado | - | Registrado no SISCOMEX como anexo da DUIMP ou da DUE |
+| --- | --- | --- | --- | --- |
 
 " (NR)
 

@@ -75,7 +75,36 @@ CONSIDERANDO que a instituição das estruturas regionais ocorrerá com observâ
 
 **Art. 1º** Estabelecer o número de conselheiros titulares dos plenários deliberativos do Sistema CFT/CRTs, nos termos do REGULAMENTO PARA FIXAÇÃO DO NÚMERO DE CONSELHEIROS DO SISTEMA CFT/CRT, que passa a ser o seguinte:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>REGIÃO</p></td><td><p>CONSELHEIROS</p></td></tr><tr><td></td><td></td><td><p>TITULARES</p></td><td><p>SUPLENTES</p></td></tr><tr><td><p>Amazonas</p></td><td><p>1</p></td><td><p>15</p></td><td><p>15</p></td></tr><tr><td><p>Roraima</p></td><td></td><td></td><td></td></tr><tr><td><p>Acre</p></td><td></td><td></td><td></td></tr><tr><td><p>Rondônia</p></td><td></td><td></td><td></td></tr><tr><td><p>Tocantins</p></td><td></td><td></td><td></td></tr><tr><td><p>Goiás</p></td><td></td><td></td><td></td></tr><tr><td><p>Mato Grosso</p></td><td></td><td></td><td></td></tr><tr><td><p>Mato Grosso do Sul</p></td><td></td><td></td><td></td></tr><tr><td><p>Distrito Federal</p></td><td></td><td></td><td></td></tr><tr><td><p>Amapá</p></td><td><p>2</p></td><td><p>14</p></td><td><p>14</p></td></tr><tr><td><p>Pará</p></td><td></td><td></td><td></td></tr><tr><td><p>Maranhão</p></td><td></td><td></td><td></td></tr><tr><td><p>Ceará</p></td><td></td><td></td><td></td></tr><tr><td><p>Piauí</p></td><td></td><td></td><td></td></tr><tr><td><p>Alagoas</p></td><td><p>3</p></td><td><p>12</p></td><td><p>12</p></td></tr><tr><td><p>Paraíba</p></td><td></td><td></td><td></td></tr><tr><td><p>Pernambuco</p></td><td></td><td></td><td></td></tr><tr><td><p>Sergipe</p></td><td></td><td></td><td></td></tr><tr><td><p>Paraná</p></td><td><p>4</p></td><td><p>24</p></td><td><p>24</p></td></tr><tr><td><p>Santa Catarina</p></td><td></td><td></td><td></td></tr><tr><td><p>Rio Grande do Norte</p></td><td><p>RN</p></td><td><p>12</p></td><td><p>12</p></td></tr><tr><td><p>Bahia</p></td><td><p>BA</p></td><td><p>12</p></td><td><p>12</p></td></tr><tr><td><p>Espírito Santo</p></td><td><p>ES</p></td><td><p>12</p></td><td><p>12</p></td></tr><tr><td><p>Minas Gerais</p></td><td><p>MG</p></td><td><p>24</p></td><td><p>24</p></td></tr><tr><td><p>São Paulo</p></td><td><p>SP</p></td><td><p>30</p></td><td><p>30</p></td></tr><tr><td><p>Rio de Janeiro</p></td><td><p>RJ</p></td><td><p>30</p></td><td><p>30</p></td></tr><tr><td><p>Rio Grande do Sul</p></td><td><p>RS</p></td><td><p>15</p></td><td><p>15</p></td></tr></table>
+| UF | REGIÃO | CONSELHEIROS |  |
+| --- | --- | --- | --- |
+|  |  | TITULARES | SUPLENTES |
+| Amazonas | 1 | 15 | 15 |
+| Roraima |  |  |  |
+| Acre |  |  |  |
+| Rondônia |  |  |  |
+| Tocantins |  |  |  |
+| Goiás |  |  |  |
+| Mato Grosso |  |  |  |
+| Mato Grosso do Sul |  |  |  |
+| Distrito Federal |  |  |  |
+| Amapá | 2 | 14 | 14 |
+| Pará |  |  |  |
+| Maranhão |  |  |  |
+| Ceará |  |  |  |
+| Piauí |  |  |  |
+| Alagoas | 3 | 12 | 12 |
+| Paraíba |  |  |  |
+| Pernambuco |  |  |  |
+| Sergipe |  |  |  |
+| Paraná | 4 | 24 | 24 |
+| Santa Catarina |  |  |  |
+| Rio Grande do Norte | RN | 12 | 12 |
+| Bahia | BA | 12 | 12 |
+| Espírito Santo | ES | 12 | 12 |
+| Minas Gerais | MG | 24 | 24 |
+| São Paulo | SP | 30 | 30 |
+| Rio de Janeiro | RJ | 30 | 30 |
+| Rio Grande do Sul | RS | 15 | 15 |
 
 **Art. 2º** Esta resolução entra em vigor na data de sua publicação.
 

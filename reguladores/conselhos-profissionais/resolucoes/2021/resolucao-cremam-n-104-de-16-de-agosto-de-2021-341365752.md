@@ -45,7 +45,10 @@ II - JETON: é o valor pago pelo comparecimento de conselheiros efetivos em sess
 
 **Art. 2º** Os conselheiros efetivos e suplentes, funcionários e demais convidados, quando em viagem nacional, nos moldes do inciso I do art. 1º, desta resolução, farão jus à percepção de diária nos valores demonstrados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Itens</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIA NACIONAL</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Para conselheiros efetivos e suplentes do CREMAM</p></td>      <td rowspan="1" colspan="1"><p>R$ 813,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Para empregados, Assessores e demais convidados</p></td>      <td rowspan="1" colspan="1"><p>R$ 713,00</p></td>     </tr>    </tbody>   </table>
+| Itens | DIÁRIA NACIONAL | VALOR |
+| --- | --- | --- |
+| I | Para conselheiros efetivos e suplentes do CREMAM | R$ 813,00 |
+| II | Para empregados, Assessores e demais convidados | R$ 713,00 |
 
 **Art. 3º** Esta resolução será publicada no Diário Oficial da União e entrará em vigor a partir do dia 1 de setembro de 2021.
 

@@ -23,7 +23,10 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º.** Dar provimento ao pedido de revisão, por unanimidade na votação, dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>N° CER</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.015182/2021-61</p></td>      <td rowspan="1" colspan="1"><p>Arno Dalla Costa</p></td>      <td rowspan="1" colspan="1"><p>20162068810</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.006820/2020-72</p></td>      <td rowspan="1" colspan="1"><p>Eliseu Zanette</p></td>      <td rowspan="1" colspan="1"><p>20191026381</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | N° CER | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.015182/2021-61 | Arno Dalla Costa | 20162068810 | Tradicional |
+| 2 | 21066.006820/2020-72 | Eliseu Zanette | 20191026381 | Mais |
 
 **Art. 2º.** Esta Resolução entra em vigor na data de sua publicação.
 

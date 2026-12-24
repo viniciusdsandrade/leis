@@ -23,7 +23,12 @@ O COMITÊ EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, tendo em vista 
 
 Art. 1oFicam incluídos na Lista Brasileira de Exceções à Tarifa Externa Comum, de que trata o Anexo II da Resolução no125 da Câmara De Comércio Exterior, de 15 de dezembro de 2016, as alíquotas ad valorem do Imposto de Importação para os produtos classificados nos códigos 1001.19.00, 1001.99.00 e 8901.90.00 da Nomenclatura Comum do Mercosul, conforme discriminados na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Alíquota %</p></td></tr><tr><td><p>1001.19.00</p></td><td><p>Outros</p></td><td><p>0</p></td></tr><tr><td><p>1001.99.00</p></td><td><p>Outros</p></td><td><p>0</p></td></tr><tr><td><p>8901.90.00</p></td><td><p>- Outras embarcações para o transporte de mercadorias ou para o transporte de pessoas e de mercadorias</p></td><td><p>14BK</p></td></tr><tr><td></td><td><p>Ex 001 - Embarcações exclusivamente para o transporte de mercadorias</p></td><td><p>0BK</p></td></tr></table>
+| NCM | Descrição | Alíquota % |
+| --- | --- | --- |
+| 1001.19.00 | Outros | 0 |
+| 1001.99.00 | Outros | 0 |
+| 8901.90.00 | - Outras embarcações para o transporte de mercadorias ou para o transporte de pessoas e de mercadorias | 14BK |
+|  | Ex 001 - Embarcações exclusivamente para o transporte de mercadorias | 0BK |
 
 § 1o. A redução de que trata o caput deste artigo, referente aos códigos 1001.19.00 e 1001.99.00 da Nomenclatura Comum do Mercosul, está limitada a uma quota anual de 750.000 (setecentos e cinquenta mil) toneladas.
 

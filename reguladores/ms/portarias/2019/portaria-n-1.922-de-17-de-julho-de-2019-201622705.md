@@ -45,4 +45,14 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIOS CREDENCIADOS - GERÊNCIA DE ATENÇÃO BÁSICA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Quantitativo de gerente</p></td></tr><tr><td><p>CE</p></td><td><p>FORTALEZA</p></td><td><p>230440</p></td><td><p>75</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>410690</p></td><td><p>111</p></td></tr><tr><td><p>SC</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>420540</p></td><td><p>32</p></td></tr><tr><td><p>SC</p></td><td><p>JOINVILLE</p></td><td><p>420910</p></td><td><p>14</p></td></tr><tr><td><p>SE</p></td><td><p>SÃO CRISTÓVÃO</p></td><td><p>280670</p></td><td><p>4</p></td></tr><tr><td><p>SP</p></td><td><p>SÃO BERNARDO DO CAMPO</p></td><td><p>354870</p></td><td><p>34</p></td></tr><tr><td><p>SP</p></td><td><p>ORINDIÚVA</p></td><td><p>353420</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>SANTO ANDRÉ</p></td><td><p>354780</p></td><td><p>23</p></td></tr><tr><td><p>TOTAL</p></td><td><p>294</p></td></tr></table>
+| UF | Município | IBGE | Quantitativo de gerente |
+| --- | --- | --- | --- |
+| CE | FORTALEZA | 230440 | 75 |
+| PR | CURITIBA | 410690 | 111 |
+| SC | FLORIANÓPOLIS | 420540 | 32 |
+| SC | JOINVILLE | 420910 | 14 |
+| SE | SÃO CRISTÓVÃO | 280670 | 4 |
+| SP | SÃO BERNARDO DO CAMPO | 354870 | 34 |
+| SP | ORINDIÚVA | 353420 | 1 |
+| SP | SANTO ANDRÉ | 354780 | 23 |
+| TOTAL | 294 |  |  |

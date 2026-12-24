@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO RMS</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.167770/2016-38</p></td>      <td rowspan="1" colspan="1"><p>XXX.215.342-XX</p></td>      <td rowspan="1" colspan="1"><p>FABIO MARLON MARTINS FRANCA</p></td>      <td rowspan="1" colspan="1"><p>5200452</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>GOIANIA</p></td>     </tr>    </tbody>   </table>
+| PROCESSO RMS | CPF | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- | --- |
+| 25000.167770/2016-38 | XXX.215.342-XX | FABIO MARLON MARTINS FRANCA | 5200452 | GO | GOIANIA |

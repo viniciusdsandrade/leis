@@ -59,11 +59,21 @@ I - § 3º à cláusula terceira:
 
 I - com relação ao item “I” do § 2º:
 
-<table><tr><td rowspan="2">     <p>            </p>    </td>    <td colspan="3">     <p>      Alíquota interna na unidade federada de destino     </p>    </td>   </tr><tr><td>     <p>      17%     </p>    </td>    <td>     <p>      18%     </p>    </td>    <td>     <p>      19%     </p>    </td>   </tr><tr><td>     <p>      Alíquota interestadual de 7%     </p>    </td>    <td>     <p>      51,27%     </p>    </td>    <td>     <p>      53,11%     </p>    </td>    <td>     <p>      55,01%     </p>    </td>   </tr><tr><td>     <p>      Alíquota interestadual de 12%     </p>    </td>    <td>     <p>      43,14%     </p>    </td>    <td>     <p>      44,88%     </p>    </td>    <td>     <p>      46,67%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="3">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>51,27%</td><td>53,11%</td><td>55,01%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>43,14%</td><td>44,88%</td><td>46,67%</td></tr>
+</table>
 
 II - com relação ao item “II” do § 2º :
 
-<table><tr><td rowspan="2">     <p>            </p>    </td>    <td colspan="3">     <p>      Alíquota interna na unidade federada de destino     </p>    </td>   </tr><tr><td>     <p>      17%     </p>    </td>    <td>     <p>      18%     </p>    </td>    <td>     <p>      19%     </p>    </td>   </tr><tr><td>     <p>      Alíquota interestadual de 7%     </p>    </td>    <td>     <p>      68,08%     </p>    </td>    <td>     <p>      70,12%     </p>    </td>    <td>     <p>      72,23%     </p>    </td>   </tr><tr><td>     <p>      Alíquota interestadual de 12%     </p>    </td>    <td>     <p>      59,04%     </p>    </td>    <td>     <p>      60,97%     </p>    </td>    <td>     <p>      62,97%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="3">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>68,08%</td><td>70,12%</td><td>72,23%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>59,04%</td><td>60,97%</td><td>62,97%</td></tr>
+</table>
 
 III - nas demais hipóteses, o remetente deverá calcular a correspondente MVA ajustada, na forma do § 1º.”;
 
@@ -73,7 +83,18 @@ II - § 4º à cláusula terceira:
 
 **Cláusula terceira** O Anexo do Convênio ICMS 74/94 passa a vigorar com a seguinte redação:
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      ESPECIFICAÇÃO     </p>    </td>    <td>     <p>      POSIÇÃO NA                          NCM     </p>     <p>             </p><p></p>         </td>   </tr><tr><td>     <p>      I     </p>    </td>    <td>     <p>      Tintas, vernizes e outros     </p>    </td>    <td>     <p>      3208, 3209 e 3210     </p>     <p>             </p><p></p>         </td>   </tr><tr><td>     <p>      II     </p>    </td>    <td>     <p>      Preparações concebidas para solver, diluir ou    remover tintas,                          vernizes e outros     </p>    </td>    <td>     <p>      2707,                          2710    (exceto posição                          2710.11.30 ),    2901,                          2902,                          3805, 3807, 3810 e 3814     </p>     <p>             </p><p></p>         </td>   </tr><tr><td>     <p>      III     </p>    </td>    <td>     <p>      Massas, pastas, ceras, encáusticas, líquidos,    preparações                          e outros para dar brilho,    limpeza, polimento ou conservação     </p>     <p>             </p><p></p>         </td>    <td>     <p>      3404, 3405.20, 3405.30, 3405.90, 3905, 3907, 3910     </p>    </td>   </tr><tr><td>     <p>      IV     </p>    </td>    <td>     <p>      Xadrez e pós assemelhados     </p>    </td>    <td>     <p>      2821, 3204.17,                          3206     </p>     <p>             </p><p></p>         </td>   </tr><tr><td>     <p>      V     </p>    </td>    <td>     <p>      Piche (pez     </p>    </td>    <td>     <p>      2706.00.00,                          2715.00.00     </p>     <p>             </p><p></p>         </td>   </tr><tr><td>     <p>      VI     </p>    </td>    <td>     <p>      Produtos impermeabilizantes, imunizantes para    madeira, alvenaria e cerâmica, colas e adesivos     </p>     <p>             </p><p></p>          <p>             </p><p></p>         </td>    <td>     <p>      2707, 2713, 2714, 2715.00.00, 3214, 3506, 3808,    3824, 3907, 3910, 6807     </p>    </td>   </tr><tr><td>     <p>      VII     </p>    </td>    <td>     <p>      Secantes preparados     </p>    </td>    <td>     <p>      3211.00.00     </p>     <p>             </p><p></p>         </td>   </tr><tr><td>     <p>      VIII     </p>    </td>    <td>     <p>      Preparações iniciadoras ou aceleradoras de                          reação, preparações                          catalísticas, aglutinantes, aditivos,    agentes de cura para aplicação em tintas, vernizes, bases,                                  cimentos, concretos, rebocos e    argamassas     </p>    </td>    <td>     <p>      3815, 3824                           </p>    </td>   </tr><tr><td>     <p>      IX     </p>    </td>    <td>     <p>      Indutos, mástiques, massas para acabamento,    pintura ou vedação     </p>    </td>    <td>     <p>      3214, 3506,                          3909,                          3910     </p>    </td>   </tr><tr><td>     <p>      X     </p>    </td>    <td>     <p>      Corantes para aplicação em bases, tintas e    vernizes     </p>     <p>             </p><p></p>         </td>    <td>     <p>      3204, 3205.00.00,                          3206, 3212     </p>    </td>   </tr></table>
+| ITEM | ESPECIFICAÇÃO | POSIÇÃO NA NCM |
+| --- | --- | --- |
+| I | Tintas, vernizes e outros | 3208, 3209 e 3210 |
+| II | Preparações concebidas para solver, diluir ou remover tintas, vernizes e outros | 2707, 2710 (exceto posição 2710.11.30 ), 2901, 2902, 3805, 3807, 3810 e 3814 |
+| III | Massas, pastas, ceras, encáusticas, líquidos, preparações e outros para dar brilho, limpeza, polimento ou conservação | 3404, 3405.20, 3405.30, 3405.90, 3905, 3907, 3910 |
+| IV | Xadrez e pós assemelhados | 2821, 3204.17, 3206 |
+| V | Piche (pez | 2706.00.00, 2715.00.00 |
+| VI | Produtos impermeabilizantes, imunizantes para madeira, alvenaria e cerâmica, colas e adesivos | 2707, 2713, 2714, 2715.00.00, 3214, 3506, 3808, 3824, 3907, 3910, 6807 |
+| VII | Secantes preparados | 3211.00.00 |
+| VIII | Preparações iniciadoras ou aceleradoras de reação, preparações catalísticas, aglutinantes, aditivos, agentes de cura para aplicação em tintas, vernizes, bases, cimentos, concretos, rebocos e argamassas | 3815, 3824 |
+| IX | Indutos, mástiques, massas para acabamento, pintura ou vedação | 3214, 3506, 3909, 3910 |
+| X | Corantes para aplicação em bases, tintas e vernizes | 3204, 3205.00.00, 3206, 3212 |
 
 ”.
 

@@ -35,7 +35,9 @@ Considerando a documentação apresentada pelo Estado de Santa Catarina e Munic�
 
 **Art. 1º** Fica habilitado o Serviço Hospitalar de Referência para atenção às pessoas com sofrimento ou transtorno mental e com necessidades de saúde decorrentes do uso de álcool, crack e outras drogas a seguir relacionado, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde (SUS):
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Nº Leitos</p></td><td><p>Razão Social</p></td><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Habilitação</p></td><td><p>Número proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>SC</p></td><td><p>Rio do Sul</p></td><td><p>421480</p></td><td><p>10</p></td><td><p>COMUNIDADE EVANGÉLICA DE RIO DO SUL</p></td><td><p>10.469.199/0001-55</p></td><td><p>2379627</p></td><td><p>Municipal</p></td><td><p>636</p></td><td><p>46253</p></td><td><p>673.213,20</p></td></tr></table>
+| UF | Município | Código do IBGE | Nº Leitos | Razão Social | CNPJ | CNES | Gestão | Habilitação | Número proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Rio do Sul | 421480 | 10 | COMUNIDADE EVANGÉLICA DE RIO DO SUL | 10.469.199/0001-55 | 2379627 | Municipal | 636 | 46253 | 673.213,20 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 673.213,20 (seiscentos e setenta e três mil duzentos e treze reais e vinte centavos) a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC, do Estado de Santa Catarina e Município de Rio do Sul.
 

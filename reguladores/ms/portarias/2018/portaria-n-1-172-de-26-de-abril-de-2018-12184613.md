@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Opção</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>Gestão</p></td><td><p>Valor anual</p></td></tr><tr><td><p>SC</p></td><td><p>São José</p></td><td><p>421660</p></td><td><p>9418881</p></td><td><p>VII</p></td><td><p>08 (oito)</p></td><td><p>82.70</p></td><td><p>Municipal</p></td><td><p>R$ 2.598.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Opção | Nº de Profissionais Médicos 24h | CÓD | Gestão | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | São José | 421660 | 9418881 | VII | 08 (oito) | 82.70 | Municipal | R$ 2.598.000,00 |

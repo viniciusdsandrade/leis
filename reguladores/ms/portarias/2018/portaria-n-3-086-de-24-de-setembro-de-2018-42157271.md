@@ -37,7 +37,10 @@ Considerando a necessidade de monitoramento da Política Nacional de Atenção B
 
 **Art. 1º** Fica descredenciada a equipe de Consultórios na Rua (eCR) do Município a seguir descrito, em razão do descumprimento do prazo estabelecido na Portaria de Consolidação nº 2/GM/MS, de 28 de setembro de 2017, para cadastramento no Sistema de Cadastro Nacional de Estabelecimentos de Saúde (SCNES).
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CR I</p></td><td><p>CR II</p></td><td><p>CR III</p></td></tr><tr><td></td><td></td><td></td><td><p>CR_CREDEN_I</p></td><td><p>Desc_CR1</p></td><td><p>CR1_CRED_Final</p></td><td><p>CR_CREDEN_II</p></td><td><p>Desc_CR2</p></td><td><p>CR2_CRED_Final</p></td><td><p>CR_CREDEN_III</p></td><td><p>Desc-CR3</p></td><td><p>CR2_CRED_Final</p></td></tr><tr><td><p>PB</p></td><td><p>251370</p></td><td><p>Santa Rita</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr></table>
+| UF | IBGE | Município | CR I | CR II | CR III |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | CR\_CREDEN\_I | Desc\_CR1 | CR1\_CRED\_Final | CR\_CREDEN\_II | Desc\_CR2 | CR2\_CRED\_Final | CR\_CREDEN\_III | Desc-CR3 | CR2\_CRED\_Final |
+| PB | 251370 | Santa Rita | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

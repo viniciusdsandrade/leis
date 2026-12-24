@@ -213,7 +213,12 @@ baixado_em: 2026-11-28
 
 3.3.1.1.1. no endereço 43, para exportação de dados antes da emissão de Redução Z:
 
-<table><tr><td>     <p>             1º dígito       </p><p></p>               </td>    <td>     <p>             2º dígito       </p><p></p>               </td>    <td>     <p>             Descrição       </p><p></p>               </td>   </tr><tr><td>     <p>             0       </p><p></p>               </td>    <td>     <p>             Livre       </p><p></p>               </td>    <td>     <p>             TEF desabilitado / Leitura X1 não obrigatória    antes da Redução Z       </p><p></p>               </td>   </tr><tr><td>     <p>             1       </p><p></p>               </td>    <td>     <p>             Livre       </p><p></p>               </td>    <td>     <p>             TEF habilitado / Leitura X1 não obrigatória antes    da Redução Z       </p><p></p>               </td>   </tr><tr><td>     <p>             2       </p><p></p>               </td>    <td>     <p>             Livre       </p><p></p>               </td>    <td>     <p>             TEF desabilitado / Leitura X1 obrigatória antes da    Redução Z       </p><p></p>               </td>   </tr><tr><td>     <p>             3       </p><p></p>               </td>    <td>     <p>             Livre       </p><p></p>               </td>    <td>     <p>             TEF habilitado / Leitura X1 obrigatória antes da    Redução Z       </p><p></p>               </td>   </tr></table>
+| 1º dígito | 2º dígito | Descrição |
+| --- | --- | --- |
+| 0 | Livre | TEF desabilitado / Leitura X1 não obrigatória antes da Redução Z |
+| 1 | Livre | TEF habilitado / Leitura X1 não obrigatória antes da Redução Z |
+| 2 | Livre | TEF desabilitado / Leitura X1 obrigatória antes da Redução Z |
+| 3 | Livre | TEF habilitado / Leitura X1 obrigatória antes da Redução Z |
 
 3.3.1.1.2. para preço unitário livre ou programado na Memória de Trabalho, na programação do teclado a função “Preço” não deve apresentar o código 22;
 

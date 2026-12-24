@@ -23,7 +23,9 @@ O Presidente da COFIEX, no uso de suas atribuições conferidas pelo Parágrafo 
 
 Autorizar, com as ressalvas estipuladas, a preparação do Programa, nos seguintes termos:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>1.Nome</p></td>      <td rowspan="1" colspan="1"><p>Programa de Requalificação Sustentável para o Desenvolvimento e a Mobilidade Urbana no Município de Serra/ES -</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>REQUALIFICA SERRA</p></td>     </tr>    </tbody>   </table>
+| 1.Nome | Programa de Requalificação Sustentável para o Desenvolvimento e a Mobilidade Urbana no Município de Serra/ES - |
+| --- | --- |
+|  | REQUALIFICA SERRA |
 
 2\. Mutuário: Município da Serra - ES
 

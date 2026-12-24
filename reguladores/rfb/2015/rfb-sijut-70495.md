@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70495/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70495/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70495"
-sha256_texto: "119ceb98fabf5c2b65da52e5a2fb2799424ca9f684ed0d651270e02c473c8773"
+sha256_texto: "87bb433a5a00f57b6cd79f7cfcf8896f117860b3cea12aaaf371ba10b15dbf4e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SJR nº 55, de 15 de dezembro de 2015
@@ -27,7 +27,9 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM SÃO JOSÉ DO RIO PRETO/
 
 .
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO  				Nº</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>GISELE  				ROSSI</p>  			</td>  			<td>  				<p>293.833.008-17</p>  			</td>  			<td>  				<p>10314.724598/2015-31</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| GISELE ROSSI | 293.833.008-17 | 10314.724598/2015-31 |
 
 2 - Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

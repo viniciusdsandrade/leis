@@ -49,4 +49,133 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Anexo - I</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>BA</p></td><td><p>Cabaceiras do Paraguaçu</p></td><td><p>290485</p></td><td><p>1</p></td><td><p>8</p></td></tr><tr><td><p>BA</p></td><td><p>Mirangaba</p></td><td><p>292140</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p>BA</p></td><td><p>Paripiranga</p></td><td><p>292380</p></td><td><p>1</p></td><td><p>8</p></td></tr><tr><td><p>BA</p></td><td><p>Santaluz</p></td><td><p>292800</p></td><td><p>1</p></td><td><p>8</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - II</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>CE</p></td><td><p>Banabuiú</p></td><td><p>230185</p></td><td><p>1</p></td><td><p>8</p></td></tr><tr><td><p>CE</p></td><td><p>Jijoca de Jericoacoara</p></td><td><p>230725</p></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td><p>CE</p></td><td><p>Lavras da Mangabeira</p></td><td><p>230750</p></td><td><p>2</p></td><td><p>10</p></td></tr><tr><td><p>CE</p></td><td><p>Monsenhor Tabosa</p></td><td><p>230860</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - III</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>ES</p></td><td><p>Governador Lindenberg</p></td><td><p>320225</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - IV</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>GO</p></td><td><p>Águas Lindas de Goiás</p></td><td><p>520025</p></td><td><p>4</p></td><td><p>18</p></td></tr><tr><td><p>GO</p></td><td><p>Aparecida de Goiânia</p></td><td><p>520140</p></td><td><p>50</p></td><td><p>69</p></td></tr><tr><td><p>GO</p></td><td><p>Flores de Goiás</p></td><td><p>520790</p></td><td><p>1</p></td><td><p>5</p></td></tr><tr><td><p>GO</p></td><td><p>Goiânia</p></td><td><p>520870</p></td><td><p>29</p></td><td><p>193</p></td></tr><tr><td><p>GO</p></td><td><p>Hidrolândia</p></td><td><p>520970</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p>GO</p></td><td><p>Jussara</p></td><td><p>521220</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p>GO</p></td><td><p>Maurilândia</p></td><td><p>521300</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>GO</p></td><td><p>Nova Glória</p></td><td><p>521486</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>GO</p></td><td><p>Trindade</p></td><td><p>522140</p></td><td><p>1</p></td><td><p>32</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - V</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>MA</p></td><td><p>São José de Ribamar</p></td><td><p>211120</p></td><td><p>37</p></td><td><p>47</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - VI</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>MG</p></td><td><p>Botelhos</p></td><td><p>310840</p></td><td><p>3</p></td><td><p>4</p></td></tr><tr><td><p>MG</p></td><td><p>Capelinha</p></td><td><p>311230</p></td><td><p>1</p></td><td><p>11</p></td></tr><tr><td><p>MG</p></td><td><p>Conceição dos Ouros</p></td><td><p>311780</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>MG</p></td><td><p>Divinolândia de Minas</p></td><td><p>312220</p></td><td><p>1</p></td><td><p>3</p></td></tr><tr><td><p>MG</p></td><td><p>Ibiaí</p></td><td><p>312960</p></td><td><p>1</p></td><td><p>3</p></td></tr><tr><td><p>MG</p></td><td><p>Jacutinga</p></td><td><p>313490</p></td><td><p>6</p></td><td><p>5</p></td></tr><tr><td><p>MG</p></td><td><p>Mário Campos</p></td><td><p>314015</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>MG</p></td><td><p>Muzambinho</p></td><td><p>314410</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>MG</p></td><td><p>Perdizes</p></td><td><p>314980</p></td><td><p>1</p></td><td><p>6</p></td></tr><tr><td><p>MG</p></td><td><p>Sabinópolis</p></td><td><p>315680</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>MG</p></td><td><p>Santa Luzia</p></td><td><p>315780</p></td><td><p>36</p></td><td><p>45</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - VII</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>MS</p></td><td><p>Ribas do Rio Pardo</p></td><td><p>500710</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - VIII</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>MT</p></td><td><p>Rosário Oeste</p></td><td><p>510770</p></td><td><p>2</p></td><td><p>4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - IX</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>PA</p></td><td><p>Belém</p></td><td><p>150140</p></td><td><p>24</p></td><td><p>109</p></td></tr><tr><td><p>PA</p></td><td><p>Bragança</p></td><td><p>150170</p></td><td><p>14</p></td><td><p>41</p></td></tr><tr><td><p>PA</p></td><td><p>Cachoeira do Piriá</p></td><td><p>150195</p></td><td><p>3</p></td><td><p>8</p></td></tr><tr><td><p>PA</p></td><td><p>Chaves</p></td><td><p>150250</p></td><td><p>2</p></td><td><p>4</p></td></tr><tr><td><p>PA</p></td><td><p>Ourém</p></td><td><p>150540</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p>PA</p></td><td><p>Piçarra</p></td><td><p>150563</p></td><td><p>1</p></td><td><p>5</p></td></tr><tr><td><p>PA</p></td><td><p>Quatipuru</p></td><td><p>150611</p></td><td><p>2</p></td><td><p>4</p></td></tr><tr><td><p>PA</p></td><td><p>Santana do Araguaia</p></td><td><p>150670</p></td><td><p>2</p></td><td><p>11</p></td></tr><tr><td><p>PA</p></td><td><p>Santarém</p></td><td><p>150680</p></td><td><p>2</p></td><td><p>51</p></td></tr><tr><td><p>PA</p></td><td><p>São Caetano de Odivelas</p></td><td><p>150710</p></td><td><p>1</p></td><td><p>6</p></td></tr><tr><td><p>PA</p></td><td><p>São Geraldo do Araguaia</p></td><td><p>150745</p></td><td><p>4</p></td><td><p>9</p></td></tr><tr><td><p>PA</p></td><td><p>Sapucaia</p></td><td><p>150775</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>Tucuruí</p></td><td><p>150810</p></td><td><p>1</p></td><td><p>23</p></td></tr><tr><td><p>PA</p></td><td><p>Vigia</p></td><td><p>150820</p></td><td><p>3</p></td><td><p>9</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - X</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>PB</p></td><td><p>Solânea</p></td><td><p>251600</p></td><td><p>1</p></td><td><p>11</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XI</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>PE</p></td><td><p>Arcoverde</p></td><td><p>260120</p></td><td><p>3</p></td><td><p>24</p></td></tr><tr><td><p>PE</p></td><td><p>Inajá</p></td><td><p>260700</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>PE</p></td><td><p>Paulista</p></td><td><p>261070</p></td><td><p>14</p></td><td><p>44</p></td></tr><tr><td><p>PE</p></td><td><p>São Joaquim do Monte</p></td><td><p>261330</p></td><td><p>1</p></td><td><p>10</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XII</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>PR</p></td><td><p>Cruz Machado</p></td><td><p>410680</p></td><td><p>1</p></td><td><p>5</p></td></tr><tr><td><p>PR</p></td><td><p>Medianeira</p></td><td><p>411580</p></td><td><p>3</p></td><td><p>7</p></td></tr><tr><td><p>PR</p></td><td><p>Nova Santa Bárbara</p></td><td><p>411721</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>São Mateus do Sul</p></td><td><p>412560</p></td><td><p>1</p></td><td><p>6</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XIII</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>RJ</p></td><td><p>Angra dos Reis</p></td><td><p>330010</p></td><td><p>23</p></td><td><p>59</p></td></tr><tr><td><p>RJ</p></td><td><p>Macaé</p></td><td><p>330240</p></td><td><p>1</p></td><td><p>29</p></td></tr><tr><td><p>RJ</p></td><td><p>Petrópolis</p></td><td><p>330390</p></td><td><p>1</p></td><td><p>43</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XIV</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>RN</p></td><td><p>Felipe Guerra</p></td><td><p>240370</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>RN</p></td><td><p>Itajá</p></td><td><p>240485</p></td><td><p>1</p></td><td><p>3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XV</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>RR</p></td><td><p>Amajari</p></td><td><p>140002</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>RR</p></td><td><p>Rorainópolis</p></td><td><p>140047</p></td><td><p>1</p></td><td><p>13</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XVI</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>RS</p></td><td><p>Cruz Alta</p></td><td><p>430610</p></td><td><p>1</p></td><td><p>19</p></td></tr><tr><td><p>RS</p></td><td><p>Espumoso</p></td><td><p>430750</p></td><td><p>3</p></td><td><p>4</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XVII</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>SC</p></td><td><p>Antônio Carlos</p></td><td><p>420120</p></td><td><p>1</p></td><td><p>3</p></td></tr><tr><td><p>SC</p></td><td><p>Ibirama</p></td><td><p>420690</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p>SC</p></td><td><p>Itajaí</p></td><td><p>420820</p></td><td><p>20</p></td><td><p>54</p></td></tr><tr><td><p>SC</p></td><td><p>Laurentino</p></td><td><p>420950</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>SC</p></td><td><p>São Miguel do Oeste</p></td><td><p>421720</p></td><td><p>1</p></td><td><p>10</p></td></tr><tr><td><p>SC</p></td><td><p>Tijucas</p></td><td><p>421800</p></td><td><p>1</p></td><td><p>12</p></td></tr><tr><td><p>SC</p></td><td><p>Trombudo Central</p></td><td><p>421860</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>SC</p></td><td><p>Xanxerê</p></td><td><p>421950</p></td><td><p>1</p></td><td><p>11</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XVIII</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>SE</p></td><td><p>Maruim</p></td><td><p>280400</p></td><td><p>1</p></td><td><p>7</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XIX</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>SP</p></td><td><p>Álvares Machado</p></td><td><p>350130</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>SP</p></td><td><p>Américo Brasiliense</p></td><td><p>350170</p></td><td><p>6</p></td><td><p>4</p></td></tr><tr><td><p>SP</p></td><td><p>Caieiras</p></td><td><p>350900</p></td><td><p>22</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>Guaratinguetá</p></td><td><p>351840</p></td><td><p>9</p></td><td><p>9</p></td></tr><tr><td><p>SP</p></td><td><p>Ibiúna</p></td><td><p>351970</p></td><td><p>18</p></td><td><p>12</p></td></tr><tr><td><p>SP</p></td><td><p>Itu</p></td><td><p>352390</p></td><td><p>6</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>Mairiporã</p></td><td><p>352850</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>SP</p></td><td><p>Monte Aprazível</p></td><td><p>353140</p></td><td><p>6</p></td><td><p>3</p></td></tr><tr><td><p>SP</p></td><td><p>Nipoã</p></td><td><p>353270</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>Paulo de Faria</p></td><td><p>353660</p></td><td><p>1</p></td><td><p>3</p></td></tr><tr><td><p>SP</p></td><td><p>Pedregulho</p></td><td><p>353700</p></td><td><p>2</p></td><td><p>5</p></td></tr><tr><td><p>SP</p></td><td><p>Presidente Epitácio</p></td><td><p>354130</p></td><td><p>1</p></td><td><p>9</p></td></tr><tr><td><p>SP</p></td><td><p>Sales</p></td><td><p>354480</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>SP</p></td><td><p>Santa Bárbara d'Oeste</p></td><td><p>354580</p></td><td><p>1</p></td><td><p>8</p></td></tr><tr><td><p>SP</p></td><td><p>Taguaí</p></td><td><p>355300</p></td><td><p>1</p></td><td><p>3</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Anexo - XX</p></td></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>ESF-Descredenciar</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>TO</p></td><td><p>Itaguatins</p></td><td><p>171070</p></td><td><p>1</p></td><td><p>2</p></td></tr></table>
+| Anexo - I |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| BA | Cabaceiras do Paraguaçu | 290485 | 1 | 8 |
+| BA | Mirangaba | 292140 | 1 | 7 |
+| BA | Paripiranga | 292380 | 1 | 8 |
+| BA | Santaluz | 292800 | 1 | 8 |
+| Anexo - II |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| CE | Banabuiú | 230185 | 1 | 8 |
+| CE | Jijoca de Jericoacoara | 230725 | 2 | 7 |
+| CE | Lavras da Mangabeira | 230750 | 2 | 10 |
+| CE | Monsenhor Tabosa | 230860 | 1 | 7 |
+| Anexo - III |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| ES | Governador Lindenberg | 320225 | 1 | 4 |
+| Anexo - IV |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| GO | Águas Lindas de Goiás | 520025 | 4 | 18 |
+| GO | Aparecida de Goiânia | 520140 | 50 | 69 |
+| GO | Flores de Goiás | 520790 | 1 | 5 |
+| GO | Goiânia | 520870 | 29 | 193 |
+| GO | Hidrolândia | 520970 | 1 | 7 |
+| GO | Jussara | 521220 | 1 | 7 |
+| GO | Maurilândia | 521300 | 4 | 2 |
+| GO | Nova Glória | 521486 | 2 | 2 |
+| GO | Trindade | 522140 | 1 | 32 |
+| Anexo - V |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| MA | São José de Ribamar | 211120 | 37 | 47 |
+| Anexo - VI |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| MG | Botelhos | 310840 | 3 | 4 |
+| MG | Capelinha | 311230 | 1 | 11 |
+| MG | Conceição dos Ouros | 311780 | 1 | 4 |
+| MG | Divinolândia de Minas | 312220 | 1 | 3 |
+| MG | Ibiaí | 312960 | 1 | 3 |
+| MG | Jacutinga | 313490 | 6 | 5 |
+| MG | Mário Campos | 314015 | 2 | 5 |
+| MG | Muzambinho | 314410 | 2 | 8 |
+| MG | Perdizes | 314980 | 1 | 6 |
+| MG | Sabinópolis | 315680 | 2 | 6 |
+| MG | Santa Luzia | 315780 | 36 | 45 |
+| Anexo - VII |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| MS | Ribas do Rio Pardo | 500710 | 1 | 4 |
+| Anexo - VIII |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| MT | Rosário Oeste | 510770 | 2 | 4 |
+| Anexo - IX |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| PA | Belém | 150140 | 24 | 109 |
+| PA | Bragança | 150170 | 14 | 41 |
+| PA | Cachoeira do Piriá | 150195 | 3 | 8 |
+| PA | Chaves | 150250 | 2 | 4 |
+| PA | Ourém | 150540 | 1 | 7 |
+| PA | Piçarra | 150563 | 1 | 5 |
+| PA | Quatipuru | 150611 | 2 | 4 |
+| PA | Santana do Araguaia | 150670 | 2 | 11 |
+| PA | Santarém | 150680 | 2 | 51 |
+| PA | São Caetano de Odivelas | 150710 | 1 | 6 |
+| PA | São Geraldo do Araguaia | 150745 | 4 | 9 |
+| PA | Sapucaia | 150775 | 1 | 2 |
+| PA | Tucuruí | 150810 | 1 | 23 |
+| PA | Vigia | 150820 | 3 | 9 |
+| Anexo - X |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| PB | Solânea | 251600 | 1 | 11 |
+| Anexo - XI |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| PE | Arcoverde | 260120 | 3 | 24 |
+| PE | Inajá | 260700 | 2 | 6 |
+| PE | Paulista | 261070 | 14 | 44 |
+| PE | São Joaquim do Monte | 261330 | 1 | 10 |
+| Anexo - XII |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| PR | Cruz Machado | 410680 | 1 | 5 |
+| PR | Medianeira | 411580 | 3 | 7 |
+| PR | Nova Santa Bárbara | 411721 | 1 | 1 |
+| PR | São Mateus do Sul | 412560 | 1 | 6 |
+| Anexo - XIII |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| RJ | Angra dos Reis | 330010 | 23 | 59 |
+| RJ | Macaé | 330240 | 1 | 29 |
+| RJ | Petrópolis | 330390 | 1 | 43 |
+| Anexo - XIV |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| RN | Felipe Guerra | 240370 | 1 | 2 |
+| RN | Itajá | 240485 | 1 | 3 |
+| Anexo - XV |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| RR | Amajari | 140002 | 1 | 4 |
+| RR | Rorainópolis | 140047 | 1 | 13 |
+| Anexo - XVI |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| RS | Cruz Alta | 430610 | 1 | 19 |
+| RS | Espumoso | 430750 | 3 | 4 |
+| Anexo - XVII |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| SC | Antônio Carlos | 420120 | 1 | 3 |
+| SC | Ibirama | 420690 | 1 | 7 |
+| SC | Itajaí | 420820 | 20 | 54 |
+| SC | Laurentino | 420950 | 1 | 2 |
+| SC | São Miguel do Oeste | 421720 | 1 | 10 |
+| SC | Tijucas | 421800 | 1 | 12 |
+| SC | Trombudo Central | 421860 | 1 | 2 |
+| SC | Xanxerê | 421950 | 1 | 11 |
+| Anexo - XVIII |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| SE | Maruim | 280400 | 1 | 7 |
+| Anexo - XIX |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| SP | Álvares Machado | 350130 | 2 | 6 |
+| SP | Américo Brasiliense | 350170 | 6 | 4 |
+| SP | Caieiras | 350900 | 22 | 0 |
+| SP | Guaratinguetá | 351840 | 9 | 9 |
+| SP | Ibiúna | 351970 | 18 | 12 |
+| SP | Itu | 352390 | 6 | 0 |
+| SP | Mairiporã | 352850 | 2 | 8 |
+| SP | Monte Aprazível | 353140 | 6 | 3 |
+| SP | Nipoã | 353270 | 1 | 1 |
+| SP | Paulo de Faria | 353660 | 1 | 3 |
+| SP | Pedregulho | 353700 | 2 | 5 |
+| SP | Presidente Epitácio | 354130 | 1 | 9 |
+| SP | Sales | 354480 | 2 | 1 |
+| SP | Santa Bárbara d'Oeste | 354580 | 1 | 8 |
+| SP | Taguaí | 355300 | 1 | 3 |
+| Anexo - XX |  |  |  |  |
+| UF | Município | IBGE | ESF-Descredenciar | Credenciados Atualizado |
+| TO | Itaguatins | 171070 | 1 | 2 |

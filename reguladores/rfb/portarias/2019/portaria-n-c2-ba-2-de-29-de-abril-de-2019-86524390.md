@@ -35,8 +35,18 @@ Resultado da seleção de vídeos para participação no Concurso Audiovisual In
 
 Categoria: Alunos
 
-<table><tr></tr><tr><td><p>Título do vídeo</p></td><td><p>IES</p></td><td><p>Cidade/Estado</p></td></tr><tr><td><p>Alunos a caminho da cidadania - NAF/UNESC</p></td><td><p>União de Ensino Superior de Campina Grande</p></td><td><p>Campina Grande/Paraíba</p></td></tr><tr><td><p>Depoimento dos alunos do NAF - Núcleo de Apoio Contábil e Fiscal do UDF</p></td><td><p>Centro Universitário do Distrito Federal - UDF</p></td><td><p>Brasília/DF</p></td></tr><tr><td><p>Mutirão DIRPF NAF UNOESC Joaçaba - Ciências Contábeis</p></td><td><p>Universidade do Oeste de Santa Catarina</p></td><td><p>Joaçaba/Santa Catarina</p></td></tr><tr><td><p>NAF Faculdade La Salle - Acadêmico Renan Simon</p></td><td><p>Faculdade La Salle</p></td><td><p>Lucas do Rio Verde/Mato Grosso</p></td></tr></table>
+| Título do vídeo | IES | Cidade/Estado |
+| --- | --- | --- |
+| Alunos a caminho da cidadania - NAF/UNESC | União de Ensino Superior de Campina Grande | Campina Grande/Paraíba |
+| Depoimento dos alunos do NAF - Núcleo de Apoio Contábil e Fiscal do UDF | Centro Universitário do Distrito Federal - UDF | Brasília/DF |
+| Mutirão DIRPF NAF UNOESC Joaçaba - Ciências Contábeis | Universidade do Oeste de Santa Catarina | Joaçaba/Santa Catarina |
+| NAF Faculdade La Salle - Acadêmico Renan Simon | Faculdade La Salle | Lucas do Rio Verde/Mato Grosso |
 
 Categoria: Instituição de Ensino Superior
 
-<table><tr></tr><tr><td><p>Título do vídeo</p></td><td><p>IES</p></td><td><p>Cidade/Estado</p></td></tr><tr><td><p>NAF Itinerante</p></td><td><p>Universidade Vale do Rio Doce - UNIVALE</p></td><td><p>Governador Valadares/MG</p></td></tr><tr><td><p>NAF/UNESC e Truck da cidadania: a serviço da comunidade</p></td><td><p>União de Ensino Superior de Campina Grande</p></td><td><p>Campina Grande/Paraíba</p></td></tr><tr><td><p>Núcleo de Apoio Fiscal e Contábil (NAF) - Faculdade La Salle</p></td><td><p>Faculdade La Salle</p></td><td><p>Lucas do Rio Verde/Mato Grosso</p></td></tr><tr><td><p>Projeto NAF na UNDB</p></td><td><p>Centro Universitário Unidade de Ensino Superior Dom Bosco</p></td><td><p>São Luís/ MA</p></td></tr></table>
+| Título do vídeo | IES | Cidade/Estado |
+| --- | --- | --- |
+| NAF Itinerante | Universidade Vale do Rio Doce - UNIVALE | Governador Valadares/MG |
+| NAF/UNESC e Truck da cidadania: a serviço da comunidade | União de Ensino Superior de Campina Grande | Campina Grande/Paraíba |
+| Núcleo de Apoio Fiscal e Contábil (NAF) - Faculdade La Salle | Faculdade La Salle | Lucas do Rio Verde/Mato Grosso |
+| Projeto NAF na UNDB | Centro Universitário Unidade de Ensino Superior Dom Bosco | São Luís/ MA |

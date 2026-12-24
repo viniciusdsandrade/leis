@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62578/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62578/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62578"
-sha256_texto: "bcdef2c90da6e79f86f11f23d2405d7db757ddc44c6f92e29d25489a4cd6a7c7"
+sha256_texto: "36a67a597df909efb0a1bd112104ec69ff40d66beea44d878547764385e11bfc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 4, de 25 de março de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 **Art. 1º** Incluído no Registro de Despachantes Aduaneiros, com automática exclusão do Registro de Ajudante de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDUARDO  			LUIZ GIARETTA GALDINO DA SILVA</p>  		</td>  		<td>  			<p>019.095.069-23</p>  		</td>  		<td>  			<p>10909.000004/2001-15</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| EDUARDO LUIZ GIARETTA GALDINO DA SILVA | 019.095.069-23 | 10909.000004/2001-15 |
 
 **Art. 2º** O Despachante Aduaneiro retromencionado, também deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins da sua efetivação no Registro Informatizado de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16, de 08/06/2012, publicado no DOU de 11/06/2012.
 

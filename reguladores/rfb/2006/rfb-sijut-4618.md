@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4618/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4618/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4618"
-sha256_texto: "eaeb09e6f8e5cb9b4926d7a80523c750dbde3ac38ed358813eb77eae3424fafb"
+sha256_texto: "7cb6e904c6fcd8fcef6ad1f799921c6a1c57c0947e0de33b5b168237c2fe4ab2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 39, de 3 de agosto de 2006
@@ -29,7 +29,10 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA III-R U5 CLOVE 28/11/2005 III-R U5 CLOVE MENTHOL 28/11/2005
 
-<table>   <tbody><tr>     <td>    <p>CLASSE FISCAL</p>      </td>    <td>    <p>MARCA COMERCIAL</p>      </td>    <td>    <p>VERSÃO</p>       </td>    <td>    <p>VIGÊNCIA</p>      </td>    </tr>   <tr>    <td>    <p>III-R</p>       </td>    <td>    <p>U5</p>      </td>    <td>    <p>CLOVE</p>      </td>    <td>     <p>28/11/2005</p>      </td>    </tr>   <tr>    <td>    <p>III-R</p>      </td>    <td>     <p>U5</p>      </td>    <td>    <p>CLOVE MENTHOL</p>      </td>    <td>    <p>28/11/2005</p>       </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| III-R | U5 | CLOVE | 28/11/2005 |
+| III-R | U5 | CLOVE MENTHOL | 28/11/2005 |
 
 **Art. 2º** Os enquadramentos a que se refere o art. 1º foram comunicados à Secretaria da Receita Federal pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

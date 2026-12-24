@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40338/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40338/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40338"
-sha256_texto: "675eb7d75dffb4642820d9e2f07dc885272e584e45adbd155e2f790de3c892ce"
+sha256_texto: "0759cd7fd8b3811812e912149921f8c8bc0371c2ed423ee7bb80bd631eb49afd"
 baixado_em: "2026-10-21"
 ---
 # Portaria Derat/SPO nº 63, de 25 de fevereiro de 2013
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista nos inciso XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>Nome Empresarial </p>    </td>    <td>    <p>Processo </p>    </td>    <td>    <p>Dt. Efeito </p>    </td>   </tr>   <tr>    <td>    <p>59.225.284/0001-67</p>    </td>    <td>    <p>Editora Três Ltda</p>    </td>    <td>    <p>19515-722.740/2012-71</p>    </td>    <td>    <p>01/03/2013</p>    </td>   </tr>  </table>
+| CNPJ | Nome Empresarial | Processo | Dt. Efeito |
+| --- | --- | --- | --- |
+| 59.225.284/0001-67 | Editora Três Ltda | 19515-722.740/2012-71 | 01/03/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

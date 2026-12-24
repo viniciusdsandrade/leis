@@ -27,6 +27,10 @@ baixado_em: 2026-11-28
 
 **1. Escola Politécnica de MinasGerais – POLIMIG**
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Unisys  Brasil Ltda      </p><p></p>            </td>   <td>    <p>           33.426.420/0009-40      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número: POL2242012, nome: TPLINUX, versão: T.CA.03c00,  código MD-5: 514d5449a83e98c37266897034717c6f *SC_BEET      </p><p></p>            </td>  </tr><tr><td>    <p>           Seek  Sistemas &amp; Serviços Ltda      </p><p></p>            </td>   <td>    <p>           39.241.104/0001-23      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número:                          POL2622012, nome: PDVSEEK, versão: 1.10.20, código MD-5: 9BA6048FD27E461075E982AC8AB009AE  *PDVSEEK      </p><p></p>            </td>  </tr><tr><td>    <p>           Apotheke  Serviços de Informatica Ltda - EPP      </p><p></p>            </td>   <td>    <p>           74.673.325/0001-05      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número:                          POL2472012, nome: SEVENSHOP, versão: 1.0, código MD-5: AC6982B9E978C829DB8489909F9E6D9C  *PDV      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Unisys Brasil Ltda | 33.426.420/0009-40 | Laudo de Análise Funcional de PAF-ECF número: POL2242012, nome: TPLINUX, versão: T.CA.03c00, código MD-5: 514d5449a83e98c37266897034717c6f \*SC\_BEET |
+| Seek Sistemas &amp; Serviços Ltda | 39.241.104/0001-23 | Laudo de Análise Funcional de PAF-ECF número: POL2622012, nome: PDVSEEK, versão: 1.10.20, código MD-5: 9BA6048FD27E461075E982AC8AB009AE \*PDVSEEK |
+| Apotheke Serviços de Informatica Ltda - EPP | 74.673.325/0001-05 | Laudo de Análise Funcional de PAF-ECF número: POL2472012, nome: SEVENSHOP, versão: 1.0, código MD-5: AC6982B9E978C829DB8489909F9E6D9C \*PDV |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

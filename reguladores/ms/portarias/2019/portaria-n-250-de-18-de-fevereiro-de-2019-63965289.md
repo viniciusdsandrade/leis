@@ -49,6 +49,10 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIO CREDENCIADO - NÚCLEO AMPLIADO DE SAÚDE DA FAMÍLIA E ATENÇÃO BÁSICA (NASF-AB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>NASF 1</p></td><td><p>NASF 2</p></td><td><p>NASF 3</p></td></tr><tr><td></td><td></td><td></td><td><p>NASF 1 Novo Credenciamento</p></td><td><p>Total NASF 1*</p></td><td><p>NASF 2 Novo Credenciamento</p></td><td><p>Total NASF 2*</p></td><td><p>NASF 3 Novo Credenciamento</p></td><td><p>Total NASF 3*</p></td></tr><tr><td><p>MG</p></td><td><p>310900</p></td><td><p>Brumadinho</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr></table>
+| UF | IBGE | Município | NASF 1 | NASF 2 | NASF 3 |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | NASF 1 Novo Credenciamento | Total NASF 1\* | NASF 2 Novo Credenciamento | Total NASF 2\* | NASF 3 Novo Credenciamento | Total NASF 3\* |
+| MG | 310900 | Brumadinho | 1 | 2 | 0 | 0 | 0 | 0 |
+| TOTAL | 1 | 2 | 0 | 0 | 0 | 0 |  |  |
 
 (\*) Considera o credenciamento autorizado na respectiva Portaria somado aos credenciamentos anteriormente publicados pelo Ministério da Saúde.

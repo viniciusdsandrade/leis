@@ -67,4 +67,9 @@ Regulamento sobre Áreas Locais para o Serviço Telefônico Fixo Comutado Destin
 
 ## ANEXO I — Áreas Locais formadas por conjunto de municípios criadas em decorrência de Continuidade Urbana ou outro critério legado
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Nome AL</p></td><td><p>Municípios</p></td><td><p>Código Nacional</p></td></tr><tr><td><p>PI</p></td><td><p>Área Local de Parnaíba</p></td><td><p>Parnaíba</p></td><td><p>68</p></td></tr><tr><td></td><td></td><td><p>Ilha Grande</p></td><td></td></tr><tr><td></td><td></td><td><p>Luis Correia</p></td><td></td></tr><tr><td></td><td></td><td><p>Cajueiro da Praia</p></td><td></td></tr></table>
+| UF | Nome AL | Municípios | Código Nacional |
+| --- | --- | --- | --- |
+| PI | Área Local de Parnaíba | Parnaíba | 68 |
+|  |  | Ilha Grande |  |
+|  |  | Luis Correia |  |
+|  |  | Cajueiro da Praia |  |

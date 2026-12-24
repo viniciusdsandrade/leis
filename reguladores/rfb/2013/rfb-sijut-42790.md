@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42790/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42790/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42790"
-sha256_texto: "fe05aa8e9792db9d044ddd1ede89f94732426d3dbf5ff7d9aefbd8a14be19d8e"
+sha256_texto: "35262da43bf83ec00b0fd52b4fcf3384e5b6f3fea3b315463b4f3601107be6a8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 25, de 11 de junho de 2013
@@ -25,7 +25,9 @@ Pelo presente ATO DECLARATÓRIO EXECUTIVO, o Delegado da Receita Federal do Bras
 
 **Art. 1º** - INAPTA a inscrição no CNPJ - Cadastro Nacional da Pessoa Jurídica do contribuinte abaixo, por motivo de não ter sido localizado no endereço constante no CNPJ.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>PROC. ADMINISTRATIVO </p>    </td>   </tr>   <tr>    <td>    <p>10.529.959/0001-72 </p>    </td>    <td>    <p>S.G.O AGRIBUSINESS LTDA </p>    </td>    <td>    <p>10140.720526/2013-91 </p>    </td>   </tr>  </table>
+| CNPJ | CONTRIBUINTE | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 10.529.959/0001-72 | S.G.O AGRIBUSINESS LTDA | 10140.720526/2013-91 |
 
 **Art. 2º** - É considerado inidôneo, não produzindo efeitos tributários em favor de terceiro interessado, o documento emitido por pessoa jurídica cuja inscrição no CNPJ tenha sido declarada inapta.
 

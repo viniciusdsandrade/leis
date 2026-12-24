@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64187/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64187/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64187"
-sha256_texto: "43eac1ece6d84881ad75f5b1f81354688ba64e18f6f4630882876c1d30e02f3e"
+sha256_texto: "78867f824daa9779b4183149917b1333e2590cd2678e50cd1db775f74098e536"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF08 nº 63, de 14 de maio de 2015
@@ -33,4 +33,11 @@ JOSÉ GUILHERME ANTUNES DE VASCONCELOS
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Número  			da Família</p>  		</td>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Origem</p>  		</td>  		<td>  			<p>CNPJ  			básico (8 posições)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>181399294731081213047322</p>  		</td>  		<td>  			<p>DRF  			- Jundiaí</p>  		</td>  		<td>  			<p>10.702.510</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>182494751631081213040277</p>  		</td>  		<td>  			<p>DRF  			- Jundiaí</p>  		</td>  		<td>  			<p>10.702.510</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>207917060626071217047235</p>  		</td>  		<td>  			<p>DRF  			- Campinas</p>  		</td>  		<td>  			<p>10.721.894</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>249327095227061213047036</p>  		</td>  		<td>  			<p>DRF  			- Jundiaí</p>  		</td>  		<td>  			<p>11.424.414</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>271075760924071217044678</p>  		</td>  		<td>  			<p>DRF  			- Campinas</p>  		</td>  		<td>  			<p>10.721.894</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>308048807126071213042301</p>  		</td>  		<td>  			<p>DRF  			- Campinas</p>  		</td>  		<td>  			<p>10.721.894</p>  		</td>  	</tr>  </table>
+| Número da Família | Delegacia da Receita Federal do Brasil de Origem | CNPJ básico (8 posições) |
+| --- | --- | --- |
+| 181399294731081213047322 | DRF - Jundiaí | 10.702.510 |
+| 182494751631081213040277 | DRF - Jundiaí | 10.702.510 |
+| 207917060626071217047235 | DRF - Campinas | 10.721.894 |
+| 249327095227061213047036 | DRF - Jundiaí | 11.424.414 |
+| 271075760924071217044678 | DRF - Campinas | 10.721.894 |
+| 308048807126071213042301 | DRF - Campinas | 10.721.894 |

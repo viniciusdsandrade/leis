@@ -33,11 +33,15 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica aprovada a seguinte Linha de Cuidado do Sobrepeso e da Obesidade:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Rede Regional de Atenção à Saúde (RRAS) Linha de Cuidado do Sobrepeso e da Obesidade</p></td></tr><tr><td><p>MG</p></td><td><p>RAS Centro: Belo Horizonte/ Nova Lima/ Caeté, Betim, Contagem, Curvelo, Guanhães, Itabira, João Monlevade, Ouro Preto, Sete Lagoas e Vespasiano.</p></td></tr></table>
+| UF | Rede Regional de Atenção à Saúde (RRAS) Linha de Cuidado do Sobrepeso e da Obesidade |
+| --- | --- |
+| MG | RAS Centro: Belo Horizonte/ Nova Lima/ Caeté, Betim, Contagem, Curvelo, Guanhães, Itabira, João Monlevade, Ouro Preto, Sete Lagoas e Vespasiano. |
 
 **Art. 2º** Fica habilitado o estabelecimento de saúde a seguir, na Assistência de Alta Complexidade ao Indivíduo com Obesidade (código 02.03):
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES/GESTÃO</p></td><td><p>Razão Social/Nome fantasia/Município/UF</p></td></tr><tr><td><p>13.025.354/0001-32</p></td><td><p>0026840/Municipal</p></td><td><p>COMPLEXO HOSPITALAR SAO FRANCISCO - FUNDACAO HOSPITALAR SAO FRANCISCO DE ASSIS FHSFA - BELO HORIZONTE/MG</p></td></tr></table>
+| CNPJ | CNES/GESTÃO | Razão Social/Nome fantasia/Município/UF |
+| --- | --- | --- |
+| 13.025.354/0001-32 | 0026840/Municipal | COMPLEXO HOSPITALAR SAO FRANCISCO - FUNDACAO HOSPITALAR SAO FRANCISCO DE ASSIS FHSFA - BELO HORIZONTE/MG |
 
 **Art. 3º** Fica estabelecido que o Fundo Nacional de Saúde adotará as medidas necessárias para as transferências mensais dos recursos financeiros ao Fundo Municipal de Saúde de Belo Horizonte, após a apuração da produção aprovada e registrada pelo gestor municipal de Belo Horizonte na Base de Dados do Sistemas de Informações do SUS, mediante processo autorizativo encaminhado pela Secretaria de Atenção à Saúde.
 

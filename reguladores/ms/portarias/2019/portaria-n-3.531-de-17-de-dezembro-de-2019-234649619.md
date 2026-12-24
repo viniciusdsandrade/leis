@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Estado de Santa Catarina na Propo
 
 **Art. 1º** Fica habilitada a Unidade de Internação em Cuidados Prolongados - UCP no Hospital Trombudo Central, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>SC</p></td><td><p>420000</p></td><td><p>TROMBUDO CENTRAL</p></td><td><p>HOSPITAL TROMBUDO CENTRAL</p></td><td><p>2377373</p></td><td><p>ESTADUAL</p></td><td><p>102595</p></td><td><p>UCP</p></td><td><p>09.08 - UNIDADE DE INTERNAÇÃO EM CUIDADOS PROLONGADOS (UCP)</p></td><td><p>60</p></td><td><p>60</p></td><td><p>4.281.450,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | 420000 | TROMBUDO CENTRAL | HOSPITAL TROMBUDO CENTRAL | 2377373 | ESTADUAL | 102595 | UCP | 09.08 - UNIDADE DE INTERNAÇÃO EM CUIDADOS PROLONGADOS (UCP) | 60 | 60 | 4.281.450,00 |
 
 **Parágrafo único.** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação n° 6/GM/MS, de 28 de setembro de 2017, Capítulo II Seção XI, artigos 948 a 966 terão suspensos os efeitos de seu cadastramento.
 

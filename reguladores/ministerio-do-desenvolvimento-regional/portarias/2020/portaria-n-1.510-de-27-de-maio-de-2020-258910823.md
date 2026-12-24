@@ -21,7 +21,21 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Santo Amaro</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>100-A</p></td><td><p>28/04/2020</p></td><td><p>59051.008943/2020-80</p></td></tr><tr><td><p>MG</p></td><td><p>Campos Gerais</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>3.192</p></td><td><p>12/03/2020</p></td><td><p>59051.008874/2020-12</p></td></tr><tr><td><p>MG</p></td><td><p>Goiabeira</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>995</p></td><td><p>02/03/2020</p></td><td><p>59051.008936/2020-88</p></td></tr><tr><td><p>MG</p></td><td><p>Olhos-D`Água</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>2.398</p></td><td><p>17/04/2020</p></td><td><p>59051.008937/2020-22</p></td></tr><tr><td><p>MG</p></td><td><p>Resplendor</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>128</p></td><td><p>05/03/2020</p></td><td><p>59051.008920/2020-75</p></td></tr><tr><td><p>RS</p></td><td><p>Carazinho</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>050</p></td><td><p>13/05/2020</p></td><td><p>59051.008904/2020-82</p></td></tr><tr><td><p>RS</p></td><td><p>Cerro Largo</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2.527</p></td><td><p>29/04/2020</p></td><td><p>59051.008783/2020-79</p></td></tr><tr><td><p>RS</p></td><td><p>Salvador das Missões</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>106</p></td><td><p>13/05/2020</p></td><td><p>59051.008931/2020-55</p></td></tr><tr><td><p>RS</p></td><td><p>Tapes</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>037</p></td><td><p>15/04/2020</p></td><td><p>59051.008918/2020-04</p></td></tr><tr><td><p>RS</p></td><td><p>Tavares</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>5.724</p></td><td><p>08/04/2020</p></td><td><p>59051.008932/2020-08</p></td></tr><tr><td><p>RS</p></td><td><p>Três Passos</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>041</p></td><td><p>05/05/2020</p></td><td><p>59051.008952/2020-71</p></td></tr><tr><td><p>RS</p></td><td><p>Vale Real</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>039</p></td><td><p>19/05/2020</p></td><td><p>59051.008976/2020-20</p></td></tr><tr><td><p>RS</p></td><td><p>Vespasiano Correa</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>023</p></td><td><p>22/04/2020</p></td><td><p>59051.008917/2020-51</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Santo Amaro | Chuvas Intensas - 1.3.2.1.4 | 100-A | 28/04/2020 | 59051.008943/2020-80 |
+| MG | Campos Gerais | Chuvas Intensas - 1.3.2.1.4 | 3.192 | 12/03/2020 | 59051.008874/2020-12 |
+| MG | Goiabeira | Inundações - 1.2.1.0.0 | 995 | 02/03/2020 | 59051.008936/2020-88 |
+| MG | Olhos-D\`Água | Chuvas Intensas - 1.3.2.1.4 | 2.398 | 17/04/2020 | 59051.008937/2020-22 |
+| MG | Resplendor | Chuvas Intensas - 1.3.2.1.4 | 128 | 05/03/2020 | 59051.008920/2020-75 |
+| RS | Carazinho | Estiagem - 1.4.1.1.0 | 050 | 13/05/2020 | 59051.008904/2020-82 |
+| RS | Cerro Largo | Estiagem - 1.4.1.1.0 | 2.527 | 29/04/2020 | 59051.008783/2020-79 |
+| RS | Salvador das Missões | Estiagem - 1.4.1.1.0 | 106 | 13/05/2020 | 59051.008931/2020-55 |
+| RS | Tapes | Estiagem - 1.4.1.1.0 | 037 | 15/04/2020 | 59051.008918/2020-04 |
+| RS | Tavares | Estiagem - 1.4.1.1.0 | 5.724 | 08/04/2020 | 59051.008932/2020-08 |
+| RS | Três Passos | Estiagem - 1.4.1.1.0 | 041 | 05/05/2020 | 59051.008952/2020-71 |
+| RS | Vale Real | Estiagem - 1.4.1.1.0 | 039 | 19/05/2020 | 59051.008976/2020-20 |
+| RS | Vespasiano Correa | Estiagem - 1.4.1.1.0 | 023 | 22/04/2020 | 59051.008917/2020-51 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

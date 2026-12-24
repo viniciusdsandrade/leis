@@ -130,19 +130,50 @@ II - quantidade de cana-de-açúcar remetida e valores de base de cálculo e de 
 
 ## ANEXO I — ESTABELECIMENTO DA CONTRIBUINTE LOCALIZADO NO ESTADO DE MINAS GERAIS
 
-<table><tbody><tr><td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>UF</p> </td> </tr><tr><td> <p>08.070.508/0141-28</p> </td> <td> <p>001771145.00-95</p> </td> <td> <p>RAIZEN ENERGIA S. A</p> </td> <td> <p>MG</p> </td> </tr></tbody></table>
+| CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL | UF |
+| --- | --- | --- | --- |
+| 08.070.508/0141-28 | 001771145.00-95 | RAIZEN ENERGIA S. A | MG |
 
 ## ANEXO II — ESTABELECIMENTO DA CONTRIBUINTE LOCALIZADO NO ESTADO DE SÃO PAULO
 
-<table><tbody><tr><td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>UF</p> </td> </tr><tr><td> <p>08.070.508/0124-27</p> </td> <td> <p>349.020.940.114</p> </td> <td> <p>RAIZEN ENERGIA S.A</p> </td> <td> <p>SP</p> </td> </tr></tbody></table>
+| CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL | UF |
+| --- | --- | --- | --- |
+| 08.070.508/0124-27 | 349.020.940.114 | RAIZEN ENERGIA S.A | SP |
 
 ## ANEXO III — PROPRIEDADES RURAIS MINEIRAS EXPLORADAS PELA CONTRIBUINTE
 
-<table><tbody><tr><td> <p> </p> <p>ITEM</p> </td> <td> <p>CNPJ/CPF</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>ESTABELECIMENTO/</p> <p>PROPRIEDADE RURAL</p> </td> <td> <p>CIDADE</p> </td> <td> <p>UF</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>04.112.129/0003-04</p> </td> <td> <p>001602840.02-62</p> </td> <td> <p>AGROPECUARIA ESMERALDA S.A</p> </td> <td> <p>-</p> </td> <td> <p>UBERABA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>942.892.718-04</p> </td> <td> <p>001792730.00-32</p> </td> <td> <p>ADRIANA PENA</p> </td> <td> <p>FAZENDA GUANABARA</p> </td> <td> <p>UBERABA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>055.009.548-90</p> </td> <td> <p>001376166.00-49</p> </td> <td> <p>LUIS CARLOS DEIENNO</p> </td> <td> <p>FAZENDA SANTA TEREZINHA</p> </td> <td> <p>UBERABA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>071.339.938-48</p> </td> <td> <p>001376267.00-05</p> </td> <td> <p>LUCIANO DEIENNO</p> </td> <td> <p>FAZENDA SÃO FRANCISCO ATALAIA</p> </td> <td> <p>UBERABA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>416.816.146-34</p> </td> <td> <p>001523914.00-90</p> </td> <td> <p>IONE APARECIDA GALVAO</p> </td> <td> <p>FAZENDA LUBELA</p> </td> <td> <p>UBERABA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>196.280.768-17</p> </td> <td> <p>003046344.00-56</p> </td> <td> <p>SIMONE GRAY SOARES BARBOSA</p> </td> <td> <p>FAZENDA SINGAPURA</p> </td> <td> <p>CONQUISTA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>015.131.258-34</p> </td> <td> <p>001206579.00-40</p> </td> <td> <p>LELIO RIBEIRO SOARES</p> </td> <td> <p>FAZENDA CALCUTÁ</p> </td> <td> <p>CONQUISTA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>015.131.258-34</p> </td> <td> <p>001206579.01-21</p> </td> <td> <p>LELIO RIBEIRO SOARES</p> </td> <td> <p>SITIO BOMBAIM</p> </td> <td> <p>CONQUISTA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>071.339.938-48</p> </td> <td> <p>001376267.01-88</p> </td> <td> <p>LUCIANO DEIENNO</p> </td> <td> <p>SÍTIO DONIZETE</p> </td> <td> <p>CONQUISTA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>015.131.258-34</p> </td> <td> <p>001206579.02-02</p> </td> <td> <p>LELIO RIBEIRO SOARES</p> </td> <td> <p>FAZENDA SINGAPURA</p> </td> <td> <p>CONQUISTA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>050.709.298-87</p> </td> <td> <p>001430978.00-67</p> </td> <td> <p>JOSE PLINIO ROMANINI</p> </td> <td> <p>FAZENDA ESPLENDOR</p> </td> <td> <p>UBERABA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>058.914.538-00</p> </td> <td> <p>001130935.02-56</p> </td> <td> <p>ELOY PERES MANSANI JUNIOR</p> </td> <td> <p>FAZENDA LAGO AZUL</p> </td> <td> <p>DELTA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>144.820.108-04</p> </td> <td> <p>001413546.00-20</p> </td> <td> <p>JOSE FERREIRA PENCO FILHO</p> </td> <td> <p>FAZENDA FAZENDINHA</p> </td> <td> <p>DELTA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>036.310.876-91</p> </td> <td> <p>001539563.00-66</p> </td> <td> <p>JOAO GERALDO DE FREITAS</p> </td> <td> <p>FAZENDA PEREIRA E GOMES</p> </td> <td> <p>UBERABA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>004.726.706-20</p> </td> <td> <p>001463722.00-84</p> </td> <td> <p>JOSE ALVES TRINDADE e outro(s)</p> </td> <td> <p>FAZENDA SAO VICENTE I</p> </td> <td> <p>UBERABA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>036.318.506-20</p> </td> <td> <p>001451549.01-76</p> </td> <td> <p>GERALDO DE ASSIS VALIM</p> </td> <td> <p>FAZENDA DONA FILHINHA</p> </td> <td> <p>UBERABA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>063.816.346-34</p> </td> <td> <p>001702521.01-37</p> </td> <td> <p>JOSE JORGE PENA NETO</p> </td> <td> <p>FAZENDA SANTA CÂNDIDA DO CEDRO</p> </td> <td> <p>UBERABA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>071.339.938-48</p> </td> <td> <p>001376267.02-69</p> </td> <td> <p>LUCIANO DEIENNO</p> </td> <td> <p>SÍTIO SÃO MATHEUS</p> </td> <td> <p>UBERABA</p> </td> <td> <p>MG</p> </td> </tr></tbody></table>
+| ITEM | CNPJ/CPF | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL | ESTABELECIMENTO/<br>PROPRIEDADE RURAL | CIDADE | UF |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 04.112.129/0003-04 | 001602840.02-62 | AGROPECUARIA ESMERALDA S.A | - | UBERABA | MG |
+| 2 | 942.892.718-04 | 001792730.00-32 | ADRIANA PENA | FAZENDA GUANABARA | UBERABA | MG |
+| 3 | 055.009.548-90 | 001376166.00-49 | LUIS CARLOS DEIENNO | FAZENDA SANTA TEREZINHA | UBERABA | MG |
+| 4 | 071.339.938-48 | 001376267.00-05 | LUCIANO DEIENNO | FAZENDA SÃO FRANCISCO ATALAIA | UBERABA | MG |
+| 5 | 416.816.146-34 | 001523914.00-90 | IONE APARECIDA GALVAO | FAZENDA LUBELA | UBERABA | MG |
+| 6 | 196.280.768-17 | 003046344.00-56 | SIMONE GRAY SOARES BARBOSA | FAZENDA SINGAPURA | CONQUISTA | MG |
+| 7 | 015.131.258-34 | 001206579.00-40 | LELIO RIBEIRO SOARES | FAZENDA CALCUTÁ | CONQUISTA | MG |
+| 8 | 015.131.258-34 | 001206579.01-21 | LELIO RIBEIRO SOARES | SITIO BOMBAIM | CONQUISTA | MG |
+| 9 | 071.339.938-48 | 001376267.01-88 | LUCIANO DEIENNO | SÍTIO DONIZETE | CONQUISTA | MG |
+| 10 | 015.131.258-34 | 001206579.02-02 | LELIO RIBEIRO SOARES | FAZENDA SINGAPURA | CONQUISTA | MG |
+| 11 | 050.709.298-87 | 001430978.00-67 | JOSE PLINIO ROMANINI | FAZENDA ESPLENDOR | UBERABA | MG |
+| 12 | 058.914.538-00 | 001130935.02-56 | ELOY PERES MANSANI JUNIOR | FAZENDA LAGO AZUL | DELTA | MG |
+| 13 | 144.820.108-04 | 001413546.00-20 | JOSE FERREIRA PENCO FILHO | FAZENDA FAZENDINHA | DELTA | MG |
+| 14 | 036.310.876-91 | 001539563.00-66 | JOAO GERALDO DE FREITAS | FAZENDA PEREIRA E GOMES | UBERABA | MG |
+| 15 | 004.726.706-20 | 001463722.00-84 | JOSE ALVES TRINDADE e outro(s) | FAZENDA SAO VICENTE I | UBERABA | MG |
+| 16 | 036.318.506-20 | 001451549.01-76 | GERALDO DE ASSIS VALIM | FAZENDA DONA FILHINHA | UBERABA | MG |
+| 17 | 063.816.346-34 | 001702521.01-37 | JOSE JORGE PENA NETO | FAZENDA SANTA CÂNDIDA DO CEDRO | UBERABA | MG |
+| 18 | 071.339.938-48 | 001376267.02-69 | LUCIANO DEIENNO | SÍTIO SÃO MATHEUS | UBERABA | MG |
 
 ## ANEXO IV — TRANSPORTADORES AUTORIZADOS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>UF</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>49.151.483/0018-62</p> </td> <td> <p>002253930.00-06</p> </td> <td> <p>TRANSPORTES IMEDIATO LTDA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>04.309.771/0002-05</p> </td> <td> <p>002008379.00-80</p> </td> <td> <p>TRANSCORTE TRANSPORTES E MECANIZACAO AGRICOLA LTDA</p> </td> <td> <p>MG</p> </td> </tr><tr><td colspan="5"> <p>Itens 3, 4 e 5 inseridos pelo Prot. ICMS 39/26, efeitos a partir de 19.05.26.</p> </td> </tr><tr><td> <p>3</p> </td> <td>23.265.559/0002-20</td> <td>005466260.00-22</td> <td>GISELE DE LOURDES DE ARRUDA LTDA</td> <td>MG</td> </tr><tr><td> <p>4</p> </td> <td>65.785.567/0001-66</td> <td>54757600003</td> <td>CONEXAO AGRO PARTICIPACOES E ADMINISTRACAO LTDA</td> <td>MG</td> </tr><tr><td> <p>5</p> </td> <td>41.322.469/0001-24</td> <td>179.014.547.116</td> <td>TRANSPORTES E SERVICOS PERIM LTDA</td> <td>SP</td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>UF</td></tr>
+<tr><td>1</td><td>49.151.483/0018-62</td><td>002253930.00-06</td><td>TRANSPORTES IMEDIATO LTDA</td><td>MG</td></tr>
+<tr><td>2</td><td>04.309.771/0002-05</td><td>002008379.00-80</td><td>TRANSCORTE TRANSPORTES E MECANIZACAO AGRICOLA LTDA</td><td>MG</td></tr>
+<tr><td colspan="5">Itens 3, 4 e 5 inseridos pelo Prot. ICMS 39/26, efeitos a partir de 19.05.26.</td></tr>
+<tr><td>3</td><td>23.265.559/0002-20</td><td>005466260.00-22</td><td>GISELE DE LOURDES DE ARRUDA LTDA</td><td>MG</td></tr>
+<tr><td>4</td><td>65.785.567/0001-66</td><td>54757600003</td><td>CONEXAO AGRO PARTICIPACOES E ADMINISTRACAO LTDA</td><td>MG</td></tr>
+<tr><td>5</td><td>41.322.469/0001-24</td><td>179.014.547.116</td><td>TRANSPORTES E SERVICOS PERIM LTDA</td><td>SP</td></tr>
+</table>
 
 ## ANEXO V — MODELO DE ROMANEIO PARA TRANSPORTE DE CANA-DE-AÇÚCAR
 

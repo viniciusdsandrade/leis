@@ -33,4 +33,10 @@ ANTECIPAÇÃO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Primárias Discricionárias</p></td></tr><tr><td></td><td><p>Emendas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td><p>Comissão</p></td><td><p>Relator-Geral</p></td><td></td><td></td></tr><tr><td><p>I - ATÉ MARÇO</p></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>60000 Gabinete da Vice-Presidência da República</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3.500.000</p></td><td><p>3.500.000</p></td></tr><tr><td><p>TOTAL ATÉ MARÇO</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3.500.000</p></td><td><p>3.500.000</p></td></tr></table>
+| Órgão | Despesas Primárias Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Emendas | Demais | Total |  |  |  |
+|  | Individuais | Bancada | Comissão | Relator-Geral |  |  |
+| I - ATÉ MARÇO |  |  |  |  |  |  |
+| 60000 Gabinete da Vice-Presidência da República | 0 | 0 | 0 | 0 | 3.500.000 | 3.500.000 |
+| TOTAL ATÉ MARÇO | 0 | 0 | 0 | 0 | 3.500.000 | 3.500.000 |

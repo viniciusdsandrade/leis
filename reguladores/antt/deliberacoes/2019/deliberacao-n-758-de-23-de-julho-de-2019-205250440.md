@@ -31,6 +31,24 @@ Diretor-Geral
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Trecho</p></td><td><p>TKU</p></td></tr><tr><td><p>Araguari - Pedreira Rio das Velhas</p></td><td><p>5.568.776.610</p></td></tr><tr><td><p>Araguari - Roncador Novo</p></td><td><p>401.079.654</p></td></tr><tr><td><p>Boa Vista Nova - Uberaba</p></td><td><p>5.908.774.627</p></td></tr><tr><td><p>Centro Oeste</p></td><td><p>330.076.510</p></td></tr><tr><td><p>Ibiá - Uberaba</p></td><td><p>296.818.297</p></td></tr><tr><td><p>Minas - Bahia</p></td><td><p>1.211.789.127</p></td></tr><tr><td><p>Minas - Rio</p></td><td><p>1.068.885.085</p></td></tr><tr><td><p>Uberaba - Araguari</p></td><td><p>942.505.776</p></td></tr></table>
+| Trecho | TKU |
+| --- | --- |
+| Araguari - Pedreira Rio das Velhas | 5.568.776.610 |
+| Araguari - Roncador Novo | 401.079.654 |
+| Boa Vista Nova - Uberaba | 5.908.774.627 |
+| Centro Oeste | 330.076.510 |
+| Ibiá - Uberaba | 296.818.297 |
+| Minas - Bahia | 1.211.789.127 |
+| Minas - Rio | 1.068.885.085 |
+| Uberaba - Araguari | 942.505.776 |
 
-<table><tr></tr><tr><td><p>Trecho</p></td><td><p>Segmentos</p></td><td><p>Extensão (Km)</p></td></tr><tr><td><p>Araguari - Pedreira Rio das Velhas</p></td><td><p>Araguari (EAU) - Ibiá (EIA)</p><p>Ibiá (EIA) - Garças de Minas (EGS)</p><p>Garças de Minas (EGS) - Divinópolis (EDV)</p><p>Divinópolis (EDV) - Pedreira Rio das Velhas (VWI)</p><p>Barreiro (FBO) - Ferrugem (EFR)</p></td><td><p>294,15</p><p>193,679</p><p>142,333</p><p>180,744</p><p>2,630</p></td></tr><tr><td><p>Araguari - Roncador Novo</p></td><td><p>Araguari (EAU) - Roncador Novo (EPZ)</p></td><td><p>199,667</p></td></tr><tr><td><p>Boa Vista Nova - Uberaba</p></td><td><p>Boa Vista Nova (ZBL) - Uberaba (ZUB)</p><p>Aguaí (ZAI) - Bauxita (ZBA)</p><p>Paulínia (ZOP) - Replan (ZZZ)</p></td><td><p>465,011</p><p>422,375</p><p>9,124</p></td></tr><tr><td><p>Centro Oeste</p></td><td><p>Roncador Novo (EPZ) - Brasília (EBZ)</p><p>Roncador Novo (EPZ) - Estação Pool (EOO)</p><p>Leopoldo Bulhões (ELB) - General Curado (EGA)</p></td><td><p>244,567</p><p>214,383</p><p>120,074</p></td></tr><tr><td><p>Ibiá - Uberaba</p></td><td><p>Ibiá (EIA) - Uberaba (ZUB)</p></td><td><p>271,26</p></td></tr><tr><td><p>Minas - Bahia</p></td><td><p>Capitão Eduardo (ECE) - Monte Azul (EMA)</p><p>Monte Azul (EMA) - São Francisco (DSF)</p><p>São Francisco (DSF) - Campo Formoso (DCF)</p></td><td><p>905,459</p><p>955,028</p><p>347,15</p></td></tr><tr><td><p>Minas - Rio</p></td><td><p>Divinópolis (EDV) - Eng. Bhering (EEB)</p><p>Garças de Minas (EGS) - Eng. Bhering (EEB)</p><p>Eng. Bhering (EEB) - Barra Mansa (EBM)</p></td><td><p>175,48</p><p>215,086</p><p>279,807</p></td></tr><tr><td><p>Uberaba - Araguarari</p></td><td><p>Uberaba (ZUB) - Araguari (EAU)</p></td><td><p>175,485</p></td></tr></table>
+| Trecho | Segmentos | Extensão (Km) |
+| --- | --- | --- |
+| Araguari - Pedreira Rio das Velhas | Araguari (EAU) - Ibiá (EIA)<br>Ibiá (EIA) - Garças de Minas (EGS)<br>Garças de Minas (EGS) - Divinópolis (EDV)<br>Divinópolis (EDV) - Pedreira Rio das Velhas (VWI)<br>Barreiro (FBO) - Ferrugem (EFR) | 294,15<br>193,679<br>142,333<br>180,744<br>2,630 |
+| Araguari - Roncador Novo | Araguari (EAU) - Roncador Novo (EPZ) | 199,667 |
+| Boa Vista Nova - Uberaba | Boa Vista Nova (ZBL) - Uberaba (ZUB)<br>Aguaí (ZAI) - Bauxita (ZBA)<br>Paulínia (ZOP) - Replan (ZZZ) | 465,011<br>422,375<br>9,124 |
+| Centro Oeste | Roncador Novo (EPZ) - Brasília (EBZ)<br>Roncador Novo (EPZ) - Estação Pool (EOO)<br>Leopoldo Bulhões (ELB) - General Curado (EGA) | 244,567<br>214,383<br>120,074 |
+| Ibiá - Uberaba | Ibiá (EIA) - Uberaba (ZUB) | 271,26 |
+| Minas - Bahia | Capitão Eduardo (ECE) - Monte Azul (EMA)<br>Monte Azul (EMA) - São Francisco (DSF)<br>São Francisco (DSF) - Campo Formoso (DCF) | 905,459<br>955,028<br>347,15 |
+| Minas - Rio | Divinópolis (EDV) - Eng. Bhering (EEB)<br>Garças de Minas (EGS) - Eng. Bhering (EEB)<br>Eng. Bhering (EEB) - Barra Mansa (EBM) | 175,48<br>215,086<br>279,807 |
+| Uberaba - Araguarari | Uberaba (ZUB) - Araguari (EAU) | 175,485 |

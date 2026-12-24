@@ -27,4 +27,6 @@ VITOR MONTEIRO
 
 ANEXO (Autorização de Cursos EaD)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201907929</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO DE SERVIÇOS JURÍDICOS E NOTARIAIS (Tecnológico)</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE MÉRITOS</p></td>      <td rowspan="1" colspan="1"><p>MERITOS EDUCACIONAL ASSESSORIA E CONSULTORIA EIRELI</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 201907929 | GESTÃO DE SERVIÇOS JURÍDICOS E NOTARIAIS (Tecnológico) | 500 | FACULDADE MÉRITOS | MERITOS EDUCACIONAL ASSESSORIA E CONSULTORIA EIRELI |

@@ -39,7 +39,13 @@ NÍVEL D: 24.29
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Regional Público do Araguaia / Associação de Saúde Esporte Lazer e Cultura Aselo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 09.055.340/0001-94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 5498465</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Brasil, nº 4.244, Quadra 30, Bairro: Park dos Buritis, Redenção/PA, CEP: 68.550-005.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Regional Público do Araguaia / Associação de Saúde Esporte Lazer e Cultura Aselo
+
+II - CNPJ: 09.055.340/0001-94
+
+III - CNES: 5498465
+
+IV - endereço: Avenida Brasil, nº 4.244, Quadra 30, Bairro: Park dos Buritis, Redenção/PA, CEP: 68.550-005.
 
 **Art. 2º** A classificação concedida ao estabelecimento de saúde, por meio desta Portaria, terá validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

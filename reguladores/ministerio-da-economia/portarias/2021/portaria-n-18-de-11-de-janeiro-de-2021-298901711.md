@@ -27,7 +27,9 @@ CONSIDERANDO que foram esgotadas todas as providências para que a empresa se pr
 
 **Art. 1º** Suspender, por 90 dias, com base no § 4º do art. 27 da Resolução SUFRAMA nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos às linhas dos produtos abaixo listados, da empresa IITA INDUSTRIA DE IMPRESSORAS TECNOLÓGICA LTDA., beneficiária do incentivo previsto no art. 7º, § 4º do Decreto-Lei nº 288, de 28 de fevereiro de 1967, que se encontra inadimplente quanto aos investimentos em P&D previstos nas Portarias Interministeriais MDIC/MCT nº 150, de 15 agosto de 2007, nº 163, de 06 de setembro de 2007, nº 55, de 17 de fevereiro de 2005, nº 405, de 22 de dezembro de 2015, e Resoluções CAS nº 27, de 17 de março de 2006 e nº 151, de 3 de agosto de 2006.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO PRODUTO/CÓDIGO SUFRAMA</p></td>      <td rowspan="1" colspan="1"><p>DOCUMENTO APROBATÓRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fita para Impressão de Poliéster / 1257</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 44, de 06 março de 2009</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO DO PRODUTO/CÓDIGO SUFRAMA | DOCUMENTO APROBATÓRIO |
+| --- | --- |
+| Fita para Impressão de Poliéster / 1257 | Resolução nº 44, de 06 março de 2009 |
 
 **Art. 2º** A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS.
 

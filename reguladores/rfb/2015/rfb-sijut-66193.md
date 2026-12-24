@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66193/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66193/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66193"
-sha256_texto: "dab3ccdfd75cac6e9fbadb4d6608d8c15500279fd75fd5f8edbba1b3cf8c2a81"
+sha256_texto: "4eace5f1a546589dc5c2a4e9840aebfaf248634176e2adfc4f27733572121bbc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cosit nº 20, de 13 de julho de 2015
@@ -27,7 +27,19 @@ DECLARA:
 
 **Art. 1º** Os documentos relacionados na tabela abaixo, emitidos pelo Comitê de Pronunciamentos Contábeis (CPC), não contemplam modificação ou adoção de novos métodos ou critérios contábeis:
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>ASSUNTO</p>  			</td>  			<td>  				<p>  				Data de Divulgação</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Revisão  				de Interpretações Técnicas nº 01</p>  			</td>  			<td>  				<p>17/12/2013</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Revisão  				de Pronunciamentos Técnicos nº 03</p>  			</td>  			<td>  				<p>17/12/2013</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Revisão  				de Pronunciamentos Técnicos nº 04</p>  			</td>  			<td>  				<p>14/08/2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Revisão  				de Pronunciamentos Técnicos nº 05</p>  			</td>  			<td>  				<p>14/08/2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Revisão  				de Pronunciamentos Técnicos nº 06</p>  			</td>  			<td>  				<p>27/11/2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Revisão  				de Pronunciamentos Técnicos nº 07</p>  			</td>  			<td>  				<p>23/12/2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>OCPC  				07 - Evidenciação na Divulgação dos  				Relatórios Contábil-Financeiros de Propósito  				Geral</p>  			</td>  			<td>  				<p>11/11/2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>OCPC  				08 - Reconhecimento de Determinados Ativos e Passivos nos  				Relatórios Contábil-Financeiros de Propósito  				Geral das Distribuidoras de Energia Elétrica</p>  			</td>  			<td>  				<p>9/12/2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ICPC  				09 (R2) - Demonstrações Contábeis  				Individuais, Demonstrações Separadas, Demonstrações  				Consolidadas e Aplicação do Método de  				Equivalência Patrimonial</p>  			</td>  			<td>  				<p>27/11/2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>  				ICPC 19 - Tributos</p>  			</td>  			<td>  				<p>  				27/11/2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>  				ICPC 20 - Limite de  				Ativo de Benefício Definido, Requisitos de Custeio Mínimo  				e sua Interação</p>  			</td>  			<td>  				<p>  				27/11/2014</p>  			</td>  		</tr>  	</table>
+| ASSUNTO | Data de Divulgação |
+| --- | --- |
+| Revisão de Interpretações Técnicas nº 01 | 17/12/2013 |
+| Revisão de Pronunciamentos Técnicos nº 03 | 17/12/2013 |
+| Revisão de Pronunciamentos Técnicos nº 04 | 14/08/2014 |
+| Revisão de Pronunciamentos Técnicos nº 05 | 14/08/2014 |
+| Revisão de Pronunciamentos Técnicos nº 06 | 27/11/2014 |
+| Revisão de Pronunciamentos Técnicos nº 07 | 23/12/2014 |
+| OCPC 07 - Evidenciação na Divulgação dos Relatórios Contábil-Financeiros de Propósito Geral | 11/11/2014 |
+| OCPC 08 - Reconhecimento de Determinados Ativos e Passivos nos Relatórios Contábil-Financeiros de Propósito Geral das Distribuidoras de Energia Elétrica | 9/12/2014 |
+| ICPC 09 (R2) - Demonstrações Contábeis Individuais, Demonstrações Separadas, Demonstrações Consolidadas e Aplicação do Método de Equivalência Patrimonial | 27/11/2014 |
+| ICPC 19 - Tributos | 27/11/2014 |
+| ICPC 20 - Limite de Ativo de Benefício Definido, Requisitos de Custeio Mínimo e sua Interação | 27/11/2014 |
 
 **Art. 2º** Os documentos relacionados na tabela prevista no art. 1º, caso adotados pelas pessoas jurídicas, não provocam efeitos na apuração dos tributos federais, não necessitando de ajustes para a sua aplicação.
 

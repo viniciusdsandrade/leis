@@ -37,7 +37,8 @@ O Anexo Único do Convênio ICMS 01/99 , de 2 de março de 1999, fica acrescido 
 
 "
 
-<table><tr><td>               <p>      192     </p>    </td>    <td>               <p>      8479.89.99     </p>    </td>    <td>               <p>      Reprocessador de filtros utilizados em hemodiálise     </p>    </td>   </tr></table>
+| 192 | 8479.89.99 | Reprocessador de filtros utilizados em hemodiálise |
+| --- | --- | --- |
 
 Cláusula segunda
 

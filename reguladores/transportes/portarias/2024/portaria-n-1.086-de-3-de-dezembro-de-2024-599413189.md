@@ -35,7 +35,9 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Amapá</p><p>Processo nº 50000.032865/2023-16</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Amapá
+
+Processo nº 50000.032865/2023-16
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
@@ -43,8 +45,19 @@ Programa de Conservação/Manutenção de Rodovias
 
 Relação dos Empreendimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programas</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - Construção, Recuperação, Manutenção e Conservação de Obras de Arte Especiais</p></td>      <td rowspan="1" colspan="1"><p>3.278.598,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - Aquisição de Combustíveis (Óleo Diesel), Insumos e Material Asfáltico</p></td>      <td rowspan="1" colspan="1"><p>5.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Conservação, Manutenção e Recuperação de Rodovias</p></td>      <td rowspan="1" colspan="1"><p>8.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>16.278.598,00</p></td>     </tr>    </tbody>   </table>
+| Programas | Valor |
+| --- | --- |
+| A - Construção, Recuperação, Manutenção e Conservação de Obras de Arte Especiais | 3.278.598,00 |
+| B - Aquisição de Combustíveis (Óleo Diesel), Insumos e Material Asfáltico | 5.000.000,00 |
+| C - Conservação, Manutenção e Recuperação de Rodovias | 8.000.000,00 |
+| Total | 16.278.598,00 |
 
 Cronograma Físico-Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Conservação/Manutenção de Rodovias</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>16.278.598,00</p></td>      <td rowspan="1" colspan="1"><p>16.278.598,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>16.278.598,00</p></td>      <td rowspan="1" colspan="1"><p>16.278.598,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Programa</td><td colspan="4">Trimestre</td><td>Total</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Programa de Conservação/Manutenção de Rodovias</td><td>-</td><td>-</td><td>-</td><td>16.278.598,00</td><td>16.278.598,00</td></tr>
+<tr><td>Total</td><td>-</td><td>-</td><td>-</td><td>16.278.598,00</td><td>16.278.598,00</td></tr>
+</table>

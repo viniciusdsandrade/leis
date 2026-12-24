@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art. 1º** Certificar que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo 01420.102890/2018-42:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>COMUNIDADE</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ESTADO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CONCEIÇÃ0, SÃO MARÇAL MONTE VIDEL E SANTO ANTONIO</p> 			</td> 			<td> 			<p>SÃO VICENTE FERRER</p> 			</td> 			<td> 			<p>MA</p> 			</td> 		</tr> 	</tbody> </table>
+| COMUNIDADE | MUNICÍPIO | ESTADO |
+| --- | --- | --- |
+| CONCEIÇÃ0, SÃO MARÇAL MONTE VIDEL E SANTO ANTONIO | SÃO VICENTE FERRER | MA |
 
 **Art. 2º** Autorizar o registro da presente certificação no Livro de Cadastro Geral nº 019, sob o nº 2.763, às fls. 185.
 

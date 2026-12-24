@@ -35,7 +35,13 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: Fundação Oswaldo Ramos - Hospital do Rim e Hipertensão</p></td></tr><tr><td><p>II - CNPJ: 52.803.319/0001-59</p></td></tr><tr><td><p>III - CNES: 2089785</p></td></tr><tr><td><p>IV - endereço: Rua Borges Lagoa, nº 960, Bairro: Vila Clementino, São Paulo/SP, CEP: 04038-002.</p></td></tr></table>
+I - denominação: Fundação Oswaldo Ramos - Hospital do Rim e Hipertensão
+
+II - CNPJ: 52.803.319/0001-59
+
+III - CNES: 2089785
+
+IV - endereço: Rua Borges Lagoa, nº 960, Bairro: Vila Clementino, São Paulo/SP, CEP: 04038-002.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -43,7 +49,13 @@ NÍVEL D: 24.29
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - denominação: União Oeste Paranaense de Estudos e Combate ao Câncer - Hospital do Câncer de Cascavel UOPECCAN</p></td></tr><tr><td><p>II - CNPJ: 81.270.548/0001-53</p></td></tr><tr><td><p>III - CNES: 2740338</p></td></tr><tr><td><p>IV - endereço: Rua Itaquatiaras, nº 769, Bairro: Santo Onofre, Cascavel /PR, CEP: 85.806-300.</p></td></tr></table>
+I - denominação: União Oeste Paranaense de Estudos e Combate ao Câncer - Hospital do Câncer de Cascavel UOPECCAN
+
+II - CNPJ: 81.270.548/0001-53
+
+III - CNES: 2740338
+
+IV - endereço: Rua Itaquatiaras, nº 769, Bairro: Santo Onofre, Cascavel /PR, CEP: 85.806-300.
 
 **Art. 3º** As classificações concedidas para os estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

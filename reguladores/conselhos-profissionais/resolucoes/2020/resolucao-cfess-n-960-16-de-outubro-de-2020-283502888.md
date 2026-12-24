@@ -35,7 +35,29 @@ Considerando, ainda, a aprovação da presente Resolução pelo Conselho Pleno d
 
 **Art. 1º** Manter os valores do anexo I da Resolução Cfess no829/2017 praticados no exercício 2020 para o exercício 2021:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EXERCÍCIO 2021</p><p>Conforme deliberação do Conselho Pleno do CFESS à luz das contribuições da Plenária Nacional Cfess-Cress</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANUIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Patamar Mínimo de Pessoa Física: R$ 379,65 (trezentos e setenta e nove reais e sessenta e cinco centavos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Patamar Máximo de Pessoa Física: R$ 602,19 (seiscentos e dois reais e dezenove centavos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Patamar único de Pessoa Jurídica: R$ 602,19 (seiscentos e dois reais e dezenove centavos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TAXAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição de Pessoa Jurídica (abrangendo a expedição do Certificado de Pessoa Jurídica): R$ 118,30 (cento e dezoito reais e trinta centavos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição de Pessoa Física (abrangendo a expedição do Documento de Identidade Profissional): R$ 94,63 (noventa e quatro reais e sessenta e três centavos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Substituição do Documento de Identidade Profissional ou expedição de 2a via: R$ 70,93 (setenta reais e noventa e três centavos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Substituição de Certificado de Registro de Pessoa Jurídica: R$ 47,29 (quarenta e sete reais e vinte e nove centavos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição Secundária de Pessoa Física (abrangendo a expedição do Documento de Identidade Profissional): R$ 94,63 (noventa e quatro reais e sessenta e três centavos)</p></td>     </tr>    </tbody>   </table>
+EXERCÍCIO 2021
+
+Conforme deliberação do Conselho Pleno do CFESS à luz das contribuições da Plenária Nacional Cfess-Cress
+
+ANUIDADES
+
+Patamar Mínimo de Pessoa Física: R$ 379,65 (trezentos e setenta e nove reais e sessenta e cinco centavos)
+
+Patamar Máximo de Pessoa Física: R$ 602,19 (seiscentos e dois reais e dezenove centavos)
+
+Patamar único de Pessoa Jurídica: R$ 602,19 (seiscentos e dois reais e dezenove centavos)
+
+TAXAS
+
+Inscrição de Pessoa Jurídica (abrangendo a expedição do Certificado de Pessoa Jurídica): R$ 118,30 (cento e dezoito reais e trinta centavos)
+
+Inscrição de Pessoa Física (abrangendo a expedição do Documento de Identidade Profissional): R$ 94,63 (noventa e quatro reais e sessenta e três centavos)
+
+Substituição do Documento de Identidade Profissional ou expedição de 2a via: R$ 70,93 (setenta reais e noventa e três centavos)
+
+Substituição de Certificado de Registro de Pessoa Jurídica: R$ 47,29 (quarenta e sete reais e vinte e nove centavos)
+
+Inscrição Secundária de Pessoa Física (abrangendo a expedição do Documento de Identidade Profissional): R$ 94,63 (noventa e quatro reais e sessenta e três centavos)
 
 **Art. 2º** A presente Resolução entra em vigor na data da publicação no Diário Oficial da União, surtindo seus efeitos a partir de 1º de janeiro de 2021.
 

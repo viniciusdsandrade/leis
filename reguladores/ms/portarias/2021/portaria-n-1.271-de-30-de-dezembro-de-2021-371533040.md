@@ -37,7 +37,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 09 PR 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Fernando Ribeiro de Oliveira, ortopedista e traumatologista, CRM 16194 - PR;</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 09 PR 07
+
+XIII - membro: Fernando Ribeiro de Oliveira, ortopedista e traumatologista, CRM 16194 - PR;
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 20 da Portaria SAS/MS nº 2.046, de 28 de dezembro de 2018, publicada no Diário Oficial da União nº 250, de 31 de dezembro de 2018, seção 1, páginas 122 e 124, o membro a seguir:
 
@@ -45,7 +47,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 16 RJ 49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Nathalie Urtiga de Vargas, oftalmologista, CRM 1142585 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 16 RJ 49
+
+VI - membro: Nathalie Urtiga de Vargas, oftalmologista, CRM 1142585 - RJ.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 13 da Portaria SAES/MS nº 61, de 30 de janeiro de 2020, publicada no Diário Oficial da União nº 23, de 3 de fevereiro de 2020, seção 1, páginas 155 e 156, o membro a seguir:
 
@@ -53,7 +57,9 @@ RIM: 24.08
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 00 SC 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXII - membro: Vicente Codagnone Neto, urologista e cirurgião geral, CRM 16406 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 00 SC 03
+
+XXII - membro: Vicente Codagnone Neto, urologista e cirurgião geral, CRM 16406 - SC.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada no art. 7º da Portaria SAS/MS nº 1.532, de 25 de setembro de 2018, publicada no Diário Oficial da União nº 189, de 1º de outubro de 2018, seção 1, página 71, o membro a seguir:
 
@@ -61,7 +67,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 99 MG 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Igor Henrique Oliveira Matos, oftalmologista, CRM 89530 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 99 MG 05
+
+V - membro: Igor Henrique Oliveira Matos, oftalmologista, CRM 89530 - MG.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -21,7 +21,13 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIOR
 
 Tornar públicos os prazos que servirão de parâmetro para o restante da referida revisão, iniciada pela Circular SECEX nº 48, de 14 de agosto de 2019:
 
-<table><tr></tr><tr><td><p>Disposição legal</p><p>Decreto n o 8.058, de 2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>Art. 59</p></td><td><p>Encerramento da fase probatória da revisão.</p></td><td><p>02/03/2020</p></td></tr><tr><td><p>Art. 60</p></td><td><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos.</p></td><td><p>23/03/2020</p></td></tr><tr><td><p>Art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final.</p></td><td><p>13/04/2020</p></td></tr><tr><td><p>Art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo.</p></td><td><p>04/05/2020</p></td></tr><tr><td><p>Art. 63</p></td><td><p>Expedição, pela SDCOM, do parecer de determinação final.</p></td><td><p>19/05/2020</p></td></tr></table>
+| Disposição legal<br>Decreto n o 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| Art. 59 | Encerramento da fase probatória da revisão. | 02/03/2020 |
+| Art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos. | 23/03/2020 |
+| Art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final. | 13/04/2020 |
+| Art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo. | 04/05/2020 |
+| Art. 63 | Expedição, pela SDCOM, do parecer de determinação final. | 19/05/2020 |
 
 Não iniciar avaliação de interesse público em relação à referida medida antidumping definitiva aplicada, considerando que não foram apresentados Questionários de Interesse Público e que não foram identificados elementos de interesse público suficientes, nos termos do art. 5º, §§ 2º e 3º, da Portaria SECEX nº 8, de 15 de abril de 2019.
 

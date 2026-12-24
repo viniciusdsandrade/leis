@@ -35,7 +35,15 @@ CLÁUSULA PRIMEIRA DO CONVÊNIO ICMS 52/91
 
 MÁQUINAS, APARELHOS E EQUIPAMENTOS INDUSTRIAIS
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>   </tr><tr><td>     <p>      20.3     </p>    </td>    <td>     <p>      Máquinas e aparelhos de jato de areia     </p>    </td>    <td>     <p>      8424.30.20     </p>    </td>   </tr><tr><td>     <p>      20.5     </p>    </td>    <td>     <p>      Outras máquinas e aparelhos de jato de areia, de    jato de vapor ou qualquer outro abrasivo e aparelhos de jato semelhantes     </p>    </td>    <td>     <p>      8424.30.90     </p>    </td>   </tr><tr><td>     <p>      21.5     </p>    </td>    <td>     <p>      Outros guinchos e cabrestantes de motor elétrico     </p>    </td>    <td>     <p>      8425.3190     </p>    </td>   </tr><tr><td>     <p>      21.6     </p>    </td>    <td>     <p>      Outros guinchos e cabrestantes com capacidade    inferior ou igual a 100 toneladas     </p>    </td>    <td>     <p>      8425.39.10     </p>    </td>   </tr><tr><td>     <p>      21.7     </p>    </td>    <td>     <p>      Outros guinchos e cabrestantes     </p>    </td>    <td>     <p>      8425.39.90     </p>    </td>   </tr><tr><td>     <p>      29.8     </p>    </td>    <td>     <p>      Máquinas para ondular papel ou cartão     </p>    </td>    <td>     <p>      8439.30.30     </p>    </td>   </tr><tr><td>     <p>      56.5     </p>    </td>    <td>     <p>      <strong>       Outras    ferramentas com motor elétrico ou não elétrico incorporado, de uso manual      </strong>     </p>    </td>    <td>     <p>      8467.29     </p>     <p>      8467.89.00     </p>    </td>   </tr></table>
+| ITEM | DESCRIÇÃO | NCM/SH |
+| --- | --- | --- |
+| 20.3 | Máquinas e aparelhos de jato de areia | 8424.30.20 |
+| 20.5 | Outras máquinas e aparelhos de jato de areia, de jato de vapor ou qualquer outro abrasivo e aparelhos de jato semelhantes | 8424.30.90 |
+| 21.5 | Outros guinchos e cabrestantes de motor elétrico | 8425.3190 |
+| 21.6 | Outros guinchos e cabrestantes com capacidade inferior ou igual a 100 toneladas | 8425.39.10 |
+| 21.7 | Outros guinchos e cabrestantes | 8425.39.90 |
+| 29.8 | Máquinas para ondular papel ou cartão | 8439.30.30 |
+| 56.5 | **Outras ferramentas com motor elétrico ou não elétrico incorporado, de uso manual** | 8467.29<br>8467.89.00 |
 
 .”.
 
@@ -43,7 +51,10 @@ MÁQUINAS, APARELHOS E EQUIPAMENTOS INDUSTRIAIS
 
 “
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>   </tr><tr><td>     <p>      41.9     </p>    </td>    <td>     <p>      Máquinas de costura reta     </p>    </td>    <td>     <p>      8452.29.24     </p>    </td>   </tr><tr><td>     <p>      41.10     </p>    </td>    <td>     <p>      Galoneiras     </p>    </td>    <td>     <p>      8452.29.25     </p>    </td>   </tr></table>
+| ITEM | DESCRIÇÃO | NCM/SH |
+| --- | --- | --- |
+| 41.9 | Máquinas de costura reta | 8452.29.24 |
+| 41.10 | Galoneiras | 8452.29.25 |
 
 .”.
 
@@ -51,7 +62,9 @@ MÁQUINAS, APARELHOS E EQUIPAMENTOS INDUSTRIAIS
 
 “
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>   </tr><tr><td>     <p>      13.8     </p>    </td>    <td>     <p>      Grades de discos     </p>    </td>    <td>     <p>      8432.21.00     </p>    </td>   </tr></table>
+| ITEM | DESCRIÇÃO | NCM/SH |
+| --- | --- | --- |
+| 13.8 | Grades de discos | 8432.21.00 |
 
 .”.
 

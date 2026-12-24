@@ -37,7 +37,12 @@ O Anexo Único do Protocolo ICM 19/85 , de 25 de julho de 1985, passa a vigorar 
 
 "
 
-<table><tr><td>               <p>      X     </p>    </td>    <td>               <p>      OUTROS SUPORTES não gravados     </p>    </td>    <td>          </td>   </tr><tr><td>          </td>    <td>               <p>      - discos para sistema de leitura por raio "laser" com possibilidade de serem gravados uma única vez (CD-R)     </p>    </td>    <td>               <p>      8523.90.10     </p>    </td>   </tr><tr><td>          </td>    <td>               <p>      - outros     </p>    </td>    <td>               <p>      8523.90.90     </p>    </td>   </tr><tr><td>               <p>      XI     </p>    </td>    <td>               <p>      DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER" Para reprodução de fenômenos diferentes do som ou da imagem     </p>    </td>    <td>               <p>      8524.31.00     </p>    </td>   </tr><tr><td>               <p>      XII     </p>    </td>    <td>               <p>      FITAS MAGNÉTICAS PARA REPRODUÇÃO DE FENÔMENOS DIFERENTES DO SOM OU DA IMAGEM     </p>    </td>    <td>               <p>      8524.40.00     </p>    </td>   </tr></table>
+| X | OUTROS SUPORTES não gravados |  |
+| --- | --- | --- |
+|  | - discos para sistema de leitura por raio "laser" com possibilidade de serem gravados uma única vez (CD-R) | 8523.90.10 |
+|  | - outros | 8523.90.90 |
+| XI | DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER" Para reprodução de fenômenos diferentes do som ou da imagem | 8524.31.00 |
+| XII | FITAS MAGNÉTICAS PARA REPRODUÇÃO DE FENÔMENOS DIFERENTES DO SOM OU DA IMAGEM | 8524.40.00 |
 
 "
 

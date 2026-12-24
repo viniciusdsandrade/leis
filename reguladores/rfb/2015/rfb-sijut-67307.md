@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67307/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67307/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67307"
-sha256_texto: "10e2483fd974c109a36e282f668f15db4c29f50c6eadea2e038885ce4dd400d9"
+sha256_texto: "82d2985f45713aec28a4e0cce8399a187d307246f926687e5cbbcad3fd10023c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 19, de 24 de agosto de 2015
@@ -27,7 +27,13 @@ Art.1º.- O estabelecimento da empresa DESTILÁRIA DOS MENDES LTDA -ME, CNPJ 03.
 
 Art. 2º.- O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>RECIPIENTES(  			em ml)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COQUINHO  			MIRAHY</p>  		</td>  		<td>  			<p>60,160,500  			e 700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA  			BY NIGHT</p>  		</td>  		<td>  			<p>60,500  			e 700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENCANTO  			DE MINAS</p>  		</td>  		<td>  			<p>50  			e 700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MIRAHY</p>  		</td>  		<td>  			<p>50,  			60,160,600 e 700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MIRAHY  			PRATA   			</p>  		</td>  		<td>  			<p>60,160  			e 600</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | RECIPIENTES( em ml) |
+| --- | --- |
+| COQUINHO MIRAHY | 60,160,500 e 700 |
+| CACHAÇA BY NIGHT | 60,500 e 700 |
+| ENCANTO DE MINAS | 50 e 700 |
+| MIRAHY | 50, 60,160,600 e 700 |
+| MIRAHY PRATA | 60,160 e 600 |
 
 **Art. 3º** – A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

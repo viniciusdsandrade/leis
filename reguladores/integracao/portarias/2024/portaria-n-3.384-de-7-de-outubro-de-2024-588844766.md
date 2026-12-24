@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Arcoverde</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>125</p></td>      <td rowspan="1" colspan="1"><p>25/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037911/2024-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Santa Maria da Boa Vista</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>063</p></td>      <td rowspan="1" colspan="1"><p>16/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037851/2024-31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Toritama</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>305</p></td>      <td rowspan="1" colspan="1"><p>20/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037850/2024-96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Caraúbas</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>121</p></td>      <td rowspan="1" colspan="1"><p>19/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037912/2024-60</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PE | Arcoverde | Estiagem - 1.4.1.1.0 | 125 | 25/09/2024 | 59051.037911/2024-15 |
+| PE | Santa Maria da Boa Vista | Estiagem - 1.4.1.1.0 | 063 | 16/09/2024 | 59051.037851/2024-31 |
+| PE | Toritama | Estiagem - 1.4.1.1.0 | 305 | 20/09/2024 | 59051.037850/2024-96 |
+| RN | Caraúbas | Seca - 1.4.1.2.0 | 121 | 19/09/2024 | 59051.037912/2024-60 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

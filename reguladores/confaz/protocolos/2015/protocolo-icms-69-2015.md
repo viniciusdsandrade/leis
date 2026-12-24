@@ -29,7 +29,8 @@ Altera o Protocolo ICMS 191/09 que dispõe sobre a substituição tributária na
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>39.2</p> </td> <td> <p>4818.90.90</p> </td> <td> <p>toalhas de cozinha (papel toalha de uso doméstico)</p> </td> </tr></tbody></table>
+| 39.2 | 4818.90.90 | toalhas de cozinha (papel toalha de uso doméstico) |
+| --- | --- | --- |
 
 “.
 

@@ -33,7 +33,9 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Ficam desabilitados leitos da Unidade de Terapia Intensiva (UTI) Adulto Tipo II, do estabelecimento de saúde a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS DESABILITADOS</p></td>      <td rowspan="1" colspan="1"><p>TOTAL Nº DE LEITOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>230440</p></td>      <td rowspan="1" colspan="1"><p>FORTALEZA</p></td>      <td rowspan="1" colspan="1"><p>MATERNIDADE ESCOLA ASSIS CHATEAUBRIAND</p></td>      <td rowspan="1" colspan="1"><p>2481286</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>UTI II ADULTO</p></td>      <td rowspan="1" colspan="1"><p>26.01 - UTI II ADULTO</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS DESABILITADOS | TOTAL Nº DE LEITOS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | 230440 | FORTALEZA | MATERNIDADE ESCOLA ASSIS CHATEAUBRIAND | 2481286 | MUNICIPAL | UTI II ADULTO | 26.01 - UTI II ADULTO | 2 | 5 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

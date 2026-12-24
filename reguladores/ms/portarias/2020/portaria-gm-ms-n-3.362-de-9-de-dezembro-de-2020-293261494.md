@@ -43,4 +43,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p><p></p></td>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p><p></p></td>      <td rowspan="1" colspan="1"><p>CNES</p><p></p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p><p></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p><p></p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO EM CUSTEIO</p><p></p></td>      <td rowspan="1" colspan="1"><p>VALOR DO REPASSE A SER SUSPENSO ANUAL (R$)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>150277</p><p></p></td>      <td rowspan="1" colspan="1"><p>PA</p><p></p></td>      <td rowspan="1" colspan="1"><p>CURIONÓPOLIS</p><p></p></td>      <td rowspan="1" colspan="1"><p>7579683</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p><p></p></td>      <td rowspan="1" colspan="1"><p>USB</p><p></p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 2.213/GM/MS, DE 3 DE OUTUBRO DE  2014</p><p></p></td>      <td rowspan="1" colspan="1"><p>204.750,00</p><p></p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | PORTARIA DE HABILITAÇÃO EM CUSTEIO | VALOR DO REPASSE A SER SUSPENSO ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 150277 | PA | CURIONÓPOLIS | 7579683 | MUNICIPAL | USB | PORTARIA Nº 2.213/GM/MS, DE 3 DE OUTUBRO DE 2014 | 204.750,00 |

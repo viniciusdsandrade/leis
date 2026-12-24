@@ -25,11 +25,22 @@ Altera o Anexo Único do Ato COTEPE ICMS nº 10, que relaciona as empresas prest
 
 **Art. 1º.** Fica acrescido dos itens 125 a 131, com a seguinte redação, o Anexo Único do Ato COTEPE ICMS nº 10/2008:
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      125     </p>    </td>    <td>     <p>      IPE INFORMÁTICA LTDA.     </p>    </td>    <td>     <p>      Curitiba - PR     </p>    </td>    <td>     <p>      Regiões I, II e III do Plano Geral de Outorgas –    PGO (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>      126     </p>    </td>    <td>     <p>      SMART VOIP     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      Regiões I, II e III do Plano Geral de Outorgas –    PGO (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>      127     </p>    </td>    <td>     <p>      LIGUE TELECOMUNICAÇÕES LTDA.     </p>    </td>    <td>     <p>      Campo Mourão - PR     </p>    </td>    <td>     <p>      Regiões I, II e III do Plano Geral de Outorgas –    PGO (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>      128     </p>    </td>    <td>     <p>      NEOTELECOM TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>     <p>      São Paulo – SP     </p>    </td>    <td>     <p>      Regiões I, II e III do Plano Geral de Outorgas –    PGO (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>      129     </p>    </td>    <td>     <p>      CIA ITABIRANA DE TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>     <p>      Itabira-MG     </p>    </td>    <td>     <p>      Regiões I, II e III do Plano Geral de Outorgas –    PGO (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>      130     </p>    </td>    <td>     <p>      TELETEL CALLIP TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>     <p>      São Paulo – SP     </p>    </td>    <td>     <p>      Regiões I, II e III do Plano Geral de Outorgas –    PGO (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>      131     </p>    </td>    <td>     <p>      EQUANT BRASIL LTDA     </p>    </td>    <td>     <p>      São Paulo – SP     </p>    </td>    <td>     <p>      Regiões I, II e III do Plano Geral de Outorgas –    PGO (STFC Local, LDN e LDI)     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 125 | IPE INFORMÁTICA LTDA. | Curitiba - PR | Regiões I, II e III do Plano Geral de Outorgas – PGO (STFC Local, LDN e LDI) |
+| 126 | SMART VOIP | São Paulo - SP | Regiões I, II e III do Plano Geral de Outorgas – PGO (STFC Local, LDN e LDI) |
+| 127 | LIGUE TELECOMUNICAÇÕES LTDA. | Campo Mourão - PR | Regiões I, II e III do Plano Geral de Outorgas – PGO (STFC Local, LDN e LDI) |
+| 128 | NEOTELECOM TELECOMUNICAÇÕES LTDA | São Paulo – SP | Regiões I, II e III do Plano Geral de Outorgas – PGO (STFC Local, LDN e LDI) |
+| 129 | CIA ITABIRANA DE TELECOMUNICAÇÕES LTDA | Itabira-MG | Regiões I, II e III do Plano Geral de Outorgas – PGO (STFC Local, LDN e LDI) |
+| 130 | TELETEL CALLIP TELECOMUNICAÇÕES LTDA | São Paulo – SP | Regiões I, II e III do Plano Geral de Outorgas – PGO (STFC Local, LDN e LDI) |
+| 131 | EQUANT BRASIL LTDA | São Paulo – SP | Regiões I, II e III do Plano Geral de Outorgas – PGO (STFC Local, LDN e LDI) |
 
 **Art. 2º.** Ficam alterados os itens 49 e 72, com a seguinte redação, do Anexo Único do Ato COTEPE ICMS nº 10/2008:
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      49     </p>    </td>    <td>     <p>      DIALDATA TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>     <p>      São Paulo-SP     </p>    </td>    <td>     <p>      Regiões I, II e III do Plano Geral de Outorgas –    PGO (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>      72     </p>    </td>    <td>     <p>      VIVO PARTICIPAÇÕES S/A     </p>    </td>    <td>     <p>      São Paulo-SP     </p>    </td>    <td>     <p>      MG     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 49 | DIALDATA TELECOMUNICAÇÕES LTDA | São Paulo-SP | Regiões I, II e III do Plano Geral de Outorgas – PGO (STFC Local, LDN e LDI) |
+| 72 | VIVO PARTICIPAÇÕES S/A | São Paulo-SP | MG |
 
 **Art. 3º.** Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

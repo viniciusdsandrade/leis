@@ -25,7 +25,11 @@ Considerando a decisão do Plenário na 371ª Sessão Plenária Ordinária, real
 
 CONSELHO FEDERAL DE BIOLOGIA - CFBio
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>7.528.811,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>12.033.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>4.824.189,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>12.353.000,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>12.353.000,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS |  | DESPESAS |  |
+| --- | --- | --- | --- |
+| Receitas Correntes | 7.528.811,00 | Despesas Correntes | 12.033.000,00 |
+| Receitas de Capital | 4.824.189,00 | Despesas de Capital | 320.000,00 |
+| TOTAL | 12.353.000,00 |  | 12.353.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

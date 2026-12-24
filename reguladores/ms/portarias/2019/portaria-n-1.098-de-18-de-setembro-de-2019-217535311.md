@@ -35,7 +35,13 @@ FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 10 RJ 23</p></td></tr><tr><td><p>II - membro: Camila Cecconello Barros, hepatologista, CRM 5201029070;</p></td></tr><tr><td><p>III - membro: Fernanda Gdalevini Miodownik, hepatologista, CRM 5200875848;</p></td></tr><tr><td><p>IV - membro: Felipe Robalinho Peçanha Pina Rodrigues, anestesiologista, CRM 52980609.</p></td></tr></table>
+I - Nº do SNT 1 02 10 RJ 23
+
+II - membro: Camila Cecconello Barros, hepatologista, CRM 5201029070;
+
+III - membro: Fernanda Gdalevini Miodownik, hepatologista, CRM 5200875848;
+
+IV - membro: Felipe Robalinho Peçanha Pina Rodrigues, anestesiologista, CRM 52980609.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 79/SAS/MS, de 22 de janeiro de 2019, publicada no Diário Oficial da União nº 18, de 25 de janeiro de 2019, Seção 1, página 34, o membro a seguir:
 
@@ -43,7 +49,9 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 09 PR 05</p></td></tr><tr><td><p>II - membro: Alice Ferreira da Silva, cirurgiã do aparelho digestivo, CRM 33831.</p></td></tr></table>
+I - Nº do SNT 1 02 09 PR 05
+
+II - membro: Alice Ferreira da Silva, cirurgiã do aparelho digestivo, CRM 33831.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 2.023/SAS/MS, de 24 de dezembro de 2018, publicada no Diário Oficial da União nº 249, de 28 de dezembro de 2019, Seção 1, páginas 430 e 431 o membro a seguir:
 
@@ -51,7 +59,9 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 03 PR 09</p></td></tr><tr><td><p>II - membro: Alice Ferreira da Silva, cirurgiã do aparelho digestivo, CRM 33831.</p></td></tr></table>
+I - Nº do SNT 1 01 03 PR 09
+
+II - membro: Alice Ferreira da Silva, cirurgiã do aparelho digestivo, CRM 33831.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pela Portaria nº 220/SAS/MS, de 14 de fevereiro de 2019, publicada no Diário Oficial da União nº 38, de 22 de fevereiro de 2019, Seção 1, página 48, o membro a seguir:
 
@@ -59,7 +69,9 @@ RIM/PÂNCREAS: 24.05
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 31 00 PR 08</p></td></tr><tr><td><p>II - membro: Alice Ferreira da Silva, cirurgiã do aparelho digestivo, CRM 33831.</p></td></tr></table>
+I - Nº do SNT 1 31 00 PR 08
+
+II - membro: Alice Ferreira da Silva, cirurgiã do aparelho digestivo, CRM 33831.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pela Portaria nº 213/SAS/MS, de 16 de fevereiro de 2018, publicada no Diário Oficial da União nº 35, de 21 de fevereiro de 2018, Seção 1, página 35, o membro a seguir:
 
@@ -67,7 +79,9 @@ PÂNCREAS: 24.04
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 32 03 PR 07</p></td></tr><tr><td><p>II - membro: Alice Ferreira da Silva, cirurgiã do aparelho digestivo, CRM 33831.</p></td></tr></table>
+I - Nº do SNT 1 32 03 PR 07
+
+II - membro: Alice Ferreira da Silva, cirurgiã do aparelho digestivo, CRM 33831.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada pela Portaria nº 332/SAS/MS, de 22 de março de 2018, publicada no Diário Oficial da União nº 61, de 29 de março de 2018, Seção 1, página 238, o membro a seguir:
 
@@ -75,7 +89,9 @@ RIM: 24.08
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 00 SC 05</p></td></tr><tr><td><p>II - membro: Waldemaro José Ferreira, urologista, CRM 3406.</p></td></tr></table>
+I - Nº do SNT 1 01 00 SC 05
+
+II - membro: Waldemaro José Ferreira, urologista, CRM 3406.
 
 **Art. 7º** Fica incluído na equipe de transplante habilitada pela Portaria nº 918/SAS/MS, de 21 de junho de 2018, publicada no Diário Oficial da União nº 128, de 5 de julho de 2018, Seção 1, páginas 64 e 65, o membro a seguir:
 
@@ -83,7 +99,9 @@ RIM/PÂNCREAS: 24.05
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 31 04 SC 05</p></td></tr><tr><td><p>II - membro: Waldemaro José Ferreira, urologista, CRM 3406.</p></td></tr></table>
+I - Nº do SNT 1 31 04 SC 05
+
+II - membro: Waldemaro José Ferreira, urologista, CRM 3406.
 
 **Art. 8º** Esta Portaria entra em vigor na data de sua publicação.
 

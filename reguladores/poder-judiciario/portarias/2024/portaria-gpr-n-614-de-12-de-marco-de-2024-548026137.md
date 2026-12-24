@@ -21,15 +21,31 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar a função comissionada abaixo relacionada, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7778</p></td>      <td rowspan="1" colspan="1"><p>FC-02 da Presidência-PR</p></td>      <td rowspan="1" colspan="1"><p>FC-02 do Juizado Especial Cível da Circunscrição Judiciária de Planaltina</p></td>     </tr>    </tbody>   </table>
+| item | código FC | origem (nível, descrição e localização FC) | destino (nível, descrição e localização FC) |
+| --- | --- | --- | --- |
+| 1 | 7778 | FC-02 da Presidência-PR | FC-02 do Juizado Especial Cível da Circunscrição Judiciária de Planaltina |
 
 **Art. 2º** Agregar os valores das funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7775</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Presidência-PR</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7776</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Presidência-PR</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.016,60</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>código FC</td><td>origem (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>7775</td><td>FC-05 da Presidência-PR</td><td>R$ 2.508,30</td></tr>
+<tr><td>2</td><td>7776</td><td>FC-05 da Presidência-PR</td><td>R$ 2.508,30</td></tr>
+<tr><td colspan="3">total</td><td>R$ 5.016,60</td></tr>
+</table>
 
 **Art. 3º** Utilizar o valor total especificado no artigo 2º para criação das funções comissionadas abaixo relacionadas, destinando-as conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>FC-02 do 1º Juizado Especial Cível da Circunscrição Judiciária de Águas Claras</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.331,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>FC-02 do 2º Juizado Especial Cível da Circunscrição Judiciária de Águas Claras</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.331,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>FC-04 da Presidência-PR</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.179,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.842,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 173,90</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>destino (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>FC-02 do 1º Juizado Especial Cível da Circunscrição Judiciária de Águas Claras</td><td>R$ 1.331,52</td></tr>
+<tr><td>2</td><td>FC-02 do 2º Juizado Especial Cível da Circunscrição Judiciária de Águas Claras</td><td>R$ 1.331,52</td></tr>
+<tr><td>3</td><td>FC-04 da Presidência-PR</td><td>R$ 2.179,66</td></tr>
+<tr><td colspan="2">total</td><td>R$ 4.842,70</td></tr>
+<tr><td colspan="2">saldo</td><td>R$ 173,90</td></tr>
+</table>
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

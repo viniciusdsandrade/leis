@@ -39,7 +39,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 18 PR 03</p></td></tr><tr><td><p>II - denominação: Clinica de Olhos Oftalmocenter/Clinica e Hospital de Olhos Oftalmocenter SSEPP</p></td></tr><tr><td><p>III - CNPJ: 03.766.506/0001-02</p></td></tr><tr><td><p>IV - CNES: 2587149</p></td></tr><tr><td><p>V - endereço: Avenida Tiradentes, nº 1096, Bairro: Zona 2, Maringá/PR, CEP: 87.013-260.</p></td></tr></table>
+I - Nº do SNT: 2 11 18 PR 03
+
+II - denominação: Clinica de Olhos Oftalmocenter/Clinica e Hospital de Olhos Oftalmocenter SSEPP
+
+III - CNPJ: 03.766.506/0001-02
+
+IV - CNES: 2587149
+
+V - endereço: Avenida Tiradentes, nº 1096, Bairro: Zona 2, Maringá/PR, CEP: 87.013-260.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano aos estabelecimentos de saúde a seguir identificados:
 
@@ -47,9 +55,25 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 04 PR 11</p></td></tr><tr><td><p>II - denominação: Instituto de Oftalmologia de Curitiba Agile/ Instituto de Oftalmologia de Curitiba LTDA</p></td></tr><tr><td><p>III - CNPJ: 72.443.153/0001-14</p></td></tr><tr><td><p>IV - CNES: 3046524</p></td></tr><tr><td><p>V - endereço: Brigadeiro Franco, nº 2848, Bairro: Água Verde, Curitiba/PR, CEP: 80.250-042</p></td></tr></table>
+I - Nº do SNT: 2 11 04 PR 11
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 2 11 00 PR 11</p></td></tr><tr><td><p>II - denominação: Hospital Universitario Regional de Maringá/ Universidade Estadual de Maringá</p></td></tr><tr><td><p>III - CNPJ: 79.151.312/0001-56</p></td></tr><tr><td><p>IV - CNES: 2587335</p></td></tr><tr><td><p>V - endereço: Avenida Mandacaru, nº 1590, Bairro: Zona 7, Maringá/PR, CEP: 87083-170.</p></td></tr></table>
+II - denominação: Instituto de Oftalmologia de Curitiba Agile/ Instituto de Oftalmologia de Curitiba LTDA
+
+III - CNPJ: 72.443.153/0001-14
+
+IV - CNES: 3046524
+
+V - endereço: Brigadeiro Franco, nº 2848, Bairro: Água Verde, Curitiba/PR, CEP: 80.250-042
+
+I - Nº do SNT 2 11 00 PR 11
+
+II - denominação: Hospital Universitario Regional de Maringá/ Universidade Estadual de Maringá
+
+III - CNPJ: 79.151.312/0001-56
+
+IV - CNES: 2587335
+
+V - endereço: Avenida Mandacaru, nº 1590, Bairro: Zona 7, Maringá/PR, CEP: 87083-170.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar retirada e transplante de pele ao estabelecimento de saúde a seguir identificado:
 
@@ -57,7 +81,15 @@ PELE: 24.24
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 13 10 PR 03</p></td></tr><tr><td><p>II - denominação: Hospital Universitário Regional do Norte do Paraná /Universidade Estadual de Londrina</p></td></tr><tr><td><p>III - CNPJ: 78.640.489/0003-15</p></td></tr><tr><td><p>IV - CNES: 2781859</p></td></tr><tr><td><p>V - endereço: Avenida Robert Koch, nº 60, Vila Operária, Londrina/PR, CEP: 86038-440.</p></td></tr></table>
+I - Nº do SNT: 2 13 10 PR 03
+
+II - denominação: Hospital Universitário Regional do Norte do Paraná /Universidade Estadual de Londrina
+
+III - CNPJ: 78.640.489/0003-15
+
+IV - CNES: 2781859
+
+V - endereço: Avenida Robert Koch, nº 60, Vila Operária, Londrina/PR, CEP: 86038-440.
 
 **Art. 4º** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -65,11 +97,25 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 04 PR 12</p><p>II - responsável técnico: Luiz Geraldo Simões de Assis, oftalmologista, CRM 8808;</p></td></tr><tr><td><p>III - membro: Edson Kazuo Ando, oftalmologista, CRM 17115;</p><p>IV - membro: Luiz Fernando Farjado de Andrade Lima, oftalmologista, CRM 19469.</p></td></tr></table>
+I - Nº do SNT: 1 11 04 PR 12
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 18 PR 03</p></td></tr><tr><td><p>II - responsável técnico: Laurinda Meneguette, oftalmologista, CRM 26676.</p></td></tr></table>
+II - responsável técnico: Luiz Geraldo Simões de Assis, oftalmologista, CRM 8808;
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 12 PR 10</p><p>II - responsável técnico: Ricardo Eizi Tokunaga, oftalmologista, CRM 22355;</p></td></tr><tr><td><p>III - membro: Laurinda Meneguette, oftalmologista, CRM 26676;</p><p>IV - membro:Tharcila Breginski da Rocha, oftalmologista, CRM 165794.</p></td></tr></table>
+III - membro: Edson Kazuo Ando, oftalmologista, CRM 17115;
+
+IV - membro: Luiz Fernando Farjado de Andrade Lima, oftalmologista, CRM 19469.
+
+I - Nº do SNT: 1 11 18 PR 03
+
+II - responsável técnico: Laurinda Meneguette, oftalmologista, CRM 26676.
+
+I - Nº do SNT: 1 11 12 PR 10
+
+II - responsável técnico: Ricardo Eizi Tokunaga, oftalmologista, CRM 22355;
+
+III - membro: Laurinda Meneguette, oftalmologista, CRM 26676;
+
+IV - membro:Tharcila Breginski da Rocha, oftalmologista, CRM 165794.
 
 **Art. 5º** Fica concedida autorização para realizar retirada e transplante de pele à equipe de saúde a seguir identificada:
 
@@ -77,7 +123,21 @@ PELE: 24.24
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 13 10 PR 10</p><p>II - responsável técnico: Yoshihico Ito, cirurgião plástico, CRM 16791;</p><p>III - membro: Luiz Fernando Tibery de Queiroz, cirurgião plástico, CRM 12538;</p></td></tr><tr><td><p>IV - membro: Xênia Andréa Evangelista Tavares e Silva, cirurgiã plástico, CRM 31898;</p><p>V - membro: Flávio Lincoln Nazima, cirurgião plástico, CRM 23542;</p></td></tr><tr><td><p>VI - membro: Fabiano Gustavo Herrero de Azevedo, cirurgião plástico, CRM 19701;</p><p>VII - membro: Patrícia Durgante Ritter, cirurgiã plástico, CRM 25930;</p></td></tr><tr><td><p>VIII - membro: Rafael Guiselli Lopes, cirurgião plástico, CRM 18628;</p></td></tr></table>
+I - Nº do SNT: 1 13 10 PR 10
+
+II - responsável técnico: Yoshihico Ito, cirurgião plástico, CRM 16791;
+
+III - membro: Luiz Fernando Tibery de Queiroz, cirurgião plástico, CRM 12538;
+
+IV - membro: Xênia Andréa Evangelista Tavares e Silva, cirurgiã plástico, CRM 31898;
+
+V - membro: Flávio Lincoln Nazima, cirurgião plástico, CRM 23542;
+
+VI - membro: Fabiano Gustavo Herrero de Azevedo, cirurgião plástico, CRM 19701;
+
+VII - membro: Patrícia Durgante Ritter, cirurgiã plástico, CRM 25930;
+
+VIII - membro: Rafael Guiselli Lopes, cirurgião plástico, CRM 18628;
 
 **Art. 6º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

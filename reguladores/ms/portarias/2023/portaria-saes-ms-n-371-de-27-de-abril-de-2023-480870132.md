@@ -37,4 +37,11 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO DO GESTOR</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO GESTOR</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO DO RECURSO</p></td>      <td rowspan="1" colspan="1"><p>VALOR R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>250000</p></td>      <td rowspan="1" colspan="1"><p>PARAIBA</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>7.932.618,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>250400</p></td>      <td rowspan="1" colspan="1"><p>CAMPINA GRANDE</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>1.163.982,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>250750</p></td>      <td rowspan="1" colspan="1"><p>JOAO PESSOA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>2.322.722,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>11.419.322,90</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CÓDIGO DO GESTOR</td><td>DESCRIÇÃO DO GESTOR</td><td>GESTÃO DO RECURSO</td><td>VALOR R$</td></tr>
+<tr><td>250000</td><td>PARAIBA</td><td>ESTADUAL</td><td>7.932.618,60</td></tr>
+<tr><td>250400</td><td>CAMPINA GRANDE</td><td>MUNICIPAL</td><td>1.163.982,17</td></tr>
+<tr><td>250750</td><td>JOAO PESSOA</td><td>MUNICIPAL</td><td>2.322.722,13</td></tr>
+<tr><td colspan="3">TOTAL</td><td>11.419.322,90</td></tr>
+</table>

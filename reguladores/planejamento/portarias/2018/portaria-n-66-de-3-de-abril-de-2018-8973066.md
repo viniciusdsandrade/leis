@@ -31,8 +31,43 @@ DYOGO HENRIQUE DE OLIVEIRA
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 71000 - Encargos Financeiros da União</p></td></tr><tr><td><p>UNIDADE: 71102 - Recursos sob Supervisão do Ministério do Planejamento, Desenvolvimento e Gestão</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0910</p></td><td><p>Operações Especiais: Gestão da Participação em Organismos e Entidades Nacionais e Internacionais</p></td><td><p>2.885.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 846</p></td><td><p>0910 0017</p></td><td><p>Contribuição à Organização Internacional do Café - OIC (MAPA)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.000.000</p></td></tr><tr><td><p>28 846</p></td><td><p>0910 0017 0002</p></td><td><p>Contribuição à Organização Internacional do Café - OIC (MAPA) - No Exterior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>80</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.000.000</p></td></tr><tr><td><p>28 846</p></td><td><p>0910 0089</p></td><td><p>Contribuição à União Internacional de Telecomunicações - UIT (MC)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>750.000</p></td></tr><tr><td><p>28 846</p></td><td><p>0910 0089 0002</p></td><td><p>Contribuição à União Internacional de Telecomunicações - UIT (MC) - No Exterior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>750.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>80</p></td><td><p>0</p></td><td><p>100</p></td><td><p>750.000</p></td></tr><tr><td><p>28 846</p></td><td><p>0910 0123</p></td><td><p>Contribuição à Organização Marítima Internacional - IMO (MD)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>290.000</p></td></tr><tr><td><p>28 846</p></td><td><p>0910 0123 0002</p></td><td><p>Contribuição à Organização Marítima Internacional - IMO (MD) - No Exterior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>290.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>80</p></td><td><p>0</p></td><td><p>100</p></td><td><p>290.000</p></td></tr><tr><td><p>28 846</p></td><td><p>0910 0190</p></td><td><p>Contribuição à Convenção-Quadro das Nações Unidas sobre Mudança do Clima - UNFCCC (MCTI)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>845.000</p></td></tr><tr><td><p>28 846</p></td><td><p>0910 0190 0002</p></td><td><p>Contribuição à Convenção-Quadro das Nações Unidas sobre Mudança do Clima - UNFCCC (MCTI) - No Exterior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>845.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>80</p></td><td><p>0</p></td><td><p>100</p></td><td><p>845.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.885.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.885.000</p></td></tr></table>
+| ÓRGÃO: 71000 - Encargos Financeiros da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 71102 - Recursos sob Supervisão do Ministério do Planejamento, Desenvolvimento e Gestão |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0910 | Operações Especiais: Gestão da Participação em Organismos e Entidades Nacionais e Internacionais | 2.885.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 0910 0017 | Contribuição à Organização Internacional do Café - OIC (MAPA) |  |  |  |  |  |  | 1.000.000 |
+| 28 846 | 0910 0017 0002 | Contribuição à Organização Internacional do Café - OIC (MAPA) - No Exterior |  |  |  |  |  |  | 1.000.000 |
+|  |  |  | F | 3 | 2 | 80 | 0 | 100 | 1.000.000 |
+| 28 846 | 0910 0089 | Contribuição à União Internacional de Telecomunicações - UIT (MC) |  |  |  |  |  |  | 750.000 |
+| 28 846 | 0910 0089 0002 | Contribuição à União Internacional de Telecomunicações - UIT (MC) - No Exterior |  |  |  |  |  |  | 750.000 |
+|  |  |  | F | 3 | 2 | 80 | 0 | 100 | 750.000 |
+| 28 846 | 0910 0123 | Contribuição à Organização Marítima Internacional - IMO (MD) |  |  |  |  |  |  | 290.000 |
+| 28 846 | 0910 0123 0002 | Contribuição à Organização Marítima Internacional - IMO (MD) - No Exterior |  |  |  |  |  |  | 290.000 |
+|  |  |  | F | 3 | 2 | 80 | 0 | 100 | 290.000 |
+| 28 846 | 0910 0190 | Contribuição à Convenção-Quadro das Nações Unidas sobre Mudança do Clima - UNFCCC (MCTI) |  |  |  |  |  |  | 845.000 |
+| 28 846 | 0910 0190 0002 | Contribuição à Convenção-Quadro das Nações Unidas sobre Mudança do Clima - UNFCCC (MCTI) - No Exterior |  |  |  |  |  |  | 845.000 |
+|  |  |  | F | 3 | 2 | 80 | 0 | 100 | 845.000 |
+| TOTAL - FISCAL | 2.885.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.885.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 71000 - Encargos Financeiros da União</p></td></tr><tr><td><p>UNIDADE: 71102 - Recursos sob Supervisão do Ministério do Planejamento, Desenvolvimento e Gestão</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0910</p></td><td><p>Operações Especiais: Gestão da Participação em Organismos e Entidades Nacionais e Internacionais</p></td><td><p>2.885.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 846</p></td><td><p>0910 0420</p></td><td><p>Contribuição à Organização Mundial de Meteorologia - OMM (MAPA)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.885.000</p></td></tr><tr><td><p>28 846</p></td><td><p>0910 0420 0002</p></td><td><p>Contribuição à Organização Mundial de Meteorologia - OMM (MAPA) - No Exterior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.885.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>80</p></td><td><p>0</p></td><td><p>100</p></td><td><p>2.885.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>2.885.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>2.885.000</p></td></tr><tr><td></td><td></td></tr></table>
+| ÓRGÃO: 71000 - Encargos Financeiros da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 71102 - Recursos sob Supervisão do Ministério do Planejamento, Desenvolvimento e Gestão |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0910 | Operações Especiais: Gestão da Participação em Organismos e Entidades Nacionais e Internacionais | 2.885.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 0910 0420 | Contribuição à Organização Mundial de Meteorologia - OMM (MAPA) |  |  |  |  |  |  | 2.885.000 |
+| 28 846 | 0910 0420 0002 | Contribuição à Organização Mundial de Meteorologia - OMM (MAPA) - No Exterior |  |  |  |  |  |  | 2.885.000 |
+|  |  |  | F | 3 | 2 | 80 | 0 | 100 | 2.885.000 |
+| TOTAL - FISCAL | 2.885.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 2.885.000 |  |  |  |  |  |  |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72359/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72359/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72359"
-sha256_texto: "969b69e73e78135cfcf5a6c6a112b16056489444b2dd9edad721dd168876923c"
+sha256_texto: "f8e60eb3ee26cce69d72e0703557cd100194ec735b24f9e04fa15712acce7b44"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 29, de 16 de março de 2016
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM bCURITIBA - PR no uso das atribuiçõ
 
 Artigo único. Declarar nula a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, com efeitos a partir de 15/09/2015, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p> CNPJ  			  			</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PARTIDO  			SOCIAL DEMOCRÁTICO COMISSÃO PROVISÓRIA  			MUNICIPAL - CAMPO LARGO/PR</p>  		</td>  		<td>  			<p>23.974.617/0001-03</p>  		</td>  		<td>  			<p>19985.720723/2016-96</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| PARTIDO SOCIAL DEMOCRÁTICO COMISSÃO PROVISÓRIA MUNICIPAL - CAMPO LARGO/PR | 23.974.617/0001-03 | 19985.720723/2016-96 |
 
 ARTHUR CEZAR ROCHA CAZELLA

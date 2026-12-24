@@ -31,10 +31,24 @@ BRUNO MORETTI
 
 (Anexo I do Decreto nº 12.846, de 12 de fevereiro de 2026)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="2"><p>Limites de movimentação e empenho estabelecidos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>(B) Até novembro</p></td>      <td rowspan="1" colspan="1"><p>(C) Até dezembro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>RP 3</p></td>      <td rowspan="1" colspan="1"><p>75.000.000</p></td>      <td rowspan="1" colspan="1"><p>100.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56000</p></td>      <td rowspan="1" colspan="1"><p>Ministério das Cidades</p></td>      <td rowspan="1" colspan="1"><p>75.000.000</p></td>      <td rowspan="1" colspan="1"><p>100.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL REDUZIDO</p></td>      <td rowspan="1" colspan="1"><p>75.000.000</p></td>      <td rowspan="1" colspan="1"><p>100.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Órgãos/Unidades Orçamentárias</td><td colspan="2">Limites de movimentação e empenho estabelecidos</td></tr>
+<tr><td colspan="2"></td><td>(B) Até novembro</td><td>(C) Até dezembro</td></tr>
+<tr><td colspan="2">RP 3</td><td>75.000.000</td><td>100.000.000</td></tr>
+<tr><td>56000</td><td>Ministério das Cidades</td><td>75.000.000</td><td>100.000.000</td></tr>
+<tr><td colspan="2">TOTAL REDUZIDO</td><td>75.000.000</td><td>100.000.000</td></tr>
+</table>
 
 ## ANEXO II — AMPLIAÇÃO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO
 
 (Anexo I do Decreto nº 12.846, de 12 de fevereiro de 2026)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="2"><p>Limites de movimentação e empenho estabelecidos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>(B) Até novembro</p></td>      <td rowspan="1" colspan="1"><p>(C) Até dezembro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RP 2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>75.000.000</p></td>      <td rowspan="1" colspan="1"><p>100.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Fazenda</p></td>      <td rowspan="1" colspan="1"><p>75.000.000</p></td>      <td rowspan="1" colspan="1"><p>100.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL AMPLIADO</p></td>      <td rowspan="1" colspan="1"><p>75.000.000</p></td>      <td rowspan="1" colspan="1"><p>100.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Órgãos/Unidades Orçamentárias</td><td colspan="2">Limites de movimentação e empenho estabelecidos</td></tr>
+<tr><td colspan="2"></td><td>(B) Até novembro</td><td>(C) Até dezembro</td></tr>
+<tr><td>RP 2</td><td></td><td>75.000.000</td><td>100.000.000</td></tr>
+<tr><td>25000</td><td>Ministério da Fazenda</td><td>75.000.000</td><td>100.000.000</td></tr>
+<tr><td colspan="2">TOTAL AMPLIADO</td><td>75.000.000</td><td>100.000.000</td></tr>
+</table>

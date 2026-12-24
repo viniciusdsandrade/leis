@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52942/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52942/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52942"
-sha256_texto: "470383665e1fdafd0804627ceb02f55cdda8705b8837d181816d6eaa288f115c"
+sha256_texto: "a48a4b043bc3aa8e0cc5461b6c6472c556c9f62acb0c7f88ab0dd91f8ecdd90f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 70, de 2 de junho de 2014
@@ -25,7 +25,10 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das 
 
 **Art. 1º** Fica autorizado o fornecimento de 1.320 (mil trezentos e vinte) selos de controle de Uísque Amarelo ao estabelecimento importador Möet Hennessy do Brasil – Vinhos e Destilados Ltda, inscrito no CNPJ sob nº 43.993.591/0004-09 e Registro Especial de Importador nº 10106/067, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por MacDonald & Muir Ltd, localizado em The Alba Campus, Livingston, West Lothian EH547LW, Scotland, UK:
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Capacidade</p>    </td>    <td>    <p>Graduação Alcoólica</p>    </td>    <td>    <p>Unidades Importadas</p>    </td>   </tr>   <tr>    <td>    <p>Glenmorangie Ardbeg 10 YO </p>    </td>    <td>    <p>Glenmorangie    </p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>46%</p>    </td>    <td>    <p>600</p>    </td>   </tr>   <tr>    <td>    <p>Glenmorangie    The Original 10 YO com 2 copos</p>    </td>    <td>    <p>Glenmorangie    </p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>43%</p>    </td>    <td>    <p>720</p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- |
+| Glenmorangie Ardbeg 10 YO | Glenmorangie | 750 ml | 46% | 600 |
+| Glenmorangie The Original 10 YO com 2 copos | Glenmorangie | 750 ml | 43% | 720 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

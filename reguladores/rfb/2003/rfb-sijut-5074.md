@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5074/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5074/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5074"
-sha256_texto: "4055fee423de2cdb88d1d8fee4d0f5fb30019e83c38da5671e542b7606f0e9f7"
+sha256_texto: "0a5472aacec6779bdca48bfe38c2daac9c84df8b3a049eb3c240bebb867ce246"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 62, de 27 de novembro de 2003
@@ -31,4 +31,34 @@ ANEXO ÚNICO
 
 Nome do veículo: Caravelle Versão: passageiros Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão (diesel ou semidiesel) Cilindradas: 2.370 cm³ Marca: VW Fabricante: Volkswagen AG (Alemanha) Ano/modelo: 2004 Nome do veículo: Eurovan Versão: passageiros Capacidade de transporte: 11 (onze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão (diesel ou semidiesel) Cilindradas: 2.370 cm³ Marca: VW Fabricante: Volkswagen AG (Alemanha) Ano/modelo: 2004
 
-<table>   <tbody><tr>    <td>     <p> Nome do veículo: Caravelle<br>    Versão: passageiros<br>    Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor<br>    Tipo de Ignição: por compressão (diesel ou semidiesel)<br>    Cilindradas: 2.370 cm³<br>    Marca: VW<br>     Fabricante: Volkswagen AG (Alemanha)<br>    Ano/modelo: 2004</p>    </td>    </tr>   <tr>    <td>    <p>Nome do veículo: Eurovan<br>     Versão: passageiros<br>    Capacidade de transporte: 11 (onze) pessoas sentadas, incluindo o condutor<br>    Tipo de Ignição: por compressão (diesel ou semidiesel)<br>    Cilindradas: 2.370 cm³<br>    Marca: VW<br>    Fabricante: Volkswagen AG (Alemanha)<br>     Ano/modelo: 2004</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: Caravelle
+
+Versão: passageiros
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão (diesel ou semidiesel)
+
+Cilindradas: 2.370 cm³
+
+Marca: VW
+
+Fabricante: Volkswagen AG (Alemanha)
+
+Ano/modelo: 2004
+
+Nome do veículo: Eurovan
+
+Versão: passageiros
+
+Capacidade de transporte: 11 (onze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão (diesel ou semidiesel)
+
+Cilindradas: 2.370 cm³
+
+Marca: VW
+
+Fabricante: Volkswagen AG (Alemanha)
+
+Ano/modelo: 2004

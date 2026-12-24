@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Município de Juazeiro do Norte (
 
 **Art. 1º** Fica alterada a classificação anterior e habilitado o Centro de Atenção Psicossocial (CAPS), de CAPS AD para CAPS AD III, no Município descrito a seguir, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde (SUS):
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO ATUAL</p></td><td><p>TIPO NOVO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ATUAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DA NOVA HABILITAÇÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>CE</p></td><td><p>230730</p></td><td><p>JUAZEIRO DO NORTE</p></td><td><p>3616711</p></td><td><p>MUNICIPAL</p></td><td><p>15632</p></td><td><p>CAPS AD</p></td><td><p>CAPS AD III</p></td><td><p>06.19 - CAPS AD</p></td><td><p>06.35 - CAPS AD III</p></td><td><p>782.640,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO ATUAL | TIPO NOVO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ATUAL | CÓDIGO E DESCRIÇÃO DA NOVA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | 230730 | JUAZEIRO DO NORTE | 3616711 | MUNICIPAL | 15632 | CAPS AD | CAPS AD III | 06.19 - CAPS AD | 06.35 - CAPS AD III | 782.640,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - no montante anual de R$ 782.640,00 (setecentos e oitenta e dois mil seiscentos e quarenta reais) a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado do Ceará e Município de Juazeiro do Norte.
 

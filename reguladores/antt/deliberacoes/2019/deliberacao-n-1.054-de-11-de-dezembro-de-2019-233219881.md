@@ -31,4 +31,27 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>TAF</p></td><td><p>CNPJ</p></td></tr><tr><td><p>AM-PM LOCADORA DE VEÍCULOS LTDA-EPP</p></td><td><p>35.1013</p></td><td><p>02.963.302/0001-90</p></td></tr><tr><td><p>BRIZA TURISMO E LOCADORA DE VEÍCULOS EIRELI</p></td><td><p>31.6751</p></td><td><p>11.471.483/0001-29</p></td></tr><tr><td><p>E.D. SCARABEL TRANSPORTE EIRELI - ME</p></td><td><p>31.0689</p></td><td><p>16.713.556/0001-65</p></td></tr><tr><td><p>ESA TRANSPORTES LTDA - ME</p></td><td><p>43.9991</p></td><td><p>03.987.713/0001-89</p></td></tr><tr><td><p>ESCALA TUR TRANSPORTE LTDA</p></td><td><p>35.2303</p></td><td><p>04.773.029/0001-67</p></td></tr><tr><td><p>F.AC. PEDROSO &amp; CIA LTDA - ME</p></td><td><p>41.0145</p></td><td><p>07.848.860/0001-29</p></td></tr><tr><td><p>KOPERECK VIAGENS E TURISMO LTDA</p></td><td><p>43.1712</p></td><td><p>02.109.322/0001-07</p></td></tr><tr><td><p>KS TRANSPORTES E TURISMO EIRELI - ME</p></td><td><p>42.0462</p></td><td><p>17.349.685/0001-89</p></td></tr><tr><td><p>L.L. TRANSPORTES E TURISMO EIRELI</p></td><td><p>52.0149</p></td><td><p>25.047.926/0001-63</p></td></tr><tr><td><p>LGF TRANS LOCAÇÃO E TURISMO LTDA</p></td><td><p>41.7349</p></td><td><p>08.714.975/0001-93</p></td></tr><tr><td><p>MARTINS VANS EIRELI - ME</p></td><td><p>31.0396</p></td><td><p>11.870.032/0001-64</p></td></tr><tr><td><p>MMRI AGÊNCIA DE VIAGENS E TURISMO LTDA</p></td><td><p>26.6684</p></td><td><p>05.230.241/0001-40</p></td></tr><tr><td><p>OLDE PARIZOTTO EIRELI</p></td><td><p>43.3931</p></td><td><p>90.606.484/0001-00</p></td></tr><tr><td><p>PORTTARE VIAGENS E LOCADORA DE VEÍCULOS LTDA</p></td><td><p>31.8662</p></td><td><p>20.392.367/0001-05</p></td></tr><tr><td><p>RAMOS TRANSPORTE E TURISMO LTDA.</p></td><td><p>31.0814</p></td><td><p>13.674.154/0001-00</p></td></tr><tr><td><p>ROUXINOL VIAGENS E TURISMO LTDA</p></td><td><p>31.1015</p></td><td><p>26.275.420/0001-74</p></td></tr><tr><td><p>SANTANA TUR TRANSPORTES LTDA - ME</p></td><td><p>41.0713</p></td><td><p>21.416.199/0001-03</p></td></tr><tr><td><p>SOLARIS TURISMO E VIAGENS LTDA</p></td><td><p>31.6876</p></td><td><p>10.792.342/0001-45</p></td></tr><tr><td><p>SSN TRANSPORTES E AUTO PEÇAS LTDA</p></td><td><p>52.0227</p></td><td><p>15.139.310/0001-69</p></td></tr><tr><td><p>TODESCATTO TRANSPORTES E TURISMO EIRELI.</p></td><td><p>43.0383</p></td><td><p>25.308.598/0001-01</p></td></tr><tr><td><p>TRANSPORTES ESCOLAR FREE WAY LTDA - ME</p></td><td><p>35.4689</p></td><td><p>58.793.936/0001-05</p></td></tr><tr><td><p>ZISKI TRANSPORTES RODOVIÁRIOS LTDA - ME</p></td><td><p>42.0351</p></td><td><p>03.974.497/0001-37</p></td></tr></table>
+| RAZÃO SOCIAL | TAF | CNPJ |
+| --- | --- | --- |
+| AM-PM LOCADORA DE VEÍCULOS LTDA-EPP | 35.1013 | 02.963.302/0001-90 |
+| BRIZA TURISMO E LOCADORA DE VEÍCULOS EIRELI | 31.6751 | 11.471.483/0001-29 |
+| E.D. SCARABEL TRANSPORTE EIRELI - ME | 31.0689 | 16.713.556/0001-65 |
+| ESA TRANSPORTES LTDA - ME | 43.9991 | 03.987.713/0001-89 |
+| ESCALA TUR TRANSPORTE LTDA | 35.2303 | 04.773.029/0001-67 |
+| F.AC. PEDROSO &amp; CIA LTDA - ME | 41.0145 | 07.848.860/0001-29 |
+| KOPERECK VIAGENS E TURISMO LTDA | 43.1712 | 02.109.322/0001-07 |
+| KS TRANSPORTES E TURISMO EIRELI - ME | 42.0462 | 17.349.685/0001-89 |
+| L.L. TRANSPORTES E TURISMO EIRELI | 52.0149 | 25.047.926/0001-63 |
+| LGF TRANS LOCAÇÃO E TURISMO LTDA | 41.7349 | 08.714.975/0001-93 |
+| MARTINS VANS EIRELI - ME | 31.0396 | 11.870.032/0001-64 |
+| MMRI AGÊNCIA DE VIAGENS E TURISMO LTDA | 26.6684 | 05.230.241/0001-40 |
+| OLDE PARIZOTTO EIRELI | 43.3931 | 90.606.484/0001-00 |
+| PORTTARE VIAGENS E LOCADORA DE VEÍCULOS LTDA | 31.8662 | 20.392.367/0001-05 |
+| RAMOS TRANSPORTE E TURISMO LTDA. | 31.0814 | 13.674.154/0001-00 |
+| ROUXINOL VIAGENS E TURISMO LTDA | 31.1015 | 26.275.420/0001-74 |
+| SANTANA TUR TRANSPORTES LTDA - ME | 41.0713 | 21.416.199/0001-03 |
+| SOLARIS TURISMO E VIAGENS LTDA | 31.6876 | 10.792.342/0001-45 |
+| SSN TRANSPORTES E AUTO PEÇAS LTDA | 52.0227 | 15.139.310/0001-69 |
+| TODESCATTO TRANSPORTES E TURISMO EIRELI. | 43.0383 | 25.308.598/0001-01 |
+| TRANSPORTES ESCOLAR FREE WAY LTDA - ME | 35.4689 | 58.793.936/0001-05 |
+| ZISKI TRANSPORTES RODOVIÁRIOS LTDA - ME | 42.0351 | 03.974.497/0001-37 |

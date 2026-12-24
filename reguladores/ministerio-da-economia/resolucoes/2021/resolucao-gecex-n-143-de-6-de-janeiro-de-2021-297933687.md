@@ -23,11 +23,16 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 Art. 1oFica alterada para dois por cento, por um período de cento e oitenta dias, conforme quota discriminada na tabela abaixo, a alíquota ad valorem do Imposto de Importação das mercadorias classificadas no seguinte código da Nomenclatura Comum do Mercosul - NCM:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3907.40.90</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 002 - Em grânulos (pellets)</p></td>      <td rowspan="1" colspan="1"><p>10.000 toneladas</p></td>     </tr>    </tbody>   </table>
+| NCM | Descrição | Quota |
+| --- | --- | --- |
+| 3907.40.90 | Outros |  |
+|  | Ex 002 - Em grânulos (pellets) | 10.000 toneladas |
 
 Art. 2oFica alterada para zero por cento, por um período de trezentos e sessenta e cinco dias, conforme quota discriminada na tabela abaixo, a alíquota ad valorem do Imposto de Importação das mercadorias classificadas no seguinte código da Nomenclatura Comum do Mercosul - NCM:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Quota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8452.10.00</p></td>      <td rowspan="1" colspan="1"><p>- Máquinas de costura de uso doméstico</p></td>      <td rowspan="1" colspan="1"><p>500.000 unidades</p></td>     </tr>    </tbody>   </table>
+| NCM | Descrição | Quota |
+| --- | --- | --- |
+| 8452.10.00 | - Máquinas de costura de uso doméstico | 500.000 unidades |
 
 Art. 3oAs alíquotas correspondentes aos códigos acima, da Nomenclatura Comum do MERCOSUL - NCM, ficam assinaladas com o sinal gráfico \*\*, enquanto vigorarem as referidas reduções tarifárias.
 

@@ -39,7 +39,56 @@ COMBINAÇÃO DE NEGÓCIOS
 
 Correlação às Normas Internacionais de Contabilidade - IFRS 3 (IASB - BV 2011)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IDENTIFICAÇÃO DE COMBINAÇÃO DE NEGÓCIOS</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÉTODO DE AQUISIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>4 - 53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação do adquirente</p></td>      <td rowspan="1" colspan="1"><p>6 - 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Determinação da data de aquisição</p></td>      <td rowspan="1" colspan="1"><p>8 - 9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecimento e mensuração de ativo identificável adquirido, de passivo assumido e de participação de não controlador na adquirida</p></td>      <td rowspan="1" colspan="1"><p>10 - 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecimento</p></td>      <td rowspan="1" colspan="1"><p>10 - 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condições de reconhecimento</p></td>      <td rowspan="1" colspan="1"><p>11 - 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação ou designação de ativo identificável adquirido e passivo assumido em combinação de negócios</p></td>      <td rowspan="1" colspan="1"><p>15 - 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensuração</p></td>      <td rowspan="1" colspan="1"><p>18 - 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exceções no reconhecimento ou na mensuração</p></td>      <td rowspan="1" colspan="1"><p>21 - 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exceções no reconhecimento</p></td>      <td rowspan="1" colspan="1"><p>22 - 23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo contingente</p></td>      <td rowspan="1" colspan="1"><p>22 - 23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exceções no reconhecimento e na mensuração</p></td>      <td rowspan="1" colspan="1"><p>24 - 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributos sobre o lucro</p></td>      <td rowspan="1" colspan="1"><p>24 - 25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benefícios a empregados</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos de indenização</p></td>      <td rowspan="1" colspan="1"><p>27 - 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exceções na mensuração</p></td>      <td rowspan="1" colspan="1"><p>29 - 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direito readquirido</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transações com pagamento baseado em ações</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativo mantido para venda</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecimento e mensuração do ágio por expectativa de rentabilidade futura (goodwill) ou do ganho proveniente de compra vantajosa</p></td>      <td rowspan="1" colspan="1"><p>32 - 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Compra vantajosa</p></td>      <td rowspan="1" colspan="1"><p>34 - 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contraprestação transferida em troca do controle da adquirida</p></td>      <td rowspan="1" colspan="1"><p>37 - 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contraprestação contingente</p></td>      <td rowspan="1" colspan="1"><p>39 - 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Orientações adicionais para aplicação do método de aquisição a tipos específicos de combinação de negócios</p></td>      <td rowspan="1" colspan="1"><p>41 - 44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Combinação de negócios realizada em estágios</p></td>      <td rowspan="1" colspan="1"><p>41 - 42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Combinação de negócios realizada sem a transferência de contraprestação</p></td>      <td rowspan="1" colspan="1"><p>43 - 44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de mensuração</p></td>      <td rowspan="1" colspan="1"><p>45 - 50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Determinação do que é parte da operação da combinação de negócios</p></td>      <td rowspan="1" colspan="1"><p>51 - 53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos relacionados à aquisição</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MENSURAÇÃO E CONTABILIZAÇÃO SUBSEQUENTES</p></td>      <td rowspan="1" colspan="1"><p>54 - 58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direito readquirido</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivo contingente</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativo de indenização</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contraprestação contingente</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>59 - 63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIGÊNCIA E TRANSIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>64 - 67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vigência</p></td>      <td rowspan="1" colspan="1"><p>64 - 64C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transição</p></td>      <td rowspan="1" colspan="1"><p>65 - 67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributos sobre o lucro</p></td>      <td rowspan="1" colspan="1"><p>67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISPOSIÇÃO TRANSITÓRIA</p></td>      <td rowspan="1" colspan="1"><p>68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>APÊNDICE A - Glossário de termos utilizados no Pronunciamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>APÊNDICE B - Guia de aplicação do Pronunciamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>APÊNDICE C - Exemplos ilustrativos</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Sumário</td><td>Item</td></tr>
+<tr><td>OBJETIVO</td><td>1</td></tr>
+<tr><td>ALCANCE</td><td>2</td></tr>
+<tr><td>IDENTIFICAÇÃO DE COMBINAÇÃO DE NEGÓCIOS</td><td>3</td></tr>
+<tr><td>MÉTODO DE AQUISIÇÃO</td><td>4 - 53</td></tr>
+<tr><td>Identificação do adquirente</td><td>6 - 7</td></tr>
+<tr><td>Determinação da data de aquisição</td><td>8 - 9</td></tr>
+<tr><td>Reconhecimento e mensuração de ativo identificável adquirido, de passivo assumido e de participação de não controlador na adquirida</td><td>10 - 31</td></tr>
+<tr><td>Reconhecimento</td><td>10 - 17</td></tr>
+<tr><td>Condições de reconhecimento</td><td>11 - 14</td></tr>
+<tr><td>Classificação ou designação de ativo identificável adquirido e passivo assumido em combinação de negócios</td><td>15 - 17</td></tr>
+<tr><td>Mensuração</td><td>18 - 20</td></tr>
+<tr><td>Exceções no reconhecimento ou na mensuração</td><td>21 - 31</td></tr>
+<tr><td>Exceções no reconhecimento</td><td>22 - 23</td></tr>
+<tr><td>Passivo contingente</td><td>22 - 23</td></tr>
+<tr><td>Exceções no reconhecimento e na mensuração</td><td>24 - 28</td></tr>
+<tr><td>Tributos sobre o lucro</td><td>24 - 25</td></tr>
+<tr><td>Benefícios a empregados</td><td>26</td></tr>
+<tr><td>Ativos de indenização</td><td>27 - 28</td></tr>
+<tr><td>Exceções na mensuração</td><td>29 - 31</td></tr>
+<tr><td>Direito readquirido</td><td>29</td></tr>
+<tr><td>Transações com pagamento baseado em ações</td><td>30</td></tr>
+<tr><td>Ativo mantido para venda</td><td>31</td></tr>
+<tr><td>Reconhecimento e mensuração do ágio por expectativa de rentabilidade futura (goodwill) ou do ganho proveniente de compra vantajosa</td><td>32 - 40</td></tr>
+<tr><td>Compra vantajosa</td><td>34 - 36</td></tr>
+<tr><td>Contraprestação transferida em troca do controle da adquirida</td><td>37 - 40</td></tr>
+<tr><td>Contraprestação contingente</td><td>39 - 40</td></tr>
+<tr><td>Orientações adicionais para aplicação do método de aquisição a tipos específicos de combinação de negócios</td><td>41 - 44</td></tr>
+<tr><td>Combinação de negócios realizada em estágios</td><td>41 - 42</td></tr>
+<tr><td>Combinação de negócios realizada sem a transferência de contraprestação</td><td>43 - 44</td></tr>
+<tr><td>Período de mensuração</td><td>45 - 50</td></tr>
+<tr><td>Determinação do que é parte da operação da combinação de negócios</td><td>51 - 53</td></tr>
+<tr><td>Custos relacionados à aquisição</td><td>53</td></tr>
+<tr><td>MENSURAÇÃO E CONTABILIZAÇÃO SUBSEQUENTES</td><td>54 - 58</td></tr>
+<tr><td>Direito readquirido</td><td>55</td></tr>
+<tr><td>Passivo contingente</td><td>56</td></tr>
+<tr><td>Ativo de indenização</td><td>57</td></tr>
+<tr><td>Contraprestação contingente</td><td>58</td></tr>
+<tr><td>DIVULGAÇÃO</td><td>59 - 63</td></tr>
+<tr><td>VIGÊNCIA E TRANSIÇÃO</td><td>64 - 67</td></tr>
+<tr><td>Vigência</td><td>64 - 64C</td></tr>
+<tr><td>Transição</td><td>65 - 67</td></tr>
+<tr><td>Tributos sobre o lucro</td><td>67</td></tr>
+<tr><td>DISPOSIÇÃO TRANSITÓRIA</td><td>68</td></tr>
+<tr><td colspan="2">APÊNDICE A - Glossário de termos utilizados no Pronunciamento</td></tr>
+<tr><td colspan="2">APÊNDICE B - Guia de aplicação do Pronunciamento</td></tr>
+<tr><td colspan="2">APÊNDICE C - Exemplos ilustrativos</td></tr>
+</table>
 
 Objetivo
 
@@ -1003,7 +1052,21 @@ C1. Este exemplo ilustra a contabilidade de aquisição reversa pela qual a Enti
 
 C2. A seguir apresenta-se o balanço patrimonial da Entidade A e da Entidade B imediatamente antes da combinação de negócios.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>(valores em $)</p></td>      <td rowspan="1" colspan="1"><p>Entidade A</p><p>(controladora legal, adquirida contábil)</p></td>      <td rowspan="1" colspan="1"><p>Entidade B</p><p>(controlada legal, adquirente contábil)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos circulantes</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos não circulantes</p></td>      <td rowspan="1" colspan="1"><p>1.300</p></td>      <td rowspan="1" colspan="1"><p>3.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de ativos</p></td>      <td rowspan="1" colspan="1"><p>1.800</p></td>      <td rowspan="1" colspan="1"><p>3.700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivos circulantes</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivos não circulantes</p></td>      <td rowspan="1" colspan="1"><p>400</p></td>      <td rowspan="1" colspan="1"><p>1.100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de passivos</p></td>      <td rowspan="1" colspan="1"><p>700</p></td>      <td rowspan="1" colspan="1"><p>1.700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Patrimônio líquido</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reservas</p></td>      <td rowspan="1" colspan="1"><p>800</p></td>      <td rowspan="1" colspan="1"><p>1.400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital emitido</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100 ações ordinárias</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60 ações ordinárias</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do patrimônio líquido</p></td>      <td rowspan="1" colspan="1"><p>1.100</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do passivo e patrimônio líquido</p></td>      <td rowspan="1" colspan="1"><p>1.800</p></td>      <td rowspan="1" colspan="1"><p>3.700</p></td>     </tr>    </tbody>   </table>
+| (valores em $) | Entidade A<br>(controladora legal, adquirida contábil) | Entidade B<br>(controlada legal, adquirente contábil) |
+| --- | --- | --- |
+| Ativos circulantes | 500 | 700 |
+| Ativos não circulantes | 1.300 | 3.000 |
+| Total de ativos | 1.800 | 3.700 |
+| Passivos circulantes | 300 | 600 |
+| Passivos não circulantes | 400 | 1.100 |
+| Total de passivos | 700 | 1.700 |
+| Patrimônio líquido |  |  |
+| Reservas | 800 | 1.400 |
+| Capital emitido |  |  |
+| 100 ações ordinárias | 300 |  |
+| 60 ações ordinárias |  | 600 |
+| Total do patrimônio líquido | 1.100 | 2.000 |
+| Total do passivo e patrimônio líquido | 1.800 | 3.700 |
 
 C3. No exemplo também foram utilizadas as seguintes informações:
 
@@ -1023,13 +1086,34 @@ Mensuração do ágio por expectativa de rentabilidade futura (goodwill)
 
 C6. O ágio por expectativa de rentabilidade futura (goodwill) é mensurado como o excesso de valor justo da contraprestação efetivamente transferida (a participação do grupo na entidade A) sobre o valor justo líquido dos ativos identificáveis e dos passivos da entidade A, como disposto abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contraprestação efetivamente transferida</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor justo líquido reconhecido de ativos identificáveis e passivos da entidade A</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos circulantes</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos não circulantes</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivos circulantes</p></td>      <td rowspan="1" colspan="1"><p>(300)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivos não circulantes</p></td>      <td rowspan="1" colspan="1"><p>(400)</p></td>      <td rowspan="1" colspan="1"><p>(1.300)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ágio por expectativa de rentabilidade futura (goodwill)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>    </tbody>   </table>
+|  | $ | $ |
+| --- | --- | --- |
+| Contraprestação efetivamente transferida |  | 1.600 |
+| Valor justo líquido reconhecido de ativos identificáveis e passivos da entidade A |  |  |
+| Ativos circulantes | 500 |  |
+| Ativos não circulantes | 1.500 |  |
+| Passivos circulantes | (300) |  |
+| Passivos não circulantes | (400) | (1.300) |
+| Ágio por expectativa de rentabilidade futura (goodwill) |  | 300 |
 
 Demonstrações contábeis consolidadas em 30/09/20X6
 
 C7. A seguir apresenta-se o balanço patrimonial consolidado imediatamente após a combinação de negócios: (obs.: Para melhor visualizar a evidenciação contábil da essência dessa transação, pode-se utilizar um expediente: se formalmente a transação se processasse mediante a incorporação das ações "A" por "B", não haveria participação minoritária no balanço consolidado, pois os acionistas de "A" migrariam para "B" e "A" tornar-se-ia subsidiária integral de "B". No caso da aquisição reversa, os acionistas de "B" migram para "A" e "B" torna-se uma subsidiária integral de "A". Os acionistas de "B" passam a controlar "A" e os antigos acionistas de "A" tornam-se minoritários de "A". Tal aspecto poderia desencadear uma discussão controvertida acerca da evidenciação dessa participação de não controladores no consolidado. Mas em verdade, na essência, os antigos acionistas de "A" tornam-se acionistas da nova entidade combinada junto com os acionistas de "B", a qual é refletida no consolidado. Em síntese, pode-se visualizar a operação como a constituição de uma nova entidade para a qual os acionistas de "A" e de "B" verteram seus respectivos patrimônios).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos circulantes [$ 700 + $ 500]</p></td>      <td rowspan="1" colspan="1"><p>1.200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos não circulantes [$ 3.000 + $ 1.500]</p></td>      <td rowspan="1" colspan="1"><p>4.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ágio por expectativa de rentabilidade futura (goodwill)</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total dos ativos</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivos circulantes [$ 600 + $ 300]</p></td>      <td rowspan="1" colspan="1"><p>900</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivos não circulantes [$ 1.100 + $ 400]</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total dos passivos</p></td>      <td rowspan="1" colspan="1"><p>2.400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Patrimônio líquido:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reservas</p></td>      <td rowspan="1" colspan="1"><p>1.400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital emitido: 250 ações ordinárias [$ 600 + $ 1.600]</p></td>      <td rowspan="1" colspan="1"><p>2.200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do patrimônio líquido</p></td>      <td rowspan="1" colspan="1"><p>3.600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do passivo e patrimônio líquido</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>     </tr>    </tbody>   </table>
+|  | $ |
+| --- | --- |
+| Ativos circulantes [$ 700 + $ 500] | 1.200 |
+| Ativos não circulantes [$ 3.000 + $ 1.500] | 4.500 |
+| Ágio por expectativa de rentabilidade futura (goodwill) | 300 |
+| Total dos ativos | 6.000 |
+| Passivos circulantes [$ 600 + $ 300] | 900 |
+| Passivos não circulantes [$ 1.100 + $ 400] | 1.500 |
+| Total dos passivos | 2.400 |
+| Patrimônio líquido: |  |
+| Reservas | 1.400 |
+| Capital emitido: 250 ações ordinárias [$ 600 + $ 1.600] | 2.200 |
+| Total do patrimônio líquido | 3.600 |
+| Total do passivo e patrimônio líquido | 6.000 |
 
 C8. O valor reconhecido como capital realizado (ações emitidas) nas demonstrações contábeis consolidadas ($ 2.200) é determinado pela soma do capital realizado (ações emitidas) da controlada legal imediatamente antes da combinação de negócios ($ 600) e o valor justo da contraprestação efetivamente transferida ($ 1.600). Contudo, a estrutura de capital apresentada nas demonstrações contábeis consolidadas (isto é, o número e o tipo de ações emitidas) deve refletir a estrutura de capital da controladora legal, incluindo as ações por ela emitidas para efetivar a combinação.
 
@@ -1037,7 +1121,11 @@ Lucro por ação
 
 C9. Assuma-se que os lucros da entidade B para o período anual encerrado em 31/12/20X5 foram de $ 600 e que os lucros consolidados para o período anual encerrado em 31/12/20X6 foram de $ 800. Assuma-se também que não houve mudança no número de ações ordinárias emitidas pela entidade B durante o período anual encerrado em 31/12/20X5 e desta data até a data da aquisição reversa em 30/09/20X6. O lucro por ação para o período anual encerrado em 31/12/20X6 é calculado então como segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de ações considerado como em circulação para o período entre 01/01/20X6 até a data da aquisição (isto é, o número de ações ordinárias emitidas pela entidade A - controladora legal e adquirida contábil - na aquisição reversa)</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de ações em circulação da data de aquisição até 31/12/20X6</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número médio ponderado de ações ordinárias em circulação [(150 × 9/12) + (250 × 3/12)]</p></td>      <td rowspan="1" colspan="1"><p>175</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro por ação [800/175]</p></td>      <td rowspan="1" colspan="1"><p>$ 4,57</p></td>     </tr>    </tbody>   </table>
+| Número de ações considerado como em circulação para o período entre 01/01/20X6 até a data da aquisição (isto é, o número de ações ordinárias emitidas pela entidade A - controladora legal e adquirida contábil - na aquisição reversa) | 150 |
+| --- | --- |
+| Número de ações em circulação da data de aquisição até 31/12/20X6 | 250 |
+| Número médio ponderado de ações ordinárias em circulação [(150 × 9/12) + (250 × 3/12)] | 175 |
+| Lucro por ação [800/175] | $ 4,57 |
 
 C10. O lucro por ação restabelecido para o período anual encerrado em 31/12/20X5 é de $ 4,00 (calculado pela divisão entre o lucro da entidade B, de $ 600, pelo número de ações ordinárias emitidas pela entidade A na aquisição reversa, 150 ações).
 
@@ -1051,7 +1139,21 @@ C13. A participação dos não controladores é representada pelas 4 (quatro) da
 
 C14. O balanço patrimonial consolidado em 30/09/20X6, refletindo a participação dos não controladores, é apresentado a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos circulantes [$ 700 + $ 500]</p></td>      <td rowspan="1" colspan="1"><p>1.200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ativos não circulantes [$ 3.000 + $ 1.500]</p></td>      <td rowspan="1" colspan="1"><p>4.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ágio por rentabilidade futura (Goodwill)</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do ativo</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivos circulantes [$ 600 + $ 300]</p></td>      <td rowspan="1" colspan="1"><p>900</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Passivos não circulantes [$ 1.100 + $ 400]</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do passivo</p></td>      <td rowspan="1" colspan="1"><p>2.400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Patrimônio líquido</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucros retidos [$ 1.400 x 93.3%]</p></td>      <td rowspan="1" colspan="1"><p>1.306</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital emitido: 240 ações ordinárias [$ 600 x 93,3% + $ 1.600]</p></td>      <td rowspan="1" colspan="1"><p>2.160</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação dos não controladores [$ 1.400 x 6,7% + $ 600 x 6,7%]</p></td>      <td rowspan="1" colspan="1"><p>134</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do patrimônio líquido</p></td>      <td rowspan="1" colspan="1"><p>3.600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do passivo e do patrimônio líquido</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>     </tr>    </tbody>   </table>
+|  | $ |
+| --- | --- |
+| Ativos circulantes [$ 700 + $ 500] | 1.200 |
+| Ativos não circulantes [$ 3.000 + $ 1.500] | 4.500 |
+| Ágio por rentabilidade futura (Goodwill) | 300 |
+| Total do ativo | 6.000 |
+| Passivos circulantes [$ 600 + $ 300] | 900 |
+| Passivos não circulantes [$ 1.100 + $ 400] | 1.500 |
+| Total do passivo | 2.400 |
+| Patrimônio líquido |  |
+| Lucros retidos [$ 1.400 x 93.3%] | 1.306 |
+| Capital emitido: 240 ações ordinárias [$ 600 x 93,3% + $ 1.600] | 2.160 |
+| Participação dos não controladores [$ 1.400 x 6,7% + $ 600 x 6,7%] | 134 |
+| Total do patrimônio líquido | 3.600 |
+| Total do passivo e do patrimônio líquido | 6.000 |
 
 C15. A participação dos não controladores no valor de $ 134 tem dois componentes. O primeiro componente é a reclassificação da parte dos não controladores nos lucros retidos da adquirente contábil imediatamente antes da aquisição ($ 1.400 x 6,7% ou $ 93,80). O segundo componente representa a reclassificação da parte dos não controladores no capital da adquirente contábil antes da combinação ($ 600 x 6,7% ou $ 40,20).
 
@@ -1067,7 +1169,13 @@ Ativos intangíveis relativos ao marketing
 
 C18. Ativos intangíveis relacionados ao marketing são usados principalmente no marketing ou promoção dos produtos e serviços. São exemplos de ativos intangíveis relativos ao marketing:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe</p></td>      <td rowspan="1" colspan="1"><p>Base</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcas e nomes comerciais (incluindo de serviço e coletivas) e certificação de marcas</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Traje comercial (cor, forma ou projeto de embalagem exclusiva)</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Títulos de jornal</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes de domínio na internet</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acordos de não competição</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>    </tbody>   </table>
+| Classe | Base |
+| --- | --- |
+| Marcas e nomes comerciais (incluindo de serviço e coletivas) e certificação de marcas | Contratual |
+| Traje comercial (cor, forma ou projeto de embalagem exclusiva) | Contratual |
+| Títulos de jornal | Contratual |
+| Nomes de domínio na internet | Contratual |
+| Acordos de não competição | Contratual |
 
 Marcas e nomes comerciais (incluindo de serviço e coletivas) e certificação de marcas
 
@@ -1085,7 +1193,12 @@ Ativos intangíveis relativos a clientes
 
 C23. São exemplos de ativos intangíveis relativos a clientes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe</p></td>      <td rowspan="1" colspan="1"><p>Base</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Listas de clientes</p></td>      <td rowspan="1" colspan="1"><p>Não contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordens ou produção aguardando execução (<em>backlog</em>)</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contratos com clientes e respectivos relacionamentos</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relacionamento não contratual com clientes</p></td>      <td rowspan="1" colspan="1"><p>Não contratual</p></td>     </tr>    </tbody>   </table>
+| Classe | Base |
+| --- | --- |
+| Listas de clientes | Não contratual |
+| Ordens ou produção aguardando execução (*backlog*) | Contratual |
+| Contratos com clientes e respectivos relacionamentos | Contratual |
+| Relacionamento não contratual com clientes | Não contratual |
 
 Listas de clientes
 
@@ -1133,7 +1246,13 @@ Ativos intangíveis artísticos
 
 C32. São exemplos de ativos intangíveis artísticos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe</p></td>      <td rowspan="1" colspan="1"><p>Base</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Peças teatrais, óperas e balés</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Livros, revistas, jornais e outras obras literárias</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obras musicais, como composições, canções líricas e canções publicitárias</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadros, telas e fotografias</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Material audiovisual e em vídeo, incluindo gravações cinematográficas ou filmes, vídeos musicais e programas de televisão</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>    </tbody>   </table>
+| Classe | Base |
+| --- | --- |
+| Peças teatrais, óperas e balés | Contratual |
+| Livros, revistas, jornais e outras obras literárias | Contratual |
+| Obras musicais, como composições, canções líricas e canções publicitárias | Contratual |
+| Quadros, telas e fotografias | Contratual |
+| Material audiovisual e em vídeo, incluindo gravações cinematográficas ou filmes, vídeos musicais e programas de televisão | Contratual |
 
 C33. Ativos artísticos adquiridos em uma combinação de negócios são identificáveis se eles surgem de direitos contratuais ou legais, tais como aqueles estabelecidos por direitos autorais. O detentor de direitos autorais pode transferi-los por inteiro (por meio de cessão de uso) ou em parte (por meio de uma licença de uso). Um adquirente não tem impedimentos para reconhecer como um único ativo intangível, os direitos autorais e quaisquer direitos relacionados, que forem obtidos por cessão ou licenças de uso, desde eles tenham vidas úteis similares.
 
@@ -1141,7 +1260,17 @@ Ativos intangíveis baseados em contrato
 
 C34. Ativos intangíveis baseados em contrato representam o valor dos direitos que surgem de acordos contratuais. Contratos com clientes constituem-se em um tipo de ativo intangível baseado em contrato. Se os termos e condições de um contrato dão origem a um passivo (por exemplo, se os termos de um contrato de arrendamento operacional ou um contrato com cliente são desfavoráveis em relação às condições do mercado), o adquirente deve reconhecer esse contrato como um passivo assumido na combinação de negócio. São exemplos de ativos intangíveis baseados em contrato:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe</p></td>      <td rowspan="1" colspan="1"><p>Base</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acordos de royalties, licenciamentos e acordos de paralisação</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contratos de publicidade, construção, gestão, serviço ou fornecimento</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contratos de arrendamento (quer a adquirida seja arrendador ou arrendatário)</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Permissões para construção</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acordos de franquias</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direitos de operação ou transmissão (como radiodifusão ou teledifusão)</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contratos de prestação de serviços específicos (<em>servicing cont</em>racts), tais como contratos de prestação de serviços em hipotecas</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contratos com empregados</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direitos de exploração de recursos naturais, tais como perfuração de solo e exploração de água, ar, rotas, recursos florestais e recursos minerais</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>    </tbody>   </table>
+| Classe | Base |
+| --- | --- |
+| Acordos de royalties, licenciamentos e acordos de paralisação | Contratual |
+| Contratos de publicidade, construção, gestão, serviço ou fornecimento | Contratual |
+| Contratos de arrendamento (quer a adquirida seja arrendador ou arrendatário) | Contratual |
+| Permissões para construção | Contratual |
+| Acordos de franquias | Contratual |
+| Direitos de operação ou transmissão (como radiodifusão ou teledifusão) | Contratual |
+| Contratos de prestação de serviços específicos (*servicing cont*racts), tais como contratos de prestação de serviços em hipotecas | Contratual |
+| Contratos com empregados | Contratual |
+| Direitos de exploração de recursos naturais, tais como perfuração de solo e exploração de água, ar, rotas, recursos florestais e recursos minerais | Contratual |
 
 Contratos de prestação de serviços específicos, tais como contratos de prestação de serviços em hipotecas
 
@@ -1165,7 +1294,13 @@ Ativos intangíveis baseados em tecnologia
 
 C39. São exemplos de ativos intangíveis baseados em tecnologia:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe</p></td>      <td rowspan="1" colspan="1"><p>Base</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tecnologia patenteada</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Softwares para computadores e chips de memória somente para leitura (mask works)</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tecnologia não patenteada</p></td>      <td rowspan="1" colspan="1"><p>Não contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bases de dados, incluindo seus registros históricos (title plants)</p></td>      <td rowspan="1" colspan="1"><p>Não contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segredos comerciais, tais como fórmulas, processos e receitas secretas</p></td>      <td rowspan="1" colspan="1"><p>Contratual</p></td>     </tr>    </tbody>   </table>
+| Classe | Base |
+| --- | --- |
+| Tecnologia patenteada | Contratual |
+| Softwares para computadores e chips de memória somente para leitura (mask works) | Contratual |
+| Tecnologia não patenteada | Não contratual |
+| Bases de dados, incluindo seus registros históricos (title plants) | Não contratual |
+| Segredos comerciais, tais como fórmulas, processos e receitas secretas | Contratual |
 
 Softwares para computadores e chips de memória somente para leitura (mask works)
 
@@ -1223,11 +1358,22 @@ C46. Em 01/01/20X5, a CA adquire 80% de participação de capital na CM, entidad
 
 C47. O valor dos ativos líquidos identificáveis da CM ($ 200, calculado como $ 250 - $ 50), excede o valor justo da contraprestação transferida mais o valor justo da participação dos não controladores na CM. Portanto, a CA deve revisar os procedimentos usados para identificar e mensurar os ativos adquiridos e os passivos assumidos, bem como para mensurar o valor justo da participação dos não controladores na CM e da contraprestação transferida em troca do controle da CM. Após essa revisão, a CA conclui que os procedimentos e mensurações estavam adequados. A CA deve mensurar o ganho obtido na aquisição da participação de 80% da seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor dos ativos líquidos identificáveis adquiridos ($ 250 - $ 50)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(-) Valor justo da contraprestação transferida pela CA em troca de 80% de participação na CM, somado ao</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor justo da participação dos não controladores na CM</p></td>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>(192)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ganho na aquisição dos 80% de participação na CM</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>    </tbody>   </table>
+|  | $ | $ |
+| --- | --- | --- |
+| Valor dos ativos líquidos identificáveis adquiridos ($ 250 - $ 50) |  | 200 |
+| (-) Valor justo da contraprestação transferida pela CA em troca de 80% de participação na CM, somado ao | 150 |  |
+| Valor justo da participação dos não controladores na CM | 42 | (192) |
+| Ganho na aquisição dos 80% de participação na CM |  | 8 |
 
 C48. A CA deve registrar a aquisição da CM em suas demonstrações contábeis consolidadas como segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>$</p></td>      <td rowspan="1" colspan="1"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Débito: Ativos identificáveis adquiridos</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Crédito: Caixa</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Crédito: Passivos assumidos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Crédito: Ganho por compra vantajosa</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Crédito: Participação dos não controladores em CM</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>42</p></td>     </tr>    </tbody>   </table>
+|  | $ | $ |
+| --- | --- | --- |
+| Débito: Ativos identificáveis adquiridos | 250 |  |
+| Crédito: Caixa |  | 150 |
+| Crédito: Passivos assumidos |  | 50 |
+| Crédito: Ganho por compra vantajosa |  | 8 |
+| Crédito: Participação dos não controladores em CM |  | 42 |
 
 C49. Se o adquirente optar por mensurar a participação dos não controladores na CM com base na parte que lhes cabe no valor justo dos ativos líquidos da adquirida, o valor reconhecido para a participação dos não controladores seria $ 40 ($ 200 x 0,20). Nesse caso, o ganho por compra vantajosa teria sido de $ 10 [$ 200 - ($ 150 + $ 40)].
 
@@ -1283,13 +1429,20 @@ Exemplos dos efeitos da aplicação dos itens 51, 52 e B56 a B62 do Pronunciamen
 
 C61.Os exemplos a seguir ilustram os planos de substituição (replacement awards) que o adquirente foi obrigado a emitir, nas seguintes circunstâncias:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Planos da adquirida O período de aquisição de direito (vesting period) estava concluído antes da combinação de negócios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Concluído</p></td>      <td rowspan="1" colspan="1"><p>Não concluído</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Planos de substituição</p><p>São exigidos serviços adicionais dos empregados após a data da aquisição</p></td>      <td rowspan="1" colspan="1"><p>Não exigido</p></td>      <td rowspan="1" colspan="1"><p>Exemplo 1</p></td>      <td rowspan="1" colspan="1"><p>Exemplo 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Exigido</p></td>      <td rowspan="1" colspan="1"><p>Exemplo 2</p></td>      <td rowspan="1" colspan="1"><p>Exemplo 4</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td></td><td colspan="2">Planos da adquirida O período de aquisição de direito (vesting period) estava concluído antes da combinação de negócios</td></tr>
+<tr><td></td><td></td><td>Concluído</td><td>Não concluído</td></tr>
+<tr><td>Planos de substituição<br>São exigidos serviços adicionais dos empregados após a data da aquisição</td><td>Não exigido</td><td>Exemplo 1</td><td>Exemplo 3</td></tr>
+<tr><td></td><td>Exigido</td><td>Exemplo 2</td><td>Exemplo 4</td></tr>
+</table>
 
 C62. Os exemplos assumem que todos os planos de benefícios são classificados como itens do patrimônio líquido.
 
 Exemplo 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Plano da adquirida</p></td>      <td rowspan="1" colspan="1"><p>Período de aquisição de direito (vesting period) foi concluído antes da combinação de negócios.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plano de substituição (replacement awards)</p></td>      <td rowspan="1" colspan="1"><p>Serviços adicionais dos empregados após a data da aquisição não são exigidos.</p></td>     </tr>    </tbody>   </table>
+| Plano da adquirida | Período de aquisição de direito (vesting period) foi concluído antes da combinação de negócios. |
+| --- | --- |
+| Plano de substituição (replacement awards) | Serviços adicionais dos empregados após a data da aquisição não são exigidos. |
 
 C63. A CA emite planos de substituição (replacement awards) de $ 110 (mensuração baseada no mercado) na data da aquisição para trocar pelos planos da CM de $ 100 (mensuração baseada no mercado). Nenhum serviço pós-combinação foi exigido para os planos de substituição e os empregados da CM prestaram todos os serviços requeridos pelos planos da adquirida até a data da aquisição.
 
@@ -1297,7 +1450,9 @@ C64. O montante atribuível aos serviços pré-combinação é a mensuração ba
 
 Exemplo 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Plano da adquirida</p></td>      <td rowspan="1" colspan="1"><p>Período de aquisição de direito (vesting period) foi concluído antes da combinação de negócios.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plano de substituição (replacement awards)</p></td>      <td rowspan="1" colspan="1"><p>Serviços adicionais dos empregados após a data da aquisição são exigidos.</p></td>     </tr>    </tbody>   </table>
+| Plano da adquirida | Período de aquisição de direito (vesting period) foi concluído antes da combinação de negócios. |
+| --- | --- |
+| Plano de substituição (replacement awards) | Serviços adicionais dos empregados após a data da aquisição são exigidos. |
 
 C65. A CA deve trocar os planos de substituição (replacement awards), os quais exigem um ano de serviço adicional após a combinação, pelos planos de pagamentos baseados em ações da CM, em poder dos empregados que já haviam completado o período de aquisição de direito (vesting period) antes da combinação de negócios. A mensuração baseada no mercado de ambos os planos, na data da aquisição, é $ 100. Quando originalmente outorgados, os planos da CM exigiam um período para aquisição de direito (vesting period) de 4 (quatro) anos. Os empregados da CM, detentores de planos ainda não exercidos até a data da aquisição, já haviam prestado serviços por sete anos desde a data da outorga dos planos.
 
@@ -1307,7 +1462,9 @@ C67. A parte atribuível aos serviços pré-combinação é igual ao valor da me
 
 Exemplo 3
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Plano da adquirida</p></td>      <td rowspan="1" colspan="1"><p>Período de aquisição de direito (vesting period) não foi concluído antes da combinação de negócios.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plano de substituição (replacement awards)</p></td>      <td rowspan="1" colspan="1"><p>Serviços adicionais dos empregados após a data da aquisição são exigidos.</p></td>     </tr>    </tbody>   </table>
+| Plano da adquirida | Período de aquisição de direito (vesting period) não foi concluído antes da combinação de negócios. |
+| --- | --- |
+| Plano de substituição (replacement awards) | Serviços adicionais dos empregados após a data da aquisição são exigidos. |
 
 C68. A CA troca os planos de substituição (replacement awards), os quais exigem um ano de serviço após a combinação, pelos planos de pagamento baseado em ações da CM em poder dos empregados que ainda não prestaram todos os serviços até a data da aquisição. A mensuração baseada no mercado de ambos os planos é $ 100, na data da aquisição. Quando originalmente outorgados, os planos da CM exigiam um período para a aquisição de direito de 4 (quatro) anos. Até a data da aquisição, os empregados da CM já haviam prestado 2 (dois) anos de serviços, e eles teriam de prestar adicionalmente mais dois anos de serviços após a data de aquisição para atenderem a condição de aquisição de direito do plano. Dessa forma, somente uma parte dos planos da CM é atribuível aos serviços pré-combinação.
 
@@ -1315,7 +1472,9 @@ C69. Os planos de substituição exigem somente um ano de serviços pós-combina
 
 Exemplo 4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Plano da adquirida</p></td>      <td rowspan="1" colspan="1"><p>Período de aquisição de direito (vesting period) não foi concluído antes da combinação de negócios.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plano de substituição (replacement awards)</p></td>      <td rowspan="1" colspan="1"><p>Serviços adicionais dos empregados após a data da aquisição não são exigidos.</p></td>     </tr>    </tbody>   </table>
+| Plano da adquirida | Período de aquisição de direito (vesting period) não foi concluído antes da combinação de negócios. |
+| --- | --- |
+| Plano de substituição (replacement awards) | Serviços adicionais dos empregados após a data da aquisição não são exigidos. |
 
 C70. Assumam-se os mesmos fatos do exemplo 3, exceto pelo fato de que a CA troca os planos de substituição (replacement awards), os quais não exigem serviços adicionais pós-combinação, pelos planos de pagamento baseado em ações da CM em poder dos empregados que ainda não prestaram todos os serviços até a data da aquisição. As condições da substituição dos planos da CM não eliminam qualquer período de aquisição de direito remanescente em caso de mudança do controle (Se os planos da CM tivessem uma cláusula segundo a qual se eliminasse o período de aquisição de direito remanescente em caso de mudança de controle, deveria ser aplicada a orientação presente no Exemplo 1). A mensuração com base no mercado de ambos os planos é $ 100. Em decorrência dos empregados já terem prestado dois anos de serviços e os planos de substituição não exigirem qualquer serviço pós-combinação, o período de aquisição de direito total (total vesting period) é 2 anos.
 
@@ -1327,7 +1486,50 @@ Exemplos dos efeitos da aplicação dos itens 59 a 63 e B64 a B67 do Pronunciame
 
 C72. Os exemplos a seguir ilustram algumas das exigências de divulgação do Pronunciamento Técnico CPC 15 - Combinação de Negócios e não são baseados em uma transação real. O exemplo assume que a CA é uma companhia aberta e que a CM é uma companhia fechada. As divulgações foram apresentadas em formato de tabela e fazem referência às exigências específicas ilustradas no exemplo. Uma nota explicativa real pode apresentar muitas das divulgações ilustradas no exemplo em formato narrativo simples.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>Nota Explicativa X: Aquisições</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Item de referência</p></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(a) a (d)</p></td>      <td rowspan="1" colspan="3"><p>Em 30/06/20X0 a CA adquiriu 15% das ações ordinárias da CM em circulação. Em 30/06/20X2 a CA adquiriu 60% das ações ordinárias da CM em circulação e obteve o controle de CM. A CM é fornecedor de produtos e serviços de dados em rede, no Canadá e no México. Como resultado da aquisição, a CA espera ser o principal fornecedor naqueles</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>mercados. Espera-se também reduzir custos por meio de economias de escala.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(e)</p></td>      <td rowspan="1" colspan="3"><p>O ágio por expectativa de rentabilidade futura (<em>goodwill</em>) de $ 2.500 originado da aquisição consiste principalmente de sinergias e economias de escala esperadas pela combinação das transações da CA com a CM.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(k)</p></td>      <td rowspan="1" colspan="3"><p>Não se espera que o ágio por expectativa de rentabilidade futura (goodwil<em>l</em>) seja dedutível para fins fiscais. Os dados seguintes detalham a composição da contraprestação paga em troca do controle da CM e os valores dos ativos adquiridos e dos passivos assumidos que foram reconhecidos na data da aquisição, assim como o valor justo na data da</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>aquisição da participação dos não controladores na CM.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>Em 30/06/20X2:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Contraprestação</p></td>      <td rowspan="1" colspan="2"><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(f)(i</p></td>      <td rowspan="1" colspan="1"><p>Caixa</p></td>      <td rowspan="1" colspan="2"><p>5.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(f)(i</p></td>      <td rowspan="1" colspan="1"><p>Instrumentos patrimoniais (100.000 ações ordinárias da CA)</p></td>      <td rowspan="1" colspan="2"><p>4.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(f)(iii); B64(g)(i)</p></td>      <td rowspan="1" colspan="1"><p>Acordos de contraprestação contingente</p></td>      <td rowspan="1" colspan="2"><p> 1.000 </p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(f)</p></td>      <td rowspan="1" colspan="1"><p>Total da contraprestação transferida</p></td>      <td rowspan="1" colspan="2"><p>10.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(p)(i)</p></td>      <td rowspan="1" colspan="1"><p>Valor justo dos interesses patrimoniais da CA na CM, detidos antes da combinação de negócios</p></td>      <td rowspan="1" colspan="2"><p>2.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>12.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(m)</p></td>      <td rowspan="1" colspan="1"><p>Custos relacionados à aquisição (incluindo despesas de vendas, gerais e administrativas na demonstração de resultado da CA para o ano encerrado em 31.12.20X2)</p></td>      <td rowspan="1" colspan="2"><p>1.250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(i)</p></td>      <td rowspan="1" colspan="1"><p>Valores reconhecidos para os ativos identificáveis adquiridos e passivos assumidos:</p></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ativos financeiros</p></td>      <td rowspan="1" colspan="2"><p>3.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Estoques</p></td>      <td rowspan="1" colspan="2"><p>1.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Imobilizado</p></td>      <td rowspan="1" colspan="2"><p>10.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ativos intangíveis identificáveis</p></td>      <td rowspan="1" colspan="2"><p>3.300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Passivos financeiros</p></td>      <td rowspan="1" colspan="2"><p>(4.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Passivo contingente</p></td>      <td rowspan="1" colspan="2"><p>(1.000)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Total dos ativos líquidos identificáveis</p></td>      <td rowspan="1" colspan="2"><p>12.800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(o)(i)</p></td>      <td rowspan="1" colspan="1"><p>Participação de não controladores na CM</p></td>      <td rowspan="1" colspan="2"><p>(3.300)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ágio por expectativa de rentabilidade futura (goodwill)</p></td>      <td rowspan="1" colspan="2"><p>2.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>12.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(f)(iv)</p></td>      <td rowspan="1" colspan="3"><p>O valor justo das 100.000 ações ordinárias emitidas como parte da contraprestação transferida em troca do controle da CM ($ 4.000) foi determinado com base no preço de mercado (cotação de fechamento) das ações ordinárias da CA na data de aquisição.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(f)(iii)</p><p>B64(g)</p><p>B67(b)</p></td>      <td rowspan="1" colspan="3"><p>Os acordos de contraprestação contingente exigem que a CA pague aos ex-proprietários da CM 5% das receitas da CX (investimento patrimonial em outra companhia não consolidado que a CM possui), que excederem a $ 7.500 em 20X3 até o valor máximo de $ 2.500 (não descontado).</p><p>O valor potencial não descontado de todos os futuros pagamentos que a</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>CA teria de ser obrigada a fazer para liquidar os acordos de contraprestação contingente estão entre $ 0 e $ 2.500.</p><p>O valor justo do acordo de contraprestação contingente é $ 1.000 e foi estimado pela aplicação do método da abordagem do resultado. A estimativa de valor justo baseia-se na taxa de desconto assumida entre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>20% e 25% e na estimativa de receitas da CX, ajustadas pela probabilidade de ocorrência, entre $ 10.000 e $ 20.000.</p><p>Em 31/12/20X2, não sofreram alterações nem os valores reconhecidos para o acordo de contraprestação contingente, tampouco os possíveis resultados e premissas assumidos para desenvolver a estimativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(h)</p></td>      <td rowspan="1" colspan="3"><p>O valor justo dos ativos financeiros adquiridos inclui os recebíveis sob contratos de arrendamento financeiro de equipamentos de processamento de dados em rede com o valor justo de $ 2.375. O valor bruto previsto em contrato é $ 3.100, dos quais é esperada a perda de $ 450.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B67(a)</p></td>      <td rowspan="1" colspan="3"><p>O valor justo dos ativos intangíveis identificáveis, $ 3.300, é provisório, pois está faltando receber o laudo final de avaliação desses ativos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(j)</p><p>B67(c)</p><p>IAS 37.84,</p><p>85</p></td>      <td rowspan="1" colspan="3"><p>O passivo contingente de $ 1.000 foi reconhecido em razão dos direitos de garantia esperados sobre produtos e serviços vendidos pela CM durante os últimos três anos. Espera-se que a maior parte dessa despesa seja incorrida em 20X3 e que até o final de 20X4 ela esteja totalmente liquidada. O valor potencial não descontado de todos os futuros pagamentos que a CA teria de fazer em função dos acordos de garantia foi estimado entre $ 500 e $ 1.500. Em 31/12/20X2, não houve mudança</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>nos valores reconhecidos desde 30/06/20X2 para o passivo ou nas faixas de valores esperados ou ainda nas premissas utilizadas para desenvolver a estimativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(o)</p></td>      <td rowspan="1" colspan="3"><p>O valor justo da participação dos não controladores na CM, uma companhia fechada, foi estimado pela aplicação de abordagens de mercado e de resultado. A estimativa de valor justo foi baseada em:</p><p>(a) faixa de taxas de desconto entre 20% e 25%;</p><p>(b) valor residual assumido com base em faixas de valores de múltiplos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>de EBITDA entre 3 e 5 vezes (ou se apropriado, baseado sobre taxas de crescimento sustentável de longo prazo de 3% a 6%);</p><p>(c) múltiplos financeiros de companhias consideradas similares à CM; e</p><p>(d) ajustes em razão da ausência de controle ou de liquidez que participantes do mercado teriam considerado quando da estimativa do</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>valor justo da participação dos não controladores na CM.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(p)(ii)</p></td>      <td rowspan="1" colspan="3"><p>A CA reconheceu o ganho de $ 500 como resultado da mensuração a valor justo de seus 15% de participação de capital na CM que a CA possuía antes da combinação de negócios. O ganho está incluso em "outros resultados" na demonstração do resultado da CA em 31/12/20X2.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(q)(i)</p></td>      <td rowspan="1" colspan="3"><p>A receita da CM auferida a partir de 30/06/20X2 foi de $ 4.090 e está incluída na demonstração do resultado consolidado. A CM também contribuiu com o lucro de $ 1.710 nesse mesmo período.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B64(q)(ii)</p></td>      <td rowspan="1" colspan="3"><p>Caso a CM tivesse sido consolidada a partir de 01/01/20X2, na demonstração do resultado teria sido incluída a receita de $ 27.670 e o lucro de $ 12.870.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td colspan="3">Nota Explicativa X: Aquisições</td></tr>
+<tr><td>Item de referência</td><td colspan="3"></td></tr>
+<tr><td>B64(a) a (d)</td><td colspan="3">Em 30/06/20X0 a CA adquiriu 15% das ações ordinárias da CM em circulação. Em 30/06/20X2 a CA adquiriu 60% das ações ordinárias da CM em circulação e obteve o controle de CM. A CM é fornecedor de produtos e serviços de dados em rede, no Canadá e no México. Como resultado da aquisição, a CA espera ser o principal fornecedor naqueles</td></tr>
+<tr><td></td><td colspan="3">mercados. Espera-se também reduzir custos por meio de economias de escala.</td></tr>
+<tr><td>B64(e)</td><td colspan="3">O ágio por expectativa de rentabilidade futura (<em>goodwill</em>) de $ 2.500 originado da aquisição consiste principalmente de sinergias e economias de escala esperadas pela combinação das transações da CA com a CM.</td></tr>
+<tr><td>B64(k)</td><td colspan="3">Não se espera que o ágio por expectativa de rentabilidade futura (goodwil<em>l</em>) seja dedutível para fins fiscais. Os dados seguintes detalham a composição da contraprestação paga em troca do controle da CM e os valores dos ativos adquiridos e dos passivos assumidos que foram reconhecidos na data da aquisição, assim como o valor justo na data da</td></tr>
+<tr><td></td><td colspan="3">aquisição da participação dos não controladores na CM.</td></tr>
+<tr><td></td><td colspan="3">Em 30/06/20X2:</td></tr>
+<tr><td></td><td>Contraprestação</td><td colspan="2">$</td></tr>
+<tr><td>B64(f)(i</td><td>Caixa</td><td colspan="2">5.000</td></tr>
+<tr><td>B64(f)(i</td><td>Instrumentos patrimoniais (100.000 ações ordinárias da CA)</td><td colspan="2">4.000</td></tr>
+<tr><td>B64(f)(iii); B64(g)(i)</td><td>Acordos de contraprestação contingente</td><td colspan="2">1.000</td></tr>
+<tr><td>B64(f)</td><td>Total da contraprestação transferida</td><td colspan="2">10.000</td></tr>
+<tr><td>B64(p)(i)</td><td>Valor justo dos interesses patrimoniais da CA na CM, detidos antes da combinação de negócios</td><td colspan="2">2.000</td></tr>
+<tr><td></td><td></td><td colspan="2">12.000</td></tr>
+<tr><td></td><td></td><td colspan="2"></td></tr>
+<tr><td>B64(m)</td><td>Custos relacionados à aquisição (incluindo despesas de vendas, gerais e administrativas na demonstração de resultado da CA para o ano encerrado em 31.12.20X2)</td><td colspan="2">1.250</td></tr>
+<tr><td>B64(i)</td><td>Valores reconhecidos para os ativos identificáveis adquiridos e passivos assumidos:</td><td colspan="2"></td></tr>
+<tr><td></td><td>Ativos financeiros</td><td colspan="2">3.500</td></tr>
+<tr><td></td><td>Estoques</td><td colspan="2">1.000</td></tr>
+<tr><td></td><td>Imobilizado</td><td colspan="2">10.000</td></tr>
+<tr><td></td><td>Ativos intangíveis identificáveis</td><td colspan="2">3.300</td></tr>
+<tr><td></td><td>Passivos financeiros</td><td colspan="2">(4.000)</td></tr>
+<tr><td></td><td>Passivo contingente</td><td colspan="2">(1.000)</td></tr>
+<tr><td></td><td>Total dos ativos líquidos identificáveis</td><td colspan="2">12.800</td></tr>
+<tr><td>B64(o)(i)</td><td>Participação de não controladores na CM</td><td colspan="2">(3.300)</td></tr>
+<tr><td></td><td>Ágio por expectativa de rentabilidade futura (goodwill)</td><td colspan="2">2.500</td></tr>
+<tr><td></td><td></td><td colspan="2">12.000</td></tr>
+<tr><td>B64(f)(iv)</td><td colspan="3">O valor justo das 100.000 ações ordinárias emitidas como parte da contraprestação transferida em troca do controle da CM ($ 4.000) foi determinado com base no preço de mercado (cotação de fechamento) das ações ordinárias da CA na data de aquisição.</td></tr>
+<tr><td>B64(f)(iii)<br>B64(g)<br>B67(b)</td><td colspan="3">Os acordos de contraprestação contingente exigem que a CA pague aos ex-proprietários da CM 5% das receitas da CX (investimento patrimonial em outra companhia não consolidado que a CM possui), que excederem a $ 7.500 em 20X3 até o valor máximo de $ 2.500 (não descontado).<br>O valor potencial não descontado de todos os futuros pagamentos que a</td></tr>
+<tr><td></td><td colspan="3">CA teria de ser obrigada a fazer para liquidar os acordos de contraprestação contingente estão entre $ 0 e $ 2.500.<br>O valor justo do acordo de contraprestação contingente é $ 1.000 e foi estimado pela aplicação do método da abordagem do resultado. A estimativa de valor justo baseia-se na taxa de desconto assumida entre</td></tr>
+<tr><td></td><td colspan="3">20% e 25% e na estimativa de receitas da CX, ajustadas pela probabilidade de ocorrência, entre $ 10.000 e $ 20.000.<br>Em 31/12/20X2, não sofreram alterações nem os valores reconhecidos para o acordo de contraprestação contingente, tampouco os possíveis resultados e premissas assumidos para desenvolver a estimativa.</td></tr>
+<tr><td>B64(h)</td><td colspan="3">O valor justo dos ativos financeiros adquiridos inclui os recebíveis sob contratos de arrendamento financeiro de equipamentos de processamento de dados em rede com o valor justo de $ 2.375. O valor bruto previsto em contrato é $ 3.100, dos quais é esperada a perda de $ 450.</td></tr>
+<tr><td>B67(a)</td><td colspan="3">O valor justo dos ativos intangíveis identificáveis, $ 3.300, é provisório, pois está faltando receber o laudo final de avaliação desses ativos.</td></tr>
+<tr><td>B64(j)<br>B67(c)<br>IAS 37.84,<br>85</td><td colspan="3">O passivo contingente de $ 1.000 foi reconhecido em razão dos direitos de garantia esperados sobre produtos e serviços vendidos pela CM durante os últimos três anos. Espera-se que a maior parte dessa despesa seja incorrida em 20X3 e que até o final de 20X4 ela esteja totalmente liquidada. O valor potencial não descontado de todos os futuros pagamentos que a CA teria de fazer em função dos acordos de garantia foi estimado entre $ 500 e $ 1.500. Em 31/12/20X2, não houve mudança</td></tr>
+<tr><td></td><td colspan="3">nos valores reconhecidos desde 30/06/20X2 para o passivo ou nas faixas de valores esperados ou ainda nas premissas utilizadas para desenvolver a estimativa.</td></tr>
+<tr><td>B64(o)</td><td colspan="3">O valor justo da participação dos não controladores na CM, uma companhia fechada, foi estimado pela aplicação de abordagens de mercado e de resultado. A estimativa de valor justo foi baseada em:<br>(a) faixa de taxas de desconto entre 20% e 25%;<br>(b) valor residual assumido com base em faixas de valores de múltiplos</td></tr>
+<tr><td></td><td colspan="3">de EBITDA entre 3 e 5 vezes (ou se apropriado, baseado sobre taxas de crescimento sustentável de longo prazo de 3% a 6%);<br>(c) múltiplos financeiros de companhias consideradas similares à CM; e<br>(d) ajustes em razão da ausência de controle ou de liquidez que participantes do mercado teriam considerado quando da estimativa do</td></tr>
+<tr><td></td><td colspan="3">valor justo da participação dos não controladores na CM.</td></tr>
+<tr><td>B64(p)(ii)</td><td colspan="3">A CA reconheceu o ganho de $ 500 como resultado da mensuração a valor justo de seus 15% de participação de capital na CM que a CA possuía antes da combinação de negócios. O ganho está incluso em "outros resultados" na demonstração do resultado da CA em 31/12/20X2.</td></tr>
+<tr><td>B64(q)(i)</td><td colspan="3">A receita da CM auferida a partir de 30/06/20X2 foi de $ 4.090 e está incluída na demonstração do resultado consolidado. A CM também contribuiu com o lucro de $ 1.710 nesse mesmo período.</td></tr>
+<tr><td>B64(q)(ii)</td><td colspan="3">Caso a CM tivesse sido consolidada a partir de 01/01/20X2, na demonstração do resultado teria sido incluída a receita de $ 27.670 e o lucro de $ 12.870.</td></tr>
+</table>
 
 NOTAS:
 

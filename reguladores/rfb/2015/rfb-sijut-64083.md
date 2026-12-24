@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64083/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64083/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64083"
-sha256_texto: "65b636c1eaa4b67b412840309b3836a271ada40fcf413a63ffc8db4cd79064db"
+sha256_texto: "b476aa214073ef4fa74fa69dc2ca209eab11a2d9b344d9b396b3e2fc16d0243d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 35, de 13 de maio de 2015
@@ -25,7 +25,13 @@ O Delegado da Receita Federal do Brasil em Salvador/BA, no uso das atribuições
 
 **Art. 1º** - Concedida Inscrição no Registro Especial instituída pelo art. 1º do Decreto-lei nº 1.593, de 1977, com a redação dada pela Lei nº 10.833, de 29 de dezembro de 2003, para estabelecimentos produtores, engarrafadores, cooperativas de produtores, estabelecimentos comerciais atacadistas e importadores de bebidas alcoólicas relacionadas no Anexo I da IN-RFB nº 1.432, de 26 de dezembro de 2013, ao estabelecimento abaixo identificado, sob o número e na atividade que especifica:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial</p>  		</td>  		<td>  			<p>Serrana  			Empreendimentos e Participações Ltda.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Endereço  			  			</p>  		</td>  		<td>  			<p>Via  			Periférica I Penetração 2410 S/N, Simões  			Filho, Ba. 43700-000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>02.212.937/0004-07</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo  			Administrativo</p>  		</td>  		<td>  			<p>10580.730680/2010-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			Registro Especial</p>  		</td>  		<td>  			<p>05101/50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Atividade</p>  		</td>  		<td>  			<p>Importador</p>  		</td>  	</tr>  </table>
+| Nome empresarial | Serrana Empreendimentos e Participações Ltda. |
+| --- | --- |
+| Endereço | Via Periférica I Penetração 2410 S/N, Simões Filho, Ba. 43700-000 |
+| CNPJ | 02.212.937/0004-07 |
+| Processo Administrativo | 10580.730680/2010-40 |
+| Nº Registro Especial | 05101/50 |
+| Atividade | Importador |
 
 **Art. 2º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

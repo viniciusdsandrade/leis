@@ -31,9 +31,20 @@ Considerando o art. 25 e 26 da Lei nº. 3820/1960, delibera:
 
 **Artigo 1º** - Relacionar e dar publicidade aos valores correspondentes aos custos de serviços e expedição de documentos para o exercício 2019, conforme quadros abaixo:
 
-<table><tr></tr><tr><td><p>ESPÉCIES DE SERVIÇOS E CUSTOS DE EMISSÃO DO CRF/SC - Pessoa Física</p></td><td><p>VALOR (R$)</p></td></tr><tr><td><p>Expedição ou Substituição de Carteira ou cédula de Identidade Profissional</p></td><td><p>87,12</p></td></tr><tr><td><p>Certidões</p></td><td><p>145,23</p></td></tr><tr><td><p>Expedição de 2ª Via de qualquer documento</p></td><td><p>87,12</p></td></tr><tr><td><p>Inscrição PF - nível superior</p></td><td><p>145,23</p></td></tr><tr><td><p>Inscrição PF - nível médio</p></td><td><p>72,62</p></td></tr><tr><td><p>Inscrição PF - 1ª inscrição</p><p>Nível Superior e Médio (respectivamente)</p></td><td><p>72,62</p><p>36,31</p></td></tr><tr><td><p>Anotação de atividade profissional do farmacêutico - AAPF (Resolução 507)</p></td><td><p>72,62</p></td></tr></table>
+| ESPÉCIES DE SERVIÇOS E CUSTOS DE EMISSÃO DO CRF/SC - Pessoa Física | VALOR (R$) |
+| --- | --- |
+| Expedição ou Substituição de Carteira ou cédula de Identidade Profissional | 87,12 |
+| Certidões | 145,23 |
+| Expedição de 2ª Via de qualquer documento | 87,12 |
+| Inscrição PF - nível superior | 145,23 |
+| Inscrição PF - nível médio | 72,62 |
+| Inscrição PF - 1ª inscrição<br>Nível Superior e Médio (respectivamente) | 72,62<br>36,31 |
+| Anotação de atividade profissional do farmacêutico - AAPF (Resolução 507) | 72,62 |
 
-<table><tr></tr><tr><td><p>ESPÉCIES DE SERVIÇOS E CUSTOS DE EMISSÃO DO CRF/SC - Pessoa Jurídica</p></td><td><p>VALOR (R$)</p></td></tr><tr><td><p>Inscrição de pessoa jurídica</p></td><td><p>435,81</p></td></tr><tr><td><p>Expedição de Certidão</p></td><td><p>145,23</p></td></tr></table>
+| ESPÉCIES DE SERVIÇOS E CUSTOS DE EMISSÃO DO CRF/SC - Pessoa Jurídica | VALOR (R$) |
+| --- | --- |
+| Inscrição de pessoa jurídica | 435,81 |
+| Expedição de Certidão | 145,23 |
 
 **Art. 2º** - Caso a empresa não altere quaisquer dos dados contidos na certidão de regularidade técnica (CRT) 2018 e opte por expedir a CRT 2019 apenas por meio do site do CRF/SC (documento eletrônico através do acesso restrito), não haverá necessidade de recolhimento dos custos de emissão da referida certidão.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30777/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30777/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30777"
-sha256_texto: "ba18223902edbb7d94df15afbcabc161d6e2cbc050c8975fecc01d2c26b06819"
+sha256_texto: "036ede9617a301d869a06253f24b6ca6127b5a34c8487c20d458c58b986cbe12"
 baixado_em: "2026-10-21"
 ---
 # Portaria RFB nº 10384, de 30 de maio de 2007
@@ -27,12 +27,30 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso de suas atribuições e tendo
 
 UNIDADE: R$ MILHÕES PERÍODO ARRECADAÇÃO BRUTA REALIZADA MENSAL ACUMULADA julho a dezembro de 2006 ----- 193.448 janeiro de 2007 35.859 229.307 fevereiro de 2007 29.804 259.111 março de 2007 32.837 291.948 abril de 2007 37.071 329.019
 
-<table>   <tbody><tr>    <td colspan="3">    <p>UNIDADE:    R$ MILHÕES</p>       </td>    </tr>   <tr>    <td rowspan="2">    <p><strong>PERÍODO </strong></p>      </td>    <td colspan="2">    <p><strong>ARRECADAÇÃO BRUTA REALIZADA</strong></p>       </td>    </tr>   <tr>    <td>    <p><strong>MENSAL</strong></p>      </td>    <td>    <p><strong>ACUMULADA</strong></p>       </td>    </tr>   <tr>    <td>    <p>julho a    dezembro de 2006 </p>      </td>    <td>    <p>-----</p>       </td>    <td>    <p>193.448</p>      </td>    </tr>   <tr>    <td>    <p>janeiro    de 2007 </p>       </td>    <td>    <p>35.859</p>      </td>    <td>    <p>229.307</p>      </td>    </tr>    <tr>    <td>    <p>fevereiro    de 2007 </p>      </td>    <td>    <p>29.804</p>      </td>    <td>     <p>259.111</p>      </td>    </tr>   <tr>    <td>    <p>março de    2007 </p>      </td>    <td>     <p>32.837</p>      </td>    <td>    <p>291.948</p>      </td>    </tr>   <tr>    <td>     <p>abril de    2007</p>      </td>    <td>    <p>37.071</p>      </td>    <td>    <p>329.019</p>       </td>    </tr>  </tbody></table>
+<table>
+<tr><td colspan="3">UNIDADE: R$ MILHÕES</td></tr>
+<tr><td rowspan="2"><strong>PERÍODO</strong></td><td colspan="2"><strong>ARRECADAÇÃO BRUTA REALIZADA</strong></td></tr>
+<tr><td><strong>MENSAL</strong></td><td><strong>ACUMULADA</strong></td></tr>
+<tr><td>julho a dezembro de 2006</td><td>-----</td><td>193.448</td></tr>
+<tr><td>janeiro de 2007</td><td>35.859</td><td>229.307</td></tr>
+<tr><td>fevereiro de 2007</td><td>29.804</td><td>259.111</td></tr>
+<tr><td>março de 2007</td><td>32.837</td><td>291.948</td></tr>
+<tr><td>abril de 2007</td><td>37.071</td><td>329.019</td></tr>
+</table>
 
 **Art. 2º** Divulgar o resultado do desempenho da arrecadação previdenciária referente às metas fixadas para o período de julho de 2006 a abril de 2007, para fins de pagamento da parcela institucional da Gratificação de Incremento da Fiscalização e da Arrecadação (GIFA), aos integrantes da carreira de Auditor-Fiscal da Previdência Social:
 
 UNIDADE: R$ MILHÕES PERÍODO ARRECADAÇÃO LÍQUIDA REALIZADA MENSAL ACUMULADA julho a dezembro de 2006 ----- 68.294 janeiro de 2007 9.477 77.771 fevereiro de 2007 10.437 88.208 março de 2007 10.534 98.742 abril de 2007 10.622 109.364
 
-<table>   <tbody><tr>    <td colspan="3">    <p>UNIDADE:    R$ MILHÕES</p>       </td>    </tr>   <tr>    <td rowspan="2">    <p><strong>PERÍODO </strong></p>      </td>    <td colspan="2">    <p><strong>ARRECADAÇÃO LÍQUIDA REALIZADA</strong></p>       </td>    </tr>   <tr>    <td>    <p><strong>MENSAL</strong></p>      </td>    <td>    <p><strong>ACUMULADA</strong></p>       </td>    </tr>   <tr>    <td>    <p>julho a    dezembro de 2006 </p>      </td>    <td>    <p>-----</p>       </td>    <td>    <p>68.294</p>      </td>    </tr>   <tr>    <td>    <p>janeiro    de 2007 </p>       </td>    <td>    <p>9.477</p>      </td>    <td>    <p>77.771</p>      </td>    </tr>    <tr>    <td>    <p>fevereiro    de 2007 </p>      </td>    <td>    <p>10.437</p>      </td>    <td>     <p>88.208</p>      </td>    </tr>   <tr>    <td>    <p>março de    2007 </p>      </td>    <td>     <p>10.534</p>      </td>    <td>    <p>98.742</p>      </td>    </tr>   <tr>    <td>     <p>abril de    2007</p>      </td>    <td>    <p>10.622</p>      </td>    <td>    <p>109.364</p>       </td>    </tr>  </tbody></table>
+<table>
+<tr><td colspan="3">UNIDADE: R$ MILHÕES</td></tr>
+<tr><td rowspan="2"><strong>PERÍODO</strong></td><td colspan="2"><strong>ARRECADAÇÃO LÍQUIDA REALIZADA</strong></td></tr>
+<tr><td><strong>MENSAL</strong></td><td><strong>ACUMULADA</strong></td></tr>
+<tr><td>julho a dezembro de 2006</td><td>-----</td><td>68.294</td></tr>
+<tr><td>janeiro de 2007</td><td>9.477</td><td>77.771</td></tr>
+<tr><td>fevereiro de 2007</td><td>10.437</td><td>88.208</td></tr>
+<tr><td>março de 2007</td><td>10.534</td><td>98.742</td></tr>
+<tr><td>abril de 2007</td><td>10.622</td><td>109.364</td></tr>
+</table>
 
 JORGE ANTONIO DEHER RACHID

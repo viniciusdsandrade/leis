@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.012342/2018-31</p></td><td><p>Marcos Cezar Thezolin</p></td><td><p>4101486</p></td><td><p>PR</p></td><td><p>BOM SUCESSO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.012342/2018-31 | Marcos Cezar Thezolin | 4101486 | PR | BOM SUCESSO |

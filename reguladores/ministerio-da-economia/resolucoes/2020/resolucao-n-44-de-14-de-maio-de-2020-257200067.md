@@ -29,11 +29,15 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 Onde se lê:
 
-<table><tr></tr><tr><td><p><strong>NCM</strong></p></td><td><p><strong>Descrição</strong></p></td></tr><tr><td><p>8507.20.10</p></td><td><p>Ex 001 - Bateria chumbo-ácido</p></td></tr></table>
+| **NCM** | **Descrição** |
+| --- | --- |
+| 8507.20.10 | Ex 001 - Bateria chumbo-ácido |
 
 Leia-se:
 
-<table><tr></tr><tr><td><p><strong>NCM</strong></p></td><td><p><strong>Descrição</strong></p></td></tr><tr><td><p>8507.20.10</p></td><td><p>Ex 001 - Bateria chumbo-ácido, com capacidade inferior ou igual a 25 Ah e de peso inferior ou igual a 9 kg</p></td></tr></table>
+| **NCM** | **Descrição** |
+| --- | --- |
+| 8507.20.10 | Ex 001 - Bateria chumbo-ácido, com capacidade inferior ou igual a 25 Ah e de peso inferior ou igual a 9 kg |
 
 **Art. 4º** Esta Resolução entrará em vigor na data da sua publicação.
 
@@ -43,4 +47,123 @@ Presidente do Comitê-Executivo de Gestão Substituto
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p><strong>NCM</strong></p></td><td><p><strong>Descrição</strong></p></td></tr><tr><td><p>2933.59.29</p></td><td><p>Ex 001 - Lopinavir</p></td></tr><tr><td><p>2933.99.99</p></td><td><p>Ex 001 - Levosimendana</p></td></tr><tr><td><p>2934.10.90</p></td><td><p>Ex 001 - Ritonavir</p></td></tr><tr><td><p>2934.30.90</p></td><td><p>Ex 001 - Levomepromazina</p></td></tr><tr><td><p>2934.99.39</p></td><td><p>Ex 006 - Ribavirina</p></td></tr><tr><td><p>2937.19.90</p></td><td><p>Ex 001 - Vasopressina</p></td></tr><tr><td><p>2939.11.22</p></td><td><p>Ex 001 - Codeína</p></td></tr><tr><td><p>2941.40.11</p></td><td><p>Ex 001 - Cloranfenicol</p></td></tr><tr><td><p>3002.15.90</p></td><td><p>Ex 030 - Contendo tocilizumabe</p></td></tr><tr><td><p>3003.20.11</p></td><td><p>Ex 001 - Contendo cloranfenicol</p></td></tr><tr><td><p>3003.39.29</p></td><td><p>Ex 001 - Contendo vasopressina</p></td></tr><tr><td><p>3003.49.40</p></td><td><p>Ex 001 - Contendo codeína</p></td></tr><tr><td><p>3003.90.79</p></td><td><p>Ex 011 - Contendo levosimendana</p></td></tr><tr><td><p>3003.90.89</p></td><td><p>Ex 001 - Contendo levomepromazina</p></td></tr><tr><td></td><td><p>Ex 002 - Contendo ribavirina</p></td></tr><tr><td><p>3004.10.11</p></td><td><p>Ex 001 - Contendo ampicilina</p></td></tr><tr><td><p>3004.10.14</p></td><td><p>Penicilina G potássica</p></td></tr><tr><td><p>3004.20.11</p></td><td><p>Ex 001 - Contendo cloranfenicol</p></td></tr><tr><td><p>3004.20.49</p></td><td><p>Ex 001 - Contendo clindamicina</p></td></tr><tr><td><p>3004.20.59</p></td><td><p>Ex 003 - Contendo cefazolina</p></td></tr><tr><td></td><td><p>Ex 004 - Contendo cefepima</p></td></tr><tr><td><p>3004.20.69</p></td><td><p>Ex 002 - Contendo gentamicina</p></td></tr><tr><td><p>3004.20.99</p></td><td><p>Ex 002 - Contendo cloridrato de doxiciclina</p></td></tr><tr><td></td><td><p>Ex 003 - Contendo nistatina</p></td></tr><tr><td><p>3004.32.10</p></td><td><p>Ex 001 - Contendo prednisona</p></td></tr><tr><td></td><td><p>Ex 002 - Contendo succinato sódico de hidrocortisona</p></td></tr><tr><td></td><td><p>Ex 003 - Contendo acetato de dexametasona</p></td></tr><tr><td></td><td><p>Ex 004 - Contendo fosfato dissódico de dexametasona</p></td></tr><tr><td></td><td><p>Ex 005 - Contendo dexametasona</p></td></tr><tr><td></td><td><p>Ex 006 - Contendo prednisolona</p></td></tr><tr><td></td><td><p>Ex 007 - Contendo fosfato sódico de prednisolona</p></td></tr><tr><td></td><td><p>Ex 008 - Contendo acetato de prednisolona</p></td></tr><tr><td></td><td><p>Ex 009 - Contendo acetato de betametasona e fosfato dissódico de betametasona</p></td></tr><tr><td><p>3004.32.20</p></td><td><p>Espironolactona</p></td></tr><tr><td><p>3004.39.29</p></td><td><p>Ex 010 - Contendo vasopressina</p></td></tr><tr><td><p>3004.49.40</p></td><td><p>Ex 001 - Contendo codeina e paracetamol</p></td></tr><tr><td></td><td><p>Ex 002 - Contendo codeína</p></td></tr><tr><td></td><td><p>Ex 003 - Contendo cloridrato de naloxona</p></td></tr><tr><td><p>3004.49.90</p></td><td><p>Ex 005 - Contendo brometo de ipratropio</p></td></tr><tr><td></td><td><p>Ex 006 - Contendo brometo de ipratrópio e bromidrato de fenoterol</p></td></tr><tr><td></td><td><p>Ex 007 - Contendo aminofilina</p></td></tr><tr><td><p>3004.50.90</p></td><td><p>Ex 002 - Contendo fitomenadiona (vitamina k)</p></td></tr><tr><td></td><td><p>Ex 003 - Contendo vitaminas do complexo B</p></td></tr><tr><td></td><td><p>Ex 004 - Contendo dimenidrinato e cloridrato de piridoxina (vitamina B6 )</p></td></tr><tr><td></td><td><p>Ex 005 - Contendo dimenidrinato, cloridrato de piridoxina (vitamina B6 ), glicose e frutose</p></td></tr><tr><td><p>3004.90.29</p></td><td><p>Ex 003 - Contendo cetoprofeno</p></td></tr><tr><td><p>3004.90.32</p></td><td><p>Cloridrato de ketamina</p></td></tr><tr><td><p>3004.90.37</p></td><td><p>Ex 001 - Contendo diclofenaco de sodio</p></td></tr><tr><td><p>3004.90.39</p></td><td><p>Ex 013 - Contendo cloridrato de dextrocetamina</p></td></tr><tr><td></td><td><p>Ex 014 - Contendo tartarato metoprolol</p></td></tr><tr><td></td><td><p>Ex 015 - Contendo ácido tranexâmico</p></td></tr><tr><td></td><td><p>Ex 016 - Contendo cloridrato de dopamina</p></td></tr><tr><td><p>3004.90.42</p></td><td><p>Ex 001 - Contendo atenolol</p></td></tr><tr><td><p>3004.90.43</p></td><td><p>Ex 001 - Contendo lidocaína, sem vasoconstritor</p></td></tr><tr><td></td><td><p>Ex 002 - Contendo cloridrato de lidocaina</p></td></tr><tr><td><p>3004.90.49</p></td><td><p>Ex 002 - Contendo cloridrato de verapamil</p></td></tr><tr><td><p>3004.90.54</p></td><td><p>Cloridrato de amiodarona</p></td></tr><tr><td><p>3004.90.59</p></td><td><p>Ex 002 - Contendo monoidrato de isossorbida</p></td></tr><tr><td><p>3004.90.61</p></td><td><p>Ex 001 - Contendo sulfametoxazol e trimetoprima</p></td></tr><tr><td><p>3004.90.64</p></td><td><p>Ex 001 - Contendo diazepam</p></td></tr><tr><td><p>3004.90.65</p></td><td><p>Ex 001 - Contendo fenitoína sódica</p></td></tr><tr><td><p>3004.90.66</p></td><td><p>Ex 001 - Contendo metronidazol</p></td></tr><tr><td><p>3004.90.69</p></td><td><p>Ex 051 - Contendo etomidato</p></td></tr><tr><td></td><td><p>Ex 052 - Contendo ciprofloxacino 500 mg</p></td></tr><tr><td></td><td><p>Ex 053 - Contendo lactato de milrinona</p></td></tr><tr><td></td><td><p>Ex 054 - Contendo flumazenil</p></td></tr><tr><td></td><td><p>Ex 055 - Contendo cloridrato de dexmedetomidine</p></td></tr><tr><td></td><td><p>Ex 056 - Contendo carvedilol</p></td></tr><tr><td></td><td><p>Ex 057 - Contendo captopril</p></td></tr><tr><td></td><td><p>Ex 058 - Contendo fenobarbital sódico</p></td></tr><tr><td></td><td><p>Ex 059 - Contendo fenobarbital</p></td></tr><tr><td></td><td><p>Ex 060 - Contendo besilato de anlodipino</p></td></tr><tr><td></td><td><p>Ex 061 - Contendo fluconazol</p></td></tr><tr><td></td><td><p>Ex 062 - Contendo cloridrato de hidralazina</p></td></tr><tr><td></td><td><p>Ex 063 - Contendo clonazepam</p></td></tr><tr><td></td><td><p>Ex 064 - Contendo cloridrato de clonidina</p></td></tr><tr><td></td><td><p>Ex 065 - Contendo maleato de dexclorfeniramina</p></td></tr><tr><td></td><td><p>Ex 066 - Contendo levosimendana</p></td></tr><tr><td><p>3004.90.73</p></td><td><p>Ex 001 - Contendo tenoxicam</p></td></tr><tr><td><p>3004.90.75</p></td><td><p>Ex 001 - Contendo deslanosídio</p></td></tr><tr><td><p>3004.90.76</p></td><td><p>Ex 001 - Contendo furosemida</p></td></tr><tr><td><p>3004.90.78</p></td><td><p>Ex 002 - Contendo ritonavir</p></td></tr><tr><td><p>3004.90.79</p></td><td><p>Ex 027 - Contendo brometo de rocurônio</p></td></tr><tr><td></td><td><p>Ex 028 - Contendo levofloxacino</p></td></tr><tr><td></td><td><p>Ex 029 - Contendo adenosina</p></td></tr><tr><td></td><td><p>Ex 030 - Contendo hidroclorotiazida</p></td></tr><tr><td></td><td><p>Ex 031 - Contendo butilbrometo de escopolamina</p></td></tr><tr><td></td><td><p>Ex 032 - Contendo bissulfato de clopidogrel</p></td></tr><tr><td></td><td><p>Ex 033 - Contendo digoxina</p></td></tr><tr><td></td><td><p>Ex 034 - Contendo linezolida</p></td></tr><tr><td></td><td><p>Ex 035 - Contendo levomepromazina</p></td></tr><tr><td></td><td><p>Ex 036 - Contendo ribavirina</p></td></tr><tr><td><p>3004.90.99</p></td><td><p>Ex 028 - Contendo cloreto de suxametônio</p></td></tr><tr><td></td><td><p>Ex 029 - Solução de ringer com lactato</p></td></tr><tr><td></td><td><p>Ex 030 - Sais para reidratação oral</p></td></tr><tr><td></td><td><p>Ex 031 - Solução injetável, contendo de glicose</p></td></tr><tr><td></td><td><p>Ex 032 - Solução injetável, contendo bicarbonato de sódio</p></td></tr><tr><td></td><td><p>Ex 033 - Solução injetável, contendo sulfato de magnésio</p></td></tr><tr><td></td><td><p>Ex 034 - Contendo alteplase</p></td></tr><tr><td></td><td><p>Ex 035 - Solução injetável, contendo gliconato de cálcio</p></td></tr><tr><td></td><td><p>Ex 036 - Água estéril para injeção</p></td></tr><tr><td></td><td><p>Ex 037 - Solução injetável, contendo glicose</p></td></tr><tr><td></td><td><p>Ex 038 - Contendo colagenase</p></td></tr><tr><td></td><td><p>Ex 039 - Solução injetável, contendo fosfato de potássio monobásico e dibásico</p></td></tr><tr><td></td><td><p>Ex 040 - Solução contendo 3,5% de gelatina</p></td></tr><tr><td></td><td><p>Ex 041 - Solução contendo 12% de glicerina</p></td></tr><tr><td></td><td><p>Ex 042 - Solução injetável 6%, contendo hidroxietilamido e cloreto de sódio, com grau de substituição molar de 0,38 a 0,45 e com peso molecular de 130.000 daltons</p></td></tr><tr><td></td><td><p>Ex 043 - Solução oral, contendo lactulose</p></td></tr><tr><td></td><td><p>Ex 044 - Solução injetável, contendo enoxaparina</p></td></tr><tr><td></td><td><p>Ex 045 - Solução injetável, contendo enoxaparina sódica</p></td></tr><tr><td><p>3304.99.90</p></td><td><p>Ex 001 - Preparação para conservação ou cuidados da pele, à base de ácidos graxos essenciais, lecitina de soja, vitamina A e vitamina E</p></td></tr><tr><td><p>3808.94.29</p></td><td><p>Ex 005 - Solução de limpeza à base de ácido peracético</p></td></tr><tr><td><p>7017.10.00</p></td><td><p>Ex 001 - Lâminas para instrumento para análise de bioquímica</p></td></tr><tr><td><p>7017.20.00</p></td><td><p>Ex 001 - Lâminas para instrumento para análise de bioquímica</p></td></tr><tr><td><p>8516.79.90</p></td><td><p>Ex 001 - Aparelho eletrotérmico para aquecimento do ar e o insuflar em manta aquecedora convectiva de uso hospitalar, capaz de controlar a temperatura nas faixas de 37 °C, 40 °C e 43 °C.</p></td></tr><tr><td><p>8539.50.00</p></td><td><p>Ex 001 - Lâmpadas portáteis de diodos emissores de luz (LED) ultravioleta tipo C, com comprimento de onda entre 265 e 275 nm, destinadas à descontaminação de equipamentos e de áreas hospitalares.</p></td></tr><tr><td><p>9018.90.99</p></td><td><p>Ex 030 - Manta aquecedora convectiva de uso hospitalar, com orifício próprio para insuflar ar quente de um aparelho de aquecimento.</p></td></tr><tr><td><p>9019.20.90</p></td><td><p>Ex 031 - Módulo de controle para respirador automático, com tela de cristal líquido, bateria interna recarregável, para monitoramento de dados do paciente através de sensores e alarmes</p></td></tr></table>
+| **NCM** | **Descrição** |
+| --- | --- |
+| 2933.59.29 | Ex 001 - Lopinavir |
+| 2933.99.99 | Ex 001 - Levosimendana |
+| 2934.10.90 | Ex 001 - Ritonavir |
+| 2934.30.90 | Ex 001 - Levomepromazina |
+| 2934.99.39 | Ex 006 - Ribavirina |
+| 2937.19.90 | Ex 001 - Vasopressina |
+| 2939.11.22 | Ex 001 - Codeína |
+| 2941.40.11 | Ex 001 - Cloranfenicol |
+| 3002.15.90 | Ex 030 - Contendo tocilizumabe |
+| 3003.20.11 | Ex 001 - Contendo cloranfenicol |
+| 3003.39.29 | Ex 001 - Contendo vasopressina |
+| 3003.49.40 | Ex 001 - Contendo codeína |
+| 3003.90.79 | Ex 011 - Contendo levosimendana |
+| 3003.90.89 | Ex 001 - Contendo levomepromazina |
+|  | Ex 002 - Contendo ribavirina |
+| 3004.10.11 | Ex 001 - Contendo ampicilina |
+| 3004.10.14 | Penicilina G potássica |
+| 3004.20.11 | Ex 001 - Contendo cloranfenicol |
+| 3004.20.49 | Ex 001 - Contendo clindamicina |
+| 3004.20.59 | Ex 003 - Contendo cefazolina |
+|  | Ex 004 - Contendo cefepima |
+| 3004.20.69 | Ex 002 - Contendo gentamicina |
+| 3004.20.99 | Ex 002 - Contendo cloridrato de doxiciclina |
+|  | Ex 003 - Contendo nistatina |
+| 3004.32.10 | Ex 001 - Contendo prednisona |
+|  | Ex 002 - Contendo succinato sódico de hidrocortisona |
+|  | Ex 003 - Contendo acetato de dexametasona |
+|  | Ex 004 - Contendo fosfato dissódico de dexametasona |
+|  | Ex 005 - Contendo dexametasona |
+|  | Ex 006 - Contendo prednisolona |
+|  | Ex 007 - Contendo fosfato sódico de prednisolona |
+|  | Ex 008 - Contendo acetato de prednisolona |
+|  | Ex 009 - Contendo acetato de betametasona e fosfato dissódico de betametasona |
+| 3004.32.20 | Espironolactona |
+| 3004.39.29 | Ex 010 - Contendo vasopressina |
+| 3004.49.40 | Ex 001 - Contendo codeina e paracetamol |
+|  | Ex 002 - Contendo codeína |
+|  | Ex 003 - Contendo cloridrato de naloxona |
+| 3004.49.90 | Ex 005 - Contendo brometo de ipratropio |
+|  | Ex 006 - Contendo brometo de ipratrópio e bromidrato de fenoterol |
+|  | Ex 007 - Contendo aminofilina |
+| 3004.50.90 | Ex 002 - Contendo fitomenadiona (vitamina k) |
+|  | Ex 003 - Contendo vitaminas do complexo B |
+|  | Ex 004 - Contendo dimenidrinato e cloridrato de piridoxina (vitamina B6 ) |
+|  | Ex 005 - Contendo dimenidrinato, cloridrato de piridoxina (vitamina B6 ), glicose e frutose |
+| 3004.90.29 | Ex 003 - Contendo cetoprofeno |
+| 3004.90.32 | Cloridrato de ketamina |
+| 3004.90.37 | Ex 001 - Contendo diclofenaco de sodio |
+| 3004.90.39 | Ex 013 - Contendo cloridrato de dextrocetamina |
+|  | Ex 014 - Contendo tartarato metoprolol |
+|  | Ex 015 - Contendo ácido tranexâmico |
+|  | Ex 016 - Contendo cloridrato de dopamina |
+| 3004.90.42 | Ex 001 - Contendo atenolol |
+| 3004.90.43 | Ex 001 - Contendo lidocaína, sem vasoconstritor |
+|  | Ex 002 - Contendo cloridrato de lidocaina |
+| 3004.90.49 | Ex 002 - Contendo cloridrato de verapamil |
+| 3004.90.54 | Cloridrato de amiodarona |
+| 3004.90.59 | Ex 002 - Contendo monoidrato de isossorbida |
+| 3004.90.61 | Ex 001 - Contendo sulfametoxazol e trimetoprima |
+| 3004.90.64 | Ex 001 - Contendo diazepam |
+| 3004.90.65 | Ex 001 - Contendo fenitoína sódica |
+| 3004.90.66 | Ex 001 - Contendo metronidazol |
+| 3004.90.69 | Ex 051 - Contendo etomidato |
+|  | Ex 052 - Contendo ciprofloxacino 500 mg |
+|  | Ex 053 - Contendo lactato de milrinona |
+|  | Ex 054 - Contendo flumazenil |
+|  | Ex 055 - Contendo cloridrato de dexmedetomidine |
+|  | Ex 056 - Contendo carvedilol |
+|  | Ex 057 - Contendo captopril |
+|  | Ex 058 - Contendo fenobarbital sódico |
+|  | Ex 059 - Contendo fenobarbital |
+|  | Ex 060 - Contendo besilato de anlodipino |
+|  | Ex 061 - Contendo fluconazol |
+|  | Ex 062 - Contendo cloridrato de hidralazina |
+|  | Ex 063 - Contendo clonazepam |
+|  | Ex 064 - Contendo cloridrato de clonidina |
+|  | Ex 065 - Contendo maleato de dexclorfeniramina |
+|  | Ex 066 - Contendo levosimendana |
+| 3004.90.73 | Ex 001 - Contendo tenoxicam |
+| 3004.90.75 | Ex 001 - Contendo deslanosídio |
+| 3004.90.76 | Ex 001 - Contendo furosemida |
+| 3004.90.78 | Ex 002 - Contendo ritonavir |
+| 3004.90.79 | Ex 027 - Contendo brometo de rocurônio |
+|  | Ex 028 - Contendo levofloxacino |
+|  | Ex 029 - Contendo adenosina |
+|  | Ex 030 - Contendo hidroclorotiazida |
+|  | Ex 031 - Contendo butilbrometo de escopolamina |
+|  | Ex 032 - Contendo bissulfato de clopidogrel |
+|  | Ex 033 - Contendo digoxina |
+|  | Ex 034 - Contendo linezolida |
+|  | Ex 035 - Contendo levomepromazina |
+|  | Ex 036 - Contendo ribavirina |
+| 3004.90.99 | Ex 028 - Contendo cloreto de suxametônio |
+|  | Ex 029 - Solução de ringer com lactato |
+|  | Ex 030 - Sais para reidratação oral |
+|  | Ex 031 - Solução injetável, contendo de glicose |
+|  | Ex 032 - Solução injetável, contendo bicarbonato de sódio |
+|  | Ex 033 - Solução injetável, contendo sulfato de magnésio |
+|  | Ex 034 - Contendo alteplase |
+|  | Ex 035 - Solução injetável, contendo gliconato de cálcio |
+|  | Ex 036 - Água estéril para injeção |
+|  | Ex 037 - Solução injetável, contendo glicose |
+|  | Ex 038 - Contendo colagenase |
+|  | Ex 039 - Solução injetável, contendo fosfato de potássio monobásico e dibásico |
+|  | Ex 040 - Solução contendo 3,5% de gelatina |
+|  | Ex 041 - Solução contendo 12% de glicerina |
+|  | Ex 042 - Solução injetável 6%, contendo hidroxietilamido e cloreto de sódio, com grau de substituição molar de 0,38 a 0,45 e com peso molecular de 130.000 daltons |
+|  | Ex 043 - Solução oral, contendo lactulose |
+|  | Ex 044 - Solução injetável, contendo enoxaparina |
+|  | Ex 045 - Solução injetável, contendo enoxaparina sódica |
+| 3304.99.90 | Ex 001 - Preparação para conservação ou cuidados da pele, à base de ácidos graxos essenciais, lecitina de soja, vitamina A e vitamina E |
+| 3808.94.29 | Ex 005 - Solução de limpeza à base de ácido peracético |
+| 7017.10.00 | Ex 001 - Lâminas para instrumento para análise de bioquímica |
+| 7017.20.00 | Ex 001 - Lâminas para instrumento para análise de bioquímica |
+| 8516.79.90 | Ex 001 - Aparelho eletrotérmico para aquecimento do ar e o insuflar em manta aquecedora convectiva de uso hospitalar, capaz de controlar a temperatura nas faixas de 37 °C, 40 °C e 43 °C. |
+| 8539.50.00 | Ex 001 - Lâmpadas portáteis de diodos emissores de luz (LED) ultravioleta tipo C, com comprimento de onda entre 265 e 275 nm, destinadas à descontaminação de equipamentos e de áreas hospitalares. |
+| 9018.90.99 | Ex 030 - Manta aquecedora convectiva de uso hospitalar, com orifício próprio para insuflar ar quente de um aparelho de aquecimento. |
+| 9019.20.90 | Ex 031 - Módulo de controle para respirador automático, com tela de cristal líquido, bateria interna recarregável, para monitoramento de dados do paciente através de sensores e alarmes |

@@ -45,13 +45,45 @@ WAGNER LENHART
 
 ## PARTE I - IDENTIFICAÇÃO DO ÓRGÃO/ENTIDADE DE DESTINO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO/ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*UNIDADE DE EXERCICIO EM QUE O SERVIDOR/ EMPREGADO ATUARÁ</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO DIRIGENTE DE RECURSOS HUMANOS OU GESTÃO DE PESSOAS DO ÓRGÃO/ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TELEFONE</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-MAIL INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+ÓRGÃO/ENTIDADE
+
+\*UNIDADE DE EXERCICIO EM QUE O SERVIDOR/ EMPREGADO ATUARÁ
+
+NOME DO DIRIGENTE DE RECURSOS HUMANOS OU GESTÃO DE PESSOAS DO ÓRGÃO/ENTIDADE
+
+TELEFONE
+
+E-MAIL INSTITUCIONAL
 
 \* Unidade de exercício: art. 2º, inciso XII, desta Instrução Normativa.
 
 ## PARTE II - IDENTIFICAÇÃO DO SERVIDOR/EMPREGADO PÚBLICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*NOME SOCIAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO EFETIVO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*MATRÍCULA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*UNIDADE DE LOTAÇÃO OU DE VÍNCULO NO ÓRGÃO/ENTIDADE DE ORIGEM</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO/ENTIDADE DE ORIGEM</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*CUSTO PARA REEMBOLSO ANUAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*HOUVE CUMPRIMENTO DO PRAZO DE PERMANÊNCIA DA ÚLTIMA MOVIMENTAÇÃO?</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*SERVIDOR ENCONTRA-SE EM ESTÁGIO PROBATÓRIO NO CARGO ATUAL?</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*SERVIDOR/EMPREGADO ENCONTRA-SE EM PERÍODO DE LICENÇA OU AFASTAMENTO LEGAL?</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*A CARREIRA DO SERVIDOR POSSUI ALGUM INSTRUMENTO DE MOBILIDADE AUTORIZADO EM LEI?</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*EMPREGADO JÁ COMPLETOU OS REQUISITOS PARA APOSENTADORIA?</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+NOME
+
+\*NOME SOCIAL
+
+CPF
+
+CARGO EFETIVO
+
+\*MATRÍCULA
+
+\*UNIDADE DE LOTAÇÃO OU DE VÍNCULO NO ÓRGÃO/ENTIDADE DE ORIGEM
+
+ÓRGÃO/ENTIDADE DE ORIGEM
+
+\*CUSTO PARA REEMBOLSO ANUAL
+
+\*HOUVE CUMPRIMENTO DO PRAZO DE PERMANÊNCIA DA ÚLTIMA MOVIMENTAÇÃO?
+
+\*SERVIDOR ENCONTRA-SE EM ESTÁGIO PROBATÓRIO NO CARGO ATUAL?
+
+\*SERVIDOR/EMPREGADO ENCONTRA-SE EM PERÍODO DE LICENÇA OU AFASTAMENTO LEGAL?
+
+\*A CARREIRA DO SERVIDOR POSSUI ALGUM INSTRUMENTO DE MOBILIDADE AUTORIZADO EM LEI?
+
+\*EMPREGADO JÁ COMPLETOU OS REQUISITOS PARA APOSENTADORIA?
 
 \* O quadro acima deve ser informado para cada servidor/empregado a ser movimentado. Assim, se necessário, o órgão/entidade pode transpor as linhas em colunas de maneira a facilitar o preenchimento das informações, quando houver mais de um servidor/empregado.
 
@@ -77,11 +109,15 @@ WAGNER LENHART
 
 I - Modalidade de Seleção do Servidor(es)/Empregado(s)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>·Indicação Consensual;</p><p>·Processo Seletivo</p></td>     </tr>    </tbody>   </table>
+·Indicação Consensual;
+
+·Processo Seletivo
 
 II - Dispensa de Modalidade de Seleção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO DE DISPENSA</p></td>      <td rowspan="1" colspan="1"><p>·Situações Prioritárias e Emergenciais do Governo Federal;</p><p>·Centralização de Serviços</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*JUSTIFICATIVA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| TIPO DE DISPENSA | ·Situações Prioritárias e Emergenciais do Governo Federal;<br>·Centralização de Serviços |
+| --- | --- |
+| \*JUSTIFICATIVA |  |
 
 \* Deve ser acrescida a documentação comprobatória que ateste as situações de dispensa das modalidades de seleção. O campo de justificativa deve ser preenchido somente se aplicável à solicitação de movimentação.
 
@@ -89,11 +125,10 @@ II - Dispensa de Modalidade de Seleção
 
 III - Justificativa clara e objetiva de que a movimentação contribuirá para o desenvolvimento das atividades ou de projetos que impactam nas políticas e no plano de governo realizados pelo órgão ou entidade solicitante
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
-
 IV - Quadro demonstrativo relacionando a compatibilidade das atividades a serem exercidas com as atribuições do cargo ou emprego do servidor ou empregado público federal, com base em informações do seu órgão ou entidade de origem, com manifestação de conformidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATRIBUIÇÕES DO CARGO</p></td>      <td rowspan="1" colspan="1"><p>ÓRGÃO/ENTIDADE DE DESTINO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>    </tbody>   </table>
+| ATRIBUIÇÕES DO CARGO | ÓRGÃO/ENTIDADE DE DESTINO |
+| --- | --- |
 
 \* Deve ser anexado documento com informações do órgão/entidade de origem.
 
@@ -103,11 +138,21 @@ V - Demonstrativo do quantitativo total de movimentações para compor força de
 
 Quadro I - Quantidade de servidores/empregados disponibilizados e recebidos no órgão/entidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>QUANTIDADE DE SERVIDORES/EMPREGADOS PÚBLICOS DISPONIBILIZADOS, A PARTIR DA PUBLICAÇÃO DA PORTARIA ME 282/2020</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUANTIDADE DE SERVIDORES/EMPREGADOS PÚBLICOS RECEBIDOS, A PARTIR DA PUBLICAÇÃO DA PORTARIA ME 282/2020</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+QUANTIDADE DE SERVIDORES/EMPREGADOS PÚBLICOS DISPONIBILIZADOS, A PARTIR DA PUBLICAÇÃO DA PORTARIA ME 282/2020
+
+QUANTIDADE DE SERVIDORES/EMPREGADOS PÚBLICOS RECEBIDOS, A PARTIR DA PUBLICAÇÃO DA PORTARIA ME 282/2020
 
 Quadro II - Conforme quadro I, informar abaixo os dados de cada servidor/empregado disponibilizado para outros órgãos/entidades da administração pública federal, direta e indireta, por meio da movimentação para compor força de trabalho
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*MATRÍCULA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*ÓRGÃO/ENTIDADE DE DESTINO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA DE MOVIMENTAÇÃO PUBLICADA NO DIÁRIO OFICIAL DA UNIÃO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+NOME
+
+CPF
+
+\*MATRÍCULA
+
+\*ÓRGÃO/ENTIDADE DE DESTINO
+
+PORTARIA DE MOVIMENTAÇÃO PUBLICADA NO DIÁRIO OFICIAL DA UNIÃO
 
 \* As informações acima devem ser prestadas para cada servidor/empregado disponibilizado por meio da movimentação para compor força de trabalho. Assim, se necessário, o órgão/entidade pode transpor as linhas em colunas de maneira a facilitar o preenchimento das informações, quando houver mais de um servidor/empregado.
 
@@ -117,7 +162,15 @@ Quadro II - Conforme quadro I, informar abaixo os dados de cada servidor/emprega
 
 Quadro III - Conforme quadro I, informar abaixo os dados de cada servidor ou empregado público recebido por meio da movimentação para compor força de trabalho, proveniente de outros órgãos ou entidades da administração pública federal, direta e indireta
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>*MATRÍCULA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO/ENTIDADE DE ORIGEM</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA DE MOVIMENTAÇÃO PUBLICADA NO DIÁRIO OFICIAL DA UNIÃO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+NOME
+
+CPF
+
+\*MATRÍCULA
+
+ÓRGÃO/ENTIDADE DE ORIGEM
+
+PORTARIA DE MOVIMENTAÇÃO PUBLICADA NO DIÁRIO OFICIAL DA UNIÃO
 
 \* As informações acima devem ser prestadas para cada servidor/empregado recebido por meio da movimentação para compor força de trabalho. Assim, se necessário, o órgão/entidade pode transpor as linhas em colunas de maneira a facilitar o preenchimento das informações, quando houver mais de um servidor/empregado.
 
@@ -141,4 +194,12 @@ VI - Documentação complementar ao Formulário
 
 VII - Informações Complementares à Modalidade de Seleção por Processo Seletivo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Informar se o servidor/empregado foi selecionado mediante processo seletivo, divulgado no portal de oportunidades do servidor, bem como no sítio eletrônico do órgão ou entidade</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tempo de divulgação do edital</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de concorrentes por vaga</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantitativo de oportunidades ofertadas</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metodologia adotada para seleção do servidor/empregado</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Informar se o servidor/empregado foi selecionado mediante processo seletivo, divulgado no portal de oportunidades do servidor, bem como no sítio eletrônico do órgão ou entidade
+
+Tempo de divulgação do edital
+
+Número de concorrentes por vaga
+
+Quantitativo de oportunidades ofertadas
+
+Metodologia adotada para seleção do servidor/empregado

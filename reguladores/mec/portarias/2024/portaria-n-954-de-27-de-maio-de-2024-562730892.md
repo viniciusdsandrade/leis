@@ -21,7 +21,10 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 **Art. 1º** HOMOLOGAR o resultado do processo seletivo objeto do Edital nº 002, de 06/02/2024, publicado no D.O.U. em 06/02/2024, considerando os limites previstos no Anexo II do Decreto nº 9.739 de 28/03/2019, atualizado pelo Decreto nº 11.211/2022, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Classe/ Padrão/ Carga Horária</p></td>      <td rowspan="1" colspan="1"><p>Lista*</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICSEZ</p></td>      <td rowspan="1" colspan="1"><p>Gravura; Fotografia; Cinema; Criação da Forma Bidimensional.</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar, Nível 1</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>GLAEDSON NOGUEIRA AZEVEDO</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MARCELO RAMOS DABELA MARINHO</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Unidade | Área | Classe/ Padrão/ Carga Horária | Lista\* | Candidato | Classificação |
+| --- | --- | --- | --- | --- | --- |
+| ICSEZ | Gravura; Fotografia; Cinema; Criação da Forma Bidimensional. | Auxiliar, Nível 1 | AC | GLAEDSON NOGUEIRA AZEVEDO | 1º |
+|  |  |  |  | MARCELO RAMOS DABELA MARINHO | 2º |
 
 \*AC: Ampla Concorrência \*PCD: Pessoa Com Deficiência
 

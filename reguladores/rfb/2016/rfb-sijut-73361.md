@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73361/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73361/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73361"
-sha256_texto: "60655fbc19cdc7451862cec60435651f3e413af664b32f2ffbfc6207ae29f85b"
+sha256_texto: "8dbc46b90cb93d6d7633a7a5ed60dd9d568f8039561c6b18297423e8e07f9c31"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 19, de 28 de abril de 2016
@@ -33,4 +33,11 @@ ANEXO ÚNICO
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica Titular</p>  		</td>  		<td>  			<p>Parque  			Eólico Colina LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>20.081.762/0001-77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI  			(Cadastro Específico do INSS)</p>  		</td>  		<td>  			<p>51.235.56864/70</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Projeto  			  			</p>  		</td>  		<td>  			<p>Projeto  			da Central Geradora Eólica – EOL Ventos da Bahia IV.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Aprovação</p>  		</td>  		<td>  			<p>Portaria  			Nº 297, de 14 de Setembro de 2015, do Ministério de  			Minas e Energia, publicada no Diário Oficial da União  			em 15 de Setembro de 2015.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			Favorecido</p>  		</td>  		<td>  			<p>Geração  			de Energia Elétrica   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado para Execução da Obra</p>  		</td>  		<td>  			<p>15  			meses</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica Titular | Parque Eólico Colina LTDA |
+| --- | --- |
+| CNPJ | 20.081.762/0001-77 |
+| CEI (Cadastro Específico do INSS) | 51.235.56864/70 |
+| Projeto | Projeto da Central Geradora Eólica – EOL Ventos da Bahia IV. |
+| Nº da Portaria de Aprovação | Portaria Nº 297, de 14 de Setembro de 2015, do Ministério de Minas e Energia, publicada no Diário Oficial da União em 15 de Setembro de 2015. |
+| Setor Favorecido | Geração de Energia Elétrica |
+| Prazo Estimado para Execução da Obra | 15 meses |

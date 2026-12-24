@@ -39,7 +39,13 @@ APLICAÇÃO DA ABORDAGEM DE ATUALIZAÇÃO MONETÁRIA PREVISTA NO CPC 42
 
 Correlação às Normas Internacionais de Contabilidade - IFRIC 7
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REFERÊNCIAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTEXTO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESTÕES</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSENSO</p></td>      <td rowspan="1" colspan="1"><p>3 - 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| CONTEXTO | 1 |
+| QUESTÕES | 2 |
+| CONSENSO | 3 - 5 |
+| VIGÊNCIA | 6 |
 
 Referências
 

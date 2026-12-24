@@ -31,4 +31,6 @@ MARTA ABRAMO
 
 ANEXO (Autorização de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201905693</p></td>      <td rowspan="1" colspan="1"><p>AGRONOMIA (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE ARAGUAPAZ ITAMAR BERNADINO</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE ARAGUAPAZ ITAMAR BERNADINO LTDA</p></td>      <td rowspan="1" colspan="1"><p>RODOVIA 530, SN, QUADRA 03, LOTE 01, VILAS BOAS, ARAGUAPAZ/GO</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 201905693 | AGRONOMIA (Bacharelado) | 200 | FACULDADE ARAGUAPAZ ITAMAR BERNADINO | FACULDADE ARAGUAPAZ ITAMAR BERNADINO LTDA | RODOVIA 530, SN, QUADRA 03, LOTE 01, VILAS BOAS, ARAGUAPAZ/GO |

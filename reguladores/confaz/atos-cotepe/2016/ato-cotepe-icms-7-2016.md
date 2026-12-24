@@ -35,7 +35,19 @@ a) o item 3.1.1:
 
 “3.1.1 - da Tabela Versão do Leiaute:
 
-<table><tbody><tr><td> <p>Código</p> </td> <td> <p>Versão</p> </td> <td> <p>leiaute instituído por</p> </td> <td> <p>Obrigatoriedade (Início)</p> </td> </tr><tr><td> <p>001</p> </td> <td> <p>100</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2008</p> </td> </tr><tr><td> <p>002</p> </td> <td> <p>101</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2009</p> </td> </tr><tr><td> <p>003</p> </td> <td> <p>102</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2010</p> </td> </tr><tr><td> <p>004</p> </td> <td> <p>103</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2011</p> </td> </tr><tr><td> <p>005</p> </td> <td> <p>104</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>006</p> </td> <td> <p>105</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/07/2012</p> </td> </tr><tr><td> <p>007</p> </td> <td> <p>106</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2013</p> </td> </tr><tr><td> <p>008</p> </td> <td> <p>107</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2014</p> </td> </tr><tr><td> <p>009</p> </td> <td> <p>108</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2015</p> </td> </tr><tr><td> <p>010</p> </td> <td> <p>109</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2016’</p> </td> </tr><tr><td> <p>011</p> </td> <td> <p>110</p> </td> <td> <p>Ato COTEPE</p> </td> <td> <p>01/01/2017</p> </td> </tr></tbody></table>
+| Código | Versão | leiaute instituído por | Obrigatoriedade (Início) |
+| --- | --- | --- | --- |
+| 001 | 100 | Ato COTEPE | 01/01/2008 |
+| 002 | 101 | Ato COTEPE | 01/01/2009 |
+| 003 | 102 | Ato COTEPE | 01/01/2010 |
+| 004 | 103 | Ato COTEPE | 01/01/2011 |
+| 005 | 104 | Ato COTEPE | 01/01/2012 |
+| 006 | 105 | Ato COTEPE | 01/07/2012 |
+| 007 | 106 | Ato COTEPE | 01/01/2013 |
+| 008 | 107 | Ato COTEPE | 01/01/2014 |
+| 009 | 108 | Ato COTEPE | 01/01/2015 |
+| 010 | 109 | Ato COTEPE | 01/01/2016’ |
+| 011 | 110 | Ato COTEPE | 01/01/2017 |
 
 ”;
 
@@ -57,7 +69,12 @@ c) a obrigatoriedade do registro C890 constante da tabela 2.6.1.2 – Bloco C:
 
 “
 
-<table><tbody><tr><td colspan="5" rowspan="2"> <p> </p> </td> <td rowspan="2"> <p> </p> <p> </p> </td> <td colspan="6"> <p>Obrigatoriedade do registro</p> </td> </tr><tr><td colspan="2"> <p>Perfil A</p> </td> <td colspan="2"> <p>Perfil B</p> </td> <td colspan="2"> <p>Perfil C</p> </td> </tr><tr><td> <p>C</p> </td> <td> <p>Resumo diário de CF-e-SAT (Código 59) por equipamento SAT-CF-e</p> </td> <td> <p>C890</p> </td> <td> <p>3</p> </td> <td> <p>1:N</p> </td> <td> <p> </p> </td> <td> <p>N</p> </td> <td> <p>N</p> </td> <td> <p>N</p> </td> <td> <p>OC</p> </td> <td> <p>N</p> </td> <td> <p>O(Se existir C860)</p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="5" rowspan="2"></td><td rowspan="2"></td><td colspan="6">Obrigatoriedade do registro</td></tr>
+<tr><td colspan="2">Perfil A</td><td colspan="2">Perfil B</td><td colspan="2">Perfil C</td></tr>
+<tr><td>C</td><td>Resumo diário de CF-e-SAT (Código 59) por equipamento SAT-CF-e</td><td>C890</td><td>3</td><td>1:N</td><td></td><td>N</td><td>N</td><td>N</td><td>OC</td><td>N</td><td>O(Se existir C860)</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 “”;
 
@@ -101,7 +118,30 @@ f) o leiaute do Registro E310:
 
 “**REGISTRO E310**: APURAÇÃO DO FUNDO DE COMBATE À POBREZA E DO ICMS DIFERENCIAL DE ALÍQUOTAS – UF ORIGEM/DESTINO EC 87/15.
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "E310"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>IND_MOV_FCP_DIFAL</p> </td> <td> <p>Indicador de movimento:</p> <p>0 – Sem operações</p> <p>1 – Com operações</p> </td> <td> <p>C</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>VL_SLD_CRED_ANT_DIFAL</p> </td> <td> <p>Valor do "Saldo credor de período anterior – ICMS Diferencial de Alíquotas da UF de Origem/Destino"</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>VL_TOT_DEBITOS_DIFAL</p> </td> <td> <p>Valor total dos débitos por "Saídas e prestações com débito do ICMS referente ao diferencial de alíquotas devido à UF de Origem/Destino"</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>VL_OUT_DEB_DIFAL</p> <p> </p> </td> <td> <p>Valor total dos ajustes "Outros débitos ICMS Diferencial de Alíquotas da UF de Origem/Destino" e “Estorno de créditos ICMS Diferencial de Alíquotas da UF de Origem/Destino”</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>VL_TOT_CREDITOS_DIFAL</p> <p> </p> </td> <td> <p>Valor total dos créditos do ICMS referente ao diferencial de Alíquotas devido à UF de Origem/Destino</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>VL_OUT_CRED_DIFAL</p> <p> </p> </td> <td> <p>Valor total de Ajustes "Outros créditos ICMS Diferencial de Alíquotas da UF de Origem/Destino" e “Estorno de débitos ICMS Diferencial de Alíquotas da UF de Origem/Destino”</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>VL_SLD_DEV_ANT_DIFAL</p> </td> <td> <p>Valor total de “Saldo devedor ICMS Diferencial de Alíquotas da UF de Origem/Destino antes das deduções”</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>VL_DEDUÇÕES_DIFAL</p> </td> <td> <p>Valor total dos ajustes "Deduções ICMS Diferencial de Alíquotas da UF de Origem/Destino"</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>VL_RECOL_DIFAL</p> </td> <td> <p>Valor recolhido ou a recolher referente ao ICMS Diferencial de Alíquotas da UF de Origem/Destino (08-09)</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>VL_SLD_CRED_TRANSPORTAR_DIFAL</p> </td> <td> <p>Saldo credor a transportar para o período seguinte referente ao ICMS Diferencial de Alíquotas da UF de Origem/Destino</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>DEB_ESP_DIFAL</p> </td> <td> <p>Valores recolhidos ou a recolher, extra-apuração - ICMS Diferencial de Alíquotas da UF de Origem/Destino.</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>VL_SLD_CRED_ANT_FCP</p> </td> <td> <p>Valor do "Saldo credor de período anterior – FCP"</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>VL_TOT_DEB_FCP</p> </td> <td> <p>Valor total dos débitos FCP por "Saídas e prestações”</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>VL_OUT_DEB_FCP</p> </td> <td> <p>Valor total dos ajustes "Outros débitos FCP" e “Estorno de créditos FCP”</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>VL_TOT_CRED_FCP</p> </td> <td> <p>Valor total dos créditos FCP por Entradas</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>VL_OUT_CRED_FCP</p> </td> <td> <p>Valor total de Ajustes "Outros créditos FCP" e “Estorno de débitos FCP”</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>VL_SLD_DEV_ANT_FCP</p> </td> <td> <p>Valor total de Saldo devedor FCP antes das deduções</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>VL_DEDUÇÕES_FCP</p> </td> <td> <p>Valor total das deduções "FCP"</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>VL_RECOL_FCP</p> </td> <td> <p>Valor recolhido ou a recolher referente ao FCP (18–19)</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>VL_SLD_CRED_TRANSPORTAR_FCP</p> </td> <td> <p>Saldo credor a transportar para o período seguinte referente ao FCP</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>DEB_ESP_FCP</p> </td> <td> <p>Valores recolhidos ou a recolher, extra-apuração - FCP.</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "E310" | C | 004 | - |
+| 02 | IND\_MOV\_FCP\_DIFAL | Indicador de movimento:<br>0 – Sem operações<br>1 – Com operações | C | - | - |
+| 03 | VL\_SLD\_CRED\_ANT\_DIFAL | Valor do "Saldo credor de período anterior – ICMS Diferencial de Alíquotas da UF de Origem/Destino" | N | - | 02 |
+| 04 | VL\_TOT\_DEBITOS\_DIFAL | Valor total dos débitos por "Saídas e prestações com débito do ICMS referente ao diferencial de alíquotas devido à UF de Origem/Destino" | N | - | 02 |
+| 05 | VL\_OUT\_DEB\_DIFAL | Valor total dos ajustes "Outros débitos ICMS Diferencial de Alíquotas da UF de Origem/Destino" e “Estorno de créditos ICMS Diferencial de Alíquotas da UF de Origem/Destino” | N | - | 02 |
+| 06 | VL\_TOT\_CREDITOS\_DIFAL | Valor total dos créditos do ICMS referente ao diferencial de Alíquotas devido à UF de Origem/Destino | N | - | 02 |
+| 07 | VL\_OUT\_CRED\_DIFAL | Valor total de Ajustes "Outros créditos ICMS Diferencial de Alíquotas da UF de Origem/Destino" e “Estorno de débitos ICMS Diferencial de Alíquotas da UF de Origem/Destino” | N | - | 02 |
+| 08 | VL\_SLD\_DEV\_ANT\_DIFAL | Valor total de “Saldo devedor ICMS Diferencial de Alíquotas da UF de Origem/Destino antes das deduções” | N | - | 02 |
+| 09 | VL\_DEDUÇÕES\_DIFAL | Valor total dos ajustes "Deduções ICMS Diferencial de Alíquotas da UF de Origem/Destino" | N | - | 02 |
+| 10 | VL\_RECOL\_DIFAL | Valor recolhido ou a recolher referente ao ICMS Diferencial de Alíquotas da UF de Origem/Destino (08-09) | N | - | 02 |
+| 11 | VL\_SLD\_CRED\_TRANSPORTAR\_DIFAL | Saldo credor a transportar para o período seguinte referente ao ICMS Diferencial de Alíquotas da UF de Origem/Destino | N | - | 02 |
+| 12 | DEB\_ESP\_DIFAL | Valores recolhidos ou a recolher, extra-apuração - ICMS Diferencial de Alíquotas da UF de Origem/Destino. | N | - | 02 |
+| 13 | VL\_SLD\_CRED\_ANT\_FCP | Valor do "Saldo credor de período anterior – FCP" | N | - | 02 |
+| 14 | VL\_TOT\_DEB\_FCP | Valor total dos débitos FCP por "Saídas e prestações” | N | - | 02 |
+| 15 | VL\_OUT\_DEB\_FCP | Valor total dos ajustes "Outros débitos FCP" e “Estorno de créditos FCP” | N | - | 02 |
+| 16 | VL\_TOT\_CRED\_FCP | Valor total dos créditos FCP por Entradas | N | - | 02 |
+| 17 | VL\_OUT\_CRED\_FCP | Valor total de Ajustes "Outros créditos FCP" e “Estorno de débitos FCP” | N | - | 02 |
+| 18 | VL\_SLD\_DEV\_ANT\_FCP | Valor total de Saldo devedor FCP antes das deduções | N | - | 02 |
+| 19 | VL\_DEDUÇÕES\_FCP | Valor total das deduções "FCP" | N | - | 02 |
+| 20 | VL\_RECOL\_FCP | Valor recolhido ou a recolher referente ao FCP (18–19) | N | - | 02 |
+| 21 | VL\_SLD\_CRED\_TRANSPORTAR\_FCP | Saldo credor a transportar para o período seguinte referente ao FCP | N | - | 02 |
+| 22 | DEB\_ESP\_FCP | Valores recolhidos ou a recolher, extra-apuração - FCP. | N | - | 02 |
 
 ”;
 
@@ -127,7 +167,24 @@ h) a tabela 2.6.1.7 - Bloco K:
 
 “2.6.1.7 - Bloco K
 
-<table><tbody><tr><td> <p>Bloco</p> </td> <td> <p>Descrição</p> </td> <td> <p>Registro</p> </td> <td> <p>Nível</p> </td> <td> <p>Ocorrência</p> </td> <td> <p>Obrigatoriedade do bloco (Todos os contribuintes)</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Abertura do Bloco K</p> </td> <td> <p>K001</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> <td> <p>O</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Período de Apuração do ICMS/IPI</p> </td> <td> <p>K100</p> </td> <td> <p>2</p> </td> <td> <p>V</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Estoque Escriturado</p> </td> <td> <p>K200</p> </td> <td> <p>3</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Desmontagem de mercadorias – Item de Origem</p> </td> <td> <p>K210</p> </td> <td> <p>3</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Desmontagem de mercadorias – Item de Destino</p> </td> <td> <p>K215</p> </td> <td> <p>4</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Outras Movimentações Internas entre Mercadorias</p> </td> <td> <p>K220</p> </td> <td> <p>3</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Itens Produzidos</p> </td> <td> <p>K230</p> </td> <td> <p>3</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Insumos Consumidos</p> </td> <td> <p>K235</p> </td> <td> <p>4</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Industrialização Efetuada por Terceiros – Itens Produzidos</p> </td> <td> <p>K250</p> </td> <td> <p>3</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Industrialização em Terceiros – Insumos Consumidos</p> </td> <td> <p>K255</p> </td> <td> <p>4</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Reprocessamento/Reparo de Produto/Insumo</p> </td> <td> <p>K260</p> </td> <td> <p>3</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Reprocessamento/Reparo – Mercadorias Consumidas e/ou Retornadas</p> </td> <td> <p>K265</p> </td> <td> <p>4</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Correção de Apontamento dos Registros K210, K220, K230, K250 e K260</p> </td> <td> <p>K270</p> </td> <td> <p>3</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Correção de Apontamento e Retorno de Insumos dos Registros K215, K220, K235, K255 e K265</p> </td> <td> <p>K275</p> </td> <td> <p>4</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Correção de Apontamento – Estoque Escriturado</p> </td> <td> <p>K280</p> </td> <td> <p>3</p> </td> <td> <p>1:N</p> </td> <td> <p>OC</p> </td> </tr><tr><td> <p>K</p> </td> <td> <p>Encerramento do Bloco K</p> </td> <td> <p>K990</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> <td> <p>O</p> </td> </tr></tbody></table>
+| Bloco | Descrição | Registro | Nível | Ocorrência | Obrigatoriedade do bloco (Todos os contribuintes) |
+| --- | --- | --- | --- | --- | --- |
+| K | Abertura do Bloco K | K001 | 1 | 1 | O |
+| K | Período de Apuração do ICMS/IPI | K100 | 2 | V | OC |
+| K | Estoque Escriturado | K200 | 3 | 1:N | OC |
+| K | Desmontagem de mercadorias – Item de Origem | K210 | 3 | 1:N | OC |
+| K | Desmontagem de mercadorias – Item de Destino | K215 | 4 | 1:N | OC |
+| K | Outras Movimentações Internas entre Mercadorias | K220 | 3 | 1:N | OC |
+| K | Itens Produzidos | K230 | 3 | 1:N | OC |
+| K | Insumos Consumidos | K235 | 4 | 1:N | OC |
+| K | Industrialização Efetuada por Terceiros – Itens Produzidos | K250 | 3 | 1:N | OC |
+| K | Industrialização em Terceiros – Insumos Consumidos | K255 | 4 | 1:N | OC |
+| K | Reprocessamento/Reparo de Produto/Insumo | K260 | 3 | 1:N | OC |
+| K | Reprocessamento/Reparo – Mercadorias Consumidas e/ou Retornadas | K265 | 4 | 1:N | OC |
+| K | Correção de Apontamento dos Registros K210, K220, K230, K250 e K260 | K270 | 3 | 1:N | OC |
+| K | Correção de Apontamento e Retorno de Insumos dos Registros K215, K220, K235, K255 e K265 | K275 | 4 | 1:N | OC |
+| K | Correção de Apontamento – Estoque Escriturado | K280 | 3 | 1:N | OC |
+| K | Encerramento do Bloco K | K990 | 1 | 1 | O |
 
 ”
 
@@ -151,7 +208,9 @@ II - o campo 13 ao Registro 0200:
 
 “
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>CEST</p> </td> <td> <p>Código Especificador da Substituição Tributária</p> </td> <td> <p>N</p> </td> <td> <p>007*</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 13 | CEST | Código Especificador da Substituição Tributária | N | 007\* | - |
 
 ”;
 
@@ -159,7 +218,9 @@ III – o campo 10 ao Registro C113:
 
 “
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>CHV_DOCe</p> </td> <td> <p>Chave do Documento Eletrônico</p> </td> <td> <p>N</p> </td> <td> <p>044*</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 10 | CHV\_DOCe | Chave do Documento Eletrônico | N | 044\* | - |
 
 ”;
 
@@ -167,7 +228,25 @@ IV – os campos 10 a 26 ao Registro C176:
 
 “
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>CHAVE_NFE_ULT_E</p> </td> <td> <p>Número completo da chave da NFe relativo à última entrada</p> </td> <td> <p>N</p> </td> <td> <p>044*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>NUM_ITEM_ULT_E</p> </td> <td> <p>Número sequencial do item na NF entrada que corresponde à mercadoria objeto de pedido de ressarcimento</p> </td> <td> <p>N</p> </td> <td> <p>003</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>VL_UNIT_BC_ICMS_ULT_E</p> </td> <td> <p>Valor unitário da base de cálculo da operação própria do remetente sob o regime comum de tributação</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>ALIQ_ICMS_ULT_E</p> </td> <td> <p>Alíquota do ICMS aplicável à última entrada da mercadoria</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>VL_UNIT_LIMITE_BC_ICMS_ULT_E</p> </td> <td> <p>Valor unitário da base de cálculo do ICMS relativo à última entrada da mercadoria, limitado ao valor da BC da retenção (corresponde ao menor valor entre os campos VL_UNIT_BC_ST e VL_UNIT_BC_ICMS_ULT_E )</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>VL_UNIT_ICMS_ULT_E</p> </td> <td> <p>Valor unitário do crédito de ICMS sobre operações próprias do remetente, relativo à última entrada da mercadoria, decorrente da quebra da ST – equivalente a multiplicação entre os campos 13 e 14</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>ALIQ_ST_ULT_E</p> </td> <td> <p>Alíquota do ICMS ST relativa à última entrada da mercadoria</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>02</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>VL_UNIT_RES</p> </td> <td> <p>Valor unitário do ressarcimento (parcial ou completo) de ICMS decorrente da quebra da ST</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>COD_RESP_RET</p> </td> <td> <p>Código que indica o responsável pela retenção do ICMS-ST:</p> <p>1-Remetente Direto</p> <p>2-Remetente Indireto</p> <p>3-Próprio declarante</p> </td> <td> <p>N</p> </td> <td> <p>001*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>COD_MOT_RES</p> </td> <td> <p>Código do motivo do ressarcimento</p> <p>1 – Venda para outra UF;</p> <p>2 – Saída amparada por isenção ou não incidência;</p> <p>3 – Perda ou deterioração;</p> <p>4 – Furto ou roubo</p> <p>9 - Outros</p> </td> <td> <p>N</p> </td> <td> <p>001*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>CHAVE_NFE_RET</p> </td> <td> <p>Número completo da chave da NF-e emitida pelo substituto, na qual consta o valor do ICMS-ST retido</p> </td> <td> <p>N</p> </td> <td> <p>044*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>COD_PART_NFE_RET</p> </td> <td> <p>Código do participante do emitente da NF-e em que houve a retenção do ICMS-ST – campo 02 do registro 0150</p> </td> <td> <p>C</p> </td> <td> <p>060</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>SER_NFE_RET</p> </td> <td> <p>Série da NF-e em que houve a retenção do ICMS-ST</p> </td> <td> <p>C</p> </td> <td> <p>003</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>NUM_NFE_RET</p> </td> <td> <p>Número da NF-e em que houve a retenção do ICMS-ST</p> </td> <td> <p>N</p> </td> <td> <p>009</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>ITEM_NFE_RET</p> </td> <td> <p>Número sequencial do item na NF-e em que houve a retenção do ICMS-ST, que corresponde à mercadoria objeto de pedido de ressarcimento</p> </td> <td> <p>N</p> </td> <td> <p>003</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>COD_DA</p> </td> <td> <p>Código do modelo do documento de arrecadação :</p> <p>0 - documento estadual de arrecadação</p> <p>1 – GNRE</p> </td> <td> <p>C</p> </td> <td> <p>001*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>NUM_DA</p> </td> <td> <p>Número do documento de arrecadação estadual, se houver</p> </td> <td> <p>C</p> </td> <td> <p>-</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 10 | CHAVE\_NFE\_ULT\_E | Número completo da chave da NFe relativo à última entrada | N | 044\* | - |
+| 11 | NUM\_ITEM\_ULT\_E | Número sequencial do item na NF entrada que corresponde à mercadoria objeto de pedido de ressarcimento | N | 003 | - |
+| 12 | VL\_UNIT\_BC\_ICMS\_ULT\_E | Valor unitário da base de cálculo da operação própria do remetente sob o regime comum de tributação | N | - | 02 |
+| 13 | ALIQ\_ICMS\_ULT\_E | Alíquota do ICMS aplicável à última entrada da mercadoria | N | - | 02 |
+| 14 | VL\_UNIT\_LIMITE\_BC\_ICMS\_ULT\_E | Valor unitário da base de cálculo do ICMS relativo à última entrada da mercadoria, limitado ao valor da BC da retenção (corresponde ao menor valor entre os campos VL\_UNIT\_BC\_ST e VL\_UNIT\_BC\_ICMS\_ULT\_E ) | N | - | 02 |
+| 15 | VL\_UNIT\_ICMS\_ULT\_E | Valor unitário do crédito de ICMS sobre operações próprias do remetente, relativo à última entrada da mercadoria, decorrente da quebra da ST – equivalente a multiplicação entre os campos 13 e 14 | N | - | 03 |
+| 16 | ALIQ\_ST\_ULT\_E | Alíquota do ICMS ST relativa à última entrada da mercadoria | N | - | 02 |
+| 17 | VL\_UNIT\_RES | Valor unitário do ressarcimento (parcial ou completo) de ICMS decorrente da quebra da ST | N | - | 03 |
+| 18 | COD\_RESP\_RET | Código que indica o responsável pela retenção do ICMS-ST:<br>1-Remetente Direto<br>2-Remetente Indireto<br>3-Próprio declarante | N | 001\* | - |
+| 19 | COD\_MOT\_RES | Código do motivo do ressarcimento<br>1 – Venda para outra UF;<br>2 – Saída amparada por isenção ou não incidência;<br>3 – Perda ou deterioração;<br>4 – Furto ou roubo<br>9 - Outros | N | 001\* | - |
+| 20 | CHAVE\_NFE\_RET | Número completo da chave da NF-e emitida pelo substituto, na qual consta o valor do ICMS-ST retido | N | 044\* | - |
+| 21 | COD\_PART\_NFE\_RET | Código do participante do emitente da NF-e em que houve a retenção do ICMS-ST – campo 02 do registro 0150 | C | 060 | - |
+| 22 | SER\_NFE\_RET | Série da NF-e em que houve a retenção do ICMS-ST | C | 003 | - |
+| 23 | NUM\_NFE\_RET | Número da NF-e em que houve a retenção do ICMS-ST | N | 009 | - |
+| 24 | ITEM\_NFE\_RET | Número sequencial do item na NF-e em que houve a retenção do ICMS-ST, que corresponde à mercadoria objeto de pedido de ressarcimento | N | 003 | - |
+| 25 | COD\_DA | Código do modelo do documento de arrecadação :<br>0 - documento estadual de arrecadação<br>1 – GNRE | C | 001\* | - |
+| 26 | NUM\_DA | Número do documento de arrecadação estadual, se houver | C | - | - |
 
 ”;
 
@@ -175,7 +254,9 @@ V – o campo 10 ao Registro E113:
 
 “
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>CHV_DOCe</p> </td> <td> <p>Chave do Documento Eletrônico</p> </td> <td> <p>N</p> </td> <td> <p>044*</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 10 | CHV\_DOCe | Chave do Documento Eletrônico | N | 044\* | - |
 
 ”;
 
@@ -183,7 +264,9 @@ VI – o campo 10 ao Registro E240:
 
 “
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>CHV_DOCe</p> </td> <td> <p>Chave do Documento Eletrônico</p> </td> <td> <p>N</p> </td> <td> <p>044*</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 10 | CHV\_DOCe | Chave do Documento Eletrônico | N | 044\* | - |
 
 ”;
 
@@ -193,7 +276,14 @@ a) K210:
 
 “**REGISTRO K210**: DESMONTAGEM DE MERCADORIAS – ITEM DE ORIGEM
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "K210"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>DT_INI_OS</p> </td> <td> <p>Data de início da ordem de serviço</p> </td> <td> <p>N</p> </td> <td> <p>008*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>DT_FIN_OS</p> </td> <td> <p>Data de conclusão da ordem de serviço</p> </td> <td> <p>N</p> </td> <td> <p>008*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>COD_DOC_OS</p> </td> <td> <p>Código de identificação da ordem de serviço</p> </td> <td> <p>C</p> </td> <td> <p>030</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>COD_ITEM_ORI</p> </td> <td> <p>Código do item de origem (campo 02 do Registro 0200)</p> </td> <td> <p>C</p> </td> <td> <p>060</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>QTD_ORI</p> </td> <td> <p>Quantidade de origem – saída do estoque</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "K210" | C | 004 | - |
+| 02 | DT\_INI\_OS | Data de início da ordem de serviço | N | 008\* | - |
+| 03 | DT\_FIN\_OS | Data de conclusão da ordem de serviço | N | 008\* | - |
+| 04 | COD\_DOC\_OS | Código de identificação da ordem de serviço | C | 030 | - |
+| 05 | COD\_ITEM\_ORI | Código do item de origem (campo 02 do Registro 0200) | C | 060 | - |
+| 06 | QTD\_ORI | Quantidade de origem – saída do estoque | N | - | 03 |
 
 “”;
 
@@ -201,7 +291,11 @@ b) K215:
 
 “**REGISTRO K215**: DESMONTAGEM DE MERCADORIAS – ITENS DE DESTINO
 
-<table><tbody><tr><td> <p>N</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "K215"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>COD_ITEM_DES</p> </td> <td> <p>Código do item de destino (campo 02 do Registro 0200)</p> </td> <td> <p>C</p> </td> <td> <p>060</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>QTD_DES</p> </td> <td> <p>Quantidade de destino – entrada em estoque</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr></tbody></table>
+| N | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "K215" | C | 004 | - |
+| 02 | COD\_ITEM\_DES | Código do item de destino (campo 02 do Registro 0200) | C | 060 | - |
+| 03 | QTD\_DES | Quantidade de destino – entrada em estoque | N | - | 03 |
 
 “”;
 
@@ -209,7 +303,15 @@ c) K260:
 
 “**REGISTRO K260**: REPROCESSAMENTO/REPARO DE PRODUTO/INSUMO
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "K260"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>COD_OP_OS</p> </td> <td> <p>Código de identificação da ordem de produção, no reprocessamento, ou da ordem de serviço, no reparo</p> </td> <td> <p>C</p> </td> <td> <p>030</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>COD_ITEM</p> </td> <td> <p>Código do produto/insumo a ser reprocessado/reparado ou já reprocessado/reparado (campo 02 do Registro 0200)</p> </td> <td> <p>C</p> </td> <td> <p>060</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>DT_SAÍDA</p> </td> <td> <p>Data de saída do estoque</p> </td> <td> <p>N</p> </td> <td> <p>008*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>QTD_SAÍDA</p> </td> <td> <p>Quantidade de saída do estoque</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>DT_RET</p> </td> <td> <p>Data de retorno ao estoque (entrada)</p> </td> <td> <p>N</p> </td> <td> <p>008*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>QTD_RET</p> </td> <td> <p>Quantidade de retorno ao estoque (entrada)</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "K260" | C | 004 | - |
+| 02 | COD\_OP\_OS | Código de identificação da ordem de produção, no reprocessamento, ou da ordem de serviço, no reparo | C | 030 | - |
+| 03 | COD\_ITEM | Código do produto/insumo a ser reprocessado/reparado ou já reprocessado/reparado (campo 02 do Registro 0200) | C | 060 | - |
+| 04 | DT\_SAÍDA | Data de saída do estoque | N | 008\* | - |
+| 05 | QTD\_SAÍDA | Quantidade de saída do estoque | N | - | 03 |
+| 06 | DT\_RET | Data de retorno ao estoque (entrada) | N | 008\* | - |
+| 07 | QTD\_RET | Quantidade de retorno ao estoque (entrada) | N | - | 03 |
 
 ”;
 
@@ -217,7 +319,12 @@ d) K265:
 
 “**REGISTRO K265:** REPROCESSAMENTO/REPARO - MERCADORIAS CONSUMIDAS E/OU RETORNADAS
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "K265"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>COD_ITEM</p> </td> <td> <p>Código da mercadoria (campo 02 do Registro 0200)</p> </td> <td> <p>C</p> </td> <td> <p>060</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>QTD_CONS</p> </td> <td> <p>Quantidade consumida – saída do estoque</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>QTD_RET</p> </td> <td> <p>Quantidade retornada – entrada em estoque</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "K265" | C | 004 | - |
+| 02 | COD\_ITEM | Código da mercadoria (campo 02 do Registro 0200) | C | 060 | - |
+| 03 | QTD\_CONS | Quantidade consumida – saída do estoque | N | - | 03 |
+| 04 | QTD\_RET | Quantidade retornada – entrada em estoque | N | - | 03 |
 
 ”;
 
@@ -225,7 +332,16 @@ e) K270:
 
 “**REGISTRO K270**: CORREÇÃO DE APONTAMENTO DOS REGISTROS K210, K220, K230, K250 E K260
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "K270"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>DT_INI_AP</p> </td> <td> <p>Data inicial do período de apuração em que ocorreu o apontamento que está sendo corrigido</p> </td> <td> <p>N</p> </td> <td> <p>008*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>DT_FIN_AP</p> </td> <td> <p>Data final do período de apuração em que ocorreu o apontamento que está sendo corrigido</p> </td> <td> <p>N</p> </td> <td> <p>008*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>COD_OP_OS</p> </td> <td> <p>Código de identificação da ordem de produção ou da ordem de serviço que está sendo corrigida</p> </td> <td> <p>C</p> </td> <td> <p>030</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>COD_ITEM</p> </td> <td> <p>Código da mercadoria que está sendo corrigido (campo 02 do Registro 0200)</p> </td> <td> <p>C</p> </td> <td> <p>060</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>QTD_COR_POS</p> </td> <td> <p>Quantidade de correção positiva de apontamento ocorrido em período de apuração anterior</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>QTD_COR_NEG</p> </td> <td> <p>Quantidade de correção negativa de apontamento ocorrido em período de apuração anterior</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>ORIGEM</p> </td> <td> <p>1 - correção de apontamento de produção e/ou consumo relativo aos Registros K230/K235;</p> <p>2 - correção de apontamento de produção e/ou consumo relativo aos Registros K250/K255;</p> <p>3 - correção de apontamento de desmontagem e/ou consumo relativo aos Registros K210/K215;</p> <p>4 - correção de apontamento de reprocessamento/reparo e/ou consumo relativo aos Registros K260/K265;</p> <p>5 - correção de apontamento de movimentação interna relativo ao Registro K220.</p> </td> <td> <p>C</p> </td> <td> <p>001</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "K270" | C | 004 | - |
+| 02 | DT\_INI\_AP | Data inicial do período de apuração em que ocorreu o apontamento que está sendo corrigido | N | 008\* | - |
+| 03 | DT\_FIN\_AP | Data final do período de apuração em que ocorreu o apontamento que está sendo corrigido | N | 008\* | - |
+| 04 | COD\_OP\_OS | Código de identificação da ordem de produção ou da ordem de serviço que está sendo corrigida | C | 030 | - |
+| 05 | COD\_ITEM | Código da mercadoria que está sendo corrigido (campo 02 do Registro 0200) | C | 060 | - |
+| 06 | QTD\_COR\_POS | Quantidade de correção positiva de apontamento ocorrido em período de apuração anterior | N | - | 03 |
+| 07 | QTD\_COR\_NEG | Quantidade de correção negativa de apontamento ocorrido em período de apuração anterior | N | - | 03 |
+| 08 | ORIGEM | 1 - correção de apontamento de produção e/ou consumo relativo aos Registros K230/K235;<br>2 - correção de apontamento de produção e/ou consumo relativo aos Registros K250/K255;<br>3 - correção de apontamento de desmontagem e/ou consumo relativo aos Registros K210/K215;<br>4 - correção de apontamento de reprocessamento/reparo e/ou consumo relativo aos Registros K260/K265;<br>5 - correção de apontamento de movimentação interna relativo ao Registro K220. | C | 001 | - |
 
 ”;
 
@@ -233,7 +349,13 @@ f) K275:
 
 “**REGISTRO K275:** CORREÇÃO DE APONTAMENTO E RETORNO DE INSUMOS DOS REGISTROS K215, K220, K235, K255 E K265.
 
-<table><tbody><tr><td> <p> </p> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "K275"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>COD_ITEM</p> </td> <td> <p>Código da mercadoria (campo 02 do Registro 0200)</p> </td> <td> <p>C</p> </td> <td> <p>060</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>QTD_COR_POS</p> </td> <td> <p>Quantidade de correção positiva de apontamento ocorrido em período de apuração anterior</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>QTD_COR_NEG</p> </td> <td> <p>Quantidade de correção negativa de apontamento ocorrido em período de apuração anterior</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>COD_INS_SUBST</p> </td> <td> <p>Código do insumo que foi substituído, caso ocorra a substituição, relativo aos Registros K235/K255.</p> </td> <td> <p>C</p> </td> <td> <p>060</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "K275" | C | 004 | - |
+| 02 | COD\_ITEM | Código da mercadoria (campo 02 do Registro 0200) | C | 060 | - |
+| 03 | QTD\_COR\_POS | Quantidade de correção positiva de apontamento ocorrido em período de apuração anterior | N | - | 03 |
+| 04 | QTD\_COR\_NEG | Quantidade de correção negativa de apontamento ocorrido em período de apuração anterior | N | - | 03 |
+| 05 | COD\_INS\_SUBST | Código do insumo que foi substituído, caso ocorra a substituição, relativo aos Registros K235/K255. | C | 060 | - |
 
 ”;
 
@@ -241,7 +363,15 @@ g) K280:
 
 “**REGISTRO K280:** CORREÇÃO DE APONTAMENTO – ESTOQUE ESCRITURADO
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>REG</p> </td> <td> <p>Texto fixo contendo "K280"</p> </td> <td> <p>C</p> </td> <td> <p>004</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>DT_EST</p> </td> <td> <p>Data do estoque final escriturado que está sendo corrigido</p> </td> <td> <p>N</p> </td> <td> <p>008*</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>COD_ITEM</p> </td> <td> <p>Código do item (campo 02 do Registro 0200)</p> </td> <td> <p>C</p> </td> <td> <p>060</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>QTD_COR_POS</p> </td> <td> <p>Quantidade de correção positiva de apontamento ocorrido em período de apuração anterior</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>QTD_COR_NEG</p> </td> <td> <p>Quantidade de correção negativa de apontamento ocorrido em período de apuração anterior</p> </td> <td> <p>N</p> </td> <td> <p>-</p> </td> <td> <p>03</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>IND_EST</p> </td> <td> <p>Indicador do tipo de estoque:</p> <p> 0 = Estoque de propriedade do informante e em seu poder;</p> <p> 1 = Estoque de propriedade do informante e em posse de terceiros;</p> <p> 2 = Estoque de propriedade de terceiros e em posse do informante</p> </td> <td> <p>C</p> </td> <td> <p>001</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>COD_PART</p> </td> <td> <p>Código do participante (campo 02 do Registro 0150):</p> <p>- proprietário/possuidor que não seja o informante do arquivo</p> </td> <td> <p>C</p> </td> <td> <p>060</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 01 | REG | Texto fixo contendo "K280" | C | 004 | - |
+| 02 | DT\_EST | Data do estoque final escriturado que está sendo corrigido | N | 008\* | - |
+| 03 | COD\_ITEM | Código do item (campo 02 do Registro 0200) | C | 060 | - |
+| 04 | QTD\_COR\_POS | Quantidade de correção positiva de apontamento ocorrido em período de apuração anterior | N | - | 03 |
+| 05 | QTD\_COR\_NEG | Quantidade de correção negativa de apontamento ocorrido em período de apuração anterior | N | - | 03 |
+| 06 | IND\_EST | Indicador do tipo de estoque:<br>0 = Estoque de propriedade do informante e em seu poder;<br>1 = Estoque de propriedade do informante e em posse de terceiros;<br>2 = Estoque de propriedade de terceiros e em posse do informante | C | 001 | - |
+| 07 | COD\_PART | Código do participante (campo 02 do Registro 0150):<br>- proprietário/possuidor que não seja o informante do arquivo | C | 060 | - |
 
 ”;
 
@@ -249,13 +379,17 @@ VIII – o campo 05 ao Registro 1210:
 
 “
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>CHV_DOCe</p> </td> <td> <p>Chave do Documento Eletrônico</p> </td> <td> <p>N</p> </td> <td> <p>044*</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 05 | CHV\_DOCe | Chave do Documento Eletrônico | N | 044\* | - |
 
 ”;
 
 IX – o campo 10 ao Registro 1923:
 
-<table><tbody><tr><td> <p>“Nº</p> </td> <td> <p>Campo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Tipo</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>CHV_DOCe</p> </td> <td> <p>Chave do Documento Eletrônico</p> </td> <td> <p>N</p> </td> <td> <p>044*</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| “Nº | Campo | Descrição | Tipo | Tam | Dec |
+| --- | --- | --- | --- | --- | --- |
+| 10 | CHV\_DOCe | Chave do Documento Eletrônico | N | 044\* | - |
 
 ”;
 

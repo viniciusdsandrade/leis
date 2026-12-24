@@ -29,7 +29,9 @@ Considerando a documentação apresentada pelo Distrito Federal na Proposta SAIP
 
 **Art. 1º** Ficam habilitados os leitos da Unidade de Terapia Intensiva - UTI Pediátrico Tipo II, do estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>BRASÍLIA</p></td><td><p>HOSPITAL DA CRIANÇA DE BRASILIA JOSE ALENCAR HCB</p></td><td><p>6876617</p></td><td><p>ESTADUAL</p></td><td><p>100267</p></td><td><p>PEDIÁTRICO II</p></td><td><p>26.03 - UTI II PEDIÁTRICO</p></td><td><p>30</p></td><td><p>30</p></td><td><p>4.193.587,20</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530000 | BRASÍLIA | HOSPITAL DA CRIANÇA DE BRASILIA JOSE ALENCAR HCB | 6876617 | ESTADUAL | 100267 | PEDIÁTRICO II | 26.03 - UTI II PEDIÁTRICO | 30 | 30 | 4.193.587,20 |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde - SAES/MS e, no caso de descumprimento dos requisitos estabelecidos, no Título X da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

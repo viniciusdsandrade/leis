@@ -21,7 +21,18 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observad
 
 **Art. 1º** Fica outorgada autorização a TELEVISÃO CIDADE MODELO LTDA., pessoa jurídica inscrita no CNPJ sob o nº 03.862.216/0001-54, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, em caráter primário e com tecnologia digital, utilizando a capacidade ociosa no Programa Digitaliza Brasil, nas localidades indicadas na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CANAL DIGITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>BURITIRAMA</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>FORMOSA DO RIO PRETO</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>SERRA DO RAMALHO</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>NOVO ORIENTE</p></td>      <td rowspan="1" colspan="1"><p>51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>PARAMBU</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>PEDRA BRANCA</p></td>      <td rowspan="1" colspan="1"><p>39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>CURURURU</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>HUMBERTO DE CAMPOS</p></td>      <td rowspan="1" colspan="1"><p>42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>PRESIDENTE DUTRA</p></td>      <td rowspan="1" colspan="1"><p>35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>SANTA LUZIA</p></td>      <td rowspan="1" colspan="1"><p>41</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CANAL DIGITAL |
+| --- | --- | --- |
+| BA | BURITIRAMA | 49 |
+| BA | FORMOSA DO RIO PRETO | 49 |
+| BA | SERRA DO RAMALHO | 49 |
+| CE | NOVO ORIENTE | 51 |
+| CE | PARAMBU | 15 |
+| CE | PEDRA BRANCA | 39 |
+| MA | CURURURU | 32 |
+| MA | HUMBERTO DE CAMPOS | 42 |
+| MA | PRESIDENTE DUTRA | 35 |
+| MA | SANTA LUZIA | 41 |
 
 **Art. 2º** A autorização ora outorgada tem caráter precário e tem por objetivo a retransmissão dos sinais provenientes da TELEVISÃO CIDADE MODELO LTDA., pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 03.862.216/0001-54, cuja outorga foi deferida por meio do Decreto nº 85.063, de 25 de agosto de 1980, publicado no Diário Oficial da União de 27 de agosto de 1980, para execução do serviço no município de Dourados, estado de Mato Grosso do Sul.
 

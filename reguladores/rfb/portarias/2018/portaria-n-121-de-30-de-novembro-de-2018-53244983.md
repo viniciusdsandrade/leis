@@ -21,7 +21,115 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NATAL/RN, no uso das atribuições qu
 
 **Art. 1º** Outorgar o credenciamento para os candidatos habilitados, por área, pelo período de dois anos, a partir da data de publicação desta Portaria no DOU.
 
-<table><tr></tr><tr><td><p>ARQUEAÇÃO DE EMBARCAÇÃO</p></td></tr><tr><td><p>Agnaldo Araújo Santana</p></td></tr><tr><td><p>Hélio Renato Strobel</p></td></tr><tr><td><p>Jorge Campelo Cabral</p></td></tr><tr><td><p>José Roberto da Silva</p></td></tr><tr><td><p>Ulisses Correa de Oliveira</p></td></tr><tr><td><p>Kleber Figueiredo da Cunha</p></td></tr><tr><td><p>Wilmar Barros de Carvalho</p></td></tr><tr><td><p>Wladiney Barros Carvalho</p></td></tr><tr><td></td></tr><tr><td><p>ENGENHARIA CIVIL</p></td></tr><tr><td><p>José Antoniel Campos Feitosa</p></td></tr><tr><td><p>Márcio de Castro Fonseca</p></td></tr><tr><td></td></tr><tr><td><p>ENGENHARIA QUÍMICA</p></td></tr><tr><td><p>Bruna Maria Emerenciano das Chagas</p></td></tr><tr><td><p>Eveline Haiana Costa de Oliveira</p></td></tr><tr><td><p>Jorge Campelo Cabral</p></td></tr><tr><td><p>Rocco Antônio Rosso Nelson</p></td></tr><tr><td></td></tr><tr><td><p>ENGENHARIA MECÂNICA</p></td></tr><tr><td><p>Doryan Hilton Filgueira Bezerra</p></td></tr><tr><td><p>Fábio Campos Fatalla</p></td></tr><tr><td><p>Fernando da Costa Siqueira</p></td></tr><tr><td><p>José Augusto Correia do Prado</p></td></tr><tr><td></td></tr><tr><td><p>ENGENHARIA ELÉTRICA</p></td></tr><tr><td><p>Cristiane dos Santos Silva</p></td></tr><tr><td><p>Flávio Gentil de Araújo Filho</p></td></tr><tr><td><p>Leandro Mayron de Oliveira Pinto</p></td></tr><tr><td><p>Oscar Gabriel Filho</p></td></tr><tr><td></td></tr><tr><td><p>ENGENHARIA ELETRÔNICA</p></td></tr><tr><td><p>Edson Antônio de Oliveira</p></td></tr><tr><td><p>Flávio Gentil de Araújo Filho</p></td></tr><tr><td><p>Leandro Mayron de Oliveira Pinto</p></td></tr><tr><td><p>Leonardo de Barros e Silva</p></td></tr><tr><td></td></tr><tr><td><p>ENGENHARIA DA COMPUTAÇÃO</p></td></tr><tr><td><p>Cíntia Gabriella Pereira</p></td></tr><tr><td><p>Haroldo Costa Fernandes Filho</p></td></tr><tr><td><p>Leonardo de Barros e Silva</p></td></tr><tr><td></td></tr><tr><td><p>ENGENHARIA DOS MATERIAIS</p></td></tr><tr><td><p>Bruna Melina Marques de Sousa Hissanaga</p></td></tr><tr><td><p>Gelsoneide da Silva Gois</p></td></tr><tr><td><p>Hudson Rafael Pereira Diniz</p></td></tr><tr><td></td></tr><tr><td><p>ENGENHEIRO GEOLÓGICO</p></td></tr><tr><td><p>Daniel Vitor Gomes da Silva</p></td></tr><tr><td><p>José Batista Siqueira</p></td></tr><tr><td></td></tr><tr><td><p>ENGENHARIA DE PETRÓLEO</p></td></tr><tr><td><p>Cindy Pamela Aguirre Ruiz</p></td></tr><tr><td><p>Doryan Hilton Filgueira Bezerra</p></td></tr><tr><td><p>Wilson da Mata</p></td></tr><tr><td></td></tr><tr><td><p>ENGENHARIA DA COMPUTAÇÃO</p></td></tr><tr><td><p>Cínthia Gabriella Pereira</p></td></tr><tr><td><p>Haroldo Costa Fernandes Filho</p></td></tr><tr><td><p>Leonardo de Barros e Silva</p></td></tr><tr><td></td></tr><tr><td><p>CIÊNCIA DA COMPUTAÇÃO</p></td></tr><tr><td><p>Haroldo Costa Fernandes Filho</p></td></tr><tr><td><p>Leonardo de Barros e Silva</p></td></tr><tr><td><p>Vitor Alcântara de Almeida</p></td></tr></table>
+ARQUEAÇÃO DE EMBARCAÇÃO
+
+Agnaldo Araújo Santana
+
+Hélio Renato Strobel
+
+Jorge Campelo Cabral
+
+José Roberto da Silva
+
+Ulisses Correa de Oliveira
+
+Kleber Figueiredo da Cunha
+
+Wilmar Barros de Carvalho
+
+Wladiney Barros Carvalho
+
+ENGENHARIA CIVIL
+
+José Antoniel Campos Feitosa
+
+Márcio de Castro Fonseca
+
+ENGENHARIA QUÍMICA
+
+Bruna Maria Emerenciano das Chagas
+
+Eveline Haiana Costa de Oliveira
+
+Jorge Campelo Cabral
+
+Rocco Antônio Rosso Nelson
+
+ENGENHARIA MECÂNICA
+
+Doryan Hilton Filgueira Bezerra
+
+Fábio Campos Fatalla
+
+Fernando da Costa Siqueira
+
+José Augusto Correia do Prado
+
+ENGENHARIA ELÉTRICA
+
+Cristiane dos Santos Silva
+
+Flávio Gentil de Araújo Filho
+
+Leandro Mayron de Oliveira Pinto
+
+Oscar Gabriel Filho
+
+ENGENHARIA ELETRÔNICA
+
+Edson Antônio de Oliveira
+
+Flávio Gentil de Araújo Filho
+
+Leandro Mayron de Oliveira Pinto
+
+Leonardo de Barros e Silva
+
+ENGENHARIA DA COMPUTAÇÃO
+
+Cíntia Gabriella Pereira
+
+Haroldo Costa Fernandes Filho
+
+Leonardo de Barros e Silva
+
+ENGENHARIA DOS MATERIAIS
+
+Bruna Melina Marques de Sousa Hissanaga
+
+Gelsoneide da Silva Gois
+
+Hudson Rafael Pereira Diniz
+
+ENGENHEIRO GEOLÓGICO
+
+Daniel Vitor Gomes da Silva
+
+José Batista Siqueira
+
+ENGENHARIA DE PETRÓLEO
+
+Cindy Pamela Aguirre Ruiz
+
+Doryan Hilton Filgueira Bezerra
+
+Wilson da Mata
+
+ENGENHARIA DA COMPUTAÇÃO
+
+Cínthia Gabriella Pereira
+
+Haroldo Costa Fernandes Filho
+
+Leonardo de Barros e Silva
+
+CIÊNCIA DA COMPUTAÇÃO
+
+Haroldo Costa Fernandes Filho
+
+Leonardo de Barros e Silva
+
+Vitor Alcântara de Almeida
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Boletim de Serviço RFB.
 

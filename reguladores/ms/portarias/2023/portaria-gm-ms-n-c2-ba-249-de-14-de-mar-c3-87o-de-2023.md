@@ -37,4 +37,9 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>5215306</p></td>      <td rowspan="1" colspan="1"><p>Orizona</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>5105150</p></td>      <td rowspan="1" colspan="1"><p>Juína</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>1100205</p></td>      <td rowspan="1" colspan="1"><p>Porto Velho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>4314100</p></td>      <td rowspan="1" colspan="1"><p>Passo Fundo</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| GO | 5215306 | Orizona |
+| MT | 5105150 | Juína |
+| RO | 1100205 | Porto Velho |
+| RS | 4314100 | Passo Fundo |

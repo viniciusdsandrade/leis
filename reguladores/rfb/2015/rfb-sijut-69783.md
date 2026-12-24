@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69783/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69783/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69783"
-sha256_texto: "efb5b56b3e0c23f87c409c9c34f8f9e3f6c54cca88f0970bdc564c00809cbee1"
+sha256_texto: "12e78f9ca53a8cdd5109f69a25e71bcf602ca656baa7d44bd7f973ab5399a39b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/VCP nº 19, de 24 de novembro de 2015
@@ -27,7 +27,16 @@ Art. 1~~º~~ Incluídas, no Registro de Ajudantes de Despachantes Aduaneiros, as
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ERIC  				RODRIGO CHINAGLIA   				</p>  			</td>  			<td>  				<p>295.157.458-45</p>  			</td>  			<td>  				<p>10831.724177/2015-61</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ISAQUE  				CAMPOS   				</p>  			</td>  			<td>  				<p>435.179.168-38</p>  			</td>  			<td>  				<p>10831.724173/2015-82</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>LUIS  				AUGUSTO FERNANDES</p>  			</td>  			<td>  				<p>304.907.188-50</p>  			</td>  			<td>  				<p>10831.724028/2015-00</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>NEODIRLEY  				CORREIA</p>  			</td>  			<td>  				<p>354.824.578-18</p>  			</td>  			<td>  				<p>10831.723826/2015-14</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>REGINALDO  				APARECIDO DE ALMEIDA</p>  			</td>  			<td>  				<p>359.951.028-85</p>  			</td>  			<td>  				<p>10831.724029/2015-46</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>RENATA  				ASMEGAS BILLO</p>  			</td>  			<td>  				<p>414.485.328-41</p>  			</td>  			<td>  				<p>10831.724426/2015-18</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ROBSON  				LUIS CAMARGO</p>  			</td>  			<td>  				<p>356.502.758-40</p>  			</td>  			<td>  				<p>10831.723795/2015-93</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>VIVIANE  				MARIA FRENEDA VALEZIN</p>  			</td>  			<td>  				<p>286.245.868-60</p>  			</td>  			<td>  				<p>10831.724429/2015-51</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ERIC RODRIGO CHINAGLIA | 295.157.458-45 | 10831.724177/2015-61 |
+| ISAQUE CAMPOS | 435.179.168-38 | 10831.724173/2015-82 |
+| LUIS AUGUSTO FERNANDES | 304.907.188-50 | 10831.724028/2015-00 |
+| NEODIRLEY CORREIA | 354.824.578-18 | 10831.723826/2015-14 |
+| REGINALDO APARECIDO DE ALMEIDA | 359.951.028-85 | 10831.724029/2015-46 |
+| RENATA ASMEGAS BILLO | 414.485.328-41 | 10831.724426/2015-18 |
+| ROBSON LUIS CAMARGO | 356.502.758-40 | 10831.723795/2015-93 |
+| VIVIANE MARIA FRENEDA VALEZIN | 286.245.868-60 | 10831.724429/2015-51 |
 
 Art. 2~~º~~ Este ato entrará em vigor na data de sua publicação no Diário Oficial da União. Os profissionais ora nomeados deverão realizar os procedimentos de inclusão no sistema informatizado de que trata a Instrução Normativa RFB 1.273/2012, publicada no DOU de 08/06/2012.
 

@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.145141/2023-86</p></td>      <td rowspan="1" colspan="1"><p>XXX.110.892-XX</p></td>      <td rowspan="1" colspan="1"><p>ANA LUCIA CAPICHE DE ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>3305792</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>ITABORAÍ</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.145141/2023-86 | XXX.110.892-XX | ANA LUCIA CAPICHE DE ANDRADE | 3305792 | RJ | ITABORAÍ | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.145141/2023-86</p></td>      <td rowspan="1" colspan="1"><p>XXX.110.892-XX</p></td>      <td rowspan="1" colspan="1"><p>ANA LUCIA CAPICHE DE ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>1105678</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>CHUPINGUAIA</p></td>      <td rowspan="1" colspan="1"><p>24/07/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.145141/2023-86 | XXX.110.892-XX | ANA LUCIA CAPICHE DE ANDRADE | 1105678 | RO | CHUPINGUAIA | 24/07/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

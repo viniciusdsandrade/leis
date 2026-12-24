@@ -107,8 +107,28 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Italo Tadeu de Carvalho Freitas Filho.</p></td><td><p>CPF: 712.196.924-68.</p></td></tr><tr><td><p>Representante legal: Clarissa Della Nina Sadock Accorsi.</p></td><td><p>CPF: 070.425.117-51.</p></td></tr><tr><td><p>Responsável técnico: Flávio Bagnara Júnior.</p></td><td><p>CPF: 029.411.819-54.</p></td></tr><tr><td><p>Contador: Paulo José da Silva.</p></td><td><p>CPF: 010.716.528-77.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>61.650.660,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>18.830.700,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>6.691.650,00.</p></td></tr><tr><td><p><strong>Total (1)</strong></p></td><td><p><strong>87.173.010,00.</strong></p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>55.948.500,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>18.152.500,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>6.125.850,00.</p></td></tr><tr><td><p><strong>Total (2)</strong></p></td><td><p><strong>80.226.850,00.</strong></p></td></tr><tr><td><p>Período de execução do projeto: De 1º de junho de 2018 a 1º de janeiro de 2021.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Italo Tadeu de Carvalho Freitas Filho. | CPF: 712.196.924-68. |
+| Representante legal: Clarissa Della Nina Sadock Accorsi. | CPF: 070.425.117-51. |
+| Responsável técnico: Flávio Bagnara Júnior. | CPF: 029.411.819-54. |
+| Contador: Paulo José da Silva. | CPF: 010.716.528-77. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 61.650.660,00. |
+| Serviços | 18.830.700,00. |
+| Outros | 6.691.650,00. |
+| **Total (1)** | **87.173.010,00.** |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 55.948.500,00. |
+| Serviços | 18.152.500,00. |
+| Outros | 6.125.850,00. |
+| **Total (2)** | **80.226.850,00.** |
+| Período de execução do projeto: De 1º de junho de 2018 a 1º de janeiro de 2021. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>AES Tietê Energia S.A.</p></td><td><p>CNPJ</p><p>04.128.563/0001-10.</p></td><td><p>Participação</p><p>100,00%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>AES Tietê Energia S.A. | CNPJ<br>04.128.563/0001-10. | Participação<br>100,00% |

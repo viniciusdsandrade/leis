@@ -27,7 +27,13 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Estado de Fazenda do R
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Unidade Federada: RIO DE JANEIRO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>04.001.949/0001-67</p></td>      <td rowspan="1" colspan="1"><p>79.515.949</p></td>      <td rowspan="1" colspan="1"><p>PRO-OCEANO SERVIÇO OCEANOGRÁFICO E AMBIENTAL LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>07.925.741/0001-22</p></td>      <td rowspan="1" colspan="1"><p>87.200.825</p></td>      <td rowspan="1" colspan="1"><p>DOFCON NAVEGAÇÃO LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>7</td><td>RJ</td><td>04.001.949/0001-67</td><td>79.515.949</td><td>PRO-OCEANO SERVIÇO OCEANOGRÁFICO E AMBIENTAL LTDA.</td></tr>
+<tr><td>8</td><td>RJ</td><td>07.925.741/0001-22</td><td>87.200.825</td><td>DOFCON NAVEGAÇÃO LTDA.</td></tr>
+</table>
 
 ".
 

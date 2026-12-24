@@ -33,8 +33,17 @@ MARCELO TERRA CAMARGO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>138105</p></td><td><p>Os Pincéis de Fang</p></td><td><p>Infra Consult Desenvolvimento de Mercados S/S Ltda.</p></td><td><p>50 sumiês do renomado artista plástico Chen Kong FANG.</p></td><td><p>139.740,00</p></td></tr><tr><td><p>148411</p></td><td><p>1º TANZ Festival De Dança</p></td><td><p>Domingos Savio De Medeiros Costa - ME</p></td><td><p>Festival competitivo de dança no Teatro Municipal de Parnamirim/RN.</p></td><td><p>110.000,00</p></td></tr><tr><td><p>154507</p></td><td><p>5º Salão Nac. de Cerâmica e 1º Simpósio Internacional de Cerâmica</p></td><td><p>Sociedade Amigos de Alfredo Andersen</p></td><td><p>Realizar o 5° Salão Nacional de Cerâmica e o 1o Simpósio Internacional de Cerâmica.</p></td><td><p>227.500,00</p></td></tr><tr><td><p>132698</p></td><td><p>Festitalia: 20 Anos de amor pela Cultura Italiana</p></td><td><p>Rolf Geske</p></td><td><p>Realizar a escrita de livro comemorativo sobre os 20 anos da Festitália de Blumenau.</p></td><td><p>32.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 138105 | Os Pincéis de Fang | Infra Consult Desenvolvimento de Mercados S/S Ltda. | 50 sumiês do renomado artista plástico Chen Kong FANG. | 139.740,00 |
+| 148411 | 1º TANZ Festival De Dança | Domingos Savio De Medeiros Costa - ME | Festival competitivo de dança no Teatro Municipal de Parnamirim/RN. | 110.000,00 |
+| 154507 | 5º Salão Nac. de Cerâmica e 1º Simpósio Internacional de Cerâmica | Sociedade Amigos de Alfredo Andersen | Realizar o 5° Salão Nacional de Cerâmica e o 1o Simpósio Internacional de Cerâmica. | 227.500,00 |
+| 132698 | Festitalia: 20 Anos de amor pela Cultura Italiana | Rolf Geske | Realizar a escrita de livro comemorativo sobre os 20 anos da Festitália de Blumenau. | 32.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td><td><p>VALOR A SER RESTITUÍDO AO FNC (R$)</p></td></tr><tr><td><p>152238</p></td><td><p>Festa dos Povos - S. Miguel Paulista</p></td><td><p>Associação Beneficente Educacional Jovens do Brasil</p></td><td><p>Festa popular comemorativa aos 393 anos do bairro de São Miguel Paulista.</p></td><td><p>122.848,00</p></td><td><p>735,00</p></td></tr><tr><td><p>149527</p></td><td><p>Concertos Para Juventude</p></td><td><p>Associação Pró Música De Porto Alegre</p></td><td><p>12 concertos no Theatro São Pedro para alunos de 1º grau.</p></td><td><p>250.000,00</p></td><td><p>66.931,34</p></td></tr><tr><td><p>140695</p></td><td><p>Messias</p></td><td><p>Gisele Santos Ribeiro Novaes Pereira</p></td><td><p>Apresentar o oratório "Messias" de G. F. Händel pela orquestra UEM.</p></td><td><p>64.800,00</p></td><td><p>1.329,32</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO | VALOR A SER RESTITUÍDO AO FNC (R$) |
+| --- | --- | --- | --- | --- | --- |
+| 152238 | Festa dos Povos - S. Miguel Paulista | Associação Beneficente Educacional Jovens do Brasil | Festa popular comemorativa aos 393 anos do bairro de São Miguel Paulista. | 122.848,00 | 735,00 |
+| 149527 | Concertos Para Juventude | Associação Pró Música De Porto Alegre | 12 concertos no Theatro São Pedro para alunos de 1º grau. | 250.000,00 | 66.931,34 |
+| 140695 | Messias | Gisele Santos Ribeiro Novaes Pereira | Apresentar o oratório "Messias" de G. F. Händel pela orquestra UEM. | 64.800,00 | 1.329,32 |

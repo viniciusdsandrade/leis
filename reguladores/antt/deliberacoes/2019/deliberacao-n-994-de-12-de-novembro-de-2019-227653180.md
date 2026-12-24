@@ -41,4 +41,8 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>ERA TRANSPORTE TURISMO EIRELI</p></td><td><p>19.167.513/0001-10</p></td><td><p>138</p></td><td><p>50500.393566/2019-20</p></td></tr><tr><td><p>PLANALTO TRANSPORTADORA TURÍSTICA LTDA</p></td><td><p>03.590.924/0001-83</p></td><td><p>175</p></td><td><p>50500.393567/2019-74</p></td></tr><tr><td><p>VIAÇÃO GRACIOSA LTDA</p></td><td><p>78.132.636/0001-84</p></td><td><p>0289</p></td><td><p>50500.393568/2019-19</p></td></tr></table>
+| Razão Social | CNPJ | TAR | PROCESSO |
+| --- | --- | --- | --- |
+| ERA TRANSPORTE TURISMO EIRELI | 19.167.513/0001-10 | 138 | 50500.393566/2019-20 |
+| PLANALTO TRANSPORTADORA TURÍSTICA LTDA | 03.590.924/0001-83 | 175 | 50500.393567/2019-74 |
+| VIAÇÃO GRACIOSA LTDA | 78.132.636/0001-84 | 0289 | 50500.393568/2019-19 |

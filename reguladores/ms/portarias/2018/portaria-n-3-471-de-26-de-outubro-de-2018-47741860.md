@@ -33,7 +33,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir descrito, como Centro Especializado em Reabilitação (CER III), conforme a Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Código e Descrição das Habilitações</p></td><td><p>Código e Descrição dos Incentivos</p></td><td><p>Custeio anual</p></td><td><p>Custeio mensal</p></td><td><p>CNPJ do Fundo de Saúde</p></td></tr><tr><td><p>MG</p></td><td><p>Nova Lima</p></td><td><p>32313</p></td><td><p>FAENOL</p></td><td><p>2115913</p></td><td><p>Estadual</p></td><td><p>22.08 - Física</p><p>22.09 - Intelectual</p><p>22.10 - Auditiva</p></td><td><p>82.24 CER III</p></td><td><p>R$ 2.400.000,00</p></td><td><p>R$ 200.000,00</p></td><td><p>03.133.408/0001-20</p></td></tr></table>
+| UF | Município | Número da Proposta SAIPS | Estabelecimento | CNES | Gestão | Código e Descrição das Habilitações | Código e Descrição dos Incentivos | Custeio anual | Custeio mensal | CNPJ do Fundo de Saúde |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Nova Lima | 32313 | FAENOL | 2115913 | Estadual | 22.08 - Física<br>22.09 - Intelectual<br>22.10 - Auditiva | 82.24 CER III | R$ 2.400.000,00 | R$ 200.000,00 | 03.133.408/0001-20 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 2.400.000,00 (dois milhões e quatrocentos mil reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de Minas Gerais.
 

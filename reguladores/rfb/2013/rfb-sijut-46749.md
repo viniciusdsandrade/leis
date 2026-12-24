@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46749/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46749/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46749"
-sha256_texto: "335bd29d22f5411775758dd1ef427eb5318823f788777930f75a7c8db7d08b8c"
+sha256_texto: "e276c2695260fc30b5a3dd9014c945e31f5f92432924583102de5f5770c69cda"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 216, de 8 de outubro de 2013
@@ -39,4 +39,8 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO</p>    <p>Letra (Nº recibo)</p>    </td>    <td><p> </p></td>   </tr>   <tr>    <td>    <p>11.026.454/0001-58</p>    </td>    <td>    <p>LAND’S</p>    </td>    <td>    <p>1000</p>    </td>    <td>    <p>2208.60.00</p>    </td>    <td>    <p>P</p>    </td>    <td colspan="2">    <p>05980843742907</p>    </td>   </tr>      <tr>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>    <td></td>   </tr>     </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO<br>Letra (Nº recibo)</td><td></td></tr>
+<tr><td>11.026.454/0001-58</td><td>LAND’S</td><td>1000</td><td>2208.60.00</td><td>P</td><td colspan="2">05980843742907</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

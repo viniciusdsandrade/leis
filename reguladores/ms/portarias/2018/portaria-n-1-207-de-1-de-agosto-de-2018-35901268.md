@@ -29,7 +29,12 @@ Considerando o Ofício nº 79 de 11 de julho de 2018, e a Deliberação nº 67, 
 
 **Art. 1º** Fica remanejado recurso do limite financeiro anual do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação- FAEC, destinado ao custeio da Nefrologia, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Município/Estado</p></td><td><p>Valor alterado anual (R$)</p></td></tr><tr><td><p>350000</p></td><td><p>Gestão Estadual</p></td><td><p>(90.885,60)</p></td></tr><tr><td><p>350190</p></td><td><p>Amparo</p></td><td><p>90.885,60</p></td></tr><tr><td><p>355030</p></td><td><p>São Paulo</p></td><td><p>(30.295,20)</p></td></tr><tr><td><p>352240</p></td><td><p>Itapeva</p></td><td><p>30.295,20</p></td></tr></table>
+| Código | Município/Estado | Valor alterado anual (R$) |
+| --- | --- | --- |
+| 350000 | Gestão Estadual | (90.885,60) |
+| 350190 | Amparo | 90.885,60 |
+| 355030 | São Paulo | (30.295,20) |
+| 352240 | Itapeva | 30.295,20 |
 
 **Art. 2º** O remanejamento não acarretará impacto financeiro para o Ministério da Saúde.
 

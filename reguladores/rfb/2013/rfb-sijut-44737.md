@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44737/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44737/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44737"
-sha256_texto: "7c3dd15dd3d0e277493b334db9192e5fd65af1dfc50aed4838173182e6041816"
+sha256_texto: "39633499ed049a18f80827ada60ed2d93c74d0c0156c940e26d19b4b1838f44b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 29, de 9 de agosto de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE SUBSTITUTO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO 
 
 Com fundamento nos §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, fica(m) inscrito(a)(s) no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, o(a)(s) peticionário(a)(s) abaixo identificado(a)(s):
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF (REGISTRO) </p>    </td>    <td>    <p>N.º DO PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>VANESSA LITAIFF CAUPER NONATO </p>    </td>    <td>    <p>806.543.472-04 </p>    </td>    <td>    <p>12266.722675/2013-02 </p>    </td>   </tr>  </table>
+| NOME | CPF (REGISTRO) | N.º DO PROCESSO |
+| --- | --- | --- |
+| VANESSA LITAIFF CAUPER NONATO | 806.543.472-04 | 12266.722675/2013-02 |
 
 Este(s) ato(s) entra(m) em vigor na data de sua publicação no Diário Oficial da União.
 

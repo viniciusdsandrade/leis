@@ -31,4 +31,9 @@ Maximiliano Salvadori Martinhão
 
 ANEXO I - RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>CEREJEIRAS</p></td>      <td rowspan="1" colspan="1"><p>30 (trinta)</p></td>      <td rowspan="1" colspan="1"><p>Secundário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R08133</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>NOVA BRASILÂNDIA D'OESTE</p></td>      <td rowspan="1" colspan="1"><p>30 (trinta)</p></td>      <td rowspan="1" colspan="1"><p>Secundário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R08137</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>PIMENTA BUENO</p></td>      <td rowspan="1" colspan="1"><p>30 (trinta)</p></td>      <td rowspan="1" colspan="1"><p>Secundário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R08140</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>PRESIDENTE MÉDICI</p></td>      <td rowspan="1" colspan="1"><p>30 (trinta)</p></td>      <td rowspan="1" colspan="1"><p>Secundário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R08138</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| RO | CEREJEIRAS | 30 (trinta) | Secundário | SEQ-R08133 |
+| RO | NOVA BRASILÂNDIA D'OESTE | 30 (trinta) | Secundário | SEQ-R08137 |
+| RO | PIMENTA BUENO | 30 (trinta) | Secundário | SEQ-R08140 |
+| RO | PRESIDENTE MÉDICI | 30 (trinta) | Secundário | SEQ-R08138 |

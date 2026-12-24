@@ -27,4 +27,32 @@ WALLACE MOREIRA BASTOS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RELAÇÃO NOMINAL</p></td></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO / FUNÇÃO</p></td><td><p>CÓDIGO DAS/FCPE/FG</p></td><td><p>OCUPANTE</p></td></tr><tr><td><p>COORDENAÇÃO REGIONAL JOÃO PESSOA</p></td><td><p>COORDENADOR REGIONAL</p></td><td><p>DAS 101.3</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>CHEFE DA DIVISÃO TÉCNICA</p></td><td><p>DAS 101.2</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>CHEFE DE SERVIÇO DE APOIO ADMINISTRATIVO</p></td><td><p>FCPE 101.1</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>CHEFE DO SERVIÇO DE PLANEJAMENTO E ORÇAMENTO</p></td><td><p>FCPE 101.1</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>CHEFE DO SERVIÇO DE GESTÃO AMBIENTAL E TERRITORIAL</p></td><td><p>FCPE 101.1</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>CHEFE DO SERVIÇO DE PROMOÇÃO DOS DIREITOS SOCIAIS E CIDADANIA</p></td><td><p>FCPE 101.1</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>CHEFE DO NÚCLEO DE GESTÃO DE PESSOAL</p></td><td><p>FG-3</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>ASSISTENTE III</p></td><td><p>FG-3</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>ASSISTENTE III</p></td><td><p>FG-3</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>ASSISTENTE III</p></td><td><p>FG-3</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>ASSISTENTE III</p></td><td><p>FG-3</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>ASSISTENTE III</p></td><td><p>FG-3</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>ASSISTENTE III</p></td><td><p>FG-3</p></td><td><p>VAGO</p></td></tr><tr><td><p>COORDENAÇÃO REGIONAL GUARAPUAVA</p></td><td><p>COORDENADOR REGIONAL</p></td><td><p>DAS 101.3</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>CHEFE DA DIVISÃO TÉCNICA</p></td><td><p>DAS 101.2</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>CHEFE DE SERVIÇO DE APOIO ADMINISTRATIVO</p></td><td><p>FCPE 101.1</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>CHEFE DO SERVIÇO DE PLANEJAMENTO E ORÇAMENTO</p></td><td><p>FCPE 101.1</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>CHEFE DO SERVIÇO DE GESTÃO AMBIENTAL E TERRITORIAL</p></td><td><p>FCPE 101.1</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>CHEFE DO SERVIÇO DE PROMOÇÃO DOS DIREITOS SOCIAIS E CIDADANIA</p></td><td><p>FCPE 101.1</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>CHEFE DO NÚCLEO DE GESTÃO DE PESSOAL</p></td><td><p>FG-3</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>ASSISTENTE III</p></td><td><p>FG-3</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>ASSISTENTE III</p></td><td><p>FG-3</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>ASSISTENTE III</p></td><td><p>FG-3</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>ASSISTENTE III</p></td><td><p>FG-3</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>ASSISTENTE III</p></td><td><p>FG-3</p></td><td><p>VAGO</p></td></tr><tr><td></td><td><p>ASSISTENTE III</p></td><td><p>FG-3</p></td><td><p>VAGO</p></td></tr></table>
+| RELAÇÃO NOMINAL |  |  |  |
+| --- | --- | --- | --- |
+| UNIDADE | CARGO / FUNÇÃO | CÓDIGO DAS/FCPE/FG | OCUPANTE |
+| COORDENAÇÃO REGIONAL JOÃO PESSOA | COORDENADOR REGIONAL | DAS 101.3 | VAGO |
+|  | CHEFE DA DIVISÃO TÉCNICA | DAS 101.2 | VAGO |
+|  | CHEFE DE SERVIÇO DE APOIO ADMINISTRATIVO | FCPE 101.1 | VAGO |
+|  | CHEFE DO SERVIÇO DE PLANEJAMENTO E ORÇAMENTO | FCPE 101.1 | VAGO |
+|  | CHEFE DO SERVIÇO DE GESTÃO AMBIENTAL E TERRITORIAL | FCPE 101.1 | VAGO |
+|  | CHEFE DO SERVIÇO DE PROMOÇÃO DOS DIREITOS SOCIAIS E CIDADANIA | FCPE 101.1 | VAGO |
+|  | CHEFE DO NÚCLEO DE GESTÃO DE PESSOAL | FG-3 | VAGO |
+|  | ASSISTENTE III | FG-3 | VAGO |
+|  | ASSISTENTE III | FG-3 | VAGO |
+|  | ASSISTENTE III | FG-3 | VAGO |
+|  | ASSISTENTE III | FG-3 | VAGO |
+|  | ASSISTENTE III | FG-3 | VAGO |
+|  | ASSISTENTE III | FG-3 | VAGO |
+| COORDENAÇÃO REGIONAL GUARAPUAVA | COORDENADOR REGIONAL | DAS 101.3 | VAGO |
+|  | CHEFE DA DIVISÃO TÉCNICA | DAS 101.2 | VAGO |
+|  | CHEFE DE SERVIÇO DE APOIO ADMINISTRATIVO | FCPE 101.1 | VAGO |
+|  | CHEFE DO SERVIÇO DE PLANEJAMENTO E ORÇAMENTO | FCPE 101.1 | VAGO |
+|  | CHEFE DO SERVIÇO DE GESTÃO AMBIENTAL E TERRITORIAL | FCPE 101.1 | VAGO |
+|  | CHEFE DO SERVIÇO DE PROMOÇÃO DOS DIREITOS SOCIAIS E CIDADANIA | FCPE 101.1 | VAGO |
+|  | CHEFE DO NÚCLEO DE GESTÃO DE PESSOAL | FG-3 | VAGO |
+|  | ASSISTENTE III | FG-3 | VAGO |
+|  | ASSISTENTE III | FG-3 | VAGO |
+|  | ASSISTENTE III | FG-3 | VAGO |
+|  | ASSISTENTE III | FG-3 | VAGO |
+|  | ASSISTENTE III | FG-3 | VAGO |
+|  | ASSISTENTE III | FG-3 | VAGO |

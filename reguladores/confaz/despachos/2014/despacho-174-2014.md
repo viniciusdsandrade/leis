@@ -23,6 +23,9 @@ baixado_em: 2026-11-28
 
 Nº 174 - O Secretário-Executivo doConselho Nacional de Política Fazendária - CONFAZ , no uso das atribuições que lhe são conferidas pelo inciso IX, do art.5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna públicoque estão habilitadas a exercer a atividade de distribuição e revenda deequipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>           <strong>       DENOMINAÇÃO       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       CNPJ       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       ENDEREÇO       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           </p><p>              </p>             <p>           INFORMATICA PIRINEUS LTDA.             ME            </p><p></p>            </td>   <td>    <p>           10.410.489/0001-23      </p><p></p>            </td>   <td>               AV. PREFEITO SIZENANDO JAIME, Nº26,             CENTRO,            PIRENÓPOLIS                          – GOIÁS      <p></p>                        CEP: 72.980-000      <p></p>            </td>  </tr><tr><td>    <p>           </p><p>              </p>             <p>           WORLD CONNECT SERVIÇOS DE TELECOMUNICAÇÕES LTDA ME      </p><p></p>             <p>           </p><p>              </p>            </td>   <td>    <p>           08.769.257/0001-14      </p><p></p>            </td>   <td>               <p>              </p>                        RUA CARLOS GOMES, Nº 246 – JUAZEIRO DO NORTE –             CE            <p></p>                        CEP: 63.010-234      <p></p>            </td>  </tr></table>
+| **DENOMINAÇÃO** | **CNPJ** | **ENDEREÇO** |
+| --- | --- | --- |
+| INFORMATICA PIRINEUS LTDA. ME | 10.410.489/0001-23 | AV. PREFEITO SIZENANDO JAIME, Nº26, CENTRO, PIRENÓPOLIS – GOIÁS<br>CEP: 72.980-000 |
+| WORLD CONNECT SERVIÇOS DE TELECOMUNICAÇÕES LTDA ME | 08.769.257/0001-14 | RUA CARLOS GOMES, Nº 246 – JUAZEIRO DO NORTE – CE<br>CEP: 63.010-234 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

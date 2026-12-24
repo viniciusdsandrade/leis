@@ -33,7 +33,7 @@ A MINISTRA DE ESTADO DA INDÚSTRIA, COMÉRCIO EXTERIOR E SERVIÇOS, SUBSTITUTA, 
 
 **Art. 3º** Os valores a serem pagos a título da GDAIE serão calculados multiplicando-se o somatório dos pontos auferidos nas avaliações de desempenho individual e institucional pelo valor do ponto constante no Anexo III da Lei nº 11.539, de 2007, de acordo com o respectivo cargo, classe e padrão, conforme fórmula a seguir:
 
-<table><tr></tr><tr><td><p>(nº de pontos da avaliação individual+ nº de pontos da avaliação institucional) X (valor do ponto Anexo III da Lei nº 11.539, de 2007).</p></td></tr></table>
+(nº de pontos da avaliação individual+ nº de pontos da avaliação institucional) X (valor do ponto Anexo III da Lei nº 11.539, de 2007).
 
 **Parágrafo único.** A GDAIE será paga observado o limite máximo de 100 (cem) pontos e o mínimo de 30 (trinta) pontos por servidor e terá a seguinte distribuição:
 
@@ -77,7 +77,16 @@ II - metas intermediárias: referentes ao desempenho das equipes de trabalho, el
 
 **Art. 11.** Para o cálculo dos efeitos financeiros da GDAIE, o resultado da avaliação institucional será correlacionado com as faixas definidas abaixo:
 
-<table><tr></tr><tr><td><p>Pontuação da Avaliação Institucional</p></td><td><p>Pontos para atribuição da GDAIE</p></td></tr><tr><td><p>&gt; 90 até 100</p></td><td><p>80</p></td></tr><tr><td><p>&gt; 80 até 90</p></td><td><p>72</p></td></tr><tr><td><p>&gt; 70 até 80</p></td><td><p>64</p></td></tr><tr><td><p>&gt; 60 até 70</p></td><td><p>56</p></td></tr><tr><td><p>&gt; 50 até 60</p></td><td><p>48</p></td></tr><tr><td><p>&gt; 40 até 50</p></td><td><p>40</p></td></tr><tr><td><p>&gt; 30 até 40</p></td><td><p>32</p></td></tr><tr><td><p>Até 30</p></td><td><p>24</p></td></tr></table>
+| Pontuação da Avaliação Institucional | Pontos para atribuição da GDAIE |
+| --- | --- |
+| &gt; 90 até 100 | 80 |
+| &gt; 80 até 90 | 72 |
+| &gt; 70 até 80 | 64 |
+| &gt; 60 até 70 | 56 |
+| &gt; 50 até 60 | 48 |
+| &gt; 40 até 50 | 40 |
+| &gt; 30 até 40 | 32 |
+| Até 30 | 24 |
 
 #### CAPÍTULO IV — DA AVALIAÇÃO DE DESEMPENHO INDIVIDUAL
 
@@ -95,7 +104,12 @@ V - cumprimento das normas de procedimento e de conduta, mensurado a partir do c
 
 **Parágrafo único.** A cada um dos fatores de avaliação estabelecidos neste artigo, será atribuída uma nota conforme a seguinte tabela:
 
-<table><tr></tr><tr><td><p>Conceito</p></td><td><p>Nota</p></td></tr><tr><td><p>Insuficiente</p></td><td><p>1</p></td></tr><tr><td><p>Regular</p></td><td><p>2</p></td></tr><tr><td><p>Bom</p></td><td><p>3</p></td></tr><tr><td><p>Excelente</p></td><td><p>4</p></td></tr></table>
+| Conceito | Nota |
+| --- | --- |
+| Insuficiente | 1 |
+| Regular | 2 |
+| Bom | 3 |
+| Excelente | 4 |
 
 **Art. 13.** Para cada um dos fatores citados no art. 12 desta Portaria será atribuída uma nota entre 1 (um) a 4 (quatro).
 
@@ -103,7 +117,11 @@ V - cumprimento das normas de procedimento e de conduta, mensurado a partir do c
 
 **Art. 14.** Ao resultado de que trata o art. 13 desta Portaria, será realizada a correlação estabelecida pela tabela abaixo, para indicar a pontuação final do avaliado nos fatores de desempenho:
 
-<table><tr></tr><tr><td><p>Notas atribuídas aos Fatores de Desempenho</p></td><td><p>Pontos para atribuição da GDAIE</p></td></tr><tr><td><p>De 3,0 a 4,0</p></td><td><p>20</p></td></tr><tr><td><p>De 2,0 a 3,0</p></td><td><p>15</p></td></tr><tr><td><p>De 1,0 a 2,0</p></td><td><p>5</p></td></tr></table>
+| Notas atribuídas aos Fatores de Desempenho | Pontos para atribuição da GDAIE |
+| --- | --- |
+| De 3,0 a 4,0 | 20 |
+| De 2,0 a 3,0 | 15 |
+| De 1,0 a 2,0 | 5 |
 
 **Art. 15.** A avaliação de desempenho individual do servidor será realizada pela sua chefia imediata.
 
@@ -139,7 +157,16 @@ YANA DUMARESQ SOBRAL ALVES
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RELATÓRIO DE DESEMPENHO INDIVIDUAL</p></td></tr><tr><td><p>GRATIFICAÇÃO DE DESEMPENHO DE ATIVIDADE DE INFRAESTRUTURAGDAIE</p></td></tr><tr><td><p></p></td></tr><tr><td><p>Ciclo de Avaliação: / / a / /</p></td><td><p></p></td></tr><tr><td><p>Unidade de Avaliação</p></td><td><p>Sigla da Unidade de Avaliação</p></td></tr><tr><td><p>Nome completo do servidor</p></td><td><p>Matrícula SIAPE</p></td></tr><tr><td><p>Cargo Efetivo</p></td><td><p>Função</p></td></tr><tr><td><p>Unidade de exercício</p></td><td><p>Endereço Eletrônico (e-mail)</p></td></tr><tr><td><p>Nome da chefia imediata</p></td><td><p>Matrícula SIAPE</p></td></tr><tr><td><p>Endereço eletrônico (e-mail)</p></td><td><p>Telefone com DDD</p></td></tr></table>
+| RELATÓRIO DE DESEMPENHO INDIVIDUAL |  |
+| --- | --- |
+| GRATIFICAÇÃO DE DESEMPENHO DE ATIVIDADE DE INFRAESTRUTURAGDAIE |  |
+| Ciclo de Avaliação: / / a / / |  |
+| Unidade de Avaliação | Sigla da Unidade de Avaliação |
+| Nome completo do servidor | Matrícula SIAPE |
+| Cargo Efetivo | Função |
+| Unidade de exercício | Endereço Eletrônico (e-mail) |
+| Nome da chefia imediata | Matrícula SIAPE |
+| Endereço eletrônico (e-mail) | Telefone com DDD |
 
 INSTRUÇÕES:
 
@@ -153,6 +180,48 @@ Após a consolidação dos resultados, de acordo com o percentual previsto, deve
 
 Os envolvidos no processo devem se responsabilizar pelo cumprimento dos prazos determinados no cronograma e pelo acompanhamento da evolução do processo.
 
-<table><tr></tr><tr><td><p>ATRIBUA A PONTUAÇÃO DE 1 (INSUFICIENTE), 2 (REGULAR), 3 (BOM), A 4 (EXCELENTE) PARA CADA UM DOS FATORES</p></td><td><p>AUTOAVALIAÇÃO</p></td><td><p>AVALIAÇÃO DA CHEFIA IMEDIATA</p></td></tr><tr><td><p>1. Indicador: Desenvolvimento</p></td></tr><tr><td><p>1.1 Fator Capacidade Técnica</p></td></tr><tr><td><p>Capacidade para absorver informações, domínio das ferramentas e dos processos de trabalho. Apresenta habilidades necessárias ao desempenho das atribuições do cargo. Aplica os conhecimentos adquiridos nas tarefas sob sua responsabilidade.</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1.2 Fator Trabalho em Equipe</p></td></tr><tr><td><p>Capacidade de interação e cooperação com os membros da Unidade de trabalho, contribuindo para o crescimento profissional da equipe. Possui flexibilidade diante de críticas e respeita a diversidade de conhecimentos, valores e talentos dos demais servidores.</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1.3 Fator Comprometimento com o Trabalho</p></td></tr><tr><td><p>Capacidade de atuar de forma interessada e responsável, cumprindo suas atribuições com zelo e dentro dos prazos determinados.</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1.4 Fator Cumprimento das Normas de Procedimento e de Conduta</p></td></tr><tr><td><p>Capacidade de trabalhar com pontualidade, disciplina e responsabilidade. Cumpre normas legais, instruções e regulamentos. Age demonstrando respeito, integridade, senso de justiça, ética e impessoalidade.</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>MÉDIA DOS FATORES ((1.1) + (1.2) + (1.3) + (1.4)) ÷ 4)</p></td><td><p>(A) =</p></td><td><p>(B) =</p></td></tr><tr><td><p>2. Indicador: Produtividade no Trabalho</p></td></tr><tr><td><p>2.1 Cumprimento das Metas Individuais pactuadas no Plano de Trabalho</p></td></tr><tr><td><p>APURAÇÃO DO RESULTADO DA AVALIAÇÃO DO PLANO DE TRABALHO (%)</p></td><td><p></p></td></tr></table>
+| ATRIBUA A PONTUAÇÃO DE 1 (INSUFICIENTE), 2 (REGULAR), 3 (BOM), A 4 (EXCELENTE) PARA CADA UM DOS FATORES | AUTOAVALIAÇÃO | AVALIAÇÃO DA CHEFIA IMEDIATA |
+| --- | --- | --- |
+| 1. Indicador: Desenvolvimento |  |  |
+| 1.1 Fator Capacidade Técnica |  |  |
+| Capacidade para absorver informações, domínio das ferramentas e dos processos de trabalho. Apresenta habilidades necessárias ao desempenho das atribuições do cargo. Aplica os conhecimentos adquiridos nas tarefas sob sua responsabilidade. |  |  |
+| 1.2 Fator Trabalho em Equipe |  |  |
+| Capacidade de interação e cooperação com os membros da Unidade de trabalho, contribuindo para o crescimento profissional da equipe. Possui flexibilidade diante de críticas e respeita a diversidade de conhecimentos, valores e talentos dos demais servidores. |  |  |
+| 1.3 Fator Comprometimento com o Trabalho |  |  |
+| Capacidade de atuar de forma interessada e responsável, cumprindo suas atribuições com zelo e dentro dos prazos determinados. |  |  |
+| 1.4 Fator Cumprimento das Normas de Procedimento e de Conduta |  |  |
+| Capacidade de trabalhar com pontualidade, disciplina e responsabilidade. Cumpre normas legais, instruções e regulamentos. Age demonstrando respeito, integridade, senso de justiça, ética e impessoalidade. |  |  |
+| MÉDIA DOS FATORES ((1.1) + (1.2) + (1.3) + (1.4)) ÷ 4) | (A) = | (B) = |
+| 2. Indicador: Produtividade no Trabalho |  |  |
+| 2.1 Cumprimento das Metas Individuais pactuadas no Plano de Trabalho |  |  |
+| APURAÇÃO DO RESULTADO DA AVALIAÇÃO DO PLANO DE TRABALHO (%) |  |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p>Tabela 1 - Correlação do Plano de Trabalho</p></td></tr><tr><td></td><td><p>Percentual Atingido</p></td><td><p>Pontuação (C)</p></td></tr><tr><td></td><td><p>De 75 a 100%</p></td><td><p>4</p></td></tr><tr><td></td><td><p>De 50 a 74%</p></td><td><p>3</p></td></tr><tr><td></td><td><p>De 25 a 49%</p></td><td><p>2</p></td></tr><tr><td></td><td><p>De 0 a 24%</p></td><td><p>1</p></td></tr><tr><td></td><td><p></p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>ATRIBUA A PONTUAÇÃO, CONFORME TABELA 1</p></td><td><p>AVALIAÇÃO DA CHEFIA IMEDIATA¹</p></td></tr><tr><td><p>Mensurada a partir do cumprimento de prazos e das Metas Individuais pactuadas no Plano de Trabalho.</p></td><td><p>(C) =</p></td></tr><tr><td><p>¹ Conforme §§1º e 2º do art. 10 do Decreto nº 8.107, de 6 de setembro de 2013.</p></td></tr><tr><td><p></p></td></tr><tr><td><p>RESULTADO DA AVALIAÇÃO DA CHEFIA ²</p></td><td><p>(D) =</p></td></tr><tr><td><p>D = [0,4 x (b)] + [0,6 x (c)]</p></td><td></td></tr><tr><td><p>² Conforme Parágrafo único do art. 2º da Portaria nº 103, de 2014 do Ministro do Planejamento, Orçamento e Gestão.</p></td></tr><tr><td><p></p></td></tr><tr><td><p>3. Resultados</p></td></tr><tr><td><p>3.1 Consolidação da Avaliação Individual</p></td></tr><tr><td><p>PESOS DAS AVALIAÇÕES ³</p></td><td><p>CONSOLIDAÇÃO DA AVALIAÇÃO INDIVIDUAL</p></td><td><p>PONTUAÇÃO CORRESPONDENTE</p></td></tr><tr><td><p>27,50%</p></td><td><p>Autoavaliação (E) = (A) x 0,275</p></td><td><p>(E) =</p></td></tr><tr><td><p>72,50%</p></td><td><p>Avaliação da Chefia (F) = (D) x 0,725</p></td><td><p>(F) =</p></td></tr><tr><td><p>³ Conforme §4º do art. 10 do Decreto nº 8.107, de 6 de setembro de 2013.</p></td></tr><tr><td><p></p></td></tr><tr><td><p>TOTAL DE PONTOS (G) = (E) + (F)</p></td><td><p>(G) =</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Tabela 2 - Correlação de Pontos</p></td><td></td><td><p></p></td></tr><tr><td><p>Notas atribuídas</p></td><td><p>Pontos GDAIE</p></td><td><p></p></td></tr><tr><td><p>Se 3,0 menor ou igual (G) menor que 4,0</p></td><td><p>20</p></td><td></td></tr><tr><td><p>Se 2,0 menor ou igual (G) menor que 3,0</p></td><td><p>15</p></td><td><p></p></td></tr><tr><td><p>Se 1,0 menor ou igual (G) menor que 2,0</p></td><td><p>5</p></td><td><p></p></td></tr><tr><td><p>RESULTADO FINAL DA GDAIE</p></td><td><p>=</p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>4. Validação do Servidor</p><p>( ) CONCORDO com a avaliação.</p><p>( ) NÃO CONCORDO com a avaliação e solicitarei ao avaliador o acostamento deste Relatório de Desempenho Individual ao Pedido de Reconsideração, devidamente fundamentado com as razões da discordância.</p></td></tr><tr><td><p>SERVIDOR AVALIADO</p><p></p><p>Local e data:</p><p></p><p>Carimbo e assinatura:</p></td></tr><tr><td><p>AVALIADOR</p><p></p><p>Local e data:</p><p></p><p>Carimbo e assinatura:</p></td></tr></table>
+|  | Tabela 1 - Correlação do Plano de Trabalho |  |
+| --- | --- | --- |
+|  | Percentual Atingido | Pontuação (C) |
+|  | De 75 a 100% | 4 |
+|  | De 50 a 74% | 3 |
+|  | De 25 a 49% | 2 |
+|  | De 0 a 24% | 1 |
+| ATRIBUA A PONTUAÇÃO, CONFORME TABELA 1 | AVALIAÇÃO DA CHEFIA IMEDIATA¹ |  |
+| Mensurada a partir do cumprimento de prazos e das Metas Individuais pactuadas no Plano de Trabalho. | (C) = |  |
+| ¹ Conforme §§1º e 2º do art. 10 do Decreto nº 8.107, de 6 de setembro de 2013. |  |  |
+| RESULTADO DA AVALIAÇÃO DA CHEFIA ² | (D) = |  |
+| D = [0,4 x (b)] + [0,6 x (c)] |  |  |
+| ² Conforme Parágrafo único do art. 2º da Portaria nº 103, de 2014 do Ministro do Planejamento, Orçamento e Gestão. |  |  |
+| 3. Resultados |  |  |
+| 3.1 Consolidação da Avaliação Individual |  |  |
+| PESOS DAS AVALIAÇÕES ³ | CONSOLIDAÇÃO DA AVALIAÇÃO INDIVIDUAL | PONTUAÇÃO CORRESPONDENTE |
+| 27,50% | Autoavaliação (E) = (A) x 0,275 | (E) = |
+| 72,50% | Avaliação da Chefia (F) = (D) x 0,725 | (F) = |
+| ³ Conforme §4º do art. 10 do Decreto nº 8.107, de 6 de setembro de 2013. |  |  |
+| TOTAL DE PONTOS (G) = (E) + (F) | (G) = |  |
+| Tabela 2 - Correlação de Pontos |  |  |
+| Notas atribuídas | Pontos GDAIE |  |
+| Se 3,0 menor ou igual (G) menor que 4,0 | 20 |  |
+| Se 2,0 menor ou igual (G) menor que 3,0 | 15 |  |
+| Se 1,0 menor ou igual (G) menor que 2,0 | 5 |  |
+| RESULTADO FINAL DA GDAIE | = |  |
+| 4. Validação do Servidor<br>( ) CONCORDO com a avaliação.<br>( ) NÃO CONCORDO com a avaliação e solicitarei ao avaliador o acostamento deste Relatório de Desempenho Individual ao Pedido de Reconsideração, devidamente fundamentado com as razões da discordância. |  |  |
+| SERVIDOR AVALIADO<br>Local e data:<br>Carimbo e assinatura: |  |  |
+| AVALIADOR<br>Local e data:<br>Carimbo e assinatura: |  |  |

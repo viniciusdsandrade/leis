@@ -29,4 +29,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR EMANDA (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCINAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>LAGOA SANTA</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE</p></td>      <td rowspan="1" colspan="1"><p>36000615171202400</p></td>      <td rowspan="1" colspan="1"><p>2833000119600020</p></td>      <td rowspan="1" colspan="1"><p>R$ 200.000,00R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 300.000,00</p></td>      <td rowspan="1" colspan="1"><p>10.301.5119.2E89.0052</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR EMANDA (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCINAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | LAGOA SANTA | FUNDO MUNICIPAL DE SAUDE | 36000615171202400 | 2833000119600020 | R$ 200.000,00R$ 100.000,00 | R$ 300.000,00 | 10.301.5119.2E89.0052 |

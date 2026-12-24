@@ -43,8 +43,25 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I — RELAÇÃO DOS MUNICÍPIOS BLOQUEADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código Município (IBGE)</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>240850</p></td>      <td rowspan="1" colspan="1"><p>Ouro Branco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>330414</p></td>      <td rowspan="1" colspan="1"><p>Queimados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410780</p></td>      <td rowspan="1" colspan="1"><p>Florai</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>411340</p></td>      <td rowspan="1" colspan="1"><p>Leopolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>421380</p></td>      <td rowspan="1" colspan="1"><p>Praia Grande</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430187</p></td>      <td rowspan="1" colspan="1"><p>Barra do Quarai</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>500797</p></td>      <td rowspan="1" colspan="1"><p>Taquarussu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>520082</p></td>      <td rowspan="1" colspan="1"><p>Amaralina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>521305</p></td>      <td rowspan="1" colspan="1"><p>Mimoso de Goiás</p></td>     </tr>    </tbody>   </table>
+| UF | Código Município (IBGE) | Município |
+| --- | --- | --- |
+| RN | 240850 | Ouro Branco |
+| RJ | 330414 | Queimados |
+| PR | 410780 | Florai |
+| PR | 411340 | Leopolis |
+| SC | 421380 | Praia Grande |
+| RS | 430187 | Barra do Quarai |
+| MS | 500797 | Taquarussu |
+| GO | 520082 | Amaralina |
+| GO | 521305 | Mimoso de Goiás |
 
 ## ANEXO II — RELAÇÃO DOS MUNICÍPIOS DESBLOQUEADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código Município (IBGE)</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>290689</p></td>      <td rowspan="1" colspan="1"><p>Caraibas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>315040</p></td>      <td rowspan="1" colspan="1"><p>Piedade dos Gerais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>316320</p></td>      <td rowspan="1" colspan="1"><p>São José do Alegre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412470</p></td>      <td rowspan="1" colspan="1"><p>São Jeronimo da Serra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412635</p></td>      <td rowspan="1" colspan="1"><p>Serranopolis do Iguaçu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>520425</p></td>      <td rowspan="1" colspan="1"><p>Cachoeira Dourada</p></td>     </tr>    </tbody>   </table>
+| UF | Código Município (IBGE) | Município |
+| --- | --- | --- |
+| BA | 290689 | Caraibas |
+| MG | 315040 | Piedade dos Gerais |
+| MG | 316320 | São José do Alegre |
+| PR | 412470 | São Jeronimo da Serra |
+| PR | 412635 | Serranopolis do Iguaçu |
+| GO | 520425 | Cachoeira Dourada |

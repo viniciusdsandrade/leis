@@ -33,4 +33,12 @@ CAMILO SOBREIRA DE SANTANA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Código do curso</p></td>      <td rowspan="1" colspan="1"><p>Ato Autorizativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administração, Bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1331382</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 675, de 4 de julho de 2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências Contábeis, Bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1331383</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 675, de 4 de julho de 2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enfermagem, Bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1158674</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 307, de 20 de maio de 2014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestão de Recursos Humanos, Tecnológico</p></td>      <td rowspan="1" colspan="1"><p>1331868</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 675, de 4 de julho de 2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Logística, Tecnológico</p></td>      <td rowspan="1" colspan="1"><p>1350343</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 14, de 8 de janeiro de 2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedagogia, Licenciatura</p></td>      <td rowspan="1" colspan="1"><p>1331729</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 675, de 4 de julho de 2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Social, Bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1160241</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 307, de 20 de maio de 2014</p></td>     </tr>    </tbody>   </table>
+| Curso | Código do curso | Ato Autorizativo |
+| --- | --- | --- |
+| Administração, Bacharelado | 1331382 | Portaria SERES/MEC nº 675, de 4 de julho de 2017 |
+| Ciências Contábeis, Bacharelado | 1331383 | Portaria SERES/MEC nº 675, de 4 de julho de 2017 |
+| Enfermagem, Bacharelado | 1158674 | Portaria SERES/MEC nº 307, de 20 de maio de 2014 |
+| Gestão de Recursos Humanos, Tecnológico | 1331868 | Portaria SERES/MEC nº 675, de 4 de julho de 2017 |
+| Logística, Tecnológico | 1350343 | Portaria SERES/MEC nº 14, de 8 de janeiro de 2018 |
+| Pedagogia, Licenciatura | 1331729 | Portaria SERES/MEC nº 675, de 4 de julho de 2017 |
+| Serviço Social, Bacharelado | 1160241 | Portaria SERES/MEC nº 307, de 20 de maio de 2014 |

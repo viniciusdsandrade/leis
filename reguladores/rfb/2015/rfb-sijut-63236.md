@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63236/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63236/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63236"
-sha256_texto: "a0f3e944a567b6e9a41b6b1de0b9f3c75994b5202dfb30911a0bafe35f9588cc"
+sha256_texto: "4d7494f84848667c1e11a2e627b8efef1e3bba90b8bff9e8d99ffc181de9a753"
 baixado_em: "2026-10-20"
 ---
 # Ordem de Serviço ALF/IGI nº 1, de 14 de abril de 2015
@@ -29,7 +29,17 @@ Disciplinar o procedimento para recepção de declarações de importação (DI/
 
 Art 2º A recepção de declarações (DI/DSI/DE/DSE) referentes aos recintos listados abaixo deverá ocorrer em Angra dos Reis;
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CÓDIGO  			DO RECINTO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>LOCAL  			DE RECEPÇÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7961302</p>  		</td>  		<td>  			<p>TPAR-ANGRA</p>  		</td>  		<td>  			<p>ANGRA  			DOS REIS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7961403</p>  		</td>  		<td>  			<p>TRANSPETRO</p>  		</td>  		<td>  			<p>ANGRA  			DOS REIS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7961406</p>  		</td>  		<td>  			<p>BRASFELS</p>  		</td>  		<td>  			<p>ANGRA  			DOS REIS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7961408</p>  		</td>  		<td>  			<p>TRANSPETRO</p>  		</td>  		<td>  			<p>ANGRA  			DOS REIS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7961410</p>  		</td>  		<td>  			<p>MMX</p>  		</td>  		<td>  			<p>ANGRA  			DOS REIS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7961411</p>  		</td>  		<td>  			<p>BRASFELS</p>  		</td>  		<td>  			<p>ANGRA  			DOS REIS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7961412</p>  		</td>  		<td>  			<p>PORTO  			SUDESTE</p>  		</td>  		<td>  			<p>ANGRA  			DOS REIS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7962202</p>  		</td>  		<td>  			<p>TANQUE  			TRANSPETRO – ILHA GPE</p>  		</td>  		<td>  			<p>ANGRA  			DOS REIS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7962203</p>  		</td>  		<td>  			<p>TANQUE  			TRANSPETRO – ILHA GPE</p>  		</td>  		<td>  			<p>ANGRA  			DOS REIS</p>  		</td>  	</tr>  </table>
+| CÓDIGO DO RECINTO | NOME | LOCAL DE RECEPÇÃO |
+| --- | --- | --- |
+| 7961302 | TPAR-ANGRA | ANGRA DOS REIS |
+| 7961403 | TRANSPETRO | ANGRA DOS REIS |
+| 7961406 | BRASFELS | ANGRA DOS REIS |
+| 7961408 | TRANSPETRO | ANGRA DOS REIS |
+| 7961410 | MMX | ANGRA DOS REIS |
+| 7961411 | BRASFELS | ANGRA DOS REIS |
+| 7961412 | PORTO SUDESTE | ANGRA DOS REIS |
+| 7962202 | TANQUE TRANSPETRO – ILHA GPE | ANGRA DOS REIS |
+| 7962203 | TANQUE TRANSPETRO – ILHA GPE | ANGRA DOS REIS |
 
 I – No caso do recinto 2222222, a recepção ocorrerá em Angra dos Reis somente quando aplicável;
 

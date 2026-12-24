@@ -621,7 +621,16 @@ d) a tabela a seguir classifica os vasos de pressão em categorias de acordo com
 
 CATEGORIAS DE VASOS DE PRESSÃO
 
-<table><tr></tr><tr><td><p>Classe</p><p>de</p><p>Fluído</p></td><td><p>Grupo de Potencial de Risco</p></td></tr><tr><td></td><td><p>1</p><p>P.V³100</p></td><td><p>2</p><p>P.V &lt; 100</p><p>P.V³30</p></td><td><p>3</p><p>P.V &lt; 30</p><p>P.V³2,5</p></td><td><p>4</p><p>P.V &lt; 2,5</p><p>P.V³1</p></td><td><p>5</p><p>P.V &lt; 1</p></td></tr><tr><td></td><td><p>Categorias</p></td></tr><tr><td><p>A</p><p>- Fluidos inflamáveis, e fluidos combustíveis com temperatura igual ou superior a 200 °C</p></td><td><p>I</p></td><td><p>I</p></td><td><p>II</p></td><td><p>III</p></td><td><p>III</p></td></tr><tr><td><p>- Tóxico com limite de tolerância £ 20 ppm</p><p>- Hidrogênio</p><p>- Acetileno</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>B</p><p>- Fluidos combustíveis com temperatura menor que 200 °C</p></td><td><p>I</p></td><td><p>II</p></td><td><p>III</p></td><td><p>IV</p></td><td><p>IV</p></td></tr><tr><td><p>- Fluidos tóxicos com limite de tolerância &gt; 20 ppm</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>C</p><p>- Vapor de água</p><p>- Gases asfixiantes simples</p><p>- Ar comprimido</p></td><td><p>I</p></td><td><p>II</p></td><td><p>III</p></td><td><p>IV</p></td><td><p>V</p></td></tr><tr><td><p>D</p><p>- Outro fluido</p></td><td><p>II</p></td><td><p>III</p></td><td><p>IV</p></td><td><p>V</p></td><td><p>V</p></td></tr></table>
+| Classe<br>de<br>Fluído | Grupo de Potencial de Risco |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1<br>P.V³100 | 2<br>P.V &lt; 100<br>P.V³30 | 3<br>P.V &lt; 30<br>P.V³2,5 | 4<br>P.V &lt; 2,5<br>P.V³1 | 5<br>P.V &lt; 1 |
+|  | Categorias |  |  |  |  |
+| A<br>- Fluidos inflamáveis, e fluidos combustíveis com temperatura igual ou superior a 200 °C | I | I | II | III | III |
+| - Tóxico com limite de tolerância £ 20 ppm<br>- Hidrogênio<br>- Acetileno |  |  |  |  |  |
+| B<br>- Fluidos combustíveis com temperatura menor que 200 °C | I | II | III | IV | IV |
+| - Fluidos tóxicos com limite de tolerância &gt; 20 ppm |  |  |  |  |  |
+| C<br>- Vapor de água<br>- Gases asfixiantes simples<br>- Ar comprimido | I | II | III | IV | V |
+| D<br>- Outro fluido | II | III | IV | V | V |
 
 Notas:
 
@@ -773,11 +782,23 @@ b) para os vasos de pressão em operação antes da vigência da Portaria MTE n.
 
 a) para estabelecimentos que não possuam SPIE, conforme citado no Anexo II:
 
-<table><tr></tr><tr><td><p>Categoria do Vaso</p></td><td><p>Exame Externo</p></td><td><p>Exame Interno</p></td></tr><tr><td><p>I</p></td><td><p>1 ano</p></td><td><p>3 anos</p></td></tr><tr><td><p>II</p></td><td><p>2 anos</p></td><td><p>4 anos</p></td></tr><tr><td><p>III</p></td><td><p>3 anos</p></td><td><p>6 anos</p></td></tr><tr><td><p>IV</p></td><td><p>4 anos</p></td><td><p>8 anos</p></td></tr><tr><td><p>V</p></td><td><p>5 anos</p></td><td><p>10 anos</p></td></tr></table>
+| Categoria do Vaso | Exame Externo | Exame Interno |
+| --- | --- | --- |
+| I | 1 ano | 3 anos |
+| II | 2 anos | 4 anos |
+| III | 3 anos | 6 anos |
+| IV | 4 anos | 8 anos |
+| V | 5 anos | 10 anos |
 
 b) para estabelecimentos que possuam SPIE, conforme citado no Anexo II, consideradas as tolerâncias nele previstas:
 
-<table><tr></tr><tr><td><p>Categoria do Vaso</p></td><td><p>Exame Externo</p></td><td><p>Exame Interno</p></td></tr><tr><td><p>I</p></td><td><p>3 anos</p></td><td><p>6 anos</p></td></tr><tr><td><p>II</p></td><td><p>4 anos</p></td><td><p>8 anos</p></td></tr><tr><td><p>III</p></td><td><p>5 anos</p></td><td><p>10 anos</p></td></tr><tr><td><p>IV</p></td><td><p>6 anos</p></td><td><p>12 anos</p></td></tr><tr><td><p>V</p></td><td><p>7 anos</p></td><td><p>a critério</p></td></tr></table>
+| Categoria do Vaso | Exame Externo | Exame Interno |
+| --- | --- | --- |
+| I | 3 anos | 6 anos |
+| II | 4 anos | 8 anos |
+| III | 5 anos | 10 anos |
+| IV | 6 anos | 12 anos |
+| V | 7 anos | a critério |
 
 13.5.4.6 Vasos de pressão que não permitam acesso visual para o exame interno ou externo por impossibilidade física devem ser submetidos alternativamente a outros exames não destrutivos e metodologias de avaliação da integridade, a critério do PH, baseados em normas e códigos aplicáveis à identificação de mecanismos de deterioração.
 
@@ -1147,7 +1168,12 @@ Mecanismos de danos - conjunto de fatores que causam degradação nos equipament
 
 Nível de Integridade de Segurança (SIL) - nível discreto (de um a quatro) usado para especificar os requisitos de integridade de segurança de uma função instrumentada de segurança alocada em um sistema instrumentado de segurança.
 
-<table><tr></tr><tr><td><p>SIL</p></td><td><p>Probabilidade de falha na demanda</p></td><td><p>Fator de redução de risco</p><p>(1/probabilidade de falha na demanda)</p></td></tr><tr><td><p>4</p></td><td><p>&lt; 0,0001 (10-4)</p></td><td><p>&gt; 10 000</p></td></tr><tr><td><p>3</p></td><td><p>³ 0,0001 (10-4) a &lt; 0,001 (10-3)</p></td><td><p>&gt; 1 000 a &lt; 10 000</p></td></tr><tr><td><p>2</p></td><td><p>³ 0,001 (10-3) a &lt; 0,01 (10-2)</p></td><td><p>&gt; 100 a &lt; 1 000</p></td></tr><tr><td><p>1</p></td><td><p>³ 0,01 (10-2) a &lt; 0,1 (10-1)</p></td><td><p>&gt; 10 a &lt; 100</p></td></tr></table>
+| SIL | Probabilidade de falha na demanda | Fator de redução de risco<br>(1/probabilidade de falha na demanda) |
+| --- | --- | --- |
+| 4 | &lt; 0,0001 (10-4) | &gt; 10 000 |
+| 3 | ³ 0,0001 (10-4) a &lt; 0,001 (10-3) | &gt; 1 000 a &lt; 10 000 |
+| 2 | ³ 0,001 (10-3) a &lt; 0,01 (10-2) | &gt; 100 a &lt; 1 000 |
+| 1 | ³ 0,01 (10-2) a &lt; 0,1 (10-1) | &gt; 10 a &lt; 100 |
 
 Operação contínua - operação da caldeira por mais de 95 % do tempo correspondente aos prazos estipulados no subitem 13.4.4.5 desta NR.
 

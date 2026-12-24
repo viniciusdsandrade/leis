@@ -51,4 +51,21 @@ Ministra de Estado da Agricultura, Pecuária e Abastecimento
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Atividades</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Perfil</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Qtd.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Atividades Técnicas de Complexidade Gerencial, de Tecnologia da Informação e de Engenharia Sênior (inciso V, art. 8o do Decreto nº 4.748, de 16 de junho de 2003)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Analista de Dados</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>9</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Especialista em Governança de Dados</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Analista em<em>Business</em><em>Intelligence</em></p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>5</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Cientista de Dados</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Especialista em BigData</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Engenheiro de IA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Analista em Interoperabilidade</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>9</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Arquiteto em Soluções</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Especialista em DevOps</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Analista de Infraestrutura de TIC</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>6</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Analista de Processo</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Analista de Negócios (Gerente de Projetos de Soluções de TIC)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>14</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>Analista de Segurança da Informação</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>Total</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>60</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>Atividades</td><td>Perfil</td><td>Qtd.</td></tr>
+<tr><td>Atividades Técnicas de Complexidade Gerencial, de Tecnologia da Informação e de Engenharia Sênior (inciso V, art. 8o do Decreto nº 4.748, de 16 de junho de 2003)</td><td>Analista de Dados</td><td>9</td></tr>
+<tr><td></td><td>Especialista em Governança de Dados</td><td>2</td></tr>
+<tr><td></td><td>Analista em<em>BusinessIntelligence</em></td><td>5</td></tr>
+<tr><td></td><td>Cientista de Dados</td><td>2</td></tr>
+<tr><td></td><td>Especialista em BigData</td><td>2</td></tr>
+<tr><td></td><td>Engenheiro de IA</td><td>2</td></tr>
+<tr><td></td><td>Analista em Interoperabilidade</td><td>9</td></tr>
+<tr><td></td><td>Arquiteto em Soluções</td><td>3</td></tr>
+<tr><td></td><td>Especialista em DevOps</td><td>2</td></tr>
+<tr><td></td><td>Analista de Infraestrutura de TIC</td><td>6</td></tr>
+<tr><td></td><td>Analista de Processo</td><td>1</td></tr>
+<tr><td></td><td>Analista de Negócios (Gerente de Projetos de Soluções de TIC)</td><td>14</td></tr>
+<tr><td></td><td>Analista de Segurança da Informação</td><td>3</td></tr>
+<tr><td colspan="2">Total</td><td>60</td></tr>
+</table>

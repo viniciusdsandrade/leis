@@ -1583,10 +1583,28 @@ DOS PRAZOS PARA O REGISTRO DE EVENTOS
 
 O registro das situações de que trata este anexo deverá ser realizado nos seguintes prazos, contados da data de autorização de uso da NF-e:
 
-<table><tbody><tr><td colspan="3"> <p>Em caso de operações internas:</p> </td> </tr><tr><td> <p><strong>Evento</strong></p> </td> <td> <p><strong>Inciso do § 1º da cláusula 15ª-A</strong></p> </td> <td> <p><strong>Dias</strong></p> </td> </tr><tr><td> <p>Confirmação da Operação</p> </td> <td> <p>V</p> </td> <td> <p>20</p> </td> </tr><tr><td> <p>Operação não Realizada</p> </td> <td> <p>VI</p> </td> <td> <p>20</p> </td> </tr><tr><td> <p>Desconhecimento da Operação</p> </td> <td> <p>VII</p> </td> <td> <p>10</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">Em caso de operações internas:</td></tr>
+<tr><td><strong>Evento</strong></td><td><strong>Inciso do § 1º da cláusula 15ª-A</strong></td><td><strong>Dias</strong></td></tr>
+<tr><td>Confirmação da Operação</td><td>V</td><td>20</td></tr>
+<tr><td>Operação não Realizada</td><td>VI</td><td>20</td></tr>
+<tr><td>Desconhecimento da Operação</td><td>VII</td><td>10</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="3"> <p>Em caso de operações interestaduais:</p> </td> </tr><tr><td> <p><strong>Evento</strong></p> </td> <td> <p><strong>Inciso do § 1º da cláusula 15ª-A</strong></p> </td> <td> <p><strong>Dias</strong></p> </td> </tr><tr><td> <p>Confirmação da Operação</p> </td> <td> <p>V</p> </td> <td> <p>35</p> </td> </tr><tr><td> <p>Operação não Realizada</p> </td> <td> <p>VI</p> </td> <td> <p>35</p> </td> </tr><tr><td> <p>Desconhecimento da Operação</p> </td> <td> <p>VII</p> </td> <td> <p>15</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">Em caso de operações interestaduais:</td></tr>
+<tr><td><strong>Evento</strong></td><td><strong>Inciso do § 1º da cláusula 15ª-A</strong></td><td><strong>Dias</strong></td></tr>
+<tr><td>Confirmação da Operação</td><td>V</td><td>35</td></tr>
+<tr><td>Operação não Realizada</td><td>VI</td><td>35</td></tr>
+<tr><td>Desconhecimento da Operação</td><td>VII</td><td>15</td></tr>
+</table>
 
-<table><tbody><tr><td colspan="3"> <p>Em caso de operações interestaduais destinadas a área incentivada:</p> </td> </tr><tr><td> <p><strong>Evento</strong></p> </td> <td> <p><strong>Inciso do § 1º da cláusula 15ª-A</strong></p> </td> <td> <p><strong>Dias</strong></p> </td> </tr><tr><td> <p>Confirmação da Operação</p> </td> <td> <p>V</p> </td> <td> <p>70</p> </td> </tr><tr><td> <p>Operação não Realizada</p> </td> <td> <p>VI</p> </td> <td> <p>70</p> </td> </tr><tr><td> <p>Desconhecimento da Operação</p> </td> <td> <p>VII</p> </td> <td> <p>15</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">Em caso de operações interestaduais destinadas a área incentivada:</td></tr>
+<tr><td><strong>Evento</strong></td><td><strong>Inciso do § 1º da cláusula 15ª-A</strong></td><td><strong>Dias</strong></td></tr>
+<tr><td>Confirmação da Operação</td><td>V</td><td>70</td></tr>
+<tr><td>Operação não Realizada</td><td>VI</td><td>70</td></tr>
+<tr><td>Desconhecimento da Operação</td><td>VII</td><td>15</td></tr>
+</table>
 
 REDAÇÃO ANTERIOR DO AJUSTE SINIEF 07/05

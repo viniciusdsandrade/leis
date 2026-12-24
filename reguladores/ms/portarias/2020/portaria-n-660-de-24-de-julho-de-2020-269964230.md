@@ -39,7 +39,13 @@ NÍVEL D: 24.29
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Márcio Cunha/Fundação São Francisco Xavier</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 19.878.404/0001-00</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2205440</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Avenida Kiyoshi Tsunawaki, n° 41, Bairro: Águas, Ipatinga/MG, CEP: 35.160-158.</p></td></tr></table>
+I - denominação: Hospital Márcio Cunha/Fundação São Francisco Xavier
+
+II - CNPJ: 19.878.404/0001-00
+
+III - CNES: 2205440
+
+IV - endereço: Avenida Kiyoshi Tsunawaki, n° 41, Bairro: Águas, Ipatinga/MG, CEP: 35.160-158.
 
 **Art. 2º** A classificação concedidas para o estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

@@ -31,4 +31,9 @@ MAXIMILIANO SALVADORI MARTINHÃO
 
 ## ANEXO I — RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>IRINEÓPOLIS</p></td>      <td rowspan="1" colspan="1"><p>28 (vinte e oito)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R09242</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>NOVA TRENTO</p></td>      <td rowspan="1" colspan="1"><p>28 (vinte e oito)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R09300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>PORTO UNIÃO</p></td>      <td rowspan="1" colspan="1"><p>30 (trinta)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R09323</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>SÃO BENTO DO SUL</p></td>      <td rowspan="1" colspan="1"><p>31 (trinta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R09334</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| SC | IRINEÓPOLIS | 28 (vinte e oito) | Primário | SEQ-R09242 |
+| SC | NOVA TRENTO | 28 (vinte e oito) | Primário | SEQ-R09300 |
+| SC | PORTO UNIÃO | 30 (trinta) | Primário | SEQ-R09323 |
+| SC | SÃO BENTO DO SUL | 31 (trinta e um) | Primário | SEQ-R09334 |

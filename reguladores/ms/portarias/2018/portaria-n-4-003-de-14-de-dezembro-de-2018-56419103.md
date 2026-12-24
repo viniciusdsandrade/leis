@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo Neonatal -UTIN Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 31.253</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2323397</p></td><td><p>Maternidade Dona Evangelina Rosa - Teresina/PI</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.10 UTIN</p></td><td><p></p></td><td><p>30</p></td></tr></table>
+| Proposta SAIPS: 31.253 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2323397 | Maternidade Dona Evangelina Rosa - Teresina/PI |  |
+| Leito: 26.10 UTIN |  | 30 |
 
 **Art. 2º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título IV da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

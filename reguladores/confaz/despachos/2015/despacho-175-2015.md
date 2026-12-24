@@ -25,6 +25,11 @@ Habilitação para exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 175 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p> </p> <p>TECNO INDUSTRIA E COMERCIO DE COMPUTADORES LTDA </p> </td> <td> <p> </p> <p>07.272.825/0022-39 </p> <p> </p> </td> <td> <p>Avenida Monsenhor Aloisio Pinto  ,  n° 300 lojas 043 térreo   – Dom Expedito – Sobral - CE.,</p> <p>CEP 62.050-255  </p> </td> </tr><tr><td> <p>TECNO INDUSTRIA E COMERCIO DE COMPUTADORES LTDA </p> </td> <td> <p> </p> <p>07.272.825/0017-71</p> </td> <td> <p>Avenida Beira Mar 4344, Apto. 1601 Meireles- Fortaleza - Ceará.,</p> <p>CEP 60.165-121</p> </td> </tr><tr><td> <p>TECNO INDUSTRIA E COMERCIO DE COMPUTADORES LTDA </p> </td> <td> <p> </p> <p>07.272.825/0018-52</p> </td> <td> <p>Avenida Beira Mar 4344, Apto. 1601 Meireles- Fortaleza - Ceará.,</p> <p>CEP 60.165-121</p> </td> </tr><tr><td> <p>TECNO INDUSTRIA E COMERCIO DE COMPUTADORES LTDA</p> </td> <td> <p> </p> <p>07.272.825/0027-43</p> </td> <td> <p>Avenida Beira Mar 4344, Apto. 1601 Meireles- Fortaleza - Ceará.,</p> <p>CEP 60.165-121</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| TECNO INDUSTRIA E COMERCIO DE COMPUTADORES LTDA | 07.272.825/0022-39 | Avenida Monsenhor Aloisio Pinto , n° 300 lojas 043 térreo – Dom Expedito – Sobral - CE.,<br>CEP 62.050-255 |
+| TECNO INDUSTRIA E COMERCIO DE COMPUTADORES LTDA | 07.272.825/0017-71 | Avenida Beira Mar 4344, Apto. 1601 Meireles- Fortaleza - Ceará.,<br>CEP 60.165-121 |
+| TECNO INDUSTRIA E COMERCIO DE COMPUTADORES LTDA | 07.272.825/0018-52 | Avenida Beira Mar 4344, Apto. 1601 Meireles- Fortaleza - Ceará.,<br>CEP 60.165-121 |
+| TECNO INDUSTRIA E COMERCIO DE COMPUTADORES LTDA | 07.272.825/0027-43 | Avenida Beira Mar 4344, Apto. 1601 Meireles- Fortaleza - Ceará.,<br>CEP 60.165-121 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -35,13 +35,17 @@ Considerando a avaliação da Secretaria de Atenção Especializada à Saúde do
 
 **Art. 1º** Fica desabilitado, como Unidade de Atenção Especializada em Doença Renal Crônica (DRC) com Hemodiálise e Unidade de Atenção Especializada em Doença Renal Crônica (DRC) com Diálise Peritoneal, o estabelecimento a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (CÓDIGO DO CNES)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (Descrição)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto de Nefrologia do Triangulo/ Instituto de Nefrologia /Uberlândia/MG</p></td>      <td rowspan="1" colspan="1"><p>2152169</p></td>      <td rowspan="1" colspan="1"><p>01.661.899/0001-56</p></td>      <td rowspan="1" colspan="1"><p>15.04</p><p>15.05</p></td>      <td rowspan="1" colspan="1"><p>Atenção Especializada em DRC com Hemodiálise</p><p>Atenção Especializada em DRC com Diálise Peritoneal</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO (CÓDIGO DO CNES) | TIPO DE HABILITAÇÃO (Descrição) |
+| --- | --- | --- | --- | --- |
+| Instituto de Nefrologia do Triangulo/ Instituto de Nefrologia /Uberlândia/MG | 2152169 | 01.661.899/0001-56 | 15.04<br>15.05 | Atenção Especializada em DRC com Hemodiálise<br>Atenção Especializada em DRC com Diálise Peritoneal |
 
 **Art. 2º** Ficam excluídos, da habilitação do Instituto de Nefrologia do Triângulo, os códigos de 15.04 e 15.05.
 
 **Art. 3º** Fica habilitado, como Unidade de Atenção Especializada em Doença Renal Crônica (DRC) com Diálise Peritoneal e Unidade de Atenção Especializada em Doença Renal Crônica (DRC) nos estágios 4 e 5 (pré-dialítico), o estabelecimento a seguir relacionado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (CÓDIGO DO CNES)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (Descrição)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Instituto Mineiro de Estudos e Pesquisas em Nefrologia-IMEPEN/ Fundação IMEPEN/JUIZ DE FORA/MG</p></td>      <td rowspan="1" colspan="1"><p>6160352</p></td>      <td rowspan="1" colspan="1"><p>20.460.069/0001-05</p></td>      <td rowspan="1" colspan="1"><p>15.05</p><p>15.06</p></td>      <td rowspan="1" colspan="1"><p>Atenção Especializada em DRC com Diálise Peritoneal</p><p>Atenção Especializada em DRC nos estágios 4 e 5 (Pré-dialítico)</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO (CÓDIGO DO CNES) | TIPO DE HABILITAÇÃO (Descrição) |
+| --- | --- | --- | --- | --- |
+| Fundação Instituto Mineiro de Estudos e Pesquisas em Nefrologia-IMEPEN/ Fundação IMEPEN/JUIZ DE FORA/MG | 6160352 | 20.460.069/0001-05 | 15.05<br>15.06 | Atenção Especializada em DRC com Diálise Peritoneal<br>Atenção Especializada em DRC nos estágios 4 e 5 (Pré-dialítico) |
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais nos sistemas de informações do SUS para a competência seguinte à da sua publicação.
 

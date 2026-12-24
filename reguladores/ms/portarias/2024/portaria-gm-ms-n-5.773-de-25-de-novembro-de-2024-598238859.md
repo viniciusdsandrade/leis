@@ -45,4 +45,19 @@ NÍSIA TRINDADE DE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Programa de Trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>10.302.5118.8585.6517</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130040</p></td>      <td rowspan="1" colspan="1"><p>BARCELOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 952.446,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130050</p></td>      <td rowspan="1" colspan="1"><p>BARREIRINHA</p></td>      <td rowspan="1" colspan="1"><p>R$ 926.625,21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130120</p></td>      <td rowspan="1" colspan="1"><p>COARI</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.703.097,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130160</p></td>      <td rowspan="1" colspan="1"><p>FONTE BOA</p></td>      <td rowspan="1" colspan="1"><p>R$ 847.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130280</p></td>      <td rowspan="1" colspan="1"><p>MARAÃ</p></td>      <td rowspan="1" colspan="1"><p>R$ 754.763,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130290</p></td>      <td rowspan="1" colspan="1"><p>MAUÉS</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.306.633,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130330</p></td>      <td rowspan="1" colspan="1"><p>NOVO ARIPUANÃ</p></td>      <td rowspan="1" colspan="1"><p>R$ 975.099,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130370</p></td>      <td rowspan="1" colspan="1"><p>SANTO ANTÔNIO DO IÇA</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130406</p></td>      <td rowspan="1" colspan="1"><p>SÃO SEBASTIÃO DO UATUMÃ</p></td>      <td rowspan="1" colspan="1"><p>R$ 629.937,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130420</p></td>      <td rowspan="1" colspan="1"><p>TEFÉ</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.969.052,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 14.064.655,85</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>Programa de Trabalho</td></tr>
+<tr><td></td><td></td><td></td><td>10.302.5118.8585.6517</td></tr>
+<tr><td>AM</td><td>130040</td><td>BARCELOS</td><td>R$ 952.446,97</td></tr>
+<tr><td>AM</td><td>130050</td><td>BARREIRINHA</td><td>R$ 926.625,21</td></tr>
+<tr><td>AM</td><td>130120</td><td>COARI</td><td>R$ 2.703.097,76</td></tr>
+<tr><td>AM</td><td>130160</td><td>FONTE BOA</td><td>R$ 847.000,00</td></tr>
+<tr><td>AM</td><td>130280</td><td>MARAÃ</td><td>R$ 754.763,53</td></tr>
+<tr><td>AM</td><td>130290</td><td>MAUÉS</td><td>R$ 2.306.633,57</td></tr>
+<tr><td>AM</td><td>130330</td><td>NOVO ARIPUANÃ</td><td>R$ 975.099,29</td></tr>
+<tr><td>AM</td><td>130370</td><td>SANTO ANTÔNIO DO IÇA</td><td>R$ 1.000.000,00</td></tr>
+<tr><td>AM</td><td>130406</td><td>SÃO SEBASTIÃO DO UATUMÃ</td><td>R$ 629.937,00</td></tr>
+<tr><td>AM</td><td>130420</td><td>TEFÉ</td><td>R$ 2.969.052,52</td></tr>
+<tr><td colspan="3">TOTAL GERAL</td><td>R$ 14.064.655,85</td></tr>
+</table>

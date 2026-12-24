@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56842/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56842/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56842"
-sha256_texto: "28d6494d5032dbec0e080e6699d6401a9c528a4d2d852fb9d474f1546fe69101"
+sha256_texto: "dffd3b1cd954904e3463f1ba23c5a1c9d9be2c7376e345f849679eecc8f58aea"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 325, de 2 de outubro de 2014
@@ -25,7 +25,13 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso das atribui�
 
 **Art. 1º** - O CANCELAMENTO das inscrições abaixo especificadas, no Cadastro Pessoa Física, por DECISÃO ADMINISTRATIVA, devido à atribuição de mais de um número de inscrição a uma mesma pessoa física.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p>TITULAR</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12448.727443/2013-02</p>  		</td>  		<td>  			<p>MANUEL  			FAIATE ANTONIO</p>  		</td>  		<td>  			<p>059.987.067-22</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12448.727443/2013-02</p>  		</td>  		<td>  			<p>MANUEL  			FAIATE ANTONIO</p>  		</td>  		<td>  			<p>060.201.777-77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12448.727443/2013-02</p>  		</td>  		<td>  			<p>MANUEL  			FAIATE ANTONIO</p>  		</td>  		<td>  			<p>060.611.207-37</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12448.727443/2013-02</p>  		</td>  		<td>  			<p>MANUEL  			FAIATE ANTONIO</p>  		</td>  		<td>  			<p>061.680.427-09</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12448.727443/2013-02</p>  		</td>  		<td>  			<p>MANUEL  			FAIATE ANTONIO</p>  		</td>  		<td>  			<p>061.829.917-39</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | TITULAR | CPF |
+| --- | --- | --- |
+| 12448.727443/2013-02 | MANUEL FAIATE ANTONIO | 059.987.067-22 |
+| 12448.727443/2013-02 | MANUEL FAIATE ANTONIO | 060.201.777-77 |
+| 12448.727443/2013-02 | MANUEL FAIATE ANTONIO | 060.611.207-37 |
+| 12448.727443/2013-02 | MANUEL FAIATE ANTONIO | 061.680.427-09 |
+| 12448.727443/2013-02 | MANUEL FAIATE ANTONIO | 061.829.917-39 |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

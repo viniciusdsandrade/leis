@@ -35,4 +35,11 @@ Unidade de Avaliação: Conselho Administrativo de Defesa Econômica - Cade
 
 Ano Base: 2021/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>      <td rowspan="1" colspan="1"><p>Percentual (%)</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de horas de participação em ações de capacitação</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>15.014,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Documentos hábeis avaliados pela UCG sem restrições</p></td>      <td rowspan="1" colspan="1"><p>³ 95%</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>99,7%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tempo de Cadastramento de AC (em minutos)</p></td>      <td rowspan="1" colspan="1"><p>&lt;60</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de processos de inovação implementados</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentual de execução do PDTIC</p></td>      <td rowspan="1" colspan="1"><p>&gt; 95%</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>96%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de releases e documentos publicados no portal do Cade</p></td>      <td rowspan="1" colspan="1"><p>220</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>275</p></td>     </tr>    </tbody>   </table>
+| Indicador | Meta | Percentual (%) | Resultado |
+| --- | --- | --- | --- |
+| Número de horas de participação em ações de capacitação | 10.000 | 20 | 15.014,5 |
+| Documentos hábeis avaliados pela UCG sem restrições | ³ 95% | 15 | 99,7% |
+| Tempo de Cadastramento de AC (em minutos) | &lt;60 | 15 | 30 |
+| Número de processos de inovação implementados | 40 | 20 | 60 |
+| Percentual de execução do PDTIC | &gt; 95% | 15 | 96% |
+| Número de releases e documentos publicados no portal do Cade | 220 | 15 | 275 |

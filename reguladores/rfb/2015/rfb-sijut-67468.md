@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67468/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67468/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67468"
-sha256_texto: "1e0b8ca93fcd759b673a8de4dc26b69c58f958151753b14553227ce03a37be28"
+sha256_texto: "8517d22bf582cf5e24b4695dc18a52a9829ae3b56ddbdb7fba1782dea75b2a1e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 225, de 31 de agosto de 2015
@@ -27,6 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>480</p>  		</td>  		<td>  			<p>80</p>  		</td>  		<td>  			<p>FROSTED</p>  		</td>  		<td>  			<p>Vodca  			polonesa, em caixas de 6 garrafas de 1.000 ml, 40% Vol.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>480</p>  		</td>  		<td>  			<p>80</p>  		</td>  		<td>  			<p>BLACK</p>  		</td>  		<td>  			<p>Vodca  			polonesa, em caixas de 6 garrafas de 1.000 ml, 40% Vol.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 480 | 80 | FROSTED | Vodca polonesa, em caixas de 6 garrafas de 1.000 ml, 40% Vol. |
+| 480 | 80 | BLACK | Vodca polonesa, em caixas de 6 garrafas de 1.000 ml, 40% Vol. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

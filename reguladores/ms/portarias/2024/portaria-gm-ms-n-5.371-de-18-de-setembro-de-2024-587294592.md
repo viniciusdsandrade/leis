@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR SUSPENSO (R$ ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>1508084</p></td>      <td rowspan="1" colspan="1"><p>Tucumã</p></td>      <td rowspan="1" colspan="1"><p>3389413</p></td>      <td rowspan="1" colspan="1"><p>municipal</p></td>      <td rowspan="1" colspan="1"><p>Centro de Atenção Psicossocial de Tucumã</p></td>      <td rowspan="1" colspan="1"><p>Portaria GM/MS nº 3.618 de 20/12/2019</p></td>      <td rowspan="1" colspan="1"><p>R$ 57.742,20</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | ESTABELECIMENTO | PORTARIA DE HABILITAÇÃO | VALOR SUSPENSO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 1508084 | Tucumã | 3389413 | municipal | Centro de Atenção Psicossocial de Tucumã | Portaria GM/MS nº 3.618 de 20/12/2019 | R$ 57.742,20 |

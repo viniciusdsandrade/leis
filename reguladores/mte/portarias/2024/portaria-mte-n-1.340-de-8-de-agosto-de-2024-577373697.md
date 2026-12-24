@@ -33,4 +33,13 @@ LUIZ MARINHO
 
 Novos Municípios do Estado do Rio Grande do Sul, declarados pelo Ministério da Integração e do Desenvolvimento Regional em situação de calamidade pública, por meio da Portaria nº 1.802, de 31 de maio de 2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Municípios do RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Arambaré</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Doutor Ricardo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Rio Grande</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>São Lourenço do Sul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>São Valentim do Sul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Triunfo</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Municípios do RS</td></tr>
+<tr><td>1</td><td>Arambaré</td></tr>
+<tr><td>2</td><td>Doutor Ricardo</td></tr>
+<tr><td>3</td><td>Rio Grande</td></tr>
+<tr><td>4</td><td>São Lourenço do Sul</td></tr>
+<tr><td>5</td><td>São Valentim do Sul</td></tr>
+<tr><td>6</td><td>Triunfo</td></tr>
+</table>

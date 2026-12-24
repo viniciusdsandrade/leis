@@ -29,4 +29,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MG</p></td><td><p>BRASÍLIA DE MINAS</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>11385910000118013</p></td><td><p>37130004</p></td><td><p>10.000,00</p></td><td><p>10.000,00</p></td><td><p>10302201585350031</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | BRASÍLIA DE MINAS | FUNDO MUNICIPAL DE SAÚDE | 11385910000118013 | 37130004 | 10.000,00 | 10.000,00 | 10302201585350031 |

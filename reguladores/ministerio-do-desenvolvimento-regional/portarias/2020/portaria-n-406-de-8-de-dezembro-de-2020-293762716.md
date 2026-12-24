@@ -29,8 +29,18 @@ FERNANDO MARCONDES DE ARAÚJO LEÃO
 
 VALORES DA TARIFA D ÁGUA, PARCELA K2, PARA O PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2020/2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p><p>K2.1 (R$/1000m3) K2.2(R$/hamês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Jaguaribe Apodi (Pequenos Produtores)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>16,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Jaguaribe Apodi(Médio Produtor)</p></td>      <td rowspan="1" colspan="1"><p>179,80</p></td>      <td rowspan="1" colspan="1"><p>22,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Jaguaribe Apodi(Empresas)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>27,99</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="2">Tarifa d'água K2<br>K2.1 (R$/1000m3) K2.2(R$/hamês)</td></tr>
+<tr><td>CEST-CE</td><td>Jaguaribe Apodi (Pequenos Produtores)</td><td></td><td>16,33</td></tr>
+<tr><td></td><td>Jaguaribe Apodi(Médio Produtor)</td><td>179,80</td><td>22,10</td></tr>
+<tr><td></td><td>Jaguaribe Apodi(Empresas)</td><td></td><td>27,99</td></tr>
+</table>
 
 ## ANEXO II — PREVISÃO DE ARRECADAÇÃO DA TARIFA K2 DO PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2020/2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Jaguaribe Apodi</p></td>      <td rowspan="1" colspan="1"><p>4.918.510,75</p></td>      <td rowspan="1" colspan="1"><p>1.546.159,20</p></td>      <td rowspan="1" colspan="1"><p>6.464.669,95</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="3">Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$</td></tr>
+<tr><td>CEST-CE</td><td>Jaguaribe Apodi</td><td>4.918.510,75</td><td>1.546.159,20</td><td>6.464.669,95</td></tr>
+</table>

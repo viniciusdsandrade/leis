@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45914/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45914/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45914"
-sha256_texto: "6d8650f35d3eb157dc9ba9045783e7d49ce52a37e4d93dec532e6f0ed65c8bfc"
+sha256_texto: "a35f7483f441c1a83379b00486e41b7472e11daf42e1f33c1e8b7f274c41c662"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 375, de 6 de setembro de 2013
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DT. EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>85.073.559/0001-02 </p>    </td>    <td>    <p>RODOVERDE TRANSPORTES    RODOVIÁRIOS LTDA </p>    </td>    <td>    <p>19839-002705/2012-89 </p>    </td>    <td>    <p>01/10/2013 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 85.073.559/0001-02 | RODOVERDE TRANSPORTES RODOVIÁRIOS LTDA | 19839-002705/2012-89 | 01/10/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

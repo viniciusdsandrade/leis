@@ -33,7 +33,9 @@ Considerando as informações do Departamento de Atenção à Saúde da Criança
 
 **Art. 1º** Fica desabilitado o Hospital a seguir relacionados como Amigo da Criança.
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>CNPJ/CGC</p></td><td><p>Razão Social</p></td><td><p>Fantasia</p></td><td><p>Município</p></td><td><p>UF</p></td></tr><tr><td><p>2462753</p></td><td><p>CNPJ60975737/0016-38</p></td><td><p>SECRETARIA DE ESTADO DA SAÚDE DO MARANHÃO</p></td><td><p>Hospital São Francisco</p></td><td><p>Grajaú</p></td><td><p>MA</p></td></tr></table>
+| CNES | CNPJ/CGC | Razão Social | Fantasia | Município | UF |
+| --- | --- | --- | --- | --- | --- |
+| 2462753 | CNPJ60975737/0016-38 | SECRETARIA DE ESTADO DA SAÚDE DO MARANHÃO | Hospital São Francisco | Grajaú | MA |
 
 **Art. 2º** O Departamento de Regulação, Avaliação e Controle de Sistemas - DRAC/SAS/MS, excluirá no SIH a habilitação da unidade discriminada no art. 1º desta Portaria.
 

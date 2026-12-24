@@ -29,7 +29,15 @@ O Conselho Federal de Fonoaudiologia, no uso das atribuições legais e regiment
 
 **Art. 4º** A anuidade devida pela pessoa jurídica inscrita nos Conselhos Regionais de Fonoaudiologia, a partir de 1º de janeiro de 2022, será cobrada de acordo com as seguintes classes de capital social:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Faixas</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Capital social</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Valor da anuidade</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 271,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 50.000,00 e até R$ 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 343,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 200.000,00 e até R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 416,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 500.000,00 e até R$ 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 491,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 1.000.000,00 e até R$ 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 565,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 2.000.000,00 e até R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 639,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 713,73</p></td>     </tr>    </tbody>   </table>
+| **Faixas** | **Capital social** | **Valor da anuidade** |
+| --- | --- | --- |
+| 1ª | Até R$ 50.000,00 | R$ 271,03 |
+| 2ª | Acima de R$ 50.000,00 e até R$ 200.000,00 | R$ 343,59 |
+| 3ª | Acima de R$ 200.000,00 e até R$ 500.000,00 | R$ 416,12 |
+| 4ª | Acima de R$ 500.000,00 e até R$ 1.000.000,00 | R$ 491,33 |
+| 5ª | Acima de R$ 1.000.000,00 e até R$ 2.000.000,00 | R$ 565,37 |
+| 6ª | Acima de R$ 2.000.000,00 e até R$ 10.000.000,00 | R$ 639,38 |
+| 7ª | Acima de R$ 10.000.000,00 | R$ 713,73 |
 
 **Art. 5º** No pagamento da anuidade de pessoa jurídica, são válidas as seguintes condições: I - concessão de desconto de 10% (dez por cento) para pagamento efetuado, em cota única, até o dia 31 de janeiro de 2022; II - concessão de desconto de 5% (cinco por cento) para pagamento efetuado, em cota única, até o dia 28 de fevereiro de 2022; III - ausência de desconto para pagamento efetuado, em cota única, até o dia 31 de março de 2022; IV - ausência de desconto para pagamento em 8 (oito) parcelas, mensais e consecutivas, vencendo-se cada uma no último dia dos meses de janeiro, fevereiro, março, abril, maio, junho, julho e agosto. Parágrafo único. A primeira anuidade da Pessoa Jurídica no Conselho Regional será proporcional ao mês da inscrição.
 

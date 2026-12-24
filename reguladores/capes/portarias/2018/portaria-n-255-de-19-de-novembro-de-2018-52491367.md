@@ -37,13 +37,25 @@ Assistente de Ensino ou Pesquisa"
 
 Onde se lê:
 
-<table><tr></tr><tr><td><p>ANEXO III - VALORES DE AUXÍLIO INSTALAÇÃO</p></td></tr><tr><td><p>Tabela 3 - ADICIONAL INSTALAÇÃO DEPENDENTE - APENAS BOLSAS NO EXTERIOR</p></td></tr><tr><td><p>Condição Familiar</p></td><td><p>Dólar Americano</p></td><td><p>Euro</p></td><td><p>Libra</p></td><td><p>Dólar Canadense</p></td><td><p>Dólar Australiano</p></td><td><p>Iene</p></td><td><p>Coroa Sueca</p></td><td><p>Coroa Dinamarquesa</p></td><td><p>Coroa Norueguesa</p></td><td><p>Franco Suíço</p></td></tr><tr><td><p></p></td><td><p>US$</p></td><td><p>€</p></td><td><p>£</p></td><td><p>CAN</p></td><td><p>A$</p></td><td><p>¥</p></td><td><p>SEK</p></td><td><p>DKK</p></td><td><p>NOK</p></td><td><p>CHF</p></td></tr><tr><td><p>1 dependente</p></td><td><p>200,00</p></td><td><p>200,00</p></td><td><p>200,00</p></td><td><p>270,00</p></td><td><p>300,00</p></td><td><p>27070,00</p></td><td><p>1800,00</p></td><td><p>1490,00</p></td><td><p>1620,00</p></td><td><p>240,00</p></td></tr><tr><td><p>2 dependentes</p></td><td><p>400,00</p></td><td><p>400,00</p></td><td><p>400,00</p></td><td><p>540,00</p></td><td><p>600,00</p></td><td><p>54140,00</p></td><td><p>3600,00</p></td><td><p>2980,00</p></td><td><p>3240,00</p></td><td><p>480,00</p></td></tr></table>
+| ANEXO III - VALORES DE AUXÍLIO INSTALAÇÃO |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Tabela 3 - ADICIONAL INSTALAÇÃO DEPENDENTE - APENAS BOLSAS NO EXTERIOR |  |  |  |  |  |  |  |  |  |  |
+| Condição Familiar | Dólar Americano | Euro | Libra | Dólar Canadense | Dólar Australiano | Iene | Coroa Sueca | Coroa Dinamarquesa | Coroa Norueguesa | Franco Suíço |
+|  | US$ | € | £ | CAN | A$ | ¥ | SEK | DKK | NOK | CHF |
+| 1 dependente | 200,00 | 200,00 | 200,00 | 270,00 | 300,00 | 27070,00 | 1800,00 | 1490,00 | 1620,00 | 240,00 |
+| 2 dependentes | 400,00 | 400,00 | 400,00 | 540,00 | 600,00 | 54140,00 | 3600,00 | 2980,00 | 3240,00 | 480,00 |
 
 \*Quando previstos, serão acrescidos aos valores do auxílio instalação do bolsista.
 
 Leia-se:
 
-<table><tr></tr><tr><td><p>ANEXO III - VALORES DE AUXÍLIO INSTALAÇÃO</p></td></tr><tr><td><p>Tabela 3 - ADICIONAL INSTALAÇÃO DEPENDENTE - APENAS BOLSAS NO EXTERIOR</p></td></tr><tr><td><p>Condição Familiar</p></td><td><p>Dólar Americano</p></td><td><p>Euro</p></td><td><p>Libra</p></td><td><p>Dólar Canadense</p></td><td><p>Dólar Australiano</p></td><td><p>Iene</p></td><td><p>Coroa Sueca</p></td><td><p>Coroa Dinamarquesa</p></td><td><p>Coroa Norueguesa</p></td><td><p>Franco Suíço</p></td></tr><tr><td><p></p></td><td><p>US$</p></td><td><p>€</p></td><td><p>£</p></td><td><p>CAN</p></td><td><p>A$</p></td><td><p>¥</p></td><td><p>SEK</p></td><td><p>DKK</p></td><td><p>NOK</p></td><td><p>CHF</p></td></tr><tr><td><p>1 dependente</p></td><td><p>200,00</p></td><td><p>200,00</p></td><td><p>200,00</p></td><td><p>270,00</p></td><td><p>300,00</p></td><td><p>27.070,00</p></td><td><p>1.800,00</p></td><td><p>1.490,00</p></td><td><p>1.620,00</p></td><td><p>240,00</p></td></tr><tr><td><p>2 dependentes</p></td><td><p>400,00</p></td><td><p>400,00</p></td><td><p>400,00</p></td><td><p>540,00</p></td><td><p>600,00</p></td><td><p>5.4140,00</p></td><td><p>3.600,00</p></td><td><p>2.980,00</p></td><td><p>3.240,00</p></td><td><p>480,00</p></td></tr></table>
+| ANEXO III - VALORES DE AUXÍLIO INSTALAÇÃO |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Tabela 3 - ADICIONAL INSTALAÇÃO DEPENDENTE - APENAS BOLSAS NO EXTERIOR |  |  |  |  |  |  |  |  |  |  |
+| Condição Familiar | Dólar Americano | Euro | Libra | Dólar Canadense | Dólar Australiano | Iene | Coroa Sueca | Coroa Dinamarquesa | Coroa Norueguesa | Franco Suíço |
+|  | US$ | € | £ | CAN | A$ | ¥ | SEK | DKK | NOK | CHF |
+| 1 dependente | 200,00 | 200,00 | 200,00 | 270,00 | 300,00 | 27.070,00 | 1.800,00 | 1.490,00 | 1.620,00 | 240,00 |
+| 2 dependentes | 400,00 | 400,00 | 400,00 | 540,00 | 600,00 | 5.4140,00 | 3.600,00 | 2.980,00 | 3.240,00 | 480,00 |
 
 \*Quando previstos, serão acrescidos aos valores do auxílio instalação do bolsista."
 

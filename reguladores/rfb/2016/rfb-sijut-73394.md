@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73394/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73394/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73394"
-sha256_texto: "f01e1340027438c801a98be7c7556f61b2ec17ac29c5f242233af562baf70dff"
+sha256_texto: "b42c265e6d62bd68abbee4156ad594dc29cfdaba21080d4f1e29c5b8ed88a55a"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 3, de 27 de abril de 2016
@@ -27,7 +27,11 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SÃO FRA
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FERNANDO  			RICARDO BILK</p>  		</td>  		<td>  			<p>009.649.419-02</p>  		</td>  		<td>  			<p>10921.720241/2016-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LAURYANA  			STAINIK MOTA</p>  		</td>  		<td>  			<p>105.490.759-50</p>  		</td>  		<td>  			<p>10921.720242/2016-51</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DIOGO  			CESAR DA MAIA</p>  		</td>  		<td>  			<p>009.864.829-27</p>  		</td>  		<td>  			<p>10921.720243/2016-03</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| FERNANDO RICARDO BILK | 009.649.419-02 | 10921.720241/2016-14 |
+| LAURYANA STAINIK MOTA | 105.490.759-50 | 10921.720242/2016-51 |
+| DIOGO CESAR DA MAIA | 009.864.829-27 | 10921.720243/2016-03 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro acima mencionados, deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

@@ -59,4 +59,8 @@ EDUARDO PAZUELLO
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MT</p></td><td><p>SANTO ANTONIO DO LEVERGER</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11756180000120003</p></td><td><p>39750010</p></td><td><p>785.000,00</p></td><td><p>785.000,00</p></td><td><p>10301501985810051</p></td></tr><tr><td><p>RN</p></td><td><p>PENDENCIAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE PENDENCIAS - RN</p></td><td><p>11823949000120005</p></td><td><p>38860008</p></td><td><p>139.884,00</p></td><td><p>139.884,00</p></td><td><p>10301501985810024</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>924.884,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | SANTO ANTONIO DO LEVERGER | FUNDO MUNICIPAL DE SAUDE | 11756180000120003 | 39750010 | 785.000,00 | 785.000,00 | 10301501985810051 |
+| RN | PENDENCIAS | FUNDO MUNICIPAL DE SAUDE DE PENDENCIAS - RN | 11823949000120005 | 38860008 | 139.884,00 | 139.884,00 | 10301501985810024 |
+| TOTAL | 2 PROPOSTAS |  | 924.884,00 |  |  |  |  |

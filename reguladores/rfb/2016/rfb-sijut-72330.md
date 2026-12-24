@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72330/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72330/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72330"
-sha256_texto: "06c8f6439f6c494d06084d3e85ba56a8f36129293f3b44e4d1673f5e7abe49e8"
+sha256_texto: "8ddce31c11f25656046e8cc441ddb66c7afdeddf1e096b3acde6b6430ce55b8f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/SSO nº 4, de 15 de março de 2016
@@ -27,11 +27,29 @@ A INSPETORA-CHEFE DA RECEITA FEDERAL DO BRASIL EM SÃO SEBASTIÃO/SP, no uso das
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Área:  			Engenharia Civil</p>  		</td>  		<td>  			<p>Área:  			Engenharia Metalúrgica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARIA  			HELENA MANGINI VAZ</p>  		</td>  		<td>  			<p>JOSÉ  			MOUTINHO MOREIRA DA SILVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANTONIO  			FRANCISCO DOS SANTOS</p>  		</td>  		<td>  			<p>LUIZ  			CLÁUDIO DE OLIVEIRA COUTO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SIDNEY  			PEREIRA GIL</p>  		</td>  		<td>  			<p>CAROLINE  			SANTA ROSA LANDGRAF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLOS  			DE ALMEIDA</p>  		</td>  		<td>  			<p>-  			sem classificado -</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FERNANDO  			SARMENTO E SOUZA</p>  		</td>  		<td>  			<p>-  			sem classificado -</p>  		</td>  	</tr>  </table>
+| Área: Engenharia Civil | Área: Engenharia Metalúrgica |
+| --- | --- |
+| MARIA HELENA MANGINI VAZ | JOSÉ MOUTINHO MOREIRA DA SILVA |
+| ANTONIO FRANCISCO DOS SANTOS | LUIZ CLÁUDIO DE OLIVEIRA COUTO |
+| SIDNEY PEREIRA GIL | CAROLINE SANTA ROSA LANDGRAF |
+| CARLOS DE ALMEIDA | - sem classificado - |
+| FERNANDO SARMENTO E SOUZA | - sem classificado - |
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Área:  			Engenharia Eletro/Eletrônica</p>  		</td>  		<td>  			<p>Área:  			Engenharia Naval</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDSON  			ANTÔNIO DE OLIVEIRA</p>  		</td>  		<td>  			<p>-  			sem classificado -</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSÉ  			RICARDO PORTILLO NAVAS</p>  		</td>  		<td>  			<p>-  			sem classificado -</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NARCI  			EDSON VENTURINI</p>  		</td>  		<td>  			<p>-  			sem classificado -</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOÃO  			CARLOS DE OLIVEIRA NETO</p>  		</td>  		<td>  			<p>-  			sem classificado -</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDSON  			LUIZ ORTEGA</p>  		</td>  		<td>  			<p>-  			sem classificado -</p>  		</td>  	</tr>  </table>
+| Área: Engenharia Eletro/Eletrônica | Área: Engenharia Naval |
+| --- | --- |
+| EDSON ANTÔNIO DE OLIVEIRA | - sem classificado - |
+| JOSÉ RICARDO PORTILLO NAVAS | - sem classificado - |
+| NARCI EDSON VENTURINI | - sem classificado - |
+| JOÃO CARLOS DE OLIVEIRA NETO | - sem classificado - |
+| EDSON LUIZ ORTEGA | - sem classificado - |
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Área:  			Engenharia Mecânica</p>  		</td>  		<td>  			<p>Área:  			Engenharia Química</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FABIO  			CAMPOS FATALLA</p>  		</td>  		<td>  			<p>JOSÉ  			CARLOS SPERANDEO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HUGO  			VICENTE DA SILVA</p>  		</td>  		<td>  			<p>LUIZ  			AURÉLIO ALONSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JORGE  			SÁ FILHO</p>  		</td>  		<td>  			<p>-  			sem classificado -</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCO  			ANTÔNIO STELLA</p>  		</td>  		<td>  			<p>-  			sem classificado -</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JUZIVAN  			JANUARIO FERREIRA</p>  		</td>  		<td>  			<p>-  			sem classificado -</p>  		</td>  	</tr>  </table>
+| Área: Engenharia Mecânica | Área: Engenharia Química |
+| --- | --- |
+| FABIO CAMPOS FATALLA | JOSÉ CARLOS SPERANDEO |
+| HUGO VICENTE DA SILVA | LUIZ AURÉLIO ALONSO |
+| JORGE SÁ FILHO | - sem classificado - |
+| MARCO ANTÔNIO STELLA | - sem classificado - |
+| JUZIVAN JANUARIO FERREIRA | - sem classificado - |
 
 **Art. 2º** O Setor de Fiscalização e de Controle Aduaneiro – SIANA poderá estabelecer normas complementares que julgar necessárias ao cumprimento da rotina prevista na referida IN RFB nº 1.020/2010.
 

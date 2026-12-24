@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA SAÚDE INTERINO, no uso das atribuições que lhe confer
 
 **Art. 1º** Fica excluída a proposta a seguir descrita, do Anexo da Portaria nº 975/GM/MS, de 24 de abril de 2020, publicada no Diário Oficial da União (DOU) nº 82-B, de 30 de abril de 2020, Seção 1, Edição Extra, página 56.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>CNES</p></td><td><p>VALOR</p></td></tr><tr><td><p>PB</p></td><td><p>JOÃO PESSOA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000319656202000</p></td><td><p>447.810,00</p></td><td><p>71160001</p></td><td><p>447.810,00</p></td><td><p>1030250182E900025</p></td><td><p>2399741</p></td><td><p>447.810,00</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | JOÃO PESSOA | FUNDO MUNICIPAL DE SAUDE | 36000319656202000 | 447.810,00 | 71160001 | 447.810,00 | 1030250182E900025 | 2399741 | 447.810,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

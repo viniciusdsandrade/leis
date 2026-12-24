@@ -23,7 +23,13 @@ O REITOR SUBSTITUTO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE
 
 **Art. 1º** Fica homologada a atualização da estrutura organizacional das unidades abaixo relacionadas, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Unidade</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Setor - Estrutura Organizacional</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Código/Função</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>Porto Velho Zona Norte</p></td>      <td rowspan="1" colspan="1"><p>Coordenação do Curso Técnico em Informática</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Coordenação do Curso Superior de Tecnologia em Sistemas para Internet</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>Avançado São Miguel do Guaporé</p></td>      <td rowspan="1" colspan="1"><p>Coordenação do Curso Técnico em Agronegócio</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reitoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Exames e Admissão</p></td>      <td rowspan="1" colspan="1"><p>CD-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ouvidoria</p></td>      <td rowspan="1" colspan="1"><p>FG-1</p></td>     </tr>    </tbody>   </table>
+| **Unidade** | **Setor - Estrutura Organizacional** | **Código/Função** |
+| --- | --- | --- |
+| *Campus*Porto Velho Zona Norte | Coordenação do Curso Técnico em Informática | FCC |
+|  | Coordenação do Curso Superior de Tecnologia em Sistemas para Internet | FCC |
+| *Campus*Avançado São Miguel do Guaporé | Coordenação do Curso Técnico em Agronegócio | FCC |
+| Reitoria | Coordenação de Exames e Admissão | CD-3 |
+|  | Ouvidoria | FG-1 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

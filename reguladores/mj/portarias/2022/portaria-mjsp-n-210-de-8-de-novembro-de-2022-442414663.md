@@ -67,11 +67,11 @@ Cada parecer desde sua criação até sua assinatura por todas as autoridades co
 
 Conclui-se que cada convênio tem um volume de trabalho de:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>5,04 pareceres x 70,77 dias/parecer = 356,68 dias de esforço</p></td>     </tr>    </tbody>   </table>
+5,04 pareceres x 70,77 dias/parecer = 356,68 dias de esforço
 
 Considerando o custo médio mensal da equipe da Copre (R$ 8.730,67) teríamos um custo total médio de análise de prestação de cada convênio SIAFI de:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>356,68 dias de esforço x R$ 8.721,56 / 30 dias = R$ 103.693,53</p></td>     </tr>    </tbody>   </table>
+356,68 dias de esforço x R$ 8.721,56 / 30 dias = R$ 103.693,53
 
 11\. Contudo, a Controladoria-Geral da União - CGU, na análise informatizada, utilizando Inteligência Artificial, enviou a esta Pasta Ministerial o arquivo para definição de limite de risco do MJSP com o valor de R$ 40.175,00 (quarenta mil e cento e quinze reais).
 
@@ -83,7 +83,18 @@ Considerando o custo médio mensal da equipe da Copre (R$ 8.730,67) teríamos um
 
 14\. Dessa maneira, as faixas de Risco admitidas para a prestação de contas, por meio de procedimentos informatizados, dos convênios e contratos de repasse do Ministério da Justiça e Segurança Pública, cadastrados no módulo de Convênios do Sistema Integrado de Administração Financeira do Governo Federal - Siafi, que foram operacionalizados fora do Sistema de Gestão de Convênios e Contratos de Repasse - Siconv, da Plataforma +Brasil, são as seguintes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Taxa de Rejeição: 8,3590%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas de Risco</p></td>      <td rowspan="1" colspan="1"><p>Qtde</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Custo Análise vs</p><p>Estimativa de Prejuízo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[0,0 a 0,1)</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>R$ 358.433,09</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.013.788,5332</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[0,0 a 0,2)</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.829.665,99</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.723.627,7381</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[0,0 a 0,3)</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.479.344,77</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.418.550,6304</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[0,0 a 0,4)</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>R$ 25.760.834,55</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.890.398,6021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[0,0 a 0,5)</p></td>      <td rowspan="1" colspan="1"><p>110</p></td>      <td rowspan="1" colspan="1"><p>R$ 50.770.913,41</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.799.802,9659</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[0,0 a 0,6)</p></td>      <td rowspan="1" colspan="1"><p>183</p></td>      <td rowspan="1" colspan="1"><p>R$ 85.449.174,22</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.901.042,7863</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[0,0 a 0,7)</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>R$ 120.137.697,80</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.424,7401</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Taxa de Rejeição: 8,3590%</td></tr>
+<tr><td>Faixas de Risco</td><td>Qtde</td><td>Valor</td><td>Custo Análise vs<br>Estimativa de Prejuízo</td></tr>
+<tr><td>[0,0 a 0,1)</td><td>2</td><td>R$ 358.433,09</td><td>R$ 10.013.788,5332</td></tr>
+<tr><td>[0,0 a 0,2)</td><td>13</td><td>R$ 3.829.665,99</td><td>R$ 9.723.627,7381</td></tr>
+<tr><td>[0,0 a 0,3)</td><td>21</td><td>R$ 7.479.344,77</td><td>R$ 9.418.550,6304</td></tr>
+<tr><td>[0,0 a 0,4)</td><td>58</td><td>R$ 25.760.834,55</td><td>R$ 7.890.398,6021</td></tr>
+<tr><td>[0,0 a 0,5)</td><td>110</td><td>R$ 50.770.913,41</td><td>R$ 5.799.802,9659</td></tr>
+<tr><td>[0,0 a 0,6)</td><td>183</td><td>R$ 85.449.174,22</td><td>R$ 2.901.042,7863</td></tr>
+<tr><td>[0,0 a 0,7)</td><td>250</td><td>R$ 120.137.697,80</td><td>R$ 1.424,7401</td></tr>
+</table>
 
 15\. Os órgãos e as entidades concedentes poderão adotar a análise informatizada, com base na Planilha SEI nº 18918952, obedecidos os requisitos exigidos no parágrafo único do art. 3º e nos incisos V e VI do art. 4º da Portaria Interministerial ME/CGU nº 5.548, de 2022.
 

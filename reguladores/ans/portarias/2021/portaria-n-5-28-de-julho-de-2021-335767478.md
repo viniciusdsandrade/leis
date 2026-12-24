@@ -45,16 +45,50 @@ Planos de trabalho
 
 I - Coordenadoria de Ajustamento de Conduta - COAJU/ASSNT/DIRAD/DIFIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PERIODO DO TELETRABALHO:</p></td>      <td rowspan="1" colspan="2"><p>04/2021 a 06/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DO PLANO DE TRABALHO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE ADMNISTRATIVA</p></td>      <td rowspan="1" colspan="1"><p>Nº DE SERVIDORES PARTICIPANTES</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO ALCANÇADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>COAJU</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>130,24%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PERIODO DO TELETRABALHO:</td><td colspan="2">04/2021 a 06/2021</td></tr>
+<tr><td>Nº DO PLANO DE TRABALHO</td><td>UNIDADE ADMNISTRATIVA</td><td>Nº DE SERVIDORES PARTICIPANTES</td><td>RESULTADO ALCANÇADO</td></tr>
+<tr><td>1</td><td>COAJU</td><td>1</td><td>130,24%</td></tr>
+</table>
 
 II - Coordenadoria de Assuntos Normativos e Institucionais - COANI/ASSNT/DIRAD/DIFIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PERIODO DO TELETRABALHO:</p></td>      <td rowspan="1" colspan="2"><p>04/2021 a 06/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DO PLANO DE TRABALHO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE ADMNISTRATIVA</p></td>      <td rowspan="1" colspan="1"><p>Nº DE SERVIDORES PARTICIPANTES</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO ALCANÇADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>COANI</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>110,45%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PERIODO DO TELETRABALHO:</td><td colspan="2">04/2021 a 06/2021</td></tr>
+<tr><td>Nº DO PLANO DE TRABALHO</td><td>UNIDADE ADMNISTRATIVA</td><td>Nº DE SERVIDORES PARTICIPANTES</td><td>RESULTADO ALCANÇADO</td></tr>
+<tr><td>1</td><td>COANI</td><td>1</td><td>110,45%</td></tr>
+</table>
 
 1.2. Assessoria de Informação - ASSIF/DIRAD/DIFIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PERIODO DO TELETRABALHO:</p></td>      <td rowspan="1" colspan="2"><p>04/2021 a 06/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DO PLANO DE TRABALHO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE ADMNISTRATIVA</p></td>      <td rowspan="1" colspan="1"><p>Nº DE SERVIDORES PARTICIPANTES</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO ALCANÇADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>ASSIF</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>122,95%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PERIODO DO TELETRABALHO:</td><td colspan="2">04/2021 a 06/2021</td></tr>
+<tr><td>Nº DO PLANO DE TRABALHO</td><td>UNIDADE ADMNISTRATIVA</td><td>Nº DE SERVIDORES PARTICIPANTES</td><td>RESULTADO ALCANÇADO</td></tr>
+<tr><td>1</td><td>ASSIF</td><td>1</td><td>122,95%</td></tr>
+</table>
 
 1.3 - Gerência-Geral de Operações Fiscalizatórias - GGOFI/DIRAD/DIFIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PERIODO DO TELETRABALHO:</p></td>      <td rowspan="1" colspan="2"><p>04/2021 a 06/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DO PLANO DE TRABALHO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE ADMNISTRATIVA</p></td>      <td rowspan="1" colspan="1"><p>Nº DE SERVIDORES PARTICIPANTES</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO ALCANÇADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>GEPJI</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>104,19%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>NUCLEO-BA</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>109,52%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>NUCLEO-CE</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>109,51%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>NUCLEO-DF</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>143,48%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>NUCLEO-MT</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>129,09%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>NUCLEO-PA</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>132,88%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>NUCLEO-PE</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>117,70%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>NUCLEO-PR</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>111,70%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>NUCLEO-RJ</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>108,69%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>NUCLEO-RP</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>113,56%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>NUCLEO-RS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>111,92%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>NUCLEO-SP</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>129,91%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>COMEA</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>101,41%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>COTNA</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>107,05%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>COCEN</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>111,65%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PERIODO DO TELETRABALHO:</td><td colspan="2">04/2021 a 06/2021</td></tr>
+<tr><td>Nº DO PLANO DE TRABALHO</td><td>UNIDADE ADMNISTRATIVA</td><td>Nº DE SERVIDORES PARTICIPANTES</td><td>RESULTADO ALCANÇADO</td></tr>
+<tr><td>1</td><td>GEPJI</td><td>13</td><td>104,19%</td></tr>
+<tr><td>2</td><td>NUCLEO-BA</td><td>6</td><td>109,52%</td></tr>
+<tr><td>3</td><td>NUCLEO-CE</td><td>1</td><td>109,51%</td></tr>
+<tr><td>4</td><td>NUCLEO-DF</td><td>5</td><td>143,48%</td></tr>
+<tr><td>5</td><td>NUCLEO-MT</td><td>1</td><td>129,09%</td></tr>
+<tr><td>6</td><td>NUCLEO-PA</td><td>4</td><td>132,88%</td></tr>
+<tr><td>7</td><td>NUCLEO-PE</td><td>11</td><td>117,70%</td></tr>
+<tr><td>8</td><td>NUCLEO-PR</td><td>3</td><td>111,70%</td></tr>
+<tr><td>9</td><td>NUCLEO-RJ</td><td>3</td><td>108,69%</td></tr>
+<tr><td>10</td><td>NUCLEO-RP</td><td>3</td><td>113,56%</td></tr>
+<tr><td>11</td><td>NUCLEO-RS</td><td>1</td><td>111,92%</td></tr>
+<tr><td>12</td><td>NUCLEO-SP</td><td>8</td><td>129,91%</td></tr>
+<tr><td>13</td><td>COMEA</td><td>15</td><td>101,41%</td></tr>
+<tr><td>14</td><td>COTNA</td><td>21</td><td>107,05%</td></tr>
+<tr><td>15</td><td>COCEN</td><td>4</td><td>111,65%</td></tr>
+</table>

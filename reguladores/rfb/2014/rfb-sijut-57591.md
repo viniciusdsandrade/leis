@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57591/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57591/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57591"
-sha256_texto: "aa6a7533269e0b8b77ec3c7c6029432c5642d18b06317047c3d7d72f3786b3fd"
+sha256_texto: "7e8d89015827249617afccc0d67da139ba953ffebbf39852ad8812206b900413"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 181, de 23 de outubro de 2014
@@ -27,7 +27,13 @@ DECLARA:
 
 **Art. 1º** Fica autorizado o fornecimento de 2.346 (dois mil trezentos e quarenta e seis) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Bodega Solandes S/A, localizado em Olascoaga , 755, CPN 5500, Mendoza – Argentina.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco Fino Chardonnay</p>  		</td>  		<td>  			<p>Solandes</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>12,6%</p>  		</td>  		<td>  			<p>336</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Cabernet Sauvignon Colección Roble</p>  		</td>  		<td>  			<p>Solandes</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>14,5%</p>  		</td>  		<td>  			<p>300</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Malbec Colección Roble</p>  		</td>  		<td>  			<p>Solandes</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>14,9%</p>  		</td>  		<td>  			<p>780</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Malbec Roble</p>  		</td>  		<td>  			<p>Solandes</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>14,3%</p>  		</td>  		<td>  			<p>450</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Malbec/Malbec Roble</p>  		</td>  		<td>  			<p>Solandes</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>14,9%</p>  		</td>  		<td>  			<p>480</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco de Mesa Seco Fino Chardonnay | Solandes | 750 ml | 2014 | 12,6% | 336 |
+| Vinho Tinto de Mesa Seco Fino Cabernet Sauvignon Colección Roble | Solandes | 750 ml | 2013 | 14,5% | 300 |
+| Vinho Tinto de Mesa Seco Fino Malbec Colección Roble | Solandes | 750 ml | 2013 | 14,9% | 780 |
+| Vinho Tinto de Mesa Seco Fino Malbec Roble | Solandes | 750 ml | 2013 | 14,3% | 450 |
+| Vinho Tinto de Mesa Seco Fino Malbec/Malbec Roble | Solandes | 750 ml | 2013 | 14,9% | 480 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

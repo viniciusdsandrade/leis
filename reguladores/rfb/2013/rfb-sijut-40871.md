@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40871/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40871/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40871"
-sha256_texto: "70753c601536ae3cb4f09d734f39188c56a6b2cb3fdea8dc028de61959b429aa"
+sha256_texto: "5425e5dd4f031e02bdef9be708bdc3adbe6cc89489abedfa66bd97a1eedc0854"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 62, de 5 de abril de 2013
@@ -25,7 +25,15 @@ O INSPETOR CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1°** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>KEYLA DE    OLIVEIRA VARGAS</p>    </td>    <td>    <p>133.761.487-40</p>    </td>    <td>    <p>12466.723272/2011-54</p>    </td>   </tr>   <tr>    <td>    <p>RODRIGO LAYBER MULLER</p>    </td>    <td>    <p>129.189.537-09</p>    </td>    <td>    <p>12466.720882/2012-87</p>    </td>   </tr>   <tr>    <td>    <p>RAFAEL    MATTOS DA SILVA</p>    </td>    <td>    <p>130.942.837-99</p>    </td>    <td>    <p>12466.722355/2012-15</p>    </td>   </tr>   <tr>    <td>    <p>RAQUEL    PAGOTTO</p>    </td>    <td>    <p>075.716.427-79</p>    </td>    <td>    <p>12466.722684/2012-58</p>    </td>   </tr>   <tr>    <td>    <p>ROBERTO    ALVES DE SOUZA</p>    </td>    <td>    <p>031.411.077-18</p>    </td>    <td>    <p>12466.723617/2012-51</p>    </td>   </tr>   <tr>    <td>    <p>ANGELO    RODRIGUES BRITO</p>    </td>    <td>    <p>093.387.047-77</p>    </td>    <td>    <p>12466.723744/2012-50</p>    </td>   </tr>   <tr>    <td>    <p>MARCILIO    TIETZ</p>    </td>    <td>    <p>007.700.987-89</p>    </td>    <td>    <p>12466.723999/2012-12</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| KEYLA DE OLIVEIRA VARGAS | 133.761.487-40 | 12466.723272/2011-54 |
+| RODRIGO LAYBER MULLER | 129.189.537-09 | 12466.720882/2012-87 |
+| RAFAEL MATTOS DA SILVA | 130.942.837-99 | 12466.722355/2012-15 |
+| RAQUEL PAGOTTO | 075.716.427-79 | 12466.722684/2012-58 |
+| ROBERTO ALVES DE SOUZA | 031.411.077-18 | 12466.723617/2012-51 |
+| ANGELO RODRIGUES BRITO | 093.387.047-77 | 12466.723744/2012-50 |
+| MARCILIO TIETZ | 007.700.987-89 | 12466.723999/2012-12 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

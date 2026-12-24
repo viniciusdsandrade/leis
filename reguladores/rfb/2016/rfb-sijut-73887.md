@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73887/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73887/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73887"
-sha256_texto: "98230db0f802e1216fad98b14fbe135ab9d047bd8104f20f06a17d60e9f76401"
+sha256_texto: "02f9dc5cc1309d31b38e5bde127be57562605cf92a159d5e4f55b5dc8ffec6eb"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 40, de 10 de maio de 2016
@@ -25,11 +25,15 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIRO, no us
 
 Art. 1~~º~~ Excluída a seguinte inscrição do registro de Ajudantes de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANA  			EMILIA VIANA DE OLIVEIRA</p>  		</td>  		<td>  			<p>109.052.917-19</p>  		</td>  		<td>  			<p>10074.720152/2016-98</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| ANA EMILIA VIANA DE OLIVEIRA | 109.052.917-19 | 10074.720152/2016-98 |
 
 **Art. 2º** Incluída a seguinte inscrição no registro de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANA  			EMILIA VIANA DE OLIVEIRA</p>  		</td>  		<td>  			<p>109.052.917-19</p>  		</td>  		<td>  			<p>10074.720152/2016-98</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| ANA EMILIA VIANA DE OLIVEIRA | 109.052.917-19 | 10074.720152/2016-98 |
 
 Art 3º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62676/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62676/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62676"
-sha256_texto: "bd8c3be8c1164b8393e5730c53b59a6098f2beeea1304345718d06071eb02036"
+sha256_texto: "a461d85cbcb67c9830a0bf80c99c5807fe01435e589ac7ee4c1b753a94633f38"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 43, de 16 de março de 2015
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II e XI do art. 5º da Lei no 9.964, de 10 de abril de 2000, as pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado nos processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>Nome  			Empresarial</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>48.228.654/0001-01</p>  		</td>  		<td>  			<p>MARCOBEL  			UTILIDADES DOMÉSTICAS LTDA - ME</p>  		</td>  		<td>  			<p>16152.720.147/2014-20</p>  		</td>  	</tr>  </table>
+| CNPJ | Nome Empresarial | Processo |
+| --- | --- | --- |
+| 48.228.654/0001-01 | MARCOBEL UTILIDADES DOMÉSTICAS LTDA - ME | 16152.720.147/2014-20 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -37,7 +37,9 @@ Considerando a documentação apresentada pelo Município de Diadema/SP na Propo
 
 **Art. 1º** Fica habilitado o Serviço Hospitalar de Referência (SHR) a seguir descrito para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde (SUS), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>Nº TOTAL DE LEITOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>351380</p></td><td><p>SP</p></td><td><p>DIADEMA</p></td><td><p>HOSPITAL MUNICIPAL DE DIADEMA</p></td><td><p>2080028</p></td><td><p>MUNICIPAL</p></td><td><p>15549</p></td><td><p>06.36 - SERVIÇOS HOSPITALARES DE REFERENCIA PARA ATENCAO AS PESSOAS COM SOFRIMENTO OU TRANSTORNO MENTAL INCLUINDO AQUELAS COM NECESSIDADES DECORRENTES DO USO DE ALCOOL E OUTRAS DROGAS</p></td><td><p>10</p></td><td><p>10</p></td><td><p>673.213,20</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | Nº TOTAL DE LEITOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 351380 | SP | DIADEMA | HOSPITAL MUNICIPAL DE DIADEMA | 2080028 | MUNICIPAL | 15549 | 06.36 - SERVIÇOS HOSPITALARES DE REFERENCIA PARA ATENCAO AS PESSOAS COM SOFRIMENTO OU TRANSTORNO MENTAL INCLUINDO AQUELAS COM NECESSIDADES DECORRENTES DO USO DE ALCOOL E OUTRAS DROGAS | 10 | 10 | 673.213,20 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC) -, no montante anual de R$ 673.213,20, (seiscentos e setenta e três mil duzentos e treze reais e vinte centavos) a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado de São Paulo e Município de Diadema.
 

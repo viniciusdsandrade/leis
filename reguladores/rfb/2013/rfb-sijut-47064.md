@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47064/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47064/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47064"
-sha256_texto: "b586e2af461459310a9177319bf9a5629aebc1218304cc77157a33b5ff94cd64"
+sha256_texto: "c793c19c08a56f3c54d3bd6ff65e559b13a36542229c33880a8e7e5bef228a73"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 18, de 16 de outubro de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE SUBSTITUTO DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM PORTO 
 
 **Art. 1º** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>   </tr>   <tr>    <td>    <p>006.458.150-04</p>    </td>    <td>    <p>LEONARDO CAETANO MARTINI</p>    </td>    <td>    <p>10521.721042/2013-85</p>    </td>   </tr>  </table>
+| PROCESSO | CONTRIBUINTE | CNPJ |
+| --- | --- | --- |
+| 006.458.150-04 | LEONARDO CAETANO MARTINI | 10521.721042/2013-85 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

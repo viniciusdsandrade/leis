@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143840
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143840/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143840"
-sha256_texto: "3374c5c968abe274ce0e514d50a45b75cc5d92c1974b751952ed7949528008d5"
+sha256_texto: "c5e2829cbeeaf2169f25a992d66cb6c606cd9458803cd042be542a05ea3ec863"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 74, de 30 de abril de 1990
@@ -25,9 +25,31 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 13 de março a 30 de abril de 1990, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>13.03.90</p>    </td>    <td>    <p>36,1018</p>    </td>   </tr>   <tr>    <td>    <p>14.03.90</p>    </td>    <td>    <p>37,0320</p>    </td>   </tr>   <tr>    <td>    <p>15.03.90</p>    </td>    <td>    <p>37,9862</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 13.03.90 | 36,1018 |
+| 14.03.90 | 37,0320 |
+| 15.03.90 | 37,9862 |
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>16.03.90</p>    </td>    <td>    <p>38,9649</p>    </td>   </tr>   <tr>    <td>    <p>17.03.90</p>    </td>    <td>    <p>39,9689</p>    </td>   </tr>   <tr>    <td>    <p>18.03.90</p>    </td>    <td>    <p>39,9689</p>    </td>   </tr>   <tr>    <td>    <p>19.03.90</p>    </td>    <td>    <p>39,9689</p>    </td>   </tr>   <tr>    <td>    <p>20.03.90</p>    </td>    <td>    <p>40,1420</p>    </td>   </tr>   <tr>    <td>    <p>21.03.90</p>    </td>    <td>    <p>40,3158</p>    </td>   </tr>   <tr>    <td>    <p>22.03.90</p>    </td>    <td>    <p>40,4904</p>    </td>   </tr>   <tr>    <td>    <p>23.03.90</p>    </td>    <td>    <p>40,6658</p>    </td>   </tr>   <tr>    <td>    <p>24.03.90</p>    </td>    <td>    <p>40,8419</p>    </td>   </tr>   <tr>    <td>    <p>25.03.90</p>    </td>    <td>    <p>40,8419</p>    </td>   </tr>   <tr>    <td>    <p>26.03.90</p>    </td>    <td>    <p>40,8419</p>    </td>   </tr>   <tr>    <td>    <p>27.03.90</p>    </td>    <td>    <p>41,0188</p>    </td>   </tr>   <tr>    <td>    <p>28.03.90</p>    </td>    <td>    <p>41,1965</p>    </td>   </tr>   <tr>    <td>    <p>29.03.90</p>    </td>    <td>    <p>41,3749</p>    </td>   </tr>   <tr>    <td>    <p>30.03.90</p>    </td>    <td>    <p>41,5541</p>    </td>   </tr>   <tr>    <td>    <p>31.03.90</p>    </td>    <td>    <p>41,7340</p>    </td>   </tr>   <tr>    <td>    <p>01.04 a 30.04.90</p>    </td>    <td>    <p>41,7340</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 16.03.90 | 38,9649 |
+| 17.03.90 | 39,9689 |
+| 18.03.90 | 39,9689 |
+| 19.03.90 | 39,9689 |
+| 20.03.90 | 40,1420 |
+| 21.03.90 | 40,3158 |
+| 22.03.90 | 40,4904 |
+| 23.03.90 | 40,6658 |
+| 24.03.90 | 40,8419 |
+| 25.03.90 | 40,8419 |
+| 26.03.90 | 40,8419 |
+| 27.03.90 | 41,0188 |
+| 28.03.90 | 41,1965 |
+| 29.03.90 | 41,3749 |
+| 30.03.90 | 41,5541 |
+| 31.03.90 | 41,7340 |
+| 01.04 a 30.04.90 | 41,7340 |
 
 SANDRO MARTINS SILVA
 

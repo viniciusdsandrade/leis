@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69440/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69440/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69440"
-sha256_texto: "e661686f83a3fbe0e0c1be419c7eafe71f8870836e9a7d77eb38557529ca0c30"
+sha256_texto: "964e663a0b2880e962e71235f3707a52366ecf09c08bb1ae6140e3a99742bb9d"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/ATA nº 85, de 25 de outubro de 2012
@@ -27,7 +27,12 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM ARAÇATUBA/SP, tendo em vista a comp
 
 Novo segmento
 
-<table>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>Nome  			Empresarial   			</p>  		</td>  		<td>  			<p>Processo  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>45.540.994/0001-77  			  			</p>  		</td>  		<td>  			<p>INDÚSTRIA  			E COMÉRCIO DE PERFILADOS ARAÇATUBA LTDA ME   			</p>  		</td>  		<td>  			<p>15864.720.033/2012-29  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>47.645.262/0001-77  			  			</p>  		</td>  		<td>  			<p>JOSÉ  			CARLOS GREJO ME   			</p>  		</td>  		<td>  			<p>15864.720.041/2012-75  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.551.407/0001-85  			  			</p>  		</td>  		<td>  			<p>WAKABAYASHI  			TRATORES E VEÍCULOS LTDA - ME   			</p>  		</td>  		<td>  			<p>15864.720.040/2012-21  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>64.115.058/0001-63  			  			</p>  		</td>  		<td>  			<p>NIVALDO  			FERREIRA DESSOTI ME   			</p>  		</td>  		<td>  			<p>15864.720.036/2012-62  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | Nome Empresarial | Processo |
+| --- | --- | --- |
+| 45.540.994/0001-77 | INDÚSTRIA E COMÉRCIO DE PERFILADOS ARAÇATUBA LTDA ME | 15864.720.033/2012-29 |
+| 47.645.262/0001-77 | JOSÉ CARLOS GREJO ME | 15864.720.041/2012-75 |
+| 50.551.407/0001-85 | WAKABAYASHI TRATORES E VEÍCULOS LTDA - ME | 15864.720.040/2012-21 |
+| 64.115.058/0001-63 | NIVALDO FERREIRA DESSOTI ME | 15864.720.036/2012-62 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -33,7 +33,33 @@ RAIMUNDO CARREIRO
 
 ## ANEXOS
 
-<table><tr><td><p>ÓRGÃO: 03000 - Tribunal de Contas da União</p></td></tr><tr><td><p>UNIDADE: 03101 - Tribunal de Contas da União</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0550</p></td><td><p>Controle Externo</p></td><td><p>12.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividades</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>01 032</p></td><td><p>0550 4018</p></td><td><p>Fiscalização da Aplicação dos Recursos Públicos Federais</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>12.000.000</p></td></tr><tr><td><p>01 032</p></td><td><p>0550 4018 0001</p></td><td><p>Fiscalização da Aplicação dos Recursos Públicos Federais - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>12.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>12.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>12.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>12.000.000</p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>ÓRGÃO: 03000 - Tribunal de Contas da União</p></td></tr><tr><td><p>UNIDADE: 03101 - Tribunal de Contas da União</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0550</p></td><td><p>Controle Externo</p></td><td><p>12.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividades</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>01 032</p></td><td><p>0550 4018</p></td><td><p>Fiscalização da Aplicação dos Recursos Públicos Federais</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>12.000.000</p></td></tr><tr><td><p>01 032</p></td><td><p>0550 4018 0001</p></td><td><p>Fiscalização da Aplicação dos Recursos Públicos Federais - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>12.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>12.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>12.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>12.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td></tr></table>
+| ÓRGÃO: 03000 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 03101 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0550 | Controle Externo | 12.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 01 032 | 0550 4018 | Fiscalização da Aplicação dos Recursos Públicos Federais |  |  |  |  |  |  | 12.000.000 |
+| 01 032 | 0550 4018 0001 | Fiscalização da Aplicação dos Recursos Públicos Federais - Nacional |  |  |  |  |  |  | 12.000.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 12.000.000 |
+| TOTAL - FISCAL | 12.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 12.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 03000 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 03101 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0550 | Controle Externo | 12.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 01 032 | 0550 4018 | Fiscalização da Aplicação dos Recursos Públicos Federais |  |  |  |  |  |  | 12.000.000 |
+| 01 032 | 0550 4018 0001 | Fiscalização da Aplicação dos Recursos Públicos Federais - Nacional |  |  |  |  |  |  | 12.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 12.000.000 |
+| TOTAL - FISCAL | 12.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 12.000.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO III
 
@@ -45,7 +71,22 @@ Outras Despesas Correntes.
 
 Em Reais
 
-<table><tr></tr><tr><td><p></p></td><td><p>Fonte 0100</p></td></tr><tr><td><p>Mês</p></td><td><p>Outras Despesas Correntes ODC</p></td><td><p>ODC-Benefícios</p></td><td><p>ODC - Benefícios Auxílio Funeral</p></td><td><p>Outras Despesas Correntes ODC (Discricionárias da Folha de Pessoal)</p></td></tr><tr><td><p>Janeiro</p></td><td><p>15.688.410,00</p></td><td><p>6.135.004,00</p></td><td><p>73.506,00</p></td><td><p>366.667,00</p></td></tr><tr><td><p>Fevereiro</p></td><td><p>15.688.410,00</p></td><td><p>6.135.004,00</p></td><td><p>73.506,00</p></td><td><p>366.667,00</p></td></tr><tr><td><p>Março</p></td><td><p>15.688.410,00</p></td><td><p>6.135.004,00</p></td><td><p>73.506,00</p></td><td><p>366.667,00</p></td></tr><tr><td><p>Abril</p></td><td><p>15.688.410,00</p></td><td><p>6.135.004,00</p></td><td><p>73.506,00</p></td><td><p>366.667,00</p></td></tr><tr><td><p>Maio</p></td><td><p>15.688.410,00</p></td><td><p>6.135.004,00</p></td><td><p>73.506,00</p></td><td><p>366.667,00</p></td></tr><tr><td><p>Junho</p></td><td><p>15.688.410,00</p></td><td><p>6.135.004,00</p></td><td><p>73.506,00</p></td><td><p>366.667,00</p></td></tr><tr><td><p>Julho</p></td><td><p>15.688.410,00</p></td><td><p>6.135.004,00</p></td><td><p>73.506,00</p></td><td><p>366.667,00</p></td></tr><tr><td><p>Agosto</p></td><td><p>13.288.409,00</p></td><td><p>6.135.004,00</p></td><td><p>73.506,00</p></td><td><p>366.667,00</p></td></tr><tr><td><p>Setembro</p></td><td><p>13.288.409,00</p></td><td><p>6.135.004,00</p></td><td><p>73.506,00</p></td><td><p>366.667,00</p></td></tr><tr><td><p>Outubro</p></td><td><p>13.288.409,00</p></td><td><p>6.135.004,00</p></td><td><p>73.506,00</p></td><td><p>366.667,00</p></td></tr><tr><td><p>Novembro</p></td><td><p>13.288.409,00</p></td><td><p>6.135.004,00</p></td><td><p>73.506,00</p></td><td><p>366.667,00</p></td></tr><tr><td><p>Dezembro</p></td><td><p>13.288.408,00</p></td><td><p>6.135.000,00</p></td><td><p>73.498,00</p></td><td><p>366.663,00</p></td></tr><tr><td><p>Total</p></td><td><p>176.260.914,00</p></td><td><p>73.620.044,00</p></td><td><p>882.064,00</p></td><td><p>4.400.000,00</p></td></tr></table>
+|  | Fonte 0100 |  |  |  |
+| --- | --- | --- | --- | --- |
+| Mês | Outras Despesas Correntes ODC | ODC-Benefícios | ODC - Benefícios Auxílio Funeral | Outras Despesas Correntes ODC (Discricionárias da Folha de Pessoal) |
+| Janeiro | 15.688.410,00 | 6.135.004,00 | 73.506,00 | 366.667,00 |
+| Fevereiro | 15.688.410,00 | 6.135.004,00 | 73.506,00 | 366.667,00 |
+| Março | 15.688.410,00 | 6.135.004,00 | 73.506,00 | 366.667,00 |
+| Abril | 15.688.410,00 | 6.135.004,00 | 73.506,00 | 366.667,00 |
+| Maio | 15.688.410,00 | 6.135.004,00 | 73.506,00 | 366.667,00 |
+| Junho | 15.688.410,00 | 6.135.004,00 | 73.506,00 | 366.667,00 |
+| Julho | 15.688.410,00 | 6.135.004,00 | 73.506,00 | 366.667,00 |
+| Agosto | 13.288.409,00 | 6.135.004,00 | 73.506,00 | 366.667,00 |
+| Setembro | 13.288.409,00 | 6.135.004,00 | 73.506,00 | 366.667,00 |
+| Outubro | 13.288.409,00 | 6.135.004,00 | 73.506,00 | 366.667,00 |
+| Novembro | 13.288.409,00 | 6.135.004,00 | 73.506,00 | 366.667,00 |
+| Dezembro | 13.288.408,00 | 6.135.000,00 | 73.498,00 | 366.663,00 |
+| Total | 176.260.914,00 | 73.620.044,00 | 882.064,00 | 4.400.000,00 |
 
 ## ANEXO IV
 
@@ -55,4 +96,19 @@ Em Reais
 
 Investimentos
 
-<table><tr><td><p>Em Reais</p></td><td></td></tr><tr><td><p>Mês</p></td><td><p>Investimentos</p></td></tr><tr><td><p>Janeiro</p></td><td><p>1.870.394,00</p></td></tr><tr><td><p>Fevereiro</p></td><td><p>1.870.394,00</p></td></tr><tr><td><p>Março</p></td><td><p>1.870.394,00</p></td></tr><tr><td><p>Abril</p></td><td><p>1.870.394,00</p></td></tr><tr><td><p>Maio</p></td><td><p>1.870.394,00</p></td></tr><tr><td><p>Junho</p></td><td><p>1.870.394,00</p></td></tr><tr><td><p>Julho</p></td><td><p>1.870.394,00</p></td></tr><tr><td><p>Agosto</p></td><td><p>4.270.393,00</p></td></tr><tr><td><p>Setembro</p></td><td><p>4.270.393,00</p></td></tr><tr><td><p>Outubro</p></td><td><p>4.270.393,00</p></td></tr><tr><td><p>Novembro</p></td><td><p>4.270.393,00</p></td></tr><tr><td><p>Dezembro</p></td><td><p>4.270.393,00</p></td></tr><tr><td><p>Total</p></td><td><p>34.444.723,00</p></td></tr></table>
+| Em Reais |  |
+| --- | --- |
+| Mês | Investimentos |
+| Janeiro | 1.870.394,00 |
+| Fevereiro | 1.870.394,00 |
+| Março | 1.870.394,00 |
+| Abril | 1.870.394,00 |
+| Maio | 1.870.394,00 |
+| Junho | 1.870.394,00 |
+| Julho | 1.870.394,00 |
+| Agosto | 4.270.393,00 |
+| Setembro | 4.270.393,00 |
+| Outubro | 4.270.393,00 |
+| Novembro | 4.270.393,00 |
+| Dezembro | 4.270.393,00 |
+| Total | 34.444.723,00 |

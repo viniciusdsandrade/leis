@@ -222,7 +222,12 @@ Redação original, efeitos até 31.07.13.
 
 I - com relação ao § 1º:
 
-<table><tbody><tr><td rowspan="2"></td> <td colspan="3"> <p>Alíquota interna na unidade federada de destino</p> </td> </tr><tr><td> <p>17%</p> </td> <td> <p>18%</p> </td> <td> <p>19%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>56,87%</p> </td> <td> <p>58,78%</p> </td> <td> <p>60,74%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 12%</p> </td> <td> <p>48,43%</p> </td> <td> <p>50,24%</p> </td> <td> <p>52,10%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="3">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>56,87%</td><td>58,78%</td><td>60,74%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>48,43%</td><td>50,24%</td><td>52,10%</td></tr>
+</table>
 
 II - nas demais hipóteses, o remetente deverá calcular a correspondente MVA ajustada, na forma do § 1º.
 
@@ -388,8 +393,46 @@ Nova redação dada ao ANEXO ÚNICO pelo Prot. ICMS 79/16, efeitos a partir de 0
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM</p> </td> <td> <p>Descrição</p> </td> <td> <p>MVA ST</p> </td> </tr><tr><td> <p>1.</p> </td> <td> <p>09.001.00</p> </td> <td> <p>8539</p> </td> <td> <p>Lâmpadas elétricas</p> </td> <td> <p>60,03</p> </td> </tr><tr><td> <p>2.</p> </td> <td> <p>09.002.00</p> </td> <td> <p>8540</p> </td> <td> <p>Lâmpadas eletrônicas</p> </td> <td> <p>102,31</p> </td> </tr><tr><td> <p>3.</p> </td> <td> <p>09.003.00</p> </td> <td> <p>8504.10.00</p> </td> <td> <p>Reatores para lâmpadas ou tubos de descargas</p> </td> <td> <p>53,13</p> </td> </tr><tr><td> <p>4.</p> </td> <td> <p>09.004.00</p> </td> <td> <p>8536.50</p> </td> <td> <p>“Starter”</p> </td> <td> <p>102,31</p> </td> </tr><tr><td colspan="5"> <p>Nova redação dada pelo Prot. ICMS 33/23, efeitos a partir de 14.12.23.</p> </td> </tr><tr><td> <p>5.</p> </td> <td> <p>09.005.00</p> </td> <td> <p>8539.52.00</p> </td> <td> <p>Lâmpadas de LED (Diodos Emissores de Luz)</p> </td> <td> <p>63,67</p> </td> </tr><tr><td colspan="5"> <p>Redação anterior dada pelo Prot. ICMS 18/19, efeitos de 09.05.19 até 13.12.23.</p> </td> </tr><tr><td> <p>5.</p> </td> <td> <p>09.005.00</p> </td> <td> <p>8543.70.99</p> </td> <td> <p>Lâmpadas de LED (Diodos Emissores de Luz)</p> </td> <td> <p>63,67</p> </td> </tr><tr><td colspan="5"> <p>Redação original.</p> </td> </tr><tr><td> <p>5.</p> </td> <td> <p>09.005.00</p> </td> <td> <p>8543.70.99</p> </td> <td> <p>Lâmpadas de LED (Diodos Emissores de Luz)</p> </td> <td> <p>63,67</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Item</td><td>CEST</td><td>NCM</td><td>Descrição</td><td>MVA ST</td></tr>
+<tr><td>1.</td><td>09.001.00</td><td>8539</td><td>Lâmpadas elétricas</td><td>60,03</td></tr>
+<tr><td>2.</td><td>09.002.00</td><td>8540</td><td>Lâmpadas eletrônicas</td><td>102,31</td></tr>
+<tr><td>3.</td><td>09.003.00</td><td>8504.10.00</td><td>Reatores para lâmpadas ou tubos de descargas</td><td>53,13</td></tr>
+<tr><td>4.</td><td>09.004.00</td><td>8536.50</td><td>“Starter”</td><td>102,31</td></tr>
+<tr><td colspan="5">Nova redação dada pelo Prot. ICMS 33/23, efeitos a partir de 14.12.23.</td></tr>
+<tr><td>5.</td><td>09.005.00</td><td>8539.52.00</td><td>Lâmpadas de LED (Diodos Emissores de Luz)</td><td>63,67</td></tr>
+<tr><td colspan="5">Redação anterior dada pelo Prot. ICMS 18/19, efeitos de 09.05.19 até 13.12.23.</td></tr>
+<tr><td>5.</td><td>09.005.00</td><td>8543.70.99</td><td>Lâmpadas de LED (Diodos Emissores de Luz)</td><td>63,67</td></tr>
+<tr><td colspan="5">Redação original.</td></tr>
+<tr><td>5.</td><td>09.005.00</td><td>8543.70.99</td><td>Lâmpadas de LED (Diodos Emissores de Luz)</td><td>63,67</td></tr>
+</table>
 
 Redação original, efeitos até 31.01.17.
 
-<table><tbody><tr><td> <p>ANEXO</p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p>RIO DE JANEIRO</p> <p>Superintendência de Planejamento Fiscal</p> <p>Rua Buenos Aires, 29 - 5 º andar</p> <p>20070 - Rio de Janeiro - RJ</p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p>SÃO PAULO</p> <p>Coordenação de Administração Tributária</p> <p>Av. Rangel Pestana, 300 - 8º andar</p> <p>01091 - São Paulo - SP</p> </td> </tr><tr><td> <p> </p> </td> </tr><tr><td> <p>AMAZONAS</p> <p>Av. André Araújo - 150</p> <p>Bairro do Aleixo</p> <p>Secretaria da Fazenda</p> <p>69000 - Manaus - AM</p> </td> </tr></tbody></table>
+ANEXO
+
+RIO DE JANEIRO
+
+Superintendência de Planejamento Fiscal
+
+Rua Buenos Aires, 29 - 5 º andar
+
+20070 - Rio de Janeiro - RJ
+
+SÃO PAULO
+
+Coordenação de Administração Tributária
+
+Av. Rangel Pestana, 300 - 8º andar
+
+01091 - São Paulo - SP
+
+AMAZONAS
+
+Av. André Araújo - 150
+
+Bairro do Aleixo
+
+Secretaria da Fazenda
+
+69000 - Manaus - AM

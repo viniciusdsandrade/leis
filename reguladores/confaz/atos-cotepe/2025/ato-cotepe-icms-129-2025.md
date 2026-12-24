@@ -29,7 +29,12 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Fazenda do Estado da B
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: BAHIA</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>BA</p> </td> <td> <p>11.230.625/0003-28</p> </td> <td> <p>011.634.807</p> </td> <td> <p>SPE TIETA LTDA</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>BA</p> </td> <td> <p>15.373.711/0001-89</p> </td> <td> <p>100.936.939</p> </td> <td> <p>PETROLINKED EQUIPAMENTOS E SERVICOS LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: BAHIA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>4</td><td>BA</td><td>11.230.625/0003-28</td><td>011.634.807</td><td>SPE TIETA LTDA</td></tr>
+<tr><td>11</td><td>BA</td><td>15.373.711/0001-89</td><td>100.936.939</td><td>PETROLINKED EQUIPAMENTOS E SERVICOS LTDA</td></tr>
+</table>
 
 ”.
 
@@ -37,7 +42,11 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Fazenda do Estado da B
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: BAHIA</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>BA</p> </td> <td> <p>51.560.113/0001-82</p> </td> <td> <p>209.124.075</p> </td> <td> <p>NOVALIFT DO BRASIL LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: BAHIA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>20</td><td>BA</td><td>51.560.113/0001-82</td><td>209.124.075</td><td>NOVALIFT DO BRASIL LTDA</td></tr>
+</table>
 
 ”.
 

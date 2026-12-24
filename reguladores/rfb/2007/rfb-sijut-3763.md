@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3763/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3763/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3763"
-sha256_texto: "f25da90325a8353bc1f644bccfa1d5b786e9b98b12a8cc8cdb63bcafcd4efacd"
+sha256_texto: "810b6a2c215ad5bbedc1d8c891f154c98c8578e7a78e4c6609d73e7291def287"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 14, de 18 de abril de 2007
@@ -29,7 +29,28 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA Especial (Exportação) WL Non Filter 85 soft 15/03/2007 Especial (Exportação) WL Menthol Light 100 box 15/03/2007 Especial (Exportação) WL Menthol Lights 100 soft 15/03/2007 Especial (Exportação) WL Menthol Lights 85 soft 15/03/2007 Especial (Exportação) WL Menthol 100 soft 15/03/2007 Especial (Exportação) WL Menthol 85 box 15/03/2007 Especial (Exportação) WL Menthol 85 soft 15/03/2007 Especial (Exportação) WL Full Flavor 100 soft 15/03/2007 Especial (Exportação) WL Full Flavor 100 box 15/03/2007 Especial (Exportação) WL Full Flavor 85 box 15/03/2007 Especial (Exportação) WL Full Flavor 85 soft 15/03/2007 Especial (Exportação) WL Lights 100 soft 15/03/2007 Especial (Exportação) WL Lights 100 box 15/03/2007 Especial (Exportação) WL Lights 85 box 15/03/2007 Especial (Exportação) WL Lights 85 soft 15/03/2007 Especial (Exportação) WL Ultra Lights 100 box 15/03/2007 Especial (Exportação) WL Ultra Lights 100 soft 15/03/2007 Especial (Exportação) WL Ultra Lights 85 box 15/03/2007 III-R W1 15/03/2007 III-R 77 15/03/2007
 
-<table>   <tbody><tr>    <td>    <p>CLASSE    FISCAL</p>       </td>    <td>    <p>MARCA COMERCIAL</p>      </td>    <td>    <p>VERSÃO</p>      </td>    <td>     <p>VIGÊNCIA</p>      </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação)</p>      </td>    <td>     <p>WL </p>      </td>    <td>    <p>Non Filter 85 soft</p>      </td>    <td>    <p>15/03/2007</p>       </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação)</p>      </td>    <td>    <p>WL </p>       </td>    <td>    <p>Menthol Light 100 box</p>      </td>    <td>    <p>15/03/2007</p>      </td>    </tr>    <tr>    <td>    <p>Especial    (Exportação)</p>      </td>    <td>    <p>WL</p>      </td>    <td>     <p>Menthol Lights 100 soft</p>      </td>    <td>    <p>15/03/2007</p>      </td>    </tr>   <tr>    <td>     <p>Especial    (Exportação)</p>      </td>    <td>    <p>WL</p>      </td>    <td>    <p>Menthol Lights 85 soft</p>       </td>    <td>    <p>15/03/2007</p>      </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação)</p>       </td>    <td>    <p>WL </p>      </td>    <td>    <p>Menthol    100 soft</p>      </td>    <td>     <p>15/03/2007</p>      </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação)</p>      </td>    <td>     <p>WL</p>      </td>    <td>    <p>Menthol 85 box</p>      </td>    <td>    <p>15/03/2007</p>       </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação)</p>      </td>    <td>    <p>WL</p>       </td>    <td>    <p>Menthol    85 soft</p>      </td>    <td>    <p>15/03/2007</p>      </td>    </tr>    <tr>    <td>    <p>Especial    (Exportação)  </p>      </td>    <td>    <p>WL</p>      </td>     <td>    <p>Full Flavor 100 soft</p>      </td>    <td>    <p>15/03/2007</p>      </td>    </tr>   <tr>     <td>    <p>Especial    (Exportação)</p>      </td>    <td>    <p>WL</p>      </td>    <td>    <p>Full Flavor 100 box </p>       </td>    <td>    <p>15/03/2007</p>      </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação)</p>       </td>    <td>    <p>WL </p>      </td>    <td>    <p>Full Flavor 85 box</p>      </td>    <td>     <p>15/03/2007</p>      </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação)</p>      </td>    <td>     <p>WL </p>      </td>    <td>    <p>Full Flavor 85 soft</p>      </td>    <td>    <p>15/03/2007</p>       </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação)</p>      </td>    <td>    <p>WL </p>       </td>    <td>    <p>Lights 100 soft</p>      </td>    <td>    <p>15/03/2007</p>      </td>    </tr>    <tr>    <td>    <p>Especial (Exportação) </p>      </td>    <td>    <p>WL </p>      </td>    <td>     <p>Lights 100 box</p>      </td>    <td>    <p>15/03/2007</p>      </td>    </tr>   <tr>    <td>     <p>Especial    (Exportação)</p>      </td>    <td>    <p>WL</p>      </td>    <td>    <p>Lights 85 box</p>       </td>    <td>    <p>15/03/2007</p>      </td>    </tr>   <tr>    <td>    <p>Especial (Exportação) </p>       </td>    <td>    <p>WL</p>      </td>    <td>    <p>Lights 85 soft </p>      </td>    <td>     <p>15/03/2007</p>      </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação) </p>      </td>    <td>     <p>WL </p>      </td>    <td>    <p>Ultra    Lights 100 box</p>      </td>    <td>    <p>15/03/2007</p>       </td>    </tr>   <tr>    <td>    <p>Especial    (Exportação)</p>      </td>    <td>    <p>WL </p>       </td>    <td>    <p>Ultra Lights 100 soft</p>      </td>    <td>    <p>15/03/2007</p>      </td>    </tr>    <tr>    <td>    <p>Especial    (Exportação)</p>      </td>    <td>    <p>WL </p>      </td>    <td>     <p>Ultra Lights    85 box</p>      </td>    <td>    <p>15/03/2007</p>      </td>    </tr>   <tr>    <td>     <p>III-R</p>      </td>    <td>    <p>W1</p>      </td>    <td>    <p> </p>      </td>     <td>    <p>15/03/2007</p>      </td>    </tr>   <tr>    <td>    <p>III-R</p>      </td>     <td>    <p>77</p>      </td>    <td>    <p> </p>      </td>    <td>    <p>15/03/2007</p>            </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| Especial (Exportação) | WL | Non Filter 85 soft | 15/03/2007 |
+| Especial (Exportação) | WL | Menthol Light 100 box | 15/03/2007 |
+| Especial (Exportação) | WL | Menthol Lights 100 soft | 15/03/2007 |
+| Especial (Exportação) | WL | Menthol Lights 85 soft | 15/03/2007 |
+| Especial (Exportação) | WL | Menthol 100 soft | 15/03/2007 |
+| Especial (Exportação) | WL | Menthol 85 box | 15/03/2007 |
+| Especial (Exportação) | WL | Menthol 85 soft | 15/03/2007 |
+| Especial (Exportação) | WL | Full Flavor 100 soft | 15/03/2007 |
+| Especial (Exportação) | WL | Full Flavor 100 box | 15/03/2007 |
+| Especial (Exportação) | WL | Full Flavor 85 box | 15/03/2007 |
+| Especial (Exportação) | WL | Full Flavor 85 soft | 15/03/2007 |
+| Especial (Exportação) | WL | Lights 100 soft | 15/03/2007 |
+| Especial (Exportação) | WL | Lights 100 box | 15/03/2007 |
+| Especial (Exportação) | WL | Lights 85 box | 15/03/2007 |
+| Especial (Exportação) | WL | Lights 85 soft | 15/03/2007 |
+| Especial (Exportação) | WL | Ultra Lights 100 box | 15/03/2007 |
+| Especial (Exportação) | WL | Ultra Lights 100 soft | 15/03/2007 |
+| Especial (Exportação) | WL | Ultra Lights 85 box | 15/03/2007 |
+| III-R | W1 |  | 15/03/2007 |
+| III-R | 77 |  | 15/03/2007 |
 
 **Art. 2º** Os enquadramentos a que se refere o art. 1º foram comunicados à Secretaria da Receita Federal pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54837/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54837/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54837"
-sha256_texto: "de88cda51893efc9f02a906fcfe5b0c85fb39902fd749ffff613045f8531cfcd"
+sha256_texto: "be2bfea0384bd7cf184c0fbb913c9ed4ed12ca5b444a7745a9912aaaddccd6c5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF06 nº 20, de 24 de julho de 2014
@@ -27,13 +27,17 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 6ª REGIÃO FISCAL, no uso da 
 
 **Art. 2º** Este regime aplica-se, exclusivamente, aos produtos abaixo relacionados, que serão remetidos com substituição do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Solventes  			e diluentes orgânicos compostos, não especificados  			nem compreendidos noutras posições; preparações  			concebidas para remover tintas ou vernizes: Outros.</p>  		</td>  		<td>  			<p>3814.00.90</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código TIPI |
+| --- | --- |
+| Solventes e diluentes orgânicos compostos, não especificados nem compreendidos noutras posições; preparações concebidas para remover tintas ou vernizes: Outros. | 3814.00.90 |
 
 **Parágrafo único.** O regime não se aplica ao IPI devido no desembaraço aduaneiro de produtos de procedência estrangeira.
 
 **Art. 3º** Os produtos constantes do art. 2º serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados na industrialização do seguinte produto:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Finalidade</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sabões,  			produtos e preparações orgânicos tensoativos,  			em barras, pães, pedaços ou figuras moldadas, e  			papel, pastas (ouates), feltros e falsos tecidos, impregnados,  			revestidos ou recobertos de sabão ou de detergentes: Outros  			– Ex 01 – Sabão.</p>  		</td>  		<td>  			<p>Industrialização</p>  		</td>  		<td>  			<p>3401.11.90</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Finalidade | Código TIPI |
+| --- | --- | --- |
+| Sabões, produtos e preparações orgânicos tensoativos, em barras, pães, pedaços ou figuras moldadas, e papel, pastas (ouates), feltros e falsos tecidos, impregnados, revestidos ou recobertos de sabão ou de detergentes: Outros – Ex 01 – Sabão. | Industrialização | 3401.11.90 |
 
 **Art. 4º** Este Ato Declaratório não convalida a classificação fiscal dos produtos, nem a correspondente alíquota, como discriminados pela requerente no Termo de Compromisso.
 

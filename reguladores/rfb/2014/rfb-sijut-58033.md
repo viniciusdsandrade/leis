@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58033/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58033/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58033"
-sha256_texto: "d3314b750aa10be271d60e43b1de145e1c0a174fde48faa09accc12f4029155a"
+sha256_texto: "f3a3080695b21712bd1b8c45e21ec3a1b8510bb1557dc890c7ac781d3a0dc13d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 60, de 6 de novembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Nulidade do cadastro abaixo, em razão da coexistência em multiplicidade com a inscrição 03.520.983/0001-85.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.301.171/0001-08</p>  		</td>  		<td>  			<p>MONEBA  			- ASSOCIAÇÃO NACIONAL DO  MOVIMENTO NEGRO  			CRISTÃO</p>  		</td>  		<td>  			<p>18050.000651/2010-50</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 07.301.171/0001-08 | MONEBA - ASSOCIAÇÃO NACIONAL DO MOVIMENTO NEGRO CRISTÃO | 18050.000651/2010-50 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

@@ -27,4 +27,8 @@ MAYRA ISABEL CORREIA PINHEIRO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE / RG</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>SAMYLLA DE BARROS PEREIRA</p></td><td><p>17316553</p></td><td><p>1501594</p></td><td><p>25000.008101/2019-78</p></td></tr><tr><td><p>VIVIANE BISPO DA SILVA</p></td><td><p>3222403</p></td><td><p>2200596</p></td><td><p>25000.011117/2018- 87</p></td></tr><tr><td><p>JOYCE JANSSEN BARBOSA DO LIVRAMENTO</p></td><td><p>106144298</p></td><td><p>3504038</p></td><td><p>25000.222636/2018-79</p></td></tr></table>
+| NOME | RNE / RG | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| SAMYLLA DE BARROS PEREIRA | 17316553 | 1501594 | 25000.008101/2019-78 |
+| VIVIANE BISPO DA SILVA | 3222403 | 2200596 | 25000.011117/2018- 87 |
+| JOYCE JANSSEN BARBOSA DO LIVRAMENTO | 106144298 | 3504038 | 25000.222636/2018-79 |

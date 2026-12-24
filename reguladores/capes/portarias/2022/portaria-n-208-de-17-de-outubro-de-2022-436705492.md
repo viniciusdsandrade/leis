@@ -37,7 +37,13 @@ VI - migração.
 
 **Parágrafo único.** A mudança de nomenclatura poderá ser solicitada a qualquer tempo, mas os pedidos realizados até 15 de fevereiro de 2023 serão analisados nos prazos estabelecidos por esta Portaria.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Período</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança de nomenclatura</p><p>Mudança de área básica</p><p>Mudança de modalidade do programa</p><p>Mudança na forma de atuação</p></td>      <td rowspan="1" colspan="1"><p>Submissão</p></td>      <td rowspan="1" colspan="1"><p>18/10/22 a 11/11/22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Análise técnica - DAV</p></td>      <td rowspan="1" colspan="1"><p>14/11/22 a 15/02/23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fusão</p><p>Migração</p></td>      <td rowspan="1" colspan="1"><p>Análise de mérito - Áreas de Avaliação</p></td>      <td rowspan="1" colspan="1"><p>27/02 a 31/5/23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Publicação do Resultado</p></td>      <td rowspan="1" colspan="1"><p>Até 20/06/23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fusão</p><p>Migração</p></td>      <td rowspan="1" colspan="1"><p>Implementação nos sistemas da CAPES</p></td>      <td rowspan="1" colspan="1"><p>A partir de 21/06/23</p></td>     </tr>    </tbody>   </table>
+| Processo | Atividade | Período |
+| --- | --- | --- |
+| Mudança de nomenclatura<br>Mudança de área básica<br>Mudança de modalidade do programa<br>Mudança na forma de atuação | Submissão | 18/10/22 a 11/11/22 |
+|  | Análise técnica - DAV | 14/11/22 a 15/02/23 |
+| Fusão<br>Migração | Análise de mérito - Áreas de Avaliação | 27/02 a 31/5/23 |
+|  | Publicação do Resultado | Até 20/06/23 |
+| Fusão<br>Migração | Implementação nos sistemas da CAPES | A partir de 21/06/23 |
 
 **Art. 2º** As mudanças de nomenclatura, área básica e modalidade do programa deverão ser solicitadas via Plataforma Sucupira.
 

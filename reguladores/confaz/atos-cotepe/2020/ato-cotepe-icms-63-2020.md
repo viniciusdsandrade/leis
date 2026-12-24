@@ -27,7 +27,8 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, na sua 181ª Reunião
 
 “
 
-<table><tbody><tr><td> <p>9.</p> </td> <td> <p>GT26 – BENEFÍCIOS FISCAIS</p> </td> <td> <p>Debater, promover estudos e propor normas relacionadas à concessão de benefícios fiscais, redução de base de cálculo, concessão de crédito outorgado, crédito presumido, programas de incentivo fiscal, harmonização de tratamento tributário nos diversos setores da economia e de outros assuntos correlatos.</p> </td> </tr></tbody></table>
+| 9. | GT26 – BENEFÍCIOS FISCAIS | Debater, promover estudos e propor normas relacionadas à concessão de benefícios fiscais, redução de base de cálculo, concessão de crédito outorgado, crédito presumido, programas de incentivo fiscal, harmonização de tratamento tributário nos diversos setores da economia e de outros assuntos correlatos. |
+| --- | --- | --- |
 
 ”.
 
@@ -35,7 +36,8 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, na sua 181ª Reunião
 
 “
 
-<table><tbody><tr><td> <p>29.</p> </td> <td> <p>GT67 – TRANFERÊNCIAS INSTERESTADUAIS</p> </td> <td> <p>Debater, promover estudos e propor alterações nas normas relacionadas às transferências interestaduais.</p> </td> </tr></tbody></table>
+| 29. | GT67 – TRANFERÊNCIAS INSTERESTADUAIS | Debater, promover estudos e propor alterações nas normas relacionadas às transferências interestaduais. |
+| --- | --- | --- |
 
 ”.
 

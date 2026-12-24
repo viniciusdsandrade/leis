@@ -29,4 +29,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.436877/2017-12</p></td>      <td rowspan="1" colspan="1"><p>XXX.342.373.XX</p></td>      <td rowspan="1" colspan="1"><p>KAMYLA FABRYCIA BRAGA PESSOA</p></td>      <td rowspan="1" colspan="1"><p>2101612</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>SÃO LUIS</p></td>      <td rowspan="1" colspan="1"><p>24/02/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.436877/2017-12 | XXX.342.373.XX | KAMYLA FABRYCIA BRAGA PESSOA | 2101612 | MA | SÃO LUIS | 24/02/2023 |

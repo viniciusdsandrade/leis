@@ -23,7 +23,24 @@ O PRESIDENTE DO CONSELHO FEDERAL DE BIOMEDICINA - CFBM, no uso das atribuições
 
 **Art. 1º** Determinar que os Conselhos Regionais de Biomedicina procedam a fixação de suas anuidades e taxas nos termos da tabela infra enumerada para aplicabilidade e cobrança das pessoas físicas e jurídicas, bem como dos emolumentos e multas, a vigorar a partir de 1º de janeiro de 2020, conforme disposições abaixo:
 
-<table><tr></tr><tr><td><p>Pessoas Físicas 2020</p></td><td><p></p></td></tr><tr><td><p>Biomédicos</p></td><td><p>R$ 515,00</p></td></tr><tr><td><p>Tecnólogos da Área de Saúde</p></td><td><p>R$ 257,00</p></td></tr><tr><td><p>Técnicos da Área de Saúde</p></td><td><p>R$ 154,00</p></td></tr><tr><td></td><td></td></tr><tr><td><p>Pessoas Jurídicas (valor do capital social registrado)</p></td><td></td></tr><tr><td><p>Até R$ 9.162,00</p></td><td><p>R$ 542,00</p></td></tr><tr><td><p>De R$ 9.162,01 à R$ 50.000,00</p></td><td><p>R$ 675,00</p></td></tr><tr><td><p>De R$ 50.000,01 à R$ 91.620,00</p></td><td><p>R$ 868,00</p></td></tr><tr><td><p>De R$ 91.620,01 à R$ 458.100,00</p></td><td><p>R$ 1.127,00</p></td></tr><tr><td><p>Acima de R$ 458.100,01</p></td><td><p>R$ 1.463,00</p></td></tr><tr><td></td><td></td></tr><tr><td><p>Emolumentos</p></td><td></td></tr><tr><td><p>Inscrição e/ou reingresso de pessoa física</p></td><td><p>R$ 98,00</p></td></tr><tr><td><p>Inscrição e/ou reingresso de pessoa jurídica</p></td><td><p>R$ 201,00</p></td></tr><tr><td><p>Expedição de 1ª ou 2ª via, ou substituição de Carteira de identificação profissional (Cartão Plástico)</p></td><td><p>R$ 98,00</p></td></tr><tr><td><p>Expedição de 1ª ou 2ª via, ou substituição da Cédula de identidade profissional</p></td><td><p>R$ 46,00</p></td></tr><tr><td><p>Expedição de certidão ou certificado de registro</p></td><td><p>R$ 98,00</p></td></tr><tr><td><p>Expedição de 2ª via de certificado de registro de Responsabilidade técnica</p></td><td><p>R$ 98,00</p></td></tr></table>
+| Pessoas Físicas 2020 |  |
+| --- | --- |
+| Biomédicos | R$ 515,00 |
+| Tecnólogos da Área de Saúde | R$ 257,00 |
+| Técnicos da Área de Saúde | R$ 154,00 |
+| Pessoas Jurídicas (valor do capital social registrado) |  |
+| Até R$ 9.162,00 | R$ 542,00 |
+| De R$ 9.162,01 à R$ 50.000,00 | R$ 675,00 |
+| De R$ 50.000,01 à R$ 91.620,00 | R$ 868,00 |
+| De R$ 91.620,01 à R$ 458.100,00 | R$ 1.127,00 |
+| Acima de R$ 458.100,01 | R$ 1.463,00 |
+| Emolumentos |  |
+| Inscrição e/ou reingresso de pessoa física | R$ 98,00 |
+| Inscrição e/ou reingresso de pessoa jurídica | R$ 201,00 |
+| Expedição de 1ª ou 2ª via, ou substituição de Carteira de identificação profissional (Cartão Plástico) | R$ 98,00 |
+| Expedição de 1ª ou 2ª via, ou substituição da Cédula de identidade profissional | R$ 46,00 |
+| Expedição de certidão ou certificado de registro | R$ 98,00 |
+| Expedição de 2ª via de certificado de registro de Responsabilidade técnica | R$ 98,00 |
 
 **Art. 2º** A anuidade das filiais é de 50% (cinqüenta por cento) do valor pago a esse título pela matriz, por estabelecimento.
 

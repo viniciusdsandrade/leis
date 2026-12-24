@@ -21,7 +21,27 @@ O Conselho Universitário da Universidade Federal de Ouro Preto, em sua Reunião
 
 **Art. 1º** Homologar o resultado final do Concurso Público para o provimento de cargos da carreira Técnico-Administrativa em Educação, objeto do EDITAL PROGEP Nº 87, de 21 de dezembro de 2023, conforme disposto:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Cargo: 110 - Técnico em Farmácia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CAMPUS: OURO PRETO / MARIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103525</p></td>      <td rowspan="1" colspan="1"><p>MARIA ALICE DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>96,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101073</p></td>      <td rowspan="1" colspan="1"><p>DEBORA PRISCILA DE CAMPOS</p></td>      <td rowspan="1" colspan="1"><p>88,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103049</p></td>      <td rowspan="1" colspan="1"><p>AUGUSTO VIEIRA PONTES SILVA</p></td>      <td rowspan="1" colspan="1"><p>84,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103590</p></td>      <td rowspan="1" colspan="1"><p>ADRIANA COTTA CARDOSO REIS</p></td>      <td rowspan="1" colspan="1"><p>84,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101748</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA SEGURASSE DE MORAES</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101244</p></td>      <td rowspan="1" colspan="1"><p>JAMILLE SOARES DE CASTRO</p></td>      <td rowspan="1" colspan="1"><p>78,00</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101386</p></td>      <td rowspan="1" colspan="1"><p>ALESSANDRA APARECIDA DE MELO SOUZA</p></td>      <td rowspan="1" colspan="1"><p>78,00</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101090</p></td>      <td rowspan="1" colspan="1"><p>TATIANNY DE ARAUJO ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>78,00</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: NEGROS (PRETOS E PARDOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidatos aprovados.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: PcD (Pessoa com Deficiência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidatos aprovados.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Cargo: 110 - Técnico em Farmácia</td></tr>
+<tr><td colspan="4">CAMPUS: OURO PRETO / MARIANA</td></tr>
+<tr><td colspan="4">MODALIDADE: AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>INSCRIÇÃO</td><td>NOME</td><td>PONTUAÇÃO</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td>103525</td><td>MARIA ALICE DE OLIVEIRA</td><td>96,00</td><td>1º</td></tr>
+<tr><td>101073</td><td>DEBORA PRISCILA DE CAMPOS</td><td>88,00</td><td>2º</td></tr>
+<tr><td>103049</td><td>AUGUSTO VIEIRA PONTES SILVA</td><td>84,00</td><td>3º</td></tr>
+<tr><td>103590</td><td>ADRIANA COTTA CARDOSO REIS</td><td>84,00</td><td>4º</td></tr>
+<tr><td>101748</td><td>FERNANDA SEGURASSE DE MORAES</td><td>82,00</td><td>5º</td></tr>
+<tr><td>101244</td><td>JAMILLE SOARES DE CASTRO</td><td>78,00</td><td>6º</td></tr>
+<tr><td>101386</td><td>ALESSANDRA APARECIDA DE MELO SOUZA</td><td>78,00</td><td>7º</td></tr>
+<tr><td>101090</td><td>TATIANNY DE ARAUJO ANDRADE</td><td>78,00</td><td>8º</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: NEGROS (PRETOS E PARDOS)</td></tr>
+<tr><td colspan="4">Não houve candidatos aprovados.</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: PcD (Pessoa com Deficiência)</td></tr>
+<tr><td colspan="4">Não houve candidatos aprovados.</td></tr>
+</table>
 
 **Art. 2º** O prazo de validade do Concurso Público de Provas e Títulos, tratado nesta Resolução, será de dois anos, prorrogável por igual período, contado a partir da data de publicação da homologação do concurso no Diário Oficial da União, conforme o disposto no item 1.5 do Edital PROGEP 87/2023.
 

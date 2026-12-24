@@ -29,11 +29,15 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Lanzoni Tecnologia da Informação Eireli EPP</p> </td> <td> <p> </p> <p>10.247.342/0001-64</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PRS0152017,nome: SISMEC, versão:4, código MD-5:</p> <p>efce66c3c4c520f85ce4fde34979963e</p> <p>Vendas</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Lanzoni Tecnologia da Informação Eireli EPP | 10.247.342/0001-64 | Laudo de Análise Funcional de PAF-ECF número:PRS0152017,nome: SISMEC, versão:4, código MD-5:<br>efce66c3c4c520f85ce4fde34979963e<br>Vendas |
 
 2\. Instituto de Tecnologia do Paraná – TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Dessis Informática Ltda-EPP</p> <p> </p> </td> <td> <p> </p> <p>00.491.237/0001-12</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:TEC0182017,nome:Balcão, versão: 3.7, código MD-5:</p> <p>38b58f2ccb0ddafcd9375571b4ac11c0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Dessis Informática Ltda-EPP | 00.491.237/0001-12 | Laudo de Análise Funcional de PAF-ECF número:TEC0182017,nome:Balcão, versão: 3.7, código MD-5:<br>38b58f2ccb0ddafcd9375571b4ac11c0 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

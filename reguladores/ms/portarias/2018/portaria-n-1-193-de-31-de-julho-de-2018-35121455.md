@@ -37,21 +37,31 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 BAHIA
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética e Transplantes - Centro Diagnóstico do Grupo de Apoio a Criança com Câncer</p></td><td><p>CNPJ: 32.605.917/0001-06</p><p>CNES: 3966445</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética e Transplantes - Centro Diagnóstico do Grupo de Apoio a Criança com Câncer | CNPJ: 32.605.917/0001-06<br>CNES: 3966445 |
 
 ESPIRÍTO SANTO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Histocompatibilidade: IIG - Instituto de Imunogenética Ltda</p></td><td><p>CNPJ: 30.695.183/0001-78</p><p>CNES: 2709244</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Histocompatibilidade: IIG - Instituto de Imunogenética Ltda | CNPJ: 30.695.183/0001-78<br>CNES: 2709244 |
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Histocompatibilidade: HEMOSC - Secretaria de Estado da Saúde</p></td><td><p>CNPJ: 82.951.245/0022-93</p><p>CNES: 4059956</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Histocompatibilidade: HEMOSC - Secretaria de Estado da Saúde | CNPJ: 82.951.245/0022-93<br>CNES: 4059956 |
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Histocompatibilidade da Fundação Pio XII Barretos</p></td><td><p>CNPJ: 49.150.352/0001-12</p><p>CNES: 2090236</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Histocompatibilidade da Fundação Pio XII Barretos | CNPJ: 49.150.352/0001-12<br>CNES: 2090236 |
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório da AFIP - Associação Fundo de Incentivo à Psicofarmacologia São Paulo</p></td><td><p>CNPJ: 47.673.793/0001-73</p><p>CNES: 2089025</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório da AFIP - Associação Fundo de Incentivo à Psicofarmacologia São Paulo | CNPJ: 47.673.793/0001-73<br>CNES: 2089025 |
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -59,21 +69,31 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 BAHIA
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética e Transplantes - Centro Diagnóstico do Grupo de Apoio a Criança com Câncer</p></td><td><p>CNPJ: 32.605.917/0001-06</p><p>CNES: 3966445</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética e Transplantes - Centro Diagnóstico do Grupo de Apoio a Criança com Câncer | CNPJ: 32.605.917/0001-06<br>CNES: 3966445 |
 
 ESPIRÍTO SANTO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Histocompatibilidade: IIG - Instituto de Imunogenética Ltda</p></td><td><p>CNPJ: 30.695.183/0001-78</p><p>CNES: 2709244</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Histocompatibilidade: IIG - Instituto de Imunogenética Ltda | CNPJ: 30.695.183/0001-78<br>CNES: 2709244 |
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Histocompatibilidade: HEMOSC - Secretaria de Estado da Saúde</p></td><td><p>CNPJ: 82.951.245/0022-93</p><p>CNES: 4059956</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Histocompatibilidade: HEMOSC - Secretaria de Estado da Saúde | CNPJ: 82.951.245/0022-93<br>CNES: 4059956 |
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Histocompatibilidade da Fundação Pio XII Barretos</p></td><td><p>CNPJ: 49.150.352/0001-12</p><p>CNES: 2090236</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Histocompatibilidade da Fundação Pio XII Barretos | CNPJ: 49.150.352/0001-12<br>CNES: 2090236 |
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório da AFIP - Associação Fundo de Incentivo à Psicofarmacologia São Paulo</p></td><td><p>CNPJ: 47.673.793/0001-73</p><p>CNES: 2089025</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório da AFIP - Associação Fundo de Incentivo à Psicofarmacologia São Paulo | CNPJ: 47.673.793/0001-73<br>CNES: 2089025 |
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

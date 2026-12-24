@@ -23,6 +23,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedorade Bobina de Papel 
 
 **Nº 120 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ** ,no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º doRegimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 04/10 , de 11 demarço de 2010, publica o credenciamento da empresa fabricante - convertedora aseguir identificada para fabricação de bobinas de papel para uso emequipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      INSCRIÇÃO ESTADUAL     </p>    </td>   </tr><tr><td>     <p>      BRM INDUSTRIA E COMERCIO DE ROTULOS LTDA     </p>    </td>    <td>     <p>      RUA DONA VERÔNICA, 214, S/N, PARQUE DAS  ACÁCIAS,     </p>     <p>      SÃO LUDGERO - SC     </p>     <p>      CEP: 88.730-000     </p>    </td>    <td>     <p>      14.218.014/0001-90     </p>    </td>    <td>     <p>      256.507.058     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| BRM INDUSTRIA E COMERCIO DE ROTULOS LTDA | RUA DONA VERÔNICA, 214, S/N, PARQUE DAS ACÁCIAS,<br>SÃO LUDGERO - SC<br>CEP: 88.730-000 | 14.218.014/0001-90 | 256.507.058 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

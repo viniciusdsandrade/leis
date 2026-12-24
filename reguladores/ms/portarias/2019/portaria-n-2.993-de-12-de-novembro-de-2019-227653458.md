@@ -59,4 +59,10 @@ LUIZ HENRIQUE MANDETTA
 
 Entes Habilitados para Recebimento de recurso para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RS</p></td><td><p>ESTRELA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000277902201900</p></td><td><p>250.000,00</p></td><td><p>0000</p></td><td><p>1030120152E890001</p></td></tr><tr><td><p>RS</p></td><td><p>IGREJINHA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE IGREJINHA</p></td><td><p>36000282013201900</p></td><td><p>250.000,00</p></td><td><p>0000</p></td><td><p>1030120152E890001</p></td></tr><tr><td><p>RS</p></td><td><p>PAROBE</p></td><td><p>FUNDO MUNICIPAL DE SAUDE -PAROBE/RS</p></td><td><p>36000282139201900</p></td><td><p>250.000,00</p></td><td><p>0000</p></td><td><p>1030120152E890001</p></td></tr><tr><td><p>RS</p></td><td><p>VERANOPOLIS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE - FMS</p></td><td><p>36000277781201900</p></td><td><p>459.000,00</p></td><td><p>0000</p></td><td><p>1030120152E890001</p></td></tr><tr><td></td><td></td><td><p>TOTAL</p></td><td><p>4 PROPOSTA(S)</p></td><td><p>1.209.000,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | ESTRELA | FUNDO MUNICIPAL DE SAUDE | 36000277902201900 | 250.000,00 | 0000 | 1030120152E890001 |
+| RS | IGREJINHA | FUNDO MUNICIPAL DE SAUDE DE IGREJINHA | 36000282013201900 | 250.000,00 | 0000 | 1030120152E890001 |
+| RS | PAROBE | FUNDO MUNICIPAL DE SAUDE -PAROBE/RS | 36000282139201900 | 250.000,00 | 0000 | 1030120152E890001 |
+| RS | VERANOPOLIS | FUNDO MUNICIPAL DE SAUDE - FMS | 36000277781201900 | 459.000,00 | 0000 | 1030120152E890001 |
+|  |  | TOTAL | 4 PROPOSTA(S) | 1.209.000,00 |  |  |

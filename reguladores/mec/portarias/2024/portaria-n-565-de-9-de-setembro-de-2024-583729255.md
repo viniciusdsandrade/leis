@@ -21,6 +21,15 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 01/2023, publicado no Diário Oficial da União de 04/07/2023, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Farmácia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Análises Clínicas e Toxicológicas</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Toxicologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.004964/2024-43</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Tamires Amabile Valim Brigante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Larissa de Mattos Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Eloisa Portugal Barros Silva Soares de Souza</p></td>     </tr>    </tbody>   </table>
+| *Campus*: Salvador | Unidade Universitária: Faculdade de Farmácia |
+| --- | --- |
+| Departamento: Análises Clínicas e Toxicológicas | Área de Conhecimento: Toxicologia |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.004964/2024-43 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Tamires Amabile Valim Brigante |
+| 2º | Larissa de Mattos Oliveira |
+| 3º | Eloisa Portugal Barros Silva Soares de Souza |
 
 JEILSON BARRETO ANDRADE

@@ -31,4 +31,9 @@ Maximiliano Salvadori Martinhão
 
 ANEXO I - RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>ESTÂNCIA</p></td>      <td rowspan="1" colspan="1"><p>32 (trinta e dois)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R07042</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>LAGARTO</p></td>      <td rowspan="1" colspan="1"><p>34 (trinta e quatro)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R07072</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>PROPRIÁ</p></td>      <td rowspan="1" colspan="1"><p>34 (trinta e quatro)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R04802</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>TOBIAS BARRETO</p></td>      <td rowspan="1" colspan="1"><p>34 (trinta e quatro)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R07052</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| SE | ESTÂNCIA | 32 (trinta e dois) | Primário | SEQ-R07042 |
+| SE | LAGARTO | 34 (trinta e quatro) | Primário | SEQ-R07072 |
+| SE | PROPRIÁ | 34 (trinta e quatro) | Primário | SEQ-R04802 |
+| SE | TOBIAS BARRETO | 34 (trinta e quatro) | Primário | SEQ-R07052 |

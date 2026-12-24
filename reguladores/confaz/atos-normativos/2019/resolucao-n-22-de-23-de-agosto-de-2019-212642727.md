@@ -33,4 +33,7 @@ ANEXO ÚNICO
 
 I - GOIÁS
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>ATOS</p> 			</td> 			<td> 			<p>NÚMERO</p> 			</td> 			<td> 			<p>EMENTA OU ASSUNTO</p> 			</td> 			<td> 			<p>DISPOSITIVO ESPECÍFICO</p> 			</td> 			<td> 			<p>DATA DA PUBLICAÇÃO NO DOE</p> 			</td> 			<td> 			<p>TERMO INICIAL</p> 			</td> 			<td> 			<p>OBSERVAÇÕES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Decreto</p> 			</td> 			<td> 			<p>3.145</p> 			</td> 			<td> 			<p>Regulamenta a Lei nº 10.720, de 29 de dezembro de 1988, e dá outras providências.</p> 			</td> 			<td> 			<p>"-"</p> 			</td> 			<td> 			<p>03/04/1989</p> 			</td> 			<td> 			<p>01/03/1989</p> 			</td> 			<td> 			<p>"-"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Lei</p> 			</td> 			<td> 			<p>7.730</p> 			</td> 			<td> 			<p>Institui o Código Tributário do Estado.</p> 			</td> 			<td> 			<p>"-"</p> 			</td> 			<td> 			<p>09/07/1973</p> 			</td> 			<td> 			<p>01/01/1974</p> 			</td> 			<td> 			<p>"-"</p> 			</td> 		</tr> 	</tbody> </table>
+| ATOS | NÚMERO | EMENTA OU ASSUNTO | DISPOSITIVO ESPECÍFICO | DATA DA PUBLICAÇÃO NO DOE | TERMO INICIAL | OBSERVAÇÕES |
+| --- | --- | --- | --- | --- | --- | --- |
+| Decreto | 3.145 | Regulamenta a Lei nº 10.720, de 29 de dezembro de 1988, e dá outras providências. | "-" | 03/04/1989 | 01/03/1989 | "-" |
+| Lei | 7.730 | Institui o Código Tributário do Estado. | "-" | 09/07/1973 | 01/01/1974 | "-" |

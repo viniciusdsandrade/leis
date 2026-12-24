@@ -23,7 +23,9 @@ Considerando a necessidade de atualizar o Anexo III da Portaria Interministerial
 
 **Art. 1º** Incluir o item a seguir descrito no Anexo III da Portaria Interministerial nº 10, de 22 de janeiro de 2014:
 
-<table><tr></tr><tr><td><p>N.º</p></td><td><p>PARTES E PEÇAS</p></td><td><p>Produção Nacional</p></td><td><p>Produção Regional</p></td></tr><tr><td><p>245</p></td><td><p>Selante para pneumáticos de borracha para ciclomotores, motonetas, motocicletas, triciclos e quadriciclos</p></td><td><p>0,1</p></td><td><p>0,15</p></td></tr></table>
+| N.º | PARTES E PEÇAS | Produção Nacional | Produção Regional |
+| --- | --- | --- | --- |
+| 245 | Selante para pneumáticos de borracha para ciclomotores, motonetas, motocicletas, triciclos e quadriciclos | 0,1 | 0,15 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

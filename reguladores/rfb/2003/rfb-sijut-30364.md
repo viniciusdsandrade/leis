@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30364/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30364/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30364"
-sha256_texto: "691f12935babd4faef6bb3d1ca5a76489863cb7141ff8a095f3d168bfcfd33cb"
+sha256_texto: "56f4f0696b5f093ef152f087b215e41674800bae1b4400843bd8b94618d69fb7"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRF nº 1497, de 15 de outubro de 2003
@@ -27,7 +27,11 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso de suas atribuições e tendo em vista 
 
 Valores em R$ milhões PERÍODO META GDAT ARRECADAÇÃO EFETIVA ÍNDICE REALIZAÇÃO DA META 3º TRIMESTRE 2003 62.263 61.357 98,55
 
-<table>   <tbody><tr>     <td colspan="4">    <p>Valores em R$ milhões</p>      </td>    </tr>   <tr>    <td>    <p><strong>PERÍODO</strong></p>      </td>     <td>    <p><strong>META GDAT</strong></p>      </td>    <td>    <p><strong>ARRECADAÇÃO</strong></p>      <p><strong>EFETIVA</strong></p>      </td>     <td>    <p><strong>ÍNDICE REALIZAÇÃO DA META</strong></p>      </td>    </tr>   <tr>    <td>    <p>3º TRIMESTRE 2003</p>      </td>     <td>    <p>62.263</p>      </td>    <td>    <p>61.357</p>      </td>    <td>    <p>98,55</p>            </td>    </tr>  </tbody></table>
+<table>
+<tr><td colspan="4">Valores em R$ milhões</td></tr>
+<tr><td><strong>PERÍODO</strong></td><td><strong>META GDAT</strong></td><td><strong>ARRECADAÇÃO</strong><br><strong>EFETIVA</strong></td><td><strong>ÍNDICE REALIZAÇÃO DA META</strong></td></tr>
+<tr><td>3º TRIMESTRE 2003</td><td>62.263</td><td>61.357</td><td>98,55</td></tr>
+</table>
 
 **Art. 2º** Para fins de atribuição da GDAT institucional, referente ao período de avaliação correspondente ao terceiro trimestre civil de 2003, o percentual a ser atribuído aos integrantes da carreira Auditoria da Receita Federal é de 25% (vinte e cinco por cento) conforme art. 22, inciso II da Lei nº 10.593 de 06 de dezembro de 2002.
 

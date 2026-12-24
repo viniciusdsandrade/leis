@@ -23,7 +23,11 @@ IBM - Identificação eletrônica de arquivos do eECFc
 
 **Nº 242 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ** ,no uso de suas atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho e em conformidade com o disposto no inciso I do art.3º do Ato COTEPE/ICMS nº 10/09 ,de19 de março de 2009, divulga a identificação eletrônica por meio do código MD-5(Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demais arquivosauxiliares necessários ao funcionamento do programa eECFc com os equipamentosECF da marca IBM, fabricados pela fabricados pela IBM Brasil Ind. Maquinas eServiços Ltda, CNPJ nº 33.372.251/0001-56, ficando cancelado o Despacho 68, de 19 de março de 2009 :
 
-<table><tr><td>     <p>                          NOME     </p>    </td>    <td>     <p>      DATA     </p>    </td>    <td>     <p>      AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5)     </p>    </td>   </tr><tr><td>     <p>      ibm1.dll     </p>    </td>    <td>     <p>      15/02/2012     </p>    </td>    <td>     <p>      B7CA1044142B285B022C3182D7239715     </p>    </td>   </tr><tr><td>     <p>      BemaMFD2.dll     </p>    </td>    <td>     <p>      17/10/2012     </p>    </td>    <td>     <p>      54C039FBF7163A30950C0DC529DD3309     </p>    </td>   </tr><tr><td>     <p>      BemaMFD.dll     </p>    </td>    <td>     <p>      10/05/2012     </p>    </td>    <td>     <p>      4B728130A4634AA942DCBA8607CED83E     </p>    </td>   </tr></table>
+| NOME | DATA | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- | --- |
+| ibm1.dll | 15/02/2012 | B7CA1044142B285B022C3182D7239715 |
+| BemaMFD2.dll | 17/10/2012 | 54C039FBF7163A30950C0DC529DD3309 |
+| BemaMFD.dll | 10/05/2012 | 4B728130A4634AA942DCBA8607CED83E |
 
 Informa, também, a chave pública correspondente a chaveprivada de assinatura dos arquivos eletrônicos gerados pelo programa eECFc e osmodelos dos equipamentos a que se aplica, conforme especificado abaixo:
 

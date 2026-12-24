@@ -35,4 +35,6 @@ EDUARDO PAZUELLO
 
 Municípios que ficam excluídos do anexo da Portaria nº 2.712/GM/MS/2019
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p><p></p></td>      <td rowspan="1" colspan="1"><p>IBGE</p><p></p></td>      <td rowspan="1" colspan="1"><p>TIPO DE REPASSE</p><p></p></td>      <td rowspan="1" colspan="1"><p>TIPO</p><p></p></td>      <td rowspan="1" colspan="1"><p>ANTECIPADO</p><p></p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE ANTECIPAÇÃO</p><p></p></td>      <td rowspan="1" colspan="1"><p>ANO</p><p></p></td>      <td rowspan="1" colspan="1"><p>VALOR</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p><p></p></td>      <td rowspan="1" colspan="1"><p>SÃO JOAQUIM DE BICAS</p><p></p></td>      <td rowspan="1" colspan="1"><p>316292</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p><p></p></td>      <td rowspan="1" colspan="1"><p>1</p><p></p></td>      <td rowspan="1" colspan="1"><p>ANTECIPADO</p><p></p></td>      <td rowspan="1" colspan="1"><p>PT 2199, 09/08/2020</p><p></p></td>      <td rowspan="1" colspan="1"><p>2010</p><p></p></td>      <td rowspan="1" colspan="1"><p>R$ 40.000,00</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | TIPO DE REPASSE | TIPO | ANTECIPADO | PORTARIA DE ANTECIPAÇÃO | ANO | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | SÃO JOAQUIM DE BICAS | 316292 | MUNICIPAL | 1 | ANTECIPADO | PT 2199, 09/08/2020 | 2010 | R$ 40.000,00 |

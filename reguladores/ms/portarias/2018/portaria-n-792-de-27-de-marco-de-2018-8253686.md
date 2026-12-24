@@ -51,6 +51,10 @@ RICARDO BARROS
 
 MUNICÍPIOS CREDENCIADOS - EQUIPE DE CONSULTÓRIO NA RUA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ECnRI</p></td><td><p>ECnRII</p></td><td><p>ECnRIII</p></td></tr><tr><td></td><td></td><td></td><td><p>ECRI Novo Credenciamento</p></td><td><p>Total CR I*</p></td><td><p>ECRII Novo Credenciamento</p></td><td><p>Total CnR II*</p></td><td><p>ECRIII NovoCredenciamento</p></td><td><p>Total CR III*</p></td></tr><tr><td><p>RR</p></td><td><p>1400100</p></td><td><p>Boa Vista</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>RR Total</p></td><td><p></p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p><strong>1</strong></p></td></tr></table>
+| UF | IBGE | Município | ECnRI | ECnRII | ECnRIII |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | ECRI Novo Credenciamento | Total CR I\* | ECRII Novo Credenciamento | Total CnR II\* | ECRIII NovoCredenciamento | Total CR III\* |
+| RR | 1400100 | Boa Vista | 0 | 0 | 0 | 0 | 1 | 1 |
+| RR Total |  | 1 | 0 | 0 | 0 | 0 | 1 | **1** |
 
 \* Considera o credenciamento autorizado na respectiva Portaria somado aos credenciamentos anteriormente publicados pelo Ministério da Saúde.

@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>BA</p></td><td><p>293135</p></td><td><p>TEIXEIRA DE FREITAS</p></td><td><p>UNIDADE MUNICIPAL MATERNO INFANTIL</p></td><td><p>5005027</p></td><td><p>MUNICIPAL</p></td><td><p>51353</p></td><td><p>UTIN TIPO II</p></td><td><p>26.10 - UNIDADE DE TERAPIA NEONATAL TIPO II - UTIN II</p></td><td><p>6</p></td><td><p>16</p></td><td><p>R$ 838.717,44</p><p></p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 293135 | TEIXEIRA DE FREITAS | UNIDADE MUNICIPAL MATERNO INFANTIL | 5005027 | MUNICIPAL | 51353 | UTIN TIPO II | 26.10 - UNIDADE DE TERAPIA NEONATAL TIPO II - UTIN II | 6 | 16 | R$ 838.717,44 |

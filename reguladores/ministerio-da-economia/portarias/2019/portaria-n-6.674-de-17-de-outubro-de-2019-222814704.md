@@ -29,8 +29,41 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td></tr><tr><td><p>UNIDADE: 24101 - Ministério da Ciência, Tecnologia, Inovações e Comunicações - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2021</p></td><td><p>Ciência, Tecnologia e Inovação</p></td><td><p>11.682.775</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>19 571</p></td><td><p>2021 212H</p></td><td><p>Manutenção de Contrato de Gestão com Organizações Sociais (Lei nº 9.637, de 15 de maio de 1998)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>11.682.775</p></td></tr><tr><td><p>19 571</p></td><td><p>2021 212H 0001</p></td><td><p>Manutenção de Contrato de Gestão com Organizações Sociais (Lei nº 9.637, de 15 de maio de 1998) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>11.682.775</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>50</p></td><td><p>0</p></td><td><p>100</p></td><td><p>11.682.775</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>11.682.775</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>11.682.775</p></td></tr></table>
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 24101 - Ministério da Ciência, Tecnologia, Inovações e Comunicações - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2021 | Ciência, Tecnologia e Inovação | 11.682.775 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 19 571 | 2021 212H | Manutenção de Contrato de Gestão com Organizações Sociais (Lei nº 9.637, de 15 de maio de 1998) |  |  |  |  |  |  | 11.682.775 |
+| 19 571 | 2021 212H 0001 | Manutenção de Contrato de Gestão com Organizações Sociais (Lei nº 9.637, de 15 de maio de 1998) - Nacional |  |  |  |  |  |  | 11.682.775 |
+|  |  |  | F | 3 | 2 | 50 | 0 | 100 | 11.682.775 |
+| TOTAL - FISCAL | 11.682.775 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 11.682.775 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td></tr><tr><td><p>UNIDADE: 24205 - Agência Espacial Brasileira</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2056</p></td><td><p>Política Espacial</p></td><td><p>11.682.775</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>19 572</p></td><td><p>2056 20V0</p></td><td><p>Desenvolvimento e Lançamento de Foguetes Suborbitais e de Veículos Lançadores de Satélites, com a Infraestrutura Associada</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>9.856.653</p></td></tr><tr><td><p>19 572</p></td><td><p>2056 20V0 0001</p></td><td><p>Desenvolvimento e Lançamento de Foguetes Suborbitais e de Veículos Lançadores de Satélites, com a Infraestrutura Associada - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>9.856.653</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>50</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.003.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>8.780.653</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>50</p></td><td><p>0</p></td><td><p>100</p></td><td><p>72.500</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>500</p></td></tr><tr><td><p>19 572</p></td><td><p>2056 20VB</p></td><td><p>Pesquisa e Desenvolvimento de Tecnologias para o Setor Espacial</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.826.122</p></td></tr><tr><td><p>19 572</p></td><td><p>2056 20VB 0001</p></td><td><p>Pesquisa e Desenvolvimento de Tecnologias para o Setor Espacial - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.826.122</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>364.213</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.461.909</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>11.682.775</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>11.682.775</p></td></tr></table>
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 24205 - Agência Espacial Brasileira |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2056 | Política Espacial | 11.682.775 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 19 572 | 2056 20V0 | Desenvolvimento e Lançamento de Foguetes Suborbitais e de Veículos Lançadores de Satélites, com a Infraestrutura Associada |  |  |  |  |  |  | 9.856.653 |
+| 19 572 | 2056 20V0 0001 | Desenvolvimento e Lançamento de Foguetes Suborbitais e de Veículos Lançadores de Satélites, com a Infraestrutura Associada - Nacional |  |  |  |  |  |  | 9.856.653 |
+|  |  |  | F | 3 | 2 | 50 | 0 | 100 | 1.003.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 8.780.653 |
+|  |  |  | F | 4 | 2 | 50 | 0 | 100 | 72.500 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 500 |
+| 19 572 | 2056 20VB | Pesquisa e Desenvolvimento de Tecnologias para o Setor Espacial |  |  |  |  |  |  | 1.826.122 |
+| 19 572 | 2056 20VB 0001 | Pesquisa e Desenvolvimento de Tecnologias para o Setor Espacial - Nacional |  |  |  |  |  |  | 1.826.122 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 364.213 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 1.461.909 |
+| TOTAL - FISCAL | 11.682.775 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 11.682.775 |  |  |  |  |  |  |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43888/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43888/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43888"
-sha256_texto: "d5f74c2f356a1dddd9e2c2dc1335a13cb89af6621d1e0236ec898415b99d4ead"
+sha256_texto: "ad446471c5a9f28a1eb659c2f9906c36907f670203cad5db7349e23bc796dc3b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/STM nº 20, de 9 de julho de 2013
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>89.695.779/0001-10 </p>    </td>    <td>    <p>87.730.362/0001-16 </p>    </td>    <td>    <p>91.821.082/0001-90 </p>    </td>   </tr>   <tr>    <td>    <p>91.434.662/0001-25 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 89.695.779/0001-10 | 87.730.362/0001-16 | 91.821.082/0001-90 |
+| --- | --- | --- |
+| 91.434.662/0001-25 |  |  |

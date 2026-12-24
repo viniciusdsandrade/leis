@@ -105,8 +105,16 @@ b) Nota Fiscal para o ENCOMENDANTE, sem destaque do valor do ICMS, na qual dever
 
 ## ANEXO I — ESTABELECIMENTOS ENCOMENDANTES (MATO GROSSO)
 
-<table><tbody><tr><td> <p><strong>RAZÃO SOCIAL</strong></p> </td> <td> <p><strong>MUNICÍPIO</strong></p> </td> <td> <p><strong>I.E.</strong></p> </td> <td> <p><strong>C.N.P.J.</strong></p> </td> </tr><tr><td> <p>Cervejaria Petrópolis S/A</p> </td> <td> <p>Nova Mutum – MT</p> </td> <td> <p>13.384.436-6</p> </td> <td> <p>73.410.326/0011-32</p> </td> </tr><tr><td> <p>Cervejaria Petrópolis do Centro Oeste Ltda.</p> </td> <td> <p>Itiquira – MT</p> </td> <td> <p>13.383.202-3</p> </td> <td> <p>08.415.791/0003-94</p> </td> </tr></tbody></table>
+| **RAZÃO SOCIAL** | **MUNICÍPIO** | **I.E.** | **C.N.P.J.** |
+| --- | --- | --- | --- |
+| Cervejaria Petrópolis S/A | Nova Mutum – MT | 13.384.436-6 | 73.410.326/0011-32 |
+| Cervejaria Petrópolis do Centro Oeste Ltda. | Itiquira – MT | 13.383.202-3 | 08.415.791/0003-94 |
 
 **ANEXO II ESTABELECIMENTOS INDUSTRIALIZADORES (PARANÁ)**
 
-<table><tbody><tr><td> <p><strong>RAZÃO SOCIAL</strong></p> </td> <td> <p><strong>MUNICÍPIO</strong></p> </td> <td> <p><strong>I.E.</strong></p> </td> <td> <p><strong>C.N.P.J.</strong></p> </td> </tr><tr><td> <p>Cervejaria Petrópolis do Centro Oeste Ltda.</p> </td> <td> <p>Araucária – PR</p> </td> <td> <p>905.22241-41</p> </td> <td> <p>08.415.791/0004-75</p> </td> </tr><tr><td> <p>Cervejaria Petrópolis S/A</p> </td> <td> <p>Lapa - PR</p> </td> <td> <p>90512073-59</p> </td> <td> <p>73.410.326/0010-51</p> </td> </tr><tr><td> <p>Cervejaria Petrópolis do Centro Oeste Ltda.</p> </td> <td> <p>Cambé – PR</p> </td> <td> <p>905.22207-40</p> </td> <td> <p>08.415.791/0005-56</p> </td> </tr><tr><td> <p>Cervejaria Petrópolis S/A</p> </td> <td> <p>Cambé – PR</p> </td> <td> <p>90510808-55</p> </td> <td> <p>73.410.326/0008-37</p> </td> </tr></tbody></table>
+| **RAZÃO SOCIAL** | **MUNICÍPIO** | **I.E.** | **C.N.P.J.** |
+| --- | --- | --- | --- |
+| Cervejaria Petrópolis do Centro Oeste Ltda. | Araucária – PR | 905.22241-41 | 08.415.791/0004-75 |
+| Cervejaria Petrópolis S/A | Lapa - PR | 90512073-59 | 73.410.326/0010-51 |
+| Cervejaria Petrópolis do Centro Oeste Ltda. | Cambé – PR | 905.22207-40 | 08.415.791/0005-56 |
+| Cervejaria Petrópolis S/A | Cambé – PR | 90510808-55 | 73.410.326/0008-37 |

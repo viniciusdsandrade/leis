@@ -27,6 +27,10 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> GRONESOFT INFORMÁTICA LTDA - ME</p> </td> <td> <p> </p> <p>07.768.731/0001-20</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL 2642013, nome: : GrnFrente, versão: 2.00, código: MD-5: 230b7a9b6</p> <p>5f64af0b41c9621445cb4bb *inicio.int</p> <p> </p> </td> </tr><tr><td> <p>PLATIN INFORMÁTICA A LTDA</p> </td> <td> <p>59.571.638/0001-25</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL 1582013, nome: SIMFARMA-CM, versão: 6.16, código: MD-5: 7A7A48648353ED2DD70015556F6EC6B7 *CM6</p> </td> </tr><tr><td> <p>LEONARDO ALQUIMIM GONÇALVES – ME</p> </td> <td> <p>03.950.069/0001-74</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2662013, nome: MENTHOR COMERCIAL, versão: 1.0.728, código: MD-5:EA727143B17DF8B782D7AB41EB49E8C9 *PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| GRONESOFT INFORMÁTICA LTDA - ME | 07.768.731/0001-20 | Laudo de Análise Funcional de PAF-ECF número: POL 2642013, nome: : GrnFrente, versão: 2.00, código: MD-5: 230b7a9b6<br>5f64af0b41c9621445cb4bb \*inicio.int |
+| PLATIN INFORMÁTICA A LTDA | 59.571.638/0001-25 | Laudo de Análise Funcional de PAF-ECF número: POL 1582013, nome: SIMFARMA-CM, versão: 6.16, código: MD-5: 7A7A48648353ED2DD70015556F6EC6B7 \*CM6 |
+| LEONARDO ALQUIMIM GONÇALVES – ME | 03.950.069/0001-74 | Laudo de Análise Funcional de PAF-ECF número: POL2662013, nome: MENTHOR COMERCIAL, versão: 1.0.728, código: MD-5:EA727143B17DF8B782D7AB41EB49E8C9 \*PDV |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "III - Portaria SECINT nº 504, de 19 de julho de 2019, publicada no D.O.U. de 24 de julho de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3904.10.20</p></td><td><p>Obtido por processo de emulsão</p></td><td><p>2%</p></td><td><p>12.000 toneladas</p></td><td><p>26/07/2019 a 25/07/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3904.10.20 | Obtido por processo de emulsão | 2% | 12.000 toneladas | 26/07/2019 a 25/07/2020 |
 
 ..........................................................................................................
 
@@ -35,7 +37,12 @@ d) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "XV - Portaria SECINT nº 504, de 19 de julho de 2019, publicada no D.O.U. de 24 de julho de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3920.20.19</p></td><td><p>Outras</p></td><td><p>2%</p></td><td><p>600 toneladas</p></td><td><p>26/07/2019 a 25/07/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Filme de polipropileno com largura superior a 50 cm e máxima de 100 cm, com espessura inferior ou igual a 15</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>micrômetros (microns), com uma ou ambas as faces rugosas de rugosidade relativa (relação entre a espessura média e a máxima)</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>superior ou igual a 6%, de rigidez dielétrica superior ou igual a 500 V/micrômetro (Norma ASTM D 3755-97), em rolos</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3920.20.19 | Outras | 2% | 600 toneladas | 26/07/2019 a 25/07/2020 |
+|  | Ex 001 - Filme de polipropileno com largura superior a 50 cm e máxima de 100 cm, com espessura inferior ou igual a 15 |  |  |  |
+|  | micrômetros (microns), com uma ou ambas as faces rugosas de rugosidade relativa (relação entre a espessura média e a máxima) |  |  |  |
+|  | superior ou igual a 6%, de rigidez dielétrica superior ou igual a 500 V/micrômetro (Norma ASTM D 3755-97), em rolos |  |  |  |
 
 ..........................................................................................................
 
@@ -45,7 +52,10 @@ c) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CIV - Portaria SECINT nº 504, de 19 de julho de 2019, publicada no D.O.U. de 24 de julho de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3904.90.00</p></td><td><p>Outros</p></td><td><p>2%</p></td><td><p>3.794 toneladas</p></td><td><p>26/07/2019 a 25/07/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Poli(cloreto de vinila) clorado, em pó</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3904.90.00 | Outros | 2% | 3.794 toneladas | 26/07/2019 a 25/07/2020 |
+|  | Ex 001 - Poli(cloreto de vinila) clorado, em pó |  |  |  |
 
 ..........................................................................................................
 

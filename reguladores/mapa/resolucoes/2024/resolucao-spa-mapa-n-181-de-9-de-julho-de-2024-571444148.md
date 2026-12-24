@@ -23,7 +23,9 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Acatar, por maioria na votação, o recurso abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref. Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.020038/2022-28</p></td>      <td rowspan="1" colspan="1"><p>Ivanir Rafain</p></td>      <td rowspan="1" colspan="1"><p>20211186800</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref. Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.020038/2022-28 | Ivanir Rafain | 20211186800 | Tradicional |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

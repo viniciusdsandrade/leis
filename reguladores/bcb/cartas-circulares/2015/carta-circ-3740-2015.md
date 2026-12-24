@@ -79,4 +79,3 @@ operações para dedução de recolhimento compulsório.
 
 Rogério Antônio Lucca
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					 </p> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 	</tbody> </table>

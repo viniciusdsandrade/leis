@@ -41,4 +41,8 @@ CONSIDERANDO a adesão dos municípios ao Programa de Aquisição de Alimentos, 
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>Município</p></td><td><p>Número da Emenda Parlamentar</p></td><td><p>Código do IBGE</p></td><td><p>METAS DE EXECUÇÃO</p></td><td><p>Valor total da Emenda Parlamentar</p></td><td><p>Limite financeiro de pagamentos a fornecedores pelo Governo Federal (R$)</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Número Mínimo de Beneficiários Fornecedores</p></td><td></td><td></td></tr><tr><td><p>GO</p></td><td><p>DOVERLÂNDIA</p></td><td><p>19600001-2020</p></td><td><p>5207253</p></td><td><p>16</p></td><td><p>R$ 100.000,00</p></td><td><p>R$ 100.000,00</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Estado | Município | Número da Emenda Parlamentar | Código do IBGE | METAS DE EXECUÇÃO | Valor total da Emenda Parlamentar | Limite financeiro de pagamentos a fornecedores pelo Governo Federal (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | Número Mínimo de Beneficiários Fornecedores |  |  |
+| GO | DOVERLÂNDIA | 19600001-2020 | 5207253 | 16 | R$ 100.000,00 | R$ 100.000,00 |
+|  | 1 |  |  |  |  |  |

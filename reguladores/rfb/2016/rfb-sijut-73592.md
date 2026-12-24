@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73592/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73592/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73592"
-sha256_texto: "d032d8102df6d379441242cb95ebe2ea3c18b379499fab7492e6dde88cce34e5"
+sha256_texto: "2716041a06de9adf9aa40f26a916f084dab7e0f6d594da4c58a8969b68c2e02b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 6, de 4 de maio de 2016
@@ -27,7 +27,11 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CYRIO  			JUVELINO RODRIGUES NETO</p>  		</td>  		<td>  			<p>009.027.839-98</p>  		</td>  		<td>  			<p>10909.720578/2016-81</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEONARDO  			LUIS VIEIRA   			</p>  		</td>  		<td>  			<p>096.162.199-01</p>  		</td>  		<td>  			<p>10909.720486/2016-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>OCTACÍLIO  			BIALETZKI JUNIOR</p>  		</td>  		<td>  			<p>852.697.199-91</p>  		</td>  		<td>  			<p>10909.720767/2016-54</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo nº |
+| --- | --- | --- |
+| CYRIO JUVELINO RODRIGUES NETO | 009.027.839-98 | 10909.720578/2016-81 |
+| LEONARDO LUIS VIEIRA | 096.162.199-01 | 10909.720486/2016-00 |
+| OCTACÍLIO BIALETZKI JUNIOR | 852.697.199-91 | 10909.720767/2016-54 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados, também deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

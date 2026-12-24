@@ -33,8 +33,122 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 14000 - Justiça Eleitoral</p></td></tr><tr><td><p>UNIDADE: 14114 - Tribunal Regional Eleitoral do Pará</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0570</p></td><td><p>Gestão do Processo Eleitoral</p></td><td><p>1.200.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>02 122</p></td><td><p>0570 20GP</p></td><td><p>Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.200.000</p></td></tr><tr><td><p>02 122</p></td><td><p>0570 20GP 0015</p></td><td><p>Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral - No Estado do Pará</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.200.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>150</p></td><td><p>1.200.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.200.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.200.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25103 - Secretaria Especial da Receita Federal do Brasil</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2110</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Economia</p></td><td><p>1.242.935</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 122</p></td><td><p>2110 20TP</p></td><td><p>Ativos Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.242.935</p></td></tr><tr><td><p>04 122</p></td><td><p>2110 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.242.935</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.242.935</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.242.935</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.242.935</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25301 - Fundação Instituto Brasileiro de Geografia e Estatística</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2038</p></td><td><p>Democracia e Aperfeiçoamento da Gestão Pública</p></td><td><p>42.935</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 121</p></td><td><p>2038 20U7</p></td><td><p>Censos Demográfico, Agropecuário e Geográfico</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>42.935</p></td></tr><tr><td><p>04 121</p></td><td><p>2038 20U7 0001</p></td><td><p>Censos Demográfico, Agropecuário e Geográfico - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>42.935</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>42.935</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>42.935</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>42.935</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td></tr><tr><td><p>UNIDADE: 39252 - Departamento Nacional de Infra-Estrutura de Transportes - DNIT</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2087</p></td><td><p>Transporte Terrestre</p></td><td><p>2.000.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 782</p></td><td><p>2087 10IX</p></td><td><p>Adequação de Trecho Rodoviário - Entroncamento BR-116/259/451 (Governador Valadares) - Entroncamento MG-020 - na BR-381/MG</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.000.000</p></td></tr><tr><td><p>26 782</p></td><td><p>2087 10IX 0031</p></td><td><p>Adequação de Trecho Rodoviário - Entroncamento BR-116/259/451 (Governador Valadares) - Entroncamento MG-020 - na BR-381/MG - No Estado de Minas Gerais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>174</p></td><td><p>2.000.000</p></td></tr><tr><td><p>2126</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Infraestrutura</p></td><td><p>2.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 122</p></td><td><p>2126 2000</p></td><td><p>Administração da Unidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.000.000</p></td></tr><tr><td><p>26 122</p></td><td><p>2126 2000 0001</p></td><td><p>Administração da Unidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>2.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>4.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>4.000.000</p></td></tr></table>
+| ÓRGÃO: 14000 - Justiça Eleitoral |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 14114 - Tribunal Regional Eleitoral do Pará |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0570 | Gestão do Processo Eleitoral | 1.200.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 02 122 | 0570 20GP | Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral |  |  |  |  |  |  | 1.200.000 |
+| 02 122 | 0570 20GP 0015 | Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral - No Estado do Pará |  |  |  |  |  |  | 1.200.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 150 | 1.200.000 |
+| TOTAL - FISCAL | 1.200.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.200.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25103 - Secretaria Especial da Receita Federal do Brasil |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2110 | Programa de Gestão e Manutenção do Ministério da Economia | 1.242.935 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 122 | 2110 20TP | Ativos Civis da União |  |  |  |  |  |  | 1.242.935 |
+| 04 122 | 2110 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 1.242.935 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 1.242.935 |
+| TOTAL - FISCAL | 1.242.935 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.242.935 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25301 - Fundação Instituto Brasileiro de Geografia e Estatística |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2038 | Democracia e Aperfeiçoamento da Gestão Pública | 42.935 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 121 | 2038 20U7 | Censos Demográfico, Agropecuário e Geográfico |  |  |  |  |  |  | 42.935 |
+| 04 121 | 2038 20U7 0001 | Censos Demográfico, Agropecuário e Geográfico - Nacional |  |  |  |  |  |  | 42.935 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 250 | 42.935 |
+| TOTAL - FISCAL | 42.935 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 42.935 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 39252 - Departamento Nacional de Infra-Estrutura de Transportes - DNIT |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2087 | Transporte Terrestre | 2.000.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 26 782 | 2087 10IX | Adequação de Trecho Rodoviário - Entroncamento BR-116/259/451 (Governador Valadares) - Entroncamento MG-020 - na BR-381/MG |  |  |  |  |  |  | 2.000.000 |
+| 26 782 | 2087 10IX 0031 | Adequação de Trecho Rodoviário - Entroncamento BR-116/259/451 (Governador Valadares) - Entroncamento MG-020 - na BR-381/MG - No Estado de Minas Gerais |  |  |  |  |  |  | 2.000.000 |
+|  |  |  | F | 4 | 3 | 90 | 0 | 174 | 2.000.000 |
+| 2126 | Programa de Gestão e Manutenção do Ministério da Infraestrutura | 2.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 26 122 | 2126 2000 | Administração da Unidade |  |  |  |  |  |  | 2.000.000 |
+| 26 122 | 2126 2000 0001 | Administração da Unidade - Nacional |  |  |  |  |  |  | 2.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 2.000.000 |
+| TOTAL - FISCAL | 4.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 4.000.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 14000 - Justiça Eleitoral</p></td></tr><tr><td><p>UNIDADE: 14114 - Tribunal Regional Eleitoral do Pará</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0570</p></td><td><p>Gestão do Processo Eleitoral</p></td><td><p>1.200.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>02 122</p></td><td><p>0570 20GP</p></td><td><p>Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.200.000</p></td></tr><tr><td><p>02 122</p></td><td><p>0570 20GP 0015</p></td><td><p>Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral - No Estado do Pará</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.200.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.200.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.200.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.200.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25103 - Secretaria Especial da Receita Federal do Brasil</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2110</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Economia</p></td><td><p>1.242.935</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 122</p></td><td><p>2110 20TP</p></td><td><p>Ativos Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.242.935</p></td></tr><tr><td><p>04 122</p></td><td><p>2110 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.242.935</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>150</p></td><td><p>1.242.935</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.242.935</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.242.935</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25301 - Fundação Instituto Brasileiro de Geografia e Estatística</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2038</p></td><td><p>Democracia e Aperfeiçoamento da Gestão Pública</p></td><td><p>42.935</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 121</p></td><td><p>2038 20U7</p></td><td><p>Censos Demográfico, Agropecuário e Geográfico</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>42.935</p></td></tr><tr><td><p>04 121</p></td><td><p>2038 20U7 0001</p></td><td><p>Censos Demográfico, Agropecuário e Geográfico - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>42.935</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>42.935</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>42.935</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>42.935</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td></tr><tr><td><p>UNIDADE: 39252 - Departamento Nacional de Infra-Estrutura de Transportes - DNIT</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2087</p></td><td><p>Transporte Terrestre</p></td><td><p>2.000.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 782</p></td><td><p>2087 10IX</p></td><td><p>Adequação de Trecho Rodoviário - Entroncamento BR-116/259/451 (Governador Valadares) - Entroncamento MG-020 - na BR-381/MG</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.000.000</p></td></tr><tr><td><p>26 782</p></td><td><p>2087 10IX 0031</p></td><td><p>Adequação de Trecho Rodoviário - Entroncamento BR-116/259/451 (Governador Valadares) - Entroncamento MG-020 - na BR-381/MG - No Estado de Minas Gerais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>2.000.000</p></td></tr><tr><td><p>2126</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Infraestrutura</p></td><td><p>2.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 122</p></td><td><p>2126 2000</p></td><td><p>Administração da Unidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.000.000</p></td></tr><tr><td><p>26 122</p></td><td><p>2126 2000 0001</p></td><td><p>Administração da Unidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>2.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>174</p></td><td><p>2.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>4.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>4.000.000</p></td></tr></table>
+| ÓRGÃO: 14000 - Justiça Eleitoral |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 14114 - Tribunal Regional Eleitoral do Pará |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0570 | Gestão do Processo Eleitoral | 1.200.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 02 122 | 0570 20GP | Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral |  |  |  |  |  |  | 1.200.000 |
+| 02 122 | 0570 20GP 0015 | Julgamento de Causas e Gestão Administrativa na Justiça Eleitoral - No Estado do Pará |  |  |  |  |  |  | 1.200.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 1.200.000 |
+| TOTAL - FISCAL | 1.200.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.200.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25103 - Secretaria Especial da Receita Federal do Brasil |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2110 | Programa de Gestão e Manutenção do Ministério da Economia | 1.242.935 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 122 | 2110 20TP | Ativos Civis da União |  |  |  |  |  |  | 1.242.935 |
+| 04 122 | 2110 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 1.242.935 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 150 | 1.242.935 |
+| TOTAL - FISCAL | 1.242.935 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.242.935 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25301 - Fundação Instituto Brasileiro de Geografia e Estatística |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2038 | Democracia e Aperfeiçoamento da Gestão Pública | 42.935 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 121 | 2038 20U7 | Censos Demográfico, Agropecuário e Geográfico |  |  |  |  |  |  | 42.935 |
+| 04 121 | 2038 20U7 0001 | Censos Demográfico, Agropecuário e Geográfico - Nacional |  |  |  |  |  |  | 42.935 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 42.935 |
+| TOTAL - FISCAL | 42.935 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 42.935 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 39252 - Departamento Nacional de Infra-Estrutura de Transportes - DNIT |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2087 | Transporte Terrestre | 2.000.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 26 782 | 2087 10IX | Adequação de Trecho Rodoviário - Entroncamento BR-116/259/451 (Governador Valadares) - Entroncamento MG-020 - na BR-381/MG |  |  |  |  |  |  | 2.000.000 |
+| 26 782 | 2087 10IX 0031 | Adequação de Trecho Rodoviário - Entroncamento BR-116/259/451 (Governador Valadares) - Entroncamento MG-020 - na BR-381/MG - No Estado de Minas Gerais |  |  |  |  |  |  | 2.000.000 |
+|  |  |  | F | 4 | 3 | 90 | 0 | 100 | 2.000.000 |
+| 2126 | Programa de Gestão e Manutenção do Ministério da Infraestrutura | 2.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 26 122 | 2126 2000 | Administração da Unidade |  |  |  |  |  |  | 2.000.000 |
+| 26 122 | 2126 2000 0001 | Administração da Unidade - Nacional |  |  |  |  |  |  | 2.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 174 | 2.000.000 |
+| TOTAL - FISCAL | 4.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 4.000.000 |  |  |  |  |  |  |  |  |

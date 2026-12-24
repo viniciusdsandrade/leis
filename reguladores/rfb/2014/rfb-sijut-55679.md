@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55679/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55679/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55679"
-sha256_texto: "72b7c67c9a8fff49cef12a395c2a35a7ae5bef286a66327e7fde7c772a700abb"
+sha256_texto: "9eff203da067a92272705de0f73df65f1118a8f52aae8cd2e550eb3a74d06826"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 28, de 29 de agosto de 2014
@@ -25,7 +25,9 @@ O Chefe do Serviço de Controle e Acompanhamento Tributário da Delegacia da Rec
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 27, II, “a”, da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  									<col>  									<col>  									<col>  									<tr>  										<td>  											<p>Empresa:</p>  										</td>  										<td>  											<p>CNPJ  											nº:</p>  										</td>  										<td>  											<p>Processo</p>  										</td>  									</tr>  									<tr>  										<td>  											<p>WS  											– Servicos de Terraplenagem Ltda   											</p>  										</td>  										<td>  											<p>11.913.347/0001-41  											  											</p>  										</td>  										<td>  											<p> 13896.722.628/2012-16</p>  										</td>  									</tr>  								</table>
+| Empresa: | CNPJ nº: | Processo |
+| --- | --- | --- |
+| WS – Servicos de Terraplenagem Ltda | 11.913.347/0001-41 | 13896.722.628/2012-16 |
 
 **Art. 2º** A baixa cadastral tem efeitos a partir de 18/03/2010.
 

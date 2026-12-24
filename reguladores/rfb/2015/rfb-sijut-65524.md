@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65524/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65524/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65524"
-sha256_texto: "a783f1c2fa918f7b611b97e9832e8afe2b29dc994a2cdd9ba3e7b22b071bf8b9"
+sha256_texto: "47336baf34c66cf367f1beab58ce89dfb3cf06c9173fcdb7e19e87433eed90ac"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 98, de 22 de junho de 2015
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ABS  			COMÉRCIO DE MÓVEIS E REPRESENTAÇÃO  			COMERCIAL LTDA</p>  		</td>  		<td>  			<p>12.723.767/0001-28</p>  		</td>  		<td>  			<p>19515.720192/2015-97</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| ABS COMÉRCIO DE MÓVEIS E REPRESENTAÇÃO COMERCIAL LTDA | 12.723.767/0001-28 | 19515.720192/2015-97 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 13, de 6 de abril de 2015, publicado no DOU nº 71, de 15 de abril de 2015, pág.126, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

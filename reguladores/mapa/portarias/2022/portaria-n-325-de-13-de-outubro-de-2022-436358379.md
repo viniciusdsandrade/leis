@@ -27,4 +27,13 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>KLAYTON NATAN MORAES</p></td>      <td rowspan="1" colspan="1"><p>20247</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCOS ROGÉRIO NUNES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>20123</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALESSANDRA RITA DOS SANTOS BUZZETTO</p></td>      <td rowspan="1" colspan="1"><p>20715</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FÁBIO ZANDONÁ DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>20265</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADILSON CAMPOS MATIAS</p></td>      <td rowspan="1" colspan="1"><p>20723</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DÉBORA MARTINS</p></td>      <td rowspan="1" colspan="1"><p>20619</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIELA TORMES NUNES</p></td>      <td rowspan="1" colspan="1"><p>19119</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATEUS FERRARI</p></td>      <td rowspan="1" colspan="1"><p>20867</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| KLAYTON NATAN MORAES | 20247 | RS |
+| MARCOS ROGÉRIO NUNES DA SILVA | 20123 | RS |
+| ALESSANDRA RITA DOS SANTOS BUZZETTO | 20715 | RS |
+| FÁBIO ZANDONÁ DE OLIVEIRA | 20265 | RS |
+| ADILSON CAMPOS MATIAS | 20723 | RS |
+| DÉBORA MARTINS | 20619 | RS |
+| GABRIELA TORMES NUNES | 19119 | RS |
+| MATEUS FERRARI | 20867 | RS |

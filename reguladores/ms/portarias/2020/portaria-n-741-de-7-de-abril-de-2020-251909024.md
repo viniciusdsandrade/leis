@@ -51,4 +51,9 @@ LUIS HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>VALOR (R$):</p></td></tr><tr><td><p>PI</p></td><td><p>220750</p></td><td><p>Palmeirais</p></td><td><p>4.496,13</p></td></tr><tr><td><p>PI</p></td><td><p>220850</p></td><td><p>Porto</p></td><td><p>3.893,73</p></td></tr><tr><td><p>PI</p></td><td><p>221035</p></td><td><p>São Lourenço do Piauí</p></td><td><p>2.193,50</p></td></tr><tr><td><p>TOTAL</p></td><td><p>10.583,36</p><p></p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | VALOR (R$): |
+| --- | --- | --- | --- |
+| PI | 220750 | Palmeirais | 4.496,13 |
+| PI | 220850 | Porto | 3.893,73 |
+| PI | 221035 | São Lourenço do Piauí | 2.193,50 |
+| TOTAL | 10.583,36 |  |  |

@@ -25,7 +25,9 @@ Altera o Ato COTEPE/ICMS 13/13, que dispõe sobre os requisitos de inclusão e p
 
 **Art. 1º** O item 65 do Anexo Único do Ato COTEPE ICMS 13/13, de 13 de março de 2013, passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ - Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>65</p> </td> <td> <p>NEXTEL TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>66.970.229/0001-67</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p>AC, AL, AM, AP, BA CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SP, SE e TO</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 65 | NEXTEL TELECOMUNICAÇÕES LTDA | 66.970.229/0001-67 | São Paulo - SP | AC, AL, AM, AP, BA CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SP, SE e TO |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 12 de abril de 2013.
 

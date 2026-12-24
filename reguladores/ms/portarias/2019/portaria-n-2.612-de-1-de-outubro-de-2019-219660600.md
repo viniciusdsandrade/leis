@@ -47,4 +47,8 @@ JOAO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>430000</p></td><td><p>RS</p></td><td><p>OSÓRIO</p></td><td><p>CER CENTRO DE REABILITAÇÃO FÍSICA AUDITIVA E VISUAL</p></td><td><p>9116915</p></td><td><p>ESTADUAL</p></td><td><p>98816</p></td><td><p>CER III</p></td><td><p>22.08 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE FÍSICA</p></td><td><p>82.24 - CENTRO ESPECIALIZADO EM REABILITAÇÃO III (CER III)</p></td><td><p>2.400.000,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>22.09 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE INTELECTUAL</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>22.10 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE AUDITIVA</p></td><td></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 430000 | RS | OSÓRIO | CER CENTRO DE REABILITAÇÃO FÍSICA AUDITIVA E VISUAL | 9116915 | ESTADUAL | 98816 | CER III | 22.08 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE FÍSICA | 82.24 - CENTRO ESPECIALIZADO EM REABILITAÇÃO III (CER III) | 2.400.000,00 |
+|  |  |  |  |  |  |  |  | 22.09 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE INTELECTUAL |  |  |
+|  |  |  |  |  |  |  |  | 22.10 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE AUDITIVA |  |  |

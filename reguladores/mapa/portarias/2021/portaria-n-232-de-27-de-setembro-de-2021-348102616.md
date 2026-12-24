@@ -27,4 +27,15 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDRESSA SARAIVA TOR</p></td>      <td rowspan="1" colspan="1"><p>19193</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DÉBORA FRANCO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>15451</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>KARINE PATRIN PONTIN</p></td>      <td rowspan="1" colspan="1"><p>18241</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCIÉLI BORBA SOARES</p></td>      <td rowspan="1" colspan="1"><p>13141</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PATRICIA CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>19204</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ROBERTA DE MORAES BOSCAINI</p></td>      <td rowspan="1" colspan="1"><p>17888</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RODRIGO PONTES</p></td>      <td rowspan="1" colspan="1"><p>12137</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>THAIS DUTRA DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>19567</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VANESSA FERNANDES GOMES</p></td>      <td rowspan="1" colspan="1"><p>19653</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>YAGO CAYE</p></td>      <td rowspan="1" colspan="1"><p>16366</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ANDRESSA SARAIVA TOR | 19193 | RS |
+| DÉBORA FRANCO DA SILVA | 15451 | RS |
+| KARINE PATRIN PONTIN | 18241 | RS |
+| MARCIÉLI BORBA SOARES | 13141 | RS |
+| PATRICIA CARVALHO | 19204 | RS |
+| ROBERTA DE MORAES BOSCAINI | 17888 | RS |
+| RODRIGO PONTES | 12137 | RS |
+| THAIS DUTRA DO NASCIMENTO | 19567 | RS |
+| VANESSA FERNANDES GOMES | 19653 | RS |
+| YAGO CAYE | 16366 | RS |

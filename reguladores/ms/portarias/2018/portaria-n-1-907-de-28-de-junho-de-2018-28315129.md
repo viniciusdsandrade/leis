@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir descrito, como Unidade de Assistência de Alta Complexidade em Terapia Nutricional Enteral/ Parenteral:
 
-<table><tr></tr><tr><td><p>Nome fantasia/ Razão Social/Município</p></td><td><p>CNES</p></td><td></td><td><p>CNPJ</p></td></tr><tr><td><p>HOSPITAL SAO LUCAS DA PUCRS- Porto Alegre</p><p></p></td><td><p>2262568</p></td><td></td><td><p>88.630.413/0007-96</p></td></tr></table>
+| Nome fantasia/ Razão Social/Município | CNES | CNPJ |
+| --- | --- | --- |
+| HOSPITAL SAO LUCAS DA PUCRS- Porto Alegre | 2262568 | 88.630.413/0007-96 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual no montante anual de R$ 615.488,75 (seiscentos e quinze mil quatrocentos e oitenta e oito reais e setenta e cinco centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Rio Grande do Sul, Município de Porto Alegre.
 

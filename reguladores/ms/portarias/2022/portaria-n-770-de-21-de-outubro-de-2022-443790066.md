@@ -41,7 +41,15 @@ FÍGADO: 24.09
 
 SERGIPE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 02 22 SE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação de Beneficência Hospital de Cirurgia - Hospital de Cirurgia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 13.016.332/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0002283</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Desembargador Maynard, nº 174, Bairro: Cirurgia, Aracaju/SE, CEP: 49.055-210.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 02 22 SE 01
+
+I - denominação: Fundação de Beneficência Hospital de Cirurgia - Hospital de Cirurgia
+
+II - CNPJ: 13.016.332/0001-06
+
+III - CNES: 0002283
+
+IV - endereço: Avenida Desembargador Maynard, nº 174, Bairro: Cirurgia, Aracaju/SE, CEP: 49.055-210.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,23 @@ FÍGADO: 24.09
 
 SERGIPE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 22 SE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Leandro Cavalcanti de Albuquerque Leite Barros, cirurgião geral, CRM 6422 - SE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Alex Vianey Callado França, hepatologista, CRM 1804 - SE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Alysson Alves Araujo, gastroenterologista, CRM 4248 - SE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Antonio Alves Junior, cirurgião geral e do aparelho digestivo, CRM 1904 - SE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Gildo Nunes Silva Neto, anestesiologista, CRM 6693 - SE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Luis Cesar Bredt, cirurgião geral e oncológico, CRM 7099 - SE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Tirzah de Mendonca Lopes Secundo, gastroenterologista, CRM 3658 - SE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Vinícius Almeida Vasconcelos, anestesiologista, CRM 5417 - SE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 22 SE 02
+
+I - responsável técnico: Leandro Cavalcanti de Albuquerque Leite Barros, cirurgião geral, CRM 6422 - SE;
+
+II - membro: Alex Vianey Callado França, hepatologista, CRM 1804 - SE;
+
+III - membro: Alysson Alves Araujo, gastroenterologista, CRM 4248 - SE;
+
+IV - membro: Antonio Alves Junior, cirurgião geral e do aparelho digestivo, CRM 1904 - SE;
+
+V - membro: Gildo Nunes Silva Neto, anestesiologista, CRM 6693 - SE;
+
+VI - membro: Luis Cesar Bredt, cirurgião geral e oncológico, CRM 7099 - SE;
+
+VII - membro: Tirzah de Mendonca Lopes Secundo, gastroenterologista, CRM 3658 - SE;
+
+VIII - membro: Vinícius Almeida Vasconcelos, anestesiologista, CRM 5417 - SE.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento de saúde e equipe especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

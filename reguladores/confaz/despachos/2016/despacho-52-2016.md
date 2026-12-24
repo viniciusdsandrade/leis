@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>EBASE SISTEMAS EIRELI ME</p> <p> </p> </td> <td> <p>05.730.744/0001-85</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FAE0162015, nome: ATIVO SIMPLES , versão: 1.04 , código MD5: 6F364C12F09C94C9E1E4B676322E8D99</p> </td> </tr><tr><td> <p> </p> <p>ELPIS INFORMÁTICA LTDA</p> <p> </p> </td> <td> <p>00.835. 847/0001-96</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FAE0062016, nome: Athenas Seven, versão: 2.02, código MD5:</p> <p>4BAEFAFFABFB897B5AD7F71E6F9D0E8C</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EBASE SISTEMAS EIRELI ME | 05.730.744/0001-85 | Laudo de Análise Funcional PAF-ECF número: FAE0162015, nome: ATIVO SIMPLES , versão: 1.04 , código MD5: 6F364C12F09C94C9E1E4B676322E8D99 |
+| ELPIS INFORMÁTICA LTDA | 00.835. 847/0001-96 | Laudo de Análise Funcional PAF-ECF número: FAE0062016, nome: Athenas Seven, versão: 2.02, código MD5:<br>4BAEFAFFABFB897B5AD7F71E6F9D0E8C |
 
 2\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>RJ Consultores e Informática Ltda</p> </td> <td> <p>00.073.778/0001-20</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0402016, nome: SRVP, versão: 7.8.4, código MD5: B1941E4E33AB26E2D553744D21AFCBBD * SRVP_PV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RJ Consultores e Informática Ltda | 00.073.778/0001-20 | Laudo de Análise Funcional PAF-ECF número: POL0402016, nome: SRVP, versão: 7.8.4, código MD5: B1941E4E33AB26E2D553744D21AFCBBD \* SRVP\_PV |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

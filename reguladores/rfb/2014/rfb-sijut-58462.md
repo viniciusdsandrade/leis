@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58462/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58462/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58462"
-sha256_texto: "1613cb3db8cfbaf2e86594135338ea28df976c62fee365ba696dff993ec6ab84"
+sha256_texto: "790a8aa5935057d40792cc06f23dd6f443e6754d72557aefe0bc1bdff91e4f0f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 64, de 18 de novembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Nulidade da filial da empresa abaixo relacionada, em razão de multiplicidade de inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.515.224/0026-08</p>  		</td>  		<td>  			<p>ALUMIFER  			ALUMINIO E FERRO LTDA   			</p>  		</td>  		<td>  			<p>10580.729369/2014-81</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 05.515.224/0026-08 | ALUMIFER ALUMINIO E FERRO LTDA | 10580.729369/2014-81 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

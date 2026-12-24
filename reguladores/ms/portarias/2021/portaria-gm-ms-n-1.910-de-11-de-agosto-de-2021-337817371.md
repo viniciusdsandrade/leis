@@ -69,4 +69,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DSEI</p></td>      <td rowspan="1" colspan="1"><p>NOME DO ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>110004</p></td>      <td rowspan="1" colspan="1"><p>CACOAL</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>VILHENA</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MUNICIPAL MATERNO INFANTIL DE CACOAL</p></td>      <td rowspan="1" colspan="1"><p>2496046</p></td>      <td rowspan="1" colspan="1"><p>81.04 - IAE-PI</p></td>      <td rowspan="1" colspan="1"><p>144.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | DSEI | NOME DO ESTABELECIMENTO | CNES | CÓDIGO DO INCENTIVO | VALOR ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RO | 110004 | CACOAL | MUNICIPAL | VILHENA | HOSPITAL MUNICIPAL MATERNO INFANTIL DE CACOAL | 2496046 | 81.04 - IAE-PI | 144.000,00 |

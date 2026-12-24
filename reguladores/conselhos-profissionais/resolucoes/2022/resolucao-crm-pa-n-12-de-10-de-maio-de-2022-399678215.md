@@ -59,7 +59,13 @@ I - DIÁRIA é a indenização devida aos Conselheiros Efetivos e Suplentes, Del
 
 II - JETON é o valor pago pelo comparecimento dos conselheiros efetivos em sessões plenárias, reuniões de diretoria, encontros nacionais dos Conselhos de Medicina, atividades judicantes, reuniões e atividades individuais dos membros das comissões e câmaras técnicas, internas e externas, limitado a um jeton por período (matutino, vespertino ou noturno) e nas quantidades abaixo, não podendo ultrapassar o total de 22 (vinte e dois) jetons/mês, devendo, neste caso, ser observadas as regras tributárias e previdenciárias pertinentes para os devidos descontos legais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ITENS</strong></p></td>      <td rowspan="1" colspan="1"><p>MOTIVAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE/DIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Sessão Plenária</p></td>      <td rowspan="1" colspan="1"><p><strong>03</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Reunião de Diretoria</p></td>      <td rowspan="1" colspan="1"><p><strong>03</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Encontro Nacional dos Conselhos de Medicina</p></td>      <td rowspan="1" colspan="1"><p><strong>02</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>Atividade Judiciante</p></td>      <td rowspan="1" colspan="1"><p><strong>03</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>Comissões e Câmaras Técnicas</p></td>      <td rowspan="1" colspan="1"><p><strong>02</strong></p></td>     </tr>    </tbody>   </table>
+| **ITENS** | MOTIVAÇÃO | QUANTIDADE/DIA |
+| --- | --- | --- |
+| I | Sessão Plenária | **03** |
+| II | Reunião de Diretoria | **03** |
+| III | Encontro Nacional dos Conselhos de Medicina | **02** |
+| IV | Atividade Judiciante | **03** |
+| V | Comissões e Câmaras Técnicas | **02** |
 
 a) É condição para o pagamento de jeton referentes aos itens I a IV a apresentação de lista de presença. No que diz respeito ao item V deverá ser apresentado o relatório de atividades.
 
@@ -85,7 +91,10 @@ b) Não pode haver pagamento de auxílio representação quando a reunião ocorr
 
 **§ 2º** - Não haverá pagamento de diárias quando o deslocamento comportar a área Metropolitana de Belém ou até 50 KM da Sede e/ou Delegacias de origem.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIA</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Para conselheiros efetivos e suplentes</p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 907,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Para empregados, assessores e demais convidados</p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 725,60</strong></p></td>     </tr>    </tbody>   </table>
+| ITEM | DIÁRIA | VALOR |
+| --- | --- | --- |
+| I | Para conselheiros efetivos e suplentes | **R$ 907,00** |
+| II | Para empregados, assessores e demais convidados | **R$ 725,60** |
 
 **§ 3º** - Os Delegados do CRM-PA, Conselheiros de outros CRM´s ou do CFM e demais convidados, quando convocados para execução de tarefas do Conselho Regional de Medicina do Estado do Pará, farão jus à percepção de diárias no valor de R$ 775,00 (Setecentos e Setenta e Cinco Reais).
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5009/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5009/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5009"
-sha256_texto: "e96e8591f025cb0c1d86beed84c159567d7e7b48f077d0c0e27d2ed08396eba3"
+sha256_texto: "ab62ee9f763cbd5837ec9e9158cba336f788613a18876d6e5feaf4ce559c8906"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 58, de 22 de novembro de 2002
@@ -29,13 +29,15 @@ Produto Classificado na Letra L
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>   <tbody><tr>    <td>    <p>CNPJ</p>      </td>    <td>     <p>MARCA    COMERCIAL</p>      </td>    <td>    <p>CÓD.    TIPI/NCM</p>      </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CÓD. TIPI/NCM |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 376 ml a 670 ml
 
 08.601.049/0001-01 Rainha 2208.40.00 Ex 01
 
-<table>   <tbody><tr>     <td>    <p>08.601.049/0001-01 </p>      </td>    <td>    <p>Rainha </p>      </td>    <td>    <p>2208.40.00 Ex 01 </p>       </td>    </tr>  </tbody></table>
+| 08.601.049/0001-01 | Rainha | 2208.40.00 Ex 01 |
+| --- | --- | --- |
 
 **Art. 2º** Este Ato Declaratório Executivo produz efeitos a partir da data mencionada no referido processo.
 

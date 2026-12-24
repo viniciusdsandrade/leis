@@ -21,7 +21,10 @@ A VICE-REITORA DA UNIVERSIDADE FEDERAL DO AMAZONAS, no exercício do cargo de Re
 
 **Art. 1º** PRORROGAR por 01 (um) ano, a validade do Processo Seletivo Simplificado para contratação de professor substituto, objeto do Edital nº 012, de 09/05/2023, publicado no D.O.U. em 09/05/2023, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento</p></td>      <td rowspan="1" colspan="1"><p>Portaria de Homologação nº</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (inicial)</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (final)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICET</p></td>      <td rowspan="1" colspan="1"><p>Ciências Agrárias</p></td>      <td rowspan="1" colspan="1"><p>Portaria GR Nº 1356, DE 17/07/2023; Publicada no DOU em 19/07/2023.</p></td>      <td rowspan="1" colspan="1"><p>20/07/2024</p></td>      <td rowspan="1" colspan="1"><p>20/07/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICET</p></td>      <td rowspan="1" colspan="1"><p>Engenharia Sanitária</p></td>      <td rowspan="1" colspan="1"><p>Portaria GR Nº 1356, DE 17/07/2023; Publicada no DOU em 19/07/2023.</p></td>      <td rowspan="1" colspan="1"><p>20/07/2024</p></td>      <td rowspan="1" colspan="1"><p>20/07/2025</p></td>     </tr>    </tbody>   </table>
+| Unidade | Área de Conhecimento | Portaria de Homologação nº | Prazo de validade (inicial) | Prazo de validade (final) |
+| --- | --- | --- | --- | --- |
+| ICET | Ciências Agrárias | Portaria GR Nº 1356, DE 17/07/2023; Publicada no DOU em 19/07/2023. | 20/07/2024 | 20/07/2025 |
+| ICET | Engenharia Sanitária | Portaria GR Nº 1356, DE 17/07/2023; Publicada no DOU em 19/07/2023. | 20/07/2024 | 20/07/2025 |
 
 THEREZINHA DE JESUS PINTO FRAXE
 
@@ -31,7 +34,15 @@ A VICE-REITORA DA UNIVERSIDADE FEDERAL DO AMAZONAS, no exercício do cargo de Re
 
 **Art. 1º** HOMOLOGAR o resultado do processo seletivo objeto do Edital nº 011, de 06/05/2024, publicado no D.O.U. em 06/05/2024, considerando os limites previstos no Anexo II do Decreto nº 9.739 de 28/03/2019, atualizado pelo Decreto nº 11.211/2022, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Classe/ Padrão/ Carga Horária</p></td>      <td rowspan="1" colspan="1"><p>Lista*</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FAARTES</p></td>      <td rowspan="1" colspan="1"><p>Música/Educação Musical</p></td>      <td rowspan="1" colspan="1"><p>Assistente A, Nível 1</p></td>      <td rowspan="1" colspan="1"><p></p><p>AC</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME ALEIXO DA SILVA MONTEIRO</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DANIELLE COLARES LINS</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IEAA</p></td>      <td rowspan="1" colspan="1"><p>Física</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar, Nível 1</p></td>      <td rowspan="1" colspan="1"><p>NEGRO</p></td>      <td rowspan="1" colspan="1"><p>VILMARA PAIXÃO DE SOUSA BARBOSA LIMA</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>PEDRO THIAGO FERREIRA MARQUES</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SEBASTIAO PEREIRA DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ALINE SANTOS SCHERER</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>AUGUSTO GOMES DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Unidade | Área | Classe/ Padrão/ Carga Horária | Lista\* | Candidato | Classificação |
+| --- | --- | --- | --- | --- | --- |
+| FAARTES | Música/Educação Musical | Assistente A, Nível 1 | AC | GUILHERME ALEIXO DA SILVA MONTEIRO | 1º |
+|  |  |  |  | DANIELLE COLARES LINS | 2º |
+| IEAA | Física | Auxiliar, Nível 1 | NEGRO | VILMARA PAIXÃO DE SOUSA BARBOSA LIMA | 1º |
+|  |  |  | AC | PEDRO THIAGO FERREIRA MARQUES | 2º |
+|  |  |  |  | SEBASTIAO PEREIRA DO NASCIMENTO | 3º |
+|  |  |  |  | ALINE SANTOS SCHERER | 4º |
+|  |  |  |  | AUGUSTO GOMES DE OLIVEIRA | 5º |
 
 \*AC: Ampla Concorrência \*PCD: Pessoa Com Deficiência
 

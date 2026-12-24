@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73382/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73382/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73382"
-sha256_texto: "47a90fef90aa925e44f3fae712e45515c378a6c30d9c558aedecb707e73dd1cf"
+sha256_texto: "72ab35c4ca102fc26f07d8caf671f3ae755f1897d6c2532ba6faa74123be4a11"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 53, de 2 de maio de 2016
@@ -43,8 +43,16 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJs das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>08.137.960/0001-00</p>  		</td>  		<td>  			<p>RESTAURANTE  			CHINATOWN LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.458.974/0001-77</p>  		</td>  		<td>  			<p>CALDAS  			E ACOSTA ENGENHEIROS ASSOCIADO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.788.156/0001-32</p>  		</td>  		<td>  			<p>D  			RODRIGUES E CIA LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.583.100/0001-77</p>  		</td>  		<td>  			<p>MORIEM  			COMERCIAL &amp; INDUSTRIAL LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>24.345.381/0001-09</p>  		</td>  		<td>  			<p>CASA  			TIGRE LIMITADA -  ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>35.526.201/0001-01</p>  		</td>  		<td>  			<p>VULCANIZAÇÃO  			NORDESTE LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>70.066.816/0001-01</p>  		</td>  		<td>  			<p>SEA  			LINE DESPACHOS LTDA</p>  		</td>  	</tr>  </table>
+| 08.137.960/0001-00 | RESTAURANTE CHINATOWN LTDA - ME |
+| --- | --- |
+| 10.458.974/0001-77 | CALDAS E ACOSTA ENGENHEIROS ASSOCIADO |
+| 10.788.156/0001-32 | D RODRIGUES E CIA LTDA - ME |
+| 12.583.100/0001-77 | MORIEM COMERCIAL &amp; INDUSTRIAL LTDA - ME |
+| 24.345.381/0001-09 | CASA TIGRE LIMITADA - ME |
+| 35.526.201/0001-01 | VULCANIZAÇÃO NORDESTE LTDA - ME |
+| 70.066.816/0001-01 | SEA LINE DESPACHOS LTDA |
 
 Relação do CPF da pessoa física excluída
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>053.298.924-49</p>  		</td>  		<td>  			<p>GERSON  			CARNEIRO LEÃO JÚNIOR</p>  		</td>  	</tr>  </table>
+| 053.298.924-49 | GERSON CARNEIRO LEÃO JÚNIOR |
+| --- | --- |

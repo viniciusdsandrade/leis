@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>D. J. AUTOMAÇÃO COMERCIAL LTDA ME</p> </td> <td> <p>05.481.336/0001-37</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:POL2322016,nome:DJPDV,versão:</p> <p>1.5.0 código:MD-5: 205388490A1E7CB143B5A80FEDAF6F9B *DJPDV</p> </td> </tr><tr><td> <p>SIDIINFO SISTEMAS DIGITAIS INFORMÁTICA LTDA ME</p> </td> <td> <p>04.260.756/0001-20</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:POL2132016,nome: SDPDV,versão:</p> <p>5.8.0.1 código:MD-5: 3282E2CA62829FB9D20452A86A8196CD *SDPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| D. J. AUTOMAÇÃO COMERCIAL LTDA ME | 05.481.336/0001-37 | Laudo de Análise Funcional PAF-ECF número:POL2322016,nome:DJPDV,versão:<br>1.5.0 código:MD-5: 205388490A1E7CB143B5A80FEDAF6F9B \*DJPDV |
+| SIDIINFO SISTEMAS DIGITAIS INFORMÁTICA LTDA ME | 04.260.756/0001-20 | Laudo de Análise Funcional PAF-ECF número:POL2132016,nome: SDPDV,versão:<br>5.8.0.1 código:MD-5: 3282E2CA62829FB9D20452A86A8196CD \*SDPDV |
 
 2\. Universidade Federal do Piauí – UPI
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>EMPRESA DE DESENVOLVIMENTO DE SISTEMA E SUPORTE LTDA - ME</p> </td> <td> <p>03.941.502/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:UPI0042016,nome: SCI-PDV, versão: 7.0.0,códigoMD-5: 083e422aede2c1ea94125f70e130bae6</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EMPRESA DE DESENVOLVIMENTO DE SISTEMA E SUPORTE LTDA - ME | 03.941.502/0001-05 | Laudo de Análise Funcional PAF-ECF número:UPI0042016,nome: SCI-PDV, versão: 7.0.0,códigoMD-5: 083e422aede2c1ea94125f70e130bae6 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

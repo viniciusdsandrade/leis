@@ -21,7 +21,12 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, em 
 
 **Art. 1º** Remanejar/transformar as Funções Comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Código FC</p></td>      <td rowspan="1" colspan="1"><p>Origem (nível FC/descrição FC/localização FC)</p></td>      <td rowspan="1" colspan="1"><p>Destino (nível FC/descrição FC/localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7907</p></td>      <td rowspan="1" colspan="1"><p>FC-04, da Secretaria de Gestão de Pessoas - SEGP</p></td>      <td rowspan="1" colspan="1"><p>FC-04, de Supervisor do Núcleo de Análise e Registro de Atos de Pessoal - NURAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>6045</p></td>      <td rowspan="1" colspan="1"><p>FC-02, da Secretaria de Gestão de Pessoas - SEGP</p></td>      <td rowspan="1" colspan="1"><p>FC-02, do Núcleo de Análise e Registro de Atos de Pessoal - NURAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>6111</p></td>      <td rowspan="1" colspan="1"><p>FC-04, de Supervisor do Núcleo de Apoio e Análise de Atos Delegados - NUADE</p></td>      <td rowspan="1" colspan="1"><p>FC-04, da Secretaria de Gestão de Pessoas - SEGP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>6110</p></td>      <td rowspan="1" colspan="1"><p>FC-02, do Núcleo de Apoio e Análise de Atos Delegados - NUADE</p></td>      <td rowspan="1" colspan="1"><p>FC-02, da Secretaria de Gestão de Pessoas - SEGP</p></td>     </tr>    </tbody>   </table>
+| Item | Código FC | Origem (nível FC/descrição FC/localização FC) | Destino (nível FC/descrição FC/localização FC) |
+| --- | --- | --- | --- |
+| 1 | 7907 | FC-04, da Secretaria de Gestão de Pessoas - SEGP | FC-04, de Supervisor do Núcleo de Análise e Registro de Atos de Pessoal - NURAP |
+| 2 | 6045 | FC-02, da Secretaria de Gestão de Pessoas - SEGP | FC-02, do Núcleo de Análise e Registro de Atos de Pessoal - NURAP |
+| 3 | 6111 | FC-04, de Supervisor do Núcleo de Apoio e Análise de Atos Delegados - NUADE | FC-04, da Secretaria de Gestão de Pessoas - SEGP |
+| 4 | 6110 | FC-02, do Núcleo de Apoio e Análise de Atos Delegados - NUADE | FC-02, da Secretaria de Gestão de Pessoas - SEGP |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

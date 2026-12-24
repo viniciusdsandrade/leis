@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62226/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62226/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62226"
-sha256_texto: "270908e229fbd4229172b0f119c6eddfbe4f0a5679c22df9b57f2ba85f7adf4c"
+sha256_texto: "d173f0b63e33ac11b5cc3df6daf8ea9a3a9abb1012bbd0bd3b34a83b18e3ce09"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 18, de 17 de março de 2015
@@ -29,6 +29,10 @@ O AUDITOR FISCAL DA RECEITA FEDERAL DO BRASIL RAIMUNDO BRASILEIRO FILHO, matríc
 
 **Art. 3º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.463.953/0001-00</p>  		</td>  		<td>  			<p>Cachoeirano</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.463.953/0001-00</p>  		</td>  		<td>  			<p>Coquetel  			Castelo do Vale</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.463.953/0001-00</p>  		</td>  		<td>  			<p>Caninha  			São Jorge</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.463.953/0001-00 | Cachoeirano | De 671ml até 1000ml | 2208.70.00 | M |
+| 05.463.953/0001-00 | Coquetel Castelo do Vale | De 671ml até 1000ml | 2206.00.90 | D |
+| 05.463.953/0001-00 | Caninha São Jorge | De 376ml até 670ml | 2208.90.00 | F |
 
 RAIMUNDO BRASILEIRO FILHO

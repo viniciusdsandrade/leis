@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Tipo</p></td><td><p>IBGE</p></td><td><p>GESTÃO</p></td><td><p>PO</p></td><td><p>Nº proposta SAIPS</p></td><td><p>VALOR</p></td></tr><tr><td><p>CE</p></td><td><p>Tabuleiro do Norte</p></td><td><p>CAPS I</p></td><td><p>231310</p></td><td><p>Municipal</p></td><td><p>0</p></td><td><p>18300</p></td><td><p>R$ 20.000,00</p></td></tr></table>
+| UF | Município | Tipo | IBGE | GESTÃO | PO | Nº proposta SAIPS | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Tabuleiro do Norte | CAPS I | 231310 | Municipal | 0 | 18300 | R$ 20.000,00 |

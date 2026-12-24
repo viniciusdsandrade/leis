@@ -23,7 +23,9 @@ A COMISSÃO ESPECIAL DE RECURSOS DO PROGRAMA DE GARANTIA DA ATIVIDADE AGROPECUÁ
 
 **Art. 1º** Não tomar conhecimento, por unanimidade na votação, do recurso abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc.</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref. Bac.</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.022250/2023-19</p></td>      <td rowspan="1" colspan="1"><p>Geraldo Jose Konzen</p></td>      <td rowspan="1" colspan="1"><p>20220365803</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>    </tbody>   </table>
+| Item | Proc. | Mutuário | Ref. Bac. | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.022250/2023-19 | Geraldo Jose Konzen | 20220365803 | Tradicional |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

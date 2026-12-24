@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65249/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65249/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65249"
-sha256_texto: "6fcec6cf178c88b2ac2be42f7789464d505109187c0c75c02d942f6359c97272"
+sha256_texto: "be41dbb135a54e653d948f82a9f7a4f21da1143c09d7e87931a93a3c25ccfde2"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 117, de 12 de junho de 2015
@@ -25,7 +25,18 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei no 9.964, de 10 de abril de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DT.  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>60.524.592/0001-72</p>  		</td>  		<td>  			<p>AEROCLUBE  			DE SAO PAULO</p>  		</td>  		<td>  			<p>16152.720.182/2015-20</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>60.397.528/0001-78</p>  		</td>  		<td>  			<p>DUARTE  			AMARAL CIA LTDA - EPP</p>  		</td>  		<td>  			<p>16152.720.183/2015-74</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>46.232.492/0001-41</p>  		</td>  		<td>  			<p>LARES  			LEGIAO DE ASSISTENCIA PARA REAB DE EXCEPCIONAIS</p>  		</td>  		<td>  			<p>16152.720.184/2015-19</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.616.663/0001-03</p>  		</td>  		<td>  			<p>COB  			CONSULTORIA CONTABIL LTDA - ME</p>  		</td>  		<td>  			<p>16152.720.185/2015-63</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>57.642.290/0001-94</p>  		</td>  		<td>  			<p>SERITRAL  			SERVICOS E COMERCIO DE INSTRUMENTACAO INDUSTRIAL</p>  		</td>  		<td>  			<p>16152.720.186/2015-16</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.808.726/0001-55</p>  		</td>  		<td>  			<p>MODAS  			APPLE-BOX LTDA - ME</p>  		</td>  		<td>  			<p>16152.720.188/2015-05</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>55.720.742/0001-83</p>  		</td>  		<td>  			<p>USITERMI  			INDUSTRIA E COMERCIO DE TERMINAIS LTDA - EPP</p>  		</td>  		<td>  			<p>16152.720.189/2015-41</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>53.264.248/0001-26</p>  		</td>  		<td>  			<p>VIGILEX  			SERVICOS DE VIGILANCIA E SEGURANCA LTDA</p>  		</td>  		<td>  			<p>16152.720.204/2015-51</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>56.277.486/0001-64</p>  		</td>  		<td>  			<p>MERITOR  			COMERCIO E INCORPORACAO DE IMOVEIS LTDA.</p>  		</td>  		<td>  			<p>16152.720.206/2015-41</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.560.266/0001-99</p>  		</td>  		<td>  			<p>CARTA  			MAIOR PUBLICACOES,PROMOCOES E PRODUCOES LTDA - EPP</p>  		</td>  		<td>  			<p>16152.720.210/2015-17</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 60.524.592/0001-72 | AEROCLUBE DE SAO PAULO | 16152.720.182/2015-20 | 01/07/2015 |
+| 60.397.528/0001-78 | DUARTE AMARAL CIA LTDA - EPP | 16152.720.183/2015-74 | 01/07/2015 |
+| 46.232.492/0001-41 | LARES LEGIAO DE ASSISTENCIA PARA REAB DE EXCEPCIONAIS | 16152.720.184/2015-19 | 01/07/2015 |
+| 50.616.663/0001-03 | COB CONSULTORIA CONTABIL LTDA - ME | 16152.720.185/2015-63 | 01/07/2015 |
+| 57.642.290/0001-94 | SERITRAL SERVICOS E COMERCIO DE INSTRUMENTACAO INDUSTRIAL | 16152.720.186/2015-16 | 01/07/2015 |
+| 00.808.726/0001-55 | MODAS APPLE-BOX LTDA - ME | 16152.720.188/2015-05 | 01/07/2015 |
+| 55.720.742/0001-83 | USITERMI INDUSTRIA E COMERCIO DE TERMINAIS LTDA - EPP | 16152.720.189/2015-41 | 01/07/2015 |
+| 53.264.248/0001-26 | VIGILEX SERVICOS DE VIGILANCIA E SEGURANCA LTDA | 16152.720.204/2015-51 | 01/07/2015 |
+| 56.277.486/0001-64 | MERITOR COMERCIO E INCORPORACAO DE IMOVEIS LTDA. | 16152.720.206/2015-41 | 01/07/2015 |
+| 00.560.266/0001-99 | CARTA MAIOR PUBLICACOES,PROMOCOES E PRODUCOES LTDA - EPP | 16152.720.210/2015-17 | 01/07/2015 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

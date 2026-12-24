@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59626/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59626/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59626"
-sha256_texto: "d3ddf28a6a7640fc0c43ef431825dde4b6e677b9f8c8acecee11d989d2e7d402"
+sha256_texto: "cb58a065815a763e9e2288556756dc9f47f7c359e4dfc753411304336e79c0a6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BAU nº 22, de 18 de dezembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM BAURU/SP, no uso das atribui�
 
 Art. 1º- Declarar nula a inscrição no CPF do Ministério da Fazenda do contribuinte indicado abaixo por constatação de fraude na sua obtenção:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Contribuinte</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			Administrativo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TIAGO  			DA SILVA SUENAGA</p>  		</td>  		<td>  			<p>237.622.028-93</p>  		</td>  		<td>  			<p>10825.723257/2014-05</p>  		</td>  	</tr>  </table>
+| Contribuinte | CPF | Processo Administrativo |
+| --- | --- | --- |
+| TIAGO DA SILVA SUENAGA | 237.622.028-93 | 10825.723257/2014-05 |
 
 **Art. 2º** - Este Ato Declaratório entra em vigor na data da sua publicação.
 

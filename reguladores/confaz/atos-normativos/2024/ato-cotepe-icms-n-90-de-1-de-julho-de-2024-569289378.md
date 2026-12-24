@@ -55,7 +55,8 @@ I - Anexo III:
 
 Modelo a ser observado para relacionar os contribuintes no Anexo IV previsto no art. 1º deste
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | TIPO DE COMBUSTÍVEL (EAC) | TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM) | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL | DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
 ";
 
@@ -65,7 +66,8 @@ II - Anexo IV:
 
 Relação de Contribuinte
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE SUSPENSÃO</p><p>(OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | TIPO DE COMBUSTÍVEL (EAC) | TIPO DE SUSPENSÃO<br>(OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM) | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL | DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
 ".
 

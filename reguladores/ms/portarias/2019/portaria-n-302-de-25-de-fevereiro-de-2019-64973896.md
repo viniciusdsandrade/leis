@@ -41,7 +41,12 @@ Considerando o Parecer Técnico nº 1194/2018, constante no Processo NUP-SEI nº
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 316.584,00 (trezentos e dezesseis mil e quinhentos e oitenta e quatro reais) a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de Santa Catarina e dos Municípios de Criciúma e São Lourenço do Oeste , conforme quadro abaixo.Parágrafo único. A qualificação será válida por dois anos, devendo ser renovada mediante novo processo de avaliação.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Código de incentivo</p></td><td><p>Número Proposta</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>SC</p></td><td><p>Criciúma</p></td><td><p>420460</p></td><td><p>6985378</p></td><td><p>USB</p></td><td><p>25000.172390/2013-72</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>76236</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td><p>Criciúma</p></td><td><p>420460</p></td><td><p>7563663</p></td><td><p>USB</p></td><td><p>25000.172390/2013-72</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>76236</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td><p>São Lourenço do Oeste</p></td><td><p>421690</p></td><td><p>6943918</p></td><td><p>USB</p></td><td><p>25000.186554/2018-53</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>34173</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 316.584,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | SIPAR | Gestão | Código de incentivo | Número Proposta | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Criciúma | 420460 | 6985378 | USB | 25000.172390/2013-72 | Municipal | 82.51 | 76236 | R$ 105.528,00 |
+|  | Criciúma | 420460 | 7563663 | USB | 25000.172390/2013-72 | Municipal | 82.51 | 76236 | R$ 105.528,00 |
+|  | São Lourenço do Oeste | 421690 | 6943918 | USB | 25000.186554/2018-53 | Municipal | 82.51 | 34173 | R$ 105.528,00 |
+| TOTAL | R$ 316.584,00 |  |  |  |  |  |  |  |  |
 
 **Art. 3º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência, regular e automática, do montante estabelecido no Art. 2º, aos Fundos Municipais de Saúde, em parcelas mensais, mediante processo autorizativo encaminhado pela Secretaria de Atenção à Saúde.
 

@@ -25,11 +25,17 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 Quadro 1 - Diretoria de Metrologia Científica e Tecnologia - DIMCI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p><p></p></td>      <td rowspan="1" colspan="1"><p>Data da Renovação</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Catalina Palacios Osorio</p><p></p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p><p></p></td>      <td rowspan="1" colspan="1"><p>01/11/2021</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ivo Antônio Ázara de Oliveira</p><p></p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p><p></p></td>      <td rowspan="1" colspan="1"><p>01/11/2021</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Julio Pinheiro dos Santos Junior</p><p></p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p><p></p></td>      <td rowspan="1" colspan="1"><p>01/11/2021</p><p></p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa | Data da Renovação |
+| --- | --- | --- |
+| Ana Catalina Palacios Osorio | DCT-3A 100% | 01/11/2021 |
+| Ivo Antônio Ázara de Oliveira | DCT-3A 100% | 01/11/2021 |
+| José Julio Pinheiro dos Santos Junior | DCT-3A 100% | 01/11/2021 |
 
 Quadro 2 - Diretoria de Metrologia Aplicada às Ciências da Vida - DIMAV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p><p></p></td>      <td rowspan="1" colspan="1"><p>Data da  Renovação</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Raquel Ferreira da Costa Corrêa</p><p></p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p><p></p></td>      <td rowspan="1" colspan="1"><p>01/11/2021</p><p></p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa | Data da Renovação |
+| --- | --- | --- |
+| Raquel Ferreira da Costa Corrêa | DCT-5B 100% | 01/11/2021 |
 
 **Art. 2º** Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União, retroagindo seus efeitos a 01 de novembro de 2021.
 

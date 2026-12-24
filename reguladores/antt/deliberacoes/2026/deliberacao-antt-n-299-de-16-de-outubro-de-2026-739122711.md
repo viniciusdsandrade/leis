@@ -33,4 +33,8 @@ Diretor-Geral
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Ref.</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Seções</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>COLATINA/ES-GOVERNADOR VALADARES/MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>VITORIA/ES-GOVERNADOR VALADARES/MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>SERRA/ES-GOVERNADOR VALADARAES/MG</p></td>     </tr>    </tbody>   </table>
+| **Ref.** | **Seções** |
+| --- | --- |
+| 1 | COLATINA/ES-GOVERNADOR VALADARES/MG |
+| 2 | VITORIA/ES-GOVERNADOR VALADARES/MG |
+| 3 | SERRA/ES-GOVERNADOR VALADARAES/MG |

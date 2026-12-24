@@ -35,7 +35,23 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 18 SP 39</p></td></tr><tr><td><p>II - responsável técnico: Tércio Genzini, gastroenterologista, CRM 66125;</p></td></tr><tr><td><p>III - membro: Marcelo Perosa de Miranda, cirurgião gastroenterologista, CRM 65380;</p></td></tr><tr><td><p>IV - membro: Regina Gomes dos Santos, gastroenterologista, CRM 84691;</p></td></tr><tr><td><p>V - membro: Huda Maria Noujain, cirurgiã gastroenterologista CRM 84044;</p></td></tr><tr><td><p>VI - membro: Leonardo Toledo Mota, cirurgião gastroenterologista, CRM 103122;</p></td></tr><tr><td><p>VII - membro: Juan Rafael Brañez Pereira, cirurgião gastroenterologista, CRM 13136;</p></td></tr><tr><td><p>VIII - membro: Cassio Campello de Menezes, anestesiologista, CRM 94469;</p></td></tr><tr><td><p>IX - membro: André Luis Ottoboni, anestesiologista, CRM 79870.</p></td></tr></table>
+I - Nº do SNT: 1 02 18 SP 39
+
+II - responsável técnico: Tércio Genzini, gastroenterologista, CRM 66125;
+
+III - membro: Marcelo Perosa de Miranda, cirurgião gastroenterologista, CRM 65380;
+
+IV - membro: Regina Gomes dos Santos, gastroenterologista, CRM 84691;
+
+V - membro: Huda Maria Noujain, cirurgiã gastroenterologista CRM 84044;
+
+VI - membro: Leonardo Toledo Mota, cirurgião gastroenterologista, CRM 103122;
+
+VII - membro: Juan Rafael Brañez Pereira, cirurgião gastroenterologista, CRM 13136;
+
+VIII - membro: Cassio Campello de Menezes, anestesiologista, CRM 94469;
+
+IX - membro: André Luis Ottoboni, anestesiologista, CRM 79870.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de fígado ao estabelecimento de saúde a seguir identificado:
 
@@ -43,7 +59,15 @@ FÍGADO: 24.09
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 02 17 MG 01</p></td></tr><tr><td><p>II - denominação: Santa Casa de Misericórdia de Juiz de Fora</p></td></tr><tr><td><p>III - CNPJ: 21.575.709/0001-95</p></td></tr><tr><td><p>IV - CNES: 2153882</p></td></tr><tr><td><p>V - endereço: Avenida Barão do Rio Branco, nº 3.353, Bairro: Passos, Juiz de Fora/MG, CEP: 36.021-630.</p></td></tr></table>
+I - Nº do SNT: 2 02 17 MG 01
+
+II - denominação: Santa Casa de Misericórdia de Juiz de Fora
+
+III - CNPJ: 21.575.709/0001-95
+
+IV - CNES: 2153882
+
+V - endereço: Avenida Barão do Rio Branco, nº 3.353, Bairro: Passos, Juiz de Fora/MG, CEP: 36.021-630.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano aos estabelecimentos de saúde a seguir identificados:
 
@@ -51,11 +75,27 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 2 11 11 CE 04</p></td></tr><tr><td><p>II - denominação: Santa Casa de Misericordia de Sobral</p></td></tr><tr><td><p>III - CNPJ: 07.818.313/0001-09</p></td></tr><tr><td><p>IV - CNES: 3021114</p></td></tr><tr><td><p>V - endereço: Antônio Crisóstomo de Melo, nº 919, Bairro: Centro, Sobral /CE, CEP: 62010-550.</p></td></tr></table>
+I - Nº do SNT 2 11 11 CE 04
+
+II - denominação: Santa Casa de Misericordia de Sobral
+
+III - CNPJ: 07.818.313/0001-09
+
+IV - CNES: 3021114
+
+V - endereço: Antônio Crisóstomo de Melo, nº 919, Bairro: Centro, Sobral /CE, CEP: 62010-550.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 2 11 09 SP 18</p></td></tr><tr><td><p>II - denominação: Santa Casa de Misericórdia de Ituverava</p></td></tr><tr><td><p>III - CNPJ: 50.304.377/0001-02</p></td></tr><tr><td><p>IV - CNES: 2751704</p></td></tr><tr><td><p>V - endereço: Praça Monsenhor João Rulli, nº 729, Bairro: Centro, Ituverava/SP, CEP: 14.500-000.</p></td></tr></table>
+I - Nº do SNT 2 11 09 SP 18
+
+II - denominação: Santa Casa de Misericórdia de Ituverava
+
+III - CNPJ: 50.304.377/0001-02
+
+IV - CNES: 2751704
+
+V - endereço: Praça Monsenhor João Rulli, nº 729, Bairro: Centro, Ituverava/SP, CEP: 14.500-000.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -63,7 +103,21 @@ FÍGADO: 24.09
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 17 MG 01</p></td></tr><tr><td><p>II - responsável técnico: Gláucio Silva de Souza, cirurgião geral, CRM 34304;</p></td></tr><tr><td><p>III - membro: Cristiano Xavier Lima, cirurgião geral, CRM 26064;</p></td></tr><tr><td><p>IV - membro: Antônio Marcio de Faria Andrade, gastroenterologista, CRM 37597;</p></td></tr><tr><td><p>V - membro: Cleber Luiz de Souza, anestesiologista, CRM 29346;</p></td></tr><tr><td><p>VI - membro: Malcon Andrade Lopes, anestesiologista, CRM 30828;</p></td></tr><tr><td><p>VII - membro: Marcio Luiz de Sousa, cirurgião geral/ cirurgião vascular, CRM 27222;</p></td></tr><tr><td><p>VIII - membro: Juliana Ferreira de Souza, gastroenterologista, CRM 48230.</p></td></tr></table>
+I - Nº do SNT: 1 02 17 MG 01
+
+II - responsável técnico: Gláucio Silva de Souza, cirurgião geral, CRM 34304;
+
+III - membro: Cristiano Xavier Lima, cirurgião geral, CRM 26064;
+
+IV - membro: Antônio Marcio de Faria Andrade, gastroenterologista, CRM 37597;
+
+V - membro: Cleber Luiz de Souza, anestesiologista, CRM 29346;
+
+VI - membro: Malcon Andrade Lopes, anestesiologista, CRM 30828;
+
+VII - membro: Marcio Luiz de Sousa, cirurgião geral/ cirurgião vascular, CRM 27222;
+
+VIII - membro: Juliana Ferreira de Souza, gastroenterologista, CRM 48230.
 
 **Art. 5°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -71,21 +125,37 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 11 CE 05</p></td></tr><tr><td><p>II - responsável técnico: José Ribamar Fernandes Filho, oftalmologista, CRM 7982.</p></td></tr><tr><td><p>III - membro: Paulo de Tarso Ponte Pierre Filho, oftalmologista, CRM 9428;</p></td></tr></table>
+I - Nº do SNT: 1 11 11 CE 05
+
+II - responsável técnico: José Ribamar Fernandes Filho, oftalmologista, CRM 7982.
+
+III - membro: Paulo de Tarso Ponte Pierre Filho, oftalmologista, CRM 9428;
 
 ESPÍRITO SANTO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 11 ES 01</p></td></tr><tr><td><p>II - responsável técnico: Kahlil Ruas Ribeiro Mendes, oftalmologista, CRM 9043.</p></td></tr></table>
+I - Nº do SNT: 1 11 11 ES 01
+
+II - responsável técnico: Kahlil Ruas Ribeiro Mendes, oftalmologista, CRM 9043.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 02 SP 02</p></td></tr><tr><td><p>II - responsável técnico: André Okanobo, oftalmologista, CRM 114979.</p></td></tr><tr><td><p>III - membro: Mathias Violante Mélega, oftalmologista, CRM 119998.</p></td></tr></table>
+I - Nº do SNT: 1 11 02 SP 02
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 09 SP 32</p></td></tr><tr><td><p>II - responsável técnico: José Antônio de Almeida Milani, oftalmologista, CRM 39722.</p></td></tr></table>
+II - responsável técnico: André Okanobo, oftalmologista, CRM 114979.
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 09 SP 32</p></td></tr><tr><td><p>II - responsável técnico: Luzia Diegues Silva, oftalmologista, CRM 150793.</p></td></tr></table>
+III - membro: Mathias Violante Mélega, oftalmologista, CRM 119998.
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 09 SP 32</p></td></tr><tr><td><p>II - responsável técnico: Aline Silveira Moriyama, oftalmologista, CRM 115497.</p></td></tr></table>
+I - Nº do SNT: 1 11 09 SP 32
+
+II - responsável técnico: José Antônio de Almeida Milani, oftalmologista, CRM 39722.
+
+I - Nº do SNT: 1 11 09 SP 32
+
+II - responsável técnico: Luzia Diegues Silva, oftalmologista, CRM 150793.
+
+I - Nº do SNT: 1 11 09 SP 32
+
+II - responsável técnico: Aline Silveira Moriyama, oftalmologista, CRM 115497.
 
 **Art. 6º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

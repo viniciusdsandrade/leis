@@ -21,6 +21,8 @@ O MINISTRO DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art. 3º da Po
 
 Conceder passaporte diplomático, com base no art. 6º, § 3º, do Decreto 5.978, de 4 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Missão</p></td>      <td rowspan="1" colspan="1"><p>Expediente</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aldo de Campos Costa</p></td>      <td rowspan="1" colspan="1"><p>Candidato a membro do Comitê de Direitos Humanos das Nações Unidas</p></td>      <td rowspan="1" colspan="1"><p>Memorando MRE DHC 9/2022</p></td>      <td rowspan="1" colspan="1"><p>1 ano</p></td>     </tr>    </tbody>   </table>
+| Nomes | Missão | Expediente | Validade do passaporte |
+| --- | --- | --- | --- |
+| Aldo de Campos Costa | Candidato a membro do Comitê de Direitos Humanos das Nações Unidas | Memorando MRE DHC 9/2022 | 1 ano |
 
 CARLOS ALBERTO FRANCO FRANÇA

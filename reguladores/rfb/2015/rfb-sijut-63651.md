@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63651/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63651/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63651"
-sha256_texto: "1207f39bf9bf425be1b6ad527c591c1c63385ed535b8a7d1fa58e1408282c0a8"
+sha256_texto: "e66fb454a663ae32be98ed6382dc67a1d5a10efc93bf4c66329a8f56a4865f44"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF08 nº 56, de 28 de abril de 2015
@@ -33,4 +33,14 @@ JOSÉ GUILHERME ANTUNES DE VASCONCELOS
 
 Anexo Único
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PER  			nº</p>  		</td>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Origem</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Número  			Processo Atribuído ao PER</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>201929252612111012158043  			  			</p>  		</td>  		<td>  			<p>DRF  			ARARAQUARA</p>  		</td>  		<td>  			<p>01490445</p>  		</td>  		<td>  			<p>12893720007201427</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>209240582612111012155147  			  			</p>  		</td>  		<td>  			<p>DRF  			ARARAQUARA</p>  		</td>  		<td>  			<p>01490445</p>  		</td>  		<td>  			<p>12893720007201427</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>118277785712111012158876  			  			</p>  		</td>  		<td>  			<p>DRF  			ARARAQUARA</p>  		</td>  		<td>  			<p>01490445</p>  		</td>  		<td>  			<p>12893720007201427</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>102668590612111012151065  			  			</p>  		</td>  		<td>  			<p>DRF  			ARARAQUARA</p>  		</td>  		<td>  			<p>01490445</p>  		</td>  		<td>  			<p>12893720007201427</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>005134358128050912159558  			  			</p>  		</td>  		<td>  			<p>DRF  			ARARAQUARA</p>  		</td>  		<td>  			<p>07142959</p>  		</td>  		<td>  			<p>12893720045201218</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>026015733820031012159871  			  			</p>  		</td>  		<td>  			<p>DRF  			ARARAQUARA</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  		<td>  			<p>12893720057201242</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>252672541920031012154676  			  			</p>  		</td>  		<td>  			<p>DRF  			ARARAQUARA</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  		<td>  			<p>12893720057201242</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>138908490720031012154475  			  			</p>  		</td>  		<td>  			<p>DRF  			ARARAQUARA</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  		<td>  			<p>12893720057201242</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>333895724520031012150109  			  			</p>  		</td>  		<td>  			<p>DRF  			ARARAQUARA</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  		<td>  			<p>12893720057201242</p>  		</td>  	</tr>  </table>
+| PER nº | Delegacia da Receita Federal do Brasil de Origem | CNPJ | Número Processo Atribuído ao PER |
+| --- | --- | --- | --- |
+| 201929252612111012158043 | DRF ARARAQUARA | 01490445 | 12893720007201427 |
+| 209240582612111012155147 | DRF ARARAQUARA | 01490445 | 12893720007201427 |
+| 118277785712111012158876 | DRF ARARAQUARA | 01490445 | 12893720007201427 |
+| 102668590612111012151065 | DRF ARARAQUARA | 01490445 | 12893720007201427 |
+| 005134358128050912159558 | DRF ARARAQUARA | 07142959 | 12893720045201218 |
+| 026015733820031012159871 | DRF ARARAQUARA | 09468039 | 12893720057201242 |
+| 252672541920031012154676 | DRF ARARAQUARA | 09468039 | 12893720057201242 |
+| 138908490720031012154475 | DRF ARARAQUARA | 09468039 | 12893720057201242 |
+| 333895724520031012150109 | DRF ARARAQUARA | 09468039 | 12893720057201242 |

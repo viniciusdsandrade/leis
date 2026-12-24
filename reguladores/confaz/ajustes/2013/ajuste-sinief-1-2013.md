@@ -65,15 +65,30 @@ O registro das situações de que trata este anexo deverá ser realizado nos seg
 
 Em caso de operações internas:
 
-<table><tr><td>      <p>               Evento        </p><p></p>                  </td>     <td>      <p>               Inciso    do § 1º da cláusula 15ª-A        </p><p></p>                  </td>     <td>      <p>               Dias        </p><p></p>                  </td>    </tr><tr><td>      <p>               Ciência    da Emissão        </p><p></p>                  </td>     <td>      <p>               IV        </p><p></p>                  </td>     <td>      <p>               5        </p><p></p>                  </td>    </tr><tr><td>      <p>               Confirmação    da Operação        </p><p></p>                  </td>     <td>      <p>               V        </p><p></p>                  </td>     <td>      <p>               20        </p><p></p>                  </td>    </tr><tr><td>      <p>               Operação    não Realizada        </p><p></p>                  </td>     <td>      <p>               VI        </p><p></p>                  </td>     <td>      <p>               20        </p><p></p>                  </td>    </tr><tr><td>      <p>               Desconhecimento    da Operação        </p><p></p>                  </td>     <td>      <p>               VII        </p><p></p>                  </td>     <td>      <p>               10        </p><p></p>                  </td>    </tr></table>
+| Evento | Inciso do § 1º da cláusula 15ª-A | Dias |
+| --- | --- | --- |
+| Ciência da Emissão | IV | 5 |
+| Confirmação da Operação | V | 20 |
+| Operação não Realizada | VI | 20 |
+| Desconhecimento da Operação | VII | 10 |
 
 Em caso de operações interestaduais:
 
-<table><tr><td>      <p>               Evento        </p><p></p>                  </td>     <td>      <p>               Inciso    do § 1º da cláusula 15ª-A        </p><p></p>                  </td>     <td>      <p>               Dias        </p><p></p>                  </td>    </tr><tr><td>      <p>               Ciência    da Emissão        </p><p></p>                  </td>     <td>      <p>               IV        </p><p></p>                  </td>     <td>      <p>               10        </p><p></p>                  </td>    </tr><tr><td>      <p>               Confirmação    da Operação        </p><p></p>                  </td>     <td>      <p>               V        </p><p></p>                  </td>     <td>      <p>               35        </p><p></p>                  </td>    </tr><tr><td>      <p>               Operação    não Realizada        </p><p></p>                  </td>     <td>      <p>               VI        </p><p></p>                  </td>     <td>      <p>               35        </p><p></p>                  </td>    </tr><tr><td>      <p>               Desconhecimento    da Operação        </p><p></p>                  </td>     <td>      <p>               VII        </p><p></p>                  </td>     <td>      <p>               15        </p><p></p>                  </td>    </tr></table>
+| Evento | Inciso do § 1º da cláusula 15ª-A | Dias |
+| --- | --- | --- |
+| Ciência da Emissão | IV | 10 |
+| Confirmação da Operação | V | 35 |
+| Operação não Realizada | VI | 35 |
+| Desconhecimento da Operação | VII | 15 |
 
 Em caso de operações interestaduais destinadas a área incentivada:
 
-<table><tr><td>      <p>               Evento        </p><p></p>                  </td>     <td>      <p>               Inciso    do § 1º da cláusula 15ª-A        </p><p></p>                  </td>     <td>      <p>               Dias        </p><p></p>                  </td>    </tr><tr><td>      <p>               Ciência    da Emissão        </p><p></p>                  </td>     <td>      <p>               IV        </p><p></p>                  </td>     <td>      <p>               10        </p><p></p>                  </td>    </tr><tr><td>      <p>               Confirmação    da Operação        </p><p></p>                  </td>     <td>      <p>               V        </p><p></p>                  </td>     <td>      <p>               70        </p><p></p>                  </td>    </tr><tr><td>      <p>               Operação    não Realizada        </p><p></p>                  </td>     <td>      <p>               VI        </p><p></p>                  </td>     <td>      <p>               70        </p><p></p>                  </td>    </tr><tr><td>      <p>               Desconhecimento    da Operação        </p><p></p>                  </td>     <td>      <p>               VII        </p><p></p>                  </td>     <td>      <p>               15        </p><p></p>                  </td>    </tr></table>
+| Evento | Inciso do § 1º da cláusula 15ª-A | Dias |
+| --- | --- | --- |
+| Ciência da Emissão | IV | 10 |
+| Confirmação da Operação | V | 70 |
+| Operação não Realizada | VI | 70 |
+| Desconhecimento da Operação | VII | 15 |
 
 "
 
@@ -93,7 +108,9 @@ No inciso II da cláusula segunda do Ajuste SINIEF 01/13, de 06 de fevereiro de 
 
 Em caso de operações internas:
 
-<table><tr><td>      <p>               Evento        </p><p></p>                  </td>     <td>      <p>               Inciso    do § 1º da cláusula 15ª-A        </p><p></p>                  </td>     <td>      <p>               Dias        </p><p></p>                  </td>    </tr><tr><td>      <p>               Ciência    da Operação        </p><p></p>                  </td>     <td>      <p>               IV        </p><p></p>                  </td>     <td>      <p>               5        </p><p></p>                  </td>    </tr></table>
+| Evento | Inciso do § 1º da cláusula 15ª-A | Dias |
+| --- | --- | --- |
+| Ciência da Operação | IV | 5 |
 
 ...”,
 
@@ -101,7 +118,9 @@ Em caso de operações internas:
 
 Em caso de operações interestaduais:
 
-<table><tr><td>      <p>               Evento        </p><p></p>                  </td>     <td>      <p>               Inciso    do § 1º da cláusula 15ª-A        </p><p></p>                  </td>     <td>      <p>               Dias        </p><p></p>                  </td>    </tr><tr><td>      <p>               Ciência    da Operação        </p><p></p>                  </td>     <td>      <p>               IV        </p><p></p>                  </td>     <td>      <p>               10        </p><p></p>                  </td>    </tr></table>
+| Evento | Inciso do § 1º da cláusula 15ª-A | Dias |
+| --- | --- | --- |
+| Ciência da Operação | IV | 10 |
 
 ...”,
 
@@ -109,7 +128,9 @@ Em caso de operações interestaduais:
 
 Em caso de operações interestaduais destinadas a área incentivada:
 
-<table><tr><td>      <p>               Evento        </p><p></p>                  </td>     <td>      <p>               Inciso    do § 1º da cláusula 15ª-A        </p><p></p>                  </td>     <td>      <p>               Dias        </p><p></p>                  </td>    </tr><tr><td>      <p>               Ciência    da Operação        </p><p></p>                  </td>     <td>      <p>               IV        </p><p></p>                  </td>     <td>      <p>               10        </p><p></p>                  </td>    </tr></table>
+| Evento | Inciso do § 1º da cláusula 15ª-A | Dias |
+| --- | --- | --- |
+| Ciência da Operação | IV | 10 |
 
 ...”,
 
@@ -119,7 +140,9 @@ Em caso de operações interestaduais destinadas a área incentivada:
 
 Em caso de operações internas:
 
-<table><tr><td>      <p>               Evento        </p><p></p>                  </td>     <td>      <p>               Inciso    do § 1º da cláusula 15ª-A        </p><p></p>                  </td>     <td>      <p>               Dias        </p><p></p>                  </td>    </tr><tr><td>      <p>               Ciência    da Emissão        </p><p></p>                  </td>     <td>      <p>               IV        </p><p></p>                  </td>     <td>      <p>               5        </p><p></p>                  </td>    </tr></table>
+| Evento | Inciso do § 1º da cláusula 15ª-A | Dias |
+| --- | --- | --- |
+| Ciência da Emissão | IV | 5 |
 
 ...”,
 
@@ -127,7 +150,9 @@ Em caso de operações internas:
 
 Em caso de operações interestaduais:
 
-<table><tr><td>      <p>               Evento        </p><p></p>                  </td>     <td>      <p>               Inciso    do § 1º da cláusula 15ª-A        </p><p></p>                  </td>     <td>      <p>               Dias        </p><p></p>                  </td>    </tr><tr><td>      <p>               Ciência    da Emissão        </p><p></p>                  </td>     <td>      <p>               IV        </p><p></p>                  </td>     <td>      <p>               10        </p><p></p>                  </td>    </tr></table>
+| Evento | Inciso do § 1º da cláusula 15ª-A | Dias |
+| --- | --- | --- |
+| Ciência da Emissão | IV | 10 |
 
 ...”,
 
@@ -135,7 +160,9 @@ Em caso de operações interestaduais:
 
 Em caso de operações interestaduais destinadas a área incentivada:
 
-<table><tr><td>      <p>               Evento        </p><p></p>                  </td>     <td>      <p>               Inciso    do § 1º da cláusula 15ª-A        </p><p></p>                  </td>     <td>      <p>               Dias        </p><p></p>                  </td>    </tr><tr><td>      <p>               Ciência    da Emissão        </p><p></p>                  </td>     <td>      <p>               IV        </p><p></p>                  </td>     <td>      <p>               10        </p><p></p>                  </td>    </tr></table>
+| Evento | Inciso do § 1º da cláusula 15ª-A | Dias |
+| --- | --- | --- |
+| Ciência da Emissão | IV | 10 |
 
 ...”,
 

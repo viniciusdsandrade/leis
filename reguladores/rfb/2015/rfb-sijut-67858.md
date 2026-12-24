@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67858/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67858/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67858"
-sha256_texto: "8ad6480cc43f9e9635a75b7e94b4e4f50cbc61dde435c4d6f5530f67312ea9b8"
+sha256_texto: "b4cdeb3c712b05c15da7101122f1c0f82d256f32a4c44b7cf5fdc1f099f71ef8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/PGA nº 21, de 15 de setembro de 2015
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE PARANAGU
 
 **Art. 1º** A inclusão no Registro de Ajudantes de Despachante Aduaneiro das seguintes pessoas físicas:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>091.483.209-35</p>  			</td>  			<td>  				<p>ALYSSON  				FANINI GUIMARAES</p>  			</td>  			<td>  				<p>10907.721264/2015-35</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>060.468.759-19</p>  			</td>  			<td>  				<p>WILLIAM  				SERAFIM DA SILVA RAGASSON</p>  			</td>  			<td>  				<p>10907.721002/2015-71</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>086.102.259-92</p>  			</td>  			<td>  				<p>KARINE  				GOMES SOARES   				</p>  			</td>  			<td>  				<p>10907.720686/2015-93</p>  			</td>  		</tr>  	</table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 091.483.209-35 | ALYSSON FANINI GUIMARAES | 10907.721264/2015-35 |
+| 060.468.759-19 | WILLIAM SERAFIM DA SILVA RAGASSON | 10907.721002/2015-71 |
+| 086.102.259-92 | KARINE GOMES SOARES | 10907.720686/2015-93 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro supramencionados deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

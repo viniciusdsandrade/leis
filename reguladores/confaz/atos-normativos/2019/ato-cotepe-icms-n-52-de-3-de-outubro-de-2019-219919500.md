@@ -27,7 +27,17 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mato
 
 **Art. 1º** Fica acrescido o campo referente ao Estado do Mato Grosso, com os itens 1 a 7, à "Relação de contribuintes beneficiados" do Ato COTEPE/ICMS 23/18, de 27 de março de 2018, com as seguintes redações:
 
-<table><tr></tr><tr><td><p>Unidade Federada: MATO GROSSO</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>TIPO DE ETANOL</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td></td><td></td><td><p>EAC</p></td><td><p>EHC</p></td><td></td><td></td><td></td></tr><tr><td><p>1</p></td><td><p>MT</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>04.165.520/0001-05</p></td><td><p>13.198.303-2</p></td><td><p>AGROPECUÁRIA NOVO MILÊNIO LTDA - MATRIZ</p></td></tr><tr><td><p>2</p></td><td><p>MT</p></td><td><p>NÃO</p></td><td><p>SIM</p></td><td><p>04.165.520/0002-96</p></td><td><p>13.363.098-6</p></td><td><p>AGROPECUÁRIA NOVO MILÊNIO LTDA - FILIAL</p></td></tr><tr><td><p>3</p></td><td><p>MT</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>27.026.451/0001-54</p></td><td><p>13.771.232-4</p></td><td><p>ETHANOL INDÚSTRIA DE COMBUSTÍVEIS S.A.</p></td></tr><tr><td><p>4</p></td><td><p>MT</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>20.003.699/0001-50</p></td><td><p>13.561.212-8</p></td><td><p>FS AGRISOLUTIONS INDÚSTRIA DE BIOCOMBUSTÍVEIS LTDA</p></td></tr><tr><td><p>5</p></td><td><p>MT</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>29.316.596/0001-15</p></td><td><p>13.720.176-1</p></td><td><p>INPASA AGROINDUSTRIAL S/A</p></td></tr><tr><td><p>6</p></td><td><p>MT</p></td><td><p>NÃO</p></td><td><p>SIM</p></td><td><p>25.242.466/0001-24</p></td><td><p>13.686.994-7</p></td><td><p>SAFRAS INDÚSTRIA E COMÉRCIO DE BIOCOMBUSTÍVEIS LTDA</p></td></tr><tr><td><p>7</p></td><td><p>MT</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>33.664.228/0001-35</p></td><td><p>13.123.599-0</p></td><td><p>USINA BARRALCOOL S/A</p></td></tr></table>
+| Unidade Federada: MATO GROSSO |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| ITEM | UF | TIPO DE ETANOL | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |  |
+|  |  | EAC | EHC |  |  |  |
+| 1 | MT | SIM | SIM | 04.165.520/0001-05 | 13.198.303-2 | AGROPECUÁRIA NOVO MILÊNIO LTDA - MATRIZ |
+| 2 | MT | NÃO | SIM | 04.165.520/0002-96 | 13.363.098-6 | AGROPECUÁRIA NOVO MILÊNIO LTDA - FILIAL |
+| 3 | MT | SIM | SIM | 27.026.451/0001-54 | 13.771.232-4 | ETHANOL INDÚSTRIA DE COMBUSTÍVEIS S.A. |
+| 4 | MT | SIM | SIM | 20.003.699/0001-50 | 13.561.212-8 | FS AGRISOLUTIONS INDÚSTRIA DE BIOCOMBUSTÍVEIS LTDA |
+| 5 | MT | SIM | SIM | 29.316.596/0001-15 | 13.720.176-1 | INPASA AGROINDUSTRIAL S/A |
+| 6 | MT | NÃO | SIM | 25.242.466/0001-24 | 13.686.994-7 | SAFRAS INDÚSTRIA E COMÉRCIO DE BIOCOMBUSTÍVEIS LTDA |
+| 7 | MT | SIM | SIM | 33.664.228/0001-35 | 13.123.599-0 | USINA BARRALCOOL S/A |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

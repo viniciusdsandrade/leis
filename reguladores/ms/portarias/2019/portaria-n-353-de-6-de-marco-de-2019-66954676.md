@@ -33,7 +33,12 @@ Considerando o Ofício nº 108/2018/ASM/SMS, expedido pela Gestão do SUS Local 
 
 **Art. 1º** Fica suspensa a transferência do recurso para o Teto Financeiro de Média e Alta Complexidade ambulatorial e Hospitalar do Estado e Município, referente ao incentivo de custeio do CAPS AD, conforme descrito a seguir:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>GESTÃO</p> 			</td> 			<td> 			<p>SERVIÇO</p> 			</td> 			<td> 			<p>PORTARIA DE INCORPORAÇÃO</p> 			</td> 			<td> 			<p>RECURSO ANUAL (R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>317020</p> 			</td> 			<td> 			<p>Uberlândia</p> 			</td> 			<td> 			<p>Municipal</p> 			</td> 			<td> 			<p>CAPS AD</p> 			</td> 			<td> 			<p>Portaria nº 1.192/GM/MS, de 04 de junho de 2009 e Portaria nº 3.099/GM/MS, de 23 de dezembro de 2011.</p> 			</td> 			<td> 			<p>477.360,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>TOTAL</p> 			</td> 			<td> 			<p>477.360,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>SERVIÇO</td><td>PORTARIA DE INCORPORAÇÃO</td><td>RECURSO ANUAL (R$)</td></tr>
+<tr><td>MG</td><td>317020</td><td>Uberlândia</td><td>Municipal</td><td>CAPS AD</td><td>Portaria nº 1.192/GM/MS, de 04 de junho de 2009 e Portaria nº 3.099/GM/MS, de 23 de dezembro de 2011.</td><td>477.360,00</td></tr>
+<tr><td colspan="6">TOTAL</td><td>477.360,00</td></tr>
+</table>
 
 **Art. 2º** A suspensão ora formalizada perdurará até a adequação e retomada do funcionamento do CAPS AD por parte do Município de Uberlândia (MG).
 

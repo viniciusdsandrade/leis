@@ -27,7 +27,9 @@ O Diretor da Secretaria Executiva do Conselho Nacional de Política Fazendária 
 
 "ANEXO IV BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>CICLO INDUSTRIA E COMERCIO SUPPLY CHAIN LTDA</p></td>      <td rowspan="1" colspan="1"><p>42.587.384/0007-26</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 17 | CICLO INDUSTRIA E COMERCIO SUPPLY CHAIN LTDA | 42.587.384/0007-26 |
 
 ".
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67290/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67290/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67290"
-sha256_texto: "537eb9397b4c6fabd721d47501490448419fdcf2cf77d5b1bd736c4379e75565"
+sha256_texto: "891ba04624a338850239a71d0cf59ed375bf83c2e38f5377339e206664e30974"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 77, de 19 de agosto de 2015
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro de Pessoas Físicas (CPF) abaixo identificada, com efeitos retroativos à data de inscrição, tendo em vista a constatação de fraude na inscrição, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>DATA  			DE INSCRIÇÃO</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ELECIANE  			BALTAZAR</p>  		</td>  		<td>  			<p>082.055.089-25</p>  		</td>  		<td>  			<p>19/03/2008</p>  		</td>  		<td>  			<p>11089.720026/2015-56</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CPF | DATA DE INSCRIÇÃO | PROCESSO |
+| --- | --- | --- | --- |
+| ELECIANE BALTAZAR | 082.055.089-25 | 19/03/2008 | 11089.720026/2015-56 |
 
 ARTHUR CEZAR ROCHA CAZELLA

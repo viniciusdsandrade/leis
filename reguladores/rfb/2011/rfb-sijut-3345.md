@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3345/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3345/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3345"
-sha256_texto: "1e8fd262b2e3c15c6d9a68e15ad439dd71d0a5de38077e43f9ecbfe8cf1254e4"
+sha256_texto: "34cc7ce8a5d1288901c58c2abd9ca23dbbe576dceb307f5f6897367a217e6f04"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 4, de 31 de março de 2011
@@ -35,4 +35,8 @@ ANEXO ÚNICO
 
 NCM DESCRIÇÃO ALÍQUOTA (%) 3925.90 - Outros 3925.90.10 De poliestireno expandido (EPS) 5 3925.90.90 Outros 5
 
-<table>    <tbody><tr>     <td>     <p>NCM</p>       </td>          <td>     <p>DESCRIÇÃO</p>     </td>          <td>     <p>ALÍQUOTA     (%)</p>     </td>         </tr>      <tr>     <td>     <p>3925.90</p>     </td>          <td>     <p>- Outros</p>     </td>          <td>       <p> </p>     </td>         </tr>    <tr>     <td>     <p>3925.90.10</p>     </td>          <td>       <p>De poliestireno expandido     (EPS)</p>     </td>          <td>     <p>5</p>     </td>         </tr>    <tr>     <td>       <p>3925.90.90</p>     </td>          <td>     <p>Outros</p>     </td>          <td>     <p>5</p>       </td>         </tr>   </tbody></table>
+| NCM | DESCRIÇÃO | ALÍQUOTA (%) |
+| --- | --- | --- |
+| 3925.90 | - Outros |  |
+| 3925.90.10 | De poliestireno expandido (EPS) | 5 |
+| 3925.90.90 | Outros | 5 |

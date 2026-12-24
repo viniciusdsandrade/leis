@@ -37,7 +37,9 @@ PULMÃO: 24.10
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 20 RJ 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Caio Cesar Bianchi de Castro, cirurgião torácico, CRM 996700 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 20 RJ 09
+
+IX - membro: Caio Cesar Bianchi de Castro, cirurgião torácico, CRM 996700 - RJ.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 14 da Portaria nº 1.364/SAS/MS, de 31 de agosto de 2018, publicada no Diário Oficial da União nº 171, de 4 de setembro de 2018, Seção 1, páginas 32 , 33 e 34, o membro a seguir:
 
@@ -45,7 +47,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 16 SP 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Marcelo Tomio Kohara, ortopedista e traumatologista, CRM 15081 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 16 SP 30
+
+VIII - membro: Marcelo Tomio Kohara, ortopedista e traumatologista, CRM 15081 - SP.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 6º da Portaria nº 681/SAES/MS, de 6 de junho de 2019, publicada no Diário Oficial da União nº 111, de 11 de junho de 2019, Seção 1, páginas 60 e 61, o membro a seguir:
 
@@ -53,7 +57,9 @@ RIM: 24.08
 
 MARANHÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 99 MA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVII - membro: Rafael Campos Silva, urologista, CRM 6814 - MA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 99 MA 01
+
+XXVII - membro: Rafael Campos Silva, urologista, CRM 6814 - MA.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

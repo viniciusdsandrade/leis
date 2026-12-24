@@ -94,13 +94,21 @@ Nova redação ao Anexo Único dado pelo Prot. ICMS 42/14, efeitos a partir de 0
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>9404.10.00</p> </td> <td> <p>Suportes para cama (somiês), inclusive “Box”</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>9404.2</p> </td> <td> <p>Colchões</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>9404.90.00</p> </td> <td> <p>Travesseiros e  <em> pillow </em></p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1 | 9404.10.00 | Suportes para cama (somiês), inclusive “Box” |
+| 2 | 9404.2 | Colchões |
+| 3 | 9404.90.00 | Travesseiros e *pillow* |
 
 Redação em vigor de 01.06.11 a 30.09.14.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>9404.10.00</p> </td> <td> <p>Suportes elásticos para cama</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>9404.2</p> </td> <td> <p>Colchões, inclusive box</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>9404.90.00</p> </td> <td> <p>Travesseiros e pillow</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1 | 9404.10.00 | Suportes elásticos para cama |
+| 2 | 9404.2 | Colchões, inclusive box |
+| 3 | 9404.90.00 | Travesseiros e pillow |
 
 RETIFICAÇÃO
 

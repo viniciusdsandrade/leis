@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67064/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67064/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67064"
-sha256_texto: "2c23be613b42a8f2d2c28792d923a144fa356f36e299354a4e7e0f218619987c"
+sha256_texto: "8bcc46f9973384e4b26b58c0b758c0479b6488b4a57a0a54eb24c3d430cfe26c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 22, de 13 de agosto de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE MANAUS/A
 
 **Art. 1º** - Com fundamento nos §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, fica inscrito no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, o peticionário abaixo identificado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RICHARDSON  			DOS SANTOS QUEIROZ</p>  		</td>  		<td>  			<p>642.855.102-00</p>  		</td>  		<td>  			<p>12266.720251/2015-67</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| RICHARDSON DOS SANTOS QUEIROZ | 642.855.102-00 | 12266.720251/2015-67 |
 
 **Art. 2º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

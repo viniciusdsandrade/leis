@@ -25,7 +25,21 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art. 1º** Excluir do rol de empresas constantes do Anexo Único do Ato COTEPE/ICMS 60/14, de 15 de dezembro de 2015, as empresas abaixo relacionadas, localizadas no Estado de Minas Gerais:
 
-<table><tbody><tr><td> <p>ERMAER - EMPRESA REVISORA DE MOTORES AERONÁUTICOS LTDA</p> <p>CNPJ: 07.676.680/0001-07 I.E: 376997560.00-41</p> <p>RUA ACADÊMICO NILO FIGUEIREDO , 3340 - LOJA 2 - VITÓRIA DA UNIÃO</p> <p>CEP:33400-000 LAGOA SANTA (MG)</p> </td> </tr><tr><td> <p>SV EMPREENDIMENTOS LTDA</p> <p>CNPJ: 11.323.611/0001-97</p> <p>I.E: 001495948.00-17 RUA MARCOS DE AZEVEDO , 130 - NOVA ESPERANÇA</p> <p>CEP:31230-480 BELO HORIZONTE (MG)</p> </td> </tr></tbody></table>
+ERMAER - EMPRESA REVISORA DE MOTORES AERONÁUTICOS LTDA
+
+CNPJ: 07.676.680/0001-07 I.E: 376997560.00-41
+
+RUA ACADÊMICO NILO FIGUEIREDO , 3340 - LOJA 2 - VITÓRIA DA UNIÃO
+
+CEP:33400-000 LAGOA SANTA (MG)
+
+SV EMPREENDIMENTOS LTDA
+
+CNPJ: 11.323.611/0001-97
+
+I.E: 001495948.00-17 RUA MARCOS DE AZEVEDO , 130 - NOVA ESPERANÇA
+
+CEP:31230-480 BELO HORIZONTE (MG)
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

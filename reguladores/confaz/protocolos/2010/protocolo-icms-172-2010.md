@@ -132,11 +132,15 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota interna ou 
 
 **XXIV. VINHOS NACIONAIS**
 
-<table><tr><td>      <p>               <strong>         ITEM         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         MARCA         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         EMBALAGEM         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         PREÇO FINAL         </strong></p><p></p>                           <p>               <strong>         (R$)         </strong></p><p></p>                          </td>    </tr><tr><td>      <p>               24.1        </p><p></p>                  </td>     <td>      <p>               Todas as marcas        </p><p></p>                  </td>     <td>      <p>               Todas as embalagens        </p><p></p>                  </td>     <td>      <p>               ------        </p><p></p>                  </td>    </tr></table>
+| **ITEM** | **MARCA** | **EMBALAGEM** | **PREÇO FINAL**<br>**(R$)** |
+| --- | --- | --- | --- |
+| 24.1 | Todas as marcas | Todas as embalagens | ------ |
 
 **XXV. VINHOS IMPORTADOS**
 
-<table><tr><td>      <p>               <strong>         ITEM         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         MARCA         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         EMBALAGEM         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         PREÇO FINAL         </strong></p><p></p>                           <p>               <strong>         (R$)         </strong></p><p></p>                          </td>    </tr><tr><td>      <p>               25.1        </p><p></p>                  </td>     <td>      <p>               Todas as marcas        </p><p></p>                  </td>     <td>      <p>               Todas as embalagens        </p><p></p>                  </td>     <td>      <p>               ------        </p><p></p>                  </td>    </tr></table>
+| **ITEM** | **MARCA** | **EMBALAGEM** | **PREÇO FINAL**<br>**(R$)** |
+| --- | --- | --- | --- |
+| 25.1 | Todas as marcas | Todas as embalagens | ------ |
 
 **Cláusula quinta** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos, em relação às operações destinadas:
 
@@ -154,7 +158,10 @@ II – ao Estado de São Paulo, a partir de 1º de agosto de 2010.
 
 **XXIII. SANGRIAS E COQUETÉIS**
 
-<table><tr><td>       <p>                 <strong>          ITEM          </strong></p><p></p>                              </td>      <td>       <p>                 <strong>          MARCA          </strong></p><p></p>                              </td>      <td>       <p>                 <strong>          EMBALAGEM          </strong></p><p></p>                              </td>      <td>       <p>                 <strong>          PREÇO    FINAL          </strong></p><p></p>                               <p>                 <strong>          (R$)          </strong></p><p></p>                              </td>     </tr><tr><td>       <p>                 ...         </p><p></p>                     </td>      <td>       <p>                          </p><p></p>                     </td>      <td>       <p>                          </p><p></p>                     </td>      <td>       <p>                          </p><p></p>                     </td>     </tr><tr><td>       <p>                 23.8         </p><p></p>                     </td>      <td>       <p>                 Outras sangrias         </p><p></p>                     </td>      <td>       <p>                 todas         </p><p></p>                     </td>      <td>       <p>                 3,25    por litro         </p><p></p>                     </td>     </tr></table>
+| **ITEM** | **MARCA** | **EMBALAGEM** | **PREÇO FINAL**<br>**(R$)** |
+| --- | --- | --- | --- |
+| ... |  |  |  |
+| 23.8 | Outras sangrias | todas | 3,25 por litro |
 
 **Claúsula quinta** ...”;
 
@@ -164,15 +171,22 @@ II – ao Estado de São Paulo, a partir de 1º de agosto de 2010.
 
 **XXIII. SANGRIAS E COQUETÉIS**
 
-<table><tr><td>       <p>                 <strong>          ITEM          </strong></p><p></p>                              </td>      <td>       <p>                 <strong>          MARCA          </strong></p><p></p>                              </td>      <td>       <p>                 <strong>          EMBALAGEM          </strong></p><p></p>                              </td>      <td>       <p>                 <strong>          PREÇO    FINAL          </strong></p><p></p>                               <p>                 <strong>          (R$)          </strong></p><p></p>                              </td>     </tr><tr><td>       <p>                 ...         </p><p></p>                     </td>      <td>       <p>                          </p><p></p>                     </td>      <td>       <p>                          </p><p></p>                     </td>      <td>       <p>                          </p><p></p>                     </td>     </tr><tr><td>       <p>                 23.8         </p><p></p>                     </td>      <td>       <p>                 Outras sangrias         </p><p></p>                     </td>      <td>       <p>                 todas         </p><p></p>                     </td>      <td>       <p>                 3,25 por    litro         </p><p></p>                     </td>     </tr></table>
+| **ITEM** | **MARCA** | **EMBALAGEM** | **PREÇO FINAL**<br>**(R$)** |
+| --- | --- | --- | --- |
+| ... |  |  |  |
+| 23.8 | Outras sangrias | todas | 3,25 por litro |
 
 **XXIV. VINHOS NACIONAIS**
 
-<table><tr><td>       <p>                 <strong>          ITEM          </strong></p><p></p>                              </td>      <td>       <p>                 <strong>          MARCA          </strong></p><p></p>                              </td>      <td>       <p>                 <strong>          EMBALAGEM          </strong></p><p></p>                              </td>      <td>       <p>                 <strong>          PREÇO FINAL          </strong></p><p></p>                               <p>                 <strong>          (R$)          </strong></p><p></p>                              </td>     </tr><tr><td>       <p>                 24.1         </p><p></p>                     </td>      <td>       <p>                 Todas as marcas         </p><p></p>                     </td>      <td>       <p>                 Todas as embalagens         </p><p></p>                     </td>      <td>       <p>                 ------         </p><p></p>                     </td>     </tr></table>
+| **ITEM** | **MARCA** | **EMBALAGEM** | **PREÇO FINAL**<br>**(R$)** |
+| --- | --- | --- | --- |
+| 24.1 | Todas as marcas | Todas as embalagens | ------ |
 
 **XXV. VINHOS IMPORTADOS**
 
-<table><tr><td>       <p>                 <strong>          ITEM          </strong></p><p></p>                              </td>      <td>       <p>                 <strong>          MARCA          </strong></p><p></p>                              </td>      <td>       <p>                 <strong>          EMBALAGEM          </strong></p><p></p>                              </td>      <td>       <p>                 <strong>          PREÇO FINAL          </strong></p><p></p>                               <p>                 <strong>          (R$)          </strong></p><p></p>                              </td>     </tr><tr><td>       <p>                 25.1         </p><p></p>                     </td>      <td>       <p>                 Todas as marcas         </p><p></p>                     </td>      <td>       <p>                 Todas as embalagens         </p><p></p>                     </td>      <td>       <p>                 ------         </p><p></p>                     </td>     </tr></table>
+| **ITEM** | **MARCA** | **EMBALAGEM** | **PREÇO FINAL**<br>**(R$)** |
+| --- | --- | --- | --- |
+| 25.1 | Todas as marcas | Todas as embalagens | ------ |
 
 **Cláusula quinta** ...”.
 

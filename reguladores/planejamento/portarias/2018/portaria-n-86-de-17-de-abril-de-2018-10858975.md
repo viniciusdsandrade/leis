@@ -33,4 +33,13 @@ AMPLIAÇÃO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>22000</p></td><td><p>Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>7.700.000</p></td><td><p>7.700.000</p></td></tr><tr><td><p>36000</p></td><td><p>Ministério da Saúde</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>40.000.000</p></td><td><p>40.000.000</p></td></tr><tr><td><p>51000</p></td><td><p>Ministério do Esporte</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>500.000</p></td><td><p>500.000</p></td></tr><tr><td><p>53000</p></td><td><p>Ministério da Integração Nacional</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>500.000</p></td><td><p>500.000</p></td></tr><tr><td><p>54000</p></td><td><p>Ministério do Turismo</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>2.500.000</p></td><td><p>2.500.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p><strong>TOTAL</strong></p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>51.200.000</p></td><td><p>51.200.000</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 22000 | Ministério da Agricultura, Pecuária e Abastecimento | 0 | 0 | 0 | 7.700.000 | 7.700.000 |
+| 36000 | Ministério da Saúde | 0 | 0 | 0 | 40.000.000 | 40.000.000 |
+| 51000 | Ministério do Esporte | 0 | 0 | 0 | 500.000 | 500.000 |
+| 53000 | Ministério da Integração Nacional | 0 | 0 | 0 | 500.000 | 500.000 |
+| 54000 | Ministério do Turismo | 0 | 0 | 0 | 2.500.000 | 2.500.000 |
+|  | **TOTAL** | 0 | 0 | 0 | 51.200.000 | 51.200.000 |

@@ -49,4 +49,9 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>220335</p></td><td><p>PI</p></td><td><p>DIRCEU ARCOVERDE</p></td><td><p>7637136</p></td><td><p>MUNICIPAL</p></td><td><p>35073</p></td><td><p>USB</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>157.500,00</p></td></tr><tr><td><p>220950</p></td><td><p>PI</p></td><td><p>SANTO INÁCIO DO PIAUÍ</p></td><td><p>7637500</p></td><td><p>MUNICIPAL</p></td><td><p>43214</p></td><td><p>USB</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>157.500,00</p></td></tr><tr><td><p>221060</p></td><td><p>PI</p></td><td><p>SÃO RAIMUNDO NONATO</p></td><td><p>9176314</p></td><td><p>MUNICIPAL</p></td><td><p>52738</p></td><td><p>MOTOCICLETA (MOTOLÂNCIA)</p></td><td><p>82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLÂNCIA 192</p></td><td><p>84.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>399.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 220335 | PI | DIRCEU ARCOVERDE | 7637136 | MUNICIPAL | 35073 | USB | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 157.500,00 |
+| 220950 | PI | SANTO INÁCIO DO PIAUÍ | 7637500 | MUNICIPAL | 43214 | USB | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 157.500,00 |
+| 221060 | PI | SÃO RAIMUNDO NONATO | 9176314 | MUNICIPAL | 52738 | MOTOCICLETA (MOTOLÂNCIA) | 82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLÂNCIA 192 | 84.000,00 |
+| TOTAL | 399.000,00 |  |  |  |  |  |  |  |

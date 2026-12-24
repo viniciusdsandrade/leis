@@ -27,7 +27,9 @@ A Secretária da Diversidade Cultural-Substituta da Secretaria Especial da Cultu
 
 I - PESSOA FÍSICA (MESTRES E MESTRAS) INABILITADA:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Candidato(a)</p></td><td><p>CPF</p></td><td><p>Cidade</p></td><td><p>UF</p></td><td><p>Região</p></td><td><p>Situação</p></td></tr><tr><td><p>1</p></td><td><p>Rosa Maria Rita Brugnerotti</p></td><td><p>645.990.438-34</p></td><td><p>Caraguatatuba</p></td><td><p>SP</p></td><td><p>Sudeste</p></td><td><p>INDEFERIDO</p></td></tr></table>
+| Nº | Candidato(a) | CPF | Cidade | UF | Região | Situação |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Rosa Maria Rita Brugnerotti | 645.990.438-34 | Caraguatatuba | SP | Sudeste | INDEFERIDO |
 
 **Art. 3º.** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -43,4 +43,8 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>Municípios</p></td><td><p>Quantidade de UOM descredenciados</p></td><td><p>Total de UOM credenciados atualizado</p></td></tr><tr><td><p>150495</p></td><td><p>PA</p></td><td><p>NOVA ESPERANÇA DO PIRIÁ</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>150835</p></td><td><p>PA</p></td><td><p>VITÓRIA DO XINGU</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2</p></td><td><p>0</p></td></tr></table>
+| IBGE | UF | Municípios | Quantidade de UOM descredenciados | Total de UOM credenciados atualizado |
+| --- | --- | --- | --- | --- |
+| 150495 | PA | NOVA ESPERANÇA DO PIRIÁ | 1 | 0 |
+| 150835 | PA | VITÓRIA DO XINGU | 1 | 0 |
+| TOTAL | 2 | 0 |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57159/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57159/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57159"
-sha256_texto: "c295f1dfc8abf094adfed56fab0162cacd4f362cddc30cabfe597535db37f423"
+sha256_texto: "02c32a929807811fdd92642188b25e099ad968106a46a0758253e6044b51fa6b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 126, de 10 de outubro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, com efeitos a partir de 18/12/2013, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MAURICIO  			MARCHIORO - COMÉRCIO E PRESENTES - ME</p>  		</td>  		<td>  			<p>19.766.168/0001-30</p>  		</td>  		<td>  			<p>19985.722195/2014-48</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| MAURICIO MARCHIORO - COMÉRCIO E PRESENTES - ME | 19.766.168/0001-30 | 19985.722195/2014-48 |
 
 ARTHUR CEZAR ROCHA CAZELLA

@@ -25,6 +25,8 @@ Habilitação para exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 227 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p> </p> <p>DS AUTOMAÇÃO COMERCIAL LTDA</p> <p> </p> </td> <td> <p> </p> <p>21.552.938/0001-94</p> </td> <td> <p>Av. Presidente João Batista Figueiredo QD.02 LT.06 e Bloco A LJ. 19a Residencial Maria Luiza Aparecida de Goiânia - GO CEP: 74.968-880.</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| DS AUTOMAÇÃO COMERCIAL LTDA | 21.552.938/0001-94 | Av. Presidente João Batista Figueiredo QD.02 LT.06 e Bloco A LJ. 19a Residencial Maria Luiza Aparecida de Goiânia - GO CEP: 74.968-880. |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

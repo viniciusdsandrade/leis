@@ -29,7 +29,19 @@ Considerando o Titulo I, Capítulo III, Seção I da Portaria de Consolidação 
 
 **Art. 1º** Ficam habilitados os Municípios a seguir, descritos no Programa "De Volta Para Casa".
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td></tr><tr><td><p>SP</p></td><td><p>EMBU-GUAÇU</p></td><td><p>3515103</p></td></tr><tr><td><p>SP</p></td><td><p>SANTA FÉ DO SUL</p></td><td><p>3546603</p></td></tr><tr><td><p>AL</p></td><td><p>PENEDO</p></td><td><p>27063703</p></td></tr><tr><td><p>GO</p></td><td><p>NOVO GAMA</p></td><td><p>5215231</p></td></tr><tr><td><p>RS</p></td><td><p>JARI</p></td><td><p>4311130</p></td></tr><tr><td><p>MG</p></td><td><p>PADRE CARVALHO</p></td><td><p>3146255</p></td></tr><tr><td><p>MG</p></td><td><p>OURO PRETO</p></td><td><p>3146107</p></td></tr><tr><td><p>SP</p></td><td><p>SÃO PEDRO</p></td><td><p>3550407</p></td></tr><tr><td><p>SP</p></td><td><p>FRANCA</p></td><td><p>3516200</p></td></tr><tr><td><p>MG</p></td><td><p>JANUÁRIA</p></td><td><p>3135209</p></td></tr><tr><td><p>RN</p></td><td><p>CEARÁ-MIRIM</p></td><td><p>2402600</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE |
+| --- | --- | --- |
+| SP | EMBU-GUAÇU | 3515103 |
+| SP | SANTA FÉ DO SUL | 3546603 |
+| AL | PENEDO | 27063703 |
+| GO | NOVO GAMA | 5215231 |
+| RS | JARI | 4311130 |
+| MG | PADRE CARVALHO | 3146255 |
+| MG | OURO PRETO | 3146107 |
+| SP | SÃO PEDRO | 3550407 |
+| SP | FRANCA | 3516200 |
+| MG | JANUÁRIA | 3135209 |
+| RN | CEARÁ-MIRIM | 2402600 |
 
 **Art. 2º** Fica estabelecido o prazo de 30 (trinta) dias contados a partir da publicação desta Portaria, para formalizar a adesão do Município ao "Programa de Volta para Casa" junto à Secretaria de Atenção Primária à Saúde/Ministério da Saúde.
 

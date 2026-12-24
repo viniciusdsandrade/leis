@@ -35,7 +35,13 @@ NÍVEL D: 24.29
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Universitário - HU</p></td></tr><tr><td><p>II - CNPJ: 83.899.526/0001-82</p></td></tr><tr><td><p>III - CNES: 3157245</p></td></tr><tr><td><p>IV - endereço: Campus Universitário, s/n°, UFSC, Bairro: Trindade, Florianópolis/SC, CEP: 88.040-900.</p></td></tr></table>
+I - denominação: Hospital Universitário - HU
+
+II - CNPJ: 83.899.526/0001-82
+
+III - CNES: 3157245
+
+IV - endereço: Campus Universitário, s/n°, UFSC, Bairro: Trindade, Florianópolis/SC, CEP: 88.040-900.
 
 **Art. 2º** As classificações concedidas para estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

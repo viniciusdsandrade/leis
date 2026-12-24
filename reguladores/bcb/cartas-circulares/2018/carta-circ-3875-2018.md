@@ -37,18 +37,68 @@ Programa de Emissão de LIG:
 
 Tabela 1: Dados individuais e consolidados (em R$ mil)
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					ATIVOS/LIGs</p> 			</td> 			<td> 				<p> 					VALOR NOMINAL</p> 			</td> 			<td> 				<p> 					VALOR PRESENTE</p> 				<p> 					SOB ESTRESSE</p> 			</td> 			<td> 				<p> 					VALOR PARA NEGOCIAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					1. CRÉDITOS IMOBILIÁRIOS (valor contábil, líquido de provisão para perdas, observado o art. 9º da Res. 2.682/1999 e arts. 19, I, e 20, I, II, III e IV, da Res. 4.598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					1.1 Montante Elegível (arts. 20 e 24 da Res. 4.598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					    1.1.1 Aquisição</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				 </td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					            1.1.1.1 Residencial</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					            1.1.1.2 Não Residencial</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				 </td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					    1.1.2 Construção</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					            1.1.2.1 Residencial</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					            1.1.2.2 Não Residencial</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					 1.1.3 Produção</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					            1.1.3.1 Residencial</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					            1.1.3.2 Não Residencial</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					        1.1.4 <em>Home Equity</em></p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					1.2 Montante Inelegível (arts. 20 e 24 da Res. 4.598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					2. TÍTULOS DE EMISSÃO DO TESOURO NACIONAL (art. 19, II, da Res. 4.598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					    2.1 LFT</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				 </td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					    2.2 NTN</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					        2.2.1 NTN – A</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					        2.2.2 NTN – B</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					        2.2.3 NTN – C</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					  ----</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					        2.2.n NTN – n</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					    2.3 LTN</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					  ----</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					3.  INSTRUMENTOS DERIVATIVOS (art. 19, III, da Res. 4.598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				 </td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				 </td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					4. DISPONIBILIDADES FINANCEIRAS (art. 19, IV, da Res. 4598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					5. TOTAL DA CARTEIRA DE ATIVOS (1+2+3+4)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					6. RESERVA DE LIQUIDEZ (art. 44 da Res. 4598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				 </td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				 </td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					7. TOTAL DA CARTEIRA DE ATIVOS AJUSTADA PARA A VERIFICAÇÃO DOS REQUISITOS</p> 				<p> 					(5-6-1.2)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					8. OBRIGAÇÕES DE LIG EM CIRCULAÇÃO           </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					    8.1 Série A</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				 </td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					    8.2 Série B</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					----</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				 </td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					    8.n Série n</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				 </td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				 </td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					9. REMUNERAÇÃO DO AGENTE FIDUCIÁRIO (arts. 27 e 61 da Res. 4.598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 	</tbody> </table>
+| ATIVOS/LIGs | VALOR NOMINAL | VALOR PRESENTE<br>SOB ESTRESSE | VALOR PARA NEGOCIAÇÃO |
+| --- | --- | --- | --- |
+| 1. CRÉDITOS IMOBILIÁRIOS (valor contábil, líquido de provisão para perdas, observado o art. 9º da Res. 2.682/1999 e arts. 19, I, e 20, I, II, III e IV, da Res. 4.598/2017) |  |  |  |
+| 1.1 Montante Elegível (arts. 20 e 24 da Res. 4.598/2017) |  |  |  |
+| 1.1.1 Aquisição |  |  |  |
+| 1.1.1.1 Residencial |  |  |  |
+| 1.1.1.2 Não Residencial |  |  |  |
+| 1.1.2 Construção |  |  |  |
+| 1.1.2.1 Residencial |  |  |  |
+| 1.1.2.2 Não Residencial |  |  |  |
+| 1.1.3 Produção |  |  |  |
+| 1.1.3.1 Residencial |  |  |  |
+| 1.1.3.2 Não Residencial |  |  |  |
+| 1.1.4 *Home Equity* |  |  |  |
+| 1.2 Montante Inelegível (arts. 20 e 24 da Res. 4.598/2017) |  |  |  |
+| 2. TÍTULOS DE EMISSÃO DO TESOURO NACIONAL (art. 19, II, da Res. 4.598/2017) |  |  |  |
+| 2.1 LFT |  |  |  |
+| 2.2 NTN |  |  |  |
+| 2.2.1 NTN – A |  |  |  |
+| 2.2.2 NTN – B |  |  |  |
+| 2.2.3 NTN – C |  |  |  |
+| ---- |  |  |  |
+| 2.2.n NTN – n |  |  |  |
+| 2.3 LTN |  |  |  |
+| ---- |  |  |  |
+| 3. INSTRUMENTOS DERIVATIVOS (art. 19, III, da Res. 4.598/2017) |  |  |  |
+| 4. DISPONIBILIDADES FINANCEIRAS (art. 19, IV, da Res. 4598/2017) |  |  |  |
+| 5. TOTAL DA CARTEIRA DE ATIVOS (1+2+3+4) |  |  |  |
+| 6. RESERVA DE LIQUIDEZ (art. 44 da Res. 4598/2017) |  |  |  |
+| 7. TOTAL DA CARTEIRA DE ATIVOS AJUSTADA PARA A VERIFICAÇÃO DOS REQUISITOS<br>(5-6-1.2) |  |  |  |
+| 8. OBRIGAÇÕES DE LIG EM CIRCULAÇÃO |  |  |  |
+| 8.1 Série A |  |  |  |
+| 8.2 Série B |  |  |  |
+| ---- |  |  |  |
+| 8.n Série n |  |  |  |
+| 9. REMUNERAÇÃO DO AGENTE FIDUCIÁRIO (arts. 27 e 61 da Res. 4.598/2017) |  |  |  |
 
 Tabela 2: Verificação dos requisitos de composição e suficiência
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					REQUISITOS</p> 			</td> 			<td> 				<p> 					RESULTADO (%)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					10. COMPOSIÇÃO (art. 25 da Res. 4.598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					11. SUFICIÊNCIA</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					    11.1 Nominal (art. 28, I, da Res. 4.598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					    11.2 Valor Presente sob Estresse (art. 28, II, da Res. 4.598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 	</tbody> </table>
+| REQUISITOS | RESULTADO (%) |
+| --- | --- |
+| 10. COMPOSIÇÃO (art. 25 da Res. 4.598/2017) |  |
+| 11. SUFICIÊNCIA |  |
+| 11.1 Nominal (art. 28, I, da Res. 4.598/2017) |  |
+| 11.2 Valor Presente sob Estresse (art. 28, II, da Res. 4.598/2017) |  |
 
 Tabela 3: Verificação do requisito de prazo
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					PRAZO MÉDIO PONDERADO</p> 			</td> 			<td> 				<p> 					RESULTADO (MESES)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					12. DA CARTEIRA DE ATIVOS (art. 31 da Res. 4.598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					13. DAS LIGs EM CIRCULAÇÃO (art. 7º, parágrafo único, da Res. 4.598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 	</tbody> </table>
+| PRAZO MÉDIO PONDERADO | RESULTADO (MESES) |
+| --- | --- |
+| 12. DA CARTEIRA DE ATIVOS (art. 31 da Res. 4.598/2017) |  |
+| 13. DAS LIGs EM CIRCULAÇÃO (art. 7º, parágrafo único, da Res. 4.598/2017) |  |
 
 Tabela 4: Verificação do requisito de liquidez (R$ mil)
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					COMPONENTES</p> 			</td> 			<td> 				<p> 					VALOR</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					14. ATIVOS LÍQUIDOS (art. 32 da Res. 4.598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					15. NECESSIDADE DE LIQUIDEZ (art. 33 da Res. 4.598/2017)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 	</tbody> </table>
+| COMPONENTES | VALOR |
+| --- | --- |
+| 14. ATIVOS LÍQUIDOS (art. 32 da Res. 4.598/2017) |  |
+| 15. NECESSIDADE DE LIQUIDEZ (art. 33 da Res. 4.598/2017) |  |
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					____________________________________</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					Local e Data</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					_______________________________________</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					____________________________________</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Diretor responsável pela operação de</p> 				<p> 					emissão de LIG</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					Profissional de Contabilidade</p> 				<p> 					CRC:</p> 				<p> 					CPF:</p> 			</td> 		</tr> 	</tbody> </table>
+|  | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| --- | --- |
+|  | Local e Data |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
+| Diretor responsável pela operação de<br>emissão de LIG | Profissional de Contabilidade<br>CRC:<br>CPF: |

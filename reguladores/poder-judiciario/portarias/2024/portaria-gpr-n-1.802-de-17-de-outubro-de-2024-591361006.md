@@ -21,11 +21,26 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Agregar os valores abaixo relacionados de funções comissionadas, nos termos do quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>Código FC</p></td>      <td rowspan="1" colspan="1"><p>Nível/Descrição/Localização FC</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>8035</p></td>      <td rowspan="1" colspan="1"><p>FC-04 da Assessoria de Gestão de Desenvolvimento Organizacional da Secretaria-Geral do Tribunal - AGD</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.179,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>8034</p></td>      <td rowspan="1" colspan="1"><p>FC-01 da Assessoria de Gestão de Desenvolvimento Organizacional da Secretaria-Geral do Tribunal - AGD</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>6122</p></td>      <td rowspan="1" colspan="1"><p>FC-01 do Núcleo Médico - NUMED</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.469,94</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>Código FC</td><td>Nível/Descrição/Localização FC</td><td>valor</td></tr>
+<tr><td>1</td><td>8035</td><td>FC-04 da Assessoria de Gestão de Desenvolvimento Organizacional da Secretaria-Geral do Tribunal - AGD</td><td>R$ 2.179,66</td></tr>
+<tr><td>2</td><td>8034</td><td>FC-01 da Assessoria de Gestão de Desenvolvimento Organizacional da Secretaria-Geral do Tribunal - AGD</td><td>R$ 1.145,14</td></tr>
+<tr><td>3</td><td>6122</td><td>FC-01 do Núcleo Médico - NUMED</td><td>R$ 1.145,14</td></tr>
+<tr><td colspan="3">total</td><td>R$ 4.469,94</td></tr>
+</table>
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação das funções comissionadas abaixo relacionadas, destinando-as conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>Nível/Descrição/Localização FC</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Assessoria de Gestão de Desenvolvimento Organizacional da Secretaria-Geral do Tribunal - AGD</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Assessoria de Gestão de Desenvolvimento Organizacional da Secretaria-Geral do Tribunal - AGD</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>FC-02 de Encarregado do Posto de Atenção à Saúde do Idoso - PASI</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.331,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.430,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 39,38</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>Nível/Descrição/Localização FC</td><td>valor</td></tr>
+<tr><td>1</td><td>FC-03 da Assessoria de Gestão de Desenvolvimento Organizacional da Secretaria-Geral do Tribunal - AGD</td><td>R$ 1.549,52</td></tr>
+<tr><td>2</td><td>FC-03 da Assessoria de Gestão de Desenvolvimento Organizacional da Secretaria-Geral do Tribunal - AGD</td><td>R$ 1.549,52</td></tr>
+<tr><td>3</td><td>FC-02 de Encarregado do Posto de Atenção à Saúde do Idoso - PASI</td><td>R$ 1.331,52</td></tr>
+<tr><td colspan="2">total</td><td>R$ 4.430,56</td></tr>
+<tr><td colspan="2">saldo</td><td>R$ 39,38</td></tr>
+</table>
 
 **Art.3º** Esta Portaria entra em vigor na data de sua publicação.
 

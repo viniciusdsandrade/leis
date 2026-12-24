@@ -31,13 +31,23 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica desabilitado o estabelecimento de saúde, a seguir descrito, como Unidade de Assistência em Alta Complexidade Cardiovascular:
 
-<table><tr></tr><tr><td><p>Razão Social/Nome fantasia/Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Tipo de Habilitação</p></td><td><p>Código da Habilitação</p></td></tr><tr><td><p>CLINICA SANTA HELENA LTDA/ CLINICA SANTA HELENA/ CABO FRIO/RJ</p></td><td><p>2278170</p></td><td><p>28.847.176/0001-00</p></td><td><p>Unidade de Alta Complexidade Cardiovascular.</p></td><td><p>08.01 - Serviço de Assistência de alta complexidade em cirurgia cardiovascular;</p><p>08.03. - Serviço de Assistência de alta complexidade em procedimentos da Cardiologia intervencionista.</p><p>08.05 - Serviço de Assistência de alta complexidade</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>em Cirurgia Vascular</p><p>08.06 - Serviço de Assistência de alta complexidade em Procedimentos Endovasculares Extracardíacos</p></td></tr></table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| CLINICA SANTA HELENA LTDA/ CLINICA SANTA HELENA/ CABO FRIO/RJ | 2278170 | 28.847.176/0001-00 | Unidade de Alta Complexidade Cardiovascular. | 08.01 - Serviço de Assistência de alta complexidade em cirurgia cardiovascular;<br>08.03. - Serviço de Assistência de alta complexidade em procedimentos da Cardiologia intervencionista.<br>08.05 - Serviço de Assistência de alta complexidade |
+|  |  |  |  | em Cirurgia Vascular<br>08.06 - Serviço de Assistência de alta complexidade em Procedimentos Endovasculares Extracardíacos |
 
 **Art. 2º** Ficam excluídos os códigos de habilitação 08.01 - Serviço de Assistência de alta complexidade em cirurgia cardiovascular; 08.03. - Serviço de Assistência de alta complexidade em procedimentos da Cardiologia intervencionista; 08.05 - Serviço de Assistência de alta complexidade em Cirurgia Vascular; 08.06 - Serviço de Assistência de alta complexidade em Procedimentos Endovasculares Extracardíacos da Clínica Santa Helena.
 
 **Art. 3º** Fica Habilitado o estabelecimento de saúde, a seguir descrito, como Unidade de Assistência em Alta Complexidade Cardiovascular:
 
-<table><tr></tr><tr><td><p>Razão Social/Nome fantasia/Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Tipo de Habilitação</p></td><td><p>Código da Habilitação</p></td></tr><tr><td><p>IRMANDADE DE SANTA IZABEL DE CABO FRIO/HOSPITAL SANTA IZABEL/ CABO FRIO/ RJ</p></td><td><p>2278286</p></td><td><p>30.590.574/0001-28</p></td><td><p>Unidade de Alta Complexidade Cardiovascular.</p></td><td><p>08.01 - Serviço de Assistência de alta complexidade em cirurgia</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>cardiovascular;</p><p>08.03. - Serviço de Assistência de alta complexidade</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>em procedimentos da Cardiologia intervencionista.</p><p>08.05 - Serviço</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>de Assistência de alta complexidade em Cirurgia Vascular</p><p>08.06 - Serviço</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>de Assistência de alta complexidade em Procedimentos Endovasculares</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Extracardíacos</p></td></tr></table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| IRMANDADE DE SANTA IZABEL DE CABO FRIO/HOSPITAL SANTA IZABEL/ CABO FRIO/ RJ | 2278286 | 30.590.574/0001-28 | Unidade de Alta Complexidade Cardiovascular. | 08.01 - Serviço de Assistência de alta complexidade em cirurgia |
+|  |  |  |  | cardiovascular;<br>08.03. - Serviço de Assistência de alta complexidade |
+|  |  |  |  | em procedimentos da Cardiologia intervencionista.<br>08.05 - Serviço |
+|  |  |  |  | de Assistência de alta complexidade em Cirurgia Vascular<br>08.06 - Serviço |
+|  |  |  |  | de Assistência de alta complexidade em Procedimentos Endovasculares |
+|  |  |  |  | Extracardíacos |
 
 **Art. 3°** Fica estabelecido que o custeio dessa habilitação dar-se-á por meio de remanejamento de recursos do Teto de média e Alta Complexidade de Cabo Frio-RJ.
 

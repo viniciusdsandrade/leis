@@ -29,4 +29,10 @@ Diretor-Geral Em exercício
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Tabela para o Direito de Passagem Exigível da Rumo Malha Central S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Trechos (ambos os sentidos)</p></td>      <td rowspan="1" colspan="1"><p>Tarifa</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Perequê</p></td>      <td rowspan="1" colspan="1"><p>Conceiçãozinha</p></td>      <td rowspan="1" colspan="1"><p>6,48</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Perequê</p></td>      <td rowspan="1" colspan="1"><p>Valongo</p></td>      <td rowspan="1" colspan="1"><p>6,48</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Tabela para o Direito de Passagem Exigível da Rumo Malha Central S.A.</td></tr>
+<tr><td colspan="2">Trechos (ambos os sentidos)</td><td>Tarifa</td><td>Unidade</td></tr>
+<tr><td>Perequê</td><td>Conceiçãozinha</td><td>6,48</td><td>R$/t</td></tr>
+<tr><td>Perequê</td><td>Valongo</td><td>6,48</td><td>R$/t</td></tr>
+</table>

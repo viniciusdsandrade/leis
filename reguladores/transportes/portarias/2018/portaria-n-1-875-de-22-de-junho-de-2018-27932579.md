@@ -33,7 +33,9 @@ LUIZ FELIPE CARDOSO DE CARVALHO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: MARANHÃO</p><p>Processo nº: 50000.039987/2017-87</p></td></tr></table>
+Unidade da Federação: MARANHÃO
+
+Processo nº: 50000.039987/2017-87
 
 PROGRAMA DE TRABALHO PARA 2018 - 1ª alteração
 
@@ -41,10 +43,40 @@ Programa de Trabalho contendo as alterações propostas pela Unidade da Federaç
 
 A - Programa de conservação de rodovias
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Extensão</p><p>(km)</p></td><td><p>Custo</p><p>(R$1,00)</p></td></tr><tr><td><p>01. MA-006</p></td><td><p>Pinheiro - Palacete</p></td><td><p>120,00</p></td><td><p>1.090.731,40</p></td></tr><tr><td><p>02. MA-303</p></td><td><p>Cururupu - Apicum-Açu</p></td><td><p>75,00</p></td><td><p>531.975,63</p></td></tr><tr><td><p>03. MA-106</p></td><td><p>Alcantara - Entr. Cujupe</p></td><td><p>39,00</p></td><td><p>324.656,34</p></td></tr><tr><td><p>04. MA-304</p></td><td><p>Mirinzal - Cedral</p></td><td><p>36,00</p></td><td><p>920.539,56</p></td></tr><tr><td><p>05. MA-332</p></td><td><p>Matões do Norte - Pirapemas</p></td><td><p>40,00</p></td><td><p>2.027.740,25</p></td></tr><tr><td><p>06. MA-339</p></td><td><p>BR-135 (Pov. Colombo) - Anajatuba</p></td><td><p>24,00</p></td><td><p>751.424,02</p></td></tr><tr><td><p>07. MA-332</p></td><td><p>Pirapemas - Pov. Pau de Estopa</p></td><td><p>29,00</p></td><td><p>635.454,00</p></td></tr><tr><td><p>08. MA-020</p></td><td><p>Vargem Grande - Nina Rodrigues</p></td><td><p>9,00</p></td><td><p>399.524,95</p></td></tr><tr><td><p>09. MA-342</p></td><td><p>Monção - Igarapé do Meio</p></td><td><p>19,00</p></td><td><p>809.468,38</p></td></tr><tr><td><p>10. MA-204</p></td><td><p>Entr. MA-203 (Retorno Alphavile) - Entr. MA-201 (Posto Maracaja)</p></td><td><p>12,00</p></td><td><p>5.295.933,33</p></td></tr><tr><td><p>11. MA-203</p></td><td><p>Araçagy (UPA) - Raposa</p></td><td><p>12,00</p></td><td><p>495.021,05</p></td></tr><tr><td><p>12. MA-034</p></td><td><p>Entr. MA-234 (Palestina) - Buriti de Inácia Vaz</p></td><td><p>30,00</p></td><td><p>3.444.384,07</p></td></tr><tr><td><p>13. MA-270</p></td><td><p>Colinas - Mirador</p></td><td><p>46,00</p></td><td><p>1.113.082,37</p></td></tr><tr><td><p>14. MA-270</p></td><td><p>Mirador - Sucupira do Norte</p></td><td><p>26,00</p></td><td><p>572.036,09</p></td></tr><tr><td><p>15. MA-259</p></td><td><p>Entr. BR-226 (Pov. Araras) - Tuntun</p></td><td><p>6,50</p></td><td><p>1.093.793,13</p></td></tr><tr><td><p>16. MA-326</p></td><td><p>Entr. BR-316 - Conceição do Lago Açu</p></td><td><p>43,00</p></td><td><p>2.457.984,16</p></td></tr><tr><td><p>17. MA-371</p></td><td><p>Entr. BR-230 - Benedito Leite/MA</p></td><td><p>52,00</p></td><td><p>1.765.438,68</p></td></tr><tr><td><p>18. MA-006</p></td><td><p>Entr. BR-230 - Fortaleza dos Nogueiras</p></td><td><p>53,00</p></td><td><p>1.253.497,02</p></td></tr><tr><td><p>19. MA-374</p></td><td><p>Entr. BR-230 - Loreto</p></td><td><p>28,00</p></td><td><p>836.982,53</p></td></tr><tr><td><p>20. MA-006</p></td><td><p>Grajaú - Formosa da Serra Negra</p></td><td><p>90,00</p></td><td><p>3.002.272,96</p></td></tr><tr><td><p>21. MA-006</p></td><td><p>Formosa da Serra Negra - Fortaleza dos Nogueiras</p></td><td><p>55,00</p></td><td><p>3.653.111,10</p></td></tr><tr><td><p>22. MA-280</p></td><td><p>Entr. BR-010 - Montes Altos</p></td><td><p>33,00</p></td><td><p>3.039.863,72</p></td></tr><tr><td><p>23. MA-125</p></td><td><p>Entr. BR-010 - São Pedro da Água Branca</p></td><td><p>115,00</p></td><td><p>3.555.604,21</p></td></tr><tr><td><p>24. MA-122</p></td><td><p>Imperatriz - João Lisboa</p></td><td><p>12,00</p></td><td><p>1.092.679,05</p></td></tr><tr><td><p>Total do programa</p></td><td><p>1.004,50</p></td><td><p>40.163.198,00</p></td></tr></table>
+| Rodovia | Trecho | Extensão<br>(km) | Custo<br>(R$1,00) |
+| --- | --- | --- | --- |
+| 01. MA-006 | Pinheiro - Palacete | 120,00 | 1.090.731,40 |
+| 02. MA-303 | Cururupu - Apicum-Açu | 75,00 | 531.975,63 |
+| 03. MA-106 | Alcantara - Entr. Cujupe | 39,00 | 324.656,34 |
+| 04. MA-304 | Mirinzal - Cedral | 36,00 | 920.539,56 |
+| 05. MA-332 | Matões do Norte - Pirapemas | 40,00 | 2.027.740,25 |
+| 06. MA-339 | BR-135 (Pov. Colombo) - Anajatuba | 24,00 | 751.424,02 |
+| 07. MA-332 | Pirapemas - Pov. Pau de Estopa | 29,00 | 635.454,00 |
+| 08. MA-020 | Vargem Grande - Nina Rodrigues | 9,00 | 399.524,95 |
+| 09. MA-342 | Monção - Igarapé do Meio | 19,00 | 809.468,38 |
+| 10. MA-204 | Entr. MA-203 (Retorno Alphavile) - Entr. MA-201 (Posto Maracaja) | 12,00 | 5.295.933,33 |
+| 11. MA-203 | Araçagy (UPA) - Raposa | 12,00 | 495.021,05 |
+| 12. MA-034 | Entr. MA-234 (Palestina) - Buriti de Inácia Vaz | 30,00 | 3.444.384,07 |
+| 13. MA-270 | Colinas - Mirador | 46,00 | 1.113.082,37 |
+| 14. MA-270 | Mirador - Sucupira do Norte | 26,00 | 572.036,09 |
+| 15. MA-259 | Entr. BR-226 (Pov. Araras) - Tuntun | 6,50 | 1.093.793,13 |
+| 16. MA-326 | Entr. BR-316 - Conceição do Lago Açu | 43,00 | 2.457.984,16 |
+| 17. MA-371 | Entr. BR-230 - Benedito Leite/MA | 52,00 | 1.765.438,68 |
+| 18. MA-006 | Entr. BR-230 - Fortaleza dos Nogueiras | 53,00 | 1.253.497,02 |
+| 19. MA-374 | Entr. BR-230 - Loreto | 28,00 | 836.982,53 |
+| 20. MA-006 | Grajaú - Formosa da Serra Negra | 90,00 | 3.002.272,96 |
+| 21. MA-006 | Formosa da Serra Negra - Fortaleza dos Nogueiras | 55,00 | 3.653.111,10 |
+| 22. MA-280 | Entr. BR-010 - Montes Altos | 33,00 | 3.039.863,72 |
+| 23. MA-125 | Entr. BR-010 - São Pedro da Água Branca | 115,00 | 3.555.604,21 |
+| 24. MA-122 | Imperatriz - João Lisboa | 12,00 | 1.092.679,05 |
+| Total do programa | 1.004,50 | 40.163.198,00 |  |
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>Discriminação</p></td><td><p>Trimestre</p></td><td><p>Total Programa</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td></td></tr><tr><td><p>A - Programa de conservação de rodovias</p></td><td><p>12.048.959,40</p></td><td><p>9.639.167,52</p></td><td><p>12.048.959,40</p></td><td><p>6.426.111,68</p></td><td><p>40.163.198,00</p></td></tr><tr><td><p>Total da Unidade da Federação</p></td><td><p>12.048.959,40</p></td><td><p>9.639.167,52</p></td><td><p>12.048.959,40</p></td><td><p>6.426.111,68</p></td><td><p>40.163.198,00</p></td></tr></table>
+| Discriminação | Trimestre | Total Programa |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 2º | 3º | 4º |  |
+| A - Programa de conservação de rodovias | 12.048.959,40 | 9.639.167,52 | 12.048.959,40 | 6.426.111,68 | 40.163.198,00 |
+| Total da Unidade da Federação | 12.048.959,40 | 9.639.167,52 | 12.048.959,40 | 6.426.111,68 | 40.163.198,00 |

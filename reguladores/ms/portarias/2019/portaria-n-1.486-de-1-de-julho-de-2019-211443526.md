@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>Nº DE LEITOS EXISTENTES</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO ANUAL</p><p>R$</p></td></tr><tr><td><p>330610</p></td><td><p>RJ</p></td><td><p>Valença</p></td><td><p>Hospital Escola Luiz Gioseffi Jannuzzi - Fundação Educacional Dom Andre Arcoverde</p></td><td><p>2292912</p></td><td><p>Municipal</p></td><td><p>96534</p></td><td><p>Cód. 26.10 - Unidade de Terapia Intensiva Neonatal Tipo II</p></td><td><p>10</p></td><td><p>0</p></td><td><p>10</p></td><td><p>1.397.862,40</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | Nº DE LEITOS EXISTENTES | TOTAL DE Nº LEITOS | VALOR CUSTEIO ANUAL<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330610 | RJ | Valença | Hospital Escola Luiz Gioseffi Jannuzzi - Fundação Educacional Dom Andre Arcoverde | 2292912 | Municipal | 96534 | Cód. 26.10 - Unidade de Terapia Intensiva Neonatal Tipo II | 10 | 0 | 10 | 1.397.862,40 |

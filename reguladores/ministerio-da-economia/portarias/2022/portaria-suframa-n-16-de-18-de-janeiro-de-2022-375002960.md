@@ -33,67 +33,103 @@ Inscrição SUFRAMA: 200150910
 
 Razão Social: 3M MANAUS INDUSTRIA DE PRODUTOS QUIMICOS LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0482</p></td>      <td rowspan="1" colspan="1"><p>DETERGENTE</p></td>      <td rowspan="1" colspan="1"><p>0091/2016</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>15/07/2016</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0482 | DETERGENTE | 0091/2016 | PORTARIA | 15/07/2016 | Diversificação |
 
 Inscrição SUFRAMA: 200120883
 
 Razão Social: BRITÂNIA COMPONENTES ELETRÔNICOS LTDA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0024</p></td>      <td rowspan="1" colspan="1"><p>CARREGADOR DE BATERIA PARA TELEFONE CELULAR</p></td>      <td rowspan="1" colspan="1"><p>0106/2015</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>06/03/2015</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2029</p></td>      <td rowspan="1" colspan="1"><p>CONVERSOR CA/CC PARA "TABLET PC" (NÃO BASEADO EM TÉCNICA DIGITAL)</p></td>      <td rowspan="1" colspan="1"><p>0106/2015</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>06/03/2015</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2010</p></td>      <td rowspan="1" colspan="1"><p>CONVERSOR DE CORRENTE CA/CC - ADAPTADOR DE TENSÃO PARA BENS DE ÁUDIO E VÍDEO</p></td>      <td rowspan="1" colspan="1"><p>0106/2015</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>06/03/2015</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0024 | CARREGADOR DE BATERIA PARA TELEFONE CELULAR | 0106/2015 | PORTARIA | 06/03/2015 | Diversificação |
+| 2029 | CONVERSOR CA/CC PARA "TABLET PC" (NÃO BASEADO EM TÉCNICA DIGITAL) | 0106/2015 | PORTARIA | 06/03/2015 | Diversificação |
+| 2010 | CONVERSOR DE CORRENTE CA/CC - ADAPTADOR DE TENSÃO PARA BENS DE ÁUDIO E VÍDEO | 0106/2015 | PORTARIA | 06/03/2015 | Diversificação |
 
 Inscrição SUFRAMA: 200117947
 
 Razão Social: CAL-COMP INDÚSTRIA E COMÉRCIO DE ELETRONICOS E INFORMÁTICA LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0024</p></td>      <td rowspan="1" colspan="1"><p>CARREGADOR DE BATERIA PARA TELEFONE CELULAR</p></td>      <td rowspan="1" colspan="1"><p>0025/2017</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>15/02/2017</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2145</p></td>      <td rowspan="1" colspan="1"><p>CIRCUITO INTEGRADO ELETRÔNICO TIPO MEMÓRIA</p></td>      <td rowspan="1" colspan="1"><p>0014/2017</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>15/02/2017</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2029</p></td>      <td rowspan="1" colspan="1"><p>CONVERSOR CA/CC PARA "TABLET PC" (NÃO BASEADO EM TÉCNICA DIGITAL)</p></td>      <td rowspan="1" colspan="1"><p>0416/2015</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>04/09/2015</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1694</p></td>      <td rowspan="1" colspan="1"><p>CONVERSOR DE CORRENTE CONTÍNUA PARA UNIDADES DIGITAIS DE PROCESSAMENTO DE PEQUENO PORTE</p></td>      <td rowspan="1" colspan="1"><p>0177/2015</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>17/12/2015</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0115</p></td>      <td rowspan="1" colspan="1"><p>PLACA DE CIRCUITO IMPRESSO MONTADA (EXCETO DE USO EM INFORMÁTICA)</p></td>      <td rowspan="1" colspan="1"><p>0140/2015</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>23/09/2015</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0323</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE ACIONADORA DE DISCO MAGNÉTICO RÍGIDO (ACIMA DE 1GBYTE POR HDA)</p></td>      <td rowspan="1" colspan="1"><p>0175/2015</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>17/12/2015</p></td>      <td rowspan="1" colspan="1"><p>Atualização</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0024 | CARREGADOR DE BATERIA PARA TELEFONE CELULAR | 0025/2017 | RESOLUÇÃO | 15/02/2017 | Diversificação |
+| 2145 | CIRCUITO INTEGRADO ELETRÔNICO TIPO MEMÓRIA | 0014/2017 | RESOLUÇÃO | 15/02/2017 | Diversificação |
+| 2029 | CONVERSOR CA/CC PARA "TABLET PC" (NÃO BASEADO EM TÉCNICA DIGITAL) | 0416/2015 | RESOLUÇÃO | 04/09/2015 | Diversificação |
+| 1694 | CONVERSOR DE CORRENTE CONTÍNUA PARA UNIDADES DIGITAIS DE PROCESSAMENTO DE PEQUENO PORTE | 0177/2015 | RESOLUÇÃO | 17/12/2015 | Diversificação |
+| 0115 | PLACA DE CIRCUITO IMPRESSO MONTADA (EXCETO DE USO EM INFORMÁTICA) | 0140/2015 | RESOLUÇÃO | 23/09/2015 | Diversificação |
+| 0323 | UNIDADE ACIONADORA DE DISCO MAGNÉTICO RÍGIDO (ACIMA DE 1GBYTE POR HDA) | 0175/2015 | RESOLUÇÃO | 17/12/2015 | Atualização |
 
 Inscrição SUFRAMA: 200118293
 
 Razão Social: CLINGPACK INDÚSTRIA E COMÉRCIO DE PLÁSTICOS LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1306</p></td>      <td rowspan="1" colspan="1"><p>RESINA TERMOPLÁSTICA EXTRUDADA (APRESENTADA NA FORMA DE GRÂNULOS)</p></td>      <td rowspan="1" colspan="1"><p>0261/2018</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>25/04/2018</p></td>      <td rowspan="1" colspan="1"><p>Implantação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1306 | RESINA TERMOPLÁSTICA EXTRUDADA (APRESENTADA NA FORMA DE GRÂNULOS) | 0261/2018 | PORTARIA | 25/04/2018 | Implantação |
 
 Inscrição SUFRAMA: 200137948
 
 Razão Social: FLEXTRONICS DA AMAZÔNIA LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0361</p></td>      <td rowspan="1" colspan="1"><p>PLACA DE CIRCUITO IMPRESSO MONTADA (DE USO EM INFORMÁTICA)</p></td>      <td rowspan="1" colspan="1"><p>0092/2016</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>15/07/2016</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0115</p></td>      <td rowspan="1" colspan="1"><p>PLACA DE CIRCUITO IMPRESSO MONTADA (EXCETO DE USO EM INFORMÁTICA)</p></td>      <td rowspan="1" colspan="1"><p>0092/2016</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>15/07/2016</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1864</p></td>      <td rowspan="1" colspan="1"><p>RECEPTOR DE SINAL DE TELEVISÃO VIA SATÉLITE COM GRAVADOR-REPRODUTOR VIDEOFÔNICO DIGITAL INCORPORADO</p></td>      <td rowspan="1" colspan="1"><p>0224/2012</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>18/10/2012</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0931</p></td>      <td rowspan="1" colspan="1"><p>SUBCONJUNTO CHASSI MONTADO PARA APARELHO DE ÁUDIO OU VÍDEO</p></td>      <td rowspan="1" colspan="1"><p>0092/2016</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>15/07/2016</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0361 | PLACA DE CIRCUITO IMPRESSO MONTADA (DE USO EM INFORMÁTICA) | 0092/2016 | RESOLUÇÃO | 15/07/2016 | Diversificação |
+| 0115 | PLACA DE CIRCUITO IMPRESSO MONTADA (EXCETO DE USO EM INFORMÁTICA) | 0092/2016 | RESOLUÇÃO | 15/07/2016 | Diversificação |
+| 1864 | RECEPTOR DE SINAL DE TELEVISÃO VIA SATÉLITE COM GRAVADOR-REPRODUTOR VIDEOFÔNICO DIGITAL INCORPORADO | 0224/2012 | RESOLUÇÃO | 18/10/2012 | Diversificação |
+| 0931 | SUBCONJUNTO CHASSI MONTADO PARA APARELHO DE ÁUDIO OU VÍDEO | 0092/2016 | RESOLUÇÃO | 15/07/2016 | Diversificação |
 
 Inscrição SUFRAMA: 200162047
 
 Razão Social: INDUSTRIAL ORIENTE DE POLIMEROS LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0576</p></td>      <td rowspan="1" colspan="1"><p>PRÉ-FORMA - PET PARA RECIPIENTE</p></td>      <td rowspan="1" colspan="1"><p>0062/2013</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>30/04/2013</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0665</p></td>      <td rowspan="1" colspan="1"><p>ARTIGO DE POLIESTIRENO EXPANSÍVEL</p></td>      <td rowspan="1" colspan="1"><p>0114/2010</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>20/05/2010</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0576 | PRÉ-FORMA - PET PARA RECIPIENTE | 0062/2013 | RESOLUÇÃO | 30/04/2013 | Diversificação |
+| 0665 | ARTIGO DE POLIESTIRENO EXPANSÍVEL | 0114/2010 | RESOLUÇÃO | 20/05/2010 | Diversificação |
 
 Inscrição SUFRAMA: 200133101
 
 Razão Social: MEGA PACK PLÁSTICO S/A - FILIAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1120</p></td>      <td rowspan="1" colspan="1"><p>PEÇAS PLÁSTICAS MOLDADAS POR USINAGEM</p></td>      <td rowspan="1" colspan="1"><p>0176/2017</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>20/12/2017</p></td>      <td rowspan="1" colspan="1"><p>Implantação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1120 | PEÇAS PLÁSTICAS MOLDADAS POR USINAGEM | 0176/2017 | RESOLUÇÃO | 20/12/2017 | Implantação |
 
 Inscrição SUFRAMA: 200130668
 
 Razão Social: PANASONIC DO BRASIL LIMITADA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0008</p></td>      <td rowspan="1" colspan="1"><p>PEÇAS PLÁSTICAS MOLDADAS POR INJEÇÃO</p></td>      <td rowspan="1" colspan="1"><p>0017/2017</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>12/01/2017</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0008 | PEÇAS PLÁSTICAS MOLDADAS POR INJEÇÃO | 0017/2017 | PORTARIA | 12/01/2017 | Diversificação |
 
 Inscrição SUFRAMA: 200104640
 
 Razão Social: PROCOMP AMAZONIA INDUSTRIA ELETRONICA LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0361</p></td>      <td rowspan="1" colspan="1"><p>PLACA DE CIRCUITO IMPRESSO MONTADA (DE USO EM INFORMÁTICA)</p></td>      <td rowspan="1" colspan="1"><p>0176/2018</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>25/10/2018</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0361 | PLACA DE CIRCUITO IMPRESSO MONTADA (DE USO EM INFORMÁTICA) | 0176/2018 | RESOLUÇÃO | 25/10/2018 | Diversificação |
 
 Inscrição SUFRAMA: 200109898
 
 Razão Social: UNICOBA DA AMAZÔNIA SA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2102</p></td>      <td rowspan="1" colspan="1"><p>APARELHO RECEPTOR DE VÍDEO SOB DEMANDA (VOD) POR ASSINATURA PARA USO VIA INTERNET</p></td>      <td rowspan="1" colspan="1"><p>0023/2015</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>19/01/2015</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1995</p></td>      <td rowspan="1" colspan="1"><p>AUTORRÁDIO COM TV E DVD-PLAYER INTEGRADOS</p></td>      <td rowspan="1" colspan="1"><p>0044/2014</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>05/06/2014</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2048</p></td>      <td rowspan="1" colspan="1"><p>LÂMPADA A LED, PARA ILUMINAÇÃO DE AMBIENTES, BASEADA EM TÉCNICA DIGITAL</p></td>      <td rowspan="1" colspan="1"><p>0126/2013</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>19/08/2013</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2081</p></td>      <td rowspan="1" colspan="1"><p>MÓDULO DE CONTROLE E MONITORAÇÃO DE ILUMINAÇÃO POR COMUNICAÇÃO SEM FIO</p></td>      <td rowspan="1" colspan="1"><p>0156/2013</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>17/10/2013</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 2102 | APARELHO RECEPTOR DE VÍDEO SOB DEMANDA (VOD) POR ASSINATURA PARA USO VIA INTERNET | 0023/2015 | PORTARIA | 19/01/2015 | Diversificação |
+| 1995 | AUTORRÁDIO COM TV E DVD-PLAYER INTEGRADOS | 0044/2014 | RESOLUÇÃO | 05/06/2014 | Diversificação |
+| 2048 | LÂMPADA A LED, PARA ILUMINAÇÃO DE AMBIENTES, BASEADA EM TÉCNICA DIGITAL | 0126/2013 | RESOLUÇÃO | 19/08/2013 | Diversificação |
+| 2081 | MÓDULO DE CONTROLE E MONITORAÇÃO DE ILUMINAÇÃO POR COMUNICAÇÃO SEM FIO | 0156/2013 | RESOLUÇÃO | 17/10/2013 | Diversificação |
 
 Inscrição SUFRAMA: 200111752
 
 Razão Social: VENTTOS INDUSTRIA E COMERCIO DE COMPONENTES ELETRONICOS LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0108</p></td>      <td rowspan="1" colspan="1"><p>RECEPTOR DE SINAL DE TELEVISÃO VIA SATÉLITE</p></td>      <td rowspan="1" colspan="1"><p>0409/2011</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>28/12/2011</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0108 | RECEPTOR DE SINAL DE TELEVISÃO VIA SATÉLITE | 0409/2011 | PORTARIA | 28/12/2011 | Diversificação |
 
 ## ANEXO II — Enquadramento no art. 32 da Resolução nº 205/2021
 
@@ -101,84 +137,139 @@ Inscrição SUFRAMA: 200150910
 
 Razão Social: 3M MANAUS INDUSTRIA DE PRODUTOS QUIMICOS LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1799</p></td>      <td rowspan="1" colspan="1"><p>PELÍCULA DECORATIVA AUTO-ADESIVA DE PLÁSTICO, IMPRESSA, PARA VEÍCULOS DE DUAS RODAS</p></td>      <td rowspan="1" colspan="1"><p>0288/2007</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>11/12/2007</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1799 | PELÍCULA DECORATIVA AUTO-ADESIVA DE PLÁSTICO, IMPRESSA, PARA VEÍCULOS DE DUAS RODAS | 0288/2007 | RESOLUÇÃO | 11/12/2007 | Diversificação |
 
 Inscrição SUFRAMA: 200148150
 
 Razão Social: BRASFANTA INDUSTRIA E COMERCIO DA AMAZONIA LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2049</p></td>      <td rowspan="1" colspan="1"><p>CONCENTRADO PARA ADOÇANTES DIETÉTICOS E LIGHT</p></td>      <td rowspan="1" colspan="1"><p>0235/2012</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>18/10/2012</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0655</p></td>      <td rowspan="1" colspan="1"><p>EDULCORANTE PARA BEBIDAS NÃO ALCOÓLICAS</p></td>      <td rowspan="1" colspan="1"><p>0065/2008</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>01/02/2008</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 2049 | CONCENTRADO PARA ADOÇANTES DIETÉTICOS E LIGHT | 0235/2012 | RESOLUÇÃO | 18/10/2012 | Diversificação |
+| 0655 | EDULCORANTE PARA BEBIDAS NÃO ALCOÓLICAS | 0065/2008 | PORTARIA | 01/02/2008 | Diversificação |
 
 Inscrição SUFRAMA: 200117947
 
 Razão Social: CAL-COMP INDÚSTRIA E COMÉRCIO DE ELETRONICOS E INFORMÁTICA LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1847</p></td>      <td rowspan="1" colspan="1"><p>CONVERSOR CA/CC PARA MÁQUINA AUTOMÁTICA DE PROCESSAMENTO DE DADOS DIGITAL, PORTÁTIL - "NOTEBOOK"</p></td>      <td rowspan="1" colspan="1"><p>0048/2016</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>15/04/2016</p></td>      <td rowspan="1" colspan="1"><p>Atualização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2093</p></td>      <td rowspan="1" colspan="1"><p>CONVERSOR DE CORRENTE CA/CC PARA BENS DE INFORMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>0254/2015</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>26/05/2015</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1847 | CONVERSOR CA/CC PARA MÁQUINA AUTOMÁTICA DE PROCESSAMENTO DE DADOS DIGITAL, PORTÁTIL - "NOTEBOOK" | 0048/2016 | RESOLUÇÃO | 15/04/2016 | Atualização |
+| 2093 | CONVERSOR DE CORRENTE CA/CC PARA BENS DE INFORMÁTICA | 0254/2015 | PORTARIA | 26/05/2015 | Diversificação |
 
 Inscrição SUFRAMA: 200388010
 
 Razão Social: CARBOQUIMICA DA AMAZONIA LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0704</p></td>      <td rowspan="1" colspan="1"><p>ESTRUTURA DE ALUMÍNIO PARA CONSTRUÇÃO CIVIL</p></td>      <td rowspan="1" colspan="1"><p>0157/2009</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>30/07/2009</p></td>      <td rowspan="1" colspan="1"><p>Atualização</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0704 | ESTRUTURA DE ALUMÍNIO PARA CONSTRUÇÃO CIVIL | 0157/2009 | RESOLUÇÃO | 30/07/2009 | Atualização |
 
 Inscrição SUFRAMA: 200165062
 
 Razão Social: DAFRA DA AMAZÔNIA INDUSTRIA E COMERCIO DE MOTOCICLETAS LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2000</p></td>      <td rowspan="1" colspan="1"><p>BICICLETA ELÉTRICA (CICLO-ELÉTRICO)</p></td>      <td rowspan="1" colspan="1"><p>0077/2012</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>09/05/2012</p></td>      <td rowspan="1" colspan="1"><p>Ampliação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0005</p></td>      <td rowspan="1" colspan="1"><p>CICLOMOTOR</p></td>      <td rowspan="1" colspan="1"><p>0316/2010</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>08/07/2010</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0001</p></td>      <td rowspan="1" colspan="1"><p>MOTOCICLETA ATÉ 100 CM3</p></td>      <td rowspan="1" colspan="1"><p>0138/2008</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>19/06/2008</p></td>      <td rowspan="1" colspan="1"><p>Ampliação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 2000 | BICICLETA ELÉTRICA (CICLO-ELÉTRICO) | 0077/2012 | RESOLUÇÃO | 09/05/2012 | Ampliação |
+| 0005 | CICLOMOTOR | 0316/2010 | PORTARIA | 08/07/2010 | Diversificação |
+| 0001 | MOTOCICLETA ATÉ 100 CM3 | 0138/2008 | RESOLUÇÃO | 19/06/2008 | Ampliação |
 
 Inscrição SUFRAMA: 200148940
 
 Razão Social: ELGIN INDUSTRIAL DA AMAZONIA LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0301</p></td>      <td rowspan="1" colspan="1"><p>CAIXA REGISTRADORA</p></td>      <td rowspan="1" colspan="1"><p>0068/1998</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>03/07/1998</p></td>      <td rowspan="1" colspan="1"><p>Transferência</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0301 | CAIXA REGISTRADORA | 0068/1998 | RESOLUÇÃO | 03/07/1998 | Transferência |
 
 Inscrição SUFRAMA: 200137948
 
 Razão Social: FLEXTRONICS DA AMAZÔNIA LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0108</p></td>      <td rowspan="1" colspan="1"><p>RECEPTOR DE SINAL DE TELEVISÃO VIA SATÉLITE</p></td>      <td rowspan="1" colspan="1"><p>0036/2016</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>26/01/2016</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0230</p></td>      <td rowspan="1" colspan="1"><p>TELEJOGO</p></td>      <td rowspan="1" colspan="1"><p>0084/2012</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>09/05/2012</p></td>      <td rowspan="1" colspan="1"><p>Ampliação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0108 | RECEPTOR DE SINAL DE TELEVISÃO VIA SATÉLITE | 0036/2016 | PORTARIA | 26/01/2016 | Diversificação |
+| 0230 | TELEJOGO | 0084/2012 | RESOLUÇÃO | 09/05/2012 | Ampliação |
 
 Inscrição SUFRAMA: 200162047
 
 Razão Social: INDUSTRIAL ORIENTE DE POLIMEROS LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0397</p></td>      <td rowspan="1" colspan="1"><p>ARTIGOS DIVERSOS DE MATÉRIAS PLÁSTICAS (EXCETO DE POLIESTIRENO EXPANSÍVEL)</p></td>      <td rowspan="1" colspan="1"><p>0063/2013</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>30/04/2013</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0397 | ARTIGOS DIVERSOS DE MATÉRIAS PLÁSTICAS (EXCETO DE POLIESTIRENO EXPANSÍVEL) | 0063/2013 | RESOLUÇÃO | 30/04/2013 | Diversificação |
 
 Inscrição SUFRAMA: 200105035
 
 Razão Social: NATUPLASTIC FABRICAÇÃO DE EMBALAGENS DE MATERIAL PLÁSTICO EIRELI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>0395</p></td>      <td rowspan="1" colspan="1"><p>ARTIGO DE MATÉRIA PLÁSTICA (EXCETO DE POLIESTIRENO EXPANSÍVEL) PARA TRANSPORTE OU EMBALAGEM</p></td>      <td rowspan="1" colspan="1"><p>0077/2017</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>13/03/2017</p></td>      <td rowspan="1" colspan="1"><p>Implantação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0674</p></td>      <td rowspan="1" colspan="1"><p>CHAPA, FOLHA, TIRA, FITA, PELÍCULA DE PLÁSTICO (EXCETO A DE POLIESTIRENO EXPANSÍVEL E A AUTO-ADESIVA)</p></td>      <td rowspan="1" colspan="1"><p>0077/2017</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>13/03/2017</p></td>      <td rowspan="1" colspan="1"><p>Implantação</p></td>     </tr>    </tbody>   </table>
+| 0395 | ARTIGO DE MATÉRIA PLÁSTICA (EXCETO DE POLIESTIRENO EXPANSÍVEL) PARA TRANSPORTE OU EMBALAGEM | 0077/2017 | PORTARIA | 13/03/2017 | Implantação |
+| --- | --- | --- | --- | --- | --- |
+| 0674 | CHAPA, FOLHA, TIRA, FITA, PELÍCULA DE PLÁSTICO (EXCETO A DE POLIESTIRENO EXPANSÍVEL E A AUTO-ADESIVA) | 0077/2017 | PORTARIA | 13/03/2017 | Implantação |
 
 Inscrição SUFRAMA: 200140191
 
 Razão Social: METALURGICA MARLIN SA INDUSTRIA COMERCIO IMPORTACAO E EXPORT
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0704</p></td>      <td rowspan="1" colspan="1"><p>ESTRUTURA DE ALUMÍNIO PARA CONSTRUÇÃO CIVIL</p></td>      <td rowspan="1" colspan="1"><p>0382/2002</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>17/12/2002</p></td>      <td rowspan="1" colspan="1"><p>Atualização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0425</p></td>      <td rowspan="1" colspan="1"><p>OBRAS DE FERRO AÇO (PEÇAS ESTAMPADAS E/OU FORJADAS E/OU SOLDADAS)</p></td>      <td rowspan="1" colspan="1"><p>0382/2002</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>17/12/2002</p></td>      <td rowspan="1" colspan="1"><p>Atualização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0877</p></td>      <td rowspan="1" colspan="1"><p>TUBO DE FERRO</p></td>      <td rowspan="1" colspan="1"><p>0382/2002</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>17/12/2002</p></td>      <td rowspan="1" colspan="1"><p>Atualização</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0704 | ESTRUTURA DE ALUMÍNIO PARA CONSTRUÇÃO CIVIL | 0382/2002 | RESOLUÇÃO | 17/12/2002 | Atualização |
+| 0425 | OBRAS DE FERRO AÇO (PEÇAS ESTAMPADAS E/OU FORJADAS E/OU SOLDADAS) | 0382/2002 | RESOLUÇÃO | 17/12/2002 | Atualização |
+| 0877 | TUBO DE FERRO | 0382/2002 | RESOLUÇÃO | 17/12/2002 | Atualização |
 
 Inscrição SUFRAMA: 200104640
 
 Razão Social: PROCOMP AMAZONIA INDUSTRIA ELETRONICA LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0310</p></td>      <td rowspan="1" colspan="1"><p>IMPRESSORA DE IMPACTO</p></td>      <td rowspan="1" colspan="1"><p>0295/2007</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>11/12/2007</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1890</p></td>      <td rowspan="1" colspan="1"><p>SUBCONJUNTO IMPRESSOR DO MECANISMO DE IMPRESSÃO POR SISTEMA TÉRMICO</p></td>      <td rowspan="1" colspan="1"><p>0031/2018</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>09/03/2018</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2077</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE DIGITAL DE PROCESSAMENTO MONTADA EM UM MESMO CORPO OU GABINETE DO TIPO SERVIDOR</p></td>      <td rowspan="1" colspan="1"><p>0058/2015</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>30/04/2015</p></td>      <td rowspan="1" colspan="1"><p>Ampliação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0310 | IMPRESSORA DE IMPACTO | 0295/2007 | RESOLUÇÃO | 11/12/2007 | Diversificação |
+| 1890 | SUBCONJUNTO IMPRESSOR DO MECANISMO DE IMPRESSÃO POR SISTEMA TÉRMICO | 0031/2018 | RESOLUÇÃO | 09/03/2018 | Diversificação |
+| 2077 | UNIDADE DIGITAL DE PROCESSAMENTO MONTADA EM UM MESMO CORPO OU GABINETE DO TIPO SERVIDOR | 0058/2015 | RESOLUÇÃO | 30/04/2015 | Ampliação |
 
 Inscrição SUFRAMA: 300173016
 
 Razão Social: S. B. DE FREITAS EIRELI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0429</p></td>      <td rowspan="1" colspan="1"><p>SORVETE</p></td>      <td rowspan="1" colspan="1"><p>0232/2011</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>20/07/2011</p></td>      <td rowspan="1" colspan="1"><p>Implantação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0968</p></td>      <td rowspan="1" colspan="1"><p>SORVETE SOLIDIFICADO (PICOLÉ)</p></td>      <td rowspan="1" colspan="1"><p>0232/2011</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>20/07/2011</p></td>      <td rowspan="1" colspan="1"><p>Implantação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0429 | SORVETE | 0232/2011 | PORTARIA | 20/07/2011 | Implantação |
+| 0968 | SORVETE SOLIDIFICADO (PICOLÉ) | 0232/2011 | PORTARIA | 20/07/2011 | Implantação |
 
 Inscrição SUFRAMA: 200134825
 
 Razão Social: SIEMENS ELETROELETRONICA LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0128</p></td>      <td rowspan="1" colspan="1"><p>DISJUNTOR</p></td>      <td rowspan="1" colspan="1"><p>0027/2006</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>17/03/2006</p></td>      <td rowspan="1" colspan="1"><p>Ampliação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0131</p></td>      <td rowspan="1" colspan="1"><p>CHAVE BOTOEIRA</p></td>      <td rowspan="1" colspan="1"><p>0206/2007</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>31/10/2007</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0396</p></td>      <td rowspan="1" colspan="1"><p>ARTIGO DE MATÉRIA PLÁSTICA PARA APETRECHAMENTO DA CONSTRUÇÃO CIVIL</p></td>      <td rowspan="1" colspan="1"><p>0219/2011</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>25/08/2011</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1454</p></td>      <td rowspan="1" colspan="1"><p>DISPOSITIVO DE PROTEÇÃO À CORRENTE DIFERENCIAL RESIDUAL - DR</p></td>      <td rowspan="1" colspan="1"><p>0027/2006</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>17/03/2006</p></td>      <td rowspan="1" colspan="1"><p>Ampliação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1455</p></td>      <td rowspan="1" colspan="1"><p>CONTATOR ELETROMAGNÉTICO TRIFÁSICO DE COMANDO A DISTÂNCIA</p></td>      <td rowspan="1" colspan="1"><p>0143/2003</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>10/10/2003</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1717</p></td>      <td rowspan="1" colspan="1"><p>FUSÍVEL DO TIPO NH</p></td>      <td rowspan="1" colspan="1"><p>0151/2006</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>03/08/2006</p></td>      <td rowspan="1" colspan="1"><p>Atualização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1718</p></td>      <td rowspan="1" colspan="1"><p>CHAVE SECCIONADORA SOB CARGA</p></td>      <td rowspan="1" colspan="1"><p>0027/2006</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>17/03/2006</p></td>      <td rowspan="1" colspan="1"><p>Ampliação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1752</p></td>      <td rowspan="1" colspan="1"><p>BOBINA DE CAMPO</p></td>      <td rowspan="1" colspan="1"><p>0051/2007</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>08/05/2007</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0128 | DISJUNTOR | 0027/2006 | RESOLUÇÃO | 17/03/2006 | Ampliação |
+| 0131 | CHAVE BOTOEIRA | 0206/2007 | RESOLUÇÃO | 31/10/2007 | Diversificação |
+| 0396 | ARTIGO DE MATÉRIA PLÁSTICA PARA APETRECHAMENTO DA CONSTRUÇÃO CIVIL | 0219/2011 | RESOLUÇÃO | 25/08/2011 | Diversificação |
+| 1454 | DISPOSITIVO DE PROTEÇÃO À CORRENTE DIFERENCIAL RESIDUAL - DR | 0027/2006 | RESOLUÇÃO | 17/03/2006 | Ampliação |
+| 1455 | CONTATOR ELETROMAGNÉTICO TRIFÁSICO DE COMANDO A DISTÂNCIA | 0143/2003 | PORTARIA | 10/10/2003 | Diversificação |
+| 1717 | FUSÍVEL DO TIPO NH | 0151/2006 | RESOLUÇÃO | 03/08/2006 | Atualização |
+| 1718 | CHAVE SECCIONADORA SOB CARGA | 0027/2006 | RESOLUÇÃO | 17/03/2006 | Ampliação |
+| 1752 | BOBINA DE CAMPO | 0051/2007 | RESOLUÇÃO | 08/05/2007 | Diversificação |
 
 Inscrição SUFRAMA: 200109898
 
 Razão Social: UNICOBA DA AMAZÔNIA SA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1712</p></td>      <td rowspan="1" colspan="1"><p>AUTORRÁDIO COM DVD PLAYER</p></td>      <td rowspan="1" colspan="1"><p>0468/2012</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>05/11/2012</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0100</p></td>      <td rowspan="1" colspan="1"><p>AUTORRÁDIO COM TOCA-DISCOS DIGITAL A LASER</p></td>      <td rowspan="1" colspan="1"><p>0023/2012</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>28/02/2012</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0780</p></td>      <td rowspan="1" colspan="1"><p>CÂMERA DE VÍDEO DE IMAGENS FIXAS</p></td>      <td rowspan="1" colspan="1"><p>0218/2012</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>18/10/2012</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1847</p></td>      <td rowspan="1" colspan="1"><p>CONVERSOR CA/CC PARA MÁQUINA AUTOMÁTICA DE PROCESSAMENTO DE DADOS DIGITAL, PORTÁTIL - "NOTEBOOK"</p></td>      <td rowspan="1" colspan="1"><p>0222/2014</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>02/07/2014</p></td>      <td rowspan="1" colspan="1"><p>Ampliação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1694</p></td>      <td rowspan="1" colspan="1"><p>CONVERSOR DE CORRENTE CONTÍNUA PARA UNIDADES DIGITAIS DE PROCESSAMENTO DE PEQUENO PORTE</p></td>      <td rowspan="1" colspan="1"><p>0219/2014</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>01/07/2014</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2086</p></td>      <td rowspan="1" colspan="1"><p>MÁQUINAS E TERMINAIS RECICLADORES/RECIRCULADORES AUTOMÁTICOS DE CÉDULAS BANCÁRIAS (TCR-TELLER CASH RECYCLER MECHINE)</p></td>      <td rowspan="1" colspan="1"><p>0111/2009</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>28/05/2009</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0115</p></td>      <td rowspan="1" colspan="1"><p>PLACA DE CIRCUITO IMPRESSO MONTADA (EXCETO DE USO EM INFORMÁTICA)</p></td>      <td rowspan="1" colspan="1"><p>0154/2013</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>17/10/2013</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0108</p></td>      <td rowspan="1" colspan="1"><p>RECEPTOR DE SINAL DE TELEVISÃO VIA SATÉLITE</p></td>      <td rowspan="1" colspan="1"><p>0175/2011</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>28/07/2011</p></td>      <td rowspan="1" colspan="1"><p>Ampliação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0931</p></td>      <td rowspan="1" colspan="1"><p>SUBCONJUNTO CHASSI MONTADO PARA APARELHO DE ÁUDIO OU VÍDEO</p></td>      <td rowspan="1" colspan="1"><p>0015/2014</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>13/01/2014</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0932</p></td>      <td rowspan="1" colspan="1"><p>SUBCONJUNTO PAINEL FRONTAL PARA APARELHO DE ÁUDIO OU VÍDEO</p></td>      <td rowspan="1" colspan="1"><p>0015/2014</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>13/01/2014</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1712 | AUTORRÁDIO COM DVD PLAYER | 0468/2012 | PORTARIA | 05/11/2012 | Diversificação |
+| 0100 | AUTORRÁDIO COM TOCA-DISCOS DIGITAL A LASER | 0023/2012 | RESOLUÇÃO | 28/02/2012 | Diversificação |
+| 0780 | CÂMERA DE VÍDEO DE IMAGENS FIXAS | 0218/2012 | RESOLUÇÃO | 18/10/2012 | Diversificação |
+| 1847 | CONVERSOR CA/CC PARA MÁQUINA AUTOMÁTICA DE PROCESSAMENTO DE DADOS DIGITAL, PORTÁTIL - "NOTEBOOK" | 0222/2014 | PORTARIA | 02/07/2014 | Ampliação |
+| 1694 | CONVERSOR DE CORRENTE CONTÍNUA PARA UNIDADES DIGITAIS DE PROCESSAMENTO DE PEQUENO PORTE | 0219/2014 | PORTARIA | 01/07/2014 | Diversificação |
+| 2086 | MÁQUINAS E TERMINAIS RECICLADORES/RECIRCULADORES AUTOMÁTICOS DE CÉDULAS BANCÁRIAS (TCR-TELLER CASH RECYCLER MECHINE) | 0111/2009 | RESOLUÇÃO | 28/05/2009 | Diversificação |
+| 0115 | PLACA DE CIRCUITO IMPRESSO MONTADA (EXCETO DE USO EM INFORMÁTICA) | 0154/2013 | RESOLUÇÃO | 17/10/2013 | Diversificação |
+| 0108 | RECEPTOR DE SINAL DE TELEVISÃO VIA SATÉLITE | 0175/2011 | RESOLUÇÃO | 28/07/2011 | Ampliação |
+| 0931 | SUBCONJUNTO CHASSI MONTADO PARA APARELHO DE ÁUDIO OU VÍDEO | 0015/2014 | PORTARIA | 13/01/2014 | Diversificação |
+| 0932 | SUBCONJUNTO PAINEL FRONTAL PARA APARELHO DE ÁUDIO OU VÍDEO | 0015/2014 | PORTARIA | 13/01/2014 | Diversificação |

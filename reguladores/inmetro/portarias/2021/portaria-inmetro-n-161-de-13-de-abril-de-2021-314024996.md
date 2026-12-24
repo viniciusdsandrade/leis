@@ -25,11 +25,57 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMET
 
 **Art. 2º** Serão observados os prazos e as hipóteses de aplicabilidade conforme tabela 1 a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 1</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ato público de liberação</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo máximo</p><p></p><p>(dias)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anuência para importação</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro de objetos</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro de declaração do fornecedor - Serviço</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aprovação de modelo de instrumento de medição</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>150</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autorização para fins de reparo e manutenção de instrumentos de medição regulamentados</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60</p><p></p></td>     </tr>    </tbody>   </table>
+Tabela 1
+
+Ato público de liberação
+
+Prazo máximo
+
+(dias)
+
+Anuência para importação
+
+30
+
+Registro de objetos
+
+55
+
+Registro de declaração do fornecedor - Serviço
+
+100
+
+Aprovação de modelo de instrumento de medição
+
+150
+
+Autorização para fins de reparo e manutenção de instrumentos de medição regulamentados
+
+60
 
 **Art. 3º** Não são considerados atos públicos de liberação, no conceito do Decreto nº 10.178, de 18 de dezembro de 2019 e, portanto, isentas de seus efeitos, as atividades listadas na Tabela 2, a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tabela 2</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atos</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acreditação</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calibração de Instrumento de Medição</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desenvolvimento, Preparação e Certificação de Materiais de Referência</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ensaio de Produto</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Organização de Ensaio de Proficiência e Comparações Interlaboratoriais</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Verificação Inicial de Instrumento de Medição</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Verificação Subsequente de Instrumento de Medição</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autorização para Declaração de Conformidade em Substituição à Verificação Inicial pelo Fabricante</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autorização para Declaração de Conformidade em Substituição à Verificação Inicial pelo Importador ou Reparador</p><p></p></td>     </tr>    </tbody>   </table>
+Tabela 2
+
+Atos
+
+Acreditação
+
+Calibração de Instrumento de Medição
+
+Desenvolvimento, Preparação e Certificação de Materiais de Referência
+
+Ensaio de Produto
+
+Organização de Ensaio de Proficiência e Comparações Interlaboratoriais
+
+Verificação Inicial de Instrumento de Medição
+
+Verificação Subsequente de Instrumento de Medição
+
+Autorização para Declaração de Conformidade em Substituição à Verificação Inicial pelo Fabricante
+
+Autorização para Declaração de Conformidade em Substituição à Verificação Inicial pelo Importador ou Reparador
 
 **Art. 3º** Ficam revogadas, na data de vigência desta Portaria:
 

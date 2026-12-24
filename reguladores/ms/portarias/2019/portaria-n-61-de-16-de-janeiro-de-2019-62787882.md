@@ -33,7 +33,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica desabilitado, como Unidade de Assistência de Alta Complexidade ao Paciente Portador de Obesidade Grave - código 02.02 - o Hospital Pio X - São José dos Campos(SP).
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>60.194.990/0006-82</p></td><td><p>0009601</p></td><td><p>Hospital Pio XII /Instituto das pequenas missionarias de Maria Imaculada/ São José dos Campos/SP</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 60.194.990/0006-82 | 0009601 | Hospital Pio XII /Instituto das pequenas missionarias de Maria Imaculada/ São José dos Campos/SP |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

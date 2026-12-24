@@ -23,7 +23,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a renovação de 01 (uma) bolsa concedida por Encomenda, em consonância com os critérios na Portaria Inmetro nº 244, de 01 de junho de 2021, publicada no DOU de 14/06/2012, seção 01, página nº 17, por um período de 12 (doze) meses, a contar de 01/07/2022, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Unidade Responsável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tássia Camila de Oliveira Carvalho</p></td>      <td rowspan="1" colspan="1"><p>DCT - 3A 100%</p></td>      <td rowspan="1" colspan="1"><p>Caint</p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa | Unidade Responsável |
+| --- | --- | --- |
+| Tássia Camila de Oliveira Carvalho | DCT - 3A 100% | Caint |
 
 **Art. 2º** Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União.
 

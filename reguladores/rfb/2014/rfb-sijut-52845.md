@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52845/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52845/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52845"
-sha256_texto: "df4265bb2a2c6ee25a82fc0550e1ec08918c74e671a25667dc7124da0f74de96"
+sha256_texto: "7d0290c5fcd4cb0c0d530b4ae472a5c3672414767c6a66d2792e12eefbc91e02"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 292, de 26 de maio de 2014
@@ -25,7 +25,14 @@ A DELEGACIA ADJUNTA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRI
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  					<col>  					<col>  					<col>  					<tr>  						<td>  							<p>CNPJ</p>  						</td>  						<td>  							<p>NOME  							EMPRESARIAL</p>  						</td>  						<td>  							<p>PROCESSO</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>00.416.109/0001-04</p>  						</td>  						<td>  							<p>SOLIMEX  							TRADING COMPANY S/A.</p>  						</td>  						<td>  							<p>16152-720107/2014-88</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>01.623.402/0001-05</p>  						</td>  						<td>  							<p>BRAZILIAN  							BEEF ALIMENTOS LTDA - EPP</p>  						</td>  						<td>  							<p>16152-720108/2014-22</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>43.952.654/0001-28</p>  						</td>  						<td>  							<p>VISTAVERDE  							S/A EMPREENDIMENTOS IMOBILIARIOS</p>  						</td>  						<td>  							<p>16152-720109/2014-77</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>62.561.907/0001-87</p>  						</td>  						<td>  							<p>INTAUTO  							COCUROCI PRESTACAO DE SERVICOS DE INSTALACAO DE EQ</p>  						</td>  						<td>  							<p>16152-720111/2014-46</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>61.285.912/0001-41</p>  						</td>  						<td>  							<p>URKO  							INDUSTRIA E COMERCIO DE ARMAS LTDA - ME</p>  						</td>  						<td>  							<p>16152-720112/2014-91</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>62.016.316/0001-29</p>  						</td>  						<td>  							<p>JANGADA  							ARTEFATOS DE BORRACHA LTDA - ME</p>  						</td>  						<td>  							<p>16152-720114/2014-80</p>  						</td>  					</tr>  				</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 00.416.109/0001-04 | SOLIMEX TRADING COMPANY S/A. | 16152-720107/2014-88 |
+| 01.623.402/0001-05 | BRAZILIAN BEEF ALIMENTOS LTDA - EPP | 16152-720108/2014-22 |
+| 43.952.654/0001-28 | VISTAVERDE S/A EMPREENDIMENTOS IMOBILIARIOS | 16152-720109/2014-77 |
+| 62.561.907/0001-87 | INTAUTO COCUROCI PRESTACAO DE SERVICOS DE INSTALACAO DE EQ | 16152-720111/2014-46 |
+| 61.285.912/0001-41 | URKO INDUSTRIA E COMERCIO DE ARMAS LTDA - ME | 16152-720112/2014-91 |
+| 62.016.316/0001-29 | JANGADA ARTEFATOS DE BORRACHA LTDA - ME | 16152-720114/2014-80 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

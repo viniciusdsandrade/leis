@@ -25,7 +25,16 @@ O MINISTRO DE ESTADO DO TURISMO, no uso das atribuições que lhe confere o art.
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período</p></td>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Responsável (eis)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01/12/2021 a</p><p>01/02/2022</p></td>      <td rowspan="1" colspan="1"><p>Sensibilização e mobilização dos gestores municipais, regionais e estaduais.</p></td>      <td rowspan="1" colspan="1"><p>Ministério do Turismo; e</p><p>Órgãos Oficiais de Turismo dos Municípios, dos Estados e do Distrital Federal.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02/02/2022</p></td>      <td rowspan="1" colspan="1"><p>Abertura do Sistema de Informações do Mapa do Turismo Brasileiro - SISMapa para atualização dos cadastros já existentes e inserção de novos cadastros.</p></td>      <td rowspan="1" colspan="1"><p>Ministério do Turismo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 23/03/2022</p></td>      <td rowspan="1" colspan="1"><p>Revisão e homologação dos cadastros concluídos.</p></td>      <td rowspan="1" colspan="1"><p>Órgãos Oficiais de Turismo dos Estados e do Distrito Federal.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24/03/2022 a 27/03/2022</p></td>      <td rowspan="1" colspan="1"><p>Aprovação dos cadastros de municípios e regiões turísticas homologadas pelos Órgãos Oficiais de Turismo dos Estados e do Distrital Federal e atualização no Mapa do Turismo Brasileiro.</p></td>      <td rowspan="1" colspan="1"><p>Ministério do Turismo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28/03/2022</p></td>      <td rowspan="1" colspan="1"><p>Divulgação do novo Mapa do Turismo Brasileiro, disponível em www.mapa.turismo.gov.br.</p></td>      <td rowspan="1" colspan="1"><p>Ministério do Turismo</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td colspan="2"></td></tr>
+<tr><td>Período</td><td>Atividade</td><td>Responsável (eis)</td></tr>
+<tr><td>01/12/2021 a<br>01/02/2022</td><td>Sensibilização e mobilização dos gestores municipais, regionais e estaduais.</td><td>Ministério do Turismo; e<br>Órgãos Oficiais de Turismo dos Municípios, dos Estados e do Distrital Federal.</td></tr>
+<tr><td>02/02/2022</td><td>Abertura do Sistema de Informações do Mapa do Turismo Brasileiro - SISMapa para atualização dos cadastros já existentes e inserção de novos cadastros.</td><td>Ministério do Turismo</td></tr>
+<tr><td>Até 23/03/2022</td><td>Revisão e homologação dos cadastros concluídos.</td><td>Órgãos Oficiais de Turismo dos Estados e do Distrito Federal.</td></tr>
+<tr><td>24/03/2022 a 27/03/2022</td><td>Aprovação dos cadastros de municípios e regiões turísticas homologadas pelos Órgãos Oficiais de Turismo dos Estados e do Distrital Federal e atualização no Mapa do Turismo Brasileiro.</td><td>Ministério do Turismo</td></tr>
+<tr><td>28/03/2022</td><td>Divulgação do novo Mapa do Turismo Brasileiro, disponível em www.mapa.turismo.gov.br.</td><td>Ministério do Turismo</td></tr>
+</table>
 
 (NR)"
 

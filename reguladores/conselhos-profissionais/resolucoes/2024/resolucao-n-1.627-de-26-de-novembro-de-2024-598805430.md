@@ -25,111 +25,192 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV -, no uso da atribuição que
 
 I - CRMV-AC:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.142.910,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.127.710,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>188.800,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>204.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.331.710,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.331.710,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 1.142.910,00 | Despesa Corrente | 1.127.710,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 188.800,00 | Despesa de Capital | 204.000,00 |
+| TOTAL | 1.331.710,00 | TOTAL | 1.331.710,00 |
 
 II - CRMV-AL:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.680.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.639.070,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>40.930,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.680.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.680.000,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 1.680.000,00 | Despesa Corrente | 1.639.070,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 0,00 | Despesa de Capital | 40.930,00 |
+| TOTAL | 1.680.000,00 | TOTAL | 1.680.000,00 |
 
 III - CRMV-AM:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.671.316,88</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.425.413,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>2.062.293,15</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>2.308.196,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.733.610,03</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.733.610,03</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 2.671.316,88 | Despesa Corrente | 2.425.413,93 |
+| --- | --- | --- | --- |
+| Receita de Capital | 2.062.293,15 | Despesa de Capital | 2.308.196,10 |
+| TOTAL | 4.733.610,03 | TOTAL | 4.733.610,03 |
 
 IV - CRMV-AP:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>998.551,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>998.551,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>2.080.004,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>2.080.004,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3.078.555,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3.078.555,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 998.551,00 | Despesa Corrente | 998.551,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 2.080.004,00 | Despesa de Capital | 2.080.004,00 |
+| TOTAL | 3.078.555,00 | TOTAL | 3.078.555,00 |
 
 V - CRMV-BA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>10.153.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>10.153.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>244.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>244.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>10.397.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>10.397.000,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 10.153.000,00 | Despesa Corrente | 10.153.000,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 244.000,00 | Despesa de Capital | 244.000,00 |
+| TOTAL | 10.397.000,00 | TOTAL | 10.397.000,00 |
 
 VI - CRMV-CE:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>5.148.271,75</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>5.148.271,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>6.540.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>6.540.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>11.688.271,75</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>11.688.271,75</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 5.148.271,75 | Despesa Corrente | 5.148.271,75 |
+| --- | --- | --- | --- |
+| Receita de Capital | 6.540.000,00 | Despesa de Capital | 6.540.000,00 |
+| TOTAL | 11.688.271,75 | TOTAL | 11.688.271,75 |
 
 VII - CRMV-DF:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>5.466.269,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>5.466.269,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>10.015.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>10.015.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>15.481.269,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>15.481.269,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 5.466.269,00 | Despesa Corrente | 5.466.269,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 10.015.000,00 | Despesa de Capital | 10.015.000,00 |
+| TOTAL | 15.481.269,00 | TOTAL | 15.481.269,00 |
 
 VIII - CRMV-ES:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>5.052.705,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>4.020.760,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>3.150.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>4.181.945,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>8.202.705,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>8.202.705,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 5.052.705,00 | Despesa Corrente | 4.020.760,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 3.150.000,00 | Despesa de Capital | 4.181.945,00 |
+| TOTAL | 8.202.705,00 | TOTAL | 8.202.705,00 |
 
 IX - CRMV-GO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>11.629.251,98</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>12.447.011,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>926.459,97</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>108.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>12.555.711,95</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>12.555.711,95</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 11.629.251,98 | Despesa Corrente | 12.447.011,95 |
+| --- | --- | --- | --- |
+| Receita de Capital | 926.459,97 | Despesa de Capital | 108.700,00 |
+| TOTAL | 12.555.711,95 | TOTAL | 12.555.711,95 |
 
 X - CRMV-MA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.620.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.454.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>166.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.620.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.620.000,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 2.620.000,00 | Despesa Corrente | 2.454.000,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 0,00 | Despesa de Capital | 166.000,00 |
+| TOTAL | 2.620.000,00 | TOTAL | 2.620.000,00 |
 
 XI - CRMV-MG:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>29.405.624,84</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>29.405.624,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>11.071.759,51</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>11.071.759,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>40.477.384,35</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>40.477.384,35</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 29.405.624,84 | Despesa Corrente | 29.405.624,84 |
+| --- | --- | --- | --- |
+| Receita de Capital | 11.071.759,51 | Despesa de Capital | 11.071.759,51 |
+| TOTAL | 40.477.384,35 | TOTAL | 40.477.384,35 |
 
 XII- CRMV-MS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>15.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>12.831.077,21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.293.500,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>3.462.422,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>16.293.500,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>16.293.500,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 15.000.000,00 | Despesa Corrente | 12.831.077,21 |
+| --- | --- | --- | --- |
+| Receita de Capital | 1.293.500,00 | Despesa de Capital | 3.462.422,79 |
+| TOTAL | 16.293.500,00 | TOTAL | 16.293.500,00 |
 
 XIII - CRMV-MT:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>8.250.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>8.250.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>2.500.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>2.500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>10.750.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>10.750.000,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 8.250.000,00 | Despesa Corrente | 8.250.000,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 2.500.000,00 | Despesa de Capital | 2.500.000,00 |
+| TOTAL | 10.750.000,00 | TOTAL | 10.750.000,00 |
 
 XIV - CRMV-PA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>5.131.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>5.131.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>5.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>5.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>10.131.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>10.131.000,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 5.131.000,00 | Despesa Corrente | 5.131.000,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 5.000.000,00 | Despesa de Capital | 5.000.000,00 |
+| TOTAL | 10.131.000,00 | TOTAL | 10.131.000,00 |
 
 XV - CRMV-PB:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.820.914,94</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.820.914,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3.220.914,94</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3.220.914,94</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 2.820.914,94 | Despesa Corrente | 2.820.914,94 |
+| --- | --- | --- | --- |
+| Receita de Capital | 400.000,00 | Despesa de Capital | 400.000,00 |
+| TOTAL | 3.220.914,94 | TOTAL | 3.220.914,94 |
 
 XVI- CRMV-PE:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>5.645.778,05</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>6.168.756,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>4.055.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>3.532.022,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>9.700.778,05</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>9.700.778,05</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 5.645.778,05 | Despesa Corrente | 6.168.756,05 |
+| --- | --- | --- | --- |
+| Receita de Capital | 4.055.000,00 | Despesa de Capital | 3.532.022,00 |
+| TOTAL | 9.700.778,05 | TOTAL | 9.700.778,05 |
 
 XVII - CRMV-PI:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.750.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.898.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>3.750.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>3.601.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>6.500.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>6.500.000,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 2.750.000,00 | Despesa Corrente | 2.898.500,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 3.750.000,00 | Despesa de Capital | 3.601.500,00 |
+| TOTAL | 6.500.000,00 | TOTAL | 6.500.000,00 |
 
 XVIII - CRMV-PR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>21.355.400,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>21.355.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>11.072.450,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>11.072.450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>32.427.850,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>32.427.850,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 21.355.400,00 | Despesa Corrente | 21.355.400,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 11.072.450,00 | Despesa de Capital | 11.072.450,00 |
+| TOTAL | 32.427.850,00 | TOTAL | 32.427.850,00 |
 
 XIX - CRMV-RJ:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>17.304.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>17.304.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>2.843.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>2.843.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>20.147.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>20.147.000,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 17.304.000,00 | Despesa Corrente | 17.304.000,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 2.843.000,00 | Despesa de Capital | 2.843.000,00 |
+| TOTAL | 20.147.000,00 | TOTAL | 20.147.000,00 |
 
 XX - CRMV-RN:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.990.200,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.990.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.653.326,68</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.653.326,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.643.526,68</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.643.526,68</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 2.990.200,00 | Despesa Corrente | 2.990.200,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 1.653.326,68 | Despesa de Capital | 1.653.326,68 |
+| TOTAL | 4.643.526,68 | TOTAL | 4.643.526,68 |
 
 XXI - CRMV-RO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>4.217.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>4.249.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>5.863.200,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>5.831.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>10.080.200,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>10.080.200,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 4.217.000,00 | Despesa Corrente | 4.249.100,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 5.863.200,00 | Despesa de Capital | 5.831.100,00 |
+| TOTAL | 10.080.200,00 | TOTAL | 10.080.200,00 |
 
 XXII - CRMV-RR:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.498.535,26</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.478.535,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>20.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.498.535,26</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.498.535,26</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 2.498.535,26 | Despesa Corrente | 2.478.535,26 |
+| --- | --- | --- | --- |
+| Receita de Capital | 0,00 | Despesa de Capital | 20.000,00 |
+| TOTAL | 2.498.535,26 | TOTAL | 2.498.535,26 |
 
 XXIII - CRMV-RS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>23.030.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>23.030.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>5.280.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>5.280.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>28.310.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>28.310.000,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 23.030.000,00 | Despesa Corrente | 23.030.000,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 5.280.000,00 | Despesa de Capital | 5.280.000,00 |
+| TOTAL | 28.310.000,00 | TOTAL | 28.310.000,00 |
 
 XXIV - CRMV-SC:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>14.001.267,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>13.315.243,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>4.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>4.686.024,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>18.001.267,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>18.001.267,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 14.001.267,00 | Despesa Corrente | 13.315.243,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 4.000.000,00 | Despesa de Capital | 4.686.024,00 |
+| TOTAL | 18.001.267,00 | TOTAL | 18.001.267,00 |
 
 XXV - CRMV-SE:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.835.721,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.800.716,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>35.005,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.835.721,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.835.721,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 1.835.721,00 | Despesa Corrente | 1.800.716,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 0,00 | Despesa de Capital | 35.005,00 |
+| TOTAL | 1.835.721,00 | TOTAL | 1.835.721,00 |
 
 XXVI - CRMV-SP:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>69.292.376,19</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>67.644.015,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.530.639,75</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>3.179.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>70.823.015,94</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>70.823.015,94</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 69.292.376,19 | Despesa Corrente | 67.644.015,94 |
+| --- | --- | --- | --- |
+| Receita de Capital | 1.530.639,75 | Despesa de Capital | 3.179.000,00 |
+| TOTAL | 70.823.015,94 | TOTAL | 70.823.015,94 |
 
 XXVII - CRMV-TO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>3.141.117,25</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>3.141.117,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>871.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>871.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.012.117,25</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.012.117,25</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 3.141.117,25 | Despesa Corrente | 3.141.117,25 |
+| --- | --- | --- | --- |
+| Receita de Capital | 871.000,00 | Despesa de Capital | 871.000,00 |
+| TOTAL | 4.012.117,25 | TOTAL | 4.012.117,25 |
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU.
 

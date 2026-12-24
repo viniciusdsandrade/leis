@@ -29,4 +29,6 @@ MAYRA ISABEL CORREIA PINHEIRO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.435054/2017-70</p></td><td><p>Helio Sales de Amorim</p></td><td><p>1400286</p></td><td><p>RR</p></td><td><p>Rorainópolis/RR</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.435054/2017-70 | Helio Sales de Amorim | 1400286 | RR | Rorainópolis/RR |

@@ -23,11 +23,18 @@ O Presidente do Conselho Regional de Contabilidade do Ceará, no uso de suas atr
 
 **Art. 1º** - Abrir crédito adicional especial com recursos provenientes da anulação/suplementação ao Orçamento do Conselho Regional de Contabilidade do Ceará para o exercício financeiro de 2020 no valor de R$ 11.000,00 (onze mil reais) conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.006</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE TRANSPORTE</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.05.01.002</p></td>      <td rowspan="1" colspan="1"><p>SOFTWARE</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>11.000,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.02.01.006 | SERVIÇOS DE TRANSPORTE | 1.000,00 |
+| 6.3.2.1.05.01.002 | SOFTWARE | 10.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 11.000,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito especial serão provenientes da anulação da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC.DEBENS MÓVEIS, MAQ E EQUIP.</p></td>      <td rowspan="1" colspan="1"><p>11.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>11.000,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | ANULAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.02.01.026 | LOC.DEBENS MÓVEIS, MAQ E EQUIP. | 11.000,00 |
+|  | TOTAL ANULAÇÃO | 11.000,00 |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua assinatura.
 

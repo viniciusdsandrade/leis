@@ -27,7 +27,26 @@ Considerando a avaliação da Secretaria de Ciência, Tecnologia, Inovação e I
 
 **Art.1º** Fica incluído na Tabela de Procedimentos do SUS, no Grupo 06-Medicamentos, Subgrupo 04- Componente Especializado da Assistência Farmacêutica, na Forma de Organização 54 - Outros medicamentos do Sistema Nervoso o medicamento conforme se segue:
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.54.006-0 TAFAMIDIS 20 MG CÁPSULA</p></td></tr><tr><td><p>Origem:</p></td><td></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>06 - APAC (Proc. Principal)</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>01 - Ambulatorial</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>31</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>18 Ano(s)</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Ano(s)</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>0,00</p></td></tr><tr><td><p>CID:</p></td><td><p>E85.1</p></td></tr><tr><td><p>CBO:</p></td><td></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.54.006-0 TAFAMIDIS 20 MG CÁPSULA |
+| --- | --- |
+| Origem: |  |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Modalidade: | 01 - Ambulatorial |
+| Complexidade: | AC - Alta Complexidade |
+| Tipo de Financiamento: | 02- Assistência Farmacêutica |
+| Quantidade Máxima: | 31 |
+| Sexo: | Ambos |
+| Idade Mínima | 18 Ano(s) |
+| Idade Máxima | 130 Ano(s) |
+| Valor Ambulatorial SA: | 0,00 |
+| Valor Ambulatorial Total: | 0,00 |
+| Valor Hospitalar SP: | 0,00 |
+| Valor Hospitalar SH: | 0,00 |
+| Valor Hospitalar Total: | 0,00 |
+| CID: | E85.1 |
+| CBO: |  |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

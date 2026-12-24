@@ -33,7 +33,15 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado o número de leitos da Unidade de Terapia Intensiva (UTI), do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>GO</p></td></tr><tr><td><p>MUNICÍPIO</p></td><td><p>RIO VERDE</p></td></tr><tr><td><p>ESTABELECIMENTO</p></td><td><p>HOSPITAL PRESBITERIANO DR. GORDON</p></td></tr><tr><td><p>GESTÃO</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>CNES</p></td><td><p>2340704</p></td></tr><tr><td><p>TOTAL DE LEITOS HABILITADOS SUS E CÓDIGO DE HABILITAÇÃO</p></td><td><p>09 LEITOS UTI ADULTO - CÓD. 26.01</p></td></tr><tr><td><p>Nº DE LEITO SUS A DESABILITAR E CÓDIGO DE HABILITAÇÃO</p></td><td><p>06 LEITOS UTI ADULTO - CÓD. 26.01</p></td></tr><tr><td><p>TOTAL LEITOS DE UTI HABILITADOS SUS REMANESCENTES</p></td><td><p>03 LEITOS ADULTO - CÓD. 26.01</p></td></tr></table>
+| UF | GO |
+| --- | --- |
+| MUNICÍPIO | RIO VERDE |
+| ESTABELECIMENTO | HOSPITAL PRESBITERIANO DR. GORDON |
+| GESTÃO | MUNICIPAL |
+| CNES | 2340704 |
+| TOTAL DE LEITOS HABILITADOS SUS E CÓDIGO DE HABILITAÇÃO | 09 LEITOS UTI ADULTO - CÓD. 26.01 |
+| Nº DE LEITO SUS A DESABILITAR E CÓDIGO DE HABILITAÇÃO | 06 LEITOS UTI ADULTO - CÓD. 26.01 |
+| TOTAL LEITOS DE UTI HABILITADOS SUS REMANESCENTES | 03 LEITOS ADULTO - CÓD. 26.01 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

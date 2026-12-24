@@ -29,4 +29,6 @@ ERNO HARZHEIN
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.057988/2017-66</p></td><td><p>ITAMAR DA SILVA RIOS</p></td><td><p>2901901</p></td><td><p>BA</p></td><td><p>ITABERADA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.057988/2017-66 | ITAMAR DA SILVA RIOS | 2901901 | BA | ITABERADA |

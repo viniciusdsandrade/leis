@@ -23,11 +23,18 @@ O Presidente do Conselho Regional de Contabilidade do Ceará, no uso de suas atr
 
 **Art. 1º** - Abrir crédito adicional suplementar no valor de R$ 113.900,00 (cento e treze mil e novecentos reais) conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>SUPLEMENTAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.004</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE INSTRUTORES</p></td>      <td rowspan="1" colspan="1"><p>90.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>INSS S/SERVIÇOS PRESTADOS</p></td>      <td rowspan="1" colspan="1"><p>23.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>113.900,00</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | **DESCRIÇÃO** | **SUPLEMENTAÇÃO** |
+| --- | --- | --- |
+| 6.3.1.3.02.01.004 | SERVIÇOS DE INSTRUTORES | 90.100,00 |
+| 6.3.1.6.01.01.001 | INSS S/SERVIÇOS PRESTADOS | 23.800,00 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 113.900,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é com fonte de recursos proveniente do superávit financeiro de exercícios anteriores:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>113.900,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>113.900,00</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.2.3.1.01.01.001 | SUPERÁVIT FINANCEIRO | 113.900,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 113.900,00 |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua assinatura.
 

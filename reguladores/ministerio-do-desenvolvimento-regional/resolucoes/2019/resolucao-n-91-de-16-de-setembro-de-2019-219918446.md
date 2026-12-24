@@ -113,7 +113,11 @@ Subtítulo I - Condições de Financiamento
 
 a) investimento: sobre o valor total dos itens financiáveis serão aplicados os percentuais a seguir indicados:
 
-<table><tr></tr><tr><td><p>Regiões Porte</p></td><td><p>Faixa de Fronteira, RIDE e Microrregiões de Média Renda e Baixo Dinamismo (Anexos II a IV)</p></td><td><p>Demais Municípios e DF (Anexos II a IV)</p></td></tr><tr><td></td><td><p>Até</p></td><td><p>Média Renda e Médio e Alto Dinamismo Até</p></td><td><p>Alta Renda Até</p></td></tr><tr><td><p>Médio</p></td><td><p>90%</p></td><td><p>80%</p></td><td><p>70%</p></td></tr><tr><td><p>Grande</p></td><td><p>80%</p></td><td><p>70%</p></td><td><p>60%</p></td></tr></table>
+| Regiões Porte | Faixa de Fronteira, RIDE e Microrregiões de Média Renda e Baixo Dinamismo (Anexos II a IV) | Demais Municípios e DF (Anexos II a IV) |  |
+| --- | --- | --- | --- |
+|  | Até | Média Renda e Médio e Alto Dinamismo Até | Alta Renda Até |
+| Médio | 90% | 80% | 70% |
+| Grande | 80% | 70% | 60% |
 
 e) alterar a alínea "a" do item 3. Limite Financiável do Subtítulo I - Condições de Financiamento do Título VI - Programa de FCO Rural:
 
@@ -131,7 +135,13 @@ Subtítulo I - Condições de Financiamento
 
 investimento fixo e semifixo: sobre o valor total do empreendimento financiável serão aplicados os percentuais a seguir indicados:
 
-<table><tr></tr><tr><td><p>Regiões Porte</p></td><td><p>Faixa de Fronteira, RIDE e Microrregiões de Média Renda e Baixo Dinamismo (Anexos II a IV)</p></td><td><p>Demais Municípios e DF (Anexos II a IV)</p></td></tr><tr><td></td><td><p>Até</p></td><td><p>Média Renda e Médio e Alto Dinamismo Até</p></td><td><p>Alta Renda Até</p></td></tr><tr><td><p>Mini/Pequeno</p></td><td><p>100%</p></td><td><p>100%</p></td><td><p>100%</p></td></tr><tr><td><p>Pequeno-Médio</p></td><td><p>100%</p></td><td><p>95%</p></td><td><p>90%</p></td></tr><tr><td><p>Médio</p></td><td><p>90%</p></td><td><p>80%</p></td><td><p>70%</p></td></tr><tr><td><p>Grande</p></td><td><p>80%</p></td><td><p>70%</p></td><td><p>60%</p></td></tr></table>
+| Regiões Porte | Faixa de Fronteira, RIDE e Microrregiões de Média Renda e Baixo Dinamismo (Anexos II a IV) | Demais Municípios e DF (Anexos II a IV) |  |
+| --- | --- | --- | --- |
+|  | Até | Média Renda e Médio e Alto Dinamismo Até | Alta Renda Até |
+| Mini/Pequeno | 100% | 100% | 100% |
+| Pequeno-Médio | 100% | 95% | 90% |
+| Médio | 90% | 80% | 70% |
+| Grande | 80% | 70% | 60% |
 
 f) alterar a redação do inciso V da alínea "a" do item 2. Itens financiáveis da Modalidade 1 - Conservação da Natureza do Capítulo 2 - FCO Verde do Subtítulo II - Linhas de Financiamento do Título VI - Programa de FCO Rural:
 

@@ -25,7 +25,12 @@ Altera o Anexo Único do Ato Cotepe ICMS nº 10 de 23/04/2008, que relaciona as 
 
 **Art. 1º** Fica acrescido dos itens 102 a 105, com a seguinte redação, o Anexo Único do Ato COTEPE ICMS nº 10/2008 :
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      CNPJ DA MATRIZ     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      102     </p>    </td>    <td>     <p>      ENCANTO TELECOM.     </p>    </td>    <td>     <p>      11.400.830/0001-22     </p>    </td>    <td>     <p>      São Paulo – SP     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)       </p><p></p>               </td>   </tr><tr><td>     <p>      103     </p>    </td>    <td>     <p>      DIGIVOX SOLUÇÕES DE COMUNICAÇÃO LTDA.     </p>    </td>    <td>     <p>      06.126.611/0001-67     </p>    </td>    <td>     <p>      João Pessoa – PB     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC Local, LDN e LDI)       </p><p></p>               </td>   </tr><tr><td>     <p>      104     </p>    </td>    <td>     <p>      TPA iNFORMÁTICA LTDA.     </p>    </td>    <td>     <p>      02.255.187/0001-08     </p>    </td>    <td>     <p>      Timbó – SC     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)       </p><p></p>               </td>   </tr><tr><td>     <p>             105       </p><p></p>               </td>    <td>     <p>      ELIG SERVIÇOS DE TELECOMUNICAÇÕES LTDA.     </p>    </td>    <td>     <p>      10.916.008/0001-56     </p>    </td>    <td>     <p>      Primavera do Leste – MT     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)       </p><p></p>               </td>   </tr></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | Área de Atuação |
+| --- | --- | --- | --- | --- |
+| 102 | ENCANTO TELECOM. | 11.400.830/0001-22 | São Paulo – SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 103 | DIGIVOX SOLUÇÕES DE COMUNICAÇÃO LTDA. | 06.126.611/0001-67 | João Pessoa – PB | Todo o território nacional (STFC Local, LDN e LDI) |
+| 104 | TPA iNFORMÁTICA LTDA. | 02.255.187/0001-08 | Timbó – SC | Todo o território nacional (STFC Local, LDN, LDI) |
+| 105 | ELIG SERVIÇOS DE TELECOMUNICAÇÕES LTDA. | 10.916.008/0001-56 | Primavera do Leste – MT | Todo o território nacional (STFC Local, LDN, LDI) |
 
 **Art. 2º** Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

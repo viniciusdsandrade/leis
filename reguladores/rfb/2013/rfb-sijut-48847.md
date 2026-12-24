@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48847/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48847/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48847"
-sha256_texto: "4cba1e99fe9930408f8e74ca005a383f9bf398a0dd5966f3cd0de6f3c9f37917"
+sha256_texto: "3400fab6d8d93345202fee3e6bc32bc2458b9cc51318bc64981c84342d227502"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STM nº 41, de 19 de dezembro de 2013
@@ -33,4 +33,12 @@ ARAQUEM FERREIRA BRUM
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>01.434.256/0001-70</p>    </td>    <td>    <p>DALLA VALLE MERLOT (VINHO FINO)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>01.434.256/0001-70</p>    </td>    <td>    <p>DALLA VALLE MERLOT (VINHO FINO)</p>    </td>    <td>    <p>Acima de 2000ml</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>11.251.278/0001-58</p>    </td>    <td>    <p>VINHO SPOLETO FINO TINTO SECO CABERNET SAUVIGNON    MERLOT (VINHO FINO)</p>    </td>    <td>    <p>De 181ml até 375ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>11.251.278/0001-58</p>    </td>    <td>    <p>VINHO SPOLETO FINO BRANCO SECO PINOT GRIGIO RIESLING    (VINHO FINO)</p>    </td>    <td>    <p>De 181ml até 375ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>11.251.278/0001-58</p>    </td>    <td>    <p>VINHO SPOLETO TINTO FRISANTE DEMI SEC (VINHO FINO)</p>    </td>    <td>    <p>De 181ml até 375ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>11.251.278/0001-58</p>    </td>    <td>    <p>VINHO SPOLETO FINO TINTO SECO CABERNET SAUVIGNON    MERLOT (VINHO FINO)</p>    </td>    <td>    <p>De 181ml até 375ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>89.371.694/0001-87</p>    </td>    <td>    <p>SANTA FLORA (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Q</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 01.434.256/0001-70 | DALLA VALLE MERLOT (VINHO FINO) | De 671ml até 1000ml | 2204.21.00 | J |
+| 01.434.256/0001-70 | DALLA VALLE MERLOT (VINHO FINO) | Acima de 2000ml | 2204.29.00 | H |
+| 11.251.278/0001-58 | VINHO SPOLETO FINO TINTO SECO CABERNET SAUVIGNON MERLOT (VINHO FINO) | De 181ml até 375ml | 2204.21.00 | F |
+| 11.251.278/0001-58 | VINHO SPOLETO FINO BRANCO SECO PINOT GRIGIO RIESLING (VINHO FINO) | De 181ml até 375ml | 2204.21.00 | F |
+| 11.251.278/0001-58 | VINHO SPOLETO TINTO FRISANTE DEMI SEC (VINHO FINO) | De 181ml até 375ml | 2204.21.00 | F |
+| 11.251.278/0001-58 | VINHO SPOLETO FINO TINTO SECO CABERNET SAUVIGNON MERLOT (VINHO FINO) | De 181ml até 375ml | 2204.21.00 | F |
+| 89.371.694/0001-87 | SANTA FLORA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |

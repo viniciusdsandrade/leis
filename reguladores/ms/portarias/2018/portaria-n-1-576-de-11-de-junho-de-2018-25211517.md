@@ -47,4 +47,7 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Unidade Móvel (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município para a desabilitação do repasse</p></td><td><p>Fundo de repasse</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Período referenciado:</p></td><td><p>Valor mensal do repasse do incentivo</p><p>de custeio a ser devolvido</p></td></tr><tr><td><p>SP</p></td><td><p>Pedregulho</p></td><td><p>Municipal</p></td><td><p>7522665</p></td><td><p>USB</p></td><td><p>de novembro de 2017 (até a publicação</p><p>da Portaria de desabilitação)</p></td><td><p>R$ 13.125,00</p></td></tr><tr><td><p></p></td><td><p>Total Mensal</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 13.125,00</p></td></tr></table>
+| UF | Município para a desabilitação do repasse | Fundo de repasse | CNES | Descrição | Período referenciado: | Valor mensal do repasse do incentivo<br>de custeio a ser devolvido |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | Pedregulho | Municipal | 7522665 | USB | de novembro de 2017 (até a publicação<br>da Portaria de desabilitação) | R$ 13.125,00 |
+|  | Total Mensal |  |  |  |  | R$ 13.125,00 |

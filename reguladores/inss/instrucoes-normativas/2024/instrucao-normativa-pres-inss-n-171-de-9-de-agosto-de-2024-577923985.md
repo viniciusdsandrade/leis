@@ -685,7 +685,8 @@ Esta apostila é parte integrante do contrato supramencionado, cuja cópia será
 
 E, para firmeza e prova, após ter sido lido, o presente Termo de Apostilamento é assinado eletronicamente pelo Representante do INSS.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>NOME DA AUTORIDADE</p><p>Cargo</p><p>Locatário</p></td>      <td rowspan="1" colspan="1"><p>NOME</p><p>CPF nº</p><p>Locador</p></td>     </tr>    </tbody>   </table>
+| NOME DA AUTORIDADE<br>Cargo<br>Locatário | NOME<br>CPF nº<br>Locador |
+| --- | --- |
 
 ANEXO IIIMINUTA DE TERMO ADITIVO DE REVISÃO CONTRATUAL
 
@@ -719,7 +720,8 @@ O INSS fará a publicação do presente Termo Aditivo no Portal Nacional de Cont
 
 E, para firmeza e prova de assim haverem entre si ajustado e acordado, o presente Termo Aditivo é assinado eletronicamente pelas partes, na cidade de \_\_\_\_\_\_\_\_\_\_\_/UF.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>NOME DA AUTORIDADE</p><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>NOME</p><p>CPF nº</p></td>     </tr>    </tbody>   </table>
+| NOME DA AUTORIDADE<br>Cargo | NOME<br>CPF nº |
+| --- | --- |
 
 ANEXO IVMINUTA DE TERMO ADITIVO DE PRORROGAÇÃO CONTRATUAL
 
@@ -757,4 +759,5 @@ O INSS fará a publicação do presente Termo Aditivo no Portal Nacional de Cont
 
 E, para firmeza e prova de assim haverem entre si ajustado e acordado, o presente Termo Aditivo é assinado eletronicamente pelas partes.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>NOME DA AUTORIDADE</p><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>NOME</p><p>CPF nº</p></td>     </tr>    </tbody>   </table>
+| NOME DA AUTORIDADE<br>Cargo | NOME<br>CPF nº |
+| --- | --- |

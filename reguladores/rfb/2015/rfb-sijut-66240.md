@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66240/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66240/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66240"
-sha256_texto: "6cdf7e912df5e08c34c8a330a5a3e0de732388e64b2c00732cf2bce92174ecc4"
+sha256_texto: "27853a7cc6e3a5a8b681136a8e728a5425fef9486641ae3717fed63fc8f65747"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 73, de 13 de julho de 2015
@@ -31,4 +31,15 @@ CLÁUDIO HENRIQUE GOMES DE OLIVEIRA
 
 ## ANEXO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.209.980/0001-04</p>  		</td>  		<td>  			<p>BEBIDAS  			ALCOOLICAS MISTA YPIOCA LEMON</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.209.980/0001-04</p>  		</td>  		<td>  			<p>BEBIDAS  			ALCOOLICAS MISTA YPIOCA GUARANÁ</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.209.980/0001-04</p>  		</td>  		<td>  			<p>AGUARDENTE  			YPIÓCA ORGÂNICA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.209.980/0001-04</p>  		</td>  		<td>  			<p>AGUARDENTE  			YPIÓCA 150 ANOS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.209.980/0001-04</p>  		</td>  		<td>  			<p>CACHAÇA  			YPIÓCA BRASILIZAR OURO 48 X 190ML</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.209.980/0001-04</p>  		</td>  		<td>  			<p>CACHAÇA  			YPIOCA BRASILIZAR PRATA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.209.980/0001-04</p>  		</td>  		<td>  			<p>BEBIDAS  			ALCOOLICAS MISTA YPIOCA GUARANÁ</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.209.980/0001-04</p>  		</td>  		<td>  			<p>AGUARDENTE  			SAPUPARA OURO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.209.980/0001-04</p>  		</td>  		<td>  			<p>BEBIDAS  			ALCOOLICAS SAPUPARA LIMÃO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.209.980/0001-04</p>  		</td>  		<td>  			<p>AGUARDENTE  			SAPUPARA MEIOTA OURO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 15.209.980/0001-04 | BEBIDAS ALCOOLICAS MISTA YPIOCA LEMON | De 671ml até 1000ml | 2208.90.00 | K |
+| 15.209.980/0001-04 | BEBIDAS ALCOOLICAS MISTA YPIOCA GUARANÁ | De 671ml até 1000ml | 2208.90.00 | K |
+| 15.209.980/0001-04 | AGUARDENTE YPIÓCA ORGÂNICA | De 671ml até 1000ml | 2208.40.00 | J |
+| 15.209.980/0001-04 | AGUARDENTE YPIÓCA 150 ANOS | De 671ml até 1000ml | 2208.40.00 | P |
+| 15.209.980/0001-04 | CACHAÇA YPIÓCA BRASILIZAR OURO 48 X 190ML | De 181ml até 375ml | 2208.40.00 | G |
+| 15.209.980/0001-04 | CACHAÇA YPIOCA BRASILIZAR PRATA | De 181ml até 375ml | 2208.40.00 | G |
+| 15.209.980/0001-04 | BEBIDAS ALCOOLICAS MISTA YPIOCA GUARANÁ | De 181ml até 375ml | 2208.90.00 | D |
+| 15.209.980/0001-04 | AGUARDENTE SAPUPARA OURO | De 671ml até 1000ml | 2208.40.00 | I |
+| 15.209.980/0001-04 | BEBIDAS ALCOOLICAS SAPUPARA LIMÃO | De 376ml até 670ml | 2208.90.00 | H |
+| 15.209.980/0001-04 | AGUARDENTE SAPUPARA MEIOTA OURO | De 376ml até 670ml | 2208.40.00 | G |

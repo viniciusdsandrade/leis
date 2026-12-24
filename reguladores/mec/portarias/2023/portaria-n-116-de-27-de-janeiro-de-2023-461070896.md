@@ -23,9 +23,59 @@ O REITOR DA UNIVERSIDADE FEDERAL DO RECÔNCAVO DA BAHIA, no uso de suas atribui�
 
 Homologar o resultado final do Concurso Público de Provas e Títulos realizado por esta Universidade para os cargos da carreira do Magistério Superior, para exercício no Centro de Cultura, Linguagens e Tecnologias Aplicadas, conforme Edital nº 04, de 22/07/2022, publicado no DOU de 25/07/2022, nº. 139, página 75, e no sítio www.ufrb.edu.br/concursos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>CLASSIFICAÇÃO GERAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Matéria/Área de conhecimento: Arte e Educação/Artes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Processo: 23007.00004238/2022-96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Regime: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação: Adjunto A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESERVA DE VAGA</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Thiago de Araújo Costa</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>APROVADO (A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcos dos Santos Santos</p></td>      <td rowspan="1" colspan="1"><p>PP</p></td>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="1"><p>APROVADO (A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Filipe Dias dos Santos Silva</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>3º Lugar</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICADO (A) CR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Matéria/Área de conhecimento: Educação e Tecnologias / Educação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Processo: 23007.00004248/2022-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Regime: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação: Adjunto A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESERVA DE VAGA</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kaio Eduardo de Jesus Oliveira</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>APROVADO (A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Viviane Lima Ferreira</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICADO (A) CR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Matéria/Área de conhecimento: Linguagens / Linguística, Letras e Artes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Processo: 23007.00004249/2022-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Regime: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação: Adjunto A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESERVA DE VAGA</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>SEM CANDIDATOS APROVADOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Matéria/Área de conhecimento: Projeto de Design para Mídias Digitais/ Artes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Processo: 23007.00004254/2022-52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Regime: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação: Adjunto A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESERVA DE VAGA</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dandara Macedo Costa Dantas</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>APROVADO (A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sérgio Rodrigo da Silva Ferreira</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICADO (A) CR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Matéria/Área de conhecimento: Canto Popular/ Artes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Processo: 23007.00004256/2022-95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Regime: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação: Adjunto A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESERVA DE VAGA</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcela da Silva Velon</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>APROVADO (A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nina Graeff</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICADO (A) CR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regis Luis de Carvalho Silva</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>3º Lugar</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICADO (A) CR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Matéria/Área de conhecimento: Teclado/Artes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Processo: 23007.00004260/2022-84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Regime: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação: Adjunto A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESERVA DE VAGA</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Moisés Silva Mendes</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>APROVADO (A)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">CLASSIFICAÇÃO GERAL</td></tr>
+<tr><td colspan="4">Matéria/Área de conhecimento: Arte e Educação/Artes</td></tr>
+<tr><td colspan="4">Processo: 23007.00004238/2022-96</td></tr>
+<tr><td colspan="4">Regime: Dedicação Exclusiva</td></tr>
+<tr><td colspan="4">Denominação: Adjunto A</td></tr>
+<tr><td>NOME</td><td>RESERVA DE VAGA</td><td>CLASSIFICAÇÃO</td><td>SITUAÇÃO</td></tr>
+<tr><td>Thiago de Araújo Costa</td><td>AC</td><td>1º Lugar</td><td>APROVADO (A)</td></tr>
+<tr><td>Marcos dos Santos Santos</td><td>PP</td><td>2º Lugar</td><td>APROVADO (A)</td></tr>
+<tr><td>Filipe Dias dos Santos Silva</td><td>AC</td><td>3º Lugar</td><td>CLASSIFICADO (A) CR</td></tr>
+<tr><td colspan="4">Matéria/Área de conhecimento: Educação e Tecnologias / Educação</td></tr>
+<tr><td colspan="4">Processo: 23007.00004248/2022-20</td></tr>
+<tr><td colspan="4">Regime: Dedicação Exclusiva</td></tr>
+<tr><td colspan="4">Denominação: Adjunto A</td></tr>
+<tr><td>NOME</td><td>RESERVA DE VAGA</td><td>CLASSIFICAÇÃO</td><td>SITUAÇÃO</td></tr>
+<tr><td>Kaio Eduardo de Jesus Oliveira</td><td>AC</td><td>1º Lugar</td><td>APROVADO (A)</td></tr>
+<tr><td>Viviane Lima Ferreira</td><td>AC</td><td>2º Lugar</td><td>CLASSIFICADO (A) CR</td></tr>
+<tr><td colspan="4">Matéria/Área de conhecimento: Linguagens / Linguística, Letras e Artes</td></tr>
+<tr><td colspan="4">Processo: 23007.00004249/2022-90</td></tr>
+<tr><td colspan="4">Regime: Dedicação Exclusiva</td></tr>
+<tr><td colspan="4">Denominação: Adjunto A</td></tr>
+<tr><td>NOME</td><td>RESERVA DE VAGA</td><td>CLASSIFICAÇÃO</td><td>SITUAÇÃO</td></tr>
+<tr><td colspan="4">SEM CANDIDATOS APROVADOS</td></tr>
+<tr><td colspan="4">Matéria/Área de conhecimento: Projeto de Design para Mídias Digitais/ Artes</td></tr>
+<tr><td colspan="4">Processo: 23007.00004254/2022-52</td></tr>
+<tr><td colspan="4">Regime: Dedicação Exclusiva</td></tr>
+<tr><td colspan="4">Denominação: Adjunto A</td></tr>
+<tr><td>NOME</td><td>RESERVA DE VAGA</td><td>CLASSIFICAÇÃO</td><td>SITUAÇÃO</td></tr>
+<tr><td>Dandara Macedo Costa Dantas</td><td>AC</td><td>1º Lugar</td><td>APROVADO (A)</td></tr>
+<tr><td>Sérgio Rodrigo da Silva Ferreira</td><td>AC</td><td>2º Lugar</td><td>CLASSIFICADO (A) CR</td></tr>
+<tr><td colspan="4">Matéria/Área de conhecimento: Canto Popular/ Artes</td></tr>
+<tr><td colspan="4">Processo: 23007.00004256/2022-95</td></tr>
+<tr><td colspan="4">Regime: Dedicação Exclusiva</td></tr>
+<tr><td colspan="4">Denominação: Adjunto A</td></tr>
+<tr><td>NOME</td><td>RESERVA DE VAGA</td><td>CLASSIFICAÇÃO</td><td>SITUAÇÃO</td></tr>
+<tr><td>Marcela da Silva Velon</td><td>AC</td><td>1º Lugar</td><td>APROVADO (A)</td></tr>
+<tr><td>Nina Graeff</td><td>AC</td><td>2º Lugar</td><td>CLASSIFICADO (A) CR</td></tr>
+<tr><td>Regis Luis de Carvalho Silva</td><td>AC</td><td>3º Lugar</td><td>CLASSIFICADO (A) CR</td></tr>
+<tr><td colspan="4">Matéria/Área de conhecimento: Teclado/Artes</td></tr>
+<tr><td colspan="4">Processo: 23007.00004260/2022-84</td></tr>
+<tr><td colspan="4">Regime: Dedicação Exclusiva</td></tr>
+<tr><td colspan="4">Denominação: Adjunto A</td></tr>
+<tr><td>NOME</td><td>RESERVA DE VAGA</td><td>CLASSIFICAÇÃO</td><td>SITUAÇÃO</td></tr>
+<tr><td>Moisés Silva Mendes</td><td>AC</td><td>1º Lugar</td><td>APROVADO (A)</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CANDIDATOS AUTODECLARADOS PRETOS OU PARDOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Área do conhecimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>Marcos dos Santos Santos</p></td>      <td rowspan="1" colspan="1"><p>Arte e Educação/Artes</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CANDIDATOS AUTODECLARADOS PRETOS OU PARDOS</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Área do conhecimento</td></tr>
+<tr><td>1º Lugar</td><td>Marcos dos Santos Santos</td><td>Arte e Educação/Artes</td></tr>
+</table>
 
 1\. Os candidatos deverão manter atualizados seu endereço eletrônico e residencial, informando qualquer mudança à Coordenadoria de Desenvolvimento de Pessoal, através do e-mail concursos@progep.ufrb.edu.br.
 

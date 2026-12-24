@@ -31,7 +31,9 @@ I - o item 63.0 do Anexo XIX:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>63.0</p> </td> <td> <p>20.063.00</p> </td> <td> <p>3923.30.90<br> 3924.10.00</p> <p>3924.90.00</p> <p>4014.90.90</p> <p>7013</p> </td> <td> <p>Mamadeiras</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 63.0 | 20.063.00 | 3923.30.90<br>3924.10.00<br>3924.90.00<br>4014.90.90<br>7013 | Mamadeiras |
 
 ”;
 
@@ -39,7 +41,9 @@ II - o item 33.0 do Anexo XXVI:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>33.0</p> </td> <td> <p>28.033.00</p> </td> <td> <p>3923.30.90<br> 3924.10.00</p> <p>3924.90.00</p> <p>4014.90.90</p> <p>7013</p> </td> <td> <p>Mamadeiras</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 33.0 | 28.033.00 | 3923.30.90<br>3924.10.00<br>3924.90.00<br>4014.90.90<br>7013 | Mamadeiras |
 
 ”.
 

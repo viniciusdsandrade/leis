@@ -33,7 +33,11 @@ Considerando os dados e documentos encaminhados pela Comissão Intergestores Bip
 
 **§ 1º** O total do recurso MAC anual do Estado do Mato Grosso fica assim distribuído:
 
-<table><tr></tr><tr><td><p>DESTINAÇÃO</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>Fundo Estadual de Saúde</p></td><td><p>169.241.519,08</p></td></tr><tr><td><p>Fundos Municipais de Saúde</p></td><td><p>480.098.979,51</p></td></tr><tr><td><p>TOTAL</p></td><td><p>649.340.498,59</p></td></tr></table>
+| DESTINAÇÃO | VALOR ANUAL (R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | 169.241.519,08 |
+| Fundos Municipais de Saúde | 480.098.979,51 |
+| TOTAL | 649.340.498,59 |
 
 **§ 2º** O estado e os municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44811/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44811/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44811"
-sha256_texto: "c8d05c6bfddc6ebc7eaf2509718ddbc7cdf6f0f654aa9db711bb03d2b88b1636"
+sha256_texto: "f6fc746af0df9db9fa64bc0df23378b5cf4c3058e9ca0d0cb1f00d0a6528ee9a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 186, de 13 de agosto de 2013
@@ -43,4 +43,16 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ/CEI das pessoas jurídicas e físicas excluídas
 
-<table>   <tr>    <td>    <p>CNPJ/CEI </p>    </td>    <td>    <p>Nome </p>    </td>   </tr>   <tr>    <td>    <p>04.091.543/0001-12 </p>    </td>    <td>    <p>Promax Sistemas de Segurança Ltda </p>    </td>   </tr>   <tr>    <td>    <p>20.026.696/0001-32 </p>    </td>    <td>    <p>Artecasa Artefato Cimento Agregados e Serv. Aux. Ltda    </p>    </td>   </tr>   <tr>    <td>    <p>22.305.833/0001-01 </p>    </td>    <td>    <p>Marcos Rodrigues - ME </p>    </td>   </tr>   <tr>    <td>    <p>24.013.138/0001-93 </p>    </td>    <td>    <p>PV Mesquita Importação Exportação e Repres. Ltda </p>    </td>   </tr>   <tr>    <td>    <p>64.409.816/0001-56 </p>    </td>    <td>    <p>Restaurante Balão Tradição Ltda - ME </p>    </td>   </tr>   <tr>    <td>    <p>11.701.16732-05 </p>    </td>    <td>    <p>Francisco Chagas de Oliveira Júnior </p>    </td>   </tr>   <tr>    <td>    <p>33.210.00131-99 </p>    </td>    <td>    <p>Izolda Maria Carvalho Baldo e Guimarães Resende </p>    </td>   </tr>   <tr>    <td>    <p>33.570.05298-07 </p>    </td>    <td>    <p>Roberto Garcez Vidigal </p>    </td>   </tr>   <tr>    <td>    <p>50.009.94257-05 </p>    </td>    <td>    <p>Maria Madalena Clemente de Abreu </p>    </td>   </tr>   <tr>    <td>    <p>50.010.14242-05 </p>    </td>    <td>    <p>Girley José Alves </p>    </td>   </tr>   <tr>    <td>    <p>50.010.44547-00 </p>    </td>    <td>    <p>José Gaspar Marins </p>    </td>   </tr>  </table>
+| CNPJ/CEI | Nome |
+| --- | --- |
+| 04.091.543/0001-12 | Promax Sistemas de Segurança Ltda |
+| 20.026.696/0001-32 | Artecasa Artefato Cimento Agregados e Serv. Aux. Ltda |
+| 22.305.833/0001-01 | Marcos Rodrigues - ME |
+| 24.013.138/0001-93 | PV Mesquita Importação Exportação e Repres. Ltda |
+| 64.409.816/0001-56 | Restaurante Balão Tradição Ltda - ME |
+| 11.701.16732-05 | Francisco Chagas de Oliveira Júnior |
+| 33.210.00131-99 | Izolda Maria Carvalho Baldo e Guimarães Resende |
+| 33.570.05298-07 | Roberto Garcez Vidigal |
+| 50.009.94257-05 | Maria Madalena Clemente de Abreu |
+| 50.010.14242-05 | Girley José Alves |
+| 50.010.44547-00 | José Gaspar Marins |

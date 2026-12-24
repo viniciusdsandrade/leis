@@ -27,10 +27,14 @@ I - Não constatado “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Tree Tools Informática Ltda</p> <p>Rua do Semeador, 439, CIC</p> <p>Curitiba/PR</p> <p>CEP: 81.270-050</p> </td> <td> <p>82.428.848/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0082019</p> <p>Nome: GESTO PDV</p> <p>Versão: 5.4.8</p> <p>Código MD5: F0ACF62701835CC06C29B9F63ADF86D8</p> <p>Data do término da análise: 11/06/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Tree Tools Informática Ltda<br>Rua do Semeador, 439, CIC<br>Curitiba/PR<br>CEP: 81.270-050 | 82.428.848/0001-80 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0082019<br>Nome: GESTO PDV<br>Versão: 5.4.8<br>Código MD5: F0ACF62701835CC06C29B9F63ADF86D8<br>Data do término da análise: 11/06/2019 |
 
 b) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Panorama Comercio e Sistemas Ltda</p> <p>Rua 25 de Julho, 111, Centro</p> <p>Ibirama/SC</p> <p>CEP: 89.140-000</p> </td> <td> <p>04.983.932/0001-52</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0072019</p> <p>Nome: Panorama Sistemas</p> <p>Versão: 3.03.01</p> <p>Código MD5: b371091aaafb285cf627d19b982295d4</p> <p>Data do término da análise: 24/06/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Panorama Comercio e Sistemas Ltda<br>Rua 25 de Julho, 111, Centro<br>Ibirama/SC<br>CEP: 89.140-000 | 04.983.932/0001-52 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0072019<br>Nome: Panorama Sistemas<br>Versão: 3.03.01<br>Código MD5: b371091aaafb285cf627d19b982295d4<br>Data do término da análise: 24/06/2019 |
 
 BRUNO PESSANHA NEGRIS

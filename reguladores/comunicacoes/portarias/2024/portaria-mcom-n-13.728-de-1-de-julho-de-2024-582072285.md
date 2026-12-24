@@ -33,8 +33,22 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO NAGIB HAICKEL</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO MIRANTE LTDA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO SOUSÂNDRADE DE APOIO AO DESENVOLVIMENTO DA UNIVERSIDADE FEDERAL DO MARANHÃO</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CIDADE SÃO LUIS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>SAMCLER COMUNICAÇÃO LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>AURORA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CURIMÃ LTDA</p></td>      <td rowspan="1" colspan="1"><p>DESISTENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>TV CIDADE PRODUÇÕES LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° LUGAR | FUNDAÇÃO NAGIB HAICKEL | HABILITADA |
+| 2° LUGAR | RÁDIO MIRANTE LTDA |  |
+| 3° LUGAR | FUNDAÇÃO SOUSÂNDRADE DE APOIO AO DESENVOLVIMENTO DA UNIVERSIDADE FEDERAL DO MARANHÃO | HABILITADA |
+| 4° LUGAR (EMPATE) | RÁDIO CIDADE SÃO LUIS LTDA. | HABILITADA |
+| 4° LUGAR (EMPATE) | SAMCLER COMUNICAÇÃO LTDA | HABILITADA |
+| 4° LUGAR (EMPATE) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA | HABILITADA |
+| 7º LUGAR<br>(EMPATE) | AURORA FM LTDA. | HABILITADA |
+| 7º LUGAR<br>(EMPATE) | RÁDIO CURIMÃ LTDA | DESISTENTE |
+| 7º LUGAR<br>(EMPATE) | TV CIDADE PRODUÇÕES LTDA | HABILITADA |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 71/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.010340/2020-70.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO BARÉ LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 71/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.010340/2020-70. |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO BARÉ LTDA. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

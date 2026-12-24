@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/22449/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/22449/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "22449"
-sha256_texto: "b727c30e29b78c99f0998406bce7593d347bc14669db55a83ea3fa77d34af7a1"
+sha256_texto: "208015f9a3ff34e21804b6b18f7a50560e80d828e12a2af488293c553b7d5531"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 69, de 8 de fevereiro de 1994
@@ -27,7 +27,9 @@ O MINISTRO DE ESTADO DA FAZENDA, no uso da atribuição que lhe é conferida pel
 
 CODIGO DA TAB MERCADORIA 8443.60.9900 "Ex" 001 - Emendador automático de bobina de papel a ser acoplado em impressora "offset"
 
-<table>   <tr>    <td>    <p>CODIGO DA    TAB</p>    </td>    <td>    <p>MERCADORIA</p>    </td>   </tr>   <tr>    <td>    <p>8443.60.9900</p>    </td>    <td>    <p>"Ex"    001 - Emendador automático de bobina de papel a ser acoplado em impressora "offset"</p>    </td>   </tr>  </table>
+| CODIGO DA TAB | MERCADORIA |
+| --- | --- |
+| 8443.60.9900 | "Ex" 001 - Emendador automático de bobina de papel a ser acoplado em impressora "offset" |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União, e terá vigência até 28 de fevereiro de 1994, podendo ser revogada a qualquer tempo, se assim o recomendar o interesse nacional.
 

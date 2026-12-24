@@ -69,11 +69,20 @@ Não são indicadas para o cultivo:
 
 3\. TABELA DE PERÍODOS DE SEMEADURA
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td><td><p>9</p></td><td><p>10</p></td><td><p>11</p></td><td><p>12</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>28</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td></tr><tr><td><p>Meses</p></td><td><p>Janeiro</p></td><td><p>Fevereiro</p></td><td><p>Março</p></td><td><p>Abril</p></td></tr></table>
+| Períodos | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>28 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 |
+| Meses | Janeiro | Fevereiro | Março | Abril |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>13</p></td><td><p>14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>18</p></td><td><p>19</p></td><td><p>20</p></td><td><p>21</p></td><td><p>22</p></td><td><p>23</p></td><td><p>24</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Maio</p></td><td><p>Junho</p></td><td><p>Julho</p></td><td><p>Agosto</p></td></tr></table>
+| Períodos | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Maio | Junho | Julho | Agosto |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>25</p></td><td><p>26</p></td><td><p>27</p></td><td><p>28</p></td><td><p>29</p></td><td><p>30</p></td><td><p>31</p></td><td><p>32</p></td><td><p>33</p></td><td><p>34</p></td><td><p>35</p></td><td><p>36</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Setembro</p></td><td><p>Outubro</p></td><td><p>Novembro</p></td><td><p>Dezembro</p></td></tr></table>
+| Períodos | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Setembro | Outubro | Novembro | Dezembro |  |  |  |  |  |  |  |  |
 
 4\. CULTIVARES INDICADAS
 
@@ -111,8 +120,422 @@ Notas:
 
 5\. RELAÇÃO DOS MUNICÍPIOS APTOS AO CULTIVO E PERÍODOS INDICADOS PARA SEMEADURA
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Acorizal</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Água Boa</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Alta Floresta</p></td><td><p>01 a 04</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Alto Araguaia</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Alto Boa Vista</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Alto Garças</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Alto Paraguai</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Alto Taquari</p></td><td><p>01 a 04</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Apiacás</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 07</p></td></tr><tr><td><p>Araguaiana</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Araguainha</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Araputanga</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Arenápolis</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 07</p></td></tr><tr><td><p>Aripuanã</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 07</p></td></tr><tr><td><p>Barão de Melgaço</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Barra do Bugres</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Barra do Garças</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Brasnorte</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Cáceres</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Campinápolis</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Campo Novo do Parecis</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Campo Verde</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Campos de Júlio</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Canabrava do Norte</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Canarana</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Carlinda</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Castanheira</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Chapada dos Guimarães</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Cláudia</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Cocalinho</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Colíder</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Comodoro</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 07</p></td></tr><tr><td><p>Confresa</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Conquista d`Oeste</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Cotriguaçu</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Cuiabá</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Curvelândia</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Denise</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Diamantino</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 07</p></td></tr><tr><td><p>Dom Aquino</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Feliz Natal</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Figueirópolis d`Oeste</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Gaúcha do Norte</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>General Carneiro</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Glória d`Oeste</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Guarantã do Norte</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Guiratinga</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Indiavaí</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Ipiranga do Norte</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Itanhangá</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Itaúba</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Itiquira</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Jaciara</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Jangada</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Jauru</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Juara</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Juína</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Juruena</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Juscimeira</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Lambari d`Oeste</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Lucas do Rio Verde</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Luciára</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Marcelândia</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Matupá</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Mirassol d`Oeste</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nobres</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Nortelândia</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 07</p></td></tr><tr><td><p>Nossa Senhora do Livramento</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Bandeirantes</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Nova Brasilândia</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Canaã do Norte</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Nova Guarita</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Nova Lacerda</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Nova Marilândia</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 07</p></td></tr><tr><td><p>Nova Maringá</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Nova Monte verde</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Nova Mutum</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Nova Nazaré</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Nova Olímpia</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Nova Santa Helena</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Nova Ubiratã</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Xavantina</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Novo Horizonte do Norte</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Novo Mundo</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Novo São Joaquim</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Paranaíta</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Paranatinga</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Pedra Preta</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Peixoto de Azevedo</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Planalto da Serra</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Poconé</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Pontal do Araguaia</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Ponte Branca</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Pontes e Lacerda</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 07</p></td></tr><tr><td><p>Porto Alegre do Norte</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Porto dos Gaúchos</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Porto Esperidião</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Porto Estrela</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Poxoréo</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Primavera do Leste</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Querência</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Reserva do Cabaçal</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Ribeirão Cascalheira</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Ribeirãozinho</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Rio Branco</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Rondonópolis</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Rosário Oeste</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Salto do Céu</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Santa Carmem</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Santa Cruz do Xingu</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Santa Rita do Trivelato</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Santa Terezinha</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Santo Afonso</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 07</p></td></tr><tr><td><p>Santo Antônio do Leste</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Santo Antônio do Leverger</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>São Félix do Araguaia</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>São José do Povo</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>São José do Rio Claro</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>São José do Xingu</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>São José dos Quatro Marcos</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>São Pedro da Cipa</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Sapezal</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Sinop</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Sorriso</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Tabaporã</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Tangará da Serra</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Tapurah</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Terra Nova do Norte</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Tesouro</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Torixoréu</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>União do Sul</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Vale de São Domingos</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Várzea Grande</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Vera</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Vila Bela da Santíssima Trindade</p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Vila Rica</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Acorizal |  | 01 a 03 | 01 a 05 |
+| Água Boa |  | 01 a 03 | 01 a 04 |
+| Alta Floresta | 01 a 04 | 01 a 04 | 01 a 06 |
+| Alto Araguaia | 01 a 03 | 01 a 04 | 01 a 05 |
+| Alto Boa Vista | 01 a 03 | 01 a 04 | 01 a 05 |
+| Alto Garças | 01 a 02 | 01 a 04 | 01 a 05 |
+| Alto Paraguai | 01 a 03 | 01 a 04 | 01 a 06 |
+| Alto Taquari | 01 a 04 | 01 a 04 | 01 a 05 |
+| Apiacás | 01 a 04 | 01 a 05 | 01 a 07 |
+| Araguaiana |  | 01 a 03 | 01 a 04 |
+| Araguainha | 01 a 03 | 01 a 04 | 01 a 05 |
+| Araputanga | 01 a 02 | 01 a 03 | 01 a 05 |
+| Arenápolis | 01 a 04 | 01 a 05 | 01 a 07 |
+| Aripuanã | 01 a 04 | 01 a 05 | 01 a 07 |
+| Barão de Melgaço |  | 01 a 02 | 01 a 03 |
+| Barra do Bugres | 01 a 02 | 01 a 04 | 01 a 05 |
+| Barra do Garças |  | 01 a 03 | 01 a 04 |
+| Brasnorte | 01 a 04 | 01 a 05 | 01 a 06 |
+| Cáceres |  | 01 a 03 | 01 a 05 |
+| Campinápolis | 01 a 02 | 01 a 03 | 01 a 04 |
+| Campo Novo do Parecis | 01 a 04 | 01 a 05 | 01 a 06 |
+| Campo Verde | 01 a 02 | 01 a 04 | 01 a 05 |
+| Campos de Júlio | 01 a 04 | 01 a 05 | 01 a 06 |
+| Canabrava do Norte | 01 a 03 | 01 a 04 | 01 a 05 |
+| Canarana | 01 a 02 | 01 a 03 | 01 a 04 |
+| Carlinda | 01 a 03 | 01 a 04 | 01 a 06 |
+| Castanheira | 01 a 04 | 01 a 05 | 01 a 06 |
+| Chapada dos Guimarães | 01 a 03 | 01 a 04 | 01 a 05 |
+| Cláudia | 01 a 03 | 01 a 04 | 01 a 05 |
+| Cocalinho | 01 a 02 | 01 a 03 | 01 a 04 |
+| Colíder | 01 a 03 | 01 a 04 | 01 a 06 |
+| Comodoro | 01 a 04 | 01 a 05 | 01 a 07 |
+| Confresa | 01 a 03 | 01 a 04 | 01 a 05 |
+| Conquista d\`Oeste | 01 a 02 | 01 a 04 | 01 a 06 |
+| Cotriguaçu | 01 a 04 | 01 a 05 | 01 a 06 |
+| Cuiabá | 01 a 03 | 01 a 04 | 01 a 05 |
+| Curvelândia |  | 01 a 03 | 01 a 05 |
+| Denise | 01 a 03 | 01 a 04 | 01 a 06 |
+| Diamantino | 01 a 04 | 01 a 05 | 01 a 07 |
+| Dom Aquino | 01 a 02 | 01 a 04 | 01 a 05 |
+| Feliz Natal | 01 a 03 | 01 a 04 | 01 a 05 |
+| Figueirópolis d\`Oeste | 01 a 02 | 01 a 03 | 01 a 05 |
+| Gaúcha do Norte | 01 a 02 | 01 a 04 | 01 a 05 |
+| General Carneiro | 01 a 02 | 01 a 03 | 01 a 04 |
+| Glória d\`Oeste |  | 01 a 03 | 01 a 04 |
+| Guarantã do Norte | 01 a 03 | 01 a 04 | 01 a 06 |
+| Guiratinga | 01 a 02 | 01 a 04 | 01 a 05 |
+| Indiavaí | 01 a 03 | 01 a 03 | 01 a 05 |
+| Ipiranga do Norte | 01 a 03 | 01 a 05 | 01 a 06 |
+| Itanhangá | 01 a 04 | 01 a 05 | 01 a 06 |
+| Itaúba | 01 a 03 | 01 a 05 | 01 a 06 |
+| Itiquira | 01 a 03 | 01 a 04 | 01 a 04 |
+| Jaciara | 01 a 02 | 01 a 04 | 01 a 05 |
+| Jangada |  | 01 a 03 | 01 a 05 |
+| Jauru | 01 a 02 | 01 a 04 | 01 a 05 |
+| Juara | 01 a 04 | 01 a 05 | 01 a 06 |
+| Juína | 01 a 04 | 01 a 05 | 01 a 06 |
+| Juruena | 01 a 04 | 01 a 05 | 01 a 06 |
+| Juscimeira | 01 a 02 | 01 a 03 | 01 a 05 |
+| Lambari d\`Oeste |  | 01 a 03 | 01 a 05 |
+| Lucas do Rio Verde | 01 a 03 | 01 a 04 | 01 a 06 |
+| Luciára | 01 a 02 | 01 a 03 | 01 a 04 |
+| Marcelândia | 01 a 03 | 01 a 05 | 01 a 06 |
+| Matupá | 01 a 03 | 01 a 04 | 01 a 06 |
+| Mirassol d\`Oeste |  | 01 a 03 | 01 a 05 |
+| Nobres | 01 a 03 | 01 a 04 | 01 a 06 |
+| Nortelândia | 01 a 04 | 01 a 05 | 01 a 07 |
+| Nossa Senhora do Livramento |  | 01 a 03 | 01 a 05 |
+| Nova Bandeirantes | 01 a 04 | 01 a 05 | 01 a 06 |
+| Nova Brasilândia | 01 a 02 | 01 a 04 | 01 a 05 |
+| Nova Canaã do Norte | 01 a 03 | 01 a 05 | 01 a 06 |
+| Nova Guarita | 01 a 03 | 01 a 04 | 01 a 06 |
+| Nova Lacerda | 01 a 02 | 01 a 04 | 01 a 06 |
+| Nova Marilândia | 01 a 04 | 01 a 05 | 01 a 07 |
+| Nova Maringá | 01 a 04 | 01 a 05 | 01 a 06 |
+| Nova Monte verde | 01 a 04 | 01 a 05 | 01 a 06 |
+| Nova Mutum | 01 a 03 | 01 a 04 | 01 a 06 |
+| Nova Nazaré |  | 01 a 03 | 01 a 04 |
+| Nova Olímpia | 01 a 03 | 01 a 04 | 01 a 06 |
+| Nova Santa Helena | 01 a 03 | 01 a 05 | 01 a 06 |
+| Nova Ubiratã | 01 a 03 | 01 a 04 | 01 a 05 |
+| Nova Xavantina |  | 01 a 03 | 01 a 04 |
+| Novo Horizonte do Norte | 01 a 04 | 01 a 05 | 01 a 06 |
+| Novo Mundo | 01 a 03 | 01 a 04 | 01 a 06 |
+| Novo São Joaquim |  | 01 a 03 | 01 a 04 |
+| Paranaíta | 01 a 04 | 01 a 05 | 01 a 06 |
+| Paranatinga | 01 a 03 | 01 a 04 | 01 a 05 |
+| Pedra Preta | 01 a 02 | 01 a 04 | 01 a 05 |
+| Peixoto de Azevedo | 01 a 03 | 01 a 04 | 01 a 05 |
+| Planalto da Serra | 01 a 02 | 01 a 04 | 01 a 05 |
+| Poconé |  | 01 a 03 | 01 a 04 |
+| Pontal do Araguaia |  | 01 a 03 | 01 a 04 |
+| Ponte Branca | 01 a 03 | 01 a 04 | 01 a 05 |
+| Pontes e Lacerda | 01 a 03 | 01 a 04 | 01 a 07 |
+| Porto Alegre do Norte | 01 a 03 | 01 a 04 | 01 a 05 |
+| Porto dos Gaúchos | 01 a 04 | 01 a 05 | 01 a 06 |
+| Porto Esperidião |  | 01 a 03 | 01 a 05 |
+| Porto Estrela |  | 01 a 03 | 01 a 05 |
+| Poxoréo | 01 a 02 | 01 a 03 | 01 a 05 |
+| Primavera do Leste | 01 a 02 | 01 a 04 | 01 a 05 |
+| Querência | 01 a 03 | 01 a 04 | 01 a 05 |
+| Reserva do Cabaçal | 01 a 03 | 01 a 04 | 01 a 05 |
+| Ribeirão Cascalheira | 01 a 02 | 01 a 03 | 01 a 04 |
+| Ribeirãozinho | 01 a 02 | 01 a 03 | 01 a 05 |
+| Rio Branco |  | 01 a 03 | 01 a 05 |
+| Rondonópolis | 01 a 02 | 01 a 03 | 01 a 05 |
+| Rosário Oeste | 01 a 03 | 01 a 04 | 01 a 05 |
+| Salto do Céu | 01 a 02 | 01 a 04 | 01 a 05 |
+| Santa Carmem | 01 a 03 | 01 a 04 | 01 a 05 |
+| Santa Cruz do Xingu | 01 a 03 | 01 a 04 | 01 a 05 |
+| Santa Rita do Trivelato | 01 a 03 | 01 a 04 | 01 a 05 |
+| Santa Terezinha | 01 a 02 | 01 a 03 | 01 a 04 |
+| Santo Afonso | 01 a 03 | 01 a 04 | 01 a 07 |
+| Santo Antônio do Leste | 01 a 02 | 01 a 03 | 01 a 05 |
+| Santo Antônio do Leverger | 01 a 02 | 01 a 03 | 01 a 05 |
+| São Félix do Araguaia | 01 a 03 | 01 a 04 | 01 a 05 |
+| São José do Povo | 01 a 02 | 01 a 03 | 01 a 04 |
+| São José do Rio Claro | 01 a 03 | 01 a 04 | 01 a 06 |
+| São José do Xingu | 01 a 03 | 01 a 04 | 01 a 05 |
+| São José dos Quatro Marcos |  | 01 a 03 | 01 a 05 |
+| São Pedro da Cipa | 01 a 02 | 01 a 04 | 01 a 05 |
+| Sapezal | 01 a 04 | 01 a 05 | 01 a 06 |
+| Sinop | 01 a 03 | 01 a 04 | 01 a 05 |
+| Sorriso | 01 a 03 | 01 a 04 | 01 a 05 |
+| Tabaporã | 01 a 04 | 01 a 05 | 01 a 06 |
+| Tangará da Serra | 01 a 03 | 01 a 04 | 01 a 06 |
+| Tapurah | 01 a 03 | 01 a 04 | 01 a 06 |
+| Terra Nova do Norte | 01 a 03 | 01 a 05 | 01 a 06 |
+| Tesouro |  | 01 a 03 | 01 a 04 |
+| Torixoréu | 01 a 02 | 01 a 03 | 01 a 05 |
+| União do Sul | 01 a 03 | 01 a 04 | 01 a 05 |
+| Vale de São Domingos | 01 a 02 | 01 a 04 | 01 a 06 |
+| Várzea Grande |  | 01 a 03 | 01 a 05 |
+| Vera | 01 a 03 | 01 a 04 | 01 a 05 |
+| Vila Bela da Santíssima Trindade | 01 a 02 | 01 a 04 | 01 a 06 |
+| Vila Rica | 01 a 03 | 01 a 03 | 01 a 05 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DOGRUPO<strong>I</strong>I</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Acorizal</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Água Boa</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Alta Floresta</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Alto Araguaia</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Alto Boa Vista</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Alto Garças</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Alto Paraguai</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Alto Taquari</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Apiacás</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Araguaiana</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Araguainha</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Araputanga</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Arenápolis</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Aripuanã</p></td><td><p>01 a 04</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Barão de Melgaço</p></td><td><p></p></td><td><p></p></td><td><p>01 a 03</p></td></tr><tr><td><p>Barra do Bugres</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Barra do Garças</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Brasnorte</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Cáceres</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Campinápolis</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Campo Novo do Parecis</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Campo Verde</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Campos de Júlio</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Canabrava do Norte</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Canarana</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Carlinda</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Castanheira</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Chapada dos Guimarães</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Cláudia</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Cocalinho</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Colíder</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Comodoro</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Confresa</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Conquista d`Oeste</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Cotriguaçu</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Cuiabá</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Curvelândia</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Denise</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Diamantino</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Dom Aquino</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Feliz Natal</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Figueirópolis d`Oeste</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Gaúcha do Norte</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>General Carneiro</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Glória d`Oeste</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Guarantã do Norte</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Guiratinga</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Indiavaí</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Ipiranga do Norte</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Itanhangá</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Itaúba</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Itiquira</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Jaciara</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Jangada</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Jauru</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Juara</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Juína</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Juruena</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Juscimeira</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Lambari d`Oeste</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Lucas do Rio Verde</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Luciára</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Marcelândia</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Matupá</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Mirassol d`Oeste</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Nobres</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nortelândia</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Nossa Senhora do Livramento</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Nova Bandeirantes</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Brasilândia</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Nova Canaã do Norte</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Guarita</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Lacerda</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Marilândia</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Nova Maringá</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Monte verde</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Mutum</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Nazaré</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Nova Olímpia</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Santa Helena</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Ubiratã</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Nova Xavantina</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Novo Horizonte do Norte</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Novo Mundo</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Novo São Joaquim</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Paranaíta</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Paranatinga</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Pedra Preta</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Peixoto de Azevedo</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Planalto da Serra</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Poconé</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Pontal do Araguaia</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Ponte Branca</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Pontes e Lacerda</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 06</p></td></tr><tr><td><p>Porto Alegre do Norte</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Porto dos Gaúchos</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Porto Esperidião</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Porto Estrela</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Poxoréo</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Primavera do Leste</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Querência</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Reserva do Cabaçal</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Ribeirão Cascalheira</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Ribeirãozinho</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Rio Branco</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Rondonópolis</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Rosário Oeste</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Salto do Céu</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Santa Carmem</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Santa Cruz do Xingu</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Santa Rita do Trivelato</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Santa Terezinha</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Santo Afonso</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Santo Antônio do Leste</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Santo Antônio do Leverger</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>São Félix do Araguaia</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>São José do Povo</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>São José do Rio Claro</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>São José do Xingu</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 04</p></td></tr><tr><td><p>São José dos Quatro Marcos</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>São Pedro da Cipa</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Sapezal</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Sinop</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Sorriso</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Tabaporã</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Tangará da Serra</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Tapurah</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Terra Nova do Norte</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Tesouro</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Torixoréu</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 04</p></td></tr><tr><td><p>União do Sul</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Vale de São Domingos</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Várzea Grande</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Vera</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr><tr><td><p>Vila Bela da Santíssima Trindade</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Vila Rica</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 04</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DOGRUPO**I**I |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Acorizal |  | 01 a 03 | 01 a 04 |
+| Água Boa |  | 01 a 02 | 01 a 03 |
+| Alta Floresta | 01 a 03 | 01 a 04 | 01 a 05 |
+| Alto Araguaia | 01 a 02 | 01 a 03 | 01 a 04 |
+| Alto Boa Vista | 01 a 02 | 01 a 03 | 01 a 04 |
+| Alto Garças |  | 01 a 03 | 01 a 04 |
+| Alto Paraguai | 01 a 02 | 01 a 03 | 01 a 05 |
+| Alto Taquari | 01 a 03 | 01 a 03 | 01 a 04 |
+| Apiacás | 01 a 03 | 01 a 04 | 01 a 06 |
+| Araguaiana |  | 01 a 02 | 01 a 03 |
+| Araguainha | 01 a 02 | 01 a 03 | 01 a 04 |
+| Araputanga |  | 01 a 03 | 01 a 04 |
+| Arenápolis | 01 a 03 | 01 a 04 | 01 a 06 |
+| Aripuanã | 01 a 04 | 01 a 04 | 01 a 05 |
+| Barão de Melgaço |  |  | 01 a 03 |
+| Barra do Bugres |  | 01 a 03 | 01 a 04 |
+| Barra do Garças |  | 01 a 02 | 01 a 03 |
+| Brasnorte | 01 a 03 | 01 a 04 | 01 a 05 |
+| Cáceres |  | 01 a 02 | 01 a 04 |
+| Campinápolis |  | 01 a 02 | 01 a 03 |
+| Campo Novo do Parecis | 01 a 03 | 01 a 04 | 01 a 05 |
+| Campo Verde | 01 a 02 | 01 a 03 | 01 a 04 |
+| Campos de Júlio | 01 a 03 | 01 a 04 | 01 a 05 |
+| Canabrava do Norte | 01 a 02 | 01 a 03 | 01 a 04 |
+| Canarana |  | 01 a 02 | 01 a 03 |
+| Carlinda | 01 a 03 | 01 a 03 | 01 a 05 |
+| Castanheira | 01 a 03 | 01 a 04 | 01 a 05 |
+| Chapada dos Guimarães | 01 a 02 | 01 a 03 | 01 a 04 |
+| Cláudia | 01 a 03 | 01 a 04 | 01 a 05 |
+| Cocalinho |  | 01 a 02 | 01 a 03 |
+| Colíder | 01 a 03 | 01 a 04 | 01 a 05 |
+| Comodoro | 01 a 03 | 01 a 04 | 01 a 06 |
+| Confresa | 01 a 02 | 01 a 03 | 01 a 04 |
+| Conquista d\`Oeste |  | 01 a 03 | 01 a 05 |
+| Cotriguaçu | 01 a 03 | 01 a 04 | 01 a 05 |
+| Cuiabá | 01 a 02 | 01 a 03 | 01 a 04 |
+| Curvelândia |  | 01 a 02 | 01 a 04 |
+| Denise | 01 a 02 | 01 a 03 | 01 a 05 |
+| Diamantino | 01 a 03 | 01 a 04 | 01 a 05 |
+| Dom Aquino |  | 01 a 03 | 01 a 04 |
+| Feliz Natal | 01 a 03 | 01 a 03 | 01 a 04 |
+| Figueirópolis d\`Oeste |  | 01 a 02 | 01 a 04 |
+| Gaúcha do Norte | 01 a 02 | 01 a 03 | 01 a 04 |
+| General Carneiro |  | 01 a 02 | 01 a 03 |
+| Glória d\`Oeste |  | 01 a 02 | 01 a 04 |
+| Guarantã do Norte | 01 a 03 | 01 a 03 | 01 a 05 |
+| Guiratinga |  | 01 a 03 | 01 a 04 |
+| Indiavaí |  | 01 a 02 | 01 a 04 |
+| Ipiranga do Norte | 01 a 03 | 01 a 04 | 01 a 05 |
+| Itanhangá | 01 a 03 | 01 a 04 | 01 a 05 |
+| Itaúba | 01 a 03 | 01 a 04 | 01 a 05 |
+| Itiquira | 01 a 02 | 01 a 03 | 01 a 04 |
+| Jaciara | 01 a 02 | 01 a 03 | 01 a 04 |
+| Jangada |  | 01 a 03 | 01 a 04 |
+| Jauru |  | 01 a 03 | 01 a 04 |
+| Juara | 01 a 03 | 01 a 04 | 01 a 05 |
+| Juína | 01 a 03 | 01 a 04 | 01 a 05 |
+| Juruena | 01 a 03 | 01 a 04 | 01 a 05 |
+| Juscimeira |  | 01 a 03 | 01 a 04 |
+| Lambari d\`Oeste |  | 01 a 03 | 01 a 04 |
+| Lucas do Rio Verde | 01 a 03 | 01 a 03 | 01 a 05 |
+| Luciára | 01 a 02 | 01 a 03 | 01 a 03 |
+| Marcelândia | 01 a 03 | 01 a 04 | 01 a 05 |
+| Matupá | 01 a 03 | 01 a 04 | 01 a 05 |
+| Mirassol d\`Oeste |  | 01 a 02 | 01 a 04 |
+| Nobres | 01 a 02 | 01 a 03 | 01 a 05 |
+| Nortelândia | 01 a 03 | 01 a 04 | 01 a 06 |
+| Nossa Senhora do Livramento |  | 01 a 02 | 01 a 04 |
+| Nova Bandeirantes | 01 a 03 | 01 a 04 | 01 a 05 |
+| Nova Brasilândia | 01 a 02 | 01 a 03 | 01 a 04 |
+| Nova Canaã do Norte | 01 a 03 | 01 a 04 | 01 a 05 |
+| Nova Guarita | 01 a 03 | 01 a 03 | 01 a 05 |
+| Nova Lacerda |  | 01 a 03 | 01 a 05 |
+| Nova Marilândia | 01 a 03 | 01 a 04 | 01 a 06 |
+| Nova Maringá | 01 a 03 | 01 a 04 | 01 a 05 |
+| Nova Monte verde | 01 a 03 | 01 a 04 | 01 a 05 |
+| Nova Mutum | 01 a 03 | 01 a 03 | 01 a 05 |
+| Nova Nazaré |  | 01 a 02 | 01 a 03 |
+| Nova Olímpia | 01 a 02 | 01 a 03 | 01 a 05 |
+| Nova Santa Helena | 01 a 03 | 01 a 04 | 01 a 05 |
+| Nova Ubiratã | 01 a 02 | 01 a 03 | 01 a 04 |
+| Nova Xavantina |  | 01 a 02 | 01 a 03 |
+| Novo Horizonte do Norte | 01 a 03 | 01 a 04 | 01 a 05 |
+| Novo Mundo | 01 a 03 | 01 a 03 | 01 a 05 |
+| Novo São Joaquim |  | 01 a 02 | 01 a 03 |
+| Paranaíta | 01 a 03 | 01 a 04 | 01 a 05 |
+| Paranatinga | 01 a 02 | 01 a 03 | 01 a 04 |
+| Pedra Preta | 01 a 02 | 01 a 03 | 01 a 04 |
+| Peixoto de Azevedo | 01 a 03 | 01 a 04 | 01 a 05 |
+| Planalto da Serra |  | 01 a 03 | 01 a 04 |
+| Poconé |  | 01 a 02 | 01 a 03 |
+| Pontal do Araguaia |  | 01 a 02 | 01 a 03 |
+| Ponte Branca | 01 a 02 | 01 a 03 | 01 a 04 |
+| Pontes e Lacerda | 01 a 02 | 01 a 03 | 01 a 06 |
+| Porto Alegre do Norte | 01 a 02 | 01 a 03 | 01 a 04 |
+| Porto dos Gaúchos | 01 a 03 | 01 a 04 | 01 a 05 |
+| Porto Esperidião |  | 01 a 02 | 01 a 04 |
+| Porto Estrela |  | 01 a 02 | 01 a 04 |
+| Poxoréo |  | 01 a 03 | 01 a 04 |
+| Primavera do Leste |  | 01 a 03 | 01 a 04 |
+| Querência | 01 a 02 | 01 a 03 | 01 a 04 |
+| Reserva do Cabaçal |  | 01 a 03 | 01 a 04 |
+| Ribeirão Cascalheira |  | 01 a 02 | 01 a 03 |
+| Ribeirãozinho | 01 a 02 | 01 a 03 | 01 a 04 |
+| Rio Branco |  | 01 a 03 | 01 a 04 |
+| Rondonópolis |  | 01 a 02 | 01 a 04 |
+| Rosário Oeste | 01 a 02 | 01 a 03 | 01 a 04 |
+| Salto do Céu |  | 01 a 03 | 01 a 04 |
+| Santa Carmem | 01 a 03 | 01 a 03 | 01 a 04 |
+| Santa Cruz do Xingu | 01 a 02 | 01 a 03 | 01 a 04 |
+| Santa Rita do Trivelato | 01 a 02 | 01 a 03 | 01 a 04 |
+| Santa Terezinha |  | 01 a 02 | 01 a 03 |
+| Santo Afonso | 01 a 03 | 01 a 04 | 01 a 05 |
+| Santo Antônio do Leste |  | 01 a 02 | 01 a 04 |
+| Santo Antônio do Leverger |  | 01 a 03 | 01 a 04 |
+| São Félix do Araguaia | 01 a 02 | 01 a 03 | 01 a 04 |
+| São José do Povo |  | 01 a 02 | 01 a 04 |
+| São José do Rio Claro | 01 a 03 | 01 a 04 | 01 a 05 |
+| São José do Xingu | 01 a 03 | 01 a 04 | 01 a 04 |
+| São José dos Quatro Marcos |  | 01 a 02 | 01 a 04 |
+| São Pedro da Cipa |  | 01 a 03 | 01 a 04 |
+| Sapezal | 01 a 03 | 01 a 04 | 01 a 05 |
+| Sinop | 01 a 03 | 01 a 04 | 01 a 05 |
+| Sorriso | 01 a 03 | 01 a 03 | 01 a 04 |
+| Tabaporã | 01 a 03 | 01 a 04 | 01 a 05 |
+| Tangará da Serra | 01 a 02 | 01 a 03 | 01 a 05 |
+| Tapurah | 01 a 03 | 01 a 04 | 01 a 05 |
+| Terra Nova do Norte | 01 a 03 | 01 a 04 | 01 a 05 |
+| Tesouro |  | 01 a 02 | 01 a 03 |
+| Torixoréu |  | 01 a 02 | 01 a 04 |
+| União do Sul | 01 a 03 | 01 a 03 | 01 a 04 |
+| Vale de São Domingos |  | 01 a 03 | 01 a 05 |
+| Várzea Grande |  | 01 a 03 | 01 a 04 |
+| Vera | 01 a 03 | 01 a 03 | 01 a 04 |
+| Vila Bela da Santíssima Trindade |  | 01 a 03 | 01 a 05 |
+| Vila Rica | 01 a 02 | 01 a 03 | 01 a 04 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Acorizal</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Água Boa</p></td><td><p></p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Alta Floresta</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Alto Araguaia</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Alto Boa Vista</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Alto Garças</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Alto Paraguai</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Alto Taquari</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Apiacás</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Araguaiana</p></td><td><p></p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Araguainha</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Araputanga</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Arenápolis</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Aripuanã</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Barão de Melgaço</p></td><td><p></p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Barra do Bugres</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Barra do Garças</p></td><td><p></p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Brasnorte</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Cáceres</p></td><td><p></p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Campinápolis</p></td><td><p></p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Campo Novo do Parecis</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Campo Verde</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Campos de Júlio</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Canabrava do Norte</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Canarana</p></td><td><p></p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Carlinda</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Castanheira</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Chapada dos Guimarães</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Cláudia</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Cocalinho</p></td><td><p></p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Colíder</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Comodoro</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Confresa</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Conquista d`Oeste</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Cotriguaçu</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Cuiabá</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Curvelândia</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Denise</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Diamantino</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Dom Aquino</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Feliz Natal</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Figueirópolis d`Oeste</p></td><td><p></p></td><td><p></p></td><td><p>01 a 03</p></td></tr><tr><td><p>Gaúcha do Norte</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>General Carneiro</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Glória d`Oeste</p></td><td><p></p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Guarantã do Norte</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Guiratinga</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Indiavaí</p></td><td><p></p></td><td><p></p></td><td><p>01 a 03</p></td></tr><tr><td><p>Ipiranga do Norte</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Itanhangá</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Itaúba</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Itiquira</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Jaciara</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Jangada</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Jauru</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Juara</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Juína</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Juruena</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Juscimeira</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Lambari d`Oeste</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Lucas do Rio Verde</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Luciára</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Marcelândia</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Matupá</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Mirassol d`Oeste</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Nobres</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nortelândia</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nossa Senhora do Livramento</p></td><td><p></p></td><td><p></p></td><td><p>01 a 03</p></td></tr><tr><td><p>Nova Bandeirantes</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Brasilândia</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Nova Canaã do Norte</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Guarita</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Lacerda</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Marilândia</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Maringá</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Monte verde</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Mutum</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Nazaré</p></td><td><p></p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Nova Olímpia</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Santa Helena</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Nova Ubiratã</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Nova Xavantina</p></td><td><p></p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Novo Horizonte do Norte</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Novo Mundo</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Novo São Joaquim</p></td><td><p></p></td><td><p></p></td><td><p>01 a 03</p></td></tr><tr><td><p>Paranaíta</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Paranatinga</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Pedra Preta</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Peixoto de Azevedo</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Planalto da Serra</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Poconé</p></td><td><p></p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Pontal do Araguaia</p></td><td><p></p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Ponte Branca</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Pontes e Lacerda</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Porto Alegre do Norte</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Porto dos Gaúchos</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Porto Esperidião</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Porto Estrela</p></td><td><p></p></td><td><p></p></td><td><p>01 a 03</p></td></tr><tr><td><p>Poxoréo</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Primavera do Leste</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Querência</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Reserva do Cabaçal</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Ribeirão Cascalheira</p></td><td><p></p></td><td><p></p></td><td><p>01 a 02</p></td></tr><tr><td><p>Ribeirãozinho</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Rio Branco</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Rondonópolis</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Rosário Oeste</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Salto do Céu</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Santa Carmem</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Santa Cruz do Xingu</p></td><td><p>01 a 02</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Santa Rita do Trivelato</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Santa Terezinha</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 02</p></td></tr><tr><td><p>Santo Afonso</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Santo Antônio do Leste</p></td><td><p></p></td><td><p></p></td><td><p>01 a 03</p></td></tr><tr><td><p>Santo Antônio do Leverger</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>São Félix do Araguaia</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td></tr><tr><td><p>São José do Povo</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>São José do Rio Claro</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>São José do Xingu</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>São José dos Quatro Marcos</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>São Pedro da Cipa</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Sapezal</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Sinop</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Sorriso</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Tabaporã</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Tangará da Serra</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Tapurah</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Terra Nova do Norte</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Tesouro</p></td><td><p></p></td><td><p></p></td><td><p>01 a 03</p></td></tr><tr><td><p>Torixoréu</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>União do Sul</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Vale de São Domingos</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Várzea Grande</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Vera</p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td><td><p>01 a 03</p></td></tr><tr><td><p>Vila Bela da Santíssima Trindade</p></td><td><p></p></td><td><p>01 a 03</p></td><td><p>01 a 05</p></td></tr><tr><td><p>Vila Rica</p></td><td><p></p></td><td><p>01 a 02</p></td><td><p>01 a 03</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO III |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Acorizal |  | 01 a 02 | 01 a 03 |
+| Água Boa |  |  | 01 a 02 |
+| Alta Floresta | 01 a 02 | 01 a 03 | 01 a 05 |
+| Alto Araguaia |  | 01 a 03 | 01 a 03 |
+| Alto Boa Vista |  | 01 a 03 | 01 a 03 |
+| Alto Garças |  | 01 a 02 | 01 a 03 |
+| Alto Paraguai |  | 01 a 03 | 01 a 05 |
+| Alto Taquari | 01 a 02 | 01 a 03 | 01 a 03 |
+| Apiacás | 01 a 03 | 01 a 05 | 01 a 05 |
+| Araguaiana |  |  | 01 a 02 |
+| Araguainha |  | 01 a 02 | 01 a 03 |
+| Araputanga |  | 01 a 02 | 01 a 03 |
+| Arenápolis | 01 a 02 | 01 a 03 | 01 a 05 |
+| Aripuanã | 01 a 03 | 01 a 05 | 01 a 05 |
+| Barão de Melgaço |  |  | 01 a 02 |
+| Barra do Bugres |  | 01 a 02 | 01 a 03 |
+| Barra do Garças |  |  | 01 a 02 |
+| Brasnorte | 01 a 02 | 01 a 03 | 01 a 05 |
+| Cáceres |  |  | 01 a 02 |
+| Campinápolis |  |  | 01 a 02 |
+| Campo Novo do Parecis | 01 a 02 | 01 a 03 | 01 a 05 |
+| Campo Verde |  | 01 a 02 | 01 a 03 |
+| Campos de Júlio | 01 a 02 | 01 a 03 | 01 a 05 |
+| Canabrava do Norte |  | 01 a 02 | 01 a 03 |
+| Canarana |  |  | 01 a 02 |
+| Carlinda | 01 a 02 | 01 a 03 | 01 a 05 |
+| Castanheira | 01 a 02 | 01 a 03 | 01 a 05 |
+| Chapada dos Guimarães |  | 01 a 02 | 01 a 05 |
+| Cláudia | 01 a 02 | 01 a 03 | 01 a 05 |
+| Cocalinho |  |  | 01 a 02 |
+| Colíder | 01 a 02 | 01 a 03 | 01 a 05 |
+| Comodoro | 01 a 03 | 01 a 05 | 01 a 05 |
+| Confresa |  | 01 a 02 | 01 a 03 |
+| Conquista d\`Oeste |  | 01 a 03 | 01 a 05 |
+| Cotriguaçu | 01 a 03 | 01 a 05 | 01 a 05 |
+| Cuiabá |  | 01 a 02 | 01 a 05 |
+| Curvelândia |  | 01 a 02 | 01 a 03 |
+| Denise | 01 a 02 | 01 a 03 | 01 a 05 |
+| Diamantino | 01 a 02 | 01 a 03 | 01 a 05 |
+| Dom Aquino |  | 01 a 02 | 01 a 03 |
+| Feliz Natal |  | 01 a 02 | 01 a 03 |
+| Figueirópolis d\`Oeste |  |  | 01 a 03 |
+| Gaúcha do Norte |  | 01 a 02 | 01 a 03 |
+| General Carneiro |  | 01 a 02 | 01 a 03 |
+| Glória d\`Oeste |  |  | 01 a 02 |
+| Guarantã do Norte | 01 a 02 | 01 a 03 | 01 a 05 |
+| Guiratinga |  | 01 a 02 | 01 a 03 |
+| Indiavaí |  |  | 01 a 03 |
+| Ipiranga do Norte | 01 a 02 | 01 a 03 | 01 a 05 |
+| Itanhangá | 01 a 02 | 01 a 03 | 01 a 05 |
+| Itaúba | 01 a 02 | 01 a 03 | 01 a 05 |
+| Itiquira |  | 01 a 02 | 01 a 03 |
+| Jaciara |  | 01 a 02 | 01 a 03 |
+| Jangada |  | 01 a 02 | 01 a 03 |
+| Jauru |  | 01 a 02 | 01 a 03 |
+| Juara | 01 a 02 | 01 a 03 | 01 a 05 |
+| Juína | 01 a 02 | 01 a 03 | 01 a 05 |
+| Juruena | 01 a 02 | 01 a 03 | 01 a 05 |
+| Juscimeira |  | 01 a 02 | 01 a 03 |
+| Lambari d\`Oeste |  | 01 a 02 | 01 a 03 |
+| Lucas do Rio Verde | 01 a 02 | 01 a 03 | 01 a 05 |
+| Luciára |  | 01 a 02 | 01 a 03 |
+| Marcelândia | 01 a 02 | 01 a 03 | 01 a 05 |
+| Matupá | 01 a 02 | 01 a 03 | 01 a 05 |
+| Mirassol d\`Oeste |  | 01 a 02 | 01 a 03 |
+| Nobres | 01 a 02 | 01 a 03 | 01 a 05 |
+| Nortelândia | 01 a 02 | 01 a 03 | 01 a 05 |
+| Nossa Senhora do Livramento |  |  | 01 a 03 |
+| Nova Bandeirantes | 01 a 02 | 01 a 03 | 01 a 05 |
+| Nova Brasilândia |  | 01 a 02 | 01 a 03 |
+| Nova Canaã do Norte | 01 a 02 | 01 a 03 | 01 a 05 |
+| Nova Guarita | 01 a 02 | 01 a 03 | 01 a 05 |
+| Nova Lacerda |  | 01 a 03 | 01 a 05 |
+| Nova Marilândia | 01 a 02 | 01 a 03 | 01 a 05 |
+| Nova Maringá | 01 a 02 | 01 a 03 | 01 a 05 |
+| Nova Monte verde | 01 a 02 | 01 a 03 | 01 a 05 |
+| Nova Mutum | 01 a 02 | 01 a 03 | 01 a 05 |
+| Nova Nazaré |  |  | 01 a 02 |
+| Nova Olímpia | 01 a 02 | 01 a 03 | 01 a 05 |
+| Nova Santa Helena | 01 a 02 | 01 a 03 | 01 a 05 |
+| Nova Ubiratã |  | 01 a 02 | 01 a 03 |
+| Nova Xavantina |  |  | 01 a 02 |
+| Novo Horizonte do Norte | 01 a 02 | 01 a 03 | 01 a 05 |
+| Novo Mundo | 01 a 02 | 01 a 03 | 01 a 05 |
+| Novo São Joaquim |  |  | 01 a 03 |
+| Paranaíta | 01 a 02 | 01 a 03 | 01 a 05 |
+| Paranatinga |  | 01 a 02 | 01 a 03 |
+| Pedra Preta |  | 01 a 02 | 01 a 03 |
+| Peixoto de Azevedo | 01 a 02 | 01 a 03 | 01 a 05 |
+| Planalto da Serra |  | 01 a 02 | 01 a 03 |
+| Poconé |  |  | 01 a 02 |
+| Pontal do Araguaia |  |  | 01 a 02 |
+| Ponte Branca |  | 01 a 02 | 01 a 03 |
+| Pontes e Lacerda |  | 01 a 03 | 01 a 05 |
+| Porto Alegre do Norte |  | 01 a 02 | 01 a 03 |
+| Porto dos Gaúchos | 01 a 02 | 01 a 03 | 01 a 05 |
+| Porto Esperidião |  | 01 a 02 | 01 a 03 |
+| Porto Estrela |  |  | 01 a 03 |
+| Poxoréo |  | 01 a 02 | 01 a 03 |
+| Primavera do Leste |  | 01 a 02 | 01 a 03 |
+| Querência |  | 01 a 02 | 01 a 03 |
+| Reserva do Cabaçal |  | 01 a 02 | 01 a 03 |
+| Ribeirão Cascalheira |  |  | 01 a 02 |
+| Ribeirãozinho |  | 01 a 02 | 01 a 03 |
+| Rio Branco |  | 01 a 02 | 01 a 03 |
+| Rondonópolis |  | 01 a 02 | 01 a 03 |
+| Rosário Oeste |  | 01 a 02 | 01 a 03 |
+| Salto do Céu |  | 01 a 02 | 01 a 03 |
+| Santa Carmem | 01 a 02 | 01 a 03 | 01 a 03 |
+| Santa Cruz do Xingu | 01 a 02 | 01 a 02 | 01 a 03 |
+| Santa Rita do Trivelato |  | 01 a 02 | 01 a 03 |
+| Santa Terezinha |  | 01 a 02 | 01 a 02 |
+| Santo Afonso | 01 a 02 | 01 a 03 | 01 a 05 |
+| Santo Antônio do Leste |  |  | 01 a 03 |
+| Santo Antônio do Leverger |  | 01 a 02 | 01 a 03 |
+| São Félix do Araguaia |  | 01 a 03 | 01 a 03 |
+| São José do Povo |  | 01 a 02 | 01 a 03 |
+| São José do Rio Claro | 01 a 02 | 01 a 03 | 01 a 05 |
+| São José do Xingu | 01 a 02 | 01 a 03 | 01 a 05 |
+| São José dos Quatro Marcos |  | 01 a 02 | 01 a 03 |
+| São Pedro da Cipa |  | 01 a 02 | 01 a 03 |
+| Sapezal | 01 a 02 | 01 a 03 | 01 a 05 |
+| Sinop | 01 a 02 | 01 a 03 | 01 a 05 |
+| Sorriso | 01 a 02 | 01 a 03 | 01 a 05 |
+| Tabaporã | 01 a 02 | 01 a 03 | 01 a 05 |
+| Tangará da Serra |  | 01 a 03 | 01 a 05 |
+| Tapurah | 01 a 02 | 01 a 03 | 01 a 05 |
+| Terra Nova do Norte | 01 a 02 | 01 a 03 | 01 a 05 |
+| Tesouro |  |  | 01 a 03 |
+| Torixoréu |  | 01 a 02 | 01 a 03 |
+| União do Sul | 01 a 02 | 01 a 03 | 01 a 05 |
+| Vale de São Domingos |  | 01 a 02 | 01 a 05 |
+| Várzea Grande |  | 01 a 02 | 01 a 03 |
+| Vera | 01 a 02 | 01 a 03 | 01 a 03 |
+| Vila Bela da Santíssima Trindade |  | 01 a 03 | 01 a 05 |
+| Vila Rica |  | 01 a 02 | 01 a 03 |

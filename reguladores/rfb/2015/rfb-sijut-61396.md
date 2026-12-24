@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61396/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61396/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61396"
-sha256_texto: "3936e401741abbc1b2295d9defa1164ce7b22ac6e1109c6ba8de4407ee29c136"
+sha256_texto: "86703e2e9a7eb0c8d42a08d348793c725de814d08d83d43fe61713838e8a6afe"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VIT nº 8, de 19 de fevereiro de 2015
@@ -25,7 +25,9 @@ O Chefe do Serviço de Orientação e Análise Tributaria – SEORT, da Delegaci
 
 **Art. 1º** Baixada a inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ) abaixo identificada, por inexistência de fato, nos termos do art. 27, inciso II, da IN RFB nº 1.470/2014 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Contribuinte</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>KRHAUHILLER  			COMERCIO DE PLÁSTICOS LTDA</p>  		</td>  		<td>  			<p>18.596.789/0001-50</p>  		</td>  		<td>  			<p>12466.723985/2013-80</p>  		</td>  	</tr>  </table>
+| Contribuinte | CNPJ | Processo |
+| --- | --- | --- |
+| KRHAUHILLER COMERCIO DE PLÁSTICOS LTDA | 18.596.789/0001-50 | 12466.723985/2013-80 |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação .
 

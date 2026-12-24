@@ -178,7 +178,12 @@ Nova redação dada ao inciso I pelo Prot. ICMS 17/90, efeitos a partir de 01.10
 
 I - ao montante formado pelo preço praticado pelo remetente nas operações com o comércio varejista, neste preço incluídos o valor do Imposto sobre Produtos Industrializados, e frete e/ou carreto até o estabelecimento varejista e demais despesas debitadas ao destinatário, será adicionada a parcela resultante da aplicação sobre o referido montante, conforme o caso, dos seguintes percentuais:
 
-<table><tr><td>            <p>     ESTADOS DE DESTINAÇÃO    </p>   </td>   <td>            <p>     PRÓPRIO ESTADO    </p>   </td>   <td>            <p>     OUTROS ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO    </p>   </td>   <td>            <p>     OUTROS ESTADOS DO NORTE, NORDESTE E CENTRO OESTE, INCLUSIVE ESPÍRITO SANTO    </p>   </td>  </tr><tr><td>            <p>     ESTADO DE ORIGEM    </p>   </td>   <td>        </td>   <td>            <p>     ALÍQUOTA INTERNA    </p>   </td>   <td>            <p>     ALÍQUOTA INTERNA    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>            <p>     17                     18    </p>   </td>   <td>            <p>     17                         18    </p>   </td>  </tr><tr><td>            <p>     ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO    </p>   </td>   <td>            <p>     42,85%    </p>   </td>   <td>            <p>     51,46%     53,30%    </p>   </td>   <td>            <p>     60,07%              62,02%    </p>   </td>  </tr><tr><td>            <p>     ESTADOS DO NORDESTE E CENTRO-OESTE, INCLUSIVE ESPÍRITO SANTO    </p>   </td>   <td>            <p>     42,85%    </p>   </td>   <td>            <p>     51,46%       3,30%    </p>   </td>   <td>            <p>     51,46%            53,30%    </p>   </td>  </tr></table>
+| ESTADOS DE DESTINAÇÃO | PRÓPRIO ESTADO | OUTROS ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO | OUTROS ESTADOS DO NORTE, NORDESTE E CENTRO OESTE, INCLUSIVE ESPÍRITO SANTO |
+| --- | --- | --- | --- |
+| ESTADO DE ORIGEM |  | ALÍQUOTA INTERNA | ALÍQUOTA INTERNA |
+|  |  | 17 18 | 17 18 |
+| ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO | 42,85% | 51,46% 53,30% | 60,07% 62,02% |
+| ESTADOS DO NORDESTE E CENTRO-OESTE, INCLUSIVE ESPÍRITO SANTO | 42,85% | 51,46% 3,30% | 51,46% 53,30% |
 
 **Redação anterior**
 
@@ -186,7 +191,11 @@ dada ao inciso I pelo Prot. ICMS 35/89, efeitos de 14.12.89 a 30.09.90
 
 I - ao montante formado pelo preço praticado pelo remetente nas operações com o comércio varejista, neste preço incluídos o valor do Imposto sobre Produtos Industrializados, o frete e/ou carreto até o estabelecimento varejista e demais despesas debitadas ao destinatário, será adicionada a parcela resultante da aplicação sobre o referido montante, conforme o caso, dos seguintes percentuais:
 
-<table><tr><td>               <p>      ESTADOS DE DESTINAÇÃO     </p>    </td>    <td>               <p>      PRÓPRIO ESTADO     </p>    </td>    <td>               <p>      OUTROS ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO     </p>    </td>    <td>               <p>      OUTROS ESTADOS DO NORTE, NORDESTE E CENTRO OESTE, INCLUSIVE ESPÍRITO SANTO     </p>    </td>   </tr><tr><td>               <p>      ESTADO DE ORIGEM     </p>    </td>    <td>          </td>    <td>          </td>    <td>          </td>   </tr><tr><td>               <p>      ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO     </p>    </td>    <td>               <p>      42,85%     </p>    </td>    <td>               <p>      51,46%     </p>    </td>    <td>               <p>      56,61%     </p>    </td>   </tr><tr><td>               <p>      ESTADOS DO NORDESTE E CENTRO-OESTE, INCLUSIVE ESPÍRITO SANTO     </p>    </td>    <td>               <p>      42,85%     </p>    </td>    <td>               <p>      51,46%     </p>    </td>    <td>               <p>      51,46%     </p>    </td>   </tr></table>
+| ESTADOS DE DESTINAÇÃO | PRÓPRIO ESTADO | OUTROS ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO | OUTROS ESTADOS DO NORTE, NORDESTE E CENTRO OESTE, INCLUSIVE ESPÍRITO SANTO |
+| --- | --- | --- | --- |
+| ESTADO DE ORIGEM |  |  |  |
+| ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO | 42,85% | 51,46% | 56,61% |
+| ESTADOS DO NORDESTE E CENTRO-OESTE, INCLUSIVE ESPÍRITO SANTO | 42,85% | 51,46% | 51,46% |
 
 **Redação anterior**
 

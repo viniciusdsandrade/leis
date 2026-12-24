@@ -39,7 +39,13 @@ NÍVEL D: 24.29
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Hospitalar São José de Jaraguá do Sul / Hospital São José</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 12.846.027/0001-89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2306336</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Waldemiro Mazurechen, nº 80, Bairro: Centro, Jaraguá do Sul/SC, CEP: 89.251-830.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Hospitalar São José de Jaraguá do Sul / Hospital São José
+
+II - CNPJ: 12.846.027/0001-89
+
+III - CNES: 2306336
+
+IV - endereço: Rua Waldemiro Mazurechen, nº 80, Bairro: Centro, Jaraguá do Sul/SC, CEP: 89.251-830.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica, ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL C: 24.28
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Real Sociedade Portuguesa de Beneficência / Hospital Português</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.166.416/0001-51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0004251</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Princesa Isabel, nº 914, Bairro: Barra Avenida, Salvador/BA, CEP: 40.140-901.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Real Sociedade Portuguesa de Beneficência / Hospital Português
+
+II - CNPJ: 15.166.416/0001-51
+
+III - CNES: 0004251
+
+IV - endereço: Avenida Princesa Isabel, nº 914, Bairro: Barra Avenida, Salvador/BA, CEP: 40.140-901.
 
 **Art. 3º** Fica concedida classificação, de acordo com a complexidade tecnológica, ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +67,13 @@ NÍVEL A: 24.26
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Congregação de Santa Catarina / Hospital Santa Isabel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.922.168/0052-26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2558246</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Floriano Peixoto, nº 300, Bairro: Centro, Blumenau/SC, CEP: 89.010-906.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Congregação de Santa Catarina / Hospital Santa Isabel
+
+II - CNPJ: 60.922.168/0052-26
+
+III - CNES: 2558246
+
+IV - endereço: Rua Floriano Peixoto, nº 300, Bairro: Centro, Blumenau/SC, CEP: 89.010-906.
 
 **Art. 4º** Fica concedida classificação, de acordo com a complexidade tecnológica, ao estabelecimento de saúde a seguir identificado:
 
@@ -63,7 +81,13 @@ NÍVEL C: 24.28
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Londrina - ISCAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 78.614.971/0001-19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2580055</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Espirito Santo, nº 523, Bairro: Centro, Londrina/PR, CEP: 86.010-510.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade da Santa Casa de Londrina - ISCAL
+
+II - CNPJ: 78.614.971/0001-19
+
+III - CNES: 2580055
+
+IV - endereço: Rua Espirito Santo, nº 523, Bairro: Centro, Londrina/PR, CEP: 86.010-510.
 
 **Art. 5º** Fica concedida classificação, de acordo com a complexidade tecnológica, ao estabelecimento de saúde a seguir identificado:
 
@@ -71,7 +95,13 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital São Paulo - Hospital de Ensino da UNIFESP São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 61.699.567/0001-92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2077485</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Napoleão de Barros, nº 715, Bairro: Vila Clementino, São Paulo/SP, CEP: 04.024-002.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital São Paulo - Hospital de Ensino da UNIFESP São Paulo
+
+II - CNPJ: 61.699.567/0001-92
+
+III - CNES: 2077485
+
+IV - endereço: Rua Napoleão de Barros, nº 715, Bairro: Vila Clementino, São Paulo/SP, CEP: 04.024-002.
 
 **Art. 6º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

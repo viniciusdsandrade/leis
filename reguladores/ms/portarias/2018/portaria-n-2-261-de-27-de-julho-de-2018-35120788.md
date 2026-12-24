@@ -49,8 +49,12 @@ GILBERTO OCCHI
 
 ## ANEXO I — Unidade de Pronto Atendimento (UPA 24h)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Portaria de habilitação em custeio</p></td><td><p>Custeio anual</p></td><td><p>Gestão do recurso</p></td></tr><tr><td><p>RJ</p></td><td><p>Itaguaí</p></td><td><p>330200</p></td><td><p>6629385</p></td><td><p>UPA 24h, Porte III</p></td><td><p>nº 3.657, de 24/11/2010</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Estadual</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | Portaria de habilitação em custeio | Custeio anual | Gestão do recurso |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Itaguaí | 330200 | 6629385 | UPA 24h, Porte III | nº 3.657, de 24/11/2010 | R$ 3.000.000,00 | Estadual |
 
 ## ANEXO II — Unidade de Pronto Atendimento (UPA 24h)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Portaria de Qualificação</p></td><td><p>Qualificação anual</p></td><td><p>Gestão do recurso</p></td></tr><tr><td><p>RJ</p></td><td><p>Itaguaí</p></td><td><p>330200</p></td><td><p>6629385</p></td><td><p>UPA 24h, Porte III</p></td><td><p>nº 1.503, de 12/7/2012</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | Portaria de Qualificação | Qualificação anual | Gestão do recurso |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Itaguaí | 330200 | 6629385 | UPA 24h, Porte III | nº 1.503, de 12/7/2012 | R$ 3.000.000,00 | Municipal |

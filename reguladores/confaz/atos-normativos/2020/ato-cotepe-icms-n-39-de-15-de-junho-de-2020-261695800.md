@@ -25,7 +25,9 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Fazenda do Estado de
 
 **Art. 1º** Fica incluído no Anexo Único do Ato COTEPE/ICMS 67/19, de 3 de dezembro de 2019, o item 537 no campo referente ao Estado de São Paulo, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>SÃO PAULO</p></td></tr><tr><td><p>537.</p></td><td><p>ROLLS ROYCE BRASIL LTDA</p><p>CNPJ: 59.106.955/0001-70</p><p>I.E: 635.014.003.116</p></td></tr></table>
+| SÃO PAULO |  |
+| --- | --- |
+| 537. | ROLLS ROYCE BRASIL LTDA<br>CNPJ: 59.106.955/0001-70<br>I.E: 635.014.003.116 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

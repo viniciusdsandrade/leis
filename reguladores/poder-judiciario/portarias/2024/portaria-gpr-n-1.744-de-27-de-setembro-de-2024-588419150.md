@@ -21,7 +21,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Alterar a Área de 1 (um) cargo vago de Analista Judiciário, Área Administrativa, discriminado na tabela abaixo, para 1 (um) cargo de Analista Judiciário, Área Apoio Especializado, Especialidade Contabilidade:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Sequencial do Cargo</p></td>      <td rowspan="1" colspan="1"><p>Motivo de Alteração/Vacância do Cargo</p></td>      <td rowspan="1" colspan="1"><p>Ato/número</p></td>      <td rowspan="1" colspan="1"><p>Data do Ato</p></td>      <td rowspan="1" colspan="1"><p>Data Publicação do Ato</p></td>      <td rowspan="1" colspan="1"><p>Órgão de Publicação do Ato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>8785</p></td>      <td rowspan="1" colspan="1"><p>Redistribuído de outro órgão (TRF/5ª Região)</p></td>      <td rowspan="1" colspan="1"><p>Portaria GPR 1648</p></td>      <td rowspan="1" colspan="1"><p>27/08/2024</p></td>      <td rowspan="1" colspan="1"><p>03/09/2024</p></td>      <td rowspan="1" colspan="1"><p>DOU</p></td>     </tr>    </tbody>   </table>
+| Item | Sequencial do Cargo | Motivo de Alteração/Vacância do Cargo | Ato/número | Data do Ato | Data Publicação do Ato | Órgão de Publicação do Ato |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 8785 | Redistribuído de outro órgão (TRF/5ª Região) | Portaria GPR 1648 | 27/08/2024 | 03/09/2024 | DOU |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

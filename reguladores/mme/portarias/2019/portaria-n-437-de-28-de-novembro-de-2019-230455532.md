@@ -137,8 +137,28 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Lorivald Beyer</p></td><td><p>CPF: 180.459.529-20</p></td></tr><tr><td><p>Representante legal: Marcos Holdorf</p></td><td><p>CPF: 928.892.209-15</p></td></tr><tr><td><p>Responsável técnico: Nelson Dornelas</p></td><td><p>CPF: 401.974.419-04</p></td></tr><tr><td><p>Contador: Fabio Darci Kowalski</p></td><td><p>CPF: 000.616.589-36</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>35.457.400,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>23.471.550,00</p></td></tr><tr><td><p>Outros</p></td><td><p>9.145.410,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>68.074.360,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>33.861.820,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>22.614.840,00</p></td></tr><tr><td><p>Outros</p></td><td><p>8.811.600,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>65.288.260,00</p></td></tr><tr><td><p>Período de execução do projeto: De 21 de junho de 2021 a 21 de dezembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Lorivald Beyer | CPF: 180.459.529-20 |
+| Representante legal: Marcos Holdorf | CPF: 928.892.209-15 |
+| Responsável técnico: Nelson Dornelas | CPF: 401.974.419-04 |
+| Contador: Fabio Darci Kowalski | CPF: 000.616.589-36 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 35.457.400,00 |
+| Serviços | 23.471.550,00 |
+| Outros | 9.145.410,00 |
+| Total (1) | 68.074.360,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 33.861.820,00 |
+| Serviços | 22.614.840,00 |
+| Outros | 8.811.600,00 |
+| Total (2) | 65.288.260,00 |
+| Período de execução do projeto: De 21 de junho de 2021 a 21 de dezembro de 2022. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social Cooperativa Geradora de Energia Elétrica e Desenvolvimento Santa Maria - CEESAM</p></td><td><p>CNPJ 85.937.316/0001-67</p></td><td><p>Participação 100%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social Cooperativa Geradora de Energia Elétrica e Desenvolvimento Santa Maria - CEESAM | CNPJ 85.937.316/0001-67 | Participação 100% |

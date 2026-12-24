@@ -21,7 +21,10 @@ Concessão de habilitação provisória para fruição dos benefícios fiscais d
 
 O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribuições que lhe confere o art. 1º da Portaria MDIC nº 267, de 30 de agosto 2013, considerando o disposto na Portaria SDP nº 1, de 18 de setembro de 2013, e o que consta no processo MCTIC nº 01250.009735/2018-57, e no processo MDIC nº 52001.100320/2018-90, resolve:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Circuito impresso com componentes elétricos e eletrônicos, montados, do tipo módulo de memória.</p></td><td><p>Memória iSync Card</p></td></tr><tr><td><p>Circuito impresso com componentes elétricos e eletrônicos, montados, do tipo placa-mãe (motherboard).</p></td><td><p>ISYNC ONE</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Circuito impresso com componentes elétricos e eletrônicos, montados, do tipo módulo de memória. | Memória iSync Card |
+| Circuito impresso com componentes elétricos e eletrônicos, montados, do tipo placa-mãe (motherboard). | ISYNC ONE |
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa CYBERCOM INDÚSTRIA E COMÉRCIO DE PRODUTOS ELETRÔNICOS LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 16.542.617/0001-79, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 

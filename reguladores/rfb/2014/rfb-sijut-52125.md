@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52125/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52125/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52125"
-sha256_texto: "4634ecba12503eef201c602051b7f05133a2a66b3f37777cf33dfe1a40c3c428"
+sha256_texto: "91c12e1eb76a1eb621d04de53729badefa710ccea8ff4ad0fe256def7db5d0a8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MRA nº 12, de 2 de maio de 2014
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>48.350.375/0001-08</p>    </td>    <td>    <p>72.548.860/0001-75</p>    </td>   </tr>  </table>
+| 48.350.375/0001-08 | 72.548.860/0001-75 |
+| --- | --- |

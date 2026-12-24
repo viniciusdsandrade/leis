@@ -27,4 +27,6 @@ JÔFRAN LIMA ROSENO
 
 ## ANEXO I — RESULTADOS FINAIS - PARTICIPANTES APROVADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CÓDIGO DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>211120210371184</p></td>      <td rowspan="1" colspan="1"><p>PITAGORAS PAULO PASSAMANI</p></td>     </tr>    </tbody>   </table>
+| **Nº** | **CÓDIGO DE INSCRIÇÃO** | **NOME** |
+| --- | --- | --- |
+| 1 | 211120210371184 | PITAGORAS PAULO PASSAMANI |

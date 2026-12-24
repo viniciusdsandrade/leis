@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59180/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59180/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59180"
-sha256_texto: "342dd5a642c31df80859a22d7cf8853adba32f2013533fa05cc9f8ad63e5593b"
+sha256_texto: "0403a3da85fcbb67449558d739b524ed6db1361cd98b29b269efa36ae5944c18"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 33, de 5 de dezembro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE SUBSTITUTO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO 
 
 Com fundamento nos §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, fica inscrito no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, o peticionário abaixo identificado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF  			(REGISTRO)</p>  		</td>  		<td>  			<p>N.º  			DO PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WESLEY  			MESQUITA VIANA</p>  		</td>  		<td>  			<p>006.276.352-02</p>  		</td>  		<td>  			<p>12266.723763/2014-02</p>  		</td>  	</tr>  </table>
+| NOME | CPF (REGISTRO) | N.º DO PROCESSO |
+| --- | --- | --- |
+| WESLEY MESQUITA VIANA | 006.276.352-02 | 12266.723763/2014-02 |
 
 Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -39,4 +39,16 @@ ELY HARASAWA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>DATA PREENCHIMENTO GESTÃO</p></td><td><p>QUANTIDADE MENSAL DE METAS ACEITAS</p></td></tr><tr><td><p>1</p></td><td><p>AM</p></td><td><p>Carauari</p></td><td><p>27/04/2020</p></td><td><p>150</p></td></tr><tr><td><p>2</p></td><td><p>BA</p></td><td><p>Correntina</p></td><td><p>17/04/2020</p></td><td><p>100</p></td></tr><tr><td><p>3</p></td><td><p>ES</p></td><td><p>Montanha</p></td><td><p>30/04/2020</p></td><td><p>50</p></td></tr><tr><td><p>4</p></td><td><p>MG</p></td><td><p>Catuti</p></td><td><p>21/04/2020</p></td><td><p>50</p></td></tr><tr><td><p>5</p></td><td><p>MT</p></td><td><p>Santo Antônio do Leverger</p></td><td><p>17/04/2020</p></td><td><p>100</p></td></tr><tr><td><p>6</p></td><td><p>PB</p></td><td><p>Baraúna</p></td><td><p>17/04/2020</p></td><td><p>50</p></td></tr><tr><td><p>7</p></td><td><p>PB</p></td><td><p>Duas Estradas</p></td><td><p>17/04/2020</p></td><td><p>50</p></td></tr><tr><td><p>8</p></td><td><p>PB</p></td><td><p>Pilões</p></td><td><p>24/04/2020</p></td><td><p>100</p></td></tr><tr><td><p>9</p></td><td><p>RJ</p></td><td><p>Miguel Pereira</p></td><td><p>17/04/2020</p></td><td><p>100</p></td></tr><tr><td><p>10</p></td><td><p>RN</p></td><td><p>Japi</p></td><td><p>29/04/2020</p></td><td><p>100</p></td></tr><tr><td><p>11</p></td><td><p>SP</p></td><td><p>Poá</p></td><td><p>22/04/2020</p></td><td><p>500</p></td></tr></table>
+| Nº | UF | MUNICÍPIO | DATA PREENCHIMENTO GESTÃO | QUANTIDADE MENSAL DE METAS ACEITAS |
+| --- | --- | --- | --- | --- |
+| 1 | AM | Carauari | 27/04/2020 | 150 |
+| 2 | BA | Correntina | 17/04/2020 | 100 |
+| 3 | ES | Montanha | 30/04/2020 | 50 |
+| 4 | MG | Catuti | 21/04/2020 | 50 |
+| 5 | MT | Santo Antônio do Leverger | 17/04/2020 | 100 |
+| 6 | PB | Baraúna | 17/04/2020 | 50 |
+| 7 | PB | Duas Estradas | 17/04/2020 | 50 |
+| 8 | PB | Pilões | 24/04/2020 | 100 |
+| 9 | RJ | Miguel Pereira | 17/04/2020 | 100 |
+| 10 | RN | Japi | 29/04/2020 | 100 |
+| 11 | SP | Poá | 22/04/2020 | 500 |

@@ -33,7 +33,25 @@ Em de 9 de julho de 2012, por meio da Circular SECEX no32, de 6 de julho de 2012
 
 Tendo sido verificada a existência de dumping nessas exportações para o Brasil, e de dano à indústria doméstica decorrente de tal prática, a investigação foi encerrada por meio da Resolução CAMEX no124, de 26 de dezembro de 2013, publicada no Diário Oficial da União (DOU), de 27 de dezembro de 2013, com a aplicação de direito antidumping definitivo, na forma de alíquota específica. Posteriormente, em 20 de fevereiro de 2014, publicou-se a Resolução CAMEX no8, de 19 de fevereiro de 2014, por meio da qual se alterou o direito antidumping atribuído ao Produtor/Exportador do Taipé Chinês Li Peng Enterprise Co., Ltd. O quadro a seguir especifica os valores da medida atualmente em vigor.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Direito antidumping aplicado por meio da Resolução CAMEX n o 124, de 2013,</p>  			<p>alterada pela Resolução CAMEX n o 8, de 2013</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>País</p> 			</td> 			<td> 			<p>Produtor/Exportador</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Taipé Chinês</p> 			</td> 			<td> 			<p>Acelon Chem e Fiber Corp.</p> 			</td> 			<td> 			<p>282,97</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>LeaLea Enterprise Co., Ltd.</p>  			<p>Li Peng Enterprise Co. Ltd.</p> 			</td> 			<td> 			<p>445,45</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Evalon Têxtile Co. Ltd., Fabrictex Industrial Co. Ltd., Formosa Chemicals And Fibre Corporation, Formosa Tafetta Co. Ltd., Friocean Industrial Co. Ltd., Fu Ta Material Technology Co. Ltd., Fujian Changle Creator Nylon Industrial Ltd., Golden Light Enterprise Co. Ltd., Hualon Corporation, Lih Shyang Industrial Co. Ltd., Ne Shin Spinning Co. Ltd., Shinkong Sinthetics, Suntex Fiber Co. Ltd., Ta Sheng Fibre Enterprise Co. Ltd., Toung Loong Textile MFG. Co., Ltd., Tri Ocean Têxtile Co. Ltd., United Raw Material Solution Inc., Zig Sheng Industrial Co. Ltd.</p> 			</td> 			<td> 			<p>364,21</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Demais</p> 			</td> 			<td> 			<p>1.629,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Tailândia</p> 			</td> 			<td> 			<p>Thailon Techno Fiber Limited</p> 			</td> 			<td> 			<p>1.146,73</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Demais</p> 			</td> 			<td> 			<p>1.146,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>Fujian Changle Creator Nylon Industrial Co., Ltd.</p> 			</td> 			<td> 			<p>615,31</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Xinhui Dehua Nylon Chips Co., Ltd.</p> 			</td> 			<td> 			<p>1.265,49</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Yiwu Huading Nylon Co., Ltd.</p> 			</td> 			<td> 			<p>334,78</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>World Best Co., Ltd. e Guandong Kaiping Chunhui Co., Ltd.</p> 			</td> 			<td> 			<p>2.409,11</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Changshu Polyamide Fiber Slice Co., Ltd., China Resources Yantai Nylon Co., Ltd., Fabrictex Industrial Co., Ltd. (China), Grand Vision Industrial Limited, Hangzhou Fuxing Group Co.Ltd., Hangzhou Xiaoshan Qianchao Nylon Co., Ltd., Hangzhou Shanshan Qc. Nylon Co. Ltd., Jiangsu Wenfeng Chemical Fiber Group. Co., Ltd., Jinan Trustar International Co., Ltd., Meida Nylon Company Limited., Nilit Nylon Technologies (Suzhou) Co. Ltd., Qingdao Zhongda Chemical Fibre Co., Ltd., Wenda Co. Ltd., Zhejiang Jinshida Chemical Fibre Co., Ltd., Zhejiang Mesbon Chemical Fiber Limited, Zhuji Tms Import And Export Co., Ltd.</p> 			</td> 			<td> 			<p>475,05</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Demais</p> 			</td> 			<td> 			<p>2.409,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coreia do Sul</p> 			</td> 			<td> 			<p>Hyosung Corporation Manufacturer Exporter &amp; Importer</p> 			</td> 			<td> 			<p>156,32</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Kolon Fashion Material Inc.</p> 			</td> 			<td> 			<p>338,10</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Taekwang Industrial Co., Ltd</p> 			</td> 			<td> 			<p>163,25</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Demais</p> 			</td> 			<td> 			<p>3.224,91</p> 			</td> 		</tr> 	</tbody> </table>
+| Direito antidumping aplicado por meio da Resolução CAMEX n o 124, de 2013,<br>alterada pela Resolução CAMEX n o 8, de 2013 |  |  |
+| --- | --- | --- |
+| País | Produtor/Exportador | Margem de Dumping Absoluta (US$/t) |
+| Taipé Chinês | Acelon Chem e Fiber Corp. | 282,97 |
+|  | LeaLea Enterprise Co., Ltd.<br>Li Peng Enterprise Co. Ltd. | 445,45 |
+|  | Evalon Têxtile Co. Ltd., Fabrictex Industrial Co. Ltd., Formosa Chemicals And Fibre Corporation, Formosa Tafetta Co. Ltd., Friocean Industrial Co. Ltd., Fu Ta Material Technology Co. Ltd., Fujian Changle Creator Nylon Industrial Ltd., Golden Light Enterprise Co. Ltd., Hualon Corporation, Lih Shyang Industrial Co. Ltd., Ne Shin Spinning Co. Ltd., Shinkong Sinthetics, Suntex Fiber Co. Ltd., Ta Sheng Fibre Enterprise Co. Ltd., Toung Loong Textile MFG. Co., Ltd., Tri Ocean Têxtile Co. Ltd., United Raw Material Solution Inc., Zig Sheng Industrial Co. Ltd. | 364,21 |
+|  | Demais | 1.629,18 |
+| Tailândia | Thailon Techno Fiber Limited | 1.146,73 |
+|  | Demais | 1.146,73 |
+| China | Fujian Changle Creator Nylon Industrial Co., Ltd. | 615,31 |
+|  | Xinhui Dehua Nylon Chips Co., Ltd. | 1.265,49 |
+|  | Yiwu Huading Nylon Co., Ltd. | 334,78 |
+|  | World Best Co., Ltd. e Guandong Kaiping Chunhui Co., Ltd. | 2.409,11 |
+|  | Changshu Polyamide Fiber Slice Co., Ltd., China Resources Yantai Nylon Co., Ltd., Fabrictex Industrial Co., Ltd. (China), Grand Vision Industrial Limited, Hangzhou Fuxing Group Co.Ltd., Hangzhou Xiaoshan Qianchao Nylon Co., Ltd., Hangzhou Shanshan Qc. Nylon Co. Ltd., Jiangsu Wenfeng Chemical Fiber Group. Co., Ltd., Jinan Trustar International Co., Ltd., Meida Nylon Company Limited., Nilit Nylon Technologies (Suzhou) Co. Ltd., Qingdao Zhongda Chemical Fibre Co., Ltd., Wenda Co. Ltd., Zhejiang Jinshida Chemical Fibre Co., Ltd., Zhejiang Mesbon Chemical Fiber Limited, Zhuji Tms Import And Export Co., Ltd. | 475,05 |
+|  | Demais | 2.409,11 |
+| Coreia do Sul | Hyosung Corporation Manufacturer Exporter &amp; Importer | 156,32 |
+|  | Kolon Fashion Material Inc. | 338,10 |
+|  | Taekwang Industrial Co., Ltd | 163,25 |
+|  | Demais | 3.224,91 |
 
 1.2. De outros procedimentos
 
@@ -151,7 +169,15 @@ Com base no § 1odo art. 52 do Decreto no8.058, de 2013, equipe da autoridade in
 
 O quadro a seguir sumariza as informações relativas às solicitações de anuência para a realização das verificações in loco nos produtores/exportadores que responderam tempestivamente o questionário do produtor/exportador e as solicitações de informações complementares enviadas:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Empresa</p> 			</td> 			<td> 			<p>Origem</p> 			</td> 			<td> 			<p>Ofício n o </p> 			</td> 			<td> 			<p>Data sugerida</p> 			</td> 			<td> 			<p>Data da anuência</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Taekwang</p> 			</td> 			<td> 			<p>Coreia do Sul</p> 			</td> 			<td> 			<p>2.517</p> 			</td> 			<td> 			<p>1 o a 5 de julho de 2019</p> 			</td> 			<td> 			<p>30.04.2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Hyosung</p> 			</td> 			<td> 			<p>Coreia do Sul</p> 			</td> 			<td> 			<p>2.518</p> 			</td> 			<td> 			<p>8 a 12 de julho de 2019</p> 			</td> 			<td> 			<p>30.04.2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LeaLea e Li Peng</p> 			</td> 			<td> 			<p>Taipei Chinês</p> 			</td> 			<td> 			<p>2.519</p> 			</td> 			<td> 			<p>1 o a 5 de julho de 2019</p> 			</td> 			<td> 			<p>30.04.2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Zig Sheng</p> 			</td> 			<td> 			<p>Taipei Chinês</p> 			</td> 			<td> 			<p>2.520</p> 			</td> 			<td> 			<p>24 a 28 de junho de 2019</p> 			</td> 			<td> 			<p>30.04.2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acelon</p> 			</td> 			<td> 			<p>Taipei Chinês</p> 			</td> 			<td> 			<p>2.554</p> 			</td> 			<td> 			<p>10 a 14 de junho de 2019</p> 			</td> 			<td> 			<p>07.05.2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Yiwu Huading</p> 			</td> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>2.522</p> 			</td> 			<td> 			<p>27 a 31 de maio de 2019</p> 			</td> 			<td> 			<p>07.05.2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Zhejiang Jinshida</p> 			</td> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>2.523</p> 			</td> 			<td> 			<p>3 a 7 de junho de 2019</p> 			</td> 			<td> 			<p>08.05.2019</p> 			</td> 		</tr> 	</tbody> </table>
+| Empresa | Origem | Ofício n o | Data sugerida | Data da anuência |
+| --- | --- | --- | --- | --- |
+| Taekwang | Coreia do Sul | 2.517 | 1 o a 5 de julho de 2019 | 30.04.2019 |
+| Hyosung | Coreia do Sul | 2.518 | 8 a 12 de julho de 2019 | 30.04.2019 |
+| LeaLea e Li Peng | Taipei Chinês | 2.519 | 1 o a 5 de julho de 2019 | 30.04.2019 |
+| Zig Sheng | Taipei Chinês | 2.520 | 24 a 28 de junho de 2019 | 30.04.2019 |
+| Acelon | Taipei Chinês | 2.554 | 10 a 14 de junho de 2019 | 07.05.2019 |
+| Yiwu Huading | China | 2.522 | 27 a 31 de maio de 2019 | 07.05.2019 |
+| Zhejiang Jinshida | China | 2.523 | 3 a 7 de junho de 2019 | 08.05.2019 |
 
 À exceção da verificação in loco no exportador Zhejiang Jinshida, cujo início somente se deu em 5 de junho de 2019, por solicitação da empresa, conforme consta da respectiva ata de verificação juntada aos autos do processo em 24 de junho de 2019, todas as demais verificações foram cumpridas nos prazos sugeridos e anuídos pelas empresas.
 
@@ -195,7 +221,14 @@ Em 26 de junho de 2019, foram notificadas todas as partes interessadas da realiz
 
 A Circular SECEX no35, de 27 de maio de 2019 (D.O.U de 28 de maio de 2019) prorrogou por até 2 meses os prazos para conclusão da revisão. Ademais, foram apresentados os prazos a que fazem referência os arts. 59 a 63 do Decreto no8.058, de 2013, conforme estabelecido pelo § 5odo art. 65 do Regulamento Brasileiro. Tais prazos servirão de parâmetro para o restante da presente revisão e são apresentados na tabela a seguir:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Disposição legal</p>  			<p>Decreto n o 8.058, de 2013</p> 			</td> 			<td> 			<p>Prazos</p> 			</td> 			<td> 			<p>Datas previstas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>Expedição, pela SDCOM, do parecer de determinação preliminar</p> 			</td> 			<td> 			<p>29/08/2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Art. 59</p> 			</td> 			<td> 			<p>Encerramento da fase probatória da revisão</p> 			</td> 			<td> 			<p>19/09/2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Art. 60</p> 			</td> 			<td> 			<p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p> 			</td> 			<td> 			<p>09/10/2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Art. 61</p> 			</td> 			<td> 			<p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p> 			</td> 			<td> 			<p>30/10/2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Art. 62</p> 			</td> 			<td> 			<p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e encerramento da fase de instrução do processo</p> 			</td> 			<td> 			<p>19/11/2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Art. 63</p> 			</td> 			<td> 			<p>Expedição, pela SDCOM, do parecer de determinação final</p> 			</td> 			<td> 			<p>04/12/2019</p> 			</td> 		</tr> 	</tbody> </table>
+| Disposição legal<br>Decreto n o 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| - | Expedição, pela SDCOM, do parecer de determinação preliminar | 29/08/2019 |
+| Art. 59 | Encerramento da fase probatória da revisão | 19/09/2019 |
+| Art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 09/10/2019 |
+| Art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 30/10/2019 |
+| Art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e encerramento da fase de instrução do processo | 19/11/2019 |
+| Art. 63 | Expedição, pela SDCOM, do parecer de determinação final | 04/12/2019 |
 
 3\. DO PRODUTO E DA SIMILARIDADE
 
@@ -249,13 +282,49 @@ Ademais, o produto similar está sujeito às mesmas normas listadas no item 3.1 
 
 O produto objeto da presente revisão classifica-se nos itens 5402.31.11, 5402.31.19 e 5402.45.20 da NCM, descritos a seguir:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>NCM</p> 			</td> 			<td> 			<p>Descrição da TEC</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>54.02</p> 			</td> 			<td> 			<p>Fios de filamentos sintéticos (exceto linhas para costurar), não acondicionados para venda a retalho, incluídos os monofilamentos sintéticos com menos de 67 decitex.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5402.31.11</p> 			</td> 			<td> 			<p>Fios texturizados de náilon, tintos, de título igual ou inferior a 50 tex por fio simples.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5402.31.19</p> 			</td> 			<td> 			<p>Outros fios de náilon texturizados, de título igual ou inferior a 50 tex por fio simples.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5402.45.20</p> 			</td> 			<td> 			<p>Outros fios de náilon, simples, sem torção ou com torção não superior a 50 voltas por metro.</p> 			</td> 		</tr> 	</tbody> </table>
+| NCM | Descrição da TEC |
+| --- | --- |
+| 54.02 | Fios de filamentos sintéticos (exceto linhas para costurar), não acondicionados para venda a retalho, incluídos os monofilamentos sintéticos com menos de 67 decitex. |
+| 5402.31.11 | Fios texturizados de náilon, tintos, de título igual ou inferior a 50 tex por fio simples. |
+| 5402.31.19 | Outros fios de náilon texturizados, de título igual ou inferior a 50 tex por fio simples. |
+| 5402.45.20 | Outros fios de náilon, simples, sem torção ou com torção não superior a 50 voltas por metro. |
 
 Registre-se que, durante todo o período de dano, qual seja, de julho de 2013 a junho de 2018, a alíquota do imposto de importação manteve-se em 18% para todas as NCMs envolvidas. Há, no entanto, Acordos de Complementação Econômica (ACE), de Livre Comércio (ALC) e de Preferências Tarifárias (APTR) celebrados pelo Brasil, que reduzem a alíquota do Imposto de Importação incidente sobre o produto sob análise. A tabela a seguir apresenta, por país, a preferência tarifária concedida e seu respectivo Acordo:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preferências Tarifárias</p>  			<p>Subposição Sistema Harmonizado 5402.31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>País</p> 			</td> 			<td> 			<p>Acordo</p> 			</td> 			<td> 			<p>Data do Acordo</p> 			</td> 			<td> 			<p>Nomenclatura</p> 			</td> 			<td> 			<p>Preferência (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Argentina</p> 			</td> 			<td> 			<p>APTR04 - Argentina - Brasil</p> 			</td> 			<td> 			<p>28/12/1984</p> 			</td> 			<td> 			<p>NALADI/SH</p> 			</td> 			<td> 			<p>20%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Argentina</p> 			</td> 			<td> 			<p>ACE 18 - Mercosul</p> 			</td> 			<td> 			<p>20/11/1991</p> 			</td> 			<td> 			<p>NCM</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Argentina</p> 			</td> 			<td> 			<p>ACE 18 - Mercosul</p> 			</td> 			<td> 			<p>20/11/1991</p> 			</td> 			<td> 			<p>NCM</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bolívia</p> 			</td> 			<td> 			<p>APTR04 - Brasil - Bolivia</p> 			</td> 			<td> 			<p>28/12/1984</p> 			</td> 			<td> 			<p>NALADI/SH 96</p> 			</td> 			<td> 			<p>48%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bolívia</p> 			</td> 			<td> 			<p>ACE36-Mercosul-Bolivia</p> 			</td> 			<td> 			<p>28/05/1997</p> 			</td> 			<td> 			<p>NALADI/SH</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Chile</p> 			</td> 			<td> 			<p>ACE35-Mercosul-Chile</p> 			</td> 			<td> 			<p>19/11/1996</p> 			</td> 			<td> 			<p>NALADI/SH</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Colômbia</p> 			</td> 			<td> 			<p>APTR04 - Colômbia - Brasil</p> 			</td> 			<td> 			<p>28/12/1984</p> 			</td> 			<td> 			<p>NALADI/SH 96</p> 			</td> 			<td> 			<p>28%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Colômbia</p> 			</td> 			<td> 			<p>ACE59 - Mercosul - Colômbia</p> 			</td> 			<td> 			<p>31/01/2005</p> 			</td> 			<td> 			<p>NALADI/SH</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cuba</p> 			</td> 			<td> 			<p>APTR04 - Cuba - Brasil</p> 			</td> 			<td> 			<p>28/12/1984</p> 			</td> 			<td> 			<p>NALADI/SH</p> 			</td> 			<td> 			<p>28%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Equador</p> 			</td> 			<td> 			<p>APTR04 - Equador - Brasil</p> 			</td> 			<td> 			<p>28/12/1984</p> 			</td> 			<td> 			<p>NALADI/SH</p> 			</td> 			<td> 			<p>40%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Equador</p> 			</td> 			<td> 			<p>ACE 59 - Mercosul - Equador</p> 			</td> 			<td> 			<p>31/01/2005</p> 			</td> 			<td> 			<p>NALADI/SH</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Israel</p> 			</td> 			<td> 			<p>ALC-Mercosul-Israel</p> 			</td> 			<td> 			<p>27/04/2010</p> 			</td> 			<td> 			<p>NCM 2004</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>México</p> 			</td> 			<td> 			<p>APTR04 - Mexico - Brasil</p> 			</td> 			<td> 			<p>28/12/1984</p> 			</td> 			<td> 			<p>NALADI/SH 96</p> 			</td> 			<td> 			<p>20%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>México</p> 			</td> 			<td> 			<p>ACE53-Brasil-México</p> 			</td> 			<td> 			<p>23/09/2002</p> 			</td> 			<td> 			<p>NALADI/SH</p> 			</td> 			<td> 			<p>25%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Paraguai</p> 			</td> 			<td> 			<p>APTR04 - Paraguai - Brasil</p> 			</td> 			<td> 			<p>28/12/1984</p> 			</td> 			<td> 			<p>NALADI/SH</p> 			</td> 			<td> 			<p>48%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Paraguai</p> 			</td> 			<td> 			<p>ACE 18 - Mercosul</p> 			</td> 			<td> 			<p>20/11/1991</p> 			</td> 			<td> 			<p>NCM</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Paraguai</p> 			</td> 			<td> 			<p>ACE 18 - Mercosul</p> 			</td> 			<td> 			<p>20/11/1991</p> 			</td> 			<td> 			<p>NCM</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Peru</p> 			</td> 			<td> 			<p>APTR04 - Peru - Brasil</p> 			</td> 			<td> 			<p>28/12/1984</p> 			</td> 			<td> 			<p>NALADI/SH</p> 			</td> 			<td> 			<p>14%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Peru</p> 			</td> 			<td> 			<p>ACE 58 - Mercosul-Peru</p> 			</td> 			<td> 			<p>29/12/2005</p> 			</td> 			<td> 			<p>NALADI/SH</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Uruguai</p> 			</td> 			<td> 			<p>APTR04 - Uruguai - Brasil</p> 			</td> 			<td> 			<p>28/12/1984</p> 			</td> 			<td> 			<p>NALADI/SH 96</p> 			</td> 			<td> 			<p>28%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Uruguai</p> 			</td> 			<td> 			<p>ACE 18 - Mercosul</p> 			</td> 			<td> 			<p>20/11/1991</p> 			</td> 			<td> 			<p>NCM</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 	</tbody> </table>
+| Preferências Tarifárias<br>Subposição Sistema Harmonizado 5402.31 |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| País | Acordo | Data do Acordo | Nomenclatura | Preferência (%) |
+| Argentina | APTR04 - Argentina - Brasil | 28/12/1984 | NALADI/SH | 20% |
+| Argentina | ACE 18 - Mercosul | 20/11/1991 | NCM | 100% |
+| Argentina | ACE 18 - Mercosul | 20/11/1991 | NCM | 100% |
+| Bolívia | APTR04 - Brasil - Bolivia | 28/12/1984 | NALADI/SH 96 | 48% |
+| Bolívia | ACE36-Mercosul-Bolivia | 28/05/1997 | NALADI/SH | 100% |
+| Chile | ACE35-Mercosul-Chile | 19/11/1996 | NALADI/SH | 100% |
+| Colômbia | APTR04 - Colômbia - Brasil | 28/12/1984 | NALADI/SH 96 | 28% |
+| Colômbia | ACE59 - Mercosul - Colômbia | 31/01/2005 | NALADI/SH | 100% |
+| Cuba | APTR04 - Cuba - Brasil | 28/12/1984 | NALADI/SH | 28% |
+| Equador | APTR04 - Equador - Brasil | 28/12/1984 | NALADI/SH | 40% |
+| Equador | ACE 59 - Mercosul - Equador | 31/01/2005 | NALADI/SH | 100% |
+| Israel | ALC-Mercosul-Israel | 27/04/2010 | NCM 2004 | 100% |
+| México | APTR04 - Mexico - Brasil | 28/12/1984 | NALADI/SH 96 | 20% |
+| México | ACE53-Brasil-México | 23/09/2002 | NALADI/SH | 25% |
+| Paraguai | APTR04 - Paraguai - Brasil | 28/12/1984 | NALADI/SH | 48% |
+| Paraguai | ACE 18 - Mercosul | 20/11/1991 | NCM | 100% |
+| Paraguai | ACE 18 - Mercosul | 20/11/1991 | NCM | 100% |
+| Peru | APTR04 - Peru - Brasil | 28/12/1984 | NALADI/SH | 14% |
+| Peru | ACE 58 - Mercosul-Peru | 29/12/2005 | NALADI/SH | 100% |
+| Uruguai | APTR04 - Uruguai - Brasil | 28/12/1984 | NALADI/SH 96 | 28% |
+| Uruguai | ACE 18 - Mercosul | 20/11/1991 | NCM | 100% |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preferências Tarifárias</p>  			<p>Subposição Sistema Harmonizado 5402.45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>País</p> 			</td> 			<td> 			<p>Acordo</p> 			</td> 			<td> 			<p>Data do Acordo</p> 			</td> 			<td> 			<p>Nomenclatura</p> 			</td> 			<td> 			<p>Preferência (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Argentina</p> 			</td> 			<td> 			<p>ACE 18 - Mercosul</p> 			</td> 			<td> 			<p>20/11/1991</p> 			</td> 			<td> 			<p>NCM</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Argentina</p> 			</td> 			<td> 			<p>ACE 18 - Mercosul</p> 			</td> 			<td> 			<p>20/11/1991</p> 			</td> 			<td> 			<p>NCM</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Paraguai</p> 			</td> 			<td> 			<p>ACE 18 - Mercosul</p> 			</td> 			<td> 			<p>20/11/1991</p> 			</td> 			<td> 			<p>NCM</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Paraguai</p> 			</td> 			<td> 			<p>ACE 18 - Mercosul</p> 			</td> 			<td> 			<p>20/11/1991</p> 			</td> 			<td> 			<p>NCM</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Uruguai</p> 			</td> 			<td> 			<p>ACE 18 - Mercosul</p> 			</td> 			<td> 			<p>20/11/1991</p> 			</td> 			<td> 			<p>NCM</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Uruguai</p> 			</td> 			<td> 			<p>ACE 18 - Mercosul</p> 			</td> 			<td> 			<p>20/11/1991</p> 			</td> 			<td> 			<p>NCM</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 	</tbody> </table>
+| Preferências Tarifárias<br>Subposição Sistema Harmonizado 5402.45 |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| País | Acordo | Data do Acordo | Nomenclatura | Preferência (%) |
+| Argentina | ACE 18 - Mercosul | 20/11/1991 | NCM | 100% |
+| Argentina | ACE 18 - Mercosul | 20/11/1991 | NCM | 100% |
+| Paraguai | ACE 18 - Mercosul | 20/11/1991 | NCM | 100% |
+| Paraguai | ACE 18 - Mercosul | 20/11/1991 | NCM | 100% |
+| Uruguai | ACE 18 - Mercosul | 20/11/1991 | NCM | 100% |
+| Uruguai | ACE 18 - Mercosul | 20/11/1991 | NCM | 100% |
 
 3.4. Da similaridade
 
@@ -397,7 +466,16 @@ A peticionária informou ainda utilizar outros insumos na fabricação de fios d
 
 A tabela a seguir resume os custos apurados para as rubricas identificadas como matérias-primas.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Custo da matéria-prima [CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>a. Polímero PA Standard Fiber (US$/t)</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>b. Consumo Poliamida (kg / 1 kg de fios de náilon)</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>c. Custo Poliamida (US$/t de fios de náilon) = a*b</p> 			</td> 			<td> 			<p>2.147,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>d. Consumo dióxido de titânio (custo dióxido/custo poliamida)</p> 			</td> 			<td> 			<p>[CONF]%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>e. Custo dióxido de titânio (US$/t de fios de náilon) = c*d</p> 			</td> 			<td> 			<p>32,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>f. Consumo outros insumos (custo outros insumos/custo poliamida)</p> 			</td> 			<td> 			<p>[CONF]%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>g. Custo outros insumos (US$/t de fios de náilon) = c*f</p> 			</td> 			<td> 			<p>81,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>h. Custo total de matéria-prima (US$/ t fios de náilon)</p> 			</td> 			<td> 			<p>2.262,15</p> 			</td> 		</tr> 	</tbody> </table>
+| Custo da matéria-prima [CONFIDENCIAL] |  |
+| --- | --- |
+| a. Polímero PA Standard Fiber (US$/t) | [CONF] |
+| b. Consumo Poliamida (kg / 1 kg de fios de náilon) | [CONF] |
+| c. Custo Poliamida (US$/t de fios de náilon) = a\*b | 2.147,68 |
+| d. Consumo dióxido de titânio (custo dióxido/custo poliamida) | [CONF]% |
+| e. Custo dióxido de titânio (US$/t de fios de náilon) = c\*d | 32,64 |
+| f. Consumo outros insumos (custo outros insumos/custo poliamida) | [CONF]% |
+| g. Custo outros insumos (US$/t de fios de náilon) = c\*f | 81,83 |
+| h. Custo total de matéria-prima (US$/ t fios de náilon) | 2.262,15 |
 
 5.1.1.1.2. Da mão de obra direta
 
@@ -459,23 +537,47 @@ O coeficiente foi aplicado sobre o somatório dos custos [CONFIDENCIAL] da China
 
 O custo de produção na China, por conseguinte, pode ser consolidado como abaixo:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Custo de produção</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>a. Matérias-primas (US$/t)</p> 			</td> 			<td> 			<p>2.262,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>b. Mão de obra direta (US$/t)</p> 			</td> 			<td> 			<p>141,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>c. Energia elétrica (US$/t)</p> 			</td> 			<td> 			<p>868,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>d. Embalagem (US$/t)</p> 			</td> 			<td> 			<p>38,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>e. Outros custos variáveis (US$/t)</p> 			</td> 			<td> 			<p>69,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>f. Outros custos fixos (US$/t)</p> 			</td> 			<td> 			<p>243,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>g. Depreciação (US$/t)</p> 			</td> 			<td> 			<p>70,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>h. Custo após depreciação (US$/ t fios de náilon)</p> 			</td> 			<td> 			<p>3.692,70</p> 			</td> 		</tr> 	</tbody> </table>
+| Custo de produção |  |
+| --- | --- |
+| a. Matérias-primas (US$/t) | 2.262,15 |
+| b. Mão de obra direta (US$/t) | 141,18 |
+| c. Energia elétrica (US$/t) | 868,32 |
+| d. Embalagem (US$/t) | 38,44 |
+| e. Outros custos variáveis (US$/t) | 69,00 |
+| f. Outros custos fixos (US$/t) | 243,25 |
+| g. Depreciação (US$/t) | 70,35 |
+| h. Custo após depreciação (US$/ t fios de náilon) | 3.692,70 |
 
 Para apuração das despesas operacionais na China, a peticionária apresentou o balanço de 2017 da empresa chinesa [CONFIDENCIAL] e sugeriu que o percentual de [CONFIDENCIAL] %, obtido da divisão entre o total das despesas e o faturamento com vendas, fosse aplicado ao custo de produção apurado na China. Entretanto, para fins de construção do valor normal na China, ajustou-se a metodologia proposta pela peticionária para refletir a relação entre as despesas operacionais da empresa (exclusive "Asset Impairment") e o custo do produto vendido.
 
 Cumpre ressaltar que se adotou postura conservadora ao se desconsiderar a rubrica referente à imparidade de ativos, para evitar distorções no valor normal ocasionadas por gastos alheios ao objeto social da empresa, já que ainda não se dispõe de detalhamento suficiente dos tipos de despesas e receitas, assim como dos respectivos valores, que as compõem.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Percentuais de Despesas e Lucro - Empresa [CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Valores (mil RMB)</p> 			</td> 			<td> 			<p>Percentuais (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CPV</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas comercias</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>2,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas administrativas</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>6,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas financeiras</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>0,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Lucro</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>5,06</p> 			</td> 		</tr> 	</tbody> </table>
+| Percentuais de Despesas e Lucro - Empresa [CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | Valores (mil RMB) | Percentuais (%) |
+| CPV | [CONF] | 100,0 |
+| Despesas comercias | [CONF] | 2,05 |
+| Despesas administrativas | [CONF] | 6,93 |
+| Despesas financeiras | [CONF] | 0,61 |
+| Lucro | [CONF] | 5,06 |
 
 Da mesma forma, o percentual apresentado pela peticionária para a apuração do lucro na China contemplou a divisão entre o total das despesas da empresa mencionada e o seu faturamento com vendas. Entendeu-se, portanto, que a metodologia deveria ser ajustada para refletir a relação entre o lucro da empresa chinesa e o custo do produto vendido, para que o percentual pudesse ser aplicado ao custo construído conforme metodologia descrita acima.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Despesas Operacionais e Lucro na China (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Percentuais (%)</p> 			</td> 			<td> 			<p>Fio de náilon (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Custo após a depreciação</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>3.692,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas financeiras, gerais e administrativas</p> 			</td> 			<td> 			<p>9,60</p> 			</td> 			<td> 			<p>354,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Lucro</p> 			</td> 			<td> 			<p>5,06</p> 			</td> 			<td> 			<p>186,85</p> 			</td> 		</tr> 	</tbody> </table>
+| Despesas Operacionais e Lucro na China (US$/t) |  |  |
+| --- | --- | --- |
+|  | Percentuais (%) | Fio de náilon (US$/t) |
+| Custo após a depreciação | 100,0 | 3.692,70 |
+| Despesas financeiras, gerais e administrativas | 9,60 | 354,50 |
+| Lucro | 5,06 | 186,85 |
 
 5.1.1.1.9 Do valor normal construído
 
 Considerando os valores apresentados no item precedente, calculou-se o valor normal construído para a China por meio da soma do custo após a depreciação, as despesas operacionais e o lucro, conforme tabela abaixo.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Valor Normal Construído na China (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Fios de náilon (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor normal construído</p> 			</td> 			<td> 			<p>4.234,05</p> 			</td> 		</tr> 	</tbody> </table>
+| Valor Normal Construído na China (US$/t) |  |
+| --- | --- |
+|  | Fios de náilon (US$/t) |
+| Valor normal construído | 4.234,05 |
 
 Considerou-se, para fins de início da investigação, que o valor normal construído se encontra na condição delivered. Inferiu-se, nesse sentido, que as despesas comerciais abarcam os gastos com frete da empresa chinesa, cujos dados serviram de base para o cálculo das despesas operacionais e lucro.
 
@@ -485,7 +587,10 @@ De acordo com o art. 18 do Decreto no8.058, de 2013, o preço de exportação, c
 
 Para fins de apuração do preço de exportação de fios de náilon da China para o Brasil, foram consideradas as respectivas exportações destinadas ao mercado brasileiro, efetuadas no período de investigação de indícios de continuação/retomada de dumping, ou seja, de julho de 2017 a junho de 2018. Os dados referentes aos preços de exportação foram apurados tendo por base os dados detalhados das importações brasileiras, disponibilizados pela RFB, na condição FOB, excluindo-se as importações de produtos não abrangidos pelo escopo da investigação, conforme definição constante do item 3.1.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço de Exportação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor FOB (Mil US$)</p> 			</td> 			<td> 			<p>Volume (t)</p> 			</td> 			<td> 			<p>Preço de Exportação FOB (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>48.404.101,23</p> 			</td> 			<td> 			<p>14.024,23</p> 			</td> 			<td> 			<p>3.451,46</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço de Exportação |  |  |
+| --- | --- | --- |
+| Valor FOB (Mil US$) | Volume (t) | Preço de Exportação FOB (US$/t) |
+| 48.404.101,23 | 14.024,23 | 3.451,46 |
 
 Dessa forma, dividindo-se o valor total FOB das importações do produto objeto da revisão, no período de investigação de indícios de continuação/retomada de dumping, pelo respectivo volume importado, em toneladas, obteve-se o preço de exportação da China de US$ 3.451,46/t (três mil quatrocentos e cinquenta e um dólares estadunidenses e quarenta e seis centavos por tonelada).
 
@@ -497,7 +602,10 @@ Para fins de início da revisão, considerou-se que o frete interno na China, re
 
 Apresentam-se a seguir as margens de dumping absoluta e relativa apuradas para a China.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Margem de Dumping</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4.234,05</p> 			</td> 			<td> 			<p>3.451,46</p> 			</td> 			<td> 			<p>782,59</p> 			</td> 			<td> 			<p>22,7%</p> 			</td> 		</tr> 	</tbody> </table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal<br>US$/t | Preço de Exportação<br>US$/t | Margem de Dumping Absoluta<br>US$/t | Margem de Dumping Relativa<br>(%) |
+| 4.234,05 | 3.451,46 | 782,59 | 22,7% |
 
 Desse modo, para fins de início desta revisão, apurou-se que a margem de dumping da China alcançou US$ 782,59/t (setecentos e oitenta e dois dólares estadunidenses e cinquenta e nove centavos por tonelada).
 
@@ -525,7 +633,16 @@ Por fim, com relação aos outros insumos, calculou-se a média do custo efetivo
 
 A tabela a seguir resume os custos unitários apurados para as rubricas identificadas como matérias-primas.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Custo da matéria-prima [CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>a. Polímero PA Standard Fiber (US$/t)</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>b. Consumo Poliamida (kg / 1 kg de fios de náilon)</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>c. Custo Poliamida (US$/t de fios de náilon) = a*b</p> 			</td> 			<td> 			<p>2.324,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>d. Consumo dióxido de titânio (custo dióxido/custo poliamida)</p> 			</td> 			<td> 			<p>[CONF]%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>e. Custo dióxido de titânio (US$/t de fios de náilon) = c*f</p> 			</td> 			<td> 			<p>35,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>f. Consumo outros insumos (custo outros insumos/custo poliamida)</p> 			</td> 			<td> 			<p>[CONF]%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>g. Custo outros insumos (US$/t de fios de náilon) = c*h</p> 			</td> 			<td> 			<p>88,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>h. Custo total da matéria-prima (US$/ t fios de náilon)</p> 			</td> 			<td> 			<p>2.447,87</p> 			</td> 		</tr> 	</tbody> </table>
+| Custo da matéria-prima [CONFIDENCIAL] |  |
+| --- | --- |
+| a. Polímero PA Standard Fiber (US$/t) | [CONF] |
+| b. Consumo Poliamida (kg / 1 kg de fios de náilon) | [CONF] |
+| c. Custo Poliamida (US$/t de fios de náilon) = a\*b | 2.324,00 |
+| d. Consumo dióxido de titânio (custo dióxido/custo poliamida) | [CONF]% |
+| e. Custo dióxido de titânio (US$/t de fios de náilon) = c\*f | 35,32 |
+| f. Consumo outros insumos (custo outros insumos/custo poliamida) | [CONF]% |
+| g. Custo outros insumos (US$/t de fios de náilon) = c\*h | 88,54 |
+| h. Custo total da matéria-prima (US$/ t fios de náilon) | 2.447,87 |
 
 5.1.2.1.2. Da mão de obra direta
 
@@ -579,7 +696,16 @@ A peticionária esclareceu que não foi possível identificar uma fonte na orige
 
 O coeficiente foi aplicado sobre o somatório dos custos [CONFIDENCIAL] da Coreia do Sul. Relembre-se que o custo com mão de obra direta foi corrigido, ocasionando alteração no custo com depreciação para US$ 181,81 por tonelada de fios de náilon fabricada.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Custo de produção</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>a. Matérias-primas (US$/t)</p> 			</td> 			<td> 			<p>2.447,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>b. Mão de obra direta (US$/t)</p> 			</td> 			<td> 			<p>364,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>c. Energia elétrica (US$/t)</p> 			</td> 			<td> 			<p>522,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>d. Embalagem (US$/t)</p> 			</td> 			<td> 			<p>41,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>e. Outros custos variáveis (US$/t)</p> 			</td> 			<td> 			<p>157,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>f. Outros custos fixos (US$/t)</p> 			</td> 			<td> 			<p>628,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>g. Depreciação (US$/t)</p> 			</td> 			<td> 			<p>181,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>h. Custo após depreciação (US$/ t fios de náilon)</p> 			</td> 			<td> 			<p>4.344,32</p> 			</td> 		</tr> 	</tbody> </table>
+| Custo de produção |  |
+| --- | --- |
+| a. Matérias-primas (US$/t) | 2.447,87 |
+| b. Mão de obra direta (US$/t) | 364,86 |
+| c. Energia elétrica (US$/t) | 522,23 |
+| d. Embalagem (US$/t) | 41,60 |
+| e. Outros custos variáveis (US$/t) | 157,30 |
+| f. Outros custos fixos (US$/t) | 628,65 |
+| g. Depreciação (US$/t) | 181,81 |
+| h. Custo após depreciação (US$/ t fios de náilon) | 4.344,32 |
 
 Para a apuração das despesas operacionais na Coreia do Sul, a peticionária apresentou o balanço de 2017 da empresa sul-coreana [CONFIDENCIAL], utilizando o percentual de 4,88%, obtido por meio da divisão entre o total das despesas e o faturamento com vendas, e então aplicado ao custo de produção nessa origem.
 
@@ -589,15 +715,29 @@ Assim, para fins de início de revisão de final de período e para construção
 
 Igualmente, o percentual apresentado para o lucro na Coreia do Sul contemplou a divisão entre o total das despesas e o faturamento com vendas. A metodologia foi ajustada para refletir a relação entre o lucro da empresa de Taipé Chinês e o seu custo do produto vendido.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Percentuais de Despesas e Lucro - Empresa [CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Valores (mil TWD)</p> 			</td> 			<td> 			<p>Percentuais (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CPV</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas comerciais</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>4,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas gerais e administrativas</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>1,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Lucro</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>0,72</p> 			</td> 		</tr> 	</tbody> </table>
+| Percentuais de Despesas e Lucro - Empresa [CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | Valores (mil TWD) | Percentuais (%) |
+| CPV | [CONF] | 100,0 |
+| Despesas comerciais | [CONF] | 4,29 |
+| Despesas gerais e administrativas | [CONF] | 1,58 |
+| Lucro | [CONF] | 0,72 |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Despesas Operacionais e Lucro na Coreia do Sul (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Percentuais (%)</p> 			</td> 			<td> 			<p>Fio de náilon (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Custo após a depreciação</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>4.344,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas operacionais</p> 			</td> 			<td> 			<p>5,87</p> 			</td> 			<td> 			<p>255,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Lucro</p> 			</td> 			<td> 			<p>0,72</p> 			</td> 			<td> 			<p>31,28</p> 			</td> 		</tr> 	</tbody> </table>
+| Despesas Operacionais e Lucro na Coreia do Sul (US$/t) |  |  |
+| --- | --- | --- |
+|  | Percentuais (%) | Fio de náilon (US$/t) |
+| Custo após a depreciação | 100,0 | 4.344,32 |
+| Despesas operacionais | 5,87 | 255,01 |
+| Lucro | 0,72 | 31,28 |
 
 5.1.2.1.9. Do valor normal construído
 
 Considerando os valores apresentados no item anterior, calculou-se o valor normal construído para a Coreia do Sul por meio da soma do custo após a depreciação, as despesas operacionais e o lucro, conforme tabela a seguir.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Valor Normal Construído na Coreia do Sul (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Fios de náilon (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor normal construído</p> 			</td> 			<td> 			<p>4.630,61</p> 			</td> 		</tr> 	</tbody> </table>
+| Valor Normal Construído na Coreia do Sul (US$/t) |  |
+| --- | --- |
+|  | Fios de náilon (US$/t) |
+| Valor normal construído | 4.630,61 |
 
 Considerou-se, para fins de início da investigação, que o valor normal construído se encontra na condição delivered, dada a inclusão de despesas comerciais na sua composição. Ademais, essa opção revela-se mais conservadora, dado que prescinde da soma de valor de frete, resultando em valor normal menor.
 
@@ -607,7 +747,10 @@ De acordo com o art. 18 do Decreto no8.058, de 2013, o preço de exportação, c
 
 Para fins de apuração do preço de exportação de fios de náilon da Coreia do Sul para o Brasil, foram consideradas as respectivas exportações destinadas ao mercado brasileiro, efetuadas no período de investigação de indícios de continuação/retomada de dumping, ou seja, de julho de 2017 a junho de 2018. Os dados referentes aos preços de exportação foram apurados tendo por base os dados detalhados das importações brasileiras, disponibilizados pela RFB, na condição FOB, excluindo-se as importações de produtos não abrangidos pelo escopo da investigação, conforme definição constante do item 3.1.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço de Exportação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor FOB (Mil US$)</p> 			</td> 			<td> 			<p>Volume (t)</p> 			</td> 			<td> 			<p>Preço de Exportação FOB (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9.305.297,32</p> 			</td> 			<td> 			<p>3.563,57</p> 			</td> 			<td> 			<p>2.611,23</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço de Exportação |  |  |
+| --- | --- | --- |
+| Valor FOB (Mil US$) | Volume (t) | Preço de Exportação FOB (US$/t) |
+| 9.305.297,32 | 3.563,57 | 2.611,23 |
 
 Dessa forma, dividindo-se o valor total FOB das importações do produto objeto da revisão, no período de investigação de indícios de continuação/retomada de dumping, pelo respectivo volume importado, em toneladas, obteve-se o preço de exportação da Coreia do Sul de US$ 2.611,23/t (dois mil seiscentos e onze dólares estadunidenses e vinte e três centavos por tonelada).
 
@@ -619,7 +762,10 @@ Para fins de início da investigação, considerou-se que a apuração do preço
 
 Apresentam-se a seguir as margens de dumping absoluta e relativa apuradas para a Coreia do Sul.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Margem de Dumping</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4.630,61</p> 			</td> 			<td> 			<p>2.611,23</p> 			</td> 			<td> 			<p>2.019,38</p> 			</td> 			<td> 			<p>77,3%</p> 			</td> 		</tr> 	</tbody> </table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal<br>US$/t | Preço de Exportação<br>US$/t | Margem de Dumping Absoluta<br>US$/t | Margem de Dumping Relativa<br>(%) |
+| 4.630,61 | 2.611,23 | 2.019,38 | 77,3% |
 
 Desse modo, para fins de início desta revisão, apurou-se que a margem de dumping da China alcançou US$ 2.019,38/t (dois mil e dezenove dólares estadunidenses e trinta e oito centavos por tonelada).
 
@@ -643,7 +789,16 @@ Relembre-se que os demais custos identificados como matéria-prima foram obtidos
 
 A tabela a seguir resume os custos unitários apurados para as rubricas identificadas como matérias-primas.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Custo da matéria-prima [CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>a. Polímero PA Standard Fiber (US$/t)</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>b. Consumo Poliamida (kg / 1 kg de fios de náilon)</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>c. Custo Poliamida (US$/t de fios de náilon) = a*b</p> 			</td> 			<td> 			<p>2.094,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>d. Consumo dióxido de titânio (custo dióxido/custo poliamida)</p> 			</td> 			<td> 			<p>[CONF]%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>e. Custo dióxido de titânio (US$/t de fios de náilon) = c*d</p> 			</td> 			<td> 			<p>31,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>f. Consumo outros insumos (custo outros insumos/custo poliamida)</p> 			</td> 			<td> 			<p>[CONF]%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>g. Custo outros insumos (US$/t de fios de náilon) = c*f</p> 			</td> 			<td> 			<p>79,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>h. Custo total da matéria-prima (US$/ t fios de náilon)</p> 			</td> 			<td> 			<p>2.206,15</p> 			</td> 		</tr> 	</tbody> </table>
+| Custo da matéria-prima [CONFIDENCIAL] |  |
+| --- | --- |
+| a. Polímero PA Standard Fiber (US$/t) | [CONF] |
+| b. Consumo Poliamida (kg / 1 kg de fios de náilon) | [CONF] |
+| c. Custo Poliamida (US$/t de fios de náilon) = a\*b | 2.094,51 |
+| d. Consumo dióxido de titânio (custo dióxido/custo poliamida) | [CONF]% |
+| e. Custo dióxido de titânio (US$/t de fios de náilon) = c\*d | 31,84 |
+| f. Consumo outros insumos (custo outros insumos/custo poliamida) | [CONF]% |
+| g. Custo outros insumos (US$/t de fios de náilon) = c\*f | 79,80 |
+| h. Custo total da matéria-prima (US$/ t fios de náilon) | 2.206,15 |
 
 5.1.3.1.2. Da mão de obra direta
 
@@ -693,7 +848,16 @@ O coeficiente foi aplicado sobre o somatório dos custos [CONFIDENCIAL] de Taip�
 
 O custo de produção em Taipé Chinês, por conseguinte, foi consolidado como abaixo:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Custo de produção</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>a. Matérias-primas (US$/t)</p> 			</td> 			<td> 			<p>2.206,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>b. Mão de obra direta (US$/t)</p> 			</td> 			<td> 			<p>296,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>c. Energia elétrica (US$/t)</p> 			</td> 			<td> 			<p>869,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>d. Embalagem (US$/t)</p> 			</td> 			<td> 			<p>37,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>e. Outros custos variáveis (US$/t)</p> 			</td> 			<td> 			<p>124,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>f. Outros custos fixos (US$/t)</p> 			</td> 			<td> 			<p>511,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>g. Depreciação (US$/t)</p> 			</td> 			<td> 			<p>147,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>h. Custo após depreciação (US$/ t fios de náilon)</p> 			</td> 			<td> 			<p>4.193,30</p> 			</td> 		</tr> 	</tbody> </table>
+| Custo de produção |  |
+| --- | --- |
+| a. Matérias-primas (US$/t) | 2.206,15 |
+| b. Mão de obra direta (US$/t) | 296,65 |
+| c. Energia elétrica (US$/t) | 869,12 |
+| d. Embalagem (US$/t) | 37,49 |
+| e. Outros custos variáveis (US$/t) | 124,92 |
+| f. Outros custos fixos (US$/t) | 511,13 |
+| g. Depreciação (US$/t) | 147,83 |
+| h. Custo após depreciação (US$/ t fios de náilon) | 4.193,30 |
 
 Para a apuração das despesas operacionais em Taipé Chinês, a peticionária apresentou o balanço de 2017 da empresa [CONFIDENCIAL] e sugeriu que o percentual de 6,15%, obtido da divisão entre o total das despesas e o faturamento com vendas, fosse aplicado ao custo de produção em Taipé Chinês. Entretanto, ajustou-se a metodologia proposta, para refletir a relação entre as despesas operacionais da empresa (exclusive "R&D Exp.") e o custo do produto vendido.
 
@@ -701,15 +865,29 @@ Cumpre ressaltar que se adotou postura conservadora ao se desconsiderar a rubric
 
 De modo similar, o percentual apresentado pela peticionária para o lucro em Taipé Chinês contemplou a divisão entre o total das despesas e o faturamento com vendas. A metodologia foi ajustada para refletir a relação entre o lucro da empresa e o custo do produto vendido.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Percentuais de Despesas e Lucro - Empresa [CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Valores (mil TWD)</p> 			</td> 			<td> 			<p>Percentuais (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CPV</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas comerciais</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>4,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas gerais e administrativas</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>1,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Lucro</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>0,72</p> 			</td> 		</tr> 	</tbody> </table>
+| Percentuais de Despesas e Lucro - Empresa [CONFIDENCIAL] |  |  |
+| --- | --- | --- |
+|  | Valores (mil TWD) | Percentuais (%) |
+| CPV | [CONF] | 100,0 |
+| Despesas comerciais | [CONF] | 4,29 |
+| Despesas gerais e administrativas | [CONF] | 1,58 |
+| Lucro | [CONF] | 0,72 |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Despesas Operacionais e Lucro em Taipé Chinês (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Percentuais (%)</p> 			</td> 			<td> 			<p>Fio de náilon (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Custo após a depreciação</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>4.193,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas operacionais</p> 			</td> 			<td> 			<p>5,87</p> 			</td> 			<td> 			<p>246,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Lucro</p> 			</td> 			<td> 			<p>0,72</p> 			</td> 			<td> 			<p>30,19</p> 			</td> 		</tr> 	</tbody> </table>
+| Despesas Operacionais e Lucro em Taipé Chinês (US$/t) |  |  |
+| --- | --- | --- |
+|  | Percentuais (%) | Fio de náilon (US$/t) |
+| Custo após a depreciação | 100,0 | 4.193,30 |
+| Despesas operacionais | 5,87 | 246,15 |
+| Lucro | 0,72 | 30,19 |
 
 5.1.3.1.9. Do valor normal construído
 
 Considerando os valores apresentados no item anterior, calculou-se o valor normal construído para Taipé Chinês por meio da soma do custo após a depreciação, as despesas operacionais e o lucro, conforme tabela a seguir.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Valor Normal Construído em Taipé Chinês (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Fios de náilon (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor normal construído</p> 			</td> 			<td> 			<p>4.469,64</p> 			</td> 		</tr> 	</tbody> </table>
+| Valor Normal Construído em Taipé Chinês (US$/t) |  |
+| --- | --- |
+|  | Fios de náilon (US$/t) |
+| Valor normal construído | 4.469,64 |
 
 Considerou-se, para fins de início da investigação, que o valor normal construído se encontra na condição delivered, dada a inclusão de despesas comerciais na sua composição, o que pressupõe a existência de frete interno no mercado de Taipé Chinês.
 
@@ -719,7 +897,10 @@ De acordo com o art. 18 do Decreto no8.058, de 2013, o preço de exportação, c
 
 Para fins de apuração do preço de exportação de fios de náilon de Taipé Chinês para o Brasil, foram consideradas as respectivas exportações destinadas ao mercado brasileiro, efetuadas no período de investigação de indícios de continuação/retomada de dumping, ou seja, de julho de 2017 a junho de 2018. Os dados referentes aos preços de exportação foram apurados tendo por base os dados detalhados das importações brasileiras, disponibilizados pela RFB, na condição FOB, excluindo-se as importações de produtos não abrangidos pelo escopo da investigação, conforme definição constante do item 3.1.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço de Exportação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor FOB (Mil US$)</p> 			</td> 			<td> 			<p>Volume (t)</p> 			</td> 			<td> 			<p>Preço de Exportação FOB (US$/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36.045.019,58</p> 			</td> 			<td> 			<p>10.405,77</p> 			</td> 			<td> 			<p>3.463,95</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço de Exportação |  |  |
+| --- | --- | --- |
+| Valor FOB (Mil US$) | Volume (t) | Preço de Exportação FOB (US$/t) |
+| 36.045.019,58 | 10.405,77 | 3.463,95 |
 
 Dessa forma, dividindo-se o valor total FOB das importações do produto objeto da revisão, no período de investigação de indícios de continuação/retomada de dumping, pelo respectivo volume importado, em toneladas, obteve-se o preço de exportação de Taipé Chinês de US$ 3.463,95/t (três mil quatrocentos e sessenta e três dólares estadunidenses e noventa e cinco centavos por tonelada).
 
@@ -731,7 +912,10 @@ Para fins de início da investigação, considerou-se que a apuração do preço
 
 Apresentam-se a seguir as margens de dumping absoluta e relativa apuradas para Taipé Chinês.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Margem de Dumping</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>US$/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4.469,64</p> 			</td> 			<td> 			<p>3.463,95</p> 			</td> 			<td> 			<p>1.005,69</p> 			</td> 			<td> 			<p>29,0%</p> 			</td> 		</tr> 	</tbody> </table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal<br>US$/t | Preço de Exportação<br>US$/t | Margem de Dumping Absoluta<br>US$/t | Margem de Dumping Relativa<br>(%) |
+| 4.469,64 | 3.463,95 | 1.005,69 | 29,0% |
 
 Desse modo, para fins de início desta revisão, apurou-se que a margem de dumping de Taipé Chinês alcançou US$ 1.005,69/t (mil e cinco dólares estadunidenses e sessenta e nove centavos por tonelada).
 
@@ -935,7 +1119,10 @@ Deve-se ressaltar que a comparação entre o valor normal e o preço de exporta�
 
 A tabela a seguir resume o cálculo realizado e as margens de dumping, absoluta e relativa, apuradas:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Margem de Dumping</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3.538,79</p> 			</td> 			<td> 			<p>3.035,26</p> 			</td> 			<td> 			<p>503,53</p> 			</td> 			<td> 			<p>16,6%</p> 			</td> 		</tr> 	</tbody> </table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal<br>USD/t | Preço de Exportação<br>USD/t | Margem de Dumping Absoluta<br>USD/t | Margem de Dumping Relativa<br>(%) |
+| 3.538,79 | 3.035,26 | 503,53 | 16,6% |
 
 5.2.1.4. Da produtora/exportadora Yiwu Huading Nylon Co. Ltd.
 
@@ -1023,7 +1210,10 @@ Deve-se ressaltar que a comparação entre o valor normal e o preço de exporta�
 
 A tabela a seguir resume o cálculo realizado e as margens de dumping, absoluta e relativa, apuradas:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Margem de Dumping</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3.592,64</p> 			</td> 			<td> 			<p>3.249,51</p> 			</td> 			<td> 			<p>343,13</p> 			</td> 			<td> 			<p>10,6%</p> 			</td> 		</tr> 	</tbody> </table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal<br>USD/t | Preço de Exportação<br>USD/t | Margem de Dumping Absoluta<br>USD/t | Margem de Dumping Relativa<br>(%) |
+| 3.592,64 | 3.249,51 | 343,13 | 10,6% |
 
 5.2.2. Da Coreia do Sul
 
@@ -1079,7 +1269,10 @@ Deve-se ressaltar que a comparação entre o valor normal e o preço de exporta�
 
 A tabela a seguir resume o cálculo realizado e as margens de dumping, absoluta e relativa, apuradas:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Margem de Dumping</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.380,82</p> 			</td> 			<td> 			<p>2.302,97</p> 			</td> 			<td> 			<p>77,85</p> 			</td> 			<td> 			<p>3,4%</p> 			</td> 		</tr> 	</tbody> </table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal<br>USD/t | Preço de Exportação<br>USD/t | Margem de Dumping Absoluta<br>USD/t | Margem de Dumping Relativa<br>(%) |
+| 2.380,82 | 2.302,97 | 77,85 | 3,4% |
 
 5.2.2.2. Da produtora/exportadora Hyosung TNC Corporation
 
@@ -1151,7 +1344,10 @@ Deve-se ressaltar que a margem de dumping da Hyosung foi apurada pela diferença
 
 A tabela a seguir resume o cálculo realizado e as margens de dumping, absoluta e relativa, apuradas:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Margem de Dumping</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4.801,07</p> 			</td> 			<td> 			<p>2.611,23</p> 			</td> 			<td> 			<p>2.189,84</p> 			</td> 			<td> 			<p>83,9%</p> 			</td> 		</tr> 	</tbody> </table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal<br>USD/t | Preço de Exportação<br>USD/t | Margem de Dumping Absoluta<br>USD/t | Margem de Dumping Relativa<br>(%) |
+| 4.801,07 | 2.611,23 | 2.189,84 | 83,9% |
 
 5.2.3. De Taipé Chinês
 
@@ -1293,7 +1489,10 @@ Deve-se ressaltar que a comparação entre o valor normal e o preço de exporta�
 
 A tabela a seguir resume o cálculo realizado e as margens de dumping, absoluta e relativa, apuradas:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Margem de Dumping da Lealea e da Li Peng</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3.507,51</p> 			</td> 			<td> 			<p>3.613,60</p> 			</td> 			<td> 			<p>-106,09</p> 			</td> 			<td> 			<p>-2,9%</p> 			</td> 		</tr> 	</tbody> </table>
+| Margem de Dumping da Lealea e da Li Peng |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal<br>USD/t | Preço de Exportação<br>USD/t | Margem de Dumping Absoluta<br>USD/t | Margem de Dumping Relativa<br>(%) |
+| 3.507,51 | 3.613,60 | -106,09 | -2,9% |
 
 5.2.3.2. Da produtora/exportadora Zig Sheng Industrial Co., Ltd.
 
@@ -1353,7 +1552,10 @@ Deve-se ressaltar que a comparação entre o valor normal e o preço de exporta�
 
 A tabela a seguir resume o cálculo realizado e as margens de dumping, absoluta e relativa, apuradas:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Margem de Dumping da Zig Sheng</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3.936,75</p> 			</td> 			<td> 			<p>3.538,60</p> 			</td> 			<td> 			<p>398,15</p> 			</td> 			<td> 			<p>11,3 %</p> 			</td> 		</tr> 	</tbody> </table>
+| Margem de Dumping da Zig Sheng |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal<br>USD/t | Preço de Exportação<br>USD/t | Margem de Dumping Absoluta<br>USD/t | Margem de Dumping Relativa<br>(%) |
+| 3.936,75 | 3.538,60 | 398,15 | 11,3 % |
 
 5.2.3.3. Da produtora/exportadora Acelon Chemicals & Fiber Corporation
 
@@ -1425,13 +1627,24 @@ Deve-se ressaltar que a comparação entre o valor normal e o preço de exporta�
 
 A tabela a seguir resume o cálculo realizado e as margens de dumping, absoluta e relativa, apuradas:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Margem de Dumping da Acelon</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Normal</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Preço de Exportação</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p>  			<p>USD/t</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3.431,27</p> 			</td> 			<td> 			<p>3.250,26</p> 			</td> 			<td> 			<p>181,01</p> 			</td> 			<td> 			<p>5,6 %</p> 			</td> 		</tr> 	</tbody> </table>
+| Margem de Dumping da Acelon |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal<br>USD/t | Preço de Exportação<br>USD/t | Margem de Dumping Absoluta<br>USD/t | Margem de Dumping Relativa<br>(%) |
+| 3.431,27 | 3.250,26 | 181,01 | 5,6 % |
 
 5.3. Da conclusão sobre os indícios de dumping durante a vigência da medida
 
 As margens de dumping apuradas no item 5.2 demonstram, para fins de determinação preliminar, a existência de continuação da prática de dumping nas exportações para o Brasil de fios de náilon originárias da China, da Coreia do Sul e de Taipé Chinês, realizadas no período de julho de 2017 a junho de 2018. Cabe a ressalva de que se constatou ausência de prática de dumping pelas produtoras/exportadoras de Taipé Chinês Lealea Enterprise Co. Ltd. e Li Peng Enterprise Co. Ltd. As informações estão consolidadas na tabela abaixo:
 
-<table> 	<tbody> 		<tr> 			<td> </td> 			<td> 			<p>Produtores/Exportadores</p> 			</td> 			<td> 			<p>Valor Normal</p> 			</td> 			<td> 			<p>Preço de Exportação</p> 			</td> 			<td> 			<p>Margem de Dumping Absoluta</p> 			</td> 			<td> 			<p>Margem de Dumping Relativa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>Jinshida</p> 			</td> 			<td> 			<p>3.538,79</p> 			</td> 			<td> 			<p>3.035,26</p> 			</td> 			<td> 			<p>503,53</p> 			</td> 			<td> 			<p>16,6%</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Huading</p> 			</td> 			<td> 			<p>3.592,64</p> 			</td> 			<td> 			<p>3.249,51</p> 			</td> 			<td> 			<p>343,13</p> 			</td> 			<td> 			<p>10,6%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coreia do Sul</p> 			</td> 			<td> 			<p>Taekwang</p> 			</td> 			<td> 			<p>2.380,82</p> 			</td> 			<td> 			<p>2.302,97</p> 			</td> 			<td> 			<p>77,85</p> 			</td> 			<td> 			<p>3,4%</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Hyosung</p> 			</td> 			<td> 			<p>4.801,07</p> 			</td> 			<td> 			<p>2.611,23</p> 			</td> 			<td> 			<p>2.189,84</p> 			</td> 			<td> 			<p>83,9%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Taipé Chinês</p> 			</td> 			<td> 			<p>Lealea e Li Peng</p> 			</td> 			<td> 			<p>3.507,51</p> 			</td> 			<td> 			<p>3.613,60</p> 			</td> 			<td> 			<p>-106,09</p> 			</td> 			<td> 			<p>-2,9%</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Zig Sheng</p> 			</td> 			<td> 			<p>3.936,75</p> 			</td> 			<td> 			<p>3.538,60</p> 			</td> 			<td> 			<p>398,15</p> 			</td> 			<td> 			<p>11,3 %</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Acelon</p> 			</td> 			<td> 			<p>3.431,27</p> 			</td> 			<td> 			<p>3.250,26</p> 			</td> 			<td> 			<p>181,01</p> 			</td> 			<td> 			<p>5,6 %</p> 			</td> 		</tr> 	</tbody> </table>
+|  | Produtores/Exportadores | Valor Normal | Preço de Exportação | Margem de Dumping Absoluta | Margem de Dumping Relativa |
+| --- | --- | --- | --- | --- | --- |
+| China | Jinshida | 3.538,79 | 3.035,26 | 503,53 | 16,6% |
+|  | Huading | 3.592,64 | 3.249,51 | 343,13 | 10,6% |
+| Coreia do Sul | Taekwang | 2.380,82 | 2.302,97 | 77,85 | 3,4% |
+|  | Hyosung | 4.801,07 | 2.611,23 | 2.189,84 | 83,9% |
+| Taipé Chinês | Lealea e Li Peng | 3.507,51 | 3.613,60 | -106,09 | -2,9% |
+|  | Zig Sheng | 3.936,75 | 3.538,60 | 398,15 | 11,3 % |
+|  | Acelon | 3.431,27 | 3.250,26 | 181,01 | 5,6 % |
 
 5.4. Do desempenho do produtor/exportador
 
@@ -1439,7 +1652,15 @@ Para fins de avaliação do desempenho exportador das origens objeto desta revis
 
 A evolução das referidas exportações, de julho de 2013 a junho de 2018, portanto correspondente aos períodos de análise de dano, consta do quadro abaixo:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Volume exportado (t)</p>  			<p>(Subposições 5402.31 e 5402.45 do SH)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Exportadores</p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China (A)</p> 			</td> 			<td> 			<p>45.029</p> 			</td> 			<td> 			<p>52.547</p> 			</td> 			<td> 			<p>60.971</p> 			</td> 			<td> 			<p>75.254</p> 			</td> 			<td> 			<p>69.181</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coreia do Sul (B)</p> 			</td> 			<td> 			<p>30.858</p> 			</td> 			<td> 			<p>31.806</p> 			</td> 			<td> 			<p>29.197</p> 			</td> 			<td> 			<p>27.601</p> 			</td> 			<td> 			<p>26.882</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Taipé Chinês (C)</p> 			</td> 			<td> 			<p>122.438</p> 			</td> 			<td> 			<p>120.493</p> 			</td> 			<td> 			<p>91.340</p> 			</td> 			<td> 			<p>94.767</p> 			</td> 			<td> 			<p>91.795</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total (E) (E=A+B+C)</p> 			</td> 			<td> 			<p>198.325</p> 			</td> 			<td> 			<p>204.846</p> 			</td> 			<td> 			<p>181.508</p> 			</td> 			<td> 			<p>197.622</p> 			</td> 			<td> 			<p>187.858</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Mundo (F)</p> 			</td> 			<td> 			<p>407.555</p> 			</td> 			<td> 			<p>409.630</p> 			</td> 			<td> 			<p>390.592</p> 			</td> 			<td> 			<p>393.609</p> 			</td> 			<td> 			<p>366.810</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E/F</p> 			</td> 			<td> 			<p>48,7%</p> 			</td> 			<td> 			<p>50,0%</p> 			</td> 			<td> 			<p>46,5%</p> 			</td> 			<td> 			<p>50,2%</p> 			</td> 			<td> 			<p>51,2%</p> 			</td> 		</tr> 	</tbody> </table>
+| Volume exportado (t)<br>(Subposições 5402.31 e 5402.45 do SH) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Exportadores | P1 | P2 | P3 | P4 | P5 |
+| China (A) | 45.029 | 52.547 | 60.971 | 75.254 | 69.181 |
+| Coreia do Sul (B) | 30.858 | 31.806 | 29.197 | 27.601 | 26.882 |
+| Taipé Chinês (C) | 122.438 | 120.493 | 91.340 | 94.767 | 91.795 |
+| Total (E) (E=A+B+C) | 198.325 | 204.846 | 181.508 | 197.622 | 187.858 |
+| Mundo (F) | 407.555 | 409.630 | 390.592 | 393.609 | 366.810 |
+| E/F | 48,7% | 50,0% | 46,5% | 50,2% | 51,2% |
 
 Da análise do quadro acima, conclui-se que o volume total exportado pelas origens investigadas continua sendo bastante expressivo, de modo que excedeu em mais que duas vezes o volume referente ao mercado brasileiro de fios de náilon em todos os períodos, conforme pode ser observado no item 6.2.
 
@@ -1449,7 +1670,10 @@ No caso da Coreia do Sul, as empresas Taekwang Industrial Co., Ltd. e Hyosung TN
 
 O quadro a seguir apresenta os dados compilados de capacidade instalada efetiva e o grau de ocupação das empresas sul-coreanas:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Coreia do Sul [CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Capacidade instalada</p> 			</td> 			<td> 			<p>Volume de produção</p> 			</td> 			<td> 			<p>Grau de ocupação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Jul/17 a Jun/18</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 		</tr> 	</tbody> </table>
+| Coreia do Sul [CONFIDENCIAL] |  |  |  |
+| --- | --- | --- | --- |
+|  | Capacidade instalada | Volume de produção | Grau de ocupação |
+| Jul/17 a Jun/18 | [CONF] | [CONF] | [CONF] |
 
 Dos dados apresentados, constata-se a existência de capacidade ociosa, correspondente a [CONFIDENCIAL]% da capacidade instalada de produção. Nesse sentido, é possível inferir que as produtoras/exportadoras sul-coreanas poderiam aumentar suas exportações para o Brasil, na hipótese da extinção da medida vigente, não sendo necessário para tanto, que reduzissem suas vendas destinadas ao mercado interno da Coreia do Sul ou desviassem suas exportações destinadas a outros países.
 
@@ -1457,7 +1681,10 @@ Com relação à China, as empresas Zhejiang Jinshida Chemical Fiber Co. Ltd. e 
 
 O quadro a seguir apresenta os dados compilados de capacidade instalada efetiva e grau de ocupação das empresas chinesas:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>China [CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Capacidade instalada</p> 			</td> 			<td> 			<p>Volume de produção</p> 			</td> 			<td> 			<p>Grau de ocupação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Jul/17 a Jun/18</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 		</tr> 	</tbody> </table>
+| China [CONFIDENCIAL] |  |  |  |
+| --- | --- | --- | --- |
+|  | Capacidade instalada | Volume de produção | Grau de ocupação |
+| Jul/17 a Jun/18 | [CONF] | [CONF] | [CONF] |
 
 Dos dados apresentados, constata-se a existência de capacidade ociosa, correspondente a [CONFIDENCIAL]% da capacidade instalada de produção. Nesse sentido, é possível inferir que as produtoras/exportadoras chinesas poderiam aumentar suas exportações para o Brasil, na hipótese da extinção da medida vigente, não sendo necessário para tanto, que reduzissem suas vendas destinadas a seu mercado interno ou desviassem suas exportações destinadas a outros países.
 
@@ -1465,7 +1692,10 @@ Com relação a Taipé Chinês, as empresas Acelon Chemicals & Fiber Corporation
 
 O quadro a seguir apresenta os dados compilados de capacidade instalada efetiva e grau de ocupação das empresas de Taipé Chinês:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Taipé Chinês [CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Capacidade instalada</p> 			</td> 			<td> 			<p>Volume de produção</p> 			</td> 			<td> 			<p>Grau de ocupação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Jul/17 a Jun/18</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 		</tr> 	</tbody> </table>
+| Taipé Chinês [CONFIDENCIAL] |  |  |  |
+| --- | --- | --- | --- |
+|  | Capacidade instalada | Volume de produção | Grau de ocupação |
+| Jul/17 a Jun/18 | [CONF] | [CONF] | [CONF] |
 
 Dessa forma, constata-se a existência de capacidade ociosa, correspondente a [CONFIDENCIAL]% da capacidade instalada de produção. Nesse sentido, é possível inferir que as produtoras/exportadoras de Taipé Chinês poderiam aumentar suas exportações para o Brasil, na hipótese da extinção da medida vigente, não sendo necessário para tanto, que reduzissem suas vendas destinadas a seu mercado interno ou desviassem suas exportações destinadas a outros países.
 
@@ -1517,7 +1747,25 @@ Deve-se ressaltar que foram encaminhados questionários aos importadores identif
 
 A tabela a seguir apresenta os volumes de importações totais de fios de náilon no período de análise de indícios de continuação/retomada de dano à indústria doméstica:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Importações totais (em número-índice de toneladas)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>160,1</p> 			</td> 			<td> 			<p>94,4</p> 			</td> 			<td> 			<p>170,5</p> 			</td> 			<td> 			<p>172,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coréia do Sul</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>161,3</p> 			</td> 			<td> 			<p>89,9</p> 			</td> 			<td> 			<p>95,8</p> 			</td> 			<td> 			<p>91,3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Taipé Chinês</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>111,2</p> 			</td> 			<td> 			<p>57,1</p> 			</td> 			<td> 			<p>74,7</p> 			</td> 			<td> 			<p>77,4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total sob Análise</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>134,5</p> 			</td> 			<td> 			<p>74,1</p> 			</td> 			<td> 			<p>108,6</p> 			</td> 			<td> 			<p>109,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vietnã</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>1.722,8</p> 			</td> 			<td> 			<p>2.595,6</p> 			</td> 			<td> 			<p>3.841,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Israel</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>129,4</p> 			</td> 			<td> 			<p>92,5</p> 			</td> 			<td> 			<p>98,3</p> 			</td> 			<td> 			<p>107,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Colômbia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>196,6</p> 			</td> 			<td> 			<p>184,9</p> 			</td> 			<td> 			<p>248,1</p> 			</td> 			<td> 			<p>397,4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Indonésia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>102,7</p> 			</td> 			<td> 			<p>83,6</p> 			</td> 			<td> 			<p>95,2</p> 			</td> 			<td> 			<p>105,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Itália</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>160,0</p> 			</td> 			<td> 			<p>183,9</p> 			</td> 			<td> 			<p>340,6</p> 			</td> 			<td> 			<p>214,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Índia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>107,9</p> 			</td> 			<td> 			<p>47,4</p> 			</td> 			<td> 			<p>63,5</p> 			</td> 			<td> 			<p>279,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Malásia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>113,0</p> 			</td> 			<td> 			<p>62,8</p> 			</td> 			<td> 			<p>44,2</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Tailândia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Demais Países</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>79,4</p> 			</td> 			<td> 			<p>36,6</p> 			</td> 			<td> 			<p>30,0</p> 			</td> 			<td> 			<p>31,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total Exceto sob Análise</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>117,5</p> 			</td> 			<td> 			<p>103,3</p> 			</td> 			<td> 			<p>122,8</p> 			</td> 			<td> 			<p>146,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total Geral</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>130,4</p> 			</td> 			<td> 			<p>81,1</p> 			</td> 			<td> 			<p>112,0</p> 			</td> 			<td> 			<p>118,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>*Demais Países: Alemanha, Argentina, Bangladesh, Croácia, Espanha, Eslováquia, Eslovênia, Estados Unidos da América, França, Hong Kong, Japão, México, Países Baixos, Portugal e Uruguai</p> 			</td> 		</tr> 	</tbody> </table>
+| Importações totais (em número-índice de toneladas) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| China | 100,0 | 160,1 | 94,4 | 170,5 | 172,0 |
+| Coréia do Sul | 100,0 | 161,3 | 89,9 | 95,8 | 91,3 |
+| Taipé Chinês | 100,0 | 111,2 | 57,1 | 74,7 | 77,4 |
+| Total sob Análise | 100,0 | 134,5 | 74,1 | 108,6 | 109,8 |
+| Vietnã | - | 100,0 | 1.722,8 | 2.595,6 | 3.841,2 |
+| Israel | 100,0 | 129,4 | 92,5 | 98,3 | 107,0 |
+| Colômbia | 100,0 | 196,6 | 184,9 | 248,1 | 397,4 |
+| Indonésia | 100,0 | 102,7 | 83,6 | 95,2 | 105,6 |
+| Itália | 100,0 | 160,0 | 183,9 | 340,6 | 214,9 |
+| Índia | 100,0 | 107,9 | 47,4 | 63,5 | 279,1 |
+| Malásia | 100,0 | 113,0 | 62,8 | 44,2 | - |
+| Tailândia | 100,0 | - | - | - | - |
+| Demais Países | 100,0 | 79,4 | 36,6 | 30,0 | 31,5 |
+| Total Exceto sob Análise | 100,0 | 117,5 | 103,3 | 122,8 | 146,6 |
+| Total Geral | 100,0 | 130,4 | 81,1 | 112,0 | 118,7 |
+| \*Demais Países: Alemanha, Argentina, Bangladesh, Croácia, Espanha, Eslováquia, Eslovênia, Estados Unidos da América, França, Hong Kong, Japão, México, Países Baixos, Portugal e Uruguai |  |  |  |  |  |
 
 O volume das importações brasileiras de fios de náilon das origens investigadas apresentou o seguinte comportamento: aumentou 34,5% de P1 para P2, diminuiu 44,9% de P2 para P3, aumentou 46,6% e 1,1% de P3 para P4 e de P4 para P5, respectivamente. Ao se considerar todo o período de análise, observou-se aumento acumulado no volume importado das origens investigadas de 9,8%.
 
@@ -1533,9 +1781,45 @@ Visando a tornar a análise do valor das importações mais uniforme, consideran
 
 Os quadros a seguir apresentam a evolução do valor total e do preço CIF das importações totais de fios de náilon no período de investigação de indícios de dano à indústria doméstica.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Valor das importações totais (em número-índice de Mil US$ CIF)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>152,0</p> 			</td> 			<td> 			<p>72,7</p> 			</td> 			<td> 			<p>129,2</p> 			</td> 			<td> 			<p>141,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coréia do Sul</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>153,0</p> 			</td> 			<td> 			<p>71,5</p> 			</td> 			<td> 			<p>67,9</p> 			</td> 			<td> 			<p>62,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Taipé Chinês</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>106,9</p> 			</td> 			<td> 			<p>44,1</p> 			</td> 			<td> 			<p>56,9</p> 			</td> 			<td> 			<p>63,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total sob Análise</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>128,1</p> 			</td> 			<td> 			<p>57,3</p> 			</td> 			<td> 			<p>81,8</p> 			</td> 			<td> 			<p>88,3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vietnã</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>1.390,5</p> 			</td> 			<td> 			<p>2.075,4</p> 			</td> 			<td> 			<p>2.754,3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Israel</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>132,8</p> 			</td> 			<td> 			<p>70,8</p> 			</td> 			<td> 			<p>74,6</p> 			</td> 			<td> 			<p>83,3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Colômbia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>187,9</p> 			</td> 			<td> 			<p>144,0</p> 			</td> 			<td> 			<p>191,4</p> 			</td> 			<td> 			<p>337,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Indonésia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>93,3</p> 			</td> 			<td> 			<p>59,0</p> 			</td> 			<td> 			<p>66,9</p> 			</td> 			<td> 			<p>84,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Itália</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>127,9</p> 			</td> 			<td> 			<p>114,6</p> 			</td> 			<td> 			<p>199,7</p> 			</td> 			<td> 			<p>129,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Índia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>106,1</p> 			</td> 			<td> 			<p>42,4</p> 			</td> 			<td> 			<p>46,5</p> 			</td> 			<td> 			<p>180,3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Malásia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>107,7</p> 			</td> 			<td> 			<p>48,8</p> 			</td> 			<td> 			<p>27,9</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Tailândia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Demais Países</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>66,7</p> 			</td> 			<td> 			<p>29,8</p> 			</td> 			<td> 			<p>23,9</p> 			</td> 			<td> 			<p>22,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total Exceto sob Análise</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>114,0</p> 			</td> 			<td> 			<p>75,4</p> 			</td> 			<td> 			<p>86,3</p> 			</td> 			<td> 			<p>105,4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total Geral</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>123,9</p> 			</td> 			<td> 			<p>62,6</p> 			</td> 			<td> 			<p>83,1</p> 			</td> 			<td> 			<p>93,3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>*Demais Países: Alemanha, Argentina, Bangladesh, Croácia, Espanha, Eslováquia, Eslovênia, Estados Unidos da América, França, Hong Kong, Japão, México, Países Baixos, Portugal e Uruguai.</p> 			</td> 		</tr> 	</tbody> </table>
+| Valor das importações totais (em número-índice de Mil US$ CIF) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| China | 100,0 | 152,0 | 72,7 | 129,2 | 141,1 |
+| Coréia do Sul | 100,0 | 153,0 | 71,5 | 67,9 | 62,2 |
+| Taipé Chinês | 100,0 | 106,9 | 44,1 | 56,9 | 63,5 |
+| Total sob Análise | 100,0 | 128,1 | 57,3 | 81,8 | 88,3 |
+| Vietnã | - | 100,0 | 1.390,5 | 2.075,4 | 2.754,3 |
+| Israel | 100,0 | 132,8 | 70,8 | 74,6 | 83,3 |
+| Colômbia | 100,0 | 187,9 | 144,0 | 191,4 | 337,6 |
+| Indonésia | 100,0 | 93,3 | 59,0 | 66,9 | 84,5 |
+| Itália | 100,0 | 127,9 | 114,6 | 199,7 | 129,6 |
+| Índia | 100,0 | 106,1 | 42,4 | 46,5 | 180,3 |
+| Malásia | 100,0 | 107,7 | 48,8 | 27,9 | - |
+| Tailândia | 100,0 | - | - | - | - |
+| Demais Países | 100,0 | 66,7 | 29,8 | 23,9 | 22,8 |
+| Total Exceto sob Análise | 100,0 | 114,0 | 75,4 | 86,3 | 105,4 |
+| Total Geral | 100,0 | 123,9 | 62,6 | 83,1 | 93,3 |
+| \*Demais Países: Alemanha, Argentina, Bangladesh, Croácia, Espanha, Eslováquia, Eslovênia, Estados Unidos da América, França, Hong Kong, Japão, México, Países Baixos, Portugal e Uruguai. |  |  |  |  |  |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço das importações totais (em número-índice de US$ CIF/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>94,9</p> 			</td> 			<td> 			<p>77,0</p> 			</td> 			<td> 			<p>75,8</p> 			</td> 			<td> 			<p>82,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coréia do Sul</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>94,9</p> 			</td> 			<td> 			<p>79,5</p> 			</td> 			<td> 			<p>70,9</p> 			</td> 			<td> 			<p>68,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Taipé Chinês</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>96,2</p> 			</td> 			<td> 			<p>77,3</p> 			</td> 			<td> 			<p>76,1</p> 			</td> 			<td> 			<p>82,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total sob Análise</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>95,2</p> 			</td> 			<td> 			<p>77,3</p> 			</td> 			<td> 			<p>75,3</p> 			</td> 			<td> 			<p>80,4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vietnã</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>80,7</p> 			</td> 			<td> 			<p>80,0</p> 			</td> 			<td> 			<p>71,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Israel</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>102,6</p> 			</td> 			<td> 			<p>76,5</p> 			</td> 			<td> 			<p>75,9</p> 			</td> 			<td> 			<p>77,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Colômbia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>95,5</p> 			</td> 			<td> 			<p>77,9</p> 			</td> 			<td> 			<p>77,1</p> 			</td> 			<td> 			<p>85,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Indonésia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>90,9</p> 			</td> 			<td> 			<p>70,5</p> 			</td> 			<td> 			<p>70,3</p> 			</td> 			<td> 			<p>80,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Itália</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>79,9</p> 			</td> 			<td> 			<p>62,3</p> 			</td> 			<td> 			<p>58,6</p> 			</td> 			<td> 			<p>60,3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Índia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>98,3</p> 			</td> 			<td> 			<p>89,4</p> 			</td> 			<td> 			<p>73,1</p> 			</td> 			<td> 			<p>64,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Malásia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>95,3</p> 			</td> 			<td> 			<p>77,7</p> 			</td> 			<td> 			<p>63,2</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Tailândia</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Demais Países</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>84,0</p> 			</td> 			<td> 			<p>81,2</p> 			</td> 			<td> 			<p>79,7</p> 			</td> 			<td> 			<p>72,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total Exceto sob Análise</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>97,1</p> 			</td> 			<td> 			<p>73,0</p> 			</td> 			<td> 			<p>70,3</p> 			</td> 			<td> 			<p>71,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total Geral</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>95,0</p> 			</td> 			<td> 			<p>77,2</p> 			</td> 			<td> 			<p>74,2</p> 			</td> 			<td> 			<p>78,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>*Demais Países: Alemanha, Argentina, Bangladesh, Croácia, Espanha, Eslováquia, Eslovênia, Estados Unidos da América, França, Hong Kong, Japão, México, Países Baixos, Portugal e Uruguai.</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço das importações totais (em número-índice de US$ CIF/t) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| China | 100,0 | 94,9 | 77,0 | 75,8 | 82,0 |
+| Coréia do Sul | 100,0 | 94,9 | 79,5 | 70,9 | 68,1 |
+| Taipé Chinês | 100,0 | 96,2 | 77,3 | 76,1 | 82,1 |
+| Total sob Análise | 100,0 | 95,2 | 77,3 | 75,3 | 80,4 |
+| Vietnã | - | 100,0 | 80,7 | 80,0 | 71,7 |
+| Israel | 100,0 | 102,6 | 76,5 | 75,9 | 77,8 |
+| Colômbia | 100,0 | 95,5 | 77,9 | 77,1 | 85,0 |
+| Indonésia | 100,0 | 90,9 | 70,5 | 70,3 | 80,0 |
+| Itália | 100,0 | 79,9 | 62,3 | 58,6 | 60,3 |
+| Índia | 100,0 | 98,3 | 89,4 | 73,1 | 64,6 |
+| Malásia | 100,0 | 95,3 | 77,7 | 63,2 | - |
+| Tailândia | 100,0 | - | - | - | - |
+| Demais Países | 100,0 | 84,0 | 81,2 | 79,7 | 72,2 |
+| Total Exceto sob Análise | 100,0 | 97,1 | 73,0 | 70,3 | 71,9 |
+| Total Geral | 100,0 | 95,0 | 77,2 | 74,2 | 78,6 |
+| \*Demais Países: Alemanha, Argentina, Bangladesh, Croácia, Espanha, Eslováquia, Eslovênia, Estados Unidos da América, França, Hong Kong, Japão, México, Países Baixos, Portugal e Uruguai. |  |  |  |  |  |
 
 Observou-se que o preço CIF médio por tonelada das importações de fios de náilon das origens investigadas reduziu-se 19,6% em P5, comparativamente a P1. Houve decréscimos de 4,8%, 18,8% e 2,7% de P1 para P2, de P2 para P3 e de P3 para P4, respectivamente. De P4 para P5, o preço CIF das importações de fios de náilon aumentou 6,8%.
 
@@ -1555,7 +1839,14 @@ Dessa forma, utilizaram-se apenas as vendas do produto acabado para fins de apur
 
 O quadro a seguir apresenta a evolução do mercado brasileiro.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Mercado Brasileiro (em número-índice de toneladas)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Vendas Indústria Doméstica</p> 			</td> 			<td> 			<p>Vendas Outras Empresas</p> 			</td> 			<td> 			<p>Importações Origens Investigadas</p> 			</td> 			<td> 			<p>Importações Outras Origens</p> 			</td> 			<td> 			<p>Mercado Brasileiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>93,5</p> 			</td> 			<td> 			<p>98,0</p> 			</td> 			<td> 			<p>134,5</p> 			</td> 			<td> 			<p>117,5</p> 			</td> 			<td> 			<p>115,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>73,5</p> 			</td> 			<td> 			<p>109,4</p> 			</td> 			<td> 			<p>74,1</p> 			</td> 			<td> 			<p>103,3</p> 			</td> 			<td> 			<p>82,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>75,0</p> 			</td> 			<td> 			<p>122,6</p> 			</td> 			<td> 			<p>108,6</p> 			</td> 			<td> 			<p>122,8</p> 			</td> 			<td> 			<p>101,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>69,7</p> 			</td> 			<td> 			<p>118,3</p> 			</td> 			<td> 			<p>109,8</p> 			</td> 			<td> 			<p>146,6</p> 			</td> 			<td> 			<p>103,6</p> 			</td> 		</tr> 	</tbody> </table>
+| Mercado Brasileiro (em número-índice de toneladas) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Vendas Indústria Doméstica | Vendas Outras Empresas | Importações Origens Investigadas | Importações Outras Origens | Mercado Brasileiro |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 93,5 | 98,0 | 134,5 | 117,5 | 115,2 |
+| P3 | 73,5 | 109,4 | 74,1 | 103,3 | 82,1 |
+| P4 | 75,0 | 122,6 | 108,6 | 122,8 | 101,9 |
+| P5 | 69,7 | 118,3 | 109,8 | 146,6 | 103,6 |
 
 Cumpre frisar que as vendas internas de fios de náilon da indústria doméstica incluem apenas as vendas de fabricação própria. Destaca-se também que, conforme informações da petição, confirmadas por meio da verificação in loco, a Rhodia realizou importações pontuais de fios de náilon similar de outras origens, porém não importou o produto objeto da revisão durante o período de continuação/retomada do dano.
 
@@ -1567,7 +1858,14 @@ Observou-se que o mercado brasileiro de fios de náilon apresentou o seguinte co
 
 A tabela a seguir apresenta a participação das importações no mercado brasileiro de fios de náilon.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Participação das Importações no Mercado Brasileiro (em número-índice de toneladas)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Mercado Brasileiro</p>  			<p>(A)</p> 			</td> 			<td> 			<p>Importações</p>  			<p>origens investigadas (B)</p> 			</td> 			<td> 			<p>Participação das origens investigadas no Mercado Brasileiro</p>  			<p>(%) (B/A)</p> 			</td> 			<td> 			<p>Importações outras origens (C)</p> 			</td> 			<td> 			<p>Participação das demais origens no Mercado Brasileiro (%) (C/A)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>115,2</p> 			</td> 			<td> 			<p>134,5</p> 			</td> 			<td> 			<p>116,7</p> 			</td> 			<td> 			<p>117,5</p> 			</td> 			<td> 			<p>101,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>82,1</p> 			</td> 			<td> 			<p>74,1</p> 			</td> 			<td> 			<p>90,2</p> 			</td> 			<td> 			<p>103,3</p> 			</td> 			<td> 			<p>125,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>101,9</p> 			</td> 			<td> 			<p>108,6</p> 			</td> 			<td> 			<p>106,6</p> 			</td> 			<td> 			<p>122,8</p> 			</td> 			<td> 			<p>120,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>103,6</p> 			</td> 			<td> 			<p>109,8</p> 			</td> 			<td> 			<p>106,0</p> 			</td> 			<td> 			<p>146,6</p> 			</td> 			<td> 			<p>141,5</p> 			</td> 		</tr> 	</tbody> </table>
+| Participação das Importações no Mercado Brasileiro (em número-índice de toneladas) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Mercado Brasileiro<br>(A) | Importações<br>origens investigadas (B) | Participação das origens investigadas no Mercado Brasileiro<br>(%) (B/A) | Importações outras origens (C) | Participação das demais origens no Mercado Brasileiro (%) (C/A) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 115,2 | 134,5 | 116,7 | 117,5 | 101,9 |
+| P3 | 82,1 | 74,1 | 90,2 | 103,3 | 125,8 |
+| P4 | 101,9 | 108,6 | 106,6 | 122,8 | 120,5 |
+| P5 | 103,6 | 109,8 | 106,0 | 146,6 | 141,5 |
 
 De P1 a P5, a participação das importações investigadas no mercado brasileiro aumentou [RESTRITO] p.p. Houve aumento de [RESTRITO] p.p. de P1 para P2, diminuição de [RESTRITO] p.p. de P2 para P3, aumento de [RESTRITO] p.p. de P3 para P4 e redução de [RESTRITO] p.p. de P4 para P5.
 
@@ -1577,7 +1875,14 @@ Já a participação das outras importações no mercado brasileiro aumentou [RE
 
 Apresenta-se, na tabela a seguir, a relação entre as importações investigadas e a produção nacional de fios de náilon, sendo esta a soma da produção da Rhodia, com o volume de produção constante da carta de apoio apresentada pela [CONFIDENCIAL] e o volume estimado de produção da empresa [CONFIDENCIAL], conforme informações constantes da petição.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Relação entre as importações investigadas e a produção nacional</p>  			<p>(em número-índice de toneladas)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Produção Nacional (A)</p> 			</td> 			<td> 			<p>Importações origens investigadas (B)</p> 			</td> 			<td> 			<p>Relação (%) (B/A)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>103,9</p> 			</td> 			<td> 			<p>134,5</p> 			</td> 			<td> 			<p>129,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>91,9</p> 			</td> 			<td> 			<p>74,1</p> 			</td> 			<td> 			<p>80,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>95,1</p> 			</td> 			<td> 			<p>108,6</p> 			</td> 			<td> 			<p>114,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>102,6</p> 			</td> 			<td> 			<p>109,8</p> 			</td> 			<td> 			<p>107,0</p> 			</td> 		</tr> 	</tbody> </table>
+| Relação entre as importações investigadas e a produção nacional<br>(em número-índice de toneladas) |  |  |  |
+| --- | --- | --- | --- |
+|  | Produção Nacional (A) | Importações origens investigadas (B) | Relação (%) (B/A) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 103,9 | 134,5 | 129,5 |
+| P3 | 91,9 | 74,1 | 80,6 |
+| P4 | 95,1 | 108,6 | 114,2 |
+| P5 | 102,6 | 109,8 | 107,0 |
 
 Observou-se que a relação entre as importações investigadas e a produção nacional de fios de náilon oscilou ao longo do período: aumentou [RESTRITO] p.p. de P1 para P2, diminuiu [RESTRITO] p.p. de P2 para P3, aumentou [RESTRITO] p.p. de P3 para P4 e diminuiu [RESTRITO] p.p. de P4 para P5. Ao considerar-se todo o período de análise, essa relação apresentou aumento acumulado de [RESTRITO] p.p. Deve-se ressaltar que as importações sujeitas à medida superaram a produção nacional em P2, P4 e P5.
 
@@ -1613,7 +1918,14 @@ De acordo com a metodologia aplicada, os valores em reais correntes de cada per�
 
 A tabela a seguir apresenta as vendas da indústria doméstica de fios de náilon de fabricação própria, destinadas ao mercado interno e ao mercado externo, líquidas de devoluções, conforme dados apresentados na petição, validados por meio de verificação in loco.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Vendas da Indústria Doméstica (em número-índice)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Vendas Totais (t)</p> 			</td> 			<td> 			<p>Vendas no Mercado Interno (t)</p> 			</td> 			<td> 			<p>Participação no Total (%)</p> 			</td> 			<td> 			<p>Vendas no Mercado Externo (t)</p> 			</td> 			<td> 			<p>Participação no Total</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>94,2</p> 			</td> 			<td> 			<p>93,5</p> 			</td> 			<td> 			<p>99,3</p> 			</td> 			<td> 			<p>108,1</p> 			</td> 			<td> 			<p>114,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>74,7</p> 			</td> 			<td> 			<p>73,5</p> 			</td> 			<td> 			<p>98,4</p> 			</td> 			<td> 			<p>98,7</p> 			</td> 			<td> 			<p>132,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>74,6</p> 			</td> 			<td> 			<p>75,0</p> 			</td> 			<td> 			<p>100,5</p> 			</td> 			<td> 			<p>67,1</p> 			</td> 			<td> 			<p>89,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>71,5</p> 			</td> 			<td> 			<p>69,7</p> 			</td> 			<td> 			<p>97,6</p> 			</td> 			<td> 			<p>105,4</p> 			</td> 			<td> 			<p>147,5</p> 			</td> 		</tr> 	</tbody> </table>
+| Vendas da Indústria Doméstica (em número-índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Vendas Totais (t) | Vendas no Mercado Interno (t) | Participação no Total (%) | Vendas no Mercado Externo (t) | Participação no Total<br>(%) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 94,2 | 93,5 | 99,3 | 108,1 | 114,7 |
+| P3 | 74,7 | 73,5 | 98,4 | 98,7 | 132,1 |
+| P4 | 74,6 | 75,0 | 100,5 | 67,1 | 89,9 |
+| P5 | 71,5 | 69,7 | 97,6 | 105,4 | 147,5 |
 
 Observou-se que o volume de vendas destinado ao mercado interno decresceu 6,5% de P1 para P2 e 21,4%, de P2 para P3. No período subsequente, as vendas apresentaram aumento de 2,1% de P3 para P4 e nova queda de 7,0% de P4 para P5. Ao se considerar todo o período de investigação, o volume de vendas da indústria doméstica para o mercado interno caiu 30,3% em P5, comparativamente a P1.
 
@@ -1625,7 +1937,14 @@ Ressalta-se, nesse ponto, que as vendas externas da indústria doméstica repres
 
 Apresenta-se, na tabela seguinte, a participação das vendas da indústria doméstica no mercado brasileiro.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Participação das Vendas da Indústria Doméstica no Mercado Brasileiro (em número-índice de toneladas)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Vendas no Mercado Interno</p>  			<p>(Em número-índice de t)</p> 			</td> 			<td> 			<p>Mercado Brasileiro</p>  			<p>(Em número-índice de t)</p> 			</td> 			<td> 			<p>Participação</p>  			<p>(Em número-índice de %)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>93,5</p> 			</td> 			<td> 			<p>115,2</p> 			</td> 			<td> 			<p>81,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>73,5</p> 			</td> 			<td> 			<p>82,1</p> 			</td> 			<td> 			<p>89,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>75,0</p> 			</td> 			<td> 			<p>101,9</p> 			</td> 			<td> 			<p>73,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>69,7</p> 			</td> 			<td> 			<p>103,6</p> 			</td> 			<td> 			<p>67,3</p> 			</td> 		</tr> 	</tbody> </table>
+| Participação das Vendas da Indústria Doméstica no Mercado Brasileiro (em número-índice de toneladas) |  |  |  |
+| --- | --- | --- | --- |
+|  | Vendas no Mercado Interno<br>(Em número-índice de t) | Mercado Brasileiro<br>(Em número-índice de t) | Participação<br>(Em número-índice de %) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 93,5 | 115,2 | 81,1 |
+| P3 | 73,5 | 82,1 | 89,5 |
+| P4 | 75,0 | 101,9 | 73,6 |
+| P5 | 69,7 | 103,6 | 67,3 |
 
 Quando considerados os extremos da série, de P1 a P5, a participação das vendas da indústria doméstica no mercado brasileiro diminuiu [RESTRITO] p.p. A referida participação apresentou o seguinte comportamento, quanto considerados os intervalos individualmente: queda de [RESTRITO] p.p. de P1 para P2, aumento de [RESTRITO] p.p. de P2 para P3 e quedas de [RESTRITO] p.p. de P3 pra P4 e de [RESTRITO] p.p. de P4 para P5, quando alcançou a menor participação de todo o período analisado.
 
@@ -1643,7 +1962,14 @@ Para a capacidade efetiva, a Rhodia considerou o conjunto de fios têxteis com m
 
 A capacidade instalada efetiva da indústria doméstica, bem como o volume de produção do produto similar nacional e o grau de ocupação estão expostos na tabela a seguir.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Capacidade Instalada, Produção e Grau de Ocupação (em número-índice de toneladas)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>Capacidade Instalada Efetiva</p> 			</td> 			<td> 			<p>Produção</p>  			<p>(Produto Similar)</p> 			</td> 			<td> 			<p>Produção</p>  			<p>(Outros Produtos)</p> 			</td> 			<td> 			<p>Grau de ocupação (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>104,0</p> 			</td> 			<td> 			<p>101,0</p> 			</td> 			<td> 			<p>88,1</p> 			</td> 			<td> 			<p>95,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>104,7</p> 			</td> 			<td> 			<p>76,4</p> 			</td> 			<td> 			<p>65,6</p> 			</td> 			<td> 			<p>72,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>104,6</p> 			</td> 			<td> 			<p>74,0</p> 			</td> 			<td> 			<p>87,6</p> 			</td> 			<td> 			<p>72,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>85,4</p> 			</td> 			<td> 			<p>75,3</p> 			</td> 			<td> 			<p>106,6</p> 			</td> 			<td> 			<p>91,6</p> 			</td> 		</tr> 	</tbody> </table>
+| Capacidade Instalada, Produção e Grau de Ocupação (em número-índice de toneladas) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Período | Capacidade Instalada Efetiva | Produção<br>(Produto Similar) | Produção<br>(Outros Produtos) | Grau de ocupação (%) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 104,0 | 101,0 | 88,1 | 95,9 |
+| P3 | 104,7 | 76,4 | 65,6 | 72,0 |
+| P4 | 104,6 | 74,0 | 87,6 | 72,0 |
+| P5 | 85,4 | 75,3 | 106,6 | 91,6 |
 
 O volume de produção do produto similar, quando considerados os extremos do período de análise de continuação/retomada de dano, apresentou queda de 25% em P5, comparativamente a P1. Ao longo dos intervalos individuais, o volume de produção cresceu 1% de P1 para P2, seguido de queda de 24,3% de P2 para P3 e de 3,1% de P3 para P4. De P4 para P5 o volume de produção subiu 1,7%.
 
@@ -1657,7 +1983,14 @@ O grau de ocupação da capacidade instalada diminuiu [CONFIDENCIAL] p.p.de P1 p
 
 A tabela a seguir indica o estoque acumulado no final de cada período investigado, considerando o estoque inicial, em P1, de [RESTRITO] t.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Estoques (em número-índice de toneladas)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>Produção</p>  			<p>(+)</p> 			</td> 			<td> 			<p>Vendas Mercado Interno</p>  			<p>(-)</p> 			</td> 			<td> 			<p>Vendas Mercado Externo</p>  			<p>(-)</p> 			</td> 			<td> 			<p>Importações / Revendas</p>  			<p>(+/-)</p> 			</td> 			<td> 			<p>Outras Entradas / Saídas</p> 			</td> 			<td> 			<p>Estoque Final</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>(100,0)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>101,0</p> 			</td> 			<td> 			<p>93,5</p> 			</td> 			<td> 			<p>108,1</p> 			</td> 			<td> 			<p>246,1</p> 			</td> 			<td> 			<p>(94,4)</p> 			</td> 			<td> 			<p>161,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>76,4</p> 			</td> 			<td> 			<p>73,5</p> 			</td> 			<td> 			<p>98,7</p> 			</td> 			<td> 			<p>(542,9)</p> 			</td> 			<td> 			<p>(84,1)</p> 			</td> 			<td> 			<p>155,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>74,0</p> 			</td> 			<td> 			<p>75,0</p> 			</td> 			<td> 			<p>67,1</p> 			</td> 			<td> 			<p>836,7</p> 			</td> 			<td> 			<p>(36,5)</p> 			</td> 			<td> 			<p>139,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>75,3</p> 			</td> 			<td> 			<p>69,7</p> 			</td> 			<td> 			<p>105,4</p> 			</td> 			<td> 			<p>(194,5)</p> 			</td> 			<td> 			<p>(69,0)</p> 			</td> 			<td> 			<p>168,8</p> 			</td> 		</tr> 	</tbody> </table>
+| Estoques (em número-índice de toneladas) |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Período | Produção<br>(+) | Vendas Mercado Interno<br>(-) | Vendas Mercado Externo<br>(-) | Importações / Revendas<br>(+/-) | Outras Entradas / Saídas | Estoque Final |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | (100,0) | 100,0 |
+| P2 | 101,0 | 93,5 | 108,1 | 246,1 | (94,4) | 161,5 |
+| P3 | 76,4 | 73,5 | 98,7 | (542,9) | (84,1) | 155,0 |
+| P4 | 74,0 | 75,0 | 67,1 | 836,7 | (36,5) | 139,2 |
+| P5 | 75,3 | 69,7 | 105,4 | (194,5) | (69,0) | 168,8 |
 
 A peticionária informou que [CONFIDENCIAL]. Cumpre ressaltar que a empresa havia informado quantidades relativas a consumo cativo. No entanto, conforme esclarecido no item 6.2, trata-se do volume de fios de náilon liso utilizado para a produção dos fios texturizados. Tendo em vista que ambos os fios se enquadram na definição do produto similar, o volume de consumo cativo não foi considerado como saída de estoque, a fim de se evitar dupla contagem.
 
@@ -1665,7 +1998,14 @@ Quanto à sua evolução, o volume do estoque final de fios de náilon da indús
 
 A tabela a seguir, por sua vez, apresenta a relação entre o estoque acumulado e a produção da indústria doméstica em cada período de análise:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Relação Estoque Final/Produção (em número-índice)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>Estoque Final (t) (A)</p> 			</td> 			<td> 			<p>Produção (t) (B)</p> 			</td> 			<td> 			<p>Relação (A/B) (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>161,5</p> 			</td> 			<td> 			<p>101,0</p> 			</td> 			<td> 			<p>160,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>155,0</p> 			</td> 			<td> 			<p>76,4</p> 			</td> 			<td> 			<p>202,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>139,2</p> 			</td> 			<td> 			<p>74,0</p> 			</td> 			<td> 			<p>188,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>168,8</p> 			</td> 			<td> 			<p>75,3</p> 			</td> 			<td> 			<p>224,3</p> 			</td> 		</tr> 	</tbody> </table>
+| Relação Estoque Final/Produção (em número-índice) |  |  |  |
+| --- | --- | --- | --- |
+| Período | Estoque Final (t) (A) | Produção (t) (B) | Relação (A/B) (%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 161,5 | 101,0 | 160,0 |
+| P3 | 155,0 | 76,4 | 202,8 |
+| P4 | 139,2 | 74,0 | 188,1 |
+| P5 | 168,8 | 75,3 | 224,3 |
 
 A relação estoque final/produção apresentou aumento em todos os intervalos, com exceção de P3 para P4, em que diminuiu [RESTRITO] p.p. O referido indicador aumentou [RESTRITO] p.p. em P2, [RESTRITO] p.p. em P3 e [RESTRITO] p.p. em P5, sempre em relação ao período imediatamente anterior. Comparativamente a P1, a participação do estoque final sobre a produção aumentou [RESTRITO] p.p. em P5.
 
@@ -1675,7 +2015,12 @@ As tabelas a seguir apresentam o número de empregados, a produtividade e a mass
 
 Sobre os empregados diretos e indiretos relacionados à produção, a peticionária informou que os dados apresentados dizem respeito ao número efetivo de funcionários envolvidos na fabricação do produto similar. Da mesma forma, no caso de empregados de administração e vendas, foram informados os números de funcionários efetivos, de acordo com os centros de custos envolvidos.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Número de Empregados (em número-índice)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Linha de Produção</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>58,7</p> 			</td> 			<td> 			<p>57,0</p> 			</td> 			<td> 			<p>53,3</p> 			</td> 			<td> 			<p>52,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Administração e Vendas</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>90,2</p> 			</td> 			<td> 			<p>66,2</p> 			</td> 			<td> 			<p>65,0</p> 			</td> 			<td> 			<p>61,4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>62,4</p> 			</td> 			<td> 			<p>58,0</p> 			</td> 			<td> 			<p>54,7</p> 			</td> 			<td> 			<p>53,6</p> 			</td> 		</tr> 	</tbody> </table>
+| Número de Empregados (em número-índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Linha de Produção | 100,0 | 58,7 | 57,0 | 53,3 | 52,6 |
+| Administração e Vendas | 100,0 | 90,2 | 66,2 | 65,0 | 61,4 |
+| Total | 100,0 | 62,4 | 58,0 | 54,7 | 53,6 |
 
 Verificou-se que o número de empregados que atuam na linha de produção diminuiu em todos os intervalos, sendo que foi 41,1% de P1 para P2, 3% de P2 para P3, 6,4% de P3 para P4 e queda de 1,4% P4 para P5. Relativamente a P1, observou-se, em P5, diminuição de 47,4% nesse número.
 
@@ -1685,7 +2030,14 @@ Com relação ao número total de empregados, houve redução de 37,5% de P1 par
 
 A tabela a seguir apresenta a produtividade por empregado da indústria doméstica em cada período de análise:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Produtividade por empregado ligado à produção (em número-índice)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>Empregados ligados à produção (n)</p> 			</td> 			<td> 			<p>Produção (t)</p> 			</td> 			<td> 			<p>Produtividade (t/n)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>58,7</p> 			</td> 			<td> 			<p>101,0</p> 			</td> 			<td> 			<p>172,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>57,0</p> 			</td> 			<td> 			<p>76,4</p> 			</td> 			<td> 			<p>134,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>53,3</p> 			</td> 			<td> 			<p>74,0</p> 			</td> 			<td> 			<p>138,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>52,6</p> 			</td> 			<td> 			<p>75,3</p> 			</td> 			<td> 			<p>143,2</p> 			</td> 		</tr> 	</tbody> </table>
+| Produtividade por empregado ligado à produção (em número-índice) |  |  |  |
+| --- | --- | --- | --- |
+| Período | Empregados ligados à produção (n) | Produção (t) | Produtividade (t/n) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 58,7 | 101,0 | 172,0 |
+| P3 | 57,0 | 76,4 | 134,1 |
+| P4 | 53,3 | 74,0 | 138,9 |
+| P5 | 52,6 | 75,3 | 143,2 |
 
 A produtividade por empregado ligado à produção cresceu 72,3% de P1 para P2, tendo decrescido 22,1% e de P2 para P3. Nos demais intervalos, o indicador em questão aumentou: 3,8% de P3 para P4 e 3,1% de P4 para P5. Considerando-se todo o período de análise de dano, a produtividade por empregado ligado à produção apresentou aumento de 43,5%.
 
@@ -1693,7 +2045,12 @@ Quanto à massa salarial, foi feita atribuição dos valores efetivamente despen
 
 As informações sobre a massa salarial relacionada à produção/venda de fios de náilon pela indústria doméstica encontram-se sumarizadas na tabela a seguir.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Massa Salarial (em número-índice de mil R$ atualizados)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Linha de Produção</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>97,7</p> 			</td> 			<td> 			<p>76,9</p> 			</td> 			<td> 			<p>71,0</p> 			</td> 			<td> 			<p>69,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Administração e Vendas</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>108,6</p> 			</td> 			<td> 			<p>73,1</p> 			</td> 			<td> 			<p>68,6</p> 			</td> 			<td> 			<p>68,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,2</p> 			</td> 			<td> 			<p>76,0</p> 			</td> 			<td> 			<p>70,4</p> 			</td> 			<td> 			<p>69,4</p> 			</td> 		</tr> 	</tbody> </table>
+| Massa Salarial (em número-índice de mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Linha de Produção | 100,0 | 97,7 | 76,9 | 71,0 | 69,7 |
+| Administração e Vendas | 100,0 | 108,6 | 73,1 | 68,6 | 68,5 |
+| Total | 100,0 | 100,2 | 76,0 | 70,4 | 69,4 |
 
 Sobre o comportamento da massa salarial dos empregados da linha de produção, observou-se o seguinte comportamento: -2,3% de P1 para P2, -21,3% de P2 para P3, -7,7% de P3 para P4 e -1,9% de P4 para P5. Na análise dos extremos da série, a massa salarial da linha de produção se reduziu 30,3% em termos reais.
 
@@ -1707,7 +2064,15 @@ Com relação à massa salarial total, observou-se o seguinte comportamento: aum
 
 A tabela a seguir indica as receitas líquidas obtidas pela indústria doméstica com a venda do produto similar nos mercados interno e externo. Cabe ressaltar que as receitas líquidas apresentadas estão deduzidas dos valores de fretes incorridos sobre essas vendas.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Receita Líquida (em número-índice de mil R$ atualizados)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Receita Total</p> 			</td> 			<td> 			<p>Mercado Interno</p> 			</td> 			<td> 			<p>Mercado Externo</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> 			<p>Valor</p> 			</td> 			<td> 			<p>% total</p> 			</td> 			<td> 			<p>Valor</p> 			</td> 			<td> 			<p>% total</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>97,8</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>119,1</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>79,7</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>113,8</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>79,9</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>66,5</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>75,1</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 			<td> 			<p>95,7</p> 			</td> 			<td> 			<p>[CONF]</p> 			</td> 		</tr> 	</tbody> </table>
+| Receita Líquida (em número-índice de mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Receita Total | Mercado Interno | Mercado Externo |  |  |
+|  |  | Valor | % total | Valor | % total |
+| P1 | [CONF] | 100,0 | [CONF] | 100,0 | [CONF] |
+| P2 | [CONF] | 97,8 | [CONF] | 119,1 | [CONF] |
+| P3 | [CONF] | 79,7 | [CONF] | 113,8 | [CONF] |
+| P4 | [CONF] | 79,9 | [CONF] | 66,5 | [CONF] |
+| P5 | [CONF] | 75,1 | [CONF] | 95,7 | [CONF] |
 
 Conforme tabela anterior, a receita líquida, em reais atualizados, referente às vendas no mercado interno apresentou o seguinte comportamento nos intervalos da série: -2,2% de P1 para P2, -18,5% de P2 para P3, +0,3% de P3 para P4 e -6,0% de P4 para P5. Ao se analisar os extremos da série, verificou-se diminuição de 24,9% da receita líquida obtida com as vendas de fios de náilon no mercado interno.
 
@@ -1719,7 +2084,14 @@ A receita líquida total apresentou queda ao longo do período de análise, dimi
 
 Os preços médios ponderados de venda, constantes da tabela seguinte, foram obtidos pela razão entre as receitas líquidas e as respectivas quantidades vendidas de fios de náilon, líquidas de devolução, apresentadas anteriormente.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio de Venda da Indústria Doméstica</p>  			<p>(em número-índice de R$ atualizados/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>Preço de Venda Mercado Interno</p> 			</td> 			<td> 			<p>Preço de Venda Mercado Externo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>104,6</p> 			</td> 			<td> 			<p>110,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>108,4</p> 			</td> 			<td> 			<p>115,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>106,5</p> 			</td> 			<td> 			<p>99,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>107,7</p> 			</td> 			<td> 			<p>90,8</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio de Venda da Indústria Doméstica<br>(em número-índice de R$ atualizados/t) |  |  |
+| --- | --- | --- |
+| Período | Preço de Venda Mercado Interno | Preço de Venda Mercado Externo |
+| P1 | 100,0 | 100,0 |
+| P2 | 104,6 | 110,1 |
+| P3 | 108,4 | 115,2 |
+| P4 | 106,5 | 99,0 |
+| P5 | 107,7 | 90,8 |
 
 O preço médio de venda no mercado interno apresentou o seguinte comportamento: aumentos de 4,6% de P1 para P2 e 3,6% de P2 para P3, seguido por queda de 1,7% de P3 para P4 e, novo aumento, de P4 para P5, em 1,1%. Considerados os extremos da série, houve aumento acumulado de 7,7%.
 
@@ -1729,7 +2101,20 @@ O preço de venda praticado com as vendas para o mercado externo caiu 9,2% em P5
 
 O quadro a seguir apresenta o demonstrativo de resultado obtido com a venda de fios de náilon de fabricação própria no mercado interno.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Demonstrativo de Resultados (em número-índice de mil R$ atualizados)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>---</p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Receita Líquida</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>97,8</p> 			</td> 			<td> 			<p>79,7</p> 			</td> 			<td> 			<p>79,9</p> 			</td> 			<td> 			<p>75,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CPV</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>95,4</p> 			</td> 			<td> 			<p>78,7</p> 			</td> 			<td> 			<p>74,3</p> 			</td> 			<td> 			<p>71,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado Bruto</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>125,0</p> 			</td> 			<td> 			<p>90,6</p> 			</td> 			<td> 			<p>145,0</p> 			</td> 			<td> 			<p>112,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas Operacionais</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>160,0</p> 			</td> 			<td> 			<p>164,4</p> 			</td> 			<td> 			<p>129,1</p> 			</td> 			<td> 			<p>98,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas administrativas</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>112,8</p> 			</td> 			<td> 			<p>103,8</p> 			</td> 			<td> 			<p>93,1</p> 			</td> 			<td> 			<p>81,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas com vendas</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>111,8</p> 			</td> 			<td> 			<p>75,1</p> 			</td> 			<td> 			<p>78,1</p> 			</td> 			<td> 			<p>82,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado financeiro (RF)</p> 			</td> 			<td> 			<p>(100,0)</p> 			</td> 			<td> 			<p>265,6</p> 			</td> 			<td> 			<p>568,1</p> 			</td> 			<td> 			<p>261,8</p> 			</td> 			<td> 			<p>47,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras despesas (OD)</p> 			</td> 			<td> 			<p>(100,0)</p> 			</td> 			<td> 			<p>(36,0)</p> 			</td> 			<td> 			<p>(57,9)</p> 			</td> 			<td> 			<p>(41,6)</p> 			</td> 			<td> 			<p>(50,1)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado Operacional</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>48,0</p> 			</td> 			<td> 			<p>(72,0)</p> 			</td> 			<td> 			<p>179,8</p> 			</td> 			<td> 			<p>143,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado Op. s/RF</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>132,6</p> 			</td> 			<td> 			<p>61,7</p> 			</td> 			<td> 			<p>298,8</p> 			</td> 			<td> 			<p>195,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado Op. s/RF e OD</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>197,5</p> 			</td> 			<td> 			<p>64,2</p> 			</td> 			<td> 			<p>471,7</p> 			</td> 			<td> 			<p>292,3</p> 			</td> 		</tr> 	</tbody> </table>
+| Demonstrativo de Resultados (em número-índice de mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| --- | P1 | P2 | P3 | P4 | P5 |
+| Receita Líquida | 100,0 | 97,8 | 79,7 | 79,9 | 75,1 |
+| CPV | 100,0 | 95,4 | 78,7 | 74,3 | 71,9 |
+| Resultado Bruto | 100,0 | 125,0 | 90,6 | 145,0 | 112,7 |
+| Despesas Operacionais | 100,0 | 160,0 | 164,4 | 129,1 | 98,7 |
+| Despesas administrativas | 100,0 | 112,8 | 103,8 | 93,1 | 81,2 |
+| Despesas com vendas | 100,0 | 111,8 | 75,1 | 78,1 | 82,9 |
+| Resultado financeiro (RF) | (100,0) | 265,6 | 568,1 | 261,8 | 47,5 |
+| Outras despesas (OD) | (100,0) | (36,0) | (57,9) | (41,6) | (50,1) |
+| Resultado Operacional | 100,0 | 48,0 | (72,0) | 179,8 | 143,5 |
+| Resultado Op. s/RF | 100,0 | 132,6 | 61,7 | 298,8 | 195,0 |
+| Resultado Op. s/RF e OD | 100,0 | 197,5 | 64,2 | 471,7 | 292,3 |
 
 As receitas e despesas operacionais foram calculadas com base em rateio, pela representatividade do faturamento líquido do produto similar nacional em relação ao faturamento total da Rhodia.
 
@@ -1743,7 +2128,13 @@ Com relação ao resultado operacional, exceto resultado financeiro e outras des
 
 Encontram-se apresentadas, na tabela a seguir, as margens de lucro associadas aos resultados detalhados anteriormente.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Margens de Lucro (em número-índice de %)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>---</p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Margem Bruta</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>127,8</p> 			</td> 			<td> 			<p>113,8</p> 			</td> 			<td> 			<p>181,4</p> 			</td> 			<td> 			<p>150,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Margem Operacional</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>49,1</p> 			</td> 			<td> 			<p>(90,4)</p> 			</td> 			<td> 			<p>225,0</p> 			</td> 			<td> 			<p>191,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Margem Operacional s/RF</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>135,6</p> 			</td> 			<td> 			<p>77,5</p> 			</td> 			<td> 			<p>373,9</p> 			</td> 			<td> 			<p>259,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Margem Operacional s/RF e OD</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>202,0</p> 			</td> 			<td> 			<p>80,6</p> 			</td> 			<td> 			<p>590,4</p> 			</td> 			<td> 			<p>389,2</p> 			</td> 		</tr> 	</tbody> </table>
+| Margens de Lucro (em número-índice de %) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| --- | P1 | P2 | P3 | P4 | P5 |
+| Margem Bruta | 100,0 | 127,8 | 113,8 | 181,4 | 150,0 |
+| Margem Operacional | 100,0 | 49,1 | (90,4) | 225,0 | 191,1 |
+| Margem Operacional s/RF | 100,0 | 135,6 | 77,5 | 373,9 | 259,6 |
+| Margem Operacional s/RF e OD | 100,0 | 202,0 | 80,6 | 590,4 | 389,2 |
 
 Ao longo de todo o período a margem bruta se manteve positiva. De P1 para P2 se elevou [CONFIDENCIAL] p.p. Já de P2 para P3 houve queda de [CONFIDENCIAL] p.p. De P3 para P4 volta a subir [CONFIDENCIAL] p.p. De P4 para P5 a margem bruta foi novamente negativa, caindo [CONFIDENCIAL] p.p. de um período para outro. Na comparação de P5 com P1, a margem bruta da indústria doméstica aumentou [CONFIDENCIAL] p.p.
 
@@ -1755,7 +2146,20 @@ Por último, a margem operacional, exceto resultado financeiro e outras despesas
 
 O quadro a seguir apresenta o demonstrativo de resultados obtido com a venda do produto similar no mercado interno, por tonelada vendida.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Demonstrativo de Resultados (em número-índice de R$ atualizados/t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>---</p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Receita Líquida</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>104,6</p> 			</td> 			<td> 			<p>108,4</p> 			</td> 			<td> 			<p>106,5</p> 			</td> 			<td> 			<p>107,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CPV</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>102,1</p> 			</td> 			<td> 			<p>107,1</p> 			</td> 			<td> 			<p>99,1</p> 			</td> 			<td> 			<p>103,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado Bruto</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>133,7</p> 			</td> 			<td> 			<p>123,3</p> 			</td> 			<td> 			<p>193,2</p> 			</td> 			<td> 			<p>161,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas Operacionais</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>171,0</p> 			</td> 			<td> 			<p>223,7</p> 			</td> 			<td> 			<p>172,1</p> 			</td> 			<td> 			<p>141,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas administrativas</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>120,7</p> 			</td> 			<td> 			<p>141,3</p> 			</td> 			<td> 			<p>124,1</p> 			</td> 			<td> 			<p>116,4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas com vendas</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>119,6</p> 			</td> 			<td> 			<p>102,1</p> 			</td> 			<td> 			<p>104,2</p> 			</td> 			<td> 			<p>118,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado financeiro (RF)</p> 			</td> 			<td> 			<p>(100,0)</p> 			</td> 			<td> 			<p>284,0</p> 			</td> 			<td> 			<p>773,0</p> 			</td> 			<td> 			<p>348,9</p> 			</td> 			<td> 			<p>68,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras despesas (OD)</p> 			</td> 			<td> 			<p>(100,0)</p> 			</td> 			<td> 			<p>(38,5)</p> 			</td> 			<td> 			<p>(78,8)</p> 			</td> 			<td> 			<p>(55,4)</p> 			</td> 			<td> 			<p>(71,9)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado Operacional</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>51,4</p> 			</td> 			<td> 			<p>(98,0)</p> 			</td> 			<td> 			<p>239,6</p> 			</td> 			<td> 			<p>205,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado Operac. s/RF</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>141,8</p> 			</td> 			<td> 			<p>83,9</p> 			</td> 			<td> 			<p>398,3</p> 			</td> 			<td> 			<p>279,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado Operac. s/RF e OD</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>211,2</p> 			</td> 			<td> 			<p>87,4</p> 			</td> 			<td> 			<p>628,8</p> 			</td> 			<td> 			<p>419,2</p> 			</td> 		</tr> 	</tbody> </table>
+| Demonstrativo de Resultados (em número-índice de R$ atualizados/t) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| --- | P1 | P2 | P3 | P4 | P5 |
+| Receita Líquida | 100,0 | 104,6 | 108,4 | 106,5 | 107,7 |
+| CPV | 100,0 | 102,1 | 107,1 | 99,1 | 103,1 |
+| Resultado Bruto | 100,0 | 133,7 | 123,3 | 193,2 | 161,6 |
+| Despesas Operacionais | 100,0 | 171,0 | 223,7 | 172,1 | 141,5 |
+| Despesas administrativas | 100,0 | 120,7 | 141,3 | 124,1 | 116,4 |
+| Despesas com vendas | 100,0 | 119,6 | 102,1 | 104,2 | 118,8 |
+| Resultado financeiro (RF) | (100,0) | 284,0 | 773,0 | 348,9 | 68,1 |
+| Outras despesas (OD) | (100,0) | (38,5) | (78,8) | (55,4) | (71,9) |
+| Resultado Operacional | 100,0 | 51,4 | (98,0) | 239,6 | 205,8 |
+| Resultado Operac. s/RF | 100,0 | 141,8 | 83,9 | 398,3 | 279,6 |
+| Resultado Operac. s/RF e OD | 100,0 | 211,2 | 87,4 | 628,8 | 419,2 |
 
 O CPV unitário apresentou aumentos de 2,1% e 4,9% de P1 para P2 e de P2 para P3, respectivamente. De P3 para P4, observou-se queda de 7,5% do indicador, seguida de novo aumento de P4 para P5 (+4%). Quando comparados os extremos da série, o CPV unitário acumulou aumento de 3,1%.
 
@@ -1773,7 +2177,19 @@ Por fim, o resultado operacional unitário da indústria doméstica, exceto resu
 
 A tabela a seguir demonstra a evolução dos custos de produção de fios de náilon ao longo do período de análise de continuação/retomada de dano.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Evolução dos Custos (em número-índice de R$ atualizados/t)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1. Custos Variáveis</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>103,8</p> 			</td> 			<td> 			<p>108,5</p> 			</td> 			<td> 			<p>96,0</p> 			</td> 			<td> 			<p>95,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.1 Matéria-prima1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>102,5</p> 			</td> 			<td> 			<p>108,9</p> 			</td> 			<td> 			<p>96,7</p> 			</td> 			<td> 			<p>99,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.2 Utilidades2</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>126,1</p> 			</td> 			<td> 			<p>102,7</p> 			</td> 			<td> 			<p>85,0</p> 			</td> 			<td> 			<p>30,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.3 Outros custos variáveis</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>105,5</p> 			</td> 			<td> 			<p>97,6</p> 			</td> 			<td> 			<p>88,6</p> 			</td> 			<td> 			<p>78,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2. Custos Fixos</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>103,0</p> 			</td> 			<td> 			<p>128,4</p> 			</td> 			<td> 			<p>117,3</p> 			</td> 			<td> 			<p>112,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MDO</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>103,8</p> 			</td> 			<td> 			<p>113,5</p> 			</td> 			<td> 			<p>111,9</p> 			</td> 			<td> 			<p>100,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Depreciação</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>99,2</p> 			</td> 			<td> 			<p>247,4</p> 			</td> 			<td> 			<p>167,8</p> 			</td> 			<td> 			<p>150,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros custos fixos</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>103,2</p> 			</td> 			<td> 			<p>112,4</p> 			</td> 			<td> 			<p>109,9</p> 			</td> 			<td> 			<p>112,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3. Custo de Produção (1+2)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>103,7</p> 			</td> 			<td> 			<p>111,4</p> 			</td> 			<td> 			<p>99,1</p> 			</td> 			<td> 			<p>98,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1 Nota: A rubrica "matéria-prima" inclui semiacabados, embalagens e materiais.</p>  			<p>2Nota: A rubrica "utilidades" inclui energia elétrica, vapor, nitrogênio e água gelada.</p> 			</td> 		</tr> 	</tbody> </table>
+| Evolução dos Custos (em número-índice de R$ atualizados/t) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| 1. Custos Variáveis | 100,0 | 103,8 | 108,5 | 96,0 | 95,5 |
+| 1.1 Matéria-prima1 | 100,0 | 102,5 | 108,9 | 96,7 | 99,5 |
+| 1.2 Utilidades2 | 100,0 | 126,1 | 102,7 | 85,0 | 30,7 |
+| 1.3 Outros custos variáveis | 100,0 | 105,5 | 97,6 | 88,6 | 78,2 |
+| 2. Custos Fixos | 100,0 | 103,0 | 128,4 | 117,3 | 112,5 |
+| MDO | 100,0 | 103,8 | 113,5 | 111,9 | 100,6 |
+| Depreciação | 100,0 | 99,2 | 247,4 | 167,8 | 150,6 |
+| Outros custos fixos | 100,0 | 103,2 | 112,4 | 109,9 | 112,0 |
+| 3. Custo de Produção (1+2) | 100,0 | 103,7 | 111,4 | 99,1 | 98,0 |
+| 1 Nota: A rubrica "matéria-prima" inclui semiacabados, embalagens e materiais.<br>2Nota: A rubrica "utilidades" inclui energia elétrica, vapor, nitrogênio e água gelada. |  |  |  |  |  |
 
 Da análise da tabela de evolução de custos da peticionária, verificou-se que o custo unitário de fios de náilon apresentou a seguinte variação: aumentou de P1 para P2 (+3,7%) e de P2 para P3 (+ 7,4%), tendo diminuído 11% de P3 para P4 e aumentado novamente 1,1% de P4 para P5. Ao se considerar os extremos da série, o custo de produção teve queda de 2% no acumulado.
 
@@ -1783,7 +2199,14 @@ A variação no custo de produção unitário de P1 para P5 está atrelada princ
 
 A relação entre o custo e o preço, explicitada na tabela seguinte, indica a participação desse custo no preço de venda da indústria doméstica, no mercado interno, ao longo do período de investigação de indícios de continuação/retomada de dano.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Participação do Custo no Preço de Venda (em número-índice)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>Custo (A)</p>  			<p>(R$ atualizados/t)</p> 			</td> 			<td> 			<p>Preço no Mercado Interno (B) (R$ atualizados/t)</p> 			</td> 			<td> 			<p>(A) / (B)</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>103,7</p> 			</td> 			<td> 			<p>104,6</p> 			</td> 			<td> 			<p>99,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>111,4</p> 			</td> 			<td> 			<p>108,4</p> 			</td> 			<td> 			<p>102,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>99,1</p> 			</td> 			<td> 			<p>106,5</p> 			</td> 			<td> 			<p>93,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>98,0</p> 			</td> 			<td> 			<p>107,7</p> 			</td> 			<td> 			<p>91,0</p> 			</td> 		</tr> 	</tbody> </table>
+| Participação do Custo no Preço de Venda (em número-índice) |  |  |  |
+| --- | --- | --- | --- |
+| Período | Custo (A)<br>(R$ atualizados/t) | Preço no Mercado Interno (B) (R$ atualizados/t) | (A) / (B)<br>(%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 103,7 | 104,6 | 99,2 |
+| P3 | 111,4 | 108,4 | 102,8 |
+| P4 | 99,1 | 106,5 | 93,1 |
+| P5 | 98,0 | 107,7 | 91,0 |
 
 A participação do custo no preço de venda apresentou a seguinte evolução: diminuiu [CONFIDENCIAL] p.p. de P1 para P2, aumentou [CONFIDENCIAL] p.p. de P2 para P3, diminuiu [CONFIDENCIAL] p.p. de P3 para P4, seguida de nova diminuição de [CONFIDENCIAL] p.p. de P4 para P5. Relativamente a P1, a participação do custo no preço de venda no mercado interno diminuiu [CONFIDENCIAL] p.p.
 
@@ -1791,7 +2214,13 @@ A participação do custo no preço de venda apresentou a seguinte evolução: d
 
 A tabela a seguir mostra o fluxo de caixa apresentado pela indústria doméstica. Tendo em vista a impossibilidade de a empresa apresentar fluxos de caixa completos e exclusivos para a linha de produção de fios de náilon, a análise do fluxo de caixa foi realizada em função dos dados relativos à totalidade dos negócios da Rhodia.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Fluxo de Caixa (em número-índice de mil R$ atualizados)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Caixa Líquido Gerado pelas Atividades Operacionais</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>(425,6)</p> 			</td> 			<td> 			<p>198,3</p> 			</td> 			<td> 			<p>156,1</p> 			</td> 			<td> 			<p>345,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Caixa Líquido das Atividades de Investimentos</p> 			</td> 			<td> 			<p>(100,0)</p> 			</td> 			<td> 			<p>112,3</p> 			</td> 			<td> 			<p>143,4</p> 			</td> 			<td> 			<p>(530,0)</p> 			</td> 			<td> 			<p>60,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Caixa Líquido das Atividades de Financiamento</p> 			</td> 			<td> 			<p>(100,0)</p> 			</td> 			<td> 			<p>101,6</p> 			</td> 			<td> 			<p>(38,8)</p> 			</td> 			<td> 			<p>81,5</p> 			</td> 			<td> 			<p>(64,1)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Aumento (Redução) Líquido (a) nas Disponibilidades</p> 			</td> 			<td> 			<p>(100,0)</p> 			</td> 			<td> 			<p>21,9</p> 			</td> 			<td> 			<p>47,1</p> 			</td> 			<td> 			<p>(10,6)</p> 			</td> 			<td> 			<p>38,4</p> 			</td> 		</tr> 	</tbody> </table>
+| Fluxo de Caixa (em número-índice de mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Caixa Líquido Gerado pelas Atividades Operacionais | 100,0 | (425,6) | 198,3 | 156,1 | 345,0 |
+| Caixa Líquido das Atividades de Investimentos | (100,0) | 112,3 | 143,4 | (530,0) | 60,5 |
+| Caixa Líquido das Atividades de Financiamento | (100,0) | 101,6 | (38,8) | 81,5 | (64,1) |
+| Aumento (Redução) Líquido (a) nas Disponibilidades | (100,0) | 21,9 | 47,1 | (10,6) | 38,4 |
 
 Observou-se que as disponibilidades, inicialmente negativas em P1, sobem 121,9%, passando a ser positivas em P2. De P2 para P3, o indicador aumentou 115,5%. De P3 para P4, observou-se nova variação negativa de 122,5%. Por outro lado, há melhora em 462,2% no indicador no intervalo de P4 para P5. Quando considerados os extremos da série (de P1 para P5), constatou-se melhora de 138,4% no indicador.
 
@@ -1799,7 +2228,12 @@ Observou-se que as disponibilidades, inicialmente negativas em P1, sobem 121,9%,
 
 Apresenta-se, na tabela seguinte, o retorno sobre investimentos, conforme constou da petição, considerando a divisão dos valores dos lucros líquidos pelos valores do ativo total da Rhodia de cada período, constantes das demonstrações financeiras das empresas. Ou seja, o cálculo refere-se aos lucros e ativo da Rhodia como um todo, e não somente os relacionados ao produto similar.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Retorno dos Investimentos (em número-índice de mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Lucro Líquido (A)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>(196,8)</p> 			</td> 			<td> 			<p>170,7</p> 			</td> 			<td> 			<p>(22,2)</p> 			</td> 			<td> 			<p>386,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ativo Total (B)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>113,9</p> 			</td> 			<td> 			<p>129,7</p> 			</td> 			<td> 			<p>132,2</p> 			</td> 			<td> 			<p>140,4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Retorno (A/B) (%)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>(172,8)</p> 			</td> 			<td> 			<p>131,6</p> 			</td> 			<td> 			<p>(16,8)</p> 			</td> 			<td> 			<p>275,3</p> 			</td> 		</tr> 	</tbody> </table>
+| Retorno dos Investimentos (em número-índice de mil R$) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Lucro Líquido (A) | 100,0 | (196,8) | 170,7 | (22,2) | 386,5 |
+| Ativo Total (B) | 100,0 | 113,9 | 129,7 | 132,2 | 140,4 |
+| Retorno (A/B) (%) | 100,0 | (172,8) | 131,6 | (16,8) | 275,3 |
 
 A taxa de retorno sobre investimentos da indústria doméstica, oscilou ao longo da série analisada: decresceu [CONFIDENCIAL] p.p. de P1 para P2, aumentou [CONFIDENCIAL] p.p. de P2 para P3. De P3 para P4, novamente voltou ao cenário negativo, quando a taxa reduziu [CONFIDENCIAL] p.p., mas voltou a apresentar alta de P4 para P5, de [CONFIDENCIAL] p.p. Considerando-se os extremos do período de análise de indícios de continuação/retomada de dano, houve alta de [CONFIDENCIAL] p.p. do indicador em questão.
 
@@ -1809,7 +2243,11 @@ Para avaliar a capacidade de captar recursos, foram calculados os índices de li
 
 O índice de liquidez geral indica a capacidade de pagamento das obrigações de curto e de longo prazo e o índice de liquidez corrente, a capacidade de pagamento das obrigações de curto prazo.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Capacidade de captar recursos ou investimentos (em número-índice de mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Índice de Liquidez Geral</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>86,2</p> 			</td> 			<td> 			<p>87,5</p> 			</td> 			<td> 			<p>123,6</p> 			</td> 			<td> 			<p>135,3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Índice de Liquidez Corrente</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>84,8</p> 			</td> 			<td> 			<p>61,5</p> 			</td> 			<td> 			<p>96,8</p> 			</td> 			<td> 			<p>95,6</p> 			</td> 		</tr> 	</tbody> </table>
+| Capacidade de captar recursos ou investimentos (em número-índice de mil R$) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Índice de Liquidez Geral | 100,0 | 86,2 | 87,5 | 123,6 | 135,3 |
+| Índice de Liquidez Corrente | 100,0 | 84,8 | 61,5 | 96,8 | 95,6 |
 
 O índice de liquidez geral diminuiu somente de P1 para P2 (-14,0%). Nos demais intervalos o índice apresentou aumentos de 1,1% em P3, 41,9% em P4 e 9,8% em P5, sempre com relação ao período imediatamente anterior. Ao se considerar todo o período de análise, de P1 para P5, esse indicador cresceu 35,5%.
 
@@ -1907,23 +2345,80 @@ Cumpre ressaltar que os dados relativos ao preço de venda do produto similar no
 
 A tabela seguinte demonstra os cálculos efetuados e os valores de subcotação obtidos para as origens sujeitas à medida, em cada período de análise de continuação/retomado do dano à indústria doméstica.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação - Todas as origens</p>  			<p>Em número-índice</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Preço CIF (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>108,7</p> 			</td> 			<td> 			<p>122,5</p> 			</td> 			<td> 			<p>106,0</p> 			</td> 			<td> 			<p>116,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Imposto de Importação (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>109,6</p> 			</td> 			<td> 			<p>121,8</p> 			</td> 			<td> 			<p>105,5</p> 			</td> 			<td> 			<p>115,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AFRMM (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>101,1</p> 			</td> 			<td> 			<p>56,1</p> 			</td> 			<td> 			<p>138,5</p> 			</td> 			<td> 			<p>147,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas de internação (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>108,7</p> 			</td> 			<td> 			<p>122,5</p> 			</td> 			<td> 			<p>106,0</p> 			</td> 			<td> 			<p>116,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Direito Antidumping (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>94,4</p> 			</td> 			<td> 			<p>126,1</p> 			</td> 			<td> 			<p>116,1</p> 			</td> 			<td> 			<p>120,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CIF Internado (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>107,8</p> 			</td> 			<td> 			<p>122,2</p> 			</td> 			<td> 			<p>106,8</p> 			</td> 			<td> 			<p>116,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CIF Internado (R$ corrigidos/t)(A)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>105,5</p> 			</td> 			<td> 			<p>109,9</p> 			</td> 			<td> 			<p>91,0</p> 			</td> 			<td> 			<p>96,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Preço da Indústria Doméstica</p>  			<p>(R$ corrigidos/t)(B)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>147,4</p> 			</td> 			<td> 			<p>119,4</p> 			</td> 			<td> 			<p>124,0</p> 			</td> 			<td> 			<p>104,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Subcotação (B-A)</p> 			</td> 			<td> 			<p>-100,0</p> 			</td> 			<td> 			<p>-109,9</p> 			</td> 			<td> 			<p>-11,0</p> 			</td> 			<td> 			<p>250,3</p> 			</td> 			<td> 			<p>-10,7</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação - Todas as origens<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Preço CIF (R$/t) | 100,0 | 108,7 | 122,5 | 106,0 | 116,1 |
+| Imposto de Importação (R$/t) | 100,0 | 109,6 | 121,8 | 105,5 | 115,5 |
+| AFRMM (R$/t) | 100,0 | 101,1 | 56,1 | 138,5 | 147,2 |
+| Despesas de internação (R$/t) | 100,0 | 108,7 | 122,5 | 106,0 | 116,2 |
+| Direito Antidumping (R$/t) | 100,0 | 94,4 | 126,1 | 116,1 | 120,6 |
+| CIF Internado (R$/t) | 100,0 | 107,8 | 122,2 | 106,8 | 116,5 |
+| CIF Internado (R$ corrigidos/t)(A) | 100,0 | 105,5 | 109,9 | 91,0 | 96,6 |
+| Preço da Indústria Doméstica<br>(R$ corrigidos/t)(B) | 100,0 | 147,4 | 119,4 | 124,0 | 104,9 |
+| Subcotação (B-A) | -100,0 | -109,9 | -11,0 | 250,3 | -10,7 |
 
 Da análise da tabela anterior, constatou-se que o preço médio CIF internado no Brasil do produto sujeito ao direito antidumping, quando considerado o direito antidumping, esteve subcotado com relação aos preços da indústria doméstica somente em P4. Reitera-se o fato de que o cálculo da subcotação se deu por meio da ponderação dos preços praticados pela indústria doméstica, a partir dos tipos de produtos importados, sendo, nesse sentido, esperadas variações decorrentes da cesta de produto importada em cada período.
 
 A tabela a seguir demonstra o cálculo efetuado para as origens investigadas para cada período de investigação de continuação/retomada do dano, caso não houvesse cobrança do direito antidumping.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação sem Direito Antidumping - Todas as Origens</p>  			<p>Em número-índice</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Preço CIF (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>108,7</p> 			</td> 			<td> 			<p>122,5</p> 			</td> 			<td> 			<p>106,0</p> 			</td> 			<td> 			<p>116,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Imposto de Importação (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>109,6</p> 			</td> 			<td> 			<p>121,8</p> 			</td> 			<td> 			<p>105,5</p> 			</td> 			<td> 			<p>115,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AFRMM (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>101,1</p> 			</td> 			<td> 			<p>56,1</p> 			</td> 			<td> 			<p>138,5</p> 			</td> 			<td> 			<p>147,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas de internação (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>108,7</p> 			</td> 			<td> 			<p>122,5</p> 			</td> 			<td> 			<p>106,0</p> 			</td> 			<td> 			<p>116,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CIF Internado (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>108,8</p> 			</td> 			<td> 			<p>121,9</p> 			</td> 			<td> 			<p>106,1</p> 			</td> 			<td> 			<p>116,3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CIF Internado (R$ corrigidos/t) (A)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>106,5</p> 			</td> 			<td> 			<p>109,6</p> 			</td> 			<td> 			<p>90,4</p> 			</td> 			<td> 			<p>96,4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Preço da Indústria Doméstica (R$ corrigidos/t)(B)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>105,1</p> 			</td> 			<td> 			<p>119,4</p> 			</td> 			<td> 			<p>124,0</p> 			</td> 			<td> 			<p>104,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Subcotação (B-A)</p> 			</td> 			<td> 			<p>-100,0</p> 			</td> 			<td> 			<p>-163,2</p> 			</td> 			<td> 			<p>301,4</p> 			</td> 			<td> 			<p>1.316,9</p> 			</td> 			<td> 			<p>262,2</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação sem Direito Antidumping - Todas as Origens<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Preço CIF (R$/t) | 100,0 | 108,7 | 122,5 | 106,0 | 116,1 |
+| Imposto de Importação (R$/t) | 100,0 | 109,6 | 121,8 | 105,5 | 115,5 |
+| AFRMM (R$/t) | 100,0 | 101,1 | 56,1 | 138,5 | 147,2 |
+| Despesas de internação (R$/t) | 100,0 | 108,7 | 122,5 | 106,0 | 116,2 |
+| CIF Internado (R$/t) | 100,0 | 108,8 | 121,9 | 106,1 | 116,3 |
+| CIF Internado (R$ corrigidos/t) (A) | 100,0 | 106,5 | 109,6 | 90,4 | 96,4 |
+| Preço da Indústria Doméstica (R$ corrigidos/t)(B) | 100,0 | 105,1 | 119,4 | 124,0 | 104,9 |
+| Subcotação (B-A) | -100,0 | -163,2 | 301,4 | 1.316,9 | 262,2 |
 
 Constata-se da análise da tabela anterior que não haveria subcotação em P1 e em P2, caso não houvesse cobrança de direito antidumping. No entanto, nos demais períodos, de P3 a P5, os fios de náilon seriam internalizados no Brasil a preço inferior ao preço praticado pela indústria doméstica, ou seja, estariam subcotados.
 
 Além da análise da subcotação acumulada, buscou-se analisar o comportamento dos preços praticados por cada uma das origens sujeitas à cobrança da medida antidumping. Seguiu-se, nesse sentido, a mesma metodologia de cálculo descrita anteriormente. Os quadros a seguir detalham o cálculo efetuado para China, Coreia do Sul e Taipé Chinês.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação com e sem direito antidumping - China</p>  			<p>Em número-índice</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Preço CIF (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>108,9</p> 			</td> 			<td> 			<p>122,3</p> 			</td> 			<td> 			<p>106,6</p> 			</td> 			<td> 			<p>118,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Imposto de Importação (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>110,2</p> 			</td> 			<td> 			<p>120,7</p> 			</td> 			<td> 			<p>105,5</p> 			</td> 			<td> 			<p>119,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AFRMM (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,6</p> 			</td> 			<td> 			<p>54,8</p> 			</td> 			<td> 			<p>159,4</p> 			</td> 			<td> 			<p>161,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas de internação (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>108,9</p> 			</td> 			<td> 			<p>122,3</p> 			</td> 			<td> 			<p>106,6</p> 			</td> 			<td> 			<p>118,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Direito Antidumping (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>74,5</p> 			</td> 			<td> 			<p>100,3</p> 			</td> 			<td> 			<p>89,4</p> 			</td> 			<td> 			<p>91,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CIF Internado (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>105,8</p> 			</td> 			<td> 			<p>119,7</p> 			</td> 			<td> 			<p>105,1</p> 			</td> 			<td> 			<p>116,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CIF Internado (R$ corrigidos/t) (A)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>103,5</p> 			</td> 			<td> 			<p>107,6</p> 			</td> 			<td> 			<p>89,5</p> 			</td> 			<td> 			<p>96,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Preço da Indústria Doméstica (R$ corrigidos/t)(B)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>104,9</p> 			</td> 			<td> 			<p>120,0</p> 			</td> 			<td> 			<p>123,1</p> 			</td> 			<td> 			<p>106,3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Subcotação c/ direito antidumping (B-A)</p> 			</td> 			<td> 			<p>-100,0</p> 			</td> 			<td> 			<p>-92,2</p> 			</td> 			<td> 			<p>-4,0</p> 			</td> 			<td> 			<p>190,9</p> 			</td> 			<td> 			<p>-14,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Subcotação s/ direito antidumping</p> 			</td> 			<td> 			<p>-100,0</p> 			</td> 			<td> 			<p>-241,7</p> 			</td> 			<td> 			<p>662,9</p> 			</td> 			<td> 			<p>2.257,6</p> 			</td> 			<td> 			<p>459,1</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação com e sem direito antidumping - China<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Preço CIF (R$/t) | 100,0 | 108,9 | 122,3 | 106,6 | 118,7 |
+| Imposto de Importação (R$/t) | 100,0 | 110,2 | 120,7 | 105,5 | 119,5 |
+| AFRMM (R$/t) | 100,0 | 100,6 | 54,8 | 159,4 | 161,1 |
+| Despesas de internação (R$/t) | 100,0 | 108,9 | 122,3 | 106,6 | 118,7 |
+| Direito Antidumping (R$/t) | 100,0 | 74,5 | 100,3 | 89,4 | 91,5 |
+| CIF Internado (R$/t) | 100,0 | 105,8 | 119,7 | 105,1 | 116,5 |
+| CIF Internado (R$ corrigidos/t) (A) | 100,0 | 103,5 | 107,6 | 89,5 | 96,5 |
+| Preço da Indústria Doméstica (R$ corrigidos/t)(B) | 100,0 | 104,9 | 120,0 | 123,1 | 106,3 |
+| Subcotação c/ direito antidumping (B-A) | -100,0 | -92,2 | -4,0 | 190,9 | -14,7 |
+| Subcotação s/ direito antidumping | -100,0 | -241,7 | 662,9 | 2.257,6 | 459,1 |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação com e sem direito antidumping - Coreia do Sul</p>  			<p>Em número-índice</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Preço CIF (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>107,8</p> 			</td> 			<td> 			<p>127,6</p> 			</td> 			<td> 			<p>99,3</p> 			</td> 			<td> 			<p>97,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Imposto de Importação (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>114,8</p> 			</td> 			<td> 			<p>135,8</p> 			</td> 			<td> 			<p>102,8</p> 			</td> 			<td> 			<p>100,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AFRMM (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>98,2</p> 			</td> 			<td> 			<p>62,1</p> 			</td> 			<td> 			<p>92,6</p> 			</td> 			<td> 			<p>106,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas de internação (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>107,8</p> 			</td> 			<td> 			<p>127,6</p> 			</td> 			<td> 			<p>99,3</p> 			</td> 			<td> 			<p>97,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Direito Antidumping (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>115,3</p> 			</td> 			<td> 			<p>150,6</p> 			</td> 			<td> 			<p>137,5</p> 			</td> 			<td> 			<p>141,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CIF Internado (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>108,9</p> 			</td> 			<td> 			<p>128,8</p> 			</td> 			<td> 			<p>101,0</p> 			</td> 			<td> 			<p>99,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CIF Internado (R$ corrigidos/t)(A)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>106,5</p> 			</td> 			<td> 			<p>115,7</p> 			</td> 			<td> 			<p>86,1</p> 			</td> 			<td> 			<p>82,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Preço da Indústria Doméstica (R$ corrigidos/t)(B)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>101,0</p> 			</td> 			<td> 			<p>115,1</p> 			</td> 			<td> 			<p>118,0</p> 			</td> 			<td> 			<p>89,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Subcotação c/ direito antidumping (B-A)</p> 			</td> 			<td> 			<p>-100,0</p> 			</td> 			<td> 			<p>-215,2</p> 			</td> 			<td> 			<p>-127,5</p> 			</td> 			<td> 			<p>534,8</p> 			</td> 			<td> 			<p>58,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Subcotação s/ direito antidumping</p> 			</td> 			<td> 			<p>-100,0</p> 			</td> 			<td> 			<p>-444,0</p> 			</td> 			<td> 			<p>-109,7</p> 			</td> 			<td> 			<p>1.993,0</p> 			</td> 			<td> 			<p>450,8</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação com e sem direito antidumping - Coreia do Sul<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Preço CIF (R$/t) | 100,0 | 107,8 | 127,6 | 99,3 | 97,6 |
+| Imposto de Importação (R$/t) | 100,0 | 114,8 | 135,8 | 102,8 | 100,7 |
+| AFRMM (R$/t) | 100,0 | 98,2 | 62,1 | 92,6 | 106,0 |
+| Despesas de internação (R$/t) | 100,0 | 107,8 | 127,6 | 99,3 | 97,6 |
+| Direito Antidumping (R$/t) | 100,0 | 115,3 | 150,6 | 137,5 | 141,6 |
+| CIF Internado (R$/t) | 100,0 | 108,9 | 128,8 | 101,0 | 99,6 |
+| CIF Internado (R$ corrigidos/t)(A) | 100,0 | 106,5 | 115,7 | 86,1 | 82,6 |
+| Preço da Indústria Doméstica (R$ corrigidos/t)(B) | 100,0 | 101,0 | 115,1 | 118,0 | 89,8 |
+| Subcotação c/ direito antidumping (B-A) | -100,0 | -215,2 | -127,5 | 534,8 | 58,2 |
+| Subcotação s/ direito antidumping | -100,0 | -444,0 | -109,7 | 1.993,0 | 450,8 |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação com e sem direito antidumping - Taipé Chinês</p>  			<p>Em número-índice</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Preço CIF (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>109,5</p> 			</td> 			<td> 			<p>121,2</p> 			</td> 			<td> 			<p>107,4</p> 			</td> 			<td> 			<p>118,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Imposto de Importação (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>108,3</p> 			</td> 			<td> 			<p>119,0</p> 			</td> 			<td> 			<p>106,5</p> 			</td> 			<td> 			<p>114,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AFRMM (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>97,8</p> 			</td> 			<td> 			<p>48,2</p> 			</td> 			<td> 			<p>152,0</p> 			</td> 			<td> 			<p>168,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas de internação (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>109,5</p> 			</td> 			<td> 			<p>121,2</p> 			</td> 			<td> 			<p>107,4</p> 			</td> 			<td> 			<p>118,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Direito Antidumping (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>113,2</p> 			</td> 			<td> 			<p>149,6</p> 			</td> 			<td> 			<p>130,8</p> 			</td> 			<td> 			<p>138,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CIF Internado (R$/t)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>109,5</p> 			</td> 			<td> 			<p>122,1</p> 			</td> 			<td> 			<p>108,8</p> 			</td> 			<td> 			<p>119,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CIF Internado (R$ corrigidos/t)(A)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>107,1</p> 			</td> 			<td> 			<p>109,8</p> 			</td> 			<td> 			<p>92,7</p> 			</td> 			<td> 			<p>98,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Preço da Indústria Doméstica (R$ corrigidos/t)(B)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>107,2</p> 			</td> 			<td> 			<p>120,9</p> 			</td> 			<td> 			<p>126,1</p> 			</td> 			<td> 			<p>106,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Subcotação c/ direito antidumping (B-A)</p> 			</td> 			<td> 			<p>-100,0</p> 			</td> 			<td> 			<p>-106,3</p> 			</td> 			<td> 			<p>7,4</p> 			</td> 			<td> 			<p>259,9</p> 			</td> 			<td> 			<p>-14,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Subcotação s/ direito antidumping</p> 			</td> 			<td> 			<p>-100,0</p> 			</td> 			<td> 			<p>-97,7</p> 			</td> 			<td> 			<p>282,7</p> 			</td> 			<td> 			<p>980,1</p> 			</td> 			<td> 			<p>180,7</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação com e sem direito antidumping - Taipé Chinês<br>Em número-índice |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Preço CIF (R$/t) | 100,0 | 109,5 | 121,2 | 107,4 | 118,2 |
+| Imposto de Importação (R$/t) | 100,0 | 108,3 | 119,0 | 106,5 | 114,5 |
+| AFRMM (R$/t) | 100,0 | 97,8 | 48,2 | 152,0 | 168,1 |
+| Despesas de internação (R$/t) | 100,0 | 109,5 | 121,2 | 107,4 | 118,2 |
+| Direito Antidumping (R$/t) | 100,0 | 113,2 | 149,6 | 130,8 | 138,0 |
+| CIF Internado (R$/t) | 100,0 | 109,5 | 122,1 | 108,8 | 119,1 |
+| CIF Internado (R$ corrigidos/t)(A) | 100,0 | 107,1 | 109,8 | 92,7 | 98,7 |
+| Preço da Indústria Doméstica (R$ corrigidos/t)(B) | 100,0 | 107,2 | 120,9 | 126,1 | 106,8 |
+| Subcotação c/ direito antidumping (B-A) | -100,0 | -106,3 | 7,4 | 259,9 | -14,0 |
+| Subcotação s/ direito antidumping | -100,0 | -97,7 | 282,7 | 980,1 | 180,7 |
 
 Deve-se ressaltar que os cálculos por origem incluem o direito antidumping recolhido. Nesse sentido, percebe-se que, mesmo com a medida, os preços dos produtos originários da Coreia do Sul estiveram subcotados em relação ao preço da indústria doméstica em P4 e em P5. Quanto à China, houve subcotação somente em P4. Por fim, ao se analisar os preços dos produtos originários de Taipé Chinês, esse esteve subcotado em P3 e P4.
 

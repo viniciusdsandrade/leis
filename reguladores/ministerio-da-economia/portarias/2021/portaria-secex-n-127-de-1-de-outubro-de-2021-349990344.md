@@ -23,7 +23,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 **Art. 1º** A alocação de cota para importação estabelecida pela Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 250, de 24 de setembro de 2021, publicada no D.O.U. de 28 de setembro de 2021, será realizada conforme a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>COTA GLOBAL</p></td>      <td rowspan="1" colspan="1"><p>COTA MÁXIMA INICIAL POR EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2833.29.60</p></td>      <td rowspan="1" colspan="1"><p>De cromo</p></td>      <td rowspan="1" colspan="1"><p>2%</p></td>      <td rowspan="1" colspan="1"><p>10.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>600 toneladas</p></td>      <td rowspan="1" colspan="1"><p>05/10/2021 a 31/12/2021</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | COTA GLOBAL | COTA MÁXIMA INICIAL POR EMPRESA | VIGÊNCIA |
+| --- | --- | --- | --- | --- | --- |
+| 2833.29.60 | De cromo | 2% | 10.000 toneladas | 600 toneladas | 05/10/2021 a 31/12/2021 |
 
 a) o exame dos pedidos de Licença de Importação (LI) será realizado por ordem de registro no Sistema Integrado de Comércio Exterior (SISCOMEX);
 

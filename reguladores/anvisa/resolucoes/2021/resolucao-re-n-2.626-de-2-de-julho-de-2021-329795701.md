@@ -27,4 +27,6 @@ GRAZIELA COSTA ARAÚJO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Laboratório  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente</p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF  </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Motivação</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Murilo galhardo ferreira</p><p></p></td>      <td rowspan="1" colspan="1"><p>2134703211</p><p></p></td>      <td rowspan="1" colspan="1"><p>Calçada Antares, nº 248 conjunto 11 - Alphaville</p><p></p></td>      <td rowspan="1" colspan="1"><p>Santana do Parnaíba/SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>18.044.207/0001-23</p><p></p></td>      <td rowspan="1" colspan="1"><p>Descumprimento do art 7º, inciso II da Resolução de Diretoria Colegiada - 390/2020</p><p></p></td>     </tr>    </tbody>   </table>
+| Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ | Motivação |
+| --- | --- | --- | --- | --- | --- |
+| Murilo galhardo ferreira | 2134703211 | Calçada Antares, nº 248 conjunto 11 - Alphaville | Santana do Parnaíba/SP | 18.044.207/0001-23 | Descumprimento do art 7º, inciso II da Resolução de Diretoria Colegiada - 390/2020 |

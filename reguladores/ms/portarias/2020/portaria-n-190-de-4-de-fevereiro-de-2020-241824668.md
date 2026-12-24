@@ -45,6 +45,272 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>NOME FANTASIA</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>AC</p></td><td><p>CRUZEIRO DO SUL</p></td><td><p>2000296</p></td><td><p>HOSPITAL DA MULHER E DA CRIANCA DO JURUA</p></td></tr><tr><td><p>AC</p></td><td><p>RIO BRANCO</p></td><td><p>2000857</p></td><td><p>HOSPITAL DE SAUDE MENTAL DO ACRE</p></td></tr><tr><td><p>AC</p></td><td><p>MANCIO LIMA</p></td><td><p>2000083</p></td><td><p>HOSPITAL DR ABEL PINHEIRO MACIEL FILHO</p></td></tr><tr><td><p>AC</p></td><td><p>TARAUACA</p></td><td><p>2000121</p></td><td><p>HOSPITAL DR SANSAO GOMES</p></td></tr><tr><td><p>AC</p></td><td><p>FEIJO</p></td><td><p>2000636</p></td><td><p>HOSPITAL GERAL DE FEIJO</p></td></tr><tr><td><p>AC</p></td><td><p>RIO BRANCO</p></td><td><p>2000385</p></td><td><p>HOSPITAL INFANTIL IOLANDA COSTA E SILVA</p></td></tr><tr><td><p>AC</p></td><td><p>SENA MADUREIRA</p></td><td><p>2000865</p></td><td><p>HOSPITAL JOAO CANCIO FERNANDES</p></td></tr><tr><td><p>AC</p></td><td><p>RIO BRANCO</p></td><td><p>2000733</p></td><td><p>MATERNIDADE E CLINICAS DE MULHERES BARBARA HELIODORA</p></td></tr><tr><td><p>AC</p></td><td><p>ASSIS BRASIL</p></td><td><p>2001020</p></td><td><p>UNIDADE MISTA DE ASSIS BRASIL</p></td></tr><tr><td><p>AL</p></td><td><p>ARAPIRACA</p></td><td><p>2005417</p></td><td><p>CHAMA</p></td></tr><tr><td><p>AL</p></td><td><p>SAO BRAS</p></td><td><p>2720027</p></td><td><p>HOSPITAL DR JOSE VANDERLEY NETO</p></td></tr><tr><td><p>AL</p></td><td><p>JOAQUIM GOMES</p></td><td><p>2009242</p></td><td><p>HOSPITAL MUNICIPAL ANA ANITA GOMES FRAGOSO</p></td></tr><tr><td><p>AL</p></td><td><p>ARAPIRACA</p></td><td><p>2005123</p></td><td><p>HOSPITAL PSIQUIATRICO TEODORA ALBUQUERQUE</p></td></tr><tr><td><p>AL</p></td><td><p>PALMEIRA DOS INDIOS</p></td><td><p>2010631</p></td><td><p>HOSPITAL REGIONAL SANTA RITA E MATERNIDADE SANTA OLIMPIA</p></td></tr><tr><td><p>AL</p></td><td><p>PÃO DE AÇÚCAR</p></td><td><p>2719290</p></td><td><p>UNIDADE MISTA DR DJALMA GONCALVES DOS ANJOS</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>2012677</p></td><td><p>FUNDACAO CECON</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>2012685</p></td><td><p>FUNDACAO HOSPITAL ADRIANO JORGE</p></td></tr><tr><td><p>AM</p></td><td><p>BORBA</p></td><td><p>2012383</p></td><td><p>HOSPITAL DE BORBA VO MUNDOCA</p></td></tr><tr><td><p>AM</p></td><td><p>SAO GABRIEL DA CACHOEIRA</p></td><td><p>4004787</p></td><td><p>HOSPITAL DE GUARNICAO DE SAO GABRIEL DA CACHOEIRA</p></td></tr><tr><td><p>AM</p></td><td><p>TABATINGA</p></td><td><p>2016125</p></td><td><p>HOSPITAL DE GUARNICAO DE TABATINGA</p></td></tr><tr><td><p>AM</p></td><td><p>MAUES</p></td><td><p>2018144</p></td><td><p>HOSPITAL DE MAUES DONA MUNDIQUINHA</p></td></tr><tr><td><p>AM</p></td><td><p>HUMAITA</p></td><td><p>2017016</p></td><td><p>HOSPITAL DRA LUIZA DA CONCEICAO FERNANDES</p></td></tr><tr><td><p>AM</p></td><td><p>BENJAMIN CONSTANT</p></td><td><p>2016974</p></td><td><p>HOSPITAL GERAL DE BENJAMIN CONSTANT DOUTOR MELVINO DE JESUS</p></td></tr><tr><td><p>AM</p></td><td><p>MANACAPURU</p></td><td><p>2013258</p></td><td><p>HOSPITAL GERAL DE MANACAPURU</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>2013649</p></td><td><p>HOSPITAL PRONTO SOCORRO 28 DE AGOSTO</p></td></tr><tr><td><p>AM</p></td><td><p>FONTE BOA</p></td><td><p>2017717</p></td><td><p>HOSPITAL REGIONAL DE FONTE BOA</p></td></tr><tr><td><p>AM</p></td><td><p>TEFE</p></td><td><p>2016141</p></td><td><p>HOSPITAL REGIONAL DE TEFE</p></td></tr><tr><td><p>AM</p></td><td><p>ITACOATIARA</p></td><td><p>2016923</p></td><td><p>HOSPITAL REGIONAL JOSE MENDES</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>2017644</p></td><td><p>HOSPITAL UNIVERSITARIO GETULIO VARGAS</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>2017431</p></td><td><p>INSTITUTO DE SAUDE DA CRIANCA DO AMAZONAS ICAM</p></td></tr><tr><td><p>AM</p></td><td><p>ALVARAES</p></td><td><p>2017768</p></td><td><p>UNIDADE HOSPITALAR DE ALVARAES</p></td></tr><tr><td><p>AM</p></td><td><p>AMATURA</p></td><td><p>2016648</p></td><td><p>UNIDADE HOSPITALAR DE AMATURA</p></td></tr><tr><td><p>AM</p></td><td><p>ATALAIA DO NORTE</p></td><td><p>2016672</p></td><td><p>UNIDADE HOSPITALAR DE ATALAIA DO NORTE</p></td></tr><tr><td><p>AM</p></td><td><p>AUTAZES</p></td><td><p>2013045</p></td><td><p>UNIDADE HOSPITALAR DE AUTAZES</p></td></tr><tr><td><p>AM</p></td><td><p>BARCELOS</p></td><td><p>2015242</p></td><td><p>UNIDADE HOSPITALAR DE BARCELOS</p></td></tr><tr><td><p>AM</p></td><td><p>BOCA DO ACRE</p></td><td><p>2012499</p></td><td><p>UNIDADE HOSPITALAR DE BOCA DO ACRE</p></td></tr><tr><td><p>AM</p></td><td><p>CANUTAMA</p></td><td><p>2016419</p></td><td><p>UNIDADE HOSPITALAR DE CANUTAMA</p></td></tr><tr><td><p>AM</p></td><td><p>CARAUARI</p></td><td><p>2017555</p></td><td><p>UNIDADE HOSPITALAR DE CARAUARI</p></td></tr><tr><td><p>AM</p></td><td><p>EIRUNEPE</p></td><td><p>2016397</p></td><td><p>UNIDADE HOSPITALAR DE EIRUNEPE</p></td></tr><tr><td><p>AM</p></td><td><p>ENVIRA</p></td><td><p>2708892</p></td><td><p>UNIDADE HOSPITALAR DE ENVIRA</p></td></tr><tr><td><p>AM</p></td><td><p>SAO GABRIEL DA CACHOEIRA</p></td><td><p>2717387</p></td><td><p>UNIDADE HOSPITALAR DE IAUARETE</p></td></tr><tr><td><p>AM</p></td><td><p>IPIXUNA</p></td><td><p>2013614</p></td><td><p>UNIDADE HOSPITALAR DE IPIXUNA</p></td></tr><tr><td><p>AM</p></td><td><p>ITAMARATI</p></td><td><p>2013568</p></td><td><p>UNIDADE HOSPITALAR DE ITAMARATI</p></td></tr><tr><td><p>AM</p></td><td><p>JURUA</p></td><td><p>2708914</p></td><td><p>UNIDADE HOSPITALAR DE JURUA</p></td></tr><tr><td><p>AM</p></td><td><p>JUTAI</p></td><td><p>2011875</p></td><td><p>UNIDADE HOSPITALAR DE JUTAI</p></td></tr><tr><td><p>AM</p></td><td><p>LABREA</p></td><td><p>2012618</p></td><td><p>UNIDADE HOSPITALAR DE LABREA</p></td></tr><tr><td><p>AM</p></td><td><p>MANICORE</p></td><td><p>2014688</p></td><td><p>UNIDADE HOSPITALAR DE MANICORE</p></td></tr><tr><td><p>AM</p></td><td><p>MARAA</p></td><td><p>2017660</p></td><td><p>UNIDADE HOSPITALAR DE MARAA</p></td></tr><tr><td><p>AM</p></td><td><p>NHAMUNDA</p></td><td><p>2016540</p></td><td><p>UNIDADE HOSPITALAR DE NHAMUNDA</p></td></tr><tr><td><p>AM</p></td><td><p>NOVA OLINDA DO NORTE</p></td><td><p>2011905</p></td><td><p>UNIDADE HOSPITALAR DE NOVA OLINDA DO NORTE</p></td></tr><tr><td><p>AM</p></td><td><p>NOVO AIRAO</p></td><td><p>2708922</p></td><td><p>UNIDADE HOSPITALAR DE NOVO AIRAO</p></td></tr><tr><td><p>AM</p></td><td><p>PAUINI</p></td><td><p>2018381</p></td><td><p>UNIDADE HOSPITALAR DE PAUINI</p></td></tr><tr><td><p>AM</p></td><td><p>SANTA ISABEL DO RIO NEGRO</p></td><td><p>2016478</p></td><td><p>UNIDADE HOSPITALAR DE SANTA ISABEL DO RIO NEGRO</p></td></tr><tr><td><p>AM</p></td><td><p>SAO PAULO DE OLIVENCA</p></td><td><p>2018128</p></td><td><p>UNIDADE HOSPITALAR DE SAO PAULO DE OLIVENCA</p></td></tr><tr><td><p>AM</p></td><td><p>TAPAUA</p></td><td><p>2012553</p></td><td><p>UNIDADE HOSPITALAR DE TAPAUA</p></td></tr><tr><td><p>AM</p></td><td><p>TONANTINS</p></td><td><p>2012804</p></td><td><p>UNIDADE HOSPITALAR DE TONANTINS</p></td></tr><tr><td><p>AM</p></td><td><p>BARREIRINHA</p></td><td><p>2012022</p></td><td><p>UNIDADE HOSPITAR DE BARREIRINHA</p></td></tr><tr><td><p>AP</p></td><td><p>MACAPA</p></td><td><p>2019647</p></td><td><p>SES AP HOSPITAL DA CRIANCA E DO ADOLESCENTE</p></td></tr><tr><td><p>AP</p></td><td><p>MACAPA</p></td><td><p>2020068</p></td><td><p>SES AP HOSPITAL DA MULHER</p></td></tr><tr><td><p>AP</p></td><td><p>MACAPA</p></td><td><p>2020645</p></td><td><p>SES AP HOSPITAL DE CLINICAS DOUTOR ALBERTO LIMA</p></td></tr><tr><td><p>AP</p></td><td><p>SES AP HOSPITAL DE EMERGENCIA</p></td><td><p>2020653</p></td><td><p>SES AP HOSPITAL DE EMERGENCIA</p></td></tr><tr><td><p>AP</p></td><td><p>OIAPOQUE</p></td><td><p>2021463</p></td><td><p>SES AP HOSPITAL ESTADUAL DE OIAPOQUE</p></td></tr><tr><td><p>BA</p></td><td><p>PAU BRASIL</p></td><td><p>2508141</p></td><td><p>HOSPITAL ARLETE MAGALHAES</p></td></tr><tr><td><p>BA</p></td><td><p>ITABUNA</p></td><td><p>2772280</p></td><td><p>HOSPITAL CALIXTO MIDLEJ FILHO</p></td></tr><tr><td><p>BA</p></td><td><p>CAMACAN</p></td><td><p>2601710</p></td><td><p>HOSPITAL DR OSVALDO VALVERDE</p></td></tr><tr><td><p>BA</p></td><td><p>FEIRA DE SANTANA</p></td><td><p>2799758</p></td><td><p>HOSPITAL GERAL CLERISTON ANDRADE</p></td></tr><tr><td><p>BA</p></td><td><p>SERRA DO RAMALHO</p></td><td><p>4032497</p></td><td><p>HOSPITAL MUN GILVAN WANDERLEY DE FARIAS</p></td></tr><tr><td><p>BA</p></td><td><p>ABARE</p></td><td><p>2304295</p></td><td><p>HOSPITAL MUNICIPAL JONIVAL LUCAS DA SILVA</p></td></tr><tr><td><p>BA</p></td><td><p>SAO GONCALO DOS CAMPOS</p></td><td><p>2520583</p></td><td><p>HOSPITAL MUNICIPAL PROFESSOR JOSE MARIA DE MAGALHAES NETO</p></td></tr><tr><td><p>BA</p></td><td><p>PAULO AFONSO</p></td><td><p>2533480</p></td><td><p>HOSPITAL NAIR ALVES DE SOUZA</p></td></tr><tr><td><p>BA</p></td><td><p></p></td><td><p>3808</p></td><td><p>HOSPITAL SAO RAFAEL</p></td></tr><tr><td><p>CE</p></td><td><p>AQUIRAZ</p></td><td><p>2561395</p></td><td><p>HOSP GERAL MANUEL ASSUNCAO PIRES</p></td></tr><tr><td><p>CE</p></td><td><p>CAUCAIA</p></td><td><p>2562316</p></td><td><p>HOSP MUN ABELARDO GADELHA DA ROCHA</p></td></tr><tr><td><p>CE</p></td><td><p>ITAREMA</p></td><td><p>2806339</p></td><td><p>HOSP MUNICIPAL NATERCIA JUNIOR RIOS</p></td></tr><tr><td><p>CE</p></td><td><p>SOBRAL</p></td><td><p>2425300</p></td><td><p>HOSPITAL DO CORACAO</p></td></tr><tr><td><p>CE</p></td><td><p>MARACANAU</p></td><td><p>2806215</p></td><td><p>HOSPITAL MUNICIPAL DR JOAO ELISIO DE HOLANDA</p></td></tr><tr><td><p>CE</p></td><td><p>PACATUBA</p></td><td><p>2373270</p></td><td><p>HOSPITAL RAIMUNDO CELIO RODRIGUES</p></td></tr><tr><td><p>CE</p></td><td><p>SOBRAL</p></td><td><p>3021114</p></td><td><p>SANTA CASA DE MISERICORDIA DE SOBRAL</p></td></tr><tr><td><p>ES</p></td><td><p>ARACRUZ</p></td><td><p>2770326</p></td><td><p>FUNDACAO HOSPITAL MATERNIDADE SAO CAMILO</p></td></tr><tr><td><p>ES</p></td><td><p>VITORIA</p></td><td><p>4044916</p></td><td><p>HOSPITAL DAS CLINICAS</p></td></tr><tr><td><p>GO</p></td><td><p>GOIANIA</p></td><td><p>2517957</p></td><td><p>CASA DE EURIPEDES</p></td></tr><tr><td><p>GO</p></td><td><p>GOIAS</p></td><td><p>2343525</p></td><td><p>HOSPITAL DE CARIDADE SAO PEDRO DALCANTARA</p></td></tr><tr><td><p>GO</p></td><td><p>RUBIATABA</p></td><td><p>2507137</p></td><td><p>HOSPITAL E MATERNIDADE MENINO JESUS RUBIATABA</p></td></tr><tr><td><p>GO</p></td><td><p>ARUANA</p></td><td><p>2535963</p></td><td><p>HOSPITAL MUNICIPAL DR CLARET</p></td></tr><tr><td><p>GO</p></td><td><p>ARAGARCAS</p></td><td><p>2381990</p></td><td><p>HOSPITAL MUNICIPAL GETULIO VARGAS</p></td></tr><tr><td><p>GO</p></td><td><p>GOIANIA</p></td><td><p>2338416</p></td><td><p>PRONTO SOCORRO PARA QUEIMADURAS LTDA</p></td></tr><tr><td><p>MA</p></td><td><p>IMPERATRIZ</p></td><td><p>2456672</p></td><td><p>HMI HOSPITAL MUNICIPAL DE IMPERATRIZ</p></td></tr><tr><td><p>MA</p></td><td><p>BARRA DO CORDA</p></td><td><p>2462591</p></td><td><p>HOSPITAL ACRISIO FIGUEIRA</p></td></tr><tr><td><p>MA</p></td><td><p>IMPERATRIZ</p></td><td><p>2456613</p></td><td><p>HOSPITAL ALVORADA</p></td></tr><tr><td><p>MA</p></td><td><p>BARRA DO CORDA</p></td><td><p>2462583</p></td><td><p>HOSPITAL MATERNO INFANTIL</p></td></tr><tr><td><p>MA</p></td><td><p>AMARANTE DO MARANHAO</p></td><td><p>3667804</p></td><td><p>HOSPITAL MUNICIPAL SAO JOSE DE RIBAMAR</p></td></tr><tr><td><p>MA</p></td><td><p>GRAJAU</p></td><td><p>2462729</p></td><td><p>HOSPITAL SANTA NEUSA LTDA</p></td></tr><tr><td><p>MA</p></td><td><p>ZE DOCA</p></td><td><p>2465469</p></td><td><p>HOSPITAL SESP DE ZE DOCA</p></td></tr><tr><td><p>MA</p></td><td><p>SAO LUIS</p></td><td><p>2697696</p></td><td><p>INSTITUTO MARANHENSE DE ONCOLOGIA ALDENORA BELO IMOAB</p></td></tr><tr><td><p>MG</p></td><td><p>MACHACALIS</p></td><td><p>2208067</p></td><td><p>HOSPITAL CURA D ARS</p></td></tr><tr><td><p>MG</p></td><td><p>MARTINHO CAMPOS</p></td><td><p>2144182</p></td><td><p>HOSPITAL DR ODILON DE ANDRADE DE MARTINHO CAMPOS</p></td></tr><tr><td><p>MG</p></td><td><p>MANGA</p></td><td><p>2205998</p></td><td><p>HOSPITAL FUNRURAL</p></td></tr><tr><td><p>MG</p></td><td><p>GOVERNADOR VALADARES</p></td><td><p>2222043</p></td><td><p>HOSPITAL MUNICIPAL</p></td></tr><tr><td><p>MG</p></td><td><p>TEOFILO OTONI</p></td><td><p>2211254</p></td><td><p>HOSPITAL MUNICIPAL DR RAIMUNDO GOBIRA</p></td></tr><tr><td><p>MG</p></td><td><p>AGUAS FORMOSAS</p></td><td><p>2183803</p></td><td><p>HOSPITAL SAO VICENTE DE PAULO DE AGUAS FORMOSAS</p></td></tr><tr><td><p>MG</p></td><td><p>MONTES CLAROS</p></td><td><p>2219654</p></td><td><p>HOSPITAL UNIVERSITARIO CLEMENTE DE FARIA</p></td></tr><tr><td><p>MG</p></td><td><p>CALDAS</p></td><td><p>2127733</p></td><td><p>SANTA CASA DE MISERICORDIA DE CALDAS</p></td></tr><tr><td><p>MS</p></td><td><p>ANASTACIO</p></td><td><p>2620111</p></td><td><p>ABRAMASTACIO</p></td></tr><tr><td><p>MS</p></td><td><p>DOURADOS</p></td><td><p>2710935</p></td><td><p>HOSP UNIVERSITARIO DA UFGD DOURADOS MS</p></td></tr><tr><td><p>MS</p></td><td><p>ARAL MOREIRA</p></td><td><p>2558300</p></td><td><p>HOSPITAL E MATERNIDADE SANTA LUZIA</p></td></tr><tr><td><p>MS</p></td><td><p>DOURADOS</p></td><td><p>2371375</p></td><td><p>HOSPITAL EVANGELICO DR SRA GOLDSBY KING</p></td></tr><tr><td><p>MS</p></td><td><p>BONITO</p></td><td><p>2376474</p></td><td><p>HOSPITAL JOAO BIGATON</p></td></tr><tr><td><p>MS</p></td><td><p>BRASILANDIA</p></td><td><p>2371065</p></td><td><p>HOSPITAL JULIO MAIA</p></td></tr><tr><td><p>MS</p></td><td><p>PARANHOS</p></td><td><p>2710463</p></td><td><p>HOSPITAL MATERNIDADE NOSSA SENHORA DA CONCEICAO</p></td></tr><tr><td><p>MS</p></td><td><p>CORONEL SAPUCAIA</p></td><td><p>2376776</p></td><td><p>HOSPITAL MUNICIPAL CORONEL SAPUCAIA</p></td></tr><tr><td><p>MS</p></td><td><p>LAGUNA CARAPA</p></td><td><p>2482525</p></td><td><p>HOSPITAL MUNICIPAL DE LAGUNA CARAPA</p></td></tr><tr><td><p>MS</p></td><td><p>ANTONIO JOAO</p></td><td><p>2376806</p></td><td><p>HOSPITAL MUNICIPAL DR ALTAIR DE OLIVEIRA</p></td></tr><tr><td><p>MS</p></td><td><p>BODOQUENA</p></td><td><p>2375990</p></td><td><p>HOSPITAL MUNICIPAL FRANCISCO SALES</p></td></tr><tr><td><p>MS</p></td><td><p>JUTI</p></td><td><p>2374366</p></td><td><p>HOSPITAL MUNICIPAL SANTA LUZIA</p></td></tr><tr><td><p>MS</p></td><td><p>PONTA PORA</p></td><td><p>2651610</p></td><td><p>HOSPITAL REGIONAL DR JOSE DE SIMONE NETTO</p></td></tr><tr><td><p>MS</p></td><td><p>IGUATEMI</p></td><td><p>2374226</p></td><td><p>HOSPITAL SAO JUDAS TADEU</p></td></tr><tr><td><p>MS</p></td><td><p>CAARAPO</p></td><td><p>2376091</p></td><td><p>HOSPITAL SAO MATEUS</p></td></tr><tr><td><p>MS</p></td><td><p>BELA VISTA</p></td><td><p>2376458</p></td><td><p>HOSPITAL SAO VICENTE DE PAULA</p></td></tr><tr><td><p>MS</p></td><td><p>CAMPO GRANDE</p></td><td><p>9717</p></td><td><p>SANTA CASA</p></td></tr><tr><td><p>MS</p></td><td><p>SIDROLANDIA</p></td><td><p>2370816</p></td><td><p>SOCIEDADE BENEFICENTE DONA ELMIRIA SILVERIO BARBOSA</p></td></tr><tr><td><p>MT</p></td><td><p>CAMPO NOVO DO PARECIS</p></td><td><p>2655802</p></td><td><p>CENTRO HOSPITALAR PARECIS EUCLIDES HORST CAMPO NOVO</p></td></tr><tr><td><p>MT</p></td><td><p>COMODORO</p></td><td><p>2395274</p></td><td><p>HOSPITAL DAS CLINICAS DE COMODORO</p></td></tr><tr><td><p>MT</p></td><td><p>PRIMAVERA DO LESTE</p></td><td><p>2397676</p></td><td><p>HOSPITAL DAS CLINICAS PRIMAVERA</p></td></tr><tr><td><p>MT</p></td><td><p>TANGARA DA SERRA</p></td><td><p>2472139</p></td><td><p>HOSPITAL DAS CLINICAS VIDA E SAUDE</p></td></tr><tr><td><p>MT</p></td><td><p>HOSPITAL E MATERNIDADE LAURA DE VICUNA</p></td><td><p>2802473</p></td><td><p>HOSPITAL E MATERNIDADE LAURA DE VICUNA</p></td></tr><tr><td><p>MT</p></td><td><p>HOSPITAL E MATERNIDADE SAO BENEDITO</p></td><td><p>2699850</p></td><td><p>HOSPITAL E MATERNIDADE SAO BENEDITO</p></td></tr><tr><td><p>MT</p></td><td><p>HOSPITAL E MATERNIDADE SAO JOAO BATISTA</p></td><td><p>2397684</p></td><td><p>HOSPITAL E MATERNIDADE SAO JOAO BATISTA</p></td></tr><tr><td><p>MT</p></td><td><p>PRIMAVERA DO LESTE</p></td><td><p>2397463</p></td><td><p>HOSPITAL E MATERNIDADE SAO LUCAS</p></td></tr><tr><td><p>MT</p></td><td><p>JUARA</p></td><td><p>2392887</p></td><td><p>HOSPITAL E MATERNIDADE SAO LUCAS SOCIEDADE MEDICA SAO LUCAS</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | NOME FANTASIA |
+| --- | --- | --- | --- |
+| AC | CRUZEIRO DO SUL | 2000296 | HOSPITAL DA MULHER E DA CRIANCA DO JURUA |
+| AC | RIO BRANCO | 2000857 | HOSPITAL DE SAUDE MENTAL DO ACRE |
+| AC | MANCIO LIMA | 2000083 | HOSPITAL DR ABEL PINHEIRO MACIEL FILHO |
+| AC | TARAUACA | 2000121 | HOSPITAL DR SANSAO GOMES |
+| AC | FEIJO | 2000636 | HOSPITAL GERAL DE FEIJO |
+| AC | RIO BRANCO | 2000385 | HOSPITAL INFANTIL IOLANDA COSTA E SILVA |
+| AC | SENA MADUREIRA | 2000865 | HOSPITAL JOAO CANCIO FERNANDES |
+| AC | RIO BRANCO | 2000733 | MATERNIDADE E CLINICAS DE MULHERES BARBARA HELIODORA |
+| AC | ASSIS BRASIL | 2001020 | UNIDADE MISTA DE ASSIS BRASIL |
+| AL | ARAPIRACA | 2005417 | CHAMA |
+| AL | SAO BRAS | 2720027 | HOSPITAL DR JOSE VANDERLEY NETO |
+| AL | JOAQUIM GOMES | 2009242 | HOSPITAL MUNICIPAL ANA ANITA GOMES FRAGOSO |
+| AL | ARAPIRACA | 2005123 | HOSPITAL PSIQUIATRICO TEODORA ALBUQUERQUE |
+| AL | PALMEIRA DOS INDIOS | 2010631 | HOSPITAL REGIONAL SANTA RITA E MATERNIDADE SANTA OLIMPIA |
+| AL | PÃO DE AÇÚCAR | 2719290 | UNIDADE MISTA DR DJALMA GONCALVES DOS ANJOS |
+| AM | MANAUS | 2012677 | FUNDACAO CECON |
+| AM | MANAUS | 2012685 | FUNDACAO HOSPITAL ADRIANO JORGE |
+| AM | BORBA | 2012383 | HOSPITAL DE BORBA VO MUNDOCA |
+| AM | SAO GABRIEL DA CACHOEIRA | 4004787 | HOSPITAL DE GUARNICAO DE SAO GABRIEL DA CACHOEIRA |
+| AM | TABATINGA | 2016125 | HOSPITAL DE GUARNICAO DE TABATINGA |
+| AM | MAUES | 2018144 | HOSPITAL DE MAUES DONA MUNDIQUINHA |
+| AM | HUMAITA | 2017016 | HOSPITAL DRA LUIZA DA CONCEICAO FERNANDES |
+| AM | BENJAMIN CONSTANT | 2016974 | HOSPITAL GERAL DE BENJAMIN CONSTANT DOUTOR MELVINO DE JESUS |
+| AM | MANACAPURU | 2013258 | HOSPITAL GERAL DE MANACAPURU |
+| AM | MANAUS | 2013649 | HOSPITAL PRONTO SOCORRO 28 DE AGOSTO |
+| AM | FONTE BOA | 2017717 | HOSPITAL REGIONAL DE FONTE BOA |
+| AM | TEFE | 2016141 | HOSPITAL REGIONAL DE TEFE |
+| AM | ITACOATIARA | 2016923 | HOSPITAL REGIONAL JOSE MENDES |
+| AM | MANAUS | 2017644 | HOSPITAL UNIVERSITARIO GETULIO VARGAS |
+| AM | MANAUS | 2017431 | INSTITUTO DE SAUDE DA CRIANCA DO AMAZONAS ICAM |
+| AM | ALVARAES | 2017768 | UNIDADE HOSPITALAR DE ALVARAES |
+| AM | AMATURA | 2016648 | UNIDADE HOSPITALAR DE AMATURA |
+| AM | ATALAIA DO NORTE | 2016672 | UNIDADE HOSPITALAR DE ATALAIA DO NORTE |
+| AM | AUTAZES | 2013045 | UNIDADE HOSPITALAR DE AUTAZES |
+| AM | BARCELOS | 2015242 | UNIDADE HOSPITALAR DE BARCELOS |
+| AM | BOCA DO ACRE | 2012499 | UNIDADE HOSPITALAR DE BOCA DO ACRE |
+| AM | CANUTAMA | 2016419 | UNIDADE HOSPITALAR DE CANUTAMA |
+| AM | CARAUARI | 2017555 | UNIDADE HOSPITALAR DE CARAUARI |
+| AM | EIRUNEPE | 2016397 | UNIDADE HOSPITALAR DE EIRUNEPE |
+| AM | ENVIRA | 2708892 | UNIDADE HOSPITALAR DE ENVIRA |
+| AM | SAO GABRIEL DA CACHOEIRA | 2717387 | UNIDADE HOSPITALAR DE IAUARETE |
+| AM | IPIXUNA | 2013614 | UNIDADE HOSPITALAR DE IPIXUNA |
+| AM | ITAMARATI | 2013568 | UNIDADE HOSPITALAR DE ITAMARATI |
+| AM | JURUA | 2708914 | UNIDADE HOSPITALAR DE JURUA |
+| AM | JUTAI | 2011875 | UNIDADE HOSPITALAR DE JUTAI |
+| AM | LABREA | 2012618 | UNIDADE HOSPITALAR DE LABREA |
+| AM | MANICORE | 2014688 | UNIDADE HOSPITALAR DE MANICORE |
+| AM | MARAA | 2017660 | UNIDADE HOSPITALAR DE MARAA |
+| AM | NHAMUNDA | 2016540 | UNIDADE HOSPITALAR DE NHAMUNDA |
+| AM | NOVA OLINDA DO NORTE | 2011905 | UNIDADE HOSPITALAR DE NOVA OLINDA DO NORTE |
+| AM | NOVO AIRAO | 2708922 | UNIDADE HOSPITALAR DE NOVO AIRAO |
+| AM | PAUINI | 2018381 | UNIDADE HOSPITALAR DE PAUINI |
+| AM | SANTA ISABEL DO RIO NEGRO | 2016478 | UNIDADE HOSPITALAR DE SANTA ISABEL DO RIO NEGRO |
+| AM | SAO PAULO DE OLIVENCA | 2018128 | UNIDADE HOSPITALAR DE SAO PAULO DE OLIVENCA |
+| AM | TAPAUA | 2012553 | UNIDADE HOSPITALAR DE TAPAUA |
+| AM | TONANTINS | 2012804 | UNIDADE HOSPITALAR DE TONANTINS |
+| AM | BARREIRINHA | 2012022 | UNIDADE HOSPITAR DE BARREIRINHA |
+| AP | MACAPA | 2019647 | SES AP HOSPITAL DA CRIANCA E DO ADOLESCENTE |
+| AP | MACAPA | 2020068 | SES AP HOSPITAL DA MULHER |
+| AP | MACAPA | 2020645 | SES AP HOSPITAL DE CLINICAS DOUTOR ALBERTO LIMA |
+| AP | SES AP HOSPITAL DE EMERGENCIA | 2020653 | SES AP HOSPITAL DE EMERGENCIA |
+| AP | OIAPOQUE | 2021463 | SES AP HOSPITAL ESTADUAL DE OIAPOQUE |
+| BA | PAU BRASIL | 2508141 | HOSPITAL ARLETE MAGALHAES |
+| BA | ITABUNA | 2772280 | HOSPITAL CALIXTO MIDLEJ FILHO |
+| BA | CAMACAN | 2601710 | HOSPITAL DR OSVALDO VALVERDE |
+| BA | FEIRA DE SANTANA | 2799758 | HOSPITAL GERAL CLERISTON ANDRADE |
+| BA | SERRA DO RAMALHO | 4032497 | HOSPITAL MUN GILVAN WANDERLEY DE FARIAS |
+| BA | ABARE | 2304295 | HOSPITAL MUNICIPAL JONIVAL LUCAS DA SILVA |
+| BA | SAO GONCALO DOS CAMPOS | 2520583 | HOSPITAL MUNICIPAL PROFESSOR JOSE MARIA DE MAGALHAES NETO |
+| BA | PAULO AFONSO | 2533480 | HOSPITAL NAIR ALVES DE SOUZA |
+| BA |  | 3808 | HOSPITAL SAO RAFAEL |
+| CE | AQUIRAZ | 2561395 | HOSP GERAL MANUEL ASSUNCAO PIRES |
+| CE | CAUCAIA | 2562316 | HOSP MUN ABELARDO GADELHA DA ROCHA |
+| CE | ITAREMA | 2806339 | HOSP MUNICIPAL NATERCIA JUNIOR RIOS |
+| CE | SOBRAL | 2425300 | HOSPITAL DO CORACAO |
+| CE | MARACANAU | 2806215 | HOSPITAL MUNICIPAL DR JOAO ELISIO DE HOLANDA |
+| CE | PACATUBA | 2373270 | HOSPITAL RAIMUNDO CELIO RODRIGUES |
+| CE | SOBRAL | 3021114 | SANTA CASA DE MISERICORDIA DE SOBRAL |
+| ES | ARACRUZ | 2770326 | FUNDACAO HOSPITAL MATERNIDADE SAO CAMILO |
+| ES | VITORIA | 4044916 | HOSPITAL DAS CLINICAS |
+| GO | GOIANIA | 2517957 | CASA DE EURIPEDES |
+| GO | GOIAS | 2343525 | HOSPITAL DE CARIDADE SAO PEDRO DALCANTARA |
+| GO | RUBIATABA | 2507137 | HOSPITAL E MATERNIDADE MENINO JESUS RUBIATABA |
+| GO | ARUANA | 2535963 | HOSPITAL MUNICIPAL DR CLARET |
+| GO | ARAGARCAS | 2381990 | HOSPITAL MUNICIPAL GETULIO VARGAS |
+| GO | GOIANIA | 2338416 | PRONTO SOCORRO PARA QUEIMADURAS LTDA |
+| MA | IMPERATRIZ | 2456672 | HMI HOSPITAL MUNICIPAL DE IMPERATRIZ |
+| MA | BARRA DO CORDA | 2462591 | HOSPITAL ACRISIO FIGUEIRA |
+| MA | IMPERATRIZ | 2456613 | HOSPITAL ALVORADA |
+| MA | BARRA DO CORDA | 2462583 | HOSPITAL MATERNO INFANTIL |
+| MA | AMARANTE DO MARANHAO | 3667804 | HOSPITAL MUNICIPAL SAO JOSE DE RIBAMAR |
+| MA | GRAJAU | 2462729 | HOSPITAL SANTA NEUSA LTDA |
+| MA | ZE DOCA | 2465469 | HOSPITAL SESP DE ZE DOCA |
+| MA | SAO LUIS | 2697696 | INSTITUTO MARANHENSE DE ONCOLOGIA ALDENORA BELO IMOAB |
+| MG | MACHACALIS | 2208067 | HOSPITAL CURA D ARS |
+| MG | MARTINHO CAMPOS | 2144182 | HOSPITAL DR ODILON DE ANDRADE DE MARTINHO CAMPOS |
+| MG | MANGA | 2205998 | HOSPITAL FUNRURAL |
+| MG | GOVERNADOR VALADARES | 2222043 | HOSPITAL MUNICIPAL |
+| MG | TEOFILO OTONI | 2211254 | HOSPITAL MUNICIPAL DR RAIMUNDO GOBIRA |
+| MG | AGUAS FORMOSAS | 2183803 | HOSPITAL SAO VICENTE DE PAULO DE AGUAS FORMOSAS |
+| MG | MONTES CLAROS | 2219654 | HOSPITAL UNIVERSITARIO CLEMENTE DE FARIA |
+| MG | CALDAS | 2127733 | SANTA CASA DE MISERICORDIA DE CALDAS |
+| MS | ANASTACIO | 2620111 | ABRAMASTACIO |
+| MS | DOURADOS | 2710935 | HOSP UNIVERSITARIO DA UFGD DOURADOS MS |
+| MS | ARAL MOREIRA | 2558300 | HOSPITAL E MATERNIDADE SANTA LUZIA |
+| MS | DOURADOS | 2371375 | HOSPITAL EVANGELICO DR SRA GOLDSBY KING |
+| MS | BONITO | 2376474 | HOSPITAL JOAO BIGATON |
+| MS | BRASILANDIA | 2371065 | HOSPITAL JULIO MAIA |
+| MS | PARANHOS | 2710463 | HOSPITAL MATERNIDADE NOSSA SENHORA DA CONCEICAO |
+| MS | CORONEL SAPUCAIA | 2376776 | HOSPITAL MUNICIPAL CORONEL SAPUCAIA |
+| MS | LAGUNA CARAPA | 2482525 | HOSPITAL MUNICIPAL DE LAGUNA CARAPA |
+| MS | ANTONIO JOAO | 2376806 | HOSPITAL MUNICIPAL DR ALTAIR DE OLIVEIRA |
+| MS | BODOQUENA | 2375990 | HOSPITAL MUNICIPAL FRANCISCO SALES |
+| MS | JUTI | 2374366 | HOSPITAL MUNICIPAL SANTA LUZIA |
+| MS | PONTA PORA | 2651610 | HOSPITAL REGIONAL DR JOSE DE SIMONE NETTO |
+| MS | IGUATEMI | 2374226 | HOSPITAL SAO JUDAS TADEU |
+| MS | CAARAPO | 2376091 | HOSPITAL SAO MATEUS |
+| MS | BELA VISTA | 2376458 | HOSPITAL SAO VICENTE DE PAULA |
+| MS | CAMPO GRANDE | 9717 | SANTA CASA |
+| MS | SIDROLANDIA | 2370816 | SOCIEDADE BENEFICENTE DONA ELMIRIA SILVERIO BARBOSA |
+| MT | CAMPO NOVO DO PARECIS | 2655802 | CENTRO HOSPITALAR PARECIS EUCLIDES HORST CAMPO NOVO |
+| MT | COMODORO | 2395274 | HOSPITAL DAS CLINICAS DE COMODORO |
+| MT | PRIMAVERA DO LESTE | 2397676 | HOSPITAL DAS CLINICAS PRIMAVERA |
+| MT | TANGARA DA SERRA | 2472139 | HOSPITAL DAS CLINICAS VIDA E SAUDE |
+| MT | HOSPITAL E MATERNIDADE LAURA DE VICUNA | 2802473 | HOSPITAL E MATERNIDADE LAURA DE VICUNA |
+| MT | HOSPITAL E MATERNIDADE SAO BENEDITO | 2699850 | HOSPITAL E MATERNIDADE SAO BENEDITO |
+| MT | HOSPITAL E MATERNIDADE SAO JOAO BATISTA | 2397684 | HOSPITAL E MATERNIDADE SAO JOAO BATISTA |
+| MT | PRIMAVERA DO LESTE | 2397463 | HOSPITAL E MATERNIDADE SAO LUCAS |
+| MT | JUARA | 2392887 | HOSPITAL E MATERNIDADE SAO LUCAS SOCIEDADE MEDICA SAO LUCAS |
 
-<table><tr></tr><tr><td><p>MT</p></td><td><p>JUARA</p></td><td><p>2392704</p></td><td><p>HOSPITAL MUNIC DE JUARA HOSP MUNIC ELIDIA MACHIETTO SANTILLO</p></td></tr><tr><td><p>MT</p></td><td><p>BRASNORTE</p></td><td><p>2471795</p></td><td><p>HOSPITAL MUNICIPAL DE BRASNORTE BRASNORTE</p></td></tr><tr><td><p>MT</p></td><td><p>CAMPINAPOLIS</p></td><td><p>2395479</p></td><td><p>HOSPITAL MUNICIPAL DE CAMPINAPOLIS</p></td></tr><tr><td><p>MT</p></td><td><p>CONFRESA</p></td><td><p>2793636</p></td><td><p>HOSPITAL MUNICIPAL DE CONFRESA</p></td></tr><tr><td><p>MT</p></td><td><p>COTRIGUACU</p></td><td><p>2392968</p></td><td><p>HOSPITAL MUNICIPAL DE COTRIGUACU</p></td></tr><tr><td><p>MT</p></td><td><p>JUINA</p></td><td><p>4069803</p></td><td><p>HOSPITAL MUNICIPAL DE JUINA DR HIDEO SAKUNO</p></td></tr><tr><td><p>MT</p></td><td><p>SANTA TEREZINHA</p></td><td><p>2311607</p></td><td><p>HOSPITAL MUNICIPAL DE SANTA TEREZINHA</p></td></tr><tr><td><p>MT</p></td><td><p>NOVA XAVANTINA</p></td><td><p>2395428</p></td><td><p>HOSPITAL MUNICIPAL DR DAERCIO OLIVEIRA MORAES</p></td></tr><tr><td><p>MT</p></td><td><p>NOVO SAO JOAQUIM</p></td><td><p>2395509</p></td><td><p>HOSPITAL MUNICIPAL NOSSA SENHORA DE LURDES</p></td></tr><tr><td><p>MT</p></td><td><p>AGUA BOA</p></td><td><p>2473046</p></td><td><p>HOSPITAL REGIONAL DE AGUA BOA</p></td></tr><tr><td><p>MT</p></td><td><p>BARRA DO BUGRES</p></td><td><p>2472457</p></td><td><p>HOSPITAL REGIONAL DE BARRA DO BUGRES ROOSEVELTH F LIRA</p></td></tr><tr><td><p>MT</p></td><td><p>COLIDER</p></td><td><p>2392410</p></td><td><p>HOSPITAL REGIONAL DE COLIDER</p></td></tr><tr><td><p>MT</p></td><td><p>SAO FELIX DO ARAGUAIA</p></td><td><p>2604426</p></td><td><p>HOSPITAL REGIONAL DO ARAGUAIA</p></td></tr><tr><td><p>MT</p></td><td><p>SAO JOSE DO XINGU</p></td><td><p>2311429</p></td><td><p>HOSPRET</p></td></tr><tr><td><p>MT</p></td><td><p>TANGARA DA SERRA</p></td><td><p>2472635</p></td><td><p>UNITAN UNIDADE DE COLETA E TRANSFUSAO</p></td></tr><tr><td><p>PA</p></td><td><p>ITAITUBA</p></td><td><p>2331012</p></td><td><p>HOSPITAL DOM BOSCO</p></td></tr><tr><td><p>PA</p></td><td><p>TUCUMA</p></td><td><p>2318180</p></td><td><p>HOSPITAL E MATERNIDADE NOSSA SENHORA DE NAZARE</p></td></tr><tr><td><p>PA</p></td><td><p>BOM JESUS DO TOCANTINS</p></td><td><p>2678624</p></td><td><p>HOSPITAL E MATERNIDADE POPULAR</p></td></tr><tr><td><p>PA</p></td><td><p>TUCUMA</p></td><td><p>2318172</p></td><td><p>HOSPITAL E MATERNIDADE SANTO AGOSTINHO</p></td></tr><tr><td><p>PA</p></td><td><p>ALTAMIRA</p></td><td><p>2330830</p></td><td><p>HOSPITAL GERAL DE ALTAMIRA SAO RAFAEL</p></td></tr><tr><td><p>PA</p></td><td><p>PARAUAPEBAS</p></td><td><p>2615746</p></td><td><p>HOSPITAL GERAL DE PARAUAPEBAS MANOEL EVALDO BENEVIDES ALVES</p></td></tr><tr><td><p>PA</p></td><td><p>CAPITAO POCO</p></td><td><p>2330962</p></td><td><p>HOSPITAL MATERNIDADE DO POVO CAPITAO POCO</p></td></tr><tr><td><p>PA</p></td><td><p>ITAITUBA</p></td><td><p>2331098</p></td><td><p>HOSPITAL MUNICIPAL DE ITAITUBA</p></td></tr><tr><td><p>PA</p></td><td><p>JACAREACANGA</p></td><td><p>2331691</p></td><td><p>HOSPITAL MUNICIPAL DE JACAREACANGA</p></td></tr><tr><td><p>PA</p></td><td><p>ORIXIMINA</p></td><td><p>2331969</p></td><td><p>HOSPITAL MUNICIPAL DE ORIXIMINA</p></td></tr><tr><td><p>PA</p></td><td><p>PARAGOMINAS</p></td><td><p>2318628</p></td><td><p>HOSPITAL MUNICIPAL DE PARAGOMINAS</p></td></tr><tr><td><p>PA</p></td><td><p>SANTAREM</p></td><td><p>2329905</p></td><td><p>HOSPITAL MUNICIPAL DE SANTAREM</p></td></tr><tr><td><p>PA</p></td><td><p>SAO DOMINGOS DO ARAGUAIA</p></td><td><p>2312298</p></td><td><p>HOSPITAL MUNICIPAL DE SAO DOMINGOS DO ARAGUAIA</p></td></tr><tr><td><p>PA</p></td><td><p>TUCURUI</p></td><td><p>2621649</p></td><td><p>HOSPITAL MUNICIPAL DE TUCURUI</p></td></tr><tr><td><p>PA</p></td><td><p>XINGUARA</p></td><td><p>2621592</p></td><td><p>HOSPITAL MUNICIPAL DE XINGUARA</p></td></tr><tr><td><p>PA</p></td><td><p>REDENCAO</p></td><td><p>2504901</p></td><td><p>HOSPITAL MUNICIPAL DR PEDRO PAULO BARCAUI</p></td></tr><tr><td><p>PA</p></td><td><p>BELEM</p></td><td><p>2334321</p></td><td><p>HOSPITAL OPHIR LOYOLA</p></td></tr><tr><td><p>PA</p></td><td><p>OBIDOS</p></td><td><p>2332299</p></td><td><p>HOSPITAL SANTA CASA DE MISERICORDIA DE OBIDOS</p></td></tr><tr><td><p>PA</p></td><td><p>OURILANDIA DO NORTE</p></td><td><p>2318865</p></td><td><p>HOSPITAL SANTA LUCIA LTDA</p></td></tr><tr><td><p>PA</p></td><td><p>BELEM</p></td><td><p>2332981</p></td><td><p>HOSPITAL UNIVERSITARIO JOAO DE BARROS BARRETO</p></td></tr><tr><td><p>PA</p></td><td><p>BELEM</p></td><td><p>2694778</p></td><td><p>HPSM DR HUMBERTO MARADEI PEREIRA</p></td></tr><tr><td><p>PB</p></td><td><p>JOAO PESSOA</p></td><td><p>2400324</p></td><td><p>HOSPITAL EDSON RAMALHO</p></td></tr><tr><td><p>PB</p></td><td><p>JOAO PESSOA</p></td><td><p>2400243</p></td><td><p>HOSPITAL UNIVERSITARIO LAURO WANDERLEY</p></td></tr><tr><td><p>PB</p></td><td><p>RIO TINTO</p></td><td><p>2592835</p></td><td><p>PRONTO ATENDIMENTO DR FRANCISCO PORTO RIO TINTO</p></td></tr><tr><td><p>PE</p></td><td><p>VITORIA DE SANTO ANTAO</p></td><td><p>2429004</p></td><td><p>APAMI DE VITORIA DE SANTO ANTAO</p></td></tr><tr><td><p>PE</p></td><td><p>BUIQUE</p></td><td><p>2639041</p></td><td><p>CASA DE SAUDE SENADOR ANTONIO FARIAS</p></td></tr><tr><td><p>PE</p></td><td><p>RECIFE</p></td><td><p>418</p></td><td><p>HOSPITAL AGAMENON MAGALHAES</p></td></tr><tr><td><p>PE</p></td><td><p>PETROLINA</p></td><td><p>2430711</p></td><td><p>HOSPITAL DOM MALAN</p></td></tr><tr><td><p>PE</p></td><td><p>CABROBO</p></td><td><p>2639246</p></td><td><p>HOSPITAL DR ARNALDO VASCONCELOS DE ALENCAR</p></td></tr><tr><td><p>PE</p></td><td><p>AGUAS BELAS</p></td><td><p>2702991</p></td><td><p>HOSPITAL DR JOAO SECUNDINO DE SOUZA</p></td></tr><tr><td><p>PE</p></td><td><p>PESQUEIRA</p></td><td><p>2638878</p></td><td><p>HOSPITAL DR LIDIO PARAIBA</p></td></tr><tr><td><p>PE</p></td><td><p>JATOBA</p></td><td><p>2349361</p></td><td><p>HOSPITAL MUNICIPAL DE JATOBA</p></td></tr><tr><td><p>PE</p></td><td><p>SERRA TALHADA</p></td><td><p>2348489</p></td><td><p>HOSPITAL PROFESSOR AGAMENON MAGALHAES</p></td></tr><tr><td><p>PE</p></td><td><p>GARANHUNS</p></td><td><p>2702983</p></td><td><p>HOSPITAL REGIONAL DOM MOURA</p></td></tr><tr><td><p>PE</p></td><td><p>SALGUEIRO</p></td><td><p>2356287</p></td><td><p>HOSPITAL REGIONAL INACIO DE SA</p></td></tr><tr><td><p>PE</p></td><td><p>ARCOVERDE</p></td><td><p>2551764</p></td><td><p>HOSPITAL REGIONAL RUI DE BARROS CORREIA</p></td></tr><tr><td><p>PE</p></td><td><p>MIRANDIBA</p></td><td><p>2702827</p></td><td><p>UNIDADE MISTA ANA ALVES DE CARVALHO</p></td></tr><tr><td><p>PE</p></td><td><p>CARNAUBEIRA DA PENHA</p></td><td><p>4018044</p></td><td><p>UNIDADE MISTA ARGEMIRO JOSE TORRES</p></td></tr><tr><td><p>PE</p></td><td><p>IBIMIRIM</p></td><td><p>2639092</p></td><td><p>UNIDADE MISTA MARCOS FERREIRA DAVILA</p></td></tr><tr><td><p>PR</p></td><td><p>MANGUEIRINHA</p></td><td><p>2595265</p></td><td><p>ASSOCIACAO SAUDE DE MANGUEIRINHA</p></td></tr><tr><td><p>PR</p></td><td><p>CHOPINZINHO</p></td><td><p>2739984</p></td><td><p>CENTRO DE SAUDE DE CHOPINZINHO</p></td></tr><tr><td><p>PR</p></td><td><p>LARANJEIRAS DO SUL</p></td><td><p>2742071</p></td><td><p>CENTRO MEDICO HOSPITALAR SAO LUCAS</p></td></tr><tr><td><p>PR</p></td><td><p>LONDRINA</p></td><td><p>2577984</p></td><td><p>CISMEPAR</p></td></tr><tr><td><p>PR</p></td><td><p>CASCAVEL</p></td><td><p>2737469</p></td><td><p>CISOP</p></td></tr><tr><td><p>PR</p></td><td><p>MATINHOS</p></td><td><p>3499510</p></td><td><p>CLINICA MEDICA SAO FRANCISCO DE ASSIS</p></td></tr><tr><td><p>PR</p></td><td><p>LONDRINA</p></td><td><p>2577623</p></td><td><p>HCL HOSPITAL DO CANCER DE LONDRINA</p></td></tr><tr><td><p>PR</p></td><td><p>IVAIPORA</p></td><td><p>2590727</p></td><td><p>HOSPITAL BOM JESUS</p></td></tr><tr><td><p>PR</p></td><td><p>TURVO</p></td><td><p>2741962</p></td><td><p>HOSPITAL BOM PASTOR</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>2384299</p></td><td><p>HOSPITAL DE CLINICAS</p></td></tr><tr><td><p>PR</p></td><td><p>LONDRINA</p></td><td><p>2577763</p></td><td><p>HOSPITAL DOUTOR EULALINO IGNACIO DE ANDRADE HZS</p></td></tr><tr><td><p>PR</p></td><td><p>SANTA AMELIA</p></td><td><p>2582503</p></td><td><p>HOSPITAL DRA VITORIA PAVAN</p></td></tr><tr><td><p>PR</p></td><td><p>SAO JERONIMO DA SERRA</p></td><td><p>2577496</p></td><td><p>HOSPITAL MUNICIPAL DE SAO JERONIMO DA SERRA</p></td></tr><tr><td><p>PR</p></td><td><p>PINHAIS</p></td><td><p>18333</p></td><td><p>HOSPITAL MUNICIPAL NOSSA SENHORA DA LUZ DOS PINHAIS</p></td></tr><tr><td><p>PR</p></td><td><p>MANOEL RIBAS</p></td><td><p>2588242</p></td><td><p>HOSPITAL MUNICIPAL SANTO ANTONIO</p></td></tr><tr><td><p>PR</p></td><td><p>CANDIDO DE ABREU</p></td><td><p>2587785</p></td><td><p>HOSPITAL MUNICIPAL SAO FRANCISCO DE ASSIS</p></td></tr><tr><td><p>PR</p></td><td><p>SANTO ANTONIO DA PLATINA</p></td><td><p>2781816</p></td><td><p>HOSPITAL NOSSA SENHORA DA SAUDE</p></td></tr><tr><td><p>PR</p></td><td><p>PARANAGUA</p></td><td><p>2687127</p></td><td><p>HOSPITAL REGIONAL DO LITORAL</p></td></tr><tr><td><p>PR</p></td><td><p>TAMARANA</p></td><td><p>2729520</p></td><td><p>HOSPITAL SAO FRANCISCO DE TAMARANA</p></td></tr><tr><td><p>PR</p></td><td><p>TOMAZINA</p></td><td><p>4057058</p></td><td><p>HOSPITAL SAO VICENTE DE PAULO</p></td></tr><tr><td><p>PR</p></td><td><p>LONDRINA</p></td><td><p>2781859</p></td><td><p>HOSPITAL UNIVERSITARIO REGIONAL DO NORTE DO PARANA</p></td></tr><tr><td><p>PR</p></td><td><p>CORONEL VIVIDA</p></td><td><p>2595125</p></td><td><p>INSTITUTO MEDICO NOSSA VIDA DE CORONEL VIVIDA</p></td></tr><tr><td><p>PR</p></td><td><p>PALMAS</p></td><td><p>2738287</p></td><td><p>INSTITUTO SANTA PELIZZARI</p></td></tr><tr><td><p>PR</p></td><td><p>GUARAPUAVA</p></td><td><p>2742047</p></td><td><p>INSTITUTO VIRMOND</p></td></tr><tr><td><p>PR</p></td><td><p>PATO BRANCO</p></td><td><p>17884</p></td><td><p>ISSAL</p></td></tr><tr><td><p>PR</p></td><td><p>PATO BRANCO</p></td><td><p>17868</p></td><td><p>POLICLINICA PATO BRANCO</p></td></tr><tr><td><p>PR</p></td><td><p>INACIO MARTINS</p></td><td><p>2482789</p></td><td><p>PRONTO ATENDIMENTO MUNICIPAL</p></td></tr><tr><td><p>RJ</p></td><td><p>PARATI</p></td><td><p>2704587</p></td><td><p>HOSPITAL MUNICIPAL SAO PEDRO DE ALCANTARA</p></td></tr><tr><td><p>RO</p></td><td><p>PORTO VELHO</p></td><td><p>4001303</p></td><td><p>HOSPITAL DE BASE PORTO VELHO</p></td></tr><tr><td><p>RO</p></td><td><p>PORTO VELHO</p></td><td><p>2493896</p></td><td><p>HOSPITAL INFANTIL COSME E DAMIAO PORTO VELHO</p></td></tr><tr><td><p>RO</p></td><td><p>JI-PARANA</p></td><td><p>2495279</p></td><td><p>HOSPITAL MUNICIPAL JIPARANA</p></td></tr><tr><td><p>RO</p></td><td><p>JARU</p></td><td><p>2808609</p></td><td><p>HOSPITAL MUNICIPAL SANDOVAL DE ARAUJO DANTAS JARU</p></td></tr><tr><td><p>RO</p></td><td><p>ALTA FLORESTA D'OESTE</p></td><td><p>2679477</p></td><td><p>HOSPITAL MUNICIPAL VANESSA E VANIA FUZARI</p></td></tr><tr><td><p>RO</p></td><td><p>VILHENA</p></td><td><p>2798484</p></td><td><p>HOSPITAL REGIONAL ADAMASTOR TEIXEIRA DE OLIVEIRA</p></td></tr><tr><td><p>RO</p></td><td><p>CAMPO NOVO DE RONDONIA</p></td><td><p>2369923</p></td><td><p>UNIDADE HOSPITALAR REDE BASICA HPP CAMPO NOVO</p></td></tr><tr><td><p>RO</p></td><td><p>COSTA MARQUES</p></td><td><p>2808560</p></td><td><p>UNIDADE MISTA COSTA MARQUES</p></td></tr><tr><td><p>RR</p></td><td><p>BOA VISTA</p></td><td><p>2589915</p></td><td><p>CLINICA MEDICA ESPECIALIZADA CORONEL MOTA</p></td></tr><tr><td><p>RR</p></td><td><p>BOA VISTA</p></td><td><p>2320681</p></td><td><p>HOSPITAL DA CRIANCA SANTO ANTONIO</p></td></tr><tr><td><p>RR</p></td><td><p>HOSPITAL DELIO DE OLIVEIRA TUPINAMBA</p></td><td><p>2476827</p></td><td><p>HOSPITAL DELIO DE OLIVEIRA TUPINAMBA</p></td></tr><tr><td><p>RR</p></td><td><p>SAO LUIZ</p></td><td><p>2320800</p></td><td><p>HOSPITAL FRANCISCO RICARDO DE MACEDO</p></td></tr><tr><td><p>RR</p></td><td><p>BOA VISTA</p></td><td><p>2319659</p></td><td><p>HOSPITAL GERAL DE RORAIMA HGR</p></td></tr><tr><td><p>RR</p></td><td><p>MUCAJAI</p></td><td><p>2320886</p></td><td><p>HOSPITAL JOSE GUEDES CATAO</p></td></tr><tr><td><p>RR</p></td><td><p>BOA VISTA</p></td><td><p>2566168</p></td><td><p>HOSPITAL MATERNO INFANTIL N SRA DE NAZARETH</p></td></tr><tr><td><p>RR</p></td><td><p>BONFIM</p></td><td><p>2320045</p></td><td><p>HOSPITAL PEDRO ALVARO RODRIGUES</p></td></tr><tr><td><p>RR</p></td><td><p>CARACARAI</p></td><td><p>2476649</p></td><td><p>UNIDADE MISTA DE CARACARAI</p></td></tr><tr><td><p>RR</p></td><td><p>NORMANDIA</p></td><td><p>2320541</p></td><td><p>UNIDADE MISTA RUTH QUITERIA</p></td></tr><tr><td><p>RS</p></td><td><p>RONDA ALTA</p></td><td><p>2235420</p></td><td><p>ASSOCIACAO HOSPITALAR DE RONDA ALTA</p></td></tr><tr><td><p>RS</p></td><td><p>CAMAQUA</p></td><td><p>2226200</p></td><td><p>BIODIAGNOSTICO</p></td></tr><tr><td><p>RS</p></td><td><p>VICENTE DUTRA</p></td><td><p>2228637</p></td><td><p>HOSP CASA DE SAUDE AGUAS DO PRADO</p></td></tr><tr><td><p>RS</p></td><td><p>REDENTORA</p></td><td><p>2235455</p></td><td><p>HOSP SANTA RITA DE CASSIA REDENTORA</p></td></tr><tr><td><p>RS</p></td><td><p>SANTO AUGUSTO</p></td><td><p>2261065</p></td><td><p>HOSPITAL BOM PASTOR</p></td></tr><tr><td><p>RS</p></td><td><p>IVORA</p></td><td><p>2244179</p></td><td><p>HOSPITAL DE IVORA</p></td></tr><tr><td><p>RS</p></td><td><p>PLANALTO</p></td><td><p>2228556</p></td><td><p>HOSPITAL MEDIANEIRA PLANALTO</p></td></tr><tr><td><p>RS</p></td><td><p>PASSO FUNDO</p></td><td><p>2246996</p></td><td><p>HOSPITAL MUNICIPAL PASSO FUNDO</p></td></tr><tr><td><p>RS</p></td><td><p>IBIRAIARAS</p></td><td><p>2707667</p></td><td><p>HOSPITAL MUNICIPAL SAO JOSE IBIRAIARAS</p></td></tr><tr><td><p>RS</p></td><td><p>RIOZINHO</p></td><td><p>2227703</p></td><td><p>HOSPITAL NOSSA SENHORA DO ROSARIO DE RIOZINHO</p></td></tr><tr><td><p>RS</p></td><td><p>RODEIO BONITO</p></td><td><p>2228734</p></td><td><p>HOSPITAL SAO JOSE RODEIO BONITO</p></td></tr><tr><td><p>RS</p></td><td><p>SAO MIGUEL DAS MISSOES</p></td><td><p>2259877</p></td><td><p>HOSPITAL SAO MIGUEL ARCANJO</p></td></tr><tr><td><p>RS</p></td><td><p>CACIQUE DOBLE</p></td><td><p>2246732</p></td><td><p>HOSPITAL SAO ROQUE CACIQUE DOBLE</p></td></tr><tr><td><p>RS</p></td><td><p>GETULIO VARGAS</p></td><td><p>2249510</p></td><td><p>HOSPITAL SAO ROQUE DE GETULIO VARGAS</p></td></tr><tr><td><p>SC</p></td><td><p>VITOR MEIRELES</p></td><td><p>2377659</p></td><td><p>ASSOCIACAO HOSPITALAR ANGELINA MENEGHELLI</p></td></tr><tr><td><p>SC</p></td><td><p>IBIRAMA</p></td><td><p>2691884</p></td><td><p>HOSPITAL DR WALDOMIRO COLAUTTI</p></td></tr><tr><td><p>SC</p></td><td><p>FLORIANOPOLIS</p></td><td><p>2691868</p></td><td><p>HOSPITAL INFANTIL JOANA DE GUSMAO</p></td></tr><tr><td><p>SC</p></td><td><p>SAO JOSE</p></td><td><p>2555646</p></td><td><p>HOSPITAL REGIONAL DE SAO JOSE DRHOMERO MIRANDA GOMES</p></td></tr><tr><td><p>SC</p></td><td><p>ABELARDO LUZ</p></td><td><p>2410834</p></td><td><p>HOSPITAL ROGACIONISTA EVANGELICO</p></td></tr><tr><td><p>SC</p></td><td><p>RIO DO SUL</p></td><td><p>2379627</p></td><td><p>HOSPITAL SAMARIA</p></td></tr><tr><td><p>SC</p></td><td><p>FLORIANOPOLIS</p></td><td><p>3157245</p></td><td><p>HOSPITAL UNIVERSITARIO</p></td></tr><tr><td><p>SE</p></td><td><p>TOBIAS BARRETO</p></td><td><p>2546116</p></td><td><p>HOSPITAL SAO VICENTE DE PAULO</p></td></tr><tr><td><p>SP</p></td><td><p>SAO SEBASTIAO</p></td><td><p>2765934</p></td><td><p>HOSPITAL DE CLINICAS DE SAO SEBASTIAO</p></td></tr><tr><td><p>SP</p></td><td><p>PARIQUERA-ACU</p></td><td><p>2077434</p></td><td><p>HOSPITAL DR LEOPOLDO BEVILACQUA</p></td></tr><tr><td><p>SP</p></td><td><p>MONGAGUA</p></td><td><p>2024438</p></td><td><p>HOSPITAL E MATERNIDADE DR ADONIRAN CORREIA CAMPOS MONGAGUA</p></td></tr><tr><td><p>SP</p></td><td><p>SAO PAULO</p></td><td><p>2082225</p></td><td><p>HOSPITAL KATIA DE SOUZA RODRIGUES TAIPASSP SAO PAULO</p></td></tr><tr><td><p>SP</p></td><td><p>ITANHAEM</p></td><td><p>2087804</p></td><td><p>HOSPITAL REGIONAL JORGE ROSSMANN DE ITANHAEM</p></td></tr><tr><td><p>SP</p></td><td><p>UBATUBA</p></td><td><p>2702193</p></td><td><p>SANTA CASA DE MISERICORDIA DE UBATUBA</p></td></tr><tr><td><p>SP</p></td><td><p>CANANEIA</p></td><td><p>2081822</p></td><td><p>UNIDADE MISTA DE CANANEIA</p></td></tr><tr><td><p>SP</p></td><td><p>IGUAPE</p></td><td><p>2081857</p></td><td><p>UNIDADE MISTA DE IGUAPE</p></td></tr><tr><td><p>TO</p></td><td><p>ARAGUAINA</p></td><td><p>3654826</p></td><td><p>HOSPITAL DE DOENCAS TROPICAIS DA UNIVERSIDADE FEDERAL TOCAN</p></td></tr><tr><td><p>TO</p></td><td><p>GOIATINS</p></td><td><p>2370328</p></td><td><p>HOSPITAL DE PEQUENO PORTE DE GOIATINS</p></td></tr><tr><td><p>TO</p></td><td><p>FORMOSO DO ARAGUAIA</p></td><td><p>2546736</p></td><td><p>HOSPITAL MUNICIPAL HERMINIO AZEVEDO SOARES</p></td></tr><tr><td><p>TO</p></td><td><p>TOCANTINOPOLIS</p></td><td><p>2370344</p></td><td><p>HOSPITAL MUNICIPAL JOSE SABOIA TOCANTINOPOLIS</p></td></tr><tr><td><p>TO</p></td><td><p>ITACAJA</p></td><td><p>2469340</p></td><td><p>HOSPITAL MUNICIPAL NOSSA SENHORA DA CONCEICAO</p></td></tr><tr><td><p>TO</p></td><td><p>MIRACEMA DO TOCANTINS</p></td><td><p>2765659</p></td><td><p>HOSPITAL REGIONAL DE MIRACEMA</p></td></tr></table>
+| MT | JUARA | 2392704 | HOSPITAL MUNIC DE JUARA HOSP MUNIC ELIDIA MACHIETTO SANTILLO |
+| --- | --- | --- | --- |
+| MT | BRASNORTE | 2471795 | HOSPITAL MUNICIPAL DE BRASNORTE BRASNORTE |
+| MT | CAMPINAPOLIS | 2395479 | HOSPITAL MUNICIPAL DE CAMPINAPOLIS |
+| MT | CONFRESA | 2793636 | HOSPITAL MUNICIPAL DE CONFRESA |
+| MT | COTRIGUACU | 2392968 | HOSPITAL MUNICIPAL DE COTRIGUACU |
+| MT | JUINA | 4069803 | HOSPITAL MUNICIPAL DE JUINA DR HIDEO SAKUNO |
+| MT | SANTA TEREZINHA | 2311607 | HOSPITAL MUNICIPAL DE SANTA TEREZINHA |
+| MT | NOVA XAVANTINA | 2395428 | HOSPITAL MUNICIPAL DR DAERCIO OLIVEIRA MORAES |
+| MT | NOVO SAO JOAQUIM | 2395509 | HOSPITAL MUNICIPAL NOSSA SENHORA DE LURDES |
+| MT | AGUA BOA | 2473046 | HOSPITAL REGIONAL DE AGUA BOA |
+| MT | BARRA DO BUGRES | 2472457 | HOSPITAL REGIONAL DE BARRA DO BUGRES ROOSEVELTH F LIRA |
+| MT | COLIDER | 2392410 | HOSPITAL REGIONAL DE COLIDER |
+| MT | SAO FELIX DO ARAGUAIA | 2604426 | HOSPITAL REGIONAL DO ARAGUAIA |
+| MT | SAO JOSE DO XINGU | 2311429 | HOSPRET |
+| MT | TANGARA DA SERRA | 2472635 | UNITAN UNIDADE DE COLETA E TRANSFUSAO |
+| PA | ITAITUBA | 2331012 | HOSPITAL DOM BOSCO |
+| PA | TUCUMA | 2318180 | HOSPITAL E MATERNIDADE NOSSA SENHORA DE NAZARE |
+| PA | BOM JESUS DO TOCANTINS | 2678624 | HOSPITAL E MATERNIDADE POPULAR |
+| PA | TUCUMA | 2318172 | HOSPITAL E MATERNIDADE SANTO AGOSTINHO |
+| PA | ALTAMIRA | 2330830 | HOSPITAL GERAL DE ALTAMIRA SAO RAFAEL |
+| PA | PARAUAPEBAS | 2615746 | HOSPITAL GERAL DE PARAUAPEBAS MANOEL EVALDO BENEVIDES ALVES |
+| PA | CAPITAO POCO | 2330962 | HOSPITAL MATERNIDADE DO POVO CAPITAO POCO |
+| PA | ITAITUBA | 2331098 | HOSPITAL MUNICIPAL DE ITAITUBA |
+| PA | JACAREACANGA | 2331691 | HOSPITAL MUNICIPAL DE JACAREACANGA |
+| PA | ORIXIMINA | 2331969 | HOSPITAL MUNICIPAL DE ORIXIMINA |
+| PA | PARAGOMINAS | 2318628 | HOSPITAL MUNICIPAL DE PARAGOMINAS |
+| PA | SANTAREM | 2329905 | HOSPITAL MUNICIPAL DE SANTAREM |
+| PA | SAO DOMINGOS DO ARAGUAIA | 2312298 | HOSPITAL MUNICIPAL DE SAO DOMINGOS DO ARAGUAIA |
+| PA | TUCURUI | 2621649 | HOSPITAL MUNICIPAL DE TUCURUI |
+| PA | XINGUARA | 2621592 | HOSPITAL MUNICIPAL DE XINGUARA |
+| PA | REDENCAO | 2504901 | HOSPITAL MUNICIPAL DR PEDRO PAULO BARCAUI |
+| PA | BELEM | 2334321 | HOSPITAL OPHIR LOYOLA |
+| PA | OBIDOS | 2332299 | HOSPITAL SANTA CASA DE MISERICORDIA DE OBIDOS |
+| PA | OURILANDIA DO NORTE | 2318865 | HOSPITAL SANTA LUCIA LTDA |
+| PA | BELEM | 2332981 | HOSPITAL UNIVERSITARIO JOAO DE BARROS BARRETO |
+| PA | BELEM | 2694778 | HPSM DR HUMBERTO MARADEI PEREIRA |
+| PB | JOAO PESSOA | 2400324 | HOSPITAL EDSON RAMALHO |
+| PB | JOAO PESSOA | 2400243 | HOSPITAL UNIVERSITARIO LAURO WANDERLEY |
+| PB | RIO TINTO | 2592835 | PRONTO ATENDIMENTO DR FRANCISCO PORTO RIO TINTO |
+| PE | VITORIA DE SANTO ANTAO | 2429004 | APAMI DE VITORIA DE SANTO ANTAO |
+| PE | BUIQUE | 2639041 | CASA DE SAUDE SENADOR ANTONIO FARIAS |
+| PE | RECIFE | 418 | HOSPITAL AGAMENON MAGALHAES |
+| PE | PETROLINA | 2430711 | HOSPITAL DOM MALAN |
+| PE | CABROBO | 2639246 | HOSPITAL DR ARNALDO VASCONCELOS DE ALENCAR |
+| PE | AGUAS BELAS | 2702991 | HOSPITAL DR JOAO SECUNDINO DE SOUZA |
+| PE | PESQUEIRA | 2638878 | HOSPITAL DR LIDIO PARAIBA |
+| PE | JATOBA | 2349361 | HOSPITAL MUNICIPAL DE JATOBA |
+| PE | SERRA TALHADA | 2348489 | HOSPITAL PROFESSOR AGAMENON MAGALHAES |
+| PE | GARANHUNS | 2702983 | HOSPITAL REGIONAL DOM MOURA |
+| PE | SALGUEIRO | 2356287 | HOSPITAL REGIONAL INACIO DE SA |
+| PE | ARCOVERDE | 2551764 | HOSPITAL REGIONAL RUI DE BARROS CORREIA |
+| PE | MIRANDIBA | 2702827 | UNIDADE MISTA ANA ALVES DE CARVALHO |
+| PE | CARNAUBEIRA DA PENHA | 4018044 | UNIDADE MISTA ARGEMIRO JOSE TORRES |
+| PE | IBIMIRIM | 2639092 | UNIDADE MISTA MARCOS FERREIRA DAVILA |
+| PR | MANGUEIRINHA | 2595265 | ASSOCIACAO SAUDE DE MANGUEIRINHA |
+| PR | CHOPINZINHO | 2739984 | CENTRO DE SAUDE DE CHOPINZINHO |
+| PR | LARANJEIRAS DO SUL | 2742071 | CENTRO MEDICO HOSPITALAR SAO LUCAS |
+| PR | LONDRINA | 2577984 | CISMEPAR |
+| PR | CASCAVEL | 2737469 | CISOP |
+| PR | MATINHOS | 3499510 | CLINICA MEDICA SAO FRANCISCO DE ASSIS |
+| PR | LONDRINA | 2577623 | HCL HOSPITAL DO CANCER DE LONDRINA |
+| PR | IVAIPORA | 2590727 | HOSPITAL BOM JESUS |
+| PR | TURVO | 2741962 | HOSPITAL BOM PASTOR |
+| PR | CURITIBA | 2384299 | HOSPITAL DE CLINICAS |
+| PR | LONDRINA | 2577763 | HOSPITAL DOUTOR EULALINO IGNACIO DE ANDRADE HZS |
+| PR | SANTA AMELIA | 2582503 | HOSPITAL DRA VITORIA PAVAN |
+| PR | SAO JERONIMO DA SERRA | 2577496 | HOSPITAL MUNICIPAL DE SAO JERONIMO DA SERRA |
+| PR | PINHAIS | 18333 | HOSPITAL MUNICIPAL NOSSA SENHORA DA LUZ DOS PINHAIS |
+| PR | MANOEL RIBAS | 2588242 | HOSPITAL MUNICIPAL SANTO ANTONIO |
+| PR | CANDIDO DE ABREU | 2587785 | HOSPITAL MUNICIPAL SAO FRANCISCO DE ASSIS |
+| PR | SANTO ANTONIO DA PLATINA | 2781816 | HOSPITAL NOSSA SENHORA DA SAUDE |
+| PR | PARANAGUA | 2687127 | HOSPITAL REGIONAL DO LITORAL |
+| PR | TAMARANA | 2729520 | HOSPITAL SAO FRANCISCO DE TAMARANA |
+| PR | TOMAZINA | 4057058 | HOSPITAL SAO VICENTE DE PAULO |
+| PR | LONDRINA | 2781859 | HOSPITAL UNIVERSITARIO REGIONAL DO NORTE DO PARANA |
+| PR | CORONEL VIVIDA | 2595125 | INSTITUTO MEDICO NOSSA VIDA DE CORONEL VIVIDA |
+| PR | PALMAS | 2738287 | INSTITUTO SANTA PELIZZARI |
+| PR | GUARAPUAVA | 2742047 | INSTITUTO VIRMOND |
+| PR | PATO BRANCO | 17884 | ISSAL |
+| PR | PATO BRANCO | 17868 | POLICLINICA PATO BRANCO |
+| PR | INACIO MARTINS | 2482789 | PRONTO ATENDIMENTO MUNICIPAL |
+| RJ | PARATI | 2704587 | HOSPITAL MUNICIPAL SAO PEDRO DE ALCANTARA |
+| RO | PORTO VELHO | 4001303 | HOSPITAL DE BASE PORTO VELHO |
+| RO | PORTO VELHO | 2493896 | HOSPITAL INFANTIL COSME E DAMIAO PORTO VELHO |
+| RO | JI-PARANA | 2495279 | HOSPITAL MUNICIPAL JIPARANA |
+| RO | JARU | 2808609 | HOSPITAL MUNICIPAL SANDOVAL DE ARAUJO DANTAS JARU |
+| RO | ALTA FLORESTA D'OESTE | 2679477 | HOSPITAL MUNICIPAL VANESSA E VANIA FUZARI |
+| RO | VILHENA | 2798484 | HOSPITAL REGIONAL ADAMASTOR TEIXEIRA DE OLIVEIRA |
+| RO | CAMPO NOVO DE RONDONIA | 2369923 | UNIDADE HOSPITALAR REDE BASICA HPP CAMPO NOVO |
+| RO | COSTA MARQUES | 2808560 | UNIDADE MISTA COSTA MARQUES |
+| RR | BOA VISTA | 2589915 | CLINICA MEDICA ESPECIALIZADA CORONEL MOTA |
+| RR | BOA VISTA | 2320681 | HOSPITAL DA CRIANCA SANTO ANTONIO |
+| RR | HOSPITAL DELIO DE OLIVEIRA TUPINAMBA | 2476827 | HOSPITAL DELIO DE OLIVEIRA TUPINAMBA |
+| RR | SAO LUIZ | 2320800 | HOSPITAL FRANCISCO RICARDO DE MACEDO |
+| RR | BOA VISTA | 2319659 | HOSPITAL GERAL DE RORAIMA HGR |
+| RR | MUCAJAI | 2320886 | HOSPITAL JOSE GUEDES CATAO |
+| RR | BOA VISTA | 2566168 | HOSPITAL MATERNO INFANTIL N SRA DE NAZARETH |
+| RR | BONFIM | 2320045 | HOSPITAL PEDRO ALVARO RODRIGUES |
+| RR | CARACARAI | 2476649 | UNIDADE MISTA DE CARACARAI |
+| RR | NORMANDIA | 2320541 | UNIDADE MISTA RUTH QUITERIA |
+| RS | RONDA ALTA | 2235420 | ASSOCIACAO HOSPITALAR DE RONDA ALTA |
+| RS | CAMAQUA | 2226200 | BIODIAGNOSTICO |
+| RS | VICENTE DUTRA | 2228637 | HOSP CASA DE SAUDE AGUAS DO PRADO |
+| RS | REDENTORA | 2235455 | HOSP SANTA RITA DE CASSIA REDENTORA |
+| RS | SANTO AUGUSTO | 2261065 | HOSPITAL BOM PASTOR |
+| RS | IVORA | 2244179 | HOSPITAL DE IVORA |
+| RS | PLANALTO | 2228556 | HOSPITAL MEDIANEIRA PLANALTO |
+| RS | PASSO FUNDO | 2246996 | HOSPITAL MUNICIPAL PASSO FUNDO |
+| RS | IBIRAIARAS | 2707667 | HOSPITAL MUNICIPAL SAO JOSE IBIRAIARAS |
+| RS | RIOZINHO | 2227703 | HOSPITAL NOSSA SENHORA DO ROSARIO DE RIOZINHO |
+| RS | RODEIO BONITO | 2228734 | HOSPITAL SAO JOSE RODEIO BONITO |
+| RS | SAO MIGUEL DAS MISSOES | 2259877 | HOSPITAL SAO MIGUEL ARCANJO |
+| RS | CACIQUE DOBLE | 2246732 | HOSPITAL SAO ROQUE CACIQUE DOBLE |
+| RS | GETULIO VARGAS | 2249510 | HOSPITAL SAO ROQUE DE GETULIO VARGAS |
+| SC | VITOR MEIRELES | 2377659 | ASSOCIACAO HOSPITALAR ANGELINA MENEGHELLI |
+| SC | IBIRAMA | 2691884 | HOSPITAL DR WALDOMIRO COLAUTTI |
+| SC | FLORIANOPOLIS | 2691868 | HOSPITAL INFANTIL JOANA DE GUSMAO |
+| SC | SAO JOSE | 2555646 | HOSPITAL REGIONAL DE SAO JOSE DRHOMERO MIRANDA GOMES |
+| SC | ABELARDO LUZ | 2410834 | HOSPITAL ROGACIONISTA EVANGELICO |
+| SC | RIO DO SUL | 2379627 | HOSPITAL SAMARIA |
+| SC | FLORIANOPOLIS | 3157245 | HOSPITAL UNIVERSITARIO |
+| SE | TOBIAS BARRETO | 2546116 | HOSPITAL SAO VICENTE DE PAULO |
+| SP | SAO SEBASTIAO | 2765934 | HOSPITAL DE CLINICAS DE SAO SEBASTIAO |
+| SP | PARIQUERA-ACU | 2077434 | HOSPITAL DR LEOPOLDO BEVILACQUA |
+| SP | MONGAGUA | 2024438 | HOSPITAL E MATERNIDADE DR ADONIRAN CORREIA CAMPOS MONGAGUA |
+| SP | SAO PAULO | 2082225 | HOSPITAL KATIA DE SOUZA RODRIGUES TAIPASSP SAO PAULO |
+| SP | ITANHAEM | 2087804 | HOSPITAL REGIONAL JORGE ROSSMANN DE ITANHAEM |
+| SP | UBATUBA | 2702193 | SANTA CASA DE MISERICORDIA DE UBATUBA |
+| SP | CANANEIA | 2081822 | UNIDADE MISTA DE CANANEIA |
+| SP | IGUAPE | 2081857 | UNIDADE MISTA DE IGUAPE |
+| TO | ARAGUAINA | 3654826 | HOSPITAL DE DOENCAS TROPICAIS DA UNIVERSIDADE FEDERAL TOCAN |
+| TO | GOIATINS | 2370328 | HOSPITAL DE PEQUENO PORTE DE GOIATINS |
+| TO | FORMOSO DO ARAGUAIA | 2546736 | HOSPITAL MUNICIPAL HERMINIO AZEVEDO SOARES |
+| TO | TOCANTINOPOLIS | 2370344 | HOSPITAL MUNICIPAL JOSE SABOIA TOCANTINOPOLIS |
+| TO | ITACAJA | 2469340 | HOSPITAL MUNICIPAL NOSSA SENHORA DA CONCEICAO |
+| TO | MIRACEMA DO TOCANTINS | 2765659 | HOSPITAL REGIONAL DE MIRACEMA |

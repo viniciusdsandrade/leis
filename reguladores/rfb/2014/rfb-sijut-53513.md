@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53513/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53513/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53513"
-sha256_texto: "02cd8154003c665b0a1ee4452914d0b17b8b9b21addfef273789f19f724b0f62"
+sha256_texto: "48fb57869ac33eff5e31497ffed35e02800a0c72ad25b95e039c37afdc70b3ea"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 2, de 24 de junho de 2014
@@ -43,8 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>  	<col>  	<tr>  		<td>  			<p>054.630.368-45</p>  		</td>  	</tr>  </table>
+054.630.368-45
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>72.700.917/0001-00  			  			</p>  		</td>  		<td>  			<p>49.994.296/0001-00  			  			</p>  		</td>  	</tr>  </table>
+| 72.700.917/0001-00 | 49.994.296/0001-00 |
+| --- | --- |

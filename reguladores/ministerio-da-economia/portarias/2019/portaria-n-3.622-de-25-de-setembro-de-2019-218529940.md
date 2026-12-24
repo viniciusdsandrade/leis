@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa MAR GIRIUS CONTINENTAL INDUSTRIA DE CONT ELETRICOS LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 61.093.001/0001-12, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguinte produto e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>CONTROLES E RECEPTORES - RECEPTOR</p></td><td><p>TRX-311 KIT TRANS/RECEP 3 CANAIS FIXACAO POR ABA; PTRX-331 KIT TRANS/RECEP 3CANAIS FIX DIN/ABA PREMIUM; PTRX-141 KIT TRANS/RECEP 1CANAL FACIL TOM 2P PREMIUM; PTRX-141 KIT TRANS/RECEP 1CANAL FACIL TOM 2P+T PREMIUM; PTRX-151 KIT TRANS/RECEP 1CANAL FIX ROSCA E27; PTRX-431 KIT TRANS/RECEP 4CANAIS FIX DIN/ABA PREMIUM.</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| CONTROLES E RECEPTORES - RECEPTOR | TRX-311 KIT TRANS/RECEP 3 CANAIS FIXACAO POR ABA; PTRX-331 KIT TRANS/RECEP 3CANAIS FIX DIN/ABA PREMIUM; PTRX-141 KIT TRANS/RECEP 1CANAL FACIL TOM 2P PREMIUM; PTRX-141 KIT TRANS/RECEP 1CANAL FACIL TOM 2P+T PREMIUM; PTRX-151 KIT TRANS/RECEP 1CANAL FIX ROSCA E27; PTRX-431 KIT TRANS/RECEP 4CANAIS FIX DIN/ABA PREMIUM. |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

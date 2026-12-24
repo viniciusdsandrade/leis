@@ -53,8 +53,12 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEDUZIDO (ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>240800</p></td>      <td rowspan="1" colspan="1"><p>MOSSORÓ</p></td>      <td rowspan="1" colspan="1"><p>3884384</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CAPS AD</p></td>      <td rowspan="1" colspan="1"><p>06.19 - CAPS AD</p></td>      <td rowspan="1" colspan="1"><p>R$ 477.360,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | VALOR A SER DEDUZIDO (ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | 240800 | MOSSORÓ | 3884384 | MUNICIPAL | CAPS AD | 06.19 - CAPS AD | R$ 477.360,00 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA DEVOLUÇÃO DA 12ª PARCELA DE 2011 A 6ª PARCELA DE 2021.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>240800</p></td>      <td rowspan="1" colspan="1"><p>MOSSORÓ</p></td>      <td rowspan="1" colspan="1"><p>3884384</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CAPS AD</p></td>      <td rowspan="1" colspan="1"><p>06.19 - CAPS AD</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.574.700,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | VALOR DA DEVOLUÇÃO DA 12ª PARCELA DE 2011 A 6ª PARCELA DE 2021. |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | 240800 | MOSSORÓ | 3884384 | MUNICIPAL | CAPS AD | 06.19 - CAPS AD | R$ 4.574.700,00 |

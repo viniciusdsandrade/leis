@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71364/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71364/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71364"
-sha256_texto: "88a6446f2db0c6a4cfefc5443bccf5eb816ed84ce064ab83803858fc1d4a2aee"
+sha256_texto: "00473954a975e9d0e0390d8ba3c8c1259cf13e725ed0405032efdec37c050259"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/AQA nº 5, de 2 de fevereiro de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal – REFIS, por estar co
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			ou Razão Social</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GERALDO  			CAETANO ARARAQUARA - ME</p>  		</td>  		<td>  			<p>72.703.275/0001-00</p>  		</td>  		<td>  			<p>13851.450.632/2001-31</p>  		</td>  	</tr>  </table>
+| Nome ou Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| GERALDO CAETANO ARARAQUARA - ME | 72.703.275/0001-00 | 13851.450.632/2001-31 |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

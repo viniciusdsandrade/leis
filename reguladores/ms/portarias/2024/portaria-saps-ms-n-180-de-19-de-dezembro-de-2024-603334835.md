@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.173711/2023-28</p></td>      <td rowspan="1" colspan="1"><p>XXX.864.539-XX</p></td>      <td rowspan="1" colspan="1"><p>ELOISA MARTINEZ GALVÃO</p></td>      <td rowspan="1" colspan="1"><p>4205873</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>BALNEÁRIO ARROIO DO SILVA</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.146847/2023-65</p></td>      <td rowspan="1" colspan="1"><p>XXX.031.419-XX</p></td>      <td rowspan="1" colspan="1"><p>TATIANA DA SILVA FORTES</p></td>      <td rowspan="1" colspan="1"><p>4205790</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>LAGES</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.173711/2023-28 | XXX.864.539-XX | ELOISA MARTINEZ GALVÃO | 4205873 | SC | BALNEÁRIO ARROIO DO SILVA | 08/04/2024 |
+| 25000.146847/2023-65 | XXX.031.419-XX | TATIANA DA SILVA FORTES | 4205790 | SC | LAGES | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UUF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.173711/2023-28</p></td>      <td rowspan="1" colspan="1"><p>XXX.864.539-XX</p></td>      <td rowspan="1" colspan="1"><p>ELOISA MARTINEZ GALVAO</p></td>      <td rowspan="1" colspan="1"><p>4205873</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>LAGES</p></td>      <td rowspan="1" colspan="1"><p>07/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.146847/2023-65</p></td>      <td rowspan="1" colspan="1"><p>XXX.031.419-XX</p></td>      <td rowspan="1" colspan="1"><p>TATIANA DA SILVA FORTES</p></td>      <td rowspan="1" colspan="1"><p>4205790</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>BALNEÁRIO ARROIO DO SILVA</p></td>      <td rowspan="1" colspan="1"><p>11/11/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UUF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.173711/2023-28 | XXX.864.539-XX | ELOISA MARTINEZ GALVAO | 4205873 | SC | LAGES | 07/11/2024 |
+| 25000.146847/2023-65 | XXX.031.419-XX | TATIANA DA SILVA FORTES | 4205790 | SC | BALNEÁRIO ARROIO DO SILVA | 11/11/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

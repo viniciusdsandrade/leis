@@ -111,28 +111,84 @@ Quadro 1
 
 Valor da anuidade de Pessoa Física, integral e com desconto.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Integral da Anuidade</p><p>de Pessoa Física (R$)</p></td>      <td rowspan="1" colspan="2"><p>Valor da Anuidade de Pessoa Física, com Desconto (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Desconto de 10% Até 31/01/2025</p></td>      <td rowspan="1" colspan="1"><p>Desconto de 5% Até 28/02/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>698,70</p></td>      <td rowspan="1" colspan="1"><p>628,83</p></td>      <td rowspan="1" colspan="1"><p>663,77</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Valor Integral da Anuidade<br>de Pessoa Física (R$)</td><td colspan="2">Valor da Anuidade de Pessoa Física, com Desconto (R$)</td></tr>
+<tr><td></td><td>Desconto de 10% Até 31/01/2025</td><td>Desconto de 5% Até 28/02/2025</td></tr>
+<tr><td>698,70</td><td>628,83</td><td>663,77</td></tr>
+</table>
 
 Quadro 2
 
 Valor integral da anuidade de Pessoa Jurídica, por enquadramento nas faixas, segundo o Capital Social.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas</p></td>      <td rowspan="1" colspan="1"><p>Capital Social</p></td>      <td rowspan="1" colspan="1"><p>Valor da Anuidade (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 500,00</p></td>      <td rowspan="1" colspan="1"><p>197,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 500,00 e até R$ 2.500,00</p></td>      <td rowspan="1" colspan="1"><p>408,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 2.500,00 e até R$ 4.500,00</p></td>      <td rowspan="1" colspan="1"><p>609,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 4.500,00 e até R$ 10.500,00</p></td>      <td rowspan="1" colspan="1"><p>813,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 10.500,00 e até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>1.016,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 50.000,00 e até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>1.224,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.041,90</p></td>     </tr>    </tbody>   </table>
+| Faixas | Capital Social | Valor da Anuidade (R$) |
+| --- | --- | --- |
+| 1ª | Até R$ 500,00 | 197,16 |
+| 2ª | Acima de R$ 500,00 e até R$ 2.500,00 | 408,68 |
+| 3ª | Acima de R$ 2.500,00 e até R$ 4.500,00 | 609,94 |
+| 4ª | Acima de R$ 4.500,00 e até R$ 10.500,00 | 813,25 |
+| 5ª | Acima de R$ 10.500,00 e até R$ 50.000,00 | 1.016,59 |
+| 6ª | Acima de R$ 50.000,00 e até R$ 100.000,00 | 1.224,00 |
+| 7ª | Acima de R$ 100.000,00 | 2.041,90 |
 
 Quadro 3
 
 Valor da anuidade de Pessoa Jurídica, integral e com desconto, por enquadramento na faixa, segundo o Capital Social.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas</p></td>      <td rowspan="1" colspan="1"><p>Capital Social</p></td>      <td rowspan="1" colspan="1"><p>Valor Integral da Anuidade (R$)</p></td>      <td rowspan="1" colspan="3"><p>Valor da Anuidade Integral com Desconto (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Desconto de 10% Até 31/01/2025</p></td>      <td rowspan="1" colspan="2"><p>Desconto de 5% Até 28/02/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 500,00</p></td>      <td rowspan="1" colspan="1"><p>197,16</p></td>      <td rowspan="1" colspan="1"><p>177,44</p></td>      <td rowspan="1" colspan="1"><p>187,30</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 500,00 e até R$ 2.500,00</p></td>      <td rowspan="1" colspan="1"><p>408,68</p></td>      <td rowspan="1" colspan="1"><p>367,81</p></td>      <td rowspan="1" colspan="1"><p>388,24</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 2.500,00 e até R$ 4.500,00</p></td>      <td rowspan="1" colspan="1"><p>609,94</p></td>      <td rowspan="1" colspan="1"><p>548,95</p></td>      <td rowspan="1" colspan="1"><p>579,44</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 4.500,00 e até R$ 10.500,00</p></td>      <td rowspan="1" colspan="1"><p>813,25</p></td>      <td rowspan="1" colspan="1"><p>731,92</p></td>      <td rowspan="1" colspan="1"><p>772,59</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 10.500,00 e até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>1.016,59</p></td>      <td rowspan="1" colspan="1"><p>914,93</p></td>      <td rowspan="1" colspan="1"><p>965,76</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 50.000,00 e até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>1.224,00</p></td>      <td rowspan="1" colspan="1"><p>1.101,60</p></td>      <td rowspan="1" colspan="1"><p>1.162,80</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 100.000,000</p></td>      <td rowspan="1" colspan="1"><p>2.041,90</p></td>      <td rowspan="1" colspan="1"><p>1.837,71</p></td>      <td rowspan="1" colspan="1"><p>1.939,81</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Faixas</td><td>Capital Social</td><td>Valor Integral da Anuidade (R$)</td><td colspan="3">Valor da Anuidade Integral com Desconto (R$)</td></tr>
+<tr><td></td><td></td><td></td><td>Desconto de 10% Até 31/01/2025</td><td colspan="2">Desconto de 5% Até 28/02/2025</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1ª</td><td>Até R$ 500,00</td><td>197,16</td><td>177,44</td><td>187,30</td><td></td></tr>
+<tr><td>2ª</td><td>Acima de R$ 500,00 e até R$ 2.500,00</td><td>408,68</td><td>367,81</td><td>388,24</td><td></td></tr>
+<tr><td>3ª</td><td>Acima de R$ 2.500,00 e até R$ 4.500,00</td><td>609,94</td><td>548,95</td><td>579,44</td><td></td></tr>
+<tr><td>4ª</td><td>Acima de R$ 4.500,00 e até R$ 10.500,00</td><td>813,25</td><td>731,92</td><td>772,59</td><td></td></tr>
+<tr><td>5ª</td><td>Acima de R$ 10.500,00 e até R$ 50.000,00</td><td>1.016,59</td><td>914,93</td><td>965,76</td><td></td></tr>
+<tr><td>6ª</td><td>Acima de R$ 50.000,00 e até R$ 100.000,00</td><td>1.224,00</td><td>1.101,60</td><td>1.162,80</td><td></td></tr>
+<tr><td>7ª</td><td>Acima de R$ 100.000,000</td><td>2.041,90</td><td>1.837,71</td><td>1.939,81</td><td></td></tr>
+</table>
 
 Quadro 4
 
 Parcelamento da anuidade integral de Pessoa Jurídica, por enquadramento na faixa, segundo o Capital Social.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas</p></td>      <td rowspan="1" colspan="1"><p>Capital Social</p></td>      <td rowspan="1" colspan="1"><p>Valor Integral da Anuidade (R$)</p></td>      <td rowspan="1" colspan="3"><p>Valor das Parcelas da Anuidade (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1ª Parcela Até 31/01/2025</p></td>      <td rowspan="1" colspan="1"><p>2ª Parcela Até 28/02/2025</p></td>      <td rowspan="1" colspan="1"><p>3ª Parcela Até 31/03/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 500,00</p></td>      <td rowspan="1" colspan="1"><p>197,16</p></td>      <td rowspan="1" colspan="1"><p>65,72</p></td>      <td rowspan="1" colspan="1"><p>65,72</p></td>      <td rowspan="1" colspan="1"><p>65,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 500,00 e até R$ 2.500,00</p></td>      <td rowspan="1" colspan="1"><p>408,68</p></td>      <td rowspan="1" colspan="1"><p>136,23</p></td>      <td rowspan="1" colspan="1"><p>136,23</p></td>      <td rowspan="1" colspan="1"><p>136,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 2.500,00 e até R$ 4.500,00</p></td>      <td rowspan="1" colspan="1"><p>609,94</p></td>      <td rowspan="1" colspan="1"><p>203,31</p></td>      <td rowspan="1" colspan="1"><p>203,31</p></td>      <td rowspan="1" colspan="1"><p>203,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 4.500,00 e até R$ 10.500,00</p></td>      <td rowspan="1" colspan="1"><p>813,23</p></td>      <td rowspan="1" colspan="1"><p>271,08</p></td>      <td rowspan="1" colspan="1"><p>271,08</p></td>      <td rowspan="1" colspan="1"><p>271,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 10.500,00 e até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>1.016,59</p></td>      <td rowspan="1" colspan="1"><p>338,86</p></td>      <td rowspan="1" colspan="1"><p>338,86</p></td>      <td rowspan="1" colspan="1"><p>338,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 50.000,00 e até R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>1.224,00</p></td>      <td rowspan="1" colspan="1"><p>408,00</p></td>      <td rowspan="1" colspan="1"><p>408,00</p></td>      <td rowspan="1" colspan="1"><p>408,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.041,90</p></td>      <td rowspan="1" colspan="1"><p>680,63</p></td>      <td rowspan="1" colspan="1"><p>680,63</p></td>      <td rowspan="1" colspan="1"><p>680,63</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Faixas</td><td>Capital Social</td><td>Valor Integral da Anuidade (R$)</td><td colspan="3">Valor das Parcelas da Anuidade (R$)</td></tr>
+<tr><td></td><td></td><td></td><td>1ª Parcela Até 31/01/2025</td><td>2ª Parcela Até 28/02/2025</td><td>3ª Parcela Até 31/03/2025</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1ª</td><td>Até R$ 500,00</td><td>197,16</td><td>65,72</td><td>65,72</td><td>65,72</td></tr>
+<tr><td>2ª</td><td>Acima de R$ 500,00 e até R$ 2.500,00</td><td>408,68</td><td>136,23</td><td>136,23</td><td>136,23</td></tr>
+<tr><td>3ª</td><td>Acima de R$ 2.500,00 e até R$ 4.500,00</td><td>609,94</td><td>203,31</td><td>203,31</td><td>203,31</td></tr>
+<tr><td>4ª</td><td>Acima de R$ 4.500,00 e até R$ 10.500,00</td><td>813,23</td><td>271,08</td><td>271,08</td><td>271,08</td></tr>
+<tr><td>5ª</td><td>Acima de R$ 10.500,00 e até R$ 50.000,00</td><td>1.016,59</td><td>338,86</td><td>338,86</td><td>338,86</td></tr>
+<tr><td>6ª</td><td>Acima de R$ 50.000,00 e até R$ 100.000,00</td><td>1.224,00</td><td>408,00</td><td>408,00</td><td>408,00</td></tr>
+<tr><td>7ª</td><td>Acima de R$ 100.000,00</td><td>2.041,90</td><td>680,63</td><td>680,63</td><td>680,63</td></tr>
+</table>
 
 Quadro 5
 
 Valores das taxas de emolumentos, serviços e multa eleitoral, para o exercício de 2025.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxas de emolumentos, serviços e multa eleitoral</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Inscrição de Pessoa Física</p></td>      <td rowspan="1" colspan="1"><p>GRATUITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Inscrição de Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>GRATUITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Cédula de Identidade Profissional do Biólogo</p></td>      <td rowspan="1" colspan="1"><p>GRATUITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Carteira de Identidade Profissional do Biólogo</p></td>      <td rowspan="1" colspan="1"><p>GRATUITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Segunda Via de Cédula de Identidade Profissional do Biólogo</p></td>      <td rowspan="1" colspan="1"><p>61,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Segunda Via de Carteira de Identidade Profissional do Biólogo</p></td>      <td rowspan="1" colspan="1"><p>89,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Substituição de Cédula de Identidade Profissional do Biólogo (novo modelo)</p></td>      <td rowspan="1" colspan="1"><p>30,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Certidões, Certificados, Atestados</p></td>      <td rowspan="1" colspan="1"><p>57,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Título de Especialidade Profissional - TEP</p></td>      <td rowspan="1" colspan="1"><p>373,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>j) Multa Eleitoral (5% da anuidade) conforme Instrução Eleitoral</p></td>      <td rowspan="1" colspan="1"><p>33,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>k) Certidão de Acervo Técnico - eletrônica ou manual</p></td>      <td rowspan="1" colspan="1"><p>GRATUITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>l) Registro Secundário</p></td>      <td rowspan="1" colspan="1"><p>GRATUITO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>m) Taxa de Solicitação de Cancelamento, Licença de Registro e Transferência</p></td>      <td rowspan="1" colspan="1"><p>GRATUITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n) Termo de Responsabilidade Técnica - TRT e eventuais renovações</p></td>      <td rowspan="1" colspan="1"><p>GRATUITO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>o) Anotação de Responsabilidade Técnica - ART</p></td>      <td rowspan="1" colspan="1"><p>GRATUITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>p) Declaração de Inexistência de Débito</p></td>      <td rowspan="1" colspan="1"><p>GRATUITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>q) Declaração de Inexistência de Processo Ético-Disciplinar junto ao CRBio</p></td>      <td rowspan="1" colspan="1"><p>GRATUITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>r) Certidão de Regularidade</p></td>      <td rowspan="1" colspan="1"><p>GRATUITA</p></td>     </tr>    </tbody>   </table>
+| Taxas de emolumentos, serviços e multa eleitoral | Valor R$ |
+| --- | --- |
+| a) Inscrição de Pessoa Física | GRATUITA |
+| b) Inscrição de Pessoa Jurídica | GRATUITA |
+| c) Cédula de Identidade Profissional do Biólogo | GRATUITA |
+| d) Carteira de Identidade Profissional do Biólogo | GRATUITA |
+| e) Segunda Via de Cédula de Identidade Profissional do Biólogo | 61,88 |
+| f) Segunda Via de Carteira de Identidade Profissional do Biólogo | 89,82 |
+| g) Substituição de Cédula de Identidade Profissional do Biólogo (novo modelo) | 30,94 |
+| h) Certidões, Certificados, Atestados | 57,64 |
+| i) Título de Especialidade Profissional - TEP | 373,30 |
+| j) Multa Eleitoral (5% da anuidade) conforme Instrução Eleitoral | 33,69 |
+| k) Certidão de Acervo Técnico - eletrônica ou manual | GRATUITA |
+| l) Registro Secundário | GRATUITO |
+| m) Taxa de Solicitação de Cancelamento, Licença de Registro e Transferência | GRATUITA |
+| n) Termo de Responsabilidade Técnica - TRT e eventuais renovações | GRATUITO |
+| o) Anotação de Responsabilidade Técnica - ART | GRATUITA |
+| p) Declaração de Inexistência de Débito | GRATUITA |
+| q) Declaração de Inexistência de Processo Ético-Disciplinar junto ao CRBio | GRATUITA |
+| r) Certidão de Regularidade | GRATUITA |

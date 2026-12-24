@@ -25,7 +25,14 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda e Planejamento de
 
 **Art. 1º** O campo referente ao Estado de São Paulo, com os itens 1 a 3, fica acrescido ao Anexo Único do Ato COTEPE/ICMS nº 25, de 07 de junho de 2021, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/0121-18</p></td>      <td rowspan="1" colspan="1"><p>254.131.407.110</p></td>      <td rowspan="1" colspan="1"><p>PETRÓLEO BRASILEIRO S/A - PETROBRAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>02.270.689/0018-48</p></td>      <td rowspan="1" colspan="1"><p>352.027.960.116</p></td>      <td rowspan="1" colspan="1"><p>REPSOL SINOPEC BRASIL S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>10.456.016/0038-59</p></td>      <td rowspan="1" colspan="1"><p>352.038.386.118</p></td>      <td rowspan="1" colspan="1"><p>SHELL BRASIL PETRÓLEO LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SÃO PAULO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>1</td><td>SP</td><td>33.000.167/0121-18</td><td>254.131.407.110</td><td>PETRÓLEO BRASILEIRO S/A - PETROBRAS</td></tr>
+<tr><td>2</td><td>SP</td><td>02.270.689/0018-48</td><td>352.027.960.116</td><td>REPSOL SINOPEC BRASIL S/A</td></tr>
+<tr><td>3</td><td>SP</td><td>10.456.016/0038-59</td><td>352.038.386.118</td><td>SHELL BRASIL PETRÓLEO LTDA</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

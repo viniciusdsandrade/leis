@@ -27,7 +27,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>41777706001202</p></td>      <td rowspan="1" colspan="1"><p>14072039</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE MATARIPE S.A</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- |
+| 41 | RJ | 41777706001202 | 14072039 | REFINARIA DE MATARIPE S.A |
 
 ".
 

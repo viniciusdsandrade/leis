@@ -35,7 +35,9 @@ CÓRNEA/ESCLERA : 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 01 PR 22</p></td></tr><tr><td><p>XI - membro: Robson Antônio de Almeida Torres, oftalmologista, CRM 33771.</p></td></tr></table>
+Nº do SNT 1 11 01 PR 22
+
+XI - membro: Robson Antônio de Almeida Torres, oftalmologista, CRM 33771.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

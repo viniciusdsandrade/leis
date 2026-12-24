@@ -21,7 +21,9 @@ O PRESIDENTE DA INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO T
 
 **Art. 1º** Credenciar como Posto Aplicador do exame para obtenção do Certificado de Proficiência em Língua Portuguesa para Estrangeiros - Celpe-Bras, a seguinte instituição:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Responsável</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Universidade de Estudos Estrangeiros de Pequim</p></td>      <td rowspan="1" colspan="1"><p>Zhang Fangfang</p></td>      <td rowspan="1" colspan="1"><p>No.2 North Xisanhuan Road, Beijing, China</p></td>     </tr>    </tbody>   </table>
+| Instituição | Responsável | Endereço |
+| --- | --- | --- |
+| Universidade de Estudos Estrangeiros de Pequim | Zhang Fangfang | No.2 North Xisanhuan Road, Beijing, China |
 
 **Art. 2º** O prazo de credenciamento como posto aplicador não expira, desde que o posto atue em pelo menos uma edição do Celpe-Bras a cada 03 (três) anos.
 

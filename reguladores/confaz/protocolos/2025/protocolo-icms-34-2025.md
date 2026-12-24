@@ -29,7 +29,14 @@ PROTOCOLO
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>PRIO BRAVO S/A. - FPSO-Frade – Campo de Frade</p> </td> <td> <p>03.255.266/0002-54</p> </td> <td> <p>78.788.00-3</p> </td> </tr><tr><td> <p>PRIO BRAVO S/A. - FPSO-Bravo – (Campos de Tubarão Martelo e Polvo</p> </td> <td> <p>03.255.266/0006-88</p> </td> <td> <p>12.619.73-1</p> </td> </tr><tr><td> <p>PRIO BRAVO S/A.</p> </td> <td> <p>03.255.266/0001-73</p> </td> <td> <p>86.093.17-0</p> </td> </tr><tr><td> <p>PERENCO PETRÓLEO E GÁS DO BRASIL LTDA</p> </td> <td> <p>09.309.027/0004-88</p> </td> <td> <p>11.553.11-7</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0019-68</p> </td> <td> <p>132.005.374.116</p> </td> </tr><tr><td> <p>PETROGAL BRASIL S/A</p> </td> <td> <p>03.571.723/0020-00</p> </td> <td> <p>132.005.444.118</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| PRIO BRAVO S/A. - FPSO-Frade – Campo de Frade | 03.255.266/0002-54 | 78.788.00-3 |
+| PRIO BRAVO S/A. - FPSO-Bravo – (Campos de Tubarão Martelo e Polvo | 03.255.266/0006-88 | 12.619.73-1 |
+| PRIO BRAVO S/A. | 03.255.266/0001-73 | 86.093.17-0 |
+| PERENCO PETRÓLEO E GÁS DO BRASIL LTDA | 09.309.027/0004-88 | 11.553.11-7 |
+| PETROGAL BRASIL S/A | 03.571.723/0019-68 | 132.005.374.116 |
+| PETROGAL BRASIL S/A | 03.571.723/0020-00 | 132.005.444.118 |
 
 ”.
 

@@ -1227,7 +1227,23 @@ Diretor-Presidente
 
 ## ANEXO I — JUSTIFICATIVA DA SOLICITAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da solicitação¹</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão da solicitação²</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conclusão³</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Declaro que nenhuma mudança, além da acima descrita, será realizada. Declaro, ainda, que as informações constantes no texto de bula e rotulagem serão alteradas de acordo com a solicitação acima descrita, sendo que, para petições que não sejam de implementação imediata, tal atualização ocorrerá somente após a aprovação desta Anvisa.</p><p>Na condição de responsável técnico, de responsável pela garantia da qualidade e de responsável por assuntos regulatórios da empresa XXXXXXX, atesto a veracidade das informações prestadas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assinaturas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Responsável Técnico:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Responsável pela Garantia da Qualidade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Responsável por Assuntos Regulatórios:</p></td>     </tr>    </tbody>   </table>
+Descrição da solicitação¹
+
+Razão da solicitação²
+
+Conclusão³
+
+Declaro que nenhuma mudança, além da acima descrita, será realizada. Declaro, ainda, que as informações constantes no texto de bula e rotulagem serão alteradas de acordo com a solicitação acima descrita, sendo que, para petições que não sejam de implementação imediata, tal atualização ocorrerá somente após a aprovação desta Anvisa.
+
+Na condição de responsável técnico, de responsável pela garantia da qualidade e de responsável por assuntos regulatórios da empresa XXXXXXX, atesto a veracidade das informações prestadas.
+
+Assinaturas:
+
+Responsável Técnico:
+
+Responsável pela Garantia da Qualidade:
+
+Responsável por Assuntos Regulatórios:
 
 1\. Descrição detalhada da mudança pós-registro pleiteada pelo requerente.
 
@@ -1239,7 +1255,20 @@ Diretor-Presidente
 
 QUADRO A
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>Quadro A - Comparativo da fórmulas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Forma farmacêutica</p></td>      <td rowspan="1" colspan="7"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Potência</p></td>      <td rowspan="1" colspan="7"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p>Fórmula anterior</p></td>      <td rowspan="1" colspan="2"><p>Fórmula proposta</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Substância</p></td>      <td rowspan="1" colspan="1"><p>Código DCB, DCI ou CAS</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Concentração (mg)</p></td>      <td rowspan="1" colspan="1"><p>% na fórmula</p></td>      <td rowspan="1" colspan="1"><p>Concentração (mg)</p></td>      <td rowspan="1" colspan="1"><p>% na fórmula</p></td>      <td rowspan="1" colspan="1"><p>Diferença percentual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p>Peso médio =</p></td>      <td rowspan="1" colspan="2"><p>Peso médio =</p></td>      <td rowspan="1" colspan="1"><p>S das alterações em % =</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">Quadro A - Comparativo da fórmulas</td></tr>
+<tr><td>Forma farmacêutica</td><td colspan="7"></td></tr>
+<tr><td>Potência</td><td colspan="7"></td></tr>
+<tr><td></td><td></td><td></td><td colspan="2">Fórmula anterior</td><td colspan="2">Fórmula proposta</td><td></td></tr>
+<tr><td>Substância</td><td>Código DCB, DCI ou CAS</td><td>Função</td><td>Concentração (mg)</td><td>% na fórmula</td><td>Concentração (mg)</td><td>% na fórmula</td><td>Diferença percentual</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td colspan="2">Peso médio =</td><td colspan="2">Peso médio =</td><td>S das alterações em % =</td></tr>
+</table>
 
 QUADRO B
 
@@ -1255,4 +1284,12 @@ QUADRO B
 
 QUADRO C
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Quadro C - Comparativo de tamanho de lote</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Forma farmacêutica</p></td>      <td rowspan="1" colspan="2"><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Potência</p></td>      <td rowspan="1" colspan="2"><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Massa/Volume</p></td>      <td rowspan="1" colspan="1"><p>Unidades Farmacotécnicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tamanho do lote piloto</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tamanho do lote produzido na inclusão de tamanho de lote</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Quadro C - Comparativo de tamanho de lote</td></tr>
+<tr><td>Forma farmacêutica</td><td colspan="2"></td></tr>
+<tr><td>Potência</td><td colspan="2"></td></tr>
+<tr><td></td><td>Massa/Volume</td><td>Unidades Farmacotécnicas</td></tr>
+<tr><td>Tamanho do lote piloto</td><td></td><td></td></tr>
+<tr><td>Tamanho do lote produzido na inclusão de tamanho de lote</td><td></td><td></td></tr>
+</table>

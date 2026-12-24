@@ -49,4 +49,7 @@ GILBERTO OCCHI
 
 UNIDADE MÓVEL (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Código</p></td><td><p>Número Proposta</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>PB</p></td><td><p>PATOS</p></td><td><p>251080</p></td><td><p>9402020</p></td><td><p>Motolância</p></td><td><p>25000.184536/2005-12</p></td><td><p>Municipal</p></td><td><p>82.48</p></td><td><p>18659</p></td><td><p>R$ 84.000,00</p></td></tr><tr><td><p>TOTAL/ ANO</p></td><td><p>R$ 84.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | NUP-SEI | Gestão | Código | Número Proposta | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | PATOS | 251080 | 9402020 | Motolância | 25000.184536/2005-12 | Municipal | 82.48 | 18659 | R$ 84.000,00 |
+| TOTAL/ ANO | R$ 84.000,00 |  |  |  |  |  |  |  |  |

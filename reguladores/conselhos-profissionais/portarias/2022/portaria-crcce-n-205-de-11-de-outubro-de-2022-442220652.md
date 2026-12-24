@@ -23,11 +23,22 @@ CONSIDERANDO a necessidade de suprir dotações orçamentárias, resolve:
 
 **Art. 1º** - Fica aberto o crédito adicional suplementar no valor de R$ 50.000,00 (cinquenta mil reais) para as seguintes dotações em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>SUPLEMENTAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>MATERIAIS DE EXPEDIENTE</p></td>      <td rowspan="1" colspan="1"><p>13.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.001</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - FUNCIONÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>6.210,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>DIÁRIAS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>8.370,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.001</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - FUNCIONÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>6.210,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.002</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.003</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>11.110,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | **DESCRIÇÃO** | **SUPLEMENTAÇÃO** |
+| --- | --- | --- |
+| 6.3.1.3.01.01.001 | MATERIAIS DE EXPEDIENTE | 13.100,00 |
+| 6.3.1.3.02.03.001 | DIÁRIAS - FUNCIONÁRIOS | 6.210,00 |
+| 6.3.1.3.02.03.002 | DIÁRIAS - CONSELHEIROS | 8.370,00 |
+| 6.3.1.3.02.04.001 | PASSAGENS - FUNCIONÁRIOS | 6.210,00 |
+| 6.3.1.3.02.04.002 | PASSAGENS - CONSELHEIROS | 5.000,00 |
+| 6.3.1.3.02.04.003 | PASSAGENS - COLABORADORES | 11.110,00 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 50.000,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação parcial da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p><strong>ANULAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>EQUIP. PROCESSAMENTO DE DADOS</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL ANULAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | DESCRIÇÃO | **ANULAÇÃO** |
+| --- | --- | --- |
+| 6.3.2.1.03.01.006 | EQUIP. PROCESSAMENTO DE DADOS | 50.000,00 |
+|  | **TOTAL ANULAÇÃO** | 50.000,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

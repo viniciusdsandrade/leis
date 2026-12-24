@@ -57,4 +57,8 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CENTRO ESPECIALIZADO EM REABILITAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MS</p></td><td><p>PONTA PORA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11084263000119003</p></td><td><p>4.556.000,00</p></td><td><p>0004</p></td><td><p>10302201585350001</p></td></tr><tr><td><p>RJ</p></td><td><p>ANGRA DOS REIS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE ANGRA DOS REIS</p></td><td><p>39157029000119008</p></td><td><p>5.197.000,00</p></td><td><p>0004</p></td><td><p>10302201585350001</p></td></tr><tr><td></td><td></td><td><p>TOTAL</p></td><td><p>2 PROPOSTA(S)</p></td><td><p>9.753.000,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| MS | PONTA PORA | FUNDO MUNICIPAL DE SAUDE | 11084263000119003 | 4.556.000,00 | 0004 | 10302201585350001 |
+| RJ | ANGRA DOS REIS | FUNDO MUNICIPAL DE SAUDE DE ANGRA DOS REIS | 39157029000119008 | 5.197.000,00 | 0004 | 10302201585350001 |
+|  |  | TOTAL | 2 PROPOSTA(S) | 9.753.000,00 |  |  |

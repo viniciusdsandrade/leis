@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa Biometrus Indústria Eletro-Eletrônica S/A., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 08.057.340/0001-60, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Aparelho para coleta de dados com função de controle de acesso e de frequência, baseado em microprocessador</p></td><td><p>SF400; MA300; TF1700; F16; InBio460; InBio260; Inbio160; MultiBio700-VL; SilkBio101TC-VL; FaceDepot-7; FaceDepot-7B</p></td></tr><tr><td><p>Leitor biométrico, baseado em técnica digital</p></td><td><p>FR1200; FR1500; FPModule-7B</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Aparelho para coleta de dados com função de controle de acesso e de frequência, baseado em microprocessador | SF400; MA300; TF1700; F16; InBio460; InBio260; Inbio160; MultiBio700-VL; SilkBio101TC-VL; FaceDepot-7; FaceDepot-7B |
+| Leitor biométrico, baseado em técnica digital | FR1200; FR1500; FPModule-7B |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

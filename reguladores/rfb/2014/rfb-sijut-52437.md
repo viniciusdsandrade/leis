@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52437/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52437/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52437"
-sha256_texto: "4219922fa4b8c1b0a11bfc630507411eac3a5e5ed91e6b0e8783774e68058791"
+sha256_texto: "20f401ea72e609197f917e30ec06ca13ca31949199be50e1ce85d9ab08e34c87"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 118, de 13 de maio de 2014
@@ -25,6 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 141.306 (cento e quarenta e um mil, trezentos e seis) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>26.052</p>    </td>    <td>    <p>2.171</p>    </td>    <td>    <p>Johnnie Walker Double Black</p>    </td>    <td>    <p>Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 12    anos.</p>    </td>   </tr>   <tr>    <td>    <p>726</p>    </td>    <td>    <p>121</p>    </td>    <td>    <p>Buchanan´s </p>    </td>    <td>    <p>Uísque escocês em caixas de 6 garrafas de 1000 ml 40 GL idade 18 anos.</p>    </td>   </tr>   <tr>    <td>    <p>1.812</p>    </td>    <td>    <p>151</p>    </td>    <td>    <p>Uísque Johnnie Walker Swing</p>    </td>    <td>    <p>Uísque escocês em caixas de 12 garrafas de 750 ml 40 GL idade acima de    12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>3.864</p>    </td>    <td>    <p>322</p>    </td>    <td>    <p> Uísque Cardhu</p>    </td>    <td>    <p>Uísque escocês em caixas de 12 garrafas de1000 ml 40 GL idade entre 8    e 12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>4.344</p>    </td>    <td>    <p>181</p>    </td>    <td>    <p>Johnnie Walker Collection</p>    </td>    <td>    <p>Uísque escocês acondicionado     em caixas com 6 cartuchos, contendo 4 garrafas de 200 ml 40 GL idade    acima de 15 anos.</p>    </td>   </tr>   <tr>    <td>    <p>79.608</p>    </td>    <td>    <p>3.317</p>    </td>    <td>    <p>Uísque Johnnie Walker Red Label</p>    </td>    <td>    <p>Uísque escocês em caixas de 24 garrafas de 500 ml 40 GL idade até 8    anos.</p>    </td>   </tr>   <tr>    <td>    <p>6.588</p>    </td>    <td>    <p>1.098</p>    </td>    <td>    <p>Uísque Johnnie Walker Platinum</p>    </td>    <td>    <p>Uísque escocês em caixas de 6 garrafas de 750 ml 40 GL idade acima de    12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>18.312</p>    </td>    <td>    <p>1.526</p>    </td>    <td>    <p>White Horse </p>    </td>    <td>    <p>Uísque Escocês acondicionado em caixas de 12 garrafas de 500 ml 40 GL    idade até 8 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 26.052 | 2.171 | Johnnie Walker Double Black | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. |
+| 726 | 121 | Buchanan´s | Uísque escocês em caixas de 6 garrafas de 1000 ml 40 GL idade 18 anos. |
+| 1.812 | 151 | Uísque Johnnie Walker Swing | Uísque escocês em caixas de 12 garrafas de 750 ml 40 GL idade acima de 12 anos. |
+| 3.864 | 322 | Uísque Cardhu | Uísque escocês em caixas de 12 garrafas de1000 ml 40 GL idade entre 8 e 12 anos. |
+| 4.344 | 181 | Johnnie Walker Collection | Uísque escocês acondicionado em caixas com 6 cartuchos, contendo 4 garrafas de 200 ml 40 GL idade acima de 15 anos. |
+| 79.608 | 3.317 | Uísque Johnnie Walker Red Label | Uísque escocês em caixas de 24 garrafas de 500 ml 40 GL idade até 8 anos. |
+| 6.588 | 1.098 | Uísque Johnnie Walker Platinum | Uísque escocês em caixas de 6 garrafas de 750 ml 40 GL idade acima de 12 anos. |
+| 18.312 | 1.526 | White Horse | Uísque Escocês acondicionado em caixas de 12 garrafas de 500 ml 40 GL idade até 8 anos. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

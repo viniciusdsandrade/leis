@@ -21,7 +21,12 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar as Superintendências do Patrimônio da União do Rio Grande do Norte e de Sergipe a realizarem os procedimentos para alienação onerosa dos bens a seguir discriminados, mediante venda do domínio pleno, precedida de licitação na modalidade concorrência pública, nos termos das Leis nos 8.666, de 21 de junho de 1993, e nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>LOGRADOURO</p></td><td><p>MATRÍCULA</p></td><td><p>CARTÓRIO</p></td><td><p>DESCRIÇÃO</p></td><td><p>METRAGEM</p></td></tr><tr><td><p>1</p></td><td><p>RN</p></td><td><p>Natal</p></td><td><p>Rua Chile, 88, Ribeira - Natal/RN</p></td><td><p>43.017</p></td><td><p>3º Ofício de Notas de Natal/RN</p></td><td><p>Terreno com benfeitorias.</p></td><td><p>Terreno de 293,28 m² Área construída de 332,60 m²</p></td></tr><tr><td><p>2</p></td><td><p>RN</p></td><td><p>Ceará-Mirim</p></td><td><p>Rua Vicente Barbosa, 926 - Ceará-Mirim/RN</p></td><td><p>4.129</p></td><td><p>1º Ofício de Notas de Ceará-Mirim/RN</p></td><td><p>Terreno com benfeitorias</p></td><td><p>Terreno de 459,39 m²</p></td></tr><tr><td><p>3</p></td><td><p>RN</p></td><td><p>Ceará-Mirim</p></td><td><p>Praia de Porto Mirim, s/n</p></td><td><p>27.353</p></td><td><p>1º Ofício de Notas</p></td><td><p>Terreno</p></td><td><p>Terreno de 1.219,63 m²</p></td></tr><tr><td><p>4</p></td><td><p>SE</p></td><td><p>Aracaju</p></td><td><p>Avenida Silvério Leite Fontes (Antiga Avenida OBA), S/N</p></td><td><p>92.897</p></td><td><p>5º Ofício de Registro de Imóveis</p></td><td><p>Gleba Urbana</p></td><td><p>Terreno de 176.081,10 m²</p></td></tr></table>
+| Item | UF | MUNICÍPIO | LOGRADOURO | MATRÍCULA | CARTÓRIO | DESCRIÇÃO | METRAGEM |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | RN | Natal | Rua Chile, 88, Ribeira - Natal/RN | 43.017 | 3º Ofício de Notas de Natal/RN | Terreno com benfeitorias. | Terreno de 293,28 m² Área construída de 332,60 m² |
+| 2 | RN | Ceará-Mirim | Rua Vicente Barbosa, 926 - Ceará-Mirim/RN | 4.129 | 1º Ofício de Notas de Ceará-Mirim/RN | Terreno com benfeitorias | Terreno de 459,39 m² |
+| 3 | RN | Ceará-Mirim | Praia de Porto Mirim, s/n | 27.353 | 1º Ofício de Notas | Terreno | Terreno de 1.219,63 m² |
+| 4 | SE | Aracaju | Avenida Silvério Leite Fontes (Antiga Avenida OBA), S/N | 92.897 | 5º Ofício de Registro de Imóveis | Gleba Urbana | Terreno de 176.081,10 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

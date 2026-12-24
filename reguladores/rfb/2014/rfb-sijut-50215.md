@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50215/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50215/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50215"
-sha256_texto: "421176ad23513dac96d08cdbdab618321733b62047889dd706c1dae6b265585c"
+sha256_texto: "70c07f7d9eabffe3180cd3e5138027a1bae279a45a3cd4848022d9c5f8252da7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 1, de 21 de fevereiro de 2014
@@ -35,4 +35,6 @@ ANEXO ÚNICO
 
 Enquadramento de produto para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>10.609.696/ 0001-01 </p>    </td>    <td>    <p>VOSNOF </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208. 60.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 10.609.696/ 0001-01 | VOSNOF | De 671ml até 1000ml | 2208. 60.00 | L |

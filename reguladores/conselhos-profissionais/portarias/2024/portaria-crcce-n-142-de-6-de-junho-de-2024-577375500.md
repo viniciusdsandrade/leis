@@ -23,11 +23,17 @@ CONSIDERANDO a necessidade de suprir dotações orçamentárias, resolve:
 
 **Art. 1º** - Fica aberto o crédito adicional suplementar no valor de R$ 13.500,00 (treze mil e quinhentos reais) para as seguintes dotações orçamentárias em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC.BENS MÓVEIS, MÁQ. E EQUIP.</p></td>      <td rowspan="1" colspan="1"><p>13.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>13.500,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.02.01.026 | LOC.BENS MÓVEIS, MÁQ. E EQUIP. | 13.500,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 13.500,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação parcial da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td>      <td rowspan="1" colspan="1"><p>MAN. E CONSERV. DOS BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>13.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>13.500,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | ANULAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.02.01.030 | MAN. E CONSERV. DOS BENS IMÓVEIS | 13.500,00 |
+|  | TOTAL ANULAÇÃO | 13.500,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

@@ -29,6 +29,17 @@ Publicado no DOU de 30.12.15, pelo Despacho 247/15.
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</p> </td> <td> <p>33.000.167/0004-54</p> </td> <td> <p>082.119.36-8</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0183-10</p> </td> <td> <p>78.838.418</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0088-62</p> </td> <td> <p>80.170.270</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/1072-59</p> </td> <td> <p>80.616.635</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p> 33.000167/1055-58</p> </td> <td> <p>80.933.460</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p> 33.000.167/0792-98</p> </td> <td> <p>81.327.971</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p>33.000.167/0094-00</p> </td> <td> <p>81.889.414</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p> 33.000.167/0603-50</p> </td> <td> <p>633.030.312.114</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>PETRÓLEO BRASILEIRO S/A - PETROBRÁS</p> </td> <td> <p> 33.000167/0895-01</p> </td> <td> <p>633.123.979.110</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>PETRÓLEO BRASILEIRO S/A – PETROBRÁS</p> </td> <td> <p> 33.000.167/0661-29</p> </td> <td> <p>654.001.349.110</p> </td> </tr></tbody></table>
+|  | NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| 1 | PETRÓLEO BRASILEIRO S/A - PETROBRÁS | 33.000.167/0004-54 | 082.119.36-8 |
+| 2 | PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0183-10 | 78.838.418 |
+| 3 | PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0088-62 | 80.170.270 |
+| 4 | PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/1072-59 | 80.616.635 |
+| 5 | PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000167/1055-58 | 80.933.460 |
+| 6 | PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0792-98 | 81.327.971 |
+| 7 | PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0094-00 | 81.889.414 |
+| 8 | PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0603-50 | 633.030.312.114 |
+| 9 | PETRÓLEO BRASILEIRO S/A - PETROBRÁS | 33.000167/0895-01 | 633.123.979.110 |
+| 10 | PETRÓLEO BRASILEIRO S/A – PETROBRÁS | 33.000.167/0661-29 | 654.001.349.110 |
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 21 de setembro de 2015.

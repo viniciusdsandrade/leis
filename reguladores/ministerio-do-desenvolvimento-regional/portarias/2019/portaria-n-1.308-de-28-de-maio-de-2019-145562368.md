@@ -37,4 +37,6 @@ JEAN CARLOS PEJO
 
 SELEÇÃO DE PROPOSTAS REFROTA17 - PRÓ-TRANSPORTE - SETOR PRIVADO
 
-<table><tr></tr><tr><td><p>PROPONENTE</p></td><td><p>OBJETO</p></td><td><p>AGENTE FINANCEIRO</p></td><td><p>VALOR DE FINANCIAMENTO R$</p></td><td><p>MUNICÍPIOS BENEFICIADOS</p></td><td><p>Processo SEI</p></td></tr><tr><td><p>Empresa de Transporte Coletivo VIAMÃO Ltda.</p></td><td><p>Aquisição de 03 ônibus</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>914.868,00</p></td><td><p>Viamão e Porto Alegre - RS</p></td><td><p>59000.005333/2019-96</p></td></tr></table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIOS BENEFICIADOS | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Empresa de Transporte Coletivo VIAMÃO Ltda. | Aquisição de 03 ônibus | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | 914.868,00 | Viamão e Porto Alegre - RS | 59000.005333/2019-96 |

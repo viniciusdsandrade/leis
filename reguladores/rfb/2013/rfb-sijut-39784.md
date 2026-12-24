@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39784/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39784/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39784"
-sha256_texto: "5076bdf6f3a66f5589b1ba73d7300c64afa584e4c4164a855c2e5c11645525f6"
+sha256_texto: "6aee152f5a55ecdd38251b91618ec8282345b88ca0b71ff3de3ebf6a902ec0d4"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/STM nº 6, de 27 de fevereiro de 2013
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM SANTA MARIA/RS, tendo em vista a com
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, a pedido, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme registrado nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DATA DE EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>00.942.779/0001-64 </p>    </td>    <td>    <p>GREVINEL TRANSPORTES LTDA    -ME </p>    </td>    <td>    <p>11060.450074/2001-94 </p>    </td>    <td>    <p>27/02/2013 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 00.942.779/0001-64 | GREVINEL TRANSPORTES LTDA -ME | 11060.450074/2001-94 | 27/02/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

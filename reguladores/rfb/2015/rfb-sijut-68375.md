@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68375/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68375/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68375"
-sha256_texto: "7bd2412209f8720dd3a7bb0d19649416eafd6589d8979b42d2c68a066e50cbd4"
+sha256_texto: "67159a5ca0e6a8bb2fbf7fb76aed06ab11202067237c0008af016c3e3a7fa929"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 140, de 6 de outubro de 2015
@@ -25,6 +25,12 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 1\. Autorizar o fornecimento de 101.772 (cento e um mil, setecentos e setenta e dois) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BALLANTINES  			FINEST</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos</p>  		</td>  		<td>  			<p>75.360</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BALLANTINES  			12 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 700 ml, 40 GL, idade 12 anos</p>  		</td>  		<td>  			<p>9.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CHIVAS  			REGAL 12 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos</p>  		</td>  		<td>  			<p>17.280</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GLENLIVET  			18 YEARS</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 750 ml, 40 GL, idade 18 anos</p>  		</td>  		<td>  			<p>12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BEEFEATER</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 750 ml, 45 GL</p>  		</td>  		<td>  			<p>120</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| BALLANTINES FINEST | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos | 75.360 |
+| BALLANTINES 12 YEARS | Caixas de 12 garrafas de 700 ml, 40 GL, idade 12 anos | 9.000 |
+| CHIVAS REGAL 12 YEARS | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos | 17.280 |
+| GLENLIVET 18 YEARS | Caixas de 6 garrafas de 750 ml, 40 GL, idade 18 anos | 12 |
+| BEEFEATER | Caixas de 12 garrafas de 750 ml, 45 GL | 120 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

@@ -23,7 +23,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BLUMENAU - SC, usando da competência
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II da Lei nº 9.964, de 10 de abril de 2000, combinado com o art. 15, inciso II do Decreto nº 3.431, de 24 de abril de 2000 e art. 2, inciso II da Resolução CG/REFIS nº 09, de 12 de janeiro de 2001 - inadimplência por três meses consecutivos ou seis alternados, com efeitos a partir de 01 de julho de 2019, as pessoas jurídicas relacionadas no quadro abaixo, conforme despachos decisórios exarados nos processos administrativos a seguir indicados:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CONTRIBUINTE</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>43.109.784/0001-01</p></td><td><p>GLOPRESS INDUSTRIAL EIRELI</p></td><td><p>13971.723193/2019-53</p></td></tr><tr><td><p>78.868.304/0001-62</p></td><td><p>JOÃO SZOLOMICKI</p></td><td><p>13971.723196/2019-97</p></td></tr><tr><td><p>80.407.760/0001-57</p></td><td><p>CASA DA CARNE ALS LTDA</p></td><td><p>13971.723195/2019-42</p></td></tr><tr><td><p>82.724.071/0001-00</p></td><td><p>METALURGICA BOMASI LTDA</p></td><td><p>13971.723192/2019-17</p></td></tr><tr><td><p>85.266.633/0001-07</p></td><td><p>GRAFILINE IND. COM. E REPRES. LTDA</p></td><td><p>13971.723194/2019-06</p></td></tr></table>
+| CNPJ | CONTRIBUINTE | PROCESSO |
+| --- | --- | --- |
+| 43.109.784/0001-01 | GLOPRESS INDUSTRIAL EIRELI | 13971.723193/2019-53 |
+| 78.868.304/0001-62 | JOÃO SZOLOMICKI | 13971.723196/2019-97 |
+| 80.407.760/0001-57 | CASA DA CARNE ALS LTDA | 13971.723195/2019-42 |
+| 82.724.071/0001-00 | METALURGICA BOMASI LTDA | 13971.723192/2019-17 |
+| 85.266.633/0001-07 | GRAFILINE IND. COM. E REPRES. LTDA | 13971.723194/2019-06 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

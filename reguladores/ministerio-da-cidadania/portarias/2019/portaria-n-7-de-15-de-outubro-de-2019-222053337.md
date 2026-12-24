@@ -29,7 +29,9 @@ Leia-se: Incluir na lista das pessoas físicas habilitadas o seguinte candidato.
 
 I - PESSOA FÍSICA (MESTRES E MESTRAS) HABILITADA:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Candidato(a)</p></td><td><p>CPF</p></td><td><p>Cidade</p></td><td><p>UF</p></td><td><p>Região</p></td><td><p>Situação</p></td></tr><tr><td><p>1</p></td><td><p>José Carlos Teixeira de Souza</p></td><td><p>277.807.538-09</p></td><td><p>São Sebastião</p></td><td><p>SP</p></td><td><p>Sudeste</p></td><td><p>Habilitado</p></td></tr></table>
+| Nº | Candidato(a) | CPF | Cidade | UF | Região | Situação |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | José Carlos Teixeira de Souza | 277.807.538-09 | São Sebastião | SP | Sudeste | Habilitado |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de sua publicação.
 

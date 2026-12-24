@@ -31,4 +31,6 @@ LUIZ FERNANDO TEIXEIRA NUNES
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Atividade</p></td><td><p>Meta</p></td><td><p>Resultado</p></td></tr><tr><td><p>Análise e julgamento de processos administrativos fiscais</p></td><td><p>1,15</p></td><td><p>1,41</p></td></tr></table>
+| Atividade | Meta | Resultado |
+| --- | --- | --- |
+| Análise e julgamento de processos administrativos fiscais | 1,15 | 1,41 |

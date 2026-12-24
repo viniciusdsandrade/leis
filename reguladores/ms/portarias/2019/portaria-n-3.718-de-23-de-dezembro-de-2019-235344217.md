@@ -39,4 +39,69 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>AL</p></td><td><p>270840</p></td><td><p>São José da Tapera</p></td></tr><tr><td><p>AL</p></td><td><p>270870</p></td><td><p>São Miguel dos Milagres</p></td></tr><tr><td><p>AM</p></td><td><p>130270</p></td><td><p>Manicoré</p></td></tr><tr><td><p>BA</p></td><td><p>290687</p></td><td><p>Capim Grosso</p></td></tr><tr><td><p>BA</p></td><td><p>290750</p></td><td><p>Catu</p></td></tr><tr><td><p>BA</p></td><td><p>291060</p></td><td><p>Esplanada</p></td></tr><tr><td><p>BA</p></td><td><p>291470</p></td><td><p>Itaberaba</p></td></tr><tr><td><p>BA</p></td><td><p>291810</p></td><td><p>Jeremoabo</p></td></tr><tr><td><p>BA</p></td><td><p>292370</p></td><td><p>Paratinga</p></td></tr><tr><td><p>BA</p></td><td><p>292640</p></td><td><p>Riacho de Santana</p></td></tr><tr><td><p>BA</p></td><td><p>292700</p></td><td><p>Rio Real</p></td></tr><tr><td><p>BA</p></td><td><p>292950</p></td><td><p>São Sebastião do Passé</p></td></tr><tr><td><p>CE</p></td><td><p>231025</p></td><td><p>Paraipaba</p></td></tr><tr><td><p>ES</p></td><td><p>320190</p></td><td><p>Domingos Martins</p></td></tr><tr><td><p>GO</p></td><td><p>520465</p></td><td><p>Campinaçu</p></td></tr><tr><td><p>GO</p></td><td><p>521460</p></td><td><p>Niquelândia</p></td></tr><tr><td><p>GO</p></td><td><p>521523</p></td><td><p>Novo Gama</p></td></tr><tr><td><p>MA</p></td><td><p>210945</p></td><td><p>Raposa</p></td></tr><tr><td><p>MA</p></td><td><p>211070</p></td><td><p>São Domingos do Maranhão</p></td></tr><tr><td><p>MA</p></td><td><p>211230</p></td><td><p>Tuntum</p></td></tr><tr><td><p>MG</p></td><td><p>310730</p></td><td><p>Bocaiúva</p></td></tr><tr><td><p>MG</p></td><td><p>310900</p></td><td><p>Brumadinho</p></td></tr><tr><td><p>MG</p></td><td><p>312430</p></td><td><p>Espinosa</p></td></tr><tr><td><p>MG</p></td><td><p>312510</p></td><td><p>Extrema</p></td></tr><tr><td><p>MG</p></td><td><p>314310</p></td><td><p>Monte Carmelo</p></td></tr><tr><td><p>MG</p></td><td><p>316930</p></td><td><p>Três Corações</p></td></tr><tr><td><p>MS</p></td><td><p>500570</p></td><td><p>Naviraí</p></td></tr><tr><td><p>MS</p></td><td><p>500720</p></td><td><p>Rio Brilhante</p></td></tr><tr><td><p>MS</p></td><td><p>500790</p></td><td><p>Sidrolândia</p></td></tr><tr><td><p>MT</p></td><td><p>510380</p></td><td><p>Figueirópolis D'Oeste</p></td></tr><tr><td><p>MT</p></td><td><p>510622</p></td><td><p>Nova Mutum</p></td></tr><tr><td><p>PA</p></td><td><p>150050</p></td><td><p>Almeirim</p></td></tr><tr><td><p>PA</p></td><td><p>150120</p></td><td><p>Baião</p></td></tr><tr><td><p>PA</p></td><td><p>150275</p></td><td><p>Concórdia do Pará</p></td></tr><tr><td><p>PA</p></td><td><p>150309</p></td><td><p>Goianésia do Pará</p></td></tr><tr><td><p>PA</p></td><td><p>150460</p></td><td><p>Mocajuba</p></td></tr><tr><td><p>PA</p></td><td><p>150618</p></td><td><p>Rondon do Pará</p></td></tr><tr><td><p>PB</p></td><td><p>250970</p></td><td><p>Monteiro</p></td></tr><tr><td><p>PB</p></td><td><p>251370</p></td><td><p>Santa Rita</p></td></tr><tr><td><p>PE</p></td><td><p>260040</p></td><td><p>Água Preta</p></td></tr><tr><td><p>PE</p></td><td><p>260120</p></td><td><p>Arcoverde</p></td></tr><tr><td><p>PE</p></td><td><p>260170</p></td><td><p>Belo Jardim</p></td></tr><tr><td><p>PE</p></td><td><p>260210</p></td><td><p>Bom Conselho</p></td></tr><tr><td><p>PE</p></td><td><p>260300</p></td><td><p>Cabrobó</p></td></tr><tr><td><p>PE</p></td><td><p>260880</p></td><td><p>Lajedo</p></td></tr><tr><td><p>PE</p></td><td><p>261410</p></td><td><p>Sertânia</p></td></tr><tr><td><p>PI</p></td><td><p>220196</p></td><td><p>Brasileira</p></td></tr><tr><td><p>PI</p></td><td><p>220620</p></td><td><p>Miguel Alves</p></td></tr><tr><td><p>PI</p></td><td><p>220660</p></td><td><p>Monte Alegre do Piauí</p></td></tr><tr><td><p>PI</p></td><td><p>221120</p></td><td><p>Uruçuí</p></td></tr><tr><td><p>RJ</p></td><td><p>330380</p></td><td><p>Paraty</p></td></tr><tr><td><p>RN</p></td><td><p>240580</p></td><td><p>João Câmara</p></td></tr><tr><td><p>RN</p></td><td><p>240720</p></td><td><p>Macau</p></td></tr><tr><td><p>RS</p></td><td><p>430420</p></td><td><p>Candelária</p></td></tr><tr><td><p>RS</p></td><td><p>430640</p></td><td><p>Dois Irmãos</p></td></tr><tr><td><p>SC</p></td><td><p>420930</p></td><td><p>Lages</p></td></tr><tr><td><p>SP</p></td><td><p>350290</p></td><td><p>Araçoiaba da Serra</p></td></tr><tr><td><p>SP</p></td><td><p>350450</p></td><td><p>Avaré</p></td></tr><tr><td><p>SP</p></td><td><p>350920</p></td><td><p>Cajamar</p></td></tr><tr><td><p>SP</p></td><td><p>353550</p></td><td><p>Paraguaçu Paulista</p></td></tr><tr><td><p>SP</p></td><td><p>353730</p></td><td><p>Penápolis</p></td></tr><tr><td><p>SP</p></td><td><p>354130</p></td><td><p>Presidente Epitácio</p></td></tr><tr><td><p>SP</p></td><td><p>354150</p></td><td><p>Presidente Venceslau</p></td></tr><tr><td><p>TO</p></td><td><p>171670</p></td><td><p>Colméia</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| AL | 270840 | São José da Tapera |
+| AL | 270870 | São Miguel dos Milagres |
+| AM | 130270 | Manicoré |
+| BA | 290687 | Capim Grosso |
+| BA | 290750 | Catu |
+| BA | 291060 | Esplanada |
+| BA | 291470 | Itaberaba |
+| BA | 291810 | Jeremoabo |
+| BA | 292370 | Paratinga |
+| BA | 292640 | Riacho de Santana |
+| BA | 292700 | Rio Real |
+| BA | 292950 | São Sebastião do Passé |
+| CE | 231025 | Paraipaba |
+| ES | 320190 | Domingos Martins |
+| GO | 520465 | Campinaçu |
+| GO | 521460 | Niquelândia |
+| GO | 521523 | Novo Gama |
+| MA | 210945 | Raposa |
+| MA | 211070 | São Domingos do Maranhão |
+| MA | 211230 | Tuntum |
+| MG | 310730 | Bocaiúva |
+| MG | 310900 | Brumadinho |
+| MG | 312430 | Espinosa |
+| MG | 312510 | Extrema |
+| MG | 314310 | Monte Carmelo |
+| MG | 316930 | Três Corações |
+| MS | 500570 | Naviraí |
+| MS | 500720 | Rio Brilhante |
+| MS | 500790 | Sidrolândia |
+| MT | 510380 | Figueirópolis D'Oeste |
+| MT | 510622 | Nova Mutum |
+| PA | 150050 | Almeirim |
+| PA | 150120 | Baião |
+| PA | 150275 | Concórdia do Pará |
+| PA | 150309 | Goianésia do Pará |
+| PA | 150460 | Mocajuba |
+| PA | 150618 | Rondon do Pará |
+| PB | 250970 | Monteiro |
+| PB | 251370 | Santa Rita |
+| PE | 260040 | Água Preta |
+| PE | 260120 | Arcoverde |
+| PE | 260170 | Belo Jardim |
+| PE | 260210 | Bom Conselho |
+| PE | 260300 | Cabrobó |
+| PE | 260880 | Lajedo |
+| PE | 261410 | Sertânia |
+| PI | 220196 | Brasileira |
+| PI | 220620 | Miguel Alves |
+| PI | 220660 | Monte Alegre do Piauí |
+| PI | 221120 | Uruçuí |
+| RJ | 330380 | Paraty |
+| RN | 240580 | João Câmara |
+| RN | 240720 | Macau |
+| RS | 430420 | Candelária |
+| RS | 430640 | Dois Irmãos |
+| SC | 420930 | Lages |
+| SP | 350290 | Araçoiaba da Serra |
+| SP | 350450 | Avaré |
+| SP | 350920 | Cajamar |
+| SP | 353550 | Paraguaçu Paulista |
+| SP | 353730 | Penápolis |
+| SP | 354130 | Presidente Epitácio |
+| SP | 354150 | Presidente Venceslau |
+| TO | 171670 | Colméia |

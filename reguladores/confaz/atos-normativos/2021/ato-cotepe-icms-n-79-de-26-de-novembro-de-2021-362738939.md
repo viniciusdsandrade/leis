@@ -27,7 +27,11 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Fazenda do Estado de
 
 **Art. 1º** O item 59 fica incluído no Anexo Único do Ato COTEPE/ICMS nº 67, de 03 de dezembro de 2019, no campo referente ao Estado de Santa Catarina, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>59.</p></td>      <td rowspan="1" colspan="1"><p>CRISTAUS REPRESENTACOES COMERCIAIS EIRELI</p><p>CNPJ: 07.310.672/0001-42</p><p>IE: 254954774</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SANTA CATARINA</td></tr>
+<tr><td>59.</td><td>CRISTAUS REPRESENTACOES COMERCIAIS EIRELI<br>CNPJ: 07.310.672/0001-42<br>IE: 254954774</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

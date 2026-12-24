@@ -63,4 +63,7 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>MARACAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000219087201800</p></td><td><p>27390007</p></td><td><p>540.040,00</p></td><td><p>540.040,00</p></td><td><p>10122201545250029</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>540.040,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | MARACAS | FUNDO MUNICIPAL DE SAUDE | 36000219087201800 | 27390007 | 540.040,00 | 540.040,00 | 10122201545250029 |
+| TOTAL | 1 PROPOSTAS |  | 540.040,00 |  |  |  |  |

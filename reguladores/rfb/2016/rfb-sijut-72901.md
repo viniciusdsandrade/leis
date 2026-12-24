@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72901/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72901/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72901"
-sha256_texto: "80f8afab5f2612bf893c58597532fd159aa3fc481056cc16a039d70109edc1ff"
+sha256_texto: "1fa3ee24e0f2d134785d7198358bd6247a68ad198130730728baa00e1b363e7a"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 21, de 7 de abril de 2016
@@ -27,7 +27,12 @@ Art. 1~~º~~ A inclusão no Registro de Ajudantes de Despachante Aduaneiro das s
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bruno  			Henrique Souza Silva</p>  		</td>  		<td>  			<p>419.818.108-03</p>  		</td>  		<td>  			<p>13895.720054/2016-85</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Deborah  			Christina Lopes</p>  		</td>  		<td>  			<p>310.631.728-02</p>  		</td>  		<td>  			<p>13895.720053/2016-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Klaus  			Ebner</p>  		</td>  		<td>  			<p>159.623.888-79</p>  		</td>  		<td>  			<p>13895.720085/2016-36</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Rafael  			de Souza Martins</p>  		</td>  		<td>  			<p>312.443.528-10</p>  		</td>  		<td>  			<p>10314.720217/2016-25</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| Bruno Henrique Souza Silva | 419.818.108-03 | 13895.720054/2016-85 |
+| Deborah Christina Lopes | 310.631.728-02 | 13895.720053/2016-31 |
+| Klaus Ebner | 159.623.888-79 | 13895.720085/2016-36 |
+| Rafael de Souza Martins | 312.443.528-10 | 10314.720217/2016-25 |
 
 Art. 2~~º~~ Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

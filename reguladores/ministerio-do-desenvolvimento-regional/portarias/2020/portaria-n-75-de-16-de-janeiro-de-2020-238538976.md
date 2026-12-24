@@ -23,7 +23,33 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL - SUBSTITUTA, no uso da comp
 
 **Art. 1º** Reconhecer, em decorrência de SECA, COBRADE: 1.4.1.2.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>1</p></td><td><p>Acauã</p></td></tr><tr><td><p>2</p></td><td><p>Alagoinha do Piauí</p></td></tr><tr><td><p>3</p></td><td><p>Alegrete do Piauí</p></td></tr><tr><td><p>4</p></td><td><p>Belém do Piauí</p></td></tr><tr><td><p>5</p></td><td><p>Betânia do Piauí</p></td></tr><tr><td><p>6</p></td><td><p>Bonfim do Piauí</p></td></tr><tr><td><p>7</p></td><td><p>Caldeirão Grande do Piauí</p></td></tr><tr><td><p>8</p></td><td><p>Campo Alegre do Fidalgo</p></td></tr><tr><td><p>9</p></td><td><p>Capitão Gervásio Oliveira</p></td></tr><tr><td><p>10</p></td><td><p>Conceição do Canindé</p></td></tr><tr><td><p>11</p></td><td><p>Fartura do Piauí</p></td></tr><tr><td><p>12</p></td><td><p>Francisco Macedo</p></td></tr><tr><td><p>13</p></td><td><p>Francisco Santos</p></td></tr><tr><td><p>14</p></td><td><p>Fronteiras</p></td></tr><tr><td><p>15</p></td><td><p>Lagoa do Barro do Piauí</p></td></tr><tr><td><p>16</p></td><td><p>Massapê do Piauí</p></td></tr><tr><td><p>17</p></td><td><p>Monsenhor Hipólito</p></td></tr><tr><td><p>18</p></td><td><p>Morro Cabeça no Tempo</p></td></tr><tr><td><p>19</p></td><td><p>Padre Marcos</p></td></tr><tr><td><p>20</p></td><td><p>Queimada Nova</p></td></tr><tr><td><p>21</p></td><td><p>São Braz do Piauí</p></td></tr><tr><td><p>22</p></td><td><p>São Julião</p></td></tr><tr><td><p>23</p></td><td><p>São Lourenço do Piauí</p></td></tr><tr><td><p>24</p></td><td><p>São Raimundo Nonato</p></td></tr><tr><td><p>25</p></td><td><p>Várzea Branca</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 1 | Acauã |
+| 2 | Alagoinha do Piauí |
+| 3 | Alegrete do Piauí |
+| 4 | Belém do Piauí |
+| 5 | Betânia do Piauí |
+| 6 | Bonfim do Piauí |
+| 7 | Caldeirão Grande do Piauí |
+| 8 | Campo Alegre do Fidalgo |
+| 9 | Capitão Gervásio Oliveira |
+| 10 | Conceição do Canindé |
+| 11 | Fartura do Piauí |
+| 12 | Francisco Macedo |
+| 13 | Francisco Santos |
+| 14 | Fronteiras |
+| 15 | Lagoa do Barro do Piauí |
+| 16 | Massapê do Piauí |
+| 17 | Monsenhor Hipólito |
+| 18 | Morro Cabeça no Tempo |
+| 19 | Padre Marcos |
+| 20 | Queimada Nova |
+| 21 | São Braz do Piauí |
+| 22 | São Julião |
+| 23 | São Lourenço do Piauí |
+| 24 | São Raimundo Nonato |
+| 25 | Várzea Branca |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

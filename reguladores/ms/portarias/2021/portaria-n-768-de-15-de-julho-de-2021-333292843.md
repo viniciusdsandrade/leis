@@ -27,7 +27,9 @@ Considerando a avaliação técnica da Coordenação-Geral do Componente Especia
 
 **Art. 1º** Fica incluído, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, para o medicamento pertencente ao Componente Especializado da Assistência Farmacêutica (CEAF), o atributo referente a CID-10 a seguir especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO/NOME</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.01.009-5 - SULFASSALAZINA 500 MG (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"><p>INCLUIR CID-10: M02.1, M03.2, M03.6</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO/NOME | ALTERAÇÃO |
+| --- | --- |
+| 06.04.01.009-5 - SULFASSALAZINA 500 MG (POR COMPRIMIDO) | INCLUIR CID-10: M02.1, M03.2, M03.6 |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde - CGSI/DRAC/SAES/MS, a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (SIGTAP) e o Repositório de Terminologias em Saúde (RTS), com vistas a implantar as alterações definidas nesta Portaria.
 

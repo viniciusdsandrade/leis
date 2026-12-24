@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143864
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143864/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143864"
-sha256_texto: "f3cf25341c7c4f5a31f489c2bc2aff2f2616d755461e04b210b4771ccec210b9"
+sha256_texto: "a4eb10a5b06342d530ef6259b8ecea491588377843c45afa5ef3532ebb96f061"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 111, de 15 de junho de 1990
@@ -25,7 +25,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 12 a 18 de junho de 1990, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>12.06.90</p>    </td>    <td>    <p>44,7076</p>    </td>   </tr>   <tr>    <td>    <p>13.06.90</p>    </td>    <td>    <p>44,8517</p>    </td>   </tr>   <tr>    <td>    <p>14.06.90</p>    </td>    <td>    <p>44,9964</p>    </td>   </tr>   <tr>    <td>    <p>15.06.90</p>    </td>    <td>    <p>44,9964</p>    </td>   </tr>   <tr>    <td>    <p>16.06.90</p>    </td>    <td>    <p>45,1800</p>    </td>   </tr>   <tr>    <td>    <p>17.06.90</p>    </td>    <td>    <p>45,1800</p>    </td>   </tr>   <tr>    <td>    <p>18.06.90</p>    </td>    <td>    <p>45,1800</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 12.06.90 | 44,7076 |
+| 13.06.90 | 44,8517 |
+| 14.06.90 | 44,9964 |
+| 15.06.90 | 44,9964 |
+| 16.06.90 | 45,1800 |
+| 17.06.90 | 45,1800 |
+| 18.06.90 | 45,1800 |
 
 SANDRO MARTINS SILVA
 

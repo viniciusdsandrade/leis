@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46305/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46305/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46305"
-sha256_texto: "9ac2ab09cc86e2092d74e4ab43cc91d4e490fafc892662d416be46815edaab84"
+sha256_texto: "d3e3deb4ea2c3d27e090bc15f0f722bf5ee4c64ae92fc10336e3e0d7173d856d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 237, de 13 de setembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>LIVRARIA ESQUEMATECA AURORA LTDA.</p>    </td>    <td>    <p>49.381.569/0001-33</p>    </td>    <td>    <p>19515.006287/2009-56</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| LIVRARIA ESQUEMATECA AURORA LTDA. | 49.381.569/0001-33 | 19515.006287/2009-56 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 44, de 22 de julho de 2013, publicado no DOU nº 141, de 24 de julho de 2013, pág. 118, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

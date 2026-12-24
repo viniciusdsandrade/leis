@@ -25,7 +25,17 @@ O GERENTE DE REGULAÇÃO ECONÔMICA, no uso da atribuição que lhe confere o ar
 
 Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor sobre o peso bruto verificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 1,4104</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações:</p><p>1. Cobrança mínima: R$ 94,10 (noventa e quatro reais e dez centavos);</p><p>2. Esta tabela aplica-se à carga com permanência máxima de 24 (vinte e quatro) horas no TECA;</p><p>3. Excedido o prazo de 24 (vinte e quatro) horas após a entrada da carga no TECA, deverão ser aplicadas as tarifas de armazenagem e capatazia vigentes no aeroporto.</p></td>     </tr>    </tbody>   </table>
+Valor sobre o peso bruto verificado
+
+R$ 1,4104
+
+Observações:
+
+1. Cobrança mínima: R$ 94,10 (noventa e quatro reais e dez centavos);
+
+2. Esta tabela aplica-se à carga com permanência máxima de 24 (vinte e quatro) horas no TECA;
+
+3. Excedido o prazo de 24 (vinte e quatro) horas após a entrada da carga no TECA, deverão ser aplicadas as tarifas de armazenagem e capatazia vigentes no aeroporto.
 
 **Art. 2º** O novo Teto Tarifário passa a vigorar em 1º de janeiro de 2025.
 
@@ -95,4 +105,7 @@ Neste sentido, todos os dados são armazenados com 4 casas decimais (até o cent
 
 A tabela adiante indica a quantidade de casas decimais da publicação e os percentuais de reajustes aplicados de acordo com as cláusulas 6.4 e 6.5 do Contrato.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de casas decimais publicadas e respectiva atualização aplicada</p></td>      <td rowspan="1" colspan="1"><p>Decimais</p></td>      <td rowspan="1" colspan="1"><p>Atualização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Teto Tarifário - Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobrança mínima - Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>4,8730%</p></td>     </tr>    </tbody>   </table>
+| Quantidade de casas decimais publicadas e respectiva atualização aplicada | Decimais | Atualização |
+| --- | --- | --- |
+| Teto Tarifário - Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito | 4 | 4,8730% |
+| Cobrança mínima - Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito | 2 | 4,8730% |

@@ -33,8 +33,38 @@ GABRIEL FARIA OLIVEIRA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 29000 - Defensoria Pública da União</p></td></tr><tr><td><p>UNIDADE: 29101 - Defensoria Pública da União</p></td><td><p></p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0030</p></td><td><p>Programa de Gestão e Manutenção da Defensoria Pública da União</p></td><td><p>8.313.236</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividades</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>03 122</p></td><td><p>0030 20TP</p></td><td><p>Ativos Civis da União</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>7.313.236</p></td></tr><tr><td><p>03 122</p></td><td><p>0030 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>7.313.236</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>7.313.236</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Operações Especiais</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>09 272</p></td><td><p>0030 0181</p></td><td><p>Aposentadorias e Pensões Civis da União</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>1.000.000</p></td></tr><tr><td><p>09 272</p></td><td><p>0030 0181 0001</p></td><td><p>Aposentadorias e Pensões Civis da União - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>1.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>S</p></td><td><p>1</p></td><td><p>1</p></td><td><p>91</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>7.313.236</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>1.000.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>8.313.236</p><p></p></td></tr></table>
+| ÓRGÃO: 29000 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 29101 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0030 | Programa de Gestão e Manutenção da Defensoria Pública da União | 8.313.236 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 03 122 | 0030 20TP | Ativos Civis da União |  |  |  |  |  |  | 7.313.236 |
+| 03 122 | 0030 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 7.313.236 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 7.313.236 |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 272 | 0030 0181 | Aposentadorias e Pensões Civis da União |  |  |  |  |  |  | 1.000.000 |
+| 09 272 | 0030 0181 0001 | Aposentadorias e Pensões Civis da União - Nacional |  |  |  |  |  |  | 1.000.000 |
+|  |  |  | S | 1 | 1 | 91 | 0 | 100 | 1.000.000 |
+| TOTAL - FISCAL | 7.313.236 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 1.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 8.313.236 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p></p></td><td><p></p></td></tr><tr><td><p>ÓRGÃO: 29000 - Defensoria Pública da União</p></td></tr><tr><td><p>UNIDADE: 29101 - Defensoria Pública da União</p></td><td><p></p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0999</p></td><td><p>Reserva de Contingência</p></td><td><p>8.313.236</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Operações Especiais</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>99 999</p></td><td><p>0999 0Z01</p></td><td><p>Reserva de Contingência Fiscal - Primária</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>8.313.236</p></td></tr><tr><td><p>99 999</p></td><td><p>0999 0Z01 0001</p></td><td><p>Reserva de Contingência Fiscal - Primária - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>8.313.236</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>8.313.236</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>8.313.236</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>8.313.236</p></td></tr><tr><td></td><td></td></tr></table>
+| ÓRGÃO: 29000 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 29101 - Defensoria Pública da União |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0999 | Reserva de Contingência | 8.313.236 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 99 999 | 0999 0Z01 | Reserva de Contingência Fiscal - Primária |  |  |  |  |  |  | 8.313.236 |
+| 99 999 | 0999 0Z01 0001 | Reserva de Contingência Fiscal - Primária - Nacional |  |  |  |  |  |  | 8.313.236 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 8.313.236 |
+| TOTAL - FISCAL | 8.313.236 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 8.313.236 |  |  |  |  |  |  |  |  |

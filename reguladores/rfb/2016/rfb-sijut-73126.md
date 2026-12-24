@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73126/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73126/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73126"
-sha256_texto: "767c4ce8f503cea1137afd4a972a12256840dae4889d2b4029ffb220d1245db0"
+sha256_texto: "fff9724428e23ef1e2b4fd04529854b243f683540e5de3bce434e38a950de7bf"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 50, de 19 de abril de 2016
@@ -27,6 +27,14 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			  			Marca  			Comercial  		</td>  		<td>  			  			Características  			do Produto  		</td>  		<td>  			<p>Quantidade  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			  			JW  			RED LABEL   		</td>  		<td>  			  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos  		</td>  		<td>  			<p>322.728</p>  		</td>  	</tr>  	<tr>  		<td>  			  			WHITE  			HORSE  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos  		</td>  		<td>  			<p>  			361.224</p>  		</td>  	</tr>  	<tr>  		<td>  			  			JW  			BLACK LABEL  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade acima de 12 anos  		</td>  		<td>  			<p>  			109.752</p>  		</td>  	</tr>  	<tr>  		<td>  			  			JW  			GOLD RESERVE  		</td>  		<td>  			  			Caixas  			de 6 garrafas de 750 ml, 40 GL, idade acima 12 anos  		</td>  		<td>  			<p>  			14.112</p>  		</td>  	</tr>  	<tr>  		<td>  			  			JW  			RED LABEL  		</td>  		<td>  			  			Caixas  			de 6 garrafas de 1.500 ml, 40 GL, idade até 8 anos  		</td>  		<td>  			<p>6.564</p>  		</td>  	</tr>  	<tr>  		<td>  			  			BUCHANAN’S  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 12 anos  		</td>  		<td>  			<p>  			15.204</p>  		</td>  	</tr>  	<tr>  		<td>  			  			GRAND  			OLD PARR  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos  		</td>  		<td>  			<p>255.876</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| JW RED LABEL | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 322.728 |
+| WHITE HORSE | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 361.224 |
+| JW BLACK LABEL | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade acima de 12 anos | 109.752 |
+| JW GOLD RESERVE | Caixas de 6 garrafas de 750 ml, 40 GL, idade acima 12 anos | 14.112 |
+| JW RED LABEL | Caixas de 6 garrafas de 1.500 ml, 40 GL, idade até 8 anos | 6.564 |
+| BUCHANAN’S | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 12 anos | 15.204 |
+| GRAND OLD PARR | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 255.876 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

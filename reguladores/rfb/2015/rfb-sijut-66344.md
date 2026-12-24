@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66344/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66344/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66344"
-sha256_texto: "51f611c97c7d0fbafbb6254c5aadbf8886c9e91d5e2fdf05c528d59c6fab4da7"
+sha256_texto: "11d3cac0b6979aac788d7c416d4f9592cb895b9323e8d80ddebd2418dc6a707b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 10, de 14 de julho de 2015
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 **Art. 1º** Incluído no Registro de Despachantes Aduaneiros, com automática exclusão do Registro de Ajudante de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARTUR  			COELHO NETO</p>  		</td>  		<td>  			<p>064.833.529-13</p>  		</td>  		<td>  			<p>10909.005863/2007-88</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MAYCKON  			LUIZ KOLLERT</p>  		</td>  		<td>  			<p>042.100.849-05</p>  		</td>  		<td>  			<p>10909.002434/2006-78</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ARTUR COELHO NETO | 064.833.529-13 | 10909.005863/2007-88 |
+| MAYCKON LUIZ KOLLERT | 042.100.849-05 | 10909.002434/2006-78 |
 
 **Art. 2º** O Despachante Aduaneiro retromencionado, também deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins da sua efetivação no Registro Informatizado de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16, de 08/06/2012, publicado no DOU de 11/06/2012.
 

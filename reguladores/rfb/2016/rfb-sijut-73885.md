@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73885/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73885/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73885"
-sha256_texto: "589e678bbd2d2561664fb62326403cc7f1f2d762675ccef1e14f4bc487c59f59"
+sha256_texto: "0d5e1fa53a86b71dce6f29491e812720a7832ccc11dbb58c05509fa4fb619ab5"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 70, de 11 de maio de 2016
@@ -45,4 +45,8 @@ Relação dos CNPJ das pessoas jurídicas excluídas
 
 A
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>01012068000153</p>  		</td>  		<td>  			<p>GRANDE  			ESTILO QUADROS LTDA - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02791295000197</p>  		</td>  		<td>  			<p>DISTRIBUIDORA  			PONTO A PONTO 2001 LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>30521041000194</p>  		</td>  		<td>  			<p>TRIMASTER  			PRODUTOS AGROPECUARIOS LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>39132428000123</p>  		</td>  		<td>  			<p>MERCADO  			JADER EIRELI - EPP</p>  		</td>  	</tr>  </table>
+| 01012068000153 | GRANDE ESTILO QUADROS LTDA - EPP |
+| --- | --- |
+| 02791295000197 | DISTRIBUIDORA PONTO A PONTO 2001 LTDA - ME |
+| 30521041000194 | TRIMASTER PRODUTOS AGROPECUARIOS LTDA - ME |
+| 39132428000123 | MERCADO JADER EIRELI - EPP |

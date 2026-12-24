@@ -29,7 +29,14 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda e Planejamento do
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>SP</p> </td> <td> <p>29.764.518/0004-26</p> </td> <td> <p>138.639.792.110</p> </td> <td> <p>BLUE MARINE TELECOM S.A.</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>SP</p> </td> <td> <p>11.149.881/0001-23</p> </td> <td> <p>133.521.739.117</p> </td> <td> <p>ALLEIMA DO BRASIL INDÚSTRIA E COMÉRCIO LTDA</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>SP</p> </td> <td> <p>44.151.413/0001-42</p> </td> <td> <p>286.027.447.114</p> </td> <td> <p>CALDEX CONEXÕES E EQUIPAMENTOS LTDA</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>SP</p> </td> <td> <p>08.746.476/0001-88</p> </td> <td> <p>181.337.702.118</p> </td> <td> <p>USI MATRIX USINAGEM LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>14</td><td>SP</td><td>29.764.518/0004-26</td><td>138.639.792.110</td><td>BLUE MARINE TELECOM S.A.</td></tr>
+<tr><td>15</td><td>SP</td><td>11.149.881/0001-23</td><td>133.521.739.117</td><td>ALLEIMA DO BRASIL INDÚSTRIA E COMÉRCIO LTDA</td></tr>
+<tr><td>16</td><td>SP</td><td>44.151.413/0001-42</td><td>286.027.447.114</td><td>CALDEX CONEXÕES E EQUIPAMENTOS LTDA</td></tr>
+<tr><td>17</td><td>SP</td><td>08.746.476/0001-88</td><td>181.337.702.118</td><td>USI MATRIX USINAGEM LTDA</td></tr>
+</table>
 
 ”.
 

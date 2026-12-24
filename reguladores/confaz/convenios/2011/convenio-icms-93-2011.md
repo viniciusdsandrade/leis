@@ -37,4 +37,29 @@ II - dispensa do pagamento de diferencial de alíquota do ICMS nas aquisições 
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Relação de Materias</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Lâmp. Fluorescente T8 de 16W</p> </td> <td> <p>85393100</p> </td> </tr><tr><td> <p>Lâmp. Fluorescente T8 de 32W</p> </td> <td> <p>85393100</p> </td> </tr><tr><td> <p>Lâmp. Fluores. Compacta 15W</p> </td> <td> <p>73082099</p> </td> </tr><tr><td> <p>Reator eletrônico 1x16W</p> </td> <td> <p>85041000</p> </td> </tr><tr><td> <p>Reator eletrônico 2x16W</p> </td> <td> <p>39199000</p> </td> </tr><tr><td> <p>Reator eletrônico 2x32W</p> </td> <td> <p>39199000</p> </td> </tr><tr><td> <p>Luminária de sobrepor 1x16W</p> </td> <td> <p>94051099</p> </td> </tr><tr><td> <p>Luminária de sobrepor 2x16W</p> </td> <td> <p>94051099</p> </td> </tr><tr><td> <p>Luminária de sobrepor 2x32W</p> </td> <td> <p>94051099</p> </td> </tr><tr><td> <p>Luminária de sobrepor 4x32W</p> </td> <td> <p>94051099</p> </td> </tr><tr><td> <p>Lâmpada - T5</p> </td> <td> <p>85393100</p> </td> </tr><tr><td> <p>Reator QT P5</p> </td> <td> <p>85041000</p> </td> </tr><tr><td> <p>Lâmpadas LEDS</p> </td> <td> <p>85437099</p> </td> </tr><tr><td> <p>LED vance</p> </td> <td> <p>94051093</p> </td> </tr><tr><td> <p>Luminárias T5</p> </td> <td> <p>94051093</p> </td> </tr><tr><td> <p>Refrigerador volume 252 a 262 Lits BR</p> </td> <td> <p>84182100</p> </td> </tr><tr><td> <p>Ar Condicionado 7500 BTU/h</p> </td> <td> <p>68109900</p> </td> </tr><tr><td> <p>Ar Condicionado 10000 BTU/h</p> </td> <td> <p>84186999</p> </td> </tr><tr><td> <p>Ar Condicionado 12000 BTU/h</p> </td> <td> <p>84186999</p> </td> </tr><tr><td> <p>Ar Condicionado 18000 BTU/h</p> </td> <td> <p>84186999</p> </td> </tr><tr><td> <p>Ar Condicionado 21000 BTU/h</p> </td> <td> <p>84186999</p> </td> </tr><tr><td> <p>Ar Condicionado 30000 BTU/h</p> </td> <td> <p>84186999</p> </td> </tr><tr><td> <p>COLETOR SOLAR - ÁREA COL. MÍNIMA 1,5 M2</p> </td> <td> <p>84191910</p> </td> </tr><tr><td> <p>    RESERVATÓRIO TÉRMICO</p> </td> <td> <p>84191910</p> </td> </tr></tbody></table>
+| Relação de Materias | NCM |
+| --- | --- |
+| Lâmp. Fluorescente T8 de 16W | 85393100 |
+| Lâmp. Fluorescente T8 de 32W | 85393100 |
+| Lâmp. Fluores. Compacta 15W | 73082099 |
+| Reator eletrônico 1x16W | 85041000 |
+| Reator eletrônico 2x16W | 39199000 |
+| Reator eletrônico 2x32W | 39199000 |
+| Luminária de sobrepor 1x16W | 94051099 |
+| Luminária de sobrepor 2x16W | 94051099 |
+| Luminária de sobrepor 2x32W | 94051099 |
+| Luminária de sobrepor 4x32W | 94051099 |
+| Lâmpada - T5 | 85393100 |
+| Reator QT P5 | 85041000 |
+| Lâmpadas LEDS | 85437099 |
+| LED vance | 94051093 |
+| Luminárias T5 | 94051093 |
+| Refrigerador volume 252 a 262 Lits BR | 84182100 |
+| Ar Condicionado 7500 BTU/h | 68109900 |
+| Ar Condicionado 10000 BTU/h | 84186999 |
+| Ar Condicionado 12000 BTU/h | 84186999 |
+| Ar Condicionado 18000 BTU/h | 84186999 |
+| Ar Condicionado 21000 BTU/h | 84186999 |
+| Ar Condicionado 30000 BTU/h | 84186999 |
+| COLETOR SOLAR - ÁREA COL. MÍNIMA 1,5 M2 | 84191910 |
+| RESERVATÓRIO TÉRMICO | 84191910 |

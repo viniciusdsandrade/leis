@@ -29,4 +29,23 @@ CLÁUDIA REGINA LEÃO DO NASCIMENTO THOMAZ
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIÇO</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO DE ATENDIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos declarados em gfip</p></td>      <td rowspan="1" colspan="1"><p>08:00 às 18:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos do simples nacional</p></td>      <td rowspan="1" colspan="1"><p>08:00 às 18:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>regularizar cadastro de pessoa jurídica (CNPJ)</p></td>      <td rowspan="1" colspan="1"><p>08:00 às 18:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Protocolar processo</p></td>      <td rowspan="1" colspan="1"><p>07:00 às 19:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>regularizar parcelamento de demais débitos</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>regularizar demais débitos tributários (DCTF e autos de infração)</p></td>      <td rowspan="1" colspan="1"><p>08:00 às 18:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>regularizar débitos de obra (sero)</p></td>      <td rowspan="1" colspan="1"><p>08:00 às 18:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>regularizar débito objeto de declaração de compensação (perdcomp)</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 13:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>regularizar débitos de Imposto de renda (IRPF)</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>obter cópia de declaração</p></td>      <td rowspan="1" colspan="1"><p>07:00 às 13:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>regularizar parcelamento de débitos declarados em gfip</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>regularizar débitos declarados em dctfweb</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 14:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>regularizar cadastro previdenciário (CNPj/cei)</p></td>      <td rowspan="1" colspan="1"><p>08:00 às 18:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>converter processo eletrônico em digital</p></td>      <td rowspan="1" colspan="1"><p>07:00 às 19:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>emitir gps de débito confessado em gfip (dcg/ldcg)</p></td>      <td rowspan="1" colspan="1"><p>08:00 às 18:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>regularizar débitos de imposto sobre a propriedade territorial rural (ITR)</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>discordar de compensação de OFÍCIO</p></td>      <td rowspan="1" colspan="1"><p>07:00 às 19:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>regularizar e-social - débitos do empregador doméstico</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 18:30</p></td>     </tr>    </tbody>   </table>
+| SERVIÇO | HORÁRIO DE ATENDIMENTO |
+| --- | --- |
+| Regularizar débitos declarados em gfip | 08:00 às 18:00 |
+| Regularizar débitos do simples nacional | 08:00 às 18:00 |
+| regularizar cadastro de pessoa jurídica (CNPJ) | 08:00 às 18:00 |
+| Protocolar processo | 07:00 às 19:00 |
+| regularizar parcelamento de demais débitos | 07:30 às 18:30 |
+| regularizar demais débitos tributários (DCTF e autos de infração) | 08:00 às 18:00 |
+| regularizar débitos de obra (sero) | 08:00 às 18:00 |
+| regularizar débito objeto de declaração de compensação (perdcomp) | 07:30 às 13:00 |
+| regularizar débitos de Imposto de renda (IRPF) | 07:30 às 18:30 |
+| obter cópia de declaração | 07:00 às 13:00 |
+| regularizar parcelamento de débitos declarados em gfip | 07:30 às 18:30 |
+| regularizar débitos declarados em dctfweb | 07:30 às 14:30 |
+| regularizar cadastro previdenciário (CNPj/cei) | 08:00 às 18:00 |
+| converter processo eletrônico em digital | 07:00 às 19:00 |
+| emitir gps de débito confessado em gfip (dcg/ldcg) | 08:00 às 18:00 |
+| regularizar débitos de imposto sobre a propriedade territorial rural (ITR) | 07:30 às 18:30 |
+| discordar de compensação de OFÍCIO | 07:00 às 19:00 |
+| regularizar e-social - débitos do empregador doméstico | 07:30 às 18:30 |

@@ -33,4 +33,14 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ECR DESCREDENCIADAS POR MUNICÍPIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Descredenciamento</p></td>      <td rowspan="1" colspan="1"><p>Credenciado após Descredenciamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>320500</p></td>      <td rowspan="1" colspan="1"><p>Serra</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>312230</p></td>      <td rowspan="1" colspan="1"><p>Divinópolis</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314800</p></td>      <td rowspan="1" colspan="1"><p>Patos de Minas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>251370</p></td>      <td rowspan="1" colspan="1"><p>Santa Rita</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>330380</p></td>      <td rowspan="1" colspan="1"><p>Parati</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431490</p></td>      <td rowspan="1" colspan="1"><p>Porto Alegre</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>6 Municípios</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>Descredenciamento</td><td>Credenciado após Descredenciamento</td></tr>
+<tr><td>ES</td><td>320500</td><td>Serra</td><td>1</td><td>1</td></tr>
+<tr><td>MG</td><td>312230</td><td>Divinópolis</td><td>1</td><td>0</td></tr>
+<tr><td>MG</td><td>314800</td><td>Patos de Minas</td><td>1</td><td>0</td></tr>
+<tr><td>PB</td><td>251370</td><td>Santa Rita</td><td>1</td><td>0</td></tr>
+<tr><td>RJ</td><td>330380</td><td>Parati</td><td>1</td><td>0</td></tr>
+<tr><td>RS</td><td>431490</td><td>Porto Alegre</td><td>1</td><td>3</td></tr>
+<tr><td>Total</td><td colspan="2">6 Municípios</td><td>6</td><td>4</td></tr>
+</table>

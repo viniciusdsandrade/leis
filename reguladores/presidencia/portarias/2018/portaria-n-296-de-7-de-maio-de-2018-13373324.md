@@ -29,4 +29,60 @@ PORTARIA Nº 296, DE 7 DE MAIO DE 2018
 
 JEFFERSON CORITEAC
 
-<table><tr><td><p>ANEXO</p><p>Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)</p></td></tr><tr><td><p>Programa de Garantia de Preços para Agricultura Familiar (PGPAF)</p></td></tr><tr><td><p>Bônus de MAIO de 2018</p></td></tr><tr><td><p>Com base nos preços de ABRIL de 2018</p></td></tr><tr><td><p>Produto</p></td><td><p>UF</p></td><td><p>Unidade</p></td><td><p>Preço de Garantia (R$/unid)</p></td><td><p>Preço Médio de Mercado (R$/unid)</p></td><td><p>Bônus de Garantia de Preço (%)</p></td></tr><tr><td><p>AÇAÍ (FRUTO)</p></td><td><p>AC</p></td><td><p>kg</p></td><td><p>1,34</p></td><td><p>1,30</p></td><td><p>2,99</p></td></tr><tr><td><p>ALHO COMUM</p></td><td><p>RS</p></td><td><p>kg</p></td><td><p>4,61</p></td><td><p>2,25</p></td><td><p>51,19</p></td></tr><tr><td><p>ALHO COMUM</p></td><td><p>SC</p></td><td><p>kg</p></td><td><p>4,61</p></td><td><p>4,00</p></td><td><p>13,23</p></td></tr><tr><td><p>ALHO COMUM</p></td><td><p>GO</p></td><td><p>kg</p></td><td><p>3,92</p></td><td><p>3,38</p></td><td><p>13,78</p></td></tr><tr><td><p>ARROZ EM CASCA NATURAL</p></td><td><p>TO</p></td><td><p>60 kg</p></td><td><p>43,21</p></td><td><p>40,50</p></td><td><p>6,27</p></td></tr><tr><td><p>ARROZ EM CASCA NATURAL</p></td><td><p>AL</p></td><td><p>60 kg</p></td><td><p>43,21</p></td><td><p>36,88</p></td><td><p>14,65</p></td></tr><tr><td><p>ARROZ EM CASCA NATURAL</p></td><td><p>SE</p></td><td><p>60 kg</p></td><td><p>43,21</p></td><td><p>34,30</p></td><td><p>20,62</p></td></tr><tr><td><p>ARROZ EM CASCA NATURAL</p></td><td><p>SP</p></td><td><p>60 kg</p></td><td><p>43,21</p></td><td><p>42,76</p></td><td><p>1,04</p></td></tr><tr><td><p>ARROZ EM CASCA NATURAL</p></td><td><p>RS</p></td><td><p>50 kg</p></td><td><p>36,01</p></td><td><p>34,53</p></td><td><p>4,11</p></td></tr><tr><td><p>ARROZ EM CASCA NATURAL</p></td><td><p>SC</p></td><td><p>50 kg</p></td><td><p>36,01</p></td><td><p>33,29</p></td><td><p>7,55</p></td></tr><tr><td><p>ARROZ EM CASCA NATURAL</p></td><td><p>MS</p></td><td><p>60 kg</p></td><td><p>43,21</p></td><td><p>40,50</p></td><td><p>6,27</p></td></tr><tr><td><p>ARROZ EM CASCA NATURAL</p></td><td><p>MT</p></td><td><p>60 kg</p></td><td><p>43,21</p></td><td><p>38,89</p></td><td><p>10,00</p></td></tr><tr><td><p>BABAÇU (AMÊNDOA)</p></td><td><p>PA</p></td><td><p>kg</p></td><td><p>2,87</p></td><td><p>2,10</p></td><td><p>26,83</p></td></tr><tr><td><p>BABAÇU (AMÊNDOA)</p></td><td><p>TO</p></td><td><p>kg</p></td><td><p>2,87</p></td><td><p>2,00</p></td><td><p>30,31</p></td></tr><tr><td><p>BABAÇU (AMÊNDOA)</p></td><td><p>CE</p></td><td><p>kg</p></td><td><p>2,87</p></td><td><p>2,08</p></td><td><p>27,53</p></td></tr><tr><td><p>BABAÇU (AMÊNDOA)</p></td><td><p>MA</p></td><td><p>kg</p></td><td><p>2,87</p></td><td><p>1,66</p></td><td><p>42,16</p></td></tr><tr><td><p>BABAÇU (AMÊNDOA)</p></td><td><p>PI</p></td><td><p>kg</p></td><td><p>2,87</p></td><td><p>2,47</p></td><td><p>13,94</p></td></tr><tr><td><p>BATATA</p></td><td><p>RS</p></td><td><p>50 kg</p></td><td><p>39,62</p></td><td><p>30,00</p></td><td><p>24,28</p></td></tr><tr><td><p>BATATA</p></td><td><p>SC</p></td><td><p>50 kg</p></td><td><p>39,62</p></td><td><p>21,25</p></td><td><p>46,37</p></td></tr><tr><td><p>BORRACHA NATURAL CULTIVADA</p></td><td><p>BA</p></td><td><p>kg</p></td><td><p>2,16</p></td><td><p>2,05</p></td><td><p>5,09</p></td></tr><tr><td><p>BORRACHA NATURAL CULTIVADA</p></td><td><p>SP</p></td><td><p>kg</p></td><td><p>2,16</p></td><td><p>1,94</p></td><td><p>10,19</p></td></tr><tr><td><p>CACAU (AMÊNDOA)</p></td><td><p>AM</p></td><td><p>kg</p></td><td><p>5,45</p></td><td><p>4,78</p></td><td><p>12,29</p></td></tr><tr><td><p>CANA-DE-AÇÚCAR</p></td><td><p>ES</p></td><td><p>t</p></td><td><p>70,81</p></td><td><p>65,03</p></td><td><p>8,16</p></td></tr><tr><td><p>CARÁ/INHAME</p></td><td><p>ES</p></td><td><p>kg</p></td><td><p>1,17</p></td><td><p>0,93</p></td><td><p>20,51</p></td></tr><tr><td><p>ERVA-MATE</p></td><td><p>RS</p></td><td><p>15 kg</p></td><td><p>11,83</p></td><td><p>11,50</p></td><td><p>2,79</p></td></tr><tr><td><p>FEIJÃO CAUPI</p></td><td><p>PA</p></td><td><p>60 kg</p></td><td><p>135,85</p></td><td><p>98,48</p></td><td><p>27,51</p></td></tr><tr><td><p>FEIJÃO CAUPI</p></td><td><p>PI</p></td><td><p>60 kg</p></td><td><p>135,85</p></td><td><p>91,84</p></td><td><p>32,40</p></td></tr><tr><td><p>FEIJÃO CAUPI</p></td><td><p>MT</p></td><td><p>60 kg</p></td><td><p>135,85</p></td><td><p>49,84</p></td><td><p>63,31</p></td></tr><tr><td><p>LEITE</p></td><td><p>MA</p></td><td><p>l</p></td><td><p>0,98</p></td><td><p>0,86</p></td><td><p>12,24</p></td></tr><tr><td><p>MARACUJÁ</p></td><td><p>BA</p></td><td><p>kg</p></td><td><p>1,28</p></td><td><p>1,23</p></td><td><p>3,91</p></td></tr><tr><td><p>MARACUJÁ</p></td><td><p>ES</p></td><td><p>kg</p></td><td><p>1,28</p></td><td><p>0,98</p></td><td><p>23,44</p></td></tr><tr><td><p>MARACUJÁ</p></td><td><p>PR</p></td><td><p>kg</p></td><td><p>1,28</p></td><td><p>1,13</p></td><td><p>11,72</p></td></tr><tr><td><p>MARACUJÁ</p></td><td><p>SC</p></td><td><p>kg</p></td><td><p>1,28</p></td><td><p>0,95</p></td><td><p>25,78</p></td></tr><tr><td><p>MEL</p></td><td><p>BA</p></td><td><p>kg</p></td><td><p>9,50</p></td><td><p>7,75</p></td><td><p>18,42</p></td></tr><tr><td><p>MEL</p></td><td><p>PI</p></td><td><p>kg</p></td><td><p>9,50</p></td><td><p>7,60</p></td><td><p>20,00</p></td></tr><tr><td><p>MEL</p></td><td><p>MG</p></td><td><p>kg</p></td><td><p>9,50</p></td><td><p>8,38</p></td><td><p>11,79</p></td></tr><tr><td><p>MEL</p></td><td><p>PR</p></td><td><p>kg</p></td><td><p>9,50</p></td><td><p>8,00</p></td><td><p>15,79</p></td></tr><tr><td><p>MEL</p></td><td><p>RS</p></td><td><p>kg</p></td><td><p>9,50</p></td><td><p>8,62</p></td><td><p>9,26</p></td></tr><tr><td><p>MEL</p></td><td><p>SC</p></td><td><p>kg</p></td><td><p>9,50</p></td><td><p>8,09</p></td><td><p>14,84</p></td></tr><tr><td><p>MEL</p></td><td><p>MS</p></td><td><p>kg</p></td><td><p>9,50</p></td><td><p>9,28</p></td><td><p>2,32</p></td></tr><tr><td><p>TRIGO</p></td><td><p>SP</p></td><td><p>60 kg</p></td><td><p>45,13</p></td><td><p>42,20</p></td><td><p>6,49</p></td></tr><tr><td><p>TRIGO</p></td><td><p>PR</p></td><td><p>60 kg</p></td><td><p>39,02</p></td><td><p>38,75</p></td><td><p>0,69</p></td></tr><tr><td><p>TRIGO</p></td><td><p>RS</p></td><td><p>60 kg</p></td><td><p>39,02</p></td><td><p>34,67</p></td><td><p>11,15</p></td></tr><tr><td><p>TRIGO</p></td><td><p>SC</p></td><td><p>60 kg</p></td><td><p>39,02</p></td><td><p>34,31</p></td><td><p>12,07</p></td></tr><tr><td><p>TRIGO</p></td><td><p>MS</p></td><td><p>60 kg</p></td><td><p>45,13</p></td><td><p>37,75</p></td><td><p>16,35</p></td></tr><tr><td><p>UVA</p></td><td><p>SC</p></td><td><p>kg</p></td><td><p>0,92</p></td><td><p>0,91</p></td><td><p>1,09</p></td></tr><tr><td><p>Cesta de produtos*</p></td><td><p>MA</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>3,06</p></td></tr><tr><td><p>Fonte: Companhia Nacional de Abastecimento - CONAB</p></td></tr><tr><td><p>Notas:</p></td></tr><tr><td><p>NSA - Não se aplica.</p></td></tr><tr><td><p>* Média ponderada dos bônus dos produtos feijão, leite, mandioca e milho.</p></td></tr></table>
+| ANEXO<br>Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Programa de Garantia de Preços para Agricultura Familiar (PGPAF) |  |  |  |  |  |
+| Bônus de MAIO de 2018 |  |  |  |  |  |
+| Com base nos preços de ABRIL de 2018 |  |  |  |  |  |
+| Produto | UF | Unidade | Preço de Garantia (R$/unid) | Preço Médio de Mercado (R$/unid) | Bônus de Garantia de Preço (%) |
+| AÇAÍ (FRUTO) | AC | kg | 1,34 | 1,30 | 2,99 |
+| ALHO COMUM | RS | kg | 4,61 | 2,25 | 51,19 |
+| ALHO COMUM | SC | kg | 4,61 | 4,00 | 13,23 |
+| ALHO COMUM | GO | kg | 3,92 | 3,38 | 13,78 |
+| ARROZ EM CASCA NATURAL | TO | 60 kg | 43,21 | 40,50 | 6,27 |
+| ARROZ EM CASCA NATURAL | AL | 60 kg | 43,21 | 36,88 | 14,65 |
+| ARROZ EM CASCA NATURAL | SE | 60 kg | 43,21 | 34,30 | 20,62 |
+| ARROZ EM CASCA NATURAL | SP | 60 kg | 43,21 | 42,76 | 1,04 |
+| ARROZ EM CASCA NATURAL | RS | 50 kg | 36,01 | 34,53 | 4,11 |
+| ARROZ EM CASCA NATURAL | SC | 50 kg | 36,01 | 33,29 | 7,55 |
+| ARROZ EM CASCA NATURAL | MS | 60 kg | 43,21 | 40,50 | 6,27 |
+| ARROZ EM CASCA NATURAL | MT | 60 kg | 43,21 | 38,89 | 10,00 |
+| BABAÇU (AMÊNDOA) | PA | kg | 2,87 | 2,10 | 26,83 |
+| BABAÇU (AMÊNDOA) | TO | kg | 2,87 | 2,00 | 30,31 |
+| BABAÇU (AMÊNDOA) | CE | kg | 2,87 | 2,08 | 27,53 |
+| BABAÇU (AMÊNDOA) | MA | kg | 2,87 | 1,66 | 42,16 |
+| BABAÇU (AMÊNDOA) | PI | kg | 2,87 | 2,47 | 13,94 |
+| BATATA | RS | 50 kg | 39,62 | 30,00 | 24,28 |
+| BATATA | SC | 50 kg | 39,62 | 21,25 | 46,37 |
+| BORRACHA NATURAL CULTIVADA | BA | kg | 2,16 | 2,05 | 5,09 |
+| BORRACHA NATURAL CULTIVADA | SP | kg | 2,16 | 1,94 | 10,19 |
+| CACAU (AMÊNDOA) | AM | kg | 5,45 | 4,78 | 12,29 |
+| CANA-DE-AÇÚCAR | ES | t | 70,81 | 65,03 | 8,16 |
+| CARÁ/INHAME | ES | kg | 1,17 | 0,93 | 20,51 |
+| ERVA-MATE | RS | 15 kg | 11,83 | 11,50 | 2,79 |
+| FEIJÃO CAUPI | PA | 60 kg | 135,85 | 98,48 | 27,51 |
+| FEIJÃO CAUPI | PI | 60 kg | 135,85 | 91,84 | 32,40 |
+| FEIJÃO CAUPI | MT | 60 kg | 135,85 | 49,84 | 63,31 |
+| LEITE | MA | l | 0,98 | 0,86 | 12,24 |
+| MARACUJÁ | BA | kg | 1,28 | 1,23 | 3,91 |
+| MARACUJÁ | ES | kg | 1,28 | 0,98 | 23,44 |
+| MARACUJÁ | PR | kg | 1,28 | 1,13 | 11,72 |
+| MARACUJÁ | SC | kg | 1,28 | 0,95 | 25,78 |
+| MEL | BA | kg | 9,50 | 7,75 | 18,42 |
+| MEL | PI | kg | 9,50 | 7,60 | 20,00 |
+| MEL | MG | kg | 9,50 | 8,38 | 11,79 |
+| MEL | PR | kg | 9,50 | 8,00 | 15,79 |
+| MEL | RS | kg | 9,50 | 8,62 | 9,26 |
+| MEL | SC | kg | 9,50 | 8,09 | 14,84 |
+| MEL | MS | kg | 9,50 | 9,28 | 2,32 |
+| TRIGO | SP | 60 kg | 45,13 | 42,20 | 6,49 |
+| TRIGO | PR | 60 kg | 39,02 | 38,75 | 0,69 |
+| TRIGO | RS | 60 kg | 39,02 | 34,67 | 11,15 |
+| TRIGO | SC | 60 kg | 39,02 | 34,31 | 12,07 |
+| TRIGO | MS | 60 kg | 45,13 | 37,75 | 16,35 |
+| UVA | SC | kg | 0,92 | 0,91 | 1,09 |
+| Cesta de produtos\* | MA | NSA | NSA | NSA | 3,06 |
+| Fonte: Companhia Nacional de Abastecimento - CONAB |  |  |  |  |  |
+| Notas: |  |  |  |  |  |
+| NSA - Não se aplica. |  |  |  |  |  |
+| \* Média ponderada dos bônus dos produtos feijão, leite, mandioca e milho. |  |  |  |  |  |

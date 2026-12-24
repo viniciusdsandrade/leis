@@ -41,15 +41,141 @@ Considerando o disposto no Ofício-Circular SE nº 799/2019, de 2 de julho de 20
 
 I - Comitê de Gestão, Riscos e Controles Internos da Gestão - CGRC/MINFRA:
 
-<table><tr></tr><tr><td><p>Membros</p></td><td><p>Área</p></td></tr><tr><td><p>COORDENADOR DO CGRC</p></td><td><p>SE - Secretaria Executiva</p></td></tr><tr><td><p>WAGNER DE LIMA OLIVEIRA</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>FELIPE FERNANDES QUEIROZ</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p>SPOA - Subsecretaria de Planejamento, Orçamento e Administração</p></td></tr><tr><td><p>NERYLSON LIMA DA SILVA</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>LISANDRO COGO BECK</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p></p><p>SGI - Subsecretaria de Governança e Integridade</p><p></p></td></tr><tr><td><p>FERNANDA COSTA DE OLIVEIRA</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>JÚLIO CÉSAR FERNANDES DOS SANTOS</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p></p><p>SGEI - Subsecretaria de Gestão Estratégica e Inovação</p></td></tr><tr><td><p>ORLANDO FIGUEIREDO FILHO</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>KÊNIA MÁRCIA SANTANA DA SILVA</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p></p><p>SGAD - Subsecretaria de Gestão Ambiental e Desapropriações</p></td></tr><tr><td><p>BRUNO MARQUES DOS SANTOS SILVA</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>FANI MAMEDE</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p></p><p></p><p>SFPP - Secretaria de Fomento, Planejamento e Parcerias</p><p></p></td></tr><tr><td><p>ÉRICO REIS GUZEN</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>TETSU KOIKE</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p></p><p>SNTT - Secretaria Nacional de Transportes Terrestre</p><p></p></td></tr><tr><td><p>ALESSANDRO REICHERT</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>LORENA CRISTINA MARTINS BATISTA DUARTE</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p></p><p>SNPTA - Secretaria Nacional de</p><p>Portos e Transportes Aquaviários</p></td></tr><tr><td><p>ANDERSON MORENO LUZ</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>GLAUBER CARVALHO CRUZ</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p></p><p>SAC - Secretaria Nacional de</p><p>Aviação Civil</p><p></p></td></tr><tr><td><p>CARLOS EDUARDO RESENDE PRADO</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>LUCIANA DE ALMEIDA NETO</p></td><td></td></tr></table>
+| Membros | Área |
+| --- | --- |
+| COORDENADOR DO CGRC | SE - Secretaria Executiva |
+| WAGNER DE LIMA OLIVEIRA |  |
+| SUPLENTE |  |
+| FELIPE FERNANDES QUEIROZ |  |
+| TITULAR | SPOA - Subsecretaria de Planejamento, Orçamento e Administração |
+| NERYLSON LIMA DA SILVA |  |
+| SUPLENTE |  |
+| LISANDRO COGO BECK |  |
+| TITULAR | SGI - Subsecretaria de Governança e Integridade |
+| FERNANDA COSTA DE OLIVEIRA |  |
+| SUPLENTE |  |
+| JÚLIO CÉSAR FERNANDES DOS SANTOS |  |
+| TITULAR | SGEI - Subsecretaria de Gestão Estratégica e Inovação |
+| ORLANDO FIGUEIREDO FILHO |  |
+| SUPLENTE |  |
+| KÊNIA MÁRCIA SANTANA DA SILVA |  |
+| TITULAR | SGAD - Subsecretaria de Gestão Ambiental e Desapropriações |
+| BRUNO MARQUES DOS SANTOS SILVA |  |
+| SUPLENTE |  |
+| FANI MAMEDE |  |
+| TITULAR | SFPP - Secretaria de Fomento, Planejamento e Parcerias |
+| ÉRICO REIS GUZEN |  |
+| SUPLENTE |  |
+| TETSU KOIKE |  |
+| TITULAR | SNTT - Secretaria Nacional de Transportes Terrestre |
+| ALESSANDRO REICHERT |  |
+| SUPLENTE |  |
+| LORENA CRISTINA MARTINS BATISTA DUARTE |  |
+| TITULAR | SNPTA - Secretaria Nacional de<br>Portos e Transportes Aquaviários |
+| ANDERSON MORENO LUZ |  |
+| SUPLENTE |  |
+| GLAUBER CARVALHO CRUZ |  |
+| TITULAR | SAC - Secretaria Nacional de<br>Aviação Civil |
+| CARLOS EDUARDO RESENDE PRADO |  |
+| SUPLENTE |  |
+| LUCIANA DE ALMEIDA NETO |  |
 
 II - Núcleo de Governança - NG/MINFRA:
 
-<table><tr></tr><tr><td><p>Membros</p></td><td><p>Área</p></td></tr><tr><td><p>TITULAR</p></td><td><p>SE - Secretaria-Executiva</p></td></tr><tr><td><p>WAGNER DE LIMA OLIVEIRA</p></td><td></td></tr><tr><td><p>FERNANDA COSTA DE OLIVEIRA</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>FELIPE FERNANDES QUEIROZ</p></td><td></td></tr><tr><td><p>COORDENADOR DO NÚCLEO</p></td><td><p>AECI - Assessoria Especial de</p><p>Controle Interno</p></td></tr><tr><td><p>WAGNER ALESSANDER FERREIRA</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td></td></tr><tr><td><p>ANTONIO AFONSO DA SILVA</p></td><td></td></tr><tr><td><p>SUPLENTES</p></td><td></td></tr><tr><td><p>CLÁUDIA REGINA SCHOUERI COLAÇO</p></td><td></td></tr><tr><td><p>GERALDO MOURÃO DA SILVA</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p>SGEI - Subsecretaria de Gestão Estratégica e Inovação</p></td></tr><tr><td><p>FERNANDO ANDRÉ COELHO MITKIEWICZ</p></td><td></td></tr><tr><td><p>ORLANDO FIGUEIREDO FILHO</p></td><td></td></tr></table>
+| Membros | Área |
+| --- | --- |
+| TITULAR | SE - Secretaria-Executiva |
+| WAGNER DE LIMA OLIVEIRA |  |
+| FERNANDA COSTA DE OLIVEIRA |  |
+| SUPLENTE |  |
+| FELIPE FERNANDES QUEIROZ |  |
+| COORDENADOR DO NÚCLEO | AECI - Assessoria Especial de<br>Controle Interno |
+| WAGNER ALESSANDER FERREIRA |  |
+| TITULAR |  |
+| ANTONIO AFONSO DA SILVA |  |
+| SUPLENTES |  |
+| CLÁUDIA REGINA SCHOUERI COLAÇO |  |
+| GERALDO MOURÃO DA SILVA |  |
+| TITULAR | SGEI - Subsecretaria de Gestão Estratégica e Inovação |
+| FERNANDO ANDRÉ COELHO MITKIEWICZ |  |
+| ORLANDO FIGUEIREDO FILHO |  |
 
 III - Unidades de Gestão, Integridade, Riscos e Controles Internos da Gestão - UGIRC/ MINFRA:
 
-<table><tr></tr><tr><td><p>Membros</p></td><td><p>Área</p></td></tr><tr><td><p>TITULAR</p></td><td><p>SE - Secretaria-Executiva</p></td></tr><tr><td><p>MARCELO SAMPAIO CUNHA FILHO</p></td><td></td></tr><tr><td><p>WAGNER DE LIMA OLIVEIRA</p></td><td></td></tr><tr><td><p>NAUANA SIMÕES MACHADO</p></td><td></td></tr><tr><td><p>ANA CAROLINA SOUZA DO BOMFIM</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>FELIPE FERNANDES QUEIROZ</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p>SPOA - Subsecretaria de</p><p>Planejamento, Orçamento e Administração</p></td></tr><tr><td><p>NERYLSON LIMA DA SILVA</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>GUSTAVO DE OLIVEIRA E SILVA</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p>SGEI - Subsecretaria de Gestão</p><p>Estratégica e Inovação</p></td></tr><tr><td><p>FERNANDO ANDRÉ COELHO MITKIEWICZ</p></td><td></td></tr><tr><td><p>ORLANDO FIGUEIREDO FILHO</p></td><td></td></tr><tr><td><p>KÊNIA MÁRCIA SANTANA DA SILVA</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p>SGI - Subsecretaria de Governança e Integridade</p></td></tr><tr><td><p>FERNANDA COSTA DE OLIVEIRA</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p>SGAD - Subsecretaria de Gestão Ambiental e Desapropriações</p></td></tr><tr><td><p>MATEUS SALOMÉ DO AMARAL</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>FANI MAMEDE</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p></p><p></p><p>SNTT - Secretaria Nacional de</p><p>Transportes Terrestres</p><p></p><p></p><p></p><p></p></td></tr><tr><td><p>JAMIL MEGID JUNIOR</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td></td></tr><tr><td><p>CARLOS MAGNO DA SILVA OLIVEIRA</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>MARCELA TETZNER LAIZ</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td></td></tr><tr><td><p>FRANCISCO FRANCIONE JÚNIOR</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>FERNANDA DE SOUSA BARBOSA</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td></td></tr><tr><td><p>PÉRICLES TADEU DA COSTA BEZERRA</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>GOLDWIN ZIMMERMANN DA SILVA</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p>SFPP - Secretaria de Fomento, Planejamento e Parcerias</p></td></tr><tr><td><p>NATÁLIA MARCASSA DE SOUZA</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td></td></tr><tr><td><p>ÉRICO REIS GUZEN</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>TETSU KOIKE</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td></td></tr><tr><td><p>QUÊNIO CERQUEIRA DE FRANÇA</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>FERNANDO PIMENTEL</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td></td></tr><tr><td><p>ISABELLE VASCONCELOS TORRES DE SOUSA</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>VLADIMIR DE ALMEIDA BALEEIRO</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p></p><p>SNPTA - Secretaria Nacional de</p><p>Portos e Transportes Aquaviários</p><p></p></td></tr><tr><td><p>DIOGO PILONI</p><p></p></td><td></td></tr><tr><td><p>SUPLENTES</p></td><td></td></tr><tr><td><p>ANDERSON MORENO LUZ</p></td><td></td></tr><tr><td><p>GLAUBER CARVALHO CRUZ</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td><p>SAC - Secretaria Nacional de Aviação Civil</p></td></tr><tr><td><p>RONEI SAGGIORO GLANZMANN</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td></td></tr><tr><td><p>LEANDRO RODRIGUES E SILVA</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>THIAGO MEIRELLES FERNANDES PEREIRA</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td></td></tr><tr><td><p>GUSTAVO PACHECO FORTES FLEURY</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>VICTOR MELO FREIRE</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td></td></tr><tr><td><p>JEFERSON JUN ITO</p><p></p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>LEANDRO GUARNIERI MIOZO</p></td><td></td></tr><tr><td><p>TITULAR</p></td><td></td></tr><tr><td><p>JULIANA DA SILVA CASTRO NUNES</p></td><td></td></tr><tr><td><p>SUPLENTE</p></td><td></td></tr><tr><td><p>GUILHERME AFONSO</p></td><td></td></tr></table>
+| Membros | Área |
+| --- | --- |
+| TITULAR | SE - Secretaria-Executiva |
+| MARCELO SAMPAIO CUNHA FILHO |  |
+| WAGNER DE LIMA OLIVEIRA |  |
+| NAUANA SIMÕES MACHADO |  |
+| ANA CAROLINA SOUZA DO BOMFIM |  |
+| SUPLENTE |  |
+| FELIPE FERNANDES QUEIROZ |  |
+| TITULAR | SPOA - Subsecretaria de<br>Planejamento, Orçamento e Administração |
+| NERYLSON LIMA DA SILVA |  |
+| SUPLENTE |  |
+| GUSTAVO DE OLIVEIRA E SILVA |  |
+| TITULAR | SGEI - Subsecretaria de Gestão<br>Estratégica e Inovação |
+| FERNANDO ANDRÉ COELHO MITKIEWICZ |  |
+| ORLANDO FIGUEIREDO FILHO |  |
+| KÊNIA MÁRCIA SANTANA DA SILVA |  |
+| TITULAR | SGI - Subsecretaria de Governança e Integridade |
+| FERNANDA COSTA DE OLIVEIRA |  |
+| TITULAR | SGAD - Subsecretaria de Gestão Ambiental e Desapropriações |
+| MATEUS SALOMÉ DO AMARAL |  |
+| SUPLENTE |  |
+| FANI MAMEDE |  |
+| TITULAR | SNTT - Secretaria Nacional de<br>Transportes Terrestres |
+| JAMIL MEGID JUNIOR |  |
+| TITULAR |  |
+| CARLOS MAGNO DA SILVA OLIVEIRA |  |
+| SUPLENTE |  |
+| MARCELA TETZNER LAIZ |  |
+| TITULAR |  |
+| FRANCISCO FRANCIONE JÚNIOR |  |
+| SUPLENTE |  |
+| FERNANDA DE SOUSA BARBOSA |  |
+| TITULAR |  |
+| PÉRICLES TADEU DA COSTA BEZERRA |  |
+| SUPLENTE |  |
+| GOLDWIN ZIMMERMANN DA SILVA |  |
+| TITULAR | SFPP - Secretaria de Fomento, Planejamento e Parcerias |
+| NATÁLIA MARCASSA DE SOUZA |  |
+| TITULAR |  |
+| ÉRICO REIS GUZEN |  |
+| SUPLENTE |  |
+| TETSU KOIKE |  |
+| TITULAR |  |
+| QUÊNIO CERQUEIRA DE FRANÇA |  |
+| SUPLENTE |  |
+| FERNANDO PIMENTEL |  |
+| TITULAR |  |
+| ISABELLE VASCONCELOS TORRES DE SOUSA |  |
+| SUPLENTE |  |
+| VLADIMIR DE ALMEIDA BALEEIRO |  |
+| TITULAR | SNPTA - Secretaria Nacional de<br>Portos e Transportes Aquaviários |
+| DIOGO PILONI |  |
+| SUPLENTES |  |
+| ANDERSON MORENO LUZ |  |
+| GLAUBER CARVALHO CRUZ |  |
+| TITULAR | SAC - Secretaria Nacional de Aviação Civil |
+| RONEI SAGGIORO GLANZMANN |  |
+| TITULAR |  |
+| LEANDRO RODRIGUES E SILVA |  |
+| SUPLENTE |  |
+| THIAGO MEIRELLES FERNANDES PEREIRA |  |
+| TITULAR |  |
+| GUSTAVO PACHECO FORTES FLEURY |  |
+| SUPLENTE |  |
+| VICTOR MELO FREIRE |  |
+| TITULAR |  |
+| JEFERSON JUN ITO |  |
+| SUPLENTE |  |
+| LEANDRO GUARNIERI MIOZO |  |
+| TITULAR |  |
+| JULIANA DA SILVA CASTRO NUNES |  |
+| SUPLENTE |  |
+| GUILHERME AFONSO |  |
 
 **Art. 2º** O Comitê Estratégico de Governança - CEG, de acordo com o disposto no artigo 3º da Portaria 2873/2019, é composto pelo Ministro de Estado da Infraestrutura, que o presidirá, pelo Secretário-Executivo, pelos titulares das Subsecretarias vinculadas à Secretaria-Executiva e pelos titulares das demais Secretarias.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58109/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58109/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58109"
-sha256_texto: "efc6733824e006b030ef45f3ab111f0fc0ca81866eb54b3fdc4b1d2774b28e9f"
+sha256_texto: "5564a539b0b4ea219cd2f0c98eceaf324b33f3844bc938ac756f592799be9bbc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 89, de 7 de novembro de 2014
@@ -25,7 +25,13 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA RECEI
 
 **Art. 1º** CANCELADAS, por motivo de multiplicidade no Cadastro de Pessoas Físicas – CPF, as inscrições:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nome  			contribuinte</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>051.106.901-46</p>  		</td>  		<td>  			<p>Paulo  			Rogério Nogueira de Lemos</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>100.681.849-99</p>  		</td>  		<td>  			<p>Paulo  			Rogério Nogueira de Lemos Paiva</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>057.895.141-03</p>  		</td>  		<td>  			<p>Paulo  			Rogério Nogueira de Lemos Paiva</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>103.347.199-25</p>  		</td>  		<td>  			<p>Paulo  			Rogério Nogueira de Lemos Paiva</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>108.805.529-05</p>  		</td>  		<td>  			<p>Paulo  			Rogério Nogueira de Lemos Paiva</p>  		</td>  	</tr>  </table>
+| CPF | Nome contribuinte |
+| --- | --- |
+| 051.106.901-46 | Paulo Rogério Nogueira de Lemos |
+| 100.681.849-99 | Paulo Rogério Nogueira de Lemos Paiva |
+| 057.895.141-03 | Paulo Rogério Nogueira de Lemos Paiva |
+| 103.347.199-25 | Paulo Rogério Nogueira de Lemos Paiva |
+| 108.805.529-05 | Paulo Rogério Nogueira de Lemos Paiva |
 
 **Art. 2º** Permanece ativa para o contribuinte a inscrição do CPF nº 696.338.271-91.
 

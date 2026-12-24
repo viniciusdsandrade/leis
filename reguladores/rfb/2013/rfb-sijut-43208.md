@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43208/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43208/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43208"
-sha256_texto: "9862f262beccf9decd927650de3a54e6974a0c2e0c7901263ca8cc62f740aaed"
+sha256_texto: "194d7bff557d05bd489fe1fb729ad031f4cec8d0c5a9c719807ddebde6729fc5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 3, de 21 de junho de 2013
@@ -25,7 +25,14 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no uso das atribui�
 
 **Art. 1º.** O perdimento dos seguintes valores em papel-moeda apreendidos no curso dos processos administrativos fiscais:
 
-<table>   <tr>    <td>    <p>PAF </p>    </td>    <td>    <p>Moedas </p>    </td>    <td>    <p>Total a    ser convertido p/ União </p>    </td>   </tr>   <tr>    <td>    <p>11077.720035/2013-14    </p>    </td>    <td>    <p>Peso    Argentino </p>    </td>    <td>    <p>$    14.285,00 </p>    </td>   </tr>   <tr>    <td>    <p>11077.720036/2013-69    </p>    </td>    <td>    <p>Peso    Argentino </p>    </td>    <td>    <p>$    12.550,00 </p>    </td>   </tr>   <tr>    <td>    <p>11077.720037/2013-11    </p>    </td>    <td>    <p>Peso    Argentino </p>    </td>    <td>    <p>$    13.705,00 </p>    </td>   </tr>   <tr>    <td>    <p>11077.720038/2013-58    </p>    </td>    <td>    <p>Peso    Argentino </p>    </td>    <td>    <p>$    13.705,00 </p>    </td>   </tr>   <tr>    <td>    <p>11077.720163/2013-68    </p>    </td>    <td>    <p>Real </p>    </td>    <td>    <p>R$ 210,00    </p>    </td>   </tr>   <tr>    <td>    <p>11077.720010/2011-59    </p>    </td>    <td>    <p>Real </p>    </td>    <td>    <p>R$    30.200,00 </p>    </td>   </tr>  </table>
+| PAF | Moedas | Total a ser convertido p/ União |
+| --- | --- | --- |
+| 11077.720035/2013-14 | Peso Argentino | $ 14.285,00 |
+| 11077.720036/2013-69 | Peso Argentino | $ 12.550,00 |
+| 11077.720037/2013-11 | Peso Argentino | $ 13.705,00 |
+| 11077.720038/2013-58 | Peso Argentino | $ 13.705,00 |
+| 11077.720163/2013-68 | Real | R$ 210,00 |
+| 11077.720010/2011-59 | Real | R$ 30.200,00 |
 
 **Art. 2º.** A conversão dos valores supramencionados em renda para a União, no código de receita 3304 - FUNDAF - Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização.
 

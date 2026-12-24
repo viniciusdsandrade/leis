@@ -27,7 +27,25 @@ O DIRETOR DE OPERAÇÕES SUBSTITUTO DA POLÍCIA RODOVIÁRIA FEDERAL, no uso das 
 
 ANEXO I À PORTARIA Nº 126, DE 18 DE DEZEMBRO DE 2019
 
-<table><tr></tr><tr><td><p>OPERAÇÃO</p></td><td><p>DATA</p></td><td><p>DIA</p></td><td><p>HORÁRIO DA RESTRIÇÃO</p></td></tr><tr><td><p>CARNAVAL</p><p></p><p></p></td><td><p>21/02/2020</p></td><td><p>Sexta-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td></td><td><p>22/02/2020</p></td><td><p>Sábado</p></td><td><p>06:00 às 12:00</p></td></tr><tr><td></td><td><p>25/02/2020</p></td><td><p>Terça-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td></td><td><p>26/02/2020</p></td><td><p>Quarta-feira</p></td><td><p>06:00 às 12:00</p></td></tr><tr><td><p></p></td></tr><tr><td><p>INDEPENDÊNCIA</p></td><td><p>04/09/2020</p></td><td><p>Sexta-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td></td><td><p>05/09/2020</p></td><td><p>Sábado</p></td><td><p>06:00 às 12:00</p></td></tr><tr><td></td><td><p>07/09/2020</p></td><td><p>Segunda-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td><p></p></td></tr><tr><td><p>NOSSA SENHORA APARECIDA</p></td><td><p>09/10/2020</p></td><td><p>Sexta-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td></td><td><p>10/10/2020</p></td><td><p>Sábado</p></td><td><p>06:00 às 12:00</p></td></tr><tr><td></td><td><p>12/10/2020</p></td><td><p>Segunda-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td><p></p></td></tr><tr><td><p>FINADOS</p></td><td><p>30/10/2020</p></td><td><p>Sexta-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td></td><td><p>31/10/2020</p></td><td><p>Sábado</p></td><td><p>06:00 às 12:00</p></td></tr><tr><td></td><td><p>02/11/2020</p></td><td><p>Segunda-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td><p></p></td></tr><tr><td><p>FIM DE ANO</p></td><td><p>24/12/2020</p></td><td><p>Quinta-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td></td><td><p>25/12/2020</p></td><td><p>Sexta-feira</p></td><td><p>14:00 às 22:00</p></td></tr><tr><td></td><td><p>31/12/2020</p></td><td><p>Quinta-feira</p></td><td><p>16:00 às 22:00</p></td></tr><tr><td></td><td><p>01/01/2021</p></td><td><p>Sexta-feira</p></td><td><p>14:00 às 22:00</p></td></tr></table>
+| OPERAÇÃO | DATA | DIA | HORÁRIO DA RESTRIÇÃO |
+| --- | --- | --- | --- |
+| CARNAVAL | 21/02/2020 | Sexta-feira | 16:00 às 22:00 |
+|  | 22/02/2020 | Sábado | 06:00 às 12:00 |
+|  | 25/02/2020 | Terça-feira | 16:00 às 22:00 |
+|  | 26/02/2020 | Quarta-feira | 06:00 às 12:00 |
+| INDEPENDÊNCIA | 04/09/2020 | Sexta-feira | 16:00 às 22:00 |
+|  | 05/09/2020 | Sábado | 06:00 às 12:00 |
+|  | 07/09/2020 | Segunda-feira | 16:00 às 22:00 |
+| NOSSA SENHORA APARECIDA | 09/10/2020 | Sexta-feira | 16:00 às 22:00 |
+|  | 10/10/2020 | Sábado | 06:00 às 12:00 |
+|  | 12/10/2020 | Segunda-feira | 16:00 às 22:00 |
+| FINADOS | 30/10/2020 | Sexta-feira | 16:00 às 22:00 |
+|  | 31/10/2020 | Sábado | 06:00 às 12:00 |
+|  | 02/11/2020 | Segunda-feira | 16:00 às 22:00 |
+| FIM DE ANO | 24/12/2020 | Quinta-feira | 16:00 às 22:00 |
+|  | 25/12/2020 | Sexta-feira | 14:00 às 22:00 |
+|  | 31/12/2020 | Quinta-feira | 16:00 às 22:00 |
+|  | 01/01/2021 | Sexta-feira | 14:00 às 22:00 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação, revogando-se a Portaria nº 45/2020/DIROP, de 03 de abril de 2020, que havia sido publicada na seção 1, página 72, de 06 de abril de 2020, do Diário Oficial da União.
 

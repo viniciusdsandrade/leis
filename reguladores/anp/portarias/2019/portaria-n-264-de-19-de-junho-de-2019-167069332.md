@@ -29,4 +29,21 @@ FELIPE KURY
 
 ## ANEXO I — QUADRO QUANTITATIVO DE CARGOS COMISSIONADOS
 
-<table><tr></tr><tr><td><p>Cargo em Comissão</p></td><td><p>Valor Unitário de Remuneração do Cargo (R$)</p></td><td><p>Quantitativo</p></td></tr><tr><td><p>CD I</p></td><td><p>17.432,15</p></td><td><p>1</p></td></tr><tr><td><p>CD II</p></td><td><p>16.560,54</p></td><td><p>4</p></td></tr><tr><td><p>CGE I</p></td><td><p>15.688,92</p></td><td><p>23</p></td></tr><tr><td><p>CGE II</p></td><td><p>13.945,71</p></td><td><p>5</p></td></tr><tr><td><p>CGE III</p></td><td><p>13.074,10</p></td><td><p>27</p></td></tr><tr><td><p>CGE IV</p></td><td><p>8.716,06</p></td><td><p>20</p></td></tr><tr><td><p>CA I</p></td><td><p>13.945,71</p></td><td><p>11</p></td></tr><tr><td><p>CA II</p></td><td><p>13.074,10</p></td><td><p>5</p></td></tr><tr><td><p>CA III</p></td><td><p>3.639,84</p></td><td><p>12</p></td></tr><tr><td><p>CAS I</p></td><td><p>2.753,42</p></td><td><p>19</p></td></tr><tr><td><p>CAS II</p></td><td><p>2.386,29</p></td><td><p>20</p></td></tr><tr><td><p>CCT V</p></td><td><p>3.314,30</p></td><td><p>50</p></td></tr><tr><td><p>CCT IV</p></td><td><p>2.421,96</p></td><td><p>71</p></td></tr><tr><td><p>CCT III</p></td><td><p>1.228,94</p></td><td><p>105</p></td></tr><tr><td><p>CCT II</p></td><td><p>1.083,38</p></td><td><p>15</p></td></tr><tr><td><p>CCT I</p></td><td><p>959,29</p></td><td><p>12</p></td></tr></table>
+| Cargo em Comissão | Valor Unitário de Remuneração do Cargo (R$) | Quantitativo |
+| --- | --- | --- |
+| CD I | 17.432,15 | 1 |
+| CD II | 16.560,54 | 4 |
+| CGE I | 15.688,92 | 23 |
+| CGE II | 13.945,71 | 5 |
+| CGE III | 13.074,10 | 27 |
+| CGE IV | 8.716,06 | 20 |
+| CA I | 13.945,71 | 11 |
+| CA II | 13.074,10 | 5 |
+| CA III | 3.639,84 | 12 |
+| CAS I | 2.753,42 | 19 |
+| CAS II | 2.386,29 | 20 |
+| CCT V | 3.314,30 | 50 |
+| CCT IV | 2.421,96 | 71 |
+| CCT III | 1.228,94 | 105 |
+| CCT II | 1.083,38 | 15 |
+| CCT I | 959,29 | 12 |

@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALL
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.422991/2017-65</p></td><td><p>YANARA CUESTA PEREZ</p></td><td><p>2902267</p></td><td><p>BA</p></td><td><p>CURAÇÁ</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.422991/2017-65 | YANARA CUESTA PEREZ | 2902267 | BA | CURAÇÁ |

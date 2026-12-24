@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1327/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1327/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1327"
-sha256_texto: "80bcdf42384e6e8afad1a8ae8d07e9fbebe3ae072d45e7250d55a5fa5deea40b"
+sha256_texto: "08c1b37677fdf883cefd6f6100453f9759ba79cc0e8a5af4dd4cac6061c361d7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 24, de 12 de março de 1998
@@ -27,6 +27,6 @@ Declara que o produto relacionado neste Ato Declaratório, para efeito de cálcu
 
 ------------------------------------------------------------ CGC MARCA CÓDIGO CAPA- LE- COMERCIAL TIPI/NCM CIDADE TRA ------------------------------------------------------------ 00.346.493/0001-16 Catuaba São 2205.10.00 600 ml B Braz ------------------------------------------------------------
 
-<table>    <tbody>      <tr>        <td>          ------------------------------------------------------------  CGC                  MARCA          CÓDIGO       CAPA-   LE-                       COMERCIAL      TIPI/NCM     CIDADE  TRA  ------------------------------------------------------------  00.346.493/0001-16   Catuaba São    2205.10.00   600 ml   B                        Braz  ------------------------------------------------------------        </td>      </tr>    </tbody>  </table>
+------------------------------------------------------------ CGC MARCA CÓDIGO CAPA- LE- COMERCIAL TIPI/NCM CIDADE TRA ------------------------------------------------------------ 00.346.493/0001-16 Catuaba São 2205.10.00 600 ml B Braz ------------------------------------------------------------
 
 EVERARDO MACIEL

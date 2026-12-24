@@ -29,4 +29,7 @@ JOSÉ RICARDO RAMOS ROSENO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>INDICADORES</p></td><td><p>QUANTITATIVO</p><p>DE REFERÊNCIA</p></td><td><p>UNIDADE DE MEDIDA</p></td><td><p>PERÍODO DE AVALIAÇÃO</p></td><td><p>METAS</p></td></tr><tr><td><p>Garantia-Safra</p></td><td><p>1.016.564</p></td><td><p>Nº de agricultores aderidos (unidade)</p></td><td><p>19/11/2017 a 18/11/2018</p></td><td><p>100%</p></td></tr><tr><td><p>Crédito Pronaf</p></td><td><p>1.226.219</p></td><td><p>Nº de operações de crédito do Pronaf (unidade)</p></td><td><p>19/11/2017 a 18/11/2018</p></td><td><p>100%</p></td></tr></table>
+| INDICADORES | QUANTITATIVO<br>DE REFERÊNCIA | UNIDADE DE MEDIDA | PERÍODO DE AVALIAÇÃO | METAS |
+| --- | --- | --- | --- | --- |
+| Garantia-Safra | 1.016.564 | Nº de agricultores aderidos (unidade) | 19/11/2017 a 18/11/2018 | 100% |
+| Crédito Pronaf | 1.226.219 | Nº de operações de crédito do Pronaf (unidade) | 19/11/2017 a 18/11/2018 | 100% |

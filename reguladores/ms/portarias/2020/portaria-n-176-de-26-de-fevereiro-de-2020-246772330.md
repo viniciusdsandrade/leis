@@ -45,4 +45,16 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCEDIMENTO:</p></td><td><p>03.01.01.024-2 DISPENSAÇÃO DE MEDICAMENTOS</p></td></tr><tr><td><p>Descrição</p></td><td><p>Conjunto de ações realizadas pelo profissional farmacêutico relativo ao fornecimento e à orientação para o uso racional de medicamentos, mediante a apresentação de prescrição por profissional habilitado, como parte integrante da Clínica Farmacêutica.</p></td></tr><tr><td><p>Complexidade</p></td><td><p>Não se aplica</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>Assistência Farmacêutica</p></td></tr><tr><td><p>Sexo</p></td><td><p>Masculino; Feminino</p></td></tr><tr><td><p>Idade mínima</p></td><td><p>0 meses</p></td></tr><tr><td><p>Idade máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor do Serviço Ambulatorial (SA)</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor do Serviço Hospitalar (SH)</p></td><td><p>0,00</p></td></tr><tr><td><p>Valor do Serviço Profissional (SP)</p></td><td><p>0,00</p></td></tr><tr><td><p>Família CBO</p></td><td><p>2234-Farmacêuticos</p></td></tr><tr><td><p>Renases</p></td><td><p>023 Orientação Farmacêutica na Dispensação de Medicamentos.</p></td></tr></table>
+| PROCEDIMENTO: | 03.01.01.024-2 DISPENSAÇÃO DE MEDICAMENTOS |
+| --- | --- |
+| Descrição | Conjunto de ações realizadas pelo profissional farmacêutico relativo ao fornecimento e à orientação para o uso racional de medicamentos, mediante a apresentação de prescrição por profissional habilitado, como parte integrante da Clínica Farmacêutica. |
+| Complexidade | Não se aplica |
+| Tipo de Financiamento | Assistência Farmacêutica |
+| Sexo | Masculino; Feminino |
+| Idade mínima | 0 meses |
+| Idade máxima | 130 Anos |
+| Valor do Serviço Ambulatorial (SA) | 0,00 |
+| Valor do Serviço Hospitalar (SH) | 0,00 |
+| Valor do Serviço Profissional (SP) | 0,00 |
+| Família CBO | 2234-Farmacêuticos |
+| Renases | 023 Orientação Farmacêutica na Dispensação de Medicamentos. |

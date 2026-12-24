@@ -27,4 +27,8 @@ MARCELO HENRIQUE DE MELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE / RG</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td><td><p>PROCESSO DE DESLIGAMENTO</p></td></tr><tr><td><p>MARÍA CARIDAD MORALES GONZÁLEZ</p></td><td><p>G143160-Q</p></td><td><p>3502189</p></td><td><p>25000.071781/2015-32</p></td><td><p>25000.078422/2018-59</p></td></tr><tr><td><p>RAYMEE ARENCIBIA CUÑA</p></td><td><p>G325003-U</p></td><td><p>2301057</p></td><td><p>25000.016138/2017-16</p></td><td><p>25000.062062/2018-73</p></td></tr><tr><td><p>RAUL ALBERTO RODRIGUEZ GARCIA</p></td><td><p>V969401Y</p></td><td><p>5100039</p></td><td><p>25000.216386/2013-23</p></td><td><p>25000.078400/2018-99</p></td></tr></table>
+| NOME | RNE / RG | RMS | PROCESSO/SIPAR | PROCESSO DE DESLIGAMENTO |
+| --- | --- | --- | --- | --- |
+| MARÍA CARIDAD MORALES GONZÁLEZ | G143160-Q | 3502189 | 25000.071781/2015-32 | 25000.078422/2018-59 |
+| RAYMEE ARENCIBIA CUÑA | G325003-U | 2301057 | 25000.016138/2017-16 | 25000.062062/2018-73 |
+| RAUL ALBERTO RODRIGUEZ GARCIA | V969401Y | 5100039 | 25000.216386/2013-23 | 25000.078400/2018-99 |

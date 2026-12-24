@@ -35,4 +35,8 @@ GLEISSON CARDOSO RUBIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>ESCOLARIDADE</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista Ambiental</p></td>      <td rowspan="1" colspan="1"><p>NS</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico Ambiental</p></td>      <td rowspan="1" colspan="1"><p>NI</p></td>      <td rowspan="1" colspan="1"><p>110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>171</p></td>     </tr>    </tbody>   </table>
+| CARGO | ESCOLARIDADE | QUANTIDADE |
+| --- | --- | --- |
+| Analista Ambiental | NS | 61 |
+| Técnico Ambiental | NI | 110 |
+| TOTAL |  | 171 |

@@ -117,4 +117,20 @@ DISTRIBUIÇÃO DAS MODALIDADES ESPORTIVAS
 
 ENTRE AS COMISSÕES DE DESPORTOS DAS FORÇAS ARMADAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Comissão de Desportos</p><p>da Marinha</p></td>      <td rowspan="1" colspan="1"><p>Comissão de Desportos</p><p>do Exército</p></td>      <td rowspan="1" colspan="1"><p>Comissão de Desportos da</p><p>Aeronáutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Boxe</p></td>      <td rowspan="1" colspan="1"><p>Caratê</p></td>      <td rowspan="1" colspan="1"><p>Atletismo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Canoagem</p></td>      <td rowspan="1" colspan="1"><p>Escalada esportiva</p></td>      <td rowspan="1" colspan="1"><p>Basquete</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Futebol feminino</p></td>      <td rowspan="1" colspan="1"><p>Esgrima</p></td>      <td rowspan="1" colspan="1"><p>Basquete 3x3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Golfe</p></td>      <td rowspan="1" colspan="1"><p>Futebol masculino</p></td>      <td rowspan="1" colspan="1"><p>Ciclismo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Judô feminino</p></td>      <td rowspan="1" colspan="1"><p>Hipismo</p></td>      <td rowspan="1" colspan="1"><p>Cross country</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Levantamento de peso</p></td>      <td rowspan="1" colspan="1"><p>Judô masculino</p></td>      <td rowspan="1" colspan="1"><p>Funcional fitness</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nado artístico</p></td>      <td rowspan="1" colspan="1"><p>Natação</p></td>      <td rowspan="1" colspan="1"><p>Ginástica artística</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pentatlo naval</p></td>      <td rowspan="1" colspan="1"><p>Orientação</p></td>      <td rowspan="1" colspan="1"><p>Jiu-jitsu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Remo</p></td>      <td rowspan="1" colspan="1"><p>Paraquedismo</p></td>      <td rowspan="1" colspan="1"><p>Maratonas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saltos ornamentais</p></td>      <td rowspan="1" colspan="1"><p>Pentatlo militar</p></td>      <td rowspan="1" colspan="1"><p>Natação em águas abertas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Salvamento aquático</p></td>      <td rowspan="1" colspan="1"><p>Pentatlo moderno</p></td>      <td rowspan="1" colspan="1"><p>Pentatlo aeronáutico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taekwondo</p></td>      <td rowspan="1" colspan="1"><p>Tiro</p></td>      <td rowspan="1" colspan="1"><p>Tiro com arco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vela</p></td>      <td rowspan="1" colspan="1"><p>Triatlo</p></td>      <td rowspan="1" colspan="1"><p>Vôlei sentado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vôlei de praia</p></td>      <td rowspan="1" colspan="1"><p>Vôlei</p></td>      <td rowspan="1" colspan="1"><p>---</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Wrestling</p></td>      <td rowspan="1" colspan="1"><p>---</p></td>      <td rowspan="1" colspan="1"><p>---</p></td>     </tr>    </tbody>   </table>
+| Comissão de Desportos<br>da Marinha | Comissão de Desportos<br>do Exército | Comissão de Desportos da<br>Aeronáutica |
+| --- | --- | --- |
+| Boxe | Caratê | Atletismo |
+| Canoagem | Escalada esportiva | Basquete |
+| Futebol feminino | Esgrima | Basquete 3x3 |
+| Golfe | Futebol masculino | Ciclismo |
+| Judô feminino | Hipismo | Cross country |
+| Levantamento de peso | Judô masculino | Funcional fitness |
+| Nado artístico | Natação | Ginástica artística |
+| Pentatlo naval | Orientação | Jiu-jitsu |
+| Remo | Paraquedismo | Maratonas |
+| Saltos ornamentais | Pentatlo militar | Natação em águas abertas |
+| Salvamento aquático | Pentatlo moderno | Pentatlo aeronáutico |
+| Taekwondo | Tiro | Tiro com arco |
+| Vela | Triatlo | Vôlei sentado |
+| Vôlei de praia | Vôlei | --- |
+| Wrestling | --- | --- |

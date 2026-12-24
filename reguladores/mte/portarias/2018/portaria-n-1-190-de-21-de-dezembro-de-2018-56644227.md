@@ -117,4 +117,7 @@ CPF: (XXX.XXX.XXX-XX) RG:
 
 Testemunhas:
 
-<table><tr><td><p>NOME:</p></td><td></td><td><p>NOME:</p></td><td></td></tr><tr><td><p>CPF:</p></td><td></td><td><p>CPF:</p></td><td></td></tr><tr><td><p>RG:</p></td><td></td><td><p>RG:</p></td><td></td></tr></table>
+| NOME: | NOME: |
+| --- | --- |
+| CPF: | CPF: |
+| RG: | RG: |

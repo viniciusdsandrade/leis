@@ -109,10 +109,32 @@ JORGE RODRIGO ARAÚJO MESSIAS
 
 ## ANEXO I — LEVANTAMENTO DA NECESSIDADE DE VAGAS PARA FINS DE CONCURSO PÚBLICO DO QUADRO TÉCNICO DA AGU
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO DE VAGAS - AGU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão de Direção</p></td>      <td rowspan="1" colspan="1"><p>Solicitado</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete do Advogado-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>63</p></td>      <td rowspan="1" colspan="1"><p>1,321%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria-Geral de Consultoria</p></td>      <td rowspan="1" colspan="1"><p>380</p></td>      <td rowspan="1" colspan="1"><p>7,968%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria-Geral de Contencioso</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>0,231%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Consultoria-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>511</p></td>      <td rowspan="1" colspan="1"><p>10,715%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corregedoria-Geral da Advocacia da União</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>0,336%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procuradoria-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>647</p></td>      <td rowspan="1" colspan="1"><p>13,567%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procuradoria-Geral Federal</p></td>      <td rowspan="1" colspan="1"><p>3.079</p></td>      <td rowspan="1" colspan="1"><p>64,563%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Escola Superior da Advocacia-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>1,300%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>4.769</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">QUADRO DE VAGAS - AGU</td></tr>
+<tr><td>Órgão de Direção</td><td>Solicitado</td><td>Percentual</td></tr>
+<tr><td>Gabinete do Advogado-Geral da União</td><td>63</td><td>1,321%</td></tr>
+<tr><td>Secretaria-Geral de Consultoria</td><td>380</td><td>7,968%</td></tr>
+<tr><td>Secretaria-Geral de Contencioso</td><td>11</td><td>0,231%</td></tr>
+<tr><td>Consultoria-Geral da União</td><td>511</td><td>10,715%</td></tr>
+<tr><td>Corregedoria-Geral da Advocacia da União</td><td>16</td><td>0,336%</td></tr>
+<tr><td>Procuradoria-Geral da União</td><td>647</td><td>13,567%</td></tr>
+<tr><td>Procuradoria-Geral Federal</td><td>3.079</td><td>64,563%</td></tr>
+<tr><td>Escola Superior da Advocacia-Geral da União</td><td>62</td><td>1,300%</td></tr>
+<tr><td>Total</td><td>4.769</td><td>-</td></tr>
+</table>
 
 ## ANEXO II — DISTRIBUIÇÃO DO LIMITE ORÇAMENTÁRIO PARA CESSÕES E REQUISIÇÕES QUE IMPLIQUEM REEMBOLSO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão de Direção</p></td>      <td rowspan="1" colspan="1"><p>Proporção*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procuradoria-Geral Federal</p></td>      <td rowspan="1" colspan="1"><p>50,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procuradoria-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>24,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Consultoria-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>3,80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Escola Superior da Advocacia-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>1,80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corregedoria-Geral da Advocacia da União</p></td>      <td rowspan="1" colspan="1"><p>0,80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete do Advogado-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>2,01%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria-Geral de Contencioso</p></td>      <td rowspan="1" colspan="1"><p>0,50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria-Geral de Consultoria</p></td>      <td rowspan="1" colspan="1"><p>17,09%</p></td>     </tr>    </tbody>   </table>
+| Órgão de Direção | Proporção\* |
+| --- | --- |
+| Procuradoria-Geral Federal | 50,00% |
+| Procuradoria-Geral da União | 24,00% |
+| Consultoria-Geral da União | 3,80% |
+| Escola Superior da Advocacia-Geral da União | 1,80% |
+| Corregedoria-Geral da Advocacia da União | 0,80% |
+| Gabinete do Advogado-Geral da União | 2,01% |
+| Secretaria-Geral de Contencioso | 0,50% |
+| Secretaria-Geral de Consultoria | 17,09% |
 
 Referência: Portaria Conjunta MGI/MPO Nº 61/2023 ou norma posterior que a atualizar.

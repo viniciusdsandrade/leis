@@ -21,7 +21,9 @@ O PRÓ-REITOR DE GESTÃO DE PESSOAS DA UNIVERSIDADE FEDERAL DE UBERLÂNDIA no us
 
 **Art. 1º** PRORROGAR, por mais 01 (um) ano o prazo de validade dos Concursos Públicos e Processos Seletivos Simplificados regidos pelos seguintes editais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número do edital</p></td>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área/Subárea</p></td>      <td rowspan="1" colspan="1"><p>Publicação da homologação</p></td>      <td rowspan="1" colspan="1"><p>Validade inicial</p></td>      <td rowspan="1" colspan="1"><p>Novo prazo de validade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edital PROGEP nº 125/2023</p></td>      <td rowspan="1" colspan="1"><p>Processo Seletivo Simplificado - Profº Visitante</p></td>      <td rowspan="1" colspan="1"><p>Instituto de Ciências Agrárias</p></td>      <td rowspan="1" colspan="1"><p>Recursos Florestais e Engenharia Florestal/Silvicultura</p></td>      <td rowspan="1" colspan="1"><p>08/11/2023</p></td>      <td rowspan="1" colspan="1"><p>13/12/2024</p></td>      <td rowspan="1" colspan="1"><p>13/12/2025</p></td>     </tr>    </tbody>   </table>
+| Número do edital | Tipo | Unidade | Área/Subárea | Publicação da homologação | Validade inicial | Novo prazo de validade |
+| --- | --- | --- | --- | --- | --- | --- |
+| Edital PROGEP nº 125/2023 | Processo Seletivo Simplificado - Profº Visitante | Instituto de Ciências Agrárias | Recursos Florestais e Engenharia Florestal/Silvicultura | 08/11/2023 | 13/12/2024 | 13/12/2025 |
 
 **Art. 2º** Esta Portaria entra em vigor nesta data.
 

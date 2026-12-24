@@ -383,7 +383,10 @@ IFPI - Campus &lt;nome>
 
 TESTEMUNHAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSINATURA</p></td>      <td rowspan="1" colspan="1"><p>ASSINATURA</p></td>     </tr>    </tbody>   </table>
+| NOME | NOME |
+| --- | --- |
+| CPF | CPF |
+| ASSINATURA | ASSINATURA |
 
 ## ANEXO II — CARTA DE APRESENTAÇÃO
 
@@ -409,31 +412,165 @@ Curso - campus &lt; nome>
 
 Campus &lt; nome >
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FICHA DE IDENTIFICAÇÃO DOS PARTÍCIPES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MODALIDADE DO ESTÁGIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTÁGIO OBRIGATÓRIO</p></td>     </tr>    </tbody>   </table>
+FICHA DE IDENTIFICAÇÃO DOS PARTÍCIPES
+
+MODALIDADE DO ESTÁGIO
+
+ESTÁGIO OBRIGATÓRIO
 
 \* Protocolar solicitação mediante documentos apontados no regulamento dos Estágios dos Cursos Presenciais de bacharelado e Superiores de Tecnologia do IFPI.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>UNIDADE CONCEDENTE DO ESTÁGIO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA DE ATIVIDADE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ENDEREÇO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAIRRO:</p></td>      <td rowspan="1" colspan="1"><p>CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CIDADE/UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CONTATOS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>E-MAIL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>REPRESENTANTE DA UNIDADE CONCEDENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CARGO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>RG/ÓRGÃO EXPEDIDOR/UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PROFESSOR SUPERVISOR DA UNIDADE CONCEDENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ENDEREÇO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>BAIRRO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CIDADE/UF:</p></td>      <td rowspan="1" colspan="1"><p>CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CONTATOS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ESTAGIÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>UNIDADE CONCEDENTE DO ESTÁGIO</strong></td></tr>
+<tr><td colspan="2">NOME:</td></tr>
+<tr><td colspan="2">CNPJ:</td></tr>
+<tr><td colspan="2">ÁREA DE ATIVIDADE:</td></tr>
+<tr><td colspan="2">ENDEREÇO:</td></tr>
+<tr><td>BAIRRO:</td><td>CEP:</td></tr>
+<tr><td colspan="2">CIDADE/UF:</td></tr>
+<tr><td colspan="2">CONTATOS:</td></tr>
+<tr><td colspan="2">E-MAIL:</td></tr>
+<tr><td colspan="2">REPRESENTANTE DA UNIDADE CONCEDENTE</td></tr>
+<tr><td colspan="2">NOME:</td></tr>
+<tr><td colspan="2">CARGO:</td></tr>
+<tr><td colspan="2">CPF:</td></tr>
+<tr><td colspan="2">RG/ÓRGÃO EXPEDIDOR/UF:</td></tr>
+<tr><td colspan="2">PROFESSOR SUPERVISOR DA UNIDADE CONCEDENTE</td></tr>
+<tr><td colspan="2">NOME:</td></tr>
+<tr><td colspan="2">ENDEREÇO:</td></tr>
+<tr><td colspan="2">BAIRRO:</td></tr>
+<tr><td>CIDADE/UF:</td><td>CEP:</td></tr>
+<tr><td colspan="2">CONTATOS:</td></tr>
+<tr><td colspan="2">ESTAGIÁRIO</td></tr>
+<tr><td colspan="2"></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO:</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TURMA:</p></td>      <td rowspan="1" colspan="1"><p>TURNO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENDEREÇO:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAIRRO:</p></td>      <td rowspan="1" colspan="1"><p>CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CIDADE/UF:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTATOS:</p></td>      <td rowspan="1" colspan="1"><p>E-MAIL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>RG/ÓRGÃO EXPEDIDOR/UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DATA DO INÍCIO DO ESTÁGIO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ESPAÇO DE ATUAÇÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ATIVIDADES QUE DESENVOLVERÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DURAÇÃO DO ESTÁGIO: ( ) HORAS ( ) MESES ( ) ANOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PRORROGAÇÃO: ( ) HORAS ( ) MESES ( ) ANOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>HORÁRIO DE ESTÁGIO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>DIAS DA SEMANA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>SEGURADORA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ENDEREÇO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAIRRO:</p></td>      <td rowspan="1" colspan="1"><p>CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CIDADE/UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CONTATOS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DA APÓLICE:</p></td>      <td rowspan="1" colspan="1"><p>VALOR:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>NOME:</td><td></td></tr>
+<tr><td>CURSO:</td><td>MATRÍCULA:</td></tr>
+<tr><td>TURMA:</td><td>TURNO:</td></tr>
+<tr><td>ENDEREÇO:</td><td></td></tr>
+<tr><td>BAIRRO:</td><td>CEP:</td></tr>
+<tr><td>CIDADE/UF:</td><td></td></tr>
+<tr><td>CONTATOS:</td><td>E-MAIL:</td></tr>
+<tr><td colspan="2">CPF:</td></tr>
+<tr><td colspan="2">RG/ÓRGÃO EXPEDIDOR/UF:</td></tr>
+<tr><td colspan="2">DATA DO INÍCIO DO ESTÁGIO:</td></tr>
+<tr><td colspan="2">ESPAÇO DE ATUAÇÃO:</td></tr>
+<tr><td colspan="2">ATIVIDADES QUE DESENVOLVERÁ</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">DURAÇÃO DO ESTÁGIO: ( ) HORAS ( ) MESES ( ) ANOS</td></tr>
+<tr><td colspan="2">PRORROGAÇÃO: ( ) HORAS ( ) MESES ( ) ANOS</td></tr>
+<tr><td colspan="2">HORÁRIO DE ESTÁGIO:</td></tr>
+<tr><td colspan="2">DIAS DA SEMANA:</td></tr>
+<tr><td colspan="2">SEGURADORA</td></tr>
+<tr><td colspan="2">NOME:</td></tr>
+<tr><td colspan="2">ENDEREÇO:</td></tr>
+<tr><td>BAIRRO:</td><td>CEP:</td></tr>
+<tr><td colspan="2">CIDADE/UF:</td></tr>
+<tr><td colspan="2">CONTATOS:</td></tr>
+<tr><td>Nº DA APÓLICE:</td><td>VALOR:</td></tr>
+</table>
 
 CARIMBO E ASSINATURA DO RESPONSÁVEL PELA INSTITUIÇÃO
 
 ## ANEXO III — FICHA DE SUPERVISÃO DE ESTÁGIO CURRICULAR SUPERVISIONADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ESTAGIÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CAMPUS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATRÍCULA:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO:</p></td>      <td rowspan="1" colspan="1"><p>DISCIPLINA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ENDEREÇO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAIRRO:</p></td>      <td rowspan="1" colspan="1"><p>CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CIDADE:</p></td>      <td rowspan="1" colspan="1"><p>ESTADO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FONE (S):</p></td>      <td rowspan="1" colspan="1"><p>E-MAIL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANO/PERÍODO:</p></td>      <td rowspan="1" colspan="1"><p>TURNO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PROFESSOR ORIENTADOR:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ESTAGIÁRIO</td></tr>
+<tr><td colspan="2">NOME:</td></tr>
+<tr><td colspan="2">CAMPUS:</td></tr>
+<tr><td>MATRÍCULA:</td><td>CPF:</td></tr>
+<tr><td>CURSO:</td><td>DISCIPLINA:</td></tr>
+<tr><td colspan="2">ENDEREÇO:</td></tr>
+<tr><td>BAIRRO:</td><td>CEP:</td></tr>
+<tr><td>CIDADE:</td><td>ESTADO:</td></tr>
+<tr><td>FONE (S):</td><td>E-MAIL:</td></tr>
+<tr><td>ANO/PERÍODO:</td><td>TURNO:</td></tr>
+<tr><td colspan="2">PROFESSOR ORIENTADOR:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FONE (S):</p></td>      <td rowspan="1" colspan="1"><p>E-MAIL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ENDEREÇO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAIRRO:</p></td>      <td rowspan="1" colspan="1"><p>CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CIDADE:</p></td>      <td rowspan="1" colspan="1"><p>ESTADO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PROFESSOR SUPERVISOR DO ESTÁGIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PERÍODO DO ESTÁGIO:</p></td>      <td rowspan="1" colspan="1"><p>CARGA HORÁRIA SEMANAL:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">NOME:</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>FONE (S):</td><td>E-MAIL:</td></tr>
+<tr><td colspan="2">ÁREA:</td></tr>
+<tr><td colspan="2">ENDEREÇO:</td></tr>
+<tr><td>BAIRRO:</td><td>CEP:</td></tr>
+<tr><td>CIDADE:</td><td>ESTADO:</td></tr>
+<tr><td colspan="2">PROFESSOR SUPERVISOR DO ESTÁGIO</td></tr>
+<tr><td>PERÍODO DO ESTÁGIO:</td><td>CARGA HORÁRIA SEMANAL:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MODALIDADE DE</p><p>ESTÁGIO</p></td>      <td rowspan="1" colspan="1"><p>OBRIGATÓRIO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>NÃO</p><p>OBRIGATÓRIO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| MODALIDADE DE<br>ESTÁGIO | OBRIGATÓRIO | NÃO<br>OBRIGATÓRIO |
+| --- | --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FREQUÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INÍCIO DO ESTÁGIO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TÉRMINO DO ESTÁGIO:</p></td>     </tr>    </tbody>   </table>
+FREQUÊNCIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>ATIVIDADES DESENVOLVIDAS</p></td>      <td rowspan="1" colspan="1"><p>CH</p></td>      <td rowspan="1" colspan="1"><p>RUBRICA DO REPRESENTANTE DA</p><p>UNIDADE CONCEDENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL DE HORAS ESTAGIADAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+INÍCIO DO ESTÁGIO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>ITENS AVALIADOS (NOTA DE 0 A 10)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Assiduidade.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Conhecimento na área.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Pontualidade.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cuidado com materiais e</p><p>equipamentos.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Disciplina.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Senso de organização.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Interesse.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Criatividade.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Iniciativa.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Entusiasmo e dinamismo.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Responsabilidade.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Capacidade para administrar</p><p>situações ou conflitos.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Relacionamento.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Conhecimentos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>contextualizados.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Tratamento</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>cordial e atenção</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>a todos os alunos.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Comunicação</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>com clareza do</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>desenvolvimento</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>das atividades.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Observações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Promove respeito</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mútuo</p></td>      <td rowspan="1" colspan="1"><p>no</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ambiente</p></td>      <td rowspan="1" colspan="1"><p>de</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>trabalho.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Conhecimentos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>gerais.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cuidado</p></td>      <td rowspan="1" colspan="1"><p>com</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>materiais</p></td>      <td rowspan="1" colspan="1"><p>e</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>equipamentos.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Senso</p></td>      <td rowspan="1" colspan="1"><p>de</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>organização.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>    </tbody>   </table>
+TÉRMINO DO ESTÁGIO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>PARA USO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO PIAUÍ (IFPI)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PARECER</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) DEFIRO</p></td>      <td rowspan="1" colspan="1"><p>O estagiário atendeu aos requisitos exigidos pela Supervisão de Estágio, estando apto a avançar no seu</p><p>processo de formação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) INDEFIRO</p></td>      <td rowspan="1" colspan="1"><p>MOTIVO:</p><p>Cidade - PI, dia de mês de ano</p><p>______________________________</p><p>Assinatura do professor Orientador do Estágio Supervisionado</p><p>______________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Assinatura do Coordenador do Curso</p><p>AUTORIZADO PARA A PRÓXIMA ETAPA DO ESTÁGIO</p><p>EM DIA DE MÊS DE ANO</p><p>_______________________________</p><p>SIE-E/COORDENADOR DE EXTENSÃO</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>DATA</td><td>ATIVIDADES DESENVOLVIDAS</td><td>CH</td><td>RUBRICA DO REPRESENTANTE DA<br>UNIDADE CONCEDENTE</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">TOTAL DE HORAS ESTAGIADAS</td><td></td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td colspan="5">ITENS AVALIADOS (NOTA DE 0 A 10)</td></tr>
+<tr><td colspan="2">Assiduidade.</td><td></td><td>Conhecimento na área.</td><td></td></tr>
+<tr><td colspan="2">Pontualidade.</td><td></td><td>Cuidado com materiais e<br>equipamentos.</td><td></td></tr>
+<tr><td colspan="2">Disciplina.</td><td></td><td>Senso de organização.</td><td></td></tr>
+<tr><td colspan="2">Interesse.</td><td></td><td>Criatividade.</td><td></td></tr>
+<tr><td colspan="2">Iniciativa.</td><td></td><td>Entusiasmo e dinamismo.</td><td></td></tr>
+<tr><td colspan="2">Responsabilidade.</td><td></td><td>Capacidade para administrar<br>situações ou conflitos.</td><td></td></tr>
+<tr><td colspan="2">Relacionamento.</td><td></td><td>TOTAL</td><td></td></tr>
+<tr><td colspan="2">Conhecimentos</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2">contextualizados.</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2">Tratamento</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2">cordial e atenção</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2">a todos os alunos.</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2">Comunicação</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2">com clareza do</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2">desenvolvimento</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2">das atividades.</td><td></td><td colspan="2">Observações</td></tr>
+<tr><td colspan="2">Promove respeito</td><td></td><td colspan="2"></td></tr>
+<tr><td>mútuo</td><td>no</td><td></td><td colspan="2"></td></tr>
+<tr><td>ambiente</td><td>de</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2">trabalho.</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2">Conhecimentos</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2">gerais.</td><td></td><td colspan="2"></td></tr>
+<tr><td>Cuidado</td><td>com</td><td></td><td colspan="2"></td></tr>
+<tr><td>materiais</td><td>e</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2">equipamentos.</td><td></td><td colspan="2"></td></tr>
+<tr><td>Senso</td><td>de</td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="2">organização.</td><td></td><td colspan="2"></td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td colspan="2">PARA USO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO PIAUÍ (IFPI)</td></tr>
+<tr><td colspan="2">PARECER</td></tr>
+<tr><td>( ) DEFIRO</td><td>O estagiário atendeu aos requisitos exigidos pela Supervisão de Estágio, estando apto a avançar no seu<br>processo de formação.</td></tr>
+<tr><td>( ) INDEFIRO</td><td>MOTIVO:<br>Cidade - PI, dia de mês de ano<br>______________________________<br>Assinatura do professor Orientador do Estágio Supervisionado<br>______________________________</td></tr>
+<tr><td></td><td>Assinatura do Coordenador do Curso<br>AUTORIZADO PARA A PRÓXIMA ETAPA DO ESTÁGIO<br>EM DIA DE MÊS DE ANO<br>_______________________________<br>SIE-E/COORDENADOR DE EXTENSÃO</td></tr>
+</table>
 
 ## ANEXO IV — RELATÓRIO DE ESTÁGIO
 

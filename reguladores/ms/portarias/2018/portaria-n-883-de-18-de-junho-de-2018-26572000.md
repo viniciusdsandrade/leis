@@ -33,7 +33,11 @@ Considerando os dados e documentos encaminhados pela Comissão Intergestores Bip
 
 **§ 1º** O total do recurso MAC anual do Estado do Paraná fica assim distribuído:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Destinação</p> 			</td> 			<td> 			<p>Valor Anual</p>  			<p>(R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Fundo Estadual de Saúde</p> 			</td> 			<td> 			<p>1.058.884.427,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Fundos Municipais de Saúde</p> 			</td> 			<td> 			<p>1.644.800.027,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL</p> 			</td> 			<td> 			<p>2.703.684.454,70</p> 			</td> 		</tr> 	</tbody> </table>
+| Destinação | Valor Anual<br>(R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | 1.058.884.427,02 |
+| Fundos Municipais de Saúde | 1.644.800.027,68 |
+| TOTAL | 2.703.684.454,70 |
 
 **§ 2º** O estado e os municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br.
 

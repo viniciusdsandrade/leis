@@ -21,7 +21,9 @@ O SUPERINTENDENTE DE PADRÕES OPERACIONAIS SUBSTITUTO, no uso da atribuição qu
 
 **Art. 1º** Credenciar, por prazo indeterminado, o examinador Marcos Baeta Campos, CANAC 116575, para realização de exames de proficiência técnica previstos no Regulamento Brasileiro da Aviação Civil - RBAC nº 61, de acordo com os critérios da Instrução Suplementar nº 00-002 (IS nº 00-002), conforme estabelecido abaixo:
 
-<table><tr></tr><tr><td><p>Área</p></td><td><p>Aeródromos abrangidos</p></td><td><p>Prerrogativas e limitações</p></td></tr><tr><td><p>Belo Horizonte</p></td><td><p>SBBH, SBCF, SBPR</p></td><td><p>Realizar exames de proficiência para a concessão, convalidação e revalidação das seguintes licenças e habilitações: PP, PC, PLA, MLTE, MNTE e IFRA, em aviões de classe</p></td></tr></table>
+| Área | Aeródromos abrangidos | Prerrogativas e limitações |
+| --- | --- | --- |
+| Belo Horizonte | SBBH, SBCF, SBPR | Realizar exames de proficiência para a concessão, convalidação e revalidação das seguintes licenças e habilitações: PP, PC, PLA, MLTE, MNTE e IFRA, em aviões de classe |
 
 **Art. 2º** A ANAC designará previamente, por intermédio de comunicação eletrônica, os exames de proficiência técnica que deverão ser aplicados pelo examinador credenciado.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54402/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54402/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54402"
-sha256_texto: "9010b06e9bf8c55a1742dbd33f0ff89302020b1fbde4225e9edf9cef96f0ae4b"
+sha256_texto: "40621220e5f7aa45bdbe48d630b121b46bd32c36c5ad2d6126ef1804830ae34c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CBA nº 126, de 22 de julho de 2014
@@ -25,7 +25,9 @@ A Delegada da Receita Federal em Cuiabá-MT, no uso da atribuição que lhe conf
 
 **Art. 1º** Incluído no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALEXANDRE  			PEREIRA MOREIRA</p>  		</td>  		<td>  			<p>001.826.331-36</p>  		</td>  		<td>  			<p>10960.720050/2014-16</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ALEXANDRE PEREIRA MOREIRA | 001.826.331-36 | 10960.720050/2014-16 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação
 

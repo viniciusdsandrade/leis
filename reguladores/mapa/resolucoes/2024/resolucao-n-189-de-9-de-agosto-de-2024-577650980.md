@@ -23,7 +23,14 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Negar, por maioria na votação, os recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref. Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.020542/2022-28</p></td>      <td rowspan="1" colspan="1"><p>Cintia Elieser Maia Conceicao</p></td>      <td rowspan="1" colspan="1"><p>20211454668</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.020794/2022-57</p></td>      <td rowspan="1" colspan="1"><p>Francisca Galdino De Lucena</p></td>      <td rowspan="1" colspan="1"><p>20210533774</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.020806/2022-43</p></td>      <td rowspan="1" colspan="1"><p>Francisco Machado Da Silva</p></td>      <td rowspan="1" colspan="1"><p>20210535824</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.020508/2022-53</p></td>      <td rowspan="1" colspan="1"><p>Maria Rosa Da Maia</p></td>      <td rowspan="1" colspan="1"><p>20211102321</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>21066.020804/2022-54</p></td>      <td rowspan="1" colspan="1"><p>Reilta Jacome De Lira Silva</p></td>      <td rowspan="1" colspan="1"><p>20210770587</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>21066.020748/2022-58</p></td>      <td rowspan="1" colspan="1"><p>Roberto Tadioto</p></td>      <td rowspan="1" colspan="1"><p>20210856936</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref. Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.020542/2022-28 | Cintia Elieser Maia Conceicao | 20211454668 | Mais |
+| 2 | 21066.020794/2022-57 | Francisca Galdino De Lucena | 20210533774 | Mais |
+| 3 | 21066.020806/2022-43 | Francisco Machado Da Silva | 20210535824 | Mais |
+| 4 | 21066.020508/2022-53 | Maria Rosa Da Maia | 20211102321 | Mais |
+| 5 | 21066.020804/2022-54 | Reilta Jacome De Lira Silva | 20210770587 | Mais |
+| 6 | 21066.020748/2022-58 | Roberto Tadioto | 20210856936 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56526/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56526/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56526"
-sha256_texto: "7ca41d7342eba23d65c58010b2814d54d404dca8b91f2348145d04f70c3b4636"
+sha256_texto: "6ed1c6a0bfaeb6d1a611ff60ccef92f6dfda404130e6b3f9196c9701a49fb362"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 276, de 24 de setembro de 2014
@@ -27,6 +27,18 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>420</p>  		</td>  		<td>  			<p>70</p>  		</td>  		<td>  			<p> Xaino  			  			</p>  		</td>  		<td>  			<p>Vinho  			tinto português, em caixas de 6 garrafas de 750 ml, 14,5%  			Vol, safra 2011.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90</p>  		</td>  		<td>  			<p>15</p>  		</td>  		<td>  			<p>Xaino  			Reserva   			</p>  		</td>  		<td>  			<p>Vinho  			tinto português, em caixas de 6 garrafas de 750 ml, 13,5%  			Vol, safra 2010.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>720</p>  		</td>  		<td>  			<p>120</p>  		</td>  		<td>  			<p>Xaino  			Selection   			</p>  		</td>  		<td>  			<p>Vinho  			tinto português, em caixas de 6 garrafas de 750 ml, 14,5%  			Vol, safra 2011.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90</p>  		</td>  		<td>  			<p>15</p>  		</td>  		<td>  			<p>Kasta  			  			</p>  		</td>  		<td>  			<p>Vinho  			tinto português, em caixas de 6 garrafas de 750 ml, 13,5%  			Vol, safra 2013.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>510</p>  		</td>  		<td>  			<p>85</p>  		</td>  		<td>  			<p>Kasta  			  			</p>  		</td>  		<td>  			<p>Vinho  			tinto português, em caixas de 6 garrafas de 750 ml, 13,5%  			Vol, safra 2012.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>204</p>  		</td>  		<td>  			<p>34</p>  		</td>  		<td>  			<p>Quinta  			Vale D’Aldeia    			</p>  		</td>  		<td>  			<p>Vinho  			branco português, em caixas de 6 garrafas de 750 ml, 13,5%  			Vol, safra 2013.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>150</p>  		</td>  		<td>  			<p>25</p>  		</td>  		<td>  			<p>Quinta  			Vale D’ Aldeia   			</p>  		</td>  		<td>  			<p>Vinho  			rosé português, em caixas de 6 garrafas de 750 ml,  			13,5% Vol, safra 2013.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>78</p>  		</td>  		<td>  			<p>13</p>  		</td>  		<td>  			<p>Quinta  			Vale D’ Aldeia Grande Reserva   			</p>  		</td>  		<td>  			<p>Vinho  			tinto português, em caixas de 6 garrafas de 750 ml, 15% Vol,  			safra 2011.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8</p>  		</td>  		<td>  			<p>8</p>  		</td>  		<td>  			<p>Xaino  			Reserva   			</p>  		</td>  		<td>  			<p>Vinho  			tinto português, em caixas de 1 garrafa de 1.500 ml, safra  			2010.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90</p>  		</td>  		<td>  			<p>15</p>  		</td>  		<td>  			<p>Porto  			  			</p>  		</td>  		<td>  			<p>Vinho  			do Porto 10 anos, em caixa de 6 garrafas de 750 ml, 20% Vol.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18</p>  		</td>  		<td>  			<p>3</p>  		</td>  		<td>  			<p>Look’s  			Grande Reserva   			</p>  		</td>  		<td>  			<p>Vinho  			tinto português, em caixas de 6 garrafas de 750 ml, 14,5%  			Vol, safra 2011.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 420 | 70 | Xaino | Vinho tinto português, em caixas de 6 garrafas de 750 ml, 14,5% Vol, safra 2011. |
+| 90 | 15 | Xaino Reserva | Vinho tinto português, em caixas de 6 garrafas de 750 ml, 13,5% Vol, safra 2010. |
+| 720 | 120 | Xaino Selection | Vinho tinto português, em caixas de 6 garrafas de 750 ml, 14,5% Vol, safra 2011. |
+| 90 | 15 | Kasta | Vinho tinto português, em caixas de 6 garrafas de 750 ml, 13,5% Vol, safra 2013. |
+| 510 | 85 | Kasta | Vinho tinto português, em caixas de 6 garrafas de 750 ml, 13,5% Vol, safra 2012. |
+| 204 | 34 | Quinta Vale D’Aldeia | Vinho branco português, em caixas de 6 garrafas de 750 ml, 13,5% Vol, safra 2013. |
+| 150 | 25 | Quinta Vale D’ Aldeia | Vinho rosé português, em caixas de 6 garrafas de 750 ml, 13,5% Vol, safra 2013. |
+| 78 | 13 | Quinta Vale D’ Aldeia Grande Reserva | Vinho tinto português, em caixas de 6 garrafas de 750 ml, 15% Vol, safra 2011. |
+| 8 | 8 | Xaino Reserva | Vinho tinto português, em caixas de 1 garrafa de 1.500 ml, safra 2010. |
+| 90 | 15 | Porto | Vinho do Porto 10 anos, em caixa de 6 garrafas de 750 ml, 20% Vol. |
+| 18 | 3 | Look’s Grande Reserva | Vinho tinto português, em caixas de 6 garrafas de 750 ml, 14,5% Vol, safra 2011. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

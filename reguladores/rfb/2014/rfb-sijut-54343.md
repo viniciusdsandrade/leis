@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54343/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54343/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54343"
-sha256_texto: "caf5b76e3732903403b6a3c54e34275cc82775b504383b162b09648676c78556"
+sha256_texto: "810b58f458dd29d3e4b32be2f757c8c23f89e4cb1f454e3a108843ae1c5797b1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCS nº 15, de 21 de julho de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento p
 
 Relação dos CPF das pessoas físicas excluídas:
 
-<table>  	<col>  	<tr>  		<td>  			<p>505.392.646-87  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>516.999.076-68  			  			</p>  		</td>  	</tr>  </table>
+505.392.646-87
+
+516.999.076-68

@@ -21,6 +21,14 @@ O Pró-Reitor de Desenvolvimento de Pessoas, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 04/2022, publicado no DOU de 21/07/2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Faculdade de Medicina da Bahia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Anestesiologia e Cirurgia</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: MED B45 - Clínica Cirúrgica I - Bases da Cirurgia, MED B47 - Cirurgia do Aparelho Digestivo/Coloproctologia, MED 232 - Internato I em Clínica Cirúrgica, e disciplinas que compõem o Eixo de Urgência e Emergência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Auxiliar</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.072078/22-81</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord. Classif. Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Gabriel Schnitman</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Bernardo Fernandes Canedo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Oddone Freitas Melro Braghiroli</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Faculdade de Medicina da Bahia |
+| --- | --- |
+| Departamento: Anestesiologia e Cirurgia | Área de Conhecimento: MED B45 - Clínica Cirúrgica I - Bases da Cirurgia, MED B47 - Cirurgia do Aparelho Digestivo/Coloproctologia, MED 232 - Internato I em Clínica Cirúrgica, e disciplinas que compõem o Eixo de Urgência e Emergência |
+| Classe: Auxiliar | Regime de Trabalho: 20 horas |
+| Processo: 23066.072078/22-81 | Vagas: 2 |
+| Ord. Classif. Geral | Nome |
+| 1º | Gabriel Schnitman |
+| 2º | Bernardo Fernandes Canedo |
+| 3º | Oddone Freitas Melro Braghiroli |
 
 JEILSON BARRETO ANDRADE

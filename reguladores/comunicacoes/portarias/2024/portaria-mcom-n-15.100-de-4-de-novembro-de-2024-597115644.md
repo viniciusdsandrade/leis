@@ -21,7 +21,9 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observad
 
 **Art. 1º** º Fica outorgada autorização ao TELEVISÃO INDEPENDENTE DE SÃO JOSÉ DO RIO PRETO LTDA., pessoa jurídica inscrita no CNPJ sob o nº 61.413.092/0001-26, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, em caráter primário e com tecnologia digital, utilizando a capacidade ociosa no Programa Digitaliza Brasil, na localidade indicada na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CANAL DIGITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>TOUROS</p></td>      <td rowspan="1" colspan="1"><p>39</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CANAL DIGITAL |
+| --- | --- | --- |
+| RN | TOUROS | 39 |
 
 **Art. 2º** A autorização ora outorgada tem caráter precário e tem por objetivo a retransmissão dos sinais provenientes da TELEVISAO INDEPENDENTE DE SAO JOSE DO RIO PRETO LTDA, pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 61.413.092/0001-26, cuja outorga foi deferida por meio do Decreto nº 99.156, de 12 de MARÇO de 1990, publicado no Diário Oficial da União de 13 de MARÇO de 1990, e ratificado por meio do Decreto Legislativo nº 209, de 24 de OUTUBRO de 1991, publicado no Diário Oficial de 25 de OUTUBRO de 1991, para execução do serviço no município de São José do Rio Preto, estado de São Paulo.
 

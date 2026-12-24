@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54632/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54632/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54632"
-sha256_texto: "05a4e7c7fc0b1ce830b5ce886c811d1f18880eafb5caa11a4e76b86006b95dee"
+sha256_texto: "581797518ba431ed806810875e5ebfa26bbaf8e084de70525305122dd60e7164"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LAG nº 9, de 29 de julho de 2014
@@ -25,6 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM LAGES, no uso das suas atribuições 
 
 Artigo Único. Declarar, com fundamento no art. 3º da IN SRF Nº 1.432, de 26 de dezembro de 2013, CONCEDIDO o REQUERIMENTO DE INCLUSÃO DE NOVOS PRODUTOS AO REGISTRO ESPECIAL DE PRODUTOR, sob o número 09205/008, referente ao estabelecimento da empresa SANJO – COOPERATIVA AGRÍCOLA DE SÃO JOAQUIM, CNPJ nº 01.58775410001-20, situado à Av. Irineu Bornhausen, 677, São Joaquim (SC).
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PRODUTO</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			DO RECIPIENTE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Fino Seco Moscato</p>  		</td>  		<td>  			<p>NOBRESE</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Frisante</p>  		</td>  		<td>  			<p>NOBRESE</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Espumante Natural Brut</p>  		</td>  		<td>  			<p>NOBRESE</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  </table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE |
+| --- | --- | --- |
+| Vinho Branco Fino Seco Moscato | NOBRESE | 750 ml |
+| Vinho Branco Frisante | NOBRESE | 750 ml |
+| Vinho Branco Espumante Natural Brut | NOBRESE | 750 ml |
 
 CARLOS ALBERTO PADLIPSKAS

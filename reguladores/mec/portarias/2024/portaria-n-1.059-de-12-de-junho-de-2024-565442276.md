@@ -21,7 +21,9 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 **Art. 1º** Homologar o resultado do Processo Seletivo objeto do Edital nº 12/2024, de 29/04/2024, publicado no D.O.U. 03/04/2024, considerando os limites previstos no Anexo II do Decreto de 9.739 de 28/03/2019, atualizado pelo Decreto nº 11.211/2022, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Classe/Padrão/Carga Horária</p></td>      <td rowspan="1" colspan="1"><p>Lista*</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ISB</p></td>      <td rowspan="1" colspan="1"><p>Profissional Técnico Especializado em Linguagem de Sinais - Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>Nível E, 40h</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>JULIA EGMARA BEZERRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| Unidade | Cargo | Classe/Padrão/Carga Horária | Lista\* | Candidato | Classificação |
+| --- | --- | --- | --- | --- | --- |
+| ISB | Profissional Técnico Especializado em Linguagem de Sinais - Nível Superior | Nível E, 40h | AC | JULIA EGMARA BEZERRA DA SILVA | 1º |
 
 \*AC: Ampla Concorrência
 

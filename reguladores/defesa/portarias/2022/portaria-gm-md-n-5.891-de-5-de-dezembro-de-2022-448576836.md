@@ -25,7 +25,13 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 38 a Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>CEPEMAR SERVIÇOS DE CONSULTORIA EM MEIO AMBIENTE LTDA</p></td>      <td rowspan="1" colspan="1"><p>03.770.522/0001-60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA BRASILEIRA DE HEMODERIVADOS E BIOTECNOLOGIA</p></td>      <td rowspan="1" colspan="1"><p>07.607.851/0001-46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>GHENOVA BRASIL PROJETOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>11.969.072/0001-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.</p></td>      <td rowspan="1" colspan="1"><p>SOL SPORTS INDÚSTRIA E COMÉRCIO LTDA</p></td>      <td rowspan="1" colspan="1"><p>85.255.743/0001-65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.</p></td>      <td rowspan="1" colspan="1"><p>TOVIESUR QUÍMICA LTDA</p></td>      <td rowspan="1" colspan="1"><p>35.490.621/0001-85</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ |
+| --- | --- | --- |
+| 1. | CEPEMAR SERVIÇOS DE CONSULTORIA EM MEIO AMBIENTE LTDA | 03.770.522/0001-60 |
+| 2. | EMPRESA BRASILEIRA DE HEMODERIVADOS E BIOTECNOLOGIA | 07.607.851/0001-46 |
+| 3. | GHENOVA BRASIL PROJETOS LTDA | 11.969.072/0001-68 |
+| 4. | SOL SPORTS INDÚSTRIA E COMÉRCIO LTDA | 85.255.743/0001-65 |
+| 5. | TOVIESUR QUÍMICA LTDA | 35.490.621/0001-85 |
 
 **Art. 2°** Esta Portaria entra em vigor na data de sua publicação.
 

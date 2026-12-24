@@ -43,7 +43,13 @@ IV - coletar nacionalmente dados de eventos específicos das administrações tr
 
 **Art. 2º** O Anexo I da Resolução CGSIM nº 62, de 20 de novembro de 2020, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código CNAE</p></td>      <td rowspan="1" colspan="1"><p>Descrição da atividade econômica</p></td>      <td rowspan="1" colspan="1"><p>Condição para classificação em nível de risco II, médio risco, "baixo risco B" risco moderado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>......................</p></td>      <td rowspan="1" colspan="1"><p>...............................................................................</p></td>      <td rowspan="1" colspan="1"><p>................................................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5590-6/99</p></td>      <td rowspan="1" colspan="1"><p>Ouros alojamentos não especificados anteriormente</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>REVOGADO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5620-1/03</p></td>      <td rowspan="1" colspan="1"><p>Cantinas - Serviços de alimentação privativos</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>......................</p></td>      <td rowspan="1" colspan="1"><p>...............................................................................</p></td>      <td rowspan="1" colspan="1"><p>...............................................................................</p></td>     </tr>    </tbody>   </table>
+| Código CNAE | Descrição da atividade econômica | Condição para classificação em nível de risco II, médio risco, "baixo risco B" risco moderado |
+| --- | --- | --- |
+| ...................... | ............................................................................... | ................................................................................ |
+| 5590-6/99 | Ouros alojamentos não especificados anteriormente |  |
+|  | REVOGADO |  |
+| 5620-1/03 | Cantinas - Serviços de alimentação privativos |  |
+| ...................... | ............................................................................... | ............................................................................... |
 
 **Art. 3º** Fica excluída a atividade econômica de serviços ambulantes de alimentação (CNAE 5612-1/00) do Anexo I da Resolução CGSIM nº 62, de 20 de novembro de 2020.
 

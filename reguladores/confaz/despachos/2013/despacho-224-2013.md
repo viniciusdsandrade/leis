@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Instituto de Tecnologia don Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ALAN ALVES DA SILVA INFORMÁTICA</p> </td> <td> <p>09.410.417/0001-05</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0142013, nome: Almmati PDV, versão: 1.0.0, código: MD-5: 8CA2194D77D5D5F349C18B0EC8466099</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ALAN ALVES DA SILVA INFORMÁTICA | 09.410.417/0001-05 | Laudo de Análise Funcional de PAF-ECF número: TEC0142013, nome: Almmati PDV, versão: 1.0.0, código: MD-5: 8CA2194D77D5D5F349C18B0EC8466099 |
 
 2\. Centro Universitário Filadélfia - UniFil
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SIBRAX SOFTWARE LTDA - EPP</p> </td> <td> <p>00.364.351/0001-81</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número IFL0292013, nome: MÓDULO DE CAIXA, versão: 0.1, código MD-5: A22F9140183D969DF9BDB7910233E9B6</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SIBRAX SOFTWARE LTDA - EPP | 00.364.351/0001-81 | Laudo de Análise Funcional de PAF-ECF número IFL0292013, nome: MÓDULO DE CAIXA, versão: 0.1, código MD-5: A22F9140183D969DF9BDB7910233E9B6 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

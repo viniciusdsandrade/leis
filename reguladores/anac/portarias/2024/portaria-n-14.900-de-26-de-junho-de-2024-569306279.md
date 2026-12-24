@@ -29,7 +29,14 @@ Considerando o que consta do processo nº 00058.064044/2023-05, resolve:
 
 Tabela 11 - Preço Cumulativo das Tarifas de Armazenagem e Capatazia da Carga Importada de Alto Valor Específico.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Períodos de Armazenagem</p></td>      <td rowspan="1" colspan="1"><p>Faixa (R$)</p></td>      <td rowspan="1" colspan="1"><p>Percentual sobre o Valor CIF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 dias úteis ou fração, a contar da data do recebimento no TECA</p></td>      <td rowspan="1" colspan="1"><p>de 9.168,47 a 36.673,88/kg</p></td>      <td rowspan="1" colspan="1"><p>0,44%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>de 36.673,89 a 146.695,52/kg</p></td>      <td rowspan="1" colspan="1"><p>0,22%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>acima de 146.695,53/kg</p></td>      <td rowspan="1" colspan="1"><p>0,11%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Observações: 1. O valor CIF por quilograma tem como referencial para cálculo o peso líquido da carga.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Períodos de Armazenagem</td><td>Faixa (R$)</td><td>Percentual sobre o Valor CIF</td></tr>
+<tr><td>3 dias úteis ou fração, a contar da data do recebimento no TECA</td><td>de 9.168,47 a 36.673,88/kg</td><td>0,44%</td></tr>
+<tr><td></td><td>de 36.673,89 a 146.695,52/kg</td><td>0,22%</td></tr>
+<tr><td></td><td>acima de 146.695,53/kg</td><td>0,11%</td></tr>
+<tr><td colspan="3">Observações: 1. O valor CIF por quilograma tem como referencial para cálculo o peso líquido da carga.</td></tr>
+</table>
 
 **Art. 2º** Os novos valores passam a vigorar na data de publicação desta Portaria.
 
@@ -47,10 +54,29 @@ MEMÓRIA DE CÁLCULO - REAJUSTE TARIFÁRIO
 
 O reajuste atualizou as faixas de aplicação dos tetos tarifários da Tabela 11 do Anexo 4, com a aplicação da variação do IPCA entre outubro de 2013 e abril de 2024, considerando a inflação acumulada desde a publicação do edital até a data do último reajuste tarifário.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Anexo - 4 - Tabela 11 - Vigente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Limite inferior</p></td>      <td rowspan="1" colspan="1"><p>Limite Superior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa 1</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>      <td rowspan="1" colspan="1"><p>19.999,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa 2</p></td>      <td rowspan="1" colspan="1"><p>20.000,00</p></td>      <td rowspan="1" colspan="1"><p>79.999,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa 3</p></td>      <td rowspan="1" colspan="1"><p>80.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Anexo - 4 - Tabela 11 - Vigente</td></tr>
+<tr><td></td><td>Limite inferior</td><td>Limite Superior</td></tr>
+<tr><td>Faixa 1</td><td>5.000,00</td><td>19.999,99</td></tr>
+<tr><td>Faixa 2</td><td>20.000,00</td><td>79.999,99</td></tr>
+<tr><td>Faixa 3</td><td>80.000,00</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IPCA referência inicial</p></td>      <td rowspan="1" colspan="1"><p>out/13</p></td>      <td rowspan="1" colspan="1"><p>3760,3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IPCA referência atual</p></td>      <td rowspan="1" colspan="1"><p>abr/24</p></td>      <td rowspan="1" colspan="1"><p>6895,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Reajuste</p></td>      <td rowspan="1" colspan="1"><p>83,3694%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>IPCA referência inicial</td><td>out/13</td><td>3760,3</td></tr>
+<tr><td>IPCA referência atual</td><td>abr/24</td><td>6895,24</td></tr>
+<tr><td colspan="2">Reajuste</td><td>83,3694%</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Anexo - 4 - Tabela 11 - Atualizada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Limite inferior</p></td>      <td rowspan="1" colspan="1"><p>Limite Superior</p></td>      <td rowspan="1" colspan="1"><p>Percentual sobre o Valor CIF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa 1</p></td>      <td rowspan="1" colspan="1"><p>9.168,47</p></td>      <td rowspan="1" colspan="1"><p>36.673,88</p></td>      <td rowspan="1" colspan="1"><p>0,44%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa 2</p></td>      <td rowspan="1" colspan="1"><p>36.673,89</p></td>      <td rowspan="1" colspan="1"><p>146.695,52</p></td>      <td rowspan="1" colspan="1"><p>0,22%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa 3</p></td>      <td rowspan="1" colspan="1"><p>146.695,53</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>0,11%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Anexo - 4 - Tabela 11 - Atualizada</td></tr>
+<tr><td></td><td>Limite inferior</td><td>Limite Superior</td><td>Percentual sobre o Valor CIF</td></tr>
+<tr><td>Faixa 1</td><td>9.168,47</td><td>36.673,88</td><td>0,44%</td></tr>
+<tr><td>Faixa 2</td><td>36.673,89</td><td>146.695,52</td><td>0,22%</td></tr>
+<tr><td>Faixa 3</td><td>146.695,53</td><td>-</td><td>0,11%</td></tr>
+</table>
 
 Os limites inferiores são reajustados considerando o fator de reajuste de 83,3694%. Por sua vez, de forma a manter a continuidade, os limites superiores consideram o valor reajustado do limite inferior da faixa seguinte menos R$ 0,01 (um centavo).

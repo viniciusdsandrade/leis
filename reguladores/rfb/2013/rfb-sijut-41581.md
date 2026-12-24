@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41581/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41581/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41581"
-sha256_texto: "bc10ed84ef4b139969f473d9f0f6695b0a7ee0576d7704bf9deba98ba91c050d"
+sha256_texto: "217a71dd6d745181cedd96aeea6aa23f0f23c555c1e639b3687ebf3175edf5fb"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/VIT nº 35, de 2 de maio de 2013
@@ -31,7 +31,11 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade (mililitros) </p>    </td>    <td>    <p>Código TIPI </p>    </td>    <td>    <p>Enquadramento (letra) </p>    </td>   </tr>   <tr>    <td>    <p>07.448.729/0001-74 </p>    </td>    <td>    <p>SUPREMA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>07.448.729/0001-74 </p>    </td>    <td>    <p>SUPREMA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>P </p>    </td>   </tr>   <tr>    <td>    <p>07.448.729/0001-74 </p>    </td>    <td>    <p>SUPREMA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>P </p>    </td>   </tr>  </table>
+| CNPJ | Marca Comercial | Capacidade (mililitros) | Código TIPI | Enquadramento (letra) |
+| --- | --- | --- | --- | --- |
+| 07.448.729/0001-74 | SUPREMA (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 07.448.729/0001-74 | SUPREMA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | P |
+| 07.448.729/0001-74 | SUPREMA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | P |
 
 IVON PONTES SCHAYDER
 

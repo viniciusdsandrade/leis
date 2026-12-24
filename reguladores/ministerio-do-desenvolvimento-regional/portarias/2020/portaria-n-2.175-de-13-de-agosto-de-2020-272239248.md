@@ -251,7 +251,17 @@ RECURSOS PREVISTOS PARA APLICAÇÃO EM 2021
 
 R$ milhões
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>EXECUÇÃO ORÇAMENTÁRIA</p></td><td rowspan="1" colspan="1"><p>2021</p></td></tr><tr><td rowspan="1" colspan="1"><p>FONTE DE RECURSOS (RECEITA) (1)</p></td><td rowspan="1" colspan="1"><p>0,0</p></td></tr><tr><td rowspan="1" colspan="1"><p>Disponibilidade ao final do exercício anterior</p><p>Repasse de recursos originários da STN</p><p>Retorno de Financiamentos</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Remuneração das Disponibilidades</p><p>Outros (explicar nas notas)</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Saídas de Recursos (Despesas) (2)</p></td><td rowspan="1" colspan="1"><p>0,0</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pagamento de taxa de administração</p><p>Pagamento de del credere</p><p>Ressarcimento de bônus de adimplência</p><p>Remuneração sobre disponibilidades</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Pagamento de remuneração em operações do Pronaf</p><p>Recursos destinados para Avaliação dos impactos econômicos e sociais</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Despesas de auditoria externa independente</p><p>Outras</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Disponibilidade Total (1 - 2)</p><p>Saldo a Liberar de Exercícios Anteriores (3)</p></td><td rowspan="1" colspan="1"><p>0,0</p></td></tr><tr><td rowspan="1" colspan="1"><p>Disponível para aplicação (3 - 4)</p></td><td rowspan="1" colspan="1"><p>0,0</p></td></tr></table>
+| EXECUÇÃO ORÇAMENTÁRIA | 2021 |
+| --- | --- |
+| FONTE DE RECURSOS (RECEITA) (1) | 0,0 |
+| Disponibilidade ao final do exercício anterior<br>Repasse de recursos originários da STN<br>Retorno de Financiamentos |  |
+| Remuneração das Disponibilidades<br>Outros (explicar nas notas) |  |
+| Saídas de Recursos (Despesas) (2) | 0,0 |
+| Pagamento de taxa de administração<br>Pagamento de del credere<br>Ressarcimento de bônus de adimplência<br>Remuneração sobre disponibilidades |  |
+| Pagamento de remuneração em operações do Pronaf<br>Recursos destinados para Avaliação dos impactos econômicos e sociais |  |
+| Despesas de auditoria externa independente<br>Outras |  |
+| Disponibilidade Total (1 - 2)<br>Saldo a Liberar de Exercícios Anteriores (3) | 0,0 |
+| Disponível para aplicação (3 - 4) | 0,0 |
 
 Observações:
 

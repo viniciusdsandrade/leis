@@ -33,7 +33,12 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>EQUIPAMENTOS E INSUMOS</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Clipe venoso</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>9018.90.99</p> </td> <td> <p>Conjunto de circulação assistida; equipo cassete.</p> </td> </tr><tr><td> <p>191</p> </td> <td> <p>9021.90.12</p> </td> <td> <p>Stent vascular</p> </td> </tr><tr><td> <p>197</p> </td> <td> <p>9021.90.12</p> </td> <td> <p>Espiral para embolização</p> </td> </tr></tbody></table>
+| ITEM | NCM | EQUIPAMENTOS E INSUMOS |
+| --- | --- | --- |
+| 51 | 9018.90.95 | Clipe venoso |
+| 54 | 9018.90.99 | Conjunto de circulação assistida; equipo cassete. |
+| 191 | 9021.90.12 | Stent vascular |
+| 197 | 9021.90.12 | Espiral para embolização |
 
 ”.
 

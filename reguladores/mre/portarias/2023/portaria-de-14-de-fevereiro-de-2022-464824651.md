@@ -21,6 +21,8 @@ A SECRETÁRIA-GERAL DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art. 
 
 Conceder passaporte diplomático, com base no art. 6º, § 3º, do Decreto nº 5.978, de 04 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Missão</p></td>      <td rowspan="1" colspan="1"><p>Orgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eduardo Fatme Michelin</p></td>      <td rowspan="1" colspan="1"><p>Assessor Militar da Vice-Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>Prestar assessoria à Vice-Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>Vice-Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>30/06/2027</p></td>     </tr>    </tbody>   </table>
+| Nomes | Cargo | Missão | Orgão | Validade do passaporte |
+| --- | --- | --- | --- | --- |
+| Eduardo Fatme Michelin | Assessor Militar da Vice-Presidência da República | Prestar assessoria à Vice-Presidência da República | Vice-Presidência da República | 30/06/2027 |
 
 MARIA LAURA DA ROCHA

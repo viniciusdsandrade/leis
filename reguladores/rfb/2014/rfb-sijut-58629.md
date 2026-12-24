@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58629/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58629/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58629"
-sha256_texto: "3e3b94d4c6055948db062ba29de32ccc5f4623f47e6787441fbf576d7610962c"
+sha256_texto: "cafcdc9fd1641445200ba5d85e4f9385f9b4e22965b458df5615500d8b79d8d7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 303, de 24 de novembro de 2014
@@ -25,7 +25,9 @@ A DELEGADA-SUBSTITUTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SENSITIVE  			SERVIÇOS ADMINISTRATIVOS LTDA</p>  		</td>  		<td>  			<p>01.675.067/0001-99</p>  		</td>  		<td>  			<p>19515.720980/2014-01</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| SENSITIVE SERVIÇOS ADMINISTRATIVOS LTDA | 01.675.067/0001-99 | 19515.720980/2014-01 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 39, de 17 de setembro de 2014, publicado no DOU nº 183, de 23 de setembro de 2014, pág. 89, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

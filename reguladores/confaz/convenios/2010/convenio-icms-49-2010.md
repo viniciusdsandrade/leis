@@ -35,7 +35,26 @@ C O N V Ê N I O
 
 “ANEXO ÚNICO
 
-<table><tr><td>     <p>             Item       </p><p></p>               </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>             Medicamentos    e Reagentes Químicos       </p><p></p>               </td>   </tr><tr><td>     <p>             69       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             Insulina    inalável       </p><p></p>               </td>   </tr><tr><td>     <p>             70       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             CP-945,598       </p><p></p>               </td>   </tr><tr><td>     <p>             71       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             CP-751,871       </p><p></p>               </td>   </tr><tr><td>     <p>             72       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             Malato    de sunitinibe       </p><p></p>               </td>   </tr><tr><td>     <p>             73       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             PH-797,804       </p><p></p>               </td>   </tr><tr><td>     <p>             74       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             Fesoterodina       </p><p></p>               </td>   </tr><tr><td>     <p>             75       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             Ziprasidona       </p><p></p>               </td>   </tr><tr><td>     <p>             76       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             Sildenafila       </p><p></p>               </td>   </tr><tr><td>     <p>             77       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             Tartarato    de vareniclina       </p><p></p>               </td>   </tr><tr><td>     <p>             78       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             Maraviroque       </p><p></p>               </td>   </tr><tr><td>     <p>             79       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             Linezolida       </p><p></p>               </td>   </tr><tr><td>     <p>             80       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             Anidulafungina       </p><p></p>               </td>   </tr><tr><td>     <p>             81       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             PF-00885706       </p><p></p>               </td>   </tr><tr><td>     <p>             82       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             PF-045236655       </p><p></p>               </td>   </tr><tr><td>     <p>             83       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             PF-3512676       </p><p></p>               </td>   </tr><tr><td>     <p>             84       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             Tolterodine       </p><p></p>               </td>   </tr><tr><td>     <p>             85       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             CE-224,535       </p><p></p>               </td>   </tr><tr><td>     <p>             86       </p><p></p>               </td>    <td>     <p>             30049099       </p><p></p>               </td>    <td>     <p>             AG-013736       </p><p></p>               </td>   </tr></table>
+| Item | NCM/SH | Medicamentos e Reagentes Químicos |
+| --- | --- | --- |
+| 69 | 30049099 | Insulina inalável |
+| 70 | 30049099 | CP-945,598 |
+| 71 | 30049099 | CP-751,871 |
+| 72 | 30049099 | Malato de sunitinibe |
+| 73 | 30049099 | PH-797,804 |
+| 74 | 30049099 | Fesoterodina |
+| 75 | 30049099 | Ziprasidona |
+| 76 | 30049099 | Sildenafila |
+| 77 | 30049099 | Tartarato de vareniclina |
+| 78 | 30049099 | Maraviroque |
+| 79 | 30049099 | Linezolida |
+| 80 | 30049099 | Anidulafungina |
+| 81 | 30049099 | PF-00885706 |
+| 82 | 30049099 | PF-045236655 |
+| 83 | 30049099 | PF-3512676 |
+| 84 | 30049099 | Tolterodine |
+| 85 | 30049099 | CE-224,535 |
+| 86 | 30049099 | AG-013736 |
 
 ”.
 

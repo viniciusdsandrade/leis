@@ -55,8 +55,13 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>OPÇÃO ANTERIOR DA HABILITAÇÃO</p></td><td><p>OPÇÃO NOVA DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO NOVO</p></td><td><p>VALOR ACRÉSCIMO R$ ANO</p></td></tr><tr><td><p>355410</p></td><td><p>SP</p></td><td><p>TAUBATÉ</p></td><td><p>9134581</p></td><td><p>MUNICIPAL</p></td><td><p>47213</p></td><td><p>Portaria nº 2.467/GM/MS, de 27 de setembro de 2017</p></td><td><p>UPA 24h OPÇÃO III</p></td><td><p>UPA 24h OPÇÃO V</p></td><td><p>82.41- UPA 24H NOVA OPÇÃO III</p></td><td><p>82.42 - UPA 24H NOVA OPÇÃO V</p></td><td><p>900.000,00</p></td></tr><tr><td><p>352440</p></td><td><p>SP</p></td><td><p>JACAREÍ</p></td><td><p>9211861</p></td><td><p>MUNICIPAL</p></td><td><p>22212</p></td><td><p>Portaria nº 2.304/GM/MS, de 11 de dezembro de 2017</p></td><td><p>UPA 24h</p><p>Opção VI</p></td><td><p>UPA 24h</p><p>Opção VIII</p></td><td><p>82.69- UPA 24H NOVA OPÇÃO VI</p></td><td><p>82.43- UPA 24H NOVA OPÇÃO VIII</p></td><td><p>798.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | PORTARIA DE HABILITAÇÃO | OPÇÃO ANTERIOR DA HABILITAÇÃO | OPÇÃO NOVA DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ANTERIOR | CÓDIGO E DESCRIÇÃO DO INCENTIVO NOVO | VALOR ACRÉSCIMO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 355410 | SP | TAUBATÉ | 9134581 | MUNICIPAL | 47213 | Portaria nº 2.467/GM/MS, de 27 de setembro de 2017 | UPA 24h OPÇÃO III | UPA 24h OPÇÃO V | 82.41- UPA 24H NOVA OPÇÃO III | 82.42 - UPA 24H NOVA OPÇÃO V | 900.000,00 |
+| 352440 | SP | JACAREÍ | 9211861 | MUNICIPAL | 22212 | Portaria nº 2.304/GM/MS, de 11 de dezembro de 2017 | UPA 24h<br>Opção VI | UPA 24h<br>Opção VIII | 82.69- UPA 24H NOVA OPÇÃO VI | 82.43- UPA 24H NOVA OPÇÃO VIII | 798.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>355410</p></td><td><p>SP</p></td><td><p>TAUBATÉ</p></td><td><p>9134581</p></td><td><p>MUNICIPAL</p></td><td><p>46933</p></td><td><p>UPA 24h OPÇÃO V</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO V</p></td><td><p>1.500.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 355410 | SP | TAUBATÉ | 9134581 | MUNICIPAL | 46933 | UPA 24h OPÇÃO V | 82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇÃO V | 1.500.000,00 |

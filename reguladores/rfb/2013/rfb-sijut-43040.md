@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43040/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43040/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43040"
-sha256_texto: "c67bb70e22a83a240863e8c3e611d633f8a812720ade0734c669dd2a2953a0fc"
+sha256_texto: "a7f0eccc86d566531a503e3e2ff37b0924bb8553b46ad681381440c6b9c00f46"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 142, de 13 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>HDSP COMÉRCIO DE VEÍCULOS LTDA.</p>    </td>    <td>    <p>04.072.870/0001-27</p>    </td>    <td>    <p>19515.720675/2013-20</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| HDSP COMÉRCIO DE VEÍCULOS LTDA. | 04.072.870/0001-27 | 19515.720675/2013-20 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 23, de 3 de abril de 2013, publicado no DOU nº 74, de 18 de abril de 2013, pág. 82, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

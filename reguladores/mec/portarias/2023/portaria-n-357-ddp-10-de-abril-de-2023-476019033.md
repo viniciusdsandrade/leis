@@ -29,7 +29,12 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PRISCILA ZAVADIL PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>9,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MAURÍCIO ELIAS KLAFKE DICK</p></td>      <td rowspan="1" colspan="1"><p>8,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MAÍRA WOLOSZYN</p></td>      <td rowspan="1" colspan="1"><p>8,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>IGOR RESZKA PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>8,07</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | PRISCILA ZAVADIL PEREIRA | 9,04 |
+| 2º | MAURÍCIO ELIAS KLAFKE DICK | 8,64 |
+| 3º | MAÍRA WOLOSZYN | 8,15 |
+| 4º | IGOR RESZKA PINHEIRO | 8,07 |
 
 Lista de Pessoas com Deficiência:
 

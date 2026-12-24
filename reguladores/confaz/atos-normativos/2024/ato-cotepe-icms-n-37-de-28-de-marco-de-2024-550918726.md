@@ -25,7 +25,11 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - Matriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>CIRION TECHNOLOGIES DO BRASIL LTDA</p></td>      <td rowspan="1" colspan="1"><p>72.843.212/0001-41</p></td>      <td rowspan="1" colspan="1"><p>São Paulo - SP</p></td>      <td rowspan="1" colspan="1"><p>AM, AP, CE, DF, ES, GO, MG, MS, MT, PB, PE, PR, RJ, RO, RR, RS, SC e SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>SETE MEIA TELECOMUNICAÇÕES LTDA</p></td>      <td rowspan="1" colspan="1"><p>10.943.095/0001-30</p></td>      <td rowspan="1" colspan="1"><p>São Paulo - SP</p></td>      <td rowspan="1" colspan="1"><p>AM, AP, PB, RO e RR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>143</p></td>      <td rowspan="1" colspan="1"><p>EAÍ TELECOMUNICAÇÕES LTDA</p></td>      <td rowspan="1" colspan="1"><p>08.316.162/0001-45</p></td>      <td rowspan="1" colspan="1"><p>Planalto - PR</p></td>      <td rowspan="1" colspan="1"><p>MG, MS, PR, SC e SP</p></td>     </tr>    </tbody>   </table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 58 | CIRION TECHNOLOGIES DO BRASIL LTDA | 72.843.212/0001-41 | São Paulo - SP | AM, AP, CE, DF, ES, GO, MG, MS, MT, PB, PE, PR, RJ, RO, RR, RS, SC e SP |
+| 79 | SETE MEIA TELECOMUNICAÇÕES LTDA | 10.943.095/0001-30 | São Paulo - SP | AM, AP, PB, RO e RR |
+| 143 | EAÍ TELECOMUNICAÇÕES LTDA | 08.316.162/0001-45 | Planalto - PR | MG, MS, PR, SC e SP |
 
 ".
 

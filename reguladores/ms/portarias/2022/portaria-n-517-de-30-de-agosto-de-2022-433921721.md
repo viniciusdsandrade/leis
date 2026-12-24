@@ -43,7 +43,15 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 10 PE 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Rede D'Or São Luiz - Hospital Memorial São José</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 06.047.087/0092-76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2517140</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Agamenon Magalhães, nº 2.291, Bairro: Santo Amaro, Recife/PE, CEP: 50.100-010.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 10 PE 03
+
+I - denominação: Rede D'Or São Luiz - Hospital Memorial São José
+
+II - CNPJ: 06.047.087/0092-76
+
+III - CNES: 2517140
+
+IV - endereço: Avenida Agamenon Magalhães, nº 2.291, Bairro: Santo Amaro, Recife/PE, CEP: 50.100-010.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico e alogênico aparentado à equipe de saúde a seguir identificada:
 
@@ -53,7 +61,13 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 10 PE 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Danielle Padilha de Oliveira, hematologista e hemoterapeuta, CRM 13336 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Marinus de Moraes Lima, hematologista e hemoterapeuta, CRM 22178 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Reijane Alves de Assis, hematologista e hemoterapeuta, CRM 14729 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 10 PE 05
+
+I - responsável técnico: Danielle Padilha de Oliveira, hematologista e hemoterapeuta, CRM 13336 - PE;
+
+II - membro: Marinus de Moraes Lima, hematologista e hemoterapeuta, CRM 22178 - PE;
+
+III - membro: Reijane Alves de Assis, hematologista e hemoterapeuta, CRM 14729 - PE.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

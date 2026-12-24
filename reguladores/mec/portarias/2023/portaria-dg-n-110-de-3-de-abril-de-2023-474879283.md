@@ -25,4 +25,10 @@ ANDERSON ROZENO BOZETTI BATISTA
 
 ## ANEXO I — CURSO/DISCIPLINA: GEOPROCESSAMENTO - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº. INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>RAQUEL ARCOVERDE VILA NOVA CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>67,57</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>ALAN PEREIRA DA SILVA FALCÃO MENDES</p></td>      <td rowspan="1" colspan="1"><p>64,88</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>ANATYELLE KARYNE SCHNEIDER BRACELOS</p></td>      <td rowspan="1" colspan="1"><p>53,99</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>WILLIAM CARLOS RODRIGUES GONÇALVES</p></td>      <td rowspan="1" colspan="1"><p>53,20</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>NILCEMAR ALVES CABRAL JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>46,89</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Nº. INSCRIÇÃO | NOME | PONTUAÇÃO | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 04 | RAQUEL ARCOVERDE VILA NOVA CARVALHO | 67,57 | 1º |
+| 08 | ALAN PEREIRA DA SILVA FALCÃO MENDES | 64,88 | 2º |
+| 07 | ANATYELLE KARYNE SCHNEIDER BRACELOS | 53,99 | 3º |
+| 06 | WILLIAM CARLOS RODRIGUES GONÇALVES | 53,20 | 4º |
+| 03 | NILCEMAR ALVES CABRAL JUNIOR | 46,89 | 5º |

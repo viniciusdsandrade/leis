@@ -31,7 +31,10 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>HEITOR FONTES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>8,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>PATRÍCIA DOS SANTOS CÉ</p></td>      <td rowspan="1" colspan="1"><p>8,02</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | HEITOR FONTES DA SILVA | 8,15 |
+| 2º | PATRÍCIA DOS SANTOS CÉ | 8,02 |
 
 Lista de Pessoas com Deficiência:
 

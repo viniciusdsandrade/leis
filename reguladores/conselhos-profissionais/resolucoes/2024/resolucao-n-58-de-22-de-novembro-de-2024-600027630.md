@@ -41,7 +41,11 @@ AGENTE FISCAL
 
 Anexo V - Gratificações Restritas a Efetivos(as)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGOS/FUNÇÕES</p></td>      <td rowspan="1" colspan="1"><p>GRATIFICAÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(...)</p></td>      <td rowspan="1" colspan="1"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pregoeiro(a)/Agente de Contratação</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.283,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(...)</p></td>      <td rowspan="1" colspan="1"><p>(...)</p></td>     </tr>    </tbody>   </table>
+| CARGOS/FUNÇÕES | GRATIFICAÇÕES |
+| --- | --- |
+| (...) | (...) |
+| Pregoeiro(a)/Agente de Contratação | R$ 1.283,46 |
+| (...) | (...) |
 
 **Art. 3** o Esta Resolução entra em vigor na presente data.
 

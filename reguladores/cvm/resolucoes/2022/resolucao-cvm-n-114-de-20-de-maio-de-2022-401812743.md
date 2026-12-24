@@ -39,7 +39,28 @@ Divulgação de Participações em Outras Entidades
 
 Correlação às Normas Internacionais de Contabilidade - IFRS 12 (IASB - BV 2012)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1 - 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atingindo o objetivo</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>5 - 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULGAMENTOS E PREMISSAS SIGNIFICATIVOS</p></td>      <td rowspan="1" colspan="1"><p>7 - 9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condição de entidade de investimento</p></td>      <td rowspan="1" colspan="1"><p>9A - 9B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARTICIPAÇÃO EM CONTROLADAS</p></td>      <td rowspan="1" colspan="1"><p>10 - 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação de não controladores nas atividades e nos fluxos de caixa do grupo econômico</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza e extensão de restrições significativas</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza dos riscos associados às participações de entidade em entidades estruturadas consolidadas</p></td>      <td rowspan="1" colspan="1"><p>14 - 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança na participação societária de controladora em controlada que não resulta na perda de controle</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Perda de controle de controlada durante o período de reporte</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participações em controladas não consolidadas (entidades de investimento)</p></td>      <td rowspan="1" colspan="1"><p>19A - 19G</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARTICIPAÇÃO EM NEGÓCIOS EM CONJUNTO E EM COLIGADAS</p></td>      <td rowspan="1" colspan="1"><p>20 - 23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza, extensão e efeitos financeiros das participações de entidade em negócios em conjunto e em coligadas</p></td>      <td rowspan="1" colspan="1"><p>21 - 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Riscos associados às participações da entidade em empreendimentos controlados em conjunto (<em>joint ventures</em>) e em coligadas</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARTICIPAÇÃO EM ENTIDADES ESTRUTURADAS NÃO CONSOLIDADAS</p></td>      <td rowspan="1" colspan="1"><p>24 - 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza das participações</p></td>      <td rowspan="1" colspan="1"><p>26 - 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natureza dos riscos</p></td>      <td rowspan="1" colspan="1"><p>29 - 31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE A - Definição de termos</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE B - Guia de aplicação</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 - 4 |
+| Atingindo o objetivo | 2 |
+| ALCANCE | 5 - 6 |
+| JULGAMENTOS E PREMISSAS SIGNIFICATIVOS | 7 - 9 |
+| Condição de entidade de investimento | 9A - 9B |
+| PARTICIPAÇÃO EM CONTROLADAS | 10 - 19 |
+| Participação de não controladores nas atividades e nos fluxos de caixa do grupo econômico | 12 |
+| Natureza e extensão de restrições significativas | 13 |
+| Natureza dos riscos associados às participações de entidade em entidades estruturadas consolidadas | 14 - 17 |
+| Mudança na participação societária de controladora em controlada que não resulta na perda de controle | 18 |
+| Perda de controle de controlada durante o período de reporte | 19 |
+| Participações em controladas não consolidadas (entidades de investimento) | 19A - 19G |
+| PARTICIPAÇÃO EM NEGÓCIOS EM CONJUNTO E EM COLIGADAS | 20 - 23 |
+| Natureza, extensão e efeitos financeiros das participações de entidade em negócios em conjunto e em coligadas | 21 - 22 |
+| Riscos associados às participações da entidade em empreendimentos controlados em conjunto (*joint ventures*) e em coligadas | 23 |
+| PARTICIPAÇÃO EM ENTIDADES ESTRUTURADAS NÃO CONSOLIDADAS | 24 - 31 |
+| Natureza das participações | 26 - 28 |
+| Natureza dos riscos | 29 - 31 |
+| APÊNDICE A - Definição de termos |  |
+| APÊNDICE B - Guia de aplicação |  |
 
 Objetivo
 

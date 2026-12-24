@@ -21,7 +21,10 @@ RESOLUÇÃO Nº 21, DE 27 DE MARÇO DE 2018
 
 **Art. 1º** O Ex-tarifário 001 relativo ao código 4703 .21.00 da Nomenclatura Comum do MERCOSUL, constante na Lista de Exceções à Tarifa Externa Comum de que trata o Anexo II da Resolução nº 125, de 2016, da Câmara de Comércio Exterior, inserido pela Resolução nº 137, de 28 de dezembro de 2016, da Câmara de Comércio Exterior, passa a vigorar com a seguinte alteração:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>4703.21.00</p></td><td><p>-- De coníferas</p></td></tr><tr><td></td><td><p>Ex 001 - Qualquer produto classificado no código 4703.21.00, exceto pasta química de madeira, à soda ou ao sulfato, branqueada, tipo "fluff", de coníferas de fibras longas, em bobinas de 22 a 50 cm de largura, com umidade entre 3 e 8%.</p></td></tr></table>
+| NCM | DESCRIÇÃO |
+| --- | --- |
+| 4703.21.00 | -- De coníferas |
+|  | Ex 001 - Qualquer produto classificado no código 4703.21.00, exceto pasta química de madeira, à soda ou ao sulfato, branqueada, tipo "fluff", de coníferas de fibras longas, em bobinas de 22 a 50 cm de largura, com umidade entre 3 e 8%. |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

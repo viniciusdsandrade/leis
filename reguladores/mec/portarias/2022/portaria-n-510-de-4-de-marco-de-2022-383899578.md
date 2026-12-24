@@ -33,4 +33,6 @@ DIANA GUIMARÃES AZIN
 
 (Autorização de Curso)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201904030</p></td>      <td rowspan="1" colspan="1"><p>ESTÉTICA E COSMÉTICA (Tecnológico)</p></td>      <td rowspan="1" colspan="1"><p>27 (vinte e sete)</p></td>      <td rowspan="1" colspan="1"><p>Faculdade FISEPE (cód. 24201)</p></td>      <td rowspan="1" colspan="1"><p>CONSEBE - CENTRO DE ENSINO PESQUISA E EXTENSAO LTDA. (cód. 17333)</p></td>      <td rowspan="1" colspan="1"><p>Rua Paissandu, nº 1.830, Centro - Passo Fundo/ RS CEP: 99.010-102.</p><p></p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 201904030 | ESTÉTICA E COSMÉTICA (Tecnológico) | 27 (vinte e sete) | Faculdade FISEPE (cód. 24201) | CONSEBE - CENTRO DE ENSINO PESQUISA E EXTENSAO LTDA. (cód. 17333) | Rua Paissandu, nº 1.830, Centro - Passo Fundo/ RS CEP: 99.010-102. |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41230/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41230/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41230"
-sha256_texto: "31a47a6d9d44a18a7434a0791a56cdef98cf7875fb8823d556460eee52c1b4eb"
+sha256_texto: "e864b8057f04d28f35ce4b37c21297d218249a3c9ab574e3b2262724aba8a074"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 15, de 19 de abril de 2013
@@ -43,8 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>279.792.108-91 </p>    </td>   </tr>  </table>
+279.792.108-91
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.742.972/0001-51 </p>    </td>    <td>    <p>01.629.044/0001-48 </p>    </td>   </tr>  </table>
+| 00.742.972/0001-51 | 01.629.044/0001-48 |
+| --- | --- |

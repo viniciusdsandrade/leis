@@ -29,15 +29,24 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais- POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Farmasoft Tecnologia e Serviços Ltda ME</p> </td> <td> <p> </p> <p>03.582.581/0001-05</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0682017, nome: FARMAXPDV, versão:4, código MD-5: B398AE3F39ABD09DA7A68BDAA365148D *FARMAXPDV</p> </td> </tr><tr><td> <p> </p> <p>Compufour Software Ltda</p> </td> <td> <p> </p> <p>00.445.335/0001-13</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0992017, nome: CLIPP STORE, versão: 2018, código MD-5: 83FCC3C6C958BF02F6CB8C2B1B8E1998 *FISCAL</p> </td> </tr><tr><td> <p> </p> <p>Compufour Software Ltda</p> </td> <td> <p> </p> <p>00.445.335/0001-13</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1012017, nome: CLIPP SERVICE, versão: 2018, código MD-5: 376B8D07916ABCF20B0C2AEDAD842597 *FISCAL</p> </td> </tr><tr><td> <p> </p> <p>Compufour Software Ltda</p> </td> <td> <p> </p> <p>00.445.335/0001-13</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1022017, nome: CLIPP CHEFF, versão: 2018, código MD-5: 18DF64AC2963D7751D79CCB0FA6ABD7D *FISCAL</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Farmasoft Tecnologia e Serviços Ltda ME | 03.582.581/0001-05 | Laudo de Análise Funcional de PAF-ECF número: POL0682017, nome: FARMAXPDV, versão:4, código MD-5: B398AE3F39ABD09DA7A68BDAA365148D \*FARMAXPDV |
+| Compufour Software Ltda | 00.445.335/0001-13 | Laudo de Análise Funcional de PAF-ECF número: POL0992017, nome: CLIPP STORE, versão: 2018, código MD-5: 83FCC3C6C958BF02F6CB8C2B1B8E1998 \*FISCAL |
+| Compufour Software Ltda | 00.445.335/0001-13 | Laudo de Análise Funcional de PAF-ECF número: POL1012017, nome: CLIPP SERVICE, versão: 2018, código MD-5: 376B8D07916ABCF20B0C2AEDAD842597 \*FISCAL |
+| Compufour Software Ltda | 00.445.335/0001-13 | Laudo de Análise Funcional de PAF-ECF número: POL1022017, nome: CLIPP CHEFF, versão: 2018, código MD-5: 18DF64AC2963D7751D79CCB0FA6ABD7D \*FISCAL |
 
 2\. Fundação Visconde de Cairu -FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>W.E. LOGUS INFORMÁTICA LTDA- ME</p> </td> <td> <p> </p> <p>02.421.499/0001-36</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FVC0572017, nome:</p> <p>EFICAZ PAF-ECF, versão: 3.0.0.0, código MD-5:</p> <p>7fc5d4d4d5fcbf0af5a02d5e1cf43759</p> <p>eficazPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| W.E. LOGUS INFORMÁTICA LTDA- ME | 02.421.499/0001-36 | Laudo de Análise Funcional de PAF-ECF número: FVC0572017, nome:<br>EFICAZ PAF-ECF, versão: 3.0.0.0, código MD-5:<br>7fc5d4d4d5fcbf0af5a02d5e1cf43759<br>eficazPAF |
 
 3\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Dalcatech Automação e Desenvolvimento de  Software Ltda - EPP</p> </td> <td> <p> </p> <p>00.906.885/0001-92</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0152017, nome:All Food, versão:5.0, código MD-5:</p> <p>7e28bba21d8075e36a2e17349496baa9</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Dalcatech Automação e Desenvolvimento de Software Ltda - EPP | 00.906.885/0001-92 | Laudo de Análise Funcional de PAF-ECF número: TEC0152017, nome:All Food, versão:5.0, código MD-5:<br>7e28bba21d8075e36a2e17349496baa9 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA.
 

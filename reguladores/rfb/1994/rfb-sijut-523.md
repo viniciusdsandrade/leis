@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/523/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/523/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "523"
-sha256_texto: "126e0fbab0fb6c72dc942e1431e049174dc25dbbb2a111814f7671e1d3b3d198"
+sha256_texto: "c06dd140f75c2f62093682df85ba2747e7d0e1c75549391514928c78f3c1abf4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Cosar / Cotec nº 5, de 28 de fevereiro de 1994
@@ -257,7 +257,18 @@ OBSERVAÇÃO: para períodos de apuração anteriores a julho/89, não utilizar 
 
 2.2.3
 
-<table>   <tr>    <td>    <p>Períodos    de apuração constantes da DCTF</p>    </td>    <td>    <p>Instrumento    legal a ser consultado</p>    </td>   </tr>   <tr>    <td>    <p>de    01/87 a 04/87</p>    </td>    <td>    <p>IN RF nº 129/86</p>    </td>   </tr>   <tr>    <td>    <p>de 05/87 a 03/88</p>    </td>    <td>    <p>AD CIEF nº 011/87</p>    </td>   </tr>   <tr>    <td>    <p>de 04/88 a 07/88</p>    </td>    <td>    <p>AD CIEF/CSAr nº 007/88</p>    </td>   </tr>   <tr>    <td>    <p>de 08/88 a 12/88</p>    </td>    <td>    <p>AD CIEF/CSAr/CST nº 011/88</p>    </td>   </tr>   <tr>    <td>    <p>de 01/89 a 06/89</p>    </td>    <td>    <p>AD CIEF/CSAr/CST nº 006/89</p>    </td>   </tr>   <tr>    <td>    <p>de 07/89 a 03/90</p>    </td>    <td>    <p>IN RF nº 120/89</p>    </td>   </tr>   <tr>    <td>    <p>de 04/90 a 12/90</p>    </td>    <td>    <p>AD/RF/CIEF/CSAr/CST nº 07/90</p>    </td>   </tr>   <tr>    <td>    <p>de 01/91 a 12/91</p>    </td>    <td>    <p>IN/RF nº 93/91</p>    </td>   </tr>   <tr>    <td>    <p>de 01/93 a 02/93</p>    </td>    <td>    <p>IN/RF nº 20/93 e AD nº 009/93</p>    </td>   </tr>   <tr>    <td>    <p>de 03/93 a 10/93</p>    </td>    <td>    <p>IN/MF nº 68/93</p>    </td>   </tr>  </table>
+| Períodos de apuração constantes da DCTF | Instrumento legal a ser consultado |
+| --- | --- |
+| de 01/87 a 04/87 | IN RF nº 129/86 |
+| de 05/87 a 03/88 | AD CIEF nº 011/87 |
+| de 04/88 a 07/88 | AD CIEF/CSAr nº 007/88 |
+| de 08/88 a 12/88 | AD CIEF/CSAr/CST nº 011/88 |
+| de 01/89 a 06/89 | AD CIEF/CSAr/CST nº 006/89 |
+| de 07/89 a 03/90 | IN RF nº 120/89 |
+| de 04/90 a 12/90 | AD/RF/CIEF/CSAr/CST nº 07/90 |
+| de 01/91 a 12/91 | IN/RF nº 93/91 |
+| de 01/93 a 02/93 | IN/RF nº 20/93 e AD nº 009/93 |
+| de 03/93 a 10/93 | IN/MF nº 68/93 |
 
 Obs.: as instruções constantes do Ato Declaratório nº 34/93 continuam vigorando para os tributos e contribuições declarados na DCTF relativos a fatos geradores ocorridos a partir de 1º de novembro de 1993, com exceção do IPMF.
 
@@ -290,7 +301,18 @@ IMPORTANTE: para pagamento/recolhimento das contribuições e tributos declarado
 
 ## Anexo III
 
-<table>   <tr>    <td>    <p>Períodos    de apuração constantes da DCTF</p>    </td>    <td>    <p>Instrumento    legal a ser consultado</p>    </td>   </tr>   <tr>    <td>    <p>de 01/87 a 04/87</p>    </td>    <td>    <p>IN RF nº 129/86</p>    </td>   </tr>   <tr>    <td>    <p>de 05/87 a 03/88</p>    </td>    <td>    <p>AD CIEF nº 011/87</p>    </td>   </tr>   <tr>    <td>    <p>de 04/88 a 07/88</p>    </td>    <td>    <p>AD CIEF/CSAr nº 007/88</p>    </td>   </tr>   <tr>    <td>    <p>de 08/88 a 12/88</p>    </td>    <td>    <p>AD CIEF/CSAr/CST nº 011/88</p>    </td>   </tr>   <tr>    <td>    <p>de 01/89 a 06/89</p>    </td>    <td>    <p>AD CIEF/CSAr/CST nº 006/89</p>    </td>   </tr>   <tr>    <td>    <p>de 07/89 a 03/90</p>    </td>    <td>    <p>IN RF nº 120/89</p>    </td>   </tr>   <tr>    <td>    <p>de 04/90 a 12/90</p>    </td>    <td>    <p>AD/RF/CIEF/CSAr/CST nº07/90</p>    </td>   </tr>   <tr>    <td>    <p>de 01/91 a 12/91</p>    </td>    <td>    <p>IN RF nº 93/91</p>    </td>   </tr>   <tr>    <td>    <p>de 01/93 a 02/93</p>    </td>    <td>    <p>IN RF nº 20/93 e AD nº 009/93</p>    </td>   </tr>   <tr>    <td>    <p>de 03/93 a 10/93</p>    </td>    <td>    <p>IN MF nº 68/93</p>    </td>   </tr>  </table>
+| Períodos de apuração constantes da DCTF | Instrumento legal a ser consultado |
+| --- | --- |
+| de 01/87 a 04/87 | IN RF nº 129/86 |
+| de 05/87 a 03/88 | AD CIEF nº 011/87 |
+| de 04/88 a 07/88 | AD CIEF/CSAr nº 007/88 |
+| de 08/88 a 12/88 | AD CIEF/CSAr/CST nº 011/88 |
+| de 01/89 a 06/89 | AD CIEF/CSAr/CST nº 006/89 |
+| de 07/89 a 03/90 | IN RF nº 120/89 |
+| de 04/90 a 12/90 | AD/RF/CIEF/CSAr/CST nº07/90 |
+| de 01/91 a 12/91 | IN RF nº 93/91 |
+| de 01/93 a 02/93 | IN RF nº 20/93 e AD nº 009/93 |
+| de 03/93 a 10/93 | IN MF nº 68/93 |
 
 Obs.: as instruções constantes do Ato Declaratório nº 34/93 continuam vigorando para os tributos e contribuições declarados na DCTF relativos a fatos geradores ocorridos a partir de 1º de novembro de 1993, com exceção do IPMF.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50419/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50419/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50419"
-sha256_texto: "f420e8b24c1d7006d020b8c3d2a1967b0c85d23f469f43a9149e27c5c73acae0"
+sha256_texto: "0aa93fda0ddfc692f9368fb9ee43b791e1b568df178adf5e3a9b49313a81760e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 30, de 27 de fevereiro de 2014
@@ -25,7 +25,9 @@ A INSPETORA-CHEFE ADJUNTA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso
 
 **Art. 1º** Cancelado a seguinte inscrição no registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>GLAUCIA COSTA DA SILVA </p>    </td>    <td>    <p>465.914.433-04 </p>    </td>    <td>    <p>10074.720510/2014-09 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| GLAUCIA COSTA DA SILVA | 465.914.433-04 | 10074.720510/2014-09 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

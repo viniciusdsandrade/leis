@@ -31,4 +31,9 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>EXPRESSO BRASILEIRO TRANSPORTES LTDA.</p></td><td><p>13.406.285/0001-07</p></td><td><p>30</p></td></tr><tr><td><p>JJ TUR TRANSPORTE E TURISMO EIRELE ME</p></td><td><p>00.282.582/0001-46</p></td><td><p>21</p></td></tr><tr><td><p>KANDANGO TRANSPORTES E TURISMO LTDA</p></td><td><p>03.233.439/0001-52</p></td><td><p>09</p></td></tr><tr><td><p>VIACAO PROGRESSO E TURISMO S/A</p></td><td><p>32.404.063/0001-08</p></td><td><p>80</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| EXPRESSO BRASILEIRO TRANSPORTES LTDA. | 13.406.285/0001-07 | 30 |
+| JJ TUR TRANSPORTE E TURISMO EIRELE ME | 00.282.582/0001-46 | 21 |
+| KANDANGO TRANSPORTES E TURISMO LTDA | 03.233.439/0001-52 | 09 |
+| VIACAO PROGRESSO E TURISMO S/A | 32.404.063/0001-08 | 80 |

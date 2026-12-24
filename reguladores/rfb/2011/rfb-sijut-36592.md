@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/36592/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/36592/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "36592"
-sha256_texto: "568b84554b9fedcb57f66ff18297510e3e6e83c10f52427c23175298a3559119"
+sha256_texto: "22e5f31ef3fcbfb168248de2c601e9388a1223d755fe53aeb6aebdbb6fb74949"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 15, de 18 de outubro de 2011
@@ -31,4 +31,156 @@ DARIO DA SILVA BRAYNER FILHO
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Nome do veículo: FIAT DUCATO COMBINATO </p>    <p>Versão: Combinato - 15 QL - (Entre Eixo 3.200mm)</p>    <p>Capacidade de transporte: 10 (dez) pessoas sentadas,    incluindo o motorista</p>    <p>Tipo de ignição: por compressão (diesel)</p>    <p>Cilindradas: 2.287cm³</p>    <p> Marca:    Fiat </p>    <p>Fabricante: Iveco Latin    América Ltda. </p>    <p>Ano/modelo: 2011/2011 e 2011/2012</p>    </td>   </tr>   <tr>    <td>    <p>Nome do veículo: PEUGEOT BOXER M350LH 23S </p>    <p>Versão: M350LH 23S - 18QL - (Entre Eixo 3.700mm)</p>    <p>Capacidade de transporte: 16 (dezesseis) pessoas sentadas,    incluindo o motorista</p>    <p>Tipo de ignição: por compressão (diesel)</p>    <p>Cilindradas: 2.287cm³ </p>    <p>Marca: Peugeot</p>    <p>Fabricante: Iveco Latin    América Ltda. </p>    <p>Ano/modelo: 2011/2011 e 2011/2012</p>    </td>   </tr>   <tr>    <td>    <p>Nome do veículo: CITROEN JUMPER M35LH 23S </p>    <p>Versão: M35LH 23S - 18 QL - (Entre Eixo 3.700mm)</p>    <p>Capacidade de transporte: 16 (dezesseis) pessoas sentadas,    incluindo o motorista</p>    <p>Tipo de ignição: por compressão (diesel)</p>    <p>Cilindradas: 2.287cm³ </p>    <p>Marca: Citroen</p>    <p> Fabricante: Iveco Latin América </p>    <p>Ano/modelo: 2011/2011 e 2011/2012</p>    </td>   </tr>   <tr>    <td>    <p>Nome do veículo: CITROEN JUMPER M33M 23S </p>    <p>Versão: M33M 23S - 15 QL - (Entre Eixo 3.200mm)</p>    <p>Capacidade de transporte: 16 (dezesseis) pessoas sentadas,    incluindo o motorista</p>    <p>Tipo de ignição: por compressão (diesel)</p>    <p>Cilindradas: 2.287cm³ </p>    <p>Marca: Citroen </p>    <p>Fabricante: Iveco Latin    América </p>    <p>Ano/modelo: 2011/2011 e 2011/2012</p>    </td>   </tr>   <tr>    <td>    <p>Nome do veículo: FIAT DUCATO MINIBUS </p>    <p>Versão: MiniBus M1A - 15 QL- (Entre Eixo 3.200mm)</p>    <p>Capacidade de transporte: 16 (dezesseis) pessoas sentadas,    incluindo o motorista</p>    <p>Tipo de ignição: por compressão (diesel)</p>    <p>Cilindradas: 2.287cm³ </p>    <p>Marca: Fiat Fabricante: Iveco Latin América Ltda. </p>    <p>Ano/modelo: 2011/2011 e 2011/2012</p>    </td>   </tr>   <tr>    <td>    <p>Nome do veículo: CITROEN JUMPER C33M 23S </p>    <p>Versão: C33M 23S - 15 QL - (Entre Eixo 3.200mm)</p>    <p>Capacidade de transporte: 10 (dezesseis) pessoas sentadas,    incluindo o motorista</p>    <p>Tipo de ignição: por compressão (diesel)</p>    <p>Cilindradas: 2.287cm³ </p>    <p>Marca: Citroen </p>    <p>Fabricante: Iveco Latin    América </p>    <p>Ano/modelo: 2011/2011 e 2011/2012</p>    </td>   </tr>   <tr>    <td>    <p>Nome do veículo: FIAT DUCATO MINIBUS </p>    <p>Versão: MiniBus L2B - 18 QL - (Entre Eixo 3.700mm)</p>    <p>Capacidade de transporte: 16 (dezesseis) pessoas sentadas,    incluindo o motorista</p>    <p>Tipo de ignição: por compressão (diesel)</p>    <p>Cilindradas: 2.287cm³</p>    <p>Marca: Fiat </p>    <p>Fabricante: Iveco Latin    América Ltda. </p>    <p>Ano/modelo: 2011/2011 e 2011/2012</p>    </td>   </tr>   <tr>    <td>    <p>Nome do veículo: IVECO CityClass 70C16Versão: 70C16 </p>    <p>Capacidade de transporte: 30 (trinta) pessoas sentadas,    incluindo o motorista</p>    <p>Tipo de ignição: por compressão (diesel)</p>    <p>Cilindradas: 3.000cm³ </p>    <p>Marca: Iveco Fabricante: Iveco Latin América Ltda. </p>    <p>Ano/modelo: 2011/2011 e 2011/2012</p>    </td>   </tr>   <tr>    <td>    <p>Nome do veículo: PEUGEOT BOXER C330M 23S </p>    <p>Versão: C330M 23S - 15QL - (Entre Eixo 3.200mm)</p>    <p>Capacidade de transporte: 10 (dez) pessoas sentadas,    incluindo o motorista</p>    <p>Tipo de ignição: por compressão (diesel)</p>    <p>Cilindradas: 2.287cm³ </p>    <p>Marca: Peugeot</p>    <p>Fabricante: Iveco Latin    América Ltda. </p>    <p>Ano/modelo: 2011/2011 e 2011/2012</p>    </td>   </tr>   <tr>    <td>    <p>Nome do veículo: PEUGEOT BOXER M330M 23S </p>    <p>Versão: M330M 23S - 15QL - (Entre Eixo 3.200mm)</p>    <p>Capacidade de transporte: 16 (dezesseis) pessoas sentadas,    incluindo o motorista</p>    <p>Tipo de ignição: por compressão (diesel)</p>    <p>Cilindradas: 2.287cm³ </p>    <p>Marca: Peugeot</p>    <p>Fabricante: Iveco Latin    América Ltda. </p>    <p>Ano/modelo: 2011/2011 e 2011/2012 </p>    </td>   </tr>  </table>
+Nome do veículo: FIAT DUCATO COMBINATO
+
+Versão: Combinato - 15 QL - (Entre Eixo 3.200mm)
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 2.287cm³
+
+Marca: Fiat
+
+Fabricante: Iveco Latin América Ltda.
+
+Ano/modelo: 2011/2011 e 2011/2012
+
+Nome do veículo: PEUGEOT BOXER M350LH 23S
+
+Versão: M350LH 23S - 18QL - (Entre Eixo 3.700mm)
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 2.287cm³
+
+Marca: Peugeot
+
+Fabricante: Iveco Latin América Ltda.
+
+Ano/modelo: 2011/2011 e 2011/2012
+
+Nome do veículo: CITROEN JUMPER M35LH 23S
+
+Versão: M35LH 23S - 18 QL - (Entre Eixo 3.700mm)
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 2.287cm³
+
+Marca: Citroen
+
+Fabricante: Iveco Latin América
+
+Ano/modelo: 2011/2011 e 2011/2012
+
+Nome do veículo: CITROEN JUMPER M33M 23S
+
+Versão: M33M 23S - 15 QL - (Entre Eixo 3.200mm)
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 2.287cm³
+
+Marca: Citroen
+
+Fabricante: Iveco Latin América
+
+Ano/modelo: 2011/2011 e 2011/2012
+
+Nome do veículo: FIAT DUCATO MINIBUS
+
+Versão: MiniBus M1A - 15 QL- (Entre Eixo 3.200mm)
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 2.287cm³
+
+Marca: Fiat Fabricante: Iveco Latin América Ltda.
+
+Ano/modelo: 2011/2011 e 2011/2012
+
+Nome do veículo: CITROEN JUMPER C33M 23S
+
+Versão: C33M 23S - 15 QL - (Entre Eixo 3.200mm)
+
+Capacidade de transporte: 10 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 2.287cm³
+
+Marca: Citroen
+
+Fabricante: Iveco Latin América
+
+Ano/modelo: 2011/2011 e 2011/2012
+
+Nome do veículo: FIAT DUCATO MINIBUS
+
+Versão: MiniBus L2B - 18 QL - (Entre Eixo 3.700mm)
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 2.287cm³
+
+Marca: Fiat
+
+Fabricante: Iveco Latin América Ltda.
+
+Ano/modelo: 2011/2011 e 2011/2012
+
+Nome do veículo: IVECO CityClass 70C16Versão: 70C16
+
+Capacidade de transporte: 30 (trinta) pessoas sentadas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 3.000cm³
+
+Marca: Iveco Fabricante: Iveco Latin América Ltda.
+
+Ano/modelo: 2011/2011 e 2011/2012
+
+Nome do veículo: PEUGEOT BOXER C330M 23S
+
+Versão: C330M 23S - 15QL - (Entre Eixo 3.200mm)
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 2.287cm³
+
+Marca: Peugeot
+
+Fabricante: Iveco Latin América Ltda.
+
+Ano/modelo: 2011/2011 e 2011/2012
+
+Nome do veículo: PEUGEOT BOXER M330M 23S
+
+Versão: M330M 23S - 15QL - (Entre Eixo 3.200mm)
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindradas: 2.287cm³
+
+Marca: Peugeot
+
+Fabricante: Iveco Latin América Ltda.
+
+Ano/modelo: 2011/2011 e 2011/2012

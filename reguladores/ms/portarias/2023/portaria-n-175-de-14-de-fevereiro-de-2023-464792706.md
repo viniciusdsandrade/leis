@@ -39,4 +39,6 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DELIBERAÇÃO DF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE CADASTROS DE DVMO/ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 31/2022</p></td>      <td rowspan="1" colspan="1"><p>CURITIBA/PR</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO DE IMUNOGENÉTICA DO HOSPITAL UNIVERSITÁRIO CAJURU, CNES 0015407</p></td>      <td rowspan="1" colspan="1"><p>3.836</p></td>     </tr>    </tbody>   </table>
+| DELIBERAÇÃO DF | MUNICÍPIO/UF | GESTÃO | LABORATÓRIO | NÚMERO DE CADASTROS DE DVMO/ANO |
+| --- | --- | --- | --- | --- |
+| Nº 31/2022 | CURITIBA/PR | MUNICIPAL | LABORATÓRIO DE IMUNOGENÉTICA DO HOSPITAL UNIVERSITÁRIO CAJURU, CNES 0015407 | 3.836 |

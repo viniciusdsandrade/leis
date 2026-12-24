@@ -21,11 +21,19 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E TERRITÓRIOS, no uso 
 
 **Art. 1º** Agregar os valores abaixo relacionados, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>código FC</p></td><td><p>nível e descrição FC</p></td><td><p>origem</p></td><td><p>valor R$</p></td></tr><tr><td><p>1</p></td><td><p>4616</p></td><td><p>FC-04</p></td><td><p>Coordenadoria de Segurança e Inteligência - COORSEG</p></td><td><p>1.939,89</p></td></tr><tr><td><p>2</p></td><td><p>Saldo decorrente do remanejamento efetuado pela Portaria GPR n. 341/2019, de 30/02/2019, publicada no DOU de 22/02/2019, Seção 1, fl.100.</p></td><td><p>392,25</p></td></tr><tr><td><p>total</p></td><td><p>2.332,14</p></td></tr></table>
+| item | código FC | nível e descrição FC | origem | valor R$ |
+| --- | --- | --- | --- | --- |
+| 1 | 4616 | FC-04 | Coordenadoria de Segurança e Inteligência - COORSEG | 1.939,89 |
+| 2 | Saldo decorrente do remanejamento efetuado pela Portaria GPR n. 341/2019, de 30/02/2019, publicada no DOU de 22/02/2019, Seção 1, fl.100. | 392,25 |  |  |
+| total | 2.332,14 |  |  |  |
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação da Função Comissionada abaixo relacionada, destinando-a conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>nível e descrição FC</p></td><td><p>destino</p></td><td><p>valor R$</p></td></tr><tr><td><p>1</p></td><td><p>FC-05</p></td><td><p>Coordenadoria de Segurança e Inteligência - COORSEG</p></td><td><p>2.232,38</p></td></tr><tr><td><p>total</p></td><td><p>2.232,38</p></td></tr><tr><td><p>saldo</p></td><td><p>99,76</p></td></tr></table>
+| item | nível e descrição FC | destino | valor R$ |
+| --- | --- | --- | --- |
+| 1 | FC-05 | Coordenadoria de Segurança e Inteligência - COORSEG | 2.232,38 |
+| total | 2.232,38 |  |  |
+| saldo | 99,76 |  |  |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

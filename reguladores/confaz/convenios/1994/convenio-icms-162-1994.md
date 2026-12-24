@@ -87,10 +87,357 @@ Nova redação dada ao Anexo Único pelo Conv. ICMS 32/14, efeitos a partir 01.0
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MEDICAMENTO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Acetato de Ciproterona</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Acetato de Gosserrelina</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Acetato de Leuprorrelina</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Acetato de Octreotida</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Acetato de Triptorrelina</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Ácido Zolendrônico 4mg frasco-ampola</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Aetinomicina</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Alentuzumabe</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Amifostina (nome químico: ETANETIOL, 2- [(3- AMINOPROPIL) AMINO] -, DIHIDROGÊNIO FOSFATO (ESTER)]</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Aminoglutetimida</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Anastrozol</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Azacitidina</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Azatioprina</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Bevacizumabe</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Bicalutamida</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Bortezomibe</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Bussulfano</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Capecitabina</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Carboplatina</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Carmustina</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Cetuximabe</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Ciclofosfamida</p> </td> </tr><tr><td colspan="2"> <p>Nova redação dada ao item 23 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Cisplatina</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Cisplatinum</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Citarabina</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Citrato de Tamoxifeno</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Clodronato de Sódico</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>Clorambucil</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>Cloridatro de Granisetrona</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>Cloridrato de Clormetina</p> </td> </tr><tr><td colspan="2"> <p>Nova redação dada ao item 30 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>Cloridrato de Daunorrubicina</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>Cloridrato de Daunorubicina</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 31 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Cloridrato de doxorrubicinalipossomal peguilhado</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 32 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>Cloridrato de Doxorubicina</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>Cloridrato de gencitabina</p> </td> </tr><tr><td colspan="2"> <p>Nova redação dada ao item 34 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>Cloridrato de Idarrubicina</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>Cloridrato de Idarubicina</p> </td> </tr><tr><td colspan="2"> <p>Nova redação dada ao item 35 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>Cloridrato de Irinotecano</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>Cloridrato de irinotecana</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>Cloridrato de Topotecana</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>Dacarbazina</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>Dasatinibe</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>Decitabina</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>Deferasirox</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>Dietilestilbestrol</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>Ditosilato de Lapatinibe</p> </td> </tr><tr><td colspan="2"> <p>Nova redação dada ao item 43 pelo Conv. ICMS 154/24, efeitos a partir de 01.01.25.</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>Docetaxel, seus hidratos ou seus sais</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.24</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>Docetaxeltriidratado</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>Embonato de Triptorrelina</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>Etoposido</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>Everolino</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>Fluorouracil</p> </td> </tr><tr><td> <p>48</p> </td> <td> <p>Fosfato de Fludarabina</p> </td> </tr><tr><td> <p>49</p> </td> <td> <p>Fotemustina</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>Fulvestranto</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>Gefitinibe</p> </td> </tr><tr><td> <p>52</p> </td> <td> <p>Hidroxiuréia</p> </td> </tr><tr><td> <p>53</p> </td> <td> <p>I-asparaginase</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>Ifosfamida</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>Letrozol 2,5mg comprimido</p> </td> </tr><tr><td> <p>56</p> </td> <td> <p>Leucovorina</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>Lomustine</p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>Mercaptopurina</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>Mesna</p> </td> </tr><tr><td colspan="2"> <p>Nova redação dada ao item 60 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>Metotrexato</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>Metotrexate</p> </td> </tr><tr><td> <p>61</p> </td> <td> <p>Mitomicina</p> </td> </tr><tr><td> <p>62</p> </td> <td> <p>Mitotano</p> </td> </tr><tr><td> <p>63</p> </td> <td> <p>Mitoxantrona</p> </td> </tr><tr><td> <p>64</p> </td> <td> <p>Mycobacterium Bovis BCG</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 65 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</p> </td> </tr><tr><td> <p>65</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>65</p> </td> <td> <p>Octreotida solução injetável 0,05mg, 0,5mg e 0,1mg ampolas 1ml</p> </td> </tr><tr><td> <p>66</p> </td> <td> <p>Oxaliplatina</p> </td> </tr><tr><td> <p>67</p> </td> <td> <p>Paclitaxel</p> </td> </tr><tr><td> <p>68</p> </td> <td> <p>Pamidronatodissódico</p> </td> </tr><tr><td colspan="2"> <p>Nova redação dada ao item 69 do Anexo Único pelo Conv. ICMS 210/17, efeitos a partir de 01.03.18.</p> </td> </tr><tr><td> <p>69</p> </td> <td> <p>Cloridrato de pazopanibe</p> </td> </tr><tr><td colspan="2"> <p>Redação anterior dada ao Anexo Único pelo Conv. ICMS 32/14, efeitos de 01.06.14 a 28.02.18.</p> </td> </tr><tr><td> <p>69</p> </td> <td> <p>Pazopanibe</p> </td> </tr><tr><td> <p>70</p> </td> <td> <p>Pemetrexededissódico</p> </td> </tr><tr><td> <p>71</p> </td> <td> <p>Sulfato de Bleomicina</p> </td> </tr><tr><td> <p>72</p> </td> <td> <p>Tartarato de Vinorelbina</p> </td> </tr><tr><td> <p>73</p> </td> <td> <p>Temozolomida</p> </td> </tr><tr><td> <p>74</p> </td> <td> <p>Teniposido</p> </td> </tr><tr><td> <p>75</p> </td> <td> <p>Tioguanina</p> </td> </tr><tr><td> <p>76</p> </td> <td> <p>Toremifeno</p> </td> </tr><tr><td> <p>77</p> </td> <td> <p>Tosilato de Sorafenibe</p> </td> </tr><tr><td> <p>78</p> </td> <td> <p>Tratuzumabe</p> </td> </tr><tr><td> <p>79</p> </td> <td> <p>Trióxido de Arsênio</p> </td> </tr><tr><td> <p>80</p> </td> <td> <p>Vimblastina</p> </td> </tr><tr><td colspan="2"> <p>Nova redação dada ao item 81 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</p> </td> </tr><tr><td> <p>81</p> </td> <td> <p>Sulfato de Vincristina</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>81</p> </td> <td> <p>Vincristina</p> </td> </tr><tr><td colspan="2"> <p>Acrescido o item 82 ao Anexo Único pelo Conv. ICMS 49/21, efeitos a partir de 1º/05/21.</p> </td> </tr><tr><td> <p>82</p> </td> <td> <p>Pegaspargase</p> </td> </tr><tr><td colspan="2"> <p>Acrescidos os itens 83 a 169 ao Anexo Único pelo Conv. ICMS 132/21, efeitos a partir de 24.09.21.</p> </td> </tr><tr><td> <p>83</p> </td> <td> <p>Abemaciclibe</p> </td> </tr><tr><td colspan="2"> <p>Nova redação dada ao item 84 do Anexo Único pelo Conv. ICMS 37/25, efeitos a partir de 06.05.25.</p> </td> </tr><tr><td> <p>84</p> </td> <td> <p>Maleato de acalabrutinibe monoidratado</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 05.05.25.</p> </td> </tr><tr><td> <p>84</p> </td> <td> <p>Acalabrutinibe</p> </td> </tr><tr><td> <p>85</p> </td> <td> <p>Acetato de abiraterona</p> </td> </tr><tr><td> <p>86</p> </td> <td> <p>Acetato de degarelix </p> </td> </tr><tr><td> <p>87</p> </td> <td> <p>Aflibercepte</p> </td> </tr><tr><td> <p>88</p> </td> <td> <p>Alfaepoetina</p> </td> </tr><tr><td> <p>89</p> </td> <td> <p>Alfatirotropina</p> </td> </tr><tr><td> <p>90</p> </td> <td> <p>Alpelisibe</p> </td> </tr><tr><td> <p>91</p> </td> <td> <p>Apalutamida</p> </td> </tr><tr><td> <p>92</p> </td> <td> <p>Aprepitanto</p> </td> </tr><tr><td> <p>93</p> </td> <td> <p>Atezolizumabe</p> </td> </tr><tr><td> <p>94</p> </td> <td> <p>Avelumabe</p> </td> </tr><tr><td> <p>95</p> </td> <td> <p>Axitinibe</p> </td> </tr><tr><td> <p>96</p> </td> <td> <p>Blinatumomabe</p> </td> </tr><tr><td> <p>97</p> </td> <td> <p>Brentuximabevedotina</p> </td> </tr><tr><td> <p>98</p> </td> <td> <p>Brigatinibe</p> </td> </tr><tr><td> <p>99</p> </td> <td> <p>Cabazitaxel</p> </td> </tr><tr><td> <p>100</p> </td> <td> <p>Carfilzomibe</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 101 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</p> </td> </tr><tr><td> <p>101</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>101</p> </td> <td> <p>Cisplatinum</p> </td> </tr><tr><td> <p>102</p> </td> <td> <p>Citrato de ixazomibe</p> </td> </tr><tr><td> <p>103</p> </td> <td> <p>Cladribina</p> </td> </tr><tr><td> <p>104</p> </td> <td> <p>Cloreto de rádio (223 RA)</p> </td> </tr><tr><td> <p>105</p> </td> <td> <p>Cloridrato de aminolevulinato de metila</p> </td> </tr><tr><td> <p>106</p> </td> <td> <p>Cloridrato de alectinibe</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 107 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</p> </td> </tr><tr><td> <p>107</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>107</p> </td> <td> <p>Cloridrato de daunorubicina</p> </td> </tr><tr><td colspan="2"> <p>Nova redação dada ao item 108 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</p> </td> </tr><tr><td> <p>108</p> </td> <td> <p>Cloridrato de Doxorrubicina</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>108</p> </td> <td> <p>Cloridrato de doxorubicina</p> </td> </tr><tr><td> <p>109</p> </td> <td> <p>Cloridrato de epirrubicina</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 110 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</p> </td> </tr><tr><td> <p>110</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>110</p> </td> <td> <p>Cloridrato de idarubicina</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 111 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</p> </td> </tr><tr><td> <p>111</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23</p> </td> </tr><tr><td> <p>111</p> </td> <td> <p>Cloridrato de irinotecana</p> </td> </tr><tr><td> <p>112</p> </td> <td> <p>Cloridrato de irinotecano tri-hidratado</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 113 do Anexo Único pelo Conv. ICMS 101/23, efeitos a partir de 01.01.24.</p> </td> </tr><tr><td> <p>113</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação anterior, efeitos até 31.12.23</p> </td> </tr><tr><td> <p>113</p> </td> <td> <p>Cloridrato de ondansetronadi-hidratado</p> </td> </tr><tr><td> <p>114</p> </td> <td> <p>Cloridrato de palonosetrona</p> </td> </tr><tr><td> <p>115</p> </td> <td> <p>Cloridrato de ponatinibe</p> </td> </tr><tr><td> <p>116</p> </td> <td> <p>Crizanlizumabe</p> </td> </tr><tr><td> <p>117</p> </td> <td> <p>Crizotinibe</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>Daratumumabe</p> </td> </tr><tr><td> <p>119</p> </td> <td> <p>Darolutamida</p> </td> </tr><tr><td> <p>120</p> </td> <td> <p>Degarrelix</p> </td> </tr><tr><td> <p>121</p> </td> <td> <p>Denosumabe</p> </td> </tr><tr><td> <p>122</p> </td> <td> <p>Mesilato de desferroxamina</p> </td> </tr><tr><td> <p>123</p> </td> <td> <p>Diaspartato de pasireotida</p> </td> </tr><tr><td> <p>124</p> </td> <td> <p>Dimaleato de afatinibe</p> </td> </tr><tr><td> <p>125</p> </td> <td> <p>Dimetilsulfóxido de trametinibe</p> </td> </tr><tr><td> <p>126</p> </td> <td> <p>Ditartarato de vinflunina</p> </td> </tr><tr><td> <p>127</p> </td> <td> <p>Ditartarato de vinorelbina</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 128 do Anexo Único pelo Conv. ICMS 154/24, efeitos a partir de 01.01.25.</p> </td> </tr><tr><td> <p>128</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.24.</p> </td> </tr><tr><td> <p>128</p> </td> <td> <p>Docetaxel</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 129 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</p> </td> </tr><tr><td> <p>129</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>129</p> </td> <td> <p>Docetaxel anidro</p> </td> </tr><tr><td> <p>130</p> </td> <td> <p>Durvalumabe</p> </td> </tr><tr><td> <p>131</p> </td> <td> <p>Elotuzumabe</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 132 do Anexo Único pelo Conv. ICMS 90/25, efeitos a partir de 01.01.26</p> </td> </tr><tr><td> <p>132</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação anterior, efeitos até 31.12.25.</p> </td> </tr><tr><td> <p>132</p> </td> <td> <p>Eltrombopagueolamina</p> </td> </tr><tr><td> <p>133</p> </td> <td> <p>Enzalutamida</p> </td> </tr><tr><td> <p>134</p> </td> <td> <p>Erdafitinibe</p> </td> </tr><tr><td> <p>135</p> </td> <td> <p>Esilato de nintedanibe</p> </td> </tr><tr><td> <p>136</p> </td> <td> <p>Exemestano</p> </td> </tr><tr><td> <p>137</p> </td> <td> <p>Filgrastim</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 138 do Anexo Único pelo Conv. ICMS 101/23, efeitos a partir de 1º/01/24,</p> </td> </tr><tr><td> <p>138</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação anterior, efeitos até 31.12.23</p> </td> </tr><tr><td> <p>138</p> </td> <td> <p>Fluconazol</p> </td> </tr><tr><td> <p>139</p> </td> <td> <p>Folinato de cálcio</p> </td> </tr><tr><td> <p>140</p> </td> <td> <p>Fosaprepitantodimeglumina</p> </td> </tr><tr><td> <p>141</p> </td> <td> <p>Fosfato de ruxolitinibe</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 142 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</p> </td> </tr><tr><td> <p>142</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>142</p> </td> <td> <p>Hemitartarato de vinorelbina</p> </td> </tr><tr><td> <p>143</p> </td> <td> <p>Ibrutinibe</p> </td> </tr><tr><td> <p>144</p> </td> <td> <p>Ipilimumabe</p> </td> </tr><tr><td> <p>145</p> </td> <td> <p>Sulfato de larotrectinibe</p> </td> </tr><tr><td> <p>146</p> </td> <td> <p>Lipegfilgrastim</p> </td> </tr><tr><td> <p>147</p> </td> <td> <p>Mesilato de dabrafenibe</p> </td> </tr><tr><td> <p>148</p> </td> <td> <p>Mesilato de desferroxamina</p> </td> </tr><tr><td> <p>149</p> </td> <td> <p>Mesilato de osimertinibe</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 150 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</p> </td> </tr><tr><td> <p>150</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>150</p> </td> <td> <p>Metotrexate</p> </td> </tr><tr><td> <p>151</p> </td> <td> <p>Midostaurina</p> </td> </tr><tr><td> <p>152</p> </td> <td> <p>Mifamurtida</p> </td> </tr><tr><td> <p>153</p> </td> <td> <p>Nimotuzumabe</p> </td> </tr><tr><td> <p>154</p> </td> <td> <p>Nivolumabe</p> </td> </tr><tr><td> <p>155</p> </td> <td> <p>Olaparibe</p> </td> </tr><tr><td> <p>156</p> </td> <td> <p>Olaratumabe</p> </td> </tr><tr><td> <p>157</p> </td> <td> <p>Palbociclibe</p> </td> </tr><tr><td> <p>158</p> </td> <td> <p>Panitumumabe</p> </td> </tr><tr><td> <p>159</p> </td> <td> <p>Pegfilgrastim</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 160 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</p> </td> </tr><tr><td> <p>160</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23.</p> </td> </tr><tr><td> <p>160</p> </td> <td> <p>Pemetrexededissódicodi-hidratado</p> </td> </tr><tr><td> <p>161</p> </td> <td> <p>Plerixafor</p> </td> </tr><tr><td> <p>162</p> </td> <td> <p>Ramucirumabe</p> </td> </tr><tr><td> <p>163</p> </td> <td> <p>Rasburicase</p> </td> </tr><tr><td> <p>164</p> </td> <td> <p>Regorafenibe</p> </td> </tr><tr><td> <p>165</p> </td> <td> <p>Succinato de ribociclibe</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 166 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</p> </td> </tr><tr><td> <p>166</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação original, efeitos até 31.12.23</p> </td> </tr><tr><td> <p>166</p> </td> <td> <p>Vincristina</p> </td> </tr><tr><td> <p>167</p> </td> <td> <p>Tensirolimo</p> </td> </tr><tr><td> <p>168</p> </td> <td> <p>Vandetanibe</p> </td> </tr><tr><td> <p>169</p> </td> <td> <p>Vinorelbina</p> </td> </tr><tr><td colspan="2"> <p>Acrescidos os itens 170 a 172 ao Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.25.</p> </td> </tr><tr><td> <p>170</p> </td> <td> <p>Pemetrexede dissódico hemipentaidratado</p> </td> </tr><tr><td> <p>171</p> </td> <td> <p>Pemetrexede dissódico heptaidratado</p> </td> </tr><tr><td colspan="2"> <p>Revogado o item 172 do Anexo Único pelo Conv. ICMS 154/24, efeitos a partir de 01.01.25</p> </td> </tr><tr><td> <p>172</p> </td> <td> <p>Revogado</p> </td> </tr><tr><td colspan="2"> <p>Redação anterior acrescida, efeitos até 31.12.24.</p> </td> </tr><tr><td> <p>172</p> </td> <td> <p>Docetaxel tri-hidratado</p> </td> </tr><tr><td colspan="2"> <p>Acrescido o item 173 ao Anexo Único pelo Conv. ICMS 37/25, efeitos a partir de 01.01.26.</p> </td> </tr><tr><td> <p>173</p> </td> <td> <p>Betadinutuximabe</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>MEDICAMENTO</td></tr>
+<tr><td>1</td><td>Acetato de Ciproterona</td></tr>
+<tr><td>2</td><td>Acetato de Gosserrelina</td></tr>
+<tr><td>3</td><td>Acetato de Leuprorrelina</td></tr>
+<tr><td>4</td><td>Acetato de Octreotida</td></tr>
+<tr><td>5</td><td>Acetato de Triptorrelina</td></tr>
+<tr><td>6</td><td>Ácido Zolendrônico 4mg frasco-ampola</td></tr>
+<tr><td>7</td><td>Aetinomicina</td></tr>
+<tr><td>8</td><td>Alentuzumabe</td></tr>
+<tr><td>9</td><td>Amifostina (nome químico: ETANETIOL, 2- [(3- AMINOPROPIL) AMINO] -, DIHIDROGÊNIO FOSFATO (ESTER)]</td></tr>
+<tr><td>10</td><td>Aminoglutetimida</td></tr>
+<tr><td>11</td><td>Anastrozol</td></tr>
+<tr><td>12</td><td>Azacitidina</td></tr>
+<tr><td>13</td><td>Azatioprina</td></tr>
+<tr><td>14</td><td>Bevacizumabe</td></tr>
+<tr><td>15</td><td>Bicalutamida</td></tr>
+<tr><td>16</td><td>Bortezomibe</td></tr>
+<tr><td>17</td><td>Bussulfano</td></tr>
+<tr><td>18</td><td>Capecitabina</td></tr>
+<tr><td>19</td><td>Carboplatina</td></tr>
+<tr><td>20</td><td>Carmustina</td></tr>
+<tr><td>21</td><td>Cetuximabe</td></tr>
+<tr><td>22</td><td>Ciclofosfamida</td></tr>
+<tr><td colspan="2">Nova redação dada ao item 23 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</td></tr>
+<tr><td>23</td><td>Cisplatina</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>23</td><td>Cisplatinum</td></tr>
+<tr><td>24</td><td>Citarabina</td></tr>
+<tr><td>25</td><td>Citrato de Tamoxifeno</td></tr>
+<tr><td>26</td><td>Clodronato de Sódico</td></tr>
+<tr><td>27</td><td>Clorambucil</td></tr>
+<tr><td>28</td><td>Cloridatro de Granisetrona</td></tr>
+<tr><td>29</td><td>Cloridrato de Clormetina</td></tr>
+<tr><td colspan="2">Nova redação dada ao item 30 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</td></tr>
+<tr><td>30</td><td>Cloridrato de Daunorrubicina</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>30</td><td>Cloridrato de Daunorubicina</td></tr>
+<tr><td colspan="2">Revogado o item 31 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</td></tr>
+<tr><td>31</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23</td></tr>
+<tr><td>31</td><td>Cloridrato de doxorrubicinalipossomal peguilhado</td></tr>
+<tr><td colspan="2">Revogado o item 32 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</td></tr>
+<tr><td>32</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>32</td><td>Cloridrato de Doxorubicina</td></tr>
+<tr><td>33</td><td>Cloridrato de gencitabina</td></tr>
+<tr><td colspan="2">Nova redação dada ao item 34 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</td></tr>
+<tr><td>34</td><td>Cloridrato de Idarrubicina</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>34</td><td>Cloridrato de Idarubicina</td></tr>
+<tr><td colspan="2">Nova redação dada ao item 35 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</td></tr>
+<tr><td>35</td><td>Cloridrato de Irinotecano</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>35</td><td>Cloridrato de irinotecana</td></tr>
+<tr><td>36</td><td>Cloridrato de Topotecana</td></tr>
+<tr><td>37</td><td>Dacarbazina</td></tr>
+<tr><td>38</td><td>Dasatinibe</td></tr>
+<tr><td>39</td><td>Decitabina</td></tr>
+<tr><td>40</td><td>Deferasirox</td></tr>
+<tr><td>41</td><td>Dietilestilbestrol</td></tr>
+<tr><td>42</td><td>Ditosilato de Lapatinibe</td></tr>
+<tr><td colspan="2">Nova redação dada ao item 43 pelo Conv. ICMS 154/24, efeitos a partir de 01.01.25.</td></tr>
+<tr><td>43</td><td>Docetaxel, seus hidratos ou seus sais</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.24</td></tr>
+<tr><td>43</td><td>Docetaxeltriidratado</td></tr>
+<tr><td>44</td><td>Embonato de Triptorrelina</td></tr>
+<tr><td>45</td><td>Etoposido</td></tr>
+<tr><td>46</td><td>Everolino</td></tr>
+<tr><td>47</td><td>Fluorouracil</td></tr>
+<tr><td>48</td><td>Fosfato de Fludarabina</td></tr>
+<tr><td>49</td><td>Fotemustina</td></tr>
+<tr><td>50</td><td>Fulvestranto</td></tr>
+<tr><td>51</td><td>Gefitinibe</td></tr>
+<tr><td>52</td><td>Hidroxiuréia</td></tr>
+<tr><td>53</td><td>I-asparaginase</td></tr>
+<tr><td>54</td><td>Ifosfamida</td></tr>
+<tr><td>55</td><td>Letrozol 2,5mg comprimido</td></tr>
+<tr><td>56</td><td>Leucovorina</td></tr>
+<tr><td>57</td><td>Lomustine</td></tr>
+<tr><td>58</td><td>Mercaptopurina</td></tr>
+<tr><td>59</td><td>Mesna</td></tr>
+<tr><td colspan="2">Nova redação dada ao item 60 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</td></tr>
+<tr><td>60</td><td>Metotrexato</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>60</td><td>Metotrexate</td></tr>
+<tr><td>61</td><td>Mitomicina</td></tr>
+<tr><td>62</td><td>Mitotano</td></tr>
+<tr><td>63</td><td>Mitoxantrona</td></tr>
+<tr><td>64</td><td>Mycobacterium Bovis BCG</td></tr>
+<tr><td colspan="2">Revogado o item 65 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</td></tr>
+<tr><td>65</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>65</td><td>Octreotida solução injetável 0,05mg, 0,5mg e 0,1mg ampolas 1ml</td></tr>
+<tr><td>66</td><td>Oxaliplatina</td></tr>
+<tr><td>67</td><td>Paclitaxel</td></tr>
+<tr><td>68</td><td>Pamidronatodissódico</td></tr>
+<tr><td colspan="2">Nova redação dada ao item 69 do Anexo Único pelo Conv. ICMS 210/17, efeitos a partir de 01.03.18.</td></tr>
+<tr><td>69</td><td>Cloridrato de pazopanibe</td></tr>
+<tr><td colspan="2">Redação anterior dada ao Anexo Único pelo Conv. ICMS 32/14, efeitos de 01.06.14 a 28.02.18.</td></tr>
+<tr><td>69</td><td>Pazopanibe</td></tr>
+<tr><td>70</td><td>Pemetrexededissódico</td></tr>
+<tr><td>71</td><td>Sulfato de Bleomicina</td></tr>
+<tr><td>72</td><td>Tartarato de Vinorelbina</td></tr>
+<tr><td>73</td><td>Temozolomida</td></tr>
+<tr><td>74</td><td>Teniposido</td></tr>
+<tr><td>75</td><td>Tioguanina</td></tr>
+<tr><td>76</td><td>Toremifeno</td></tr>
+<tr><td>77</td><td>Tosilato de Sorafenibe</td></tr>
+<tr><td>78</td><td>Tratuzumabe</td></tr>
+<tr><td>79</td><td>Trióxido de Arsênio</td></tr>
+<tr><td>80</td><td>Vimblastina</td></tr>
+<tr><td colspan="2">Nova redação dada ao item 81 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</td></tr>
+<tr><td>81</td><td>Sulfato de Vincristina</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>81</td><td>Vincristina</td></tr>
+<tr><td colspan="2">Acrescido o item 82 ao Anexo Único pelo Conv. ICMS 49/21, efeitos a partir de 1º/05/21.</td></tr>
+<tr><td>82</td><td>Pegaspargase</td></tr>
+<tr><td colspan="2">Acrescidos os itens 83 a 169 ao Anexo Único pelo Conv. ICMS 132/21, efeitos a partir de 24.09.21.</td></tr>
+<tr><td>83</td><td>Abemaciclibe</td></tr>
+<tr><td colspan="2">Nova redação dada ao item 84 do Anexo Único pelo Conv. ICMS 37/25, efeitos a partir de 06.05.25.</td></tr>
+<tr><td>84</td><td>Maleato de acalabrutinibe monoidratado</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 05.05.25.</td></tr>
+<tr><td>84</td><td>Acalabrutinibe</td></tr>
+<tr><td>85</td><td>Acetato de abiraterona</td></tr>
+<tr><td>86</td><td>Acetato de degarelix</td></tr>
+<tr><td>87</td><td>Aflibercepte</td></tr>
+<tr><td>88</td><td>Alfaepoetina</td></tr>
+<tr><td>89</td><td>Alfatirotropina</td></tr>
+<tr><td>90</td><td>Alpelisibe</td></tr>
+<tr><td>91</td><td>Apalutamida</td></tr>
+<tr><td>92</td><td>Aprepitanto</td></tr>
+<tr><td>93</td><td>Atezolizumabe</td></tr>
+<tr><td>94</td><td>Avelumabe</td></tr>
+<tr><td>95</td><td>Axitinibe</td></tr>
+<tr><td>96</td><td>Blinatumomabe</td></tr>
+<tr><td>97</td><td>Brentuximabevedotina</td></tr>
+<tr><td>98</td><td>Brigatinibe</td></tr>
+<tr><td>99</td><td>Cabazitaxel</td></tr>
+<tr><td>100</td><td>Carfilzomibe</td></tr>
+<tr><td colspan="2">Revogado o item 101 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</td></tr>
+<tr><td>101</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>101</td><td>Cisplatinum</td></tr>
+<tr><td>102</td><td>Citrato de ixazomibe</td></tr>
+<tr><td>103</td><td>Cladribina</td></tr>
+<tr><td>104</td><td>Cloreto de rádio (223 RA)</td></tr>
+<tr><td>105</td><td>Cloridrato de aminolevulinato de metila</td></tr>
+<tr><td>106</td><td>Cloridrato de alectinibe</td></tr>
+<tr><td colspan="2">Revogado o item 107 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</td></tr>
+<tr><td>107</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>107</td><td>Cloridrato de daunorubicina</td></tr>
+<tr><td colspan="2">Nova redação dada ao item 108 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</td></tr>
+<tr><td>108</td><td>Cloridrato de Doxorrubicina</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>108</td><td>Cloridrato de doxorubicina</td></tr>
+<tr><td>109</td><td>Cloridrato de epirrubicina</td></tr>
+<tr><td colspan="2">Revogado o item 110 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</td></tr>
+<tr><td>110</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>110</td><td>Cloridrato de idarubicina</td></tr>
+<tr><td colspan="2">Revogado o item 111 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</td></tr>
+<tr><td>111</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23</td></tr>
+<tr><td>111</td><td>Cloridrato de irinotecana</td></tr>
+<tr><td>112</td><td>Cloridrato de irinotecano tri-hidratado</td></tr>
+<tr><td colspan="2">Revogado o item 113 do Anexo Único pelo Conv. ICMS 101/23, efeitos a partir de 01.01.24.</td></tr>
+<tr><td>113</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação anterior, efeitos até 31.12.23</td></tr>
+<tr><td>113</td><td>Cloridrato de ondansetronadi-hidratado</td></tr>
+<tr><td>114</td><td>Cloridrato de palonosetrona</td></tr>
+<tr><td>115</td><td>Cloridrato de ponatinibe</td></tr>
+<tr><td>116</td><td>Crizanlizumabe</td></tr>
+<tr><td>117</td><td>Crizotinibe</td></tr>
+<tr><td>118</td><td>Daratumumabe</td></tr>
+<tr><td>119</td><td>Darolutamida</td></tr>
+<tr><td>120</td><td>Degarrelix</td></tr>
+<tr><td>121</td><td>Denosumabe</td></tr>
+<tr><td>122</td><td>Mesilato de desferroxamina</td></tr>
+<tr><td>123</td><td>Diaspartato de pasireotida</td></tr>
+<tr><td>124</td><td>Dimaleato de afatinibe</td></tr>
+<tr><td>125</td><td>Dimetilsulfóxido de trametinibe</td></tr>
+<tr><td>126</td><td>Ditartarato de vinflunina</td></tr>
+<tr><td>127</td><td>Ditartarato de vinorelbina</td></tr>
+<tr><td colspan="2">Revogado o item 128 do Anexo Único pelo Conv. ICMS 154/24, efeitos a partir de 01.01.25.</td></tr>
+<tr><td>128</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.24.</td></tr>
+<tr><td>128</td><td>Docetaxel</td></tr>
+<tr><td colspan="2">Revogado o item 129 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</td></tr>
+<tr><td>129</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>129</td><td>Docetaxel anidro</td></tr>
+<tr><td>130</td><td>Durvalumabe</td></tr>
+<tr><td>131</td><td>Elotuzumabe</td></tr>
+<tr><td colspan="2">Revogado o item 132 do Anexo Único pelo Conv. ICMS 90/25, efeitos a partir de 01.01.26</td></tr>
+<tr><td>132</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação anterior, efeitos até 31.12.25.</td></tr>
+<tr><td>132</td><td>Eltrombopagueolamina</td></tr>
+<tr><td>133</td><td>Enzalutamida</td></tr>
+<tr><td>134</td><td>Erdafitinibe</td></tr>
+<tr><td>135</td><td>Esilato de nintedanibe</td></tr>
+<tr><td>136</td><td>Exemestano</td></tr>
+<tr><td>137</td><td>Filgrastim</td></tr>
+<tr><td colspan="2">Revogado o item 138 do Anexo Único pelo Conv. ICMS 101/23, efeitos a partir de 1º/01/24,</td></tr>
+<tr><td>138</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação anterior, efeitos até 31.12.23</td></tr>
+<tr><td>138</td><td>Fluconazol</td></tr>
+<tr><td>139</td><td>Folinato de cálcio</td></tr>
+<tr><td>140</td><td>Fosaprepitantodimeglumina</td></tr>
+<tr><td>141</td><td>Fosfato de ruxolitinibe</td></tr>
+<tr><td colspan="2">Revogado o item 142 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</td></tr>
+<tr><td>142</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>142</td><td>Hemitartarato de vinorelbina</td></tr>
+<tr><td>143</td><td>Ibrutinibe</td></tr>
+<tr><td>144</td><td>Ipilimumabe</td></tr>
+<tr><td>145</td><td>Sulfato de larotrectinibe</td></tr>
+<tr><td>146</td><td>Lipegfilgrastim</td></tr>
+<tr><td>147</td><td>Mesilato de dabrafenibe</td></tr>
+<tr><td>148</td><td>Mesilato de desferroxamina</td></tr>
+<tr><td>149</td><td>Mesilato de osimertinibe</td></tr>
+<tr><td colspan="2">Revogado o item 150 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</td></tr>
+<tr><td>150</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>150</td><td>Metotrexate</td></tr>
+<tr><td>151</td><td>Midostaurina</td></tr>
+<tr><td>152</td><td>Mifamurtida</td></tr>
+<tr><td>153</td><td>Nimotuzumabe</td></tr>
+<tr><td>154</td><td>Nivolumabe</td></tr>
+<tr><td>155</td><td>Olaparibe</td></tr>
+<tr><td>156</td><td>Olaratumabe</td></tr>
+<tr><td>157</td><td>Palbociclibe</td></tr>
+<tr><td>158</td><td>Panitumumabe</td></tr>
+<tr><td>159</td><td>Pegfilgrastim</td></tr>
+<tr><td colspan="2">Revogado o item 160 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24.</td></tr>
+<tr><td>160</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23.</td></tr>
+<tr><td>160</td><td>Pemetrexededissódicodi-hidratado</td></tr>
+<tr><td>161</td><td>Plerixafor</td></tr>
+<tr><td>162</td><td>Ramucirumabe</td></tr>
+<tr><td>163</td><td>Rasburicase</td></tr>
+<tr><td>164</td><td>Regorafenibe</td></tr>
+<tr><td>165</td><td>Succinato de ribociclibe</td></tr>
+<tr><td colspan="2">Revogado o item 166 do Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.24</td></tr>
+<tr><td>166</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação original, efeitos até 31.12.23</td></tr>
+<tr><td>166</td><td>Vincristina</td></tr>
+<tr><td>167</td><td>Tensirolimo</td></tr>
+<tr><td>168</td><td>Vandetanibe</td></tr>
+<tr><td>169</td><td>Vinorelbina</td></tr>
+<tr><td colspan="2">Acrescidos os itens 170 a 172 ao Anexo Único pelo Conv. ICMS 146/23, efeitos a partir de 01.01.25.</td></tr>
+<tr><td>170</td><td>Pemetrexede dissódico hemipentaidratado</td></tr>
+<tr><td>171</td><td>Pemetrexede dissódico heptaidratado</td></tr>
+<tr><td colspan="2">Revogado o item 172 do Anexo Único pelo Conv. ICMS 154/24, efeitos a partir de 01.01.25</td></tr>
+<tr><td>172</td><td>Revogado</td></tr>
+<tr><td colspan="2">Redação anterior acrescida, efeitos até 31.12.24.</td></tr>
+<tr><td>172</td><td>Docetaxel tri-hidratado</td></tr>
+<tr><td colspan="2">Acrescido o item 173 ao Anexo Único pelo Conv. ICMS 37/25, efeitos a partir de 01.01.26.</td></tr>
+<tr><td>173</td><td>Betadinutuximabe</td></tr>
+</table>
 
 Redação anterior acrescida do Anexo Único pelo Conv. ICMS 118/11, efeitos de 01.03.12 a 31.05.14.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MEDICAMENTO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Ácido Zolendrônico 4mg frasco-ampola</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Aetinomicina</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Afinitor 5 mg e 10 mg (Everolino)</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Alimta (Pemetrexede dissódico)</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Amifostina (nome químico: ETANETIOL, 2- [(3- AMINOPROPIL) AMINO] -, DIHIDROGÊNIO FOSFATO (ESTER)]</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Aminoglutetimida</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Anastrozol</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Androcur (Acetato de Ciproterona)</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Azatioprina</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Bicalutamida</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Sulfato de Bleomicina</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Bonefós ( Clodronato de Sódico)</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Bussulfano</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Caelyx (cloridrato de doxorrubicina lipossomal peguilado)</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Campath (Alentuzumabe)</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Carboplatina</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Carmustina</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Ciclofosfamida</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Cisplatinum</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Citarabina</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Clorambucil</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Cloridrato de irinotecana</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Cloridrato de Clormetina</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Dacarbazina</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Dacogen (Decitabina)</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Cloridrato de Daunorubicina</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>Dietilestilbestrol</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>Docelibbs (docetaxel triidratado)</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>Docetere (docetaxel triidratado)</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>Cloridrato de Doxorubicina</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Erbitux (Cetuximabe)</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>Etoposido</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>Fareston</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>Fludara (Fosfato de Fludarabina)</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>Fluorouracil</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>Genzar (cloridrato de gencitabina)</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>Hidroxiuréia</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>Hycamtin 4mg f/a</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>I-asparaginase</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>Cloridrato de Idarubicina</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>Ifosfamida</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>Imuno BCG</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>Kytril 1mg 1ml f/a, 3mg 3ml f/a e 1mg comprimido</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>Lenovor (leucovorina)</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>Letrozol 2,5mg comprimido</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>Lomustine</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>Mercaptopurina</p> </td> </tr><tr><td> <p>48</p> </td> <td> <p>Mesna</p> </td> </tr><tr><td> <p>49</p> </td> <td> <p>Metotrexate</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>Mitomicina</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>Mitotano</p> </td> </tr><tr><td> <p>52</p> </td> <td> <p>Mitoxantrona</p> </td> </tr><tr><td> <p>53</p> </td> <td> <p>Muphoran 208mg f/a (fotemustina)</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>Navelbine (Tartarato de Vinorelbina)</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>Nexavar (Tosilato de Sorafenibe)</p> </td> </tr><tr><td> <p>56</p> </td> <td> <p>Octreotida solução injetável 0,05mg, 0,5mg e 0,1mg ampolas 1ml</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>Oxalibbs (oxaliplatina)</p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>Paclitaxel</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>Pamidronato dissódico</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>Spricel (Substância Ativa Dasatinibe)</p> </td> </tr><tr><td> <p>61</p> </td> <td> <p>Citrato de Tamoxifeno</p> </td> </tr><tr><td> <p>62</p> </td> <td> <p>Temodal (Temozolomida)</p> </td> </tr><tr><td> <p>63</p> </td> <td> <p>Teniposido</p> </td> </tr><tr><td> <p>64</p> </td> <td> <p>Tioguanina</p> </td> </tr><tr><td> <p>65</p> </td> <td> <p>Trisenox (Trióxido de Arsênio)</p> </td> </tr><tr><td> <p>66</p> </td> <td> <p>Tykerb 250 mg (Ditosilato de Lapatinibe)</p> </td> </tr><tr><td> <p>67</p> </td> <td> <p>Velcade (Bortezomibe)</p> </td> </tr><tr><td> <p>68</p> </td> <td> <p>Vimblastina</p> </td> </tr><tr><td> <p>69</p> </td> <td> <p>Vincristina</p> </td> </tr><tr><td colspan="2"> <p>Acrescido o item 70 ao Anexo Único pelo Conv. ICMS 22/12, efeitos de 01.06.12 a 31.05.14.</p> </td> </tr><tr><td> <p>70</p> </td> <td> <p>Bevacizumabe</p> </td> </tr><tr><td colspan="2"> <p>Acrescido o item 71 ao Anexo Único pelo Conv. ICMS 22/12, efeitos de 01.06.12 a 31.05.14.</p> </td> </tr><tr><td> <p>71</p> </td> <td> <p>Capecitabina</p> </td> </tr><tr><td colspan="2"> <p>Acrescido o item 72 ao Anexo Único pelo Conv. ICMS 22/12, efeitos de 01.06.12 a 31.05.14.</p> </td> </tr><tr><td> <p>72</p> </td> <td> <p>Tratuzumabe</p> </td> </tr><tr><td colspan="2"> <p>Acrescido o item 73 ao Anexo Único pelo Conv. ICMS 22/12, efeitos de 01.06.12 a 31.05.14.</p> </td> </tr><tr><td> <p>73</p> </td> <td> <p>Azacitidina</p> </td> </tr><tr><td colspan="2"> <p>Acrescido o item 74 ao Anexo Único pelo Conv. ICMS 138/13, efeitos de 01.01.14 a 31.05.14.</p> </td> </tr><tr><td> <p>74</p> </td> <td> <p>Fulvestranto</p> </td> </tr><tr><td colspan="2"> <p>Acrescido o item 75 ao Anexo Único pelo Conv. ICMS 138/13, efeitos de 01.01.14 a 31.05.14.</p> </td> </tr><tr><td> <p>75</p> </td> <td> <p>Gefitinibe</p> </td> </tr><tr><td colspan="2"> <p>Acrescido o item 76 ao Anexo Único pelo Conv. ICMS 138/13, efeitos de 01.01.14 a 31.05.14.</p> </td> </tr><tr><td> <p>76</p> </td> <td> <p>Pazopanibe</p> </td> </tr><tr><td colspan="2"> <p>Acrescido o item 77 ao Anexo Único pelo Conv. ICMS 138/13, efeitos de 01.01.14 a 31.05.14.</p> </td> </tr><tr><td> <p>77</p> </td> <td> <p>Acetato de Gosserrelina</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>MEDICAMENTO</td></tr>
+<tr><td>1</td><td>Ácido Zolendrônico 4mg frasco-ampola</td></tr>
+<tr><td>2</td><td>Aetinomicina</td></tr>
+<tr><td>3</td><td>Afinitor 5 mg e 10 mg (Everolino)</td></tr>
+<tr><td>4</td><td>Alimta (Pemetrexede dissódico)</td></tr>
+<tr><td>5</td><td>Amifostina (nome químico: ETANETIOL, 2- [(3- AMINOPROPIL) AMINO] -, DIHIDROGÊNIO FOSFATO (ESTER)]</td></tr>
+<tr><td>6</td><td>Aminoglutetimida</td></tr>
+<tr><td>7</td><td>Anastrozol</td></tr>
+<tr><td>8</td><td>Androcur (Acetato de Ciproterona)</td></tr>
+<tr><td>9</td><td>Azatioprina</td></tr>
+<tr><td>10</td><td>Bicalutamida</td></tr>
+<tr><td>11</td><td>Sulfato de Bleomicina</td></tr>
+<tr><td>12</td><td>Bonefós ( Clodronato de Sódico)</td></tr>
+<tr><td>13</td><td>Bussulfano</td></tr>
+<tr><td>14</td><td>Caelyx (cloridrato de doxorrubicina lipossomal peguilado)</td></tr>
+<tr><td>15</td><td>Campath (Alentuzumabe)</td></tr>
+<tr><td>16</td><td>Carboplatina</td></tr>
+<tr><td>17</td><td>Carmustina</td></tr>
+<tr><td>18</td><td>Ciclofosfamida</td></tr>
+<tr><td>19</td><td>Cisplatinum</td></tr>
+<tr><td>20</td><td>Citarabina</td></tr>
+<tr><td>21</td><td>Clorambucil</td></tr>
+<tr><td>22</td><td>Cloridrato de irinotecana</td></tr>
+<tr><td>23</td><td>Cloridrato de Clormetina</td></tr>
+<tr><td>24</td><td>Dacarbazina</td></tr>
+<tr><td>25</td><td>Dacogen (Decitabina)</td></tr>
+<tr><td>26</td><td>Cloridrato de Daunorubicina</td></tr>
+<tr><td>27</td><td>Dietilestilbestrol</td></tr>
+<tr><td>28</td><td>Docelibbs (docetaxel triidratado)</td></tr>
+<tr><td>29</td><td>Docetere (docetaxel triidratado)</td></tr>
+<tr><td>30</td><td>Cloridrato de Doxorubicina</td></tr>
+<tr><td>31</td><td>Erbitux (Cetuximabe)</td></tr>
+<tr><td>32</td><td>Etoposido</td></tr>
+<tr><td>33</td><td>Fareston</td></tr>
+<tr><td>34</td><td>Fludara (Fosfato de Fludarabina)</td></tr>
+<tr><td>35</td><td>Fluorouracil</td></tr>
+<tr><td>36</td><td>Genzar (cloridrato de gencitabina)</td></tr>
+<tr><td>37</td><td>Hidroxiuréia</td></tr>
+<tr><td>38</td><td>Hycamtin 4mg f/a</td></tr>
+<tr><td>39</td><td>I-asparaginase</td></tr>
+<tr><td>40</td><td>Cloridrato de Idarubicina</td></tr>
+<tr><td>41</td><td>Ifosfamida</td></tr>
+<tr><td>42</td><td>Imuno BCG</td></tr>
+<tr><td>43</td><td>Kytril 1mg 1ml f/a, 3mg 3ml f/a e 1mg comprimido</td></tr>
+<tr><td>44</td><td>Lenovor (leucovorina)</td></tr>
+<tr><td>45</td><td>Letrozol 2,5mg comprimido</td></tr>
+<tr><td>46</td><td>Lomustine</td></tr>
+<tr><td>47</td><td>Mercaptopurina</td></tr>
+<tr><td>48</td><td>Mesna</td></tr>
+<tr><td>49</td><td>Metotrexate</td></tr>
+<tr><td>50</td><td>Mitomicina</td></tr>
+<tr><td>51</td><td>Mitotano</td></tr>
+<tr><td>52</td><td>Mitoxantrona</td></tr>
+<tr><td>53</td><td>Muphoran 208mg f/a (fotemustina)</td></tr>
+<tr><td>54</td><td>Navelbine (Tartarato de Vinorelbina)</td></tr>
+<tr><td>55</td><td>Nexavar (Tosilato de Sorafenibe)</td></tr>
+<tr><td>56</td><td>Octreotida solução injetável 0,05mg, 0,5mg e 0,1mg ampolas 1ml</td></tr>
+<tr><td>57</td><td>Oxalibbs (oxaliplatina)</td></tr>
+<tr><td>58</td><td>Paclitaxel</td></tr>
+<tr><td>59</td><td>Pamidronato dissódico</td></tr>
+<tr><td>60</td><td>Spricel (Substância Ativa Dasatinibe)</td></tr>
+<tr><td>61</td><td>Citrato de Tamoxifeno</td></tr>
+<tr><td>62</td><td>Temodal (Temozolomida)</td></tr>
+<tr><td>63</td><td>Teniposido</td></tr>
+<tr><td>64</td><td>Tioguanina</td></tr>
+<tr><td>65</td><td>Trisenox (Trióxido de Arsênio)</td></tr>
+<tr><td>66</td><td>Tykerb 250 mg (Ditosilato de Lapatinibe)</td></tr>
+<tr><td>67</td><td>Velcade (Bortezomibe)</td></tr>
+<tr><td>68</td><td>Vimblastina</td></tr>
+<tr><td>69</td><td>Vincristina</td></tr>
+<tr><td colspan="2">Acrescido o item 70 ao Anexo Único pelo Conv. ICMS 22/12, efeitos de 01.06.12 a 31.05.14.</td></tr>
+<tr><td>70</td><td>Bevacizumabe</td></tr>
+<tr><td colspan="2">Acrescido o item 71 ao Anexo Único pelo Conv. ICMS 22/12, efeitos de 01.06.12 a 31.05.14.</td></tr>
+<tr><td>71</td><td>Capecitabina</td></tr>
+<tr><td colspan="2">Acrescido o item 72 ao Anexo Único pelo Conv. ICMS 22/12, efeitos de 01.06.12 a 31.05.14.</td></tr>
+<tr><td>72</td><td>Tratuzumabe</td></tr>
+<tr><td colspan="2">Acrescido o item 73 ao Anexo Único pelo Conv. ICMS 22/12, efeitos de 01.06.12 a 31.05.14.</td></tr>
+<tr><td>73</td><td>Azacitidina</td></tr>
+<tr><td colspan="2">Acrescido o item 74 ao Anexo Único pelo Conv. ICMS 138/13, efeitos de 01.01.14 a 31.05.14.</td></tr>
+<tr><td>74</td><td>Fulvestranto</td></tr>
+<tr><td colspan="2">Acrescido o item 75 ao Anexo Único pelo Conv. ICMS 138/13, efeitos de 01.01.14 a 31.05.14.</td></tr>
+<tr><td>75</td><td>Gefitinibe</td></tr>
+<tr><td colspan="2">Acrescido o item 76 ao Anexo Único pelo Conv. ICMS 138/13, efeitos de 01.01.14 a 31.05.14.</td></tr>
+<tr><td>76</td><td>Pazopanibe</td></tr>
+<tr><td colspan="2">Acrescido o item 77 ao Anexo Único pelo Conv. ICMS 138/13, efeitos de 01.01.14 a 31.05.14.</td></tr>
+<tr><td>77</td><td>Acetato de Gosserrelina</td></tr>
+</table>

@@ -23,13 +23,17 @@ O SECRETÁRIO DE CIÊNCIA E TECNOLOGIA PARA TRANSFORMAÇÃO DIGITAL DO MINISTÉR
 
 Considerando que a empresa PI - TECNOLOGIA EIRELI, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ/MF sob o nº 28.176.375/0001-26, é titular dos direitos e obrigações decorrentes da seguintes Portaria:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria SEMPI/MCTI nº</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no D.O.U.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.005</p></td>      <td rowspan="1" colspan="1"><p>04/11/2020</p></td>      <td rowspan="1" colspan="1"><p>10/11/2020</p></td>     </tr>    </tbody>   </table>
+| Portaria SEMPI/MCTI nº | Data | Publicação no D.O.U. |
+| --- | --- | --- |
+| 4.005 | 04/11/2020 | 10/11/2020 |
 
 Considerando que a empresa PI - TECNOLOGIA EIRELI alterou sua denominação social para PI-TECNOLOGIA LTDA, mantido o CNPJ/MF sob o nº 28.176.375/0001-26, sem que tal alteração tenha acarretado solução de continuidade da sociedade ou das suas atividades, ou qualquer alteração nos seus direitos e obrigações sociais, inclusive os decorrentes das Portarias Interministeriais MCTI/MDIC acima indicadas, conforme consta da documentação juntada ao Processo acima referido, já devidamente registrada nos órgãos próprios, resolve:
 
 **Art. 1º** Fica alterada a denominação social de PI - TECNOLOGIA EIRELI para PI-TECNOLOGIA LTDA, CNPJ/MF nº 28.176.375/0001-26, a partir da data em que se efetivou a alteração da denominação social da empresa, na seguinte Portaria SEMPI/MCTI:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Portaria SEMPI/MCTI nº</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Publicação no D.O.U.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.005</p></td>      <td rowspan="1" colspan="1"><p>04/11/2020</p></td>      <td rowspan="1" colspan="1"><p>10/11/2020</p></td>     </tr>    </tbody>   </table>
+| Portaria SEMPI/MCTI nº | Data | Publicação no D.O.U. |
+| --- | --- | --- |
+| 4.005 | 04/11/2020 | 10/11/2020 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, ficando convalidados todos os atos praticados pela empresa PI-TECNOLOGIA LTDA, CNPJ/MF nº 28.176.375/0001-26, em decorrência da alteração da denominação social, desde a data em que esta se operou.
 

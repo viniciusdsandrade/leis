@@ -31,4 +31,15 @@ CLAUDIA TAYA
 
 RESULTADO - 1º EDIÇÃO DO GAME DA CIDADANIA
 
-<table><tr></tr><tr><td><p>Nome Participante</p></td><td><p>Estado</p></td><td><p>Município</p></td></tr><tr><td><p>Eduardo Ferreira de Sousa Jesus</p></td><td><p>GO</p></td><td><p>Aparecida de Goiânia</p></td></tr><tr><td><p>Davidson Soares dos Santos</p></td><td><p>GO</p></td><td><p>Mimoso de Goiás</p></td></tr><tr><td><p>Júlia Palhares Peres</p></td><td><p>DF</p></td><td><p>Brasília</p></td></tr><tr><td><p>Bruno da Silva Pereira</p></td><td><p>RO</p></td><td><p>Presidente Médici</p></td></tr><tr><td><p>Andrielly Maria Duarte Florencio</p></td><td><p>PE</p></td><td><p>Recife</p></td></tr><tr><td><p>Alexandra dos Santos Menezes</p></td><td><p>CE</p></td><td><p>Jati</p></td></tr><tr><td><p>João Lucas Gonzaga de Oliveira</p></td><td><p>BA</p></td><td><p>Salvador</p></td></tr><tr><td><p>Gessica de Melo dos Santos</p></td><td><p>GO</p></td><td><p>Goiânia</p></td></tr><tr><td><p>Vitor Lopes Augusti</p></td><td><p>SP</p></td><td><p>São Paulo</p></td></tr><tr><td><p>Lucas de Britto Vieira</p></td><td><p>MS</p></td><td><p>Coxim</p></td></tr></table>
+| Nome Participante | Estado | Município |
+| --- | --- | --- |
+| Eduardo Ferreira de Sousa Jesus | GO | Aparecida de Goiânia |
+| Davidson Soares dos Santos | GO | Mimoso de Goiás |
+| Júlia Palhares Peres | DF | Brasília |
+| Bruno da Silva Pereira | RO | Presidente Médici |
+| Andrielly Maria Duarte Florencio | PE | Recife |
+| Alexandra dos Santos Menezes | CE | Jati |
+| João Lucas Gonzaga de Oliveira | BA | Salvador |
+| Gessica de Melo dos Santos | GO | Goiânia |
+| Vitor Lopes Augusti | SP | São Paulo |
+| Lucas de Britto Vieira | MS | Coxim |

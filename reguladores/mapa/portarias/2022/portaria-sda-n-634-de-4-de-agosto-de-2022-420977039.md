@@ -35,7 +35,14 @@ O SECRETÁRIO DE DEFESA AGROPECUÁRIA, do Ministério da Agricultura, Pecuária 
 
 CLASSIFICAÇÃO DOS OVOS POR PESO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO DO OVO (TIPO)</p></td>      <td rowspan="1" colspan="1"><p>PESO UNITÁRIO (EM GRAMAS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jumbo</p></td>      <td rowspan="1" colspan="1"><p>A partir de 66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extra</p></td>      <td rowspan="1" colspan="1"><p>Entre 60 e 65,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grande</p></td>      <td rowspan="1" colspan="1"><p>Entre 55 e 59,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Médio</p></td>      <td rowspan="1" colspan="1"><p>Entre 50 e 54,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pequeno</p></td>      <td rowspan="1" colspan="1"><p>Entre 45 e 49,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Super Pequeno</p></td>      <td rowspan="1" colspan="1"><p>Abaixo de 45</p></td>     </tr>    </tbody>   </table>
+| CLASSIFICAÇÃO DO OVO (TIPO) | PESO UNITÁRIO (EM GRAMAS) |
+| --- | --- |
+| Jumbo | A partir de 66 |
+| Extra | Entre 60 e 65,99 |
+| Grande | Entre 55 e 59,99 |
+| Médio | Entre 50 e 54,99 |
+| Pequeno | Entre 45 e 49,99 |
+| Super Pequeno | Abaixo de 45 |
 
 " (NR)
 
@@ -43,7 +50,22 @@ CLASSIFICAÇÃO DOS OVOS POR PESO
 
 REQUISITOS DE TEMPO E TEMPERATURA PARA PASTEURIZAÇÃO OVO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PRODUTOS LÍQUIDOS</p></td>      <td rowspan="1" colspan="1"><p>REQUISITOS MÍNIMOS DE TEMPERATURA (°C)</p></td>      <td rowspan="1" colspan="1"><p>REQUISITOS MÍNIMOS DE TEMPO (MINUTOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Clara</p></td>      <td rowspan="1" colspan="1"><p>56,7</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>55,5</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ovo líquido</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Formulações com ovo líquido com menos de 2% de ingrediente que não sejam ovos</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ovo líquido fortificado e formulações contendo de 24 a 38% de sólidos de ovo e 2 a 12 % de ingrediente que não sejam ovos.</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>6,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ovo líquido adicionado de 2% ou mais de sal</p></td>      <td rowspan="1" colspan="1"><p>63,5</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ovo líquido adicionado de 2 a 12% de açúcar</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gema</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>6,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gema adicionada de 2 a 12% de açúcar</p></td>      <td rowspan="1" colspan="1"><p>63,5</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>6,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gema adicionada de 2 a 12% de sal</p></td>      <td rowspan="1" colspan="1"><p>63,5</p></td>      <td rowspan="1" colspan="1"><p>3,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>6,2</p></td>     </tr>    </tbody>   </table>
+| PRODUTOS LÍQUIDOS | REQUISITOS MÍNIMOS DE TEMPERATURA (°C) | REQUISITOS MÍNIMOS DE TEMPO (MINUTOS) |
+| --- | --- | --- |
+| Clara | 56,7 | 3,5 |
+|  | 55,5 | 6 |
+| Ovo líquido | 60 | 3,5 |
+| Formulações com ovo líquido com menos de 2% de ingrediente que não sejam ovos | 61 | 3,5 |
+| Ovo líquido fortificado e formulações contendo de 24 a 38% de sólidos de ovo e 2 a 12 % de ingrediente que não sejam ovos. | 62 | 3,5 |
+|  | 61 | 6,2 |
+| Ovo líquido adicionado de 2% ou mais de sal | 63,5 | 3,5 |
+| Ovo líquido adicionado de 2 a 12% de açúcar | 61 | 3,5 |
+| Gema | 61 | 3,5 |
+|  | 60 | 6,2 |
+| Gema adicionada de 2 a 12% de açúcar | 63,5 | 3,5 |
+|  | 62 | 6,2 |
+| Gema adicionada de 2 a 12% de sal | 63,5 | 3,5 |
+|  | 62 | 6,2 |
 
 "(NR).
 

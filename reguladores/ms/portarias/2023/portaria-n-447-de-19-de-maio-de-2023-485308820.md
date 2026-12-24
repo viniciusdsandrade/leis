@@ -37,4 +37,10 @@ ARISTIDES VITORINO DE OLIVEIRA NETO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO DO GESTOR</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO GESTOR</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO DO RECURSO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>280000</p></td>      <td rowspan="1" colspan="1"><p>SERGIPE</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>4.685.575,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>280030</p></td>      <td rowspan="1" colspan="1"><p>ARACAJU</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>1.891.866,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>6.577.442,01</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CÓDIGO DO GESTOR</td><td>DESCRIÇÃO DO GESTOR</td><td>GESTÃO DO RECURSO</td><td>VALOR</td></tr>
+<tr><td>280000</td><td>SERGIPE</td><td>ESTADUAL</td><td>4.685.575,96</td></tr>
+<tr><td>280030</td><td>ARACAJU</td><td>MUNICIPAL</td><td>1.891.866,05</td></tr>
+<tr><td colspan="3">TOTAL</td><td>6.577.442,01</td></tr>
+</table>

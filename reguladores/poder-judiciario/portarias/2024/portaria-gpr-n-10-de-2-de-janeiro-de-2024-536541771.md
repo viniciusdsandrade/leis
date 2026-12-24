@@ -21,11 +21,25 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Agregar os valores abaixo relacionados, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>descrição</p></td>      <td rowspan="1" colspan="1"><p>valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>saldo originário da Portaria GPR 3230, de 11/12/2023, publicada no DOU de 15/12/2023, Seção 1, fl. 268</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.220,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>saldo originário da Portaria GPR 3248, de 12/12/2023, publicada no DOU de 15/12/2023, Seção 1, fl. 269</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.220,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.440,68</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>descrição</td><td>valor R$</td></tr>
+<tr><td>1</td><td>saldo originário da Portaria GPR 3230, de 11/12/2023, publicada no DOU de 15/12/2023, Seção 1, fl. 268</td><td>R$ 2.220,34</td></tr>
+<tr><td>2</td><td>saldo originário da Portaria GPR 3248, de 12/12/2023, publicada no DOU de 15/12/2023, Seção 1, fl. 269</td><td>R$ 2.220,34</td></tr>
+<tr><td colspan="2">total</td><td>R$ 4.440,68</td></tr>
+</table>
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação das funções comissionadas abaixo relacionadas, destinando-as conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>descrição</p></td>      <td rowspan="1" colspan="1"><p>valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Secretaria da Escola de Formação Judiciária-SEEF</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.461,81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Secretaria da Escola de Formação Judiciária-SEEF</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.461,81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>FC-02 da Secretaria da Escola de Formação Judiciária-SEEF</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.256,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.179,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 260,91</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>descrição</td><td>valor R$</td></tr>
+<tr><td>1</td><td>FC-03 da Secretaria da Escola de Formação Judiciária-SEEF</td><td>R$ 1.461,81</td></tr>
+<tr><td>2</td><td>FC-03 da Secretaria da Escola de Formação Judiciária-SEEF</td><td>R$ 1.461,81</td></tr>
+<tr><td>3</td><td>FC-02 da Secretaria da Escola de Formação Judiciária-SEEF</td><td>R$ 1.256,15</td></tr>
+<tr><td colspan="2">total</td><td>R$ 4.179,77</td></tr>
+<tr><td colspan="2">saldo</td><td>R$ 260,91</td></tr>
+</table>
 
 **Art. 3º** O saldo proveniente desta Portaria será utilizado em momento oportuno a critério da Presidência do TJDFT.
 

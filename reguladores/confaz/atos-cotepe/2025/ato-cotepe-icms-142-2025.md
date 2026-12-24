@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mato
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>MS</p> </td> <td> <p>00.350.763/0077-60</p> </td> <td> <p>28.965.415-7</p> </td> <td> <p>J&amp;F S.A</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: MATO GROSSO DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>12</td><td>MS</td><td>00.350.763/0077-60</td><td>28.965.415-7</td><td>J&amp;F S.A</td></tr>
+</table>
 
 ”.
 

@@ -39,7 +39,12 @@ Considerando as documentações apresentadas pelo Estado do Rio Grande do Sul e 
 
 **Art. 1º** Ficam habilitados os Serviços Hospitalares de Referência nos municípios descritos a seguir, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde (SUS).
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Nº Leitos</p></td><td><p>Razão Social</p></td><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Habilitação</p></td><td><p>Número proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>RS</p></td><td><p>Lajeado</p></td><td><p>431140</p></td><td><p>8</p></td><td><p>Hospital Bruno Born</p></td><td><p>10.502.833/0001-04</p></td><td><p>2252287</p></td><td><p>Municipal</p></td><td><p>636</p></td><td><p>41113</p></td><td><p>538.570,56</p></td></tr><tr><td><p>RS</p></td><td><p>Santo Augusto</p></td><td><p>430000</p></td><td><p>8</p></td><td><p>Hospital Bom Pastor</p></td><td><p>87.182.846/0001-78</p></td><td><p>2261065</p></td><td><p>Estadual</p></td><td><p>636</p></td><td><p>54594</p></td><td><p>538.570,56</p></td></tr><tr><td><p>RS</p></td><td><p>São Francisco de Assis</p></td><td><p>430000</p></td><td><p>14</p></td><td><p>Hospital Santo Antônio</p></td><td><p>87.182.846/0001-78</p></td><td><p>2244330</p></td><td><p>Estadual</p></td><td><p>636</p></td><td><p>52613</p></td><td><p>942.498,48</p></td></tr><tr><td><p>TOTAL R$ 2.019.639,60</p></td></tr></table>
+| UF | Município | Código do IBGE | Nº Leitos | Razão Social | CNPJ | CNES | Gestão | Habilitação | Número proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Lajeado | 431140 | 8 | Hospital Bruno Born | 10.502.833/0001-04 | 2252287 | Municipal | 636 | 41113 | 538.570,56 |
+| RS | Santo Augusto | 430000 | 8 | Hospital Bom Pastor | 87.182.846/0001-78 | 2261065 | Estadual | 636 | 54594 | 538.570,56 |
+| RS | São Francisco de Assis | 430000 | 14 | Hospital Santo Antônio | 87.182.846/0001-78 | 2244330 | Estadual | 636 | 52613 | 942.498,48 |
+| TOTAL R$ 2.019.639,60 |  |  |  |  |  |  |  |  |  |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC, no montante anual de R$ 2.019.639,60 (dois milhões, dezenove mil seiscentos e trinta e nove reais e sessenta centavos) a ser incorporado ao Limite Financeiro de Média e Alta Complexidade - MAC do Estado do Rio Grande do Sul e Município de Lajeado.
 

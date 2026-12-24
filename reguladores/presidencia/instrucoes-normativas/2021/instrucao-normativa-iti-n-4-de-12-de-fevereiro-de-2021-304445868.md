@@ -51,11 +51,38 @@ Versão 2.0
 
 CONTROLE DE ALTERAÇÕES
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>Ato que aprovou</p><p>alteração</p></td><td rowspan="1" colspan="1"><p>Item Alterado</p></td><td rowspan="1" colspan="1"><p>Descrição da Alteração</p></td></tr><tr><td rowspan="1" colspan="1"><p>IN ITI nº 04, de 12/02/2021</p><p>Versão 2.0</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Revisão e consolidação conforme o Decreto nº 10.139, de 28 de novembro de 2019.</p></td></tr><tr><td rowspan="1" colspan="1"><p>IN nº 11, de 13/10/2016</p><p>Versão 1.1</p></td><td rowspan="1" colspan="1"><p>3.5</p></td><td rowspan="1" colspan="1"><p>Exclusão do termo "sequencial".</p></td></tr><tr><td rowspan="1" colspan="1"><p>IN nº 15, de 27/12/2012</p><p>Versão 1.0</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Estabelece os procedimentos para regulamentar o perfil de uso geral e requisitos para geração e verificação de certificados de atributo na ICP-Brasil.</p></td></tr></tbody></table>
+| Ato que aprovou<br>alteração | Item Alterado | Descrição da Alteração |
+| --- | --- | --- |
+| IN ITI nº 04, de 12/02/2021<br>Versão 2.0 |  | Revisão e consolidação conforme o Decreto nº 10.139, de 28 de novembro de 2019. |
+| IN nº 11, de 13/10/2016<br>Versão 1.1 | 3.5 | Exclusão do termo "sequencial". |
+| IN nº 15, de 27/12/2012<br>Versão 1.0 |  | Estabelece os procedimentos para regulamentar o perfil de uso geral e requisitos para geração e verificação de certificados de atributo na ICP-Brasil. |
 
 LISTA DE SIGLAS E ACRÔNIMOS
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>SIGLA</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>AC</p></td><td rowspan="1" colspan="1"><p>Autoridade Certificadora</p></td></tr><tr><td rowspan="1" colspan="1"><p>ANS.1</p></td><td rowspan="1" colspan="1"><p><em>Abstract Sintax Notation One</em></p></td></tr><tr><td rowspan="1" colspan="1"><p>CA</p></td><td rowspan="1" colspan="1"><p>Certificado de Atributo</p></td></tr><tr><td rowspan="1" colspan="1"><p>CAA</p></td><td rowspan="1" colspan="1"><p>Certificado de Atributo Autônomo</p></td></tr><tr><td rowspan="1" colspan="1"><p>CAV</p></td><td rowspan="1" colspan="1"><p>Certificado de Atributo Vinculado ao Certificado Digital</p></td></tr><tr><td rowspan="1" colspan="1"><p>CD</p></td><td rowspan="1" colspan="1"><p>Certificado de Atributo</p></td></tr><tr><td rowspan="1" colspan="1"><p>CNPJ</p></td><td rowspan="1" colspan="1"><p>Cadastro Nacional de Pessoas Jurídicas</p></td></tr><tr><td rowspan="1" colspan="1"><p>CPF</p></td><td rowspan="1" colspan="1"><p>Cadastro de Pessoas Físicas</p></td></tr><tr><td rowspan="1" colspan="1"><p>DER</p></td><td rowspan="1" colspan="1"><p>Distinguished Encoding Initiative</p></td></tr><tr><td rowspan="1" colspan="1"><p>DNS</p></td><td rowspan="1" colspan="1"><p>Domain Name System</p></td></tr><tr><td rowspan="1" colspan="1"><p>EEA</p></td><td rowspan="1" colspan="1"><p>Entidade Emissora de Certificado de Atributo</p></td></tr><tr><td rowspan="1" colspan="1"><p>ICP-Brasil</p></td><td rowspan="1" colspan="1"><p>Infraestrutura de Chaves Públicas Brasileira</p></td></tr><tr><td rowspan="1" colspan="1"><p>IEC</p></td><td rowspan="1" colspan="1"><p>International Electotechinical Comission</p></td></tr><tr><td rowspan="1" colspan="1"><p>ISO</p></td><td rowspan="1" colspan="1"><p>International Organization for Standerdization</p></td></tr><tr><td rowspan="1" colspan="1"><p>ITU</p></td><td rowspan="1" colspan="1"><p>International Telecommunication Union</p></td></tr><tr><td rowspan="1" colspan="1"><p>LCAR</p></td><td rowspan="1" colspan="1"><p>Lista de Certificados de Atributo Revogados</p></td></tr><tr><td rowspan="1" colspan="1"><p>LDAP</p></td><td rowspan="1" colspan="1"><p>Lightweigtht Directory Access Protocol</p></td></tr><tr><td rowspan="1" colspan="1"><p>OCSP</p></td><td rowspan="1" colspan="1"><p>Online Certificate Status Protocol</p></td></tr><tr><td rowspan="1" colspan="1"><p>OID</p></td><td rowspan="1" colspan="1"><p>Object Identifier</p></td></tr><tr><td rowspan="1" colspan="1"><p>RFC</p></td><td rowspan="1" colspan="1"><p>Request For Comments</p></td></tr><tr><td rowspan="1" colspan="1"><p>URI</p></td><td rowspan="1" colspan="1"><p>Uniforn Resource identifier</p></td></tr><tr><td rowspan="1" colspan="1"><p>URL</p></td><td rowspan="1" colspan="1"><p>Uniforn Resource Locator</p></td></tr></tbody></table>
+| SIGLA | DESCRIÇÃO |
+| --- | --- |
+| AC | Autoridade Certificadora |
+| ANS.1 | *Abstract Sintax Notation One* |
+| CA | Certificado de Atributo |
+| CAA | Certificado de Atributo Autônomo |
+| CAV | Certificado de Atributo Vinculado ao Certificado Digital |
+| CD | Certificado de Atributo |
+| CNPJ | Cadastro Nacional de Pessoas Jurídicas |
+| CPF | Cadastro de Pessoas Físicas |
+| DER | Distinguished Encoding Initiative |
+| DNS | Domain Name System |
+| EEA | Entidade Emissora de Certificado de Atributo |
+| ICP-Brasil | Infraestrutura de Chaves Públicas Brasileira |
+| IEC | International Electotechinical Comission |
+| ISO | International Organization for Standerdization |
+| ITU | International Telecommunication Union |
+| LCAR | Lista de Certificados de Atributo Revogados |
+| LDAP | Lightweigtht Directory Access Protocol |
+| OCSP | Online Certificate Status Protocol |
+| OID | Object Identifier |
+| RFC | Request For Comments |
+| URI | Uniforn Resource identifier |
+| URL | Uniforn Resource Locator |
 
 1 INTRODUÇÃO
 
@@ -259,7 +286,16 @@ AttributeValue ::= ANY DEFINED BY AttributeType
 
 3.5 No âmbito deste documento, no mínimo os seguintes campos devem estar contidos num certificado de atributo, padrão ICP-Brasil:
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Versão</p></td><td rowspan="1" colspan="1"><p>version</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>Titular do Certificado de Atributo</p></td><td rowspan="1" colspan="1"><p>holder</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Emissor</p></td><td rowspan="1" colspan="1"><p>issuer</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Algoritmo de Assinatura</p></td><td rowspan="1" colspan="1"><p>signature</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Número de Série</p></td><td rowspan="1" colspan="1"><p>serialNumber</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>Período de Validade</p></td><td rowspan="1" colspan="1"><p>attCertValidityPeriod</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>Atributos</p></td><td rowspan="1" colspan="1"><p>attributes</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>Extensões</p></td><td rowspan="1" colspan="1"><p>extensions</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>Assinatura Digital</p></td><td rowspan="1" colspan="1"><p>SignatureValue</p></td></tr></tbody></table>
+| 1 | Versão | version |
+| --- | --- | --- |
+| 2 | Titular do Certificado de Atributo | holder |
+| 3 | Emissor | issuer |
+| 4 | Algoritmo de Assinatura | signature |
+| 5 | Número de Série | serialNumber |
+| 6 | Período de Validade | attCertValidityPeriod |
+| 7 | Atributos | attributes |
+| 8 | Extensões | extensions |
+| 9 | Assinatura Digital | SignatureValue |
 
 3.5.1 Versão - version
 
@@ -661,11 +697,15 @@ O certificado digital - CD da EEA do Certificado de Atributo - CA DEVE obedecer 
 
 5.1. Os documentos abaixo são aprovados por Resoluções do Comitê Gestor da ICP-Brasil, podendo ser alterados, quando necessário, pelo mesmo tipo de dispositivo legal. O sítio http://www.iti.gov.br publica a versão mais atualizada desses documentos e as Resoluções que os aprovaram.
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>Ref</p></td><td rowspan="1" colspan="1"><p>Nome do documento</p></td><td rowspan="1" colspan="1"><p>Código</p></td></tr><tr><td rowspan="1" colspan="1"><p>[1]</p></td><td rowspan="1" colspan="1"><p>VISÃO GERAL SOBRE CERTIFICADO DE ATRIBUTO PARA A ICP-BRASIL</p><p>Aprovado pela Resolução nº 93, de 05 de julho de 2012</p></td><td rowspan="1" colspan="1"><p>DOC-ICP-16</p></td></tr></tbody></table>
+| Ref | Nome do documento | Código |
+| --- | --- | --- |
+| [1] | VISÃO GERAL SOBRE CERTIFICADO DE ATRIBUTO PARA A ICP-BRASIL<br>Aprovado pela Resolução nº 93, de 05 de julho de 2012 | DOC-ICP-16 |
 
 5.2. Os documentos abaixo são aprovados por Instrução Normativa da AC Raiz, podendo ser alterados, quando necessário, pelo mesmo tipo de dispositivo legal. O sítio http://www.iti.gov.br publica a versão mais atualizada desses documentos e as Instruções Normativas que os aprovaram.
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>Ref</p></td><td rowspan="1" colspan="1"><p>Nome do documento</p></td><td rowspan="1" colspan="1"><p>Código</p></td></tr><tr><td rowspan="1" colspan="1"><p>[3]</p></td><td rowspan="1" colspan="1"><p>PADRÕES E ALGORITMOS CRIPTOGRÁFICOS DA ICP-BRASIL</p><p>Aprovado pela Instrução Normativa nº 04, de 18 de maio de 2006</p></td><td rowspan="1" colspan="1"><p>DOC-ICP-01.01</p></td></tr></tbody></table>
+| Ref | Nome do documento | Código |
+| --- | --- | --- |
+| [3] | PADRÕES E ALGORITMOS CRIPTOGRÁFICOS DA ICP-BRASIL<br>Aprovado pela Instrução Normativa nº 04, de 18 de maio de 2006 | DOC-ICP-01.01 |
 
 6 REFERÊNCIAS
 

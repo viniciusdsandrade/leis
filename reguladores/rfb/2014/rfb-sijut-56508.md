@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56508/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56508/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56508"
-sha256_texto: "d5c6f028733b9e696c432032e6d8b024a5d3b2615d6840f528e6514b7d4dc481"
+sha256_texto: "1b1c65b4779fdb7b22b7a7f731eb74ee26ae3d65e5062f9699b5ccf8b0f61022"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 45, de 19 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 – Nulidade do estabelecimento abaixo, em razão de vício verificado na sua constituição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.903.521/0001-06</p>  		</td>  		<td>  			<p>RENOVADORA  			DE PNEUS MILHAS LTDA - ME</p>  		</td>  		<td>  			<p>10580.726555/2012-05</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 07.903.521/0001-06 | RENOVADORA DE PNEUS MILHAS LTDA - ME | 10580.726555/2012-05 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

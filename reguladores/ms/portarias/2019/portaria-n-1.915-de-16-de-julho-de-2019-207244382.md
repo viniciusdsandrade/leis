@@ -45,4 +45,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>SÃO PAULO</p></td><td><p>HOSPITAL GERAL DE PEDREIRA</p></td><td><p>2066092</p></td><td><p>ESTADUAL</p></td><td><p>27.673</p></td><td><p>UCINCo</p></td><td><p>28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO)</p></td><td><p>19</p></td><td><p>998.640,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>27.813</p></td><td><p>UCINCa</p></td><td><p>28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA)</p></td><td><p>4</p></td><td><p>197.100,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.195.740,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | SÃO PAULO | HOSPITAL GERAL DE PEDREIRA | 2066092 | ESTADUAL | 27.673 | UCINCo | 28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO) | 19 | 998.640,00 |
+|  |  |  |  |  |  | 27.813 | UCINCa | 28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA) | 4 | 197.100,00 |
+| TOTAL | 1.195.740,00 |  |  |  |  |  |  |  |  |  |

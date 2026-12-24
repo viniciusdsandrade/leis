@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48077/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48077/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48077"
-sha256_texto: "f489a0e1e66d1809eda8437d380b93cfe7972f7ade95f6d463d5fa9040ed77e2"
+sha256_texto: "0ba87d4a506b43f8ea40318be5b2731df9d9fbb53d55cbd7b3e2a24d66ee18c3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 277, de 19 de novembro de 2013
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>TRIGOMAX DISTRIBUIDORA DE    ALIMENTOS LTDA. </p>    </td>    <td>    <p>07.773.075/0001-54 </p>    </td>    <td>    <p>19515.721521/2013-55 </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| TRIGOMAX DISTRIBUIDORA DE ALIMENTOS LTDA. | 07.773.075/0001-54 | 19515.721521/2013-55 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 49, de 10 de setembro de 2013, publicado no DOU nº 188, de 27 de setembro de 2013, pág. 103, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

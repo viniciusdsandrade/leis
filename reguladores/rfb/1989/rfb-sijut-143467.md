@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143467
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143467/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143467"
-sha256_texto: "db8c5b143397532546277fa254937fcb8e65815488dc703ba2ec5f005f50a5e0"
+sha256_texto: "84d38209bb7276b435a3595399fe1362888ca81bb6ac8412edc222924705ca78"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 141, de 4 de agosto de 1989
@@ -25,7 +25,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTACÃO, no uso de suas atribuições, tendo em 
 
 DECLARA que o valor diário do BTN Fiscal, no período de 01 a 07 de agosto de 1989, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>01.08.89</p>    </td>    <td>    <p>2,0842</p>    </td>   </tr>   <tr>    <td>    <p>02.08.89</p>    </td>    <td>    <p>2,1063</p>    </td>   </tr>   <tr>    <td>    <p>03.08.89</p>    </td>    <td>    <p>2,1287</p>    </td>   </tr>   <tr>    <td>    <p>04.08.89</p>    </td>    <td>    <p>2,1513</p>    </td>   </tr>   <tr>    <td>    <p>05.08.89</p>    </td>    <td>    <p>2,1741</p>    </td>   </tr>   <tr>    <td>    <p>06.08.89</p>    </td>    <td>    <p>2,1741</p>    </td>   </tr>   <tr>    <td>    <p>07.08.89</p>    </td>    <td>    <p>2,1741</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 01.08.89 | 2,0842 |
+| 02.08.89 | 2,1063 |
+| 03.08.89 | 2,1287 |
+| 04.08.89 | 2,1513 |
+| 05.08.89 | 2,1741 |
+| 06.08.89 | 2,1741 |
+| 07.08.89 | 2,1741 |
 
 PAULO BALTAZAR CARNEIRO
 

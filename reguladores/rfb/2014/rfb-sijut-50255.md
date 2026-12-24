@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50255/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50255/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50255"
-sha256_texto: "3e452ccd38060bf420e8bc59103f4ca040c870687ee647582d8e8ea3afbd6862"
+sha256_texto: "d8bf53ac6f6fade5ae4dff8f056cc0a5d261da44e9b8c2faea294b7baf918964"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/PFO nº 4, de 18 de fevereiro de 2014
@@ -25,7 +25,10 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM PASSO FUNDO/RS, tendo em vista a com
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II da Lei nº 9.964, de 10 de abril de 2000 - inadimplência por três meses consecutivos ou seis alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis -, as pessoas jurídicas relacionadas no quadro abaixo, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>90.146.317/0001-23 </p>    </td>    <td>    <p>RECOLHEDORA  DE  PAPEL    ARCO IRIS EIRELI - EPP</p>    </td>    <td>    <p>11030.720158/2014-72 </p>    </td>   </tr>   <tr>    <td>    <p>87.990.958/0001-55 </p>    </td>    <td>    <p>CEGEL CONSTRUTORA LTDA ME </p>    </td>    <td>    <p>11030.720159/2014-17 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 90.146.317/0001-23 | RECOLHEDORA DE PAPEL ARCO IRIS EIRELI - EPP | 11030.720158/2014-72 |
+| 87.990.958/0001-55 | CEGEL CONSTRUTORA LTDA ME | 11030.720159/2014-17 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

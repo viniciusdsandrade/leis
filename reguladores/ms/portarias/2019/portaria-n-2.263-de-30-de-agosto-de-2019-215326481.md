@@ -37,4 +37,16 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>BA</p></td><td><p>2932903</p></td><td><p>Valença</p></td></tr><tr><td><p>GO</p></td><td><p>5218805</p></td><td><p>Rio Verde</p></td></tr><tr><td><p>MG</p></td><td><p>3132701</p></td><td><p>Itambacuri</p></td></tr><tr><td><p>MG</p></td><td><p>3134202</p></td><td><p>Ituiutaba</p></td></tr><tr><td><p>MG</p></td><td><p>3135803</p></td><td><p>Jequitinhonha</p></td></tr><tr><td><p>MG</p></td><td><p>3152204</p></td><td><p>Porteirinha</p></td></tr><tr><td><p>MG</p></td><td><p>3156908</p></td><td><p>Sacramento</p></td></tr><tr><td><p>MT</p></td><td><p>5107602</p></td><td><p>Rondonópolis</p></td></tr><tr><td><p>PB</p></td><td><p>2506905</p></td><td><p>Itabaiana</p></td></tr><tr><td><p>SC</p></td><td><p>4208302</p></td><td><p>Itapema</p></td></tr><tr><td><p>TO</p></td><td><p>1703107</p></td><td><p>Barrolândia</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| BA | 2932903 | Valença |
+| GO | 5218805 | Rio Verde |
+| MG | 3132701 | Itambacuri |
+| MG | 3134202 | Ituiutaba |
+| MG | 3135803 | Jequitinhonha |
+| MG | 3152204 | Porteirinha |
+| MG | 3156908 | Sacramento |
+| MT | 5107602 | Rondonópolis |
+| PB | 2506905 | Itabaiana |
+| SC | 4208302 | Itapema |
+| TO | 1703107 | Barrolândia |

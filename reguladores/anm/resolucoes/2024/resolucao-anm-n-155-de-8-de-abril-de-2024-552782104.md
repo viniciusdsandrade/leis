@@ -131,7 +131,7 @@ II - DO OBJETO:
 
 Parcelamento do(s) crédito(s) contido(s) no processo nº\_\_\_\_\_\_\_\_, discriminados a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>LOCAL PARA O QUADRO DISCRIMINANDO OS CRÉDITOS ATUALIZADOS PARA A DATA DA SOLICITAÇÃO DE PARCELAMENTO</p></td>     </tr>    </tbody>   </table>
+LOCAL PARA O QUADRO DISCRIMINANDO OS CRÉDITOS ATUALIZADOS PARA A DATA DA SOLICITAÇÃO DE PARCELAMENTO
 
 III - DO VALOR CONSOLIDADO E DA CONFISSÃO DE DÍVIDA:
 

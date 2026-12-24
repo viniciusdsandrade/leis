@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39816/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39816/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39816"
-sha256_texto: "a4d68065953cd7b6af53782aad8786198435dc5f85d1e98d4ba590f18e89cbef"
+sha256_texto: "f41995b19ab2397422ca8fd8a5ac1b6aeec1cad59645d9dff61ddb9d2a044c8a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/URA nº 11, de 28 de fevereiro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM URUGUAIANA, no uso da atribuição qu
 
 **Art. 1º** INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11075.720217/2013-71 </p>    </td>    <td>    <p>JOSE RICARDO DE QUEVEDO    CHAVASCO </p>    </td>    <td>    <p>007.368.900-92 </p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.720217/2013-71 | JOSE RICARDO DE QUEVEDO CHAVASCO | 007.368.900-92 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

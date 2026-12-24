@@ -29,7 +29,12 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Ficam alteradas as habilitações para Unidade de Assistência de Alta Complexidade em Oncologia - UNACON com serviço de radioterapia e hematologia e para Hospital Geral com Cirurgia de Câncer de Complexo Hospitalar, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>TAUBATÉ</p></td><td><p>HOSPITAL REGIONAL DO VALE DO PARAIBA</p></td><td><p>3126838</p></td><td><p>ESTADUAL</p></td><td><p>17.07 - UNACON COM SERVIÇO DE RADIOTERAPIA</p></td><td><p>-</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>17.08 - UNACON COM SERVIÇO DE HEMATOLOGIA</p></td><td><p>-</p></td></tr><tr><td><p>355410</p></td><td></td><td><p>TAUBATÉ</p></td><td><p>HOSPITAL MUNICIPAL UNIVERSITÁRIO DE TAUBATÉ</p></td><td><p>2749319</p></td><td><p>MUNICIPAL</p></td><td><p>17.21 - HOSPITAL GERAL COM CIRURGIA DE CÂNCER DE COMPLEXO HOSPITALAR</p></td><td><p>2.836.047,50</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.836.047,50</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | TAUBATÉ | HOSPITAL REGIONAL DO VALE DO PARAIBA | 3126838 | ESTADUAL | 17.07 - UNACON COM SERVIÇO DE RADIOTERAPIA | - |
+|  |  |  |  |  |  | 17.08 - UNACON COM SERVIÇO DE HEMATOLOGIA | - |
+| 355410 |  | TAUBATÉ | HOSPITAL MUNICIPAL UNIVERSITÁRIO DE TAUBATÉ | 2749319 | MUNICIPAL | 17.21 - HOSPITAL GERAL COM CIRURGIA DE CÂNCER DE COMPLEXO HOSPITALAR | 2.836.047,50 |
+| TOTAL | 2.836.047,50 |  |  |  |  |  |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 2.836.047,50 (dois milhões, oitocentos e trinta e seis mil quarenta e sete reais e cinquenta centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado de São Paulo e Município de Taubaté.
 

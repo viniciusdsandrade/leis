@@ -25,7 +25,11 @@ O PRESIDENTE DO CONSELHO FEDERAL DOS TÉCNICOS AGRÍCOLAS (CFTA), no uso das atr
 
 "Art. 1º .....................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>TABELA DE MODALIDADES PROFISSIONAIS DE TÉCNICOS AGRÍCOLAS</p></td>      <td rowspan="1" colspan="1"><p>Fundamento Legal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>TÉCNICO EM AGROPECUÁRIA</p></td>      <td rowspan="1" colspan="1"><p>arts. 2º e 6º da Lei nº 5.524/1968 e arts. 3º, 6º e 9º do Dec. nº 90.922/1985</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">TABELA DE MODALIDADES PROFISSIONAIS DE TÉCNICOS AGRÍCOLAS</td><td>Fundamento Legal</td></tr>
+<tr><td>11</td><td>TÉCNICO EM AGROPECUÁRIA</td><td>arts. 2º e 6º da Lei nº 5.524/1968 e arts. 3º, 6º e 9º do Dec. nº 90.922/1985</td></tr>
+</table>
 
 ....................................................................................................................................
 

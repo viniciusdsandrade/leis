@@ -39,7 +39,9 @@ TRANSPLANTE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 RJ 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Guilherme Barbosa de Souza Araújo, oftalmologista, CRM 1120468-RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 RJ 10
+
+II - membro: Guilherme Barbosa de Souza Araújo, oftalmologista, CRM 1120468-RJ.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

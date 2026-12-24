@@ -35,7 +35,16 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 **Art. 1º** Fica habilitado, no âmbito da Rede Cegonha, o Estabelecimento de Saúde a seguir descrito como Centro de Parto Normal (CPN):
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>PA</p></td></tr><tr><td><p>Município</p></td><td><p>Ananindeua</p></td></tr><tr><td><p>CNES</p></td><td><p>2615835</p></td></tr><tr><td><p>CNPJ</p></td><td><p>60.975.737/0059-78</p></td></tr><tr><td><p>Centro de Parto Normal (CPN)</p></td><td><p>Centro de Parto Normal Tipo I do Hospital Sociedade Beneficente São Camilo - Hospital Anita Gerosa</p></td></tr><tr><td><p>Hospital Vinculado</p></td><td><p>Hospital Sociedade Beneficente São Camilo - Hospital Anita Gerosa</p></td></tr><tr><td><p>Tipo de CPN</p></td><td><p>Centro de Parto Normal Intra-hospitalar Tipo I 5PPP</p></td></tr><tr><td><p>Código SCNES</p></td><td><p>14.11</p></td></tr><tr><td><p>Impacto Financeiro Anual</p></td><td><p>R$ 960.000,00</p></td></tr></table>
+| UF | PA |
+| --- | --- |
+| Município | Ananindeua |
+| CNES | 2615835 |
+| CNPJ | 60.975.737/0059-78 |
+| Centro de Parto Normal (CPN) | Centro de Parto Normal Tipo I do Hospital Sociedade Beneficente São Camilo - Hospital Anita Gerosa |
+| Hospital Vinculado | Hospital Sociedade Beneficente São Camilo - Hospital Anita Gerosa |
+| Tipo de CPN | Centro de Parto Normal Intra-hospitalar Tipo I 5PPP |
+| Código SCNES | 14.11 |
+| Impacto Financeiro Anual | R$ 960.000,00 |
 
 **Parágrafo único.** O Ministério da Saúde acompanhará as informações sobre as ações executadas pelo CPN, podendo suspender a habilitação a qualquer momento, caso constatado o não cumprimento dos requisitos de constituição e habilitação estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 

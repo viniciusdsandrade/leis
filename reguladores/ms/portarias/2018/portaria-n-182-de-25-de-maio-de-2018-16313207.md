@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>FELIX ROLANDO ESPINOSA ESTRADA</p></td><td><p>G010141X</p></td><td><p>3501325</p></td><td><p>25000.067885.2014-61</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| FELIX ROLANDO ESPINOSA ESTRADA | G010141X | 3501325 | 25000.067885.2014-61 |

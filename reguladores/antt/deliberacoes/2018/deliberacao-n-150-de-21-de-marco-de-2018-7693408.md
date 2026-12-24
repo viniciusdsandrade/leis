@@ -29,4 +29,7 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>Item</strong></p></td><td><p><strong>Descrição</strong></p></td><td><p><strong>Vida útil (anos)</strong></p></td><td><p><strong>Taxa Anual de Depreciação</strong></p></td></tr><tr><td><p><strong>SUPERESTRUTURA</strong></p></td></tr><tr><td><p>01</p></td><td><p>TRILHOS</p></td><td><p>13</p></td><td><p>7,7%</p></td></tr></table>
+| **Item** | **Descrição** | **Vida útil (anos)** | **Taxa Anual de Depreciação** |
+| --- | --- | --- | --- |
+| **SUPERESTRUTURA** |  |  |  |
+| 01 | TRILHOS | 13 | 7,7% |

@@ -23,15 +23,22 @@ O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 **Art. 1º** Fica revogado o item 4 do Anexo Único do Ato COTEPE ICMS 13/13, que passa doravante a ficar sem os efeitos legais:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Razão Social</p></td><td><p>CNPJ - Matriz</p></td><td><p>Sede</p></td><td><p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td></tr><tr><td><p>4</p></td><td><p>Americel S/A</p></td><td><p>01.685.903/0001-16</p></td><td><p>Brasília - DF</p></td><td><p>AC, DF, GO, MS, MT, RO, e TO</p></td></tr></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 4 | Americel S/A | 01.685.903/0001-16 | Brasília - DF | AC, DF, GO, MS, MT, RO, e TO |
 
 **Art. 2º** Ficam alterados os itens 54 e 104 do Anexo Único do Ato COTEPE/ICMS 13/13, que passam a vigorar com a seguinte redação:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Razão Social</p></td><td><p>CNPJ - Matriz</p></td><td><p>Sede</p></td><td><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td></tr><tr><td><p>54</p></td><td><p>Tim S/A</p></td><td><p>02.421.421/0001-11</p></td><td><p>Rio de Janeiro - RJ</p></td><td><p>AC, AL, AM, AP, BA, CE, DF, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP e TO</p></td></tr><tr><td><p>104</p></td><td><p>Vipway Telecomunicações Ltda</p></td><td><p>06.128.103/0001-18</p></td><td><p>Santos - SP</p></td><td><p>AM, AP, BA, GO, MG, MS, MT, PB, RJ, RO, RR, SC, SP e PI, DF</p></td></tr></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 54 | Tim S/A | 02.421.421/0001-11 | Rio de Janeiro - RJ | AC, AL, AM, AP, BA, CE, DF, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP e TO |
+| 104 | Vipway Telecomunicações Ltda | 06.128.103/0001-18 | Santos - SP | AM, AP, BA, GO, MG, MS, MT, PB, RJ, RO, RR, SC, SP e PI, DF |
 
 **Art. 3º** Fica acrescido o item 143 ao Anexo Único do Ato COTEPE/ICMS 13/13, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Razão Social</p></td><td><p>CNPJ - Matriz</p></td><td><p>Sede</p></td><td><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td></tr><tr><td><p>143</p></td><td><p>EAI Telecomunicações Ltda</p></td><td><p>08.316.162/0001-45</p></td><td><p>Planalto - PR</p></td><td><p>PR</p></td></tr></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 143 | EAI Telecomunicações Ltda | 08.316.162/0001-45 | Planalto - PR | PR |
 
 **Art. 4º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

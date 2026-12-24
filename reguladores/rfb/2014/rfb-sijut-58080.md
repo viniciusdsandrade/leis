@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58080/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58080/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58080"
-sha256_texto: "0ac0cf6d3163323e18d8965c8525955e04dd1f96f09010f805c2f456a5ee658a"
+sha256_texto: "68bcdf2dfad57661b7341e1f63e013f70ac7d174eac29e931d2b6837eb67756b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 183, de 6 de novembro de 2014
@@ -35,4 +35,8 @@ CARLOS ALBERTO DA SILVA ESTEVES Inspetor-Chefe
 
 ## ANEXO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="4">  			<p>Processo  			nº 12751.720002/2012-57</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ   			Nº</p>  		</td>  		<td>  			<p>CONTRATANTE</p>  		</td>  		<td>  			<p>CONTRATO  			  			</p>  		</td>  		<td>  			<p>TERMO  			FINAL   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>42.487.983/0001-82</p>  		</td>  		<td>  			<p>Sonangol  			Starfish Oil &amp; Gas S.A.</p>  		</td>  		<td>  			<p>Contrato  			de Serviço para Embarcações de Serviços  			Offshore com uso da Unidade UOS LIBERTY</p>  		</td>  		<td>  			<p>01/05/2012</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="4">Processo nº 12751.720002/2012-57</td></tr>
+<tr><td>CNPJ Nº</td><td>CONTRATANTE</td><td>CONTRATO</td><td>TERMO FINAL</td></tr>
+<tr><td>42.487.983/0001-82</td><td>Sonangol Starfish Oil &amp; Gas S.A.</td><td>Contrato de Serviço para Embarcações de Serviços Offshore com uso da Unidade UOS LIBERTY</td><td>01/05/2012</td></tr>
+</table>

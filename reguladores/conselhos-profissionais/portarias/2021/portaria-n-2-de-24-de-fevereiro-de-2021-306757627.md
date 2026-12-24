@@ -81,6 +81,36 @@ Diretora Secretária
 
 ANEXO I - FORMULÁRIO DE APLICAÇÃO DE SANÇÕES ADMINISTRATIVAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FORMULÁRIO APLICAÇÃO DE SANÇÕES ADMINISTRATIVAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DADOS DO NOTIFICADO</p><p>EMPRESA:</p><p>CNPJ:</p><p>PREPOSTO:</p><p>ENDEREÇO COMPLETO: RUA: XXXX, Nº XX BAIRRO: XXX CIDADE: XXX ESTADO: XXXX CEP: XXXX</p><p>E-MAIL:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTRUMENTO DE CONTRATAÇÃO</p><p>Abaixo, assinalar de qual instrumento de contratação a ocorrência se trata:</p><p>( ) ATA DE REGISTRO DE PREÇOS ( ) CONTRATO ( ) LICITAÇÃO Nº xxxx/xxxx (Identificar aqui o número e ano da Ata de registro de preços o número do contrato ou número de licitação).</p><p>VENCIMENTO: XX/XX/XXXX (Identificar a data de vencimento do Contrato/)ITEM(s): (Identificar o(s) item(s) da ata, do contrato ou da licitação)</p></td>     </tr>    </tbody>   </table>
+FORMULÁRIO APLICAÇÃO DE SANÇÕES ADMINISTRATIVAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FATOS</p></td>      <td rowspan="1" colspan="1"><p>REFERÊNCIA CONTRATUAL</p></td>      <td rowspan="1" colspan="1"><p>REFERÊNCIA LEGAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Citar os fatos de forma genérica, apenas para melhor identificação.</p></td>      <td rowspan="1" colspan="1"><p>Indicar as cláusulas contratuais /editalícias infringidas.</p></td>      <td rowspan="1" colspan="1"><p>Indicar os artigos de lei infringidos (vide edital/ contrato)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>MOTIVAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrever os fatos detalhadamente juntando, caso necessário, e-mails, protocolos de atendimento, contatos etc.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>PENALIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Definir a penalidade a ser aplicada, nos termos do contrato/ edital, citando o item correspondente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome</p><p>Cargo</p></td>     </tr>    </tbody>   </table>
+DADOS DO NOTIFICADO
+
+EMPRESA:
+
+CNPJ:
+
+PREPOSTO:
+
+ENDEREÇO COMPLETO: RUA: XXXX, Nº XX BAIRRO: XXX CIDADE: XXX ESTADO: XXXX CEP: XXXX
+
+E-MAIL:
+
+INSTRUMENTO DE CONTRATAÇÃO
+
+Abaixo, assinalar de qual instrumento de contratação a ocorrência se trata:
+
+( ) ATA DE REGISTRO DE PREÇOS ( ) CONTRATO ( ) LICITAÇÃO Nº xxxx/xxxx (Identificar aqui o número e ano da Ata de registro de preços o número do contrato ou número de licitação).
+
+VENCIMENTO: XX/XX/XXXX (Identificar a data de vencimento do Contrato/)ITEM(s): (Identificar o(s) item(s) da ata, do contrato ou da licitação)
+
+<table>
+<tr></tr>
+<tr><td>FATOS</td><td>REFERÊNCIA CONTRATUAL</td><td>REFERÊNCIA LEGAL</td></tr>
+<tr><td>Citar os fatos de forma genérica, apenas para melhor identificação.</td><td>Indicar as cláusulas contratuais /editalícias infringidas.</td><td>Indicar os artigos de lei infringidos (vide edital/ contrato)</td></tr>
+<tr><td colspan="3">MOTIVAÇÃO</td></tr>
+<tr><td colspan="3">Descrever os fatos detalhadamente juntando, caso necessário, e-mails, protocolos de atendimento, contatos etc.</td></tr>
+<tr><td colspan="3">PENALIDADE</td></tr>
+<tr><td colspan="3">Definir a penalidade a ser aplicada, nos termos do contrato/ edital, citando o item correspondente</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Nome<br>Cargo</td></tr>
+</table>

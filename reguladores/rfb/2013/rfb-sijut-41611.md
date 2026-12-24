@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41611/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41611/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41611"
-sha256_texto: "56a9db9c986d7b8c9236092c23ff48d02da86df3d6bfd89c6d3467c37d36018e"
+sha256_texto: "04702d2304c01c043ed1b8edd480c40109d318aa432b64d57ad7bb339f884159"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 4, de 3 de maio de 2013
@@ -25,17 +25,26 @@ O Inspetor - Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortal
 
 **Art. 1º** Incluídos no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>Claelber da Silva Medeiros </p>    </td>    <td>    <p>013.901.783-66 </p>    </td>    <td>    <p>11131.720285/2013-52 </p>    </td>   </tr>   <tr>    <td>    <p>José Teles Silva dos Santos </p>    </td>    <td>    <p>008.652.093-83 </p>    </td>    <td>    <p>11131.720286/2013-05 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| Claelber da Silva Medeiros | 013.901.783-66 | 11131.720285/2013-52 |
+| José Teles Silva dos Santos | 008.652.093-83 | 11131.720286/2013-05 |
 
-<table>   <tr>    <td>    <p>Rubens Lima de Medeiros </p>    </td>    <td>    <p>007.913.493-90 </p>    </td>    <td>    <p>11131.720287/2013-41 </p>    </td>   </tr>  </table>
+| Rubens Lima de Medeiros | 007.913.493-90 | 11131.720287/2013-41 |
+| --- | --- | --- |
 
-<table>   <tr>    <td>    <p>Viviani Cristina Miranda Freire </p>    </td>    <td>    <p>655.501.103-34 </p>    </td>    <td>    <p>11131.720474/2013-25 </p>    </td>   </tr>  </table>
+| Viviani Cristina Miranda Freire | 655.501.103-34 | 11131.720474/2013-25 |
+| --- | --- | --- |
 
-<table>   <tr>    <td>    <p>Everton Alves de Sousa </p>    </td>    <td>    <p>624.313.743-00 </p>    </td>    <td>    <p>11131.720504/2013-01 </p>    </td>   </tr>  </table>
+| Everton Alves de Sousa | 624.313.743-00 | 11131.720504/2013-01 |
+| --- | --- | --- |
 
-<table>   <tr>    <td>    <p>Aline de Lima Sousa </p>    </td>    <td>    <p>053.182.133-16 </p>    </td>    <td>    <p>11131.720406/2013-66 </p>    </td>   </tr>  </table>
+| Aline de Lima Sousa | 053.182.133-16 | 11131.720406/2013-66 |
+| --- | --- | --- |
 
-<table>   <tr>    <td>    <p>Rosa Maria da Silva </p>    </td>    <td>    <p>264.421.593-53 </p>    </td>    <td>    <p>11131.720416/2013-00 </p>    </td>   </tr>   <tr>    <td>    <p>José Valdivan Lemos </p>    </td>    <td>    <p>212.462.703-15 </p>    </td>    <td>    <p>11131.720458/2013-32 </p>    </td>   </tr>  </table>
+| Rosa Maria da Silva | 264.421.593-53 | 11131.720416/2013-00 |
+| --- | --- | --- |
+| José Valdivan Lemos | 212.462.703-15 | 11131.720458/2013-32 |
 
 **Art. 4º** Os Ajudantes de Despachante Aduaneiro retromencionados deverão, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - CAD-ADUANA, para fins da sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012.
 

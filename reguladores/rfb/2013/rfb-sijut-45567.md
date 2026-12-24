@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45567/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45567/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45567"
-sha256_texto: "8cc2460d6cb67fbd6967297366eaf3e660b44dc500a769da1bed6bbbeacb2d1c"
+sha256_texto: "0c053a6f9ccce18e96eb297746971776a93f25533e52b3fa47819359ff54b1ec"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 170, de 4 de setembro de 2013
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Prorrogo por 90 dias o prazo para registro de declaração de importação relativo aos produtos constantes do Ato Declaratório Executivo nº 67, de 6 de junho de 2013, publicado no Diário Oficial da União Nº 108, do dia 7 de junho de 2013, Seção 1, página 20, a saber:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>QUANTIDADE CAIXAS</p>    </td>    <td>    <p>QUANTIDADE UNIDADES </p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO </p>    </td>   </tr>   <tr>    <td>    <p>Jack Daniel's </p>    </td>    <td>    <p>1.023 </p>    </td>    <td>    <p>12.276 </p>    </td>    <td>    <p>Uísque , origem USA, em    caixas de 12 garrafas de 1000 ml, graduação alcoólica de 40 GL.</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | QUANTIDADE CAIXAS | QUANTIDADE UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| Jack Daniel's | 1.023 | 12.276 | Uísque , origem USA, em caixas de 12 garrafas de 1000 ml, graduação alcoólica de 40 GL. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

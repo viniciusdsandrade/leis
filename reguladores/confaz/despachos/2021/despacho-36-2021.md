@@ -27,14 +27,21 @@ I - Não constatada “não conformidade”:
 
 a) Universidade Federal de Goiás - UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Jetpdv Soluções Ltda - ME</p> <p>R. Afonso Pena, 1710, Sambugaro</p> <p>Pato Branco/PR</p> <p>CEP: 85.501-530</p> </td> <td> <p>23.417.308/0001-32</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UFG0012021</p> <p>Nome: Jetpdv</p> <p>Versão: 2.13t</p> <p>Código MD5: b42cfbf39ea132b01a37d3c87ba34635</p> <p>Data do término da análise: 13/05/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Jetpdv Soluções Ltda - ME<br>R. Afonso Pena, 1710, Sambugaro<br>Pato Branco/PR<br>CEP: 85.501-530 | 23.417.308/0001-32 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UFG0012021<br>Nome: Jetpdv<br>Versão: 2.13t<br>Código MD5: b42cfbf39ea132b01a37d3c87ba34635<br>Data do término da análise: 13/05/2021 |
 
 b) Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Redesoft Sistemas Serviços Ltda</p> <p>Rua Poeta Targino Teixeira, 251, Sala 43, Altiplano Cabo Branco</p> <p>João Pessoa/PB</p> <p>CEP: 58.046-090</p> </td> <td> <p>05.017.821/0001-54</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0012021</p> <p>Nome: B2clickPAF</p> <p>Versão: 10.99</p> <p>Código MD5: 85651BFA73EEE6F41275331F1686D1E1</p> <p>Data do término da análise: 19/05/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Redesoft Sistemas Serviços Ltda<br>Rua Poeta Targino Teixeira, 251, Sala 43, Altiplano Cabo Branco<br>João Pessoa/PB<br>CEP: 58.046-090 | 05.017.821/0001-54 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0012021<br>Nome: B2clickPAF<br>Versão: 10.99<br>Código MD5: 85651BFA73EEE6F41275331F1686D1E1<br>Data do término da análise: 19/05/2021 |
 
 c) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Adsomos Softwares Eireli</p> <p>Rua Henrich Richard Bruno Erbe, 4° andar, 25, Centro</p> <p>Brusque/SC</p> <p>CEP: 88.350-020</p> </td> <td> <p>85.189.884/0001-27</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3772021</p> <p>Nome: GERENTEC PDV</p> <p>Versão: 6.5.21.1</p> <p>Código MD5: 3194B880A77AD4C3EEED4580DB66087F</p> <p>Data do término da análise: 26/05/2021</p> </td> </tr><tr><td> <p>Jjw Informatica Eireli</p> <p>Rua Aracajú, 304, Centro</p> <p>Timbó/SC</p> <p>CEP: 89.120-000</p> </td> <td> <p>82.161.035/0001-77</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3782021</p> <p>Nome: BESSER PDV</p> <p>Versão: 2.1</p> <p>Código MD5: 9578D6D72FD9A4B2D7D8DD406985A5FC</p> <p>Data do término da análise: 28/05/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Adsomos Softwares Eireli<br>Rua Henrich Richard Bruno Erbe, 4° andar, 25, Centro<br>Brusque/SC<br>CEP: 88.350-020 | 85.189.884/0001-27 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3772021<br>Nome: GERENTEC PDV<br>Versão: 6.5.21.1<br>Código MD5: 3194B880A77AD4C3EEED4580DB66087F<br>Data do término da análise: 26/05/2021 |
+| Jjw Informatica Eireli<br>Rua Aracajú, 304, Centro<br>Timbó/SC<br>CEP: 89.120-000 | 82.161.035/0001-77 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3782021<br>Nome: BESSER PDV<br>Versão: 2.1<br>Código MD5: 9578D6D72FD9A4B2D7D8DD406985A5FC<br>Data do término da análise: 28/05/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

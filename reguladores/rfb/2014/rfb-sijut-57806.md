@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57806/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57806/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57806"
-sha256_texto: "d802d6560dea1dd17b3a7b54eafeb0bb7af1443765463565eae03f927683aeeb"
+sha256_texto: "dbb9d40297f5a991b5a7c9642b2103124fb91bd09a6f7e57cef845292b62ede5"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 477, de 29 de outubro de 2014
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>61.170.031/0001-85</p>  		</td>  		<td>  			<p>MARGARIDA  			COMÉRCIO DE PRESENTES LTDA - ME</p>  		</td>  		<td>  			<p>35393.000.358/2005-63</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 61.170.031/0001-85 | MARGARIDA COMÉRCIO DE PRESENTES LTDA - ME | 35393.000.358/2005-63 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

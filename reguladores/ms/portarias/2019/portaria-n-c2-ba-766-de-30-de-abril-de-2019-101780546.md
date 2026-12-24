@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado, o número de leitos da Unidade de Tratamento Intensivo Neonatal - UTIN Tipo III, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 23.768</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2287250</p></td><td><p>Sociedade Portuguesa de Beneficência de Campos - Campos dos Goytacazes - RJ</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.11 UTIN</p></td><td><p></p></td><td><p>08</p></td></tr></table>
+| Proposta SAIPS: 23.768 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2287250 | Sociedade Portuguesa de Beneficência de Campos - Campos dos Goytacazes - RJ |  |
+| Leito: 26.11 UTIN |  | 08 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título IV, da Portaria de Consolidação GM/MS nº 3, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

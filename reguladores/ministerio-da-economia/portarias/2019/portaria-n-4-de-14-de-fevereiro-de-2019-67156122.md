@@ -29,4 +29,10 @@ HENRIQUE ENEAS LYRA CAMARGO NEVES
 
 Modelos de Registradores Eletrônicos de Ponto
 
-<table><tr></tr><tr><td><p>Número de Registro MTE</p></td><td><p>Modelo</p></td></tr><tr><td><p>514</p></td><td><p>INOVA 4</p></td></tr><tr><td><p>515</p></td><td><p>INOVA 4 BIO PROX</p></td></tr><tr><td><p>516</p></td><td><p>INOVA 4 BIO BARRAS</p></td></tr><tr><td><p>517</p></td><td><p>INOVA 4 PROX</p></td></tr><tr><td><p>518</p></td><td><p>INOVA 4 BARRAS</p></td></tr></table>
+| Número de Registro MTE | Modelo |
+| --- | --- |
+| 514 | INOVA 4 |
+| 515 | INOVA 4 BIO PROX |
+| 516 | INOVA 4 BIO BARRAS |
+| 517 | INOVA 4 PROX |
+| 518 | INOVA 4 BARRAS |

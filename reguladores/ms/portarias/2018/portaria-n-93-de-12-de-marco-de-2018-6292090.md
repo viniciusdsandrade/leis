@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO /SIPAR</p></td></tr><tr><td><p>ROLANDO ANDRES MURO ARNIELLA</p></td><td><p>V956989W</p></td><td><p>2100131</p></td><td><p>25000197198/2013</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO /SIPAR |
+| --- | --- | --- | --- |
+| ROLANDO ANDRES MURO ARNIELLA | V956989W | 2100131 | 25000197198/2013 |

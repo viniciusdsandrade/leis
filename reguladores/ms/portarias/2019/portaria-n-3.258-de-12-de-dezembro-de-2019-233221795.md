@@ -43,4 +43,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>420140</p></td><td><p>SC</p></td><td><p>Araranguá</p></td><td><p>7155832</p></td><td><p>Municipal</p></td><td><p>103775</p></td><td><p>Opção III</p></td><td><p>82.01 - QUALIFICAÇÃO UPA 24h - OPÇÃO III</p></td><td><p>NÃO</p></td><td><p>840.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CUSTEIO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | AMAZÔNIA LEGAL | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 420140 | SC | Araranguá | 7155832 | Municipal | 103775 | Opção III | 82.01 - QUALIFICAÇÃO UPA 24h - OPÇÃO III | NÃO | 840.000,00 |

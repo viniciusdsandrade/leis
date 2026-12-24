@@ -23,6 +23,13 @@ Homologar o resultado do Processo Seletivo Simplificado, que visa à contrataç�
 
 Quadro de Notas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Candidato(a)</p></td>      <td rowspan="1" colspan="1"><p>Prova Escrita</p></td>      <td rowspan="1" colspan="1"><p>Prova Didática</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>      <td rowspan="1" colspan="1"><p>Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedro Henrique Ramos Prado Vasques</p></td>      <td rowspan="1" colspan="1"><p>8,83</p></td>      <td rowspan="1" colspan="1"><p>8,83</p></td>      <td rowspan="1" colspan="1"><p>8,83</p></td>      <td rowspan="1" colspan="1"><p>Classificado (1º lugar)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Angelo Remedio Neto</p></td>      <td rowspan="1" colspan="1"><p>9,17</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>      <td rowspan="1" colspan="1"><p>8,75</p></td>      <td rowspan="1" colspan="1"><p>Classificado (2º lugar)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carolina Lopes de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>7,83</p></td>      <td rowspan="1" colspan="1"><p>8,67</p></td>      <td rowspan="1" colspan="1"><p>8,25</p></td>      <td rowspan="1" colspan="1"><p>Classificada (3º lugar)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarcyla Fidalgo Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>6,83</p></td>      <td rowspan="1" colspan="1"><p>9,33</p></td>      <td rowspan="1" colspan="1"><p>8,08</p></td>      <td rowspan="1" colspan="1"><p>Classificada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aliekseyev Jacob</p></td>      <td rowspan="1" colspan="1"><p>8,17</p></td>      <td rowspan="1" colspan="1"><p>6,67</p></td>      <td rowspan="1" colspan="1"><p>7,42</p></td>      <td rowspan="1" colspan="1"><p>Classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laiana Carla Ferreira</p></td>      <td rowspan="1" colspan="1"><p>6,67</p></td>      <td rowspan="1" colspan="1"><p>7,33</p></td>      <td rowspan="1" colspan="1"><p>7,00</p></td>      <td rowspan="1" colspan="1"><p>Classificada</p></td>     </tr>    </tbody>   </table>
+| Candidato(a) | Prova Escrita | Prova Didática | Média final | Resultado |
+| --- | --- | --- | --- | --- |
+| Pedro Henrique Ramos Prado Vasques | 8,83 | 8,83 | 8,83 | Classificado (1º lugar) |
+| Angelo Remedio Neto | 9,17 | 8,33 | 8,75 | Classificado (2º lugar) |
+| Carolina Lopes de Oliveira | 7,83 | 8,67 | 8,25 | Classificada (3º lugar) |
+| Tarcyla Fidalgo Ribeiro | 6,83 | 9,33 | 8,08 | Classificada |
+| Aliekseyev Jacob | 8,17 | 6,67 | 7,42 | Classificado |
+| Laiana Carla Ferreira | 6,67 | 7,33 | 7,00 | Classificada |
 
 ORLANDO ALVES DOS SANTOS JUNIOR

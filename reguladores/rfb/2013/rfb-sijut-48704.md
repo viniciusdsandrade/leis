@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48704/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48704/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48704"
-sha256_texto: "a623f144fdd1574fde1bbcd20bf3350ce9cd7c886802db73424028204ffe820e"
+sha256_texto: "b6af9f41ff7a370993a6cefd6485d4d917145805f434b0a9d60c2636dca9f005"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/SPO nº 54, de 17 de dezembro de 2013
@@ -25,23 +25,39 @@ O INSPETOR-CHEFE ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SÃO PAULO, no uso das 
 
 1\. Incluir no Registro de Ajudantes de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>290.782.788-03 </p>    </td>    <td>    <p>ROBERTO JURCA DA SILVA </p>    </td>    <td>    <p>10314.731380/2013-71 </p>    </td>   </tr>   <tr>    <td>    <p>365.954.988-63 </p>    </td>    <td>    <p>DANIELA AKEMI YOMOGUITA    AZEVEDO </p>    </td>    <td>    <p>10314.731687/2013-71 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 290.782.788-03 | ROBERTO JURCA DA SILVA | 10314.731380/2013-71 |
+| 365.954.988-63 | DANIELA AKEMI YOMOGUITA AZEVEDO | 10314.731687/2013-71 |
 
 2\. Incluir no Registro de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>359.740.378-63 </p>    </td>    <td>    <p>LUANA BISPO ALVES </p>    </td>    <td>    <p>10314.731755/2013-01 </p>    </td>   </tr>   <tr>    <td>    <p>179.283.858-13 </p>    </td>    <td>    <p>LUIS ANTONIO RODRIGUES DE    LIMA JUNIOR </p>    </td>    <td>    <p>10314.732007/2013-37 </p>    </td>   </tr>   <tr>    <td>    <p>336.347.988- 31 </p>    </td>    <td>    <p>PAULA LIMA ALCALDE </p>    </td>    <td>    <p>10314.731756/2013-47 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 359.740.378-63 | LUANA BISPO ALVES | 10314.731755/2013-01 |
+| 179.283.858-13 | LUIS ANTONIO RODRIGUES DE LIMA JUNIOR | 10314.732007/2013-37 |
+| 336.347.988- 31 | PAULA LIMA ALCALDE | 10314.731756/2013-47 |
 
 3\. Incluir no Registro de Despachantes Aduaneiros as seguintes inscrições, em virtude de ação judicial transitada em julgado com decisão favorável aos interessados:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO ADMINISTRATIVO </p>    </td>    <td>    <p>PROCESSO JUDICIAL </p>    </td>   </tr>   <tr>    <td>    <p>892.354.958-49 </p>    </td>    <td>    <p>JORGE ADALTO SILVA </p>    </td>    <td>    <p>10814.006720/93-95 </p>    </td>    <td>    <p>97.005797-6 (MS) </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO ADMINISTRATIVO | PROCESSO JUDICIAL |
+| --- | --- | --- | --- |
+| 892.354.958-49 | JORGE ADALTO SILVA | 10814.006720/93-95 | 97.005797-6 (MS) |
 
 4\. Cancelar, no Registro de Ajudantes de Despachantes Aduaneiros, as seguintes inscrições, em virtude da inclusão dos interessados no Registro de Despachantes Aduaneiros:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>359.740.378-63 </p>    </td>    <td>    <p>LUANA BISPO ALVES </p>    </td>    <td>    <p>10314.731755/2013-01 </p>    </td>   </tr>   <tr>    <td>    <p>179.283.858-13 </p>    </td>    <td>    <p>LUIS ANTONIO RODRIGUES DE    LIMA JUNIOR </p>    </td>    <td>    <p>10314.732007/2013-37 </p>    </td>   </tr>   <tr>    <td>    <p>336.347.988- 31 </p>    </td>    <td>    <p>PAULA LIMA ALCALDE </p>    </td>    <td>    <p>10314.731756/2013-47 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 359.740.378-63 | LUANA BISPO ALVES | 10314.731755/2013-01 |
+| 179.283.858-13 | LUIS ANTONIO RODRIGUES DE LIMA JUNIOR | 10314.732007/2013-37 |
+| 336.347.988- 31 | PAULA LIMA ALCALDE | 10314.731756/2013-47 |
 
 5\. Cancelar, no Registro de Despachantes Aduaneiros, em virtude de decisão judicial desfavorável aos interessados:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO ADMINISTRATIVO </p>    </td>    <td>    <p>PROCESSO JUDICIAL </p>    </td>   </tr>   <tr>    <td>    <p>077.336.618-03 </p>    </td>    <td>    <p>EDSON SANTOS DA PAIXÃO </p>    </td>    <td>    <p>10314.727309/2012-11 </p>    </td>    <td>    <p>0016769-77.2012.4.03.6100 </p>    </td>   </tr>   <tr>    <td>    <p>101.446.568-09 </p>    </td>    <td>    <p>EDSON RICARDO BARBOSA DE    ALBUQUERQUE</p>    </td>    <td>    <p>10814.015322/92-42 </p>    </td>    <td>    <p>96.0039561-6 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO ADMINISTRATIVO | PROCESSO JUDICIAL |
+| --- | --- | --- | --- |
+| 077.336.618-03 | EDSON SANTOS DA PAIXÃO | 10314.727309/2012-11 | 0016769-77.2012.4.03.6100 |
+| 101.446.568-09 | EDSON RICARDO BARBOSA DE ALBUQUERQUE | 10814.015322/92-42 | 96.0039561-6 |
 
 RODRIGO LORENZON YUNAN GASSIBE
 

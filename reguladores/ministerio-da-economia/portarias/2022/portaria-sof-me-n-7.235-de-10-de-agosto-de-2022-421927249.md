@@ -25,7 +25,9 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Alterar, no item "a" do Anexo II da Portaria SOF/ME nº 14.956, de 21 de dezembro de 2021, a denominação da seguinte Fonte/Destinação de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>084</p></td>      <td rowspan="1" colspan="1"><p>FGTS</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 084 | FGTS |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se seus efeitos a partir de 2023, inclusive no que se refere à elaboração do respectivo Projeto de Lei Orçamentária Anual.
 

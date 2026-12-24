@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65530/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65530/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65530"
-sha256_texto: "f9a2a05383e2c3f6f37a8d04a09ae2a0528febe2f013eb827de7ea57062755ae"
+sha256_texto: "1f79daa8ffe383e9696b0183936c9c0ac4f066751a532300aa284b1074aac991"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 61, de 19 de junho de 2015
@@ -25,7 +25,13 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CURITIBA, no uso das atrib
 
 **Art. 1º** Autorizar o fornecimento de 14.400 selos de controle tipo Vinho, cor amarela, para selagem pelo fabricante no exterior, à empresa Importadora de Alimentos Mendoza LTDA, CNPJ nº 09.030.447/0001-88, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 09101/0119, na categoria de Importador, conforme discriminado abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tbody>  		<tr>  			<td>  				<p>Produto  				(em garrafas de vidro) Características físicas</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td colspan="2">  				<p>QTDE.</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>Garrafas  				de 750 ml vinho CARMINE GRANATA PINOT NEGRO 2015</p>  			</td>  			<td>  				<p>CARMINE  				GRANATA</p>  			</td>  			<td>  				<p>10.800</p>  			</td>  			<td>  				<p><br>  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750 ml vinho NICOLÁS GRANATA SEMILLON 2013</p>  			</td>  			<td>  				<p>CARMINE  				GRANATA</p>  			</td>  			<td>  				<p>1.440</p>  			</td>  			<td>  				<p><br>  				</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>Garrafas  				de 750 ml vinho ROSARIO GRANATA ROSE 2015</p>  			</td>  			<td>  				<p>CARMINE  				GRANATA</p>  			</td>  			<td colspan="2">  				<p>1.260</p>  			</td>  		</tr>  	</tbody>  	<tbody>  		<tr>  			<td>  				<p>Garrafas  				de 750 ml vinho CARMINE GRANATA DULCE NATURAL 2007</p>  			</td>  			<td>  				<p>CARMINE  				GRANATA</p>  			</td>  			<td colspan="2">  				<p>900</p>  			</td>  		</tr>  	</tbody>  </table>
+<table>
+<tr><td>Produto (em garrafas de vidro) Características físicas</td><td>MARCA COMERCIAL</td><td colspan="2">QTDE.</td></tr>
+<tr><td>Garrafas de 750 ml vinho CARMINE GRANATA PINOT NEGRO 2015</td><td>CARMINE GRANATA</td><td>10.800</td><td></td></tr>
+<tr><td>Garrafas de 750 ml vinho NICOLÁS GRANATA SEMILLON 2013</td><td>CARMINE GRANATA</td><td>1.440</td><td></td></tr>
+<tr><td>Garrafas de 750 ml vinho ROSARIO GRANATA ROSE 2015</td><td>CARMINE GRANATA</td><td colspan="2">1.260</td></tr>
+<tr><td>Garrafas de 750 ml vinho CARMINE GRANATA DULCE NATURAL 2007</td><td>CARMINE GRANATA</td><td colspan="2">900</td></tr>
+</table>
 
 **Art. 3º** O presente Ato Declaratório entra em vigor na data de sua publicação no Diário Oficial da União.
 

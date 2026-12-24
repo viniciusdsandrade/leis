@@ -25,6 +25,9 @@ Habilitação a exercer a atividade de distribuição e revendade ECF.
 
 **Nº 70 - OSecretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS09/09 , de 03 de abril de 2009, torna público que estão habilitadas aexercer a atividade de distribuição e revenda de equipamentos Emissores deCupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     RS BALANÇAS AUTOMAÇÃO LTDA    </p>   </td>   <td>    <p>     10.828.588/0001-20    </p>    <p>     </p><p>            </p>       </td>   <td>    <p>     Rua Maria Francisca, 536 Lj. A    </p>    <p>     Bairro: Boa Vista    </p>    <p>     Belo Horizonte/MG    </p>    <p>     CEP: 31.060-330    </p>   </td>  </tr><tr><td>    <p>     TECNO INDUSTRIA E COMERCIO DE COMPUTADORES LTDA    </p>   </td>   <td>    <p>     07.272.825/0015-00    </p>   </td>   <td>    <p>     Avenida Padre Cicero,  n° 2555 loja 68    </p>    <p>     Bairro: Triangulo    </p>    <p>     Juazeiro do Norte/CE    </p>    <p>     CEP 63.041-140    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| RS BALANÇAS AUTOMAÇÃO LTDA | 10.828.588/0001-20 | Rua Maria Francisca, 536 Lj. A<br>Bairro: Boa Vista<br>Belo Horizonte/MG<br>CEP: 31.060-330 |
+| TECNO INDUSTRIA E COMERCIO DE COMPUTADORES LTDA | 07.272.825/0015-00 | Avenida Padre Cicero, n° 2555 loja 68<br>Bairro: Triangulo<br>Juazeiro do Norte/CE<br>CEP 63.041-140 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -27,7 +27,10 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MCRBIT CONSULTORIA EM INFORMÁTICA LTDA - EPP</p> </td> <td> <p>07.197.873/0001-85</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1822016R1 nome:WIF  </p> <p>versão: 11.0, código MD-5:</p> <p>1183B69BBE6F46D9ACB1D5CA47C4953C *WIF.</p> </td> </tr><tr><td> <p>CM SISTEMAS LTDA ME</p> </td> <td> <p>06.181.857/0001-31</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1782016 nome: Caixa ECF 2.0</p> <p>versão: 2.0.0.0 código MD-5:</p> <p>7C0C58263C46394C9C959BA4A7A84E3E *CAIXAECF20.</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MCRBIT CONSULTORIA EM INFORMÁTICA LTDA - EPP | 07.197.873/0001-85 | Laudo de Análise Funcional de PAF-ECF número:POL1822016R1 nome:WIF<br>versão: 11.0, código MD-5:<br>1183B69BBE6F46D9ACB1D5CA47C4953C \*WIF. |
+| CM SISTEMAS LTDA ME | 06.181.857/0001-31 | Laudo de Análise Funcional de PAF-ECF número: POL1782016 nome: Caixa ECF 2.0<br>versão: 2.0.0.0 código MD-5:<br>7C0C58263C46394C9C959BA4A7A84E3E \*CAIXAECF20. |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

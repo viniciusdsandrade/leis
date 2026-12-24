@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 38 a Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>EED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CREDENCIAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>SAVIS TECNOLOGIA E SISTEMAS S.A.</p></td>      <td rowspan="1" colspan="1"><p>15.675.599/0001-30</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 1.346/MD, de 28 de maio de 2014</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | EED | CNPJ | PORTARIA DE CREDENCIAMENTO |
+| --- | --- | --- | --- |
+| 1. | SAVIS TECNOLOGIA E SISTEMAS S.A. | 15.675.599/0001-30 | Portaria nº 1.346/MD, de 28 de maio de 2014 |
 
 **Art. 2°** Esta Portaria entra em vigor na data de sua publicação.
 

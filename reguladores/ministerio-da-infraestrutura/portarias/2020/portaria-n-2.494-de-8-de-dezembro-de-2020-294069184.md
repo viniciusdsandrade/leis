@@ -33,6 +33,14 @@ DIOGO PILONI E SILVA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>TABELA DE COORDENADAS*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VÉRTICE</p></td>      <td rowspan="1" colspan="1"><p>N (m)</p></td>      <td rowspan="1" colspan="1"><p>E (m)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V-1</p></td>      <td rowspan="1" colspan="1"><p>9109911.655</p></td>      <td rowspan="1" colspan="1"><p>293877.678</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V-2</p></td>      <td rowspan="1" colspan="1"><p>9109882.540</p></td>      <td rowspan="1" colspan="1"><p>293938.563</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V-3</p></td>      <td rowspan="1" colspan="1"><p>9109849.760</p></td>      <td rowspan="1" colspan="1"><p>293924.125</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V-4</p></td>      <td rowspan="1" colspan="1"><p>9109880.780</p></td>      <td rowspan="1" colspan="1"><p>293859.588</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">TABELA DE COORDENADAS*</td></tr>
+<tr><td>VÉRTICE</td><td>N (m)</td><td>E (m)</td></tr>
+<tr><td>V-1</td><td>9109911.655</td><td>293877.678</td></tr>
+<tr><td>V-2</td><td>9109882.540</td><td>293938.563</td></tr>
+<tr><td>V-3</td><td>9109849.760</td><td>293924.125</td></tr>
+<tr><td>V-4</td><td>9109880.780</td><td>293859.588</td></tr>
+</table>
 
 \*Todas as coordenadas aqui descritas estão georreferenciadas ao Sistema Geodésico Brasileiro e encontram-se representadas no Sistema UTM, referenciadas ao Meridiano Central 33 WGr, fuso 25S, tendo como datum o SIRGAS-2000. Todos os azimutes e distâncias, área e perímetro foram calculados no plano de projeção UTM

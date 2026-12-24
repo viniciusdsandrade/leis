@@ -31,7 +31,19 @@ I - os itens 3.0, 5.0, 6.0, 7.0, 8.0, 10.0, 11.0, 13.0, 15.0, 21.0 e 22.0 do Ane
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>3.0</p> </td> <td> <p>03.003.00</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável</p> </td> </tr><tr><td> <p>5.0</p> </td> <td> <p>03.005.00</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável</p> </td> </tr><tr><td> <p>6.0</p> </td> <td> <p>03.006.00</p> </td> <td> <p>2201</p> </td> <td> <p>Outras águas minerais, gasosa ou não, ou potável, naturais; exceto as classificadas no CEST 03.003.00, 03.003.01, 03.005.00, 03.005.01 a 03.005.05, 03.024.00 e 03.025.00</p> </td> </tr><tr><td> <p>7.0</p> </td> <td> <p>03.007.00</p> </td> <td> <p>2202.10.00</p> </td> <td> <p>Água aromatizada artificialmente, exceto os refrescos e refrigerantes</p> </td> </tr><tr><td> <p>8.0</p> </td> <td> <p>03.008.00</p> </td> <td> <p>2202.99.00</p> </td> <td> <p>Outras águas minerais, gasosa ou não, ou potável, naturais, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e refrigerantes</p> </td> </tr><tr><td> <p>10.0</p> </td> <td> <p>03.010.00</p> </td> <td> <p>2202.10.00<br> 2202.99.00</p> </td> <td> <p>Refrigerante em vidro descartável</p> </td> </tr><tr><td> <p>11.0</p> </td> <td> <p>03.011.00</p> </td> <td> <p>2202.10.00</p> <p>2202.99.00</p> </td> <td> <p>Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02, 03.010.03 e 03.011.01</p> </td> </tr><tr><td> <p>13.0</p> </td> <td> <p>03.013.00</p> </td> <td> <p> 2106.90<br> 2202.99.00</p> </td> <td> <p>Bebidas energéticas em lata</p> </td> </tr><tr><td> <p>15.0</p> </td> <td> <p>03.015.00</p> </td> <td> <p> 2106.90<br> 2202.99.00</p> </td> <td> <p>Bebidas hidroeletrolíticas</p> </td> </tr><tr><td> <p>21.0</p> </td> <td> <p>03.021.00</p> </td> <td> <p>2203.00.00</p> </td> <td> <p>Cerveja em garrafa de vidro retornável</p> </td> </tr><tr><td> <p>22.0</p> </td> <td> <p>03.022.00</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool em garrafa de vidro retornável</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 3.0 | 03.003.00 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável |
+| 5.0 | 03.005.00 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável |
+| 6.0 | 03.006.00 | 2201 | Outras águas minerais, gasosa ou não, ou potável, naturais; exceto as classificadas no CEST 03.003.00, 03.003.01, 03.005.00, 03.005.01 a 03.005.05, 03.024.00 e 03.025.00 |
+| 7.0 | 03.007.00 | 2202.10.00 | Água aromatizada artificialmente, exceto os refrescos e refrigerantes |
+| 8.0 | 03.008.00 | 2202.99.00 | Outras águas minerais, gasosa ou não, ou potável, naturais, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e refrigerantes |
+| 10.0 | 03.010.00 | 2202.10.00<br>2202.99.00 | Refrigerante em vidro descartável |
+| 11.0 | 03.011.00 | 2202.10.00<br>2202.99.00 | Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02, 03.010.03 e 03.011.01 |
+| 13.0 | 03.013.00 | 2106.90<br>2202.99.00 | Bebidas energéticas em lata |
+| 15.0 | 03.015.00 | 2106.90<br>2202.99.00 | Bebidas hidroeletrolíticas |
+| 21.0 | 03.021.00 | 2203.00.00 | Cerveja em garrafa de vidro retornável |
+| 22.0 | 03.022.00 | 2202.91.00 | Cerveja sem álcool em garrafa de vidro retornável |
 
 ”;
 
@@ -39,7 +51,12 @@ II – os itens 2.0, 3.0, 4.0 e 6.0 do Anexo XII
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>2.0</p> </td> <td> <p>11.002.00</p> </td> <td> <p>3401.20.90</p> <p>3808.94.19</p> </td> <td> <p>Sabões em pó, flocos, palhetas, grânulos ou outras formas semelhantes, para lavar roupas, inclusive adicionados de propriedades desinfetantes ou sanitizantes.</p> </td> </tr><tr><td> <p>3.0</p> </td> <td> <p>11.003.00</p> </td> <td> <p>3401.20.90</p> <p>3808.94.19</p> </td> <td> <p>Sabões líquidos para lavar roupas, inclusive adicionados de propriedades desinfetantes ou sanitizantes.</p> </td> </tr><tr><td> <p>4.0</p> </td> <td> <p>11.004.00</p> </td> <td> <p>3402.20.00</p> <p>3808.94.19</p> </td> <td> <p>Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes.</p> </td> </tr><tr><td> <p>6.0</p> </td> <td> <p>11.006.00</p> </td> <td> <p>3402.20.00</p> <p>3808.94.19</p> </td> <td> <p>Detergente líquido para lavar roupa, inclusive adicionados de propriedades desinfetantes ou sanitizantes.</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 2.0 | 11.002.00 | 3401.20.90<br>3808.94.19 | Sabões em pó, flocos, palhetas, grânulos ou outras formas semelhantes, para lavar roupas, inclusive adicionados de propriedades desinfetantes ou sanitizantes. |
+| 3.0 | 11.003.00 | 3401.20.90<br>3808.94.19 | Sabões líquidos para lavar roupas, inclusive adicionados de propriedades desinfetantes ou sanitizantes. |
+| 4.0 | 11.004.00 | 3402.20.00<br>3808.94.19 | Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes. |
+| 6.0 | 11.006.00 | 3402.20.00<br>3808.94.19 | Detergente líquido para lavar roupa, inclusive adicionados de propriedades desinfetantes ou sanitizantes. |
 
 ”;
 
@@ -47,7 +64,18 @@ III – os itens 3, 5, 6, 7, 8, 10, 11, 12, 16 e 18 em “BEBIDAS NÃO ALCOÓLIC
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>03.003.00</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>03.005.00</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>03.006.00</p> </td> <td> <p>2201</p> </td> <td> <p>Outras águas minerais, gasosa ou não, ou potável, naturais; exceto as classificadas no CEST 03.003.00, 03.003.01, 03.005.00, 03.005.01 a 03.005.05, 03.024.00 e 03.025.00</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>03.007.00</p> </td> <td> <p>2202.10.00</p> </td> <td> <p>Água aromatizada artificialmente, exceto os refrescos e refrigerantes</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>03.008.00</p> </td> <td> <p>2202.99.00</p> </td> <td> <p>Outras águas minerais, gasosa ou não, ou potável, naturais, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e refrigerantes</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>03.010.00</p> </td> <td> <p>2202.10.00<br> 2202.99.00</p> </td> <td> <p>Refrigerante em vidro descartável</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>03.011.00</p> </td> <td> <p>2202.10.00</p> <p>2202.99.00</p> </td> <td> <p>Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02, 03.010.03 e 03.011.01</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>03.013.00</p> </td> <td> <p> 2106.90<br> 2202.99.00</p> </td> <td> <p>Bebidas energéticas em lata</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>03.015.00</p> </td> <td> <p> 2106.90<br> 2202.99.00</p> </td> <td> <p>Bebidas hidroeletrolíticas</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>03.022.00</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool em garrafa de vidro retornável</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 3 | 03.003.00 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro descartável |
+| 5 | 03.005.00 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, em copo plástico descartável |
+| 6 | 03.006.00 | 2201 | Outras águas minerais, gasosa ou não, ou potável, naturais; exceto as classificadas no CEST 03.003.00, 03.003.01, 03.005.00, 03.005.01 a 03.005.05, 03.024.00 e 03.025.00 |
+| 7 | 03.007.00 | 2202.10.00 | Água aromatizada artificialmente, exceto os refrescos e refrigerantes |
+| 8 | 03.008.00 | 2202.99.00 | Outras águas minerais, gasosa ou não, ou potável, naturais, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e refrigerantes |
+| 10 | 03.010.00 | 2202.10.00<br>2202.99.00 | Refrigerante em vidro descartável |
+| 11 | 03.011.00 | 2202.10.00<br>2202.99.00 | Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02, 03.010.03 e 03.011.01 |
+| 12 | 03.013.00 | 2106.90<br>2202.99.00 | Bebidas energéticas em lata |
+| 16 | 03.015.00 | 2106.90<br>2202.99.00 | Bebidas hidroeletrolíticas |
+| 18 | 03.022.00 | 2202.91.00 | Cerveja sem álcool em garrafa de vidro retornável |
 
 ”;
 
@@ -55,7 +83,10 @@ IV - os itens 1 e 3 em “DETERGENTES CONSTANTES DO ANEXO XII” do Anexo XXVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>11.004.00</p> </td> <td> <p>3402.20.00</p> <p>3808.94.19</p> </td> <td> <p>Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes.</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>11.006.00</p> </td> <td> <p>3402.20.00</p> <p>3808.94.19</p> </td> <td> <p>Detergente líquido para lavar roupa, , inclusive adicionados de propriedades desinfetantes ou sanitizantes</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 1 | 11.004.00 | 3402.20.00<br>3808.94.19 | Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes. |
+| 3 | 11.006.00 | 3402.20.00<br>3808.94.19 | Detergente líquido para lavar roupa, , inclusive adicionados de propriedades desinfetantes ou sanitizantes |
 
 ”.
 
@@ -65,7 +96,27 @@ I - os itens 3.1, 5.1 a 5.5, 10.1, 10.2, 10.3, 13.1, 13.2, 21.1, 21.2, 21.3, 21.
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>3.1</p> </td> <td> <p>03.003.01</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável</p> </td> </tr><tr><td> <p>5.1</p> </td> <td> <p>03.005.01</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável</p> </td> </tr><tr><td> <p>5.2</p> </td> <td> <p>03.005.02</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável</p> </td> </tr><tr><td> <p>5.3</p> </td> <td> <p>03.005.03</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável</p> </td> </tr><tr><td> <p>5.4</p> </td> <td> <p>03.005.04</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis</p> </td> </tr><tr><td> <p>5.5</p> </td> <td> <p>03.005.05</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis</p> </td> </tr><tr><td> <p>10.1</p> </td> <td> <p>03.010.01</p> </td> <td> <p>2202.10.00<br> 2202.99.00</p> </td> <td> <p>Refrigerante em embalagem pet</p> </td> </tr><tr><td> <p>10.2</p> </td> <td> <p>03.010.02</p> </td> <td> <p>2202.10.00<br> 2202.99.00</p> </td> <td> <p>Refrigerante em lata</p> </td> </tr><tr><td> <p>10.3</p> </td> <td> <p>03.010.03</p> </td> <td> <p>2202.10.00<br> 2202.99.00</p> </td> <td> <p>Cápsula de refrigerante</p> </td> </tr><tr><td> <p>13.1</p> </td> <td> <p>03.013.01</p> </td> <td> <p>2106.90</p> <p>2202.99.00</p> </td> <td> <p>Bebidas energéticas em embalagem PET</p> </td> </tr><tr><td> <p>13.2</p> </td> <td> <p>03.013.02</p> </td> <td> <p>2106.90</p> <p>2202.99.00</p> </td> <td> <p>Bebidas energéticas em vidro</p> </td> </tr><tr><td> <p>21.1</p> </td> <td> <p>03.021.01</p> </td> <td> <p>2203.00.00</p> </td> <td> <p>Cerveja em garrafa de vidro descartável</p> </td> </tr><tr><td> <p>21.2</p> </td> <td> <p>03.021.02</p> </td> <td> <p>2203.00.00</p> </td> <td> <p>Cerveja em garrafa de alumínio</p> </td> </tr><tr><td> <p>21.3</p> </td> <td> <p>03.021.03</p> </td> <td> <p>2203.00.00</p> </td> <td> <p>Cerveja em lata</p> </td> </tr><tr><td> <p>21.4</p> </td> <td> <p>03.021.04</p> </td> <td> <p>2203.00.00</p> </td> <td> <p>Cerveja em barril</p> </td> </tr><tr><td> <p>22.1</p> </td> <td> <p>03.022.01</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool em garrafa de vidro descartável</p> </td> </tr><tr><td> <p>22.2</p> </td> <td> <p>03.022.02</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool em garrafa de alumínio</p> </td> </tr><tr><td> <p>22.3</p> </td> <td> <p>03.022.03</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool em lata</p> </td> </tr><tr><td> <p>22.4</p> </td> <td> <p>03.022.04</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool em barril</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 3.1 | 03.003.01 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável |
+| 5.1 | 03.005.01 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável |
+| 5.2 | 03.005.02 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável |
+| 5.3 | 03.005.03 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável |
+| 5.4 | 03.005.04 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis |
+| 5.5 | 03.005.05 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis |
+| 10.1 | 03.010.01 | 2202.10.00<br>2202.99.00 | Refrigerante em embalagem pet |
+| 10.2 | 03.010.02 | 2202.10.00<br>2202.99.00 | Refrigerante em lata |
+| 10.3 | 03.010.03 | 2202.10.00<br>2202.99.00 | Cápsula de refrigerante |
+| 13.1 | 03.013.01 | 2106.90<br>2202.99.00 | Bebidas energéticas em embalagem PET |
+| 13.2 | 03.013.02 | 2106.90<br>2202.99.00 | Bebidas energéticas em vidro |
+| 21.1 | 03.021.01 | 2203.00.00 | Cerveja em garrafa de vidro descartável |
+| 21.2 | 03.021.02 | 2203.00.00 | Cerveja em garrafa de alumínio |
+| 21.3 | 03.021.03 | 2203.00.00 | Cerveja em lata |
+| 21.4 | 03.021.04 | 2203.00.00 | Cerveja em barril |
+| 22.1 | 03.022.01 | 2202.91.00 | Cerveja sem álcool em garrafa de vidro descartável |
+| 22.2 | 03.022.02 | 2202.91.00 | Cerveja sem álcool em garrafa de alumínio |
+| 22.3 | 03.022.03 | 2202.91.00 | Cerveja sem álcool em lata |
+| 22.4 | 03.022.04 | 2202.91.00 | Cerveja sem álcool em barril |
 
 .”;
 
@@ -73,7 +124,23 @@ II - os itens 28 a 42 em “BEBIDAS NÃO ALCOÓLICAS CONSTANTES DOS ANEXOS IV E 
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>03.003.01</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>03.005.01</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>03.005.02</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>03.005.03</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>03.005.04</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>03.005.05</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>03.010.01</p> </td> <td> <p>2202.10.00<br> 2202.99.00</p> </td> <td> <p>Refrigerante em embalagem pet</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>03.010.02</p> </td> <td> <p>2202.10.00<br> 2202.99.00</p> </td> <td> <p>Refrigerante em lata</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>03.010.03</p> </td> <td> <p>2202.10.00<br> 2202.99.00</p> </td> <td> <p>Cápsula de refrigerante</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>03.013.01</p> </td> <td> <p>2106.90</p> <p>2202.99.00</p> </td> <td> <p>Bebidas energéticas em embalagem PET</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>03.013.02</p> </td> <td> <p>2106.90</p> <p>2202.99.00</p> </td> <td> <p>Bebidas energéticas em vidro</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>03.022.01</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool em garrafa de vidro descartável</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>03.022.02</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool em garrafa de alumínio</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>03.022.03</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool em lata</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>03.022.04</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool em barril</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 28 | 03.003.01 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em embalagem de vidro descartável |
+| 29 | 03.005.01 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em copo plástico descartável |
+| 30 | 03.005.02 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, em jarra descartável |
+| 31 | 03.005.03 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em jarra descartável |
+| 32 | 03.005.04 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, em demais embalagens descartáveis |
+| 33 | 03.005.05 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, adicionadas de sais, em demais embalagens descartáveis |
+| 34 | 03.010.01 | 2202.10.00<br>2202.99.00 | Refrigerante em embalagem pet |
+| 35 | 03.010.02 | 2202.10.00<br>2202.99.00 | Refrigerante em lata |
+| 36 | 03.010.03 | 2202.10.00<br>2202.99.00 | Cápsula de refrigerante |
+| 37 | 03.013.01 | 2106.90<br>2202.99.00 | Bebidas energéticas em embalagem PET |
+| 38 | 03.013.02 | 2106.90<br>2202.99.00 | Bebidas energéticas em vidro |
+| 39 | 03.022.01 | 2202.91.00 | Cerveja sem álcool em garrafa de vidro descartável |
+| 40 | 03.022.02 | 2202.91.00 | Cerveja sem álcool em garrafa de alumínio |
+| 41 | 03.022.03 | 2202.91.00 | Cerveja sem álcool em lata |
+| 42 | 03.022.04 | 2202.91.00 | Cerveja sem álcool em barril |
 
 .”.
 

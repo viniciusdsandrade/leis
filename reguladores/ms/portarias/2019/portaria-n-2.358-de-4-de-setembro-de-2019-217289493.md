@@ -51,4 +51,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>230000</p></td><td><p>CE</p></td><td><p>EUSÉBIO</p></td><td><p>6238807</p></td><td><p>ESTADUAL</p></td><td><p>59.974</p></td><td><p>CRU</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA</p></td><td><p>398.748,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 230000 | CE | EUSÉBIO | 6238807 | ESTADUAL | 59.974 | CRU | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA | 398.748,00 |

@@ -23,11 +23,28 @@ CONSIDERANDO a necessidade de suprir dotações orçamentárias, resolve:
 
 **Art. 1º** - Fica aberto o crédito adicional suplementar no valor de R$ 115.559,90 (cento e quinze mil quinhentos e cinquenta e nove reais e noventa centavos) para as seguintes dotações orçamentárias em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.013</p></td>      <td rowspan="1" colspan="1"><p>ESTAGIOS</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC. BENS MÓVEIS, MÁQ E EQUIP.</p></td>      <td rowspan="1" colspan="1"><p>34.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.040</p></td>      <td rowspan="1" colspan="1"><p>PUBLICAÇÕES TÉCNICAS</p></td>      <td rowspan="1" colspan="1"><p>28.812,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.002</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - CONSELHEIROS</p></td>      <td rowspan="1" colspan="1"><p>2.589,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.003</p></td>      <td rowspan="1" colspan="1"><p>PASSAGENS - COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>10.656,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>INDENIZ, RESTITUIÇÕES E REPOSIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>2.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.05.01.002</p></td>      <td rowspan="1" colspan="1"><p>SOFTWARES</p></td>      <td rowspan="1" colspan="1"><p>22.301,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>115.559,90</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3.1.3.02.01.013 | ESTAGIOS | 15.000,00 |
+| 6.3.1.3.02.01.026 | LOC. BENS MÓVEIS, MÁQ E EQUIP. | 34.200,00 |
+| 6.3.1.3.02.01.040 | PUBLICAÇÕES TÉCNICAS | 28.812,04 |
+| 6.3.1.3.02.04.002 | PASSAGENS - CONSELHEIROS | 2.589,89 |
+| 6.3.1.3.02.04.003 | PASSAGENS - COLABORADORES | 10.656,67 |
+| 6.3.1.9.01.01.002 | INDENIZ, RESTITUIÇÕES E REPOSIÇÕES | 2.000,00 |
+| 6.3.2.1.05.01.002 | SOFTWARES | 22.301,30 |
+|  | TOTAL SUPLEMENTAÇÃO | 115.559,90 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação parcial da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>COMBUSTÍVEIS E LUBRIFICANTES</p></td>      <td rowspan="1" colspan="1"><p>6.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SALÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>33.716,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>INSS ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>7.249,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.002</p></td>      <td rowspan="1" colspan="1"><p>FGTS</p></td>      <td rowspan="1" colspan="1"><p>2.697,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.003</p></td>      <td rowspan="1" colspan="1"><p>PIS SOBRE FOLHA DE PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>337,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>EQUIP. PROCESSAMENTO DE DADOS</p></td>      <td rowspan="1" colspan="1"><p>65.059,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>115.559,90</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3.1.3.01.02.001 | COMBUSTÍVEIS E LUBRIFICANTES | 6.500,00 |
+| 6.3.1.1.01.01.001 | SALÁRIOS | 33.716,48 |
+| 6.3.1.1.01.02.001 | INSS ENTIDADE | 7.249,05 |
+| 6.3.1.1.01.02.002 | FGTS | 2.697,32 |
+| 6.3.1.1.01.02.003 | PIS SOBRE FOLHA DE PAGAMENTO | 337,15 |
+| 6.3.2.1.03.01.006 | EQUIP. PROCESSAMENTO DE DADOS | 65.059,90 |
+|  | TOTAL ANULAÇÃO | 115.559,90 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

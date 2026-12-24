@@ -25,7 +25,9 @@ CONSIDERANDO que foram esgotadas todas as providências para que a empresa se pr
 
 **Art. 1º** Suspender, por 90 dias, com base no § 2º do art. 33 do Decreto nº 6.008, de 2006, os incentivos fiscais concedidos às linhas do produto abaixo listado, da empresa TWU TONER DO AMAZONAS LTDA., beneficiária do incentivo previsto no art. 2° da Lei n° 8.387, de 30 de dezembro de 1991, que deixou de investir em atividades de Pesquisa e Desenvolvimento, conforme dispõe o art. 9º da Portaria Interministerial MDIC/MCTI nº. 269, de 30 de agosto de 2013.
 
-<table><tr></tr><tr><td><p>PRODUTO CÓDIGO SUFRAMA</p></td><td><p>DESCRIÇÃO DO PRODUTO - NCM</p></td><td><p>PORTARIA</p></td></tr><tr><td><p>TONALIZADOR (COD. 0375)</p></td><td><p>REVELADORES A BASE DE NEGRO DE FUMO - NCM 37079021</p><p>OUTRAS PREPARAÇÕES QUÍMICAS P/USO FOTOGRÁFICOS - NCM 37079090</p></td><td><p>Portaria nº 0405, de 02.10.2009</p></td></tr></table>
+| PRODUTO CÓDIGO SUFRAMA | DESCRIÇÃO DO PRODUTO - NCM | PORTARIA |
+| --- | --- | --- |
+| TONALIZADOR (COD. 0375) | REVELADORES A BASE DE NEGRO DE FUMO - NCM 37079021<br>OUTRAS PREPARAÇÕES QUÍMICAS P/USO FOTOGRÁFICOS - NCM 37079090 | Portaria nº 0405, de 02.10.2009 |
 
 **Art. 2º** A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS.
 

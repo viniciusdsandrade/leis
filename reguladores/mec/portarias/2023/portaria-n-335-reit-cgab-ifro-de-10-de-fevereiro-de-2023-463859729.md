@@ -23,7 +23,10 @@ O REITOR PRO TEMPORE DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 **Art. 1º** Fica homologada a atualização da estrutura organizacional do Campus Jaru, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Setor - Estrutura Organizacional</p></td>      <td rowspan="1" colspan="1"><p>Código/Função</p></td>      <td rowspan="1" colspan="1"><p>Código/Função (alteração)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jaru</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Educação a Distância (CEAD)</p></td>      <td rowspan="1" colspan="1"><p>FG-2</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Coordenação de Orçamento e Finanças (COFIN)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>FG-2</p></td>     </tr>    </tbody>   </table>
+| Unidade | Setor - Estrutura Organizacional | Código/Função | Código/Função (alteração) |
+| --- | --- | --- | --- |
+| Jaru | Coordenação de Educação a Distância (CEAD) | FG-2 | - |
+|  | Coordenação de Orçamento e Finanças (COFIN) | - | FG-2 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

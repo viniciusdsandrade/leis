@@ -31,15 +31,27 @@ JOSE RONALDO DE CASTRO SOUZA JUNIOR
 
 ## ANEXO l
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>PLANO DE METAS DE DESEMPENHO INSTITUCIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metas Globais 2021</p></td>     </tr>    </tbody>   </table>
+PLANO DE METAS DE DESEMPENHO INSTITUCIONAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da Meta</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 1: : Realização de avaliações de programas governamentais e proposições de políticas sob demanda de órgãos oficiais</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 2: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes</p></td>      <td rowspan="1" colspan="1"><p>514</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 3: Apresentação de estudos e pesquisas em eventos externos</p></td>      <td rowspan="1" colspan="1"><p>72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 4: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros</p></td>      <td rowspan="1" colspan="1"><p>83</p></td>     </tr>    </tbody>   </table>
+Metas Globais 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Metas Intermediárias 2021</p></td>     </tr>    </tbody>   </table>
+| Descrição da Meta | Quantidade |
+| --- | --- |
+| META 1: : Realização de avaliações de programas governamentais e proposições de políticas sob demanda de órgãos oficiais | 43 |
+| META 2: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes | 514 |
+| META 3: Apresentação de estudos e pesquisas em eventos externos | 72 |
+| META 4: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros | 83 |
+
+Metas Intermediárias 2021
 
 Metas Finalísticas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>DIEST1</p></td>      <td rowspan="1" colspan="1"><p>DIMAC2</p></td>      <td rowspan="1" colspan="1"><p>DINTE3</p></td>      <td rowspan="1" colspan="1"><p>DIRUR4</p></td>      <td rowspan="1" colspan="1"><p>DISET5</p></td>      <td rowspan="1" colspan="1"><p>DISOC6</p></td>      <td rowspan="1" colspan="1"><p>PRESI7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 1: Realização de avaliações de programas governamentais e proposições de políticas sob demanda de órgãos oficiais</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 2: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>110</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 3: Apresentação de estudos e pesquisas em eventos externos</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>META 4: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| Descrição da meta | DIEST1 | DIMAC2 | DINTE3 | DIRUR4 | DISET5 | DISOC6 | PRESI7 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| META 1: Realização de avaliações de programas governamentais e proposições de políticas sob demanda de órgãos oficiais | 05 | 02 | 18 | 06 | 02 | 10 | 0 |
+| META 2: Realização de estudos e pesquisas com divulgação nas modalidades e formatos vigentes | 80 | 110 | 70 | 90 | 60 | 100 | 04 |
+| META 3: Apresentação de estudos e pesquisas em eventos externos | 05 | 10 | 20 | 11 | 06 | 20 | 0 |
+| META 4: Realização de eventos com a participação de autoridades governamentais ou especialistas, nacionais ou estrangeiros | 05 | 20 | 20 | 10 | 08 | 20 | 0 |
 
 1\. Diretoria de Estudos e Políticas do Estado, das Instituições e da Democracia.
 
@@ -55,4 +67,36 @@ Metas Finalísticas
 
 7\. Presidência.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>Metas de Gestão 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Assessoria de Planejamento e Articulação Institucional de Projetos e Pesquisas - ASPLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Realização de monitoramento de riscos na Diretoria de Desenvolvimento Institucional, na Procuradoria Federal e na Comissão de Ética do Ipea</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de um Manual de Gestão de Riscos e Integridade</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Assessoria de Imprensa e Comunicação - ASCOM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reformulação dos boletins temáticos de publicações do Ipea, para envio a públicos externos selecionados via lista de contatos de correio eletrônico (mailing) e outros canais digitais</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de uma nova proposta de formulação e divulgação de conteúdos na forma de áudio (podcast) para ampliar a audiência da produção do Ipea</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Diretoria de Desenvolvimento Institucional - DIDES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aperfeiçoamento do modelo de gestão institucional mediante a adoção de 06 (seis) metas intermediárias setorizadas de modernização gerencial</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Auditoria Interna - AUDIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Execução do Plano Anual de Atividades de Auditoria - PAIN/2021 aprovado pela Controladoria Geral da União - CGU</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Corregedoria - COREG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gerenciamento, acompanhamento e supervisão das atividades correcionais em atendimento a demandas do ano de 2021, consoante competências previstas no Decreto nº 5.480, de 30/06/2005, na Instrução Normativa CGU nº 14, de 14/11/2018, na Portaria Ipea nº 87, de 18/06/2020 e demais legislação correlata</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Ouvidoria - OUVID</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apresentação de resposta conclusiva às manifestações recebidas, nos prazos estabelecidos pela Instrução Normativa nº 5, de 18 de junho de 2018, da Ouvidoria-Geral da União do Ministério da Transparência e Controladoria-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Unidade Descentralizada do IPEA no Rio de Janeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição da meta</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aperfeiçoamento do modelo de gestão institucional a partir das diretrizes estabelecidas pela Diretoria de Desenvolvimento Institucional</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">Metas de Gestão 2021</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Assessoria de Planejamento e Articulação Institucional de Projetos e Pesquisas - ASPLA</td></tr>
+<tr><td>Descrição da meta</td><td>Meta</td></tr>
+<tr><td>Realização de monitoramento de riscos na Diretoria de Desenvolvimento Institucional, na Procuradoria Federal e na Comissão de Ética do Ipea</td><td>100%</td></tr>
+<tr><td>Elaboração de um Manual de Gestão de Riscos e Integridade</td><td>100%</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Assessoria de Imprensa e Comunicação - ASCOM</td></tr>
+<tr><td>Descrição da meta</td><td>Meta</td></tr>
+<tr><td>Reformulação dos boletins temáticos de publicações do Ipea, para envio a públicos externos selecionados via lista de contatos de correio eletrônico (mailing) e outros canais digitais</td><td>100%</td></tr>
+<tr><td>Elaboração de uma nova proposta de formulação e divulgação de conteúdos na forma de áudio (podcast) para ampliar a audiência da produção do Ipea</td><td>100%</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Diretoria de Desenvolvimento Institucional - DIDES</td></tr>
+<tr><td>Descrição da meta</td><td>Meta</td></tr>
+<tr><td>Aperfeiçoamento do modelo de gestão institucional mediante a adoção de 06 (seis) metas intermediárias setorizadas de modernização gerencial</td><td>100%</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Auditoria Interna - AUDIN</td></tr>
+<tr><td>Descrição da meta</td><td>Meta</td></tr>
+<tr><td>Execução do Plano Anual de Atividades de Auditoria - PAIN/2021 aprovado pela Controladoria Geral da União - CGU</td><td>100%</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Corregedoria - COREG</td></tr>
+<tr><td>Descrição da meta</td><td>Meta</td></tr>
+<tr><td>Gerenciamento, acompanhamento e supervisão das atividades correcionais em atendimento a demandas do ano de 2021, consoante competências previstas no Decreto nº 5.480, de 30/06/2005, na Instrução Normativa CGU nº 14, de 14/11/2018, na Portaria Ipea nº 87, de 18/06/2020 e demais legislação correlata</td><td>100%</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Ouvidoria - OUVID</td></tr>
+<tr><td>Descrição da meta</td><td>Meta</td></tr>
+<tr><td>Apresentação de resposta conclusiva às manifestações recebidas, nos prazos estabelecidos pela Instrução Normativa nº 5, de 18 de junho de 2018, da Ouvidoria-Geral da União do Ministério da Transparência e Controladoria-Geral da União</td><td>100%</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Unidade Descentralizada do IPEA no Rio de Janeiro</td></tr>
+<tr><td>Descrição da meta</td><td>Meta</td></tr>
+<tr><td>Aperfeiçoamento do modelo de gestão institucional a partir das diretrizes estabelecidas pela Diretoria de Desenvolvimento Institucional</td><td>100%</td></tr>
+</table>

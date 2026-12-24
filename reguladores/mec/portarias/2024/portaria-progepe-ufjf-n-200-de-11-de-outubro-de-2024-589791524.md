@@ -27,7 +27,10 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 1.1.1 - Seleção nº 62: Departamento de Ciências Básicas da Vida - Processo nº 23071.925938/2024-81 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LARISSA MOURA DE MATOS FRANCO</p></td>      <td rowspan="1" colspan="1"><p>8,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JULIANE DE CARVALHO ALBUQUERQUE</p></td>      <td rowspan="1" colspan="1"><p>7,56</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LARISSA MOURA DE MATOS FRANCO | 8,22 |
+| 2º | JULIANE DE CARVALHO ALBUQUERQUE | 7,56 |
 
 2 - Edital nº 79/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,9 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 2.1.1 - Seleção nº 67: Departamento Materno Infantil - Processo nº 23071.927725/2024-94 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARIANA LEITÃO DE FARIA</p></td>      <td rowspan="1" colspan="1"><p>7,36</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MARIANA LEITÃO DE FARIA | 7,36 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -61,4 +61,7 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE OFICINA ORTOPÉDICA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RR</p></td><td><p>BOA VISTA</p></td><td><p>FUNDO ESTADUAL DE SAUDE DO ESTADO RORAIMA</p></td><td><p>05370016000119024</p></td><td><p>434.096,00</p></td><td><p>0004</p></td><td><p>10302201585350001</p></td></tr><tr><td></td><td></td><td><p>TOTAL</p></td><td><p>1 PROPOSTA(S)</p></td><td><p>434.096,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| RR | BOA VISTA | FUNDO ESTADUAL DE SAUDE DO ESTADO RORAIMA | 05370016000119024 | 434.096,00 | 0004 | 10302201585350001 |
+|  |  | TOTAL | 1 PROPOSTA(S) | 434.096,00 |  |  |

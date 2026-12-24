@@ -61,6 +61,836 @@ RODRIGO AGOSTINHO
 
 Lista atualizada das substâncias nocivas ou perigosas.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da substância, Nome da substância, conforme Capítulos 17 ou 18 do IBC Code</p></td>      <td rowspan="1" colspan="1"><p>Classificação de Risco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(Polyisobutene) amino products in aliphatic hydrocarbons</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1- or 2-Nitropropane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1-(4-Chlorophenyl)-4,4- dimethyl-pentan-3-one</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,1,1-Trichloroethane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,1,2-Trichloro-1,2,2-Trifluoroethane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,1,2-Trichloroethane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,1-Dichloroethane</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,1-Dichloropropane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,2,3-Trichlorobenzene (molten)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,2,3-Trichloropropane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,2,4-Trichlorobenzene</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,2-Butylene oxide</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,2-Dichloropropane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,3,5-Trioxane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,3-Cyclopentadiene dimer (molten)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,3-Dichloropropene</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,3-Pentadiene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,3-Pentadiene (greater than 50%), cyclopentene and isomers, mixtures</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,4-Dioxane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,5,9-Cyclododecatriene</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,6-Dichlorohexane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,6-Hexanediol, distillation overheads</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1-Dodecene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1-Hexadecylnaphthalene / 1,4-bis(hexadecyl)naphthalene mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1-Phenyl-1-xylyl ethane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1-Undecene</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2- or 3-Chloropropionic acid</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-(2-Aminoethoxy) ethanol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,2,4-Trimethyl-1,3-pentanediol diisobutyrate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,2,4-Trimethyl-1,3-pentanediol-1-isobutyrate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,2'-Dichloroisopropyl ether</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,2-Dichloropropionic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,2-Dimethylpropane-1,3-diol (molten or solution)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,4-Dichlorophenol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,4-Dichlorophenoxyacetic acid, diethanolamine salt solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,4-Dichlorophenoxyacetic acid, dimethylamine salt solution (70% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,4-Dichlorophenoxyacetic acid, triisopropanolamine salt solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,6-Diaminohexanoic acid phosphonate mixed salts solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,6-Diethylaniline</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,6-Di-tert-butylphenol</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Amino-2-methyl-1-propanol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Butoxyethanol (58%)/Hyperbranched polyesteramide (42%) (mixture)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Ethoxyethyl acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (C8-C10) ester</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Ethyl-3-propylacrolein</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Ethylhexanoic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Ethylhexyl acrylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Ethylhexylamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Hydroxy-4-(methylthio)butanoic acid</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Hydroxyethyl acrylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Methyl-1,3-propanediol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Methyl-2-hydroxy-3-butyne</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Methyl-5-ethyl pyridine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Methyl-6-ethyl aniline</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Methylglutaronitrile with 2-Ethylsuccinonitrile (12% or less)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Methylpyridine</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-Propene-1-aminium, N,N-dimethyl-N-2-propenyl-, chloride, homopolymer solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3-(methylthio)propionaldehyde</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3,4-Dichloro-1-butene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3-Methoxy-1-butanol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3-Methoxybutyl acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3-Methyl-3-methoxybutanol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3-Methylpyridine</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4-Chloro-2-methylphenoxyacetic acid, dimethylamine salt solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4-Methylpyridine</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acetic acid</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acetic anhydride</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acetochlor</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acetone</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acetone cyanohydrin</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acetonitrile</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acetonitrile (Low purity grade)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acid oil mixture from soya bean, corn (maize) and sunflower oil refining</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acrylamide solution (50% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acrylic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acrylic acid/ethenesulphonic acid copolymer with phosphonate groups, sodium salt solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acrylonitrile</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acrylonitrile-Styrene copolymer dispersion in polyether polyol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adiponitrile</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alachlor technical (90% or more)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcohol (C10-C18) poly(7) ethoxylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcohol (C12-C16) poly(1-6) ethoxylates</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcohol (C12-C16) poly(20+) ethoxylates</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcohol (C12-C16) poly(7-19) ethoxylates</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcohol (C6-C17) (secondary) poly(3-6) ethoxylates</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcohol (C6-C17) (secondary) poly(7-12) ethoxylates</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcohol (C9-C11) poly (2.5-9) ethoxylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcoholic beverages, n.o.s.</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcohols (C12+), primary, linear</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcohols (C12-C13), primary, linear and essentially linear</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcohols (C13+)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcohols (C14-C18), primary, linear and essentially linear</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcohols (C8-C11), primary, linear and essentially linear</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkanes (C6-C9)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkaryl polyethers (C9-C20)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkenoic acid, polyhydroxy ester borated</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkenyl (C11+) amide</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkenyl (C16-C20) succinic anhydride</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C10-C15, C12 rich) phenol poly (4-12) ethoxylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C10-C20, saturated and unsaturated) phosphite</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C11-C17) benzene sulphonic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C12+) dimethylamine</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C12-C14) polyglucoside solution (55% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C12-C16) propoxyamine ethoxylate</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C18+) toluenes</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C18-C28) toluenesulphonic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C18-C28) toluenesulphonic acid, calcium salts, borated</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C18-C28) toluenesulphonic acid, calcium salts, high overbase</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C18-C28) toluenesulphonic acid, calcium salts, low overbase</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C3-C4) benzenes</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C5-C8) benzenes</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C7-C11)phenol poly(4-12) ethoxylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C7-C9) nitrates</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C8-C10) polyglucoside solution (65% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C8-C10)/(C12-C14):(40% or less/60% or more) polyglucoside solution (55% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C8-C10)/(C12-C14):(50%/50%) polyglucoside solution (55% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C8-C10)/(C12-C14):(60% or more/40% or less) polyglucoside solution(55% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C8-C40) phenol sulphide</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C8-C9) phenylamine in aromatic solvents</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C9+)benzenes</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl (C9-C15) phenyl propoxylate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl acrylate/vinylpyridine copolymer in toluene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl benzene distillation bottoms</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl dithiocarbamate (C19-C35)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl ester copolymer (C4-C20)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl sulphonic acid ester of phenol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyl/cyclo (C4-C5) alcohols</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkylaryl phosphate mixtures (more than 40% Diphenyl tolyl phosphate, less than 0.02% ortho-isomers)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkylated (C4-C9) hindered phenols</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkylbenzene mixtures (containing at least 50% of toluene)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkylbenzene sulphonic acid, sodium salt solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkylbenzene, alkylindane, alkylindene mixture (each C12-C17)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkylbenzenes mixtures (containing naphthalene)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alkyldithiothiadiazole (C6-C24)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Allyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Allyl chloride</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>alpha-Methylbenzyl alcohol with acetophenone (15% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>alpha-Methylstyrene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>alpha-Olefins (C6-C18) mixtures</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>alpha-Pinene</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aluminium chloride/Hydrogen chloride solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aluminium hydroxide, sodium hydroxide, sodium carbonate solution (40% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aluminium sulphate solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aminoethyl ethanolamine</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aminoethyldiethanolamine/Aminoethylethanolamine solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ammonia aqueous (28% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ammonium chloride solution (less than 25%) (*)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ammonium hydrogen phosphate solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ammonium lignosulphonate solutions</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ammonium nitrate solution (93% or less) (*)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ammonium polyphosphate solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ammonium sulphate solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ammonium sulphide solution (45% or less) (*)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ammonium thiosulphate solution (60% or less)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amyl acetate (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amyl alcohol, primary</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aniline</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apple juice</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aryl polyolefins (C11-C50)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aviation alkylates (C8 paraffins and iso-paraffins BPT 95 - 120°C)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Barium long chain (C11-C50) alkaryl sulphonate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benzene and mixtures having 10% benzene or more (i)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benzene sulphonyl chloride</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benzenetricarboxylic acid, trioctyl ester</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benzyl acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benzyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benzyl chloride</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>beta-Pinene</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>beta-Propiolactone</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bio-fuel blends of Diesel/gas oil and FAME (&gt;25% but &lt;99% by volume)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bio-fuel blends of Diesel/gas oil and vegetable oil (&gt;25% but &lt;99% by volume)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bio-fuel blends of Gasoline and Ethyl alcohol (&gt;25% but &lt;99% by volume)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bis (2-ethylhexyl) terephthalate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brake fluid base mix: Poly(2-8)alkylene (C2-C3) glycols/Polyalkylene (C2-C10) glycols monoalkyl (C1-C4) ethers and their borate esters</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>bran oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bromochloromethane</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Butene oligomer</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Butyl acetate (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Butyl acrylate (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Butyl benzyl phthalate</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Butyl butyrate (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Butyl methacrylate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Butyl/Decyl/Cetyl/Eicosyl methacrylate mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Butylamine (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Butylbenzene (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Butylene glycol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Butyraldehyde (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Butyric acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calcium alkaryl sulphonate (C11-C50)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calcium alkyl (C10-C28) salicylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calcium carbonate slurry</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calcium hydroxide slurry</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calcium hypochlorite solution (15% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calcium hypochlorite solution (more than 15%)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calcium lignosulphonate solutions</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calcium long-chain alkyl (C11-C40) phenate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calcium long-chain alkyl (C18-C28) salicylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calcium long-chain alkyl (C5-C10) phenate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calcium long-chain alkyl phenate sulphide (C8-C40)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calcium long-chain alkyl salicylate (C13+)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calcium nitrate solution (50% or less)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calcium nitrate/Magnesium nitrate/Potassium chloride solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Camelina oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carbolic oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carbon disulphide</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carbon tetrachloride</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cashew nut shell oil (untreated)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Castor oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cesium formate solution (*)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cetyl/Eicosyl methacrylate mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chlorinated paraffins (C10-C13)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chlorinated paraffins (C14-C17) (with 50% chlorine or more, and less than 1% C13 or shorter chains)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chloroacetic acid (80% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chlorobenzene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chloroform</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chlorohydrins (crude)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chlorosulphonic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chlorotoluenes (mixed isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Choline chloride solutions</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Citric acid (70% or less)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Clay slurry</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coal slurry</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coal tar</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coal tar naphtha solvent</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coal tar pitch (molten) (*)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cocoa butter</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coconut oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coconut oil fatty acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coconut oil fatty acid methyl ester</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Copper salt of long chain (C17+) alkanoic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corn Oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cotton seed oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Creosote (coal tar)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cresol/Phenol/Xylenol mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cresols (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cresylic acid, dephenolized</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cresylic acid, sodium salt solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Crotonaldehyde</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cycloheptane</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cyclohexane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cyclohexane oxidation products, sodium salts solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cyclohexane-1,2-dicarboxylic acid, diisononyl ester</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cyclohexanol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cyclohexanone</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cyclohexanone, Cyclohexanol mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cyclohexyl acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cyclohexylamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cyclopentane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cyclopentene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Decahydronaphthalene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Decanoic acid</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Decene</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Decyl acrylate</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Decyl alcohol (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Decyl/Dodecyl/Tetradecyl alcohol mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Decyloxytetrahydrothiophene dioxide</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Di-(2-ethylhexyl) adipate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Di-(2-ethylhexyl) phosphoric acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diacetone alcohol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dialkyl (C7-C13) phthalates</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dialkyl (C8-C9) diphenylamines</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dialkyl (C9-C10) phthalates</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dialkyl thiophosphates sodium salts solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dibromomethane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dibutyl hydrogen phosphonate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dibutyl phthalate</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dibutyl terephthalate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dibutylamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dichlorobenzene (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dichloroethyl ether</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dichloromethane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dichloropropene/Dichloropropane mixtures</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dicyclopentadiene, Resin Grade, 81-89%</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diethanolamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diethyl ether (*)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diethyl phthalate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diethyl sulphate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diethylamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diethylaminoethanol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diethylbenzene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diethylene glycol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diethylene glycol dibutyl ether</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diethylene glycol diethyl ether</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diethylene glycol phthalate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diethylenetriamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diethylenetriaminepentaacetic acid, pentasodium salt solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diglycidyl ether of bisphenol A</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diglycidyl ether of bisphenol F</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diheptyl phthalate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dihexyl phthalate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diisobutyl ketone</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diisobutyl phthalate</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diisobutylamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diisobutylene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diisononyl adipate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diisooctyl phthalate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diisopropanolamine</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diisopropylamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diisopropylbenzene (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diisopropylnaphthalene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dimethyl adipate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dimethyl disulphide</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dimethyl glutarate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dimethyl hydrogen phosphite</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dimethyl octanoic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dimethyl phthalate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dimethyl succinate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dimethylamine solution (45% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dimethylamine solution (greater than 45% but not greater than 55%)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dimethylamine solution (greater than 55% but not greater than 65%)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dimethylethanolamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dimethylformamide</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dimethylpolysiloxane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Di-n-hexyl adipate</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dinitrotoluene (molten)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dinonyl phthalate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Di-n-propylamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dioctyl phthalate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dipentene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diphenyl</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diphenyl ether</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diphenyl ether/Diphenyl phenyl ether mixture</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diphenyl/Diphenyl ether mixtures</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diphenylamine (molten)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diphenylamine, reaction product with 2,2,4-Trimethylpentene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diphenylamines, alkylated</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diphenylmethane diisocyanate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diphenylol propane-epichlorohydrin resins</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dipropylene glycol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dithiocarbamate ester (C7-C35)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ditridecyl adipate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ditridecyl phthalate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diundecyl phthalate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dodecane (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dodecene (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dodecyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dodecyl diphenyl ether disulphonate solution</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dodecyl hydroxypropyl sulphide</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dodecyl methacrylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dodecyl phenol</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dodecyl Xylene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dodecyl/Octadecyl methacrylate mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dodecyl/Pentadecyl methacrylate mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dodecylamine/Tetradecylamine mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dodecylbenzene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Drilling brines (containing calcium bromide)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Drilling brines (containing zinc chloride)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Epichlorohydrin</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>epsilon-Caprolactam (molten or aqueous solutions)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethanolamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethoxylated long chain (C16+) alkyloxyalkylamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethoxylated tallow amine (&gt;95%)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethyl acetate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethyl acetoacetate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethyl acrylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethyl amyl ketone</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethyl butyrate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethyl methacrylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethyl propionate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethyl tert-butyl ether</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethyl toluene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethyl-3-ethoxypropionate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylamine (*)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylamine solutions (72% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylbenzene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylcyclohexane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene carbonate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene chlorohydrin</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene cyanohydrin</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene dibromide</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene dichloride</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene glycol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene glycol (&gt;75%)/sodium alkyl carboxylates/borax mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene glycol (&gt;85%)/sodium alkyl carboxylates mixture</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene glycol acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene glycol butyl ether acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene glycol diacetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene glycol methyl ether acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene glycol monoalkyl ethers</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene glycol phenyl ether</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene glycol phenyl ether/Diethylene glycol phenyl ether mixture</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene oxide/Propylene oxide mixture with an ethylene oxide content of not more than 30% by mass</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylenediamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylenediaminetetraacetic acid, tetrasodium salt solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylene-vinyl acetate copolymer (emulsion)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ethylidene norbornene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>    </tbody>   </table>
+| Nome da substância, Nome da substância, conforme Capítulos 17 ou 18 do IBC Code | Classificação de Risco |
+| --- | --- |
+| (Polyisobutene) amino products in aliphatic hydrocarbons | B |
+| 1- or 2-Nitropropane | B |
+| 1-(4-Chlorophenyl)-4,4- dimethyl-pentan-3-one | B |
+| 1,1,1-Trichloroethane | B |
+| 1,1,2-Trichloro-1,2,2-Trifluoroethane | B |
+| 1,1,2-Trichloroethane | B |
+| 1,1-Dichloroethane | D |
+| 1,1-Dichloropropane | B |
+| 1,2,3-Trichlorobenzene (molten) | A |
+| 1,2,3-Trichloropropane | B |
+| 1,2,4-Trichlorobenzene | A |
+| 1,2-Butylene oxide | B |
+| 1,2-Dichloropropane | B |
+| 1,3,5-Trioxane | B |
+| 1,3-Cyclopentadiene dimer (molten) | B |
+| 1,3-Dichloropropene | A |
+| 1,3-Pentadiene | B |
+| 1,3-Pentadiene (greater than 50%), cyclopentene and isomers, mixtures | B |
+| 1,4-Dioxane | B |
+| 1,5,9-Cyclododecatriene | A |
+| 1,6-Dichlorohexane | B |
+| 1,6-Hexanediol, distillation overheads | B |
+| 1-Dodecene | B |
+| 1-Hexadecylnaphthalene / 1,4-bis(hexadecyl)naphthalene mixture | B |
+| 1-Phenyl-1-xylyl ethane | B |
+| 1-Undecene | A |
+| 2- or 3-Chloropropionic acid | D |
+| 2-(2-Aminoethoxy) ethanol | D |
+| 2,2,4-Trimethyl-1,3-pentanediol diisobutyrate | B |
+| 2,2,4-Trimethyl-1,3-pentanediol-1-isobutyrate | B |
+| 2,2'-Dichloroisopropyl ether | B |
+| 2,2-Dichloropropionic acid | B |
+| 2,2-Dimethylpropane-1,3-diol (molten or solution) | D |
+| 2,4-Dichlorophenol | B |
+| 2,4-Dichlorophenoxyacetic acid, diethanolamine salt solution | B |
+| 2,4-Dichlorophenoxyacetic acid, dimethylamine salt solution (70% or less) | B |
+| 2,4-Dichlorophenoxyacetic acid, triisopropanolamine salt solution | B |
+| 2,6-Diaminohexanoic acid phosphonate mixed salts solution | D |
+| 2,6-Diethylaniline | B |
+| 2,6-Di-tert-butylphenol | A |
+| 2-Amino-2-methyl-1-propanol | D |
+| 2-Butoxyethanol (58%)/Hyperbranched polyesteramide (42%) (mixture) | B |
+| 2-Ethoxyethyl acetate | B |
+| 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (C8-C10) ester | B |
+| 2-Ethyl-3-propylacrolein | B |
+| 2-Ethylhexanoic acid | B |
+| 2-Ethylhexyl acrylate | B |
+| 2-Ethylhexylamine | B |
+| 2-Hydroxy-4-(methylthio)butanoic acid | D |
+| 2-Hydroxyethyl acrylate | B |
+| 2-Methyl-1,3-propanediol | D |
+| 2-Methyl-2-hydroxy-3-butyne | D |
+| 2-Methyl-5-ethyl pyridine | B |
+| 2-Methyl-6-ethyl aniline | B |
+| 2-Methylglutaronitrile with 2-Ethylsuccinonitrile (12% or less) | D |
+| 2-Methylpyridine | D |
+| 2-Propene-1-aminium, N,N-dimethyl-N-2-propenyl-, chloride, homopolymer solution | B |
+| 3-(methylthio)propionaldehyde | B |
+| 3,4-Dichloro-1-butene | B |
+| 3-Methoxy-1-butanol | D |
+| 3-Methoxybutyl acetate | B |
+| 3-Methyl-3-methoxybutanol | D |
+| 3-Methylpyridine | D |
+| 4-Chloro-2-methylphenoxyacetic acid, dimethylamine salt solution | B |
+| 4-Methylpyridine | D |
+| Acetic acid | D |
+| Acetic anhydride | D |
+| Acetochlor | A |
+| Acetone | D |
+| Acetone cyanohydrin | B |
+| Acetonitrile | D |
+| Acetonitrile (Low purity grade) | B |
+| Acid oil mixture from soya bean, corn (maize) and sunflower oil refining | B |
+| Acrylamide solution (50% or less) | B |
+| Acrylic acid | B |
+| Acrylic acid/ethenesulphonic acid copolymer with phosphonate groups, sodium salt solution | D |
+| Acrylonitrile | B |
+| Acrylonitrile-Styrene copolymer dispersion in polyether polyol | B |
+| Adiponitrile | D |
+| Alachlor technical (90% or more) | A |
+| Alcohol (C10-C18) poly(7) ethoxylate | B |
+| Alcohol (C12-C16) poly(1-6) ethoxylates | B |
+| Alcohol (C12-C16) poly(20+) ethoxylates | B |
+| Alcohol (C12-C16) poly(7-19) ethoxylates | B |
+| Alcohol (C6-C17) (secondary) poly(3-6) ethoxylates | B |
+| Alcohol (C6-C17) (secondary) poly(7-12) ethoxylates | B |
+| Alcohol (C9-C11) poly (2.5-9) ethoxylate | B |
+| Alcoholic beverages, n.o.s. | D |
+| Alcohols (C12+), primary, linear | B |
+| Alcohols (C12-C13), primary, linear and essentially linear | B |
+| Alcohols (C13+) | B |
+| Alcohols (C14-C18), primary, linear and essentially linear | B |
+| Alcohols (C8-C11), primary, linear and essentially linear | B |
+| Alkanes (C6-C9) | A |
+| Alkaryl polyethers (C9-C20) | B |
+| Alkenoic acid, polyhydroxy ester borated | B |
+| Alkenyl (C11+) amide | A |
+| Alkenyl (C16-C20) succinic anhydride | D |
+| Alkyl (C10-C15, C12 rich) phenol poly (4-12) ethoxylate | B |
+| Alkyl (C10-C20, saturated and unsaturated) phosphite | B |
+| Alkyl (C11-C17) benzene sulphonic acid | B |
+| Alkyl (C12+) dimethylamine | A |
+| Alkyl (C12-C14) polyglucoside solution (55% or less) | B |
+| Alkyl (C12-C16) propoxyamine ethoxylate | A |
+| Alkyl (C18+) toluenes | B |
+| Alkyl (C18-C28) toluenesulphonic acid | B |
+| Alkyl (C18-C28) toluenesulphonic acid, calcium salts, borated | B |
+| Alkyl (C18-C28) toluenesulphonic acid, calcium salts, high overbase | B |
+| Alkyl (C18-C28) toluenesulphonic acid, calcium salts, low overbase | B |
+| Alkyl (C3-C4) benzenes | B |
+| Alkyl (C5-C8) benzenes | A |
+| Alkyl (C7-C11)phenol poly(4-12) ethoxylate | B |
+| Alkyl (C7-C9) nitrates | B |
+| Alkyl (C8-C10) polyglucoside solution (65% or less) | B |
+| Alkyl (C8-C10)/(C12-C14):(40% or less/60% or more) polyglucoside solution (55% or less) | B |
+| Alkyl (C8-C10)/(C12-C14):(50%/50%) polyglucoside solution (55% or less) | B |
+| Alkyl (C8-C10)/(C12-C14):(60% or more/40% or less) polyglucoside solution(55% or less) | B |
+| Alkyl (C8-C40) phenol sulphide | D |
+| Alkyl (C8-C9) phenylamine in aromatic solvents | B |
+| Alkyl (C9+)benzenes | B |
+| Alkyl (C9-C15) phenyl propoxylate | D |
+| Alkyl acrylate/vinylpyridine copolymer in toluene | B |
+| Alkyl benzene distillation bottoms | B |
+| Alkyl dithiocarbamate (C19-C35) | B |
+| Alkyl ester copolymer (C4-C20) | B |
+| Alkyl sulphonic acid ester of phenol | B |
+| Alkyl/cyclo (C4-C5) alcohols | B |
+| Alkylaryl phosphate mixtures (more than 40% Diphenyl tolyl phosphate, less than 0.02% ortho-isomers) | A |
+| Alkylated (C4-C9) hindered phenols | B |
+| Alkylbenzene mixtures (containing at least 50% of toluene) | B |
+| Alkylbenzene sulphonic acid, sodium salt solution | B |
+| Alkylbenzene, alkylindane, alkylindene mixture (each C12-C17) | D |
+| Alkylbenzenes mixtures (containing naphthalene) | A |
+| Alkyldithiothiadiazole (C6-C24) | B |
+| Allyl alcohol | B |
+| Allyl chloride | B |
+| alpha-Methylbenzyl alcohol with acetophenone (15% or less) | B |
+| alpha-Methylstyrene | B |
+| alpha-Olefins (C6-C18) mixtures | A |
+| alpha-Pinene | A |
+| Aluminium chloride/Hydrogen chloride solution | B |
+| Aluminium hydroxide, sodium hydroxide, sodium carbonate solution (40% or less) | B |
+| Aluminium sulphate solution | B |
+| Aminoethyl ethanolamine | D |
+| Aminoethyldiethanolamine/Aminoethylethanolamine solution | D |
+| Ammonia aqueous (28% or less) | B |
+| Ammonium chloride solution (less than 25%) (\*) | D |
+| Ammonium hydrogen phosphate solution | D |
+| Ammonium lignosulphonate solutions | D |
+| Ammonium nitrate solution (93% or less) (\*) | D |
+| Ammonium polyphosphate solution | D |
+| Ammonium sulphate solution | D |
+| Ammonium sulphide solution (45% or less) (\*) | B |
+| Ammonium thiosulphate solution (60% or less) | D |
+| Amyl acetate (all isomers) | B |
+| Amyl alcohol, primary | D |
+| Aniline | B |
+| Apple juice | OS |
+| Aryl polyolefins (C11-C50) | B |
+| Aviation alkylates (C8 paraffins and iso-paraffins BPT 95 - 120°C) | A |
+| Barium long chain (C11-C50) alkaryl sulphonate | B |
+| Benzene and mixtures having 10% benzene or more (i) | B |
+| Benzene sulphonyl chloride | B |
+| Benzenetricarboxylic acid, trioctyl ester | B |
+| Benzyl acetate | B |
+| Benzyl alcohol | B |
+| Benzyl chloride | B |
+| beta-Pinene | A |
+| beta-Propiolactone | B |
+| Bio-fuel blends of Diesel/gas oil and FAME (&gt;25% but &lt;99% by volume) | A |
+| Bio-fuel blends of Diesel/gas oil and vegetable oil (&gt;25% but &lt;99% by volume) | A |
+| Bio-fuel blends of Gasoline and Ethyl alcohol (&gt;25% but &lt;99% by volume) | A |
+| Bis (2-ethylhexyl) terephthalate | B |
+| Brake fluid base mix: Poly(2-8)alkylene (C2-C3) glycols/Polyalkylene (C2-C10) glycols monoalkyl (C1-C4) ethers and their borate esters | D |
+| bran oil | B |
+| Bromochloromethane | D |
+| Butene oligomer | A |
+| Butyl acetate (all isomers) | B |
+| Butyl acrylate (all isomers) | B |
+| Butyl benzyl phthalate | A |
+| Butyl butyrate (all isomers) | B |
+| Butyl methacrylate | D |
+| Butyl/Decyl/Cetyl/Eicosyl methacrylate mixture | B |
+| Butylamine (all isomers) | B |
+| Butylbenzene (all isomers) | A |
+| Butylene glycol | D |
+| Butyraldehyde (all isomers) | B |
+| Butyric acid | B |
+| Calcium alkaryl sulphonate (C11-C50) | D |
+| Calcium alkyl (C10-C28) salicylate | B |
+| Calcium carbonate slurry | OS |
+| Calcium hydroxide slurry | B |
+| Calcium hypochlorite solution (15% or less) | B |
+| Calcium hypochlorite solution (more than 15%) | A |
+| Calcium lignosulphonate solutions | D |
+| Calcium long-chain alkyl (C11-C40) phenate | B |
+| Calcium long-chain alkyl (C18-C28) salicylate | B |
+| Calcium long-chain alkyl (C5-C10) phenate | B |
+| Calcium long-chain alkyl phenate sulphide (C8-C40) | B |
+| Calcium long-chain alkyl salicylate (C13+) | B |
+| Calcium nitrate solution (50% or less) | D |
+| Calcium nitrate/Magnesium nitrate/Potassium chloride solution | D |
+| Camelina oil | B |
+| Carbolic oil | B |
+| Carbon disulphide | B |
+| Carbon tetrachloride | B |
+| Cashew nut shell oil (untreated) | B |
+| Castor oil | B |
+| Cesium formate solution (\*) | B |
+| Cetyl/Eicosyl methacrylate mixture | B |
+| Chlorinated paraffins (C10-C13) | A |
+| Chlorinated paraffins (C14-C17) (with 50% chlorine or more, and less than 1% C13 or shorter chains) | A |
+| Chloroacetic acid (80% or less) | B |
+| Chlorobenzene | B |
+| Chloroform | B |
+| Chlorohydrins (crude) | B |
+| Chlorosulphonic acid | B |
+| Chlorotoluenes (mixed isomers) | B |
+| Choline chloride solutions | D |
+| Citric acid (70% or less) | D |
+| Clay slurry | OS |
+| Coal slurry | D |
+| Coal tar | A |
+| Coal tar naphtha solvent | B |
+| Coal tar pitch (molten) (\*) | A |
+| Cocoa butter | B |
+| Coconut oil | B |
+| Coconut oil fatty acid | B |
+| Coconut oil fatty acid methyl ester | B |
+| Copper salt of long chain (C17+) alkanoic acid | B |
+| Corn Oil | B |
+| Cotton seed oil | B |
+| Creosote (coal tar) | A |
+| Cresol/Phenol/Xylenol mixture | B |
+| Cresols (all isomers) | B |
+| Cresylic acid, dephenolized | B |
+| Cresylic acid, sodium salt solution | B |
+| Crotonaldehyde | A |
+| Cycloheptane | A |
+| Cyclohexane | B |
+| Cyclohexane oxidation products, sodium salts solution | D |
+| Cyclohexane-1,2-dicarboxylic acid, diisononyl ester | B |
+| Cyclohexanol | B |
+| Cyclohexanone | D |
+| Cyclohexanone, Cyclohexanol mixture | B |
+| Cyclohexyl acetate | B |
+| Cyclohexylamine | B |
+| Cyclopentane | B |
+| Cyclopentene | B |
+| Decahydronaphthalene | B |
+| Decanoic acid | A |
+| Decene | A |
+| Decyl acrylate | A |
+| Decyl alcohol (all isomers) | B |
+| Decyl/Dodecyl/Tetradecyl alcohol mixture | B |
+| Decyloxytetrahydrothiophene dioxide | A |
+| Di-(2-ethylhexyl) adipate | B |
+| Di-(2-ethylhexyl) phosphoric acid | B |
+| Diacetone alcohol | D |
+| Dialkyl (C7-C13) phthalates | A |
+| Dialkyl (C8-C9) diphenylamines | D |
+| Dialkyl (C9-C10) phthalates | B |
+| Dialkyl thiophosphates sodium salts solution | B |
+| Dibromomethane | B |
+| Dibutyl hydrogen phosphonate | B |
+| Dibutyl phthalate | A |
+| Dibutyl terephthalate | B |
+| Dibutylamine | B |
+| Dichlorobenzene (all isomers) | A |
+| Dichloroethyl ether | B |
+| Dichloromethane | B |
+| Dichloropropene/Dichloropropane mixtures | A |
+| Dicyclopentadiene, Resin Grade, 81-89% | B |
+| Diethanolamine | B |
+| Diethyl ether (\*) | D |
+| Diethyl phthalate | B |
+| Diethyl sulphate | B |
+| Diethylamine | B |
+| Diethylaminoethanol | B |
+| Diethylbenzene | B |
+| Diethylene glycol | D |
+| Diethylene glycol dibutyl ether | D |
+| Diethylene glycol diethyl ether | D |
+| Diethylene glycol phthalate | B |
+| Diethylenetriamine | B |
+| Diethylenetriaminepentaacetic acid, pentasodium salt solution | D |
+| Diglycidyl ether of bisphenol A | A |
+| Diglycidyl ether of bisphenol F | B |
+| Diheptyl phthalate | B |
+| Dihexyl phthalate | B |
+| Diisobutyl ketone | B |
+| Diisobutyl phthalate | A |
+| Diisobutylamine | B |
+| Diisobutylene | B |
+| Diisononyl adipate | B |
+| Diisooctyl phthalate | B |
+| Diisopropanolamine | D |
+| Diisopropylamine | B |
+| Diisopropylbenzene (all isomers) | A |
+| Diisopropylnaphthalene | B |
+| Dimethyl adipate | B |
+| Dimethyl disulphide | B |
+| Dimethyl glutarate | B |
+| Dimethyl hydrogen phosphite | B |
+| Dimethyl octanoic acid | B |
+| Dimethyl phthalate | B |
+| Dimethyl succinate | B |
+| Dimethylamine solution (45% or less) | B |
+| Dimethylamine solution (greater than 45% but not greater than 55%) | B |
+| Dimethylamine solution (greater than 55% but not greater than 65%) | B |
+| Dimethylethanolamine | B |
+| Dimethylformamide | B |
+| Dimethylpolysiloxane | B |
+| dine | B |
+| Di-n-hexyl adipate | A |
+| Dinitrotoluene (molten) | A |
+| Dinonyl phthalate | B |
+| Di-n-propylamine | B |
+| Dioctyl phthalate | B |
+| Dipentene | B |
+| Diphenyl | A |
+| Diphenyl ether | A |
+| Diphenyl ether/Diphenyl phenyl ether mixture | A |
+| Diphenyl/Diphenyl ether mixtures | A |
+| Diphenylamine (molten) | B |
+| Diphenylamine, reaction product with 2,2,4-Trimethylpentene | B |
+| Diphenylamines, alkylated | B |
+| Diphenylmethane diisocyanate | B |
+| Diphenylol propane-epichlorohydrin resins | A |
+| Dipropylene glycol | D |
+| Dithiocarbamate ester (C7-C35) | A |
+| Ditridecyl adipate | B |
+| Ditridecyl phthalate | B |
+| Diundecyl phthalate | B |
+| Dodecane (all isomers) | B |
+| Dodecene (all isomers) | A |
+| Dodecyl alcohol | B |
+| Dodecyl diphenyl ether disulphonate solution | A |
+| Dodecyl hydroxypropyl sulphide | A |
+| Dodecyl methacrylate | B |
+| Dodecyl phenol | A |
+| Dodecyl Xylene | B |
+| Dodecyl/Octadecyl methacrylate mixture | B |
+| Dodecyl/Pentadecyl methacrylate mixture | B |
+| Dodecylamine/Tetradecylamine mixture | B |
+| Dodecylbenzene | B |
+| Drilling brines (containing calcium bromide) | D |
+| Drilling brines (containing zinc chloride) | A |
+| Epichlorohydrin | B |
+| epsilon-Caprolactam (molten or aqueous solutions) | D |
+| Ethanolamine | B |
+| Ethoxylated long chain (C16+) alkyloxyalkylamine | B |
+| Ethoxylated tallow amine (&gt;95%) | A |
+| Ethyl acetate | D |
+| Ethyl acetoacetate | D |
+| Ethyl acrylate | B |
+| Ethyl alcohol | D |
+| Ethyl amyl ketone | B |
+| Ethyl butyrate | B |
+| Ethyl methacrylate | B |
+| Ethyl propionate | B |
+| Ethyl tert-butyl ether | B |
+| Ethyl toluene | B |
+| Ethyl-3-ethoxypropionate | B |
+| Ethylamine (\*) | B |
+| Ethylamine solutions (72% or less) | B |
+| Ethylbenzene | B |
+| Ethylcyclohexane | B |
+| Ethylene carbonate | D |
+| Ethylene chlorohydrin | B |
+| Ethylene cyanohydrin | B |
+| Ethylene dibromide | B |
+| Ethylene dichloride | B |
+| Ethylene glycol | D |
+| Ethylene glycol (&gt;75%)/sodium alkyl carboxylates/borax mixture | B |
+| Ethylene glycol (&gt;85%)/sodium alkyl carboxylates mixture | D |
+| Ethylene glycol acetate | B |
+| Ethylene glycol butyl ether acetate | B |
+| Ethylene glycol diacetate | B |
+| Ethylene glycol methyl ether acetate | B |
+| Ethylene glycol monoalkyl ethers | B |
+| Ethylene glycol phenyl ether | D |
+| Ethylene glycol phenyl ether/Diethylene glycol phenyl ether mixture | D |
+| Ethylene oxide/Propylene oxide mixture with an ethylene oxide content of not more than 30% by mass | B |
+| Ethylenediamine | B |
+| Ethylenediaminetetraacetic acid, tetrasodium salt solution | B |
+| Ethylene-vinyl acetate copolymer (emulsion) | B |
+| Ethylidene norbornene | B |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Fatty acid (saturated C13+)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fatty acid methyl esters (m)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fatty acids, (C12+)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fatty acids, (C16+)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fatty acids, (C8-C10)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fatty acids, essentially linear (C6-C18) 2-ethylhexyl ester</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ferric chloride solutions</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ferric nitrate/Nitric acid solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fish oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fish protein concentrate (containing 4% or less formic acid)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fish silage protein concentrate (containing 4% or less formic acid)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fluorosilicic acid solution (20-30%)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Formaldehyde solutions (45% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Formamide</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Formic acid (85% or less acid)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Formic acid (over 85%)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Formic acid mixture (containing up to 18% propionic acid and up to 25% sodium formate)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Furfural</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Furfuryl alcohol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>gamma-Butyrolactone</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glucitol/glycerol blend propoxylated (containing 10% or more amines)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glucitol/glycerol blend propoxylated (containing less than 10% amines)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glucose solution</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glutaraldehyde solutions (50% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glycerine</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glycerol ethoxylated</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glycerol monooleate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glycerol propoxylated</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glycerol, propoxylated and ethoxylated</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glycerol/sucrose blend propoxylated and ethoxylated</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glyceryl triacetate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glycidyl ester of C10 trialkylacetic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glycine, sodium salt solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glycolic acid solution (70% or less)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glyoxal solution (40% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glyoxylic acid solution (50% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glyphosate solution (not containing surfactant)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grape Seed Oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Groundnut oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heptane (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heptanol (all isomers) (d)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heptene (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heptyl acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hexamethylene diisocyanate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hexamethylene glycol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hexamethylenediamine (molten)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hexamethylenediamine adipate (50% in water)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hexamethylenediamine solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hexamethyleneimine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hexamethylenetetramine solutions</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hexane (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hexanoic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hexanol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hexene (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hexyl acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hexylene glycol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hydrocarbon wax</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hydrochloric acid (*)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hydrogen peroxide solutions (over 60% but not over 70% by mass)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hydrogen peroxide solutions (over 8% but not over 60% by mass)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hydrogenated starch hydrolysate</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Illipe oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ionic anhydride</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ionitrile</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Iso- and cyclo-alkanes (C10-C11)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Iso- and cyclo-alkanes (C12+)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isoamyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isobutyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isobutyl formate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isobutyl methacrylate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isophorone</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isophorone diisocyanate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isophoronediamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isoprene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isopropanolamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isopropyl acetate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isopropyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isopropyl ether</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isopropylamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isopropylamine (70% or less) solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isopropylcyclohexane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jatropha oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kaolin slurry</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lactic acid</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lactonitrile solution (80% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lard</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Latex, ammonia (1% or less)- inhibited</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Latex: Carboxylated styrene-Butadiene copolymer; Styrene-Butadiene rubber</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lauric acid</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lecithin</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ligninsulphonic acid, magnesium salt solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ligninsulphonic acid, sodium salt solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linseed oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Liquid chemical wastes</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>L-Lysine solution (60% or less)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Long-chain alkaryl polyether (C11-C20)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Long-chain alkaryl sulphonic acid (C16-C60)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Long-chain alkylphenate/Phenol sulphide mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Long-chain alkylphenol (C14-C18)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Long-chain alkylphenol (C18-C30)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>lysis gasoline (containing benzene)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Magnesium chloride solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Magnesium hydroxide slurry</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Magnesium long-chain alkaryl sulphonate (C11-C50)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Magnesium long-chain alkyl salicylate (C11+)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maleic anhydride</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maleic anhydride-sodium allylsulphonate copolymer solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maltitol solution</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mango kernel oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>m-Chlorotoluene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mercaptobenzothiazol, sodium salt solution</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mesityl oxide</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metam sodium solution</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methacrylic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methacrylic acid - alkoxypoly (alkylene oxide) methacrylate copolymer, sodium salt aqueous solution (45% or less)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methacrylic resin in ethylene dichloride</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methacrylonitrile</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl acetate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl acetoacetate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl acrylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl alcohol (*)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl amyl ketone</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl butyl ketone</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl butyrate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl diethanolamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl ethyl ketone</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl formate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl isobutyl ketone</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl methacrylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl naphthalene (molten)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl propyl ketone</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl salicylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methyl tert-butyl ether</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methylamine solutions (42% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methylamyl acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methylamyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methylbutenol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methylbutynol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methylcyclohexane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methylcyclopentadiene dimer</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Methylcyclopentadienyl manganese tricarbonyl</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Microsilica slurry</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Molasses</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Molybdenum polysulphide long chain alkyl dithiocarbamide complex</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Morpholine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Motor fuel anti-knock compound (containing lead alkyls)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Myrcene</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n oil, distilled</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N-(2-Methoxy-1-methyl ethyl)-2-ethyl-6-methyl chloroacetanilide</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N-(Hydroxyethyl)ethylenediaminetriacetic acid, trisodium salt solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N,N-Dimethylacetamide</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N,N-Dimethylacetamide solution (40% or less)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N,N-Dimethylcyclohexylamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N,N-Dimethyldodecylamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n-Alkanes (C10 - C20)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n-Alkanes (C9-C11)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N-Aminoethylpiperazine</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n-Amyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Naphthalene (molten)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Naphthalene crude (molten)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Naphthalenesulphonic acid-Formaldehyde copolymer, sodium salt solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n-Butyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n-Butyl ether</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n-Butyl propionate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n-Dodecyl mercaptan</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Neodecanoic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N-Ethylcyclohexylamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N-Ethylmethylallylamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n-Heptanoic acid</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nitrating acid (mixture of sulphuric and nitric acids)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nitric acid (70% and over)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nitric acid (less than 70%)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nitrilotriacetic acid, trisodium salt solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nitrobenzene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nitroethane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nitroethane (80%)/ Nitropropane(20%)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nitroethane, 1-Nitropropane (each 15% or more) mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nitropropane (60%)/Nitroethane (40%) mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N-Methyl-2-pyrrolidone</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N-Methylaniline</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N-Methylglucamine solution (70% or less)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n-Octyl acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n-Octyl mercaptan</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Non noxious liquid, (12) n.o.s. (trade name ...., contains ....) Cat. OS</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nonane (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nonanoic acid (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Non-edible industrial grade palm oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nonene (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nonyl alcohol (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nonyl methacrylate monomer</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nonylphenol</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nonylphenol poly(4+)ethoxylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Noxious liquid, (11) n.o.s. (trade name ...., contains ....) Cat. Z</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Noxious liquid, F, (10) n.o.s. (trade name ...., contains ....) ST3, Cat. Z</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Noxious liquid, F, (2) n.o.s. (trade name ...., contains ....) ST1, Cat. X</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Noxious liquid, F, (4) n.o.s. (trade name ...., contains ....) ST2, Cat. X</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Noxious liquid, F, (6) n.o.s. (trade name ...., contains ....) ST2, Cat. Y</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Noxious liquid, F, (8) n.o.s. (trade name ...., contains ....) ST3, Cat. Y</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Noxious liquid, NF, (1) n.o.s. (trade name ...., contains ....) ST1, Cat. X</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Noxious liquid, NF, (3) n.o.s. (trade name ...., contains ....) ST2, Cat. X</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Noxious liquid, NF, (5) n.o.s. (trade name ...., contains ....) ST2, Cat. Y</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Noxious liquid, NF, (7) n.o.s. (trade name ...., contains ....) ST3, Cat. Y</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Noxious liquid, NF, (9) n.o.s. (trade name ...., contains ....) ST3, Cat. Z</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n-Pentanoic acid (64%)/2-Methyl butyric acid (36%) mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n-Pentyl propionate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n-Propanolamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>o- or p-Nitrotoluenes</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>o-Chloronitrobenzene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>o-Chlorotoluene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Octamethylcyclotetrasiloxane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Octane (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Octanoic acid (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Octanol (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Octene (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Octyl aldehydes</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Octyl decyl adipate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Offshore contaminated bulk liquid P (o)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Offshore contaminated bulk liquid S (o)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olefin Mixture (C7-C9) C8 rich, stabilised</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olefin mixtures (C5-C15)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olefin mixtures (C5-C7)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olefin-Alkyl ester copolymer (molecular weight 2000+)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olefins (C13+, all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Oleic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Oleum</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Oleylamine</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olive oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>o-Nitrophenol (molten)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>opyl acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>opyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>opylamine</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Orange juice (concentrated)</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Orange juice (not concentrated)</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>o-Toluidine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Oxygenated aliphatic hydrocarbon mixture</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palm acid oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palm fatty acid distillate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palm kernel acid oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palm kernel fatty acid distillate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palm kernel oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palm kernel olein</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palm kernel stearin</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palm mid-fraction</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palm oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palm oil fatty acid methyl ester</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palm olein</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Palm stearin</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraffin wax, highly-refined</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraffin wax, semi-refined</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraldehyde</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraldehyde-ammonia reaction product</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>p-Chlorotoluene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>p-Cymene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pentachloroethane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pentaethylenehexamine</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pentane (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pentanoic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pentene (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Perchloroethylene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Phenol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Phosphate esters, alkyl (C12-C14) amine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Phosphoric acid</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Phosphorus, yellow or white (*)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Phthalic anhydride (molten)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pine oil</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piperazine, 68% solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poly(2+)cyclic aromatics</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poly(20)oxyethylene sorbitan monooleate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poly(2-8)alkylene glycol monoalkyl (C1-C6) ether acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poly(2-8)alkylene glycol monoalkyl(C1-C6) ether</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poly(4+)isobutylene (MW&gt;224)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poly(5+)propylene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poly(ethylene glycol) methylbutenyl ether (MW&gt;1000)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poly(iminoethylene)-graft-N-poly(ethyleneoxy) solution (90% or less)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyacrylic acid solution (40% or less)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyalkyl (C10-C18) methacrylate/ethylene-propylene copolymer mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyalkyl (C10-C20) methacrylate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyalkyl (C18-C22) acrylate in xylene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyalkylalkenaminesuccinimide, molybdenum oxysulphide</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyaluminium chloride solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polybutene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polybutenyl succinimide</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyether (molecular weight 1350+)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyethylene glycol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyethylene glycol dimethyl ether</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyethylene polyamines</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyethylene polyamines (more than 50% C5 -C20 paraffin oil)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyferric sulphate solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyglycerin, sodium salt solution (containing less than 3% sodium hydroxide)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyisobutenamine in aliphatic (C10-C14) solvent</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyisobutenyl anhydride adduct</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyisobutylene (MW£224)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polymethylene polyphenyl isocyanate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyolefin (molecular weight 300+)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyolefin amide alkeneamine (C17+)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyolefin amide alkeneamine borate (C28-C250)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyolefin amide alkeneamine polyol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyolefin aminoester salts (molecular weight 2000+)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyolefin anhydride</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyolefin ester (C28-C250)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyolefin phenolic amine (C28-C250)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyolefin phosphorosulphide, barium derivative (C28-C250)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyolefinamine (C28-C250)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyolefinamine in alkyl (C2-C4) benzenes</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polyolefinamine in aromatic solvent</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polypropylene glycol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Polysiloxane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Potassium chloride solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Potassium chloride solution (less than 26%) Propylene glycol</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Potassium formate solutions (*)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Potassium hydroxide solution (*)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Potassium oleate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Potassium thiosulphate (50% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Propionaldehyde</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Propionic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rosin</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Safflower oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>sec-Amyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>sec-Butyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>seed oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>seed oil (low erucic acid containing less than 4% free y acids)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>seed oil fatty acid methyl esters</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>S-Ethyl dipropylthiocarbamate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Shea butter</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium acetate solutions</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium alkyl (C14-C17) sulphonates (60-65% solution)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium aluminosilicate slurry</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium benzoate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium bicarbonate solution (less than 10%)</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium borohydride (15% or less)/Sodium hydroxide solution (*)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium bromide solution (less than 50%) (*)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium carbonate solution (*)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium chlorate solution (50% or less) (*)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium dichromate solution (70% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium hydrogen sulphide (6% or less)/Sodium carbonate (3% or less) solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium hydrogen sulphite solution (45% or less)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium hydrosulphide solution (45% or less) (*)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium hydrosulphide/Ammonium sulphide solution (*)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium hydroxide solution (*)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium hypochlorite solution (15% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium methylate 21-30% in methyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium nitrite solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium petroleum sulphonate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium poly(4+)acrylate solutions</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium silicate solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium sulphate solutions</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium sulphide solution (15% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium sulphite solution (25% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sodium thiocyanate solution (56% or less)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorbitol solution</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Soyabean oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Soybean Oil Fatty Acid Methyl Ester</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Styrene monomer</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulphohydrocarbon (C3-C88)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulpholane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulphonated polyacrylate solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulphur (molten) (*)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulphuric acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulphuric acid, spent</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulphurized fat (C14-C20)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulphurized polyolefinamide alkene (C28-C250) amine</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sunflower seed oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tall oil fatty acid (resin acids less than 20%)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tall oil pitch</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tall oil soap, crude</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tall oil, crude</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tall oil, distilled</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tallow</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tallow fatty acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>tert-Amyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>tert-Amyl ethyl ether</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>tert-Amyl methyl ether</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>tert-Butyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>tert-Dodecanethiol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tetrachloroethane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tetraethyl silicate monomer/oligomer (20% in ethanol) Triethylene glycol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tetraethylene glycol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tetraethylene pentamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tetrahydrofuran</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tetrahydronaphthalene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tetramethylbenzene (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Titanium dioxide slurry</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Toluene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Toluene diisocyanate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Toluenediamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tributyl phosphate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trichloroethylene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tricresyl phosphate (containing 1% or more ortho-isomer)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tricresyl phosphate (containing less than 1% ortho-isomer)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tridecane</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tridecanoic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tridecyl acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triethanolamine</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triethyl phosphate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triethyl phosphite</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triethylamine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triethylbenzene</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triethylenetetramine</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triisopropanolamine</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triisopropylated phenyl phosphates</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trimethylacetic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trimethylamine solution (30% or less)</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trimethylbenzene (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trimethylol propane propoxylated</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tripropylene glycol</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tung oil</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Turpentine</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Undecanoic acid</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Undecyl alcohol</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Urea solution</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Urea/Ammonium nitrate solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Urea/Ammonium phosphate solution</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Used cooking oil (m)</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Used cooking oil (Triglycerides, C16-C18 and C18 unsaturated) (m) (n)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valeraldehyde (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vegetable acid oils (m)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vegetable fatty acid distillates (m)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vegetable oil mixtures, containing less than 15% free fatty acid (m)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vegetable protein solution (hydrolysed)</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vinyl acetate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vinyl ethyl ether</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vinyl neodecanoate</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vinylidene chloride</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vinyltoluene</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Water</p></td>      <td rowspan="1" colspan="1"><p>OS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>White spirit, low (15-20%) aromatic</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Wood lignin with sodium acetate/oxalate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Xylenes</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Xylenes/ethylbenzene (10% or more) mixture</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Xylenol</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ylbenzene (all isomers)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ylene carbonate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ylene glycol methyl ether acetate</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ylene glycol monoalkyl ether</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ylene glycol phenyl ether</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ylene oxide</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ylene tetramer</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ylene trimer</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zinc alkaryl dithiophosphate (C7-C16)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zinc alkenyl carboxamide</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zinc alkyl dithiophosphate (C3-C14)</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>    </tbody>   </table>
+| Fatty acid (saturated C13+) | B |
+| --- | --- |
+| Fatty acid methyl esters (m) | B |
+| Fatty acids, (C12+) | B |
+| Fatty acids, (C16+) | B |
+| Fatty acids, (C8-C10) | B |
+| Fatty acids, essentially linear (C6-C18) 2-ethylhexyl ester | B |
+| Ferric chloride solutions | B |
+| Ferric nitrate/Nitric acid solution | B |
+| Fish oil | B |
+| Fish protein concentrate (containing 4% or less formic acid) | D |
+| Fish silage protein concentrate (containing 4% or less formic acid) | B |
+| Fluorosilicic acid solution (20-30%) | B |
+| Formaldehyde solutions (45% or less) | B |
+| Formamide | B |
+| Formic acid (85% or less acid) | B |
+| Formic acid (over 85%) | B |
+| Formic acid mixture (containing up to 18% propionic acid and up to 25% sodium formate) | D |
+| Furfural | B |
+| Furfuryl alcohol | B |
+| gamma-Butyrolactone | B |
+| Glucitol/glycerol blend propoxylated (containing 10% or more amines) | B |
+| Glucitol/glycerol blend propoxylated (containing less than 10% amines) | D |
+| Glucose solution | OS |
+| Glutaraldehyde solutions (50% or less) | B |
+| Glycerine | D |
+| Glycerol ethoxylated | OS |
+| Glycerol monooleate | B |
+| Glycerol propoxylated | D |
+| Glycerol, propoxylated and ethoxylated | D |
+| Glycerol/sucrose blend propoxylated and ethoxylated | D |
+| Glyceryl triacetate | D |
+| Glycidyl ester of C10 trialkylacetic acid | B |
+| Glycine, sodium salt solution | D |
+| Glycolic acid solution (70% or less) | D |
+| Glyoxal solution (40% or less) | B |
+| Glyoxylic acid solution (50% or less) | B |
+| Glyphosate solution (not containing surfactant) | B |
+| Grape Seed Oil | B |
+| Groundnut oil | B |
+| Heptane (all isomers) | A |
+| Heptanol (all isomers) (d) | B |
+| Heptene (all isomers) | B |
+| Heptyl acetate | B |
+| Hexamethylene diisocyanate | B |
+| Hexamethylene glycol | D |
+| Hexamethylenediamine (molten) | B |
+| Hexamethylenediamine adipate (50% in water) | D |
+| Hexamethylenediamine solution | B |
+| Hexamethyleneimine | B |
+| Hexamethylenetetramine solutions | D |
+| Hexane (all isomers) | B |
+| Hexanoic acid | B |
+| Hexanol | B |
+| Hexene (all isomers) | B |
+| Hexyl acetate | B |
+| Hexylene glycol | D |
+| Hydrocarbon wax | A |
+| Hydrochloric acid (\*) | D |
+| Hydrogen peroxide solutions (over 60% but not over 70% by mass) | B |
+| Hydrogen peroxide solutions (over 8% but not over 60% by mass) | B |
+| Hydrogenated starch hydrolysate | OS |
+| Illipe oil | B |
+| ionic anhydride | B |
+| ionitrile | B |
+| Iso- and cyclo-alkanes (C10-C11) | B |
+| Iso- and cyclo-alkanes (C12+) | B |
+| Isoamyl alcohol | D |
+| Isobutyl alcohol | D |
+| Isobutyl formate | D |
+| Isobutyl methacrylate | D |
+| Isophorone | B |
+| Isophorone diisocyanate | B |
+| Isophoronediamine | B |
+| Isoprene | B |
+| Isopropanolamine | B |
+| Isopropyl acetate | D |
+| Isopropyl alcohol | D |
+| Isopropyl ether | B |
+| Isopropylamine | B |
+| Isopropylamine (70% or less) solution | B |
+| Isopropylcyclohexane | B |
+| Jatropha oil | B |
+| Kaolin slurry | OS |
+| Lactic acid | D |
+| Lactonitrile solution (80% or less) | B |
+| Lard | B |
+| Latex, ammonia (1% or less)- inhibited | B |
+| Latex: Carboxylated styrene-Butadiene copolymer; Styrene-Butadiene rubber | D |
+| Lauric acid | A |
+| Lecithin | OS |
+| Ligninsulphonic acid, magnesium salt solution | D |
+| Ligninsulphonic acid, sodium salt solution | D |
+| Linseed oil | B |
+| Liquid chemical wastes | A |
+| L-Lysine solution (60% or less) | D |
+| Long-chain alkaryl polyether (C11-C20) | B |
+| Long-chain alkaryl sulphonic acid (C16-C60) | B |
+| Long-chain alkylphenate/Phenol sulphide mixture | B |
+| Long-chain alkylphenol (C14-C18) | B |
+| Long-chain alkylphenol (C18-C30) | B |
+| lysis gasoline (containing benzene) | B |
+| Magnesium chloride solution | D |
+| Magnesium hydroxide slurry | D |
+| Magnesium long-chain alkaryl sulphonate (C11-C50) | B |
+| Magnesium long-chain alkyl salicylate (C11+) | B |
+| Maleic anhydride | B |
+| Maleic anhydride-sodium allylsulphonate copolymer solution | D |
+| Maltitol solution | OS |
+| Mango kernel oil | B |
+| m-Chlorotoluene | B |
+| Mercaptobenzothiazol, sodium salt solution | A |
+| Mesityl oxide | D |
+| Metam sodium solution | A |
+| Methacrylic acid | B |
+| Methacrylic acid - alkoxypoly (alkylene oxide) methacrylate copolymer, sodium salt aqueous solution (45% or less) | D |
+| Methacrylic resin in ethylene dichloride | B |
+| Methacrylonitrile | B |
+| Methyl acetate | D |
+| Methyl acetoacetate | D |
+| Methyl acrylate | B |
+| Methyl alcohol (\*) | B |
+| Methyl amyl ketone | D |
+| Methyl butyl ketone | B |
+| Methyl butyrate | B |
+| Methyl diethanolamine | B |
+| Methyl ethyl ketone | D |
+| Methyl formate | D |
+| Methyl isobutyl ketone | D |
+| Methyl methacrylate | B |
+| Methyl naphthalene (molten) | A |
+| Methyl propyl ketone | D |
+| Methyl salicylate | B |
+| Methyl tert-butyl ether | D |
+| Methylamine solutions (42% or less) | B |
+| Methylamyl acetate | B |
+| Methylamyl alcohol | D |
+| Methylbutenol | B |
+| Methylbutynol | D |
+| Methylcyclohexane | B |
+| Methylcyclopentadiene dimer | B |
+| Methylcyclopentadienyl manganese tricarbonyl | A |
+| Microsilica slurry | OS |
+| Molasses | OS |
+| Molybdenum polysulphide long chain alkyl dithiocarbamide complex | B |
+| Morpholine | B |
+| Motor fuel anti-knock compound (containing lead alkyls) | A |
+| Myrcene | A |
+| n oil, distilled | B |
+| N-(2-Methoxy-1-methyl ethyl)-2-ethyl-6-methyl chloroacetanilide | A |
+| N-(Hydroxyethyl)ethylenediaminetriacetic acid, trisodium salt solution | B |
+| N,N-Dimethylacetamide | D |
+| N,N-Dimethylacetamide solution (40% or less) | D |
+| N,N-Dimethylcyclohexylamine | B |
+| N,N-Dimethyldodecylamine | B |
+| n-Alkanes (C10 - C20) | B |
+| n-Alkanes (C9-C11) | B |
+| N-Aminoethylpiperazine | D |
+| n-Amyl alcohol | D |
+| Naphthalene (molten) | A |
+| Naphthalene crude (molten) | B |
+| Naphthalenesulphonic acid-Formaldehyde copolymer, sodium salt solution | D |
+| n-Butyl alcohol | D |
+| n-Butyl ether | B |
+| n-Butyl propionate | B |
+| n-Dodecyl mercaptan | A |
+| Neodecanoic acid | B |
+| N-Ethylcyclohexylamine | B |
+| N-Ethylmethylallylamine | B |
+| n-Heptanoic acid | D |
+| Nitrating acid (mixture of sulphuric and nitric acids) | B |
+| Nitric acid (70% and over) | B |
+| Nitric acid (less than 70%) | B |
+| Nitrilotriacetic acid, trisodium salt solution | B |
+| Nitrobenzene | B |
+| Nitroethane | B |
+| Nitroethane (80%)/ Nitropropane(20%) | B |
+| Nitroethane, 1-Nitropropane (each 15% or more) mixture | B |
+| Nitropropane (60%)/Nitroethane (40%) mixture | B |
+| N-Methyl-2-pyrrolidone | B |
+| N-Methylaniline | B |
+| N-Methylglucamine solution (70% or less) | D |
+| n-Octyl acetate | B |
+| n-Octyl mercaptan | A |
+| Non noxious liquid, (12) n.o.s. (trade name ...., contains ....) Cat. OS | OS |
+| Nonane (all isomers) | A |
+| Nonanoic acid (all isomers) | B |
+| Non-edible industrial grade palm oil | B |
+| Nonene (all isomers) | B |
+| Nonyl alcohol (all isomers) | B |
+| Nonyl methacrylate monomer | B |
+| Nonylphenol | A |
+| Nonylphenol poly(4+)ethoxylate | B |
+| Noxious liquid, (11) n.o.s. (trade name ...., contains ....) Cat. Z | D |
+| Noxious liquid, F, (10) n.o.s. (trade name ...., contains ....) ST3, Cat. Z | D |
+| Noxious liquid, F, (2) n.o.s. (trade name ...., contains ....) ST1, Cat. X | A |
+| Noxious liquid, F, (4) n.o.s. (trade name ...., contains ....) ST2, Cat. X | A |
+| Noxious liquid, F, (6) n.o.s. (trade name ...., contains ....) ST2, Cat. Y | B |
+| Noxious liquid, F, (8) n.o.s. (trade name ...., contains ....) ST3, Cat. Y | B |
+| Noxious liquid, NF, (1) n.o.s. (trade name ...., contains ....) ST1, Cat. X | A |
+| Noxious liquid, NF, (3) n.o.s. (trade name ...., contains ....) ST2, Cat. X | A |
+| Noxious liquid, NF, (5) n.o.s. (trade name ...., contains ....) ST2, Cat. Y | B |
+| Noxious liquid, NF, (7) n.o.s. (trade name ...., contains ....) ST3, Cat. Y | B |
+| Noxious liquid, NF, (9) n.o.s. (trade name ...., contains ....) ST3, Cat. Z | D |
+| n-Pentanoic acid (64%)/2-Methyl butyric acid (36%) mixture | B |
+| n-Pentyl propionate | B |
+| n-Propanolamine | B |
+| o- or p-Nitrotoluenes | B |
+| o-Chloronitrobenzene | B |
+| o-Chlorotoluene | B |
+| Octamethylcyclotetrasiloxane | B |
+| Octane (all isomers) | A |
+| Octanoic acid (all isomers) | B |
+| Octanol (all isomers) | B |
+| Octene (all isomers) | B |
+| Octyl aldehydes | B |
+| Octyl decyl adipate | B |
+| Offshore contaminated bulk liquid P (o) | A |
+| Offshore contaminated bulk liquid S (o) | A |
+| Olefin Mixture (C7-C9) C8 rich, stabilised | A |
+| Olefin mixtures (C5-C15) | A |
+| Olefin mixtures (C5-C7) | B |
+| Olefin-Alkyl ester copolymer (molecular weight 2000+) | B |
+| Olefins (C13+, all isomers) | B |
+| Oleic acid | B |
+| Oleum | B |
+| Oleylamine | A |
+| Olive oil | B |
+| o-Nitrophenol (molten) | B |
+| opyl acetate | B |
+| opyl alcohol | B |
+| opylamine | D |
+| Orange juice (concentrated) | OS |
+| Orange juice (not concentrated) | OS |
+| o-Toluidine | B |
+| Oxygenated aliphatic hydrocarbon mixture | D |
+| Palm acid oil | B |
+| Palm fatty acid distillate | B |
+| Palm kernel acid oil | B |
+| Palm kernel fatty acid distillate | B |
+| Palm kernel oil | B |
+| Palm kernel olein | B |
+| Palm kernel stearin | B |
+| Palm mid-fraction | B |
+| Palm oil | B |
+| Palm oil fatty acid methyl ester | B |
+| Palm olein | B |
+| Palm stearin | B |
+| Paraffin wax, highly-refined | B |
+| Paraffin wax, semi-refined | A |
+| Paraldehyde | D |
+| Paraldehyde-ammonia reaction product | B |
+| p-Chlorotoluene | B |
+| p-Cymene | B |
+| Pentachloroethane | B |
+| Pentaethylenehexamine | A |
+| Pentane (all isomers) | B |
+| Pentanoic acid | B |
+| Pentene (all isomers) | B |
+| Perchloroethylene | B |
+| Phenol | B |
+| Phosphate esters, alkyl (C12-C14) amine | B |
+| Phosphoric acid | D |
+| Phosphorus, yellow or white (\*) | A |
+| Phthalic anhydride (molten) | B |
+| Pine oil | A |
+| Piperazine, 68% solution | B |
+| Poly(2+)cyclic aromatics | A |
+| Poly(20)oxyethylene sorbitan monooleate | B |
+| Poly(2-8)alkylene glycol monoalkyl (C1-C6) ether acetate | B |
+| Poly(2-8)alkylene glycol monoalkyl(C1-C6) ether | D |
+| Poly(4+)isobutylene (MW&gt;224) | A |
+| Poly(5+)propylene | B |
+| Poly(ethylene glycol) methylbutenyl ether (MW&gt;1000) | D |
+| Poly(iminoethylene)-graft-N-poly(ethyleneoxy) solution (90% or less) | D |
+| Polyacrylic acid solution (40% or less) | D |
+| Polyalkyl (C10-C18) methacrylate/ethylene-propylene copolymer mixture | B |
+| Polyalkyl (C10-C20) methacrylate | B |
+| Polyalkyl (C18-C22) acrylate in xylene | B |
+| Polyalkylalkenaminesuccinimide, molybdenum oxysulphide | B |
+| Polyaluminium chloride solution | D |
+| Polybutene | B |
+| Polybutenyl succinimide | B |
+| Polyether (molecular weight 1350+) | B |
+| Polyethylene glycol | D |
+| Polyethylene glycol dimethyl ether | D |
+| Polyethylene polyamines | B |
+| Polyethylene polyamines (more than 50% C5 -C20 paraffin oil) | B |
+| Polyferric sulphate solution | B |
+| Polyglycerin, sodium salt solution (containing less than 3% sodium hydroxide) | D |
+| Polyisobutenamine in aliphatic (C10-C14) solvent | B |
+| Polyisobutenyl anhydride adduct | D |
+| Polyisobutylene (MW£224) | B |
+| Polymethylene polyphenyl isocyanate | B |
+| Polyolefin (molecular weight 300+) | B |
+| Polyolefin amide alkeneamine (C17+) | B |
+| Polyolefin amide alkeneamine borate (C28-C250) | B |
+| Polyolefin amide alkeneamine polyol | B |
+| Polyolefin aminoester salts (molecular weight 2000+) | B |
+| Polyolefin anhydride | B |
+| Polyolefin ester (C28-C250) | B |
+| Polyolefin phenolic amine (C28-C250) | B |
+| Polyolefin phosphorosulphide, barium derivative (C28-C250) | B |
+| Polyolefinamine (C28-C250) | B |
+| Polyolefinamine in alkyl (C2-C4) benzenes | B |
+| Polyolefinamine in aromatic solvent | B |
+| Polypropylene glycol | D |
+| Polysiloxane | B |
+| Potassium chloride solution | D |
+| Potassium chloride solution (less than 26%) Propylene glycol | OS |
+| Potassium formate solutions (\*) | D |
+| Potassium hydroxide solution (\*) | B |
+| Potassium oleate | B |
+| Potassium thiosulphate (50% or less) | B |
+| Propionaldehyde | B |
+| Propionic acid | B |
+| Rosin | B |
+| Safflower oil | B |
+| sec-Amyl alcohol | D |
+| sec-Butyl alcohol | D |
+| seed oil | B |
+| seed oil (low erucic acid containing less than 4% free y acids) | B |
+| seed oil fatty acid methyl esters | B |
+| S-Ethyl dipropylthiocarbamate | B |
+| Shea butter | B |
+| Sodium acetate solutions | D |
+| Sodium alkyl (C14-C17) sulphonates (60-65% solution) | B |
+| Sodium aluminosilicate slurry | D |
+| Sodium benzoate | D |
+| Sodium bicarbonate solution (less than 10%) | OS |
+| Sodium borohydride (15% or less)/Sodium hydroxide solution (\*) | B |
+| Sodium bromide solution (less than 50%) (\*) | B |
+| Sodium carbonate solution (\*) | D |
+| Sodium chlorate solution (50% or less) (\*) | D |
+| Sodium dichromate solution (70% or less) | B |
+| Sodium hydrogen sulphide (6% or less)/Sodium carbonate (3% or less) solution | D |
+| Sodium hydrogen sulphite solution (45% or less) | D |
+| Sodium hydrosulphide solution (45% or less) (\*) | D |
+| Sodium hydrosulphide/Ammonium sulphide solution (\*) | B |
+| Sodium hydroxide solution (\*) | B |
+| Sodium hypochlorite solution (15% or less) | B |
+| Sodium methylate 21-30% in methyl alcohol | B |
+| Sodium nitrite solution | B |
+| Sodium petroleum sulphonate | B |
+| Sodium poly(4+)acrylate solutions | D |
+| Sodium silicate solution | B |
+| Sodium sulphate solutions | D |
+| Sodium sulphide solution (15% or less) | B |
+| Sodium sulphite solution (25% or less) | B |
+| Sodium thiocyanate solution (56% or less) | B |
+| Sorbitol solution | OS |
+| Soyabean oil | B |
+| Soybean Oil Fatty Acid Methyl Ester | B |
+| Styrene monomer | B |
+| Sulphohydrocarbon (C3-C88) | B |
+| Sulpholane | B |
+| Sulphonated polyacrylate solution | D |
+| Sulphur (molten) (\*) | D |
+| Sulphuric acid | B |
+| Sulphuric acid, spent | B |
+| Sulphurized fat (C14-C20) | D |
+| Sulphurized polyolefinamide alkene (C28-C250) amine | D |
+| Sunflower seed oil | B |
+| Tall oil fatty acid (resin acids less than 20%) | B |
+| Tall oil pitch | B |
+| Tall oil soap, crude | B |
+| Tall oil, crude | B |
+| Tall oil, distilled | B |
+| Tallow | B |
+| Tallow fatty acid | B |
+| tert-Amyl alcohol | D |
+| tert-Amyl ethyl ether | D |
+| tert-Amyl methyl ether | A |
+| tert-Butyl alcohol | D |
+| tert-Dodecanethiol | B |
+| Tetrachloroethane | B |
+| Tetraethyl silicate monomer/oligomer (20% in ethanol) Triethylene glycol | D |
+| Tetraethylene glycol | D |
+| Tetraethylene pentamine | B |
+| Tetrahydrofuran | D |
+| Tetrahydronaphthalene | B |
+| Tetramethylbenzene (all isomers) | A |
+| Titanium dioxide slurry | D |
+| Toluene | B |
+| Toluene diisocyanate | B |
+| Toluenediamine | B |
+| Tributyl phosphate | B |
+| Trichloroethylene | B |
+| Tricresyl phosphate (containing 1% or more ortho-isomer) | B |
+| Tricresyl phosphate (containing less than 1% ortho-isomer) | B |
+| Tridecane | B |
+| Tridecanoic acid | B |
+| Tridecyl acetate | B |
+| Triethanolamine | D |
+| Triethyl phosphate | D |
+| Triethyl phosphite | D |
+| Triethylamine | B |
+| Triethylbenzene | A |
+| Triethylenetetramine | B |
+| Triisopropanolamine | D |
+| Triisopropylated phenyl phosphates | A |
+| Trimethylacetic acid | B |
+| Trimethylamine solution (30% or less) | D |
+| Trimethylbenzene (all isomers) | A |
+| Trimethylol propane propoxylated | D |
+| Tripropylene glycol | D |
+| Tung oil | B |
+| Turpentine | A |
+| Undecanoic acid | B |
+| Undecyl alcohol | A |
+| Urea solution | D |
+| Urea/Ammonium nitrate solution | B |
+| Urea/Ammonium phosphate solution | B |
+| Used cooking oil (m) | A |
+| Used cooking oil (Triglycerides, C16-C18 and C18 unsaturated) (m) (n) | B |
+| Valeraldehyde (all isomers) | B |
+| Vegetable acid oils (m) | B |
+| Vegetable fatty acid distillates (m) | B |
+| Vegetable oil mixtures, containing less than 15% free fatty acid (m) | B |
+| Vegetable protein solution (hydrolysed) | OS |
+| Vinyl acetate | B |
+| Vinyl ethyl ether | D |
+| Vinyl neodecanoate | B |
+| Vinylidene chloride | B |
+| Vinyltoluene | B |
+| Water | OS |
+| White spirit, low (15-20%) aromatic | B |
+| Wood lignin with sodium acetate/oxalate | D |
+| Xylenes | B |
+| Xylenes/ethylbenzene (10% or more) mixture | B |
+| Xylenol | B |
+| ylbenzene (all isomers) | B |
+| ylene carbonate | D |
+| ylene glycol methyl ether acetate | D |
+| ylene glycol monoalkyl ether | D |
+| ylene glycol phenyl ether | D |
+| ylene oxide | B |
+| ylene tetramer | A |
+| ylene trimer | B |
+| Zinc alkaryl dithiophosphate (C7-C16) | B |
+| Zinc alkenyl carboxamide | B |
+| Zinc alkyl dithiophosphate (C3-C14) | B |

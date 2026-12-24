@@ -43,7 +43,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT 3 51 13 BA 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Denominação: Banco de Olhos da Bahia - Hospital Geral Roberto Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 13.937.131/0053-73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 0003859</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Estrada do Saboeiro, s/n, Bairro: Narandiba, Salvador/BA. CEP: 41.180-900</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT 3 51 13 BA 05
+
+II - Denominação: Banco de Olhos da Bahia - Hospital Geral Roberto Santos
+
+III - CNPJ: 13.937.131/0053-73
+
+IV - CNES: 0003859
+
+V - Endereço: Estrada do Saboeiro, s/n, Bairro: Narandiba, Salvador/BA. CEP: 41.180-900
 
 **Art. 2°** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos.
 

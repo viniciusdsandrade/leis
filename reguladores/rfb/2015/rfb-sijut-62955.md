@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62955/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62955/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62955"
-sha256_texto: "f9d9aeb0e6b50bd3c6a0c8a11393a7e1731dc4f5ecaab7cdd837c74aa68f10ef"
+sha256_texto: "0e407917a6691614d123b9335d99217f274eef8155aed8d1180dd983be88c368"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF05 nº 133, de 2 de abril de 2015
@@ -39,4 +39,10 @@ ANEXO ÚNICO
 
 Relação de PER/DCOMP a serem transferidos, temporariamente, da DRF/Lauro de Freitas/BA para a DRF/Aracaju/SE:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Diferenciados:</p>  		</td>  		<td>  			<p>Não  			diferenciados:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>343390974320031313031034</p>  		</td>  		<td>  			<p>040576705022100811110556</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>243487539111071312023040</p>  		</td>  		<td>  			<p>115750502725111313020034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>334366218217071313049097</p>  		</td>  		<td>  			<p>--------</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>118850593120121313033019</p>  		</td>  		<td>  			<p>--------</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>120482608119121117031008</p>  		</td>  		<td>  			<p>--------</p>  		</td>  	</tr>  </table>
+| Diferenciados: | Não diferenciados: |
+| --- | --- |
+| 343390974320031313031034 | 040576705022100811110556 |
+| 243487539111071312023040 | 115750502725111313020034 |
+| 334366218217071313049097 | -------- |
+| 118850593120121313033019 | -------- |
+| 120482608119121117031008 | -------- |

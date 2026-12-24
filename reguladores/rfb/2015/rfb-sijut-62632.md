@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62632/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62632/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62632"
-sha256_texto: "637706f91dde122097366def1b8c497d825aa2c81a71ff692e02a9959fa6bed7"
+sha256_texto: "9be460a9993ab38a97014de95f0abd2d3201b1596c7e50a48bd0fab5b48c1991"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 31, de 26 de março de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso das atribu
 
 **Art. 1º** INCLUIR no registro de Ajudante de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<colgroup>  		<col>  		<col>  	</colgroup>  	<colgroup>  		<col>  	</colgroup>  	<tr>  		<td>  			<p>CPF  			Nº REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>Nº  			do processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>033.603.240-48</p>  		</td>  		<td>  			<p>LUCAS  			DECÓ</p>  		</td>  		<td>  			<p>11020-720794/2015-02</p>  		</td>  	</tr>  </table>
+| CPF Nº REGISTRO | NOME | Nº do processo |
+| --- | --- | --- |
+| 033.603.240-48 | LUCAS DECÓ | 11020-720794/2015-02 |
 
 **Art. 2º** Este Ato Declaratório Executivo entrará em vigor na data da sua publicação no Diário Oficial da União.
 

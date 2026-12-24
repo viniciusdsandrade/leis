@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70615/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70615/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70615"
-sha256_texto: "c97504354609ebb82e2ce00c8d8b94ca01d73dc97e2c31dda1d8886558cf816d"
+sha256_texto: "32f40b52dcce62f8f755ebbf3558b5a03d0295ad42d432d98c9bc32a1efcd44e"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/PEL nº 135, de 21 de dezembro de 2015
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PELOTAS – RS, tendo em vista a comp
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, relativamente a qualquer dos tributos e contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000 -, as pessoas jurídicas abaixo relacionadas, com efeitos a partir de 01 de janeiro de 2016, conforme despachos decisórios exarados nos respectivos processos administrativos, a seguir indicados.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>94.865.946/0001-64</p>  			</td>  			<td>  				<p>A.  				MELLO &amp; CIA. LTDA - ME</p>  			</td>  			<td>  				<p>11040.720221/2015-32</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>88.388.152/0001-54</p>  			</td>  			<td>  				<p>METALURGICA  				HP LTDA - ME</p>  			</td>  			<td>  				<p>11040.721140/2015-50</p>  			</td>  		</tr>  	</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 94.865.946/0001-64 | A. MELLO &amp; CIA. LTDA - ME | 11040.720221/2015-32 |
+| 88.388.152/0001-54 | METALURGICA HP LTDA - ME | 11040.721140/2015-50 |
 
 Art 2º Esta Portaria entra em vigor na data de sua publicação.
 

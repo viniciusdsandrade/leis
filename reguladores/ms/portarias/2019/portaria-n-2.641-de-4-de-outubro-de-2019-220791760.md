@@ -29,4 +29,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>Nº PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>Nº PORTARIA DE HABILITAÇÃO</p></td><td><p>TIPO DE RECURSO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>VALOR DA PROPOSTA</p></td><td><p>MOTIVO DA DESABILITAÇÃO</p></td></tr><tr><td><p>PI</p></td><td><p>220360</p></td><td><p>ELISEU MARTINS</p></td><td><p>36000260960201900</p></td><td><p>12460001</p></td><td><p>1.608 de 26/06/2019</p></td><td><p>EMENDA</p></td><td><p>1030120152E890022</p></td><td><p>152.492,00</p></td><td><p>Solicitação de Desabilitação a pedido do Gestor</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | Nº PROPOSTA | CÓD. EMENDA | Nº PORTARIA DE HABILITAÇÃO | TIPO DE RECURSO | FUNCIONAL PROGRAMÁTICA | VALOR DA PROPOSTA | MOTIVO DA DESABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | 220360 | ELISEU MARTINS | 36000260960201900 | 12460001 | 1.608 de 26/06/2019 | EMENDA | 1030120152E890022 | 152.492,00 | Solicitação de Desabilitação a pedido do Gestor |

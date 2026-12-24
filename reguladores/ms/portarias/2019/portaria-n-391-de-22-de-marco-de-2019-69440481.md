@@ -29,11 +29,17 @@ Considerando a avaliação técnica da Coordenação Geral de Atenção Hospital
 
 **Art. 1º.** Fica desabilitado, o número de leitos de UTI adulto tipo I, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2688689</p></td><td><p>Santa Casa de São Paulo - Hospital Central São Paulo</p></td><td><p></p></td></tr><tr><td><p>26.96 Adulto I</p></td><td><p></p></td><td><p>16</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2688689 | Santa Casa de São Paulo - Hospital Central São Paulo |  |
+| 26.96 Adulto I |  | 16 |
 
 **Art. 2º** Fica desabilitado, o número de leitos de UTI pediátrico tipo I, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2688689</p></td><td><p>Santa Casa de São Paulo - Hospital Central São Paulo</p></td><td><p></p></td></tr><tr><td><p>26.98 pediátrica I</p></td><td><p></p></td><td><p>05</p></td></tr></table>
+| CNES | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2688689 | Santa Casa de São Paulo - Hospital Central São Paulo |  |
+| 26.98 pediátrica I |  | 05 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

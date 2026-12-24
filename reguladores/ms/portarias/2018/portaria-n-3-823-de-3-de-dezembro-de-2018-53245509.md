@@ -31,4 +31,35 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td></tr><tr><td><p>MT</p></td><td><p>Hospital Beneficente Santa Helena</p></td><td><p>2311682</p></td></tr><tr><td><p>RJ</p></td><td><p>Hospital dos Plantadores de Cana</p></td><td><p>2298317</p></td></tr><tr><td><p>RR</p></td><td><p>Hospital Materno Infantil Nossa Senhora de Nazareth</p></td><td><p>2566168</p></td></tr><tr><td><p>SP</p></td><td><p>Hospital Ipiranga UGA II/SP</p></td><td><p>2077523</p></td></tr><tr><td><p>PR</p></td><td><p>Hospital Nossa Senhora das Graças - Hospital da Providência Materno Infantil</p></td><td><p>2439263</p></td></tr><tr><td><p>ES</p></td><td><p>Hospital Universitário Cassiano Antônio Moraes-UFES</p></td><td><p>4044916</p></td></tr><tr><td><p>AL</p></td><td><p>Hospital Universitário Professor Alberto Antunes</p></td><td><p>2006197</p></td></tr><tr><td><p>AL</p></td><td><p>Maternidade Escola Santa Mônica</p></td><td><p>2009250</p></td></tr><tr><td><p>PR</p></td><td><p>Hospital Universitário Evangélico de Curitiba</p></td><td><p>0015245</p></td></tr><tr><td><p>RS</p></td><td><p>Santa Casa de Misericórdia de Ponta Grossa</p></td><td><p>2686953</p></td></tr><tr><td><p>GO</p></td><td><p>Hospital de Clínicas da UFG</p></td><td><p>2338424</p></td></tr><tr><td><p>SC</p></td><td><p>Maternidade Darcy Vargas</p></td><td><p>2436477</p></td></tr><tr><td><p>PR</p></td><td><p>Hospital Universitário Regional de Maringá</p></td><td><p>2587335</p></td></tr><tr><td><p>MG</p></td><td><p>Fundajan</p></td><td><p>2205939</p></td></tr><tr><td><p>PE</p></td><td><p>Hospital de Caruaru Jesus Nazareno</p></td><td><p>2351994</p></td></tr><tr><td><p>SP</p></td><td><p>Hospital Regional Dr. Leopoldo Bevilacqua</p></td><td><p>2077434</p></td></tr><tr><td><p>SC</p></td><td><p>Maternidade Carmela Dutra</p></td><td><p>0019283</p></td></tr><tr><td><p>SP</p></td><td><p>Hospital Nossa Senhora Aparecida</p></td><td><p>2080052</p></td></tr><tr><td><p>MG</p></td><td><p>Santa Casa de Juiz de Fora</p></td><td><p>2153882</p></td></tr><tr><td><p>MG</p></td><td><p>Santa Casa de Misericórdia de São Sebastião do Paraíso</p></td><td><p>2146525</p></td></tr><tr><td><p>SP</p></td><td><p>Hospital Universitário de Taubaté</p></td><td><p>2749319</p></td></tr><tr><td><p>MG</p></td><td><p>Santa Casa de Montes Claros</p></td><td><p>2149990</p></td></tr><tr><td><p>CE</p></td><td><p>Hospital Geral Dr. César Cals</p></td><td><p>2499363</p></td></tr><tr><td><p>SC</p></td><td><p>Associação Hospitalar Lenoir Vargas Ferreira</p></td><td><p>2537788</p></td></tr><tr><td><p>RJ</p></td><td><p>Hospital Geral de Nova Iguaçu</p></td><td><p>2798662</p></td></tr><tr><td><p>SP</p></td><td><p>Santa Casa de Misericórdia de Itapeva</p></td><td><p>2027186</p></td></tr><tr><td><p>SP</p></td><td><p>Conjunto Hospitalar do Mandaqui de São Paulo</p></td><td><p>2077574</p></td></tr><tr><td><p>SP</p></td><td><p>Santa Casa de Misericórdia de Franca</p></td><td><p>2705982</p></td></tr><tr><td><p>SP</p></td><td><p>Hospital Regional Domingos Leonardo Cerávolo</p></td><td><p>2755130</p></td></tr><tr><td><p>SC</p></td><td><p>Hospital Nossa Senhora da Conceição</p></td><td><p>2491710</p></td></tr></table>
+| UF | ESTABELECIMENTO | CNES |
+| --- | --- | --- |
+| MT | Hospital Beneficente Santa Helena | 2311682 |
+| RJ | Hospital dos Plantadores de Cana | 2298317 |
+| RR | Hospital Materno Infantil Nossa Senhora de Nazareth | 2566168 |
+| SP | Hospital Ipiranga UGA II/SP | 2077523 |
+| PR | Hospital Nossa Senhora das Graças - Hospital da Providência Materno Infantil | 2439263 |
+| ES | Hospital Universitário Cassiano Antônio Moraes-UFES | 4044916 |
+| AL | Hospital Universitário Professor Alberto Antunes | 2006197 |
+| AL | Maternidade Escola Santa Mônica | 2009250 |
+| PR | Hospital Universitário Evangélico de Curitiba | 0015245 |
+| RS | Santa Casa de Misericórdia de Ponta Grossa | 2686953 |
+| GO | Hospital de Clínicas da UFG | 2338424 |
+| SC | Maternidade Darcy Vargas | 2436477 |
+| PR | Hospital Universitário Regional de Maringá | 2587335 |
+| MG | Fundajan | 2205939 |
+| PE | Hospital de Caruaru Jesus Nazareno | 2351994 |
+| SP | Hospital Regional Dr. Leopoldo Bevilacqua | 2077434 |
+| SC | Maternidade Carmela Dutra | 0019283 |
+| SP | Hospital Nossa Senhora Aparecida | 2080052 |
+| MG | Santa Casa de Juiz de Fora | 2153882 |
+| MG | Santa Casa de Misericórdia de São Sebastião do Paraíso | 2146525 |
+| SP | Hospital Universitário de Taubaté | 2749319 |
+| MG | Santa Casa de Montes Claros | 2149990 |
+| CE | Hospital Geral Dr. César Cals | 2499363 |
+| SC | Associação Hospitalar Lenoir Vargas Ferreira | 2537788 |
+| RJ | Hospital Geral de Nova Iguaçu | 2798662 |
+| SP | Santa Casa de Misericórdia de Itapeva | 2027186 |
+| SP | Conjunto Hospitalar do Mandaqui de São Paulo | 2077574 |
+| SP | Santa Casa de Misericórdia de Franca | 2705982 |
+| SP | Hospital Regional Domingos Leonardo Cerávolo | 2755130 |
+| SC | Hospital Nossa Senhora da Conceição | 2491710 |

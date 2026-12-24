@@ -43,4 +43,6 @@ JOAO GABBARDO DOS REIS
 
 Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Código de incentivo</p></td><td><p>Proposta</p></td><td><p>Incentivo financeiro para Qualificação Anual</p></td></tr><tr><td><p>PB</p></td><td><p>Santa Teresinha</p></td><td><p>251380</p></td><td><p>7457324</p></td><td><p>USB</p></td><td><p>25000.111698/2014-22</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>100444</p></td><td><p>R$ 105.528,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | NUP-SEI | Gestão | Código de incentivo | Proposta | Incentivo financeiro para Qualificação Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | Santa Teresinha | 251380 | 7457324 | USB | 25000.111698/2014-22 | Municipal | 82.51 | 100444 | R$ 105.528,00 |

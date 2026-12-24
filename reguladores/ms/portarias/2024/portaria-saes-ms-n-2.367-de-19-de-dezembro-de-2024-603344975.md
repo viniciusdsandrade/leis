@@ -39,7 +39,11 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 21 RJ 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Lucas Estevão Moura Bezz Maciel, cirurgião cardiovascular, CRM 1049305 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Priscila Pires Nunes de Almeida, cardiologista, CRM 1079387 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 21 RJ 09
+
+VII - membro: Lucas Estevão Moura Bezz Maciel, cirurgião cardiovascular, CRM 1049305 - RJ;
+
+VIII - membro: Priscila Pires Nunes de Almeida, cardiologista, CRM 1079387 - RJ.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art 14 da Portaria SAES/MS nº 1.603, de 17 de abril de 2024, publicada no Diário Oficial da União nº 77, de 22 de abril de 2024, seção 1, página 171, o membro a seguir:
 
@@ -47,7 +51,9 @@ TRANSPLANTE DE CÓRNEA: 24.07
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 98 PE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Manuela Oliveira Gomes Bacelar, oftalmologista, CRM 18826 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 98 PE 01
+
+VIII - membro: Manuela Oliveira Gomes Bacelar, oftalmologista, CRM 18826 - PE.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 10 da Portaria SAES/MS nº 1.444, de 31 de janeiro de 2024, publicada no Diário Oficial da União nº 25, de 05 de fevereiro de 2024, seção 1, página 59, o membro a seguir:
 
@@ -55,7 +61,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 00 MG 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXII - membro: Fellype Borges de Oliveira, oftalmologista, CRM 71444 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 00 MG 01
+
+XXII - membro: Fellype Borges de Oliveira, oftalmologista, CRM 71444 - MG.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pelo art. 7º da Portaria SAES/MS nº 374, de 28 de abril de 2023, publicada no Diário Oficial da União nº 84, de 04 de maio de 2023, seção 1, página 65, o membro a seguir:
 
@@ -63,7 +71,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 MG 45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Fellype Borges de Oliveira, oftalmologista, CRM 71444 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 MG 45
+
+II - membro: Fellype Borges de Oliveira, oftalmologista, CRM 71444 - MG.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pelo art. 12, da Portaria nº 96, de 31 de janeiro de 2023, publicada no Diário Oficial da União nº 30, de 10 de fevereiro de 2023, seção 1, página 131, o membro a seguir:
 
@@ -71,7 +81,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 14 RS 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Dunia Hwas Al Khatib, oftalmologista, CRM 55826 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 14 RS 05
+
+IV - membro: Dunia Hwas Al Khatib, oftalmologista, CRM 55826 - RS.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada pelo art. 6º da Portaria SAES/MS nº 1.063, de 4 de dezembro de 2023, publicada no Diário Oficial da União nº 232, de 7 de dezembro de 2023, seção 1, página 134, o membro a seguir:
 
@@ -79,7 +91,9 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 17 RJ 80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXV - membro: Thays Ribeiro Rodrigues de Almeida, cirurgiã geral, CRM 1192477 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 17 RJ 80
+
+XXV - membro: Thays Ribeiro Rodrigues de Almeida, cirurgiã geral, CRM 1192477 - RJ.
 
 **Art. 7º** Esta Portaria entra em vigor na data de sua publicação.
 

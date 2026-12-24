@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48491/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48491/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48491"
-sha256_texto: "f1a3766976c223e15eba00638e81c033a4e09d25a2b06373d1859dd9f8136d17"
+sha256_texto: "dae4f60614dffa6b3d92337ad94ff76f981fdc49c06dd739313e45ad9b2fc2a2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 19, de 9 de dezembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 CANCELAR a inscrição no Registro de Ajudantes de Despachante Aduaneiro, a pedido, conforme processo nº 11050.002332/00-60, de:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>10A.01.726</p>    </td>    <td>    <p>Lúcio de Oliveira Ribeiro    Neto</p>    </td>    <td>    <p>936.429.890-04</p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.01.726 | Lúcio de Oliveira Ribeiro Neto | 936.429.890-04 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

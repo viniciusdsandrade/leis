@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4023/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4023/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4023"
-sha256_texto: "a613b4f2d4695acbe18246d245264f0876d61a3662d7479812691398d925accc"
+sha256_texto: "9a1d0aed05aa7ec85766acc61af2bbd1115903fbea54a8fe64bfc2c07243735d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 21, de 2 de maio de 2006
@@ -29,7 +29,11 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VIGÊNCIA I 777 13/02/2006 I UNIVERSAL 13/02/2006 I COLT 13/02/2006
 
-<table>   <tbody><tr>    <td>     <p>CLASSE    FISCAL</p>      </td>    <td>    <p>MARCA    COMERCIAL</p>      </td>    <td>    <p>VIGÊNCIA</p>       </td>    </tr>   <tr>    <td>    <p>I</p>      </td>    <td>    <p>777</p>       </td>    <td>    <p>13/02/2006</p>      </td>    </tr>   <tr>    <td>    <p>I</p>       </td>    <td>    <p>UNIVERSAL</p>      </td>    <td>    <p>13/02/2006</p>      </td>    </tr>    <tr>    <td>    <p>I</p>      </td>    <td>    <p>COLT</p>      </td>    <td>     <p>13/02/2006</p>           </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VIGÊNCIA |
+| --- | --- | --- |
+| I | 777 | 13/02/2006 |
+| I | UNIVERSAL | 13/02/2006 |
+| I | COLT | 13/02/2006 |
 
 **Art. 2º** O enquadramento a que se refere o art. 1º foi comunicado à Secretaria da Receita Federal pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

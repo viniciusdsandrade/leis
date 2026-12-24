@@ -25,7 +25,14 @@ O CONSELHO FEDERAL DE CONTABILIDADE, no exercício de suas atribuições legais 
 
 Valores em reais (R$)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="2"><p>Profissionais</p></td>      <td rowspan="1" colspan="5"><p>Organizações Contábeis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Contador</p></td>      <td rowspan="1" colspan="1"><p>Técnico em Contabilidade</p></td>      <td rowspan="1" colspan="1"><p>SLU</p></td>      <td rowspan="1" colspan="4"><p>Sociedades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2 sócios</p></td>      <td rowspan="1" colspan="1"><p>3 sócios</p></td>      <td rowspan="1" colspan="1"><p>4 sócios</p></td>      <td rowspan="1" colspan="1"><p>Acima de 4 sócios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 29/2/2024 DTE</p></td>      <td rowspan="1" colspan="1"><p>540,00</p></td>      <td rowspan="1" colspan="1"><p>478,00</p></td>      <td rowspan="1" colspan="1"><p>268,00</p></td>      <td rowspan="1" colspan="1"><p>540,00</p></td>      <td rowspan="1" colspan="1"><p>812,00</p></td>      <td rowspan="1" colspan="1"><p>1.086,00</p></td>      <td rowspan="1" colspan="1"><p>1.358,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 29/2/2024</p></td>      <td rowspan="1" colspan="1"><p>572,00</p></td>      <td rowspan="1" colspan="1"><p>506,00</p></td>      <td rowspan="1" colspan="1"><p>284,00</p></td>      <td rowspan="1" colspan="1"><p>572,00</p></td>      <td rowspan="1" colspan="1"><p>860,00</p></td>      <td rowspan="1" colspan="1"><p>1.150,00</p></td>      <td rowspan="1" colspan="1"><p>1.438,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Prazos</td><td colspan="2">Profissionais</td><td colspan="5">Organizações Contábeis</td></tr>
+<tr><td></td><td>Contador</td><td>Técnico em Contabilidade</td><td>SLU</td><td colspan="4">Sociedades</td></tr>
+<tr><td></td><td></td><td></td><td></td><td>2 sócios</td><td>3 sócios</td><td>4 sócios</td><td>Acima de 4 sócios</td></tr>
+<tr><td>Até 29/2/2024 DTE</td><td>540,00</td><td>478,00</td><td>268,00</td><td>540,00</td><td>812,00</td><td>1.086,00</td><td>1.358,00</td></tr>
+<tr><td>Até 29/2/2024</td><td>572,00</td><td>506,00</td><td>284,00</td><td>572,00</td><td>860,00</td><td>1.150,00</td><td>1.438,00</td></tr>
+</table>
 
 **Art. 2º** Os valores com desconto por antecipação de pagamento, estabelecidos para o mês de fevereiro de 2024, aplicam-se, exclusivamente, para quitação em cota única.
 

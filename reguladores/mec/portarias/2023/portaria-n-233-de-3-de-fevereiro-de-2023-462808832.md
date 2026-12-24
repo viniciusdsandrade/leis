@@ -93,7 +93,37 @@ c) Mestrado Profissional em Matemática em rede (PROFMAT)
 
 **Art. 2º** Autorizar a Pró-Reitoria de Planejamento e Desenvolvimento Institucional (PRODI) a proceder a distribuição, no SIORG, das funções comissionadas de coordenação de curso - FCC conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO</p></td>      <td rowspan="1" colspan="1"><p>CAMPUS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Administração</p></td>      <td rowspan="1" colspan="1"><p>campus Duque de Caxias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Administração</p></td>      <td rowspan="1" colspan="1"><p>campus Realengo II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Administração</p></td>      <td rowspan="1" colspan="1"><p>campus Tijuca II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Desenvolvimento de Sistemas</p></td>      <td rowspan="1" colspan="1"><p>Campus Duque de Caxias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Desenvolvimento de Sistemas</p></td>      <td rowspan="1" colspan="1"><p>Campus Engenho Novo II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Desenvolvimento de Sistemas</p></td>      <td rowspan="1" colspan="1"><p>Campus São Cristóvão III</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Desenvolvimento de Sistemas</p></td>      <td rowspan="1" colspan="1"><p>Campus Tijuca II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Instrumento Musical</p></td>      <td rowspan="1" colspan="1"><p>Campus Realengo II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Meio Ambiente</p></td>      <td rowspan="1" colspan="1"><p>Campus São Cristóvão III</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico Subsequente em Tradução e Interpretação de LIBRAS</p></td>      <td rowspan="1" colspan="1"><p>Campus Niterói</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico Subsequente em Guia de Turismo</p></td>      <td rowspan="1" colspan="1"><p>Campus Humaitá II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso de Qualificação em Assistente Administrativo PROEJA</p></td>      <td rowspan="1" colspan="1"><p>Campus Centro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso de Qualificação em Assistente Administrativo PROEJA</p></td>      <td rowspan="1" colspan="1"><p>Campus Duque de Caxias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso de Qualificação em Assistente Administrativo PROEJA</p></td>      <td rowspan="1" colspan="1"><p>Campus Engenho Novo II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso de Qualificação em Assistente Administrativo PROEJA</p></td>      <td rowspan="1" colspan="1"><p>Campus Realengo II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso de Qualificação em Assistente Administrativo PROEJA</p></td>      <td rowspan="1" colspan="1"><p>Campus Tijuca II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Administração PROEJA</p></td>      <td rowspan="1" colspan="1"><p>Campus Centro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Administração PROEJA</p></td>      <td rowspan="1" colspan="1"><p>Campus Duque de Caxias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Administração PROEJA</p></td>      <td rowspan="1" colspan="1"><p>Campus Engenho Novo II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Administração PROEJA</p></td>      <td rowspan="1" colspan="1"><p>Campus Realengo II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Administração PROEJA</p></td>      <td rowspan="1" colspan="1"><p>Campus Tijuca II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Técnico em Manutenção e Suporte em Informática PROEJA</p></td>      <td rowspan="1" colspan="1"><p>Campus Realengo II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Licenciatura em História</p></td>      <td rowspan="1" colspan="1"><p>Campus Realengo II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Licenciatura em Geografia</p></td>      <td rowspan="1" colspan="1"><p>Campus Realengo II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Licenciatura em Filosofia</p></td>      <td rowspan="1" colspan="1"><p>Campus Realengo II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Licenciatura em Ciências Sociais</p></td>      <td rowspan="1" colspan="1"><p>Campus Realengo II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mestrado Profissional em Práticas de Educação Básica</p></td>      <td rowspan="1" colspan="1"><p>Campus São Cristóvão III</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mestrado Profissional em Educação Profissional e Tecnológica em rede nacional</p></td>      <td rowspan="1" colspan="1"><p>Campus Tijuca II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mestrado Profissional em Matemática em Rede</p></td>      <td rowspan="1" colspan="1"><p>Campus São Cristóvão III</p></td>     </tr>    </tbody>   </table>
+| CURSO | CAMPUS |
+| --- | --- |
+| Curso Técnico em Administração | campus Duque de Caxias |
+| Curso Técnico em Administração | campus Realengo II |
+| Curso Técnico em Administração | campus Tijuca II |
+| Curso Técnico em Desenvolvimento de Sistemas | Campus Duque de Caxias |
+| Curso Técnico em Desenvolvimento de Sistemas | Campus Engenho Novo II |
+| Curso Técnico em Desenvolvimento de Sistemas | Campus São Cristóvão III |
+| Curso Técnico em Desenvolvimento de Sistemas | Campus Tijuca II |
+| Curso Técnico em Instrumento Musical | Campus Realengo II |
+| Curso Técnico em Meio Ambiente | Campus São Cristóvão III |
+| Curso Técnico Subsequente em Tradução e Interpretação de LIBRAS | Campus Niterói |
+| Curso Técnico Subsequente em Guia de Turismo | Campus Humaitá II |
+| Curso de Qualificação em Assistente Administrativo PROEJA | Campus Centro |
+| Curso de Qualificação em Assistente Administrativo PROEJA | Campus Duque de Caxias |
+| Curso de Qualificação em Assistente Administrativo PROEJA | Campus Engenho Novo II |
+| Curso de Qualificação em Assistente Administrativo PROEJA | Campus Realengo II |
+| Curso de Qualificação em Assistente Administrativo PROEJA | Campus Tijuca II |
+| Curso Técnico em Administração PROEJA | Campus Centro |
+| Curso Técnico em Administração PROEJA | Campus Duque de Caxias |
+| Curso Técnico em Administração PROEJA | Campus Engenho Novo II |
+| Curso Técnico em Administração PROEJA | Campus Realengo II |
+| Curso Técnico em Administração PROEJA | Campus Tijuca II |
+| Curso Técnico em Manutenção e Suporte em Informática PROEJA | Campus Realengo II |
+| Licenciatura em História | Campus Realengo II |
+| Licenciatura em Geografia | Campus Realengo II |
+| Licenciatura em Filosofia | Campus Realengo II |
+| Licenciatura em Ciências Sociais | Campus Realengo II |
+| Mestrado Profissional em Práticas de Educação Básica | Campus São Cristóvão III |
+| Mestrado Profissional em Educação Profissional e Tecnológica em rede nacional | Campus Tijuca II |
+| Mestrado Profissional em Matemática em Rede | Campus São Cristóvão III |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

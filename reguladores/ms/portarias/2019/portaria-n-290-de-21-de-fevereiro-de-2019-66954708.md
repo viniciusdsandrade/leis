@@ -35,7 +35,12 @@ Considerando a necessidade de monitoramento da Política Nacional de Atenção B
 
 **Art. 1º** Fica descredenciada a equipe de Consultórios na Rua (eCR) a seguir descrito, em razão do descumprimento do prazo estabelecido na Portaria de Consolidação nº 2/GM/MS, de 28 de setembro de 2017, para cadastramento no Sistema de Cadastro Nacional de Estabelecimentos de Saúde (SCNES):
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>UF</p> 			</td> 			<td rowspan="2"> 			<p>Município</p> 			</td> 			<td rowspan="2"> 			<p>IBGE</p> 			</td> 			<td colspan="2"> 			<p>eCR 1</p> 			</td> 			<td colspan="2"> 			<p>eCR 2</p> 			</td> 			<td colspan="2"> 			<p>eCR 3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Quantidade de eCR 1 Descredenciados</p> 			</td> 			<td> 			<p>Total de eCR 1 Credenciados Atualizado</p> 			</td> 			<td> 			<p>Quantidade de eCR 2 Descredenciados</p> 			</td> 			<td> 			<p>Total de eCR 2 Credenciados Atualizado</p> 			</td> 			<td> 			<p>Quantidade de eCR 3 Descredenciados</p> 			</td> 			<td> 			<p>Total de eCR 3 Credenciados Atualizado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SC</p> 			</td> 			<td> 			<p>ITAJAÍ</p> 			</td> 			<td> 			<p>420820</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td rowspan="2">UF</td><td rowspan="2">Município</td><td rowspan="2">IBGE</td><td colspan="2">eCR 1</td><td colspan="2">eCR 2</td><td colspan="2">eCR 3</td></tr>
+<tr><td>Quantidade de eCR 1 Descredenciados</td><td>Total de eCR 1 Credenciados Atualizado</td><td>Quantidade de eCR 2 Descredenciados</td><td>Total de eCR 2 Credenciados Atualizado</td><td>Quantidade de eCR 3 Descredenciados</td><td>Total de eCR 3 Credenciados Atualizado</td></tr>
+<tr><td>SC</td><td>ITAJAÍ</td><td>420820</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+</table>
 
 **Art.2º** Esta Portaria entra em vigor na data de sua publicação.
 

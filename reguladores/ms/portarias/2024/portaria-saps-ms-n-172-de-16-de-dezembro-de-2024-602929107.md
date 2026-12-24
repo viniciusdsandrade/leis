@@ -31,4 +31,7 @@ FELIPE PROENÇO DE OLIVEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>DSEI</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.174882/2023-74</p></td>      <td rowspan="1" colspan="1"><p>XXX.731.755-XX</p></td>      <td rowspan="1" colspan="1"><p>OSVANLELIO RODRIGUES LIMA</p></td>      <td rowspan="1" colspan="1"><p>2905922</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>WENCESLAU GUIMARÃES</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.058440/2024-62</p></td>      <td rowspan="1" colspan="1"><p>XXX.872.405-XX</p></td>      <td rowspan="1" colspan="1"><p>HENRIQUE CRUZ GUIMARAES</p></td>      <td rowspan="1" colspan="1"><p>3205737</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>SÃO MATEUS</p></td>      <td rowspan="1" colspan="1"><p>15/05/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | DSEI | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.174882/2023-74 | XXX.731.755-XX | OSVANLELIO RODRIGUES LIMA | 2905922 | BA | WENCESLAU GUIMARÃES | 08/04/2024 |
+| 25000.058440/2024-62 | XXX.872.405-XX | HENRIQUE CRUZ GUIMARAES | 3205737 | ES | SÃO MATEUS | 15/05/2024 |

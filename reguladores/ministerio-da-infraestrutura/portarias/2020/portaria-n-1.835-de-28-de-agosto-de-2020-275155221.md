@@ -35,7 +35,9 @@ MARCELLO DA COSTA VIEIRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Unidade da Federação: BAHIA</p><p>Processo nº 50000.050676/2019-31</p></td></tr></table>
+Unidade da Federação: BAHIA
+
+Processo nº 50000.050676/2019-31
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2020
 
@@ -43,8 +45,23 @@ Relação de Empreendimentos
 
 A - Restauração e Manutenção da malha rodoviária estadual
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>ITEM</p></td><td rowspan="1" colspan="1"><p>RODOVIA</p></td><td rowspan="1" colspan="1"><p>DETALHAMENTO DO TRECHO</p></td><td rowspan="1" colspan="1"><p>CUSTO (R$)</p></td></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>BA-504</p></td><td rowspan="1" colspan="1"><p>Implantação Rodovia BA-504- Itanagra - Linha Verde</p></td><td rowspan="1" colspan="1"><p>12.760.981,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>BA-290</p></td><td rowspan="1" colspan="1"><p>Pavimentação Rodovia BA-290 - Acesso à Vila Resende - Itanhém</p></td><td rowspan="1" colspan="1"><p>5.386.234,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>BA-263/156</p></td><td rowspan="1" colspan="1"><p>Implantação do Trecho Entr. BA-156 (prox. Licínio de Almeida)/ Urandi, na Rodovia BA-213.</p></td><td rowspan="1" colspan="1"><p>12.776.000,00</p></td></tr><tr><td rowspan="1" colspan="3"><p>TOTAL A</p></td><td rowspan="1" colspan="1"><p>30.923.215,00</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>ITEM</td><td>RODOVIA</td><td>DETALHAMENTO DO TRECHO</td><td>CUSTO (R$)</td></tr>
+<tr><td>1</td><td>BA-504</td><td>Implantação Rodovia BA-504- Itanagra - Linha Verde</td><td>12.760.981,00</td></tr>
+<tr><td>2</td><td>BA-290</td><td>Pavimentação Rodovia BA-290 - Acesso à Vila Resende - Itanhém</td><td>5.386.234,00</td></tr>
+<tr><td>3</td><td>BA-263/156</td><td>Implantação do Trecho Entr. BA-156 (prox. Licínio de Almeida)/ Urandi, na Rodovia BA-213.</td><td>12.776.000,00</td></tr>
+<tr><td colspan="3">TOTAL A</td><td>30.923.215,00</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>PROGRAMA A</p></td><td rowspan="1" colspan="4"><p>TRIMESTRE</p></td><td rowspan="1" colspan="1"><p>TOTAL (R$)</p></td></tr><tr><td rowspan="1" colspan="1"><p>ITEM</p></td><td rowspan="1" colspan="1"><p>1º</p></td><td rowspan="1" colspan="1"><p>2º</p></td><td rowspan="1" colspan="1"><p>3º</p></td><td rowspan="1" colspan="1"><p>4º</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>0,00</p></td><td rowspan="1" colspan="1"><p>4.216.298,82</p></td><td rowspan="1" colspan="1"><p>4.686.285,78</p></td><td rowspan="1" colspan="1"><p>3.858.396,40</p></td><td rowspan="1" colspan="1"><p>12.760.981,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>0,00</p></td><td rowspan="1" colspan="1"><p>694.121,73</p></td><td rowspan="1" colspan="1"><p>2.758.055,78</p></td><td rowspan="1" colspan="1"><p>1.934.056,49</p></td><td rowspan="1" colspan="1"><p>5.386.234,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>2.153.165,27</p></td><td rowspan="1" colspan="1"><p>3.829.258,71</p></td><td rowspan="1" colspan="1"><p>4.529.050,68</p></td><td rowspan="1" colspan="1"><p>2.264.525,34</p></td><td rowspan="1" colspan="1"><p>12.776.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>TOTAL (R$)</p></td><td rowspan="1" colspan="1"><p>2.153.165,27</p></td><td rowspan="1" colspan="1"><p>8.739.679,26</p></td><td rowspan="1" colspan="1"><p>11.973.392,24</p></td><td rowspan="1" colspan="1"><p>8.056.978,23</p></td><td rowspan="1" colspan="1"><p>30.923.215,00</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>PROGRAMA A</td><td colspan="4">TRIMESTRE</td><td>TOTAL (R$)</td></tr>
+<tr><td>ITEM</td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>1</td><td>0,00</td><td>4.216.298,82</td><td>4.686.285,78</td><td>3.858.396,40</td><td>12.760.981,00</td></tr>
+<tr><td>2</td><td>0,00</td><td>694.121,73</td><td>2.758.055,78</td><td>1.934.056,49</td><td>5.386.234,00</td></tr>
+<tr><td>3</td><td>2.153.165,27</td><td>3.829.258,71</td><td>4.529.050,68</td><td>2.264.525,34</td><td>12.776.000,00</td></tr>
+<tr><td>TOTAL (R$)</td><td>2.153.165,27</td><td>8.739.679,26</td><td>11.973.392,24</td><td>8.056.978,23</td><td>30.923.215,00</td></tr>
+</table>

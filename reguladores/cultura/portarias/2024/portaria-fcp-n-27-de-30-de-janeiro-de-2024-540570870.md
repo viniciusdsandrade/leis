@@ -25,7 +25,13 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art. 2º.** Para efeito de parcela institucional da avaliação de desempenho, calculada de acordo com a Portaria nº 143, de 18 de julho de 2023, consideram-se os seguintes percentuais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição das Metas</p></td>      <td rowspan="1" colspan="1"><p>% de Alcance</p></td>      <td rowspan="1" colspan="1"><p>Peso</p></td>      <td rowspan="1" colspan="1"><p>Resultado em %</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metas Globais</p></td>      <td rowspan="1" colspan="1"><p>178,24%</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>106,94%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metas Intermediárias</p></td>      <td rowspan="1" colspan="1"><p>119%</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>47,60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Grau de Desempenho = £( Metas Globais + Metas Intermediárias)</p></td>      <td rowspan="1" colspan="1"><p>154,54%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Descrição das Metas</td><td>% de Alcance</td><td>Peso</td><td>Resultado em %</td></tr>
+<tr><td>Metas Globais</td><td>178,24%</td><td>60</td><td>106,94%</td></tr>
+<tr><td>Metas Intermediárias</td><td>119%</td><td>40</td><td>47,60%</td></tr>
+<tr><td colspan="3">Grau de Desempenho = £( Metas Globais + Metas Intermediárias)</td><td>154,54%</td></tr>
+</table>
 
 **Parágrafo único.** A avaliação de desempenho institucional da Fundação Cultural Palmares atingiu o Grau de Desempenho "F", entre 90,1 % e 100,0% (cem por cento), conforme Anexo II da Portaria nº 143, de 18 de julho de 2023, totalizando 80 pontos.
 

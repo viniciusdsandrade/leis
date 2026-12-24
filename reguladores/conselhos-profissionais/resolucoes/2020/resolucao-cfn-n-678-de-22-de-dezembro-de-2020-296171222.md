@@ -23,49 +23,93 @@ O Conselho Federal de Nutricionistas (CFN), no exercício das competências prev
 
 CFN - PROPOSTA ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 13.367.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 13.367.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 1.343.500,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 1.343.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 14.710.500,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 14.710.500,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 13.367.000,00 | Despesa Corrente: 13.367.000,00 |
+| Receita Capital: 1.343.500,00 | Despesa Capital: 1.343.500,00 |
+| TOTAL: 14.710.500,00 | TOTAL: 14.710.500,00 |
 
 **Art. 2º** Homologar as Propostas Orçamentárias dos Conselhos Regionais de Nutricionistas da 1ª Região (CRN-1), da 2ª Região (CRN-2), da 3ª Região (CRN-3), da 4ª Região (CRN-4), da 5ª Região (CRN-5), da 6ª Região (CRN-6), da 7ª Região (CRN-7), da 8ª Região (CRN-8), da 9ª Região (CRN-9) e da 10ª Região (CRN-10) para o exercício de 2021, na forma dos resumos abaixo:
 
 CRN-1 - PROPOSTA ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 3.450.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 3.450.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 3.500.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 3.500.000,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 3.450.000,00 | Despesa Corrente: 3.450.000,00 |
+| Receita Capital: 50.000,00 | Despesa Capital: 50.000,00 |
+| TOTAL: 3.500.000,00 | TOTAL: 3.500.000,00 |
 
 CRN-2 - PROPOSTA ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 3.786.619,93</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 3.786.619,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 40.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 40.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 3.826.619,93</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 3.826.619,93</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 3.786.619,93 | Despesa Corrente: 3.786.619,93 |
+| Receita Capital: 40.000,00 | Despesa Capital: 40.000,00 |
+| TOTAL: 3.826.619,93 | TOTAL: 3.826.619,93 |
 
 CRN-3 - PROPOSTA ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 15.237.810,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 15.237.810,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 2.380.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 2.380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 17.617.810,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 17.617.810,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 15.237.810,00 | Despesa Corrente: 15.237.810,00 |
+| Receita Capital: 2.380.000,00 | Despesa Capital: 2.380.000,00 |
+| TOTAL: 17.617.810,00 | TOTAL: 17.617.810,00 |
 
 CRN-4 - PROPOSTA ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 6.714.200,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 6.694.900,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 1.210.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 1.229.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 7.924.200,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 7.924.200,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 6.714.200,00 | Despesa Corrente: 6.694.900,00 |
+| Receita Capital: 1.210.000,00 | Despesa Capital: 1.229.300,00 |
+| TOTAL: 7.924.200,00 | TOTAL: 7.924.200,00 |
 
 CRN-5 - PROPOSTA ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 3.600.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 3.600.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 178.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 178.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 3.778.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 3.778.000,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 3.600.000,00 | Despesa Corrente: 3.600.000,00 |
+| Receita Capital: 178.000,00 | Despesa Capital: 178.000,00 |
+| TOTAL: 3.778.000,00 | TOTAL: 3.778.000,00 |
 
 CRN-6 - PROPOSTA ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 11.382.236,75</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 11.382.236,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 12.382.236,75</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 12.382.236,75</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 11.382.236,75 | Despesa Corrente: 11.382.236,75 |
+| Receita Capital: 1.000.000,00 | Despesa Capital: 1.000.000,00 |
+| TOTAL: 12.382.236,75 | TOTAL: 12.382.236,75 |
 
 CRN-7 - PROPOSTA ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 4.103.055,55</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 3.843.855,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 540.800,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 4.643.855,55</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 4.643.855,55</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 4.103.055,55 | Despesa Corrente: 3.843.855,55 |
+| Receita Capital: 540.800,00 | Despesa Capital: 800.000,00 |
+| TOTAL: 4.643.855,55 | TOTAL: 4.643.855,55 |
 
 CRN-8 - PROPOSTA ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 2.885.861,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 2.885.861,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 460.600,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 460.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 3.346.461,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 3.346.461,00</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 2.885.861,00 | Despesa Corrente: 2.885.861,00 |
+| Receita Capital: 460.600,00 | Despesa Capital: 460.600,00 |
+| TOTAL: 3.346.461,00 | TOTAL: 3.346.461,00 |
 
 CRN-9 - PROPOSTA ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 6.217.648,04</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 6.217.648,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 2.106.978,46</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 2.106.978,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 8.324.626,50</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 8.324.626,50</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 6.217.648,04 | Despesa Corrente: 6.217.648,04 |
+| Receita Capital: 2.106.978,46 | Despesa Capital: 2.106.978,46 |
+| TOTAL: 8.324.626,50 | TOTAL: 8.324.626,50 |
 
 CRN-10 - PROPOSTA ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 2.020.117,33</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 2.020.117,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 700.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 700.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 2.720.117,33</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 2.720.117,33</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 2.020.117,33 | Despesa Corrente: 2.020.117,33 |
+| Receita Capital: 700.000,00 | Despesa Capital: 700.000,00 |
+| TOTAL: 2.720.117,33 | TOTAL: 2.720.117,33 |
 
 RITA DE CÁSSIA FERREIRA FRUMENTO
 

@@ -59,4 +59,12 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 Cadastros Nacionais de Estabelecimentos de Saúde (CNES) referentes aos polos do Programa Academia da Saúde, por município, para fins da transferência do incentivo de custeio federal, acompanhamento, monitoramento e avaliação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>292170</p></td>      <td rowspan="1" colspan="1"><p>MORRO DO CHAPÉU</p></td>      <td rowspan="1" colspan="1"><p>7947461</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>292660</p></td>      <td rowspan="1" colspan="1"><p>RIBEIRA DO POMBAL</p></td>      <td rowspan="1" colspan="1"><p>9842152</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>240290</p></td>      <td rowspan="1" colspan="1"><p>CORONEL JOÃO PESSOA</p></td>      <td rowspan="1" colspan="1"><p>6862608</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431845</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOSÉ DAS MISSÕES</p></td>      <td rowspan="1" colspan="1"><p>9487182</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>4 POLOS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td></tr>
+<tr><td>BA</td><td>292170</td><td>MORRO DO CHAPÉU</td><td>7947461</td></tr>
+<tr><td>BA</td><td>292660</td><td>RIBEIRA DO POMBAL</td><td>9842152</td></tr>
+<tr><td>RN</td><td>240290</td><td>CORONEL JOÃO PESSOA</td><td>6862608</td></tr>
+<tr><td>RS</td><td>431845</td><td>SÃO JOSÉ DAS MISSÕES</td><td>9487182</td></tr>
+<tr><td colspan="2">TOTAL</td><td>4 MUNICÍPIOS</td><td>4 POLOS</td></tr>
+</table>

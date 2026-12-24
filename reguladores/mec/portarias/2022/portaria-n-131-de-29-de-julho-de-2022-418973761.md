@@ -31,4 +31,9 @@ MAURO LUIZ RABELO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Resultado da Fase Recursal - PNLD 2023 (Objeto 1)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área / Componente</p></td>      <td rowspan="1" colspan="1"><p>Código FNDE</p></td>      <td rowspan="1" colspan="1"><p>Resultado do Recurso</p></td>      <td rowspan="1" colspan="1"><p>Resultado após recurso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Língua Portuguesa</p></td>      <td rowspan="1" colspan="1"><p>0006 P23 01 01 010 010</p></td>      <td rowspan="1" colspan="1"><p>INDEFERIDO</p></td>      <td rowspan="1" colspan="1"><p>REPROVADA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Resultado da Fase Recursal - PNLD 2023 (Objeto 1)</td></tr>
+<tr><td>Área / Componente</td><td>Código FNDE</td><td>Resultado do Recurso</td><td>Resultado após recurso</td></tr>
+<tr><td>Língua Portuguesa</td><td>0006 P23 01 01 010 010</td><td>INDEFERIDO</td><td>REPROVADA</td></tr>
+</table>

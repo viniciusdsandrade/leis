@@ -33,7 +33,10 @@ Considerando a avaliação da Coordenação-Geral da Atenção Especializada do 
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde para realizar procedimentos nos serviços especificados, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>Hospital/Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>PRONTOCARDIO SERVIÇOS MÉDICOS HOSPITALARES S/A</p></td><td><p>6558895</p></td><td><p>08.711.085/0001-28</p></td></tr><tr><td><p>Unidade de Assistência de Alta Complexidade Cardiovascular (08.01)</p><p>Procedimentos em Cardiologia Intervencionista (08.03).</p></td></tr></table>
+| Hospital/Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| PRONTOCARDIO SERVIÇOS MÉDICOS HOSPITALARES S/A | 6558895 | 08.711.085/0001-28 |
+| Unidade de Assistência de Alta Complexidade Cardiovascular (08.01)<br>Procedimentos em Cardiologia Intervencionista (08.03). |  |  |
 
 **Art. 2º** Ficam estabelecidos recursos no montante anual de R$ 2.843.069,89 (dois milhões oitocentos e quarenta e três mil sessenta e nove reais e oitenta e nove centavos) do Bloco de Custeio das Ações e Serviços Públicos de Saúde a serem incorporados ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar do Estado de Ceará e do Município de Fortaleza.
 

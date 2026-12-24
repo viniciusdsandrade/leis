@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69428/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69428/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69428"
-sha256_texto: "922bdf4e83296c060e6138e4471d2356fd0182ccd9ef38fce1489a8ff413ff8e"
+sha256_texto: "9fd17ae3024b1a462f2be7bad46b23ae352de318f446c60188601ad3b2a1f9d5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 97, de 10 de novembro de 2015
@@ -27,7 +27,17 @@ Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime
 
 a
 
-<table>  						<col>  						<tr>  							<td>  								<p>EMPRESA:   								RGK CONSTRUÇÕES E EMPREENDIMENTOS LTDA   								</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>CNPJ  								: 00.278.768/0001-21</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>CEI:   								51.229.57610/76</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>NOME  								DO PROJETO: Projeto de reforços na Subestação  								Curitiba Leste, de titularidade da empresa Marumbi  								Transmissora de Energia S/A, habilitada pelo Ato Declaratório  								Executivo da Delegacia da Receita Federal do Brasil em  								Curitiba nº 64, de 26 de junho de 2015,publicado no DOU  								de 02 de julho de 2015.   								</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>PRAZO  								ESTIMADO DE EXECUÇÃO: Conforme consta no Ato  								Declaratório Executivo da Delegacia da Receita Federal  								do Brasil em Curitiba nº 64, de 26 de junho de  								2015,publicado no DOU de 02 de julho de 2015, no máximo  								até 04/09/2016 e no contrato com a MARUMBI  								TRANSMISSORA DE ENERGIA S/A, assinado em 23 de abril de 2015  								seria de no máximo 240 dias contados da ordem da  								execução da obra.   								</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>SETOR  								DE INFRAESTRUTURA : Energia</p>  							</td>  						</tr>  					</table>
+EMPRESA: RGK CONSTRUÇÕES E EMPREENDIMENTOS LTDA
+
+CNPJ : 00.278.768/0001-21
+
+CEI: 51.229.57610/76
+
+NOME DO PROJETO: Projeto de reforços na Subestação Curitiba Leste, de titularidade da empresa Marumbi Transmissora de Energia S/A, habilitada pelo Ato Declaratório Executivo da Delegacia da Receita Federal do Brasil em Curitiba nº 64, de 26 de junho de 2015,publicado no DOU de 02 de julho de 2015.
+
+PRAZO ESTIMADO DE EXECUÇÃO: Conforme consta no Ato Declaratório Executivo da Delegacia da Receita Federal do Brasil em Curitiba nº 64, de 26 de junho de 2015,publicado no DOU de 02 de julho de 2015, no máximo até 04/09/2016 e no contrato com a MARUMBI TRANSMISSORA DE ENERGIA S/A, assinado em 23 de abril de 2015 seria de no máximo 240 dias contados da ordem da execução da obra.
+
+SETOR DE INFRAESTRUTURA : Energia
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

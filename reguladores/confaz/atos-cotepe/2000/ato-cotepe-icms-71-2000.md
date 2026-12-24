@@ -110,25 +110,33 @@ Revisão do ECF da marca DARUMA, tipo ECF-PDV, modelo ECF-PDV FS420, aprovado pe
 
 2.4.15.4.1. para o Cupom Fiscal emitido:
 
-<table><tr><td>     <p>             N.    CFBP       </p><p></p>               </td>    <td>     <p>             HORA       </p><p></p>               </td>    <td>     <p>             ORIG       </p><p></p>               </td>    <td>     <p>             DEST       </p><p></p>               </td>    <td>     <p>             VALOR       </p><p></p>               </td>    <td>     <p>             ST       </p><p></p>               </td>    <td>     <p>             UF       </p><p></p>               </td>   </tr><tr><td>     <p>             Nnnnnn       </p><p></p>               </td>    <td>     <p>             hh:mm       </p><p></p>               </td>    <td>     <p>             Nnn       </p><p></p>               </td>    <td>     <p>             nnn       </p><p></p>               </td>    <td>     <p>             nnn,nn       </p><p></p>               </td>    <td>     <p>      Tn     </p>    </td>    <td>     <p>      nn     </p>    </td>   </tr></table>
+| N. CFBP | HORA | ORIG | DEST | VALOR | ST | UF |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nnnnnn | hh:mm | Nnn | nnn | nnn,nn | Tn | nn |
 
 onde: N. CFPB = número do Cupom Fiscal emitido; hh:mm = hora da emissão; ORIG = código da cidade de origem da viagem; DEST = código da cidade de destino da viagem; Valor = valor total do cupom; ST = situação tributária; UF = unidade federada;
 
 2.4.15.4.2. para a Leitura X emitida:
 
-<table><tr><td>     <p>             CLX       </p><p></p>               </td>    <td>     <p>             DATA       </p><p></p>               </td>    <td>     <p>             HORA       </p><p></p>               </td>   </tr><tr><td>     <p>             Nnnn       </p><p></p>               </td>    <td>     <p>             ddmmaaaa       </p><p></p>               </td>    <td>     <p>             hh:mm       </p><p></p>               </td>   </tr></table>
+| CLX | DATA | HORA |
+| --- | --- | --- |
+| Nnnn | ddmmaaaa | hh:mm |
 
 onde CLX é o Contador de Leitura X;
 
 2.4.15.4.3. para a Redução Z emitida:
 
-<table><tr><td>     <p>             CRZ       </p><p></p>               </td>    <td>     <p>             DATA       </p><p></p>               </td>    <td>     <p>             HORA       </p><p></p>               </td>   </tr><tr><td>     <p>             Nnnn       </p><p></p>               </td>    <td>     <p>             ddmmaaaa       </p><p></p>               </td>    <td>     <p>             hh:mm       </p><p></p>               </td>   </tr></table>
+| CRZ | DATA | HORA |
+| --- | --- | --- |
+| Nnnn | ddmmaaaa | hh:mm |
 
 onde CRZ é o Contador de Redução Z;
 
 2.4.15.4.4. para os relatórios gerenciais emitidos:
 
-<table><tr><td>     <p>             GRG       </p><p></p>               </td>    <td>     <p>             DATA       </p><p></p>               </td>    <td>     <p>             HORA       </p><p></p>               </td>   </tr><tr><td>     <p>             nnnnnn       </p><p></p>               </td>    <td>     <p>             ddmmaaaa       </p><p></p>               </td>    <td>     <p>             hh:mm       </p><p></p>               </td>   </tr></table>
+| GRG | DATA | HORA |
+| --- | --- | --- |
+| nnnnnn | ddmmaaaa | hh:mm |
 
 onde GRG é o contador de relatórios gerenciais;
 

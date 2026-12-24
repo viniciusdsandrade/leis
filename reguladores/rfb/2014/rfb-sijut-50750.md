@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50750/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50750/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50750"
-sha256_texto: "7b3cbc8ea746504bc15237b68e191c552ae577bac121dbcbb611e03064440fd5"
+sha256_texto: "be87f96fb6444feb79405e05ce18e540fca03c63a9a7e794074ce561c8cc2668"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 76, de 17 de março de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 3.018 (três mil e dezoito) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade </p>    </td>    <td>    <p>Caixa </p>    </td>    <td>    <p>Marca comercial </p>    </td>    <td>    <p>Características do produto </p>    </td>   </tr>   <tr>    <td>    <p>3.018 </p>    </td>    <td>    <p>503 </p>    </td>    <td>    <p>Johnnie Walker Blue Label </p>    </td>    <td>    <p>Uísque Escocês acondicionado em caixas de 6 garrafas de 750 ml 40 GL    idade acima de 12 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 3.018 | 503 | Johnnie Walker Blue Label | Uísque Escocês acondicionado em caixas de 6 garrafas de 750 ml 40 GL idade acima de 12 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

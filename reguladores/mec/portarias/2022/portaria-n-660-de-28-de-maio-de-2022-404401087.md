@@ -31,4 +31,6 @@ ALEXANDRE PEREIRA DA SILVA
 
 ANEXO (Autorização de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202008114</p></td>      <td rowspan="1" colspan="1"><p>ODONTOLOGIA (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>120 (cento e vinte)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE DE EDUCAÇÃO E TECNOLOGIA DA AMAZÔNIA</p></td>      <td rowspan="1" colspan="1"><p>FEAM - FACULDADE DE EDUCACAO E TECNOLOGIA DA AMAZONIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>ROD. DR. JOÃO MIRANDA, 3072, (PA 252), CASTANHAL, ABAETETUBA/PA</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202008114 | ODONTOLOGIA (Bacharelado) | 120 (cento e vinte) | FACULDADE DE EDUCAÇÃO E TECNOLOGIA DA AMAZÔNIA | FEAM - FACULDADE DE EDUCACAO E TECNOLOGIA DA AMAZONIA LTDA | ROD. DR. JOÃO MIRANDA, 3072, (PA 252), CASTANHAL, ABAETETUBA/PA |

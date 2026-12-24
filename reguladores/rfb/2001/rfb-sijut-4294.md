@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4294/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4294/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4294"
-sha256_texto: "0dccaa84dd3566a51e179a25106032d93e92a872060ebf9c0fc67edcfb7e1149"
+sha256_texto: "add99474fb79d4e62dd7f7e176f1cf2b952efc3bb90efe02ba6f02ec3e018312"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 29, de 30 de julho de 2001
@@ -35,4 +35,10 @@ TABELA DE ENQUADRAMENTO DAS MARCAS DE CIGARROS ---------------------------------
 
 **TABELA DE ENQUADRAMENTO DAS MARCAS DE CIGARROS**
 
-<table>   <tr>    <td>    <p><strong>CLASSE  FISCAL</strong></p>    </td>    <td>    <p><strong>EMPRESA FABRICANTE</strong></p>    </td>    <td>    <p><strong>MARCA    COMERCIAL</strong></p>    </td>    <td>    <p><strong>VIGÊNCIA</strong></p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>INDÚSTRIA    E COMÉRCIO REI LTDA.</p>    </td>    <td>    <p>REI KING    SIZE REI SUAVE</p>    </td>    <td>    <p>02/04/2001</p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>ALFREDO    FANTINI IND. E COM.</p>    </td>    <td>    <p>VIP</p>    </td>    <td>    <p>23/05/2001</p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>ITABA    IND. TABACO BRASILEIRA LTDA.</p>    </td>    <td>    <p>REI V LEXUS</p>    </td>    <td>    <p>09/03/2001</p>    </td>   </tr>   <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>ITABA    IND. TABACO BRASILEIRA LTDA.</p>    </td>    <td>    <p>YES SABRE</p>    </td>    <td>    <p>09/03/2001</p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>PHONIX IND. COM. DE TABACOS LTDA.  </p>    </td>    <td>    <p>FORRÓ GOOL    EUROSTAR</p>    </td>    <td>    <p>27/03/2001</p>    </td>   </tr>  </table>
+| **CLASSE FISCAL** | **EMPRESA FABRICANTE** | **MARCA COMERCIAL** | **VIGÊNCIA** |
+| --- | --- | --- | --- |
+| I | INDÚSTRIA E COMÉRCIO REI LTDA. | REI KING SIZE REI SUAVE | 02/04/2001 |
+| I | ALFREDO FANTINI IND. E COM. | VIP | 23/05/2001 |
+| I | ITABA IND. TABACO BRASILEIRA LTDA. | REI V LEXUS | 09/03/2001 |
+| III-R | ITABA IND. TABACO BRASILEIRA LTDA. | YES SABRE | 09/03/2001 |
+| I | PHONIX IND. COM. DE TABACOS LTDA. | FORRÓ GOOL EUROSTAR | 27/03/2001 |

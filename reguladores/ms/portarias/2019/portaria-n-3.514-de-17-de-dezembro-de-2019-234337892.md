@@ -31,7 +31,9 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 332.145,07 (trezentos e trinta e dois mil cento e quarenta e cinco reais e sete centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado de Minas Gerais e Município de Grão Mogol.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>MG</p></td><td><p>312780</p></td><td><p>GRÃO MOGOL</p></td><td><p>HOSPITAL AFRÂNIO AUGUSTO FIGUEIREDO</p></td><td><p>2205866</p></td><td><p>MUNICIPAL</p></td><td><p>332.145,07</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | 312780 | GRÃO MOGOL | HOSPITAL AFRÂNIO AUGUSTO FIGUEIREDO | 2205866 | MUNICIPAL | 332.145,07 |
 
 **Parágrafo único.** O não cumprimento das obrigações previstas pela Portaria de Consolidação nº 6//GM/MS, conforme disposto nos Arts. 340 a 349 implicará na suspensão das transferências financeiras.
 

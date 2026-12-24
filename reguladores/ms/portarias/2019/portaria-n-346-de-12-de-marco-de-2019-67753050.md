@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 PARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 05 PA 01</p></td></tr><tr><td><p>II - Denominação: Hospital Ophir Loyola</p></td></tr><tr><td><p>III - CNPJ: 08.109.444/0001-71</p><p>IV - CNES: 2334321</p><p>V - Endereço: Avenida Magalhães Barata, n° 992, Bairro: São Braz, Belém/PA, CEP: 66.060-281.</p></td></tr></table>
+I - Nº do SNT 3 51 05 PA 01
+
+II - Denominação: Hospital Ophir Loyola
+
+III - CNPJ: 08.109.444/0001-71
+
+IV - CNES: 2334321
+
+V - Endereço: Avenida Magalhães Barata, n° 992, Bairro: São Braz, Belém/PA, CEP: 66.060-281.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

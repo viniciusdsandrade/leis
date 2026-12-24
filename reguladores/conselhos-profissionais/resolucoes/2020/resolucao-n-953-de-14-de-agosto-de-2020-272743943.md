@@ -31,8 +31,51 @@ Maria Elizabeth Santana Borges
 
 Tabela de Valores das Referências Salariais
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Referência</p></td><td rowspan="1" colspan="1"><p>Valor (maio/2020)</p></td><td rowspan="1" colspan="1"><p>Referência</p></td><td rowspan="1" colspan="1"><p>Valor (maio/2020)</p></td></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>1.237,22</p></td><td rowspan="1" colspan="1"><p>37</p></td><td rowspan="1" colspan="1"><p>5.077,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>1.286,69</p></td><td rowspan="1" colspan="1"><p>38</p></td><td rowspan="1" colspan="1"><p>5.280,62</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>1.338,20</p></td><td rowspan="1" colspan="1"><p>39</p></td><td rowspan="1" colspan="1"><p>5.491,82</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>1.391,75</p></td><td rowspan="1" colspan="1"><p>40</p></td><td rowspan="1" colspan="1"><p>5.706,30</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>1.447,38</p></td><td rowspan="1" colspan="1"><p>41</p></td><td rowspan="1" colspan="1"><p>5.939,98</p></td></tr><tr><td rowspan="1" colspan="1"><p>6</p></td><td rowspan="1" colspan="1"><p>1.505,28</p></td><td rowspan="1" colspan="1"><p>42</p></td><td rowspan="1" colspan="1"><p>6.177,55</p></td></tr><tr><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"><p>1.565,49</p></td><td rowspan="1" colspan="1"><p>43</p></td><td rowspan="1" colspan="1"><p>6.424,65</p></td></tr><tr><td rowspan="1" colspan="1"><p>8</p></td><td rowspan="1" colspan="1"><p>1.628,08</p></td><td rowspan="1" colspan="1"><p>44</p></td><td rowspan="1" colspan="1"><p>6.681,65</p></td></tr><tr><td rowspan="1" colspan="1"><p>9</p></td><td rowspan="1" colspan="1"><p>1.693,25</p></td><td rowspan="1" colspan="1"><p>45</p></td><td rowspan="1" colspan="1"><p>6.948,96</p></td></tr><tr><td rowspan="1" colspan="1"><p>10</p></td><td rowspan="1" colspan="1"><p>1.760,96</p></td><td rowspan="1" colspan="1"><p>46</p></td><td rowspan="1" colspan="1"><p>7.226,93</p></td></tr><tr><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>1.831,38</p></td><td rowspan="1" colspan="1"><p>47</p></td><td rowspan="1" colspan="1"><p>7.515,95</p></td></tr><tr><td rowspan="1" colspan="1"><p>12</p></td><td rowspan="1" colspan="1"><p>1.904,64</p></td><td rowspan="1" colspan="1"><p>48</p></td><td rowspan="1" colspan="1"><p>7.816,60</p></td></tr><tr><td rowspan="1" colspan="1"><p>13</p></td><td rowspan="1" colspan="1"><p>1.980,81</p></td><td rowspan="1" colspan="1"><p>49</p></td><td rowspan="1" colspan="1"><p>8.129,22</p></td></tr><tr><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>2.060,07</p></td><td rowspan="1" colspan="1"><p>50</p></td><td rowspan="1" colspan="1"><p>8.454,40</p></td></tr><tr><td rowspan="1" colspan="1"><p>15</p></td><td rowspan="1" colspan="1"><p>2.142,47</p></td><td rowspan="1" colspan="1"><p>51</p></td><td rowspan="1" colspan="1"><p>8.792,61</p></td></tr><tr><td rowspan="1" colspan="1"><p>16</p></td><td rowspan="1" colspan="1"><p>2.228,21</p></td><td rowspan="1" colspan="1"><p>52</p></td><td rowspan="1" colspan="1"><p>9.144,28</p></td></tr><tr><td rowspan="1" colspan="1"><p>17</p></td><td rowspan="1" colspan="1"><p>2.317,26</p></td><td rowspan="1" colspan="1"><p>53</p></td><td rowspan="1" colspan="1"><p>9.510,08</p></td></tr><tr><td rowspan="1" colspan="1"><p>18</p></td><td rowspan="1" colspan="1"><p>2.409,97</p></td><td rowspan="1" colspan="1"><p>54</p></td><td rowspan="1" colspan="1"><p>9.890,50</p></td></tr><tr><td rowspan="1" colspan="1"><p>19</p></td><td rowspan="1" colspan="1"><p>2.506,40</p></td><td rowspan="1" colspan="1"><p>55</p></td><td rowspan="1" colspan="1"><p>10.286,14</p></td></tr><tr><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>2.606,68</p></td><td rowspan="1" colspan="1"><p>56</p></td><td rowspan="1" colspan="1"><p>10.697,54</p></td></tr><tr><td rowspan="1" colspan="1"><p>21</p></td><td rowspan="1" colspan="1"><p>2.710,91</p></td><td rowspan="1" colspan="1"><p>57</p></td><td rowspan="1" colspan="1"><p>11.125,47</p></td></tr><tr><td rowspan="1" colspan="1"><p>22</p></td><td rowspan="1" colspan="1"><p>2.819,37</p></td><td rowspan="1" colspan="1"><p>58</p></td><td rowspan="1" colspan="1"><p>11.570,45</p></td></tr><tr><td rowspan="1" colspan="1"><p>23</p></td><td rowspan="1" colspan="1"><p>2.932,15</p></td><td rowspan="1" colspan="1"><p>59</p></td><td rowspan="1" colspan="1"><p>12.033,27</p></td></tr><tr><td rowspan="1" colspan="1"><p>24</p></td><td rowspan="1" colspan="1"><p>3.049,44</p></td><td rowspan="1" colspan="1"><p>60</p></td><td rowspan="1" colspan="1"><p>12.514,61</p></td></tr><tr><td rowspan="1" colspan="1"><p>25</p></td><td rowspan="1" colspan="1"><p>3.171,36</p></td><td rowspan="1" colspan="1"><p>61</p></td><td rowspan="1" colspan="1"><p>13.015,17</p></td></tr><tr><td rowspan="1" colspan="1"><p>26</p></td><td rowspan="1" colspan="1"><p>3.298,25</p></td><td rowspan="1" colspan="1"><p>62</p></td><td rowspan="1" colspan="1"><p>13.535,83</p></td></tr><tr><td rowspan="1" colspan="1"><p>27</p></td><td rowspan="1" colspan="1"><p>3.430,20</p></td><td rowspan="1" colspan="1"><p>63</p></td><td rowspan="1" colspan="1"><p>14.077,21</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>3.564,14</p></td><td rowspan="1" colspan="1"><p>64</p></td><td rowspan="1" colspan="1"><p>14.640,30</p></td></tr><tr><td rowspan="1" colspan="1"><p>29</p></td><td rowspan="1" colspan="1"><p>3.710,06</p></td><td rowspan="1" colspan="1"><p>65</p></td><td rowspan="1" colspan="1"><p>15.225,95</p></td></tr><tr><td rowspan="1" colspan="1"><p>30</p></td><td rowspan="1" colspan="1"><p>3.858,46</p></td><td rowspan="1" colspan="1"><p>66</p></td><td rowspan="1" colspan="1"><p>15.834,97</p></td></tr><tr><td rowspan="1" colspan="1"><p>31</p></td><td rowspan="1" colspan="1"><p>4.012,84</p></td><td rowspan="1" colspan="1"><p>67</p></td><td rowspan="1" colspan="1"><p>16.468,40</p></td></tr><tr><td rowspan="1" colspan="1"><p>32</p></td><td rowspan="1" colspan="1"><p>4.173,33</p></td><td rowspan="1" colspan="1"><p>68</p></td><td rowspan="1" colspan="1"><p>17.127,09</p></td></tr><tr><td rowspan="1" colspan="1"><p>33</p></td><td rowspan="1" colspan="1"><p>4.340,27</p></td><td rowspan="1" colspan="1"><p>69</p></td><td rowspan="1" colspan="1"><p>17.812,16</p></td></tr><tr><td rowspan="1" colspan="1"><p>34</p></td><td rowspan="1" colspan="1"><p>4.513,87</p></td><td rowspan="1" colspan="1"><p>70</p></td><td rowspan="1" colspan="1"><p>18.525,53</p></td></tr><tr><td rowspan="1" colspan="1"><p>35</p></td><td rowspan="1" colspan="1"><p>4.694,45</p></td><td rowspan="1" colspan="1"><p>71</p></td><td rowspan="1" colspan="1"><p>19.265,62</p></td></tr><tr><td rowspan="1" colspan="1"><p>36</p></td><td rowspan="1" colspan="1"><p>4.882,23</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr></table>
+| Referência | Valor (maio/2020) | Referência | Valor (maio/2020) |
+| --- | --- | --- | --- |
+| 1 | 1.237,22 | 37 | 5.077,50 |
+| 2 | 1.286,69 | 38 | 5.280,62 |
+| 3 | 1.338,20 | 39 | 5.491,82 |
+| 4 | 1.391,75 | 40 | 5.706,30 |
+| 5 | 1.447,38 | 41 | 5.939,98 |
+| 6 | 1.505,28 | 42 | 6.177,55 |
+| 7 | 1.565,49 | 43 | 6.424,65 |
+| 8 | 1.628,08 | 44 | 6.681,65 |
+| 9 | 1.693,25 | 45 | 6.948,96 |
+| 10 | 1.760,96 | 46 | 7.226,93 |
+| 11 | 1.831,38 | 47 | 7.515,95 |
+| 12 | 1.904,64 | 48 | 7.816,60 |
+| 13 | 1.980,81 | 49 | 8.129,22 |
+| 14 | 2.060,07 | 50 | 8.454,40 |
+| 15 | 2.142,47 | 51 | 8.792,61 |
+| 16 | 2.228,21 | 52 | 9.144,28 |
+| 17 | 2.317,26 | 53 | 9.510,08 |
+| 18 | 2.409,97 | 54 | 9.890,50 |
+| 19 | 2.506,40 | 55 | 10.286,14 |
+| 20 | 2.606,68 | 56 | 10.697,54 |
+| 21 | 2.710,91 | 57 | 11.125,47 |
+| 22 | 2.819,37 | 58 | 11.570,45 |
+| 23 | 2.932,15 | 59 | 12.033,27 |
+| 24 | 3.049,44 | 60 | 12.514,61 |
+| 25 | 3.171,36 | 61 | 13.015,17 |
+| 26 | 3.298,25 | 62 | 13.535,83 |
+| 27 | 3.430,20 | 63 | 14.077,21 |
+| 28 | 3.564,14 | 64 | 14.640,30 |
+| 29 | 3.710,06 | 65 | 15.225,95 |
+| 30 | 3.858,46 | 66 | 15.834,97 |
+| 31 | 4.012,84 | 67 | 16.468,40 |
+| 32 | 4.173,33 | 68 | 17.127,09 |
+| 33 | 4.340,27 | 69 | 17.812,16 |
+| 34 | 4.513,87 | 70 | 18.525,53 |
+| 35 | 4.694,45 | 71 | 19.265,62 |
+| 36 | 4.882,23 |  |  |
 
 Tabela de Remuneração dos Cargos em Comissão
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Código</p></td><td rowspan="1" colspan="1"><p>Nomenclatura</p></td><td rowspan="1" colspan="1"><p>maio/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>CCG</p></td><td rowspan="1" colspan="1"><p>Coordenador Executivo</p></td><td rowspan="1" colspan="1"><p>11.444,37</p></td></tr><tr><td rowspan="1" colspan="1"><p>CFO</p></td><td rowspan="1" colspan="1"><p>Coordenador Financeiro</p></td><td rowspan="1" colspan="1"><p>11.444,37</p></td></tr><tr><td rowspan="1" colspan="1"><p>CCA</p></td><td rowspan="1" colspan="1"><p>Assessor Especial</p></td><td rowspan="1" colspan="1"><p>11.444,37</p></td></tr><tr><td rowspan="1" colspan="1"><p>CCA</p></td><td rowspan="1" colspan="1"><p>Assessor de Comunicação Social</p></td><td rowspan="1" colspan="1"><p>11.444,37</p></td></tr><tr><td rowspan="1" colspan="1"><p>CCA</p></td><td rowspan="1" colspan="1"><p>Assessor de Tecnologia da Informação</p></td><td rowspan="1" colspan="1"><p>11.444,37</p></td></tr></table>
+| Código | Nomenclatura | maio/2020 |
+| --- | --- | --- |
+| CCG | Coordenador Executivo | 11.444,37 |
+| CFO | Coordenador Financeiro | 11.444,37 |
+| CCA | Assessor Especial | 11.444,37 |
+| CCA | Assessor de Comunicação Social | 11.444,37 |
+| CCA | Assessor de Tecnologia da Informação | 11.444,37 |

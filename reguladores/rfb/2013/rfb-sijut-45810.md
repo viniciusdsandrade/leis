@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45810/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45810/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45810"
-sha256_texto: "26bd687e1f3cde9327bb0caa20b2f8b838b101e67b973a48de18a05f9282c1b4"
+sha256_texto: "66a7437ac7db2f59976357d941dda54ca26e9c78ac971c425522a1b439548f81"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 173, de 10 de setembro de 2013
@@ -27,4 +27,6 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE - PE, no uso das atrib
 
 PAULO JOSÉ ANTUNES DE LIRA
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidade </p>    </td>   </tr>   <tr>    <td>    <p>CHIVAS REGAL 12 YEARS</p>    </td>    <td>    <p>Caixas de 120 garrafas de 50    ml, 40 GL, idade 12 anos</p>    </td>    <td>    <p>32.400</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| CHIVAS REGAL 12 YEARS | Caixas de 120 garrafas de 50 ml, 40 GL, idade 12 anos | 32.400 |

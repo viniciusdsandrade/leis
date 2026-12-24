@@ -31,7 +31,9 @@ Considerando a Nota Técnica 65/2021, da Coordenação-Geral de Urgência - CGUR
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR MENSAL DE QUALIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PARCELAS PARA DEVOLUÇÃO DA QUALIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEVOLVIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>NOVA VIÇOSA</p></td>      <td rowspan="1" colspan="1"><p>292300</p></td>      <td rowspan="1" colspan="1"><p>7024207</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.794,00</p></td>      <td rowspan="1" colspan="1"><p>DA 10ª PARCELA DE 2019 ATÉ À 10ª PARCELA DE 2020</p></td>      <td rowspan="1" colspan="1"><p>R$ 114.322,00</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | CNES | DESCRIÇÃO | GESTÃO | VALOR MENSAL DE QUALIFICAÇÃO | PARCELAS PARA DEVOLUÇÃO DA QUALIFICAÇÃO | VALOR A SER DEVOLVIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | NOVA VIÇOSA | 292300 | 7024207 | USB | MUNICIPAL | R$ 8.794,00 | DA 10ª PARCELA DE 2019 ATÉ À 10ª PARCELA DE 2020 | R$ 114.322,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

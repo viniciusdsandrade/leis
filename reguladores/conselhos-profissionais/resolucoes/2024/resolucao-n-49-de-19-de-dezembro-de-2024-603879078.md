@@ -27,7 +27,14 @@ CONSIDERANDO a deliberação da Assembleia de Delegados Regionais, em reunião r
 
 **Art. 1º** - Aprovar a Proposta Orçamentária do Conselho Federal de Psicologia, para o ano de 2025 em REAIS (R$), como segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 77.972.770,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 78.560.790,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 588.020,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 78.560.790,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 78.560.790,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Crédito Adicional por Fonte ( Superávit Financeiro )</p></td>      <td rowspan="1" colspan="1"><p>R$ 22.851.750,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Orçamento Bruto</p></td>      <td rowspan="1" colspan="1"><p>R$ 101.412.540,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Receita Corrente</td><td>R$ 77.972.770,00</td><td>Despesa Corrente</td><td>R$ 78.560.790,00</td></tr>
+<tr><td>Receita de Capital</td><td>R$ 588.020,00</td><td>Despesa de Capital</td><td>R$ 0,00</td></tr>
+<tr><td>Receita Total</td><td>R$ 78.560.790,00</td><td>Despesa Total</td><td>R$ 78.560.790,00</td></tr>
+<tr><td colspan="3">Crédito Adicional por Fonte ( Superávit Financeiro )</td><td>R$ 22.851.750,00</td></tr>
+<tr><td colspan="3">Orçamento Bruto</td><td>R$ 101.412.540,00</td></tr>
+</table>
 
 **Art. 2º** Esta Resolução tem efeitos a partir de 1º de janeiro de 2025.
 

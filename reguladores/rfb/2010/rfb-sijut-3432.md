@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3432/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3432/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3432"
-sha256_texto: "503d891ba7e7932b7614a93d408a170a2323185fb4c9a2360965a2f3f7bf43bb"
+sha256_texto: "e68681eda506ce6452f2728ecc8e450cdd8df569272da4765f1216eac6e61dfe"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 6, de 19 de abril de 2010
@@ -31,4 +31,122 @@ ANEXO ÚNICO
 
 Nome do veículo: 313 CDI Sprinter Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 3550 mm) Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2150 cm³ Marca: Mercedes-Benz Fabricante: Mercedes-Benz Argentina S.A. Ano/modelo: 2010/2011 Nome do veículo: 413 CDI Sprinter Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 4025 mm) Capacidade de transporte: 20 (vinte) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2150 cm³ Marca: Mercedes-Benz Fabricante: Mercedes-Benz Argentina S.A. Ano/modelo: 2010/2011 Nome do veículo: 413 CDI Sprinter Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 4025 mm) Capacidade de transporte: 17 (dezessete) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2150 cm³ Marca: Mercedes-Benz Fabricante: Mercedes-Benz Argentina S.A. Ano/modelo: 2010/2011 Nome do veículo: 313 CDI Sprinter Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 3550 mm) Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2150 cm³ Marca: Mercedes-Benz Fabricante: Mercedes-Benz Argentina S.A. Ano/modelo: 2010/2011 Nome do veículo: 313 CDI Sprinter Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 3550 mm) Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2150 cm³ Marca: Mercedes-Benz Fabricante: Mercedes-Benz Argentina S.A. Ano/modelo: 2010/2011 Nome do veículo: 313 CDI Sprinter Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 3550 mm) Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2150 cm³ Marca: Mercedes-Benz Fabricante: Mercedes-Benz Argentina S.A. Ano/modelo: 2010/2011 Nome do veículo: 313 CDI Sprinter Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 3000 mm) Capacidade de transporte: 13 (treze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2150 cm³ Marca: Mercedes-Benz Fabricante: Mercedes-Benz Argentina S.A. Ano/modelo: 2010/2011 Nome do veículo: 313 CDI Sprinter Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 3000 mm) Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 2150 cm³ Marca: Mercedes-Benz Fabricante: Mercedes-Benz Argentina S.A. Ano/modelo: 2010/2011
 
-<table>      <tbody>        <tr>          <td>            <p>Nome             do veículo: 313 CDI Sprinter<br>            Versão: Micro-ônibus (transporte de passageiros, com entre eixos de             3550 mm)<br>            Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o             condutor<br>            Tipo de Ignição: por compressão a diesel<br>            Cilindradas: 2150 cm³<br>            Marca: Mercedes-Benz<br>            Fabricante: Mercedes-Benz Argentina S.A.<br>            Ano/modelo: 2010/2011</p>          </td>        </tr>        <tr>          <td>            <p>Nome             do veículo: 413 CDI Sprinter<br>            Versão: Micro-ônibus (transporte de passageiros, com entre eixos de             4025 mm)<br>            Capacidade de transporte: 20 (vinte) pessoas sentadas, incluindo o             condutor<br>            Tipo de Ignição: por compressão a diesel<br>            Cilindradas: 2150 cm³ Marca: Mercedes-Benz<br>            Fabricante: Mercedes-Benz Argentina S.A.<br>            Ano/modelo: 2010/2011</p>          </td>        </tr>        <tr>          <td>            <p>Nome             do veículo: 413 CDI Sprinter<br>            Versão: Micro-ônibus (transporte de passageiros, com entre eixos de             4025 mm)<br>            Capacidade de transporte: 17 (dezessete) pessoas sentadas, incluindo o             condutor<br>            Tipo de Ignição: por compressão a diesel<br>            Cilindradas: 2150 cm³ Marca: Mercedes-Benz<br>            Fabricante: Mercedes-Benz Argentina S.A.<br>            Ano/modelo: 2010/2011</p>          </td>        </tr>        <tr>          <td>            <p>Nome             do veículo: 313 CDI Sprinter<br>            Versão: Micro-ônibus (transporte de passageiros, com entre eixos de             3550 mm)<br>            Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o             condutor<br>            Tipo de Ignição: por compressão a diesel<br>            Cilindradas: 2150 cm³ Marca: Mercedes-Benz<br>            Fabricante: Mercedes-Benz Argentina S.A.<br>            Ano/modelo: 2010/2011</p>          </td>        </tr>        <tr>          <td>            <p>Nome             do veículo: 313 CDI Sprinter<br>            Versão: Micro-ônibus (transporte de passageiros, com entre eixos de             3550 mm)<br>            Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o             condutor<br>            Tipo de Ignição: por compressão a diesel<br>            Cilindradas: 2150 cm³<br>            Marca: Mercedes-Benz<br>            Fabricante: Mercedes-Benz Argentina S.A.<br>            Ano/modelo: 2010/2011</p>          </td>        </tr>        <tr>          <td>            <p>Nome             do veículo: 313 CDI Sprinter<br>            Versão: Micro-ônibus (transporte de passageiros, com entre eixos de             3550 mm)<br>            Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o             condutor<br>            Tipo de Ignição: por compressão a diesel<br>            Cilindradas: 2150 cm³<br>            Marca: Mercedes-Benz<br>            Fabricante: Mercedes-Benz Argentina S.A.<br>            Ano/modelo: 2010/2011</p>          </td>        </tr>        <tr>          <td>            <p>Nome             do veículo: 313 CDI Sprinter<br>            Versão: Micro-ônibus (transporte de passageiros, com entre eixos de             3000 mm)<br>            Capacidade de transporte: 13 (treze) pessoas sentadas, incluindo o             condutor<br>            Tipo de Ignição: por compressão a diesel<br>            Cilindradas: 2150 cm³ Marca: Mercedes-Benz<br>            Fabricante: Mercedes-Benz Argentina S.A.<br>            Ano/modelo: 2010/2011</p>          </td>        </tr>        <tr>          <td>            <p>Nome             do veículo: 313 CDI Sprinter<br>            Versão: Micro-ônibus (transporte de passageiros, com entre eixos de             3000 mm)<br>            Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o             condutor<br>            Tipo de Ignição: por compressão a diesel<br>            Cilindradas: 2150 cm³<br>            Marca: Mercedes-Benz<br>            Fabricante: Mercedes-Benz Argentina S.A.<br>            Ano/modelo: 2010/2011</p>          </td>        </tr>      </tbody>    </table>
+Nome do veículo: 313 CDI Sprinter
+
+Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 3550 mm)
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2150 cm³
+
+Marca: Mercedes-Benz
+
+Fabricante: Mercedes-Benz Argentina S.A.
+
+Ano/modelo: 2010/2011
+
+Nome do veículo: 413 CDI Sprinter
+
+Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 4025 mm)
+
+Capacidade de transporte: 20 (vinte) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2150 cm³ Marca: Mercedes-Benz
+
+Fabricante: Mercedes-Benz Argentina S.A.
+
+Ano/modelo: 2010/2011
+
+Nome do veículo: 413 CDI Sprinter
+
+Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 4025 mm)
+
+Capacidade de transporte: 17 (dezessete) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2150 cm³ Marca: Mercedes-Benz
+
+Fabricante: Mercedes-Benz Argentina S.A.
+
+Ano/modelo: 2010/2011
+
+Nome do veículo: 313 CDI Sprinter
+
+Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 3550 mm)
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2150 cm³ Marca: Mercedes-Benz
+
+Fabricante: Mercedes-Benz Argentina S.A.
+
+Ano/modelo: 2010/2011
+
+Nome do veículo: 313 CDI Sprinter
+
+Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 3550 mm)
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2150 cm³
+
+Marca: Mercedes-Benz
+
+Fabricante: Mercedes-Benz Argentina S.A.
+
+Ano/modelo: 2010/2011
+
+Nome do veículo: 313 CDI Sprinter
+
+Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 3550 mm)
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2150 cm³
+
+Marca: Mercedes-Benz
+
+Fabricante: Mercedes-Benz Argentina S.A.
+
+Ano/modelo: 2010/2011
+
+Nome do veículo: 313 CDI Sprinter
+
+Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 3000 mm)
+
+Capacidade de transporte: 13 (treze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2150 cm³ Marca: Mercedes-Benz
+
+Fabricante: Mercedes-Benz Argentina S.A.
+
+Ano/modelo: 2010/2011
+
+Nome do veículo: 313 CDI Sprinter
+
+Versão: Micro-ônibus (transporte de passageiros, com entre eixos de 3000 mm)
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2150 cm³
+
+Marca: Mercedes-Benz
+
+Fabricante: Mercedes-Benz Argentina S.A.
+
+Ano/modelo: 2010/2011

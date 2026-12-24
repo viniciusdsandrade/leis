@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria SDCI/ME nº 05, de 16 de janeiro de 2019, os respectivos modelos de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Antena com refletor parabólico para transmissão e recepção de dados ponto a ponto</p></td><td><p>UHP-5800-25-03-DP</p><p>UHP-5800-30-06-DP</p><p>UHP-5800-32-09-DP</p><p>UHP-5800-35-12-DP</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Antena com refletor parabólico para transmissão e recepção de dados ponto a ponto | UHP-5800-25-03-DP<br>UHP-5800-30-06-DP<br>UHP-5800-32-09-DP<br>UHP-5800-35-12-DP |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

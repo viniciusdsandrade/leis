@@ -31,7 +31,9 @@ I - o item 10.0 do Anexo IV:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>10.0</p> </td> <td> <p>03.010.00</p> </td> <td> <p>2202</p> </td> <td> <p>Refrigerantes em garrafa com capacidade igual ou superior a 600 ml, exceto os classificados no CEST 03.011.01</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 10.0 | 03.010.00 | 2202 | Refrigerantes em garrafa com capacidade igual ou superior a 600 ml, exceto os classificados no CEST 03.011.01 |
 
 ”;
 
@@ -39,7 +41,9 @@ II - o item 11.0 do Anexo IV:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>11.0</p> </td> <td> <p>03.011.00</p> </td> <td> <p>2202</p> </td> <td> <p>Demais refrigerantes, exceto os classificados no CEST 03.010.00 e 03.011.01</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 11.0 | 03.011.00 | 2202 | Demais refrigerantes, exceto os classificados no CEST 03.010.00 e 03.011.01 |
 
 ”.
 
@@ -47,7 +51,9 @@ II - o item 11.0 do Anexo IV:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>11.1</p> </td> <td> <p>03.011.01</p> </td> <td> <p>2202</p> </td> <td> <p>Espumantes sem álcool</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 11.1 | 03.011.01 | 2202 | Espumantes sem álcool |
 
 ”.
 

@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>PROPONENTE</p></td><td><p>EMAD I</p></td><td><p>VALOR ANUAL EMAD I</p><p>R$</p></td><td><p>VALOR TOTAL ANUAL</p><p>R$</p></td></tr><tr><td><p>SP</p></td><td><p>350960</p></td><td><p>Campo Limpo Paulista</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>600.000,00</p></td><td><p>600.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | PROPONENTE | EMAD I | VALOR ANUAL EMAD I<br>R$ | VALOR TOTAL ANUAL<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | 350960 | Campo Limpo Paulista | Municipal | 1 | 600.000,00 | 600.000,00 |

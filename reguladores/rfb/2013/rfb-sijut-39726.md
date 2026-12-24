@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39726/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39726/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39726"
-sha256_texto: "2264a7e64ec07858ae8b9ff31ed57733e22f09b0d56e699c138bce24aec65201"
+sha256_texto: "68ca8cb7a0f28dd71d231ec4f2fefb626c0ce36195119fed2c8ab17241d436ae"
 baixado_em: "2026-10-21"
 ---
 # Portaria RFB nº 228, de 26 de fevereiro de 2013
@@ -27,7 +27,9 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confe
 
 Anexo VII - Inspetorias da Receita Federal do Brasil de Classes “A” e “B”
 
-<table>   <tr>    <td>    <p>Região Fiscal </p>    </td>    <td>    <p>Unidade Jurisdicionante </p>    </td>    <td>    <p>Localidade </p>    </td>    <td>    <p>UF </p>    </td>    <td>    <p>Classe </p>    </td>   </tr>   <tr>    <td>    <p>2a. </p>    </td>    <td>    <p>DRF - Macapá (AP) </p>    </td>    <td>    <p>Almeirim </p>    </td>    <td>    <p>PA </p>    </td>    <td>    <p>B </p>    </td>   </tr>  </table>
+| Região Fiscal | Unidade Jurisdicionante | Localidade | UF | Classe |
+| --- | --- | --- | --- | --- |
+| 2a. | DRF - Macapá (AP) | Almeirim | PA | B |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

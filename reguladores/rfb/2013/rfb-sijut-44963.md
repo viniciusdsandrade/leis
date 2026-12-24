@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44963/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44963/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44963"
-sha256_texto: "2d83c860eb4b0afece9123386fe97a10076c3c1b10a70c7d2325bf541e58b777"
+sha256_texto: "b9efc65d5822a0426384545f98fc30a8a53ebfd1342d6d4beed041a9a3a7385c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 220, de 15 de agosto de 2013
@@ -25,6 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso da atribuição
 
 Artigo único. Canceladas as inscrições no Cadastro de Pessoa Física (CPF) abaixo identificadas, tendo em vista a constatação de multiplicidade de inscrição, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>LUIS CLAUDIO TEIXEIRA </p>    </td>    <td>    <p>027.916.821-71 </p>    </td>    <td>    <p>11089.720025/2013-40 </p>    </td>   </tr>   <tr>    <td>    <p>LUIZ CLAUDIO DE TEIXEIRA </p>    </td>    <td>    <p>035.710.071-90 </p>    </td>    <td>    <p>11089.720025/2013-40 </p>    </td>   </tr>   <tr>    <td>    <p>LUIZ CLAUDIO DE TEIXEIRA </p>    </td>    <td>    <p>041.286.121-62 </p>    </td>    <td>    <p>11089.720025/2013-40 </p>    </td>   </tr>   <tr>    <td>    <p>JOÃO CARLOS DE TEIXEIRA </p>    </td>    <td>    <p>035.699.211-07 </p>    </td>    <td>    <p>11089.720034/2013-31 </p>    </td>   </tr>   <tr>    <td>    <p>DANIEL DE VENÂNCIO ALVES </p>    </td>    <td>    <p>036.192.601-41 </p>    </td>    <td>    <p>11089.720035/2013-85 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| LUIS CLAUDIO TEIXEIRA | 027.916.821-71 | 11089.720025/2013-40 |
+| LUIZ CLAUDIO DE TEIXEIRA | 035.710.071-90 | 11089.720025/2013-40 |
+| LUIZ CLAUDIO DE TEIXEIRA | 041.286.121-62 | 11089.720025/2013-40 |
+| JOÃO CARLOS DE TEIXEIRA | 035.699.211-07 | 11089.720034/2013-31 |
+| DANIEL DE VENÂNCIO ALVES | 036.192.601-41 | 11089.720035/2013-85 |
 
 ARTHUR CEZAR ROCHA CAZELLA

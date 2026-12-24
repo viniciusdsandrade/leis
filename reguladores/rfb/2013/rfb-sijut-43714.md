@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43714/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43714/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43714"
-sha256_texto: "b3d6835670ccd192fd98614b5ca22fdcd2559a8d6812745d1eb77a7efa1787f8"
+sha256_texto: "2562c4b4d6b3ddfb1f3f3067c8b6780291686bb1a9d364047de82a9ebf187817"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/BSB nº 36, de 10 de julho de 2013
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>00.484.147/0001-02</p>    </td>   </tr>   <tr>    <td>    <p>00.795.053/0001-46</p>    </td>   </tr>   <tr>    <td>    <p>26.485.888/0001-93 </p>    </td>   </tr>  </table>
+00.484.147/0001-02
+
+00.795.053/0001-46
+
+26.485.888/0001-93

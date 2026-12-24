@@ -33,8 +33,27 @@ Diretor-Presidente
 
 ANEXO I - DENOMINAÇÕES INCLUÍDAS À LISTA DE DCB
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Nº DCB</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO COMUM BRASILEIRA</p></td>      <td rowspan="1" colspan="1"><p>CAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>12690</p></td>      <td rowspan="1" colspan="1"><p>alfaefbemalenograstim</p></td>      <td rowspan="1" colspan="1"><p>2200269-79-8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>12691</p></td>      <td rowspan="1" colspan="1"><p>concizumabe</p></td>      <td rowspan="1" colspan="1"><p>1312299-39-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>12692</p></td>      <td rowspan="1" colspan="1"><p>miriquizumabe</p></td>      <td rowspan="1" colspan="1"><p>1884201-71-1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>12693</p></td>      <td rowspan="1" colspan="1"><p>avacopana</p></td>      <td rowspan="1" colspan="1"><p>1346623-17-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>12694</p></td>      <td rowspan="1" colspan="1"><p>cloridrato de imeglimina</p></td>      <td rowspan="1" colspan="1"><p>2650481-44-8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>12695</p></td>      <td rowspan="1" colspan="1"><p>dicloridrato de berotralstate</p></td>      <td rowspan="1" colspan="1"><p>1809010-52-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>12696</p></td>      <td rowspan="1" colspan="1"><p>dicloridrato de ravidasvir</p></td>      <td rowspan="1" colspan="1"><p>1303533-81-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>12697</p></td>      <td rowspan="1" colspan="1"><p>gatifloxacino hemi-hidratado</p></td>      <td rowspan="1" colspan="1"><p>404858-36-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>12698</p></td>      <td rowspan="1" colspan="1"><p>hemissulfato de rimegepanto sesqui-hidratado</p></td>      <td rowspan="1" colspan="1"><p>1374024-48-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>12699</p></td>      <td rowspan="1" colspan="1"><p>pirtobrutinibe</p></td>      <td rowspan="1" colspan="1"><p>2101700-15-4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>12700</p></td>      <td rowspan="1" colspan="1"><p><em>Rheum rhaponticum</em>L.</p></td>      <td rowspan="1" colspan="1"><p>[Ref. 13]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>12701</p></td>      <td rowspan="1" colspan="1"><p>vutrisirana sódica</p></td>      <td rowspan="1" colspan="1"><p>1867163-55-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>12702</p></td>      <td rowspan="1" colspan="1"><p>amespro fluornicotinamida (18 F)</p></td>      <td rowspan="1" colspan="1"><p>2093321-19-6</p></td>     </tr>    </tbody>   </table>
+| Item | Nº DCB | DENOMINAÇÃO COMUM BRASILEIRA | CAS |
+| --- | --- | --- | --- |
+| 1 | 12690 | alfaefbemalenograstim | 2200269-79-8 |
+| 2 | 12691 | concizumabe | 1312299-39-0 |
+| 3 | 12692 | miriquizumabe | 1884201-71-1 |
+| 4 | 12693 | avacopana | 1346623-17-3 |
+| 5 | 12694 | cloridrato de imeglimina | 2650481-44-8 |
+| 6 | 12695 | dicloridrato de berotralstate | 1809010-52-3 |
+| 7 | 12696 | dicloridrato de ravidasvir | 1303533-81-4 |
+| 8 | 12697 | gatifloxacino hemi-hidratado | 404858-36-2 |
+| 9 | 12698 | hemissulfato de rimegepanto sesqui-hidratado | 1374024-48-2 |
+| 10 | 12699 | pirtobrutinibe | 2101700-15-4 |
+| 11 | 12700 | *Rheum rhaponticum*L. | [Ref. 13] |
+| 12 | 12701 | vutrisirana sódica | 1867163-55-0 |
+| 13 | 12702 | amespro fluornicotinamida (18 F) | 2093321-19-6 |
 
 ANEXO II - DENOMINAÇÕES DA LISTA DE DCB QUE SOFRERAM ALTERAÇÕES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>De:</p></td>      <td rowspan="1" colspan="3"><p>Para:</p></td>      <td rowspan="1" colspan="1"><p>Justificativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DCB</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO COMUM BRASILEIRA</p></td>      <td rowspan="1" colspan="1"><p>Nº CAS</p></td>      <td rowspan="1" colspan="1"><p>Nº DCB</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO COMUM BRASILEIRA</p></td>      <td rowspan="1" colspan="1"><p>Nº CAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04407</p></td>      <td rowspan="1" colspan="1"><p>gatifloxacino</p></td>      <td rowspan="1" colspan="1"><p>160738-57-8</p></td>      <td rowspan="1" colspan="1"><p>04407</p></td>      <td rowspan="1" colspan="1"><p>gatifloxacino</p></td>      <td rowspan="1" colspan="1"><p>112811-59-3</p></td>      <td rowspan="1" colspan="1"><p>adequação do CAS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">De:</td><td colspan="3">Para:</td><td>Justificativa</td></tr>
+<tr><td>Nº DCB</td><td>DENOMINAÇÃO COMUM BRASILEIRA</td><td>Nº CAS</td><td>Nº DCB</td><td>DENOMINAÇÃO COMUM BRASILEIRA</td><td>Nº CAS</td><td></td></tr>
+<tr><td>04407</td><td>gatifloxacino</td><td>160738-57-8</td><td>04407</td><td>gatifloxacino</td><td>112811-59-3</td><td>adequação do CAS</td></tr>
+</table>

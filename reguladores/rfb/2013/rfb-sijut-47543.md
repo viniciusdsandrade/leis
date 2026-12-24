@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47543/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47543/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47543"
-sha256_texto: "a4c3db08e55cad078314f0da6e9d9aa3c5f6280dafab64b9d4d75354bb0e6d00"
+sha256_texto: "d2bd643d64c2e8955df9d653bdf5e6032eeb1289d275a282ff172c4ec17b9399"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 35, de 4 de novembro de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.163.986/0001-10 </p>    </td>    <td>    <p>47.960.950/0001-21 </p>    </td>   </tr>  </table>
+| 00.163.986/0001-10 | 47.960.950/0001-21 |
+| --- | --- |

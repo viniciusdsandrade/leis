@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70154/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70154/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70154"
-sha256_texto: "8be0f9fdfe58dbb435d780627a831008da5bc4e074c7a80271febfb734d86bfe"
+sha256_texto: "f23f0470db7b852df70e3665f933db76ae99b3b651c246159062a4b1a393e83e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CRU nº 14, de 7 de dezembro de 2015
@@ -27,6 +27,62 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CARUARU-PE, no uso da at
 
 a
 
-<table>  		<col>  		<tr>  			<td>  				<p>101.185.534-88  				MATILDE MARIA DE LIMA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>101.185.544-50  				JOSE DE LIMA FILHO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>101.185.554-21  				LUCIANA MARIA DE LIMA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>101.193.224-55  				ADEILDA MARIA DOS SANTOS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>101.193.234-27  				MARIA ALICE DOS SANTOS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>101.193.244-07  				PEDRO JOSE DE LIMA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>101.199.174-83  				CICERO FERREIRA DOS SANTOS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>098.694.244-81  				JOSE JACINTO PEREIRA BARBOSA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>098.718.944-14  				EDITE MARIA DA SILVA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>098.718.954-96  				MARIA JULIETA FERREIRA DA SILVA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>098.770.354-48  				MARIA DA PAZ MEDEIROS DE SOUZA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>098.770.364-10  				MARIA DE JESUS PEREIRA CAMPOS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>098.770.384-63  				LUZINETE MARIA DA SILVA FERRAZ</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>098.809.074-00  				JOSE ARMANDO DA SILVA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>098.809.234-48  				LUIZ HELENO FERREIRA DOS SANTOS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>099.505.174-78  				MARCIEL PERREIRA DA SILVA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>100.250.824-00  				MARIA JOSE DE MEDEIROS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>100.302.314.26  				MARIA ALZENIR BARBOSA DE LIMA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>100.302.324-06  				ROSA MARIA DA SILVA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>100.452.674-13  				DAMIANA DOS ANJOS SILVA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>100.551.604-92  				JOSE ELOI MARQUES DA SILVA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>100.551.614-64  				FILOMENA MARIA DE JESUS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>100.612.294-07  				JULIA BARBOSA DE MELO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>100.612.304-05  				MARIA HELENA BARBOSA LEITE</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>100.882.344-95  				JOSE CARLOS DO NASCIMENTO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>101.000.734-33  				MARIVALDO DA SILVA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>101.000.744-05  				TEREZA RAQUEL PEREIRA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>101.053.004-62  				MANUELA PEREIRA DE LIMA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>101.053.024-06  				MARIA JOSE VIEIRA DE MELO   				</p>  			</td>  		</tr>  	</table>
+101.185.534-88 MATILDE MARIA DE LIMA
+
+101.185.544-50 JOSE DE LIMA FILHO
+
+101.185.554-21 LUCIANA MARIA DE LIMA
+
+101.193.224-55 ADEILDA MARIA DOS SANTOS
+
+101.193.234-27 MARIA ALICE DOS SANTOS
+
+101.193.244-07 PEDRO JOSE DE LIMA
+
+101.199.174-83 CICERO FERREIRA DOS SANTOS
+
+098.694.244-81 JOSE JACINTO PEREIRA BARBOSA
+
+098.718.944-14 EDITE MARIA DA SILVA
+
+098.718.954-96 MARIA JULIETA FERREIRA DA SILVA
+
+098.770.354-48 MARIA DA PAZ MEDEIROS DE SOUZA
+
+098.770.364-10 MARIA DE JESUS PEREIRA CAMPOS
+
+098.770.384-63 LUZINETE MARIA DA SILVA FERRAZ
+
+098.809.074-00 JOSE ARMANDO DA SILVA
+
+098.809.234-48 LUIZ HELENO FERREIRA DOS SANTOS
+
+099.505.174-78 MARCIEL PERREIRA DA SILVA
+
+100.250.824-00 MARIA JOSE DE MEDEIROS
+
+100.302.314.26 MARIA ALZENIR BARBOSA DE LIMA
+
+100.302.324-06 ROSA MARIA DA SILVA
+
+100.452.674-13 DAMIANA DOS ANJOS SILVA
+
+100.551.604-92 JOSE ELOI MARQUES DA SILVA
+
+100.551.614-64 FILOMENA MARIA DE JESUS
+
+100.612.294-07 JULIA BARBOSA DE MELO
+
+100.612.304-05 MARIA HELENA BARBOSA LEITE
+
+100.882.344-95 JOSE CARLOS DO NASCIMENTO
+
+101.000.734-33 MARIVALDO DA SILVA
+
+101.000.744-05 TEREZA RAQUEL PEREIRA
+
+101.053.004-62 MANUELA PEREIRA DE LIMA
+
+101.053.024-06 MARIA JOSE VIEIRA DE MELO
 
 HERBERT CAVALCANTE VASCONCÉLOS

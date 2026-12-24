@@ -27,6 +27,10 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Julia Abreu Coelho</p></td>      <td rowspan="1" colspan="1"><p>8,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Stefani Ehmke Agra</p></td>      <td rowspan="1" colspan="1"><p>8,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Gabriela Zanella Leal</p></td>      <td rowspan="1" colspan="1"><p>8,80</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Julia Abreu Coelho | 8,96 |
+| 2º | Stefani Ehmke Agra | 8,83 |
+| 3º | Gabriela Zanella Leal | 8,80 |
 
 CARLA CERDOTE DA SILVA

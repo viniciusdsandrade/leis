@@ -39,7 +39,9 @@ Diretor-Presidente
 
 ANEXO I À MINUTA DE NORMAANEXO I DA RESOLUÇÃO NORMATIVA Nº 465/2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCEDIMENTO</p></td>      <td rowspan="1" colspan="1"><p>SUBGRUPO</p></td>      <td rowspan="1" colspan="1"><p>GRUPO</p></td>      <td rowspan="1" colspan="1"><p>CAPÍTULO</p></td>      <td rowspan="1" colspan="1"><p>OD</p></td>      <td rowspan="1" colspan="1"><p>AMB</p></td>      <td rowspan="1" colspan="1"><p>HCO</p></td>      <td rowspan="1" colspan="1"><p>HSO</p></td>      <td rowspan="1" colspan="1"><p>REF</p></td>      <td rowspan="1" colspan="1"><p>PAC</p></td>      <td rowspan="1" colspan="1"><p>DUT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ECOBRONCOSCOPIA COM PUNÇÃO ASPIRATIVA COM AGULHA FINA (COM DIRETRIZ DE UTILIZAÇÃO)</p></td>      <td rowspan="1" colspan="1"><p>ENDOSCOPIA DIAGNÓSTICA OU INTERVENCIONISTA</p></td>      <td rowspan="1" colspan="1"><p>ENDOSCÓPICO</p></td>      <td rowspan="1" colspan="1"><p>PROCEDIMENTOS CIRÚRGICOS E INVASIVOS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>HCO</p></td>      <td rowspan="1" colspan="1"><p>HSO</p></td>      <td rowspan="1" colspan="1"><p>REF</p></td>      <td rowspan="1" colspan="1"><p>PAC</p></td>      <td rowspan="1" colspan="1"><p>165</p></td>     </tr>    </tbody>   </table>
+| PROCEDIMENTO | SUBGRUPO | GRUPO | CAPÍTULO | OD | AMB | HCO | HSO | REF | PAC | DUT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ECOBRONCOSCOPIA COM PUNÇÃO ASPIRATIVA COM AGULHA FINA (COM DIRETRIZ DE UTILIZAÇÃO) | ENDOSCOPIA DIAGNÓSTICA OU INTERVENCIONISTA | ENDOSCÓPICO | PROCEDIMENTOS CIRÚRGICOS E INVASIVOS |  |  | HCO | HSO | REF | PAC | 165 |
 
 ANEXO II DA RESOLUÇÃO NORMATIVA Nº 465/2021
 

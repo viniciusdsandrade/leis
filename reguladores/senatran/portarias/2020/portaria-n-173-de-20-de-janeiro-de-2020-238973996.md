@@ -105,7 +105,16 @@ Sr. Diretor do Departamento Nacional de Trânsito (DENATRAN),
 
 [razão social da empresa], [CNPJ], [endereço], CEP \_\_\_\_\_\_\_, Telefone: \_\_\_\_\_\_\_\_, Email: \_\_\_\_\_\_\_\_\_\_ por intermédio de seu representante legal, vem solicitar, nos termos da Resolução CONTRAN nº 632, de 2016, que seja analisada a proposta de instalação de ( ) Instituição Técnica Licenciada (ITL) ( ) Entidade Técnica Pública ou Paraestatal (ETP), no Município de \_\_\_\_\_\_\_\_\_\_\_\_\_, Estado \_\_\_\_\_\_ para a seguinte área de atuação:
 
-<table><tr></tr><tr><td><p><em>Nº</em></p></td><td><p><em>DESCRIÇÃO DA ÁREA DE ATUAÇÃO</em></p></td><td><p><em>OPÇÃO</em></p><p><em>(assinalar)</em></p></td></tr><tr><td><p><em>1</em></p></td><td><p><em>Inspeção de segurança em motocicletas e assemelhados.</em></p></td><td><p><em>Sim ( )</em></p><p><em>Não ( )</em></p></td></tr><tr><td><p><em>2</em></p></td><td><p><em>Inspeção de segurança em veículos rodoviários com peso bruto total (PBT) até 3.500kg - modificação, fabricação, artesanal e recuperados de sinistro.</em></p></td><td><p><em>Sim ( )</em></p><p><em>Não ( )</em></p></td></tr><tr><td><p><em>3</em></p></td><td><p><em>Inspeção de segurança em veículos rodoviários com peso bruto total (PBT) acima de 3.500kg - modificação, fabricação, artesanal e recuperados de sinistro.</em></p></td></tr><tr><td><p><em>3.1</em></p></td><td><p><em>Veículos automotores</em></p></td><td><p><em>Sim ( )</em></p><p><em>Não ( )</em></p></td></tr><tr><td><p><em>3.2</em></p></td><td><p><em>Veículos rebocáveis</em></p></td><td><p><em>Sim ( )</em></p><p><em>Não ( )</em></p></td></tr><tr><td><p><em>4</em></p></td><td><p><em>Inspeção Técnica Veicular (ITV) nos veículos de transporte rodoviário internacional de cargas e passageiros, conforme Resolução CONTRAN nº 359, de 29 de setembro de 2010.</em></p></td><td><p><em>Sim ( )</em></p><p><em>Não ( )</em></p></td></tr><tr><td><p><em>5</em></p></td><td><p><em>Inspeção de segurança nos veículos de transporte coletivo de passageiros regulamentados pela Agência Nacional de Transportes Terrestres (ANTT)</em></p></td><td><p><em>Sim ( )</em></p><p><em>Não ( )</em></p></td></tr><tr><td><p><em>Nome(s) do(s) responsável(is) técnico(s) e respectivo(s) registro(s) no CREA:</em></p></td></tr><tr><td><p></p></td></tr></table>
+| *Nº* | *DESCRIÇÃO DA ÁREA DE ATUAÇÃO* | *OPÇÃO*<br>*(assinalar)* |
+| --- | --- | --- |
+| *1* | *Inspeção de segurança em motocicletas e assemelhados.* | *Sim ( )*<br>*Não ( )* |
+| *2* | *Inspeção de segurança em veículos rodoviários com peso bruto total (PBT) até 3.500kg - modificação, fabricação, artesanal e recuperados de sinistro.* | *Sim ( )*<br>*Não ( )* |
+| *3* | *Inspeção de segurança em veículos rodoviários com peso bruto total (PBT) acima de 3.500kg - modificação, fabricação, artesanal e recuperados de sinistro.* |  |
+| *3.1* | *Veículos automotores* | *Sim ( )*<br>*Não ( )* |
+| *3.2* | *Veículos rebocáveis* | *Sim ( )*<br>*Não ( )* |
+| *4* | *Inspeção Técnica Veicular (ITV) nos veículos de transporte rodoviário internacional de cargas e passageiros, conforme Resolução CONTRAN nº 359, de 29 de setembro de 2010.* | *Sim ( )*<br>*Não ( )* |
+| *5* | *Inspeção de segurança nos veículos de transporte coletivo de passageiros regulamentados pela Agência Nacional de Transportes Terrestres (ANTT)* | *Sim ( )*<br>*Não ( )* |
+| *Nome(s) do(s) responsável(is) técnico(s) e respectivo(s) registro(s) no CREA:* |  |  |
 
 [Local],\_\_\_\_\_de\_\_\_\_\_\_\_\_\_de\_\_\_\_\_\_.
 
@@ -123,7 +132,7 @@ Sr. Diretor do Departamento Nacional de Trânsito (DENATRAN),
 
 Declaro que toda a documentação encontra-se válida e que [não houve/houve as seguintes] alterações nas instalações físicas, nos equipamentos e no quadro técnico e societário da empresa, desde seu último período de licenciamento.
 
-<table><tr></tr><tr><td><p><em>(LISTAR NESTE QUADRO AS ALTERAÇÕES OCORRIDAS NA EMPRESA DESDE O ÚLTIMO PERÍODO DE LICENCIAMENTO, SE APLICÁVEL, E ENCAMINHAR DOCUMENTAÇÃO COMPROBATÓRIA).</em></p></td></tr></table>
+*(LISTAR NESTE QUADRO AS ALTERAÇÕES OCORRIDAS NA EMPRESA DESDE O ÚLTIMO PERÍODO DE LICENCIAMENTO, SE APLICÁVEL, E ENCAMINHAR DOCUMENTAÇÃO COMPROBATÓRIA).*
 
 Declaro, por fim, que as informações acima prestadas são verdadeiras e assumo a inteira responsabilidade por elas, ciente de que a prestação de informações não verdadeiras incorre na aplicação das sanções administrativas estabelecidas no Anexo da Resolução CONTRAN nº 632, de 30 de novembro de 2016.
 

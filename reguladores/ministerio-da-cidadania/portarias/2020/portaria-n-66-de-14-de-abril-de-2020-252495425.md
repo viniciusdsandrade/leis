@@ -33,12 +33,22 @@ AYRTON GALICIANI MARTINELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>044911</p></td><td><p>Sociedade Masculina</p></td><td><p>Arte em Marketing Projetos e Eventos Ltda.</p></td><td><p>Apresentação de um novo trabalho, para a Cia Sociedade Masculina, com apresentações em São Paulo, Rio de Janeiro, Belo Horizonte e Curitiba.</p></td><td><p>382.736,00</p></td></tr><tr><td><p>102936</p></td><td><p>Espelho da Arte - A Atriz e seu Tempo</p></td><td><p>Olho D´água Cultura LTDA ME</p></td><td><p>Exposição (fotos, vídeos, figurinos e objetos) sobre o trabalho da atriz Regina Duarte.</p></td><td><p>1.111.000,00</p></td></tr><tr><td><p>064329</p></td><td><p>Fazendo Minha História</p></td><td><p>Clarissa de Toledo Temer Lulia</p></td><td><p>Doação de uma biblioteca infantil a cada instituição, capacitação de colaboradores, criação de livro, desenvolvimento de atividades com contadores de histórias.</p></td><td><p>225.050,92</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 044911 | Sociedade Masculina | Arte em Marketing Projetos e Eventos Ltda. | Apresentação de um novo trabalho, para a Cia Sociedade Masculina, com apresentações em São Paulo, Rio de Janeiro, Belo Horizonte e Curitiba. | 382.736,00 |
+| 102936 | Espelho da Arte - A Atriz e seu Tempo | Olho D´água Cultura LTDA ME | Exposição (fotos, vídeos, figurinos e objetos) sobre o trabalho da atriz Regina Duarte. | 1.111.000,00 |
+| 064329 | Fazendo Minha História | Clarissa de Toledo Temer Lulia | Doação de uma biblioteca infantil a cada instituição, capacitação de colaboradores, criação de livro, desenvolvimento de atividades com contadores de histórias. | 225.050,92 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>106843</p></td><td><p>Caravana da Música - ano 2011</p></td><td><p>Instituto Sol da Liberdade</p></td><td><p>Oficinas de ritmos (música instrumental) e danças locais.</p></td><td><p>1.200.000,00</p></td></tr><tr><td><p>095679</p></td><td><p>A formação das elites rurais do Ribeirão do Amparo e do Rio Jacaré</p></td><td><p>Mário Lara Leite</p></td><td><p>Publicação de um livro sobre o povoamento de uma região da Comarca do Rio das Mortes.</p></td><td><p>83.000,00</p></td></tr><tr><td><p>111094</p></td><td><p>VELHO CHICO Ilustrado</p></td><td><p>Otoniel Fernandes Neto</p></td><td><p>Editar e publicar um livro de arte ilustrado bilíngue português e espanhol, inspirado na cultura, história e na paisagem do Rio São Francisco.</p></td><td><p>307.140,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 106843 | Caravana da Música - ano 2011 | Instituto Sol da Liberdade | Oficinas de ritmos (música instrumental) e danças locais. | 1.200.000,00 |
+| 095679 | A formação das elites rurais do Ribeirão do Amparo e do Rio Jacaré | Mário Lara Leite | Publicação de um livro sobre o povoamento de uma região da Comarca do Rio das Mortes. | 83.000,00 |
+| 111094 | VELHO CHICO Ilustrado | Otoniel Fernandes Neto | Editar e publicar um livro de arte ilustrado bilíngue português e espanhol, inspirado na cultura, história e na paisagem do Rio São Francisco. | 307.140,00 |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>067609</p></td><td><p>Orquestra Viva de Belo Jardim</p></td><td><p>Coral Moura</p></td><td><p>Orquestra de Câmara, com 21 músicos e uma maestrina, além contará com a participação de três professores de música para a realização das oficinas técnicas.</p></td><td><p>117.493,28</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 067609 | Orquestra Viva de Belo Jardim | Coral Moura | Orquestra de Câmara, com 21 músicos e uma maestrina, além contará com a participação de três professores de música para a realização das oficinas técnicas. | 117.493,28 |

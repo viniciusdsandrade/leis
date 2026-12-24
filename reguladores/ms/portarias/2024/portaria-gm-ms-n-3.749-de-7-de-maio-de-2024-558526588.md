@@ -41,4 +41,15 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Bom Jesus da Serra</p></td>      <td rowspan="1" colspan="1"><p>290395</p></td>      <td rowspan="1" colspan="1"><p>R$ 21.043,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Ibiá</p></td>      <td rowspan="1" colspan="1"><p>312950</p></td>      <td rowspan="1" colspan="1"><p>R$ 32.689,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Itabirito</p></td>      <td rowspan="1" colspan="1"><p>313190</p></td>      <td rowspan="1" colspan="1"><p>R$ 361.785,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Padre Paraíso</p></td>      <td rowspan="1" colspan="1"><p>314630</p></td>      <td rowspan="1" colspan="1"><p>R$ 38.249,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>316900</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.985,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Rio Maria</p></td>      <td rowspan="1" colspan="1"><p>150616</p></td>      <td rowspan="1" colspan="1"><p>R$ 43.482,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Guaratuba</p></td>      <td rowspan="1" colspan="1"><p>410960</p></td>      <td rowspan="1" colspan="1"><p>R$ 51.624,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Vista Gaúcha</p></td>      <td rowspan="1" colspan="1"><p>432370</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.575,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Barra do Chapéu</p></td>      <td rowspan="1" colspan="1"><p>350535</p></td>      <td rowspan="1" colspan="1"><p>R$ 14.520,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Mogi das Cruzes</p></td>      <td rowspan="1" colspan="1"><p>353060</p></td>      <td rowspan="1" colspan="1"><p>R$ 374.962,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | TOTAL |
+| --- | --- | --- | --- |
+| BA | Bom Jesus da Serra | 290395 | R$ 21.043,00 |
+| MG | Ibiá | 312950 | R$ 32.689,00 |
+| MG | Itabirito | 313190 | R$ 361.785,00 |
+| MG | Padre Paraíso | 314630 | R$ 38.249,00 |
+| MG | Tocantins | 316900 | R$ 26.985,00 |
+| PA | Rio Maria | 150616 | R$ 43.482,00 |
+| PR | Guaratuba | 410960 | R$ 51.624,00 |
+| RS | Vista Gaúcha | 432370 | R$ 7.575,00 |
+| SP | Barra do Chapéu | 350535 | R$ 14.520,00 |
+| SP | Mogi das Cruzes | 353060 | R$ 374.962,00 |

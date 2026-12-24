@@ -27,10 +27,14 @@ I - Não constatada “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Cantu Stange e Cia Ltda</p> <p>Avenida Ruperti Filho, 1385, Centro</p> <p>Venancio Aires/RS</p> <p>CEP: 95.800-000</p> </td> <td> <p>00.113.002/0001-97</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0282020</p> <p>Nome: Zada</p> <p>Versão: 6</p> <p>Código MD5: d70b2e545b35e9f3972380e85431ca4f</p> <p>Data do término da análise: 30/11/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Cantu Stange e Cia Ltda<br>Avenida Ruperti Filho, 1385, Centro<br>Venancio Aires/RS<br>CEP: 95.800-000 | 00.113.002/0001-97 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0282020<br>Nome: Zada<br>Versão: 6<br>Código MD5: d70b2e545b35e9f3972380e85431ca4f<br>Data do término da análise: 30/11/2020 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>G3 Sistemas De Informática Ltda</p> <p>Rua Lauro Muller, Sala 01, 220, Centro</p> <p>Palmitos/SC</p> <p>CEP: 89.887-000</p> </td> <td> <p>09.292.550/0001-04</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3692020</p> <p>Nome: G3PDV</p> <p>Versão: 2.6.0</p> <p>Código MD5: BA55A435F46CA8660E5522AC08C83F5D</p> <p>Data do término da análise: 02/12/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| G3 Sistemas De Informática Ltda<br>Rua Lauro Muller, Sala 01, 220, Centro<br>Palmitos/SC<br>CEP: 89.887-000 | 09.292.550/0001-04 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3692020<br>Nome: G3PDV<br>Versão: 2.6.0<br>Código MD5: BA55A435F46CA8660E5522AC08C83F5D<br>Data do término da análise: 02/12/2020 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

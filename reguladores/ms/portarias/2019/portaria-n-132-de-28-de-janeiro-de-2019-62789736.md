@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica excluída, do Anexo da Portaria nº 4.013/GM/MS, de 29 de dezembro de 2017, publicado no Diário Oficial da União nº 249-A de 29 de dezembro de 2017, Seção 1, página 11, a proposta do Município a seguir descrito:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>ENTIDADE</p></td><td><p>PROGRAMA</p></td><td><p>COMPONENTE</p></td><td><p>CNPJ</p></td><td><p>NUMERO DO TERMO DE ADESÃO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>VALOR</p></td></tr><tr><td><p>MA</p></td><td><p>PRIMEIRA CRUZ</p></td><td><p>210940</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>ESTRUTURAÇÃO DA REDE DE ATENÇÃO ESPECIALIZADA</p></td><td><p>AMBULÂNCIA TIPO A - REMOÇÃO SIMPLES E ELETIVA</p></td><td><p>13872365000158</p></td><td><p>2109401712282049653</p></td><td><p>1030220158535</p></td><td><p>R$ 170.000,00</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | ENTIDADE | PROGRAMA | COMPONENTE | CNPJ | NUMERO DO TERMO DE ADESÃO | FUNCIONAL PROGRAMÁTICA | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | PRIMEIRA CRUZ | 210940 | FUNDO MUNICIPAL DE SAÚDE | ESTRUTURAÇÃO DA REDE DE ATENÇÃO ESPECIALIZADA | AMBULÂNCIA TIPO A - REMOÇÃO SIMPLES E ELETIVA | 13872365000158 | 2109401712282049653 | 1030220158535 | R$ 170.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

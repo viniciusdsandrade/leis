@@ -41,10 +41,38 @@ ROBINSON SAKIYAMA BARREIRINHAS
 
 (Anexo I da Portaria RFB nº 320, de 12 de maio 2023.)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Turma ordinária</p></td>      <td rowspan="1" colspan="1"><p>Turma Recursal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª Turma da DRJ10</p></td>      <td rowspan="1" colspan="1"><p>1ª Turma Recursal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8ª Turma da DRJ06</p></td>      <td rowspan="1" colspan="1"><p>2ª Turma Recursal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10ª Turma da DRJ09</p></td>      <td rowspan="1" colspan="1"><p>3ª Turma Recursal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª Turma da DRJ08</p></td>      <td rowspan="1" colspan="1"><p>4ª Turma Recursal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13ª Turma da DRJ09</p></td>      <td rowspan="1" colspan="1"><p>5ª Turma Recursal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23ª Turma da DRJ08</p></td>      <td rowspan="1" colspan="1"><p>6ª Turma Recursal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11ª Turma da DRJ06</p></td>      <td rowspan="1" colspan="1"><p>7ª Turma Recursal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª Turma da DRJ07</p></td>      <td rowspan="1" colspan="1"><p>8ª Turma Recursal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33ª Turma da DRJ08</p></td>      <td rowspan="1" colspan="1"><p>9ª Turma Recursal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª Turma da DRJ07</p></td>      <td rowspan="1" colspan="1"><p>10ª Turma Recursal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9ª Turma da DRJ07</p></td>      <td rowspan="1" colspan="1"><p>11ª Turma Recursal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14ª Turma da DRJ06</p></td>      <td rowspan="1" colspan="1"><p>12ª Turma Recursal</p></td>     </tr>    </tbody>   </table>
+| Turma ordinária | Turma Recursal |
+| --- | --- |
+| 3ª Turma da DRJ10 | 1ª Turma Recursal |
+| 8ª Turma da DRJ06 | 2ª Turma Recursal |
+| 10ª Turma da DRJ09 | 3ª Turma Recursal |
+| 1ª Turma da DRJ08 | 4ª Turma Recursal |
+| 13ª Turma da DRJ09 | 5ª Turma Recursal |
+| 23ª Turma da DRJ08 | 6ª Turma Recursal |
+| 11ª Turma da DRJ06 | 7ª Turma Recursal |
+| 2ª Turma da DRJ07 | 8ª Turma Recursal |
+| 33ª Turma da DRJ08 | 9ª Turma Recursal |
+| 7ª Turma da DRJ07 | 10ª Turma Recursal |
+| 9ª Turma da DRJ07 | 11ª Turma Recursal |
+| 14ª Turma da DRJ06 | 12ª Turma Recursal |
 
 ## ANEXO II
 
 (Anexo II da Portaria RFB nº 320, de 12 de maio 2023.)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Câmara Recursal</p></td>      <td rowspan="1" colspan="1"><p>Turma Recursal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª</p></td>      <td rowspan="1" colspan="1"><p>1ª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="1"><p>2ª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>2ª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª</p></td>      <td rowspan="1" colspan="1"><p>4ª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª</p></td>      <td rowspan="1" colspan="1"><p>3ª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>5ª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª</p></td>      <td rowspan="1" colspan="1"><p>6ª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8ª</p></td>      <td rowspan="1" colspan="1"><p>7ª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9ª</p></td>      <td rowspan="1" colspan="1"><p>8ª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10ª</p></td>      <td rowspan="1" colspan="1"><p>9ª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11ª</p></td>      <td rowspan="1" colspan="1"><p>10ª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12ª</p></td>      <td rowspan="1" colspan="1"><p>11ª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13ª</p></td>      <td rowspan="1" colspan="1"><p>12ª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14ª</p></td>      <td rowspan="1" colspan="1"><p>10ª</p></td>     </tr>    </tbody>   </table>
+| Câmara Recursal | Turma Recursal |
+| --- | --- |
+| 1ª | 1ª |
+| 2ª | 2ª |
+| 3ª | 2ª |
+| 4ª | 4ª |
+| 5ª | 3ª |
+| 6ª | 5ª |
+| 7ª | 6ª |
+| 8ª | 7ª |
+| 9ª | 8ª |
+| 10ª | 9ª |
+| 11ª | 10ª |
+| 12ª | 11ª |
+| 13ª | 12ª |
+| 14ª | 10ª |

@@ -27,9 +27,47 @@ Considerando a avaliação da Secretaria de Ciência, Tecnologia, Inovação e I
 
 **Art.1º** Ficam incluídos na Tabela de Procedimentos do SUS, no grupo 06-Medicamentos, Subgrupo 04 - Componente Especializado da Assistência Farmacêutica, na forma de Organização 25 - Fatores de estimulação de colônia os medicamentos conforme se seguem:
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.25.003-7 ELTROMBOPAGUE OLAMINA 25 MG (POR COMPRIMIDO)</p></td></tr><tr><td><p>Origem:</p></td><td><p></p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>06 - APAC (Proc. Principal)</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>01 - Ambulatorial</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>93</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>6 Anos</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>R$138,45</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>R$138,45</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Val.Hospitalar Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CID:</p></td><td><p>D 69.3</p></td></tr><tr><td><p>CBO:</p></td><td><p></p></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.25.003-7 ELTROMBOPAGUE OLAMINA 25 MG (POR COMPRIMIDO) |
+| --- | --- |
+| Origem: |  |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Modalidade: | 01 - Ambulatorial |
+| Complexidade: | AC - Alta Complexidade |
+| Tipo de Financiamento: | 02- Assistência Farmacêutica |
+| Quantidade Máxima: | 93 |
+| Sexo: | Ambos |
+| Idade Mínima | 6 Anos |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$138,45 |
+| Valor Ambulatorial Total: | R$138,45 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Val.Hospitalar Total: | R$ 0,00 |
+| CID: | D 69.3 |
+| CBO: |  |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.25.004-5 ELTROMBOPAGUE OLAMINA 50 MG (POR COMPRIMIDO)</p></td></tr><tr><td><p>Origem:</p></td><td><p></p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>06 - APAC (Proc. Principal)</p></td></tr><tr><td><p>Modalidade:</p></td><td><p>01 - Ambulatorial</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>AC - Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>31</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>6 Anos</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>R$276,93</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>R$276,93</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>R$0,00</p></td></tr><tr><td><p>CID:</p></td><td><p>D69.3</p></td></tr><tr><td><p>CBO:</p></td><td><p></p></td></tr><tr><td><p>Serviço / Classificação:</p></td><td><p>125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td></tr><tr><td><p>Atributo Complementar:</p></td><td><p>009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.25.004-5 ELTROMBOPAGUE OLAMINA 50 MG (POR COMPRIMIDO) |
+| --- | --- |
+| Origem: |  |
+| Instrumento de Registro: | 06 - APAC (Proc. Principal) |
+| Modalidade: | 01 - Ambulatorial |
+| Complexidade: | AC - Alta Complexidade |
+| Tipo de Financiamento: | 02- Assistência Farmacêutica |
+| Quantidade Máxima: | 31 |
+| Sexo: | Ambos |
+| Idade Mínima | 6 Anos |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$276,93 |
+| Valor Ambulatorial Total: | R$276,93 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$0,00 |
+| Valor Hospitalar Total: | R$0,00 |
+| CID: | D69.3 |
+| CBO: |  |
+| Serviço / Classificação: | 125 - Serviço de farmácia - 001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar: | 009 - Exige CNS, 014 - Admite APAC de Continuidade, 022 - Exige registro na APAC de dados complementares |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS a partir da competência outubro de 2019.
 

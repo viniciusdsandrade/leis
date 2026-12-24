@@ -39,4 +39,14 @@ Diretor de Regulação
 
 Códigos de classificação de operações especiais
 
-<table><tr><td><p>NATUREZA DA OPERAÇÃO</p></td><td><p>Nº CÓDIGO</p></td></tr><tr><td><p>Ajuste da posição cambial relativamente a operações com informações enviadas por arquivo mensal</p></td><td><p>99000</p></td></tr><tr><td><p>Assunção de dívidas</p></td><td><p>99176</p></td></tr><tr><td><p>Depósitos no Banco Central do Brasil - Circ. 3.691, de 16/12/2013</p></td><td><p>99671</p></td></tr><tr><td><p>Encadeamento BNDES-Exim</p></td><td><p>99224</p></td></tr><tr><td><p>Encadeamento Proex</p></td><td><p>99217</p></td></tr><tr><td><p>Outras</p></td><td><p>99200</p></td></tr><tr><td><p>Pagamento da dívida externa para aplicação em projetos ambientais</p></td><td><p>99183</p></td></tr><tr><td><p>Agências de turismo e meios de hospedagem de turismo - operações com bancos e outras instituições integrantes do SFN</p></td><td><p>33606</p></td></tr><tr><td><p>Alienação de moeda estrangeira apreendida</p></td><td><p>99303</p></td></tr></table>
+| NATUREZA DA OPERAÇÃO | Nº CÓDIGO |
+| --- | --- |
+| Ajuste da posição cambial relativamente a operações com informações enviadas por arquivo mensal | 99000 |
+| Assunção de dívidas | 99176 |
+| Depósitos no Banco Central do Brasil - Circ. 3.691, de 16/12/2013 | 99671 |
+| Encadeamento BNDES-Exim | 99224 |
+| Encadeamento Proex | 99217 |
+| Outras | 99200 |
+| Pagamento da dívida externa para aplicação em projetos ambientais | 99183 |
+| Agências de turismo e meios de hospedagem de turismo - operações com bancos e outras instituições integrantes do SFN | 33606 |
+| Alienação de moeda estrangeira apreendida | 99303 |

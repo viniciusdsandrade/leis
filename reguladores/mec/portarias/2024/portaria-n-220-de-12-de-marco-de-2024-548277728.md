@@ -31,8 +31,12 @@ CAMILO SOBREIRA DE SANTANA
 
 ## ANEXO I — Do Colégio Pedro II para o Ministério da Educação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cód.</p></td>      <td rowspan="1" colspan="1"><p>Nome da Instituição</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26201</p></td>      <td rowspan="1" colspan="1"><p>Colégio Pedro II</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>     </tr>    </tbody>   </table>
+| Cód. | Nome da Instituição | FCC |
+| --- | --- | --- |
+| 26201 | Colégio Pedro II | 70 |
 
 ## ANEXO II — Do Ministério da Educação para o Colégio Pedro II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cód.</p></td>      <td rowspan="1" colspan="1"><p>Nome da Instituição</p></td>      <td rowspan="1" colspan="1"><p>CD3</p></td>      <td rowspan="1" colspan="1"><p>FG1</p></td>      <td rowspan="1" colspan="1"><p>FG2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26201</p></td>      <td rowspan="1" colspan="1"><p>Colégio Pedro II</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>44</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>    </tbody>   </table>
+| Cód. | Nome da Instituição | CD3 | FG1 | FG2 |
+| --- | --- | --- | --- | --- |
+| 26201 | Colégio Pedro II | 1 | 44 | 25 |

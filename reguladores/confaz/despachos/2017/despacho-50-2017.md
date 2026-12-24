@@ -27,23 +27,38 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>RENSOFTWARE DESENVOLVIMENTO DE SISTEMAS LTDA</p> </td> <td> <p>02.277.201/0001-66</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0322017, nome: SUPERSCE, versão: 4.3.4, código MD5: 89892D23DE856BD9A3A62CD79BD267A8 *SCEW.EXE</p> </td> </tr><tr><td> <p>NORTESYS DESENVOLVIMENTO DE SISTEMAS LTDA</p> </td> <td> <p>15.381.712/0001-75</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0332017, nome: NORTESYSPDV, versão: 4.3.4, código MD5: AAB9115878F33BA794CC2BE638072A2E</p> <p>*NSYS</p> </td> </tr><tr><td> <p>ALLY SISTEMAS E SERVIÇOS LTDA</p> </td> <td> <p>26.740.145/0001-12</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0192017, nome: Ally Pharma PDV, versão: 2.00, código MD5: 9BA2845563EF6C5052C88DDC31936CBC *ALLYPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RENSOFTWARE DESENVOLVIMENTO DE SISTEMAS LTDA | 02.277.201/0001-66 | Laudo de Análise Funcional PAF-ECF número: POL0322017, nome: SUPERSCE, versão: 4.3.4, código MD5: 89892D23DE856BD9A3A62CD79BD267A8 \*SCEW.EXE |
+| NORTESYS DESENVOLVIMENTO DE SISTEMAS LTDA | 15.381.712/0001-75 | Laudo de Análise Funcional PAF-ECF número: POL0332017, nome: NORTESYSPDV, versão: 4.3.4, código MD5: AAB9115878F33BA794CC2BE638072A2E<br>\*NSYS |
+| ALLY SISTEMAS E SERVIÇOS LTDA | 26.740.145/0001-12 | Laudo de Análise Funcional PAF-ECF número: POL0192017, nome: Ally Pharma PDV, versão: 2.00, código MD5: 9BA2845563EF6C5052C88DDC31936CBC \*ALLYPDV |
 
 2\. Fundação Universitária do Desenvolvimento do Oeste- UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>RP INFO SISTEMAS LTDA</p> </td> <td> <p>82.454265/0001-24</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2552017, nome: LRPDV, versão: 1.35.01, código MD5: LRPDV</p> <p>A67527A35D876E947FE841100D473B35</p> </td> </tr><tr><td> <p>RP INFO SISTEMAS LTDA</p> </td> <td> <p>82.454.265/0001-24</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2542017, nome: WRPDV, versão: 1.35.01, código MD5:</p> <p>155178E1D4DB731B435CB6C44E9B6498</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RP INFO SISTEMAS LTDA | 82.454265/0001-24 | Laudo de Análise Funcional PAF-ECF número: UNO2552017, nome: LRPDV, versão: 1.35.01, código MD5: LRPDV<br>A67527A35D876E947FE841100D473B35 |
+| RP INFO SISTEMAS LTDA | 82.454.265/0001-24 | Laudo de Análise Funcional PAF-ECF número: UNO2542017, nome: WRPDV, versão: 1.35.01, código MD5:<br>155178E1D4DB731B435CB6C44E9B6498 |
 
 3\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p> EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CORE TECNOLOGIA LTDA-ME</p> </td> <td> <p>11.182.963/0001-70</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0242017, nome: PRISMA, versão: 2.0. 008, código MD5:</p> <p>D7612C39152528DAB2395BF6F2EF2355 PRISMA</p> </td> </tr><tr><td> <p>SISTEMAS AUTOMOTIVOS SERCON LTDA</p> </td> <td> <p>03.416.331/0001-03</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0102017, nome: SERCON PAF, versão: 2017-2019, código MD5:</p> <p>709b3dba21d30a725afcdea8081a47bd</p> <p> Caixa</p> </td> </tr><tr><td> <p>LCR CONSULTORIA E SISTEMAS LTDA</p> </td> <td> <p>12.013.436/0001-02</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0282017, nome: SERVINN PDV, versão: 5.0, código MD5:</p> <p>9019CB9BBEBF5CFCEBF5DF289A3263A1 SYSPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CORE TECNOLOGIA LTDA-ME | 11.182.963/0001-70 | Laudo de Análise Funcional PAF-ECF número:FVC0242017, nome: PRISMA, versão: 2.0. 008, código MD5:<br>D7612C39152528DAB2395BF6F2EF2355 PRISMA |
+| SISTEMAS AUTOMOTIVOS SERCON LTDA | 03.416.331/0001-03 | Laudo de Análise Funcional PAF-ECF número:FVC0102017, nome: SERCON PAF, versão: 2017-2019, código MD5:<br>709b3dba21d30a725afcdea8081a47bd<br>Caixa |
+| LCR CONSULTORIA E SISTEMAS LTDA | 12.013.436/0001-02 | Laudo de Análise Funcional PAF-ECF número:FVC0282017, nome: SERVINN PDV, versão: 5.0, código MD5:<br>9019CB9BBEBF5CFCEBF5DF289A3263A1 SYSPAF |
 
 3\. Faculdades Integradas Espírito-Santenses - FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SEEK INFORMÁTICA LTDA</p> <p> </p> </td> <td> <p>00.504.321/0001-23</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FAE0022017, nome:</p> <p>SIG – Emissor de Cupom Fiscal, versão:</p> <p>5.0, código MD5:</p> <p>89F8BB59B9A2032B8C8CE9ED432F4C0D</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SEEK INFORMÁTICA LTDA | 00.504.321/0001-23 | Laudo de Análise Funcional PAF-ECF número:FAE0022017, nome:<br>SIG – Emissor de Cupom Fiscal, versão:<br>5.0, código MD5:<br>89F8BB59B9A2032B8C8CE9ED432F4C0D |
 
 4\. UNIVERSIDADE CATÓLICA DOM BOSCO - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>COMSYSTEM COMPUTADORES E SISTEMAS LTDA</p> </td> <td> <p>37.556.958/0001-73</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:UDB0012017, nome:</p> <p>COMPAF, versão: 6.0.0.0, código MD5:</p> <p>2930B28D0283129FCB62F0A041BCE6B4</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| COMSYSTEM COMPUTADORES E SISTEMAS LTDA | 37.556.958/0001-73 | Laudo de Análise Funcional PAF-ECF número:UDB0012017, nome:<br>COMPAF, versão: 6.0.0.0, código MD5:<br>2930B28D0283129FCB62F0A041BCE6B4 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

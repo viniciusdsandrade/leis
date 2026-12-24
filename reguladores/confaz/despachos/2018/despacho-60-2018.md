@@ -25,14 +25,21 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Universidade do Sul de Santa Catarina - UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SEO SISTEMAS LTDA</p> <p>RUA CÔNEGO DOMINONI, 141, CENTRO, MORRO DA FUMAÇA/SC</p> <p>CEP: 88.830-000</p> </td> <td> <p> </p> <p>05.248.409/0001-45</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0132018, nome: SEOCORPPAF, versão: 1.5, código MD5:</p> <p>c80218d466c662dc944cc9c4d5107f3d</p> <p>SEOCorpPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SEO SISTEMAS LTDA<br>RUA CÔNEGO DOMINONI, 141, CENTRO, MORRO DA FUMAÇA/SC<br>CEP: 88.830-000 | 05.248.409/0001-45 | Laudo de Análise Funcional PAF-ECF número: UNS0132018, nome: SEOCORPPAF, versão: 1.5, código MD5:<br>c80218d466c662dc944cc9c4d5107f3d<br>SEOCorpPAF |
 
 2.Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Soft N - Comércio de Informática Ltda – Me</p> <p>Rua Santos Dumont, 187, Centro, Herval D'Oeste/ SC</p> <p>CEP: 89.610-000</p> </td> <td> <p> </p> <p>10.225.005/0001-76</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2782018, nome: N MONEY, versão: 2.05.01, código MD5:</p> <p>159C0818B97A16D22E5AF069B2E31589</p> </td> </tr><tr><td> <p> </p> <p>Pramag Sistemas Ltda Me</p> <p>Rua Otto Grimm 57, Centro, Agrolândia/SC</p> <p>CEP: 88.420-000</p> </td> <td> <p> </p> <p>23.321.628/0001-94</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2792018, nome: PraMag - Frente de Caixa, versão: 1.0.0.0, código MD5:</p> <p>D48BBB046275D28B88748C197450D890</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Soft N - Comércio de Informática Ltda – Me<br>Rua Santos Dumont, 187, Centro, Herval D'Oeste/ SC<br>CEP: 89.610-000 | 10.225.005/0001-76 | Laudo de Análise Funcional PAF-ECF número: UNO2782018, nome: N MONEY, versão: 2.05.01, código MD5:<br>159C0818B97A16D22E5AF069B2E31589 |
+| Pramag Sistemas Ltda Me<br>Rua Otto Grimm 57, Centro, Agrolândia/SC<br>CEP: 88.420-000 | 23.321.628/0001-94 | Laudo de Análise Funcional PAF-ECF número: UNO2792018, nome: PraMag - Frente de Caixa, versão: 1.0.0.0, código MD5:<br>D48BBB046275D28B88748C197450D890 |
 
 3\. Pontifícia Universidade Católica de São Paulo – PUC/SP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>RADI SOFTWARE DO BRASIL LTDA</p> <p>Rua Alexandre Dumas, 1711, 1º.</p> <p>Andar CJ. 101- Chácara Santo Antônio, São Paulo/SP.</p> <p>CEP: 04.717-004</p> </td> <td> <p> </p> <p>11.855.485/0001-11</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0202018, nome: NP61, versão: 6.1.27.1, código MD5:</p> <p>e091abe627da48829aead6643fd6f60a</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RADI SOFTWARE DO BRASIL LTDA<br>Rua Alexandre Dumas, 1711, 1º.<br>Andar CJ. 101- Chácara Santo Antônio, São Paulo/SP.<br>CEP: 04.717-004 | 11.855.485/0001-11 | Laudo de Análise Funcional PAF-ECF número: PSP0202018, nome: NP61, versão: 6.1.27.1, código MD5:<br>e091abe627da48829aead6643fd6f60a |
 
 BRUNO PESSANHA NEGRIS

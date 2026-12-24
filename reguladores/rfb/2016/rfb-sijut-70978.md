@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70978/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70978/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70978"
-sha256_texto: "59f8c71de0c057feffd537a30de5cff69d64091447a3c03ce8a8c581b01e9b7d"
+sha256_texto: "291191d397ce4ff0fd7b3383884df0efa4a2a9fbc74189409a40d9b583e20a4a"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 7, de 14 de janeiro de 2016
@@ -27,7 +27,9 @@ A DELEGADA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GRANOBRAS  			COMÉRCIO DE PRODUTOS AGRÍCOLAS LTDA</p>  		</td>  		<td>  			<p>10.959.599/0001-49</p>  		</td>  		<td>  			<p>19515.721197/2015-37</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| GRANOBRAS COMÉRCIO DE PRODUTOS AGRÍCOLAS LTDA | 10.959.599/0001-49 | 19515.721197/2015-37 |
 
 **Art. 2º** A presente baixa de ofício baseia-se em informação do órgão de registro competente – Junta Comercial do Estado de São Paulo, no qual o registro foi cancelado, em face de documento datado de 26/03/2013, protocolizado sob o nº 108.434/13-8.
 

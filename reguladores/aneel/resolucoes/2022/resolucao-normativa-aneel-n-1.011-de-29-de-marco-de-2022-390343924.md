@@ -513,7 +513,11 @@ ANEXO AO CONTRATO PARA COMERCIALIZAÇÃO VAREJISTA
 
 Tabela 1 - Informações do REPRESENTADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>REPRESENTADO:</p></td>      <td rowspan="1" colspan="1"><p>CPF ou CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade modelada:</p><p>1)</p><p>2)</p><p>...</p></td>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"><p>Responsável (nome e CPF):</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>CNPJ Filial:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">REPRESENTADO:</td><td>CPF ou CNPJ:</td></tr>
+<tr><td>Unidade modelada:<br>1)<br>2)<br>...</td><td>Endereço:</td><td>Responsável (nome e CPF):</td><td>Telefone:</td><td>E-mail:</td><td>CNPJ Filial:</td></tr>
+</table>
 
 (Local de assinatura), em (dia) de (mês) de (ano).
 

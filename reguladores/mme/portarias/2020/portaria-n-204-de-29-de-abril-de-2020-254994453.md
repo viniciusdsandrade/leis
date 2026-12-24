@@ -31,4 +31,8 @@ BENTO ALBUQUERQUE
 
 Sistemas Isolados a serem Interligados ao SIN
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>Município</p></td><td><p>Sistema Isolado</p></td><td><p>Investimentos Estimados para a Interligação ao SIN (em milhões)</p></td><td><p>Prazo para Interligação</p></td><td><p>Distribuidora Responsável pela Execução</p></td></tr><tr><td><p>Acre</p></td><td><p>Assis Brasil</p></td><td><p>Assis Brasil</p></td><td><p>R$ 51,6</p></td><td><p>dez/2020</p></td><td><p>Energisa Acre - Distribuidora de Energia S.A.</p></td></tr><tr><td></td><td><p>Manoel Urbano</p></td><td><p>Manoel Urbano</p></td><td><p>R$ 41,8</p></td><td><p>dez/2020</p></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 93,4</p></td><td><p></p></td><td><p></p></td></tr></table>
+| Estado | Município | Sistema Isolado | Investimentos Estimados para a Interligação ao SIN (em milhões) | Prazo para Interligação | Distribuidora Responsável pela Execução |
+| --- | --- | --- | --- | --- | --- |
+| Acre | Assis Brasil | Assis Brasil | R$ 51,6 | dez/2020 | Energisa Acre - Distribuidora de Energia S.A. |
+|  | Manoel Urbano | Manoel Urbano | R$ 41,8 | dez/2020 |  |
+| TOTAL | R$ 93,4 |  |  |  |  |

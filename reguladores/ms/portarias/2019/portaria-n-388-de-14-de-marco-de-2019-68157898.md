@@ -51,14 +51,25 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — Município credenciado para recebimento do Incentivo a UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>UBSF</p></td><td><p>COM CONSULTÓRIO ODONTOLÓGICO</p></td></tr><tr><td><p>AM</p></td><td><p>1301605</p></td><td><p>Fonte Boa</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1302900</p></td><td><p>Maués</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501808</p></td><td><p>Breves</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3</p></td><td><p>3</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | UBSF | COM CONSULTÓRIO ODONTOLÓGICO |
+| --- | --- | --- | --- | --- |
+| AM | 1301605 | Fonte Boa | 1 | 1 |
+| AM | 1302900 | Maués | 1 | 1 |
+| PA | 1501808 | Breves | 1 | 1 |
+| Total | - | - | 3 | 3 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>UBSF</p></td><td><p>INE</p></td><td><p>QUANTIDADE DE UNIDADE DE APOIO</p></td><td><p>QUANTIDADE DA EMBARCAÇÃO DE PEQUENO PORTE</p></td></tr><tr><td><p>AM</p></td><td><p>1301605</p></td><td><p>Fonte Boa</p></td><td><p>1</p></td><td><p>0000008761</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1501808</p></td><td><p>Breves</p></td><td><p>1</p></td><td><p>0001667076</p></td><td><p>-</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | UBSF | INE | QUANTIDADE DE UNIDADE DE APOIO | QUANTIDADE DA EMBARCAÇÃO DE PEQUENO PORTE |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | 1301605 | Fonte Boa | 1 | 0000008761 | - | 2 |
+| PA | 1501808 | Breves | 1 | 0001667076 | - | 2 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da UBSF para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>UBSF</p></td><td><p>INE</p></td><td><p>AGENTE COMUNITÁRIO DE SAÚDE</p></td><td><p>MICROSCOPISTA</p></td><td><p>AUXILIAR OU TÉCNICO DE ENFERMAGEM</p></td><td><p>AUXILIAR OU TÉCNICO DE SAÚDE BUCAL</p></td><td><p>PROFISSIONAL DE NÍVEL SUPERIOR</p></td></tr><tr><td><p>AM</p></td><td><p>1301605</p></td><td><p>Fonte Boa</p></td><td><p>1</p></td><td><p>0000008761</p></td><td><p>24*</p></td><td><p>1</p></td><td><p>3</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>PA</p></td><td><p>1501808</p></td><td><p>Breves</p></td><td><p>1</p></td><td><p>0001667076</p></td><td><p>-</p></td><td><p>4</p></td><td><p>6</p></td><td><p>-</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | UBSF | INE | AGENTE COMUNITÁRIO DE SAÚDE | MICROSCOPISTA | AUXILIAR OU TÉCNICO DE ENFERMAGEM | AUXILIAR OU TÉCNICO DE SAÚDE BUCAL | PROFISSIONAL DE NÍVEL SUPERIOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1301605 | Fonte Boa | 1 | 0000008761 | 24\* | 1 | 3 | - | - |
+| PA | 1501808 | Breves | 1 | 0001667076 | - | 4 | 6 | - | 2 |
 
 \* Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFF já se encontram credenciados para o respectivo

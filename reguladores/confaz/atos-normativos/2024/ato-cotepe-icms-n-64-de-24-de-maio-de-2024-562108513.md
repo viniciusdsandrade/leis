@@ -27,7 +27,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>01.950.374/0003-00</p></td>      <td rowspan="1" colspan="1"><p>78.752.653</p></td>      <td rowspan="1" colspan="1"><p>MARINE PRODUCTIONS SYSTEMS DO BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>01.950.374/0006-45</p></td>      <td rowspan="1" colspan="1"><p>79.849.715</p></td>      <td rowspan="1" colspan="1"><p>MARINE PRODUCTIONS SYSTEMS DO BRASIL LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>66</td><td>RJ</td><td>01.950.374/0003-00</td><td>78.752.653</td><td>MARINE PRODUCTIONS SYSTEMS DO BRASIL LTDA</td></tr>
+<tr><td>67</td><td>RJ</td><td>01.950.374/0006-45</td><td>79.849.715</td><td>MARINE PRODUCTIONS SYSTEMS DO BRASIL LTDA</td></tr>
+</table>
 
 ".
 

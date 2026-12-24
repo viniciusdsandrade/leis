@@ -35,7 +35,23 @@ João Paulo Sales Macedo
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-2</p></td>      <td rowspan="1" colspan="1"><p>Pró-Reitoria de Tecnologia da Informação e Comunicação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-3</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Administrativa da PROTIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-3</p></td>      <td rowspan="1" colspan="1"><p>Diretoria de Sistemas e Infraestrutura de TIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-4</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Infraestrutura e Segurança da Informação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Redes, Suporte e Manutenção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Datacenter e Segurança da Informação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-4</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Sistemas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Desenvolvimento e Suporte Avançado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Banco de Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-3</p></td>      <td rowspan="1" colspan="1"><p>Diretoria de Gestão e Comunicação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-4</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Comunicação Institucional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Apoio ao Ambiente Virtual de Aprendizagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Marketing, Comunicação e Transparência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-4</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Processos, Projetos e Governança de TIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Aquisições de TIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Portfólio, Atendimento e Capacitação de TIC</p></td>     </tr>    </tbody>   </table>
+| CD-2 | Pró-Reitoria de Tecnologia da Informação e Comunicação |
+| --- | --- |
+| FG-3 | Secretaria Administrativa da PROTIC |
+| CD-3 | Diretoria de Sistemas e Infraestrutura de TIC |
+| CD-4 | Coordenadoria de Infraestrutura e Segurança da Informação |
+| FG-1 | Divisão de Redes, Suporte e Manutenção |
+| FG-1 | Divisão de Datacenter e Segurança da Informação |
+| CD-4 | Coordenadoria de Sistemas |
+| FG-1 | Divisão de Desenvolvimento e Suporte Avançado |
+| FG-1 | Divisão de Banco de Dados |
+| CD-3 | Diretoria de Gestão e Comunicação |
+| CD-4 | Coordenadoria de Comunicação Institucional |
+| FG-1 | Divisão de Apoio ao Ambiente Virtual de Aprendizagem |
+| FG-1 | Divisão de Marketing, Comunicação e Transparência |
+| CD-4 | Coordenadoria de Processos, Projetos e Governança de TIC |
+| FG-1 | Divisão de Aquisições de TIC |
+| FG-1 | Divisão de Portfólio, Atendimento e Capacitação de TIC |
 
 Compete ao Pró-Reitor da PROTIC
 

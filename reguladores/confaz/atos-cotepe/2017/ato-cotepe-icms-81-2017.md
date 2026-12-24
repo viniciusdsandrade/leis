@@ -33,7 +33,39 @@ II – a Tabela Documentos Fiscais do ICMS (tabela 4.1.1), do Manual de Orienta�
 
 “4.1.1 - Tabela Documentos Fiscais do ICMS
 
-<table><tbody><tr><td> <p><strong>Código</strong></p> </td> <td> <p><strong>Descrição</strong></p> </td> <td> <p><strong>Modelo</strong></p> </td> <td> <p><strong>Registro Pai</strong></p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Nota Fiscal</p> </td> <td> <p>1/1A</p> </td> <td> <p>C100</p> </td> </tr><tr><td> <p>1B</p> </td> <td> <p>Nota Fiscal Avulsa</p> </td> <td> <p>-</p> </td> <td> <p>C100</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Nota Fiscal de Venda a Consumidor</p> </td> <td> <p>2</p> </td> <td> <p>C300 ou C350 ou C400 (emissão por ECF)</p> </td> </tr><tr><td> <p>2D</p> </td> <td> <p>Cupom Fiscal</p> </td> <td> <p>-</p> </td> <td> <p>C400</p> </td> </tr><tr><td> <p>2E</p> </td> <td> <p>Cupom Fiscal Bilhete de Passagem</p> </td> <td> <p>-</p> </td> <td> <p>D350 (emissão por ECF)</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Nota Fiscal de Produtor</p> </td> <td> <p>4</p> </td> <td> <p>C100</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Nota Fiscal/Conta de Energia Elétrica</p> </td> <td> <p>6</p> </td> <td> <p>Se aquisição C500;</p> <p>Se fornecimento: C500 ou C600; C700 (somente empresas obrigadas aos arquivos previstos no Convênio 115/03)</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Nota Fiscal de Serviço de Transporte</p> </td> <td> <p>7</p> </td> <td> <p>D100</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Conhecimento de Transporte Rodoviário de Cargas</p> </td> <td> <p>8</p> </td> <td> <p>D100</p> </td> </tr><tr><td> <p>8B</p> </td> <td> <p>Conhecimento de Transporte de Cargas Avulso</p> </td> <td> <p>-</p> </td> <td> <p>D100</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Conhecimento de Transporte Aquaviário de Cargas</p> </td> <td> <p>9</p> </td> <td> <p>D100</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Conhecimento Aéreo</p> </td> <td> <p>10</p> </td> <td> <p>D100</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Conhecimento de Transporte Ferroviário de Cargas</p> </td> <td> <p>11</p> </td> <td> <p>D100</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Bilhete de Passagem Rodoviário</p> </td> <td> <p>13</p> </td> <td> <p>D300</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Bilhete de Passagem Aquaviário</p> </td> <td> <p>14</p> </td> <td> <p>D300</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Bilhete de Passagem e Nota de Bagagem</p> </td> <td> <p>15</p> </td> <td> <p>D300</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Bilhete de Passagem Ferroviário</p> </td> <td> <p>16</p> </td> <td> <p>D300</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Resumo de Movimento Diário</p> </td> <td> <p>18</p> </td> <td> <p>D400</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Nota Fiscal de Serviço de Comunicação</p> </td> <td> <p>21</p> </td> <td> <p>Se aquisição: D500;</p> <p>Se prestação: D500 ou D600;</p> <p>D695 (somente empresas obrigadas aos arquivos previstos no Convênio 115/03)</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Nota Fiscal de Serviço de Telecomunicação</p> </td> <td> <p>22</p> </td> <td> <p>Se aquisição: D500;</p> <p>Se prestação: D500 ou D600; ou</p> <p>D695 (somente empresas obrigadas aos arquivos previstos no Convênio 115/03)</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Conhecimento de Transporte Multimodal de Cargas</p> </td> <td> <p>26</p> </td> <td> <p>D100</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>Nota Fiscal De Transporte Ferroviário De Carga</p> </td> <td> <p> </p> </td> <td> <p>D100</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>Nota Fiscal/Conta de Fornecimento de Gás Canalizado</p> </td> <td> <p>-</p> </td> <td> <p>C500 ou C600</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>Nota Fiscal/Conta de Fornecimento de Água Canalizada</p> </td> <td> <p>-</p> </td> <td> <p>C500 ou C600</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>Nota Fiscal Eletrônica – NF-e</p> </td> <td> <p>55</p> </td> <td> <p>C100</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>Conhecimento de Transporte Eletrônico - CT-e</p> </td> <td> <p>57</p> </td> <td> <p>D100</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>Cupom Fiscal Eletrônico – CF-e-SAT</p> </td> <td> <p>59</p> </td> <td> <p>C800 ou C850</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>Cupom Fiscal Eletrônico CF-e-ECF</p> </td> <td> <p>60</p> </td> <td> <p>C400</p> </td> </tr><tr><td> <p>63</p> </td> <td> <p> Bilhete de Passagem Eletrônico – BP-e</p> </td> <td> <p>63</p> </td> <td> <p>D100</p> </td> </tr><tr><td> <p>65</p> </td> <td> <p>Nota Fiscal Eletrônica para Consumidor Final – NFC-e</p> </td> <td> <p>65</p> </td> <td> <p>C100</p> </td> </tr><tr><td> <p>67</p> </td> <td> <p>Conhecimento de Transporte Eletrônico - CT-e OS</p> </td> <td> <p>67</p> </td> <td> <p>D100</p> </td> </tr></tbody></table>
+| **Código** | **Descrição** | **Modelo** | **Registro Pai** |
+| --- | --- | --- | --- |
+| 01 | Nota Fiscal | 1/1A | C100 |
+| 1B | Nota Fiscal Avulsa | - | C100 |
+| 02 | Nota Fiscal de Venda a Consumidor | 2 | C300 ou C350 ou C400 (emissão por ECF) |
+| 2D | Cupom Fiscal | - | C400 |
+| 2E | Cupom Fiscal Bilhete de Passagem | - | D350 (emissão por ECF) |
+| 04 | Nota Fiscal de Produtor | 4 | C100 |
+| 06 | Nota Fiscal/Conta de Energia Elétrica | 6 | Se aquisição C500;<br>Se fornecimento: C500 ou C600; C700 (somente empresas obrigadas aos arquivos previstos no Convênio 115/03) |
+| 07 | Nota Fiscal de Serviço de Transporte | 7 | D100 |
+| 08 | Conhecimento de Transporte Rodoviário de Cargas | 8 | D100 |
+| 8B | Conhecimento de Transporte de Cargas Avulso | - | D100 |
+| 09 | Conhecimento de Transporte Aquaviário de Cargas | 9 | D100 |
+| 10 | Conhecimento Aéreo | 10 | D100 |
+| 11 | Conhecimento de Transporte Ferroviário de Cargas | 11 | D100 |
+| 13 | Bilhete de Passagem Rodoviário | 13 | D300 |
+| 14 | Bilhete de Passagem Aquaviário | 14 | D300 |
+| 15 | Bilhete de Passagem e Nota de Bagagem | 15 | D300 |
+| 16 | Bilhete de Passagem Ferroviário | 16 | D300 |
+| 18 | Resumo de Movimento Diário | 18 | D400 |
+| 21 | Nota Fiscal de Serviço de Comunicação | 21 | Se aquisição: D500;<br>Se prestação: D500 ou D600;<br>D695 (somente empresas obrigadas aos arquivos previstos no Convênio 115/03) |
+| 22 | Nota Fiscal de Serviço de Telecomunicação | 22 | Se aquisição: D500;<br>Se prestação: D500 ou D600; ou<br>D695 (somente empresas obrigadas aos arquivos previstos no Convênio 115/03) |
+| 26 | Conhecimento de Transporte Multimodal de Cargas | 26 | D100 |
+| 27 | Nota Fiscal De Transporte Ferroviário De Carga |  | D100 |
+| 28 | Nota Fiscal/Conta de Fornecimento de Gás Canalizado | - | C500 ou C600 |
+| 29 | Nota Fiscal/Conta de Fornecimento de Água Canalizada | - | C500 ou C600 |
+| 55 | Nota Fiscal Eletrônica – NF-e | 55 | C100 |
+| 57 | Conhecimento de Transporte Eletrônico - CT-e | 57 | D100 |
+| 59 | Cupom Fiscal Eletrônico – CF-e-SAT | 59 | C800 ou C850 |
+| 60 | Cupom Fiscal Eletrônico CF-e-ECF | 60 | C400 |
+| 63 | Bilhete de Passagem Eletrônico – BP-e | 63 | D100 |
+| 65 | Nota Fiscal Eletrônica para Consumidor Final – NFC-e | 65 | C100 |
+| 67 | Conhecimento de Transporte Eletrônico - CT-e OS | 67 | D100 |
 
 .....................................................................................................................................”.
 

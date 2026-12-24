@@ -21,7 +21,16 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, por procedimento sumário, a Situação de Emergência em municípios do Estado do Rio de Janeiro/RJ, conforme informações relacionadas abaixo:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td></td></tr><tr><td><p>RJ</p></td><td><p>Bom Jesus do Itabapoana</p></td><td><p>Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4</p></td><td><p>1.611</p></td><td><p>24/01/2020</p></td><td></td></tr><tr><td><p>RJ</p></td><td><p>Cardoso Moreira</p></td><td><p>Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4</p></td><td><p>015</p></td><td><p>27/01/2020</p></td><td></td></tr><tr><td><p>RJ</p></td><td><p>Italva</p></td><td><p>Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4</p></td><td><p>2.600</p></td><td><p>27/01/2020</p></td><td></td></tr><tr><td><p>RJ</p></td><td><p>Itaperuna</p></td><td><p>Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4</p></td><td><p>6.195</p></td><td><p>26/01/2020</p></td><td></td></tr><tr><td><p>RJ</p></td><td><p>Laje do Muriaé</p></td><td><p>Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4</p></td><td><p>1.514</p></td><td><p>27/01/2020</p></td><td></td></tr><tr><td><p>RJ</p></td><td><p>Natividade</p></td><td><p>Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4</p></td><td><p>019</p></td><td><p>27/01/2020</p></td><td></td></tr><tr><td><p>RJ</p></td><td><p>Porciuncula</p></td><td><p>Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4</p></td><td><p>2.000</p></td><td><p>26/01/2020</p></td><td></td></tr><tr><td><p>RJ</p></td><td><p>São Francisco do Itabapoana</p></td><td><p>Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4</p></td><td><p>186</p></td><td><p>27/01/2020</p></td><td></td></tr></table>
+| UF | Município | Desastre | Decreto | Data |
+| --- | --- | --- | --- | --- |
+| RJ | Bom Jesus do Itabapoana | Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4 | 1.611 | 24/01/2020 |
+| RJ | Cardoso Moreira | Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4 | 015 | 27/01/2020 |
+| RJ | Italva | Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4 | 2.600 | 27/01/2020 |
+| RJ | Itaperuna | Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4 | 6.195 | 26/01/2020 |
+| RJ | Laje do Muriaé | Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4 | 1.514 | 27/01/2020 |
+| RJ | Natividade | Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4 | 019 | 27/01/2020 |
+| RJ | Porciuncula | Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4 | 2.000 | 26/01/2020 |
+| RJ | São Francisco do Itabapoana | Tempestade local/Convectiva/Chuvas intensas - 1.3.2.1.4 | 186 | 27/01/2020 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

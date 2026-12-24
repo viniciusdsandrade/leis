@@ -95,4 +95,21 @@ W. MOREIRA FRANCO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Sérgio Cristóvão Pretto.</p></td><td><p>CPF: 250.408.980-53.</p></td></tr><tr><td><p>Representante legal: Carlos Eduardo Trois de Miranda.</p></td><td><p>CPF: 263.456.680-87.</p></td></tr><tr><td><p>Responsável técnico: Carlos Eduardo Trois de Miranda.</p></td><td><p>CPF: 263.456.680-87.</p></td></tr><tr><td><p>Contador: Edemar Paulo Mezacasa.</p></td><td><p>CPF: 299.039.550-49.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>160.060.000,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>15.000.000,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>5.000.000,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>180.060.000,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>145.254.450,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>13.612.500,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>4.537.500,00.</p></td></tr><tr><td><p><strong>Total (2)</strong></p></td><td><p>163.404.450,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de novembro de 2018 a 1º de novembro de 2020.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Sérgio Cristóvão Pretto. | CPF: 250.408.980-53. |
+| Representante legal: Carlos Eduardo Trois de Miranda. | CPF: 263.456.680-87. |
+| Responsável técnico: Carlos Eduardo Trois de Miranda. | CPF: 263.456.680-87. |
+| Contador: Edemar Paulo Mezacasa. | CPF: 299.039.550-49. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 160.060.000,00. |
+| Serviços | 15.000.000,00. |
+| Outros | 5.000.000,00. |
+| Total (1) | 180.060.000,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 145.254.450,00. |
+| Serviços | 13.612.500,00. |
+| Outros | 4.537.500,00. |
+| **Total (2)** | 163.404.450,00. |
+| Período de execução do projeto: De 1º de novembro de 2018 a 1º de novembro de 2020. |  |

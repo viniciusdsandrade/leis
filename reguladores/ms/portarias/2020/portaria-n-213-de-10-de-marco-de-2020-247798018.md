@@ -37,4 +37,18 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>LIMITE FINANCEIRO (R$)</p></td></tr><tr><td><p>MS</p></td><td><p>500100</p></td><td><p>APARECIDA DO TABOADO</p></td><td><p>MUNICIPAL</p></td><td><p>32.246,46</p></td></tr><tr><td></td><td><p>500110</p></td><td><p>AQUIDAUANA</p></td><td><p>MUNICIPAL</p></td><td><p>32.246,46</p></td></tr><tr><td></td><td><p>500290</p></td><td><p>CASSILÂNDIA</p></td><td><p>MUNICIPAL</p></td><td><p>146.031,76</p></td></tr><tr><td></td><td><p>500295</p></td><td><p>CHAPADÃO DO SUL</p></td><td><p>MUNICIPAL</p></td><td><p>37.929,14</p></td></tr><tr><td></td><td><p>500330</p></td><td><p>COXIM</p></td><td><p>MUNICIPAL</p></td><td><p>283.188,24</p></td></tr><tr><td></td><td><p>500470</p></td><td><p>IVINHEMA</p></td><td><p>MUNICIPAL</p></td><td><p>268.720,40</p></td></tr><tr><td></td><td><p>500540</p></td><td><p>MARACAJU</p></td><td><p>MUNICIPAL</p></td><td><p>32.246,46</p></td></tr><tr><td></td><td><p>500570</p></td><td><p>NAVIRAÍ</p></td><td><p>MUNICIPAL</p></td><td><p>32.246,46</p></td></tr><tr><td></td><td><p>500620</p></td><td><p>NOVA ANDRADINA</p></td><td><p>MUNICIPAL</p></td><td><p>478.176,56</p></td></tr><tr><td></td><td><p>500720</p></td><td><p>RIO BRILHANTE</p></td><td><p>MUNICIPAL</p></td><td><p>418.553,50</p></td></tr><tr><td></td><td><p>500190</p></td><td><p>BATAGUASSU</p></td><td><p>MUNICIPAL</p></td><td><p>231.480,00</p></td></tr><tr><td></td><td><p>500000</p></td><td><p>SECRETARIA DE SAÚDE DO ESTADO DE MATO GROSSO DO SUL</p></td><td><p>ESTADUAL</p></td><td><p>1.306.934,56</p></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>3.300.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | LIMITE FINANCEIRO (R$) |
+| --- | --- | --- | --- | --- |
+| MS | 500100 | APARECIDA DO TABOADO | MUNICIPAL | 32.246,46 |
+|  | 500110 | AQUIDAUANA | MUNICIPAL | 32.246,46 |
+|  | 500290 | CASSILÂNDIA | MUNICIPAL | 146.031,76 |
+|  | 500295 | CHAPADÃO DO SUL | MUNICIPAL | 37.929,14 |
+|  | 500330 | COXIM | MUNICIPAL | 283.188,24 |
+|  | 500470 | IVINHEMA | MUNICIPAL | 268.720,40 |
+|  | 500540 | MARACAJU | MUNICIPAL | 32.246,46 |
+|  | 500570 | NAVIRAÍ | MUNICIPAL | 32.246,46 |
+|  | 500620 | NOVA ANDRADINA | MUNICIPAL | 478.176,56 |
+|  | 500720 | RIO BRILHANTE | MUNICIPAL | 418.553,50 |
+|  | 500190 | BATAGUASSU | MUNICIPAL | 231.480,00 |
+|  | 500000 | SECRETARIA DE SAÚDE DO ESTADO DE MATO GROSSO DO SUL | ESTADUAL | 1.306.934,56 |
+|  | TOTAL | 3.300.000,00 |  |  |

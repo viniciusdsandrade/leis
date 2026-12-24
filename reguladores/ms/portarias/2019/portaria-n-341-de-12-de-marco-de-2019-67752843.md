@@ -29,7 +29,29 @@ RIM: 24.08
 
 PARAÍBA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 17 PB 01</p></td></tr><tr><td><p>II - responsável técnico: Rafael Fábio Maciel, cirurgião geral, CRM 7230;</p></td></tr><tr><td><p>III - membro: Antônio Campanile Neto, nefrologista, CRM 7458;</p></td></tr><tr><td><p>IV - membro: Marcelo Figueiredo de Souza, urologista, CRM 4810;</p></td></tr><tr><td><p>V - membro: Ana Maria Dias Pontes, nefrologista, CRM 5651;</p></td></tr><tr><td><p>VI - membro: Francisco Marques da Silva Buriti, urologista, CRM 6728;</p></td></tr><tr><td><p>VII - membro: Flávio Pessoa Ribeiro, urologista, CRM 6453;</p></td></tr><tr><td><p>VIII - membro: Rafael de Arruda Sousa Pinto, urologista, CRM 6700;</p></td></tr><tr><td><p>IX - membro: Hermano de Carvalho Cavalcante, urologista, CRM 7565;</p></td></tr><tr><td><p>X - membro: Marcelo Gonçalves de Souza, cirurgião gastroenterologista, CRM 5438;</p></td></tr><tr><td><p>XI - membro: José Vildomar Belmiro Júnior, urologista, CRM 10837.</p></td></tr><tr><td><p>XII - membro: Diogo da Rocha Vinagre, nefrologista, CRM 9146.</p></td></tr></table>
+I - Nº do SNT: 1 01 17 PB 01
+
+II - responsável técnico: Rafael Fábio Maciel, cirurgião geral, CRM 7230;
+
+III - membro: Antônio Campanile Neto, nefrologista, CRM 7458;
+
+IV - membro: Marcelo Figueiredo de Souza, urologista, CRM 4810;
+
+V - membro: Ana Maria Dias Pontes, nefrologista, CRM 5651;
+
+VI - membro: Francisco Marques da Silva Buriti, urologista, CRM 6728;
+
+VII - membro: Flávio Pessoa Ribeiro, urologista, CRM 6453;
+
+VIII - membro: Rafael de Arruda Sousa Pinto, urologista, CRM 6700;
+
+IX - membro: Hermano de Carvalho Cavalcante, urologista, CRM 7565;
+
+X - membro: Marcelo Gonçalves de Souza, cirurgião gastroenterologista, CRM 5438;
+
+XI - membro: José Vildomar Belmiro Júnior, urologista, CRM 10837.
+
+XII - membro: Diogo da Rocha Vinagre, nefrologista, CRM 9146.
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

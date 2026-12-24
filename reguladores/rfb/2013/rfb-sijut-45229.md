@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45229/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45229/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45229"
-sha256_texto: "6bc2655f4a68bbfcbd0a7a233bf4fa5de589ffd67e18e92959356948a4511bb2"
+sha256_texto: "28d58019b2d9dd5347dd14b84ea0e796651d0b835f2753c8c320b44018e18298"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 62, de 26 de agosto de 2013
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CNPJ da pessoa jurídica e CPF da pessoa física:
 
-<table>   <tr>    <td>    <p> 90.267.535/0001-16</p>    </td>    <td>    <p>DIFITEX COMÉRCIO DE FIOS E TECIDOS LTDA</p>    </td>   </tr>   <tr>    <td>    <p>250.703.800-44</p>    </td>    <td>    <p>AUREA HONORINA DE CARVALHO RUTHNER</p>    </td>   </tr>  </table>
+| 90.267.535/0001-16 | DIFITEX COMÉRCIO DE FIOS E TECIDOS LTDA |
+| --- | --- |
+| 250.703.800-44 | AUREA HONORINA DE CARVALHO RUTHNER |

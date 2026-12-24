@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66640/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66640/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66640"
-sha256_texto: "7a042eeadfca8649414865bcd3544dae715849acb9676af48f3f3ef5c63c18d2"
+sha256_texto: "3e1fab2b5b03a32e34f0bc6f52c1b4bcea6eb931d0eb27169c43357a256399db"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Codac nº 21, de 29 de julho de 2015
@@ -27,7 +27,20 @@ O COORDENADOR-GERAL DE ARRECADAÇÃO E COBRANÇA SUBSTITUTO, no uso da atribuiç
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Item</p>  		</td>  		<td>  			<p>Código  			de Receita</p>  		</td>  		<td>  			<p>Especificação  			da Receita</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>0679</p>  		</td>  		<td>  			<p>PIS  			- Tributação de Bebidas Frias - Cervejas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2</p>  		</td>  		<td>  			<p>0691</p>  		</td>  		<td>  			<p>PIS  			- Tributação de Bebidas Frias - Demais Bebidas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3</p>  		</td>  		<td>  			<p>0724</p>  		</td>  		<td>  			<p>PIS  			- Importação - Tributação de Bebidas  			Frias - Cervejas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4</p>  		</td>  		<td>  			<p>0753</p>  		</td>  		<td>  			<p>PIS  			- Importação - Tributação de Bebidas  			Frias - Demais Bebidas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5</p>  		</td>  		<td>  			<p>0760</p>  		</td>  		<td>  			<p>Cofins  			- Tributação de Bebidas Frias - Cervejas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6</p>  		</td>  		<td>  			<p>0776</p>  		</td>  		<td>  			<p>Cofins  			- Tributação de Bebidas Frias - Demais Bebidas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7</p>  		</td>  		<td>  			<p>0782</p>  		</td>  		<td>  			<p>Cofins  			- Importação - Tributação de Bebidas  			Frias - Cervejas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8</p>  		</td>  		<td>  			<p>0809</p>  		</td>  		<td>  			<p>Cofins  			- Importação - Tributação de Bebidas  			Frias - Demais Bebidas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>9</p>  		</td>  		<td>  			<p>0821</p>  		</td>  		<td>  			<p>IPI  			- Tributação de Bebidas Frias - Cervejas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10</p>  		</td>  		<td>  			<p>0838</p>  		</td>  		<td>  			<p>IPI  			- Tributação de Bebidas Frias - Demais Bebidas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11</p>  		</td>  		<td>  			<p>0850</p>  		</td>  		<td>  			<p>IPI  			- Vinculado Importação - Tributação de  			Bebidas Frias - Cervejas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12</p>  		</td>  		<td>  			<p>0867</p>  		</td>  		<td>  			<p>IPI  			- Vinculado Importação - Tributação de  			Bebidas Frias - Demais Bebidas</p>  		</td>  	</tr>  </table>
+| Item | Código de Receita | Especificação da Receita |
+| --- | --- | --- |
+| 1 | 0679 | PIS - Tributação de Bebidas Frias - Cervejas |
+| 2 | 0691 | PIS - Tributação de Bebidas Frias - Demais Bebidas |
+| 3 | 0724 | PIS - Importação - Tributação de Bebidas Frias - Cervejas |
+| 4 | 0753 | PIS - Importação - Tributação de Bebidas Frias - Demais Bebidas |
+| 5 | 0760 | Cofins - Tributação de Bebidas Frias - Cervejas |
+| 6 | 0776 | Cofins - Tributação de Bebidas Frias - Demais Bebidas |
+| 7 | 0782 | Cofins - Importação - Tributação de Bebidas Frias - Cervejas |
+| 8 | 0809 | Cofins - Importação - Tributação de Bebidas Frias - Demais Bebidas |
+| 9 | 0821 | IPI - Tributação de Bebidas Frias - Cervejas |
+| 10 | 0838 | IPI - Tributação de Bebidas Frias - Demais Bebidas |
+| 11 | 0850 | IPI - Vinculado Importação - Tributação de Bebidas Frias - Cervejas |
+| 12 | 0867 | IPI - Vinculado Importação - Tributação de Bebidas Frias - Demais Bebidas |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de maio de 2015.
 

@@ -41,7 +41,9 @@ III - Parecer favorável do conselho municipal de assistência social.
 
 **Art. 3º** Está apto a receber o veículo padronizado no TIPO 2 - Veículo tipo micro-ônibus (zero quilômetro), conforme Unidade da Federação, município e quantidade, especificados na tabela a seguir:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>TIPO DE VEÍCULO</p></td><td rowspan="1" colspan="1"><p>QUANTIDADE</p></td></tr><tr><td rowspan="1" colspan="1"><p>GO</p></td><td rowspan="1" colspan="1"><p>VALPARAÍSO DE GOIÁS</p></td><td rowspan="1" colspan="1"><p>MICRO-ÔNIBUS</p></td><td rowspan="1" colspan="1"><p>1</p></td></tr></table>
+| UF | MUNICÍPIO | TIPO DE VEÍCULO | QUANTIDADE |
+| --- | --- | --- | --- |
+| GO | VALPARAÍSO DE GOIÁS | MICRO-ÔNIBUS | 1 |
 
 **Art. 4º** A entrega e doação do veículo estão condicionadas à disponibilidade de recursos orçamentários.
 

@@ -59,4 +59,5 @@ Presidente do Conselho de Gestão do Patrimônio Genético
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiro que indicou</p></td>      <td rowspan="1" colspan="1"><p>Nome do indicado</p></td>      <td rowspan="1" colspan="1"><p>Contatos (telefone e e-mail)</p></td>      <td rowspan="1" colspan="1"><p>Qualificações (formação, atuação ou notório saber)</p></td>      <td rowspan="1" colspan="1"><p>Informações adicionais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Conselheiro que indicou | Nome do indicado | Contatos (telefone e e-mail) | Qualificações (formação, atuação ou notório saber) | Informações adicionais |
+| --- | --- | --- | --- | --- |

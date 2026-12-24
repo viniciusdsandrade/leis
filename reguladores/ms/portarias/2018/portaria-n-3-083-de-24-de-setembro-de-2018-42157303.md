@@ -41,4 +41,13 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>NASF 1</p></td><td><p>NASF 2</p></td><td><p>NASF 3</p></td></tr><tr><td></td><td></td><td></td><td><p>Cred_NASF_I</p></td><td><p>Desc_NASF1</p></td><td><p>NASF1_CRED_Final</p></td><td><p>Cred_NASF_II</p></td><td><p>Descr_NASF2</p></td><td><p>NASF2_CRED_Final</p></td><td><p>Cred_NASF_III</p></td><td><p>Desc_NASF3</p></td><td><p>NASF3_CRED_Final</p></td></tr><tr><td><p>BA</p></td><td><p>291660</p></td><td><p>Itapitanga</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PB</p></td><td><p>251276</p></td><td><p>Riachão do Poço</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>RJ</p></td><td><p>330010</p></td><td><p>Angra dos Reis</p></td><td><p>6</p></td><td><p>2</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>350270</p></td><td><p>Apiaí</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>353700</p></td><td><p>Pedregulho</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>355300</p></td><td><p>Taguaí</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL</p></td><td><p>8</p></td><td><p>4</p></td><td><p>4</p></td><td><p>2</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td></tr></table>
+| UF | IBGE | Município | NASF 1 | NASF 2 | NASF 3 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | Cred\_NASF\_I | Desc\_NASF1 | NASF1\_CRED\_Final | Cred\_NASF\_II | Descr\_NASF2 | NASF2\_CRED\_Final | Cred\_NASF\_III | Desc\_NASF3 | NASF3\_CRED\_Final |
+| BA | 291660 | Itapitanga | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
+| PB | 251276 | Riachão do Poço | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 |
+| RJ | 330010 | Angra dos Reis | 6 | 2 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
+| SP | 350270 | Apiaí | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| SP | 353700 | Pedregulho | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| SP | 355300 | Taguaí | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
+| TOTAL | 8 | 4 | 4 | 2 | 2 | 0 | 1 | 1 | 0 |  |  |

@@ -29,7 +29,12 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JESSIKA MELO DE ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>9,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>TAMIRIS GROSSL BADE</p></td>      <td rowspan="1" colspan="1"><p>8,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>CARLOS ALEXANDRE CORREA WENGERKIEVICZ</p></td>      <td rowspan="1" colspan="1"><p>8,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>FELIPE JOEL ZIMANN</p></td>      <td rowspan="1" colspan="1"><p>8,24</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | JESSIKA MELO DE ANDRADE | 9,27 |
+| 2º | TAMIRIS GROSSL BADE | 8,51 |
+| 3º | CARLOS ALEXANDRE CORREA WENGERKIEVICZ | 8,45 |
+| 4º | FELIPE JOEL ZIMANN | 8,24 |
 
 Lista de Pessoas com Deficiência:
 

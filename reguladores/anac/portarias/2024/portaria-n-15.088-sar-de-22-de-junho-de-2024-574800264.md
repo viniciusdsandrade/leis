@@ -177,4 +177,6 @@ Nota: A lista de laboratórios reconhecidos pela ANAC pode ser encontrada em: ht
 
 11\. Revisões Anteriores
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Revisão</p></td>      <td rowspan="1" colspan="1"><p>Aprovação</p></td>      <td rowspan="1" colspan="1"><p>Início da vigência</p></td>      <td rowspan="1" colspan="1"><p>Término da vigência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emissão original</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 8.947/SAR, de 24/08/2022</p></td>      <td rowspan="1" colspan="1"><p>01/09/2022</p></td>      <td rowspan="1" colspan="1"><p>29/07/2024</p></td>     </tr>    </tbody>   </table>
+| Revisão | Aprovação | Início da vigência | Término da vigência |
+| --- | --- | --- | --- |
+| Emissão original | Portaria nº 8.947/SAR, de 24/08/2022 | 01/09/2022 | 29/07/2024 |

@@ -25,10 +25,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Institutode Pesquisas Tecnológicas do Estado de São Paulo – IPT
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Debcred  Sistemas de Gestão Ltda       </p><p></p>               </td>    <td>     <p>             71.919.435/0001-82       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número IPT0392011, nome: Sistema de Gestão  Empresarial, versão: 11.11.0, código MD-5: dbd9f8ff8981348dfe45164b6aff9fa9       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Debcred Sistemas de Gestão Ltda | 71.919.435/0001-82 | Laudo de Análise Funcional de PAF-ECF número IPT0392011, nome: Sistema de Gestão Empresarial, versão: 11.11.0, código MD-5: dbd9f8ff8981348dfe45164b6aff9fa9 |
 
 2\. Fundação São Paulo – PSP
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Fast Shop Comercial Ltda     </p>    </td>    <td>     <p>             43.708.379/0001-00       </p><p></p>               </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  PSP0512011, nome: FASTPAF, versão: 1.0.0.1240, código MD-5:  8745d2f241f79cda54f629be84a9a982     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Fast Shop Comercial Ltda | 43.708.379/0001-00 | Laudo de Análise Funcional de PAF-ECF número PSP0512011, nome: FASTPAF, versão: 1.0.0.1240, código MD-5: 8745d2f241f79cda54f629be84a9a982 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

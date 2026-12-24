@@ -21,6 +21,10 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 HOMOLOGAR o resultado do Concurso Público para provimento de cargos da Carreira de Magistério Superior da Fundação Universidade do Amazonas, objeto do Edital n° 001 de 22/01/2024, publicado no DOU em 23/01/2024, retificado em 04/03/2024 e 03/05/2024, referente ao CONCURSO PÚBLICO destinado ao provimento de vagas do cargo de PROFESSOR DO MAGISTÉRIO SUPERIOR, por Unidade, Código, Área de Conhecimento, Classe/Padrão/Nível, Regime de Trabalho e Ordem de Classificação dos candidatos, conforme a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Classe/ Padrão/ Nível</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho</p></td>      <td rowspan="1" colspan="1"><p>Lista</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FT</p></td>      <td rowspan="1" colspan="1"><p>0124FT01</p></td>      <td rowspan="1" colspan="1"><p>Engenharia de Produção</p></td>      <td rowspan="1" colspan="1"><p>Adjunto A, Classe A, Nível 1</p></td>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Unidade</td><td>Código</td><td>Área</td><td>Classe/ Padrão/ Nível</td><td>Regime de Trabalho</td><td>Lista</td><td>Candidato</td><td>Classificação</td></tr>
+<tr><td>FT</td><td>0124FT01</td><td>Engenharia de Produção</td><td>Adjunto A, Classe A, Nível 1</td><td>DE</td><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 SYLVIO MÁRIO PUGA FERREIRA

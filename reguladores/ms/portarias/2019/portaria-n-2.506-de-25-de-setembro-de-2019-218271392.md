@@ -57,4 +57,7 @@ JOAO GABBARDO DOS REIS
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p><strong>UF</strong></p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA OR<strong>ÇAMENTÁRIO</strong></p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>REMANSO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE REMANSO</p></td><td><p>10513863000119004</p></td><td><p>2.200.000,00</p></td><td><p>0004</p></td><td><p>10302201589330001</p></td></tr><tr><td></td><td></td><td><p>TOTAL</p></td><td><p>1 PROPOSTA(S)</p></td><td><p>2.200.000,00</p></td><td></td><td></td></tr></table>
+| **UF** | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA OR**ÇAMENTÁRIO** | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | REMANSO | FUNDO MUNICIPAL DE SAUDE DE REMANSO | 10513863000119004 | 2.200.000,00 | 0004 | 10302201589330001 |
+|  |  | TOTAL | 1 PROPOSTA(S) | 2.200.000,00 |  |  |

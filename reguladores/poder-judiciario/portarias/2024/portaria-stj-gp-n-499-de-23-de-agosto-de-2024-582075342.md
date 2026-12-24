@@ -23,7 +23,9 @@ O PRESIDENTE DO SUPERIOR TRIBUNAL DE JUSTIÇA, usando de suas atribuições e co
 
 **Art. 1º** Dar publicidade ao demonstrativo de saldo da autorização para provimento de cargos, empregos e funções constantes do anexo específico da Lei Orçamentária de 2023, conforme o quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>AUTORIZAÇÃO EM 2023 (Anexo V - Lei n. 14.535 de 2023)</p></td>      <td rowspan="1" colspan="1"><p>PROVIMENTOS EM 2023 (Cargos Efetivos)</p></td>      <td rowspan="1" colspan="1"><p>SALDO DA AUTORIZAÇÃO DE 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83</p></td>      <td rowspan="1" colspan="1"><p>72</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>    </tbody>   </table>
+| AUTORIZAÇÃO EM 2023 (Anexo V - Lei n. 14.535 de 2023) | PROVIMENTOS EM 2023 (Cargos Efetivos) | SALDO DA AUTORIZAÇÃO DE 2023 |
+| --- | --- | --- |
+| 83 | 72 | 11 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

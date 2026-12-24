@@ -29,7 +29,8 @@ baixado_em: 2026-11-23
 
 “(...)
 
-<table><tr><td>      <p>               8421.21.00   8421.29.90        </p><p></p>                  </td>     <td>      <p>               Aparelhos para filtrar ou depurar água        </p><p></p>                  </td>     <td>      <p>               47,21        </p><p></p>                  </td>    </tr></table>
+| 8421.21.00 8421.29.90 | Aparelhos para filtrar ou depurar água | 47,21 |
+| --- | --- | --- |
 
 (...)”
 
@@ -37,7 +38,10 @@ baixado_em: 2026-11-23
 
 “(...)
 
-<table><tr><td>      <p>               8421.21.00                                   </p><p></p>                  </td>     <td>      <p>               Aparelhos para filtrar    ou depurar água – Purificadores de água        </p><p></p>                  </td>     <td>      <p>               34,19        </p><p></p>                  </td>    </tr><tr><td>      <p>               8421.29.90        </p><p></p>                  </td>     <td>      <p>               Aparelhos para filtrar    ou depurar água – Depuradores de água elétricos        </p><p></p>                  </td>     <td>      <p>               47,21        </p><p></p>                  </td>    </tr><tr><td>      <p>               8421.21.00                                   </p><p></p>                  </td>     <td>      <p>               Aparelhos para filtrar    ou depurar água – Filtros de barro        </p><p></p>                  </td>     <td>      <p>               56,89        </p><p></p>                  </td>    </tr></table>
+| 8421.21.00 | Aparelhos para filtrar ou depurar água – Purificadores de água | 34,19 |
+| --- | --- | --- |
+| 8421.29.90 | Aparelhos para filtrar ou depurar água – Depuradores de água elétricos | 47,21 |
+| 8421.21.00 | Aparelhos para filtrar ou depurar água – Filtros de barro | 56,89 |
 
 (...)”
 

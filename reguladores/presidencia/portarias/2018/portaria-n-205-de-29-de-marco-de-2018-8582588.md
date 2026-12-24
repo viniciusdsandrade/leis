@@ -133,6 +133,40 @@ JEFFERSON CORITEAC
 
 ## ANEXO I
 
-<table><tr><td><p>CASA CIVIL DA PRESIDÊNCIA DA REPÚBLICA</p><p>SECRETARIA ESPECIAL DE AGRICULTURA FAMILIAR E DO DESENVOLVIMENTO AGRÁRIO</p><p>SUBSECRETARIA DE REGULARIZAÇÃO FUNDIÁRIA NA AMAZÔNIA LEGAL</p></td></tr><tr><td><p>01 - CARACTERÍSTICAS DA CERTIDÃO</p></td></tr><tr><td><p>ESPÉCIE: CERTIDÃO DE RECONHECIMENTO DE OCUPAÇÃO - CRO</p></td></tr><tr><td><p>NÚMERO:</p></td><td><p>DATA DA EMISSÃO</p></td><td><p>PROCESSO ADMINISTRATIVO</p></td></tr><tr><td><p>02 - ÓRGÃO EMISSOR</p></td></tr><tr><td><p>UNIÃO, POR MEIO DA SUBSECRETARIA DE REGULARIZAÇÃO FUNDIÁRIA NA AMAZÔNIA LEGAL</p></td></tr><tr><td><p>03 - OCUPANTE:</p></td></tr><tr><td><p>NACIONALIDADE</p></td><td><p>ESTADO CIVIL</p></td><td><p>RG/ÓRGÃO EXPEDIDOR</p></td></tr><tr><td><p>CPF</p></td><td><p>DATA DE NASCIMENTO</p></td><td><p>NATURALIDADE</p></td><td><p>UF</p></td></tr><tr><td><p>DOMICÍLIO</p></td></tr><tr><td><p>04 - CÔNJUGE OU COMPANHEIRA(O):</p></td></tr><tr><td><p>NACIONALIDADE</p></td><td><p>ESTADO CIVIL</p></td><td><p>RG/ORGÃO EXPEDIDOR</p></td></tr><tr><td><p>CPF</p></td><td><p>DATA DE NASCIMENTO</p></td><td><p>NATURALIDADE</p></td><td><p>UF</p></td></tr><tr><td><p>DOMICÍLIO</p></td></tr><tr><td><p>05 - FUNDAMENTAÇÃO LEGAL</p></td></tr><tr><td><p>LEI 11.952 DE 25 DE JUNHO DE 2009; DECRETO Nº 9.309, DE 15 DE MARÇO DE 2018.</p></td></tr><tr><td><p>06 - CARACTERÍSTICAS DO IMÓVEL</p></td></tr><tr><td><p>NOME DO IMÓVEL:</p></td><td><p>Nº DE MÓDULOS FISCAIS:</p></td><td><p>ÁREA DO IMÓVEL (ha)</p></td></tr><tr><td><p>07 - LOCALIZAÇÃO DO IMÓVEL</p></td></tr><tr><td><p>GLEBA:</p></td><td><p>MUNICÍPIO:</p></td><td><p>UF:</p></td></tr><tr><td><p>08 - CÓDIGO DE IDENTIFICAÇÃO DO IMÓVEL NO SISTEMA DE GESTÃO FUNDIÁRIA-SIGEF</p></td><td><p>09 - CÓDIGO ÚNICO DE IDENTIFICAÇÃO</p></td></tr><tr><td><p>inserir imagem 1</p></td></tr><tr><td><p>Planta e Memorial</p></td><td><p>inserir imagem 2</p></td></tr><tr><td><p>Verificar Autenticidade</p></td></tr></table>
+| CASA CIVIL DA PRESIDÊNCIA DA REPÚBLICA<br>SECRETARIA ESPECIAL DE AGRICULTURA FAMILIAR E DO DESENVOLVIMENTO AGRÁRIO<br>SUBSECRETARIA DE REGULARIZAÇÃO FUNDIÁRIA NA AMAZÔNIA LEGAL |  |  |  |
+| --- | --- | --- | --- |
+| 01 - CARACTERÍSTICAS DA CERTIDÃO |  |  |  |
+| ESPÉCIE: CERTIDÃO DE RECONHECIMENTO DE OCUPAÇÃO - CRO |  |  |  |
+| NÚMERO: | DATA DA EMISSÃO | PROCESSO ADMINISTRATIVO |  |
+| 02 - ÓRGÃO EMISSOR |  |  |  |
+| UNIÃO, POR MEIO DA SUBSECRETARIA DE REGULARIZAÇÃO FUNDIÁRIA NA AMAZÔNIA LEGAL |  |  |  |
+| 03 - OCUPANTE: |  |  |  |
+| NACIONALIDADE | ESTADO CIVIL | RG/ÓRGÃO EXPEDIDOR |  |
+| CPF | DATA DE NASCIMENTO | NATURALIDADE | UF |
+| DOMICÍLIO |  |  |  |
+| 04 - CÔNJUGE OU COMPANHEIRA(O): |  |  |  |
+| NACIONALIDADE | ESTADO CIVIL | RG/ORGÃO EXPEDIDOR |  |
+| CPF | DATA DE NASCIMENTO | NATURALIDADE | UF |
+| DOMICÍLIO |  |  |  |
+| 05 - FUNDAMENTAÇÃO LEGAL |  |  |  |
+| LEI 11.952 DE 25 DE JUNHO DE 2009; DECRETO Nº 9.309, DE 15 DE MARÇO DE 2018. |  |  |  |
+| 06 - CARACTERÍSTICAS DO IMÓVEL |  |  |  |
+| NOME DO IMÓVEL: | Nº DE MÓDULOS FISCAIS: | ÁREA DO IMÓVEL (ha) |  |
+| 07 - LOCALIZAÇÃO DO IMÓVEL |  |  |  |
+| GLEBA: | MUNICÍPIO: | UF: |  |
+| 08 - CÓDIGO DE IDENTIFICAÇÃO DO IMÓVEL NO SISTEMA DE GESTÃO FUNDIÁRIA-SIGEF | 09 - CÓDIGO ÚNICO DE IDENTIFICAÇÃO |  |  |
+| inserir imagem 1 |  |  |  |
+| Planta e Memorial | inserir imagem 2 |  |  |
+| Verificar Autenticidade |  |  |  |
 
-<table><tr></tr><tr><td><p>A presente certidão é personalíssima, intransmissível quer<em>inter vivos</em>, quer<em>causa mortis</em>e não implica reconhecimento do direito de propriedade e nem garante a regularização fundiária da ocupação.</p><p>Não é documento hábil a ser registrado no Cartório de Registro de Imóveis.</p><p>A presente certidão é documento hábil para comprovar a ocupação da área pública pelo requerente junto às instituições oficiais de crédito.</p></td></tr><tr><td><p>Esta certidão não é válida à instrução de processos administrativos junto aos órgãos ambientais.</p><p>Certifica-se que o presente imóvel se localiza dentro da referida gleba, que está matriculada em nome da União/INCRA.</p><p>A validade da presente certidão deverá ser verificada no sítio: www.mda.gov.br.</p></td></tr></table>
+A presente certidão é personalíssima, intransmissível quer*inter vivos*, quer*causa mortis*e não implica reconhecimento do direito de propriedade e nem garante a regularização fundiária da ocupação.
+
+Não é documento hábil a ser registrado no Cartório de Registro de Imóveis.
+
+A presente certidão é documento hábil para comprovar a ocupação da área pública pelo requerente junto às instituições oficiais de crédito.
+
+Esta certidão não é válida à instrução de processos administrativos junto aos órgãos ambientais.
+
+Certifica-se que o presente imóvel se localiza dentro da referida gleba, que está matriculada em nome da União/INCRA.
+
+A validade da presente certidão deverá ser verificada no sítio: www.mda.gov.br.

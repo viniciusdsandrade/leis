@@ -23,7 +23,10 @@ O MINISTRO DE ESTADO DA CIÊNCIA, TECNOLOGIA, INOVAÇÕES E COMUNICAÇÕES, no u
 
 **§ 2º** A autorização de que trata este artigo inclui a participação nos trabalhos de campo de outros pesquisadores, ficando a equipe estrangeira composta pelos seguintes pesquisadores:
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>PAÍS DE NACIONALIDADE</p></td><td><p>INSTITUIÇÃO</p></td><td><p>VISTO - PAÍS DE RETIRADA</p></td></tr><tr><td><p>Frank Helge Hennemann</p></td><td><p>Alemanha</p></td><td><p>Zoologische Staatssammlung München</p></td><td><p>Alemanha</p></td></tr><tr><td><p>Veit Oskar Conle</p></td><td><p>Alemanha</p></td><td><p>Zoologische Staatssammlung München</p></td><td><p>Alemanha</p></td></tr></table>
+| NOME | PAÍS DE NACIONALIDADE | INSTITUIÇÃO | VISTO - PAÍS DE RETIRADA |
+| --- | --- | --- | --- |
+| Frank Helge Hennemann | Alemanha | Zoologische Staatssammlung München | Alemanha |
+| Veit Oskar Conle | Alemanha | Zoologische Staatssammlung München | Alemanha |
 
 **§ 3º** A coleta de material e seu destino ficam vinculados à estrita observância das normas do Decreto nº 8.772, de 11 de maio de 2016, do Decreto nº 98.830, de 15 de janeiro de 1990, e da Portaria nº 55, de 14 de março de 1990, do Ministro de Estado de Ciência e Tecnologia.
 

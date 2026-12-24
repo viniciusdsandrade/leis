@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69757/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69757/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69757"
-sha256_texto: "05222fdd592e484a163c887fcea38570a66c2e1aeab7a73f27102d18142c9d7e"
+sha256_texto: "c92af0ff2a1caaf426c2e0b074fa696f7b92056c58b2bfe9004d34e05d6bf2a0"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 16, de 18 de novembro de 2015
@@ -35,4 +35,16 @@ Anexo Único
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>RE</p>  			</td>  			<td>  				<p>Tipo  				Registro</p>  			</td>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>Empresa</p>  			</td>  			<td>  				<p>ADE  				Revogado</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10108/020</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>05.874.770/0001-87</p>  			</td>  			<td>  				<p>Delci  				Wermeier Weber</p>  			</td>  			<td>  				<p>Nº  				14, de 09/07/07</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10108/030</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>91.949.420/0001-74</p>  			</td>  			<td>  				<p>Vinícola  				Fin Ltda</p>  			</td>  			<td>  				<p>Nº  				106, de 12/12/10</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10108/031</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>06.337.425/0001-77</p>  			</td>  			<td>  				<p>Vinhos  				Turra Ltda</p>  			</td>  			<td>  				<p>Nº  				107, de 16/12/10</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10108/032</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>02.383.022/0001-03</p>  			</td>  			<td>  				<p>Jadir  				José Kovaleski</p>  			</td>  			<td>  				<p>Nº  				108, de 16/12/10</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10108/033</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>08.835.220/0001-47</p>  			</td>  			<td>  				<p>Cooperativa  				de Produtores de Uva e Derivados de Ametista do Sul Ltda</p>  			</td>  			<td>  				<p>Nº  				109, de 16/12/10</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10108/034</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>09.494.597/0001-08</p>  			</td>  			<td>  				<p>Vinhos  				Asuvin Ind. e Com. Ltda</p>  			</td>  			<td>  				<p>Nº  				19, de 23/05/11</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10108/035</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>05.243.017/0001-93</p>  			</td>  			<td>  				<p>Mirdes  				Maria Ten Caten Andres</p>  			</td>  			<td>  				<p>Nº  				20, de 23/05/11</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10108/036</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>07.651.829/0001-01</p>  			</td>  			<td>  				<p>Carmelinda  				Colovini</p>  			</td>  			<td>  				<p>Nº  				22, de 25/05/11</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10108/037</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>11.105.646/0001-50</p>  			</td>  			<td>  				<p>Vinícola  				Ametista Ltda</p>  			</td>  			<td>  				<p>Nº  				23, de 25/05/11</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10108/038</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>05.161.892/0001-26</p>  			</td>  			<td>  				<p>Cooperativa  				dos Viticultores Bom Pastor Ltda</p>  			</td>  			<td>  				<p>Nº  				57, de 04/11/11</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10108/039</p>  			</td>  			<td>  				<p>Engarrafador</p>  			</td>  			<td>  				<p>10.275.653/0001-37</p>  			</td>  			<td>  				<p>Leomar  				Locatelli - Vinícola</p>  			</td>  			<td>  				<p>Nº  				16, de 16/07/12</p>  			</td>  		</tr>  	</table>
+| RE | Tipo Registro | CNPJ | Empresa | ADE Revogado |
+| --- | --- | --- | --- | --- |
+| 10108/020 | Engarrafador | 05.874.770/0001-87 | Delci Wermeier Weber | Nº 14, de 09/07/07 |
+| 10108/030 | Engarrafador | 91.949.420/0001-74 | Vinícola Fin Ltda | Nº 106, de 12/12/10 |
+| 10108/031 | Engarrafador | 06.337.425/0001-77 | Vinhos Turra Ltda | Nº 107, de 16/12/10 |
+| 10108/032 | Engarrafador | 02.383.022/0001-03 | Jadir José Kovaleski | Nº 108, de 16/12/10 |
+| 10108/033 | Engarrafador | 08.835.220/0001-47 | Cooperativa de Produtores de Uva e Derivados de Ametista do Sul Ltda | Nº 109, de 16/12/10 |
+| 10108/034 | Engarrafador | 09.494.597/0001-08 | Vinhos Asuvin Ind. e Com. Ltda | Nº 19, de 23/05/11 |
+| 10108/035 | Engarrafador | 05.243.017/0001-93 | Mirdes Maria Ten Caten Andres | Nº 20, de 23/05/11 |
+| 10108/036 | Engarrafador | 07.651.829/0001-01 | Carmelinda Colovini | Nº 22, de 25/05/11 |
+| 10108/037 | Engarrafador | 11.105.646/0001-50 | Vinícola Ametista Ltda | Nº 23, de 25/05/11 |
+| 10108/038 | Engarrafador | 05.161.892/0001-26 | Cooperativa dos Viticultores Bom Pastor Ltda | Nº 57, de 04/11/11 |
+| 10108/039 | Engarrafador | 10.275.653/0001-37 | Leomar Locatelli - Vinícola | Nº 16, de 16/07/12 |

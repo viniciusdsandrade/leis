@@ -39,4 +39,11 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>BA</p></td><td><p>Amélia Rodrigues</p></td></tr><tr><td><p>MG</p></td><td><p>Itatiaiuçu</p></td></tr><tr><td><p>SP</p></td><td><p>Jahu</p></td></tr><tr><td><p>SP</p></td><td><p>Mogi das Cruzes</p></td></tr><tr><td><p>SP</p></td><td><p>Tietê</p></td></tr><tr><td><p>RJ</p></td><td><p>Cachoeiras de Macacu</p></td></tr><tr><td><p>RS</p></td><td><p>Barra do Ribeiro</p></td></tr></table>
+| BA | Amélia Rodrigues |
+| --- | --- |
+| MG | Itatiaiuçu |
+| SP | Jahu |
+| SP | Mogi das Cruzes |
+| SP | Tietê |
+| RJ | Cachoeiras de Macacu |
+| RS | Barra do Ribeiro |

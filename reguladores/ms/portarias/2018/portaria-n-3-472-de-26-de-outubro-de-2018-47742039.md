@@ -53,8 +53,89 @@ GILBERTO OCCHI
 
 ## ANEXO I — UNIDADE MÓVEL (SAMU 192)
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Código</p></td><td><p>Valor mensal atual da unidade móvel</p></td><td><p>Novo Valor Mensal Qualificado do Repasse da unidade móvel</p></td><td><p>Incremento Mensal da unidade móvel</p></td><td><p>Novo Valor Qualificado Anual Fundo a Fundo da unidade móvel</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>3651118</p></td><td><p>CRU</p></td><td><p>82.51</p></td><td><p>R$ 110.600,00</p></td><td><p>R$ 138.526,50</p></td><td><p>R$ 27.926,50</p></td><td><p>R$ 335.118,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7061420</p></td><td><p>USB</p></td><td><p>82.51</p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 21.919,00</p></td><td><p>R$ 8.794,00</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7061463</p></td><td><p>USB</p></td><td><p>82.51</p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 21.919,00</p></td><td><p>R$ 8.794,00</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7061544</p></td><td><p>USB</p></td><td><p>82.51</p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 21.919,00</p></td><td><p>R$ 8.794,00</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7061765</p></td><td><p>USB</p></td><td><p>82.51</p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 21.919,00</p></td><td><p>R$ 8.794,00</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7061897</p></td><td><p>USB</p></td><td><p>82.51</p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 21.919,00</p></td><td><p>R$ 8.794,00</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7061994</p></td><td><p>USB</p></td><td><p>82.51</p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 21.919,00</p></td><td><p>R$ 8.794,00</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7064659</p></td><td><p>USB</p></td><td><p>82.51</p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 21.919,00</p></td><td><p>R$ 8.794,00</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7065434</p></td><td><p>USB</p></td><td><p>82.51</p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 21.919,00</p></td><td><p>R$ 8.794,00</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7065590</p></td><td><p>USB</p></td><td><p>82.51</p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 21.919,00</p></td><td><p>R$ 8.794,00</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7065655</p></td><td><p>USB</p></td><td><p>82.51</p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 21.919,00</p></td><td><p>R$ 8.794,00</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7067437</p></td><td><p>USB</p></td><td><p>82.51</p></td><td><p>R$ 13.125,00</p></td><td><p>R$ 21.919,00</p></td><td><p>R$ 8.794,00</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7059434</p></td><td><p>USA</p></td><td><p>82.51</p></td><td><p>R$ 38.500,00</p></td><td><p>R$ 48.221,00</p></td><td><p>R$ 9.721,00</p></td><td><p>R$ 116.652,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7059485</p></td><td><p>USA</p></td><td><p>82.51</p></td><td><p>R$ 38.500,00</p></td><td><p>R$ 48.221,00</p></td><td><p>R$ 9.721,00</p></td><td><p>R$ 116.652,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7059620</p></td><td><p>USA</p></td><td><p>82.51</p></td><td><p>R$ 38.500,00</p></td><td><p>R$ 48.221,00</p></td><td><p>R$ 9.721,00</p></td><td><p>R$ 116.652,00</p></td></tr><tr><td><p>João Pessoa/PB</p></td><td><p>7061269</p></td><td><p>USA</p></td><td><p>82.51</p></td><td><p>R$ 38.500,00</p></td><td><p>R$ 48.221,00</p></td><td><p>R$ 9.721,00</p></td><td><p>R$ 116.652,00</p></td></tr><tr><td><p>TOTAL: R$ 1.962.534,00</p></td></tr></table>
+| Município | CNES | Descrição | Código | Valor mensal atual da unidade móvel | Novo Valor Mensal Qualificado do Repasse da unidade móvel | Incremento Mensal da unidade móvel | Novo Valor Qualificado Anual Fundo a Fundo da unidade móvel |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| João Pessoa/PB | 3651118 | CRU | 82.51 | R$ 110.600,00 | R$ 138.526,50 | R$ 27.926,50 | R$ 335.118,00 |
+| João Pessoa/PB | 7061420 | USB | 82.51 | R$ 13.125,00 | R$ 21.919,00 | R$ 8.794,00 | R$ 105.528,00 |
+| João Pessoa/PB | 7061463 | USB | 82.51 | R$ 13.125,00 | R$ 21.919,00 | R$ 8.794,00 | R$ 105.528,00 |
+| João Pessoa/PB | 7061544 | USB | 82.51 | R$ 13.125,00 | R$ 21.919,00 | R$ 8.794,00 | R$ 105.528,00 |
+| João Pessoa/PB | 7061765 | USB | 82.51 | R$ 13.125,00 | R$ 21.919,00 | R$ 8.794,00 | R$ 105.528,00 |
+| João Pessoa/PB | 7061897 | USB | 82.51 | R$ 13.125,00 | R$ 21.919,00 | R$ 8.794,00 | R$ 105.528,00 |
+| João Pessoa/PB | 7061994 | USB | 82.51 | R$ 13.125,00 | R$ 21.919,00 | R$ 8.794,00 | R$ 105.528,00 |
+| João Pessoa/PB | 7064659 | USB | 82.51 | R$ 13.125,00 | R$ 21.919,00 | R$ 8.794,00 | R$ 105.528,00 |
+| João Pessoa/PB | 7065434 | USB | 82.51 | R$ 13.125,00 | R$ 21.919,00 | R$ 8.794,00 | R$ 105.528,00 |
+| João Pessoa/PB | 7065590 | USB | 82.51 | R$ 13.125,00 | R$ 21.919,00 | R$ 8.794,00 | R$ 105.528,00 |
+| João Pessoa/PB | 7065655 | USB | 82.51 | R$ 13.125,00 | R$ 21.919,00 | R$ 8.794,00 | R$ 105.528,00 |
+| João Pessoa/PB | 7067437 | USB | 82.51 | R$ 13.125,00 | R$ 21.919,00 | R$ 8.794,00 | R$ 105.528,00 |
+| João Pessoa/PB | 7059434 | USA | 82.51 | R$ 38.500,00 | R$ 48.221,00 | R$ 9.721,00 | R$ 116.652,00 |
+| João Pessoa/PB | 7059485 | USA | 82.51 | R$ 38.500,00 | R$ 48.221,00 | R$ 9.721,00 | R$ 116.652,00 |
+| João Pessoa/PB | 7059620 | USA | 82.51 | R$ 38.500,00 | R$ 48.221,00 | R$ 9.721,00 | R$ 116.652,00 |
+| João Pessoa/PB | 7061269 | USA | 82.51 | R$ 38.500,00 | R$ 48.221,00 | R$ 9.721,00 | R$ 116.652,00 |
+| TOTAL: R$ 1.962.534,00 |  |  |  |  |  |  |  |
 
 ## ANEXO II — MUNICÍPIOS QUE COMPÕEM O TERRITÓRIO DE ABRANGÊNCIA DA REGIONAL DE JOÃO PESSOA (PB), COM TOTAL DE 1.886.731 DE HABITANTES
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>MUNICÍPIOS DE ABRANGÊNCIA DO SAMU 192 REGIONAL DE JOÃO PESSOA</p></td><td><p>POPULAÇÃO 2016</p></td></tr><tr><td><p>1</p></td><td><p>Alagoinha</p></td><td><p>14.376</p></td></tr><tr><td><p>2</p></td><td><p>Alhandra</p></td><td><p>19.412</p></td></tr><tr><td><p>3</p></td><td><p>Araçagi</p></td><td><p>17.061</p></td></tr><tr><td><p>4</p></td><td><p>Araruna</p></td><td><p>20.237</p></td></tr><tr><td><p>5</p></td><td><p>Baía da Traição</p></td><td><p>8.951</p></td></tr><tr><td><p>6</p></td><td><p>Bananeiras</p></td><td><p>21.195</p></td></tr><tr><td><p>7</p></td><td><p>Bayeux</p></td><td><p>96.583</p></td></tr><tr><td><p>8</p></td><td><p>Belém</p></td><td><p>17.640</p></td></tr><tr><td><p>9</p></td><td><p>Borborema</p></td><td><p>5.399</p></td></tr><tr><td><p>10</p></td><td><p>Caaporã</p></td><td><p>21.717</p></td></tr><tr><td><p>11</p></td><td><p>Cabedelo</p></td><td><p>66.858</p></td></tr><tr><td><p>12</p></td><td><p>Cacimba de Dentro</p></td><td><p>17.153</p></td></tr><tr><td><p>13</p></td><td><p>Caiçara</p></td><td><p>7.288</p></td></tr><tr><td><p>14</p></td><td><p>Caldas Brandão</p></td><td><p>5.986</p></td></tr><tr><td><p>15</p></td><td><p>Capim</p></td><td><p>6.441</p></td></tr><tr><td><p>16</p></td><td><p>Casserengue</p></td><td><p>7.436</p></td></tr><tr><td><p>17</p></td><td><p>Conde</p></td><td><p>24.380</p></td></tr><tr><td><p>18</p></td><td><p>Cruz do Espírito Santo</p></td><td><p>17.389</p></td></tr><tr><td><p>19</p></td><td><p>Cuitegi</p></td><td><p>6.815</p></td></tr><tr><td><p>20</p></td><td><p>Cuité de Mamanguape</p></td><td><p>6.349</p></td></tr><tr><td><p>21</p></td><td><p>Curral de Cima</p></td><td><p>5.238</p></td></tr><tr><td><p>22</p></td><td><p>Dona Inês</p></td><td><p>10.419</p></td></tr><tr><td><p>23</p></td><td><p>Duas Estradas</p></td><td><p>3.606</p></td></tr><tr><td><p>24</p></td><td><p>Guarabira</p></td><td><p>58.529</p></td></tr><tr><td><p>25</p></td><td><p>Gurinhém</p></td><td><p>14.126</p></td></tr><tr><td><p>26</p></td><td><p>Itabaiana</p></td><td><p>24.519</p></td></tr><tr><td><p>27</p></td><td><p>Itapororoca</p></td><td><p>18.527</p></td></tr><tr><td><p>28</p></td><td><p>Itatuba</p></td><td><p>10.809</p></td></tr><tr><td><p>29</p></td><td><p>Jacaraú</p></td><td><p>14.348</p></td></tr><tr><td><p>30</p></td><td><p>João Pessoa</p></td><td><p>801.718</p></td></tr><tr><td><p>31</p></td><td><p>Juarez Távora</p></td><td><p>7.901</p></td></tr><tr><td><p>32</p></td><td><p>Juripiranga</p></td><td><p>10.721</p></td></tr><tr><td><p>33</p></td><td><p>Lagoa de Dentro</p></td><td><p>7.645</p></td></tr><tr><td><p>34</p></td><td><p>Logradouro</p></td><td><p>4.299</p></td></tr><tr><td><p>35</p></td><td><p>Lucena</p></td><td><p>12.965</p></td></tr><tr><td><p>36</p></td><td><p>Mamanguape</p></td><td><p>44.694</p></td></tr><tr><td><p>37</p></td><td><p>Marcação</p></td><td><p>8.475</p></td></tr><tr><td><p>38</p></td><td><p>Mari</p></td><td><p>21.806</p></td></tr><tr><td><p>39</p></td><td><p>Mataraca</p></td><td><p>8.345</p></td></tr><tr><td><p>40</p></td><td><p>Mogeiro</p></td><td><p>13.300</p></td></tr><tr><td><p>41</p></td><td><p>Mulungu</p></td><td><p>9.882</p></td></tr><tr><td><p>42</p></td><td><p>Pedras de Fogo</p></td><td><p>28.395</p></td></tr><tr><td><p>43</p></td><td><p>Pilar</p></td><td><p>11.863</p></td></tr><tr><td><p>44</p></td><td><p>Pilões</p></td><td><p>6.667</p></td></tr><tr><td><p>45</p></td><td><p>Pilõezinhos</p></td><td><p>5.099</p></td></tr><tr><td><p>46</p></td><td><p>Pirpirituba</p></td><td><p>10.570</p></td></tr><tr><td><p>47</p></td><td><p>Pitimbu</p></td><td><p>18.938</p></td></tr><tr><td><p>48</p></td><td><p>Pedro Régis</p></td><td><p>6.067</p></td></tr><tr><td><p>49</p></td><td><p>Riachão</p></td><td><p>3.570</p></td></tr><tr><td><p>50</p></td><td><p>Riachão do Poço</p></td><td><p>4.481</p></td></tr><tr><td><p>51</p></td><td><p>Rio Tinto</p></td><td><p>24.090</p></td></tr><tr><td><p>52</p></td><td><p>Salgado de São Félix</p></td><td><p>12.145</p></td></tr><tr><td><p>53</p></td><td><p>Santa Rita</p></td><td><p>135.915</p></td></tr><tr><td><p>54</p></td><td><p>São José dos Ramos</p></td><td><p>5.920</p></td></tr><tr><td><p>55</p></td><td><p>São Miguel de Taipu</p></td><td><p>7.131</p></td></tr><tr><td><p>56</p></td><td><p>Sapé</p></td><td><p>52.463</p></td></tr><tr><td><p>57</p></td><td><p>Serra da Raiz</p></td><td><p>3.137</p></td></tr><tr><td><p>58</p></td><td><p>Serraria</p></td><td><p>6.123</p></td></tr><tr><td><p>59</p></td><td><p>Sertãozinho</p></td><td><p>4.969</p></td></tr><tr><td><p>60</p></td><td><p>Sobrado</p></td><td><p>7.754</p></td></tr><tr><td><p>61</p></td><td><p>Tacima</p></td><td><p>10.896</p></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>1.886.731</p></td></tr></table>
+| Nº | MUNICÍPIOS DE ABRANGÊNCIA DO SAMU 192 REGIONAL DE JOÃO PESSOA | POPULAÇÃO 2016 |
+| --- | --- | --- |
+| 1 | Alagoinha | 14.376 |
+| 2 | Alhandra | 19.412 |
+| 3 | Araçagi | 17.061 |
+| 4 | Araruna | 20.237 |
+| 5 | Baía da Traição | 8.951 |
+| 6 | Bananeiras | 21.195 |
+| 7 | Bayeux | 96.583 |
+| 8 | Belém | 17.640 |
+| 9 | Borborema | 5.399 |
+| 10 | Caaporã | 21.717 |
+| 11 | Cabedelo | 66.858 |
+| 12 | Cacimba de Dentro | 17.153 |
+| 13 | Caiçara | 7.288 |
+| 14 | Caldas Brandão | 5.986 |
+| 15 | Capim | 6.441 |
+| 16 | Casserengue | 7.436 |
+| 17 | Conde | 24.380 |
+| 18 | Cruz do Espírito Santo | 17.389 |
+| 19 | Cuitegi | 6.815 |
+| 20 | Cuité de Mamanguape | 6.349 |
+| 21 | Curral de Cima | 5.238 |
+| 22 | Dona Inês | 10.419 |
+| 23 | Duas Estradas | 3.606 |
+| 24 | Guarabira | 58.529 |
+| 25 | Gurinhém | 14.126 |
+| 26 | Itabaiana | 24.519 |
+| 27 | Itapororoca | 18.527 |
+| 28 | Itatuba | 10.809 |
+| 29 | Jacaraú | 14.348 |
+| 30 | João Pessoa | 801.718 |
+| 31 | Juarez Távora | 7.901 |
+| 32 | Juripiranga | 10.721 |
+| 33 | Lagoa de Dentro | 7.645 |
+| 34 | Logradouro | 4.299 |
+| 35 | Lucena | 12.965 |
+| 36 | Mamanguape | 44.694 |
+| 37 | Marcação | 8.475 |
+| 38 | Mari | 21.806 |
+| 39 | Mataraca | 8.345 |
+| 40 | Mogeiro | 13.300 |
+| 41 | Mulungu | 9.882 |
+| 42 | Pedras de Fogo | 28.395 |
+| 43 | Pilar | 11.863 |
+| 44 | Pilões | 6.667 |
+| 45 | Pilõezinhos | 5.099 |
+| 46 | Pirpirituba | 10.570 |
+| 47 | Pitimbu | 18.938 |
+| 48 | Pedro Régis | 6.067 |
+| 49 | Riachão | 3.570 |
+| 50 | Riachão do Poço | 4.481 |
+| 51 | Rio Tinto | 24.090 |
+| 52 | Salgado de São Félix | 12.145 |
+| 53 | Santa Rita | 135.915 |
+| 54 | São José dos Ramos | 5.920 |
+| 55 | São Miguel de Taipu | 7.131 |
+| 56 | Sapé | 52.463 |
+| 57 | Serra da Raiz | 3.137 |
+| 58 | Serraria | 6.123 |
+| 59 | Sertãozinho | 4.969 |
+| 60 | Sobrado | 7.754 |
+| 61 | Tacima | 10.896 |
+| TOTAL |  | 1.886.731 |

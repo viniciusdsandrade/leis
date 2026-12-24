@@ -27,4 +27,6 @@ DIANA GUIMARÃES AZIN
 
 ANEXO (Autorização de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201931922</p></td>      <td rowspan="1" colspan="1"><p>FISIOTERAPIA (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>100 (cem)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE DE TECNOLOGIA DE PIRACICABA</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO DE DESENVOLVIMENTO TECNOLOGICO E EDUCACIONAL DE PIRACICABA LTDA</p></td>      <td rowspan="1" colspan="1"><p>AVENIDA RIO CLARO, 290, CAMPUS SEDE, VILA AREIÃO, PIRACICABA/SP</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 201931922 | FISIOTERAPIA (Bacharelado) | 100 (cem) | FACULDADE DE TECNOLOGIA DE PIRACICABA | INSTITUTO DE DESENVOLVIMENTO TECNOLOGICO E EDUCACIONAL DE PIRACICABA LTDA | AVENIDA RIO CLARO, 290, CAMPUS SEDE, VILA AREIÃO, PIRACICABA/SP |

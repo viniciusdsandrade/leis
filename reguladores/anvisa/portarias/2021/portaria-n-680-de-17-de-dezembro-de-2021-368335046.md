@@ -29,7 +29,11 @@ considerando o percentual obtido de atendimento aos critérios de avaliação do
 
 **Art. 1º** Delegar competência para a realização das inspeções para verificação do cumprimento das Boas Práticas de Fabricação de fabricantes de produtos para a saúde de classe de risco III e IV e medicamentos, exceto gases medicinais, para fins de emissão da Autorização de Funcionamento e do Certificado de Boas Práticas de Fabricação, ao seguinte órgão do Sistema Nacional de Vigilância Sanitária:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do órgão: Centro de Vigilância Sanitária, da Secretaria Estadual de Saúde de São Paulo (CVS/SES/SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço: Avenida Dr. Arnaldo 351 - Anexo III, Cerqueira César - São Paulo/SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do Processo: 25351.943305/2018-96</p></td>     </tr>    </tbody>   </table>
+Nome do órgão: Centro de Vigilância Sanitária, da Secretaria Estadual de Saúde de São Paulo (CVS/SES/SP
+
+Endereço: Avenida Dr. Arnaldo 351 - Anexo III, Cerqueira César - São Paulo/SP
+
+Nº do Processo: 25351.943305/2018-96
 
 **Art. 2º** Esta delegação é condicionada ao cumprimento dos requisitos estabelecidos na Instrução Normativa - IN nº 32, de 12 de abril de 2019, e suas atualizações, e tem validade até dezembro de 2024, podendo ser revogada ou renovada a critério da Anvisa.
 

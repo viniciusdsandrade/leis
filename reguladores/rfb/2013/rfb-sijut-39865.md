@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39865/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39865/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39865"
-sha256_texto: "62ce3d4e29298169738619f6d9fb8b5111b264b4c331f66010bc1badb8904d03"
+sha256_texto: "e6b9f03cf83792401b2cb3253fbe3084bbf2c0dac54ae18a09b65d7ff6e973fa"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JNE nº 2, de 26 de fevereiro de 2013
@@ -43,4 +43,6 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>23.586.423/0001-30</p>    </td>   </tr>   <tr>    <td>    <p>41.544.552/0001-48</p>    </td>   </tr>  </table>
+23.586.423/0001-30
+
+41.544.552/0001-48

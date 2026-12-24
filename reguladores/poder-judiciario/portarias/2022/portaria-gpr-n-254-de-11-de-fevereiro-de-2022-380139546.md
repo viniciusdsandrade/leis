@@ -21,7 +21,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar o Cargo em Comissão abaixo relacionado, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong><em>item</em></strong></p></td>      <td rowspan="1" colspan="1"><p><strong><em>código CJ/FC</em></strong></p></td>      <td rowspan="1" colspan="1"><p><strong><em>nível, descrição e origem CJ/FC</em></strong></p></td>      <td rowspan="1" colspan="1"><p><strong><em>nível, descrição e destino CJ/FC</em></strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5897</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 do Gabinete da Presidência - GPR</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 do Laboratório de Inovação Aurora - AURORALAB</p></td>     </tr>    </tbody>   </table>
+| ***item*** | ***código CJ/FC*** | ***nível, descrição e origem CJ/FC*** | ***nível, descrição e destino CJ/FC*** |
+| --- | --- | --- | --- |
+| 1 | 5897 | CJ-01 do Gabinete da Presidência - GPR | CJ-01 do Laboratório de Inovação Aurora - AURORALAB |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

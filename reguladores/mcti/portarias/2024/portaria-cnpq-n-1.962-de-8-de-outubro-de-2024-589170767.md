@@ -23,7 +23,10 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta de dados científicos e biológicos estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lydia Verena Luncz</p></td>      <td rowspan="1" colspan="1"><p>Alemã</p></td>      <td rowspan="1" colspan="1"><p>Max Planck Institute - Alemanha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gwennan Therese Louise Giraud</p></td>      <td rowspan="1" colspan="1"><p>Francesa</p></td>      <td rowspan="1" colspan="1"><p>Max Planck Institute - Alemanha</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Lydia Verena Luncz | Alemã | Max Planck Institute - Alemanha |
+| Gwennan Therese Louise Giraud | Francesa | Max Planck Institute - Alemanha |
 
 **Art. 3º** As atividades de coleta com finalidade científica têm autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO nº 92006-1 e autorização do Comitê de Ética de Uso de Animais - CEUA, para a seguinte localidade (UF/município/localidade - lat, long.): PI/São Raimundo Nonato/Parque Nacional Serra da Capivara/ -8.830613, -42.554559.
 

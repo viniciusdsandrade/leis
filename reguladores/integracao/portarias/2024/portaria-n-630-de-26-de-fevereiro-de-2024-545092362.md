@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Gentio do Ouro</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>26/12/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.028727/2024-84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Itaeté</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>151</p></td>      <td rowspan="1" colspan="1"><p>12/12/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.028772/2024-39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Novo Horizonte</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>205</p></td>      <td rowspan="1" colspan="1"><p>13/12/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.028787/2024-05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Várzea do Poço</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>16/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028687/2024-71</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Gentio do Ouro | Estiagem - 1.4.1.1.0 | 57 | 26/12/2023 | 59051.028727/2024-84 |
+| BA | Itaeté | Estiagem - 1.4.1.1.0 | 151 | 12/12/2023 | 59051.028772/2024-39 |
+| BA | Novo Horizonte | Estiagem - 1.4.1.1.0 | 205 | 13/12/2023 | 59051.028787/2024-05 |
+| BA | Várzea do Poço | Estiagem - 1.4.1.1.0 | 09 | 16/01/2024 | 59051.028687/2024-71 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

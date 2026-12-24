@@ -25,11 +25,17 @@ O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 **Art. 1º** Fica alterado o item 4 da "Relação dos contribuintes beneficiados" do Ato COTEPE/ICMS 23/18, de 27 de março de 2018, alusivo à unidade federada do Mato Grosso do Sul com a seguinte redação:
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>TIPO DE ETANOL</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td></td><td></td><td><p>EAC</p></td><td><p>EHC</p></td><td></td><td></td><td></td></tr><tr><td><p>4</p></td><td><p>MS</p></td><td><p>NÃO</p></td><td><p>SIM</p></td><td><p>00143381000168</p></td><td><p>283412666</p></td><td><p>MONTEVERDE AGRO-ENERGETICA S.A</p></td></tr></table>
+| ITEM | UF | TIPO DE ETANOL | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | EAC | EHC |  |  |  |
+| 4 | MS | NÃO | SIM | 00143381000168 | 283412666 | MONTEVERDE AGRO-ENERGETICA S.A |
 
 **Art. 2º** Fica acrescido o item 5 à "Relação dos contribuintes beneficiados" do Ato COTEPE/ICMS 23/18, alusivo à unidade federada do Mato Grosso do Sul com a seguinte redação:
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>TIPO DE ETANOL</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td></td><td></td><td><p>EAC</p></td><td><p>EHC</p></td><td></td><td></td><td></td></tr><tr><td><p>5</p></td><td><p>MS</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>09538989000-66</p></td><td><p>283474645</p></td><td><p>RAÍZEN CAARAPÓ AÇÚCAR E ÁLCOOL LTDA</p></td></tr></table>
+| ITEM | UF | TIPO DE ETANOL | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | EAC | EHC |  |  |  |
+| 5 | MS | SIM | SIM | 09538989000-66 | 283474645 | RAÍZEN CAARAPÓ AÇÚCAR E ÁLCOOL LTDA |
 
 **Art. 3º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

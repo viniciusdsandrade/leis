@@ -21,7 +21,29 @@ O Conselho Universitário da Universidade Federal de Ouro Preto, em sua Reunião
 
 **Art. 1º** Homologar o resultado final do Concurso Público para o provimento de cargos da carreira Técnico-Administrativa em Educação, objeto do EDITAL PROGEP Nº 87, de 21 de dezembro de 2023, conforme disposto:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="4"><p>Cargo: 210 - Odontólogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CAMPUS: OURO PRETO/MARIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102475</p></td>      <td rowspan="1" colspan="1"><p>PAULA LOURES VALLE LIMA</p></td>      <td rowspan="1" colspan="1"><p>95,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100998</p></td>      <td rowspan="1" colspan="1"><p>ISABELA DANTAS TORRES DE ARAUJO</p></td>      <td rowspan="1" colspan="1"><p>94,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103013</p></td>      <td rowspan="1" colspan="1"><p>JOELMIR DEIVITY SILVA MARTINS</p></td>      <td rowspan="1" colspan="1"><p>92,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101116</p></td>      <td rowspan="1" colspan="1"><p>EVANDRO SILVEIRA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>87,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103090</p></td>      <td rowspan="1" colspan="1"><p>ALEXANDRE RAMOS BRAGA</p></td>      <td rowspan="1" colspan="1"><p>86,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103626</p></td>      <td rowspan="1" colspan="1"><p>JOAO VICTOR DA SILVA ANACLETO</p></td>      <td rowspan="1" colspan="1"><p>86,00</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100260</p></td>      <td rowspan="1" colspan="1"><p>DOUGLAS ESEQUIEL DIAS</p></td>      <td rowspan="1" colspan="1"><p>84,00</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102663</p></td>      <td rowspan="1" colspan="1"><p>MOARA BARBOSA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102256</p></td>      <td rowspan="1" colspan="1"><p>ISABELA DA COSTA GONCALVES</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101402</p></td>      <td rowspan="1" colspan="1"><p>REJANE LOPES DE QUEIROZ</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>10º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102084</p></td>      <td rowspan="1" colspan="1"><p>TACIANA BRAGAYRAC CAMPOS BRAGA</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>11º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: NEGROS (PRETOS E PARDOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidato aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: PcD (Pessoa com Deficiência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="4">Cargo: 210 - Odontólogo</td></tr>
+<tr><td colspan="4">CAMPUS: OURO PRETO/MARIANA</td></tr>
+<tr><td colspan="4">MODALIDADE: AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>INSCRIÇÃO</td><td>NOME</td><td>PONTUAÇÃO</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td>102475</td><td>PAULA LOURES VALLE LIMA</td><td>95,00</td><td>1º</td></tr>
+<tr><td>100998</td><td>ISABELA DANTAS TORRES DE ARAUJO</td><td>94,00</td><td>2º</td></tr>
+<tr><td>103013</td><td>JOELMIR DEIVITY SILVA MARTINS</td><td>92,00</td><td>3º</td></tr>
+<tr><td>101116</td><td>EVANDRO SILVEIRA DE OLIVEIRA</td><td>87,00</td><td>4º</td></tr>
+<tr><td>103090</td><td>ALEXANDRE RAMOS BRAGA</td><td>86,00</td><td>5º</td></tr>
+<tr><td>103626</td><td>JOAO VICTOR DA SILVA ANACLETO</td><td>86,00</td><td>6º</td></tr>
+<tr><td>100260</td><td>DOUGLAS ESEQUIEL DIAS</td><td>84,00</td><td>7º</td></tr>
+<tr><td>102663</td><td>MOARA BARBOSA DE SOUZA</td><td>82,00</td><td>8º</td></tr>
+<tr><td>102256</td><td>ISABELA DA COSTA GONCALVES</td><td>82,00</td><td>9º</td></tr>
+<tr><td>101402</td><td>REJANE LOPES DE QUEIROZ</td><td>82,00</td><td>10º</td></tr>
+<tr><td>102084</td><td>TACIANA BRAGAYRAC CAMPOS BRAGA</td><td>82,00</td><td>11º</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: NEGROS (PRETOS E PARDOS)</td></tr>
+<tr><td colspan="4">Não houve candidato aprovado</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: PcD (Pessoa com Deficiência)</td></tr>
+<tr><td colspan="4">Não houve candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** O prazo de validade do Concurso Público de Provas e Títulos, tratado nesta Resolução, será de dois anos, prorrogável por igual período, contado a partir da data de publicação da homologação do concurso no Diário Oficial da União, conforme o disposto no item 1.5 do Edital PROGEP 87/2023.
 

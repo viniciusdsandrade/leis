@@ -29,7 +29,11 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARCELO FELDHAUS</p></td>      <td rowspan="1" colspan="1"><p>9,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CAROLINA VOTTO SILVA</p></td>      <td rowspan="1" colspan="1"><p>8,81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ANA BEATRIZ BAHIA SPINOLA BITTENCOURT</p></td>      <td rowspan="1" colspan="1"><p>8,45</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | MARCELO FELDHAUS | 9,16 |
+| 2º | CAROLINA VOTTO SILVA | 8,81 |
+| 3º | ANA BEATRIZ BAHIA SPINOLA BITTENCOURT | 8,45 |
 
 Lista de Pessoas com Deficiência:
 

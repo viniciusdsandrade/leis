@@ -25,10 +25,20 @@ O Diretor-Geral do INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO ESP
 
 Área de Estudo/Disciplina: FILOSOFIA - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSC.</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F-01</p></td>      <td rowspan="1" colspan="1"><p>Suzana de Alvarenga Lourete</p></td>      <td rowspan="1" colspan="1"><p>75,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F-03</p></td>      <td rowspan="1" colspan="1"><p>Marcos Machado</p></td>      <td rowspan="1" colspan="1"><p>74,80</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F-04</p></td>      <td rowspan="1" colspan="1"><p>Bianca Pereira das Neves Vilhena Campinho Pereira</p></td>      <td rowspan="1" colspan="1"><p>72,40</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F-09</p></td>      <td rowspan="1" colspan="1"><p>Luís Gustavo das Mercês Muniz</p></td>      <td rowspan="1" colspan="1"><p>67,60</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| INSC. | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| F-01 | Suzana de Alvarenga Lourete | 75,20 | 1º |
+| F-03 | Marcos Machado | 74,80 | 2º |
+| F-04 | Bianca Pereira das Neves Vilhena Campinho Pereira | 72,40 | 3º |
+| F-09 | Luís Gustavo das Mercês Muniz | 67,60 | 4º |
 
 Área de Estudo/Disciplina: MATEMÁTICA - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSC.</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>M-10</p></td>      <td rowspan="1" colspan="1"><p>Patrick Corrêa dos Santos</p></td>      <td rowspan="1" colspan="1"><p>69,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>M-07</p></td>      <td rowspan="1" colspan="1"><p>Leonamme Valvides da Costa Teixeira</p></td>      <td rowspan="1" colspan="1"><p>59,20</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>M-09</p></td>      <td rowspan="1" colspan="1"><p>Charles Ferreira dos Santos</p></td>      <td rowspan="1" colspan="1"><p>56,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>M-02</p></td>      <td rowspan="1" colspan="1"><p>João Vitor Ferraz de Lazari</p></td>      <td rowspan="1" colspan="1"><p>46,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| INSC. | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| M-10 | Patrick Corrêa dos Santos | 69,60 | 1º |
+| M-07 | Leonamme Valvides da Costa Teixeira | 59,20 | 2º |
+| M-09 | Charles Ferreira dos Santos | 56,00 | 3º |
+| M-02 | João Vitor Ferraz de Lazari | 46,00 | 4º |
 
 FABIO LYRIO SANTOS

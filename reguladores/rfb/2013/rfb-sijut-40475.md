@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40475/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40475/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40475"
-sha256_texto: "251e112f192e6334cff22004db9e052d202843c97d8ccdaae294cc08355df040"
+sha256_texto: "14893820069b2eb27be93ef4066cc88105fd655d1749b60db2fac6c5085f822e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/STS nº 15, de 21 de março de 2013
@@ -25,7 +25,9 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuiç�
 
 **Art. 1º** - Inapta à inscrição no Cadastro Nacional da Pessoa Jurídica a seguir identificada, nos termos do inciso II, do artigo 37 e inciso II do artigo 39 da Instrução Normativa RFB nº 1.183, de 19 de agosto de 2011, considerada pessoa jurídica não localizada, uma vez que não foi encontrada no endereço constante do CNPJ, conforme relatado em Termo de Diligência incluído no Processo Administrativo nº 15983.720500/2012-64:
 
-<table>   <tr>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>INSCRIÇÃO NO CNPJ</p>    </td>   </tr>   <tr>    <td>    <p>ALAN AUTOMÓVEIS DO LITORAL    LTDA - ME </p>    </td>    <td>    <p>08.200.932/0001-90 </p>    </td>   </tr>  </table>
+| NOME EMPRESARIAL | INSCRIÇÃO NO CNPJ |
+| --- | --- |
+| ALAN AUTOMÓVEIS DO LITORAL LTDA - ME | 08.200.932/0001-90 |
 
 **Art. 2º** - São considerados inidôneos, não produzindo efeitos tributários em favor de terceiros, os documentos emitidos pelas pessoas jurídica mencionada no artigo 1º a partir da data da publicação deste Ato Declaratório.
 

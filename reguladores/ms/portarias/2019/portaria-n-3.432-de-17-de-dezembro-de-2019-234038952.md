@@ -33,7 +33,10 @@ Considerando a documentação apresentada pelo Estado do Espírito Santo na Prop
 
 **Art. 1º** Fica habilitado o estabelecimento descrito a seguir, como Unidade de Atenção Especializada em DRC com Hemodiálise - código 15.04 e nos estágios 4 e 5 - Pré-Dialítico - 15.06.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>ES</p></td><td><p>320230</p></td><td><p>GUAÇUÍ</p></td><td><p>SANTA CASA DE MISERICÓRDIA DE GUAÇUÍ</p></td><td><p>2447029</p></td><td><p>ESTADUAL</p></td><td><p>15.04 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM HEMODIÁLISE</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>15.06 - UNIDADE ESPECIALIZADA EM DRC</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| ES | 320230 | GUAÇUÍ | SANTA CASA DE MISERICÓRDIA DE GUAÇUÍ | 2447029 | ESTADUAL | 15.04 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM HEMODIÁLISE |
+|  |  |  |  |  |  | 15.06 - UNIDADE ESPECIALIZADA EM DRC |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência dos recursos financeiros ao Fundo Estadual de Saúde do Espírito Santo, IBGE 320000, após a apuração da produção na Base de Dados dos Sistemas de Informações do SUS, mediante processo autorizativo encaminhado pela Secretaria de Atenção Especializada à Saúde.
 

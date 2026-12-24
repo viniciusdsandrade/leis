@@ -23,11 +23,15 @@ O SECRETÁRIO DE ORÇAMENTO FEDERAL, no uso das atribuições estabelecidas no i
 
 **Art. 1º** Excluir, da alínea "a" do Anexo II da Portaria SOF/ME nº 14.956, de 21 de dezembro de 2021, a seguinte Fonte/Destinação de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>036</p></td>      <td rowspan="1" colspan="1"><p>Fundação CPQd</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 036 | Fundação CPQd |
 
 **Art. 2º** Incluir, na alínea "a" do Anexo II da Portaria SOF/ME nº 14.956, de 2021, a seguinte Fonte/Destinação de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>131</p></td>      <td rowspan="1" colspan="1"><p>Recursos Livres do Banco Central do Brasil</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 131 | Recursos Livres do Banco Central do Brasil |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se os seus efeitos retroativamente a 1º de janeiro de 2023.
 

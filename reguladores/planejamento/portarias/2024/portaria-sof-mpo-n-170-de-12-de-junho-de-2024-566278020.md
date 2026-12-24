@@ -23,11 +23,15 @@ O SECRETÁRIO DE ORÇAMENTO FEDERAL, no uso das atribuições estabelecidas no i
 
 **Art. 1º** Incluir, na alínea "a" do Anexo II da Portaria SOF/ME nº 14.956, de 21 de dezembro de 2021, a seguinte Fonte/Destinação de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>135</p></td>      <td rowspan="1" colspan="1"><p>Recursos do FISTEL destinados ao FSA</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 135 | Recursos do FISTEL destinados ao FSA |
 
 **Art. 2º** Alterar, na alínea "a" do Anexo II da Portaria SOF/ME nº 14.956, de 2021, a descrição do seguinte Código de Fonte/Destinação de Recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>029</p></td>      <td rowspan="1" colspan="1"><p>Fundo Setorial do Audiovisual - FSA, exceto recursos oriundos do FISTEL</p></td>     </tr>    </tbody>   </table>
+| Código | Descrição |
+| --- | --- |
+| 029 | Fundo Setorial do Audiovisual - FSA, exceto recursos oriundos do FISTEL |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se os seus efeitos a partir do exercício financeiro de 2025, inclusive no que se refere à elaboração do Projeto de Lei Orçamentária Anual de 2025 (PLOA-2025).
 

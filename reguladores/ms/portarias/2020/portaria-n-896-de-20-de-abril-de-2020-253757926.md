@@ -51,4 +51,6 @@ NELSON TEICH
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR</p></td></tr><tr><td><p>MS</p></td><td><p>500790</p></td><td><p>SIDROLÂNDIA</p></td><td><p>SOCIEDADE BENEFICENTE DONA ERMÍRIA SILVÉRIO BARBOSA</p></td><td><p>2370816</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>5</p></td><td><p>5</p></td><td><p>R$ 720.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MS | 500790 | SIDROLÂNDIA | SOCIEDADE BENEFICENTE DONA ERMÍRIA SILVÉRIO BARBOSA | 2370816 | MUNICIPAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 5 | 5 | R$ 720.000,00 |

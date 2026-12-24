@@ -27,7 +27,12 @@ CONSIDERANDO o constante dos autos dos processos nº 53500.011559/2019-17, resol
 
 **Art. 2º** Em razão da transformação, o quantitativo final de cargos de Assessoria, código CA-II, do cargo de Gerência Executiva, código CGE-IV, e dos Cargos Comissionados Técnicos, códigos CCT-V, e CCT-IV, estarão distribuídos conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Quantidade após a Portaria nº 438/2019</p></td><td><p>Quantidade proposta</p></td></tr><tr><td><p>CA-II</p></td><td><p>20</p></td><td><p>19</p></td></tr><tr><td><p>CGE-IV</p></td><td><p>3</p></td><td><p>4</p></td></tr><tr><td><p>CCT-V</p></td><td><p>67</p></td><td><p>69</p></td></tr><tr><td><p>CCT-IV</p></td><td><p>278</p></td><td><p>277</p></td></tr></table>
+| Código | Quantidade após a Portaria nº 438/2019 | Quantidade proposta |
+| --- | --- | --- |
+| CA-II | 20 | 19 |
+| CGE-IV | 3 | 4 |
+| CCT-V | 67 | 69 |
+| CCT-IV | 278 | 277 |
 
 **Art. 3º** Esta Portaria entrará em vigor na data da sua publicação.
 

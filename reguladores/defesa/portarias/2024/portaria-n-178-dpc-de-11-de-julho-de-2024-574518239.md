@@ -23,7 +23,12 @@ O DIRETOR DE PORTOS E COSTAS, no uso de suas atribuições e com o fundamento no
 
 **Art. 2°** Quantitativo de vagas e de militares TTC na OM contratante:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Vagas Autorizadas</p></td>      <td rowspan="1" colspan="2"><p>Vagas Existentes</p></td>      <td rowspan="1" colspan="2"><p>Militares TTC Contratados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DPC</p></td>      <td rowspan="1" colspan="1"><p>CIAGA</p></td>      <td rowspan="1" colspan="1"><p>DPC</p></td>      <td rowspan="1" colspan="1"><p>CIAGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Oficiais</p></td>      <td rowspan="1" colspan="1"><p>84</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Praças</p></td>      <td rowspan="1" colspan="1"><p>88</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>39</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td></td><td>Vagas Autorizadas</td><td colspan="2">Vagas Existentes</td><td colspan="2">Militares TTC Contratados</td></tr>
+<tr><td></td><td></td><td>DPC</td><td>CIAGA</td><td>DPC</td><td>CIAGA</td></tr>
+<tr><td>Oficiais</td><td>84</td><td>3</td><td>1</td><td>57</td><td>23</td></tr>
+<tr><td>Praças</td><td>88</td><td>7</td><td>2</td><td>40</td><td>39</td></tr>
+</table>
 
 **Art. 3°** Esta Portaria entra em vigor a partir da presente data.
 

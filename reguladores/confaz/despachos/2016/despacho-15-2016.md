@@ -25,6 +25,8 @@ Habilitação para exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 015 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>RBR INFORMATICA LTDA</p> </td> <td> <p>06.030.701/0001-50</p> </td> <td> <p>RUA CP 15 QD CP 14 LOTE 8 CELINA PARK – GOIANIA - GOIAS</p> <p>CEP: 74373-170</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| RBR INFORMATICA LTDA | 06.030.701/0001-50 | RUA CP 15 QD CP 14 LOTE 8 CELINA PARK – GOIANIA - GOIAS<br>CEP: 74373-170 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

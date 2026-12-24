@@ -39,13 +39,49 @@ RETIRADA DE ÓRGÃOS E TECIDOS: 24.20
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 72 20 RJ 04 I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital São Lucas - Ímpar Serviços Hospitalares SA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.884.855/0016-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 7474059</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Travessa Frederico Pamplona, nº 32, Bairro: Copacabana, Rio de Janeiro/RJ, CEP: 22061- 080.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 72 20 RJ 04 I
+
+I - denominação: Hospital São Lucas - Ímpar Serviços Hospitalares SA
+
+II - CNPJ: 60.884.855/0016-30
+
+III - CNES: 7474059
+
+IV - endereço: Travessa Frederico Pamplona, nº 32, Bairro: Copacabana, Rio de Janeiro/RJ, CEP: 22061- 080.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de intestino delgado e multivisceral à equipe de saúde especializada a seguir identificada:
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 72 20 RJ 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Eduardo de Souza Martins Fernandes, cirurgião geral, CRM 52.00731242-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Silvio José de Souza Martins, hepatologista, CRM 52.00378251-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Henrique Sergio Moraes Coelho, hepatologista, CRM 5200181473-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Camilla Cesar, cirurgiã, CRM 52.1064886-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Camila Liberato Girão, cirurgiã, CRM 52.00977730-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Camila Vitória Garcia Kyt, cirurgiã, CRM 52.01122878-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Felipe Pedreira Tavares de Mello, cirurgião, CRM 52.00849162-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Leandro Moreira Savattone Pimentel, cirurgião, CRM 52.00892831-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Maria Eduarda Baptista Monachesi, cirurgiã, CRM 52.01135333-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Ronaldo de Oliveira Andrade, cirurgião, CRM 52.00908525-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Claudia Cristina Tavares de Souza, hepatologista e gastroenterologista, CRM 52.00630942-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Samanta Teixeira Basto, hepatologista, CRM 5200644153-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Giltamar da Costa Marques, anestesista, CRM 52.00559830-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Bruno Vilanova, Anestesista, CRM 52.00821187-RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 72 20 RJ 04
+
+I - responsável técnico: Eduardo de Souza Martins Fernandes, cirurgião geral, CRM 52.00731242-RJ;
+
+II - membro: Silvio José de Souza Martins, hepatologista, CRM 52.00378251-RJ;
+
+III - membro: Henrique Sergio Moraes Coelho, hepatologista, CRM 5200181473-RJ;
+
+IV - membro: Camilla Cesar, cirurgiã, CRM 52.1064886-RJ;
+
+V - membro: Camila Liberato Girão, cirurgiã, CRM 52.00977730-RJ;
+
+VI - membro: Camila Vitória Garcia Kyt, cirurgiã, CRM 52.01122878-RJ;
+
+VII - membro: Felipe Pedreira Tavares de Mello, cirurgião, CRM 52.00849162-RJ;
+
+VIII - membro: Leandro Moreira Savattone Pimentel, cirurgião, CRM 52.00892831-RJ;
+
+IX - membro: Maria Eduarda Baptista Monachesi, cirurgiã, CRM 52.01135333-RJ;
+
+X - membro: Ronaldo de Oliveira Andrade, cirurgião, CRM 52.00908525-RJ;
+
+XI - membro: Claudia Cristina Tavares de Souza, hepatologista e gastroenterologista, CRM 52.00630942-RJ;
+
+XII - membro: Samanta Teixeira Basto, hepatologista, CRM 5200644153-RJ;
+
+XIII - membro: Giltamar da Costa Marques, anestesista, CRM 52.00559830-RJ;
+
+XIV - membro: Bruno Vilanova, Anestesista, CRM 52.00821187-RJ.
 
 **Art. 3º** As renovações de autorização concedidas por meio desta Portaria - ao estabelecimento de saúde e à equipe especializada - terão validade de 2 (dois) anos, em conformidade com o estabelecido no § 5º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR R$ CUSTEIO DIÁRIA COVID-19 (MÊS)</p></td><td><p>PARCELA ÚNICA R$</p></td></tr><tr><td><p>MG</p></td><td><p>310620</p></td><td><p>BELO HORIZONTE</p></td><td><p>HOSPITAL EDUARDO DE MENEZES</p></td><td><p>2181770</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>20</p></td><td><p>20</p></td><td><p>973.333,33</p></td><td><p>2.920.000,00</p></td></tr></table>
+|  | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR R$ CUSTEIO DIÁRIA COVID-19 (MÊS) | PARCELA ÚNICA R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 310620 | BELO HORIZONTE | HOSPITAL EDUARDO DE MENEZES | 2181770 | MUNICIPAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 20 | 20 | 973.333,33 | 2.920.000,00 |

@@ -31,7 +31,8 @@ CONVÊNIO
 
 I - o código 65 à Tabela de Modelos de Documentos Fiscais do subitem 3.3.1:
 
-<table><tbody><tr><td> <p>65</p> </td> <td> <p> Nota Fiscal de Consumidor Eletrônica, modelo 65 </p><p></p>  </td> </tr></tbody></table>
+| 65 | Nota Fiscal de Consumidor Eletrônica, modelo 65 |
+| --- | --- |
 
 II - o subitem 16.2.1.4A:
 

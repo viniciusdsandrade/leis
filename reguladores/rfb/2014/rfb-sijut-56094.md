@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56094/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56094/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56094"
-sha256_texto: "b4c1a8c7bf1000d8964e91bf97f2f7860f50319f33b287a8d61ff6c97bbe787f"
+sha256_texto: "61cf73271564a02e8ae64a94e0b8134b613c1f4bbbeea71b569f959fa55c52ee"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 273, de 3 de setembro de 2014
@@ -41,4 +41,8 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>  	<col>  	<tr>  		<td>  			<p>RELAÇÃO  			DOS CNPJ das PESSOAS JURÍDICAS EXCLUÍDAS (DRF   			07108) LOTE 62</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>97.345.730/0001-66</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>020.795.257-43</p>  		</td>  	</tr>  </table>
+RELAÇÃO DOS CNPJ das PESSOAS JURÍDICAS EXCLUÍDAS (DRF 07108) LOTE 62
+
+97.345.730/0001-66
+
+020.795.257-43

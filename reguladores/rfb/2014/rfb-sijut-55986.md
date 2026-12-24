@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55986/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55986/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55986"
-sha256_texto: "6d7cf599c611a9f9fea618949f48b2de8104a3b82f8a59a2fcfe4f03c0c2b336"
+sha256_texto: "8e88738552260ef98133b66d1445f9b60fa697d8908b3e623851b2f2cb121af1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 70, de 9 de setembro de 2014
@@ -25,7 +25,16 @@ A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DELEGACIA DA REC
 
 **Art. 1º** NULAS as inscrições CPF abaixo relacionadas, em decorrência de utilização de Cédula de Identidades falsas para emissão de CPF:
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>Nome</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>JULIANA  				DA SILVA LOPES</p>  			</td>  			<td>  				<p>039.590.141-39</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ANA  				MARIA MARTINS BORGES</p>  			</td>  			<td>  				<p>040.688.781-02</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ANA  				MARIA MARTINS BORGES</p>  			</td>  			<td>  				<p>056.839.421-60</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ANA  				MARIA MARTINS BORGES</p>  			</td>  			<td>  				<p>045.763.251-83</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PATRICIA  				DE SILVA CINTRA</p>  			</td>  			<td>  				<p>058.361.201-61</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PATRICIA  				DE SILVA CINTRA</p>  			</td>  			<td>  				<p>056.671.031-50</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PATRICIA  				DE SILVA CINTRA</p>  			</td>  			<td>  				<p>046.392.811-37</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PATRICIA  				DE SILVA CINTRA JUNQUEIRA</p>  			</td>  			<td>  				<p>041.335.931-03</p>  			</td>  		</tr>  	</table>
+| Nome | CPF |
+| --- | --- |
+| JULIANA DA SILVA LOPES | 039.590.141-39 |
+| ANA MARIA MARTINS BORGES | 040.688.781-02 |
+| ANA MARIA MARTINS BORGES | 056.839.421-60 |
+| ANA MARIA MARTINS BORGES | 045.763.251-83 |
+| PATRICIA DE SILVA CINTRA | 058.361.201-61 |
+| PATRICIA DE SILVA CINTRA | 056.671.031-50 |
+| PATRICIA DE SILVA CINTRA | 046.392.811-37 |
+| PATRICIA DE SILVA CINTRA JUNQUEIRA | 041.335.931-03 |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação, produzindo seus efeitos desde a data da criação indevida destas inscrições.
 

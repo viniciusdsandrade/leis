@@ -47,4 +47,50 @@ GEANLUCA LORENZON
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REQUISITOS PARA AFERIÇÃO DE SELO DE UMA NORMA</p><p>Aspectos avaliados / itens (questões)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Previsibilidade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. A regulação foi prevista em agenda regulatória ou agenda setorial (planejamento estratégico) disponível no portal gov.br/reg?</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. A regulação foi elaborada observando a janela regulatória, na forma do artigo 4° do Decreto nº 10.139, de 28 de novembro de 2019?</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Qualidade regulatória:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. A regulação é fundada em realização de AIR ou ARR?</p><p><em>*A AIR/ARR precisa estar disponível no portal do órgão regulador.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. A regulação foi precedida, independentemente do momento em seu processo administrativo de elaboração da norma, de estimativa de custos regulatório, ainda que de forma simplificada (Ex: Calreg)?</p><p><em>*O cálculo precisa estar disponível em algum documento público do site do órgão regulador.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. A regulação manteve em sua redação final aspecto anticoncorrencial apontado em parecer SEAE?</p><p><em>*Se a regulação não tiver recebido parecer SEAE, também pontua.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Participação Social (<strong><em>stakeholder engagement</em></strong>):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Houve participação social na fase preliminar da AIR para a definição do problema regulatório ou desenho das alternativas de intervenção regulatória?</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Houve participação social para avaliação do relatório da AIR finalizado?</p><p><em>*Entende-se como participação social um processo escrito como consulta pública ou tomada de subsídios com período mínimo de 30 dias e realizado em sítio eletrônico oficial e de livre acesso. Se não houver AIR, não receberá pontuação nas duas questões.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Convergência regulatória:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. A regulação editada seguiu o benchmark internacional?</p><p><em>*O apontamento do benchmark internacional precisa estar na AIR/ARR ou no documento técnico que embasou o normativo.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. A regulação consolidou e/ou revogou outros normativos existentes?</p><p><em>*Também pontuam regulações que regulam uma nova seara.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fardo regulatório:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. A regulação cria, introduz, expande ou onera um ato público de liberação?</p><p><em>*Pontua se a resposta for negativa. Também pontua se o ato substitui ou altera ato já vigente.</em></p></td>     </tr>    </tbody>   </table>
+REQUISITOS PARA AFERIÇÃO DE SELO DE UMA NORMA
+
+Aspectos avaliados / itens (questões)
+
+Previsibilidade:
+
+1. A regulação foi prevista em agenda regulatória ou agenda setorial (planejamento estratégico) disponível no portal gov.br/reg?
+
+2. A regulação foi elaborada observando a janela regulatória, na forma do artigo 4° do Decreto nº 10.139, de 28 de novembro de 2019?
+
+Qualidade regulatória:
+
+3. A regulação é fundada em realização de AIR ou ARR?
+
+*\*A AIR/ARR precisa estar disponível no portal do órgão regulador.*
+
+4. A regulação foi precedida, independentemente do momento em seu processo administrativo de elaboração da norma, de estimativa de custos regulatório, ainda que de forma simplificada (Ex: Calreg)?
+
+*\*O cálculo precisa estar disponível em algum documento público do site do órgão regulador.*
+
+5. A regulação manteve em sua redação final aspecto anticoncorrencial apontado em parecer SEAE?
+
+*\*Se a regulação não tiver recebido parecer SEAE, também pontua.*
+
+Participação Social (***stakeholder engagement***):
+
+6. Houve participação social na fase preliminar da AIR para a definição do problema regulatório ou desenho das alternativas de intervenção regulatória?
+
+7. Houve participação social para avaliação do relatório da AIR finalizado?
+
+*\*Entende-se como participação social um processo escrito como consulta pública ou tomada de subsídios com período mínimo de 30 dias e realizado em sítio eletrônico oficial e de livre acesso. Se não houver AIR, não receberá pontuação nas duas questões.*
+
+Convergência regulatória:
+
+8. A regulação editada seguiu o benchmark internacional?
+
+*\*O apontamento do benchmark internacional precisa estar na AIR/ARR ou no documento técnico que embasou o normativo.*
+
+9. A regulação consolidou e/ou revogou outros normativos existentes?
+
+*\*Também pontuam regulações que regulam uma nova seara.*
+
+Fardo regulatório:
+
+10. A regulação cria, introduz, expande ou onera um ato público de liberação?
+
+*\*Pontua se a resposta for negativa. Também pontua se o ato substitui ou altera ato já vigente.*

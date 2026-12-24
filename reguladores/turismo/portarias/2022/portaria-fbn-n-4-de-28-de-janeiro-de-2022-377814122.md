@@ -31,4 +31,11 @@ RAFAEL NOGUEIRA ALVES TAVARES DA SILVA
 
 13º Ciclo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Metas Globais</p></td>      <td rowspan="1" colspan="1"><p>Indicadores</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Medida</p></td>      <td rowspan="1" colspan="1"><p>Quantitativo de Referência</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Preservação, Identificação e Inventário de Acervos Culturais</p></td>      <td rowspan="1" colspan="1"><p>Preservação, Identificação e Inventário de Acervos Culturais</p></td>      <td rowspan="1" colspan="1"><p>Acervo Preservado</p></td>      <td rowspan="1" colspan="1"><p>1.700.000</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="4"><p> Fórmula de Cálculo: </p><p>Percentual de Acervos Preservados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fomento à Criação e Difusão Literária e Científica</p></td>      <td rowspan="1" colspan="1"><p>Fomento à Criação e Difusão Literária e Científica da Fundação Biblioteca Nacional</p></td>      <td rowspan="1" colspan="1"><p>Projeto Apoiado</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>90%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="4"><p> Fórmula de Cálculo: </p><p>Percentual de projetos apoiados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Metas Globais</td><td>Indicadores</td><td>Unidade de Medida</td><td>Quantitativo de Referência</td><td>Meta</td></tr>
+<tr><td>Preservação, Identificação e Inventário de Acervos Culturais</td><td>Preservação, Identificação e Inventário de Acervos Culturais</td><td>Acervo Preservado</td><td>1.700.000</td><td>80%</td></tr>
+<tr><td></td><td colspan="4">Fórmula de Cálculo:<br>Percentual de Acervos Preservados</td></tr>
+<tr><td>Fomento à Criação e Difusão Literária e Científica</td><td>Fomento à Criação e Difusão Literária e Científica da Fundação Biblioteca Nacional</td><td>Projeto Apoiado</td><td>30</td><td>90%</td></tr>
+<tr><td></td><td colspan="4">Fórmula de Cálculo:<br>Percentual de projetos apoiados</td></tr>
+</table>

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66930/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66930/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66930"
-sha256_texto: "3e7339499a3df06f90f1b22adacad517fdd75429bd90fe3534ae769f63fee624"
+sha256_texto: "82a7caca2f148cd1c42e51bd8a20ef1be66f3c9d93e11a1f1258624756314835"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MRA nº 13, de 10 de agosto de 2015
@@ -41,4 +41,8 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>46.842.894/0001-68</p>  		</td>  		<td>  			<p>DOCE  			VENENO - LEMON &amp; HONEY</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>46.842.894/0001-68</p>  		</td>  		<td>  			<p>SAKAI</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>46.842.894/0001-68</p>  		</td>  		<td>  			<p>CONTINI  			ICE</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.90.00  			Ex 02</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 46.842.894/0001-68 | DOCE VENENO - LEMON &amp; HONEY | De 671ml até 1000ml | 2208.90.00 | M |
+| 46.842.894/0001-68 | SAKAI | De 671ml até 1000ml | 2206.00.90 Ex 01 | L |
+| 46.842.894/0001-68 | CONTINI ICE | De 181ml até 375ml | 2208.90.00 Ex 02 | E |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45195/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45195/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45195"
-sha256_texto: "2dbf9a2a5cf630e111a2d27bc76b254cdda5d3e158c38fcd4e7e02ad611cc263"
+sha256_texto: "d2601bf4da28f8776865f34624790f41f5dad2996d4008e316771b81759dfa0b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 2, de 23 de agosto de 2013
@@ -37,4 +37,6 @@ ANEXO ÚNICO
 
 Enquadramento de produto para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>10.609.696/0001-01</p>    </td>    <td>    <p>COKTAIL    IZABEL</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 10.609.696/0001-01 | COKTAIL IZABEL | De 671ml até 1000ml | 2206.00.90 | D |

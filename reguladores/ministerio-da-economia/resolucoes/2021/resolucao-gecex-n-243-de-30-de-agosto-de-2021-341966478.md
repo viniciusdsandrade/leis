@@ -43,4 +43,6 @@ O cálculo da margem de dumping para a BD US teve como base os dados primários 
 
 Margem de Dumping da Becton, Dickinson and Company - BD US
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Normal</p><p>ex fabrica US$/t</p></td>      <td rowspan="1" colspan="1"><p>Preço de Exportação</p><p>ex fabrica US$/t</p></td>      <td rowspan="1" colspan="1"><p>Margem Absoluta de Dumping US$/t</p></td>      <td rowspan="1" colspan="1"><p>Margem Relativa de Dumping</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>[RESTRITO]</p></td>      <td rowspan="1" colspan="1"><p>8.914,5</p></td>      <td rowspan="1" colspan="1"><p>262,8%</p></td>     </tr>    </tbody>   </table>
+| Valor Normal<br>ex fabrica US$/t | Preço de Exportação<br>ex fabrica US$/t | Margem Absoluta de Dumping US$/t | Margem Relativa de Dumping |
+| --- | --- | --- | --- |
+| [RESTRITO] | [RESTRITO] | 8.914,5 | 262,8% |

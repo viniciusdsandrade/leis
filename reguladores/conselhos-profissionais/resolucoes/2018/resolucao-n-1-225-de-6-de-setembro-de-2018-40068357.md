@@ -25,19 +25,31 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atribuição que l
 
 I - 1ª Reformulação do CRMV-AM:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>961.007,48</p></td><td><p>Despesa Corrente</p></td><td><p>900.586,28</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>-</p></td><td><p>Despesa de Capital</p></td><td><p>60.421,20</p></td></tr><tr><td><p>TOTAL</p></td><td><p>961.007,48</p></td><td><p>TOTAL</p></td><td><p>961.007,48</p></td></tr></table>
+| Receita Corrente | 961.007,48 | Despesa Corrente | 900.586,28 |
+| --- | --- | --- | --- |
+| Receita de Capital | - | Despesa de Capital | 60.421,20 |
+| TOTAL | 961.007,48 | TOTAL | 961.007,48 |
 
 II - 1ª Reformulação do CRMV-CE:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>2.380.807,37</p></td><td><p>Despesa Corrente</p></td><td><p>2.296.807,37</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>118.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>202.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.498.807,37</p></td><td><p>TOTAL</p></td><td><p>2.498,807,37</p></td></tr></table>
+| Receita Corrente | 2.380.807,37 | Despesa Corrente | 2.296.807,37 |
+| --- | --- | --- | --- |
+| Receita de Capital | 118.000,00 | Despesa de Capital | 202.000,00 |
+| TOTAL | 2.498.807,37 | TOTAL | 2.498,807,37 |
 
 III - 1ª Reformulação do CRMV-PE:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>2.470.000,00</p></td><td><p>Despesa Corrente</p></td><td><p>2.666.900,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>682.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>485.100,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3.152.000,00</p></td><td><p>TOTAL</p></td><td><p>3.152.000,00</p></td></tr></table>
+| Receita Corrente | 2.470.000,00 | Despesa Corrente | 2.666.900,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 682.000,00 | Despesa de Capital | 485.100,00 |
+| TOTAL | 3.152.000,00 | TOTAL | 3.152.000,00 |
 
 IV - 1ª Reformulação do CRMV-MS:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>5.199.600,00</p></td><td><p>Despesa Corrente</p></td><td><p>4.772.800,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>4.652.400,00</p></td><td><p>Despesa de Capital</p></td><td><p>5.079.200,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>9.852.000,00</p></td><td><p>TOTAL</p></td><td><p>9.852.000,00</p></td></tr></table>
+| Receita Corrente | 5.199.600,00 | Despesa Corrente | 4.772.800,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 4.652.400,00 | Despesa de Capital | 5.079.200,00 |
+| TOTAL | 9.852.000,00 | TOTAL | 9.852.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU.
 

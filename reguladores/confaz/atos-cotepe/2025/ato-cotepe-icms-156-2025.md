@@ -29,7 +29,15 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Fazenda e Planejamento
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>SP</p> </td> <td> <p>04.028.583/0006-24</p> </td> <td> <p>633.764.886.112</p> </td> <td> <p>EQUINOR BRASIL ENERGIA LTDA</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>SP</p> </td> <td> <p>04.028.583/0008-96</p> </td> <td> <p>633.811.147.112</p> </td> <td> <p>EQUINOR BRASIL ENERGIA LTDA</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>SP</p> </td> <td> <p>04.028.583/0009-77</p> </td> <td> <p>633.908.169.114</p> </td> <td> <p>EQUINOR BRASIL ENERGIA LTDA</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>SP</p> </td> <td> <p>04.028.583/0010-00</p> </td> <td> <p>633.908.178.115</p> </td> <td> <p>EQUINOR BRASIL ENERGIA LTDA</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>SP</p> </td> <td> <p>04.028.583/0011-91</p> </td> <td> <p>633.908.187.116</p> </td> <td> <p>EQUINOR BRASIL ENERGIA LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>37</td><td>SP</td><td>04.028.583/0006-24</td><td>633.764.886.112</td><td>EQUINOR BRASIL ENERGIA LTDA</td></tr>
+<tr><td>38</td><td>SP</td><td>04.028.583/0008-96</td><td>633.811.147.112</td><td>EQUINOR BRASIL ENERGIA LTDA</td></tr>
+<tr><td>39</td><td>SP</td><td>04.028.583/0009-77</td><td>633.908.169.114</td><td>EQUINOR BRASIL ENERGIA LTDA</td></tr>
+<tr><td>40</td><td>SP</td><td>04.028.583/0010-00</td><td>633.908.178.115</td><td>EQUINOR BRASIL ENERGIA LTDA</td></tr>
+<tr><td>41</td><td>SP</td><td>04.028.583/0011-91</td><td>633.908.187.116</td><td>EQUINOR BRASIL ENERGIA LTDA</td></tr>
+</table>
 
 ”.
 
@@ -37,7 +45,13 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Fazenda e Planejamento
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: ESPÍRITO SANTO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>ES</p> </td> <td> <p>08.926.302/0011-79</p> </td> <td> <p>084.248.64-5</p> </td> <td> <p>PRIO FORTE S.A.</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>ES</p> </td> <td> <p>08.926.302/0012-50</p> </td> <td> <p>084.248.63-7</p> </td> <td> <p>PRIO FORTE S.A.</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>ES</p> </td> <td> <p>11.491.125/0001-88</p> </td> <td> <p>083.408.42-8</p> </td> <td> <p>IKM TESTING BRASIL LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: ESPÍRITO SANTO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>31</td><td>ES</td><td>08.926.302/0011-79</td><td>084.248.64-5</td><td>PRIO FORTE S.A.</td></tr>
+<tr><td>32</td><td>ES</td><td>08.926.302/0012-50</td><td>084.248.63-7</td><td>PRIO FORTE S.A.</td></tr>
+<tr><td>33</td><td>ES</td><td>11.491.125/0001-88</td><td>083.408.42-8</td><td>IKM TESTING BRASIL LTDA</td></tr>
+</table>
 
 ”.
 

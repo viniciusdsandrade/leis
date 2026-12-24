@@ -121,7 +121,12 @@ II - 5% (cinco por cento) do investimento estimado para implantação do empreen
 
 III - até 5% (cinco por cento) do investimento estimado para implantação de empreendimento, aplicada de forma progressiva, aumentando à medida que, de acordo com a fiscalização, ocorrerem atrasos injustificados superiores a 60 (sessenta) dias nos marcos do cronograma de implantação do empreendimento indicados no Quadro a seguir, e observado que:
 
-<table><tr></tr><tr><td><p>Marco do cronograma</p></td><td><p>Período de atraso</p></td><td><p>Multa editalícia/contratual</p></td></tr><tr><td></td><td></td><td><p>% do investimento</p></td><td><p>Valor (R$)</p></td></tr><tr><td><p>Início das Obras Civis das Estruturas*</p></td><td><p>&gt; 60 dias</p></td><td><p>1,25%</p></td><td><p>2.161.727,88</p></td></tr><tr><td><p>Início da Operação Comercial da Última Unidade Geradora</p></td><td></td><td><p>2,5% a 5,0%</p></td><td><p>4.323.455,75 a 8.646.911,50</p></td></tr><tr><td><p>Limite de Cumulação de Multas Editalícias/Contratuais</p></td><td><p>-</p></td><td><p>5,0%</p></td><td><p>8.646.911,50</p></td></tr></table>
+| Marco do cronograma | Período de atraso | Multa editalícia/contratual |  |
+| --- | --- | --- | --- |
+|  |  | % do investimento | Valor (R$) |
+| Início das Obras Civis das Estruturas\* | &gt; 60 dias | 1,25% | 2.161.727,88 |
+| Início da Operação Comercial da Última Unidade Geradora |  | 2,5% a 5,0% | 4.323.455,75 a 8.646.911,50 |
+| Limite de Cumulação de Multas Editalícias/Contratuais | - | 5,0% | 8.646.911,50 |
 
 \*Não se limita à infraestrutura de canteiro de obras e acessos.
 
@@ -181,4 +186,20 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Armando Martins de Oliveira</p></td><td><p>CPF: 039.149.411-20</p></td></tr><tr><td><p>Responsável técnico: Armando Martins de Oliveira</p></td><td><p>CPF: 039.149.411-20</p></td></tr><tr><td><p>Contador: Raquel Patrícia Gregório Dorileo</p></td><td><p>CPF: 567.796.231-72</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>69.122.850,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>26.330.540,00</p></td></tr><tr><td><p>Outros</p></td><td><p>77.484.840,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>172.938.230,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>62.728.980,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>23.894.970,00</p></td></tr><tr><td><p>Outros</p></td><td><p>70.317.490,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>156.941.440,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de maio de 2022 a 1º de dezembro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Armando Martins de Oliveira | CPF: 039.149.411-20 |
+| Responsável técnico: Armando Martins de Oliveira | CPF: 039.149.411-20 |
+| Contador: Raquel Patrícia Gregório Dorileo | CPF: 567.796.231-72 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 69.122.850,00 |
+| Serviços | 26.330.540,00 |
+| Outros | 77.484.840,00 |
+| Total (1) | 172.938.230,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 62.728.980,00 |
+| Serviços | 23.894.970,00 |
+| Outros | 70.317.490,00 |
+| Total (2) | 156.941.440,00 |
+| Período de execução do projeto: De 1º de maio de 2022 a 1º de dezembro de 2024. |  |

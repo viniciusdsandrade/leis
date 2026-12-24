@@ -25,7 +25,14 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art. 1º** Os prazos para transmissão eletrônica de informações relativas às operações interestaduais com Gás Liquefeito derivado de Gás Natural - GLGN referidas no Protocolo ICMS 04/14, de 21 de março de 2014, ficam alterados em relação ao mês de fevereiro de 2016, para as operações realizadas em janeiro de 2016, mantidos os prazos dos meses restantes, conforme quadro a seguir:
 
-<table><tbody><tr><td colspan="2"> <p>CALENDÁRIO 2016</p> </td> </tr><tr><td> <p>Contribuintes a que se refere o § 2º da cláusula oitava</p> </td> <td> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td></td> <td> <p>FEVEREIRO</p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível de contribuinte substituído</p> </td> <td> <p>2 e 3</p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente, com GLGN no período.</p> </td> <td> <p>4</p> </td> </tr><tr><td> <p>Refinarias</p> </td> <td> <p>Até dia 13</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">CALENDÁRIO 2016</td></tr>
+<tr><td>Contribuintes a que se refere o § 2º da cláusula oitava</td><td>MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>FEVEREIRO</td></tr>
+<tr><td>Distribuidores que adquiriram combustível de contribuinte substituído</td><td>2 e 3</td></tr>
+<tr><td>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente, com GLGN no período.</td><td>4</td></tr>
+<tr><td>Refinarias</td><td>Até dia 13</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de fevereiro de 2016.
 

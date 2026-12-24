@@ -43,4 +43,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>NUP - SEI</p></td><td><p>UPA 24h nova</p></td><td><p>Portaria de Incentivo Financeiro de Investimento</p><p></p></td><td><p>Proposta</p></td><td><p>Valor da Proposta</p></td><td><p>Valor do incentivo do Investimento repassado</p></td></tr><tr><td><p>GO</p></td><td><p>Goiás</p></td><td><p>520890</p></td><td><p>25000.580905/2009-28</p></td><td><p>Porte I</p></td><td><p>nº 1.992, de 31/8/2009</p></td><td><p>02295.772000/1090-01</p></td><td><p>R$ 1.400.000,00</p></td><td><p>R$ 1.400.000,00</p></td></tr></table>
+| UF | Município | IBGE | NUP - SEI | UPA 24h nova | Portaria de Incentivo Financeiro de Investimento | Proposta | Valor da Proposta | Valor do incentivo do Investimento repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Goiás | 520890 | 25000.580905/2009-28 | Porte I | nº 1.992, de 31/8/2009 | 02295.772000/1090-01 | R$ 1.400.000,00 | R$ 1.400.000,00 |

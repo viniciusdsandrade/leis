@@ -311,4 +311,29 @@ b) maior tempo de existência e funcionamento da entidade ou do movimento social
 
 ## ANEXO II — Calendário Eleitoral do Conselho Nacional de Saúde - Eleições para o mandato 2018-2021
 
-<table><tr></tr><tr><td><p>JULHO</p></td></tr><tr><td><p>Pleno do CNS - 13 de julho de 2018</p></td><td><p>Aprovação do Regimento Eleitoral para o triênio 2018/2021, do Calendário Eleitoral e da Comissão Eleitoral</p></td></tr><tr><td><p>Secretaria Executiva do CNS - 17 de julho de 2018</p></td><td><p>Encaminhamento da Resolução que aprova o Regimento Eleitoral para o Gabinete do Ministro/Consultoria Jurídica</p></td></tr><tr><td><p>Secretaria Executiva do CNS até 28 de julho de 2018</p></td><td><p>Publicação da Resolução que aprova o Regimento Eleitoral no Diário Ofinal da União (DOU)</p></td></tr><tr><td><p>AGOSTO</p></td></tr><tr><td><p>06 de agosto de 2018</p></td><td><p>Reunião da Comissão Eleitoral</p></td></tr><tr><td><p>Pleno do CNS - 08 de agosto de 2018</p></td><td><p>Aprovação do Edital de Convocação da Eleição na 308ª Reunião Ordinária do CNS</p></td></tr><tr><td><p>Secretaria Executiva do CNS - 10 de agosto de 2018</p></td><td><p>Publicação do Edital de Convocação da Eleição do CNS no site do CNS</p></td></tr><tr><td><p>13 de agosto a 11 de outubro de 2018</p></td><td><p>Período de inscrições das entidades para a Eleição do CNS</p></td></tr><tr><td><p>OUTUBRO</p></td></tr><tr><td><p>Secretaria Executiva do CNS - 18 de outubro de 2018</p></td><td><p>Publicação da lista das entidades inscritas no site do CNS</p></td></tr><tr><td><p>23 e 24 de outubro de 2018</p></td><td><p>Período do prazo de diligências</p></td></tr><tr><td><p>Secretaria Executiva do CNS - 30 de outubro de 2018</p></td><td><p>Publicação da lista das entidades habilitadas no site do CNS</p></td></tr><tr><td><p>NOVEMBRO</p></td></tr><tr><td><p>31 de outubro a 5 de novembro de 2018</p></td><td><p>Prazo para interposição de recursos</p></td></tr><tr><td><p>06, 07 e 08 de novembro de 2018</p></td><td><p>Prazo para julgamento dos recursos e publicação de resultados no site do CNS</p></td></tr><tr><td><p>Secretaria Executiva do CNS - 09 de novembro de 2018</p></td><td><p>Publicação da lista final de entidades habilitadas ao processo eleitoral do CNS no site do CNS</p></td></tr><tr><td><p>Dia 13 de novembro de 2018</p></td><td><p>Eleição do Conselho Nacional de Saúde</p></td></tr><tr><td><p>Secretaria Executiva do CNS - 14 de novembro de 2018</p></td><td><p>Publicação do resultado da Eleição no site do CNS</p></td></tr><tr><td><p>Até o dia 23 de novembro de 2018</p></td><td><p>Indicação dos representantes para compor o Conselho Nacional de Saúde</p></td></tr><tr><td><p>DEZEMBRO</p></td></tr><tr><td><p>Ministério da Saúde - até 05 de dezembro de 2018</p></td><td><p>Publicação da Portaria de designação dos membros do CNS no Diário Oficial da União (DOU)</p></td></tr><tr><td><p>12 de dezembro de 2018</p></td><td><p>Última reunião do Pleno do CNS, triênio 2015-2018</p></td></tr><tr><td><p>13 de dezembro de 2018</p></td><td><p>Posse dos(as) novos(as) conselheiros(as) em Reunião Extraordinária, eleição do(a) Presidente e da Mesa Diretora, triênio 2018/2021</p></td></tr><tr><td><p>14 de dezembro de 2018</p></td><td><p>Primeira Reunião Ordinária, triênio 2018-2021</p></td></tr></table>
+| JULHO |  |
+| --- | --- |
+| Pleno do CNS - 13 de julho de 2018 | Aprovação do Regimento Eleitoral para o triênio 2018/2021, do Calendário Eleitoral e da Comissão Eleitoral |
+| Secretaria Executiva do CNS - 17 de julho de 2018 | Encaminhamento da Resolução que aprova o Regimento Eleitoral para o Gabinete do Ministro/Consultoria Jurídica |
+| Secretaria Executiva do CNS até 28 de julho de 2018 | Publicação da Resolução que aprova o Regimento Eleitoral no Diário Ofinal da União (DOU) |
+| AGOSTO |  |
+| 06 de agosto de 2018 | Reunião da Comissão Eleitoral |
+| Pleno do CNS - 08 de agosto de 2018 | Aprovação do Edital de Convocação da Eleição na 308ª Reunião Ordinária do CNS |
+| Secretaria Executiva do CNS - 10 de agosto de 2018 | Publicação do Edital de Convocação da Eleição do CNS no site do CNS |
+| 13 de agosto a 11 de outubro de 2018 | Período de inscrições das entidades para a Eleição do CNS |
+| OUTUBRO |  |
+| Secretaria Executiva do CNS - 18 de outubro de 2018 | Publicação da lista das entidades inscritas no site do CNS |
+| 23 e 24 de outubro de 2018 | Período do prazo de diligências |
+| Secretaria Executiva do CNS - 30 de outubro de 2018 | Publicação da lista das entidades habilitadas no site do CNS |
+| NOVEMBRO |  |
+| 31 de outubro a 5 de novembro de 2018 | Prazo para interposição de recursos |
+| 06, 07 e 08 de novembro de 2018 | Prazo para julgamento dos recursos e publicação de resultados no site do CNS |
+| Secretaria Executiva do CNS - 09 de novembro de 2018 | Publicação da lista final de entidades habilitadas ao processo eleitoral do CNS no site do CNS |
+| Dia 13 de novembro de 2018 | Eleição do Conselho Nacional de Saúde |
+| Secretaria Executiva do CNS - 14 de novembro de 2018 | Publicação do resultado da Eleição no site do CNS |
+| Até o dia 23 de novembro de 2018 | Indicação dos representantes para compor o Conselho Nacional de Saúde |
+| DEZEMBRO |  |
+| Ministério da Saúde - até 05 de dezembro de 2018 | Publicação da Portaria de designação dos membros do CNS no Diário Oficial da União (DOU) |
+| 12 de dezembro de 2018 | Última reunião do Pleno do CNS, triênio 2015-2018 |
+| 13 de dezembro de 2018 | Posse dos(as) novos(as) conselheiros(as) em Reunião Extraordinária, eleição do(a) Presidente e da Mesa Diretora, triênio 2018/2021 |
+| 14 de dezembro de 2018 | Primeira Reunião Ordinária, triênio 2018-2021 |

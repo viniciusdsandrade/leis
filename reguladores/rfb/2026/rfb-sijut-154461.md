@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154461
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154461/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154461"
-sha256_texto: "eb7bba4fe6cb17bfa17831df09d2d20b572a9149b899d3162c488dba820b8d56"
+sha256_texto: "17021a7bd20281b85a120bc732b7bdaaade1b71d2e1285d7621786729a24ab6d"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo ALF/POA nº 34, de 4 de novembro de 2026
@@ -27,7 +27,9 @@ O DELEGADO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no uso da
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>GABRIEL    VILHALBA BENITES</p>    </td>    <td>    <p>13033.206294/2026-93</p>    </td>   </tr>  </table>
+| NOME | PROCESSO |
+| --- | --- |
+| GABRIEL VILHALBA BENITES | 13033.206294/2026-93 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro de Intervenientes do Portal Único do Comércio Exterior (Cadint/Pucomex), para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro/Despachante Aduaneiro.
 

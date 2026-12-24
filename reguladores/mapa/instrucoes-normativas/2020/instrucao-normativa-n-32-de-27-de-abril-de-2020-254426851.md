@@ -133,39 +133,44 @@ Certificado N° \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (repetir em todas as páginas) Nº 
 
 Data de emissão \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_\_
 
-<table><tr></tr><tr><td><p>País Exportador:</p></td><td><p></p></td></tr><tr><td><p>Autoridade Veterinária</p></td><td><p></p></td></tr><tr><td><p>Número de Autorização de Importação*</p></td><td><p></p></td></tr></table>
+País Exportador:
+
+Autoridade Veterinária
+
+Número de Autorização de Importação\*
 
 \*caso necessário
 
 I - Identificação dos animais
 
-<table><tr></tr><tr><td><p>Identificação</p></td><td><p>Espécie</p></td><td><p>Raça</p></td><td><p>Sexo</p></td><td><p>Idade</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Identificação | Espécie | Raça | Sexo | Idade |
+| --- | --- | --- | --- | --- |
 
-<table><tr></tr><tr><td><p>Quantidade total</p></td><td><p></p></td></tr></table>
+Quantidade total
 
 II. Origem dos animais
 
-<table><tr></tr><tr><td><p>Nome do Exportador:</p></td><td><p></p></td></tr></table>
+Nome do Exportador:
 
-<table><tr></tr><tr><td><p>Endereço:</p></td><td><p></p></td></tr></table>
+Endereço:
 
-<table><tr></tr><tr><td><p>Nome do Estabelecimento de Origem / Procedência:</p></td><td><p></p></td></tr></table>
+Nome do Estabelecimento de Origem / Procedência:
 
-<table><tr></tr><tr><td><p>Endereço:</p></td><td><p></p></td></tr></table>
+Endereço:
 
-<table><tr></tr><tr><td><p>Local de egresso:</p></td><td><p></p></td></tr></table>
+Local de egresso:
 
-<table><tr></tr><tr><td><p>País de trânsito (caso aplicável)</p></td><td><p></p></td></tr></table>
+País de trânsito (caso aplicável)
 
 III - Destino dos animais
 
-<table><tr></tr><tr><td><p>Nome do Importador:</p></td><td><p></p></td></tr></table>
+Nome do Importador:
 
-<table><tr></tr><tr><td><p>Nome e N° do estabelecimento de abate</p></td><td><p></p></td></tr></table>
+Nome e N° do estabelecimento de abate
 
-<table><tr></tr><tr><td><p>Endereço:</p></td><td><p></p></td></tr></table>
+Endereço:
 
-<table><tr></tr><tr><td><p>Meio de transporte:</p></td><td><p></p></td></tr></table>
+Meio de transporte:
 
 IV - Informação Sanitária
 
@@ -191,7 +196,8 @@ O Veterinário Oficial que abaixo assina certifica que:
 
 5.3 Os animais a serem exportados resultaram negativos à prova diagnóstica, conforme acordado entre as Autoridades Veterinárias.
 
-<table><tr></tr><tr><td><p>Prova</p></td><td><p>Data</p></td></tr><tr><td><p></p></td><td><p></p></td></tr></table>
+| Prova | Data |
+| --- | --- |
 
 Nota 1. No caso de que os animais a serem exportado estejam destinados a um Estado Parte ou zona de um Estado Parte ou compartimento de um Estado Parte livre de Febre Aftosa sem vacinação, deverão proceder de países ou zonas ou compartimento reconhecidos como livres de Febre Aftosa sem vacinação reconhecidos pelo Estado Parte importador.
 
@@ -237,13 +243,14 @@ V - Intervenção no ponto de saída
 
 13\. O Veterinário Oficial que abaixo assina certifica que os animais a serem exportados foram examinados no ponto de saída do país exportador e não apresentaram sinais clínicos de doenças transmissíveis, e estavam aptos para o transporte.
 
-<table><tr></tr><tr><td><p>Local de Saída:</p></td><td><p>Data:</p></td></tr></table>
+| Local de Saída: | Data: |
+| --- | --- |
 
-<table><tr></tr><tr><td><p>Meio de transporte:</p></td><td><p></p></td></tr></table>
+Meio de transporte:
 
-<table><tr></tr><tr><td><p>Identificação do meio de transporte:</p></td><td><p></p></td></tr></table>
+Identificação do meio de transporte:
 
-<table><tr></tr><tr><td><p>Número do lacre:</p></td><td><p></p></td></tr></table>
+Número do lacre:
 
 Este certificado tem validade de dez (10) dias.
 

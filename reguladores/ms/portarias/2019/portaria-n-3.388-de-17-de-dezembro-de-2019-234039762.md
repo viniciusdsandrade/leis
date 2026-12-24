@@ -41,4 +41,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>GESTÃO</p></td><td><p>QUANTITATIVO DE OPO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>DISTRITO FEDERAL</p></td><td><p>530000</p></td><td><p>ESTADUAL</p></td><td><p>1</p></td><td><p>R$ 240.000,00</p></td></tr></table>
+| UF | IBGE | GESTÃO | QUANTITATIVO DE OPO | VALOR ANUAL |
+| --- | --- | --- | --- | --- |
+| DISTRITO FEDERAL | 530000 | ESTADUAL | 1 | R$ 240.000,00 |

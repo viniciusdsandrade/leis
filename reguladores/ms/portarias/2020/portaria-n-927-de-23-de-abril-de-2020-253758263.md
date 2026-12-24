@@ -51,4 +51,6 @@ NELSON TEICH
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>PARCELA ÚNICA</p></td></tr><tr><td><p>MS</p></td><td><p>500620</p></td><td><p>NOVA ANDRADINA</p></td><td><p>FUNDAÇÃO SERV DE SAÚDE DE NOVA ANDRADINA</p></td><td><p>2371243</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>18</p></td><td><p>18</p></td><td><p>R$ 2.592.000,00</p><p></p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | PARCELA ÚNICA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MS | 500620 | NOVA ANDRADINA | FUNDAÇÃO SERV DE SAÚDE DE NOVA ANDRADINA | 2371243 | MUNICIPAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 18 | 18 | R$ 2.592.000,00 |

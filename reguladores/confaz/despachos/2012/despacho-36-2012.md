@@ -27,10 +27,16 @@ baixado_em: 2026-11-28
 
 **1.EscolaPolitécnica de Minas Gerais – POLIMIG**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           D' Link - Comercio  &amp; Prestação de Serviços de Informática Ltda - Me      </p><p></p>            </td>   <td>    <p>           07.980.122/0001-30      </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número POL0412012, nome: SiPostos, versão: 1.0.0.3,  código MD-5: d34b314f88f190ed3aadcb36f1be14ac *PISTA      </p><p></p>            </td>  </tr><tr><td>    <p>           Over Flow Serviço e  Comércio de Produtos de Informática Ltda      </p><p></p>            </td>   <td>    <p>           08.320.348/0001-12      </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número POL0832012, nome: Total PDV Client, versão:  5.1.2, código MD-5: AE879ED9D9CD5156B1ED289BE02A4A52 *TOTALPDVTEF_CONECT      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| D' Link - Comercio &amp; Prestação de Serviços de Informática Ltda - Me | 07.980.122/0001-30 | Laudo de Análise Funcional de PAF-ECF número POL0412012, nome: SiPostos, versão: 1.0.0.3, código MD-5: d34b314f88f190ed3aadcb36f1be14ac \*PISTA |
+| Over Flow Serviço e Comércio de Produtos de Informática Ltda | 08.320.348/0001-12 | Laudo de Análise Funcional de PAF-ECF número POL0832012, nome: Total PDV Client, versão: 5.1.2, código MD-5: AE879ED9D9CD5156B1ED289BE02A4A52 \*TOTALPDVTEF\_CONECT |
 
 **2. PontíficiaUniversidade Católica do Rio Grande do Sul - PUCRS**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Dimed S/A Distribuidora de  Medicamentos      </strong></p><p></p>            </td>   <td>    <p>     <strong>      92.665.611/0149-84      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de Análise Funcional  de PAF-ECF número: PRS0042012, nome: PHARMAX, versão: 4.1.12.1, código MD-5:  94bec242e186083d65d4ffaf0b63bbc4      </strong></p><p></p>             <p>                 </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Tumelero Materiais de Construção S.A.      </strong></p><p></p>            </td>   <td>    <p>     <strong>      10.280.765/0001-86      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de Análise Funcional  de PAF-ECF número: PRS0012012, nome: SISTUCOM (Sistema Tumelero Comercial),  versão: V02.00.000-A, código MD-5: 299a85cef5ba38744c7dda69564656eb      </strong></p><p></p>             <p>                 </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Dimed S/A Distribuidora de Medicamentos** | **92.665.611/0149-84** | **Laudo de Análise Funcional de PAF-ECF número: PRS0042012, nome: PHARMAX, versão: 4.1.12.1, código MD-5: 94bec242e186083d65d4ffaf0b63bbc4** |
+| **Tumelero Materiais de Construção S.A.** | **10.280.765/0001-86** | **Laudo de Análise Funcional de PAF-ECF número: PRS0012012, nome: SISTUCOM (Sistema Tumelero Comercial), versão: V02.00.000-A, código MD-5: 299a85cef5ba38744c7dda69564656eb** |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

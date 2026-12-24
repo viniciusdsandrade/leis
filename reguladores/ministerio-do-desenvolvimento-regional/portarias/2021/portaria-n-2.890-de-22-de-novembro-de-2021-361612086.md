@@ -37,4 +37,6 @@ SANDRA MARIA SANTOS HOLANDA
 
 SELEÇÃO DE PROPOSTAS REFROTA17 - PRÓ-TRANSPORTE - SETOR PRIVADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>OBJETO</p></td>      <td rowspan="1" colspan="1"><p>AGENTE FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DE FINANCIAMENTO R$</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS BENEFICIADOS</p></td>      <td rowspan="1" colspan="1"><p>Processo SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ótima Transportes de Salvador S/A</p></td>      <td rowspan="1" colspan="1"><p>Aquisição de Ônibus</p></td>      <td rowspan="1" colspan="1"><p>Banco Mercedez-Benz do Brasil S.A.</p></td>      <td rowspan="1" colspan="1"><p>39.854.400,00</p></td>      <td rowspan="1" colspan="1"><p>Salvador/BA</p></td>      <td rowspan="1" colspan="1"><p>59000.022193/2021-35</p></td>     </tr>    </tbody>   </table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIOS BENEFICIADOS | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Ótima Transportes de Salvador S/A | Aquisição de Ônibus | Banco Mercedez-Benz do Brasil S.A. | 39.854.400,00 | Salvador/BA | 59000.022193/2021-35 |

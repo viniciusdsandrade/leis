@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48827/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48827/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48827"
-sha256_texto: "ac8fe79f496455605352ff95994d912aaa4cbeac35f23570e0ef74e41013f9c2"
+sha256_texto: "9cdfca9abd5f0ae98423aa41154770ecdf2b8077a3b0adae8138d13661925dfc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 81, de 17 de dezembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO - ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribu
 
 \- Nulidade da empresa abaixo relacionada, em razão de vício no ato cadastral.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>03.865.749/0001-90</p>    </td>    <td>    <p>PROMISSORA COMERCIO E    REPRESENTACOES LTDA</p>    </td>    <td>    <p>10580.007.246/2007-67</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 03.865.749/0001-90 | PROMISSORA COMERCIO E REPRESENTACOES LTDA | 10580.007.246/2007-67 |
 
 CRISTIANO RIBEIRO SAMPAIO
 

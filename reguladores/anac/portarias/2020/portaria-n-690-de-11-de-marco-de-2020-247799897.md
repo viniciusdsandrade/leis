@@ -29,4 +29,15 @@ ROBERTO DA ROSA COSTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Calendário de Atividades</p><p>Aeroportos Coordenados e de Interesse</p><p>Resolução no338/2014</p></td><td><p>Verão 2021 (S21)</p></td></tr><tr><td><p>Divulgação da Declaração de Capacidade</p></td><td><p>07/09/2020</p></td></tr><tr><td><p>Divulgação da Lista de Histórico (SHL)</p></td><td><p>14/09/2020</p></td></tr><tr><td><p>Limite para Validação dos Históricos de Slot (AHD)</p></td><td><p>01/10/2020</p></td></tr><tr><td><p>Limite para a Submissão Inicial (ISD)</p></td><td><p>08/10/2020</p></td></tr><tr><td><p>Divulgação da Alocação Inicial (SAL)</p></td><td><p>05/11/2020</p></td></tr><tr><td><p>Conferência Internacional de Slot (SC)</p></td><td><p>17/11/2020 a 20/11/2020</p></td></tr><tr><td><p>Limite para Devolução de Slot (SRD)</p></td><td><p>15/01/2021</p></td></tr><tr><td><p>Conferência Nacional de Slot (SCB)</p></td><td><p>20/01/2021 a 22/01/2021</p></td></tr><tr><td><p>Divulgação da Base de Referência (BDR)</p></td><td><p>31/01/2021</p></td></tr><tr><td><p>Vigência da Temporada</p></td><td><p>28/03/2021 a 30/10/2021</p></td></tr></table>
+| Calendário de Atividades<br>Aeroportos Coordenados e de Interesse<br>Resolução no338/2014 | Verão 2021 (S21) |
+| --- | --- |
+| Divulgação da Declaração de Capacidade | 07/09/2020 |
+| Divulgação da Lista de Histórico (SHL) | 14/09/2020 |
+| Limite para Validação dos Históricos de Slot (AHD) | 01/10/2020 |
+| Limite para a Submissão Inicial (ISD) | 08/10/2020 |
+| Divulgação da Alocação Inicial (SAL) | 05/11/2020 |
+| Conferência Internacional de Slot (SC) | 17/11/2020 a 20/11/2020 |
+| Limite para Devolução de Slot (SRD) | 15/01/2021 |
+| Conferência Nacional de Slot (SCB) | 20/01/2021 a 22/01/2021 |
+| Divulgação da Base de Referência (BDR) | 31/01/2021 |
+| Vigência da Temporada | 28/03/2021 a 30/10/2021 |

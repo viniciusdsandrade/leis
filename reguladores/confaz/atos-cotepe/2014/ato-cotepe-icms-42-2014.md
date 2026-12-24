@@ -25,7 +25,9 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art 1º** Fica acrescida ao Anexo Único do Ato COTEPE/ICMS 50/13, de 21 de novembro 2013, as seguintes pessoas beneficiadas:
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>WAIVER LOGÍSTICA BRASIL LTDA</p> </td> <td> <p>08.726.359/0001-52</p> </td> </tr></tbody></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 51 | WAIVER LOGÍSTICA BRASIL LTDA | 08.726.359/0001-52 |
 
 **Art 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

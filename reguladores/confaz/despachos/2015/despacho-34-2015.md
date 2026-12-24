@@ -27,14 +27,21 @@ P**ublica os Laudos de Análise Funcional - PAF - ECF.**
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>D. J. AUTOMAÇÃO COMERCIAL LTDA - ME</p> </td> <td> <p>05.481.336/0001-37</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0282015, nome: DJPDV, versão: 1.4.0, código MD-5:</p> <p>81CD3B023232179E5993E97ADF531CBA *DJPDV</p> </td> </tr><tr><td> <p>DANIEL BREDA SANTOS - ME</p> </td> <td> <p>14.398.133/0001-72</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0392015, nome: Advanced, versão: 2.0, código MD-5:</p> <p>A5A52ED7A205E6FC4BC3551CE389915F *PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| D. J. AUTOMAÇÃO COMERCIAL LTDA - ME | 05.481.336/0001-37 | Laudo de Análise Funcional de PAF-ECF número: POL0282015, nome: DJPDV, versão: 1.4.0, código MD-5:<br>81CD3B023232179E5993E97ADF531CBA \*DJPDV |
+| DANIEL BREDA SANTOS - ME | 14.398.133/0001-72 | Laudo de Análise Funcional de PAF-ECF número: POL0392015, nome: Advanced, versão: 2.0, código MD-5:<br>A5A52ED7A205E6FC4BC3551CE389915F \*PDV |
 
 2\. Centro Universitário Filadélfia - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ECONTABIL INFORMÁTICA</p> <p>LTDA</p> </td> <td> <p>05.350.853/0001-77</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número IFL0022015, nome: Econtabil PAF, versão: 6.2, código MD-5:</p> <p>9661EC424DABF2167605342F11D268CD</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ECONTABIL INFORMÁTICA<br>LTDA | 05.350.853/0001-77 | Laudo de Análise Funcional de PAF-ECF número IFL0022015, nome: Econtabil PAF, versão: 6.2, código MD-5:<br>9661EC424DABF2167605342F11D268CD |
 
 3\. Pontificia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>COMERCIAL ZARAGOZA IMP. EXP. LTDA.</p> </td> <td> <p>05.868.574/0001-08</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0042014, nome: Edaa, versão: 1.1.3, código MD-5:</p> <p>DABB7F7E30C741CED33BE2F9F00C9A2B</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| COMERCIAL ZARAGOZA IMP. EXP. LTDA. | 05.868.574/0001-08 | Laudo de Análise Funcional de PAF-ECF número: PSP0042014, nome: Edaa, versão: 1.1.3, código MD-5:<br>DABB7F7E30C741CED33BE2F9F00C9A2B |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

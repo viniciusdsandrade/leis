@@ -119,15 +119,28 @@ ANDRÉ LUIZ CARVALHO RIBEIRO
 
 ## ANEXO I — Tabela 1 - Parentes em linha reta
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRAU</p></td>      <td rowspan="1" colspan="1"><p>CONSANGUINIDADE</p></td>      <td rowspan="1" colspan="1"><p>AFINIDADE (vínculos atuais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Pai/mãe, filho/filha do agente público</p></td>      <td rowspan="1" colspan="1"><p>Sogro/sogra, genro/nora; madrasta/padrasto, enteado/enteada do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Avó/avô, neto/neta do agente público</p></td>      <td rowspan="1" colspan="1"><p>Avô/avó, neto/neta do cônjuge ou companheiro do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Bisavô/bisavó, bisneto/bisneta do agente público</p></td>      <td rowspan="1" colspan="1"><p>Bisavô/bisavó, bisneto/bisneta do cônjuge ou companheiro do agente público</p></td>     </tr>    </tbody>   </table>
+| GRAU | CONSANGUINIDADE | AFINIDADE (vínculos atuais) |
+| --- | --- | --- |
+| 1º | Pai/mãe, filho/filha do agente público | Sogro/sogra, genro/nora; madrasta/padrasto, enteado/enteada do agente público |
+| 2º | Avó/avô, neto/neta do agente público | Avô/avó, neto/neta do cônjuge ou companheiro do agente público |
+| 3º | Bisavô/bisavó, bisneto/bisneta do agente público | Bisavô/bisavó, bisneto/bisneta do cônjuge ou companheiro do agente público |
 
 Tabela 2 - Parentes em linha colateral
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRAU</p></td>      <td rowspan="1" colspan="1"><p>CONSANGUINIDADE</p></td>      <td rowspan="1" colspan="1"><p>AFINIDADE (vínculos atuais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Irmão/irmã do agente público</p></td>      <td rowspan="1" colspan="1"><p>Cunhado/cunhada do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Tio/tia, sobrinho/sobrinha do agente público</p></td>      <td rowspan="1" colspan="1"><p>Tio/tia, sobrinho/sobrinha do cônjuge ou companheiro do agente público</p></td>     </tr>    </tbody>   </table>
+| GRAU | CONSANGUINIDADE | AFINIDADE (vínculos atuais) |
+| --- | --- | --- |
+| 1º | - | - |
+| 2º | Irmão/irmã do agente público | Cunhado/cunhada do agente público |
+| 3º | Tio/tia, sobrinho/sobrinha do agente público | Tio/tia, sobrinho/sobrinha do cônjuge ou companheiro do agente público |
 
 ## ANEXO II — DECLARAÇÃO SOBRE EXISTÊNCIA DE VÍNCULOS FAMILIARES ENTRE SERVIDORES PÚBLICOS FEDERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS PESSOAIS DO SERVIDOR/EMPREGADO PÚBLICO/TEMPORÁRIO/ESTAGIÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO:</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DADOS PESSOAIS DO SERVIDOR/EMPREGADO PÚBLICO/TEMPORÁRIO/ESTAGIÁRIO</td></tr>
+<tr><td>NOME:</td><td>CPF:</td></tr>
+<tr><td>CARGO:</td><td>CÓDIGO:</td></tr>
+</table>
 
 1) Mantém vínculo matrimonial, de companheirismo ou de parentesco consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau (tabelas 1 e 2), com ocupantes de cargos em comissão ou funções de confiança no âmbito do Poder Executivo Federal?
 
@@ -135,11 +148,10 @@ Tabela 2 - Parentes em linha colateral
 
 Em caso afirmativo, relacione a seguir os ocupantes de cargos com os quais tenha algum vínculo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Descrição do cargo/função</p></td>      <td rowspan="1" colspan="1"><p>Órgão/Entidade</p></td>      <td rowspan="1" colspan="1"><p>Vínculo com a</p><p>Administração</p><p>Pública (*)</p></td>      <td rowspan="1" colspan="1"><p>Grau de parentesco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nome | Descrição do cargo/função | Órgão/Entidade | Vínculo com a<br>Administração<br>Pública (\*) | Grau de parentesco |
+| --- | --- | --- | --- | --- |
 
 2) Caso possua parente que ocupe cargo efetivo, em comissão ou função de confiança no âmbito do Ministério do Esporte, favor incluir justificativa no campo abaixo, observando o disposto no art. 4º do Decreto nº 7.203, de 2010.
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
 
 3) O servidor público mantém vínculo matrimonial, de companheirismo ou de parentesco consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau (tabelas 1 e 2), com estagiário, terceirizado, contrato por tempo determinado e/ou consultor contratado, que presta serviços para o Ministério do Esporte?
 
@@ -147,7 +159,8 @@ Em caso afirmativo, relacione a seguir os ocupantes de cargos com os quais tenha
 
 Em caso afirmativo, relacione a seguir as pessoas com as quais tenha algum vínculo no Ministério do Esporte:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Lotação</p></td>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Grau de parentesco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nome | Lotação | Atividade | Grau de parentesco |
+| --- | --- | --- | --- |
 
 Declaro serem verdadeiras as informações aqui prestadas; e ter ciência de que a omissão ou falsidade das informações prestadas será passível de apuração quanto à responsabilidade nas esferas administrativa e penal.
 

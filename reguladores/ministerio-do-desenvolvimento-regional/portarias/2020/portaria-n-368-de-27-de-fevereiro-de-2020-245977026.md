@@ -21,7 +21,17 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>MG</p></td><td><p>São Tiago</p></td><td><p>Tempestade Local Convectiva/ChuvasIntensas - 1.3.2.1.4</p></td><td><p>2.939</p></td><td><p>03/02/2020</p></td><td><p>59051.007962/2020-99</p></td></tr><tr><td><p>RJ</p></td><td><p>Barra Mansa</p></td><td><p>Tempestade Local Convectiva/ChuvasIntensas - 1.3.2.1.4</p></td><td><p>9723</p></td><td><p>13/01/2020</p></td><td><p>59051.007885/2020-77</p></td></tr><tr><td><p>RS</p></td><td><p>Barra do Rio Azul</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1.170</p></td><td><p>17/01/2020</p></td><td><p>59051.007991/2020-51</p></td></tr><tr><td><p>RS</p></td><td><p>Candelária</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1397</p></td><td><p>10/01/2020</p></td><td><p>59051.007998/2020-72</p></td></tr><tr><td><p>RS</p></td><td><p>Ibarama</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1.998</p></td><td><p>13/01/2020</p></td><td><p>59051.007964/2020-88</p></td></tr><tr><td><p>RS</p></td><td><p>Novo Cabrais</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3674</p></td><td><p>15/01/2020</p></td><td><p>59051.007999/2020-17</p></td></tr><tr><td><p>RS</p></td><td><p>Sobradinho</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>6.678</p></td><td><p>09/01/2020</p></td><td><p>59051.007942/2020-18</p></td></tr><tr><td><p>RS</p></td><td><p>Tunas</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1700</p></td><td><p>24/01/2020</p></td><td><p>59051.007975/2020-68</p></td></tr><tr><td><p>RS</p></td><td><p>Vanini</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>10</p></td><td><p>17/01/2020</p></td><td><p>59051.007959/2020-75</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MG | São Tiago | Tempestade Local Convectiva/ChuvasIntensas - 1.3.2.1.4 | 2.939 | 03/02/2020 | 59051.007962/2020-99 |
+| RJ | Barra Mansa | Tempestade Local Convectiva/ChuvasIntensas - 1.3.2.1.4 | 9723 | 13/01/2020 | 59051.007885/2020-77 |
+| RS | Barra do Rio Azul | Estiagem - 1.4.1.1.0 | 1.170 | 17/01/2020 | 59051.007991/2020-51 |
+| RS | Candelária | Estiagem - 1.4.1.1.0 | 1397 | 10/01/2020 | 59051.007998/2020-72 |
+| RS | Ibarama | Estiagem - 1.4.1.1.0 | 1.998 | 13/01/2020 | 59051.007964/2020-88 |
+| RS | Novo Cabrais | Estiagem - 1.4.1.1.0 | 3674 | 15/01/2020 | 59051.007999/2020-17 |
+| RS | Sobradinho | Estiagem - 1.4.1.1.0 | 6.678 | 09/01/2020 | 59051.007942/2020-18 |
+| RS | Tunas | Estiagem - 1.4.1.1.0 | 1700 | 24/01/2020 | 59051.007975/2020-68 |
+| RS | Vanini | Estiagem - 1.4.1.1.0 | 10 | 17/01/2020 | 59051.007959/2020-75 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

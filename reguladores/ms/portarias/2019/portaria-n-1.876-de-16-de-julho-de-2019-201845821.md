@@ -31,7 +31,9 @@ Considerando a manifestação da Secretaria de Saúde do Estado do Paraná, por 
 
 **Parágrafo único.** O recurso refere-se ao incentivo previsto na Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, seção XI, anexo LXIX, para implantação de Organização de Procura de Órgãos e Tecidos - OPO, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>QUANTITATIVO DE OPO</p></td></tr><tr><td><p>410000</p></td><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>ESTADUAL</p></td><td><p>2</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | GESTÃO | QUANTITATIVO DE OPO |
+| --- | --- | --- | --- | --- |
+| 410000 | PR | CURITIBA | ESTADUAL | 2 |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência, regular e automática, do montante estabelecido no art. 1º, ao Fundo Estadual de Saúde do Paraná, IBGE 410000, em parcelas mensais, mediante processo autorizativo encaminhado pela Secretaria de Atenção Especializada à Saúde.
 

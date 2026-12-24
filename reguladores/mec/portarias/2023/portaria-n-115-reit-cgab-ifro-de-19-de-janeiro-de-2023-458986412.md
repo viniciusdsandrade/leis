@@ -21,7 +21,10 @@ O REITOR PRO TEMPORE SUBSTITUTO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E T
 
 **Art. 1º** Fica homologada a atualização da estrutura organizacional da Reitoria, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Setor - Estrutura Organizacional</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Código/Função</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IFRO</p></td>      <td rowspan="1" colspan="1"><p>Assessoria Especial (ASSESP-REIT)</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>CD-3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Corregedoria (CORREG-REIT)</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>CD-4</p></td>     </tr>    </tbody>   </table>
+| Instituição | Setor - Estrutura Organizacional | Quantidade | Código/Função |
+| --- | --- | --- | --- |
+| IFRO | Assessoria Especial (ASSESP-REIT) | 2 | CD-3 |
+|  | Corregedoria (CORREG-REIT) | 1 | CD-4 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE SUBSTITUTO, no uso da atribuiçã
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.143797/2023-64</p></td>      <td rowspan="1" colspan="1"><p>XXX.509.902-XX</p></td>      <td rowspan="1" colspan="1"><p>LUIZA GABRIELA GAJDECZKA LIMA</p></td>      <td rowspan="1" colspan="1"><p>3506572</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>TABOÃO DA SERRA</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.143797/2023-64 | XXX.509.902-XX | LUIZA GABRIELA GAJDECZKA LIMA | 3506572 | SP | TABOÃO DA SERRA | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.143797/2023-64</p></td>      <td rowspan="1" colspan="1"><p>XXX.509.902-XX</p></td>      <td rowspan="1" colspan="1"><p>LUIZA GABRIELA GAJDECZKA LIMA</p></td>      <td rowspan="1" colspan="1"><p>1105682</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>ITAPUÃ DO OESTE</p></td>      <td rowspan="1" colspan="1"><p>02/10/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.143797/2023-64 | XXX.509.902-XX | LUIZA GABRIELA GAJDECZKA LIMA | 1105682 | RO | ITAPUÃ DO OESTE | 02/10/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

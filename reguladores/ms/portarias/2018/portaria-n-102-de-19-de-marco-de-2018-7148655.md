@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.160788/2016-17</p></td><td><p>VIVIAN FORTUNATA GONZALEZ HERNANDEZ</p></td><td><p>2901448</p></td><td><p>BA</p></td><td><p>ENCRUZILHADA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.160788/2016-17 | VIVIAN FORTUNATA GONZALEZ HERNANDEZ | 2901448 | BA | ENCRUZILHADA |

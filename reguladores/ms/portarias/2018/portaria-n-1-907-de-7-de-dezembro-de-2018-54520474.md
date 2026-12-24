@@ -25,11 +25,19 @@ O Secretário de Atenção à Saúde no uso de suas atribuições, e considerand
 
 Forma de organização: 13 - Anticolinesterases
 
-<table><tr></tr><tr><td><p>Procedimento (Código - Nome)</p></td><td><p>Alterações</p></td></tr><tr><td><p>06.04.13.003-1 - GALANTAMINA 8 MG (por cápsula de liberação prolongada)</p></td><td><p>Val. SA: R$6,13 - Val. Total Ambulatorial: R$6,13</p></td></tr><tr><td><p>06.04.13.004-0 - GALANTAMINA 16 MG (por cápsula de liberação prolongada)</p></td><td><p>Val. SA: R$7,08 - Val. Total Ambulatorial: R$7,08</p></td></tr><tr><td><p>06.04.13.005-8 - GALANTAMINA 24 MG (por cápsula de liberação prolongada)</p></td><td><p>Val. SA: R$7,58 - Val. Total Ambulatorial: R$7,58</p></td></tr></table>
+| Procedimento (Código - Nome) | Alterações |
+| --- | --- |
+| 06.04.13.003-1 - GALANTAMINA 8 MG (por cápsula de liberação prolongada) | Val. SA: R$6,13 - Val. Total Ambulatorial: R$6,13 |
+| 06.04.13.004-0 - GALANTAMINA 16 MG (por cápsula de liberação prolongada) | Val. SA: R$7,08 - Val. Total Ambulatorial: R$7,08 |
+| 06.04.13.005-8 - GALANTAMINA 24 MG (por cápsula de liberação prolongada) | Val. SA: R$7,58 - Val. Total Ambulatorial: R$7,58 |
 
 Forma de organização: 35 - Inibidores de fosfodiesterase
 
-<table><tr></tr><tr><td><p>Procedimento (Código - Nome)</p></td><td><p>Alterações</p></td></tr><tr><td><p>06.04.35.001-5 - SILDENAFILA 20 MG (por comprimido)</p></td><td><p>Val. SA: R$5,88 - Val. Total Ambulatorial: R$5,88</p></td></tr><tr><td><p>06.04.35.002-3 - SILDENAFILA 25 MG (por comprimido)</p></td><td><p>Val. SA: R$4,85 - Val. Total Ambulatorial: R$4,85</p></td></tr><tr><td><p>06.04.35.003-1 - SILDENAFILA 50 MG (por comprimido)</p></td><td><p>Val. SA: R$5,32 - Val. Total Ambulatorial: R$5,32</p></td></tr></table>
+| Procedimento (Código - Nome) | Alterações |
+| --- | --- |
+| 06.04.35.001-5 - SILDENAFILA 20 MG (por comprimido) | Val. SA: R$5,88 - Val. Total Ambulatorial: R$5,88 |
+| 06.04.35.002-3 - SILDENAFILA 25 MG (por comprimido) | Val. SA: R$4,85 - Val. Total Ambulatorial: R$4,85 |
+| 06.04.35.003-1 - SILDENAFILA 50 MG (por comprimido) | Val. SA: R$5,32 - Val. Total Ambulatorial: R$5,32 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS, na competência de dezembro de 2018.
 

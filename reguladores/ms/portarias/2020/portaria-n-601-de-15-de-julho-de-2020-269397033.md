@@ -45,4 +45,16 @@ LUIZ OTAVIO FRANCO DUARTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Procedimento:</p></td><td rowspan="1" colspan="1"><p>01.02.03.001-4- APLICAÇÃO DE VACINAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>Descrição</p></td><td rowspan="1" colspan="1"><p>AÇÕES DE VACINAÇÃO DE ACORDO COM O CALENDÁRIO NACIONAL DE VACINAÇÃO VIGENTE.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Complexidade</p></td><td rowspan="1" colspan="1"><p>Não se aplica</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td><td rowspan="1" colspan="1"><p>Vigilância em Saúde</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sexo</p></td><td rowspan="1" colspan="1"><p>Masculino; Feminino</p></td></tr><tr><td rowspan="1" colspan="1"><p>Idade mínima</p></td><td rowspan="1" colspan="1"><p>0 meses</p></td></tr><tr><td rowspan="1" colspan="1"><p>Idade máxima</p></td><td rowspan="1" colspan="1"><p>130 Anos</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor do Serviço Ambulatorial (SA)</p></td><td rowspan="1" colspan="1"><p>0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor do Serviço Hospitalar(SH)</p></td><td rowspan="1" colspan="1"><p>0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor do Serviço Profissional (SP)</p></td><td rowspan="1" colspan="1"><p>0,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Família CBO</p></td><td rowspan="1" colspan="1"><p>2231-Médicos; 2235-Enfermeiros; 2234-Farmacêuticos; 2251-Médicos Clínicos; 2252-Médicos em Especialidades Cirúrgicas; 2253-Médicos em medicina Diagnóstica e Terapêutica; 3222-Técnicos e auxiliares de enfermagem</p></td></tr><tr><td rowspan="1" colspan="1"><p>Renases</p></td><td rowspan="1" colspan="1"><p>197 - Vacinação</p></td></tr></table>
+| Procedimento: | 01.02.03.001-4- APLICAÇÃO DE VACINAS |
+| --- | --- |
+| Descrição | AÇÕES DE VACINAÇÃO DE ACORDO COM O CALENDÁRIO NACIONAL DE VACINAÇÃO VIGENTE. |
+| Complexidade | Não se aplica |
+| Tipo de Financiamento | Vigilância em Saúde |
+| Sexo | Masculino; Feminino |
+| Idade mínima | 0 meses |
+| Idade máxima | 130 Anos |
+| Valor do Serviço Ambulatorial (SA) | 0,00 |
+| Valor do Serviço Hospitalar(SH) | 0,00 |
+| Valor do Serviço Profissional (SP) | 0,00 |
+| Família CBO | 2231-Médicos; 2235-Enfermeiros; 2234-Farmacêuticos; 2251-Médicos Clínicos; 2252-Médicos em Especialidades Cirúrgicas; 2253-Médicos em medicina Diagnóstica e Terapêutica; 3222-Técnicos e auxiliares de enfermagem |
+| Renases | 197 - Vacinação |

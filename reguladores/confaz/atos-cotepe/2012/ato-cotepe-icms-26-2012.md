@@ -25,7 +25,14 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária – CONF
 
 **Art. 1º** Aprovar o credenciamento dos convertedores abaixo identificados para fabricação de bobinas de papel térmico para uso em equipamento Emissor de Cupom Fiscal (ECF), tendo em vista a apresentação dos documentos exigidos no Art. 10 do Ato COTEPE 04/2010 .
 
-<table><tr><td>      <p>       CONVERTEDOR               </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                   <p>       CNPJ      </p>      <p>                       </p><p></p>                  </td>    </tr><tr><td>      <p>       CARDEPEL PRODUTOS DE PAPEL LTDA               </p><p></p>                  </td>     <td>      <p>       38.896.536/0001-00               </p><p></p>                  </td>    </tr><tr><td>      <p>       EVERSON QUINTINO REGO               </p><p></p>                  </td>     <td>      <p>       14.273.472/0001-22               </p><p></p>                  </td>    </tr><tr><td>      <p>       GRAFICA AVANCINI LTDA ME               </p><p></p>                  </td>     <td>      <p>       05.393.465/0001-73               </p><p></p>                  </td>    </tr><tr><td>      <p>       MONTEIRO INDUSTRIA DE BOBINAS E ETIQUETAS LTDA EPP               </p><p></p>                  </td>     <td>      <p>       11.091.785/0001-71               </p><p></p>                  </td>    </tr><tr><td>      <p>       TRADPEL COMERCIO DE BOBINAS E ARTEFATOS DE PAPEL    LTDA ME               </p><p></p>                  </td>     <td>      <p>       13.651.202/0001-45               </p><p></p>                   <p>                       </p><p></p>                  </td>    </tr><tr><td>      <p>       WEIZENMANN PAPELARIA LTDA               </p><p></p>                  </td>     <td>      <p>       09.055.598/0001-90               </p><p></p>                  </td>    </tr></table>
+| CONVERTEDOR | CNPJ |
+| --- | --- |
+| CARDEPEL PRODUTOS DE PAPEL LTDA | 38.896.536/0001-00 |
+| EVERSON QUINTINO REGO | 14.273.472/0001-22 |
+| GRAFICA AVANCINI LTDA ME | 05.393.465/0001-73 |
+| MONTEIRO INDUSTRIA DE BOBINAS E ETIQUETAS LTDA EPP | 11.091.785/0001-71 |
+| TRADPEL COMERCIO DE BOBINAS E ARTEFATOS DE PAPEL LTDA ME | 13.651.202/0001-45 |
+| WEIZENMANN PAPELARIA LTDA | 09.055.598/0001-90 |
 
 **Art. 2º** Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

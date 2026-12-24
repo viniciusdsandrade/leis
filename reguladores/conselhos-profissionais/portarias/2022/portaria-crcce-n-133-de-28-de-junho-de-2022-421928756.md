@@ -23,11 +23,27 @@ CONSIDERANDO a necessidade de suprir dotações orçamentárias, resolve:
 
 **Art. 1º** - Fica aberto o crédito adicional suplementar no valor de R$ 68.500,00 (sessenta e oito mil e quinhentos reais) para as seguintes dotações orçamentárias em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.003</p></td>      <td rowspan="1" colspan="1"><p>GRAT. POR EXERCÍCIO DE CARGOS</p></td>      <td rowspan="1" colspan="1"><p>2.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>GRAT. DE NATAL-13º SALÁRIO</p></td>      <td rowspan="1" colspan="1"><p>200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.005</p></td>      <td rowspan="1" colspan="1"><p>FÉRIAS</p></td>      <td rowspan="1" colspan="1"><p>300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.008</p></td>      <td rowspan="1" colspan="1"><p>SUBSTITUIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>INSS ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.002</p></td>      <td rowspan="1" colspan="1"><p>FGTS</p></td>      <td rowspan="1" colspan="1"><p>250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.003</p></td>      <td rowspan="1" colspan="1"><p>PIS SOBRE FOLHA DE PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>50,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.015</p></td>      <td rowspan="1" colspan="1"><p>GÊNEROS DE ALIMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.005</p></td>      <td rowspan="1" colspan="1"><p>SERV TECNOLOGIA DA INFORMAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>13.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.014</p></td>      <td rowspan="1" colspan="1"><p>JOVENS APRENDIZES</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.021</p></td>      <td rowspan="1" colspan="1"><p>SERV DE APOIO ADMIN OPERACIONAL</p></td>      <td rowspan="1" colspan="1"><p>43.800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>68.500,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3.1.1.01.01.003 | GRAT. POR EXERCÍCIO DE CARGOS | 2.400,00 |
+| 6.3.1.1.01.01.004 | GRAT. DE NATAL-13º SALÁRIO | 200,00 |
+| 6.3.1.1.01.01.005 | FÉRIAS | 300,00 |
+| 6.3.1.1.01.01.008 | SUBSTITUIÇÕES | 200,00 |
+| 6.3.1.1.01.02.001 | INSS ENTIDADE | 600,00 |
+| 6.3.1.1.01.02.002 | FGTS | 250,00 |
+| 6.3.1.1.01.02.003 | PIS SOBRE FOLHA DE PAGAMENTO | 50,00 |
+| 6.3.1.3.01.01.015 | GÊNEROS DE ALIMENTAÇÃO | 2.500,00 |
+| 6.3.1.3.02.01.005 | SERV TECNOLOGIA DA INFORMAÇÃO | 13.200,00 |
+| 6.3.1.3.02.01.014 | JOVENS APRENDIZES | 5.000,00 |
+| 6.3.1.3.02.01.021 | SERV DE APOIO ADMIN OPERACIONAL | 43.800,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 68.500,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação parcial da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.030</p></td>      <td rowspan="1" colspan="1"><p>MANUT. E CONS. DOS BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>68.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>68.500,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3.1.3.02.01.030 | MANUT. E CONS. DOS BENS IMÓVEIS | 68.500,00 |
+|  | TOTAL ANULAÇÃO | 68.500,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

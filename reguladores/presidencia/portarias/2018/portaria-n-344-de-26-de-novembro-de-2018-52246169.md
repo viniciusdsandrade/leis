@@ -29,7 +29,13 @@ Considerando o constante dos autos do Processo Judicial 5005913-03.2018.4.04.720
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>NOME DAS EMPRESAS</p><p>Nº do CNPJ ou CPF</p><p>Categoria: Pescador Profissional, Armador de Pesca ou Indústria</p></td><td><p>Nome do Barco</p><p>Nº do Título da Capitania dos Portos</p></td><td><p>Nº de Inscrição da Embarcação no R.G.P</p></td><td><p>Previsão Consumo Diesel no Período de Janeiro a Dezembro (litros)</p></td><td><p>Previsão de valor R$</p></td></tr><tr><td><p>Frota Pesqueira em Operação no Estado Santa Catarina - SINDICATO DA INDUSTRIA DA PESCA DE ITAJAI</p></td></tr><tr><td><p>ANDRÉ LUIZ DUTRA MATTOS</p><p>597.003.860-15</p></td><td><p>D.MATTOS</p><p>4430110859</p></td><td><p>SC00038617</p></td><td><p>143.005,50</p></td><td><p>73.633,53</p></td></tr><tr><td><p>ANDRÉ LUIZ DUTRA MATTOS</p><p>597.003.860-15</p></td><td><p>D.MATTOS I</p><p>4420209259</p></td><td><p>SC00134638</p></td><td><p>148.725,72</p></td><td><p>76.578,87</p></td></tr><tr><td><p>ANDRÉ LUIZ DUTRA MATTOS</p><p>597.003.860-15</p></td><td><p>D.MATTOS IV</p><p>4430058318</p></td><td><p>SC00075859</p></td><td><p>133.853,15</p></td><td><p>68.920,66</p></td></tr><tr><td><p>TOTAL:</p></td><td><p>3</p></td><td><p></p></td><td><p>425.727,87</p></td><td><p>219.133,39</p></td></tr></table>
+| NOME DAS EMPRESAS<br>Nº do CNPJ ou CPF<br>Categoria: Pescador Profissional, Armador de Pesca ou Indústria | Nome do Barco<br>Nº do Título da Capitania dos Portos | Nº de Inscrição da Embarcação no R.G.P | Previsão Consumo Diesel no Período de Janeiro a Dezembro (litros) | Previsão de valor R$ |
+| --- | --- | --- | --- | --- |
+| Frota Pesqueira em Operação no Estado Santa Catarina - SINDICATO DA INDUSTRIA DA PESCA DE ITAJAI |  |  |  |  |
+| ANDRÉ LUIZ DUTRA MATTOS<br>597.003.860-15 | D.MATTOS<br>4430110859 | SC00038617 | 143.005,50 | 73.633,53 |
+| ANDRÉ LUIZ DUTRA MATTOS<br>597.003.860-15 | D.MATTOS I<br>4420209259 | SC00134638 | 148.725,72 | 76.578,87 |
+| ANDRÉ LUIZ DUTRA MATTOS<br>597.003.860-15 | D.MATTOS IV<br>4430058318 | SC00075859 | 133.853,15 | 68.920,66 |
+| TOTAL: | 3 |  | 425.727,87 | 219.133,39 |
 
 DAYVSON FRANKLIN DE SOUZA
 

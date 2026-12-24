@@ -29,9 +29,57 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art. 1º** Fica incluído Grupo 06 - Medicamentos, Subgrupo 04 - Componente Especializado da Assistência Farmacêutica, Forma de Organização 32 - Imunossupressores seletivos, da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, os medicamentos a seguir especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.32.017-5 - BARICITINIBE 2MG (POR COMPRIMIDO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>06- APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>01-Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC- Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>02- Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>18 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>130 Anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial SA:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SP:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SH:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10</p></td>      <td rowspan="1" colspan="1"><p>M05.0 Síndrome de Felty</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.1 Doença reumatoide do pulmão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.2 Vasculite reumatoide</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.3 Artrite reumatoide com comprometimento de outros órgãos e sistemas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.8 Outras artrites reumatoides soropositivas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M06.0 Artrite reumatoide soronegativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M06.8 Outras artrites reumatoides especificadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação</p></td>      <td rowspan="1" colspan="1"><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.32.017-5 - BARICITINIBE 2MG (POR COMPRIMIDO) |
+| --- | --- |
+| Instrumento de Registro | 06- APAC (Proc. Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 62 |
+| Sexo | Ambos |
+| Idade Mínima | 18 anos |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID-10 | M05.0 Síndrome de Felty |
+|  | M05.1 Doença reumatoide do pulmão |
+|  | M05.2 Vasculite reumatoide |
+|  | M05.3 Artrite reumatoide com comprometimento de outros órgãos e sistemas |
+|  | M05.8 Outras artrites reumatoides soropositivas |
+|  | M06.0 Artrite reumatoide soronegativa |
+|  | M06.8 Outras artrites reumatoides especificadas |
+| CBO |  |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar | 009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.32.018-3 - BARICITINIBE 4MG (POR COMPRIMIDO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>06- APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>01-Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC- Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>02- Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>18 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>130 Anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial SA:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SP:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SH:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10</p></td>      <td rowspan="1" colspan="1"><p>M05.0 Síndrome de Felty</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.1 Doença reumatoide do pulmão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.2 Vasculite reumatoide</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.3 Artrite reumatoide com comprometimento de outros órgãos e sistemas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M05.8 Outras artrites reumatoides soropositivas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M06.0 Artrite reumatoide soronegativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M06.8 Outras artrites reumatoides especificadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação</p></td>      <td rowspan="1" colspan="1"><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.32.018-3 - BARICITINIBE 4MG (POR COMPRIMIDO) |
+| --- | --- |
+| Instrumento de Registro | 06- APAC (Proc. Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 31 |
+| Sexo | Ambos |
+| Idade Mínima | 18 anos |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID-10 | M05.0 Síndrome de Felty |
+|  | M05.1 Doença reumatoide do pulmão |
+|  | M05.2 Vasculite reumatoide |
+|  | M05.3 Artrite reumatoide com comprometimento de outros órgãos e sistemas |
+|  | M05.8 Outras artrites reumatoides soropositivas |
+|  | M06.0 Artrite reumatoide soronegativa |
+|  | M06.8 Outras artrites reumatoides especificadas |
+| CBO |  |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar | 009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde - CGSI/DRAC/SAES/MS, a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (SIGTAP) e o Repositório de Terminologias em Saúde (RTS), conforme as disposições desta Portaria.
 

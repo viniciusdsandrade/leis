@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62708/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62708/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62708"
-sha256_texto: "715a1b9dd77b85ae5ec6790bc0a36e6e6546b872e3e03d749854bf7a5fdff7f3"
+sha256_texto: "b3627f6611457f07f7ead962f81e415d285dbe401fd88ad8b546ef9ed3fa978f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 9, de 31 de março de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE SUBSTITUTO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO 
 
 Com fundamento nos §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, fica inscrito no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, o peticionário abaixo identificado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF  			(REGISTRO)</p>  		</td>  		<td>  			<p>N.º  			DO PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JAIRO  			GOMES SILVA</p>  		</td>  		<td>  			<p>018.989.792-94</p>  		</td>  		<td>  			<p>12266.724481/2014-14</p>  		</td>  	</tr>  </table>
+| NOME | CPF (REGISTRO) | N.º DO PROCESSO |
+| --- | --- | --- |
+| JAIRO GOMES SILVA | 018.989.792-94 | 12266.724481/2014-14 |
 
 Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

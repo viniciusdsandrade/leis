@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MDC13 DESENVOLVIMENTO DE SOFTWARE E PROCESSAMENTO DE DADOS LTDA</p> </td> <td> <p>06.353.488<strong>/</strong>0001-17</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1912016, nome: MDC POS, versão: 5.15, código MD-5:</p> <p>9ED1FAFDC1872D4C86EFB2581023F95F *MDCPOS5</p> </td> </tr><tr><td> <p>ELETROSOM S.A</p> </td> <td> <p>22.164.990/0001-36</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2162016, nome: PDV-Eletro, versão: 6.2, código MD-5:</p> <p>1EDE0D1EC11CA235154C2F654CB5D7B2 *PAFELETRO</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MDC13 DESENVOLVIMENTO DE SOFTWARE E PROCESSAMENTO DE DADOS LTDA | 06.353.488**/**0001-17 | Laudo de Análise Funcional de PAF-ECF número: POL1912016, nome: MDC POS, versão: 5.15, código MD-5:<br>9ED1FAFDC1872D4C86EFB2581023F95F \*MDCPOS5 |
+| ELETROSOM S.A | 22.164.990/0001-36 | Laudo de Análise Funcional de PAF-ECF número: POL2162016, nome: PDV-Eletro, versão: 6.2, código MD-5:<br>1EDE0D1EC11CA235154C2F654CB5D7B2 \*PAFELETRO |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

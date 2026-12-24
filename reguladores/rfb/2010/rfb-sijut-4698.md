@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4698/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4698/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4698"
-sha256_texto: "700d76079058f8ac4620c2ddd6bd0ffacb2ea69c9162840731eddabb6facedce"
+sha256_texto: "9f6aa733fb38b23a96c49563ea550fd1681bb335193842288446f4fd1adbc135"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 42, de 28 de junho de 2010
@@ -27,7 +27,10 @@ O COORDENADOR-GERAL DE ARRECADAÇÃO E COBRANÇA, no uso da atribuição que lhe
 
 Data de Apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 30 Fcont - Controle Fiscal Contábil de Transição Ano-calendário de 2009
 
-<table>   <tbody><tr>    <td>    <p>Data de Apresentação</p>      </td>    <td>    <p>Declarações, Demonstrativos e Documentos</p>      </td>     <td>    <p>Período de Apuração</p>      </td>    </tr>   <tr>    <td>    <p> </p>      </td>     <td>    <p>De Interesse Principal das Pessoas Jurídicas</p>      </td>    <td>    <p> </p>      </td>    </tr>   <tr>     <td>    <p>30</p>      </td>    <td>    <p>Fcont -    Controle Fiscal Contábil de Transição</p>      </td>    <td>    <p>Ano-calendário    de 2009</p>            </td>    </tr>  </tbody></table>
+| Data de Apresentação | Declarações, Demonstrativos e Documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 30 | Fcont - Controle Fiscal Contábil de Transição | Ano-calendário de 2009 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

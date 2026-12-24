@@ -23,6 +23,12 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 **Art. 2º** Tornar públicos os novos prazos a que fazem referência os arts. 59 a 63 do Decreto no8.058, de 2013, em substituição àqueles estipulados na Circular SECEX no46, de 16 de outubro de 2018, publicada no D.O.U. de 19 de outubro de 2018.
 
-<table><tr></tr><tr><td><p>Disposição legal</p><p>Decreto no8.058/2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>Art. 59</p></td><td><p>Encerramento da fase probatória da investigação.</p></td><td><p>21/01/2019</p></td></tr><tr><td><p>Art. 60</p></td><td><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos.</p></td><td><p>11/02/2019</p></td></tr><tr><td><p>Art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final.</p></td><td><p>11/03/2019</p></td></tr><tr><td><p>Art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo.</p></td><td><p>01/04/2019</p></td></tr><tr><td><p>Art. 63</p></td><td><p>Expedição, pelo DECOM, do parecer de determinação final.</p></td><td><p>22/04/2019</p></td></tr></table>
+| Disposição legal<br>Decreto no8.058/2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| Art. 59 | Encerramento da fase probatória da investigação. | 21/01/2019 |
+| Art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos. | 11/02/2019 |
+| Art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final. | 11/03/2019 |
+| Art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo. | 01/04/2019 |
+| Art. 63 | Expedição, pelo DECOM, do parecer de determinação final. | 22/04/2019 |
 
 ABRÃO MIGUEL ÁRABE NETO

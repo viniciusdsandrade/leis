@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69039/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69039/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69039"
-sha256_texto: "b21a6c490691bb4c2041ff5175c49e1eb2367ba8ff668382859359a08d2154c0"
+sha256_texto: "9c81805e4dc317264cc1bf586f086442f49c26b85d4ef0b0c690fcb998ea9d81"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/RPO nº 18, de 15 de fevereiro de 2012
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em vista a
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estarem configuradas as hipóteses de exclusão previstas nos incisos I e II do art. 5º, combinado com o art. 3º, inciso III, da Lei nº 9.964, de 10 de abril de 2000 – inobservância de qualquer das exigências estabelecidas nos incisos I a V do caput do art. 3º e inadimplência por seis meses alternados relativamente a parcelas do Refis e de tributos e contribuições federais e previdenciárias com vencimentos após 29 de fevereiro de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  							<col>  							<col>  							<col>  							<col>  							<tr>  								<td>  									<p>CNPJ  									  									</p>  								</td>  								<td>  									<p>NOME  									EMPRESARIAL   									</p>  								</td>  								<td>  									<p>PROCESSO  									  									</p>  								</td>  								<td>  									<p>DATA  									DE EFEITO   									</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>44.567.41/0001-94  									  									</p>  								</td>  								<td>  									<p>CAMPINOX  									COMERCIAL LTDA   									</p>  								</td>  								<td>  									<p>19651.720028/2011-91  									  									</p>  								</td>  								<td>  									<p>01/03/2012  									  									</p>  								</td>  							</tr>  						</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 44.567.41/0001-94 | CAMPINOX COMERCIAL LTDA | 19651.720028/2011-91 | 01/03/2012 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

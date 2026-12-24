@@ -47,4 +47,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>LEITOS DE ENFERMARIA DE RETAGUARDA</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>NOVOS</p></td><td><p>QUALIFICADOS</p></td><td><p>TOTAL DE LEITOS</p></td><td><p>4.033.250,00</p></td></tr><tr><td><p>MG</p></td><td><p>311230</p></td><td><p>DIVINÓPOLIS</p></td><td><p>HOSPITAL SÃO JOÃO DE DEUS</p></td><td><p>2159252</p></td><td><p>MUNICIPAL</p></td><td><p>82.15 - ENFERMARIA CLÍNICA DE RETAGUARDA</p></td><td><p>26</p></td><td><p>26</p></td><td><p>52</p></td><td></td></tr><tr><td><p>TOTAL R$</p></td><td><p>2.419.950,00</p></td><td><p>1.613.300,00</p></td><td></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | LEITOS DE ENFERMARIA DE RETAGUARDA | VALOR ANUAL R$ |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | NOVOS | QUALIFICADOS | TOTAL DE LEITOS | 4.033.250,00 |
+| MG | 311230 | DIVINÓPOLIS | HOSPITAL SÃO JOÃO DE DEUS | 2159252 | MUNICIPAL | 82.15 - ENFERMARIA CLÍNICA DE RETAGUARDA | 26 | 26 | 52 |  |
+| TOTAL R$ | 2.419.950,00 | 1.613.300,00 |  |  |  |  |  |  |  |  |

@@ -23,11 +23,27 @@ Concede redução temporária da alíquota do Imposto de Importação ao amparo 
 
 **Art. 1º** Ficam alteradas para 2% (dois por cento), por um período de 12 (doze) meses, conforme quotas discriminadas, as alíquotas**ad valorem**do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do Mercosul - NCM:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Quota</p></td></tr><tr><td><p>2915.40.10</p></td><td><p>Ácido monocloroacético</p></td><td><p>4.500 toneladas</p></td></tr><tr><td><p>2929.10.10</p></td><td><p>Diisocianato de difenilmetano</p></td><td><p>23.000 toneladas</p></td></tr><tr><td><p>3302.90.90</p></td><td><p>Outras</p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - Misturas à base de substâncias odoríferas, apresentadas sob a forma de microcápsulas, dos tipos utilizados como matérias-primas nas indústrias de produtos para cuidados pessoais e de limpeza</p></td><td><p>1.250 toneladas</p></td></tr><tr><td><p>3904.90.00</p></td><td><p>- Outros</p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - Poli(cloreto de vinila) clorado, em pó</p></td><td><p>3.794 toneladas</p></td></tr><tr><td><p>3909.31.00</p></td><td><p>-- Poli(isocianato de fenil metileno) (MDI bruto, MDI polimérico)</p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - MDI polimérico, apresentado na forma líquida, sem carga</p></td><td><p>105.000 toneladas</p></td></tr><tr><td><p>3919.90.90</p></td><td><p>Outras</p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - Laminados de politereftalato de etileno, auto-adesivos, em rolos de largura superior ou igual a 920 mm, mas inferior ou igual a 1.820 mm, com tratamento de superfície para proporcionar controle térmico, controle de luminosidade e filtragem de raios UVA e UVB, concebidos para revestimento de vidros dos tipos utilizados em veículos automóveis ou na construção civil</p></td><td><p>200 toneladas</p></td></tr><tr><td><p>3920.20.19</p></td><td><p>Outras</p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - Filme de polipropileno com largura superior a 50 cm e máxima de 100 cm, com espessura inferior ou igual a 15 micrômetros (microns), com uma ou ambas as faces rugosas de rugosidade relativa (relação entre a espessura média e a máxima) superior ou igual a 6%, de rigidez dielétrica superior ou igual a 500 V/micrômetro (Norma ASTM D 3755-97), em rolos.</p></td><td><p>600 toneladas</p></td></tr></table>
+| NCM | Descrição | Quota |
+| --- | --- | --- |
+| 2915.40.10 | Ácido monocloroacético | 4.500 toneladas |
+| 2929.10.10 | Diisocianato de difenilmetano | 23.000 toneladas |
+| 3302.90.90 | Outras |  |
+|  | Ex 001 - Misturas à base de substâncias odoríferas, apresentadas sob a forma de microcápsulas, dos tipos utilizados como matérias-primas nas indústrias de produtos para cuidados pessoais e de limpeza | 1.250 toneladas |
+| 3904.90.00 | - Outros |  |
+|  | Ex 001 - Poli(cloreto de vinila) clorado, em pó | 3.794 toneladas |
+| 3909.31.00 | -- Poli(isocianato de fenil metileno) (MDI bruto, MDI polimérico) |  |
+|  | Ex 001 - MDI polimérico, apresentado na forma líquida, sem carga | 105.000 toneladas |
+| 3919.90.90 | Outras |  |
+|  | Ex 001 - Laminados de politereftalato de etileno, auto-adesivos, em rolos de largura superior ou igual a 920 mm, mas inferior ou igual a 1.820 mm, com tratamento de superfície para proporcionar controle térmico, controle de luminosidade e filtragem de raios UVA e UVB, concebidos para revestimento de vidros dos tipos utilizados em veículos automóveis ou na construção civil | 200 toneladas |
+| 3920.20.19 | Outras |  |
+|  | Ex 001 - Filme de polipropileno com largura superior a 50 cm e máxima de 100 cm, com espessura inferior ou igual a 15 micrômetros (microns), com uma ou ambas as faces rugosas de rugosidade relativa (relação entre a espessura média e a máxima) superior ou igual a 6%, de rigidez dielétrica superior ou igual a 500 V/micrômetro (Norma ASTM D 3755-97), em rolos. | 600 toneladas |
 
 **Art. 2º** Ficam alteradas para 2% (dois por cento), a partir de 14 de agosto de 2018, por um período de 12 (doze) meses, conforme quotas discriminadas, a alíquota**ad valorem**do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do Mercosul - NCM:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Quota</p></td></tr><tr><td><p>2921.19.23</p></td><td><p>Monoisopropilamina e seus sais</p></td><td><p>26.282 toneladas</p></td></tr><tr><td><p>5503.30.00</p></td><td><p>- Acrílicas ou modacrílicas</p></td><td><p>9.000 toneladas</p></td></tr></table>
+| NCM | Descrição | Quota |
+| --- | --- | --- |
+| 2921.19.23 | Monoisopropilamina e seus sais | 26.282 toneladas |
+| 5503.30.00 | - Acrílicas ou modacrílicas | 9.000 toneladas |
 
 **Art. 3º** As alíquotas correspondentes aos códigos 2915.40.10, 2921.19.23, 2929.10.10, 3302.90.90, 3904.90.00, 3909.31.00, 3919.90.90, 3920.20.19 e 5503.30.00 e da Nomenclatura Comum do Mercosul, constantes do Anexo I da Resolução CAMEX nº 125, de 2016, passam a ser assinaladas com o sinal gráfico "\*\*", enquanto vigorar a referida redução tarifária.
 

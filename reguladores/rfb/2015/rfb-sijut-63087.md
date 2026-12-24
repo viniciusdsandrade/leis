@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63087/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63087/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63087"
-sha256_texto: "cdb1ea70fc8b6dadddfa9b588df0e5a4c8db868561c151d97a32b6b16d0c56e7"
+sha256_texto: "79102c5f59a8119c7129e80d2984b5ff6b3aed0f8eb6034cfbc2088af243716b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 18, de 9 de abril de 2015
@@ -25,7 +25,7 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO - RS, no uso das atribu
 
 **Art. 1º** INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) do contribuinte abaixo, em virtude de não ter sido localizado, conforme previsto no art. 39, inciso I, da Instrução Normativa RFB nº 1.470 de 2014:
 
-<table>  	<col>  	<tr>  		<td>  			<p>JOAO  			LUCAS &amp; CIA LTDA – ME CNPJ nº 94.053.584/0001-07</p>  		</td>  	</tr>  </table>
+JOAO LUCAS &amp; CIA LTDA – ME CNPJ nº 94.053.584/0001-07
 
 **Art. 2º** Os efeitos deste Ato Declaratório Executivo se darão a partir da data de sua publicação no Diário Oficial da União.
 

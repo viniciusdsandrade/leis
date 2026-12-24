@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57781/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57781/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57781"
-sha256_texto: "4ed9dbd664c6a7e36f575ed59930a501f53488ef700fb06c7b34c2e14f7eb951"
+sha256_texto: "1e1c0f20feee3f2688a3a59385dc0a5c4177c8a7b312dceb94b5467c278e9a09"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 55, de 25 de outubro de 2014
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 – Nulidade dos estabelecimentos abaixo, em razão de vício verificado nos seus documentos de constituição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.132.895/0001-83</p>  		</td>  		<td>  			<p>IONE  			CORREIA DOS SANTOS 36514837549</p>  		</td>  		<td>  			<p>13502.720654/2013-77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.331.752/0001-35</p>  		</td>  		<td>  			<p>MAURICIO  			DE QUEIROZ GOMES</p>  		</td>  		<td>  			<p>10580.728902/2009-21</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.827.192/0001-00</p>  		</td>  		<td>  			<p>CENTRO  			AUTOMOTIVO PERNAMBUÉS LTDA -  ME</p>  		</td>  		<td>  			<p>10580.720461/2013-03</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 18.132.895/0001-83 | IONE CORREIA DOS SANTOS 36514837549 | 13502.720654/2013-77 |
+| 00.331.752/0001-35 | MAURICIO DE QUEIROZ GOMES | 10580.728902/2009-21 |
+| 03.827.192/0001-00 | CENTRO AUTOMOTIVO PERNAMBUÉS LTDA - ME | 10580.720461/2013-03 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

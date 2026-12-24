@@ -25,7 +25,9 @@ Considerando a deliberação ocorrida na 317ª Sessão Plenária Ordinária real
 
 **Art. 1º.** Alterar a data da Sessão Plenária Ordinária do Conselho Regional de Medicina Veterinária do Estado de Mato Grosso do Sul - CRMV-MS. referente ao mês de junho de 2022, passando a ser realizada conforme abaixo:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Mês</p></td>      <td rowspan="1" colspan="1"><p>Data da Plenária</p></td>      <td rowspan="1" colspan="1"><p>Horário</p></td>      <td rowspan="1" colspan="1"><p>Dia da Semana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"><p>03/06/2022</p></td>      <td rowspan="1" colspan="1"><p>08h00min</p></td>      <td rowspan="1" colspan="1"><p>sexta-feira</p></td>     </tr>    </tbody>   </table>
+| Mês | Data da Plenária | Horário | Dia da Semana |
+| --- | --- | --- | --- |
+| Junho | 03/06/2022 | 08h00min | sexta-feira |
 
 **Art. 2º.** Esta Resolução entra em vigor na data de sua publicação.
 

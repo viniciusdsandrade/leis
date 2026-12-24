@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73300/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73300/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73300"
-sha256_texto: "109eb6412ef2fc85205a70bb3cb1e91a40e774539fd35b2a6af2831fbfef97fb"
+sha256_texto: "e62c3bd726fb557af8a9b978f1f468c8cb3a465e993221e96ebe6ca144062037"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 42, de 26 de abril de 2016
@@ -29,7 +29,10 @@ Art. 1~~º~~ O artigo 2~~º~~ do Ato Declaratório Executivo DRF/CXL n~~º~~ 136
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto </p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Brandy</p>  		</td>  		<td>  			<p>CVE</p>  		</td>  		<td>  			<p>22.08.20.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Licor  			de Ervas Aromáticas Fino</p>  		</td>  		<td>  			<p>CVE</p>  		</td>  		<td>  			<p>22.08.70.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  </table>
+| Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Brandy | CVE | 22.08.20.00 | Não retornável | 750 ml |
+| Licor de Ervas Aromáticas Fino | CVE | 22.08.70.00 | Não retornável | 750 ml |
 
 .”
 

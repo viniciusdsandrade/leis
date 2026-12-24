@@ -32,7 +32,12 @@ O Anexo I do Protocolo ICMS 42/05 , de 16 de dezembro de 2005, passa a vigorar c
 
 "ANEXO I
 
-<table><tr><td>        </td>   <td>            <p>     NOME DA EMPRESA    </p>   </td>   <td>            <p>     CNPJ    </p>   </td>   <td>            <p>     IE    </p>   </td>   <td>            <p>     UF    </p>   </td>  </tr><tr><td>            <p>     1    </p>   </td>   <td>            <p>     COMPANHIA VALE DO RIO DOCE – CVRD    </p>   </td>   <td>            <p>     33.592.510/0262-00    </p>   </td>   <td>            <p>     081.264.577    </p>   </td>   <td>            <p>     ES    </p>   </td>  </tr><tr><td>            <p>     2    </p>   </td>   <td>            <p>     COMPANHIA VALE DO RIO DOCE – CVRD    </p>   </td>   <td>            <p>     33.592.510/0315-48    </p>   </td>   <td>            <p>     277.024161.0321    </p>   </td>   <td>            <p>     MG    </p>   </td>  </tr><tr><td>            <p>     3    </p>   </td>   <td>            <p>     FERROVIA CENTRO ATLANTICA S/A    </p>   </td>   <td>            <p>     00.924.429/0001-75    </p>   </td>   <td>            <p>     062.978014.0041    </p>   </td>   <td>            <p>     MG    </p>   </td>  </tr><tr><td>            <p>     4    </p>   </td>   <td>            <p>     FERROVIA CENTRO ATLANTICA S/A    </p>   </td>   <td>            <p>     00.924.429/0004-18    </p>   </td>   <td>            <p>     081.837.909    </p>   </td>   <td>            <p>     ES    </p>   </td>  </tr></table>
+|  | NOME DA EMPRESA | CNPJ | IE | UF |
+| --- | --- | --- | --- | --- |
+| 1 | COMPANHIA VALE DO RIO DOCE – CVRD | 33.592.510/0262-00 | 081.264.577 | ES |
+| 2 | COMPANHIA VALE DO RIO DOCE – CVRD | 33.592.510/0315-48 | 277.024161.0321 | MG |
+| 3 | FERROVIA CENTRO ATLANTICA S/A | 00.924.429/0001-75 | 062.978014.0041 | MG |
+| 4 | FERROVIA CENTRO ATLANTICA S/A | 00.924.429/0004-18 | 081.837.909 | ES |
 
 ".
 

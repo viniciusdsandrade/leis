@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51595/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51595/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51595"
-sha256_texto: "3859eb5e22b59d654f9e0d331d29d91770cd737bf386982b7d7470916ce49225"
+sha256_texto: "4f84699fa99e52e4f5e2294f06b81eed381a7302989fba7c176abfdf234ac18c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SLS nº 4, de 1º de abril de 2014
@@ -39,6 +39,15 @@ PAULO ROBERTO MENDES DE ARAÚJO
 
 ANEXO ÚNICO – BEBIDAS
 
-<table>   <tr>    <td colspan="2">    <p>03201 - DRF-SAO LUIS</p>    </td>   </tr>   <tr>    <td>    <p>Número ADE: </p>    </td>    <td>    <p>000004</p>    </td>   </tr>   <tr>    <td>    <p>Ano: </p>    </td>    <td>    <p>2014</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="2">03201 - DRF-SAO LUIS</td></tr>
+<tr><td>Número ADE:</td><td>000004</td></tr>
+<tr><td>Ano:</td><td>2014</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="6">    <p>Relação de Produtos Enquadrados: </p>    </td>   </tr>   <tr>    <td>    <p>Recibo</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Capacidade (ml)</p>    </td>    <td>    <p>Código TIPI</p>    </td>    <td>    <p>Enquadramento</p>    </td>   </tr>   <tr>    <td>    <p>06049607743595</p>    </td>    <td>    <p>08.185.037/0001-43</p>    </td>    <td>    <p>BRAZLOWA (BEBIDA ALCOOLICA DE OLEOS ESSENCIAIS DE    FRUTAS)</p>    </td>    <td>    <p>500</p>    </td>    <td>    <p>2208.90.00</p>    </td>    <td>    <p>E</p>    </td>   </tr>   <tr>    <td>    <p>06049706743596</p>    </td>    <td>    <p>08.185.037/0001-43</p>    </td>    <td>    <p>GAÚCHO COROADO</p>    </td>    <td>    <p>750</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="6">Relação de Produtos Enquadrados:</td></tr>
+<tr><td>Recibo</td><td>CNPJ</td><td>Marca Comercial</td><td>Capacidade (ml)</td><td>Código TIPI</td><td>Enquadramento</td></tr>
+<tr><td>06049607743595</td><td>08.185.037/0001-43</td><td>BRAZLOWA (BEBIDA ALCOOLICA DE OLEOS ESSENCIAIS DE FRUTAS)</td><td>500</td><td>2208.90.00</td><td>E</td></tr>
+<tr><td>06049706743596</td><td>08.185.037/0001-43</td><td>GAÚCHO COROADO</td><td>750</td><td>2206.00.90</td><td>D</td></tr>
+</table>

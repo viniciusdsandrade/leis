@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63336/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63336/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63336"
-sha256_texto: "6d20b291a757f055b6444006327e8e5aec351fd927eb1783bbfdc46fc97005f5"
+sha256_texto: "c480ab23d0a1c19f76fc4cdf3b976a99df334112532531c5ac71c5bd96be87a2"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF08 nº 48, de 15 de abril de 2015
@@ -33,4 +33,6 @@ JOSÉ GUILHERME ANTUNES DE VASCONCELOS
 
 Anexo Único
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Número  			da Família</p>  		</td>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de origem</p>  		</td>  		<td>  			<p>CNPJ  			básico (8 posições)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>385917565113071012028105</p>  		</td>  		<td>  			<p>DRF/Osasco</p>  		</td>  		<td>  			<p>48594139</p>  		</td>  	</tr>  </table>
+| Número da Família | Delegacia da Receita Federal do Brasil de origem | CNPJ básico (8 posições) |
+| --- | --- | --- |
+| 385917565113071012028105 | DRF/Osasco | 48594139 |

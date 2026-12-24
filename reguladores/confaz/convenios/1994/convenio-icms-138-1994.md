@@ -36,15 +36,28 @@ CONVÊNIO
 
 Fica o Estado do Rio Grande do Sul autorizado a conceder isenção do ICMS na importação das máquinas usadas relacionadas a seguir, destinadas à ampliação do parque fabril da indústria tabageira.
 
-<table><tr><td>            <p>     Nº/OR.    </p>   </td>   <td>            <p>     QUANT.    </p>   </td>   <td>            <p>     CÓDIGO NBM/SH    </p>   </td>   <td>            <p>     DESCRIÇÃO    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>            <p>     01    </p>   </td>   <td>            <p>     8508.10.9900    </p>   </td>   <td>            <p>     Perfuradora eletrostática de papel    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>            <p>     01    </p>   </td>   <td>            <p>     8478.10.9900    </p>   </td>   <td>            <p>     máquina de filtro    </p>   </td>  </tr><tr><td>            <p>     03    </p>   </td>   <td>            <p>     12    </p>   </td>   <td>            <p>     8422.40.9900    </p>   </td>   <td>            <p>     Encarteiradeira e encelofanadeira    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>            <p>     02    </p>   </td>   <td>            <p>     8422.40.9900    </p>   </td>   <td>            <p>     Envolvedoras de pacote    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>            <p>     23    </p>   </td>   <td>            <p>     8478.10.9900    </p>   </td>   <td>            <p>     máquina de fabricação de cigarros    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>            <p>     23    </p>   </td>   <td>            <p>     8478.10.0200    </p>   </td>   <td>            <p>     máquina de fabricação e acopladora de filtro    </p>   </td>  </tr></table>
+| Nº/OR. | QUANT. | CÓDIGO NBM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 01 | 01 | 8508.10.9900 | Perfuradora eletrostática de papel |
+| 02 | 01 | 8478.10.9900 | máquina de filtro |
+| 03 | 12 | 8422.40.9900 | Encarteiradeira e encelofanadeira |
+| 04 | 02 | 8422.40.9900 | Envolvedoras de pacote |
+| 05 | 23 | 8478.10.9900 | máquina de fabricação de cigarros |
+| 06 | 23 | 8478.10.0200 | máquina de fabricação e acopladora de filtro |
 
 Nova redação dada ao item 07 pelo Conv. ICMS 73/96, efeitos a partir de 11.10.96.
 
-<table><tr><td>            <p>     07    </p>   </td>   <td>            <p>     03    </p>   </td>   <td>            <p>     8443.50.0100    </p>   </td>   <td>            <p>     máquina de rotogravura.    </p>   </td>  </tr></table>
+| 07 | 03 | 8443.50.0100 | máquina de rotogravura. |
+| --- | --- | --- | --- |
 
 Redação original, efeitos de 10.10.96.
 
-<table><tr><td>            <p>     07    </p>   </td>   <td colspan="2">            <p>     01    </p>   </td>   <td colspan="3">            <p>     8443.50.0100    </p>   </td>   <td>            <p>     máquina de rotogravura    </p>   </td>  </tr><tr><td colspan="2">            <p>     08    </p>   </td>   <td colspan="2">            <p>     02    </p>   </td>   <td>            <p>     8478.10.9900    </p>   </td>   <td colspan="2">            <p>     Máquina de fabricar filtro    </p>   </td>  </tr><tr><td colspan="2">            <p>     09    </p>   </td>   <td colspan="2">            <p>     01    </p>   </td>   <td>            <p>     8422.40.9900    </p>   </td>   <td colspan="2">            <p>     Máquina de fabricação e encarteradora    </p>   </td>  </tr><tr><td colspan="2">            <p>     10    </p>   </td>   <td colspan="2">            <p>     09    </p>   </td>   <td>            <p>     8478.10.0100    </p>   </td>   <td colspan="2">            <p>     Máquina apanhadora de cigarros    </p>   </td>  </tr></table>
+<table>
+<tr><td>07</td><td colspan="2">01</td><td colspan="3">8443.50.0100</td><td>máquina de rotogravura</td></tr>
+<tr><td colspan="2">08</td><td colspan="2">02</td><td>8478.10.9900</td><td colspan="2">Máquina de fabricar filtro</td></tr>
+<tr><td colspan="2">09</td><td colspan="2">01</td><td>8422.40.9900</td><td colspan="2">Máquina de fabricação e encarteradora</td></tr>
+<tr><td colspan="2">10</td><td colspan="2">09</td><td>8478.10.0100</td><td colspan="2">Máquina apanhadora de cigarros</td></tr>
+</table>
 
 Cláusula segunda
 

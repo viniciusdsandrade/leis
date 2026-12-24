@@ -31,7 +31,10 @@ Considerando a Resolução CIB/TO n° 27/2019, de 21 de março de 2019 e a Resol
 
 **Art. 1º** Fica transferido recursos do limite financeiro da média e alta complexidade - MAC do Estado do Tocantins, para o limite financeiro - MAC do município de Goiânia, no montante anual de R$ 1.200.000,00 (Um milhão e duzentos mil reais), correspondente ao pacto interestadual da PPI Assistencial, alocando-o temporariamente, no período de abril/2019 a março/2020, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>MUNICÍPIO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>170000</p></td><td><p>Gestão Estadual do Tocantins - TO</p></td><td><p>(1.200.000,00)</p></td></tr><tr><td><p>210000</p></td><td><p>Gestão municipal de Goiânia - GO</p></td><td><p>1.200.000,00</p></td></tr></table>
+| CÓDIGO | MUNICÍPIO | VALOR ANUAL |
+| --- | --- | --- |
+| 170000 | Gestão Estadual do Tocantins - TO | (1.200.000,00) |
+| 210000 | Gestão municipal de Goiânia - GO | 1.200.000,00 |
 
 **§ 1º** O município de Goiânia fará jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores descritos nos art. 1º desta Portaria.
 

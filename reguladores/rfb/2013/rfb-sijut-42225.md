@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42225/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42225/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42225"
-sha256_texto: "f2af6063959357415120ff5e2b1f9bd651a335e48553ef5e60f305d264ff774b"
+sha256_texto: "4a6cb3e6c3587d1069dbd0e6951cdd937c2ca6a3ad054251abc0c739319be3fb"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 17, de 23 de maio de 2013
@@ -35,4 +35,7 @@ RICARDO DE SOUZA MARTINS
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>10.755.713/0001-19</p>    </td>    <td>    <p>MOENDA DE    MINAS (RECIPIENTE NÃO-RETORNÁVEL)</p>    </td>    <td>    <p>De 376ml    até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>10.755.713/0001-19</p>    </td>    <td>    <p>MOENDA DE    MINAS OURO (RECIPIENTE NÃO-RETORNÁVEL)</p>    </td>    <td>    <p>De 376ml até    670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>N</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 10.755.713/0001-19 | MOENDA DE MINAS (RECIPIENTE NÃO-RETORNÁVEL) | De 376ml até 670ml | 2208.40.00 | N |
+| 10.755.713/0001-19 | MOENDA DE MINAS OURO (RECIPIENTE NÃO-RETORNÁVEL) | De 376ml até 670ml | 2208.40.00 | N |

@@ -27,14 +27,23 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>João P  Veloso Nogueira ME</p> </td> <td> <p>14.544.680/0001-19</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0892013, nome: DiaPDV, versão: 4.0, código MD-5: E901E2D7637A1428FC06F969CB3A69BB*DiaPDV</p> </td> </tr><tr><td> <p>GDS Soluções Ltda</p> </td> <td> <p>04.954.377/0001-30</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0872013, nome: GDFis -GDSystem Fiscal, versão: 2.13.1.1, código MD-5: C75D50351A6E35CDFDEC9C60013BCA98 *GDFISCAL</p> </td> </tr><tr><td> <p>RAD Informática Consultoria e Assessoria Ltda</p> </td> <td> <p>03.104.182/0001-39</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0792013, nome: RAD-GE, versão: 5.0, código MD-5: 45681A8AC8680456E097F332457A491A *RADPAFECF</p> </td> </tr><tr><td> <p>PCP Comércio de Produtos Informática Ltda</p> </td> <td> <p>01.866.765/0001-71</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0822013, nome: Sistema Prisma PAF-ECF, versão: 05/03.2013, código MD-5: 3D2F6FFD30E76F72254EAD1388E39BFD *Pafecf</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| João P Veloso Nogueira ME | 14.544.680/0001-19 | Laudo de Análise Funcional de PAF-ECF número POL0892013, nome: DiaPDV, versão: 4.0, código MD-5: E901E2D7637A1428FC06F969CB3A69BB\*DiaPDV |
+| GDS Soluções Ltda | 04.954.377/0001-30 | Laudo de Análise Funcional de PAF-ECF número POL0872013, nome: GDFis -GDSystem Fiscal, versão: 2.13.1.1, código MD-5: C75D50351A6E35CDFDEC9C60013BCA98 \*GDFISCAL |
+| RAD Informática Consultoria e Assessoria Ltda | 03.104.182/0001-39 | Laudo de Análise Funcional de PAF-ECF número POL0792013, nome: RAD-GE, versão: 5.0, código MD-5: 45681A8AC8680456E097F332457A491A \*RADPAFECF |
+| PCP Comércio de Produtos Informática Ltda | 01.866.765/0001-71 | Laudo de Análise Funcional de PAF-ECF número POL0822013, nome: Sistema Prisma PAF-ECF, versão: 05/03.2013, código MD-5: 3D2F6FFD30E76F72254EAD1388E39BFD \*Pafecf |
 
 2\. Instituto Filadélfia de Londrina – UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>E. S. A. Sistemas de Informática Ltda</p> </td> <td> <p>08.250.710/0001-81</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0062013, nome: ESTABIL PDV, versão: 02.00, código: MD-5: ADD9EE507A9B23073803429A3910182E</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| E. S. A. Sistemas de Informática Ltda | 08.250.710/0001-81 | Laudo de Análise Funcional de PAF-ECF número: IFL0062013, nome: ESTABIL PDV, versão: 02.00, código: MD-5: ADD9EE507A9B23073803429A3910182E |
 
 3\. Fundação Universidade Regional de Blumenau – FURB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>EDM Softwares Ltda</p> </td> <td> <p>82.930.678/0001-38</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número URB0132013, nome: EDMpdv, versão: 3.0.00-00, código MD-5: bd795dc1760328996937e24f95769ac4</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EDM Softwares Ltda | 82.930.678/0001-38 | Laudo de Análise Funcional de PAF-ECF número URB0132013, nome: EDMpdv, versão: 3.0.00-00, código MD-5: bd795dc1760328996937e24f95769ac4 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

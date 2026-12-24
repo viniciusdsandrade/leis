@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1007/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1007/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1007"
-sha256_texto: "5730d5298ecf1beba4205b7b795c180932115bc3c022a8a687e2ecde19c80d19"
+sha256_texto: "dc4f3d629212be93f25360438122ebb3a57f90b8dba72de9b12c9687264043b3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 15, de 28 de maio de 1996
@@ -27,6 +27,6 @@ Declara que fica acrescido à Tabela anexa ao Ato Declaratório nº 12, de 23 de
 
 CÓDIGO TIPI DESCRIÇÃO DO IPI-R$ UNIDADE PRODUTO/RECIPIENTE 2201.10 Águas Minerais, artifi- 10 ciais e águas gaseifi- III - Garrafa de plástico, não retornável De 361 a 660 ml 0,24 12
 
-<table>    <tbody>      <tr>        <td>            CÓDIGO TIPI         DESCRIÇÃO DO         IPI-R$  UNIDADE                      PRODUTO/RECIPIENTE        2201.10       Águas Minerais,  artifi-         10                      ciais e águas   gaseifi-                      cadas                III - Garrafa de plástico, não                      retornável                      De 361 a 660 ml        0,24       12          </td>      </tr>    </tbody>  </table>
+CÓDIGO TIPI DESCRIÇÃO DO IPI-R$ UNIDADE PRODUTO/RECIPIENTE 2201.10 Águas Minerais, artifi- 10 ciais e águas gaseifi- cadas III - Garrafa de plástico, não retornável De 361 a 660 ml 0,24 12
 
 EVERARDO MARCIEL

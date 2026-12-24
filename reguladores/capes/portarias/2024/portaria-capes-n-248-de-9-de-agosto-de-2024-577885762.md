@@ -23,7 +23,9 @@ A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR 
 
 **Art. 1º** Publicar a mudança de modalidade do programa de pós-graduação stricto sensu abaixo listado, de acordo com a solicitação realizada pela respectiva Instituição:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ÁREA DE AVALIAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO DE ENSINO</p></td>      <td rowspan="1" colspan="1"><p>SIGLA DA IES</p></td>      <td rowspan="1" colspan="1"><p>NOME DO PROGRAMA</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO PROGRAMA</p></td>      <td rowspan="1" colspan="1"><p>NÍVEIS</p></td>      <td rowspan="1" colspan="1"><p>NOVA MODALIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENGENHARIAS I</p></td>      <td rowspan="1" colspan="1"><p>UNIVERSIDADE FEDERAL DO RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>UFRJ</p></td>      <td rowspan="1" colspan="1"><p>ENGENHARIA AMBIENTAL</p></td>      <td rowspan="1" colspan="1"><p>31001017115P0</p></td>      <td rowspan="1" colspan="1"><p>MESTRADO</p></td>      <td rowspan="1" colspan="1"><p>ACADÊMICO</p></td>     </tr>    </tbody>   </table>
+| ÁREA DE AVALIAÇÃO | INSTITUIÇÃO DE ENSINO | SIGLA DA IES | NOME DO PROGRAMA | CÓDIGO DO PROGRAMA | NÍVEIS | NOVA MODALIDADE |
+| --- | --- | --- | --- | --- | --- | --- |
+| ENGENHARIAS I | UNIVERSIDADE FEDERAL DO RIO DE JANEIRO | UFRJ | ENGENHARIA AMBIENTAL | 31001017115P0 | MESTRADO | ACADÊMICO |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

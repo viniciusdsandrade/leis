@@ -29,12 +29,314 @@ PAULO GUEDES
 
 ## ANEXO I
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>23- Comércio e Serviços</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>13.064.028</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>54.886.922</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>23- Comércio e Serviços</p></td><td><p>67.950.950</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>13.064.028</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>54.886.922</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807- Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR ÓRGÃO</p></td></tr><tr><td><p>25000- Ministério da Economia</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495- Recursos do Orçamento de Investimento</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>67.950.950</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>67.950.950</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122 - Administração Geral</p></td><td><p>13.064.028</p></td></tr><tr><td><p>126 - Tecnologia da Informação</p></td><td><p>54.886.922</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>67.950.950</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>13.064.028</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>54.886.922</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>25289 - Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. - ABGF</p></td><td><p>1.778.000</p></td></tr><tr><td><p>25918 - Banco Nacional de Desenvolvimento Econômico e Social - BNDES</p></td><td><p>66.172.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>67.950.950</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>67.950.950</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td><td></td></tr><tr><td><p>UNIDADE: 25289 - Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. - ABGF</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>1.778.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.778.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122 - Administração Geral</p></td><td><p>854.000</p></td></tr><tr><td><p>126 - Tecnologia da Informação</p></td><td><p>924.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.778.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>1.778.000</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>854.000</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>924.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.778.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>1.778.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.778.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>1.778.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.778.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>1.778.000</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>1.778.000</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>1.778.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.778.000</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>1.778.000</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr></table>
+| Outras Alterações Orçamentárias |  |
+| --- | --- |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 23- Comércio e Serviços | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 122- Administração Geral | 13.064.028 |
+| 126- Tecnologia da Informação | 54.886.922 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 23- Comércio e Serviços | 67.950.950 |
+| 122- Administração Geral | 13.064.028 |
+| 126- Tecnologia da Informação | 54.886.922 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 0807- Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR ÓRGÃO |  |
+| 25000- Ministério da Economia | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495- Recursos do Orçamento de Investimento | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 67.950.950 |
+| 6.1.0.0.00.00 - Recursos Próprios | 67.950.950 |
+| 6.1.1.0.00.00 - Geração Própria | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| TOTAL DE RECEITAS CORRENTES | 67.950.950 |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |
+| ÓRGÃO: 25000 - Ministério da Economia |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 23 - Comércio e Serviços | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 122 - Administração Geral | 13.064.028 |
+| 126 - Tecnologia da Informação | 54.886.922 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 23 - Comércio e Serviços | 67.950.950 |
+| 122- Administração Geral | 13.064.028 |
+| 126- Tecnologia da Informação | 54.886.922 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |
+| 25289 - Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. - ABGF | 1.778.000 |
+| 25918 - Banco Nacional de Desenvolvimento Econômico e Social - BNDES | 66.172.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495 - Recursos do Orçamento de Investimento | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 67.950.950 |
+| 6.1.0.0.00.00 - Recursos Próprios | 67.950.950 |
+| 6.1.1.0.00.00 - Geração Própria | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| TOTAL DE RECEITAS CORRENTES | 67.950.950 |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |
+| ÓRGÃO: 25000 - Ministério da Economia |  |
+| UNIDADE: 25289 - Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. - ABGF |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 23 - Comércio e Serviços | 1.778.000 |
+| TOTAL GERAL | 1.778.000 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 122 - Administração Geral | 854.000 |
+| 126 - Tecnologia da Informação | 924.000 |
+| TOTAL GERAL | 1.778.000 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 23 - Comércio e Serviços | 1.778.000 |
+| 122- Administração Geral | 854.000 |
+| 126- Tecnologia da Informação | 924.000 |
+| TOTAL GERAL | 1.778.000 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 1.778.000 |
+| TOTAL GERAL | 1.778.000 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495 - Recursos do Orçamento de Investimento | 1.778.000 |
+| TOTAL GERAL | 1.778.000 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 1.778.000 |
+| 6.1.0.0.00.00 - Recursos Próprios | 1.778.000 |
+| 6.1.1.0.00.00 - Geração Própria | 1.778.000 |
+| TOTAL GERAL | 1.778.000 |
+| TOTAL DE RECEITAS CORRENTES | 1.778.000 |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25289 - Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. - ABGF</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0807</p></td><td><p>Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>1.778.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>23 122</p></td><td><p>0807 4102</p></td><td><p>Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>854.000</p></td></tr><tr><td><p>23 122</p></td><td><p>0807 4102 0001</p></td><td><p>Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>854.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>854.000</p></td></tr><tr><td><p>23 126</p></td><td><p>0807 4103</p></td><td><p>Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>924.000</p></td></tr><tr><td><p>23 126</p></td><td><p>0807 4103 0001</p></td><td><p>Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>924.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>924.000</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>1.778.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td><td></td></tr><tr><td><p>UNIDADE: 25918 - Banco Nacional de Desenvolvimento Econômico e Social - BNDES</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>66.172.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>66.172.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122 - Administração Geral</p></td><td><p>12.210.028</p></td></tr><tr><td><p>126 - Tecnologia da Informação</p></td><td><p>53.962.922</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>66.172.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>66.172.950</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>12.210.028</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>53.962.922</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>66.172.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>66.172.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>66.172.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>66.172.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>66.172.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>66.172.950</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>66.172.950</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>66.172.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>66.172.950</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>66.172.950</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25918 - Banco Nacional de Desenvolvimento Econômico e Social - BNDES</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0807</p></td><td><p>Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>66.172.950</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>23 122</p></td><td><p>0807 4101</p></td><td><p>Manutenção e Adequação de Bens Imóveis</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.347.016</p></td></tr><tr><td><p>23 122</p></td><td><p>0807 4101 0001</p></td><td><p>Manutenção e Adequação de Bens Imóveis - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.347.016</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>10.347.016</p></td></tr><tr><td><p>23 122</p></td><td><p>0807 4102</p></td><td><p>Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.863.012</p></td></tr><tr><td><p>23 122</p></td><td><p>0807 4102 0001</p></td><td><p>Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.863.012</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>1.863.012</p></td></tr><tr><td><p>23 126</p></td><td><p>0807 4103</p></td><td><p>Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>53.962.922</p></td></tr><tr><td><p>23 126</p></td><td><p>0807 4103 0001</p></td><td><p>Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>53.962.922</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>53.962.922</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>66.172.950</p><p></p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25289 - Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. - ABGF |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0807 | Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 1.778.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 23 122 | 0807 4102 | Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos |  |  |  |  |  |  | 854.000 |
+| 23 122 | 0807 4102 0001 | Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos - Nacional |  |  |  |  |  |  | 854.000 |
+|  |  |  | I | 4-INV | 2 | 90 | 0 | 495 | 854.000 |
+| 23 126 | 0807 4103 | Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento |  |  |  |  |  |  | 924.000 |
+| 23 126 | 0807 4103 0001 | Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento - Nacional |  |  |  |  |  |  | 924.000 |
+|  |  |  | I | 4-INV | 2 | 90 | 0 | 495 | 924.000 |
+| TOTAL - INVESTIMENTOS | 1.778.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25918 - Banco Nacional de Desenvolvimento Econômico e Social - BNDES |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 23 - Comércio e Serviços | 66.172.950 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 66.172.950 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 122 - Administração Geral | 12.210.028 |  |  |  |  |  |  |  |  |
+| 126 - Tecnologia da Informação | 53.962.922 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 66.172.950 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 23 - Comércio e Serviços | 66.172.950 |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 12.210.028 |  |  |  |  |  |  |  |  |
+| 126- Tecnologia da Informação | 53.962.922 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 66.172.950 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 66.172.950 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 66.172.950 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 66.172.950 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 66.172.950 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR RECEITA |  |  |  |  |  |  |  |  |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 66.172.950 |  |  |  |  |  |  |  |  |
+| 6.1.0.0.00.00 - Recursos Próprios | 66.172.950 |  |  |  |  |  |  |  |  |
+| 6.1.1.0.00.00 - Geração Própria | 66.172.950 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 66.172.950 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS CORRENTES | 66.172.950 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 25918 - Banco Nacional de Desenvolvimento Econômico e Social - BNDES |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0807 | Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 66.172.950 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 23 122 | 0807 4101 | Manutenção e Adequação de Bens Imóveis |  |  |  |  |  |  | 10.347.016 |
+| 23 122 | 0807 4101 0001 | Manutenção e Adequação de Bens Imóveis - Nacional |  |  |  |  |  |  | 10.347.016 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 10.347.016 |
+| 23 122 | 0807 4102 | Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos |  |  |  |  |  |  | 1.863.012 |
+| 23 122 | 0807 4102 0001 | Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos - Nacional |  |  |  |  |  |  | 1.863.012 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 1.863.012 |
+| 23 126 | 0807 4103 | Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento |  |  |  |  |  |  | 53.962.922 |
+| 23 126 | 0807 4103 0001 | Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento - Nacional |  |  |  |  |  |  | 53.962.922 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 53.962.922 |
+| TOTAL - INVESTIMENTOS | 66.172.950 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p></p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>23- Comércio e Serviços</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>13.064.028</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>54.886.922</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>23- Comércio e Serviços</p></td><td><p>67.950.950</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>13.064.028</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>54.886.922</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807- Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR ÓRGÃO</p></td></tr><tr><td><p>47000- Ministério do Planejamento, Desenvolvimento e Gestão</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495- Recursos do Orçamento de Investimento</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>67.950.950</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>67.950.950</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 47000 - Ministério do Planejamento, Desenvolvimento e Gestão</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122 - Administração Geral</p></td><td><p>13.064.028</p></td></tr><tr><td><p>126 - Tecnologia da Informação</p></td><td><p>54.886.922</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>67.950.950</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>13.064.028</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>54.886.922</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>47206 - Banco Nacional de Desenvolvimento Econômico e Social - BNDES</p></td><td><p>66.172.950</p></td></tr><tr><td><p>47216 - Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. - ABGF</p></td><td><p>1.778.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>67.950.950</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>67.950.950</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>67.950.950</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 47000 - Ministério do Planejamento, Desenvolvimento e Gestão</p></td><td></td></tr><tr><td><p>UNIDADE: 47206 - Banco Nacional de Desenvolvimento Econômico e Social - BNDES</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>66.172.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>66.172.950</p></td></tr><tr><td></td></tr></table>
+|  | Outras Alterações Orçamentárias |
+| --- | --- |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 23- Comércio e Serviços | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 122- Administração Geral | 13.064.028 |
+| 126- Tecnologia da Informação | 54.886.922 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 23- Comércio e Serviços | 67.950.950 |
+| 122- Administração Geral | 13.064.028 |
+| 126- Tecnologia da Informação | 54.886.922 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 0807- Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR ÓRGÃO |  |
+| 47000- Ministério do Planejamento, Desenvolvimento e Gestão | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495- Recursos do Orçamento de Investimento | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 67.950.950 |
+| 6.1.0.0.00.00 - Recursos Próprios | 67.950.950 |
+| 6.1.1.0.00.00 - Geração Própria | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| TOTAL DE RECEITAS CORRENTES | 67.950.950 |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |
+| ÓRGÃO: 47000 - Ministério do Planejamento, Desenvolvimento e Gestão |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 23 - Comércio e Serviços | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 122 - Administração Geral | 13.064.028 |
+| 126 - Tecnologia da Informação | 54.886.922 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 23 - Comércio e Serviços | 67.950.950 |
+| 122- Administração Geral | 13.064.028 |
+| 126- Tecnologia da Informação | 54.886.922 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |
+| 47206 - Banco Nacional de Desenvolvimento Econômico e Social - BNDES | 66.172.950 |
+| 47216 - Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. - ABGF | 1.778.000 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495 - Recursos do Orçamento de Investimento | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 67.950.950 |
+| 6.1.0.0.00.00 - Recursos Próprios | 67.950.950 |
+| 6.1.1.0.00.00 - Geração Própria | 67.950.950 |
+| TOTAL GERAL | 67.950.950 |
+| TOTAL DE RECEITAS CORRENTES | 67.950.950 |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |
+| ÓRGÃO: 47000 - Ministério do Planejamento, Desenvolvimento e Gestão |  |
+| UNIDADE: 47206 - Banco Nacional de Desenvolvimento Econômico e Social - BNDES |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 23 - Comércio e Serviços | 66.172.950 |
+| TOTAL GERAL | 66.172.950 |
 
-<table><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122 - Administração Geral</p></td><td><p>12.210.028</p></td></tr><tr><td><p>126 - Tecnologia da Informação</p></td><td><p>53.962.922</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>66.172.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>66.172.950</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>12.210.028</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>53.962.922</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>66.172.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>66.172.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>66.172.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>66.172.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>66.172.950</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>66.172.950</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>66.172.950</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>66.172.950</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>66.172.950</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>66.172.950</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 47000 - Ministério do Planejamento, Desenvolvimento e Gestão</p></td></tr><tr><td><p>UNIDADE: 47206 - Banco Nacional de Desenvolvimento Econômico e Social - BNDES</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0807</p></td><td><p>Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>66.172.950</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>23 122</p></td><td><p>0807 4101</p></td><td><p>Manutenção e Adequação de Bens Imóveis</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.347.016</p></td></tr><tr><td><p>23 122</p></td><td><p>0807 4101 0001</p></td><td><p>Manutenção e Adequação de Bens Imóveis - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.347.016</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>10.347.016</p></td></tr><tr><td><p>23 122</p></td><td><p>0807 4102</p></td><td><p>Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.863.012</p></td></tr><tr><td><p>23 122</p></td><td><p>0807 4102 0001</p></td><td><p>Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.863.012</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>1.863.012</p></td></tr><tr><td><p>23 126</p></td><td><p>0807 4103</p></td><td><p>Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>53.962.922</p></td></tr><tr><td><p>23 126</p></td><td><p>0807 4103 0001</p></td><td><p>Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>53.962.922</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>53.962.922</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>66.172.950</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 47000 - Ministério do Planejamento, Desenvolvimento e Gestão</p></td><td></td></tr><tr><td><p>UNIDADE: 47216 - Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. - ABGF</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>1.778.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.778.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>122 - Administração Geral</p></td><td><p>854.000</p></td></tr><tr><td><p>126 - Tecnologia da Informação</p></td><td><p>924.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.778.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>23 - Comércio e Serviços</p></td><td><p>1.778.000</p></td></tr><tr><td><p>122- Administração Geral</p></td><td><p>854.000</p></td></tr><tr><td><p>126- Tecnologia da Informação</p></td><td><p>924.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.778.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>1.778.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.778.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>1.778.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.778.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>1.778.000</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>1.778.000</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>1.778.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.778.000</p></td></tr><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>1.778.000</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 47000 - Ministério do Planejamento, Desenvolvimento e Gestão</p></td></tr><tr><td><p>UNIDADE: 47216 - Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. - ABGF</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0807</p></td><td><p>Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais</p></td><td><p>1.778.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>23 122</p></td><td><p>0807 4102</p></td><td><p>Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>854.000</p></td></tr><tr><td><p>23 122</p></td><td><p>0807 4102 0001</p></td><td><p>Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>854.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>854.000</p></td></tr><tr><td><p>23 126</p></td><td><p>0807 4103</p></td><td><p>Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>924.000</p></td></tr><tr><td><p>23 126</p></td><td><p>0807 4103 0001</p></td><td><p>Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>924.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>924.000</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>1.778.000</p></td></tr><tr><td></td><td></td></tr></table>
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 122 - Administração Geral | 12.210.028 |  |  |  |  |  |  |  |  |
+| 126 - Tecnologia da Informação | 53.962.922 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 66.172.950 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 23 - Comércio e Serviços | 66.172.950 |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 12.210.028 |  |  |  |  |  |  |  |  |
+| 126- Tecnologia da Informação | 53.962.922 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 66.172.950 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 66.172.950 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 66.172.950 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 66.172.950 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 66.172.950 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR RECEITA |  |  |  |  |  |  |  |  |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 66.172.950 |  |  |  |  |  |  |  |  |
+| 6.1.0.0.00.00 - Recursos Próprios | 66.172.950 |  |  |  |  |  |  |  |  |
+| 6.1.1.0.00.00 - Geração Própria | 66.172.950 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 66.172.950 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS CORRENTES | 66.172.950 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 47000 - Ministério do Planejamento, Desenvolvimento e Gestão |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 47206 - Banco Nacional de Desenvolvimento Econômico e Social - BNDES |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0807 | Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 66.172.950 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 23 122 | 0807 4101 | Manutenção e Adequação de Bens Imóveis |  |  |  |  |  |  | 10.347.016 |
+| 23 122 | 0807 4101 0001 | Manutenção e Adequação de Bens Imóveis - Nacional |  |  |  |  |  |  | 10.347.016 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 10.347.016 |
+| 23 122 | 0807 4102 | Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos |  |  |  |  |  |  | 1.863.012 |
+| 23 122 | 0807 4102 0001 | Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos - Nacional |  |  |  |  |  |  | 1.863.012 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 1.863.012 |
+| 23 126 | 0807 4103 | Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento |  |  |  |  |  |  | 53.962.922 |
+| 23 126 | 0807 4103 0001 | Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento - Nacional |  |  |  |  |  |  | 53.962.922 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 53.962.922 |
+| TOTAL - INVESTIMENTOS | 66.172.950 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 47000 - Ministério do Planejamento, Desenvolvimento e Gestão |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 47216 - Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. - ABGF |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 23 - Comércio e Serviços | 1.778.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.778.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 122 - Administração Geral | 854.000 |  |  |  |  |  |  |  |  |
+| 126 - Tecnologia da Informação | 924.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.778.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 23 - Comércio e Serviços | 1.778.000 |  |  |  |  |  |  |  |  |
+| 122- Administração Geral | 854.000 |  |  |  |  |  |  |  |  |
+| 126- Tecnologia da Informação | 924.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.778.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 1.778.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.778.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 1.778.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.778.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR RECEITA |  |  |  |  |  |  |  |  |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 1.778.000 |  |  |  |  |  |  |  |  |
+| 6.1.0.0.00.00 - Recursos Próprios | 1.778.000 |  |  |  |  |  |  |  |  |
+| 6.1.1.0.00.00 - Geração Própria | 1.778.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.778.000 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS CORRENTES | 1.778.000 |  |  |  |  |  |  |  |  |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 47000 - Ministério do Planejamento, Desenvolvimento e Gestão |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 47216 - Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A. - ABGF |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0807 | Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais | 1.778.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 23 122 | 0807 4102 | Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos |  |  |  |  |  |  | 854.000 |
+| 23 122 | 0807 4102 0001 | Manutenção e Adequação de Bens Móveis, Veículos, Máquinas e Equipamentos - Nacional |  |  |  |  |  |  | 854.000 |
+|  |  |  | I | 4-INV | 2 | 90 | 0 | 495 | 854.000 |
+| 23 126 | 0807 4103 | Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento |  |  |  |  |  |  | 924.000 |
+| 23 126 | 0807 4103 0001 | Manutenção e Adequação de Ativos de Informática, Informação e Teleprocessamento - Nacional |  |  |  |  |  |  | 924.000 |
+|  |  |  | I | 4-INV | 2 | 90 | 0 | 495 | 924.000 |
+| TOTAL - INVESTIMENTOS | 1.778.000 |  |  |  |  |  |  |  |  |

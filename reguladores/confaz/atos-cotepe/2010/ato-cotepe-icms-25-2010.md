@@ -25,7 +25,8 @@ Altera o Ato COTEPE/ICMS 07/10, que divulga relação das empresas nacionais que
 
 **Art. 1º** Incluir no rol de empresas constantes do Anexo Único do Ato COTEPE/ICMS 07/10 , de 7 de abril de 2010, a empresas abaixo relacionada e sediada no Estado do Rio de Janeiro:
 
-<table><tr><td>     <p>      <strong>       DS AIR TÁXI AÉREO    LTDA       </strong>                                         <strong>       (2)       </strong></p><p></p>                <p>      <strong>       CNPJ:      </strong>             36.177.426/0001-62       </p><p></p>                <p>      <strong>       I.E.:      </strong>             84088951       </p><p></p>                <p>             AV. AYRTON    SENNA, 2541 - RUA A - HANGAR 23-A       </p><p></p>                <p>             AEROPORTO    DE JACAREPAGUÁ                     <strong>        CEP:       </strong>       22775-001       </p><p></p>                <p>             RIO DE    JANEIRO                                           <strong>        ( RJ )       </strong>       </p><p></p>               </td>    <td>     <p>             IMPORTAÇÃO    DE AERONAVES, PEÇAS, PARTES, COMPONENTES E ACESSÓRIOS, MOTORES, TURBINAS,    EQUIPAMENTOS ELETRÔNICOS DE AERONAVES PARA USO NA PRÓPRIA FROTA.       </p><p></p>                <p>             P.A    997/CFA/2007.       </p><p></p>                <p>                     </p><p></p>               </td>   </tr></table>
+| **DS AIR TÁXI AÉREO LTDA (2)**<br>**CNPJ:** 36.177.426/0001-62<br>**I.E.:** 84088951<br>AV. AYRTON SENNA, 2541 - RUA A - HANGAR 23-A<br>AEROPORTO DE JACAREPAGUÁ **CEP:** 22775-001<br>RIO DE JANEIRO **( RJ )** | IMPORTAÇÃO DE AERONAVES, PEÇAS, PARTES, COMPONENTES E ACESSÓRIOS, MOTORES, TURBINAS, EQUIPAMENTOS ELETRÔNICOS DE AERONAVES PARA USO NA PRÓPRIA FROTA.<br>P.A 997/CFA/2007. |
+| --- | --- |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

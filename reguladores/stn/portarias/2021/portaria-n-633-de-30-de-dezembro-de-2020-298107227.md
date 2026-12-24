@@ -21,11 +21,33 @@ A SUBSECRETÁRIA DE RELAÇÕES FINANCEIRAS INTERGOVERNAMENTAIS DO TESOURO NACION
 
 **Art. 1º** Os valores da Receita Líquida Real - RLR dos entes que não assinaram o aditivo contratual referente ao art. 1º da Lei Complementar nº 156, de 28 de dezembro de 2016, e dos Municípios a serem utilizados como base de cálculo dos pagamentos a serem efetuados no mês de janeiro de 2021.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTADOS</p></td>      <td rowspan="1" colspan="1"><p>RLR 12 MESES</p></td>      <td rowspan="1" colspan="1"><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMAZONAS</p></td>      <td rowspan="1" colspan="1"><p>15.390.498.717,24</p></td>      <td rowspan="1" colspan="1"><p>1.282.541.559,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAHIA</p></td>      <td rowspan="1" colspan="1"><p>35.093.869.680,96</p></td>      <td rowspan="1" colspan="1"><p>2.924.489.140,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISTRITO FEDERAL</p></td>      <td rowspan="1" colspan="1"><p>19.973.624.733,48</p></td>      <td rowspan="1" colspan="1"><p>1.664.468.727,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARANHÃO</p></td>      <td rowspan="1" colspan="1"><p>15.844.689.483,24</p></td>      <td rowspan="1" colspan="1"><p>1.320.390.790,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RORAIMA</p></td>      <td rowspan="1" colspan="1"><p>4.002.729.145,20</p></td>      <td rowspan="1" colspan="1"><p>333.560.762,10</p></td>     </tr>    </tbody>   </table>
+|  |  | R$ 1,00 |
+| --- | --- | --- |
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| AMAZONAS | 15.390.498.717,24 | 1.282.541.559,77 |
+| BAHIA | 35.093.869.680,96 | 2.924.489.140,08 |
+| DISTRITO FEDERAL | 19.973.624.733,48 | 1.664.468.727,79 |
+| MARANHÃO | 15.844.689.483,24 | 1.320.390.790,27 |
+| RORAIMA | 4.002.729.145,20 | 333.560.762,10 |
 
 R$ 1,00
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>RLR 12 MESES</p></td>      <td rowspan="1" colspan="1"><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apucarana/PR</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bauru/SP</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Blumenau/SC</p></td>      <td rowspan="1" colspan="1"><p>852.137.272,20</p></td>      <td rowspan="1" colspan="1"><p>71.011.439,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campina Grande/PB</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caxias/MA</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coelho Neto/MA</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cristalina/GO</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diadema/SP</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guarapuava/PR</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juazeiro/BA</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maringá/PR</p></td>      <td rowspan="1" colspan="1"><p>1.223.535.225,48</p></td>      <td rowspan="1" colspan="1"><p>101.961.268,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mirador/PR</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serra/ES</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>      <td rowspan="1" colspan="1"><p>Faltam Dados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valinhos/SP</p></td>      <td rowspan="1" colspan="1"><p>463.444.299,84</p></td>      <td rowspan="1" colspan="1"><p>38.620.358,32</p></td>     </tr>    </tbody>   </table>
+| MUNICÍPIOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| --- | --- | --- |
+| Apucarana/PR | Faltam Dados | Faltam Dados |
+| Bauru/SP | Faltam Dados | Faltam Dados |
+| Blumenau/SC | 852.137.272,20 | 71.011.439,35 |
+| Campina Grande/PB | Faltam Dados | Faltam Dados |
+| Caxias/MA | Faltam Dados | Faltam Dados |
+| Coelho Neto/MA | Faltam Dados | Faltam Dados |
+| Cristalina/GO | Faltam Dados | Faltam Dados |
+| Diadema/SP | Faltam Dados | Faltam Dados |
+| Guarapuava/PR | Faltam Dados | Faltam Dados |
+| Juazeiro/BA | Faltam Dados | Faltam Dados |
+| Maringá/PR | 1.223.535.225,48 | 101.961.268,79 |
+| Mirador/PR | Faltam Dados | Faltam Dados |
+| Serra/ES | Faltam Dados | Faltam Dados |
+| Valinhos/SP | 463.444.299,84 | 38.620.358,32 |
 
 **§ 1º** A apuração da RLR dos Municípios se restringe àqueles que não foram relacionados no Anexo I ou no Anexo II da Portaria STN nº 738, de 23 de outubro de 2018, e que possuem contrato de refinanciamento de dívidas firmado com a União, ao amparo da Medida Provisória nº 2.185-35, de 24 de agosto de 2001, e/ou da Lei nº 8.727, de 5 de novembro de 1993.
 
@@ -33,7 +55,10 @@ R$ 1,00
 
 **Art. 2º** O valor da RLR calculado em decorrência de medida liminar obtida pelo Estado a ser utilizado como base de cálculo dos pagamentos efetuados no mês de janeiro de 2021, é:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTADOS</p></td>      <td rowspan="1" colspan="1"><p>RLR 12 MESES</p></td>      <td rowspan="1" colspan="1"><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BAHIA</p></td>      <td rowspan="1" colspan="1"><p>34.155.975.364,44</p></td>      <td rowspan="1" colspan="1"><p>2.846.331.280,37</p></td>     </tr>    </tbody>   </table>
+|  |  | R$ 1,00 |
+| --- | --- | --- |
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| BAHIA | 34.155.975.364,44 | 2.846.331.280,37 |
 
 **Art. 3º** A RLR é calculada a partir da receita realizada nos doze meses anteriores ao mês imediatamente anterior àquele que se está apurando. A RLR MÉDIA MENSAL corresponde à média aritmética simples dos doze meses usados no cálculo.
 

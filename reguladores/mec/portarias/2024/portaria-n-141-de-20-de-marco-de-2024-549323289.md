@@ -23,6 +23,9 @@ Homologar e tornar público o Resultado Final do Processo Seletivo Simplificado 
 
 Área de Estudo: MATEMÁTICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontuação Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>RABIGDONATARO RODRIGUES COSTA</p></td>      <td rowspan="1" colspan="1"><p>63,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>RAPHAEL DANTAS PINHO</p></td>      <td rowspan="1" colspan="1"><p>59,00</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nº de Inscrição | Candidato | Pontuação Final |
+| --- | --- | --- | --- |
+| 1º | 11 | RABIGDONATARO RODRIGUES COSTA | 63,60 |
+| 2º | 06 | RAPHAEL DANTAS PINHO | 59,00 |
 
 EDNALDO MIRANDA DE OLIVEIRA

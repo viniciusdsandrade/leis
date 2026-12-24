@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64183/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64183/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64183"
-sha256_texto: "0afe0f0c44b0f6ddced7378745400308194964bb737eeb10d857fdd1adc56a20"
+sha256_texto: "5a7609d27f4d388c49dfd93f6d60086e86a4273da54bf93b80ae4c6b0bae6816"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 39, de 12 de maio de 2015
@@ -25,7 +25,14 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL DO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANDERSON  			TIAGO DE CARVALHO SILVA</p>  		</td>  		<td>  			<p>055.370.717-54</p>  		</td>  		<td>  			<p>10074.720180/2015-24</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANTONIO  			LEANDRO BRAGA FREITAS</p>  		</td>  		<td>  			<p>125.692.387-75</p>  		</td>  		<td>  			<p>10074.720193/2015-01</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CARLOS  			EDUARDO SANTANA DA COSTA</p>  		</td>  		<td>  			<p>098.798.677-50</p>  		</td>  		<td>  			<p>10074.720160/2015-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GUSTAVO  			NERY VIEIRA JUNIOR</p>  		</td>  		<td>  			<p>119.794.487-79</p>  		</td>  		<td>  			<p>10074.720192/2015-59</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RENATA  			DE SOUZA TEIXEIRA DA FONSECA</p>  		</td>  		<td>  			<p>133.441.817-93</p>  		</td>  		<td>  			<p>10074.720185/2015-57</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THIAGO  			PEDROSA</p>  		</td>  		<td>  			<p>110.803.477-20</p>  		</td>  		<td>  			<p>10074.720201/2015-10</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| ANDERSON TIAGO DE CARVALHO SILVA | 055.370.717-54 | 10074.720180/2015-24 |
+| ANTONIO LEANDRO BRAGA FREITAS | 125.692.387-75 | 10074.720193/2015-01 |
+| CARLOS EDUARDO SANTANA DA COSTA | 098.798.677-50 | 10074.720160/2015-53 |
+| GUSTAVO NERY VIEIRA JUNIOR | 119.794.487-79 | 10074.720192/2015-59 |
+| RENATA DE SOUZA TEIXEIRA DA FONSECA | 133.441.817-93 | 10074.720185/2015-57 |
+| THIAGO PEDROSA | 110.803.477-20 | 10074.720201/2015-10 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

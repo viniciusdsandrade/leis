@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65840/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65840/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65840"
-sha256_texto: "c8e53dd3298a4714d27d7a73afecef7e451ba2517aec369594f16dd02c8a8e69"
+sha256_texto: "107e9c04abc8cbc8f9471b5d4f066160bfcd6357d5229af2744cac91e0340a39"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 93, de 3 de julho de 2015
@@ -25,6 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso das atribu
 
 Artigo único. A nulidade da ciência, realizada por meio dos Editais PER/DCOMP nºs 841 e 842, de 2015, desta Delegacia, relativa aos Despachos Decisórios referentes aos PER/Dcomps abaixo relacionados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF/CNPJ</p>  		</td>  		<td>  			<p>Nome  			Empresarial/Nome</p>  		</td>  		<td>  			<p>PER/Dcomp  			(vinte primeiras posições)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>500.786.310-68</p>  		</td>  		<td>  			<p>Ermilia  			Ferreira Caldeira</p>  		</td>  		<td>  			<p>30839.56644.250814.2.2.04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.448.362/0001-17</p>  		</td>  		<td>  			<p>GGB  			Particpações Ltda.</p>  		</td>  		<td>  			<p>17125.38918.081014.1.2.04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>146.829.310-91</p>  		</td>  		<td>  			<p>Luiz  			Carlos Sartor</p>  		</td>  		<td>  			<p>39874.60647.221014.2.2.04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>91.514.836/0001-60</p>  		</td>  		<td>  			<p>Tecnovidro  			Indústria de Vidros Ltda.   			</p>  		</td>  		<td>  			<p>34106.77468.011014.1.2.04  			15416.94787.011014.1.2.04 27058.45250.011014.1.2.04  			42344.76176.011014.1.2.04 04494.26055.011014.1.2.04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>92.528.058/0001-20</p>  		</td>  		<td>  			<p>Vinícola  			Miolo Ltda.</p>  		</td>  		<td>  			<p>36569.46713.230113.1.1.17  			14970.92151.180313.1.5.17 39448.79988.161107.1.2.04  			12486.21644.161107.1.2.04 01234.80281.190313.1.5.17</p>  		</td>  	</tr>  </table>
+| CPF/CNPJ | Nome Empresarial/Nome | PER/Dcomp (vinte primeiras posições) |
+| --- | --- | --- |
+| 500.786.310-68 | Ermilia Ferreira Caldeira | 30839.56644.250814.2.2.04 |
+| 15.448.362/0001-17 | GGB Particpações Ltda. | 17125.38918.081014.1.2.04 |
+| 146.829.310-91 | Luiz Carlos Sartor | 39874.60647.221014.2.2.04 |
+| 91.514.836/0001-60 | Tecnovidro Indústria de Vidros Ltda. | 34106.77468.011014.1.2.04 15416.94787.011014.1.2.04 27058.45250.011014.1.2.04 42344.76176.011014.1.2.04 04494.26055.011014.1.2.04 |
+| 92.528.058/0001-20 | Vinícola Miolo Ltda. | 36569.46713.230113.1.1.17 14970.92151.180313.1.5.17 39448.79988.161107.1.2.04 12486.21644.161107.1.2.04 01234.80281.190313.1.5.17 |
 
 LUIZ WESCHENFELDER

@@ -49,4 +49,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Opção</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>RJ</p></td><td><p>São João do Meriti</p></td><td><p>330510</p></td><td><p>6864651</p></td><td><p>19148</p></td><td><p>VIII</p></td><td><p>9 (nove)</p></td><td><p>82.03</p></td><td><p>25000.048953/2018-17</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Opção | Nº de Profissionais Médicos 24h | CÓD | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | São João do Meriti | 330510 | 6864651 | 19148 | VIII | 9 (nove) | 82.03 | 25000.048953/2018-17 | R$ 3.000.000,00 | Municipal |

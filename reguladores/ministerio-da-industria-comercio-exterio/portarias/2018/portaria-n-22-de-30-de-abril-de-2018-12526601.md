@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DO MINISTÉRIO DA INDÚSTRIA, C
 
 "XIV - Resolução CAMEX nº 27, de 24 de abril de 2018, publicada no D.O.U. de 25 de abril de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2823.00.10</p></td><td><p>Tipo anatase</p></td><td><p>2%</p></td><td><p>8.000 toneladas</p></td><td><p>24/04/2018 a 23/04/2019</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2823.00.10 | Tipo anatase | 2% | 8.000 toneladas | 24/04/2018 a 23/04/2019 |
 
 .................................
 

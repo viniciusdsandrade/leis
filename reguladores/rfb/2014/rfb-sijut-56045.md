@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56045/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56045/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56045"
-sha256_texto: "7921ce5638dc6709ff3d10c2516f650ae9c69f3dfeb22048b8ff34653ddf2939"
+sha256_texto: "19c6276171cb35d61369fcea1bda82a1cfd49af941e33b3ab1a48225aa5b2007"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 21, de 5 de setembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DE PONTA GROSSA – PR, no uso das atribuições q
 
 Artigo único. Declarar nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por vício no ato cadastral, conforme disposto no artigo 33, inciso II, da IN RFB nº 1.183/2011 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>L  			R DOS SANTOS OBRAS DE ACABAMENTOS IMOBILIÁRIOS</p>  		</td>  		<td>  			<p>18.296.455/0001-61</p>  		</td>  		<td>  			<p>13931.720251/2014-59</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO Nº |
+| --- | --- | --- |
+| L R DOS SANTOS OBRAS DE ACABAMENTOS IMOBILIÁRIOS | 18.296.455/0001-61 | 13931.720251/2014-59 |
 
 GUSTAVO LUIS HORN

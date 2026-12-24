@@ -33,7 +33,11 @@ ANDRÉ PEPITONE DA NÓBREGA
 
 Submódulo 5.6: Pesquisa e Desenvolvimento - P&D e Eficiência Energética - PEE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Revisão</p></td>      <td rowspan="1" colspan="1"><p>Motivo da revisão</p></td>      <td rowspan="1" colspan="1"><p>Instrumento de aprovação pela ANEEL</p></td>      <td rowspan="1" colspan="1"><p>Data de Vigência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.0</p></td>      <td rowspan="1" colspan="1"><p>Primeira versão aprovada</p><p>(após realização da AP 035/2016)</p></td>      <td rowspan="1" colspan="1"><p>Resolução Normativa nº 737/2016</p></td>      <td rowspan="1" colspan="1"><p>27/09/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1</p></td>      <td rowspan="1" colspan="1"><p>Primeira revisão aprovada (após realização da AP 75/2017)</p></td>      <td rowspan="1" colspan="1"><p>Resolução Normativa nº 830/2018</p></td>      <td rowspan="1" colspan="1"><p>23/10/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2</p></td>      <td rowspan="1" colspan="1"><p>Correção do recurso recolhido para o PROCEL (após realização da CP 40/2019)</p></td>      <td rowspan="1" colspan="1"><p>Resolução Normativa nº XXX/2021</p></td>      <td rowspan="1" colspan="1"><p>XX/0X/2021</p></td>     </tr>    </tbody>   </table>
+| Revisão | Motivo da revisão | Instrumento de aprovação pela ANEEL | Data de Vigência |
+| --- | --- | --- | --- |
+| 1.0 | Primeira versão aprovada<br>(após realização da AP 035/2016) | Resolução Normativa nº 737/2016 | 27/09/2016 |
+| 1.1 | Primeira revisão aprovada (após realização da AP 75/2017) | Resolução Normativa nº 830/2018 | 23/10/2018 |
+| 1.2 | Correção do recurso recolhido para o PROCEL (após realização da CP 40/2019) | Resolução Normativa nº XXX/2021 | XX/0X/2021 |
 
 1\. OBJETIVO
 
@@ -67,7 +71,22 @@ Tabela 1: Percentuais mínimos da ROL a investir (P&D e EE) e recolher (FNDCT, M
 
 Procel) pelas empresas de energia elétrica, por segmento (D, G e T).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa - Segmento</p></td>      <td rowspan="1" colspan="5"><p>Até 31/12/2022 (*)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>P&amp;D (% da ROL)</p></td>      <td rowspan="1" colspan="2"><p>EE (% da ROL)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ANEEL</p></td>      <td rowspan="1" colspan="1"><p>FNDCT</p></td>      <td rowspan="1" colspan="1"><p>MME</p></td>      <td rowspan="1" colspan="1"><p>ANEEL</p></td>      <td rowspan="1" colspan="1"><p>Procel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuição</p></td>      <td rowspan="1" colspan="1"><p>0,2</p></td>      <td rowspan="1" colspan="1"><p>0,2</p></td>      <td rowspan="1" colspan="1"><p>0,1</p></td>      <td rowspan="1" colspan="1"><p>0,4</p></td>      <td rowspan="1" colspan="1"><p>0,1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Geração</p></td>      <td rowspan="1" colspan="1"><p>0,4</p></td>      <td rowspan="1" colspan="1"><p>0,4</p></td>      <td rowspan="1" colspan="1"><p>0,2</p></td>      <td rowspan="1" colspan="2"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transmissão</p></td>      <td rowspan="1" colspan="1"><p>0,4</p></td>      <td rowspan="1" colspan="1"><p>0,4</p></td>      <td rowspan="1" colspan="1"><p>0,2</p></td>      <td rowspan="1" colspan="2"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa - Segmento</p></td>      <td rowspan="1" colspan="5"><p>A partir de 1º/01/2023 (*)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>P&amp;D (% da ROL)</p></td>      <td rowspan="1" colspan="2"><p>EE (% da ROL)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ANEEL</p></td>      <td rowspan="1" colspan="1"><p>FNDCT</p></td>      <td rowspan="1" colspan="1"><p>MME</p></td>      <td rowspan="1" colspan="1"><p>ANEEL</p></td>      <td rowspan="1" colspan="1"><p>Procel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuição</p></td>      <td rowspan="1" colspan="1"><p>0,3</p></td>      <td rowspan="1" colspan="1"><p>0,3</p></td>      <td rowspan="1" colspan="1"><p>0,15</p></td>      <td rowspan="1" colspan="1"><p>0,2</p></td>      <td rowspan="1" colspan="1"><p>0,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Geração</p></td>      <td rowspan="1" colspan="1"><p>0,4</p></td>      <td rowspan="1" colspan="1"><p>0,4</p></td>      <td rowspan="1" colspan="1"><p>0,2</p></td>      <td rowspan="1" colspan="2"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transmissão</p></td>      <td rowspan="1" colspan="1"><p>0,4</p></td>      <td rowspan="1" colspan="1"><p>0,4</p></td>      <td rowspan="1" colspan="1"><p>0,2</p></td>      <td rowspan="1" colspan="2"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Empresa - Segmento</td><td colspan="5">Até 31/12/2022 (*)</td></tr>
+<tr><td></td><td colspan="3">P&amp;D (% da ROL)</td><td colspan="2">EE (% da ROL)</td></tr>
+<tr><td></td><td>ANEEL</td><td>FNDCT</td><td>MME</td><td>ANEEL</td><td>Procel</td></tr>
+<tr><td>Distribuição</td><td>0,2</td><td>0,2</td><td>0,1</td><td>0,4</td><td>0,1</td></tr>
+<tr><td>Geração</td><td>0,4</td><td>0,4</td><td>0,2</td><td colspan="2">-</td></tr>
+<tr><td>Transmissão</td><td>0,4</td><td>0,4</td><td>0,2</td><td colspan="2">-</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Empresa - Segmento</td><td colspan="5">A partir de 1º/01/2023 (*)</td></tr>
+<tr><td></td><td colspan="3">P&amp;D (% da ROL)</td><td colspan="2">EE (% da ROL)</td></tr>
+<tr><td></td><td>ANEEL</td><td>FNDCT</td><td>MME</td><td>ANEEL</td><td>Procel</td></tr>
+<tr><td>Distribuição</td><td>0,3</td><td>0,3</td><td>0,15</td><td>0,2</td><td>0,05</td></tr>
+<tr><td>Geração</td><td>0,4</td><td>0,4</td><td>0,2</td><td colspan="2">-</td></tr>
+<tr><td>Transmissão</td><td>0,4</td><td>0,4</td><td>0,2</td><td colspan="2">-</td></tr>
+</table>
 
 (\*) Conforme disposto na Lei nº 9.991/2000.
 

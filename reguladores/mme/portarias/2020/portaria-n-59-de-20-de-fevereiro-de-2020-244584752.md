@@ -45,4 +45,9 @@ JOSÉ ROBERTO BUENO JUNIOR
 
 Métricas e Parâmetros do Critério Geral de Garantia de Suprimento
 
-<table><tr></tr><tr><td><p>Critério Geral de Garantia de Suprimento</p></td><td><p>Base Temporal</p></td></tr><tr><td><p>CVaR1%(ENS) £ 5% da demanda anual por energia do SIN</p></td><td><p>Anual</p></td></tr><tr><td><p>CVaR10%(CMO) £ 800 R$/MWh</p></td><td><p>Mensal</p></td></tr><tr><td><p>LOLP £ 5%</p></td><td><p>Anual</p></td></tr><tr><td><p>CVaR5%(PNS) £ 5% da demanda máxima instantânea do SIN</p></td><td><p>Mensal</p></td></tr></table>
+| Critério Geral de Garantia de Suprimento | Base Temporal |
+| --- | --- |
+| CVaR1%(ENS) £ 5% da demanda anual por energia do SIN | Anual |
+| CVaR10%(CMO) £ 800 R$/MWh | Mensal |
+| LOLP £ 5% | Anual |
+| CVaR5%(PNS) £ 5% da demanda máxima instantânea do SIN | Mensal |

@@ -35,7 +35,17 @@ FÍGADO: 24.09
 
 BAHIA
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 03 99 AL 05</p></td></tr><tr><td><p>I - membro: Bruno da Silveira Almeida, cirurgião geral, CRM 15730;</p></td></tr><tr><td><p>II - membro: Jorge Luiz Andrade Bastos, cirurgião geral, CRM 6248;</p></td></tr><tr><td><p>III - membro: André Luiz Aleluia da Silva, cirurgião geral, CRM 16638;</p></td></tr><tr><td><p>IV - membro: Eduardo Freitas Viana, cirurgião do aparelho digestivo, CRM 19881;</p></td></tr><tr><td><p>V - membro: Daniel Francisco Viriato dos Santos, cirurgião geral, CRM 19656.</p></td></tr></table>
+Nº do SNT 1 03 99 AL 05
+
+I - membro: Bruno da Silveira Almeida, cirurgião geral, CRM 15730;
+
+II - membro: Jorge Luiz Andrade Bastos, cirurgião geral, CRM 6248;
+
+III - membro: André Luiz Aleluia da Silva, cirurgião geral, CRM 16638;
+
+IV - membro: Eduardo Freitas Viana, cirurgião do aparelho digestivo, CRM 19881;
+
+V - membro: Daniel Francisco Viriato dos Santos, cirurgião geral, CRM 19656.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

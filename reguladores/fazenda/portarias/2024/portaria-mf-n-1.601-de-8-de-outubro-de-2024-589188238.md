@@ -29,7 +29,14 @@ FERNANDO HADDAD
 
 ## Anexo I — Redução no Anexo II do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000 Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>43.180</p></td>      <td rowspan="1" colspan="1"><p>86.360</p></td>      <td rowspan="1" colspan="1"><p>129.540</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>43.180</p></td>      <td rowspan="1" colspan="1"><p>86.360</p></td>      <td rowspan="1" colspan="1"><p>129.540</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>86.360</p></td>      <td rowspan="1" colspan="1"><p>172.720</p></td>      <td rowspan="1" colspan="1"><p>259.079</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>26000 Ministério da Educação</td><td>43.180</td><td>86.360</td><td>129.540</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>43.180</td><td>86.360</td><td>129.540</td></tr>
+<tr><td>Total</td><td>86.360</td><td>172.720</td><td>259.079</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -41,7 +48,18 @@ FERNANDO HADDAD
 
 ## Anexo II — Acréscimo ao Anexo II do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Fazenda</p></td>      <td rowspan="1" colspan="1"><p>133.333</p></td>      <td rowspan="1" colspan="1"><p>266.667</p></td>      <td rowspan="1" colspan="1"><p>400.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32396 Agência Nacional de Mineração*</p></td>      <td rowspan="1" colspan="1"><p>2.115</p></td>      <td rowspan="1" colspan="1"><p>4.229</p></td>      <td rowspan="1" colspan="1"><p>6.344</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35000 Ministério das Relações Exteriores</p></td>      <td rowspan="1" colspan="1"><p>59.239</p></td>      <td rowspan="1" colspan="1"><p>118.478</p></td>      <td rowspan="1" colspan="1"><p>177.718</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério da Integração e do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55000 Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome</p></td>      <td rowspan="1" colspan="1"><p>4.000</p></td>      <td rowspan="1" colspan="1"><p>8.000</p></td>      <td rowspan="1" colspan="1"><p>12.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56000 Ministério das Cidades</p></td>      <td rowspan="1" colspan="1"><p>83.333</p></td>      <td rowspan="1" colspan="1"><p>166.667</p></td>      <td rowspan="1" colspan="1"><p>250.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>302.021</p></td>      <td rowspan="1" colspan="1"><p>604.041</p></td>      <td rowspan="1" colspan="1"><p>906.062</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>25000 Ministério da Fazenda</td><td>133.333</td><td>266.667</td><td>400.000</td></tr>
+<tr><td>32396 Agência Nacional de Mineração*</td><td>2.115</td><td>4.229</td><td>6.344</td></tr>
+<tr><td>35000 Ministério das Relações Exteriores</td><td>59.239</td><td>118.478</td><td>177.718</td></tr>
+<tr><td>53000 Ministério da Integração e do Desenvolvimento Regional</td><td>20.000</td><td>40.000</td><td>60.000</td></tr>
+<tr><td>55000 Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome</td><td>4.000</td><td>8.000</td><td>12.000</td></tr>
+<tr><td>56000 Ministério das Cidades</td><td>83.333</td><td>166.667</td><td>250.000</td></tr>
+<tr><td>Total</td><td>302.021</td><td>604.041</td><td>906.062</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -51,11 +69,22 @@ FERNANDO HADDAD
 
 4\. Exclui despesas ressalvadas nos termos do § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e do § 18, do art. 71 da Lei nº 14.791, de 29 de dezembro de 2023.
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>(*)</p></td>      <td rowspan="1" colspan="1"><p>Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019.</p></td>     </tr>    </tbody>   </table>
+| (\*) | Unidade com prerrogativas de órgão setorial de acordo com o § 1º do art. 3º da Lei nº 13.848, de 25 de junho de 2019. |
+| --- | --- |
 
 ## Anexo III — Acréscimo ao Anexo II-C do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS DO PAC (RP3), NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22000 Ministério da Agricultura e Pecuária</p></td>      <td rowspan="1" colspan="1"><p>9.032</p></td>      <td rowspan="1" colspan="1"><p>18.064</p></td>      <td rowspan="1" colspan="1"><p>27.096</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000 Ministério dos Transportes</p></td>      <td rowspan="1" colspan="1"><p>175.135</p></td>      <td rowspan="1" colspan="1"><p>350.270</p></td>      <td rowspan="1" colspan="1"><p>525.404</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>37.213</p></td>      <td rowspan="1" colspan="1"><p>74.427</p></td>      <td rowspan="1" colspan="1"><p>111.640</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56000 Ministério das Cidades</p></td>      <td rowspan="1" colspan="1"><p>33.333</p></td>      <td rowspan="1" colspan="1"><p>66.667</p></td>      <td rowspan="1" colspan="1"><p>100.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68000 Ministério de Portos e Aeroportos</p></td>      <td rowspan="1" colspan="1"><p>21.000</p></td>      <td rowspan="1" colspan="1"><p>42.000</p></td>      <td rowspan="1" colspan="1"><p>63.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>275.713</p></td>      <td rowspan="1" colspan="1"><p>551.427</p></td>      <td rowspan="1" colspan="1"><p>827.140</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>22000 Ministério da Agricultura e Pecuária</td><td>9.032</td><td>18.064</td><td>27.096</td></tr>
+<tr><td>39000 Ministério dos Transportes</td><td>175.135</td><td>350.270</td><td>525.404</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>37.213</td><td>74.427</td><td>111.640</td></tr>
+<tr><td>56000 Ministério das Cidades</td><td>33.333</td><td>66.667</td><td>100.000</td></tr>
+<tr><td>68000 Ministério de Portos e Aeroportos</td><td>21.000</td><td>42.000</td><td>63.000</td></tr>
+<tr><td>Total</td><td>275.713</td><td>551.427</td><td>827.140</td></tr>
+</table>
 
 1\. Pagamentos do PAC (IRP3) relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -67,7 +96,12 @@ FERNANDO HADDAD
 
 Acréscimo ao Anexo IV do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DE EMENDAS INDIVIDUAIS (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 6) E DE BANCADA ESTADUAL (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 7), DE EXECUÇÃO OBRIGATÓRIA (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emendas Impositivas de Bancada</p></td>      <td rowspan="1" colspan="1"><p>51.188</p></td>      <td rowspan="1" colspan="1"><p>102.375</p></td>      <td rowspan="1" colspan="1"><p>153.563</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>Emendas Impositivas de Bancada</td><td>51.188</td><td>102.375</td><td>153.563</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -75,7 +109,12 @@ Acréscimo ao Anexo IV do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALOR
 
 Acréscimo ao Anexo V do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DE EMENDAS DE COMISSÃO (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 8), NAS FONTES TESOURO ESPECIFICADAS (1)(2)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emendas de Comissão</p></td>      <td rowspan="1" colspan="1"><p>40.188</p></td>      <td rowspan="1" colspan="1"><p>80.376</p></td>      <td rowspan="1" colspan="1"><p>120.564</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>Emendas de Comissão</td><td>40.188</td><td>80.376</td><td>120.564</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 

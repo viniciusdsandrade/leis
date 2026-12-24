@@ -29,7 +29,13 @@ Inclui no certificado digital a informação de como foi realizada a identifica�
 
 7.1.4.1. O nome do titular do certificado, constante do campo*"Subject"*, deverá adotar o*"Distinguished Name"*(DN) do padrão ITU X.500/ISSO 9594, como exemplo, da seguinte forma:
 
-<table><tr></tr><tr><td><p>C</p></td><td><p>= BR</p></td></tr><tr><td><p>O</p></td><td><p>= ICP-Brasil</p></td></tr><tr><td><p>OU</p></td><td><p>= nome da AC emitente</p></td></tr><tr><td><p>OU</p></td><td><p>= CNPJ da AR que realizou a identificação presencial; ou CNPJ da AR cujo AGR operou videoconferência para emissão do certificado; ou, ainda, a expressão "Renovação Eletrônica", para os casos de renovação online com certificado digital válido</p></td></tr><tr><td><p>OU</p></td><td><p>= Tipo de identificação utilizada (presencial, videoconferência ou certificado digital)</p></td></tr><tr><td><p>CN</p></td><td><p>= nome do titular do certificado em certificado de pessoa física; em um certificado de pessoa jurídica, deverá conter o nome empresarial constante do Cadastro Nacional de Pessoa Jurídica (CNPJ); em um certificado de equipamento ou aplicação, o identificador CN deverá conter o URL correspondente ou o nome da aplicação</p></td></tr></table>
+| C | = BR |
+| --- | --- |
+| O | = ICP-Brasil |
+| OU | = nome da AC emitente |
+| OU | = CNPJ da AR que realizou a identificação presencial; ou CNPJ da AR cujo AGR operou videoconferência para emissão do certificado; ou, ainda, a expressão "Renovação Eletrônica", para os casos de renovação online com certificado digital válido |
+| OU | = Tipo de identificação utilizada (presencial, videoconferência ou certificado digital) |
+| CN | = nome do titular do certificado em certificado de pessoa física; em um certificado de pessoa jurídica, deverá conter o nome empresarial constante do Cadastro Nacional de Pessoa Jurídica (CNPJ); em um certificado de equipamento ou aplicação, o identificador CN deverá conter o URL correspondente ou o nome da aplicação |
 
 .........................................................................................................................................
 

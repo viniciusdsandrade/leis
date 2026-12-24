@@ -39,11 +39,29 @@ TABELA DE INFRAÇÕES
 
 (VALOR DAS MULTAS PESSOA FÍSICA, EXPRESSO EM REAL)
 
-<table><tr></tr><tr><td><p>CÓDIGO BRASILEIRO DE AERONÁUTICA ART. 302</p><p>I - INFRAÇÕES REFERENTES AO USO DAS AERONAVES</p></td></tr><tr><td><p>COD</p></td><td><p></p></td><td><p>P. FÍSICA</p></td></tr><tr><td><p>......</p></td><td><p>......</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ADC</p></td><td><p>"c) Utilizar ou empregar aeronave em desacordo com as prescrições dos respectivos certificados ou com estes vencidos; (casos não enquadrados pela definição de TACA Pax)" (NR)</p></td><td><p>......</p></td><td><p>......</p></td><td><p>......</p></td></tr><tr><td><p>ADC</p></td><td><p>"c.1) Utilizar ou empregar aeronave em desacordo com as prescrições dos respectivos certificados ou com estes vencidos, realizando Transporte Aéreo Clandestino de Passageiro - TACA Pax;" (NR)</p></td><td><p>"12.000"</p><p>(NR)</p></td><td><p>"21.000"</p><p>(NR)</p></td><td><p>"30.000"</p><p>(NR)</p></td></tr><tr><td><p>......</p></td><td><p>......</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>AAD</p></td><td><p>"f) Utilizar ou empregar aeronave na execução de atividade diferente daquela para a qual se achar licenciada; (casos não enquadrados pela definição de TACA Pax)" (NR)</p></td><td><p>......</p></td><td><p>......</p></td><td><p>......</p></td></tr><tr><td><p>AAD</p></td><td><p>"f.1) Utilizar ou empregar aeronave na execução de atividade diferente daquela para a qual se achar licenciada, realizando Transporte Aéreo Clandestino de Passageiro - TACA Pax;" (NR)</p></td><td><p>"12.000"</p><p>(NR)</p></td><td><p>"21.000"</p><p>(NR)</p></td><td><p>"30.000"</p><p>(NR)</p></td></tr><tr><td><p>.....</p></td><td><p>.....</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO BRASILEIRO DE AERONÁUTICA ART. 302<br>I - INFRAÇÕES REFERENTES AO USO DAS AERONAVES |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| COD |  | P. FÍSICA |  |  |
+| ...... | ...... |  |  |  |
+| ADC | "c) Utilizar ou empregar aeronave em desacordo com as prescrições dos respectivos certificados ou com estes vencidos; (casos não enquadrados pela definição de TACA Pax)" (NR) | ...... | ...... | ...... |
+| ADC | "c.1) Utilizar ou empregar aeronave em desacordo com as prescrições dos respectivos certificados ou com estes vencidos, realizando Transporte Aéreo Clandestino de Passageiro - TACA Pax;" (NR) | "12.000"<br>(NR) | "21.000"<br>(NR) | "30.000"<br>(NR) |
+| ...... | ...... |  |  |  |
+| AAD | "f) Utilizar ou empregar aeronave na execução de atividade diferente daquela para a qual se achar licenciada; (casos não enquadrados pela definição de TACA Pax)" (NR) | ...... | ...... | ...... |
+| AAD | "f.1) Utilizar ou empregar aeronave na execução de atividade diferente daquela para a qual se achar licenciada, realizando Transporte Aéreo Clandestino de Passageiro - TACA Pax;" (NR) | "12.000"<br>(NR) | "21.000"<br>(NR) | "30.000"<br>(NR) |
+| ..... | ..... |  |  |  |
 
 .........................................
 
-<table><tr></tr><tr><td><p>V - INFRAÇÕES IMPUTÁVEIS A PESSOAS NATURAIS OU JURÍDICAS NÃO COMPREENDIDAS NOS GRUPOS ANTERIORES</p></td></tr><tr><td><p>COD</p></td><td><p></p></td><td><p>P. FÍSICA</p></td></tr><tr><td><p>......</p></td><td><p>......</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>EST</p></td><td><p>"a) Executar ou utilizar serviços técnicos de manutenção modificação ou reparos de aeronaves e de seus componentes, em oficina não-homologada;" (Manutenção Aeronáutica Clandestina) (NR)</p></td><td><p>"20.000" (NR)</p></td><td><p>"35.000" (NR)</p></td><td><p>"50.000" (NR)</p></td></tr><tr><td><p>......</p></td><td><p>......</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>CSM</p></td><td><p>"c) Executar serviços de manutenção ou de Reparação de aeronave e de seus componentes, sem autorização do órgão competente; (Manutenção Aeronáutica Clandestina)" (NR)</p></td><td><p>"20.000" (NR)</p></td><td><p>"35.000" (NR)</p></td><td><p>"50.000" (NR)</p></td></tr><tr><td><p>......</p></td><td><p>......</p></td><td></td><td></td><td></td></tr><tr><td><p>ESA</p></td><td><p>"h.1) Explorar serviços aéreos sem concessão ou autorização, realizando Transporte Aéreo Clandestino de Passageiro - TACA Pax;" (NR)</p></td><td><p>"20.000"</p><p>(NR)</p></td><td><p>"35.000"</p><p>(NR)</p></td><td><p>"50.000"</p><p>(NR)</p></td></tr><tr><td><p>.....</p></td><td><p>.....</p></td><td></td><td></td><td></td></tr></table>
+| V - INFRAÇÕES IMPUTÁVEIS A PESSOAS NATURAIS OU JURÍDICAS NÃO COMPREENDIDAS NOS GRUPOS ANTERIORES |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| COD |  | P. FÍSICA |  |  |
+| ...... | ...... |  |  |  |
+| EST | "a) Executar ou utilizar serviços técnicos de manutenção modificação ou reparos de aeronaves e de seus componentes, em oficina não-homologada;" (Manutenção Aeronáutica Clandestina) (NR) | "20.000" (NR) | "35.000" (NR) | "50.000" (NR) |
+| ...... | ...... |  |  |  |
+| CSM | "c) Executar serviços de manutenção ou de Reparação de aeronave e de seus componentes, sem autorização do órgão competente; (Manutenção Aeronáutica Clandestina)" (NR) | "20.000" (NR) | "35.000" (NR) | "50.000" (NR) |
+| ...... | ...... |  |  |  |
+| ESA | "h.1) Explorar serviços aéreos sem concessão ou autorização, realizando Transporte Aéreo Clandestino de Passageiro - TACA Pax;" (NR) | "20.000"<br>(NR) | "35.000"<br>(NR) | "50.000"<br>(NR) |
+| ..... | ..... |  |  |  |
 
 .........................................
 
@@ -53,19 +71,49 @@ TABELA DE INFRAÇÕES
 
 (VALOR DAS MULTAS PESSOA JURÍDICA, EXPRESSO EM REAL)
 
-<table><tr></tr><tr><td><p>CÓDIGO BRASILEIRO DE AERONÁUTICA ART. 302</p><p>I - INFRAÇÕES REFERENTES AO USO DAS AERONAVES</p></td></tr><tr><td><p>COD</p></td><td><p></p></td><td><p>P JURÍDICA</p></td></tr><tr><td><p>...</p></td><td><p>...</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ADC</p></td><td><p>"c) Utilizar ou empregar aeronave em desacordo com as prescrições dos respectivos certificados ou com estes vencidos; (casos não enquadrados pela definição de TACA Pax)" (NR)</p></td><td><p>......</p></td><td><p>......</p></td><td><p>......</p></td></tr><tr><td><p>ADC</p></td><td><p>"c.1) Utilizar ou empregar aeronave em desacordo com as prescrições dos respectivos certificados ou com estes vencidos, realizando Transporte Aéreo Clandestino de Passageiro - TACA Pax;" (NR)</p></td><td><p>"20.000"</p><p>(NR)</p></td><td><p>"35.000"</p><p>(NR)</p></td><td><p>"50.000"</p><p>(NR)</p></td></tr><tr><td><p>...</p></td><td><p>...</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>AAD</p></td><td><p>"f) Utilizar ou empregar aeronave na execução de atividade diferente daquela para a qual se achar licenciada; (casos não enquadrados pela definição de TACA Pax)" (NR)</p></td><td><p>......</p></td><td><p>......</p></td><td><p>......</p></td></tr><tr><td><p>AAD</p></td><td><p>"f.1) Utilizar ou empregar aeronave na execução de atividade diferente daquela para a qual se achar licenciada, realizando Transporte Aéreo Clandestino de Passageiro - TACA Pax;"</p></td><td><p>"60.000"</p><p>(NR)</p></td><td><p>"105.000"</p><p>(NR)</p></td><td><p>"150.000"</p><p>(NR)</p></td></tr><tr><td><p>.....</p></td><td><p>.....</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO BRASILEIRO DE AERONÁUTICA ART. 302<br>I - INFRAÇÕES REFERENTES AO USO DAS AERONAVES |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| COD |  | P JURÍDICA |  |  |
+| ... | ... |  |  |  |
+| ADC | "c) Utilizar ou empregar aeronave em desacordo com as prescrições dos respectivos certificados ou com estes vencidos; (casos não enquadrados pela definição de TACA Pax)" (NR) | ...... | ...... | ...... |
+| ADC | "c.1) Utilizar ou empregar aeronave em desacordo com as prescrições dos respectivos certificados ou com estes vencidos, realizando Transporte Aéreo Clandestino de Passageiro - TACA Pax;" (NR) | "20.000"<br>(NR) | "35.000"<br>(NR) | "50.000"<br>(NR) |
+| ... | ... |  |  |  |
+| AAD | "f) Utilizar ou empregar aeronave na execução de atividade diferente daquela para a qual se achar licenciada; (casos não enquadrados pela definição de TACA Pax)" (NR) | ...... | ...... | ...... |
+| AAD | "f.1) Utilizar ou empregar aeronave na execução de atividade diferente daquela para a qual se achar licenciada, realizando Transporte Aéreo Clandestino de Passageiro - TACA Pax;" | "60.000"<br>(NR) | "105.000"<br>(NR) | "150.000"<br>(NR) |
+| ..... | ..... |  |  |  |
 
 .........................................
 
-<table><tr></tr><tr><td><p>III - INFRAÇÕES IMPUTÁVEIS À CONCESSIONÁRIA OU PERMISSIONÁRIA DE SERVIÇOS AÉREOS</p></td></tr><tr><td><p>COD</p></td><td><p></p></td><td><p>P JURÍDICA</p></td></tr><tr><td><p>...</p></td><td><p>...</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SAN</p></td><td><p>"f) Explorar qualquer modalidade de serviço aéreo para a qual não esteja devidamente autorizado; (casos não enquadrados pela definição de TACA Pax)" (NR)</p></td><td><p>......</p></td><td><p>......</p></td><td><p>......</p></td></tr><tr><td><p>SAN</p></td><td><p>"f.1) Explorar qualquer modalidade de serviço aéreo para a qual não esteja devidamente autorizado, realizando Transporte Aéreo Clandestino de Passageiro - TACA Pax;" (NR)</p></td><td><p>"80.000"</p><p>(NR)</p></td><td><p>"140.000"</p><p>(NR)</p></td><td><p>"200.000"</p><p>(NR)</p></td></tr><tr><td><p>.....</p></td><td><p>.....</p></td><td></td><td></td><td></td></tr></table>
+| III - INFRAÇÕES IMPUTÁVEIS À CONCESSIONÁRIA OU PERMISSIONÁRIA DE SERVIÇOS AÉREOS |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| COD |  | P JURÍDICA |  |  |
+| ... | ... |  |  |  |
+| SAN | "f) Explorar qualquer modalidade de serviço aéreo para a qual não esteja devidamente autorizado; (casos não enquadrados pela definição de TACA Pax)" (NR) | ...... | ...... | ...... |
+| SAN | "f.1) Explorar qualquer modalidade de serviço aéreo para a qual não esteja devidamente autorizado, realizando Transporte Aéreo Clandestino de Passageiro - TACA Pax;" (NR) | "80.000"<br>(NR) | "140.000"<br>(NR) | "200.000"<br>(NR) |
+| ..... | ..... |  |  |  |
 
 .........................................
 
-<table><tr></tr><tr><td><p>IV - INFRAÇÕES IMPUTÁVEIS À EMPRESAS DE MANUTENÇÃO, REPARAÇÃO OU DISTRIBUIÇÃO DE AERONAVES E SEUS COMPONENTES</p></td></tr><tr><td><p>COD</p></td><td><p></p></td><td><p>P JURÍDICA</p></td></tr><tr><td><p>...</p></td><td><p>...</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ICC</p></td><td><p>"b) Inobservar termos e condições constantes dos certificados de homologação e respectivos adendos; (casos não enquadrados pela definição de MACA)" (NR)</p></td><td><p>......</p></td><td><p>......</p></td><td><p>......</p></td></tr><tr><td><p>ICC</p></td><td><p>"b.1) Inobservar termos e condições constantes dos certificados de homologação e respectivos adendos, realizando manutenção aeronáutica clandestina - MACA;" (NR)</p></td><td><p>"24.000"</p><p>(NR)</p></td><td><p>"42.000"</p><p>(NR)</p></td><td><p>"60.000"</p><p>(NR)</p></td></tr><tr><td><p>.....</p></td><td><p>.....</p></td><td></td><td></td><td></td></tr></table>
+| IV - INFRAÇÕES IMPUTÁVEIS À EMPRESAS DE MANUTENÇÃO, REPARAÇÃO OU DISTRIBUIÇÃO DE AERONAVES E SEUS COMPONENTES |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| COD |  | P JURÍDICA |  |  |
+| ... | ... |  |  |  |
+| ICC | "b) Inobservar termos e condições constantes dos certificados de homologação e respectivos adendos; (casos não enquadrados pela definição de MACA)" (NR) | ...... | ...... | ...... |
+| ICC | "b.1) Inobservar termos e condições constantes dos certificados de homologação e respectivos adendos, realizando manutenção aeronáutica clandestina - MACA;" (NR) | "24.000"<br>(NR) | "42.000"<br>(NR) | "60.000"<br>(NR) |
+| ..... | ..... |  |  |  |
 
 ......................................
 
-<table><tr></tr><tr><td><p>VII - INFRAÇÕES IMPUTÁVEIS A PESSOAS NATURAIS OU JURÍDICAS NÃO COMPREENDIDAS NOS GRUPOS ANTERIORES</p></td></tr><tr><td><p>COD</p></td><td><p></p></td><td><p>P JURÍDICA</p></td></tr><tr><td><p>EST</p></td><td><p>"a) Executar ou utilizar serviços técnicos de manutenção modificação ou reparos de aeronaves e de seus componentes em oficinas não-homologada; (Manutenção Aeronáutica Clandestina)" (NR)</p></td><td><p>"40.000 "(NR)</p></td><td><p>"70.000 "(NR)</p></td><td><p>"100.000" (NR)</p></td></tr><tr><td><p>.....</p></td><td><p>.....</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>CSM</p></td><td><p>"c) Executar serviços de manutenção ou de reparação de aeronave e de seus componentes, sem autorização do órgão competente; (Manutenção Aeronáutica Clandestina)" (NR)</p></td><td><p>"60.000" (NR)</p></td><td><p>"105.000" (NR)</p></td><td><p>"150.000" (NR)</p></td></tr><tr><td><p>.....</p></td><td><p>.....</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ESA</p></td><td><p>"i) Explorar serviços aéreos sem concessão ou autorização; (casos não enquadrados pela definição de TACA Pax)" (NR)</p></td><td><p>......</p></td><td><p>......</p></td><td><p>......</p></td></tr><tr><td><p>ESA</p></td><td><p>"i.1) Explorar serviços aéreos sem concessão ou autorização, realizando Transporte Aéreo Clandestino de Passageiro - TACA Pax;" (NR)</p></td><td><p>"80.000"</p><p>(NR)</p></td><td><p>"140.000"</p><p>(NR)</p></td><td><p>"200.000"</p><p>(NR)</p></td></tr><tr><td><p>.....</p></td><td><p>.....</p></td><td></td><td></td><td></td></tr></table>
+| VII - INFRAÇÕES IMPUTÁVEIS A PESSOAS NATURAIS OU JURÍDICAS NÃO COMPREENDIDAS NOS GRUPOS ANTERIORES |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| COD |  | P JURÍDICA |  |  |
+| EST | "a) Executar ou utilizar serviços técnicos de manutenção modificação ou reparos de aeronaves e de seus componentes em oficinas não-homologada; (Manutenção Aeronáutica Clandestina)" (NR) | "40.000 "(NR) | "70.000 "(NR) | "100.000" (NR) |
+| ..... | ..... |  |  |  |
+| CSM | "c) Executar serviços de manutenção ou de reparação de aeronave e de seus componentes, sem autorização do órgão competente; (Manutenção Aeronáutica Clandestina)" (NR) | "60.000" (NR) | "105.000" (NR) | "150.000" (NR) |
+| ..... | ..... |  |  |  |
+| ESA | "i) Explorar serviços aéreos sem concessão ou autorização; (casos não enquadrados pela definição de TACA Pax)" (NR) | ...... | ...... | ...... |
+| ESA | "i.1) Explorar serviços aéreos sem concessão ou autorização, realizando Transporte Aéreo Clandestino de Passageiro - TACA Pax;" (NR) | "80.000"<br>(NR) | "140.000"<br>(NR) | "200.000"<br>(NR) |
+| ..... | ..... |  |  |  |
 
 **Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
 

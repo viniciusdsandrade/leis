@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45231/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45231/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45231"
-sha256_texto: "8cefee46a1ace3ef5ed10f37c1b183291c308d44eaed5a137693c9769a633f0f"
+sha256_texto: "ad372468f69a30ace2be726caede0ea287eb8632b9c7ffa2e86e6123de19ae22"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 12, de 22 de agosto de 2013
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no 
 
 Art. 1°.INCLUIR no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p> CPF</p>    </td>    <td>    <p>Interessado</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>676.395.180-91</p>    </td>    <td>    <p>ALEXANDRE    GOETTEMS</p>    </td>    <td>    <p>10521.720747/2013-85</p>    </td>   </tr>  </table>
+| CPF | Interessado | Processo |
+| --- | --- | --- |
+| 676.395.180-91 | ALEXANDRE GOETTEMS | 10521.720747/2013-85 |
 
 Art. 2º.CANCELAR a inscrição no Registro de Ajudante de Despachante Aduaneiro, em razão da inclusão no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Inscrição</p>    </td>    <td>    <p>Processo</p>    </td>    <td>    <p>Interessado</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>10A.01.280</p>    </td>    <td>    <p>11080.009251/98-29</p>    </td>    <td>    <p>ALEXANDRE GOETTEMS </p>    </td>    <td>    <p>676.395.180-91</p>    </td>   </tr>  </table>
+| Inscrição | Processo | Interessado | CPF |
+| --- | --- | --- | --- |
+| 10A.01.280 | 11080.009251/98-29 | ALEXANDRE GOETTEMS | 676.395.180-91 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

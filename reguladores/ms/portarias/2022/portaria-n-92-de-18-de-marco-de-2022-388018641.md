@@ -39,7 +39,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 00 RJ 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Thiago Gonçalves dos Santos Martins, oftalmologista, CRM 832634 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 00 RJ 32
+
+VI - membro: Thiago Gonçalves dos Santos Martins, oftalmologista, CRM 832634 - RJ.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 8º, da Portaria SAES/MS nº 1.073, de 28 de outubro de 2021, publicada no Diário Oficial da União nº 206, de 03 de novembro de 2021, seção 1, página 74, o membro a seguir:
 
@@ -47,7 +49,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 19 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Mihael Ilich Castro Hinojosa, oftalmologista, CRM 15014 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 19 PR 05
+
+VIII - membro: Mihael Ilich Castro Hinojosa, oftalmologista, CRM 15014 - PR.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 4º, da Portaria SAES/MS nº 1.151, de 24 de novembro de 2021, publicada no Diário Oficial da União nº 223, de 29 de novembro de 2021, seção 1, página 432, o membro a seguir:
 
@@ -57,7 +61,9 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 17 RJ 94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Daniel Richard Mercante, hematologista e hemoterapeuta, CRM 724092 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 17 RJ 94
+
+VII - membro: Daniel Richard Mercante, hematologista e hemoterapeuta, CRM 724092 - RJ.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pelo art. 8º, da Portaria SAS/MS nº 139, de 28 de janeiro de 2019, publicada no Diário Oficial da União nº 23, de 01 de fevereiro de 2019, seção 1, página 61, o membro a seguir:
 
@@ -65,7 +71,9 @@ FÍGADO: 24.09
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 01 MG 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Carolina Rodrigues Dias Carmo, clínica médica, CRM 70980 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 01 MG 04
+
+X - membro: Carolina Rodrigues Dias Carmo, clínica médica, CRM 70980 - MG.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pelo art. 6º, da Portaria SAES/MS nº 1.210, de 14 de outubro de 2019, publicada no Diário Oficial da União nº 202, de 17 de outubro de 2019, seção 1, página 69, os membros a seguir:
 
@@ -73,7 +81,11 @@ RETIRADA DE ÓRGÃOS E TECIDOS
 
 SERGIPE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 71 15 SE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Luis Cesar Bredt, cirurgião geral e cirurgião oncológico, CRM 7099 - SE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Daniel Vieira de Oliveira, cirurgião geral, CRM 2974 - SE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 71 15 SE 01
+
+V - membro: Luis Cesar Bredt, cirurgião geral e cirurgião oncológico, CRM 7099 - SE;
+
+VI - membro: Daniel Vieira de Oliveira, cirurgião geral, CRM 2974 - SE.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

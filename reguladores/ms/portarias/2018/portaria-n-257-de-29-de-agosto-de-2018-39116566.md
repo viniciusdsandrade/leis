@@ -29,4 +29,6 @@ CLAUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.006306/2017-57</p></td><td><p>YOSNIEL CABRERA ACOSTA</p></td><td><p>1501041</p></td><td><p>PA</p></td><td><p>Tucurui/PA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.006306/2017-57 | YOSNIEL CABRERA ACOSTA | 1501041 | PA | Tucurui/PA |

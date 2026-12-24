@@ -23,7 +23,9 @@ A PROCURADORA REGIONAL DA FAZENDA NACIONAL NA 2ª REGIÃO, no uso das atribuiç�
 
 **Art. 1º** Anular a Certidão Conjunta de Regularidade Fiscal em favor de MAGALHÃES ADMINISTRAÇÃO DE BENS PRÓPRIOS LTDA, CNPJ nº 27.597.194/0001-00, expedida sob o código de controle constante na tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código de Controle</p></td>      <td rowspan="1" colspan="1"><p>Data de Emissão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D9BB.8245.582F.1618</p></td>      <td rowspan="1" colspan="1"><p>11/01/2024</p></td>     </tr>    </tbody>   </table>
+| Código de Controle | Data de Emissão |
+| --- | --- |
+| D9BB.8245.582F.1618 | 11/01/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

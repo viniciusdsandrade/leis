@@ -31,8 +31,78 @@ GEORGE SOARES
 
 ## ANEXO
 
-<table><tr><td><p>ÓRGÃO: 20000 - Presidência da República</p></td></tr><tr><td><p>UNIDADE: 20415 - Empresa Brasil de Comunicação S.A. - EBC</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>4001</p></td><td><p>Comunicação Pública e Divulgação de Atos e Matérias do Governo Federal</p></td><td><p>10.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>24 722</p></td><td><p>4001 20B5</p></td><td><p>Fortalecimento do Sistema Público de Radiodifusão e Comunicação</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.000.000</p></td></tr><tr><td><p>24 722</p></td><td><p>4001 20B5 0001</p></td><td><p>Fortalecimento do Sistema Público de Radiodifusão e Comunicação - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>650</p></td><td><p>6.323.027</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>680</p></td><td><p>3.676.973</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>10.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>10.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública</p></td></tr><tr><td><p>UNIDADE: 30911 - Fundo Nacional de Segurança Pública</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>5016</p></td><td><p>Segurança Pública, Combate à Corrupção, ao Crime Organizado e ao Crime Violento</p></td><td><p>775.994.538</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>06 181</p></td><td><p>5016 21BQ</p></td><td><p>Implementação de Políticas de Segurança Pública, Prevenção, e Enfrentamento à Criminalidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>191.616.687</p></td></tr><tr><td><p>06 181</p></td><td><p>5016 21BQ 0001</p></td><td><p>Implementação de Políticas de Segurança Pública, Prevenção, e Enfrentamento à Criminalidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>191.616.687</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>30</p></td><td><p>0</p></td><td><p>118</p></td><td><p>38.323.337</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>1</p></td><td><p>31</p></td><td><p>0</p></td><td><p>118</p></td><td><p>153.293.350</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>06 181</p></td><td><p>5016 00R2</p></td><td><p>Aprimoramento da Segurança Pública Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>584.377.851</p></td></tr><tr><td><p>06 181</p></td><td><p>5016 00R2 0001</p></td><td><p>Aprimoramento da Segurança Pública Nacional - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>584.377.851</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>31</p></td><td><p>0</p></td><td><p>118</p></td><td><p>2.998.192</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>31</p></td><td><p>0</p></td><td><p>318</p></td><td><p>150.775.675</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>1</p></td><td><p>31</p></td><td><p>0</p></td><td><p>118</p></td><td><p>78.794.078</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>1</p></td><td><p>31</p></td><td><p>0</p></td><td><p>318</p></td><td><p>351.809.906</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>775.994.538</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>775.994.538</p></td></tr></table>
+| ÓRGÃO: 20000 - Presidência da República |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 20415 - Empresa Brasil de Comunicação S.A. - EBC |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 4001 | Comunicação Pública e Divulgação de Atos e Matérias do Governo Federal | 10.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 24 722 | 4001 20B5 | Fortalecimento do Sistema Público de Radiodifusão e Comunicação |  |  |  |  |  |  | 10.000.000 |
+| 24 722 | 4001 20B5 0001 | Fortalecimento do Sistema Público de Radiodifusão e Comunicação - Nacional |  |  |  |  |  |  | 10.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 650 | 6.323.027 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 680 | 3.676.973 |
+| TOTAL - FISCAL | 10.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 10.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 30911 - Fundo Nacional de Segurança Pública |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 5016 | Segurança Pública, Combate à Corrupção, ao Crime Organizado e ao Crime Violento | 775.994.538 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 06 181 | 5016 21BQ | Implementação de Políticas de Segurança Pública, Prevenção, e Enfrentamento à Criminalidade |  |  |  |  |  |  | 191.616.687 |
+| 06 181 | 5016 21BQ 0001 | Implementação de Políticas de Segurança Pública, Prevenção, e Enfrentamento à Criminalidade - Nacional |  |  |  |  |  |  | 191.616.687 |
+|  |  |  | F | 3 | 1 | 30 | 0 | 118 | 38.323.337 |
+|  |  |  | F | 4 | 1 | 31 | 0 | 118 | 153.293.350 |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 06 181 | 5016 00R2 | Aprimoramento da Segurança Pública Nacional |  |  |  |  |  |  | 584.377.851 |
+| 06 181 | 5016 00R2 0001 | Aprimoramento da Segurança Pública Nacional - Nacional |  |  |  |  |  |  | 584.377.851 |
+|  |  |  | F | 3 | 1 | 31 | 0 | 118 | 2.998.192 |
+|  |  |  | F | 3 | 1 | 31 | 0 | 318 | 150.775.675 |
+|  |  |  | F | 4 | 1 | 31 | 0 | 118 | 78.794.078 |
+|  |  |  | F | 4 | 1 | 31 | 0 | 318 | 351.809.906 |
+| TOTAL - FISCAL | 775.994.538 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 775.994.538 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 20000 - Presidência da República</p></td></tr><tr><td><p>UNIDADE: 20415 - Empresa Brasil de Comunicação S.A. - EBC</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>4001</p></td><td><p>Comunicação Pública e Divulgação de Atos e Matérias do Governo Federal</p></td><td><p>10.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>24 722</p></td><td><p>4001 20B5</p></td><td><p>Fortalecimento do Sistema Público de Radiodifusão e Comunicação</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.000.000</p></td></tr><tr><td><p>24 722</p></td><td><p>4001 20B5 0001</p></td><td><p>Fortalecimento do Sistema Público de Radiodifusão e Comunicação - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>10.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>6.323.027</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>280</p></td><td><p>3.676.973</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>10.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>10.000.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública</p></td></tr><tr><td><p>UNIDADE: 30911 - Fundo Nacional de Segurança Pública</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>5016</p></td><td><p>Segurança Pública, Combate à Corrupção, ao Crime Organizado e ao Crime Violento</p></td><td><p>775.994.538</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>06 181</p></td><td><p>5016 21BQ</p></td><td><p>Implementação de Políticas de Segurança Pública, Prevenção, e Enfrentamento à Criminalidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>191.616.687</p></td></tr><tr><td><p>06 181</p></td><td><p>5016 21BQ 0001</p></td><td><p>Implementação de Políticas de Segurança Pública, Prevenção, e Enfrentamento à Criminalidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>191.616.687</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>30</p></td><td><p>0</p></td><td><p>118</p></td><td><p>38.323.337</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>31</p></td><td><p>0</p></td><td><p>118</p></td><td><p>153.293.350</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>06 181</p></td><td><p>5016 00R2</p></td><td><p>Aprimoramento da Segurança Pública Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>584.377.851</p></td></tr><tr><td><p>06 181</p></td><td><p>5016 00R2 0001</p></td><td><p>Aprimoramento da Segurança Pública Nacional - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>584.377.851</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>31</p></td><td><p>0</p></td><td><p>118</p></td><td><p>2.998.192</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>31</p></td><td><p>0</p></td><td><p>318</p></td><td><p>150.775.675</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>31</p></td><td><p>0</p></td><td><p>118</p></td><td><p>78.794.078</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>31</p></td><td><p>0</p></td><td><p>318</p></td><td><p>351.809.906</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>775.994.538</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>775.994.538</p></td></tr></table>
+| ÓRGÃO: 20000 - Presidência da República |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 20415 - Empresa Brasil de Comunicação S.A. - EBC |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 4001 | Comunicação Pública e Divulgação de Atos e Matérias do Governo Federal | 10.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 24 722 | 4001 20B5 | Fortalecimento do Sistema Público de Radiodifusão e Comunicação |  |  |  |  |  |  | 10.000.000 |
+| 24 722 | 4001 20B5 0001 | Fortalecimento do Sistema Público de Radiodifusão e Comunicação - Nacional |  |  |  |  |  |  | 10.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 250 | 6.323.027 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 280 | 3.676.973 |
+| TOTAL - FISCAL | 10.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 10.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 30911 - Fundo Nacional de Segurança Pública |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 5016 | Segurança Pública, Combate à Corrupção, ao Crime Organizado e ao Crime Violento | 775.994.538 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 06 181 | 5016 21BQ | Implementação de Políticas de Segurança Pública, Prevenção, e Enfrentamento à Criminalidade |  |  |  |  |  |  | 191.616.687 |
+| 06 181 | 5016 21BQ 0001 | Implementação de Políticas de Segurança Pública, Prevenção, e Enfrentamento à Criminalidade - Nacional |  |  |  |  |  |  | 191.616.687 |
+|  |  |  | F | 3 | 2 | 30 | 0 | 118 | 38.323.337 |
+|  |  |  | F | 4 | 2 | 31 | 0 | 118 | 153.293.350 |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 06 181 | 5016 00R2 | Aprimoramento da Segurança Pública Nacional |  |  |  |  |  |  | 584.377.851 |
+| 06 181 | 5016 00R2 0001 | Aprimoramento da Segurança Pública Nacional - Nacional |  |  |  |  |  |  | 584.377.851 |
+|  |  |  | F | 3 | 2 | 31 | 0 | 118 | 2.998.192 |
+|  |  |  | F | 3 | 2 | 31 | 0 | 318 | 150.775.675 |
+|  |  |  | F | 4 | 2 | 31 | 0 | 118 | 78.794.078 |
+|  |  |  | F | 4 | 2 | 31 | 0 | 318 | 351.809.906 |
+| TOTAL - FISCAL | 775.994.538 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 775.994.538 |  |  |  |  |  |  |  |  |

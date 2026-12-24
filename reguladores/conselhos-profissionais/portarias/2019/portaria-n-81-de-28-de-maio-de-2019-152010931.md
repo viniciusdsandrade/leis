@@ -27,4 +27,10 @@ LUIZ MIGUEL SKROBOT JUNIOR
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>6.2.2.1.2.44 - INVESTIMENTOS:</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>6.2.2.1.2.44.90 - INVESTIMENTOS APLICAÇÕES DIRETAS:</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>6.2.2.1.2.44.90.52 - EQUIPAMENTOS E MATERIAL PERMANENTE:</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>6.2.2.1.2.44.90.52.001 - Mobiliários em Geral:</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>6.2.2.1.2.44.90.52.003 - Máquinas e Equipamentos:</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>6.2.2.1.2.44.90.52.004 - Equipamentos de Informática:</p></td><td><p>R$ 20.000,00</p></td></tr></table>
+| 6.2.2.1.2.44 - INVESTIMENTOS: | R$ 50.000,00 |
+| --- | --- |
+| 6.2.2.1.2.44.90 - INVESTIMENTOS APLICAÇÕES DIRETAS: | R$ 50.000,00 |
+| 6.2.2.1.2.44.90.52 - EQUIPAMENTOS E MATERIAL PERMANENTE: | R$ 50.000,00 |
+| 6.2.2.1.2.44.90.52.001 - Mobiliários em Geral: | R$ 10.000,00 |
+| 6.2.2.1.2.44.90.52.003 - Máquinas e Equipamentos: | R$ 20.000,00 |
+| 6.2.2.1.2.44.90.52.004 - Equipamentos de Informática: | R$ 20.000,00 |

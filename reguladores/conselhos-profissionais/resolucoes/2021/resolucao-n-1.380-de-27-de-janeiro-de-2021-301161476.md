@@ -27,7 +27,10 @@ Considerando a deliberação tomada pelo Plenário do CFMV durante a sua CCCXLII
 
 I - 1ª Reformulação do CRMV - AM
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>1.491.143,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>1.584.793,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>3.205.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>3.111.350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.696.143,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.696.143,00</p></td>     </tr>    </tbody>   </table>
+| Receitas Correntes | 1.491.143,00 | Despesas Correntes | 1.584.793,00 |
+| --- | --- | --- | --- |
+| Receitas de Capital | 3.205.000,00 | Despesas de Capital | 3.111.350,00 |
+| TOTAL | 4.696.143,00 | TOTAL | 4.696.143,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

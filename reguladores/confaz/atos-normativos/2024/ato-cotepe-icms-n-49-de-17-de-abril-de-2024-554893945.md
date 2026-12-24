@@ -27,7 +27,13 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda e Planejamento do
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>37.543.498/0001-49</p></td>      <td rowspan="1" colspan="1"><p>129.154.372.119</p></td>      <td rowspan="1" colspan="1"><p>VOQEN ENERGIA LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>45.281.972/0001-30</p></td>      <td rowspan="1" colspan="1"><p>535.923.401.112</p></td>      <td rowspan="1" colspan="1"><p>RAIZEN-GEO BIOGAS COSTA PINTO LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SÃO PAULO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>24</td><td>SP</td><td>37.543.498/0001-49</td><td>129.154.372.119</td><td>VOQEN ENERGIA LTDA</td></tr>
+<tr><td>25</td><td>SP</td><td>45.281.972/0001-30</td><td>535.923.401.112</td><td>RAIZEN-GEO BIOGAS COSTA PINTO LTDA.</td></tr>
+</table>
 
 ".
 

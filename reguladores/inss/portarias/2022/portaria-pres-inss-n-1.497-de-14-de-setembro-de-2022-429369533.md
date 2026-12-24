@@ -193,4 +193,62 @@ GUILHERME GASTALDELLO PINHEIRO SERRANO
 
 PLANO DE TRABALHO PARA PARTICIPAÇÃO NAS ATIVIDADES DO PROGRAMA DE GESTÃO E DESEMPENHO - PGD NAS MODALIDADES PRESENCIAL E DE TELETRABALHO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DADOS DO PARTICIPANTE</p><p>Nome completo: __________________________________________________________________________________________________</p><p></p><p>Nome social (Decreto nº 8.727, de 28 de abril de 2016): ___________________________________________________________________</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: _____________________________________________________ Matrícula SIAPE nº: _________________________</p><p></p><p>Unidade de Exercício:_________________________________________ Código:___________________________________</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone residencial com DDD: ( ) _______________________________ Celular com DDD: ( ) ________________________</p><p></p><p>E-mail: ______________________________________________________________________</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Opção: ( ) teletrabalho em regime integral ( ) teletrabalho em regime parcial ( ) presencial</p><p></p><p>Cronograma de comparecimento presencial (preencher apenas nos casos de teletrabalho em regime parcial)</p><p>________________________________________________________________________________________________________</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES A SEREM REALIZADAS</p><p></p><p>( ) Atividades descritas na Portaria PRES/INSS nº 1.286, de 5 de abril de 2021.</p><p>( ) Pactuação de entrega por produto (preencher o Anexo II da Portaria PRES/INSS nº 1.363, de 8 de outubro de 2021 e anexar à tarefa no GET).</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TERMO DE CIÊNCIA E RESPONSABILIDADE</p><p></p><p>1. Por este Termo declaro para os devidos fins que tenho ciência das disposições da Instrução Normativa SGP/SEDGG/ME nº 65, de 30 de julho de 2020, e da Portaria PRES/INSS nº 1.363, de 2021, que institui Programa de Gestão e Desempenho nas modalidades presencial e de teletrabalho, em regime de execução integral e parcial.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Declaro ainda que:</p><p></p><p>I - disponho da infraestrutura necessária para executar as atividades afetas ao teletrabalho quando aplicável, estou devidamente treinado e plenamente capaz de realizar as tarefas inerentes à posição que ocupo;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - adotarei as providências cabíveis para assegurar o cumprimento das normas e orientações afetas à segurança da informação e à salvaguarda de documentos durante a execução das atividades previstas;</p><p>III - atender às convocações para comparecimento à minha unidade de lotação quando aplicável, observada a indicação de datas informadas pela chefia imediata, que o fará atentando-se ao prazo de antecedência mínima, conforme estabelecido;</p><p>IV - tenho perfil adequado para realizar minhas atividades em regime de teletrabalho ou presencial sem controle de frequência;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - tenho ciência:</p><p>a) das metas e resultados a serem alcançados;</p><p>b) das atribuições e responsabilidades atribuídas a mim enquanto participante de programa de gestão e desempenho nas modalidades presencial ou teletrabalho;</p><p>c) das regras e do conteúdo do Programa de Gestão e Desempenho - PGD - relativas as modalidades presencial ou de teletrabalho;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) de não fazer jus ao pagamento das vantagens e das restrições a que se referem os arts. 29 a 36 da Instrução Normativa SGP/SEDGG/ME nº 65, de 2020;</p><p>e) de que a participação no Programa de Gestão e Desempenho não constitui direito adquirido, podendo ser desligado nas condições estabelecidas;</p><p>f) da vedação de utilização de terceiros para a execução dos trabalhos acordados como parte das metas;</p><p>g) do dever de observar as disposições constantes da Lei nº 13.709, de 14 de agosto de 2018, Lei Geral de Proteção de Dados Pessoais (LGPD), no que couber; e</p><p>h) das orientações da Portaria nº 15.543/SEDGG/ME, de 2 de julho de 2020, que divulga o Manual de Conduta do Agente Público Civil do Poder Executivo Federal.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>3. Com a assinatura deste Termo autorizo o fornecimento do número de telefone pessoal quando for indicada a necessidade de contato telefônico relacionado às minhas atividades profissionais.</p></td>     </tr>    </tbody>   </table>
+DADOS DO PARTICIPANTE
+
+Nome completo: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Nome social (Decreto nº 8.727, de 28 de abril de 2016): \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Cargo: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Matrícula SIAPE nº: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Unidade de Exercício:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Código:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Telefone residencial com DDD: ( ) \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Celular com DDD: ( ) \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+E-mail: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Opção: ( ) teletrabalho em regime integral ( ) teletrabalho em regime parcial ( ) presencial
+
+Cronograma de comparecimento presencial (preencher apenas nos casos de teletrabalho em regime parcial)
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+ATIVIDADES A SEREM REALIZADAS
+
+( ) Atividades descritas na Portaria PRES/INSS nº 1.286, de 5 de abril de 2021.
+
+( ) Pactuação de entrega por produto (preencher o Anexo II da Portaria PRES/INSS nº 1.363, de 8 de outubro de 2021 e anexar à tarefa no GET).
+
+TERMO DE CIÊNCIA E RESPONSABILIDADE
+
+1. Por este Termo declaro para os devidos fins que tenho ciência das disposições da Instrução Normativa SGP/SEDGG/ME nº 65, de 30 de julho de 2020, e da Portaria PRES/INSS nº 1.363, de 2021, que institui Programa de Gestão e Desempenho nas modalidades presencial e de teletrabalho, em regime de execução integral e parcial.
+
+2. Declaro ainda que:
+
+I - disponho da infraestrutura necessária para executar as atividades afetas ao teletrabalho quando aplicável, estou devidamente treinado e plenamente capaz de realizar as tarefas inerentes à posição que ocupo;
+
+II - adotarei as providências cabíveis para assegurar o cumprimento das normas e orientações afetas à segurança da informação e à salvaguarda de documentos durante a execução das atividades previstas;
+
+III - atender às convocações para comparecimento à minha unidade de lotação quando aplicável, observada a indicação de datas informadas pela chefia imediata, que o fará atentando-se ao prazo de antecedência mínima, conforme estabelecido;
+
+IV - tenho perfil adequado para realizar minhas atividades em regime de teletrabalho ou presencial sem controle de frequência;
+
+V - tenho ciência:
+
+a) das metas e resultados a serem alcançados;
+
+b) das atribuições e responsabilidades atribuídas a mim enquanto participante de programa de gestão e desempenho nas modalidades presencial ou teletrabalho;
+
+c) das regras e do conteúdo do Programa de Gestão e Desempenho - PGD - relativas as modalidades presencial ou de teletrabalho;
+
+d) de não fazer jus ao pagamento das vantagens e das restrições a que se referem os arts. 29 a 36 da Instrução Normativa SGP/SEDGG/ME nº 65, de 2020;
+
+e) de que a participação no Programa de Gestão e Desempenho não constitui direito adquirido, podendo ser desligado nas condições estabelecidas;
+
+f) da vedação de utilização de terceiros para a execução dos trabalhos acordados como parte das metas;
+
+g) do dever de observar as disposições constantes da Lei nº 13.709, de 14 de agosto de 2018, Lei Geral de Proteção de Dados Pessoais (LGPD), no que couber; e
+
+h) das orientações da Portaria nº 15.543/SEDGG/ME, de 2 de julho de 2020, que divulga o Manual de Conduta do Agente Público Civil do Poder Executivo Federal.
+
+3. Com a assinatura deste Termo autorizo o fornecimento do número de telefone pessoal quando for indicada a necessidade de contato telefônico relacionado às minhas atividades profissionais.

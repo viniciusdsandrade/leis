@@ -23,7 +23,9 @@ O DIRETOR DE PORTOS E COSTAS, no uso das atribuições que lhe são conferidas p
 
 Art. 1oDispensar da obrigatoriedade do Serviço de Praticagem a embarcação empregada na navegação de apoio marítimo, abaixo listada, comandada pelo Capitão de Cabotagem JOMARIO WALGER SANTOS PRALON (CIR: 381P2002000621) e pelo Capitão de Cabotagem GILBERTO PEREIRA BRAGA (CIR: 021P2002002061), com arqueação bruta (AB) acima de 3.000 e menor ou igual a 5.000, que atende ao preconizado no inciso 5, da alínea c, do item 0404 das Normas da Autoridade Marítima para o Serviço da Praticagem - NORMAM-12/DPC (1aRevisão):
 
-<table><tr></tr><tr><td><p>NOME DA EMBARCAÇÃO</p></td><td><p>NÚMERO DE INSCRIÇÃO</p></td><td><p>LOCAL DE INSCRIÇÃO</p></td><td><p>PORTOS DE OPERAÇÃO AUTORIZADOS</p></td></tr><tr><td><p>MONTY ORR TIDE</p></td><td><p>24122311333</p></td><td><p>Capitania dos Portos de Alagoas</p></td><td><p>Rio de Janeiro, Niterói, Sepetiba, Ilha Guaíba, Ilha Grande (TEBIG), Angra dos Reis, Forno e Açu (RJ)</p></td></tr></table>
+| NOME DA EMBARCAÇÃO | NÚMERO DE INSCRIÇÃO | LOCAL DE INSCRIÇÃO | PORTOS DE OPERAÇÃO AUTORIZADOS |
+| --- | --- | --- | --- |
+| MONTY ORR TIDE | 24122311333 | Capitania dos Portos de Alagoas | Rio de Janeiro, Niterói, Sepetiba, Ilha Guaíba, Ilha Grande (TEBIG), Angra dos Reis, Forno e Açu (RJ) |
 
 Art. 2oA dispensa da obrigatoriedade do Serviço de Praticagem está limitada aos portos e terminais mencionados, devendo ser respeitadas as restrições operacionais e características dos respectivos portos e terminais.
 

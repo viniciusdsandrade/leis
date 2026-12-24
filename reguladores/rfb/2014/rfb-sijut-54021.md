@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54021/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54021/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54021"
-sha256_texto: "97447ad6a4d23e70b764577ed3a1af634f36a2a96da1c3c584e880b65bc56f1b"
+sha256_texto: "9105069107d9913e708907ef462d92f911404fc7585ab65c977001c9f3830a1b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 130, de 10 de julho de 2014
@@ -25,7 +25,11 @@ A DELEGADA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO
 
 Declarar INAPTAS as inscrições abaixo, no Cadastro Nacional de Pessoa Jurídica (CNPJ), por localização desconhecida, nos termos do inciso II do artigo 37 e do artigo 39 da supracitada IN.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º:   			</p>  		</td>  		<td>  			<p>CONTRIBUINTE:  			  			</p>  		</td>  		<td>  			<p>CNPJ/  			CPF:   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15504.725156/2011-64</p>  		</td>  		<td>  			<p>JRCC  			COMERCIO E CONSTRUÇÕES LTDA - ME</p>  		</td>  		<td>  			<p>02.665.340/0001-67</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10314.722878/2014-23</p>  		</td>  		<td>  			<p>YUANDA  			BRASIL PARTICIPAÇÕES LTDA</p>  		</td>  		<td>  			<p>97.544.303/0001-07</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10909.721325/2014-63</p>  		</td>  		<td>  			<p>ISM  			- COMERCIO DE VARIEDADES LTDA - ME</p>  		</td>  		<td>  			<p>07.290.188/0001-07</p>  		</td>  	</tr>  </table>
+| PROCESSO N.º: | CONTRIBUINTE: | CNPJ/ CPF: |
+| --- | --- | --- |
+| 15504.725156/2011-64 | JRCC COMERCIO E CONSTRUÇÕES LTDA - ME | 02.665.340/0001-67 |
+| 10314.722878/2014-23 | YUANDA BRASIL PARTICIPAÇÕES LTDA | 97.544.303/0001-07 |
+| 10909.721325/2014-63 | ISM - COMERCIO DE VARIEDADES LTDA - ME | 07.290.188/0001-07 |
 
 Efeitos a partir da publicação deste.
 

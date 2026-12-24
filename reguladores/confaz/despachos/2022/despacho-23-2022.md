@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Next Tecnologia Comércio e Serviços Ltda</p> <p>Av. Bem-Te-Vi, 77, Conj. 61, Indianópolis</p> <p>São Paulo/SP</p> <p>CEP: 04.524-030</p> </td> <td> <p>74.515.958/0001-51</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0012022</p> <p>Nome: Next Tecnologia GIN PDV</p> <p>Versão: 5.8</p> <p>Código MD5: AA4B7716ECC93A673B50B8FBCD519ABE</p> <p>Data do término da análise: 23/03/2022</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Next Tecnologia Comércio e Serviços Ltda<br>Av. Bem-Te-Vi, 77, Conj. 61, Indianópolis<br>São Paulo/SP<br>CEP: 04.524-030 | 74.515.958/0001-51 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0012022<br>Nome: Next Tecnologia GIN PDV<br>Versão: 5.8<br>Código MD5: AA4B7716ECC93A673B50B8FBCD519ABE<br>Data do término da análise: 23/03/2022 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

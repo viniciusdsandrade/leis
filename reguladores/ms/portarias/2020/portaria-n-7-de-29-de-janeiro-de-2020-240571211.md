@@ -35,4 +35,18 @@ ERNO HARZHEIM
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Nome do Profissional</p></td><td><p>Estado de Atuação do Profissional</p></td><td><p>Município/DSEI de Atuação do Profissional</p></td><td><p>Perfil do Município</p></td></tr><tr><td><p>ARMANDA ARAUJO VASCONCELOS BEZERRA</p></td><td><p>CE</p></td><td><p>MARANGUAPE</p></td><td><p>Perfil 5 - G100</p></td></tr><tr><td><p>ANA PAULA PIERRE DE SOUZA</p></td><td><p>PI</p></td><td><p>LUIS CORREIA</p></td><td><p>Perfil 7 - Extrema Pobreza</p></td></tr><tr><td><p>JAIRO ELCIO CARVALHO SILVA</p></td><td><p>PE</p></td><td><p>PETROLINA</p></td><td><p>Perfil 5 - G100</p></td></tr><tr><td><p>DE LEON VICENTINI COMIRAN</p></td><td><p>RO</p></td><td><p>CACOAL</p></td><td><p>Perfil 6 - Áreas vulneráveis</p></td></tr><tr><td><p>RENATO MARTINS CATTA PRETA</p></td><td><p>BA</p></td><td><p>CAMAMU</p></td><td><p>Perfil 7 - Extrema Pobreza</p></td></tr><tr><td><p>ANTONIO EDUARDO DE MELO</p></td><td><p>PE</p></td><td><p>CUSTODIA</p></td><td><p>Perfil 7 - Extrema Pobreza</p></td></tr><tr><td><p>DIEGO PATRICIO RIBEIRO</p></td><td><p>PA</p></td><td><p>CURUCA</p></td><td><p>Perfil 7 - Extrema Pobreza</p></td></tr><tr><td><p>ANA CARLA SALGADO TIAGO DE FONTES</p></td><td><p>PE</p></td><td><p>PAULISTA</p></td><td><p>Perfil 5 - G100</p></td></tr><tr><td><p>JOSE PEREIRA GUIMARAES JUNIOR</p></td><td><p>BA</p></td><td><p>VITORIA DA CONQUISTA</p></td><td><p>Perfil 5 - G100</p></td></tr><tr><td><p>SAMUEL DE ARAUJO MILFONT</p></td><td><p>CE</p></td><td><p>VARZEA ALEGRE</p></td><td><p>Perfil 7 - Extrema Pobreza</p></td></tr><tr><td><p>ANDRE REIS PEREIRA LOPES</p></td><td><p>MA</p></td><td><p>CAXIAS</p></td><td><p>Perfil 7 - Extrema Pobreza</p></td></tr><tr><td><p>IRACEMA NEVES CALMON SIQUEIRA DE SOUSA</p></td><td><p>BA</p></td><td><p>ENTRE RIOS</p></td><td><p>Perfil 7 - Extrema Pobreza</p></td></tr><tr><td><p>LOUIZ CARLOS MAGALHAES PEREIRA</p></td><td><p>BA</p></td><td><p>MURITIBA</p></td><td><p>Perfil 4 - Grupo I do PAB</p></td></tr></table>
+| Nome do Profissional | Estado de Atuação do Profissional | Município/DSEI de Atuação do Profissional | Perfil do Município |
+| --- | --- | --- | --- |
+| ARMANDA ARAUJO VASCONCELOS BEZERRA | CE | MARANGUAPE | Perfil 5 - G100 |
+| ANA PAULA PIERRE DE SOUZA | PI | LUIS CORREIA | Perfil 7 - Extrema Pobreza |
+| JAIRO ELCIO CARVALHO SILVA | PE | PETROLINA | Perfil 5 - G100 |
+| DE LEON VICENTINI COMIRAN | RO | CACOAL | Perfil 6 - Áreas vulneráveis |
+| RENATO MARTINS CATTA PRETA | BA | CAMAMU | Perfil 7 - Extrema Pobreza |
+| ANTONIO EDUARDO DE MELO | PE | CUSTODIA | Perfil 7 - Extrema Pobreza |
+| DIEGO PATRICIO RIBEIRO | PA | CURUCA | Perfil 7 - Extrema Pobreza |
+| ANA CARLA SALGADO TIAGO DE FONTES | PE | PAULISTA | Perfil 5 - G100 |
+| JOSE PEREIRA GUIMARAES JUNIOR | BA | VITORIA DA CONQUISTA | Perfil 5 - G100 |
+| SAMUEL DE ARAUJO MILFONT | CE | VARZEA ALEGRE | Perfil 7 - Extrema Pobreza |
+| ANDRE REIS PEREIRA LOPES | MA | CAXIAS | Perfil 7 - Extrema Pobreza |
+| IRACEMA NEVES CALMON SIQUEIRA DE SOUSA | BA | ENTRE RIOS | Perfil 7 - Extrema Pobreza |
+| LOUIZ CARLOS MAGALHAES PEREIRA | BA | MURITIBA | Perfil 4 - Grupo I do PAB |

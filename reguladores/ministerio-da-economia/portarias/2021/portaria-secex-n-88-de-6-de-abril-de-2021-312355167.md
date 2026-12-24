@@ -23,7 +23,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 **Art. 1º** A alocação de cota para importação estabelecida pela Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 184, de 30 de março de 2021, publicada no D.O.U de 31 de março de 2021, será realizada conforme a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>COTA GLOBAL</p></td>      <td rowspan="1" colspan="1"><p>COTA MÁXIMA INICIAL POR EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3902.10.20</p></td>      <td rowspan="1" colspan="1"><p>Sem carga</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>77.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>2.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>07/04/2021 a 06/07/2021</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | COTA GLOBAL | COTA MÁXIMA INICIAL POR EMPRESA | VIGÊNCIA |
+| --- | --- | --- | --- | --- | --- |
+| 3902.10.20 | Sem carga | 0% | 77.000 toneladas | 2.000 toneladas | 07/04/2021 a 06/07/2021 |
 
 a) o exame dos pedidos de Licença de Importação (LI) será realizado por ordem de registro no Sistema Integrado de Comércio Exterior (SISCOMEX);
 

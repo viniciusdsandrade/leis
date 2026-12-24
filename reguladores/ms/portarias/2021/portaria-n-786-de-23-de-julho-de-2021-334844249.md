@@ -41,7 +41,15 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 21 RJ 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Norte Dor de Cascadura SA / Hospital Norte Dor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 09.578.217/0001-58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 6681573</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Carolina Machado, nº 38, Bairro: Cascadura, Rio de Janeiro/RJ, CEP: 21.351-021.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 21 RJ 13
+
+I - denominação: Hospital Norte Dor de Cascadura SA / Hospital Norte Dor
+
+II - CNPJ: 09.578.217/0001-58
+
+III - CNES: 6681573
+
+IV - endereço: Rua Carolina Machado, nº 38, Bairro: Cascadura, Rio de Janeiro/RJ, CEP: 21.351-021.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de pulmão ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ PULMÃO: 24.10
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 04 21 RJ 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Esho Empresa De Servicos Hospitalares S.A / Hospital Pro Cardiaco</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 29.435.005/0051-98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3187837</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dona Mariana, nº 217, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22.280-020.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 04 21 RJ 14
+
+I - denominação: Esho Empresa De Servicos Hospitalares S.A / Hospital Pro Cardiaco
+
+II - CNPJ: 29.435.005/0051-98
+
+III - CNES: 3187837
+
+IV - endereço: Rua Dona Mariana, nº 217, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22.280-020.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -59,7 +75,21 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 21 RJ 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Onofre de Oliveira Barros Junior, nefrologista, CRM 828645 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Isabela Pereira de Alcântara Ossaille, nefrologista, CRM 1020293 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Priscilla Cardim Fernandes, nefrologista, CRM 917664 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 856215 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Romolo Guida, urologista, CRM 80370 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Thiago Pereira Bellinha, cirurgião geral, CRM 865079 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral, CRM 597798 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 21 RJ 19
+
+I - responsável técnico: Onofre de Oliveira Barros Junior, nefrologista, CRM 828645 - RJ;
+
+II - membro: Isabela Pereira de Alcântara Ossaille, nefrologista, CRM 1020293 - RJ;
+
+III - membro: Priscilla Cardim Fernandes, nefrologista, CRM 917664 - RJ;
+
+IV - membro: Lucas Demetrio Domingues de Souza, cirurgião geral, CRM 856215 - RJ;
+
+V - membro: Romolo Guida, urologista, CRM 80370 - RJ;
+
+VI - membro: Thiago Pereira Bellinha, cirurgião geral, CRM 865079 - RJ;
+
+VII - membro: Lucio Filgueiras Pacheco Moreira, cirurgião geral, CRM 597798 - RJ.
 
 **Art. 4º** Fica concedida autorização para realizar retirada e transplante de pulmão à equipe de saúde a seguir identificada:
 
@@ -67,7 +97,31 @@ PULMÃO: 24.10
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 21 RJ 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Alexandre Siciliano Colafranceschi, cirurgião cardiovascular, CRM 627259 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Bruno Miranda Marques, cirurgião cardiovascular, CRM 743321 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Marcelo Ramalho Fernandes, anestesiologista, CRM 584519 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Gilberto Paulozzi Junior, cirurgião cardiovascular, CRM 910317 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Caio César Bianchi de Castro, cirurgião geral e cirurgião torácico, CRM 996700 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Anderson Fontes, cirurgião torácico, CRM 696722 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Marina Caiado Paulozzi, anestesiologista, CRM 1031430 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Fernando Borges Rodriguez, intensivista, CRM 769673 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Ana Luiza Ferreira Sales, intensivista, CRM 760056 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Fernando Hauaji Chacur, intensivista, CRM 538169 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Larissa Vieira Tavares dos Reis, pneumologista, CRM 992429 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Luiz Claudio Lazzarini de Oliveira, pneumologista, CRM 518132 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 21 RJ 20
+
+I - responsável técnico: Alexandre Siciliano Colafranceschi, cirurgião cardiovascular, CRM 627259 - RJ;
+
+II - membro: Bruno Miranda Marques, cirurgião cardiovascular, CRM 743321 - RJ;
+
+III - membro: Marcelo Ramalho Fernandes, anestesiologista, CRM 584519 - RJ;
+
+IV - membro: Gilberto Paulozzi Junior, cirurgião cardiovascular, CRM 910317 - RJ;
+
+V - membro: Caio César Bianchi de Castro, cirurgião geral e cirurgião torácico, CRM 996700 - RJ;
+
+VI - membro: Anderson Fontes, cirurgião torácico, CRM 696722 - RJ;
+
+VII - membro: Marina Caiado Paulozzi, anestesiologista, CRM 1031430 - RJ;
+
+VIII - membro: Fernando Borges Rodriguez, intensivista, CRM 769673 - RJ;
+
+IX - membro: Ana Luiza Ferreira Sales, intensivista, CRM 760056 - RJ;
+
+X - membro: Fernando Hauaji Chacur, intensivista, CRM 538169 - RJ;
+
+XI - membro: Larissa Vieira Tavares dos Reis, pneumologista, CRM 992429 - RJ;
+
+XII - membro: Luiz Claudio Lazzarini de Oliveira, pneumologista, CRM 518132 - RJ.
 
 **Art. 5°** As autorizações concedidas por meio desta Portaria - para estabelecimentos e equipes de saúde especializadas - terão validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -31,7 +31,9 @@ Considerando a necessidade de acelerar a estruturação e a consolidação da re
 
 **Art. 1º** Fica habilitado Serviço Residencial Terapêutico - SRT a seguir relacionado, para realizar os Procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Gestão do Serviço</p></td><td><p>Tipo</p></td><td><p>Código</p></td><td><p>SAIPS</p></td><td><p>Nº de Moradores</p></td><td><p>Valor Mensal</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>MG</p></td><td><p>Ubá</p></td><td><p>316990</p></td><td><p>2148633</p></td><td><p>15.582.382/0001-86</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>82.27</p></td><td><p>36174</p></td><td><p>4</p></td><td><p>R$ 8.000,00</p></td><td><p>R$ 96.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | CNPJ | Gestão do Serviço | Tipo | Código | SAIPS | Nº de Moradores | Valor Mensal | Valor Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Ubá | 316990 | 2148633 | 15.582.382/0001-86 | Municipal | SRT II | 82.27 | 36174 | 4 | R$ 8.000,00 | R$ 96.000,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 96.000,00 (noventa e seis mil reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Minas Gerais e Município de Ubá.
 

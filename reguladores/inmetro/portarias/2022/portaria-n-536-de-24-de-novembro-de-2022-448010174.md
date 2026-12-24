@@ -29,7 +29,9 @@ Considerando o que consta no processo SEI nº 0052600.003629/2020-06, resolve:
 
 **Art. 1º** Tornar pública a renovação de vigência de bolsa Pronametro concedida a aluna do curso de Doutorado do Programa de Pós-Graduação em Biotecnologia, mantido pelo Inmetro, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Unidade Responsável</p></td>      <td rowspan="1" colspan="1"><p>Período da Prorrogação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luths Raquel de Oliveira Geaquinto</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>      <td rowspan="1" colspan="1"><p>CICMA</p></td>      <td rowspan="1" colspan="1"><p>novembro/2022 a janeiro/2023</p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa | Unidade Responsável | Período da Prorrogação |
+| --- | --- | --- | --- |
+| Luths Raquel de Oliveira Geaquinto | DCT-5B 100% | CICMA | novembro/2022 a janeiro/2023 |
 
 **Art. 2º** O prazo de vigência da renovação da bolsa se dará até 31 de Janeiro de 2023 em concordância com o prazo regulamentar previsto para defesa, em virtude da Pandemia.
 

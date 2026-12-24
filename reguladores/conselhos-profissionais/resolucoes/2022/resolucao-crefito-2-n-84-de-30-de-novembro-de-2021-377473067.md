@@ -25,7 +25,24 @@ O PLENÁRIO DO CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 2ª RE
 
 **Art. 2º** - As subsedes ficam assim distribuídas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Subsede</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 1</p></td>      <td rowspan="1" colspan="1"><p>Niterói</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 2</p></td>      <td rowspan="1" colspan="1"><p>São Gonçalo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 3</p></td>      <td rowspan="1" colspan="1"><p>Nova Iguaçu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 4</p></td>      <td rowspan="1" colspan="1"><p>Campo dos Goytacazes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 5</p></td>      <td rowspan="1" colspan="1"><p>Petrópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 6</p></td>      <td rowspan="1" colspan="1"><p>Teresópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 7</p></td>      <td rowspan="1" colspan="1"><p>Duque de Caxias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 8</p></td>      <td rowspan="1" colspan="1"><p>Volta Redonda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 9</p></td>      <td rowspan="1" colspan="1"><p>Cabo Frio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 10</p></td>      <td rowspan="1" colspan="1"><p>Nova Friburgo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 11</p></td>      <td rowspan="1" colspan="1"><p>Macaé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 12</p></td>      <td rowspan="1" colspan="1"><p>Itaperuna</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 13</p></td>      <td rowspan="1" colspan="1"><p>Três Rios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 14</p></td>      <td rowspan="1" colspan="1"><p>Angra dos Reis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 15</p></td>      <td rowspan="1" colspan="1"><p>Valença</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSEDE 16</p></td>      <td rowspan="1" colspan="1"><p>Campo Grande</p></td>     </tr>    </tbody>   </table>
+| Subsede | Município |
+| --- | --- |
+| SUBSEDE 1 | Niterói |
+| SUBSEDE 2 | São Gonçalo |
+| SUBSEDE 3 | Nova Iguaçu |
+| SUBSEDE 4 | Campo dos Goytacazes |
+| SUBSEDE 5 | Petrópolis |
+| SUBSEDE 6 | Teresópolis |
+| SUBSEDE 7 | Duque de Caxias |
+| SUBSEDE 8 | Volta Redonda |
+| SUBSEDE 9 | Cabo Frio |
+| SUBSEDE 10 | Nova Friburgo |
+| SUBSEDE 11 | Macaé |
+| SUBSEDE 12 | Itaperuna |
+| SUBSEDE 13 | Três Rios |
+| SUBSEDE 14 | Angra dos Reis |
+| SUBSEDE 15 | Valença |
+| SUBSEDE 16 | Campo Grande |
 
 **Art. 3º** - Ficam os representantes dos municípios administrativos/fiscalizatórios responsáveis por encaminhar e apoiar as demandas da região em que atuam, bem como atender os profissionais, na data pré-estipulada sobre assuntos relativos ao exercício profissional e outros, reportando-os ao Coordenador Geral de Representação dos Polos.
 

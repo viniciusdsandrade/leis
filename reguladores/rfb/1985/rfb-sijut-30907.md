@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30907/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30907/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30907"
-sha256_texto: "f3ec3f5b8135e08375fba5d2914c5df3b922627baec0740552eeb317ec9c3715"
+sha256_texto: "17f8ae9a9948bba4e254a472893775e73b51cc15e4a1bfe46cd0aa09f5c66478"
 baixado_em: "2026-10-21"
 ---
 # Parecer Normativo CST nº 8, de 13 de setembro de 1985
@@ -43,19 +43,37 @@ a) Sobre o salário até 10 de junho (IN SRF nº 13/84):
 
 CR$ Salário 1.000.000 Contribuição IAPAS (9%) (90.000) Dependentes (2) (124.000) Pensão alimentícia (300.000) Base de cálculo do IR Fonte 486.000
 
-<table>   <tbody><tr>    <td>    <p> </p>    </td>    <td>    <p>CR$</p>     </td>    </tr>   <tr>    <td>    <p>Salário</p>    </td>    <td>    <p>1.000.000</p>     </td>    </tr>   <tr>    <td>    <p>Contribuição IAPAS (9%)</p>    </td>    <td>    <p>(90.000)</p>     </td>    </tr>   <tr>    <td>    <p>Dependentes (2)</p>    </td>    <td>    <p>(124.000)</p>     </td>    </tr>   <tr>    <td>    <p>Pensão alimentícia</p>    </td>    <td>    <p>(300.000)</p>     </td>    </tr>   <tr>    <td>    <p>Base de cálculo do IR    Fonte</p>    </td>    <td>    <p>486.000</p>     </td>    </tr>  </tbody></table>
+|  | CR$ |
+| --- | --- |
+| Salário | 1.000.000 |
+| Contribuição IAPAS (9%) | (90.000) |
+| Dependentes (2) | (124.000) |
+| Pensão alimentícia | (300.000) |
+| Base de cálculo do IR Fonte | 486.000 |
 
 b) Sobre a remuneração de férias (IN SRF nº 123/84):
 
 CR$ Salário 3.000.000 Contribuição IAPAS (9%) (270.000) Dependentes (2) (124.000) Pensão alimentícia (900.000) Base de cálculo do IR Fonte 1.706.000
 
-<table>    <tbody><tr>    <td>    <p> </p>    </td>    <td>    <p>CR$</p>    </td>    </tr>    <tr>    <td>    <p>Salário</p>    </td>    <td>    <p>3.000.000</p>    </td>    </tr>    <tr>    <td>    <p>Contribuição IAPAS (9%)</p>    </td>    <td>    <p>(270.000)</p>    </td>    </tr>    <tr>    <td>    <p>Dependentes (2)</p>    </td>    <td>    <p>(124.000)</p>    </td>    </tr>    <tr>    <td>    <p>Pensão alimentícia</p>    </td>    <td>    <p>(900.000)</p>    </td>    </tr>    <tr>    <td>    <p>Base de cálculo do IR    Fonte</p>    </td>    <td>    <p>1.706.000</p>    </td>    </tr>   </tbody></table>
+|  | CR$ |
+| --- | --- |
+| Salário | 3.000.000 |
+| Contribuição IAPAS (9%) | (270.000) |
+| Dependentes (2) | (124.000) |
+| Pensão alimentícia | (900.000) |
+| Base de cálculo do IR Fonte | 1.706.000 |
 
 c) Sobre o salário de 11 a 31 de julho (IN SRF nº 57/85):
 
 CR$ Salário 2.000.000 Contribuição IAPAS (9%) (180.000) Dependentes (2) (224.000) Pensão alimentícia (600.000) Base de cálculo do IR Fonte 996.000
 
-<table>   <tbody><tr>    <td>     <p> </p>    </td>    <td>    <p>CR$</p>    </td>    </tr>   <tr>    <td>     <p>Salário</p>    </td>    <td>    <p>2.000.000</p>    </td>    </tr>   <tr>    <td>     <p>Contribuição IAPAS (9%)</p>    </td>    <td>    <p>(180.000)</p>    </td>    </tr>   <tr>    <td>     <p>Dependentes (2)</p>    </td>    <td>    <p>(224.000)</p>    </td>    </tr>   <tr>    <td>     <p>Pensão alimentícia</p>    </td>    <td>    <p>(600.000)</p>    </td>    </tr>   <tr>    <td>     <p>Base de cálculo do IR    Fonte</p>    </td>    <td>    <p>996.000</p>    </td>    </tr>  </tbody></table>
+|  | CR$ |
+| --- | --- |
+| Salário | 2.000.000 |
+| Contribuição IAPAS (9%) | (180.000) |
+| Dependentes (2) | (224.000) |
+| Pensão alimentícia | (600.000) |
+| Base de cálculo do IR Fonte | 996.000 |
 
 Nota: O imposto a ser retido na fonte sobre essas bases de cálculo será determinado mediante a aplicação, a cada uma delas, da tabela vigente na data do respectivo pagamento ou crédito.
 

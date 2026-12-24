@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54903/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54903/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54903"
-sha256_texto: "7bcd35e8145692ca96e025863b5942845ca2b1740264899121bfc462c71f9872"
+sha256_texto: "b3650cdb17498ee5b0b53c615ec031dcdfbaf2c3ed3ac3e379d63d681de56dbe"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 126, de 5 de agosto de 2014
@@ -25,7 +25,9 @@ O Inspetor Chefe da Receita Federal do Brasil no Estado do Rio de Janeiro, no us
 
 **Art. 1º** Incluído como Ajudante de Despachante Aduaneiro a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RUI  			BARBOSA VIANNA</p>  		</td>  		<td>  			<p>024.117.647-66</p>  		</td>  		<td>  			<p>10074.721526/2014-21</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| RUI BARBOSA VIANNA | 024.117.647-66 | 10074.721526/2014-21 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

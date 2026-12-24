@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Barra Bonita</p></td>      <td rowspan="1" colspan="1"><p>Doenças infecciosas virais - 1.5.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>1.811</p></td>      <td rowspan="1" colspan="1"><p>06/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.034309/2024-26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Santo Amaro da Imperatriz</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>8765</p></td>      <td rowspan="1" colspan="1"><p>15/04/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.034416/2024-54</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| SC | Barra Bonita | Doenças infecciosas virais - 1.5.1.1.0 | 1.811 | 06/05/2024 | 59051.034309/2024-26 |
+| SC | Santo Amaro da Imperatriz | Chuvas Intensas - 1.3.2.1.4 | 8765 | 15/04/2024 | 59051.034416/2024-54 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

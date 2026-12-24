@@ -159,7 +159,19 @@ Presidente do Conselho
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 19ª REGIÃO - CREFITO 19</p><p>RELATÓRIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Nome:</p></td>      <td rowspan="1" colspan="1"><p>2. Função:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Mês de Referência:</p></td>      <td rowspan="1" colspan="1"><p>4. Nº do CPF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>5. Local de Origem da Atividade: ( ) videoconferência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>6. Dados Bancários (banco, agência e conta corrente):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>7. Descrição das Atividades Desenvolvidas (caso haja mais de um dia de representação no mesmo relatório, inserir data e descrição para todas as atividades relacionadas):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Declaro que não recebi verba indenizatória de mesmo fato gerador de outro(s) órgão(s) público(s) na(s) data(s) aqui referida(s). ASSINATURA:</p></td>      <td rowspan="1" colspan="1"><p>9. Análise de Conformidade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>10. VISTO DA TESOURARIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>11. VISTO DA PRESIDÊNCIA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Uso interno: ( ) Diária(s) ( ) A.R.(s) ( ) JETON</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 19ª REGIÃO - CREFITO 19<br>RELATÓRIO DE ATIVIDADES</td></tr>
+<tr><td>1. Nome:</td><td>2. Função:</td></tr>
+<tr><td>3. Mês de Referência:</td><td>4. Nº do CPF:</td></tr>
+<tr><td colspan="2">5. Local de Origem da Atividade: ( ) videoconferência</td></tr>
+<tr><td colspan="2">6. Dados Bancários (banco, agência e conta corrente):</td></tr>
+<tr><td colspan="2">7. Descrição das Atividades Desenvolvidas (caso haja mais de um dia de representação no mesmo relatório, inserir data e descrição para todas as atividades relacionadas):</td></tr>
+<tr><td>8. Declaro que não recebi verba indenizatória de mesmo fato gerador de outro(s) órgão(s) público(s) na(s) data(s) aqui referida(s). ASSINATURA:</td><td>9. Análise de Conformidade:</td></tr>
+<tr><td colspan="2">10. VISTO DA TESOURARIA:</td></tr>
+<tr><td colspan="2">11. VISTO DA PRESIDÊNCIA:</td></tr>
+<tr><td colspan="2">Uso interno: ( ) Diária(s) ( ) A.R.(s) ( ) JETON</td></tr>
+</table>
 
 ## ANEXO II
 
@@ -167,7 +179,11 @@ TABELA DE VALORES MÁXIMOS DE REFERÊNCIA em conformidade com o ANEXO I da Porta
 
 A) DIÁRIAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Presidentes, Diretores, Conselheiros</p></td>      <td rowspan="1" colspan="1"><p>Colaboradores (empregados e colaboradores eventuais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA</p></td>      <td rowspan="1" colspan="1"><p>R$832,00</p></td>      <td rowspan="1" colspan="1"><p>R$790,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MEIA DIÁRIA (sem pernoite)</p></td>      <td rowspan="1" colspan="1"><p>R$416,00</p></td>      <td rowspan="1" colspan="1"><p>R$395,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA INTERNACIONAL</p></td>      <td rowspan="1" colspan="1"><p>U$363,00</p></td>      <td rowspan="1" colspan="1"><p>U$345,00</p></td>     </tr>    </tbody>   </table>
+|  | Presidentes, Diretores, Conselheiros | Colaboradores (empregados e colaboradores eventuais) |
+| --- | --- | --- |
+| DIÁRIA | R$832,00 | R$790,00 |
+| MEIA DIÁRIA (sem pernoite) | R$416,00 | R$395,00 |
+| DIÁRIA INTERNACIONAL | U$363,00 | U$345,00 |
 
 B) AUXÍLIO DE REPRESENTAÇÃO - Conselheiro (Valor em Real): R$552,00.
 

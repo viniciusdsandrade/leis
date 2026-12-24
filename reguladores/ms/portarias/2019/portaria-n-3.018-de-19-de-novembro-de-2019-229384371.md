@@ -33,7 +33,11 @@ Considerando a pactuação firmada no âmbito da Comissão Intergestores Tripart
 
 **Art. 1º** Fica estabelecida a aquisição por meio de processo centralizado pelo Ministério da Saúde dos medicamentos lanreotida 60 mg, lanreotida 90 mg e lanreotida 120 mg, constantes no Grupo 06, subgrupo 04 (Medicamentos do Componente Especializado da Assistência Farmacêutica) da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais (OPM) do Sistema Único de Saúde, conforme identificação a seguir:
 
-<table><tr></tr><tr><td><p>MEDICAMENTO</p></td><td><p>PROCEDIMENTO</p></td></tr><tr><td><p>LANREOTIDA 60 MG INJETÁVEL (POR SERINGA PREENCHIDA)</p></td><td><p>06.04.29.006-3</p></td></tr><tr><td><p>LANREOTIDA 90 MG INJETÁVEL (POR SERINGA PREENCHIDA)</p></td><td><p>06.04.29.007-1</p></td></tr><tr><td><p>LANREOTIDA 120 MG INJETÁVEL (POR SERINGA PREENCHIDA)</p></td><td><p>06.04.29.008-0</p></td></tr></table>
+| MEDICAMENTO | PROCEDIMENTO |
+| --- | --- |
+| LANREOTIDA 60 MG INJETÁVEL (POR SERINGA PREENCHIDA) | 06.04.29.006-3 |
+| LANREOTIDA 90 MG INJETÁVEL (POR SERINGA PREENCHIDA) | 06.04.29.007-1 |
+| LANREOTIDA 120 MG INJETÁVEL (POR SERINGA PREENCHIDA) | 06.04.29.008-0 |
 
 **§ 1º** O valor de ressarcimento dos medicamentos, de que trata o caput do art. 1º desta Portaria na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do Sistema Único de Saúde, corresponderá à zero, a partir da primeira distribuição pelo Ministério da Saúde, conforme o estabelecido nos incisos I, II e III do art. 101 do Anexo XXVIII da Portaria de Consolidação nº 2/GM/MS, de 28 de setembro de 2017.
 
@@ -49,7 +53,11 @@ I - Os valores correspondentes ao ressarcimento de estoque dos medicamentos, ele
 
 **Art. 2º** Fica estabelecida a migração da responsabilidade pela aquisição dos medicamentos alfainterferona 2B 3.000.000UI, alfainterferona 2B 5.000.000UI e alfainterferona 2B 10.000.000UI, constantes no Grupo 06, subgrupo 04 (Medicamentos do Componente Especializado da Assistência Farmacêutica) da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais (OPM) do Sistema Único de Saúde, para as Secretarias Estaduais de Saúde e do Distrito Federal, passando a integrar o grupo 1B do CEAF, conforme identificação a seguir:
 
-<table><tr></tr><tr><td><p>MEDICAMENTO</p></td><td><p>PROCEDIMENTO</p></td></tr><tr><td><p>ALFAINTERFERONA 2B 3.000.000 UI INJETAVEL (POR FRASCO-AMPOLA)</p></td><td><p>06.04.39.001-7</p></td></tr><tr><td><p>ALFAINTERFERONA 2B 5.000.000 UI INJETAVEL (POR FRASCO-AMPOLA)</p></td><td><p>06.04.39.002-5</p></td></tr><tr><td><p>ALFAINTERFERONA 2B 10.000.000 UI INJETAVEL (POR FRASCO-AMPOLA)</p></td><td><p>06.04.39.003-3</p></td></tr></table>
+| MEDICAMENTO | PROCEDIMENTO |
+| --- | --- |
+| ALFAINTERFERONA 2B 3.000.000 UI INJETAVEL (POR FRASCO-AMPOLA) | 06.04.39.001-7 |
+| ALFAINTERFERONA 2B 5.000.000 UI INJETAVEL (POR FRASCO-AMPOLA) | 06.04.39.002-5 |
+| ALFAINTERFERONA 2B 10.000.000 UI INJETAVEL (POR FRASCO-AMPOLA) | 06.04.39.003-3 |
 
 **§ 1º** O valor de ressarcimento dos medicamentos, de que trata o caput do art. 2º desta Portaria na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do Sistema Único de Saúde, será corrigido em até duas competências seguintes à publicação desta Portaria.
 

@@ -39,7 +39,9 @@ TRANSPLANTE DE RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 00 PR 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Pedro Victor Lazaretti Menechini, cirurgião geral e urologista, CRM 35145 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 00 PR 04
+
+IX - membro: Pedro Victor Lazaretti Menechini, cirurgião geral e urologista, CRM 35145 - PR.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada pelo art. 11 da Portaria SAES/MS nº 609, de 15 de setembro de 2022, publicada no Diário Oficial da União nº 190, de 05 de outubro de 2022, seção 1, página 156, os membros a seguir:
 
@@ -51,7 +53,15 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 14 SP 58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Maria Cristina Nunez Seiwald, hematologista e hemoterapeuta, CRM 151737 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Maiana Hamdan Melo Coelho, hematologista e hemoterapeuta, CRM 194283 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Giancarlo Fatobene, hematologista e hemoterapeuta, CRM 139617 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Ana Beatriz Bechara Mafra de Paiva, hematologista e hemoterapeuta, CRM 135511 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 14 SP 58
+
+XI - membro: Maria Cristina Nunez Seiwald, hematologista e hemoterapeuta, CRM 151737 - SP;
+
+XII - membro: Maiana Hamdan Melo Coelho, hematologista e hemoterapeuta, CRM 194283 - SP;
+
+XIII - membro: Giancarlo Fatobene, hematologista e hemoterapeuta, CRM 139617 - SP;
+
+XIV - membro: Ana Beatriz Bechara Mafra de Paiva, hematologista e hemoterapeuta, CRM 135511 - SP.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada pelo art. 11 da Portaria SAES/MS nº 51, de 14 de fevereiro de 2022, publicada no Diário Oficial da União nº 33, de 16 de fevereiro de 2022, seção 1, página 125, os membros a seguir:
 
@@ -59,7 +69,11 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 99 PE 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Gabriela Carvalho Silva, cirurgiã cardiovascular, CRM 26305 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: João Henrique de Andrade Torres, cirurgião cardiovascular, CRM 25138 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 99 PE 03
+
+XIV - membro: Gabriela Carvalho Silva, cirurgiã cardiovascular, CRM 26305 - PE;
+
+XV - membro: João Henrique de Andrade Torres, cirurgião cardiovascular, CRM 25138 - PE.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

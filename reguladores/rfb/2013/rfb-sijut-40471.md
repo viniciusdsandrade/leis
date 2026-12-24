@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40471/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40471/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40471"
-sha256_texto: "36ac1e23812b669024cd87d7f01532b59ab6ebbbc2c68f5f471139f9ce8fc187"
+sha256_texto: "f8064dd106abd85a4ca04f5862604af4a40462d9b95802d7db4a6d8c6db1f520"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 73, de 15 de março de 2013
@@ -25,7 +25,10 @@ A INSPETORA CHEFE ADJUNTA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso
 
 **Art. 1º** Incluídos como Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>ANDRÉ DANTAS QUEIROZ </p>    </td>    <td>    <p>010.965.814-00 </p>    </td>    <td>    <p>10074.720680/2013-02</p>    </td>   </tr>   <tr>    <td>    <p>ANDRÉ LUIZ DA SILVA DE    SOUZA </p>    </td>    <td>    <p>096.500.427-92 </p>    </td>    <td>    <p>10074.720719/2013-83 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| ANDRÉ DANTAS QUEIROZ | 010.965.814-00 | 10074.720680/2013-02 |
+| ANDRÉ LUIZ DA SILVA DE SOUZA | 096.500.427-92 | 10074.720719/2013-83 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

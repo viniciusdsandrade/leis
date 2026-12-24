@@ -111,11 +111,15 @@ CLAUDIO XAVIER SEEFELDER FILHO
 
 ## ANEXO I — Quadro I - Solicitação de orçamento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Trabalho</p></td>      <td rowspan="1" colspan="1"><p>PTRES</p></td>      <td rowspan="1" colspan="1"><p>Fonte</p></td>      <td rowspan="1" colspan="1"><p>Natureza de Despesa</p></td>      <td rowspan="1" colspan="1"><p>UG Responsável</p></td>      <td rowspan="1" colspan="1"><p>Plano Interno</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17 dígitos</p></td>      <td rowspan="1" colspan="1"><p>6 dígitos</p></td>      <td rowspan="1" colspan="1"><p>4 dígitos</p></td>      <td rowspan="1" colspan="1"><p>6 dígitos</p></td>      <td rowspan="1" colspan="1"><p>6 dígitos</p></td>      <td rowspan="1" colspan="1"><p>Nº variável de dígitos (até 11)</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XX.XXX.XXXX.XXXX.XXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXXXX</p></td>      <td rowspan="1" colspan="1"><p>XXXX</p></td>      <td rowspan="1" colspan="1"><p>XX.XX.XX</p></td>      <td rowspan="1" colspan="1"><p>XXXXXX (Sigla Secretaria)</p></td>      <td rowspan="1" colspan="1"><p>XXXXXXX</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Programa de Trabalho | PTRES | Fonte | Natureza de Despesa | UG Responsável | Plano Interno | VALOR |
+| --- | --- | --- | --- | --- | --- | --- |
+| 17 dígitos | 6 dígitos | 4 dígitos | 6 dígitos | 6 dígitos | Nº variável de dígitos (até 11) | R$ |
+| XX.XXX.XXXX.XXXX.XXXX | XXXXXX | XXXX | XX.XX.XX | XXXXXX (Sigla Secretaria) | XXXXXXX |  |
 
 Quadro II - Solicitação de financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número da Nota de Empenho 1</p></td>      <td rowspan="1" colspan="1"><p>Unidade Gestora Emitente2</p></td>      <td rowspan="1" colspan="1"><p>Unidade Gestora Favorecida3</p></td>      <td rowspan="1" colspan="1"><p>Fonte de Recursos4</p></td>      <td rowspan="1" colspan="1"><p>Vinculação5</p></td>      <td rowspan="1" colspan="1"><p>Competência6</p></td>      <td rowspan="1" colspan="1"><p>Categoria de Gastos7</p></td>      <td rowspan="1" colspan="1"><p>Valor8</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Demanda9</p></td>      <td rowspan="1" colspan="1"><p>Beneficiário10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Número da Nota de Empenho 1 | Unidade Gestora Emitente2 | Unidade Gestora Favorecida3 | Fonte de Recursos4 | Vinculação5 | Competência6 | Categoria de Gastos7 | Valor8 | Objeto da Demanda9 | Beneficiário10 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 Observações:
 

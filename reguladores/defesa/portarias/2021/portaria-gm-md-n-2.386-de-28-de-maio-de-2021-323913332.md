@@ -39,4 +39,11 @@ WALTER SOUZA BRAGA NETTO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Proposta</p></td>      <td rowspan="1" colspan="1"><p>Prazo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuição do efetivo de pessoal militar</p></td>      <td rowspan="1" colspan="1"><p>Até 30 de setembro do ano anterior ao que irá surtir seus efeitos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fixação de vagas para promoção obrigatória de oficiais</p></td>      <td rowspan="1" colspan="1"><p>Até 30 de junho do ano para o qual o efetivo foi distribuído.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relação dos cargos privativos de oficial-general</p></td>      <td rowspan="1" colspan="1"><p>Informar as atualizações necessárias até 30 dias antes das datas previstas para a publicação da portaria:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>a) até o dia 31 de janeiro, para a portaria a ser publicada até 28 de fevereiro, referente à promoção de 31 de março;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>b) até o dia 31 de maio, para a portaria a ser publicada até 30 de junho, referente à promoção de 31 de julho; e</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>c) até o dia 25 de setembro, para a portaria a ser publicada até 25 de outubro, referente à promoção de 25 de novembro.</p></td>     </tr>    </tbody>   </table>
+| Tipo de Proposta | Prazo |
+| --- | --- |
+| Distribuição do efetivo de pessoal militar | Até 30 de setembro do ano anterior ao que irá surtir seus efeitos. |
+| Fixação de vagas para promoção obrigatória de oficiais | Até 30 de junho do ano para o qual o efetivo foi distribuído. |
+| Relação dos cargos privativos de oficial-general | Informar as atualizações necessárias até 30 dias antes das datas previstas para a publicação da portaria: |
+|  | a) até o dia 31 de janeiro, para a portaria a ser publicada até 28 de fevereiro, referente à promoção de 31 de março; |
+|  | b) até o dia 31 de maio, para a portaria a ser publicada até 30 de junho, referente à promoção de 31 de julho; e |
+|  | c) até o dia 25 de setembro, para a portaria a ser publicada até 25 de outubro, referente à promoção de 25 de novembro. |

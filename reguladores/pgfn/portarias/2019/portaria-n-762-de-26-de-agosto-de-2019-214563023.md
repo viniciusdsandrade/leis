@@ -57,4 +57,12 @@ JOSÉ LEVI MELLO DO AMARAL JÚNIOR
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Região</p></td><td><p>Quantidade</p></td><td><p>Percentual</p></td></tr><tr><td><p>ÓRGÃO CENTRAL</p></td><td><p>240</p></td><td><p>11%</p></td></tr><tr><td><p>PRIMEIRA REGIAO</p></td><td><p>504</p></td><td><p>23,48%</p></td></tr><tr><td><p>SEGUNDA REGIAO</p></td><td><p>224</p></td><td><p>10,43%</p></td></tr><tr><td><p>TERCEIRA REGIAO</p></td><td><p>569</p></td><td><p>26,51%</p></td></tr><tr><td><p>QUARTA REGIAO</p></td><td><p>403</p></td><td><p>18,77%</p></td></tr><tr><td><p>QUINTA REGIAO</p></td><td><p>206</p></td><td><p>9,5%</p></td></tr><tr><td><p>Total</p></td><td><p>2146</p></td><td><p>100,00%</p></td></tr></table>
+| Região | Quantidade | Percentual |
+| --- | --- | --- |
+| ÓRGÃO CENTRAL | 240 | 11% |
+| PRIMEIRA REGIAO | 504 | 23,48% |
+| SEGUNDA REGIAO | 224 | 10,43% |
+| TERCEIRA REGIAO | 569 | 26,51% |
+| QUARTA REGIAO | 403 | 18,77% |
+| QUINTA REGIAO | 206 | 9,5% |
+| Total | 2146 | 100,00% |

@@ -25,23 +25,38 @@ O CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atribuição que l
 
 I - 1ª Reformulação do CRMV - AM:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>1.068.709,00</p></td><td><p>Despesa Corrente</p></td><td><p>1.126.759,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>280.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>221.950,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.348.709,00</p></td><td><p>TOTAL</p></td><td><p>1.348.709,00</p></td></tr></table>
+| Receita Corrente | 1.068.709,00 | Despesa Corrente | 1.126.759,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 280.000,00 | Despesa de Capital | 221.950,00 |
+| TOTAL | 1.348.709,00 | TOTAL | 1.348.709,00 |
 
 II - 2ª Reformulação do CRMV- MT:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>3.180.173,21</p></td><td><p>Despesa Corrente</p></td><td><p>3.633.558,35</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>473.385,14</p></td><td><p>Despesa de Capital</p></td><td><p>20.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3.653.558,35</p></td><td><p>TOTAL</p></td><td><p>3.653.558,35</p></td></tr></table>
+| Receita Corrente | 3.180.173,21 | Despesa Corrente | 3.633.558,35 |
+| --- | --- | --- | --- |
+| Receita de Capital | 473.385,14 | Despesa de Capital | 20.000,00 |
+| TOTAL | 3.653.558,35 | TOTAL | 3.653.558,35 |
 
 III - 1ª Reformulação do CRMV- AL:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>1.095.110,00</p></td><td><p>Despesa Corrente</p></td><td><p>1.065.010,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>0,00</p></td><td><p>Despesa de Capital</p></td><td><p>30.100,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.095.110,00</p></td><td><p>TOTAL</p></td><td><p>1.095.110,00</p></td></tr></table>
+| Receita Corrente | 1.095.110,00 | Despesa Corrente | 1.065.010,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 0,00 | Despesa de Capital | 30.100,00 |
+| TOTAL | 1.095.110,00 | TOTAL | 1.095.110,00 |
 
 IV - 2ª Reformulação do CRMV- SE:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>711.295,00</p></td><td><p>Despesa Corrente</p></td><td><p>687.770,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>200.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>223.525,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>911.295,00</p></td><td><p>TOTAL</p></td><td><p>911.295,00</p></td></tr></table>
+| Receita Corrente | 711.295,00 | Despesa Corrente | 687.770,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 200.000,00 | Despesa de Capital | 223.525,00 |
+| TOTAL | 911.295,00 | TOTAL | 911.295,00 |
 
 V - 1ª Reformulação do CRMV- MA:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>984.101,33</p></td><td><p>Despesa Corrente</p></td><td><p>827.101,33</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>0,00</p></td><td><p>Despesa de Capital</p></td><td><p>157.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>984.101,33</p></td><td><p>TOTAL</p></td><td><p>984.101,33</p></td></tr></table>
+| Receita Corrente | 984.101,33 | Despesa Corrente | 827.101,33 |
+| --- | --- | --- | --- |
+| Receita de Capital | 0,00 | Despesa de Capital | 157.000,00 |
+| TOTAL | 984.101,33 | TOTAL | 984.101,33 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

@@ -27,4 +27,7 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PROCESSO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.107813/2021-93</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA JUSSARA COSTA FIGUEIREDO</p></td>      <td rowspan="1" colspan="1"><p>1100579</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>PIMENTA BUENO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.107813/2021-93</p></td>      <td rowspan="1" colspan="1"><p>HUDSON DA SILVA OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>1100578</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>PIMENTA BUENO</p></td>     </tr>    </tbody>   </table>
+| **PROCESSO** | **NOME** | **RMS** | **UF** | **MUNICÍPIO** |
+| --- | --- | --- | --- | --- |
+| 25000.107813/2021-93 | FERNANDA JUSSARA COSTA FIGUEIREDO | 1100579 | RO | PIMENTA BUENO |
+| 25000.107813/2021-93 | HUDSON DA SILVA OLIVEIRA | 1100578 | RO | PIMENTA BUENO |

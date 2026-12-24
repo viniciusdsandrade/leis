@@ -607,7 +607,47 @@ III - Convidadas e Convidados, e participantes com credenciamento livre terão s
 
 ## ANEXO II — DISTRIBUIÇÃO DE VAGAS DA 16ª CONFERÊNCIA NACIONAL DE SAÚDE
 
-<table><tr></tr><tr><td><p>Estado/Região</p></td><td><p>NÚMERO DE DELEGADOS</p></td></tr><tr><td><p>Região Norte</p></td><td><p>444</p></td></tr><tr><td><p>Rondônia</p></td><td><p>56</p></td></tr><tr><td><p>Acre</p></td><td><p>48</p></td></tr><tr><td><p>Amazonas</p></td><td><p>76</p></td></tr><tr><td><p>Roraima</p></td><td><p>48</p></td></tr><tr><td><p>Pará</p></td><td><p>112</p></td></tr><tr><td><p>Amapá</p></td><td><p>48</p></td></tr><tr><td><p>Tocantins</p></td><td><p>56</p></td></tr><tr><td><p>Região Nordeste</p></td><td><p>872</p></td></tr><tr><td><p>Maranhão</p></td><td><p>100</p></td></tr><tr><td><p>Piauí</p></td><td><p>68</p></td></tr><tr><td><p>Ceará</p></td><td><p>120</p></td></tr><tr><td><p>Rio Grande do Norte</p></td><td><p>72</p></td></tr><tr><td><p>Paraíba</p></td><td><p>76</p></td></tr><tr><td><p>Pernambuco</p></td><td><p>124</p></td></tr><tr><td><p>Alagoas</p></td><td><p>72</p></td></tr><tr><td><p>Sergipe</p></td><td><p>60</p></td></tr><tr><td><p>Bahia</p></td><td><p>180</p></td></tr><tr><td><p>Região Centro-Oeste</p></td><td><p>296</p></td></tr><tr><td><p>Mato Grosso do Sul</p></td><td><p>64</p></td></tr><tr><td><p>Mato Grosso</p></td><td><p>68</p></td></tr><tr><td><p>Goiás</p></td><td><p>96</p></td></tr><tr><td><p>Distrito Federal</p></td><td><p>68</p></td></tr><tr><td><p>Região Sudeste</p></td><td><p>960</p></td></tr><tr><td><p>Minas Gerais</p></td><td><p>232</p></td></tr><tr><td><p>Espírito Santo</p></td><td><p>76</p></td></tr><tr><td><p>Rio de Janeiro</p></td><td><p>192</p></td></tr><tr><td><p>São Paulo</p></td><td><p>460</p></td></tr><tr><td><p>Região Sul</p></td><td><p>380</p></td></tr><tr><td><p>Paraná</p></td><td><p>140</p></td></tr><tr><td><p>Santa Catarina</p></td><td><p>100</p></td></tr><tr><td><p>Rio Grande do Sul</p></td><td><p>140</p></td></tr><tr><td><p>TOTAL DE DELEGADOS DOS ESTADOS</p></td><td><p>2.952</p></td></tr><tr><td><p>TOTAL DE DELEGADOS NACIONAIS*</p></td><td><p>296</p></td></tr><tr><td><p>TOTAL DE DELEGADOS NA 16ª. CONFERÊNCIA NACIONAL DE SAÚDE</p></td><td><p>3.248</p></td></tr><tr><td><p>TOTAL DE CONVIDADOS</p></td><td><p>974</p></td></tr><tr><td><p>TOTAL DE DELEGADOS/AS INDÍGENAS</p></td><td><p>200</p></td></tr><tr><td><p>TOTAL DE PARTICIPANTES LIVRES</p></td><td><p>100</p></td></tr><tr><td><p>TOTAL DE PARTICIPANTES NA 16ª. CONFERÊNCIA NACIONAL DE SAÚDE</p></td><td><p>4.522</p></td></tr></table>
+| Estado/Região | NÚMERO DE DELEGADOS |
+| --- | --- |
+| Região Norte | 444 |
+| Rondônia | 56 |
+| Acre | 48 |
+| Amazonas | 76 |
+| Roraima | 48 |
+| Pará | 112 |
+| Amapá | 48 |
+| Tocantins | 56 |
+| Região Nordeste | 872 |
+| Maranhão | 100 |
+| Piauí | 68 |
+| Ceará | 120 |
+| Rio Grande do Norte | 72 |
+| Paraíba | 76 |
+| Pernambuco | 124 |
+| Alagoas | 72 |
+| Sergipe | 60 |
+| Bahia | 180 |
+| Região Centro-Oeste | 296 |
+| Mato Grosso do Sul | 64 |
+| Mato Grosso | 68 |
+| Goiás | 96 |
+| Distrito Federal | 68 |
+| Região Sudeste | 960 |
+| Minas Gerais | 232 |
+| Espírito Santo | 76 |
+| Rio de Janeiro | 192 |
+| São Paulo | 460 |
+| Região Sul | 380 |
+| Paraná | 140 |
+| Santa Catarina | 100 |
+| Rio Grande do Sul | 140 |
+| TOTAL DE DELEGADOS DOS ESTADOS | 2.952 |
+| TOTAL DE DELEGADOS NACIONAIS\* | 296 |
+| TOTAL DE DELEGADOS NA 16ª. CONFERÊNCIA NACIONAL DE SAÚDE | 3.248 |
+| TOTAL DE CONVIDADOS | 974 |
+| TOTAL DE DELEGADOS/AS INDÍGENAS | 200 |
+| TOTAL DE PARTICIPANTES LIVRES | 100 |
+| TOTAL DE PARTICIPANTES NA 16ª. CONFERÊNCIA NACIONAL DE SAÚDE | 4.522 |
 
 \* Serão eleitas e eleitos 144 (cento e quarenta e quatro) Conselheiras e Conselheiros Nacionais, titulares e suplentes e 152 (cento e cinquenta e dois) Delegadas eleitas e Delegados eleitos pelo Pleno do CNS, equivalente a 10% do número total de Delegadas e Delegados eleitos nas conferências estaduais.
 

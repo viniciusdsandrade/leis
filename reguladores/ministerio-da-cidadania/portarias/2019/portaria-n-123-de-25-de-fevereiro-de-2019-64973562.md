@@ -27,4 +27,5 @@ JOSÉ PAULO SOARES MARTINS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>MIGUEL FERNANDO PEREZ SILVA</p></td><td><p>5234713946</p></td><td><p>Humanidades</p></td><td><p>Obras de Referência - Acervo Bibliográfico - Evento Literário - Eventos e ações de incentivo à leitura - Livros de valor Artístico - Livros de valor Literário - Livros de valor Humanístico - Periódicos e outras publicações.</p></td><td><p>Nível II</p></td></tr></table>
+| MIGUEL FERNANDO PEREZ SILVA | 5234713946 | Humanidades | Obras de Referência - Acervo Bibliográfico - Evento Literário - Eventos e ações de incentivo à leitura - Livros de valor Artístico - Livros de valor Literário - Livros de valor Humanístico - Periódicos e outras publicações. | Nível II |
+| --- | --- | --- | --- | --- |

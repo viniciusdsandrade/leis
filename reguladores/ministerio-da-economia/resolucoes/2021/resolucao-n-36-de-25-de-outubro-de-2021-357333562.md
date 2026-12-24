@@ -23,7 +23,7 @@ O PRESIDENTE DA COFIEX, no uso de suas atribuições conferidas pelo Parágrafo 
 
 Autorizar, com as ressalvas estipuladas, a' preparação do Programa, nos seguintes termos:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p><strong>1. Nome:</strong>Programa de Sustentabilidade Fiscal, Eficiência e Eficácia do Gasto Público do Estado de Mato Grosso - Pro-Gestão Mato Grosso</p></td>     </tr>    </tbody>   </table>
+**1. Nome:**Programa de Sustentabilidade Fiscal, Eficiência e Eficácia do Gasto Público do Estado de Mato Grosso - Pro-Gestão Mato Grosso
 
 2\. Mutuário: Estado de Mato Grosso
 

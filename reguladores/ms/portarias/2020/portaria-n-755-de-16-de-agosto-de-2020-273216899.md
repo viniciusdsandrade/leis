@@ -37,7 +37,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 16 SP 30</p></td></tr><tr><td rowspan="1" colspan="1"><p>VIII - membro: Carlos Henrique Vieira Ferreira, ortopedista, CRM 143604 - SP.</p></td></tr></table>
+Nº do SNT: 1 12 16 SP 30
+
+VIII - membro: Carlos Henrique Vieira Ferreira, ortopedista, CRM 143604 - SP.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada art. 11 da Portaria nº 1.307/SAS/MS, de 23 de agosto de 2018, publicada no Diário Oficial da União nº 165, de 27 de agosto de 2018, Seção 1, páginas 139 e 140, os membros a seguir:
 
@@ -45,7 +47,11 @@ FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT 1 02 10 RJ 23</p></td></tr><tr><td rowspan="1" colspan="1"><p>XVII - membro: Munique Ana Pimentel Siqueira, cirurgiã geral, CRM 1081705 - RJ;</p></td></tr><tr><td rowspan="1" colspan="1"><p>XVIII - membro: Ricardo do Carmo Zanella, cirurgião geral, CRM 1164074 - RJ.</p></td></tr></table>
+Nº do SNT 1 02 10 RJ 23
+
+XVII - membro: Munique Ana Pimentel Siqueira, cirurgiã geral, CRM 1081705 - RJ;
+
+XVIII - membro: Ricardo do Carmo Zanella, cirurgião geral, CRM 1164074 - RJ.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada nº art. 6° da Portaria nº 703/SAES/MS, de 31 de julho de 2020, publicada no Diário Oficial da União nº 152, de 10 de agosto de 2020, Seção 1, página 66, os membros a seguir:
 
@@ -53,7 +59,11 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 20 RS 05</p></td></tr><tr><td rowspan="1" colspan="1"><p>V - membro: Michel Luft , ortopedista e traumatologista, CRM 31855 - RS;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VI - membro: Marcelo Rodrigues de Souza , ortopedista e traumatologista, CRM 30212 - RS.</p></td></tr></table>
+Nº do SNT: 1 12 20 RS 05
+
+V - membro: Michel Luft , ortopedista e traumatologista, CRM 31855 - RS;
+
+VI - membro: Marcelo Rodrigues de Souza , ortopedista e traumatologista, CRM 30212 - RS.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada no art. 2° da Portaria nº 1.389/SAS/MS, de 3 de setembro de 2018, publicada no Diário Oficial da União nº 173, de 6 de setembro de 2018, Seção 1, página 52, o membro a seguir:
 
@@ -61,7 +71,9 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT 1 02 18 PR 01</p></td></tr><tr><td rowspan="1" colspan="1"><p>VIII - membro: Andre Gustavo Santos Pereira, cirurgião geral e cirurgião do aparelho digestivo, CRM 44946 - PR.</p></td></tr></table>
+Nº do SNT 1 02 18 PR 01
+
+VIII - membro: Andre Gustavo Santos Pereira, cirurgião geral e cirurgião do aparelho digestivo, CRM 44946 - PR.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

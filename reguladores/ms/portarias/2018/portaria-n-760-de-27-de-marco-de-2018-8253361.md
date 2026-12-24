@@ -53,4 +53,7 @@ RICARDO BARROS
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p>BA</p></td><td><p>Feira de Santana</p></td><td><p>Case Zilda Arns</p></td><td><p>Municipal</p></td><td><p>90</p></td><td><p>R$ 8.556,00</p></td><td><p>R$ 16.042,50</p></td></tr><tr><td></td><td></td><td><p>Case Juiz Melo Matos</p></td><td></td><td><p>10</p></td><td><p>R$ 7.486,50</p></td><td></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | Feira de Santana | Case Zilda Arns | Municipal | 90 | R$ 8.556,00 | R$ 16.042,50 |
+|  |  | Case Juiz Melo Matos |  | 10 | R$ 7.486,50 |  |

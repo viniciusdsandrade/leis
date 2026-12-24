@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62440/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62440/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62440"
-sha256_texto: "ad46258c75d1826464c00852f3ebaca16d6547f8d2b0198f6e0873b6057239f4"
+sha256_texto: "669dbea45e7b574f33601d8c3c4092f1af227a714bf2858421ef9204cc9d73e5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 46, de 24 de março de 2015
@@ -25,6 +25,8 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 1\. Autorizar o fornecimento de 222(duzentos e vinte e dois) selos de controle, tipo Uísque, cor amarelo, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GLENLIVET  			15YO F OAK CAN CORK</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 1.000 ml, 40 GL, idade 15 anos</p>  		</td>  		<td>  			<p>222</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GLENLIVET 15YO F OAK CAN CORK | Caixas de 6 garrafas de 1.000 ml, 40 GL, idade 15 anos | 222 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

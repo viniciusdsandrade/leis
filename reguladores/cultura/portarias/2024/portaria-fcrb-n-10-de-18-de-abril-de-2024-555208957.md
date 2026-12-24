@@ -25,6 +25,9 @@ O PRESIDENTE DA FUNDAÇÃO CASA DE RUI BARBOSA, no uso das suas atribuições, e
 
 ## Anexo I — META INSTITUCIONAL/GLOBAL - 10º CICLO - FUNDAÇÃO CASA DE RUI BARBOSA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>META</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DAS METAS</p></td>      <td rowspan="1" colspan="1"><p>MATERIAL PARA MENSURAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Executar, no mínimo, 80% dos limites de empenhos autorizados pelo Poder Executivo, correspondentes à LOA2024, até o final do exercício financeiro.</p></td>      <td rowspan="1" colspan="1"><p>Relatório da Divisão de Planejamento e Orçamento, apresentando o percentual atingido até o último dia do exercício de 2024.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Executar, no mínimo, 20% dos limites de empenhos autorizados à FCRB pelo Poder Executivo, correspondentes à LOA2025 até 31/05/2025.</p></td>      <td rowspan="1" colspan="1"><p>Relatório da Divisão de Planejamento e Orçamento, apresentando o percentual atingido até o dia 31/5/2025.</p></td>     </tr>    </tbody>   </table>
+| META | DESCRIÇÃO DAS METAS | MATERIAL PARA MENSURAÇÃO |
+| --- | --- | --- |
+| 1 | Executar, no mínimo, 80% dos limites de empenhos autorizados pelo Poder Executivo, correspondentes à LOA2024, até o final do exercício financeiro. | Relatório da Divisão de Planejamento e Orçamento, apresentando o percentual atingido até o último dia do exercício de 2024. |
+| 2 | Executar, no mínimo, 20% dos limites de empenhos autorizados à FCRB pelo Poder Executivo, correspondentes à LOA2025 até 31/05/2025. | Relatório da Divisão de Planejamento e Orçamento, apresentando o percentual atingido até o dia 31/5/2025. |
 
 ALEXANDRE SANTINI

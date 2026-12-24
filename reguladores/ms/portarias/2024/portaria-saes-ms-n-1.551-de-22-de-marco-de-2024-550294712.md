@@ -43,7 +43,15 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 03 SP 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericórdia de São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 62.779.145/0001-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2688689</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dr. Cesario Mota Junior, nº 112, Bairro: Vila Buarque, São Paulo/SP, CEP: 01.221-020.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 03 SP 19
+
+I - denominação: Irmandade da Santa Casa de Misericórdia de São Paulo
+
+II - CNPJ: 62.779.145/0001-90
+
+III - CNES: 2688689
+
+IV - endereço: Rua Dr. Cesario Mota Junior, nº 112, Bairro: Vila Buarque, São Paulo/SP, CEP: 01.221-020.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de fígado ao estabelecimento de saúde a seguir identificados:
 
@@ -53,7 +61,15 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 02 20 BA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Martagao Gesteira/ Liga Alvaro Bahia Contra Mortalidade Infantil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.170.723/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0004278</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Jose Duarte, n114, Bairro Tororo, Salvador/BA, CEP 40050-050</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 02 20 BA 01
+
+I - denominação: Hospital Martagao Gesteira/ Liga Alvaro Bahia Contra Mortalidade Infantil
+
+II - CNPJ: 15.170.723/0001-06
+
+III - CNES: 0004278
+
+IV - endereço: Rua Jose Duarte, n114, Bairro Tororo, Salvador/BA, CEP 40050-050
 
 **Art. 3º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico e alogênico aparentado à equipe de saúde a seguir identificada:
 
@@ -63,7 +79,11 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 07 SP 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Juliana Sobreira de Almeida, hematologista e hemoterapeuta, CRM 122730-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Viviane Mayumi Endo Takeda, hematologista e hemoterapeuta, CRM 152753-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 07 SP 22
+
+I - responsável técnico: Juliana Sobreira de Almeida, hematologista e hemoterapeuta, CRM 122730-SP;
+
+II - membro: Viviane Mayumi Endo Takeda, hematologista e hemoterapeuta, CRM 152753-SP.
 
 **Art. 4º** Fica concedida renovação de autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -71,7 +91,23 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 20 BA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Leonardo Fernandes Canedo, cirurgião geral, CRM 16800-BA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Bernardo Fernandes Canedo, cirurgião geral, CRM 17994-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Iuri Pedreira Filardi Alves, cirurgião geral, CRM 21485-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Raquel Fraga Teixeira Von Weyhrother, hepatologista, CRM 30371-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Tiago Silva de Oliveira, hepatologista, CRM 25691-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro Luna de Carvalho Almeida, anestesiologista, CRM 30381-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Alana de Oliveira Silva Cantharino, anestesiologista, CRM 25021-BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Beatriz Regis Machado Plessim, anestesiologista, CRM 36801-BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 20 BA 01
+
+I - responsável técnico: Leonardo Fernandes Canedo, cirurgião geral, CRM 16800-BA
+
+II - membro: Bernardo Fernandes Canedo, cirurgião geral, CRM 17994-BA;
+
+III - membro: Iuri Pedreira Filardi Alves, cirurgião geral, CRM 21485-BA;
+
+IV - membro: Raquel Fraga Teixeira Von Weyhrother, hepatologista, CRM 30371-BA;
+
+V - membro: Tiago Silva de Oliveira, hepatologista, CRM 25691-BA;
+
+VI - membro Luna de Carvalho Almeida, anestesiologista, CRM 30381-BA;
+
+VII - membro: Alana de Oliveira Silva Cantharino, anestesiologista, CRM 25021-BA;
+
+VIII - membro: Beatriz Regis Machado Plessim, anestesiologista, CRM 36801-BA.
 
 **Art. 5º** As renovações de autorizações concedidas por meio desta Portaria para equipes especializadas e estabelecimentos de saúde terão validade de 1 (um) ano, em conformidade com o estabelecido nos parágrafos 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

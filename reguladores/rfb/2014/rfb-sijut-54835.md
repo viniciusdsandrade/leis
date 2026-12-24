@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54835/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54835/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54835"
-sha256_texto: "5977ed8e217256392175d772bcc2eb84d6f6698ae293ca94f55ef15fa4c139ac"
+sha256_texto: "356a6f4a97d6f25121360af629087c21d52cde52cdb1b60cb1742b4162ec1116"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF06 nº 18, de 24 de julho de 2014
@@ -27,13 +27,17 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 6ª REGIÃO FISCAL, no uso da 
 
 **Art. 2º** Este regime aplica-se, exclusivamente, aos produtos abaixo relacionados, que serão remetidos com substituição do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Papel-pergaminho  			e cartão-pergaminho (sulfurizados), papel impermeável  			a gorduras, papel vegetal, papel cristal e outros papéis  			calandrados transparentes ou translúcidos, em rolos ou em  			folhas: Papel cristal e outros papéis calandrados  			transparentes ou translúcidos.   			</p>  		</td>  		<td>  			<p>4806.40.00</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código TIPI |
+| --- | --- |
+| Papel-pergaminho e cartão-pergaminho (sulfurizados), papel impermeável a gorduras, papel vegetal, papel cristal e outros papéis calandrados transparentes ou translúcidos, em rolos ou em folhas: Papel cristal e outros papéis calandrados transparentes ou translúcidos. | 4806.40.00 |
 
 **Parágrafo único.** O regime não se aplica ao IPI devido no desembaraço aduaneiro de produtos de procedência estrangeira.
 
 **Art. 3º** Os produtos constantes do art. 2º serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados na industrialização do seguinte produto:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Finalidade</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sabões,  			produtos e preparações orgânicos tensoativos,  			em barras, pães, pedaços ou figuras moldadas, e  			papel, pastas (ouates), feltros e falsos tecidos, impregnados,  			revestidos ou recobertos de sabão ou de detergentes: Outros  			– Ex 01 – Sabão.</p>  		</td>  		<td>  			<p>Industrialização</p>  		</td>  		<td>  			<p>3401.11.90</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Finalidade | Código TIPI |
+| --- | --- | --- |
+| Sabões, produtos e preparações orgânicos tensoativos, em barras, pães, pedaços ou figuras moldadas, e papel, pastas (ouates), feltros e falsos tecidos, impregnados, revestidos ou recobertos de sabão ou de detergentes: Outros – Ex 01 – Sabão. | Industrialização | 3401.11.90 |
 
 **Art. 4º** Este Ato Declaratório não convalida a classificação fiscal dos produtos, nem a correspondente alíquota, como discriminados pela requerente no Termo de Compromisso.
 

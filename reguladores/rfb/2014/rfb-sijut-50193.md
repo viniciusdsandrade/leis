@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50193/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50193/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50193"
-sha256_texto: "62a332706d8c88c35031f465c1473e73e7f5af42b0980bcd54ade8291f0a9b18"
+sha256_texto: "ecf6e44f18e7390e94be7beac19c33cce30a2612be6d94e6261a7decaea36941"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 5, de 19 de fevereiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM FRANCA/SP, no us
 
 1\. Incluir no Registro de Ajudantes de Despachante Aduaneiro, com fundamento no artigo 810 do Regulamento Aduaneiro, Decreto nº 6.759, de 5 de fevereiro de 2009, com a redação dada pelo Decreto nº 7.213, de 15 de junho de 2010, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO Nº </p>    </td>   </tr>   <tr>    <td>    <p>ANA RITA DE CAMPOS HUETO </p>    </td>    <td>    <p>311.8553758-39 </p>    </td>    <td>    <p>13855.720428/2014-77 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| ANA RITA DE CAMPOS HUETO | 311.8553758-39 | 13855.720428/2014-77 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -21,6 +21,14 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso de suas atr
 
 **Art. 1º** Tornar pública a aprovação pelo Comitê Gestor do FSA, em sua 62ª Reunião, realizada em 16 de março de 2022, do Plano Anual de Investimentos - PAI, conforme as ações orçamentárias previstas na Lei Orçamentária Anual - LOA de 2022, com a distribuição dos recursos pelos programas definidos no art. 47 da Medida Provisória nº 2.228-1, de 2001:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>PLANO ANUAL DE INVESTIMENTOS 2022</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AÇÃO</p><p></p></td>      <td rowspan="1" colspan="1"><p>VALOR</p><p></p></td>      <td rowspan="1" colspan="1"><p>INVESTIMENTO</p><p></p></td>      <td rowspan="1" colspan="1"><p>CRÉDITO</p><p></p></td>      <td rowspan="1" colspan="1"><p>APOIO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRODECINE</p></td>      <td rowspan="1" colspan="1"><p>180.000.000</p></td>      <td rowspan="1" colspan="1"><p>180.000.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRODAV</p></td>      <td rowspan="1" colspan="1"><p>120.000.000</p></td>      <td rowspan="1" colspan="1"><p>120.000.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROINFRA</p></td>      <td rowspan="1" colspan="1"><p>100.200.000</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>100.000.000</p></td>      <td rowspan="1" colspan="1"><p>200.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>400.200.000</p></td>      <td rowspan="1" colspan="1"><p>300.000.000</p></td>      <td rowspan="1" colspan="1"><p>100.000.000</p></td>      <td rowspan="1" colspan="1"><p>200.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">PLANO ANUAL DE INVESTIMENTOS 2022</td></tr>
+<tr><td>AÇÃO</td><td>VALOR</td><td>INVESTIMENTO</td><td>CRÉDITO</td><td>APOIO</td></tr>
+<tr><td>PRODECINE</td><td>180.000.000</td><td>180.000.000</td><td></td><td></td></tr>
+<tr><td>PRODAV</td><td>120.000.000</td><td>120.000.000</td><td></td><td></td></tr>
+<tr><td>PROINFRA</td><td>100.200.000</td><td></td><td>100.000.000</td><td>200.000</td></tr>
+<tr><td>Total Geral</td><td>400.200.000</td><td>300.000.000</td><td>100.000.000</td><td>200.000</td></tr>
+</table>
 
 ALEX BRAGA

@@ -37,4 +37,14 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICIPIO</p></td><td><p>CNES</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td><td><p>PEDIDO</p></td><td><p>IMPACTO</p></td><td><p>HABILITAÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>MÊS</p></td><td></td></tr><tr><td><p>430210</p></td><td><p>RS</p></td><td><p>BENTO GONÇALVES</p></td><td><p>6633137</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>330015</p></td><td><p>RJ</p></td><td><p>APERIBÉ</p></td><td><p>7590865</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>150835</p></td><td><p>PA</p></td><td><p>VITÓRIA DO XINGU</p></td><td><p>9029265</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>250960</p></td><td><p>PB</p></td><td><p>MONTE HOREBE</p></td><td><p>7493010</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>250810</p></td><td><p>PB</p></td><td><p>LAGOA</p></td><td><p>7827296</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>250073</p></td><td><p>PB</p></td><td><p>AMPARO</p></td><td><p>9147020</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr><tr><td><p>240450</p></td><td><p>RN</p></td><td><p>GUAMARÉ</p></td><td><p>9173862</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 11.000,00</p></td><td><p>404</p></td></tr><tr><td><p>354820</p></td><td><p>SP</p></td><td><p>SANTO ANTÔNIO DO PINHAL</p></td><td><p>6448519</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td><td><p>CREDENCIAMENTO</p></td><td><p>R$ 8.250,00</p></td><td><p>403</p></td></tr></table>
+| IBGE | UF | MUNICIPIO | CNES | TIPO CEO | GESTÃO | PEDIDO | IMPACTO | HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | MÊS |  |
+| 430210 | RS | BENTO GONÇALVES | 6633137 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 330015 | RJ | APERIBÉ | 7590865 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 150835 | PA | VITÓRIA DO XINGU | 9029265 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 250960 | PB | MONTE HOREBE | 7493010 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 250810 | PB | LAGOA | 7827296 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 250073 | PB | AMPARO | 9147020 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |
+| 240450 | RN | GUAMARÉ | 9173862 | 2 | MUNICIPAL | CREDENCIAMENTO | R$ 11.000,00 | 404 |
+| 354820 | SP | SANTO ANTÔNIO DO PINHAL | 6448519 | 1 | MUNICIPAL | CREDENCIAMENTO | R$ 8.250,00 | 403 |

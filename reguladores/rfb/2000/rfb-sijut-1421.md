@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1421/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1421/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1421"
-sha256_texto: "8e6872dbe6255d3839bb416d520b8b93726ca04e305feb2fcb2f1a972c75ec10"
+sha256_texto: "2c01efb2e4aa10277280129b7b6b11830dcbb7eaa84bc324de8d01c8f4d4cc1b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 27, de 25 de abril de 2000
@@ -29,4 +29,4 @@ ANEXO ÚNICO
 
 Nome do veículo: Boxer Versão: 320 M Capacidade de transporte: 10 (dez) ou 15 (quinze) pessoas, dependendo da configuração dos bancos Tipo de Ignição: por compressão Cilindradas: 2.800cm3 Marca: Peugeot Fabricante: Fiat Auto SpA. - Itália Ano/modelo: 2000
 
-<table>        <tbody>          <tr>            <td>                Nome do veículo: Boxer              Versão: 320 M              Capacidade de transporte: 10 (dez) ou 15 (quinze) pessoas,              dependendo da configuração dos bancos              Tipo de Ignição: por compressão              Cilindradas: 2.800cm3              Marca: Peugeot              Fabricante: Fiat Auto SpA. - Itália              Ano/modelo: 2000            </td>          </tr>        </tbody>      </table>
+Nome do veículo: Boxer Versão: 320 M Capacidade de transporte: 10 (dez) ou 15 (quinze) pessoas, dependendo da configuração dos bancos Tipo de Ignição: por compressão Cilindradas: 2.800cm3 Marca: Peugeot Fabricante: Fiat Auto SpA. - Itália Ano/modelo: 2000

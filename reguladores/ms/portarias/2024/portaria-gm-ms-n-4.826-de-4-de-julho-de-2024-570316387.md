@@ -45,4 +45,13 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>CENTRAL</p></td>      <td rowspan="1" colspan="1"><p>290760</p></td>      <td rowspan="1" colspan="1"><p>R$ 676.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>RUSSAS</p></td>      <td rowspan="1" colspan="1"><p>231180</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>IBOTIRAMA</p></td>      <td rowspan="1" colspan="1"><p>291320</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>SERRA PRETA</p></td>      <td rowspan="1" colspan="1"><p>293040</p></td>      <td rowspan="1" colspan="1"><p>R$ 800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>NOVA OLINDA DO NORTE</p></td>      <td rowspan="1" colspan="1"><p>130310</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.080.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>BIRITINGA</p></td>      <td rowspan="1" colspan="1"><p>290360</p></td>      <td rowspan="1" colspan="1"><p>R$ 500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>EIRUNEPÉ</p></td>      <td rowspan="1" colspan="1"><p>130140</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.260.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>ITUAÇU</p></td>      <td rowspan="1" colspan="1"><p>291720</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.000.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | TOTAL |
+| --- | --- | --- | --- |
+| BA | CENTRAL | 290760 | R$ 676.000,00 |
+| CE | RUSSAS | 231180 | R$ 3.100.000,00 |
+| BA | IBOTIRAMA | 291320 | R$ 1.200.000,00 |
+| BA | SERRA PRETA | 293040 | R$ 800.000,00 |
+| AM | NOVA OLINDA DO NORTE | 130310 | R$ 1.080.000,00 |
+| BA | BIRITINGA | 290360 | R$ 500.000,00 |
+| AM | EIRUNEPÉ | 130140 | R$ 1.260.000,00 |
+| BA | ITUAÇU | 291720 | R$ 1.000.000,00 |

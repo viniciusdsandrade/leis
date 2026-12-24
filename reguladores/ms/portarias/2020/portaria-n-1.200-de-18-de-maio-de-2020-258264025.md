@@ -39,4 +39,13 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td><td><p>Estabelecimento</p></td><td><p>Nº da proposta SAIPS</p></td><td><p>Valor (Parcela única)</p></td></tr><tr><td><p>PE</p></td><td><p>Moreno</p></td><td><p>260940</p></td><td><p>Municipal</p></td><td><p>SRT I</p></td><td><p>110005</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>Iguaba Grande</p></td><td><p>330187</p></td><td><p>Municipal</p></td><td><p>SRT I</p></td><td><p>12806</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>Santa Maria do Suaçuaí</p></td><td><p>315820</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>111716</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Botucatu</p></td><td><p>350750</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>18114</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Salto</p></td><td><p>354520</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>115715</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Santos</p></td><td><p>354850</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>52274</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>Itapetinga</p></td><td><p>291640</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>102629</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>Iguatu</p></td><td><p>230550</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>111134</p></td><td><p>R$ 20.000,00</p></td></tr></table>
+| UF | Município | IBGE | Gestão | Estabelecimento | Nº da proposta SAIPS | Valor (Parcela única) |
+| --- | --- | --- | --- | --- | --- | --- |
+| PE | Moreno | 260940 | Municipal | SRT I | 110005 | R$ 20.000,00 |
+| RJ | Iguaba Grande | 330187 | Municipal | SRT I | 12806 | R$ 20.000,00 |
+| MG | Santa Maria do Suaçuaí | 315820 | Municipal | SRT II | 111716 | R$ 20.000,00 |
+| SP | Botucatu | 350750 | Municipal | SRT II | 18114 | R$ 20.000,00 |
+| SP | Salto | 354520 | Municipal | SRT II | 115715 | R$ 20.000,00 |
+| SP | Santos | 354850 | Municipal | SRT II | 52274 | R$ 20.000,00 |
+| BA | Itapetinga | 291640 | Municipal | SRT II | 102629 | R$ 20.000,00 |
+| CE | Iguatu | 230550 | Municipal | SRT II | 111134 | R$ 20.000,00 |

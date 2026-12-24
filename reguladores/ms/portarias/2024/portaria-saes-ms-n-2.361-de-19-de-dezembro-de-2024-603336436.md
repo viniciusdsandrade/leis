@@ -41,7 +41,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 24 RJ 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Escola Alvaro Alvim - Fundação Benedito Pereira Nunes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 28.964.252/0001-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2287447</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Barão da Lagoa Dourada, nº 409, Bairro: Centro, Campos dos Goytacazes/RJ, CEP: 28.035-211.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 24 RJ 11
+
+I - denominação: Hospital Escola Alvaro Alvim - Fundação Benedito Pereira Nunes
+
+II - CNPJ: 28.964.252/0001-50
+
+III - CNES: 2287447
+
+IV - endereço: Barão da Lagoa Dourada, nº 409, Bairro: Centro, Campos dos Goytacazes/RJ, CEP: 28.035-211.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido ocular humano a equipes de saúde a seguir identificadas:
 
@@ -49,7 +57,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 RJ 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Guilherme Barbosa de Souza Araújo, oftalmologista, CRM 52. 1120468 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Pedro Martins Tavares Scianni Morais, oftalmologista, CRM 52. 1179942 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Luiza Assed de Souza Morais, oftalmologista, CRM 52. 954128 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Laís Mesquita Caetano, oftalmologista, CRM 52. 1075560 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 RJ 14
+
+I - responsável técnico: Guilherme Barbosa de Souza Araújo, oftalmologista, CRM 52. 1120468 - RJ;
+
+II - membro: Pedro Martins Tavares Scianni Morais, oftalmologista, CRM 52. 1179942 - RJ;
+
+III - membro: Luiza Assed de Souza Morais, oftalmologista, CRM 52. 954128 - RJ;
+
+IV - membro: Laís Mesquita Caetano, oftalmologista, CRM 52. 1075560 - RJ.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de fígado a equipe de saúde a seguir identificada:
 
@@ -57,7 +73,17 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 24 DF 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Igor Ferreira Vieira, cirurgião geral e do aparelho digestivo, CRM 20024 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Lucio Lucas Pereira, cirurgião geral e do aparelho digestivo, CRM 11033 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Anna Paula Mendanha da Silva Aureliano, gastroenterologista, CRM 25334 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Gabriel Magalhães Nunes Guimarães, anestesiologista, CRM 15590 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Alexandre Fuckner Artiaga, anestesiologista, CRM24669- DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 24 DF 04
+
+I - responsável técnico: Igor Ferreira Vieira, cirurgião geral e do aparelho digestivo, CRM 20024 - DF;
+
+II - membro: Lucio Lucas Pereira, cirurgião geral e do aparelho digestivo, CRM 11033 - DF;
+
+III - membro: Anna Paula Mendanha da Silva Aureliano, gastroenterologista, CRM 25334 - DF;
+
+IV - membro: Gabriel Magalhães Nunes Guimarães, anestesiologista, CRM 15590 - DF;
+
+V - membro: Alexandre Fuckner Artiaga, anestesiologista, CRM24669- DF.
 
 **Art. 4º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico a equipe de saúde a seguir identificada:
 
@@ -65,7 +91,17 @@ TRANSPLANTE DE MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 24 DF 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Flávia Zattar Piazera, hematologista e hemoterapeuta, CRM 17030 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Juliana Minuncio Nascimento, hematologista e hemoterapeuta, CRM 19870 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Luiz Henrique Athaides Ramos, hematologista e hemoterapeuta, CRM 26171 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Pedro Paulo Faust Machado, hematologista e hemoterapeuta, CRM 30642 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Rafael de Sá Vasconcelos, hematologista e hemoterapeuta, CRM 14309 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 24 DF 05
+
+I - responsável técnico: Flávia Zattar Piazera, hematologista e hemoterapeuta, CRM 17030 - DF;
+
+II - membro: Juliana Minuncio Nascimento, hematologista e hemoterapeuta, CRM 19870 - DF;
+
+III - membro: Luiz Henrique Athaides Ramos, hematologista e hemoterapeuta, CRM 26171 - DF;
+
+IV - membro: Pedro Paulo Faust Machado, hematologista e hemoterapeuta, CRM 30642 - DF;
+
+V - membro: Rafael de Sá Vasconcelos, hematologista e hemoterapeuta, CRM 14309 - DF.
 
 **Art. 5º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de 2 (dois) anos em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

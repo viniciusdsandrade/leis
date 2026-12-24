@@ -39,6 +39,13 @@ JOENIA WAPICHANA
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE PROMOÇÃO AO DESENVOLVIMENTO SUSTENTÁVEL</p></td>      <td rowspan="1" colspan="1"><p>DPDS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[...]</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Técnico Especializado</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>FCE 4.03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[...]</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Promoção da Cidadania</p></td>      <td rowspan="1" colspan="1"><p>CGPC</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[...]</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Técnico Especializado</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>FCE 4.03</p></td>     </tr>    </tbody>   </table>
+| DIRETORIA DE PROMOÇÃO AO DESENVOLVIMENTO SUSTENTÁVEL | DPDS | 1 | Diretor | CCE 1.15 |
+| --- | --- | --- | --- | --- |
+| [...] |  |  |  |  |
+| Assessor Técnico Especializado |  | 1 |  | FCE 4.03 |
+| [...] |  |  |  |  |
+| Coordenação-Geral de Promoção da Cidadania | CGPC | 1 | Coordenador-Geral | CCE 1.13 |
+| [...] |  |  |  |  |
+| Assessor Técnico Especializado |  | 2 |  | FCE 4.03 |
 
 ......................................................................................................................." (NR)

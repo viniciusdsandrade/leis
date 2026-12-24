@@ -317,7 +317,17 @@ CAIO VIEIRA DE MELLO
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>RELATÓRIO DE CONSOLIDAÇÃO DA FADI - RC</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UNIDADE DE AVALIAÇÃO:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PERÍODO DE AVALIAÇÃO:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SERVIDORES AVALIADOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Matrícula SIAPE</p> 			</td> 			<td> 			<p>NOME DO (A) SERVIDOR (A)</p> 			</td> 			<td> 			<p>TOTAL DE PONTOS NA AVALIAÇÃO DE DESEMPENHO INDIVIDUAL</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>declaramos que os dados acima apresentados consolidam os resultados dos Formulários de Avaliação de Desempenho Individual - FADI, os quais serão utilizados para fins de análise da progressão e promoção dos Auditores-Fiscais do Trabalho, conforme dispõe o Decreto nº 9.366 de 08.05.2018.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Local e Data: ____/____/____</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>__________________________________</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Responsável pela Unidade Avaliada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(carimbo)</p> 			</td> 		</tr> 	</tbody> </table>
+| RELATÓRIO DE CONSOLIDAÇÃO DA FADI - RC |  |  |
+| --- | --- | --- |
+| UNIDADE DE AVALIAÇÃO: |  |  |
+| PERÍODO DE AVALIAÇÃO: |  |  |
+| SERVIDORES AVALIADOS |  |  |
+| Matrícula SIAPE | NOME DO (A) SERVIDOR (A) | TOTAL DE PONTOS NA AVALIAÇÃO DE DESEMPENHO INDIVIDUAL |
+| declaramos que os dados acima apresentados consolidam os resultados dos Formulários de Avaliação de Desempenho Individual - FADI, os quais serão utilizados para fins de análise da progressão e promoção dos Auditores-Fiscais do Trabalho, conforme dispõe o Decreto nº 9.366 de 08.05.2018. |  |  |
+| Local e Data: \_\_\_\_/\_\_\_\_/\_\_\_\_ |  |  |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |  |  |
+| Responsável pela Unidade Avaliada |  |  |
+| (carimbo) |  |  |
 
 ## ANEXO II — Ministério do Trabalho
 
@@ -329,7 +339,25 @@ Coordenação-Geral de Gestão de Pessoas
 
 PEDIDO DE RECONSIDERAÇÃO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>PEDIDO DE RECONSIDERAÇÃO (AVALIAÇÃO DE DESEMPENHO INDIVIDUAL AUDITOR - FISCAL DO TRABALHO)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NOME DO SERVIDOR:</p>  			<p> </p> 			</td> 			<td> 			<p>MATRÍCULA SIAPE:</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CARGO:</p> 			</td> 			<td> 			<p>FUNÇÃO:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LOTAÇÃO:</p> 			</td> 			<td> 			<p>EQUIPE DE TRABALHO:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E-MAIL:</p> 			</td> 			<td> 			<p>DATA DO PREENCHIMENTO DO FADI: / /</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1. FUNDAMENTAÇÃO (Anexar cópia do FADI)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Solicito à Unidade de Gestão de Pessoas o encaminhamento do pedido de reconsideração referente ao resultado da avaliação de desempenho individual, relativa ao período de ____/____/_______ a ____/____/______, para a análise da minha chefia imediata, com fundamento nas seguintes justificativas:</p>  			<p> </p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p> </p>  			<p> </p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p> </p>  			<p> </p>  			<p> </p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p> </p>  			<p>Nesses termos, peço deferimento.</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Data: _______/_______/__________</p>  			<p> </p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>________________________________________</p>  			<p>Servidor Avaliado</p>  			<p>(carimbo)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2. ENCAMINHAMENTO DA UNIDADE DE GESTÃO DE PESSOAS PARA A CHEFIA IMEDIATA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p> </p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Data: _______/_______/_________</p>  			<p> </p>  			<p> </p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>__________________________________</p>  			<p>Unidade de Gestão de Pessoas</p>  			<p>(carimbo)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3. CONSIDERAÇÕES E DECISÃO DA CHEFIA IMEDIATA (1ª Instância)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>( ) Pedido de Reconsideração, total ou parcialmente, deferido. À Unidade de Gestão de Pessoas para ciência do interessado.</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>( ) Pedido de Reconsideração indeferido. À Unidade de Gestão de Pessoas para ciência do interessado.</p>  			<p> </p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Data: _______/________/___________</p>  			<p> </p>  			<p> </p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>_______________________________________</p>  			<p>Chefia Imediata</p>  			<p>(carimbo)</p> 			</td> 		</tr> 	</tbody> </table>
+| PEDIDO DE RECONSIDERAÇÃO (AVALIAÇÃO DE DESEMPENHO INDIVIDUAL AUDITOR - FISCAL DO TRABALHO) |  |
+| --- | --- |
+| NOME DO SERVIDOR: | MATRÍCULA SIAPE: |
+| CARGO: | FUNÇÃO: |
+| LOTAÇÃO: | EQUIPE DE TRABALHO: |
+| E-MAIL: | DATA DO PREENCHIMENTO DO FADI: / / |
+| 1. FUNDAMENTAÇÃO (Anexar cópia do FADI) |  |
+| Solicito à Unidade de Gestão de Pessoas o encaminhamento do pedido de reconsideração referente ao resultado da avaliação de desempenho individual, relativa ao período de \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_\_ a \_\_\_\_/\_\_\_\_/\_\_\_\_\_\_, para a análise da minha chefia imediata, com fundamento nas seguintes justificativas: |  |
+| Nesses termos, peço deferimento. |  |
+| Data: \_\_\_\_\_\_\_/\_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_\_\_ |  |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Servidor Avaliado<br>(carimbo) |  |
+| 2. ENCAMINHAMENTO DA UNIDADE DE GESTÃO DE PESSOAS PARA A CHEFIA IMEDIATA |  |
+| Data: \_\_\_\_\_\_\_/\_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_\_ |  |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Unidade de Gestão de Pessoas<br>(carimbo) |  |
+| 3. CONSIDERAÇÕES E DECISÃO DA CHEFIA IMEDIATA (1ª Instância) |  |
+| ( ) Pedido de Reconsideração, total ou parcialmente, deferido. À Unidade de Gestão de Pessoas para ciência do interessado. |  |
+| ( ) Pedido de Reconsideração indeferido. À Unidade de Gestão de Pessoas para ciência do interessado. |  |
+| Data: \_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_\_\_\_ |  |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Chefia Imediata<br>(carimbo) |  |
 
 ## ANEXO III — Ministério do Trabalho
 
@@ -341,4 +369,17 @@ Coordenação-Geral de Gestão de Pessoas
 
 PEDIDO DE RECURSO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>PEDIDO DE RECURSO (AVALIAÇÃO DE DESEMPENHO INDIVIDUAL AUDITOR - FISCAL DO TRABALHO)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NOME DO SERVIDOR:</p>  			<p> </p> 			</td> 			<td> 			<p>MATRÍCULA SIAPE:</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CARGO:</p> 			</td> 			<td> 			<p>FUNÇÃO:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LOTAÇÃO:</p> 			</td> 			<td> 			<p>EQUIPE DE TRABALHO:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E-MAIL:</p> 			</td> 			<td> 			<p>DATA DO PREENCHIMENTO DO FADI: / /</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SOLICITAÇÃO DE RECURSO AO CAD</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>( ) Tenho interesse em impetrar recurso ao CAD. Solicito à Unidade de Gestão de Pessoas o encaminhamento do recurso referente ao resultado da avaliação de desempenho individual, relativa ao período de ______/______/_______ a ______/______/________, para a análise do CAD, com fundamento nas seguintes justificativas:</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 		<tr> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>5. CONSIDERAÇÕES E DECISÃO DO CAD (Última Instância)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p> </p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>( ) Recurso, total ou parcialmente, deferido. À Unidade de Gestão de Pessoas para ciência do interessado.</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>( ) Recurso indeferido. À Unidade de Gestão de Pessoas para ciência do interessado.</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Data:___/____/____ Data:___/____/______ Data:____/_____/____</p>  			<p>_________________ _____________________ ______________________</p>  			<p>Membro do CAD Membro do CAD Membro do CAD</p>  			<p>(carimbo) (carimbo) (carimbro)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5.1 CIENTE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Data: _________/________/__________ Data: __________/_______/___________</p>  			<p>________________________________________ _____________________________________</p>  			<p>Unidade de Gestão de Pessoas Unidade de Gestão de Pessoas</p>  			<p>(carimbo) (carimbo)</p> 			</td> 		</tr> 	</tbody> </table>
+| PEDIDO DE RECURSO (AVALIAÇÃO DE DESEMPENHO INDIVIDUAL AUDITOR - FISCAL DO TRABALHO) |  |
+| --- | --- |
+| NOME DO SERVIDOR: | MATRÍCULA SIAPE: |
+| CARGO: | FUNÇÃO: |
+| LOTAÇÃO: | EQUIPE DE TRABALHO: |
+| E-MAIL: | DATA DO PREENCHIMENTO DO FADI: / / |
+| SOLICITAÇÃO DE RECURSO AO CAD |  |
+| ( ) Tenho interesse em impetrar recurso ao CAD. Solicito à Unidade de Gestão de Pessoas o encaminhamento do recurso referente ao resultado da avaliação de desempenho individual, relativa ao período de \_\_\_\_\_\_/\_\_\_\_\_\_/\_\_\_\_\_\_\_ a \_\_\_\_\_\_/\_\_\_\_\_\_/\_\_\_\_\_\_\_\_, para a análise do CAD, com fundamento nas seguintes justificativas: |  |
+| 5. CONSIDERAÇÕES E DECISÃO DO CAD (Última Instância) |  |
+| ( ) Recurso, total ou parcialmente, deferido. À Unidade de Gestão de Pessoas para ciência do interessado. |  |
+| ( ) Recurso indeferido. À Unidade de Gestão de Pessoas para ciência do interessado. |  |
+| Data:\_\_\_/\_\_\_\_/\_\_\_\_ Data:\_\_\_/\_\_\_\_/\_\_\_\_\_\_ Data:\_\_\_\_/\_\_\_\_\_/\_\_\_\_<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Membro do CAD Membro do CAD Membro do CAD<br>(carimbo) (carimbo) (carimbro) |  |
+| 5.1 CIENTE |  |
+| Data: \_\_\_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_\_\_ Data: \_\_\_\_\_\_\_\_\_\_/\_\_\_\_\_\_\_/\_\_\_\_\_\_\_\_\_\_\_<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Unidade de Gestão de Pessoas Unidade de Gestão de Pessoas<br>(carimbo) (carimbo) |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57735/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57735/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57735"
-sha256_texto: "f155f9574357dda6d1b38c41d794a47d49f6e9c208ce5033cc9da66e27b1e643"
+sha256_texto: "055f504351eaccee97bad097a21b19f685a0dd8d9fb0b3e8dabea5d3925bbf21"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 323, de 30 de outubro de 2014
@@ -41,4 +41,9 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td colspan="2">  			<p>ENQUADRAMENTO  			(letra/ nº recibo )</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.369.741/0001-00</p>  		</td>  		<td>  			<p>BIANCO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00-03</p>  		</td>  		<td>  			<p>H</p>  		</td>  		<td>  			<p>06459805747697</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.369.741/0001-00</p>  		</td>  		<td>  			<p>BIANCO</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.00-03</p>  		</td>  		<td>  			<p>G</p>  		</td>  		<td>  			<p>06459912747698</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.369.741/0001-00</p>  		</td>  		<td>  			<p>BIANCO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00-04</p>  		</td>  		<td>  			<p>I</p>  		</td>  		<td>  			<p>06460007747699</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo )</td></tr>
+<tr><td>18.369.741/0001-00</td><td>BIANCO</td><td>De 671ml até 1000ml</td><td>2204.21.00-03</td><td>H</td><td>06459805747697</td></tr>
+<tr><td>18.369.741/0001-00</td><td>BIANCO</td><td>Acima de 2000ml</td><td>2204.29.00-03</td><td>G</td><td>06459912747698</td></tr>
+<tr><td>18.369.741/0001-00</td><td>BIANCO</td><td>De 671ml até 1000ml</td><td>2204.21.00-04</td><td>I</td><td>06460007747699</td></tr>
+</table>

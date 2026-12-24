@@ -35,7 +35,9 @@ CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 03 14 SP 22</p></td></tr><tr><td><p>II - membro: Diogo Osternack Curi Lage, cirurgião cardíaco, CRM 133046.</p></td></tr></table>
+I - Nº do SNT 1 03 14 SP 22
+
+II - membro: Diogo Osternack Curi Lage, cirurgião cardíaco, CRM 133046.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

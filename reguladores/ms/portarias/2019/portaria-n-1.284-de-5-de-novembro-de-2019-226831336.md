@@ -35,7 +35,13 @@ CÓRNEA/ESCLERA: 24.07
 
 PARAÍBA
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 13 PB 04</p></td></tr><tr><td><p>I - responsável técnico: Fábio Gomes Queiroz, oftalmologista, CRM 4502;</p></td></tr><tr><td><p>II - membro: Sabino Rolim Guimarães Filho, oftalmologista, CRM 3397;</p></td></tr><tr><td><p>III - membro: Antonio Harrison Sarmento Costa, oftalmologista, CRM 4777.</p></td></tr></table>
+Nº do SNT: 1 11 13 PB 04
+
+I - responsável técnico: Fábio Gomes Queiroz, oftalmologista, CRM 4502;
+
+II - membro: Sabino Rolim Guimarães Filho, oftalmologista, CRM 3397;
+
+III - membro: Antonio Harrison Sarmento Costa, oftalmologista, CRM 4777.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria - para equipe especializada - terá validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

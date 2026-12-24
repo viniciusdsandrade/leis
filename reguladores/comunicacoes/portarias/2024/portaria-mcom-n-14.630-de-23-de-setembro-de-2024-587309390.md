@@ -31,4 +31,8 @@ Wilson Diniz Wellisch
 
 ANEXO I RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>PEDRAS DE FOGO</p></td>      <td rowspan="1" colspan="1"><p>44 (quarenta e quatro)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>Petição 11272868</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>GOIANA</p></td>      <td rowspan="1" colspan="1"><p>43 (quarenta e três)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>Petição 11272868</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>TIMBAÚBA</p></td>      <td rowspan="1" colspan="1"><p>16 (dezesseis)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>Petição 11272868</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| PB | PEDRAS DE FOGO | 44 (quarenta e quatro) | Primário | Petição 11272868 |
+| PE | GOIANA | 43 (quarenta e três) | Primário | Petição 11272868 |
+| PE | TIMBAÚBA | 16 (dezesseis) | Primário | Petição 11272868 |

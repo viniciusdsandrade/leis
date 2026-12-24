@@ -31,7 +31,11 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda do Estado de Minas Gerais
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>93.</p></td>      <td rowspan="1" colspan="1"><p>WEY EMPREENDIMENTOS E PARTICIPACOES S.A.</p><p>CNPJ: 09.414.733/0002-28</p><p>IE: 34696790100</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MINAS GERAIS</td></tr>
+<tr><td>93.</td><td>WEY EMPREENDIMENTOS E PARTICIPACOES S.A.<br>CNPJ: 09.414.733/0002-28<br>IE: 34696790100</td></tr>
+</table>
 
 ".
 

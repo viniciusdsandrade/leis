@@ -35,7 +35,9 @@ Considerando a Deliberação CIB-RJ nº 12, de 22 de março de 2019, publicada n
 
 **Art. 1º** Ficam desabilitados todos leitos psiquiátricos do Hospital Psiquiátrico Vale das Hortências, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>CNPJ/FMS</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td><td><p>Quantidade de Leito</p></td></tr><tr><td><p>SP</p></td><td><p>Leitos Psiquiatria - 47</p></td><td><p>2078236</p></td><td><p>45.474.863/0001-39</p></td><td><p>Piedade</p></td><td><p>353780</p></td><td><p>Estadual</p></td><td><p>160</p></td></tr></table>
+| UF | Tipo | CNES | CNPJ/FMS | Município | IBGE | Gestão | Quantidade de Leito |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Leitos Psiquiatria - 47 | 2078236 | 45.474.863/0001-39 | Piedade | 353780 | Estadual | 160 |
 
 **Art. 2º** A Comissão Intergestores Bipartite - CIB do Estado de São Paulo, deve informar à Coordenação-Geral de Saúde Mental, Álcool e outras Drogas - CGMAD do Ministério da Saúde sobre o destino dos recursos correspondentes ao financiamento do equipamento ora descredenciado, que deverão ser aplicados na sua Rede de Atenção Psicossocial, para homologação ou repactuação, no prazo de 90 (noventa) dias.
 

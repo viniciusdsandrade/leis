@@ -75,13 +75,1837 @@ Redação original, efeitos até 04.10.12.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td colspan="2"> <p>ESTADO</p> <p>Decreto Estadual</p> <p>Final da vigência</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2" rowspan="33"> <p>ALAGOAS</p> <p>- Decreto nº 22.637, de 11 de abril de 2012</p> <p>- Decreto nº 14.919, de 14 de maio de 2012</p> <p>- Vigente 180 dias (até 10/11/2012).</p> <p> Acrescidos os diplomas legais abaixo pelo Conv. ICMS 124/12, efeitos a partir de 21.12.12.</p> <p>- Decreto nº 19.919, de 14 de maio de 2012.</p> <p>- Decreto nº 23.313, de 9 de novembro de 2012.</p> <p>Acrescidos os diplomas legais abaixo pelo Conv. ICMS 41/13, efeitos a partir de 14.06.13.</p> <p>- Decreto nº 24.179, de 3 de janeiro de 2013.</p> <p>- Portaria nº 57, de 9 de maio de 2013, da Secretaria de Defesa Civil do Ministério da Integração Regional.</p> <p>Acrescido o diploma legal abaixo pelo Conv. ICMS 51/13, efeitos a partir de 01.07.13</p> <p>- Decreto nº 26.908, de 3 de julho de 2013</p> <p>  </p><p></p> <p>  </p><p></p> <p>  </p><p></p> </td> <td> <p>1. Água Branca</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>2. Batalha</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>3. Belo Monte</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>4. Cacibinhas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>5. Canapi</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>6. Carneiros</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>7. Craíbas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>8. Delmiro Gouveia</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>9. Dois Riachos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>10. Estrela de Alagoas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>11. Girau do Ponciano</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>12. Inhapi</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>13. Jacaré dos Homens</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>14. Jaramatai</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>15. Major Izidoro</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>16. Maravilha</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>17. Mata Grande</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>18. Minador do Negrão</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>19. Monteirópolis</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>20. Olho D’Água das Flores</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>21. Olho D’Água do Casado</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>22. Olivença</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>23. Ouro Branco</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>24. Palestina</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>25. Palmeira dos Índios</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>26. Pão de Açúcar</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>27. Pariconha</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>28. Piranhas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>29. Poço das Trincheiras</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>30. Santana do Ipanema</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>31. São José da Tapera</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>32. Senador Rui Palmeira</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>33. Traipu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Acrescidos municípios pelo Conv. ICMS 41/13, efeitos a partir de 14.06.13</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 34. Arapiraca </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 35. Coitê do Nóia </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 36. Igaci </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 37. Quebrangulo </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 38. Mar Vermelho </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 39. Viçosa </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Acrescidos o diploma legal abaixo pelo Conv. ICMS 03/13, efeitos a partir de 01.04.13.</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>BAHIA</p> </td> <td rowspan="2"> <p>MUNICÍPIOS:</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>- Decreto nº 14.436 de 18 de março de 2013</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>1.         Abaíra</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>2.         Abaré</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>3.         Adustina</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>4.         Água Fria</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>5.         Amargosa</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>6.         América Dourada</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>7.         Anagé</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>8.         Andaraí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>9.         Andorinha</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>10.      Anguera</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>11.      Antas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>12.      Antônio Cardoso</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>13.      Antônio Gonçalves</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>14.      Aracatu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>15.      Araci</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>16.      Aramari</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>17.      Banzaê</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>18.      Barra</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>19.      Barra da Estiva</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>20.      Barra do Mendes</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>21.   Barro Alto</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>22.      Barrocas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>23.Belo Campo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>24.      Biritinga</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>25.      Boa Nova</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>26.      Boa Vista do Tupim</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>27.      Bom Jesus da Serra</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>28.      Boninal</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>29.      Bonito</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>30.      Boquira</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>31.      Brumado</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>32.      Cabaceiras do Paraguaçu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>33.      Caém</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>34.      Caetanos</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>35.      Cafarnaum</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>36.      Caldeirão Grande</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>37.      Campo Alegre de Lourdes</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>38.      Campo Formoso</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>39.      Canarana</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>40.      Candeal</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>41.      Candiba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>42.      Cansanção</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>43.      Canudos</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>44.      Capela do Alto Alegre</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>45.      Capim Grosso</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>46.      Caraíbas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>47.      Casa Nova</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>48.      Castro Alves</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>49.      Caturama</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>50.      Central</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>51.      Chorrochó</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>52.      Cícero Dantas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>53.      Cipó</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>54.      Conceição do Coité</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>55.      Condeúba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>56.      Contendas do Sincorá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>57.      Coração de Maria</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>58.      Cordeiros</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>59.      Coronel João Sá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>60.      Cravolândia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>61.      Crisópolis</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>62.      Curaçá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>63.      Dom Basílio</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>64.      Elísio Medrado</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>65.      Encruzilhada</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>66.      Entre Rios</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>67.      Érico Cardoso</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>68.      Euclides da Cunha</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>69.      Fátima</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>70.      Filadéldia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>71.      Gavião</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>72.      Glória</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>73.      Governador Mangabeira</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>74.      Guajerú</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>75.      Heliópolis</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>76.      Ibiassucê</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>77.      Ibicoara</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>78.      Ibipeba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>79.      Ibipitanga</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>80.      Ibiquera</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>81.      Ibitiara</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>82.      Ibititá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>83.      Ichu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>84.      Inhambupe</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>85.      Ipecaetá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>86.      Ipirá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>87.      Ipupiara</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>88.      Irajuba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>89.      Iramaia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>90.      Iraquara</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>91.      Irará</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>92.      Irecê</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>93.      Itaberaba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>94.      Itaetê</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>95.      Itaguaçu da Bahia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>96.      Itapicuru</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>97.      Itatim</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>98.      Itiruçu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>99.      Itiúba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>100.        Ituaçu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>101.          Iuiú</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>102.          Jacobina</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>103.          Jaguarari</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>104.          Jeremoabo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>105.          João Dourado</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>106.          Juazeiro</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>107.          Jussara</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>108.          Jussiape</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>109.          Lafaiete Coutinho</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>110.          Lagedo do Tabocal</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>111.          Lagoa Real</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>112.          Lajedinho</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>113.          Lamarão</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>114.          Lapão</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>115.          Livramento de Nossa Senhora</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>116.          Macajuba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>117.          Macaúbas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>118.          Macururé</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>119.          Maetinga</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>120.          Mairi</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>121.          Malhada de Pedras</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>122.          Manoel Vitorino</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>123.          Maracás</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>124.          Marcionílio Souza</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>125.          Miguel Calmon</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>126.          Mirangaba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>127.          Mirante</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>128.          Monte Santo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>129.          Morro do Chapéu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>130.          Mortugaba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>131.          Mucugê</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>132.          Mulungu do Morro</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>133.          Mundo Novo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>134.          Muquém do São Francisco</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>135.          Nordestina</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>136.          Nova Fátima</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>137.          Nova Itarana</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>138.          Nova Redenção</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>139.          Nova Soure</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>140.          Novo Horizonte</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>141.          Novo Triunfo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>142.          Oliveira dos Brejinhos</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>143.          Ouriçangas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>144.          Ourolândia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>145.          Palmeiras</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>146.          Paramirim</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>147.          Paratinga</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>148.          Paripiranga</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>149.          Paulo Afonso</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>150.          Pé de Serra</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>151.          Pedrão</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>152.          Pedro Alexandre</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>153.          Piatã</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>154.          Pilão Arcado</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>155.          Pindaí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>156.          Pindobaçu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>157.          Pintadas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>158.          Piripá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>159.          Piritiba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>160.          Planaltino</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>161.          Planalto</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>162.          Poções</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>163.          Ponto Novo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>164.          Presidente Jânio Quadros</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>165.          Queimadas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>166.          Quijingue</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>167.          Quixabeira</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>168.          Rafael Jambeiro</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>169.          Remanso</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>170.          Retirolândia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>171.          Riachão do Jacuípe</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>172.          Ribeira do Amparo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>173.          Ribeira do Pombal</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>174.          Ribeirão do Largo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>175.          Rio de Contas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>176.          Rio do Pires</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>177.          Rio Real</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>178.          Rodelas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>179.          Ruy Barbosa</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>180.          Santa Bárbara</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>181.          Santa Brígida</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>182.          Santa Inês</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>183.          Santa Luz</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>184.          Santa Teresinha</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>185.          Santanópolis</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>186.          Santo Estevão</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>187.          São Domingos</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>188.          São Gabriel</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>189.          São José do Jacuípe</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>190.          Sátiro Dias</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>191.          Saúde</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>192.          Seabra</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>193.          Sebastião Laranjeiras</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>194.          Senhor do Bonfim</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>195.          Sento Sé</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>196.          Serra do Ramalho</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>197.          Serra Preta</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>198.          Serrinha</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>199.          Serrolândia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>200.          Sítio do Quinto</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>201.          Sobradinho</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>202.          Souto Soares</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>203.          Tanhaçu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>204.          Tanque Novo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>205.          Tanquinho</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>206.          Tapiramutá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>207.          Teofilândia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>208.          Tremedal</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>209.          Tucano</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>210.          Uauá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>211.          Uibaí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>212.          Umburanas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>213.          Valente</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>214.          Várzea da Roça</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>215.          Várzea do Poço</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>216.          Várzea Nova</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>217.          Vitória da Conquista</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>218.          Wagner</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>BAHIA</p> </td> <td> <p>MUNICÍPIOS:</p> </td> <td></td> </tr><tr><td colspan="2" rowspan="236"> <p>Redação original, efeitos até 31.12.12.</p> <p>- Decretos nº s, 13.616, 13.622, 13.623, 13.624, 13.626, 13.647, 13.649, 13.650, 13.652, 13.653, 13.654, 13.656, 13.657, 13.658, 13.666, 13.667, 13.668, 13.669, 13.671, 13.672, 13.679, 13.680, 13.687, 13.693, 13.702, 13.703, 13.704, 13.705, 13.714, 13.715, 13.716, 13.717, 13.718, 13.724, 13.725, 13.729, 13.728, 13.730, 13.732, 13.737, 13.731, 13.734, 13.735, 13.736, 13.739, 13.740, 13.741, 13.742, 13.749, 13.750, 13.751, 13.756, 13.757, 13.759, 13.760, 13.761, 13.762, 13.763, 13.764, 13.766, 13.768, 13.773, 13.774, 13.775, 13.776, 13.777, 13.778, 13.779, 13.782, 13.785, 13.787, 13.788, 13.789, 13.790, 13.791, 13.792, 13.781, 13.783, 13.784, 13.786, 13.793, 13.794, 13.798, 13.800, 13.811, 13.812, 13.813, 13.814, 13.822, 13.823, 13.829, 13.830, 13.833, 13.821, 13.824, 13.825, 13.826, 13.827, 13.831, 13.832, 13.834, 13.835, 13.836, 13.837, 13.845, 13.846, 13.847, 13.848, 13.849, 13.850, 13.851, 13.852, 13.853, 13.854, 13.855, 13.858, 13.859, 13.869, 13.861, 13.862, 13.864, 13.865, 13.866, 13.867, 13.871, 13.872, 13.873, 13.878, 13.879, 13.882, 13.883, 13.885, 13.886, 13.874, 13.875, 13.876, 13.877, 13.880, 13.881, 13.884, 13.888, 13.889, 13.890, 13.891, 13.892, 13.893, 13.894, 13.895, 13.896, 13.897, 13.898, 13.899, 13.900, 13.901, 13.902, 13.903, 13.904, 13.906, 13.907, 13.908, 13.909, 13.910, 13.916, 13.917, 13.919, 13.920, 13.921, 13.922, 13.923, 13.924, 13.925, 13.926, 13.927, 13.928, 13.929, 13.930, 13.931, 13.932, 13.933, 13.934, 13.935, 13.936, 13.938, 13.939, 13.941, 13.942, 13.943, 13.944, 13.951, 13.952, 13.953, 13.954, 13.955, 13.956, 13.958, 13.959, 13.961, 13.963, 13.964, 13.968, 13.969, 13.970, 13.971, 13.972, 13.973, 13.974, 13.975, 13.977, 13.979, 13.980, 13.981, 13.982, 13.985, 13.986.</p> <p>- Vigentes até 2012.</p> <p>  </p><p></p> </td> <td> <p>1. Abaíra</p> </td> <td></td> </tr><tr><td> <p>2. Abaré</p> </td> <td></td> </tr><tr><td> <p>3. Adustina</p> </td> <td></td> </tr><tr><td> <p>4. Água Fria</p> </td> <td></td> </tr><tr><td> <p>5. Amargosa</p> </td> <td></td> </tr><tr><td> <p>6. América Dourada</p> </td> <td></td> </tr><tr><td> <p>7. Anagé</p> </td> <td></td> </tr><tr><td> <p>8. Andaraí</p> </td> <td></td> </tr><tr><td> <p>9. Andorinha</p> </td> <td></td> </tr><tr><td> <p>10. Anguera</p> </td> <td></td> </tr><tr><td> <p>11. Antônio Cardoso</p> </td> <td></td> </tr><tr><td> <p>12. Antônio Gonçalves</p> </td> <td></td> </tr><tr><td> <p>13. Aracatu</p> </td> <td></td> </tr><tr><td> <p>14. Araci</p> </td> <td></td> </tr><tr><td> <p>15. Baixa Grande</p> </td> <td></td> </tr><tr><td> <p>16. Banzaê</p> </td> <td></td> </tr><tr><td> <p>17. Barra</p> </td> <td></td> </tr><tr><td> <p>18. Barra da Estiva</p> </td> <td></td> </tr><tr><td> <p>19. Barra do Choça</p> </td> <td></td> </tr><tr><td> <p>20. Barra do Mendes</p> </td> <td></td> </tr><tr><td> <p>21. Barro Alto</p> </td> <td></td> </tr><tr><td> <p>22. Barrocas</p> </td> <td></td> </tr><tr><td> <p>23. Belo Campo</p> </td> <td></td> </tr><tr><td> <p>24. Biritinga</p> </td> <td></td> </tr><tr><td> <p>25. Boa Nova</p> </td> <td></td> </tr><tr><td> <p>26. Boa Vista do Tupim</p> </td> <td></td> </tr><tr><td> <p>27. Bom Jesus da Lapa</p> </td> <td></td> </tr><tr><td> <p>28. Bom Jesus da Serra</p> </td> <td></td> </tr><tr><td> <p>29. Boninal</p> </td> <td></td> </tr><tr><td> <p>30. Bonito</p> </td> <td></td> </tr><tr><td> <p>31. Boquira</p> </td> <td></td> </tr><tr><td> <p>32. Botuporã</p> </td> <td></td> </tr><tr><td> <p>33. Brotas de Macaúbas</p> </td> <td></td> </tr><tr><td> <p>34. Brumado</p> </td> <td></td> </tr><tr><td> <p>35. Buritirama</p> </td> <td></td> </tr><tr><td> <p>36. Cabaceiras do Paraguaçu</p> </td> <td></td> </tr><tr><td> <p>37. Caculé</p> </td> <td></td> </tr><tr><td> <p>38. Caém</p> </td> <td></td> </tr><tr><td> <p>39. Caetanos</p> </td> <td></td> </tr><tr><td> <p>40. Caetité</p> </td> <td></td> </tr><tr><td> <p>41. Cafarnaum</p> </td> <td></td> </tr><tr><td> <p>42. Caldeirão Grande</p> </td> <td></td> </tr><tr><td> <p>43. Campo Alegre de Lourdes</p> </td> <td></td> </tr><tr><td> <p>44. Campo Formoso</p> </td> <td></td> </tr><tr><td> <p>45. Canápolis*</p> </td> <td></td> </tr><tr><td> <p>46. Canarana</p> </td> <td></td> </tr><tr><td> <p>47. Candeal</p> </td> <td></td> </tr><tr><td> <p>48. Candiba</p> </td> <td></td> </tr><tr><td> <p>49. Cândido Sales</p> </td> <td></td> </tr><tr><td> <p>50. Cansanção</p> </td> <td></td> </tr><tr><td> <p>51. Canudos</p> </td> <td></td> </tr><tr><td> <p>52. Capela do Alto Alegre</p> </td> <td></td> </tr><tr><td> <p>53. Capim Grosso</p> </td> <td></td> </tr><tr><td> <p>54. Casa Nova</p> </td> <td></td> </tr><tr><td> <p>55. Castro Alves</p> </td> <td></td> </tr><tr><td> <p>56. Caturama</p> </td> <td></td> </tr><tr><td> <p>57. Central</p> </td> <td></td> </tr><tr><td> <p>58. Chorrochó</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>59. Cícero Dantas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>60. Cipó</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>61. Conceição do Coité</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>62. Condeúba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>63. Contendas do Sincorá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>64. Cordeiros</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>65. Coronel João Sá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>66. Crisópolis</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>67. Curaçá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>68. Dom Basílio</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>69. Elísio Medrado</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>70. Encruzilhada</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>71. Entre Rios*</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>72. Euclides da Cunha</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>73. Fátima</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>74. Feira de Santana</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>75. Filadéldia</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>76. Gavião</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>77. Gentio do Ouro</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>78. Glória</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>79. Governador Mangabeira*</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>80. Guajerú</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>81. Guanambi</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>82. Heliópolis</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>83. Iaçu</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>84. Ibiassucê</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>85. Ibicoara</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>86. Ibipeba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>87. Ibipitanga</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>88. Ibiquera</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>89. Ibitiara</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>90. Ibititá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>91. Ibotirama</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>92. Ichu</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>93. Igaporã</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>94. Ipecaetá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>95. Ipirá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>96. Ipupiara</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>97. Irajuba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>98. Iramaia</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>99. Iraquara</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>100. Irará*</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>101. Irecê</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>102. Itaberaba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>103. Itaetê</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>104. Itaguaçu da Bahia</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>105. Itapicuru</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>106. Itatim</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>107. Itiruçu</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>108. Itiúba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>109. Iuiu</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>110. Jacaraci</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>111. Jacobina</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>112. Jaguarari</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>113. Jequié</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>114. Jeremoabo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>115. João Dourado</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>116. Juazeiro</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>117. Jussara</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>118. Jussiape</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>119. Lafaiete Coutinho</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>120. Lajedinho</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>121. Lagedo do Tabocal</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>122. Lagoa Real</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>123. Lamarão</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>124. Lapão</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>125. Lençois</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>126. Licínio de Almeida</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>127. Livramento de Nossa Senhora</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>128. Macajuba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>129. Macaúbas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>130. Macururé</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>131. Maetinga</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>132. Mairi</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>133. Malhada</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>134. Malhada de Pedras</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>135. Manoel Vitorino</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>136. Mansidão*</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>137. Maracás</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>138. Marcionílio Souza</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>139. Matina</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>140. Miguel Calmon</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>141. Milagres</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>142. Mirangaba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>143. Mirante</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>144. Monte Santo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>145. Morro do Chapéu</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>146. Morpará</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>147. Mortugaba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>148. Mucugê</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>149. Mulungu do Morro</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>150. Mundo Novo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>151. Muquém do São Francisco</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>152. Nordestina</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>153. Nova Fátima</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>154. Nova Itarana</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>155. Nova Redenção</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>156. Nova Soure</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>157. Novo Horizonte</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>158. Novo Triunfo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>159. Oliveira dos Brejinhos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>160. Ouriçangas*</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>161. Ourolândia</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>162. Palmas de Monte Alto</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>163. Paratinga</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>164. Paripiranga</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>165. Paulo Afonso</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>166. Pé de Serra</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>167. Pedrão*</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>168. Pedro Alexandre</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>169. Piatã</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>170. Pilão Arcado</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>171. Pindaí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>172. Pindobaçu</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>173. Pintadas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>174. Piripá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>175. Piritiba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>176. Planaltino</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>177. Planalto</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>178. Poções</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>179. Ponto Novo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>180. Presidente Dutra</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>181. Presidente Jânio Quadros</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>182. Queimadas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>183. Quijingue</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>184. Quixabeira</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>185. Rafael Jambeiro</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>186. Remanso</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>187. Retirolândia</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>188. Riachão do Jacuípe</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>189. Riacho de Santana</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>190. Rio de Contas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>191. Rio do Antônio</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>192. Rio do Pires</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>193. Rodelas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>194. Ruy Barbosa</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>195. Santa Bárbara</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>196. Santa Brígida</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>197. Santa Inês</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>198. Santaluz</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>199. Santanópolis</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>200. Santa Rita de Cássia*</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>201. Santa Teresinha</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>202. Santo Estêvão</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>203. São Domingos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>204. São Gabriel</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>205. São José do Jacuípe</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>206. Sátiro Dias</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>207. Saúde</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>208. Seabra</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>209. Sebastião Laranjeiras</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>210. Senhor do Bonfim</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>211. Sento Sé</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>212. Serra Dourada</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>213. Serra Preta</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>214. Serra do Ramalho</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>215. Serrinha</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>216. Serrolândia</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>217. Sítio do Quinto</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>218. Souto Soares</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>219. Tanhaçu</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>220. Tanque Novo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>221. Tanquinho</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>222. Tapiramutá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>223. Teofilândia</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>224. Tremedal</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>225. Tucano</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>226. Uauá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>227. Uibaí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>228. Umburanas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>229. Urandí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>230. Utinga</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>231. Valente</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>232. Várzea da Roça</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>233. Várzea do Poço</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>234. Várzea Nova</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>235. Vitória da Conquista</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>236. Xique Xique</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2" rowspan="17"> <p>CEARÁ</p> <p>Acrescidos os diplomas legais abaixo pelo Conv. ICMS 03/13, efeitos a partir de 01.04.13.</p> <p>- Decreto nº 30.922, de 28 de maio de 2012</p> <p>- Vigente até 29.08.2012, prorrogável até 28.11.12, pelo Conv. ICMS 86/12.</p> <p>- Decreto nº 30.922, de 28 de maio de 2012.</p> <p>- Decreto nº 31.053, de 19 de novembro de 2012.</p> <p>Redação anterior dos diplomas legais abaixo pelo Conv. ICMS 124/12, efeitos de 21.12.12. até 31.03.13.</p> <p>- Decreto nº 30.922, de 28 de maio de 2012.</p> <p>- Vigente até 29.08.2012, prorrogável até 28.11.12, pelo Conv. ICMS 86/12.</p> <p>- Decreto nº 31.053, de 19 de novembro de 2012.</p> <p>Redação original, efeitos até 20.12.12</p> <p>- Decreto nº 30.922, de 28 de maio de 2012</p> <p>- Vigente até 29.08.2012, prorrogável até 28.11.12, pelo Conv. ICMS 86/12.</p> </td> <td rowspan="2"> <p>MUNICÍPIOS:</p> </td> <td></td> </tr><tr><td></td> </tr><tr><td> <p>1. Abaiara</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>2. Acarape</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>3. Acarau</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>4. Acopiara</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>5. Aiuaba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>6. Alcântaras</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>7. Altaneira</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>8. Alto Santo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>9. Amontada</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>10. Antonina do Norte</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>11. Apuiarés</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>12. Aracati</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>13. Aracoiaba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>14. Ararendá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>15. Araripe</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>16. Aratuba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>17. Arneiroz</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>18. Assaré</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>19. Aurora</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>20. Baixio</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>21. Banabuiú</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>22. Barreira</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>23. Barro</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>24. Barroquinha</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>25. Baturité</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>26. Beberibe</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>27. Bela Cruz</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>28. Boa Viagem</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>29. Brejo Santo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>30. Camocim</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>31. Campos Sales</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>32. Canindé</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>33. Capistrano</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>34. Caridade</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>35. Cariré</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>36. Caririaçu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>37. Cariús</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>38. Carnaubal</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>39. Catarina</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>40. Catunda</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>41. Cedro</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>42. Chaval</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>43. Choró</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>44. Coreaú</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>45. Crateús</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>46. Crato</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>47. Croatá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>48. Cruz</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>49. Dep. Irapuan Pinheiro</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>50. Ererê</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>51. Farias Brito</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>52. Forquilha</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>53. Fortim</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>54. Frecheirinha</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>55. General Sampaio</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>56. Graça</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>57. Granja</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>58. Granjeiro</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>59. Groaíras</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>60. Guaiuba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>61. Guaraciaba do Norte</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>62. Hidrolândia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>63. Ibaretama</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>64. Ibiapina</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>65. Ibicuitinga</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>66. Icó</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>67. Iguatu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>68. Independência</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>69. Ipaporanga</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>70. Ipaumirim</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>71. Ipu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>72. Ipueiras</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>73. Iracema</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>74. Irauçuba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>75. Itaiçaba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>76. Itapajé</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>77. Itapipoca</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>78. Itapiúna</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>79. Itarema</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>80. Itatira</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>81. Jaguaretama</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>82. Jaguaribara</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>83. Jaguaribe</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>84. Jaguaruana</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>85. Jardim</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>86. Jati</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>87. Jijoca de Jericoacoara</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>88. Jucás</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>89. Lavras da Mangabeira</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>90. Limoeiro do Norte</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>91. Madalena</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>92. Maranguape</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>93. Marco</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>94. Martinópole</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>95. Massapê</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>96. Mauriti</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>97. Meruoca</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>98. Milagres</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>99. Milhã</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>100. Miraíma</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>101. Missão velha</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>102. Mombaça</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>103. Monsenhor Tabosa</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>104. Morada Nova</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>105. Moraujo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>106. Morrinhos</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>107. Mucambo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>108. Mulungu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>109. Nova Olinda</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>110. Nova Russas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>111. Novo Oriente</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>112. Ocara</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>113. Orós</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>114. Pacajus</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>115. Pacujá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>116. Palhano</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>117. Palmácia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>118. Paracuru</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>119. Paraipaba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>120. Parambu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>121. Paramoti</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>122. Pedra Branca</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>123. Penaforte</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>124. Pentecoste</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>125. Pereiro</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>126. Pindoretama</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>127. Poranga</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>128. Piquet Carneiro</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>129. Pires Ferreira</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>130. Porteiras</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>131. Potengi</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>132. Potiretama</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>133. Quiterianópolis</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>134. Quixadá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>135. Quixelô</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>136. Quixeramobim</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>137. Quixeré</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>138. Redenção</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>139. Reriutaba</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>140. Russas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>141. Saboeiro</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>142. Salitre</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>143. Santa Quitéria</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>144. Santana do Acaraú</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>145. Santana do Cariri</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>146. São Benedito</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>147. São Gonçalo do Amarante</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>148. São João do Jaguaribe</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>149. São Luís do Curu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>150. Senador Pompeu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>151. Senador Sá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>152. Sobral</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>153. Solonópole</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>154. Tabuleiro do Norte</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>155. Tamboril</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>156. Tarrafas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>157. Tauá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>158. Tejuçuoca</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>159. Tianguá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>160. Trairi</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>161. Tururu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>162. Ubajara</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>163. Umari</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>164. Umirim</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>165. Uruoca</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>166. Varjota</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>167. Várzea Alegre</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>168. Viçosa do Ceará</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p> Acrescidos municípios pelo Conv. ICMS 124/12, efeitos a partir de 21.12.12.</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>Cascavel;</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>Caucaia;</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>Chorozinho;</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>Icapuí;</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>Maracanaú;</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>Pacoti.</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Acrescidos o ato legal e os municípios pelo Conv. ICMS 34/13, efeitos a partir de 09.05.13.</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2" rowspan="7"> <p>MARANHÃO</p> <p>Decreto Estadual nº 28.931, de 20 de março de 2013</p> </td> <td> <p>MUNICÍPIO</p> </td> <td></td> </tr><tr><td> <p>1. AFONSO CUNHA</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>2. ÁGUA DOCE DO MARANHÃO</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>3. ALDEIAS ALTAS</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>4. AMARANTE DO MARANHÃO</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>5. ANAPURUS</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>6. ARARI</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>7. BARÃO DE GRAJAÚ</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>8. BARRA DO CORDA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>9. BELÁGUA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>10. BELA VISTA DO MARANHÃO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 11. BREJO </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p> 12. BURITI </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p> 13. BURITI BRAVO </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>14. CANTANHEDE</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>15. CAXIAS</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>16. CHAPADINHA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>17. CODÓ</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>18. COELHO NETO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>19. COLINAS</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>20. DUQUE BACELAR</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>21. FORTUNA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>22. GONÇALVES DIAS</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>23. GOVERNADOR ARCHER</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>24. GUIMARÃES</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>25. JATOBÁ</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>26. JENIPAPO DOS VIEIRAS</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>27. LAGO DA PEDRA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>28. LAGO DOS RODRIGUES</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>29. LAGOA DO MATO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>30. LAGOA GRANDE DO MARANHÃO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>31. MAGALHÃES DE ALMEIDA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>32. MARAJÁ DO SENA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>33. MATA ROMA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>34. MATÕES</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>35. MATÕES DO NORTE</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>36. MILAGRES DO MARANHÃO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>37. MIRADOR</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>38. NINA RODRIGUES</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>39. NOVA IORQUE</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>40. OLINDA NOVA DO MARANHÃO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>41. PALMEIRÂNDIA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>42. PARAIBANO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>43. PARNARAMA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>44. PASSAGEM FRANCA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>45. PASTOS BONS</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>46. PAULINO NEVES</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>47. PAULO RAMOS</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>48. PEDRO DO ROSÁRIO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>49. PINHEIRO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>50. PRESIDENTE DUTRA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>51. SANTA FILOMENA DO MARANHÃO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>52. SANTA HELENA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>53. SANTA QUITÉRIA DO MARANHÃO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>54. SANTA RITA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>55. SÃO BENEDITO DO RIO PRETO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>56. SÃO BERNARDO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>65. SUCUPIRA DO NORTE</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>66. SUCUPIRA DO RIACHÃO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>67. TUNTUM</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>68. VARGEM GRANDE</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>69. VIANA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>MINAS GERAIS</p> </td> <td> <p>MUNICÍPIOS:</p> </td> <td></td> </tr><tr><td> <p>Decreto nº</p> </td> <td> <p>Vigente até.</p> </td> <td> <p>   </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td> <p> 225 - 10/04/12 </p><p></p>  </td> <td> <p> 12/jun/12 </p><p></p>  </td> <td> <p>1. Berilo</p> </td> <td></td> </tr><tr><td> <p> 214 - 02/04/12 </p><p></p>  </td> <td> <p> 13/jun/12 </p><p></p>  </td> <td> <p>2. Berizal</p> </td> <td></td> </tr><tr><td> <p>337 - 29/05/12</p> </td> <td> <p>10/jul/12</p> </td> <td> <p>3. Brasília de Minas</p> </td> <td></td> </tr><tr><td> <p>293 - 08/05/12</p> </td> <td> <p>05/jun/12</p> </td> <td> <p>4. Campo Azul</p> </td> <td></td> </tr><tr><td> <p>255 - 20/04/12</p> </td> <td> <p>14/jun/12</p> </td> <td> <p>5. Carbonita</p> </td> <td></td> </tr><tr><td> <p>196 - 29/03/12</p> </td> <td> <p>05/jun/12</p> </td> <td> <p>6. Chapada do Norte</p> </td> <td></td> </tr><tr><td> <p>195 - 29/03/12</p> </td> <td> <p>12/jun/12</p> </td> <td> <p>7. Chapada Gaúcha</p> </td> <td></td> </tr><tr><td> <p>329 - 29/05/12</p> </td> <td> <p>03/ago/12</p> </td> <td> <p>8. Comercinho</p> </td> <td></td> </tr><tr><td> <p>256 - 20/04/12</p> </td> <td> <p>19/jun/12</p> </td> <td> <p>9. Cônego Marinho</p> </td> <td></td> </tr><tr><td> <p>272 - 25/04/12</p> </td> <td> <p>06/jun/12</p> </td> <td> <p>10. Coronel Murta</p> </td> <td></td> </tr><tr><td> <p>228 - 10/04/12</p> </td> <td> <p>06/jun/12</p> </td> <td> <p>11. Engenheiro Navarro</p> </td> <td></td> </tr><tr><td> <p>294 - 08/05/12</p> </td> <td> <p>19/jun/12</p> </td> <td> <p>12. Francisco Badaró</p> </td> <td></td> </tr><tr><td> <p>335 - 29/05/12</p> </td> <td> <p>04/ago/12</p> </td> <td> <p>13. Fruta de Leite</p> </td> <td></td> </tr><tr><td> <p>198 - 29/03/12</p> </td> <td> <p>06/jun/12</p> </td> <td> <p>14. Grão Mogol</p> </td> <td></td> </tr><tr><td> <p>258 - 20/04/12</p> </td> <td> <p>15/jun/12</p> </td> <td> <p>15. Guaraciama</p> </td> <td></td> </tr><tr><td> <p>229 - 10/04/12</p> </td> <td> <p>16/jun/12</p> </td> <td> <p>16. Ibiaí</p> </td> <td></td> </tr><tr><td> <p>230 - 10/04/12</p> </td> <td> <p>05/jun/12</p> </td> <td> <p>17. Ibiracatu</p> </td> <td></td> </tr><tr><td> <p>215 - 02/04/12</p> </td> <td> <p>05/jun/12</p> </td> <td> <p>18. Itacarambi</p> </td> <td></td> </tr><tr><td> <p>200 - 29/03/12</p> </td> <td> <p>06/jun/12</p> </td> <td> <p>19. Itamarandiba</p> </td> <td></td> </tr><tr><td> <p>232 - 10/04/12</p> </td> <td> <p>26/jun/12</p> </td> <td> <p>20. Jaíba</p> </td> <td></td> </tr><tr><td> <p> 334 - 29/05/12 </p><p></p>  </td> <td> <p> 02/ago/12 </p><p></p>  </td> <td> <p> 21. Janaúba </p><p></p>  </td> <td></td> </tr><tr><td> <p> 216 - 02/04/12 </p><p></p>  </td> <td> <p> 09/jun/12 </p><p></p>  </td> <td> <p>22. Jenipapo de Minas</p> </td> <td></td> </tr><tr><td> <p>233 - 10/04/12</p> </td> <td> <p>09/jun/12</p> </td> <td> <p>23. Lontra</p> </td> <td></td> </tr><tr><td> <p>280 - 02/05/12</p> </td> <td> <p>08/jul/12</p> </td> <td> <p>24. Luislândia</p> </td> <td></td> </tr><tr><td> <p>183 - 23/03/12</p> </td> <td> <p>09/jun/12</p> </td> <td> <p>25. Manga</p> </td> <td></td> </tr><tr><td> <p>295 - 08/05/12</p> </td> <td> <p>15/jun/12</p> </td> <td> <p>26. Matias Cardoso</p> </td> <td></td> </tr><tr><td> <p>234 - 10/04/12</p> </td> <td> <p>06/jun/12</p> </td> <td> <p>27. Mirabela</p> </td> <td></td> </tr><tr><td> <p>259 - 20/04/12</p> </td> <td> <p>12/jun/12</p> </td> <td> <p>28. Montezuma</p> </td> <td></td> </tr><tr><td> <p>260 - 20/04/12</p> </td> <td> <p>04/jul/12</p> </td> <td> <p>29. Ninheira</p> </td> <td></td> </tr><tr><td> <p>331 - 29/05/12</p> </td> <td> <p>22/jun/12</p> </td> <td> <p>30. Padre Carvalho</p> </td> <td></td> </tr><tr><td> <p>236 - 10/04/12</p> </td> <td> <p>19/jun/12</p> </td> <td> <p>31. Pai Pedro</p> </td> <td></td> </tr><tr><td> <p>262 - 20/04/12</p> </td> <td> <p>05/jun/12</p> </td> <td> <p>32. Ponto dos Volantes</p> </td> <td></td> </tr><tr><td> <p>296 - 08/05/12</p> </td> <td> <p>16/jun/12</p> </td> <td> <p>33. Riacho dos Machados</p> </td> <td></td> </tr><tr><td> <p>274 - 25/04/12</p> </td> <td> <p>22/jun/12</p> </td> <td> <p>34. Santa Fé de Minas</p> </td> <td></td> </tr><tr><td> <p>285 - 02/05/12</p> </td> <td> <p>16/jun/12</p> </td> <td> <p>35. São Francisco</p> </td> <td></td> </tr><tr><td> <p>336 - 29/05/12</p> </td> <td> <p>12/jul/12</p> </td> <td> <p>36. São João da Ponte</p> </td> <td></td> </tr><tr><td> <p>219 - 02/04/12</p> </td> <td> <p>09/jun/12</p> </td> <td> <p>37. Taiobeiras</p> </td> <td></td> </tr><tr><td> <p>328 - 29/05/12</p> </td> <td> <p>05/jul/12</p> </td> <td> <p>38. Turmalina</p> </td> <td></td> </tr><tr><td> <p>239 - 10/04/12</p> </td> <td> <p>22/jun/12</p> </td> <td> <p>39. Ubaí</p> </td> <td></td> </tr><tr><td> <p>205 - 29/03/12</p> </td> <td> <p>19/jun/12</p> </td> <td> <p>40. Vargem Grande do Rio Pardo</p> </td> <td></td> </tr><tr><td> <p>330 - 29/05/12</p> </td> <td> <p>16/jun/12</p> </td> <td> <p>41. Varzelândia</p> </td> <td></td> </tr><tr><td colspan="2"> <p>PARAÍBA</p> <p>- Decreto nº 32.935, de 07 de maio de 2012.</p> </td> <td rowspan="2"> <p>MUNICÍPIOS:</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>- Vigente até 31.12.2012.</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>1. Água Branca</p> </td> <td></td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>2. Aguiar</p> </td> <td></td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>3. Alcantil</p> </td> <td></td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>4. Algodão de Jandaíra</p> </td> <td></td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>5. Amparo</p> </td> <td></td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>6. Aparecida</p> </td> <td></td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>7. Arara</p> </td> <td></td> </tr><tr><td colspan="2" rowspan="163"> <p>  </p><p></p> </td> <td> <p>8. Araruna</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>9. Areia de Baraúnas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>10. Areial</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>11. Aroeiras</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>12. Assunção</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>13. Bananeiras</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>14. Baraúna</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>15. Barra de Santa Rosa</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>16. Barra de Santana</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>17. Barra de São Miguel</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>18. Belém do Brejo do Cruz</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>19. Bernardino Batista</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>20. Boa Ventura</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>21. Boa Vista</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>22. Bom Jesus</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>23. Bom Sucesso</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>24. Bonito de Santa Fé</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>25. Boqueirão</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>26. Brejo do Cruz</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>27. Brejo dos Santos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>28. Cabaceiras</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>29. Cachoeira dos Indios</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>30. Cacimba de Areia</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>31. Cacimba de Dentro</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>32. Cacimbas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>33. Caiçara</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>34. Cajazeiras</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>35. Cajazeirinhas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>36. Camalaú</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>37. Campina Grande</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>38. Caraúbas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>39. Carrapateira</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>40. Casserengue</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>41. Catingueira</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>42. Catolé do Rocha</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>43. Caturité</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>44. Conceição</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>45. Condado</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>46. Congo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>47. Coremas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>48. Coxixola</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>49. Cubati</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>50. Cuité</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>51. Curral Velho</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>52. Damião</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>53. Desterro</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>54. Diamante</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>55. Dona Inês</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>56. Emas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>57. Esperança</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>58. Fagundes</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>59. Frei Martinho</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>60. Gado Bravo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>61. Gurjão</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>62. Ibiara</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>63. Igaracy</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>64. Imaculada</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>65. Ingá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>66. Itabaiana</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>67. Itaporanga</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>68. Itatuba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>69. Jericó</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>70. Juazeirinho</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>71. Junco do Seridó</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>72. Juru</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>73. Lagoa</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>74. Lagoa Seca</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>75. Lastro</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>76. Livramento</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>77. Logradouro</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>78. Mãe D’Água</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>79. Malta</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>80. Manaíra</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>81. Marizópolis</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>82. Massaranduba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>83. Mato Grosso</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>84. Maturéia</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>85. Mogeiro</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>86. Montadas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>87. Monte Horebe</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>88. Monteiro</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>89. Natuba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>90. Nazarezinho</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>91. Nova Floresta</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>92. Nova Olinda</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>93. Nova Palmeira</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>94. Olha D’Água</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>95. Olivedos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>96. Ouro Velho</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>97. Parari</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>98. Passagem</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>99. Patos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>100. Paulista</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>101. Pedra Branca</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>102. Pedra Lavrada</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>103. Piancó</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>104. Picuí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>105. Pocinhos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>106. Poço Dantas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>107. Poço de José de Moura</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>108. Pombal</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>109. Prata</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>110. Princesa Isabel</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>111. Puxinanã</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>112. Queimadas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>113. Quixaba</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>114. Remígio</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>115. Riachão</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>116. Riachão do Bacamarte</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>117. Riacho de Santo Antônio</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>118. Riacho dos Cavalos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>119. Salgadinho</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>120. Salgado de São Félix</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>121. Santa Cecília</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>122. Santa Cruz</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>123. Santa Helena</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>124. Santa Inês</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>125. Santa Luzia</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>126. Santa Terezinha</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>127. Santana de Mangueira</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>128. Santana dos Garrotes</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>129. Joca Claudino</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>130. Santo André</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>131. São Bentinho</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>132. São Bento</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>133. São Domingos de Pombal</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>134. São Domingos do Cariri</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>135. São Francisco</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>136. São João do Carirí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>137. São João do Rio do Peixe</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>138. São João do Tigre</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>139. São José da Lagoa Tapada</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>140. São José de Caiana</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>141. São José de Espinharas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>142. São José de Piranhas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>143. São José de Princesa</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>144. São José do Bonfim</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>145. São José do Brejo do Cruz</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>146. São José do Sabugi</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>147. São José dos Cordeiros</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>148. São Mamede</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>149. São Sebastião de Lagoa de Roça</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>150. São Sebastião do Umbuzeiro</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>151. São Vicente do Seridó</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>152. Serra Branca</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>153. Serra Grande</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>154. Solânea</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>155. Soledade</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>156. Sossego</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>157. Sousa</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>158. Sumé</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>159. Tacima</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>160. Taperoá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>161. Tavares</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>162. Teixeira</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>163. Tenório</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>164. Triunfo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>165. Uiraúna</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>166. Umbuzeiro</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>167. Várzea</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>168. Vieirópolis</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>169. Vista Serrana</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>170. Zabelê</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>PARAÍBA</p> <p>  </p><p></p> </td> <td> <p>MUNICÍPIOS</p> </td> <td></td> </tr><tr><td colspan="2" rowspan="2"> <p>Nova redação dada aos diplomas legais pelo Conv. ICMS 53/13, efeitos a partir de 01.08.13.</p> </td> <td> <p>1. Alagoa Grande</p> </td> <td></td> </tr><tr><td> <p>2. Araçagi</p> </td> <td></td> </tr><tr><td colspan="2"> <p>- Decreto nº 32.935, de 7 de maio de 2012;</p> </td> <td> <p>3. Areia</p> </td> <td></td> </tr><tr><td colspan="2"> <p>- Decreto nº 32.984, de 28 de maio de 2012;</p> </td> <td> <p>4. Belém</p> </td> <td></td> </tr><tr><td colspan="2"> <p>- Decreto nº 33.436, de 1 de novembro de 2012;</p> </td> <td> <p>5. Caldas Brandão</p> </td> <td></td> </tr><tr><td colspan="2"> <p>- Decreto nº 33.496, de 21 de novembro de 2012;</p> </td> <td> <p>6. Capim</p> </td> <td></td> </tr><tr><td colspan="2"> <p>- Decreto nº 33.882, de 3 de maio de 2013;   </p><p></p>   </td> <td> <p>7. Cuité de Mamanguape</p> </td> <td></td> </tr><tr><td colspan="2"> <p>- Decreto nº 33.984, de 23 de maio de 2013;   </p><p></p>   </td> <td> <p>8. Duas Estradas</p> </td> <td></td> </tr><tr><td colspan="2" rowspan="3"> <p>Redação anterior dada aos diplomas legais pelo Conv. ICMS 124/12, efeitos     de 21.12.12 a 31.07.13.</p> </td> <td> <p>9. Garabira</p> </td> <td></td> </tr><tr><td> <p>10. Gurinhem</p> </td> <td></td> </tr><tr><td> <p>11. Mamanguape</p> </td> <td></td> </tr><tr><td colspan="2"> <p>- Decreto nº 32.935, de 7 de maio de 2012.</p> </td> <td> <p>12. Matinhas</p> </td> <td></td> </tr><tr><td colspan="2"> <p>- Decreto nº 33.436, de 1 de novembro de 2012.</p> </td> <td> <p>13. Mulungu</p> </td> <td></td> </tr><tr><td colspan="2"> <p>- Decreto nº 32.984, de 28 de maio de 2012.</p> </td> <td> <p>14. Pilar</p> </td> <td></td> </tr><tr><td colspan="2"> <p>- Decreto nº 33.496, de 21 de novembro de 2012.</p> </td> <td> <p>15. Pilões</p> </td> <td></td> </tr><tr><td colspan="2"> <p></p> </td> <td> <p>16. Pirpirituba</p> </td> <td></td> </tr><tr><td colspan="2"> <p>- Decreto nº 32.984, de 28 de maio de 2012.</p> <p>- Vigente até 31.12. 2012.  </p><p></p>  </td> <td> <p>17. Retiro - Pedro Régis</p> </td> <td></td> </tr><tr><td colspan="2"> <p>    </p><p></p>   </td> <td> <p>18. Rio Tinto</p> </td> <td></td> </tr><tr><td colspan="2"> <p>    </p><p></p>   </td> <td> <p>19. São José dos Ramos</p> </td> <td></td> </tr><tr><td colspan="2"> <p>    </p><p></p>   </td> <td> <p>20. São Miguel de Itaipu</p> </td> <td></td> </tr><tr><td colspan="2"> <p>    </p><p></p>   </td> <td> <p>21. Serra da Raiz</p> </td> <td></td> </tr><tr><td colspan="2"> <p>    </p><p></p>   </td> <td> <p>22. Serra Redonda</p> </td> <td></td> </tr><tr><td colspan="2"> <p>    </p><p></p>   </td> <td> <p>23. Sertãozinho</p> </td> <td></td> </tr><tr><td colspan="2"> <p>    </p><p></p>   </td> <td> <p>24. Sobrado</p> </td> <td></td> </tr><tr><td colspan="2"> <p>    </p><p></p>   </td> <td> <p>25. Lagoa de Dentro</p> </td> <td></td> </tr><tr><td colspan="2" rowspan="54"> <p>PIAUÍ</p> <p>- Decreto nº 14.776, de 21 de março de 2012</p> <p>Vigente até 18 de junho de 2012; e prorrogável até 16 de setembro 2012.</p> <p>Prorrogado pelo Conv. ICMS 120/12, efeitos a partir de 05.10.12.</p> <p>Prorrogado pelo Decreto nº 14.950, de 25 de setembro de 2012, para 14 de dezembro de 2012 (por mais 90 dias)</p> </td> <td> <p> MUNICÍPIOS</p> </td> <td></td> </tr><tr><td> <p>1. Alegrete do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>2. Bela Vista do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>3. Bonfim do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>4. Campinas do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>5. Capitão Gervásio Oliveira</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>6. Caracol</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>7. Curral Novo do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>8. Colônia do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>9. Conceição do Canindé</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>10. Dom Expedito Lopes</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>11. Dom Inocêncio</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>12. Francisco Santos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>13. Flores do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>14. Fronteiras</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>15. Floresta do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>16. Isaías Coelho</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>17. Inhuma</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>18. Ipiranga do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>19. Jurema</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>20. Lagoa do Barro do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>21. Morro Cabeça no Tempo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>22. Lagoa do Sítio</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>23. Novo Oriente do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>24. Oeiras</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>25. Padre Marcos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>26. Paes Landim</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>27. Paquetá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>28. Picos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>29. Pimenteiras</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>30. Queimada Nova</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>31. Santa Cruz do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>32. Santa Cruz dos Milagres</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>33. Santa Rosa do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>34. Santana do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>35. Santo Inácio do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>36. São Braz do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>37. São Francisco de Assis do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>38. São Francisco do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>39. São João da Varjota</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>40. São João do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>41. São João da Serra</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>42. São José do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>43. São Julião</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>44. São Lourenço do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>45. São Luis do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>46. São Miguel do Fidalgo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>47. São Raimundo Nonato</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>48. Simplício Mendes</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>49. Simões</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>50. Valença do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>51. Vila Nova do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>52. Várzea Branca</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>53. Wall Ferraz</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>PIAUÍ</p> <p>- Decreto nº 14.804, de 20 de abril de 2012</p> <p>Vigente até 18 de julho; e prorrogável até 16 de outubro 2012</p> </td> <td> <p>MUNICÍPIOS</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2" rowspan="32"> <p>  </p><p></p> </td> <td> <p>1. Alagoinha do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>2. Arraial do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>3. Belém do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>4. Beneditinos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>5. Betânia do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>6. Buriti dos Montes</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>7. Cajazeiras</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>8. Caldeirão Grande do Piauí</p> </td> <td></td> </tr><tr><td> <p>9. Campo Alegre do Fidalgo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>10. Coronel José Dias</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>11. Curimatá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>12. Currais</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>13. Dirceu Arcoverde</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>14. Geminiano</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>15. Itaueira</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>16. Jaícos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>17. Júlio Borges</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>18. Manoel Emídio</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>19. Milton Brandão</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>20. Nova Santa Rita</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>21. Novo Santo Antônio</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>22. Pajeú do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>23. Palmeirais</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>24. Patos do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>25. Pavussu</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>26. Pio IX</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>27. Regeneração</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>28. Santo Antônio de Lisboa</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>29. São José do Peixe</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>30. Sigefredo Pacheco</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>31. Socorro do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>32. Tamboril do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p> Acrescidos municípi    os pelo Conv. ICMS 79/12, efeitos a partir de 19.07.12.</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>PIAUÍ</p> <p>- Decreto nº 14.841, de 04 de junho de 2012.</p> <p>Vigente até 01 de setembro de 2012; e prorrogável até 30 de novembro 2012.</p> <p>  </p><p></p> </td> <td> <p>MUNICÍPIOS</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>1. Acauã</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>2. Alto Longá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>3. Anísio de Abreu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>4. Aroazes</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>5. Aroeira do Itaim</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>6. Assunção do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>7. Avelino Lopes</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>8. Buriti dos Lopes</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>9. Cabeceiras do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>10. Cajueiro da Praia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>11. Campo Grande do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>12. Canavieira</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>13. Canto do Buriti</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>14. Castelo do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>15. Cocal</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>16. Cocal dos Alves</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>17. Demerval Lobão</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>18. Elesbão Veloso</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>19. Elizeu Martins</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>20. Fartura do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>21. Francisco Ayres</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>22. Guaribas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>23. Itainópolis</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>24. Jacobina do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>25. João Costa</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>26. Marcolândia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>27. Massapê do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>28. Monsenhor Hipólito</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>29. Nazaré do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>30. Pedro II</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>31. Pedro Laurentino</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>32. Riacho Frio</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>33. Santa Luz</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>34. São João da Fronteira</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>35. São Miguel do Tapuio</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>36. Sussuapara</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>37. Tanque     do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>38. Vera Mendes</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Acrescidos municípios pelo Conv. ICMS 150/12, efeitos a partir de 08.01.13.</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>PIAUÍ</p> <p>- Decreto nº 15.008, de 05 de dezembro de 2012.</p> <p>  </p><p></p> </td> <td> <p>MUNICÍPIOS</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>1. Francisco Macêdo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>2. Bocaina</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>3. Caridade do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>4. Nova Santa Rita</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>5. Paulistana</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>6. Ribeira do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>7. Rio Grande do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>8. São João da Canabrava</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p> Acrescidos municípios pelo Conv. ICMS 02/13, efeitos a partir de 08.01.13.</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>PIAUÍ</p> <p>- Decreto nº 15.068, de 29 de janeiro de 2013</p> </td> <td> <p>MUNICÍPIOS</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>1. Agricolândia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>2. Altos</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>3. Alvorada do Gurgueia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>4. Amarante</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>5. Angical do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>6. Barra D’Alcântara</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>7. Barras</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>8. Batalha</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>9. Bocaína</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>10. Bom Jesus</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>11. Bom Princípio</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>12. Boqueirão do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>13. Brejo do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>14. Campo Maior</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>15. Capitão de Campos</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>16. Caraúbas do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>17. Caridade do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>18. Caxingó</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>19. Cocal de Telha</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>20. Coivaras</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>21. Colônia do Gurguéia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>22. Corrente</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>23. Cristalândia do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>24. Curralinhos</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>25. Domingos Mourão</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>26. Esperantina</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>27. Floriano</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>28. Francisco Macedo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>29. Hugo Napoleão</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>30. Jardim do Mulato</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>31. Jerumenha</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>32. Joaquim Pires</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>33. Joca Marques</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>34. José de Freitas</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>35. Luis Correia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>36. Luzilândia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>37. Miguel Alves</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>38. Monsenhor Gil</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>39. Morro do Chapéu do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>40. Nossa Senhora de Nazaré</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>41. Olho D’Água do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>42. Parnaguá</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>43. Passagem Franca do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>44. Paulistana</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>45. Piracuruca</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>46. Piripiri</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>47. Redenção do Gurguéia</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>48. Ribeira do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>49. Rio Grande do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>50. São Felix do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>51. São Gonçalo do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>52. São João da Canabrava</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>53. São João do Arraial</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>54. São José do Divino</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>55. São Miguel da Baixa Grande</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>56. São Pedro do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>57. Sebastião Barros</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>58. Várzea Grande</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>59. Água Branca</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>60. Campo Largo do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>61. Juazeiro do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>   </p><p></p>  </td> <td> <p>62. Palmeira do Piauí</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Acrescidos municípios e diploma legal pelo Conv. ICMS 49/13, efeitos a partir de 15.07.13.</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>PIAUÍ</p> </td> <td> <p>MUNICÍPIOS</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p> - Decreto nº 15.180, de 18 de maio de 2013 </p> </td> <td> <p> 1. Alagoinha do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 2. Alegrete do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 3. Anísio de Abreu </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 4. Aroazes </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 5. Aroeiras do Itaim </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 6. Arraial do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 7. Assunção do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 8. Avelino Lopes </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 9. Barro duro </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 10. Bela vista do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 11. Belém do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 12. Beneditinos </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 13. Betania do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 14. Bocaina </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 15. Bonfim do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 16. Brejo do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 17. Buriti dos Montes </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 18. Cajazeiras do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 19. Caldeirão Grande do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 20. Campinas do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 21. Campo Alegre do Fidalgo </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 22. Campo Grande do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 23. Capitão Gervasio Oliveira </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 24. Caracol </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 25. Caridade do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 26. Cocal </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 27. Colônia do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 28. Conceição do Canindé </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 29. Coronel Jose Dias </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 30. Cristalandia do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 31. Curimata </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 32. Currais </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 33. Curral novo do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 34. Curralinhos </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 35. Dirceu Arcoverde </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 36. Dom Expedito Lopes </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 37. Dom Inocêncio </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 38. Domingos mourão </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 39. Elesbão Veloso </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 40. Eliseu Martins </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 41. Fartura do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 42. Flores do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 43. Floresta do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 44. Francinopolis </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 45. Francisco Macedo </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 46. Francisco Santos </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 47. Fronteiras </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 48. Geminiano </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 49. Inhuma </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 50. Ipiranga do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 51. Isaias Coelho </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 52. Itainopolis </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 53. Itaueira </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 54. Jacobina do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 55. Jaicos </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 56. João Costa </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 57. Julio Borges </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 58. Jurema </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 59. Lagoa do Barro do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 60. Lagoa do Sitio </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 61. Madeiro </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 62. Manoel Emidio </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 63. Massape do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 64. Miguel Leão </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 65. Milton Brandão </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 66. Monsenhor Hipólito </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 67. Morro Cabeca no Tempo </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 68. Murici dos Portelas </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 69. Nossa Senhora dos Remédios </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 70. Nova Anta Rita </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 71. Novo Oriente do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 72. Novo Santo Antonio </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 73. Oeiras </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 74. Padre Marcos </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 75. Paes Landim </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 76. Pajeu do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 77. Palmeirais </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 78. Paqueta </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 79. Patos do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 80. Paulistana </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 81. Pavussu </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 82. Pau D’arco </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 83. Pedro II </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 84. Pedro Laurentino </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 85. Picos </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 86. Pimenteiras </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 87. Pio IX </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 88. Porto </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 89. Prata do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 90. Queimada Nova </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 91. Regeneração </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 92. Ribeira do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 93. Rio grande do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 94. Santa cruz do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 95. Santa Cruz dos Milagres </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 96. Santa Luz </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 97. Santa Rosa do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 98. Santana do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 99. Santo Antonio de Lisboa </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 100. Santo Inácio do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 101. São Braz do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 102. São Francisco de Assis do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 103. São Francisco do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 104. São João da Canabrava </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 105. São João da Serra </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 106. São João da Varjota </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 107. São João do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 108. São Jose do Peixe </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 109. São Jose do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 110. São Julião </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 111. São Lourenço do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 112. São Luis do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 113. São Miguel do FIdalgo </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 114. São Raimundo Nonato </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 115. Sigefredo Pacheco </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 116. Simões </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 117. Simplício Mendes </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 118. Socorro do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 119. Sussuapara </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 120. Tamboril do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 121. Valenca do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 122. Várzea Branca </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 123. Vera Mendes </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 124. Vila nova do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 125. Wall Ferraz </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Acrescidos municípios e diploma legal pelo Conv. ICMS 49/13, efeitos a partir de 15.07.13.</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>PIAUÍ</p> <p> - Decreto nº 15.203, de 06 de junho de 2013. </p> </td> <td> <p>MUNICÍPIOS</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 1. Acaua </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 2. Agricolandia </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 3. Água Branca </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 4. Alto Longa </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 5. Altos </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 6. Alvorada do Gurgueia </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 7. Amarante </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 8. Angical do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 9. Barra D'alcantara </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 10. Barras </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 11. Batalha </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 12. Boa Hora </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 13. Bom Jesus </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 14. Bom Principio </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 15. Boqueirão do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 16. Buriti dos Lopes </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 17. Cabeceiras do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 18. Cajueiro da Praia </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 19. Campo Largo do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 20. Campo Maior </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 21. Canavieira </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 22. Canto do Buriti </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 23. Capitão de Campos </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 24. Caraubas do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 25. Castelo do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 26. Caxingo </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 27. Cocal de Telha </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 28. Cocal dos Alves </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 29. Coivaras </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 30. Colonia do Gurgueia </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 31. Corrente </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 32. Demerval Lobão </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 33. Esperantina </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 34. Floriano </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 35. Francisco Ayres </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 36. Guaribas </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 37. Hugo Napoleão </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 38. Ilha Grande </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 39. Jardim do Mulato </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 40. Jerumenha </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 41. Joaquim Pires </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 42. Joca Marques </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 43. Jose de Freitas </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 44. Juazeiro do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 45. Luis Correia </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 46. Luzilandia </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 47. Marcolandia </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 48. Marcos Parente </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 49. Miguel Alves </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 50. Monsenhor Gil </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 51. Morro do Chapéu do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 52. Nazaré do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 53. Nazaria </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 54. Nossa Senhora de Nazaré </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 55. Olho D'agua do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 56. Palmeira do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 57. Parnagua </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 58. Passagem Franca do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 59. Piracuruca </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 60. Piripiri </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 61. Redenção do Gurgueia </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 62. Riacho Frio </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 63. São Felix do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 64. São Gonçalo do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 65. São João da Fronteira </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 66. São João do Arraial </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 67. São Jose do Divino </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 68. São Miguel da Baixa Grande </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 69. São Miguel do Tapuio </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 70. São Pedro do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 71. Sebastião Barros </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 72. Tanque do Piauí </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 73. União </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p> 74. Várzea Grande </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td colspan="2" rowspan="145"> <p>RIO GRANDE DO NORTE </p> <p> Nova redação dada aos diplomas legais abaixo pelo Conv. ICMS 03/13, efeitos a partir de 01.04.13. </p> <p>I - Decreto nº 22.637, de 11 de abril de 2012;</p> <p>II - Decreto nº 22.859, de 10 de julho de 2012;</p> <p>III - Decreto nº 23.037, de 9 de outubro de 2012;</p> <p>IV - Decreto nº 23.288, de 15 de março de 2013.</p> <p>     </p><p></p>  <p>  Redação anterior d  os diplomas legais abaixo pelo Conv. ICMS 124/12, efeitos de 31.12.12 a 31.03.13. </p> <p>- Decreto nº 22.637, de 11 de abril de 2012.</p> <p>- Decreto nº 22.859, de 10 de julho de 2012.</p> <p>- Decreto nº 23.037, de 9 de outubro de 2012.</p> <p>  </p><p></p> <p>Redação anterior dada aos diplomas legais abaixo e respectiva vigência pelo Conv. ICMS 122/12, efeitos de 09.10.12. a 30.12.12.</p> <p>Rio Grande do Norte</p> <p>- Decreto nº 22.637, de 11 de abril de 2012.</p> <p>- Decreto nº 22.859, de 10 de julho de 2012.</p> <p>- Decreto nº 23.037, de 9 de outubro de 2012, vigente até 31 de dezembro de 2012</p> <p>   </p><p></p> <p> Redação original, efeitos até 08.10.12. </p> <p>- Decreto nº 22.637, de 11 de abril de 2012</p> <p>- Vigente até 10 de agosto de 2012, prorrogável até 10 de novembro de 2012.</p> <p>- Decreto nº 22.859, de 10 de julho de 2012, vigente até 9 de outubro de 2012, prorrogável até 21 de dezembro de 2012.</p> <p>  </p><p></p> <p>  </p><p></p> </td> <td> <p>MUNICÍPIOS</p> </td> <td></td> </tr><tr><td> <p>1. Acari</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>2. Assu</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>3. Afonso Bezerra</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>4. Água Nova</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>5. Alexandria</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>6. Almino Afonso</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>7. Alto do Rodrigues</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>8. Angicos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>9. Antônio Martins</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>10. Apodi</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>11. Areia Branca</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>12. Baraúnas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>13. Barcelona</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>14. Bento Fernandes</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>15. Bodó</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>16. Brejinho</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>17. Boa Saúde</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>18. Bom Jesus</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>19. Caiçara do Norte</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>20. Caiçara do Rio dos Vento</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>21. Caicó</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>22. Campo Redondo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>23. Caraúbas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>24. Carnaúba dos Dantas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>25. Carnaubais</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>26. Cerro-Corá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>27. Coronel Ezequiel</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>28. Campo Grande</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>29. Coronel João Pessoa</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>30. Cruzeta</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>31. Currais Novos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>32. Doutor Severiano</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>33. Encanto</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>34. Equador</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>35. Felipe Guerra</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>36. Fernando Pedrosa</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>37. Florânia</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>38. Francisco Dantas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>39. Frutuoso Gomes</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>40. Galinhos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>41. Governador Dix-Sept-Rosado</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>42. Grossos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>43. Guamaré</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>44. Ielmo Marinho</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>45. Ipanguaçu</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>46. Ipueira</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>47. Itajá</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>48. Itaú</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>49. Jaçanã</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>50. Jandaíra</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>51. Janduís</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>52. Japi</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>53. Jardim de Angicos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>54. Jardim de Piranhas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>55. Jardim do Seridó</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>56. João Câmara</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>57. João Dias</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>58. José da Penha</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>59. Jucurutu</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>60. Lagoa Nova</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>61. Lagoa Salgada</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>62. Lagoa D’Anta</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>63. Lagoa de Pedras</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>64. Lagoa de Velhos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>65. Lajes Pintadas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>66. Lajes</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>67. Lucrécia</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>68. Luís Gomes</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 69. Macaíba </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td> <p> 70. Major Sales </p><p></p>  </td> <td> <p> </p> </td> </tr><tr><td> <p>71. Marcelino Vieira</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>72. Martins</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>73. Messias Targino</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>74. Monte das Gameleiras</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 75. Monte Alegre </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 76. Mossoró </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 77. Nova Cruz </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 78. Olho D’Água dos Borges </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 79. Ouro Branco </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 80. Passagem </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 81. Paraná </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 82. Paraú </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 83. Parazinho </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 84. Parelhas </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 85. Passa e Fica </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 86. Patu </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 87. Pau dos Ferros </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 88. Pedra Grande </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 89. Pedra Preta </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 90. Pedro Avelino </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 91. Pendências </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 92. Pilões </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 93. Poço Branco </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 94. Portalegre </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 95. Porto do Mangue </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 96. Serra Caiada </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 97. Rafael Fernandes </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 98. Rafael Godeiro </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 99. Riacho da Cruz </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 100. Riacho de Santana </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 101. Riachuelo </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 102. Rodolfo Fernandes </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 103. Ruy Barbosa </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 104. Santa Cruz </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 105. Santa Maria </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 106. Santana do Matos </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 107. Santana do Seridó </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 108. Santo Antônio </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 109. São Bento do Norte </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 110. São Bento do Trairi </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 111. São Fernando </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 112. São Francisco do Oeste </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 113. São João do Sabugi </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 114. São José do Campestre </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 115. São José do Seridó </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 116. São M. de Touros </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 117. São Miguel </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 118. São Paulo do Potengi </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 119. São Pedro </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> 120. São Rafael </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>120. São Rafael</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>121. São Tomé</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>122. São Vicente</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>123. Senador Elói de Souza</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>124. Serra Negra do Norte</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>125. Serra de São Bento</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>126. Serra do Mel</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>127. Serrinha dos Pintos</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>128. Serrinha</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>129. Severiano Melo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>130. Sítio Novo</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>131. Tabuleiro Grande</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>132. Taipu</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>133. Tangará</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>134. Tenente Ananias</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>135. Tenente Laurentino Cruz</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>136. Tibau</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>137. Timbaúba dos Batistas</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>138. Touros</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>139. Triunfo Potiguar</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>140. Umarizal</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>141. Upanema</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>142. Venha-Ver</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>143. Viçosa</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>144. Vera Cruz</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Acrescidos municípios pelo Conv. ICMS 33/13, efeitos a partir de 09.05.13.</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>SERGIPE</p> <p>Decretos Estaduais nºs. 28.826, 28.977, 29.040, 29.099, 29.107, 29128.</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>1. POÇO REDONDO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>2. POÇO VERDE</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>3. PORTO DA FOLHA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>4. TOBIAS BARRETO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>5. NOSSA SENHORA DA GLÓRIA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>6. CANINDÉ DO SÃO FRANCISCO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>7. GARARU</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>8. ITABÍ</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>9. NOSSA SENHORA APARECIDA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>10. PEDRA MOLE</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>11. GRACCHO CARDOSO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>12. SÃO MIGUEL DO ALEIXO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>13. CARIRA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>14. PINHÃO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>15. MONTE ALEGRE DE SERGIPE</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>16. TOMAR DO GERU</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>17. NOSSA SENHORA DE LOURDES</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>18. FREI PAULO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>19. MACAMBIRA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>20. FEIRA NOVA</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>21. RIACHAO DO DANTAS</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>22. NOSSA SENHORA DAS DORES</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>23. LAGARTO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>24. SIMAO DIAS</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>25. PIRAMBU</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="3"> <p>Alterado pelo Conv ICMS 03/13, efeitos de 15.06.12. até 31.03.13.</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>SERGIPE</p> <p>- Decreto nº 28.476, de 17 de abril de 2012.</p> <p>- Vigente até 31.12.2012.</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>1. Canindé de São Francisco</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>2. Carira</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>3. Frei Paulo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>4. Gararu</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>5. Graccho Cardoso</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>6. Itabi</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>7. Monte Alegre</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>8. Nossa Senhora Aparecida</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>9. Nossa Senhora da Glória</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>10. Nossa Senhora de Lourdes</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>11. Pedra Mole</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>12. Pinhão</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>13. Poço redondo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>14. Poço verde</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>15. Porto da Folha</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>16. São Miguel do Aleixo</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>17. Tobias Barreto</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> </td> <td> <p>18. Tomar do Geru</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">ESTADO<br>Decreto Estadual<br>Final da vigência</td><td>MUNICÍPIO</td><td></td></tr>
+<tr><td colspan="2" rowspan="33">ALAGOAS<br>- Decreto nº 22.637, de 11 de abril de 2012<br>- Decreto nº 14.919, de 14 de maio de 2012<br>- Vigente 180 dias (até 10/11/2012).<br>Acrescidos os diplomas legais abaixo pelo Conv. ICMS 124/12, efeitos a partir de 21.12.12.<br>- Decreto nº 19.919, de 14 de maio de 2012.<br>- Decreto nº 23.313, de 9 de novembro de 2012.<br>Acrescidos os diplomas legais abaixo pelo Conv. ICMS 41/13, efeitos a partir de 14.06.13.<br>- Decreto nº 24.179, de 3 de janeiro de 2013.<br>- Portaria nº 57, de 9 de maio de 2013, da Secretaria de Defesa Civil do Ministério da Integração Regional.<br>Acrescido o diploma legal abaixo pelo Conv. ICMS 51/13, efeitos a partir de 01.07.13<br>- Decreto nº 26.908, de 3 de julho de 2013</td><td>1. Água Branca</td><td></td></tr>
+<tr><td>2. Batalha</td><td></td></tr>
+<tr><td>3. Belo Monte</td><td></td></tr>
+<tr><td>4. Cacibinhas</td><td></td></tr>
+<tr><td>5. Canapi</td><td></td></tr>
+<tr><td>6. Carneiros</td><td></td></tr>
+<tr><td>7. Craíbas</td><td></td></tr>
+<tr><td>8. Delmiro Gouveia</td><td></td></tr>
+<tr><td>9. Dois Riachos</td><td></td></tr>
+<tr><td>10. Estrela de Alagoas</td><td></td></tr>
+<tr><td>11. Girau do Ponciano</td><td></td></tr>
+<tr><td>12. Inhapi</td><td></td></tr>
+<tr><td>13. Jacaré dos Homens</td><td></td></tr>
+<tr><td>14. Jaramatai</td><td></td></tr>
+<tr><td>15. Major Izidoro</td><td></td></tr>
+<tr><td>16. Maravilha</td><td></td></tr>
+<tr><td>17. Mata Grande</td><td></td></tr>
+<tr><td>18. Minador do Negrão</td><td></td></tr>
+<tr><td>19. Monteirópolis</td><td></td></tr>
+<tr><td>20. Olho D’Água das Flores</td><td></td></tr>
+<tr><td>21. Olho D’Água do Casado</td><td></td></tr>
+<tr><td>22. Olivença</td><td></td></tr>
+<tr><td>23. Ouro Branco</td><td></td></tr>
+<tr><td>24. Palestina</td><td></td></tr>
+<tr><td>25. Palmeira dos Índios</td><td></td></tr>
+<tr><td>26. Pão de Açúcar</td><td></td></tr>
+<tr><td>27. Pariconha</td><td></td></tr>
+<tr><td>28. Piranhas</td><td></td></tr>
+<tr><td>29. Poço das Trincheiras</td><td></td></tr>
+<tr><td>30. Santana do Ipanema</td><td></td></tr>
+<tr><td>31. São José da Tapera</td><td></td></tr>
+<tr><td>32. Senador Rui Palmeira</td><td></td></tr>
+<tr><td>33. Traipu</td><td></td></tr>
+<tr><td colspan="3">Acrescidos municípios pelo Conv. ICMS 41/13, efeitos a partir de 14.06.13</td><td></td></tr>
+<tr><td colspan="2"></td><td>34. Arapiraca</td><td></td></tr>
+<tr><td colspan="2"></td><td>35. Coitê do Nóia</td><td></td></tr>
+<tr><td colspan="2"></td><td>36. Igaci</td><td></td></tr>
+<tr><td colspan="2"></td><td>37. Quebrangulo</td><td></td></tr>
+<tr><td colspan="2"></td><td>38. Mar Vermelho</td><td></td></tr>
+<tr><td colspan="2"></td><td>39. Viçosa</td><td></td></tr>
+<tr><td colspan="3">Acrescidos o diploma legal abaixo pelo Conv. ICMS 03/13, efeitos a partir de 01.04.13.</td><td></td></tr>
+<tr><td colspan="2">BAHIA</td><td rowspan="2">MUNICÍPIOS:</td><td></td></tr>
+<tr><td colspan="2">- Decreto nº 14.436 de 18 de março de 2013</td><td></td></tr>
+<tr><td colspan="2"></td><td>1. Abaíra</td><td></td></tr>
+<tr><td colspan="2"></td><td>2. Abaré</td><td></td></tr>
+<tr><td colspan="2"></td><td>3. Adustina</td><td></td></tr>
+<tr><td colspan="2"></td><td>4. Água Fria</td><td></td></tr>
+<tr><td colspan="2"></td><td>5. Amargosa</td><td></td></tr>
+<tr><td colspan="2"></td><td>6. América Dourada</td><td></td></tr>
+<tr><td colspan="2"></td><td>7. Anagé</td><td></td></tr>
+<tr><td colspan="2"></td><td>8. Andaraí</td><td></td></tr>
+<tr><td colspan="2"></td><td>9. Andorinha</td><td></td></tr>
+<tr><td colspan="2"></td><td>10. Anguera</td><td></td></tr>
+<tr><td colspan="2"></td><td>11. Antas</td><td></td></tr>
+<tr><td colspan="2"></td><td>12. Antônio Cardoso</td><td></td></tr>
+<tr><td colspan="2"></td><td>13. Antônio Gonçalves</td><td></td></tr>
+<tr><td colspan="2"></td><td>14. Aracatu</td><td></td></tr>
+<tr><td colspan="2"></td><td>15. Araci</td><td></td></tr>
+<tr><td colspan="2"></td><td>16. Aramari</td><td></td></tr>
+<tr><td colspan="2"></td><td>17. Banzaê</td><td></td></tr>
+<tr><td colspan="2"></td><td>18. Barra</td><td></td></tr>
+<tr><td colspan="2"></td><td>19. Barra da Estiva</td><td></td></tr>
+<tr><td colspan="2"></td><td>20. Barra do Mendes</td><td></td></tr>
+<tr><td colspan="2"></td><td>21. Barro Alto</td><td></td></tr>
+<tr><td colspan="2"></td><td>22. Barrocas</td><td></td></tr>
+<tr><td colspan="2"></td><td>23.Belo Campo</td><td></td></tr>
+<tr><td colspan="2"></td><td>24. Biritinga</td><td></td></tr>
+<tr><td colspan="2"></td><td>25. Boa Nova</td><td></td></tr>
+<tr><td colspan="2"></td><td>26. Boa Vista do Tupim</td><td></td></tr>
+<tr><td colspan="2"></td><td>27. Bom Jesus da Serra</td><td></td></tr>
+<tr><td colspan="2"></td><td>28. Boninal</td><td></td></tr>
+<tr><td colspan="2"></td><td>29. Bonito</td><td></td></tr>
+<tr><td colspan="2"></td><td>30. Boquira</td><td></td></tr>
+<tr><td colspan="2"></td><td>31. Brumado</td><td></td></tr>
+<tr><td colspan="2"></td><td>32. Cabaceiras do Paraguaçu</td><td></td></tr>
+<tr><td colspan="2"></td><td>33. Caém</td><td></td></tr>
+<tr><td colspan="2"></td><td>34. Caetanos</td><td></td></tr>
+<tr><td colspan="2"></td><td>35. Cafarnaum</td><td></td></tr>
+<tr><td colspan="2"></td><td>36. Caldeirão Grande</td><td></td></tr>
+<tr><td colspan="2"></td><td>37. Campo Alegre de Lourdes</td><td></td></tr>
+<tr><td colspan="2"></td><td>38. Campo Formoso</td><td></td></tr>
+<tr><td colspan="2"></td><td>39. Canarana</td><td></td></tr>
+<tr><td colspan="2"></td><td>40. Candeal</td><td></td></tr>
+<tr><td colspan="2"></td><td>41. Candiba</td><td></td></tr>
+<tr><td colspan="2"></td><td>42. Cansanção</td><td></td></tr>
+<tr><td colspan="2"></td><td>43. Canudos</td><td></td></tr>
+<tr><td colspan="2"></td><td>44. Capela do Alto Alegre</td><td></td></tr>
+<tr><td colspan="2"></td><td>45. Capim Grosso</td><td></td></tr>
+<tr><td colspan="2"></td><td>46. Caraíbas</td><td></td></tr>
+<tr><td colspan="2"></td><td>47. Casa Nova</td><td></td></tr>
+<tr><td colspan="2"></td><td>48. Castro Alves</td><td></td></tr>
+<tr><td colspan="2"></td><td>49. Caturama</td><td></td></tr>
+<tr><td colspan="2"></td><td>50. Central</td><td></td></tr>
+<tr><td colspan="2"></td><td>51. Chorrochó</td><td></td></tr>
+<tr><td colspan="2"></td><td>52. Cícero Dantas</td><td></td></tr>
+<tr><td colspan="2"></td><td>53. Cipó</td><td></td></tr>
+<tr><td colspan="2"></td><td>54. Conceição do Coité</td><td></td></tr>
+<tr><td colspan="2"></td><td>55. Condeúba</td><td></td></tr>
+<tr><td colspan="2"></td><td>56. Contendas do Sincorá</td><td></td></tr>
+<tr><td colspan="2"></td><td>57. Coração de Maria</td><td></td></tr>
+<tr><td colspan="2"></td><td>58. Cordeiros</td><td></td></tr>
+<tr><td colspan="2"></td><td>59. Coronel João Sá</td><td></td></tr>
+<tr><td colspan="2"></td><td>60. Cravolândia</td><td></td></tr>
+<tr><td colspan="2"></td><td>61. Crisópolis</td><td></td></tr>
+<tr><td colspan="2"></td><td>62. Curaçá</td><td></td></tr>
+<tr><td colspan="2"></td><td>63. Dom Basílio</td><td></td></tr>
+<tr><td colspan="2"></td><td>64. Elísio Medrado</td><td></td></tr>
+<tr><td colspan="2"></td><td>65. Encruzilhada</td><td></td></tr>
+<tr><td colspan="2"></td><td>66. Entre Rios</td><td></td></tr>
+<tr><td colspan="2"></td><td>67. Érico Cardoso</td><td></td></tr>
+<tr><td colspan="2"></td><td>68. Euclides da Cunha</td><td></td></tr>
+<tr><td colspan="2"></td><td>69. Fátima</td><td></td></tr>
+<tr><td colspan="2"></td><td>70. Filadéldia</td><td></td></tr>
+<tr><td colspan="2"></td><td>71. Gavião</td><td></td></tr>
+<tr><td colspan="2"></td><td>72. Glória</td><td></td></tr>
+<tr><td colspan="2"></td><td>73. Governador Mangabeira</td><td></td></tr>
+<tr><td colspan="2"></td><td>74. Guajerú</td><td></td></tr>
+<tr><td colspan="2"></td><td>75. Heliópolis</td><td></td></tr>
+<tr><td colspan="2"></td><td>76. Ibiassucê</td><td></td></tr>
+<tr><td colspan="2"></td><td>77. Ibicoara</td><td></td></tr>
+<tr><td colspan="2"></td><td>78. Ibipeba</td><td></td></tr>
+<tr><td colspan="2"></td><td>79. Ibipitanga</td><td></td></tr>
+<tr><td colspan="2"></td><td>80. Ibiquera</td><td></td></tr>
+<tr><td colspan="2"></td><td>81. Ibitiara</td><td></td></tr>
+<tr><td colspan="2"></td><td>82. Ibititá</td><td></td></tr>
+<tr><td colspan="2"></td><td>83. Ichu</td><td></td></tr>
+<tr><td colspan="2"></td><td>84. Inhambupe</td><td></td></tr>
+<tr><td colspan="2"></td><td>85. Ipecaetá</td><td></td></tr>
+<tr><td colspan="2"></td><td>86. Ipirá</td><td></td></tr>
+<tr><td colspan="2"></td><td>87. Ipupiara</td><td></td></tr>
+<tr><td colspan="2"></td><td>88. Irajuba</td><td></td></tr>
+<tr><td colspan="2"></td><td>89. Iramaia</td><td></td></tr>
+<tr><td colspan="2"></td><td>90. Iraquara</td><td></td></tr>
+<tr><td colspan="2"></td><td>91. Irará</td><td></td></tr>
+<tr><td colspan="2"></td><td>92. Irecê</td><td></td></tr>
+<tr><td colspan="2"></td><td>93. Itaberaba</td><td></td></tr>
+<tr><td colspan="2"></td><td>94. Itaetê</td><td></td></tr>
+<tr><td colspan="2"></td><td>95. Itaguaçu da Bahia</td><td></td></tr>
+<tr><td colspan="2"></td><td>96. Itapicuru</td><td></td></tr>
+<tr><td colspan="2"></td><td>97. Itatim</td><td></td></tr>
+<tr><td colspan="2"></td><td>98. Itiruçu</td><td></td></tr>
+<tr><td colspan="2"></td><td>99. Itiúba</td><td></td></tr>
+<tr><td colspan="2"></td><td>100. Ituaçu</td><td></td></tr>
+<tr><td colspan="2"></td><td>101. Iuiú</td><td></td></tr>
+<tr><td colspan="2"></td><td>102. Jacobina</td><td></td></tr>
+<tr><td colspan="2"></td><td>103. Jaguarari</td><td></td></tr>
+<tr><td colspan="2"></td><td>104. Jeremoabo</td><td></td></tr>
+<tr><td colspan="2"></td><td>105. João Dourado</td><td></td></tr>
+<tr><td colspan="2"></td><td>106. Juazeiro</td><td></td></tr>
+<tr><td colspan="2"></td><td>107. Jussara</td><td></td></tr>
+<tr><td colspan="2"></td><td>108. Jussiape</td><td></td></tr>
+<tr><td colspan="2"></td><td>109. Lafaiete Coutinho</td><td></td></tr>
+<tr><td colspan="2"></td><td>110. Lagedo do Tabocal</td><td></td></tr>
+<tr><td colspan="2"></td><td>111. Lagoa Real</td><td></td></tr>
+<tr><td colspan="2"></td><td>112. Lajedinho</td><td></td></tr>
+<tr><td colspan="2"></td><td>113. Lamarão</td><td></td></tr>
+<tr><td colspan="2"></td><td>114. Lapão</td><td></td></tr>
+<tr><td colspan="2"></td><td>115. Livramento de Nossa Senhora</td><td></td></tr>
+<tr><td colspan="2"></td><td>116. Macajuba</td><td></td></tr>
+<tr><td colspan="2"></td><td>117. Macaúbas</td><td></td></tr>
+<tr><td colspan="2"></td><td>118. Macururé</td><td></td></tr>
+<tr><td colspan="2"></td><td>119. Maetinga</td><td></td></tr>
+<tr><td colspan="2"></td><td>120. Mairi</td><td></td></tr>
+<tr><td colspan="2"></td><td>121. Malhada de Pedras</td><td></td></tr>
+<tr><td colspan="2"></td><td>122. Manoel Vitorino</td><td></td></tr>
+<tr><td colspan="2"></td><td>123. Maracás</td><td></td></tr>
+<tr><td colspan="2"></td><td>124. Marcionílio Souza</td><td></td></tr>
+<tr><td colspan="2"></td><td>125. Miguel Calmon</td><td></td></tr>
+<tr><td colspan="2"></td><td>126. Mirangaba</td><td></td></tr>
+<tr><td colspan="2"></td><td>127. Mirante</td><td></td></tr>
+<tr><td colspan="2"></td><td>128. Monte Santo</td><td></td></tr>
+<tr><td colspan="2"></td><td>129. Morro do Chapéu</td><td></td></tr>
+<tr><td colspan="2"></td><td>130. Mortugaba</td><td></td></tr>
+<tr><td colspan="2"></td><td>131. Mucugê</td><td></td></tr>
+<tr><td colspan="2"></td><td>132. Mulungu do Morro</td><td></td></tr>
+<tr><td colspan="2"></td><td>133. Mundo Novo</td><td></td></tr>
+<tr><td colspan="2"></td><td>134. Muquém do São Francisco</td><td></td></tr>
+<tr><td colspan="2"></td><td>135. Nordestina</td><td></td></tr>
+<tr><td colspan="2"></td><td>136. Nova Fátima</td><td></td></tr>
+<tr><td colspan="2"></td><td>137. Nova Itarana</td><td></td></tr>
+<tr><td colspan="2"></td><td>138. Nova Redenção</td><td></td></tr>
+<tr><td colspan="2"></td><td>139. Nova Soure</td><td></td></tr>
+<tr><td colspan="2"></td><td>140. Novo Horizonte</td><td></td></tr>
+<tr><td colspan="2"></td><td>141. Novo Triunfo</td><td></td></tr>
+<tr><td colspan="2"></td><td>142. Oliveira dos Brejinhos</td><td></td></tr>
+<tr><td colspan="2"></td><td>143. Ouriçangas</td><td></td></tr>
+<tr><td colspan="2"></td><td>144. Ourolândia</td><td></td></tr>
+<tr><td colspan="2"></td><td>145. Palmeiras</td><td></td></tr>
+<tr><td colspan="2"></td><td>146. Paramirim</td><td></td></tr>
+<tr><td colspan="2"></td><td>147. Paratinga</td><td></td></tr>
+<tr><td colspan="2"></td><td>148. Paripiranga</td><td></td></tr>
+<tr><td colspan="2"></td><td>149. Paulo Afonso</td><td></td></tr>
+<tr><td colspan="2"></td><td>150. Pé de Serra</td><td></td></tr>
+<tr><td colspan="2"></td><td>151. Pedrão</td><td></td></tr>
+<tr><td colspan="2"></td><td>152. Pedro Alexandre</td><td></td></tr>
+<tr><td colspan="2"></td><td>153. Piatã</td><td></td></tr>
+<tr><td colspan="2"></td><td>154. Pilão Arcado</td><td></td></tr>
+<tr><td colspan="2"></td><td>155. Pindaí</td><td></td></tr>
+<tr><td colspan="2"></td><td>156. Pindobaçu</td><td></td></tr>
+<tr><td colspan="2"></td><td>157. Pintadas</td><td></td></tr>
+<tr><td colspan="2"></td><td>158. Piripá</td><td></td></tr>
+<tr><td colspan="2"></td><td>159. Piritiba</td><td></td></tr>
+<tr><td colspan="2"></td><td>160. Planaltino</td><td></td></tr>
+<tr><td colspan="2"></td><td>161. Planalto</td><td></td></tr>
+<tr><td colspan="2"></td><td>162. Poções</td><td></td></tr>
+<tr><td colspan="2"></td><td>163. Ponto Novo</td><td></td></tr>
+<tr><td colspan="2"></td><td>164. Presidente Jânio Quadros</td><td></td></tr>
+<tr><td colspan="2"></td><td>165. Queimadas</td><td></td></tr>
+<tr><td colspan="2"></td><td>166. Quijingue</td><td></td></tr>
+<tr><td colspan="2"></td><td>167. Quixabeira</td><td></td></tr>
+<tr><td colspan="2"></td><td>168. Rafael Jambeiro</td><td></td></tr>
+<tr><td colspan="2"></td><td>169. Remanso</td><td></td></tr>
+<tr><td colspan="2"></td><td>170. Retirolândia</td><td></td></tr>
+<tr><td colspan="2"></td><td>171. Riachão do Jacuípe</td><td></td></tr>
+<tr><td colspan="2"></td><td>172. Ribeira do Amparo</td><td></td></tr>
+<tr><td colspan="2"></td><td>173. Ribeira do Pombal</td><td></td></tr>
+<tr><td colspan="2"></td><td>174. Ribeirão do Largo</td><td></td></tr>
+<tr><td colspan="2"></td><td>175. Rio de Contas</td><td></td></tr>
+<tr><td colspan="2"></td><td>176. Rio do Pires</td><td></td></tr>
+<tr><td colspan="2"></td><td>177. Rio Real</td><td></td></tr>
+<tr><td colspan="2"></td><td>178. Rodelas</td><td></td></tr>
+<tr><td colspan="2"></td><td>179. Ruy Barbosa</td><td></td></tr>
+<tr><td colspan="2"></td><td>180. Santa Bárbara</td><td></td></tr>
+<tr><td colspan="2"></td><td>181. Santa Brígida</td><td></td></tr>
+<tr><td colspan="2"></td><td>182. Santa Inês</td><td></td></tr>
+<tr><td colspan="2"></td><td>183. Santa Luz</td><td></td></tr>
+<tr><td colspan="2"></td><td>184. Santa Teresinha</td><td></td></tr>
+<tr><td colspan="2"></td><td>185. Santanópolis</td><td></td></tr>
+<tr><td colspan="2"></td><td>186. Santo Estevão</td><td></td></tr>
+<tr><td colspan="2"></td><td>187. São Domingos</td><td></td></tr>
+<tr><td colspan="2"></td><td>188. São Gabriel</td><td></td></tr>
+<tr><td colspan="2"></td><td>189. São José do Jacuípe</td><td></td></tr>
+<tr><td colspan="2"></td><td>190. Sátiro Dias</td><td></td></tr>
+<tr><td colspan="2"></td><td>191. Saúde</td><td></td></tr>
+<tr><td colspan="2"></td><td>192. Seabra</td><td></td></tr>
+<tr><td colspan="2"></td><td>193. Sebastião Laranjeiras</td><td></td></tr>
+<tr><td colspan="2"></td><td>194. Senhor do Bonfim</td><td></td></tr>
+<tr><td colspan="2"></td><td>195. Sento Sé</td><td></td></tr>
+<tr><td colspan="2"></td><td>196. Serra do Ramalho</td><td></td></tr>
+<tr><td colspan="2"></td><td>197. Serra Preta</td><td></td></tr>
+<tr><td colspan="2"></td><td>198. Serrinha</td><td></td></tr>
+<tr><td colspan="2"></td><td>199. Serrolândia</td><td></td></tr>
+<tr><td colspan="2"></td><td>200. Sítio do Quinto</td><td></td></tr>
+<tr><td colspan="2"></td><td>201. Sobradinho</td><td></td></tr>
+<tr><td colspan="2"></td><td>202. Souto Soares</td><td></td></tr>
+<tr><td colspan="2"></td><td>203. Tanhaçu</td><td></td></tr>
+<tr><td colspan="2"></td><td>204. Tanque Novo</td><td></td></tr>
+<tr><td colspan="2"></td><td>205. Tanquinho</td><td></td></tr>
+<tr><td colspan="2"></td><td>206. Tapiramutá</td><td></td></tr>
+<tr><td colspan="2"></td><td>207. Teofilândia</td><td></td></tr>
+<tr><td colspan="2"></td><td>208. Tremedal</td><td></td></tr>
+<tr><td colspan="2"></td><td>209. Tucano</td><td></td></tr>
+<tr><td colspan="2"></td><td>210. Uauá</td><td></td></tr>
+<tr><td colspan="2"></td><td>211. Uibaí</td><td></td></tr>
+<tr><td colspan="2"></td><td>212. Umburanas</td><td></td></tr>
+<tr><td colspan="2"></td><td>213. Valente</td><td></td></tr>
+<tr><td colspan="2"></td><td>214. Várzea da Roça</td><td></td></tr>
+<tr><td colspan="2"></td><td>215. Várzea do Poço</td><td></td></tr>
+<tr><td colspan="2"></td><td>216. Várzea Nova</td><td></td></tr>
+<tr><td colspan="2"></td><td>217. Vitória da Conquista</td><td></td></tr>
+<tr><td colspan="2"></td><td>218. Wagner</td><td></td></tr>
+<tr><td colspan="2">BAHIA</td><td>MUNICÍPIOS:</td><td></td></tr>
+<tr><td colspan="2" rowspan="236">Redação original, efeitos até 31.12.12.<br>- Decretos nº s, 13.616, 13.622, 13.623, 13.624, 13.626, 13.647, 13.649, 13.650, 13.652, 13.653, 13.654, 13.656, 13.657, 13.658, 13.666, 13.667, 13.668, 13.669, 13.671, 13.672, 13.679, 13.680, 13.687, 13.693, 13.702, 13.703, 13.704, 13.705, 13.714, 13.715, 13.716, 13.717, 13.718, 13.724, 13.725, 13.729, 13.728, 13.730, 13.732, 13.737, 13.731, 13.734, 13.735, 13.736, 13.739, 13.740, 13.741, 13.742, 13.749, 13.750, 13.751, 13.756, 13.757, 13.759, 13.760, 13.761, 13.762, 13.763, 13.764, 13.766, 13.768, 13.773, 13.774, 13.775, 13.776, 13.777, 13.778, 13.779, 13.782, 13.785, 13.787, 13.788, 13.789, 13.790, 13.791, 13.792, 13.781, 13.783, 13.784, 13.786, 13.793, 13.794, 13.798, 13.800, 13.811, 13.812, 13.813, 13.814, 13.822, 13.823, 13.829, 13.830, 13.833, 13.821, 13.824, 13.825, 13.826, 13.827, 13.831, 13.832, 13.834, 13.835, 13.836, 13.837, 13.845, 13.846, 13.847, 13.848, 13.849, 13.850, 13.851, 13.852, 13.853, 13.854, 13.855, 13.858, 13.859, 13.869, 13.861, 13.862, 13.864, 13.865, 13.866, 13.867, 13.871, 13.872, 13.873, 13.878, 13.879, 13.882, 13.883, 13.885, 13.886, 13.874, 13.875, 13.876, 13.877, 13.880, 13.881, 13.884, 13.888, 13.889, 13.890, 13.891, 13.892, 13.893, 13.894, 13.895, 13.896, 13.897, 13.898, 13.899, 13.900, 13.901, 13.902, 13.903, 13.904, 13.906, 13.907, 13.908, 13.909, 13.910, 13.916, 13.917, 13.919, 13.920, 13.921, 13.922, 13.923, 13.924, 13.925, 13.926, 13.927, 13.928, 13.929, 13.930, 13.931, 13.932, 13.933, 13.934, 13.935, 13.936, 13.938, 13.939, 13.941, 13.942, 13.943, 13.944, 13.951, 13.952, 13.953, 13.954, 13.955, 13.956, 13.958, 13.959, 13.961, 13.963, 13.964, 13.968, 13.969, 13.970, 13.971, 13.972, 13.973, 13.974, 13.975, 13.977, 13.979, 13.980, 13.981, 13.982, 13.985, 13.986.<br>- Vigentes até 2012.</td><td>1. Abaíra</td><td></td></tr>
+<tr><td>2. Abaré</td><td></td></tr>
+<tr><td>3. Adustina</td><td></td></tr>
+<tr><td>4. Água Fria</td><td></td></tr>
+<tr><td>5. Amargosa</td><td></td></tr>
+<tr><td>6. América Dourada</td><td></td></tr>
+<tr><td>7. Anagé</td><td></td></tr>
+<tr><td>8. Andaraí</td><td></td></tr>
+<tr><td>9. Andorinha</td><td></td></tr>
+<tr><td>10. Anguera</td><td></td></tr>
+<tr><td>11. Antônio Cardoso</td><td></td></tr>
+<tr><td>12. Antônio Gonçalves</td><td></td></tr>
+<tr><td>13. Aracatu</td><td></td></tr>
+<tr><td>14. Araci</td><td></td></tr>
+<tr><td>15. Baixa Grande</td><td></td></tr>
+<tr><td>16. Banzaê</td><td></td></tr>
+<tr><td>17. Barra</td><td></td></tr>
+<tr><td>18. Barra da Estiva</td><td></td></tr>
+<tr><td>19. Barra do Choça</td><td></td></tr>
+<tr><td>20. Barra do Mendes</td><td></td></tr>
+<tr><td>21. Barro Alto</td><td></td></tr>
+<tr><td>22. Barrocas</td><td></td></tr>
+<tr><td>23. Belo Campo</td><td></td></tr>
+<tr><td>24. Biritinga</td><td></td></tr>
+<tr><td>25. Boa Nova</td><td></td></tr>
+<tr><td>26. Boa Vista do Tupim</td><td></td></tr>
+<tr><td>27. Bom Jesus da Lapa</td><td></td></tr>
+<tr><td>28. Bom Jesus da Serra</td><td></td></tr>
+<tr><td>29. Boninal</td><td></td></tr>
+<tr><td>30. Bonito</td><td></td></tr>
+<tr><td>31. Boquira</td><td></td></tr>
+<tr><td>32. Botuporã</td><td></td></tr>
+<tr><td>33. Brotas de Macaúbas</td><td></td></tr>
+<tr><td>34. Brumado</td><td></td></tr>
+<tr><td>35. Buritirama</td><td></td></tr>
+<tr><td>36. Cabaceiras do Paraguaçu</td><td></td></tr>
+<tr><td>37. Caculé</td><td></td></tr>
+<tr><td>38. Caém</td><td></td></tr>
+<tr><td>39. Caetanos</td><td></td></tr>
+<tr><td>40. Caetité</td><td></td></tr>
+<tr><td>41. Cafarnaum</td><td></td></tr>
+<tr><td>42. Caldeirão Grande</td><td></td></tr>
+<tr><td>43. Campo Alegre de Lourdes</td><td></td></tr>
+<tr><td>44. Campo Formoso</td><td></td></tr>
+<tr><td>45. Canápolis*</td><td></td></tr>
+<tr><td>46. Canarana</td><td></td></tr>
+<tr><td>47. Candeal</td><td></td></tr>
+<tr><td>48. Candiba</td><td></td></tr>
+<tr><td>49. Cândido Sales</td><td></td></tr>
+<tr><td>50. Cansanção</td><td></td></tr>
+<tr><td>51. Canudos</td><td></td></tr>
+<tr><td>52. Capela do Alto Alegre</td><td></td></tr>
+<tr><td>53. Capim Grosso</td><td></td></tr>
+<tr><td>54. Casa Nova</td><td></td></tr>
+<tr><td>55. Castro Alves</td><td></td></tr>
+<tr><td>56. Caturama</td><td></td></tr>
+<tr><td>57. Central</td><td></td></tr>
+<tr><td>58. Chorrochó</td><td></td></tr>
+<tr><td>59. Cícero Dantas</td><td></td></tr>
+<tr><td>60. Cipó</td><td></td></tr>
+<tr><td>61. Conceição do Coité</td><td></td></tr>
+<tr><td>62. Condeúba</td><td></td></tr>
+<tr><td>63. Contendas do Sincorá</td><td></td></tr>
+<tr><td>64. Cordeiros</td><td></td></tr>
+<tr><td>65. Coronel João Sá</td><td></td></tr>
+<tr><td>66. Crisópolis</td><td></td></tr>
+<tr><td>67. Curaçá</td><td></td></tr>
+<tr><td>68. Dom Basílio</td><td></td></tr>
+<tr><td>69. Elísio Medrado</td><td></td></tr>
+<tr><td>70. Encruzilhada</td><td></td></tr>
+<tr><td>71. Entre Rios*</td><td></td></tr>
+<tr><td>72. Euclides da Cunha</td><td></td></tr>
+<tr><td>73. Fátima</td><td></td></tr>
+<tr><td>74. Feira de Santana</td><td></td></tr>
+<tr><td>75. Filadéldia</td><td></td></tr>
+<tr><td>76. Gavião</td><td></td></tr>
+<tr><td>77. Gentio do Ouro</td><td></td></tr>
+<tr><td>78. Glória</td><td></td></tr>
+<tr><td>79. Governador Mangabeira*</td><td></td></tr>
+<tr><td>80. Guajerú</td><td></td></tr>
+<tr><td>81. Guanambi</td><td></td></tr>
+<tr><td>82. Heliópolis</td><td></td></tr>
+<tr><td>83. Iaçu</td><td></td></tr>
+<tr><td>84. Ibiassucê</td><td></td></tr>
+<tr><td>85. Ibicoara</td><td></td></tr>
+<tr><td>86. Ibipeba</td><td></td></tr>
+<tr><td>87. Ibipitanga</td><td></td></tr>
+<tr><td>88. Ibiquera</td><td></td></tr>
+<tr><td>89. Ibitiara</td><td></td></tr>
+<tr><td>90. Ibititá</td><td></td></tr>
+<tr><td>91. Ibotirama</td><td></td></tr>
+<tr><td>92. Ichu</td><td></td></tr>
+<tr><td>93. Igaporã</td><td></td></tr>
+<tr><td>94. Ipecaetá</td><td></td></tr>
+<tr><td>95. Ipirá</td><td></td></tr>
+<tr><td>96. Ipupiara</td><td></td></tr>
+<tr><td>97. Irajuba</td><td></td></tr>
+<tr><td>98. Iramaia</td><td></td></tr>
+<tr><td>99. Iraquara</td><td></td></tr>
+<tr><td>100. Irará*</td><td></td></tr>
+<tr><td>101. Irecê</td><td></td></tr>
+<tr><td>102. Itaberaba</td><td></td></tr>
+<tr><td>103. Itaetê</td><td></td></tr>
+<tr><td>104. Itaguaçu da Bahia</td><td></td></tr>
+<tr><td>105. Itapicuru</td><td></td></tr>
+<tr><td>106. Itatim</td><td></td></tr>
+<tr><td>107. Itiruçu</td><td></td></tr>
+<tr><td>108. Itiúba</td><td></td></tr>
+<tr><td>109. Iuiu</td><td></td></tr>
+<tr><td>110. Jacaraci</td><td></td></tr>
+<tr><td>111. Jacobina</td><td></td></tr>
+<tr><td>112. Jaguarari</td><td></td></tr>
+<tr><td>113. Jequié</td><td></td></tr>
+<tr><td>114. Jeremoabo</td><td></td></tr>
+<tr><td>115. João Dourado</td><td></td></tr>
+<tr><td>116. Juazeiro</td><td></td></tr>
+<tr><td>117. Jussara</td><td></td></tr>
+<tr><td>118. Jussiape</td><td></td></tr>
+<tr><td>119. Lafaiete Coutinho</td><td></td></tr>
+<tr><td>120. Lajedinho</td><td></td></tr>
+<tr><td>121. Lagedo do Tabocal</td><td></td></tr>
+<tr><td>122. Lagoa Real</td><td></td></tr>
+<tr><td>123. Lamarão</td><td></td></tr>
+<tr><td>124. Lapão</td><td></td></tr>
+<tr><td>125. Lençois</td><td></td></tr>
+<tr><td>126. Licínio de Almeida</td><td></td></tr>
+<tr><td>127. Livramento de Nossa Senhora</td><td></td></tr>
+<tr><td>128. Macajuba</td><td></td></tr>
+<tr><td>129. Macaúbas</td><td></td></tr>
+<tr><td>130. Macururé</td><td></td></tr>
+<tr><td>131. Maetinga</td><td></td></tr>
+<tr><td>132. Mairi</td><td></td></tr>
+<tr><td>133. Malhada</td><td></td></tr>
+<tr><td>134. Malhada de Pedras</td><td></td></tr>
+<tr><td>135. Manoel Vitorino</td><td></td></tr>
+<tr><td>136. Mansidão*</td><td></td></tr>
+<tr><td>137. Maracás</td><td></td></tr>
+<tr><td>138. Marcionílio Souza</td><td></td></tr>
+<tr><td>139. Matina</td><td></td></tr>
+<tr><td>140. Miguel Calmon</td><td></td></tr>
+<tr><td>141. Milagres</td><td></td></tr>
+<tr><td>142. Mirangaba</td><td></td></tr>
+<tr><td>143. Mirante</td><td></td></tr>
+<tr><td>144. Monte Santo</td><td></td></tr>
+<tr><td>145. Morro do Chapéu</td><td></td></tr>
+<tr><td>146. Morpará</td><td></td></tr>
+<tr><td>147. Mortugaba</td><td></td></tr>
+<tr><td>148. Mucugê</td><td></td></tr>
+<tr><td>149. Mulungu do Morro</td><td></td></tr>
+<tr><td>150. Mundo Novo</td><td></td></tr>
+<tr><td>151. Muquém do São Francisco</td><td></td></tr>
+<tr><td>152. Nordestina</td><td></td></tr>
+<tr><td>153. Nova Fátima</td><td></td></tr>
+<tr><td>154. Nova Itarana</td><td></td></tr>
+<tr><td>155. Nova Redenção</td><td></td></tr>
+<tr><td>156. Nova Soure</td><td></td></tr>
+<tr><td>157. Novo Horizonte</td><td></td></tr>
+<tr><td>158. Novo Triunfo</td><td></td></tr>
+<tr><td>159. Oliveira dos Brejinhos</td><td></td></tr>
+<tr><td>160. Ouriçangas*</td><td></td></tr>
+<tr><td>161. Ourolândia</td><td></td></tr>
+<tr><td>162. Palmas de Monte Alto</td><td></td></tr>
+<tr><td>163. Paratinga</td><td></td></tr>
+<tr><td>164. Paripiranga</td><td></td></tr>
+<tr><td>165. Paulo Afonso</td><td></td></tr>
+<tr><td>166. Pé de Serra</td><td></td></tr>
+<tr><td>167. Pedrão*</td><td></td></tr>
+<tr><td>168. Pedro Alexandre</td><td></td></tr>
+<tr><td>169. Piatã</td><td></td></tr>
+<tr><td>170. Pilão Arcado</td><td></td></tr>
+<tr><td>171. Pindaí</td><td></td></tr>
+<tr><td>172. Pindobaçu</td><td></td></tr>
+<tr><td>173. Pintadas</td><td></td></tr>
+<tr><td>174. Piripá</td><td></td></tr>
+<tr><td>175. Piritiba</td><td></td></tr>
+<tr><td>176. Planaltino</td><td></td></tr>
+<tr><td>177. Planalto</td><td></td></tr>
+<tr><td>178. Poções</td><td></td></tr>
+<tr><td>179. Ponto Novo</td><td></td></tr>
+<tr><td>180. Presidente Dutra</td><td></td></tr>
+<tr><td>181. Presidente Jânio Quadros</td><td></td></tr>
+<tr><td>182. Queimadas</td><td></td></tr>
+<tr><td>183. Quijingue</td><td></td></tr>
+<tr><td>184. Quixabeira</td><td></td></tr>
+<tr><td>185. Rafael Jambeiro</td><td></td></tr>
+<tr><td>186. Remanso</td><td></td></tr>
+<tr><td>187. Retirolândia</td><td></td></tr>
+<tr><td>188. Riachão do Jacuípe</td><td></td></tr>
+<tr><td>189. Riacho de Santana</td><td></td></tr>
+<tr><td>190. Rio de Contas</td><td></td></tr>
+<tr><td>191. Rio do Antônio</td><td></td></tr>
+<tr><td>192. Rio do Pires</td><td></td></tr>
+<tr><td>193. Rodelas</td><td></td></tr>
+<tr><td>194. Ruy Barbosa</td><td></td></tr>
+<tr><td>195. Santa Bárbara</td><td></td></tr>
+<tr><td>196. Santa Brígida</td><td></td></tr>
+<tr><td>197. Santa Inês</td><td></td></tr>
+<tr><td>198. Santaluz</td><td></td></tr>
+<tr><td>199. Santanópolis</td><td></td></tr>
+<tr><td>200. Santa Rita de Cássia*</td><td></td></tr>
+<tr><td>201. Santa Teresinha</td><td></td></tr>
+<tr><td>202. Santo Estêvão</td><td></td></tr>
+<tr><td>203. São Domingos</td><td></td></tr>
+<tr><td>204. São Gabriel</td><td></td></tr>
+<tr><td>205. São José do Jacuípe</td><td></td></tr>
+<tr><td>206. Sátiro Dias</td><td></td></tr>
+<tr><td>207. Saúde</td><td></td></tr>
+<tr><td>208. Seabra</td><td></td></tr>
+<tr><td>209. Sebastião Laranjeiras</td><td></td></tr>
+<tr><td>210. Senhor do Bonfim</td><td></td></tr>
+<tr><td>211. Sento Sé</td><td></td></tr>
+<tr><td>212. Serra Dourada</td><td></td></tr>
+<tr><td>213. Serra Preta</td><td></td></tr>
+<tr><td>214. Serra do Ramalho</td><td></td></tr>
+<tr><td>215. Serrinha</td><td></td></tr>
+<tr><td>216. Serrolândia</td><td></td></tr>
+<tr><td>217. Sítio do Quinto</td><td></td></tr>
+<tr><td>218. Souto Soares</td><td></td></tr>
+<tr><td>219. Tanhaçu</td><td></td></tr>
+<tr><td>220. Tanque Novo</td><td></td></tr>
+<tr><td>221. Tanquinho</td><td></td></tr>
+<tr><td>222. Tapiramutá</td><td></td></tr>
+<tr><td>223. Teofilândia</td><td></td></tr>
+<tr><td>224. Tremedal</td><td></td></tr>
+<tr><td>225. Tucano</td><td></td></tr>
+<tr><td>226. Uauá</td><td></td></tr>
+<tr><td>227. Uibaí</td><td></td></tr>
+<tr><td>228. Umburanas</td><td></td></tr>
+<tr><td>229. Urandí</td><td></td></tr>
+<tr><td>230. Utinga</td><td></td></tr>
+<tr><td>231. Valente</td><td></td></tr>
+<tr><td>232. Várzea da Roça</td><td></td></tr>
+<tr><td>233. Várzea do Poço</td><td></td></tr>
+<tr><td>234. Várzea Nova</td><td></td></tr>
+<tr><td>235. Vitória da Conquista</td><td></td></tr>
+<tr><td>236. Xique Xique</td><td></td></tr>
+<tr><td colspan="2" rowspan="17">CEARÁ<br>Acrescidos os diplomas legais abaixo pelo Conv. ICMS 03/13, efeitos a partir de 01.04.13.<br>- Decreto nº 30.922, de 28 de maio de 2012<br>- Vigente até 29.08.2012, prorrogável até 28.11.12, pelo Conv. ICMS 86/12.<br>- Decreto nº 30.922, de 28 de maio de 2012.<br>- Decreto nº 31.053, de 19 de novembro de 2012.<br>Redação anterior dos diplomas legais abaixo pelo Conv. ICMS 124/12, efeitos de 21.12.12. até 31.03.13.<br>- Decreto nº 30.922, de 28 de maio de 2012.<br>- Vigente até 29.08.2012, prorrogável até 28.11.12, pelo Conv. ICMS 86/12.<br>- Decreto nº 31.053, de 19 de novembro de 2012.<br>Redação original, efeitos até 20.12.12<br>- Decreto nº 30.922, de 28 de maio de 2012<br>- Vigente até 29.08.2012, prorrogável até 28.11.12, pelo Conv. ICMS 86/12.</td><td rowspan="2">MUNICÍPIOS:</td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>1. Abaiara</td><td></td></tr>
+<tr><td>2. Acarape</td><td></td></tr>
+<tr><td>3. Acarau</td><td></td></tr>
+<tr><td>4. Acopiara</td><td></td></tr>
+<tr><td>5. Aiuaba</td><td></td></tr>
+<tr><td>6. Alcântaras</td><td></td></tr>
+<tr><td>7. Altaneira</td><td></td></tr>
+<tr><td>8. Alto Santo</td><td></td></tr>
+<tr><td>9. Amontada</td><td></td></tr>
+<tr><td>10. Antonina do Norte</td><td></td></tr>
+<tr><td>11. Apuiarés</td><td></td></tr>
+<tr><td>12. Aracati</td><td></td></tr>
+<tr><td>13. Aracoiaba</td><td></td></tr>
+<tr><td>14. Ararendá</td><td></td></tr>
+<tr><td>15. Araripe</td><td></td></tr>
+<tr><td colspan="2"></td><td>16. Aratuba</td><td></td></tr>
+<tr><td colspan="2"></td><td>17. Arneiroz</td><td></td></tr>
+<tr><td colspan="2"></td><td>18. Assaré</td><td></td></tr>
+<tr><td colspan="2"></td><td>19. Aurora</td><td></td></tr>
+<tr><td colspan="2"></td><td>20. Baixio</td><td></td></tr>
+<tr><td colspan="2"></td><td>21. Banabuiú</td><td></td></tr>
+<tr><td colspan="2"></td><td>22. Barreira</td><td></td></tr>
+<tr><td colspan="2"></td><td>23. Barro</td><td></td></tr>
+<tr><td colspan="2"></td><td>24. Barroquinha</td><td></td></tr>
+<tr><td colspan="2"></td><td>25. Baturité</td><td></td></tr>
+<tr><td colspan="2"></td><td>26. Beberibe</td><td></td></tr>
+<tr><td colspan="2"></td><td>27. Bela Cruz</td><td></td></tr>
+<tr><td colspan="2"></td><td>28. Boa Viagem</td><td></td></tr>
+<tr><td colspan="2"></td><td>29. Brejo Santo</td><td></td></tr>
+<tr><td colspan="2"></td><td>30. Camocim</td><td></td></tr>
+<tr><td colspan="2"></td><td>31. Campos Sales</td><td></td></tr>
+<tr><td colspan="2"></td><td>32. Canindé</td><td></td></tr>
+<tr><td colspan="2"></td><td>33. Capistrano</td><td></td></tr>
+<tr><td colspan="2"></td><td>34. Caridade</td><td></td></tr>
+<tr><td colspan="2"></td><td>35. Cariré</td><td></td></tr>
+<tr><td colspan="2"></td><td>36. Caririaçu</td><td></td></tr>
+<tr><td colspan="2"></td><td>37. Cariús</td><td></td></tr>
+<tr><td colspan="2"></td><td>38. Carnaubal</td><td></td></tr>
+<tr><td colspan="2"></td><td>39. Catarina</td><td></td></tr>
+<tr><td colspan="2"></td><td>40. Catunda</td><td></td></tr>
+<tr><td colspan="2"></td><td>41. Cedro</td><td></td></tr>
+<tr><td colspan="2"></td><td>42. Chaval</td><td></td></tr>
+<tr><td colspan="2"></td><td>43. Choró</td><td></td></tr>
+<tr><td colspan="2"></td><td>44. Coreaú</td><td></td></tr>
+<tr><td colspan="2"></td><td>45. Crateús</td><td></td></tr>
+<tr><td colspan="2"></td><td>46. Crato</td><td></td></tr>
+<tr><td colspan="2"></td><td>47. Croatá</td><td></td></tr>
+<tr><td colspan="2"></td><td>48. Cruz</td><td></td></tr>
+<tr><td colspan="2"></td><td>49. Dep. Irapuan Pinheiro</td><td></td></tr>
+<tr><td colspan="2"></td><td>50. Ererê</td><td></td></tr>
+<tr><td colspan="2"></td><td>51. Farias Brito</td><td></td></tr>
+<tr><td colspan="2"></td><td>52. Forquilha</td><td></td></tr>
+<tr><td colspan="2"></td><td>53. Fortim</td><td></td></tr>
+<tr><td colspan="2"></td><td>54. Frecheirinha</td><td></td></tr>
+<tr><td colspan="2"></td><td>55. General Sampaio</td><td></td></tr>
+<tr><td colspan="2"></td><td>56. Graça</td><td></td></tr>
+<tr><td colspan="2"></td><td>57. Granja</td><td></td></tr>
+<tr><td colspan="2"></td><td>58. Granjeiro</td><td></td></tr>
+<tr><td colspan="2"></td><td>59. Groaíras</td><td></td></tr>
+<tr><td colspan="2"></td><td>60. Guaiuba</td><td></td></tr>
+<tr><td colspan="2"></td><td>61. Guaraciaba do Norte</td><td></td></tr>
+<tr><td colspan="2"></td><td>62. Hidrolândia</td><td></td></tr>
+<tr><td colspan="2"></td><td>63. Ibaretama</td><td></td></tr>
+<tr><td colspan="2"></td><td>64. Ibiapina</td><td></td></tr>
+<tr><td colspan="2"></td><td>65. Ibicuitinga</td><td></td></tr>
+<tr><td colspan="2"></td><td>66. Icó</td><td></td></tr>
+<tr><td colspan="2"></td><td>67. Iguatu</td><td></td></tr>
+<tr><td colspan="2"></td><td>68. Independência</td><td></td></tr>
+<tr><td colspan="2"></td><td>69. Ipaporanga</td><td></td></tr>
+<tr><td colspan="2"></td><td>70. Ipaumirim</td><td></td></tr>
+<tr><td colspan="2"></td><td>71. Ipu</td><td></td></tr>
+<tr><td colspan="2"></td><td>72. Ipueiras</td><td></td></tr>
+<tr><td colspan="2"></td><td>73. Iracema</td><td></td></tr>
+<tr><td colspan="2"></td><td>74. Irauçuba</td><td></td></tr>
+<tr><td colspan="2"></td><td>75. Itaiçaba</td><td></td></tr>
+<tr><td colspan="2"></td><td>76. Itapajé</td><td></td></tr>
+<tr><td colspan="2"></td><td>77. Itapipoca</td><td></td></tr>
+<tr><td colspan="2"></td><td>78. Itapiúna</td><td></td></tr>
+<tr><td colspan="2"></td><td>79. Itarema</td><td></td></tr>
+<tr><td colspan="2"></td><td>80. Itatira</td><td></td></tr>
+<tr><td colspan="2"></td><td>81. Jaguaretama</td><td></td></tr>
+<tr><td colspan="2"></td><td>82. Jaguaribara</td><td></td></tr>
+<tr><td colspan="2"></td><td>83. Jaguaribe</td><td></td></tr>
+<tr><td colspan="2"></td><td>84. Jaguaruana</td><td></td></tr>
+<tr><td colspan="2"></td><td>85. Jardim</td><td></td></tr>
+<tr><td colspan="2"></td><td>86. Jati</td><td></td></tr>
+<tr><td colspan="2"></td><td>87. Jijoca de Jericoacoara</td><td></td></tr>
+<tr><td colspan="2"></td><td>88. Jucás</td><td></td></tr>
+<tr><td colspan="2"></td><td>89. Lavras da Mangabeira</td><td></td></tr>
+<tr><td colspan="2"></td><td>90. Limoeiro do Norte</td><td></td></tr>
+<tr><td colspan="2"></td><td>91. Madalena</td><td></td></tr>
+<tr><td colspan="2"></td><td>92. Maranguape</td><td></td></tr>
+<tr><td colspan="2"></td><td>93. Marco</td><td></td></tr>
+<tr><td colspan="2"></td><td>94. Martinópole</td><td></td></tr>
+<tr><td colspan="2"></td><td>95. Massapê</td><td></td></tr>
+<tr><td colspan="2"></td><td>96. Mauriti</td><td></td></tr>
+<tr><td colspan="2"></td><td>97. Meruoca</td><td></td></tr>
+<tr><td colspan="2"></td><td>98. Milagres</td><td></td></tr>
+<tr><td colspan="2"></td><td>99. Milhã</td><td></td></tr>
+<tr><td colspan="2"></td><td>100. Miraíma</td><td></td></tr>
+<tr><td colspan="2"></td><td>101. Missão velha</td><td></td></tr>
+<tr><td colspan="2"></td><td>102. Mombaça</td><td></td></tr>
+<tr><td colspan="2"></td><td>103. Monsenhor Tabosa</td><td></td></tr>
+<tr><td colspan="2"></td><td>104. Morada Nova</td><td></td></tr>
+<tr><td colspan="2"></td><td>105. Moraujo</td><td></td></tr>
+<tr><td colspan="2"></td><td>106. Morrinhos</td><td></td></tr>
+<tr><td colspan="2"></td><td>107. Mucambo</td><td></td></tr>
+<tr><td colspan="2"></td><td>108. Mulungu</td><td></td></tr>
+<tr><td colspan="2"></td><td>109. Nova Olinda</td><td></td></tr>
+<tr><td colspan="2"></td><td>110. Nova Russas</td><td></td></tr>
+<tr><td colspan="2"></td><td>111. Novo Oriente</td><td></td></tr>
+<tr><td colspan="2"></td><td>112. Ocara</td><td></td></tr>
+<tr><td colspan="2"></td><td>113. Orós</td><td></td></tr>
+<tr><td colspan="2"></td><td>114. Pacajus</td><td></td></tr>
+<tr><td colspan="2"></td><td>115. Pacujá</td><td></td></tr>
+<tr><td colspan="2"></td><td>116. Palhano</td><td></td></tr>
+<tr><td colspan="2"></td><td>117. Palmácia</td><td></td></tr>
+<tr><td colspan="2"></td><td>118. Paracuru</td><td></td></tr>
+<tr><td colspan="2"></td><td>119. Paraipaba</td><td></td></tr>
+<tr><td colspan="2"></td><td>120. Parambu</td><td></td></tr>
+<tr><td colspan="2"></td><td>121. Paramoti</td><td></td></tr>
+<tr><td colspan="2"></td><td>122. Pedra Branca</td><td></td></tr>
+<tr><td colspan="2"></td><td>123. Penaforte</td><td></td></tr>
+<tr><td colspan="2"></td><td>124. Pentecoste</td><td></td></tr>
+<tr><td colspan="2"></td><td>125. Pereiro</td><td></td></tr>
+<tr><td colspan="2"></td><td>126. Pindoretama</td><td></td></tr>
+<tr><td colspan="2"></td><td>127. Poranga</td><td></td></tr>
+<tr><td colspan="2"></td><td>128. Piquet Carneiro</td><td></td></tr>
+<tr><td colspan="2"></td><td>129. Pires Ferreira</td><td></td></tr>
+<tr><td colspan="2"></td><td>130. Porteiras</td><td></td></tr>
+<tr><td colspan="2"></td><td>131. Potengi</td><td></td></tr>
+<tr><td colspan="2"></td><td>132. Potiretama</td><td></td></tr>
+<tr><td colspan="2"></td><td>133. Quiterianópolis</td><td></td></tr>
+<tr><td colspan="2"></td><td>134. Quixadá</td><td></td></tr>
+<tr><td colspan="2"></td><td>135. Quixelô</td><td></td></tr>
+<tr><td colspan="2"></td><td>136. Quixeramobim</td><td></td></tr>
+<tr><td colspan="2"></td><td>137. Quixeré</td><td></td></tr>
+<tr><td colspan="2"></td><td>138. Redenção</td><td></td></tr>
+<tr><td colspan="2"></td><td>139. Reriutaba</td><td></td></tr>
+<tr><td colspan="2"></td><td>140. Russas</td><td></td></tr>
+<tr><td colspan="2"></td><td>141. Saboeiro</td><td></td></tr>
+<tr><td colspan="2"></td><td>142. Salitre</td><td></td></tr>
+<tr><td colspan="2"></td><td>143. Santa Quitéria</td><td></td></tr>
+<tr><td colspan="2"></td><td>144. Santana do Acaraú</td><td></td></tr>
+<tr><td colspan="2"></td><td>145. Santana do Cariri</td><td></td></tr>
+<tr><td colspan="2"></td><td>146. São Benedito</td><td></td></tr>
+<tr><td colspan="2"></td><td>147. São Gonçalo do Amarante</td><td></td></tr>
+<tr><td colspan="2"></td><td>148. São João do Jaguaribe</td><td></td></tr>
+<tr><td colspan="2"></td><td>149. São Luís do Curu</td><td></td></tr>
+<tr><td colspan="2"></td><td>150. Senador Pompeu</td><td></td></tr>
+<tr><td colspan="2"></td><td>151. Senador Sá</td><td></td></tr>
+<tr><td colspan="2"></td><td>152. Sobral</td><td></td></tr>
+<tr><td colspan="2"></td><td>153. Solonópole</td><td></td></tr>
+<tr><td colspan="2"></td><td>154. Tabuleiro do Norte</td><td></td></tr>
+<tr><td colspan="2"></td><td>155. Tamboril</td><td></td></tr>
+<tr><td colspan="2"></td><td>156. Tarrafas</td><td></td></tr>
+<tr><td colspan="2"></td><td>157. Tauá</td><td></td></tr>
+<tr><td colspan="2"></td><td>158. Tejuçuoca</td><td></td></tr>
+<tr><td colspan="2"></td><td>159. Tianguá</td><td></td></tr>
+<tr><td colspan="2"></td><td>160. Trairi</td><td></td></tr>
+<tr><td colspan="2"></td><td>161. Tururu</td><td></td></tr>
+<tr><td colspan="2"></td><td>162. Ubajara</td><td></td></tr>
+<tr><td colspan="2"></td><td>163. Umari</td><td></td></tr>
+<tr><td colspan="2"></td><td>164. Umirim</td><td></td></tr>
+<tr><td colspan="2"></td><td>165. Uruoca</td><td></td></tr>
+<tr><td colspan="2"></td><td>166. Varjota</td><td></td></tr>
+<tr><td colspan="2"></td><td>167. Várzea Alegre</td><td></td></tr>
+<tr><td colspan="2"></td><td>168. Viçosa do Ceará</td><td></td></tr>
+<tr><td colspan="3">Acrescidos municípios pelo Conv. ICMS 124/12, efeitos a partir de 21.12.12.</td><td></td></tr>
+<tr><td colspan="2"></td><td>Cascavel;</td><td></td></tr>
+<tr><td colspan="2"></td><td>Caucaia;</td><td></td></tr>
+<tr><td colspan="2"></td><td>Chorozinho;</td><td></td></tr>
+<tr><td colspan="2"></td><td>Icapuí;</td><td></td></tr>
+<tr><td colspan="2"></td><td>Maracanaú;</td><td></td></tr>
+<tr><td colspan="2"></td><td>Pacoti.</td><td></td></tr>
+<tr><td colspan="3">Acrescidos o ato legal e os municípios pelo Conv. ICMS 34/13, efeitos a partir de 09.05.13.</td><td></td></tr>
+<tr><td colspan="2" rowspan="7">MARANHÃO<br>Decreto Estadual nº 28.931, de 20 de março de 2013</td><td>MUNICÍPIO</td><td></td></tr>
+<tr><td>1. AFONSO CUNHA</td><td></td></tr>
+<tr><td>2. ÁGUA DOCE DO MARANHÃO</td><td></td></tr>
+<tr><td>3. ALDEIAS ALTAS</td><td></td></tr>
+<tr><td>4. AMARANTE DO MARANHÃO</td><td></td></tr>
+<tr><td>5. ANAPURUS</td><td></td></tr>
+<tr><td>6. ARARI</td><td></td></tr>
+<tr><td colspan="2"></td><td>7. BARÃO DE GRAJAÚ</td><td></td></tr>
+<tr><td colspan="2"></td><td>8. BARRA DO CORDA</td><td></td></tr>
+<tr><td colspan="2"></td><td>9. BELÁGUA</td><td></td></tr>
+<tr><td colspan="2"></td><td>10. BELA VISTA DO MARANHÃO</td><td></td></tr>
+<tr><td colspan="2"></td><td>11. BREJO</td><td></td></tr>
+<tr><td colspan="2"></td><td>12. BURITI</td><td></td></tr>
+<tr><td colspan="2"></td><td>13. BURITI BRAVO</td><td></td></tr>
+<tr><td colspan="2"></td><td>14. CANTANHEDE</td><td></td></tr>
+<tr><td colspan="2"></td><td>15. CAXIAS</td><td></td></tr>
+<tr><td colspan="2"></td><td>16. CHAPADINHA</td><td></td></tr>
+<tr><td colspan="2"></td><td>17. CODÓ</td><td></td></tr>
+<tr><td colspan="2"></td><td>18. COELHO NETO</td><td></td></tr>
+<tr><td colspan="2"></td><td>19. COLINAS</td><td></td></tr>
+<tr><td colspan="2"></td><td>20. DUQUE BACELAR</td><td></td></tr>
+<tr><td colspan="2"></td><td>21. FORTUNA</td><td></td></tr>
+<tr><td colspan="2"></td><td>22. GONÇALVES DIAS</td><td></td></tr>
+<tr><td colspan="2"></td><td>23. GOVERNADOR ARCHER</td><td></td></tr>
+<tr><td colspan="2"></td><td>24. GUIMARÃES</td><td></td></tr>
+<tr><td colspan="2"></td><td>25. JATOBÁ</td><td></td></tr>
+<tr><td colspan="2"></td><td>26. JENIPAPO DOS VIEIRAS</td><td></td></tr>
+<tr><td colspan="2"></td><td>27. LAGO DA PEDRA</td><td></td></tr>
+<tr><td colspan="2"></td><td>28. LAGO DOS RODRIGUES</td><td></td></tr>
+<tr><td colspan="2"></td><td>29. LAGOA DO MATO</td><td></td></tr>
+<tr><td colspan="2"></td><td>30. LAGOA GRANDE DO MARANHÃO</td><td></td></tr>
+<tr><td colspan="2"></td><td>31. MAGALHÃES DE ALMEIDA</td><td></td></tr>
+<tr><td colspan="2"></td><td>32. MARAJÁ DO SENA</td><td></td></tr>
+<tr><td colspan="2"></td><td>33. MATA ROMA</td><td></td></tr>
+<tr><td colspan="2"></td><td>34. MATÕES</td><td></td></tr>
+<tr><td colspan="2"></td><td>35. MATÕES DO NORTE</td><td></td></tr>
+<tr><td colspan="2"></td><td>36. MILAGRES DO MARANHÃO</td><td></td></tr>
+<tr><td colspan="2"></td><td>37. MIRADOR</td><td></td></tr>
+<tr><td colspan="2"></td><td>38. NINA RODRIGUES</td><td></td></tr>
+<tr><td colspan="2"></td><td>39. NOVA IORQUE</td><td></td></tr>
+<tr><td colspan="2"></td><td>40. OLINDA NOVA DO MARANHÃO</td><td></td></tr>
+<tr><td colspan="2"></td><td>41. PALMEIRÂNDIA</td><td></td></tr>
+<tr><td colspan="2"></td><td>42. PARAIBANO</td><td></td></tr>
+<tr><td colspan="2"></td><td>43. PARNARAMA</td><td></td></tr>
+<tr><td colspan="2"></td><td>44. PASSAGEM FRANCA</td><td></td></tr>
+<tr><td colspan="2"></td><td>45. PASTOS BONS</td><td></td></tr>
+<tr><td colspan="2"></td><td>46. PAULINO NEVES</td><td></td></tr>
+<tr><td colspan="2"></td><td>47. PAULO RAMOS</td><td></td></tr>
+<tr><td colspan="2"></td><td>48. PEDRO DO ROSÁRIO</td><td></td></tr>
+<tr><td colspan="2"></td><td>49. PINHEIRO</td><td></td></tr>
+<tr><td colspan="2"></td><td>50. PRESIDENTE DUTRA</td><td></td></tr>
+<tr><td colspan="2"></td><td>51. SANTA FILOMENA DO MARANHÃO</td><td></td></tr>
+<tr><td colspan="2"></td><td>52. SANTA HELENA</td><td></td></tr>
+<tr><td colspan="2"></td><td>53. SANTA QUITÉRIA DO MARANHÃO</td><td></td></tr>
+<tr><td colspan="2"></td><td>54. SANTA RITA</td><td></td></tr>
+<tr><td colspan="2"></td><td>55. SÃO BENEDITO DO RIO PRETO</td><td></td></tr>
+<tr><td colspan="2"></td><td>56. SÃO BERNARDO</td><td></td></tr>
+<tr><td colspan="2"></td><td>65. SUCUPIRA DO NORTE</td><td></td></tr>
+<tr><td colspan="2"></td><td>66. SUCUPIRA DO RIACHÃO</td><td></td></tr>
+<tr><td colspan="2"></td><td>67. TUNTUM</td><td></td></tr>
+<tr><td colspan="2"></td><td>68. VARGEM GRANDE</td><td></td></tr>
+<tr><td colspan="2"></td><td>69. VIANA</td><td></td></tr>
+<tr><td colspan="2">MINAS GERAIS</td><td>MUNICÍPIOS:</td><td></td></tr>
+<tr><td>Decreto nº</td><td>Vigente até.</td><td></td><td></td></tr>
+<tr><td>225 - 10/04/12</td><td>12/jun/12</td><td>1. Berilo</td><td></td></tr>
+<tr><td>214 - 02/04/12</td><td>13/jun/12</td><td>2. Berizal</td><td></td></tr>
+<tr><td>337 - 29/05/12</td><td>10/jul/12</td><td>3. Brasília de Minas</td><td></td></tr>
+<tr><td>293 - 08/05/12</td><td>05/jun/12</td><td>4. Campo Azul</td><td></td></tr>
+<tr><td>255 - 20/04/12</td><td>14/jun/12</td><td>5. Carbonita</td><td></td></tr>
+<tr><td>196 - 29/03/12</td><td>05/jun/12</td><td>6. Chapada do Norte</td><td></td></tr>
+<tr><td>195 - 29/03/12</td><td>12/jun/12</td><td>7. Chapada Gaúcha</td><td></td></tr>
+<tr><td>329 - 29/05/12</td><td>03/ago/12</td><td>8. Comercinho</td><td></td></tr>
+<tr><td>256 - 20/04/12</td><td>19/jun/12</td><td>9. Cônego Marinho</td><td></td></tr>
+<tr><td>272 - 25/04/12</td><td>06/jun/12</td><td>10. Coronel Murta</td><td></td></tr>
+<tr><td>228 - 10/04/12</td><td>06/jun/12</td><td>11. Engenheiro Navarro</td><td></td></tr>
+<tr><td>294 - 08/05/12</td><td>19/jun/12</td><td>12. Francisco Badaró</td><td></td></tr>
+<tr><td>335 - 29/05/12</td><td>04/ago/12</td><td>13. Fruta de Leite</td><td></td></tr>
+<tr><td>198 - 29/03/12</td><td>06/jun/12</td><td>14. Grão Mogol</td><td></td></tr>
+<tr><td>258 - 20/04/12</td><td>15/jun/12</td><td>15. Guaraciama</td><td></td></tr>
+<tr><td>229 - 10/04/12</td><td>16/jun/12</td><td>16. Ibiaí</td><td></td></tr>
+<tr><td>230 - 10/04/12</td><td>05/jun/12</td><td>17. Ibiracatu</td><td></td></tr>
+<tr><td>215 - 02/04/12</td><td>05/jun/12</td><td>18. Itacarambi</td><td></td></tr>
+<tr><td>200 - 29/03/12</td><td>06/jun/12</td><td>19. Itamarandiba</td><td></td></tr>
+<tr><td>232 - 10/04/12</td><td>26/jun/12</td><td>20. Jaíba</td><td></td></tr>
+<tr><td>334 - 29/05/12</td><td>02/ago/12</td><td>21. Janaúba</td><td></td></tr>
+<tr><td>216 - 02/04/12</td><td>09/jun/12</td><td>22. Jenipapo de Minas</td><td></td></tr>
+<tr><td>233 - 10/04/12</td><td>09/jun/12</td><td>23. Lontra</td><td></td></tr>
+<tr><td>280 - 02/05/12</td><td>08/jul/12</td><td>24. Luislândia</td><td></td></tr>
+<tr><td>183 - 23/03/12</td><td>09/jun/12</td><td>25. Manga</td><td></td></tr>
+<tr><td>295 - 08/05/12</td><td>15/jun/12</td><td>26. Matias Cardoso</td><td></td></tr>
+<tr><td>234 - 10/04/12</td><td>06/jun/12</td><td>27. Mirabela</td><td></td></tr>
+<tr><td>259 - 20/04/12</td><td>12/jun/12</td><td>28. Montezuma</td><td></td></tr>
+<tr><td>260 - 20/04/12</td><td>04/jul/12</td><td>29. Ninheira</td><td></td></tr>
+<tr><td>331 - 29/05/12</td><td>22/jun/12</td><td>30. Padre Carvalho</td><td></td></tr>
+<tr><td>236 - 10/04/12</td><td>19/jun/12</td><td>31. Pai Pedro</td><td></td></tr>
+<tr><td>262 - 20/04/12</td><td>05/jun/12</td><td>32. Ponto dos Volantes</td><td></td></tr>
+<tr><td>296 - 08/05/12</td><td>16/jun/12</td><td>33. Riacho dos Machados</td><td></td></tr>
+<tr><td>274 - 25/04/12</td><td>22/jun/12</td><td>34. Santa Fé de Minas</td><td></td></tr>
+<tr><td>285 - 02/05/12</td><td>16/jun/12</td><td>35. São Francisco</td><td></td></tr>
+<tr><td>336 - 29/05/12</td><td>12/jul/12</td><td>36. São João da Ponte</td><td></td></tr>
+<tr><td>219 - 02/04/12</td><td>09/jun/12</td><td>37. Taiobeiras</td><td></td></tr>
+<tr><td>328 - 29/05/12</td><td>05/jul/12</td><td>38. Turmalina</td><td></td></tr>
+<tr><td>239 - 10/04/12</td><td>22/jun/12</td><td>39. Ubaí</td><td></td></tr>
+<tr><td>205 - 29/03/12</td><td>19/jun/12</td><td>40. Vargem Grande do Rio Pardo</td><td></td></tr>
+<tr><td>330 - 29/05/12</td><td>16/jun/12</td><td>41. Varzelândia</td><td></td></tr>
+<tr><td colspan="2">PARAÍBA<br>- Decreto nº 32.935, de 07 de maio de 2012.</td><td rowspan="2">MUNICÍPIOS:</td><td></td></tr>
+<tr><td colspan="2">- Vigente até 31.12.2012.</td><td></td></tr>
+<tr><td colspan="2"></td><td>1. Água Branca</td><td></td></tr>
+<tr><td colspan="2"></td><td>2. Aguiar</td><td></td></tr>
+<tr><td colspan="2"></td><td>3. Alcantil</td><td></td></tr>
+<tr><td colspan="2"></td><td>4. Algodão de Jandaíra</td><td></td></tr>
+<tr><td colspan="2"></td><td>5. Amparo</td><td></td></tr>
+<tr><td colspan="2"></td><td>6. Aparecida</td><td></td></tr>
+<tr><td colspan="2"></td><td>7. Arara</td><td></td></tr>
+<tr><td colspan="2" rowspan="163"></td><td>8. Araruna</td><td></td></tr>
+<tr><td>9. Areia de Baraúnas</td><td></td></tr>
+<tr><td>10. Areial</td><td></td></tr>
+<tr><td>11. Aroeiras</td><td></td></tr>
+<tr><td>12. Assunção</td><td></td></tr>
+<tr><td>13. Bananeiras</td><td></td></tr>
+<tr><td>14. Baraúna</td><td></td></tr>
+<tr><td>15. Barra de Santa Rosa</td><td></td></tr>
+<tr><td>16. Barra de Santana</td><td></td></tr>
+<tr><td>17. Barra de São Miguel</td><td></td></tr>
+<tr><td>18. Belém do Brejo do Cruz</td><td></td></tr>
+<tr><td>19. Bernardino Batista</td><td></td></tr>
+<tr><td>20. Boa Ventura</td><td></td></tr>
+<tr><td>21. Boa Vista</td><td></td></tr>
+<tr><td>22. Bom Jesus</td><td></td></tr>
+<tr><td>23. Bom Sucesso</td><td></td></tr>
+<tr><td>24. Bonito de Santa Fé</td><td></td></tr>
+<tr><td>25. Boqueirão</td><td></td></tr>
+<tr><td>26. Brejo do Cruz</td><td></td></tr>
+<tr><td>27. Brejo dos Santos</td><td></td></tr>
+<tr><td>28. Cabaceiras</td><td></td></tr>
+<tr><td>29. Cachoeira dos Indios</td><td></td></tr>
+<tr><td>30. Cacimba de Areia</td><td></td></tr>
+<tr><td>31. Cacimba de Dentro</td><td></td></tr>
+<tr><td>32. Cacimbas</td><td></td></tr>
+<tr><td>33. Caiçara</td><td></td></tr>
+<tr><td>34. Cajazeiras</td><td></td></tr>
+<tr><td>35. Cajazeirinhas</td><td></td></tr>
+<tr><td>36. Camalaú</td><td></td></tr>
+<tr><td>37. Campina Grande</td><td></td></tr>
+<tr><td>38. Caraúbas</td><td></td></tr>
+<tr><td>39. Carrapateira</td><td></td></tr>
+<tr><td>40. Casserengue</td><td></td></tr>
+<tr><td>41. Catingueira</td><td></td></tr>
+<tr><td>42. Catolé do Rocha</td><td></td></tr>
+<tr><td>43. Caturité</td><td></td></tr>
+<tr><td>44. Conceição</td><td></td></tr>
+<tr><td>45. Condado</td><td></td></tr>
+<tr><td>46. Congo</td><td></td></tr>
+<tr><td>47. Coremas</td><td></td></tr>
+<tr><td>48. Coxixola</td><td></td></tr>
+<tr><td>49. Cubati</td><td></td></tr>
+<tr><td>50. Cuité</td><td></td></tr>
+<tr><td>51. Curral Velho</td><td></td></tr>
+<tr><td>52. Damião</td><td></td></tr>
+<tr><td>53. Desterro</td><td></td></tr>
+<tr><td>54. Diamante</td><td></td></tr>
+<tr><td>55. Dona Inês</td><td></td></tr>
+<tr><td>56. Emas</td><td></td></tr>
+<tr><td>57. Esperança</td><td></td></tr>
+<tr><td>58. Fagundes</td><td></td></tr>
+<tr><td>59. Frei Martinho</td><td></td></tr>
+<tr><td>60. Gado Bravo</td><td></td></tr>
+<tr><td>61. Gurjão</td><td></td></tr>
+<tr><td>62. Ibiara</td><td></td></tr>
+<tr><td>63. Igaracy</td><td></td></tr>
+<tr><td>64. Imaculada</td><td></td></tr>
+<tr><td>65. Ingá</td><td></td></tr>
+<tr><td>66. Itabaiana</td><td></td></tr>
+<tr><td>67. Itaporanga</td><td></td></tr>
+<tr><td>68. Itatuba</td><td></td></tr>
+<tr><td>69. Jericó</td><td></td></tr>
+<tr><td>70. Juazeirinho</td><td></td></tr>
+<tr><td>71. Junco do Seridó</td><td></td></tr>
+<tr><td>72. Juru</td><td></td></tr>
+<tr><td>73. Lagoa</td><td></td></tr>
+<tr><td>74. Lagoa Seca</td><td></td></tr>
+<tr><td>75. Lastro</td><td></td></tr>
+<tr><td>76. Livramento</td><td></td></tr>
+<tr><td>77. Logradouro</td><td></td></tr>
+<tr><td>78. Mãe D’Água</td><td></td></tr>
+<tr><td>79. Malta</td><td></td></tr>
+<tr><td>80. Manaíra</td><td></td></tr>
+<tr><td>81. Marizópolis</td><td></td></tr>
+<tr><td>82. Massaranduba</td><td></td></tr>
+<tr><td>83. Mato Grosso</td><td></td></tr>
+<tr><td>84. Maturéia</td><td></td></tr>
+<tr><td>85. Mogeiro</td><td></td></tr>
+<tr><td>86. Montadas</td><td></td></tr>
+<tr><td>87. Monte Horebe</td><td></td></tr>
+<tr><td>88. Monteiro</td><td></td></tr>
+<tr><td>89. Natuba</td><td></td></tr>
+<tr><td>90. Nazarezinho</td><td></td></tr>
+<tr><td>91. Nova Floresta</td><td></td></tr>
+<tr><td>92. Nova Olinda</td><td></td></tr>
+<tr><td>93. Nova Palmeira</td><td></td></tr>
+<tr><td>94. Olha D’Água</td><td></td></tr>
+<tr><td>95. Olivedos</td><td></td></tr>
+<tr><td>96. Ouro Velho</td><td></td></tr>
+<tr><td>97. Parari</td><td></td></tr>
+<tr><td>98. Passagem</td><td></td></tr>
+<tr><td>99. Patos</td><td></td></tr>
+<tr><td>100. Paulista</td><td></td></tr>
+<tr><td>101. Pedra Branca</td><td></td></tr>
+<tr><td>102. Pedra Lavrada</td><td></td></tr>
+<tr><td>103. Piancó</td><td></td></tr>
+<tr><td>104. Picuí</td><td></td></tr>
+<tr><td>105. Pocinhos</td><td></td></tr>
+<tr><td>106. Poço Dantas</td><td></td></tr>
+<tr><td>107. Poço de José de Moura</td><td></td></tr>
+<tr><td>108. Pombal</td><td></td></tr>
+<tr><td>109. Prata</td><td></td></tr>
+<tr><td>110. Princesa Isabel</td><td></td></tr>
+<tr><td>111. Puxinanã</td><td></td></tr>
+<tr><td>112. Queimadas</td><td></td></tr>
+<tr><td>113. Quixaba</td><td></td></tr>
+<tr><td>114. Remígio</td><td></td></tr>
+<tr><td>115. Riachão</td><td></td></tr>
+<tr><td>116. Riachão do Bacamarte</td><td></td></tr>
+<tr><td>117. Riacho de Santo Antônio</td><td></td></tr>
+<tr><td>118. Riacho dos Cavalos</td><td></td></tr>
+<tr><td>119. Salgadinho</td><td></td></tr>
+<tr><td>120. Salgado de São Félix</td><td></td></tr>
+<tr><td>121. Santa Cecília</td><td></td></tr>
+<tr><td>122. Santa Cruz</td><td></td></tr>
+<tr><td>123. Santa Helena</td><td></td></tr>
+<tr><td>124. Santa Inês</td><td></td></tr>
+<tr><td>125. Santa Luzia</td><td></td></tr>
+<tr><td>126. Santa Terezinha</td><td></td></tr>
+<tr><td>127. Santana de Mangueira</td><td></td></tr>
+<tr><td>128. Santana dos Garrotes</td><td></td></tr>
+<tr><td>129. Joca Claudino</td><td></td></tr>
+<tr><td>130. Santo André</td><td></td></tr>
+<tr><td>131. São Bentinho</td><td></td></tr>
+<tr><td>132. São Bento</td><td></td></tr>
+<tr><td>133. São Domingos de Pombal</td><td></td></tr>
+<tr><td>134. São Domingos do Cariri</td><td></td></tr>
+<tr><td>135. São Francisco</td><td></td></tr>
+<tr><td>136. São João do Carirí</td><td></td></tr>
+<tr><td>137. São João do Rio do Peixe</td><td></td></tr>
+<tr><td>138. São João do Tigre</td><td></td></tr>
+<tr><td>139. São José da Lagoa Tapada</td><td></td></tr>
+<tr><td>140. São José de Caiana</td><td></td></tr>
+<tr><td>141. São José de Espinharas</td><td></td></tr>
+<tr><td>142. São José de Piranhas</td><td></td></tr>
+<tr><td>143. São José de Princesa</td><td></td></tr>
+<tr><td>144. São José do Bonfim</td><td></td></tr>
+<tr><td>145. São José do Brejo do Cruz</td><td></td></tr>
+<tr><td>146. São José do Sabugi</td><td></td></tr>
+<tr><td>147. São José dos Cordeiros</td><td></td></tr>
+<tr><td>148. São Mamede</td><td></td></tr>
+<tr><td>149. São Sebastião de Lagoa de Roça</td><td></td></tr>
+<tr><td>150. São Sebastião do Umbuzeiro</td><td></td></tr>
+<tr><td>151. São Vicente do Seridó</td><td></td></tr>
+<tr><td>152. Serra Branca</td><td></td></tr>
+<tr><td>153. Serra Grande</td><td></td></tr>
+<tr><td>154. Solânea</td><td></td></tr>
+<tr><td>155. Soledade</td><td></td></tr>
+<tr><td>156. Sossego</td><td></td></tr>
+<tr><td>157. Sousa</td><td></td></tr>
+<tr><td>158. Sumé</td><td></td></tr>
+<tr><td>159. Tacima</td><td></td></tr>
+<tr><td>160. Taperoá</td><td></td></tr>
+<tr><td>161. Tavares</td><td></td></tr>
+<tr><td>162. Teixeira</td><td></td></tr>
+<tr><td>163. Tenório</td><td></td></tr>
+<tr><td>164. Triunfo</td><td></td></tr>
+<tr><td>165. Uiraúna</td><td></td></tr>
+<tr><td>166. Umbuzeiro</td><td></td></tr>
+<tr><td>167. Várzea</td><td></td></tr>
+<tr><td>168. Vieirópolis</td><td></td></tr>
+<tr><td>169. Vista Serrana</td><td></td></tr>
+<tr><td>170. Zabelê</td><td></td></tr>
+<tr><td colspan="2">PARAÍBA</td><td>MUNICÍPIOS</td><td></td></tr>
+<tr><td colspan="2" rowspan="2">Nova redação dada aos diplomas legais pelo Conv. ICMS 53/13, efeitos a partir de 01.08.13.</td><td>1. Alagoa Grande</td><td></td></tr>
+<tr><td>2. Araçagi</td><td></td></tr>
+<tr><td colspan="2">- Decreto nº 32.935, de 7 de maio de 2012;</td><td>3. Areia</td><td></td></tr>
+<tr><td colspan="2">- Decreto nº 32.984, de 28 de maio de 2012;</td><td>4. Belém</td><td></td></tr>
+<tr><td colspan="2">- Decreto nº 33.436, de 1 de novembro de 2012;</td><td>5. Caldas Brandão</td><td></td></tr>
+<tr><td colspan="2">- Decreto nº 33.496, de 21 de novembro de 2012;</td><td>6. Capim</td><td></td></tr>
+<tr><td colspan="2">- Decreto nº 33.882, de 3 de maio de 2013;</td><td>7. Cuité de Mamanguape</td><td></td></tr>
+<tr><td colspan="2">- Decreto nº 33.984, de 23 de maio de 2013;</td><td>8. Duas Estradas</td><td></td></tr>
+<tr><td colspan="2" rowspan="3">Redação anterior dada aos diplomas legais pelo Conv. ICMS 124/12, efeitos de 21.12.12 a 31.07.13.</td><td>9. Garabira</td><td></td></tr>
+<tr><td>10. Gurinhem</td><td></td></tr>
+<tr><td>11. Mamanguape</td><td></td></tr>
+<tr><td colspan="2">- Decreto nº 32.935, de 7 de maio de 2012.</td><td>12. Matinhas</td><td></td></tr>
+<tr><td colspan="2">- Decreto nº 33.436, de 1 de novembro de 2012.</td><td>13. Mulungu</td><td></td></tr>
+<tr><td colspan="2">- Decreto nº 32.984, de 28 de maio de 2012.</td><td>14. Pilar</td><td></td></tr>
+<tr><td colspan="2">- Decreto nº 33.496, de 21 de novembro de 2012.</td><td>15. Pilões</td><td></td></tr>
+<tr><td colspan="2"></td><td>16. Pirpirituba</td><td></td></tr>
+<tr><td colspan="2">- Decreto nº 32.984, de 28 de maio de 2012.<br>- Vigente até 31.12. 2012.</td><td>17. Retiro - Pedro Régis</td><td></td></tr>
+<tr><td colspan="2"></td><td>18. Rio Tinto</td><td></td></tr>
+<tr><td colspan="2"></td><td>19. São José dos Ramos</td><td></td></tr>
+<tr><td colspan="2"></td><td>20. São Miguel de Itaipu</td><td></td></tr>
+<tr><td colspan="2"></td><td>21. Serra da Raiz</td><td></td></tr>
+<tr><td colspan="2"></td><td>22. Serra Redonda</td><td></td></tr>
+<tr><td colspan="2"></td><td>23. Sertãozinho</td><td></td></tr>
+<tr><td colspan="2"></td><td>24. Sobrado</td><td></td></tr>
+<tr><td colspan="2"></td><td>25. Lagoa de Dentro</td><td></td></tr>
+<tr><td colspan="2" rowspan="54">PIAUÍ<br>- Decreto nº 14.776, de 21 de março de 2012<br>Vigente até 18 de junho de 2012; e prorrogável até 16 de setembro 2012.<br>Prorrogado pelo Conv. ICMS 120/12, efeitos a partir de 05.10.12.<br>Prorrogado pelo Decreto nº 14.950, de 25 de setembro de 2012, para 14 de dezembro de 2012 (por mais 90 dias)</td><td>MUNICÍPIOS</td><td></td></tr>
+<tr><td>1. Alegrete do Piauí</td><td></td></tr>
+<tr><td>2. Bela Vista do Piauí</td><td></td></tr>
+<tr><td>3. Bonfim do Piauí</td><td></td></tr>
+<tr><td>4. Campinas do Piauí</td><td></td></tr>
+<tr><td>5. Capitão Gervásio Oliveira</td><td></td></tr>
+<tr><td>6. Caracol</td><td></td></tr>
+<tr><td>7. Curral Novo do Piauí</td><td></td></tr>
+<tr><td>8. Colônia do Piauí</td><td></td></tr>
+<tr><td>9. Conceição do Canindé</td><td></td></tr>
+<tr><td>10. Dom Expedito Lopes</td><td></td></tr>
+<tr><td>11. Dom Inocêncio</td><td></td></tr>
+<tr><td>12. Francisco Santos</td><td></td></tr>
+<tr><td>13. Flores do Piauí</td><td></td></tr>
+<tr><td>14. Fronteiras</td><td></td></tr>
+<tr><td>15. Floresta do Piauí</td><td></td></tr>
+<tr><td>16. Isaías Coelho</td><td></td></tr>
+<tr><td>17. Inhuma</td><td></td></tr>
+<tr><td>18. Ipiranga do Piauí</td><td></td></tr>
+<tr><td>19. Jurema</td><td></td></tr>
+<tr><td>20. Lagoa do Barro do Piauí</td><td></td></tr>
+<tr><td>21. Morro Cabeça no Tempo</td><td></td></tr>
+<tr><td>22. Lagoa do Sítio</td><td></td></tr>
+<tr><td>23. Novo Oriente do Piauí</td><td></td></tr>
+<tr><td>24. Oeiras</td><td></td></tr>
+<tr><td>25. Padre Marcos</td><td></td></tr>
+<tr><td>26. Paes Landim</td><td></td></tr>
+<tr><td>27. Paquetá</td><td></td></tr>
+<tr><td>28. Picos</td><td></td></tr>
+<tr><td>29. Pimenteiras</td><td></td></tr>
+<tr><td>30. Queimada Nova</td><td></td></tr>
+<tr><td>31. Santa Cruz do Piauí</td><td></td></tr>
+<tr><td>32. Santa Cruz dos Milagres</td><td></td></tr>
+<tr><td>33. Santa Rosa do Piauí</td><td></td></tr>
+<tr><td>34. Santana do Piauí</td><td></td></tr>
+<tr><td>35. Santo Inácio do Piauí</td><td></td></tr>
+<tr><td>36. São Braz do Piauí</td><td></td></tr>
+<tr><td>37. São Francisco de Assis do Piauí</td><td></td></tr>
+<tr><td>38. São Francisco do Piauí</td><td></td></tr>
+<tr><td>39. São João da Varjota</td><td></td></tr>
+<tr><td>40. São João do Piauí</td><td></td></tr>
+<tr><td>41. São João da Serra</td><td></td></tr>
+<tr><td>42. São José do Piauí</td><td></td></tr>
+<tr><td>43. São Julião</td><td></td></tr>
+<tr><td>44. São Lourenço do Piauí</td><td></td></tr>
+<tr><td>45. São Luis do Piauí</td><td></td></tr>
+<tr><td>46. São Miguel do Fidalgo</td><td></td></tr>
+<tr><td>47. São Raimundo Nonato</td><td></td></tr>
+<tr><td>48. Simplício Mendes</td><td></td></tr>
+<tr><td>49. Simões</td><td></td></tr>
+<tr><td>50. Valença do Piauí</td><td></td></tr>
+<tr><td>51. Vila Nova do Piauí</td><td></td></tr>
+<tr><td>52. Várzea Branca</td><td></td></tr>
+<tr><td>53. Wall Ferraz</td><td></td></tr>
+<tr><td colspan="2">PIAUÍ<br>- Decreto nº 14.804, de 20 de abril de 2012<br>Vigente até 18 de julho; e prorrogável até 16 de outubro 2012</td><td>MUNICÍPIOS</td><td></td></tr>
+<tr><td colspan="2" rowspan="32"></td><td>1. Alagoinha do Piauí</td><td></td></tr>
+<tr><td>2. Arraial do Piauí</td><td></td></tr>
+<tr><td>3. Belém do Piauí</td><td></td></tr>
+<tr><td>4. Beneditinos</td><td></td></tr>
+<tr><td>5. Betânia do Piauí</td><td></td></tr>
+<tr><td>6. Buriti dos Montes</td><td></td></tr>
+<tr><td>7. Cajazeiras</td><td></td></tr>
+<tr><td>8. Caldeirão Grande do Piauí</td><td></td></tr>
+<tr><td>9. Campo Alegre do Fidalgo</td><td></td></tr>
+<tr><td>10. Coronel José Dias</td><td></td></tr>
+<tr><td>11. Curimatá</td><td></td></tr>
+<tr><td>12. Currais</td><td></td></tr>
+<tr><td>13. Dirceu Arcoverde</td><td></td></tr>
+<tr><td>14. Geminiano</td><td></td></tr>
+<tr><td>15. Itaueira</td><td></td></tr>
+<tr><td>16. Jaícos</td><td></td></tr>
+<tr><td>17. Júlio Borges</td><td></td></tr>
+<tr><td>18. Manoel Emídio</td><td></td></tr>
+<tr><td>19. Milton Brandão</td><td></td></tr>
+<tr><td>20. Nova Santa Rita</td><td></td></tr>
+<tr><td>21. Novo Santo Antônio</td><td></td></tr>
+<tr><td>22. Pajeú do Piauí</td><td></td></tr>
+<tr><td>23. Palmeirais</td><td></td></tr>
+<tr><td>24. Patos do Piauí</td><td></td></tr>
+<tr><td>25. Pavussu</td><td></td></tr>
+<tr><td>26. Pio IX</td><td></td></tr>
+<tr><td>27. Regeneração</td><td></td></tr>
+<tr><td>28. Santo Antônio de Lisboa</td><td></td></tr>
+<tr><td>29. São José do Peixe</td><td></td></tr>
+<tr><td>30. Sigefredo Pacheco</td><td></td></tr>
+<tr><td>31. Socorro do Piauí</td><td></td></tr>
+<tr><td>32. Tamboril do Piauí</td><td></td></tr>
+<tr><td colspan="3">Acrescidos municípi os pelo Conv. ICMS 79/12, efeitos a partir de 19.07.12.</td><td></td></tr>
+<tr><td colspan="2">PIAUÍ<br>- Decreto nº 14.841, de 04 de junho de 2012.<br>Vigente até 01 de setembro de 2012; e prorrogável até 30 de novembro 2012.</td><td>MUNICÍPIOS</td><td></td></tr>
+<tr><td colspan="2"></td><td>1. Acauã</td><td></td></tr>
+<tr><td colspan="2"></td><td>2. Alto Longá</td><td></td></tr>
+<tr><td colspan="2"></td><td>3. Anísio de Abreu</td><td></td></tr>
+<tr><td colspan="2"></td><td>4. Aroazes</td><td></td></tr>
+<tr><td colspan="2"></td><td>5. Aroeira do Itaim</td><td></td></tr>
+<tr><td colspan="2"></td><td>6. Assunção do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>7. Avelino Lopes</td><td></td></tr>
+<tr><td colspan="2"></td><td>8. Buriti dos Lopes</td><td></td></tr>
+<tr><td colspan="2"></td><td>9. Cabeceiras do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>10. Cajueiro da Praia</td><td></td></tr>
+<tr><td colspan="2"></td><td>11. Campo Grande do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>12. Canavieira</td><td></td></tr>
+<tr><td colspan="2"></td><td>13. Canto do Buriti</td><td></td></tr>
+<tr><td colspan="2"></td><td>14. Castelo do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>15. Cocal</td><td></td></tr>
+<tr><td colspan="2"></td><td>16. Cocal dos Alves</td><td></td></tr>
+<tr><td colspan="2"></td><td>17. Demerval Lobão</td><td></td></tr>
+<tr><td colspan="2"></td><td>18. Elesbão Veloso</td><td></td></tr>
+<tr><td colspan="2"></td><td>19. Elizeu Martins</td><td></td></tr>
+<tr><td colspan="2"></td><td>20. Fartura do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>21. Francisco Ayres</td><td></td></tr>
+<tr><td colspan="2"></td><td>22. Guaribas</td><td></td></tr>
+<tr><td colspan="2"></td><td>23. Itainópolis</td><td></td></tr>
+<tr><td colspan="2"></td><td>24. Jacobina do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>25. João Costa</td><td></td></tr>
+<tr><td colspan="2"></td><td>26. Marcolândia</td><td></td></tr>
+<tr><td colspan="2"></td><td>27. Massapê do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>28. Monsenhor Hipólito</td><td></td></tr>
+<tr><td colspan="2"></td><td>29. Nazaré do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>30. Pedro II</td><td></td></tr>
+<tr><td colspan="2"></td><td>31. Pedro Laurentino</td><td></td></tr>
+<tr><td colspan="2"></td><td>32. Riacho Frio</td><td></td></tr>
+<tr><td colspan="2"></td><td>33. Santa Luz</td><td></td></tr>
+<tr><td colspan="2"></td><td>34. São João da Fronteira</td><td></td></tr>
+<tr><td colspan="2"></td><td>35. São Miguel do Tapuio</td><td></td></tr>
+<tr><td colspan="2"></td><td>36. Sussuapara</td><td></td></tr>
+<tr><td colspan="2"></td><td>37. Tanque do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>38. Vera Mendes</td><td></td></tr>
+<tr><td colspan="3">Acrescidos municípios pelo Conv. ICMS 150/12, efeitos a partir de 08.01.13.</td><td></td></tr>
+<tr><td colspan="2">PIAUÍ<br>- Decreto nº 15.008, de 05 de dezembro de 2012.</td><td>MUNICÍPIOS</td><td></td></tr>
+<tr><td colspan="2"></td><td>1. Francisco Macêdo</td><td></td></tr>
+<tr><td colspan="2"></td><td>2. Bocaina</td><td></td></tr>
+<tr><td colspan="2"></td><td>3. Caridade do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>4. Nova Santa Rita</td><td></td></tr>
+<tr><td colspan="2"></td><td>5. Paulistana</td><td></td></tr>
+<tr><td colspan="2"></td><td>6. Ribeira do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>7. Rio Grande do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>8. São João da Canabrava</td><td></td></tr>
+<tr><td colspan="3">Acrescidos municípios pelo Conv. ICMS 02/13, efeitos a partir de 08.01.13.</td><td></td></tr>
+<tr><td colspan="2">PIAUÍ<br>- Decreto nº 15.068, de 29 de janeiro de 2013</td><td>MUNICÍPIOS</td><td></td></tr>
+<tr><td colspan="2"></td><td>1. Agricolândia</td><td></td></tr>
+<tr><td colspan="2"></td><td>2. Altos</td><td></td></tr>
+<tr><td colspan="2"></td><td>3. Alvorada do Gurgueia</td><td></td></tr>
+<tr><td colspan="2"></td><td>4. Amarante</td><td></td></tr>
+<tr><td colspan="2"></td><td>5. Angical do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>6. Barra D’Alcântara</td><td></td></tr>
+<tr><td colspan="2"></td><td>7. Barras</td><td></td></tr>
+<tr><td colspan="2"></td><td>8. Batalha</td><td></td></tr>
+<tr><td colspan="2"></td><td>9. Bocaína</td><td></td></tr>
+<tr><td colspan="2"></td><td>10. Bom Jesus</td><td></td></tr>
+<tr><td colspan="2"></td><td>11. Bom Princípio</td><td></td></tr>
+<tr><td colspan="2"></td><td>12. Boqueirão do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>13. Brejo do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>14. Campo Maior</td><td></td></tr>
+<tr><td colspan="2"></td><td>15. Capitão de Campos</td><td></td></tr>
+<tr><td colspan="2"></td><td>16. Caraúbas do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>17. Caridade do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>18. Caxingó</td><td></td></tr>
+<tr><td colspan="2"></td><td>19. Cocal de Telha</td><td></td></tr>
+<tr><td colspan="2"></td><td>20. Coivaras</td><td></td></tr>
+<tr><td colspan="2"></td><td>21. Colônia do Gurguéia</td><td></td></tr>
+<tr><td colspan="2"></td><td>22. Corrente</td><td></td></tr>
+<tr><td colspan="2"></td><td>23. Cristalândia do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>24. Curralinhos</td><td></td></tr>
+<tr><td colspan="2"></td><td>25. Domingos Mourão</td><td></td></tr>
+<tr><td colspan="2"></td><td>26. Esperantina</td><td></td></tr>
+<tr><td colspan="2"></td><td>27. Floriano</td><td></td></tr>
+<tr><td colspan="2"></td><td>28. Francisco Macedo</td><td></td></tr>
+<tr><td colspan="2"></td><td>29. Hugo Napoleão</td><td></td></tr>
+<tr><td colspan="2"></td><td>30. Jardim do Mulato</td><td></td></tr>
+<tr><td colspan="2"></td><td>31. Jerumenha</td><td></td></tr>
+<tr><td colspan="2"></td><td>32. Joaquim Pires</td><td></td></tr>
+<tr><td colspan="2"></td><td>33. Joca Marques</td><td></td></tr>
+<tr><td colspan="2"></td><td>34. José de Freitas</td><td></td></tr>
+<tr><td colspan="2"></td><td>35. Luis Correia</td><td></td></tr>
+<tr><td colspan="2"></td><td>36. Luzilândia</td><td></td></tr>
+<tr><td colspan="2"></td><td>37. Miguel Alves</td><td></td></tr>
+<tr><td colspan="2"></td><td>38. Monsenhor Gil</td><td></td></tr>
+<tr><td colspan="2"></td><td>39. Morro do Chapéu do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>40. Nossa Senhora de Nazaré</td><td></td></tr>
+<tr><td colspan="2"></td><td>41. Olho D’Água do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>42. Parnaguá</td><td></td></tr>
+<tr><td colspan="2"></td><td>43. Passagem Franca do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>44. Paulistana</td><td></td></tr>
+<tr><td colspan="2"></td><td>45. Piracuruca</td><td></td></tr>
+<tr><td colspan="2"></td><td>46. Piripiri</td><td></td></tr>
+<tr><td colspan="2"></td><td>47. Redenção do Gurguéia</td><td></td></tr>
+<tr><td colspan="2"></td><td>48. Ribeira do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>49. Rio Grande do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>50. São Felix do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>51. São Gonçalo do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>52. São João da Canabrava</td><td></td></tr>
+<tr><td colspan="2"></td><td>53. São João do Arraial</td><td></td></tr>
+<tr><td colspan="2"></td><td>54. São José do Divino</td><td></td></tr>
+<tr><td colspan="2"></td><td>55. São Miguel da Baixa Grande</td><td></td></tr>
+<tr><td colspan="2"></td><td>56. São Pedro do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>57. Sebastião Barros</td><td></td></tr>
+<tr><td colspan="2"></td><td>58. Várzea Grande</td><td></td></tr>
+<tr><td colspan="2"></td><td>59. Água Branca</td><td></td></tr>
+<tr><td colspan="2"></td><td>60. Campo Largo do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>61. Juazeiro do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>62. Palmeira do Piauí</td><td></td></tr>
+<tr><td colspan="3">Acrescidos municípios e diploma legal pelo Conv. ICMS 49/13, efeitos a partir de 15.07.13.</td><td></td></tr>
+<tr><td colspan="2">PIAUÍ</td><td>MUNICÍPIOS</td><td></td></tr>
+<tr><td colspan="2">- Decreto nº 15.180, de 18 de maio de 2013</td><td>1. Alagoinha do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>2. Alegrete do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>3. Anísio de Abreu</td><td></td></tr>
+<tr><td colspan="2"></td><td>4. Aroazes</td><td></td></tr>
+<tr><td colspan="2"></td><td>5. Aroeiras do Itaim</td><td></td></tr>
+<tr><td colspan="2"></td><td>6. Arraial do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>7. Assunção do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>8. Avelino Lopes</td><td></td></tr>
+<tr><td colspan="2"></td><td>9. Barro duro</td><td></td></tr>
+<tr><td colspan="2"></td><td>10. Bela vista do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>11. Belém do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>12. Beneditinos</td><td></td></tr>
+<tr><td colspan="2"></td><td>13. Betania do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>14. Bocaina</td><td></td></tr>
+<tr><td colspan="2"></td><td>15. Bonfim do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>16. Brejo do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>17. Buriti dos Montes</td><td></td></tr>
+<tr><td colspan="2"></td><td>18. Cajazeiras do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>19. Caldeirão Grande do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>20. Campinas do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>21. Campo Alegre do Fidalgo</td><td></td></tr>
+<tr><td colspan="2"></td><td>22. Campo Grande do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>23. Capitão Gervasio Oliveira</td><td></td></tr>
+<tr><td colspan="2"></td><td>24. Caracol</td><td></td></tr>
+<tr><td colspan="2"></td><td>25. Caridade do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>26. Cocal</td><td></td></tr>
+<tr><td colspan="2"></td><td>27. Colônia do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>28. Conceição do Canindé</td><td></td></tr>
+<tr><td colspan="2"></td><td>29. Coronel Jose Dias</td><td></td></tr>
+<tr><td colspan="2"></td><td>30. Cristalandia do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>31. Curimata</td><td></td></tr>
+<tr><td colspan="2"></td><td>32. Currais</td><td></td></tr>
+<tr><td colspan="2"></td><td>33. Curral novo do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>34. Curralinhos</td><td></td></tr>
+<tr><td colspan="2"></td><td>35. Dirceu Arcoverde</td><td></td></tr>
+<tr><td colspan="2"></td><td>36. Dom Expedito Lopes</td><td></td></tr>
+<tr><td colspan="2"></td><td>37. Dom Inocêncio</td><td></td></tr>
+<tr><td colspan="2"></td><td>38. Domingos mourão</td><td></td></tr>
+<tr><td colspan="2"></td><td>39. Elesbão Veloso</td><td></td></tr>
+<tr><td colspan="2"></td><td>40. Eliseu Martins</td><td></td></tr>
+<tr><td colspan="2"></td><td>41. Fartura do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>42. Flores do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>43. Floresta do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>44. Francinopolis</td><td></td></tr>
+<tr><td colspan="2"></td><td>45. Francisco Macedo</td><td></td></tr>
+<tr><td colspan="2"></td><td>46. Francisco Santos</td><td></td></tr>
+<tr><td colspan="2"></td><td>47. Fronteiras</td><td></td></tr>
+<tr><td colspan="2"></td><td>48. Geminiano</td><td></td></tr>
+<tr><td colspan="2"></td><td>49. Inhuma</td><td></td></tr>
+<tr><td colspan="2"></td><td>50. Ipiranga do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>51. Isaias Coelho</td><td></td></tr>
+<tr><td colspan="2"></td><td>52. Itainopolis</td><td></td></tr>
+<tr><td colspan="2"></td><td>53. Itaueira</td><td></td></tr>
+<tr><td colspan="2"></td><td>54. Jacobina do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>55. Jaicos</td><td></td></tr>
+<tr><td colspan="2"></td><td>56. João Costa</td><td></td></tr>
+<tr><td colspan="2"></td><td>57. Julio Borges</td><td></td></tr>
+<tr><td colspan="2"></td><td>58. Jurema</td><td></td></tr>
+<tr><td colspan="2"></td><td>59. Lagoa do Barro do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>60. Lagoa do Sitio</td><td></td></tr>
+<tr><td colspan="2"></td><td>61. Madeiro</td><td></td></tr>
+<tr><td colspan="2"></td><td>62. Manoel Emidio</td><td></td></tr>
+<tr><td colspan="2"></td><td>63. Massape do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>64. Miguel Leão</td><td></td></tr>
+<tr><td colspan="2"></td><td>65. Milton Brandão</td><td></td></tr>
+<tr><td colspan="2"></td><td>66. Monsenhor Hipólito</td><td></td></tr>
+<tr><td colspan="2"></td><td>67. Morro Cabeca no Tempo</td><td></td></tr>
+<tr><td colspan="2"></td><td>68. Murici dos Portelas</td><td></td></tr>
+<tr><td colspan="2"></td><td>69. Nossa Senhora dos Remédios</td><td></td></tr>
+<tr><td colspan="2"></td><td>70. Nova Anta Rita</td><td></td></tr>
+<tr><td colspan="2"></td><td>71. Novo Oriente do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>72. Novo Santo Antonio</td><td></td></tr>
+<tr><td colspan="2"></td><td>73. Oeiras</td><td></td></tr>
+<tr><td colspan="2"></td><td>74. Padre Marcos</td><td></td></tr>
+<tr><td colspan="2"></td><td>75. Paes Landim</td><td></td></tr>
+<tr><td colspan="2"></td><td>76. Pajeu do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>77. Palmeirais</td><td></td></tr>
+<tr><td colspan="2"></td><td>78. Paqueta</td><td></td></tr>
+<tr><td colspan="2"></td><td>79. Patos do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>80. Paulistana</td><td></td></tr>
+<tr><td colspan="2"></td><td>81. Pavussu</td><td></td></tr>
+<tr><td colspan="2"></td><td>82. Pau D’arco</td><td></td></tr>
+<tr><td colspan="2"></td><td>83. Pedro II</td><td></td></tr>
+<tr><td colspan="2"></td><td>84. Pedro Laurentino</td><td></td></tr>
+<tr><td colspan="2"></td><td>85. Picos</td><td></td></tr>
+<tr><td colspan="2"></td><td>86. Pimenteiras</td><td></td></tr>
+<tr><td colspan="2"></td><td>87. Pio IX</td><td></td></tr>
+<tr><td colspan="2"></td><td>88. Porto</td><td></td></tr>
+<tr><td colspan="2"></td><td>89. Prata do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>90. Queimada Nova</td><td></td></tr>
+<tr><td colspan="2"></td><td>91. Regeneração</td><td></td></tr>
+<tr><td colspan="2"></td><td>92. Ribeira do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>93. Rio grande do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>94. Santa cruz do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>95. Santa Cruz dos Milagres</td><td></td></tr>
+<tr><td colspan="2"></td><td>96. Santa Luz</td><td></td></tr>
+<tr><td colspan="2"></td><td>97. Santa Rosa do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>98. Santana do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>99. Santo Antonio de Lisboa</td><td></td></tr>
+<tr><td colspan="2"></td><td>100. Santo Inácio do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>101. São Braz do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>102. São Francisco de Assis do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>103. São Francisco do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>104. São João da Canabrava</td><td></td></tr>
+<tr><td colspan="2"></td><td>105. São João da Serra</td><td></td></tr>
+<tr><td colspan="2"></td><td>106. São João da Varjota</td><td></td></tr>
+<tr><td colspan="2"></td><td>107. São João do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>108. São Jose do Peixe</td><td></td></tr>
+<tr><td colspan="2"></td><td>109. São Jose do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>110. São Julião</td><td></td></tr>
+<tr><td colspan="2"></td><td>111. São Lourenço do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>112. São Luis do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>113. São Miguel do FIdalgo</td><td></td></tr>
+<tr><td colspan="2"></td><td>114. São Raimundo Nonato</td><td></td></tr>
+<tr><td colspan="2"></td><td>115. Sigefredo Pacheco</td><td></td></tr>
+<tr><td colspan="2"></td><td>116. Simões</td><td></td></tr>
+<tr><td colspan="2"></td><td>117. Simplício Mendes</td><td></td></tr>
+<tr><td colspan="2"></td><td>118. Socorro do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>119. Sussuapara</td><td></td></tr>
+<tr><td colspan="2"></td><td>120. Tamboril do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>121. Valenca do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>122. Várzea Branca</td><td></td></tr>
+<tr><td colspan="2"></td><td>123. Vera Mendes</td><td></td></tr>
+<tr><td colspan="2"></td><td>124. Vila nova do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>125. Wall Ferraz</td><td></td></tr>
+<tr><td colspan="3">Acrescidos municípios e diploma legal pelo Conv. ICMS 49/13, efeitos a partir de 15.07.13.</td><td></td></tr>
+<tr><td colspan="2">PIAUÍ<br>- Decreto nº 15.203, de 06 de junho de 2013.</td><td>MUNICÍPIOS</td><td></td></tr>
+<tr><td colspan="2"></td><td>1. Acaua</td><td></td></tr>
+<tr><td colspan="2"></td><td>2. Agricolandia</td><td></td></tr>
+<tr><td colspan="2"></td><td>3. Água Branca</td><td></td></tr>
+<tr><td colspan="2"></td><td>4. Alto Longa</td><td></td></tr>
+<tr><td colspan="2"></td><td>5. Altos</td><td></td></tr>
+<tr><td colspan="2"></td><td>6. Alvorada do Gurgueia</td><td></td></tr>
+<tr><td colspan="2"></td><td>7. Amarante</td><td></td></tr>
+<tr><td colspan="2"></td><td>8. Angical do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>9. Barra D'alcantara</td><td></td></tr>
+<tr><td colspan="2"></td><td>10. Barras</td><td></td></tr>
+<tr><td colspan="2"></td><td>11. Batalha</td><td></td></tr>
+<tr><td colspan="2"></td><td>12. Boa Hora</td><td></td></tr>
+<tr><td colspan="2"></td><td>13. Bom Jesus</td><td></td></tr>
+<tr><td colspan="2"></td><td>14. Bom Principio</td><td></td></tr>
+<tr><td colspan="2"></td><td>15. Boqueirão do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>16. Buriti dos Lopes</td><td></td></tr>
+<tr><td colspan="2"></td><td>17. Cabeceiras do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>18. Cajueiro da Praia</td><td></td></tr>
+<tr><td colspan="2"></td><td>19. Campo Largo do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>20. Campo Maior</td><td></td></tr>
+<tr><td colspan="2"></td><td>21. Canavieira</td><td></td></tr>
+<tr><td colspan="2"></td><td>22. Canto do Buriti</td><td></td></tr>
+<tr><td colspan="2"></td><td>23. Capitão de Campos</td><td></td></tr>
+<tr><td colspan="2"></td><td>24. Caraubas do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>25. Castelo do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>26. Caxingo</td><td></td></tr>
+<tr><td colspan="2"></td><td>27. Cocal de Telha</td><td></td></tr>
+<tr><td colspan="2"></td><td>28. Cocal dos Alves</td><td></td></tr>
+<tr><td colspan="2"></td><td>29. Coivaras</td><td></td></tr>
+<tr><td colspan="2"></td><td>30. Colonia do Gurgueia</td><td></td></tr>
+<tr><td colspan="2"></td><td>31. Corrente</td><td></td></tr>
+<tr><td colspan="2"></td><td>32. Demerval Lobão</td><td></td></tr>
+<tr><td colspan="2"></td><td>33. Esperantina</td><td></td></tr>
+<tr><td colspan="2"></td><td>34. Floriano</td><td></td></tr>
+<tr><td colspan="2"></td><td>35. Francisco Ayres</td><td></td></tr>
+<tr><td colspan="2"></td><td>36. Guaribas</td><td></td></tr>
+<tr><td colspan="2"></td><td>37. Hugo Napoleão</td><td></td></tr>
+<tr><td colspan="2"></td><td>38. Ilha Grande</td><td></td></tr>
+<tr><td colspan="2"></td><td>39. Jardim do Mulato</td><td></td></tr>
+<tr><td colspan="2"></td><td>40. Jerumenha</td><td></td></tr>
+<tr><td colspan="2"></td><td>41. Joaquim Pires</td><td></td></tr>
+<tr><td colspan="2"></td><td>42. Joca Marques</td><td></td></tr>
+<tr><td colspan="2"></td><td>43. Jose de Freitas</td><td></td></tr>
+<tr><td colspan="2"></td><td>44. Juazeiro do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>45. Luis Correia</td><td></td></tr>
+<tr><td colspan="2"></td><td>46. Luzilandia</td><td></td></tr>
+<tr><td colspan="2"></td><td>47. Marcolandia</td><td></td></tr>
+<tr><td colspan="2"></td><td>48. Marcos Parente</td><td></td></tr>
+<tr><td colspan="2"></td><td>49. Miguel Alves</td><td></td></tr>
+<tr><td colspan="2"></td><td>50. Monsenhor Gil</td><td></td></tr>
+<tr><td colspan="2"></td><td>51. Morro do Chapéu do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>52. Nazaré do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>53. Nazaria</td><td></td></tr>
+<tr><td colspan="2"></td><td>54. Nossa Senhora de Nazaré</td><td></td></tr>
+<tr><td colspan="2"></td><td>55. Olho D'agua do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>56. Palmeira do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>57. Parnagua</td><td></td></tr>
+<tr><td colspan="2"></td><td>58. Passagem Franca do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>59. Piracuruca</td><td></td></tr>
+<tr><td colspan="2"></td><td>60. Piripiri</td><td></td></tr>
+<tr><td colspan="2"></td><td>61. Redenção do Gurgueia</td><td></td></tr>
+<tr><td colspan="2"></td><td>62. Riacho Frio</td><td></td></tr>
+<tr><td colspan="2"></td><td>63. São Felix do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>64. São Gonçalo do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>65. São João da Fronteira</td><td></td></tr>
+<tr><td colspan="2"></td><td>66. São João do Arraial</td><td></td></tr>
+<tr><td colspan="2"></td><td>67. São Jose do Divino</td><td></td></tr>
+<tr><td colspan="2"></td><td>68. São Miguel da Baixa Grande</td><td></td></tr>
+<tr><td colspan="2"></td><td>69. São Miguel do Tapuio</td><td></td></tr>
+<tr><td colspan="2"></td><td>70. São Pedro do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>71. Sebastião Barros</td><td></td></tr>
+<tr><td colspan="2"></td><td>72. Tanque do Piauí</td><td></td></tr>
+<tr><td colspan="2"></td><td>73. União</td><td></td></tr>
+<tr><td colspan="2"></td><td>74. Várzea Grande</td><td></td></tr>
+<tr><td colspan="2" rowspan="145">RIO GRANDE DO NORTE<br>Nova redação dada aos diplomas legais abaixo pelo Conv. ICMS 03/13, efeitos a partir de 01.04.13.<br>I - Decreto nº 22.637, de 11 de abril de 2012;<br>II - Decreto nº 22.859, de 10 de julho de 2012;<br>III - Decreto nº 23.037, de 9 de outubro de 2012;<br>IV - Decreto nº 23.288, de 15 de março de 2013.<br>Redação anterior d os diplomas legais abaixo pelo Conv. ICMS 124/12, efeitos de 31.12.12 a 31.03.13.<br>- Decreto nº 22.637, de 11 de abril de 2012.<br>- Decreto nº 22.859, de 10 de julho de 2012.<br>- Decreto nº 23.037, de 9 de outubro de 2012.<br>Redação anterior dada aos diplomas legais abaixo e respectiva vigência pelo Conv. ICMS 122/12, efeitos de 09.10.12. a 30.12.12.<br>Rio Grande do Norte<br>- Decreto nº 22.637, de 11 de abril de 2012.<br>- Decreto nº 22.859, de 10 de julho de 2012.<br>- Decreto nº 23.037, de 9 de outubro de 2012, vigente até 31 de dezembro de 2012<br>Redação original, efeitos até 08.10.12.<br>- Decreto nº 22.637, de 11 de abril de 2012<br>- Vigente até 10 de agosto de 2012, prorrogável até 10 de novembro de 2012.<br>- Decreto nº 22.859, de 10 de julho de 2012, vigente até 9 de outubro de 2012, prorrogável até 21 de dezembro de 2012.</td><td>MUNICÍPIOS</td><td></td></tr>
+<tr><td>1. Acari</td><td></td></tr>
+<tr><td>2. Assu</td><td></td></tr>
+<tr><td>3. Afonso Bezerra</td><td></td></tr>
+<tr><td>4. Água Nova</td><td></td></tr>
+<tr><td>5. Alexandria</td><td></td></tr>
+<tr><td>6. Almino Afonso</td><td></td></tr>
+<tr><td>7. Alto do Rodrigues</td><td></td></tr>
+<tr><td>8. Angicos</td><td></td></tr>
+<tr><td>9. Antônio Martins</td><td></td></tr>
+<tr><td>10. Apodi</td><td></td></tr>
+<tr><td>11. Areia Branca</td><td></td></tr>
+<tr><td>12. Baraúnas</td><td></td></tr>
+<tr><td>13. Barcelona</td><td></td></tr>
+<tr><td>14. Bento Fernandes</td><td></td></tr>
+<tr><td>15. Bodó</td><td></td></tr>
+<tr><td>16. Brejinho</td><td></td></tr>
+<tr><td>17. Boa Saúde</td><td></td></tr>
+<tr><td>18. Bom Jesus</td><td></td></tr>
+<tr><td>19. Caiçara do Norte</td><td></td></tr>
+<tr><td>20. Caiçara do Rio dos Vento</td><td></td></tr>
+<tr><td>21. Caicó</td><td></td></tr>
+<tr><td>22. Campo Redondo</td><td></td></tr>
+<tr><td>23. Caraúbas</td><td></td></tr>
+<tr><td>24. Carnaúba dos Dantas</td><td></td></tr>
+<tr><td>25. Carnaubais</td><td></td></tr>
+<tr><td>26. Cerro-Corá</td><td></td></tr>
+<tr><td>27. Coronel Ezequiel</td><td></td></tr>
+<tr><td>28. Campo Grande</td><td></td></tr>
+<tr><td>29. Coronel João Pessoa</td><td></td></tr>
+<tr><td>30. Cruzeta</td><td></td></tr>
+<tr><td>31. Currais Novos</td><td></td></tr>
+<tr><td>32. Doutor Severiano</td><td></td></tr>
+<tr><td>33. Encanto</td><td></td></tr>
+<tr><td>34. Equador</td><td></td></tr>
+<tr><td>35. Felipe Guerra</td><td></td></tr>
+<tr><td>36. Fernando Pedrosa</td><td></td></tr>
+<tr><td>37. Florânia</td><td></td></tr>
+<tr><td>38. Francisco Dantas</td><td></td></tr>
+<tr><td>39. Frutuoso Gomes</td><td></td></tr>
+<tr><td>40. Galinhos</td><td></td></tr>
+<tr><td>41. Governador Dix-Sept-Rosado</td><td></td></tr>
+<tr><td>42. Grossos</td><td></td></tr>
+<tr><td>43. Guamaré</td><td></td></tr>
+<tr><td>44. Ielmo Marinho</td><td></td></tr>
+<tr><td>45. Ipanguaçu</td><td></td></tr>
+<tr><td>46. Ipueira</td><td></td></tr>
+<tr><td>47. Itajá</td><td></td></tr>
+<tr><td>48. Itaú</td><td></td></tr>
+<tr><td>49. Jaçanã</td><td></td></tr>
+<tr><td>50. Jandaíra</td><td></td></tr>
+<tr><td>51. Janduís</td><td></td></tr>
+<tr><td>52. Japi</td><td></td></tr>
+<tr><td>53. Jardim de Angicos</td><td></td></tr>
+<tr><td>54. Jardim de Piranhas</td><td></td></tr>
+<tr><td>55. Jardim do Seridó</td><td></td></tr>
+<tr><td>56. João Câmara</td><td></td></tr>
+<tr><td>57. João Dias</td><td></td></tr>
+<tr><td>58. José da Penha</td><td></td></tr>
+<tr><td>59. Jucurutu</td><td></td></tr>
+<tr><td>60. Lagoa Nova</td><td></td></tr>
+<tr><td>61. Lagoa Salgada</td><td></td></tr>
+<tr><td>62. Lagoa D’Anta</td><td></td></tr>
+<tr><td>63. Lagoa de Pedras</td><td></td></tr>
+<tr><td>64. Lagoa de Velhos</td><td></td></tr>
+<tr><td>65. Lajes Pintadas</td><td></td></tr>
+<tr><td>66. Lajes</td><td></td></tr>
+<tr><td>67. Lucrécia</td><td></td></tr>
+<tr><td>68. Luís Gomes</td><td></td></tr>
+<tr><td>69. Macaíba</td><td></td></tr>
+<tr><td>70. Major Sales</td><td></td></tr>
+<tr><td>71. Marcelino Vieira</td><td></td></tr>
+<tr><td>72. Martins</td><td></td></tr>
+<tr><td>73. Messias Targino</td><td></td></tr>
+<tr><td>74. Monte das Gameleiras</td><td></td></tr>
+<tr><td>75. Monte Alegre</td><td></td></tr>
+<tr><td>76. Mossoró</td><td></td></tr>
+<tr><td>77. Nova Cruz</td><td></td></tr>
+<tr><td>78. Olho D’Água dos Borges</td><td></td></tr>
+<tr><td>79. Ouro Branco</td><td></td></tr>
+<tr><td>80. Passagem</td><td></td></tr>
+<tr><td>81. Paraná</td><td></td></tr>
+<tr><td>82. Paraú</td><td></td></tr>
+<tr><td>83. Parazinho</td><td></td></tr>
+<tr><td>84. Parelhas</td><td></td></tr>
+<tr><td>85. Passa e Fica</td><td></td></tr>
+<tr><td>86. Patu</td><td></td></tr>
+<tr><td>87. Pau dos Ferros</td><td></td></tr>
+<tr><td>88. Pedra Grande</td><td></td></tr>
+<tr><td>89. Pedra Preta</td><td></td></tr>
+<tr><td>90. Pedro Avelino</td><td></td></tr>
+<tr><td>91. Pendências</td><td></td></tr>
+<tr><td>92. Pilões</td><td></td></tr>
+<tr><td>93. Poço Branco</td><td></td></tr>
+<tr><td>94. Portalegre</td><td></td></tr>
+<tr><td>95. Porto do Mangue</td><td></td></tr>
+<tr><td>96. Serra Caiada</td><td></td></tr>
+<tr><td>97. Rafael Fernandes</td><td></td></tr>
+<tr><td>98. Rafael Godeiro</td><td></td></tr>
+<tr><td>99. Riacho da Cruz</td><td></td></tr>
+<tr><td>100. Riacho de Santana</td><td></td></tr>
+<tr><td>101. Riachuelo</td><td></td></tr>
+<tr><td>102. Rodolfo Fernandes</td><td></td></tr>
+<tr><td>103. Ruy Barbosa</td><td></td></tr>
+<tr><td>104. Santa Cruz</td><td></td></tr>
+<tr><td>105. Santa Maria</td><td></td></tr>
+<tr><td>106. Santana do Matos</td><td></td></tr>
+<tr><td>107. Santana do Seridó</td><td></td></tr>
+<tr><td>108. Santo Antônio</td><td></td></tr>
+<tr><td>109. São Bento do Norte</td><td></td></tr>
+<tr><td>110. São Bento do Trairi</td><td></td></tr>
+<tr><td>111. São Fernando</td><td></td></tr>
+<tr><td>112. São Francisco do Oeste</td><td></td></tr>
+<tr><td>113. São João do Sabugi</td><td></td></tr>
+<tr><td>114. São José do Campestre</td><td></td></tr>
+<tr><td>115. São José do Seridó</td><td></td></tr>
+<tr><td>116. São M. de Touros</td><td></td></tr>
+<tr><td>117. São Miguel</td><td></td></tr>
+<tr><td>118. São Paulo do Potengi</td><td></td></tr>
+<tr><td>119. São Pedro</td><td></td></tr>
+<tr><td>120. São Rafael</td><td></td></tr>
+<tr><td>120. São Rafael</td><td></td></tr>
+<tr><td>121. São Tomé</td><td></td></tr>
+<tr><td>122. São Vicente</td><td></td></tr>
+<tr><td>123. Senador Elói de Souza</td><td></td></tr>
+<tr><td>124. Serra Negra do Norte</td><td></td></tr>
+<tr><td>125. Serra de São Bento</td><td></td></tr>
+<tr><td>126. Serra do Mel</td><td></td></tr>
+<tr><td>127. Serrinha dos Pintos</td><td></td></tr>
+<tr><td>128. Serrinha</td><td></td></tr>
+<tr><td>129. Severiano Melo</td><td></td></tr>
+<tr><td>130. Sítio Novo</td><td></td></tr>
+<tr><td>131. Tabuleiro Grande</td><td></td></tr>
+<tr><td>132. Taipu</td><td></td></tr>
+<tr><td>133. Tangará</td><td></td></tr>
+<tr><td>134. Tenente Ananias</td><td></td></tr>
+<tr><td>135. Tenente Laurentino Cruz</td><td></td></tr>
+<tr><td>136. Tibau</td><td></td></tr>
+<tr><td>137. Timbaúba dos Batistas</td><td></td></tr>
+<tr><td>138. Touros</td><td></td></tr>
+<tr><td>139. Triunfo Potiguar</td><td></td></tr>
+<tr><td>140. Umarizal</td><td></td></tr>
+<tr><td>141. Upanema</td><td></td></tr>
+<tr><td>142. Venha-Ver</td><td></td></tr>
+<tr><td>143. Viçosa</td><td></td></tr>
+<tr><td colspan="2"></td><td>144. Vera Cruz</td><td></td></tr>
+<tr><td colspan="3">Acrescidos municípios pelo Conv. ICMS 33/13, efeitos a partir de 09.05.13.</td><td></td></tr>
+<tr><td colspan="2">SERGIPE<br>Decretos Estaduais nºs. 28.826, 28.977, 29.040, 29.099, 29.107, 29128.</td><td>MUNICÍPIO</td><td></td></tr>
+<tr><td colspan="2"></td><td>1. POÇO REDONDO</td><td></td></tr>
+<tr><td colspan="2"></td><td>2. POÇO VERDE</td><td></td></tr>
+<tr><td colspan="2"></td><td>3. PORTO DA FOLHA</td><td></td></tr>
+<tr><td colspan="2"></td><td>4. TOBIAS BARRETO</td><td></td></tr>
+<tr><td colspan="2"></td><td>5. NOSSA SENHORA DA GLÓRIA</td><td></td></tr>
+<tr><td colspan="2"></td><td>6. CANINDÉ DO SÃO FRANCISCO</td><td></td></tr>
+<tr><td colspan="2"></td><td>7. GARARU</td><td></td></tr>
+<tr><td colspan="2"></td><td>8. ITABÍ</td><td></td></tr>
+<tr><td colspan="2"></td><td>9. NOSSA SENHORA APARECIDA</td><td></td></tr>
+<tr><td colspan="2"></td><td>10. PEDRA MOLE</td><td></td></tr>
+<tr><td colspan="2"></td><td>11. GRACCHO CARDOSO</td><td></td></tr>
+<tr><td colspan="2"></td><td>12. SÃO MIGUEL DO ALEIXO</td><td></td></tr>
+<tr><td colspan="2"></td><td>13. CARIRA</td><td></td></tr>
+<tr><td colspan="2"></td><td>14. PINHÃO</td><td></td></tr>
+<tr><td colspan="2"></td><td>15. MONTE ALEGRE DE SERGIPE</td><td></td></tr>
+<tr><td colspan="2"></td><td>16. TOMAR DO GERU</td><td></td></tr>
+<tr><td colspan="2"></td><td>17. NOSSA SENHORA DE LOURDES</td><td></td></tr>
+<tr><td colspan="2"></td><td>18. FREI PAULO</td><td></td></tr>
+<tr><td colspan="2"></td><td>19. MACAMBIRA</td><td></td></tr>
+<tr><td colspan="2"></td><td>20. FEIRA NOVA</td><td></td></tr>
+<tr><td colspan="2"></td><td>21. RIACHAO DO DANTAS</td><td></td></tr>
+<tr><td colspan="2"></td><td>22. NOSSA SENHORA DAS DORES</td><td></td></tr>
+<tr><td colspan="2"></td><td>23. LAGARTO</td><td></td></tr>
+<tr><td colspan="2"></td><td>24. SIMAO DIAS</td><td></td></tr>
+<tr><td colspan="2"></td><td>25. PIRAMBU</td><td></td></tr>
+<tr><td colspan="3">Alterado pelo Conv ICMS 03/13, efeitos de 15.06.12. até 31.03.13.</td><td></td></tr>
+<tr><td colspan="2">SERGIPE<br>- Decreto nº 28.476, de 17 de abril de 2012.<br>- Vigente até 31.12.2012.</td><td>MUNICÍPIO</td><td></td></tr>
+<tr><td colspan="2"></td><td>1. Canindé de São Francisco</td><td></td></tr>
+<tr><td colspan="2"></td><td>2. Carira</td><td></td></tr>
+<tr><td colspan="2"></td><td>3. Frei Paulo</td><td></td></tr>
+<tr><td colspan="2"></td><td>4. Gararu</td><td></td></tr>
+<tr><td colspan="2"></td><td>5. Graccho Cardoso</td><td></td></tr>
+<tr><td colspan="2"></td><td>6. Itabi</td><td></td></tr>
+<tr><td colspan="2"></td><td>7. Monte Alegre</td><td></td></tr>
+<tr><td colspan="2"></td><td>8. Nossa Senhora Aparecida</td><td></td></tr>
+<tr><td colspan="2"></td><td>9. Nossa Senhora da Glória</td><td></td></tr>
+<tr><td colspan="2"></td><td>10. Nossa Senhora de Lourdes</td><td></td></tr>
+<tr><td colspan="2"></td><td>11. Pedra Mole</td><td></td></tr>
+<tr><td colspan="2"></td><td>12. Pinhão</td><td></td></tr>
+<tr><td colspan="2"></td><td>13. Poço redondo</td><td></td></tr>
+<tr><td colspan="2"></td><td>14. Poço verde</td><td></td></tr>
+<tr><td colspan="2"></td><td>15. Porto da Folha</td><td></td></tr>
+<tr><td colspan="2"></td><td>16. São Miguel do Aleixo</td><td></td></tr>
+<tr><td colspan="2"></td><td>17. Tobias Barreto</td><td></td></tr>
+<tr><td colspan="2"></td><td>18. Tomar do Geru</td><td></td></tr>
+</table>
 
 Acrescido o Anexo II pelo Conv. ICMS 120/12, efeitos a partir de 05.10.12.
 
 ## ANEXO II
 
-<table><tbody><tr><td> <p>- ESTADO</p> <p>- Portaria da Secretaria Nacional de Defesa Civil, do Ministério da Integração Nacional</p> <p>- Final da vigência</p> </td> <td> <p>MUNICÍPIO</p> </td> </tr><tr><td rowspan="4"> <p>- PERNAMBUCO</p> <p>- Portaria Nº 245, de 10.07.2012, da Secretaria Nacional de Defesa Civil</p> <p>- Vigência: até 31.12.2012</p> </td> <td> <p>Carpina</p> </td> </tr><tr><td> <p>Lajedo</p> </td> </tr><tr><td> <p>Orobó</p> </td> </tr><tr><td> <p>Paudalho</p> </td> </tr><tr><td> <p>PERNAMBUCO</p> </td> <td> <p>MUNICÍPIOS</p> </td> </tr><tr><td rowspan="2"> <p>Acrescidos os diplomas legais abaixo pelo Conv. ICMS 03/13, efeitos a partir de 01.04.13</p> </td> <td> <p>1. Afogados da Ingazeira</p> </td> </tr><tr><td> <p>2. Afrânio</p> </td> </tr><tr><td> <p>I - Decreto nº 38.798 de 01 novembro de 2012;</p> </td> <td> <p>3. Araripina</p> </td> </tr><tr><td> <p>II - Decreto nº 39.119 de 18 de fevereiro de 2013;</p> </td> <td> <p>4. Arcoverde</p> </td> </tr><tr><td rowspan="2"> <p>III - Portaria nº 4 de 14/01/2013 - Secretaria Nacional de Defesa Civil - Ministério de Integração Nacional.</p> </td> <td> <p>5. Belém do São Francisco</p> </td> </tr><tr><td> <p>6. Betânia</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>7. Bodocó</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>8. Brejinho</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>9. Cabrobó</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>10. Calumbi</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>11. Carnaíba</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>12. Carnaubeira da Penha</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>13. Cedro</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>14. Custódia</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>15. Dormentes</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>16. Exu</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>17. Flores</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>18. Floresta</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>19. Granito</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>20. Ibimirim</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>21. Iguaraci</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>22. Inajá</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>23. Ingazeira</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>24. Ipubi</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>25. Itacuruba</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>26. Itapetim</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>27. Jatobá</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>28. Lagoa Grande</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>29. Manari</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>30. Mirandiba</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>31. Moreilândia</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>32. Orocó</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>33. Ouricuri</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>34. Parnamirim</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>35. Petrolândia</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>36. Petrolina</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>37. Quixaba</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>38. Salgueiro</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>39. Santa Cruz</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>40. Santa Cruz da Baixa Verde</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>41. Santa Filomena</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>42. Santa Maria da Boa Vista</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>43. Santa Terezinha</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>44. São José do Belmonte</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>45. São José do Egito</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>46. Serra Talhada</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>47. Serrita</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>48. Sertânia</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>49. Solidão</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>50. Tabira</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>51. Tacaratu</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>52. Terra Nova</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>53. Trindade</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>54. Triunfo</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>55. Tuparetama</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>56. Verdejante</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>57. Agrestina</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>58. Águas Belas</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>59. Alagoinha</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>60. Altinho</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>61. Angelim</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>62. Belo Jardim</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>63. Bezerros</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>64. Bom Conselho</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>65. Bom Jardim</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>66. Bonito</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>67. Brejão</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>68. Brejo da Madre de Deus</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>69. Buíque</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>70. Cachoeirinha</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>71. Caetés</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>72. Calçado</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>73. Canhotinho</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>74. Capoeiras</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>75. Caruaru</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>76. Casinhas</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>77. Correntes</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>78. Cumaru</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>79. Cupira</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>80. Frei Miguelinho</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>81. Garanhuns</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>82. Gravatá</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>83. Iati</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>84. Ibirajuba</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>85. Itaíba</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>86. Jataúba</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>87. João Alfredo</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>88. Jucati</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>89. Jupi</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>90. Jurema</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>91. Lagoa de Ouro</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>92. Lajedo</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>93. Limoeiro</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>94. Orobó</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>95. Palmeirina</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>96. Panelas</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>97. Paranatama</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>98. Passira</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>99. Pedra</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>100. Pesqueira</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>101. Poção</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>102. Riacho das Almas</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>103. Sairé</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>104. Salgadinho</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>105. Saloá</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>106. Sanharó</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>107. Santa Cruz do Capibaribe</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>108. Santa Maria do Cambucá</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>109. São Bento do Una</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>110. São Caetano</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>111. São João</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>112. São Joaquim do Monte</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>113. Surubim</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>114. Tacaimbó</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>115. Taquaritinga do Norte</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>116. Terezinha</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>117. Tupanatinga</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>118. Venturosa</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>119. Vertente do Lério</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>120. Vertentes</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>121. Vicência</p> </td> </tr><tr><td colspan="2"> <p>Acrescido os itens 122 e 123 pelo Conv ICMS 32/13, efeitos a partir de 09.05.13.</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>122. Carpina</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>123. Paudalho</p> </td> </tr><tr><td colspan="2"> <p> Alterado pelo Conv ICMS 03/13, efeitos de 15.06.12. até 31.03.13.</p> </td> </tr><tr><td> <p>PERNAMBUCO</p> <p>- Decreto nº 38.145, de 04.05.2012</p> <p>- Vigente até 04.11.2012</p> </td> <td> <p>MUNICÍPIOS</p> </td> </tr><tr><td rowspan="56"> <p>  </p><p></p> </td> <td> <p>1. Afogados da ingazeira</p> </td> </tr><tr><td> <p>2. Afrânio</p> </td> </tr><tr><td> <p>3. Araripina</p> </td> </tr><tr><td> <p>4. Arcoverde</p> </td> </tr><tr><td> <p>5. Belém do São Francisco</p> </td> </tr><tr><td> <p>6. Betânia</p> </td> </tr><tr><td> <p>7. Bodocó</p> </td> </tr><tr><td> <p>8. Brejinho </p> </td> </tr><tr><td> <p>9. Cabrobó</p> </td> </tr><tr><td> <p>10. Calumbi </p> </td> </tr><tr><td> <p>11. Carnaíba</p> </td> </tr><tr><td> <p>12. Carnaubeira da Penha </p> </td> </tr><tr><td> <p>13. Cedro </p> </td> </tr><tr><td> <p>14. Custódia </p> </td> </tr><tr><td> <p>15. Dormentes </p> </td> </tr><tr><td> <p>16. Exu</p> </td> </tr><tr><td> <p>17. Flores </p> </td> </tr><tr><td> <p>18. Floresta</p> </td> </tr><tr><td> <p>19. Granito </p> </td> </tr><tr><td> <p>20. Ibimirim </p> </td> </tr><tr><td> <p>21. Iguaracy </p> </td> </tr><tr><td> <p>22. Inajá</p> </td> </tr><tr><td> <p>23. Ingazeira</p> </td> </tr><tr><td> <p>24. Ipubi</p> </td> </tr><tr><td> <p>25. Itacuruba </p> </td> </tr><tr><td> <p>26. Itapetim</p> </td> </tr><tr><td> <p>27. Jatobá</p> </td> </tr><tr><td> <p>28. Lagoa Grande </p> </td> </tr><tr><td> <p>29. Manari</p> </td> </tr><tr><td> <p>30. Mirandiba</p> </td> </tr><tr><td> <p>31. Moreilândia</p> </td> </tr><tr><td> <p>32. Orocó</p> </td> </tr><tr><td> <p>33. Ouricuri</p> </td> </tr><tr><td> <p>34. Parnamirim</p> </td> </tr><tr><td> <p>35. Petrolândia</p> </td> </tr><tr><td> <p>36. Petrolina</p> </td> </tr><tr><td> <p>37. Quixaba</p> </td> </tr><tr><td> <p>38. Salgueiro</p> </td> </tr><tr><td> <p>39. Santa Cruz</p> </td> </tr><tr><td> <p>40. Santa Cruz da Baixa Verde</p> </td> </tr><tr><td> <p>41. Santa Filomena</p> </td> </tr><tr><td> <p>42. Santa Maria da Boa Vista</p> </td> </tr><tr><td> <p>43. Santa Terezinha</p> </td> </tr><tr><td> <p>44. São José do Belmonte</p> </td> </tr><tr><td> <p>45. São José do Egito</p> </td> </tr><tr><td> <p>46. Serra Talhada</p> </td> </tr><tr><td> <p>47. Serrita</p> </td> </tr><tr><td> <p>48. Sertânia</p> </td> </tr><tr><td> <p>49. Solidão</p> </td> </tr><tr><td> <p>50. Tabira</p> </td> </tr><tr><td> <p>51. Tacaratu</p> </td> </tr><tr><td> <p>52. Terra Nova</p> </td> </tr><tr><td> <p>53. Trindade</p> </td> </tr><tr><td> <p>54. Triunfo</p> </td> </tr><tr><td> <p>55. Tuparetama</p> </td> </tr><tr><td> <p>56. Verdejante</p> </td> </tr><tr><td colspan="2"> <p>Acrescidos municípios pelo Conv. ICMS 79/12, efeitos de 30.08.12. até 31.03.13.</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>57. Agrestina</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>58. Águas Belas</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>59. Alagoinha</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>60. Altino</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>61. Angelim</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>62. Belo Jardim</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>63. Bezerros</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>64. Bom Conselho</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>65. Bom Jardim</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>66. Brejão</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>67. Brejão da Madre de Deus</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>68. Buíque</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>69. Cachoeirinha</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>70. Caetés</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>71. Calçado</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>72. Canhotinho</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>73. Capoeiras</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>74. Caruaru</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>75. Casinhas</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>76. Correntes</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>77. Cumaru</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>78. Cupira</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>79. Frei Miguelinho</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>80. Garanhuns</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>81. Iati</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>82. Ibirajuba</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>83. Itaíba</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>84. Jataúba</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>85. Jucati</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>86. Jupi</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>87. Jurema</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>88. Lagoa do Ouro</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>89. Lajedo</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>90. Orobó</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>91. Panelas</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>92. Paranatama</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>93. Passira</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>94. Pedra</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>95. Pesqueira</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>96. Poção</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>97. Riacho das Almas</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>98. Salgadinho</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>99. Saloá</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>100. Sanharó</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>101. Santa Cruz do Capibaribe</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>102. Santa Maria do Cambucá</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>103. São Bento do Una</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>104. São Caetano</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>105. São João</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>106. Surubim</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>107. Tacaimbó</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>108. Taquaritinga do Norte</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>109. Terezinha</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>110. Tupanatinga</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>111. Venturosa</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>112. Vertentes</p> </td> </tr></tbody></table>
+<table>
+<tr><td>- ESTADO<br>- Portaria da Secretaria Nacional de Defesa Civil, do Ministério da Integração Nacional<br>- Final da vigência</td><td>MUNICÍPIO</td></tr>
+<tr><td rowspan="4">- PERNAMBUCO<br>- Portaria Nº 245, de 10.07.2012, da Secretaria Nacional de Defesa Civil<br>- Vigência: até 31.12.2012</td><td>Carpina</td></tr>
+<tr><td>Lajedo</td></tr>
+<tr><td>Orobó</td></tr>
+<tr><td>Paudalho</td></tr>
+<tr><td>PERNAMBUCO</td><td>MUNICÍPIOS</td></tr>
+<tr><td rowspan="2">Acrescidos os diplomas legais abaixo pelo Conv. ICMS 03/13, efeitos a partir de 01.04.13</td><td>1. Afogados da Ingazeira</td></tr>
+<tr><td>2. Afrânio</td></tr>
+<tr><td>I - Decreto nº 38.798 de 01 novembro de 2012;</td><td>3. Araripina</td></tr>
+<tr><td>II - Decreto nº 39.119 de 18 de fevereiro de 2013;</td><td>4. Arcoverde</td></tr>
+<tr><td rowspan="2">III - Portaria nº 4 de 14/01/2013 - Secretaria Nacional de Defesa Civil - Ministério de Integração Nacional.</td><td>5. Belém do São Francisco</td></tr>
+<tr><td>6. Betânia</td></tr>
+<tr><td></td><td>7. Bodocó</td></tr>
+<tr><td></td><td>8. Brejinho</td></tr>
+<tr><td></td><td>9. Cabrobó</td></tr>
+<tr><td></td><td>10. Calumbi</td></tr>
+<tr><td></td><td>11. Carnaíba</td></tr>
+<tr><td></td><td>12. Carnaubeira da Penha</td></tr>
+<tr><td></td><td>13. Cedro</td></tr>
+<tr><td></td><td>14. Custódia</td></tr>
+<tr><td></td><td>15. Dormentes</td></tr>
+<tr><td></td><td>16. Exu</td></tr>
+<tr><td></td><td>17. Flores</td></tr>
+<tr><td></td><td>18. Floresta</td></tr>
+<tr><td></td><td>19. Granito</td></tr>
+<tr><td></td><td>20. Ibimirim</td></tr>
+<tr><td></td><td>21. Iguaraci</td></tr>
+<tr><td></td><td>22. Inajá</td></tr>
+<tr><td></td><td>23. Ingazeira</td></tr>
+<tr><td></td><td>24. Ipubi</td></tr>
+<tr><td></td><td>25. Itacuruba</td></tr>
+<tr><td></td><td>26. Itapetim</td></tr>
+<tr><td></td><td>27. Jatobá</td></tr>
+<tr><td></td><td>28. Lagoa Grande</td></tr>
+<tr><td></td><td>29. Manari</td></tr>
+<tr><td></td><td>30. Mirandiba</td></tr>
+<tr><td></td><td>31. Moreilândia</td></tr>
+<tr><td></td><td>32. Orocó</td></tr>
+<tr><td></td><td>33. Ouricuri</td></tr>
+<tr><td></td><td>34. Parnamirim</td></tr>
+<tr><td></td><td>35. Petrolândia</td></tr>
+<tr><td></td><td>36. Petrolina</td></tr>
+<tr><td></td><td>37. Quixaba</td></tr>
+<tr><td></td><td>38. Salgueiro</td></tr>
+<tr><td></td><td>39. Santa Cruz</td></tr>
+<tr><td></td><td>40. Santa Cruz da Baixa Verde</td></tr>
+<tr><td></td><td>41. Santa Filomena</td></tr>
+<tr><td></td><td>42. Santa Maria da Boa Vista</td></tr>
+<tr><td></td><td>43. Santa Terezinha</td></tr>
+<tr><td></td><td>44. São José do Belmonte</td></tr>
+<tr><td></td><td>45. São José do Egito</td></tr>
+<tr><td></td><td>46. Serra Talhada</td></tr>
+<tr><td></td><td>47. Serrita</td></tr>
+<tr><td></td><td>48. Sertânia</td></tr>
+<tr><td></td><td>49. Solidão</td></tr>
+<tr><td></td><td>50. Tabira</td></tr>
+<tr><td></td><td>51. Tacaratu</td></tr>
+<tr><td></td><td>52. Terra Nova</td></tr>
+<tr><td></td><td>53. Trindade</td></tr>
+<tr><td></td><td>54. Triunfo</td></tr>
+<tr><td></td><td>55. Tuparetama</td></tr>
+<tr><td></td><td>56. Verdejante</td></tr>
+<tr><td></td><td>57. Agrestina</td></tr>
+<tr><td></td><td>58. Águas Belas</td></tr>
+<tr><td></td><td>59. Alagoinha</td></tr>
+<tr><td></td><td>60. Altinho</td></tr>
+<tr><td></td><td>61. Angelim</td></tr>
+<tr><td></td><td>62. Belo Jardim</td></tr>
+<tr><td></td><td>63. Bezerros</td></tr>
+<tr><td></td><td>64. Bom Conselho</td></tr>
+<tr><td></td><td>65. Bom Jardim</td></tr>
+<tr><td></td><td>66. Bonito</td></tr>
+<tr><td></td><td>67. Brejão</td></tr>
+<tr><td></td><td>68. Brejo da Madre de Deus</td></tr>
+<tr><td></td><td>69. Buíque</td></tr>
+<tr><td></td><td>70. Cachoeirinha</td></tr>
+<tr><td></td><td>71. Caetés</td></tr>
+<tr><td></td><td>72. Calçado</td></tr>
+<tr><td></td><td>73. Canhotinho</td></tr>
+<tr><td></td><td>74. Capoeiras</td></tr>
+<tr><td></td><td>75. Caruaru</td></tr>
+<tr><td></td><td>76. Casinhas</td></tr>
+<tr><td></td><td>77. Correntes</td></tr>
+<tr><td></td><td>78. Cumaru</td></tr>
+<tr><td></td><td>79. Cupira</td></tr>
+<tr><td></td><td>80. Frei Miguelinho</td></tr>
+<tr><td></td><td>81. Garanhuns</td></tr>
+<tr><td></td><td>82. Gravatá</td></tr>
+<tr><td></td><td>83. Iati</td></tr>
+<tr><td></td><td>84. Ibirajuba</td></tr>
+<tr><td></td><td>85. Itaíba</td></tr>
+<tr><td></td><td>86. Jataúba</td></tr>
+<tr><td></td><td>87. João Alfredo</td></tr>
+<tr><td></td><td>88. Jucati</td></tr>
+<tr><td></td><td>89. Jupi</td></tr>
+<tr><td></td><td>90. Jurema</td></tr>
+<tr><td></td><td>91. Lagoa de Ouro</td></tr>
+<tr><td></td><td>92. Lajedo</td></tr>
+<tr><td></td><td>93. Limoeiro</td></tr>
+<tr><td></td><td>94. Orobó</td></tr>
+<tr><td></td><td>95. Palmeirina</td></tr>
+<tr><td></td><td>96. Panelas</td></tr>
+<tr><td></td><td>97. Paranatama</td></tr>
+<tr><td></td><td>98. Passira</td></tr>
+<tr><td></td><td>99. Pedra</td></tr>
+<tr><td></td><td>100. Pesqueira</td></tr>
+<tr><td></td><td>101. Poção</td></tr>
+<tr><td></td><td>102. Riacho das Almas</td></tr>
+<tr><td></td><td>103. Sairé</td></tr>
+<tr><td></td><td>104. Salgadinho</td></tr>
+<tr><td></td><td>105. Saloá</td></tr>
+<tr><td></td><td>106. Sanharó</td></tr>
+<tr><td></td><td>107. Santa Cruz do Capibaribe</td></tr>
+<tr><td></td><td>108. Santa Maria do Cambucá</td></tr>
+<tr><td></td><td>109. São Bento do Una</td></tr>
+<tr><td></td><td>110. São Caetano</td></tr>
+<tr><td></td><td>111. São João</td></tr>
+<tr><td></td><td>112. São Joaquim do Monte</td></tr>
+<tr><td></td><td>113. Surubim</td></tr>
+<tr><td></td><td>114. Tacaimbó</td></tr>
+<tr><td></td><td>115. Taquaritinga do Norte</td></tr>
+<tr><td></td><td>116. Terezinha</td></tr>
+<tr><td></td><td>117. Tupanatinga</td></tr>
+<tr><td></td><td>118. Venturosa</td></tr>
+<tr><td></td><td>119. Vertente do Lério</td></tr>
+<tr><td></td><td>120. Vertentes</td></tr>
+<tr><td></td><td>121. Vicência</td></tr>
+<tr><td colspan="2">Acrescido os itens 122 e 123 pelo Conv ICMS 32/13, efeitos a partir de 09.05.13.</td></tr>
+<tr><td></td><td>122. Carpina</td></tr>
+<tr><td></td><td>123. Paudalho</td></tr>
+<tr><td colspan="2">Alterado pelo Conv ICMS 03/13, efeitos de 15.06.12. até 31.03.13.</td></tr>
+<tr><td>PERNAMBUCO<br>- Decreto nº 38.145, de 04.05.2012<br>- Vigente até 04.11.2012</td><td>MUNICÍPIOS</td></tr>
+<tr><td rowspan="56"></td><td>1. Afogados da ingazeira</td></tr>
+<tr><td>2. Afrânio</td></tr>
+<tr><td>3. Araripina</td></tr>
+<tr><td>4. Arcoverde</td></tr>
+<tr><td>5. Belém do São Francisco</td></tr>
+<tr><td>6. Betânia</td></tr>
+<tr><td>7. Bodocó</td></tr>
+<tr><td>8. Brejinho</td></tr>
+<tr><td>9. Cabrobó</td></tr>
+<tr><td>10. Calumbi</td></tr>
+<tr><td>11. Carnaíba</td></tr>
+<tr><td>12. Carnaubeira da Penha</td></tr>
+<tr><td>13. Cedro</td></tr>
+<tr><td>14. Custódia</td></tr>
+<tr><td>15. Dormentes</td></tr>
+<tr><td>16. Exu</td></tr>
+<tr><td>17. Flores</td></tr>
+<tr><td>18. Floresta</td></tr>
+<tr><td>19. Granito</td></tr>
+<tr><td>20. Ibimirim</td></tr>
+<tr><td>21. Iguaracy</td></tr>
+<tr><td>22. Inajá</td></tr>
+<tr><td>23. Ingazeira</td></tr>
+<tr><td>24. Ipubi</td></tr>
+<tr><td>25. Itacuruba</td></tr>
+<tr><td>26. Itapetim</td></tr>
+<tr><td>27. Jatobá</td></tr>
+<tr><td>28. Lagoa Grande</td></tr>
+<tr><td>29. Manari</td></tr>
+<tr><td>30. Mirandiba</td></tr>
+<tr><td>31. Moreilândia</td></tr>
+<tr><td>32. Orocó</td></tr>
+<tr><td>33. Ouricuri</td></tr>
+<tr><td>34. Parnamirim</td></tr>
+<tr><td>35. Petrolândia</td></tr>
+<tr><td>36. Petrolina</td></tr>
+<tr><td>37. Quixaba</td></tr>
+<tr><td>38. Salgueiro</td></tr>
+<tr><td>39. Santa Cruz</td></tr>
+<tr><td>40. Santa Cruz da Baixa Verde</td></tr>
+<tr><td>41. Santa Filomena</td></tr>
+<tr><td>42. Santa Maria da Boa Vista</td></tr>
+<tr><td>43. Santa Terezinha</td></tr>
+<tr><td>44. São José do Belmonte</td></tr>
+<tr><td>45. São José do Egito</td></tr>
+<tr><td>46. Serra Talhada</td></tr>
+<tr><td>47. Serrita</td></tr>
+<tr><td>48. Sertânia</td></tr>
+<tr><td>49. Solidão</td></tr>
+<tr><td>50. Tabira</td></tr>
+<tr><td>51. Tacaratu</td></tr>
+<tr><td>52. Terra Nova</td></tr>
+<tr><td>53. Trindade</td></tr>
+<tr><td>54. Triunfo</td></tr>
+<tr><td>55. Tuparetama</td></tr>
+<tr><td>56. Verdejante</td></tr>
+<tr><td colspan="2">Acrescidos municípios pelo Conv. ICMS 79/12, efeitos de 30.08.12. até 31.03.13.</td></tr>
+<tr><td></td><td>57. Agrestina</td></tr>
+<tr><td></td><td>58. Águas Belas</td></tr>
+<tr><td></td><td>59. Alagoinha</td></tr>
+<tr><td></td><td>60. Altino</td></tr>
+<tr><td></td><td>61. Angelim</td></tr>
+<tr><td></td><td>62. Belo Jardim</td></tr>
+<tr><td></td><td>63. Bezerros</td></tr>
+<tr><td></td><td>64. Bom Conselho</td></tr>
+<tr><td></td><td>65. Bom Jardim</td></tr>
+<tr><td></td><td>66. Brejão</td></tr>
+<tr><td></td><td>67. Brejão da Madre de Deus</td></tr>
+<tr><td></td><td>68. Buíque</td></tr>
+<tr><td></td><td>69. Cachoeirinha</td></tr>
+<tr><td></td><td>70. Caetés</td></tr>
+<tr><td></td><td>71. Calçado</td></tr>
+<tr><td></td><td>72. Canhotinho</td></tr>
+<tr><td></td><td>73. Capoeiras</td></tr>
+<tr><td></td><td>74. Caruaru</td></tr>
+<tr><td></td><td>75. Casinhas</td></tr>
+<tr><td></td><td>76. Correntes</td></tr>
+<tr><td></td><td>77. Cumaru</td></tr>
+<tr><td></td><td>78. Cupira</td></tr>
+<tr><td></td><td>79. Frei Miguelinho</td></tr>
+<tr><td></td><td>80. Garanhuns</td></tr>
+<tr><td></td><td>81. Iati</td></tr>
+<tr><td></td><td>82. Ibirajuba</td></tr>
+<tr><td></td><td>83. Itaíba</td></tr>
+<tr><td></td><td>84. Jataúba</td></tr>
+<tr><td></td><td>85. Jucati</td></tr>
+<tr><td></td><td>86. Jupi</td></tr>
+<tr><td></td><td>87. Jurema</td></tr>
+<tr><td></td><td>88. Lagoa do Ouro</td></tr>
+<tr><td></td><td>89. Lajedo</td></tr>
+<tr><td></td><td>90. Orobó</td></tr>
+<tr><td></td><td>91. Panelas</td></tr>
+<tr><td></td><td>92. Paranatama</td></tr>
+<tr><td></td><td>93. Passira</td></tr>
+<tr><td></td><td>94. Pedra</td></tr>
+<tr><td></td><td>95. Pesqueira</td></tr>
+<tr><td></td><td>96. Poção</td></tr>
+<tr><td></td><td>97. Riacho das Almas</td></tr>
+<tr><td></td><td>98. Salgadinho</td></tr>
+<tr><td></td><td>99. Saloá</td></tr>
+<tr><td></td><td>100. Sanharó</td></tr>
+<tr><td></td><td>101. Santa Cruz do Capibaribe</td></tr>
+<tr><td></td><td>102. Santa Maria do Cambucá</td></tr>
+<tr><td></td><td>103. São Bento do Una</td></tr>
+<tr><td></td><td>104. São Caetano</td></tr>
+<tr><td></td><td>105. São João</td></tr>
+<tr><td></td><td>106. Surubim</td></tr>
+<tr><td></td><td>107. Tacaimbó</td></tr>
+<tr><td></td><td>108. Taquaritinga do Norte</td></tr>
+<tr><td></td><td>109. Terezinha</td></tr>
+<tr><td></td><td>110. Tupanatinga</td></tr>
+<tr><td></td><td>111. Venturosa</td></tr>
+<tr><td></td><td>112. Vertentes</td></tr>
+</table>
 
 RETIFICAÇÃO
 
@@ -91,7 +1915,250 @@ No Anexo Único ao Convênio ICMS 54/12, de 25 de maio de 2012, publicado no DOU
 
 **onde se lê:** “
 
-<table><tbody><tr><td colspan="2"> <p>Ceará</p> <p>- Decreto nº , de    </p> <p>- Vigente até .</p> </td> <td colspan="2"> <p>  </p><p></p> </td> </tr><tr><td colspan="3"> <p>“,</p> <p><strong> leia-se: </strong> “</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2" rowspan="168"> <p>Ceará</p> <p>- Decreto nº 30.922, de 28 de maio de 2012</p> <p>- Vigente até 29.08.2012</p> </td> <td colspan="2"> <p>1. Abaiara</p> </td> </tr><tr><td colspan="2"> <p>2. Acarape</p> </td> </tr><tr><td colspan="2"> <p>3. Acarau</p> </td> </tr><tr><td colspan="2"> <p>4. Acopiara</p> </td> </tr><tr><td colspan="2"> <p>5. Aiuaba</p> </td> </tr><tr><td colspan="2"> <p>6. Alcântaras</p> </td> </tr><tr><td colspan="2"> <p>7. Altaneira</p> </td> </tr><tr><td colspan="2"> <p>8. Alto Santo</p> </td> </tr><tr><td colspan="2"> <p>9. Amontada</p> </td> </tr><tr><td colspan="2"> <p>10. Antonina do Norte</p> </td> </tr><tr><td colspan="2"> <p>11. Apuiarés</p> </td> </tr><tr><td colspan="2"> <p>12. Aracati</p> </td> </tr><tr><td colspan="2"> <p>13. Aracoiaba</p> </td> </tr><tr><td colspan="2"> <p>14. Ararendá</p> </td> </tr><tr><td colspan="2"> <p>15. Araripe</p> </td> </tr><tr><td colspan="2"> <p>16. Aratuba</p> </td> </tr><tr><td colspan="2"> <p>17. Arneiroz</p> </td> </tr><tr><td colspan="2"> <p>18. Assaré</p> </td> </tr><tr><td colspan="2"> <p>19. Aurora</p> </td> </tr><tr><td colspan="2"> <p>20. Baixio</p> </td> </tr><tr><td colspan="2"> <p>21. Banabuiú</p> </td> </tr><tr><td colspan="2"> <p>22. Barreira</p> </td> </tr><tr><td colspan="2"> <p>23. Barro</p> </td> </tr><tr><td colspan="2"> <p>24. Barroquinha</p> </td> </tr><tr><td colspan="2"> <p>25. Baturité</p> </td> </tr><tr><td colspan="2"> <p>26. Beberibe</p> </td> </tr><tr><td colspan="2"> <p>27. Bela Cruz</p> </td> </tr><tr><td colspan="2"> <p>28. Boa Viagem</p> </td> </tr><tr><td colspan="2"> <p>29. Brejo Santo</p> </td> </tr><tr><td colspan="2"> <p>30. Camocim</p> </td> </tr><tr><td colspan="2"> <p>31. Campos Sales</p> </td> </tr><tr><td colspan="2"> <p>32. Canindé</p> </td> </tr><tr><td colspan="2"> <p>33. Capistrano</p> </td> </tr><tr><td colspan="2"> <p>34. Caridade</p> </td> </tr><tr><td colspan="2"> <p>35. Cariré</p> </td> </tr><tr><td colspan="2"> <p>36. Caririaçu</p> </td> </tr><tr><td colspan="2"> <p>37. Cariús</p> </td> </tr><tr><td colspan="2"> <p>38. Carnaubal</p> </td> </tr><tr><td colspan="2"> <p>39. Catarina</p> </td> </tr><tr><td colspan="2"> <p>40. Catunda</p> </td> </tr><tr><td colspan="2"> <p>41. Cedro</p> </td> </tr><tr><td colspan="2"> <p>42. Chaval</p> </td> </tr><tr><td colspan="2"> <p>43. Choró</p> </td> </tr><tr><td colspan="2"> <p>44. Coreaú</p> </td> </tr><tr><td colspan="2"> <p>45. Crateús</p> </td> </tr><tr><td colspan="2"> <p>46. Crato</p> </td> </tr><tr><td colspan="2"> <p>47. Croatá</p> </td> </tr><tr><td colspan="2"> <p>48. Cruz</p> </td> </tr><tr><td colspan="2"> <p>49. Dep. Irapuan Pinheiro</p> </td> </tr><tr><td colspan="2"> <p>50. Ererê</p> </td> </tr><tr><td colspan="2"> <p>51. Farias Brito</p> </td> </tr><tr><td colspan="2"> <p>52. Forquilha</p> </td> </tr><tr><td colspan="2"> <p>53. Fortim</p> </td> </tr><tr><td colspan="2"> <p>54. Frecheirinha</p> </td> </tr><tr><td colspan="2"> <p>55. General Sampaio</p> </td> </tr><tr><td colspan="2"> <p>56. Graça</p> </td> </tr><tr><td colspan="2"> <p>57. Granja</p> </td> </tr><tr><td colspan="2"> <p>58. Granjeiro</p> </td> </tr><tr><td colspan="2"> <p>59. Groaíras</p> </td> </tr><tr><td colspan="2"> <p>60. Guaiuba</p> </td> </tr><tr><td colspan="2"> <p>61. Guaraciaba do Norte</p> </td> </tr><tr><td colspan="2"> <p>62. Hidrolândia</p> </td> </tr><tr><td colspan="2"> <p>63. Ibaretama</p> </td> </tr><tr><td colspan="2"> <p>64. Ibiapina</p> </td> </tr><tr><td colspan="2"> <p>65. Ibicuitinga</p> </td> </tr><tr><td colspan="2"> <p>66. Icó</p> </td> </tr><tr><td colspan="2"> <p>67. Iguatu</p> </td> </tr><tr><td colspan="2"> <p>68. Independência</p> </td> </tr><tr><td colspan="2"> <p>69. Ipaporanga</p> </td> </tr><tr><td colspan="2"> <p>70. Ipaumirim</p> </td> </tr><tr><td colspan="2"> <p>71. Ipu</p> </td> </tr><tr><td colspan="2"> <p>72. Ipueiras</p> </td> </tr><tr><td colspan="2"> <p>73. Iracema</p> </td> </tr><tr><td colspan="2"> <p>74. Irauçuba</p> </td> </tr><tr><td colspan="2"> <p>75. Itaiçaba</p> </td> </tr><tr><td colspan="2"> <p>76. Itapajé</p> </td> </tr><tr><td colspan="2"> <p>77. Itapipoca</p> </td> </tr><tr><td colspan="2"> <p>78. Itapiúna</p> </td> </tr><tr><td colspan="2"> <p>79. Itarema</p> </td> </tr><tr><td colspan="2"> <p>80. Itatira</p> </td> </tr><tr><td colspan="2"> <p>81. Jaguaretama</p> </td> </tr><tr><td colspan="2"> <p>82. Jaguaribara</p> </td> </tr><tr><td colspan="2"> <p>83. Jaguaribe</p> </td> </tr><tr><td colspan="2"> <p>84. Jaguaruana</p> </td> </tr><tr><td colspan="2"> <p>85. Jardim</p> </td> </tr><tr><td colspan="2"> <p>86. Jati</p> </td> </tr><tr><td colspan="2"> <p>87. Jijoca de Jericoacoara</p> </td> </tr><tr><td colspan="2"> <p>88. Jucás</p> </td> </tr><tr><td colspan="2"> <p>89. Lavras da Mangabeira</p> </td> </tr><tr><td colspan="2"> <p>90. Limoeiro do Norte</p> </td> </tr><tr><td colspan="2"> <p>91. Madalena</p> </td> </tr><tr><td colspan="2"> <p>92. Maranguape</p> </td> </tr><tr><td colspan="2"> <p>93. Marco</p> </td> </tr><tr><td colspan="2"> <p>94. Martinópole</p> </td> </tr><tr><td colspan="2"> <p>95. Massapê</p> </td> </tr><tr><td colspan="2"> <p>96. Mauriti</p> </td> </tr><tr><td colspan="2"> <p>97. Meruoca</p> </td> </tr><tr><td colspan="2"> <p>98. Milagres</p> </td> </tr><tr><td colspan="2"> <p>99. Milhã</p> </td> </tr><tr><td colspan="2"> <p>100. Miraíma</p> </td> </tr><tr><td colspan="2"> <p>101. Missão velha</p> </td> </tr><tr><td colspan="2"> <p>102. Mombaça</p> </td> </tr><tr><td colspan="2"> <p>103. Monsenhor Tabosa</p> </td> </tr><tr><td colspan="2"> <p>104. Morada Nova</p> </td> </tr><tr><td colspan="2"> <p>105. Moraujo</p> </td> </tr><tr><td colspan="2"> <p>106. Morrinhos</p> </td> </tr><tr><td colspan="2"> <p>107. Mucambo</p> </td> </tr><tr><td colspan="2"> <p>108. Mulungu</p> </td> </tr><tr><td colspan="2"> <p>109. Nova Olinda</p> </td> </tr><tr><td colspan="2"> <p>110. Nova Russas</p> </td> </tr><tr><td colspan="2"> <p>111. Novo Oriente</p> </td> </tr><tr><td colspan="2"> <p>112. Ocara</p> </td> </tr><tr><td colspan="2"> <p>113. Orós</p> </td> </tr><tr><td colspan="2"> <p>114. Pacajus</p> </td> </tr><tr><td colspan="2"> <p>115. Pacujá</p> </td> </tr><tr><td colspan="2"> <p>116. Palhano</p> </td> </tr><tr><td colspan="2"> <p>117. Palmácia</p> </td> </tr><tr><td colspan="2"> <p>118. Paracuru</p> </td> </tr><tr><td colspan="2"> <p>119. Paraipaba</p> </td> </tr><tr><td colspan="2"> <p>120. Parambu</p> </td> </tr><tr><td colspan="2"> <p>121. Paramoti</p> </td> </tr><tr><td colspan="2"> <p>122. Pedra Branca</p> </td> </tr><tr><td colspan="2"> <p>123. Penaforte</p> </td> </tr><tr><td colspan="2"> <p>124. Pentecoste</p> </td> </tr><tr><td colspan="2"> <p>125. Pereiro</p> </td> </tr><tr><td colspan="2"> <p>126. Pindoretama</p> </td> </tr><tr><td colspan="2"> <p>127. Poranga</p> </td> </tr><tr><td colspan="2"> <p>128. Piquet Carneiro</p> </td> </tr><tr><td colspan="2"> <p>129. Pires Ferreira</p> </td> </tr><tr><td colspan="2"> <p>130. Porteiras</p> </td> </tr><tr><td colspan="2"> <p>131. Potengi</p> </td> </tr><tr><td colspan="2"> <p>132. Potiretama</p> </td> </tr><tr><td colspan="2"> <p>133. Quiterianópolis</p> </td> </tr><tr><td colspan="2"> <p>134. Quixadá</p> </td> </tr><tr><td colspan="2"> <p>135. Quixelô</p> </td> </tr><tr><td colspan="2"> <p>136. Quixeramobim</p> </td> </tr><tr><td colspan="2"> <p>137. Quixeré</p> </td> </tr><tr><td colspan="2"> <p>138. Redenção</p> </td> </tr><tr><td colspan="2"> <p>139. Reriutaba</p> </td> </tr><tr><td colspan="2"> <p>140. Russas</p> </td> </tr><tr><td colspan="2"> <p>141. Saboeiro</p> </td> </tr><tr><td colspan="2"> <p>142. Salitre</p> </td> </tr><tr><td colspan="2"> <p>143. Santa Quitéria</p> </td> </tr><tr><td colspan="2"> <p>144. Santana do Acaraú</p> </td> </tr><tr><td colspan="2"> <p>145. Santana do Cariri</p> </td> </tr><tr><td colspan="2"> <p>146. São Benedito</p> </td> </tr><tr><td colspan="2"> <p>147. São Gonçalo do Amarante</p> </td> </tr><tr><td colspan="2"> <p>148. São João do Jaguaribe</p> </td> </tr><tr><td colspan="2"> <p>149. São Luís do Curu</p> </td> </tr><tr><td colspan="2"> <p>150. Senador Pompeu</p> </td> </tr><tr><td colspan="2"> <p>151. Senador Sá</p> </td> </tr><tr><td colspan="2"> <p>152. Sobral</p> </td> </tr><tr><td colspan="2"> <p>153. Solonópole</p> </td> </tr><tr><td colspan="2"> <p>154. Tabuleiro do Norte</p> </td> </tr><tr><td colspan="2"> <p>155. Tamboril</p> </td> </tr><tr><td colspan="2"> <p>156. Tarrafas</p> </td> </tr><tr><td colspan="2"> <p>157. Tauá</p> </td> </tr><tr><td colspan="2"> <p>158. Tejuçuoca</p> </td> </tr><tr><td colspan="2"> <p>159. Tianguá</p> </td> </tr><tr><td colspan="2"> <p>160. Trairi</p> </td> </tr><tr><td colspan="2"> <p>161. Tururu</p> </td> </tr><tr><td colspan="2"> <p>162. Ubajara</p> </td> </tr><tr><td colspan="2"> <p>163. Umari</p> </td> </tr><tr><td colspan="2"> <p>164. Umirim</p> </td> </tr><tr><td colspan="2"> <p>165. Uruoca</p> </td> </tr><tr><td colspan="2"> <p>166. Varjota</p> </td> </tr><tr><td colspan="2"> <p>167. Várzea Alegre</p> </td> </tr><tr><td colspan="2"> <p>168. Viçosa do Ceará</p> </td> </tr><tr><td colspan="2"> <p>“;</p> <p><strong> onde se lê: </strong> “</p> </td> <td> <p>  </p><p></p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>Minas Gerais</p> <p>- Decreto nº , de</p> <p>- Vigente até .2012</p> </td> <td colspan="2"> <p>  </p><p></p> </td> </tr><tr><td colspan="2"> <p>;</p> <p><strong> leia-se: </strong> “</p> </td> <td> <p>  </p><p></p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p>Minas Gerais</p> </td> <td colspan="2" rowspan="2"> <p>  </p><p></p> </td> </tr><tr><td> <p>Decreto nº</p> </td> <td> <p>    Vigente até.</p> </td> </tr><tr><td> <p>225 - 10/04/12</p> </td> <td> <p>12/jun/12</p> </td> <td colspan="2"> <p>1. Berilo</p> </td> </tr><tr><td> <p>214 - 2/4/2012</p> </td> <td> <p>13/jun/12</p> </td> <td colspan="2"> <p>2. Berizal</p> </td> </tr><tr><td> <p>337-29/05/12</p> </td> <td> <p>10/jul/12</p> </td> <td colspan="2"> <p>3. Brasília de Minas</p> </td> </tr><tr><td> <p>293 - 8/05/12</p> </td> <td> <p>05/jun/12</p> </td> <td colspan="2"> <p>4. Campo Azul</p> </td> </tr><tr><td> <p>255 - 20/04/12</p> </td> <td> <p>14/jun/12</p> </td> <td colspan="2"> <p>5. Carbonita</p> </td> </tr><tr><td> <p>196-29/03/12</p> </td> <td> <p>05/jun/12</p> </td> <td colspan="2"> <p>6. Chapada do Norte</p> </td> </tr><tr><td> <p>195-29/03/12</p> </td> <td> <p>12/jun/12</p> </td> <td colspan="2"> <p>7. Chapada Gaúcha</p> </td> </tr><tr><td> <p>329-29/05/12</p> </td> <td> <p>03/ago/12</p> </td> <td colspan="2"> <p>8. Comercinho</p> </td> </tr><tr><td> <p>256 - 20/04/12</p> </td> <td> <p>19/jun/12</p> </td> <td colspan="2"> <p>9. Cônego Marinho</p> </td> </tr><tr><td> <p>272-25/04/12</p> </td> <td> <p>06/jun/12</p> </td> <td colspan="2"> <p>10. Coronel Murta</p> </td> </tr><tr><td> <p>228 - 10/4/12</p> </td> <td> <p>06/jun/12</p> </td> <td colspan="2"> <p>11. Engenheiro Navarro</p> </td> </tr><tr><td> <p>294 - 08/05/12</p> </td> <td> <p>19/jun/12</p> </td> <td colspan="2"> <p>12. Francisco Badaró</p> </td> </tr><tr><td> <p>335-29/05/12</p> </td> <td> <p>04/ago/12</p> </td> <td colspan="2"> <p>13. Fruta de Leite</p> </td> </tr><tr><td> <p>198-29/03/12</p> </td> <td> <p>06/jun/12</p> </td> <td colspan="2"> <p>14. Grão Mogol</p> </td> </tr><tr><td> <p>258 - 20/04/12</p> </td> <td> <p>15/jun/12</p> </td> <td colspan="2"> <p>15. Guaraciama</p> </td> </tr><tr><td> <p>229 - 10/4/12</p> </td> <td> <p>16/jun/12</p> </td> <td colspan="2"> <p>16. Ibiaí</p> </td> </tr><tr><td> <p>230 - 10/4/12</p> </td> <td> <p>05/jun/12</p> </td> <td colspan="2"> <p>17. Ibiracatu</p> </td> </tr><tr><td> <p>215 - 2/4/2012</p> </td> <td> <p>05/jun/12</p> </td> <td colspan="2"> <p>18. Itacarambi</p> </td> </tr><tr><td> <p>200 -29/03/12</p> </td> <td> <p>06/jun/12</p> </td> <td colspan="2"> <p>19. Itamarandiba</p> </td> </tr><tr><td> <p>232 - 10/4/12</p> </td> <td> <p>26/jun/12</p> </td> <td colspan="2"> <p>20. Jaíba</p> </td> </tr><tr><td> <p> 334-29/05/12 </p><p></p>  </td> <td> <p> 02/ago/12 </p><p></p>  </td> <td colspan="2"> <p> 21. Janaúba </p><p></p>  </td> </tr><tr><td> <p> 216 - 2/4/2012 </p><p></p>  </td> <td> <p> 09/jun/12 </p><p></p>  </td> <td colspan="2"> <p>22. Jenipapo de Minas</p> </td> </tr><tr><td> <p>233 - 10/4/12</p> </td> <td> <p>09/jun/12</p> </td> <td colspan="2"> <p>23. Lontra</p> </td> </tr><tr><td> <p>280-2/05/12</p> </td> <td> <p>08/jul/12</p> </td> <td colspan="2"> <p>24. Luislândia</p> </td> </tr><tr><td> <p>183-23/03/12</p> </td> <td> <p>09/jun/12</p> </td> <td colspan="2"> <p>25. Manga</p> </td> </tr><tr><td> <p>295-08/05/12</p> </td> <td> <p>15/jun/12</p> </td> <td colspan="2"> <p>26. Matias Cardoso</p> </td> </tr><tr><td> <p>234 - 10/4/12</p> </td> <td> <p>06/jun/12</p> </td> <td colspan="2"> <p>27. Mirabela</p> </td> </tr><tr><td> <p>259 - 20/4/12</p> </td> <td> <p>12/jun/12</p> </td> <td colspan="2"> <p>28. Montezuma</p> </td> </tr><tr><td> <p>260 - 20/04/12</p> </td> <td> <p>04/jul/12</p> </td> <td colspan="2"> <p>29. Ninheira</p> </td> </tr><tr><td> <p>331-29/05/12</p> </td> <td> <p>22/jun/12</p> </td> <td colspan="2"> <p>30. Padre Carvalho</p> </td> </tr><tr><td> <p>236 - 10/4/12</p> </td> <td> <p>19/jun/12</p> </td> <td colspan="2"> <p>31. Pai Pedro</p> </td> </tr><tr><td> <p>262- 20/04/12    </p> </td> <td> <p>05/jun/12</p> </td> <td colspan="2"> <p>32. Ponto dos Volantes</p> </td> </tr><tr><td> <p>296- 08/05/12</p> </td> <td> <p>16/jun/12</p> </td> <td colspan="2"> <p>33. Riacho dos Machados</p> </td> </tr><tr><td> <p>274-25/04/12</p> </td> <td> <p>22/jun/12</p> </td> <td colspan="2"> <p>34. Santa Fé de Minas</p> </td> </tr><tr><td> <p>285-02/05/12</p> </td> <td> <p>16/jun/12</p> </td> <td colspan="2"> <p>35. São Francisco</p> </td> </tr><tr><td> <p>336-29/05/12</p> </td> <td> <p>12/jul/12</p> </td> <td colspan="2"> <p>36. São João da Ponte</p> </td> </tr><tr><td> <p>219 - 2/4/2012</p> </td> <td> <p>09/jun/12</p> </td> <td colspan="2"> <p>37. Taiobeiras</p> </td> </tr><tr><td> <p>328-29/05/12</p> </td> <td> <p>05/jul/12</p> </td> <td colspan="2"> <p>38. Turmalina</p> </td> </tr><tr><td> <p>239 -10/4/12</p> </td> <td> <p>22/jun/12</p> </td> <td colspan="2"> <p>39. Ubaí</p> </td> </tr><tr><td> <p>205 - 29/03/12</p> </td> <td> <p>19/jun/12</p> </td> <td colspan="2"> <p>40. Vargem Grande do Rio Pardo</p> </td> </tr><tr><td> <p>330-29/05/12</p> </td> <td> <p>16/jun/12</p> </td> <td colspan="2"> <p>41. Varzelândia</p> </td> </tr><tr><td colspan="2"> <p>  </p><p></p> <p><strong> Onde se lê: </strong> ”</p> </td> <td> <p>  </p><p></p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2" rowspan="3"> <p>Rio Grande do Norte</p> <p>- Decreto nº 22.637, de 11 de abril de 2012</p> <p>- Vigente até 10 de agosto de 2012, prorrogável até 10 de novembro de 2012</p> </td> <td colspan="2"> <p>1. Acari ...</p> </td> </tr><tr><td colspan="2"> <p>...</p> </td> </tr><tr><td colspan="2"> <p>139. Viçosa “</p> </td> </tr><tr><td colspan="3"> <p>“</p> <p><strong> leia-se: </strong> “</p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2" rowspan="3"> <p>Rio Grande do Norte</p> <p>- Decreto nº 22.637, de 11 de abril de 2012</p> <p>- Vigente até 10 de agosto de 2012, prorrogável até 10 de novembro de 2012</p> </td> <td colspan="2"> <p>1. Acari ...</p> </td> </tr><tr><td colspan="2"> <p>...</p> </td> </tr><tr><td colspan="2"> <p>139. Viçosa</p> </td> </tr><tr><td colspan="2" rowspan="18"> <p>Sergipe</p> <p>- Decreto nº 28.476, de 17 de abril de 2012.</p> <p>- Vigente até 31.12.2012.</p> </td> <td colspan="2"> <p>1. Canindé de São Francisco</p> </td> </tr><tr><td colspan="2"> <p>2. Carira</p> </td> </tr><tr><td colspan="2"> <p>3. Frei Paulo</p> </td> </tr><tr><td colspan="2"> <p>4. Gararu</p> </td> </tr><tr><td colspan="2"> <p>5. Graccho Cardoso</p> </td> </tr><tr><td colspan="2"> <p>6. Itabi</p> </td> </tr><tr><td colspan="2"> <p>7. Monte Alegre</p> </td> </tr><tr><td colspan="2"> <p>8. Nossa Senhora Aparecida</p> </td> </tr><tr><td colspan="2"> <p>9. Nossa Senhora da Glória</p> </td> </tr><tr><td colspan="2"> <p>10. Nossa Senhora de Lourdes</p> </td> </tr><tr><td colspan="2"> <p>11. Pedra Mole</p> </td> </tr><tr><td colspan="2"> <p>12. Pinhão</p> </td> </tr><tr><td colspan="2"> <p>13. Poço redondo</p> </td> </tr><tr><td colspan="2"> <p>14. Poço verde</p> </td> </tr><tr><td colspan="2"> <p>15. Porto da Folha</p> </td> </tr><tr><td colspan="2"> <p>16. São Miguel do Aleixo</p> </td> </tr><tr><td colspan="2"> <p>17. Tobias Barreto</p> </td> </tr><tr><td colspan="2"> <p>18. Tomar do Geru”</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Ceará<br>- Decreto nº , de<br>- Vigente até .</td><td colspan="2"></td></tr>
+<tr><td colspan="3">“,<br><strong>leia-se:</strong> “</td><td></td></tr>
+<tr><td colspan="2" rowspan="168">Ceará<br>- Decreto nº 30.922, de 28 de maio de 2012<br>- Vigente até 29.08.2012</td><td colspan="2">1. Abaiara</td></tr>
+<tr><td colspan="2">2. Acarape</td></tr>
+<tr><td colspan="2">3. Acarau</td></tr>
+<tr><td colspan="2">4. Acopiara</td></tr>
+<tr><td colspan="2">5. Aiuaba</td></tr>
+<tr><td colspan="2">6. Alcântaras</td></tr>
+<tr><td colspan="2">7. Altaneira</td></tr>
+<tr><td colspan="2">8. Alto Santo</td></tr>
+<tr><td colspan="2">9. Amontada</td></tr>
+<tr><td colspan="2">10. Antonina do Norte</td></tr>
+<tr><td colspan="2">11. Apuiarés</td></tr>
+<tr><td colspan="2">12. Aracati</td></tr>
+<tr><td colspan="2">13. Aracoiaba</td></tr>
+<tr><td colspan="2">14. Ararendá</td></tr>
+<tr><td colspan="2">15. Araripe</td></tr>
+<tr><td colspan="2">16. Aratuba</td></tr>
+<tr><td colspan="2">17. Arneiroz</td></tr>
+<tr><td colspan="2">18. Assaré</td></tr>
+<tr><td colspan="2">19. Aurora</td></tr>
+<tr><td colspan="2">20. Baixio</td></tr>
+<tr><td colspan="2">21. Banabuiú</td></tr>
+<tr><td colspan="2">22. Barreira</td></tr>
+<tr><td colspan="2">23. Barro</td></tr>
+<tr><td colspan="2">24. Barroquinha</td></tr>
+<tr><td colspan="2">25. Baturité</td></tr>
+<tr><td colspan="2">26. Beberibe</td></tr>
+<tr><td colspan="2">27. Bela Cruz</td></tr>
+<tr><td colspan="2">28. Boa Viagem</td></tr>
+<tr><td colspan="2">29. Brejo Santo</td></tr>
+<tr><td colspan="2">30. Camocim</td></tr>
+<tr><td colspan="2">31. Campos Sales</td></tr>
+<tr><td colspan="2">32. Canindé</td></tr>
+<tr><td colspan="2">33. Capistrano</td></tr>
+<tr><td colspan="2">34. Caridade</td></tr>
+<tr><td colspan="2">35. Cariré</td></tr>
+<tr><td colspan="2">36. Caririaçu</td></tr>
+<tr><td colspan="2">37. Cariús</td></tr>
+<tr><td colspan="2">38. Carnaubal</td></tr>
+<tr><td colspan="2">39. Catarina</td></tr>
+<tr><td colspan="2">40. Catunda</td></tr>
+<tr><td colspan="2">41. Cedro</td></tr>
+<tr><td colspan="2">42. Chaval</td></tr>
+<tr><td colspan="2">43. Choró</td></tr>
+<tr><td colspan="2">44. Coreaú</td></tr>
+<tr><td colspan="2">45. Crateús</td></tr>
+<tr><td colspan="2">46. Crato</td></tr>
+<tr><td colspan="2">47. Croatá</td></tr>
+<tr><td colspan="2">48. Cruz</td></tr>
+<tr><td colspan="2">49. Dep. Irapuan Pinheiro</td></tr>
+<tr><td colspan="2">50. Ererê</td></tr>
+<tr><td colspan="2">51. Farias Brito</td></tr>
+<tr><td colspan="2">52. Forquilha</td></tr>
+<tr><td colspan="2">53. Fortim</td></tr>
+<tr><td colspan="2">54. Frecheirinha</td></tr>
+<tr><td colspan="2">55. General Sampaio</td></tr>
+<tr><td colspan="2">56. Graça</td></tr>
+<tr><td colspan="2">57. Granja</td></tr>
+<tr><td colspan="2">58. Granjeiro</td></tr>
+<tr><td colspan="2">59. Groaíras</td></tr>
+<tr><td colspan="2">60. Guaiuba</td></tr>
+<tr><td colspan="2">61. Guaraciaba do Norte</td></tr>
+<tr><td colspan="2">62. Hidrolândia</td></tr>
+<tr><td colspan="2">63. Ibaretama</td></tr>
+<tr><td colspan="2">64. Ibiapina</td></tr>
+<tr><td colspan="2">65. Ibicuitinga</td></tr>
+<tr><td colspan="2">66. Icó</td></tr>
+<tr><td colspan="2">67. Iguatu</td></tr>
+<tr><td colspan="2">68. Independência</td></tr>
+<tr><td colspan="2">69. Ipaporanga</td></tr>
+<tr><td colspan="2">70. Ipaumirim</td></tr>
+<tr><td colspan="2">71. Ipu</td></tr>
+<tr><td colspan="2">72. Ipueiras</td></tr>
+<tr><td colspan="2">73. Iracema</td></tr>
+<tr><td colspan="2">74. Irauçuba</td></tr>
+<tr><td colspan="2">75. Itaiçaba</td></tr>
+<tr><td colspan="2">76. Itapajé</td></tr>
+<tr><td colspan="2">77. Itapipoca</td></tr>
+<tr><td colspan="2">78. Itapiúna</td></tr>
+<tr><td colspan="2">79. Itarema</td></tr>
+<tr><td colspan="2">80. Itatira</td></tr>
+<tr><td colspan="2">81. Jaguaretama</td></tr>
+<tr><td colspan="2">82. Jaguaribara</td></tr>
+<tr><td colspan="2">83. Jaguaribe</td></tr>
+<tr><td colspan="2">84. Jaguaruana</td></tr>
+<tr><td colspan="2">85. Jardim</td></tr>
+<tr><td colspan="2">86. Jati</td></tr>
+<tr><td colspan="2">87. Jijoca de Jericoacoara</td></tr>
+<tr><td colspan="2">88. Jucás</td></tr>
+<tr><td colspan="2">89. Lavras da Mangabeira</td></tr>
+<tr><td colspan="2">90. Limoeiro do Norte</td></tr>
+<tr><td colspan="2">91. Madalena</td></tr>
+<tr><td colspan="2">92. Maranguape</td></tr>
+<tr><td colspan="2">93. Marco</td></tr>
+<tr><td colspan="2">94. Martinópole</td></tr>
+<tr><td colspan="2">95. Massapê</td></tr>
+<tr><td colspan="2">96. Mauriti</td></tr>
+<tr><td colspan="2">97. Meruoca</td></tr>
+<tr><td colspan="2">98. Milagres</td></tr>
+<tr><td colspan="2">99. Milhã</td></tr>
+<tr><td colspan="2">100. Miraíma</td></tr>
+<tr><td colspan="2">101. Missão velha</td></tr>
+<tr><td colspan="2">102. Mombaça</td></tr>
+<tr><td colspan="2">103. Monsenhor Tabosa</td></tr>
+<tr><td colspan="2">104. Morada Nova</td></tr>
+<tr><td colspan="2">105. Moraujo</td></tr>
+<tr><td colspan="2">106. Morrinhos</td></tr>
+<tr><td colspan="2">107. Mucambo</td></tr>
+<tr><td colspan="2">108. Mulungu</td></tr>
+<tr><td colspan="2">109. Nova Olinda</td></tr>
+<tr><td colspan="2">110. Nova Russas</td></tr>
+<tr><td colspan="2">111. Novo Oriente</td></tr>
+<tr><td colspan="2">112. Ocara</td></tr>
+<tr><td colspan="2">113. Orós</td></tr>
+<tr><td colspan="2">114. Pacajus</td></tr>
+<tr><td colspan="2">115. Pacujá</td></tr>
+<tr><td colspan="2">116. Palhano</td></tr>
+<tr><td colspan="2">117. Palmácia</td></tr>
+<tr><td colspan="2">118. Paracuru</td></tr>
+<tr><td colspan="2">119. Paraipaba</td></tr>
+<tr><td colspan="2">120. Parambu</td></tr>
+<tr><td colspan="2">121. Paramoti</td></tr>
+<tr><td colspan="2">122. Pedra Branca</td></tr>
+<tr><td colspan="2">123. Penaforte</td></tr>
+<tr><td colspan="2">124. Pentecoste</td></tr>
+<tr><td colspan="2">125. Pereiro</td></tr>
+<tr><td colspan="2">126. Pindoretama</td></tr>
+<tr><td colspan="2">127. Poranga</td></tr>
+<tr><td colspan="2">128. Piquet Carneiro</td></tr>
+<tr><td colspan="2">129. Pires Ferreira</td></tr>
+<tr><td colspan="2">130. Porteiras</td></tr>
+<tr><td colspan="2">131. Potengi</td></tr>
+<tr><td colspan="2">132. Potiretama</td></tr>
+<tr><td colspan="2">133. Quiterianópolis</td></tr>
+<tr><td colspan="2">134. Quixadá</td></tr>
+<tr><td colspan="2">135. Quixelô</td></tr>
+<tr><td colspan="2">136. Quixeramobim</td></tr>
+<tr><td colspan="2">137. Quixeré</td></tr>
+<tr><td colspan="2">138. Redenção</td></tr>
+<tr><td colspan="2">139. Reriutaba</td></tr>
+<tr><td colspan="2">140. Russas</td></tr>
+<tr><td colspan="2">141. Saboeiro</td></tr>
+<tr><td colspan="2">142. Salitre</td></tr>
+<tr><td colspan="2">143. Santa Quitéria</td></tr>
+<tr><td colspan="2">144. Santana do Acaraú</td></tr>
+<tr><td colspan="2">145. Santana do Cariri</td></tr>
+<tr><td colspan="2">146. São Benedito</td></tr>
+<tr><td colspan="2">147. São Gonçalo do Amarante</td></tr>
+<tr><td colspan="2">148. São João do Jaguaribe</td></tr>
+<tr><td colspan="2">149. São Luís do Curu</td></tr>
+<tr><td colspan="2">150. Senador Pompeu</td></tr>
+<tr><td colspan="2">151. Senador Sá</td></tr>
+<tr><td colspan="2">152. Sobral</td></tr>
+<tr><td colspan="2">153. Solonópole</td></tr>
+<tr><td colspan="2">154. Tabuleiro do Norte</td></tr>
+<tr><td colspan="2">155. Tamboril</td></tr>
+<tr><td colspan="2">156. Tarrafas</td></tr>
+<tr><td colspan="2">157. Tauá</td></tr>
+<tr><td colspan="2">158. Tejuçuoca</td></tr>
+<tr><td colspan="2">159. Tianguá</td></tr>
+<tr><td colspan="2">160. Trairi</td></tr>
+<tr><td colspan="2">161. Tururu</td></tr>
+<tr><td colspan="2">162. Ubajara</td></tr>
+<tr><td colspan="2">163. Umari</td></tr>
+<tr><td colspan="2">164. Umirim</td></tr>
+<tr><td colspan="2">165. Uruoca</td></tr>
+<tr><td colspan="2">166. Varjota</td></tr>
+<tr><td colspan="2">167. Várzea Alegre</td></tr>
+<tr><td colspan="2">168. Viçosa do Ceará</td></tr>
+<tr><td colspan="2">“;<br><strong>onde se lê:</strong> “</td><td></td><td></td></tr>
+<tr><td colspan="2">Minas Gerais<br>- Decreto nº , de<br>- Vigente até .2012</td><td colspan="2"></td></tr>
+<tr><td colspan="2">;<br><strong>leia-se:</strong> “</td><td></td><td></td></tr>
+<tr><td colspan="2">Minas Gerais</td><td colspan="2" rowspan="2"></td></tr>
+<tr><td>Decreto nº</td><td>Vigente até.</td></tr>
+<tr><td>225 - 10/04/12</td><td>12/jun/12</td><td colspan="2">1. Berilo</td></tr>
+<tr><td>214 - 2/4/2012</td><td>13/jun/12</td><td colspan="2">2. Berizal</td></tr>
+<tr><td>337-29/05/12</td><td>10/jul/12</td><td colspan="2">3. Brasília de Minas</td></tr>
+<tr><td>293 - 8/05/12</td><td>05/jun/12</td><td colspan="2">4. Campo Azul</td></tr>
+<tr><td>255 - 20/04/12</td><td>14/jun/12</td><td colspan="2">5. Carbonita</td></tr>
+<tr><td>196-29/03/12</td><td>05/jun/12</td><td colspan="2">6. Chapada do Norte</td></tr>
+<tr><td>195-29/03/12</td><td>12/jun/12</td><td colspan="2">7. Chapada Gaúcha</td></tr>
+<tr><td>329-29/05/12</td><td>03/ago/12</td><td colspan="2">8. Comercinho</td></tr>
+<tr><td>256 - 20/04/12</td><td>19/jun/12</td><td colspan="2">9. Cônego Marinho</td></tr>
+<tr><td>272-25/04/12</td><td>06/jun/12</td><td colspan="2">10. Coronel Murta</td></tr>
+<tr><td>228 - 10/4/12</td><td>06/jun/12</td><td colspan="2">11. Engenheiro Navarro</td></tr>
+<tr><td>294 - 08/05/12</td><td>19/jun/12</td><td colspan="2">12. Francisco Badaró</td></tr>
+<tr><td>335-29/05/12</td><td>04/ago/12</td><td colspan="2">13. Fruta de Leite</td></tr>
+<tr><td>198-29/03/12</td><td>06/jun/12</td><td colspan="2">14. Grão Mogol</td></tr>
+<tr><td>258 - 20/04/12</td><td>15/jun/12</td><td colspan="2">15. Guaraciama</td></tr>
+<tr><td>229 - 10/4/12</td><td>16/jun/12</td><td colspan="2">16. Ibiaí</td></tr>
+<tr><td>230 - 10/4/12</td><td>05/jun/12</td><td colspan="2">17. Ibiracatu</td></tr>
+<tr><td>215 - 2/4/2012</td><td>05/jun/12</td><td colspan="2">18. Itacarambi</td></tr>
+<tr><td>200 -29/03/12</td><td>06/jun/12</td><td colspan="2">19. Itamarandiba</td></tr>
+<tr><td>232 - 10/4/12</td><td>26/jun/12</td><td colspan="2">20. Jaíba</td></tr>
+<tr><td>334-29/05/12</td><td>02/ago/12</td><td colspan="2">21. Janaúba</td></tr>
+<tr><td>216 - 2/4/2012</td><td>09/jun/12</td><td colspan="2">22. Jenipapo de Minas</td></tr>
+<tr><td>233 - 10/4/12</td><td>09/jun/12</td><td colspan="2">23. Lontra</td></tr>
+<tr><td>280-2/05/12</td><td>08/jul/12</td><td colspan="2">24. Luislândia</td></tr>
+<tr><td>183-23/03/12</td><td>09/jun/12</td><td colspan="2">25. Manga</td></tr>
+<tr><td>295-08/05/12</td><td>15/jun/12</td><td colspan="2">26. Matias Cardoso</td></tr>
+<tr><td>234 - 10/4/12</td><td>06/jun/12</td><td colspan="2">27. Mirabela</td></tr>
+<tr><td>259 - 20/4/12</td><td>12/jun/12</td><td colspan="2">28. Montezuma</td></tr>
+<tr><td>260 - 20/04/12</td><td>04/jul/12</td><td colspan="2">29. Ninheira</td></tr>
+<tr><td>331-29/05/12</td><td>22/jun/12</td><td colspan="2">30. Padre Carvalho</td></tr>
+<tr><td>236 - 10/4/12</td><td>19/jun/12</td><td colspan="2">31. Pai Pedro</td></tr>
+<tr><td>262- 20/04/12</td><td>05/jun/12</td><td colspan="2">32. Ponto dos Volantes</td></tr>
+<tr><td>296- 08/05/12</td><td>16/jun/12</td><td colspan="2">33. Riacho dos Machados</td></tr>
+<tr><td>274-25/04/12</td><td>22/jun/12</td><td colspan="2">34. Santa Fé de Minas</td></tr>
+<tr><td>285-02/05/12</td><td>16/jun/12</td><td colspan="2">35. São Francisco</td></tr>
+<tr><td>336-29/05/12</td><td>12/jul/12</td><td colspan="2">36. São João da Ponte</td></tr>
+<tr><td>219 - 2/4/2012</td><td>09/jun/12</td><td colspan="2">37. Taiobeiras</td></tr>
+<tr><td>328-29/05/12</td><td>05/jul/12</td><td colspan="2">38. Turmalina</td></tr>
+<tr><td>239 -10/4/12</td><td>22/jun/12</td><td colspan="2">39. Ubaí</td></tr>
+<tr><td>205 - 29/03/12</td><td>19/jun/12</td><td colspan="2">40. Vargem Grande do Rio Pardo</td></tr>
+<tr><td>330-29/05/12</td><td>16/jun/12</td><td colspan="2">41. Varzelândia</td></tr>
+<tr><td colspan="2"><strong>Onde se lê:</strong> ”</td><td></td><td></td></tr>
+<tr><td colspan="2" rowspan="3">Rio Grande do Norte<br>- Decreto nº 22.637, de 11 de abril de 2012<br>- Vigente até 10 de agosto de 2012, prorrogável até 10 de novembro de 2012</td><td colspan="2">1. Acari ...</td></tr>
+<tr><td colspan="2">...</td></tr>
+<tr><td colspan="2">139. Viçosa “</td></tr>
+<tr><td colspan="3">“<br><strong>leia-se:</strong> “</td><td></td></tr>
+<tr><td colspan="2" rowspan="3">Rio Grande do Norte<br>- Decreto nº 22.637, de 11 de abril de 2012<br>- Vigente até 10 de agosto de 2012, prorrogável até 10 de novembro de 2012</td><td colspan="2">1. Acari ...</td></tr>
+<tr><td colspan="2">...</td></tr>
+<tr><td colspan="2">139. Viçosa</td></tr>
+<tr><td colspan="2" rowspan="18">Sergipe<br>- Decreto nº 28.476, de 17 de abril de 2012.<br>- Vigente até 31.12.2012.</td><td colspan="2">1. Canindé de São Francisco</td></tr>
+<tr><td colspan="2">2. Carira</td></tr>
+<tr><td colspan="2">3. Frei Paulo</td></tr>
+<tr><td colspan="2">4. Gararu</td></tr>
+<tr><td colspan="2">5. Graccho Cardoso</td></tr>
+<tr><td colspan="2">6. Itabi</td></tr>
+<tr><td colspan="2">7. Monte Alegre</td></tr>
+<tr><td colspan="2">8. Nossa Senhora Aparecida</td></tr>
+<tr><td colspan="2">9. Nossa Senhora da Glória</td></tr>
+<tr><td colspan="2">10. Nossa Senhora de Lourdes</td></tr>
+<tr><td colspan="2">11. Pedra Mole</td></tr>
+<tr><td colspan="2">12. Pinhão</td></tr>
+<tr><td colspan="2">13. Poço redondo</td></tr>
+<tr><td colspan="2">14. Poço verde</td></tr>
+<tr><td colspan="2">15. Porto da Folha</td></tr>
+<tr><td colspan="2">16. São Miguel do Aleixo</td></tr>
+<tr><td colspan="2">17. Tobias Barreto</td></tr>
+<tr><td colspan="2">18. Tomar do Geru”</td></tr>
+</table>
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 
@@ -103,7 +2170,41 @@ No Anexo Único ao Convênio ICMS 54/12, de 25 de maio de 2012, publicado no DOU
 
 **onde se lê:** “
 
-<table><tbody><tr><td rowspan="3"> <p>Paraíba</p> <p>- Decreto nº 32.935, de 07 de maio de 2012</p> <p>- Vigente até 31.12. 2012</p> </td> <td colspan="2"> <p>1. Água Branca...</p> </td> </tr><tr><td colspan="2"> <p>...</p> </td> </tr><tr><td colspan="2"> <p>170. Zabelê “</p> </td> </tr><tr><td colspan="2"> <p>“</p> <p><strong> leia-se: </strong> “</p> </td> <td> <p> </p> </td> </tr><tr><td rowspan="3"> <p>Paraíba</p> <p>- Decreto nº 32.935, de 07 de maio de 2012</p> <p>- Vigente até 31.12. 2012</p> </td> <td colspan="2"> <p>1. Água Branca...</p> </td> </tr><tr><td colspan="2"> <p>...</p> </td> </tr><tr><td colspan="2"> <p>170. Zabelê “</p> </td> </tr><tr><td rowspan="25"> <p>- Decreto nº 32.984, de 28 de maio de 2012.</p> <p>- Vigente até 31.12. 2012</p> </td> <td colspan="2"> <p>Alagoa Grande</p> </td> </tr><tr><td colspan="2"> <p>Araçagi</p> </td> </tr><tr><td colspan="2"> <p>Areia</p> </td> </tr><tr><td colspan="2"> <p>Belém</p> </td> </tr><tr><td colspan="2"> <p>Caldas Brandão</p> </td> </tr><tr><td colspan="2"> <p>Capim</p> </td> </tr><tr><td colspan="2"> <p>Cuité de Mamanguape</p> </td> </tr><tr><td colspan="2"> <p>Duas Estradas</p> </td> </tr><tr><td colspan="2"> <p>Guarabira</p> </td> </tr><tr><td colspan="2"> <p>Gurinhem</p> </td> </tr><tr><td colspan="2"> <p>Mamanguape</p> </td> </tr><tr><td colspan="2"> <p>Matinhas</p> </td> </tr><tr><td colspan="2"> <p>Mulungu</p> </td> </tr><tr><td colspan="2"> <p>Pilar</p> </td> </tr><tr><td colspan="2"> <p>Pilões</p> </td> </tr><tr><td colspan="2"> <p>Pirpirituba</p> </td> </tr><tr><td colspan="2"> <p>Retiro - Pedro Régis</p> </td> </tr><tr><td colspan="2"> <p>Rio Tinto</p> </td> </tr><tr><td colspan="2"> <p>São José dos Ramos</p> </td> </tr><tr><td colspan="2"> <p>São Miguel de Itaipu</p> </td> </tr><tr><td colspan="2"> <p>Serra da Raiz</p> </td> </tr><tr><td colspan="2"> <p>Serra Redonda</p> </td> </tr><tr><td colspan="2"> <p>Sertãozinho</p> </td> </tr><tr><td colspan="2"> <p>Sobrado</p> </td> </tr><tr><td colspan="2"> <p>Lagoa de Dentro</p> </td> </tr><tr><td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td rowspan="3">Paraíba<br>- Decreto nº 32.935, de 07 de maio de 2012<br>- Vigente até 31.12. 2012</td><td colspan="2">1. Água Branca...</td></tr>
+<tr><td colspan="2">...</td></tr>
+<tr><td colspan="2">170. Zabelê “</td></tr>
+<tr><td colspan="2">“<br><strong>leia-se:</strong> “</td><td></td></tr>
+<tr><td rowspan="3">Paraíba<br>- Decreto nº 32.935, de 07 de maio de 2012<br>- Vigente até 31.12. 2012</td><td colspan="2">1. Água Branca...</td></tr>
+<tr><td colspan="2">...</td></tr>
+<tr><td colspan="2">170. Zabelê “</td></tr>
+<tr><td rowspan="25">- Decreto nº 32.984, de 28 de maio de 2012.<br>- Vigente até 31.12. 2012</td><td colspan="2">Alagoa Grande</td></tr>
+<tr><td colspan="2">Araçagi</td></tr>
+<tr><td colspan="2">Areia</td></tr>
+<tr><td colspan="2">Belém</td></tr>
+<tr><td colspan="2">Caldas Brandão</td></tr>
+<tr><td colspan="2">Capim</td></tr>
+<tr><td colspan="2">Cuité de Mamanguape</td></tr>
+<tr><td colspan="2">Duas Estradas</td></tr>
+<tr><td colspan="2">Guarabira</td></tr>
+<tr><td colspan="2">Gurinhem</td></tr>
+<tr><td colspan="2">Mamanguape</td></tr>
+<tr><td colspan="2">Matinhas</td></tr>
+<tr><td colspan="2">Mulungu</td></tr>
+<tr><td colspan="2">Pilar</td></tr>
+<tr><td colspan="2">Pilões</td></tr>
+<tr><td colspan="2">Pirpirituba</td></tr>
+<tr><td colspan="2">Retiro - Pedro Régis</td></tr>
+<tr><td colspan="2">Rio Tinto</td></tr>
+<tr><td colspan="2">São José dos Ramos</td></tr>
+<tr><td colspan="2">São Miguel de Itaipu</td></tr>
+<tr><td colspan="2">Serra da Raiz</td></tr>
+<tr><td colspan="2">Serra Redonda</td></tr>
+<tr><td colspan="2">Sertãozinho</td></tr>
+<tr><td colspan="2">Sobrado</td></tr>
+<tr><td colspan="2">Lagoa de Dentro</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 RETIFICAÇÃO
 
@@ -115,7 +2216,54 @@ No Anexo Único ao Convênio ICMS 54/12, de 25 de maio de 2012, publicado no DOU
 
 “
 
-<table><tbody><tr><td rowspan="46"> <p>Rio Grande do Norte</p> <p>  </p><p></p> </td> <td> <p>75.</p> </td> </tr><tr><td> <p>76. Monte Alegre</p> </td> </tr><tr><td> <p>77. Mossoró</p> </td> </tr><tr><td> <p>78. Nova Cruz</p> </td> </tr><tr><td> <p>79. Olho D’Água dos Borges</p> </td> </tr><tr><td> <p>80. Ouro Branco</p> </td> </tr><tr><td> <p>81. Passagem</p> </td> </tr><tr><td> <p>82. Paraná</p> </td> </tr><tr><td> <p>83. Paraú</p> </td> </tr><tr><td> <p>84. Parazinho</p> </td> </tr><tr><td> <p>85. Parelhas</p> </td> </tr><tr><td> <p>86. Passa e Fica</p> </td> </tr><tr><td> <p>87. Patu</p> </td> </tr><tr><td> <p>88. Pau dos Ferros</p> </td> </tr><tr><td> <p>89. Pedra Grande</p> </td> </tr><tr><td> <p>90. Pedra Preta</p> </td> </tr><tr><td> <p>91. Pedro Avelino</p> </td> </tr><tr><td> <p>92. Pendências</p> </td> </tr><tr><td> <p>93. Pilões</p> </td> </tr><tr><td> <p>94. Poço Branco</p> </td> </tr><tr><td> <p>95. Portalegre</p> </td> </tr><tr><td> <p>96. Porto do Mangue</p> </td> </tr><tr><td> <p>97. Serra Caiada</p> </td> </tr><tr><td> <p>98. Rafael Fernandes</p> </td> </tr><tr><td> <p>99. Rafael Godeiro</p> </td> </tr><tr><td> <p>100. Riacho da Cruz</p> </td> </tr><tr><td> <p>101. Riacho de Santana</p> </td> </tr><tr><td> <p>102. Riachuelo</p> </td> </tr><tr><td> <p>103. Rodolfo Fernandes</p> </td> </tr><tr><td> <p>104. Ruy Barbosa</p> </td> </tr><tr><td> <p>105. Santa Cruz</p> </td> </tr><tr><td> <p>106. Santa Maria</p> </td> </tr><tr><td> <p>107. Santana do Matos</p> </td> </tr><tr><td> <p>108. Santana do Seridó</p> </td> </tr><tr><td> <p>109. Santo Antônio</p> </td> </tr><tr><td> <p>110. São Bento do Norte</p> </td> </tr><tr><td> <p>111. São Bento do Trairi</p> </td> </tr><tr><td> <p>112. São Fernando</p> </td> </tr><tr><td> <p>113. São Francisco do Oeste</p> </td> </tr><tr><td> <p>114. São João do Sabugi</p> </td> </tr><tr><td> <p>115. São José do Campestre</p> </td> </tr><tr><td> <p>116. São José do Seridó</p> </td> </tr><tr><td> <p>117. São M. de Touros</p> </td> </tr><tr><td> <p>118. São Miguel</p> </td> </tr><tr><td> <p>119. São Paulo do Potengi</p> </td> </tr><tr><td> <p>120. São Pedro</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="46">Rio Grande do Norte</td><td>75.</td></tr>
+<tr><td>76. Monte Alegre</td></tr>
+<tr><td>77. Mossoró</td></tr>
+<tr><td>78. Nova Cruz</td></tr>
+<tr><td>79. Olho D’Água dos Borges</td></tr>
+<tr><td>80. Ouro Branco</td></tr>
+<tr><td>81. Passagem</td></tr>
+<tr><td>82. Paraná</td></tr>
+<tr><td>83. Paraú</td></tr>
+<tr><td>84. Parazinho</td></tr>
+<tr><td>85. Parelhas</td></tr>
+<tr><td>86. Passa e Fica</td></tr>
+<tr><td>87. Patu</td></tr>
+<tr><td>88. Pau dos Ferros</td></tr>
+<tr><td>89. Pedra Grande</td></tr>
+<tr><td>90. Pedra Preta</td></tr>
+<tr><td>91. Pedro Avelino</td></tr>
+<tr><td>92. Pendências</td></tr>
+<tr><td>93. Pilões</td></tr>
+<tr><td>94. Poço Branco</td></tr>
+<tr><td>95. Portalegre</td></tr>
+<tr><td>96. Porto do Mangue</td></tr>
+<tr><td>97. Serra Caiada</td></tr>
+<tr><td>98. Rafael Fernandes</td></tr>
+<tr><td>99. Rafael Godeiro</td></tr>
+<tr><td>100. Riacho da Cruz</td></tr>
+<tr><td>101. Riacho de Santana</td></tr>
+<tr><td>102. Riachuelo</td></tr>
+<tr><td>103. Rodolfo Fernandes</td></tr>
+<tr><td>104. Ruy Barbosa</td></tr>
+<tr><td>105. Santa Cruz</td></tr>
+<tr><td>106. Santa Maria</td></tr>
+<tr><td>107. Santana do Matos</td></tr>
+<tr><td>108. Santana do Seridó</td></tr>
+<tr><td>109. Santo Antônio</td></tr>
+<tr><td>110. São Bento do Norte</td></tr>
+<tr><td>111. São Bento do Trairi</td></tr>
+<tr><td>112. São Fernando</td></tr>
+<tr><td>113. São Francisco do Oeste</td></tr>
+<tr><td>114. São João do Sabugi</td></tr>
+<tr><td>115. São José do Campestre</td></tr>
+<tr><td>116. São José do Seridó</td></tr>
+<tr><td>117. São M. de Touros</td></tr>
+<tr><td>118. São Miguel</td></tr>
+<tr><td>119. São Paulo do Potengi</td></tr>
+<tr><td>120. São Pedro</td></tr>
+</table>
 
 ”;
 
@@ -123,7 +2271,54 @@ No Anexo Único ao Convênio ICMS 54/12, de 25 de maio de 2012, publicado no DOU
 
 “
 
-<table><tbody><tr><td rowspan="46"> <p>Rio Grande do Norte</p> <p>  </p><p></p> </td> <td> <p> 75. Monte Alegre </p> </td> </tr><tr><td> <p> 76. Mossoró </p> </td> </tr><tr><td> <p> 77. Nova Cruz </p> </td> </tr><tr><td> <p> 78. Olho D’Água dos Borges </p> </td> </tr><tr><td> <p> 79. Ouro Branco </p> </td> </tr><tr><td> <p> 80. Passagem </p> </td> </tr><tr><td> <p> 81. Paraná </p> </td> </tr><tr><td> <p> 82. Paraú </p> </td> </tr><tr><td> <p> 83. Parazinho </p> </td> </tr><tr><td> <p> 84. Parelhas </p> </td> </tr><tr><td> <p> 85. Passa e Fica </p> </td> </tr><tr><td> <p> 86. Patu </p> </td> </tr><tr><td> <p> 87. Pau dos Ferros </p> </td> </tr><tr><td> <p> 88. Pedra Grande </p> </td> </tr><tr><td> <p> 89. Pedra Preta </p> </td> </tr><tr><td> <p> 90. Pedro Avelino </p> </td> </tr><tr><td> <p> 91. Pendências </p> </td> </tr><tr><td> <p> 92. Pilões </p> </td> </tr><tr><td> <p> 93. Poço Branco </p> </td> </tr><tr><td> <p> 94. Portalegre </p> </td> </tr><tr><td> <p> 95. Porto do Mangue </p> </td> </tr><tr><td> <p> 96. Serra Caiada </p> </td> </tr><tr><td> <p> 97. Rafael Fernandes </p> </td> </tr><tr><td> <p> 98. Rafael Godeiro </p> </td> </tr><tr><td> <p> 99. Riacho da Cruz </p> </td> </tr><tr><td> <p> 100. Riacho de Santana </p> </td> </tr><tr><td> <p> 101. Riachuelo </p> </td> </tr><tr><td> <p> 102. Rodolfo Fernandes </p> </td> </tr><tr><td> <p> 103. Ruy Barbosa </p> </td> </tr><tr><td> <p> 104. Santa Cruz </p> </td> </tr><tr><td> <p> 105. Santa Maria </p> </td> </tr><tr><td> <p> 106. Santana do Matos </p> </td> </tr><tr><td> <p> 107. Santana do Seridó </p> </td> </tr><tr><td> <p> 108. Santo Antônio </p> </td> </tr><tr><td> <p> 109. São Bento do Norte </p> </td> </tr><tr><td> <p> 110. São Bento do Trairi </p> </td> </tr><tr><td> <p> 111. São Fernando </p> </td> </tr><tr><td> <p> 112. São Francisco do Oeste </p> </td> </tr><tr><td> <p> 113. São João do Sabugi </p> </td> </tr><tr><td> <p> 114. São José do Campestre </p> </td> </tr><tr><td> <p> 115. São José do Seridó </p> </td> </tr><tr><td> <p> 116. São M. de Touros </p> </td> </tr><tr><td> <p> 117. São Miguel </p> </td> </tr><tr><td> <p> 118. São Paulo do Potengi </p> </td> </tr><tr><td> <p> 119. São Pedro </p> </td> </tr><tr><td> <p> 120. São Rafael </p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="46">Rio Grande do Norte</td><td>75. Monte Alegre</td></tr>
+<tr><td>76. Mossoró</td></tr>
+<tr><td>77. Nova Cruz</td></tr>
+<tr><td>78. Olho D’Água dos Borges</td></tr>
+<tr><td>79. Ouro Branco</td></tr>
+<tr><td>80. Passagem</td></tr>
+<tr><td>81. Paraná</td></tr>
+<tr><td>82. Paraú</td></tr>
+<tr><td>83. Parazinho</td></tr>
+<tr><td>84. Parelhas</td></tr>
+<tr><td>85. Passa e Fica</td></tr>
+<tr><td>86. Patu</td></tr>
+<tr><td>87. Pau dos Ferros</td></tr>
+<tr><td>88. Pedra Grande</td></tr>
+<tr><td>89. Pedra Preta</td></tr>
+<tr><td>90. Pedro Avelino</td></tr>
+<tr><td>91. Pendências</td></tr>
+<tr><td>92. Pilões</td></tr>
+<tr><td>93. Poço Branco</td></tr>
+<tr><td>94. Portalegre</td></tr>
+<tr><td>95. Porto do Mangue</td></tr>
+<tr><td>96. Serra Caiada</td></tr>
+<tr><td>97. Rafael Fernandes</td></tr>
+<tr><td>98. Rafael Godeiro</td></tr>
+<tr><td>99. Riacho da Cruz</td></tr>
+<tr><td>100. Riacho de Santana</td></tr>
+<tr><td>101. Riachuelo</td></tr>
+<tr><td>102. Rodolfo Fernandes</td></tr>
+<tr><td>103. Ruy Barbosa</td></tr>
+<tr><td>104. Santa Cruz</td></tr>
+<tr><td>105. Santa Maria</td></tr>
+<tr><td>106. Santana do Matos</td></tr>
+<tr><td>107. Santana do Seridó</td></tr>
+<tr><td>108. Santo Antônio</td></tr>
+<tr><td>109. São Bento do Norte</td></tr>
+<tr><td>110. São Bento do Trairi</td></tr>
+<tr><td>111. São Fernando</td></tr>
+<tr><td>112. São Francisco do Oeste</td></tr>
+<tr><td>113. São João do Sabugi</td></tr>
+<tr><td>114. São José do Campestre</td></tr>
+<tr><td>115. São José do Seridó</td></tr>
+<tr><td>116. São M. de Touros</td></tr>
+<tr><td>117. São Miguel</td></tr>
+<tr><td>118. São Paulo do Potengi</td></tr>
+<tr><td>119. São Pedro</td></tr>
+<tr><td>120. São Rafael</td></tr>
+</table>
 
 ”.
 

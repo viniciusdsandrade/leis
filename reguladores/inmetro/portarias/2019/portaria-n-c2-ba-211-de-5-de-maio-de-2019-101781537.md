@@ -23,7 +23,17 @@ A PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMET
 
 TABELA 1 - MESTRADO EM METROLOGIA E QUALIDADE - TURMA 2019
 
-<table><tr></tr><tr><td><p>Alunos Selecionados</p></td><td><p>Nível de Bolsa Concedida</p></td></tr><tr><td><p>Bruno Gomes Soares</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Enio Borges Pinheiro Junior</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Fabiane Governatori Silva</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Marcelle Figueiredo de Souza</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Mariana Cardoso de Oliveira</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Maximiliano Soares Lemos Araujo Gobbo</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Rodrigo de Oliveira Garcia Soares</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Thaiana Matias de Couto Alcantara</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Thiago Alves Saturnino</p></td><td><p>DCT-7A 100%</p></td></tr></table>
+| Alunos Selecionados | Nível de Bolsa Concedida |
+| --- | --- |
+| Bruno Gomes Soares | DCT-7A 100% |
+| Enio Borges Pinheiro Junior | DCT-7A 100% |
+| Fabiane Governatori Silva | DCT-7A 100% |
+| Marcelle Figueiredo de Souza | DCT-7A 100% |
+| Mariana Cardoso de Oliveira | DCT-7A 100% |
+| Maximiliano Soares Lemos Araujo Gobbo | DCT-7A 100% |
+| Rodrigo de Oliveira Garcia Soares | DCT-7A 100% |
+| Thaiana Matias de Couto Alcantara | DCT-7A 100% |
+| Thiago Alves Saturnino | DCT-7A 100% |
 
 **Art. 2º** As bolsas terão duração inicial de 12 (doze) meses, a contar de 01/05/2019, admitindo-se renovação, de acordo com a disponibilidade orçamentária e financeira, para cumprimento do cronograma de atividades do curso.
 

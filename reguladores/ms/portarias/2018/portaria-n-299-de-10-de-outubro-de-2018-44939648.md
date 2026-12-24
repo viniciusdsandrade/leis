@@ -29,4 +29,6 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.040937/2017-03</p></td><td><p>JULIO ALBERTO LARROUDE ALVAREZ</p></td><td><p>300866</p></td><td><p>RJ</p></td><td><p>TERESÓPOLIS/RJ</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.040937/2017-03 | JULIO ALBERTO LARROUDE ALVAREZ | 300866 | RJ | TERESÓPOLIS/RJ |

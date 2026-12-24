@@ -21,6 +21,8 @@ O SECRETÁRIO DE RADIODIFUSÃO DO MINISTÉRIO DAS COMUNICAÇÕES, no uso de suas
 
 **Art. 1º** O Anexo I da Portaria MCOM Nº 2.350, de 6 de abril de 2021 passa a vigorar com o acréscimo de autorização para flexibilizar o horário de transmissão do Programa Oficial de Informações dos Poderes da República (A Voz do Brasil), do dia 24 de julho ao dia 2 de agosto de 2021, com abrangência restrita ao município de Itambacuri / MG, em decorrência da realização da Festa de Nossa Senhora dos Anjos, conforme indicado na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Evento</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Abrangência</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Festa da Nossa Senhora dos Anjos</p></td>      <td rowspan="1" colspan="1"><p>de 24/07/2021 a 02/08/2021</p></td>      <td rowspan="1" colspan="1"><p>Flexibilização</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>Itambacuri</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>     </tr>    </tbody>   </table>
+| Evento | Data | Modalidade | Abrangência | Município | UF |
+| --- | --- | --- | --- | --- | --- |
+| Festa da Nossa Senhora dos Anjos | de 24/07/2021 a 02/08/2021 | Flexibilização | Municipal | Itambacuri | MG |
 
 MAXIMILIANO SALVADORI MARTINHÃO

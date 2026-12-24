@@ -49,10 +49,49 @@ THIAGO LONGO MENEZES
 
 EMPRESAS COM SEDE NO PAÍS CLASSIFICADAS COMO DE MENOR PORTE:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Empresas com Receita Operacional Bruta menor que R$ 90 milhões - Exercício 2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5283 PARTICIPAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>CEASAMINAS</p></td>      <td rowspan="1" colspan="1"><p>EMBRAPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ABGF</p></td>      <td rowspan="1" colspan="1"><p>CODERN</p></td>      <td rowspan="1" colspan="1"><p>EPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMAZUL</p></td>      <td rowspan="1" colspan="1"><p>CODEVASF</p></td>      <td rowspan="1" colspan="1"><p>EPL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ARAUCÁRIA</p></td>      <td rowspan="1" colspan="1"><p>CONCEIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>FOTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVOS GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CPRM</p></td>      <td rowspan="1" colspan="1"><p>IBER</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BB CARTÕES</p></td>      <td rowspan="1" colspan="1"><p>EBC</p></td>      <td rowspan="1" colspan="1"><p>MANGUE SECO 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRASIL VENTOS</p></td>      <td rowspan="1" colspan="1"><p>EBSERH</p></td>      <td rowspan="1" colspan="1"><p>NUCLEP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BREITENER</p></td>      <td rowspan="1" colspan="1"><p>EDV IX</p></td>      <td rowspan="1" colspan="1"><p>TERMOBAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BREITENER JARAQUI</p></td>      <td rowspan="1" colspan="1"><p>EDV V</p></td>      <td rowspan="1" colspan="1"><p>TERMOMACAÉ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BREITENER TAMBAQUI</p></td>      <td rowspan="1" colspan="1"><p>EDV VI</p></td>      <td rowspan="1" colspan="1"><p>TGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BSE</p></td>      <td rowspan="1" colspan="1"><p>EDV VII</p></td>      <td rowspan="1" colspan="1"><p>TRANSBEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAIXA LOTERIAS</p></td>      <td rowspan="1" colspan="1"><p>EDV VII</p></td>      <td rowspan="1" colspan="1"><p>VALEC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CDC</p></td>      <td rowspan="1" colspan="1"><p>ELETROPAR</p></td>      <td rowspan="1" colspan="1"><p>VENTOS DE ANGELIM</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Empresas com Receita Operacional Bruta menor que R$ 90 milhões - Exercício 2020</td></tr>
+<tr><td>5283 PARTICIPAÇÕES</td><td>CEASAMINAS</td><td>EMBRAPA</td></tr>
+<tr><td>ABGF</td><td>CODERN</td><td>EPE</td></tr>
+<tr><td>AMAZUL</td><td>CODEVASF</td><td>EPL</td></tr>
+<tr><td>ARAUCÁRIA</td><td>CONCEIÇÃO</td><td>FOTE</td></tr>
+<tr><td>ATIVOS GESTÃO</td><td>CPRM</td><td>IBER</td></tr>
+<tr><td>BB CARTÕES</td><td>EBC</td><td>MANGUE SECO 2</td></tr>
+<tr><td>BRASIL VENTOS</td><td>EBSERH</td><td>NUCLEP</td></tr>
+<tr><td>BREITENER</td><td>EDV IX</td><td>TERMOBAHIA</td></tr>
+<tr><td>BREITENER JARAQUI</td><td>EDV V</td><td>TERMOMACAÉ</td></tr>
+<tr><td>BREITENER TAMBAQUI</td><td>EDV VI</td><td>TGO</td></tr>
+<tr><td>BSE</td><td>EDV VII</td><td>TRANSBEL</td></tr>
+<tr><td>CAIXA LOTERIAS</td><td>EDV VII</td><td>VALEC</td></tr>
+<tr><td>CDC</td><td>ELETROPAR</td><td>VENTOS DE ANGELIM</td></tr>
+</table>
 
 ## ANEXO II
 
 EMPRESAS COM SEDE NO PAÍS QUE, POR APRESENTAREM RECEITA OPERACIONAL BRUTA SUPERIOR A R$ 90 MILHÕES, NÃO SE ENQUADRAM COMO DE MENOR PORTE:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Empresas com Receita Operacional Bruta maior que R$ 90 milhões - Exercício 2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AmGT</p></td>      <td rowspan="1" colspan="1"><p>CBTU</p></td>      <td rowspan="1" colspan="1"><p>FURNAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVOS S.A.</p></td>      <td rowspan="1" colspan="1"><p>CDP</p></td>      <td rowspan="1" colspan="1"><p>GASBRASILIANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BANCO DA AMAZÔNIA</p></td>      <td rowspan="1" colspan="1"><p>CDRJ</p></td>      <td rowspan="1" colspan="1"><p>GASPETRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BB</p></td>      <td rowspan="1" colspan="1"><p>CEAGESP</p></td>      <td rowspan="1" colspan="1"><p>HCPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BB CONSÓRCIOS</p></td>      <td rowspan="1" colspan="1"><p>CGT ELETROSUL</p></td>      <td rowspan="1" colspan="1"><p>HEMOBRÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BB CORRETORA</p></td>      <td rowspan="1" colspan="1"><p>CHESF</p></td>      <td rowspan="1" colspan="1"><p>IMBEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BB DTVM</p></td>      <td rowspan="1" colspan="1"><p>CMB</p></td>      <td rowspan="1" colspan="1"><p>INB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BB ELO CARTÕES</p></td>      <td rowspan="1" colspan="1"><p>CODEBA</p></td>      <td rowspan="1" colspan="1"><p>INFRAERO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BB INVESTIMENTOS</p></td>      <td rowspan="1" colspan="1"><p>CODESA</p></td>      <td rowspan="1" colspan="1"><p>PBEN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BB LAM</p></td>      <td rowspan="1" colspan="1"><p>CODESP</p></td>      <td rowspan="1" colspan="1"><p>PBIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BB SEGURIDADE</p></td>      <td rowspan="1" colspan="1"><p>CONAB</p></td>      <td rowspan="1" colspan="1"><p>PB-LOG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BB SEGUROS</p></td>      <td rowspan="1" colspan="1"><p>DATAPREV</p></td>      <td rowspan="1" colspan="1"><p>PETROBRAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BBTS</p></td>      <td rowspan="1" colspan="1"><p>ECT</p></td>      <td rowspan="1" colspan="1"><p>PPSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BNB</p></td>      <td rowspan="1" colspan="1"><p>ELETROBRAS</p></td>      <td rowspan="1" colspan="1"><p>SERPRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BNDES</p></td>      <td rowspan="1" colspan="1"><p>ELETRONORTE</p></td>      <td rowspan="1" colspan="1"><p>TBG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BNDESPAR</p></td>      <td rowspan="1" colspan="1"><p>ELETRONUCLEAR</p></td>      <td rowspan="1" colspan="1"><p>TELEBRAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAIXA</p></td>      <td rowspan="1" colspan="1"><p>EMGEA</p></td>      <td rowspan="1" colspan="1"><p>TRANSPETRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAIXA CARTÕES S.A.</p></td>      <td rowspan="1" colspan="1"><p>EMGEPRON</p></td>      <td rowspan="1" colspan="1"><p>TRENSURB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAIXA SEGURIDADE</p></td>      <td rowspan="1" colspan="1"><p>FINAME</p></td>      <td rowspan="1" colspan="1"><p>TSLE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAIXAPAR</p></td>      <td rowspan="1" colspan="1"><p>FINEP</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Empresas com Receita Operacional Bruta maior que R$ 90 milhões - Exercício 2020</td></tr>
+<tr><td>AmGT</td><td>CBTU</td><td>FURNAS</td></tr>
+<tr><td>ATIVOS S.A.</td><td>CDP</td><td>GASBRASILIANO</td></tr>
+<tr><td>BANCO DA AMAZÔNIA</td><td>CDRJ</td><td>GASPETRO</td></tr>
+<tr><td>BB</td><td>CEAGESP</td><td>HCPA</td></tr>
+<tr><td>BB CONSÓRCIOS</td><td>CGT ELETROSUL</td><td>HEMOBRÁS</td></tr>
+<tr><td>BB CORRETORA</td><td>CHESF</td><td>IMBEL</td></tr>
+<tr><td>BB DTVM</td><td>CMB</td><td>INB</td></tr>
+<tr><td>BB ELO CARTÕES</td><td>CODEBA</td><td>INFRAERO</td></tr>
+<tr><td>BB INVESTIMENTOS</td><td>CODESA</td><td>PBEN</td></tr>
+<tr><td>BB LAM</td><td>CODESP</td><td>PBIO</td></tr>
+<tr><td>BB SEGURIDADE</td><td>CONAB</td><td>PB-LOG</td></tr>
+<tr><td>BB SEGUROS</td><td>DATAPREV</td><td>PETROBRAS</td></tr>
+<tr><td>BBTS</td><td>ECT</td><td>PPSA</td></tr>
+<tr><td>BNB</td><td>ELETROBRAS</td><td>SERPRO</td></tr>
+<tr><td>BNDES</td><td>ELETRONORTE</td><td>TBG</td></tr>
+<tr><td>BNDESPAR</td><td>ELETRONUCLEAR</td><td>TELEBRAS</td></tr>
+<tr><td>CAIXA</td><td>EMGEA</td><td>TRANSPETRO</td></tr>
+<tr><td>CAIXA CARTÕES S.A.</td><td>EMGEPRON</td><td>TRENSURB</td></tr>
+<tr><td>CAIXA SEGURIDADE</td><td>FINAME</td><td>TSLE</td></tr>
+<tr><td>CAIXAPAR</td><td>FINEP</td><td></td></tr>
+</table>

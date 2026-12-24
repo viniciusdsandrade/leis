@@ -21,7 +21,12 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA-ANCINE, no uso das atribuiç
 
 **Art.1°** Divulgar a relação das empresas selecionadas, regularmente inscritas, para concessão do apoio financeiro à participação no evento "MIPTV", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE nº 27-E de 15 de janeiro de 2019, conforme abaixo discriminado, na ordem de pontuação conferida segundo os critérios do regulamento do Programa de Apoio à Participação Brasileira em Eventos Internacionais 2019:
 
-<table><tr></tr><tr><td><p></p><p><strong>PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA</strong></p><p><strong>EM EVENTOS INTERNACIONAIS 2019</strong></p><p><strong>MIPTV</strong></p></td></tr><tr><td><p><strong>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</strong></p><p><strong>CONCESSÃO DO APOIO FINANCEIRO</strong></p></td></tr><tr><td><p>1</p></td><td><p>Aurora Filmes Ltda. Me</p></td></tr><tr><td><p>2</p></td><td><p>Lente Viva Filmes EPP Ltda.</p></td></tr><tr><td><p>3</p></td><td><p>Ruschel &amp; Vereza Produção e Distribuição de Filmes e Conteúdo Digital Ltda. - ME</p></td></tr></table>
+| **PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA**<br>**EM EVENTOS INTERNACIONAIS 2019**<br>**MIPTV** |  |
+| --- | --- |
+| **RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA**<br>**CONCESSÃO DO APOIO FINANCEIRO** |  |
+| 1 | Aurora Filmes Ltda. Me |
+| 2 | Lente Viva Filmes EPP Ltda. |
+| 3 | Ruschel &amp; Vereza Produção e Distribuição de Filmes e Conteúdo Digital Ltda. - ME |
 
 **Art.2°** Esta Portaria entra em vigor na data de sua publicação.
 

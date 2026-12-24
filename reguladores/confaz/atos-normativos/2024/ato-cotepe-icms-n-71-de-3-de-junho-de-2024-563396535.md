@@ -29,7 +29,11 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda e Planejameto do Estado d
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>718.</p></td>      <td rowspan="1" colspan="1"><p>SCHUNK INTEC TECNOLOGIA DE FIXAÇÃO E SISTEMAS DE GARRAS LTDA</p><p>CNPJ: 14.813.983/0001-90</p><p>IE: 442.393.315.110</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>718.</td><td>SCHUNK INTEC TECNOLOGIA DE FIXAÇÃO E SISTEMAS DE GARRAS LTDA<br>CNPJ: 14.813.983/0001-90<br>IE: 442.393.315.110</td></tr>
+</table>
 
 ".
 

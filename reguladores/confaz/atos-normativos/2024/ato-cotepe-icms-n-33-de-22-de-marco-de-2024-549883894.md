@@ -27,7 +27,13 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda e Planejamento do
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>206</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p>44.209.336/0001-34</p></td>      <td rowspan="1" colspan="1"><p>110.970.100.110</p></td>      <td rowspan="1" colspan="1"><p>U.S.J. - ACUCAR E ALCOOL S/A</p></td>      <td rowspan="1" colspan="1"><p>04.08.2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>207</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p>44.209.336/0035-83</p></td>      <td rowspan="1" colspan="1"><p>182.000.604.118</p></td>      <td rowspan="1" colspan="1"><p>U.S.J. - ACUCAR E ALCOOL S/A</p></td>      <td rowspan="1" colspan="1"><p>04.08.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">SÃO PAULO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>206</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</td><td>44.209.336/0001-34</td><td>110.970.100.110</td><td>U.S.J. - ACUCAR E ALCOOL S/A</td><td>04.08.2023</td></tr>
+<tr><td>207</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</td><td>44.209.336/0035-83</td><td>182.000.604.118</td><td>U.S.J. - ACUCAR E ALCOOL S/A</td><td>04.08.2023</td></tr>
+</table>
 
 ".
 

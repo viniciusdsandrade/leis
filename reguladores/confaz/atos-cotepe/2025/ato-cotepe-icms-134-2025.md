@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria de Fazenda do Estado de Santa Catari
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>SANTA CATARINA</strong></p> </td> </tr><tr><td> <p>98.</p> </td> <td> <p>AEROMOB EQUIPAMENTOS AERONÁUTICOS LTDA</p> <p>CNPJ: 40.061.679/0001-43</p> <p>IE: 260828815</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SANTA CATARINA</strong></td></tr>
+<tr><td>98.</td><td>AEROMOB EQUIPAMENTOS AERONÁUTICOS LTDA<br>CNPJ: 40.061.679/0001-43<br>IE: 260828815</td></tr>
+</table>
 
 ”.
 

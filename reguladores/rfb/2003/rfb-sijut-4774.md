@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4774/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4774/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4774"
-sha256_texto: "0e59e8e51ba463dd3a572ce18d29fe4b7e16426a2f45edd3bf7e0d6d935118dc"
+sha256_texto: "eef6508196b545752d9d9e60f4d2b514d51af8caf6adaba0936d604a8a80e05e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 46, de 25 de setembro de 2003
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome do veículo: GIRO Versão: Ônibus Rodoviário Capacidade de transporte: 48 (quarenta e oito) pessoas sentadas, incluindo o condutor e o cobrador Tipo de Ignição: por compressão Cilindradas: de 4.249 a 12.000 cm³ Marcas: M. Benz/Induscar, Volvo/Induscar, Scania/Induscar, VW/Induscar Fabricantes: M. Benz/Induscar, Volvo/Induscar, Scania/Induscar, VW/Induscar Ano: 2003
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: GIRO</p>     <p>Versão: Ônibus Rodoviário</p>    <p>Capacidade de transporte:    48 (quarenta e oito) pessoas sentadas, incluindo o condutor e o cobrador</p>    <p>Tipo de Ignição: por    compressão</p>    <p>Cilindradas: de 4.249 a    12.000 cm³</p>    <p>Marcas: M. Benz/Induscar,    Volvo/Induscar, Scania/Induscar, VW/Induscar</p>    <p>Fabricantes: M.    Benz/Induscar, Volvo/Induscar, Scania/Induscar, VW/Induscar</p>     <p>Ano: 2003</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: GIRO
+
+Versão: Ônibus Rodoviário
+
+Capacidade de transporte: 48 (quarenta e oito) pessoas sentadas, incluindo o condutor e o cobrador
+
+Tipo de Ignição: por compressão
+
+Cilindradas: de 4.249 a 12.000 cm³
+
+Marcas: M. Benz/Induscar, Volvo/Induscar, Scania/Induscar, VW/Induscar
+
+Fabricantes: M. Benz/Induscar, Volvo/Induscar, Scania/Induscar, VW/Induscar
+
+Ano: 2003

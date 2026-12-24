@@ -27,4 +27,7 @@ AUGUSTO BENCKE GEYER
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nº do Expediente</p></td>      <td rowspan="1" colspan="1"><p>Nome Comercial</p></td>      <td rowspan="1" colspan="1"><p>Nº do Registro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52072600000169</p></td>      <td rowspan="1" colspan="1"><p>KLD BIOSISTEMAS EQUIPAMENTOS ELETRONICOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>25351034273200431</p></td>      <td rowspan="1" colspan="1"><p>0717621220</p></td>      <td rowspan="1" colspan="1"><p>ENDOPHOTON</p></td>      <td rowspan="1" colspan="1"><p>10245230010</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52072600000169</p></td>      <td rowspan="1" colspan="1"><p>KLD BIOSISTEMAS EQUIPAMENTOS ELETRONICOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>25351529282200935</p></td>      <td rowspan="1" colspan="1"><p>0719311224</p></td>      <td rowspan="1" colspan="1"><p>HERTIX</p></td>      <td rowspan="1" colspan="1"><p>10245230019</p></td>     </tr>    </tbody>   </table>
+| CNPJ | Razão Social | Nº do Processo | Nº do Expediente | Nome Comercial | Nº do Registro |
+| --- | --- | --- | --- | --- | --- |
+| 52072600000169 | KLD BIOSISTEMAS EQUIPAMENTOS ELETRONICOS LTDA | 25351034273200431 | 0717621220 | ENDOPHOTON | 10245230010 |
+| 52072600000169 | KLD BIOSISTEMAS EQUIPAMENTOS ELETRONICOS LTDA | 25351529282200935 | 0719311224 | HERTIX | 10245230019 |

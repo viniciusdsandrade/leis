@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ORACLE DO BRASIL SISTEMAS LTDA</p> </td> <td> <p>59.456.277/0001-76</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0422016, nome: 3700 POS, versão: 8, código MD5: 7939E19C5758990E4D94565C00A6B931 *PMSFSCL.ISL</p> </td> </tr><tr><td> <p>VIA VAREJO S/A</p> </td> <td> <p>33.041.260/0652-90</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0472016, nome: JPDV, versão: 2016.106, código MD5:</p> <p>EBBA8205F482988D903AF404FB59ECAC *JPDV.JAR</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ORACLE DO BRASIL SISTEMAS LTDA | 59.456.277/0001-76 | Laudo de Análise Funcional PAF-ECF número: POL0422016, nome: 3700 POS, versão: 8, código MD5: 7939E19C5758990E4D94565C00A6B931 \*PMSFSCL.ISL |
+| VIA VAREJO S/A | 33.041.260/0652-90 | Laudo de Análise Funcional PAF-ECF número: POL0472016, nome: JPDV, versão: 2016.106, código MD5:<br>EBBA8205F482988D903AF404FB59ECAC \*JPDV.JAR |
 
 2\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p> CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>INFOSOFT SISTEMAS LTDA - ME</p> </td> <td> <p>73.378.903/0001-84</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: TEC0072016, nome: InfoECF, versão: 2.0, código MD5: ba48683a4d913767576238615f83e112</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INFOSOFT SISTEMAS LTDA - ME | 73.378.903/0001-84 | Laudo de Análise Funcional PAF-ECF número: TEC0072016, nome: InfoECF, versão: 2.0, código MD5: ba48683a4d913767576238615f83e112 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

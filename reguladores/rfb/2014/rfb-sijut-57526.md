@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57526/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57526/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57526"
-sha256_texto: "41f19c55959c66f5935e25a86d710aa48f6e19526ecb8cf53fd860bb25f69730"
+sha256_texto: "534222488e7996a54b8558e565fce5aba1b4606f3d9822062b1c20feb062ff73"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 47, de 22 de outubro de 2014
@@ -27,7 +27,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ/SP, usando da atribuição q
 
 **Art. 2°** O estabelecimento supracitado está autorizado a comercializar os produtos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto  			– Atividade Atacadista</p>  		</td>  		<td>  			<p>Marca  			Comercial   			</p>  		</td>  		<td>  			<p>Tipo  			de Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente Autorizada por este Ato</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida  			de Canela</p>  		</td>  		<td>  			<p>Flor  			da Montanha</p>  		</td>  		<td>  			<p>Vasilhame  			de vidro não-retornável</p>  		</td>  		<td>  			<p>500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida  			de Abacaxi</p>  		</td>  		<td>  			<p>Flor  			da Montanha</p>  		</td>  		<td>  			<p>Vasilhame  			de vidro não-retornável</p>  		</td>  		<td>  			<p>500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida  			de Coco</p>  		</td>  		<td>  			<p>Flor  			da Montanha</p>  		</td>  		<td>  			<p>Vasilhame  			de vidro não-retornável</p>  		</td>  		<td>  			<p>500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida  			de Jabuticaba</p>  		</td>  		<td>  			<p>Flor  			da Montanha</p>  		</td>  		<td>  			<p>Vasilhame  			de vidro não-retornável</p>  		</td>  		<td>  			<p>500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida  			de Maracujá</p>  		</td>  		<td>  			<p>Flor  			da Montanha</p>  		</td>  		<td>  			<p>Vasilhame  			de vidro não-retornável</p>  		</td>  		<td>  			<p>500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida  			de Leite</p>  		</td>  		<td>  			<p>Flor  			da Montanha</p>  		</td>  		<td>  			<p>Vasilhame  			de vidro não-retornável</p>  		</td>  		<td>  			<p>500  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Batida  			de Chocolate</p>  		</td>  		<td>  			<p>Flor  			da Montanha</p>  		</td>  		<td>  			<p>Vasilhame  			de vidro não-retornável</p>  		</td>  		<td>  			<p>500  			ml</p>  		</td>  	</tr>  </table>
+| Produto – Atividade Atacadista | Marca Comercial | Tipo de Recipiente | Capacidade do Recipiente Autorizada por este Ato |
+| --- | --- | --- | --- |
+| Batida de Canela | Flor da Montanha | Vasilhame de vidro não-retornável | 500 ml |
+| Batida de Abacaxi | Flor da Montanha | Vasilhame de vidro não-retornável | 500 ml |
+| Batida de Coco | Flor da Montanha | Vasilhame de vidro não-retornável | 500 ml |
+| Batida de Jabuticaba | Flor da Montanha | Vasilhame de vidro não-retornável | 500 ml |
+| Batida de Maracujá | Flor da Montanha | Vasilhame de vidro não-retornável | 500 ml |
+| Batida de Leite | Flor da Montanha | Vasilhame de vidro não-retornável | 500 ml |
+| Batida de Chocolate | Flor da Montanha | Vasilhame de vidro não-retornável | 500 ml |
 
 **Art. 3º** O estabelecimento inscrito fica obrigado ao cumprimento das normas previstas na Instrução Normativa RFB nº 1.432, de 26 de dezembro de 2013, e demais atos normativos que regem a matéria, sob pena de cancelamento do registro especial nos termos do art. 8° da referida instrução normativa.
 

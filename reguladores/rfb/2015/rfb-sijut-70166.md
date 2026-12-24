@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70166/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70166/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70166"
-sha256_texto: "268b73c075b1e5b62fd3473b3b225ef7e116a03703bd5a2b8c907795b735eb70"
+sha256_texto: "b26eca1a3f259d9b5f1cc2c6a15e038d1dc31cb07153a77de1da85fa4a63d3d1"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/SPO nº 14, de 8 de dezembro de 2015
@@ -27,19 +27,33 @@ O ASSISTENTE DO INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL EM SÃ
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>362.288.668-42</p>  			</td>  			<td>  				<p>BRUNO  				ALBERTO LUCAS</p>  			</td>  			<td>  				<p>10314.727184/2015-63  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>321.845.618-51</p>  			</td>  			<td>  				<p>GEDIELSON  				TOMAS FRANCO</p>  			</td>  			<td>  				<p>10314.727322/2015-12  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>310.724.128-88</p>  			</td>  			<td>  				<p>EBERTON  				OLIVEIRA FIGUEREDO SCHIPPNIK</p>  			</td>  			<td>  				<p>10314.727325/2015-48  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>401.965.068-32</p>  			</td>  			<td>  				<p>EVELIN  				LIMA ALCALDE</p>  			</td>  			<td>  				<p>10314.727451/2015-01  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>377.416.208-51</p>  			</td>  			<td>  				<p>JULIANA  				GONZALEZ BERNARDES</p>  			</td>  			<td>  				<p>10314.727495/2015-22  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>069.354.208-06</p>  			</td>  			<td>  				<p>MARIA  				CRISTINA ABBUD</p>  			</td>  			<td>  				<p>10314.727629/2015-13  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>230.318.238-77</p>  			</td>  			<td>  				<p>MARIANA  				PEZZO LUSTRO</p>  			</td>  			<td>  				<p>10314.727748/2015-68  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>384.068.158-84</p>  			</td>  			<td>  				<p>RAFAEL  				SERRACINI BATISTA</p>  			</td>  			<td>  				<p>10314.727805/2015-17  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>303.193.218-86</p>  			</td>  			<td>  				<p>LINDOMAR  				DOS SANTOS COELHO</p>  			</td>  			<td>  				<p>10314.728146/2015-28  				  				</p>  			</td>  		</tr>  	</table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 362.288.668-42 | BRUNO ALBERTO LUCAS | 10314.727184/2015-63 |
+| 321.845.618-51 | GEDIELSON TOMAS FRANCO | 10314.727322/2015-12 |
+| 310.724.128-88 | EBERTON OLIVEIRA FIGUEREDO SCHIPPNIK | 10314.727325/2015-48 |
+| 401.965.068-32 | EVELIN LIMA ALCALDE | 10314.727451/2015-01 |
+| 377.416.208-51 | JULIANA GONZALEZ BERNARDES | 10314.727495/2015-22 |
+| 069.354.208-06 | MARIA CRISTINA ABBUD | 10314.727629/2015-13 |
+| 230.318.238-77 | MARIANA PEZZO LUSTRO | 10314.727748/2015-68 |
+| 384.068.158-84 | RAFAEL SERRACINI BATISTA | 10314.727805/2015-17 |
+| 303.193.218-86 | LINDOMAR DOS SANTOS COELHO | 10314.728146/2015-28 |
 
 2\. Incluir no Registro de Despachantes Aduaneiros a seguinte inscrição:
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>271.490.328-26</p>  			</td>  			<td>  				<p>ROGERIO  				RIBEIRO DA SILVA</p>  			</td>  			<td>  				<p>0314.727548/2015-13</p>  			</td>  		</tr>  	</table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 271.490.328-26 | ROGERIO RIBEIRO DA SILVA | 0314.727548/2015-13 |
 
 3\. Cancelar, no Registro de Ajudantes de Despachantes Aduaneiros, as seguintes inscrições, em virtude da inclusão do interessado no Registro de Despachantes Aduaneiros:
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>271.490.328-26</p>  			</td>  			<td>  				<p>ROGERIO  				RIBEIRO DA SILVA</p>  			</td>  			<td>  				<p>0314.727548/2015-13</p>  			</td>  		</tr>  	</table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 271.490.328-26 | ROGERIO RIBEIRO DA SILVA | 0314.727548/2015-13 |
 
 LUCIANA COUTO MARTINS
 

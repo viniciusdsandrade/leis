@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49881/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49881/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49881"
-sha256_texto: "226c70bd4114cbc806ef6e6f4c14db06ff1d82ac8b7d978ef3d67b90ee14ddc4"
+sha256_texto: "2caa77e5835cb62b90b7b905caee8e851525ad7735d0afdea35f234ef1b380e3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 13, de 10 de fevereiro de 2014
@@ -41,4 +41,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ da pessoa jurídica excluída
 
-<table>   <tr>    <td>    <p>CNPJ/CEI </p>    </td>    <td>    <p>Nome </p>    </td>   </tr>   <tr>    <td>    <p>26.346.841/0001-49 </p>    </td>    <td>    <p>Taquari Agroindustria Ltda </p>    </td>   </tr>  </table>
+| CNPJ/CEI | Nome |
+| --- | --- |
+| 26.346.841/0001-49 | Taquari Agroindustria Ltda |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45323/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45323/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45323"
-sha256_texto: "398eb98ce307642b27085aaa025633b3ce93fa13d9dedb55ce617e5a73384b10"
+sha256_texto: "f4c9ab855766ffbbacfaa1996c372db29bfb391bae42f1f7ecdf5aa17fc393e6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 209, de 26 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro nos artigos 27, IV, 31 e 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>PROFESSIONAL CLEAN SERVIÇOS    DE ASSEIO E CONSERVAÇÃO LTDA. </p>    </td>    <td>    <p>08.279.353/0001-84 </p>    </td>    <td>    <p>19515.721738/2012-84 </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| PROFESSIONAL CLEAN SERVIÇOS DE ASSEIO E CONSERVAÇÃO LTDA. | 08.279.353/0001-84 | 19515.721738/2012-84 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 41, de 5 de julho de 2013, publicado no DOU nº 130, de 9 de julho de 2013, pág. 113, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

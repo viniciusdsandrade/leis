@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Município de Manhuaçu na Propos
 
 **Art. 1º** Ficam habilitados leitos da Unidade de Terapia Intensiva (UTI) Neonatal, Tipo II, do estabelecimento de saúde descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>Nº SEI</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>MG</p></td><td><p>313940</p></td><td><p>MANHUAÇU</p></td><td><p>HOSPITAL CESAR LEITE</p></td><td><p>2173166</p></td><td><p>MUNICIPAL</p></td><td><p>114863</p></td><td><p>25000.209850/2019-11</p></td><td><p>TIPO II</p></td><td><p>26.10 - UNIDADE DE TERAPIA NEONATAL TIPO II - UTIN II</p></td><td><p>4</p></td><td><p>4</p></td><td><p>R$ 559.144,96</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | Nº SEI | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 313940 | MANHUAÇU | HOSPITAL CESAR LEITE | 2173166 | MUNICIPAL | 114863 | 25000.209850/2019-11 | TIPO II | 26.10 - UNIDADE DE TERAPIA NEONATAL TIPO II - UTIN II | 4 | 4 | R$ 559.144,96 |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde (SAES/MS) e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

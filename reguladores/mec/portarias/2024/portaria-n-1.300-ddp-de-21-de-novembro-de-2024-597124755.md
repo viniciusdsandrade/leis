@@ -29,6 +29,8 @@ Nº de Vagas: 01 (uma)
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Larissa Dalpaz de Azevedo</p></td>      <td rowspan="1" colspan="1"><p>8,40</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Larissa Dalpaz de Azevedo | 8,40 |
 
 NILTON JORGE DE QUADRA

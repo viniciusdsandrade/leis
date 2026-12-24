@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49121/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49121/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49121"
-sha256_texto: "05a774cd1f48ef0506058f8d4ffb906268a33f8f309e046e39f000c0b83f08a3"
+sha256_texto: "8ab455c74cdf69c6b643352143c5f84828dc47c9e82308ec23334676ca26f072"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/DIV nº 1, de 10 de janeiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM DIVINÓPOLIS, com delegaç
 
 **Art. 1º** Em cumprimento de decisão judicial exarada no Mandado de Segurança de nº 7833-63.2013.4.01.3811, reincluo o contribuinte abaixo no Refis.
 
-<table>   <tr>    <td>    <p>NOME EMPRESA </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>Companhia Fiação Tecelagem    Pará de Minas </p>    </td>    <td>    <p>23.116.551/0001-10 </p>    </td>    <td>    <p>12882.000353/2012-52 </p>    </td>   </tr>  </table>
+| NOME EMPRESA | CNPJ | PROCESSO |
+| --- | --- | --- |
+| Companhia Fiação Tecelagem Pará de Minas | 23.116.551/0001-10 | 12882.000353/2012-52 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

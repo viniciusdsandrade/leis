@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41754/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41754/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41754"
-sha256_texto: "cc28cb08f9ef9c9bc48cf3993c7ba9ac902e4ed2aba9e9da5f5a608eeb59a7b1"
+sha256_texto: "3af57b57bb53dae507b55d25be92e6b2648e38136a794bfea2ef03634e100be2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 7, de 8 de maio de 2013
@@ -39,4 +39,6 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Capacidade (mililitros)</p>    </td>    <td>    <p>Código TIPI</p>    </td>    <td>    <p>Enquadramento (letra)</p>    </td>   </tr>   <tr>    <td>    <p>10.787.795/0001-83</p>    </td>    <td>    <p>Cachaça Viccini Clássica    (Recipiente não- retornável)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>I</p>    </td>   </tr>  </table>
+| CNPJ | Marca Comercial | Capacidade (mililitros) | Código TIPI | Enquadramento (letra) |
+| --- | --- | --- | --- | --- |
+| 10.787.795/0001-83 | Cachaça Viccini Clássica (Recipiente não- retornável) | De 671ml até 1000ml | 2208.40.00 | I |

@@ -27,4 +27,15 @@ Helena Pan Rugeri
 
 ## ANEXO I — LISTA DE PROFISSIONAIS A SEREM DESABILITADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO PROFISSIONAL A SER DESABILITADO</p></td>      <td rowspan="1" colspan="1"><p>CRMV/UF</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA FLAVIA MOTTA GOMES</p></td>      <td rowspan="1" colspan="1"><p>8237 - RS</p></td>      <td rowspan="1" colspan="1"><p>Portaria SFA-RS-076/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA MARIA BASTOS GIUDICE</p></td>      <td rowspan="1" colspan="1"><p>5014 - RS</p></td>      <td rowspan="1" colspan="1"><p>Portaria SFA-RS-105/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDREIA DA SILVEIRA LUCAS</p></td>      <td rowspan="1" colspan="1"><p>8724 - RS</p></td>      <td rowspan="1" colspan="1"><p>Portaria SFA-RS-110/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARLOS ALBERTO NOLL</p></td>      <td rowspan="1" colspan="1"><p>3757 - RS</p></td>      <td rowspan="1" colspan="1"><p>Portaria SFA-RS-115/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ELISA TERESINHA DAPPER</p></td>      <td rowspan="1" colspan="1"><p>2749 - RS</p></td>      <td rowspan="1" colspan="1"><p>Portaria SFA-RS-076/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOÃO FRANCISCO GRAZIUSO SILVA</p></td>      <td rowspan="1" colspan="1"><p>7611 - RS</p></td>      <td rowspan="1" colspan="1"><p>Portaria SFA-RS-079/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCIANA SIMÕES PIRES XAVIER</p></td>      <td rowspan="1" colspan="1"><p>5372 - RS</p></td>      <td rowspan="1" colspan="1"><p>Portaria SFA-RS-105/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCIANE DEL CUETO GONÇALVES</p></td>      <td rowspan="1" colspan="1"><p>5063 - RS</p></td>      <td rowspan="1" colspan="1"><p>Portaria SFA-RS-076/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PÂMELA DE LIMA THOMÉ DA CRUZ</p></td>      <td rowspan="1" colspan="1"><p>13414 - RS</p></td>      <td rowspan="1" colspan="1"><p>Portaria SFA-RS-104/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RICARDO BORDIN</p></td>      <td rowspan="1" colspan="1"><p>2778 - RS</p></td>      <td rowspan="1" colspan="1"><p>Portaria SFA-RS-076/2018</p></td>     </tr>    </tbody>   </table>
+| NOME DO PROFISSIONAL A SER DESABILITADO | CRMV/UF | PORTARIA |
+| --- | --- | --- |
+| ANA FLAVIA MOTTA GOMES | 8237 - RS | Portaria SFA-RS-076/2018 |
+| ANA MARIA BASTOS GIUDICE | 5014 - RS | Portaria SFA-RS-105/2018 |
+| ANDREIA DA SILVEIRA LUCAS | 8724 - RS | Portaria SFA-RS-110/2018 |
+| CARLOS ALBERTO NOLL | 3757 - RS | Portaria SFA-RS-115/2018 |
+| ELISA TERESINHA DAPPER | 2749 - RS | Portaria SFA-RS-076/2018 |
+| JOÃO FRANCISCO GRAZIUSO SILVA | 7611 - RS | Portaria SFA-RS-079/2018 |
+| LUCIANA SIMÕES PIRES XAVIER | 5372 - RS | Portaria SFA-RS-105/2018 |
+| LUCIANE DEL CUETO GONÇALVES | 5063 - RS | Portaria SFA-RS-076/2018 |
+| PÂMELA DE LIMA THOMÉ DA CRUZ | 13414 - RS | Portaria SFA-RS-104/2018 |
+| RICARDO BORDIN | 2778 - RS | Portaria SFA-RS-076/2018 |

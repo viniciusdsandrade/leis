@@ -23,7 +23,9 @@ O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que
 
 **Art. 1º** Fica habilitado, como Terapia Gênica, o estabelecimento de saúde a seguir descrito.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NUP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Florianópolis</p></td>      <td rowspan="1" colspan="1"><p>Hospital Infantil Joana de Gusmão</p></td>      <td rowspan="1" colspan="1"><p>2691868</p></td>      <td rowspan="1" colspan="1"><p>420540</p></td>      <td rowspan="1" colspan="1"><p>82.951.245/0009-16</p></td>      <td rowspan="1" colspan="1"><p>35.16 - Terapia Gênica</p></td>      <td rowspan="1" colspan="1"><p>25000.146298/2026-71</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | IBGE | CNPJ | CÓDIGO DE HABILITAÇÃO | NUP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Florianópolis | Hospital Infantil Joana de Gusmão | 2691868 | 420540 | 82.951.245/0009-16 | 35.16 - Terapia Gênica | 25000.146298/2026-71 |
 
 **Art. 2º** - A habilitação do serviço será realizada sem impacto orçamentário.
 

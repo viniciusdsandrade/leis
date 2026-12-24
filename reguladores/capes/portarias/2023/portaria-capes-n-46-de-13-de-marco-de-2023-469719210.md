@@ -25,7 +25,13 @@ O PRESIDENTE SUBSTITUTO DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVE
 
 **Art. 27.** Para recebimento dos benefícios descritos nesta portaria, o Coordenador de PPG deverá observar o seguinte cronograma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo para solicitação de credenciamento como usuário externo no SEI</p></td>      <td rowspan="1" colspan="1"><p>até 9 de setembro de 2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo para anexação do Plano de Atividades contendo as ações para consolidação do PPG</p></td>      <td rowspan="1" colspan="1"><p>até 30 de setembro de 2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo para peticionamento, assinatura do AUXPE/Anexo III no SEI/CAPES</p></td>      <td rowspan="1" colspan="1"><p>até 30 de setembro de 2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo para revisão dos documentos referentes aos peticionamentos pela CAPES</p></td>      <td rowspan="1" colspan="1"><p>até 31 de outubro de 2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período para implementação dos projetos</p></td>      <td rowspan="1" colspan="1"><p>de 1º de novembro de 2022 até 12 de maio de 2023.</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATAS |
+| --- | --- |
+| Prazo para solicitação de credenciamento como usuário externo no SEI | até 9 de setembro de 2022. |
+| Prazo para anexação do Plano de Atividades contendo as ações para consolidação do PPG | até 30 de setembro de 2022. |
+| Prazo para peticionamento, assinatura do AUXPE/Anexo III no SEI/CAPES | até 30 de setembro de 2022. |
+| Prazo para revisão dos documentos referentes aos peticionamentos pela CAPES | até 31 de outubro de 2022. |
+| Período para implementação dos projetos | de 1º de novembro de 2022 até 12 de maio de 2023. |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de sua publicação.
 

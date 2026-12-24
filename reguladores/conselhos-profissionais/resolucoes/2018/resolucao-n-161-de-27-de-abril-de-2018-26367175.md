@@ -29,7 +29,12 @@ Considerando a Deliberação de Comissão nº 20/2018-CPFi-CAU/BR, da Comissão 
 
 CAU/PB - 1ª REPROGRAMAÇÃO - 2018
 
-<table><tr></tr><tr><td><p>CAU/AC</p></td><td><p>RECEITAS</p></td><td><p>DESPESAS</p></td></tr><tr><td></td><td><p>Programação 2018</p></td><td><p>Reprogramação 2018</p></td><td><p>Programação 2018</p></td><td><p>Reprogramação 2018</p></td></tr><tr><td><p>Corrente</p></td><td><p>1.161.807,00</p></td><td><p>1.161.807,00</p></td><td><p>1.161.807,00</p></td><td><p>1.61.807,00</p></td></tr><tr><td><p>Capital</p></td><td><p>0,00</p></td><td><p>70.000,00</p></td><td><p>0,00</p></td><td><p>70.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>1.580.492,00</p></td><td><p>1.679.555,00</p></td><td><p>1.580.492,00</p></td><td><p>1.679.555.00</p></td></tr></table>
+| CAU/AC | RECEITAS | DESPESAS |  |  |
+| --- | --- | --- | --- | --- |
+|  | Programação 2018 | Reprogramação 2018 | Programação 2018 | Reprogramação 2018 |
+| Corrente | 1.161.807,00 | 1.161.807,00 | 1.161.807,00 | 1.61.807,00 |
+| Capital | 0,00 | 70.000,00 | 0,00 | 70.000,00 |
+| Total | 1.580.492,00 | 1.679.555,00 | 1.580.492,00 | 1.679.555.00 |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação.
 

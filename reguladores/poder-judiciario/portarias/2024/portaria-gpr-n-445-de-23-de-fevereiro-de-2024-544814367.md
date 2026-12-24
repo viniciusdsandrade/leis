@@ -21,11 +21,25 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Agregar os valores das Funções Comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>6098</p></td>      <td rowspan="1" colspan="1"><p>FC-04 da Coordenadoria de Desenvolvimento e Valorização de Pessoas- CODEV</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.179,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7883</p></td>      <td rowspan="1" colspan="1"><p>FC-02 da Coordenadoria de Desenvolvimento e Valorização de Pessoas- CODEV</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.331,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.511,18</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>código FC</td><td>origem (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>6098</td><td>FC-04 da Coordenadoria de Desenvolvimento e Valorização de Pessoas- CODEV</td><td>R$ 2.179,66</td></tr>
+<tr><td>2</td><td>7883</td><td>FC-02 da Coordenadoria de Desenvolvimento e Valorização de Pessoas- CODEV</td><td>R$ 1.331,52</td></tr>
+<tr><td colspan="3">total</td><td>R$ 3.511,18</td></tr>
+</table>
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação das Funções Comissionadas abaixo relacionadas, destinando-as conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>FC-01 da Coordenadoria de Desenvolvimento e Valorização de Pessoas- CODEV</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>FC-01 da Coordenadoria de Desenvolvimento e Valorização de Pessoas- CODEV</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>FC-01 da Coordenadoria de Desenvolvimento e Valorização de Pessoas- CODEV</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.435,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 75,76</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>destino (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>FC-01 da Coordenadoria de Desenvolvimento e Valorização de Pessoas- CODEV</td><td>R$ 1.145,14</td></tr>
+<tr><td>2</td><td>FC-01 da Coordenadoria de Desenvolvimento e Valorização de Pessoas- CODEV</td><td>R$ 1.145,14</td></tr>
+<tr><td>3</td><td>FC-01 da Coordenadoria de Desenvolvimento e Valorização de Pessoas- CODEV</td><td>R$ 1.145,14</td></tr>
+<tr><td colspan="2">total</td><td>R$ 3.435,42</td></tr>
+<tr><td colspan="2">saldo</td><td>R$ 75,76</td></tr>
+</table>
 
 **Art. 3º** O saldo proveniente desta Portaria será utilizado em momento oportuno a critério da Presidência do TJDFT.
 

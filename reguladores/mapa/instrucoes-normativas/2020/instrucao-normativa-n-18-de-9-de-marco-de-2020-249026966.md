@@ -117,7 +117,14 @@ Sabor suave, característico, livre de sabores e odores estranhos
 
 4.2.2 Características físico-químicas
 
-<table><tr></tr><tr><td><p>Requisitos</p></td><td><p>Caseína ao Coalho</p></td><td><p>Caseína ao Ácido e Caseína Láctica</p></td><td><p>Método de Referência</p></td></tr><tr><td><p>Gordura (% m/m)</p></td><td><p>Max. 2%</p></td><td><p>Max. 2%</p></td><td><p>ISO 5543:2004/FIL 127:2004</p></td></tr><tr><td><p>Umidade a (% m/m)</p></td><td><p>Max. 12%</p></td><td><p>Max. 12%</p></td><td><p>ISO 5550:2006/FIL 78:2006</p></td></tr><tr><td><p>Proteína (% m/m base seca)</p></td><td><p>Mín. 84%</p></td><td><p>Mín. 90%</p></td><td><p>ISO 8968-1:2014/FIL 20-1:2014</p></td></tr><tr><td><p>Cinzas (% m/m)</p></td><td><p>Min. 7,5%</p></td><td><p>Max. 2,5%</p></td><td><p>ISO 5544:2008/FIL 89:2008 b</p><p>ISO 5545:2008/FIL 90:2008c</p></td></tr><tr><td><p>Acidez Livre (ml NaOH 0,1N/g)</p></td><td><p>----</p></td><td><p>Max. 0,27</p></td><td><p>ISO 5547:2008/FIL 91:2008</p></td></tr><tr><td><p>Partículas queimadas e material estranho/ 25g</p></td><td><p>Max. Disco C</p></td><td><p>Max. Disco C</p></td><td><p>ISO 5739:2003/FIL 107:2003</p></td></tr></table>
+| Requisitos | Caseína ao Coalho | Caseína ao Ácido e Caseína Láctica | Método de Referência |
+| --- | --- | --- | --- |
+| Gordura (% m/m) | Max. 2% | Max. 2% | ISO 5543:2004/FIL 127:2004 |
+| Umidade a (% m/m) | Max. 12% | Max. 12% | ISO 5550:2006/FIL 78:2006 |
+| Proteína (% m/m base seca) | Mín. 84% | Mín. 90% | ISO 8968-1:2014/FIL 20-1:2014 |
+| Cinzas (% m/m) | Min. 7,5% | Max. 2,5% | ISO 5544:2008/FIL 89:2008 b<br>ISO 5545:2008/FIL 90:2008c |
+| Acidez Livre (ml NaOH 0,1N/g) | ---- | Max. 0,27 | ISO 5547:2008/FIL 91:2008 |
+| Partículas queimadas e material estranho/ 25g | Max. Disco C | Max. Disco C | ISO 5739:2003/FIL 107:2003 |
 
 O conteúdo de água não inclui a água de cristalização da lactose.
 
@@ -171,7 +178,13 @@ Ausência de qualquer tipo de impurezas ou elementos estranhos.
 
 7.3 CRITÉRIOS MICROBIOLÓGICOS E TOLERÂNCIAS
 
-<table><tr></tr><tr><td><p>Micro-organismos</p></td><td><p>Critérios de Aceitação</p></td><td><p>Categoria ICMSF</p></td><td><p>Métodos de Ensaio de Referência</p></td></tr><tr><td><p>Micro-organismos Aeróbios mesófilos viáveis/g</p></td><td><p>n = 5 c = 2 m = 30000 M = 100000</p></td><td><p>5</p></td><td><p>ISO 4833-1:2013</p></td></tr><tr><td><p>Enterobactérias / g</p></td><td><p>n = 5 c = 2 m = 10 M = 50</p></td><td><p>5</p></td><td><p>ISO 21528-1:2017</p></td></tr><tr><td><p>Estafilococos coag. Positiva/g.</p></td><td><p>n = 5 c = 1 m = 10 M =100</p></td><td><p>8</p></td><td><p>ISO 6888-3:2003</p></td></tr><tr><td><p>Fungos e Leveduras/g</p></td><td><p>n = 5 c = 2 m = 100 M = 1000</p></td><td><p>2</p></td><td><p>ISO 6611: 2004</p></td></tr><tr><td><p>Salmonella<em>spp</em></p></td><td><p>n = 10 c = 0 m = Ausência/25g M = -</p></td><td><p>11</p></td><td><p>ISO 6579-1:2017</p></td></tr></table>
+| Micro-organismos | Critérios de Aceitação | Categoria ICMSF | Métodos de Ensaio de Referência |
+| --- | --- | --- | --- |
+| Micro-organismos Aeróbios mesófilos viáveis/g | n = 5 c = 2 m = 30000 M = 100000 | 5 | ISO 4833-1:2013 |
+| Enterobactérias / g | n = 5 c = 2 m = 10 M = 50 | 5 | ISO 21528-1:2017 |
+| Estafilococos coag. Positiva/g. | n = 5 c = 1 m = 10 M =100 | 8 | ISO 6888-3:2003 |
+| Fungos e Leveduras/g | n = 5 c = 2 m = 100 M = 1000 | 2 | ISO 6611: 2004 |
+| Salmonella*spp* | n = 10 c = 0 m = Ausência/25g M = - | 11 | ISO 6579-1:2017 |
 
 Método de amostragem: ISO 707 (E): 2008/FIL 50:2008 (E)
 

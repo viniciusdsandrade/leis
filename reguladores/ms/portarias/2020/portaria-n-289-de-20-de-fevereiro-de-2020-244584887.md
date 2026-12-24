@@ -53,4 +53,224 @@ LUIZ HENRIQUE MANDETTA
 
 Estabelecimentos de Atenção Primária à Saúde com equipes de Saúde da Família não informatizadas e aderidos ao Projeto Piloto de Apoio à Implementação da Informatização na Atenção Primária à Saúde, do Estado de Alagoas.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES dos estabelecimentos com eSF não informatizadas</p></td><td><p>Valor da Parcela Única</p></td></tr><tr><td><p>AL</p></td><td><p>270020</p></td><td><p>ANADIA</p></td><td><p>3117987</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270020</p></td><td><p>ANADIA</p></td><td><p>2007932</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270020</p></td><td><p>ANADIA</p></td><td><p>2007924</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270020</p></td><td><p>ANADIA</p></td><td><p>2011352</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2005328</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>6750591</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>6998720</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2005212</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>7905556</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2005220</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2005077</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2004844</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2005174</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>3047113</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>7581882</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>3478920</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2005093</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2005182</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>5753198</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2004852</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>6669344</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2005948</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2004933</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>9041893</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>7851464</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>6964567</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2004860</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2004879</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2005336</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2004909</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2695812</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>2004836</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270050</p></td><td><p>BARRA DE SANTO ANTÔNIO</p></td><td><p>2004534</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270050</p></td><td><p>BARRA DE SANTO ANTÔNIO</p></td><td><p>2004526</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270050</p></td><td><p>BARRA DE SANTO ANTÔNIO</p></td><td><p>6648126</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270050</p></td><td><p>BARRA DE SANTO ANTÔNIO</p></td><td><p>7570295</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270050</p></td><td><p>BARRA DE SANTO ANTÔNIO</p></td><td><p>6591590</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270050</p></td><td><p>BARRA DE SANTO ANTÔNIO</p></td><td><p>2004518</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270060</p></td><td><p>BARRA DE SÃO MIGUEL</p></td><td><p>2003988</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270070</p></td><td><p>BATALHA</p></td><td><p>9412964</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270070</p></td><td><p>BATALHA</p></td><td><p>6555691</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270070</p></td><td><p>BATALHA</p></td><td><p>9649204</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270070</p></td><td><p>BATALHA</p></td><td><p>2011077</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270070</p></td><td><p>BATALHA</p></td><td><p>2011069</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270070</p></td><td><p>BATALHA</p></td><td><p>2011042</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270070</p></td><td><p>BATALHA</p></td><td><p>2011093</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270100</p></td><td><p>BOCA DA MATA</p></td><td><p>2009455</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270100</p></td><td><p>BOCA DA MATA</p></td><td><p>2009463</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270100</p></td><td><p>BOCA DA MATA</p></td><td><p>2009447</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270100</p></td><td><p>BOCA DA MATA</p></td><td><p>5993989</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270100</p></td><td><p>BOCA DA MATA</p></td><td><p>2009501</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270100</p></td><td><p>BOCA DA MATA</p></td><td><p>3421449</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270100</p></td><td><p>BOCA DA MATA</p></td><td><p>2011700</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270100</p></td><td><p>BOCA DA MATA</p></td><td><p>2009471</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270100</p></td><td><p>BOCA DA MATA</p></td><td><p>5702895</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270110</p></td><td><p>BRANQUINHA</p></td><td><p>2719649</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270110</p></td><td><p>BRANQUINHA</p></td><td><p>3878376</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270110</p></td><td><p>BRANQUINHA</p></td><td><p>2721228</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270110</p></td><td><p>BRANQUINHA</p></td><td><p>5667771</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270110</p></td><td><p>BRANQUINHA</p></td><td><p>2720698</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270135</p></td><td><p>CAMPESTRE</p></td><td><p>4020081</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270135</p></td><td><p>CAMPESTRE</p></td><td><p>7688423</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270135</p></td><td><p>CAMPESTRE</p></td><td><p>7487746</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270150</p></td><td><p>CAMPO GRANDE</p></td><td><p>2719452</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270150</p></td><td><p>CAMPO GRANDE</p></td><td><p>6427731</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270150</p></td><td><p>CAMPO GRANDE</p></td><td><p>2721104</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270200</p></td><td><p>COITÉ DO NÓIA</p></td><td><p>2004429</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270200</p></td><td><p>COITÉ DO NÓIA</p></td><td><p>2720639</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270200</p></td><td><p>COITÉ DO NÓIA</p></td><td><p>2721007</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270200</p></td><td><p>COITÉ DO NÓIA</p></td><td><p>7244010</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270200</p></td><td><p>COITÉ DO NÓIA</p></td><td><p>2004402</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270210</p></td><td><p>COLÔNIA LEOPOLDINA</p></td><td><p>2719134</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270210</p></td><td><p>COLÔNIA LEOPOLDINA</p></td><td><p>6303021</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270210</p></td><td><p>COLÔNIA LEOPOLDINA</p></td><td><p>2719169</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270210</p></td><td><p>COLÔNIA LEOPOLDINA</p></td><td><p>6577326</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270210</p></td><td><p>COLÔNIA LEOPOLDINA</p></td><td><p>2719142</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270210</p></td><td><p>COLÔNIA LEOPOLDINA</p></td><td><p>6345425</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270210</p></td><td><p>COLÔNIA LEOPOLDINA</p></td><td><p>2719150</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270235</p></td><td><p>CRAÍBAS</p></td><td><p>2011433</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270235</p></td><td><p>CRAÍBAS</p></td><td><p>7724071</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270235</p></td><td><p>CRAÍBAS</p></td><td><p>2004666</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270235</p></td><td><p>CRAÍBAS</p></td><td><p>2011441</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270235</p></td><td><p>CRAÍBAS</p></td><td><p>2011719</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270235</p></td><td><p>CRAÍBAS</p></td><td><p>2004682</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270235</p></td><td><p>CRAÍBAS</p></td><td><p>2003929</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270235</p></td><td><p>CRAÍBAS</p></td><td><p>5836794</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>6170625</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>6170684</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>6170633</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>6170668</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>6170676</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>2720590</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>2720264</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>2721899</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>2719487</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>6170641</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>2720485</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>2720760</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270350</p></td><td><p>JACUÍPE</p></td><td><p>2007916</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270350</p></td><td><p>JACUÍPE</p></td><td><p>7440561</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270390</p></td><td><p>JUNDIÁ</p></td><td><p>2011085</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270390</p></td><td><p>JUNDIÁ</p></td><td><p>2007614</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270400</p></td><td><p>JUNQUEIRO</p></td><td><p>6876595</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270400</p></td><td><p>JUNQUEIRO</p></td><td><p>2721155</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270400</p></td><td><p>JUNQUEIRO</p></td><td><p>3456781</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270400</p></td><td><p>JUNQUEIRO</p></td><td><p>6965695</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270400</p></td><td><p>JUNQUEIRO</p></td><td><p>2721333</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270400</p></td><td><p>JUNQUEIRO</p></td><td><p>2720736</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270400</p></td><td><p>JUNQUEIRO</p></td><td><p>2705001</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270400</p></td><td><p>JUNQUEIRO</p></td><td><p>7742231</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270400</p></td><td><p>JUNQUEIRO</p></td><td><p>2721163</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270440</p></td><td><p>MAJOR ISIDORO</p></td><td><p>2722542</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270440</p></td><td><p>MAJOR ISIDORO</p></td><td><p>2722526</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270440</p></td><td><p>MAJOR ISIDORO</p></td><td><p>2722453</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270440</p></td><td><p>MAJOR ISIDORO</p></td><td><p>6224067</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270440</p></td><td><p>MAJOR ISIDORO</p></td><td><p>2722518</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270440</p></td><td><p>MAJOR ISIDORO</p></td><td><p>2004461</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270440</p></td><td><p>MAJOR ISIDORO</p></td><td><p>6224059</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270450</p></td><td><p>MARAGOGI</p></td><td><p>2722712</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270450</p></td><td><p>MARAGOGI</p></td><td><p>2722658</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270450</p></td><td><p>MARAGOGI</p></td><td><p>2722720</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270450</p></td><td><p>MARAGOGI</p></td><td><p>2722674</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270450</p></td><td><p>MARAGOGI</p></td><td><p>2722747</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270520</p></td><td><p>MESSIAS</p></td><td><p>2720884</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270520</p></td><td><p>MESSIAS</p></td><td><p>2720302</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270530</p></td><td><p>MINADOR DO NEGRÃO</p></td><td><p>7406975</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270530</p></td><td><p>MINADOR DO NEGRÃO</p></td><td><p>2722054</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270540</p></td><td><p>MONTEIRÓPOLIS</p></td><td><p>4020391</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270540</p></td><td><p>MONTEIRÓPOLIS</p></td><td><p>2008734</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270540</p></td><td><p>MONTEIRÓPOLIS</p></td><td><p>2719517</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270590</p></td><td><p>OLHO D'ÁGUA GRANDE</p></td><td><p>2721066</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270590</p></td><td><p>OLHO D'ÁGUA GRANDE</p></td><td><p>3036421</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270610</p></td><td><p>OURO BRANCO</p></td><td><p>2793938</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270610</p></td><td><p>OURO BRANCO</p></td><td><p>7013205</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270610</p></td><td><p>OURO BRANCO</p></td><td><p>2008270</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270610</p></td><td><p>OURO BRANCO</p></td><td><p>3518027</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270644</p></td><td><p>PARIPUEIRA</p></td><td><p>6424198</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270644</p></td><td><p>PARIPUEIRA</p></td><td><p>2721414</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270644</p></td><td><p>PARIPUEIRA</p></td><td><p>2721503</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270660</p></td><td><p>PAULO JACINTO</p></td><td><p>2720418</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270680</p></td><td><p>PIAÇABUÇU</p></td><td><p>2702606</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270680</p></td><td><p>PIAÇABUÇU</p></td><td><p>5886457</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270680</p></td><td><p>PIAÇABUÇU</p></td><td><p>2719665</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270680</p></td><td><p>PIAÇABUÇU</p></td><td><p>2011158</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270680</p></td><td><p>PIAÇABUÇU</p></td><td><p>2721392</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270680</p></td><td><p>PIAÇABUÇU</p></td><td><p>2011611</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270710</p></td><td><p>PIRANHAS</p></td><td><p>2704544</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270710</p></td><td><p>PIRANHAS</p></td><td><p>2721678</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270710</p></td><td><p>PIRANHAS</p></td><td><p>2704501</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270710</p></td><td><p>PIRANHAS</p></td><td><p>2704536</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270710</p></td><td><p>PIRANHAS</p></td><td><p>2704978</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270720</p></td><td><p>POÇO DAS TRINCHEIRAS</p></td><td><p>2007517</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270720</p></td><td><p>POÇO DAS TRINCHEIRAS</p></td><td><p>2007509</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270720</p></td><td><p>POÇO DAS TRINCHEIRAS</p></td><td><p>7206429</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270730</p></td><td><p>PORTO CALVO</p></td><td><p>6524915</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270730</p></td><td><p>PORTO CALVO</p></td><td><p>6524966</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270730</p></td><td><p>PORTO CALVO</p></td><td><p>2720647</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270730</p></td><td><p>PORTO CALVO</p></td><td><p>6002897</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270730</p></td><td><p>PORTO CALVO</p></td><td><p>6524958</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270730</p></td><td><p>PORTO CALVO</p></td><td><p>6524931</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270730</p></td><td><p>PORTO CALVO</p></td><td><p>2721074</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270730</p></td><td><p>PORTO CALVO</p></td><td><p>6002862</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270730</p></td><td><p>PORTO CALVO</p></td><td><p>2719908</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270730</p></td><td><p>PORTO CALVO</p></td><td><p>2719746</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270760</p></td><td><p>QUEBRANGULO</p></td><td><p>2721813</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270760</p></td><td><p>QUEBRANGULO</p></td><td><p>6459102</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270760</p></td><td><p>QUEBRANGULO</p></td><td><p>2721848</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270760</p></td><td><p>QUEBRANGULO</p></td><td><p>2721821</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>6685331</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>2719843</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>2720787</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>2704986</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>2719606</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>2722089</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>6113281</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>6685315</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>2721554</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>2719614</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>2720248</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>2721562</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>2720922</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>2720116</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>6685323</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>7258917</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>7258909</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270770</p></td><td><p>RIO LARGO</p></td><td><p>2722046</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>2004119</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>2004135</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>2004062</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>2004046</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>2003309</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>3423751</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>2004070</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>2004127</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>2004100</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>7383452</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>7317808</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270820</p></td><td><p>SÃO BRÁS</p></td><td><p>2719967</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270820</p></td><td><p>SÃO BRÁS</p></td><td><p>2008475</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270820</p></td><td><p>SÃO BRÁS</p></td><td><p>2721996</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270870</p></td><td><p>SÃO MIGUEL DOS MILAGRES</p></td><td><p>2009579</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270870</p></td><td><p>SÃO MIGUEL DOS MILAGRES</p></td><td><p>2009137</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270870</p></td><td><p>SÃO MIGUEL DOS MILAGRES</p></td><td><p>2009145</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270870</p></td><td><p>SÃO MIGUEL DOS MILAGRES</p></td><td><p>7063903</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>270890</p></td><td><p>SATUBA</p></td><td><p>3060896</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270890</p></td><td><p>SATUBA</p></td><td><p>2008181</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270890</p></td><td><p>SATUBA</p></td><td><p>2008165</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270890</p></td><td><p>SATUBA</p></td><td><p>3231011</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270890</p></td><td><p>SATUBA</p></td><td><p>2793946</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270890</p></td><td><p>SATUBA</p></td><td><p>3507572</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270940</p></td><td><p>VIÇOSA</p></td><td><p>2003562</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270940</p></td><td><p>VIÇOSA</p></td><td><p>2003554</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270940</p></td><td><p>VIÇOSA</p></td><td><p>2003481</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270940</p></td><td><p>VIÇOSA</p></td><td><p>7913915</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270940</p></td><td><p>VIÇOSA</p></td><td><p>2004305</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270940</p></td><td><p>VIÇOSA</p></td><td><p>6363601</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270940</p></td><td><p>VIÇOSA</p></td><td><p>9399968</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>AL</p></td><td><p>270940</p></td><td><p>VIÇOSA</p></td><td><p>2011603</p></td><td><p>R$ 8.500,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>36 MUNICÍPIOS</p></td><td><p>218 CNES</p></td><td><p>R$ 1.986.500,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES dos estabelecimentos com eSF não informatizadas | Valor da Parcela Única |
+| --- | --- | --- | --- | --- |
+| AL | 270020 | ANADIA | 3117987 | R$ 8.500,00 |
+| AL | 270020 | ANADIA | 2007932 | R$ 8.500,00 |
+| AL | 270020 | ANADIA | 2007924 | R$ 8.500,00 |
+| AL | 270020 | ANADIA | 2011352 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2005328 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 6750591 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 6998720 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2005212 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 7905556 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2005220 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2005077 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2004844 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2005174 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 3047113 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 7581882 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 3478920 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2005093 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2005182 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 5753198 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2004852 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 6669344 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2005948 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2004933 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 9041893 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 7851464 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 6964567 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2004860 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2004879 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2005336 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2004909 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2695812 | R$ 8.500,00 |
+| AL | 270030 | ARAPIRACA | 2004836 | R$ 8.500,00 |
+| AL | 270050 | BARRA DE SANTO ANTÔNIO | 2004534 | R$ 8.500,00 |
+| AL | 270050 | BARRA DE SANTO ANTÔNIO | 2004526 | R$ 8.500,00 |
+| AL | 270050 | BARRA DE SANTO ANTÔNIO | 6648126 | R$ 8.500,00 |
+| AL | 270050 | BARRA DE SANTO ANTÔNIO | 7570295 | R$ 8.500,00 |
+| AL | 270050 | BARRA DE SANTO ANTÔNIO | 6591590 | R$ 8.500,00 |
+| AL | 270050 | BARRA DE SANTO ANTÔNIO | 2004518 | R$ 8.500,00 |
+| AL | 270060 | BARRA DE SÃO MIGUEL | 2003988 | R$ 10.000,00 |
+| AL | 270070 | BATALHA | 9412964 | R$ 8.500,00 |
+| AL | 270070 | BATALHA | 6555691 | R$ 8.500,00 |
+| AL | 270070 | BATALHA | 9649204 | R$ 8.500,00 |
+| AL | 270070 | BATALHA | 2011077 | R$ 8.500,00 |
+| AL | 270070 | BATALHA | 2011069 | R$ 8.500,00 |
+| AL | 270070 | BATALHA | 2011042 | R$ 8.500,00 |
+| AL | 270070 | BATALHA | 2011093 | R$ 8.500,00 |
+| AL | 270100 | BOCA DA MATA | 2009455 | R$ 8.500,00 |
+| AL | 270100 | BOCA DA MATA | 2009463 | R$ 8.500,00 |
+| AL | 270100 | BOCA DA MATA | 2009447 | R$ 8.500,00 |
+| AL | 270100 | BOCA DA MATA | 5993989 | R$ 8.500,00 |
+| AL | 270100 | BOCA DA MATA | 2009501 | R$ 8.500,00 |
+| AL | 270100 | BOCA DA MATA | 3421449 | R$ 8.500,00 |
+| AL | 270100 | BOCA DA MATA | 2011700 | R$ 8.500,00 |
+| AL | 270100 | BOCA DA MATA | 2009471 | R$ 8.500,00 |
+| AL | 270100 | BOCA DA MATA | 5702895 | R$ 8.500,00 |
+| AL | 270110 | BRANQUINHA | 2719649 | R$ 10.000,00 |
+| AL | 270110 | BRANQUINHA | 3878376 | R$ 10.000,00 |
+| AL | 270110 | BRANQUINHA | 2721228 | R$ 10.000,00 |
+| AL | 270110 | BRANQUINHA | 5667771 | R$ 10.000,00 |
+| AL | 270110 | BRANQUINHA | 2720698 | R$ 10.000,00 |
+| AL | 270135 | CAMPESTRE | 4020081 | R$ 10.000,00 |
+| AL | 270135 | CAMPESTRE | 7688423 | R$ 10.000,00 |
+| AL | 270135 | CAMPESTRE | 7487746 | R$ 10.000,00 |
+| AL | 270150 | CAMPO GRANDE | 2719452 | R$ 10.000,00 |
+| AL | 270150 | CAMPO GRANDE | 6427731 | R$ 10.000,00 |
+| AL | 270150 | CAMPO GRANDE | 2721104 | R$ 10.000,00 |
+| AL | 270200 | COITÉ DO NÓIA | 2004429 | R$ 10.000,00 |
+| AL | 270200 | COITÉ DO NÓIA | 2720639 | R$ 10.000,00 |
+| AL | 270200 | COITÉ DO NÓIA | 2721007 | R$ 10.000,00 |
+| AL | 270200 | COITÉ DO NÓIA | 7244010 | R$ 10.000,00 |
+| AL | 270200 | COITÉ DO NÓIA | 2004402 | R$ 10.000,00 |
+| AL | 270210 | COLÔNIA LEOPOLDINA | 2719134 | R$ 8.500,00 |
+| AL | 270210 | COLÔNIA LEOPOLDINA | 6303021 | R$ 8.500,00 |
+| AL | 270210 | COLÔNIA LEOPOLDINA | 2719169 | R$ 8.500,00 |
+| AL | 270210 | COLÔNIA LEOPOLDINA | 6577326 | R$ 8.500,00 |
+| AL | 270210 | COLÔNIA LEOPOLDINA | 2719142 | R$ 8.500,00 |
+| AL | 270210 | COLÔNIA LEOPOLDINA | 6345425 | R$ 8.500,00 |
+| AL | 270210 | COLÔNIA LEOPOLDINA | 2719150 | R$ 8.500,00 |
+| AL | 270235 | CRAÍBAS | 2011433 | R$ 10.000,00 |
+| AL | 270235 | CRAÍBAS | 7724071 | R$ 10.000,00 |
+| AL | 270235 | CRAÍBAS | 2004666 | R$ 10.000,00 |
+| AL | 270235 | CRAÍBAS | 2011441 | R$ 10.000,00 |
+| AL | 270235 | CRAÍBAS | 2011719 | R$ 10.000,00 |
+| AL | 270235 | CRAÍBAS | 2004682 | R$ 10.000,00 |
+| AL | 270235 | CRAÍBAS | 2003929 | R$ 10.000,00 |
+| AL | 270235 | CRAÍBAS | 5836794 | R$ 10.000,00 |
+| AL | 270290 | GIRAU DO PONCIANO | 6170625 | R$ 10.000,00 |
+| AL | 270290 | GIRAU DO PONCIANO | 6170684 | R$ 10.000,00 |
+| AL | 270290 | GIRAU DO PONCIANO | 6170633 | R$ 10.000,00 |
+| AL | 270290 | GIRAU DO PONCIANO | 6170668 | R$ 10.000,00 |
+| AL | 270290 | GIRAU DO PONCIANO | 6170676 | R$ 10.000,00 |
+| AL | 270290 | GIRAU DO PONCIANO | 2720590 | R$ 10.000,00 |
+| AL | 270290 | GIRAU DO PONCIANO | 2720264 | R$ 10.000,00 |
+| AL | 270290 | GIRAU DO PONCIANO | 2721899 | R$ 10.000,00 |
+| AL | 270290 | GIRAU DO PONCIANO | 2719487 | R$ 10.000,00 |
+| AL | 270290 | GIRAU DO PONCIANO | 6170641 | R$ 10.000,00 |
+| AL | 270290 | GIRAU DO PONCIANO | 2720485 | R$ 10.000,00 |
+| AL | 270290 | GIRAU DO PONCIANO | 2720760 | R$ 10.000,00 |
+| AL | 270350 | JACUÍPE | 2007916 | R$ 10.000,00 |
+| AL | 270350 | JACUÍPE | 7440561 | R$ 10.000,00 |
+| AL | 270390 | JUNDIÁ | 2011085 | R$ 10.000,00 |
+| AL | 270390 | JUNDIÁ | 2007614 | R$ 10.000,00 |
+| AL | 270400 | JUNQUEIRO | 6876595 | R$ 10.000,00 |
+| AL | 270400 | JUNQUEIRO | 2721155 | R$ 10.000,00 |
+| AL | 270400 | JUNQUEIRO | 3456781 | R$ 10.000,00 |
+| AL | 270400 | JUNQUEIRO | 6965695 | R$ 10.000,00 |
+| AL | 270400 | JUNQUEIRO | 2721333 | R$ 10.000,00 |
+| AL | 270400 | JUNQUEIRO | 2720736 | R$ 10.000,00 |
+| AL | 270400 | JUNQUEIRO | 2705001 | R$ 10.000,00 |
+| AL | 270400 | JUNQUEIRO | 7742231 | R$ 10.000,00 |
+| AL | 270400 | JUNQUEIRO | 2721163 | R$ 10.000,00 |
+| AL | 270440 | MAJOR ISIDORO | 2722542 | R$ 10.000,00 |
+| AL | 270440 | MAJOR ISIDORO | 2722526 | R$ 10.000,00 |
+| AL | 270440 | MAJOR ISIDORO | 2722453 | R$ 10.000,00 |
+| AL | 270440 | MAJOR ISIDORO | 6224067 | R$ 10.000,00 |
+| AL | 270440 | MAJOR ISIDORO | 2722518 | R$ 10.000,00 |
+| AL | 270440 | MAJOR ISIDORO | 2004461 | R$ 10.000,00 |
+| AL | 270440 | MAJOR ISIDORO | 6224059 | R$ 10.000,00 |
+| AL | 270450 | MARAGOGI | 2722712 | R$ 8.500,00 |
+| AL | 270450 | MARAGOGI | 2722658 | R$ 8.500,00 |
+| AL | 270450 | MARAGOGI | 2722720 | R$ 8.500,00 |
+| AL | 270450 | MARAGOGI | 2722674 | R$ 8.500,00 |
+| AL | 270450 | MARAGOGI | 2722747 | R$ 8.500,00 |
+| AL | 270520 | MESSIAS | 2720884 | R$ 8.500,00 |
+| AL | 270520 | MESSIAS | 2720302 | R$ 8.500,00 |
+| AL | 270530 | MINADOR DO NEGRÃO | 7406975 | R$ 10.000,00 |
+| AL | 270530 | MINADOR DO NEGRÃO | 2722054 | R$ 10.000,00 |
+| AL | 270540 | MONTEIRÓPOLIS | 4020391 | R$ 10.000,00 |
+| AL | 270540 | MONTEIRÓPOLIS | 2008734 | R$ 10.000,00 |
+| AL | 270540 | MONTEIRÓPOLIS | 2719517 | R$ 10.000,00 |
+| AL | 270590 | OLHO D'ÁGUA GRANDE | 2721066 | R$ 10.000,00 |
+| AL | 270590 | OLHO D'ÁGUA GRANDE | 3036421 | R$ 10.000,00 |
+| AL | 270610 | OURO BRANCO | 2793938 | R$ 10.000,00 |
+| AL | 270610 | OURO BRANCO | 7013205 | R$ 10.000,00 |
+| AL | 270610 | OURO BRANCO | 2008270 | R$ 10.000,00 |
+| AL | 270610 | OURO BRANCO | 3518027 | R$ 10.000,00 |
+| AL | 270644 | PARIPUEIRA | 6424198 | R$ 8.500,00 |
+| AL | 270644 | PARIPUEIRA | 2721414 | R$ 8.500,00 |
+| AL | 270644 | PARIPUEIRA | 2721503 | R$ 8.500,00 |
+| AL | 270660 | PAULO JACINTO | 2720418 | R$ 10.000,00 |
+| AL | 270680 | PIAÇABUÇU | 2702606 | R$ 10.000,00 |
+| AL | 270680 | PIAÇABUÇU | 5886457 | R$ 10.000,00 |
+| AL | 270680 | PIAÇABUÇU | 2719665 | R$ 10.000,00 |
+| AL | 270680 | PIAÇABUÇU | 2011158 | R$ 10.000,00 |
+| AL | 270680 | PIAÇABUÇU | 2721392 | R$ 10.000,00 |
+| AL | 270680 | PIAÇABUÇU | 2011611 | R$ 10.000,00 |
+| AL | 270710 | PIRANHAS | 2704544 | R$ 8.500,00 |
+| AL | 270710 | PIRANHAS | 2721678 | R$ 8.500,00 |
+| AL | 270710 | PIRANHAS | 2704501 | R$ 8.500,00 |
+| AL | 270710 | PIRANHAS | 2704536 | R$ 8.500,00 |
+| AL | 270710 | PIRANHAS | 2704978 | R$ 8.500,00 |
+| AL | 270720 | POÇO DAS TRINCHEIRAS | 2007517 | R$ 10.000,00 |
+| AL | 270720 | POÇO DAS TRINCHEIRAS | 2007509 | R$ 10.000,00 |
+| AL | 270720 | POÇO DAS TRINCHEIRAS | 7206429 | R$ 10.000,00 |
+| AL | 270730 | PORTO CALVO | 6524915 | R$ 8.500,00 |
+| AL | 270730 | PORTO CALVO | 6524966 | R$ 8.500,00 |
+| AL | 270730 | PORTO CALVO | 2720647 | R$ 8.500,00 |
+| AL | 270730 | PORTO CALVO | 6002897 | R$ 8.500,00 |
+| AL | 270730 | PORTO CALVO | 6524958 | R$ 8.500,00 |
+| AL | 270730 | PORTO CALVO | 6524931 | R$ 8.500,00 |
+| AL | 270730 | PORTO CALVO | 2721074 | R$ 8.500,00 |
+| AL | 270730 | PORTO CALVO | 6002862 | R$ 8.500,00 |
+| AL | 270730 | PORTO CALVO | 2719908 | R$ 8.500,00 |
+| AL | 270730 | PORTO CALVO | 2719746 | R$ 8.500,00 |
+| AL | 270760 | QUEBRANGULO | 2721813 | R$ 10.000,00 |
+| AL | 270760 | QUEBRANGULO | 6459102 | R$ 10.000,00 |
+| AL | 270760 | QUEBRANGULO | 2721848 | R$ 10.000,00 |
+| AL | 270760 | QUEBRANGULO | 2721821 | R$ 10.000,00 |
+| AL | 270770 | RIO LARGO | 6685331 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 2719843 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 2720787 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 2704986 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 2719606 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 2722089 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 6113281 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 6685315 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 2721554 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 2719614 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 2720248 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 2721562 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 2720922 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 2720116 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 6685323 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 7258917 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 7258909 | R$ 8.500,00 |
+| AL | 270770 | RIO LARGO | 2722046 | R$ 8.500,00 |
+| AL | 270800 | SANTANA DO IPANEMA | 2004119 | R$ 8.500,00 |
+| AL | 270800 | SANTANA DO IPANEMA | 2004135 | R$ 8.500,00 |
+| AL | 270800 | SANTANA DO IPANEMA | 2004062 | R$ 8.500,00 |
+| AL | 270800 | SANTANA DO IPANEMA | 2004046 | R$ 8.500,00 |
+| AL | 270800 | SANTANA DO IPANEMA | 2003309 | R$ 8.500,00 |
+| AL | 270800 | SANTANA DO IPANEMA | 3423751 | R$ 8.500,00 |
+| AL | 270800 | SANTANA DO IPANEMA | 2004070 | R$ 8.500,00 |
+| AL | 270800 | SANTANA DO IPANEMA | 2004127 | R$ 8.500,00 |
+| AL | 270800 | SANTANA DO IPANEMA | 2004100 | R$ 8.500,00 |
+| AL | 270800 | SANTANA DO IPANEMA | 7383452 | R$ 8.500,00 |
+| AL | 270800 | SANTANA DO IPANEMA | 7317808 | R$ 8.500,00 |
+| AL | 270820 | SÃO BRÁS | 2719967 | R$ 10.000,00 |
+| AL | 270820 | SÃO BRÁS | 2008475 | R$ 10.000,00 |
+| AL | 270820 | SÃO BRÁS | 2721996 | R$ 10.000,00 |
+| AL | 270870 | SÃO MIGUEL DOS MILAGRES | 2009579 | R$ 10.000,00 |
+| AL | 270870 | SÃO MIGUEL DOS MILAGRES | 2009137 | R$ 10.000,00 |
+| AL | 270870 | SÃO MIGUEL DOS MILAGRES | 2009145 | R$ 10.000,00 |
+| AL | 270870 | SÃO MIGUEL DOS MILAGRES | 7063903 | R$ 10.000,00 |
+| AL | 270890 | SATUBA | 3060896 | R$ 8.500,00 |
+| AL | 270890 | SATUBA | 2008181 | R$ 8.500,00 |
+| AL | 270890 | SATUBA | 2008165 | R$ 8.500,00 |
+| AL | 270890 | SATUBA | 3231011 | R$ 8.500,00 |
+| AL | 270890 | SATUBA | 2793946 | R$ 8.500,00 |
+| AL | 270890 | SATUBA | 3507572 | R$ 8.500,00 |
+| AL | 270940 | VIÇOSA | 2003562 | R$ 8.500,00 |
+| AL | 270940 | VIÇOSA | 2003554 | R$ 8.500,00 |
+| AL | 270940 | VIÇOSA | 2003481 | R$ 8.500,00 |
+| AL | 270940 | VIÇOSA | 7913915 | R$ 8.500,00 |
+| AL | 270940 | VIÇOSA | 2004305 | R$ 8.500,00 |
+| AL | 270940 | VIÇOSA | 6363601 | R$ 8.500,00 |
+| AL | 270940 | VIÇOSA | 9399968 | R$ 8.500,00 |
+| AL | 270940 | VIÇOSA | 2011603 | R$ 8.500,00 |
+| TOTAL | 36 MUNICÍPIOS | 218 CNES | R$ 1.986.500,00 |  |

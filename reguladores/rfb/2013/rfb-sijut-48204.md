@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48204/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48204/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48204"
-sha256_texto: "ca557b4fa219cd89b3797318ae28b8b8cb66f5283651d12b844d2e7983be29ad"
+sha256_texto: "77dd3ceae1fc98ef4b6503f6fc0d030a1d07877cba330512ba2e701c2e74c250"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/NHO nº 282, de 28 de novembro de 2013
@@ -35,4 +35,16 @@ RELAÇÃO DOS EXCLUÍDOS DO PROGRAMA DE RECUPERAÇÃ FISCAL- REFIS
 
 Art. 5º, II, da Lei nº 9.964/2000
 
-<table>   <tr>    <td><p> </p></td>    <td colspan="3">    <p> RELAÇÃO    DOS CONTRIBUINTES EXCLUÍDOS DO REFIS</p>    </td>   </tr>   <tr>    <td><p> </p></td>    <td>    <p>CNPJ</p>    </td>    <td colspan="2">    <p>CONTRIBUINTE</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>01.950.019/0001-61</p>    </td>    <td>    <p>INDÚSTRIA DE NAVALHAS E MATRIZES LUIZ LTDA-ME</p>    </td>    <td><p> </p></td>   </tr>   <tr>    <td colspan="2">    <p>89.905.608/0001-79</p>    </td>    <td>    <p>L REINEHR- ME</p>    </td>    <td><p> </p></td>   </tr>   <tr>    <td colspan="2">    <p>91.020.800/0001-20</p>    </td>    <td>    <p>TRANSPORTES REMAR LTDA- ME</p>    </td>    <td><p> </p></td>   </tr>   <tr>    <td colspan="2">    <p>91.851.006/0001-28</p>    </td>    <td>    <p>JOÃO D MENEZES- ME</p>    </td>    <td><p> </p></td>   </tr>   <tr>    <td colspan="2">    <p>91.909.879/0001-44</p>    </td>    <td>    <p>BECKER BRUXEL CONFECÇÕES LTDA- ME</p>    </td>    <td><p> </p></td>   </tr>   <tr>    <td colspan="2">    <p>92.333.848/0001-50</p>    </td>    <td>    <p>COMÉRCIO DE MATERIAIS DE CONSTRUÇÃO LIDIA LTDA</p>    </td>    <td><p> </p></td>   </tr>   <tr>    <td colspan="2">    <p>93.525.624/0001-03</p>    </td>    <td>    <p>PAULO RICARDO SCHIRMER - ME</p>    </td>    <td><p> </p></td>   </tr>   <tr>    <td colspan="2">    <p>94.744.547/0001-45</p>    </td>    <td>    <p>SERVIDADOS COMPUTADORES E SISTEMAS LTDA- EPP</p>    </td>    <td><p> </p></td>   </tr>      <tr>    <td></td>    <td></td>    <td></td>    <td></td>   </tr>     </table>
+<table>
+<tr><td></td><td colspan="3">RELAÇÃO DOS CONTRIBUINTES EXCLUÍDOS DO REFIS</td></tr>
+<tr><td></td><td>CNPJ</td><td colspan="2">CONTRIBUINTE</td></tr>
+<tr><td colspan="2">01.950.019/0001-61</td><td>INDÚSTRIA DE NAVALHAS E MATRIZES LUIZ LTDA-ME</td><td></td></tr>
+<tr><td colspan="2">89.905.608/0001-79</td><td>L REINEHR- ME</td><td></td></tr>
+<tr><td colspan="2">91.020.800/0001-20</td><td>TRANSPORTES REMAR LTDA- ME</td><td></td></tr>
+<tr><td colspan="2">91.851.006/0001-28</td><td>JOÃO D MENEZES- ME</td><td></td></tr>
+<tr><td colspan="2">91.909.879/0001-44</td><td>BECKER BRUXEL CONFECÇÕES LTDA- ME</td><td></td></tr>
+<tr><td colspan="2">92.333.848/0001-50</td><td>COMÉRCIO DE MATERIAIS DE CONSTRUÇÃO LIDIA LTDA</td><td></td></tr>
+<tr><td colspan="2">93.525.624/0001-03</td><td>PAULO RICARDO SCHIRMER - ME</td><td></td></tr>
+<tr><td colspan="2">94.744.547/0001-45</td><td>SERVIDADOS COMPUTADORES E SISTEMAS LTDA- EPP</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>

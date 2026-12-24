@@ -29,7 +29,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>RJ</p> </td> <td> <p>01.410.577/0001-34</p> </td> <td> <p>85.873.09-1</p> </td> <td> <p>GUARDIAN DO BRASIL VIDROS PLANOS LTDA</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>RJ</p> </td> <td> <p>47.462.774/0003-60</p> </td> <td> <p>15.495.30-8</p> </td> <td> <p>BTG PACTUAL COMMODITIES (BR) S.A.</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>RJ</p> </td> <td> <p>45.807.217/0001-46</p> </td> <td> <p>15.518.93-6</p> </td> <td> <p>CNOOC TRADING BRASIL LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>35</td><td>RJ</td><td>01.410.577/0001-34</td><td>85.873.09-1</td><td>GUARDIAN DO BRASIL VIDROS PLANOS LTDA</td></tr>
+<tr><td>36</td><td>RJ</td><td>47.462.774/0003-60</td><td>15.495.30-8</td><td>BTG PACTUAL COMMODITIES (BR) S.A.</td></tr>
+<tr><td>37</td><td>RJ</td><td>45.807.217/0001-46</td><td>15.518.93-6</td><td>CNOOC TRADING BRASIL LTDA</td></tr>
+</table>
 
 ”.
 

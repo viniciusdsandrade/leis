@@ -85,15 +85,44 @@ XXVI - Campo 25 - Código de Barras: espaço reservado para impressão do Códig
 
 I - Códigos de unidade da Federação:
 
-<table><tbody><tr><td> <p>01 – 9</p> </td> <td> <p>Acre</p> </td> <td> <p>16 - 7</p> </td> <td> <p>Paraíba</p> </td> </tr><tr><td> <p>02 – 7</p> </td> <td> <p>Alagoas</p> </td> <td> <p>17 - 5</p> </td> <td> <p>Paraná</p> </td> </tr><tr><td> <p>03 – 5</p> </td> <td> <p>Amapá</p> </td> <td> <p>18 - 3</p> </td> <td> <p>Pernambuco</p> </td> </tr><tr><td> <p>04 – 3</p> </td> <td> <p>Amazonas</p> </td> <td> <p>19 - 1</p> </td> <td> <p>Piauí</p> </td> </tr><tr><td> <p>05 – 1</p> </td> <td> <p>Bahia</p> </td> <td> <p>20 - 5</p> </td> <td> <p>Rio Grande do Norte</p> </td> </tr><tr><td> <p>06 – 0</p> </td> <td> <p>Ceará</p> </td> <td> <p>21 - 3</p> </td> <td> <p>Rio Grande do Sul</p> </td> </tr><tr><td> <p>07 – 8</p> </td> <td> <p>Distrito Federal</p> </td> <td> <p>22 - 1</p> </td> <td> <p>Rio de Janeiro</p> </td> </tr><tr><td> <p>08 – 6</p> </td> <td> <p>Espirito Santo</p> </td> <td> <p>23 - 0</p> </td> <td> <p>Rondônia</p> </td> </tr><tr><td> <p>10 – 8</p> </td> <td> <p>Goiás</p> </td> <td> <p>24 - 8</p> </td> <td> <p>Roraima</p> </td> </tr><tr><td> <p>12 – 4</p> </td> <td> <p>Maranhão</p> </td> <td> <p>25 - 6</p> </td> <td> <p>Santa Catarina</p> </td> </tr><tr><td> <p>13 – 2</p> </td> <td> <p>Mato Grosso</p> </td> <td> <p>26 - 4</p> </td> <td> <p>São Paulo</p> </td> </tr><tr><td> <p>28 – 0</p> </td> <td> <p>Mato Grosso do Sul</p> </td> <td> <p>27 - 2</p> </td> <td> <p>Sergipe</p> </td> </tr><tr><td> <p>14 – 0</p> </td> <td> <p>Minas Gerais</p> </td> <td> <p>29 - 9</p> </td> <td> <p>Tocantins</p> </td> </tr><tr><td> <p>15 – 9</p> </td> <td> <p>Pará</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| 01 – 9 | Acre | 16 - 7 | Paraíba |
+| --- | --- | --- | --- |
+| 02 – 7 | Alagoas | 17 - 5 | Paraná |
+| 03 – 5 | Amapá | 18 - 3 | Pernambuco |
+| 04 – 3 | Amazonas | 19 - 1 | Piauí |
+| 05 – 1 | Bahia | 20 - 5 | Rio Grande do Norte |
+| 06 – 0 | Ceará | 21 - 3 | Rio Grande do Sul |
+| 07 – 8 | Distrito Federal | 22 - 1 | Rio de Janeiro |
+| 08 – 6 | Espirito Santo | 23 - 0 | Rondônia |
+| 10 – 8 | Goiás | 24 - 8 | Roraima |
+| 12 – 4 | Maranhão | 25 - 6 | Santa Catarina |
+| 13 – 2 | Mato Grosso | 26 - 4 | São Paulo |
+| 28 – 0 | Mato Grosso do Sul | 27 - 2 | Sergipe |
+| 14 – 0 | Minas Gerais | 29 - 9 | Tocantins |
+| 15 – 9 | Pará |  |  |
 
 II - Especificações / Códigos de Receita:
 
-<table><tbody><tr><td> <p>a)</p> </td> <td> <p>ICMS Comunicação</p> </td> <td> <p>- Código 10001-3;</p> </td> </tr><tr><td> <p>b)</p> </td> <td> <p>ICMS Energia Elétrica</p> </td> <td> <p>- Código 10002-1;</p> </td> </tr><tr><td> <p>c)</p> </td> <td> <p>ICMS Transporte</p> </td> <td> <p>- Código 10003-0;</p> </td> </tr><tr><td> <p>d)</p> </td> <td> <p>ICMS Substituição Tributária</p> </td> <td> <p>- Código 10004-8;</p> </td> </tr><tr><td> <p>e)</p> </td> <td> <p>ICMS Importação</p> </td> <td> <p>- Código 10005-6;</p> </td> </tr><tr><td> <p>f)</p> </td> <td> <p>ICMS Autuação Fiscal</p> </td> <td> <p>- Código 10006-4;</p> </td> </tr><tr><td> <p>g)</p> </td> <td> <p>ICMS Parcelamento</p> </td> <td> <p>- Código 10007-2</p> </td> </tr><tr><td> <p>h)</p> </td> <td> <p>ICMS Dívida Ativa</p> </td> <td> <p>- Código 15001-0;</p> </td> </tr><tr><td> <p>i)</p> </td> <td> <p>Multa p/infração à obrigação acessória</p> </td> <td> <p>- Código 50001-1;</p> </td> </tr><tr><td> <p>j)</p> </td> <td> <p>Taxa</p> </td> <td> <p>- Código 60001-6.</p> </td> </tr></tbody></table>
+| a) | ICMS Comunicação | - Código 10001-3; |
+| --- | --- | --- |
+| b) | ICMS Energia Elétrica | - Código 10002-1; |
+| c) | ICMS Transporte | - Código 10003-0; |
+| d) | ICMS Substituição Tributária | - Código 10004-8; |
+| e) | ICMS Importação | - Código 10005-6; |
+| f) | ICMS Autuação Fiscal | - Código 10006-4; |
+| g) | ICMS Parcelamento | - Código 10007-2 |
+| h) | ICMS Dívida Ativa | - Código 15001-0; |
+| i) | Multa p/infração à obrigação acessória | - Código 50001-1; |
+| j) | Taxa | - Código 60001-6. |
 
 **§ 2º** A GNRE obedecerá às seguintes especificações gráficas:
 
-<table><tbody><tr><td> <p>I</p> </td> <td> <p>- medidas:</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>a) 10,5 x 21,0 cm, quando impressa em formulário plano;</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>b) 10,2 x 24,0 cm, quando impressa em formulário contínuo;</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>- será utilizado papel sulfite (apergaminhado) branco, de primeira qualidade, gramatura de 75 gramas por metro quadrado;</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>- o texto e a tarja da “Guia Nacional de Recolhimento de Tributos Estaduais – GNRE” serão impressos na cor preta;</p> </td> </tr></tbody></table>
+| I | - medidas: |
+| --- | --- |
+|  | a) 10,5 x 21,0 cm, quando impressa em formulário plano; |
+|  | b) 10,2 x 24,0 cm, quando impressa em formulário contínuo; |
+| II | - será utilizado papel sulfite (apergaminhado) branco, de primeira qualidade, gramatura de 75 gramas por metro quadrado; |
+| III | - o texto e a tarja da “Guia Nacional de Recolhimento de Tributos Estaduais – GNRE” serão impressos na cor preta; |
 
 **§ 3º** A GNRE será emitida em 3 vias com a seguinte destinação:
 

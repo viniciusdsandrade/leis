@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60143/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60143/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60143"
-sha256_texto: "9b613e4cd349ce9026375a7f0b7ac550f6116c17b6825d3117ac71f09e3eabf1"
+sha256_texto: "c917a1b2176b075aea3fe2b2a43388476d65146ef19c8a5b7351947ecf0bc955"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 3, de 8 de janeiro de 2015
@@ -27,7 +27,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PONTA GROSSA – PR, no uso das atrib
 
 **Art. 2º** - Dados para divulgação no sítio da RFB, conforme art. 19 da IN/RFB nº 758, de 25 de julho de 2007:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial</p>  		</td>  		<td>  			<p>Curucaca  			Geradora S. A.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			nº</p>  		</td>  		<td>  			<p>14.657.364/0001-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto:</p>  		</td>  		<td>  			<p>UHE  			– Salto Curucaca   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Portaria  			de Aprovação:</p>  		</td>  		<td>  			<p>Portaria  			nº 411, de  de 6 de julho de 2011 e Resolução  			Autorizativa nº 4.824, de 2 de setembro de 2014, da Agência  			Nacional de Energia Elétrica – ANEEL com  			transferência de titularidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de Infraestrutura:</p>  		</td>  		<td>  			<p>Energia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ato  			Declaratório Executivo:</p>  		</td>  		<td>  			<p>ADE  			DRF/PTG nº 03/2015</p>  		</td>  	</tr>  </table>
+| Nome Empresarial | Curucaca Geradora S. A. |
+| --- | --- |
+| CNPJ nº | 14.657.364/0001-53 |
+| Nome do Projeto: | UHE – Salto Curucaca |
+| Portaria de Aprovação: | Portaria nº 411, de de 6 de julho de 2011 e Resolução Autorizativa nº 4.824, de 2 de setembro de 2014, da Agência Nacional de Energia Elétrica – ANEEL com transferência de titularidade |
+| Setor de Infraestrutura: | Energia |
+| Ato Declaratório Executivo: | ADE DRF/PTG nº 03/2015 |
 
 **Art.3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43271/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43271/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43271"
-sha256_texto: "a7cca010514b9441675e18feccd95067b9110655882ef3ac424da07b36173c54"
+sha256_texto: "7623956913e7af40fc06313328b2e10158a3afd06b0298b3799b0b6f80f18e3f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 177, de 25 de junho de 2013
@@ -41,8 +41,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>22.904.039-20</p>    </td>   </tr>  </table>
+22.904.039-20
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.985.266/0001-30</p>    </td>    <td>    <p>79.064.390/0001-13</p>    </td>   </tr>  </table>
+| 00.985.266/0001-30 | 79.064.390/0001-13 |
+| --- | --- |

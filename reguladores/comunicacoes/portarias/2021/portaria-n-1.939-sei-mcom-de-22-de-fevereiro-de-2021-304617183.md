@@ -27,4 +27,7 @@ FÁBIO FARIA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Localidade</p></td>      <td rowspan="1" colspan="1"><p>Canal</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Macapá/AP</p></td>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>GTVD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aracaju/SE</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>GTVD</p></td>     </tr>    </tbody>   </table>
+| Localidade | Canal | Serviço |
+| --- | --- | --- |
+| Macapá/AP | 46 | GTVD |
+| Aracaju/SE | 49 | GTVD |

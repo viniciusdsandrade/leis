@@ -37,7 +37,9 @@ Considerando a correspondente avaliação pela Secretaria Especial de Saúde Ind
 
 **Art. 1º** Fica habilitado ao recebimento do Incentivo de Atenção Especializada aos Povos Indígenas (IAE-PI), conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>170210</p></td><td></td><td><p>TO</p></td><td><p>ARAGUAÍNA</p></td><td><p>CAPS AD DE ARAGUAÍNA</p></td><td><p>7566700</p></td><td><p>MUNICIPAL</p></td><td><p>81.04 (IAE - PI)</p></td><td><p>71.604,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 170210 | TO | ARAGUAÍNA | CAPS AD DE ARAGUAÍNA | 7566700 | MUNICIPAL | 81.04 (IAE - PI) | 71.604,00 |
 
 **Art. 2º** Fica estabelecido recurso financeiro do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 71.604,00 (setenta e um mil e seiscentos e quatro reais), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado de Tocantins e Município de Araguaína.
 

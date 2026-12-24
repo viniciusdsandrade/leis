@@ -103,7 +103,32 @@ Renomeado o Anexo Único para Anexo I pelo Conv. ICMS 113/21, efeitos a partir d
 
 **Entidades Filantrópicas**
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>Município</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Entidade (nome empresarial)</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Cuiabá</p> </td> <td> <p>03.468.485/0001-30</p> </td> <td> <p>Associação de Proteção à Maternidade e à Infância de Cuiabá</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Cuiabá</p> </td> <td> <p>05.877.609/0001-67</p> </td> <td> <p>Hospital Beneficente Santa Helena</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Cuiabá</p> </td> <td> <p>03.476.629/0001-09</p> </td> <td> <p>Sociedade Beneficente da Santa Casa de Misericórdia</p> </td> </tr><tr><td colspan="4"> <p>Excluído o item 4 pelo Conv. ICMS 153/21, efeitos a partir de 22.10.21.</p> </td> </tr><tr><td colspan="4"> <p>Redação orginal do item 4 efeitos até 21.10.21.</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Cáceres</p> </td> <td> <p>60.922.168/0018-24</p> </td> <td> <p>Associação Congregação de Santa Catarina</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Campo Novo do Parecis</p> </td> <td> <p>04.854.005/0001-32</p> </td> <td> <p>Associação Pro Saúde do Parecis</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Lucas do Rio Verde</p> </td> <td> <p>03.178.170/0001-59</p> </td> <td> <p>Fundação Luverdense de Saúde</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Poconé</p> </td> <td> <p>03.073.889/0001-25</p> </td> <td> <p>Associação Beneficência Poconeana</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Poxoréo</p> </td> <td> <p>03.128.118/0001-98</p> </td> <td> <p>Sociedade Hospitalar São João Batista</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Rondonópolis</p> </td> <td> <p>00.176.040/0001-99</p> </td> <td> <p>Associação Espírita Beneficente Paulo de Tarso</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Rondonópolis</p> </td> <td> <p>03.099.157/0001-04</p> </td> <td> <p>Santa Casa de Misericórdia e Maternidade de Rondonópolis</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Sinop</p> </td> <td> <p>32.944.118/0001-64</p> </td> <td> <p>Fundação de Saúde Comunitária de Sinop</p> </td> </tr><tr><td colspan="4"> <p>Acrescidos os itens 12 e 13 pelo Convênio ICMS 32/17, efeitos a partir de 03.05.17.</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Cuiabá</p> </td> <td> <p>03.984.624/0001-89</p> </td> <td> <p>Instituto Lions da Visão</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Rondonópolis</p> </td> <td> <p>60.975.737/0077-50</p> </td> <td> <p>Sociedade Beneficente São Camilo</p> </td> </tr><tr><td colspan="4"> <p>Acrescido o item 14 pelo Convênio ICMS 153/21, efeitos a partir de 22.10.21.</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Cáceres</p> </td> <td> <p>24.232.886/0177-28</p> </td> <td> <p>Pró Saúde – Associação Beneficente de Assistência Social e Hospitalar</p> </td> </tr><tr><td colspan="4"> <p>Acrescido o item 15 pelo Convênio ICMS 30/22, efeitos a partir de 27.04.22.</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Campo Verde</p> </td> <td> <p>09.364.737/0001-68</p> </td> <td> <p>Associação Social Amigos da Solidariedade (ASAS)</p> </td> </tr><tr><td colspan="4"> <p>Acrescidos os itens 16 e 17 pelo Convênio ICMS 131/24, efeitos a partir de 13.12.24.</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Vila Bela da Santíssima Trindade</p> </td> <td> <p>03.004.504/0003-30</p> </td> <td> <p>Missão Cristã Brasileira</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Diamantino</p> </td> <td> <p>31.827.187/0001-25</p> </td> <td> <p>Associação Santa Madre Paulina</p> </td> </tr></tbody></table>
+<table>
+<tr><td></td><td>Município</td><td>CNPJ</td><td>Entidade (nome empresarial)</td></tr>
+<tr><td>1</td><td>Cuiabá</td><td>03.468.485/0001-30</td><td>Associação de Proteção à Maternidade e à Infância de Cuiabá</td></tr>
+<tr><td>2</td><td>Cuiabá</td><td>05.877.609/0001-67</td><td>Hospital Beneficente Santa Helena</td></tr>
+<tr><td>3</td><td>Cuiabá</td><td>03.476.629/0001-09</td><td>Sociedade Beneficente da Santa Casa de Misericórdia</td></tr>
+<tr><td colspan="4">Excluído o item 4 pelo Conv. ICMS 153/21, efeitos a partir de 22.10.21.</td></tr>
+<tr><td colspan="4">Redação orginal do item 4 efeitos até 21.10.21.</td></tr>
+<tr><td>4</td><td>Cáceres</td><td>60.922.168/0018-24</td><td>Associação Congregação de Santa Catarina</td></tr>
+<tr><td>5</td><td>Campo Novo do Parecis</td><td>04.854.005/0001-32</td><td>Associação Pro Saúde do Parecis</td></tr>
+<tr><td>6</td><td>Lucas do Rio Verde</td><td>03.178.170/0001-59</td><td>Fundação Luverdense de Saúde</td></tr>
+<tr><td>7</td><td>Poconé</td><td>03.073.889/0001-25</td><td>Associação Beneficência Poconeana</td></tr>
+<tr><td>8</td><td>Poxoréo</td><td>03.128.118/0001-98</td><td>Sociedade Hospitalar São João Batista</td></tr>
+<tr><td>9</td><td>Rondonópolis</td><td>00.176.040/0001-99</td><td>Associação Espírita Beneficente Paulo de Tarso</td></tr>
+<tr><td>10</td><td>Rondonópolis</td><td>03.099.157/0001-04</td><td>Santa Casa de Misericórdia e Maternidade de Rondonópolis</td></tr>
+<tr><td>11</td><td>Sinop</td><td>32.944.118/0001-64</td><td>Fundação de Saúde Comunitária de Sinop</td></tr>
+<tr><td colspan="4">Acrescidos os itens 12 e 13 pelo Convênio ICMS 32/17, efeitos a partir de 03.05.17.</td></tr>
+<tr><td>12</td><td>Cuiabá</td><td>03.984.624/0001-89</td><td>Instituto Lions da Visão</td></tr>
+<tr><td>13</td><td>Rondonópolis</td><td>60.975.737/0077-50</td><td>Sociedade Beneficente São Camilo</td></tr>
+<tr><td colspan="4">Acrescido o item 14 pelo Convênio ICMS 153/21, efeitos a partir de 22.10.21.</td></tr>
+<tr><td>14</td><td>Cáceres</td><td>24.232.886/0177-28</td><td>Pró Saúde – Associação Beneficente de Assistência Social e Hospitalar</td></tr>
+<tr><td colspan="4">Acrescido o item 15 pelo Convênio ICMS 30/22, efeitos a partir de 27.04.22.</td></tr>
+<tr><td>15</td><td>Campo Verde</td><td>09.364.737/0001-68</td><td>Associação Social Amigos da Solidariedade (ASAS)</td></tr>
+<tr><td colspan="4">Acrescidos os itens 16 e 17 pelo Convênio ICMS 131/24, efeitos a partir de 13.12.24.</td></tr>
+<tr><td>16</td><td>Vila Bela da Santíssima Trindade</td><td>03.004.504/0003-30</td><td>Missão Cristã Brasileira</td></tr>
+<tr><td>17</td><td>Diamantino</td><td>31.827.187/0001-25</td><td>Associação Santa Madre Paulina</td></tr>
+</table>
 
 Acrescido o Anexo II pelo Conv. ICMS 113/21, efeitos a partir de 01.08.21.
 
@@ -111,7 +136,13 @@ Acrescido o Anexo II pelo Conv. ICMS 113/21, efeitos a partir de 01.08.21.
 
 (Entidades Beneficiadas do Estado do Maranhão)
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Município</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Entidade (nome empresarial)</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>São Luís - MA</p> </td> <td> <p>86.970.803/0001-94</p> </td> <td> <p>Centro Assistencial Elgitha Brandão</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>São Luís - MA</p> </td> <td> <p>06.048.565/0001-25</p> </td> <td> <p>Associação de Pais e Amigos dos Excepcionais – APAE de São Luís</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>São Luís - MA</p> </td> <td> <p>05.292.982/0001-56</p> </td> <td> <p>Fundação Antônio Jorge Dino</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>São Luís - MA</p> </td> <td> <p>06.275.762/0001-87</p> </td> <td> <p>Santa Casa de Misericórdia do Maranhão</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Cururupu - MA</p> </td> <td> <p>06.128.938/0001-78</p> </td> <td> <p>Santa Casa de Misericórdia de Cururupu</p> </td> </tr></tbody></table>
+| Item | Município | CNPJ | Entidade (nome empresarial) |
+| --- | --- | --- | --- |
+| 1 | São Luís - MA | 86.970.803/0001-94 | Centro Assistencial Elgitha Brandão |
+| 2 | São Luís - MA | 06.048.565/0001-25 | Associação de Pais e Amigos dos Excepcionais – APAE de São Luís |
+| 3 | São Luís - MA | 05.292.982/0001-56 | Fundação Antônio Jorge Dino |
+| 4 | São Luís - MA | 06.275.762/0001-87 | Santa Casa de Misericórdia do Maranhão |
+| 5 | Cururupu - MA | 06.128.938/0001-78 | Santa Casa de Misericórdia de Cururupu |
 
 Acrescido o Anexo III pelo Conv. ICMS 30/22, efeitos a partir de 27.04.22.
 
@@ -119,7 +150,9 @@ Acrescido o Anexo III pelo Conv. ICMS 30/22, efeitos a partir de 27.04.22.
 
 **(Entidades Beneficiadas do Estado do Piauí)**
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Município</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Entidade (nome empresarial)</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Parnaíba</p> <p> - PI</p> </td> <td> <p>06.705.990/0001-40</p> </td> <td> <p>Hospital e Maternidade Marques Basto</p> </td> </tr></tbody></table>
+| Item | Município | CNPJ | Entidade (nome empresarial) |
+| --- | --- | --- | --- |
+| 1 | Parnaíba<br>- PI | 06.705.990/0001-40 | Hospital e Maternidade Marques Basto |
 
 Acrescido o Anexo IV pelo Conv. ICMS 131/24, efeitos a partir de 13.12.24.
 
@@ -127,4 +160,6 @@ Acrescido o Anexo IV pelo Conv. ICMS 131/24, efeitos a partir de 13.12.24.
 
 (Entidades Beneficiadas do Estado do Ceará)
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Município</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Entidade (nome empresarial)</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Fortaleza</p> </td> <td> <p>07.273.592/0001-64</p> </td> <td> <p>Irmandade Beneficente da Santa Casa da Misericórdia de Fortaleza</p> </td> </tr></tbody></table>
+| Item | Município | CNPJ | Entidade (nome empresarial) |
+| --- | --- | --- | --- |
+| 1 | Fortaleza | 07.273.592/0001-64 | Irmandade Beneficente da Santa Casa da Misericórdia de Fortaleza |

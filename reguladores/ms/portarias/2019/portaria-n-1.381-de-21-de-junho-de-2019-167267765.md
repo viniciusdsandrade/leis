@@ -21,7 +21,8 @@ O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA SAÚDE, no uso da competência de Mini
 
 **Art. 1º** Tornar sem efeito o seguinte trecho do Anexo da Portaria nº 2.230, de 5 de setembro de 2017, publicada no Diário Oficial da União nº 173, de 8 de setembro de 2017:
 
-<table><tr></tr><tr><td><p>36</p></td><td><p>BA</p></td><td><p>291085</p></td><td><p>Filadélfia</p></td><td><p>2014</p></td></tr></table>
+| 36 | BA | 291085 | Filadélfia | 2014 |
+| --- | --- | --- | --- | --- |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -31,7 +31,12 @@ FERNANDO HADDAD
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério da Integração e do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>606.916</p></td>      <td rowspan="1" colspan="1"><p>910.249</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>53000 Ministério da Integração e do Desenvolvimento Regional</td><td>606.916</td><td>910.249</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -45,7 +50,12 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 Redução no Anexo II-B do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, SUJEITAS AOS LIMITES DA LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023, RESSALVADAS NOS TERMOS DA LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério da Integração e do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>107.701</p></td>      <td rowspan="1" colspan="1"><p>161.551</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>53000 Ministério da Integração e do Desenvolvimento Regional</td><td>107.701</td><td>161.551</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar, não sujeitas às limitações de empenho de que tratam § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e os incisos I e II do § 18, do art. 71 da Lei nº 14.791 de 29 de dezembro de 2023.
 
@@ -57,7 +67,12 @@ Redução no Anexo II-B do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALO
 
 Redução no Anexo II-D do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS DO PAC (RP3), RESSALVADAS NOS TERMOS DA LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000 E DA LEI Nº 14.791, DE 29 DE DEZEMBRO DE 2023, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério da Integração e do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>496.514</p></td>      <td rowspan="1" colspan="1"><p>744.770</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>53000 Ministério da Integração e do Desenvolvimento Regional</td><td>496.514</td><td>744.770</td></tr>
+</table>
 
 1\. Pagamentos do PAC (RP3) relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar, não sujeitas às limitações de empenho de que tratam § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e o § 18, do art. 71 da Lei nº 14.791 de 29 de dezembro de 2023.
 
@@ -67,7 +82,12 @@ Redução no Anexo II-D do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALO
 
 Redução no Anexo III-B do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, SUJEITAS AOS LIMITES DA LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023, RESSALVADAS NOS TERMOS DA LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério da Integração e do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>750</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>53000 Ministério da Integração e do Desenvolvimento Regional</td><td>750</td><td>1.000</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar, não sujeitas às limitações de empenho de que tratam o § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e os incisos I e II do § 18, do art. 71 da Lei nº 14.791 de 29 de dezembro de 2023.
 
@@ -79,7 +99,12 @@ Redução no Anexo III-B do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VAL
 
 Redução no Anexo III-D do Decreto Nº 11.927, de 22 de Fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS DO PAC (RP3), RESSALVADAS NOS TERMOS DA LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000 E DA LEI Nº 14.791, DE 29 DE DEZEMBRO DE 2023, NAS FONTES PRÓPRIAS ESPECIFICADAS (1)(2)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério da Integração e do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>1.952</p></td>      <td rowspan="1" colspan="1"><p>2.928</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>53000 Ministério da Integração e do Desenvolvimento Regional</td><td>1.952</td><td>2.928</td></tr>
+</table>
 
 1\. Pagamentos do PAC (RP3) relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar, não sujeitas às limitações de empenho de que tratam o § 2º, do art. 9º da Lei Complementar nº 101, 4 de maio de 2000 e o § 18, do art. 71 da Lei nº 14.791 de 29 de dezembro de 2023.
 

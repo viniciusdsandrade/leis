@@ -33,4 +33,9 @@ AMPLIAÇÃO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>52000</p></td><td><p>Ministério da Defesa</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>36.000.000</p></td><td><p>36.000.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>36.000.000</p></td><td><p>36.000.000</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 52000 | Ministério da Defesa | 0 | 0 | 0 | 36.000.000 | 36.000.000 |
+|  | TOTAL | 0 | 0 | 0 | 36.000.000 | 36.000.000 |

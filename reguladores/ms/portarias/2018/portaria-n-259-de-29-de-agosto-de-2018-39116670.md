@@ -29,4 +29,6 @@ CLAUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.438006/2017-33</p></td><td><p>JOYCIMEIRE DA SILVA ROCHA</p></td><td><p>2902144</p></td><td><p>BA</p></td><td><p>BARREIRAS/BA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.438006/2017-33 | JOYCIMEIRE DA SILVA ROCHA | 2902144 | BA | BARREIRAS/BA |

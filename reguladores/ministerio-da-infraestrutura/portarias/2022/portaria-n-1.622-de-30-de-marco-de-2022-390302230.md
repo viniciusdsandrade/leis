@@ -29,4 +29,22 @@ Diretor-Geral
 
 ## ANEXO I — LISTAGEM DOS ATOS NORMATIVOS INFERIORES A DECRETO REVOGADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Normativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2009</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 2/DG, de 26/02/2009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2011</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço/DG nº 2, de 18/01/2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2016</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 3, de 03/02/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2016</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 3/DIR, de 02/02/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2016</p></td>      <td rowspan="1" colspan="1"><p>Memorando 3/2016/DIREX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2017</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 46/2017/DIR, de 22/03/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 2402/2018/DIR, de 30/07/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 1112/CGPERT, de 04/05/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 1342/CGPERT, de 25/05/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 1612/2018/CGPERT, de 07/06/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço nº 24/DG, de 29/11/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 12/COLEG, de 17/05/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Oficio-Circular 118435/CGPERT, de 27/11/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Oficio-Circular 118962/CGPERT, de 27/11/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Oficio-Circular 118980/CGPERT, 27/11/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Oficio-Circular 119007/CGPERT, de 27/11/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Oficio-Circular 119030/CGPERT, de 27/11/2019</p></td>     </tr>    </tbody>   </table>
+| Ano | Normativo |
+| --- | --- |
+| 2009 | Instrução de Serviço 2/DG, de 26/02/2009 |
+| 2011 | Instrução de Serviço/DG nº 2, de 18/01/2011 |
+| 2016 | Instrução de Serviço 3, de 03/02/2016 |
+| 2016 | Memorando-Circular 3/DIR, de 02/02/2016 |
+| 2016 | Memorando 3/2016/DIREX |
+| 2017 | Memorando-Circular 46/2017/DIR, de 22/03/2017 |
+| 2018 | Memorando-Circular 2402/2018/DIR, de 30/07/2018 |
+| 2018 | Memorando-Circular 1112/CGPERT, de 04/05/2018 |
+| 2018 | Memorando-Circular 1342/CGPERT, de 25/05/2018 |
+| 2018 | Memorando-Circular 1612/2018/CGPERT, de 07/06/2018 |
+| 2019 | Instrução de Serviço nº 24/DG, de 29/11/2019 |
+| 2019 | Instrução de Serviço 12/COLEG, de 17/05/2019 |
+| 2019 | Oficio-Circular 118435/CGPERT, de 27/11/2019 |
+| 2019 | Oficio-Circular 118962/CGPERT, de 27/11/2019 |
+| 2019 | Oficio-Circular 118980/CGPERT, 27/11/2019 |
+| 2019 | Oficio-Circular 119007/CGPERT, de 27/11/2019 |
+| 2019 | Oficio-Circular 119030/CGPERT, de 27/11/2019 |

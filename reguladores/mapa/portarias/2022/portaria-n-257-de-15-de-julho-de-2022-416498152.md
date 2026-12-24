@@ -27,4 +27,23 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANELISE DA SILVA FLORES</p></td>      <td rowspan="1" colspan="1"><p>20354</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JORGE MIGUEL MARTINS ANTUNES</p></td>      <td rowspan="1" colspan="1"><p>16765</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLAUDIA MARLIES BAUR</p></td>      <td rowspan="1" colspan="1"><p>5835</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LAURA SCHENKEL</p></td>      <td rowspan="1" colspan="1"><p>11895</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FELIPE CORREA FAGUNDES</p></td>      <td rowspan="1" colspan="1"><p>19436</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JENNIFFER HAUSCHILDT DIAS</p></td>      <td rowspan="1" colspan="1"><p>15375</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAULO ROBERTO RODRIGUES TEIXEIRA FILHO</p></td>      <td rowspan="1" colspan="1"><p>8557</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDRÉ BORGES SOUZA</p></td>      <td rowspan="1" colspan="1"><p>19777</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PALOMA ARAUJO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>19969</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MANUELA ROSSI ZANINI</p></td>      <td rowspan="1" colspan="1"><p>18117</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PIETRA JALINE FIORESE</p></td>      <td rowspan="1" colspan="1"><p>20231</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CRISTINE BITENCOURT REDIVO</p></td>      <td rowspan="1" colspan="1"><p>16709</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUIS EDUARDO PERIN</p></td>      <td rowspan="1" colspan="1"><p>19789</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCIO DE FREITAS GARCIA</p></td>      <td rowspan="1" colspan="1"><p>20391</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FABRICIO HIURI SCHUNCK</p></td>      <td rowspan="1" colspan="1"><p>20313</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAMILA BRUM PRADEBON</p></td>      <td rowspan="1" colspan="1"><p>20554</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRISCYLLA ONGARATTO</p></td>      <td rowspan="1" colspan="1"><p>18032</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA CLÁUDIA LIMA PANDOLFO</p></td>      <td rowspan="1" colspan="1"><p>19945</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ANELISE DA SILVA FLORES | 20354 | RS |
+| JORGE MIGUEL MARTINS ANTUNES | 16765 | RS |
+| CLAUDIA MARLIES BAUR | 5835 | RS |
+| LAURA SCHENKEL | 11895 | RS |
+| FELIPE CORREA FAGUNDES | 19436 | RS |
+| JENNIFFER HAUSCHILDT DIAS | 15375 | RS |
+| PAULO ROBERTO RODRIGUES TEIXEIRA FILHO | 8557 | RS |
+| ANDRÉ BORGES SOUZA | 19777 | RS |
+| PALOMA ARAUJO DA SILVA | 19969 | RS |
+| MANUELA ROSSI ZANINI | 18117 | RS |
+| PIETRA JALINE FIORESE | 20231 | RS |
+| CRISTINE BITENCOURT REDIVO | 16709 | RS |
+| LUIS EDUARDO PERIN | 19789 | RS |
+| LUCIO DE FREITAS GARCIA | 20391 | RS |
+| FABRICIO HIURI SCHUNCK | 20313 | RS |
+| CAMILA BRUM PRADEBON | 20554 | RS |
+| PRISCYLLA ONGARATTO | 18032 | RS |
+| ANA CLÁUDIA LIMA PANDOLFO | 19945 | RS |

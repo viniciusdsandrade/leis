@@ -83,16 +83,25 @@ Presidente do Conselho
 
 DIÁRIAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação do Cargo/Emprego/ Função</p></td>      <td rowspan="1" colspan="1"><p>Deslocamentos na jurisdição doCREF16/RN</p></td>      <td rowspan="1" colspan="1"><p>Deslocamentos para outras capitais de Estados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Deslocamentos para Brasília/Manaus/ Rio de Janeiro/ São Paulo</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros, convidados e representantes autorizados</p></td>      <td rowspan="1" colspan="1"><p>R$ 480,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 632,94</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 774,62</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funcionários enquadrados na tabela de nível superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 342,10</p></td>      <td rowspan="1" colspan="1"><p>R$ 542,30</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 663,96</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funcionários enquadrados na tabela de nível médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 313,50</p></td>      <td rowspan="1" colspan="1"><p>R$ 497,42</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 608,35</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupantes de cargo em comissão</p></td>      <td rowspan="1" colspan="1"><p>R$ 342,10</p></td>      <td rowspan="1" colspan="1"><p>R$ 542,30</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 663,96</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupantes de função gratificada de nível médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 313,50</p></td>      <td rowspan="1" colspan="1"><p>R$ 497,42</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 608,35</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupantes de função gratificada de nível superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 342,10</p></td>      <td rowspan="1" colspan="1"><p>R$ 542,30</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 663,96</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Classificação do Cargo/Emprego/ Função | Deslocamentos na jurisdição doCREF16/RN | Deslocamentos para outras capitais de Estados | Deslocamentos para Brasília/Manaus/ Rio de Janeiro/ São Paulo |
+| --- | --- | --- | --- |
+| Conselheiros, convidados e representantes autorizados | R$ 480,00 | R$ 632,94 | R$ 774,62 |
+| Funcionários enquadrados na tabela de nível superior | R$ 342,10 | R$ 542,30 | R$ 663,96 |
+| Funcionários enquadrados na tabela de nível médio | R$ 313,50 | R$ 497,42 | R$ 608,35 |
+| Ocupantes de cargo em comissão | R$ 342,10 | R$ 542,30 | R$ 663,96 |
+| Ocupantes de função gratificada de nível médio | R$ 313,50 | R$ 497,42 | R$ 608,35 |
+| Ocupantes de função gratificada de nível superior | R$ 342,10 | R$ 542,30 | R$ 663,96 |
 
 TABELA II
 
 AUXÍLIO REPRESENTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>No ambiente Presencial: R$ 240,00</p></td>      <td rowspan="1" colspan="1"><p>No ambiente Virtual: R$ 120,00</p></td>     </tr>    </tbody>   </table>
+| No ambiente Presencial: R$ 240,00 | No ambiente Virtual: R$ 120,00 |
+| --- | --- |
 
 TABELA III
 
 AJUDA DE CUSTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>No ambiente Presencial: R$ 240,00</p></td>      <td rowspan="1" colspan="1"><p>No ambiente Virtual: R$ 120,00</p></td>     </tr>    </tbody>   </table>
+| No ambiente Presencial: R$ 240,00 | No ambiente Virtual: R$ 120,00 |
+| --- | --- |

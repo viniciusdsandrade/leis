@@ -45,11 +45,25 @@ FELIPE MÊMOLO PORTELA
 
 ANEXO IAPURAÇÃO DAS METAS GLOBAIS DO 5º CICLO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição das Metas Globais</p></td>      <td rowspan="1" colspan="1"><p>Meta Fixada</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Medida</p></td>      <td rowspan="1" colspan="1"><p>Resultado Alcançado</p></td>      <td rowspan="1" colspan="1"><p>Percentual Atingido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Monitorar a execução dos projetos, atividades, cursos e eventos planejados para 2020</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>100,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desenvolver estudos e pesquisas visando à melhoria das condições de trabalho e proposição de políticas públicas de prevenção em segurança e saúde no trabalho</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>Relatórios de estudos e pesquisas finalizados e aprovados pela autoridade competente</p></td>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>148,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaborar cursos com conteúdo relacionado à formação em segurança e saúde no trabalho na modalidade de ensino à distância</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Unidades</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>100,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Incrementar o Índice de Governança e Gestão da Fundacentro - IGG-F</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Percentual</p></td>      <td rowspan="1" colspan="1"><p>44,25%</p></td>      <td rowspan="1" colspan="1"><p>221,25%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MÉDIA DAS METAS GLOBAIS (IMG)</p></td>      <td rowspan="1" colspan="1"><p>142,31%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Descrição das Metas Globais</td><td>Meta Fixada</td><td>Unidade de Medida</td><td>Resultado Alcançado</td><td>Percentual Atingido</td></tr>
+<tr><td>Monitorar a execução dos projetos, atividades, cursos e eventos planejados para 2020</td><td>100</td><td>Percentual</td><td>100%</td><td>100,00%</td></tr>
+<tr><td>Desenvolver estudos e pesquisas visando à melhoria das condições de trabalho e proposição de políticas públicas de prevenção em segurança e saúde no trabalho</td><td>25</td><td>Relatórios de estudos e pesquisas finalizados e aprovados pela autoridade competente</td><td>37</td><td>148,00%</td></tr>
+<tr><td>Elaborar cursos com conteúdo relacionado à formação em segurança e saúde no trabalho na modalidade de ensino à distância</td><td>3</td><td>Unidades</td><td>3</td><td>100,00%</td></tr>
+<tr><td>Incrementar o Índice de Governança e Gestão da Fundacentro - IGG-F</td><td>20</td><td>Percentual</td><td>44,25%</td><td>221,25%</td></tr>
+<tr><td colspan="4">MÉDIA DAS METAS GLOBAIS (IMG)</td><td>142,31%</td></tr>
+</table>
 
 ANEXO IIAPURAÇÃO DAS METAS INTERMEDIÁRIAS DO 5º CICLO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RESULTADO DAS METAS INTERMEDIÁRIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de metas:</p></td>      <td rowspan="1" colspan="1"><p>97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Somatório dos percentuais de atingimento:</p></td>      <td rowspan="1" colspan="1"><p>9.331,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentuais de atingimento / Somatório de metas:</p></td>      <td rowspan="1" colspan="1"><p>96,20%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RESULTADO DAS METAS INTERMEDIÁRIAS</td></tr>
+<tr><td>Total de metas:</td><td>97</td></tr>
+<tr><td>Somatório dos percentuais de atingimento:</td><td>9.331,00%</td></tr>
+<tr><td>Percentuais de atingimento / Somatório de metas:</td><td>96,20%</td></tr>
+</table>
 
 OBSERVAÇÔES:
 
@@ -59,6 +73,12 @@ OBSERVAÇÔES:
 
 ANEXO IIIAPURAÇÃO DO INDICADOR FINAL DE DESEMPENHO INSTITUCIONAL (IFDI) DO 5º CICLO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>INDICADOR FINAL DE DESEMPENHO (IFDI) = (IMG + IMInt) / 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IMG (Anexo I)</p></td>      <td rowspan="1" colspan="1"><p>142,31%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IMInt (Anexo II)</p></td>      <td rowspan="1" colspan="1"><p>96,20%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IFDI</p></td>      <td rowspan="1" colspan="1"><p>119,25%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">INDICADOR FINAL DE DESEMPENHO (IFDI) = (IMG + IMInt) / 2</td></tr>
+<tr><td>IMG (Anexo I)</td><td>142,31%</td></tr>
+<tr><td>IMInt (Anexo II)</td><td>96,20%</td></tr>
+<tr><td>IFDI</td><td>119,25%</td></tr>
+</table>
 
 OBSERVAÇÃO: Embora o Indicador Final de Desempenho Institucional (IFDI) do 5º ciclo de avaliação de desempenho tenha sido obtido com mais de 100% (cem por cento), a Instituição terá a pontuação máxima de 80 pontos de Gratificação de Desempenho de Atividade de Ciência e Tecnologia (GDACT).

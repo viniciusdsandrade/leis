@@ -23,7 +23,9 @@ O DIRETOR DE PORTOS E COSTAS, no uso das atribuições que lhe são conferidas p
 
 Art. 1oDispensar da obrigatoriedade do Serviço de Praticagem a embarcação empregada na navegação de apoio marítimo, abaixo listada, comandada pelo Capitão de Longo Curso RICHARD ALEXANDRE DA CONCEIÇÃO SILVA (CIR: 381P2002000664), com arqueação bruta (AB) acima de 3.000 e menor ou igual a 5.000, que atende ao preconizado no inciso 5, da alínea c, do item 0404 das Normas da Autoridade Marítima para o Serviço da Praticagem - NORMAM-12/DPC (1a Revisão):
 
-<table><tr></tr><tr><td><p>NOME DA EMBARCAÇÃO</p></td><td><p>NÚMERO DE INSCRIÇÃO</p></td><td><p>LOCAL DE INSCRIÇÃO</p></td><td><p>PORTOS DE OPERAÇÃO AUTORIZADOS</p></td></tr><tr><td><p>BRAM HERO</p></td><td><p>4430487545</p></td><td><p>Delegacia da Capitania dos Portos em Itajaí</p></td><td><p>Rio de Janeiro, Niterói, Sepetiba, Ilha Guaíba, Ilha Grande (TEBIG), Angra dos Reis, Forno e Porto de Açu - Terminal 2 (RJ)</p></td></tr></table>
+| NOME DA EMBARCAÇÃO | NÚMERO DE INSCRIÇÃO | LOCAL DE INSCRIÇÃO | PORTOS DE OPERAÇÃO AUTORIZADOS |
+| --- | --- | --- | --- |
+| BRAM HERO | 4430487545 | Delegacia da Capitania dos Portos em Itajaí | Rio de Janeiro, Niterói, Sepetiba, Ilha Guaíba, Ilha Grande (TEBIG), Angra dos Reis, Forno e Porto de Açu - Terminal 2 (RJ) |
 
 Art. 2oA dispensa da obrigatoriedade do Serviço de Praticagem está limitada aos portos e terminais mencionados, devendo ser respeitadas as restrições operacionais e características dos respectivos portos e terminais.
 

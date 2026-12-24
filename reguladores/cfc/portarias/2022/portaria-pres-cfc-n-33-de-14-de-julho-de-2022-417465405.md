@@ -25,13 +25,38 @@ O PRESIDENTE DO CONSELHO FEDERAL DE CONTABILIDADE, no exercício de suas atribui
 
 SUPLEMENTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>135.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.023</p></td>      <td rowspan="1" colspan="1"><p>Seguros de bens móveis</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>75.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>75.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e materiais permanentes</p></td>      <td rowspan="1" colspan="1"><p>75.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos de processamento de dados</p></td>      <td rowspan="1" colspan="1"><p>75.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>135.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>135.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>60.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>60.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>60.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.023</td><td>Seguros de bens móveis</td><td>60.000,00</td></tr>
+<tr><td>6.3.2</td><td>Despesas de capital</td><td>75.000,00</td></tr>
+<tr><td>6.3.2.1</td><td>Investimentos</td><td>75.000,00</td></tr>
+<tr><td>6.3.2.1.03</td><td>Equipamentos e materiais permanentes</td><td>75.000,00</td></tr>
+<tr><td>6.3.2.1.03.01.006</td><td>Equipamentos de processamento de dados</td><td>75.000,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>135.000,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
 ANULAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>135.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>135.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.020</p></td>      <td rowspan="1" colspan="1"><p>Serviços de representações</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6</p></td>      <td rowspan="1" colspan="1"><p>Tributárias e contributivas</p></td>      <td rowspan="1" colspan="1"><p>85.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.01</p></td>      <td rowspan="1" colspan="1"><p>Tributos</p></td>      <td rowspan="1" colspan="1"><p>85.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>Impostos e taxas</p></td>      <td rowspan="1" colspan="1"><p>85.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das anulações</p></td>      <td rowspan="1" colspan="1"><p>135.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>135.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>135.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>50.000,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>Serviços</td><td>50.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.020</td><td>Serviços de representações</td><td>50.000,00</td></tr>
+<tr><td>6.3.1.6</td><td>Tributárias e contributivas</td><td>85.000,00</td></tr>
+<tr><td>6.3.1.6.01.01</td><td>Tributos</td><td>85.000,00</td></tr>
+<tr><td>6.3.1.6.01.01.002</td><td>Impostos e taxas</td><td>85.000,00</td></tr>
+<tr><td colspan="2">Total das anulações</td><td>135.000,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua assinatura.
 

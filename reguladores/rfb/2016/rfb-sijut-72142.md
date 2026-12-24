@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72142/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72142/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72142"
-sha256_texto: "06a4b07b45c29c0d620eeed07feb9e74838a422dfc8890de940b293c36ebb0cc"
+sha256_texto: "23de9309d591c33aa0de6188d2c6b28cde3e83ea09df6c07e0f947761651d273"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/BAU nº 8, de 8 de março de 2016
@@ -45,4 +45,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ da pessoa jurídica excluída
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>45.517.257/0001-53</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+45.517.257/0001-53

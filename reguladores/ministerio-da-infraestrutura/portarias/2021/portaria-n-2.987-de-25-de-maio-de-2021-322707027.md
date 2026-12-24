@@ -31,4 +31,11 @@ ANTÔNIO LEITE DOS SANTOS FILHO
 
 ## ANEXO I — LISTAGEM DOS ATOS NORMATIVOS EXCLUÍDOS DA PORTARIA Nº 4667
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Normativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2012</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 5/DG, de 13/03/2012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2012</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 7/DG, de 03/04/2012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2013</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 14/DG, de 05/11/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2016</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 18/DG, de 08/11/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2016</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 5/DG, de 16/03/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2017</p></td>      <td rowspan="1" colspan="1"><p>Memorando 52/2017/DIREX</p></td>     </tr>    </tbody>   </table>
+| Ano | Normativo |
+| --- | --- |
+| 2012 | Instrução de Serviço 5/DG, de 13/03/2012 |
+| 2012 | Instrução de Serviço 7/DG, de 03/04/2012 |
+| 2013 | Instrução de Serviço 14/DG, de 05/11/2013 |
+| 2016 | Instrução de Serviço 18/DG, de 08/11/2016 |
+| 2016 | Instrução de Serviço 5/DG, de 16/03/2016 |
+| 2017 | Memorando 52/2017/DIREX |

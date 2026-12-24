@@ -25,6 +25,9 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. EscolaPolitécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     SAAC - SISTEMA DE ATENDIMENTO E AUTOMAÇAO  COMERCIAL LTDA - ME    </p>   </td>   <td>    <p>     07.546.154/0001-22    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0012014, nome:, SAACPDV PONTO DE VENDA, versão: 2.0.1.0, código MD-5:  AB87B69C3DD0D31FAD5C70E944CB1C54 *SAACPDV    </p>    <p>           </p><p></p>       </td>  </tr><tr><td>    <p>     PGM Sistemas Eireli ME    </p>   </td>   <td>    <p>     04.907.793/0001-88    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0042014, nome:, GILPDV, versão: 2.014, código MD-5:  497FA9585BAC779A2CF9E6C6BCC46114 *GILPDV    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SAAC - SISTEMA DE ATENDIMENTO E AUTOMAÇAO COMERCIAL LTDA - ME | 07.546.154/0001-22 | Laudo de Análise Funcional de PAF-ECF número: POL0012014, nome:, SAACPDV PONTO DE VENDA, versão: 2.0.1.0, código MD-5: AB87B69C3DD0D31FAD5C70E944CB1C54 \*SAACPDV |
+| PGM Sistemas Eireli ME | 04.907.793/0001-88 | Laudo de Análise Funcional de PAF-ECF número: POL0042014, nome:, GILPDV, versão: 2.014, código MD-5: 497FA9585BAC779A2CF9E6C6BCC46114 \*GILPDV |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

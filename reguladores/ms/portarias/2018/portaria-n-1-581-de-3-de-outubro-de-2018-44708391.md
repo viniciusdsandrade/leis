@@ -37,7 +37,9 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunologia de Transplantes da Irmandade de Santa Casa de Misericórdia de Porto Alegre - ISCMPA</p></td><td><p>CNPJ: 92.815.000/0001-68</p><p>CNES: 2237253</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunologia de Transplantes da Irmandade de Santa Casa de Misericórdia de Porto Alegre - ISCMPA | CNPJ: 92.815.000/0001-68<br>CNES: 2237253 |
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -45,7 +47,9 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunologia de Transplantes da Irmandade de Santa Casa de Misericórdia de Porto Alegre - ISCMPA</p></td><td><p>CNPJ: 92.815.000/0001-68</p><p>CNES: 2237253</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunologia de Transplantes da Irmandade de Santa Casa de Misericórdia de Porto Alegre - ISCMPA | CNPJ: 92.815.000/0001-68<br>CNES: 2237253 |
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

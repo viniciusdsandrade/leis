@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL R$</p></td></tr><tr><td><p>CE</p></td><td><p>230690</p></td><td><p>JAGUARIBE</p></td><td><p>9787399</p></td><td><p>MUNICIPAL</p></td><td><p>110334</p></td><td><p>III</p></td><td><p>82.01 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO III</p></td><td><p>840.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | 230690 | JAGUARIBE | 9787399 | MUNICIPAL | 110334 | III | 82.01 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO III | 840.000,00 |

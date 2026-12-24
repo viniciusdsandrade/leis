@@ -37,13 +37,19 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética da Universidade Estadual de Maringá - LIG UEM</p></td><td><p>CNPJ: 79.151.312/0001-56</p><p>CNES: 2586738</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética da Universidade Estadual de Maringá - LIG UEM | CNPJ: 79.151.312/0001-56<br>CNES: 2586738 |
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética do Hospital Universitário Cajuru</p></td><td><p>CNPJ: 76.659.820/0002-32</p><p>CNES: 0015407</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética do Hospital Universitário Cajuru | CNPJ: 76.659.820/0002-32<br>CNES: 0015407 |
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética do Instituto do Coração InCor - HCFMUSP</p></td><td><p>CNPJ: 50.644.053/0001-13</p><p>CNES: 2071568</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética do Instituto do Coração InCor - HCFMUSP | CNPJ: 50.644.053/0001-13<br>CNES: 2071568 |
 
 **Art. 2º** Fica recadastrado os estabelecimentos de saúde abaixo relacionados, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -51,13 +57,19 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética da Universidade Estadual de Maringá - LIG UEM</p></td><td><p>CNPJ: 79.151.312/0001-56</p><p>CNES: 2586738</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética da Universidade Estadual de Maringá - LIG UEM | CNPJ: 79.151.312/0001-56<br>CNES: 2586738 |
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética do Hospital Universitário Cajuru</p></td><td><p>CNPJ: 76.659.820/0002-32</p><p>CNES: 0015407</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética do Hospital Universitário Cajuru | CNPJ: 76.659.820/0002-32<br>CNES: 0015407 |
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Laboratório de Imunogenética do Instituto do Coração InCor - HCFMUSP</p></td><td><p>CNPJ: 50.644.053/0001-13</p><p>CNES: 2071568</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Laboratório de Imunogenética do Instituto do Coração InCor - HCFMUSP | CNPJ: 50.644.053/0001-13<br>CNES: 2071568 |
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

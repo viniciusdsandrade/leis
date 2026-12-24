@@ -21,7 +21,9 @@ A SECRETÁRIA DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a alienação onerosa do bem a seguir discriminado, mediante venda, precedida de licitação, na modalidade concorrência pública eletrônica, nos termos das Leis nº 8.666, de 21 de junho de 1993, e nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cartório</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Imóvel</p></td>      <td rowspan="1" colspan="1"><p>Área (m²)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>Boa Vista</p></td>      <td rowspan="1" colspan="1"><p>Rua Tota Terêncio, nº 665, Quadra 194, Lote 0135, Bairro Jardim Floresta</p></td>      <td rowspan="1" colspan="1"><p>2447</p></td>      <td rowspan="1" colspan="1"><p>Registro de Imóveis de Boa Vista - Roraima</p></td>      <td rowspan="1" colspan="1"><p>Terreno</p></td>      <td rowspan="1" colspan="1"><p>640,00</p></td>     </tr>    </tbody>   </table>
+| Item | UF | Município | Endereço | Matrícula | Cartório | Tipo de Imóvel | Área (m²) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | RR | Boa Vista | Rua Tota Terêncio, nº 665, Quadra 194, Lote 0135, Bairro Jardim Floresta | 2447 | Registro de Imóveis de Boa Vista - Roraima | Terreno | 640,00 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

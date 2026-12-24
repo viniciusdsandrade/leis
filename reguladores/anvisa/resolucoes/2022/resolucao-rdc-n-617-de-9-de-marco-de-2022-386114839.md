@@ -117,16 +117,82 @@ Diretor-Presidente
 
 INFORMAÇÕES DO FORMULÁRIO OU REGISTRO DE RECEBIMENTOS DE AMOSTRA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Nome e endereço da empresa solicitante da análise.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Data e horário do recebimento da amostra.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Identificação da amostra, com as seguintes informações:</p><p>a) Denominação de venda do produto, conforme legislação;</p><p>b) Nome comercial e marcas, quando houver;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Lista de ingredientes;</p><p>d) Lote (código ou data de fabricação); e</p><p>e) Prazo de validade.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Descrição da amostra e tipo de embalagem.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Condições da amostra no recebimento.</p></td>     </tr>    </tbody>   </table>
+1. Nome e endereço da empresa solicitante da análise.
+
+2. Data e horário do recebimento da amostra.
+
+3. Identificação da amostra, com as seguintes informações:
+
+a) Denominação de venda do produto, conforme legislação;
+
+b) Nome comercial e marcas, quando houver;
+
+c) Lista de ingredientes;
+
+d) Lote (código ou data de fabricação); e
+
+e) Prazo de validade.
+
+4. Descrição da amostra e tipo de embalagem.
+
+5. Condições da amostra no recebimento.
 
 ## ANEXO II
 
 INFORMAÇÕES DO FORMULÁRIO OU REGISTRO DE RECEBIMENTO DE ACOMPANHAMENTO DE ANÁLISE (DADOS BRUTOS).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Denominação de venda do produto, conforme legislação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Data de recebimento e preparo da amostra.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Descrição do preparo da amostra.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Metodologia de análise utilizada e referências bibliográficas dos métodos para análise de proteínas totais, umidade e fenilalanina.</p></td>     </tr>    </tbody>   </table>
+1. Denominação de venda do produto, conforme legislação.
+
+2. Data de recebimento e preparo da amostra.
+
+3. Descrição do preparo da amostra.
+
+4. Metodologia de análise utilizada e referências bibliográficas dos métodos para análise de proteínas totais, umidade e fenilalanina.
 
 ## ANEXO III
 
 INFORMAÇÕES DO RELATÓRIO DE ANÁLISE (LAUDO).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Nome da empresa fabricante ou importadora do produto.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Endereço da empresa (fabricante ou importadora) solicitante da análise.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Nomes e endereços dos laboratórios executantes dos ensaios.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Informar sobre a fabricação do produto, se própria ou terceirizada, e, em caso de produção terceirizada, identificar os fabricantes.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Denominação de venda do produto, conforme legislação, e marcas, quando houver.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. Lista de ingredientes do produto.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Lote (código ou data de fabricação).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8. Prazo de validade do produto.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9. Informações sobre preparo ou reconstituição do produto, quando declaradas na rotulagem.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10. Data de recebimento da amostra.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11. Data de início da análise.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12. Data de finalização da análise.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13. Data de emissão do relatório.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14. Resultados das replicatas do teor de proteínas totais expressos em g/100g (gramas por cem gramas).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15. Fatores de conversão de nitrogênio para proteínas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16. Resultados de umidade expressos em g/100g (gramas por cem gramas).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17. Resultados de fenilalanina expressos em mg/100g (miligramas por cem gramas).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18. Identificação e referências bibliográficas do método para análise de proteínas totais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19. Identificação e referências bibliográficas do método para análise de umidade.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20. Identificação e referências bibliográficas do método para análise de fenilalanina.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21. Identificação do responsável técnico pelo ensaio (nome, conselho de classe e instituição).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22. Somatória dos aminoácidos, quando realizado o aminograma.</p></td>     </tr>    </tbody>   </table>
+1. Nome da empresa fabricante ou importadora do produto.
+
+2. Endereço da empresa (fabricante ou importadora) solicitante da análise.
+
+3. Nomes e endereços dos laboratórios executantes dos ensaios.
+
+4. Informar sobre a fabricação do produto, se própria ou terceirizada, e, em caso de produção terceirizada, identificar os fabricantes.
+
+5. Denominação de venda do produto, conforme legislação, e marcas, quando houver.
+
+6. Lista de ingredientes do produto.
+
+7. Lote (código ou data de fabricação).
+
+8. Prazo de validade do produto.
+
+9. Informações sobre preparo ou reconstituição do produto, quando declaradas na rotulagem.
+
+10. Data de recebimento da amostra.
+
+11. Data de início da análise.
+
+12. Data de finalização da análise.
+
+13. Data de emissão do relatório.
+
+14. Resultados das replicatas do teor de proteínas totais expressos em g/100g (gramas por cem gramas).
+
+15. Fatores de conversão de nitrogênio para proteínas.
+
+16. Resultados de umidade expressos em g/100g (gramas por cem gramas).
+
+17. Resultados de fenilalanina expressos em mg/100g (miligramas por cem gramas).
+
+18. Identificação e referências bibliográficas do método para análise de proteínas totais.
+
+19. Identificação e referências bibliográficas do método para análise de umidade.
+
+20. Identificação e referências bibliográficas do método para análise de fenilalanina.
+
+21. Identificação do responsável técnico pelo ensaio (nome, conselho de classe e instituição).
+
+22. Somatória dos aminoácidos, quando realizado o aminograma.

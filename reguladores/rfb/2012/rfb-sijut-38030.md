@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/38030/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/38030/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "38030"
-sha256_texto: "27b34b5f40d820c6f4453cc573e948d7bc91025d25222e3a987d9fb848033324"
+sha256_texto: "93dc1bf4ed571f556ef3381f491f510e4fb8eccd240a90b70ed751c7ecbcf851"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 217, de 29 de maio de 2012
@@ -31,4 +31,9 @@ GUIDO MANTEGA
 
 ANEXO ÚNICO
 
-<table>    <tr>      <td colspan="2">        <p>CRONOGRAMA DE RECOLHIMENTO DOS SALDOS À         CONTA ÚNICA DO TESOURO NACIONAL                                </p>      </td>    </tr>    <tr>      <td>        <p> </p>      </td>      <td>        <p>VALORES                                </p>      </td>    </tr>    <tr>      <td>        <p>ATÉ 30/11/2011                                </p>      </td>      <td>        <p>510.000.000,00 (quinhentos e dez milhões         de reais)                                </p>      </td>    </tr>    <tr>      <td>        <p>ATÉ 31/07/2012                                </p>      </td>      <td>        <p>Saldos remanescentes das contas                </p>      </td>    </tr>  </table>
+<table>
+<tr><td colspan="2">CRONOGRAMA DE RECOLHIMENTO DOS SALDOS À CONTA ÚNICA DO TESOURO NACIONAL</td></tr>
+<tr><td></td><td>VALORES</td></tr>
+<tr><td>ATÉ 30/11/2011</td><td>510.000.000,00 (quinhentos e dez milhões de reais)</td></tr>
+<tr><td>ATÉ 31/07/2012</td><td>Saldos remanescentes das contas</td></tr>
+</table>

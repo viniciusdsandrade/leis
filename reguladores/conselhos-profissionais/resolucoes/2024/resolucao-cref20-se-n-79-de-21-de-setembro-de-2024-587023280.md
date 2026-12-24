@@ -25,11 +25,19 @@ A PRESIDENTE DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 20ª REGIÃO - CREF20
 
 **§1º** - No caso de infração cometida por Pessoa Física, os valores das multas serão de:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NATUREZA</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leve</p></td>      <td rowspan="1" colspan="1"><p>R$ 603,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grave</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.206,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gravíssima</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.809,21</p></td>     </tr>    </tbody>   </table>
+| NATUREZA | VALOR |
+| --- | --- |
+| Leve | R$ 603,07 |
+| Grave | R$ 1.206,14 |
+| Gravíssima | R$ 1.809,21 |
 
 **§2º** - No caso de infração cometida por Pessoa Jurídica, os valores das multas serão de:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NATUREZA</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leve</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grave</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.980,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gravíssima</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.471,20</p></td>     </tr>    </tbody>   </table>
+| NATUREZA | VALOR |
+| --- | --- |
+| Leve | R$ 1.490,40 |
+| Grave | R$ 2.980,80 |
+| Gravíssima | R$ 4.471,20 |
 
 **Art. 2º** - A pessoa física que exercer as atividades do Profissional de Educação Física sem o devido registro estará sujeita à multa de 02 (duas) anuidades (R$ 1.206,14), calculadas sobre o valor previsto no caput do art. 1º da Resolução CONFEF nº 536/2024, pelo exercício ilegal da profissão, sem prejuízo das demais sanções cíveis e criminais.
 

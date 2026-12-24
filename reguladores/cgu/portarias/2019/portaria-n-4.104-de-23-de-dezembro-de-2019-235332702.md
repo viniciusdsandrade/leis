@@ -97,7 +97,22 @@ GILBERTO WALLER JUNIOR
 
 ## ANEXO I — Classes de benefícios
 
-<table><tr></tr><tr><td><p>1º nível</p></td><td><p>2º nível</p></td></tr><tr><td><p>1. Benefícios Financeiro</p></td><td><p>1.1. Penas expulsivas</p></td></tr><tr><td></td><td><p>1.2. Valores de multas</p></td></tr><tr><td></td><td><p>1.3. Recuperação de valores decorrentes de processos correcionais</p></td></tr><tr><td></td><td><p>1.4. Acordos de Leniência firmados em decorrência de Processos de Responsabilização de Entes Privados (PARs)</p></td></tr><tr><td></td><td><p>1.5. Redução de custos administrativos</p></td></tr><tr><td></td><td><p>1.5.1. Processuais</p></td></tr><tr><td></td><td><p>1.5.2. Capacitação</p></td></tr><tr><td></td><td><p>1.5.3. Material Orientativo</p></td></tr><tr><td></td><td><p>1.5.4. Sistemas informatizados disponibilizados pela CRG</p></td></tr><tr><td><p>2. Benefícios Não Financeiros</p></td><td><p>2.1. Denúncias</p></td></tr><tr><td></td><td><p>2.2. Processos correcionais instaurados</p></td></tr><tr><td></td><td><p>2.3. Termos de Ajustamento de Conduta (TACs) firmados</p></td></tr><tr><td></td><td><p>2.4. Medida de aperfeiçoamento da gestão correcional</p></td></tr><tr><td></td><td><p>2.5. Penas Expulsivas</p></td></tr></table>
+| 1º nível | 2º nível |
+| --- | --- |
+| 1. Benefícios Financeiro | 1.1. Penas expulsivas |
+|  | 1.2. Valores de multas |
+|  | 1.3. Recuperação de valores decorrentes de processos correcionais |
+|  | 1.4. Acordos de Leniência firmados em decorrência de Processos de Responsabilização de Entes Privados (PARs) |
+|  | 1.5. Redução de custos administrativos |
+|  | 1.5.1. Processuais |
+|  | 1.5.2. Capacitação |
+|  | 1.5.3. Material Orientativo |
+|  | 1.5.4. Sistemas informatizados disponibilizados pela CRG |
+| 2. Benefícios Não Financeiros | 2.1. Denúncias |
+|  | 2.2. Processos correcionais instaurados |
+|  | 2.3. Termos de Ajustamento de Conduta (TACs) firmados |
+|  | 2.4. Medida de aperfeiçoamento da gestão correcional |
+|  | 2.5. Penas Expulsivas |
 
 1\. Benefícios financeiros
 
@@ -107,7 +122,19 @@ Será contabilizado no caso de cassação de aposentadoria o valor do benefício
 
 Nos demais casos de aplicação de penalidade expulsiva o benefício será calculado da seguinte forma:
 
-<table><tr></tr><tr><td><p>Crime contra a administração pública (art. 132, I, da Lei nº 8.112/1990).</p></td><td><p>O valor da vantagem indevida recebida pelo agente ou prejuízo ao erário causado.</p></td></tr><tr><td><p>Improbidade administrativa (art. 132, IV, da Lei nº 8.112/1990).</p></td><td><p>O valor do enriquecimento ilícito ou do prejuízo causado ao erário.</p><p></p></td></tr><tr><td><p>Aplicação irregular de dinheiros públicos (art. 132, I, da Lei nº 8.112/1990).</p></td><td><p>O valor da aplicação irregular.</p></td></tr><tr><td><p>Lesão aos cofres públicos e dilapidação do patrimônio nacional (art. 132, I, da Lei nº 8.112/1990).</p></td><td><p>O valor da lesão aos cofres públicos causada.</p></td></tr><tr><td><p>Corrupção (art. 132, I, da Lei nº 8.112/1990).</p></td><td><p>O valor da vantagem indevida recebida pelo agente ou prejuízo ao erário causado.</p><p></p></td></tr><tr><td><p>Valer-se do cargo para lograr proveito pessoal ou de outrem, em detrimento da dignidade da função pública (art. 117, IX c/c art. 132, XIII, da Lei nº 8.112/1990).</p></td><td><p>O valor do proveito obtido pelo agente ou por outrem.</p></td></tr><tr><td><p>Receber propina, comissão, presente ou vantagem de qualquer espécie, em razão de suas atribuições (art. 117, XII c/c art. 132, XIII, da Lei nº 8.112/1990).</p></td><td><p>O valor da vantagem indevida recebida pelo agente.</p></td></tr><tr><td><p>Aceitar comissão, emprego ou pensão de estado estrangeiro (art. 117, IX c/c art. 132, XIII, da Lei nº 8.112/1990).</p></td><td><p>O valor da comissão indevida recebida pelo agente.</p></td></tr><tr><td><p>Proceder de forma desidiosa; (art. 117, XV c/c art. 132, XIII, da Lei nº 8.112/1990).</p></td><td><p>O valor da lesão aos cofres públicos causada.</p></td></tr><tr><td><p>Utilizar pessoal ou recursos materiais da repartição em serviços ou atividades particulares; (art. 117, XVI c/c art. 132, XIII, da Lei nº 8.112/1990).</p></td><td><p>O valor da remuneração do pessoal ou dos recursos materiais utilizados.</p></td></tr><tr><td><p>Ato de improbidade (art. 482, "a", da CLT).</p></td><td><p>O valor do enriquecimento ilícito ou do prejuízo causado à entidade.</p><p></p></td></tr><tr><td><p>Desídia no desempenho das respectivas funções (art. 482, "e", da CLT).</p></td><td><p>O valor da lesão causada à entidade.</p></td></tr></table>
+| Crime contra a administração pública (art. 132, I, da Lei nº 8.112/1990). | O valor da vantagem indevida recebida pelo agente ou prejuízo ao erário causado. |
+| --- | --- |
+| Improbidade administrativa (art. 132, IV, da Lei nº 8.112/1990). | O valor do enriquecimento ilícito ou do prejuízo causado ao erário. |
+| Aplicação irregular de dinheiros públicos (art. 132, I, da Lei nº 8.112/1990). | O valor da aplicação irregular. |
+| Lesão aos cofres públicos e dilapidação do patrimônio nacional (art. 132, I, da Lei nº 8.112/1990). | O valor da lesão aos cofres públicos causada. |
+| Corrupção (art. 132, I, da Lei nº 8.112/1990). | O valor da vantagem indevida recebida pelo agente ou prejuízo ao erário causado. |
+| Valer-se do cargo para lograr proveito pessoal ou de outrem, em detrimento da dignidade da função pública (art. 117, IX c/c art. 132, XIII, da Lei nº 8.112/1990). | O valor do proveito obtido pelo agente ou por outrem. |
+| Receber propina, comissão, presente ou vantagem de qualquer espécie, em razão de suas atribuições (art. 117, XII c/c art. 132, XIII, da Lei nº 8.112/1990). | O valor da vantagem indevida recebida pelo agente. |
+| Aceitar comissão, emprego ou pensão de estado estrangeiro (art. 117, IX c/c art. 132, XIII, da Lei nº 8.112/1990). | O valor da comissão indevida recebida pelo agente. |
+| Proceder de forma desidiosa; (art. 117, XV c/c art. 132, XIII, da Lei nº 8.112/1990). | O valor da lesão aos cofres públicos causada. |
+| Utilizar pessoal ou recursos materiais da repartição em serviços ou atividades particulares; (art. 117, XVI c/c art. 132, XIII, da Lei nº 8.112/1990). | O valor da remuneração do pessoal ou dos recursos materiais utilizados. |
+| Ato de improbidade (art. 482, "a", da CLT). | O valor do enriquecimento ilícito ou do prejuízo causado à entidade. |
+| Desídia no desempenho das respectivas funções (art. 482, "e", da CLT). | O valor da lesão causada à entidade. |
 
 1.2. Valores de Multas
 

@@ -31,7 +31,10 @@ Considerando as documentações apresentadas pelos Municípios de Cedro de São 
 
 **Art. 1º** Ficam habilitados os Centros de Atenção Psicossocial a seguir relacionados, para realizarem os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Gestão</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>SE</p></td><td><p>Cedro de São João</p></td><td><p>280160</p></td><td><p>CAPS I</p></td><td><p>9372474</p></td><td><p>11.429.318/0001-09</p></td><td><p>Municipal</p></td><td><p>35136</p></td><td><p>R$ 339.660,00</p></td></tr><tr><td><p>SE</p></td><td><p>Capela</p></td><td><p>280130</p></td><td><p>CAPS I</p></td><td><p>9299041</p></td><td><p>11.639.262/0001-17</p></td><td><p>Municipal</p></td><td><p>16951</p></td><td><p>R$ 339.660,00</p></td></tr></table>
+| UF | Município | Código do IBGE | Tipo | CNES | CNPJ | Gestão | Número da Proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SE | Cedro de São João | 280160 | CAPS I | 9372474 | 11.429.318/0001-09 | Municipal | 35136 | R$ 339.660,00 |
+| SE | Capela | 280130 | CAPS I | 9299041 | 11.639.262/0001-17 | Municipal | 16951 | R$ 339.660,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 679.320,00 (seiscentos e setenta e nove mil trezentos e vinte reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar-MAC do Estado de Sergipe e Municípios de Cedro de São João e Capela.
 

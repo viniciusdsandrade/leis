@@ -23,7 +23,12 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, no art. 1º da Portaria Nº 159-SEI, de 25 de março de 2019, os modelos de produto a seguir:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td></td><td><p>DT-1029P-WT;DT-1029P-WTR;DT-1029P-WTRT;DT-1029U-E1CR4;DT-1029U-E1CRT;DT-1029U-E1CRTP;DT-1029U-TR4;DT-1029U-TRT;DT-1029U-</p></td></tr><tr><td><p>Unidade de processamento digital, de pequena capacidade, baseada em microprocessadores, do Tipo Servidor</p></td><td><p>TRTP;DT-2029U-E1CR4;DT-2029U-E1CRT;DT-2029U-E1CRTP;DT-2029U-TR4;DT-2029U-TRT;DT-2029U-TRTP;DT-5019P-M;DT-5019P-MR;DT-5039C-</p></td></tr><tr><td></td><td><p>T;DT-6019P-WT;DT-6019P-WTR;DT-6019P-TR4;DT-6019P-TRT;DT-6019P-TRTP;DT-6019U-TR4;DT-6019U-TRT;DT-6019U-TRTP;DT-6029P-TR;DT-6029P-</p></td></tr><tr><td></td><td><p>TRT;DT-6029P-WTR;DT-6029P-WTRT;DT-6029U-TR4;DT-6029U-TRT;DT-6029U-TRTP;DT-7049P-TR;DT-7049P-TRT.</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+|  | DT-1029P-WT;DT-1029P-WTR;DT-1029P-WTRT;DT-1029U-E1CR4;DT-1029U-E1CRT;DT-1029U-E1CRTP;DT-1029U-TR4;DT-1029U-TRT;DT-1029U- |
+| Unidade de processamento digital, de pequena capacidade, baseada em microprocessadores, do Tipo Servidor | TRTP;DT-2029U-E1CR4;DT-2029U-E1CRT;DT-2029U-E1CRTP;DT-2029U-TR4;DT-2029U-TRT;DT-2029U-TRTP;DT-5019P-M;DT-5019P-MR;DT-5039C- |
+|  | T;DT-6019P-WT;DT-6019P-WTR;DT-6019P-TR4;DT-6019P-TRT;DT-6019P-TRTP;DT-6019U-TR4;DT-6019U-TRT;DT-6019U-TRTP;DT-6029P-TR;DT-6029P- |
+|  | TRT;DT-6029P-WTR;DT-6029P-WTRT;DT-6029U-TR4;DT-6029U-TRT;DT-6029U-TRTP;DT-7049P-TR;DT-7049P-TRT. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

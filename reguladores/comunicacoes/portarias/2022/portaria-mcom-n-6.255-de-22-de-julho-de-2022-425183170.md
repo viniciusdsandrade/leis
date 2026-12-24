@@ -23,9 +23,15 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES SUBSTITUTO EVENTUAL, designado por Decre
 
 **Art. 2º** O quadro diretivo da cessionária, após a operação realizada, ficará assim constituído:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>COTAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Flávia Brandalise Kucinski</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mathias Vilhena de Andrade Neto</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>    </tbody>   </table>
+| NOME | COTAS | VALOR - R$ |
+| --- | --- | --- |
+| Flávia Brandalise Kucinski | 30.000 | 30.000,00 |
+| Mathias Vilhena de Andrade Neto | 30.000 | 30.000,00 |
+| TOTAL | 60.000 | 60.000,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mathias Vilhena de Andrade Neto</p></td>      <td rowspan="1" colspan="1"><p>Administrador</p></td>     </tr>    </tbody>   </table>
+| NOME | CARGO |
+| --- | --- |
+| Mathias Vilhena de Andrade Neto | Administrador |
 
 **Art. 3º** A execução do serviço de radiodifusão, cuja outorga é transferida por esta Portaria, reger-se-á de acordo com o Código Brasileiro de Telecomunicações, leis subsequentes e seus regulamentos.
 

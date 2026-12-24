@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52957/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52957/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52957"
-sha256_texto: "870495fc257f37aa4a0cd7588db762a96c636e9906dc80b704129510d62788f2"
+sha256_texto: "5a5e4d56fee96a1c4f6fa64ac363eb3ee0efaa2bfa36a5ea8ae93e39154342b2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 11, de 3 de junho de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 2º** Incluir no registro de Ajudante de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>NOME</p>  							</td>  							<td>  								<p>CPF</p>  							</td>  							<td>  								<p>PROCESSO</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>SERGIO  								SILVA PEREIRA</p>  							</td>  							<td>  								<p>079.431.717-05</p>  							</td>  							<td>  								<p>12466.720454/2014-16</p>  							</td>  						</tr>  					</table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| SERGIO SILVA PEREIRA | 079.431.717-05 | 12466.720454/2014-16 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

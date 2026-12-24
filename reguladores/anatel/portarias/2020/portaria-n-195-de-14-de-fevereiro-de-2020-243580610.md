@@ -25,7 +25,13 @@ CONSIDERANDO o constante dos autos do processo nº 53500.005917/2020-88, resolve
 
 **Art. 2º** Em razão da transformação, o quantitativo final de cargos comissionados estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Quantidade após a</p><p>Portaria nº 2148/2019</p></td><td><p>Quantidade proposta</p></td></tr><tr><td><p>CA-I</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>CA-II</p></td><td><p>19</p></td><td><p>18</p></td></tr><tr><td><p>CA-III</p></td><td><p>4</p></td><td><p>3</p></td></tr><tr><td><p>CCT-IV</p></td><td><p>280</p></td><td><p>278</p></td></tr><tr><td><p>CCT-V</p></td><td><p>69</p></td><td><p>71</p></td></tr></table>
+| Código | Quantidade após a<br>Portaria nº 2148/2019 | Quantidade proposta |
+| --- | --- | --- |
+| CA-I | 1 | 2 |
+| CA-II | 19 | 18 |
+| CA-III | 4 | 3 |
+| CCT-IV | 280 | 278 |
+| CCT-V | 69 | 71 |
 
 **Art. 3º** Esta Portaria entrará em vigor na data da sua publicação.
 

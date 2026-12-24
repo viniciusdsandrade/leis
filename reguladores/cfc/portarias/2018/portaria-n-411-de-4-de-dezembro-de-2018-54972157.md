@@ -33,13 +33,41 @@ Considerando a necessidade de suplementar a despesa estimada anteriormente, para
 
 SUPLEMENTAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>2.320.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>2.320.000,00</p></td></tr><tr><td><p>6.3.1.5</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>2.320.000,00</p></td></tr><tr><td><p>6.3.1.5.01</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>2.320.000,00</p></td></tr><tr><td><p>6.3.1.5.01.01</p></td><td><p>SUBVENÇÕES</p></td><td><p>2.320.000,00</p></td></tr><tr><td><p>6.3.1.5.01.01.001</p></td><td><p>SUBVENÇÕES</p></td><td><p>2.320.000,00</p></td></tr><tr><td></td><td></td><td></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 2.320.000,00 |
+| 6.3.1 | DESPESAS CORRENTES | 2.320.000,00 |
+| 6.3.1.5 | TRANSFERÊNCIAS CORRENTES | 2.320.000,00 |
+| 6.3.1.5.01 | TRANSFERÊNCIAS CORRENTES | 2.320.000,00 |
+| 6.3.1.5.01.01 | SUBVENÇÕES | 2.320.000,00 |
+| 6.3.1.5.01.01.001 | SUBVENÇÕES | 2.320.000,00 |
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
 ANULAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>2.320.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>600.000,00</p></td></tr><tr><td><p>6.3.1.4</p></td><td><p>FINANCEIRAS</p></td><td><p>600.000,00</p></td></tr><tr><td><p>6.3.1.4.01</p></td><td><p>FINANCEIRAS</p></td><td><p>600.000,00</p></td></tr><tr><td><p>6.3.1.4.01.02</p></td><td><p>SERVIÇOS BANCÁRIOS</p></td><td><p>600.000,00</p></td></tr><tr><td><p>6.3.1.4.01.02.002</p></td><td><p>DESPESAS COM COBRANÇA</p></td><td><p>600.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>720.000,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>INVESTIMENTOS</p></td><td><p>720.000,00</p></td></tr><tr><td><p>6.3.2.1.03</p></td><td><p>EQUIPAMENTOS E MATERIAIS PERMANENTES</p></td><td><p>520.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01</p></td><td><p>EQUIPAMENTOS E MATERIAIS PERMANENTES</p></td><td><p>520.000,00</p></td></tr><tr><td><p>6.3.2.1.03.01.005</p></td><td><p>VEÍCULOS</p></td><td><p>520.000,00</p></td></tr><tr><td><p>6.3.2.1.05</p></td><td><p>INTANGÍVEL</p></td><td><p>200.000,00</p></td></tr><tr><td><p>6.3.2.1.05.01</p></td><td><p>INTANGÍVEL</p></td><td><p>200.000,00</p></td></tr><tr><td><p>6.3.2.1.05.01.002</p></td><td><p>SOFTWARES</p></td><td><p>200.000,00</p></td></tr><tr><td><p>6.3.3</p></td><td><p>RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>6.3.3.1</p></td><td><p>RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>6.3.3.1.01</p></td><td><p>RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>6.3.3.1.01.01</p></td><td><p>RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>6.3.3.1.01.01.001</p></td><td><p>RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>TOTAL DAS ANULAÇÕES</p></td><td><p>2.320.000,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 2.320.000,00 |
+| 6.3.1 | DESPESAS CORRENTES | 600.000,00 |
+| 6.3.1.4 | FINANCEIRAS | 600.000,00 |
+| 6.3.1.4.01 | FINANCEIRAS | 600.000,00 |
+| 6.3.1.4.01.02 | SERVIÇOS BANCÁRIOS | 600.000,00 |
+| 6.3.1.4.01.02.002 | DESPESAS COM COBRANÇA | 600.000,00 |
+| 6.3.2 | DESPESAS DE CAPITAL | 720.000,00 |
+| 6.3.2.1 | INVESTIMENTOS | 720.000,00 |
+| 6.3.2.1.03 | EQUIPAMENTOS E MATERIAIS PERMANENTES | 520.000,00 |
+| 6.3.2.1.03.01 | EQUIPAMENTOS E MATERIAIS PERMANENTES | 520.000,00 |
+| 6.3.2.1.03.01.005 | VEÍCULOS | 520.000,00 |
+| 6.3.2.1.05 | INTANGÍVEL | 200.000,00 |
+| 6.3.2.1.05.01 | INTANGÍVEL | 200.000,00 |
+| 6.3.2.1.05.01.002 | SOFTWARES | 200.000,00 |
+| 6.3.3 | RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA | 1.000.000,00 |
+| 6.3.3.1 | RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA | 1.000.000,00 |
+| 6.3.3.1.01 | RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA | 1.000.000,00 |
+| 6.3.3.1.01.01 | RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA | 1.000.000,00 |
+| 6.3.3.1.01.01.001 | RESERVA DE CONTINGÊNCIA ORÇAMENTÁRIA | 1.000.000,00 |
+| TOTAL DAS ANULAÇÕES | 2.320.000,00 |  |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua assinatura.
 

@@ -41,4 +41,15 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>TIPO DE REPASSE</p></td><td><p>Tipo de CEO</p></td><td><p>CNES</p></td><td><p>VALOR</p></td></tr><tr><td><p>311860</p></td><td><p>MG</p></td><td><p>CONTAGEM</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>5855055</p></td><td><p>R$ 2.200,00</p></td></tr><tr><td><p>250980</p></td><td><p>PB</p></td><td><p>MULUNGU</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>6450512</p></td><td><p>R$ 1.650,00</p></td></tr><tr><td><p>220770</p></td><td><p>PI</p></td><td><p>PARNAÍBA</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>6425070</p></td><td><p>R$ 2.200,00</p></td></tr><tr><td><p>411840</p></td><td><p>PR</p></td><td><p>PARANAVAÍ - NIS II Central Paranavaí</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>2754266</p></td><td><p>R$ 1.650,00</p></td></tr><tr><td><p>330040</p></td><td><p>RJ</p></td><td><p>BARRA MANSA</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>6000630</p></td><td><p>R$ 2.200,00</p></td></tr><tr><td><p>241260</p></td><td><p>RN</p></td><td><p>SÃO PAULO DO POTENGI</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>5019834</p></td><td><p>R$ 2.200,00</p></td></tr><tr><td><p>110020</p></td><td><p>RO</p></td><td><p>PORTO VELHO</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>5599253</p></td><td><p>R$ 2.200,00</p></td></tr><tr><td><p>420690</p></td><td><p>SC</p></td><td><p>IBIRAMA</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>5294738</p></td><td><p>R$ 1.650,00</p></td></tr><tr><td><p>350320</p></td><td><p>SP</p></td><td><p>ARARAQUARA</p></td><td><p>MUNICIPAL</p></td><td><p>3</p></td><td><p>7581114</p></td><td><p>R$ 3.850,00</p></td></tr><tr><td><p>351370</p></td><td><p>SP</p></td><td><p>DESCALVADO</p></td><td><p>MUNICIPAL</p></td><td><p>1</p></td><td><p>2747170</p></td><td><p>R$ 1.650,00</p></td></tr></table>
+| IBGE | UF | Município | TIPO DE REPASSE | Tipo de CEO | CNES | VALOR |
+| --- | --- | --- | --- | --- | --- | --- |
+| 311860 | MG | CONTAGEM | MUNICIPAL | 2 | 5855055 | R$ 2.200,00 |
+| 250980 | PB | MULUNGU | MUNICIPAL | 1 | 6450512 | R$ 1.650,00 |
+| 220770 | PI | PARNAÍBA | MUNICIPAL | 2 | 6425070 | R$ 2.200,00 |
+| 411840 | PR | PARANAVAÍ - NIS II Central Paranavaí | MUNICIPAL | 1 | 2754266 | R$ 1.650,00 |
+| 330040 | RJ | BARRA MANSA | MUNICIPAL | 2 | 6000630 | R$ 2.200,00 |
+| 241260 | RN | SÃO PAULO DO POTENGI | MUNICIPAL | 2 | 5019834 | R$ 2.200,00 |
+| 110020 | RO | PORTO VELHO | MUNICIPAL | 2 | 5599253 | R$ 2.200,00 |
+| 420690 | SC | IBIRAMA | MUNICIPAL | 1 | 5294738 | R$ 1.650,00 |
+| 350320 | SP | ARARAQUARA | MUNICIPAL | 3 | 7581114 | R$ 3.850,00 |
+| 351370 | SP | DESCALVADO | MUNICIPAL | 1 | 2747170 | R$ 1.650,00 |

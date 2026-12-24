@@ -31,7 +31,21 @@ Presidente do ComitêSubstituto
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cultura</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grãos de Inverno1</p></td>      <td rowspan="1" colspan="1"><p>R$ 444.980.438,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grãos de Verão2</p></td>      <td rowspan="1" colspan="1"><p>R$ 395.028.104,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Milho 1ª safra</p></td>      <td rowspan="1" colspan="1"><p>R$ 44.824.423,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Frutas</p></td>      <td rowspan="1" colspan="1"><p>R$ 70.182.970,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pecuário</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.074.769,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Florestas</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.831.976,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grãos de Verão2 (Norte/Nordeste)</p></td>      <td rowspan="1" colspan="1"><p>R$ 42.793.551,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Milho 1ª safra (Norte/Nordeste)</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.934.963,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Projeto-Piloto Pronaf (grãos de verão)</p></td>      <td rowspan="1" colspan="1"><p>R$ 66.363.804,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Projeto-Piloto Pronaf (milho 1ª safra)</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.867.039,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Projeto-Piloto Pronaf (banana/maçã/uva)</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.249.630,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros3</p></td>      <td rowspan="1" colspan="1"><p>R$ 80.068.267,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.181.199.939,08</p></td>     </tr>    </tbody>   </table>
+| Cultura | Valor |
+| --- | --- |
+| Grãos de Inverno1 | R$ 444.980.438,05 |
+| Grãos de Verão2 | R$ 395.028.104,03 |
+| Milho 1ª safra | R$ 44.824.423,56 |
+| Frutas | R$ 70.182.970,58 |
+| Pecuário | R$ 12.074.769,65 |
+| Florestas | R$ 1.831.976,52 |
+| Grãos de Verão2 (Norte/Nordeste) | R$ 42.793.551,42 |
+| Milho 1ª safra (Norte/Nordeste) | R$ 9.934.963,29 |
+| Projeto-Piloto Pronaf (grãos de verão) | R$ 66.363.804,40 |
+| Projeto-Piloto Pronaf (milho 1ª safra) | R$ 10.867.039,93 |
+| Projeto-Piloto Pronaf (banana/maçã/uva) | R$ 2.249.630,17 |
+| Outros3 | R$ 80.068.267,48 |
+| Total | R$ 1.181.199.939,08 |
 
 1Grãos de Inverno: aveia, canola, cevada, centeio, milho 2ª safra, feijão 2ª safra, sorgo, trigo e triticale.
 

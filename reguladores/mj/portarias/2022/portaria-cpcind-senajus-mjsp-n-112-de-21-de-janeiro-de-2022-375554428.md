@@ -19,6 +19,26 @@ PORTARIA CPCIND/SENAJUS/MJSP Nº 112, DE 21 DE JANEIRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Filme: MOONFALL (Canadá / Estados Unidos da América / China - 2021)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): Lionsgate Centropolis Entertainment/Huayi Brothers Media/Street Entertainment.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Roland Emmerich</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): DIAMOND FILMS BRASIL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Ação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Drogas e Violência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.000088/2022-14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: GISELE CRUZ DE CARVALHO</p></td>     </tr>    </tbody>   </table>
+Filme: MOONFALL (Canadá / Estados Unidos da América / China - 2021)
+
+Produtor(es): Lionsgate Centropolis Entertainment/Huayi Brothers Media/Street Entertainment.
+
+Diretor(es): Roland Emmerich
+
+Distribuidor(es): DIAMOND FILMS BRASIL
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Ação
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta
+
+Contém: Drogas e Violência
+
+Processo: 08017.000088/2022-14
+
+Requerente: GISELE CRUZ DE CARVALHO
 
 EDUARDO DE ARAÚJO NEPOMUCENO

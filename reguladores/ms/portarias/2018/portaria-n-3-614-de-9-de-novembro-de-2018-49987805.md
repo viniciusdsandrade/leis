@@ -45,4 +45,7 @@ GILBERTO OCCHI
 
 Unidade Móvel
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município para o repasse</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Código</p></td><td><p>Proposta</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>PR</p></td><td><p>Rio Negro</p></td><td><p>4122305</p></td><td><p>7130554</p></td><td><p>01 USB</p><p>(SAMU 192)</p></td><td><p>25000.136468/2016-38</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>65636</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>Total anual</p></td><td><p>R$ 105.528,00</p></td></tr></table>
+| UF | Município para o repasse | IBGE | CNES | Descrição | SIPAR | Gestão | Código | Proposta | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | Rio Negro | 4122305 | 7130554 | 01 USB<br>(SAMU 192) | 25000.136468/2016-38 | Municipal | 82.51 | 65636 | R$ 105.528,00 |
+| Total anual | R$ 105.528,00 |  |  |  |  |  |  |  |  |

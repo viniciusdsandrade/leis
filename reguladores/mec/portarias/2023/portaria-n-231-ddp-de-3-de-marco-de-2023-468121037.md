@@ -27,6 +27,10 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>André Schlemmer</p></td>      <td rowspan="1" colspan="1"><p>8,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Cláudia Resem Paixão</p></td>      <td rowspan="1" colspan="1"><p>8,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Carolina Bravo Pillon</p></td>      <td rowspan="1" colspan="1"><p>7,78</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | André Schlemmer | 8,53 |
+| 2º | Cláudia Resem Paixão | 8,32 |
+| 3º | Carolina Bravo Pillon | 7,78 |
 
 CARLA CERDOTE DA SILVA

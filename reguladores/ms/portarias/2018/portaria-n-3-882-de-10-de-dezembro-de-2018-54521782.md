@@ -31,7 +31,9 @@ Considerando a avaliação da Coordenação Geral de Atenção Especializada, do
 
 **Art. 1º** Fica habilitado como Serviço de Referência para Diagnóstico de Câncer de Mama (SDM), Porte II, Código de habilitação 17.20, o estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>TIPO HABILITAÇÃO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td></tr><tr><td><p>SP</p></td><td><p>São José do Rio Preto</p></td><td><p>Estadual</p></td><td><p>SDM Porte II</p></td><td><p>Hospital de Base de São José do Rio Preto</p></td><td><p>2077396</p></td></tr></table>
+| UF | MUNICÍPIO | GESTÃO | TIPO HABILITAÇÃO | ESTABELECIMENTO | CNES |
+| --- | --- | --- | --- | --- | --- |
+| SP | São José do Rio Preto | Estadual | SDM Porte II | Hospital de Base de São José do Rio Preto | 2077396 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 5.739,00 (cinco mil, setecentos e trinta e nove reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC) do Estado de São Paulo.
 

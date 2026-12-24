@@ -33,4 +33,9 @@ FÁBIO FARIA
 
 ANEXO I - Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º LUGAR</p></td>      <td rowspan="1" colspan="1"><p>SOCIEDADE DE TELEVISÃO MANAUARA LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º LUGAR</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO RIO MAR LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º LUGAR</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO BARÉ LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO BOAS NOVAS</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1º LUGAR | SOCIEDADE DE TELEVISÃO MANAUARA LTDA | HABILITADA |
+| 2º LUGAR | RÁDIO RIO MAR LTDA | HABILITADA |
+| 3º LUGAR | RÁDIO BARÉ LTDA | HABILITADA |
+| 4º LUGAR | FUNDAÇÃO BOAS NOVAS | HABILITADA |

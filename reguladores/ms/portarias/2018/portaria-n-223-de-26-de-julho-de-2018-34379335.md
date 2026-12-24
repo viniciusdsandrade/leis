@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.035723/2014-64</p></td><td><p>JESUS SOTOLONGO GOMEZ</p></td><td><p>4300503</p></td><td><p>RS</p></td><td><p>SANTA CRUZ DO SUL</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.035723/2014-64 | JESUS SOTOLONGO GOMEZ | 4300503 | RS | SANTA CRUZ DO SUL |

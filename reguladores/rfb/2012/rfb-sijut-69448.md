@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69448/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69448/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69448"
-sha256_texto: "16bc37046684535e841349423580481b513d3b830b5fee0b13c861c118f02fab"
+sha256_texto: "49cca388fce51fdaf69cc3f93748f95b40f5c7f2078827e56bfa5ba0c5c083ee"
 baixado_em: "2026-10-21"
 ---
 # Portaria Derat/SPO nº 79, de 9 de março de 2012
@@ -27,7 +27,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 Novo segmento
 
-<table>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  		<td>  			<p>DT.  			EFEITO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>61.504.106/0001-17  			  			</p>  		</td>  		<td>  			<p>NOCAUTE  			100 IND. DE ARTIGOS ESPORTIVOS LTDA   			</p>  		</td>  		<td>  			<p>19839.001121/2011-13  			  			</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 61.504.106/0001-17 | NOCAUTE 100 IND. DE ARTIGOS ESPORTIVOS LTDA | 19839.001121/2011-13 |  |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52754/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52754/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52754"
-sha256_texto: "a684c05c39c1a81af451635f44c16831f17e5897811e38f767411d51036e1afd"
+sha256_texto: "93e26eac6ecbcef8f9317debfc84392b56313eb8118f58629520946fea4f05c9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 76, de 23 de maio de 2014
@@ -25,6 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 **Artigo 1º.** Declarar a Baixa das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, por se encontrarem com seus registros cancelados/extintos na Junta Comercial do Paraná - JUCEPAR conforme disposto no artigo 27, inciso IV da IN RFB nº 1.183/2011 e de acordo com o apurado nos respectivos processos administrativos fiscais.
 
-<table>  				<col>  				<col>  				<col>  				<col>  				<tr>  					<td>  						<p>CONTRIBUINTE</p>  					</td>  					<td>  						<p>CNPJ</p>  					</td>  					<td>  						<p>PROCESSO</p>  					</td>  					<td>  						<p>DATA  						DE EFEITO</p>  					</td>  				</tr>  				<tr>  					<td>  						<p>MAX  						GAIN ADMINISTRAÇÃO DE ATIVOS PESSOAS JURÍDICAS  						LTDA</p>  					</td>  					<td>  						<p>00.266.713/0001-00</p>  					</td>  					<td>  						<p>10980.003331/2010-49</p>  					</td>  					<td>  						<p>22/09/2009</p>  					</td>  				</tr>  				<tr>  					<td>  						<p>MEMNOCH  						ELETRÔNICOS LTDA</p>  					</td>  					<td>  						<p>04.182.618/0001-70</p>  					</td>  					<td>  						<p>10980.004130/2010-69</p>  					</td>  					<td>  						<p>08/07/2003</p>  					</td>  				</tr>  				<tr>  					<td>  						<p>CLEUNICE  						FRANCISCA DA SILVA – ME</p>  					</td>  					<td>  						<p>03.632.366/0001-71</p>  					</td>  					<td>  						<p>10980.001232/2011-11</p>  					</td>  					<td>  						<p>13/06/2012</p>  					</td>  				</tr>  				<tr>  					<td>  						<p>INDÚSTRIA  						DE ACABAMENTO DE ALVENARIA SÃO MARCO LTDA - ME</p>  					</td>  					<td>  						<p>75.156.604/0001-20</p>  					</td>  					<td>  						<p>10980.000592/2012-79</p>  					</td>  					<td>  						<p>22/09/2009</p>  					</td>  				</tr>  			</table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| MAX GAIN ADMINISTRAÇÃO DE ATIVOS PESSOAS JURÍDICAS LTDA | 00.266.713/0001-00 | 10980.003331/2010-49 | 22/09/2009 |
+| MEMNOCH ELETRÔNICOS LTDA | 04.182.618/0001-70 | 10980.004130/2010-69 | 08/07/2003 |
+| CLEUNICE FRANCISCA DA SILVA – ME | 03.632.366/0001-71 | 10980.001232/2011-11 | 13/06/2012 |
+| INDÚSTRIA DE ACABAMENTO DE ALVENARIA SÃO MARCO LTDA - ME | 75.156.604/0001-20 | 10980.000592/2012-79 | 22/09/2009 |
 
 ARTHUR CEZAR ROCHA CAZELLA

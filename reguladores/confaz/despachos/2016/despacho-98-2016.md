@@ -27,18 +27,27 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>RG INFORMÁTICA LTDA-ME</p> </td> <td> <p>10.720.590/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0882016, nome: Autocom Sistemas, versão: 2.0, código MD5:</p> <p>070278A94BD8944C14211D0D7D4A4F85 *AUTO</p> </td> </tr><tr><td> <p>ZARA BRASIL LTDA</p> </td> <td> <p>02.952.485/0004-91</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0612016, nome: itxPOS, versão: 3.5.4.22, código MD5: 0EB0CD4541DC030B10889758BC00DF28 *TPDOTNET.POS.STARTPOS</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RG INFORMÁTICA LTDA-ME | 10.720.590/0001-80 | Laudo de Análise Funcional PAF-ECF número: POL0882016, nome: Autocom Sistemas, versão: 2.0, código MD5:<br>070278A94BD8944C14211D0D7D4A4F85 \*AUTO |
+| ZARA BRASIL LTDA | 02.952.485/0004-91 | Laudo de Análise Funcional PAF-ECF número: POL0612016, nome: itxPOS, versão: 3.5.4.22, código MD5: 0EB0CD4541DC030B10889758BC00DF28 \*TPDOTNET.POS.STARTPOS |
 
 2\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>BEMATECH S/A</p> </td> <td> <p>82.373.077/0001-71 </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0042016R1, nome:</p> <p>SmartECF Telecom, versão: 4004 , código MD5:</p> <p>3780E3D85F5B93B81A9D8C55390034AC</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| BEMATECH S/A | 82.373.077/0001-71 | Laudo de Análise Funcional PAF-ECF número: INA0042016R1, nome:<br>SmartECF Telecom, versão: 4004 , código MD5:<br>3780E3D85F5B93B81A9D8C55390034AC |
 
 3\. Instituto Filadélfia de Londrina – IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PRIMAK &amp; CAMPOS LTDA - ME</p> </td> <td> <p>02.383.417/0001-06</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0052016, nome:</p> <p>PITAGORAS PAF-ECF, versão: 3.0, código MD5:</p> <p>961c04bcbc33251827f0c73f48c105dd</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PRIMAK &amp; CAMPOS LTDA - ME | 02.383.417/0001-06 | Laudo de Análise Funcional PAF-ECF número: IFL0052016, nome:<br>PITAGORAS PAF-ECF, versão: 3.0, código MD5:<br>961c04bcbc33251827f0c73f48c105dd |
 
 4\. Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SOLUTION DESENVOLVIMENTO DE SOFTWARE LTDA</p> </td> <td> <p>09.559.678/0001-83</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FAE0122016, nome: SOLUTION FRENTE DE LOJA , versão: 1.10.1 , código MD5:</p> <p>CC858E7C7CF7B10D0E5374F24FB9D573</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOLUTION DESENVOLVIMENTO DE SOFTWARE LTDA | 09.559.678/0001-83 | Laudo de Análise Funcional PAF-ECF número: FAE0122016, nome: SOLUTION FRENTE DE LOJA , versão: 1.10.1 , código MD5:<br>CC858E7C7CF7B10D0E5374F24FB9D573 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

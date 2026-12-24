@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48263/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48263/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48263"
-sha256_texto: "d36318af4e186b624346154b15a7dedf6cea2e6acb38848be0ac4d018b82eabd"
+sha256_texto: "da09777720ecede84ccec56ff6a296554f18722b7f5e650803eead3291179022"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 9, de 2 de dezembro de 2013
@@ -43,4 +43,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>02.847.544/0001-19</p>    </td>   </tr>  </table>
+02.847.544/0001-19

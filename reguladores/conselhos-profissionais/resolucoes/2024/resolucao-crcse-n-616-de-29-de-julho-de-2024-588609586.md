@@ -29,13 +29,24 @@ CONSIDERANDO a análise da execução orçamentária, onde foi verificada a nece
 
 SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.06.001</p></td>      <td rowspan="1" colspan="1"><p>Auxílio-deslocamento</p></td>      <td rowspan="1" colspan="1"><p>2.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>INVESTIMENTOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>Reformas</p></td>      <td rowspan="1" colspan="1"><p>39.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>41.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1 | DESPESAS CORRENTES |  |
+| --- | --- | --- |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS |  |
+| 6.3.1.3.02 | SERVIÇOS |  |
+| 6.3.1.3.02.06.001 | Auxílio-deslocamento | 2.000,00 |
+| 6.3.2 | DESPESAS CAPITAL |  |
+| 6.3.2.1 | INVESTIMENTOS |  |
+| 6.3.2.1.01.01.002 | Reformas | 39.000,00 |
+| TOTAL |  | 41.000,00 |
 
 **Art. 2°** - Os recursos utilizados para a cobertura do Crédito Adicional Suplementar serão oriundos do Superávit Financeiro de exercícios anteriores, conforme especificado abaixo:
 
 ANULA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3</p></td>      <td rowspan="1" colspan="1"><p>Previsão Adicional</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Superávit Financeiro</p></td>      <td rowspan="1" colspan="1"><p>41.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>41.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.3 | Previsão Adicional |  |
+| --- | --- | --- |
+| 6.2.3.1.01.01.001 | Superávit Financeiro | 41.000,00 |
+| TOTAL |  | 41.000,00 |
 
 **Art. 3°** - Esta Resolução terá vigência a partir desta data.
 

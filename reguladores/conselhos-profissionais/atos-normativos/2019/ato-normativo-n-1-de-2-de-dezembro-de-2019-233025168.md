@@ -53,21 +53,33 @@ Considerando que o registro da ART é um instrumento de valorização do profiss
 
 **Art. 2º** As anuidades de pessoas físicas correspondem aos seguintes valores:
 
-<table><tr></tr><tr><td><p>NÍVEL</p></td><td><p>VALOR EM R$</p></td></tr><tr><td><p>a) Nível Superior</p></td><td><p>R$ 577,11</p></td></tr><tr><td><p>b) Nível Médio</p></td><td><p>R$ 288,55</p></td></tr></table>
+| NÍVEL | VALOR EM R$ |
+| --- | --- |
+| a) Nível Superior | R$ 577,11 |
+| b) Nível Médio | R$ 288,55 |
 
 **§ 1º** As anuidades poderão ser pagas em cota única da seguinte forma:
 
 a) com 10% (dez por cento) de desconto, até 31 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>NÍVEL</p></td><td><p>VALOR EM R$</p></td></tr><tr><td><p>a) Nível Superior</p></td><td><p>R$ 519,40</p></td></tr><tr><td><p>b) Nível Médio</p></td><td><p>R$ 259,70</p></td></tr></table>
+| NÍVEL | VALOR EM R$ |
+| --- | --- |
+| a) Nível Superior | R$ 519,40 |
+| b) Nível Médio | R$ 259,70 |
 
 b) com 5% (cinco por cento) de desconto, até 29 de fevereiro de 2020:
 
-<table><tr></tr><tr><td><p>NÍVEL</p></td><td><p>VALOR EM R$</p></td></tr><tr><td><p>a) Nível Superior</p></td><td><p>R$ 548,25</p></td></tr><tr><td><p>b) Nível Médio</p></td><td><p>R$ 274,12</p></td></tr></table>
+| NÍVEL | VALOR EM R$ |
+| --- | --- |
+| a) Nível Superior | R$ 548,25 |
+| b) Nível Médio | R$ 274,12 |
 
 c) sem desconto, até 31 de março de 2020:
 
-<table><tr></tr><tr><td><p>NÍVEL</p></td><td><p>VALOR EM R$</p></td></tr><tr><td><p>a) Nível Superior</p></td><td><p>R$ 577,11</p></td></tr><tr><td><p>b) Nível Médio</p></td><td><p>R$ 288,55</p></td></tr></table>
+| NÍVEL | VALOR EM R$ |
+| --- | --- |
+| a) Nível Superior | R$ 577,11 |
+| b) Nível Médio | R$ 288,55 |
 
 **§ 2º** No caso de pagamento de cota única em atraso incidirá sobre o valor correção pelo INPC/IBGE, acumulada entre a data do vencimento até o seu pagamento, ao mês ou fração; juros de 1% (um por cento) ao mês e acréscimo de 20% (vinte por cento) a título de mora. A mora será calculada sobre o valor corrigido.
 
@@ -75,15 +87,24 @@ c) sem desconto, até 31 de março de 2020:
 
 a) em 5 parcelas iguais, mensais e sucessivas, com vencimentos em 31 de janeiro, 29 de fevereiro, 31 de março, 30 de abril e 31 de maio de 2020:
 
-<table><tr></tr><tr><td><p>NÍVEL</p></td><td><p>VALOR EM R$</p></td></tr><tr><td><p>a) Nível Superior</p></td><td><p>R$ 115,42</p></td></tr><tr><td><p>b) Nível Médio</p></td><td><p>R$ 57,71</p></td></tr></table>
+| NÍVEL | VALOR EM R$ |
+| --- | --- |
+| a) Nível Superior | R$ 115,42 |
+| b) Nível Médio | R$ 57,71 |
 
 b) em 4 parcelas iguais, mensais e sucessivas, com vencimentos em 29 de fevereiro, 31 de março, 30 de abril e 31 de maio de 2020:
 
-<table><tr></tr><tr><td><p>NÍVEL</p></td><td><p>VALOR EM R$</p></td></tr><tr><td><p>a) Nível Superior</p></td><td><p>R$ 144,28</p></td></tr><tr><td><p>b) Nível Médio</p></td><td><p>R$ 72,14</p></td></tr></table>
+| NÍVEL | VALOR EM R$ |
+| --- | --- |
+| a) Nível Superior | R$ 144,28 |
+| b) Nível Médio | R$ 72,14 |
 
 c) em 3 parcelas iguais, mensais e sucessivas, com vencimentos em 31 de março, 30 de abril e 31 de maio de 2020:
 
-<table><tr></tr><tr><td><p>NÍVEL</p></td><td><p>VALOR EM R$</p></td></tr><tr><td><p>a) Nível Superior</p></td><td><p>R$ 192,37</p></td></tr><tr><td><p>b) Nível Médio</p></td><td><p>R$ 96,18</p></td></tr></table>
+| NÍVEL | VALOR EM R$ |
+| --- | --- |
+| a) Nível Superior | R$ 192,37 |
+| b) Nível Médio | R$ 96,18 |
 
 **§ 4º** Sobre a parcela vencida em 29 de fevereiro de 2020, incidirá sobre o valor correção pelo INPC/IBGE, acumulada entre a data do vencimento até o seu pagamento, ao mês ou fração; juros de 1% (um por cento) ao mês.
 
@@ -139,21 +160,54 @@ Parágrafo Único. As devoluções de numerários, de qualquer natureza, ocorrer
 
 **Art. 8º** O valor da anuidade de pessoa jurídica para o exercício de 2020 será determinado em função do valor do seu capital social, conforme tabela a seguir:
 
-<table><tr></tr><tr><td><p>FAIXA</p></td><td><p>FAIXA CAPITAL SOCIAL (R$)</p></td><td><p>VALOR</p><p>ANUAL (R$)</p></td><td><p>PAGAMENTO EM COTA ÚNICA (R$)</p></td></tr><tr><td></td><td></td><td></td><td><p>Até 31/01/2020</p><p>com 10% desc.</p></td><td><p>Até 29/02/2020</p><p>com 5% desc.</p></td><td><p>Até 31/03/2020</p></td></tr><tr><td><p>1</p></td><td><p>Até 50.000,00</p></td><td><p>R$ 545,84</p></td><td><p>R$ 491,25</p></td><td><p>R$ 518,55</p></td><td><p>R$ 545,84</p></td></tr><tr><td><p>2</p></td><td><p>De 50.000,01 até 200.000,00</p></td><td><p>R$ 1.091,68</p></td><td><p>R$ 982,51</p></td><td><p>R$ 1.037,10</p></td><td><p>R$ 1.091,68</p></td></tr><tr><td><p>3</p></td><td><p>De 200.000,01 até 500.000,00</p></td><td><p>R$ 1.637,53</p></td><td><p>R$ 1.473,78</p></td><td><p>R$ 1.555,65</p></td><td><p>R$ 1.637,53</p></td></tr><tr><td><p>4</p></td><td><p>De 500.000,01 até 1.000.000,00</p></td><td><p>R$ 2.183,34</p></td><td><p>R$ 1.965,01</p></td><td><p>R$ 2.074,17</p></td><td><p>R$ 2.183,34</p></td></tr><tr><td><p>5</p></td><td><p>De 1.000.000.01 até 2.000.000,00</p></td><td><p>R$ 2.729,20</p></td><td><p>R$ 2.456,28</p></td><td><p>R$ 2.592,74</p></td><td><p>R$ 2.729,20</p></td></tr><tr><td><p>6</p></td><td><p>De 2.000.000,01 até 10.000.000,00</p></td><td><p>R$ 3.275,02</p></td><td><p>R$ 2.947,52</p></td><td><p>R$ 3.111,27</p></td><td><p>R$ 3.275,02</p></td></tr><tr><td><p>7</p></td><td><p>Acima 10.000.000,00</p></td><td><p>R$ 4.366,68</p></td><td><p>R$ 3.930,01</p></td><td><p>R$ 4.148,35</p></td><td><p>R$ 4.366,68</p></td></tr></table>
+| FAIXA | FAIXA CAPITAL SOCIAL (R$) | VALOR<br>ANUAL (R$) | PAGAMENTO EM COTA ÚNICA (R$) |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | Até 31/01/2020<br>com 10% desc. | Até 29/02/2020<br>com 5% desc. | Até 31/03/2020 |
+| 1 | Até 50.000,00 | R$ 545,84 | R$ 491,25 | R$ 518,55 | R$ 545,84 |
+| 2 | De 50.000,01 até 200.000,00 | R$ 1.091,68 | R$ 982,51 | R$ 1.037,10 | R$ 1.091,68 |
+| 3 | De 200.000,01 até 500.000,00 | R$ 1.637,53 | R$ 1.473,78 | R$ 1.555,65 | R$ 1.637,53 |
+| 4 | De 500.000,01 até 1.000.000,00 | R$ 2.183,34 | R$ 1.965,01 | R$ 2.074,17 | R$ 2.183,34 |
+| 5 | De 1.000.000.01 até 2.000.000,00 | R$ 2.729,20 | R$ 2.456,28 | R$ 2.592,74 | R$ 2.729,20 |
+| 6 | De 2.000.000,01 até 10.000.000,00 | R$ 3.275,02 | R$ 2.947,52 | R$ 3.111,27 | R$ 3.275,02 |
+| 7 | Acima 10.000.000,00 | R$ 4.366,68 | R$ 3.930,01 | R$ 4.148,35 | R$ 4.366,68 |
 
 **§ 1º.** As anuidades poderão ser recolhidas de forma parcelada conforme abaixo:
 
 a) cinco parcelas com valores iguais e vencimentos em 31 de janeiro, 29 de fevereiro, 31 de março, 30 de abril e 31 de maio de 2020:
 
-<table><tr></tr><tr><td><p>FAIXA</p></td><td><p>FAIXA CAPITAL SOCIAL</p><p>(R$)</p></td><td><p>VALOR</p><p>ANUAL (R$)</p></td><td><p>5 PARCELAS IGUAIS</p></td></tr><tr><td><p>1</p></td><td><p>Até 50.000,00</p></td><td><p>R$ 545,84</p></td><td><p>R$ 109,17</p></td></tr><tr><td><p>2</p></td><td><p>De 50.000,01 até 200.000,00</p></td><td><p>R$ 1.091,68</p></td><td><p>R$ 218,34</p></td></tr><tr><td><p>3</p></td><td><p>De 200.000,01 até 500.000,00</p></td><td><p>R$ 1.637,53</p></td><td><p>R$ 327,51</p></td></tr><tr><td><p>4</p></td><td><p>De 500.000,01 até 1.000.000,00</p></td><td><p>R$ 2.183,34</p></td><td><p>R$ 436,67</p></td></tr><tr><td><p>5</p></td><td><p>De 1.000.000,01 até 2.000.000,00</p></td><td><p>R$ 2.729,20</p></td><td><p>R$ 545,84</p></td></tr><tr><td><p>6</p></td><td><p>De 2.000.000,01 até 10.000.000,00</p></td><td><p>R$ 3.275,02</p></td><td><p>R$ 655,00</p></td></tr><tr><td><p>7</p></td><td><p>Acima 10.000.000,00</p></td><td><p>R$ 4.366,68</p></td><td><p>R$ 873,34</p></td></tr></table>
+| FAIXA | FAIXA CAPITAL SOCIAL<br>(R$) | VALOR<br>ANUAL (R$) | 5 PARCELAS IGUAIS |
+| --- | --- | --- | --- |
+| 1 | Até 50.000,00 | R$ 545,84 | R$ 109,17 |
+| 2 | De 50.000,01 até 200.000,00 | R$ 1.091,68 | R$ 218,34 |
+| 3 | De 200.000,01 até 500.000,00 | R$ 1.637,53 | R$ 327,51 |
+| 4 | De 500.000,01 até 1.000.000,00 | R$ 2.183,34 | R$ 436,67 |
+| 5 | De 1.000.000,01 até 2.000.000,00 | R$ 2.729,20 | R$ 545,84 |
+| 6 | De 2.000.000,01 até 10.000.000,00 | R$ 3.275,02 | R$ 655,00 |
+| 7 | Acima 10.000.000,00 | R$ 4.366,68 | R$ 873,34 |
 
 b) quatro parcelas com valores iguais e vencimentos em 29 de fevereiro, 31 de março, 30 de abril e 31 de maio de 2020:
 
-<table><tr></tr><tr><td><p>FAIXA</p></td><td><p>FAIXA CAPITAL SOCIAL</p><p>(R$)</p></td><td><p>VALOR</p><p>ANUAL (R$)</p></td><td><p>4 PARCELAS IGUAIS</p></td></tr><tr><td><p>1</p></td><td><p>Até 50.000,00</p></td><td><p>R$ 545,84</p></td><td><p>R$ 136,46</p></td></tr><tr><td><p>2</p></td><td><p>De 50.000,01 até 200.000,00</p></td><td><p>R$ 1.091,68</p></td><td><p>R$ 272,92</p></td></tr><tr><td><p>3</p></td><td><p>De 200.000,01 até 500.000,00</p></td><td><p>R$ 1.637,53</p></td><td><p>R$ 409,38</p></td></tr><tr><td><p>4</p></td><td><p>De 500.000,01 até 1.000.000,00</p></td><td><p>R$ 2.183,34</p></td><td><p>R$ 545,84</p></td></tr><tr><td><p>5</p></td><td><p>De 1.000.000,01 até 2.000.000,00</p></td><td><p>R$ 2.729,20</p></td><td><p>R$ 682,30</p></td></tr><tr><td><p>6</p></td><td><p>De 2.000.000,01 até 10.000.000,00</p></td><td><p>R$ 3.275,02</p></td><td><p>R$ 818,76</p></td></tr><tr><td><p>7</p></td><td><p>Acima 10.000.000,00</p></td><td><p>R$ 4.366,68</p></td><td><p>R$ 1.091,67</p></td></tr></table>
+| FAIXA | FAIXA CAPITAL SOCIAL<br>(R$) | VALOR<br>ANUAL (R$) | 4 PARCELAS IGUAIS |
+| --- | --- | --- | --- |
+| 1 | Até 50.000,00 | R$ 545,84 | R$ 136,46 |
+| 2 | De 50.000,01 até 200.000,00 | R$ 1.091,68 | R$ 272,92 |
+| 3 | De 200.000,01 até 500.000,00 | R$ 1.637,53 | R$ 409,38 |
+| 4 | De 500.000,01 até 1.000.000,00 | R$ 2.183,34 | R$ 545,84 |
+| 5 | De 1.000.000,01 até 2.000.000,00 | R$ 2.729,20 | R$ 682,30 |
+| 6 | De 2.000.000,01 até 10.000.000,00 | R$ 3.275,02 | R$ 818,76 |
+| 7 | Acima 10.000.000,00 | R$ 4.366,68 | R$ 1.091,67 |
 
 c) três parcelas com valores iguais e vencimentos em 31 de março, 30 de abril e 31 de maio de 2020:
 
-<table><tr></tr><tr><td><p>FAIXA</p></td><td><p>FAIXA CAPITAL SOCIAL</p><p>(R$)</p></td><td><p>VALOR</p><p>ANUAL (R$)</p></td><td><p>3 PARCELAS IGUAIS</p></td></tr><tr><td><p>1</p></td><td><p>Até 50.000,00</p></td><td><p>R$ 545,84</p></td><td><p>R$ 181,95</p></td></tr><tr><td><p>2</p></td><td><p>De 50.000,01 até 200.000,00</p></td><td><p>R$ 1.091,68</p></td><td><p>R$ 363,89</p></td></tr><tr><td><p>3</p></td><td><p>De 200.000,01 até 500.000,00</p></td><td><p>R$ 1.637,53</p></td><td><p>R$ 545,84</p></td></tr><tr><td><p>4</p></td><td><p>De 500.000,01 até 1.000.000,00</p></td><td><p>R$ 2.183,34</p></td><td><p>R$ 727,78</p></td></tr><tr><td><p>5</p></td><td><p>De 1.000.000,01 até 2.000.000,00</p></td><td><p>R$ 2.729,20</p></td><td><p>R$ 909,73</p></td></tr><tr><td><p>6</p></td><td><p>De 2.000.000,01 até 10.000.000,00</p></td><td><p>R$ 3.275,02</p></td><td><p>R$ 1.091,67</p></td></tr><tr><td><p>7</p></td><td><p>Acima 10.000.000,00</p></td><td><p>R$ 4.366,68</p></td><td><p>R$ 1.455,56</p></td></tr></table>
+| FAIXA | FAIXA CAPITAL SOCIAL<br>(R$) | VALOR<br>ANUAL (R$) | 3 PARCELAS IGUAIS |
+| --- | --- | --- | --- |
+| 1 | Até 50.000,00 | R$ 545,84 | R$ 181,95 |
+| 2 | De 50.000,01 até 200.000,00 | R$ 1.091,68 | R$ 363,89 |
+| 3 | De 200.000,01 até 500.000,00 | R$ 1.637,53 | R$ 545,84 |
+| 4 | De 500.000,01 até 1.000.000,00 | R$ 2.183,34 | R$ 727,78 |
+| 5 | De 1.000.000,01 até 2.000.000,00 | R$ 2.729,20 | R$ 909,73 |
+| 6 | De 2.000.000,01 até 10.000.000,00 | R$ 3.275,02 | R$ 1.091,67 |
+| 7 | Acima 10.000.000,00 | R$ 4.366,68 | R$ 1.455,56 |
 
 **Art. 9º** As formas de pagamento da anuidade de pessoa jurídica serão as mesmas estabelecidas para pessoa física, no que tange aos encargos e mora por atraso.
 
@@ -191,11 +245,28 @@ II - se a elevação ocorrer no exercício vigente, o valor da anuidade na nova 
 
 Tabela A - Tabela de valor de contrato aplicado à ART de obra ou serviço
 
-<table><tr></tr><tr><td><p>TABELA A</p></td></tr><tr><td><p>OBRA OU SERVIÇO</p></td></tr><tr><td><p>FAIXA</p></td><td><p>CONTRATO (R$)</p></td><td><p>VALOR (R$)</p></td></tr><tr><td><p>1</p></td><td><p>Até 8.000,00</p></td><td><p>88,78</p></td></tr><tr><td><p>2</p></td><td><p>De 8.000,01 até 15.000,00</p></td><td><p>155,38</p></td></tr><tr><td><p>3</p></td><td><p>Acima de 15.000,00</p></td><td><p>233,94</p></td></tr></table>
+| TABELA A |  |  |
+| --- | --- | --- |
+| OBRA OU SERVIÇO |  |  |
+| FAIXA | CONTRATO (R$) | VALOR (R$) |
+| 1 | Até 8.000,00 | 88,78 |
+| 2 | De 8.000,01 até 15.000,00 | 155,38 |
+| 3 | Acima de 15.000,00 | 233,94 |
 
 Tabela B - Tabela de valor de contrato aplicado à ART de obra ou serviço de rotina (ART múltipla)
 
-<table><tr></tr><tr><td><p>TABELA B</p></td></tr><tr><td><p>OBRA OU SERVIÇO DE ROTINA</p></td><td><p>VALOR ÍTEM DA ART</p></td></tr><tr><td><p>FAIXA</p></td><td><p>CONTRATO (R$)</p></td><td><p>(R$)</p></td></tr><tr><td><p>1</p></td><td><p>Até 200,00</p></td><td><p>1,72</p></td></tr><tr><td><p>2</p></td><td><p>De 200,01 até 300,00</p></td><td><p>3,50</p></td></tr><tr><td><p>3</p></td><td><p>De 300,01 até 500,00</p></td><td><p>5,22</p></td></tr><tr><td><p>4</p></td><td><p>De 500,01 até 1.000,00</p></td><td><p>8,74</p></td></tr><tr><td><p>5</p></td><td><p>De 1.000,01 até 2.000,00</p></td><td><p>14,05</p></td></tr><tr><td><p>6</p></td><td><p>De 2.000,01 até 3.000,00</p></td><td><p>21,06</p></td></tr><tr><td><p>7</p></td><td><p>De 3.000,01 até 4.000,00</p></td><td><p>28,25</p></td></tr><tr><td><p>8</p></td><td><p>Acima de 4.000,00</p></td><td><p>Tabela A</p></td></tr></table>
+| TABELA B |  |  |
+| --- | --- | --- |
+| OBRA OU SERVIÇO DE ROTINA | VALOR ÍTEM DA ART |  |
+| FAIXA | CONTRATO (R$) | (R$) |
+| 1 | Até 200,00 | 1,72 |
+| 2 | De 200,01 até 300,00 | 3,50 |
+| 3 | De 300,01 até 500,00 | 5,22 |
+| 4 | De 500,01 até 1.000,00 | 8,74 |
+| 5 | De 1.000,01 até 2.000,00 | 14,05 |
+| 6 | De 2.000,01 até 3.000,00 | 21,06 |
+| 7 | De 3.000,01 até 4.000,00 | 28,25 |
+| 8 | Acima de 4.000,00 | Tabela A |
 
 **§ 1º** O valor da ART referente à execução de obra incidirá sobre o valor do custo da obra, baseado no cálculo do valor mínimo do metro quadrado da construção civil publicado pelo Sinduscon-Rio.
 
@@ -363,7 +434,29 @@ XLIII - Laudo, avaliação, vistoria de equipamentos elétricos, mecânicos e eq
 
 **Art. 25º** Os valores de serviços serão cobradas pelo Crea-RJ, conforme tabela a seguir:
 
-<table><tr></tr><tr><td></td><td><p>TABELA DE SERVIÇOS</p></td><td></td></tr><tr><td><p>ITEM</p></td><td><p>SERVIÇO</p></td><td><p>R$</p></td></tr><tr><td><p>I</p></td><td><p><strong>Pessoa Jurídica</strong></p></td></tr><tr><td><p>A</p></td><td><p>Registro principal (matriz) ou registro secundário (filial, sucursal etc.)</p></td><td><p>265,92</p></td></tr><tr><td><p>B</p></td><td><p>Visto de registro</p></td><td><p>132,57</p></td></tr><tr><td><p>C</p></td><td><p>Emissão de certidão de registro e quitação de pessoa jurídica</p></td><td><p>54,60</p></td></tr><tr><td><p>D</p></td><td><p>Emissão de certidão de quaisquer outros documentos e anotações</p></td><td><p>54,60</p></td></tr><tr><td><p>E</p></td><td><p>Requerimento de registro de obra intelectual</p></td><td><p>332,18</p></td></tr><tr><td><p><strong>II</strong></p></td><td><p><strong>Pessoa Física</strong></p></td></tr><tr><td><p>A</p></td><td><p>Registro profissional</p></td><td><p>86,55</p></td></tr><tr><td><p>B</p></td><td><p>Visto de registro</p></td><td><p>54,60</p></td></tr><tr><td><p>C</p></td><td><p>Expedição de carteira de identidade profissional</p></td><td><p>54,60</p></td></tr><tr><td><p>D</p></td><td><p>Expedição de 2ª via ou substituição de carteira de identidade profissional</p></td><td><p>54,60</p></td></tr><tr><td><p>E</p></td><td><p>Emissão de certidão de registro ou quitação de pessoa física</p></td><td><p>54,60</p></td></tr><tr><td><p>F</p></td><td><p>Emissão de certidão até 20 ARTs</p></td><td><p>54,60</p></td></tr><tr><td><p>G</p></td><td><p>Emissão de certidão acima de 20 ARTs</p></td><td><p>110,73</p></td></tr><tr><td><p>H</p></td><td><p>Emissão de CAT sem registro de atestado até 20 ARTs</p></td><td><p>54,60</p></td></tr><tr><td><p>I</p></td><td><p>Emissão de CAT sem registro de atestado acima de 20 ARTs</p></td><td><p>110,73</p></td></tr><tr><td><p>J</p></td><td><p>Emissão de CAT com registro de atestado</p></td><td><p>89,67</p></td></tr><tr><td><p>K</p></td><td><p>Emissão de certidão de quaisquer outros documentos e anotações</p></td><td><p>54,60</p></td></tr><tr><td><p>L</p></td><td><p>Análise de requerimento de regularização de obra ou serviço ou incorporação de atividade concluída no país ou no exterior ao acervo técnico por contrato.</p></td><td><p>332,18</p></td></tr><tr><td><p>M</p></td><td><p>Requerimento de registro de obra intelectual</p></td><td><p>332,18</p></td></tr></table>
+|  | TABELA DE SERVIÇOS |  |
+| --- | --- | --- |
+| ITEM | SERVIÇO | R$ |
+| I | **Pessoa Jurídica** |  |
+| A | Registro principal (matriz) ou registro secundário (filial, sucursal etc.) | 265,92 |
+| B | Visto de registro | 132,57 |
+| C | Emissão de certidão de registro e quitação de pessoa jurídica | 54,60 |
+| D | Emissão de certidão de quaisquer outros documentos e anotações | 54,60 |
+| E | Requerimento de registro de obra intelectual | 332,18 |
+| **II** | **Pessoa Física** |  |
+| A | Registro profissional | 86,55 |
+| B | Visto de registro | 54,60 |
+| C | Expedição de carteira de identidade profissional | 54,60 |
+| D | Expedição de 2ª via ou substituição de carteira de identidade profissional | 54,60 |
+| E | Emissão de certidão de registro ou quitação de pessoa física | 54,60 |
+| F | Emissão de certidão até 20 ARTs | 54,60 |
+| G | Emissão de certidão acima de 20 ARTs | 110,73 |
+| H | Emissão de CAT sem registro de atestado até 20 ARTs | 54,60 |
+| I | Emissão de CAT sem registro de atestado acima de 20 ARTs | 110,73 |
+| J | Emissão de CAT com registro de atestado | 89,67 |
+| K | Emissão de certidão de quaisquer outros documentos e anotações | 54,60 |
+| L | Análise de requerimento de regularização de obra ou serviço ou incorporação de atividade concluída no país ou no exterior ao acervo técnico por contrato. | 332,18 |
+| M | Requerimento de registro de obra intelectual | 332,18 |
 
 **§ 1º** O profissional e pessoa jurídica gozarão de isenção das taxas de serviços disponibilizados pelo Crea-RJ por meio eletrônico.
 
@@ -403,7 +496,14 @@ IV - caso a pessoa jurídica esteja quite com a anuidade do exercício anterior,
 
 **Art. 31.** Os valores das multas estipuladas nas alíneas "a", "b", "c", "d" e "e" do art. 73 da Lei nº 5.194, de 1966, e no art. 3º da Lei nº 6.496, de 1977, serão cobrados conforme tabela abaixo:
 
-<table><tr></tr><tr><td><p>MULTA POR EXERCÍCIO ILEGAL DA PROFISSÃO</p><p>ART. 73 DA LEI Nº 5.194/1966</p></td></tr><tr><td><p>ALÍNEA</p></td><td><p>REFERÊNCIA</p></td><td><p>R$</p></td></tr><tr><td><p>A</p></td><td><p>0,10</p></td><td><p>0,30</p></td><td><p>234,63</p></td><td><p>703,90</p></td></tr><tr><td><p>B</p></td><td><p>0,30</p></td><td><p>0,60</p></td><td><p>703,90</p></td><td><p>1.407,80</p></td></tr><tr><td><p>C</p></td><td><p>0,50</p></td><td><p>1,00</p></td><td><p>1.173,17</p></td><td><p>2.346,33</p></td></tr><tr><td><p>D</p></td><td><p>0,50</p></td><td><p>1,00</p></td><td><p>1.173,17</p></td><td><p>2.346,33</p></td></tr><tr><td><p>E</p></td><td><p>0,50</p></td><td><p>3,00</p></td><td><p>1.173,17</p></td><td><p>7.039,00</p></td></tr></table>
+| MULTA POR EXERCÍCIO ILEGAL DA PROFISSÃO<br>ART. 73 DA LEI Nº 5.194/1966 |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ALÍNEA | REFERÊNCIA | R$ |  |  |
+| A | 0,10 | 0,30 | 234,63 | 703,90 |
+| B | 0,30 | 0,60 | 703,90 | 1.407,80 |
+| C | 0,50 | 1,00 | 1.173,17 | 2.346,33 |
+| D | 0,50 | 1,00 | 1.173,17 | 2.346,33 |
+| E | 0,50 | 3,00 | 1.173,17 | 7.039,00 |
 
 **§ 1º** As multas referidas neste artigo serão aplicadas em dobro nos casos de reincidência e de nova reincidência.
 
@@ -419,7 +519,13 @@ IV - caso a pessoa jurídica esteja quite com a anuidade do exercício anterior,
 
 **Art. 33.** Com relação aos parcelamentos de débitos vencidos de anuidades, tanto de pessoas físicas quanto jurídicas, as regras são as contidas no quadro a seguir:
 
-<table><tr></tr><tr><td><p>QUANTIDADE DE EXERCÍCIOS A PARCELAR</p></td><td><p>QUANTIDADE DE PARCELAS POR EXERCÍCIO</p></td><td><p>QUANTIDADE MÁXIMA DE PARCELAS</p></td></tr><tr><td><p>1</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>2</p></td><td><p>3</p></td><td><p>6</p></td></tr><tr><td><p>3</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>4</p></td><td><p>2</p></td><td><p>8</p></td></tr><tr><td><p>5</p></td><td><p>2</p></td><td><p>10</p></td></tr></table>
+| QUANTIDADE DE EXERCÍCIOS A PARCELAR | QUANTIDADE DE PARCELAS POR EXERCÍCIO | QUANTIDADE MÁXIMA DE PARCELAS |
+| --- | --- | --- |
+| 1 | 5 | 5 |
+| 2 | 3 | 6 |
+| 3 | 2 | 6 |
+| 4 | 2 | 8 |
+| 5 | 2 | 10 |
 
 **Art. 34.** Com relação aos de débitos vencidos de autos de infração, tanto de profissionais como de pessoas jurídicas ou de leigos, aplicar-se-á a atualização monetária sobre o valor originário, com base na variação do INPC/IBGE, bem como 1% (um por cento) de juros de mora, também sobre o valor originário. Deverão, ainda, serem somados os encargos de dívida ativa amigável ou judicial, de 10% ou 20%, respectivamente.
 

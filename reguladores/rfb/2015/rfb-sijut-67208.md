@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67208/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67208/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67208"
-sha256_texto: "80117149a447e1eec2aac0f1f25c41df0e8225f8ec6cadc0a84fa830cde99c2f"
+sha256_texto: "adebd3d8e770d9e9c0e31a7cfa228685fd0df2cde9020b55034abe34594e0ebe"
 baixado_em: "2026-10-20"
 ---
 # Portaria Cotec nº 66, de 17 de agosto de 2015
@@ -35,7 +35,25 @@ EXPERIÊNCIA-PILOTO DE TELETRABALHO EM TECNOLOGIA DA INFORMAÇÃO
 
 Apuração de Resultados – Período: 01/04/2015 a 30/06/2015
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="3">  			<p>Atividade  			I: Levantamento de Requisitos</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Servidor</p>  		</td>  		<td>  			<p>Siape</p>  		</td>  		<td>  			<p>ICP  			Apurado</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cesar  			Ferreira de Matos</p>  		</td>  		<td>  			<p>0148344</p>  		</td>  		<td>  			<p>1,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Elmo  			Liguori Cruz</p>  		</td>  		<td>  			<p>1795185</p>  		</td>  		<td>  			<p>1,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Tiago  			Kratka de Sousa</p>  		</td>  		<td>  			<p>1793950</p>  		</td>  		<td>  			<p>0,85</p>  		</td>  	</tr>  	<tr>  		<td colspan="3">  			<p>Atividade  			II: Desenvolvimento e Testes</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Servidor</p>  		</td>  		<td>  			<p>Siape</p>  		</td>  		<td>  			<p>ICP  			Apurado</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bartolomeu  			Pimentel da Silva Junior</p>  		</td>  		<td>  			<p>1368499</p>  		</td>  		<td>  			<p>0,86</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Fábio  			Ottobeli Machado</p>  		</td>  		<td>  			<p>1536467</p>  		</td>  		<td>  			<p>0,98</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Rafael  			Lamare Silveira</p>  		</td>  		<td>  			<p>1540698</p>  		</td>  		<td>  			<p>1,00</p>  		</td>  	</tr>  	<tr>  		<td colspan="3">  			<p>Atividade  			III: Contagem e Validação de Pontos de Função</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Servidor</p>  		</td>  		<td>  			<p>Siape</p>  		</td>  		<td>  			<p>IAPF  			Apurado</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Erick  			Rafael Bosso</p>  		</td>  		<td>  			<p>1779686</p>  		</td>  		<td>  			<p>1,02</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Felipe  			Eckhard</p>  		</td>  		<td>  			<p>1537784</p>  		</td>  		<td>  			<p>1,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Gabriel  			Amaral Moreira de Assis</p>  		</td>  		<td>  			<p>1793924</p>  		</td>  		<td>  			<p>1,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>José  			Glaucy de Aguiar Rocha</p>  		</td>  		<td>  			<p>1439218</p>  		</td>  		<td>  			<p>1,01</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Leandro  			Prade Nadaletti</p>  		</td>  		<td>  			<p>2217231</p>  		</td>  		<td>  			<p>1,01</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="3">Atividade I: Levantamento de Requisitos</td></tr>
+<tr><td>Servidor</td><td>Siape</td><td>ICP Apurado</td></tr>
+<tr><td>Cesar Ferreira de Matos</td><td>0148344</td><td>1,00</td></tr>
+<tr><td>Elmo Liguori Cruz</td><td>1795185</td><td>1,00</td></tr>
+<tr><td>Tiago Kratka de Sousa</td><td>1793950</td><td>0,85</td></tr>
+<tr><td colspan="3">Atividade II: Desenvolvimento e Testes</td></tr>
+<tr><td>Servidor</td><td>Siape</td><td>ICP Apurado</td></tr>
+<tr><td>Bartolomeu Pimentel da Silva Junior</td><td>1368499</td><td>0,86</td></tr>
+<tr><td>Fábio Ottobeli Machado</td><td>1536467</td><td>0,98</td></tr>
+<tr><td>Rafael Lamare Silveira</td><td>1540698</td><td>1,00</td></tr>
+<tr><td colspan="3">Atividade III: Contagem e Validação de Pontos de Função</td></tr>
+<tr><td>Servidor</td><td>Siape</td><td>IAPF Apurado</td></tr>
+<tr><td>Erick Rafael Bosso</td><td>1779686</td><td>1,02</td></tr>
+<tr><td>Felipe Eckhard</td><td>1537784</td><td>1,00</td></tr>
+<tr><td>Gabriel Amaral Moreira de Assis</td><td>1793924</td><td>1,00</td></tr>
+<tr><td>José Glaucy de Aguiar Rocha</td><td>1439218</td><td>1,01</td></tr>
+<tr><td>Leandro Prade Nadaletti</td><td>2217231</td><td>1,01</td></tr>
+</table>
 
 ICP – Indicador de Cumprimento de Prazo, dado pela fórmula ICP = (Dias úteis utilizados)/(Dias úteis previstos) e aplicável às atividades de Levantamento de Requisitos e Desenvolvimento e Testes. Considera-se cumprida a meta de produtividade e desempenho se o valor apurado for igual ou inferior a 1.
 

@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO DE INCENTIVO</p></td><td><p>SIPAR</p></td><td><p>VALOR ANUAL DE QUALIFICAÇÃO</p><p>R$</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA</p></td></tr><tr><td><p>PB</p></td><td><p>Campina Grande</p><p></p></td><td><p>2504009</p></td><td><p>7052251</p></td><td><p>VIII</p></td><td><p>82.03</p></td><td><p>25000.117042/2015-02</p></td><td><p>3.000.000,00</p></td><td><p>Municipal</p></td><td><p>98941</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | OPÇÃO | CÓDIGO DE INCENTIVO | SIPAR | VALOR ANUAL DE QUALIFICAÇÃO<br>R$ | GESTÃO | PROPOSTA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | Campina Grande | 2504009 | 7052251 | VIII | 82.03 | 25000.117042/2015-02 | 3.000.000,00 | Municipal | 98941 |

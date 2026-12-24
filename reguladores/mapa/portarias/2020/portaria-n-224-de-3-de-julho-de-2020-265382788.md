@@ -23,7 +23,13 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 EQUÍDEOS:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV - SP nº</p></td></tr><tr><td><p>979 - SP</p></td><td><p>Paula Alvim Klein</p></td><td><p>21.920</p></td></tr><tr><td><p>1122 - SP</p></td><td><p>Caleb Peixoto Borges</p></td><td><p>22.830</p></td></tr><tr><td><p>1123 - SP</p></td><td><p>Karina Favaretto Strini</p></td><td><p>32.442</p></td></tr><tr><td><p>1124 - SP</p></td><td><p>Rosana Pedroso da Silva Santos</p></td><td><p>39.855</p></td></tr><tr><td><p>1125 - SP</p></td><td><p>Victor Meirelles de Azevedo</p></td><td><p>08.327</p></td></tr></table>
+| Número | Médico Veterinário | CRMV - SP nº |
+| --- | --- | --- |
+| 979 - SP | Paula Alvim Klein | 21.920 |
+| 1122 - SP | Caleb Peixoto Borges | 22.830 |
+| 1123 - SP | Karina Favaretto Strini | 32.442 |
+| 1124 - SP | Rosana Pedroso da Silva Santos | 39.855 |
+| 1125 - SP | Victor Meirelles de Azevedo | 08.327 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2021 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

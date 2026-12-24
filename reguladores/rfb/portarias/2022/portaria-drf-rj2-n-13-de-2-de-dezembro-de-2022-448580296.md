@@ -29,4 +29,11 @@ DENISE ESTEVES FERNANDEZ
 
 ANEXO TABELA i
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-729.076/2021-86</p></td>      <td rowspan="1" colspan="1"><p>LIVRARIA CAMINHO NOVO LTDA</p></td>      <td rowspan="1" colspan="1"><p>01.494.972/0001-42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-729.080/2021-44</p></td>      <td rowspan="1" colspan="1"><p>LINEL LINHARES ELETRIFICACAO LTDA</p></td>      <td rowspan="1" colspan="1"><p>27.152.305/0001-75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-729.090/2021-80</p></td>      <td rowspan="1" colspan="1"><p>TAUA PECAS E ACESSORIOS EIRELI</p></td>      <td rowspan="1" colspan="1"><p>27.900.422/0001-70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-729.101/2021-21</p></td>      <td rowspan="1" colspan="1"><p>SUPERMERCADO CASA BRANCA DE FRIBURGO LTDA</p></td>      <td rowspan="1" colspan="1"><p>29.821.402/0001-39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-729.113/2021-56</p></td>      <td rowspan="1" colspan="1"><p>REQUINTE EMPREENDIMENTOS EIRELI</p></td>      <td rowspan="1" colspan="1"><p>30.738.405/0001-92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-729.119/2021-23</p></td>      <td rowspan="1" colspan="1"><p>SMI SOFTWARE MARKETING INTERNATIONAL LTDA</p></td>      <td rowspan="1" colspan="1"><p>31.341.506/0001-98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10348-729.145/2021-51</p></td>      <td rowspan="1" colspan="1"><p>PRAXIS CORRETORA DE SEGUROS E ADMINISTRACAO S/C LTDA</p></td>      <td rowspan="1" colspan="1"><p>39.509.039/0001-74</p></td>     </tr>    </tbody>   </table>
+| 10348-729.076/2021-86 | LIVRARIA CAMINHO NOVO LTDA | 01.494.972/0001-42 |
+| --- | --- | --- |
+| 10348-729.080/2021-44 | LINEL LINHARES ELETRIFICACAO LTDA | 27.152.305/0001-75 |
+| 10348-729.090/2021-80 | TAUA PECAS E ACESSORIOS EIRELI | 27.900.422/0001-70 |
+| 10348-729.101/2021-21 | SUPERMERCADO CASA BRANCA DE FRIBURGO LTDA | 29.821.402/0001-39 |
+| 10348-729.113/2021-56 | REQUINTE EMPREENDIMENTOS EIRELI | 30.738.405/0001-92 |
+| 10348-729.119/2021-23 | SMI SOFTWARE MARKETING INTERNATIONAL LTDA | 31.341.506/0001-98 |
+| 10348-729.145/2021-51 | PRAXIS CORRETORA DE SEGUROS E ADMINISTRACAO S/C LTDA | 39.509.039/0001-74 |

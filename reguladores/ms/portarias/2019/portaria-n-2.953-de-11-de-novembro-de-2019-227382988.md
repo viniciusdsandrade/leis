@@ -51,4 +51,6 @@ LUIZ HENRIQUE MANDETTA
 
 UNIDADE DE SAÚDE DA FAMÍLIA COM ADESÃO AO PROGRAMA SAÚDE NA HORA HOMOLOGADA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Quantidade de eSF</p></td><td><p>Quantidade de eSB</p></td><td><p>Formato de Funcionamento</p></td><td><p>Código</p></td></tr><tr><td><p>AL</p></td><td><p>270580</p></td><td><p>OLHO D'ÁGUA DO CASADO</p></td><td><p>2719797</p></td><td><p>3</p></td><td><p>2</p></td><td><p>USF com 60 horas com saúde bucal</p></td><td><p>09.17</p></td></tr></table>
+| UF | IBGE | Município | CNES | Quantidade de eSF | Quantidade de eSB | Formato de Funcionamento | Código |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | 270580 | OLHO D'ÁGUA DO CASADO | 2719797 | 3 | 2 | USF com 60 horas com saúde bucal | 09.17 |

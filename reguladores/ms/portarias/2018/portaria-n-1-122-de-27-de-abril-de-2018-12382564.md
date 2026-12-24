@@ -31,7 +31,9 @@ Considerando a Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017
 
 **Art. 1º** Fica desabilitada a proposta de construção da Oficina Ortopédica Fixa do município a seguir descrito, em razão da manifestação formal do ente beneficiado quanto à desistência de execução do objeto habilitado na Rede de Cuidados à Pessoa com Deficiência:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código IBGE</p></td><td><p>Componente</p></td><td><p>Objeto</p></td><td><p>Gestão</p></td><td><p>Nº Proposta FNS</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor da Proposta</p></td><td><p>Valor Pago</p></td></tr><tr><td><p>RN</p></td><td><p>Parnamirim</p></td><td><p>240325</p></td><td><p>Oficina Ortopédica Fixa</p></td><td><p>Construção</p></td><td><p>Municipal</p></td><td><p>08170862000213014/2013</p></td><td><p>3.245/GM/MS de 26/12/13</p></td><td><p>R$ 250.000,00</p></td><td><p>R$ 25.000,00</p></td></tr></table>
+| UF | Município | Código IBGE | Componente | Objeto | Gestão | Nº Proposta FNS | Portaria de Habilitação | Valor da Proposta | Valor Pago |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | Parnamirim | 240325 | Oficina Ortopédica Fixa | Construção | Municipal | 08170862000213014/2013 | 3.245/GM/MS de 26/12/13 | R$ 250.000,00 | R$ 25.000,00 |
 
 **Art. 2º** Nos termos do art. 1.066, §4º, inciso II da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, Título VIII, Capítulo IV, Seção I, os entes federativos que tiveram sua proposta de Construção, Ampliação e/ou Reforma da Rede de Cuidados à Pessoa com Deficiência inabilitadas, conforme determinação do art. 1º desta Portaria, estarão sujeitos à devolução imediata dos recursos financeiros repassados para o respectivo Fundo de Saúde e não executados no âmbito do programa, ou executados parcial ou totalmente em objeto diverso do originalmente pactuado, acrescidos da correção monetária prevista em lei, observado o regular processo administrativo.
 

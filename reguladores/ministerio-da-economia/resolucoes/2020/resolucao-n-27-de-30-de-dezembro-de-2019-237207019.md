@@ -23,11 +23,17 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, tendo em vista 
 
 **Art. 1º** Fica alterada para dois por cento a alíquota ad valorem do Imposto de Importação da mercadoria classificada no seguinte código da Nomenclatura Comum do MERCOSUL - NCM, pelo prazo de doze meses, a partir de 28 de dezembro de 2019, conforme quotas discriminadas na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>2815.12.00</p></td><td><p>-- Em solução aquosa (lixívia de soda cáustica)</p></td><td></td></tr><tr><td></td><td><p>Ex 001 - Para uso exclusivo na produção de alumina (ou óxido de alumínio)</p></td><td><p>88.000 toneladas (base úmida)</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 2815.12.00 | -- Em solução aquosa (lixívia de soda cáustica) |  |
+|  | Ex 001 - Para uso exclusivo na produção de alumina (ou óxido de alumínio) | 88.000 toneladas (base úmida) |
 
 **Art. 2º** Fica alterada para dois por cento a alíquota ad valorem do Imposto de Importação da mercadoria classificada no seguinte código da Nomenclatura Comum do MERCOSUL - NCM, pelo prazo de doze meses, a partir de 31 de janeiro de 2020, conforme quotas discriminadas na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>2833.11.10</p></td><td><p>Anidro</p></td><td></td></tr><tr><td></td><td><p>Ex 001 - Para fabricação de detergentes em pó por secagem em torre spray e por dry mix</p></td><td><p>910.000 toneladas</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 2833.11.10 | Anidro |  |
+|  | Ex 001 - Para fabricação de detergentes em pó por secagem em torre spray e por dry mix | 910.000 toneladas |
 
 **Art. 3º** As alíquotas correspondentes aos códigos acima, da Nomenclatura Comum do MERCOSUL - NCM, ficam assinaladas com o sinal gráfico \*\*, enquanto vigorarem as referidas reduções tarifárias.
 

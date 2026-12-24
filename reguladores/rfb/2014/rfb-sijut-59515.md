@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59515/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59515/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59515"
-sha256_texto: "89496f4bd46bbcc28a1551ce6a26c1eb844087ccb3bffb42aaddf292cd6892ee"
+sha256_texto: "c2e0f6753f5e2d33aad3c1200b860ee7c20d8fd76d138fc2468f6164019d8eca"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 468, de 15 de dezembro de 2014
@@ -31,7 +31,9 @@ DATA INÍCIO VIGÊNCIA: 02/12/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCO  			PRONOI</p>  		</td>  		<td>  			<p>063.044.087-57</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| MARCO PRONOI | 063.044.087-57 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

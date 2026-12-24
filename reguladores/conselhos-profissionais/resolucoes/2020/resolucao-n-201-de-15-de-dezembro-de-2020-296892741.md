@@ -25,23 +25,43 @@ O CONSELHO DE ARQUITETURA E URBANISMO DO BRASIL (CAU/BR), no exercício das comp
 
 CAU/AL - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.171.655,42</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.171.655,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>224.897,88</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>224.897,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.396.553,30</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.396.553,30</p></td>     </tr>    </tbody>   </table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | 1.171.655,42 | Despesa Corrente | 1.171.655,42 |
+| Receita de Capital | 224.897,88 | Despesa de Capital | 224.897,88 |
+| Total | 1.396.553,30 | Total | 1.396.553,30 |
 
 CAU/AM - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.068.946,62</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.068.946,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.083.946,62</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.083.946,62</p></td>     </tr>    </tbody>   </table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | 1.068.946,62 | Despesa Corrente | 1.068.946,62 |
+| Receita de Capital | 15.000,00 | Despesa de Capital | 15.000,00 |
+| Total | 1.083.946,62 | Total | 1.083.946,62 |
 
 CAU/CE - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.025.319,23</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.070.785,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>104.165,11</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>58.698,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>2.129.484,34</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>2.129.484,34</p></td>     </tr>    </tbody>   </table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | 2.025.319,23 | Despesa Corrente | 2.070.785,85 |
+| Receita de Capital | 104.165,11 | Despesa de Capital | 58.698,49 |
+| Total | 2.129.484,34 | Total | 2.129.484,34 |
 
 CAU/ES - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.491.483,12</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.491.483,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>72.500,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>72.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>2.563.983,12</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>2.563.983,12</p></td>     </tr>    </tbody>   </table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | 2.491.483,12 | Despesa Corrente | 2.491.483,12 |
+| Receita de Capital | 72.500,00 | Despesa de Capital | 72.500,00 |
+| Total | 2.563.983,12 | Total | 2.563.983,12 |
 
 CAU/RN - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2020
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.403.515,82</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.403.515,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>8.411,66</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>8.411,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.411.927,48</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.411.927,48</p></td>     </tr>    </tbody>   </table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | 1.403.515,82 | Despesa Corrente | 1.403.515,82 |
+| Receita de Capital | 8.411,66 | Despesa de Capital | 8.411,66 |
+| Total | 1.411.927,48 | Total | 1.411.927,48 |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação, contados seus efeitos a partir da Deliberação Plenária Ordinária DPOBR n° 0106-07/2020, de 20 de novembro de 2020.
 

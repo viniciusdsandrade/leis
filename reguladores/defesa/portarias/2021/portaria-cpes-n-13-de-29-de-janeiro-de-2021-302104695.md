@@ -23,7 +23,17 @@ O CAPITÃO DOS PORTOS DO ESPÍRITO SANTO, no uso das atribuições que lhe são 
 
 **Art. 1º** Ratificar as alterações de calado para os berços e canal de acesso, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Canal/Berço</p><p></p></td>      <td rowspan="1" colspan="1"><p>Calado atual</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Canal de Acesso Interno e Externo</p><p></p></td>      <td rowspan="1" colspan="1"><p>10.40m + maré</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Berço 101</p></td>      <td rowspan="1" colspan="1"><p>8.70m</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Berço 102</p></td>      <td rowspan="1" colspan="1"><p>8.90m</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Berço 103</p></td>      <td rowspan="1" colspan="1"><p>8.80m</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Berço 203 - Cabeço 08 ao 13</p><p></p></td>      <td rowspan="1" colspan="1"><p>10.68m</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Berço 203 - Cabeço 08 ao 14 (até a inflexão do cais )</p><p></p></td>      <td rowspan="1" colspan="1"><p>9.38m</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Berço 206</p><p></p></td>      <td rowspan="1" colspan="1"><p>9.40m</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Berço 905 - Cabeço 09 ao 14 (extremidade oeste do Cais de Paul)</p><p></p><p>Cabeço 09 ao 14 (extremidade oeste do Cais de Paul)</p><p></p></td>      <td rowspan="1" colspan="1"><p>9.50m</p><p></p><p></p><p>10.70m com defensa flutuante afastador</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Berço 905 - Cabeço 10 a extremidade oeste do cais.</p><p></p></td>      <td rowspan="1" colspan="1"><p>10.70m</p><p></p></td>     </tr>    </tbody>   </table>
+| Canal/Berço | Calado atual |
+| --- | --- |
+| Canal de Acesso Interno e Externo | 10.40m + maré |
+| Berço 101 | 8.70m |
+| Berço 102 | 8.90m |
+| Berço 103 | 8.80m |
+| Berço 203 - Cabeço 08 ao 13 | 10.68m |
+| Berço 203 - Cabeço 08 ao 14 (até a inflexão do cais ) | 9.38m |
+| Berço 206 | 9.40m |
+| Berço 905 - Cabeço 09 ao 14 (extremidade oeste do Cais de Paul)<br>Cabeço 09 ao 14 (extremidade oeste do Cais de Paul) | 9.50m<br>10.70m com defensa flutuante afastador |
+| Berço 905 - Cabeço 10 a extremidade oeste do cais. | 10.70m |
 
 **Art. 2º** Divulgar as alterações, conforme supracitadas, da NORMAP 1 - Norma de Tráfego e Permanência de Navios e Embarcações no Porto de Vitória (Alteração nº 12).
 

@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>Desastre</p> 			</td> 			<td> 			<p>Decreto</p> 			</td> 			<td> 			<p>Data</p> 			</td> 			<td> 			<p>Processo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>Anamã</p> 			</td> 			<td> 			<p>Inundações - 1.2.1.0.0</p> 			</td> 			<td> 			<p>338</p> 			</td> 			<td> 			<p>14/05/2019</p> 			</td> 			<td> 			<p>59051.007013/2019-75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>Anori</p> 			</td> 			<td> 			<p>Inundações - 1.2.1.0.0</p> 			</td> 			<td> 			<p>017</p> 			</td> 			<td> 			<p>20/05/2019</p> 			</td> 			<td> 			<p>59051.006998/2019-11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Simões Filho</p> 			</td> 			<td> 			<p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p> 			</td> 			<td> 			<p>337</p> 			</td> 			<td> 			<p>13/05/2019</p> 			</td> 			<td> 			<p>59051.006938/2019-07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Uauá</p> 			</td> 			<td> 			<p>Seca - 1.4.1.2.0</p> 			</td> 			<td> 			<p>974</p> 			</td> 			<td> 			<p>27/05/2019</p> 			</td> 			<td> 			<p>59051.007012/2019-21</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Anamã | Inundações - 1.2.1.0.0 | 338 | 14/05/2019 | 59051.007013/2019-75 |
+| AM | Anori | Inundações - 1.2.1.0.0 | 017 | 20/05/2019 | 59051.006998/2019-11 |
+| BA | Simões Filho | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 337 | 13/05/2019 | 59051.006938/2019-07 |
+| BA | Uauá | Seca - 1.4.1.2.0 | 974 | 27/05/2019 | 59051.007012/2019-21 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

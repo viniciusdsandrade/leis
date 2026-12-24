@@ -41,4 +41,8 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>TIPO DE SERVIÇO</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>DATA DA PORTARIA</p></td><td><p>NÚMERO DA PROPOSTA</p></td><td><p>GGESTÃO</p></td></tr><tr><td><p>AL</p></td><td><p>ARAPIRACA</p></td><td><p>CAPS III</p></td><td><p>3402/GM/MS</p></td><td><p>30/12/2013</p></td><td><p>12198693000313049</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>AL</p></td><td><p>ARAPIRACA</p></td><td><p>CAPS I</p></td><td><p>3402/GM/MS</p></td><td><p>30/12/2013</p></td><td><p>12198693000313051</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>MA</p></td><td><p>VITORINO FREIRE</p></td><td><p>UNIDADE DE ACOLHIMENTO - INFANTO-JUVENIL</p></td><td><p>2136/GM/MS</p></td><td><p>21/12/2015</p></td><td><p>97535309000115007</p></td><td><p>MUNICIPAL</p></td></tr></table>
+| UF | MUNICÍPIO | TIPO DE SERVIÇO | PORTARIA DE HABILITAÇÃO | DATA DA PORTARIA | NÚMERO DA PROPOSTA | GGESTÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| AL | ARAPIRACA | CAPS III | 3402/GM/MS | 30/12/2013 | 12198693000313049 | MUNICIPAL |
+| AL | ARAPIRACA | CAPS I | 3402/GM/MS | 30/12/2013 | 12198693000313051 | MUNICIPAL |
+| MA | VITORINO FREIRE | UNIDADE DE ACOLHIMENTO - INFANTO-JUVENIL | 2136/GM/MS | 21/12/2015 | 97535309000115007 | MUNICIPAL |

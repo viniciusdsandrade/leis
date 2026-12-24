@@ -197,7 +197,29 @@ JOÃO INÁCIO RIBEIRO ROMA NETO
 
 ## ANEXO I — TABELA DE REMUNERAÇÃO PARA FINS DE PAGAMENTO DE GRATIFICAÇÃO POR ENCARGO DE CURSO OU CONCURSO (GECC)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Valor da hora/aula (em %)*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>Instrutoria em Curso de Desenvolvimento de Média e Curta Duração Presencial ou em Ambiente Virtual</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1</p></td>      <td rowspan="1" colspan="1"><p>Instrutor "A"</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2</p></td>      <td rowspan="1" colspan="1"><p>Instrutor "B"</p></td>      <td rowspan="1" colspan="1"><p>0,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3</p></td>      <td rowspan="1" colspan="1"><p>Instrutor "C"</p></td>      <td rowspan="1" colspan="1"><p>0,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.4</p></td>      <td rowspan="1" colspan="1"><p>Instrutor "D"</p></td>      <td rowspan="1" colspan="1"><p>0,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>Designer Instrucional</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.1</p></td>      <td rowspan="1" colspan="1"><p>Designer Instrucional</p></td>      <td rowspan="1" colspan="1"><p>0,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>Tutoria em Curso à Distância de Desenvolvimento, Aperfeiçoamento e Treinamento</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.1</p></td>      <td rowspan="1" colspan="1"><p>Tutor</p></td>      <td rowspan="1" colspan="1"><p>0,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.</p></td>      <td rowspan="1" colspan="1"><p>Monitoria em Curso Presencial ou em Ambiente Virtual de Desenvolvimento, Aperfeiçoamento e Treinamento</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.1</p></td>      <td rowspan="1" colspan="1"><p>Monitor "A"</p></td>      <td rowspan="1" colspan="1"><p>0,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.2</p></td>      <td rowspan="1" colspan="1"><p>Monitor "B"</p></td>      <td rowspan="1" colspan="1"><p>0,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.3</p></td>      <td rowspan="1" colspan="1"><p>Monitor "C"</p></td>      <td rowspan="1" colspan="1"><p>0,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de Material Didático ou de Multimídia para Curso Presencial ou à Distância</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.1</p></td>      <td rowspan="1" colspan="1"><p>Elaborador "A"</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.2</p></td>      <td rowspan="1" colspan="1"><p>Elaborador "B"</p></td>      <td rowspan="1" colspan="1"><p>0,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.3</p></td>      <td rowspan="1" colspan="1"><p>Elaborador "C"</p></td>      <td rowspan="1" colspan="1"><p>0,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.4</p></td>      <td rowspan="1" colspan="1"><p>Elaborador "D"</p></td>      <td rowspan="1" colspan="1"><p>0,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.5</p></td>      <td rowspan="1" colspan="1"><p>Elaborador "E"</p></td>      <td rowspan="1" colspan="1"><p>0,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.</p></td>      <td rowspan="1" colspan="1"><p>Atividade de Conferencista ou de Palestrante em Evento de Desenvolvimento</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1</p></td>      <td rowspan="1" colspan="1"><p>Conferencista ou Palestrante em Evento de Desenvolvimento</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>     </tr>    </tbody>   </table>
+| Item | Atividade | Valor da hora/aula (em %)\* |
+| --- | --- | --- |
+| 1. | Instrutoria em Curso de Desenvolvimento de Média e Curta Duração Presencial ou em Ambiente Virtual |  |
+| 1.1 | Instrutor "A" | 0,70 |
+| 1.2 | Instrutor "B" | 0,62 |
+| 1.3 | Instrutor "C" | 0,54 |
+| 1.4 | Instrutor "D" | 0,46 |
+| 2. | Designer Instrucional |  |
+| 2.1 | Designer Instrucional | 0,46 |
+| 3. | Tutoria em Curso à Distância de Desenvolvimento, Aperfeiçoamento e Treinamento |  |
+| 3.1 | Tutor | 0,46 |
+| 4. | Monitoria em Curso Presencial ou em Ambiente Virtual de Desenvolvimento, Aperfeiçoamento e Treinamento |  |
+| 4.1 | Monitor "A" | 0,54 |
+| 4.2 | Monitor "B" | 0,46 |
+| 4.3 | Monitor "C" | 0,38 |
+| 5. | Elaboração de Material Didático ou de Multimídia para Curso Presencial ou à Distância |  |
+| 5.1 | Elaborador "A" | 0,70 |
+| 5.2 | Elaborador "B" | 0,62 |
+| 5.3 | Elaborador "C" | 0,54 |
+| 5.4 | Elaborador "D" | 0,46 |
+| 5.5 | Elaborador "E" | 0,38 |
+| 6. | Atividade de Conferencista ou de Palestrante em Evento de Desenvolvimento |  |
+| 6.1 | Conferencista ou Palestrante em Evento de Desenvolvimento | 0,70 |
 
 ## ANEXO II — ESPECIFICAÇÃO DOS CRITÉRIOS RELATIVOS À FORMAÇÃO ACADÊMICA E EXPERIÊNCIA COMPROVADA, POR TIPO DE ATIVIDADE E DE CURSO, PARA FINS DE PAGAMENTO DA GRATIFICAÇÃO POR ENCARGO DE CURSO OU CONCURSO (GECC)
 
@@ -205,90 +227,183 @@ JOÃO INÁCIO RIBEIRO ROMA NETO
 
 1.1 Requisitos - Instrutor "A"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Pós-graduação<em>Stricto Sensu</em>(Doutorado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>12 (doze) meses em atividades afins aos temas do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Pós-graduação*Stricto Sensu*(Doutorado) |
+| --- | --- |
+| Experiência Mínima | 12 (doze) meses em atividades afins aos temas do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 1.2 Requisitos - Instrutor "B"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Pós-graduação S<em>tricto Sensu</em>(Mestrado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>12 (doze) meses em atividades afins aos temas do curso a ser ministrado ou experiência de 12 (doze) meses em atividades afins aos temas do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Pós-graduação S*tricto Sensu*(Mestrado) |
+| --- | --- |
+| Experiência Mínima | 12 (doze) meses em atividades afins aos temas do curso a ser ministrado ou experiência de 12 (doze) meses em atividades afins aos temas do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 1.3 Requisitos - Instrutor "C"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Pós-graduação<em>Lato Sensu</em>(Especialização)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>12 (doze) meses em atividades afins ao tema a ser ministrado ou experiência de 24 (vinte e quatro) meses em atividades afins aos temas do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Pós-graduação*Lato Sensu*(Especialização) |
+| --- | --- |
+| Experiência Mínima | 12 (doze) meses em atividades afins ao tema a ser ministrado ou experiência de 24 (vinte e quatro) meses em atividades afins aos temas do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 1.4 Requisitos - Instrutor "D"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Graduação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>12 (doze) meses em atividades afins aos temas do curso a ser ministrado ou experiência de 36 (trinta e seis) meses em atividades afins aos temas do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Graduação |
+| --- | --- |
+| Experiência Mínima | 12 (doze) meses em atividades afins aos temas do curso a ser ministrado ou experiência de 36 (trinta e seis) meses em atividades afins aos temas do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 2\. Designer Instrucional
 
 2.1 Requisitos - Designer Instrucional
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Graduação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>24 (vinte e quatro) meses em atividades afins aos temas do curso a ser ministrado ou experiência de 36 (trinta e seis) meses em atividades afins aos temas do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Graduação |
+| --- | --- |
+| Experiência Mínima | 24 (vinte e quatro) meses em atividades afins aos temas do curso a ser ministrado ou experiência de 36 (trinta e seis) meses em atividades afins aos temas do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 3\. Tutoria em Curso à Distância de Desenvolvimento, Aperfeiçoamento e Treinamento
 
 3.1 Requisitos - Tutor
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Graduação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>36 (trinta e seis) meses na área específica adquirida no exercício de atividades profissionais ou acadêmicas; e formação em tutoria à distância e conhecimentos de Windows, pacote Office (ou equivalentes) e Internet, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Graduação |
+| --- | --- |
+| Experiência Mínima | 36 (trinta e seis) meses na área específica adquirida no exercício de atividades profissionais ou acadêmicas; e formação em tutoria à distância e conhecimentos de Windows, pacote Office (ou equivalentes) e Internet, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 4\. Monitoria em Curso Presencial ou em Ambiente Virtual de Desenvolvimento, Aperfeiçoamento e Treinamento
 
 4.1 Requisitos - Monitor "A"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Pós-graduação Lato Sensu (Especialização)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>12 (doze) meses de experiência adquirida no exercício de atividades equivalentes ou em cursos de desenvolvimento e treinamento ou experiência de 24 (vinte e quatro) meses em atividades afins ao temas do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Pós-graduação Lato Sensu (Especialização) |
+| --- | --- |
+| Experiência Mínima | 12 (doze) meses de experiência adquirida no exercício de atividades equivalentes ou em cursos de desenvolvimento e treinamento ou experiência de 24 (vinte e quatro) meses em atividades afins ao temas do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 4.2 Requisitos - Monitor "B"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Graduação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>24 (vinte e quatro) meses de experiência adquirida no exercício de atividades equivalentes ou em curso de desenvolvimento e treinamento ou experiência de 36 (trinta e seis) meses em atividades afins ao temas do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Graduação |
+| --- | --- |
+| Experiência Mínima | 24 (vinte e quatro) meses de experiência adquirida no exercício de atividades equivalentes ou em curso de desenvolvimento e treinamento ou experiência de 36 (trinta e seis) meses em atividades afins ao temas do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 4.3 Requisitos - Monitor "C"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Ensino Médio Completo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>36 (trinta e seis) meses de experiência adquirida no exercício de atividades afins ao tema do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Ensino Médio Completo |
+| --- | --- |
+| Experiência Mínima | 36 (trinta e seis) meses de experiência adquirida no exercício de atividades afins ao tema do curso a ser ministrado, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 5\. Elaboração de Material Didático ou de Multimídia para Cursos Presencial ou à Distância
 
 5.1 Requisitos - Elaborador "A"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Doutor em áreas afins à temática do material didático a ser desenvolvido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>12 (doze) meses como consultor, pesquisador, instrutor, professor ou profissional da área temática do material, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Doutor em áreas afins à temática do material didático a ser desenvolvido |
+| --- | --- |
+| Experiência Mínima | 12 (doze) meses como consultor, pesquisador, instrutor, professor ou profissional da área temática do material, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 5.2 Requisitos - Elaborador "B"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Mestre em áreas afins à temática do material didático a ser desenvolvido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>12 (doze) meses como consultor, pesquisador, instrutor, professor ou profissional da área temática do material, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Mestre em áreas afins à temática do material didático a ser desenvolvido |
+| --- | --- |
+| Experiência Mínima | 12 (doze) meses como consultor, pesquisador, instrutor, professor ou profissional da área temática do material, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 5.3 Requisitos - Elaborador "C"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Especialista<em>Lato Sensu</em>em áreas afins à temática do material didático a ser desenvolvido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>12 (doze) meses como consultor, pesquisador, instrutor, professor ou profissional da área temática do material, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Especialista*Lato Sensu*em áreas afins à temática do material didático a ser desenvolvido |
+| --- | --- |
+| Experiência Mínima | 12 (doze) meses como consultor, pesquisador, instrutor, professor ou profissional da área temática do material, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 5.4 Requisitos - Elaborador "D"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Graduado em áreas afins à temática do material didático a ser desenvolvido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>12 (doze) meses como instrutor ou profissional da área temática do material, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Graduado em áreas afins à temática do material didático a ser desenvolvido |
+| --- | --- |
+| Experiência Mínima | 12 (doze) meses como instrutor ou profissional da área temática do material, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 5.5 Requisitos - Elaborador "E"
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Ensino Médio Completo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>12 (doze) meses como instrutor ou profissional da área temática do material, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Ensino Médio Completo |
+| --- | --- |
+| Experiência Mínima | 12 (doze) meses como instrutor ou profissional da área temática do material, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 6\. Atividade de Conferencista ou de Palestrante em Evento de Desenvolvimento
 
 6.1 Requisitos - Conferencista ou Palestrante em Evento de Desenvolvimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação/Titulação</p></td>      <td rowspan="1" colspan="1"><p>Pós-graduação<em>Lato ou Stricto Sensu</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Experiência Mínima</p></td>      <td rowspan="1" colspan="1"><p>24 (vinte e quatro) de experiência com notório saber na área objeto da conferência ou palestra, mediante comprovação por documento(s) citado(s) em<em>curriculum vitae.</em></p></td>     </tr>    </tbody>   </table>
+| Formação/Titulação | Pós-graduação*Lato ou Stricto Sensu* |
+| --- | --- |
+| Experiência Mínima | 24 (vinte e quatro) de experiência com notório saber na área objeto da conferência ou palestra, mediante comprovação por documento(s) citado(s) em*curriculum vitae.* |
 
 ## ANEXO III — DECLARAÇÃO DE EXECUÇÃO DE ATIVIDADES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>1. IDENTIFICAÇÃO DO(A) SERVIDOR(A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Exercício:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2. IDENTIFICAÇÃO DO CURSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação Educacional:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local de Realização:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>3. DECLARAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Declaro, sob minha inteira responsabilidade, ter participado, no exercício corrente, das seguintes atividades relacionadas a curso, concurso ou exame de vestibular, previstas no art. 76-A da Lei 8.112, de 1990, no Decreto nº 6.114, de 2007, e que são exatas e verdadeiras as informações aqui prestadas, sob pena de responsabilidade administrativa, civil e penal.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Atividades Instituição Horas trabalhadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total de Horas Trabalhadas no Ano em Curso:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">1. IDENTIFICAÇÃO DO(A) SERVIDOR(A)</td></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td>CPF:</td><td></td></tr>
+<tr><td>Matrícula SIAPE:</td><td></td></tr>
+<tr><td>Telefone:</td><td></td></tr>
+<tr><td>Unidade de Exercício:</td><td></td></tr>
+<tr><td colspan="2">2. IDENTIFICAÇÃO DO CURSO</td></tr>
+<tr><td>Ação Educacional:</td><td></td></tr>
+<tr><td>Período:</td><td></td></tr>
+<tr><td>Local de Realização:</td><td></td></tr>
+<tr><td colspan="2">3. DECLARAÇÃO</td></tr>
+<tr><td colspan="2">Declaro, sob minha inteira responsabilidade, ter participado, no exercício corrente, das seguintes atividades relacionadas a curso, concurso ou exame de vestibular, previstas no art. 76-A da Lei 8.112, de 1990, no Decreto nº 6.114, de 2007, e que são exatas e verdadeiras as informações aqui prestadas, sob pena de responsabilidade administrativa, civil e penal.</td></tr>
+<tr><td colspan="2">Atividades Instituição Horas trabalhadas</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Total de Horas Trabalhadas no Ano em Curso:</td></tr>
+</table>
 
 ## ANEXO IV — DECLARAÇÃO DE DISSEMINAÇÃO DE CONTEÚDOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>____________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasília-DF, _______de_______________de 20____</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>_________________________________ ____________________________</p><p>Servidor(a) Chefia Imediata</p></td>     </tr>    </tbody>   </table>
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Brasília-DF, \_\_\_\_\_\_\_de\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_de 20\_\_\_\_
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Servidor(a) Chefia Imediata
 
 ## ANEXO V — PLANEJAMENTO DE COMPENSAÇÃO DE HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>1. IDENTIFICAÇÃO DO(A) SERVIDOR(A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Exercício:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da Chefia Imediata:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2. IDENTIFICAÇÃO DO CURSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação Educacional:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local de Realização:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>3. CRONOGRAMA DE COMPENSAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p><p>Declaro, sob minha inteira responsabilidade, ter participado, no exercício corrente, das seguintes atividades relacionadas a curso, concurso ou exame de vestibular, previstas no art. 76-A da Lei 8.112, de 1990, no Decreto nº 6.114, de 2007, e que são exatas e verdadeiras as informações aqui prestadas, sob pena de responsabilidade administrativa, civil e penal.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período/Data Horário Número de Horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total de Horas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p><p>Em atendimento ao § 2º do art. 76-A da Lei 8.112, de 1990 e em face do que consta no art. 8º do Decreto nº 6.114, de 2007, para fins de pagamento da Gratificação por Encargo de Curso ou Concurso, apresentamos acima o cronograma de compensação de horas-aulas que foram desempenhadas em ação educacional pelo(a) servidor(a) _____________________________________________________________, matrícula SIAPE nº ____________, durante sua jornada de trabalho.</p><p>Brasília-DF, _______de_______________de 20_______.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>_________________________________ ____________________________</p><p>Servidor(a) Chefia Imediata</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">1. IDENTIFICAÇÃO DO(A) SERVIDOR(A)</td></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td>CPF:</td><td></td></tr>
+<tr><td>Matrícula SIAPE:</td><td></td></tr>
+<tr><td>Telefone:</td><td></td></tr>
+<tr><td>Unidade de Exercício:</td><td></td></tr>
+<tr><td>Nome da Chefia Imediata:</td><td></td></tr>
+<tr><td colspan="2">2. IDENTIFICAÇÃO DO CURSO</td></tr>
+<tr><td>Ação Educacional:</td><td></td></tr>
+<tr><td>Período:</td><td></td></tr>
+<tr><td>Local de Realização:</td><td></td></tr>
+<tr><td colspan="2">3. CRONOGRAMA DE COMPENSAÇÃO</td></tr>
+<tr><td colspan="2">Declaro, sob minha inteira responsabilidade, ter participado, no exercício corrente, das seguintes atividades relacionadas a curso, concurso ou exame de vestibular, previstas no art. 76-A da Lei 8.112, de 1990, no Decreto nº 6.114, de 2007, e que são exatas e verdadeiras as informações aqui prestadas, sob pena de responsabilidade administrativa, civil e penal.</td></tr>
+<tr><td colspan="2">Período/Data Horário Número de Horas</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Total de Horas:</td></tr>
+<tr><td colspan="2">Em atendimento ao § 2º do art. 76-A da Lei 8.112, de 1990 e em face do que consta no art. 8º do Decreto nº 6.114, de 2007, para fins de pagamento da Gratificação por Encargo de Curso ou Concurso, apresentamos acima o cronograma de compensação de horas-aulas que foram desempenhadas em ação educacional pelo(a) servidor(a) _____________________________________________________________, matrícula SIAPE nº ____________, durante sua jornada de trabalho.<br>Brasília-DF, _______de_______________de 20_______.</td></tr>
+<tr><td colspan="2">_________________________________ ____________________________<br>Servidor(a) Chefia Imediata</td></tr>
+</table>
 
 ## ANEXO VI — DECLARAÇÃO DE ELABORAÇÃO, ADAPTAÇÃO OU REVISÃO DE MATERIAL DIDÁTICO OU DE MULTIMÍDIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>____________________</p><p>Declaro, ainda, que, conforme disposto nos art. 17 da Portaria nº _______, de ______ de_____________ de 20____, o material supracitado passa a pertencer ao Ministério da Cidadania que poderá utilizá-lo livremente em outros eventos que venha a promover, bem como ceder a terceiros.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasília-DF, _______de_______________de 20_______</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>___________________________________________________</p><p>Servidor(a)</p></td>     </tr>    </tbody>   </table>
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Declaro, ainda, que, conforme disposto nos art. 17 da Portaria nº \_\_\_\_\_\_\_, de \_\_\_\_\_\_ de\_\_\_\_\_\_\_\_\_\_\_\_\_ de 20\_\_\_\_, o material supracitado passa a pertencer ao Ministério da Cidadania que poderá utilizá-lo livremente em outros eventos que venha a promover, bem como ceder a terceiros.
+
+Brasília-DF, \_\_\_\_\_\_\_de\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_de 20\_\_\_\_\_\_\_
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Servidor(a)
 
 ## ANEXO VII — DECLARAÇÃO DE GRAVAÇÃO DE IMAGEM E VOZ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Declaro que, ao receber o pagamento da Gratificação por Encargo de Curso ou Concurso para o ministrar o curso _______________________________________________________, concordo com a cessão irrevogável da gravação da minha imagem e voz para fins de utilização em qualquer evento de capacitação realizado pelo Ministério da Cidadania, bem como armazenar, editar, publicar, reproduzir e transmitir esse material a terceiros, nos termos do art. 18 da Portaria nº _______, de ______ de________________ de 20____.</p><p>Brasília-DF, _______de_______________de 20______</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>__________________________________________________</p><p>Servidor(a)</p></td>     </tr>    </tbody>   </table>
+Declaro que, ao receber o pagamento da Gratificação por Encargo de Curso ou Concurso para o ministrar o curso \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, concordo com a cessão irrevogável da gravação da minha imagem e voz para fins de utilização em qualquer evento de capacitação realizado pelo Ministério da Cidadania, bem como armazenar, editar, publicar, reproduzir e transmitir esse material a terceiros, nos termos do art. 18 da Portaria nº \_\_\_\_\_\_\_, de \_\_\_\_\_\_ de\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ de 20\_\_\_\_.
+
+Brasília-DF, \_\_\_\_\_\_\_de\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_de 20\_\_\_\_\_\_
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Servidor(a)

@@ -27,7 +27,9 @@ CONSIDERANDO os valores da média móvel dos preços médios praticados ao consu
 
 **Art. 1º** O item 20 do Ato COTEPE/ICMS nº 107, de 24 de novembro de 2022, referente ao Estado do Rio Grande do Norte, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GAC (R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>GAP (R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>GLP (P13) (R$/kg)</p></td>      <td rowspan="1" colspan="1"><p>GLP (R$/kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>*5,1422</p></td>      <td rowspan="1" colspan="1"><p>*5,1422</p></td>      <td rowspan="1" colspan="1"><p>*6,2433</p></td>      <td rowspan="1" colspan="1"><p>*6,2433</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | GAC (R$/ litro) | GAP (R$/ litro) | GLP (P13) (R$/kg) | GLP (R$/kg) |
+| --- | --- | --- | --- | --- | --- |
+| 20 | RN | \*5,1422 | \*5,1422 | \*6,2433 | \*6,2433 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

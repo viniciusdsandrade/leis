@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71588/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71588/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71588"
-sha256_texto: "5ae7ed6a9b8096b5db9b74ef2773e429fb63e829e2fcaa4cb01c37bd87f9fe9a"
+sha256_texto: "775ab38bdd9d5416301395f0c0debe34e654bbf427e7de19e8c537c0b2140628"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CGZ nº 4, de 17 de fevereiro de 2016
@@ -37,4 +37,6 @@ ANEXO ÚNICO
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.526.319/0001-83</p>  		</td>  		<td>  			<p> TELLURA</p>  		</td>  		<td>  			<p>De  			670ml e 50ml</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) |
+| --- | --- | --- |
+| 19.526.319/0001-83 | TELLURA | De 670ml e 50ml |

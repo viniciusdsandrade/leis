@@ -31,6 +31,33 @@ CONVÊNIO
 
 “ANEXO VI DO CONVÊNIO ICMS 38, DE 10 DE MARÇO DE 2012
 
-<table><tbody><tr><td colspan="5"> <p>IDENTIFICAÇÃO DO CONDUTOR AUTORIZADO</p> </td> </tr><tr><td colspan="5"> <p>01 - IDENTIFICAÇÃO DO CONDUTOR - 1</p> </td> </tr><tr><td colspan="3"> <p>Nome</p> </td> <td colspan="2"> <p>CPF</p> <p>                                                                                   </p> <p>CNH:</p> </td> </tr><tr><td colspan="5"> <p>02 – ENDEREÇO</p> </td> </tr><tr><td colspan="3"> <p>Rua, avenida, praça, etc.</p> </td> <td> <p>Número</p> </td> <td> <p>Andar, sala, etc.</p> <p>  </p><p></p> </td> </tr><tr><td> <p>Bairro/Distrito</p> </td> <td> <p>Município</p> </td> <td> <p>UF</p> </td> <td> <p>CEP</p> </td> <td> <p>Telefone</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>E-mail</p> </td> </tr><tr><td colspan="5"> <p>03 - IDENTIFICAÇÃO DO CONDUTOR - 2</p> </td> </tr><tr><td colspan="3"> <p>Nome</p> </td> <td colspan="2"> <p>CPF</p> <p>  </p><p></p> <p>CNH</p> </td> </tr><tr><td colspan="5"> <p>04 – ENDEREÇO</p> </td> </tr><tr><td colspan="3"> <p>Rua, avenida, praça, etc.</p> </td> <td> <p>Número</p> </td> <td> <p>Andar, sala, etc.</p> <p>  </p><p></p> </td> </tr><tr><td> <p>Bairro/Distrito</p> </td> <td> <p>Município</p> </td> <td> <p>UF</p> </td> <td> <p>CEP</p> </td> <td> <p>Telefone</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>E-mail</p> </td> </tr><tr><td colspan="5"> <p>05 - IDENTIFICAÇÃO DO     CONDUTOR     - 3</p> </td> </tr><tr><td colspan="3"> <p>Nome</p> </td> <td colspan="2"> <p>CPF</p> <p>  </p><p></p> <p>  </p><p></p> <p>CNH</p> </td> </tr><tr><td colspan="5"> <p>06 – ENDEREÇO</p> </td> </tr><tr><td colspan="3"> <p>Rua, avenida, praça, etc.</p> </td> <td> <p>Número</p> </td> <td> <p>Andar, sala, etc.</p> </td> </tr><tr><td> <p>Bairro/Distrito</p> </td> <td> <p>Município</p> </td> <td> <p>UF</p> </td> <td> <p>CEP</p> </td> <td> <p>Telefone</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>E-mail</p> </td> </tr><tr><td colspan="5"> <p>  </p><p></p> <p>DECLARAM O REQUERENTE OU SEU REPRESENTANTE LEGAL, E O(S) CONDUTOR(ES) AUTORIZADO(S) SEREM AUTÊNTICAS E VERDADEIRAS AS INFORMAÇÕES PRESTADAS.</p> <p>  </p><p></p> </td> </tr><tr><td colspan="3"> <p>Identificação</p> </td> <td colspan="2"> <p>Assinatura</p> </td> </tr><tr><td colspan="3"> <p>Requerente/Representante Legal</p> </td> <td colspan="2"> <p>  </p><p></p> </td> </tr><tr><td colspan="3"> <p>Condutor Autorizado</p> </td> <td colspan="2"> <p>  </p><p></p> </td> </tr><tr><td colspan="3"> <p>Condutor Autorizado</p> </td> <td colspan="2"> <p>  </p><p></p> </td> </tr><tr><td colspan="3"> <p>Condutor Autorizado</p> </td> <td colspan="2"> <p>  </p><p></p> </td> </tr><tr><td colspan="5"> <p>ANEXAR: CÓPIA DA CARTEIRA NACIONAL DE HABILITAÇÃO - CNH DO(S) CONDUTOR(ES) AUTORIZADO(S).</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5">IDENTIFICAÇÃO DO CONDUTOR AUTORIZADO</td></tr>
+<tr><td colspan="5">01 - IDENTIFICAÇÃO DO CONDUTOR - 1</td></tr>
+<tr><td colspan="3">Nome</td><td colspan="2">CPF<br>CNH:</td></tr>
+<tr><td colspan="5">02 – ENDEREÇO</td></tr>
+<tr><td colspan="3">Rua, avenida, praça, etc.</td><td>Número</td><td>Andar, sala, etc.</td></tr>
+<tr><td>Bairro/Distrito</td><td>Município</td><td>UF</td><td>CEP</td><td>Telefone</td></tr>
+<tr><td></td><td></td><td></td><td></td><td>E-mail</td></tr>
+<tr><td colspan="5">03 - IDENTIFICAÇÃO DO CONDUTOR - 2</td></tr>
+<tr><td colspan="3">Nome</td><td colspan="2">CPF<br>CNH</td></tr>
+<tr><td colspan="5">04 – ENDEREÇO</td></tr>
+<tr><td colspan="3">Rua, avenida, praça, etc.</td><td>Número</td><td>Andar, sala, etc.</td></tr>
+<tr><td>Bairro/Distrito</td><td>Município</td><td>UF</td><td>CEP</td><td>Telefone</td></tr>
+<tr><td></td><td></td><td></td><td></td><td>E-mail</td></tr>
+<tr><td colspan="5">05 - IDENTIFICAÇÃO DO CONDUTOR - 3</td></tr>
+<tr><td colspan="3">Nome</td><td colspan="2">CPF<br>CNH</td></tr>
+<tr><td colspan="5">06 – ENDEREÇO</td></tr>
+<tr><td colspan="3">Rua, avenida, praça, etc.</td><td>Número</td><td>Andar, sala, etc.</td></tr>
+<tr><td>Bairro/Distrito</td><td>Município</td><td>UF</td><td>CEP</td><td>Telefone</td></tr>
+<tr><td></td><td></td><td></td><td></td><td>E-mail</td></tr>
+<tr><td colspan="5">DECLARAM O REQUERENTE OU SEU REPRESENTANTE LEGAL, E O(S) CONDUTOR(ES) AUTORIZADO(S) SEREM AUTÊNTICAS E VERDADEIRAS AS INFORMAÇÕES PRESTADAS.</td></tr>
+<tr><td colspan="3">Identificação</td><td colspan="2">Assinatura</td></tr>
+<tr><td colspan="3">Requerente/Representante Legal</td><td colspan="2"></td></tr>
+<tr><td colspan="3">Condutor Autorizado</td><td colspan="2"></td></tr>
+<tr><td colspan="3">Condutor Autorizado</td><td colspan="2"></td></tr>
+<tr><td colspan="3">Condutor Autorizado</td><td colspan="2"></td></tr>
+<tr><td colspan="5">ANEXAR: CÓPIA DA CARTEIRA NACIONAL DE HABILITAÇÃO - CNH DO(S) CONDUTOR(ES) AUTORIZADO(S).</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional.

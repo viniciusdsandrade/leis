@@ -47,4 +47,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>TIPO</p></td><td rowspan="1" colspan="1"><p>CRU</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td><td rowspan="1" colspan="1"><p>PORTARIA DE QUALIFICAÇÃO</p></td><td rowspan="1" colspan="1"><p>PORTARIA DE SUSPENSÃO</p></td><td rowspan="1" colspan="1"><p>VALOR DO REPASSE A SER RESTABELECIDO ANUAL (R$)</p></td></tr><tr><td rowspan="1" colspan="1"><p>522040</p></td><td rowspan="1" colspan="1"><p>GO</p></td><td rowspan="1" colspan="1"><p>SÃO SIMÃO</p></td><td rowspan="1" colspan="1"><p>6405819</p></td><td rowspan="1" colspan="1"><p>USB</p></td><td rowspan="1" colspan="1"><p>RIO VERDE (SUDOESTE I E II)</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td><td rowspan="1" colspan="1"><p>PORTARIA Nº 1.315/GM/MS, DE 25 DE MAIO DE 2017</p></td><td rowspan="1" colspan="1"><p>PORTARIA Nº 59/GM/MS, DE 10 DE JANEIRO DE 2020</p></td><td rowspan="1" colspan="1"><p>105.528,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO | CRU | GESTÃO | PORTARIA DE QUALIFICAÇÃO | PORTARIA DE SUSPENSÃO | VALOR DO REPASSE A SER RESTABELECIDO ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 522040 | GO | SÃO SIMÃO | 6405819 | USB | RIO VERDE (SUDOESTE I E II) | MUNICIPAL | PORTARIA Nº 1.315/GM/MS, DE 25 DE MAIO DE 2017 | PORTARIA Nº 59/GM/MS, DE 10 DE JANEIRO DE 2020 | 105.528,00 |

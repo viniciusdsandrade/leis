@@ -81,4 +81,10 @@ Foz do Iguaçu, PR, 10 de dezembro de 2004.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Mercadoria</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Desfibrilador</p> </td> <td> <p>9021.90.11</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Cardioversor desfibrilador</p> </td> <td> <p>9021.90.11</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Kit insuflador para cateter</p> </td> <td> <p>9018.90.99</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Divisor com tubo com ligações</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Stent caroid</p> </td> <td> <p>9021.90.81</p> </td> </tr></tbody></table>
+| Item | Mercadoria | NCM |
+| --- | --- | --- |
+| 1 | Desfibrilador | 9021.90.11 |
+| 2 | Cardioversor desfibrilador | 9021.90.11 |
+| 3 | Kit insuflador para cateter | 9018.90.99 |
+| 4 | Divisor com tubo com ligações | 9018.39.29 |
+| 5 | Stent caroid | 9021.90.81 |

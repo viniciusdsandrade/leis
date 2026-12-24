@@ -27,22 +27,35 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Inforvix Serviços de Informática Ltda - ME</p> <p> </p> <p> </p> </td> <td> <p>07.092.191/0001-08</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1832015, nome: PDV_PAF_EC, versão: 1.0.0.2, código MD-5:</p> <p>5dda9fc73367c0d18db17c3ecb4dc585</p> <p>* PDV_PAF_ECF</p> </td> </tr><tr><td> <p>APP Sistemas e Comércio Serviços de Informática de Rio Preto Ltda</p> <p> </p> <p> </p> </td> <td> <p>53.216.453/0001-16</p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1492015, nome: APP Ceasa, versão: 15.00 A, código MD-5:</p> <p>04D8B1F5CF6B2141080975610334E90A *WINCEASAPLUS</p> </td> </tr><tr><td> <p>Imifarma Produtos Farmacêuticos e Cosméticos S/A</p> <p> </p> </td> <td> <p>04.899.316/0001-18</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1922015, nome: Extranet, versão: 6.3, código MD-5:</p> <p>0439D907BFD7A5DF5C2D2409FA546E0A *EXTRANET</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Inforvix Serviços de Informática Ltda - ME | 07.092.191/0001-08 | Laudo de Análise Funcional de PAF-ECF número: POL1832015, nome: PDV\_PAF\_EC, versão: 1.0.0.2, código MD-5:<br>5dda9fc73367c0d18db17c3ecb4dc585<br>\* PDV\_PAF\_ECF |
+| APP Sistemas e Comércio Serviços de Informática de Rio Preto Ltda | 53.216.453/0001-16 | Laudo de Análise Funcional de PAF-ECF número: POL1492015, nome: APP Ceasa, versão: 15.00 A, código MD-5:<br>04D8B1F5CF6B2141080975610334E90A \*WINCEASAPLUS |
+| Imifarma Produtos Farmacêuticos e Cosméticos S/A | 04.899.316/0001-18 | Laudo de Análise Funcional de PAF-ECF número: POL1922015, nome: Extranet, versão: 6.3, código MD-5:<br>0439D907BFD7A5DF5C2D2409FA546E0A \*EXTRANET |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul – PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>COMPUSIS INFORMATICA LTDA</p> </td> <td> <p> </p> <p>03.740.476/0001-57</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0192015, nome: COMPUSIS PDV-ECF, versão: 4.11, código MD-5:</p> <p>9fad896095c13ddd6cab9760c102bd9</p> <p>*frentedecaixa</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| COMPUSIS INFORMATICA LTDA | 03.740.476/0001-57 | Laudo de Análise Funcional de PAF-ECF número: PRS0192015, nome: COMPUSIS PDV-ECF, versão: 4.11, código MD-5:<br>9fad896095c13ddd6cab9760c102bd9<br>\*frentedecaixa |
 
 3\. Instituto de Tecnologia do Paraná – TECPAR - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Dessis Informática Ltda - Epp</p> </td> <td> <p> </p> <p>00.491.237/0001-12</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0142015, nome: Balcão, versão: 3.6, código MD-5:</p> <p>0699FBCF554BE2D754534DC83A9721A</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Dessis Informática Ltda - Epp | 00.491.237/0001-12 | Laudo de Análise Funcional de PAF-ECF número: TEC0142015, nome: Balcão, versão: 3.6, código MD-5:<br>0699FBCF554BE2D754534DC83A9721A |
 
 4\. Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Óticas Paris LTDA</p> <p> </p> </td> <td> <p> </p> <p>27.550.193.0001-00</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FAE0142015, nome:</p> <p>Óptica Solution, versão: 2.0, código MD-5:</p> <p>2C9FC6C9DCEDD892F71C6E2DB0770AA1</p> </td> </tr><tr><td> <p> </p> <p>Flex Data Sistemas LTDA ME</p> <p> </p> </td> <td> <p> </p> <p>23.131.193-000115</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FAE0152015, nome: Flex, versão: 1.0, código MD-5:</p> <p>0339F7156DDEF778FF11346369DCD52E</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Óticas Paris LTDA | 27.550.193.0001-00 | Laudo de Análise Funcional de PAF-ECF número: FAE0142015, nome:<br>Óptica Solution, versão: 2.0, código MD-5:<br>2C9FC6C9DCEDD892F71C6E2DB0770AA1 |
+| Flex Data Sistemas LTDA ME | 23.131.193-000115 | Laudo de Análise Funcional de PAF-ECF número: FAE0152015, nome: Flex, versão: 1.0, código MD-5:<br>0339F7156DDEF778FF11346369DCD52E |
 
 5.Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>JUNSOFT SISTEMAS DE INFORMATICA LTDA</p> <p> </p> </td> <td> <p> </p> <p>05.861.998/0001-32</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0272015, nome: ESTABIL, versão: 2.00.0151, código MD-5:</p> <p>3AB8F030593B1729FAB7003C5D86F9AB</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JUNSOFT SISTEMAS DE INFORMATICA LTDA | 05.861.998/0001-32 | Laudo de Análise Funcional de PAF-ECF número: IFL0272015, nome: ESTABIL, versão: 2.00.0151, código MD-5:<br>3AB8F030593B1729FAB7003C5D86F9AB |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

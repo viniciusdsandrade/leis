@@ -37,7 +37,14 @@ ORIENTAÇÃO TÉCNICA OCPC 08
 
 Reconhecimento de Determinados Ativos e Passivos nos Relatórios Contábil-Financeiros de Propósito Geral das Distribuidoras de Energia Elétrica emitidos de acordo com as Normas Brasileiras e Internacionais de Contabilidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INTRODUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>IN1 - IN13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2 - 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO CONTÁBIL</p></td>      <td rowspan="1" colspan="1"><p>5 - 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO INICIAL</p></td>      <td rowspan="1" colspan="1"><p>8 - 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MENSURAÇÃO SUBSEQUENTE</p></td>      <td rowspan="1" colspan="1"><p>14 - 15</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| INTRODUÇÃO | IN1 - IN13 |
+| OBJETIVO | 1 |
+| ALCANCE | 2 - 4 |
+| RECONHECIMENTO CONTÁBIL | 5 - 7 |
+| RECONHECIMENTO INICIAL | 8 - 13 |
+| MENSURAÇÃO SUBSEQUENTE | 14 - 15 |
 
 Introdução
 

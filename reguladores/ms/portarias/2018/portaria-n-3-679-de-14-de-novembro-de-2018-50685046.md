@@ -31,7 +31,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitada a Santa Casa de Misericórdia, localizada em São José dos Campos/SP, como Unidade de Assistência de Alta Complexidade em Oncologia - UNACON com Serviço de Hematologia (Código 17.08):
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CCNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Santa Casa de Misericórdia - São José dos Campos/SP</p></td><td><p>2748029</p></td><td><p>UNACON com Serviço de Hematologia</p></td><td><p>45.186.053/0001-87</p></td></tr></table>
+| Estabelecimento - Município/UF | CCNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Santa Casa de Misericórdia - São José dos Campos/SP | 2748029 | UNACON com Serviço de Hematologia | 45.186.053/0001-87 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 7.530.939,83 (sete milhões, quinhentos e trinta mil, novecentos e trinta e nove reais e oitenta e três centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de São Paulo.
 

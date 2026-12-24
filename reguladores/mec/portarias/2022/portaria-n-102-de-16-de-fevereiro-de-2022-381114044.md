@@ -25,7 +25,18 @@ O PRESIDENTE DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO (FNDE) no uso da
 
 **Art. 2º** Em cumprimento ao item 5.4 do Edital nº 02/2021 - CGPLI, o FNDE torna público o resultado da validação das inscrições solicitadas, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código de inscrição</p></td>      <td rowspan="1" colspan="1"><p>Situação da Validação</p></td>      <td rowspan="1" colspan="1"><p>Motivo da invalidação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0001022021</p></td>      <td rowspan="1" colspan="1"><p>VALIDADO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0002022021</p></td>      <td rowspan="1" colspan="1"><p>INVALIDADO</p></td>      <td rowspan="1" colspan="1"><p>Documentos não carregados, em desacordo com o item 4.1.2 do edital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0003022021</p></td>      <td rowspan="1" colspan="1"><p>VALIDADO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0004022021</p></td>      <td rowspan="1" colspan="1"><p>VALIDADO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0005022021</p></td>      <td rowspan="1" colspan="1"><p>VALIDADO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0006022021</p></td>      <td rowspan="1" colspan="1"><p>VALIDADO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0007022021</p></td>      <td rowspan="1" colspan="1"><p>VALIDADO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0008022021</p></td>      <td rowspan="1" colspan="1"><p>VALIDADO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0009022021</p></td>      <td rowspan="1" colspan="1"><p>INVALIDADO</p></td>      <td rowspan="1" colspan="1"><p>Documentos não carregados, em desacordo com o item 4.1.2 do edital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0010022021</p></td>      <td rowspan="1" colspan="1"><p>VALIDADO</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| Código de inscrição | Situação da Validação | Motivo da invalidação |
+| --- | --- | --- |
+| 0001022021 | VALIDADO | - |
+| 0002022021 | INVALIDADO | Documentos não carregados, em desacordo com o item 4.1.2 do edital |
+| 0003022021 | VALIDADO | - |
+| 0004022021 | VALIDADO | - |
+| 0005022021 | VALIDADO | - |
+| 0006022021 | VALIDADO | - |
+| 0007022021 | VALIDADO | - |
+| 0008022021 | VALIDADO | - |
+| 0009022021 | INVALIDADO | Documentos não carregados, em desacordo com o item 4.1.2 do edital |
+| 0010022021 | VALIDADO | - |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4535/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4535/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4535"
-sha256_texto: "ef0d3eaadfef3fc035be1f3faeae60c841acd768a3c9e3cd45ca66f42d402f35"
+sha256_texto: "229d2fb413b89e47ace65d991605a75b5c1d833004fe1a491c37d305e7f05fd7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Corat nº 36, de 28 de abril de 2005
@@ -57,4 +57,7 @@ ANEXO ÚNICO
 
 Prazos de Entrega Declarações, demonstrativos e documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 29 Dacon - Demonstrativo de Apuração de Contribuições Sociais Janeiro a Março/2005
 
-<table>    <tbody><tr>     <td>     <p>Prazos de Entrega</p>       </td>          <td>     <p>Declarações, demonstrativos e documentos</p>     </td>          <td>     <p>Período de Apuração  </p>     </td>           </tr>    <tr>     <td>     <p> </p>     </td>          <td>     De Interesse Principal das     Pessoas Jurídicas     </td>            <td>     <p> </p>     </td>         </tr>    <tr>     <td>     <p>29</p>     </td>            <td>     <p>Dacon - Demonstrativo     de Apuração de Contribuições Sociais</p>     </td>          <td>     <p>Janeiro     a Março/2005</p>     </td>         </tr>   </tbody></table>
+| Prazos de Entrega | Declarações, demonstrativos e documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 29 | Dacon - Demonstrativo de Apuração de Contribuições Sociais | Janeiro a Março/2005 |

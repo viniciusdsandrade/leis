@@ -21,7 +21,9 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a alienação onerosa do bem a seguir discriminado, mediante permuta, nos termos das Leis nos8.666, de 21 de junho de 1993, e Lei nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Logradouro</p></td><td><p>Matrícula</p></td><td><p>Cartório</p></td><td><p>Descrição</p></td><td><p>Metragem</p></td></tr><tr><td><p>SC</p></td><td><p>Florianópolis</p></td><td><p>Rua Bulcão Viana, 198 - Centro</p></td><td><p>50.752</p></td><td><p>1º Ofício de Registro de Imóveis de Florianópolis</p></td><td><p>Prédio</p></td><td><p>Área Terreno - 3.526,04 m²</p><p>Área de Benfeitoria - 2.214,88 m²</p></td></tr></table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Metragem |
+| --- | --- | --- | --- | --- | --- | --- |
+| SC | Florianópolis | Rua Bulcão Viana, 198 - Centro | 50.752 | 1º Ofício de Registro de Imóveis de Florianópolis | Prédio | Área Terreno - 3.526,04 m²<br>Área de Benfeitoria - 2.214,88 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46306/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46306/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46306"
-sha256_texto: "136e0f023be5941acea0c49c86e7e5ae03ba0cf151c3a73747b352e66ddd5b0d"
+sha256_texto: "c416b1ee691b3f6b39e76292c175a6026510c67e4d9a63ce8369eaec6567f627"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 238, de 13 de setembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>MONTINC MONTAGENS TÉCNICAS    INDÚSTRIA E COMÉRCIO LTDA. EPP</p>    </td>    <td>    <p>02.272.766/0001-50</p>    </td>    <td>    <p>19515.721270/2013-17</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| MONTINC MONTAGENS TÉCNICAS INDÚSTRIA E COMÉRCIO LTDA. EPP | 02.272.766/0001-50 | 19515.721270/2013-17 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 43, de 16 de julho de 2013, publicado no DOU nº 139, de 22 de julho de 2013, pág. 97, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

@@ -35,35 +35,77 @@ NÍVEL A: 24.26
 
 PERNAMBUCO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - denominação: IMIP - Instituto de Medicina Integral Prof. Fernando Figueira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - CNPJ: 10.988.301/0001-29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III - CNES: 0000434</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IV - endereço: Rua dos Coelhos, n° 300, Bairro: Boa Vista, Recife/PE, CEP: 50.070-555.</p> 			</td> 		</tr> 	</tbody> </table>
+I - denominação: IMIP - Instituto de Medicina Integral Prof. Fernando Figueira
+
+II - CNPJ: 10.988.301/0001-29
+
+III - CNES: 0000434
+
+IV - endereço: Rua dos Coelhos, n° 300, Bairro: Boa Vista, Recife/PE, CEP: 50.070-555.
 
 RIO GRANDE DO SUL
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - denominação: Irmandade Santa Casa de Misericórdia de Porto Alegre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - CNPJ: 92.815.000/0001-68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III - CNES: 2237253</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IV - endereço: Rua Professor Annes Dias, n° 295, Bairro: Centro, Porto Alegre/RS, CEP: 90.020-090.</p> 			</td> 		</tr> 	</tbody> </table>
+I - denominação: Irmandade Santa Casa de Misericórdia de Porto Alegre
+
+II - CNPJ: 92.815.000/0001-68
+
+III - CNES: 2237253
+
+IV - endereço: Rua Professor Annes Dias, n° 295, Bairro: Centro, Porto Alegre/RS, CEP: 90.020-090.
 
 SÃO PAULO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - denominação: Casa de Saúde Santa Marcelina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - CNPJ: 60.742.616/0001-60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III - CNES: 2077477</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IV - endereço: Rua Santa Marcelina, n° 177, Bairro: Itaquera, São Paulo/SP, CEP: 08.270-070.</p> 			</td> 		</tr> 	</tbody> </table>
+I - denominação: Casa de Saúde Santa Marcelina
+
+II - CNPJ: 60.742.616/0001-60
+
+III - CNES: 2077477
+
+IV - endereço: Rua Santa Marcelina, n° 177, Bairro: Itaquera, São Paulo/SP, CEP: 08.270-070.
 
 NÌVEL C: 24.28
 
 RIO DE JANEIRO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - denominação: Hospital Adventista Silvestre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - CNPJ: 73.696.718/0002-19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III - CNES: 2273357</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IV - endereço: Avenida dos Guararapes, n° 263, Bairro: Cosme Velho, Rio de Janeiro/RJ, CEP: 22.241-220.</p> 			</td> 		</tr> 	</tbody> </table>
+I - denominação: Hospital Adventista Silvestre
+
+II - CNPJ: 73.696.718/0002-19
+
+III - CNES: 2273357
+
+IV - endereço: Avenida dos Guararapes, n° 263, Bairro: Cosme Velho, Rio de Janeiro/RJ, CEP: 22.241-220.
 
 NÍVEL D: 24.29
 
 MINAS GERAIS
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - denominação: Hospital Evangélico de Belo Horizonte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - CNPJ: 17.214.743/0001-67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III - CNES: 0026808</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IV - endereço: Rua Dr. Alipio Goulart, n° 25, Bairro: Serra, Belo Horizonte/MG, CEP: 30.220-330.</p> 			</td> 		</tr> 	</tbody> </table>
+I - denominação: Hospital Evangélico de Belo Horizonte
+
+II - CNPJ: 17.214.743/0001-67
+
+III - CNES: 0026808
+
+IV - endereço: Rua Dr. Alipio Goulart, n° 25, Bairro: Serra, Belo Horizonte/MG, CEP: 30.220-330.
 
 PARANÁ
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - denominação: Hospital e Maternidade Santa Rita - Associação Beneficente Bom Samaritano</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - CNPJ: 04.792.670/0001-49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III - CNES: 2743469</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IV - endereço: Avenida Rio Branco, n° 101, andar 15, Bairro: Zona 4, Maringá/PR, CEP: 87.014-140.</p> 			</td> 		</tr> 	</tbody> </table>
+I - denominação: Hospital e Maternidade Santa Rita - Associação Beneficente Bom Samaritano
+
+II - CNPJ: 04.792.670/0001-49
+
+III - CNES: 2743469
+
+IV - endereço: Avenida Rio Branco, n° 101, andar 15, Bairro: Zona 4, Maringá/PR, CEP: 87.014-140.
 
 SÃO PAULO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>I - denominação: Santa Casa de Misericórdia de São José dos Campos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>II - CNPJ: 45.186.053/0001-87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>III - CNES: 2748029</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IV - endereço: Rua Dolzani Ricardo, n° 620, Bairro: Centro, São José dos Campos/SP, CEP: 12.210-110.</p> 			</td> 		</tr> 	</tbody> </table>
+I - denominação: Santa Casa de Misericórdia de São José dos Campos
+
+II - CNPJ: 45.186.053/0001-87
+
+III - CNES: 2748029
+
+IV - endereço: Rua Dolzani Ricardo, n° 620, Bairro: Centro, São José dos Campos/SP, CEP: 12.210-110.
 
 **Art. 2º** As classificações concedidas para estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

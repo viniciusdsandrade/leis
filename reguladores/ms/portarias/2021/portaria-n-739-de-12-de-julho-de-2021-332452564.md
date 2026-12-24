@@ -39,7 +39,13 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Real e Benemérita Associação Portuguesa de Beneficência / Hospital BP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 61.599.908/0001-58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2080575</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Maest Cardim, nº 769, Bairro: Liberdade, São Paulo/SP, CEP: 01.323-900.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Real e Benemérita Associação Portuguesa de Beneficência / Hospital BP
+
+II - CNPJ: 61.599.908/0001-58
+
+III - CNES: 2080575
+
+IV - endereço: Rua Maest Cardim, nº 769, Bairro: Liberdade, São Paulo/SP, CEP: 01.323-900.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital das Clínicas da Unicamp de Campinas / Universidade Estadual de Campinas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 46.068.425/0001-33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2079798</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Vital Brasil, nº 251, Bairro: Barão Geraldo, Campinas/SP, CEP: 13.024-500.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital das Clínicas da Unicamp de Campinas / Universidade Estadual de Campinas
+
+II - CNPJ: 46.068.425/0001-33
+
+III - CNES: 2079798
+
+IV - endereço: Rua Vital Brasil, nº 251, Bairro: Barão Geraldo, Campinas/SP, CEP: 13.024-500.
 
 **Art. 3º** Fica concedida classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +67,13 @@ NÍVEL A: 24.26
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Universidade Federal do Paraná / Complexo Hospital de Clínicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 75.095.679/0002-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2384299</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua General Carneiro, nº 181, Bairro: Centro, Curitiba/PR, CEP: 80.060-900.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Universidade Federal do Paraná / Complexo Hospital de Clínicas
+
+II - CNPJ: 75.095.679/0002-20
+
+III - CNES: 2384299
+
+IV - endereço: Rua General Carneiro, nº 181, Bairro: Centro, Curitiba/PR, CEP: 80.060-900.
 
 **Art. 4º** Fica concedida classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -63,7 +81,13 @@ NÍVEL C: 24.28
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Hospitalar Beneficente São Vicente de Paulo / Hospital São Vicente de Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 92.021.062/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2246988</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Teixeira Soares, nº 808, Bairro: Centro, Passo Fundo/RS, CEP: 99.010-080.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Hospitalar Beneficente São Vicente de Paulo / Hospital São Vicente de Paulo
+
+II - CNPJ: 92.021.062/0001-06
+
+III - CNES: 2246988
+
+IV - endereço: Rua Teixeira Soares, nº 808, Bairro: Centro, Passo Fundo/RS, CEP: 99.010-080.
 
 **Art. 5º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

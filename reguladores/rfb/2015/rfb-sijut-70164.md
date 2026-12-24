@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70164/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70164/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70164"
-sha256_texto: "0c7f0ba6e35d326c3c3e347e9accdb69af3206413678536eb2494b9c7ee73cd6"
+sha256_texto: "93d60e8b66ad9a17a6e892444ed4941d0c35178d4de351e720b95204b793260c"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 487, de 4 de dezembro de 2015
@@ -27,7 +27,12 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>12448.725730/2015-31</p>  			</td>  			<td>  				<p>20.399.241/0001-62</p>  			</td>  			<td>  				<p>RAY  				N HALA BIRE LOQUE 06003058722</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>12448.724599/2015-95</p>  			</td>  			<td>  				<p>17.571.846/0001-84</p>  			</td>  			<td>  				<p>ELZA  				DIAS FERREIRA 79190545753</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>12448.724583/2015-82</p>  			</td>  			<td>  				<p>22.197.853/0001-06</p>  			</td>  			<td>  				<p>CLEMILDA  				SILVA DE ARAUJO 01040002790</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>12448.724945/2015-35</p>  			</td>  			<td>  				<p>18.714.103/0001-89</p>  			</td>  			<td>  				<p>MARIA  				DE FATIMA GERALDO 43203426749</p>  			</td>  		</tr>  	</table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 12448.725730/2015-31 | 20.399.241/0001-62 | RAY N HALA BIRE LOQUE 06003058722 |
+| 12448.724599/2015-95 | 17.571.846/0001-84 | ELZA DIAS FERREIRA 79190545753 |
+| 12448.724583/2015-82 | 22.197.853/0001-06 | CLEMILDA SILVA DE ARAUJO 01040002790 |
+| 12448.724945/2015-35 | 18.714.103/0001-89 | MARIA DE FATIMA GERALDO 43203426749 |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

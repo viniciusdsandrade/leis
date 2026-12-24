@@ -25,7 +25,20 @@ O PRESIDENTE DO CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DE SANTA CATARINA -
 
 Parágrafo Único - Para a abertura do presente Crédito Adicional serão utilizados recursos provenientes da redução/anulação de igual importância das dotações conforme abaixo.
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>RUBRICAS</p></td><td><p>SUPLEMENTA</p></td><td><p>ANULA</p></td></tr><tr><td><p>6.3.1.3.02.01.040</p></td><td><p>PUBLICAÇÕES TÉCNICAS</p></td><td><p>13.000,00</p></td><td></td></tr><tr><td><p>6.3.1.6.01.02.001</p></td><td><p>COTA PARTE</p></td><td><p>10.000,00</p></td><td></td></tr><tr><td><p>6.3.1.6.01.01.003</p></td><td><p>DESPESAS JUDICIAIS</p></td><td><p>6.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.01.02.001</p></td><td><p>COMBUSTÍVEIS E LUBRIFICANTES</p></td><td><p>5.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.031</p></td><td><p>MANUTENÇÃO E CONSERVAÇÃO DE VEÍCULOS</p></td><td><p>3.000,00</p></td><td></td></tr><tr><td><p>6.3.1.1.01.01.007</p></td><td><p>HORAS EXTRAS</p></td><td><p>7.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.022</p></td><td><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td><td><p>5.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.04.002</p></td><td><p>PASSAGENS - CONSELHEIROS</p></td><td><p>5.000,00</p></td><td></td></tr><tr><td><p>6.3.1.3.02.01.004</p></td><td><p>SERVIÇOS DE INSTRUTORES</p></td><td></td><td><p>26.000,00</p></td></tr><tr><td><p>6.3.1.1.01.03.002</p></td><td><p>PROGRAMA DE ALIMENT. AO TRABALHADOR-PAT</p></td><td></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.005</p></td><td><p>SERVIÇOS DE INFORMÁTICA</p></td><td></td><td><p>10.000,00</p></td></tr><tr><td><p>6.3.1.4.01.02.002</p></td><td><p>DESPESAS COM COBRANÇA</p></td><td></td><td><p>12.000,00</p></td></tr></table>
+| CÓDIGO | RUBRICAS | SUPLEMENTA | ANULA |
+| --- | --- | --- | --- |
+| 6.3.1.3.02.01.040 | PUBLICAÇÕES TÉCNICAS | 13.000,00 |  |
+| 6.3.1.6.01.02.001 | COTA PARTE | 10.000,00 |  |
+| 6.3.1.6.01.01.003 | DESPESAS JUDICIAIS | 6.000,00 |  |
+| 6.3.1.3.01.02.001 | COMBUSTÍVEIS E LUBRIFICANTES | 5.000,00 |  |
+| 6.3.1.3.02.01.031 | MANUTENÇÃO E CONSERVAÇÃO DE VEÍCULOS | 3.000,00 |  |
+| 6.3.1.1.01.01.007 | HORAS EXTRAS | 7.000,00 |  |
+| 6.3.1.3.02.01.022 | DEMAIS SERVIÇOS PROFISSIONAIS | 5.000,00 |  |
+| 6.3.1.3.02.04.002 | PASSAGENS - CONSELHEIROS | 5.000,00 |  |
+| 6.3.1.3.02.01.004 | SERVIÇOS DE INSTRUTORES |  | 26.000,00 |
+| 6.3.1.1.01.03.002 | PROGRAMA DE ALIMENT. AO TRABALHADOR-PAT |  | 6.000,00 |
+| 6.3.1.3.02.01.005 | SERVIÇOS DE INFORMÁTICA |  | 10.000,00 |
+| 6.3.1.4.01.02.002 | DESPESAS COM COBRANÇA |  | 12.000,00 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua assinatura.
 

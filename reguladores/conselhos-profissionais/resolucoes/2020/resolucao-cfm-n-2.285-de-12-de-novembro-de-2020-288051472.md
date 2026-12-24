@@ -39,4 +39,12 @@ Tesoureiro
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita</p></td>      <td rowspan="1" colspan="1"><p>Situação anterior (R$)</p></td>      <td rowspan="1" colspan="1"><p>Situação atual (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>183.677.725,00</p></td>      <td rowspan="1" colspan="1"><p>183.677.725,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>111.400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de receitas</p></td>      <td rowspan="1" colspan="1"><p>183.677.725,00</p></td>      <td rowspan="1" colspan="1"><p>295.077.725,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesas</p></td>      <td rowspan="1" colspan="1"><p>Situação anterior (R$)</p></td>      <td rowspan="1" colspan="1"><p>Situação atual (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>170.245.025,00</p></td>      <td rowspan="1" colspan="1"><p>168.645.025,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>13.432.700,00</p></td>      <td rowspan="1" colspan="1"><p>126.432.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total das despesas</p></td>      <td rowspan="1" colspan="1"><p>183.677.725,00</p></td>      <td rowspan="1" colspan="1"><p>295.077.725,00</p></td>     </tr>    </tbody>   </table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 183.677.725,00 | 183.677.725,00 |
+| Receitas de capital |  | 111.400.000,00 |
+| Total de receitas | 183.677.725,00 | 295.077.725,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 170.245.025,00 | 168.645.025,00 |
+| Despesas de capital | 13.432.700,00 | 126.432.700,00 |
+| Total das despesas | 183.677.725,00 | 295.077.725,00 |

@@ -32,27 +32,54 @@ Os representantes dasunidades federadas signatárias do Protocolo ICMS 41/06 med
 
 **1. Termo Descritivo Funcional :**
 
-<table><tr><td>    <p>           <strong>       Número       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Data da  emissão       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Finalidade  (análise inicial ou de revisão)       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Legislação  aplicável/ data do protocolo       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Laudo da       </strong></p><p></p>                   <p>           <strong>       análise  estrutural       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>                                         004/2012      </p><p></p>            </td>   <td>    <p>           20/04/2012      </p><p></p>            </td>   <td>    <p>           Análise Inicial      </p><p></p>            </td>   <td>    <p>                          Conv. ICMS 09/09                   </p><p></p>             <p>           Data  de protocolo 18/07/2011      </p><p></p>            </td>   <td>    <p>           Universidade  do Estado de Santa Catarina – UDESC – 020/2011      </p><p></p>            </td>  </tr></table>
+| **Número** | **Data da emissão** | **Finalidade (análise inicial ou de revisão)** | **Legislação aplicável/ data do protocolo** | **Laudo da**<br>**análise estrutural** |
+| --- | --- | --- | --- | --- |
+| 004/2012 | 20/04/2012 | Análise Inicial | Conv. ICMS 09/09<br>Data de protocolo 18/07/2011 | Universidade do Estado de Santa Catarina – UDESC – 020/2011 |
 
 **2. Identificação do equipamento edo Software Básico :**
 
-<table><tr><td colspan="3">    <p>           <strong>       Equipamento       </strong></p><p></p>                  </td>   <td colspan="3">    <p>           <strong>       Software básico       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           <strong>       Tipo       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Marca       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Modelo       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Versão       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Checksum       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Dispositivo       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           ECF-IF      </p><p></p>            </td>   <td>    <p>           Bematech      </p><p></p>            </td>   <td>    <p>           MP-4200 TH FI      </p><p></p>            </td>   <td>    <p>           01.00.00      </p><p></p>            </td>   <td>    <p>           EBF3      </p><p></p>            </td>   <td>    <p>           ATMEL  DATAFLASH AT45DB642      </p><p></p>            </td>  </tr><tr><td colspan="6">    <p>           <strong>       Autenticação do arquivo binário do  Software Básico:      </strong>                </p><p></p>            </td>  </tr><tr><td colspan="6">    <p>           <strong>       MD5:      </strong>                27E799D1B961D16776B5AC2DFD0DA5BA      </p><p></p>            </td>  </tr><tr><td colspan="6">    <p>           <strong>       SHA1:      </strong>                10C65FCA87A406A7AC6EEBF27A4CB9F2236B8541      </p><p></p>            </td>  </tr><tr><td colspan="6">    <p>           O             código nacional de identificação de  equipamento ecf (cniee) para este modelo e versão de software básico é            :  03.22.01      </p><p></p>            </td>  </tr></table>
+<table>
+<tr><td colspan="3"><strong>Equipamento</strong></td><td colspan="3"><strong>Software básico</strong></td></tr>
+<tr><td><strong>Tipo</strong></td><td><strong>Marca</strong></td><td><strong>Modelo</strong></td><td><strong>Versão</strong></td><td><strong>Checksum</strong></td><td><strong>Dispositivo</strong></td></tr>
+<tr><td>ECF-IF</td><td>Bematech</td><td>MP-4200 TH FI</td><td>01.00.00</td><td>EBF3</td><td>ATMEL DATAFLASH AT45DB642</td></tr>
+<tr><td colspan="6"><strong>Autenticação do arquivo binário do Software Básico:</strong></td></tr>
+<tr><td colspan="6"><strong>MD5:</strong> 27E799D1B961D16776B5AC2DFD0DA5BA</td></tr>
+<tr><td colspan="6"><strong>SHA1:</strong> 10C65FCA87A406A7AC6EEBF27A4CB9F2236B8541</td></tr>
+<tr><td colspan="6">O código nacional de identificação de equipamento ecf (cniee) para este modelo e versão de software básico é : 03.22.01</td></tr>
+</table>
 
 **2.1 .Identificação e codificação do número de fabricação do equipamento :**
 
-<table><tr><td>    <p>           FORMATAÇAO  GERAL:      </p><p></p>             <p>           FFMMAALLLLLLLLLLLLLL      </p><p></p>            </td>   <td>    <p>                 </p><p></p>            </td>  </tr><tr><td>    <p>           FF  (COD. FABRICANTE):      </p><p></p>            </td>   <td>    <p>           BE      </p><p></p>            </td>  </tr><tr><td>    <p>           MM  (MODELO):      </p><p></p>            </td>   <td>    <p>           10      </p><p></p>            </td>  </tr><tr><td>    <p>           AA      </p><p></p>            </td>   <td>    <p>           Ano  de fabricação do equipamento      </p><p></p>            </td>  </tr><tr><td>    <p>           LLLLLLLLLLLLLL      </p><p></p>            </td>   <td>    <p>           Caracteres  seqüenciais livres atribuídos pelo fabricante      </p><p></p>            </td>  </tr></table>
+| FORMATAÇAO GERAL:<br>FFMMAALLLLLLLLLLLLLL |  |
+| --- | --- |
+| FF (COD. FABRICANTE): | BE |
+| MM (MODELO): | 10 |
+| AA | Ano de fabricação do equipamento |
+| LLLLLLLLLLLLLL | Caracteres seqüenciais livres atribuídos pelo fabricante |
 
 **3. Identificação dofabricante:**
 
-<table><tr><td>    <p>           <strong>       Razão Social       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       CNPJ       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Inscrição  Estadual      </strong>                <strong>       (no estado de localização)       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           Bematech                S/A      </p><p></p>            </td>   <td>    <p>           82.373.077/0001-71      </p><p></p>            </td>   <td>    <p>           101.814.65-30      </p><p></p>            </td>  </tr></table>
+| **Razão Social** | **CNPJ** | **Inscrição Estadual (no estado de localização)** |
+| --- | --- | --- |
+| Bematech S/A | 82.373.077/0001-71 | 101.814.65-30 |
 
 **4. Operaçõesde cancelamentos:**
 
-<table><tr><td colspan="14">    <p>           <strong>       Cancelamentos      </strong>                </p><p></p>            </td>  </tr><tr><td colspan="2">    <p>           <strong>       Item       </strong></p><p></p>                  </td>   <td colspan="2">    <p>           <strong>       Cupom emitido       </strong></p><p></p>                  </td>   <td colspan="2">    <p>           <strong>       Cupom em emissão       </strong></p><p></p>                  </td>   <td colspan="2">    <p>           <strong>       Operação acresc. item       </strong></p><p></p>                  </td>   <td colspan="2">    <p>           <strong>       Operação desconto item       </strong></p><p></p>                  </td>   <td colspan="2">    <p>           <strong>       Operação acresc. subtotal       </strong></p><p></p>                  </td>   <td colspan="2">    <p>           <strong>       Operação desconto subtotal       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>  </tr><tr><td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>  </tr></table>
+<table>
+<tr><td colspan="14"><strong>Cancelamentos</strong></td></tr>
+<tr><td colspan="2"><strong>Item</strong></td><td colspan="2"><strong>Cupom emitido</strong></td><td colspan="2"><strong>Cupom em emissão</strong></td><td colspan="2"><strong>Operação acresc. item</strong></td><td colspan="2"><strong>Operação desconto item</strong></td><td colspan="2"><strong>Operação acresc. subtotal</strong></td><td colspan="2"><strong>Operação desconto subtotal</strong></td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td></tr>
+</table>
 
 **5. Operaçõesde acréscimos e descontos:**
 
-<table><tr><td colspan="4">    <p>           <strong>       Acréscimos       </strong></p><p></p>                  </td>   <td colspan="4">    <p>           <strong>       Descontos       </strong></p><p></p>                  </td>  </tr><tr><td colspan="2">    <p>           <strong>       Item       </strong></p><p></p>                  </td>   <td colspan="2">    <p>           <strong>       Subtotal       </strong></p><p></p>                  </td>   <td colspan="2">    <p>           <strong>       Item       </strong></p><p></p>                  </td>   <td colspan="2">    <p>           <strong>       Subtotal       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>  </tr><tr><td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>   <td>    <p>           SIM      </p><p></p>            </td>  </tr></table>
+<table>
+<tr><td colspan="4"><strong>Acréscimos</strong></td><td colspan="4"><strong>Descontos</strong></td></tr>
+<tr><td colspan="2"><strong>Item</strong></td><td colspan="2"><strong>Subtotal</strong></td><td colspan="2"><strong>Item</strong></td><td colspan="2"><strong>Subtotal</strong></td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td></tr>
+</table>
 
 **6. Totalizadores :**
 
@@ -68,7 +95,8 @@ Os indicadores atendem asespecificações de sigla, nome, descrição, formato, 
 
 **9. Símboloindicador de acumulação de valor no Totalizador Geral (GT):**
 
-<table><tr><td>    <p>           <strong>       Símbolo      </strong>                </p><p></p>            </td>   <td>    <p>                                                                   </p><p></p>            </td>   <td>    <p>           Local de impressão no  cupom fiscal:                          à direita do valor do  item      </p><p></p>            </td>  </tr></table>
+| **Símbolo** | Local de impressão no cupom fiscal: à direita do valor do item |
+| --- | --- |
 
 **10. Característicasdo equipamento conferidas pelo hardware :**
 
@@ -76,29 +104,60 @@ Os indicadores atendem asespecificações de sigla, nome, descrição, formato, 
 
 **10.2. Plaquetade identificação:**
 
-<table><tr><td>    <p>           <strong>       Material       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Fixação       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Localização       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           Alumínio      </p><p></p>            </td>   <td>    <p>           Rebitada  no “Módulo fiscal blindado”( MFB)      </p><p></p>            </td>   <td>    <p>           Lateral  direita      </p><p></p>            </td>  </tr></table>
+| **Material** | **Fixação** | **Localização** |
+| --- | --- | --- |
+| Alumínio | Rebitada no “Módulo fiscal blindado”( MFB) | Lateral direita |
 
 **10.3. MecanismoImpressor :**
 
-<table><tr><td>    <p>           <strong>       Marca       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Modelo       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Tipo       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Colunas       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           Bematech      </p><p></p>            </td>   <td>    <p>           Atenas      </p><p></p>            </td>   <td>    <p>           Térmica      </p><p></p>            </td>   <td>    <p>           48      </p><p></p>            </td>  </tr><tr><td colspan="4">    <p>           Observações:  1 - Sensor de Papel: Ótico      </p><p></p>             <p>           2  – Guilhotina: Opcional      </p><p></p>            </td>  </tr></table>
+<table>
+<tr><td><strong>Marca</strong></td><td><strong>Modelo</strong></td><td><strong>Tipo</strong></td><td><strong>Colunas</strong></td></tr>
+<tr><td>Bematech</td><td>Atenas</td><td>Térmica</td><td>48</td></tr>
+<tr><td colspan="4">Observações: 1 - Sensor de Papel: Ótico<br>2 – Guilhotina: Opcional</td></tr>
+</table>
 
 **10.4. MemóriaFiscal :**
 
-<table><tr><td>    <p>           <strong>       Tipo de dispositivo       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Identificação       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Capacidade       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Receptáculo adicional       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           ATMEL DATAFLASH                </p><p></p>            </td>   <td>    <p>           AT45DB642                </p><p></p>            </td>   <td>    <p>           64Mb(8MB)                </p><p></p>            </td>   <td>    <p>           Não possui      </p><p></p>            </td>  </tr></table>
+| **Tipo de dispositivo** | **Identificação** | **Capacidade** | **Receptáculo adicional** |
+| --- | --- | --- | --- |
+| ATMEL DATAFLASH | AT45DB642 | 64Mb(8MB) | Não possui |
 
 **10.5. Memóriade Fita Detalhe :**
 
-<table><tr><td>    <p>           <strong>       Tipo de dispositivo      </strong>                </p><p></p>            </td>   <td>    <p>           <strong>       Identificação      </strong>                </p><p></p>            </td>   <td>    <p>                               Capacidade      </p><p></p>            </td>  </tr><tr><td>    <p>           SD WORM                </p><p></p>            </td>   <td>    <p>           SANDISK SDSDWRM-001G                </p><p></p>            </td>   <td>    <p>           1GB                </p><p></p>            </td>  </tr></table>
+| **Tipo de dispositivo** | **Identificação** | Capacidade |
+| --- | --- | --- |
+| SD WORM | SANDISK SDSDWRM-001G | 1GB |
 
 **10.6. Portas :**
 
 **10.6.1. Placa Controladora Fiscal (de acordo com Certificado de Conformidadede *Hardware* emitido pela UDESC) :**
 
-<table><tr><td>    <p>           <strong>       Conector       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Tipo       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Função       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           Porta  Ethernet      </p><p></p>            </td>   <td>    <p>           Conector  RJ-45      </p><p></p>            </td>   <td>    <p>           Porta  para comunicação remota com o ECF      </p><p></p>            </td>  </tr><tr><td>    <p>           Porta  USB Device      </p><p></p>            </td>   <td>    <p>           USB  Tipo B      </p><p></p>            </td>   <td>    <p>           Porta  para comunicação com o microcomputador      </p><p></p>            </td>  </tr><tr><td>    <p>           Porta  USB Host      </p><p></p>            </td>   <td>    <p>           USB  Tipo A      </p><p></p>            </td>   <td>    <p>           Porta  para comunicação com dispositivo de armazenamento externo      </p><p></p>            </td>  </tr><tr><td>    <p>           Gaveta      </p><p></p>            </td>   <td>    <p>           Conector  RJ-11      </p><p></p>            </td>   <td>    <p>           Conector  para acionamento de gaveta      </p><p></p>            </td>  </tr><tr><td>    <p>           Wi-Fi      </p><p></p>            </td>   <td>    <p>           Conector  fêmea 1x5      </p><p></p>             <p>           Conector  fêmea 1x4      </p><p></p>            </td>   <td>    <p>           Previsão  para conectar a placa Base com o módulo Wi-Fi versão de 4 ou 5 pinos      </p><p></p>            </td>  </tr><tr><td>    <p>           GPRS      </p><p></p>            </td>   <td>    <p>           Conector  fêmea 1x9      </p><p></p>            </td>   <td>    <p>           Previsão  para conectar a placa Base com o módulo GPRS      </p><p></p>            </td>  </tr><tr><td>    <p>           Entrada  DC      </p><p></p>            </td>   <td>    <p>           Conector  circular de alimentação 3 pinos      </p><p></p>            </td>   <td>    <p>           Entrada  DC para conectar a fonte de alimentação      </p><p></p>            </td>  </tr></table>
+| **Conector** | **Tipo** | **Função** |
+| --- | --- | --- |
+| Porta Ethernet | Conector RJ-45 | Porta para comunicação remota com o ECF |
+| Porta USB Device | USB Tipo B | Porta para comunicação com o microcomputador |
+| Porta USB Host | USB Tipo A | Porta para comunicação com dispositivo de armazenamento externo |
+| Gaveta | Conector RJ-11 | Conector para acionamento de gaveta |
+| Wi-Fi | Conector fêmea 1x5<br>Conector fêmea 1x4 | Previsão para conectar a placa Base com o módulo Wi-Fi versão de 4 ou 5 pinos |
+| GPRS | Conector fêmea 1x9 | Previsão para conectar a placa Base com o módulo GPRS |
+| Entrada DC | Conector circular de alimentação 3 pinos | Entrada DC para conectar a fonte de alimentação |
 
 **Conectores ejumpers da PCF (de acordocom Certificado de Conformidade de *Hardware* emitido pela UDESC) :**
 
-<table><tr><td>    <p>           <strong>       Identificação       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Local       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Tipo       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Função       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           CN1      </p><p></p>            </td>   <td>    <p>           Interno      </p><p></p>            </td>   <td>    <p>           Barra  de pinos 2x8 1,27mm      </p><p></p>            </td>   <td>    <p>           Interface  JTAG do Software Básico      </p><p></p>            </td>  </tr><tr><td>    <p>           CN3      </p><p></p>            </td>   <td>    <p>           Interno      </p><p></p>            </td>   <td>    <p>           Barra  de pinos 2x4      </p><p></p>            </td>   <td>    <p>           Não  montado. Contém os sinais da interface SPI do Software Básico      </p><p></p>            </td>  </tr><tr><td>    <p>           CN4      </p><p></p>            </td>   <td>    <p>           Interno      </p><p></p>            </td>   <td>    <p>           Barra  de pinos 2x8 1,27mm      </p><p></p>            </td>   <td>    <p>           Interface  JTAG do BootLoader.      </p><p></p>            </td>  </tr><tr><td>    <p>           CN5      </p><p></p>            </td>   <td>    <p>           Interno      </p><p></p>            </td>   <td>    <p>           Barra  de pinos 2x8 1,27mm      </p><p></p>            </td>   <td>    <p>           Interface  JTAG da MF      </p><p></p>            </td>  </tr><tr><td>    <p>           CN6      </p><p></p>            </td>   <td>    <p>           Interno      </p><p></p>            </td>   <td>    <p>           Conector  50x2 0,8mm      </p><p></p>            </td>   <td>    <p>           Conecta  a MFB com a placa Base      </p><p></p>            </td>  </tr><tr><td>    <p>           CN7      </p><p></p>            </td>   <td>    <p>           Interno      </p><p></p>            </td>   <td>    <p>           Soquete      </p><p></p>            </td>   <td>    <p>           Soquete  para conexão da MFD      </p><p></p>            </td>  </tr><tr><td>    <p>           CN8  e CN9      </p><p></p>            </td>   <td>    <p>           Interno      </p><p></p>            </td>   <td>    <p>           Conector  1x3      </p><p></p>            </td>   <td>    <p>           Suporte  mecânico da MFB.      </p><p></p>             <p>           Pinos  conectados ao GND      </p><p></p>            </td>  </tr><tr><td>    <p>           CN10      </p><p></p>            </td>   <td>    <p>           Interno      </p><p></p>            </td>   <td>    <p>           Conector  flat-cable 6 vias      </p><p></p>            </td>   <td>    <p>           Não  utilizado.      </p><p></p>            </td>  </tr><tr><td>    <p>           JP1      </p><p></p>            </td>   <td>    <p>           Interno      </p><p></p>            </td>   <td>    <p>           Jumper  (não montado)      </p><p></p>            </td>   <td>    <p>           Não  montado.      </p><p></p>            </td>  </tr><tr><td>    <p>           JP3      </p><p></p>            </td>   <td>    <p>           Interno      </p><p></p>            </td>   <td>    <p>           Barra  de pinos 1x2      </p><p></p>            </td>   <td>    <p>           Liga  a alimentação da Bateria      </p><p></p>            </td>  </tr><tr><td>    <p>           JP4      </p><p></p>            </td>   <td>    <p>           Interno      </p><p></p>            </td>   <td>    <p>           Barra  pinos 2x2      </p><p></p>             <p>           Não  montado.      </p><p></p>            </td>   <td>    <p>           Não  montado.      </p><p></p>            </td>  </tr><tr><td>    <p>           JP5      </p><p></p>            </td>   <td>    <p>           Interno      </p><p></p>            </td>   <td>    <p>           Barra  pinos 2x2      </p><p></p>             <p>           Não  montado.      </p><p></p>            </td>   <td>    <p>           Não  montado.      </p><p></p>            </td>  </tr></table>
+| **Identificação** | **Local** | **Tipo** | **Função** |
+| --- | --- | --- | --- |
+| CN1 | Interno | Barra de pinos 2x8 1,27mm | Interface JTAG do Software Básico |
+| CN3 | Interno | Barra de pinos 2x4 | Não montado. Contém os sinais da interface SPI do Software Básico |
+| CN4 | Interno | Barra de pinos 2x8 1,27mm | Interface JTAG do BootLoader. |
+| CN5 | Interno | Barra de pinos 2x8 1,27mm | Interface JTAG da MF |
+| CN6 | Interno | Conector 50x2 0,8mm | Conecta a MFB com a placa Base |
+| CN7 | Interno | Soquete | Soquete para conexão da MFD |
+| CN8 e CN9 | Interno | Conector 1x3 | Suporte mecânico da MFB.<br>Pinos conectados ao GND |
+| CN10 | Interno | Conector flat-cable 6 vias | Não utilizado. |
+| JP1 | Interno | Jumper (não montado) | Não montado. |
+| JP3 | Interno | Barra de pinos 1x2 | Liga a alimentação da Bateria |
+| JP4 | Interno | Barra pinos 2x2<br>Não montado. | Não montado. |
+| JP5 | Interno | Barra pinos 2x2<br>Não montado. | Não montado. |
 
 **11. DisposiçõesGerais :**
 
@@ -122,7 +181,11 @@ Os indicadores atendem asespecificações de sigla, nome, descrição, formato, 
 
 11.8– Identificação eletrônica por meio do código MD-5 (Message Digest-5) dosarquivos DLL (Dynamic Link Library) e demais arquivos auxiliares necessários aofuncionamento do programa eECFc:
 
-<table><tr><td>    <p>           <strong>       Nome arquivo       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       Autenticação  eletrônica (código MD-5)       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           Bematech.dll             </p><p></p>                  </td>   <td>    <p>           6D0E5D39A2CBBA56649CCA170701E62F      </p><p></p>            </td>  </tr><tr><td>    <p>           Bemafi32.dll             </p><p></p>                  </td>   <td>    <p>           DE856675471F750E88566DD0F1FB43FC      </p><p></p>            </td>  </tr><tr><td>    <p>           BemaMFD3.dll      </p><p></p>            </td>   <td>    <p>           09FDA3CC285D6C02623163BBAAC49A46      </p><p></p>            </td>  </tr></table>
+| **Nome arquivo** | **Autenticação eletrônica (código MD-5)** |
+| --- | --- |
+| Bematech.dll | 6D0E5D39A2CBBA56649CCA170701E62F |
+| Bemafi32.dll | DE856675471F750E88566DD0F1FB43FC |
+| BemaMFD3.dll | 09FDA3CC285D6C02623163BBAAC49A46 |
 
 11.9– Na emissão de um Comprovante Não-Fiscal de SAÍDA, inclusive o totalizador deSANGRIA, o Software Básico incrementa o totalizador de Sangria, mas não reduznenhum totalizador de Meios de Pagamento (por não identificar qual deles sofreua sangria);
 
@@ -132,10 +195,47 @@ Os indicadores atendem asespecificações de sigla, nome, descrição, formato, 
 
 **Integrantes daequipe de análise funcional** :
 
-<table><tr><td colspan="2">    <p>           <strong>       Coordenador Operacional       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           Felipe  Letsch      </p><p></p>            </td>   <td>    <p>           SEF/SC      </p><p></p>            </td>  </tr><tr><td colspan="2">    <p>           <strong>       Analisadores       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           <strong>       Nome       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       UF       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           Erson  Lopes da Silva      </p><p></p>            </td>   <td>    <p>           SEFA/PR      </p><p></p>            </td>  </tr><tr><td>    <p>           Inácio  José Oliveira Souza      </p><p></p>            </td>   <td>    <p>           SET/RN      </p><p></p>            </td>  </tr><tr><td>    <p>           José  Antonio Magalhães da Costa      </p><p></p>            </td>   <td>    <p>           SEFAZ/BA      </p><p></p>            </td>  </tr><tr><td>    <p>           José  Francisco de Mello      </p><p></p>            </td>   <td>    <p>           SEF/DF      </p><p></p>            </td>  </tr><tr><td>    <p>           José  Galvone Scarpati Júnior      </p><p></p>            </td>   <td>    <p>           SEFAZ/ES      </p><p></p>            </td>  </tr><tr><td>    <p>           Manoel  Carlos B. Almeida      </p><p></p>            </td>   <td>    <p>           SEFAZ/RR      </p><p></p>            </td>  </tr><tr><td>    <p>           Marcos  Antonio Araujo do Rio      </p><p></p>            </td>   <td>    <p>           SEFAZ/RS      </p><p></p>            </td>  </tr><tr><td>    <p>           Reinaldo  Prado de Albuquerque Mello      </p><p></p>            </td>   <td>    <p>           SEFAZ/MS      </p><p></p>            </td>  </tr><tr><td>    <p>           Sérgio  Dias Pinetti      </p><p></p>            </td>   <td>    <p>           SEF/SC      </p><p></p>            </td>  </tr><tr><td>    <p>           Thiago  Rocha Chaves      </p><p></p>            </td>   <td>    <p>           SEF/SC      </p><p></p>            </td>  </tr><tr><td>    <p>           Valêncio  Ferreira da Silva Neto      </p><p></p>            </td>   <td>    <p>           SEF/SC      </p><p></p>            </td>  </tr><tr><td>    <p>           Rogério  de Mello Macedo da Silva      </p><p></p>            </td>   <td>    <p>           SEF/SC      </p><p></p>            </td>  </tr></table>
+<table>
+<tr><td colspan="2"><strong>Coordenador Operacional</strong></td></tr>
+<tr><td>Felipe Letsch</td><td>SEF/SC</td></tr>
+<tr><td colspan="2"><strong>Analisadores</strong></td></tr>
+<tr><td><strong>Nome</strong></td><td><strong>UF</strong></td></tr>
+<tr><td>Erson Lopes da Silva</td><td>SEFA/PR</td></tr>
+<tr><td>Inácio José Oliveira Souza</td><td>SET/RN</td></tr>
+<tr><td>José Antonio Magalhães da Costa</td><td>SEFAZ/BA</td></tr>
+<tr><td>José Francisco de Mello</td><td>SEF/DF</td></tr>
+<tr><td>José Galvone Scarpati Júnior</td><td>SEFAZ/ES</td></tr>
+<tr><td>Manoel Carlos B. Almeida</td><td>SEFAZ/RR</td></tr>
+<tr><td>Marcos Antonio Araujo do Rio</td><td>SEFAZ/RS</td></tr>
+<tr><td>Reinaldo Prado de Albuquerque Mello</td><td>SEFAZ/MS</td></tr>
+<tr><td>Sérgio Dias Pinetti</td><td>SEF/SC</td></tr>
+<tr><td>Thiago Rocha Chaves</td><td>SEF/SC</td></tr>
+<tr><td>Valêncio Ferreira da Silva Neto</td><td>SEF/SC</td></tr>
+<tr><td>Rogério de Mello Macedo da Silva</td><td>SEF/SC</td></tr>
+</table>
 
 **13. Representantesdo fabricante na análise funcional :**
 
-<table><tr><td>    <p>           Nome                :  Alexandre da Silva Rios      </p><p></p>             <p>           CPF:  718.802.759-53      </p><p></p>             <p>           Cargo ou Função                : Engenheiro Especialista Técnico      </p><p></p>             <p>                                </p><p></p>             <p>                                Nome                :  Anderson Eduardo de Lima                </p><p></p>             <p>           CPF:  027.546.269-21      </p><p></p>             <p>           Cargo ou Função                :      </p><p></p>             <p>                  </p><p></p>             <p>                                Nome                :  Edilson José Freschi                </p><p></p>             <p>           CPF:  041.870.119-94      </p><p></p>             <p>           Cargo ou Função                :      </p><p></p>             <p>                  </p><p></p>             <p>           Local e data da análise                :                          Florianópolis, 20 de Abril de 2012      </p><p></p>             <p>           Assinatura do coordenador operacional                :      </p><p></p>            </td>  </tr><tr><td>    <p>                  </p><p></p>             <p>                 </p><p></p>            </td>  </tr></table>
+Nome : Alexandre da Silva Rios
+
+CPF: 718.802.759-53
+
+Cargo ou Função : Engenheiro Especialista Técnico
+
+Nome : Anderson Eduardo de Lima
+
+CPF: 027.546.269-21
+
+Cargo ou Função :
+
+Nome : Edilson José Freschi
+
+CPF: 041.870.119-94
+
+Cargo ou Função :
+
+Local e data da análise : Florianópolis, 20 de Abril de 2012
+
+Assinatura do coordenador operacional :
 
 MANUELDOS ANJOS MARQUES TEIXEIRA

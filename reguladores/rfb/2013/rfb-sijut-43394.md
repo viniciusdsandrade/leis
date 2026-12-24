@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43394/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43394/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43394"
-sha256_texto: "15d6dee390ff0d321a8c8d7652acd7ed80b2f95dc2483da5218e910457cb6dfa"
+sha256_texto: "bbba75414033dd4a6d3d6b594142e6c1d536b518d52568a3d27341a656e06e56"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 6, de 27 de junho de 2013
@@ -25,7 +25,16 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo    nº</p>    </td>   </tr>   <tr>    <td>    <p>ALESSANDRO    VIEIRA</p>    </td>    <td>    <p>939.701.619-91</p>    </td>    <td>    <p>10909.721524/2013-91</p>    </td>   </tr>   <tr>    <td>    <p>ANDRE    FELIPHE DE OLIVEIRA</p>    </td>    <td>    <p>074.344.889-80</p>    </td>    <td>    <p>10909.721756/2013-49</p>    </td>   </tr>   <tr>    <td>    <p>ANDRE    LUIZ ORSI</p>    </td>    <td>    <p>099.621.099-73</p>    </td>    <td>    <p>10909.721612/2013-92</p>    </td>   </tr>   <tr>    <td>    <p>DANIEL    FANTÃO SCHAEFER</p>    </td>    <td>    <p>093.572.319-60</p>    </td>    <td>    <p>10909.721785/2013-19</p>    </td>   </tr>   <tr>    <td>    <p>DOUGLAS    WEBER LIMA</p>    </td>    <td>    <p>082.050.189-10</p>    </td>    <td>    <p>10909.721267/2013-97</p>    </td>   </tr>   <tr>    <td>    <p>JHONATA    CORREIA LAURENTINO</p>    </td>    <td>    <p>071.045.569-07</p>    </td>    <td>    <p>10909.721757/2013-93</p>    </td>   </tr>   <tr>    <td>    <p>NILVA    MICHEL</p>    </td>    <td>    <p>455.380.850-15</p>    </td>    <td>    <p>10909.720939/2013-47</p>    </td>   </tr>   <tr>    <td>    <p>VALMIR    VALDEMAR BATISTA</p>    </td>    <td>    <p>588.289.669-04</p>    </td>    <td>    <p>10909.721784/2013-66</p>    </td>   </tr>  </table>
+| NOME | CPF | Processo nº |
+| --- | --- | --- |
+| ALESSANDRO VIEIRA | 939.701.619-91 | 10909.721524/2013-91 |
+| ANDRE FELIPHE DE OLIVEIRA | 074.344.889-80 | 10909.721756/2013-49 |
+| ANDRE LUIZ ORSI | 099.621.099-73 | 10909.721612/2013-92 |
+| DANIEL FANTÃO SCHAEFER | 093.572.319-60 | 10909.721785/2013-19 |
+| DOUGLAS WEBER LIMA | 082.050.189-10 | 10909.721267/2013-97 |
+| JHONATA CORREIA LAURENTINO | 071.045.569-07 | 10909.721757/2013-93 |
+| NILVA MICHEL | 455.380.850-15 | 10909.720939/2013-47 |
+| VALMIR VALDEMAR BATISTA | 588.289.669-04 | 10909.721784/2013-66 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados, também deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

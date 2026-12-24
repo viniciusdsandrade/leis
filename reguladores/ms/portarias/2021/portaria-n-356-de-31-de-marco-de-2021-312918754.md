@@ -41,7 +41,15 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 02 PR 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Associação Beneficente Bom Samaritano / Hospital e Maternidade Santa Rita</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 04.792.670/0001-49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2743469</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Avenida Rio Branco, nº 101, Bairro: Zona 04, Maringá/PR, CEP: 87.014-140.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 02 PR 04
+
+I - Denominação: Associação Beneficente Bom Samaritano / Hospital e Maternidade Santa Rita
+
+II - CNPJ: 04.792.670/0001-49
+
+III - CNES: 2743469
+
+IV - Endereço: Avenida Rio Branco, nº 101, Bairro: Zona 04, Maringá/PR, CEP: 87.014-140.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,29 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 02 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Adaelson Alves Silva, nefrologista, CRM 5562 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Luiz Eduardo Bersani Amado, nefrologista, CRM 24556 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Carlos Jose Martins Pena, nefrologista, CRM 14360 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Leticia Nicoletti Silva, nefrologista, CRM 34907 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Thomas Vallezi Battaglia, urologista, CRM 26812 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Eduardo Quirino dos Santos, cirurgião geral e urologista, CRM 26813 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Fernando Goulart Fernandes Dias, cirurgião geral e urologista, CRM 29100 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Paulo Henrique Goulart Fernandes Dias, cirurgião geral e urologista, CRM 22757 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Vinicius Kenji Otsuka, urologista, CRM 27989 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Carlos Eduardo Ferreira, cirurgião geral e urologista, CRM 23930 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Pedro Victor Lazaretti Menechini, cirurgião geral e urologista, CRM 35145 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 02 PR 05
+
+I - responsável técnico: Adaelson Alves Silva, nefrologista, CRM 5562 - PR;
+
+II - membro: Luiz Eduardo Bersani Amado, nefrologista, CRM 24556 - PR;
+
+III - membro: Carlos Jose Martins Pena, nefrologista, CRM 14360 - PR;
+
+IV - membro: Leticia Nicoletti Silva, nefrologista, CRM 34907 - PR;
+
+V - membro: Thomas Vallezi Battaglia, urologista, CRM 26812 - PR;
+
+VI - membro: Eduardo Quirino dos Santos, cirurgião geral e urologista, CRM 26813 - PR;
+
+VII - membro: Fernando Goulart Fernandes Dias, cirurgião geral e urologista, CRM 29100 - PR;
+
+VIII - membro: Paulo Henrique Goulart Fernandes Dias, cirurgião geral e urologista, CRM 22757 - PR;
+
+IX - membro: Vinicius Kenji Otsuka, urologista, CRM 27989 - PR;
+
+X - membro: Carlos Eduardo Ferreira, cirurgião geral e urologista, CRM 23930 - PR;
+
+XI - membro: Pedro Victor Lazaretti Menechini, cirurgião geral e urologista, CRM 35145 - PR.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de três anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -63,4 +63,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMPLIAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>SP</p></td><td><p>ECHAPORA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>13788493000118009</p></td><td><p>18080012</p></td><td><p>79.979,00</p></td><td><p>79.979,00</p></td><td><p>10301201585810035</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>79.979,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | ECHAPORA | FUNDO MUNICIPAL DE SAUDE | 13788493000118009 | 18080012 | 79.979,00 | 79.979,00 | 10301201585810035 |
+| TOTAL | 1 PROPOSTAS |  | 79.979,00 |  |  |  |  |

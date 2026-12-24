@@ -31,7 +31,10 @@ Considerando as informações da Secretaria Estadual de Saúde do Goiás - SES -
 
 **Art. 1º** Fica desabilitados os Hospitais a seguir relacionados, no Sistema de Informações Hospitalares do Sistema Único de Saúde - SIH/SUS, como Amigo da Criança.
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>CNPJ/CGC</p></td><td><p>Razão Social</p></td><td><p>Fantasia</p></td><td><p>Município</p></td><td><p>UF</p></td></tr><tr><td><p>2383578</p></td><td><p>11.204.871/0001-43</p></td><td><p>Fundo Municipal de Saúde de Paranaiguara</p></td><td><p>Hospital Municipal Dr. Monolito</p></td><td><p>Paranaiguara</p></td><td><p>GO</p></td></tr><tr><td><p>2383381</p></td><td><p>04.244.525/0001-23</p></td><td><p>Prefeitura Municipal São João d`Aliança</p></td><td><p>Hospital Municipal Santa Madalena</p></td><td><p>São João d'Aliança</p></td><td><p>GO</p></td></tr></table>
+| CNES | CNPJ/CGC | Razão Social | Fantasia | Município | UF |
+| --- | --- | --- | --- | --- | --- |
+| 2383578 | 11.204.871/0001-43 | Fundo Municipal de Saúde de Paranaiguara | Hospital Municipal Dr. Monolito | Paranaiguara | GO |
+| 2383381 | 04.244.525/0001-23 | Prefeitura Municipal São João d\`Aliança | Hospital Municipal Santa Madalena | São João d'Aliança | GO |
 
 **Art. 2º** O Departamento de Regulação, Avaliação e Controle de Sistemas - DRAC/SAS/MS, excluirá no SIH a habilitação das unidades discriminadas no art. 1º desta Portaria.
 

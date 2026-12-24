@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154207
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154207/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154207"
-sha256_texto: "831d99fa167fecfdb5511565416b4aba85de8b0ac36b4516d5e994007e48e537"
+sha256_texto: "0f0de67130b5a379479c23803abb4c0418684cd840365df6155cc40462cb1420"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo Cosit nº 49, de 19 de outubro de 2026
@@ -33,4 +33,22 @@ ANEXO ÚNICO
 
 Anexo Único
 
-<table>   <tr>    <td>    <p>Nome do    veículo: Iveco Bus 15-210E-B</p>    <p>Capacidade    de transporte: 60 (sessenta) pessoas, incluindo o motorista</p>    <p>Tipo de    ignição: por compressão (diesel)</p>    <p>Cilindrada:    4.500 cm³</p>    <p>Marca:    Iveco</p>    </td>   </tr>   <tr>    <td>    <p>Versão:    15-210E-B</p>    <p>Modelo:    Bus</p>    <p>Fabricante:    IVG Brasil Ltda.</p>    <p>Ano/modelo:    2026/2027</p>    <p>Volume    interno do habitáculo: 89.677,50 dm³</p>    </td>   </tr>  </table>
+Nome do veículo: Iveco Bus 15-210E-B
+
+Capacidade de transporte: 60 (sessenta) pessoas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindrada: 4.500 cm³
+
+Marca: Iveco
+
+Versão: 15-210E-B
+
+Modelo: Bus
+
+Fabricante: IVG Brasil Ltda.
+
+Ano/modelo: 2026/2027
+
+Volume interno do habitáculo: 89.677,50 dm³

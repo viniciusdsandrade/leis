@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Chopinzinho</p></td>      <td rowspan="1" colspan="1"><p>Granizo - 1.3.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>035</p></td>      <td rowspan="1" colspan="1"><p>31/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.029029/2024-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Guaratuba</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>25.453</p></td>      <td rowspan="1" colspan="1"><p>30/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028951/2024-76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Matinhos</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>2612</p></td>      <td rowspan="1" colspan="1"><p>25/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.029007/2024-36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Quedas do Iguaçu</p></td>      <td rowspan="1" colspan="1"><p>Doenças infecciosas virais - 1.5.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>05/02/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.029050/2024-00</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Chopinzinho | Granizo - 1.3.2.1.3 | 035 | 31/01/2024 | 59051.029029/2024-04 |
+| PR | Guaratuba | Chuvas Intensas - 1.3.2.1.4 | 25.453 | 30/01/2024 | 59051.028951/2024-76 |
+| PR | Matinhos | Chuvas Intensas - 1.3.2.1.4 | 2612 | 25/01/2024 | 59051.029007/2024-36 |
+| PR | Quedas do Iguaçu | Doenças infecciosas virais - 1.5.1.1.0 | 43 | 05/02/2024 | 59051.029050/2024-00 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

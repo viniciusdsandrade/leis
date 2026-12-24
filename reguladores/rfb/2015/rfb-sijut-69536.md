@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69536/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69536/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69536"
-sha256_texto: "645cbece5bc2db8c6bcb0c332d29cace2482a98548eec4429402ce33f4d39dad"
+sha256_texto: "a1d359ddf0c85d787efbfc88883230e7c063338e0171a64e1fb940f8bed799bd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 208, de 16 de novembro de 2015
@@ -29,7 +29,11 @@ Art. 1~~º~~ O artigo 2~~º~~ do Ato Declaratório Executivo DRF/CXL n~~º~~ 262
 
 a
 
-<table>  						<col>  						<col>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>Descrição  								do Produto</p>  							</td>  							<td>  								<p>Marca  								Comercial</p>  							</td>  							<td>  								<p>Classificação  								Fiscal</p>  							</td>  							<td>  								<p>Tipo  								do Recipiente</p>  							</td>  							<td>  								<p>Capacidade  								do Recipiente</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Cooler  								com Vinho Tinto e suco de Pêssego</p>  							</td>  							<td>  								<p>D’Motter</p>  							</td>  							<td>  								<p>2206.00.90</p>  							</td>  							<td>  								<p>retornável</p>  							</td>  							<td>  								<p>4.500  								ml</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Cooler  								com Vinho Tinto e suco de Pêssego</p>  							</td>  							<td>  								<p>D’Motter</p>  							</td>  							<td>  								<p>2206.00.90</p>  							</td>  							<td>  								<p>não  								retornável</p>  							</td>  							<td>  								<p>1.450  								ml</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Cooler  								com Vinho Tinto e suco de Pêssego</p>  							</td>  							<td>  								<p>D’Motter</p>  							</td>  							<td>  								<p>2206.00.90</p>  							</td>  							<td>  								<p>retornável</p>  							</td>  							<td>  								<p>850  								ml</p>  							</td>  						</tr>  					</table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Cooler com Vinho Tinto e suco de Pêssego | D’Motter | 2206.00.90 | retornável | 4.500 ml |
+| Cooler com Vinho Tinto e suco de Pêssego | D’Motter | 2206.00.90 | não retornável | 1.450 ml |
+| Cooler com Vinho Tinto e suco de Pêssego | D’Motter | 2206.00.90 | retornável | 850 ml |
 
 “
 

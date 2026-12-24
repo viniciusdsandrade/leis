@@ -63,4 +63,10 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PB</p></td><td><p>FAGUNDES</p></td><td><p>FUNDO MUNICIPAL DE SAUDE FAGUNDES PB</p></td><td><p>36000236102201800</p></td><td><p>71160001</p></td><td><p>200.000,00</p></td><td><p>200.000,00</p></td><td><p>10122201545250025</p></td></tr><tr><td><p>PB</p></td><td><p>JACARAU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE JACARAU</p></td><td><p>36000236319201800</p></td><td><p>71160001</p></td><td><p>150.000,00</p></td><td><p>150.000,00</p></td><td><p>10122201545250025</p></td></tr><tr><td><p>PB</p></td><td><p>MONTEIRO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE MONTEIRO</p></td><td><p>36000236845201800</p></td><td><p>71160001</p></td><td><p>81.310,00</p></td><td><p>81.310,00</p></td><td><p>10122201545250025</p></td></tr><tr><td><p>PB</p></td><td><p>SAO MAMEDE</p></td><td><p>FUNDO MUN.DE SAUDE DE SAO MAMEDE-PB</p></td><td><p>36000236104201800</p></td><td><p>71160001</p></td><td><p>63.839,00</p></td><td><p>63.839,00</p></td><td><p>10122201545250025</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4 PROPOSTAS</p></td><td></td><td><p>495.149,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | FAGUNDES | FUNDO MUNICIPAL DE SAUDE FAGUNDES PB | 36000236102201800 | 71160001 | 200.000,00 | 200.000,00 | 10122201545250025 |
+| PB | JACARAU | FUNDO MUNICIPAL DE SAUDE DE JACARAU | 36000236319201800 | 71160001 | 150.000,00 | 150.000,00 | 10122201545250025 |
+| PB | MONTEIRO | FUNDO MUNICIPAL DE SAUDE DE MONTEIRO | 36000236845201800 | 71160001 | 81.310,00 | 81.310,00 | 10122201545250025 |
+| PB | SAO MAMEDE | FUNDO MUN.DE SAUDE DE SAO MAMEDE-PB | 36000236104201800 | 71160001 | 63.839,00 | 63.839,00 | 10122201545250025 |
+| TOTAL | 4 PROPOSTAS |  | 495.149,00 |  |  |  |  |

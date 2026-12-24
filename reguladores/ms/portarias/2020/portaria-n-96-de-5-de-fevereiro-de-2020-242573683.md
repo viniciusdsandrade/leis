@@ -31,7 +31,10 @@ Considerando a avaliação das áreas técnicas do Departamento de Atenção Esp
 
 **Art. 1º** Ficam alterados, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, os nomes, descrições e atributos dos procedimentos a seguir especificados:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOME</p></td><td><p>ALTERAÇÕES</p></td></tr><tr><td><p>07.02.03.010-4</p></td><td><p>COMPONENTE ACETABULAR METALICO DE FIXACAO BIOLOGICA PRIMARIA / REVISAO</p></td><td><p>Componente principal estéril e implantável de uma prótese total de quadril (componente acetabular) concebido para substituir ou reparar o acetábulo. O componente é formado por uma única peça e é feito totalmente de metal.</p></td></tr><tr><td><p>07.02.03.013-9</p></td><td><p>COMPONENTE CEFÁLICO P/ ARTROPLASTIA TOTAL DO QUADRIL (INCLUI PROTESE)</p></td><td><p>Componente principal estéril implantável de uma prótese total de quadril (componente femoral), concebido para substituir a cabeça do fêmur. O dispositivo pode ser feito de materiais metálicos e/ou cerâmica.</p></td></tr></table>
+| CÓDIGO | NOME | ALTERAÇÕES |
+| --- | --- | --- |
+| 07.02.03.010-4 | COMPONENTE ACETABULAR METALICO DE FIXACAO BIOLOGICA PRIMARIA / REVISAO | Componente principal estéril e implantável de uma prótese total de quadril (componente acetabular) concebido para substituir ou reparar o acetábulo. O componente é formado por uma única peça e é feito totalmente de metal. |
+| 07.02.03.013-9 | COMPONENTE CEFÁLICO P/ ARTROPLASTIA TOTAL DO QUADRIL (INCLUI PROTESE) | Componente principal estéril implantável de uma prótese total de quadril (componente femoral), concebido para substituir a cabeça do fêmur. O dispositivo pode ser feito de materiais metálicos e/ou cerâmica. |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão dos Sistemas de Informação em Saúde do Departamento de Regulação, Avaliação e Controle de Sistemas (CGSI/DRAC) da Secretaria de Atenção Especializada à Saúde a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS (SIGTAP) com vistas a implantar as alterações definidas por esta Portaria.
 

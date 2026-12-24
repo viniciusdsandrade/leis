@@ -35,6 +35,8 @@ RIM/PÂNCREAS: 24.05
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 31 10 PE 07</p></td></tr><tr><td><p>II - membro: Luisa Queiroga de Oliveira Ferreira, nefrologista, CRM 18763.</p></td></tr></table>
+I - Nº do SNT 1 31 10 PE 07
+
+II - membro: Luisa Queiroga de Oliveira Ferreira, nefrologista, CRM 18763.
 
 FRANCISCO DE ASSIS FIGUEIREDO

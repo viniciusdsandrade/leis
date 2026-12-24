@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/28189/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28189/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "28189"
-sha256_texto: "79d557c6d7cf412f2e6e8dddd81f34704ecc019a4d07eb012d27cdee8bc56e93"
+sha256_texto: "6947fdba2d3bebb3459ce5b5b03bfbb3671ddf9b5d6f06fdb3159f05edf7f93c"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRF nº 481, de 5 de abril de 2002
@@ -27,7 +27,14 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso de suas atribuições e tendo em vista 
 
 Valores em R$ milhões Período Meta de Arrecadação - GDAT janeiro a março 55.906,9 abril a junho 55.102,7 julho a setembro 52.868,7 outubro a dezembro 56.189,2 Ano 2002 220.067,5
 
-<table>    <tbody><tr>    <td>    <p> </p>      </td>    <td>    <p>Valores em R$ milhões </p>      </td>    </tr>    <tr>    <td>    <p> </p>      </td>    <td>    <p>Período </p>      </td>    <td>     <p>Meta de Arrecadação - GDAT </p>      </td>    </tr>   <tr>    <td>    <p> </p>      </td>    <td>     <p>janeiro a março </p>      </td>    <td>    <p>55.906,9 </p>      </td>    </tr>   <tr>    <td>     <p> </p>      </td>    <td>    <p>abril a junho </p>      </td>    <td>    <p>55.102,7 </p>      </td>     </tr>   <tr>    <td>    <p> </p>      </td>    <td>    <p>julho a setembro </p>      </td>     <td>    <p>52.868,7 </p>      </td>    </tr>   <tr>    <td>    <p> </p>      </td>     <td>    <p>outubro a dezembro </p>      </td>    <td>    <p>56.189,2 </p>      </td>    </tr>   <tr>     <td>    <p> </p>      </td>    <td>    <p>Ano 2002 </p>      </td>    <td>    <p>220.067,5 </p>            </td>    </tr>  </tbody></table>
+| Valores em R$ milhões |  |
+| --- | --- |
+| Período | Meta de Arrecadação - GDAT |
+| janeiro a março | 55.906,9 |
+| abril a junho | 55.102,7 |
+| julho a setembro | 52.868,7 |
+| outubro a dezembro | 56.189,2 |
+| Ano 2002 | 220.067,5 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

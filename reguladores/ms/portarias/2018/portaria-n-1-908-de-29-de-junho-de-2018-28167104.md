@@ -39,4 +39,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Programa UPA 24h</p></td><td><p>Categoria</p></td><td><p>Porte</p></td><td><p>Proposta</p></td><td><p>NUP-SEI</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor da Proposta</p></td><td><p>Valor Repassado</p></td></tr><tr><td><p>GO</p></td><td><p>Goiânia</p></td><td><p>2012 PAC2</p></td><td><p>Ampliada</p></td><td><p>I</p></td><td><p>37623.352000/ 1120-10</p></td><td><p>25000.057681/ 2018-46</p></td><td><p>PT 1.397/GM/MS DOU 05/07/2012</p></td><td><p>R$ 741.315,00</p></td><td><p>R$ 741.315,00</p></td></tr></table>
+| UF | Município | Programa UPA 24h | Categoria | Porte | Proposta | NUP-SEI | Portaria de Habilitação | Valor da Proposta | Valor Repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Goiânia | 2012 PAC2 | Ampliada | I | 37623.352000/ 1120-10 | 25000.057681/ 2018-46 | PT 1.397/GM/MS DOU 05/07/2012 | R$ 741.315,00 | R$ 741.315,00 |

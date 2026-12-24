@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>Recurso mensal (Dedução)</p></td><td><p>Recurso Total para restituição (junho outubro de 2019)</p></td></tr><tr><td><p>MT</p></td><td><p>510715</p></td><td><p>Reserva do Cabaçal</p></td><td><p>Municipal</p></td><td><p>Portaria nº 1.670/GM/MS, de 7 de julho de 2019.</p></td><td><p>R$ 7.500,00</p></td><td><p>R$ 30.000,00</p></td></tr></table>
+| UF | CÓDIGO | MUNICÍPIO | GESTÃO | PORTARIA DE HABILITAÇÃO | Recurso mensal (Dedução) | Recurso Total para restituição (junho outubro de 2019) |
+| --- | --- | --- | --- | --- | --- | --- |
+| MT | 510715 | Reserva do Cabaçal | Municipal | Portaria nº 1.670/GM/MS, de 7 de julho de 2019. | R$ 7.500,00 | R$ 30.000,00 |

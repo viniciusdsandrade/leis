@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43141/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43141/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43141"
-sha256_texto: "d7768950f1be20222ca7e7bef7868880b3de4668bce2985b5bb50a2b03076b8b"
+sha256_texto: "d2bef94579a4994f2d6d97e6c241f5f5f4bec7da1ddd00c3973dce52dd275cb3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/POA nº 6, de 18 de junho de 2013
@@ -25,7 +25,9 @@ O INSPETOR CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no 
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>003.661.430-00 </p>    </td>    <td>    <p>CARLOS HENRIQUE MORIN    NAIMAIER </p>    </td>    <td>    <p>10521.720465/2013-88 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 003.661.430-00 | CARLOS HENRIQUE MORIN NAIMAIER | 10521.720465/2013-88 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

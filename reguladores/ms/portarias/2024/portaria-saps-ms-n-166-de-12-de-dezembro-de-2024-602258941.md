@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.045219/2014-72</p></td>      <td rowspan="1" colspan="1"><p>XXX.197.311-XX</p></td>      <td rowspan="1" colspan="1"><p>MAIDELIN RAMOS CASTILLO</p></td>      <td rowspan="1" colspan="1"><p>1405647</p></td>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>LESTE RR</p></td>      <td rowspan="1" colspan="1"><p>21/11/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.057912/2018-11</p></td>      <td rowspan="1" colspan="1"><p>XXX.561.532-XX</p></td>      <td rowspan="1" colspan="1"><p>BENEDITO ALEJANDRO PINHEIRO LAURIA</p></td>      <td rowspan="1" colspan="1"><p>1400290</p></td>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>YANOMAMI</p></td>      <td rowspan="1" colspan="1"><p>12/06/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.045219/2014-72 | XXX.197.311-XX | MAIDELIN RAMOS CASTILLO | 1405647 | RR | LESTE RR | 21/11/2023 |
+| 25000.057912/2018-11 | XXX.561.532-XX | BENEDITO ALEJANDRO PINHEIRO LAURIA | 1400290 | RR | YANOMAMI | 12/06/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.045219/2014-72</p></td>      <td rowspan="1" colspan="1"><p>XXX.197.311-XX</p></td>      <td rowspan="1" colspan="1"><p>MAIDELIN RAMOS CASTILLO</p></td>      <td rowspan="1" colspan="1"><p>1405647</p></td>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>YANOMAMI</p></td>      <td rowspan="1" colspan="1"><p>05/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.057912/2018-11</p></td>      <td rowspan="1" colspan="1"><p>XXX.561.532-XX</p></td>      <td rowspan="1" colspan="1"><p>BENEDITO ALEJANDRO PINHEIRO LAURIA</p></td>      <td rowspan="1" colspan="1"><p>1400290</p></td>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>LESTE RR</p></td>      <td rowspan="1" colspan="1"><p>07/11/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.045219/2014-72 | XXX.197.311-XX | MAIDELIN RAMOS CASTILLO | 1405647 | RR | YANOMAMI | 05/11/2024 |
+| 25000.057912/2018-11 | XXX.561.532-XX | BENEDITO ALEJANDRO PINHEIRO LAURIA | 1400290 | RR | LESTE RR | 07/11/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

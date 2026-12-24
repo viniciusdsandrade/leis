@@ -49,4 +49,9 @@ Ministro da Defesa
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Unidade</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Função</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Qtd</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Instituto de Fomento e Coordenação Industrial (IFI)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Engenheiro</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>30</p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>Total</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>30</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>Unidade</td><td>Função</td><td>Qtd</td></tr>
+<tr><td>Instituto de Fomento e Coordenação Industrial (IFI)</td><td>Engenheiro</td><td>30</td></tr>
+<tr><td colspan="2">Total</td><td>30</td></tr>
+</table>

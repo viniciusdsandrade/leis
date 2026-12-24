@@ -53,4 +53,10 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº DE LEITOS</p></td><td><p>VALOR CUSTEIO COVID-19 (MES)</p></td><td><p>VALOR</p></td></tr><tr><td><p>MT</p></td><td><p>510030</p></td><td><p>ALTO ARAGUAIA</p></td><td><p>HOSPITAL MUNICIPAL DE ALTO ARAGUAIA</p></td><td><p>2396998</p></td><td><p>MUNICIPAL</p></td><td><p>34</p></td><td><p>204.000,00</p></td><td><p>612.000,00</p></td></tr><tr><td></td><td><p>510335</p></td><td><p>CONFRESA</p></td><td><p>HOSPITAL E MATERNIDADE DE CONFRESA</p></td><td><p>2793636</p></td><td><p>MUNICIPAL</p></td><td><p>48</p></td><td><p>288.000,00</p></td><td><p>864.000,00</p></td></tr><tr><td></td><td><p>510630</p></td><td><p>PARANATINGA</p></td><td><p>HOSPITAL E MATERNIDADE SÃO BENEDITO</p></td><td><p>2699850</p></td><td><p>MUNICIPAL</p></td><td><p>35</p></td><td><p>210.000,00</p></td><td><p>630.000,00</p></td></tr><tr><td></td><td><p>510270</p></td><td><p>CANARANA</p></td><td><p>HOSPITAL MUNICIPAL DE CANARANA</p></td><td><p>7768400</p></td><td><p>MUNICIPAL</p></td><td><p>31</p></td><td><p>186.000,00</p></td><td><p>558.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>148</p></td><td><p></p></td><td><p>R$ 2.664.000,00</p><p></p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº DE LEITOS | VALOR CUSTEIO COVID-19 (MES) | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | 510030 | ALTO ARAGUAIA | HOSPITAL MUNICIPAL DE ALTO ARAGUAIA | 2396998 | MUNICIPAL | 34 | 204.000,00 | 612.000,00 |
+|  | 510335 | CONFRESA | HOSPITAL E MATERNIDADE DE CONFRESA | 2793636 | MUNICIPAL | 48 | 288.000,00 | 864.000,00 |
+|  | 510630 | PARANATINGA | HOSPITAL E MATERNIDADE SÃO BENEDITO | 2699850 | MUNICIPAL | 35 | 210.000,00 | 630.000,00 |
+|  | 510270 | CANARANA | HOSPITAL MUNICIPAL DE CANARANA | 7768400 | MUNICIPAL | 31 | 186.000,00 | 558.000,00 |
+| TOTAL | 148 |  | R$ 2.664.000,00 |  |  |  |  |  |

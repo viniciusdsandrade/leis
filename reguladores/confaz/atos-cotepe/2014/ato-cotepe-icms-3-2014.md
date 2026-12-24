@@ -25,7 +25,10 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art 1º** Acrescentar ao Anexo Único do Ato COTEPE/ICMS 50/13 , de 21 de novembro 2013, a seguinte pessoa beneficiada:
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Media Produccion</p> </td> <td> <p>18.984.574/0001-07</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>FIFA Ticketing AG</p> </td> <td> <p>15.577.714/0001-34</p> </td> </tr></tbody></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 15 | Media Produccion | 18.984.574/0001-07 |
+| 16 | FIFA Ticketing AG | 15.577.714/0001-34 |
 
 **Art 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

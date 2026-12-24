@@ -19,6 +19,26 @@ PORTARIA CPCIND/SENAJUS/MJSP Nº 296, DE 6 de MARÇO DE 2023
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Filme: 65 - Ameaça Pré-Histórica (65, Estados Unidos da América - 2023)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): Jason Cloth</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Scott Beck, Bryan Woods</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): Columbia Tristar Filmes do Brasil Ltda.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Suspense/Terror</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Violência , Medo e Linguagem Imprópria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.000280/2023-83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: SET Serviços Empresariais Ltda</p></td>     </tr>    </tbody>   </table>
+Filme: 65 - Ameaça Pré-Histórica (65, Estados Unidos da América - 2023)
+
+Produtor(es): Jason Cloth
+
+Diretor(es): Scott Beck, Bryan Woods
+
+Distribuidor(es): Columbia Tristar Filmes do Brasil Ltda.
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Suspense/Terror
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta
+
+Contém: Violência , Medo e Linguagem Imprópria
+
+Processo: 08017.000280/2023-83
+
+Requerente: SET Serviços Empresariais Ltda
 
 EDUARDO DE ARAÚJO NEPOMUCENO

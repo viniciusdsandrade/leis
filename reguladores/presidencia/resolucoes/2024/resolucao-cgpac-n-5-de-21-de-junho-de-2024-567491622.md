@@ -51,4 +51,6 @@ Ministra de Estado da Gestão e da Inovaçãoem Serviços Públicos
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Eixo</p></td>      <td rowspan="1" colspan="1"><p>Subeixo</p></td>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Localização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cidades Sustentáveis e Resilientes</p></td>      <td rowspan="1" colspan="1"><p>Mobilidade Urbana Sustentável</p></td>      <td rowspan="1" colspan="1"><p>Implantação de faixas exclusivas para o Transporte Público na Av. Litorânea</p></td>      <td rowspan="1" colspan="1"><p>MCID</p></td>      <td rowspan="1" colspan="1"><p>São Luís/MA; São José de Ribamar/MA; Paço do Lumiar/MA</p></td>     </tr>    </tbody>   </table>
+| Eixo | Subeixo | Empreendimento | Órgão | Localização |
+| --- | --- | --- | --- | --- |
+| Cidades Sustentáveis e Resilientes | Mobilidade Urbana Sustentável | Implantação de faixas exclusivas para o Transporte Público na Av. Litorânea | MCID | São Luís/MA; São José de Ribamar/MA; Paço do Lumiar/MA |

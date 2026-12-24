@@ -43,10 +43,25 @@ DIOGO G. R. COSTA
 
 Primeira Permuta. Inciso I do art. 1º
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/FCPE/FG</p></td></tr><tr><td><p>..........................................................</p></td><td></td><td><p></p></td><td></td></tr><tr><td><p>DIRETORIA DE GESTÃO INTERNA</p></td><td></td><td><p></p></td><td></td></tr><tr><td><p>Coordenação-Geral de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>..............................................................</p></td><td></td><td><p></p></td><td></td></tr><tr><td><p>DIRETORIA DE SELEÇÃO E FORMAÇÃO DE CARREIRAS</p></td><td></td><td><p></p></td><td></td></tr><tr><td><p>..............................................................</p></td><td></td><td><p></p></td><td></td></tr><tr><td><p>Coordenação-Geral de Recrutamento, Seleção, Formação e Certificação de Competências</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO | DENOMINAÇÃO | NE/DAS/FCPE/FG |
+| --- | --- | --- | --- |
+| .......................................................... |  |  |  |
+| DIRETORIA DE GESTÃO INTERNA |  |  |  |
+| Coordenação-Geral de Gestão de Pessoas | 1 | Coordenador-Geral | FCPE 101.4 |
+| .............................................................. |  |  |  |
+| DIRETORIA DE SELEÇÃO E FORMAÇÃO DE CARREIRAS |  |  |  |
+| .............................................................. |  |  |  |
+| Coordenação-Geral de Recrutamento, Seleção, Formação e Certificação de Competências | 1 | Coordenador-Geral | DAS 101.4 |
 
 Segunda Permuta. Inciso II do art. 1º
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/FCPE/FG</p></td></tr><tr><td><p>..........................................................</p></td><td></td><td><p></p></td><td></td></tr><tr><td><p>Assessoria de Comunicação</p></td><td><p>1</p></td><td><p>Chefe de Assessoria</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>..........................................................</p></td><td></td><td><p></p></td><td></td></tr><tr><td><p>DIRETORIA DE GESTÃO INTERNA</p></td><td></td><td><p></p></td><td></td></tr><tr><td><p>Coordenação-Geral de Tecnologia da Informação</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>..............................................................</p></td><td></td><td><p></p></td><td></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO | DENOMINAÇÃO | NE/DAS/FCPE/FG |
+| --- | --- | --- | --- |
+| .......................................................... |  |  |  |
+| Assessoria de Comunicação | 1 | Chefe de Assessoria | DAS 101.4 |
+| .......................................................... |  |  |  |
+| DIRETORIA DE GESTÃO INTERNA |  |  |  |
+| Coordenação-Geral de Tecnologia da Informação | 1 | Coordenador-Geral | FCPE 101.4 |
+| .............................................................. |  |  |  |
 
 ........................................................................................... (NR)

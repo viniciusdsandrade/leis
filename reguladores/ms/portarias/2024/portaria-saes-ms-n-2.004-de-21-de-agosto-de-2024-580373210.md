@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Fundo Municipal de Saúde de Juaz
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir, como Laboratório de Exames Citopatológicos do Colo do Útero, Tipo I - código 32.02:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CITOCHECKUP / ELISANGELA NASCIMENTO PIMENTA LABORATORIO EIRELI /</p><p>JUAZEIRO/BA</p></td>      <td rowspan="1" colspan="1"><p>9740783</p></td>      <td rowspan="1" colspan="1"><p>30.264.518/0001-01</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO DE EXAME CITOPATOLÓGICO DO COLO DO ÚTERO - TIPO I.</p></td>      <td rowspan="1" colspan="1"><p>32.02</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | Tipo de Habilitação | CÓDIGO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| CITOCHECKUP / ELISANGELA NASCIMENTO PIMENTA LABORATORIO EIRELI /<br>JUAZEIRO/BA | 9740783 | 30.264.518/0001-01 | LABORATÓRIO DE EXAME CITOPATOLÓGICO DO COLO DO ÚTERO - TIPO I. | 32.02 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais nos sistemas de informações do SUS para a competência seguinte à da sua publicação.
 

@@ -29,7 +29,12 @@ Considerando a Portaria de Consolidação n° 6/GM/MS, de 28 de setembro de 2017
 
 **Art. 1º** Fica definido, na forma do quadro a seguir, o recurso financeiro destinado à implantação dos serviços especializados de saúde bucal, Centros de Especialidades Odontológicas (CEO).
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td><td><p>INCENTIVO (R$)</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td><td><p>IMPLANTAÇÃO</p></td></tr><tr><td><p>PA</p></td><td><p>150190</p></td><td><p>BUJARÚ</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>R$ 60.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>350160</p></td><td><p>AMERICANA</p></td><td><p>Municipal</p></td><td><p>II</p></td><td><p>R$75.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>352400</p></td><td><p>ITUPEVA</p></td><td><p>Municipal</p></td><td><p>I</p></td><td><p>R$ 60.000,00</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | TIPO DE REPASSE | CLASSIFICAÇÃO | INCENTIVO (R$) |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  | CEO TIPO | IMPLANTAÇÃO |
+| PA | 150190 | BUJARÚ | Municipal | I | R$ 60.000,00 |
+| SP | 350160 | AMERICANA | Municipal | II | R$75.000,00 |
+| SP | 352400 | ITUPEVA | Municipal | I | R$ 60.000,00 |
 
 **Parágrafo único.** O não atendimento às condições e características definidas nas Portarias de Consolidação n°5/GM/MS e nº6/GM/MS, de 28 de setembro de 2017 e na Portaria n° 283/GM/MS, de 22 de fevereiro de 2005, pelos Municípios pleiteantes, implica, a qualquer tempo, no descredenciamento da Unidade de Saúde.
 

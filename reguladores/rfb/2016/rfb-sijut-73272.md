@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73272/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73272/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73272"
-sha256_texto: "4970b3a87a19a01f77dce83559a2918b99121e428f598337deb1298e842ef971"
+sha256_texto: "4882d0738cbc821b018e12f69a7ba3dcaaf428a8d8b541140e9d4b01f69d38ec"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/MGA nº 5, de 26 de abril de 2016
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MARINGÁ/PR, tendo em vista a compet�
 
 **Art. 1º** Tornar insubsistente a exclusão da pessoa jurídica relacionada no quadro abaixo, conforme despacho decisório exarado no processo administrativo a seguir indicado:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PORTARIA  			 DE EXCLUSÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>79.111.779/0001-72</p>  		</td>  		<td>  			<p>10950.721.192/2016-81</p>  		</td>  		<td>  			<p>EXPRESSO  			MARINGÁ LTDA</p>  		</td>  		<td>  			<p>003</p>  		</td>  	</tr>  </table>
+| CNPJ | PROCESSO | NOME EMPRESARIAL | PORTARIA DE EXCLUSÃO |
+| --- | --- | --- | --- |
+| 79.111.779/0001-72 | 10950.721.192/2016-81 | EXPRESSO MARINGÁ LTDA | 003 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

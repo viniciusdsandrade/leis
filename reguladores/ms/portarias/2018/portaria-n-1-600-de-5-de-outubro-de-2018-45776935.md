@@ -27,7 +27,9 @@ Considerando os pareceres favoráveis dos respectivos gestores locais do SUS, re
 
 **Art. 1º** Fica habilitada, em regime de Hospital Dia, a unidade de saúde abaixo relacionada, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 01 leito, nos termos da Portaria de Consolidação n° 2/GM/MS, de 28 de setembro de 2017:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>MG</p></td><td><p>Janaúba</p></td><td><p>2764032</p><p></p></td><td><p>04.548.627/0001-32</p><p></p></td><td><p>Centro Oftalmológico de Janaúba</p></td><td><p>Municipal</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| MG | Janaúba | 2764032 | 04.548.627/0001-32 | Centro Oftalmológico de Janaúba | Municipal |
 
 **Art. 2º** A habilitação concedida por esta Portaria, não acarretará alteração no teto financeiro do estado e/ou município. O serviço de atendimento em regime de Hospital Dia não gera impacto financeiro já que, nesta modalidade de assistência, as cobranças dos procedimentos são efetuadas por meio de Autorização de Internação Hospitalar (AIH), conforme legislação.
 

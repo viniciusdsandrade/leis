@@ -59,7 +59,22 @@ a) QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DA
 
 ................................................................................................................................
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UNIDADE</p></td><td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO/Nº</p></td><td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td><td rowspan="1" colspan="1"><p>DAS/FCPE/FG</p></td></tr><tr><td rowspan="1" colspan="1"><p>Coordenação-Geral de Gestão Estratégica</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td><td rowspan="1" colspan="1"><p>FCPE 101.4</p></td></tr><tr><td rowspan="1" colspan="4"><p>..................................................................................................................................</p></td></tr><tr><td rowspan="1" colspan="1"><p>Núcleo</p></td><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>Chefe</p></td><td rowspan="1" colspan="1"><p>FG-3</p></td></tr><tr><td rowspan="1" colspan="4"><p>................................................................................................................................</p></td></tr><tr><td rowspan="1" colspan="1"><p>DIRETORIA DE PROTEÇÃO TERRITORIAL</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Diretor</p></td><td rowspan="1" colspan="1"><p>DAS 101.5</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Assessor Técnico</p></td><td rowspan="1" colspan="1"><p>DAS 102.3</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>Assistente Técnico</p></td><td rowspan="1" colspan="1"><p>DAS 102.1</p></td></tr><tr><td rowspan="1" colspan="1"><p>Coordenação</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>DAS 101.3</p></td></tr><tr><td rowspan="1" colspan="1"><p>Divisão</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>DAS 101.2</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Chefe</p></td><td rowspan="1" colspan="1"><p>FCPE 101.1</p></td></tr><tr><td rowspan="1" colspan="1"><p>Núcleo</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Chefe</p></td><td rowspan="1" colspan="1"><p>FG-3</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>FG-3</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>UNIDADE</td><td>CARGO/FUNÇÃO/Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>DAS/FCPE/FG</td></tr>
+<tr><td>Coordenação-Geral de Gestão Estratégica</td><td>1</td><td>Coordenador-Geral</td><td>FCPE 101.4</td></tr>
+<tr><td colspan="4">..................................................................................................................................</td></tr>
+<tr><td>Núcleo</td><td>5</td><td>Chefe</td><td>FG-3</td></tr>
+<tr><td colspan="4">................................................................................................................................</td></tr>
+<tr><td>DIRETORIA DE PROTEÇÃO TERRITORIAL</td><td>1</td><td>Diretor</td><td>DAS 101.5</td></tr>
+<tr><td></td><td>1</td><td>Assessor Técnico</td><td>DAS 102.3</td></tr>
+<tr><td></td><td>3</td><td>Assistente Técnico</td><td>DAS 102.1</td></tr>
+<tr><td>Coordenação</td><td></td><td></td><td>DAS 101.3</td></tr>
+<tr><td>Divisão</td><td></td><td></td><td>DAS 101.2</td></tr>
+<tr><td></td><td>1</td><td>Chefe</td><td>FCPE 101.1</td></tr>
+<tr><td>Núcleo</td><td>1</td><td>Chefe</td><td>FG-3</td></tr>
+<tr><td></td><td>4</td><td></td><td>FG-3</td></tr>
+</table>
 
 ..................................................................................................................................
 

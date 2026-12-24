@@ -21,7 +21,17 @@ O REITOR DA UNIVERSIDADE FEDERAL DE SERGIPE, no uso de suas atribuições legais
 
 **Art. 1º** - Homologar o resultado do Concurso Público de Provas e Títulos para Professor Efetivo do Departamento de Medicina/Campus Universitário Professor Antônio Garcia Filho, objeto do Edital nº 023/2023, publicado no D.O.U. em 17/11/2023, e no Correio de Sergipe em 21/11/2023, conforme informações que seguem:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Matérias de Ensino</p></td>      <td rowspan="1" colspan="1"><p>Todos os ciclos do curso de Medicina (sessões tutoriais, conferências, aulas em laboratórios, habilidades médicas e práticas de ensino na comunidade) com ênfase em Medicina da Família e Comunidade.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplinas</p></td>      <td rowspan="1" colspan="1"><p>Todos os ciclos do curso de Medicina (sessões tutoriais, conferências, aulas em laboratórios, habilidades médicas e práticas de ensino na comunidade)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Nível</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar - Nível I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regime de Trabalho</p></td>      <td rowspan="1" colspan="1"><p>40 (quarenta) horas semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Resultado Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ampla Concorrência</p></td>      <td rowspan="1" colspan="1"><p>1º LUGAR: AILANE MARIA PRADO REIS PASSOS- 64,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cotas (Lei nº 12.990/2014)</p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cotas (Decreto nº 3.298/1999)</p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Matérias de Ensino</td><td>Todos os ciclos do curso de Medicina (sessões tutoriais, conferências, aulas em laboratórios, habilidades médicas e práticas de ensino na comunidade) com ênfase em Medicina da Família e Comunidade.</td></tr>
+<tr><td>Disciplinas</td><td>Todos os ciclos do curso de Medicina (sessões tutoriais, conferências, aulas em laboratórios, habilidades médicas e práticas de ensino na comunidade)</td></tr>
+<tr><td>Cargo/Nível</td><td>Auxiliar - Nível I</td></tr>
+<tr><td>Regime de Trabalho</td><td>40 (quarenta) horas semanais</td></tr>
+<tr><td colspan="2">Resultado Final</td></tr>
+<tr><td>Ampla Concorrência</td><td>1º LUGAR: AILANE MARIA PRADO REIS PASSOS- 64,06</td></tr>
+<tr><td>Cotas (Lei nº 12.990/2014)</td><td>Nenhum candidato aprovado</td></tr>
+<tr><td>Cotas (Decreto nº 3.298/1999)</td><td>Nenhum candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** - Esta PORTARIA entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -35,4 +35,15 @@ Presidente da Comissão
 
 CALENDÁRIO PARA OS PROCESSOS SELETIVOS EXTEMPORÂNEOS 2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>PERÍODO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lançamento do Edital</p></td>      <td rowspan="1" colspan="1"><p>24/04/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrições</p></td>      <td rowspan="1" colspan="1"><p>08/05/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Confirmação da Inscrição</p></td>      <td rowspan="1" colspan="1"><p>15/05/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Provas</p></td>      <td rowspan="1" colspan="1"><p>Entre 28 e 30/05/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabarito Preliminar</p></td>      <td rowspan="1" colspan="1"><p>31/05 e 01/06/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo de Recursos</p></td>      <td rowspan="1" colspan="1"><p>05/06/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resposta de Recursos</p></td>      <td rowspan="1" colspan="1"><p>07 e 08/06/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Publicação da Classificação</p></td>      <td rowspan="1" colspan="1"><p>14/06/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>16 a 30/06/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Início das Aulas dos Programas</p></td>      <td rowspan="1" colspan="1"><p>01/07/2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | PERÍODO |
+| --- | --- |
+| Lançamento do Edital | 24/04/2023 |
+| Inscrições | 08/05/2023 |
+| Confirmação da Inscrição | 15/05/2023 |
+| Provas | Entre 28 e 30/05/2023 |
+| Gabarito Preliminar | 31/05 e 01/06/2023 |
+| Prazo de Recursos | 05/06/2023 |
+| Resposta de Recursos | 07 e 08/06/2023 |
+| Publicação da Classificação | 14/06/2023 |
+| Matrícula | 16 a 30/06/2023 |
+| Início das Aulas dos Programas | 01/07/2023 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41118/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41118/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41118"
-sha256_texto: "e52f8563b4356305563556ff7b8d08c3c9342738f1dfc7ad09672ee208050e81"
+sha256_texto: "6a01af582b17cd9f2d6d5a02070b643d720e2fa437238177947fbd4f471782d9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 42, de 16 de abril de 2013
@@ -25,7 +25,13 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO - II, no 
 
 **Art. 1º** Autorizar o fornecimento de 1.782 (Um mil setecentos e oitenta e dois) selos de controle, Código 982213, tipo Vinho Importação, Cor Amarela, para selagem no exterior, requerido no processo administrativo n° 18470.720675/2013-21, pela empresa GRENACHE IMPORTAÇÃO EXPORTAÇÃO E COMERCIO DE BEBIDAS E ALIMENTOS LTDA, CNPJ 09.025.005/0001-43, situada na Rua Gildásio Amado, n° 55 , SL 1609, Barra da Tijuca - Rio de janeiro RJ, CEP 22631-020, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob n° 07109-001, na categoria de Importador, de acordo com os seguintes elementos discriminados, marca comercial, características e quantidades:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>QUANTIDADE/ CAIXA </p>    </td>    <td>    <p>QUANT./GARRAFAS/VOLUME </p>    </td>   </tr>   <tr>    <td>    <p>Piorro Tinto Colheita </p>    </td>    <td>    <p>6 </p>    </td>    <td>    <p>840/750ml </p>    </td>   </tr>   <tr>    <td>    <p>Piorro Tinto Reserva </p>    </td>    <td>    <p>6 </p>    </td>    <td>    <p>468/750ml </p>    </td>   </tr>   <tr>    <td>    <p>Piorro Branco Colheita </p>    </td>    <td>    <p>6 </p>    </td>    <td>    <p>474/750ml </p>    </td>   </tr>   <tr>    <td colspan="3">    <p>                                                                                                 TOTAL 1.782 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>MARCA COMERCIAL</td><td>QUANTIDADE/ CAIXA</td><td>QUANT./GARRAFAS/VOLUME</td></tr>
+<tr><td>Piorro Tinto Colheita</td><td>6</td><td>840/750ml</td></tr>
+<tr><td>Piorro Tinto Reserva</td><td>6</td><td>468/750ml</td></tr>
+<tr><td>Piorro Branco Colheita</td><td>6</td><td>474/750ml</td></tr>
+<tr><td colspan="3">TOTAL 1.782</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação.
 

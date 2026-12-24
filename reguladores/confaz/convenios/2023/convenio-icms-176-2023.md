@@ -71,14 +71,29 @@ IV - outros critérios que considerar necessário para controle do parcelamento.
 
 ## ANEXO I
 
-<table><tbody><tr><td colspan="5"> <p><strong>PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS COMPOSTOS DE IMPOSTO E MULTA</strong></p> </td> </tr><tr><td> <p>ADESÃO</p> </td> <td> <p>PAGAMENTO        A VISTA</p> </td> <td> <p>DE 2 A 30</p> <p>PARCELAS</p> </td> <td> <p>DE 31 A 60</p> <p>PARCELAS</p> </td> <td> <p>DE 61 A 90</p> <p>PARCELAS</p> </td> </tr><tr><td> <p>De 06/12 a 28/12/2023</p> </td> <td> <p>100%</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> </tr><tr><td> <p>De 29/12 a 29/02/2024</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS COMPOSTOS DE IMPOSTO E MULTA</strong></td></tr>
+<tr><td>ADESÃO</td><td>PAGAMENTO A VISTA</td><td>DE 2 A 30<br>PARCELAS</td><td>DE 31 A 60<br>PARCELAS</td><td>DE 61 A 90<br>PARCELAS</td></tr>
+<tr><td>De 06/12 a 28/12/2023</td><td>100%</td><td>95%</td><td>90%</td><td>85%</td></tr>
+<tr><td>De 29/12 a 29/02/2024</td><td>95%</td><td>90%</td><td>85%</td><td>80%</td></tr>
+</table>
 
 ## ANEXO II
 
 Nova redação dada ao AnexoI II pelo Conv. ICMS 179/23, efeitos a partir de 07.12.23.
 
-<table><tbody><tr><td colspan="5"> <p>PERCENTUAIS DE REDUÇÃO APLICÁVEIS PARA DÉBITOS COMPOSTOS APENAS DE MULTA AUTÔNOMA</p> </td> </tr><tr><td> <p>ADESÃO</p> </td> <td> <p>PAGAMENTO</p> <p>A VISTA</p> </td> <td> <p>DE 2 A 30</p> <p>PARCELAS</p> </td> <td> <p>DE 31 A 60</p> <p>PARCELAS</p> </td> <td> <p>DE 61 A 90</p> <p>PARCELAS</p> </td> </tr><tr><td> <p>De 06/12 a 28/12/2023</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> </tr><tr><td> <p>De 29/12 a 29/02/2024</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>75%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5">PERCENTUAIS DE REDUÇÃO APLICÁVEIS PARA DÉBITOS COMPOSTOS APENAS DE MULTA AUTÔNOMA</td></tr>
+<tr><td>ADESÃO</td><td>PAGAMENTO<br>A VISTA</td><td>DE 2 A 30<br>PARCELAS</td><td>DE 31 A 60<br>PARCELAS</td><td>DE 61 A 90<br>PARCELAS</td></tr>
+<tr><td>De 06/12 a 28/12/2023</td><td>95%</td><td>90%</td><td>85%</td><td>80%</td></tr>
+<tr><td>De 29/12 a 29/02/2024</td><td>90%</td><td>85%</td><td>80%</td><td>75%</td></tr>
+</table>
 
 **Redação original do Anexo II, efeitos de 01.12.23 a 06.12.23.**
 
-<table><tbody><tr><td colspan="5"> <p>PERCENTUAIS DE REDUÇÃO DOS JUROS PARA DÉBITOS COMPOSTOS APENAS DE  MULTA</p> </td> </tr><tr><td> <p>ADESÃO</p> </td> <td> <p>PAGAMENTO</p> <p>A VISTA</p> </td> <td> <p>DE 2 A 30</p> <p>PARCELAS</p> </td> <td> <p>DE 31 A 60</p> <p>PARCELAS</p> </td> <td> <p>DE 61 A 90</p> <p>PARCELAS</p> </td> </tr><tr><td> <p>De 06/12 a 28/12/2023</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> </tr><tr><td> <p>De 29/12 a 29/02/2024</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>75%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5">PERCENTUAIS DE REDUÇÃO DOS JUROS PARA DÉBITOS COMPOSTOS APENAS DE MULTA</td></tr>
+<tr><td>ADESÃO</td><td>PAGAMENTO<br>A VISTA</td><td>DE 2 A 30<br>PARCELAS</td><td>DE 31 A 60<br>PARCELAS</td><td>DE 61 A 90<br>PARCELAS</td></tr>
+<tr><td>De 06/12 a 28/12/2023</td><td>95%</td><td>90%</td><td>85%</td><td>80%</td></tr>
+<tr><td>De 29/12 a 29/02/2024</td><td>90%</td><td>85%</td><td>80%</td><td>75%</td></tr>
+</table>

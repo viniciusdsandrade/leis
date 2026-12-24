@@ -27,7 +27,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 Art 1º Fica desabilitado o número de leitos de Cuidados Intermediários do hospital abaixo relacionado:
 
-<table><tr></tr><tr><td><p>CNES:</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>2080028</p></td><td><p>Hospital Municipal de Diadema HMD - Diadema/SP</p></td><td></td></tr><tr><td><p>Leito: 28.01</p></td><td></td><td><p>13</p></td></tr></table>
+| CNES: | Hospital | Nº leitos |
+| --- | --- | --- |
+| 2080028 | Hospital Municipal de Diadema HMD - Diadema/SP |  |
+| Leito: 28.01 |  | 13 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

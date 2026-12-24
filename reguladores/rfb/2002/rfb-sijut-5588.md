@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5588/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5588/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5588"
-sha256_texto: "96044c7758e1402038b9f7a6c23b2b83c73ae1ecf0b1cf06c63a4c2404febd94"
+sha256_texto: "d1328a52e7f2825e792d17a09d50b85ab24d69a214320e9b9777c62b2252d95a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Interpretativo Coana nº 5, de 23 de maio de 2002
@@ -27,6 +27,8 @@ Artigo único. O regime aduaneiro especial de exportação e importação de ben
 
 BEM NCM Traçador gráfico (plotter) térmico utilizado para registrar os dados de perfis de poços de petróleo e gás natural, obtidos nas operações de perfilagem feitas pelas unidades offshore de perfilagem. 8471.60.49
 
-<table>    <tbody><tr>     <td>     <p>BEM</p>     </td>          <td>     <p>NCM</p>     </td>           </tr>    <tr>     <td>     <p>Traçador gráfico     (plotter) térmico utilizado para registrar os dados de perfis de poços de     petróleo e gás natural, obtidos nas operações de perfilagem feitas pelas     unidades offshore de perfilagem.</p>     </td>          <td>     <p>8471.60.49</p>     </td>           </tr>   </tbody></table>
+| BEM | NCM |
+| --- | --- |
+| Traçador gráfico (plotter) térmico utilizado para registrar os dados de perfis de poços de petróleo e gás natural, obtidos nas operações de perfilagem feitas pelas unidades offshore de perfilagem. | 8471.60.49 |
 
 TEREZA CRISTINA GUIMARÃES FERREIRA

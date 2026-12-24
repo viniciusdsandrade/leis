@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47078/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47078/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47078"
-sha256_texto: "5171d140aecb8304fa22ecaa216b19d440665b7f45d7fd0970506ecdc8d85fcd"
+sha256_texto: "1e5fd4226079620d4117692d09623cb58a537a17b0f17ba2c3e0843ce23c3cac"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 66, de 17 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Nulidade do CNPJ abaixo relacionado, em razão de multiplicidade de inscrição:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>05.708.857/0001-84</p>    </td>    <td>    <p>DURIT METALURGIA PORTUGUESA    DO TUNGSTÊNIO</p>    </td>    <td>    <p>10166.728.157/2013-97</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 05.708.857/0001-84 | DURIT METALURGIA PORTUGUESA DO TUNGSTÊNIO | 10166.728.157/2013-97 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

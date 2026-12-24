@@ -31,4 +31,6 @@ Inácio Bento de Morais Júnior
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PROPONENTE</p></td><td><p>OBJETO</p></td><td><p>AGENTE FINANCEIRO</p></td><td><p>VALOR DE FINANCIAMENTO R$</p></td><td><p>MUNICÍPIOS BENEFICIADOS</p></td><td><p>PROCESSO SEI</p></td></tr><tr><td><p>Viação Mauá S/A</p></td><td><p>Aquisição de 35 ônibus</p></td><td><p>Banco Mercedes-Benz do Brasil S.A.</p></td><td><p>12.069.750,00</p></td><td><p>São Gonçalo - RJ</p></td><td><p>80140.000116/2018-11</p></td></tr></table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIOS BENEFICIADOS | PROCESSO SEI |
+| --- | --- | --- | --- | --- | --- |
+| Viação Mauá S/A | Aquisição de 35 ônibus | Banco Mercedes-Benz do Brasil S.A. | 12.069.750,00 | São Gonçalo - RJ | 80140.000116/2018-11 |

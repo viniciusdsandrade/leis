@@ -41,4 +41,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código do IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Nº Propostas SAIPS</p></td>      <td rowspan="1" colspan="1"><p>Tipo CAPS</p></td>      <td rowspan="1" colspan="1"><p>Parcela única</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430460</p></td>      <td rowspan="1" colspan="1"><p>Canoas</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>202259</p></td>      <td rowspan="1" colspan="1"><p>CAPS Infanto-juvenil</p></td>      <td rowspan="1" colspan="1"><p>R$ 30.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | Código do IBGE | Município | Gestão | Nº Propostas SAIPS | Tipo CAPS | Parcela única |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | 430460 | Canoas | Municipal | 202259 | CAPS Infanto-juvenil | R$ 30.000,00 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3781/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3781/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3781"
-sha256_texto: "92f8e27cc4383593e5672c1512b00ca2114024ff0e1fa9269b0ef0a0d61d92dd"
+sha256_texto: "833d4193119263644e96080afadaff0e54fea8b507a1b26b9777b7aa08cbc7ee"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosar nº 15, de 15 de fevereiro de 2001
@@ -27,6 +27,198 @@ O COORDENADOR-GERAL DO SISTEMA DE ARRECADAÇÃO E COBRANÇA, no uso de suas atri
 
 PERÍODO DO DE DARF FATO GERADOR VENCIMENTO ------------------------------------------------------------- 28 Imposto sobre Produtos Industrializados IPI - automóveis 0676 11 a 20/Fev/2001 IPI - todos os produtos, " com exceção de automóveis, bebidas e cigarros dos códigos 2402.20.00 e 2402.90.00 1097 28 Imposto de Renda das Pessoas Físicas Recolhimento mensal (Carnê Leão) 0190 Janeiro/2001 Ganhos de capital na " alienação de bens e direitos 4600 Ganhos líquidos em " operações em bolsa 6015 28 Imposto de Renda das Pessoas Jurídicas PJ obrigadas à apuração com base no lucro real Entidades Financeiras Balanço trimestral (2a quota) 1599 Outubro a Dezem- bro/2000 Estimativa mensal 2319 Janeiro/2001 Demais entidades Balanço trimestral (2a quota) 0220 Outubro a Dezem- bro/2000 Estimativa mensal 2362 Janeiro/2001 PJ não obrigadas à apuração com base no lucro real Optantes pela apuração com base no lucro real Balanço Trimestra (2a quota) 3373 Outubro a Dezem- bro/2000 Estimativa mensal 5993 Janeiro/2001 Lucro Presumido (2a quota) 2089 Outubro a Dezem- bro/2000 Lucro Arbitrado (2a quota) 5625 Outubro a Dezem- bro/2000 IRPJ - Lucro Inflacionário 3320 Janeiro/2001 IRPJ - Renda Variável 3317 Janeiro/2001 IRPJ - FINOR/Balanço Trimestral (2a quota) 1800 Outubro a Dezem- bro/2000 IRPJ - FINOR/Estimativa 6677 Janeiro/2001 IRPJ - FINAM/Balanço Trimestral (2a quota) 1825 Outubro a Dezem- bro/2000 IRPJ - FINAM/Estimativa 6692 Janeiro/2001 IRPJ - FUNRES/Balanço Trimestral (2a quota) 1838 Outubro a Dezem- bro/2000 IRPJ - FUNRES/Estimativa 6704 Janeiro/2001 28 Contribuição Social sobre o Lucro Líquido PJ que apuram o IRPJ com base no lucro real Entidades Financeiras Balanço trimestral (2a quota) 2030 Outubro a Dezem- bro/2000 Estimativa mensal 2469 Janeiro/2001 Demais entidades Balanço trimestral (2a quota) 6012 Outubro a Dezem- bro/2000 Estimativa mensal 2484 Janeiro/2001 PJ que apuram o IRPJ com base no lucro presumido ou arbitrado (2a quota) 2372 Outubro a Dezem- bro/2000 28 Programa de Recuperação Fiscal - REFIS REFIS - Parcelamento vinculado à receita bruta 9100 Diversos REFIS - Parcelamento alternativo 9222 " REFIS - ITR/Exercícios até 1996 9113 " REFIS - ITR/Exercícios a partir de 1997 9126 " -------------------------------------------------------------
 
-<table>        <tbody>          <tr>            <td>              <div>                -------------------------------------------------------------              </div>              <div>                   DATA    TRIBUTO S/CONTRIBUIÇÕES   CÓDIGO     PERÍODO  DO              </div>              <div>                    DE                                DARF     FATO GERADOR              </div>              <div>                VENCIMENTO              </div>              <div>                -------------------------------------------------------------              </div>              <div>                 28        Imposto sobre Produtos              </div>              <div>                           Industrializados              </div>              <div>                           IPI - automóveis            0676  11 a 20/Fev/2001              </div>              <div>                           IPI - todos os produtos,                "              </div>              <div>                           com exceção de automóveis,              </div>              <div>                           bebidas e cigarros dos              </div>              <div>                           códigos 2402.20.00 e              </div>              <div>                           2402.90.00                  1097              </div>              <div>                 28        Imposto de Renda das              </div>              <div>                           Pessoas Físicas              </div>              <div>                           Recolhimento mensal              </div>              <div>                           (Carnê Leão)                0190       Janeiro/2001              </div>              <div>                           Ganhos de capital na                       "              </div>              <div>                           alienação de bens e              </div>              <div>                           direitos                    4600              </div>              <div>                           Ganhos líquidos em                         "              </div>              <div>                           operações em bolsa          6015              </div>              <div>                 28        Imposto de Renda das              </div>              <div>                           Pessoas Jurídicas              </div>              <div>                           PJ obrigadas à apura-              </div>              <div>                           ção com base no lucro              </div>              <div>                           real              </div>              <div>                           Entidades Financeiras              </div>              <div>                           Balanço trimestral              </div>              <div>                           (2a quota)                  1599   Outubro a Dezem-              </div>              <div>                                                                   bro/2000              </div>              <div>                           Estimativa mensal           2319      Janeiro/2001              </div>              <div>                           Demais entidades              </div>              <div>                           Balanço trimestral              </div>              <div>                           (2a quota)                  0220   Outubro a  Dezem-              </div>              <div>                                                                   bro/2000              </div>              <div>                           Estimativa mensal           2362      Janeiro/2001              </div>              <div>                           PJ não obrigadas à              </div>              <div>                           apuração com base no              </div>              <div>                           lucro real              </div>              <div>                           Optantes pela apuração              </div>              <div>                           com base no lucro              </div>              <div>                           real              </div>              <div>                           Balanço Trimestra              </div>              <div>                           (2a quota)                  3373   Outubro a Dezem-              </div>              <div>                                                                   bro/2000              </div>              <div>                           Estimativa mensal           5993      Janeiro/2001              </div>              <div>                           Lucro Presumido              </div>              <div>                           (2a quota)                  2089   Outubro a Dezem-              </div>              <div>                                                                   bro/2000              </div>              <div>                           Lucro Arbitrado              </div>              <div>                           (2a quota)                  5625   Outubro a Dezem-              </div>              <div>                                                                   bro/2000              </div>              <div>                           IRPJ - Lucro Inflacionário  3320      Janeiro/2001              </div>              <div>                           IRPJ - Renda Variável       3317      Janeiro/2001              </div>              <div>                           IRPJ - FINOR/Balanço              </div>              <div>                           Trimestral (2a quota)       1800   Outubro a  Dezem-              </div>              <div>                                                                   bro/2000              </div>              <div>                           IRPJ - FINOR/Estimativa     6677      Janeiro/2001              </div>              <div>                           IRPJ - FINAM/Balanço              </div>              <div>                           Trimestral (2a quota)       1825   Outubro a Dezem-              </div>              <div>                                                                   bro/2000              </div>              <div>                           IRPJ - FINAM/Estimativa     6692      Janeiro/2001              </div>              <div>                           IRPJ - FUNRES/Balanço              </div>              <div>                           Trimestral (2a quota)       1838   Outubro a Dezem-              </div>              <div>                                                                   bro/2000              </div>              <div>                           IRPJ - FUNRES/Estimativa    6704      Janeiro/2001              </div>              <div>                 28        Contribuição Social sobre              </div>              <div>                           o Lucro Líquido              </div>              <div>                           PJ que apuram o IRPJ com              </div>              <div>                           base no lucro real              </div>              <div>                           Entidades Financeiras              </div>              <div>                           Balanço trimestral              </div>              <div>                           (2a quota)                  2030   Outubro a Dezem-              </div>              <div>                                                                   bro/2000              </div>              <div>                           Estimativa mensal           2469      Janeiro/2001              </div>              <div>                           Demais entidades              </div>              <div>                           Balanço trimestral              </div>              <div>                           (2a quota)                  6012   Outubro a  Dezem-              </div>              <div>                                                                   bro/2000              </div>              <div>                           Estimativa mensal           2484      Janeiro/2001              </div>              <div>                           PJ que apuram o IRPJ              </div>              <div>                           com base no lucro pre-              </div>              <div>                           sumido ou arbitrado              </div>              <div>                           (2a quota)                  2372   Outubro a Dezem-              </div>              <div>                                                                   bro/2000              </div>              <div>                 28       Programa de Recuperação              </div>              <div>                          Fiscal - REFIS              </div>              <div>                          REFIS - Parcelamento vin-              </div>              <div>                          culado à receita bruta       9100      Diversos              </div>              <div>                          REFIS - Parcelamento              </div>              <div>                          alternativo                  9222         "              </div>              <div>                          REFIS - ITR/Exercícios              </div>              <div>                          até 1996                     9113         "              </div>              <div>                          REFIS - ITR/Exercícios a              </div>              <div>                          partir de 1997               9126          "              </div>              <div>                -------------------------------------------------------------              </div>            </td>          </tr>        </tbody>      </table>
+-------------------------------------------------------------
+
+DATA TRIBUTO S/CONTRIBUIÇÕES CÓDIGO PERÍODO DO
+
+DE DARF FATO GERADOR
+
+VENCIMENTO
+
+-------------------------------------------------------------
+
+28 Imposto sobre Produtos
+
+Industrializados
+
+IPI - automóveis 0676 11 a 20/Fev/2001
+
+IPI - todos os produtos, "
+
+com exceção de automóveis,
+
+bebidas e cigarros dos
+
+códigos 2402.20.00 e
+
+2402.90.00 1097
+
+28 Imposto de Renda das
+
+Pessoas Físicas
+
+Recolhimento mensal
+
+(Carnê Leão) 0190 Janeiro/2001
+
+Ganhos de capital na "
+
+alienação de bens e
+
+direitos 4600
+
+Ganhos líquidos em "
+
+operações em bolsa 6015
+
+28 Imposto de Renda das
+
+Pessoas Jurídicas
+
+PJ obrigadas à apura-
+
+ção com base no lucro
+
+real
+
+Entidades Financeiras
+
+Balanço trimestral
+
+(2a quota) 1599 Outubro a Dezem-
+
+bro/2000
+
+Estimativa mensal 2319 Janeiro/2001
+
+Demais entidades
+
+Balanço trimestral
+
+(2a quota) 0220 Outubro a Dezem-
+
+bro/2000
+
+Estimativa mensal 2362 Janeiro/2001
+
+PJ não obrigadas à
+
+apuração com base no
+
+lucro real
+
+Optantes pela apuração
+
+com base no lucro
+
+real
+
+Balanço Trimestra
+
+(2a quota) 3373 Outubro a Dezem-
+
+bro/2000
+
+Estimativa mensal 5993 Janeiro/2001
+
+Lucro Presumido
+
+(2a quota) 2089 Outubro a Dezem-
+
+bro/2000
+
+Lucro Arbitrado
+
+(2a quota) 5625 Outubro a Dezem-
+
+bro/2000
+
+IRPJ - Lucro Inflacionário 3320 Janeiro/2001
+
+IRPJ - Renda Variável 3317 Janeiro/2001
+
+IRPJ - FINOR/Balanço
+
+Trimestral (2a quota) 1800 Outubro a Dezem-
+
+bro/2000
+
+IRPJ - FINOR/Estimativa 6677 Janeiro/2001
+
+IRPJ - FINAM/Balanço
+
+Trimestral (2a quota) 1825 Outubro a Dezem-
+
+bro/2000
+
+IRPJ - FINAM/Estimativa 6692 Janeiro/2001
+
+IRPJ - FUNRES/Balanço
+
+Trimestral (2a quota) 1838 Outubro a Dezem-
+
+bro/2000
+
+IRPJ - FUNRES/Estimativa 6704 Janeiro/2001
+
+28 Contribuição Social sobre
+
+o Lucro Líquido
+
+PJ que apuram o IRPJ com
+
+base no lucro real
+
+Entidades Financeiras
+
+Balanço trimestral
+
+(2a quota) 2030 Outubro a Dezem-
+
+bro/2000
+
+Estimativa mensal 2469 Janeiro/2001
+
+Demais entidades
+
+Balanço trimestral
+
+(2a quota) 6012 Outubro a Dezem-
+
+bro/2000
+
+Estimativa mensal 2484 Janeiro/2001
+
+PJ que apuram o IRPJ
+
+com base no lucro pre-
+
+sumido ou arbitrado
+
+(2a quota) 2372 Outubro a Dezem-
+
+bro/2000
+
+28 Programa de Recuperação
+
+Fiscal - REFIS
+
+REFIS - Parcelamento vin-
+
+culado à receita bruta 9100 Diversos
+
+REFIS - Parcelamento
+
+alternativo 9222 "
+
+REFIS - ITR/Exercícios
+
+até 1996 9113 "
+
+REFIS - ITR/Exercícios a
+
+partir de 1997 9126 "
+
+-------------------------------------------------------------
 
 MICHIAKI HASHIMURA

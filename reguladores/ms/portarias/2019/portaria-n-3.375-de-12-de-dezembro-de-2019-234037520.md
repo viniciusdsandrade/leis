@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Município de Jataí/GO na Propos
 
 **Art. 1º** Ficam habilitados leitos da Unidade de Terapia Intensiva - UTI Adulto Tipo II, do estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>GO</p></td><td><p>521190</p></td><td><p>JATAÍ</p></td><td><p>HOSPITAL DAS CLINICAS DR SERAFIM DE CARVALHO</p></td><td><p>2535556</p></td><td><p>MUNICIPAL</p></td><td><p>91154</p></td><td><p>UTI ADULTO TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>4</p></td><td><p>10</p></td><td><p>559.144,96</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | 521190 | JATAÍ | HOSPITAL DAS CLINICAS DR SERAFIM DE CARVALHO | 2535556 | MUNICIPAL | 91154 | UTI ADULTO TIPO II | 26.01 - UTI II ADULTO | 4 | 10 | 559.144,96 |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde - SAES/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação GM/MS nº 3, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JULIA ESTELA WILLRICH BOELL</p></td>      <td rowspan="1" colspan="1"><p>8,81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>SAMARA ELIANE RABELO SUPLICI</p></td>      <td rowspan="1" colspan="1"><p>8,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>CAROLINE CECHINEL PEITER</p></td>      <td rowspan="1" colspan="1"><p>8,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>LUCIANA BIHAIN HAGEMANN DE MALFUSSI</p></td>      <td rowspan="1" colspan="1"><p>8,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>CAMILA DALCÓL</p></td>      <td rowspan="1" colspan="1"><p>7,56</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | JULIA ESTELA WILLRICH BOELL | 8,81 |
+| 2º | SAMARA ELIANE RABELO SUPLICI | 8,59 |
+| 3º | CAROLINE CECHINEL PEITER | 8,54 |
+| 4º | LUCIANA BIHAIN HAGEMANN DE MALFUSSI | 8,22 |
+| 5º | CAMILA DALCÓL | 7,56 |
 
 Lista de Pessoas com Deficiência:
 

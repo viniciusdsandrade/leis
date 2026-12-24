@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48943/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48943/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48943"
-sha256_texto: "69c3533cfff328ffcab47318173eaa4370d71188984fcc1c1d932c896f26ef4b"
+sha256_texto: "05815e293dd4ba733d642bf27c219678a526babb1cf7b3c4a103df5bddc87661"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 20, de 30 de dezembro de 2013
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE SUBSTITUTO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO 
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>Caroline Souza Pereira</p>    </td>    <td>    <p>026.427.110-64</p>    </td>    <td>    <p>11050.722050/2013-03</p>    </td>   </tr>   <tr>    <td>    <p>Liziane Roll Madruga</p>    </td>    <td>    <p>012.561.480-24</p>    </td>    <td>    <p>11050.721774/2013-21</p>    </td>   </tr>   <tr>    <td>    <p>Pablo Gomes Puccinelli de Lima</p>    </td>    <td>    <p>020.912.510-11</p>    </td>    <td>    <p>11050.722052/2013-94</p>    </td>   </tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Caroline Souza Pereira | 026.427.110-64 | 11050.722050/2013-03 |
+| Liziane Roll Madruga | 012.561.480-24 | 11050.721774/2013-21 |
+| Pablo Gomes Puccinelli de Lima | 020.912.510-11 | 11050.722052/2013-94 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51620/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51620/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51620"
-sha256_texto: "7f9d3a6c0f0d180a6e8451e89a5051c63ca1debc024c2b3b5208f356074e8f47"
+sha256_texto: "96d3480c0cec63cdb2e9f6387dc669049ce13c1147160e0e553284765d68739d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 18, de 8 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PIRACICABA/SP, no uso das atribuiçõ
 
 **Art. 1º** Incluída no Registro de Ajudantes de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO Nº</p>    </td>   </tr>   <tr>    <td>    <p>ANTHONY VINICIUS FLORIANO SILVA</p>    </td>    <td>    <p>337.045.568-40</p>    </td>    <td>    <p>13888.720887/2014-73</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| ANTHONY VINICIUS FLORIANO SILVA | 337.045.568-40 | 13888.720887/2014-73 |
 
 **Art. 2º** Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

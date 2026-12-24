@@ -31,6 +31,8 @@ CÓRNEA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 02 PR 08</p></td></tr><tr><td><p>II - membro: Fernanda Clivati da Silva Camilo, oftalmologista, CRM 30029.</p></td></tr></table>
+I - Nº do SNT 1 11 02 PR 08
+
+II - membro: Fernanda Clivati da Silva Camilo, oftalmologista, CRM 30029.
 
 FRANCISCO DE ASSIS FIGUEIREDO

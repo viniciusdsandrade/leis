@@ -21,6 +21,13 @@ O MINISTRO DE ESTADO DO ESPORTE SUBSTITUTO, no uso de suas atribuições legais,
 
 Antecipar os prazos constantes dos itens IV e VI do cronograma constante da Subcláusula 10.1 do Edital nº 01, de 14 de março de 2024, bem como do Edital de Retificação nº 1 de 2024, para seleção de atletas a serem beneficiados pelo Programa Bolsa-Atleta, passando a vigorar os seguintes prazos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="1"><p>Etapas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>18/03 a 08/04/2024</p></td>      <td rowspan="1" colspan="1"><p>Inscrição online</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>18/03 a 08/04/2024</p></td>      <td rowspan="1" colspan="1"><p>Envio de documentos comprobatórios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Até 30 dias (da primeira notificação*)</p></td>      <td rowspan="1" colspan="1"><p>Complementação de documentos Comprobatórios (se for o caso)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>21/05 a 28/05/2024</p></td>      <td rowspan="1" colspan="1"><p>Publicação da lista dos contemplados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>Até 10 dias (nos termos da Cláusula Nona)</p></td>      <td rowspan="1" colspan="1"><p>Recursos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI</p></td>      <td rowspan="1" colspan="1"><p>14/06/2024</p></td>      <td rowspan="1" colspan="1"><p>Publicação da lista de atletas que tiverem o recurso deferido</p></td>     </tr>    </tbody>   </table>
+|  | Prazos | Etapas |
+| --- | --- | --- |
+| I | 18/03 a 08/04/2024 | Inscrição online |
+| II | 18/03 a 08/04/2024 | Envio de documentos comprobatórios |
+| III | Até 30 dias (da primeira notificação\*) | Complementação de documentos Comprobatórios (se for o caso) |
+| IV | 21/05 a 28/05/2024 | Publicação da lista dos contemplados |
+| V | Até 10 dias (nos termos da Cláusula Nona) | Recursos |
+| VI | 14/06/2024 | Publicação da lista de atletas que tiverem o recurso deferido |
 
 DIEGO GALDINO DE ARAUJO

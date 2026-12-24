@@ -23,7 +23,9 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Fica incluído no Anexo III da Resolução nº 125, de 15 de dezembro de 2016, da Câmara de Comércio Exterior, o produto conforme descrição e alíquota a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8523.51.10</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Cartões de memória ("memory cards")</p></td>      <td rowspan="1" colspan="1"><p>14,4</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Descrição | Alíquota (%) |
+| --- | --- | --- | --- |
+| 8523.51.10 | - | Cartões de memória ("memory cards") | 14,4 |
 
 **Art. 2º** Esta Resolução entra em vigor dez dias após a data de sua publicação.
 

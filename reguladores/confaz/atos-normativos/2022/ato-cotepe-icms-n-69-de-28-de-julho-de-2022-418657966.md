@@ -27,7 +27,10 @@ CONSIDERANDO os valores da média móvel dos preços médios praticados ao consu
 
 **Art. 1º** Os itens 8 e 22 do Ato COTEPE/ICMS nº 62, de 22 de julho de 2022, referentes aos Estados do Espírito Santo e Roraima, passam a vigorar com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>DIESEL S10 (R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>ÓLEO DIESEL (R$/ litro)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>*3,9718</p></td>      <td rowspan="1" colspan="1"><p>*3,8626</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>*4,1634</p></td>      <td rowspan="1" colspan="1"><p>*4,1103</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | DIESEL S10 (R$/ litro) | ÓLEO DIESEL (R$/ litro) |
+| --- | --- | --- | --- |
+| 8 | ES | \*3,9718 | \*3,8626 |
+| 22 | RR | \*4,1634 | \*4,1103 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

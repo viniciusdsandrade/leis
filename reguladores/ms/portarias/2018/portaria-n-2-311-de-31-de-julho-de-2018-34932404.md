@@ -37,7 +37,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitado como Unidade de Mamografia Móvel, código 32.01, o estabelecimento a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td></tr><tr><td><p>RN</p></td><td><p>Natal</p></td><td><p>Municipal</p></td><td><p>7663242</p></td><td><p>GRUPO REVIVER NATAL</p></td></tr></table>
+| UF | Município | Gestão | CNES | Estabelecimento |
+| --- | --- | --- | --- | --- |
+| RN | Natal | Municipal | 7663242 | GRUPO REVIVER NATAL |
 
 **Art. 2º** Ficam estabelecidos recursos financeiros do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 55.818,66 (cinquenta e cinco mil, oitocentos e dezoito reais e sessenta e seis centavos) a serem incorporados ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar-MAC do Estado do Rio Grande do Norte e Município de Natal.
 

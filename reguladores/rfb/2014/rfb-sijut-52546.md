@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52546/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52546/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52546"
-sha256_texto: "ef9ca84159c3f59e086d7527c35a663e59d5d6ee342c4cabcac3126c224bf116"
+sha256_texto: "3120eedc07ff231a8e39f48f04582a37c3036292fe839c2ddbe43b4acf0c3f05"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 59, de 16 de maio de 2014
@@ -25,7 +25,19 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 **Art. 1º** Fica autorizado o fornecimento de 4.680 (quatro mil seiscentos e oitenta) selos de controle de Vinho Amarelo ao estabelecimento importador Layoanny Importadora Ltda, inscrito no CNPJ sob nº 15.803.934/0001-39 e Registro Especial de Importador nº 10106/417, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Sandra Mabel Ponce, localizado em Jujuy 2283 (8332) – General Roca RN – Argentina:
 
-<table>   <tr>    <td>    <p>Descrição do Produto</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Capacidade</p>    </td>    <td>    <p>Safra</p>    </td>    <td>    <p>Graduação Alcoólica</p>    </td>    <td>    <p>Unidades Importadas</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Fino Espumante Demi Sec</p>    </td>    <td>    <p>Miras Cosecha</p>    </td>    <td>    <p>750ml</p>    </td>    <td>    <p>2013</p>    </td>    <td>    <p>12,5%</p>    </td>    <td>    <p>180</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino</p>    </td>    <td>    <p>Miras By Marcelo Miras</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2010</p>    </td>    <td>    <p>14,5%</p>    </td>    <td>    <p>120</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Cabernet Franc</p>    </td>    <td>    <p>Miras By Marcelo Miras</p>    </td>    <td>    <p>750 ML</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>14,5%</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>Vinho  Tinto    Seco Fino Malbec</p>    </td>    <td>    <p>Miras By Marcelo Miras</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>14%</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Merlot</p>    </td>    <td>    <p>Miras By Marcelo Miras</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>14,5%</p>    </td>    <td>    <p>180</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Pinot Noir</p>    </td>    <td>    <p>Miras By Marcelo Miras</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2012</p>    </td>    <td>    <p>14,5%</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Fino Chardonnay</p>    </td>    <td>    <p>Miras Jovem</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2013</p>    </td>    <td>    <p>13,5%</p>    </td>    <td>    <p>600</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Rosado Seco Fino Malbec </p>    </td>    <td>    <p>Miras Jovem</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2014</p>    </td>    <td>    <p>13%</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Malbec</p>    </td>    <td>    <p>Miras Jovem</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>14%</p>    </td>    <td>    <p>600</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Merlot</p>    </td>    <td>    <p>Miras Jovem</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>14%</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Pinot Noir</p>    </td>    <td>    <p>Miras Jovem</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2013</p>    </td>    <td>    <p>13,5%</p>    </td>    <td>    <p>1.500</p>    </td>   </tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco Fino Espumante Demi Sec | Miras Cosecha | 750ml | 2013 | 12,5% | 180 |
+| Vinho Tinto Seco Fino | Miras By Marcelo Miras | 750 ml | 2010 | 14,5% | 120 |
+| Vinho Tinto Seco Fino Cabernet Franc | Miras By Marcelo Miras | 750 ML | 2011 | 14,5% | 300 |
+| Vinho Tinto Seco Fino Malbec | Miras By Marcelo Miras | 750 ml | 2011 | 14% | 300 |
+| Vinho Tinto Seco Fino Merlot | Miras By Marcelo Miras | 750 ml | 2011 | 14,5% | 180 |
+| Vinho Tinto Seco Fino Pinot Noir | Miras By Marcelo Miras | 750 ml | 2012 | 14,5% | 300 |
+| Vinho Branco Seco Fino Chardonnay | Miras Jovem | 750 ml | 2013 | 13,5% | 600 |
+| Vinho Rosado Seco Fino Malbec | Miras Jovem | 750 ml | 2014 | 13% | 300 |
+| Vinho Tinto Seco Fino Malbec | Miras Jovem | 750 ml | 2011 | 14% | 600 |
+| Vinho Tinto Seco Fino Merlot | Miras Jovem | 750 ml | 2011 | 14% | 300 |
+| Vinho Tinto Seco Fino Pinot Noir | Miras Jovem | 750 ml | 2013 | 13,5% | 1.500 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47633/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47633/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47633"
-sha256_texto: "49835077a6ea6c3791dea0ab563377d85ca268e97829b6626f2d8d5a811193a7"
+sha256_texto: "54058c1b85cf5dab126ad57a3275b70c25b42f1498d76c9ba4058620aeeb96c7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LAG nº 19, de 6 de novembro de 2013
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPFs e CNPJs das pessoas físicas e jurídicas excluídas
 
-<table>   <tr>    <td>    <p>83.750.968/0001-62 </p>    </td>    <td>    <p>80.457.500/0001-96 </p>    </td>   </tr>   <tr>    <td>    <p>82.871.195/0001-00 </p>    </td>    <td>    <p>85.369.270/0001-27 </p>    </td>   </tr>   <tr>    <td colspan="2">    <p>223.977.959-49 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>83.750.968/0001-62</td><td>80.457.500/0001-96</td></tr>
+<tr><td>82.871.195/0001-00</td><td>85.369.270/0001-27</td></tr>
+<tr><td colspan="2">223.977.959-49</td></tr>
+</table>

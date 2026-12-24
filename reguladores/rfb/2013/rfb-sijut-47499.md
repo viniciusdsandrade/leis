@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47499/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47499/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47499"
-sha256_texto: "4dba62466f78838693e130375975f8c2456654e38b52d56e8028604da529b544"
+sha256_texto: "0aee0d845eba3ac4bb3b159ef006f08e5326b8ac0747b05de622e77787eeab17"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 133, de 1º de novembro de 2013
@@ -25,7 +25,12 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 22 e 39, inciso I, da Instrução Normativa RFB nº 1.183, em virtude de não terem sido localizadas em seus respectivos domicílios tributários:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO </p>    </td>    <td>    <p>INSCRIÇÃO CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>12448.729516/2012-10 </p>    </td>    <td>    <p>73.746.034/0001-01 </p>    </td>    <td>    <p>CILADA COMÉRCIO DE ALIMENTOS    LTDA. </p>    </td>   </tr>   <tr>    <td>    <p>12448.725320/2013-29 </p>    </td>    <td>    <p>07.047.721/0001-04 </p>    </td>    <td>    <p>JP 21 PAPÉIS ESPECIAIS    NACIONAIS E IMPORTADOS LTDA. </p>    </td>   </tr>   <tr>    <td>    <p>11707.720732/2013-10 </p>    </td>    <td>    <p>02.835.021/0001-52 </p>    </td>    <td>    <p>SHAMPOO CABELEREIROS LTDA. -    ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.728089/2013-25 </p>    </td>    <td>    <p>04.034.740/0001-08 </p>    </td>    <td>    <p>ACRE REPRESENTAÇÃO DO    GOVERNO EM RIO DE JANEIRO </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 12448.729516/2012-10 | 73.746.034/0001-01 | CILADA COMÉRCIO DE ALIMENTOS LTDA. |
+| 12448.725320/2013-29 | 07.047.721/0001-04 | JP 21 PAPÉIS ESPECIAIS NACIONAIS E IMPORTADOS LTDA. |
+| 11707.720732/2013-10 | 02.835.021/0001-52 | SHAMPOO CABELEREIROS LTDA. - ME |
+| 12448.728089/2013-25 | 04.034.740/0001-08 | ACRE REPRESENTAÇÃO DO GOVERNO EM RIO DE JANEIRO |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

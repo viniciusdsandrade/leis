@@ -19,18 +19,82 @@ PORTARIA CPCIND/SENAJUS/MJSP Nº 840, DE 22 DE JUNHO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Filme: CARRO REI (Brasil - 2021)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): Aroma Filmes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Renata Pinheiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): BOULEVARD FILMES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Ficção Científica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 21 (vinte e uma) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Violência , Nudez e Conteúdo Sexual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.000996/2022-08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: BOULEVARD FILMES LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDUARDO DE ARAÚJO NEPOMUCENO</p></td>     </tr>    </tbody>   </table>
+Filme: CARRO REI (Brasil - 2021)
+
+Produtor(es): Aroma Filmes
+
+Diretor(es): Renata Pinheiro
+
+Distribuidor(es): BOULEVARD FILMES
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Ficção Científica
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Recomenda-se sua exibição a partir das 21 (vinte e uma) horas, quando apresentado em TV aberta
+
+Contém: Violência , Nudez e Conteúdo Sexual
+
+Processo: 08017.000996/2022-08
+
+Requerente: BOULEVARD FILMES LTDA
+
+EDUARDO DE ARAÚJO NEPOMUCENO
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 841, DE 22 DE JUNHO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Filme: O TRUQUE DA GALINHA (FEATHERS, França / Grécia / Holanda / Egito - 2021)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): Juliette Lepoutre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Omar El Zohairy</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): IMOVISION - TAG CULTURAL DISTRIBUIDORA DE FILMES LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: livre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Drama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 22 (vinte e duas) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Violência , Drogas Lícitas e Temas Sensíveis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001081/2022-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: IMOVISION - TAG CULTURAL DISTRIBUIDORA DE FILMES LTDA.</p><p>EDUARDO DE ARAÚJO NEPOMUCENO</p></td>     </tr>    </tbody>   </table>
+Filme: O TRUQUE DA GALINHA (FEATHERS, França / Grécia / Holanda / Egito - 2021)
+
+Produtor(es): Juliette Lepoutre
+
+Diretor(es): Omar El Zohairy
+
+Distribuidor(es): IMOVISION - TAG CULTURAL DISTRIBUIDORA DE FILMES LTDA
+
+Classificação Pretendida: livre
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Recomenda-se sua exibição a partir das 22 (vinte e duas) horas, quando apresentado em TV aberta
+
+Contém: Violência , Drogas Lícitas e Temas Sensíveis
+
+Processo: 08017.001081/2022-10
+
+Requerente: IMOVISION - TAG CULTURAL DISTRIBUIDORA DE FILMES LTDA.
+
+EDUARDO DE ARAÚJO NEPOMUCENO
 
 PORTARIA CPCIND/SENAJUS/MJSP Nº 842, DE 22 DE JUNHO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Filme: SUJEITO OCULTO (Brasil - 2021)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): Cereja Filmes/Urso Filmes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Leo Falção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): Lume Filmes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Drama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Drogas Lícitas e Linguagem Imprópria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.001120/2022-71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: FREDERICO DA CRUZ MACHADO - ME</p></td>     </tr>    </tbody>   </table>
+Filme: SUJEITO OCULTO (Brasil - 2021)
+
+Produtor(es): Cereja Filmes/Urso Filmes
+
+Diretor(es): Leo Falção
+
+Distribuidor(es): Lume Filmes
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta
+
+Contém: Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08017.001120/2022-71
+
+Requerente: FREDERICO DA CRUZ MACHADO - ME
 
 EDUARDO DE ARAÚJO NEPOMUCENO

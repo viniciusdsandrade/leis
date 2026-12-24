@@ -47,4 +47,8 @@ EDUARDO PAZUELLO
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>Unidade</p></td><td rowspan="1" colspan="1"><p>Gestão</p></td><td rowspan="1" colspan="1"><p>Média de adolescentes</p></td><td rowspan="1" colspan="1"><p>Valor mensal por Unidade</p></td><td rowspan="1" colspan="1"><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p><p>PR</p><p></p></td><td rowspan="1" colspan="1"><p></p><p>Londrina</p><p></p><p></p></td><td rowspan="1" colspan="1"><p>Semiliberdade</p></td><td rowspan="1" colspan="1"><p>Municipal</p><p></p></td><td rowspan="1" colspan="1"><p>48</p></td><td rowspan="1" colspan="1"><p>R$ 3.208,50</p></td><td rowspan="1" colspan="1"><p></p><p>R$ 24.598,50</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>CENSE I</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>420</p></td><td rowspan="1" colspan="1"><p>R$ 10.695,00</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>CENSE II</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>124</p></td><td rowspan="1" colspan="1"><p>R$ 10.695,00</p></td><td rowspan="1" colspan="1"></td></tr></table>
+| UF | Município | Unidade | Gestão | Média de adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | Londrina | Semiliberdade | Municipal | 48 | R$ 3.208,50 | R$ 24.598,50 |
+|  |  | CENSE I |  | 420 | R$ 10.695,00 |  |
+|  |  | CENSE II |  | 124 | R$ 10.695,00 |  |

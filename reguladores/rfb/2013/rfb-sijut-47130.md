@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47130/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47130/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47130"
-sha256_texto: "b958c00ce17aa264501750db58c3a8f92fbaa41b13320f17c43be548986daef8"
+sha256_texto: "eb7d56f71863b74390fb499efe56e74a15f013600bd4680b5971a9462a112326"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 9, de 18 de outubro de 2013
@@ -37,4 +37,19 @@ WILSON KAZUMI NAKAYAMA
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>07.810.597/0001-89 </p>    </td>    <td>    <p>ROUGE BOOST KASTEEL </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.70.00 </p>    </td>    <td>    <p>R </p>    </td>   </tr>   <tr>    <td>    <p>59.190.876/0001-90 </p>    </td>    <td>    <p>MACARULA </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>59.190.876/0001-90 </p>    </td>    <td>    <p>COQUETEL SABOR CAFÉ NOVA    ENGE-NHOCA </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>59.190.876/0001-90 </p>    </td>    <td>    <p>COQUTEL DE CHOCOLATE NOVA    ENGE-NHOCA </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>59.190.876/0001-90 </p>    </td>    <td>    <p>COQUETEL COM SABOR DE MILHO    NO-VA ENGENHOCA </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>59.190.876/0001-90 </p>    </td>    <td>    <p>COQUETEL SABOR MAÇA VERDE    NOVA ENGENHOCA </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>59.190.876/0001-90 </p>    </td>    <td>    <p>COQUETEL ALCOÓLICO NOVA ENGENHOCA    </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>61.153.169/0002-57 </p>    </td>    <td>    <p>AZUMA KIRIN NAMA </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>61.153.169/0002-57 </p>    </td>    <td>    <p>AZUMA KIRIN DOURADO - RD </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>P </p>    </td>   </tr>   <tr>    <td>    <p>61.153.169/0002-57 </p>    </td>    <td>    <p>AZUMA KIRIN DOURADO - RD </p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>61.153.169/0002-57 </p>    </td>    <td>    <p>AZUMA KIRIN CHEFF </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>J </p>    </td>   </tr>   <tr>    <td>    <p>62.166.848/0005-76 </p>    </td>    <td>    <p>BELL'S </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.30.20 </p>    </td>    <td>    <p>T </p>    </td>   </tr>   <tr>    <td>    <p>62.166.848/0005-76 </p>    </td>    <td>    <p>SMIRNOFF ICE </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 Ex 02 </p>    </td>    <td>    <p>E </p>    </td>   </tr>   <tr>    <td>    <p>62.166.848/0005-76 </p>    </td>    <td>    <p>SMIRNOFF ICE GREEN APPLE </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 Ex 02 </p>    </td>    <td>    <p>E </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 07.810.597/0001-89 | ROUGE BOOST KASTEEL | De 671ml até 1000ml | 2208.70.00 | R |
+| 59.190.876/0001-90 | MACARULA | De 181ml até 375ml | 2208.90.00 | H |
+| 59.190.876/0001-90 | COQUETEL SABOR CAFÉ NOVA ENGE-NHOCA | De 181ml até 375ml | 2208.90.00 | H |
+| 59.190.876/0001-90 | COQUTEL DE CHOCOLATE NOVA ENGE-NHOCA | De 181ml até 375ml | 2208.90.00 | H |
+| 59.190.876/0001-90 | COQUETEL COM SABOR DE MILHO NO-VA ENGENHOCA | De 181ml até 375ml | 2208.90.00 | H |
+| 59.190.876/0001-90 | COQUETEL SABOR MAÇA VERDE NOVA ENGENHOCA | De 181ml até 375ml | 2208.90.00 | H |
+| 59.190.876/0001-90 | COQUETEL ALCOÓLICO NOVA ENGENHOCA | De 671ml até 1000ml | 2208.90.00 | L |
+| 61.153.169/0002-57 | AZUMA KIRIN NAMA | De 671ml até 1000ml | 2206.00.90 Ex 01 | Q |
+| 61.153.169/0002-57 | AZUMA KIRIN DOURADO - RD | De 671ml até 1000ml | 2206.00.90 Ex 01 | P |
+| 61.153.169/0002-57 | AZUMA KIRIN DOURADO - RD | Até 180ml | 2206.00.90 Ex 01 | L |
+| 61.153.169/0002-57 | AZUMA KIRIN CHEFF | Acima de 1000ml | 2206.00.90 | J |
+| 62.166.848/0005-76 | BELL'S | De 671ml até 1000ml | 2208.30.20 | T |
+| 62.166.848/0005-76 | SMIRNOFF ICE | De 181ml até 375ml | 2208.90.00 Ex 02 | E |
+| 62.166.848/0005-76 | SMIRNOFF ICE GREEN APPLE | De 181ml até 375ml | 2208.90.00 Ex 02 | E |

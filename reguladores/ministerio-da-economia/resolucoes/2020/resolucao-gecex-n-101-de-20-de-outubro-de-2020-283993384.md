@@ -23,7 +23,11 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam incluídos, no Anexo II da Resolução Câmara de Comercio Exterior no125, de 15 de dezembro de 2016, até 15 de janeiro de 2021, os produtos conforme descrições e alíquotas a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Alíquota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1201.90.00</p></td>      <td rowspan="1" colspan="1"><p>- Outras</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1507.10.00</p></td>      <td rowspan="1" colspan="1"><p>- Óleo em bruto, mesmo degomado</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2304.00.10</p></td>      <td rowspan="1" colspan="1"><p>Farinhas e pellets</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>     </tr>    </tbody>   </table>
+| NCM | Descrição | Alíquota |
+| --- | --- | --- |
+| 1201.90.00 | - Outras | 0% |
+| 1507.10.00 | - Óleo em bruto, mesmo degomado | 0% |
+| 2304.00.10 | Farinhas e pellets | 0% |
 
 **Art. 2º** No Anexo I da Resolução da Câmara de Comercio Exterior nº 125, de 2016, as alíquotas correspondentes aos códigos da Nomenclatura Comum do MERCOSUL indicadas acima deverão ser assinaladas com o sinal gráfico "#".
 

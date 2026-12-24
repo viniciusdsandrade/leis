@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50980/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50980/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50980"
-sha256_texto: "6db4bcc1bcbe66766cf915f33c1e16bbc6c50a789ebfd9fae68be542f0fab44b"
+sha256_texto: "9aa9b817a094bd24d33a768bf995dcea1eaf879eed39a8c63a8f9f7a81448116"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 51, de 18 de março de 2014
@@ -25,7 +25,13 @@ O CHEFE DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVIDADE FISCAL
 
 **Artigo 1º** - Autorizar o fornecimento de 5.580 (cinco mil, quinhentos e oitenta) selos de controle código TIPI 2208.30, cor amarelo, tipo Uísque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa TRADBRAS IMPORTAÇÃO E EXPORTAÇÃO LTDA, CNPJ 60.836.798/0001-38, para os produtos e quantidades abaixo informados:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Qtde de Caixas </p>    </td>    <td>    <p>Total de Un. </p>    </td>   </tr>   <tr>    <td>    <p>WHISKY KAKUBIN </p>    </td>    <td>    <p>Caixas com 12 garrafas de    700 ml </p>    </td>    <td>    <p>300 caixas </p>    </td>    <td>    <p>3.600 </p>    </td>   </tr>   <tr>    <td>    <p>WHISKY HIBIKI 12 ANOS </p>    </td>    <td>    <p>Caixas com 6 garrafas de 700    ml </p>    </td>    <td>    <p>50 caixas </p>    </td>    <td>    <p>300 </p>    </td>   </tr>   <tr>    <td>    <p>WHISKY YAMAZAKI 12 ANOS </p>    </td>    <td>    <p>Caixas com 12 garrafas de    700 ml </p>    </td>    <td>    <p>40 caixas </p>    </td>    <td>    <p>480 </p>    </td>   </tr>   <tr>    <td>    <p>WHISKY HAKUSHU DR </p>    </td>    <td>    <p>Caixas com 12 garrafas de    700 ml </p>    </td>    <td>    <p>50 caixas </p>    </td>    <td>    <p>600 </p>    </td>   </tr>   <tr>    <td>    <p>WHISKY YAMAZAKI DR </p>    </td>    <td>    <p>Caixas com 12 garrafas de    700 ml </p>    </td>    <td>    <p>50 caixas </p>    </td>    <td>    <p>600 </p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Qtde de Caixas | Total de Un. |
+| --- | --- | --- | --- |
+| WHISKY KAKUBIN | Caixas com 12 garrafas de 700 ml | 300 caixas | 3.600 |
+| WHISKY HIBIKI 12 ANOS | Caixas com 6 garrafas de 700 ml | 50 caixas | 300 |
+| WHISKY YAMAZAKI 12 ANOS | Caixas com 12 garrafas de 700 ml | 40 caixas | 480 |
+| WHISKY HAKUSHU DR | Caixas com 12 garrafas de 700 ml | 50 caixas | 600 |
+| WHISKY YAMAZAKI DR | Caixas com 12 garrafas de 700 ml | 50 caixas | 600 |
 
 **Artigo 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

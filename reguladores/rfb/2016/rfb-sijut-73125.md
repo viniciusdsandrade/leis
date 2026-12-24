@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73125/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73125/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73125"
-sha256_texto: "ed9c3bee8a855337e9f27bbb821417c87461a858dd290c131e498eddeafc5407"
+sha256_texto: "ee2d72e0e90f23e350f84040ecf7183a944c65df13ad57fde56aa6f28162d777"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 49, de 19 de abril de 2016
@@ -27,6 +27,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			  			Marca  			Comercial  		</td>  		<td>  			  			Características  			do Produto  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			  			CHIVA  			REGAL 12 YEARS  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos  		</td>  		<td>  			<p>51.840</p>  		</td>  	</tr>  	<tr>  		<td>  			  			CHIVA  			REGAL 12 YEARS  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 750 ml, 40 GL, idade 12 anos  		</td>  		<td>  			<p>54.024</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| CHIVA REGAL 12 YEARS | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos | 51.840 |
+| CHIVA REGAL 12 YEARS | Caixas de 12 garrafas de 750 ml, 40 GL, idade 12 anos | 54.024 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

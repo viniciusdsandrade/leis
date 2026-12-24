@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65371/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65371/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65371"
-sha256_texto: "661ce8af69b9ea50a3569964e93faf8b4927ad01464d4d10b9b70da513ca2ae1"
+sha256_texto: "c7e36b0a7f94433564947ec2782a8a7f00bc891a9f728261c0bc0cdc537197c6"
 baixado_em: "2026-10-20"
 ---
 # Portaria ALF/MNS nº 226, de 8 de junho de 2015
@@ -61,6 +61,55 @@ OSMAR FÉLIX DE CARVALHO
 
 ## ANEXO
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Tipo  			de retificação pleiteada</p>  		</td>  		<td>  			<p>Documentos  			necessários</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Alteração  			de ICMS – aumento de alíquota</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 7, 8, 9</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Alteração  			de ICMS – redução de alíquota</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 7, 13, 14, 18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CE  			Mercante (número)</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cobertura  			Cambial – de '…' para 'antecipado'</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cobertura  			Cambial – de '…' para 'à Vista'</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cobertura  			Cambial – de '…' para 'até 180 dias'</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cobertura  			Cambial – de '…' para 'até 360 dias'</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cobertura  			Cambial – de '…' para acima de 360 dias</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 10, 11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cobertura  			Cambial – de '…' para sem cobertura</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Conhecimento  			de carga</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Dados  			complementares – aplicação da mercadoria</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 7, 13, 14, 15, 16, 18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Descrição  			da mercadoria</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 7, 20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Fatura  			comercial</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Frete</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Incoterm</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Itens  			de mercadorias</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Manifesto  			DTA</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Moeda</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 7, 20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NCM  			(Nomenclatura Comum do Mercosul)</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 7, 20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>País  			exportador/fabricante/produtor</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 7, 20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Peso</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Quantidade</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 7, 16, 17, 18, 20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Regime  			de tributação</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 9, 20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Seguro</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Unidade  			de comercialização/medida</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 7, 20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Valor  			unitário</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6, 7, 20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Volumes</p>  		</td>  		<td>  			<p>1,  			2, 3, 4, 5, 6</p>  		</td>  	</tr>  </table>
+| Tipo de retificação pleiteada | Documentos necessários |
+| --- | --- |
+| Alteração de ICMS – aumento de alíquota | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+| Alteração de ICMS – redução de alíquota | 1, 2, 3, 4, 5, 6, 7, 13, 14, 18 |
+| CE Mercante (número) | 1, 2, 3, 4, 5, 6 |
+| Cobertura Cambial – de '…' para 'antecipado' | 1, 2, 3, 4, 5, 6, 10 |
+| Cobertura Cambial – de '…' para 'à Vista' | 1, 2, 3, 4, 5, 6, 10 |
+| Cobertura Cambial – de '…' para 'até 180 dias' | 1, 2, 3, 4, 5, 6, 10 |
+| Cobertura Cambial – de '…' para 'até 360 dias' | 1, 2, 3, 4, 5, 6, 10 |
+| Cobertura Cambial – de '…' para acima de 360 dias | 1, 2, 3, 4, 5, 6, 10, 11 |
+| Cobertura Cambial – de '…' para sem cobertura | 1, 2, 3, 4, 5, 6, 12 |
+| Conhecimento de carga | 1, 2, 3, 4, 5, 6 |
+| Dados complementares – aplicação da mercadoria | 1, 2, 3, 4, 5, 6, 7, 13, 14, 15, 16, 18 |
+| Descrição da mercadoria | 1, 2, 3, 4, 5, 6, 7, 20 |
+| Fatura comercial | 1, 2, 3, 4, 5, 6 |
+| Frete | 1, 2, 3, 4, 5, 6 |
+| Incoterm | 1, 2, 3, 4, 5, 6, 20 |
+| Itens de mercadorias | 1, 2, 3, 4, 5, 6 |
+| Manifesto DTA | 1, 2, 3, 4, 5, 6 |
+| Moeda | 1, 2, 3, 4, 5, 6, 7, 20 |
+| NCM (Nomenclatura Comum do Mercosul) | 1, 2, 3, 4, 5, 6, 7, 20 |
+| País exportador/fabricante/produtor | 1, 2, 3, 4, 5, 6, 7, 20 |
+| Peso | 1, 2, 3, 4, 5, 6 |
+| Quantidade | 1, 2, 3, 4, 5, 6, 7, 16, 17, 18, 20 |
+| Regime de tributação | 1, 2, 3, 4, 5, 6, 9, 20 |
+| Seguro | 1, 2, 3, 4, 5, 6, 19 |
+| Unidade de comercialização/medida | 1, 2, 3, 4, 5, 6, 7, 20 |
+| Valor unitário | 1, 2, 3, 4, 5, 6, 7, 20 |
+| Volumes | 1, 2, 3, 4, 5, 6 |
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº</p>  		</td>  		<td>  			<p>Documento</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>Extrato  			da declaração de importação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>Documento  			de identidade com foto e assinatura</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>Procuração  			válida e/ou substabelecimento</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04</p>  		</td>  		<td>  			<p>Fatura  			comercial</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05</p>  		</td>  		<td>  			<p>Conhecimento  			de carga/embarque</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06</p>  		</td>  		<td>  			<p>Romaneio  			de carga (packing list)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07</p>  		</td>  		<td>  			<p>Nota  			fiscal de entrada da mercadoria</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08</p>  		</td>  		<td>  			<p>Comprovante  			de recolhimento da diferença de ICMS ou de exoneração  			do pagamento</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09</p>  		</td>  		<td>  			<p>Comprovante  			de recolhimento da diferença dos tributos federais  			envolvidos na importação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10</p>  		</td>  		<td>  			<p>Contrato  			de câmbio/financiamento</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11</p>  		</td>  		<td>  			<p>RDE  			(Registro Declaratório Eletrônico) módulo ROF  			do SISBACEN</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12</p>  		</td>  		<td>  			<p>Motivo  			'sem cobertura cambial' (2 dígitos) na ficha câmbio</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13</p>  		</td>  		<td>  			<p>Cópia  			dos livros contábeis: Caixa ou Diário (assinada pelo  			contador responsável)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14</p>  		</td>  		<td>  			<p>Cópia  			dos livros contábeis: Razão (assinada pelo contador  			responsável)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15</p>  		</td>  		<td>  			<p>Cópia  			dos livros contábeis: Registro de Inventário</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16</p>  		</td>  		<td>  			<p>Cópia  			dos livros contábeis: Registro de Entradas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>17</p>  		</td>  		<td>  			<p>Cópia  			dos livros contábeis: Registro de Ocorrências</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18</p>  		</td>  		<td>  			<p>Plano  			de contas da empresa para o ano-calendário da DI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19</p>  		</td>  		<td>  			<p>Contrato  			ou apólice de seguro com planilha de cálculos para a  			DI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>20</p>  		</td>  		<td>  			<p>Licenciamento  			dos Órgãos anuentes envolvidos na importação  			da mercadoria</p>  		</td>  	</tr>  </table>
+| Nº | Documento |
+| --- | --- |
+| 01 | Extrato da declaração de importação |
+| 02 | Documento de identidade com foto e assinatura |
+| 03 | Procuração válida e/ou substabelecimento |
+| 04 | Fatura comercial |
+| 05 | Conhecimento de carga/embarque |
+| 06 | Romaneio de carga (packing list) |
+| 07 | Nota fiscal de entrada da mercadoria |
+| 08 | Comprovante de recolhimento da diferença de ICMS ou de exoneração do pagamento |
+| 09 | Comprovante de recolhimento da diferença dos tributos federais envolvidos na importação |
+| 10 | Contrato de câmbio/financiamento |
+| 11 | RDE (Registro Declaratório Eletrônico) módulo ROF do SISBACEN |
+| 12 | Motivo 'sem cobertura cambial' (2 dígitos) na ficha câmbio |
+| 13 | Cópia dos livros contábeis: Caixa ou Diário (assinada pelo contador responsável) |
+| 14 | Cópia dos livros contábeis: Razão (assinada pelo contador responsável) |
+| 15 | Cópia dos livros contábeis: Registro de Inventário |
+| 16 | Cópia dos livros contábeis: Registro de Entradas |
+| 17 | Cópia dos livros contábeis: Registro de Ocorrências |
+| 18 | Plano de contas da empresa para o ano-calendário da DI |
+| 19 | Contrato ou apólice de seguro com planilha de cálculos para a DI |
+| 20 | Licenciamento dos Órgãos anuentes envolvidos na importação da mercadoria |

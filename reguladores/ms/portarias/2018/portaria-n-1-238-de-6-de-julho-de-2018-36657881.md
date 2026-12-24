@@ -33,31 +33,79 @@ ESPÍRITO SANTO
 
 NÍVEL C: 24.28
 
-<table><tr></tr><tr><td><p>I - denominação: HOSPITAL EVANGELICO DE VILA VELHA.</p></td></tr><tr><td><p>II - CNPJ: 28.127.926/0001-61</p></td></tr><tr><td><p>III - CNES: 2494442</p></td></tr><tr><td><p>IV - endereço: Rua Venus, S/N, Bairro: Alecrim. Vila Velha/ES. CEP: 29118-06, PARANÁ</p></td></tr></table>
+I - denominação: HOSPITAL EVANGELICO DE VILA VELHA.
+
+II - CNPJ: 28.127.926/0001-61
+
+III - CNES: 2494442
+
+IV - endereço: Rua Venus, S/N, Bairro: Alecrim. Vila Velha/ES. CEP: 29118-06, PARANÁ
 
 NÍVEL C: 24.28
 
-<table><tr></tr><tr><td><p>I - denominação: POLICLINICA PATO BRANCO.</p></td></tr><tr><td><p>II - CNPJ: 12.651.010/0001-76</p></td></tr><tr><td><p>III - CNES: 0017868</p></td></tr><tr><td><p>IV - endereço: Rua Pedro Ramires de Mello, 361, Bairro: Centro - Pato Branco/PR - CEP: 85501-250.</p></td></tr></table>
+I - denominação: POLICLINICA PATO BRANCO.
 
-<table><tr></tr><tr><td><p>I - denominação: HOSPITAL SAO VICENTE.</p></td></tr><tr><td><p>II - CNPJ: 81.190.449/0002-42</p></td></tr><tr><td><p>III - CNES: 3075516</p></td></tr><tr><td><p>IV - endereço: Avenida Vicente Machado, 401, Bairro: Centro - Curitiba/PR - CEP: 80420-010.</p></td></tr></table>
+II - CNPJ: 12.651.010/0001-76
+
+III - CNES: 0017868
+
+IV - endereço: Rua Pedro Ramires de Mello, 361, Bairro: Centro - Pato Branco/PR - CEP: 85501-250.
+
+I - denominação: HOSPITAL SAO VICENTE.
+
+II - CNPJ: 81.190.449/0002-42
+
+III - CNES: 3075516
+
+IV - endereço: Avenida Vicente Machado, 401, Bairro: Centro - Curitiba/PR - CEP: 80420-010.
 
 RIO GRANDE DO SUL
 
 NÍVEL A: 24.26
 
-<table><tr></tr><tr><td><p>I - denominação: HOSPITAL DE CLINICAS DE PORTO ALEGRE.</p></td></tr><tr><td><p>II - CNPJ: 87.020.517/0001-20</p></td></tr><tr><td><p>III - CNES: 2237601</p></td></tr><tr><td><p>IV - endereço: Rua Ramiro Barcelos, nº 2350, Bairro: Santana, Porto Alegre/RS. CEP: 90035-90, SÃO PAULO</p></td></tr></table>
+I - denominação: HOSPITAL DE CLINICAS DE PORTO ALEGRE.
+
+II - CNPJ: 87.020.517/0001-20
+
+III - CNES: 2237601
+
+IV - endereço: Rua Ramiro Barcelos, nº 2350, Bairro: Santana, Porto Alegre/RS. CEP: 90035-90, SÃO PAULO
 
 NÍVEL A: 24.26
 
-<table><tr></tr><tr><td><p>I - denominação: HOSPITAL DAS CLINICAS FAEPA RIBEIRAO PRETO.</p></td></tr><tr><td><p>II - CNPJ: 57.722.118/0001-40</p></td></tr><tr><td><p>III - CNES: 2082187</p></td></tr><tr><td><p>IV - endereço: Campus Universitário, S/N, Bairro: Monte Alegre. Ribeirão Preto/SP. CEP: 14048-900.</p></td></tr></table>
+I - denominação: HOSPITAL DAS CLINICAS FAEPA RIBEIRAO PRETO.
 
-<table><tr></tr><tr><td><p>I - denominação: HOSPITAL GRAACC INSTITUTO DE ONCOLOGIA PEDIATRICA IOP.</p></td></tr><tr><td><p>II - CNPJ: 67.185.694/0001-50</p></td></tr><tr><td><p>III - CNES: 2089696</p></td></tr><tr><td><p>IV - endereço: Rua Botucatu, 743, Bairro: Vila Clementino. São Paulo/SP. CEP: 04023-062.</p></td></tr></table>
+II - CNPJ: 57.722.118/0001-40
 
-<table><tr></tr><tr><td><p>I - denominação: HOSPITAL AMARAL CARVALHO JAU.</p></td></tr><tr><td><p>II - CNPJ: 50.753.755/0001-35</p></td></tr><tr><td><p>III - CNES: 2083086</p></td></tr><tr><td><p>IV - endereço: Rua Dona Silvéria, 150, Bairro: Chácara Braz Miraglia. Jau/SP. CEP: 17210-080.</p></td></tr></table>
+III - CNES: 2082187
+
+IV - endereço: Campus Universitário, S/N, Bairro: Monte Alegre. Ribeirão Preto/SP. CEP: 14048-900.
+
+I - denominação: HOSPITAL GRAACC INSTITUTO DE ONCOLOGIA PEDIATRICA IOP.
+
+II - CNPJ: 67.185.694/0001-50
+
+III - CNES: 2089696
+
+IV - endereço: Rua Botucatu, 743, Bairro: Vila Clementino. São Paulo/SP. CEP: 04023-062.
+
+I - denominação: HOSPITAL AMARAL CARVALHO JAU.
+
+II - CNPJ: 50.753.755/0001-35
+
+III - CNES: 2083086
+
+IV - endereço: Rua Dona Silvéria, 150, Bairro: Chácara Braz Miraglia. Jau/SP. CEP: 17210-080.
 
 NÍVEL D: 24.29
 
-<table><tr></tr><tr><td><p>I - denominação: INSTITUTO DANTE PAZZANESE DE CARDIOLOGIA IDPC SAO PAULO.</p></td></tr><tr><td><p>II - CNPJ: 53.725.560/0001-70</p></td></tr><tr><td><p>III - CNES: 2088495</p></td></tr><tr><td><p>IV - endereço: Av. Dr. Dante Pazzanese, 500. Bairro: Ibirapuera, São Paulo/SP. CEP: 04012-180.</p></td></tr></table>
+I - denominação: INSTITUTO DANTE PAZZANESE DE CARDIOLOGIA IDPC SAO PAULO.
+
+II - CNPJ: 53.725.560/0001-70
+
+III - CNES: 2088495
+
+IV - endereço: Av. Dr. Dante Pazzanese, 500. Bairro: Ibirapuera, São Paulo/SP. CEP: 04012-180.
 
 **Art. 2º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

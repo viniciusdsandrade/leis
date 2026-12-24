@@ -59,64 +59,714 @@ II. 48. A. PAÍS DE DESTINO: ARGENTINA
 
 REQUISITOS FITOSSANITÁRIOS PARA Pinus spp.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 1</strong>: PLANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Códigos</strong>: PIUSS 2 10 01 01 4 (Plantas)</p><p>PIUSS 2 01 01 01 4 (Estacas enraizadas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R8</strong>- Ingressará ao Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R11</strong>- As plantas ou as estacas enraizadas devem estar livres de solo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil :</p><p><strong>DA5</strong>- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados<em>Cylindrocladium</em><em>clavatum, Cylindrocladium pteridis</em>e<em>Phytophthora boehmeriae</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong>- O envio encontra-se livre de<em>Cylindrocladium</em><em>clavatum, Cylindrocladium pteridis</em>e<em>Phytophthora boehmeriae</em>de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+**CATEGORIA 4**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 1</strong>: PLANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 2 04 01 01 4 (Estacas sem raiz)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R8</strong>- Ingressará ao Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil :</p><p><strong>DA5</strong>- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados<em>Cylindrocladium</em><em>clavatum e Cylindrocladium pteridis.</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong>- O envio encontra-se livre de<em>Cylindrocladium</em><em>clavatum e Cylindrocladium pteridis</em>de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+**CLASSE 1**: PLANTAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 1</strong>: PLANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 2 10 13 01 4 (Plantas<em>in vitro</em>)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável).</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Brasil, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+**Códigos**: PIUSS 2 10 01 01 4 (Plantas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 3</strong>: SEMENTES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 2 13 01 03 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil :</p><p><strong>DA5</strong>- O cultivo foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados<em>Cylindrocladium</em><em>clavatum</em>e<em>Cylindrocladium pteridis.</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong>- O envio encontra-se livre de<em>Cylindrocladium</em><em>clavatum</em>e<em>Cylindrocladium pteridis</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+PIUSS 2 01 01 01 4 (Estacas enraizadas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 3</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 6</strong>: MADEIRAS, CORTIÇAS, CASCAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 1 14 06 06 3 (Madeira não processada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitário de Importação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R2</strong>- O envio deve vir acompanhado por CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R10</strong>- A madeira deve estar descascada.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R8</strong>- Ingressará ao Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil <strong>:</strong></p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Sirex noctilio, Xyleborus affinis</em>,<em>Xyleborus gracilis</em>,<em>Xyleborus obliquus</em>e<em>Xyleborus saxeseni</em>.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Paraguai <strong>:</strong></p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Xyleborus affinis</em>,<em>Xyleborus gracilis</em>,<em>Xyleborus obliquus</em>e<em>Xyleborus saxeseni</em>.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Uruguai <strong>:</strong></p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Sirex noctilio</em>e<em>Xyleborus saxeseni.</em></p></td>     </tr>    </tbody>   </table>
+**Requisitos fitossanitários:**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 2</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 6</strong>: MADEIRAS, CORTIÇAS, CASCAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 1 14 07 06 2 (Madeira semiprocessada).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R10</strong>- A madeira deve estar descascada.</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil <strong>:</strong></p><p><strong>DA1 -</strong>O envio encontra-se livre de<em>Sirex noctilio, Xyleborus affinis</em>,<em>Xyleborus gracilis</em>,<em>Xyleborus obliquus</em>e<em>Xyleborus saxeseni</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Paraguai <strong>:</strong></p><p><strong>DA1 -</strong>O envio se encontra livre de<em>Xyleborus affinis</em>,<em>Xyleborus gracilis</em>,<em>Xyleborus obliquus</em>e<em>Xyleborus saxeseni.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Uruguai <strong>:</strong></p><p><strong>DA1 -</strong>O envio encontra-se livre de<em>Sirex noctilio e</em><em>Xyleborus saxeseni.</em></p></td>     </tr>    </tbody>   </table>
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**R8**- Ingressará ao Depósito Quarentenário sob controle oficial.
+
+**R11**- As plantas ou as estacas enraizadas devem estar livres de solo.
+
+**Declarações Adicionais:**
+
+Brasil :
+
+**DA5**- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados*Cylindrocladiumclavatum, Cylindrocladium pteridis*e*Phytophthora boehmeriae*
+
+ou
+
+**DA15**- O envio encontra-se livre de*Cylindrocladiumclavatum, Cylindrocladium pteridis*e*Phytophthora boehmeriae*de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Não há Declarações Adicionais para Paraguai e Uruguai.
+
+**CATEGORIA 4**
+
+**CLASSE 1**: PLANTAS
+
+**Código**: PIUSS 2 04 01 01 4 (Estacas sem raiz)
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**R8**- Ingressará ao Depósito Quarentenário sob controle oficial.
+
+**Declarações Adicionais:**
+
+Brasil :
+
+**DA5**- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados*Cylindrocladiumclavatum e Cylindrocladium pteridis.*
+
+ou
+
+**DA15**- O envio encontra-se livre de*Cylindrocladiumclavatum e Cylindrocladium pteridis*de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Não há Declarações Adicionais para Paraguai e Uruguai.
+
+**CATEGORIA 4**
+
+**CLASSE 1**: PLANTAS
+
+**Código**: PIUSS 2 10 13 01 4 (Plantas*in vitro*)
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável).
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**Declarações Adicionais:**
+
+Não há Declarações Adicionais para Brasil, Paraguai e Uruguai.
+
+**CATEGORIA 4**
+
+**CLASSE 3**: SEMENTES
+
+**Código**: PIUSS 2 13 01 03 4
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**Declarações Adicionais:**
+
+Brasil :
+
+**DA5**- O cultivo foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados*Cylindrocladiumclavatum*e*Cylindrocladium pteridis.*
+
+ou
+
+**DA15**- O envio encontra-se livre de*Cylindrocladiumclavatum*e*Cylindrocladium pteridis*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Não há Declarações Adicionais para Paraguai e Uruguai.
+
+**CATEGORIA 3**
+
+**CLASSE 6**: MADEIRAS, CORTIÇAS, CASCAS
+
+**Código**: PIUSS 1 14 06 06 3 (Madeira não processada)
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitário de Importação.
+
+**R2**- O envio deve vir acompanhado por CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R10**- A madeira deve estar descascada.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**R8**- Ingressará ao Depósito Quarentenário sob controle oficial.
+
+**Declarações Adicionais:**
+
+Brasil **:**
+
+**DA1**- O envio encontra-se livre de*Sirex noctilio, Xyleborus affinis*,*Xyleborus gracilis*,*Xyleborus obliquus*e*Xyleborus saxeseni*.
+
+Paraguai **:**
+
+**DA1**- O envio encontra-se livre de*Xyleborus affinis*,*Xyleborus gracilis*,*Xyleborus obliquus*e*Xyleborus saxeseni*.
+
+Uruguai **:**
+
+**DA1**- O envio encontra-se livre de*Sirex noctilio*e*Xyleborus saxeseni.*
+
+**CATEGORIA 2**
+
+**CLASSE 6**: MADEIRAS, CORTIÇAS, CASCAS
+
+**Código**: PIUSS 1 14 07 06 2 (Madeira semiprocessada).
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R10**- A madeira deve estar descascada.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**Declarações Adicionais:**
+
+Brasil **:**
+
+**DA1 -**O envio encontra-se livre de*Sirex noctilio, Xyleborus affinis*,*Xyleborus gracilis*,*Xyleborus obliquus*e*Xyleborus saxeseni*
+
+Paraguai **:**
+
+**DA1 -**O envio se encontra livre de*Xyleborus affinis*,*Xyleborus gracilis*,*Xyleborus obliquus*e*Xyleborus saxeseni.*
+
+Uruguai **:**
+
+**DA1 -**O envio encontra-se livre de*Sirex noctilio eXyleborus saxeseni.*
 
 II. 48. B. PAÍS DE DESTINO: BRASIL
 
 REQUISÍTOS FITOSSANITÁRIOS PARA Pinus spp.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 1</strong>: PLANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Códigos</strong>: PIUSS 2 10 01 01 4 (Plantas)</p><p>PIUSS 2 01 01 01 4 (Estacas enraizadas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável).</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p><p><strong>R11</strong>- As plantas ou as estacas enraizadas devem estar livres de solo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+**CATEGORIA 4**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 1</strong>: PLANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 2 04 01 01 4 (Estacas sem raiz)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável).</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+**CLASSE 1**: PLANTAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 1</strong>: PLANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 2 10 13 01 4 (Plantas<em>in vitro</em>)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável).</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+**Códigos**: PIUSS 2 10 01 01 4 (Plantas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 3</strong>: SEMENTES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 2 13 01 03 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável).</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+PIUSS 2 01 01 01 4 (Estacas enraizadas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 3</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 6</strong>: MADEIRAS, CORTIÇAS, CASCA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 1 14 06 06 3 (Madeira não processada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>(R0)</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R10</strong>- A madeira deve estar descascada ou<strong>R3</strong>- A emissão do CF deverá estar respaldada por um procedimento de certificação fitossanitária oficial que garanta o local de produção.</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Argentina: </p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Hylotrupes bajulus.</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Para madeira com casca produzida na Província de Corrientes e Misiones:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA5</strong>- O lugar de produção foi submetido à inspeção oficial e não foi detectada<em>Hylotrupes bajulus.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Uruguai: </p><p><strong>DA1</strong>- O envio se encontra livre de<em>Hylotrupes bajulus.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Paraguai.</p></td>     </tr>    </tbody>   </table>
+**Requisitos fitossanitários:**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 2</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 6</strong>: MADEIRAS, CORTIÇAS, CASCAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 1 14 07 06 2 (Madeira semiprocessada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>(R0)</strong>- Requer Permissão Fitossanitária de Importação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R10</strong>- A madeira deve estar descascada ou<strong>R3</strong>- A emissão do CF deverá estar respaldada por um procedimento de certificação fitossanitária oficial que garanta o local de produção.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Argentina: </p><p><strong>DA1</strong>- O envio se encontra livre de<em>Hylotrupes bajulus</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Para madeira com casca produzida na Província de Corrientes e Misiones:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA5</strong>- O lugar de produção foi submetido à inspeção oficial e não foi detectada<em>Hylotrupes bajulus.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Uruguai: </p><p><strong>DA1</strong>- O envio se encontra livre de<em>Hylotrupes bajulus.</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Paraguai.</p></td>     </tr>    </tbody>   </table>
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável).
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**R11**- As plantas ou as estacas enraizadas devem estar livres de solo.
+
+**Declarações Adicionais:**
+
+Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.
+
+**CATEGORIA 4**
+
+**CLASSE 1**: PLANTAS
+
+**Código**: PIUSS 2 04 01 01 4 (Estacas sem raiz)
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável).
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**Declarações Adicionais:**
+
+Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.
+
+**CATEGORIA 4**
+
+**CLASSE 1**: PLANTAS
+
+**Código**: PIUSS 2 10 13 01 4 (Plantas*in vitro*)
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável).
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**Declarações Adicionais:**
+
+Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.
+
+**CATEGORIA 4**
+
+**CLASSE 3**: SEMENTES
+
+**Código**: PIUSS 2 13 01 03 4
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável).
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**Declarações Adicionais:**
+
+Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.
+
+**CATEGORIA 3**
+
+**CLASSE 6**: MADEIRAS, CORTIÇAS, CASCA
+
+**Código**: PIUSS 1 14 06 06 3 (Madeira não processada)
+
+**Requisitos fitossanitários:**
+
+**(R0)**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R10**- A madeira deve estar descascada ou**R3**- A emissão do CF deverá estar respaldada por um procedimento de certificação fitossanitária oficial que garanta o local de produção.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**Declarações Adicionais:**
+
+Argentina:
+
+**DA1**- O envio encontra-se livre de*Hylotrupes bajulus.*
+
+ou
+
+Para madeira com casca produzida na Província de Corrientes e Misiones:
+
+**DA5**- O lugar de produção foi submetido à inspeção oficial e não foi detectada*Hylotrupes bajulus.*
+
+Uruguai:
+
+**DA1**- O envio se encontra livre de*Hylotrupes bajulus.*
+
+Não há Declarações Adicionais para Paraguai.
+
+**CATEGORIA 2**
+
+**CLASSE 6**: MADEIRAS, CORTIÇAS, CASCAS
+
+**Código**: PIUSS 1 14 07 06 2 (Madeira semiprocessada)
+
+**Requisitos fitossanitários:**
+
+**(R0)**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R10**- A madeira deve estar descascada ou**R3**- A emissão do CF deverá estar respaldada por um procedimento de certificação fitossanitária oficial que garanta o local de produção.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**Declarações Adicionais:**
+
+Argentina:
+
+**DA1**- O envio se encontra livre de*Hylotrupes bajulus*
+
+ou
+
+Para madeira com casca produzida na Província de Corrientes e Misiones:
+
+**DA5**- O lugar de produção foi submetido à inspeção oficial e não foi detectada*Hylotrupes bajulus.*
+
+Uruguai:
+
+**DA1**- O envio se encontra livre de*Hylotrupes bajulus.*
+
+Não há Declarações Adicionais para Paraguai.
 
 II. 48. C. PAÍS DE DESTINO: PARAGUAI
 
 REQUISÍTOS FITOSSANITÁRIOS PARA Pinus spp.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 1</strong>: PLANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Códigos</strong>: PIUSS 2 10 01 01 4 (Plantas)</p><p>PIUSS 2 01 01 01 4 (Estacas enraizadas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p><p><strong>R8</strong>- Ingressará ao Depósito Quarentenário sob controle oficial.</p><p><strong>R11</strong>- As plantas ou as estacas enraizadas devem estar livres de solo.</p></td>     </tr>    </tbody>   </table>
+**CATEGORIA 4**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Argentina :</p><p><strong>DA5</strong>- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foi detectado<em>Pythium irregulare.</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong>- O envio se encontra livre de<em>Pythium irregulare</em>de acordo com o resultado das análises oficiais de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil :</p><p><strong>DA5</strong>- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados<em>Cylindrocladium clavatum, Cylindrocladium pteridis, Phytophthora boehmeriae e Pythium irregulare</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong>- O envio se encontra livre de Cylindrocladium clavatum, Cylindrocladium pteridis, Phytophthora boehmeriae e<em>Pythium irregulare</em>de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Uruguai.</p></td>     </tr>    </tbody>   </table>
+**CLASSE 1**: PLANTAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 1</strong>: PLANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 2 04 01 01 4 (Estacas sem raiz)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p><p><strong>R8</strong>- Ingressará ao Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil :</p><p><strong>DA5</strong>- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados<em>Cylindrocladium clavatum</em>e<em>Cylindrocladium pteridis</em></p><p>ou</p><p><strong>DA15</strong>- O envio encontra-se livre de<em>Cylindrocladium clavatum</em>e<em>Cylindrocladium pteridis</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina e Uruguai.</p></td>     </tr>    </tbody>   </table>
+**Códigos**: PIUSS 2 10 01 01 4 (Plantas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 1</strong>: PLANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 2 10 13 01 4 (Plantas<em>in vitro</em>)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável).</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Brasil e Uruguai.</p></td>     </tr>    </tbody>   </table>
+PIUSS 2 01 01 01 4 (Estacas enraizadas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 3</strong>: SEMENTES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 2 13 01 03 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil :</p><p><strong>DA5</strong>- O cultivo foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados<em>Cylindrocladium clavatum</em>e<em>Cylindrocladium pteridis.</em></p><p>ou</p><p><strong>DA15</strong>- O envio encontra-se livre de<em>Cylindrocladium clavatum</em>e<em>Cylindrocladium pteridis</em>de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina e Uruguai.</p></td>     </tr>    </tbody>   </table>
+**Requisitos fitossanitários:**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 3</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 6</strong>: MADEIRAS, CORTIÇAS, CASCAS.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 1 14 06 06 3 (Madeira não processada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0 -</strong>Requer Permissão Fitossanitária de Importação.</p><p><strong>R2 -</strong>O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R10 -</strong>A madeira deve estar descascada.</p><p><strong>R1 -</strong>Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4 -</strong>Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p><p><strong>R8 -</strong>Ingressará ao Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Argentina: </p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Hylotrupes bajulus, Hypothenemus eruditus</em>e<em>Sirex noctilio</em>.</p><p> Brasil: </p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Hypothenemus eruditus e Sirex noctilio</em>.</p><p> Uruguai: </p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Hylotrupes bajulus e Sirex noctilio</em>.</p></td>     </tr>    </tbody>   </table>
+**R0**- Requer Permissão Fitossanitária de Importação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 2</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 6</strong>: MADEIRAS, CORTIÇAS, CASCAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 1 14 07 06 2 (Madeira semiprocessada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R10</strong>- A madeira deve estar descascada.</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4 -</strong>Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Argentina :</p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Hylotrupes bajulus, Hypothenemus eruditus</em>e<em>Sirex noctilio</em>.</p><p> Brasil: </p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Hypothenemus eruditus e Sirex noctilio</em>.</p><p> Uruguai: </p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Hylotrupes bajulus e Sirex noctilio</em>.</p></td>     </tr>    </tbody>   </table>
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**R8**- Ingressará ao Depósito Quarentenário sob controle oficial.
+
+**R11**- As plantas ou as estacas enraizadas devem estar livres de solo.
+
+**Declarações Adicionais:**
+
+Argentina :
+
+**DA5**- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foi detectado*Pythium irregulare.*
+
+ou
+
+**DA15**- O envio se encontra livre de*Pythium irregulare*de acordo com o resultado das análises oficiais de laboratório Nº ( ).
+
+Brasil :
+
+**DA5**- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados*Cylindrocladium clavatum, Cylindrocladium pteridis, Phytophthora boehmeriae e Pythium irregulare*
+
+ou
+
+**DA15**- O envio se encontra livre de Cylindrocladium clavatum, Cylindrocladium pteridis, Phytophthora boehmeriae e*Pythium irregulare*de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Não há Declarações Adicionais para Uruguai.
+
+**CATEGORIA 4**
+
+**CLASSE 1**: PLANTAS
+
+**Código**: PIUSS 2 04 01 01 4 (Estacas sem raiz)
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**R8**- Ingressará ao Depósito Quarentenário sob controle oficial.
+
+**Declarações Adicionais:**
+
+Brasil :
+
+**DA5**- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados*Cylindrocladium clavatum*e*Cylindrocladium pteridis*
+
+ou
+
+**DA15**- O envio encontra-se livre de*Cylindrocladium clavatum*e*Cylindrocladium pteridis*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Não há Declarações Adicionais para Argentina e Uruguai.
+
+**CATEGORIA 4**
+
+**CLASSE 1**: PLANTAS
+
+**Código**: PIUSS 2 10 13 01 4 (Plantas*in vitro*)
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável).
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**Declarações Adicionais:**
+
+Não há Declarações Adicionais para Argentina, Brasil e Uruguai.
+
+**CATEGORIA 4**
+
+**CLASSE 3**: SEMENTES
+
+**Código**: PIUSS 2 13 01 03 4
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**Declarações Adicionais:**
+
+Brasil :
+
+**DA5**- O cultivo foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados*Cylindrocladium clavatum*e*Cylindrocladium pteridis.*
+
+ou
+
+**DA15**- O envio encontra-se livre de*Cylindrocladium clavatum*e*Cylindrocladium pteridis*de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Não há Declarações Adicionais para Argentina e Uruguai.
+
+**CATEGORIA 3**
+
+**CLASSE 6**: MADEIRAS, CORTIÇAS, CASCAS.
+
+**Código**: PIUSS 1 14 06 06 3 (Madeira não processada)
+
+**Requisitos fitossanitários:**
+
+**R0 -**Requer Permissão Fitossanitária de Importação.
+
+**R2 -**O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R10 -**A madeira deve estar descascada.
+
+**R1 -**Requer inspeção fitossanitária ao ingresso.
+
+**R4 -**Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**R8 -**Ingressará ao Depósito Quarentenário sob controle oficial.
+
+**Declarações Adicionais:**
+
+Argentina:
+
+**DA1**- O envio encontra-se livre de*Hylotrupes bajulus, Hypothenemus eruditus*e*Sirex noctilio*.
+
+Brasil:
+
+**DA1**- O envio encontra-se livre de*Hypothenemus eruditus e Sirex noctilio*.
+
+Uruguai:
+
+**DA1**- O envio encontra-se livre de*Hylotrupes bajulus e Sirex noctilio*.
+
+**CATEGORIA 2**
+
+**CLASSE 6**: MADEIRAS, CORTIÇAS, CASCAS
+
+**Código**: PIUSS 1 14 07 06 2 (Madeira semiprocessada)
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R10**- A madeira deve estar descascada.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4 -**Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**Declarações Adicionais:**
+
+Argentina :
+
+**DA1**- O envio encontra-se livre de*Hylotrupes bajulus, Hypothenemus eruditus*e*Sirex noctilio*.
+
+Brasil:
+
+**DA1**- O envio encontra-se livre de*Hypothenemus eruditus e Sirex noctilio*.
+
+Uruguai:
+
+**DA1**- O envio encontra-se livre de*Hylotrupes bajulus e Sirex noctilio*.
 
 II. 48. D. PAÍS DE DESTINO: URUGUAI
 
 REQUISITOS FITOSSANITÁRIOS PARA Pinus spp.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 1</strong>: PLANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Códigos</strong>: PIUSS 2 10 01 01 4 (Plantas)</p><p>PIUSS 2 01 01 01 4 (Estacas enraizadas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0 -</strong>Requer Permissão Fitossanitária de Importação.</p><p><strong>R2 -</strong>O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R1 -</strong>Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4 -</strong>Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p><p><strong>R8 -</strong>Ingressará ao Depósito Quarentenário sob controle oficial.</p><p><strong>R11 -</strong>As plantas e estacas enraizadas devem estar livres de solo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Argentina :</p><p><strong>DA5</strong>- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foi detectado<em>Pythium irregulare.</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong>- O envio encontra-se livre de<em>Pythium irregulare,</em>de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil </p><p><strong>DA5</strong>- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados<em>Cylindrocladium clavatum, Cylindrocladium pteridis, Phytophthora boehmeriae</em>e<em>Pythium irregulare.</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong>- O envio encontra-se livre de<em>Cylindrocladium clavatum, Cylindrocladium pteridis, Phytophthora boehmeriae</em>e<em>Pythium irregulare</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Paraguai.</p></td>     </tr>    </tbody>   </table>
+**CATEGORIA 4**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 1</strong>: PLANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 2 04 01 01 4 (Estacas sem raiz)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0 -</strong>Requer Permissão Fitossanitária de Importação.</p><p><strong>R2 -</strong>O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R1 -</strong>Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4 -</strong>Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p><p><strong>R8 -</strong>Ingressará ao Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil: </p><p><strong>DA5</strong>- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados<em>Cylindrocladium clavatum e</em><em>Cylindrocladium pteridis</em></p><p>ou</p><p><strong>DA15</strong>- O envio encontra-se livre de<em>Cylindrocladium clavatum e Cylindrocladium pteridis,</em>de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina e Paraguai.</p></td>     </tr>    </tbody>   </table>
+**CLASSE 1**: PLANTAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 1</strong>: PLANTAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 2 10 13 01 4 (Plantas<em>in vitro</em>)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0 -</strong>Requer Permissão Fitossanitária de Importação.</p><p><strong>R2 -</strong>O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável).</p><p><strong>R1 -</strong>Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Brasil e Paraguai.</p></td>     </tr>    </tbody>   </table>
+**Códigos**: PIUSS 2 10 01 01 4 (Plantas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 3</strong>: SEMENTES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 2 13 01 03 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0 -</strong>Requer Permissão Fitossanitária de Importação.</p><p><strong>R2 -</strong>O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R1 -</strong>Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4 -</strong>Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil <strong>:</strong></p><p><strong>DA5</strong><strong>-</strong>O cultivo foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados<em>Cylindrocladium clavatum</em>e<em>Cylindrocladium pteridis.</em></p><p>ou</p><p><strong>DA15</strong><strong>-</strong>O envio encontra-se livre de<em>Cylindrocladium clavatum e Cylindrocladium pteridis</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina e Paraguai.</p></td>     </tr>    </tbody>   </table>
+PIUSS 2 01 01 01 4 (Estacas enraizadas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 3</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 6</strong>: MADEIRAS, CORTIÇAS, CASCAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 1 14 06 06 3 (Madeira não processada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0 -</strong>Requer Permissão Fitossanitária de Importação.</p><p><strong>R2 -</strong>O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R10 -</strong>A madeira deve estar descascada.</p><p><strong>R1 -</strong>Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4 -</strong>Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p><p><strong>R8 -</strong>Ingressará ao Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Argentina: </p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Hypothenemus eruditus.</em></p><p> Brasil: </p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Hypothenemus eruditus, Xyleborus affinis, Xyleborus gracilis</em>e<em>Xyleborus obliquus</em>.</p><p> Paraguai: </p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Xyleborus affinis, Xyleborus gracilis e Xyleborus obliquus.</em></p></td>     </tr>    </tbody>   </table>
+**Requisitos fitossanitários:**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 2</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 6</strong>: MADEIRAS, CORTIÇAS, CASCAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong>: PIUSS 1 14 07 06 2 (Madeira semiprocessada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0 -</strong>Requer Permissão Fitossanitária de Importação.</p><p><strong>R2 -</strong>O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R10 -</strong>A madeira deve estar descascada.</p><p><strong>R1 -</strong>Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4 -</strong>Produto sujeito a Análise Oficial de Laboratório ao ingresso.</p><p><strong>R8 -</strong>Ingressará ao Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Argentina: </p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Hypothenemus eruditus</em>.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil: </p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Hypothenemus eruditus, Xyleborus affinis, Xyleborus gracilis</em>e<em>Xyleborus obliquus</em>.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Paraguai: </p><p><strong>DA1</strong>- O envio encontra-se livre de<em>Xyleborus affinis, Xyleborus gracilis</em>e<em>Xyleborus obliquus</em></p><p></p></td>     </tr>    </tbody>   </table>
+**R0 -**Requer Permissão Fitossanitária de Importação.
+
+**R2 -**O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1 -**Requer inspeção fitossanitária ao ingresso.
+
+**R4 -**Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**R8 -**Ingressará ao Depósito Quarentenário sob controle oficial.
+
+**R11 -**As plantas e estacas enraizadas devem estar livres de solo.
+
+**Declarações Adicionais:**
+
+Argentina :
+
+**DA5**- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foi detectado*Pythium irregulare.*
+
+ou
+
+**DA15**- O envio encontra-se livre de*Pythium irregulare,*de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Brasil
+
+**DA5**- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados*Cylindrocladium clavatum, Cylindrocladium pteridis, Phytophthora boehmeriae*e*Pythium irregulare.*
+
+ou
+
+**DA15**- O envio encontra-se livre de*Cylindrocladium clavatum, Cylindrocladium pteridis, Phytophthora boehmeriae*e*Pythium irregulare*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Não há Declarações Adicionais para Paraguai.
+
+**CATEGORIA 4**
+
+**CLASSE 1**: PLANTAS
+
+**Código**: PIUSS 2 04 01 01 4 (Estacas sem raiz)
+
+**Requisitos fitossanitários:**
+
+**R0 -**Requer Permissão Fitossanitária de Importação.
+
+**R2 -**O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1 -**Requer inspeção fitossanitária ao ingresso.
+
+**R4 -**Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**R8 -**Ingressará ao Depósito Quarentenário sob controle oficial.
+
+**Declarações Adicionais:**
+
+Brasil:
+
+**DA5**- O viveiro foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados*Cylindrocladium clavatum eCylindrocladium pteridis*
+
+ou
+
+**DA15**- O envio encontra-se livre de*Cylindrocladium clavatum e Cylindrocladium pteridis,*de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Não há Declarações Adicionais para Argentina e Paraguai.
+
+**CATEGORIA 4**
+
+**CLASSE 1**: PLANTAS
+
+**Código**: PIUSS 2 10 13 01 4 (Plantas*in vitro*)
+
+**Requisitos fitossanitários:**
+
+**R0 -**Requer Permissão Fitossanitária de Importação.
+
+**R2 -**O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável).
+
+**R1 -**Requer inspeção fitossanitária ao ingresso.
+
+**Declarações Adicionais:**
+
+Não há Declarações Adicionais para Argentina, Brasil e Paraguai.
+
+**CATEGORIA 4**
+
+**CLASSE 3**: SEMENTES
+
+**Código**: PIUSS 2 13 01 03 4
+
+**Requisitos fitossanitários:**
+
+**R0 -**Requer Permissão Fitossanitária de Importação.
+
+**R2 -**O envio deve vir acompanhado pelo CF (ou pelo CF de Reexportação, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1 -**Requer inspeção fitossanitária ao ingresso.
+
+**R4 -**Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**Declarações Adicionais:**
+
+Brasil **:**
+
+**DA5-**O cultivo foi submetido a inspeção oficial durante um ciclo completo de crescimento e não foram detectados*Cylindrocladium clavatum*e*Cylindrocladium pteridis.*
+
+ou
+
+**DA15-**O envio encontra-se livre de*Cylindrocladium clavatum e Cylindrocladium pteridis*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Não há Declarações Adicionais para Argentina e Paraguai.
+
+**CATEGORIA 3**
+
+**CLASSE 6**: MADEIRAS, CORTIÇAS, CASCAS
+
+**Código**: PIUSS 1 14 06 06 3 (Madeira não processada)
+
+**Requisitos fitossanitários:**
+
+**R0 -**Requer Permissão Fitossanitária de Importação.
+
+**R2 -**O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R10 -**A madeira deve estar descascada.
+
+**R1 -**Requer inspeção fitossanitária ao ingresso.
+
+**R4 -**Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**R8 -**Ingressará ao Depósito Quarentenário sob controle oficial.
+
+**Declarações Adicionais:**
+
+Argentina:
+
+**DA1**- O envio encontra-se livre de*Hypothenemus eruditus.*
+
+Brasil:
+
+**DA1**- O envio encontra-se livre de*Hypothenemus eruditus, Xyleborus affinis, Xyleborus gracilis*e*Xyleborus obliquus*.
+
+Paraguai:
+
+**DA1**- O envio encontra-se livre de*Xyleborus affinis, Xyleborus gracilis e Xyleborus obliquus.*
+
+**CATEGORIA 2**
+
+**CLASSE 6**: MADEIRAS, CORTIÇAS, CASCAS
+
+**Código**: PIUSS 1 14 07 06 2 (Madeira semiprocessada)
+
+**Requisitos fitossanitários:**
+
+**R0 -**Requer Permissão Fitossanitária de Importação.
+
+**R2 -**O envio deve vir acompanhado pelo CF (ou pelo CFR, se aplicável), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R10 -**A madeira deve estar descascada.
+
+**R1 -**Requer inspeção fitossanitária ao ingresso.
+
+**R4 -**Produto sujeito a Análise Oficial de Laboratório ao ingresso.
+
+**R8 -**Ingressará ao Depósito Quarentenário sob controle oficial.
+
+**Declarações Adicionais:**
+
+Argentina:
+
+**DA1**- O envio encontra-se livre de*Hypothenemus eruditus*.
+
+Brasil:
+
+**DA1**- O envio encontra-se livre de*Hypothenemus eruditus, Xyleborus affinis, Xyleborus gracilis*e*Xyleborus obliquus*.
+
+Paraguai:
+
+**DA1**- O envio encontra-se livre de*Xyleborus affinis, Xyleborus gracilis*e*Xyleborus obliquus*

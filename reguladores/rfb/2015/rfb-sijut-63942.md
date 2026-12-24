@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63942/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63942/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63942"
-sha256_texto: "f0c907ec09e302402798f5298abee500f8245d41690fd41e22fbf92d6a78e681"
+sha256_texto: "538d2954739e9835068df7d333089918cc5c4c35477ee312f3067dbc2a65e705"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 23, de 8 de maio de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ, no uso das atribuições qu
 
 1\. Incluir no Registro de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FABIANE  			MICHELLE VICENTE DE OLIVEIRA</p>  		</td>  		<td>  			<p>173.844.708-11</p>  		</td>  		<td>  			<p>10010.003299/0415-27</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo nº |
+| --- | --- | --- |
+| FABIANE MICHELLE VICENTE DE OLIVEIRA | 173.844.708-11 | 10010.003299/0415-27 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

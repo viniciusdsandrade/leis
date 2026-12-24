@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40321/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40321/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40321"
-sha256_texto: "bbea7cbc620701ce30ff2553767f4d2a996b47dc74062d7587622ab6d1155a72"
+sha256_texto: "9f92dcc2c953962598925aca20be4e7dfdb5391e8d23703968d9c0a779aaa05d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 4, de 11 de março de 2013
@@ -27,7 +27,21 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL EM FRANCA, no uso das atribuições que lh
 
 Nome: FERNANDO DE ANDRADE
 
-<table>   <tr>    <td>    <p>CPFs CANCELADOS </p>    </td>   </tr>   <tr>    <td>    <p>043.447.381-28 </p>    </td>   </tr>   <tr>    <td>    <p>082.245.579-01 </p>    </td>   </tr>   <tr>    <td>    <p>086.668.489-10 </p>    </td>   </tr>   <tr>    <td>    <p>092.118.209-01 </p>    </td>   </tr>   <tr>    <td>    <p>105.788.906-74 </p>    </td>   </tr>   <tr>    <td>    <p>393.796.308-16 </p>    </td>   </tr>   <tr>    <td>    <p>435.489.938-85 </p>    </td>   </tr>  </table>
+CPFs CANCELADOS
+
+043.447.381-28
+
+082.245.579-01
+
+086.668.489-10
+
+092.118.209-01
+
+105.788.906-74
+
+393.796.308-16
+
+435.489.938-85
 
 Motivo: Multiplicidade de Inscrição/Decisão Administrativa.
 

@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oIncluir, na Portaria MDIC/SDCI no63, de 12 de julho de 2017, os respectivos modelos de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Cordão óptico conectorizado, com fibras embainhadas individualmente, com revestimento externo de material dielétrico</p></td><td><p>DPCON50M(DROP ÓPTICO PRECON REFORÇADO 50M);DPCON100M(DROP ÓPTICO PRECON REFORÇADO 100M);DPCON150M(DROP ÓPTICO PRECON REFORÇADO 105M);DPCON220M(DROP ÓPTICO PRECON REFORÇADO</p></td></tr><tr><td></td><td><p>220M);DPCON300M(DROP ÓPTICO PRECON REFORÇADO 300M);DROP-CIR-100M;DROP-CIR-150M;DROP-CIR-200M;DROP-CIR-250M;DROP-CIR-350M;DROP-CIR-400M;DROP-CIR-500M;DROP-CIR-600M</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Cordão óptico conectorizado, com fibras embainhadas individualmente, com revestimento externo de material dielétrico | DPCON50M(DROP ÓPTICO PRECON REFORÇADO 50M);DPCON100M(DROP ÓPTICO PRECON REFORÇADO 100M);DPCON150M(DROP ÓPTICO PRECON REFORÇADO 105M);DPCON220M(DROP ÓPTICO PRECON REFORÇADO |
+|  | 220M);DPCON300M(DROP ÓPTICO PRECON REFORÇADO 300M);DROP-CIR-100M;DROP-CIR-150M;DROP-CIR-200M;DROP-CIR-250M;DROP-CIR-350M;DROP-CIR-400M;DROP-CIR-500M;DROP-CIR-600M |
 
 Art. 2oEsta Portaria entra em vigor na data de sua publicação.
 

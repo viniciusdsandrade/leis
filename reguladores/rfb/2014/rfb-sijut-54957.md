@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54957/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54957/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54957"
-sha256_texto: "76fee38d53e0c28129dfb848db5704f302c636a35952b02fab09aecd4dab7293"
+sha256_texto: "94e916e7967a8d4e19d7f4db7b93600a8176726f2beabca68eed1d5d83537a15"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 235, de 7 de agosto de 2014
@@ -25,6 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 1.045.008 (um milhão, quarenta e cinco mil e oito) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>35.820</p>  		</td>  		<td>  			<p>2.985</p>  		</td>  		<td>  			<p>Buchanan´s</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até  			12 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>891.480</p>  		</td>  		<td>  			<p>74.290</p>  		</td>  		<td>  			<p>Johnie  			Walker Red Label</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até  			8 anos</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13.272</p>  		</td>  		<td>  			<p>1.106</p>  		</td>  		<td>  			<p>VAT  			69</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até  			8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2.544</p>  		</td>  		<td>  			<p>212</p>  		</td>  		<td>  			<p>Johnie  			Walker Swing</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 750 ml 40 GL idade acima  			de 12 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>101.892</p>  		</td>  		<td>  			<p>8.491</p>  		</td>  		<td>  			<p>Grand  			Old Parr</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até  			8 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 35.820 | 2.985 | Buchanan´s | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. |
+| 891.480 | 74.290 | Johnie Walker Red Label | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos |
+| 13.272 | 1.106 | VAT 69 | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 2.544 | 212 | Johnie Walker Swing | Uísque escocês em caixas de 12 garrafas de 750 ml 40 GL idade acima de 12 anos. |
+| 101.892 | 8.491 | Grand Old Parr | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

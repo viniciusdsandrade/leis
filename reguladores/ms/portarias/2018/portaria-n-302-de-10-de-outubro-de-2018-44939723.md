@@ -29,4 +29,6 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.204432/2015-11</p></td><td><p>ANABEL MULEN GONZALEZ</p></td><td><p>2301286</p></td><td><p>CE</p></td><td><p>ITAIÇABA/CE</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.204432/2015-11 | ANABEL MULEN GONZALEZ | 2301286 | CE | ITAIÇABA/CE |

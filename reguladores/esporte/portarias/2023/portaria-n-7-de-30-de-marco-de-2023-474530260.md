@@ -27,7 +27,12 @@ A MINISTRA DE ESTADO DO ESPORTE, no uso das atribuições que lhe confere o art.
 
 **Art. 3º** Ficam delegadas as responsabilidades perante a Receita Federal do Brasil dos CNPJs citados no artigo 1º e suas respectivas filiais conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJs</p></td>      <td rowspan="1" colspan="1"><p>Responsáveis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02.973.091/0001-77</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Contabilidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02.961.362/0001-74</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Contabilidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14.039.541/0001-38</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Contabilidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27.702.127/0001-09</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Contabilidade</p></td>     </tr>    </tbody>   </table>
+| CNPJs | Responsáveis |
+| --- | --- |
+| 02.973.091/0001-77 | Coordenador de Contabilidade |
+| 02.961.362/0001-74 | Coordenador de Contabilidade |
+| 14.039.541/0001-38 | Coordenador de Contabilidade |
+| 27.702.127/0001-09 | Coordenador de Contabilidade |
 
 **Parágrafo único.** Compõe o conjunto de atribuições e atividades próprias dos representantes dos CNPJs:
 

@@ -25,11 +25,15 @@ O SECRETÁRIO ADJUNTO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição q
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.138974/2023-91</p></td>      <td rowspan="1" colspan="1"><p>XXX.032.639-XX</p></td>      <td rowspan="1" colspan="1"><p>JEAN CARLO PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>4205737</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>CORREIA PINTO</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.138974/2023-91 | XXX.032.639-XX | JEAN CARLO PEREIRA | 4205737 | SC | CORREIA PINTO | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.138974/2023-91</p></td>      <td rowspan="1" colspan="1"><p>XXX.032.639-XX</p></td>      <td rowspan="1" colspan="1"><p>JEAN CARLO PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>4106224</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>RIO BRANCO DO SUL</p></td>      <td rowspan="1" colspan="1"><p>27/05/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.138974/2023-91 | XXX.032.639-XX | JEAN CARLO PEREIRA | 4106224 | PR | RIO BRANCO DO SUL | 27/05/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -29,7 +29,12 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitada a Unidade de Internação em Cuidados Prolongados-UCP no estabelecimento a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>09.08 - Unidade de Internação em Cuidados Prolongados - UCP</p></td></tr><tr><td><p>Hospital</p></td><td><p>Santa Casa de Misericórdia de Barretos</p></td></tr><tr><td><p>Nº de leitos</p></td><td><p>21</p></td></tr><tr><td><p>CNES</p></td><td><p>2092611</p></td></tr><tr><td><p>CNPJ</p></td><td><p>44.782.779/0001-10</p></td></tr></table>
+| Código | 09.08 - Unidade de Internação em Cuidados Prolongados - UCP |
+| --- | --- |
+| Hospital | Santa Casa de Misericórdia de Barretos |
+| Nº de leitos | 21 |
+| CNES | 2092611 |
+| CNPJ | 44.782.779/0001-10 |
 
 **Parágrafo único.** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, Capítulo II, Seção XI, artigos 948 a 966 terão suspensos os efeitos de seu cadastramento.
 

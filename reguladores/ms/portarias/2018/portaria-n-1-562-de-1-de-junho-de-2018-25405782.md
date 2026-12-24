@@ -49,4 +49,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Opção</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>SIPAR</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>MG</p></td><td><p>Santa Luzia</p></td><td><p>315780</p></td><td><p>2164175</p></td><td><p>18881</p></td><td><p>VIII</p></td><td><p>9 (nove)</p></td><td><p>82.03</p></td><td><p>25000.207155/2014-18</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Opção | Nº de Profissionais Médicos 24h | CÓD | SIPAR | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Santa Luzia | 315780 | 2164175 | 18881 | VIII | 9 (nove) | 82.03 | 25000.207155/2014-18 | R$ 3.000.000,00 | Municipal |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70287/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70287/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70287"
-sha256_texto: "8d54f93b9f1cf090a4c03722a68cfaa9ed78e93a3d04285d27143abb822c4a5f"
+sha256_texto: "3b41eef1c8ffbb40a48b5004a48c90bd283443e825838dcd638da8f2a0003e00"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 365, de 11 de dezembro de 2015
@@ -27,7 +27,10 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das at
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Unidade</p>  			</td>  			<td>  				<p>Caixa</p>  			</td>  			<td>  				<p>Marca  				comercial</p>  			</td>  			<td>  				<p>Características  				do produto</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>31.356</p>  			</td>  			<td>  				<p>2.613</p>  			</td>  			<td>  				<p>Johnnie  				Walker Black Label</p>  			</td>  			<td>  				<p>Uísque  				escocês em caixas de 12 garrafas de 1000 ml 40 GL idade  				acima de 12 anos.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>120.408</p>  			</td>  			<td>  				<p>10.034</p>  			</td>  			<td>  				<p>Grand  				Old Parr</p>  			</td>  			<td>  				<p>Uísque  				escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até  				8 anos.</p>  			</td>  		</tr>  	</table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 31.356 | 2.613 | Johnnie Walker Black Label | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade acima de 12 anos. |
+| 120.408 | 10.034 | Grand Old Parr | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

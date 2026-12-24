@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5615/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5615/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5615"
-sha256_texto: "3f524348310f791e5f932853a76a46b0af4f48249ac1605a1e055a041c6c7cf6"
+sha256_texto: "6eacd600e6f147da2483a95b9dc90c0860bc2256a9602cd6da9df3a34d48d67f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Interpretativo Coana nº 8, de 7 de maio de 2003
@@ -27,6 +27,8 @@ Artigo único. O regime aduaneiro especial de exportação e importação de ben
 
 BEM NCM Centrifugadora para recuperação dos fluidos de perfuração encontrados nos cascalhos cortados pela broca. 8421.19.90
 
-<table>      <tbody><tr>     <td>     <p>BEM</p>     </td>          <td>     <p>NCM</p>     </td>         </tr>      <tr>     <td>     <p>Centrifugadora     para recuperação dos fluidos de perfuração</p>     <p>encontrados     nos cascalhos cortados pela broca.</p>     </td>          <td>     <p>8421.19.90</p>       </td>         </tr>   </tbody></table>
+| BEM | NCM |
+| --- | --- |
+| Centrifugadora para recuperação dos fluidos de perfuração<br>encontrados nos cascalhos cortados pela broca. | 8421.19.90 |
 
 TEREZA CRISTINA GUIMARÃES FERREIRA

@@ -35,7 +35,9 @@ RIM: 24.08
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 16 GO 03</p></td></tr><tr><td><p>I - membro: Paulo Reis Esselin Melo, cirurgião geral, CRM 9595.</p></td></tr></table>
+Nº do SNT 1 01 16 GO 03
+
+I - membro: Paulo Reis Esselin Melo, cirurgião geral, CRM 9595.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 1° da Portaria nº 395/SAS/MS, de 9 de abril de 2018, publicada no Diário Oficial da União nº 83, de 2 de maio de 2018, Seção 1, página 132, os membros a seguir:
 
@@ -43,7 +45,11 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 10 PR 01</p></td></tr><tr><td><p>VIII - membro: Paulo Eduardo Dietrich Jaworski, urologista, CRM 23663;</p></td></tr><tr><td><p>IX - membro: Murilo Minoru Murata, urologista, CRM 23816;</p></td></tr></table>
+Nº do SNT 1 01 10 PR 01
+
+VIII - membro: Paulo Eduardo Dietrich Jaworski, urologista, CRM 23663;
+
+IX - membro: Murilo Minoru Murata, urologista, CRM 23816;
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 12 da Portaria nº 1.261/SAS/MS, de 9 de agosto de 2018, publicada no Diário Oficial da União nº 154, de 10 de agosto de 2018, Seção 1, página 120, o membro a seguir:
 
@@ -51,7 +57,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PIAUÍ
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 16 PI 02</p></td></tr><tr><td><p>IV - membro: Helton Lustosa Luz, oftalmologista, CRM 4250.</p></td></tr></table>
+Nº do SNT 1 11 16 PI 02
+
+IV - membro: Helton Lustosa Luz, oftalmologista, CRM 4250.
 
 **Art. 4º** Fica incluída na equipe de transplante habilitada no art. 4° da Portaria nº 880/SAES/MS, de 22 de julho de 2019, publicada no Diário Oficial da União nº 142, de 25 de julho de 2019, Seção 1, página 166, o membro a seguir:
 
@@ -59,7 +67,9 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 02 17 PR 04</p></td></tr><tr><td><p>IX - membro: Lilian Cabral Pereira dos Santos, gastroenterologista e hepatologista, CRM 29606.</p></td></tr></table>
+Nº do SNT 1 02 17 PR 04
+
+IX - membro: Lilian Cabral Pereira dos Santos, gastroenterologista e hepatologista, CRM 29606.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

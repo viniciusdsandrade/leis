@@ -23,21 +23,33 @@ Concede redução temporária da alíquota do Imposto de Importação ao amparo 
 
 Art. 1oFicam alteradas para dois por cento, por um período de doze meses, conforme quotas discriminadas, as alíquotas**ad valorem**do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do Mercosul:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Quota</p></td></tr><tr><td><p>1210.20.10</p></td><td><p>Cones de Lúpulo</p></td><td><p>1.800 toneladas</p></td></tr><tr><td><p>2921.51.33</p></td><td><p>N-(1,3-Dimetilbutil)-N´-fenil-p-fenilenodiamina</p></td><td><p>10.440 toneladas</p></td></tr><tr><td><p>5501.30.00</p></td><td><p>- Acrílicos ou modacrílicos</p></td><td><p>6.240 toneladas</p></td></tr></table>
+| NCM | Descrição | Quota |
+| --- | --- | --- |
+| 1210.20.10 | Cones de Lúpulo | 1.800 toneladas |
+| 2921.51.33 | N-(1,3-Dimetilbutil)-N´-fenil-p-fenilenodiamina | 10.440 toneladas |
+| 5501.30.00 | - Acrílicos ou modacrílicos | 6.240 toneladas |
 
 **Parágrafo único.** Fica excluído o código 5501.30.00 da Lista de Exceções à Tarifa Externa Comum de que trata o Anexo II da Resolução CAMEX no125, de 15 de dezembro de 2016.
 
 Art. 2oFica alterada para zero por cento, por um período de seis meses, conforme quota discriminada, a alíquota**ad valorem**do Imposto de Importação da mercadoria classificada no seguinte código da Nomenclatura Comum do Mercosul:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Quota</p></td></tr><tr><td><p>3002.20.29</p></td><td><p>Outras</p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 003 - Vacina contra dengue, sorotipo 1, 2, 3 e 4, recombinante atenuada, apresentada em doses ou acondicionada para venda a retalho</p></td><td><p>1.000.000 de doses</p></td></tr></table>
+| NCM | Descrição | Quota |
+| --- | --- | --- |
+| 3002.20.29 | Outras |  |
+|  | Ex 003 - Vacina contra dengue, sorotipo 1, 2, 3 e 4, recombinante atenuada, apresentada em doses ou acondicionada para venda a retalho | 1.000.000 de doses |
 
 Art. 3oFica alterada para dois por cento, até 31 de dezembro de 2018, conforme quota discriminada, a alíquota**ad valorem**do Imposto de Importação da mercadoria classificada no seguinte código da Nomenclatura Comum do Mercosul:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Quota</p></td></tr><tr><td><p>0802.22.00</p></td><td><p>- - Sem casca</p></td><td><p>2.500 toneladas</p></td></tr></table>
+| NCM | Descrição | Quota |
+| --- | --- | --- |
+| 0802.22.00 | - - Sem casca | 2.500 toneladas |
 
 Art. 4oFica alterada para dois por cento, por um período de doze meses, a partir de 20 de setembro de 2018, conforme quota discriminada, a alíquota**ad valorem**do Imposto de Importação da mercadoria classificada no seguinte código da Nomenclatura Comum do Mercosul:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Quota</p></td></tr><tr><td><p>5403.31.00</p></td><td><p>- - De raiom viscose, sem torção ou com torção não superior a 120 voltas por metro</p></td><td></td></tr><tr><td></td><td><p>Ex 001 - Fios de raiom viscose, simples, crus, com torção não superior a 120 voltas por metro</p></td><td><p>1.249 toneladas</p></td></tr></table>
+| NCM | Descrição | Quota |
+| --- | --- | --- |
+| 5403.31.00 | - - De raiom viscose, sem torção ou com torção não superior a 120 voltas por metro |  |
+|  | Ex 001 - Fios de raiom viscose, simples, crus, com torção não superior a 120 voltas por metro | 1.249 toneladas |
 
 Art. 5oNo Anexo I da Resolução CAMEX no125, de 2016:
 

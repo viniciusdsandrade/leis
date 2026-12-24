@@ -33,7 +33,31 @@ Considerando, ainda, a aprovação da presente Resolução pela Diretoria Ad Ref
 
 **Art. 1º** Atualizar o anexo I da Resolução CFESS no829/2017 para o exercício 2020, na porcentagem de 3,16%, que corresponde ao INPC/IBGE do período de agosto de 2018 a julho de 2019:
 
-<table><tr></tr><tr><td><p>EXERCÍCIO 2020</p><p>Conforme deliberação do 48oEncontro Nacional CFESS/CRESS</p></td></tr><tr><td><p>ANUIDADES</p></td></tr><tr><td><p>Patamar Mínimo de Pessoa Física: R$ 379,65 (trezentos e setenta e nove reais e sessenta e cinco centavos)</p></td></tr><tr><td><p>Patamar Máximo de Pessoa Física: R$ 602,19 (seiscentos e dois reais e dezenove centavos)</p></td></tr><tr><td><p>Patamar único de Pessoa Jurídica: R$ 602,19 (seiscentos e dois reais e dezenove centavos)</p></td></tr><tr><td><p>TAXAS</p></td></tr><tr><td><p>Inscrição de Pessoa Jurídica (abrangendo a expedição do Certificado de Pessoa Jurídica):</p><p>R$ 118,30 (cento e dezoito reais e trinta centavos)</p></td></tr><tr><td><p>Inscrição de Pessoa Física (abrangendo a expedição do Documento de Identidade Profissional): R$ 94,63 (noventa e quatro reais e sessenta e três centavos)</p></td></tr><tr><td><p>Substituição do Documento de Identidade Profissional ou expedição de 2a via: R$ 70,93 (setenta reais e noventa e três centavos)</p></td></tr><tr><td><p>Substituição de Certificado de Registro de Pessoa Jurídica: R$ 47,29 (quarenta e sete reais e vinte e nove centavos)</p></td></tr><tr><td><p>Inscrição Secundária de Pessoa Física (abrangendo a expedição do Documento de Identidade Profissional): R$ 94,63 (noventa e quatro reais e sessenta e três centavos)</p></td></tr></table>
+EXERCÍCIO 2020
+
+Conforme deliberação do 48oEncontro Nacional CFESS/CRESS
+
+ANUIDADES
+
+Patamar Mínimo de Pessoa Física: R$ 379,65 (trezentos e setenta e nove reais e sessenta e cinco centavos)
+
+Patamar Máximo de Pessoa Física: R$ 602,19 (seiscentos e dois reais e dezenove centavos)
+
+Patamar único de Pessoa Jurídica: R$ 602,19 (seiscentos e dois reais e dezenove centavos)
+
+TAXAS
+
+Inscrição de Pessoa Jurídica (abrangendo a expedição do Certificado de Pessoa Jurídica):
+
+R$ 118,30 (cento e dezoito reais e trinta centavos)
+
+Inscrição de Pessoa Física (abrangendo a expedição do Documento de Identidade Profissional): R$ 94,63 (noventa e quatro reais e sessenta e três centavos)
+
+Substituição do Documento de Identidade Profissional ou expedição de 2a via: R$ 70,93 (setenta reais e noventa e três centavos)
+
+Substituição de Certificado de Registro de Pessoa Jurídica: R$ 47,29 (quarenta e sete reais e vinte e nove centavos)
+
+Inscrição Secundária de Pessoa Física (abrangendo a expedição do Documento de Identidade Profissional): R$ 94,63 (noventa e quatro reais e sessenta e três centavos)
 
 **Art. 2º** A presente Resolução entra em vigor na data da publicação no Diário Oficial da União, surtindo seus efeitos a partir de 1º de janeiro de 2020.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48174/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48174/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48174"
-sha256_texto: "ed14f3595ca29647dd49ed5dad13059a4d69776e0c95a1fe86ede0cddaf2304d"
+sha256_texto: "a6f18e3333b7caee50807acc223b540aeced1ebc23313c1379fdc545d52a41c9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 283, de 28 de novembro de 2013
@@ -43,4 +43,7 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>03.524.767/0001-08 </p>    </td>    <td>    <p>KARRENA TECNICAS DO    REFRATARIO LTDA </p>    </td>   </tr>   <tr>    <td>    <p>22.444.319/0001-49 </p>    </td>    <td>    <p>CLINICA DO APARELHO    LOCOMOTOR LTDA </p>    </td>   </tr>   <tr>    <td>    <p>201.307.836-68 </p>    </td>    <td>    <p>LEONARDO BAHMED TOLENTINO </p>    </td>   </tr>  </table>
+| 03.524.767/0001-08 | KARRENA TECNICAS DO REFRATARIO LTDA |
+| --- | --- |
+| 22.444.319/0001-49 | CLINICA DO APARELHO LOCOMOTOR LTDA |
+| 201.307.836-68 | LEONARDO BAHMED TOLENTINO |

@@ -21,6 +21,10 @@ A SECRETÁRIA DE COMÉRCIO EXTERIOR DO MINISTÉRIO DO DESENVOLVIMENTO, INDÚSTRI
 
 1\. Tornar públicos os novos prazos que servirão de parâmetro para o restante da referida investigação, iniciada por intermédio da Circular SECEX nº 77, de 9 de novembro de 2021, publicada no Diário Oficial da União - D.O.U. de 10 de novembro de 2021, alterando o cronograma divulgado por intermédio da Circular Secex nº 33, de 15 de julho de 2022, publicada no Diário Oficial da União - D.O.U. de 18 de julho de 2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Disposição legal - Decreto nº 8.058, de 2013</p></td>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="1"><p>Datas previstas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 61</p></td>      <td rowspan="1" colspan="1"><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td>      <td rowspan="1" colspan="1"><p>16/02/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 62</p></td>      <td rowspan="1" colspan="1"><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td>      <td rowspan="1" colspan="1"><p>08/03/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 63</p></td>      <td rowspan="1" colspan="1"><p>Expedição, pelo DECOM, do parecer de determinação final</p></td>      <td rowspan="1" colspan="1"><p>23/11/2021</p></td>     </tr>    </tbody>   </table>
+| Disposição legal - Decreto nº 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 16/02/2023 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 08/03/2023 |
+| art. 63 | Expedição, pelo DECOM, do parecer de determinação final | 23/11/2021 |
 
 TATIANA LACERDA PRAZERES

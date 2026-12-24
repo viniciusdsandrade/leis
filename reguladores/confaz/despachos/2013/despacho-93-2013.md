@@ -25,6 +25,9 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 093 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>RODSON THOMPSON COELHO-ME</p> </td> <td> <p>08.438.118/0001-08</p> </td> <td> <p>Rua Matozinhos, nº 152 -Centro</p> <p>Três Marias - MG</p> <p>CEP: 39.205-000</p> </td> </tr><tr><td> <p>enio wASKOW NUNES</p> </td> <td> <p>02.683.641/0001-13</p> </td> <td> <p>Rua Major Crescencio de Souza, nº 93 - Centro</p> <p>Camaquã - RS</p> <p>CEP: 96.180-000</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| RODSON THOMPSON COELHO-ME | 08.438.118/0001-08 | Rua Matozinhos, nº 152 -Centro<br>Três Marias - MG<br>CEP: 39.205-000 |
+| enio wASKOW NUNES | 02.683.641/0001-13 | Rua Major Crescencio de Souza, nº 93 - Centro<br>Camaquã - RS<br>CEP: 96.180-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154259
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154259/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154259"
-sha256_texto: "8a94c47135cc9fea6a7262bf685d64c3b708f42e178fa7da80ae303b4e88c829"
+sha256_texto: "4439f8de038f2a7922885fe933cc794d30d3928830e6661c69983e1336986329"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo Cosit nº 53, de 21 de outubro de 2026
@@ -33,4 +33,22 @@ ANEXO ÚNICO
 
 Anexo Único
 
-<table>   <tr>    <td>    <p>Nome do    veículo: Iveco Daily 45Minibus-EX</p>    <p>Capacidade    de transporte: 16 (dezesseis) pessoas, incluindo o motorista</p>    <p>Tipo de    ignição: por compressão (diesel)</p>    <p>Cilindrada:    3.000 cm³</p>    <p>Marca:    Iveco</p>    </td>   </tr>   <tr>    <td>    <p>Versão:    45Minibus-EX</p>    <p>Modelo:    Daily</p>    <p>Fabricante:    IVG Brasil Ltda.</p>    <p>Ano/modelo:    2026/2027</p>    <p>Volume    interno do habitáculo: 11,5 m³</p>    </td>   </tr>  </table>
+Nome do veículo: Iveco Daily 45Minibus-EX
+
+Capacidade de transporte: 16 (dezesseis) pessoas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindrada: 3.000 cm³
+
+Marca: Iveco
+
+Versão: 45Minibus-EX
+
+Modelo: Daily
+
+Fabricante: IVG Brasil Ltda.
+
+Ano/modelo: 2026/2027
+
+Volume interno do habitáculo: 11,5 m³

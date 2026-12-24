@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43662/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43662/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43662"
-sha256_texto: "f99be5187f7b7180163b1a07461b4d0a272302483277696926b2406ce4f31476"
+sha256_texto: "835988f50e56d6b5e45c4906d08bad3a049fcb5d8a85f48a59ba216c2f77d329"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 149, de 5 de julho de 2013
@@ -25,6 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso da atribui
 
 Artigo único. Fica autorizado o fornecimento de 1.314 selos de controle Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Alto de Ballena Bodega y Vinedos, localizada na Ruta 12, Km 16,400, Maldonado, Uruguay:
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade </p>    </td>    <td>    <p>Graduação Alcoólica </p>    </td>    <td>    <p>Safra </p>    </td>    <td>    <p>Unidades Importadas </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Fino Seco Rosé </p>    </td>    <td>    <p>Alto De La Ballena</p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>12,5º </p>    </td>    <td>    <p>2012 </p>    </td>    <td>    <p>252 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino    Tannat-Merlot-Cabernet Franc </p>    </td>    <td>    <p>Alto De La Ballena </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>13,5º </p>    </td>    <td>    <p>2011 </p>    </td>    <td>    <p>330 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Franc Tinto Seco Fino Cabernet    </p>    </td>    <td>    <p>Alto De La Ballena </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>14,0º </p>    </td>    <td>    <p>2008 </p>    </td>    <td>    <p>192 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Tannat    Viogner </p>    </td>    <td>    <p>Alto De La Ballena </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>14,0º </p>    </td>    <td>    <p>2010 </p>    </td>    <td>    <p>312 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Merlot    </p>    </td>    <td>    <p>Alto De La Ballena</p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>14,5º </p>    </td>    <td>    <p>2008 </p>    </td>    <td>    <p>192 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Cetus    Syrahy </p>    </td>    <td>    <p>Alto De La Ballena</p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>13,5º </p>    </td>    <td>    <p>2010 </p>    </td>    <td>    <p>36 </p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Safra | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Fino Seco Rosé | Alto De La Ballena | 750 ml | 12,5º | 2012 | 252 |
+| Vinho Tinto Seco Fino Tannat-Merlot-Cabernet Franc | Alto De La Ballena | 750 ml | 13,5º | 2011 | 330 |
+| Vinho Franc Tinto Seco Fino Cabernet | Alto De La Ballena | 750 ml | 14,0º | 2008 | 192 |
+| Vinho Tinto Seco Fino Tannat Viogner | Alto De La Ballena | 750 ml | 14,0º | 2010 | 312 |
+| Vinho Tinto Seco Fino Merlot | Alto De La Ballena | 750 ml | 14,5º | 2008 | 192 |
+| Vinho Tinto Seco Fino Cetus Syrahy | Alto De La Ballena | 750 ml | 13,5º | 2010 | 36 |
 
 LUIZ WESCHENFELDER

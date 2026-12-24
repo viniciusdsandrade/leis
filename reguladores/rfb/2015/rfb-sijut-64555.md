@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64555/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64555/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64555"
-sha256_texto: "24dffe3b29d8bf0a65ede83bab9460797f3d0321e56afa171ac6444b3897a3a7"
+sha256_texto: "1cc322f662ff9a78bc73f1ea0dcdfec1ec397260f2b9848bd7471988d4bd7079"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 84, de 26 de maio de 2015
@@ -43,8 +43,10 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>03.699.082/0001-00</p>  		</td>  		<td>  			<p>70.080.155/0001-60</p>  		</td>  	</tr>  </table>
+| 03.699.082/0001-00 | 70.080.155/0001-60 |
+| --- | --- |
 
 Relação dos CPF das pessoas físicas excluídas:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>000.949.354-91  			  			</p>  		</td>  		<td>  			<p>063.980.734-87  			  			</p>  		</td>  	</tr>  </table>
+| 000.949.354-91 | 063.980.734-87 |
+| --- | --- |

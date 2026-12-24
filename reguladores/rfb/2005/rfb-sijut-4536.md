@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4536/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4536/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4536"
-sha256_texto: "19b1309698f86a815440d3ac2ac476820f6700b3758c49a59cd80538312bdc78"
+sha256_texto: "f92356c19cc80082231dcac7f632d3f1e7db905bc795541510efeab8af635b44"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 36, de 1º de julho de 2005
@@ -31,4 +31,82 @@ ANEXO ÚNICO
 
 Nome do veículo: Ducato Minibus Versão: Minibus Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: FIAT Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005 Nome do veículo: Peugeot Boxer M350L D Versão: M350L D Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Peugeot Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005 Nome do veículo: Peugeot Boxer M330M D Versão: M330M D Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Peugeot Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005 Nome do veículo: Peugeot Boxer M330L D Versão: M330L D Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Peugeot Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005 Nome do veículo: Peugeot Boxer M320L D Versão: M320L D Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Peugeot Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: Ducato    Minibus </p>    </td>    </tr>   <tr>     <td>    <p>Versão:    Minibus </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor </p>    </td>     </tr>   <tr>    <td>    <p>Tipo de    Ignição: por compressão </p>    </td>    </tr>   <tr>    <td>     <p>Cilindradas:    2.800cm³ </p>    </td>    </tr>   <tr>    <td>    <p>Marca:    FIAT </p>    </td>    </tr>    <tr>    <td>    <p>Fabricante:    Iveco Fiat do Brasil Ltda. - Brasil </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>     </td>    </tr>   <tr>    <td>    <p>Nome do veículo: Peugeot    Boxer M350L D </p>    </td>    </tr>   <tr>     <td>    <p>Versão:    M350L D </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor </p>    </td>     </tr>   <tr>    <td>    <p>Tipo de    Ignição: por compressão </p>    </td>    </tr>   <tr>    <td>     <p>Cilindradas:    2.800cm³ </p>    </td>    </tr>   <tr>    <td>    <p>Marca:    Peugeot </p>    </td>    </tr>    <tr>    <td>    <p>Fabricante:    Iveco Fiat do Brasil Ltda. - Brasil </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>     </td>    </tr>   <tr>    <td>    <p>Nome do    veículo: Peugeot Boxer M330M D </p>    </td>    </tr>   <tr>     <td>    <p>Versão:    M330M D </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor </p>    </td>     </tr>   <tr>    <td>    <p>Tipo de    Ignição: por compressão </p>    </td>    </tr>   <tr>    <td>     <p>Cilindradas:    2.800cm³ </p>    </td>    </tr>   <tr>    <td>    <p>Marca:    Peugeot </p>    </td>    </tr>    <tr>    <td>    <p>Fabricante:    Iveco Fiat do Brasil Ltda. - Brasil </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>     </td>    </tr>   <tr>    <td>    <p>Nome do veículo: Peugeot    Boxer M330L D </p>    </td>    </tr>   <tr>     <td>    <p>Versão:    M330L D </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor </p>    </td>     </tr>   <tr>    <td>    <p>Tipo de    Ignição: por compressão </p>    </td>    </tr>   <tr>    <td>     <p>Cilindradas:    2.800cm³ </p>    </td>    </tr>   <tr>    <td>    <p>Marca:    Peugeot </p>    </td>    </tr>    <tr>    <td>    <p>Fabricante:    Iveco Fiat do Brasil Ltda. - Brasil </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>     </td>    </tr>   <tr>    <td>    <p>Nome do veículo: Peugeot    Boxer M320L D </p>    </td>    </tr>   <tr>     <td>    <p>Versão:    M320L D </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor </p>    </td>     </tr>   <tr>    <td>    <p>Tipo de    Ignição: por compressão </p>    </td>    </tr>   <tr>    <td>     <p>Cilindradas:    2.800cm³ </p>    </td>    </tr>   <tr>    <td>    <p>Marca:    Peugeot </p>    </td>    </tr>    <tr>    <td>    <p>Fabricante:    Iveco Fiat do Brasil Ltda. - Brasil </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>     </td>    </tr>  </tbody></table>
+Nome do veículo: Ducato Minibus
+
+Versão: Minibus
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: FIAT
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005
+
+Nome do veículo: Peugeot Boxer M350L D
+
+Versão: M350L D
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Peugeot
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005
+
+Nome do veículo: Peugeot Boxer M330M D
+
+Versão: M330M D
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Peugeot
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005
+
+Nome do veículo: Peugeot Boxer M330L D
+
+Versão: M330L D
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Peugeot
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005
+
+Nome do veículo: Peugeot Boxer M320L D
+
+Versão: M320L D
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Peugeot
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005

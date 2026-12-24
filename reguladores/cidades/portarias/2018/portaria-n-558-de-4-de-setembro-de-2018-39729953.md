@@ -33,4 +33,6 @@ INÁCIO BENTO DE MORAIS JUNIOR
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROPONENTE</p></td><td><p>OBJETO</p></td><td><p>AGENTE FINANCEIRO</p></td><td><p>VALOR DE FINANCIAMENTO R$</p></td><td><p>MUNICÍPIOS BENEFICIADOS</p></td><td><p>Processo SEI</p></td></tr><tr><td><p>Empresa de Transporte Coletivo Viamão Ltda</p></td><td><p>Aquisição de 20 ônibus</p></td><td><p>Banco de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>7.305.500,00</p></td><td><p>Viamão - RS</p></td><td><p>80140.024826/2018-31</p></td></tr></table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIOS BENEFICIADOS | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Empresa de Transporte Coletivo Viamão Ltda | Aquisição de 20 ônibus | Banco de Desenvolvimento do Extremo Sul - BRDE | 7.305.500,00 | Viamão - RS | 80140.024826/2018-31 |

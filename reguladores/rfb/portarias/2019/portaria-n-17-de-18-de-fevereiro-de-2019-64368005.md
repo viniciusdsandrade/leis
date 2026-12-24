@@ -23,7 +23,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, tendo em vista a competên
 
 Art. 1oExcluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei no9.964, de 10 de abril de 2000 (Inadimplência por seis meses alternados) a pessoa jurídica R S ANDRADE LIMITADA - ME, CNPJ 11.434.347/0001-69, com efeitos a partir de 01 de março de 2019, tudo de acordo com proposta constante do Despacho Decisório anexo às fls.70/73 do processo administrativo a seguir indicado:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>DATA DO EFEITO</p></td></tr><tr><td><p>11.434.347/0001-69</p></td><td><p>R S ANDRADE LIMITADA - ME</p></td><td><p>14770.720101/2014-06</p></td><td><p>01/03/2019</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DO EFEITO |
+| --- | --- | --- | --- |
+| 11.434.347/0001-69 | R S ANDRADE LIMITADA - ME | 14770.720101/2014-06 | 01/03/2019 |
 
 Art. 2oEsta Portaria entra em vigor na data de sua publicação.
 

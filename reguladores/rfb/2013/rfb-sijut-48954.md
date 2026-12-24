@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48954/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48954/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48954"
-sha256_texto: "2c1fd06c0bff780596e03cff1766f2744ba67bf153a06ba9842ae2dd6a65a04f"
+sha256_texto: "b004749a78c01e1f5fa9fcfa758554e6bb082966abd2e85aebdd07e040e899f0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 33, de 23 de dezembro de 2013
@@ -27,11 +27,27 @@ A Delegada-Adjunta da Receita Federal do Brasil em São Bernardo do Campo - SP, 
 
 **Art. 2º** A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do Produto</p>    </td>    <td>    <p>Código/TIPI</p>    </td>    <td>    <p>Alíquota</p>    </td>   </tr>   <tr>    <td>    <p>Filme de polietileno (larguras diversas)</p>    </td>    <td>    <p>3920.10.99</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Filme Pe Coex (larguras diversas)</p>    </td>    <td>    <p>3920.62.99</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Filme PP Cast (larguras diversas)</p>    </td>    <td>    <p>3920.20.90</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Filme PP Cast - Pe Coex (larguras diversas)</p>    </td>    <td>    <p>3920.20.19</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Filme PEBDL – Filme transparente (larguras diversas)</p>    </td>    <td>    <p>3919.90.00</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Filme Ecoflex (larguras diversas)</p>    </td>    <td>    <p>3906.90.49</p>    </td>    <td>    <p>5%</p>    </td>   </tr>   <tr>    <td>    <p>Filme Ecoflex (larguras diversas)</p>    </td>    <td>    <p>3901.30.90</p>    </td>    <td>    <p>5%</p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| Filme de polietileno (larguras diversas) | 3920.10.99 | 15% |
+| Filme Pe Coex (larguras diversas) | 3920.62.99 | 15% |
+| Filme PP Cast (larguras diversas) | 3920.20.90 | 15% |
+| Filme PP Cast - Pe Coex (larguras diversas) | 3920.20.19 | 15% |
+| Filme PEBDL – Filme transparente (larguras diversas) | 3919.90.00 | 15% |
+| Filme Ecoflex (larguras diversas) | 3906.90.49 | 5% |
+| Filme Ecoflex (larguras diversas) | 3901.30.90 | 5% |
 
 **Art. 3º** Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir:
 
-<table>   <tr>    <td>    <p>Descrição do Produto</p>    </td>    <td>    <p>Finalidade</p>    </td>    <td>    <p>Código/TIPI</p>    </td>    <td>    <p>Alíquota</p>    </td>   </tr>   <tr>    <td>    <p>Folhas, tiras e lâminas de plásticos</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>3921.90.90</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Folhas e tiras de plásticos com pouco volume de    alumínio</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>7607.20.00</p>    </td>    <td>    <p>5%</p>    </td>   </tr>   <tr>    <td>    <p>Folhas e tiras de plásticos, auto-adesivas</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>3919.10.00</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Folhas e tiras de plásticos, alveolares (pequena    cavidade), reforçadas ou estratificadas (separadas)</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>3920.20.19</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Folhas e tiras de plásticos, alveolares (pequena    cavidade), reforçadas ou estratificadas (separadas)</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>3920.62.99</p>    </td>    <td>    <p>15%</p>    </td>   </tr>   <tr>    <td>    <p>Rolos ou folhas de papéis calandrados transparentes    ou translúcidos </p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>4806.40.00</p>    </td>    <td>    <p>5%</p>    </td>   </tr>   <tr>    <td>    <p>Rolos ou folhas de papéis ondulados, encrespados,    plissados, gofrados, estampados ou perfurados</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>4908.90.00</p>    </td>    <td>    <p>0%</p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código/TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Folhas, tiras e lâminas de plásticos | Industrialização | 3921.90.90 | 15% |
+| Folhas e tiras de plásticos com pouco volume de alumínio | Industrialização | 7607.20.00 | 5% |
+| Folhas e tiras de plásticos, auto-adesivas | Industrialização | 3919.10.00 | 15% |
+| Folhas e tiras de plásticos, alveolares (pequena cavidade), reforçadas ou estratificadas (separadas) | Industrialização | 3920.20.19 | 15% |
+| Folhas e tiras de plásticos, alveolares (pequena cavidade), reforçadas ou estratificadas (separadas) | Industrialização | 3920.62.99 | 15% |
+| Rolos ou folhas de papéis calandrados transparentes ou translúcidos | Industrialização | 4806.40.00 | 5% |
+| Rolos ou folhas de papéis ondulados, encrespados, plissados, gofrados, estampados ou perfurados | Industrialização | 4908.90.00 | 0% |
 
 **Art. 4º** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

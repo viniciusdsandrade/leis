@@ -33,4 +33,9 @@ CAMILO SOBREIRA DE SANTANA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Código do curso</p></td>      <td rowspan="1" colspan="1"><p>Ato autorizativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administração, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1285047</p></td>      <td rowspan="1" colspan="1"><p>Portaria SERES/MEC nº 584, de 17/08/2015, DOU 18/08/2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Física, licenciatura</p></td>      <td rowspan="1" colspan="1"><p>1025848</p></td>      <td rowspan="1" colspan="1"><p>Portaria SESU/MEC nº 1159, de 23/12/2008, DOU 24/12/2008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestão Comercial, tecnológico</p></td>      <td rowspan="1" colspan="1"><p>1025850</p></td>      <td rowspan="1" colspan="1"><p>Portaria SETEC/MEC nº 3, de 13/01/2009, DOU 26/01/2009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Química, licenciatura</p></td>      <td rowspan="1" colspan="1"><p>1025849</p></td>      <td rowspan="1" colspan="1"><p>Portaria SESU/MEC nº 3, de 05/01/2009, DOU 07/01/2009</p></td>     </tr>    </tbody>   </table>
+| Curso | Código do curso | Ato autorizativo |
+| --- | --- | --- |
+| Administração, bacharelado | 1285047 | Portaria SERES/MEC nº 584, de 17/08/2015, DOU 18/08/2015 |
+| Física, licenciatura | 1025848 | Portaria SESU/MEC nº 1159, de 23/12/2008, DOU 24/12/2008 |
+| Gestão Comercial, tecnológico | 1025850 | Portaria SETEC/MEC nº 3, de 13/01/2009, DOU 26/01/2009 |
+| Química, licenciatura | 1025849 | Portaria SESU/MEC nº 3, de 05/01/2009, DOU 07/01/2009 |

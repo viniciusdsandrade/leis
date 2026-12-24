@@ -89,4 +89,17 @@ JOSÉ RENAN VASCONCELOS CALHEIROS FILHO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Parentes em linha reta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grau</p></td>      <td rowspan="1" colspan="1"><p>Consanguinidade</p></td>      <td rowspan="1" colspan="1"><p>Afinidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Mãe/pai, filha/filho do agente público</p></td>      <td rowspan="1" colspan="1"><p>Sogra/sogro, nora/genro, madrasta/padrasto, enteada/enteado do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Avó/avô, neta/neto do agente público</p></td>      <td rowspan="1" colspan="1"><p>Avó/avô, neta/neto do cônjuge ou companheira/companheiro do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Bisavó/Bisavô, bisneta/bisneto do agente público</p></td>      <td rowspan="1" colspan="1"><p>Bisavó/Bisavô, bisneta/bisneto, cônjuge ou companheira/companheiro do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Parentes em linha colateral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grau</p></td>      <td rowspan="1" colspan="1"><p>Consanguinidade</p></td>      <td rowspan="1" colspan="1"><p>Afinidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>----------</p></td>      <td rowspan="1" colspan="1"><p>-----------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Irmã/irmão do agente público</p></td>      <td rowspan="1" colspan="1"><p>Cunhada/cunhado do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Tia/tio, sobrinha/sobrinho do agente público</p></td>      <td rowspan="1" colspan="1"><p>Tia/tio, sobrinha/sobrinho do cônjuge ou companheira/companheiro do agente público</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Parentes em linha reta</td></tr>
+<tr><td>Grau</td><td>Consanguinidade</td><td>Afinidade</td></tr>
+<tr><td>1º</td><td>Mãe/pai, filha/filho do agente público</td><td>Sogra/sogro, nora/genro, madrasta/padrasto, enteada/enteado do agente público</td></tr>
+<tr><td>2º</td><td>Avó/avô, neta/neto do agente público</td><td>Avó/avô, neta/neto do cônjuge ou companheira/companheiro do agente público</td></tr>
+<tr><td>3º</td><td>Bisavó/Bisavô, bisneta/bisneto do agente público</td><td>Bisavó/Bisavô, bisneta/bisneto, cônjuge ou companheira/companheiro do agente público</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Parentes em linha colateral</td></tr>
+<tr><td>Grau</td><td>Consanguinidade</td><td>Afinidade</td></tr>
+<tr><td>1º</td><td>----------</td><td>-----------</td></tr>
+<tr><td>2º</td><td>Irmã/irmão do agente público</td><td>Cunhada/cunhado do agente público</td></tr>
+<tr><td>3º</td><td>Tia/tio, sobrinha/sobrinho do agente público</td><td>Tia/tio, sobrinha/sobrinho do cônjuge ou companheira/companheiro do agente público</td></tr>
+</table>

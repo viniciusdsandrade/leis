@@ -45,4 +45,10 @@ SWEDENBERGER DO NASCIMENTO BARBOSA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>211130</p></td>      <td rowspan="1" colspan="1"><p>SAO LUIS</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA SAUDE JA AMBULATORIO DE ESPECIALIDADES MEDICAS</p></td>      <td rowspan="1" colspan="1"><p>0750379</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>1.501.850,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>GESTÃO MUNICIPAL DE SÃO LUIS/MA</p></td>      <td rowspan="1" colspan="1"><p>48.495.697,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>49.997.548,12</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>ESTABELECIMENTO</td><td>CNES</td><td>GESTÃO</td><td>VALOR ANUAL</td></tr>
+<tr><td>MA</td><td>211130</td><td>SAO LUIS</td><td>PROGRAMA SAUDE JA AMBULATORIO DE ESPECIALIDADES MEDICAS</td><td>0750379</td><td>MUNICIPAL</td><td>1.501.850,82</td></tr>
+<tr><td colspan="6">GESTÃO MUNICIPAL DE SÃO LUIS/MA</td><td>48.495.697,30</td></tr>
+<tr><td colspan="6">TOTAL</td><td>49.997.548,12</td></tr>
+</table>

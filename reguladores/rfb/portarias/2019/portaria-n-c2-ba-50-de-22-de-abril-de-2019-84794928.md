@@ -25,15 +25,57 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM SÃO JOSÉ DOS CAMPOS/SP, 
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Equipe de Cobrança - Controle e Acompanhamento Tributário (Eqcob)</p></td><td></td><td></td></tr><tr><td><p>Servidor</p></td><td><p>Cargo</p></td><td><p>Matr. Siape</p></td><td></td><td></td><td></td></tr><tr><td><p>Luciano Maia da Silva</p></td><td><p>ATRFB</p></td><td><p>1542261</p></td><td><p>Supervisor</p></td><td></td><td></td></tr><tr><td><p>Denis Frigi de Padua</p></td><td><p>ATRFB</p></td><td><p>1448768</p></td><td><p>Supervisor Substituto</p></td><td></td><td></td></tr><tr><td><p>Celso Luis Machado Garcez</p></td><td><p>ATRFB</p></td><td><p>0148804</p></td><td></td></tr><tr><td><p>Vanessa Targat Rolim</p></td><td><p>ATRFB</p></td><td><p>2030731</p></td><td></td></tr><tr><td><p>Marisa Leite Fernandes</p></td><td><p>ATRFB</p></td><td><p>1182161</p></td><td></td></tr><tr><td><p>Edimar Cesar Cervollo</p></td><td><p>ATRFB</p></td><td><p>2281435</p></td><td></td></tr><tr><td><p>Marcelo Medeiros Garofalo</p></td><td><p>ATRFB</p></td><td><p>1371838</p></td><td></td></tr><tr><td><p>Cristina Narumi Nakashima</p></td><td><p>ATRFB</p></td><td><p>1283025</p></td><td></td><td></td><td></td></tr><tr><td><p>Patricia Pommot Berto</p></td><td><p>ATRFB</p></td><td><p>1179567</p></td><td></td><td></td><td></td></tr></table>
+| Equipe de Cobrança - Controle e Acompanhamento Tributário (Eqcob) |  |  |  |
+| --- | --- | --- | --- |
+| Servidor | Cargo | Matr. Siape |  |
+| Luciano Maia da Silva | ATRFB | 1542261 | Supervisor |
+| Denis Frigi de Padua | ATRFB | 1448768 | Supervisor Substituto |
+| Celso Luis Machado Garcez | ATRFB | 0148804 |  |
+| Vanessa Targat Rolim | ATRFB | 2030731 |  |
+| Marisa Leite Fernandes | ATRFB | 1182161 |  |
+| Edimar Cesar Cervollo | ATRFB | 2281435 |  |
+| Marcelo Medeiros Garofalo | ATRFB | 1371838 |  |
+| Cristina Narumi Nakashima | ATRFB | 1283025 |  |
+| Patricia Pommot Berto | ATRFB | 1179567 |  |
 
-<table><tr></tr><tr><td><p>Equipe de Parcelamento (Eqpar)</p></td><td></td><td></td></tr><tr><td><p>Servidor</p></td><td><p>Cargo</p></td><td><p>Matr. Siape</p></td><td></td><td></td><td></td></tr><tr><td><p>Leticia Odorizi Taschetto Sasso</p></td><td><p>ATRFB</p></td><td><p>2030716</p></td><td><p>Supervisor</p></td><td></td><td></td></tr><tr><td><p>Tatiana Vieira Iasbec</p></td><td><p>ATRFB</p></td><td><p>1334845</p></td><td><p>Supervisor Substituto</p></td><td></td><td></td></tr><tr><td><p>Adriana de Fatima Januario</p></td><td><p>TSS</p></td><td><p>0948631</p></td><td></td><td></td><td></td></tr><tr><td><p>Celso Luis Machado Garcez</p></td><td><p>ATRFB</p></td><td><p>0148804</p></td><td></td></tr><tr><td><p>Edimar Cesar Cervollo</p></td><td><p>ATRFB</p></td><td><p>2281435</p></td><td></td></tr><tr><td><p>Marlene de Moura Silva</p></td><td><p>TSS</p></td><td><p>0935361</p></td><td></td></tr><tr><td><p>Kamille Maria Cordeiro Fernandes</p></td><td><p>ASS</p></td><td><p>1418477</p></td><td></td><td></td><td></td></tr><tr><td><p>Patricia Pommot Berto</p></td><td><p>ATRFB</p></td><td><p>1179567</p></td><td></td><td></td><td></td></tr></table>
+| Equipe de Parcelamento (Eqpar) |  |  |  |
+| --- | --- | --- | --- |
+| Servidor | Cargo | Matr. Siape |  |
+| Leticia Odorizi Taschetto Sasso | ATRFB | 2030716 | Supervisor |
+| Tatiana Vieira Iasbec | ATRFB | 1334845 | Supervisor Substituto |
+| Adriana de Fatima Januario | TSS | 0948631 |  |
+| Celso Luis Machado Garcez | ATRFB | 0148804 |  |
+| Edimar Cesar Cervollo | ATRFB | 2281435 |  |
+| Marlene de Moura Silva | TSS | 0935361 |  |
+| Kamille Maria Cordeiro Fernandes | ASS | 1418477 |  |
+| Patricia Pommot Berto | ATRFB | 1179567 |  |
 
-<table><tr></tr><tr><td><p>Equipe de Cadastro e Arrolamento (Eqcad)</p></td><td></td><td></td></tr><tr><td><p>Servidor</p></td><td><p>Cargo</p></td><td><p>Matr. Siape</p></td><td></td><td></td><td></td></tr><tr><td><p>Helio Cabral da Silva</p></td><td><p>ATRFB</p></td><td><p>0149868</p></td><td><p>Supervisor</p></td><td></td><td></td></tr><tr><td><p>Hiroko Kanno</p></td><td><p>ATRFB</p></td><td><p>0098809</p></td><td><p>Supervisor Substituto</p></td><td></td><td></td></tr><tr><td><p>Ricardo da Rocha Correa</p></td><td><p>ATRFB</p></td><td><p>0098718</p></td><td></td></tr><tr><td><p>Adilson Aparecido Massagrande Filho</p></td><td><p>ATRFB</p></td><td><p>1257677</p></td><td></td></tr><tr><td><p>Marcelino Yuki Tanaka</p></td><td><p>ATRFB</p></td><td><p>1285149</p></td><td></td></tr></table>
+| Equipe de Cadastro e Arrolamento (Eqcad) |  |  |  |
+| --- | --- | --- | --- |
+| Servidor | Cargo | Matr. Siape |  |
+| Helio Cabral da Silva | ATRFB | 0149868 | Supervisor |
+| Hiroko Kanno | ATRFB | 0098809 | Supervisor Substituto |
+| Ricardo da Rocha Correa | ATRFB | 0098718 |  |
+| Adilson Aparecido Massagrande Filho | ATRFB | 1257677 |  |
+| Marcelino Yuki Tanaka | ATRFB | 1285149 |  |
 
-<table><tr></tr><tr><td><p>Equipe de Compensação e Cobrança - Orientação e Análise Tributária (Eqcom)</p></td><td></td><td></td></tr><tr><td><p>Servidor</p></td><td><p>Cargo</p></td><td><p>Matr. Siape</p></td><td></td><td></td><td></td></tr><tr><td><p>Claudia Regina Vieira de Andrade</p></td><td><p>ATRFB</p></td><td><p>1541842</p></td><td><p>Supervisor</p></td><td></td><td></td></tr><tr><td><p>Carlos Edson Campos Batista</p></td><td><p>ATRFB</p></td><td><p>0147636</p></td><td><p>Supervisor Substituto</p></td><td></td><td></td></tr><tr><td><p>Erika Akie Akamatsu Sagario</p></td><td><p>ATRFB</p></td><td><p>1352718</p></td><td></td><td></td><td></td></tr><tr><td><p>Robson Rodrigues Machado</p></td><td><p>ASS</p></td><td><p>1379224</p></td><td></td></tr></table>
+| Equipe de Compensação e Cobrança - Orientação e Análise Tributária (Eqcom) |  |  |  |
+| --- | --- | --- | --- |
+| Servidor | Cargo | Matr. Siape |  |
+| Claudia Regina Vieira de Andrade | ATRFB | 1541842 | Supervisor |
+| Carlos Edson Campos Batista | ATRFB | 0147636 | Supervisor Substituto |
+| Erika Akie Akamatsu Sagario | ATRFB | 1352718 |  |
+| Robson Rodrigues Machado | ASS | 1379224 |  |
 
-<table><tr></tr><tr><td><p>Equipe de Restituição e Pagamento (Eqpag)</p></td><td></td><td></td></tr><tr><td><p>Servidor</p></td><td><p>Cargo</p></td><td><p>Matr. Siape</p></td><td></td><td></td><td></td></tr><tr><td><p>Claudia Regina Vieira de Andrade</p></td><td><p>ATRFB</p></td><td><p>1541842</p></td><td><p>Supervisor</p></td><td></td><td></td></tr><tr><td><p>Sandra Souza Bacelar de Carvalho</p></td><td><p>TSS</p></td><td><p>1449939</p></td><td><p>Supervisor Substituto</p></td><td></td><td></td></tr><tr><td><p>Carlos Edson Campos Batista</p></td><td><p>ATRFB</p></td><td><p>0147636</p></td><td></td><td></td><td></td></tr><tr><td><p>Flavio de Castro e Almeida</p></td><td><p>ATRFB</p></td><td><p>1286575</p></td><td></td><td></td><td></td></tr><tr><td><p>Degnaldo Jose Zapparoli</p></td><td><p>ATRFB</p></td><td><p>0151593</p></td><td></td></tr><tr><td><p>Robson Rodrigues Machado</p></td><td><p>ASS</p></td><td><p>1379224</p></td><td></td></tr></table>
+| Equipe de Restituição e Pagamento (Eqpag) |  |  |  |
+| --- | --- | --- | --- |
+| Servidor | Cargo | Matr. Siape |  |
+| Claudia Regina Vieira de Andrade | ATRFB | 1541842 | Supervisor |
+| Sandra Souza Bacelar de Carvalho | TSS | 1449939 | Supervisor Substituto |
+| Carlos Edson Campos Batista | ATRFB | 0147636 |  |
+| Flavio de Castro e Almeida | ATRFB | 1286575 |  |
+| Degnaldo Jose Zapparoli | ATRFB | 0151593 |  |
+| Robson Rodrigues Machado | ASS | 1379224 |  |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União, revogando a Portaria DRF/SJC Nº 6, de 14 de janeiro de 2019, publicada no DOU Nº 10, de 15 de janeiro de 2019.
 

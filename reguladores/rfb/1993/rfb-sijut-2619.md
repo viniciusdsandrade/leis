@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2619/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2619/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2619"
-sha256_texto: "318bddd38dde2cc95594a011344ea419fc55dade4a15d525199e74305482530a"
+sha256_texto: "5207a8a3727485dbbb2852a1bd0c814bfe69e1ed6f41826bac70c804cd6e1009"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 107, de 29 de julho de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para o dia 30 de julho de 1993:
 
 DIA Cr$ 30/07/93 42.275,39
 
-<table>        <tbody>          <tr>            <td>                        DIA                  Cr$                               30/07/93             42.275,39            </td>          </tr>        </tbody>      </table>
+DIA Cr$ 30/07/93 42.275,39
 
 OSIRIS DE AZEVEDO LOPES FILHO

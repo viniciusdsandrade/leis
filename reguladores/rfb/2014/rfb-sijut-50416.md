@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50416/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50416/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50416"
-sha256_texto: "6d7f3f273382e9a97d706d39d9a297ceb23498d1cbb8a8ed2da3087ef67dd1a8"
+sha256_texto: "d19cabfb3818302621558b071b83387f39f7beb7608a53d1c3e328ec3d843288"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/JPA nº 32, de 6 de março de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOÃO PESSOA/PB, tendo em vista a com
 
 **Art. 1º** - Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso VIII do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - declaração de inaptidão da inscrição no Cadastro Nacional da Pessoa Jurídica, o contribuinte relacionado no quadro abaixo, com efeitos a partir de 01 de abril de 2014, conforme Despacho Decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>09.256.025/0001-25 </p>    </td>    <td>    <p>ADEZIA MARIA DE ALMEIDA    GOMES - ME </p>    </td>    <td>    <p>14747-720.171/2013-62 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 09.256.025/0001-25 | ADEZIA MARIA DE ALMEIDA GOMES - ME | 14747-720.171/2013-62 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

@@ -25,6 +25,8 @@ Publica o Credenciamento das Empresas Fabricantes-Convertedoras de Bobina de Pap
 
 **Nº 218 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento das empresas fabricantes - convertedoras a seguir identificada para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p> </p> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>BOBINAS.COM INDUSTRIA E COMERCIO LTDA - EPP</p> </td> <td> <p>Rua Antônio Viana, SN, Qd D-1, Lt 22/26, Vila Braz, Terezópolis de Goiás - GO</p> </td> <td> <p>08.583.032/0001-79</p> </td> <td> <p>10.407.800-6</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| BOBINAS.COM INDUSTRIA E COMERCIO LTDA - EPP | Rua Antônio Viana, SN, Qd D-1, Lt 22/26, Vila Braz, Terezópolis de Goiás - GO | 08.583.032/0001-79 | 10.407.800-6 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

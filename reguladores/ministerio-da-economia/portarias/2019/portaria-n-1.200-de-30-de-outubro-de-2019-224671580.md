@@ -29,4 +29,19 @@ ROGÉRIO MARINHO
 
 Modelos de Registradores Eletrônicos de Ponto
 
-<table><tr></tr><tr><td><p>Número de Registro MTE</p></td><td><p>Modelo</p></td></tr><tr><td><p>526</p></td><td><p>CONDNREP 3000 1BBK</p></td></tr><tr><td><p>527</p></td><td><p>CONDNREP 3000 1ABO</p></td></tr><tr><td><p>528</p></td><td><p>CONDNREP 3000 1ABK</p></td></tr><tr><td><p>529</p></td><td><p>CONDNREP 3000 1AXO</p></td></tr><tr><td><p>530</p></td><td><p>CONDNREP 3000 1AXK</p></td></tr><tr><td><p>531</p></td><td><p>CONDNREP 3000 1BBO</p></td></tr><tr><td><p>532</p></td><td><p>CONDNREP 3000 1BXO</p></td></tr><tr><td><p>533</p></td><td><p>CONDNREP 3000 1BXK</p></td></tr><tr><td><p>534</p></td><td><p>CONDNREP 3000 1CBO</p></td></tr><tr><td><p>535</p></td><td><p>CONDNREP 3000 1CBK</p></td></tr><tr><td><p>536</p></td><td><p>CONDNREP 3000 1CXO</p></td></tr><tr><td><p>537</p></td><td><p>CONDNREP 3000 1CXK</p></td></tr><tr><td><p>538</p></td><td><p>CONDNREP 3000 1XBO</p></td></tr><tr><td><p>539</p></td><td><p>CONDNREP 3000 1XBK</p></td></tr></table>
+| Número de Registro MTE | Modelo |
+| --- | --- |
+| 526 | CONDNREP 3000 1BBK |
+| 527 | CONDNREP 3000 1ABO |
+| 528 | CONDNREP 3000 1ABK |
+| 529 | CONDNREP 3000 1AXO |
+| 530 | CONDNREP 3000 1AXK |
+| 531 | CONDNREP 3000 1BBO |
+| 532 | CONDNREP 3000 1BXO |
+| 533 | CONDNREP 3000 1BXK |
+| 534 | CONDNREP 3000 1CBO |
+| 535 | CONDNREP 3000 1CBK |
+| 536 | CONDNREP 3000 1CXO |
+| 537 | CONDNREP 3000 1CXK |
+| 538 | CONDNREP 3000 1XBO |
+| 539 | CONDNREP 3000 1XBK |

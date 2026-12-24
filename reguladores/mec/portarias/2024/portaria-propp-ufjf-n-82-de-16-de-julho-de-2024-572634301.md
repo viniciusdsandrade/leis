@@ -27,7 +27,11 @@ O Pró-reitor de Pós-Graduação e Pesquisa em exercício da Universidade Feder
 
 1.1.1 - Seleção nº 07: Departamento de História - Processo nº 23071.948527/2023-83 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>VITOR IZECKSOHN</p></td>      <td rowspan="1" colspan="1"><p>9,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANTÔNIO MORANT ARIÑO</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>TATYANA DE AMARAL MAIA</p></td>      <td rowspan="1" colspan="1"><p>8,80</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | VITOR IZECKSOHN | 9,70 |
+| 2º | ANTÔNIO MORANT ARIÑO | 9,00 |
+| 3º | TATYANA DE AMARAL MAIA | 8,80 |
 
 2 - Edital nº 009/2023 - PROPP - Seleção de Professor Visitante
 
@@ -35,7 +39,12 @@ O Pró-reitor de Pós-Graduação e Pesquisa em exercício da Universidade Feder
 
 2.1.1 - Seleção nº 08: Departamento de Letras - Processo nº 23071.939848/2023-97 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>WILLIAM JOHN DOMINIK</p></td>      <td rowspan="1" colspan="1"><p>9,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>HELENA BONITO COUTO PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>9,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>CARLOS MARTINS VERSIANI DOS ANJOS</p></td>      <td rowspan="1" colspan="1"><p>8,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>IVAL DE ASSIS CRIPA</p></td>      <td rowspan="1" colspan="1"><p>7,47</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | WILLIAM JOHN DOMINIK | 9,50 |
+| 2º | HELENA BONITO COUTO PEREIRA | 9,39 |
+| 3º | CARLOS MARTINS VERSIANI DOS ANJOS | 8,47 |
+| 4º | IVAL DE ASSIS CRIPA | 7,47 |
 
 3 - Edital nº 010/2024 - PROPP - Seleção de Professor Visitante
 
@@ -43,7 +52,10 @@ O Pró-reitor de Pós-Graduação e Pesquisa em exercício da Universidade Feder
 
 3.1.1 - Seleção nº 09: Departamento de Clínica Médica - Processo nº 23071.950376/2023-23 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUCIANA DEBORTOLI DE CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>7,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LESLIE ECKER FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>5,50</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LUCIANA DEBORTOLI DE CARVALHO | 7,07 |
+| 2º | LESLIE ECKER FERREIRA | 5,50 |
 
 4 - Edital nº 012/2024 - PROPP - Seleção de Professor Visitante
 
@@ -51,7 +63,13 @@ O Pró-reitor de Pós-Graduação e Pesquisa em exercício da Universidade Feder
 
 4.1.1 - Seleção nº 11: Departamento de Biologia - Processo nº 23071.902806/2024-81 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PEDRO MANUEL VILLA</p></td>      <td rowspan="1" colspan="1"><p>9,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>DIEGO MARCEL PARREIRA DE CASTRO</p></td>      <td rowspan="1" colspan="1"><p>7,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO BARBOSA FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>6,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>JUDIT KRISZTA SZABO</p></td>      <td rowspan="1" colspan="1"><p>6,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>FRANCIANE CEDROLA VALE</p></td>      <td rowspan="1" colspan="1"><p>5,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | PEDRO MANUEL VILLA | 9,90 |
+| 2º | DIEGO MARCEL PARREIRA DE CASTRO | 7,20 |
+| 3º | RODRIGO BARBOSA FERREIRA | 6,70 |
+| 4º | JUDIT KRISZTA SZABO | 6,20 |
+| 5º | FRANCIANE CEDROLA VALE | 5,60 |
 
 5 - Edital nº 011/2024 - PROPP - Seleção de Professor Visitante
 
@@ -59,7 +77,10 @@ O Pró-reitor de Pós-Graduação e Pesquisa em exercício da Universidade Feder
 
 5.1.1 - Seleção nº 10: Departamento de Psicologia - Processo nº 23071.907218/2024-34 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ALEXANDER HOCHDORN</p></td>      <td rowspan="1" colspan="1"><p>8,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LEANDRO DA SILVA SAUER</p></td>      <td rowspan="1" colspan="1"><p>8,77</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ALEXANDER HOCHDORN | 8,93 |
+| 2º | LEANDRO DA SILVA SAUER | 8,77 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

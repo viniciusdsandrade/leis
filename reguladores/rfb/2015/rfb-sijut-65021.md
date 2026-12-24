@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65021/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65021/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65021"
-sha256_texto: "16e01db74cf09bd261ef49170e11e80a20afdfa9537b6a93f3447e79e0543edc"
+sha256_texto: "750ae3ad47efdb2bd45b7e9829707a8ee02e9022fb09f3ab07b1baf97ca84521"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MAC nº 9, de 25 de maio de 2015
@@ -25,6 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MACEIÓ/AL, no uso das atribuições 
 
 Declarar nula a inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ) do estabelecimento abaixo identificado, com base no inciso III, art. 33, da IN 1.470/2014, pelos motivos expostos no processo administrativo mencionado:
 
-<table>  	<col>  	<tr>  		<td>  			<p>Interessado:  			ESCOLA MUNICIPAL DE 1 E 2 GRAUS SENADOR ARNON DE MELLO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			35.742.303/0001-64</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Efeitos  			a partir da publicação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo  			n: 10.410-721.215/2015-84</p>  		</td>  	</tr>  </table>
+Interessado: ESCOLA MUNICIPAL DE 1 E 2 GRAUS SENADOR ARNON DE MELLO
+
+CNPJ: 35.742.303/0001-64
+
+Efeitos a partir da publicação
+
+Processo n: 10.410-721.215/2015-84
 
 PLÍNIO ALVES FEITOSA FILHO

@@ -37,7 +37,13 @@ RIM: 24.08
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 13 PA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - responsável técnico: Silvia Regina da Cruz Migone, nefrologista, CRM 5355 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Ana Paula de Sousa Monteiro, nefrologista, CRM 8577 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Viviane de Paiva Rego, nefrologista, CRM 9117 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 13 PA 01
+
+II - responsável técnico: Silvia Regina da Cruz Migone, nefrologista, CRM 5355 - PA;
+
+VII - membro: Ana Paula de Sousa Monteiro, nefrologista, CRM 8577 - PA;
+
+VIII - membro: Viviane de Paiva Rego, nefrologista, CRM 9117 - PA.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65965/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65965/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65965"
-sha256_texto: "13c01545d50d171789833741be71dfb85d9777e86f3f2e1673c6ce21a394dbed"
+sha256_texto: "462d4dff5bbc2f6053699fca153d24279a53a4383f5bf1827ed945cf36f87e64"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ARF/MCS nº 7, de 8 de julho de 2015
@@ -25,7 +25,10 @@ O AGENTE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM MOGI DAS CRUZES, no uso da c
 
 **Art.1º** Declarar o CANCELAMENTO de ofício das inscrições abaixo relacionadas no Cadastro de Pessoas Físicas, por haver sido atribuído mais de um número de inscrição para a mesma pessoa física.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>TITULAR</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>387.696.328-12</p>  		</td>  		<td>  			<p>JULIO  			FERREIRA DA SILVA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>398.359.568-55</p>  		</td>  		<td>  			<p>JULIO  			FERREIRA DA SILVA</p>  		</td>  	</tr>  </table>
+| CPF | TITULAR |
+| --- | --- |
+| 387.696.328-12 | JULIO FERREIRA DA SILVA |
+| 398.359.568-55 | JULIO FERREIRA DA SILVA |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data da sua publicação.
 

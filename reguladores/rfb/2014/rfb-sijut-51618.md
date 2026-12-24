@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51618/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51618/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51618"
-sha256_texto: "f94918988ede6ae1640f08e76869c1e9b8b843d6a116378dbfff07c836159a3f"
+sha256_texto: "5fac5019039bbc15ccf83acc802903984e91f98f1859841c84e924d4b1676304"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 7, de 9 de abril de 2014
@@ -39,4 +39,4 @@ ANEXO ÚNICO
 
 Relação das pessoas excluídas do Parcelamento Especial (Paex 130).
 
-<table>   <tr>    <td>    <p>00.416.410/0001-18</p>    </td>   </tr>  </table>
+00.416.410/0001-18

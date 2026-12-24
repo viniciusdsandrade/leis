@@ -33,4 +33,30 @@ ANDRÉ PEPITONE DA NÓBREGA
 
 Valores dos prêmios unitários do mecanismo do ACR para cada classe de produto e fator F, referenciados à data-base de janeiro de 2019, para os geradores que optarem pela repactuação em 2019, com vigência a partir de 2020.
 
-<table><tr></tr><tr><td><p>CLASSE DE PRODUTO</p></td><td><p>FATOR F</p></td><td><p>PRODUTO</p></td><td><p>Prêmio unitário R$/MWh</p></td></tr><tr><td><p>P</p></td><td><p>0</p></td><td><p>P100</p></td><td><p>24,94</p></td></tr><tr><td><p>P</p></td><td><p>1</p></td><td><p>P99</p></td><td><p>23,42</p></td></tr><tr><td><p>P</p></td><td><p>2</p></td><td><p>P98</p></td><td><p>21,95</p></td></tr><tr><td><p>P</p></td><td><p>3</p></td><td><p>P97</p></td><td><p>20,53</p></td></tr><tr><td><p>P</p></td><td><p>4</p></td><td><p>P96</p></td><td><p>19,18</p></td></tr><tr><td><p>P</p></td><td><p>5</p></td><td><p>P95</p></td><td><p>17,85</p></td></tr><tr><td><p>P</p></td><td><p>6</p></td><td><p>P94</p></td><td><p>16,58</p></td></tr><tr><td><p>P</p></td><td><p>7</p></td><td><p>P93</p></td><td><p>15,38</p></td></tr><tr><td><p>P</p></td><td><p>8</p></td><td><p>P92</p></td><td><p>14,25</p></td></tr><tr><td><p>P</p></td><td><p>9</p></td><td><p>P91</p></td><td><p>13,16</p></td></tr><tr><td><p>P</p></td><td><p>10</p></td><td><p>P90</p></td><td><p>12,09</p></td></tr><tr><td><p>P</p></td><td><p>11</p></td><td><p>P89</p></td><td><p>11,05</p></td></tr><tr><td><p>SP</p></td><td><p>0</p></td><td><p>SP100</p></td><td><p>21,41</p></td></tr><tr><td><p>SP</p></td><td><p>1</p></td><td><p>SP99</p></td><td><p>19,89</p></td></tr><tr><td><p>SP</p></td><td><p>2</p></td><td><p>SP98</p></td><td><p>18,42</p></td></tr><tr><td><p>SP</p></td><td><p>3</p></td><td><p>SP97</p></td><td><p>17,00</p></td></tr><tr><td><p>SP</p></td><td><p>4</p></td><td><p>SP96</p></td><td><p>15,65</p></td></tr><tr><td><p>SP</p></td><td><p>5</p></td><td><p>SP95</p></td><td><p>14,32</p></td></tr><tr><td><p>SP</p></td><td><p>6</p></td><td><p>SP94</p></td><td><p>13,05</p></td></tr><tr><td><p>SP</p></td><td><p>7</p></td><td><p>SP93</p></td><td><p>11,85</p></td></tr><tr><td><p>SP</p></td><td><p>8</p></td><td><p>SP92</p></td><td><p>10,72</p></td></tr><tr><td><p>SP</p></td><td><p>9</p></td><td><p>SP91</p></td><td><p>9,63</p></td></tr><tr><td><p>SP</p></td><td><p>10</p></td><td><p>SP90</p></td><td><p>8,56</p></td></tr><tr><td><p>SP</p></td><td><p>11</p></td><td><p>SP89</p></td><td><p>7,52</p></td></tr><tr><td><p>SPR</p></td><td><p>0</p></td><td><p>SPR100</p></td><td><p>10% do preço</p></td></tr></table>
+| CLASSE DE PRODUTO | FATOR F | PRODUTO | Prêmio unitário R$/MWh |
+| --- | --- | --- | --- |
+| P | 0 | P100 | 24,94 |
+| P | 1 | P99 | 23,42 |
+| P | 2 | P98 | 21,95 |
+| P | 3 | P97 | 20,53 |
+| P | 4 | P96 | 19,18 |
+| P | 5 | P95 | 17,85 |
+| P | 6 | P94 | 16,58 |
+| P | 7 | P93 | 15,38 |
+| P | 8 | P92 | 14,25 |
+| P | 9 | P91 | 13,16 |
+| P | 10 | P90 | 12,09 |
+| P | 11 | P89 | 11,05 |
+| SP | 0 | SP100 | 21,41 |
+| SP | 1 | SP99 | 19,89 |
+| SP | 2 | SP98 | 18,42 |
+| SP | 3 | SP97 | 17,00 |
+| SP | 4 | SP96 | 15,65 |
+| SP | 5 | SP95 | 14,32 |
+| SP | 6 | SP94 | 13,05 |
+| SP | 7 | SP93 | 11,85 |
+| SP | 8 | SP92 | 10,72 |
+| SP | 9 | SP91 | 9,63 |
+| SP | 10 | SP90 | 8,56 |
+| SP | 11 | SP89 | 7,52 |
+| SPR | 0 | SPR100 | 10% do preço |

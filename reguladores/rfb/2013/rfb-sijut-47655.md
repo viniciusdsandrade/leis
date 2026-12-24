@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47655/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47655/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47655"
-sha256_texto: "18d8bde8dc7844dbff82117ddd34586d2e30bb739da19d8441fb87ecd5fb7b9b"
+sha256_texto: "52903a1e373cd63be334033dd9825f01b528e193a2be1e43afff9fc793774a79"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 289, de 6 de novembro de 2013
@@ -25,6 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso da atribuição
 
 Artigo único. Declarar a nulidade das inscrições no Cadastro de Pessoas Físicas (CPF) abaixo identificadas, com efeitos ex tunc, tendo em vista a constatação de fraude na inscrição ou mesmo hipótese de inexistência da pessoa física, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>PEDRO VOLTMANN MARTINS </p>    </td>    <td>    <p>628.581.730-87 </p>    </td>    <td>    <p>10980.005746/2009-13 </p>    </td>   </tr>   <tr>    <td>    <p>PEDRO VOLTMAN MARTINS </p>    </td>    <td>    <p>042.939.349-01 </p>    </td>    <td>    <p>10980.005746/2009-13 </p>    </td>   </tr>   <tr>    <td>    <p>PEDRO MARTINS </p>    </td>    <td>    <p>019.221.028-90 </p>    </td>    <td>    <p>10980.005746/2009-13 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| PEDRO VOLTMANN MARTINS | 628.581.730-87 | 10980.005746/2009-13 |
+| PEDRO VOLTMAN MARTINS | 042.939.349-01 | 10980.005746/2009-13 |
+| PEDRO MARTINS | 019.221.028-90 | 10980.005746/2009-13 |
 
 ARTHUR CEZAR ROCHA CAZELLA

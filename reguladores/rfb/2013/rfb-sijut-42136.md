@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42136/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42136/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42136"
-sha256_texto: "5d647d952e67a670c6663459410f81b22858d00a4e8fb63f1994cdb8b40dffcb"
+sha256_texto: "09fe47af058dd2acb9ae4fee1a8b20b5bfaa7b7417375991933547207f73808e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/LON nº 32, de 20 de maio de 2013
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM LONDRINA/PR, no uso das atribuições
 
 **Art. 1º** - Declarar, em consideração ao que consta dos processos administrativos fiscais, por não ter sido localizado no endereço informado no CNPJ, a inaptidão da inscrição no Cadastro Nacional de Pessoas Jurídicas do Ministério da Fazenda (CNPJ/MF) e a inidoneidade dos documentos fiscais por elas emitidas, das pessoas jurídicas abaixo relacionadas:
 
-<table>   <tr>    <td>    <p>Processo nº </p>    </td>    <td>    <p>CNPJ nº </p>    </td>    <td>    <p>Razão Social </p>    </td>   </tr>   <tr>    <td>    <p>11634.720292/2013-93 </p>    </td>    <td>    <p>09.528.348/0001-20 </p>    </td>    <td>    <p>Rodac Transporte e Logisitica Ltda - ME</p>    </td>   </tr>   <tr>    <td>    <p>11634.720295/2013-27 </p>    </td>    <td>    <p>10.597.815/0001-53 </p>    </td>    <td>    <p>IMC Transportes Ltda -ME </p>    </td>   </tr>   <tr>    <td>    <p>1634.720296/2013-71 </p>    </td>    <td>    <p>08.228.500/0001-97 </p>    </td>    <td>    <p>Prolog Transportes Ltda - ME </p>    </td>   </tr>  </table>
+| Processo nº | CNPJ nº | Razão Social |
+| --- | --- | --- |
+| 11634.720292/2013-93 | 09.528.348/0001-20 | Rodac Transporte e Logisitica Ltda - ME |
+| 11634.720295/2013-27 | 10.597.815/0001-53 | IMC Transportes Ltda -ME |
+| 1634.720296/2013-71 | 08.228.500/0001-97 | Prolog Transportes Ltda - ME |
 
 **Art. 2º** - A presente declaração de inaptidão produz efeitos a partir da data de publicação no D.O.U.
 

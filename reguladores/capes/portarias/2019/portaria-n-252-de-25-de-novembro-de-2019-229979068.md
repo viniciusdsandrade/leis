@@ -25,7 +25,12 @@ CONSIDERANDO O constante dos autos do processo nº 23038.014647/2018-24, resolve
 
 **Art. 1º** Estabelecer o calendário de atividades da Diretoria de Avaliação para o ano de 2020.
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>DATA</p></td></tr><tr><td><p>Prazo Final do COLETA - ano base 2019</p><p>• Envio dos dados pelo coordenador de programa</p></td><td><p>09 de abril</p><p></p></td></tr><tr><td><p>Prazo Final do COLETA - ano base 2019</p><p>• Chancela pela pró-Reitoria</p></td><td><p>17 de abril</p></td></tr><tr><td><p>Submissão de Propostas de Cursos Novos (APCN)</p></td><td><p>22 de abril a 21 de maio</p></td></tr><tr><td><p>Mudança de Área Básica/Área de Avaliação/Modalidade</p></td><td><p>05 de outubro a 30 de outubro</p></td></tr></table>
+| ATIVIDADE | DATA |
+| --- | --- |
+| Prazo Final do COLETA - ano base 2019<br>• Envio dos dados pelo coordenador de programa | 09 de abril |
+| Prazo Final do COLETA - ano base 2019<br>• Chancela pela pró-Reitoria | 17 de abril |
+| Submissão de Propostas de Cursos Novos (APCN) | 22 de abril a 21 de maio |
+| Mudança de Área Básica/Área de Avaliação/Modalidade | 05 de outubro a 30 de outubro |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

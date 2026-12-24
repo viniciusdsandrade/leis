@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56411/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56411/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56411"
-sha256_texto: "71f4f3b00b8ab97d3ff9f2ca4dd1d365189f065ce797dcf2cb45e7c807a2dc58"
+sha256_texto: "c9399d879fee66b962f3076a7e8bf46aebcb6a3b8f1233ffc8d53eef867570cd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 116, de 17 de setembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FOLTRAN  			ATACADISTA DE GÊNEROS ALIMENTÍCIOS LTDA</p>  		</td>  		<td>  			<p>01.789.003/0001-19</p>  		</td>  		<td>  			<p>10980.003321/2005-46</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| FOLTRAN ATACADISTA DE GÊNEROS ALIMENTÍCIOS LTDA | 01.789.003/0001-19 | 10980.003321/2005-46 |
 
 ARTHUR CEZAR ROCHA CAZELLA

@@ -29,13 +29,19 @@ C O N V Ê N I O
 
 Os itens 33, 84 e 85 do Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passam a vigorar com a seguinte redação:
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      33     </p>    </td>    <td>               <p>      AMAZÔNIA CELULAR S.A.     </p>    </td>    <td>               <p>      Belém-PA     </p>    </td>    <td>               <p>      PA, MA, RR, AP, AM (SMC)     </p>    </td>   </tr><tr><td>               <p>      84     </p>    </td>    <td>               <p>      ALBRA TELECOMUNICAÇÕES S.A.     </p>    </td>    <td>               <p>      Rio de Janeiro-RJ     </p>    </td>    <td>               <p>      Todo Território Nacional (STFC em LDN e LDI) e PR e SC (SMP)     </p>    </td>   </tr><tr><td>               <p>      85     </p>    </td>    <td>               <p>      ENGEVOX TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>               <p>      Belo Horizonte-MG     </p>    </td>    <td>               <p>      BA e MG (STFC Local, LDN e LDI)     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 33 | AMAZÔNIA CELULAR S.A. | Belém-PA | PA, MA, RR, AP, AM (SMC) |
+| 84 | ALBRA TELECOMUNICAÇÕES S.A. | Rio de Janeiro-RJ | Todo Território Nacional (STFC em LDN e LDI) e PR e SC (SMP) |
+| 85 | ENGEVOX TELECOMUNICAÇÕES LTDA | Belo Horizonte-MG | BA e MG (STFC Local, LDN e LDI) |
 
 Cláusula segunda
 
 O Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vigorar acrescido dos itens 89 e 90 com a seguinte redação:
 
-<table><tr><td>               <p>      89     </p>    </td>    <td>               <p>      EASYTONE TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>               <p>      São Paulo-SP     </p>    </td>    <td>               <p>      SP, RJ, ES, MG, PR, RS, DF, GO, BA, PE, RN, CE e PA (STFC Local, LDN e LDN)     </p>    </td>   </tr><tr><td>               <p>      90     </p>    </td>    <td>               <p>      KONECTA TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>               <p>      São Paulo-SP     </p>    </td>    <td>               <p>      SP (STFC Local)     </p>    </td>   </tr></table>
+| 89 | EASYTONE TELECOMUNICAÇÕES LTDA | São Paulo-SP | SP, RJ, ES, MG, PR, RS, DF, GO, BA, PE, RN, CE e PA (STFC Local, LDN e LDN) |
+| --- | --- | --- | --- |
+| 90 | KONECTA TELECOMUNICAÇÕES LTDA | São Paulo-SP | SP (STFC Local) |
 
 Cláusula terceira
 

@@ -77,11 +77,17 @@ d) Tabela de Códigos de Mercadorias
 
 3.1 - CABEÇALHO
 
-<table><tr><td>               <p>      SISTEMA ELETRÔNICO DE PROCESSAMENTO DE DADOS CONVÊNIO ICMS 01/84 - PEDIDO/COMUNICAÇAO     </p>    </td>   </tr></table>
+SISTEMA ELETRÔNICO DE PROCESSAMENTO DE DADOS CONVÊNIO ICMS 01/84 - PEDIDO/COMUNICAÇAO
 
-<table><tr><td>               <p>      1     </p>    </td>    <td rowspan="2">               <p>      Unidade da Federação     </p>    </td>   </tr><tr><td>     <p>     </p>    </td>   </tr></table>
+<table>
+<tr><td>1</td><td rowspan="2">Unidade da Federação</td></tr>
+<tr><td></td></tr>
+</table>
 
-<table><tr><td>               <p>      2     </p>    </td>    <td>     <p>     </p>    </td>   </tr><tr><td colspan="2">     <p>     </p>    </td>   </tr></table>
+<table>
+<tr><td>2</td><td></td></tr>
+<tr><td colspan="2"></td></tr>
+</table>
 
 QUADRO 1: UNIDADE DA FEDERAÇÃO
 
@@ -93,7 +99,17 @@ QUADRO 2: PROCESSAMENTO
 
 Não preencher
 
-<table><tr><td colspan="3">            <p>     .3    </p>   </td>   <td colspan="2" rowspan="2">            <p>     MOTIVO DO PREENCHIMENTO    </p>   </td>  </tr><tr><td colspan="3">    <p>    </p>   </td>  </tr><tr><td colspan="5">    <p>    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td colspan="3">    <p>    </p>   </td>   <td>            <p>     USO    </p>   </td>  </tr><tr><td colspan="5">    <p>    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td colspan="3">    <p>    </p>   </td>   <td>            <p>     ALTERAÇÃO DE USO    </p>   </td>  </tr><tr><td colspan="5">    <p>    </p>   </td>  </tr><tr><td colspan="2">            <p>     03    </p>   </td>   <td colspan="2">    <p>    </p>   </td>   <td>            <p>     CESSAÇÃO DE USO    </p>   </td>  </tr><tr><td colspan="5">            <p>     *JUNTAR CÓPIA DE AUTORIZAÇÃO IMEDIATAMENTE ANTECIPADA    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">.3</td><td colspan="2" rowspan="2">MOTIVO DO PREENCHIMENTO</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="5"></td></tr>
+<tr><td>01</td><td colspan="3"></td><td>USO</td></tr>
+<tr><td colspan="5"></td></tr>
+<tr><td>02</td><td colspan="3"></td><td>ALTERAÇÃO DE USO</td></tr>
+<tr><td colspan="5"></td></tr>
+<tr><td colspan="2">03</td><td colspan="2"></td><td>CESSAÇÃO DE USO</td></tr>
+<tr><td colspan="5">*JUNTAR CÓPIA DE AUTORIZAÇÃO IMEDIATAMENTE ANTECIPADA</td></tr>
+</table>
 
 QUADRO 3: MOTIVO DO PREENCHIMENTO
 
@@ -113,7 +129,10 @@ CAMPO 03 – CESSAÇÃO DE USO
 
 Assinalar com "x" quando se tratar de cessação de uso de processamento de dados, preenchendo apenas os quadros "Dados de Identificação do Usuário" e "Usuário". Neste caso deverá ser juntada cópia da autorização imediatamente anterior.
 
-<table><tr><td>            <p>     4    </p>   </td>   <td>            <p>     CARIMBO DE INSCRICAO CADASTRAL NA UF    </p>   </td>  </tr><tr><td colspan="2">    <p>    </p>   </td>  </tr></table>
+<table>
+<tr><td>4</td><td>CARIMBO DE INSCRICAO CADASTRAL NA UF</td></tr>
+<tr><td colspan="2"></td></tr>
+</table>
 
 QUADRO 4: CARIMBO DE INSCRIÇÃO CADASTRAL NA UF
 
@@ -197,7 +216,13 @@ Ex: ADABAS, IMS, D BASE III PLUS, SQL.
 
 3\. 5 IDENFICAÇÃO DO ESTABELECIMENTO ONDE SE LOCALIZA A UCP
 
-<table><tr><td>                  <p>       B      </p>     </td>     <td colspan="7">                  <p>       IDENTIFICACÃO DE ESTABELECIMENTO ONDE SE LOCALIZA A UCP      </p>     </td>    </tr><tr><td colspan="8">                  <p>       35 – FIRMA/RAZÃO SOCIAL      </p>     </td>    </tr><tr><td colspan="7">                  <p>       36 – LOGRADOURO      </p>     </td>     <td>                  <p>       37 – N      </p>     </td>    </tr><tr><td colspan="3">                  <p>       38–COMPLEMENTO      </p>     </td>     <td>                  <p>       39 – CEP      </p>     </td>     <td colspan="2">                  <p>       40 – MUNICÍPIO      </p>     </td>     <td colspan="2">                  <p>       41 – UF      </p>     </td>    </tr><tr><td colspan="2">                  <p>       42-TELEFONE      </p>     </td>     <td colspan="3">                  <p>       43 – CGC/MF(N BÁSICO/ORDEM-DV      </p>     </td>     <td colspan="3">                  <p>       44 – INSCRICÃO ESTADUAL OU MUNICIPAL      </p>     </td>    </tr></table>
+<table>
+<tr><td>B</td><td colspan="7">IDENTIFICACÃO DE ESTABELECIMENTO ONDE SE LOCALIZA A UCP</td></tr>
+<tr><td colspan="8">35 – FIRMA/RAZÃO SOCIAL</td></tr>
+<tr><td colspan="7">36 – LOGRADOURO</td><td>37 – N</td></tr>
+<tr><td colspan="3">38–COMPLEMENTO</td><td>39 – CEP</td><td colspan="2">40 – MUNICÍPIO</td><td colspan="2">41 – UF</td></tr>
+<tr><td colspan="2">42-TELEFONE</td><td colspan="3">43 – CGC/MF(N BÁSICO/ORDEM-DV</td><td colspan="3">44 – INSCRICÃO ESTADUAL OU MUNICIPAL</td></tr>
+</table>
 
 CAMPO 35 - FIRMA/RAZÃO SOCIAL
 
@@ -239,7 +264,10 @@ Preencher com dados do documento de identidade do signatário e sua assinatura, 
 
 3.7 RECEPÇÃO
 
-<table><tr><td>            <p>     10    </p>   </td>   <td>            <p>     RECEPCAO    </p>   </td>  </tr><tr><td colspan="2">    <p>    </p>   </td>  </tr></table>
+<table>
+<tr><td>10</td><td>RECEPCAO</td></tr>
+<tr><td colspan="2"></td></tr>
+</table>
 
 QUADRO 10 --RECEPÇÃO
 
@@ -247,7 +275,10 @@ Espaço destinado à recepção do pedido pelo fisco.
 
 3.8 – DESPACHO
 
-<table><tr><td>            <p>     11    </p>   </td>   <td>            <p>     DESPACHO    </p>   </td>  </tr><tr><td colspan="2">    <p>    </p>   </td>  </tr></table>
+<table>
+<tr><td>11</td><td>DESPACHO</td></tr>
+<tr><td colspan="2"></td></tr>
+</table>
 
 QUADRO 11 - DESPACHO
 
@@ -363,7 +394,11 @@ Espaço destinado ao despacho final do Fisco.
 
 7.1 - 0 arquivo deverá ser composto pelos seguintes conjuntos de registros:
 
-<table><tr><td>            <p>     TIPOS DE REGISTROS    </p>   </td>   <td>            <p>     POSIÇÕES DE CLASSIFICAÇÃO    </p>   </td>   <td>            <p>     A/D    </p>   </td>   <td>            <p>     DENOMINAÇÃO DOS CAMPOS DE CLASSIFICAÇÃO    </p>   </td>   <td>            <p>     OBSERVAÇÕES    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>            <p>     1 só registro    </p>   </td>  </tr><tr><td>            <p>     50, 51,    </p>    <p>     53 e 60    </p>    <p>          </p>    <p>          </p>   </td>   <td>            <p>     5 a 10    </p>    <p>     3    </p>    <p>     27 a 35    </p>    <p>     11 a 24    </p>    <p>     1 a 2    </p>   </td>   <td>            <p>     A    </p>    <p>     A    </p>    <p>    </p>    <p>     A    </p>    <p>    </p>    <p>     A    </p>    <p>     A    </p>   </td>   <td>            <p>     Data    </p>    <p>     Situação    </p>    <p>     Série, Subsérie e    </p>    <p>     Número do documento    </p>    <p>     CGC    </p>    <p>     Tipo    </p>   </td>   <td>            <p>     Só a primeira posição    </p>    <p>          </p>    <p>          </p>    <p>          </p>    <p>          </p>   </td>  </tr><tr><td>            <p>     90    </p>   </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>            <p>     1 só registro    </p>   </td>  </tr></table>
+| TIPOS DE REGISTROS | POSIÇÕES DE CLASSIFICAÇÃO | A/D | DENOMINAÇÃO DOS CAMPOS DE CLASSIFICAÇÃO | OBSERVAÇÕES |
+| --- | --- | --- | --- | --- |
+| 10 |  |  |  | 1 só registro |
+| 50, 51,<br>53 e 60 | 5 a 10<br>3<br>27 a 35<br>11 a 24<br>1 a 2 | A<br>A<br>A<br>A<br>A | Data<br>Situação<br>Série, Subsérie e<br>Número do documento<br>CGC<br>Tipo | Só a primeira posição |
+| 90 |  |  |  | 1 só registro |
 
 TIPOS DE POSIÇOES DE AID DENOMINAÇÃO DOS CAMPOS OBSERVAÇÕES
 
@@ -381,11 +416,48 @@ MESTRE DO ESTABELECIMENTO
 
 9 - TABELA DE CODIGOS DE SITUACÃO PARA REGISTROS TIPOS 50,51 e 53
 
-<table><tr><td colspan="2">            <p>     CODIGOS                                                                                         SITUAÇÃO    </p>   </td>  </tr><tr><td colspan="2">            <p>     9.1 – ENTRADAS    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>            <p>     Nota Fiscal de fornecedor vinculada a alguma Nota Fiscal anterior do mesmo fornecedor.    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>            <p>     Nota Fiscal de fornecedor referente a operação sujeita a IUM    </p>   </td>  </tr><tr><td>            <p>     12    </p>   </td>   <td>            <p>     Nota Fiscal de fornecedor com operação abrangida, total ou parcialmente, por substituição tributária    </p>   </td>  </tr><tr><td>            <p>     13    </p>   </td>   <td>            <p>     Nota Fiscal de fornecedor não enquadrada nas situações anteriores,    </p>   </td>  </tr><tr><td>            <p>     14    </p>   </td>   <td>            <p>     Nota Fiscal de Entrada referente a retorno de mercadoria não entregue ao destinatário    </p>   </td>  </tr><tr><td>            <p>     15    </p>   </td>   <td>            <p>     Nota Fiscal de Entrada vinculada a alguma Nota Fiscal de Entrada anterior    </p>   </td>  </tr><tr><td>            <p>     16    </p>   </td>   <td>            <p>     Nota Fiscal de Entrada não enquadrada nas situações anteriores    </p>   </td>  </tr><tr><td>            <p>     17    </p>   </td>   <td>            <p>     Nota Fiscal de Entrada regularmente cancelada    </p>   </td>  </tr><tr><td>            <p>     18    </p>   </td>   <td>            <p>     Cancelamento de registro, referente a entrada, gravado anteriormente no arquivo.    </p>   </td>  </tr><tr><td>            <p>     9.2-SAÍDAS    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     20    </p>   </td>   <td>            <p>     Nota Fiscal vinculada a alguma Nota Fiscal anterior do próprio emitente '    </p>   </td>  </tr><tr><td>            <p>     21    </p>   </td>   <td>            <p>     Nota Fiscal referente a operação sujeita a IUM    </p>   </td>  </tr><tr><td>            <p>     22    </p>   </td>   <td>            <p>     Nota fiscal com operação abrangida, total ou parcialmente, por substituição tributária    </p>   </td>  </tr><tr><td>            <p>     23    </p>   </td>   <td>            <p>     Nota Fiscal não enquadrada nas situações anteriores    </p>   </td>  </tr><tr><td>            <p>     24    </p>   </td>   <td>            <p>     Nota fiscal regularmente cancelada    </p>   </td>  </tr><tr><td>            <p>     25    </p>   </td>   <td>            <p>     Cancelamento de registro, referente a saída, gravado anteriormente no arquivo    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="2">CODIGOS SITUAÇÃO</td></tr>
+<tr><td colspan="2">9.1 – ENTRADAS</td></tr>
+<tr><td>10</td><td>Nota Fiscal de fornecedor vinculada a alguma Nota Fiscal anterior do mesmo fornecedor.</td></tr>
+<tr><td>11</td><td>Nota Fiscal de fornecedor referente a operação sujeita a IUM</td></tr>
+<tr><td>12</td><td>Nota Fiscal de fornecedor com operação abrangida, total ou parcialmente, por substituição tributária</td></tr>
+<tr><td>13</td><td>Nota Fiscal de fornecedor não enquadrada nas situações anteriores,</td></tr>
+<tr><td>14</td><td>Nota Fiscal de Entrada referente a retorno de mercadoria não entregue ao destinatário</td></tr>
+<tr><td>15</td><td>Nota Fiscal de Entrada vinculada a alguma Nota Fiscal de Entrada anterior</td></tr>
+<tr><td>16</td><td>Nota Fiscal de Entrada não enquadrada nas situações anteriores</td></tr>
+<tr><td>17</td><td>Nota Fiscal de Entrada regularmente cancelada</td></tr>
+<tr><td>18</td><td>Cancelamento de registro, referente a entrada, gravado anteriormente no arquivo.</td></tr>
+<tr><td>9.2-SAÍDAS</td><td></td></tr>
+<tr><td>20</td><td>Nota Fiscal vinculada a alguma Nota Fiscal anterior do próprio emitente '</td></tr>
+<tr><td>21</td><td>Nota Fiscal referente a operação sujeita a IUM</td></tr>
+<tr><td>22</td><td>Nota fiscal com operação abrangida, total ou parcialmente, por substituição tributária</td></tr>
+<tr><td>23</td><td>Nota Fiscal não enquadrada nas situações anteriores</td></tr>
+<tr><td>24</td><td>Nota fiscal regularmente cancelada</td></tr>
+<tr><td>25</td><td>Cancelamento de registro, referente a saída, gravado anteriormente no arquivo</td></tr>
+</table>
 
 10 – registros tipo 50
 
-<table><tr><td>            <p>     Nº    </p>   </td>   <td>            <p>     DENOMINAÇÃO DO CAMPO    </p>   </td>   <td>            <p>     CONTEÚDO    </p>   </td>   <td>            <p>     POSIÇÃO    </p>   </td>   <td>            <p>     FORMATO    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>            <p>     TIPO    </p>   </td>   <td>            <p>     "50"    </p>   </td>   <td>            <p>     1/2    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>            <p>     SITUAÇÃO    </p>   </td>   <td>            <p>     Conforme tabela de códigos indicada no item 9    </p>   </td>   <td>            <p>     3/4    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     03    </p>   </td>   <td>            <p>     DATA EMISSÃO/RECEBIMENTO    </p>   </td>   <td>            <p>     A data do lançamento do documento no livro fiscal pertinente    </p>   </td>   <td>            <p>     5/10    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>            <p>     CGC    </p>   </td>   <td>            <p>     O CGC do emitente do documento, no caso de operação de entrada; CGC do destinatário, no caso de operação de saída    </p>   </td>   <td>            <p>     11/24    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>            <p>     UNIDADE DA FEDERAÇÃO    </p>   </td>   <td>            <p>     UF do emitente do documento, no caso de operação de entrada; UF do destinatário, no caso de operação de saída    </p>   </td>   <td>            <p>     25/26    </p>   </td>   <td>            <p>     C    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>            <p>     SÉRIE    </p>   </td>   <td>            <p>     Série do documento fiscal    </p>   </td>   <td>            <p>     27/27    </p>   </td>   <td>            <p>     C    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>            <p>     SUBSÉRIE    </p>   </td>   <td>            <p>     Subsérie do documento fiscal    </p>   </td>   <td>            <p>     28/29    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>            <p>     NÚMERO    </p>   </td>   <td>            <p>     Número do documento fiscal    </p>   </td>   <td>            <p>     30/35    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>            <p>     CFO    </p>   </td>   <td>            <p>     Código Fiscal da Operação. Um registro para cada CFO do documento fiscal    </p>   </td>   <td>            <p>     38/38    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>            <p>     VALOR CONTÁBIL    </p>   </td>   <td>            <p>     Valor total constante no documento fiscal    </p>   </td>   <td>            <p>     39/50    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>            <p>     BASE DE CÁLCULO – ICM    </p>   </td>   <td>            <p>     Valor total sobre o qual incide o ICM    </p>   </td>   <td>            <p>     51/62    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     12    </p>   </td>   <td>            <p>     VALOR – ICM    </p>   </td>   <td>            <p>     Montante do imposto    </p>   </td>   <td>            <p>     63/74    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     13    </p>   </td>   <td>            <p>     ISENTA OU NÃO TRIBUTADA – ICM    </p>   </td>   <td>            <p>     Valor amparado por isenção ou não incidência do ICM    </p>   </td>   <td>            <p>     75/86    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     14    </p>   </td>   <td>            <p>     OUTRAS – ICM    </p>   </td>   <td>            <p>     Valor da operação que não confira débito ou crédito do ICM    </p>   </td>   <td>            <p>     87/98    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     15    </p>   </td>   <td>            <p>     INSCRIÇÃO ESTADUAL    </p>   </td>   <td>            <p>     Inscrição estadual do emitente, se for operação de entrada; inscrição estadual do destinatário, se for operação de saída    </p>   </td>   <td>            <p>     99/116    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     16    </p>   </td>   <td>            <p>     CÓDIGO SIT. TRIB. ESTADUAL    </p>   </td>   <td>            <p>     Conforme tabelas publicadas pelas unidades da Federação    </p>   </td>   <td>            <p>     117/121    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     17    </p>   </td>   <td>            <p>     CÓD. SIT. TRIB. ESTADUAL    </p>   </td>   <td>            <p>     Conforme tabelas publicadas pelas unidades da Federação    </p>   </td>   <td>            <p>     122/126    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr></table>
+| Nº | DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORMATO |
+| --- | --- | --- | --- | --- |
+| 01 | TIPO | "50" | 1/2 | Z |
+| 02 | SITUAÇÃO | Conforme tabela de códigos indicada no item 9 | 3/4 | Z |
+| 03 | DATA EMISSÃO/RECEBIMENTO | A data do lançamento do documento no livro fiscal pertinente | 5/10 | Z |
+| 04 | CGC | O CGC do emitente do documento, no caso de operação de entrada; CGC do destinatário, no caso de operação de saída | 11/24 | Z |
+| 05 | UNIDADE DA FEDERAÇÃO | UF do emitente do documento, no caso de operação de entrada; UF do destinatário, no caso de operação de saída | 25/26 | C |
+| 06 | SÉRIE | Série do documento fiscal | 27/27 | C |
+| 07 | SUBSÉRIE | Subsérie do documento fiscal | 28/29 | X |
+| 08 | NÚMERO | Número do documento fiscal | 30/35 | Z |
+| 09 | CFO | Código Fiscal da Operação. Um registro para cada CFO do documento fiscal | 38/38 | Z |
+| 10 | VALOR CONTÁBIL | Valor total constante no documento fiscal | 39/50 | Z |
+| 11 | BASE DE CÁLCULO – ICM | Valor total sobre o qual incide o ICM | 51/62 | Z |
+| 12 | VALOR – ICM | Montante do imposto | 63/74 | Z |
+| 13 | ISENTA OU NÃO TRIBUTADA – ICM | Valor amparado por isenção ou não incidência do ICM | 75/86 | Z |
+| 14 | OUTRAS – ICM | Valor da operação que não confira débito ou crédito do ICM | 87/98 | Z |
+| 15 | INSCRIÇÃO ESTADUAL | Inscrição estadual do emitente, se for operação de entrada; inscrição estadual do destinatário, se for operação de saída | 99/116 | X |
+| 16 | CÓDIGO SIT. TRIB. ESTADUAL | Conforme tabelas publicadas pelas unidades da Federação | 117/121 | X |
+| 17 | CÓD. SIT. TRIB. ESTADUAL | Conforme tabelas publicadas pelas unidades da Federação | 122/126 | X |
 
 10.1 - OBSERVAÇOES
 
@@ -427,7 +499,27 @@ Tratando-se de saídas para o exterior ou para pessoas não obrigadas à inscri�
 
 TOTAL DE DOCUMENTO FISCAL QUANTO AO IPI
 
-<table><tr><td>            <p>     Nº    </p>   </td>   <td>            <p>     DENOMINAÇÃO NO CAMPO    </p>   </td>   <td>            <p>     CONTEÚDO    </p>   </td>   <td>            <p>     POSIÇÃO    </p>   </td>   <td>            <p>     FORMATO    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>            <p>     TIPO    </p>   </td>   <td>            <p>     "51"    </p>   </td>   <td>            <p>     1/2    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>            <p>     SITUAÇÃO    </p>   </td>   <td>            <p>     Conforme Tabela de Códigos indicada no item 9    </p>   </td>   <td>            <p>     3/4    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     03    </p>   </td>   <td>            <p>     DATA EMISSÃO/ RECEBIMENTO    </p>   </td>   <td>            <p>     A data do lançamento do documento no livro fiscal pertinente    </p>   </td>   <td>            <p>     5/10    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>            <p>     CGC    </p>   </td>   <td>            <p>     CGC do emitente do documento, no caso de operação de entrada; CGC do destinatário, no caso de operação de saída    </p>   </td>   <td>            <p>     11/24    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>            <p>     UNIDADE DA FEDERAÇÃO    </p>   </td>   <td>            <p>     UF do emitente do documento, no caso de operação de entrada; UF do destinatário, no caso de operação de saída    </p>   </td>   <td>            <p>     25/26    </p>   </td>   <td>            <p>     C    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>            <p>     SÉRIE    </p>   </td>   <td>            <p>     Série do documento fiscal    </p>   </td>   <td>            <p>     27/27    </p>   </td>   <td>            <p>     C    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>            <p>     SUBSÉRIE    </p>   </td>   <td>            <p>     Subsérie do documento fiscal    </p>   </td>   <td>            <p>     28/29    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>            <p>     NÚMERO    </p>   </td>   <td>            <p>     Número do documento fiscal    </p>   </td>   <td>            <p>     35/35    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>            <p>     CFO    </p>   </td>   <td>            <p>     Código Fiscal da Operação – um registro para cada CFO do documento fiscal    </p>   </td>   <td>            <p>     36/38    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>            <p>     VALOR CONTÁBIL    </p>   </td>   <td>            <p>     Valor total constante no documento fiscal    </p>   </td>   <td>            <p>     39/50    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>            <p>     CÓD. SIT. TRIB. FEDERAL    </p>   </td>   <td>            <p>     Conforme tabela publicada pela Secretaria da Receita Federal    </p>   </td>   <td>            <p>     51/55    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     12    </p>   </td>   <td>            <p>     CÓD. SIT. TRIB. FEDERAL    </p>   </td>   <td>            <p>     Conforme tabela publicada pela Secretaria da Receita Federal    </p>   </td>   <td>            <p>     56/60    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     13    </p>   </td>   <td>            <p>     "FILLER"    </p>   </td>   <td>        </td>   <td>            <p>     61/62    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     14    </p>   </td>   <td>            <p>     VALOR DO IPI    </p>   </td>   <td>            <p>     Montante do IPI    </p>   </td>   <td>            <p>     63/74    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     15    </p>   </td>   <td>            <p>     ISENTA OU NÃO TRIBUTADA – IPI    </p>   </td>   <td>            <p>     Incidência do IPI    </p>   </td>   <td>            <p>     75/86    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     16    </p>   </td>   <td>            <p>     OUTRAS – IPI    </p>   </td>   <td>            <p>     Valor da operação que não confira débito ou crédito do IPI    </p>   </td>   <td>            <p>     87/98    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     17    </p>   </td>   <td>            <p>     INSCRIÇÃO ESTADUAL    </p>   </td>   <td>            <p>     Inscrição estadual do emitente, se for operação de entrada; inscrição estadual do destinatário, se for operação de saída    </p>   </td>   <td>            <p>     99/116    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     18    </p>   </td>   <td>            <p>     CÓD. SIT. TRIB. FEDERAL    </p>   </td>   <td>            <p>     Conforme tabela publicada pela Secretaria da Receita Federal    </p>   </td>   <td>            <p>     117/121    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     19    </p>   </td>   <td>            <p>     CÓD. SIT. TRIB. FEDERAL    </p>   </td>   <td>            <p>     Conforme tabela publicada pela Secretaria da Receita Federal    </p>   </td>   <td>            <p>     122/126    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr></table>
+| Nº | DENOMINAÇÃO NO CAMPO | CONTEÚDO | POSIÇÃO | FORMATO |
+| --- | --- | --- | --- | --- |
+| 01 | TIPO | "51" | 1/2 | Z |
+| 02 | SITUAÇÃO | Conforme Tabela de Códigos indicada no item 9 | 3/4 | Z |
+| 03 | DATA EMISSÃO/ RECEBIMENTO | A data do lançamento do documento no livro fiscal pertinente | 5/10 | Z |
+| 04 | CGC | CGC do emitente do documento, no caso de operação de entrada; CGC do destinatário, no caso de operação de saída | 11/24 | Z |
+| 05 | UNIDADE DA FEDERAÇÃO | UF do emitente do documento, no caso de operação de entrada; UF do destinatário, no caso de operação de saída | 25/26 | C |
+| 06 | SÉRIE | Série do documento fiscal | 27/27 | C |
+| 07 | SUBSÉRIE | Subsérie do documento fiscal | 28/29 | X |
+| 08 | NÚMERO | Número do documento fiscal | 35/35 | Z |
+| 09 | CFO | Código Fiscal da Operação – um registro para cada CFO do documento fiscal | 36/38 | Z |
+| 10 | VALOR CONTÁBIL | Valor total constante no documento fiscal | 39/50 | Z |
+| 11 | CÓD. SIT. TRIB. FEDERAL | Conforme tabela publicada pela Secretaria da Receita Federal | 51/55 | Z |
+| 12 | CÓD. SIT. TRIB. FEDERAL | Conforme tabela publicada pela Secretaria da Receita Federal | 56/60 | Z |
+| 13 | "FILLER" |  | 61/62 | X |
+| 14 | VALOR DO IPI | Montante do IPI | 63/74 | Z |
+| 15 | ISENTA OU NÃO TRIBUTADA – IPI | Incidência do IPI | 75/86 | Z |
+| 16 | OUTRAS – IPI | Valor da operação que não confira débito ou crédito do IPI | 87/98 | Z |
+| 17 | INSCRIÇÃO ESTADUAL | Inscrição estadual do emitente, se for operação de entrada; inscrição estadual do destinatário, se for operação de saída | 99/116 | X |
+| 18 | CÓD. SIT. TRIB. FEDERAL | Conforme tabela publicada pela Secretaria da Receita Federal | 117/121 | X |
+| 19 | CÓD. SIT. TRIB. FEDERAL | Conforme tabela publicada pela Secretaria da Receita Federal | 122/126 | Z |
 
 11,1 OBSERVAÇÕES
 
@@ -455,7 +547,22 @@ TOTAL DE DOCUMENTO FISCAL QUANTO AO IPI
 
 SUBSTITUIÇÃO TRIBUTÁRIA
 
-<table><tr><td>            <p>     Nº    </p>   </td>   <td>            <p>     DENOMINAÇÃO DO CAMPO    </p>   </td>   <td>            <p>     CONTEÚDO    </p>   </td>   <td>            <p>     POSIÇÃO    </p>   </td>   <td>            <p>     FORMATO    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>            <p>     TIPO    </p>   </td>   <td>            <p>     "50"    </p>   </td>   <td>            <p>     1/2    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>            <p>     SITUAÇÃO    </p>   </td>   <td>            <p>     Conforme tabela de códigos indicada no item 9    </p>   </td>   <td>            <p>     3/4    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     03    </p>   </td>   <td>            <p>     DATA EMISSÃO RECEBIMENTO    </p>   </td>   <td>            <p>     A data do lançamento do documento no livro fiscal pertinente    </p>   </td>   <td>            <p>     5/10    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>            <p>     CGC    </p>   </td>   <td>            <p>     O CGC do emitente do documento, no caso de operação de entrada; CGC do destinatário, no caso de operação de saída    </p>   </td>   <td>            <p>     11/24    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>            <p>     UNIDADE DA FEDERAÇÃO    </p>   </td>   <td>            <p>     UF do emitente do documento, no caso de operação de entrada; UF do destinatário, no caso de operação de saída    </p>   </td>   <td>            <p>     25/26    </p>   </td>   <td>            <p>     C    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>            <p>     SÉRIE    </p>   </td>   <td>            <p>     Série do documento fiscal    </p>   </td>   <td>            <p>     27/27    </p>   </td>   <td>            <p>     C    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>            <p>     SUBSÉRIE    </p>   </td>   <td>            <p>     Subsérie do documento fiscal    </p>   </td>   <td>            <p>     28/29    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>            <p>     NÚMERO    </p>   </td>   <td>            <p>     Número do documento fiscal    </p>   </td>   <td>            <p>     30/35    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>            <p>     CFO    </p>   </td>   <td>            <p>     Código Fiscal de Operação. Um registro para cada CFO do documento fiscal    </p>   </td>   <td>            <p>     36/38    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>            <p>     VALOR CONTÁBIL    </p>   </td>   <td>            <p>     Valor total constante no documento fiscal    </p>   </td>   <td>            <p>     39/50    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>            <p>     BASE DE CÁLCULO DO ICM NA SUBSTITUIÇÃO TRIBUTÁRIA    </p>   </td>   <td>            <p>     Base de Cálculo sobre a qual foi retido o ICM    </p>   </td>   <td>            <p>     51/61    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     12    </p>   </td>   <td>            <p>     ICM RETIDO    </p>   </td>   <td>            <p>     Valor do ICM retido pelo contribuinte substituto    </p>   </td>   <td>            <p>     62/72    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     13    </p>   </td>   <td>            <p>     INSCRIÇÃO ESTADUAL    </p>   </td>   <td>            <p>     Inscrição estadual do emitente, se for operação de entrada; inscrição estadual do destinatário, se for operação de saída    </p>   </td>   <td>            <p>     73/90    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     14    </p>   </td>   <td>            <p>     "FILLER"    </p>   </td>   <td>        </td>   <td>            <p>     91/126    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr></table>
+| Nº | DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORMATO |
+| --- | --- | --- | --- | --- |
+| 01 | TIPO | "50" | 1/2 | Z |
+| 02 | SITUAÇÃO | Conforme tabela de códigos indicada no item 9 | 3/4 | Z |
+| 03 | DATA EMISSÃO RECEBIMENTO | A data do lançamento do documento no livro fiscal pertinente | 5/10 | Z |
+| 04 | CGC | O CGC do emitente do documento, no caso de operação de entrada; CGC do destinatário, no caso de operação de saída | 11/24 | Z |
+| 05 | UNIDADE DA FEDERAÇÃO | UF do emitente do documento, no caso de operação de entrada; UF do destinatário, no caso de operação de saída | 25/26 | C |
+| 06 | SÉRIE | Série do documento fiscal | 27/27 | C |
+| 07 | SUBSÉRIE | Subsérie do documento fiscal | 28/29 | X |
+| 08 | NÚMERO | Número do documento fiscal | 30/35 | Z |
+| 09 | CFO | Código Fiscal de Operação. Um registro para cada CFO do documento fiscal | 36/38 | Z |
+| 10 | VALOR CONTÁBIL | Valor total constante no documento fiscal | 39/50 | Z |
+| 11 | BASE DE CÁLCULO DO ICM NA SUBSTITUIÇÃO TRIBUTÁRIA | Base de Cálculo sobre a qual foi retido o ICM | 51/61 | Z |
+| 12 | ICM RETIDO | Valor do ICM retido pelo contribuinte substituto | 62/72 | Z |
+| 13 | INSCRIÇÃO ESTADUAL | Inscrição estadual do emitente, se for operação de entrada; inscrição estadual do destinatário, se for operação de saída | 73/90 | X |
+| 14 | "FILLER" |  | 91/126 | X |
 
 12.1 - OBSERVAÇOES
 
@@ -465,7 +572,17 @@ SUBSTITUIÇÃO TRIBUTÁRIA
 
 CUPOM FISCAL PDV, NOTA FISCAL DE VENDA A CONSUMIDOR E SUBSTITUIÇÃO LEGAL
 
-<table><tr><td>            <p>     Nº    </p>   </td>   <td>            <p>     DENOMINAÇÃO DO CAMPO    </p>   </td>   <td>            <p>     CONTEÚDO    </p>   </td>   <td>            <p>     POSIÇÃO    </p>   </td>   <td>            <p>     FORMATO    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>            <p>     TIPO    </p>   </td>   <td>            <p>     "60"    </p>   </td>   <td>            <p>     1/2    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>            <p>     SITUAÇÃO    </p>   </td>   <td>            <p>     Gravar com 00. No caso de cancelamento, 99    </p>   </td>   <td>            <p>     3/4    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     03    </p>   </td>   <td>            <p>     DATA    </p>   </td>   <td>            <p>     Data da emissão do(s) documento(s)    </p>   </td>   <td>            <p>     5/10    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>            <p>     "FILLER"    </p>   </td>   <td>        </td>   <td>            <p>     11/26    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>            <p>     SÉRIE-SUBSÉRIE/Nº MÁQUINA REGISTRADORA/Nº PDV    </p>   </td>   <td>            <p>     Série e Subsérie da Nota Fiscal de Venda a Consumidor ou Número da Máquina Registradora ou Número do Terminal Ponto de Venda – PDV atribuídos pelo estabelecimento    </p>   </td>   <td>            <p>     27/29    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>            <p>     Nº INICIAL DA NOTA    </p>    <p>     Nº INICIAL DA ORDEM    </p>   </td>   <td>            <p>     Número do primeiro documento fiscal emitido no dia    </p>   </td>   <td>            <p>     30/35    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>            <p>     FILLER    </p>   </td>   <td>        </td>   <td>            <p>     36/38    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>            <p>     VALOR    </p>   </td>   <td>            <p>     Somatório diário das saídas documentadas por Nota Fiscal de Venda a Consumidor, de mesma série e subsérie ou somatório diário das saídas documentadas por Nota Fiscal Simplificada ou somatório diário das saídas documentadas por Cupom Fiscal relativo a determinada máquina registradora ou por Cupom Fiscal PDV relativo a determinado equipamento    </p>   </td>   <td>            <p>     39/50    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>            <p>     FILLER    </p>   </td>   <td>        </td>   <td>            <p>     51/126    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr></table>
+| Nº | DENOMINAÇÃO DO CAMPO | CONTEÚDO | POSIÇÃO | FORMATO |
+| --- | --- | --- | --- | --- |
+| 01 | TIPO | "60" | 1/2 | Z |
+| 02 | SITUAÇÃO | Gravar com 00. No caso de cancelamento, 99 | 3/4 | Z |
+| 03 | DATA | Data da emissão do(s) documento(s) | 5/10 | Z |
+| 04 | "FILLER" |  | 11/26 | X |
+| 05 | SÉRIE-SUBSÉRIE/Nº MÁQUINA REGISTRADORA/Nº PDV | Série e Subsérie da Nota Fiscal de Venda a Consumidor ou Número da Máquina Registradora ou Número do Terminal Ponto de Venda – PDV atribuídos pelo estabelecimento | 27/29 | X |
+| 06 | Nº INICIAL DA NOTA<br>Nº INICIAL DA ORDEM | Número do primeiro documento fiscal emitido no dia | 30/35 | Z |
+| 07 | FILLER |  | 36/38 | X |
+| 08 | VALOR | Somatório diário das saídas documentadas por Nota Fiscal de Venda a Consumidor, de mesma série e subsérie ou somatório diário das saídas documentadas por Nota Fiscal Simplificada ou somatório diário das saídas documentadas por Cupom Fiscal relativo a determinada máquina registradora ou por Cupom Fiscal PDV relativo a determinado equipamento | 39/50 | Z |
+| 09 | FILLER |  | 51/126 | X |
 
 13.1 – OBSERVAÇÕES
 
@@ -477,7 +594,18 @@ CUPOM FISCAL PDV, NOTA FISCAL DE VENDA A CONSUMIDOR E SUBSTITUIÇÃO LEGAL
 
 TOTALIZAÇÃO DO ARQUIVO
 
-<table><tr><td>            <p>     Nº    </p>   </td>   <td>            <p>     DENOMINAÇÃO DO CARGO    </p>   </td>   <td>            <p>     CONTEÚDO    </p>   </td>   <td>            <p>     POSIÇÃO    </p>   </td>   <td>            <p>     FORMATO    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>            <p>     TIPO    </p>   </td>   <td>            <p>     "90"    </p>   </td>   <td>            <p>     1/2    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>            <p>     SITUAÇÃO    </p>   </td>   <td>            <p>     "00"    </p>   </td>   <td>            <p>     3/4    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     03    </p>   </td>   <td>            <p>     CGC    </p>   </td>   <td>            <p>     O CGC do estabelecimento informante    </p>   </td>   <td>            <p>     5/18    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>            <p>     INSCRIÇÃO ESTADUAL    </p>   </td>   <td>            <p>     A inscrição estadual do estabelecimento informante    </p>   </td>   <td>            <p>     19/36    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>            <p>     TOTAL DE REGISTROS TIPO 50    </p>   </td>   <td>            <p>     Quantidade dos registros tipo 50 no arquivo    </p>   </td>   <td>            <p>     37/47    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>            <p>     TOTAL DE REGISTROS TIPO 51    </p>   </td>   <td>            <p>     Quantidade dos registros tipo 51 no arquivo    </p>   </td>   <td>            <p>     48/58    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>            <p>     TOTAL DE REGISTROS TIPO 53    </p>   </td>   <td>            <p>     Quantidade dos registros tipo 53 no arquivo    </p>   </td>   <td>            <p>     59/69    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>            <p>     TOTAL DE REGISTROS TIPO 60    </p>   </td>   <td>            <p>     Quantidade dos registros tipo 60 no arquivo    </p>   </td>   <td>            <p>     70/80    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>            <p>     TOTAL GERAL    </p>   </td>   <td>            <p>     Quantidade de registros existentes no arquivo    </p>   </td>   <td>            <p>     81/91    </p>   </td>   <td>            <p>     Z    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>            <p>     FILLER    </p>   </td>   <td>        </td>   <td>            <p>     92/126    </p>   </td>   <td>        </td>  </tr></table>
+| Nº | DENOMINAÇÃO DO CARGO | CONTEÚDO | POSIÇÃO | FORMATO |
+| --- | --- | --- | --- | --- |
+| 01 | TIPO | "90" | 1/2 | Z |
+| 02 | SITUAÇÃO | "00" | 3/4 | Z |
+| 03 | CGC | O CGC do estabelecimento informante | 5/18 | Z |
+| 04 | INSCRIÇÃO ESTADUAL | A inscrição estadual do estabelecimento informante | 19/36 | X |
+| 05 | TOTAL DE REGISTROS TIPO 50 | Quantidade dos registros tipo 50 no arquivo | 37/47 | Z |
+| 06 | TOTAL DE REGISTROS TIPO 51 | Quantidade dos registros tipo 51 no arquivo | 48/58 | Z |
+| 07 | TOTAL DE REGISTROS TIPO 53 | Quantidade dos registros tipo 53 no arquivo | 59/69 | Z |
+| 08 | TOTAL DE REGISTROS TIPO 60 | Quantidade dos registros tipo 60 no arquivo | 70/80 | Z |
+| 09 | TOTAL GERAL | Quantidade de registros existentes no arquivo | 81/91 | Z |
+| 10 | FILLER |  | 92/126 |  |
 
 14.1 – OBSERVAÇÕES
 
@@ -539,11 +667,24 @@ MODELO DE RECIBO DE ENTREGA
 
 17.1 – A apresentação do arquivo será acompanhada de Recibo de Entrega, preenchido em 3 (três vias), pelo estabelecimento, obedecidas as seguintes instruções:
 
-<table><tr><td colspan="2">     <p>     </p>    </td>   </tr><tr><td>               <p>      0     </p>    </td>    <td>               <p>      Para uso da repartição     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="2"></td></tr>
+<tr><td>0</td><td>Para uso da repartição</td></tr>
+</table>
 
-<table><tr><td>            <p>     Convênio ICM 01/84    </p>    <p>     Recibo de entrega    </p>   </td>  </tr></table>
+Convênio ICM 01/84
 
-<table><tr><td colspan="8">               <p>      Dados Gerais     </p>    </td>   </tr><tr><td>               <p>      02     </p>    </td>    <td colspan="7">               <p>      Primeira Apresentação     </p>    </td>   </tr><tr><td colspan="8">     <p>     </p>    </td>   </tr><tr><td colspan="3">               <p>      SIM     </p>    </td>    <td>     <p>     </p>    </td>    <td>               <p>      14     </p>    </td>    <td>               <p>      NÃO     </p>    </td>    <td>     <p>     </p>    </td>    <td>               <p>      15     </p>    </td>   </tr><tr><td colspan="8">     <p>     </p>    </td>   </tr><tr><td colspan="2">               <p>      03     </p>    </td>    <td colspan="6">               <p>      Período     </p>    </td>   </tr><tr><td colspan="8">     <p>     </p>    </td>   </tr></table>
+Recibo de entrega
+
+<table>
+<tr><td colspan="8">Dados Gerais</td></tr>
+<tr><td>02</td><td colspan="7">Primeira Apresentação</td></tr>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="3">SIM</td><td></td><td>14</td><td>NÃO</td><td></td><td>15</td></tr>
+<tr><td colspan="8"></td></tr>
+<tr><td colspan="2">03</td><td colspan="6">Período</td></tr>
+<tr><td colspan="8"></td></tr>
+</table>
 
 17.1.1 – DADOS GERAIS
 

@@ -27,7 +27,9 @@ Considerando a documentação apresentada pelo Estado de Pernambuco na Proposta 
 
 **Art. 1º** Fica habilitado, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, em regime de Hospital Dia, o estabelecimento de saúde descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>ARCOVERDE</p></td>      <td rowspan="1" colspan="1"><p>260120</p></td>      <td rowspan="1" colspan="1"><p>3369293</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MEMORIAL ARCOVERDE</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CÓDIGO IBGE | CNES | ESTABELECIMENTO | GESTÃO | Nº DE LEITOS |
+| --- | --- | --- | --- | --- | --- | --- |
+| PE | ARCOVERDE | 260120 | 3369293 | HOSPITAL MEMORIAL ARCOVERDE | ESTADUAL | 2 |
 
 **Art. 2º** A habilitação concedida por meio desta Portaria não acarretará alteração no teto financeiro do Estado de Pernambuco, conforme disposto no art. 7º, inciso V do Anexo 1 do Anexo XXIV, da Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017.
 

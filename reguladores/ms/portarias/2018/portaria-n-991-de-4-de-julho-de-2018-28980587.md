@@ -39,7 +39,9 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 MATO GROSSO DO SUL
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Biomolecular - Laboratório de Biologia Molecular e Histocompatibilidade Ltda</p></td><td><p>CNPJ: 07.445.593/0001-06</p><p>CNES: 3822613</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Biomolecular - Laboratório de Biologia Molecular e Histocompatibilidade Ltda | CNPJ: 07.445.593/0001-06<br>CNES: 3822613 |
 
 **Art. 2º** Fica autorizada a renovação do estabelecimento de saúde a seguir relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -47,7 +49,9 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 MATO GROSSO DO SUL
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Biomolecular - Laboratório de Biologia Molecular e Histocompatibilidade Ltda</p></td><td><p>CNPJ: 07.445.593/0001-06</p><p>CNES: 3822613</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Biomolecular - Laboratório de Biologia Molecular e Histocompatibilidade Ltda | CNPJ: 07.445.593/0001-06<br>CNES: 3822613 |
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

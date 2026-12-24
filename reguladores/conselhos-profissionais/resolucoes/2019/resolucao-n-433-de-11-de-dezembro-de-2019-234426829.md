@@ -187,17 +187,40 @@ REUNIÃO (nome da reunião)
 
 data - horário - local
 
-<table><tr></tr><tr><td><p><em>Nº</em></p></td><td><p>NOME</p></td><td><p>ASSINATURA</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>5. 6.</p></td><td></td><td></td></tr><tr><td><p>7.</p></td><td></td><td></td></tr><tr><td><p>8.</p></td><td></td><td></td></tr><tr><td><p>9.</p></td><td></td><td></td></tr><tr><td><p>10.</p></td><td></td><td></td></tr><tr><td><p>11.</p></td><td></td><td></td></tr><tr><td><p>12.</p></td><td></td><td></td></tr><tr><td><p>13.</p></td><td></td><td></td></tr><tr><td><p>14.</p></td><td></td><td></td></tr></table>
+| *Nº* | NOME | ASSINATURA |
+| --- | --- | --- |
+| 5. 6. |  |  |
+| 7. |  |  |
+| 8. |  |  |
+| 9. |  |  |
+| 10. |  |  |
+| 11. |  |  |
+| 12. |  |  |
+| 13. |  |  |
+| 14. |  |  |
 
 Anexo II - Modelo de relatório de reunião
 
-<table><tr></tr><tr><td><p>Data: / /</p><p>Início:</p><p>Término:</p><p>Local:</p></td><td><p>Participantes:</p></td><td><p>Ausências Justificadas:</p></td></tr></table>
+| Data: / /<br>Início:<br>Término:<br>Local: | Participantes: | Ausências Justificadas: |
+| --- | --- | --- |
 
-<table><tr></tr><tr><td><p>REUNIÃO COMITÊS, COMISSÕES E GRUPOS DE TRABALHO TÉCNICO</p><p>(nome da reunião)</p></td></tr><tr><td><p>RELATÓRIO DE REUNIÃO</p></td></tr></table>
+REUNIÃO COMITÊS, COMISSÕES E GRUPOS DE TRABALHO TÉCNICO
 
-<table><tr></tr><tr><td><p>ASSUNTOS EM PAUTA</p></td></tr><tr><td><p>1)</p><p>2)</p><p>3)</p><p>4)</p></td></tr></table>
+(nome da reunião)
 
-<table><tr></tr><tr><td><p>DECISÕES TOMADAS</p></td></tr><tr><td></td></tr></table>
+RELATÓRIO DE REUNIÃO
+
+ASSUNTOS EM PAUTA
+
+1)
+
+2)
+
+3)
+
+4)
+
+DECISÕES TOMADAS
 
 (nome do coordenador)
 

@@ -47,4 +47,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>316800</p></td><td><p>MG</p></td><td><p>TAIOBEIRAS</p></td><td><p>HOSPITAL SANTO ANTÔNIO</p></td><td><p>2098369</p></td><td><p>MUNICIPAL</p></td><td><p>23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL</p></td><td><p>164.567,42</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.04 - ENTERAL E PARENTERAL</p></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 316800 | MG | TAIOBEIRAS | HOSPITAL SANTO ANTÔNIO | 2098369 | MUNICIPAL | 23.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TERAPIA NUTRICIONAL | 164.567,42 |
+|  |  |  |  |  |  | 23.04 - ENTERAL E PARENTERAL |  |

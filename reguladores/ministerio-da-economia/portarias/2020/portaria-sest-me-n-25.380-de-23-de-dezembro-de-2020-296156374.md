@@ -23,7 +23,11 @@ O SECRETÁRIO, SUBSTITUTO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS D
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio da Companhia das Docas do Estado da Bahia - Codeba, em 320 (trezentos e vinte) vagas, conforme disposto no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro</p></td>      <td rowspan="1" colspan="1"><p>Limite Máximo de Quadro de Pessoal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Permanente</p></td>      <td rowspan="1" colspan="1"><p>295</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anistiados</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>320</p></td>     </tr>    </tbody>   </table>
+| Quadro | Limite Máximo de Quadro de Pessoal |
+| --- | --- |
+| Permanente | 295 |
+| Anistiados | 25 |
+| TOTAL | 320 |
 
 **Parágrafo único.** Do total de 320 vagas, 25 são temporárias e de ocupação exclusiva por empregados anistiados, e deverão ser extintas quando do seu desligamento, por qualquer motivo.
 

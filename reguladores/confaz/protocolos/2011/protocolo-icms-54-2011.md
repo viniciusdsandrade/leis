@@ -94,7 +94,31 @@ Anexo Único
 
 BEBIDAS ALCOÓLICAS, EXCETO CERVEJA E CHOPE
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1.0</p> </td> <td> <p>02.001.00</p> </td> <td> <p>2205<br> 2208.90.00</p> </td> <td> <p>Aperitivos, amargos, bitter e similares</p> </td> </tr><tr><td> <p>2.0</p> </td> <td> <p>02.002.00</p> </td> <td> <p>2208.90.00</p> </td> <td> <p>Batida e similares</p> </td> </tr><tr><td> <p>3.0</p> </td> <td> <p>02.003.00</p> </td> <td> <p>2208.90.00</p> </td> <td> <p>Bebida ice</p> </td> </tr><tr><td> <p>4.0</p> </td> <td> <p>02.004.00</p> </td> <td> <p>2207.20</p> <p>2208.40.00</p> </td> <td> <p>Cachaça e aguardentes</p> </td> </tr><tr><td> <p>5.0</p> </td> <td> <p>02.005.00</p> </td> <td> <p>2205<br> 2206.00.90<br> 2208.90.00</p> </td> <td> <p>Catuaba e similares</p> </td> </tr><tr><td> <p>6.0</p> </td> <td> <p>02.006.00</p> </td> <td> <p>2208.20.00</p> </td> <td> <p>Conhaque, brandy e similares</p> </td> </tr><tr><td> <p>7.0</p> </td> <td> <p>02.007.00</p> </td> <td> <p>2206.00.90<br> 2208.90.00</p> </td> <td> <p>Cooler</p> </td> </tr><tr><td> <p>8.0</p> </td> <td> <p>02.008.00</p> </td> <td> <p>2208.50.00</p> </td> <td> <p>Gim (<em>gin</em>) e genebra</p> </td> </tr><tr><td> <p>9.0</p> </td> <td> <p>02.009.00</p> </td> <td> <p>2205<br> 2206.00.90<br> 2208.90.00</p> </td> <td> <p>Jurubeba e similares</p> </td> </tr><tr><td> <p>10.0</p> </td> <td> <p>02.010.00</p> </td> <td> <p>2208.70.00</p> </td> <td> <p>Licores e similares</p> </td> </tr><tr><td> <p>11.0</p> </td> <td> <p>02.011.00</p> </td> <td> <p>2208.20.00</p> </td> <td> <p>Pisco</p> </td> </tr><tr><td> <p>12.0</p> </td> <td> <p>02.012.00</p> </td> <td> <p>2208.40.00</p> </td> <td> <p>Rum</p> </td> </tr><tr><td> <p>13.0</p> </td> <td> <p>02.013.00</p> </td> <td> <p>2206.00.90</p> </td> <td> <p>Saque</p> </td> </tr><tr><td> <p>14.0</p> </td> <td> <p>02.014.00</p> </td> <td> <p>2208.90.00</p> </td> <td> <p>Steinhaeger</p> </td> </tr><tr><td> <p>15.0</p> </td> <td> <p>02.015.00</p> </td> <td> <p>2208.90.00</p> </td> <td> <p>Tequila</p> </td> </tr><tr><td> <p>16.0</p> </td> <td> <p>02.016.00</p> </td> <td> <p>2208.30</p> </td> <td> <p>Uísque</p> </td> </tr><tr><td> <p>17.0</p> </td> <td> <p>02.017.00</p> </td> <td> <p>2205</p> </td> <td> <p>Vermute e similares</p> </td> </tr><tr><td> <p>18.0</p> </td> <td> <p>02.018.00</p> </td> <td> <p>2208.60.00</p> </td> <td> <p>Vodka</p> </td> </tr><tr><td> <p>19.0</p> </td> <td> <p>02.019.00</p> </td> <td> <p>2208.90.00</p> </td> <td> <p>Derivados de vodka</p> </td> </tr><tr><td> <p>21.0</p> </td> <td> <p>02.021.00</p> </td> <td> <p>2208.20.00</p> </td> <td> <p>Aguardente vínica / grappa</p> </td> </tr><tr><td> <p>22.0</p> </td> <td> <p>02.022.00</p> </td> <td> <p>2206.00.10</p> </td> <td> <p>Sidra e similares</p> </td> </tr><tr><td> <p>23.0</p> </td> <td> <p>02.023.00</p> </td> <td> <p>2205<br> 2206.00.90<br> 2208.90.00</p> </td> <td> <p>Sangrias e coquetéis</p> </td> </tr><tr><td> <p>24.0</p> </td> <td> <p>02.024.00</p> </td> <td> <p>2204</p> </td> <td> <p>Vinhos de uvas frescas, incluindo os vinhos enriquecidos com álcool; mostos de uvas.</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 1.0 | 02.001.00 | 2205<br>2208.90.00 | Aperitivos, amargos, bitter e similares |
+| 2.0 | 02.002.00 | 2208.90.00 | Batida e similares |
+| 3.0 | 02.003.00 | 2208.90.00 | Bebida ice |
+| 4.0 | 02.004.00 | 2207.20<br>2208.40.00 | Cachaça e aguardentes |
+| 5.0 | 02.005.00 | 2205<br>2206.00.90<br>2208.90.00 | Catuaba e similares |
+| 6.0 | 02.006.00 | 2208.20.00 | Conhaque, brandy e similares |
+| 7.0 | 02.007.00 | 2206.00.90<br>2208.90.00 | Cooler |
+| 8.0 | 02.008.00 | 2208.50.00 | Gim (*gin*) e genebra |
+| 9.0 | 02.009.00 | 2205<br>2206.00.90<br>2208.90.00 | Jurubeba e similares |
+| 10.0 | 02.010.00 | 2208.70.00 | Licores e similares |
+| 11.0 | 02.011.00 | 2208.20.00 | Pisco |
+| 12.0 | 02.012.00 | 2208.40.00 | Rum |
+| 13.0 | 02.013.00 | 2206.00.90 | Saque |
+| 14.0 | 02.014.00 | 2208.90.00 | Steinhaeger |
+| 15.0 | 02.015.00 | 2208.90.00 | Tequila |
+| 16.0 | 02.016.00 | 2208.30 | Uísque |
+| 17.0 | 02.017.00 | 2205 | Vermute e similares |
+| 18.0 | 02.018.00 | 2208.60.00 | Vodka |
+| 19.0 | 02.019.00 | 2208.90.00 | Derivados de vodka |
+| 21.0 | 02.021.00 | 2208.20.00 | Aguardente vínica / grappa |
+| 22.0 | 02.022.00 | 2206.00.10 | Sidra e similares |
+| 23.0 | 02.023.00 | 2205<br>2206.00.90<br>2208.90.00 | Sangrias e coquetéis |
+| 24.0 | 02.024.00 | 2204 | Vinhos de uvas frescas, incluindo os vinhos enriquecidos com álcool; mostos de uvas. |
 
 Redação anterior, efeito ate 31.05.16.
 
@@ -102,99 +126,708 @@ ANEXO ÚNICO
 
 I. APERITIVOS, AMARGOS, BITTER E SIMILARES
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>1.1</p> </td> <td> <p>Aperol</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>1.2</p> </td> <td> <p>Bitter Calegari Asteca</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>1.3</p> </td> <td> <p>Black Stone</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>1.4</p> </td> <td> <p>Campari</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>1.5</p> </td> <td> <p>Cynar</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>1.6</p> </td> <td> <p>Fernet Arco Íris</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>1.7</p> </td> <td> <p>Fernet Asteca</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>1.8</p> </td> <td> <p>Fernet Branca (argentino)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>1.9</p> </td> <td> <p>Fernet Fennetti Dubar</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>1.10</p> </td> <td> <p>MezzAmaro</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>1.11</p> </td> <td> <p>Paratudo</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>1.12</p> </td> <td> <p>Pracura Raízes Amargas</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>1.13</p> </td> <td> <p>Underberg (alemão) - caixa com 3 garrafas de 20 mL</p> </td> <td> <p>3 x 20 mL</p> </td> </tr><tr><td> <p>1.14</p> </td> <td> <p>Underberg (alemão) - caixa com 12 garrafas de 20 mL</p> </td> <td> <p>12 x 20 mL</p> </td> </tr><tr><td> <p>1.15</p> </td> <td> <p>Underberg / Brasilberg</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>1.16</p> </td> <td> <p>Outras marcas de aperitivos, amargos, bitter e similares</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 1.1 | Aperol | de 671 a 1000 mL |
+| 1.2 | Bitter Calegari Asteca | de 671 a 1000 mL |
+| 1.3 | Black Stone | de 671 a 1000 mL |
+| 1.4 | Campari | de 671 a 1000 mL |
+| 1.5 | Cynar | de 671 a 1000 mL |
+| 1.6 | Fernet Arco Íris | de 671 a 1000 mL |
+| 1.7 | Fernet Asteca | de 671 a 1000 mL |
+| 1.8 | Fernet Branca (argentino) | de 671 a 1000 mL |
+| 1.9 | Fernet Fennetti Dubar | de 671 a 1000 mL |
+| 1.10 | MezzAmaro | de 671 a 1000 mL |
+| 1.11 | Paratudo | de 671 a 1000 mL |
+| 1.12 | Pracura Raízes Amargas | de 671 a 1000 mL |
+| 1.13 | Underberg (alemão) - caixa com 3 garrafas de 20 mL | 3 x 20 mL |
+| 1.14 | Underberg (alemão) - caixa com 12 garrafas de 20 mL | 12 x 20 mL |
+| 1.15 | Underberg / Brasilberg | de 671 a 1000 mL |
+| 1.16 | Outras marcas de aperitivos, amargos, bitter e similares | preço por litro |
 
 II. BATIDA E SIMILARES
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>2.1</p> </td> <td> <p>Aperitivo Busca Vida</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>2.2</p> </td> <td> <p>Baianinha</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>2.3</p> </td> <td> <p>Bem Brasil</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>2.4</p> </td> <td> <p>Boite Show</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>2.5</p> </td> <td> <p>Comary</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>2.6</p> </td> <td> <p>Jurupinga</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>2.7</p> </td> <td> <p>Parahybana</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>2.8</p> </td> <td> <p>Taverna Commel Asteca</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>2.9</p> </td> <td> <p>Wilson</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>2.10</p> </td> <td> <p>Xiboquinha</p> </td> <td> <p>de 521 a 760 mL</p> </td> </tr><tr><td> <p>2.11</p> </td> <td> <p>Xiboquinha</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>2.12</p> </td> <td> <p>Outras marcas de batidas e similares</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 2.1 | Aperitivo Busca Vida | de 671 a 1000 mL |
+| 2.2 | Baianinha | de 671 a 1000 mL |
+| 2.3 | Bem Brasil | de 671 a 1000 mL |
+| 2.4 | Boite Show | de 671 a 1000 mL |
+| 2.5 | Comary | de 671 a 1000 mL |
+| 2.6 | Jurupinga | de 671 a 1000 mL |
+| 2.7 | Parahybana | de 671 a 1000 mL |
+| 2.8 | Taverna Commel Asteca | de 671 a 1000 mL |
+| 2.9 | Wilson | de 671 a 1000 mL |
+| 2.10 | Xiboquinha | de 521 a 760 mL |
+| 2.11 | Xiboquinha | de 671 a 1000 mL |
+| 2.12 | Outras marcas de batidas e similares | preço por litro |
 
 III. BEBIDA ICE
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>3.1</p> </td> <td> <p>51 Ice</p> </td> <td> <p>lata de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.2</p> </td> <td> <p>51 Ice</p> </td> <td> <p>vidro de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.3</p> </td> <td> <p>Askov Ice</p> </td> <td> <p>vidro de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.4</p> </td> <td> <p>Balalaika Ice</p> </td> <td> <p>vidro de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.5</p> </td> <td> <p>Contini Ice</p> </td> <td> <p>lata / vidro de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.6</p> </td> <td> <p>Ice Jazz</p> </td> <td> <p>vidro de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.7</p> </td> <td> <p>Kadov Ice</p> </td> <td> <p>vidro de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.8</p> </td> <td> <p>Leonoff Ice</p> </td> <td> <p>vidro de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.9</p> </td> <td> <p>Orloff Ice</p> </td> <td> <p>lata de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.10</p> </td> <td> <p>Orloff Ice</p> </td> <td> <p>vidro de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.11</p> </td> <td> <p>Smirnoff Ice Black</p> </td> <td> <p>lata de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.12</p> </td> <td> <p>Smirnoff Ice Black</p> </td> <td> <p>vidro de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.13</p> </td> <td> <p>Smirnoff Ice Red</p> </td> <td> <p>lata de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.14</p> </td> <td> <p>Smirnoff Ice Red</p> </td> <td> <p>vidro de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.15</p> </td> <td> <p>Stoliskoff Ice</p> </td> <td> <p>vidro de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.16</p> </td> <td> <p>Syn Lemon Ice</p> </td> <td> <p>pet / vidro de 181 a 375 mL</p> </td> </tr><tr><td> <p>3.17</p> </td> <td> <p>Outras marcas de bebida ice</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 3.1 | 51 Ice | lata de 181 a 375 mL |
+| 3.2 | 51 Ice | vidro de 181 a 375 mL |
+| 3.3 | Askov Ice | vidro de 181 a 375 mL |
+| 3.4 | Balalaika Ice | vidro de 181 a 375 mL |
+| 3.5 | Contini Ice | lata / vidro de 181 a 375 mL |
+| 3.6 | Ice Jazz | vidro de 181 a 375 mL |
+| 3.7 | Kadov Ice | vidro de 181 a 375 mL |
+| 3.8 | Leonoff Ice | vidro de 181 a 375 mL |
+| 3.9 | Orloff Ice | lata de 181 a 375 mL |
+| 3.10 | Orloff Ice | vidro de 181 a 375 mL |
+| 3.11 | Smirnoff Ice Black | lata de 181 a 375 mL |
+| 3.12 | Smirnoff Ice Black | vidro de 181 a 375 mL |
+| 3.13 | Smirnoff Ice Red | lata de 181 a 375 mL |
+| 3.14 | Smirnoff Ice Red | vidro de 181 a 375 mL |
+| 3.15 | Stoliskoff Ice | vidro de 181 a 375 mL |
+| 3.16 | Syn Lemon Ice | pet / vidro de 181 a 375 mL |
+| 3.17 | Outras marcas de bebida ice | preço por litro |
 
 IV. CACHAÇA
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>4.1</p> </td> <td> <p>51 Ouro</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.2</p> </td> <td> <p>Cachaça 41 Luxo</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.3</p> </td> <td> <p>Chapéu de Palha</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.4</p> </td> <td> <p>Jamel Ouro</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.5</p> </td> <td> <p>Old Cesar 88</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.6</p> </td> <td> <p>Terra Brazilis</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.7</p> </td> <td> <p>Velho Barreiro Gold</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.8</p> </td> <td> <p>Velho Barreiro Gold Série 130 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.9</p> </td> <td> <p>Villa Velha Carvalho</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.10</p> </td> <td> <p>Outras marcas de cachaças amarelas</p> </td> <td> <p>preço por litro</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>4.11</p> </td> <td> <p>3 Fazendas</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.12</p> </td> <td> <p>3 Fazendas</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.13</p> </td> <td> <p>Arara de Ouro</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.14</p> </td> <td> <p>Arara de Ouro</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.15</p> </td> <td> <p>Arara Diplomata</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>4.16</p> </td> <td> <p>Arara Diplomata</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.17</p> </td> <td> <p>Arara Diplomata Ouro</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.18</p> </td> <td> <p>Barretão</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>4.19</p> </td> <td> <p>Cachaça 61</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.20</p> </td> <td> <p>Caninha 29</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>4.21</p> </td> <td> <p>Caninha 41 Luxo</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>4.22</p> </td> <td> <p>Caninha da Roça</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.23</p> </td> <td> <p>Caninha da Roça</p> </td> <td> <p>lata de 181 a 375 mL</p> </td> </tr><tr><td> <p>4.24</p> </td> <td> <p>Caninha da Roça Carvalho</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.25</p> </td> <td> <p>Caninha da Roça Limão</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.26</p> </td> <td> <p>Caninha Randon</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>4.27</p> </td> <td> <p>Caninha Randon</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.28</p> </td> <td> <p>Caninha Rosa</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.29</p> </td> <td> <p>Corote</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>4.30</p> </td> <td> <p>Da Hora</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>4.31</p> </td> <td> <p>Da Roça</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>4.32</p> </td> <td> <p>Da Roça</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.33</p> </td> <td> <p>Do Barril</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>4.34</p> </td> <td> <p>Jamel</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.35</p> </td> <td> <p>Janaína</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.36</p> </td> <td> <p>Marota</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>4.37</p> </td> <td> <p>Marota</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.38</p> </td> <td> <p>Oncinha</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.39</p> </td> <td> <p>Oncinha</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.40</p> </td> <td> <p>Pedra 90</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>4.41</p> </td> <td> <p>Pedra 90</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.42</p> </td> <td> <p>Pedra 90</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.43</p> </td> <td> <p>Pirassununga 1921</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.44</p> </td> <td> <p>Pirassununga 21</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.45</p> </td> <td> <p>Pirassununga 51</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.46</p> </td> <td> <p>Pirassununga 51</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.47</p> </td> <td> <p>Pirassununga 51</p> </td> <td> <p>lata de 181 a 375 mL</p> </td> </tr><tr><td> <p>4.48</p> </td> <td> <p>Pirassununga 51</p> </td> <td> <p>pet de 181 a 375 mL</p> </td> </tr><tr><td> <p>4.49</p> </td> <td> <p>Pitu</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.50</p> </td> <td> <p>Pitu</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.51</p> </td> <td> <p>Pitu</p> </td> <td> <p>lata de 181 a 375 mL</p> </td> </tr><tr><td> <p>4.52</p> </td> <td> <p>Randon</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>4.53</p> </td> <td> <p>Sapupara Ouro</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>4.54</p> </td> <td> <p>Sapupara Ouro</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.55</p> </td> <td> <p>Sapupara Prata</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>4.56</p> </td> <td> <p>Sapupara Prata</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.57</p> </td> <td> <p>Tatuzinho</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.58</p> </td> <td> <p>Tatuzinho</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.59</p> </td> <td> <p>Terra Brazilis</p> </td> <td> <p>de 181 a 375 mL</p> </td> </tr><tr><td> <p>4.60</p> </td> <td> <p>Velho Barreiro</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.61</p> </td> <td> <p>Velho Barreiro</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.62</p> </td> <td> <p>Velho Barreiro Limão</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.63</p> </td> <td> <p>Vila Velha</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.64</p> </td> <td> <p>Outras marcas de cachaças populares</p> </td> <td> <p>preço por litro</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>4.65</p> </td> <td> <p>51 Reserva</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.66</p> </td> <td> <p>Anísio Santiago</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.67</p> </td> <td> <p>Boazinha Salinas</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.68</p> </td> <td> <p>Cambraia</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.69</p> </td> <td> <p>Canamar Cristal</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.70</p> </td> <td> <p>Canamar Ouro</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.71</p> </td> <td> <p>Canamar Prata</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.72</p> </td> <td> <p>Chico Mineiro Envelhecida</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.73</p> </td> <td> <p>Chico Mineiro Prata</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.74</p> </td> <td> <p>Claudionor</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.75</p> </td> <td> <p>Da Tulha Carvalho</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.76</p> </td> <td> <p>Da Tulha Jequitibá / Prata</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.77</p> </td> <td> <p>Espírito de Minas</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.78</p> </td> <td> <p>Germana</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.79</p> </td> <td> <p>Leão de Ouro</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.80</p> </td> <td> <p>Leblon</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.81</p> </td> <td> <p>Nega Fulô</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.82</p> </td> <td> <p>Nega Fulô</p> </td> <td> <p>terracota de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.83</p> </td> <td> <p>Nega Fulô 1827 Jequitibá / Ipê</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.84</p> </td> <td> <p>Nega Fulô 1827 Pau Brasil</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.85</p> </td> <td> <p>Pitu Gold</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.86</p> </td> <td> <p>Sagatiba Preciosa</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.87</p> </td> <td> <p>Sagatiba Pura</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.88</p> </td> <td> <p>Sagatiba Velha</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.89</p> </td> <td> <p>Salinas</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.90</p> </td> <td> <p>Santa Dose</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.91</p> </td> <td> <p>Santo Grau</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.92</p> </td> <td> <p>São Francisco</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.93</p> </td> <td> <p>Seleta de Salinas</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.94</p> </td> <td> <p>Ypióca 150</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.95</p> </td> <td> <p>Ypióca 160</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.96</p> </td> <td> <p>Ypioca Acayu</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.97</p> </td> <td> <p>Ypióca com Frutas</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>4.98</p> </td> <td> <p>Ypióca com Frutas</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.99</p> </td> <td> <p>Ypióca Crystal</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.100</p> </td> <td> <p>Ypióca Orgânica</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.101</p> </td> <td> <p>Ypióca Ouro COM Palha</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.102</p> </td> <td> <p>Ypióca Ouro SEM Palha</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.103</p> </td> <td> <p>Ypióca Prata COM Palha</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.104</p> </td> <td> <p>Ypióca Prata SEM Palha</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.105</p> </td> <td> <p>Ypióca Rio</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>4.106</p> </td> <td> <p>Outras marcas de cachaça premium</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 4.1 | 51 Ouro | de 671 a 1000 mL |
+| 4.2 | Cachaça 41 Luxo | de 671 a 1000 mL |
+| 4.3 | Chapéu de Palha | de 671 a 1000 mL |
+| 4.4 | Jamel Ouro | de 671 a 1000 mL |
+| 4.5 | Old Cesar 88 | de 671 a 1000 mL |
+| 4.6 | Terra Brazilis | de 671 a 1000 mL |
+| 4.7 | Velho Barreiro Gold | de 671 a 1000 mL |
+| 4.8 | Velho Barreiro Gold Série 130 anos | de 671 a 1000 mL |
+| 4.9 | Villa Velha Carvalho | de 671 a 1000 mL |
+| 4.10 | Outras marcas de cachaças amarelas | preço por litro |
+| ITEM | MARCA | EMBALAGEM |
+| 4.11 | 3 Fazendas | de 521 a 670 mL |
+| 4.12 | 3 Fazendas | de 671 a 1000 mL |
+| 4.13 | Arara de Ouro | de 521 a 670 mL |
+| 4.14 | Arara de Ouro | de 671 a 1000 mL |
+| 4.15 | Arara Diplomata | de 376 a 520 mL |
+| 4.16 | Arara Diplomata | de 671 a 1000 mL |
+| 4.17 | Arara Diplomata Ouro | de 671 a 1000 mL |
+| 4.18 | Barretão | de 376 a 520 mL |
+| 4.19 | Cachaça 61 | de 671 a 1000 mL |
+| 4.20 | Caninha 29 | de 376 a 520 mL |
+| 4.21 | Caninha 41 Luxo | de 376 a 520 mL |
+| 4.22 | Caninha da Roça | de 671 a 1000 mL |
+| 4.23 | Caninha da Roça | lata de 181 a 375 mL |
+| 4.24 | Caninha da Roça Carvalho | de 671 a 1000 mL |
+| 4.25 | Caninha da Roça Limão | de 671 a 1000 mL |
+| 4.26 | Caninha Randon | de 376 a 520 mL |
+| 4.27 | Caninha Randon | de 671 a 1000 mL |
+| 4.28 | Caninha Rosa | de 671 a 1000 mL |
+| 4.29 | Corote | de 376 a 520 mL |
+| 4.30 | Da Hora | de 376 a 520 mL |
+| 4.31 | Da Roça | de 376 a 520 mL |
+| 4.32 | Da Roça | de 521 a 670 mL |
+| 4.33 | Do Barril | de 376 a 520 mL |
+| 4.34 | Jamel | de 671 a 1000 mL |
+| 4.35 | Janaína | de 671 a 1000 mL |
+| 4.36 | Marota | de 376 a 520 mL |
+| 4.37 | Marota | de 671 a 1000 mL |
+| 4.38 | Oncinha | de 521 a 670 mL |
+| 4.39 | Oncinha | de 671 a 1000 mL |
+| 4.40 | Pedra 90 | de 376 a 520 mL |
+| 4.41 | Pedra 90 | de 521 a 670 mL |
+| 4.42 | Pedra 90 | de 671 a 1000 mL |
+| 4.43 | Pirassununga 1921 | de 521 a 670 mL |
+| 4.44 | Pirassununga 21 | de 671 a 1000 mL |
+| 4.45 | Pirassununga 51 | de 521 a 670 mL |
+| 4.46 | Pirassununga 51 | de 671 a 1000 mL |
+| 4.47 | Pirassununga 51 | lata de 181 a 375 mL |
+| 4.48 | Pirassununga 51 | pet de 181 a 375 mL |
+| 4.49 | Pitu | de 521 a 670 mL |
+| 4.50 | Pitu | de 671 a 1000 mL |
+| 4.51 | Pitu | lata de 181 a 375 mL |
+| 4.52 | Randon | de 376 a 520 mL |
+| 4.53 | Sapupara Ouro | de 376 a 520 mL |
+| 4.54 | Sapupara Ouro | de 671 a 1000 mL |
+| 4.55 | Sapupara Prata | de 376 a 520 mL |
+| 4.56 | Sapupara Prata | de 671 a 1000 mL |
+| 4.57 | Tatuzinho | de 521 a 670 mL |
+| 4.58 | Tatuzinho | de 671 a 1000 mL |
+| 4.59 | Terra Brazilis | de 181 a 375 mL |
+| 4.60 | Velho Barreiro | de 521 a 670 mL |
+| 4.61 | Velho Barreiro | de 671 a 1000 mL |
+| 4.62 | Velho Barreiro Limão | de 671 a 1000 mL |
+| 4.63 | Vila Velha | de 521 a 670 mL |
+| 4.64 | Outras marcas de cachaças populares | preço por litro |
+| ITEM | MARCA | EMBALAGEM |
+| 4.65 | 51 Reserva | de 671 a 1000 mL |
+| 4.66 | Anísio Santiago | de 521 a 670 mL |
+| 4.67 | Boazinha Salinas | de 521 a 670 mL |
+| 4.68 | Cambraia | de 671 a 1000 mL |
+| 4.69 | Canamar Cristal | de 671 a 1000 mL |
+| 4.70 | Canamar Ouro | de 671 a 1000 mL |
+| 4.71 | Canamar Prata | de 671 a 1000 mL |
+| 4.72 | Chico Mineiro Envelhecida | de 671 a 1000 mL |
+| 4.73 | Chico Mineiro Prata | de 671 a 1000 mL |
+| 4.74 | Claudionor | de 521 a 670 mL |
+| 4.75 | Da Tulha Carvalho | de 671 a 1000 mL |
+| 4.76 | Da Tulha Jequitibá / Prata | de 671 a 1000 mL |
+| 4.77 | Espírito de Minas | de 671 a 1000 mL |
+| 4.78 | Germana | de 671 a 1000 mL |
+| 4.79 | Leão de Ouro | de 671 a 1000 mL |
+| 4.80 | Leblon | de 671 a 1000 mL |
+| 4.81 | Nega Fulô | de 671 a 1000 mL |
+| 4.82 | Nega Fulô | terracota de 671 a 1000 mL |
+| 4.83 | Nega Fulô 1827 Jequitibá / Ipê | de 671 a 1000 mL |
+| 4.84 | Nega Fulô 1827 Pau Brasil | de 671 a 1000 mL |
+| 4.85 | Pitu Gold | de 671 a 1000 mL |
+| 4.86 | Sagatiba Preciosa | de 671 a 1000 mL |
+| 4.87 | Sagatiba Pura | de 671 a 1000 mL |
+| 4.88 | Sagatiba Velha | de 671 a 1000 mL |
+| 4.89 | Salinas | de 521 a 670 mL |
+| 4.90 | Santa Dose | de 671 a 1000 mL |
+| 4.91 | Santo Grau | de 671 a 1000 mL |
+| 4.92 | São Francisco | de 671 a 1000 mL |
+| 4.93 | Seleta de Salinas | de 521 a 670 mL |
+| 4.94 | Ypióca 150 | de 671 a 1000 mL |
+| 4.95 | Ypióca 160 | de 671 a 1000 mL |
+| 4.96 | Ypioca Acayu | de 671 a 1000 mL |
+| 4.97 | Ypióca com Frutas | de 521 a 670 mL |
+| 4.98 | Ypióca com Frutas | de 671 a 1000 mL |
+| 4.99 | Ypióca Crystal | de 671 a 1000 mL |
+| 4.100 | Ypióca Orgânica | de 671 a 1000 mL |
+| 4.101 | Ypióca Ouro COM Palha | de 671 a 1000 mL |
+| 4.102 | Ypióca Ouro SEM Palha | de 671 a 1000 mL |
+| 4.103 | Ypióca Prata COM Palha | de 671 a 1000 mL |
+| 4.104 | Ypióca Prata SEM Palha | de 671 a 1000 mL |
+| 4.105 | Ypióca Rio | de 671 a 1000 mL |
+| 4.106 | Outras marcas de cachaça premium | preço por litro |
 
 V. CATUABA
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>5.1</p> </td> <td> <p>Boazuda</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>5.2</p> </td> <td> <p>Forró</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>5.3</p> </td> <td> <p>Poderoso</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>5.4</p> </td> <td> <p>Randon</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>5.5</p> </td> <td> <p>Randon</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>5.6</p> </td> <td> <p>Selvagem</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>5.7</p> </td> <td> <p>Taimbé</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>5.8</p> </td> <td> <p>Virtude</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>5.9</p> </td> <td> <p>Outras marcas de catuaba</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 5.1 | Boazuda | de 671 a 1000 mL |
+| 5.2 | Forró | de 671 a 1000 mL |
+| 5.3 | Poderoso | de 671 a 1000 mL |
+| 5.4 | Randon | de 376 a 520 mL |
+| 5.5 | Randon | de 671 a 1000 mL |
+| 5.6 | Selvagem | de 671 a 1000 mL |
+| 5.7 | Taimbé | de 671 a 1000 mL |
+| 5.8 | Virtude | de 671 a 1000 mL |
+| 5.9 | Outras marcas de catuaba | preço por litro |
 
 VI. CONHAQUE, BRANDY E SIMILARES
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>6.1</p> </td> <td> <p>Camus VSOP</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.2</p> </td> <td> <p>Camus XO</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.3</p> </td> <td> <p>Courvoisier VSOP</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.4</p> </td> <td> <p>Courvoisier XO</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.5</p> </td> <td> <p>Fernando de Castilha</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.6</p> </td> <td> <p>Fernando de Castilha Gran Reserva</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.7</p> </td> <td> <p>Fundador Solera Reserva</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.8</p> </td> <td> <p>Hennessy VSOP</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.9</p> </td> <td> <p>Hennessy XO</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.10</p> </td> <td> <p>Lepanto</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.11</p> </td> <td> <p>Macieira</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.12</p> </td> <td> <p>Martell Cordon Bleu</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.13</p> </td> <td> <p>Martell VSOP</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.14</p> </td> <td> <p>Martell XO</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.15</p> </td> <td> <p>Remy Martan VSOP</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.16</p> </td> <td> <p>Remy Martan XO</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.17</p> </td> <td> <p>Remy Martin Extra</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.18</p> </td> <td> <p>Remy Martin Louis XIII</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>6.19</p> </td> <td> <p>Brandy Dubar</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.20</p> </td> <td> <p>Chanceler</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.21</p> </td> <td> <p>Commel</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.22</p> </td> <td> <p>Cortel Napoleon</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.23</p> </td> <td> <p>Dimel</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.24</p> </td> <td> <p>Dom Bosco</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.25</p> </td> <td> <p>Domecq</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.26</p> </td> <td> <p>Domecq Oro</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.27</p> </td> <td> <p>Domus</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.28</p> </td> <td> <p>Dreher</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.29</p> </td> <td> <p>Dreher Cremoso</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.30</p> </td> <td> <p>Dreher Gold</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.31</p> </td> <td> <p>Gengibre Arco Íris</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.32</p> </td> <td> <p>Nautilus</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.33</p> </td> <td> <p>Osborne</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.34</p> </td> <td> <p>Palhinha</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.35</p> </td> <td> <p>Presidente</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.36</p> </td> <td> <p>São João da Barra</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>6.37</p> </td> <td> <p>Outras marcas de conhaque, brandy e similares nacional</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 6.1 | Camus VSOP | de 671 a 1000 mL |
+| 6.2 | Camus XO | de 671 a 1000 mL |
+| 6.3 | Courvoisier VSOP | de 671 a 1000 mL |
+| 6.4 | Courvoisier XO | de 671 a 1000 mL |
+| 6.5 | Fernando de Castilha | de 671 a 1000 mL |
+| 6.6 | Fernando de Castilha Gran Reserva | de 671 a 1000 mL |
+| 6.7 | Fundador Solera Reserva | de 671 a 1000 mL |
+| 6.8 | Hennessy VSOP | de 671 a 1000 mL |
+| 6.9 | Hennessy XO | de 671 a 1000 mL |
+| 6.10 | Lepanto | de 671 a 1000 mL |
+| 6.11 | Macieira | de 671 a 1000 mL |
+| 6.12 | Martell Cordon Bleu | de 671 a 1000 mL |
+| 6.13 | Martell VSOP | de 671 a 1000 mL |
+| 6.14 | Martell XO | de 671 a 1000 mL |
+| 6.15 | Remy Martan VSOP | de 671 a 1000 mL |
+| 6.16 | Remy Martan XO | de 671 a 1000 mL |
+| 6.17 | Remy Martin Extra | de 671 a 1000 mL |
+| 6.18 | Remy Martin Louis XIII | de 671 a 1000 mL |
+| ITEM | MARCA | EMBALAGEM |
+| 6.19 | Brandy Dubar | de 671 a 1000 mL |
+| 6.20 | Chanceler | de 671 a 1000 mL |
+| 6.21 | Commel | de 671 a 1000 mL |
+| 6.22 | Cortel Napoleon | de 671 a 1000 mL |
+| 6.23 | Dimel | de 671 a 1000 mL |
+| 6.24 | Dom Bosco | de 671 a 1000 mL |
+| 6.25 | Domecq | de 671 a 1000 mL |
+| 6.26 | Domecq Oro | de 671 a 1000 mL |
+| 6.27 | Domus | de 671 a 1000 mL |
+| 6.28 | Dreher | de 671 a 1000 mL |
+| 6.29 | Dreher Cremoso | de 671 a 1000 mL |
+| 6.30 | Dreher Gold | de 671 a 1000 mL |
+| 6.31 | Gengibre Arco Íris | de 671 a 1000 mL |
+| 6.32 | Nautilus | de 671 a 1000 mL |
+| 6.33 | Osborne | de 671 a 1000 mL |
+| 6.34 | Palhinha | de 671 a 1000 mL |
+| 6.35 | Presidente | de 671 a 1000 mL |
+| 6.36 | São João da Barra | de 671 a 1000 mL |
+| 6.37 | Outras marcas de conhaque, brandy e similares nacional | preço por litro |
 
 VII. COOLER
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>7.1</p> </td> <td> <p>Canção</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>7.2</p> </td> <td> <p>Draft Wine (chope de vinho)</p> </td> <td> <p>lata de 181 a 375 mL</p> </td> </tr><tr><td> <p>7.3</p> </td> <td> <p>Grape Cool</p> </td> <td> <p>lata de 181 a 375 mL</p> </td> </tr><tr><td> <p>7.4</p> </td> <td> <p>Grape Cool</p> </td> <td> <p>vidro de 181 a 375 mL</p> </td> </tr><tr><td> <p>7.5</p> </td> <td> <p>Keep Cooler</p> </td> <td> <p>de 181 a 375 mL</p> </td> </tr><tr><td> <p>7.6</p> </td> <td> <p>Outras marcas de cooler</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 7.1 | Canção | de 671 a 1000 mL |
+| 7.2 | Draft Wine (chope de vinho) | lata de 181 a 375 mL |
+| 7.3 | Grape Cool | lata de 181 a 375 mL |
+| 7.4 | Grape Cool | vidro de 181 a 375 mL |
+| 7.5 | Keep Cooler | de 181 a 375 mL |
+| 7.6 | Outras marcas de cooler | preço por litro |
 
 VIII. GIN
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>8.1</p> </td> <td> <p>Beefeater</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>8.2</p> </td> <td> <p>Bombay Sapphire</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>8.3</p> </td> <td> <p>Bulldog Gin</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>8.4</p> </td> <td> <p>Gordons Londron Dry</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>8.5</p> </td> <td> <p>Hendricks</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>8.6</p> </td> <td> <p>Plymouth</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>8.7</p> </td> <td> <p>Saffron</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>8.8</p> </td> <td> <p>Tanqueray</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>8.9</p> </td> <td> <p>Tanqueray TEN</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>8.10</p> </td> <td> <p>G V Asteca</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>8.11</p> </td> <td> <p>Genebra Zora DUBAR</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>8.12</p> </td> <td> <p>Gilbeys</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>8.13</p> </td> <td> <p>Rock´s</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>8.14</p> </td> <td> <p>Seagers</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>8.15</p> </td> <td> <p>Outras marcas de gin nacional</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 8.1 | Beefeater | de 671 a 1000 mL |
+| 8.2 | Bombay Sapphire | de 671 a 1000 mL |
+| 8.3 | Bulldog Gin | de 671 a 1000 mL |
+| 8.4 | Gordons Londron Dry | de 671 a 1000 mL |
+| 8.5 | Hendricks | de 671 a 1000 mL |
+| 8.6 | Plymouth | de 671 a 1000 mL |
+| 8.7 | Saffron | de 671 a 1000 mL |
+| 8.8 | Tanqueray | de 671 a 1000 mL |
+| 8.9 | Tanqueray TEN | de 671 a 1000 mL |
+| ITEM | MARCA | EMBALAGEM |
+| 8.10 | G V Asteca | de 671 a 1000 mL |
+| 8.11 | Genebra Zora DUBAR | de 671 a 1000 mL |
+| 8.12 | Gilbeys | de 671 a 1000 mL |
+| 8.13 | Rock´s | de 671 a 1000 mL |
+| 8.14 | Seagers | de 671 a 1000 mL |
+| 8.15 | Outras marcas de gin nacional | preço por litro |
 
 IX. JURUBEBA E SIMILARES
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>9.1</p> </td> <td> <p>Asteca</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>9.2</p> </td> <td> <p>Cangaceiro do Norte</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>9.3</p> </td> <td> <p>Chapéu de Couro</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>9.4</p> </td> <td> <p>Jurubeba Leão do Norte</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>9.5</p> </td> <td> <p>Outras marcas de jurubeba e similares</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 9.1 | Asteca | de 671 a 1000 mL |
+| 9.2 | Cangaceiro do Norte | de 521 a 670 mL |
+| 9.3 | Chapéu de Couro | de 521 a 670 mL |
+| 9.4 | Jurubeba Leão do Norte | de 521 a 670 mL |
+| 9.5 | Outras marcas de jurubeba e similares | preço por litro |
 
 X. LICORES E SIMILARES
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>10.1</p> </td> <td> <p>Absinthe Pere Kermanns</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.2</p> </td> <td> <p>Amarula</p> </td> <td> <p>de 181 a 375 mL</p> </td> </tr><tr><td> <p>10.3</p> </td> <td> <p>Amarula</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.4</p> </td> <td> <p>Baileys</p> </td> <td> <p>de 181 a 375 mL</p> </td> </tr><tr><td> <p>10.5</p> </td> <td> <p>Baileys</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.6</p> </td> <td> <p>Benedictine</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.7</p> </td> <td> <p>Bols</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.8</p> </td> <td> <p>Carolans</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.9</p> </td> <td> <p>Chambord</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.10</p> </td> <td> <p>Disaronno</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.11</p> </td> <td> <p>Drambuie</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.12</p> </td> <td> <p>Fragoli</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.13</p> </td> <td> <p>Frangélico</p> </td> <td> <p>de 181 a 375 mL</p> </td> </tr><tr><td> <p>10.14</p> </td> <td> <p>Frangélico</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.15</p> </td> <td> <p>Gabriel Boudier (Cassis)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.16</p> </td> <td> <p>Gran Marnier</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.17</p> </td> <td> <p>Hpnotiq</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.18</p> </td> <td> <p>Illyquore - licor de café</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.19</p> </td> <td> <p>Jean de Dijon (Cassis)</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>10.20</p> </td> <td> <p>Kahlúa</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.21</p> </td> <td> <p>Limoncello Villa Massa</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.22</p> </td> <td> <p>Marie Brizard</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.23</p> </td> <td> <p>Midori - licor de melão</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.24</p> </td> <td> <p>Molinari Sambuca Anis</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.25</p> </td> <td> <p>Molinari Sambuca Caffe</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.26</p> </td> <td> <p>Mozart - licor de chocolate</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>10.27</p> </td> <td> <p>Nocello</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.28</p> </td> <td> <p>Opal Nera</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.29</p> </td> <td> <p>Peach de Kuyper</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.30</p> </td> <td> <p>Pernod</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.31</p> </td> <td> <p>Quarenta y Tres (43)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.32</p> </td> <td> <p>Ricard</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.33</p> </td> <td> <p>Sheridan's</p> </td> <td> <p>de 181 a 375 mL</p> </td> </tr><tr><td> <p>10.34</p> </td> <td> <p>SOHO</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.35</p> </td> <td> <p>Tia Maria</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>10.36</p> </td> <td> <p>Amaretto dell Orso</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.37</p> </td> <td> <p>Cacau Arco Íris</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.38</p> </td> <td> <p>Cacau Dubar</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.39</p> </td> <td> <p>Cocoblanc</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.40</p> </td> <td> <p>Cointreau</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.41</p> </td> <td> <p>Comary</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.42</p> </td> <td> <p>Cordon D'Or</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.43</p> </td> <td> <p>Fogo Paulista Dubar</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.44</p> </td> <td> <p>Gengibre Poty</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.45</p> </td> <td> <p>Golf</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.46</p> </td> <td> <p>Lautrec Absintho Dubar</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>10.47</p> </td> <td> <p>Licor de Jaboticaba Vilardi</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.48</p> </td> <td> <p>Malibu</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.49</p> </td> <td> <p>Palhinha Menta</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.50</p> </td> <td> <p>Stock</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.51</p> </td> <td> <p>Totus</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>10.52</p> </td> <td> <p>Outras marcas de licores nacionais e similares</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 10.1 | Absinthe Pere Kermanns | de 671 a 1000 mL |
+| 10.2 | Amarula | de 181 a 375 mL |
+| 10.3 | Amarula | de 671 a 1000 mL |
+| 10.4 | Baileys | de 181 a 375 mL |
+| 10.5 | Baileys | de 671 a 1000 mL |
+| 10.6 | Benedictine | de 671 a 1000 mL |
+| 10.7 | Bols | de 671 a 1000 mL |
+| 10.8 | Carolans | de 671 a 1000 mL |
+| 10.9 | Chambord | de 671 a 1000 mL |
+| 10.10 | Disaronno | de 671 a 1000 mL |
+| 10.11 | Drambuie | de 671 a 1000 mL |
+| 10.12 | Fragoli | de 671 a 1000 mL |
+| 10.13 | Frangélico | de 181 a 375 mL |
+| 10.14 | Frangélico | de 671 a 1000 mL |
+| 10.15 | Gabriel Boudier (Cassis) | de 671 a 1000 mL |
+| 10.16 | Gran Marnier | de 671 a 1000 mL |
+| 10.17 | Hpnotiq | de 671 a 1000 mL |
+| 10.18 | Illyquore - licor de café | de 671 a 1000 mL |
+| 10.19 | Jean de Dijon (Cassis) | de 521 a 670 mL |
+| 10.20 | Kahlúa | de 671 a 1000 mL |
+| 10.21 | Limoncello Villa Massa | de 671 a 1000 mL |
+| 10.22 | Marie Brizard | de 671 a 1000 mL |
+| 10.23 | Midori - licor de melão | de 671 a 1000 mL |
+| 10.24 | Molinari Sambuca Anis | de 671 a 1000 mL |
+| 10.25 | Molinari Sambuca Caffe | de 671 a 1000 mL |
+| 10.26 | Mozart - licor de chocolate | de 376 a 520 mL |
+| 10.27 | Nocello | de 671 a 1000 mL |
+| 10.28 | Opal Nera | de 671 a 1000 mL |
+| 10.29 | Peach de Kuyper | de 671 a 1000 mL |
+| 10.30 | Pernod | de 671 a 1000 mL |
+| 10.31 | Quarenta y Tres (43) | de 671 a 1000 mL |
+| 10.32 | Ricard | de 671 a 1000 mL |
+| 10.33 | Sheridan's | de 181 a 375 mL |
+| 10.34 | SOHO | de 671 a 1000 mL |
+| 10.35 | Tia Maria | de 671 a 1000 mL |
+| ITEM | MARCA | EMBALAGEM |
+| 10.36 | Amaretto dell Orso | de 671 a 1000 mL |
+| 10.37 | Cacau Arco Íris | de 671 a 1000 mL |
+| 10.38 | Cacau Dubar | de 671 a 1000 mL |
+| 10.39 | Cocoblanc | de 671 a 1000 mL |
+| 10.40 | Cointreau | de 671 a 1000 mL |
+| 10.41 | Comary | de 671 a 1000 mL |
+| 10.42 | Cordon D'Or | de 671 a 1000 mL |
+| 10.43 | Fogo Paulista Dubar | de 671 a 1000 mL |
+| 10.44 | Gengibre Poty | de 671 a 1000 mL |
+| 10.45 | Golf | de 671 a 1000 mL |
+| 10.46 | Lautrec Absintho Dubar | de 521 a 670 mL |
+| 10.47 | Licor de Jaboticaba Vilardi | de 671 a 1000 mL |
+| 10.48 | Malibu | de 671 a 1000 mL |
+| 10.49 | Palhinha Menta | de 671 a 1000 mL |
+| 10.50 | Stock | de 671 a 1000 mL |
+| 10.51 | Totus | de 671 a 1000 mL |
+| 10.52 | Outras marcas de licores nacionais e similares | preço por litro |
 
 XI. PISCO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>11.1</p> </td> <td> <p>Capel</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>11.2</p> </td> <td> <p>Capel Moai</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>11.3</p> </td> <td> <p>Control</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>11.4</p> </td> <td> <p>Outras marcas de pisco similares</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 11.1 | Capel | de 671 a 1000 mL |
+| 11.2 | Capel Moai | de 671 a 1000 mL |
+| 11.3 | Control | de 671 a 1000 mL |
+| 11.4 | Outras marcas de pisco similares | preço por litro |
 
 XII. RUN
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>12.1</p> </td> <td> <p>Appleton V/X</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>12.2</p> </td> <td> <p>Bacardi - Reserva 8 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>12.3</p> </td> <td> <p>Havana Club Cubano 3 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>12.4</p> </td> <td> <p>Havana Club Cubano Añejo 7 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>12.5</p> </td> <td> <p>Havana Club Cubano Añejo Blanco</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>12.6</p> </td> <td> <p>Havana Club Cubano Añejo Reserva Ouro</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>12.7</p> </td> <td> <p>Bacardi - Superior / Gold</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>12.8</p> </td> <td> <p>Bacardi - Sabores</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>12.9</p> </td> <td> <p>Bacardi - Black</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>12.10</p> </td> <td> <p>Cordel - Branca, Ouro, Prata</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>12.11</p> </td> <td> <p>Montilla - Branca, Cristal, Ouro, Prata</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>12.12</p> </td> <td> <p>Montilla - Sabores</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>12.13</p> </td> <td> <p>Outras marcas de rum nacional</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 12.1 | Appleton V/X | de 671 a 1000 mL |
+| 12.2 | Bacardi - Reserva 8 anos | de 671 a 1000 mL |
+| 12.3 | Havana Club Cubano 3 Anos | de 671 a 1000 mL |
+| 12.4 | Havana Club Cubano Añejo 7 Anos | de 671 a 1000 mL |
+| 12.5 | Havana Club Cubano Añejo Blanco | de 671 a 1000 mL |
+| 12.6 | Havana Club Cubano Añejo Reserva Ouro | de 671 a 1000 mL |
+| 12.7 | Bacardi - Superior / Gold | de 671 a 1000 mL |
+| 12.8 | Bacardi - Sabores | de 671 a 1000 mL |
+| 12.9 | Bacardi - Black | de 671 a 1000 mL |
+| 12.10 | Cordel - Branca, Ouro, Prata | de 671 a 1000 mL |
+| 12.11 | Montilla - Branca, Cristal, Ouro, Prata | de 671 a 1000 mL |
+| 12.12 | Montilla - Sabores | de 671 a 1000 mL |
+| 12.13 | Outras marcas de rum nacional | preço por litro |
 
 XIII. SAQUE
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>13.1</p> </td> <td> <p>Hakushika for Cocktails</p> </td> <td> <p>pack de 1001 a 2500 mL</p> </td> </tr><tr><td> <p>13.2</p> </td> <td> <p>Hakushika Gold</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.3</p> </td> <td> <p>Hakushika Tradicional</p> </td> <td> <p>de 181 a 375 mL</p> </td> </tr><tr><td> <p>13.4</p> </td> <td> <p>Hakushika Tradicional</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.5</p> </td> <td> <p>Gekkeikan Genzo Black &amp; Gold</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.6</p> </td> <td> <p>Gekkeikan Nouvelle</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.7</p> </td> <td> <p>Gekkeikan Silver</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.8</p> </td> <td> <p>Gekkeikan Tradicional</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.9</p> </td> <td> <p>Outras marcas de saquê importado</p> </td> <td> <p>preço por litro</p> </td> </tr><tr><td> <p>13.10</p> </td> <td> <p>Azuma Karakuti</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.11</p> </td> <td> <p>Azuma Kirin Chinês</p> </td> <td> <p>de 2501 a 5000 mL</p> </td> </tr><tr><td> <p>13.12</p> </td> <td> <p>Azuma Kirin Comum</p> </td> <td> <p>De 521 a 671 mL</p> </td> </tr><tr><td> <p>13.13</p> </td> <td> <p>Azuma Kirin Comum</p> </td> <td> <p>de 2501 a 5000 mL</p> </td> </tr><tr><td> <p>13.14</p> </td> <td> <p>Azuma Kirin Dourado</p> </td> <td> <p>de 161 até 180 mL</p> </td> </tr><tr><td> <p>13.15</p> </td> <td> <p>Azuma Kirin Dourado</p> </td> <td> <p>de 181 a 375 mL</p> </td> </tr><tr><td> <p>13.16</p> </td> <td> <p>Azuma Kirin Dourado</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.17</p> </td> <td> <p>Azuma Kirin Guinjo</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.18</p> </td> <td> <p>Azuma Kirin Hiroshigue</p> </td> <td> <p>cerâmica de 181 a 375 mL</p> </td> </tr><tr><td> <p>13.19</p> </td> <td> <p>Azuma Kirin Junmai</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.20</p> </td> <td> <p>Azuma Kirin Namazake</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.21</p> </td> <td> <p>Azuma Kirin para Cozinha (Ryorishu)</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>13.22</p> </td> <td> <p>Azuma Kirin Soft</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.23</p> </td> <td> <p>Azuma Mirim</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>13.24</p> </td> <td> <p>Azuma Mirim</p> </td> <td> <p>de 2501 a 5000 mL</p> </td> </tr><tr><td> <p>13.25</p> </td> <td> <p>Daiti Ever</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.26</p> </td> <td> <p>Daiti Mirin</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>13.27</p> </td> <td> <p>Daiti Prata Seco</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>13.28</p> </td> <td> <p>Daiti Prata Seco</p> </td> <td> <p>de 2501 a 5000 mL</p> </td> </tr><tr><td> <p>13.29</p> </td> <td> <p>Fuji</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.30</p> </td> <td> <p>Jun Daiti</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>13.31</p> </td> <td> <p>Kenko Mirim</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>13.32</p> </td> <td> <p>Saquê Tozan Chef</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>13.33</p> </td> <td> <p>Saquê Tozan Chef</p> </td> <td> <p>de 2501 a 5000 mL</p> </td> </tr><tr><td> <p>13.34</p> </td> <td> <p>Syoucyu Azuma Kirin</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>13.35</p> </td> <td> <p>Outras marcas de saquê nacional</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 13.1 | Hakushika for Cocktails | pack de 1001 a 2500 mL |
+| 13.2 | Hakushika Gold | de 671 a 1000 mL |
+| 13.3 | Hakushika Tradicional | de 181 a 375 mL |
+| 13.4 | Hakushika Tradicional | de 671 a 1000 mL |
+| 13.5 | Gekkeikan Genzo Black &amp; Gold | de 671 a 1000 mL |
+| 13.6 | Gekkeikan Nouvelle | de 671 a 1000 mL |
+| 13.7 | Gekkeikan Silver | de 671 a 1000 mL |
+| 13.8 | Gekkeikan Tradicional | de 671 a 1000 mL |
+| 13.9 | Outras marcas de saquê importado | preço por litro |
+| 13.10 | Azuma Karakuti | de 671 a 1000 mL |
+| 13.11 | Azuma Kirin Chinês | de 2501 a 5000 mL |
+| 13.12 | Azuma Kirin Comum | De 521 a 671 mL |
+| 13.13 | Azuma Kirin Comum | de 2501 a 5000 mL |
+| 13.14 | Azuma Kirin Dourado | de 161 até 180 mL |
+| 13.15 | Azuma Kirin Dourado | de 181 a 375 mL |
+| 13.16 | Azuma Kirin Dourado | de 671 a 1000 mL |
+| 13.17 | Azuma Kirin Guinjo | de 671 a 1000 mL |
+| 13.18 | Azuma Kirin Hiroshigue | cerâmica de 181 a 375 mL |
+| 13.19 | Azuma Kirin Junmai | de 671 a 1000 mL |
+| 13.20 | Azuma Kirin Namazake | de 671 a 1000 mL |
+| 13.21 | Azuma Kirin para Cozinha (Ryorishu) | de 376 a 520 mL |
+| 13.22 | Azuma Kirin Soft | de 671 a 1000 mL |
+| 13.23 | Azuma Mirim | de 376 a 520 mL |
+| 13.24 | Azuma Mirim | de 2501 a 5000 mL |
+| 13.25 | Daiti Ever | de 671 a 1000 mL |
+| 13.26 | Daiti Mirin | de 521 a 670 mL |
+| 13.27 | Daiti Prata Seco | de 521 a 670 mL |
+| 13.28 | Daiti Prata Seco | de 2501 a 5000 mL |
+| 13.29 | Fuji | de 671 a 1000 mL |
+| 13.30 | Jun Daiti | de 521 a 670 mL |
+| 13.31 | Kenko Mirim | de 521 a 670 mL |
+| 13.32 | Saquê Tozan Chef | de 376 a 520 mL |
+| 13.33 | Saquê Tozan Chef | de 2501 a 5000 mL |
+| 13.34 | Syoucyu Azuma Kirin | de 671 a 1000 mL |
+| 13.35 | Outras marcas de saquê nacional | preço por litro |
 
 XIV. STEINHAEGER
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>14.1</p> </td> <td> <p>Schinken Hager</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>14.2</p> </td> <td> <p>Schlichte</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>14.3</p> </td> <td> <p>Kosten</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>14.4</p> </td> <td> <p>Steinhaeger Becosa</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>14.5</p> </td> <td> <p>Steinhaeger Dubar Loewe</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>14.6</p> </td> <td> <p>Outras marcas de steinhaeger naciona</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 14.1 | Schinken Hager | de 671 a 1000 mL |
+| 14.2 | Schlichte | de 671 a 1000 mL |
+| 14.3 | Kosten | de 671 a 1000 mL |
+| 14.4 | Steinhaeger Becosa | de 671 a 1000 mL |
+| 14.5 | Steinhaeger Dubar Loewe | de 671 a 1000 mL |
+| 14.6 | Outras marcas de steinhaeger naciona | preço por litro |
 
 XV. TEQUILA
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>15.1</p> </td> <td> <p>Camiño Real (todas)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.2</p> </td> <td> <p>Cazadores Blanco</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.3</p> </td> <td> <p>Cazadores Reposado</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.4</p> </td> <td> <p>Don Julio 1942</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.5</p> </td> <td> <p>Don Julio Anejo</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.6</p> </td> <td> <p>Don Julio Blanco</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.7</p> </td> <td> <p>Don Julio Real</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.8</p> </td> <td> <p>Don Julio Reposado</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.9</p> </td> <td> <p>El Jimador Blanco</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.10</p> </td> <td> <p>El Jimador Reposado</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.11</p> </td> <td> <p>Herencia de Plata</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.12</p> </td> <td> <p>Herradura Blanco</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.13</p> </td> <td> <p>Herradura Reposado</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.14</p> </td> <td> <p>José Cuervo Black</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.15</p> </td> <td> <p>José Cuervo Especial (dourada)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.16</p> </td> <td> <p>José Cuervo Reserva Família - Anejo (Dourada)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.17</p> </td> <td> <p>José Cuervo Reserva Família - Platino (Branca)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.18</p> </td> <td> <p>José Cuervo Silver (Branca)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.19</p> </td> <td> <p>José Cuervo Tradicional</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.20</p> </td> <td> <p>Olmeca</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.21</p> </td> <td> <p>Reserva 1800 Anejo</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.22</p> </td> <td> <p>Reserva 1800 Blanco</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.23</p> </td> <td> <p>Reserva 1800 Reposado</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.24</p> </td> <td> <p>Sauza Reposado</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.25</p> </td> <td> <p>Sauza Tequila Blanco</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.26</p> </td> <td> <p>Sauza Tequila Gold</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.27</p> </td> <td> <p>Sauza Tres Generaciones Reposado</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.28</p> </td> <td> <p>Sombrero Negro Blanco</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.29</p> </td> <td> <p>Sombrero Negro Gold</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.30</p> </td> <td> <p>Tezon</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>15.31</p> </td> <td> <p>Outras marcas de tequila premium</p> </td> <td> <p>preço por litro</p> </td> </tr><tr><td> <p>15.32</p> </td> <td> <p>Outras marcas de tequila super premium</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 15.1 | Camiño Real (todas) | de 671 a 1000 mL |
+| 15.2 | Cazadores Blanco | de 671 a 1000 mL |
+| 15.3 | Cazadores Reposado | de 671 a 1000 mL |
+| 15.4 | Don Julio 1942 | de 671 a 1000 mL |
+| 15.5 | Don Julio Anejo | de 671 a 1000 mL |
+| 15.6 | Don Julio Blanco | de 671 a 1000 mL |
+| 15.7 | Don Julio Real | de 671 a 1000 mL |
+| 15.8 | Don Julio Reposado | de 671 a 1000 mL |
+| 15.9 | El Jimador Blanco | de 671 a 1000 mL |
+| 15.10 | El Jimador Reposado | de 671 a 1000 mL |
+| 15.11 | Herencia de Plata | de 671 a 1000 mL |
+| 15.12 | Herradura Blanco | de 671 a 1000 mL |
+| 15.13 | Herradura Reposado | de 671 a 1000 mL |
+| 15.14 | José Cuervo Black | de 671 a 1000 mL |
+| 15.15 | José Cuervo Especial (dourada) | de 671 a 1000 mL |
+| 15.16 | José Cuervo Reserva Família - Anejo (Dourada) | de 671 a 1000 mL |
+| 15.17 | José Cuervo Reserva Família - Platino (Branca) | de 671 a 1000 mL |
+| 15.18 | José Cuervo Silver (Branca) | de 671 a 1000 mL |
+| 15.19 | José Cuervo Tradicional | de 671 a 1000 mL |
+| 15.20 | Olmeca | de 671 a 1000 mL |
+| 15.21 | Reserva 1800 Anejo | de 671 a 1000 mL |
+| 15.22 | Reserva 1800 Blanco | de 671 a 1000 mL |
+| 15.23 | Reserva 1800 Reposado | de 671 a 1000 mL |
+| 15.24 | Sauza Reposado | de 671 a 1000 mL |
+| 15.25 | Sauza Tequila Blanco | de 671 a 1000 mL |
+| 15.26 | Sauza Tequila Gold | de 671 a 1000 mL |
+| 15.27 | Sauza Tres Generaciones Reposado | de 671 a 1000 mL |
+| 15.28 | Sombrero Negro Blanco | de 671 a 1000 mL |
+| 15.29 | Sombrero Negro Gold | de 671 a 1000 mL |
+| 15.30 | Tezon | de 671 a 1000 mL |
+| 15.31 | Outras marcas de tequila premium | preço por litro |
+| 15.32 | Outras marcas de tequila super premium | preço por litro |
 
 XVI. UÍSQUE
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>16.1</p> </td> <td> <p>Ballantines 8 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.2</p> </td> <td> <p>Black &amp; White</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.3</p> </td> <td> <p>Clan Macgregor</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.4</p> </td> <td> <p>Cutty Sark 8 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.5</p> </td> <td> <p>Dewar's White Label</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.6</p> </td> <td> <p>Famous Grouse</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.7</p> </td> <td> <p>Famous The Black Grouse 8 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.8</p> </td> <td> <p>Glen Grant</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.9</p> </td> <td> <p>Grand Macnish</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.10</p> </td> <td> <p>Grants 8 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.11</p> </td> <td> <p>Jameson</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.12</p> </td> <td> <p>JB 8 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.13</p> </td> <td> <p>Jim Bean White</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.14</p> </td> <td> <p>John Barr Finest</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.15</p> </td> <td> <p>Johnnie Walker Red Label</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.16</p> </td> <td> <p>Johnnie Walker Red Label</p> </td> <td> <p>de 1001 a 2500 mL</p> </td> </tr><tr><td> <p>16.17</p> </td> <td> <p>Johnnie Walker Red Label</p> </td> <td> <p>de 2501 a 5000 mL</p> </td> </tr><tr><td> <p>16.18</p> </td> <td> <p>Sir Edward's</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.19</p> </td> <td> <p>Something Special DC</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.20</p> </td> <td> <p>White Horse</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.21</p> </td> <td> <p>Willian Lawson's</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.22</p> </td> <td> <p>Outras marcas de uísque importado até 8 anos</p> </td> <td> <p>preço por litro</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>16.23</p> </td> <td> <p>Ballantines 12 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.24</p> </td> <td> <p>Balvenie</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.25</p> </td> <td> <p>Buchanan's 12 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.26</p> </td> <td> <p>Chivas Regal 12 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.27</p> </td> <td> <p>Craggnmore</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.28</p> </td> <td> <p>Cutty Sark</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.29</p> </td> <td> <p>Dalmore 12 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.30</p> </td> <td> <p>Dewar's 12</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.31</p> </td> <td> <p>Famous Gold 12 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.32</p> </td> <td> <p>Glenfiddich Special</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.33</p> </td> <td> <p>Glenkinchie 10 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.34</p> </td> <td> <p>Glenmorangie</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.35</p> </td> <td> <p>Grants 12 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.36</p> </td> <td> <p>Isla de Jura 10 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.37</p> </td> <td> <p>Jack Daniels</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.38</p> </td> <td> <p>Jameson 12 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.39</p> </td> <td> <p>Jim Bean Black</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.40</p> </td> <td> <p>John Barr Reserve</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.41</p> </td> <td> <p>Johnnie Walker BLACK LABEL</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.42</p> </td> <td> <p>Johnnie Walker BLACK LABEL</p> </td> <td> <p>de 2501 a 5000 mL</p> </td> </tr><tr><td> <p>16.43</p> </td> <td> <p>Logan</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.44</p> </td> <td> <p>Macallan 12 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.45</p> </td> <td> <p>Old Parr</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.46</p> </td> <td> <p>Talisker 10 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.47</p> </td> <td> <p>The Glenlivet 12 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.48</p> </td> <td> <p>Whyte and Mackay Special</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.49</p> </td> <td> <p>Outras marcas de uísque importado acima de 08 anos até 12 anos</p> </td> <td> <p>preço por litro</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>16.50</p> </td> <td> <p>Dalmore 15 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.51</p> </td> <td> <p>Dalwhinnie 15 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.52</p> </td> <td> <p>Dimple 15 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.53</p> </td> <td> <p>Glenfiddich 15 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.54</p> </td> <td> <p>Jack Daniels Gentleman Jack</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.55</p> </td> <td> <p>Jack Daniels Single Barrel</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.56</p> </td> <td> <p>JB 15 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.57</p> </td> <td> <p>Johnnie Walker GREEN LABEL</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.58</p> </td> <td> <p>Johnnie Walker SWING 15 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.59</p> </td> <td> <p>The Glenlivet 15 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.60</p> </td> <td> <p>Whyte and Mackay The Thirteen</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.61</p> </td> <td> <p>Outras marcas de uísque importado acima de 12 anos até 15 anos</p> </td> <td> <p>preço por litro</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>16.62</p> </td> <td> <p>Ballantines 17 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.63</p> </td> <td> <p>Buchanan's 18 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.64</p> </td> <td> <p>Chivas Regal 18 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.65</p> </td> <td> <p>Dalmore 18 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.66</p> </td> <td> <p>Famous Grouse 18 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.67</p> </td> <td> <p>Glenfiddich 18 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.68</p> </td> <td> <p>Isla de Jura 16 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.69</p> </td> <td> <p>Johnnie Walker GOLD LABEL</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.70</p> </td> <td> <p>Macallan 18 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.71</p> </td> <td> <p>Whyte and Mackay Old Luxury</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.72</p> </td> <td> <p>The Glenlivet 18 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.73</p> </td> <td> <p>Outras marcas de uísque importado acima de 15 anos até 18 anos</p> </td> <td> <p>preço por litro</p> </td> </tr><tr><td> <p>16.74</p> </td> <td> <p>Ballantines 21 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.75</p> </td> <td> <p>Johnnie Walker BLUE LABEL</p> </td> <td> <p>de 761 a 1000 mL</p> </td> </tr><tr><td> <p>16.76</p> </td> <td> <p>Johnnie Walker BLUE LABEL</p> </td> <td> <p>de 521 a 760 mL</p> </td> </tr><tr><td> <p>16.77</p> </td> <td> <p>Royal Salute 21 Anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.78</p> </td> <td> <p>Outras marcas de uísque importado acima de 18 anos até 21 anos</p> </td> <td> <p>preço por litro</p> </td> </tr><tr><td> <p>16.79</p> </td> <td> <p>Ballantines 30 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.80</p> </td> <td> <p>Chivas Regal 25 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.81</p> </td> <td> <p>Famous Grouse 30 anos</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.82</p> </td> <td> <p>Royal Salute 100 cask</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.83</p> </td> <td> <p>Royal Salute 38 years</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.84</p> </td> <td> <p>Whyte and Mackay Supreme 22</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.85</p> </td> <td> <p>Whyte and Mackay 30</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.86</p> </td> <td> <p>Bell's</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.87</p> </td> <td> <p>Passport</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.88</p> </td> <td> <p>Teacher's</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.89</p> </td> <td> <p>Outras marcas de uísque importados e engarrafados no Brasil</p> </td> <td> <p>preço por litro</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>16.90</p> </td> <td> <p>Blenders Pride</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.91</p> </td> <td> <p>Cockland Gold</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.92</p> </td> <td> <p>Drury's</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.93</p> </td> <td> <p>Gran Par Blend</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.94</p> </td> <td> <p>Long John</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.95</p> </td> <td> <p>Lord's Land</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.96</p> </td> <td> <p>Mark One</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.97</p> </td> <td> <p>Natu Nobilis</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.98</p> </td> <td> <p>Natu Nobilis Celebrity</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.99</p> </td> <td> <p>Old Eight</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.100</p> </td> <td> <p>Wall Street</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>16.101</p> </td> <td> <p>Outras marcas de uísque nacional</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 16.1 | Ballantines 8 Anos | de 671 a 1000 mL |
+| 16.2 | Black &amp; White | de 671 a 1000 mL |
+| 16.3 | Clan Macgregor | de 671 a 1000 mL |
+| 16.4 | Cutty Sark 8 anos | de 671 a 1000 mL |
+| 16.5 | Dewar's White Label | de 671 a 1000 mL |
+| 16.6 | Famous Grouse | de 671 a 1000 mL |
+| 16.7 | Famous The Black Grouse 8 anos | de 671 a 1000 mL |
+| 16.8 | Glen Grant | de 671 a 1000 mL |
+| 16.9 | Grand Macnish | de 671 a 1000 mL |
+| 16.10 | Grants 8 Anos | de 671 a 1000 mL |
+| 16.11 | Jameson | de 671 a 1000 mL |
+| 16.12 | JB 8 Anos | de 671 a 1000 mL |
+| 16.13 | Jim Bean White | de 671 a 1000 mL |
+| 16.14 | John Barr Finest | de 671 a 1000 mL |
+| 16.15 | Johnnie Walker Red Label | de 671 a 1000 mL |
+| 16.16 | Johnnie Walker Red Label | de 1001 a 2500 mL |
+| 16.17 | Johnnie Walker Red Label | de 2501 a 5000 mL |
+| 16.18 | Sir Edward's | de 671 a 1000 mL |
+| 16.19 | Something Special DC | de 671 a 1000 mL |
+| 16.20 | White Horse | de 671 a 1000 mL |
+| 16.21 | Willian Lawson's | de 671 a 1000 mL |
+| 16.22 | Outras marcas de uísque importado até 8 anos | preço por litro |
+| ITEM | MARCA | EMBALAGEM |
+| 16.23 | Ballantines 12 Anos | de 671 a 1000 mL |
+| 16.24 | Balvenie | de 671 a 1000 mL |
+| 16.25 | Buchanan's 12 Anos | de 671 a 1000 mL |
+| 16.26 | Chivas Regal 12 Anos | de 671 a 1000 mL |
+| 16.27 | Craggnmore | de 671 a 1000 mL |
+| 16.28 | Cutty Sark | de 671 a 1000 mL |
+| 16.29 | Dalmore 12 anos | de 671 a 1000 mL |
+| 16.30 | Dewar's 12 | de 671 a 1000 mL |
+| 16.31 | Famous Gold 12 anos | de 671 a 1000 mL |
+| 16.32 | Glenfiddich Special | de 671 a 1000 mL |
+| 16.33 | Glenkinchie 10 Anos | de 671 a 1000 mL |
+| 16.34 | Glenmorangie | de 671 a 1000 mL |
+| 16.35 | Grants 12 Anos | de 671 a 1000 mL |
+| 16.36 | Isla de Jura 10 anos | de 671 a 1000 mL |
+| 16.37 | Jack Daniels | de 671 a 1000 mL |
+| 16.38 | Jameson 12 anos | de 671 a 1000 mL |
+| 16.39 | Jim Bean Black | de 671 a 1000 mL |
+| 16.40 | John Barr Reserve | de 671 a 1000 mL |
+| 16.41 | Johnnie Walker BLACK LABEL | de 671 a 1000 mL |
+| 16.42 | Johnnie Walker BLACK LABEL | de 2501 a 5000 mL |
+| 16.43 | Logan | de 671 a 1000 mL |
+| 16.44 | Macallan 12 anos | de 671 a 1000 mL |
+| 16.45 | Old Parr | de 671 a 1000 mL |
+| 16.46 | Talisker 10 anos | de 671 a 1000 mL |
+| 16.47 | The Glenlivet 12 anos | de 671 a 1000 mL |
+| 16.48 | Whyte and Mackay Special | de 671 a 1000 mL |
+| 16.49 | Outras marcas de uísque importado acima de 08 anos até 12 anos | preço por litro |
+| ITEM | MARCA | EMBALAGEM |
+| 16.50 | Dalmore 15 anos | de 671 a 1000 mL |
+| 16.51 | Dalwhinnie 15 anos | de 671 a 1000 mL |
+| 16.52 | Dimple 15 Anos | de 671 a 1000 mL |
+| 16.53 | Glenfiddich 15 Anos | de 671 a 1000 mL |
+| 16.54 | Jack Daniels Gentleman Jack | de 671 a 1000 mL |
+| 16.55 | Jack Daniels Single Barrel | de 671 a 1000 mL |
+| 16.56 | JB 15 Anos | de 671 a 1000 mL |
+| 16.57 | Johnnie Walker GREEN LABEL | de 671 a 1000 mL |
+| 16.58 | Johnnie Walker SWING 15 Anos | de 671 a 1000 mL |
+| 16.59 | The Glenlivet 15 anos | de 671 a 1000 mL |
+| 16.60 | Whyte and Mackay The Thirteen | de 671 a 1000 mL |
+| 16.61 | Outras marcas de uísque importado acima de 12 anos até 15 anos | preço por litro |
+| ITEM | MARCA | EMBALAGEM |
+| 16.62 | Ballantines 17 Anos | de 671 a 1000 mL |
+| 16.63 | Buchanan's 18 Anos | de 671 a 1000 mL |
+| 16.64 | Chivas Regal 18 anos | de 671 a 1000 mL |
+| 16.65 | Dalmore 18 anos | de 671 a 1000 mL |
+| 16.66 | Famous Grouse 18 anos | de 671 a 1000 mL |
+| 16.67 | Glenfiddich 18 Anos | de 671 a 1000 mL |
+| 16.68 | Isla de Jura 16 anos | de 671 a 1000 mL |
+| 16.69 | Johnnie Walker GOLD LABEL | de 671 a 1000 mL |
+| 16.70 | Macallan 18 anos | de 671 a 1000 mL |
+| 16.71 | Whyte and Mackay Old Luxury | de 671 a 1000 mL |
+| 16.72 | The Glenlivet 18 anos | de 671 a 1000 mL |
+| 16.73 | Outras marcas de uísque importado acima de 15 anos até 18 anos | preço por litro |
+| 16.74 | Ballantines 21 Anos | de 671 a 1000 mL |
+| 16.75 | Johnnie Walker BLUE LABEL | de 761 a 1000 mL |
+| 16.76 | Johnnie Walker BLUE LABEL | de 521 a 760 mL |
+| 16.77 | Royal Salute 21 Anos | de 671 a 1000 mL |
+| 16.78 | Outras marcas de uísque importado acima de 18 anos até 21 anos | preço por litro |
+| 16.79 | Ballantines 30 anos | de 671 a 1000 mL |
+| 16.80 | Chivas Regal 25 anos | de 671 a 1000 mL |
+| 16.81 | Famous Grouse 30 anos | de 671 a 1000 mL |
+| 16.82 | Royal Salute 100 cask | de 671 a 1000 mL |
+| 16.83 | Royal Salute 38 years | de 671 a 1000 mL |
+| 16.84 | Whyte and Mackay Supreme 22 | de 671 a 1000 mL |
+| 16.85 | Whyte and Mackay 30 | de 671 a 1000 mL |
+| 16.86 | Bell's | de 671 a 1000 mL |
+| 16.87 | Passport | de 671 a 1000 mL |
+| 16.88 | Teacher's | de 671 a 1000 mL |
+| 16.89 | Outras marcas de uísque importados e engarrafados no Brasil | preço por litro |
+| ITEM | MARCA | EMBALAGEM |
+| 16.90 | Blenders Pride | de 671 a 1000 mL |
+| 16.91 | Cockland Gold | de 671 a 1000 mL |
+| 16.92 | Drury's | de 671 a 1000 mL |
+| 16.93 | Gran Par Blend | de 671 a 1000 mL |
+| 16.94 | Long John | de 671 a 1000 mL |
+| 16.95 | Lord's Land | de 671 a 1000 mL |
+| 16.96 | Mark One | de 671 a 1000 mL |
+| 16.97 | Natu Nobilis | de 671 a 1000 mL |
+| 16.98 | Natu Nobilis Celebrity | de 671 a 1000 mL |
+| 16.99 | Old Eight | de 671 a 1000 mL |
+| 16.100 | Wall Street | de 671 a 1000 mL |
+| 16.101 | Outras marcas de uísque nacional | preço por litro |
 
 XVII. VERMUTE E SIMILARES
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>17.1</p> </td> <td> <p>Carpano Punt et Mês (argentino)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>17.2</p> </td> <td> <p>Cinzano</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>17.3</p> </td> <td> <p>Contini</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>17.4</p> </td> <td> <p>Cortezano</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>17.5</p> </td> <td> <p>Fiorini</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>17.6</p> </td> <td> <p>Martini (todos)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>17.7</p> </td> <td> <p>Paizano</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>17.8</p> </td> <td> <p>Paratini</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>17.9</p> </td> <td> <p>San Remy</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>17.10</p> </td> <td> <p>St Raphael</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>17.11</p> </td> <td> <p>Vinho Quinado DUBAR</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>17.12</p> </td> <td> <p>Outras marcas de vermute e similares nacional</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 17.1 | Carpano Punt et Mês (argentino) | de 671 a 1000 mL |
+| 17.2 | Cinzano | de 671 a 1000 mL |
+| 17.3 | Contini | de 671 a 1000 mL |
+| 17.4 | Cortezano | de 671 a 1000 mL |
+| 17.5 | Fiorini | de 671 a 1000 mL |
+| 17.6 | Martini (todos) | de 671 a 1000 mL |
+| 17.7 | Paizano | de 671 a 1000 mL |
+| 17.8 | Paratini | de 671 a 1000 mL |
+| 17.9 | San Remy | de 671 a 1000 mL |
+| 17.10 | St Raphael | de 671 a 1000 mL |
+| 17.11 | Vinho Quinado DUBAR | de 671 a 1000 mL |
+| 17.12 | Outras marcas de vermute e similares nacional | preço por litro |
 
 XVIII. VODKA
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>18.1</p> </td> <td> <p>Absolut - Aromatizada / Saborizada</p> </td> <td> <p>de 761 a 1000 mL</p> </td> </tr><tr><td> <p>18.2</p> </td> <td> <p>Absolut</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.3</p> </td> <td> <p>Absolut</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>18.4</p> </td> <td> <p>Absolut</p> </td> <td> <p>de 521 a 760 mL</p> </td> </tr><tr><td> <p>18.5</p> </td> <td> <p>Absolut 100</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.6</p> </td> <td> <p>Belvedere (todas)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.7</p> </td> <td> <p>Blavod Black</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.8</p> </td> <td> <p>Ciroc</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.9</p> </td> <td> <p>Danzka</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.10</p> </td> <td> <p>Finlandia - Aromatizada / Saborizada</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.11</p> </td> <td> <p>Finlandia</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.12</p> </td> <td> <p>Grey Goose (todas)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.13</p> </td> <td> <p>Ketel One</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.14</p> </td> <td> <p>Level</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.15</p> </td> <td> <p>Pravda</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.16</p> </td> <td> <p>Smirnoff Black</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.17</p> </td> <td> <p>Sobieski</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.18</p> </td> <td> <p>Stolichnaya</p> </td> <td> <p>de 761 a 1000 mL</p> </td> </tr><tr><td> <p>18.19</p> </td> <td> <p>Stolichnaya</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>18.20</p> </td> <td> <p>Stolichnaya</p> </td> <td> <p>de 521 a 760 mL</p> </td> </tr><tr><td> <p>18.21</p> </td> <td> <p>Svedka</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.22</p> </td> <td> <p>Wyborowa - Aromatizada / Saborizada</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.23</p> </td> <td> <p>Wyborowa</p> </td> <td> <p>de 761 a 1000 mL</p> </td> </tr><tr><td> <p>18.24</p> </td> <td> <p>Wyborowa</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>18.25</p> </td> <td> <p>Wyborowa</p> </td> <td> <p>de 521 a 760 mL</p> </td> </tr><tr><td> <p>18.26</p> </td> <td> <p>Wyborowa Exquisite / Single Estate</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.27</p> </td> <td> <p>Xellent</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.28</p> </td> <td> <p>Outras marcas de vodka importada premium</p> </td> <td> <p>preço por litro</p> </td> </tr><tr><td> <p>18.29</p> </td> <td> <p>Outras marcas de vodka importada super premium</p> </td> <td> <p>preço por litro</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>18.30</p> </td> <td> <p>Askov</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.31</p> </td> <td> <p>Balalaika</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.32</p> </td> <td> <p>Balalaika Black</p> </td> <td> <p>de 376 a 520 mL</p> </td> </tr><tr><td> <p>18.33</p> </td> <td> <p>Bowoyka</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.34</p> </td> <td> <p>Cristal</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.35</p> </td> <td> <p>Eristoff</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.36</p> </td> <td> <p>First K</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.37</p> </td> <td> <p>Fkusnaya</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.38</p> </td> <td> <p>Kadov</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.39</p> </td> <td> <p>Komaroff</p> </td> <td> <p>de 1001 a 2500 mL</p> </td> </tr><tr><td> <p>18.40</p> </td> <td> <p>Kriskoff</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.41</p> </td> <td> <p>Leonoff</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.42</p> </td> <td> <p>Liquid (todas)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.43</p> </td> <td> <p>Moskowita</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.44</p> </td> <td> <p>Natasha (todas)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.45</p> </td> <td> <p>Orloff</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.46</p> </td> <td> <p>Polovtz</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.47</p> </td> <td> <p>Rajska</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.48</p> </td> <td> <p>Roskoff (todas)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.49</p> </td> <td> <p>Skyy</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.50</p> </td> <td> <p>Smirnoff Red</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.51</p> </td> <td> <p>Starka</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.52</p> </td> <td> <p>Stoliskoff Black</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.53</p> </td> <td> <p>Stoliskoff Red</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.54</p> </td> <td> <p>Zvonka Black</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.55</p> </td> <td> <p>Zvonka Red</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>18.56</p> </td> <td> <p>Outras marcas de vodka nacional popular</p> </td> <td> <p>preço por litro</p> </td> </tr><tr><td> <p>18.57</p> </td> <td> <p>Outras marcas de vodka nacional premium</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 18.1 | Absolut - Aromatizada / Saborizada | de 761 a 1000 mL |
+| 18.2 | Absolut | de 671 a 1000 mL |
+| 18.3 | Absolut | de 376 a 520 mL |
+| 18.4 | Absolut | de 521 a 760 mL |
+| 18.5 | Absolut 100 | de 671 a 1000 mL |
+| 18.6 | Belvedere (todas) | de 671 a 1000 mL |
+| 18.7 | Blavod Black | de 671 a 1000 mL |
+| 18.8 | Ciroc | de 671 a 1000 mL |
+| 18.9 | Danzka | de 671 a 1000 mL |
+| 18.10 | Finlandia - Aromatizada / Saborizada | de 671 a 1000 mL |
+| 18.11 | Finlandia | de 671 a 1000 mL |
+| 18.12 | Grey Goose (todas) | de 671 a 1000 mL |
+| 18.13 | Ketel One | de 671 a 1000 mL |
+| 18.14 | Level | de 671 a 1000 mL |
+| 18.15 | Pravda | de 671 a 1000 mL |
+| 18.16 | Smirnoff Black | de 671 a 1000 mL |
+| 18.17 | Sobieski | de 671 a 1000 mL |
+| 18.18 | Stolichnaya | de 761 a 1000 mL |
+| 18.19 | Stolichnaya | de 376 a 520 mL |
+| 18.20 | Stolichnaya | de 521 a 760 mL |
+| 18.21 | Svedka | de 671 a 1000 mL |
+| 18.22 | Wyborowa - Aromatizada / Saborizada | de 671 a 1000 mL |
+| 18.23 | Wyborowa | de 761 a 1000 mL |
+| 18.24 | Wyborowa | de 376 a 520 mL |
+| 18.25 | Wyborowa | de 521 a 760 mL |
+| 18.26 | Wyborowa Exquisite / Single Estate | de 671 a 1000 mL |
+| 18.27 | Xellent | de 671 a 1000 mL |
+| 18.28 | Outras marcas de vodka importada premium | preço por litro |
+| 18.29 | Outras marcas de vodka importada super premium | preço por litro |
+| ITEM | MARCA | EMBALAGEM |
+| 18.30 | Askov | de 671 a 1000 mL |
+| 18.31 | Balalaika | de 671 a 1000 mL |
+| 18.32 | Balalaika Black | de 376 a 520 mL |
+| 18.33 | Bowoyka | de 671 a 1000 mL |
+| 18.34 | Cristal | de 671 a 1000 mL |
+| 18.35 | Eristoff | de 671 a 1000 mL |
+| 18.36 | First K | de 671 a 1000 mL |
+| 18.37 | Fkusnaya | de 671 a 1000 mL |
+| 18.38 | Kadov | de 671 a 1000 mL |
+| 18.39 | Komaroff | de 1001 a 2500 mL |
+| 18.40 | Kriskoff | de 671 a 1000 mL |
+| 18.41 | Leonoff | de 671 a 1000 mL |
+| 18.42 | Liquid (todas) | de 671 a 1000 mL |
+| 18.43 | Moskowita | de 671 a 1000 mL |
+| 18.44 | Natasha (todas) | de 671 a 1000 mL |
+| 18.45 | Orloff | de 671 a 1000 mL |
+| 18.46 | Polovtz | de 671 a 1000 mL |
+| 18.47 | Rajska | de 671 a 1000 mL |
+| 18.48 | Roskoff (todas) | de 671 a 1000 mL |
+| 18.49 | Skyy | de 671 a 1000 mL |
+| 18.50 | Smirnoff Red | de 671 a 1000 mL |
+| 18.51 | Starka | de 671 a 1000 mL |
+| 18.52 | Stoliskoff Black | de 671 a 1000 mL |
+| 18.53 | Stoliskoff Red | de 671 a 1000 mL |
+| 18.54 | Zvonka Black | de 671 a 1000 mL |
+| 18.55 | Zvonka Red | de 671 a 1000 mL |
+| 18.56 | Outras marcas de vodka nacional popular | preço por litro |
+| 18.57 | Outras marcas de vodka nacional premium | preço por litro |
 
 XIX. DERIVADOS DE VODKA
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>19.1</p> </td> <td> <p>Orloff Mix (todas)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>19.2</p> </td> <td> <p>Smirnoff Caipiroska (todas)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>19.3</p> </td> <td> <p>Smirnoff Twist (todas)</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>19.4</p> </td> <td> <p>Outras marcas de derivados de vodka</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 19.1 | Orloff Mix (todas) | de 671 a 1000 mL |
+| 19.2 | Smirnoff Caipiroska (todas) | de 671 a 1000 mL |
+| 19.3 | Smirnoff Twist (todas) | de 671 a 1000 mL |
+| 19.4 | Outras marcas de derivados de vodka | preço por litro |
 
 XX. ARAK
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>20.1</p> </td> <td> <p>Arak Georges Aubert</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 20.1 | Arak Georges Aubert | de 671 a 1000 mL |
 
 XXI. AGUARDENTE VÍNICA / GRAPPA
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>21.1</p> </td> <td> <p>Adega Velha</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>21.2</p> </td> <td> <p>Grappa Aurora</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>21.3</p> </td> <td> <p>Grappa Miolo</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 21.1 | Adega Velha | de 671 a 1000 mL |
+| 21.2 | Grappa Aurora | de 521 a 670 mL |
+| 21.3 | Grappa Miolo | de 521 a 670 mL |
 
 XXII. SIDRA E SIMILARES
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>22.1</p> </td> <td> <p>Brindespuma Piagentini</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>22.2</p> </td> <td> <p>Celebrate - Maçã</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>22.3</p> </td> <td> <p>Chapinha Fest</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>22.4</p> </td> <td> <p>Chuva de Prata</p> </td> <td> <p>de 1001 a 2500 mL</p> </td> </tr><tr><td> <p>22.5</p> </td> <td> <p>Chuva de Prata</p> </td> <td> <p>de 181 a 375 mL</p> </td> </tr><tr><td> <p>22.6</p> </td> <td> <p>Chuva de Prata</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>22.7</p> </td> <td> <p>Festa de Prata</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>22.8</p> </td> <td> <p>Festval</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>22.9</p> </td> <td> <p>Líder</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>22.10</p> </td> <td> <p>Pullman</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>22.11</p> </td> <td> <p>Sidra Cereser Sabores</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>22.12</p> </td> <td> <p>Sidra Cereser Tradicional</p> </td> <td> <p>de 1001 a 2500 mL</p> </td> </tr><tr><td> <p>22.13</p> </td> <td> <p>Sidra Cereser Tradicional</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>22.14</p> </td> <td> <p>Sidra Natal</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>22.15</p> </td> <td> <p>Surpresa Piagentini</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>22.16</p> </td> <td> <p>Valenciana</p> </td> <td> <p>de 521 a 670 mL</p> </td> </tr><tr><td> <p>22.17</p> </td> <td> <p>Outras marcas de sidra nacional</p> </td> <td> <p>preço por litro</p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 22.1 | Brindespuma Piagentini | de 671 a 1000 mL |
+| 22.2 | Celebrate - Maçã | de 521 a 670 mL |
+| 22.3 | Chapinha Fest | de 521 a 670 mL |
+| 22.4 | Chuva de Prata | de 1001 a 2500 mL |
+| 22.5 | Chuva de Prata | de 181 a 375 mL |
+| 22.6 | Chuva de Prata | de 521 a 670 mL |
+| 22.7 | Festa de Prata | de 671 a 1000 mL |
+| 22.8 | Festval | de 521 a 670 mL |
+| 22.9 | Líder | de 671 a 1000 mL |
+| 22.10 | Pullman | de 521 a 670 mL |
+| 22.11 | Sidra Cereser Sabores | de 521 a 670 mL |
+| 22.12 | Sidra Cereser Tradicional | de 1001 a 2500 mL |
+| 22.13 | Sidra Cereser Tradicional | de 521 a 670 mL |
+| 22.14 | Sidra Natal | de 521 a 670 mL |
+| 22.15 | Surpresa Piagentini | de 671 a 1000 mL |
+| 22.16 | Valenciana | de 521 a 670 mL |
+| 22.17 | Outras marcas de sidra nacional | preço por litro |
 
 XXIII. SANGRIAS E COQUETÉIS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MARCA</p> </td> <td> <p>EMBALAGEM</p> </td> </tr><tr><td> <p>23.1</p> </td> <td> <p>Adega da Serra</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>23.2</p> </td> <td> <p>Adega da Serra</p> </td> <td> <p>de 2501 a 5000 mL</p> </td> </tr><tr><td> <p>23.3</p> </td> <td> <p>Cantina do Vale</p> </td> <td> <p>de 1001 a 2500 mL</p> </td> </tr><tr><td> <p>23.4</p> </td> <td> <p>Cantina do Vale</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>23.5</p> </td> <td> <p>Cantina do Vale</p> </td> <td> <p>de 2501 a 5000 mL</p> </td> </tr><tr><td> <p>23.6</p> </td> <td> <p>Cantina Rio Bonito</p> </td> <td> <p>de 1001 a 2500 mL</p> </td> </tr><tr><td> <p>23.7</p> </td> <td> <p>Cantina Rio Bonito</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>23.8</p> </td> <td> <p>Pinheirense</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>23.9</p> </td> <td> <p>Pinheirense</p> </td> <td> <p>de 2501 a 5000 mL</p> </td> </tr><tr><td> <p>23.10</p> </td> <td> <p>Randon</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>23.11</p> </td> <td> <p>Sete Colinas</p> </td> <td> <p>de 671 a 1000 mL</p> </td> </tr><tr><td> <p>23.12</p> </td> <td> <p>Sete Colinas</p> </td> <td> <p>de 1001 a 2500 mL</p> </td> </tr><tr><td> <p>23.13</p> </td> <td> <p>Outras sangrias</p> </td> <td> <p>preço por litro</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| ITEM | MARCA | EMBALAGEM |
+| --- | --- | --- |
+| 23.1 | Adega da Serra | de 671 a 1000 mL |
+| 23.2 | Adega da Serra | de 2501 a 5000 mL |
+| 23.3 | Cantina do Vale | de 1001 a 2500 mL |
+| 23.4 | Cantina do Vale | de 671 a 1000 mL |
+| 23.5 | Cantina do Vale | de 2501 a 5000 mL |
+| 23.6 | Cantina Rio Bonito | de 1001 a 2500 mL |
+| 23.7 | Cantina Rio Bonito | de 671 a 1000 mL |
+| 23.8 | Pinheirense | de 671 a 1000 mL |
+| 23.9 | Pinheirense | de 2501 a 5000 mL |
+| 23.10 | Randon | de 671 a 1000 mL |
+| 23.11 | Sete Colinas | de 671 a 1000 mL |
+| 23.12 | Sete Colinas | de 1001 a 2500 mL |
+| 23.13 | Outras sangrias | preço por litro |
 
 XXIV VINHOS
 
-<table><tbody><tr><td> <p>24.1</p> </td> <td> <p>vinhos, cavas, champagnes, espumantes, filtrados doces, proseccos, sangria e sidras, importados</p> </td> </tr><tr><td> <p>24.2</p> </td> <td> <p>Produtos nacionais classificadas na posição 2204.10 da NCM/SH</p> </td> </tr><tr><td> <p>24.3</p> </td> <td> <p>vinhos, cavas, champagnes, espumantes, filtrados doces, proseccos, sangria e sidras, nacionais, exceto produtos nacionais classificados na posição 2204.10 da NCM/SH</p> </td> </tr></tbody></table>
+| 24.1 | vinhos, cavas, champagnes, espumantes, filtrados doces, proseccos, sangria e sidras, importados |
+| --- | --- |
+| 24.2 | Produtos nacionais classificadas na posição 2204.10 da NCM/SH |
+| 24.3 | vinhos, cavas, champagnes, espumantes, filtrados doces, proseccos, sangria e sidras, nacionais, exceto produtos nacionais classificados na posição 2204.10 da NCM/SH |
 
 RETIFICAÇÃO
 

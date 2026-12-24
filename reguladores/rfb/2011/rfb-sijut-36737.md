@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/36737/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/36737/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "36737"
-sha256_texto: "9f49d44210fb77937d28ff3c7f45cddb69707ebe1618d7dd7e70180ade0c5554"
+sha256_texto: "8ef28c7544211583725452747e8d28975ef6e3ef1108bc42ac0b732b70496fa9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 18, de 11 de novembro de 2011
@@ -31,4 +31,4 @@ DARIO DA SILVA BRAYNER FILHO
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Nome do veículo: Kombi </p>    </td>   </tr>   <tr>    <td>    <p>Versão: Lotação </p>    </td>   </tr>   <tr>    <td>    <p>Capacidade de transporte: 12 (doze) pessoas    sentadas, incluindo o motorista </p>    </td>   </tr>   <tr>    <td>    <p>Tipo de ignição: por centelha (Total Flex -    gasolina/álcool) </p>    </td>   </tr>   <tr>    <td>    <p>Cilindradas: 1.390 cm<sup>3</sup></p>    </td>   </tr>   <tr>    <td>    <p>Marca: VW </p>    </td>   </tr>   <tr>    <td>    <p>Fabricante: Volkswagen do Brasil Indústria de    Veículos Automotores Ltda. </p>    </td>   </tr>   <tr>    <td>    <p>Ano/modelo: 2011/2011 </p>    </td>   </tr>  </table>
+<table> <tr> <td> <p>Nome do veículo: Kombi </p> </td> </tr> <tr> <td> <p>Versão: Lotação </p> </td> </tr> <tr> <td> <p>Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista </p> </td> </tr> <tr> <td> <p>Tipo de ignição: por centelha (Total Flex - gasolina/álcool) </p> </td> </tr> <tr> <td> <p>Cilindradas: 1.390 cm<sup>3</sup></p> </td> </tr> <tr> <td> <p>Marca: VW </p> </td> </tr> <tr> <td> <p>Fabricante: Volkswagen do Brasil Indústria de Veículos Automotores Ltda. </p> </td> </tr> <tr> <td> <p>Ano/modelo: 2011/2011 </p> </td> </tr> </table>

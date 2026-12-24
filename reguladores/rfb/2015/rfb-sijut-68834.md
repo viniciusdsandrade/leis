@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68834/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68834/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68834"
-sha256_texto: "bcd907926e4ffd0dc980faa67f65a74dfa988ef07c5176556596927b310f7f98"
+sha256_texto: "0d220c80ccbfa1fbaf133279c44b0594e72f7c07bc50008a959ba8e3f0b6302f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 458, de 21 de outubro de 2015
@@ -27,7 +27,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>16095.720072/2015-90</p>  			</td>  			<td>  				<p>09.473.723/0001-82</p>  			</td>  			<td>  				<p>HOUSEWARE  				IMPORTAÇÃO EXPORTAÇÃO E COMÉRCIO  				LTDA - EPP</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 16095.720072/2015-90 | 09.473.723/0001-82 | HOUSEWARE IMPORTAÇÃO EXPORTAÇÃO E COMÉRCIO LTDA - EPP |
 
 **Art. 2º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

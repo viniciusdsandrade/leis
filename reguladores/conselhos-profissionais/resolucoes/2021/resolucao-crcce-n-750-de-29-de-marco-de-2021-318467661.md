@@ -23,11 +23,23 @@ O Presidente do Conselho Regional de Contabilidade do Ceará, no uso de suas atr
 
 **Art. 1º** - Abrir crédito adicional especial e suplementar no valor de R$ 598..920,30 (quinhentos e noventa e oito mil novecentos e vinte reais e trinta centavos) conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>598.920,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>598.920,30</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.2.3.1.01.01.001 | SUPERÁVIT FINANCEIRO | 598.920,30 |
+|  | TOTAL SUPLEMENTAÇÃO | 598.920,30 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito serão para inclusão ou suplementação das seguintes dotações com fonte de recursos proveniente de superávit de exercício anterior::
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.002</p></td>      <td rowspan="1" colspan="1"><p>PROG. DE ALIMENT.TRABALHADOR</p></td>      <td rowspan="1" colspan="1"><p>29.060,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.005</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE TECN. DA INFORMAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>3.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.006</p></td>      <td rowspan="1" colspan="1"><p>SERV. DE MOTORISTA</p></td>      <td rowspan="1" colspan="1"><p>920,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.007</p></td>      <td rowspan="1" colspan="1"><p>SERV. DE COPA E COZINHA</p></td>      <td rowspan="1" colspan="1"><p>1.539,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>COTA PARTE</p></td>      <td rowspan="1" colspan="1"><p>405.356,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>OBRAS E INSTALAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>77.543,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>EQUIP. PROCESSAMENTO DE DADOS</p></td>      <td rowspan="1" colspan="1"><p>81.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>598.920,30</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.1.01.03.002 | PROG. DE ALIMENT.TRABALHADOR | 29.060,00 |
+| 6.3.1.3.02.01.005 | SERVIÇOS DE TECN. DA INFORMAÇÃO | 3.500,00 |
+| 6.3.1.3.02.01.006 | SERV. DE MOTORISTA | 920,88 |
+| 6.3.1.3.02.01.007 | SERV. DE COPA E COZINHA | 1.539,42 |
+| 6.3.1.6.01.02.001 | COTA PARTE | 405.356,85 |
+| 6.3.2.1.01.01.001 | OBRAS E INSTALAÇÕES | 77.543,15 |
+| 6.3.2.1.03.01.006 | EQUIP. PROCESSAMENTO DE DADOS | 81.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 598.920,30 |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua assinatura.
 

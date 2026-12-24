@@ -45,4 +45,19 @@ Presidente do Conselho
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ESTRUTURA DE CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA ADAPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>FAIXA SALARIAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidente</p></td>      <td rowspan="1" colspan="1"><p>35.000,00</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>32.000,00</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestor de Unidade</p></td>      <td rowspan="1" colspan="1"><p>22.000,00</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor da Presidência</p></td>      <td rowspan="1" colspan="1"><p>14.000,00</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor de Diretoria</p></td>      <td rowspan="1" colspan="1"><p>11.000,00</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Função de Gestão do Desenvolvimento da Atenção Primária de Saúde (FGDAPS)</p></td>      <td rowspan="1" colspan="1"><p>8.000,00</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Função Técnica de Desenvolvimento da Atenção Primária de Saúde (FTDAPS)</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Executiva</p></td>      <td rowspan="1" colspan="1"><p>12.000,00</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleos Técnicos</p></td>      <td rowspan="1" colspan="1"><p>14.000,00</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>112</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gratificação de Liderança (Exclusiva para FGDAPS)</p></td>      <td rowspan="1" colspan="1"><p>6.000,00</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ESTRUTURA DE CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA ADAPS</td></tr>
+<tr><td>CARGO</td><td>FAIXA SALARIAL (R$)</td><td>QUANTIDADE</td></tr>
+<tr><td>Presidente</td><td>35.000,00</td><td>1</td></tr>
+<tr><td>Diretor</td><td>32.000,00</td><td>2</td></tr>
+<tr><td>Gestor de Unidade</td><td>22.000,00</td><td>15</td></tr>
+<tr><td>Assessor da Presidência</td><td>14.000,00</td><td>6</td></tr>
+<tr><td>Assessor de Diretoria</td><td>11.000,00</td><td>10</td></tr>
+<tr><td>Função de Gestão do Desenvolvimento da Atenção Primária de Saúde (FGDAPS)</td><td>8.000,00</td><td>60</td></tr>
+<tr><td>Função Técnica de Desenvolvimento da Atenção Primária de Saúde (FTDAPS)</td><td>3.000,00</td><td>15</td></tr>
+<tr><td>Secretaria Executiva</td><td>12.000,00</td><td>1</td></tr>
+<tr><td>Núcleos Técnicos</td><td>14.000,00</td><td>2</td></tr>
+<tr><td colspan="2">TOTAL</td><td>112</td></tr>
+<tr><td>Gratificação de Liderança (Exclusiva para FGDAPS)</td><td>6.000,00</td><td>30</td></tr>
+</table>

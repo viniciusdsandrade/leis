@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/29866/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/29866/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "29866"
-sha256_texto: "59c568f945dd25b96536afb031832047f92b733c6dc46240f2fc50bcbc337909"
+sha256_texto: "6d56fea9d5251b63393274cd64e10d58146665c51298bf8f1db02e1976ff081f"
 baixado_em: "2026-10-21"
 ---
 # Portaria Conjunta PGFN / SRF nº 961, de 16 de junho de 2003
@@ -93,6 +93,14 @@ TERMO DE OPÇÃO PELO REGIME ESPECIAL DE PARCELAMENTO (Lei 10.684/2003, arts.13 
 
 IDENTIFICAÇÃO DO INTERESSADO PESSOA JÚRÍDICA (Unidade Federada, Autarquia ou Fundação): ENDEREÇO: INSCRIÇÃO NO CNPJ: REPRESENTANTE LEGAL (Governador, Prefeito ou Dirigente da Autarquia ou Fundação):
 
-<table>      <tbody><tr>     <td>     <p>IDENTIFICAÇÃO     DO INTERESSADO</p>     </td>         </tr>    <tr>     <td>     <p>PESSOA     JÚRÍDICA (Unidade Federada, Autarquia ou Fundação):</p>       </td>         </tr>    <tr>     <td>     <p>ENDEREÇO:</p>     </td>         </tr>    <tr>       <td>     <p>INSCRIÇÃO NO     CNPJ:</p>     </td>         </tr>    <tr>     <td>     <p>REPRESENTANTE     LEGAL (Governador, Prefeito ou Dirigente da Autarquia ou Fundação):</p>     </td>           </tr>   </tbody></table>
+IDENTIFICAÇÃO DO INTERESSADO
+
+PESSOA JÚRÍDICA (Unidade Federada, Autarquia ou Fundação):
+
+ENDEREÇO:
+
+INSCRIÇÃO NO CNPJ:
+
+REPRESENTANTE LEGAL (Governador, Prefeito ou Dirigente da Autarquia ou Fundação):
 
 A pessoa jurídica acima identificada, por seu representante legal infra-assinado, manifesta por meio do presente Termo, em caráter irrevogável e irretratável, sua opção pelo regime especial de parcelamento, previsto nos arts. 13 a 16 da Lei nº 10.684, de 30 de maio de 2003, relativamente aos seus débitos para com o Programa de Formação do Patrimônio do Servidor Público - Pasep, discriminados no formulário " Discriminação de Débito a Parcelar - DIPAR" anexo, no âmbito da SRF e requeridos à PGFN, quando inscritos em Dívida Ativa da União, declarando aceitar, de forma irretratável, todas as condições e exigências estabelecidas para usufruto do benefício pretendido. ................................., ..........., de ............................. de 2003. .................................................................................................... Assinatura do Representante Legal

@@ -35,7 +35,9 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Fica habilitado o Hospital de Caridade Dona Darcy Vargas, como Unidade de Assistência de Alta Complexidade em Terapia Nutricional Enteral e Parenteral, conforme descrito a seguir.
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>410000</p></td><td><p>PR</p></td><td><p>REBOUÇAS</p></td><td><p>HOSPITAL DE CARIDADE DONA DARCY VARGAS</p></td><td><p>2554097</p></td><td><p>ESTADUAL</p></td><td><p>23.04 - ENTERAL E PARENTERAL</p></td><td><p>98.053,54</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 410000 | PR | REBOUÇAS | HOSPITAL DE CARIDADE DONA DARCY VARGAS | 2554097 | ESTADUAL | 23.04 - ENTERAL E PARENTERAL | 98.053,54 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 98.053,54 (noventa e oito mil cinquenta e três reais e cinquenta e quatro centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado do Paraná.
 

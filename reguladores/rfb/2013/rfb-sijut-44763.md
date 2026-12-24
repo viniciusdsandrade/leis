@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44763/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44763/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44763"
-sha256_texto: "9374d3c4f2d4d84ca2b2170e10976e8aa7e233a518a6babcb169be49db9f2062"
+sha256_texto: "bdeaa56d162285d6cdc15280b6a8f642ed08960ecd206ea2e6c44bf6bb544c94"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 49, de 12 de agosto de 2013
@@ -43,4 +43,4 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>54.161.328/0001-19 </p>    </td>   </tr>  </table>
+54.161.328/0001-19

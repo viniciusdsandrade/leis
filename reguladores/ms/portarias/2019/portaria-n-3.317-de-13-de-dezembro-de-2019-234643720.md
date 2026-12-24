@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Município de Itatim/BA na Propos
 
 **Art. 1º** Fica qualificada a Unidade de Suporte Básico (USB) do Município Itatim/BA, pertencente à Central de Regulação das Urgências (SAMU 192), Regional de Santo Antônio de Jesus/BA, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA</p><p>SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>BA</p></td><td><p>291685</p></td><td><p>ITATIM</p></td><td><p>7236921</p></td><td><p>MUNICIPAL</p></td><td><p>86594</p></td><td><p>USB</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA</p></td><td><p>105.528,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA<br>SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 291685 | ITATIM | 7236921 | MUNICIPAL | 86594 | USB | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA | 105.528,00 |
 
 **Parágrafo único.** A qualificação será válida por dois anos, de acordo com art. 928 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, podendo ser renovada mediante novo processo de avaliação.
 

@@ -49,6 +49,8 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>SIPAR</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>BA</p></td><td><p>Guanambi</p></td><td><p>291170</p></td><td><p>7907222</p></td><td><p>16983</p></td><td><p>Opção III</p></td><td><p>4 (médicos)</p></td><td><p>82.01</p></td><td><p>25000.492119/2017-84</p></td><td><p>R$ 840.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | Nº de Profissionais Médicos 24h | CÓD | SIPAR | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Guanambi | 291170 | 7907222 | 16983 | Opção III | 4 (médicos) | 82.01 | 25000.492119/2017-84 | R$ 840.000,00 | Municipal |
 
 Republicada por ter saído no DOU nº 60, de 28-3-2018, Seção 1, páginas 134 e 135, com incorreção no original.

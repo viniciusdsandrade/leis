@@ -21,7 +21,9 @@ Altera a denominação de área de avaliação na CAPES.
 
 A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR, no uso das atribuições que lhe são conferidas pelos incisos I, II, III, VI e IX do art. 33 do Estatuto da CAPES, aprovado pelo Decreto nº 11.238, de 18 de outubro de 2022, considerando o § 1º do art. 13 da Portaria CAPES nº 141, de 14 de setembro de 2016, e tendo em vista o constante dos autos do processo nº 23038.004608/2024-67, resolve:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação Anterior</p></td>      <td rowspan="1" colspan="1"><p>Denominação Atual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Educação Física</p></td>      <td rowspan="1" colspan="1"><p>Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional</p></td>     </tr>    </tbody>   </table>
+| Denominação Anterior | Denominação Atual |
+| --- | --- |
+| Educação Física | Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

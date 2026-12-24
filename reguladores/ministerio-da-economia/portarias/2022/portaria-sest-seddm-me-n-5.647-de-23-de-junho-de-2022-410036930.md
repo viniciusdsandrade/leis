@@ -21,7 +21,9 @@ O SECRETÁRIO ADJUNTO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS DA SE
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio da Eletrobras Termonuclear S/A -Eletronuclear, conforme disposto no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>Quadro Permanente</p></td>      <td rowspan="1" colspan="1"><p>Quadro em Extinção</p></td>      <td rowspan="1" colspan="1"><p>Quadro Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eletronuclear</p></td>      <td rowspan="1" colspan="1"><p>2.107</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>2.143</p></td>     </tr>    </tbody>   </table>
+| Empresa | Quadro Permanente | Quadro em Extinção | Quadro Total |
+| --- | --- | --- | --- |
+| Eletronuclear | 2.107 | 36 | 2.143 |
 
 Parágrafo Primeiro: As vagas destinadas aos empregados temporários/readmitidos sob a condição de anistiados ou reintegrados, cujos quantitativos estão especificados nesta Portaria como "Quadro em Extinção", deverão ser extintas ao término dos contratos de seus atuais ocupantes.
 

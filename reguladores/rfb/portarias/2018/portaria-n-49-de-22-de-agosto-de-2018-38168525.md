@@ -23,7 +23,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FEIRA DE SANTANA/BA, tendo em vista a
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5° da Lei n° 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive os com vencimento após 29 de fevereito de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de , conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>14.261.945/0001-71</p></td><td><p>CAFÉ IRECÊ INDÚSTRIA E COMÉRCIO LTDA - ME</p></td><td><p>10530.720545/2016-77</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 14.261.945/0001-71 | CAFÉ IRECÊ INDÚSTRIA E COMÉRCIO LTDA - ME | 10530.720545/2016-77 |
 
 **Art. 2º** É facultado ao sujeito passivo, no prazo de quinze dias, contado da data de publicação desta Portaria no Diário Oficial da União (DOU), apresentar recurso administrativo dirigido ao Delegado da Reiceita Federal do Brasil em Feira de Santana/BA.
 

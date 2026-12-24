@@ -35,14 +35,32 @@ RAFAEL INÁCIO MARQUES VELOSO LEMES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Piauí</p><p>Processo nº 50000.032389/2023-25</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Piauí
+
+Processo nº 50000.032389/2023-25
 
 2ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
 Relação dos Empreendimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="1"><p>Investimento</p></td>      <td rowspan="1" colspan="1"><p>Proposta Aprovada da 2ª Alteração 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PAVIMENTATADA E NÃO PAVIMENTADAS: RODOVIAS PI-110, 111, 112, 113, 114, 115, 116, 117, 120, 130, 140, 141, 142, 144, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 221, 223, 224, 225, 227, 228, 229, 231, 232,</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>233, 236, 250, 252, 254, 255, 256, 257, 258, 260, 261, 262, 270, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 325, 328, 331, 332,333, 335, 336, 339, 341,</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Programa de Conservação Rotineira e Recuperação</p></td>      <td rowspan="1" colspan="1"><p>342, 344, 345, 350, 351, 352, 353, 354, 356, 357, 358, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 383, 384, 385, 386,</p></td>      <td rowspan="1" colspan="1"><p>6.949.627,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>em Rodovias Estaduais Pavimentadas e Não Pavimentadas</p></td>      <td rowspan="1" colspan="1"><p>387, 388, 391, 392, 393, 394, 395, 396, 397, 398, 411, 412, 413, 414, 415, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477;</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RODOVIAS DE LIGAÇÃO E OUTRAS / Tapa Buraco, Remendo Profundo, Recomposição de Aterros, Roçada Mecanizada e Manual,</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Recomposição e Implantação de Drenagem Superficial, Correção de Greide em Perfil e Planta, Revestimento Primário, etc</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>6.949.627,36</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Programa</td><td>Investimento</td><td>Proposta Aprovada da 2ª Alteração 2024</td></tr>
+<tr><td></td><td></td><td>PAVIMENTATADA E NÃO PAVIMENTADAS: RODOVIAS PI-110, 111, 112, 113, 114, 115, 116, 117, 120, 130, 140, 141, 142, 144, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 221, 223, 224, 225, 227, 228, 229, 231, 232,</td><td></td></tr>
+<tr><td></td><td></td><td>233, 236, 250, 252, 254, 255, 256, 257, 258, 260, 261, 262, 270, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 325, 328, 331, 332,333, 335, 336, 339, 341,</td><td></td></tr>
+<tr><td>1</td><td>Programa de Conservação Rotineira e Recuperação</td><td>342, 344, 345, 350, 351, 352, 353, 354, 356, 357, 358, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 383, 384, 385, 386,</td><td>6.949.627,36</td></tr>
+<tr><td></td><td>em Rodovias Estaduais Pavimentadas e Não Pavimentadas</td><td>387, 388, 391, 392, 393, 394, 395, 396, 397, 398, 411, 412, 413, 414, 415, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477;</td><td></td></tr>
+<tr><td></td><td></td><td>RODOVIAS DE LIGAÇÃO E OUTRAS / Tapa Buraco, Remendo Profundo, Recomposição de Aterros, Roçada Mecanizada e Manual,</td><td></td></tr>
+<tr><td></td><td></td><td>Recomposição e Implantação de Drenagem Superficial, Correção de Greide em Perfil e Planta, Revestimento Primário, etc</td><td></td></tr>
+<tr><td colspan="3">Total do Programa</td><td>6.949.627,36</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programas</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Conservação Rotineira e Recuperação em Rodovias Estaduais Pavimentadas e Não Pavimentadas</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.949.627,36</p></td>      <td rowspan="1" colspan="1"><p>6.949.627,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.949.627,36</p></td>      <td rowspan="1" colspan="1"><p>6.949.627,36</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Programas</td><td colspan="4">Trimestre</td><td>Total (R$)</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Programa de Conservação Rotineira e Recuperação em Rodovias Estaduais Pavimentadas e Não Pavimentadas</td><td>-</td><td>-</td><td>-</td><td>6.949.627,36</td><td>6.949.627,36</td></tr>
+<tr><td>Total Geral</td><td></td><td></td><td>-</td><td>6.949.627,36</td><td>6.949.627,36</td></tr>
+</table>

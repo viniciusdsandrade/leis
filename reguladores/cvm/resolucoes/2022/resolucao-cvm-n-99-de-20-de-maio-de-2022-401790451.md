@@ -39,7 +39,23 @@ Estoques
 
 Correlação às Normas Internacionais de Contabilidade - IAS 2 (IASB)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2 - 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>6 - 8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MENSURAÇÃO DE ESTOQUE</p></td>      <td rowspan="1" colspan="1"><p>9 - 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos do estoque</p></td>      <td rowspan="1" colspan="1"><p>10 - 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos de aquisição</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos de transformação</p></td>      <td rowspan="1" colspan="1"><p>12 - 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros custos</p></td>      <td rowspan="1" colspan="1"><p>15 - 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos de estoque de prestador de serviços</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo do produto agrícola colhido proveniente de ativo biológico</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras formas para mensuração do custo</p></td>      <td rowspan="1" colspan="1"><p>21 - 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Critérios de valoração de estoque</p></td>      <td rowspan="1" colspan="1"><p>23 - 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor realizável líquido</p></td>      <td rowspan="1" colspan="1"><p>28 - 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO NO RESULTADO</p></td>      <td rowspan="1" colspan="1"><p>34 - 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>36 - 39</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 - 5 |
+| DEFINIÇÕES | 6 - 8 |
+| MENSURAÇÃO DE ESTOQUE | 9 - 33 |
+| Custos do estoque | 10 - 22 |
+| Custos de aquisição | 11 |
+| Custos de transformação | 12 - 14 |
+| Outros custos | 15 - 18 |
+| Custos de estoque de prestador de serviços | 19 |
+| Custo do produto agrícola colhido proveniente de ativo biológico | 20 |
+| Outras formas para mensuração do custo | 21 - 22 |
+| Critérios de valoração de estoque | 23 - 27 |
+| Valor realizável líquido | 28 - 33 |
+| RECONHECIMENTO NO RESULTADO | 34 - 35 |
+| DIVULGAÇÃO | 36 - 39 |
 
 Objetivo
 

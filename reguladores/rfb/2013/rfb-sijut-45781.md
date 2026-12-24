@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45781/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45781/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45781"
-sha256_texto: "6d27df9de110aee1876b660d140303bdd7645eda5e43382683500b7e24b81e1f"
+sha256_texto: "ca6e080c2450d564456fce4204ef62d8eb7d55f406eddc59c3caac1c819cb3bf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 101, de 6 de setembro de 2013
@@ -25,7 +25,10 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - PROMOVER A BAIXA DE OFÍCIO das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme artigos 27 - inciso IV (com registro cancelado no respectivo órgão de registro) e 31, da Instrução Normativa RFB nº 1.183:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO </p>    </td>    <td>    <p>INSCRIÇÃO CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>11707.720171/2013-41 </p>    </td>    <td>    <p>02.343.360/0001-11 </p>    </td>    <td>    <p>CAW-BOY PRODUTOS    ALIMENTÍCIOS LTDA. -ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.731937/2012-01 </p>    </td>    <td>    <p>73.660.557/0001-22 </p>    </td>    <td>    <p>TOP CAT COMÉRCIO E    REPRESENTAÇÕES LTDA. </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 11707.720171/2013-41 | 02.343.360/0001-11 | CAW-BOY PRODUTOS ALIMENTÍCIOS LTDA. -ME |
+| 12448.731937/2012-01 | 73.660.557/0001-22 | TOP CAT COMÉRCIO E REPRESENTAÇÕES LTDA. |
 
 A presente baixa de ofício baseia-se em informação do órgão de registro competente - Junta Comercial do Estado do Rio de Janeiro, no qual as sociedades encontram-se inativas, conforme o artigo 60 da Lei 8934/94. As devidas apurações constam dos processos administrativos relacionados.
 

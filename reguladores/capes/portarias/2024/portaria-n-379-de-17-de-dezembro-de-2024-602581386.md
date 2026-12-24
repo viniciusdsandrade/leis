@@ -27,7 +27,22 @@ A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR 
 
 **Art. 2º** As atividades referentes à Avaliação de Permanência do quadriênio 2021 - 2024 serão organizadas conforme calendário abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicação dos destaques Plataforma Sucupira - Coordenadores de PPG</p></td>      <td rowspan="1" colspan="1"><p>01/04/2025 a 30/04/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação da Produção Intelectual Total - Coordenações de Área</p></td>      <td rowspan="1" colspan="1"><p>13/01/2025 a 30/05/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação da Produção Intelectual (Destaques) - Coordenações de Área</p></td>      <td rowspan="1" colspan="1"><p>02/05/2025 a 30/05/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise qualitativa - Coordenações de Área</p></td>      <td rowspan="1" colspan="1"><p>02/05/2025 a 25/07/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise dos indicadores - Coordenações de Área</p></td>      <td rowspan="1" colspan="1"><p>01/07/2025 a 25/07/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise Comissões de Avaliação - Coordenações de Área</p></td>      <td rowspan="1" colspan="1"><p>04/08/2025 a 26/09/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades da Relatoria</p></td>      <td rowspan="1" colspan="1"><p>20/10/2025 a 07/11/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Deliberação CTC-ES - Avaliação Quadrienal</p></td>      <td rowspan="1" colspan="1"><p>10/11/2025 a 05/12/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação dos Resultados Parciais</p></td>      <td rowspan="1" colspan="1"><p>12/01/2026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedidos de Reconsideração</p></td>      <td rowspan="1" colspan="1"><p>13/01/2026 a 11/02/2026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise Reconsideração Comissões de Avaliação - Coordenações de Área</p></td>      <td rowspan="1" colspan="1"><p>16/03/2026 a 02/04/2026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades de Relatoria - Reconsideração</p></td>      <td rowspan="1" colspan="1"><p>20/04/2026 a 30/04/2026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Deliberação CTC-ES - Reconsideração Avaliação Quadrienal</p></td>      <td rowspan="1" colspan="1"><p>04/05/2026 a 08/05/2026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação dos Resultados Finais da Avaliação</p></td>      <td rowspan="1" colspan="1"><p>Até 29/05/2026</p></td>     </tr>    </tbody>   </table>
+| Atividade | Data |
+| --- | --- |
+| Indicação dos destaques Plataforma Sucupira - Coordenadores de PPG | 01/04/2025 a 30/04/2025 |
+| Classificação da Produção Intelectual Total - Coordenações de Área | 13/01/2025 a 30/05/2025 |
+| Classificação da Produção Intelectual (Destaques) - Coordenações de Área | 02/05/2025 a 30/05/2025 |
+| Análise qualitativa - Coordenações de Área | 02/05/2025 a 25/07/2025 |
+| Análise dos indicadores - Coordenações de Área | 01/07/2025 a 25/07/2025 |
+| Análise Comissões de Avaliação - Coordenações de Área | 04/08/2025 a 26/09/2025 |
+| Atividades da Relatoria | 20/10/2025 a 07/11/2025 |
+| Deliberação CTC-ES - Avaliação Quadrienal | 10/11/2025 a 05/12/2025 |
+| Divulgação dos Resultados Parciais | 12/01/2026 |
+| Pedidos de Reconsideração | 13/01/2026 a 11/02/2026 |
+| Análise Reconsideração Comissões de Avaliação - Coordenações de Área | 16/03/2026 a 02/04/2026 |
+| Atividades de Relatoria - Reconsideração | 20/04/2026 a 30/04/2026 |
+| Deliberação CTC-ES - Reconsideração Avaliação Quadrienal | 04/05/2026 a 08/05/2026 |
+| Divulgação dos Resultados Finais da Avaliação | Até 29/05/2026 |
 
 #### CAPÍTULO II — COLETA ANO 2025
 
@@ -39,7 +54,10 @@ A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR 
 
 **Art. 4º** O preenchimento do Coleta do ano base 2024 seguirá os prazos definidos na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Descrição da atividade</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Preenchimento</p></td>      <td rowspan="1" colspan="1"><p>Preenchimento e chancela dos dados pelo coordenador do programa de pós-graduação.</p></td>      <td rowspan="1" colspan="1"><p>Até 24/03/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Homologação</p></td>      <td rowspan="1" colspan="1"><p>Homologação dos dados pela Pró-Reitoria ou equivalente.</p></td>      <td rowspan="1" colspan="1"><p>Até 31/03/2025</p></td>     </tr>    </tbody>   </table>
+| Atividade | Descrição da atividade | Data |
+| --- | --- | --- |
+| Preenchimento | Preenchimento e chancela dos dados pelo coordenador do programa de pós-graduação. | Até 24/03/2025 |
+| Homologação | Homologação dos dados pela Pró-Reitoria ou equivalente. | Até 31/03/2025 |
 
 #### CAPÍTULO III — ALTERAÇÕES NOS PROGRAMAS DE PÓS-GRADUAÇÃO STRICTO SENSU
 
@@ -65,7 +83,14 @@ VII- migração;
 
 **Art. 8º** Os prazos de tramitação dos incisos I, II e III do art. 5º desta portaria serão disciplinados de acordo com a tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>DATAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alteração</p></td>      <td rowspan="1" colspan="1"><p>Submissão pelos Programas</p></td>      <td rowspan="1" colspan="1"><p>Análise técnica pela DAV</p></td>      <td rowspan="1" colspan="1"><p>Análise de mérito feita pelas áreas</p></td>      <td rowspan="1" colspan="1"><p>Processamento e Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Mudança de nomenclatura.</p></td>      <td rowspan="1" colspan="1"><p>Até 31/03/2026</p></td>      <td rowspan="1" colspan="1"><p>06/04/2026 a 30/06/2026</p></td>      <td rowspan="1" colspan="1"><p>A partir do segundo semestre de 2026.</p></td>      <td rowspan="1" colspan="1"><p>Detalhes serão divulgados no Calendário 2026.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança na forma de atuação.</p></td>      <td rowspan="1" colspan="1"><p>03/11/2025 até 19/01/2026</p></td>      <td rowspan="1" colspan="1"><p>Até 26/03/2025</p></td>      <td rowspan="1" colspan="1"><p>Não se aplica</p></td>      <td rowspan="1" colspan="1"><p>Até 10/04/2026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Mudança de área de avaliação.</p><p></p></td>      <td rowspan="1" colspan="1"><p>19/12/2025 a 31/03/2026</p></td>      <td rowspan="1" colspan="1"><p>19/12/2025 a 31/03/2026</p></td>      <td rowspan="1" colspan="1"><p>A partir do segundo semestre de 2026.</p></td>      <td rowspan="1" colspan="1"><p>Detalhes serão divulgados no Calendário 2026.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">DATAS</td></tr>
+<tr><td>Alteração</td><td>Submissão pelos Programas</td><td>Análise técnica pela DAV</td><td>Análise de mérito feita pelas áreas</td><td>Processamento e Resultado</td></tr>
+<tr><td>Mudança de nomenclatura.</td><td>Até 31/03/2026</td><td>06/04/2026 a 30/06/2026</td><td>A partir do segundo semestre de 2026.</td><td>Detalhes serão divulgados no Calendário 2026.</td></tr>
+<tr><td>Mudança na forma de atuação.</td><td>03/11/2025 até 19/01/2026</td><td>Até 26/03/2025</td><td>Não se aplica</td><td>Até 10/04/2026</td></tr>
+<tr><td>Mudança de área de avaliação.</td><td>19/12/2025 a 31/03/2026</td><td>19/12/2025 a 31/03/2026</td><td>A partir do segundo semestre de 2026.</td><td>Detalhes serão divulgados no Calendário 2026.</td></tr>
+</table>
 
 **Art. 9º** A mudança de modalidade do programa deverá ser solicitadas via Plataforma Sucupira com acesso por meio de login e senha, disponível em: https://sucupira.capes.gov.br.
 
@@ -73,7 +98,15 @@ VII- migração;
 
 **Art. 11.** Os prazos de tramitação dos incisos IV, V, VI e VII do art. 5º desta portaria serão disciplinados de acordo com a tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>DATAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alteração</p></td>      <td rowspan="1" colspan="1"><p>Submissão pelos Programas</p></td>      <td rowspan="1" colspan="1"><p>Análise técnica pela DAV</p></td>      <td rowspan="1" colspan="1"><p>Análise de mérito feita pelas áreas</p></td>      <td rowspan="1" colspan="1"><p>Deliberação pelo CTC-ES</p></td>      <td rowspan="1" colspan="1"><p>Processamento e Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança de modalidade de programa (acadêmico ou profissional).</p></td>      <td rowspan="1" colspan="1"><p>Até 31/03/2026</p></td>      <td rowspan="1" colspan="1"><p>06/04/2026 a 30/06/2026</p></td>      <td rowspan="1" colspan="1"><p>A partir do segundo semestre de 2026.</p></td>      <td rowspan="1" colspan="1"><p>A partir do segundo semestre de 2026.</p></td>      <td rowspan="1" colspan="1"><p>Detalhes serão divulgados no Calendário 2026.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança de modalidade de ensino (presencial ou a distância).</p></td>      <td rowspan="1" colspan="1"><p>19/12/2025 a 31/03/2026</p></td>      <td rowspan="1" colspan="1"><p>06/04/2026 a 30/06/2026</p><p></p></td>      <td rowspan="1" colspan="1"><p>A partir do segundo semestre de 2026.</p></td>      <td rowspan="1" colspan="1"><p>A partir do segundo semestre de 2026.</p></td>      <td rowspan="1" colspan="1"><p>Detalhes serão divulgados no Calendário 2026.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Fusão.</p><p></p></td>      <td rowspan="1" colspan="1"><p>19/12/2025 a 31/03/2026</p></td>      <td rowspan="1" colspan="1"><p>06/04/2026 a 30/06/2026</p></td>      <td rowspan="1" colspan="1"><p>A partir do segundo semestre de 2026.</p></td>      <td rowspan="1" colspan="1"><p>A partir do segundo semestre de 2026.</p></td>      <td rowspan="1" colspan="1"><p>Detalhes serão divulgados no Calendário 2026.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Migração.</p></td>      <td rowspan="1" colspan="1"><p>19/12/2025 a 31/03/2026</p></td>      <td rowspan="1" colspan="1"><p>06/04/2026 a 30/06/2026</p></td>      <td rowspan="1" colspan="1"><p>A partir do segundo semestre de 2026.</p></td>      <td rowspan="1" colspan="1"><p>A partir do segundo semestre de 2026.</p></td>      <td rowspan="1" colspan="1"><p>Detalhes serão divulgados no Calendário 2026.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">DATAS</td></tr>
+<tr><td>Alteração</td><td>Submissão pelos Programas</td><td>Análise técnica pela DAV</td><td>Análise de mérito feita pelas áreas</td><td>Deliberação pelo CTC-ES</td><td>Processamento e Resultado</td></tr>
+<tr><td>Mudança de modalidade de programa (acadêmico ou profissional).</td><td>Até 31/03/2026</td><td>06/04/2026 a 30/06/2026</td><td>A partir do segundo semestre de 2026.</td><td>A partir do segundo semestre de 2026.</td><td>Detalhes serão divulgados no Calendário 2026.</td></tr>
+<tr><td>Mudança de modalidade de ensino (presencial ou a distância).</td><td>19/12/2025 a 31/03/2026</td><td>06/04/2026 a 30/06/2026</td><td>A partir do segundo semestre de 2026.</td><td>A partir do segundo semestre de 2026.</td><td>Detalhes serão divulgados no Calendário 2026.</td></tr>
+<tr><td>Fusão.</td><td>19/12/2025 a 31/03/2026</td><td>06/04/2026 a 30/06/2026</td><td>A partir do segundo semestre de 2026.</td><td>A partir do segundo semestre de 2026.</td><td>Detalhes serão divulgados no Calendário 2026.</td></tr>
+<tr><td>Migração.</td><td>19/12/2025 a 31/03/2026</td><td>06/04/2026 a 30/06/2026</td><td>A partir do segundo semestre de 2026.</td><td>A partir do segundo semestre de 2026.</td><td>Detalhes serão divulgados no Calendário 2026.</td></tr>
+</table>
 
 **§1º** A mudança de nomenclatura poderá ser solicitada a qualquer tempo, mas os pedidos serão analisados nos prazos definidos na tabela acima desse artigo.
 
@@ -87,7 +120,9 @@ VII- migração;
 
 **Art. 13.** Esta portaria estabelece a previsão da data para submissão de PCI, sendo necessária a publicação de edital específico para disciplinar as datas e os procedimentos para solicitação à Capes.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Análise técnica pela DAV</p></td>      <td rowspan="1" colspan="1"><p>Análise de mérito feita pelas áreas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Submissão</p></td>      <td rowspan="1" colspan="1"><p>01/09/2025 a 19/12/2025</p></td>      <td rowspan="1" colspan="1"><p>A partir de 13/01/2026</p></td>      <td rowspan="1" colspan="1"><p>A partir de 13/01/2026</p></td>     </tr>    </tbody>   </table>
+| Atividade | Data | Análise técnica pela DAV | Análise de mérito feita pelas áreas |
+| --- | --- | --- | --- |
+| Submissão | 01/09/2025 a 19/12/2025 | A partir de 13/01/2026 | A partir de 13/01/2026 |
 
 **Art. 14.** Esta portaria entra em vigor na data de sua publicação.
 

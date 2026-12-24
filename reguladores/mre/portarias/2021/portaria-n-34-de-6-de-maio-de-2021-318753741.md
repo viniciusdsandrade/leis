@@ -21,7 +21,11 @@ O PRESIDENTE DA FUNDAÇÃO ALEXANDRE DE GUSMÃO - FUNAG, no exercício das atrib
 
 **Art. 1º** Tornar público o resultado da avaliação de desempenho institucional da FUNAG relativo ao período de 7 de maio de 2020 a 6 de maio de 2021, de acordo com as metas estabelecidas na Portaria nº 41, de 7 de maio de 2020, em consonância com art. 5°, § 8°, e art. 10°, § 1°, inciso VI, do Decreto n° 7.133/2010, conforme indicado abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Quantidade prevista</p></td>      <td rowspan="1" colspan="1"><p>Quantidade realizada</p></td>      <td rowspan="1" colspan="1"><p>Percentual alcançado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Realização de debates</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>250%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edição de Obras</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>135%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>77</p></td>      <td rowspan="1" colspan="1"><p>193%</p></td>     </tr>    </tbody>   </table>
+| Indicador | Quantidade prevista | Quantidade realizada | Percentual alcançado |
+| --- | --- | --- | --- |
+| Realização de debates | 20 | 50 | 250% |
+| Edição de Obras | 20 | 27 | 135% |
+| Total | 40 | 77 | 193% |
 
 **Art. 2º** Além dos resultados institucionais apresentados, no mesmo período, foram publicados 722 vídeos no canal da FUNAG no YouTube; foram difundidos 176 podcasts, tanto dos debates promovidos ou apoiados pela FUNAG como de entrevistas inéditas; e foram compilados 221 textos sobre a nova política externa brasileira, sendo 133 em português, 67 em inglês, 20 em espanhol e 1 em francês, disponibilizados no portal da Fundação.
 

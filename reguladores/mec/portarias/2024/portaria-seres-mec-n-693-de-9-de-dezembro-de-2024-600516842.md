@@ -27,4 +27,7 @@ MARTA ABRAMO
 
 ANEXO (Autorização de Cursos EaD)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202223544</p></td>      <td rowspan="1" colspan="1"><p>SAÚDE PÚBLICA (Tecnológico)</p></td>      <td rowspan="1" colspan="1"><p>200 (duzentas)</p></td>      <td rowspan="1" colspan="1"><p>FACULDADES PEQUENO PRÍNCIPE</p></td>      <td rowspan="1" colspan="1"><p>ASSOCIACAO HOSPITALAR DE PROT INFANCIA DR RAUL CARNEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>201819656</p></td>      <td rowspan="1" colspan="1"><p>ADMINISTRAÇÃO (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>500 (quinhentas)</p></td>      <td rowspan="1" colspan="1"><p>TREVISAN ESCOLA SUPERIOR DE NEGÓCIOS</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE TREVISAN LTDA</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 202223544 | SAÚDE PÚBLICA (Tecnológico) | 200 (duzentas) | FACULDADES PEQUENO PRÍNCIPE | ASSOCIACAO HOSPITALAR DE PROT INFANCIA DR RAUL CARNEIRO |
+| 2 | 201819656 | ADMINISTRAÇÃO (Bacharelado) | 500 (quinhentas) | TREVISAN ESCOLA SUPERIOR DE NEGÓCIOS | FACULDADE TREVISAN LTDA |

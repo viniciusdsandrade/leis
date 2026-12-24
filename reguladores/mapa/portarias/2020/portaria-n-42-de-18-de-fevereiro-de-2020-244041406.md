@@ -27,7 +27,9 @@ O SECRETÁRIO DE DEFESA AGROPECUÁRIA, DO MINISTÉRIO DA AGRICULTURA, PECUÁRIA 
 
 **Art. 3º** As sugestões de que trata o art. 2º desta Portaria, tecnicamente fundamentadas, deverão ser apresentadas no formato de planilha editável, conforme exemplo abaixo, e deverão ser encaminhadas para o endereço de e-mail: consultapublica.cgsm@agricultura.gov.br, com o título do e-mail Consulta Pública Decreto Sementes e Mudas.
 
-<table><tr></tr><tr><td><p>Identificação do dispositivo (artigo, parágrafo, inciso, alínea)</p></td><td><p>Texto da minuta</p></td><td><p>Redação proposta</p></td><td><p>Justificativa</p></td><td><p>Nome da Pessoa/Instituição contribuinte</p></td><td><p>E-mail e telefone para contato</p></td></tr><tr><td><p>XXXXXXXXXXXXXXXXXXXXXX</p></td><td><p>XXXXXXXXXXXXXX</p></td><td><p>XXXXXXXXXX</p></td><td><p>XXXXXXXXXX</p></td><td><p>XXXXXXXXXXXXXX</p></td><td><p>XXXXXXXXXXXXXX</p></td></tr></table>
+| Identificação do dispositivo (artigo, parágrafo, inciso, alínea) | Texto da minuta | Redação proposta | Justificativa | Nome da Pessoa/Instituição contribuinte | E-mail e telefone para contato |
+| --- | --- | --- | --- | --- | --- |
+| XXXXXXXXXXXXXXXXXXXXXX | XXXXXXXXXXXXXX | XXXXXXXXXX | XXXXXXXXXX | XXXXXXXXXXXXXX | XXXXXXXXXXXXXX |
 
 **§1º** Os critérios para aceitação das sugestões de alteração, inclusão ou exclusão nos textos levarão em conta a obediência aos demais ditames legais e a relevância e o impacto positivo da contribuição para a efetividade do Sistema Nacional de Sementes e Mudas.
 

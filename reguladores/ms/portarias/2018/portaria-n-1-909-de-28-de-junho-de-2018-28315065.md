@@ -33,11 +33,15 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica desabilitado o estabelecimento de saúde a seguir informado, para realizar procedimentos de Alta Complexidade em Implante Coclear, código 03.01:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Razão Social/Nome fantasia/Município</p></td></tr><tr><td><p>87.020.517/0001-20</p></td><td><p>2237601</p></td><td><p>HOSPITAL DE CLINICAS DE PORTO ALEGRE/PORTO ALEGRE-RS</p></td></tr></table>
+| CNPJ | CNES | Razão Social/Nome fantasia/Município |
+| --- | --- | --- |
+| 87.020.517/0001-20 | 2237601 | HOSPITAL DE CLINICAS DE PORTO ALEGRE/PORTO ALEGRE-RS |
 
 **Art. 2º** Fica habilitado o estabelecimento de saúde a seguir informado, como Serviço de Atenção Especializada às Pessoas com deficiência auditiva, código 03.05:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Razão Social/Nome fantasia/Município</p></td></tr><tr><td><p>87.020.517/0001-20</p></td><td><p>2237601</p></td><td><p>HOSPITAL DE CLINICAS DE PORTO ALEGRE/PORTO ALEGRE-RS</p></td></tr></table>
+| CNPJ | CNES | Razão Social/Nome fantasia/Município |
+| --- | --- | --- |
+| 87.020.517/0001-20 | 2237601 | HOSPITAL DE CLINICAS DE PORTO ALEGRE/PORTO ALEGRE-RS |
 
 **Art. 3º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 1.955.238,25 (um milhão novecentos e cinquenta e cinco mil duzentos e trinta e oito reais e vinte e cinco centavos) a ser disponibilizado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Rio Grande do Sul e Município de Porto Alegre, destinados ao custeio dos procedimentos relacionados à Atenção Especializada às Pessoas com Deficiência Auditiva, da seguinte forma:
 

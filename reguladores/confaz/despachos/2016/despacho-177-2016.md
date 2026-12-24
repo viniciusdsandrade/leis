@@ -27,34 +27,52 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Universidade do Sul de SC – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LOJAS DE DEPARTAMENTOS MILIUM LTDA</p> </td> <td> <p>83.240.333/0001-15</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0362016, nome:</p> <p>MiliumPDV, versão: 6.0, código MD5:  299093b5fc1ad35c4b94f44d59c1f7e3</p> <p>MiliumPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LOJAS DE DEPARTAMENTOS MILIUM LTDA | 83.240.333/0001-15 | Laudo de Análise Funcional PAF-ECF número: UNS0362016, nome:<br>MiliumPDV, versão: 6.0, código MD5: 299093b5fc1ad35c4b94f44d59c1f7e3<br>MiliumPDV |
 
 2\. Fundação Visconde De Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CS SISTEMAS EIRELI - ME</p> </td> <td> <p>19.648.269/0001-07</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0822016, nome;PLENUS, versão: 10016, código MD5: ADEBEAB47A5EFDE8702557BD791ABB8C</p> <p>PLENUSPDV</p> </td> </tr><tr><td> <p>ELSOFT AUTOMACAO LTDA</p> </td> <td> <p>09.568.885/0001-02</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0842016, nome; SEAC-PDV, versão: 4.2, código MD5: C751A387E4DEB1B5D0D17C2735C3C59B SEAC_PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CS SISTEMAS EIRELI - ME | 19.648.269/0001-07 | Laudo de Análise Funcional PAF-ECF número: FVC0822016, nome;PLENUS, versão: 10016, código MD5: ADEBEAB47A5EFDE8702557BD791ABB8C<br>PLENUSPDV |
+| ELSOFT AUTOMACAO LTDA | 09.568.885/0001-02 | Laudo de Análise Funcional PAF-ECF número: FVC0842016, nome; SEAC-PDV, versão: 4.2, código MD5: C751A387E4DEB1B5D0D17C2735C3C59B SEAC\_PDV |
 
 3\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CHEINA INFORMÁTICA LTDA.</p> </td> <td> <p>00.543.160/0001-87</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IFL0202016, nome:</p> <p>Cheina PDV, versão: 16.6, código MD5:</p> <p>28DDA80B22D7C45E8E2A093B75B4EFF7</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CHEINA INFORMÁTICA LTDA. | 00.543.160/0001-87 | Laudo de Análise Funcional PAF-ECF número: IFL0202016, nome:<br>Cheina PDV, versão: 16.6, código MD5:<br>28DDA80B22D7C45E8E2A093B75B4EFF7 |
 
 4\. Universidade Luterana do Brasil - ULB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VENDABEM INFORMÁTICA LTDA</p> </td> <td> <p>93.919.603/0001-72</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: ULB0032016, nome:</p> <p>VENDABEM, versão: 6.2, código MD5:</p> <p>2B32F8308170E306E565CB46F10D7CA3</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VENDABEM INFORMÁTICA LTDA | 93.919.603/0001-72 | Laudo de Análise Funcional PAF-ECF número: ULB0032016, nome:<br>VENDABEM, versão: 6.2, código MD5:<br>2B32F8308170E306E565CB46F10D7CA3 |
 
 5\. Instituto de Educação Ciências e Tecnologia da Paraiba - IPB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ERES INFORMÁTICA LTDA</p> </td> <td> <p>06.229.161/0001-38</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IPB0032016, nome: SFL - SISTEMA FRENTE DE LOJA, versão:.2.5, código MD5:</p> <p>09E07E2646336A9B3855A687F773A79E</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ERES INFORMÁTICA LTDA | 06.229.161/0001-38 | Laudo de Análise Funcional PAF-ECF número: IPB0032016, nome: SFL - SISTEMA FRENTE DE LOJA, versão:.2.5, código MD5:<br>09E07E2646336A9B3855A687F773A79E |
 
 6\. Fundação Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>INFOARTE SISTEMAS DE COMPUTAÇAO LTDA</p> </td> <td> <p>85.390.409/0001-14</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2332016, nome: ISFCA, versão: 3.0, código MD5: 9655C2F454853E4DCF18D80751 CD1320</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INFOARTE SISTEMAS DE COMPUTAÇAO LTDA | 85.390.409/0001-14 | Laudo de Análise Funcional PAF-ECF número: UNO2332016, nome: ISFCA, versão: 3.0, código MD5: 9655C2F454853E4DCF18D80751 CD1320 |
 
 7\. Universidade Federal do Goiás - UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SIAGRI SISTEMAS DE GESTÃO LTDA. </p> </td> <td> <p>02.435.301/0001-73</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFG0172016, nome:SIAGRI AGRIBUSINESS - PONTO DE VENDAS, versão: 3.5.74.0A, código MD5: 7af458fbf2aae7f4f8ba93e0bd23681e</p> <p>*SAgrVecf</p> </td> </tr><tr><td> <p>AECIO MACARIO DOS SANTOS ME</p> </td> <td> <p>08.394.175/0001-32</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFG0202016, nome: AemakPDV, versão: 6.0.0.0, código MD5: 948a328dedaf0f42e4b1635519d91f31</p> <p>*AemakPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SIAGRI SISTEMAS DE GESTÃO LTDA. | 02.435.301/0001-73 | Laudo de Análise Funcional PAF-ECF número: UFG0172016, nome:SIAGRI AGRIBUSINESS - PONTO DE VENDAS, versão: 3.5.74.0A, código MD5: 7af458fbf2aae7f4f8ba93e0bd23681e<br>\*SAgrVecf |
+| AECIO MACARIO DOS SANTOS ME | 08.394.175/0001-32 | Laudo de Análise Funcional PAF-ECF número: UFG0202016, nome: AemakPDV, versão: 6.0.0.0, código MD5: 948a328dedaf0f42e4b1635519d91f31<br>\*AemakPDV |
 
 8.Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>GERENCIAL INFORMATICA EIRELI - ME</p> </td> <td> <p>07.615.615/0001-71</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UDB0012016, nome: CAIXA SUPER, versão: 8.0.0.0, código MD5:</p> <p>5A5FB8AEBAC6476B24025C543409E2D5</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| GERENCIAL INFORMATICA EIRELI - ME | 07.615.615/0001-71 | Laudo de Análise Funcional PAF-ECF número: UDB0012016, nome: CAIXA SUPER, versão: 8.0.0.0, código MD5:<br>5A5FB8AEBAC6476B24025C543409E2D5 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

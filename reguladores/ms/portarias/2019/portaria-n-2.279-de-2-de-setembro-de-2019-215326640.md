@@ -49,4 +49,9 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIOS CREDENCIADOS - EQUIPE DE CONSULTÓRIO NA RUA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>eCR I</p></td><td><p>eCR II</p></td><td><p>eCR III</p></td></tr><tr><td></td><td></td><td></td><td><p>Novo Credenciamento</p></td><td><p>Total após Credenciamento</p></td><td><p>Novo Credenciamento</p></td><td><p>Total após Credenciamento</p></td><td><p>Novo Credenciamento</p></td><td><p>Total após Credenciamento</p></td></tr><tr><td><p>BA</p></td><td><p>ILHÉUS</p></td><td><p>291360</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MG</p></td><td><p>DIVINÓPOLIS</p></td><td><p>312230</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>431490</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr></table>
+| UF | Município | IBGE | eCR I | eCR II | eCR III |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | Novo Credenciamento | Total após Credenciamento | Novo Credenciamento | Total após Credenciamento | Novo Credenciamento | Total após Credenciamento |
+| BA | ILHÉUS | 291360 | 1 | 1 | 0 | 0 | 0 | 0 |
+| MG | DIVINÓPOLIS | 312230 | 0 | 0 | 1 | 1 | 0 | 0 |
+| RS | PORTO ALEGRE | 431490 | 0 | 0 | 0 | 1 | 1 | 2 |

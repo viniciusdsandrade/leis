@@ -63,4 +63,8 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RS</p></td><td><p>CONDOR</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000218974201800</p></td><td><p>38400001</p></td><td><p>50.000,00</p></td><td><p>50.000,00</p></td><td><p>10122201545250043</p></td></tr><tr><td><p>SP</p></td><td><p>PIRATININGA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE PIRATININGA</p></td><td><p>36000218985201800</p></td><td><p>25170006</p></td><td><p>200.000,00</p></td><td><p>200.000,00</p></td><td><p>10122201545250035</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>250.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | CONDOR | FUNDO MUNICIPAL DE SAUDE | 36000218974201800 | 38400001 | 50.000,00 | 50.000,00 | 10122201545250043 |
+| SP | PIRATININGA | FUNDO MUNICIPAL DE SAUDE DE PIRATININGA | 36000218985201800 | 25170006 | 200.000,00 | 200.000,00 | 10122201545250035 |
+| TOTAL | 2 PROPOSTAS |  | 250.000,00 |  |  |  |  |

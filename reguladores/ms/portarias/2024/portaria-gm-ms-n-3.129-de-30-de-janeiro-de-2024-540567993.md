@@ -51,4 +51,9 @@ NÍSIA TRINDADE LIMA
 
 VALOR DA TRANFERÊNCIA EM PARCELA ÚNICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>BELFORD ROXO</p></td>      <td rowspan="1" colspan="1"><p>330045</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.395.222,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>01 MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.395.222,05</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>IBGE</td><td>VALOR TOTAL</td></tr>
+<tr><td>RJ</td><td>BELFORD ROXO</td><td>330045</td><td>R$ 3.395.222,05</td></tr>
+<tr><td colspan="2">TOTAL</td><td>01 MUNICÍPIO</td><td>R$ 3.395.222,05</td></tr>
+</table>

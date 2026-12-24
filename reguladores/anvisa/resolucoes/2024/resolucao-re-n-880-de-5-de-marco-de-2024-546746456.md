@@ -27,4 +27,7 @@ CLAUDIOSVAM MARTINS ALVES DE SOUSA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social - CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nº de Processo</p></td>      <td rowspan="1" colspan="1"><p>Expediente da petição/Processo</p></td>      <td rowspan="1" colspan="1"><p>Expediente do Pedido de Desistência</p></td>      <td rowspan="1" colspan="1"><p>Assunto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03.560.974/0001-18</p></td>      <td rowspan="1" colspan="1"><p>25351.046004/2023-80</p></td>      <td rowspan="1" colspan="1"><p>0803812/23-1</p></td>      <td rowspan="1" colspan="1"><p>0090942/24-8</p></td>      <td rowspan="1" colspan="1"><p>10824 - ENSAIOS CLÍNICOS - Emenda Substancial a Protocolo Clínico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>82.277.955/0001-55</p></td>      <td rowspan="1" colspan="1"><p>25351.671689/2023-05</p></td>      <td rowspan="1" colspan="1"><p>0162230/24-9</p></td>      <td rowspan="1" colspan="1"><p>0194399/24-9</p></td>      <td rowspan="1" colspan="1"><p>10767 - ENSAIOS CLÍNICOS - Cancelamento de Protocolo de Ensaio Clínico a pedido</p></td>     </tr>    </tbody>   </table>
+| Razão Social - CNPJ | Nº de Processo | Expediente da petição/Processo | Expediente do Pedido de Desistência | Assunto |
+| --- | --- | --- | --- | --- |
+| 03.560.974/0001-18 | 25351.046004/2023-80 | 0803812/23-1 | 0090942/24-8 | 10824 - ENSAIOS CLÍNICOS - Emenda Substancial a Protocolo Clínico |
+| 82.277.955/0001-55 | 25351.671689/2023-05 | 0162230/24-9 | 0194399/24-9 | 10767 - ENSAIOS CLÍNICOS - Cancelamento de Protocolo de Ensaio Clínico a pedido |

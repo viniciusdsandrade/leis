@@ -28,37 +28,18 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >Art. 1º Suspender, por 90 dias, com base no art. 35 do Decreto nº 10.521/2020, os incentivos fiscais concedidos à linha dos produtos abaixo listado, da empresa EVADIN INDUSTRIAS AMAZÔNIA S.A., beneficiária do incentivo previsto no art. 7º, § 4º do Decreto-Lei nº 288, de 28 de fevereiro de 1967, que se encontra inadimplente frente às obrigações de investimentos em Pesquisa, Desenvolvimento e Inovação, previstos no art. 2º da Lei n.º 8.387, de 30 de dezembro de 1991 - Ano-Calendário 2019.</p>
   <p class="dou-paragraph" ></p>
   <p class="dou-paragraph" ></p>
-  <table class="dou-table" >
-   <tbody>
-    <tr></tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >NCM</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >CÓDIGO SUFRAMA</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >DESCRIÇÃO</p></td>
-    </tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >8517.12.31</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >0089</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >TELEFONE CELULAR COMBINADO OU NÃO COM OUTRAS TECNOLOGIAS</p></td>
-    </tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >8517.62.62</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >0312</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >MODULADOR / (RADIO MODEM)</p></td>
-    </tr>
-    <tr>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >8443.32.99</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >1859</p></td>
-     <td rowspan="1" colspan="1"><p class="dou-paragraph" >IMPRESSORA TERMICA</p></td>
-    </tr>
-   </tbody>
-  </table>
+
+| NCM | CÓDIGO SUFRAMA | DESCRIÇÃO |
+| --- | --- | --- |
+| 8517.12.31 | 0089 | TELEFONE CELULAR COMBINADO OU NÃO COM OUTRAS TECNOLOGIAS |
+| 8517.62.62 | 0312 | MODULADOR / (RADIO MODEM) |
+| 8443.32.99 | 1859 | IMPRESSORA TERMICA |
+
   <p class="dou-paragraph" >Art. 2º A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS.</p>
   <p class="dou-paragraph" >Art. 3º Esta Portaria entra em vigor na data de sua publicação.</p>
   <p class="assina">ALGACIR ANTONIO POLSIN</p>
  </body>
 </html></div>
 &#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;
-
 
 &#32;&#32;&#32;&#32;&#32;&#32;

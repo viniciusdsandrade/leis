@@ -29,4 +29,6 @@ FELIPE PROENÇO DE OLIVEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.225632/2018-42</p></td>      <td rowspan="1" colspan="1"><p>XXX.990.031-XX</p></td>      <td rowspan="1" colspan="1"><p>MARCEL HENRIQUE MARTINES GRACINDO ALVES</p></td>      <td rowspan="1" colspan="1"><p>5105676</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>DISTRITO SANITÁRIO ESPECIAL INDÍGENA CUIABA</p></td>      <td rowspan="1" colspan="1"><p>09/02/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.225632/2018-42 | XXX.990.031-XX | MARCEL HENRIQUE MARTINES GRACINDO ALVES | 5105676 | MT | DISTRITO SANITÁRIO ESPECIAL INDÍGENA CUIABA | 09/02/2024 |

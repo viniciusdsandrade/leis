@@ -33,4 +33,8 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Araguacema</p></td>      <td rowspan="1" colspan="1"><p>1701903</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Lajeado</p></td>      <td rowspan="1" colspan="1"><p>1712009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Pedro Afonso</p></td>      <td rowspan="1" colspan="1"><p>1716505</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE |
+| --- | --- | --- |
+| TO | Araguacema | 1701903 |
+| TO | Lajeado | 1712009 |
+| TO | Pedro Afonso | 1716505 |

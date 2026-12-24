@@ -23,11 +23,23 @@ O CONSELHO REGIONAL DE CONTABILIDADE DO RIO DE JANEIRO, no exercício de suas at
 
 Suplementação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da Despesa</p></td>      <td rowspan="1" colspan="1"><p>2.506.008,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>2.506.008,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>1.213.008,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>1.213.008,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.293.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>1.293.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e Materiais Permanentes</p></td>      <td rowspan="1" colspan="1"><p>1.293.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>2.506.008,00</p></td>     </tr>    </tbody>   </table>
+| Conta | Descrição | Valor |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 2.506.008,00 |
+| 6.3.1 | Despesas Correntes | 2.506.008,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 1.213.008,00 |
+| 6.3.1.3.02 | Serviços | 1.213.008,00 |
+| 6.3.2 | Despesas de Capital | 1.293.000,00 |
+| 6.3.2.1 | Investimentos | 1.293.000,00 |
+| 6.3.2.1.03 | Equipamentos e Materiais Permanentes | 1.293.000,00 |
+|  | Total | 2.506.008,00 |
 
 **Art. 2º** O recurso utilizado para a cobertura do crédito adicional suplementar será oriundo do superávit financeiro apurado no exercício anterior, em conformidade com o item, do §, artigo 43 da Lei n.º 4.320/64, conforme evidenciado no quadro a seguir:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1</p></td>      <td rowspan="1" colspan="1"><p>Previsão Adicional</p></td>      <td rowspan="1" colspan="1"><p>2.506.008,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Superávit Financeiro</p></td>      <td rowspan="1" colspan="1"><p>2.506.008,00</p></td>     </tr>    </tbody>   </table>
+| Conta | Descrição | Valor |
+| --- | --- | --- |
+| 6.2.3.1 | Previsão Adicional | 2.506.008,00 |
+| 6.2.3.1.01.01.001 | Superávit Financeiro | 2.506.008,00 |
 
 **Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
 

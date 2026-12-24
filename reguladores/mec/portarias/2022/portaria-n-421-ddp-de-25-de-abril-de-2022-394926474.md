@@ -25,6 +25,11 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Bruno Luiz Américo</p></td>      <td rowspan="1" colspan="1"><p>9,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Nathália Rigui Trindade</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Camilla Fernandes</p></td>      <td rowspan="1" colspan="1"><p>7,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Renata Wandroski Peris</p></td>      <td rowspan="1" colspan="1"><p>7,02</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Bruno Luiz Américo | 9,20 |
+| 2º | Nathália Rigui Trindade | 8,33 |
+| 3º | Camilla Fernandes | 7,52 |
+| 4º | Renata Wandroski Peris | 7,02 |
 
 ELIETE WARQUEN BAHIA COSTA

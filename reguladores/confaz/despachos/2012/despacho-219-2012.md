@@ -25,6 +25,11 @@ Publica o Credenciamento de Empresa Fabricante - Convertedorade Bobina de Papel 
 
 Empresas Convertedoras:
 
-<table><tr><td>     <p>      EMPRESA     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      INSCRIÇÃO ESTADUAL     </p>    </td>   </tr><tr><td>     <p>      ETICON INDUSTRIA GRÁFICA E COMERCIO LTDA     </p>    </td>    <td>     <p>      Rua Dez de Julho, 519, Boa Viagem, Recife (PE)     </p>     <p>      CEP. 51.030-560     </p>    </td>    <td>     <p>       15.595.145/0001-50     </p>    </td>    <td>     <p>       0487571-01     </p>    </td>   </tr><tr><td>     <p>      E.R. VERO COMERCIO BOBINAS LTDA-ME     </p>    </td>    <td>     <p>      Rua Rosendo Gomes da Rocha, Nº. 101- Vila da  Inabi,                          Camaragibe (PE)     </p>     <p>      CEP.54.753-710     </p>    </td>    <td>     <p>       09.148.414/0001-37     </p>    </td>    <td>     <p>       0358420-83     </p>    </td>   </tr><tr><td>     <p>      VERSAN GRAFICA COMERCIO LTDA-ME     </p>    </td>    <td>     <p>      Av. Dr. Francisco Correira, Nº 1781 - B, Pixete,  São Lourenço da Mata. (PE)     </p>     <p>      CEP. 54.725-000     </p>    </td>    <td>     <p>       14.058.970/0001-52     </p>    </td>    <td>     <p>       0452053-02     </p>    </td>   </tr><tr><td>     <p>      GRAFICA E EDITORA ALOISIO GUERRA LTDA     </p>    </td>    <td>     <p>      Avenida Dantas Barreto, Nº. 1214, São José,  Recife (PE)                                  CEP 50.020-000     </p>    </td>    <td>     <p>       10.581.197/0001-53     </p>    </td>    <td>     <p>       0113470-15     </p>    </td>   </tr></table>
+| EMPRESA | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| ETICON INDUSTRIA GRÁFICA E COMERCIO LTDA | Rua Dez de Julho, 519, Boa Viagem, Recife (PE)<br>CEP. 51.030-560 | 15.595.145/0001-50 | 0487571-01 |
+| E.R. VERO COMERCIO BOBINAS LTDA-ME | Rua Rosendo Gomes da Rocha, Nº. 101- Vila da Inabi, Camaragibe (PE)<br>CEP.54.753-710 | 09.148.414/0001-37 | 0358420-83 |
+| VERSAN GRAFICA COMERCIO LTDA-ME | Av. Dr. Francisco Correira, Nº 1781 - B, Pixete, São Lourenço da Mata. (PE)<br>CEP. 54.725-000 | 14.058.970/0001-52 | 0452053-02 |
+| GRAFICA E EDITORA ALOISIO GUERRA LTDA | Avenida Dantas Barreto, Nº. 1214, São José, Recife (PE) CEP 50.020-000 | 10.581.197/0001-53 | 0113470-15 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

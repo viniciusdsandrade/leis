@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40610/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40610/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40610"
-sha256_texto: "4562103587abeb95834e9503119f8938f15dabed766a8d7409a908ce8bcac4aa"
+sha256_texto: "c1a4862d7a31d4b2834108331db663e38d76be55f11b1b862f98dce21ae6b75b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 43, de 21 de março de 2013
@@ -27,6 +27,8 @@ MARTA AQUINO DE OLIVEIRA REGO, Chefe da Seção de Programação, Avaliação e 
 
 Marca Comercial Características do Produto Quantidade de Unidade BALLANTINES17 YO Caixas de 12 garrafas de 750 ml, 40 GL, idade 17 anos. 1.980
 
-<table>   <tr>    <td>    Marca    Comercial    </td>    <td>    Características    do Produto    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    BALLANTINES    17 YO    </td>    <td>    Caixas de    12 garrafas de 750 ml, 40 GL, idade 17 anos.    </td>    <td>    <p>1.980</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| BALLANTINES 17 YO | Caixas de 12 garrafas de 750 ml, 40 GL, idade 17 anos. | 1.980 |
 
 MARTA AQUINO DE OLIVEIRA REGO

@@ -29,7 +29,10 @@ PROTOCOLO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>LOCALIZAÇÃO</p> </td> </tr><tr><td> <p>4</p> <p> </p> </td> <td> <p>Rumo Malha Central S.A </p> </td> <td> <p>33.572.408/0001-97 </p> </td> <td> <p>126.056.830.118 </p> </td> <td> <p>São Paulo – SP</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Rumo Malha Central S.A </p> </td> <td> <p>33.572.408/0003-59 </p> </td> <td> <p>003567786.00-69</p> <p> </p> </td> <td> <p>Iturama - MG</p> </td> </tr></tbody></table>
+| ITEM | EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL | LOCALIZAÇÃO |
+| --- | --- | --- | --- | --- |
+| 4 | Rumo Malha Central S.A | 33.572.408/0001-97 | 126.056.830.118 | São Paulo – SP |
+| 5 | Rumo Malha Central S.A | 33.572.408/0003-59 | 003567786.00-69 | Iturama - MG |
 
 “.
 

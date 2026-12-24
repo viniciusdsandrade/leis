@@ -25,7 +25,10 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 2º** Ficam excluídos do Anexo Único da Resolução Nº 17, de 2020, do Comitê-Executivo de Gestão da Câmara de Comércio Exterior, os seguintes Ex-tarifários:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NCM</p></td><td rowspan="1" colspan="1"><p>Descrição</p></td></tr><tr><td rowspan="1" colspan="1"><p>4007.00.19</p></td><td rowspan="1" colspan="1"><p>Ex 001 - Fios de borracha vulcanizada, exceto recobertos com silicone</p></td></tr><tr><td rowspan="1" colspan="1"><p>8525.80.19</p></td><td rowspan="1" colspan="1"><p>Ex 001 - Câmera termográfica própria para medição de temperatura entre 30°C e 45°C, composta por sensor óptico com resolução de 4MP com 2688 x 1520 elementos de imagem (pixels) ativos e por módulo termográfico de vanádio não refrigerado, para captar imagens no espectro infravermelho de comprimento de onda igual ou superior a 8 micrômetros (mícrons) e inferior ou igual a 14 micrômetros (mícrons), combinando a imagem termográfica com a imagem óptica</p></td></tr></table>
+| NCM | Descrição |
+| --- | --- |
+| 4007.00.19 | Ex 001 - Fios de borracha vulcanizada, exceto recobertos com silicone |
+| 8525.80.19 | Ex 001 - Câmera termográfica própria para medição de temperatura entre 30°C e 45°C, composta por sensor óptico com resolução de 4MP com 2688 x 1520 elementos de imagem (pixels) ativos e por módulo termográfico de vanádio não refrigerado, para captar imagens no espectro infravermelho de comprimento de onda igual ou superior a 8 micrômetros (mícrons) e inferior ou igual a 14 micrômetros (mícrons), combinando a imagem termográfica com a imagem óptica |
 
 **Art. 3º** Esta Resolução entrará em vigor no dia seguinte à data de sua publicação.
 

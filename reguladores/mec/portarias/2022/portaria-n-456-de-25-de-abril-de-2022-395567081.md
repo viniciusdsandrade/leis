@@ -21,6 +21,13 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 01/2021, publicado no DOU de 04/08/2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Instituto de Química</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Físico-Química</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Físico-Química</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.019288/22-41</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Gabriel Christiano da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Kalil Bernardino</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Instituto de Química |
+| --- | --- |
+| Departamento: Físico-Química | Área de Conhecimento: Físico-Química |
+| Classe: Adjunto A | Regime de Trabalho: DE |
+| Processo: 23066.019288/22-41 | Vagas: 01 |
+| Ord Classif Geral | Nome |
+| 1º | Gabriel Christiano da Silva |
+| 2º | Kalil Bernardino |
 
 DENISE VIEIRA DA SILVA

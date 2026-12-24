@@ -27,7 +27,10 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 ## ANEXO I — MINAS GERAIS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>110</p> </td> <td> <p>VELOSO COFFEE AGROCOMERCIAL EXPORTADORA LTDA.</p> </td> <td> <p>15.709.270/0001-43</p> </td> </tr><tr><td> <p>111</p> </td> <td> <p>COOPERATIVA DOS CAFEICULTORES DA MOGIANA MINEIRA LTDA</p> </td> <td> <p>09.257.719/0001-87</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 110 | VELOSO COFFEE AGROCOMERCIAL EXPORTADORA LTDA. | 15.709.270/0001-43 |
+| 111 | COOPERATIVA DOS CAFEICULTORES DA MOGIANA MINEIRA LTDA | 09.257.719/0001-87 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

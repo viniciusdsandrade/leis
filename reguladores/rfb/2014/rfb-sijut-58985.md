@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58985/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58985/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58985"
-sha256_texto: "2b790124f107ad89993b88d4a5a9e1dbe07c20b81b99cea8763f65de96e1c5e4"
+sha256_texto: "c1be681c20485f9d137a577c9b123967160f1742a1d55dd51269bd3ed500e412"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 95, de 2 de dezembro de 2014
@@ -39,4 +39,7 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.778.282/0001-06</p>  		</td>  		<td>  			<p>PONTILHAO  			DE PEDRA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.778.282/0001-06</p>  		</td>  		<td>  			<p>ROCHA  			NEGRA OURO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>R</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 10.778.282/0001-06 | PONTILHAO DE PEDRA | De 671ml até 1000ml | 2204.21.00 | J |
+| 10.778.282/0001-06 | ROCHA NEGRA OURO | De 671ml até 1000ml | 2208.90.00 | R |

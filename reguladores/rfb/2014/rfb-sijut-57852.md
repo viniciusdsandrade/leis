@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57852/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57852/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57852"
-sha256_texto: "aae03223d29c62ea6cb453c23c86980d79cc724b53fe1cb87e8f24c239fc7b24"
+sha256_texto: "f89a4ada92d0e4cba52dc07b6efc3fa6d52068e3f05ec602c20769b7b27b506d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 58, de 31 de outubro de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão dos cadastros abaixo, em razão de as Pessoas Jurídicas não terem sido localizadas nos endereços informados no CNPJ:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.206.187/0001-09</p>  		</td>  		<td>  			<p>MP  			DISTRIBUIDORA DE ALIMENTOS LTDA</p>  		</td>  		<td>  			<p>10580.725145/2013-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.228.773/0001-31</p>  		</td>  		<td>  			<p>SERVPRINT-SERVIÇOS  			DE PINTURAS LTDA - ME</p>  		</td>  		<td>  			<p>10580.726772/2014-59</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 11.206.187/0001-09 | MP DISTRIBUIDORA DE ALIMENTOS LTDA | 10580.725145/2013-10 |
+| 08.228.773/0001-31 | SERVPRINT-SERVIÇOS DE PINTURAS LTDA - ME | 10580.726772/2014-59 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

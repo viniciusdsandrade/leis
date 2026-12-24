@@ -27,7 +27,10 @@ Considerando a avaliação da Coordenação Geral do Componente Especializado da
 
 **Art. 1º** Fica alterado o atributo referente ao nome para medicamentos pertencentes ao CEAF conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Código /Nome</p></td><td><p>Alterações</p></td></tr><tr><td><p>06.04.54.002-7-FUMARATO DE DIMETILA 120 MG (POR COMPRIMIDO)</p></td><td><p>06.04.54.002-7-FUMARATO DE DIMETILA 120 MG (POR CÁPSULA)</p></td></tr><tr><td><p>06.04.54.003-5 FUMARATO DE DIMETILA 240 MG (POR COMPRIMIDO)</p></td><td><p>06.04.54.003-5 FUMARATO DE DIMETILA 240 MG (POR CÁPSULA)</p></td></tr></table>
+| Código /Nome | Alterações |
+| --- | --- |
+| 06.04.54.002-7-FUMARATO DE DIMETILA 120 MG (POR COMPRIMIDO) | 06.04.54.002-7-FUMARATO DE DIMETILA 120 MG (POR CÁPSULA) |
+| 06.04.54.003-5 FUMARATO DE DIMETILA 240 MG (POR COMPRIMIDO) | 06.04.54.003-5 FUMARATO DE DIMETILA 240 MG (POR CÁPSULA) |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS a partir da competência janeiro de 2020.
 

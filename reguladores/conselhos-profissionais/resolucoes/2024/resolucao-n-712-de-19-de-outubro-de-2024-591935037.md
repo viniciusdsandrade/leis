@@ -27,7 +27,11 @@ Considerando a decisão do Plenário na 419ª Sessão Plenária Ordinária do CF
 
 CONSELHO REGIONAL DE BIOLOGIA - 6ª Região
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DESPESAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>2.803.243,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>2.726.977,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>314.733,54</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>390.999,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3.117.976,54</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>3.117.976,54</p></td>     </tr>    </tbody>   </table>
+| RECEITAS |  | DESPESAS |  |
+| --- | --- | --- | --- |
+| Receitas Correntes | 2.803.243,00 | Despesas Correntes | 2.726.977,54 |
+| Receitas de Capital | 314.733,54 | Despesas de Capital | 390.999,00 |
+| TOTAL | 3.117.976,54 |  | 3.117.976,54 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73593/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73593/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73593"
-sha256_texto: "e76a2c3faee3cfaff2edb6cd6e13622e5c5a689d28aea54065e949fed4b9a869"
+sha256_texto: "392fdaf96153d0eaadfc361a491feda4b24f3b6afb4b434144078eb748f7118e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 7, de 4 de maio de 2016
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FELIPE  			DOUGLAS BERNARDES PORTILHO</p>  		</td>  		<td>  			<p>059.606.189-74</p>  		</td>  		<td>  			<p>10909.720616/2016-04</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| FELIPE DOUGLAS BERNARDES PORTILHO | 059.606.189-74 | 10909.720616/2016-04 |
 
 **Art. 2º** O Despachante Aduaneiro retromencionado, também deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins da sua efetivação no Registro Informatizado de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16, de 08/06/2012, publicado no DOU de 11/06/2012.
 

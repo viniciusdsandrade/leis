@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72515/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72515/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72515"
-sha256_texto: "03901bf417f99158beea097e94ae749e0b8f73adaafef11d59bd4f8d49af5b55"
+sha256_texto: "6de3836798cad7345469a1e6cb279574df89c07dbf5eef89120e3b268e8eda91"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 13, de 22 de março de 2016
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA-SC, no uso das atribuições
 
 **Art. 1º** - Fica a pessoa jurídica a seguir identificada HABILITADA ao Regime Especial de Aquisição de Bens de Capital para Empresas Exportadoras - RECAP, em conformidade com o disposto na Lei nº 11.196, de 21 de novembro de 2005, regulamentada pelo Decreto nº 5.649, de 29 de dezembro de 2005, e Instrução Normativa RFB nº 605, de 04 de janeiro de 2006, e alterações posteriores.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial</p>  		</td>  		<td>  			<p>VIPOSA  			SA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>83.054.437/0001-35</p>  		</td>  	</tr>  </table>
+| Nome empresarial | VIPOSA SA |
+| --- | --- |
+| CNPJ | 83.054.437/0001-35 |
 
 **Art. 2º** - O benefício do RECAP será aplicado a todos os estabelecimentos da pessoa jurídica habilitada (IN SRF nº 605/2006, art. 10, § 1º) e o prazo para sua fruição extingue-se após transcorridos 3 (três) anos contados da data da publicação do presente ato (IN SRF nº 605/2006, art. 13, § 2º).
 

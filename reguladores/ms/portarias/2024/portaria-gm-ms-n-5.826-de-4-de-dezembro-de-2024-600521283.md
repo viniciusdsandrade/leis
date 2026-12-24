@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR SUSPENSO (R$ ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150555</p></td>      <td rowspan="1" colspan="1"><p>Pau D'Arco</p></td>      <td rowspan="1" colspan="1"><p>5653770</p></td>      <td rowspan="1" colspan="1"><p>municipal</p></td>      <td rowspan="1" colspan="1"><p>Centro de Especialidades Odontológicas Pau D'Arco</p></td>      <td rowspan="1" colspan="1"><p>Portaria GM/MS nº 3.618 de 20/12/2019</p></td>      <td rowspan="1" colspan="1"><p>R$ 74.250,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | ESTABELECIMENTO | PORTARIA DE HABILITAÇÃO | VALOR SUSPENSO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150555 | Pau D'Arco | 5653770 | municipal | Centro de Especialidades Odontológicas Pau D'Arco | Portaria GM/MS nº 3.618 de 20/12/2019 | R$ 74.250,00 |

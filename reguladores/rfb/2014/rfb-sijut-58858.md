@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58858/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58858/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58858"
-sha256_texto: "72969d0c8e8ea8061ce3183620f63ff1da99b7e6410c26b286deef7f29b3a01f"
+sha256_texto: "69c50438f22d6910c16649fd24cdfdad8f5b4fd7c8f74b325234682e257f8039"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 27, de 27 de novembro de 2014
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO/RS, no uso das atribui�
 
 **Art. 1º** Incluídas no Registro de Ajudante de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HENRIQUE  			NUNES CAVALHEIRO NETO</p>  		</td>  		<td>  			<p>015.709.160-04</p>  		</td>  		<td>  			<p>11065.723821/2014-93</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MAXIMILIAN  			MARSCHNER</p>  		</td>  		<td>  			<p>022.442.820-90</p>  		</td>  		<td>  			<p>11065.723923/2014-17</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEONARDO  			GARCIA</p>  		</td>  		<td>  			<p>828.475.330-87</p>  		</td>  		<td>  			<p>11065.724001/2014-19</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| HENRIQUE NUNES CAVALHEIRO NETO | 015.709.160-04 | 11065.723821/2014-93 |
+| MAXIMILIAN MARSCHNER | 022.442.820-90 | 11065.723923/2014-17 |
+| LEONARDO GARCIA | 828.475.330-87 | 11065.724001/2014-19 |
 
 **Art. 2º** Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

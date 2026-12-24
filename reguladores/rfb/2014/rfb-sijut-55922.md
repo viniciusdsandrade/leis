@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55922/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55922/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55922"
-sha256_texto: "38269550ebe8fca334a084b66fc17bfb3a6ca81f1c3d2a07109cd718ef2a7d54"
+sha256_texto: "ee8a2a3ce9381967aff5efe31f40a672ae857a0b6c2b1752b41cb4f183329c87"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/REC nº 214, de 2 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, tendo em vista a competên
 
 **Art. 1º** Tornar insubsistente a exclusão da pessoa jurídica relacionada no quadro abaixo, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  					<col>  					<col>  					<col>  					<col>  					<tr>  						<td>  							<p>CNPJ</p>  						</td>  						<td>  							<p>PROCESSO</p>  						</td>  						<td>  							<p>NOME  							EMPRESARIAL</p>  						</td>  						<td>  							<p>PORTARIA  							DE EXCLUSÃO</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>10.803.500/0001-15</p>  						</td>  						<td>  							<p>14770.720091/2014-09</p>  						</td>  						<td>  							<p>RADIO  							CLUBE DE PERNAMBUCO S/A</p>  						</td>  						<td>  							<p>172</p>  						</td>  					</tr>  				</table>
+| CNPJ | PROCESSO | NOME EMPRESARIAL | PORTARIA DE EXCLUSÃO |
+| --- | --- | --- | --- |
+| 10.803.500/0001-15 | 14770.720091/2014-09 | RADIO CLUBE DE PERNAMBUCO S/A | 172 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42498/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42498/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42498"
-sha256_texto: "ac30d84e9e657a5cc0d75565e0b1f0c41df2638ff19e6d27bca159e8d1493bf0"
+sha256_texto: "911a850674bb236369a4d2ce9d669fa5a8e099969eb5dd9da54be284ad1893e7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 87, de 29 de maio de 2013
@@ -25,6 +25,9 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1.Autorizar o fornecimento de 4.500 (quatro mil e quinhentos) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, à empresa BACARDI-MARTINI DO BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ n.º 59.104.737/0009-54, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob o n.º 04101/045, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidade </p>    </td>   </tr>   <tr>    <td>    <p>DEWAR'S WHITE LABEL SCOTCH WHISKY </p>    </td>    <td>    <p>Caixa de 12 garrafas de 1 litro, 40GL, idade até 8 anos    </p>    </td>    <td>    <p>3.000 </p>    </td>   </tr>   <tr>    <td>    <p>DEWAR'S SPECIAL RESERVE SCOTCH    WHISKY </p>    </td>    <td>    <p>Caixa de 6 garrafas de 1 litro, 40GL, idade até 12 anos</p>    </td>    <td>    <p>1.500 </p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| DEWAR'S WHITE LABEL SCOTCH WHISKY | Caixa de 12 garrafas de 1 litro, 40GL, idade até 8 anos | 3.000 |
+| DEWAR'S SPECIAL RESERVE SCOTCH WHISKY | Caixa de 6 garrafas de 1 litro, 40GL, idade até 12 anos | 1.500 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

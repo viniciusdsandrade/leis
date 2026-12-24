@@ -41,4 +41,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>PORTARIA HABILITAÇÃO EM CUSTEIO</p></td><td><p>VALOR R$ ANUAL DO CUSTEIO DA HABILITAÇÃO</p></td><td><p>INCREMENTO DE CUSTEIO R$ DE 2013</p></td><td><p>VALOR R$ ANUAL A SER SUSPENSO</p></td></tr><tr><td><p>330620</p></td><td><p>RJ</p></td><td><p>Vassouras</p></td><td><p>7255713</p></td><td><p>Municipal</p></td><td><p>USB</p></td><td><p>Portaria nº 3.145/GM/MS, de 28 de dezembro de 2012</p></td><td><p>150.000,00</p></td><td><p>7.500,00</p></td><td><p>157.500,00</p></td></tr><tr><td><p>330620</p></td><td><p>RJ</p></td><td><p>Vassouras</p></td><td><p>7146957</p></td><td><p>Municipal</p></td><td><p>USA</p></td><td></td><td><p>330.000,00</p></td><td><p>132.000,00</p></td><td><p>462.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>619.500,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | PORTARIA HABILITAÇÃO EM CUSTEIO | VALOR R$ ANUAL DO CUSTEIO DA HABILITAÇÃO | INCREMENTO DE CUSTEIO R$ DE 2013 | VALOR R$ ANUAL A SER SUSPENSO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330620 | RJ | Vassouras | 7255713 | Municipal | USB | Portaria nº 3.145/GM/MS, de 28 de dezembro de 2012 | 150.000,00 | 7.500,00 | 157.500,00 |
+| 330620 | RJ | Vassouras | 7146957 | Municipal | USA |  | 330.000,00 | 132.000,00 | 462.000,00 |
+| TOTAL | 619.500,00 |  |  |  |  |  |  |  |  |

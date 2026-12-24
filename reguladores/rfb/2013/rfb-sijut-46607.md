@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46607/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46607/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46607"
-sha256_texto: "72c066c20ab33b35e08a1ea9c3366c3ba632c0463599ebffc04b08248bc9eae7"
+sha256_texto: "48cb40e7e0f86784a0bfee60e8ee59092852f398ab90aaaa7849f135b3a0dc66"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 59, de 2 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Inaptidão do cadastro abaixo, em razão de a Pessoa Jurídica não ter sido localizada no endereço informado no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>16.305.625/0001-00 </p>    </td>    <td>    <p>VENSERVICE MÃO DE OBRA E    SERVIÇOS LTDA </p>    </td>    <td>    <p>10580.728148/2013-13 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 16.305.625/0001-00 | VENSERVICE MÃO DE OBRA E SERVIÇOS LTDA | 10580.728148/2013-13 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

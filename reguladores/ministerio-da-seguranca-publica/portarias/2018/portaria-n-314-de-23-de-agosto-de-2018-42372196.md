@@ -145,16 +145,64 @@ Das Disposições Gerais
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>FICHA DE IDENTIFICAÇÃO Nº _____________</p></td></tr><tr><td><p></p></td></tr><tr><td><p>Nome completo</p></td><td><p></p></td></tr><tr><td><p>CPF</p></td><td><p></p></td></tr><tr><td><p>Cédula de Identidade</p></td><td><p></p></td></tr><tr><td><p>Órgão Emissor</p></td><td><p></p></td></tr><tr><td><p>Data de emissão</p></td><td><p></p></td></tr><tr><td><p>Endereço residencial</p></td><td><p></p></td></tr><tr><td><p>Bairro</p></td><td><p></p></td></tr><tr><td><p>Cidade</p></td><td><p></p></td></tr><tr><td><p>Unidade Federativa</p></td><td><p></p></td></tr><tr><td><p>CEP</p></td><td><p></p></td></tr><tr><td><p>Telefone fixo com DDD</p></td><td><p></p></td></tr><tr><td><p>Telefone celular com DDD</p></td><td><p></p></td></tr><tr><td><p>Correio eletrônico</p></td><td><p></p></td></tr><tr><td><p>Órgão / Empresa em que trabalha</p></td><td><p></p></td></tr><tr><td><p>Cargo / Função</p></td><td><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p></p><p>_____________________________________________</p><p>Assinatura</p></td></tr></table>
+FICHA DE IDENTIFICAÇÃO Nº \_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Nome completo
+
+CPF
+
+Cédula de Identidade
+
+Órgão Emissor
+
+Data de emissão
+
+Endereço residencial
+
+Bairro
+
+Cidade
+
+Unidade Federativa
+
+CEP
+
+Telefone fixo com DDD
+
+Telefone celular com DDD
+
+Correio eletrônico
+
+Órgão / Empresa em que trabalha
+
+Cargo / Função
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Assinatura
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>TERMO DE COMPROMISSO DE CONCORDÂNCIA</p></td></tr><tr><td><p></p></td></tr><tr><td><p>Eu [<em>Nome completo do autor da proposta da logomarca</em>], por meio do presente Termo, declaro estar ciente e concordar com as regras estabelecidas nesta Portaria para Criação de Logomarca do Projeto Papel da Liberdade, bem como a declaração de Cessão de Direitos Patrimoniais/Autorais.</p><p>Brasília - DF, em de de 2018.</p><p>Assinatura</p><p>CPF nº:</p></td></tr></table>
+TERMO DE COMPROMISSO DE CONCORDÂNCIA
+
+Eu [*Nome completo do autor da proposta da logomarca*], por meio do presente Termo, declaro estar ciente e concordar com as regras estabelecidas nesta Portaria para Criação de Logomarca do Projeto Papel da Liberdade, bem como a declaração de Cessão de Direitos Patrimoniais/Autorais.
+
+Brasília - DF, em de de 2018.
+
+Assinatura
+
+CPF nº:
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>DECLARAÇÃO DE CESSÃO DOS DIREITOS PATRIMONIAIS/AUTORAIS</p></td></tr><tr><td><p></p></td></tr><tr><td><p>Eu [<em>Nome completo do autor da proposta da logomarca</em>], por meio da presente declaração transfiro ao Departamento Penitenciário Nacional, os direitos de criação da logomarca do Projeto Papel da Liberdade, ou seja, ceder em caráter definitivo os direitos patrimoniais da logomarca supramencionada, podendo a Instituição usá-la sem qualquer restrição, seja a que título for.</p><p>Brasília - DF, em de de 2018.</p><p>Assinatura</p><p>CPF nº:</p></td></tr></table>
+DECLARAÇÃO DE CESSÃO DOS DIREITOS PATRIMONIAIS/AUTORAIS
 
-<table><tr><td></td><td></td></tr></table>
+Eu [*Nome completo do autor da proposta da logomarca*], por meio da presente declaração transfiro ao Departamento Penitenciário Nacional, os direitos de criação da logomarca do Projeto Papel da Liberdade, ou seja, ceder em caráter definitivo os direitos patrimoniais da logomarca supramencionada, podendo a Instituição usá-la sem qualquer restrição, seja a que título for.
+
+Brasília - DF, em de de 2018.
+
+Assinatura
+
+CPF nº:
 
 Tacio Muzzi Carvalho e Carneiro

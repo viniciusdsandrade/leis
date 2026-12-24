@@ -27,12 +27,19 @@ Onde se lê:
 
 Tabela 1 - Características Metrológicas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo</p></td>      <td rowspan="1" colspan="1"><p>BT2000/R-G</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Valores de Divisão de Verificação (n)</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa de Temperatura</p></td>      <td rowspan="1" colspan="1"><p>-10 °C / 40 °C</p></td>     </tr>    </tbody>   </table>
+| Modelo | BT2000/R-G |
+| --- | --- |
+| Nº de Valores de Divisão de Verificação (n) | 10.000 |
+| Faixa de Temperatura | -10 °C / 40 °C |
 
 Leia-se:
 
 Tabela 1 - Características Metrológicas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo</p></td>      <td rowspan="1" colspan="1"><p>BT2000/R</p></td>      <td rowspan="1" colspan="1"><p>BT2000/S</p></td>      <td rowspan="1" colspan="1"><p>BT2000/C</p></td>      <td rowspan="1" colspan="1"><p>BT2000/I</p></td>      <td rowspan="1" colspan="1"><p>BT2000/R-G</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Valores de Divisão de Verificação (n)</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe de Exatidão</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa de Temperatura</p></td>      <td rowspan="1" colspan="1"><p>-10 °C / 40 °C</p></td>      <td rowspan="1" colspan="1"><p>-10 °C / 40 °C</p></td>      <td rowspan="1" colspan="1"><p>-10 °C / 40 °C</p></td>      <td rowspan="1" colspan="1"><p>-10 °C / 40 °C</p></td>      <td rowspan="1" colspan="1"><p>-10 °C / 40 °C</p></td>     </tr>    </tbody>   </table>
+| Modelo | BT2000/R | BT2000/S | BT2000/C | BT2000/I | BT2000/R-G |
+| --- | --- | --- | --- | --- | --- |
+| Nº de Valores de Divisão de Verificação (n) | 10.000 | 10.000 | 10.000 | 10.000 | 10.000 |
+| Classe de Exatidão | III | III | III | III | III |
+| Faixa de Temperatura | -10 °C / 40 °C | -10 °C / 40 °C | -10 °C / 40 °C | -10 °C / 40 °C | -10 °C / 40 °C |
 
 PERICELES JOSE VIEIRA VIANNA

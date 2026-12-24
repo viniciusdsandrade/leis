@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154438
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154438/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154438"
-sha256_texto: "69c721c116b695456b1e365bdbf21f36dd2eeab1ce39fbc2e8e9bf5dd76c1b94"
+sha256_texto: "7ea1871427ca788f36cb65707f721c0012faff71f35839a023e031699b465fbc"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 114, de 4 de novembro de 2026
@@ -27,7 +27,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM VARGINHA/MG, no exercício das atribu
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CARACTERÍSTICAS    DO PRODUTO</p>    </td>    <td>    <p>QUANTIDADE</p>    </td>   </tr>   <tr>    <td>    <p>CHIVAS</p>    </td>    <td>    <p>1.752    caixas com 06 garrafas de 750 ml de Blended Scotch Uísque, graduação    alcoólica de 40%.</p>    </td>    <td>    <p>10.512</p>    </td>   </tr>   <tr>    <td>    <p>BALLANTINES</p>    </td>    <td>    <p>12.650    caixas com 12 garrafas de 700 ml de Blended Scotch Uísque, graduação    alcoólica de 40%.</p>    </td>    <td>    <p>151.800</p>    </td>   </tr>   <tr>    <td>    <p>GLENLIVET</p>    </td>    <td>    <p>200    caixas com 06 garrafas de 750 ml de Puro Malte Uísque, graduação alcoólica de    40%.</p>    </td>    <td>    <p>1.200</p>    </td>   </tr>   <tr>    <td>    <p>CHIVAS    12YO</p>    </td>    <td>    <p>200    caixas com 06 garrafas de 750 ml de Puro Malte Uísque, graduação alcoólica de    40%.</p>    </td>    <td>    <p>1.200</p>    </td>   </tr>   <tr>    <td>    <p>ROYAL    SALUTE</p>    </td>    <td>    <p>834    caixas com 06 garrafas de 700 ml de Blended Scotch Uísque, graduação    alcoólica de 40%.</p>    </td>    <td>    <p>5.004</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICAS DO PRODUTO | QUANTIDADE |
+| --- | --- | --- |
+| CHIVAS | 1.752 caixas com 06 garrafas de 750 ml de Blended Scotch Uísque, graduação alcoólica de 40%. | 10.512 |
+| BALLANTINES | 12.650 caixas com 12 garrafas de 700 ml de Blended Scotch Uísque, graduação alcoólica de 40%. | 151.800 |
+| GLENLIVET | 200 caixas com 06 garrafas de 750 ml de Puro Malte Uísque, graduação alcoólica de 40%. | 1.200 |
+| CHIVAS 12YO | 200 caixas com 06 garrafas de 750 ml de Puro Malte Uísque, graduação alcoólica de 40%. | 1.200 |
+| ROYAL SALUTE | 834 caixas com 06 garrafas de 700 ml de Blended Scotch Uísque, graduação alcoólica de 40%. | 5.004 |
 
 **Parágrafo único.** O estabelecimento interessado deverá cumprir as obrigações citadas na Instrução Normativa RFB nº 1.432, de 26 de dezembro de 2013, principalmente a de efetuar o pagamento dos selos e retirá-los na unidade da RFB de seu domicílio fiscal no prazo de 15 (quinze dias) a contar da data de publicação deste ADE, sob pena de ficar sem efeito a autorização para a importação.
 

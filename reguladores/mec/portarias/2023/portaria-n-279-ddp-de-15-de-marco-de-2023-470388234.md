@@ -29,7 +29,10 @@ Classe/Denominação/Nível: A/Auxiliar/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>OSCAR CARDOSO DIMATOS</p></td>      <td rowspan="1" colspan="1"><p>8,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CLERISTON DA SILVA CALHEIROS</p></td>      <td rowspan="1" colspan="1"><p>7,67</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | OSCAR CARDOSO DIMATOS | 8,28 |
+| 2º | CLERISTON DA SILVA CALHEIROS | 7,67 |
 
 Lista de Pessoas com Deficiência:
 

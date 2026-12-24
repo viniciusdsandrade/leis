@@ -57,4 +57,24 @@ FLÁVIO JOSÉ PASSOS COELHO
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>EQUIPES REGIONAIS ESPECIALIZADAS ‒ ERESP/Demac/RJO</p></td></tr><tr><td><p>Equipe de Contencioso Administrativo (ECOA)</p></td></tr><tr><td><p>Equipe de Contencioso Judicial I (ECOJ1)</p></td></tr><tr><td><p>Equipe de Contencioso Judicial II (ECOJ2)</p></td></tr><tr><td><p>Equipe de Revisão do Crédito Tributário (EQREV)</p></td></tr><tr><td><p>Equipe de Parcelamento (EQPAR)</p></td></tr><tr><td><p>Equipe de Cobrança e Garantia (ECOB)</p></td></tr><tr><td><p>Equipe de Execução do Direito Creditório (EQCRE)</p></td></tr><tr><td><p>Equipe de Auditoria do Direito Creditório I (EQAUD1)</p></td></tr><tr><td><p>Equipe de Auditoria do Direito Creditório II (EQAUD2)</p></td></tr><tr><td><p>Equipe de Benefícios Fiscais, Regimes Especiais e Cadastros (EBEN)</p></td></tr></table>
+EQUIPES REGIONAIS ESPECIALIZADAS ‒ ERESP/Demac/RJO
+
+Equipe de Contencioso Administrativo (ECOA)
+
+Equipe de Contencioso Judicial I (ECOJ1)
+
+Equipe de Contencioso Judicial II (ECOJ2)
+
+Equipe de Revisão do Crédito Tributário (EQREV)
+
+Equipe de Parcelamento (EQPAR)
+
+Equipe de Cobrança e Garantia (ECOB)
+
+Equipe de Execução do Direito Creditório (EQCRE)
+
+Equipe de Auditoria do Direito Creditório I (EQAUD1)
+
+Equipe de Auditoria do Direito Creditório II (EQAUD2)
+
+Equipe de Benefícios Fiscais, Regimes Especiais e Cadastros (EBEN)

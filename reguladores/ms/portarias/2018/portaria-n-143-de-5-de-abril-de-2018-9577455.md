@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.036557/2014-13</p></td><td><p>LUIS CORRALES HERNANDEZ</p></td><td><p>1300846</p></td><td><p>AM</p></td><td><p>DISTRITO SANITARIO ESPECIAL INDIGENA MEDIO SOLIMOES</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.036557/2014-13 | LUIS CORRALES HERNANDEZ | 1300846 | AM | DISTRITO SANITARIO ESPECIAL INDIGENA MEDIO SOLIMOES |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60579/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60579/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60579"
-sha256_texto: "b8063af8eb516da00783c0c3313b9d4e1cfb92db567cbcdbf8b957e6a362332a"
+sha256_texto: "f18d76c1a19cf3eba09244606c4038d0d31283534ab8c74349f5d1ca6e099713"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 8, de 28 de janeiro de 2015
@@ -27,7 +27,13 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das atribuições
 
 **Art. 2º** Vincular a concessão ao projeto descrito abaixo:
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>Projeto</p>  			</td>  			<td>  				<p>EOL  				Abil</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Pessoa  				Jurídica Titular</p>  			</td>  			<td>  				<p>Centrais  				Eólicas Abil S.A.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				nº</p>  			</td>  			<td>  				<p>18.911.031/0001-60</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nº  				da Portaria de aprovação</p>  			</td>  			<td>  				<p>MME  				nº 237, de 1º de setembro de 2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Setor  				de infraestrutura favorecido</p>  			</td>  			<td>  				<p>Energia  				elétrica</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Prazo  				estimado para execução da obra</p>  			</td>  			<td>  				<p>De  				01/08/2014 a 01/08/2015</p>  			</td>  		</tr>  	</table>
+| Projeto | EOL Abil |
+| --- | --- |
+| Pessoa Jurídica Titular | Centrais Eólicas Abil S.A. |
+| CNPJ nº | 18.911.031/0001-60 |
+| Nº da Portaria de aprovação | MME nº 237, de 1º de setembro de 2014 |
+| Setor de infraestrutura favorecido | Energia elétrica |
+| Prazo estimado para execução da obra | De 01/08/2014 a 01/08/2015 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

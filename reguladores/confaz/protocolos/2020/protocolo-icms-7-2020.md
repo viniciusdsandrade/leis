@@ -83,4 +83,11 @@ II - Mato Grosso do Sul, nas prestações ali iniciadas quando da saída da merc
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ/ME E CCE/GO</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>CERRADINHO BIOENERGIA S.A.</p> </td> <td> <p>08.322.396/0001-03</p> <p>10.406.847-7</p> </td> <td> <p>Rodovia GO O5O, Km 11, mais 900 METROS, Zona Rural, próximo Fazenda Âncora, Município Chapadão do Céu (GO)</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>CERRADINHO AÇUCAR, ETANOL E ENERGIA S.A.</p> </td> <td> <p>47.062.997/0001-78</p> <p>10.722.594-8</p> </td> <td> <p>Rodovia GO O5O, Km 11, mais 900 METROS, Zona Rural, próximo Fazenda Âncora, Município Chapadão do Céu (GO)</p> </td> </tr><tr><td colspan="4"> <p>Itens 3 e 4 inseridos pelo Prot. ICMS 24/21, efeitos a partir de 01.05.21.</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>BRENCO Companhia Brasileira de Energia Renovável</p> </td> <td> <p>08.070.566/0012-54</p> <p>10.432.191-1</p> </td> <td> <p>Rodovia GO 341, Km 67, Direita 13K, S/N, Zona Rural, Município Mineiros (GO)</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>BRENCO Companhia Brasileira de Energia Renovável</p> </td> <td> <p>08.070.566/0011-73</p> <p>10.504.403-2</p> </td> <td> <p>Rodovia BR 364, Km 256, S/N, Zona Rural, Município Perolândia (GO)</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>NOME DA EMPRESA</td><td>CNPJ/ME E CCE/GO</td><td>ENDEREÇO</td></tr>
+<tr><td>1</td><td>CERRADINHO BIOENERGIA S.A.</td><td>08.322.396/0001-03<br>10.406.847-7</td><td>Rodovia GO O5O, Km 11, mais 900 METROS, Zona Rural, próximo Fazenda Âncora, Município Chapadão do Céu (GO)</td></tr>
+<tr><td>2</td><td>CERRADINHO AÇUCAR, ETANOL E ENERGIA S.A.</td><td>47.062.997/0001-78<br>10.722.594-8</td><td>Rodovia GO O5O, Km 11, mais 900 METROS, Zona Rural, próximo Fazenda Âncora, Município Chapadão do Céu (GO)</td></tr>
+<tr><td colspan="4">Itens 3 e 4 inseridos pelo Prot. ICMS 24/21, efeitos a partir de 01.05.21.</td></tr>
+<tr><td>3</td><td>BRENCO Companhia Brasileira de Energia Renovável</td><td>08.070.566/0012-54<br>10.432.191-1</td><td>Rodovia GO 341, Km 67, Direita 13K, S/N, Zona Rural, Município Mineiros (GO)</td></tr>
+<tr><td>4</td><td>BRENCO Companhia Brasileira de Energia Renovável</td><td>08.070.566/0011-73<br>10.504.403-2</td><td>Rodovia BR 364, Km 256, S/N, Zona Rural, Município Perolândia (GO)</td></tr>
+</table>

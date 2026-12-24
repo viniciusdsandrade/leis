@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71376/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71376/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71376"
-sha256_texto: "a234b9d335428a87913114e50499463d1618fabf377f1837a7ce1f43edef38a0"
+sha256_texto: "4d918bd1e4e3295e0e572277fc1f061c3e4eb23f84ea4eb4959a1f67bd053bbe"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 12, de 2 de fevereiro de 2016
@@ -29,7 +29,16 @@ DECLARA:
 
 **Art. 2º** O estabelecimento supracitado está autorizado a engarrafar o produto abaixo, nas capacidades relacionadas:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica Mista de vinho branco suave, Chopp, suco de maçã  			e xarope de maçã</p>  		</td>  		<td>  			<p>AUTENTICO</p>  		</td>  		<td>  			<p>2206.0090</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>350  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica Mista de vinho branco suave, Chopp, suco de maçã  			e xarope de maçã</p>  		</td>  		<td>  			<p>AUTENTICO</p>  		</td>  		<td>  			<p>2206.0090</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>660  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica Mista de vinho tinto suave, Chopp, suco de maçã  			e xarope de maçã</p>  		</td>  		<td>  			<p>AUTENTICO</p>  		</td>  		<td>  			<p>2206.0090</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>350  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica Mista de vinho tinto suave, Chopp, suco de maçã  			e xarope de maçã</p>  		</td>  		<td>  			<p>AUTENTICO</p>  		</td>  		<td>  			<p>2206.0090</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>660  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cooler  			com vinho tinto e suco de uva</p>  		</td>  		<td>  			<p>AUTÊNTICOOLER</p>  		</td>  		<td>  			<p>2206.0090</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>275  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cooler  			com vinhos branco e tinto, suco de pêssego e uva</p>  		</td>  		<td>  			<p>AUTÊNTICOOLER</p>  		</td>  		<td>  			<p>2206.0090</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>275  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cooler  			com vinhos branco e tinto, suco de morango e uva</p>  		</td>  		<td>  			<p>AUTÊNTICOOLER</p>  		</td>  		<td>  			<p>2206.0090</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>275  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cooler  			com vinho branco, suco de frutas cítricas e uva</p>  		</td>  		<td>  			<p>AUTÊNTICOOLER</p>  		</td>  		<td>  			<p>2206.0090</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>275  			ml</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Bebida Alcoólica Mista de vinho branco suave, Chopp, suco de maçã e xarope de maçã | AUTENTICO | 2206.0090 | não retornável | 350 ml |
+| Bebida Alcoólica Mista de vinho branco suave, Chopp, suco de maçã e xarope de maçã | AUTENTICO | 2206.0090 | não retornável | 660 ml |
+| Bebida Alcoólica Mista de vinho tinto suave, Chopp, suco de maçã e xarope de maçã | AUTENTICO | 2206.0090 | não retornável | 350 ml |
+| Bebida Alcoólica Mista de vinho tinto suave, Chopp, suco de maçã e xarope de maçã | AUTENTICO | 2206.0090 | não retornável | 660 ml |
+| Cooler com vinho tinto e suco de uva | AUTÊNTICOOLER | 2206.0090 | não retornável | 275 ml |
+| Cooler com vinhos branco e tinto, suco de pêssego e uva | AUTÊNTICOOLER | 2206.0090 | não retornável | 275 ml |
+| Cooler com vinhos branco e tinto, suco de morango e uva | AUTÊNTICOOLER | 2206.0090 | não retornável | 275 ml |
+| Cooler com vinho branco, suco de frutas cítricas e uva | AUTÊNTICOOLER | 2206.0090 | não retornável | 275 ml |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

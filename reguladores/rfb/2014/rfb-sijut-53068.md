@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53068/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53068/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53068"
-sha256_texto: "44ea6a46d7347a4bdce0107ee54972735f1d3d31d334b3831ef85b7941c6f1be"
+sha256_texto: "c9373cffc1b9154c39b9ca7ae0a8a8003d8b173ebe66d002f7ecf8c728636a56"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 81, de 6 de junho de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>197.591.856-87</p>  		</td>  		<td>  			<p> MIGUEL  			ARCANJO CESAR GUERRIERI    			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>541.709.826-49</p>  		</td>  		<td>  			<p>MARA  			LUCIA TAVARES BARBOSA SILVA</p>  		</td>  	</tr>  </table>
+| 197.591.856-87 | MIGUEL ARCANJO CESAR GUERRIERI |
+| --- | --- |
+| 541.709.826-49 | MARA LUCIA TAVARES BARBOSA SILVA |

@@ -29,13 +29,28 @@ CONVÊNIO
 
 Os itens 34, 35, 36, 37, 38, 39, 56, 62, 75 e 77 do Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passam a vigorar com a seguinte redação:
 
-<table><tr><td>            <p>     Item    </p>   </td>   <td>            <p>     Empresa    </p>   </td>   <td>            <p>     Sede    </p>   </td>   <td>            <p>     Área de Atuação    </p>   </td>  </tr><tr><td>            <p>     34    </p>   </td>   <td>            <p>     TELEPISA Celular S/A    </p>   </td>   <td>            <p>     Teresina - PI    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC em LDN e LDI) e PI (SMP)    </p>   </td>  </tr><tr><td>            <p>     35    </p>   </td>   <td>            <p>     TELECEARÁ Celular S/A    </p>   </td>   <td>            <p>     Fortaleza - CE    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC em LDN e LDI) e CE (SMP)    </p>   </td>  </tr><tr><td>            <p>     36    </p>   </td>   <td>            <p>     TELERN Celular S/A    </p>   </td>   <td>            <p>     Natal - RN    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC em LDN e LDI) e RN (SMP)    </p>   </td>  </tr><tr><td>            <p>     37    </p>   </td>   <td>            <p>     TELPA Celular S/A    </p>   </td>   <td>            <p>     João Pessoa - PB    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC em LDN e LDI) e PB (SMP)    </p>   </td>  </tr><tr><td>            <p>     38    </p>   </td>   <td>            <p>     TELPE Celular S/A    </p>   </td>   <td>            <p>     Recife - PE    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC em LDN e LDI) e PE (SMP)    </p>   </td>  </tr><tr><td>            <p>     39    </p>   </td>   <td>            <p>     TELASA Celular S/A    </p>   </td>   <td>            <p>     Maceió - AL    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC em LDN e LDI) e AL (SMP)    </p>   </td>  </tr><tr><td>            <p>     56    </p>   </td>   <td>            <p>     TIM SUL S/A    </p>   </td>   <td>            <p>     Curitiba - PR    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC em LDN e LDI) e PR, SC e RS (SMP)    </p>   </td>  </tr><tr><td>            <p>     62    </p>   </td>   <td>            <p>     MAXITEL S/A    </p>   </td>   <td>            <p>     Belo Horizonte - MG    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC em LDN e LDI) e MG, BA e SE (SMP)    </p>   </td>  </tr><tr><td>            <p>     75    </p>   </td>   <td>            <p>     GVT - GLOBAL VILLAGE TELECOM LTDA    </p>   </td>   <td>            <p>     Maringá - PR    </p>   </td>   <td>            <p>     SC, PR, MS, MT, TO, GO, DF, RO, AC e RS (STFC Local, LDN e LDI) e SP (STFC em Local)    </p>   </td>  </tr><tr><td>            <p>     77    </p>   </td>   <td>            <p>     TIM CELULAR S/A    </p>   </td>   <td>            <p>     São Paulo - SP    </p>   </td>   <td>            <p>     Todo Território Nacional (STFC em LDN e LDI) e SP, RJ, ES, AM, RR, AP, PA, MA, RO, TO, MS, GO, DF, RS, AC e MT (SMP)    </p>   </td>  </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 34 | TELEPISA Celular S/A | Teresina - PI | Todo Território Nacional (STFC em LDN e LDI) e PI (SMP) |
+| 35 | TELECEARÁ Celular S/A | Fortaleza - CE | Todo Território Nacional (STFC em LDN e LDI) e CE (SMP) |
+| 36 | TELERN Celular S/A | Natal - RN | Todo Território Nacional (STFC em LDN e LDI) e RN (SMP) |
+| 37 | TELPA Celular S/A | João Pessoa - PB | Todo Território Nacional (STFC em LDN e LDI) e PB (SMP) |
+| 38 | TELPE Celular S/A | Recife - PE | Todo Território Nacional (STFC em LDN e LDI) e PE (SMP) |
+| 39 | TELASA Celular S/A | Maceió - AL | Todo Território Nacional (STFC em LDN e LDI) e AL (SMP) |
+| 56 | TIM SUL S/A | Curitiba - PR | Todo Território Nacional (STFC em LDN e LDI) e PR, SC e RS (SMP) |
+| 62 | MAXITEL S/A | Belo Horizonte - MG | Todo Território Nacional (STFC em LDN e LDI) e MG, BA e SE (SMP) |
+| 75 | GVT - GLOBAL VILLAGE TELECOM LTDA | Maringá - PR | SC, PR, MS, MT, TO, GO, DF, RO, AC e RS (STFC Local, LDN e LDI) e SP (STFC em Local) |
+| 77 | TIM CELULAR S/A | São Paulo - SP | Todo Território Nacional (STFC em LDN e LDI) e SP, RJ, ES, AM, RR, AP, PA, MA, RO, TO, MS, GO, DF, RS, AC e MT (SMP) |
 
 Cláusula segunda
 
 O Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vigorar acrescido dos itens 85, 86, 87 e 88 com a seguinte redação:
 
-<table><tr><td>            <p>     85    </p>   </td>   <td>            <p>     ENGEVOX TELECOMUNICAÇÕES LTDA    </p>   </td>   <td>            <p>     Belo Horizonte - MG    </p>   </td>   <td>            <p>     BA    </p>   </td>  </tr><tr><td>            <p>     86    </p>   </td>   <td>            <p>     IMPSAT COMUNICACÕES LTDA    </p>   </td>   <td>            <p>     Cotia - SP    </p>   </td>   <td>            <p>     SP, RJ, MG, PR, RJ e DF (STFC Local) e SP (STFC em LDN e LDI)    </p>   </td>  </tr><tr><td>            <p>     87    </p>   </td>   <td>            <p>     STEMAR TELECOMUNICAÇÕES LTDA    </p>   </td>   <td>            <p>     Rio de Janeiro - RJ    </p>   </td>   <td>            <p>     BA e SE    </p>   </td>  </tr><tr><td>            <p>     88    </p>   </td>   <td>            <p>     ALECAN TELECOMUNICAÇÕES LTDA    </p>   </td>   <td>            <p>     Rio de Janeiro - RJ    </p>   </td>   <td>            <p>     SP    </p>   </td>  </tr></table>
+| 85 | ENGEVOX TELECOMUNICAÇÕES LTDA | Belo Horizonte - MG | BA |
+| --- | --- | --- | --- |
+| 86 | IMPSAT COMUNICACÕES LTDA | Cotia - SP | SP, RJ, MG, PR, RJ e DF (STFC Local) e SP (STFC em LDN e LDI) |
+| 87 | STEMAR TELECOMUNICAÇÕES LTDA | Rio de Janeiro - RJ | BA e SE |
+| 88 | ALECAN TELECOMUNICAÇÕES LTDA | Rio de Janeiro - RJ | SP |
 
 Cláusula terceira
 

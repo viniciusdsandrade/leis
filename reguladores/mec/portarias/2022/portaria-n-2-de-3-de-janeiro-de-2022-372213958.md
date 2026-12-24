@@ -21,6 +21,13 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 03/2019, publicado no DOU de 29/11/2019.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Escola de Enfermagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Coordenação Acadêmica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Fundamentos no Cuidado em Saúde Coletiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Assistente A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.050772/2021-66</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Ord Classif Geral</strong></p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Thiala Maria Carneiro de Almeida.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Amanda Maria Villas Boas Ribeiro</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Escola de Enfermagem |
+| --- | --- |
+| Departamento: Coordenação Acadêmica | Área de Conhecimento: Fundamentos no Cuidado em Saúde Coletiva |
+| Classe: Assistente A | Regime de Trabalho: 20 horas |
+| Processo: 23066.050772/2021-66 | Vagas: 01 |
+| **Ord Classif Geral** | Nome |
+| 1º | Thiala Maria Carneiro de Almeida. |
+| 2º | Amanda Maria Villas Boas Ribeiro |
 
 DENISE VIEIRA DA SILVA

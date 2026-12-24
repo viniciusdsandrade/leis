@@ -27,19 +27,31 @@ Art. 1oAlterar os artigos 53-K e 53-R da Resolução Normativa nº 414, de 09 de
 
 a) Grupo A, subclasse cooperativa de eletrificação rural:
 
-<table><tr></tr><tr><td><p>Redução na TUSD e TE (%)</p></td><td><p>Tarifa para aplicação da redução</p></td></tr><tr><td><p>Até 2018</p></td><td><p>2019</p></td><td><p>2020</p></td><td><p>2021</p></td><td><p>2022</p></td><td><p>A partir de 2023</p></td><td><p>modalidades tarifárias azul e verde</p></td></tr><tr><td><p>30</p></td><td><p>24</p></td><td><p>18</p></td><td><p>12</p></td><td><p>6</p></td><td><p>0</p></td><td><p></p></td></tr></table>
+| Redução na TUSD e TE (%) | Tarifa para aplicação da redução |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Até 2018 | 2019 | 2020 | 2021 | 2022 | A partir de 2023 | modalidades tarifárias azul e verde |
+| 30 | 24 | 18 | 12 | 6 | 0 |  |
 
 b) Grupo A, demais subclasses:
 
-<table><tr></tr><tr><td><p>Redução na TUSD e TE (%)</p></td><td><p>Tarifa para aplicação da redução</p></td></tr><tr><td><p>Até 2018</p></td><td><p>2019</p></td><td><p>2020</p></td><td><p>2021</p></td><td><p>2022</p></td><td><p>A partir de 2023</p></td><td><p>modalidades tarifárias azul e verde</p></td></tr><tr><td><p>10</p></td><td><p>8</p></td><td><p>6</p></td><td><p>4</p></td><td><p>2</p></td><td><p>0</p></td><td><p></p></td></tr></table>
+| Redução na TUSD e TE (%) | Tarifa para aplicação da redução |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Até 2018 | 2019 | 2020 | 2021 | 2022 | A partir de 2023 | modalidades tarifárias azul e verde |
+| 10 | 8 | 6 | 4 | 2 | 0 |  |
 
 c)Grupo B, subclasse Serviço Público de Irrigação:
 
-<table><tr></tr><tr><td><p>Redução na TUSD e TE (%)</p></td><td><p>Tarifa para aplicação da redução</p></td></tr><tr><td><p>Até 2018</p></td><td><p>2019</p></td><td><p>2020</p></td><td><p>2021</p></td><td><p>2022</p></td><td><p>A partir de 2023</p></td><td><p>B1 subclasse Residencial</p></td></tr><tr><td><p>40</p></td><td><p>32</p></td><td><p>24</p></td><td><p>16</p></td><td><p>8</p></td><td><p>0</p></td><td><p></p></td></tr></table>
+| Redução na TUSD e TE (%) | Tarifa para aplicação da redução |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Até 2018 | 2019 | 2020 | 2021 | 2022 | A partir de 2023 | B1 subclasse Residencial |
+| 40 | 32 | 24 | 16 | 8 | 0 |  |
 
 d) Grupo B, demais subclasses:
 
-<table><tr></tr><tr><td><p>Redução na TUSD e TE (%)</p></td><td><p>Tarifa para aplicação da redução</p></td></tr><tr><td><p>Até 2018</p></td><td><p>2019</p></td><td><p>2020</p></td><td><p>2021</p></td><td><p>2022</p></td><td><p>A partir de 2023</p></td><td><p>B1 subclasse Residencial</p></td></tr><tr><td><p>30</p></td><td><p>24</p></td><td><p>18</p></td><td><p>12</p></td><td><p>6</p></td><td><p>0</p></td><td><p></p></td></tr></table>
+| Redução na TUSD e TE (%) | Tarifa para aplicação da redução |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Até 2018 | 2019 | 2020 | 2021 | 2022 | A partir de 2023 | B1 subclasse Residencial |
+| 30 | 24 | 18 | 12 | 6 | 0 |  |
 
 **§ 1º** Para as distribuidoras em que a redução na tarifa aplicável no processo tarifário de 2018 é diferente do disposto nas tabelas acima, devido a aplicação da transição prevista no Submódulo 7.3 dos Procedimentos de Regulação Tarifária, a redução deverá ser feita à razão de vinte por cento ao ano sobre os valores de 2018, até que a alíquota seja zero em 2023.
 
@@ -47,7 +59,11 @@ d) Grupo B, demais subclasses:
 
 "Art. 53-R As unidades consumidoras classificadas na subclasse água, esgoto e saneamento, conforme disposições do Decreto nº 7.891, de 2013, têm direito ao benefício de redução nas tarifas aplicáveis, nos percentuais da tabela a seguir:
 
-<table><tr></tr><tr><td><p>Grupo</p></td><td><p>Redução % na TUSD e TE</p></td><td><p>Tarifa para aplicação da redução</p></td></tr><tr><td><p></p></td><td><p>Até 2018</p></td><td><p>2019</p></td><td><p>2020</p></td><td><p>2021</p></td><td><p>2022</p></td><td><p>A partir de 2023</p></td><td><p></p></td></tr><tr><td><p>A</p></td><td><p>15,0</p></td><td><p>12,0</p></td><td><p>9,0</p></td><td><p>6,0</p></td><td><p>3,0</p></td><td><p>0</p></td><td><p>modalidades tarifárias azul e verde</p></td></tr><tr><td><p>B</p></td><td><p>15,0</p></td><td><p>12,0</p></td><td><p>9,0</p></td><td><p>6,0</p></td><td><p>3,0</p></td><td><p>0</p></td><td><p>B3</p></td></tr></table>
+| Grupo | Redução % na TUSD e TE | Tarifa para aplicação da redução |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Até 2018 | 2019 | 2020 | 2021 | 2022 | A partir de 2023 |  |
+| A | 15,0 | 12,0 | 9,0 | 6,0 | 3,0 | 0 | modalidades tarifárias azul e verde |
+| B | 15,0 | 12,0 | 9,0 | 6,0 | 3,0 | 0 | B3 |
 
 **Parágrafo único.** A aplicação do novo percentual dos subsídios em cada ano deve ser feita a partir da homologação dos respectivos reajustes ou procedimentos ordinários de revisão tarifária de cada distribuidora, mantendo-se até esta data a aplicação do percentual do ano anterior."(NR)
 

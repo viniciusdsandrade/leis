@@ -27,4 +27,7 @@ LEANDRO RODRIGUES PEREIRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>Razão Social</p></td><td><p>Nº do Processo</p></td><td><p>Nº do Expediente</p></td><td><p>Nome Comercial</p></td><td><p>Nº do Registro</p></td></tr><tr><td><p>02913684000148</p></td><td><p>BIOMET 3I DO BRASIL COMERCIO DE APARELHOS MEDICOS LTDA</p></td><td><p>25351271561200555</p></td><td><p>1143343204</p></td><td><p>DU 900 3I IMPLANTMED</p></td><td><p>80044680034</p></td></tr><tr><td><p>07165928000175</p></td><td><p>BIOMETAL INDUSTRIA E COMERCIO EIRELI</p></td><td><p>25351577488200974</p></td><td><p>1116423209</p></td><td><p>INSTRUMENTOS CIRÚRGICOS NÃO ARTICULADOS CORTANTES - BIOMETAL</p></td><td><p>80482490001</p></td></tr></table>
+| CNPJ | Razão Social | Nº do Processo | Nº do Expediente | Nome Comercial | Nº do Registro |
+| --- | --- | --- | --- | --- | --- |
+| 02913684000148 | BIOMET 3I DO BRASIL COMERCIO DE APARELHOS MEDICOS LTDA | 25351271561200555 | 1143343204 | DU 900 3I IMPLANTMED | 80044680034 |
+| 07165928000175 | BIOMETAL INDUSTRIA E COMERCIO EIRELI | 25351577488200974 | 1116423209 | INSTRUMENTOS CIRÚRGICOS NÃO ARTICULADOS CORTANTES - BIOMETAL | 80482490001 |

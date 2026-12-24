@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica sem efeito a habilitação do Centro de Atenção Psicossocial - CAPS AD no Município a seguir descrito, constante do Anexo I da Portaria GM/MS nº 2.983, de 28 de outubro de 2020, publicada no Diário Oficial da União nº 208, de 29 de outubro de 2020, seção 1, páginas 162 e 163, por ter sido habilitado em duplicidade.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410690</p></td>      <td rowspan="1" colspan="1"><p>Curitiba</p></td>      <td rowspan="1" colspan="1"><p>9695915</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>101538</p></td>      <td rowspan="1" colspan="1"><p>CAPS AD</p></td>      <td rowspan="1" colspan="1"><p>06.19 - CAPS AD</p></td>      <td rowspan="1" colspan="1"><p>477.360,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 410690 | Curitiba | 9695915 | Municipal | 101538 | CAPS AD | 06.19 - CAPS AD | 477.360,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47034/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47034/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47034"
-sha256_texto: "57921282c4b56971d6238f8ac2402c3ab764f683669fd5940138460325990aae"
+sha256_texto: "caab47021405a0efcbb8be94395ef1ef30844c6fbdd1b7943e4c14485cd8ad6d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MCE nº 8, de 17 de outubro de 2013
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM MACAÉ - RJ, no uso das atribuições
 
 **Art. 1º** - Declarar Inapta a inscrição no CNPJ - Cadastro Nacional da Pessoa Jurídica, da empresa discriminada abaixo:
 
-<table>   <tr>    <td>    <p>Inscrição </p>    </td>    <td>    <p>Pessoa Jurídica </p>    </td>   </tr>   <tr>    <td>    <p>31.503.956/0001-30 </p>    </td>    <td>    <p>C P R PROJETOS INDUSTRIAIS    LTDA </p>    </td>   </tr>  </table>
+| Inscrição | Pessoa Jurídica |
+| --- | --- |
+| 31.503.956/0001-30 | C P R PROJETOS INDUSTRIAIS LTDA |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

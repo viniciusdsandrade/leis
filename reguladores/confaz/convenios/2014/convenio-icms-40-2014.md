@@ -33,7 +33,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>195</p> </td> <td> <p>Palivizumabe</p> </td> <td> <p>3002.10.29</p> </td> <td> <p>Palivizumabe 50 mg. - pó - liofilizado injetável ct frasco ampola vd inc + ampola diluente x 1 mL</p> </td> <td> <p>3002.10.29</p> </td> </tr></tbody></table>
+| 195 | Palivizumabe | 3002.10.29 | Palivizumabe 50 mg. - pó - liofilizado injetável ct frasco ampola vd inc + ampola diluente x 1 mL | 3002.10.29 |
+| --- | --- | --- | --- | --- |
 
 .”.
 
@@ -49,7 +50,8 @@ Na cláusula primeira do Convênio ICMS 40/14, de 31 de março de 2014, publicad
 
 “...
 
-<table><tbody><tr><td> <p>193</p> </td> <td> <p>Palivizomabe</p> </td> <td> <p>3002.10.29</p> </td> <td> <p>Palivizomabe 50 mg. - pó – liofilizado injetável ct frasco ampola vd inc + ampola diluente x 1 mL</p> </td> <td> <p>3002.10.29</p> </td> </tr></tbody></table>
+| 193 | Palivizomabe | 3002.10.29 | Palivizomabe 50 mg. - pó – liofilizado injetável ct frasco ampola vd inc + ampola diluente x 1 mL | 3002.10.29 |
+| --- | --- | --- | --- | --- |
 
 ...”,
 
@@ -57,7 +59,8 @@ Na cláusula primeira do Convênio ICMS 40/14, de 31 de março de 2014, publicad
 
 “...
 
-<table><tbody><tr><td> <p>195</p> </td> <td> <p>Palivizomabe</p> </td> <td> <p>3002.10.29</p> </td> <td> <p>Palivizomabe 50 mg. - pó – liofilizado injetável ct frasco ampola vd inc + ampola diluente x 1 mL</p> </td> <td> <p>3002.10.29</p> </td> </tr></tbody></table>
+| 195 | Palivizomabe | 3002.10.29 | Palivizomabe 50 mg. - pó – liofilizado injetável ct frasco ampola vd inc + ampola diluente x 1 mL | 3002.10.29 |
+| --- | --- | --- | --- | --- |
 
 ...”.
 

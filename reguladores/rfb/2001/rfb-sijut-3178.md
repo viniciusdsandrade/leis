@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3178/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3178/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3178"
-sha256_texto: "0b2feaffb98094864e67b92648e106ba37abceced5221866c0416771bb909bf8"
+sha256_texto: "08606e113ba30f0faa86cfb61f34bc14219e88b28cfcd94c2f01b8db17cd119b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 2, de 31 de janeiro de 2001
@@ -31,6 +31,13 @@ Dezembro/2000
 
 Moeda Cotação Compra R$ Cotação Venda R$ ----------------------------------------------------------- Dólar dos Estados Unidos 1,95460 1,95540 Franco Francês 0,280078 0,280771 Franco Suíço 1,20848 1,21093 Iene Japonês 0,017043 0,017082 Libra Esterlina 2,91851 2,92459 Marco Alemão 0,939341 0,941667 ---------------------------------------------------------
 
-<table>   <tr>    <td>    <p>Moeda</p>    </td>    <td>    <p>Cotação Compra R$</p>    </td>    <td>    <p>Cotação Venda R$</p>    </td>   </tr>   <tr>    <td>Dólar dos Estados Unidos</td>    <td>1,95460</td>    <td>1,95540</td>   </tr>   <tr>    <td>Franco Francês</td>    <td>0,280078</td>    <td>0,280771</td>   </tr>   <tr>    <td>Franco Suíço</td>    <td>1,20848</td>    <td>1,21093</td>   </tr>   <tr>    <td>Iene Japonês</td>    <td>0,017043</td>    <td>0,017082</td>   </tr>   <tr>    <td>Libra Esterlina</td>    <td>2,91851</td>    <td>2,92459</td>   </tr>   <tr>    <td>    <p>Marco Alemão</p>    </td>    <td>    <p>0,939341</p>    </td>    <td>    <p>0,941667</p>    </td>   </tr>  </table>
+| Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 1,95460 | 1,95540 |
+| Franco Francês | 0,280078 | 0,280771 |
+| Franco Suíço | 1,20848 | 1,21093 |
+| Iene Japonês | 0,017043 | 0,017082 |
+| Libra Esterlina | 2,91851 | 2,92459 |
+| Marco Alemão | 0,939341 | 0,941667 |
 
 JOSEFA MARIA COELHO MARQUES

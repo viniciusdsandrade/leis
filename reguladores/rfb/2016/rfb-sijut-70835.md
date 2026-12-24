@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70835/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70835/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70835"
-sha256_texto: "7ecfb51310e5ba70ed89c4c2df626d10b46c117717847d2d037e8288656689bf"
+sha256_texto: "8d91e5a79629bebae8dedc3cdad51499f0cfb6a6d165b1a7a066620a08288eaa"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/STM nº 12, de 7 de janeiro de 2016
@@ -37,4 +37,9 @@ Relação de Registros Especiais de Bebidas Cancelados
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td rowspan="2">  			<p>RE  			10103/</p>  		</td>  		<td rowspan="2">  			<p>Tipo  			Registro</p>  		</td>  		<td rowspan="2">  			<p>CNPJ</p>  		</td>  		<td rowspan="2">  			<p>Empresa</p>  		</td>  		<td colspan="2">  			<p>ADE  			Revogado</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº</p>  		</td>  		<td>  			<p>Data</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>051</p>  		</td>  		<td>  			<p>Engarrafador</p>  		</td>  		<td>  			<p>11.312.038/0001-16</p>  		</td>  		<td>  			<p>Rosecler  			Concari - ME</p>  		</td>  		<td>  			<p>34</p>  		</td>  		<td>  			<p>03/10/2012</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>038</p>  		</td>  		<td>  			<p>Engarrafador</p>  		</td>  		<td>  			<p>90.993.544/0001-94</p>  		</td>  		<td>  			<p>Irmãos  			Guerra e CIA  LTDA</p>  		</td>  		<td>  			<p>23</p>  		</td>  		<td>  			<p>11/05/2011</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td rowspan="2">RE 10103/</td><td rowspan="2">Tipo Registro</td><td rowspan="2">CNPJ</td><td rowspan="2">Empresa</td><td colspan="2">ADE Revogado</td></tr>
+<tr><td>Nº</td><td>Data</td></tr>
+<tr><td>051</td><td>Engarrafador</td><td>11.312.038/0001-16</td><td>Rosecler Concari - ME</td><td>34</td><td>03/10/2012</td></tr>
+<tr><td>038</td><td>Engarrafador</td><td>90.993.544/0001-94</td><td>Irmãos Guerra e CIA LTDA</td><td>23</td><td>11/05/2011</td></tr>
+</table>

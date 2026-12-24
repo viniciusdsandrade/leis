@@ -31,7 +31,8 @@ C O N V Ê N I O
 
 “
 
-<table><tr><td>      <p>               75        </p><p></p>                  </td>     <td>      <p>                        Sirolimus                              </p><p></p>                  </td>     <td>      <p>                        2933.39.99                              </p><p></p>                  </td>     <td>      <p>                        Sirolimus - Solução oral 1mg/mg    por ml e Drágeas 1 e 2 mg                              </p><p></p>                  </td>     <td>      <p>                        3003.90.69 / 3004.90.59                              </p><p></p>                  </td>    </tr></table>
+| 75 | Sirolimus | 2933.39.99 | Sirolimus - Solução oral 1mg/mg por ml e Drágeas 1 e 2 mg | 3003.90.69 / 3004.90.59 |
+| --- | --- | --- | --- | --- |
 
 ”.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72478/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72478/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72478"
-sha256_texto: "a4ac98671a8784a9984ecff06426efa82835ae3917f1ae904357d5d71bb1984b"
+sha256_texto: "d2e8f5652f3a4f1d08bcb6179813e57c80d87d66793d985438e2965e7e8feb48"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 45, de 23 de março de 2016
@@ -27,7 +27,10 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial   			</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Total  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHISKY  			CLASSIC LADDIE   			</p>  		</td>  		<td>  			<p>200  			cx com 6 garrafas de 700 ml</p>  		</td>  		<td>  			<p>1.200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHISKY  			PORT CHARLOTTE</p>  		</td>  		<td>  			<p>200  			cx com 6 garrafas de 700 ml</p>  		</td>  		<td>  			<p>1.200</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Total de Unidades |
+| --- | --- | --- |
+| WHISKY CLASSIC LADDIE | 200 cx com 6 garrafas de 700 ml | 1.200 |
+| WHISKY PORT CHARLOTTE | 200 cx com 6 garrafas de 700 ml | 1.200 |
 
 **Art. 2º** - O presente Ato Declaratórios Executivo entra em vigor na data de sua publicação.
 

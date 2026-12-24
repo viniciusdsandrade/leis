@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66357/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66357/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66357"
-sha256_texto: "e07058d76a31848308245915b653c7a8451c99a0e9ddc6bd5962c20c2904a8af"
+sha256_texto: "af9d6818cdf76cd22892932d454762181a3dd870e64b3edaa685f62afcd6ba5a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VCA nº 36, de 17 de julho de 2015
@@ -25,7 +25,12 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM VITÓRIA DA CONQUISTA/BA, 
 
 **Art. 1º** Nulos, por vícios, os atos de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) das seguintes entidades:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial</p>  		</td>  		<td>  			<p>Número  			de Inscrição no CNPJ</p>  		</td>  		<td>  			<p>Data  			de Efeito</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Área  			Verde Carvão Vegetal LTDA - EPP</p>  		</td>  		<td>  			<p>13.634.097/0001-36</p>  		</td>  		<td>  			<p>06/05/2011</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chama  			Quente Empacotadora de Carvão LTDA - EPP</p>  		</td>  		<td>  			<p>13.799.914/0001-06</p>  		</td>  		<td>  			<p>17/05/2011</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>G.  			Passos Comércio Atacadista de Madeira e Derivados LTDA - ME</p>  		</td>  		<td>  			<p>07.644.160/0001-12</p>  		</td>  		<td>  			<p>13/10/2005</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>G.  			Passos Comércio Atacadista de Madeira e Derivados LTDA - ME</p>  		</td>  		<td>  			<p>07.644.160/0002-01  			  			</p>  		</td>  		<td>  			<p>11/01/2010</p>  		</td>  	</tr>  </table>
+| Nome Empresarial | Número de Inscrição no CNPJ | Data de Efeito |
+| --- | --- | --- |
+| Área Verde Carvão Vegetal LTDA - EPP | 13.634.097/0001-36 | 06/05/2011 |
+| Chama Quente Empacotadora de Carvão LTDA - EPP | 13.799.914/0001-06 | 17/05/2011 |
+| G. Passos Comércio Atacadista de Madeira e Derivados LTDA - ME | 07.644.160/0001-12 | 13/10/2005 |
+| G. Passos Comércio Atacadista de Madeira e Derivados LTDA - ME | 07.644.160/0002-01 | 11/01/2010 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -29,4 +29,6 @@ MICHELINE SILVEIRA FORTE
 
 (Indeferimento Autorização de Curso EAD)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem</p></td>      <td rowspan="1" colspan="1"><p>Processo e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>IES (Código)</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Curso (Grau)</p></td>      <td rowspan="1" colspan="1"><p>Nº vagas totais anuais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201819611</p></td>      <td rowspan="1" colspan="1"><p></p><p>Universidade Positivo (1042)</p><p></p></td>      <td rowspan="1" colspan="1"><p>Centro de Estudos Superiores Positivo Ltda.</p><p>(CNPJ 78.791.712/0001-63)</p><p></p></td>      <td rowspan="1" colspan="1"><p>ENFERMAGEM</p><p>(Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>-</p><p></p></td>     </tr>    </tbody>   </table>
+| Nº de ordem | Processo e-MEC nº | IES (Código) | Mantenedora | Curso (Grau) | Nº vagas totais anuais |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 201819611 | Universidade Positivo (1042) | Centro de Estudos Superiores Positivo Ltda.<br>(CNPJ 78.791.712/0001-63) | ENFERMAGEM<br>(Bacharelado) | - |

@@ -27,4 +27,13 @@ CLAUDIO SECCHIN
 
 ## ANEXO I — Modelos de Registradores Eletrônicos de Ponto
 
-<table><tr></tr><tr><td><p>Número de Registro MTE</p></td><td><p>Modelo</p></td></tr><tr><td><p>489</p></td><td><p>MD 0706 1</p></td></tr><tr><td><p>490</p></td><td><p>MD 0706 2</p></td></tr><tr><td><p>491</p></td><td><p>MD 0706 3</p></td></tr><tr><td><p>492</p></td><td><p>MD 0706 4</p></td></tr><tr><td><p>493</p></td><td><p>MD 0706 5</p></td></tr><tr><td><p>494</p></td><td><p>MD 0706 6</p></td></tr><tr><td><p>495</p></td><td><p>MD 0706 7</p></td></tr><tr><td><p>496</p></td><td><p>MD 0706 8</p></td></tr></table>
+| Número de Registro MTE | Modelo |
+| --- | --- |
+| 489 | MD 0706 1 |
+| 490 | MD 0706 2 |
+| 491 | MD 0706 3 |
+| 492 | MD 0706 4 |
+| 493 | MD 0706 5 |
+| 494 | MD 0706 6 |
+| 495 | MD 0706 7 |
+| 496 | MD 0706 8 |

@@ -27,7 +27,10 @@ O SECRETÁRIO DE DEFESA AGROPECUÁRIA, DO MINISTÉRIO DA AGRICULTURA, PECUÁRIA 
 
 Tabela 1: Parâmetros físico-químicos para soro de leite líquido e concentrado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos</p></td>      <td rowspan="1" colspan="1"><p>soro de leite (*)</p></td>      <td rowspan="1" colspan="1"><p>soro de leite ácido (*)</p></td>      <td rowspan="1" colspan="1"><p>soro de leite concentrado e soro de leite ácido concentrado (*)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>pH</p></td>      <td rowspan="1" colspan="1"><p>6 a 6,8</p></td>      <td rowspan="1" colspan="1"><p>Inferior a 6</p></td>      <td rowspan="1" colspan="1"><p>5,8 a 6,9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sólidos totais (g/100mL)</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 5<strong>(**)</strong></p></td>      <td rowspan="1" colspan="1"><p>Mínimo 5(**)</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 11</p></td>     </tr>    </tbody>   </table>
+| Requisitos | soro de leite (\*) | soro de leite ácido (\*) | soro de leite concentrado e soro de leite ácido concentrado (\*) |
+| --- | --- | --- | --- |
+| pH | 6 a 6,8 | Inferior a 6 | 5,8 a 6,9 |
+| Sólidos totais (g/100mL) | Mínimo 5**(\*\*)** | Mínimo 5(\*\*) | Mínimo 11 |
 
 (\*)Os requisitos físico-químicos que constam na Tabela 1 são válidos para os soros de leite e soros de leite concentrados, com redução de sais minerais e lactose.
 
@@ -35,11 +38,23 @@ Tabela 1: Parâmetros físico-químicos para soro de leite líquido e concentrad
 
 Tabela 2: Parâmetros Físico-Químicos para Soro de Leite em Pó.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos</p></td>      <td rowspan="1" colspan="1"><p>soro de leite em pó</p></td>      <td rowspan="1" colspan="1"><p>soro de leite ácido em pó</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lactose (g/100g)</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 61</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Proteína láctea (g/100g)</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 10</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Umidade (g/100g)</p></td>      <td rowspan="1" colspan="1"><p>Máximo 5,0</p></td>      <td rowspan="1" colspan="1"><p>Máximo 4,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas (g/100g)</p></td>      <td rowspan="1" colspan="1"><p>Máximo 9,5</p></td>      <td rowspan="1" colspan="1"><p>Máximo 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>pH solução a 10%</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 5,1</p></td>      <td rowspan="1" colspan="1"><p>Máximo 5,1</p></td>     </tr>    </tbody>   </table>
+| Requisitos | soro de leite em pó | soro de leite ácido em pó |
+| --- | --- | --- |
+| Lactose (g/100g) | Mínimo 61 | Mínimo 61 |
+| Proteína láctea (g/100g) | Mínimo 10 | Mínimo 7 |
+| Umidade (g/100g) | Máximo 5,0 | Máximo 4,5 |
+| Cinzas (g/100g) | Máximo 9,5 | Máximo 15 |
+| pH solução a 10% | Mínimo 5,1 | Máximo 5,1 |
 
 Tabela 3: Parâmetros físico-químicos do soro de leite em pó, parcialmente desmineralizado e soro de leite em pó desmineralizado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Requisitos</p></td>      <td rowspan="1" colspan="1"><p>soro de leite em pó parcialmente desmineralizado</p></td>      <td rowspan="1" colspan="1"><p>soro de leite em pó desmineralizado</p></td>      <td rowspan="1" colspan="1"><p>soro de leite em pó parcialmente delactosado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lactose (g/100g)</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 61</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 61</p></td>      <td rowspan="1" colspan="1"><p>Máximo 60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Proteína láctea (g/100g)</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 10</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 7</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Umidade (g/100g)</p></td>      <td rowspan="1" colspan="1"><p>Máximo 4</p></td>      <td rowspan="1" colspan="1"><p>Máximo 4,5</p></td>      <td rowspan="1" colspan="1"><p>Máximo 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas (g/100g)</p></td>      <td rowspan="1" colspan="1"><p>1,5 a 7</p></td>      <td rowspan="1" colspan="1"><p>Máximo 1,5</p></td>      <td rowspan="1" colspan="1"><p>Máximo 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>pH solução a 10%</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 5,1</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 5,1</p></td>      <td rowspan="1" colspan="1"><p>Mínimo 5,1</p></td>     </tr>    </tbody>   </table>
+| Requisitos | soro de leite em pó parcialmente desmineralizado | soro de leite em pó desmineralizado | soro de leite em pó parcialmente delactosado |
+| --- | --- | --- | --- |
+| Lactose (g/100g) | Mínimo 61 | Mínimo 61 | Máximo 60 |
+| Proteína láctea (g/100g) | Mínimo 10 | Mínimo 7 | Mínimo 18 |
+| Umidade (g/100g) | Máximo 4 | Máximo 4,5 | Máximo 5 |
+| Cinzas (g/100g) | 1,5 a 7 | Máximo 1,5 | Máximo 22 |
+| pH solução a 10% | Mínimo 5,1 | Mínimo 5,1 | Mínimo 5,1 |
 
 Nota: No caso do soro de leite em pó que sofrer a redução de minerais e lactose, devem ser atendidos os parâmetros físico-químicos do soro de leite em pó parcialmente delactosado." (NR).
 

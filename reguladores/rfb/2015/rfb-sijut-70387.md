@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70387/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70387/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70387"
-sha256_texto: "77a04877fd158d3246c0f1c5f9d3eea4ef8c9047fa9316b83941b6e8ecf3b2c6"
+sha256_texto: "7957129e50c5fa6a6c6a1db6cad897df59df67b1300212f5177ffa7f09cf8162"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 35, de 10 de dezembro de 2015
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO-SP, no uso da atribui
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF  				Nº</p>  			</td>  			<td>  				<p>CONTRIBUINTE</p>  			</td>  			<td>  				<p>PROCESSO  				Nº</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>238.420.338-00</p>  			</td>  			<td>  				<p>ANTONIO  				PASQUAL PEREIRA</p>  			</td>  			<td>  				<p>10840.723941/2015-71</p>  			</td>  		</tr>  	</table>
+| CPF Nº | CONTRIBUINTE | PROCESSO Nº |
+| --- | --- | --- |
+| 238.420.338-00 | ANTONIO PASQUAL PEREIRA | 10840.723941/2015-71 |
 
 **Art. 2º.** Este Ato Declaratório entra em vigor na data de sua publicação.
 

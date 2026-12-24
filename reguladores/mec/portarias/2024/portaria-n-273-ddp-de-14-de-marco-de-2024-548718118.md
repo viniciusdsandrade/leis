@@ -31,7 +31,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CLARA MARTINS DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>8,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LAÍS DUARTE CORRÊA</p></td>      <td rowspan="1" colspan="1"><p>8,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>NALA AYALEN SANCHEZ CARAVACA</p></td>      <td rowspan="1" colspan="1"><p>7,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>BETINA AHLERT</p></td>      <td rowspan="1" colspan="1"><p>7,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>JONAZ GIL BARCELOS</p></td>      <td rowspan="1" colspan="1"><p>7,27</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | CLARA MARTINS DO NASCIMENTO | 8,15 |
+| 2º | LAÍS DUARTE CORRÊA | 8,11 |
+| 3º | NALA AYALEN SANCHEZ CARAVACA | 7,92 |
+| 4º | BETINA AHLERT | 7,84 |
+| 5º | JONAZ GIL BARCELOS | 7,27 |
 
 Lista de Pessoas com Deficiência:
 
@@ -39,6 +45,8 @@ NÃO HOUVE CANDIDATO INSCRITO
 
 Lista de Pessoas Negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CLARA MARTINS DO NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>8,15</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | CLARA MARTINS DO NASCIMENTO | 8,15 |
 
 CARLA CERDOTE DA SILVA

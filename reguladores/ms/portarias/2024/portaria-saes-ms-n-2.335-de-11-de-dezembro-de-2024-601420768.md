@@ -37,7 +37,15 @@ INCREMENTO FINANCEIRO SNT CORAÇÃO NÍVEL C: 24.63
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Universidade Federal da Bahia - Hospital Ana Nery</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Nº do SNT: 2 03 13 BA 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 15.180.714/0001-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 0003875</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - endereço: Rua Saldanha Marinho, s/n, Bairro: Caixa d'água, Salvador/BA,CEP: 40.320-010.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Universidade Federal da Bahia - Hospital Ana Nery
+
+II - Nº do SNT: 2 03 13 BA 04
+
+III - CNPJ: 15.180.714/0001-04
+
+IV - CNES: 0003875
+
+V - endereço: Rua Saldanha Marinho, s/n, Bairro: Caixa d'água, Salvador/BA,CEP: 40.320-010.
 
 **Art. 2º** Fica classificado, no Incremento Financeiro do Sistema Nacional de Transplantes, no âmbito do Sistema Único de Saúde - SUS, o serviço de transplante do estabelecimento de saúde a seguir identificado:
 
@@ -45,7 +53,15 @@ INCREMENTO FINANCEIRO SNT RIM NÍVEL B: 24.47
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Empresa Brasileira de Serviços Hospitalares HC UFPE - Hospital das Clínicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Nº do SNT: 2 01 98 PE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 15.126.437/0016-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 0000396</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - endereço: Avenida Professor Moraes Rego, nº 1235, Bairro: Cidade Universitária, Recife/PE, CEP: 50.740-900.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Empresa Brasileira de Serviços Hospitalares HC UFPE - Hospital das Clínicas
+
+II - Nº do SNT: 2 01 98 PE 01
+
+III - CNPJ: 15.126.437/0016-20
+
+IV - CNES: 0000396
+
+V - endereço: Avenida Professor Moraes Rego, nº 1235, Bairro: Cidade Universitária, Recife/PE, CEP: 50.740-900.
 
 **Art. 3º** As classificações concedidas aos serviços de transplante por meio desta Portaria estão em conformidade com o art. 9º, parágrafo único, da Portaria GM/MS nº 1.262, de 12 de setembro de 2023, e possuem validade por prazo indeterminado.
 

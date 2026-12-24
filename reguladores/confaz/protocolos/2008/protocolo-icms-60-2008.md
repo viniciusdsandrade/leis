@@ -29,7 +29,11 @@ Os Estados do Espírito Santo e Minas Gerais , neste ato representados pelos seu
 
 “
 
-<table><tr><td>     <p>             3       </p><p></p>               </td>    <td>     <p>             ARCELORMITTAL    BRASIL S/A       </p><p></p>               </td>    <td>     <p>             17.469.701/0032-73       </p><p></p>               </td>    <td>     <p>             567.09400707-29       </p><p></p>               </td>   </tr><tr><td>     <p>             4       </p><p></p>               </td>    <td>     <p>             ARCELORMITTAL    BRASIL S/A       </p><p></p>               </td>    <td>     <p>             17.469.701/0034-35       </p><p></p>               </td>    <td>     <p>             367.09400703-33       </p><p></p>               </td>   </tr><tr><td>     <p>             5       </p><p></p>               </td>    <td>     <p>             ARCELORMITTAL    BRASIL S/A       </p><p></p>               </td>    <td>     <p>             17.469.701/0066-12       </p><p></p>               </td>    <td>     <p>             362.09400713-72       </p><p></p>               </td>   </tr><tr><td>     <p>             6       </p><p></p>               </td>    <td>     <p>             ARCELORMITTAL    INOX BRASIL S/A       </p><p></p>               </td>    <td>     <p>             33.390.170/0013-12       </p><p></p>               </td>    <td>     <p>             687.013342-0352       </p><p></p>               </td>   </tr></table>
+| 3 | ARCELORMITTAL BRASIL S/A | 17.469.701/0032-73 | 567.09400707-29 |
+| --- | --- | --- | --- |
+| 4 | ARCELORMITTAL BRASIL S/A | 17.469.701/0034-35 | 367.09400703-33 |
+| 5 | ARCELORMITTAL BRASIL S/A | 17.469.701/0066-12 | 362.09400713-72 |
+| 6 | ARCELORMITTAL INOX BRASIL S/A | 33.390.170/0013-12 | 687.013342-0352 |
 
 ”.
 

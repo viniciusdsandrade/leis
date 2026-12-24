@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5041/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5041/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5041"
-sha256_texto: "69ceacde4d74bf595eeb2039ff58676f25248fcc19d1f90f74d9bb542ca48ae2"
+sha256_texto: "2dd1310a7cd3fd843cbf0159bbdf6f5f76879537185761dde389642536f4a3e3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 60, de 13 de novembro de 2001
@@ -31,4 +31,34 @@ ANEXO ÚNICO
 
 Nome do veículo: Eurovan Versão: passageiros Capacidade de transporte: 11 (onze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão (diesel ou semidiesel) Cilindradas: 2.370cm3 Marca: VW Fabricante: Volkswagen AG (Alemanha) Ano/modelo: 2002 Nome do veículo: Caravelle Versão: passageiros Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão (diesel ou semidiesel) Cilindradas: 2.370cm3 Marca: VW Fabricante: Volkswagen AG (Alemanha) Ano/modelo: 2002
 
-<table>   <tr>    <td>    <p>Nome do veículo: Eurovan<br>    Versão: passageiros<br>    Capacidade de transporte: 11 (onze) pessoas sentadas, incluindo o condutor<br>    Tipo de Ignição: por compressão (diesel ou semidiesel)<br>    Cilindradas: 2.370cm³<br>    Marca: VW<br>    Fabricante: Volkswagen AG (Alemanha)<br>    Ano/modelo: 2002</p>    </td>   </tr>   <tr>    <td>    <p>Nome do veículo: Caravelle<br>    Versão: passageiros <br>    Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o    condutor <br>    Tipo de Ignição: por compressão (diesel ou semidiesel)<br>    Cilindradas: 2.370cm³ <br>    Marca: VW <br>    Fabricante: Volkswagen AG (Alemanha)<br>    Ano/modelo: 2002</p>    </td>   </tr>  </table>
+Nome do veículo: Eurovan
+
+Versão: passageiros
+
+Capacidade de transporte: 11 (onze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão (diesel ou semidiesel)
+
+Cilindradas: 2.370cm³
+
+Marca: VW
+
+Fabricante: Volkswagen AG (Alemanha)
+
+Ano/modelo: 2002
+
+Nome do veículo: Caravelle
+
+Versão: passageiros
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão (diesel ou semidiesel)
+
+Cilindradas: 2.370cm³
+
+Marca: VW
+
+Fabricante: Volkswagen AG (Alemanha)
+
+Ano/modelo: 2002

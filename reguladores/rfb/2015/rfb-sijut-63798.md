@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63798/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63798/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63798"
-sha256_texto: "b85193b7d9046c3b9c21835491ab33247c44013fcdc1ac5e42a81eace589b471"
+sha256_texto: "69f660cbfab5196a8d670e1f753f779ea930295926d635c491bf3c96c1ee02c5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 42, de 5 de maio de 2015
@@ -25,7 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 **Art. 1º** Habilitar a pessoa jurídica abaixo identificada no Regime Especial de Tributação do Programa Nacional de Banda Larga para Implantação de Redes de Telecomunicações (REPNBL-Redes) instituído pelos arts. 28 a 33 da Lei nº 12.715, de 2012.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: Algar Multimídia S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			04.622.116/0001-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto: Projeto “Modernização DWDM 100G”</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Autorização do Projeto: Portaria nº  			1.287, de 19 de março de 2015, do Departamento de  			Indústria, Ciência e Tecnologia do Ministério  			das Comunicações, publicada no DOU de 27 de março  			de 2015, seção 1, pág. 78.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado do Projeto: 05/02/2015 a 10/12/2015.</p>  		</td>  	</tr>  </table>
+Nome Empresarial: Algar Multimídia S/A
+
+CNPJ: 04.622.116/0001-13
+
+Nome do Projeto: Projeto “Modernização DWDM 100G”
+
+Nº da Portaria de Autorização do Projeto: Portaria nº 1.287, de 19 de março de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 27 de março de 2015, seção 1, pág. 78.
+
+Prazo Estimado do Projeto: 05/02/2015 a 10/12/2015.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

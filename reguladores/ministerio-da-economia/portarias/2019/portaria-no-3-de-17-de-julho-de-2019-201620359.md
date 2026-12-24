@@ -25,7 +25,9 @@ Considerando a necessidade de organizar a classificação orçamentária por fon
 
 **Art. 1º** Alterar a nomenclatura da seguinte fonte de recursos constante no Anexo à Portaria SOF no1, de 19 de fevereiro de 2001:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>62</p></td><td><p>Recursos da União Decorrentes da Alienação de Bens e Direitos do Patrimônio Público</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 62 | Recursos da União Decorrentes da Alienação de Bens e Direitos do Patrimônio Público |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, operando efeitos retroativos às receitas arrecadadas a partir de 1º de janeiro de 2019.
 

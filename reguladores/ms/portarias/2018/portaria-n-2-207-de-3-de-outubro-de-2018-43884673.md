@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir descrito, como Unidade de Atenção Especializada em Alta Complexidade em Oftalmologia - Centro de Referência em Oftalmologia:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>ESTABELECIMENTO/GESTÃO/Município/Estado</p></td></tr><tr><td><p>02.108.023/0003-01</p></td><td><p>6415407</p></td><td><p>CLINICA ESCOLA DA FCM - CESED CENTRO DE ENSINO SUPERIOR E DESENVOLVIMENTO LTDA - Gestão Municipal/Campina Grande/PB</p></td></tr></table>
+| CNPJ | CNES | ESTABELECIMENTO/GESTÃO/Município/Estado |
+| --- | --- | --- |
+| 02.108.023/0003-01 | 6415407 | CLINICA ESCOLA DA FCM - CESED CENTRO DE ENSINO SUPERIOR E DESENVOLVIMENTO LTDA - Gestão Municipal/Campina Grande/PB |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 2.102.173,77 (dois milhões cento e dois mil cento e setenta e três reais e setenta e sete centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado da Paraíba e Município de Campina Grande.
 

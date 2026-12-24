@@ -23,11 +23,25 @@ CONSIDERANDO a necessidade de suprir dotações orçamentárias, resolve:
 
 **Art. 1º** - Fica aberto o crédito adicional suplementar no valor de R$ 90.500,00 (noventa mil e quinhentos reais) para as seguintes dotações orçamentárias em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.005</p></td>      <td rowspan="1" colspan="1"><p>FÉRIAS</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.014</p></td>      <td rowspan="1" colspan="1"><p>JOVENS APRENDIZES</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>COTA PARTE</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.032</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE ENERGIA ELÉTRICA</p></td>      <td rowspan="1" colspan="1"><p>11.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC. BENS MÓVEIS, MÁQ E EQUIP.</p></td>      <td rowspan="1" colspan="1"><p>7.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.015</p></td>      <td rowspan="1" colspan="1"><p>GÊNEROS DE ALIMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.040</p></td>      <td rowspan="1" colspan="1"><p>PUBLICAÇÕES TÉCNICAS</p></td>      <td rowspan="1" colspan="1"><p>7.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>90.500,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.1.01.01.005 | FÉRIAS | 30.000,00 |
+| 6.3.1.3.02.01.014 | JOVENS APRENDIZES | 5.000,00 |
+| 6.3.1.6.01.02.001 | COTA PARTE | 30.000,00 |
+| 6.3.1.3.02.01.032 | SERVIÇOS DE ENERGIA ELÉTRICA | 11.000,00 |
+| 6.3.1.3.02.01.026 | LOC. BENS MÓVEIS, MÁQ E EQUIP. | 7.000,00 |
+| 6.3.1.3.01.01.015 | GÊNEROS DE ALIMENTAÇÃO | 500,00 |
+| 6.3.1.3.02.01.040 | PUBLICAÇÕES TÉCNICAS | 7.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 90.500,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação parcial das seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANULAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.003</p></td>      <td rowspan="1" colspan="1"><p>PLANO DE SAÚDE</p></td>      <td rowspan="1" colspan="1"><p>70.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.002</p></td>      <td rowspan="1" colspan="1"><p>PROG.ALIMENT. TRABALHADOR-PAT</p></td>      <td rowspan="1" colspan="1"><p>10.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>90.500,00</p></td>     </tr>    </tbody>   </table>
+| RUBRICA | DESCRIÇÃO | ANULAÇÃO |
+| --- | --- | --- |
+| 6.3.1.1.01.03.003 | PLANO DE SAÚDE | 70.000,00 |
+| 6.3.1.3.02.01.022 | DEMAIS SERVIÇOS PROFISSIONAIS | 10.000,00 |
+| 6.3.1.1.01.03.002 | PROG.ALIMENT. TRABALHADOR-PAT | 10.500,00 |
+|  | TOTAL ANULAÇÃO | 90.500,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

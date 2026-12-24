@@ -25,7 +25,9 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda do Estado do Cear
 
 **Art. 1º** O item 31 fica acrescido ao Anexo Único do Ato COTEPE/ICMS nº 36, de 30 de junho de 2021, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>41704775000125</p></td>      <td rowspan="1" colspan="1"><p>070029857</p></td>      <td rowspan="1" colspan="1"><p>REFINARIA DE MUCURIPE S.A.</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- |
+| 31 | CE | 41704775000125 | 070029857 | REFINARIA DE MUCURIPE S.A. |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

@@ -37,6 +37,31 @@ FERNANDO MAURO BARBOSA DE OLIVEIRA JUNIOR
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>A - Quantitativo e remuneração de cargos em comissão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargos em comissão</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCDPU - 7</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCDPU - 6</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCDPU - 5</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCDPU - 4</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCDPU - 3</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCDPU - 2</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCDPU - 1</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">A - Quantitativo e remuneração de cargos em comissão</td></tr>
+<tr><td>Cargos em comissão</td><td>Quantidade</td></tr>
+<tr><td>CCDPU - 7</td><td></td></tr>
+<tr><td>CCDPU - 6</td><td></td></tr>
+<tr><td>CCDPU - 5</td><td></td></tr>
+<tr><td>CCDPU - 4</td><td>7</td></tr>
+<tr><td>CCDPU - 3</td><td>2</td></tr>
+<tr><td>CCDPU - 2</td><td>1</td></tr>
+<tr><td>CCDPU - 1</td><td>5</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>B - Quantitativo e remuneração de funções de confiança</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funções de Confiança</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCPU - 10 (65% da CCDPU 7)</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCPU - 9 (65% da CCDPU 6)</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCPU - 8 (65% da CCDPU 5)</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCPU - 7 (65% da CCDPU 4)</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCPU - 6 (65% da CCDPU 3)</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCPU - 5 (65% da CCDPU 2)</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCPU - 4 (65% da CCDPU 1)</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCPU - 3</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCPU - 2</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCPU - 1</p></td>      <td rowspan="1" colspan="1"><p>147</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">B - Quantitativo e remuneração de funções de confiança</td></tr>
+<tr><td>Funções de Confiança</td><td>Quantidade</td></tr>
+<tr><td>FCPU - 10 (65% da CCDPU 7)</td><td>7</td></tr>
+<tr><td>FCPU - 9 (65% da CCDPU 6)</td><td>4</td></tr>
+<tr><td>FCPU - 8 (65% da CCDPU 5)</td><td>13</td></tr>
+<tr><td>FCPU - 7 (65% da CCDPU 4)</td><td>15</td></tr>
+<tr><td>FCPU - 6 (65% da CCDPU 3)</td><td>24</td></tr>
+<tr><td>FCPU - 5 (65% da CCDPU 2)</td><td>57</td></tr>
+<tr><td>FCPU - 4 (65% da CCDPU 1)</td><td>27</td></tr>
+<tr><td>FCPU - 3</td><td>19</td></tr>
+<tr><td>FCPU - 2</td><td>25</td></tr>
+<tr><td>FCPU - 1</td><td>147</td></tr>
+</table>

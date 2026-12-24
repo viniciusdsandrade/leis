@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51258/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51258/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51258"
-sha256_texto: "342bc4d542873c23bbf82af4adb374703f62ac27c564520d4bb04e4db1b4ac2b"
+sha256_texto: "1f2c082b4287e28b741ed4aa9d28c408e57876eac2ae22f16bc076629e0d31a6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 3, de 26 de março de 2014
@@ -25,7 +25,18 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo nº</p>    </td>   </tr>   <tr>    <td>    <p>ADRIANO DE ARAUJO</p>    </td>    <td>    <p>091.285.119-80</p>    </td>    <td>    <p>10909.720129/2014-71</p>    </td>   </tr>   <tr>    <td>    <p>ALEXANDRE GOMES E SILVA</p>    </td>    <td>    <p>041.634.039-30</p>    </td>    <td>    <p>10909.720357/2014-41</p>    </td>   </tr>   <tr>    <td>    <p>BRUNO ESPÍNDOLA DA SILVA</p>    </td>    <td>    <p>084.336.069-05</p>    </td>    <td>    <p>10909.722815/2013-04</p>    </td>   </tr>   <tr>    <td>    <p>CARLOS KOLLER</p>    </td>    <td>    <p>060.179.399-47</p>    </td>    <td>    <p>10909.720360/2014-65</p>    </td>   </tr>   <tr>    <td>    <p>CAROLINE SARAIVA DA SILVEIRA</p>    </td>    <td>    <p>060.237.559-25</p>    </td>    <td>    <p>10909.720358/2014-96</p>    </td>   </tr>   <tr>    <td>    <p>FHELIPE DOS SANTOS DA SILVA</p>    </td>    <td>    <p>086.193.639-64</p>    </td>    <td>    <p>10909.720373/2014-34</p>    </td>   </tr>   <tr>    <td>    <p>GABRIEL LEAL</p>    </td>    <td>    <p>058.876.129-08</p>    </td>    <td>    <p>10909.720579/2014-64</p>    </td>   </tr>   <tr>    <td>    <p>LUCINÉIA MARTINS DIAS</p>    </td>    <td>    <p>082.364.169-41</p>    </td>    <td>    <p>10909.723214/2013-19</p>    </td>   </tr>   <tr>    <td>    <p>MATHEUS RICARDO MACHADO</p>    </td>    <td>    <p>101.359.469-05</p>    </td>    <td>    <p>10909.720387/2014-58</p>    </td>   </tr>   <tr>    <td>    <p>RÚBIA FERNANDA DE SOUZA</p>    </td>    <td>    <p>080.245.909-99</p>    </td>    <td>    <p>10909.720372/2014-90</p>    </td>   </tr>  </table>
+| NOME | CPF | Processo nº |
+| --- | --- | --- |
+| ADRIANO DE ARAUJO | 091.285.119-80 | 10909.720129/2014-71 |
+| ALEXANDRE GOMES E SILVA | 041.634.039-30 | 10909.720357/2014-41 |
+| BRUNO ESPÍNDOLA DA SILVA | 084.336.069-05 | 10909.722815/2013-04 |
+| CARLOS KOLLER | 060.179.399-47 | 10909.720360/2014-65 |
+| CAROLINE SARAIVA DA SILVEIRA | 060.237.559-25 | 10909.720358/2014-96 |
+| FHELIPE DOS SANTOS DA SILVA | 086.193.639-64 | 10909.720373/2014-34 |
+| GABRIEL LEAL | 058.876.129-08 | 10909.720579/2014-64 |
+| LUCINÉIA MARTINS DIAS | 082.364.169-41 | 10909.723214/2013-19 |
+| MATHEUS RICARDO MACHADO | 101.359.469-05 | 10909.720387/2014-58 |
+| RÚBIA FERNANDA DE SOUZA | 080.245.909-99 | 10909.720372/2014-90 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados, também deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

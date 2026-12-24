@@ -21,7 +21,9 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observad
 
 **Art. 1º** Fica outorgada autorização ao TV SUBAE LTDA, pessoa jurídica inscrita no CNPJ sob o nº 13.884.226/0001-44, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, em caráter primário e com tecnologia digital, utilizando a capacidade ociosa no Programa Digitaliza Brasil, nas localidades indicadas na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CANAL DIGITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>TEOFILÂNDIA</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CANAL DIGITAL |
+| --- | --- | --- |
+| BA | TEOFILÂNDIA | 45 |
 
 **Art. 2º** A autorização ora outorgada tem caráter precário e tem por objetivo a retransmissão dos sinais provenientes da TV SUBAE LTDA, pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 13.884.226/0001-44, cuja outorga foi deferida por meio do do Decreto nº 91824, de 23 de outubro de 1985, publicado no Diário Oficial da União de 24 de outubro de 1985, para execução do serviço no município de Feira de Santana, estado da Bahia.
 

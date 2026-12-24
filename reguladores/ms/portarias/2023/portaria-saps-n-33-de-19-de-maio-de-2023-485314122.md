@@ -29,4 +29,6 @@ FELIPE PROENÇO DE OLIVEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000015692/2018-59</p></td>      <td rowspan="1" colspan="1"><p>XXX.571.211.XX</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO ARRUDA VAARELA</p></td>      <td rowspan="1" colspan="1"><p>2101225</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>BACABAL</p></td>      <td rowspan="1" colspan="1"><p>24/05/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000015692/2018-59 | XXX.571.211.XX | RODRIGO ARRUDA VAARELA | 2101225 | MA | BACABAL | 24/05/2023 |

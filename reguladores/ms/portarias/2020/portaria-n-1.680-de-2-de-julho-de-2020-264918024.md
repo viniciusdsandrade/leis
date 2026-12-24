@@ -47,4 +47,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>ES</p></td><td><p>320000</p></td><td><p>GUARAPARI</p></td><td><p>HOSPITAL FRANCISCO DE ASSIS</p></td><td><p>7557523</p></td><td><p>ESTADUAL</p></td><td><p>121085</p></td><td><p>UTI PEDIÁTRICA TIPO II</p></td><td><p>26.03 - UTI II PEDIÁTRICA</p></td><td><p>2</p></td><td><p>2</p></td><td><p>R$ 279.572,48</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ES | 320000 | GUARAPARI | HOSPITAL FRANCISCO DE ASSIS | 7557523 | ESTADUAL | 121085 | UTI PEDIÁTRICA TIPO II | 26.03 - UTI II PEDIÁTRICA | 2 | 2 | R$ 279.572,48 |

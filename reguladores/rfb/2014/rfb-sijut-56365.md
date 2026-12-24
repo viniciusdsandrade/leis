@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56365/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56365/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56365"
-sha256_texto: "6f508c5a4d50303409590b0a53f61f25f3cc2d9d8ff06be07e168e7772fbe262"
+sha256_texto: "58a3f49911a414e4bd556406810b351db4f307c8dee351a12d11b859bc1bc669"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/PPA nº 14, de 17 de setembro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM PONTA PORÃ/MS, no u
 
 **Art. 1º** - Autorizar os procedimentos diferenciados aplicados à admissão temporária na hipótese prevista no inciso I, do caput do art. 2º da Instrução Normativa RFB 1361/13, quando o local da primeira entrada dos bens no País for o município de Ponta Porã/MS, nos termos do art. 48 Instrução Normativa RFB 1361, de 21 de Maio de 2013, enfatizando-se que o órgão solicitante, Federação Paranaense de Motociclismo, CNPJ 76.659.572/0001-49 , ficará responsável pelo cumprimento das exigências e formalidades estabelecidas na Instrução Normativa citada.
 
-<table>  			<col>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>Piloto</p>  				</td>  				<td>  					<p>Dados  					do Veículo</p>  				</td>  				<td>  					<p>Data  					do Evento</p>  				</td>  				<td>  					<p>Local  					do Evento</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>PAULO  					EDUARDO ROSSATO</p>  				</td>  				<td>  					<p>Moto  					KX 450 f Chassi: JKAKXGFC2EA026920</p>  				</td>  				<td>  					<p>20/09/2014  					e 21/09/2014</p>  				</td>  				<td>  					<p>Nova  					Aurora/PR</p>  				</td>  			</tr>  		</table>
+| Piloto | Dados do Veículo | Data do Evento | Local do Evento |
+| --- | --- | --- | --- |
+| PAULO EDUARDO ROSSATO | Moto KX 450 f Chassi: JKAKXGFC2EA026920 | 20/09/2014 e 21/09/2014 | Nova Aurora/PR |
 
 Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -27,11 +27,22 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>LIDER AUTOMAÇÃO LTDA ME</p> </td> <td> <p> </p> <p>11.345.254/0001-68</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1352016, nome: LiderPDV, versão: 5.0.0.0, código MD5:</p> <p>313B66613AE325525B4CE73C9604425C</p> <p>* FRENTE</p> </td> </tr><tr><td> <p> </p> <p>MAIVON INFORMATICA LTDA</p> </td> <td> <p> </p> <p>03.353.914/0001-24</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1262016, nome: MI1, versão: 02.03, código MD5: A3FAA43D3F4F540A9189A82D66ED2498 * MI1</p> </td> </tr><tr><td> <p> </p> <p>J A RODRIGUES PORTO</p> </td> <td> <p> </p> <p>03.703.802/0001-56</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0952016R1, nome: GERCOMWIN, versão: 3.6, código MD5:</p> <p>296B8475207688F70F10B3ABFE36A081 *GERCOMWIN</p> </td> </tr><tr><td> <p> </p> <p>EC5 INFORMÁTICA LTDA</p> </td> <td> <p> </p> <p>09.178.730/0001-51</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1502016, nome: EC5, versão: 13.040101W, código MD5:</p> <p>3571FF3873F2C60734A5EE745CDDAD9A *EC5APP</p> </td> </tr><tr><td> <p> </p> <p>EC5 INFORMÁTICA LTDA</p> </td> <td> <p> </p> <p>09.178.730/0001-51</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1512016, nome: EC5, versão: 13.040101L, código MD5:</p> <p>A026FDF509B6FE16298B0529065AFA48 *EC5PDV</p> </td> </tr><tr><td> <p> </p> <p>DIA BRASIL SOCIEDADE LTDA</p> </td> <td> <p> </p> <p>03.476.811/0001-51</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1452016, nome: DIAPOS, versão: 02.03, código MD5:</p> <p>DC6FFB8A497F7E196FCCEE0E617C90C2 *VENTAS</p> </td> </tr><tr><td> <p> </p> <p>DESTINFORM SISTEMAS S/S LTDA</p> </td> <td> <p> </p> <p>57.719.601/0001-76</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1412016, nome: MWFRENTE, versão: 2.4.0.0, código MD5:</p> <p>8C456B100B49CABDAC972A5837D9EAD4 *MWFRENTE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LIDER AUTOMAÇÃO LTDA ME | 11.345.254/0001-68 | Laudo de Análise Funcional PAF-ECF número: POL1352016, nome: LiderPDV, versão: 5.0.0.0, código MD5:<br>313B66613AE325525B4CE73C9604425C<br>\* FRENTE |
+| MAIVON INFORMATICA LTDA | 03.353.914/0001-24 | Laudo de Análise Funcional PAF-ECF número: POL1262016, nome: MI1, versão: 02.03, código MD5: A3FAA43D3F4F540A9189A82D66ED2498 \* MI1 |
+| J A RODRIGUES PORTO | 03.703.802/0001-56 | Laudo de Análise Funcional PAF-ECF número: POL0952016R1, nome: GERCOMWIN, versão: 3.6, código MD5:<br>296B8475207688F70F10B3ABFE36A081 \*GERCOMWIN |
+| EC5 INFORMÁTICA LTDA | 09.178.730/0001-51 | Laudo de Análise Funcional PAF-ECF número: POL1502016, nome: EC5, versão: 13.040101W, código MD5:<br>3571FF3873F2C60734A5EE745CDDAD9A \*EC5APP |
+| EC5 INFORMÁTICA LTDA | 09.178.730/0001-51 | Laudo de Análise Funcional PAF-ECF número: POL1512016, nome: EC5, versão: 13.040101L, código MD5:<br>A026FDF509B6FE16298B0529065AFA48 \*EC5PDV |
+| DIA BRASIL SOCIEDADE LTDA | 03.476.811/0001-51 | Laudo de Análise Funcional PAF-ECF número: POL1452016, nome: DIAPOS, versão: 02.03, código MD5:<br>DC6FFB8A497F7E196FCCEE0E617C90C2 \*VENTAS |
+| DESTINFORM SISTEMAS S/S LTDA | 57.719.601/0001-76 | Laudo de Análise Funcional PAF-ECF número: POL1412016, nome: MWFRENTE, versão: 2.4.0.0, código MD5:<br>8C456B100B49CABDAC972A5837D9EAD4 \*MWFRENTE |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>HOS SISTEMAS DE INFORMÁTICA LTDA</p> <p> </p> </td> <td> <p> </p> <p>00.115.150/0001-40</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PRS0162016, nome:</p> <p>MERCHFARMA_FC,versão: 5.3000.0.0, código MD5:</p> <p>ee90600cc7fc06e5bf2ac62b0214013a *MercFarma_FC</p> </td> </tr><tr><td> <p> </p> <p>CERVANTES TECNOLOGIA LTDA - ME</p> <p> </p> </td> <td> <p> </p> <p>08.833.101/0001-55</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PRS0172016, nome: Link PAF, versão: 1.0.0.290, código MD5: 4c93ea55a1e95d0a892b8218a719d1af</p> <p>*Link Paf</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| HOS SISTEMAS DE INFORMÁTICA LTDA | 00.115.150/0001-40 | Laudo de Análise Funcional PAF-ECF número: PRS0162016, nome:<br>MERCHFARMA\_FC,versão: 5.3000.0.0, código MD5:<br>ee90600cc7fc06e5bf2ac62b0214013a \*MercFarma\_FC |
+| CERVANTES TECNOLOGIA LTDA - ME | 08.833.101/0001-55 | Laudo de Análise Funcional PAF-ECF número: PRS0172016, nome: Link PAF, versão: 1.0.0.290, código MD5: 4c93ea55a1e95d0a892b8218a719d1af<br>\*Link Paf |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64413/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64413/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64413"
-sha256_texto: "347b6a1a2638fa789e8dfc591218b24a0407af78b5def8673b65875ce60d19f5"
+sha256_texto: "277ae488062110433c2f7a69e9669d8ad771f645cb3588df78b8d9f656354118"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/POA nº 95, de 21 de maio de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE/RS, no uso das atribuiç
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000 – inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000 –, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de 01 de junho de 2015, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>Nº  			do PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>91.887.091/0001-84</p>  		</td>  		<td>  			<p>PAULINO  			PIONER &amp; CIA LTDA – ME</p>  		</td>  		<td>  			<p>11012-000.450/2010-60</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | Nº do PROCESSO |
+| --- | --- | --- |
+| 91.887.091/0001-84 | PAULINO PIONER &amp; CIA LTDA – ME | 11012-000.450/2010-60 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -185,10 +185,63 @@ Secretário de Defesa Agropecuária
 
 ANO DA SAFRA \_\_\_\_\_\_\_\_\_\_\_\_
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Nome do produtor/Empresa:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Endereço:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Município:</p></td>      <td rowspan="1" colspan="1"><p>CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CNPJ/CPF:</p></td>      <td rowspan="1" colspan="1"><p>UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Código da Unidade de Produção n°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Inscrição no RENASEM n°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Após inspeção realizada na unidade de produção anteriormente codificada, declaro que a detecção de plantas</p><p>sintomáticas para Cancro Europeu deu-se de forma:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( ) Positiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( ) Negativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Caso for positivo preencher os dados a seguir:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lote</p></td>      <td rowspan="1" colspan="2"><p>Espécie</p></td>      <td rowspan="1" colspan="1"><p>Representatividade do lote</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Dados do Responsável Técnico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>      <td rowspan="1" colspan="2"><p>CREA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Habilitação n°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Local e Data:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Assinatura e carimbo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Nome do produtor/Empresa:</td></tr>
+<tr><td colspan="4">Endereço:</td></tr>
+<tr><td colspan="3">Município:</td><td>CEP:</td></tr>
+<tr><td colspan="3">CNPJ/CPF:</td><td>UF:</td></tr>
+<tr><td colspan="4">Código da Unidade de Produção n°</td></tr>
+<tr><td colspan="4">Inscrição no RENASEM n°</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">Após inspeção realizada na unidade de produção anteriormente codificada, declaro que a detecção de plantas<br>sintomáticas para Cancro Europeu deu-se de forma:</td></tr>
+<tr><td colspan="4">( ) Positiva</td></tr>
+<tr><td colspan="4">( ) Negativa</td></tr>
+<tr><td colspan="4">Caso for positivo preencher os dados a seguir:</td></tr>
+<tr><td>Lote</td><td colspan="2">Espécie</td><td>Representatividade do lote</td></tr>
+<tr><td></td><td colspan="2"></td><td></td></tr>
+<tr><td></td><td colspan="2"></td><td></td></tr>
+<tr><td></td><td colspan="2"></td><td></td></tr>
+<tr><td></td><td colspan="2"></td><td></td></tr>
+<tr><td></td><td colspan="2"></td><td></td></tr>
+<tr><td></td><td colspan="2"></td><td></td></tr>
+<tr><td colspan="4">Dados do Responsável Técnico</td></tr>
+<tr><td colspan="2">Nome:</td><td colspan="2">CREA:</td></tr>
+<tr><td colspan="4">Habilitação n°</td></tr>
+<tr><td colspan="4">Local e Data:</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">Assinatura e carimbo:</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ## ANEXO II — DECLARAÇÃO DA SITUAÇÃO DO CANCRO EUROPEU NO POMAR
 
 ANO DA SAFRA: \_\_\_\_\_\_\_\_\_\_\_\_
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Nome do Produtor / Empresa:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Endereço:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Município:</p></td>      <td rowspan="1" colspan="2"><p>CEP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CNPJ/CPF:</p></td>      <td rowspan="1" colspan="2"><p>UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Código da Unidade de Produção n°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Coordenadas Geográficas: S ; W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Área (Ha):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Após inspeção realizada na unidade de produção acima relacionada, declaro que a detecção de plantas sintomáticas para Cancro Curopeu deu-se de forma:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>( ) Positiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>( ) Negativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Plano de Amostragem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação da Quadra /nº de plantas</p></td>      <td rowspan="1" colspan="1"><p>Data de Amostragem</p></td>      <td rowspan="1" colspan="1"><p>N° Plantas/Amostra (n)</p></td>      <td rowspan="1" colspan="2"><p>N° Plantas com sintomas (i)</p></td>      <td rowspan="1" colspan="1"><p>% Plantas com sintomas (100x i/n)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Caso for positivo preencher os dados a seguir:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação da Quadra</p></td>      <td rowspan="1" colspan="1"><p>Espécie</p></td>      <td rowspan="1" colspan="1"><p>Cultivar</p></td>      <td rowspan="1" colspan="2"><p>Idade</p></td>      <td rowspan="1" colspan="1"><p>Origem das Mudas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Dados do Responsável Técnico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Nome:</p></td>      <td rowspan="1" colspan="2"><p>CREA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Habilitação n°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Local e Data:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Assinatura e carimbo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Nome do Produtor / Empresa:</td></tr>
+<tr><td colspan="6">Endereço:</td></tr>
+<tr><td colspan="4">Município:</td><td colspan="2">CEP:</td></tr>
+<tr><td colspan="4">CNPJ/CPF:</td><td colspan="2">UF:</td></tr>
+<tr><td colspan="6">Código da Unidade de Produção n°</td></tr>
+<tr><td colspan="6">Coordenadas Geográficas: S ; W</td></tr>
+<tr><td colspan="6">Área (Ha):</td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="6">Após inspeção realizada na unidade de produção acima relacionada, declaro que a detecção de plantas sintomáticas para Cancro Curopeu deu-se de forma:</td></tr>
+<tr><td colspan="6">( ) Positiva</td></tr>
+<tr><td colspan="6">( ) Negativa</td></tr>
+<tr><td colspan="6">Plano de Amostragem</td></tr>
+<tr><td>Identificação da Quadra /nº de plantas</td><td>Data de Amostragem</td><td>N° Plantas/Amostra (n)</td><td colspan="2">N° Plantas com sintomas (i)</td><td>% Plantas com sintomas (100x i/n)</td></tr>
+<tr><td></td><td></td><td></td><td colspan="2"></td><td></td></tr>
+<tr><td colspan="6">Caso for positivo preencher os dados a seguir:</td></tr>
+<tr><td>Identificação da Quadra</td><td>Espécie</td><td>Cultivar</td><td colspan="2">Idade</td><td>Origem das Mudas</td></tr>
+<tr><td></td><td></td><td></td><td colspan="2"></td><td></td></tr>
+<tr><td colspan="6">Dados do Responsável Técnico</td></tr>
+<tr><td colspan="4">Nome:</td><td colspan="2">CREA:</td></tr>
+<tr><td colspan="6">Habilitação n°</td></tr>
+<tr><td colspan="6">Local e Data:</td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td colspan="6">Assinatura e carimbo:</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

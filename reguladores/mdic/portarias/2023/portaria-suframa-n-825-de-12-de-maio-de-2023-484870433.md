@@ -27,7 +27,9 @@ CONSIDERANDO que foram esgotadas todas as providências para que a empresa se pr
 
 **Art. 1º** Suspender, por 90 (noventa) dias, com base no § 4º, art. 27 da Resolução CAS nº 71/2016, os incentivos fiscais concedidos à linha do produto abaixo listado, da empresa FABRIL INDÚSTRIA E COMÉRCIO DE FITAS E LIXAS EIRELI, beneficiária do incentivo previsto no § 4º, art. 7º do Decreto-Lei nº 288, de 28 de fevereiro de 1967, que se encontra inadimplente frente as obrigações em investimentos em Pesquisa, Desenvolvimento e Inovação, previstos nos arts. 4º e 5º da Portaria Interministerial MDIC/MCTI nº 18, de 27 de abril de 2020 - Ano-Calendário 2019.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO SUFRAMA / DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DOCUMENTO APROBATÓRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0399/FITA ADESIVA</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 911, de 23 de novembro de 2021</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO SUFRAMA / DESCRIÇÃO | DOCUMENTO APROBATÓRIO |
+| --- | --- |
+| 0399/FITA ADESIVA | Portaria nº 911, de 23 de novembro de 2021 |
 
 **Art. 2º** A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS.
 

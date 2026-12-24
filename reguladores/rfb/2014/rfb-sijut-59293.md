@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59293/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59293/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59293"
-sha256_texto: "d56a4eb6e06a310867fd64301a4edc2f289e5335989afe87d5992d57c8a196b9"
+sha256_texto: "1edeb095b8be14c443c74bad014da44f5860c6b52bf658a9241fbdfbfb0a52b0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 48, de 9 de dezembro de 2014
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTO ANDRÉ-SP, no uso das atribuiç
 
 **Art. 1º** Cancelado o número do Registro Especial do estabelecimento abaixo indicado, na atividade de Usuário – UP 08114/00098 concedido pelo ADE nº 032/2010.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>INTERESSADO:</p>  		</td>  		<td>  			<p>ENYL  			XAVIER DE MENDONÇA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CPF/CNPJ:</p>  		</td>  		<td>  			<p>10.661.263/0001-03</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENDEREÇO:</p>  		</td>  		<td>  			<p>RUA  			CARMINE PERRELA, 58 – BAIRRO MAUÁ   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>CEP:  			09580-620 — SÃO CAETANO DO SUL – SP</p>  		</td>  	</tr>  </table>
+| INTERESSADO: | ENYL XAVIER DE MENDONÇA - ME |
+| --- | --- |
+| CPF/CNPJ: | 10.661.263/0001-03 |
+| ENDEREÇO: | RUA CARMINE PERRELA, 58 – BAIRRO MAUÁ |
+|  | CEP: 09580-620 — SÃO CAETANO DO SUL – SP |
 
 **Art. 2º** Fica vedada a concessão de novo Registro Especial, pelo prazo de 5 (cinco) anos-calendário, ao estabelecimento supracitado, conforme artigo 7º, § 4º da Instrução Normativa RFB nº 976, de 7 de dezembro de 2009.
 

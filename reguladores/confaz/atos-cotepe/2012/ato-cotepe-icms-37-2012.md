@@ -25,11 +25,17 @@ Altera o Anexo Único do Ato Cotepe ICMS 10/08, que relaciona as empresas presta
 
 **Art. 1º** Passam a vigorar com a seguinte redação os itens 15 e 33 do Anexo Único do Ato COTEPE ICMS 10/08 , de 23 de abril de 2008:
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      CNPJ DA MATRIZ     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      15     </p>    </td>    <td>     <p>      CLARO S.A.     </p>    </td>    <td>     <p>      40.432.544/0001-47     </p>    </td>    <td>     <p>      São Paulo – SP     </p>    </td>    <td>     <p>             SMP    - AL, CE, PB, PE, PI, RN, SP, RJ, ES, RS, BA, SE, PR, SC, MG, AM, AP, PA, MA,    RR, AC, GO, MS, MT, RO, TO, DF                              </p><p></p>               </td>   </tr><tr><td>     <p>      33     </p>    </td>    <td>     <p>      global crossing comunicações do brasil ltda.     </p>    </td>    <td>     <p>      72.843.212/0001-41     </p>    </td>    <td>     <p>      São Paulo – SP     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)       </p><p></p>               </td>   </tr></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | Área de Atuação |
+| --- | --- | --- | --- | --- |
+| 15 | CLARO S.A. | 40.432.544/0001-47 | São Paulo – SP | SMP - AL, CE, PB, PE, PI, RN, SP, RJ, ES, RS, BA, SE, PR, SC, MG, AM, AP, PA, MA, RR, AC, GO, MS, MT, RO, TO, DF |
+| 33 | global crossing comunicações do brasil ltda. | 72.843.212/0001-41 | São Paulo – SP | Todo o território nacional (STFC Local, LDN, LDI) |
 
 **Art. 2º** Ficam acrescidos os itens 115 e 116 ao Anexo Único do Ato COTEPE ICMS 10/08, com a seguinte redação:
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      CNPJ DA MATRIZ     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      115     </p>    </td>    <td>     <p>      AVA TELECOMUNICAÇÕES LTDA.     </p>    </td>    <td>     <p>      14.052.580/0001-75     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)       </p><p></p>               </td>   </tr><tr><td>     <p>      116     </p>    </td>    <td>     <p>      DESKTOP SIGMANET COMUNICAÇÃO MULTIMÍDIA LTDA.     </p>    </td>    <td>     <p>      08.170.849/0001-15     </p>    </td>    <td>     <p>      Campinas – SP     </p>    </td>    <td>     <p>             Área de    numeração 19 (STFC Local, LDN e LDI)       </p><p></p>               </td>   </tr></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | Área de Atuação |
+| --- | --- | --- | --- | --- |
+| 115 | AVA TELECOMUNICAÇÕES LTDA. | 14.052.580/0001-75 | São Paulo - SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 116 | DESKTOP SIGMANET COMUNICAÇÃO MULTIMÍDIA LTDA. | 08.170.849/0001-15 | Campinas – SP | Área de numeração 19 (STFC Local, LDN e LDI) |
 
 **Art. 3 º.** Ficam convalidados os procedimentos adotados, no período de 30 de novembro de 2010 até o inicio de vigência deste ato, pela empresa Global Crossing Comunicações do Brasil Ltda em conformidade com a alteração procedida no item 33 do Ato COTEPE ICMS 10/08.
 

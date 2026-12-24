@@ -23,7 +23,9 @@ O DIRETOR DE PORTOS E COSTAS, no uso das atribuições que lhe são conferidas p
 
 Art. 1oDispensar da obrigatoriedade do Serviço de Praticagem, no período diurno, a embarcação empregada na navegação de apoio marítimo, abaixo listada, comandada pelo Capitão de Cabotagem ANDRE LUIS BARBOSA DA SILVA GROSSI (CIR: 381P2002009025), com arqueação bruta (AB) acima de 3.000 e menor ou igual a 5.000, que atende ao preconizado no inciso 5, da alínea c, do item 0404 das Normas da Autoridade Marítima para o Serviço da Praticagem - NORMAM-12/DPC (1a Revisão):
 
-<table><tr></tr><tr><td><p>NOME DA EMBARCAÇÃO</p></td><td><p>NÚMERO DE INSCRIÇÃO</p></td><td><p>LOCAL DE INSCRIÇÃO</p></td><td><p>PORTO DE OPERAÇÃO AUTORIZADO</p></td></tr><tr><td><p>SKANDI CHIEFTAIN</p></td><td><p>381E005879</p></td><td><p>Capitania dos Portos do Rio de Janeiro</p></td><td><p>Açu (RJ)</p></td></tr></table>
+| NOME DA EMBARCAÇÃO | NÚMERO DE INSCRIÇÃO | LOCAL DE INSCRIÇÃO | PORTO DE OPERAÇÃO AUTORIZADO |
+| --- | --- | --- | --- |
+| SKANDI CHIEFTAIN | 381E005879 | Capitania dos Portos do Rio de Janeiro | Açu (RJ) |
 
 Art. 2oA dispensa da obrigatoriedade do Serviço de Praticagem está limitada ao porto mencionado, no período diurno, devendo ser respeitadas as restrições operacionais e características do respectivo porto.
 

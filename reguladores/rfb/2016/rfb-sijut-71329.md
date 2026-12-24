@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71329/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71329/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71329"
-sha256_texto: "fa3f1e97562657e744652b5734c23f3eb115bc1b08d69df9efab7d4d02ec1e2a"
+sha256_texto: "3859ad73a1d226ea9a801d667543708f2929d9dd7a3dc40432371fdc1bc92d0d"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/BVT nº 3, de 19 de janeiro de 2016
@@ -27,7 +27,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BOA VISTA, Estado de Roraima, no uso 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMISSÃO  			MUNICIPAL DO MOBRAL</p>  		</td>  		<td>  			<p>05.951.728/0001-12</p>  		</td>  		<td>  			<p>10245.721.067/2015-57</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DEPARTAMENTO  			RODOVIÁRIO MUNICIPAL</p>  		</td>  		<td>  			<p>05.943.816/0001-72</p>  		</td>  		<td>  			<p>10245.721.066/2015-11</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| COMISSÃO MUNICIPAL DO MOBRAL | 05.951.728/0001-12 | 10245.721.067/2015-57 |
+| DEPARTAMENTO RODOVIÁRIO MUNICIPAL | 05.943.816/0001-72 | 10245.721.066/2015-11 |
 
 **Art. 2º.** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação, produzindo seus efeitos retroativos à data de assinatura do mesmo.
 

@@ -53,10 +53,16 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>OPÇÃO ATUAL DA HABILITAÇÃO</p></td><td><p>NOVA OPÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO ATUAL</p></td><td><p>NOVO CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ACRÉSCIMO (R$) ANO</p></td></tr><tr><td><p>291005</p></td><td><p>BA</p></td><td><p>Dias d'Ávila</p></td><td><p>7922000</p></td><td><p>MUNICIPAL</p></td><td><p>17160</p></td><td><p>2.529/GM/MS, de 22/11/2016</p></td><td><p>UPA 24h Porte I</p><p>Opção III</p></td><td><p>UPA 24h Opção IV</p></td><td><p>82.41 - UPA 24h Nova - Habilitada Opção III</p></td><td><p>82.68 - UPA 24H NOVA OPÇÃO IV</p></td><td><p>444.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | PORTARIA DE HABILITAÇÃO | OPÇÃO ATUAL DA HABILITAÇÃO | NOVA OPÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO ATUAL | NOVO CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ACRÉSCIMO (R$) ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 291005 | BA | Dias d'Ávila | 7922000 | MUNICIPAL | 17160 | 2.529/GM/MS, de 22/11/2016 | UPA 24h Porte I<br>Opção III | UPA 24h Opção IV | 82.41 - UPA 24h Nova - Habilitada Opção III | 82.68 - UPA 24H NOVA OPÇÃO IV | 444.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº</p><p>PROPOSTA</p><p>SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO (R$) ANO</p></td></tr><tr><td><p>291005</p></td><td><p>BA</p></td><td><p>Dias d'Ávila</p></td><td><p>7922000</p></td><td><p>MUNICIPAL</p></td><td><p>17396</p></td><td><p>Opção IV</p></td><td><p>82.58 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO IV</p></td><td><p>1.176.000,00</p></td></tr><tr><td><p>293135</p></td><td></td><td><p>Teixeira de Freitas</p></td><td><p>7964145</p></td><td></td><td><p>44773</p></td><td><p>Opção V</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO V</p></td><td><p>1.500.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.676.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº<br>PROPOSTA<br>SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO (R$) ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 291005 | BA | Dias d'Ávila | 7922000 | MUNICIPAL | 17396 | Opção IV | 82.58 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO IV | 1.176.000,00 |
+| 293135 |  | Teixeira de Freitas | 7964145 |  | 44773 | Opção V | 82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO V | 1.500.000,00 |
+| TOTAL | 2.676.000,00 |  |  |  |  |  |  |  |
 
 Republicada por ter saído, no Diário Oficial da União nº 183, de 20 de setembro de 2019, Seção 1, página 71, com incorreções no original

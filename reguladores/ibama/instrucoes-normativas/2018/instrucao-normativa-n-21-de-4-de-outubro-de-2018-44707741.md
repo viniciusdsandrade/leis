@@ -71,6 +71,329 @@ Presidente do Ibama
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Nome científico</p></td><td><p>Nome Comum</p></td><td><p>Controle</p></td></tr><tr><td><p>Acanthastrea echinata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acanthastrea rotundoflora</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acanthella cavernosa</p></td><td><p>ESPONJA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Acropora abrolhoensis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora aculeus</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora austera</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora carduus</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora caroliniana</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora cerealis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora cytherea</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora desalwii</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora digitifera</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora echinata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora florida</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora gemmifera</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora hoeksemai</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora horrida</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora humilis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora hyacinthus</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora loripes</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora microphthalma</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora millepora</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora monticulosa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora muricata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora nasuta</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora robusta</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora sarmentosa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora squarrosa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora subulata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora suharsonoi</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora tenuis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora valida</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Acropora yongei</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Actinia equina</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Actinia spp.</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Actinodendron plumosum</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Actinodiscus cardinalis</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Actinodiscus malaccensis</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Actinodiscus marmoratus</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Actinodiscus mutabilis/ Stephanogonia mutabila</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Actinodiscus striata</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Actinodiscus striatus</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Alcyonium fulvum</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Alveopora gigas</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Alveopora spongiosa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Amplexidiscus fenestrafer</p></td><td><p>ANEMONA ORELHA DE ELEFANTE</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Anemonia spp.</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Anneissia bennetti</p></td><td><p>LIRIO DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Anthoplexaura dimorpha</p></td><td><p>GORGONIA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Antillogorgia elisabethae</p></td><td><p>PLUMA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Aplysia parvula</p></td><td><p>LESMA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Aslia pygmaea</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Astropecten polyacanthus</p></td><td><p>ESTRELA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Astropecten polyacanthus phragmorus</p></td><td><p>ESTRELA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Australogyra zelli</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Bartholomea annulata</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Baseodiscus delineatus</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Berghia verrucicornis</p></td><td><p>NUDIBRANQUIO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Bispira monroi</p></td><td><p>POLIQUETA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Blastomussa merleti</p></td><td><p>CORAL ABACAXI</p></td><td><p>CITES</p></td></tr><tr><td><p>Blastomussa wellsi</p></td><td><p>CORAL PEDREGOSO</p></td><td><p>CITES</p></td></tr><tr><td><p>Briareum asbestinum</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Briareum violaceum</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Camachoaglaja sabina</p></td><td><p>MOLUSCA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Capnella imbricata</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Carotalcyon sagamianum</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Cassiopea andromeda</p></td><td><p>MEDUSA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Catalaphyllia jardinei</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Caulastraea curvata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Caulastraea echinulata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Caulastraea furcata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Caulastraea tumida</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Cavernularia obesa</p></td><td><p>PLUMA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Cerianthus mortenseni</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Chalinula molitba</p></td><td><p>ESPONJA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Chelidonura hirundinina</p></td><td><p>LESMA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Choriaster granulatus</p></td><td><p>ESTRELA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Chromodoris lochi</p></td><td><p>LESMA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Cladiella arborea</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Cladiella australis</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Clarkcomanthus alternans</p></td><td><p>LIRIO DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Clavularia inflata</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Clavularia notanda</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Clavularia viridis</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Clibanarius sp.</p></td><td><p>CARANGUEJO EREMITA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Coelogorgia palmosa</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Colochirus robustus</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Cornularia cornucopiae</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Cryptodendrum adhaesivum</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Ctenoides scaber</p></td><td><p>MOLUSCO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Cucumaria miniata</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Cynarina lacrymalis</p></td><td><p>CORAL PEDREGOSO</p></td><td><p>CITES</p></td></tr><tr><td><p>Cyphastrea serailia</p></td><td><p>CORAL PEDREGOSO</p></td><td><p>CITES</p></td></tr><tr><td><p>Dendronephthya mirabilis</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Dendronephthya rubeola</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Diadema africanum</p></td><td><p>OURIÇO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Diadema savignyi</p></td><td><p>OURIÇO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Diadema setosum</p></td><td><p>OURIÇO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Diodogorgia nodulifela</p></td><td><p>GORGONIA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Diploastrea heliopora</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Dipsastraea pallida</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Dipsastraea speciosa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Dipsastraea veroni</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Discosoma fowleri</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Discossoma coeruleus ou Dicossoma coeruleus</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Distichopora violacea</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Doriprismatica atromarginata</p></td><td><p>LESMA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Echinaster echinophorus</p></td><td><p>ESTRELA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Echinaster luzonicus</p></td><td><p>ESTRELA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Echinaster sepositus</p></td><td><p>ESTRELA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Echinophyllia aspera</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Echinophyllia orpheensis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Echinopora lamellosa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Echinothrix calamaris</p></td><td><p>OURIÇO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Echinothrix diadema</p></td><td><p>OURIÇO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Eguchipsammia fistula</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Elysia crispata</p></td><td><p>LESMA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Elysia ornata</p></td><td><p>LESMA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Entacmaea quadricolor</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Epizoanthus couchii</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Epizoanthus incrustatus</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Eucidaris spp.</p></td><td><p>OURIÇO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Eugorgia rubens</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Euphyllia ancora</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Euphyllia cristata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Euphyllia divisa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Euphyllia glabrescens</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Euphyllia paradivisa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Favites abdita</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Favites chinensis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Favites pentagona</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Favites valenciennesi</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Felimida neona ou Felimida clenchi</p></td><td><p>NUDIBRANQUIO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Filograna implexa</p></td><td><p>ANELIDA MARINHA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Flabellina affins</p></td><td><p>MOLUSCO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Fromia milleporella</p></td><td><p>ESTRELA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Fungia fungites</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Galaxea astreata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Galaxea fascicularis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Goniastrea pectinata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Goniastrea retiformis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Goniopora fruticosa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Goniopora lobata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Goniopora pedunculata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Goniopora stokesi</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Gorgonia aenea</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Gorgonia abies</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Halichondria japonica</p></td><td><p>ESPONJA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Haliclona cinerea</p></td><td><p>ESPONJA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Haliotis tuberculata</p></td><td><p>ABALONE</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Haliotis tuberculata coccinea</p></td><td><p>ABALONE</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Haliotis tuberculata lamellosa</p></td><td><p>ABALONE</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Haliotis tuberculata tuberculata</p></td><td><p>ABALONE</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Hapalochlaena maculosa</p></td><td><p>POLVO DE ANEIS AZUL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Heliofungia actiniformis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Heliopora coerulea</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Hemiocnus insolens</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Herpolitha limax</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Heteractis aurora</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Heteractis crispa</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Heteractis magnifica</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Heteractis malu</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Heterocentrotus mamillatus</p></td><td><p>OURIÇO DE LAPIS</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Hexabranchus morsomus</p></td><td><p>LESMA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Hexabranchus sanguineus</p></td><td><p>LESMA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Himerometra bartschi</p></td><td><p>CREMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Holothuria floridana</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Holothuria atra</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Holothuria edulis</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Holothuria pervicax</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Holothuria tubulosa</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Hydnophora exesa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Hydnophora microconos</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Hydnophora rigida</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Hydrozoanthus gracilis</p></td><td><p>HEXACORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Ianthella flabelliformis</p></td><td><p>ESPONJA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Icilogorgia spp.</p></td><td><p>GORGONIA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Iconaster longimanus</p></td><td><p>ESTRELA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Klyxum simplex</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Klyxum spp</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Lemnalia africana</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Lepas anatifera</p></td><td><p>BIVALVE</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Leptoseris solida</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr></table>
+| Nome científico | Nome Comum | Controle |
+| --- | --- | --- |
+| Acanthastrea echinata | CORAL | CITES |
+| Acanthastrea rotundoflora | CORAL | CITES |
+| Acanthella cavernosa | ESPONJA | NÃO CITES |
+| Acropora abrolhoensis | CORAL | CITES |
+| Acropora aculeus | CORAL | CITES |
+| Acropora austera | CORAL | CITES |
+| Acropora carduus | CORAL | CITES |
+| Acropora caroliniana | CORAL | CITES |
+| Acropora cerealis | CORAL | CITES |
+| Acropora cytherea | CORAL | CITES |
+| Acropora desalwii | CORAL | CITES |
+| Acropora digitifera | CORAL | CITES |
+| Acropora echinata | CORAL | CITES |
+| Acropora florida | CORAL | CITES |
+| Acropora gemmifera | CORAL | CITES |
+| Acropora hoeksemai | CORAL | CITES |
+| Acropora horrida | CORAL | CITES |
+| Acropora humilis | CORAL | CITES |
+| Acropora hyacinthus | CORAL | CITES |
+| Acropora loripes | CORAL | CITES |
+| Acropora microphthalma | CORAL | CITES |
+| Acropora millepora | CORAL | CITES |
+| Acropora monticulosa | CORAL | CITES |
+| Acropora muricata | CORAL | CITES |
+| Acropora nasuta | CORAL | CITES |
+| Acropora robusta | CORAL | CITES |
+| Acropora sarmentosa | CORAL | CITES |
+| Acropora squarrosa | CORAL | CITES |
+| Acropora subulata | CORAL | CITES |
+| Acropora suharsonoi | CORAL | CITES |
+| Acropora tenuis | CORAL | CITES |
+| Acropora valida | CORAL | CITES |
+| Acropora yongei | CORAL | CITES |
+| Actinia equina | ANEMONA | NÃO CITES |
+| Actinia spp. | ANEMONA | NÃO CITES |
+| Actinodendron plumosum | ANEMONA | NÃO CITES |
+| Actinodiscus cardinalis | ANEMONA | NÃO CITES |
+| Actinodiscus malaccensis | ANEMONA | NÃO CITES |
+| Actinodiscus marmoratus | ANEMONA | NÃO CITES |
+| Actinodiscus mutabilis/ Stephanogonia mutabila | ANEMONA | NÃO CITES |
+| Actinodiscus striata | ANEMONA | NÃO CITES |
+| Actinodiscus striatus | ANEMONA | NÃO CITES |
+| Alcyonium fulvum | ANEMONA | NÃO CITES |
+| Alveopora gigas | CORAL | CITES |
+| Alveopora spongiosa | CORAL | CITES |
+| Amplexidiscus fenestrafer | ANEMONA ORELHA DE ELEFANTE | NÃO CITES |
+| Anemonia spp. | ANEMONA | NÃO CITES |
+| Anneissia bennetti | LIRIO DO MAR | NÃO CITES |
+| Anthoplexaura dimorpha | GORGONIA | NÃO CITES |
+| Antillogorgia elisabethae | PLUMA DO MAR | NÃO CITES |
+| Aplysia parvula | LESMA DO MAR | NÃO CITES |
+| Aslia pygmaea | PEPINO | NÃO CITES |
+| Astropecten polyacanthus | ESTRELA | NÃO CITES |
+| Astropecten polyacanthus phragmorus | ESTRELA | NÃO CITES |
+| Australogyra zelli | CORAL | CITES |
+| Bartholomea annulata | ANEMONA | NÃO CITES |
+| Baseodiscus delineatus | ANEMONA | NÃO CITES |
+| Berghia verrucicornis | NUDIBRANQUIO | NÃO CITES |
+| Bispira monroi | POLIQUETA | NÃO CITES |
+| Blastomussa merleti | CORAL ABACAXI | CITES |
+| Blastomussa wellsi | CORAL PEDREGOSO | CITES |
+| Briareum asbestinum | OCTOCORAL | NÃO CITES |
+| Briareum violaceum | OCTOCORAL | NÃO CITES |
+| Camachoaglaja sabina | MOLUSCA | NÃO CITES |
+| Capnella imbricata | OCTOCORAL | NÃO CITES |
+| Carotalcyon sagamianum | OCTOCORAL | NÃO CITES |
+| Cassiopea andromeda | MEDUSA | NÃO CITES |
+| Catalaphyllia jardinei | CORAL | CITES |
+| Caulastraea curvata | CORAL | CITES |
+| Caulastraea echinulata | CORAL | CITES |
+| Caulastraea furcata | CORAL | CITES |
+| Caulastraea tumida | CORAL | CITES |
+| Cavernularia obesa | PLUMA DO MAR | NÃO CITES |
+| Cerianthus mortenseni | ANEMONA | NÃO CITES |
+| Chalinula molitba | ESPONJA | NÃO CITES |
+| Chelidonura hirundinina | LESMA DO MAR | NÃO CITES |
+| Choriaster granulatus | ESTRELA | NÃO CITES |
+| Chromodoris lochi | LESMA DO MAR | NÃO CITES |
+| Cladiella arborea | OCTOCORAL | NÃO CITES |
+| Cladiella australis | OCTOCORAL | NÃO CITES |
+| Clarkcomanthus alternans | LIRIO DO MAR | NÃO CITES |
+| Clavularia inflata | OCTOCORAL | NÃO CITES |
+| Clavularia notanda | OCTOCORAL | NÃO CITES |
+| Clavularia viridis | OCTOCORAL | NÃO CITES |
+| Clibanarius sp. | CARANGUEJO EREMITA | NÃO CITES |
+| Coelogorgia palmosa | OCTOCORAL | NÃO CITES |
+| Colochirus robustus | PEPINO | NÃO CITES |
+| Cornularia cornucopiae | OCTOCORAL | NÃO CITES |
+| Cryptodendrum adhaesivum | ANEMONA | NÃO CITES |
+| Ctenoides scaber | MOLUSCO | NÃO CITES |
+| Cucumaria miniata | PEPINO | NÃO CITES |
+| Cynarina lacrymalis | CORAL PEDREGOSO | CITES |
+| Cyphastrea serailia | CORAL PEDREGOSO | CITES |
+| Dendronephthya mirabilis | OCTOCORAL | NÃO CITES |
+| Dendronephthya rubeola | OCTOCORAL | NÃO CITES |
+| Diadema africanum | OURIÇO | NÃO CITES |
+| Diadema savignyi | OURIÇO | NÃO CITES |
+| Diadema setosum | OURIÇO | NÃO CITES |
+| Diodogorgia nodulifela | GORGONIA | NÃO CITES |
+| Diploastrea heliopora | CORAL | CITES |
+| Dipsastraea pallida | CORAL | CITES |
+| Dipsastraea speciosa | CORAL | CITES |
+| Dipsastraea veroni | CORAL | CITES |
+| Discosoma fowleri | ANEMONA | NÃO CITES |
+| Discossoma coeruleus ou Dicossoma coeruleus | ANEMONA | NÃO CITES |
+| Distichopora violacea | CORAL | CITES |
+| Doriprismatica atromarginata | LESMA DO MAR | NÃO CITES |
+| Echinaster echinophorus | ESTRELA DO MAR | NÃO CITES |
+| Echinaster luzonicus | ESTRELA DO MAR | NÃO CITES |
+| Echinaster sepositus | ESTRELA DO MAR | NÃO CITES |
+| Echinophyllia aspera | CORAL | CITES |
+| Echinophyllia orpheensis | CORAL | CITES |
+| Echinopora lamellosa | CORAL | CITES |
+| Echinothrix calamaris | OURIÇO | NÃO CITES |
+| Echinothrix diadema | OURIÇO | NÃO CITES |
+| Eguchipsammia fistula | CORAL | CITES |
+| Elysia crispata | LESMA DO MAR | NÃO CITES |
+| Elysia ornata | LESMA DO MAR | NÃO CITES |
+| Entacmaea quadricolor | ANEMONA | NÃO CITES |
+| Epizoanthus couchii | ANEMONA | NÃO CITES |
+| Epizoanthus incrustatus | ANEMONA | NÃO CITES |
+| Eucidaris spp. | OURIÇO | NÃO CITES |
+| Eugorgia rubens | OCTOCORAL | NÃO CITES |
+| Euphyllia ancora | CORAL | CITES |
+| Euphyllia cristata | CORAL | CITES |
+| Euphyllia divisa | CORAL | CITES |
+| Euphyllia glabrescens | CORAL | CITES |
+| Euphyllia paradivisa | CORAL | CITES |
+| Favites abdita | CORAL | CITES |
+| Favites chinensis | CORAL | CITES |
+| Favites pentagona | CORAL | CITES |
+| Favites valenciennesi | CORAL | CITES |
+| Felimida neona ou Felimida clenchi | NUDIBRANQUIO | NÃO CITES |
+| Filograna implexa | ANELIDA MARINHA | NÃO CITES |
+| Flabellina affins | MOLUSCO | NÃO CITES |
+| Fromia milleporella | ESTRELA DO MAR | NÃO CITES |
+| Fungia fungites | CORAL | CITES |
+| Galaxea astreata | CORAL | CITES |
+| Galaxea fascicularis | CORAL | CITES |
+| Goniastrea pectinata | CORAL | CITES |
+| Goniastrea retiformis | CORAL | CITES |
+| Goniopora fruticosa | CORAL | CITES |
+| Goniopora lobata | CORAL | CITES |
+| Goniopora pedunculata | CORAL | CITES |
+| Goniopora stokesi | CORAL | CITES |
+| Gorgonia aenea | CORAL | CITES |
+| Gorgonia abies | CORAL | CITES |
+| Halichondria japonica | ESPONJA | NÃO CITES |
+| Haliclona cinerea | ESPONJA | NÃO CITES |
+| Haliotis tuberculata | ABALONE | NÃO CITES |
+| Haliotis tuberculata coccinea | ABALONE | NÃO CITES |
+| Haliotis tuberculata lamellosa | ABALONE | NÃO CITES |
+| Haliotis tuberculata tuberculata | ABALONE | NÃO CITES |
+| Hapalochlaena maculosa | POLVO DE ANEIS AZUL | NÃO CITES |
+| Heliofungia actiniformis | CORAL | CITES |
+| Heliopora coerulea | CORAL | CITES |
+| Hemiocnus insolens | PEPINO | NÃO CITES |
+| Herpolitha limax | CORAL | CITES |
+| Heteractis aurora | ANEMONA | NÃO CITES |
+| Heteractis crispa | ANEMONA | NÃO CITES |
+| Heteractis magnifica | ANEMONA | NÃO CITES |
+| Heteractis malu | ANEMONA | NÃO CITES |
+| Heterocentrotus mamillatus | OURIÇO DE LAPIS | NÃO CITES |
+| Hexabranchus morsomus | LESMA DO MAR | NÃO CITES |
+| Hexabranchus sanguineus | LESMA DO MAR | NÃO CITES |
+| Himerometra bartschi | CREMONA | NÃO CITES |
+| Holothuria floridana | PEPINO | NÃO CITES |
+| Holothuria atra | PEPINO | NÃO CITES |
+| Holothuria edulis | PEPINO | NÃO CITES |
+| Holothuria pervicax | PEPINO | NÃO CITES |
+| Holothuria tubulosa | PEPINO | NÃO CITES |
+| Hydnophora exesa | CORAL | CITES |
+| Hydnophora microconos | CORAL | CITES |
+| Hydnophora rigida | CORAL | CITES |
+| Hydrozoanthus gracilis | HEXACORAL | NÃO CITES |
+| Ianthella flabelliformis | ESPONJA | NÃO CITES |
+| Icilogorgia spp. | GORGONIA | NÃO CITES |
+| Iconaster longimanus | ESTRELA | NÃO CITES |
+| Klyxum simplex | OCTOCORAL | NÃO CITES |
+| Klyxum spp | OCTOCORAL | NÃO CITES |
+| Lemnalia africana | OCTOCORAL | NÃO CITES |
+| Lepas anatifera | BIVALVE | NÃO CITES |
+| Leptoseris solida | CORAL | CITES |
 
-<table><tr></tr><tr><td><p>Linckia guildingi</p></td><td><p>ESTRELA DO COMETA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Linckia laevigata</p></td><td><p>ESTRELA AZUL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Linckia multifora</p></td><td><p>ESTRELA MARRON</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Linckia nodosa</p></td><td><p>ESTRELA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Litophyton arboreum</p></td><td><p>CORAL MOLE</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Lobophyllia agaricia</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Lobophyllia corymbosa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Lobophyllia hemprichii</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Lobophyllia costata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Lobophyllia vitiensis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Lobophytum crassum</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Lobophytum pauciflorum</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Macrodactyla doreensis</p></td><td><p>ANEMONA TENTÁCULO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Margarite pupillus</p></td><td><p>CARACOL MARINHO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Megathura crenulata</p></td><td><p>LAPA GIGANTE</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Merulina ampliata</p></td><td><p>CORAL DURO</p></td><td><p>CITES</p></td></tr><tr><td><p>Merulina scabricula</p></td><td><p>CORAL DURO</p></td><td><p>CITES</p></td></tr><tr><td><p>Mespilia globulus</p></td><td><p>OURIÇO AZUL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Micromussa lordhowensis/Acanthastrea lordhowensis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Millepora spp.</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Montipora capricornis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Montipora danae</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Montipora digitata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Moseleya latistellata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Muriceopsis flavida</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Mycedium elephantotus</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Mycedium spina</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Nardoa spp.</p></td><td><p>ESTRELA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Nemenzophyllia turbida</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Nephtheis fascicularis</p></td><td><p>OCTOCORAL DE PALMEIRA AZUL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Nerita versicolor</p></td><td><p>CARACOL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Ophidiaster guildingii</p></td><td><p>ESTRELA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Ophidiaster ophidianus</p></td><td><p>ESTRELA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Ophioderma appressa</p></td><td><p>ESTRELA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Ophioderma squamosissima</p></td><td><p>ESTRELA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Ophiolepis spp.</p></td><td><p>ESTRELA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Oxypora lacera</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Pachyseris foliosa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Palythoa caesia</p></td><td><p>HEXACORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Palythoa ignota</p></td><td><p>HEXACORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Panningia hyndmani</p></td><td><p>NUDIBRANQUIO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Paracentrotus lividus</p></td><td><p>OURIÇO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Paracolochirus mysticus</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Paragoniastrea russelli/Favites russelli</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Paralemnalia thyrsoides</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Parasabella rugosa</p></td><td><p>POLIQUETA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Parasalenia gratiosa</p></td><td><p>OURIÇO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Parasicyonis sarsii</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Parazoanthus axinellae</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Pavona cactus</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Pectinia alcicornis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Pectinia lactuca</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Pentaceraster cumingi</p></td><td><p>ESTRELA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Phymanthus pulcher</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Physogyra lichtensteini</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Platygyra sinensis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Platyzoanthus mussoides</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Plerogyra sinuosa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Plerogyra spp.</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Plesiocolochirus australis</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Pleuractis moluccensis/Fungia moluccensis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Pleuractis paumotensis/ Fungia paumotensis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Pocillopora acuta</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Pocillopora grandis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Pocillopora verrucosa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Polycarpa aurata</p></td><td><p>TUNICADO CORAÇÃO DE BOI</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Polyphyllia talpina</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Porites cylindrica</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Protopalythoa grandis</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Protopalythoa vestitus</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Protoreaster linckii</p></td><td><p>ESTRELA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Protoreaster nodosus</p></td><td><p>ESTRELA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Protula superba</p></td><td><p>POLIQUETA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Pseudoceros spp</p></td><td><p>LESMA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Pseudocolochirus axiologus</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Pseudocolochirus violaceus</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Pterogorgia anceps</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Pterogorgia guadalupensis</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Ptilosarcus gurneyi</p></td><td><p>CANETA DO MAR</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Rhodactis gigantea</p></td><td><p>ANEMONAS</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Rhodactis inchoata</p></td><td><p>ANEMONAS</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Rhodactis indosinensis</p></td><td><p>ANEMONAS</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Rhodactis osculifera</p></td><td><p>ANEMONAS</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Rhodactis rhodostoma</p></td><td><p>ANEMONAS</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Rhodactis viridis</p></td><td><p>ANEMONAS</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Ricordea florida</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Ricordea yuma</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Rochia nilotica ou Trochus niloticus</p></td><td><p>CARACOL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sabellastarte magnifica</p></td><td><p>POLIQUETA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sabellastarte sanctijosephi</p></td><td><p>POLIQUETA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sagartia elegans</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sarcophyton acutum</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sarcophyton ehrenbergi</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sarcophyton elegans</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sarcophyton glaucum</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sarcophyton latum</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sarcophyton tenuispiculatum</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sarcophyton trocheliophorum</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sclerophyllia maxima</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Scolymia spp</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Scolymia vitiensis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Sepia officinalis</p></td><td><p>SEPIA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sepia officinalis officinalis</p></td><td><p>SEPIA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sepia officinalis vermiculata</p></td><td><p>SEPIA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sepioteuthis sepioidea</p></td><td><p>LULA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Seriatopora hystrix</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Sinularia asterolobata</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sinularia brassica ou Sinularia dura</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sinularia flexibilis</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sinularia flexuosa</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sinularia frondosa</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sinularia macropodia</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Sinularia polydactyla</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Stichodactyla gigantea</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Stichodactyla heliantus</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Stichodactyla mertensii</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Stichopus horrens</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Stylophora pistillata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Swiftia exserta</p></td><td><p>OCTOCORAL</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Synapta maculata</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Synapta maculata andreae</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Synapta maculata sudaensis</p></td><td><p>PEPINO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Tambja gratiosa</p></td><td><p>NUDIBRANQUIO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Telmatactis decora</p></td><td><p>ANEMONA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Tosia spp</p></td><td><p>ESTRELA</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Trachyphyllia geoffroyi</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Tridacna crocea</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Tridacna derasa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Tridacna maxima</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Tridacna squamosa</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Tripneustes gratilla</p></td><td><p>OURIÇO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Tripneustes ventricosus</p></td><td><p>OURIÇO</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Tubipora musica</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Turbinaria crater</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Turbinaria mesenterina</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Turbinaria peltata</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Turbinaria reniformis</p></td><td><p>CORAL</p></td><td><p>CITES</p></td></tr><tr><td><p>Zoanthus pacificus</p></td><td><p>CORAL MOLE</p></td><td><p>NÃO CITES</p></td></tr><tr><td><p>Zoanthus sociatus</p></td><td><p>CORAL MOLE</p></td><td><p>NÃO CITES</p></td></tr></table>
+| Linckia guildingi | ESTRELA DO COMETA | NÃO CITES |
+| --- | --- | --- |
+| Linckia laevigata | ESTRELA AZUL | NÃO CITES |
+| Linckia multifora | ESTRELA MARRON | NÃO CITES |
+| Linckia nodosa | ESTRELA DO MAR | NÃO CITES |
+| Litophyton arboreum | CORAL MOLE | NÃO CITES |
+| Lobophyllia agaricia | CORAL | CITES |
+| Lobophyllia corymbosa | CORAL | CITES |
+| Lobophyllia hemprichii | CORAL | CITES |
+| Lobophyllia costata | CORAL | CITES |
+| Lobophyllia vitiensis | CORAL | CITES |
+| Lobophytum crassum | OCTOCORAL | NÃO CITES |
+| Lobophytum pauciflorum | OCTOCORAL | NÃO CITES |
+| Macrodactyla doreensis | ANEMONA TENTÁCULO | NÃO CITES |
+| Margarite pupillus | CARACOL MARINHO | NÃO CITES |
+| Megathura crenulata | LAPA GIGANTE | NÃO CITES |
+| Merulina ampliata | CORAL DURO | CITES |
+| Merulina scabricula | CORAL DURO | CITES |
+| Mespilia globulus | OURIÇO AZUL | NÃO CITES |
+| Micromussa lordhowensis/Acanthastrea lordhowensis | CORAL | CITES |
+| Millepora spp. | CORAL | CITES |
+| Montipora capricornis | CORAL | CITES |
+| Montipora danae | CORAL | CITES |
+| Montipora digitata | CORAL | CITES |
+| Moseleya latistellata | CORAL | CITES |
+| Muriceopsis flavida | OCTOCORAL | NÃO CITES |
+| Mycedium elephantotus | CORAL | CITES |
+| Mycedium spina | CORAL | CITES |
+| Nardoa spp. | ESTRELA DO MAR | NÃO CITES |
+| Nemenzophyllia turbida | CORAL | CITES |
+| Nephtheis fascicularis | OCTOCORAL DE PALMEIRA AZUL | NÃO CITES |
+| Nerita versicolor | CARACOL | NÃO CITES |
+| Ophidiaster guildingii | ESTRELA | NÃO CITES |
+| Ophidiaster ophidianus | ESTRELA | NÃO CITES |
+| Ophioderma appressa | ESTRELA | NÃO CITES |
+| Ophioderma squamosissima | ESTRELA | NÃO CITES |
+| Ophiolepis spp. | ESTRELA | NÃO CITES |
+| Oxypora lacera | CORAL | CITES |
+| Pachyseris foliosa | CORAL | CITES |
+| Palythoa caesia | HEXACORAL | NÃO CITES |
+| Palythoa ignota | HEXACORAL | NÃO CITES |
+| Panningia hyndmani | NUDIBRANQUIO | NÃO CITES |
+| Paracentrotus lividus | OURIÇO | NÃO CITES |
+| Paracolochirus mysticus | PEPINO | NÃO CITES |
+| Paragoniastrea russelli/Favites russelli | CORAL | CITES |
+| Paralemnalia thyrsoides | OCTOCORAL | NÃO CITES |
+| Parasabella rugosa | POLIQUETA | NÃO CITES |
+| Parasalenia gratiosa | OURIÇO | NÃO CITES |
+| Parasicyonis sarsii | ANEMONA | NÃO CITES |
+| Parazoanthus axinellae | ANEMONA | NÃO CITES |
+| Pavona cactus | CORAL | CITES |
+| Pectinia alcicornis | CORAL | CITES |
+| Pectinia lactuca | CORAL | CITES |
+| Pentaceraster cumingi | ESTRELA | NÃO CITES |
+| Phymanthus pulcher | ANEMONA | NÃO CITES |
+| Physogyra lichtensteini | CORAL | CITES |
+| Platygyra sinensis | CORAL | CITES |
+| Platyzoanthus mussoides | ANEMONA | NÃO CITES |
+| Plerogyra sinuosa | CORAL | CITES |
+| Plerogyra spp. | CORAL | CITES |
+| Plesiocolochirus australis | PEPINO | NÃO CITES |
+| Pleuractis moluccensis/Fungia moluccensis | CORAL | CITES |
+| Pleuractis paumotensis/ Fungia paumotensis | CORAL | CITES |
+| Pocillopora acuta | CORAL | CITES |
+| Pocillopora grandis | CORAL | CITES |
+| Pocillopora verrucosa | CORAL | CITES |
+| Polycarpa aurata | TUNICADO CORAÇÃO DE BOI | NÃO CITES |
+| Polyphyllia talpina | CORAL | CITES |
+| Porites cylindrica | CORAL | CITES |
+| Protopalythoa grandis | ANEMONA | NÃO CITES |
+| Protopalythoa vestitus | ANEMONA | NÃO CITES |
+| Protoreaster linckii | ESTRELA | NÃO CITES |
+| Protoreaster nodosus | ESTRELA | NÃO CITES |
+| Protula superba | POLIQUETA | NÃO CITES |
+| Pseudoceros spp | LESMA | NÃO CITES |
+| Pseudocolochirus axiologus | PEPINO | NÃO CITES |
+| Pseudocolochirus violaceus | PEPINO | NÃO CITES |
+| Pterogorgia anceps | PEPINO | NÃO CITES |
+| Pterogorgia guadalupensis | PEPINO | NÃO CITES |
+| Ptilosarcus gurneyi | CANETA DO MAR | NÃO CITES |
+| Rhodactis gigantea | ANEMONAS | NÃO CITES |
+| Rhodactis inchoata | ANEMONAS | NÃO CITES |
+| Rhodactis indosinensis | ANEMONAS | NÃO CITES |
+| Rhodactis osculifera | ANEMONAS | NÃO CITES |
+| Rhodactis rhodostoma | ANEMONAS | NÃO CITES |
+| Rhodactis viridis | ANEMONAS | NÃO CITES |
+| Ricordea florida | OCTOCORAL | NÃO CITES |
+| Ricordea yuma | OCTOCORAL | NÃO CITES |
+| Rochia nilotica ou Trochus niloticus | CARACOL | NÃO CITES |
+| Sabellastarte magnifica | POLIQUETA | NÃO CITES |
+| Sabellastarte sanctijosephi | POLIQUETA | NÃO CITES |
+| Sagartia elegans | ANEMONA | NÃO CITES |
+| Sarcophyton acutum | OCTOCORAL | NÃO CITES |
+| Sarcophyton ehrenbergi | OCTOCORAL | NÃO CITES |
+| Sarcophyton elegans | OCTOCORAL | NÃO CITES |
+| Sarcophyton glaucum | OCTOCORAL | NÃO CITES |
+| Sarcophyton latum | OCTOCORAL | NÃO CITES |
+| Sarcophyton tenuispiculatum | OCTOCORAL | NÃO CITES |
+| Sarcophyton trocheliophorum | OCTOCORAL | NÃO CITES |
+| Sclerophyllia maxima | CORAL | CITES |
+| Scolymia spp | CORAL | CITES |
+| Scolymia vitiensis | CORAL | CITES |
+| Sepia officinalis | SEPIA | NÃO CITES |
+| Sepia officinalis officinalis | SEPIA | NÃO CITES |
+| Sepia officinalis vermiculata | SEPIA | NÃO CITES |
+| Sepioteuthis sepioidea | LULA | NÃO CITES |
+| Seriatopora hystrix | CORAL | CITES |
+| Sinularia asterolobata | OCTOCORAL | NÃO CITES |
+| Sinularia brassica ou Sinularia dura | OCTOCORAL | NÃO CITES |
+| Sinularia flexibilis | OCTOCORAL | NÃO CITES |
+| Sinularia flexuosa | OCTOCORAL | NÃO CITES |
+| Sinularia frondosa | OCTOCORAL | NÃO CITES |
+| Sinularia macropodia | OCTOCORAL | NÃO CITES |
+| Sinularia polydactyla | OCTOCORAL | NÃO CITES |
+| Stichodactyla gigantea | ANEMONA | NÃO CITES |
+| Stichodactyla heliantus | ANEMONA | NÃO CITES |
+| Stichodactyla mertensii | ANEMONA | NÃO CITES |
+| Stichopus horrens | PEPINO | NÃO CITES |
+| Stylophora pistillata | CORAL | CITES |
+| Swiftia exserta | OCTOCORAL | NÃO CITES |
+| Synapta maculata | PEPINO | NÃO CITES |
+| Synapta maculata andreae | PEPINO | NÃO CITES |
+| Synapta maculata sudaensis | PEPINO | NÃO CITES |
+| Tambja gratiosa | NUDIBRANQUIO | NÃO CITES |
+| Telmatactis decora | ANEMONA | NÃO CITES |
+| Tosia spp | ESTRELA | NÃO CITES |
+| Trachyphyllia geoffroyi | CORAL | CITES |
+| Tridacna crocea | CORAL | CITES |
+| Tridacna derasa | CORAL | CITES |
+| Tridacna maxima | CORAL | CITES |
+| Tridacna squamosa | CORAL | CITES |
+| Tripneustes gratilla | OURIÇO | NÃO CITES |
+| Tripneustes ventricosus | OURIÇO | NÃO CITES |
+| Tubipora musica | CORAL | CITES |
+| Turbinaria crater | CORAL | CITES |
+| Turbinaria mesenterina | CORAL | CITES |
+| Turbinaria peltata | CORAL | CITES |
+| Turbinaria reniformis | CORAL | CITES |
+| Zoanthus pacificus | CORAL MOLE | NÃO CITES |
+| Zoanthus sociatus | CORAL MOLE | NÃO CITES |

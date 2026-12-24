@@ -65,7 +65,9 @@ Revisão 1.0 - 2024
 
 Histórico de Versões
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Versão</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Autor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06/09/2024</p></td>      <td rowspan="1" colspan="1"><p>1.0</p></td>      <td rowspan="1" colspan="1"><p>Política de Proteção de Dados Pessoais</p></td>      <td rowspan="1" colspan="1"><p>Wellington da Silva</p></td>     </tr>    </tbody>   </table>
+| Data | Versão | Descrição | Autor |
+| --- | --- | --- | --- |
+| 06/09/2024 | 1.0 | Política de Proteção de Dados Pessoais | Wellington da Silva |
 
 Introdução
 

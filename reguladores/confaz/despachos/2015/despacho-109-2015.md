@@ -27,10 +27,15 @@ baixado_em: 2026-11-28
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>One System Serviço e Comércio Ltda EPP</p> <p> </p> <p> </p> </td> <td> <p> </p> <p> </p> <p> 03.774.367/0001-50</p> <p> </p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1132015, nome: LojaOne versão: 2.03.3, código MD-5:</p> <p>1D339828E28C81B66CED2573FA6304B6 *LojaOne</p> </td> </tr><tr><td> <p>JPLM Serviços de Informática Ltda - ME</p> <p> </p> </td> <td> <p>07.698.174/0001-19</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1192015, nome: NEGOCIUSECF, versão: 3.0.0.0, código</p> <p> MD-5:</p> <p>B54468CAB99915A0C4452D7053B5280E</p> <p>* negociusECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| One System Serviço e Comércio Ltda EPP | 03.774.367/0001-50 | Laudo de Análise Funcional de PAF-ECF número: POL1132015, nome: LojaOne versão: 2.03.3, código MD-5:<br>1D339828E28C81B66CED2573FA6304B6 \*LojaOne |
+| JPLM Serviços de Informática Ltda - ME | 07.698.174/0001-19 | Laudo de Análise Funcional de PAF-ECF número: POL1192015, nome: NEGOCIUSECF, versão: 3.0.0.0, código<br>MD-5:<br>B54468CAB99915A0C4452D7053B5280E<br>\* negociusECF |
 
 2\. Fundação Nacional da Serra dos Orgãos - FESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>          ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>New Choice Informática Ltda.</p> </td> <td> <p>02.077.111/0001-21</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FSO0042015, nome: Choice PDV, versão: 3.0.5.0, código MD-5:</p> <p>39994648BB7E84474181162DCDBD39F9</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| New Choice Informática Ltda. | 02.077.111/0001-21 | Laudo de Análise Funcional de PAF-ECF número: FSO0042015, nome: Choice PDV, versão: 3.0.5.0, código MD-5:<br>39994648BB7E84474181162DCDBD39F9 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

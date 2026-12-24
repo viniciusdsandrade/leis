@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/38248/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/38248/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "38248"
-sha256_texto: "4873e328c8013eb76b6c627698d9e6fcb7528dc3d6824f3c85e57a0831aab7ab"
+sha256_texto: "f5ea9f0bfd69816824563f7b09938849e5e67c2d0f094dfb1f8bdb638aa69555"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 49, de 29 de setembro de 2008
@@ -25,7 +25,12 @@ O SUBSECRETÁRIO DE FISCALIZAÇÃO DA SECRETARIA DA RECEITA FEDERAL DO BRASIL SU
 
 **Art. 1º** O enquadramento fiscal de versões da marca de cigarro da empresa SOUZA CRUZ S.A., inscrita no CNPJ sob o nº 33.009.911/0001-39, é o constante da seguinte tabela:
 
-<table>   <tr>    <td>    <p>Classe Fiscal</p>    </td>    <td>    <p>Embalagem</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Versão</p>    </td>    <td>    <p>Vigência</p>    </td>   </tr>   <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>Rígida</p>    </td>    <td>    <p>Dunhill Carlton</p>    </td>    <td>    <p>Blue</p>    </td>    <td>    <p>23/09/2008</p>    </td>   </tr>   <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>Rígida</p>    </td>    <td>    <p>Dunhill    Carlton</p>    </td>    <td>    <p>Crema</p>    </td>    <td>    <p>23/09/2008</p>    </td>   </tr>   <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>Rígida</p>    </td>    <td>    <p>Dunhill    Carlton</p>    </td>    <td>    <p>Mint</p>    </td>    <td>    <p>23/09/2008</p>    </td>   </tr>   <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>Rígida</p>    </td>    <td>    <p>Dunhill Carlton</p>    </td>    <td>    <p>Red</p>    </td>    <td>    <p>23/09/2008</p>    </td>   </tr>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-R | Rígida | Dunhill Carlton | Blue | 23/09/2008 |
+| III-R | Rígida | Dunhill Carlton | Crema | 23/09/2008 |
+| III-R | Rígida | Dunhill Carlton | Mint | 23/09/2008 |
+| III-R | Rígida | Dunhill Carlton | Red | 23/09/2008 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

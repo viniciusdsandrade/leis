@@ -25,7 +25,18 @@ Considerando a reunião do CDR, havida na data de 20 de setembro de 2018
 
 Considerando o contido nosprocessos abaixo relacionados.
 
-<table><tr></tr><tr><td><p>Município/uf</p></td><td><p>Projeto de Assentamento</p></td><td><p>Valor mínimo PPR</p><p>(R$)</p></td><td><p>Valor Aplicável Artigo 38 do Decreto 9311/18(R$)</p></td></tr><tr><td><p>Água Fria/GO</p></td><td><p>Terra Conquistada Gleba 1</p></td><td><p>2.151,00</p></td><td><p>215,10</p></td></tr><tr><td><p>Água Fria/GO</p></td><td><p>Terra Conquistada Gleba 2</p></td><td><p>2.151,00</p></td><td><p>215,10</p></td></tr><tr><td><p>Cocalzinho /GO</p></td><td><p>Fazendinha</p></td><td><p>2.151,00</p></td><td><p>215,10</p></td></tr><tr><td><p>Formosa /GO</p></td><td><p>Palmeiras</p></td><td><p>2.151,00</p></td><td><p>215,10</p></td></tr><tr><td><p>Formosa /GO</p></td><td><p>Florinda</p></td><td><p>2.151,00</p></td><td><p>215,10</p></td></tr><tr><td><p>Formosa /GO</p></td><td><p>Brejão</p></td><td><p>2.151,00</p></td><td><p>215,10</p></td></tr><tr><td><p>Formosa /GO</p></td><td><p>Vale da Esperança</p></td><td><p>2.151,00</p></td><td><p>215,10</p></td></tr><tr><td><p>Formosa /GO</p></td><td><p>Barra 1</p></td><td><p>2.151,00</p></td><td><p>215,10</p></td></tr><tr><td><p>Formosa /GO</p></td><td><p>Barra Verde</p></td><td><p>2.151,00</p></td><td><p>215,10</p></td></tr><tr><td><p>Formosa /GO</p></td><td><p>São Francisco de Assis</p></td><td><p>2.151,00</p></td><td><p>215,10</p><p></p></td></tr></table>
+| Município/uf | Projeto de Assentamento | Valor mínimo PPR<br>(R$) | Valor Aplicável Artigo 38 do Decreto 9311/18(R$) |
+| --- | --- | --- | --- |
+| Água Fria/GO | Terra Conquistada Gleba 1 | 2.151,00 | 215,10 |
+| Água Fria/GO | Terra Conquistada Gleba 2 | 2.151,00 | 215,10 |
+| Cocalzinho /GO | Fazendinha | 2.151,00 | 215,10 |
+| Formosa /GO | Palmeiras | 2.151,00 | 215,10 |
+| Formosa /GO | Florinda | 2.151,00 | 215,10 |
+| Formosa /GO | Brejão | 2.151,00 | 215,10 |
+| Formosa /GO | Vale da Esperança | 2.151,00 | 215,10 |
+| Formosa /GO | Barra 1 | 2.151,00 | 215,10 |
+| Formosa /GO | Barra Verde | 2.151,00 | 215,10 |
+| Formosa /GO | São Francisco de Assis | 2.151,00 | 215,10 |
 
 Decide aprovar a pauta de Valores para a Titulação de PA's da jurisdição da Superintendia Regional SR-28/INCRA conforme planilha, a qual encontra-se em consonância com o Artigo 38 do Decreto 9311 e Instrução Normativa 90 de 03 de abril de 2018.
 

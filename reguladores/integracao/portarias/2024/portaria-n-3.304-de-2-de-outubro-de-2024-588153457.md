@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, SUBSTITUTO, no uso da compe
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Anori</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>033</p></td>      <td rowspan="1" colspan="1"><p>02/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037812/2024-33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Carauari</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>077</p></td>      <td rowspan="1" colspan="1"><p>24/07/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037751/2024-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Coari</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>1152</p></td>      <td rowspan="1" colspan="1"><p>12/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037648/2024-64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>Rio Crespo</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>2166</p></td>      <td rowspan="1" colspan="1"><p>23/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037747/2024-46</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Anori | Estiagem - 1.4.1.1.0 | 033 | 02/09/2024 | 59051.037812/2024-33 |
+| AM | Carauari | Estiagem - 1.4.1.1.0 | 077 | 24/07/2024 | 59051.037751/2024-12 |
+| AM | Coari | Vendaval - 1.3.2.1.5 | 1152 | 12/09/2024 | 59051.037648/2024-64 |
+| RO | Rio Crespo | Estiagem - 1.4.1.1.0 | 2166 | 23/09/2024 | 59051.037747/2024-46 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -33,19 +33,28 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 LXXIX - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 47, de 19 de maio de 2020, publicada no D.O.U. de 21 de maio de 2020:
 
-<table><tr></tr><tr><td><p><strong>CÓDIGO NCM</strong></p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3215.11.00</p></td><td><p>-- Pretas</p></td><td><p>2%</p></td><td><p>545 toneladas</p></td><td><p>01/06/2020 a 31/05/2021</p></td></tr><tr><td></td><td><p>Ex 001 - Para estamparia digital têxtil, exceto as reativas</p></td><td></td><td></td><td></td></tr></table>
+| **CÓDIGO NCM** | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3215.11.00 | -- Pretas | 2% | 545 toneladas | 01/06/2020 a 31/05/2021 |
+|  | Ex 001 - Para estamparia digital têxtil, exceto as reativas |  |  |  |
 
 ..........................................................................................................
 
 XCVI - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 47, de 19 de maio de 2020, publicada no D.O.U. de 21 de maio de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3215.19.00</p></td><td><p>-- Outras</p></td><td><p>2%</p></td><td><p>860 toneladas</p></td><td><p>01/06/2020 a 31/05/2021</p></td></tr><tr><td></td><td><p>Ex 001 - Para estamparia digital têxtil, exceto as reativas</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3215.19.00 | -- Outras | 2% | 860 toneladas | 01/06/2020 a 31/05/2021 |
+|  | Ex 001 - Para estamparia digital têxtil, exceto as reativas |  |  |  |
 
 ..........................................................................................................
 
 XCVII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 37, de 4 de maio de 2020, publicada no D.O.U. de 5 de maio de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3907.40.90</p></td><td><p>Outros</p></td><td><p>2%</p></td><td><p>35.040 toneladas</p></td><td><p>01/06/2020 a 31/05/2021</p></td></tr><tr><td></td><td><p>Ex 001 - Policarbonato na forma de pó ou flocos</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3907.40.90 | Outros | 2% | 35.040 toneladas | 01/06/2020 a 31/05/2021 |
+|  | Ex 001 - Policarbonato na forma de pó ou flocos |  |  |  |
 
 ................................................................................................" (NR)
 

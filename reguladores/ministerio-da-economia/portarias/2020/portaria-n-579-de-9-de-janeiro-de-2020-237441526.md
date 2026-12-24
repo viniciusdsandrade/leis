@@ -23,7 +23,13 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa Upsai Sistemas de Energia Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 02.258.188/0002-89, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Estabilizador de tensão microprocessado</p></td><td><p>Pró Gel; EWA; ACR 2200; ACR 3200; ACR 4000; ACF 1300; ACF 1700; ACF 2500; ACF 3100</p></td></tr><tr><td><p>Carregador de acumulador, baseado em técnica digital</p></td><td><p>Pró Battery Série PB</p></td></tr><tr><td><p>Sensor de presença microcontrolado</p></td><td><p>ST; SP; SF; SC</p></td></tr><tr><td><p>Equipamento de alimentação ininterrupta de energia, microprocessado (UPS ou nobreak)</p></td><td><p>Flash; Pro Saver</p></td></tr><tr><td><p>Voltímetro para uso automotivo, baseado em técnica digital</p></td><td><p>TDU Testador de bateria</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Estabilizador de tensão microprocessado | Pró Gel; EWA; ACR 2200; ACR 3200; ACR 4000; ACF 1300; ACF 1700; ACF 2500; ACF 3100 |
+| Carregador de acumulador, baseado em técnica digital | Pró Battery Série PB |
+| Sensor de presença microcontrolado | ST; SP; SF; SC |
+| Equipamento de alimentação ininterrupta de energia, microprocessado (UPS ou nobreak) | Flash; Pro Saver |
+| Voltímetro para uso automotivo, baseado em técnica digital | TDU Testador de bateria |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

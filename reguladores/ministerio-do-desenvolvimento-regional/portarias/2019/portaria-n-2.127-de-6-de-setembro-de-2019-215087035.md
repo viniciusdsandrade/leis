@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Itiúba</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>189</p></td><td><p>15/07/2019</p></td><td><p>59051.007181/2019-61</p></td></tr><tr><td><p>BA</p></td><td><p>Maetinga</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>051</p></td><td><p>06/06/2019</p></td><td><p>59051.007273/2019-41</p></td></tr><tr><td><p>PE</p></td><td><p>Garanhuns</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>038</p></td><td><p>11/07/2019</p></td><td><p>59051.007239/2019-76</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Itiúba | Estiagem - 1.4.1.1.0 | 189 | 15/07/2019 | 59051.007181/2019-61 |
+| BA | Maetinga | Estiagem - 1.4.1.1.0 | 051 | 06/06/2019 | 59051.007273/2019-41 |
+| PE | Garanhuns | Estiagem - 1.4.1.1.0 | 038 | 11/07/2019 | 59051.007239/2019-76 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

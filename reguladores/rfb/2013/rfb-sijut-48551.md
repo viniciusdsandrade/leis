@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48551/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48551/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48551"
-sha256_texto: "e3d0adebf78b1b5dbdc88cae9ff215dfa6744395211e9ab275c00ab2264814c9"
+sha256_texto: "aa23d70bc30d325a5acdb26f810e22d0408586a0891e53a5ee51a338592ecbac"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 5, de 12 de dezembro de 2013
@@ -43,4 +43,14 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.341.330/0001-40 </p>    </td>    <td colspan="2">    <p>VEIGA ADVOGADOS S/C - EPP </p>    </td>   </tr>   <tr>    <td>    <p>08.256.166/0001-85 </p>    </td>    <td colspan="2">    <p>COLEGIO HORIZONTE LTDA - EPP    </p>    </td>   </tr>   <tr>    <td>    <p>08.801.219/0001-00 </p>    </td>    <td colspan="2">    <p>MARTA VASCONCELOS HAZIN - ME    </p>    </td>   </tr>   <tr>    <td>    <p>09.786.609/0001-02 </p>    </td>    <td colspan="2">    <p>PANIFICADORA CIDADE JARDIM    LTDA - EPP </p>    </td>   </tr>   <tr>    <td>    <p>24.421.711/0001-06 </p>    </td>    <td>    <p>FAUSTINO GOMES FERNANDES -</p>    </td>    <td>    <p>EPP </p>    </td>   </tr>   <tr>    <td>    <p>35.617.190/0001-75 </p>    </td>    <td colspan="2">    <p>JOAO FALCAO PRODUCOES LTDA </p>    </td>   </tr>   <tr>    <td>    <p>41.012.832/0001-05 </p>    </td>    <td colspan="2">    <p>COSTA CONSULTORIA E SERVICOS    TEC E AMBIENTAIS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>41.041.203/0001-03 </p>    </td>    <td colspan="2">    <p>ELIZABETE MARIA SERAFIM DA    SILVA - EPP </p>    </td>   </tr>   <tr>    <td>    <p>69.904.969/0001-93 </p>    </td>    <td colspan="2">    <p>BAPTISTA &amp; DOMINGUES    ADVOGADOS ASSOCIADOS S/C - EPP </p>    </td>   </tr>  </table>
+<table>
+<tr><td>00.341.330/0001-40</td><td colspan="2">VEIGA ADVOGADOS S/C - EPP</td></tr>
+<tr><td>08.256.166/0001-85</td><td colspan="2">COLEGIO HORIZONTE LTDA - EPP</td></tr>
+<tr><td>08.801.219/0001-00</td><td colspan="2">MARTA VASCONCELOS HAZIN - ME</td></tr>
+<tr><td>09.786.609/0001-02</td><td colspan="2">PANIFICADORA CIDADE JARDIM LTDA - EPP</td></tr>
+<tr><td>24.421.711/0001-06</td><td>FAUSTINO GOMES FERNANDES -</td><td>EPP</td></tr>
+<tr><td>35.617.190/0001-75</td><td colspan="2">JOAO FALCAO PRODUCOES LTDA</td></tr>
+<tr><td>41.012.832/0001-05</td><td colspan="2">COSTA CONSULTORIA E SERVICOS TEC E AMBIENTAIS LTDA - ME</td></tr>
+<tr><td>41.041.203/0001-03</td><td colspan="2">ELIZABETE MARIA SERAFIM DA SILVA - EPP</td></tr>
+<tr><td>69.904.969/0001-93</td><td colspan="2">BAPTISTA &amp; DOMINGUES ADVOGADOS ASSOCIADOS S/C - EPP</td></tr>
+</table>

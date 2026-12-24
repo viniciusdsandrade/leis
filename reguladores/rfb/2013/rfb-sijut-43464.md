@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43464/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43464/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43464"
-sha256_texto: "d447afd1d70c0de2fea7be2bc42442bbddccbdffd688a3f46ce5428313c5cea6"
+sha256_texto: "0b3318b6520591f4d65eb9578551b770063b373d945cef0e961f5cb0738f7bac"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 30, de 1º de julho de 2013
@@ -35,4 +35,9 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22 </p>    </td>    <td>    <p>BURITI OURO (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22 </p>    </td>    <td>    <p>BURITI PRATA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22 </p>    </td>    <td>    <p>DONA BRANCA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>13.085.837/0001-22 </p>    </td>    <td>    <p>SANTUARIO DE MINAS (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 13.085.837/0001-22 | BURITI OURO (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | M |
+| 13.085.837/0001-22 | BURITI PRATA (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | M |
+| 13.085.837/0001-22 | DONA BRANCA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | M |
+| 13.085.837/0001-22 | SANTUARIO DE MINAS (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | M |

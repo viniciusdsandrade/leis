@@ -25,7 +25,14 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 **Art. 1º** O anexo da Portaria nº 1.346/MD, de 28 de maio de 2014, publicada no DOU nº 102, de 30 de maio de 2014, Seção 1, pág. 61, passa a vigorar acrescido das Empresas Estratégicas de Defesa - EED, constantes no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>EED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>PROMEAL INDUSTRIA DE ALIMENTOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>33.613.727/0001-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>ATM MANUTENCAO DE AERONAVES E TURBINAS LTDA</p></td>      <td rowspan="1" colspan="1"><p>08.057.011/0001-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>ASTRO ABC INDÚSTRIA E COMÉRCIO LTDA</p></td>      <td rowspan="1" colspan="1"><p>04.678.283/0001-86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4.</p></td>      <td rowspan="1" colspan="1"><p>EBN COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO EIRELI</p></td>      <td rowspan="1" colspan="1"><p>21.111.808/0001-16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.</p></td>      <td rowspan="1" colspan="1"><p>GOLEDGER TECNOLOGIA E PARTICIPACOES LTDA</p></td>      <td rowspan="1" colspan="1"><p>29.208.545/0001-70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.</p></td>      <td rowspan="1" colspan="1"><p>VMI SISTEMAS DE SEGURANÇA LTDA</p></td>      <td rowspan="1" colspan="1"><p>05.293.074/0001-87</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | EED | CNPJ |
+| --- | --- | --- |
+| 1. | PROMEAL INDUSTRIA DE ALIMENTOS LTDA | 33.613.727/0001-01 |
+| 2. | ATM MANUTENCAO DE AERONAVES E TURBINAS LTDA | 08.057.011/0001-10 |
+| 3. | ASTRO ABC INDÚSTRIA E COMÉRCIO LTDA | 04.678.283/0001-86 |
+| 4. | EBN COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO EIRELI | 21.111.808/0001-16 |
+| 5. | GOLEDGER TECNOLOGIA E PARTICIPACOES LTDA | 29.208.545/0001-70 |
+| 6. | VMI SISTEMAS DE SEGURANÇA LTDA | 05.293.074/0001-87 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

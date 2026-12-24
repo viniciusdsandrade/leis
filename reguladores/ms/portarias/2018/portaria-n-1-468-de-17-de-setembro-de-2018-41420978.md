@@ -33,7 +33,13 @@ NÍVEL C: 24.28
 
 BAHIA
 
-<table><tr></tr><tr><td><p>I - denominação: HOSPITAL ANA NERY.</p></td></tr><tr><td><p>II - CNPJ: 02.466.144/0001-63</p></td></tr><tr><td><p>III - CNES: 0003875</p></td></tr><tr><td><p>IV - endereço: Rua Saldanha Marinho, S/N, Bairro: Caixa D'água - Salvador/BA - CEP: 40.320-010.</p></td></tr></table>
+I - denominação: HOSPITAL ANA NERY.
+
+II - CNPJ: 02.466.144/0001-63
+
+III - CNES: 0003875
+
+IV - endereço: Rua Saldanha Marinho, S/N, Bairro: Caixa D'água - Salvador/BA - CEP: 40.320-010.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

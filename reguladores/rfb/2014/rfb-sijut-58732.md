@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58732/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58732/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58732"
-sha256_texto: "8add7bcfb4508b6f41d0d996d055c4edf13a33909ff13f567ffdb80936cf9f05"
+sha256_texto: "5e6eaba3ecab8fb1d137c45d8de36be8c2cdbe180ba948a8c0e68fe6690ff933"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 215, de 26 de novembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso da compet�
 
 **Art. 1º** O cancelamento do Registro Especial, instituído pelo art. 1º da Lei nº 11.945, de 4 de junho de 2009, na categoria de Gráfica de Papel Imune, sob o nº GP-0071/2010, da pessoa jurídica abaixo identificada, estabelecida na Rua Arthur da Silva Ferreira, nº 1120, Bairro Centro, cidade de Bom Jesus, RS, CEP 95290-000.
 
-<table>  	<col>  	<tr>  		<td>  			<p><br>  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			Empresarial:  ESTRELA INDÚSTRIA GRÁFICA LTDA.</p>  			<p>CNPJ:  			93.786.978/0001-01</p>  			<p><br>  			</p>  		</td>  	</tr>  </table>
+Nome Empresarial: ESTRELA INDÚSTRIA GRÁFICA LTDA.
+
+CNPJ: 93.786.978/0001-01
 
 **Art. 2º** Fica o contribuinte obrigado a apresentar a DIF-Papel Imune relativa ao 2º semestre de 2014, mesmo que não haja movimentação de estoques e/ou produção, conforme determina o art. 10 da Instrução Normativa RFB nº 976, de 07 de dezembro de 2009.
 

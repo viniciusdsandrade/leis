@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.049665/2016-18</p></td><td><p>ELIDIA MARIA REYES RAMIREZ</p></td><td><p>4100924</p></td><td><p>PR</p></td><td><p>ITAUNÁ DO SUL</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.049665/2016-18 | ELIDIA MARIA REYES RAMIREZ | 4100924 | PR | ITAUNÁ DO SUL |

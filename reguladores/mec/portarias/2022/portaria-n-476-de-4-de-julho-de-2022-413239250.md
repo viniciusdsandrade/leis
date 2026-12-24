@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA EDUCAÇÃO, no uso da atribuição que lhe confere o art
 
 METAS INSTITUCIONAIS GLOBAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>AÇÕES GLOBAIS</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME DO INDICADOR</p></td>      <td rowspan="1" colspan="1"><p>META ESTABELECIDA</p></td>      <td rowspan="1" colspan="1"><p>PERIODICIDADE DE MENSURAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expandir e qualificar a oferta de matrículas em cursos de educação profissional e tecnológica nas redes públicas e privada.</p></td>      <td rowspan="1" colspan="1"><p>Expandir e qualificar a oferta de matrículas de educação profissional e tecnológica, por intermédio da atuação da Rede Federal de Educação Profissional, Científica e Tecnológica e do fomento a programas e projetos destinados à oferta de matrículas em cursos de educação profissional técnica de nível médio e de qualificação profissional nas redes públicas e privadas.</p></td>      <td rowspan="1" colspan="1"><p>Número de matrículas</p></td>      <td rowspan="1" colspan="1"><p>Dois milhões de matrículas</p></td>      <td rowspan="1" colspan="1"><p>Anual</p></td>     </tr>    </tbody>   </table>
+| AÇÕES GLOBAIS | DESCRIÇÃO | NOME DO INDICADOR | META ESTABELECIDA | PERIODICIDADE DE MENSURAÇÃO |
+| --- | --- | --- | --- | --- |
+| Expandir e qualificar a oferta de matrículas em cursos de educação profissional e tecnológica nas redes públicas e privada. | Expandir e qualificar a oferta de matrículas de educação profissional e tecnológica, por intermédio da atuação da Rede Federal de Educação Profissional, Científica e Tecnológica e do fomento a programas e projetos destinados à oferta de matrículas em cursos de educação profissional técnica de nível médio e de qualificação profissional nas redes públicas e privadas. | Número de matrículas | Dois milhões de matrículas | Anual |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

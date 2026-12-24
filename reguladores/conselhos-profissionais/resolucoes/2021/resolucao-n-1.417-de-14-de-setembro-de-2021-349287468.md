@@ -25,21 +25,33 @@ O PRESIDENTE DO CONSELHO FEDERAL DE MEDICINA VETERINÁRIA - CFMV, no uso da atri
 
 I - 1ª Reformulação do CRMV-TO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.637.439,67</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.540.439,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>520.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>617.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.157.439,67</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>2.157.439,67</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 1.637.439,67 | Despesa Corrente | 1.540.439,67 |
+| --- | --- | --- | --- |
+| Receita de Capital | 520.000,00 | Despesa de Capital | 617.000,00 |
+| TOTAL | 2.157.439,67 | TOTAL | 2.157.439,67 |
 
 **Art. 2º** Homologar a 2ª Reformulação Orçamentária do exercício de 2021, do CRMV-CE, do CRMV-PE e do CRMV-SE, conforme a seguir:
 
 I - 2ª Reformulação do CRMV-CE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.433.956,78</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>2.657.956,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>618.500,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>394.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3.052.456,78</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>3.052.456,78</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 2.433.956,78 | Despesa Corrente | 2.657.956,78 |
+| --- | --- | --- | --- |
+| Receita de Capital | 618.500,00 | Despesa de Capital | 394.500,00 |
+| TOTAL | 3.052.456,78 | TOTAL | 3.052.456,78 |
 
 II - 2ª Reformulação do CRMV-PE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>3.320.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>4.311.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>1.320.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>329.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.640.000,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>4.640.000,00</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 3.320.000,00 | Despesa Corrente | 4.311.000,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 1.320.000,00 | Despesa de Capital | 329.000,00 |
+| TOTAL | 4.640.000,00 | TOTAL | 4.640.000,00 |
 
 III - 2ª Reformulação do CRMV-SE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>1.029.740,84</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>969.778,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>502.131,90</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>562.093,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.531.872,74</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.531.872,74</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | 1.029.740,84 | Despesa Corrente | 969.778,83 |
+| --- | --- | --- | --- |
+| Receita de Capital | 502.131,90 | Despesa de Capital | 562.093,91 |
+| TOTAL | 1.531.872,74 | TOTAL | 1.531.872,74 |
 
 **Art. 3º** Esta Resolução entra em vigor na data de sua publicação no DOU.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2252/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2252/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2252"
-sha256_texto: "fcd8a23b8225d380c332291a65e2dc0dfadc040dabb1c10ecf49bd72e331f79c"
+sha256_texto: "23130cbcaf0f2fc9513e2c0890b446eaf76dff1ea88ec2bd56d04cf53e866ca1"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 71, de 2 de junho de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 3 e 4 de junho de 1
 
 DIAS Cr$ 03/06/93 25.741,34 04/06/93 26.055,48
 
-<table>        <tbody>          <tr>            <td>                            DIAS                Cr$                           03/06/93            25.741,34                           04/06/93            26.055,48            </td>          </tr>        </tbody>      </table>
+DIAS Cr$ 03/06/93 25.741,34 04/06/93 26.055,48
 
 OSIRIS DE AZEVEDO LOPES FILHO

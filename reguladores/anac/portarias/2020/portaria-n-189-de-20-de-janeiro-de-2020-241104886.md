@@ -33,4 +33,6 @@ PERÍODO DE 02 DE SETEMBRO A 02 DE DEZEMBRO DE 2019
 
 Período de acompanhamento: 02/09/2019 a 02/12/2019
 
-<table><tr></tr><tr><td><p>UNIDADE ORGANIZACIONAL</p></td><td><p>PORTARIA DE APROVAÇÃO DO PLANO ESPECÍFICO DE MELHORIA DE DESEMPENHO - PEMD</p></td><td><p>ATIVIDADE</p></td><td><p>QUANTIDADE DE SERVIDORES PARTICIPANTES DO PEMD EM TRABALHO REMOTO (1)</p></td><td><p>QUANTIDADE DE SERVIDORES PARTICIPANTES DO PEMD QUE ATENDERAM A META PACTUADA (2)</p></td><td><p>% DE ATENDIMENTO DA META DE DESEMPENHO (2/1)*100</p></td><td><p>RESULTADO ALCANÇADO</p></td></tr><tr><td><p>Gerência Técnica de Assessoramento e Gestão de Processos - GTAG</p></td><td><p>Portaria no 392, de 06 de fevereiro de 2019, publicada no Boletim de Pessoal e Serviço - BPS v. 14, no 6 S1, de 11 de fevereiro de 2019.</p></td><td><p>Processo Sancionador</p></td><td><p>4</p></td><td><p>4</p></td><td><p>100%</p></td><td><p>101,4%</p></td></tr></table>
+| UNIDADE ORGANIZACIONAL | PORTARIA DE APROVAÇÃO DO PLANO ESPECÍFICO DE MELHORIA DE DESEMPENHO - PEMD | ATIVIDADE | QUANTIDADE DE SERVIDORES PARTICIPANTES DO PEMD EM TRABALHO REMOTO (1) | QUANTIDADE DE SERVIDORES PARTICIPANTES DO PEMD QUE ATENDERAM A META PACTUADA (2) | % DE ATENDIMENTO DA META DE DESEMPENHO (2/1)\*100 | RESULTADO ALCANÇADO |
+| --- | --- | --- | --- | --- | --- | --- |
+| Gerência Técnica de Assessoramento e Gestão de Processos - GTAG | Portaria no 392, de 06 de fevereiro de 2019, publicada no Boletim de Pessoal e Serviço - BPS v. 14, no 6 S1, de 11 de fevereiro de 2019. | Processo Sancionador | 4 | 4 | 100% | 101,4% |

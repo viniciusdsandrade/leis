@@ -29,6 +29,12 @@ P R O T O C O L O
 
 “ANEXO ÚNICO
 
-<table><tr><td>      <p>       ITEM      </p>     </td>     <td>      <p>       CÓDIGO NCM/SH      </p>     </td>     <td>      <p>       DESCRIÇÃO      </p>     </td>     <td>      <p>       MVA (%) ORIGINAL      </p>     </td>    </tr><tr><td>      <p>       1      </p>     </td>     <td>      <p>       8712.00      </p>     </td>     <td>      <p>       Bicicletas e outros ciclos (incluídos os    triciclos) sem motor      </p>     </td>     <td>      <p>               51,00        </p><p></p>                  </td>    </tr><tr><td>      <p>       2      </p>     </td>     <td>      <p>       4011.50.00      </p>     </td>     <td>      <p>       Pneus novos de borracha dos tipos utilizados em    bicicletas      </p>     </td>     <td>      <p>               105,00        </p><p></p>                  </td>    </tr><tr><td>      <p>       3      </p>     </td>     <td>      <p>       4013.20.00      </p>     </td>     <td>      <p>       Câmaras de ar de borracha novas dos tipos    utilizados em bicicletas      </p>     </td>     <td>      <p>               105,00        </p><p></p>                  </td>    </tr><tr><td>      <p>       4      </p>     </td>     <td>      <p>       8512.10.00      </p>     </td>     <td>      <p>       Aparelhos de iluminação ou de sinalização visual    dos tipos utilizados em bicicletas      </p>     </td>     <td>      <p>               105,00        </p><p></p>                  </td>    </tr><tr><td>      <p>       5      </p>     </td>     <td>      <p>       8714.9      </p>     </td>     <td>      <p>       Partes e acessórios das bicicletas classificadas    na posição 8712      </p>     </td>     <td>      <p>               87,00        </p><p></p>                  </td>    </tr></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO | MVA (%) ORIGINAL |
+| --- | --- | --- | --- |
+| 1 | 8712.00 | Bicicletas e outros ciclos (incluídos os triciclos) sem motor | 51,00 |
+| 2 | 4011.50.00 | Pneus novos de borracha dos tipos utilizados em bicicletas | 105,00 |
+| 3 | 4013.20.00 | Câmaras de ar de borracha novas dos tipos utilizados em bicicletas | 105,00 |
+| 4 | 8512.10.00 | Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas | 105,00 |
+| 5 | 8714.9 | Partes e acessórios das bicicletas classificadas na posição 8712 | 87,00 |
 
 **Cláusula segunda** Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.

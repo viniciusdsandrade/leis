@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47617/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47617/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47617"
-sha256_texto: "5f40f181263742c51160097d7fa144da3a2f8c1473f715092a81c09d6cad619b"
+sha256_texto: "a452355e89bb33bc10d69a5689f8239e6e1c756e7597e4a9461f77c97c9b8140"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CGZ nº 20, de 6 de novembro de 2013
@@ -39,4 +39,14 @@ QUEOPS MONTEIRO DA SILVA
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>27.918.044/0001-51 </p>    </td>    <td>    <p>CACHAÇA BOUSQUET (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>G </p>    </td>   </tr>   <tr>    <td>    <p>27.918.044/0001-51 </p>    </td>    <td>    <p>CACHAÇA BOUSQUET (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>27.918.044/0001-51 </p>    </td>    <td>    <p>CACHAÇA BOUSQUET BRANCA 700ML (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>27.918.044/0001-51 </p>    </td>    <td>    <p>CACHAÇA 3 PRAIAS OURO 700ML (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>27.918.044/0001-51 </p>    </td>    <td>    <p>CACHAÇA MATINHOS 700ML (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>27.918.044/0001-51 </p>    </td>    <td>    <p>CACHAÇA BOUSQUET ENVELHECIDA 700ML (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>27.918.044/0001-51 </p>    </td>    <td>    <p>CACHAÇA BOUSQUET BRANCA 50ML (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>G </p>    </td>   </tr>   <tr>    <td>    <p>27.918.044/0001-51 </p>    </td>    <td>    <p>CACHAÇA 3 PRAIAS PRATA 700ML (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>27.918.044/0001-51 </p>    </td>    <td>    <p>CACHAÇA 3 PRAIAS OURO 500ML (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 27.918.044/0001-51 | CACHAÇA BOUSQUET (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | G |
+| 27.918.044/0001-51 | CACHAÇA BOUSQUET (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |
+| 27.918.044/0001-51 | CACHAÇA BOUSQUET BRANCA 700ML (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |
+| 27.918.044/0001-51 | CACHAÇA 3 PRAIAS OURO 700ML (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |
+| 27.918.044/0001-51 | CACHAÇA MATINHOS 700ML (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |
+| 27.918.044/0001-51 | CACHAÇA BOUSQUET ENVELHECIDA 700ML (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |
+| 27.918.044/0001-51 | CACHAÇA BOUSQUET BRANCA 50ML (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | G |
+| 27.918.044/0001-51 | CACHAÇA 3 PRAIAS PRATA 700ML (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |
+| 27.918.044/0001-51 | CACHAÇA 3 PRAIAS OURO 500ML (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |

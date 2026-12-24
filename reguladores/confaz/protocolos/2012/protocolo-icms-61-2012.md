@@ -45,11 +45,21 @@ II - 59,60% (cinquenta e nove inteiros e sessenta centésimos por cento) nos dem
 
 I - quando a MVA-ST corresponder ao percentual de 33,08% (trinta e três inteiros e oito centésimos por cento):
 
-<table><tr><td>     <p>             </p><p></p>         </td>    <td colspan="3">     <p>      Alíquota interna da unidade federada de destino     </p>    </td>   </tr><tr><td>     <p>             </p><p></p>         </td>    <td>     <p>      17%     </p>    </td>    <td>     <p>      18%     </p>    </td>    <td>     <p>      19%     </p>    </td>   </tr><tr><td>     <p>      Alíquota interestadual de 7%     </p>    </td>    <td>     <p>      49,11     </p>    </td>    <td>     <p>      50,93%     </p>    </td>    <td>     <p>      52,80%     </p>    </td>   </tr><tr><td>     <p>      Alíquota interestadual de 12%     </p>    </td>    <td>     <p>      41,10     </p>    </td>    <td>     <p>      42,82%     </p>    </td>    <td>     <p>      44,58%     </p>    </td>   </tr></table>
+<table>
+<tr><td></td><td colspan="3">Alíquota interna da unidade federada de destino</td></tr>
+<tr><td></td><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>49,11</td><td>50,93%</td><td>52,80%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>41,10</td><td>42,82%</td><td>44,58%</td></tr>
+</table>
 
 II - quando a MVA-ST corresponder ao percentual de 59,60% (cinquenta e nove inteiros e sessenta centésimos por cento):
 
-<table><tr><td>     <p>             </p><p></p>         </td>    <td colspan="3">     <p>      Alíquota interna da unidade federada de destino     </p>    </td>   </tr><tr><td>     <p>             </p><p></p>         </td>    <td>     <p>      17%     </p>    </td>    <td>     <p>      18%     </p>    </td>    <td>     <p>      19%     </p>    </td>   </tr><tr><td>     <p>      Alíquota interestadual de 7%     </p>    </td>    <td>     <p>      78,83%     </p>    </td>    <td>     <p>      81,01%     </p>    </td>    <td>     <p>      83,24%     </p>    </td>   </tr><tr><td>     <p>      Alíquota interestadual de 12%     </p>    </td>    <td>     <p>      69,21%     </p>    </td>    <td>     <p>      71,28%     </p>    </td>    <td>     <p>      73,39%     </p>    </td>   </tr></table>
+<table>
+<tr><td></td><td colspan="3">Alíquota interna da unidade federada de destino</td></tr>
+<tr><td></td><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>78,83%</td><td>81,01%</td><td>83,24%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>69,21%</td><td>71,28%</td><td>73,39%</td></tr>
+</table>
 
 “
 

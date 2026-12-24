@@ -29,7 +29,10 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 44: Departamento de Mecânica Aplicada e Computacional - Processo nº 23071.915182/2022-80 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>NÍCOLAS LIMA OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>6,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ARTUR HALLACK LADEIRA</p></td>      <td rowspan="1" colspan="1"><p>6,48</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | NÍCOLAS LIMA OLIVEIRA | 6,48 |
+| 2º | ARTUR HALLACK LADEIRA | 6,48 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -36,7 +36,9 @@ MANUEL DOS ANJOS MARQUES TEIXEIRA
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Federazione Italiana Giuoco Calcio - F.I.G.C</p> </td> <td> <p>18.211.781/0001-29</p> </td> </tr></tbody></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 01 | Federazione Italiana Giuoco Calcio - F.I.G.C | 18.211.781/0001-29 |
 
 RETIFICAÇÃO
 

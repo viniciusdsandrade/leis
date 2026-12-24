@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71363/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71363/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71363"
-sha256_texto: "d633223bd48bb72cffa35662d94726b543efd405e94f46f3d6180f9dd3716ccb"
+sha256_texto: "2f69c0109f1b05bbfd8cf0f20d58ee2efb79a088138ed59308eb0db12b5a5a04"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/VCP nº 1, de 2 de fevereiro de 2016
@@ -27,19 +27,35 @@ Art. 1~~º~~ Canceladas, no Registro de Ajudantes de Despachante Aduaneiros, em 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8A.01.746</p>  		</td>  		<td>  			<p>ABÍLIO  			LUIZ BARBOSA</p>  		</td>  		<td>  			<p>083.351.968-93</p>  		</td>  		<td>  			<p>10831.720097/2016-17</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8A.09.088</p>  		</td>  		<td>  			<p>ANDRE  			RICARDO TERZARIOL</p>  		</td>  		<td>  			<p>283.262.428-61</p>  		</td>  		<td>  			<p>10831.724450/2015-57</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8A.07.394</p>  		</td>  		<td>  			<p>RAFAEL  			BORGES</p>  		</td>  		<td>  			<p>274.033.678-04</p>  		</td>  		<td>  			<p>11128.722512/2015-03</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8A.11.739</p>  		</td>  		<td>  			<p>SILVIO  			ROGERIO DA COSTA</p>  		</td>  		<td>  			<p>301.836.438-44</p>  		</td>  		<td>  			<p>10831.725024/2015-31</p>  		</td>  	</tr>  </table>
+| REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 8A.01.746 | ABÍLIO LUIZ BARBOSA | 083.351.968-93 | 10831.720097/2016-17 |
+| 8A.09.088 | ANDRE RICARDO TERZARIOL | 283.262.428-61 | 10831.724450/2015-57 |
+| 8A.07.394 | RAFAEL BORGES | 274.033.678-04 | 11128.722512/2015-03 |
+| 8A.11.739 | SILVIO ROGERIO DA COSTA | 301.836.438-44 | 10831.725024/2015-31 |
 
 Art 2~~º~~ Incluídas, no Registro de Despachantes Aduaneiros, as seguintes inscrições:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ABÍLIO  			LUIZ BARBOSA</p>  		</td>  		<td>  			<p>083.351.968-93</p>  		</td>  		<td>  			<p>10831.720097/2016-17</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANDRE  			RICARDO TERZARIOL</p>  		</td>  		<td>  			<p>283.262.428-61</p>  		</td>  		<td>  			<p>10831.724450/2015-57</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAFAEL  			BORGES</p>  		</td>  		<td>  			<p>274.033.678-04</p>  		</td>  		<td>  			<p>11128.722512/2015-03</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SILVIO  			ROGERIO DA COSTA</p>  		</td>  		<td>  			<p>301.836.438-44</p>  		</td>  		<td>  			<p>10831.725024/2015-31</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ABÍLIO LUIZ BARBOSA | 083.351.968-93 | 10831.720097/2016-17 |
+| ANDRE RICARDO TERZARIOL | 283.262.428-61 | 10831.724450/2015-57 |
+| RAFAEL BORGES | 274.033.678-04 | 11128.722512/2015-03 |
+| SILVIO ROGERIO DA COSTA | 301.836.438-44 | 10831.725024/2015-31 |
 
 Art. 3~~º~~ Incluídas, no Registro de Ajudantes de Despachantes Aduaneiros, as seguintes inscrições:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDSON  			ROGERIO DOS SANTOS JUNIOR</p>  		</td>  		<td>  			<p>433.308.578-03</p>  		</td>  		<td>  			<p>10831.720110/2016-38</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ERICK  			VINICIUS VAZ SILVA OLIVARES</p>  		</td>  		<td>  			<p>419.631.848-74</p>  		</td>  		<td>  			<p>10831.720159/2016-91</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCELO  			HENRIQUE LINO</p>  		</td>  		<td>  			<p>312.779.378-26</p>  		</td>  		<td>  			<p>10831.725023/2015-96</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NATHALIA  			AUGUSTA DO NASCIMENTO SANTOS</p>  		</td>  		<td>  			<p>416.178.538-01</p>  		</td>  		<td>  			<p>10831.720079/2016-35</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WELLINGTON  			UVA CARVALHO</p>  		</td>  		<td>  			<p>450.645.708-05</p>  		</td>  		<td>  			<p>10831.720098/2016-61</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| EDSON ROGERIO DOS SANTOS JUNIOR | 433.308.578-03 | 10831.720110/2016-38 |
+| ERICK VINICIUS VAZ SILVA OLIVARES | 419.631.848-74 | 10831.720159/2016-91 |
+| MARCELO HENRIQUE LINO | 312.779.378-26 | 10831.725023/2015-96 |
+| NATHALIA AUGUSTA DO NASCIMENTO SANTOS | 416.178.538-01 | 10831.720079/2016-35 |
+| WELLINGTON UVA CARVALHO | 450.645.708-05 | 10831.720098/2016-61 |
 
 Art. 4~~º~~ Este ato entrará em vigor na data de sua publicação no Diário Oficial da União. Os profissionais ora nomeados deverão realizar os procedimentos de inclusão no sistema informatizado de que trata a Instrução Normativa RFB 1.273/2012, publicada no DOU de 08/06/2012.
 

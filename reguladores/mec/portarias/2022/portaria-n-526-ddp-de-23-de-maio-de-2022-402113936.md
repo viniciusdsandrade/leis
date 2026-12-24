@@ -29,7 +29,11 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO DE ALMEIDA HERINGER</p></td>      <td rowspan="1" colspan="1"><p>8,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LUCIANO MARQUETTO</p></td>      <td rowspan="1" colspan="1"><p>7,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>BRUNO CESAR MORTATTI</p></td>      <td rowspan="1" colspan="1"><p>7,55</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | RODRIGO DE ALMEIDA HERINGER | 8,34 |
+| 2º | LUCIANO MARQUETTO | 7,77 |
+| 3º | BRUNO CESAR MORTATTI | 7,55 |
 
 Lista de Pessoas com Deficiência:
 

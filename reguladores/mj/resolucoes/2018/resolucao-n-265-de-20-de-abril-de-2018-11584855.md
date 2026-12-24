@@ -23,7 +23,10 @@ A COMISSÃO PERMANENTE DE ANÁLISE DE BENFEITORIAS - CPAB, instituída pela Inst
 
 **Art. 2º** Considerar como derivadas da ocupação de boa-fé, em conformidade com o estabelecido no Art. 1º, as benfeitorias instaladas pelos ocupantes não indígenas abaixo relacionados, cadastradas por Grupo Técnico designado pela Portaria n° 962/PRES, de 25 de agosto de 2005, que em consonância com o Art. 23 da IN nº 02, de 03/02/2012, são passíveis de indenização:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Laudo</p></td><td><p>Ocupante</p></td><td><p>Id</p></td></tr><tr><td><p>01</p></td><td><p>01</p></td><td><p>Maria Oliveira Tiota</p></td><td><p>19.230</p></td></tr><tr><td><p>02</p></td><td><p>02</p></td><td><p>Antonio Ferreira Duarte</p></td><td><p>19.231</p></td></tr></table>
+| Nº | Laudo | Ocupante | Id |
+| --- | --- | --- | --- |
+| 01 | 01 | Maria Oliveira Tiota | 19.230 |
+| 02 | 02 | Antonio Ferreira Duarte | 19.231 |
 
 **Art. 3º** A presente Resolução poderá ser objeto de recurso fundamentado ao Presidente da Funai, no prazo de 30 dias, a contar da publicação desta no Diário Oficial da União, conforme o disposto no Art. 18 da IN nº 02, de 03/02/2012, cuja interposição deverá ser comprovada por meio do protocolo junto a qualquer unidade descentralizada ou na sede da Funai.
 

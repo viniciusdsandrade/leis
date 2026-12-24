@@ -33,7 +33,11 @@ CONSIDERANDO o constante dos autos do Processo nº 53500.041695/2021-48, resolve
 
 **Art. 3º** Em razão da transformação, o quantitativo final dos cargos comissionados citados no art. 2º estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto no Anexo I da Portaria nº 372, de 16 de maio de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade após a</strong></p><p><strong>Resolução Interna nº 20/2021</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade proposta</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-III</p></td>      <td rowspan="1" colspan="1"><p>98</p></td>      <td rowspan="1" colspan="1"><p>99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-IV</p></td>      <td rowspan="1" colspan="1"><p>270</p></td>      <td rowspan="1" colspan="1"><p>268</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-V</p></td>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>68</p></td>     </tr>    </tbody>   </table>
+| **Código** | **Quantidade após a**<br>**Resolução Interna nº 20/2021** | **Quantidade proposta** |
+| --- | --- | --- |
+| CCT-III | 98 | 99 |
+| CCT-IV | 270 | 268 |
+| CCT-V | 67 | 68 |
 
 **Art. 4º** Esta Resolução Interna entrará em vigor na data de sua publicação.
 

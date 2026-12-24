@@ -23,10 +23,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1 . EscolaPolitécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Procion  Informática Ltda       </p><p></p>               </td>    <td>     <p>             57.711.657/0001-84       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4572011, nome:                   Hadron                   , versão:                   1.0A                   , código MD-5:                   200F85F5A8770D332A7E933E9866AFA3  *HADRONP       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Procion Informática Ltda | 57.711.657/0001-84 | Laudo de Análise Funcional de PAF-ECF número POL4572011, nome: Hadron , versão: 1.0A , código MD-5: 200F85F5A8770D332A7E933E9866AFA3 \*HADRONP |
 
 2\. InstitutoFiladélfia de Londrina - IFL
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>                     </p><p></p>                <p>                                    PoliSoftware do Brasil Ltda       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>                     </p><p></p>                <p>                                    05.033.191/0001-01       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número IFL0462011, nome:                   POLIPDV                   , versão: 2                   .2                   , código MD-5:       </p><p></p>                <p>             d25c54f41aa58de47c48cc9099357798       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PoliSoftware do Brasil Ltda | 05.033.191/0001-01 | Laudo de Análise Funcional de PAF-ECF número IFL0462011, nome: POLIPDV , versão: 2 .2 , código MD-5:<br>d25c54f41aa58de47c48cc9099357798 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

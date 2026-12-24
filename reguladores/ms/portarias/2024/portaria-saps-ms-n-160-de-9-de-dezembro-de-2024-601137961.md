@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.141343/2023-59</p></td>      <td rowspan="1" colspan="1"><p>XXX.967.824-XX</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA GOMES ENEAS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>2605704</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>RECIFE</p></td>      <td rowspan="1" colspan="1"><p>06/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.171254/2023-37</p></td>      <td rowspan="1" colspan="1"><p>XXX.287.834-XX</p></td>      <td rowspan="1" colspan="1"><p>FELIPE SOUTO DE LIMA</p></td>      <td rowspan="1" colspan="1"><p>2605897</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>SERTÂNIA</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.141343/2023-59 | XXX.967.824-XX | FERNANDA GOMES ENEAS DA SILVA | 2605704 | PE | RECIFE | 06/12/2023 |
+| 25000.171254/2023-37 | XXX.287.834-XX | FELIPE SOUTO DE LIMA | 2605897 | PE | SERTÂNIA | 08/04/2024 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.141343/2023-59</p></td>      <td rowspan="1" colspan="1"><p>XXX.967.824-XX</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA GOMES ENEAS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>2605704</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>SERTÂNIA</p></td>      <td rowspan="1" colspan="1"><p>11/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.171254/2023-37</p></td>      <td rowspan="1" colspan="1"><p>XXX.287.834-XX</p></td>      <td rowspan="1" colspan="1"><p>FELIPE SOUTO DE LIMA</p></td>      <td rowspan="1" colspan="1"><p>2605897</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>RECIFE</p></td>      <td rowspan="1" colspan="1"><p>11/11/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.141343/2023-59 | XXX.967.824-XX | FERNANDA GOMES ENEAS DA SILVA | 2605704 | PE | SERTÂNIA | 11/11/2024 |
+| 25000.171254/2023-37 | XXX.287.834-XX | FELIPE SOUTO DE LIMA | 2605897 | PE | RECIFE | 11/11/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

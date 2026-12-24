@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47388/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47388/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47388"
-sha256_texto: "d3edf37be8e2afe1943f16d4405e769e6aacdbdf58cb8fe9deb855a5559519ac"
+sha256_texto: "0cd5a2a3585e6d6d0bf7ecdac9e11990fd7c00a416d01215d648f1ca1bc99242"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 76, de 23 de outubro de 2013
@@ -27,11 +27,45 @@ O Delegado da Receita Federal do Brasil em Piracicaba, no uso da atribuição qu
 
 **Artigo 2º** - A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais serão remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Código/TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Polímeros de Cloreto de    Vinila (Cloreto de Polívilina - PVC) </p>    </td>    <td>    <p>3904.10.10 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Polímeros de Etileno    (Polietileno) </p>    </td>    <td>    <p>3901.20.29 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Polímeros de Propileno    (Polipropileno) </p>    </td>    <td>    <p>3902.10.10 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| Polímeros de Cloreto de Vinila (Cloreto de Polívilina - PVC) | 3904.10.10 | 5% |
+| Polímeros de Etileno (Polietileno) | 3901.20.29 | 5% |
+| Polímeros de Propileno (Polipropileno) | 3902.10.10 | 5% |
 
 **Artigo 3º** - Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir relacionados:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Finalidade </p>    </td>    <td>    <p>Código TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Tubos/Eletrodutos </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3917.23.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Conexões de PVC - Acessórios    </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3917.40.90 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Perfis / Tarugos / Varetas </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3916.20.00 </p>    </td>    <td>    <p>10% </p>    </td>   </tr>   <tr>    <td>    <p>Chapas </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3920.43.90 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Calhas / Bocais / Tampas /    Emendas/ Esquadros / Suportes / Cabeceiras / Caixa Eletrodutos / Caixa    Derivação </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3925.90.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Engates </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>7307.11.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Corpo Adaptador / Corpo    Furadeira / Porca Furadeira / Cônico Adaptador / Guia Tubo </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8205.10.00 </p>    </td>    <td>    <p>8% </p>    </td>   </tr>   <tr>    <td>    <p>Porta-Cossinete </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8466.10.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Segmento Espaço Hidrômetro /    Tubo Aletado </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8481.80.99 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Corpo Registro / Volante    Registro / Esfera Registro / Borboleta Registro / Tampa Volante / Haste    Válvula / Extremidade Bolsa / Porca Extremidade / Suporte </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8481.90.90 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Corpo Caixa Octogonal /    Fundo Móvel Caixa Octogonal </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8536.30.00 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Corpo Quadro Distribuição /    Moldura Quadro Distribuição / Tampa Quadro Distribuição / Trilho Quadro    Distribuição </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8538.10.00 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Corpos / Molduras / Tampas </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8538.90.90 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Perfis / Cantoneiras /    Emendas / Junção / Forro / Moldura </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3916.20.00 </p>    </td>    <td>    <p>10% </p>    </td>   </tr>   <tr>    <td>    <p>Janelas / Portas / Maximar /    Bandeiras / Venezianas </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3925.20.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Tubos / Mangueiras </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3917.32.90 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Subdutos / Tubos PE </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3917.21.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Tampas e Assentos Sanitários    </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3922.20.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Caixa de Descarga /    Acessórios </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3922.90.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Caixa D'Água / Tampa </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3925.10.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Cabo / Bandeja / Haste    Pincéis Rolos / Trinchas / Grelhas </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3926.90.90 </p>    </td>    <td>    <p>15% </p>    </td>   </tr>   <tr>    <td>    <p>Conjunto de Irrigação </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8424.81.21 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Válvulas </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8481.80.11 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Torneiras / Registros </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8481.80.19 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Engates </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>3917.33.00 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>   <tr>    <td>    <p>Curva Derivação </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8481.10.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Válvulas </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8481.30.00 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Registro Gaveta </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8481.80.93 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>   <tr>    <td>    <p>Corpo Registro </p>    </td>    <td>    <p>Industrialização </p>    </td>    <td>    <p>8481.80.95 </p>    </td>    <td>    <p>0% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Tubos/Eletrodutos | Industrialização | 3917.23.00 | 0% |
+| Conexões de PVC - Acessórios | Industrialização | 3917.40.90 | 0% |
+| Perfis / Tarugos / Varetas | Industrialização | 3916.20.00 | 10% |
+| Chapas | Industrialização | 3920.43.90 | 15% |
+| Calhas / Bocais / Tampas / Emendas/ Esquadros / Suportes / Cabeceiras / Caixa Eletrodutos / Caixa Derivação | Industrialização | 3925.90.00 | 5% |
+| Engates | Industrialização | 7307.11.00 | 5% |
+| Corpo Adaptador / Corpo Furadeira / Porca Furadeira / Cônico Adaptador / Guia Tubo | Industrialização | 8205.10.00 | 8% |
+| Porta-Cossinete | Industrialização | 8466.10.00 | 0% |
+| Segmento Espaço Hidrômetro / Tubo Aletado | Industrialização | 8481.80.99 | 5% |
+| Corpo Registro / Volante Registro / Esfera Registro / Borboleta Registro / Tampa Volante / Haste Válvula / Extremidade Bolsa / Porca Extremidade / Suporte | Industrialização | 8481.90.90 | 0% |
+| Corpo Caixa Octogonal / Fundo Móvel Caixa Octogonal | Industrialização | 8536.30.00 | 15% |
+| Corpo Quadro Distribuição / Moldura Quadro Distribuição / Tampa Quadro Distribuição / Trilho Quadro Distribuição | Industrialização | 8538.10.00 | 15% |
+| Corpos / Molduras / Tampas | Industrialização | 8538.90.90 | 15% |
+| Perfis / Cantoneiras / Emendas / Junção / Forro / Moldura | Industrialização | 3916.20.00 | 10% |
+| Janelas / Portas / Maximar / Bandeiras / Venezianas | Industrialização | 3925.20.00 | 0% |
+| Tubos / Mangueiras | Industrialização | 3917.32.90 | 5% |
+| Subdutos / Tubos PE | Industrialização | 3917.21.00 | 0% |
+| Tampas e Assentos Sanitários | Industrialização | 3922.20.00 | 5% |
+| Caixa de Descarga / Acessórios | Industrialização | 3922.90.00 | 5% |
+| Caixa D'Água / Tampa | Industrialização | 3925.10.00 | 0% |
+| Cabo / Bandeja / Haste Pincéis Rolos / Trinchas / Grelhas | Industrialização | 3926.90.90 | 15% |
+| Conjunto de Irrigação | Industrialização | 8424.81.21 | 0% |
+| Válvulas | Industrialização | 8481.80.11 | 0% |
+| Torneiras / Registros | Industrialização | 8481.80.19 | 0% |
+| Engates | Industrialização | 3917.33.00 | 5% |
+| Curva Derivação | Industrialização | 8481.10.00 | 0% |
+| Válvulas | Industrialização | 8481.30.00 | 0% |
+| Registro Gaveta | Industrialização | 8481.80.93 | 0% |
+| Corpo Registro | Industrialização | 8481.80.95 | 0% |
 
 **Artigo 4º** - Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

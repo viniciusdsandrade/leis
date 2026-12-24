@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68994/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68994/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68994"
-sha256_texto: "a6e792a307cc86b1ae43eb0d8b0977c2b6416f4214af99f4c88624a3911f8d76"
+sha256_texto: "bf472b6691d57e2e711657036b649891e66b31335f4cd9f128d3daabc6665a7a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 62, de 29 de outubro de 2015
@@ -45,4 +45,4 @@ Relação do CPF da pessoa física excluída.
 
 a
 
-<table>  	<col>  	<tr>  		<td>  			<p>000.794.305-97  			  			</p>  		</td>  	</tr>  </table>
+000.794.305-97

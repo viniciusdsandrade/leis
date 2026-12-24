@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Mampituba</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>034</p></td>      <td rowspan="1" colspan="1"><p>06/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033648/2024-95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Sant`Ana do Livramento</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>11.085</p></td>      <td rowspan="1" colspan="1"><p>23/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.034688/2024-54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Tavares</p></td>      <td rowspan="1" colspan="1"><p>Alagamentos - 1.2.3.0.0</p></td>      <td rowspan="1" colspan="1"><p>7537</p></td>      <td rowspan="1" colspan="1"><p>21/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.034587/2024-83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Torres</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>126</p></td>      <td rowspan="1" colspan="1"><p>02/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033369/2024-21</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Mampituba | Chuvas Intensas - 1.3.2.1.4 | 034 | 06/05/2024 | 59051.033648/2024-95 |
+| RS | Sant\`Ana do Livramento | Chuvas Intensas - 1.3.2.1.4 | 11.085 | 23/05/2024 | 59051.034688/2024-54 |
+| RS | Tavares | Alagamentos - 1.2.3.0.0 | 7537 | 21/05/2024 | 59051.034587/2024-83 |
+| RS | Torres | Chuvas Intensas - 1.3.2.1.4 | 126 | 02/05/2024 | 59051.033369/2024-21 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

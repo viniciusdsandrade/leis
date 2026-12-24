@@ -33,4 +33,12 @@ ALEXANDRE BALDY
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Titular do Projeto</p></td><td><p>Águas Cuiabá S.A.</p></td></tr><tr><td><p>CNPJ</p></td><td><p>14.995.581/0001-53</p></td></tr><tr><td><p>Nome do Projeto</p></td><td><p>Projeto Águas para o Futuro - Projeto de Abastecimento de Água e Esgotamento Sanitário para o Município de Cuiabá/MT</p></td></tr><tr><td><p>Descrição do Projeto</p></td><td><p>Ampliação e melhorias dos sistemas de abastecimento de água e de esgotamento sanitário no município de Cuiabá/MT envolvendo três sistemas de abastecimento de água (Ribeirão do Lipa, Parque Cuiabá e Coophema) e dois sistemas de esgotamento sanitário (Don Aquino e Tijucal)</p></td></tr><tr><td><p>Setor</p></td><td><p>Saneamento Básico</p></td></tr><tr><td><p>Modalidade</p></td><td><p>Abastecimento de Água e Esgotamento Sanitário</p></td></tr><tr><td><p>Local de implantação do projeto</p></td><td><p>Cuiabá/MT</p></td></tr><tr><td><p>Processo Administrativo</p></td><td><p>80000.008683/2018-10</p></td></tr></table>
+| Titular do Projeto | Águas Cuiabá S.A. |
+| --- | --- |
+| CNPJ | 14.995.581/0001-53 |
+| Nome do Projeto | Projeto Águas para o Futuro - Projeto de Abastecimento de Água e Esgotamento Sanitário para o Município de Cuiabá/MT |
+| Descrição do Projeto | Ampliação e melhorias dos sistemas de abastecimento de água e de esgotamento sanitário no município de Cuiabá/MT envolvendo três sistemas de abastecimento de água (Ribeirão do Lipa, Parque Cuiabá e Coophema) e dois sistemas de esgotamento sanitário (Don Aquino e Tijucal) |
+| Setor | Saneamento Básico |
+| Modalidade | Abastecimento de Água e Esgotamento Sanitário |
+| Local de implantação do projeto | Cuiabá/MT |
+| Processo Administrativo | 80000.008683/2018-10 |

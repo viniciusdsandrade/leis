@@ -41,7 +41,10 @@ VI - Consideração do Fator C negativo de R$ 0,98692 na Tarifa de Pedágio reaj
 
 **Art. 2º** Aprovar, a Tarifa de Pedágio, para a categoria 1, na forma da tabela a seguir, nas praças de pedágio P1, em Cristalina/GO; P2, em Paracatu/MG; P3, em Lagoa Grande/MG, P4, em João Pinheiro/MG, P5, em Canoeiras/MG, P6, em Felixlândia/MG, P7, em Curvelo/MG, P8, em Sete Lagoas/MG, P9, em Itabirito/MG, P10, em Conselheiro Lafaiete/MG e P11, em Juiz de Fora/MG:
 
-<table><tr></tr><tr><td><p>Praça de Pedágio</p></td><td><p>P1 a P11</p></td></tr><tr><td><p>Tarifa não arredondada</p></td><td><p>R$ 2,91096</p></td></tr><tr><td><p>Tarifa arredondada</p></td><td><p>R$ 2,90</p></td></tr></table>
+| Praça de Pedágio | P1 a P11 |
+| --- | --- |
+| Tarifa não arredondada | R$ 2,91096 |
+| Tarifa arredondada | R$ 2,90 |
 
 **Art. 3º** Esta Deliberação entrará em vigor a partir de zero hora do dia 19 de novembro de 2019.
 
@@ -53,4 +56,15 @@ Diretor-Geral
 
 TABELA DE TARIFAS
 
-<table><tr></tr><tr><td><p>Categoria de Veículo</p></td><td><p>Tipo de Veículo</p></td><td><p>Número de Eixos</p></td><td><p>Rodagem</p></td><td><p>Multiplicador da Tarifa</p></td><td><p>Valores a serem Praticados</p></td></tr><tr><td><p>1</p></td><td><p>Automóvel, caminhonete e furgão</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>1,0</p></td><td><p>2,90</p></td></tr><tr><td><p>2</p></td><td><p>Caminhão leve, Ônibus, caminhão-trator e furgão</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>2,0</p></td><td><p>5,80</p></td></tr><tr><td><p>3</p></td><td><p>Automóvel e caminhonete com semirreboque</p></td><td><p>3</p></td><td><p>Simples</p></td><td><p>1,5</p></td><td><p>4,35</p></td></tr><tr><td><p>4</p></td><td><p>Caminhão, caminhão-trator, caminhão-trator com semirreboque e Ônibus</p></td><td><p>3</p></td><td><p>Dupla</p></td><td><p>3,0</p></td><td><p>8,70</p></td></tr><tr><td><p>5</p></td><td><p>Automóvel e caminhonete com reboque</p></td><td><p>4</p></td><td><p>Simples</p></td><td><p>2,0</p></td><td><p>5,80</p></td></tr><tr><td><p>6</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>4</p></td><td><p>Dupla</p></td><td><p>4,0</p></td><td><p>11,60</p></td></tr><tr><td><p>7</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>5</p></td><td><p>Dupla</p></td><td><p>5,0</p></td><td><p>14,50</p></td></tr><tr><td><p>8</p></td><td><p>Caminhão com reboque, caminhão-trator com semirreboque</p></td><td><p>6</p></td><td><p>Dupla</p></td><td><p>6,0</p></td><td><p>17,40</p></td></tr><tr><td><p>9</p></td><td><p>Motocicletas, motonetas, bicicletas moto</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>0,5</p></td><td><p>1,45</p></td></tr><tr><td><p>10</p></td><td><p>Veículos oficiais e do Corpo Diplomático</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Categoria de Veículo | Tipo de Veículo | Número de Eixos | Rodagem | Multiplicador da Tarifa | Valores a serem Praticados |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | Simples | 1,0 | 2,90 |
+| 2 | Caminhão leve, Ônibus, caminhão-trator e furgão | 2 | Dupla | 2,0 | 5,80 |
+| 3 | Automóvel e caminhonete com semirreboque | 3 | Simples | 1,5 | 4,35 |
+| 4 | Caminhão, caminhão-trator, caminhão-trator com semirreboque e Ônibus | 3 | Dupla | 3,0 | 8,70 |
+| 5 | Automóvel e caminhonete com reboque | 4 | Simples | 2,0 | 5,80 |
+| 6 | Caminhão com reboque, caminhão-trator com semirreboque | 4 | Dupla | 4,0 | 11,60 |
+| 7 | Caminhão com reboque, caminhão-trator com semirreboque | 5 | Dupla | 5,0 | 14,50 |
+| 8 | Caminhão com reboque, caminhão-trator com semirreboque | 6 | Dupla | 6,0 | 17,40 |
+| 9 | Motocicletas, motonetas, bicicletas moto | 2 | Simples | 0,5 | 1,45 |
+| 10 | Veículos oficiais e do Corpo Diplomático | - | - | - | - |

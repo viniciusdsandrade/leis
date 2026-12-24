@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45930/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45930/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45930"
-sha256_texto: "a69df3d3e4446c99d0475363e467b851dacc6bf13e9779d836486928aa9f82f0"
+sha256_texto: "a379130a28ef5b6257f5d549daebe936408892d759c1e5017e801333c1e018c1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 16, de 10 de setembro de 2013
@@ -35,4 +35,8 @@ ANEXO ÚNICO
 
 Enquadramento de produto para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p> CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>05.007.154/0001-29</p>    </td>    <td>    <p>VELHA CRUZ    (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>05.007.154/0001-29</p>    </td>    <td>    <p>VELHA CRUZ    (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 376ml    até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>E</p>    </td>   </tr>   <tr>    <td>    <p>05.007.154/0001-29</p>    </td>    <td>    <p>VELHA CRUZ    (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 181ml    até 375ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>I</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.007.154/0001-29 | VELHA CRUZ (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | H |
+| 05.007.154/0001-29 | VELHA CRUZ (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | E |
+| 05.007.154/0001-29 | VELHA CRUZ (RECIPIENTE NAO-RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | I |

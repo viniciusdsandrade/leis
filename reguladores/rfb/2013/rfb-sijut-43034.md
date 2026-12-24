@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43034/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43034/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43034"
-sha256_texto: "d9b260467451e16540c4e24f21d047952b2c80540c2a16f5389e92f629076d79"
+sha256_texto: "74d86016128912ca1546960b816e8f9e874a8787fae4c21c12f17719b9256a6b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 26, de 14 de junho de 2013
@@ -25,7 +25,10 @@ O CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DRF/SJC/SP, no u
 
 **Art. 1º** Declarar o CANCELAMENTO de ofício das inscrições abaixo relacionadas no Cadastro de Pessoas Físicas, por haver sido atribuído mais de um número de inscrição para a mesma pessoa física:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>TITULAR </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>403.482.778-57 </p>    </td>    <td>    <p>JOÃO GONÇALVES DE CAMPOS NETO </p>    </td>    <td>    <p>13893.001598/2010-79 </p>    </td>   </tr>   <tr>    <td>    <p>395.487.578-00 </p>    </td>    <td>    <p>JOÃO GONÇALVES CAMPOS NETO </p>    </td>    <td>    <p>13893.001598/2010-79 </p>    </td>   </tr>  </table>
+| CPF | TITULAR | PROCESSO |
+| --- | --- | --- |
+| 403.482.778-57 | JOÃO GONÇALVES DE CAMPOS NETO | 13893.001598/2010-79 |
+| 395.487.578-00 | JOÃO GONÇALVES CAMPOS NETO | 13893.001598/2010-79 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -209,7 +209,11 @@ c) Relatórios de acompanhamento físico-financeiro das obras, elaborados pela(s
 
 8.1. O custo estimado para o desenvolvimento de projeto de obra ou serviço de engenharia até que alcance o nível N4 não deverá ser superior aos percentuais indicados na tabela abaixo em relação ao valor total de implantação do projeto:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível de Maturidade de Desenvolvimento do projeto proposto</p></td>      <td rowspan="1" colspan="1"><p>Valor percentual do desenvolvimento do projeto em relação ao valor total do projeto proposto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N1</p></td>      <td rowspan="1" colspan="1"><p>10%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N2</p></td>      <td rowspan="1" colspan="1"><p>8%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N3</p></td>      <td rowspan="1" colspan="1"><p>5%</p></td>     </tr>    </tbody>   </table>
+| Nível de Maturidade de Desenvolvimento do projeto proposto | Valor percentual do desenvolvimento do projeto em relação ao valor total do projeto proposto |
+| --- | --- |
+| N1 | 10% |
+| N2 | 8% |
+| N3 | 5% |
 
 8.2. A Eletrobras poderá realizar as contratações que forem necessárias e suficientes para o detalhamento dos projetos em nível de maturidade adequado para a sua plena implementação, observados os prazos e custos estabelecidos para a execução do PROJETO.
 

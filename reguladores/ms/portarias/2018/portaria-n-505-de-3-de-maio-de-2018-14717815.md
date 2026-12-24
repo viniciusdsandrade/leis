@@ -29,7 +29,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitada a Clínica Radioisótopos, localizada em Niterói/RJ, como Serviço Isolado de Radioterapia (Código 17.04).
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Radioisótopos - Niterói/RJ</p></td><td><p>22272962</p></td><td><p>Serviço Isolado de Radioterapia</p></td><td><p>30.060.248/0002-90</p></td></tr></table>
+| Estabelecimento - Município/UF | CNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Radioisótopos - Niterói/RJ | 22272962 | Serviço Isolado de Radioterapia | 30.060.248/0002-90 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

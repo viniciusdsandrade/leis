@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52778/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52778/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52778"
-sha256_texto: "b6b88f3c9c42b656fa0831427974b3806793a8edb738bdf2e9a7fbbdf9b56d5e"
+sha256_texto: "5e3a0cfbb2a643a17861e25fc06b53a8bd1a9b270124321e24b250a73be654d5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/JAG nº 1, de 21 de maio de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM JAGUARÃO, no uso
 
 **Art. 1°** Incluír no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>Nº DO PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11042.720079/2014-22</p>    </td>    <td>    <p>LUCIAN MARTINS CAMPOS</p>    </td>    <td>    <p>006.624.220-74</p>    </td>   </tr>  </table>
+| Nº DO PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11042.720079/2014-22 | LUCIAN MARTINS CAMPOS | 006.624.220-74 |
 
 **Art. 2°** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

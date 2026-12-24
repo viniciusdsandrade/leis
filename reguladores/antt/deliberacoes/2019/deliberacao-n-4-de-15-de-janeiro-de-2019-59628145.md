@@ -29,4 +29,6 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Ano</p></td><td><p>2018</p></td><td><p>2019</p></td><td><p>2020</p></td><td><p>2021</p></td><td><p>2022</p></td></tr><tr><td><p>Meta de</p><p>Segurança</p></td><td><p>5,10</p></td><td><p>5,04</p></td><td><p>4,88</p></td><td><p>4,77</p></td><td><p>4,66</p></td></tr></table>
+| Ano | 2018 | 2019 | 2020 | 2021 | 2022 |
+| --- | --- | --- | --- | --- | --- |
+| Meta de<br>Segurança | 5,10 | 5,04 | 4,88 | 4,77 | 4,66 |

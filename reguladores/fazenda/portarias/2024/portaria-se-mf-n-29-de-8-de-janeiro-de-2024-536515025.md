@@ -57,4 +57,11 @@ DARIO CARNEVALLI DURIGAN
 
 GRUPO DE TRABALHO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>EXERCÍCIO</p></td>      <td rowspan="1" colspan="1"><p>REGIME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jerônimo Pereira de Souza</p></td>      <td rowspan="1" colspan="1"><p>Coordenador do GT - CARF</p></td>      <td rowspan="1" colspan="1"><p>Parcial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cláudia Dolores Rosa</p></td>      <td rowspan="1" colspan="1"><p>CARF</p></td>      <td rowspan="1" colspan="1"><p>Parcial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guilherme Henrique Diogo Ferreira</p></td>      <td rowspan="1" colspan="1"><p>RFB</p></td>      <td rowspan="1" colspan="1"><p>Parcial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Paula Gervasio Silveira</p></td>      <td rowspan="1" colspan="1"><p>RFB</p></td>      <td rowspan="1" colspan="1"><p>Parcial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Darlon Costa Duarte</p></td>      <td rowspan="1" colspan="1"><p>PGFN</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodrigo Moreira Lopes</p></td>      <td rowspan="1" colspan="1"><p>PGFN</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| NOME | EXERCÍCIO | REGIME |
+| --- | --- | --- |
+| Jerônimo Pereira de Souza | Coordenador do GT - CARF | Parcial |
+| Cláudia Dolores Rosa | CARF | Parcial |
+| Guilherme Henrique Diogo Ferreira | RFB | Parcial |
+| Ana Paula Gervasio Silveira | RFB | Parcial |
+| Darlon Costa Duarte | PGFN | - |
+| Rodrigo Moreira Lopes | PGFN | - |

@@ -29,11 +29,11 @@ SERGIO WESTPHALEN ETCHEGOYEN
 
 PRINCÍPIOS, DIRETRIZES E RESPONSABILIDADES RELACIONADOS À SEGURANÇA DA INFORMAÇÃOPARA O TRATAMENTO DA INFORMAÇÃO EM AMBIENTE DE COMPUTAÇÃO EM NUVEM.
 
-<table><tr><td><p>ORIGEM</p></td></tr></table>
+ORIGEM
 
 Departamento de Segurança da Informação e Comunicações.
 
-<table><tr><td><p>REFERÊNCIA LEGAL, NORMATIVA E BIBLIOGRÁFICA</p></td></tr></table>
+REFERÊNCIA LEGAL, NORMATIVA E BIBLIOGRÁFICA
 
 Lei nº 12.527, de 18 de novembro de 2011.
 
@@ -55,11 +55,11 @@ Instrução Normativa nº 04 do Ministério do Planejamento Desenvolvimento e Ge
 
 CONSELHO NACIONAL DE ARQUIVO (Brasil). Glossário: Documentos Arquivísticos Digitais, 6ª versão, Rio de Janeiro: CONARQ, 2014.
 
-<table><tr><td><p>CAMPO DE APLICAÇÃO</p></td></tr></table>
+CAMPO DE APLICAÇÃO
 
 Esta norma se aplica no âmbito da Administração Pública Federal, direta e indireta.
 
-<table><tr><td><p>SUMÁRIO</p></td></tr></table>
+SUMÁRIO
 
 1\. OBJETIVO
 

@@ -33,4 +33,14 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR ESTADO, MUNICÍPIO E POR CÓDIGO DO CADASTRO NACIONAL DE ESTABELECIMENTOS DE SAÚDE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>292430</p></td>      <td rowspan="1" colspan="1"><p>PIATÃ</p></td>      <td rowspan="1" colspan="1"><p>2508613</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>313507</p></td>      <td rowspan="1" colspan="1"><p>JAMPRUCA</p></td>      <td rowspan="1" colspan="1"><p>9229361</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>313890</p></td>      <td rowspan="1" colspan="1"><p>MACHACALIS</p></td>      <td rowspan="1" colspan="1"><p>9396454</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>510410</p></td>      <td rowspan="1" colspan="1"><p>GUARANTÃ DO NORTE</p></td>      <td rowspan="1" colspan="1"><p>9874305</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431036</p></td>      <td rowspan="1" colspan="1"><p>IMIGRANTE</p></td>      <td rowspan="1" colspan="1"><p>9245367</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431505</p></td>      <td rowspan="1" colspan="1"><p>PORTO MAUÁ</p></td>      <td rowspan="1" colspan="1"><p>2249898</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>6 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>6 POLOS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td></tr>
+<tr><td>BA</td><td>292430</td><td>PIATÃ</td><td>2508613</td></tr>
+<tr><td>MG</td><td>313507</td><td>JAMPRUCA</td><td>9229361</td></tr>
+<tr><td>MG</td><td>313890</td><td>MACHACALIS</td><td>9396454</td></tr>
+<tr><td>MT</td><td>510410</td><td>GUARANTÃ DO NORTE</td><td>9874305</td></tr>
+<tr><td>RS</td><td>431036</td><td>IMIGRANTE</td><td>9245367</td></tr>
+<tr><td>RS</td><td>431505</td><td>PORTO MAUÁ</td><td>2249898</td></tr>
+<tr><td colspan="2">TOTAL</td><td>6 MUNICÍPIOS</td><td>6 POLOS</td></tr>
+</table>

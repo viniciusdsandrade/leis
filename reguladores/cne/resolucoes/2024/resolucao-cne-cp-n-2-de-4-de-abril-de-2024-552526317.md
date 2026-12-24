@@ -47,28 +47,106 @@ LUIZ ROBERTO LIZA CURI
 
 EIXOS E ÁREAS TECNOLÓGICAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EIXO: AMBIENTE E SAÚDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área Tecnológica: Proteção e Reabilitação de Ecossistema.</p><p>Área Tecnológica: Gestão e Promoção da Saúde e Bem-estar.</p></td>     </tr>    </tbody>   </table>
+EIXO: AMBIENTE E SAÚDE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EIXO: CONTROLE E PROCESSOS INDUSTRIAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área Tecnológica: Eletrônica e Automação.</p><p>Área Tecnológica: Sistemas de Energia.</p><p>Área Tecnológica: Metalmecânica.</p><p>Área Tecnológica: Manutenção e Operação.</p></td>     </tr>    </tbody>   </table>
+Área Tecnológica: Proteção e Reabilitação de Ecossistema.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EIXO: DESENVOLVIMENTO EDUCACIONAL E SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área Tecnológica: Gestão Educacional.</p><p>Área Tecnológica: Intervenção Social.</p><p>Área Tecnológica: Tecnologia, Inovação e Práticas Laboratoriais.</p></td>     </tr>    </tbody>   </table>
+Área Tecnológica: Gestão e Promoção da Saúde e Bem-estar.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EIXO: GESTÃO E NEGÓCIOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área Tecnológica: Comercial.</p><p>Área Tecnológica: Gerencial.</p><p>Área Tecnológica: Operações Financeiras.</p></td>     </tr>    </tbody>   </table>
+EIXO: CONTROLE E PROCESSOS INDUSTRIAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EIXO: INFORMAÇÃO E COMUNICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área Tecnológica: Desenvolvimento de Sistemas.</p><p>Área Tecnológica: Gestão e Segurança.</p><p>Área Tecnológica: Infraestrutura de Informação e Comunicação.</p></td>     </tr>    </tbody>   </table>
+Área Tecnológica: Eletrônica e Automação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EIXO: INFRAESTRUTURA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área Tecnológica: Construção de Obras.</p><p>Área Tecnológica: Mensuração Espacial e Volumétrica.</p><p>Área Tecnológica: Operações de Transporte.</p></td>     </tr>    </tbody>   </table>
+Área Tecnológica: Sistemas de Energia.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EIXO: MILITAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área Tecnológica: Combate Aéreo.</p><p>Área Tecnológica: Combate Naval.</p><p>Área Tecnológica: Combate Terrestre.</p></td>     </tr>    </tbody>   </table>
+Área Tecnológica: Metalmecânica.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EIXO: PRODUÇÃO ALIMENTÍCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sem divisão em áreas tecnológicas.</p></td>     </tr>    </tbody>   </table>
+Área Tecnológica: Manutenção e Operação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EIXO: PRODUÇÃO CULTURAL E DESIGN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área Tecnológica: Manifestações Artísticas.</p><p>Área Tecnológica: Design.</p><p>Área Tecnológica: Comunicação Midiática.</p></td>     </tr>    </tbody>   </table>
+EIXO: DESENVOLVIMENTO EDUCACIONAL E SOCIAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EIXO: PRODUÇÃO INDUSTRIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área Tecnológica: Materiais.</p><p>Área Tecnológica: Química.</p><p>Área Tecnológica: Manufatura.</p><p>Área Tecnológica: Têxtil e Vestuário.</p></td>     </tr>    </tbody>   </table>
+Área Tecnológica: Gestão Educacional.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EIXO: RECURSOS NATURAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área Tecnológica: Produção Agrícola e Pecuária.</p><p>Área Tecnológica: Silvicultura.</p><p>Área Tecnológica: Pesca e Aquicultura.</p><p>Área Tecnológica: Mineração e Extração.</p></td>     </tr>    </tbody>   </table>
+Área Tecnológica: Intervenção Social.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EIXO: SEGURANÇA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sem divisão em áreas.</p></td>     </tr>    </tbody>   </table>
+Área Tecnológica: Tecnologia, Inovação e Práticas Laboratoriais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EIXO: TURISMO, HOSPITALIDADE E LAZER</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área Tecnológica: Apoio técnico a eventos.</p><p>Área Tecnológica: Serviços de Gastronomia.</p><p>Área Tecnológica: Acolhimento e Hospedagem.</p><p>Área Tecnológica: Recreação e Sociabilidade.</p><p>Área Tecnológica: Atividades Turísticas.</p></td>     </tr>    </tbody>   </table>
+EIXO: GESTÃO E NEGÓCIOS
+
+Área Tecnológica: Comercial.
+
+Área Tecnológica: Gerencial.
+
+Área Tecnológica: Operações Financeiras.
+
+EIXO: INFORMAÇÃO E COMUNICAÇÃO
+
+Área Tecnológica: Desenvolvimento de Sistemas.
+
+Área Tecnológica: Gestão e Segurança.
+
+Área Tecnológica: Infraestrutura de Informação e Comunicação.
+
+EIXO: INFRAESTRUTURA
+
+Área Tecnológica: Construção de Obras.
+
+Área Tecnológica: Mensuração Espacial e Volumétrica.
+
+Área Tecnológica: Operações de Transporte.
+
+EIXO: MILITAR
+
+Área Tecnológica: Combate Aéreo.
+
+Área Tecnológica: Combate Naval.
+
+Área Tecnológica: Combate Terrestre.
+
+EIXO: PRODUÇÃO ALIMENTÍCIA
+
+Sem divisão em áreas tecnológicas.
+
+EIXO: PRODUÇÃO CULTURAL E DESIGN
+
+Área Tecnológica: Manifestações Artísticas.
+
+Área Tecnológica: Design.
+
+Área Tecnológica: Comunicação Midiática.
+
+EIXO: PRODUÇÃO INDUSTRIAL
+
+Área Tecnológica: Materiais.
+
+Área Tecnológica: Química.
+
+Área Tecnológica: Manufatura.
+
+Área Tecnológica: Têxtil e Vestuário.
+
+EIXO: RECURSOS NATURAIS
+
+Área Tecnológica: Produção Agrícola e Pecuária.
+
+Área Tecnológica: Silvicultura.
+
+Área Tecnológica: Pesca e Aquicultura.
+
+Área Tecnológica: Mineração e Extração.
+
+EIXO: SEGURANÇA
+
+Sem divisão em áreas.
+
+EIXO: TURISMO, HOSPITALIDADE E LAZER
+
+Área Tecnológica: Apoio técnico a eventos.
+
+Área Tecnológica: Serviços de Gastronomia.
+
+Área Tecnológica: Acolhimento e Hospedagem.
+
+Área Tecnológica: Recreação e Sociabilidade.
+
+Área Tecnológica: Atividades Turísticas.

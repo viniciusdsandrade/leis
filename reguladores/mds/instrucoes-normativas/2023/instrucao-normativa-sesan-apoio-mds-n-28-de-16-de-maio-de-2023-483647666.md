@@ -63,7 +63,14 @@ Processo construtivo: corresponde aos processos de edificação e instalação d
 
 Os valores unitários de referência para celebração de parcerias no âmbito do Programa Cisternas para a implementação da referida tecnologia social são os dispostos na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado</p></td>      <td rowspan="1" colspan="1"><p>Valor de Referência da Tecnologia</p></td>      <td rowspan="1" colspan="1"><p>ISS (5%)</p></td>      <td rowspan="1" colspan="1"><p>Valor Unitário Total com ISS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>26.215,30</p></td>      <td rowspan="1" colspan="1"><p>1.379,75</p></td>      <td rowspan="1" colspan="1"><p>27.595,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>26.979,69</p></td>      <td rowspan="1" colspan="1"><p>1.419,98</p></td>      <td rowspan="1" colspan="1"><p>28.399,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>29.995,94</p></td>      <td rowspan="1" colspan="1"><p>1.578,73</p></td>      <td rowspan="1" colspan="1"><p>31.574,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>26.827,91</p></td>      <td rowspan="1" colspan="1"><p>1.412,00</p></td>      <td rowspan="1" colspan="1"><p>28.239,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>24.072,77</p></td>      <td rowspan="1" colspan="1"><p>1.266,99</p></td>      <td rowspan="1" colspan="1"><p>25.339,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>26.796,57</p></td>      <td rowspan="1" colspan="1"><p>1.410,35</p></td>      <td rowspan="1" colspan="1"><p>28.206,91</p></td>     </tr>    </tbody>   </table>
+| Estado | Valor de Referência da Tecnologia | ISS (5%) | Valor Unitário Total com ISS |
+| --- | --- | --- | --- |
+| Acre | 26.215,30 | 1.379,75 | 27.595,05 |
+| Amapá | 26.979,69 | 1.419,98 | 28.399,68 |
+| Amazonas | 29.995,94 | 1.578,73 | 31.574,67 |
+| Pará | 26.827,91 | 1.412,00 | 28.239,91 |
+| Rondônia | 24.072,77 | 1.266,99 | 25.339,75 |
+| Roraima | 26.796,57 | 1.410,35 | 28.206,91 |
 
 Os valores unitários de referência incluem recursos para adimplemento do Imposto Sobre Serviços (ISS) e, com vistas à garantia da exequibilidade nos diferentes municípios, preveem a exação fiscal mais onerosa possível - alíquota máxima de 5% e base de cálculo aferida sem deduções, sendo que a definição dos valores unitários efetivos a serem estabelecidos nos editais de chamada pública e nos contratos celebrados junto às entidades executoras deve considerar a exação efetiva do ISS em cada municipalidade.
 

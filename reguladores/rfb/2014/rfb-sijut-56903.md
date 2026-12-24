@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56903/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56903/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56903"
-sha256_texto: "07b423ee430258a47b7d8847e7cc88cd06bf1b275579d749a411cc217be684c9"
+sha256_texto: "70413d67f5fb081dd6ae9390da43c607a7804aebfae03830b9ca2004319ce8c6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derpf/SPO nº 1, de 3 de outubro de 2014
@@ -43,4 +43,7 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>000.597.378-32  			  			</p>  		</td>  		<td>  			<p>011.530.258-17</p>  		</td>  		<td>  			<p>352.260.218-87</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>001.166.108-91</p>  		</td>  		<td>  			<p>064.513.228-49  			  			</p>  		</td>  		<td>  			<p>399.260.528-00  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>002.504.908-97  			  			</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  	</tr>  </table>
+| 000.597.378-32 | 011.530.258-17 | 352.260.218-87 |
+| --- | --- | --- |
+| 001.166.108-91 | 064.513.228-49 | 399.260.528-00 |
+| 002.504.908-97 |  |  |

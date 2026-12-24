@@ -37,4 +37,6 @@ ALEXANDRE BALDY
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td></tr><tr><td><p>Prefeitura Municipal de Nova Veneza/SC</p></td><td><p>443.2.0409/2017</p></td><td><p>Obras de Qualificação Viária do Município de Nova Veneza/SC</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro |
+| --- | --- | --- | --- |
+| Prefeitura Municipal de Nova Veneza/SC | 443.2.0409/2017 | Obras de Qualificação Viária do Município de Nova Veneza/SC | Banco Regional de Desenvolvimento do Extremo Sul - BRDE |

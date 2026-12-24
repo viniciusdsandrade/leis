@@ -29,4 +29,12 @@ LUCIANA MENDES SANTOS SERVO
 
 ## ANEXO I — PLANO DE METAS DE DESEMPENHO INSTITUCIONAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Metas Globais - 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>550 Publicações baseadas em diagnósticos, estudos e pesquisas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47 Documentos externos (revistos) e internos (produzidos) entregues a parceiros da União</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6 Ações institucionais para ampliação da equidade, diversidade, inclusão e acessibilidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.150.000 Visualizações dos sites do Ipea</p></td>     </tr>    </tbody>   </table>
+Metas Globais - 2025
+
+550 Publicações baseadas em diagnósticos, estudos e pesquisas
+
+47 Documentos externos (revistos) e internos (produzidos) entregues a parceiros da União
+
+6 Ações institucionais para ampliação da equidade, diversidade, inclusão e acessibilidade
+
+5.150.000 Visualizações dos sites do Ipea

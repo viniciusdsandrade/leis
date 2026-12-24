@@ -25,15 +25,40 @@ A COMISSÃO PERMANENTE DE ANÁLISE DE BENFEITORIAS - CPAB, instituída pela Inst
 
 **Art. 2º** Considerar como derivadas da ocupação de boa-fé, em conformidade com o estabelecido no Art. 1º, as benfeitorias instaladas pelos ocupantes não indígenas abaixo relacionados, cadastradas pelos grupos técnicos em referencia, que em consonância com o Art. 23 da IN nº 02, de 03/02/2012, são passíveis de indenização:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Laudo</p></td><td><p>Ocupante</p></td><td><p>Denominação do Imóvel</p></td><td><p>Id_Laudo</p></td></tr><tr><td><p>1</p></td><td><p>409</p></td><td><p>Agenor Barreto (espólio)</p></td><td><p>Fazenda Pedra Branca</p></td><td><p>20.932</p></td></tr><tr><td><p>2</p></td><td><p>461</p></td><td><p>Agropecuária João Alves de Lima</p></td><td><p>Fazenda Bom Jardim</p></td><td><p>20.990</p></td></tr><tr><td><p>3</p></td><td><p>413</p></td><td><p>Antônio Santos Cardoso</p></td><td><p>Fazenda São Vicente</p></td><td><p>20.926</p></td></tr><tr><td><p>4</p></td><td><p>464</p></td><td><p>Carlos Mascarenhas</p></td><td><p>Fazenda Pirapitanga</p></td><td><p>21.214</p></td></tr><tr><td><p>5</p></td><td><p>462</p></td><td><p>Dourival Freitas Bastos</p></td><td><p>Fazenda Califórnia</p></td><td><p>21.212</p></td></tr><tr><td><p>6</p></td><td><p>463</p></td><td><p>Erivaldo Bastos Gomes</p></td><td><p>Fazenda Ibirapitanga</p></td><td><p>21.213</p></td></tr><tr><td><p>7</p></td><td><p>458</p></td><td><p>Erivaldo Bastos Gomes</p></td><td><p>Fazenda Boa Esperança</p></td><td><p>20.987</p></td></tr><tr><td><p>8</p></td><td><p>387</p></td><td><p>Gilberto Brito Alves</p></td><td><p>Fazenda Boa Vida</p></td><td><p>20.878</p></td></tr><tr><td><p>9</p></td><td><p>477</p></td><td><p>Helci de Castro Machado (espólio)</p></td><td><p>Fazenda Santo Antônio</p></td><td><p>21.227</p></td></tr><tr><td><p>10</p></td><td><p>478</p></td><td><p>Helci de Castro Machado (espólio)</p></td><td><p>Fazenda Santo Antônio</p></td><td><p>21.228</p></td></tr><tr><td><p>11</p></td><td><p>386</p></td><td><p>Jayme Oliveira do Amor</p></td><td><p>Fazenda Serra Azul</p></td><td><p>20.882</p></td></tr><tr><td><p>12</p></td><td><p>447</p></td><td><p>Jerusa Teixeira Lima (espólio)</p></td><td><p>Fazenda Fartura</p></td><td><p>20.976</p></td></tr><tr><td><p>13</p></td><td><p>485</p></td><td><p>Jerusa Teixeira Lima (espólio)</p></td><td><p>Pasto da Toca da Onça</p></td><td><p>21.235</p></td></tr><tr><td><p>14</p></td><td><p>403</p></td><td><p>Josino Pinto Correia</p></td><td><p>Fazenda Santa Madalena</p></td><td><p>20.940</p></td></tr><tr><td><p>15</p></td><td><p>480</p></td><td><p>Luiz Carlos Tavares Pinto (espólio)</p></td><td><p>Fazenda Alvorada</p></td><td><p>21.230</p></td></tr><tr><td><p>16</p></td><td><p>429</p></td><td><p>Marcos Vinicios Gaspar Guimarães</p></td><td><p>Fazenda Santa Marina</p></td><td><p>20.904</p></td></tr><tr><td><p>17</p></td><td><p>465</p></td><td><p>Milton Oliveira Mascarenhas</p></td><td><p>Fazenda Colorado</p></td><td><p>21.215</p></td></tr><tr><td><p>18</p></td><td><p>466</p></td><td><p>Tito Barreiros Machado (espólio)</p></td><td><p>Fazenda Bonança</p></td><td><p>21.216</p></td></tr></table>
+| Nº | Laudo | Ocupante | Denominação do Imóvel | Id\_Laudo |
+| --- | --- | --- | --- | --- |
+| 1 | 409 | Agenor Barreto (espólio) | Fazenda Pedra Branca | 20.932 |
+| 2 | 461 | Agropecuária João Alves de Lima | Fazenda Bom Jardim | 20.990 |
+| 3 | 413 | Antônio Santos Cardoso | Fazenda São Vicente | 20.926 |
+| 4 | 464 | Carlos Mascarenhas | Fazenda Pirapitanga | 21.214 |
+| 5 | 462 | Dourival Freitas Bastos | Fazenda Califórnia | 21.212 |
+| 6 | 463 | Erivaldo Bastos Gomes | Fazenda Ibirapitanga | 21.213 |
+| 7 | 458 | Erivaldo Bastos Gomes | Fazenda Boa Esperança | 20.987 |
+| 8 | 387 | Gilberto Brito Alves | Fazenda Boa Vida | 20.878 |
+| 9 | 477 | Helci de Castro Machado (espólio) | Fazenda Santo Antônio | 21.227 |
+| 10 | 478 | Helci de Castro Machado (espólio) | Fazenda Santo Antônio | 21.228 |
+| 11 | 386 | Jayme Oliveira do Amor | Fazenda Serra Azul | 20.882 |
+| 12 | 447 | Jerusa Teixeira Lima (espólio) | Fazenda Fartura | 20.976 |
+| 13 | 485 | Jerusa Teixeira Lima (espólio) | Pasto da Toca da Onça | 21.235 |
+| 14 | 403 | Josino Pinto Correia | Fazenda Santa Madalena | 20.940 |
+| 15 | 480 | Luiz Carlos Tavares Pinto (espólio) | Fazenda Alvorada | 21.230 |
+| 16 | 429 | Marcos Vinicios Gaspar Guimarães | Fazenda Santa Marina | 20.904 |
+| 17 | 465 | Milton Oliveira Mascarenhas | Fazenda Colorado | 21.215 |
+| 18 | 466 | Tito Barreiros Machado (espólio) | Fazenda Bonança | 21.216 |
 
 **Art. 3º** Ficam excetuados do julgamento da boa-fé os ocupantes abaixo descritos, por não atenderem as determinações tratadas no Art. 4º da Resolução nº 258, de 6 de maio de 2016, referente a apresentação da documentação comprobatória do tempo de ocupação na área, bem como se são detentores do direito indenizatório pelas benfeitorias erigidas de boa-fé, nos casos de transmissão da posse ou direito, por qualquer motivo:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Laudo</p></td><td><p>Ocupante</p></td><td><p>Denominação do Imóvel</p></td><td><p>Id_Laudo</p></td></tr><tr><td><p>1</p></td><td><p>410</p></td><td><p>Américo Mendes</p></td><td><p>Fazenda Una</p></td><td><p>20.931</p></td></tr><tr><td><p>2</p></td><td><p>411</p></td><td><p>Esmeraldo Correia Leite</p></td><td><p>Fazenda Tombo Morro</p></td><td><p>20.930</p></td></tr><tr><td><p>3</p></td><td><p>488</p></td><td><p>Silvan de Tal</p></td><td><p>Área no Panelão</p></td><td><p>21.238</p></td></tr></table>
+| Nº | Laudo | Ocupante | Denominação do Imóvel | Id\_Laudo |
+| --- | --- | --- | --- | --- |
+| 1 | 410 | Américo Mendes | Fazenda Una | 20.931 |
+| 2 | 411 | Esmeraldo Correia Leite | Fazenda Tombo Morro | 20.930 |
+| 3 | 488 | Silvan de Tal | Área no Panelão | 21.238 |
 
 **Art. 4º** Fica determinado que o ocupante abaixo descrito, reúne condições para pleitear o tratamento aplicado às indenizações por benfeitorias instaladas ao tempo da boa fé, por atender apenas em parte, as determinações tratadas no Art. 4º da Resolução nº 258, de 6 de maio de 2016, referente a apresentação de documentação comprobatória da ocupação na área. Quanto a vistoria, levantamento e avaliação das benfeitorias que se encontra pendente, o ocupante deverá providenciar os meios de acesso e o acompanhamento necessários para a execução dos trabalhos pela Funai.
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Laudo</p></td><td><p>Ocupante</p></td><td><p>Denominação do Imóvel</p></td><td><p>Id_Laudo</p></td></tr><tr><td><p>1</p></td><td><p>484</p></td><td><p>Guttemberg Soares Amazonas (espólio)</p></td><td><p>Imóvel Desaguo da Toca da Onça</p></td><td><p>21.234</p></td></tr></table>
+| Nº | Laudo | Ocupante | Denominação do Imóvel | Id\_Laudo |
+| --- | --- | --- | --- | --- |
+| 1 | 484 | Guttemberg Soares Amazonas (espólio) | Imóvel Desaguo da Toca da Onça | 21.234 |
 
 **Art. 5º** A presente Resolução poderá ser objeto de recurso fundamentado ao Presidente da Funai, no prazo de 30 dias, a contar da publicação desta no Diário Oficial da União, conforme o disposto no Art. 18 da IN nº 02, de 03/02/2012. A interposição do recurso deverá ser comprovada por meio do protocolo junto a qualquer unidade descentralizada ou na sede da Funai.
 

@@ -29,7 +29,10 @@ A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR 
 
 **Art. 3º** O preenchimento do Coleta do ano base 2023 seguirá os prazos definidos na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Descrição da atividade</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Preenchimento</p></td>      <td rowspan="1" colspan="1"><p>Preenchimento e chancela dos dados pelo coordenador do programa de pós-graduação.</p></td>      <td rowspan="1" colspan="1"><p>Até 26/04/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Homologação</p></td>      <td rowspan="1" colspan="1"><p>Homologação dos dados pela Pró-Reitoria ou equivalente.</p></td>      <td rowspan="1" colspan="1"><p>Até 03/05/2024</p></td>     </tr>    </tbody>   </table>
+| Atividade | Descrição da atividade | Data |
+| --- | --- | --- |
+| Preenchimento | Preenchimento e chancela dos dados pelo coordenador do programa de pós-graduação. | Até 26/04/2024 |
+| Homologação | Homologação dos dados pela Pró-Reitoria ou equivalente. | Até 03/05/2024 |
 
 ..."
 

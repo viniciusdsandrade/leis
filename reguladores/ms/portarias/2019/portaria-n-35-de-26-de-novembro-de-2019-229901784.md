@@ -29,4 +29,6 @@ ERNO HARZHEIN
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.129826/2019-07</p></td><td><p>VINICIUS BEN-HUR BARROS LIRA</p></td><td><p>5100503</p></td><td><p>TO</p></td><td><p>Cáceres</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.129826/2019-07 | VINICIUS BEN-HUR BARROS LIRA | 5100503 | TO | Cáceres |

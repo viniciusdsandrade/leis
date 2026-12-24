@@ -23,7 +23,9 @@ O Chefe do Departamento de Regulação do Sistema Financeiro (Denor), no uso da 
 
 **Art. 1º** Fica incluída no Anexo IV da Instrução Normativa BCB nº 433, de 1º de dezembro de 2023, publicada no Diário Oficial da União de 14 de dezembro de 2023, a seguinte rubrica contábil, observada a ordem da coluna "Código da Conta":
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código da Conta</p></td>      <td rowspan="1" colspan="1"><p>Nome da Conta</p></td>      <td rowspan="1" colspan="1"><p>Estban</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.8.2.10.01.10-0</p></td>      <td rowspan="1" colspan="1"><p>Letras de Crédito do Desenvolvimento</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Código da Conta | Nome da Conta | Estban | Função |
+| --- | --- | --- | --- |
+| 9.8.2.10.01.10-0 | Letras de Crédito do Desenvolvimento | - |  |
 
 **Art. 2º** Esta Instrução Normativa entra em vigor em 1º de janeiro de 2025.
 

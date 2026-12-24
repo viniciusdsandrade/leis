@@ -51,7 +51,10 @@ Os itens I e II do Anexo Único do Protocolo ICMS 12/07, passam a vigorar com a 
 
 "ANEXO ÚNICO
 
-<table><tr><td>            <p>     Item    </p>   </td>   <td>            <p>     Descrição    </p>   </td>   <td>            <p>     Código    </p>   </td>  </tr><tr><td>            <p>     I    </p>   </td>   <td>            <p>     Soros e vacinas, exceto para uso veterinário    </p>   </td>   <td>            <p>     3002    </p>   </td>  </tr><tr><td>            <p>     II    </p>   </td>   <td>            <p>     Medicamentos, exceto para uso veterinário    </p>   </td>   <td>            <p>     3003 e 3004    </p>   </td>  </tr></table>
+| Item | Descrição | Código |
+| --- | --- | --- |
+| I | Soros e vacinas, exceto para uso veterinário | 3002 |
+| II | Medicamentos, exceto para uso veterinário | 3003 e 3004 |
 
 ".
 

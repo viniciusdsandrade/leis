@@ -23,9 +23,16 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso da atribuição que lhe confere 
 
 **Art. 2º** Os quadros societário e diretivo da cessionária, após a operação realizada, ficarão assim constituídos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>COTAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rádio Continental de Curitiba Ltda.</p><p>CNPJ nº 76.498.864/0001-47</p></td>      <td rowspan="1" colspan="1"><p>9.998</p></td>      <td rowspan="1" colspan="1"><p>9.998,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mariano Lemanski</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guilherme Doring da Cunha Pereira</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>10.000</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>    </tbody>   </table>
+| NOME | COTAS | VALOR - R$ |
+| --- | --- | --- |
+| Rádio Continental de Curitiba Ltda.<br>CNPJ nº 76.498.864/0001-47 | 9.998 | 9.998,00 |
+| Mariano Lemanski | 1 | 1,00 |
+| Guilherme Doring da Cunha Pereira | 1 | 1,00 |
+| TOTAL | 10.000 | 10.000,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guilherme Doring da Cunha Pereira</p></td>      <td rowspan="1" colspan="1"><p>Administrador</p></td>     </tr>    </tbody>   </table>
+| NOME | CARGO |
+| --- | --- |
+| Guilherme Doring da Cunha Pereira | Administrador |
 
 **Art. 3º** A execução do serviço de radiodifusão, cuja outorga é transferida por esta Portaria, reger-se-á de acordo com o Código Brasileiro de Telecomunicações, leis subsequentes e seus regulamentos.
 

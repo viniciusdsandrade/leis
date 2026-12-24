@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73461/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73461/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73461"
-sha256_texto: "dba1612368a1e43aecd8c240b7e601bef851c59fe9438c80988afde7f82d17d8"
+sha256_texto: "50641c801a9f6b808e59298e8c11187c3ee624889eb6109a75acc527f5012616"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 20, de 12 de abril de 2016
@@ -27,6 +27,9 @@ ABANDONADAS as mercadorias constantes dos processos abaixo relacionados, de acor
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			do Processo</p>  		</td>  		<td>  			<p>Edital  			de Intimação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18203.720738/2014-80</p>  		</td>  		<td>  			<p>0710200/7403/14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18203.720104/2016-99</p>  		</td>  		<td>  			<p>0710200/7060/16</p>  		</td>  	</tr>  </table>
+| Nº do Processo | Edital de Intimação |
+| --- | --- |
+| 18203.720738/2014-80 | 0710200/7403/14 |
+| 18203.720104/2016-99 | 0710200/7060/16 |
 
 FERNANDO JOSE DA ROCHA VELHO

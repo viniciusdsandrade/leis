@@ -33,7 +33,21 @@ Considerando a necessidade de suplementar as dotações orçamentárias,
 
 SUPLEMENTAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>6.886.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>250.000,00</p></td></tr><tr><td><p>6.3.1.5</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>250.000,00</p></td></tr><tr><td><p>6.3.1.5.01</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>250.000,00</p></td></tr><tr><td><p>6.3.1.5.01.01</p></td><td><p>SUBVENÇÕES</p></td><td><p>250.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>6.636.000,00</p></td></tr><tr><td><p>6.3.2.2</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>6.220.000,00</p></td></tr><tr><td><p>6.3.2.2.01</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>6.220.000,00</p></td></tr><tr><td><p>6.3.2.2.01.01</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>6.220.000,00</p></td></tr><tr><td><p>6.3.2.4</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>416.000,00</p></td></tr><tr><td><p>6.3.2.4.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>416.000,00</p></td></tr><tr><td><p>6.3.2.4.01.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>416.000,00</p></td></tr><tr><td><p>TOTAL DAS SUPLEMENTAÇÕES</p></td><td><p>6.886.000,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 6.886.000,00 |
+| 6.3.1 | DESPESAS CORRENTES | 250.000,00 |
+| 6.3.1.5 | TRANSFERÊNCIAS CORRENTES | 250.000,00 |
+| 6.3.1.5.01 | TRANSFERÊNCIAS CORRENTES | 250.000,00 |
+| 6.3.1.5.01.01 | SUBVENÇÕES | 250.000,00 |
+| 6.3.2 | DESPESAS DE CAPITAL | 6.636.000,00 |
+| 6.3.2.2 | EMPRÉSTIMOS CONCEDIDOS | 6.220.000,00 |
+| 6.3.2.2.01 | EMPRÉSTIMOS CONCEDIDOS | 6.220.000,00 |
+| 6.3.2.2.01.01 | EMPRÉSTIMOS CONCEDIDOS | 6.220.000,00 |
+| 6.3.2.4 | TRANSFERÊNCIAS DE CAPITAL | 416.000,00 |
+| 6.3.2.4.01 | TRANSFERÊNCIAS DE CAPITAL | 416.000,00 |
+| 6.3.2.4.01.01 | TRANSFERÊNCIAS DE CAPITAL | 416.000,00 |
+| TOTAL DAS SUPLEMENTAÇÕES | 6.886.000,00 |  |
 
 **Art. 2º** Será utilizado como fonte de recurso o Superávit Financeiro de Exercício Anterior.
 

@@ -37,4 +37,112 @@ LUANA KONZEN NUNES
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p></p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>Data do aceite inicial</p></td><td><p>Total de metas aceitas</p></td></tr><tr><td><p>1</p></td><td><p>AC</p></td><td><p>Senador Guiomard</p></td><td><p>16/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>2</p></td><td><p>AP</p></td><td><p>Calçoene</p></td><td><p>20/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>3</p></td><td><p>BA</p></td><td><p>Baianópolis</p></td><td><p>01/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>4</p></td><td><p>BA</p></td><td><p>Caravelas</p></td><td><p>18/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>5</p></td><td><p>BA</p></td><td><p>Contendas do Sincorá</p></td><td><p>04/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>6</p></td><td><p>BA</p></td><td><p>Miguel Calmon</p></td><td><p>17/12/2019</p></td><td><p>200</p></td></tr><tr><td><p>7</p></td><td><p>BA</p></td><td><p>Oliveira dos Brejinhos</p></td><td><p>04/11/2019</p></td><td><p>300</p></td></tr><tr><td><p>8</p></td><td><p>BA</p></td><td><p>Pindaí</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>9</p></td><td><p>BA</p></td><td><p>Ribeira do Amparo</p></td><td><p>11/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>10</p></td><td><p>BA</p></td><td><p>São Gonçalo dos Campos</p></td><td><p>20/11/2019</p></td><td><p>300</p></td></tr><tr><td><p>11</p></td><td><p>CE</p></td><td><p>São João do Jaguaribe</p></td><td><p>27/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>12</p></td><td><p>ES</p></td><td><p>Linhares</p></td><td><p>08/11/2019</p></td><td><p>400</p></td></tr><tr><td><p>13</p></td><td><p>ES</p></td><td><p>Santa Leopoldina</p></td><td><p>05/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>14</p></td><td><p>GO</p></td><td><p>Alvorada do Norte</p></td><td><p>28/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>15</p></td><td><p>GO</p></td><td><p>Santa Rita do Araguaia</p></td><td><p>06/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>16</p></td><td><p>GO</p></td><td><p>Santo Antônio do Descoberto</p></td><td><p>23/12/2019</p></td><td><p>200</p></td></tr><tr><td><p>17</p></td><td><p>GO</p></td><td><p>São Domingos</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>18</p></td><td><p>GO</p></td><td><p>Turvelândia</p></td><td><p>06/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>19</p></td><td><p>MG</p></td><td><p>Bela Vista de Minas</p></td><td><p>04/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>20</p></td><td><p>MG</p></td><td><p>Bom Sucesso</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>21</p></td><td><p>MG</p></td><td><p>Brumadinho</p></td><td><p>08/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>22</p></td><td><p>MG</p></td><td><p>Caetanópolis</p></td><td><p>19/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>23</p></td><td><p>MG</p></td><td><p>Campanário</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>24</p></td><td><p>MG</p></td><td><p>Caputira</p></td><td><p>20/11/2019</p></td><td><p>200</p></td></tr><tr><td><p>25</p></td><td><p>MG</p></td><td><p>Comercinho</p></td><td><p>22/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>26</p></td><td><p>MG</p></td><td><p>Dionísio</p></td><td><p>06/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>27</p></td><td><p>MG</p></td><td><p>Estiva</p></td><td><p>04/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>28</p></td><td><p>MG</p></td><td><p>Extrema</p></td><td><p>03/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>29</p></td><td><p>MG</p></td><td><p>Gonzaga</p></td><td><p>27/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>30</p></td><td><p>MG</p></td><td><p>Gouveia</p></td><td><p>20/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>31</p></td><td><p>MG</p></td><td><p>Ibirité</p></td><td><p>03/12/2019</p></td><td><p>500</p></td></tr><tr><td><p>32</p></td><td><p>MG</p></td><td><p>Itambacuri</p></td><td><p>01/11/2019</p></td><td><p>150</p></td></tr><tr><td><p>33</p></td><td><p>MG</p></td><td><p>Lassance</p></td><td><p>26/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>34</p></td><td><p>MG</p></td><td><p>Lavras</p></td><td><p>27/12/2019</p></td><td><p>600</p></td></tr><tr><td><p>35</p></td><td><p>MG</p></td><td><p>Materlândia</p></td><td><p>13/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>36</p></td><td><p>MG</p></td><td><p>Perdões</p></td><td><p>20/12/2019</p></td><td><p>200</p></td></tr><tr><td><p>37</p></td><td><p>MG</p></td><td><p>Piedade de Caratinga</p></td><td><p>27/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>38</p></td><td><p>MG</p></td><td><p>Piranga</p></td><td><p>23/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>39</p></td><td><p>MG</p></td><td><p>Pouso Alegre</p></td><td><p>13/12/2019</p></td><td><p>600</p></td></tr><tr><td><p>40</p></td><td><p>MG</p></td><td><p>Raposos</p></td><td><p>19/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>41</p></td><td><p>MG</p></td><td><p>Recreio</p></td><td><p>16/12/2019</p></td><td><p>200</p></td></tr><tr><td><p>42</p></td><td><p>MG</p></td><td><p>Ribeirão das Neves</p></td><td><p>04/12/2019</p></td><td><p>700</p></td></tr><tr><td><p>43</p></td><td><p>MG</p></td><td><p>Santa Maria de Itabira</p></td><td><p>04/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>44</p></td><td><p>MG</p></td><td><p>Santana de Pirapama</p></td><td><p>30/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>45</p></td><td><p>MG</p></td><td><p>São João da Lagoa</p></td><td><p>08/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>46</p></td><td><p>MG</p></td><td><p>São José da Safira</p></td><td><p>13/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>47</p></td><td><p>MG</p></td><td><p>Senador Amaral</p></td><td><p>09/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>48</p></td><td><p>MG</p></td><td><p>Senhora de Oliveira</p></td><td><p>16/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>49</p></td><td><p>MS</p></td><td><p>Anastácio</p></td><td><p>21/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>50</p></td><td><p>MT</p></td><td><p>Canarana</p></td><td><p>11/12/2019</p></td><td><p>200</p></td></tr><tr><td><p>51</p></td><td><p>MT</p></td><td><p>Ipiranga do Norte</p></td><td><p>03/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>52</p></td><td><p>PA</p></td><td><p>Canaã dos Carajás</p></td><td><p>01/11/2019</p></td><td><p>350</p></td></tr><tr><td><p>53</p></td><td><p>PA</p></td><td><p>Limoeiro do Ajuru</p></td><td><p>06/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>54</p></td><td><p>PB</p></td><td><p>Conde</p></td><td><p>21/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>55</p></td><td><p>PB</p></td><td><p>Maturéia</p></td><td><p>18/11/2019</p></td><td><p>200</p></td></tr><tr><td><p>56</p></td><td><p>PB</p></td><td><p>Soledade</p></td><td><p>18/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>57</p></td><td><p>PE</p></td><td><p>Escada</p></td><td><p>20/11/2019</p></td><td><p>300</p></td></tr><tr><td><p>58</p></td><td><p>PE</p></td><td><p>Frei Miguelinho</p></td><td><p>08/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>59</p></td><td><p>PE</p></td><td><p>Pombos</p></td><td><p>18/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>60</p></td><td><p>PE</p></td><td><p>Ribeirão</p></td><td><p>18/11/2019</p></td><td><p>150</p></td></tr><tr><td><p>61</p></td><td><p>PE</p></td><td><p>Vertente do Lério</p></td><td><p>28/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>62</p></td><td><p>PR</p></td><td><p>Andirá</p></td><td><p>22/11/2019</p></td><td><p>300</p></td></tr><tr><td><p>63</p></td><td><p>PR</p></td><td><p>Bom Sucesso</p></td><td><p>11/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>64</p></td><td><p>PR</p></td><td><p>Cândido de Abreu</p></td><td><p>03/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>65</p></td><td><p>PR</p></td><td><p>Fênix</p></td><td><p>11/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>66</p></td><td><p>PR</p></td><td><p>Jesuítas</p></td><td><p>28/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>67</p></td><td><p>PR</p></td><td><p>Jussara</p></td><td><p>13/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>68</p></td><td><p>PR</p></td><td><p>Piên</p></td><td><p>12/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>69</p></td><td><p>PR</p></td><td><p>Pinhalão</p></td><td><p>10/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>70</p></td><td><p>PR</p></td><td><p>Ponta Grossa</p></td><td><p>19/11/2019</p></td><td><p>1500</p></td></tr><tr><td><p>71</p></td><td><p>PR</p></td><td><p>Prudentópolis</p></td><td><p>06/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>72</p></td><td><p>PR</p></td><td><p>Quinta do Sol</p></td><td><p>20/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>73</p></td><td><p>PR</p></td><td><p>Rondon</p></td><td><p>02/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>74</p></td><td><p>PR</p></td><td><p>Tapejara</p></td><td><p>13/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>75</p></td><td><p>PR</p></td><td><p>Teixeira Soares</p></td><td><p>28/11/2019</p></td><td><p>200</p></td></tr><tr><td><p>76</p></td><td><p>PR</p></td><td><p>Tupãssi</p></td><td><p>11/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>77</p></td><td><p>PR</p></td><td><p>Ubiratã</p></td><td><p>21/11/2019</p></td><td><p>300</p></td></tr><tr><td><p>78</p></td><td><p>PR</p></td><td><p>Virmond</p></td><td><p>23/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>79</p></td><td><p>RJ</p></td><td><p>Rio Claro</p></td><td><p>21/11/2019</p></td><td><p>400</p></td></tr><tr><td><p>80</p></td><td><p>RN</p></td><td><p>Natal</p></td><td><p>04/11/2019</p></td><td><p>1200</p></td></tr><tr><td><p>81</p></td><td><p>RO</p></td><td><p>Guajará-Mirim</p></td><td><p>21/11/2019</p></td><td><p>150</p></td></tr><tr><td><p>82</p></td><td><p>RO</p></td><td><p>Ji-Paraná</p></td><td><p>20/11/2019</p></td><td><p>300</p></td></tr><tr><td><p>83</p></td><td><p>RO</p></td><td><p>Rolim de Moura</p></td><td><p>27/11/2019</p></td><td><p>200</p></td></tr><tr><td><p>84</p></td><td><p>RO</p></td><td><p>Vale do Paraíso</p></td><td><p>12/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>85</p></td><td><p>RS</p></td><td><p>Bom Jesus</p></td><td><p>12/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>86</p></td><td><p>RS</p></td><td><p>Butiá</p></td><td><p>11/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>87</p></td><td><p>RS</p></td><td><p>Três Coroas</p></td><td><p>25/11/2019</p></td><td><p>150</p></td></tr><tr><td><p>88</p></td><td><p>RS</p></td><td><p>Veranópolis</p></td><td><p>08/11/2019</p></td><td><p>150</p></td></tr><tr><td><p>89</p></td><td><p>SC</p></td><td><p>Monte Carlo</p></td><td><p>18/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>90</p></td><td><p>SE</p></td><td><p>Barra dos Coqueiros</p></td><td><p>16/12/2019</p></td><td><p>150</p></td></tr><tr><td><p>91</p></td><td><p>SE</p></td><td><p>Tomar do Geru</p></td><td><p>16/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>92</p></td><td><p>SP</p></td><td><p>Águas de Lindóia</p></td><td><p>10/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>93</p></td><td><p>SP</p></td><td><p>Barretos</p></td><td><p>11/12/2019</p></td><td><p>400</p></td></tr><tr><td><p>94</p></td><td><p>SP</p></td><td><p>Buri</p></td><td><p>12/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>95</p></td><td><p>SP</p></td><td><p>Cachoeira Paulista</p></td><td><p>27/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>96</p></td><td><p>SP</p></td><td><p>Cajobi</p></td><td><p>17/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>97</p></td><td><p>SP</p></td><td><p>Itapirapuã Paulista</p></td><td><p>25/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>98</p></td><td><p>SP</p></td><td><p>Monte Azul Paulista</p></td><td><p>22/11/2019</p></td><td><p>200</p></td></tr><tr><td><p>99</p></td><td><p>SP</p></td><td><p>Nova Campina</p></td><td><p>11/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>100</p></td><td><p>SP</p></td><td><p>Presidente Prudente</p></td><td><p>11/12/2019</p></td><td><p>1100</p></td></tr><tr><td><p>101</p></td><td><p>SP</p></td><td><p>Rafard</p></td><td><p>13/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>102</p></td><td><p>SP</p></td><td><p>Taquarivaí</p></td><td><p>11/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>103</p></td><td><p>SP</p></td><td><p>Vargem</p></td><td><p>25/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>104</p></td><td><p>SP</p></td><td><p>Viradouro</p></td><td><p>02/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>105</p></td><td><p>TO</p></td><td><p>Cristalândia</p></td><td><p>09/12/2019</p></td><td><p>100</p></td></tr><tr><td><p>106</p></td><td><p>TO</p></td><td><p>Miranorte</p></td><td><p>26/11/2019</p></td><td><p>100</p></td></tr><tr><td><p>107</p></td><td><p>TO</p></td><td><p>Santa Rosa do Tocantins</p></td><td><p>20/11/2019</p></td><td><p>100</p></td></tr></table>
+|  | UF | Município | Data do aceite inicial | Total de metas aceitas |
+| --- | --- | --- | --- | --- |
+| 1 | AC | Senador Guiomard | 16/12/2019 | 150 |
+| 2 | AP | Calçoene | 20/11/2019 | 100 |
+| 3 | BA | Baianópolis | 01/11/2019 | 100 |
+| 4 | BA | Caravelas | 18/12/2019 | 150 |
+| 5 | BA | Contendas do Sincorá | 04/11/2019 | 100 |
+| 6 | BA | Miguel Calmon | 17/12/2019 | 200 |
+| 7 | BA | Oliveira dos Brejinhos | 04/11/2019 | 300 |
+| 8 | BA | Pindaí | 17/12/2019 | 100 |
+| 9 | BA | Ribeira do Amparo | 11/11/2019 | 100 |
+| 10 | BA | São Gonçalo dos Campos | 20/11/2019 | 300 |
+| 11 | CE | São João do Jaguaribe | 27/12/2019 | 100 |
+| 12 | ES | Linhares | 08/11/2019 | 400 |
+| 13 | ES | Santa Leopoldina | 05/11/2019 | 100 |
+| 14 | GO | Alvorada do Norte | 28/11/2019 | 100 |
+| 15 | GO | Santa Rita do Araguaia | 06/11/2019 | 100 |
+| 16 | GO | Santo Antônio do Descoberto | 23/12/2019 | 200 |
+| 17 | GO | São Domingos | 17/12/2019 | 100 |
+| 18 | GO | Turvelândia | 06/11/2019 | 100 |
+| 19 | MG | Bela Vista de Minas | 04/12/2019 | 150 |
+| 20 | MG | Bom Sucesso | 17/12/2019 | 100 |
+| 21 | MG | Brumadinho | 08/11/2019 | 100 |
+| 22 | MG | Caetanópolis | 19/12/2019 | 100 |
+| 23 | MG | Campanário | 17/12/2019 | 100 |
+| 24 | MG | Caputira | 20/11/2019 | 200 |
+| 25 | MG | Comercinho | 22/11/2019 | 100 |
+| 26 | MG | Dionísio | 06/11/2019 | 100 |
+| 27 | MG | Estiva | 04/12/2019 | 100 |
+| 28 | MG | Extrema | 03/12/2019 | 150 |
+| 29 | MG | Gonzaga | 27/12/2019 | 100 |
+| 30 | MG | Gouveia | 20/12/2019 | 100 |
+| 31 | MG | Ibirité | 03/12/2019 | 500 |
+| 32 | MG | Itambacuri | 01/11/2019 | 150 |
+| 33 | MG | Lassance | 26/12/2019 | 100 |
+| 34 | MG | Lavras | 27/12/2019 | 600 |
+| 35 | MG | Materlândia | 13/12/2019 | 100 |
+| 36 | MG | Perdões | 20/12/2019 | 200 |
+| 37 | MG | Piedade de Caratinga | 27/11/2019 | 100 |
+| 38 | MG | Piranga | 23/12/2019 | 100 |
+| 39 | MG | Pouso Alegre | 13/12/2019 | 600 |
+| 40 | MG | Raposos | 19/12/2019 | 100 |
+| 41 | MG | Recreio | 16/12/2019 | 200 |
+| 42 | MG | Ribeirão das Neves | 04/12/2019 | 700 |
+| 43 | MG | Santa Maria de Itabira | 04/12/2019 | 100 |
+| 44 | MG | Santana de Pirapama | 30/12/2019 | 100 |
+| 45 | MG | São João da Lagoa | 08/11/2019 | 100 |
+| 46 | MG | São José da Safira | 13/11/2019 | 100 |
+| 47 | MG | Senador Amaral | 09/12/2019 | 100 |
+| 48 | MG | Senhora de Oliveira | 16/12/2019 | 100 |
+| 49 | MS | Anastácio | 21/11/2019 | 100 |
+| 50 | MT | Canarana | 11/12/2019 | 200 |
+| 51 | MT | Ipiranga do Norte | 03/12/2019 | 100 |
+| 52 | PA | Canaã dos Carajás | 01/11/2019 | 350 |
+| 53 | PA | Limoeiro do Ajuru | 06/12/2019 | 150 |
+| 54 | PB | Conde | 21/11/2019 | 100 |
+| 55 | PB | Maturéia | 18/11/2019 | 200 |
+| 56 | PB | Soledade | 18/12/2019 | 100 |
+| 57 | PE | Escada | 20/11/2019 | 300 |
+| 58 | PE | Frei Miguelinho | 08/11/2019 | 100 |
+| 59 | PE | Pombos | 18/12/2019 | 150 |
+| 60 | PE | Ribeirão | 18/11/2019 | 150 |
+| 61 | PE | Vertente do Lério | 28/11/2019 | 100 |
+| 62 | PR | Andirá | 22/11/2019 | 300 |
+| 63 | PR | Bom Sucesso | 11/11/2019 | 100 |
+| 64 | PR | Cândido de Abreu | 03/12/2019 | 100 |
+| 65 | PR | Fênix | 11/11/2019 | 100 |
+| 66 | PR | Jesuítas | 28/11/2019 | 100 |
+| 67 | PR | Jussara | 13/12/2019 | 100 |
+| 68 | PR | Piên | 12/12/2019 | 100 |
+| 69 | PR | Pinhalão | 10/12/2019 | 100 |
+| 70 | PR | Ponta Grossa | 19/11/2019 | 1500 |
+| 71 | PR | Prudentópolis | 06/12/2019 | 150 |
+| 72 | PR | Quinta do Sol | 20/11/2019 | 100 |
+| 73 | PR | Rondon | 02/12/2019 | 100 |
+| 74 | PR | Tapejara | 13/11/2019 | 100 |
+| 75 | PR | Teixeira Soares | 28/11/2019 | 200 |
+| 76 | PR | Tupãssi | 11/12/2019 | 100 |
+| 77 | PR | Ubiratã | 21/11/2019 | 300 |
+| 78 | PR | Virmond | 23/12/2019 | 100 |
+| 79 | RJ | Rio Claro | 21/11/2019 | 400 |
+| 80 | RN | Natal | 04/11/2019 | 1200 |
+| 81 | RO | Guajará-Mirim | 21/11/2019 | 150 |
+| 82 | RO | Ji-Paraná | 20/11/2019 | 300 |
+| 83 | RO | Rolim de Moura | 27/11/2019 | 200 |
+| 84 | RO | Vale do Paraíso | 12/11/2019 | 100 |
+| 85 | RS | Bom Jesus | 12/11/2019 | 100 |
+| 86 | RS | Butiá | 11/12/2019 | 150 |
+| 87 | RS | Três Coroas | 25/11/2019 | 150 |
+| 88 | RS | Veranópolis | 08/11/2019 | 150 |
+| 89 | SC | Monte Carlo | 18/12/2019 | 100 |
+| 90 | SE | Barra dos Coqueiros | 16/12/2019 | 150 |
+| 91 | SE | Tomar do Geru | 16/12/2019 | 100 |
+| 92 | SP | Águas de Lindóia | 10/12/2019 | 100 |
+| 93 | SP | Barretos | 11/12/2019 | 400 |
+| 94 | SP | Buri | 12/11/2019 | 100 |
+| 95 | SP | Cachoeira Paulista | 27/12/2019 | 100 |
+| 96 | SP | Cajobi | 17/12/2019 | 100 |
+| 97 | SP | Itapirapuã Paulista | 25/11/2019 | 100 |
+| 98 | SP | Monte Azul Paulista | 22/11/2019 | 200 |
+| 99 | SP | Nova Campina | 11/11/2019 | 100 |
+| 100 | SP | Presidente Prudente | 11/12/2019 | 1100 |
+| 101 | SP | Rafard | 13/11/2019 | 100 |
+| 102 | SP | Taquarivaí | 11/11/2019 | 100 |
+| 103 | SP | Vargem | 25/12/2019 | 100 |
+| 104 | SP | Viradouro | 02/12/2019 | 100 |
+| 105 | TO | Cristalândia | 09/12/2019 | 100 |
+| 106 | TO | Miranorte | 26/11/2019 | 100 |
+| 107 | TO | Santa Rosa do Tocantins | 20/11/2019 | 100 |

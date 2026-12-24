@@ -29,7 +29,9 @@ Considerando o constante dos autos do processo nº 25000.121162/2021-44, resolve
 
 Unimed Recife - Cooperativa de Trabalho Médico - ANS nº 344885
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernanda Cristina Miranda Borba Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>834.238.934-00</p></td>      <td rowspan="1" colspan="1"><p>CRM - PE 12.224</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Fernanda Cristina Miranda Borba Rodrigues | 834.238.934-00 | CRM - PE 12.224 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

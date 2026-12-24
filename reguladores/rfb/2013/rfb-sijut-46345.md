@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46345/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46345/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46345"
-sha256_texto: "3baf9d431acecb6e245e6da3f25fad8e5f43c5a73dedee48b21daa24228ee104"
+sha256_texto: "db37655b2cb9196434f7aa10c713cc4806b1f098d59a7cd5c735d8b0d16fb18a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 47, de 20 de setembro de 2013
@@ -25,7 +25,16 @@ A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DELEGACIA DA REC
 
 **Art. 1º** Baixada de ofício, por inexistência de fato, as empresas:
 
-<table>   <tr>    <td>    <p>Nome Empresarial </p>    </td>    <td>    <p>CNPJ </p>    </td>   </tr>   <tr>    <td>    <p>Aratec-Araguaia Tecnologia    Ltda ME </p>    </td>    <td>    <p>68.316.900/0001-86 </p>    </td>   </tr>   <tr>    <td>    <p>Aratec-Araguaia Tecnologia    Ltda ME </p>    </td>    <td>    <p>68.316.900/0002-67 </p>    </td>   </tr>   <tr>    <td>    <p>Aratec-Araguaia Tecnologia    Ltda ME </p>    </td>    <td>    <p>68.316.900/0003-48 </p>    </td>   </tr>   <tr>    <td>    <p>Aratec-Araguaia Tecnologia    Ltda ME </p>    </td>    <td>    <p>68.316.900/0004-29 </p>    </td>   </tr>   <tr>    <td>    <p>Aratec-Araguaia Tecnologia    Ltda ME </p>    </td>    <td>    <p>68.316.900/0005-00 </p>    </td>   </tr>   <tr>    <td>    <p>Aratec-Araguaia Tecnologia    Ltda ME </p>    </td>    <td>    <p>68.316.900/0006-90 </p>    </td>   </tr>   <tr>    <td>    <p>Aratec-Araguaia Tecnologia    Ltda ME </p>    </td>    <td>    <p>68.316.900/0007-71 </p>    </td>   </tr>   <tr>    <td>    <p>Aratec-Araguaia Tecnologia    Ltda ME </p>    </td>    <td>    <p>68.316.900/0008-52 </p>    </td>   </tr>  </table>
+| Nome Empresarial | CNPJ |
+| --- | --- |
+| Aratec-Araguaia Tecnologia Ltda ME | 68.316.900/0001-86 |
+| Aratec-Araguaia Tecnologia Ltda ME | 68.316.900/0002-67 |
+| Aratec-Araguaia Tecnologia Ltda ME | 68.316.900/0003-48 |
+| Aratec-Araguaia Tecnologia Ltda ME | 68.316.900/0004-29 |
+| Aratec-Araguaia Tecnologia Ltda ME | 68.316.900/0005-00 |
+| Aratec-Araguaia Tecnologia Ltda ME | 68.316.900/0006-90 |
+| Aratec-Araguaia Tecnologia Ltda ME | 68.316.900/0007-71 |
+| Aratec-Araguaia Tecnologia Ltda ME | 68.316.900/0008-52 |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação
 

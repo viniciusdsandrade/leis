@@ -27,6 +27,10 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 02 (duas)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Emanuel João Behrens</p></td>      <td rowspan="1" colspan="1"><p>8,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Bianca Kelem Mazetto</p></td>      <td rowspan="1" colspan="1"><p>7,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Lara Leonel de Abreu</p></td>      <td rowspan="1" colspan="1"><p>7,01</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Emanuel João Behrens | 8,95 |
+| 2º | Bianca Kelem Mazetto | 7,15 |
+| 3º | Lara Leonel de Abreu | 7,01 |
 
 NILTON JORGE DE QUADRA

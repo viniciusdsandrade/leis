@@ -81,6 +81,16 @@ LLLNLNN, onde L é letra e N é número.
 
 4\. Regra de conversão para o antepenúltimo caractere:
 
-<table><tr></tr><tr><td><p>0</p></td><td><p>A</p></td></tr><tr><td><p>1</p></td><td><p>B</p></td></tr><tr><td><p>2</p></td><td><p>C</p></td></tr><tr><td><p>3</p></td><td><p>D</p></td></tr><tr><td><p>4</p></td><td><p>E</p></td></tr><tr><td><p>5</p></td><td><p>F</p></td></tr><tr><td><p>6</p></td><td><p>G</p></td></tr><tr><td><p>7</p></td><td><p>H</p></td></tr><tr><td><p>8</p></td><td><p>I</p></td></tr><tr><td><p>9</p></td><td><p>J</p></td></tr></table>
+| 0 | A |
+| --- | --- |
+| 1 | B |
+| 2 | C |
+| 3 | D |
+| 4 | E |
+| 5 | F |
+| 6 | G |
+| 7 | H |
+| 8 | I |
+| 9 | J |
 
 4.1. Desta forma, um veículo com a placa ABC1234 tem equivalência no Padrão Mercosul de ABC1C34."

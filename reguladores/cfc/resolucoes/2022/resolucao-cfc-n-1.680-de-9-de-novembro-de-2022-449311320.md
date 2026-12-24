@@ -41,7 +41,14 @@ e) de R$ 1.522,00 (um mil quinhentos e vinte e dois reais) para sociedades acima
 
 **§ 1º** As anuidades poderão ser pagas, antecipadamente, com desconto, conforme prazos e condições estabelecidas na tabela a seguir:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="8"><p>Valores em reais (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="2"><p>Profissionais</p></td>      <td rowspan="1" colspan="5"><p>Organizações Contábeis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Contador</p></td>      <td rowspan="1" colspan="1"><p>Técnico em Contabilidade</p></td>      <td rowspan="1" colspan="1"><p>SLU</p></td>      <td rowspan="1" colspan="4"><p>Sociedades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2 sócios</p></td>      <td rowspan="1" colspan="1"><p>3 sócios</p></td>      <td rowspan="1" colspan="1"><p>4 sócios</p></td>      <td rowspan="1" colspan="1"><p>Acima de 4 sócios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 31/1/2023</p></td>      <td rowspan="1" colspan="1"><p>545,00</p></td>      <td rowspan="1" colspan="1"><p>483,00</p></td>      <td rowspan="1" colspan="1"><p>270,00</p></td>      <td rowspan="1" colspan="1"><p>545,00</p></td>      <td rowspan="1" colspan="1"><p>819,00</p></td>      <td rowspan="1" colspan="1"><p>1.096,00</p></td>      <td rowspan="1" colspan="1"><p>1.369,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 28/2/2023</p></td>      <td rowspan="1" colspan="1"><p>575,00</p></td>      <td rowspan="1" colspan="1"><p>510,00</p></td>      <td rowspan="1" colspan="1"><p>285,00</p></td>      <td rowspan="1" colspan="1"><p>575,00</p></td>      <td rowspan="1" colspan="1"><p>865,00</p></td>      <td rowspan="1" colspan="1"><p>1.157,00</p></td>      <td rowspan="1" colspan="1"><p>1.445,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="8">Valores em reais (R$)</td></tr>
+<tr><td>Prazos</td><td colspan="2">Profissionais</td><td colspan="5">Organizações Contábeis</td></tr>
+<tr><td></td><td>Contador</td><td>Técnico em Contabilidade</td><td>SLU</td><td colspan="4">Sociedades</td></tr>
+<tr><td></td><td></td><td></td><td></td><td>2 sócios</td><td>3 sócios</td><td>4 sócios</td><td>Acima de 4 sócios</td></tr>
+<tr><td>Até 31/1/2023</td><td>545,00</td><td>483,00</td><td>270,00</td><td>545,00</td><td>819,00</td><td>1.096,00</td><td>1.369,00</td></tr>
+<tr><td>Até 28/2/2023</td><td>575,00</td><td>510,00</td><td>285,00</td><td>575,00</td><td>865,00</td><td>1.157,00</td><td>1.445,00</td></tr>
+</table>
 
 **§ 2º** Os valores das anuidades estabelecidos para o período de 1º de janeiro de 2023 a 28 de fevereiro de 2023 serão, exclusivamente, para pagamento em cota única.
 
@@ -81,7 +88,18 @@ V - a inadimplência de qualquer das parcelas por mais de 30 (trinta) dias impli
 
 **Art. 9º** Os valores das penalidades de multas disciplinares devidas por infrações cometidas por profissionais, por organizações contábeis, por pessoas físicas ou por pessoas jurídicas, de acordo com o art. 27, alíneas "a", "b" e "c", do Decreto-Lei nº 9.295, de 27 de maio de1946, e calculadas sobre o valor da anuidade do técnico em contabilidade, serão aplicados conforme a seguinte tabela de referência:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MULTAS (Art. 27 do Decreto-Lei nº 9.295/1946)</p></td>      <td rowspan="1" colspan="2"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>alínea "a" - infração aos arts. 12 e 26</p></td>      <td rowspan="1" colspan="1"><p>537,00</p></td>      <td rowspan="1" colspan="1"><p>5.370,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>alínea "b" - infração aos arts. 15 e 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Profissional</p></td>      <td rowspan="1" colspan="1"><p>537,00</p></td>      <td rowspan="1" colspan="1"><p>5.370,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa física não profissional</p></td>      <td rowspan="1" colspan="1"><p>537,00</p></td>      <td rowspan="1" colspan="1"><p>5.370,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Organizações contábeis</p></td>      <td rowspan="1" colspan="1"><p>1.074,00</p></td>      <td rowspan="1" colspan="1"><p>10.740,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoas jurídicas não contábeis</p></td>      <td rowspan="1" colspan="1"><p>1.074,00</p></td>      <td rowspan="1" colspan="1"><p>10.740,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>alínea "c" - infração aos demais artigos</p></td>      <td rowspan="1" colspan="1"><p>537,00</p></td>      <td rowspan="1" colspan="1"><p>2.685,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>MULTAS (Art. 27 do Decreto-Lei nº 9.295/1946)</td><td colspan="2">VALOR (R$)</td></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>alínea "a" - infração aos arts. 12 e 26</td><td>537,00</td><td>5.370,00</td></tr>
+<tr><td colspan="3">alínea "b" - infração aos arts. 15 e 20</td></tr>
+<tr><td>Profissional</td><td>537,00</td><td>5.370,00</td></tr>
+<tr><td>Pessoa física não profissional</td><td>537,00</td><td>5.370,00</td></tr>
+<tr><td>Organizações contábeis</td><td>1.074,00</td><td>10.740,00</td></tr>
+<tr><td>Pessoas jurídicas não contábeis</td><td>1.074,00</td><td>10.740,00</td></tr>
+<tr><td>alínea "c" - infração aos demais artigos</td><td>537,00</td><td>2.685,00</td></tr>
+</table>
 
 **Art. 10.** A multa de infração poderá ser paga em até 18 (dezoito) parcelas mensais, atualizadas pela taxa referencial do Sistema Especial de Liquidação e de Custódia (SELIC), acumulada mensalmente.
 
@@ -93,7 +111,15 @@ V - a inadimplência de qualquer das parcelas por mais de 30 (trinta) dias impli
 
 **Art. 11.** Os valores das taxas devidas aos Conselhos Regionais de Contabilidade (CRCs), no exercício de 2023, pelos profissionais e pelas organizações contábeis, são os seguintes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TAXAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Profissionais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro e alterações e certidões requeridas</p></td>      <td rowspan="1" colspan="1"><p>54,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carteira de Identidade Profissional ou sua substituição</p></td>      <td rowspan="1" colspan="1"><p>43,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Organizações contábeis</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro e alterações</p></td>      <td rowspan="1" colspan="1"><p>138,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>TAXAS</td><td>VALOR (R$)</td></tr>
+<tr><td colspan="2">Profissionais</td></tr>
+<tr><td>Registro e alterações e certidões requeridas</td><td>54,00</td></tr>
+<tr><td>Carteira de Identidade Profissional ou sua substituição</td><td>43,00</td></tr>
+<tr><td>Organizações contábeis</td><td></td></tr>
+<tr><td>Registro e alterações</td><td>138,00</td></tr>
+</table>
 
 **Art. 12.** Para fins de ressarcimento de custos, o CRC poderá cobrar pela reprodução de documentos requeridos pelo interessado.
 

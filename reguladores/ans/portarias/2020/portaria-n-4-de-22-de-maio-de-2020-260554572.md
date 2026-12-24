@@ -27,4 +27,16 @@ Bruno Martins Rodrigues
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Para Publicação no DOU</p></td></tr><tr><td><p>Período do Teletrabalho: 01/10/2019 A 31/12/2019</p></td></tr><tr><td><p>Nº do Plano de Trabalho</p></td><td><p>Unidade Administrativa</p></td><td><p>Nº de Servidores Participantes</p></td><td><p>Resultado Alcançado</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>COARR</p></td><td><p>5</p></td><td><p>121%</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>COEFI</p></td><td><p>2</p></td><td><p>151%</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>CCPAR</p></td><td><p>2</p></td><td><p>116%</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>COGEC</p></td><td><p>2</p></td><td><p>133%</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>CGDOC</p></td><td><p>3</p></td><td><p>103%</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>GERH</p></td><td><p>1</p></td><td><p>105%</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>CCADE/GERH</p></td><td><p>1</p></td><td><p>103%</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>CAD/DF</p></td><td><p>3</p></td><td><p>137%</p></td></tr><tr><td><p>001/2018/DIGES</p></td><td><p>ASSAF</p></td><td><p>2</p></td><td><p>103%</p></td></tr></table>
+| Para Publicação no DOU |  |  |  |
+| --- | --- | --- | --- |
+| Período do Teletrabalho: 01/10/2019 A 31/12/2019 |  |  |  |
+| Nº do Plano de Trabalho | Unidade Administrativa | Nº de Servidores Participantes | Resultado Alcançado |
+| 001/2018/DIGES | COARR | 5 | 121% |
+| 001/2018/DIGES | COEFI | 2 | 151% |
+| 001/2018/DIGES | CCPAR | 2 | 116% |
+| 001/2018/DIGES | COGEC | 2 | 133% |
+| 001/2018/DIGES | CGDOC | 3 | 103% |
+| 001/2018/DIGES | GERH | 1 | 105% |
+| 001/2018/DIGES | CCADE/GERH | 1 | 103% |
+| 001/2018/DIGES | CAD/DF | 3 | 137% |
+| 001/2018/DIGES | ASSAF | 2 | 103% |

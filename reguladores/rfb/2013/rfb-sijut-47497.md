@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47497/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47497/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47497"
-sha256_texto: "f63b321cb238632bf1fc17fbf09b5c00f87574b28572d7b41a1da6f975b8e9fd"
+sha256_texto: "10d56046f8a8b64873952ef94068e2b2bce3529c82e805dd8b4ae79c8233ddaf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 75, de 29 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM NITERÓI, no uso da compet
 
 **Art. 1°** Incluir no Registro de Ajudantes de Despachante Aduaneiro, o seguinte CPF:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>CARLOS AUGUSTO TAVARES NUNES</p>    </td>    <td>    <p>130.573.987-66</p>    </td>    <td>    <p>10730.729916/2013-87</p>    </td>   </tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| CARLOS AUGUSTO TAVARES NUNES | 130.573.987-66 | 10730.729916/2013-87 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

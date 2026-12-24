@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40347/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40347/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40347"
-sha256_texto: "f9fcdb6c2ca83e9a3648ae34cb33104853c0fa82e72b4bc42a896a5aef51d07b"
+sha256_texto: "53c4a437d642ec33c0c24096b9c2f5e01123845b869d56be91c0752156ee1612"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/CXL nº 20, de 18 de março de 2013
@@ -27,11 +27,19 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, tendo em vista o dispo
 
 Área de Elétrica:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Classificação </p>    </td>   </tr>   <tr>    <td>    <p>Celso Antônio Zugno    Filippini </p>    </td>    <td>    <p>248.577.500-15 </p>    </td>    <td>    <p>1 </p>    </td>   </tr>   <tr>    <td>    <p>João Gilberto da Silva    Gonzaga </p>    </td>    <td>    <p>375.105.847-87 </p>    </td>    <td>    <p>2 </p>    </td>   </tr>  </table>
+| NOME | CPF | Classificação |
+| --- | --- | --- |
+| Celso Antônio Zugno Filippini | 248.577.500-15 | 1 |
+| João Gilberto da Silva Gonzaga | 375.105.847-87 | 2 |
 
 Área de Mecânica:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Classificação </p>    </td>   </tr>   <tr>    <td>    <p>Cláudio Osny Lindenmeyer </p>    </td>    <td>    <p>407.616.490-34 </p>    </td>    <td>    <p>1 </p>    </td>   </tr>   <tr>    <td>    <p>Carlos Darci da Rocha    Freire </p>    </td>    <td>    <p>335.292.720-00 </p>    </td>    <td>    <p>2 </p>    </td>   </tr>   <tr>    <td>    <p>Luciano Valério Lopes    Soares </p>    </td>    <td>    <p>644.528.830-87 </p>    </td>    <td>    <p>3 </p>    </td>   </tr>   <tr>    <td>    <p>Sérgio Antonini </p>    </td>    <td>    <p>453.107.500-53 </p>    </td>    <td>    <p>4 </p>    </td>   </tr>  </table>
+| NOME | CPF | Classificação |
+| --- | --- | --- |
+| Cláudio Osny Lindenmeyer | 407.616.490-34 | 1 |
+| Carlos Darci da Rocha Freire | 335.292.720-00 | 2 |
+| Luciano Valério Lopes Soares | 644.528.830-87 | 3 |
+| Sérgio Antonini | 453.107.500-53 | 4 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data da sua publicação no Diário Oficial da União.
 

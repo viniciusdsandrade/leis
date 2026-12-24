@@ -29,7 +29,12 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para candidatos
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Jonaz Gil Barcelos</p></td>      <td rowspan="1" colspan="1"><p>9,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Mariana Oliveira Decarli</p></td>      <td rowspan="1" colspan="1"><p>8,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Nalá Ayalén Sánchez Caravaca</p></td>      <td rowspan="1" colspan="1"><p>8,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Queli Flach Anschau</p></td>      <td rowspan="1" colspan="1"><p>8,00</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Jonaz Gil Barcelos | 9,47 |
+| 2º | Mariana Oliveira Decarli | 8,64 |
+| 3º | Nalá Ayalén Sánchez Caravaca | 8,19 |
+| 4º | Queli Flach Anschau | 8,00 |
 
 LISTA CANDIDATO NEGROS:
 

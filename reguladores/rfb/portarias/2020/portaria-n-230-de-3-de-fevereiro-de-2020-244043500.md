@@ -23,7 +23,20 @@ O SECRETÁRIO ESPECIAL DA RECEITA FEDERAL DO BRASIL, no uso das atribuições qu
 
 **Art. 1º** Os resultados dos indicadores estratégicos da Secretaria Especial da Receita Federal do Brasil (RFB), definidos na Portaria RFB nº 2.131, de 27 de dezembro de 2018, relativos ao 4º trimestre de 2019 são os constantes da tabela a seguir:
 
-<table><tr></tr><tr><td><p>Indicadores</p></td><td><p>Resultados (Rt)</p></td></tr><tr><td></td><td></td></tr><tr><td><p>1</p></td><td><p>26,83%</p></td></tr><tr><td><p>2</p></td><td><p>14,26%</p></td></tr><tr><td><p>3</p></td><td><p>103,21%</p></td></tr><tr><td><p>4</p></td><td><p>91,55%</p></td></tr><tr><td><p>5</p></td><td><p>96,31</p></td></tr><tr><td><p>6</p></td><td><p>88,04%</p></td></tr><tr><td><p>7</p></td><td><p>210,43</p></td></tr><tr><td><p>8</p></td><td><p>107,74%</p></td></tr><tr><td><p>9</p></td><td><p>95,60%</p></td></tr><tr><td><p>10</p></td><td><p>85,03%</p></td></tr><tr><td><p>11</p></td><td><p>92,45%</p></td></tr><tr><td><p>12</p></td><td><p>1,0014</p></td></tr></table>
+| Indicadores | Resultados (Rt) |
+| --- | --- |
+| 1 | 26,83% |
+| 2 | 14,26% |
+| 3 | 103,21% |
+| 4 | 91,55% |
+| 5 | 96,31 |
+| 6 | 88,04% |
+| 7 | 210,43 |
+| 8 | 107,74% |
+| 9 | 95,60% |
+| 10 | 85,03% |
+| 11 | 92,45% |
+| 12 | 1,0014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -27,7 +27,12 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 20: Departamento de Enfermagem Materno-Infantil e Saúde Pública - Processo nº 23071.909868/2024-14 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MICHELLE BARBOSA MORATÓRIO DE PAULA</p></td>      <td rowspan="1" colspan="1"><p>8,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CAMILA RIBEIRO ARAUJO</p></td>      <td rowspan="1" colspan="1"><p>7,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ANNA STEPHANY PEREIRA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>7,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>SANDRA CARVALHO DE FREITAS</p></td>      <td rowspan="1" colspan="1"><p>6,16</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MICHELLE BARBOSA MORATÓRIO DE PAULA | 8,27 |
+| 2º | CAMILA RIBEIRO ARAUJO | 7,47 |
+| 3º | ANNA STEPHANY PEREIRA DOS SANTOS | 7,08 |
+| 4º | SANDRA CARVALHO DE FREITAS | 6,16 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

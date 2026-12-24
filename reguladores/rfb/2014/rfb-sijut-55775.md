@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55775/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55775/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55775"
-sha256_texto: "a830b1582b392fcf455ea3007f9d5c9c8a69753ac8eeca5886b0cc6bf0cf2d38"
+sha256_texto: "5010a254885bd1e8689a9aa47f8ac1718296a2491301699cfbf78ed8f254b738"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 41, de 2 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionadas, por não terem sido localizadas no endereço informado no CNPJ.
 
-<table>  			<col>  			<col>  			<tr>  				<td>  					<p>CNPJ</p>  				</td>  				<td>  					<p>Empresa  					- Nome Empresarial</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>05.055.211/0001-45</p>  				</td>  				<td>  					<p>CARONE  					COMERCIO DE PLASTICOS LTDA - EPP</p>  				</td>  			</tr>  		</table>
+| CNPJ | Empresa - Nome Empresarial |
+| --- | --- |
+| 05.055.211/0001-45 | CARONE COMERCIO DE PLASTICOS LTDA - EPP |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

@@ -35,4 +35,17 @@ GUILHERME HENRIQUE DIOGO FERREIRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ANEXO XXXIV</p></td></tr><tr><td><p>Equipe Regional de Convênios ITR (CONVITR)</p></td></tr><tr><td><p>Delegado Dirigente</p></td><td><p>Delegado da Receita Federal do Brasil em Uberlândia</p></td></tr><tr><td><p>Supervisor de Equipe</p><p>Supervisor de Equipe Substituto</p></td><td><p>Valtair Soares Ferreira</p><p>Sizenando Ferreira de Oliveira</p></td></tr><tr><td><p>Competência: realizar a análise e efetuar os procedimentos de verificação das condições para celebração, renovação e denúncia dos convênios estabelecidos entre a RFB e os municípios do Estado de Minas Gerais para delegação de competência para o exercício das atribuições de fiscalização, inclusive a de lançamento de créditos tributários, e de cobrança do Imposto sobre a Propriedade Territorial Rural (ITR), nos termos dos artigos 9º, 10 e 11, da IN RFB nº 1.640, de 11 de maio de 2016, e artigos 3º ao 7 º da Norma de Execução Conjunta ASCIF/Cofis/Cosit/Codac/Cogea nº 1, de 26 de março de 2019.</p></td></tr><tr><td><p>COMPONENTES DA EQUIPE</p></td></tr><tr><td><p>Nome</p></td><td><p>Lotação/Exercício</p></td><td><p>Regime de Dedicação</p></td></tr><tr><td><p>Eduardo Eurípedes de Araújo</p></td><td><p>DRF/UBB</p></td><td><p>parcial 25%</p></td></tr><tr><td><p>Gildo Santos Franco Couto</p></td><td><p>DRF/UBL</p></td><td><p>parcial 25%</p></td></tr><tr><td><p>Luiz Claudio Martins Henriques</p></td><td><p>DRF/UBL</p></td><td><p>parcial 25%</p></td></tr><tr><td><p>Patricia Brandao Leonardi</p></td><td><p>DRF/UBL</p></td><td><p>Parcial 50%</p></td></tr><tr><td><p>Sizenando Ferreira de Oliveira</p></td><td><p>DRF/UBB</p></td><td><p>parcial 25%</p></td></tr><tr><td><p>Valtair Soares Ferreira</p></td><td><p>DRF/UBL</p></td><td><p>parcial 25%</p></td></tr></table>
+| ANEXO XXXIV |  |  |
+| --- | --- | --- |
+| Equipe Regional de Convênios ITR (CONVITR) |  |  |
+| Delegado Dirigente | Delegado da Receita Federal do Brasil em Uberlândia |  |
+| Supervisor de Equipe<br>Supervisor de Equipe Substituto | Valtair Soares Ferreira<br>Sizenando Ferreira de Oliveira |  |
+| Competência: realizar a análise e efetuar os procedimentos de verificação das condições para celebração, renovação e denúncia dos convênios estabelecidos entre a RFB e os municípios do Estado de Minas Gerais para delegação de competência para o exercício das atribuições de fiscalização, inclusive a de lançamento de créditos tributários, e de cobrança do Imposto sobre a Propriedade Territorial Rural (ITR), nos termos dos artigos 9º, 10 e 11, da IN RFB nº 1.640, de 11 de maio de 2016, e artigos 3º ao 7 º da Norma de Execução Conjunta ASCIF/Cofis/Cosit/Codac/Cogea nº 1, de 26 de março de 2019. |  |  |
+| COMPONENTES DA EQUIPE |  |  |
+| Nome | Lotação/Exercício | Regime de Dedicação |
+| Eduardo Eurípedes de Araújo | DRF/UBB | parcial 25% |
+| Gildo Santos Franco Couto | DRF/UBL | parcial 25% |
+| Luiz Claudio Martins Henriques | DRF/UBL | parcial 25% |
+| Patricia Brandao Leonardi | DRF/UBL | Parcial 50% |
+| Sizenando Ferreira de Oliveira | DRF/UBB | parcial 25% |
+| Valtair Soares Ferreira | DRF/UBL | parcial 25% |

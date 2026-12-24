@@ -29,7 +29,11 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>ESTADOS E DISTRITO FEDERAL</p> </td> <td> <p>GAC</p> </td> <td> <p>GAP</p> </td> <td> <p>GLP</p> <p>(P13)</p> </td> <td> <p>GLP</p> </td> </tr><tr><td> <p>(R$/litro)</p> </td> <td> <p>R$/litro)</p> </td> <td> <p>(R$/kg)</p> </td> <td> <p>(R$/kg)</p> </td> </tr><tr><td> <p>AC</p> </td> <td> <p>5,3243</p> </td> <td> <p>5,3243</p> </td> <td> <p>6,8218</p> </td> <td> <p>6,8218</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">ESTADOS E DISTRITO FEDERAL</td><td>GAC</td><td>GAP</td><td>GLP<br>(P13)</td><td>GLP</td></tr>
+<tr><td>(R$/litro)</td><td>R$/litro)</td><td>(R$/kg)</td><td>(R$/kg)</td></tr>
+<tr><td>AC</td><td>5,3243</td><td>5,3243</td><td>6,8218</td><td>6,8218</td></tr>
+</table>
 
 ”.
 

@@ -75,7 +75,18 @@ Tabela I
 
 Blocos das Subfaixas de Radiofrequências
 
-<table><tr></tr><tr><td><p>Bloco</p></td><td><p>Subfaixa (MHz)</p></td><td><p>Bloco</p></td><td><p>Subfaixa (MHz)</p></td></tr><tr><td><p>1</p></td><td><p>2300 a 2305</p></td><td><p>11</p></td><td><p>2350 a 2355</p></td></tr><tr><td><p>2</p></td><td><p>2305 a 2310</p></td><td><p>12</p></td><td><p>2355 a 2360</p></td></tr><tr><td><p>3</p></td><td><p>2310 a 2315</p></td><td><p>13</p></td><td><p>2360 a 2365</p></td></tr><tr><td><p>4</p></td><td><p>2315 a 2320</p></td><td><p>14</p></td><td><p>2365 a 2370</p></td></tr><tr><td><p>5</p></td><td><p>2320 a 2325</p></td><td><p>15</p></td><td><p>2370 a 2375</p></td></tr><tr><td><p>6</p></td><td><p>2325 a 2330</p></td><td><p>16</p></td><td><p>2375 a 2380</p></td></tr><tr><td><p>7</p></td><td><p>2330 a 2335</p></td><td><p>17</p></td><td><p>2380 a 2385</p></td></tr><tr><td><p>8</p></td><td><p>2335 a 2340</p></td><td><p>18</p></td><td><p>2385 a 2390</p></td></tr><tr><td><p>9</p></td><td><p>2340 a 2345</p></td><td><p>19</p></td><td><p>2390 a 2395</p></td></tr><tr><td><p>10</p></td><td><p>2345 a 2350</p></td><td><p>20</p></td><td><p>2395 a 2400</p></td></tr></table>
+| Bloco | Subfaixa (MHz) | Bloco | Subfaixa (MHz) |
+| --- | --- | --- | --- |
+| 1 | 2300 a 2305 | 11 | 2350 a 2355 |
+| 2 | 2305 a 2310 | 12 | 2355 a 2360 |
+| 3 | 2310 a 2315 | 13 | 2360 a 2365 |
+| 4 | 2315 a 2320 | 14 | 2365 a 2370 |
+| 5 | 2320 a 2325 | 15 | 2370 a 2375 |
+| 6 | 2325 a 2330 | 16 | 2375 a 2380 |
+| 7 | 2330 a 2335 | 17 | 2380 a 2385 |
+| 8 | 2335 a 2340 | 18 | 2385 a 2390 |
+| 9 | 2340 a 2345 | 19 | 2390 a 2395 |
+| 10 | 2345 a 2350 | 20 | 2395 a 2400 |
 
 #### CAPÍTULO III — DAS CARACTERÍSTICAS TÉCNICAS
 

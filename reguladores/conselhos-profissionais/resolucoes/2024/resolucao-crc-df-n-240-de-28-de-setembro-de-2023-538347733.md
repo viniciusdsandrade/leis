@@ -39,14 +39,45 @@ Presidente do Conselho
 
 ## ANEXO I — TABELA SALARIAL - Resolução CRCDF n° 240/2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargos</p></td>      <td rowspan="1" colspan="5"><p>Referências Salariais (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>E</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aprendiz</p></td>      <td rowspan="1" colspan="1"><p>1.050,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>      <td rowspan="1" colspan="1"><p>2.336,04</p></td>      <td rowspan="1" colspan="1"><p>2.476,20</p></td>      <td rowspan="1" colspan="1"><p>2.624,78</p></td>      <td rowspan="1" colspan="1"><p>2.782,26</p></td>      <td rowspan="1" colspan="1"><p>2.949,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente de Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"><p>2.322,00</p></td>      <td rowspan="1" colspan="1"><p>2.461,32</p></td>      <td rowspan="1" colspan="1"><p>2.609,00</p></td>      <td rowspan="1" colspan="1"><p>2.765,53</p></td>      <td rowspan="1" colspan="1"><p>2.931,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente Contábil</p></td>      <td rowspan="1" colspan="1"><p>3.024,00</p></td>      <td rowspan="1" colspan="1"><p>3.205,44</p></td>      <td rowspan="1" colspan="1"><p>3.397,77</p></td>      <td rowspan="1" colspan="1"><p>3.601,63</p></td>      <td rowspan="1" colspan="1"><p>3.817,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contador</p></td>      <td rowspan="1" colspan="1"><p>4.320,00</p></td>      <td rowspan="1" colspan="1"><p>4.579,20</p></td>      <td rowspan="1" colspan="1"><p>4.853,95</p></td>      <td rowspan="1" colspan="1"><p>5.145,18</p></td>      <td rowspan="1" colspan="1"><p>5.453,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Advogado</p></td>      <td rowspan="1" colspan="1"><p>5.616,00</p></td>      <td rowspan="1" colspan="1"><p>5.952,96</p></td>      <td rowspan="1" colspan="1"><p>6.310,14</p></td>      <td rowspan="1" colspan="1"><p>6.688,74</p></td>      <td rowspan="1" colspan="1"><p>7.090,07</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Cargos</td><td colspan="5">Referências Salariais (R$)</td></tr>
+<tr><td></td><td>A</td><td>B</td><td>C</td><td>D</td><td>E</td></tr>
+<tr><td>Aprendiz</td><td>1.050,00</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Assistente Administrativo</td><td>2.336,04</td><td>2.476,20</td><td>2.624,78</td><td>2.782,26</td><td>2.949,20</td></tr>
+<tr><td>Assistente de Tecnologia da Informação</td><td>2.322,00</td><td>2.461,32</td><td>2.609,00</td><td>2.765,53</td><td>2.931,48</td></tr>
+<tr><td>Assistente Contábil</td><td>3.024,00</td><td>3.205,44</td><td>3.397,77</td><td>3.601,63</td><td>3.817,74</td></tr>
+<tr><td>Contador</td><td>4.320,00</td><td>4.579,20</td><td>4.853,95</td><td>5.145,18</td><td>5.453,90</td></tr>
+<tr><td>Advogado</td><td>5.616,00</td><td>5.952,96</td><td>6.310,14</td><td>6.688,74</td><td>7.090,07</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Funções Gratificadas</p></td>      <td rowspan="1" colspan="1"><p>Teto do Valor da Função</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor Executivo</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.176,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Consultor</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.560,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.560,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisor</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pregoeiro</p></td>      <td rowspan="1" colspan="1"><p>R$ 864,00</p></td>     </tr>    </tbody>   </table>
+| Funções Gratificadas | Teto do Valor da Função |
+| --- | --- |
+| Diretor Executivo | R$ 13.176,00 |
+| Consultor | R$ 7.560,00 |
+| Coordenador | R$ 7.560,00 |
+| Supervisor | R$ 5.400,00 |
+| Pregoeiro | R$ 864,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Funções Comissionadas</p></td>      <td rowspan="1" colspan="1"><p>Valor Salarial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor III</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.322,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor II</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.320,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor I</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.560,00</p></td>     </tr>    </tbody>   </table>
+| Funções Comissionadas | Valor Salarial |
+| --- | --- |
+| Assessor III | R$ 2.322,00 |
+| Assessor II | R$ 4.320,00 |
+| Assessor I | R$ 7.560,00 |
 
 TABELA DE GRATIFICAÇÃO POR ATIVIDADES DIRETAS DE FISCALIZAÇÃO
 
 Valor máximo: R$ 951,81 (novecentos e cinquenta e um reais e oitenta e um centavos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentual das metas atingido</p></td>      <td rowspan="1" colspan="1"><p>Valor da gratificação proporcional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5%</p></td>      <td rowspan="1" colspan="1"><p>R$ 95,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10%</p></td>      <td rowspan="1" colspan="1"><p>R$ 190,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15%</p></td>      <td rowspan="1" colspan="1"><p>R$ 285,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20%</p></td>      <td rowspan="1" colspan="1"><p>R$ 380,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25%</p></td>      <td rowspan="1" colspan="1"><p>R$ 475,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30%</p></td>      <td rowspan="1" colspan="1"><p>R$ 571,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35%</p></td>      <td rowspan="1" colspan="1"><p>R$ 666,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40%</p></td>      <td rowspan="1" colspan="1"><p>R$ 761,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45%</p></td>      <td rowspan="1" colspan="1"><p>R$ 856,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50%</p></td>      <td rowspan="1" colspan="1"><p>R$ 951,81</p></td>     </tr>    </tbody>   </table>
+| Percentual das metas atingido | Valor da gratificação proporcional |
+| --- | --- |
+| 5% | R$ 95,18 |
+| 10% | R$ 190,36 |
+| 15% | R$ 285,54 |
+| 20% | R$ 380,73 |
+| 25% | R$ 475,91 |
+| 30% | R$ 571,09 |
+| 35% | R$ 666,27 |
+| 40% | R$ 761,45 |
+| 45% | R$ 856,63 |
+| 50% | R$ 951,81 |

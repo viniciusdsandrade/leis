@@ -23,6 +23,14 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 01/2024, publicado no Diário Oficial da União de 02/01/2024, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Química</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Físico-Química</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Físico-Química</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.060517/2024-74</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Não houve candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><em>Campus</em>: Salvador</td><td>Unidade Universitária: Instituto de Química</td></tr>
+<tr><td>Departamento: Físico-Química</td><td>Área de Conhecimento: Físico-Química</td></tr>
+<tr><td>Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td>Denominação: Professor Adjunto / A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td>Processo: 23066.060517/2024-74</td><td>Vagas: 1</td></tr>
+<tr><td colspan="2">Não houve candidato aprovado</td></tr>
+</table>
 
 JEILSON BARRETO ANDRADE

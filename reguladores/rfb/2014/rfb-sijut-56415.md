@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56415/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56415/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56415"
-sha256_texto: "22e9c8d25d980a6a5d4b7eefee4f194f247fce817ca2e4140ceaab47b5fa342a"
+sha256_texto: "43a1e7ebaac9e7882d9ae09abf9c5d34eebc1778c010ec3349f044e045f168b1"
 baixado_em: "2026-10-20"
 ---
 # Instrução Normativa RFB nº 1494, de 22 de setembro de 2014
@@ -29,7 +29,15 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confe
 
 Art. 1º
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Companhia  			Aberta</p>  			<p>(nome  			de pregão)</p>  		</td>  		<td>  			<p>Sigla</p>  		</td>  		<td>  			<p>Quantidade  			de ações</p>  		</td>  		<td>  			<p>Valor  			de Mercado ponderado em 10/07/2014</p>  			<p>(R$  			milhões)</p>  		</td>  		<td>  			<p>Valor  			por ação em 10/07/2014 (R$)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRASILAGRO</p>  		</td>  		<td>  			<p>AGRO3</p>  		</td>  		<td>  			<p>58.422.400</p>  		</td>  		<td>  			<p>581,9</p>  		</td>  		<td>  			<p>9,96</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CR2</p>  		</td>  		<td>  			<p>CRDE3</p>  		</td>  		<td>  			<p>48.433.062</p>  		</td>  		<td>  			<p>142,9</p>  		</td>  		<td>  			<p>2,95</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GENERALSHOPP</p>  		</td>  		<td>  			<p>GSHP3</p>  		</td>  		<td>  			<p>50.480.600</p>  		</td>  		<td>  			<p>414,9</p>  		</td>  		<td>  			<p>8,22</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HRT  			PETROLEO</p>  		</td>  		<td>  			<p>HRTP3</p>  		</td>  		<td>  			<p>297.466.746</p>  		</td>  		<td>  			<p>297,5</p>  		</td>  		<td>  			<p>1,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NUTRIPLANT</p>  		</td>  		<td>  			<p>NUTR3</p>  		</td>  		<td>  			<p>12.414.678</p>  		</td>  		<td>  			<p>20,7</p>  		</td>  		<td>  			<p>1,67</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RENAR</p>  		</td>  		<td>  			<p>RNAR3</p>  		</td>  		<td>  			<p>151.875.000</p>  		</td>  		<td>  			<p>33,4</p>  		</td>  		<td>  			<p>0,22</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SENIOR  			SOL</p>  		</td>  		<td>  			<p>SNSL3</p>  		</td>  		<td>  			<p>11.787.203</p>  		</td>  		<td>  			<p>88,0</p>  		</td>  		<td>  			<p>7,47</p>  		</td>  	</tr>  </table>
+| Companhia Aberta<br>(nome de pregão) | Sigla | Quantidade de ações | Valor de Mercado ponderado em 10/07/2014<br>(R$ milhões) | Valor por ação em 10/07/2014 (R$) |
+| --- | --- | --- | --- | --- |
+| BRASILAGRO | AGRO3 | 58.422.400 | 581,9 | 9,96 |
+| CR2 | CRDE3 | 48.433.062 | 142,9 | 2,95 |
+| GENERALSHOPP | GSHP3 | 50.480.600 | 414,9 | 8,22 |
+| HRT PETROLEO | HRTP3 | 297.466.746 | 297,5 | 1,00 |
+| NUTRIPLANT | NUTR3 | 12.414.678 | 20,7 | 1,67 |
+| RENAR | RNAR3 | 151.875.000 | 33,4 | 0,22 |
+| SENIOR SOL | SNSL3 | 11.787.203 | 88,0 | 7,47 |
 
 **Art. 2º** Esta Instrução Normativa entra em vigor na data de sua publicação no Diário Oficial da União.
 

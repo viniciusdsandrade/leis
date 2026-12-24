@@ -23,7 +23,9 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 **Art. 1º** O item 22 do Anexo Único do Ato COTEPE/ICMS nº 13, de 13 de março de 2013, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - Matriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UFs onde as empresas podem usufruir do Regime Especial - Convênio nº ICMS 17/13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>DATORA TELECOMUNICAÇÕES LTDA</p></td>      <td rowspan="1" colspan="1"><p>39.495.486/0001-11</p></td>      <td rowspan="1" colspan="1"><p>Saquarema - RJ</p></td>      <td rowspan="1" colspan="1"><p>AC, AM, AP, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, RJ, RN, RO, RR, RS, SC, SE e SP</p></td>     </tr>    </tbody>   </table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio nº ICMS 17/13 |
+| --- | --- | --- | --- | --- |
+| 22 | DATORA TELECOMUNICAÇÕES LTDA | 39.495.486/0001-11 | Saquarema - RJ | AC, AM, AP, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, RJ, RN, RO, RR, RS, SC, SE e SP |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
 

@@ -27,11 +27,19 @@ CONSIDERANDO o constante dos autos do processo nº 52710.505695/2017-65, resolve
 
 **Art. 1º** Incluir os itens a seguir descritos, com as respectivas pontuações para produção nacional e regional, no Anexo III da Portaria Interministerial nº 43 - ME/MCTI, de 29 de julho de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N°:</p></td>      <td rowspan="1" colspan="1"><p>Partes e peças:</p></td>      <td rowspan="1" colspan="1"><p>Produção Nacional:</p></td>      <td rowspan="1" colspan="1"><p>Produção Regional:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>245</p></td>      <td rowspan="1" colspan="1"><p>Disco dianteiro do sensor do ABS</p></td>      <td rowspan="1" colspan="1"><p>3,00</p></td>      <td rowspan="1" colspan="1"><p>4,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>246</p></td>      <td rowspan="1" colspan="1"><p>Disco traseiro do sensor do ABS</p></td>      <td rowspan="1" colspan="1"><p>3,00</p></td>      <td rowspan="1" colspan="1"><p>4,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>247</p></td>      <td rowspan="1" colspan="1"><p>Cabos do corpo de injeção (conjunto composto por acionamento ou abertura e retorno ou fechamento) (pontuação total das duas peças)</p></td>      <td rowspan="1" colspan="1"><p>4,00</p></td>      <td rowspan="1" colspan="1"><p>6,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>248</p></td>      <td rowspan="1" colspan="1"><p>Engate do assento (selim)</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>249</p></td>      <td rowspan="1" colspan="1"><p>Dobradiça do assento (selim)</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1,50</p></td>     </tr>    </tbody>   </table>
+| N°: | Partes e peças: | Produção Nacional: | Produção Regional: |
+| --- | --- | --- | --- |
+| 245 | Disco dianteiro do sensor do ABS | 3,00 | 4,50 |
+| 246 | Disco traseiro do sensor do ABS | 3,00 | 4,50 |
+| 247 | Cabos do corpo de injeção (conjunto composto por acionamento ou abertura e retorno ou fechamento) (pontuação total das duas peças) | 4,00 | 6,00 |
+| 248 | Engate do assento (selim) | 1,00 | 1,50 |
+| 249 | Dobradiça do assento (selim) | 1,00 | 1,50 |
 
 **Art. 2º** Modificar a redação do item 12 do citado Anexo III, que passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N°:</p></td>      <td rowspan="1" colspan="1"><p>Partes e peças:</p></td>      <td rowspan="1" colspan="1"><p>Produção Nacional:</p></td>      <td rowspan="1" colspan="1"><p>Produção Regional:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Cabos de controle (conjunto composto por embreagem, freio, acelerador, painel de instrumentos e abertura do assento) (pontuação total das 5 peças)</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>      <td rowspan="1" colspan="1"><p>15,00</p></td>     </tr>    </tbody>   </table>
+| N°: | Partes e peças: | Produção Nacional: | Produção Regional: |
+| --- | --- | --- | --- |
+| 12 | Cabos de controle (conjunto composto por embreagem, freio, acelerador, painel de instrumentos e abertura do assento) (pontuação total das 5 peças) | 10,00 | 15,00 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

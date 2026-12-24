@@ -45,4 +45,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Tipo</p></td><td><p>IBGE</p></td><td><p>GESTÃO</p></td><td><p>PO</p></td><td><p>Nº proposta SAIPS</p></td><td><p>VALOR</p></td></tr><tr><td><p>SP</p></td><td><p>HORTOLÂNDIA</p></td><td><p>QUALIFICAÇÃO CAPS AD III</p></td><td><p>351907</p></td><td><p>MUNICIPAL</p></td><td><p>000J</p></td><td><p>79594</p></td><td><p>R$75.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>HORTOLÂNDIA</p></td><td><p>QUALIFICAÇÃO CAPS III</p></td><td><p>351907</p></td><td><p>MUNICIPAL</p></td><td><p>000J</p></td><td><p>79514</p></td><td><p>R$20.000,00</p></td></tr></table>
+| UF | Município | Tipo | IBGE | GESTÃO | PO | Nº proposta SAIPS | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | HORTOLÂNDIA | QUALIFICAÇÃO CAPS AD III | 351907 | MUNICIPAL | 000J | 79594 | R$75.000,00 |
+| SP | HORTOLÂNDIA | QUALIFICAÇÃO CAPS III | 351907 | MUNICIPAL | 000J | 79514 | R$20.000,00 |

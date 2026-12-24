@@ -25,7 +25,30 @@ O Conselho Regional de Farmácia do Estado da Paraíba - CRF/PB, no uso de suas 
 
 TAB. 1- TAXAS E EMOLUMENTOS
 
-<table><tr></tr><tr><td><p>ESPÉCIES</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>Inscrição de Pessoas Físicas - Nível Superior</p></td><td><p>145,23</p></td></tr><tr><td><p>Inscrição de Pessoas Físicas - Nível Médio - Técnico de Laboratório</p></td><td><p>72,61</p></td></tr><tr><td><p>Inscrição de Pessoas Físicas - Nível Superior - recém-formado (1ª Inscrição)</p></td><td><p>72,61</p></td></tr><tr><td><p>Inscrição de Pessoas Físicas - Nível Médio - Técnico de Laboratório -recém-formado (1ª inscrição)</p></td><td><p>36,30</p></td></tr><tr><td><p>Inscrição de Pessoas Jurídicas</p></td><td><p>435,81</p></td></tr><tr><td><p>Expedição ou substituição de carteira profissional - Nível Superior</p></td><td><p>87,12</p></td></tr><tr><td><p>Expedição ou substituição de carteira profissional - Nível Médio</p></td><td><p>43,56</p></td></tr><tr><td><p>Expedição de 2ª via de carteira profissional</p></td><td><p>87,12</p></td></tr><tr><td><p>Transferência</p></td><td><p>145,23</p></td></tr><tr><td><p>Certidões</p></td><td><p>145,23</p></td></tr><tr><td><p>Registro de diploma - Nível Superior - Farmacêutico</p></td><td><p>87,12</p></td></tr><tr><td><p>Registro de diploma - Nível Médio - Técnico Laboratório</p></td><td><p>43,56</p></td></tr><tr><td><p>Anotação de Atividade Profissional Farmacêutico(Estabelec c/ Registro Obrig. no CRF)</p></td><td><p>190,00</p></td></tr><tr><td><p>Anotação de Atividade Profissional do Farmacêutico (Profissionais Autônomos)</p></td><td><p>75,00</p></td></tr><tr><td><p>Expedição de carteira provisória</p></td><td><p>87,12</p></td></tr><tr><td><p>Expedição de cédula de identidade profissional - Farmacêutico</p></td><td><p>87,12</p></td></tr><tr><td><p>Expedição de cédula de identidade profissional - Técnico Laboratório</p></td><td><p>43,56</p></td></tr><tr><td><p>Alteração contratual</p></td><td><p>85,00</p></td></tr><tr><td><p>Cancelamento de inscrição</p></td><td><p>85,00</p></td></tr><tr><td><p>Listagem de pessoas físicas</p></td><td><p>200,00</p></td></tr><tr><td><p>Listagem de pessoas jurídicas</p></td><td><p>400,00</p></td></tr><tr><td><p>Aluguel de auditório (por turno)</p></td><td><p>250,00</p></td></tr></table>
+| ESPÉCIES | VALOR R$ |
+| --- | --- |
+| Inscrição de Pessoas Físicas - Nível Superior | 145,23 |
+| Inscrição de Pessoas Físicas - Nível Médio - Técnico de Laboratório | 72,61 |
+| Inscrição de Pessoas Físicas - Nível Superior - recém-formado (1ª Inscrição) | 72,61 |
+| Inscrição de Pessoas Físicas - Nível Médio - Técnico de Laboratório -recém-formado (1ª inscrição) | 36,30 |
+| Inscrição de Pessoas Jurídicas | 435,81 |
+| Expedição ou substituição de carteira profissional - Nível Superior | 87,12 |
+| Expedição ou substituição de carteira profissional - Nível Médio | 43,56 |
+| Expedição de 2ª via de carteira profissional | 87,12 |
+| Transferência | 145,23 |
+| Certidões | 145,23 |
+| Registro de diploma - Nível Superior - Farmacêutico | 87,12 |
+| Registro de diploma - Nível Médio - Técnico Laboratório | 43,56 |
+| Anotação de Atividade Profissional Farmacêutico(Estabelec c/ Registro Obrig. no CRF) | 190,00 |
+| Anotação de Atividade Profissional do Farmacêutico (Profissionais Autônomos) | 75,00 |
+| Expedição de carteira provisória | 87,12 |
+| Expedição de cédula de identidade profissional - Farmacêutico | 87,12 |
+| Expedição de cédula de identidade profissional - Técnico Laboratório | 43,56 |
+| Alteração contratual | 85,00 |
+| Cancelamento de inscrição | 85,00 |
+| Listagem de pessoas físicas | 200,00 |
+| Listagem de pessoas jurídicas | 400,00 |
+| Aluguel de auditório (por turno) | 250,00 |
 
 **Art. 2º** - Esta deliberação entrará em vigor na data de sua publicação, revogando-se as disposições contrárias, em especial a Deliberação nº 2805, de 07 de dezembro de 2017.
 

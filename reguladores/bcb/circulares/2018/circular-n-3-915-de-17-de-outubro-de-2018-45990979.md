@@ -103,12 +103,68 @@ Diretor de Fiscalização
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Tabela I - Tipo de instrumento financeiro representativo do crédito objeto de garantia do FGC</p></td></tr><tr><td><p>Depósitos à vista</p></td></tr><tr><td><p>Depósitos de poupança</p></td></tr><tr><td><p>Depósitos a prazo sem garantia especial</p></td></tr><tr><td><p>Depósitos a prazo com garantia especial</p></td></tr><tr><td><p>Letras de Câmbio</p></td></tr><tr><td><p>Letras Hipotecárias</p></td></tr><tr><td><p>Letras de Crédito do Agronegócio</p></td></tr><tr><td><p>Letras de Crédito Imobiliário</p></td></tr><tr><td><p>Depósitos não movimentáveis por cheque</p></td></tr><tr><td><p>Operações compromissadas tendo como objeto títulos de emissão de empresa ligada</p></td></tr><tr><td><p>Depósitos mantidos em contas inativas</p></td></tr></table>
+Tabela I - Tipo de instrumento financeiro representativo do crédito objeto de garantia do FGC
 
-<table><tr></tr><tr><td><p>Tabela II - Tipo de titular e controle de titularidade do instrumento financeiro representativo do crédito objeto de garantia do FGC</p></td><td><p>Obs.</p></td></tr><tr><td><p>Titular pessoa física - Instrumento financeiro cuja transferência de titularidade requeira a interveniência do emissor, incluindo instrumento financeiro não registrado/depositado, ou registrado/depositado em contas de cliente do emissor</p></td><td><p>(1)</p></td></tr><tr><td><p>Titular pessoa jurídica com garantia do FGC - Instrumento financeiro cuja transferência de titularidade requeira a interveniência do emissor, incluindo instrumento financeiro não registrado/depositado, ou registrado/depositado em contas de cliente do emissor</p></td><td></td></tr><tr><td><p>Titular pessoa jurídica sem garantia do FGC - Instrumento financeiro cuja transferência de titularidade requeira a interveniência do emissor, incluindo instrumento financeiro não registrado/depositado, ou registrado/depositado em contas de cliente do emissor</p></td><td></td></tr><tr><td><p>Qualquer titular - Instrumento financeiro cuja titularidade possa ser transferida sem a interveniência do emissor, incluindo instrumento financeiro registrado/depositado em contas não caracterizadas como contas de cliente do emissor</p></td><td><p>(2)</p></td></tr></table>
+Depósitos à vista
+
+Depósitos de poupança
+
+Depósitos a prazo sem garantia especial
+
+Depósitos a prazo com garantia especial
+
+Letras de Câmbio
+
+Letras Hipotecárias
+
+Letras de Crédito do Agronegócio
+
+Letras de Crédito Imobiliário
+
+Depósitos não movimentáveis por cheque
+
+Operações compromissadas tendo como objeto títulos de emissão de empresa ligada
+
+Depósitos mantidos em contas inativas
+
+| Tabela II - Tipo de titular e controle de titularidade do instrumento financeiro representativo do crédito objeto de garantia do FGC | Obs. |
+| --- | --- |
+| Titular pessoa física - Instrumento financeiro cuja transferência de titularidade requeira a interveniência do emissor, incluindo instrumento financeiro não registrado/depositado, ou registrado/depositado em contas de cliente do emissor | (1) |
+| Titular pessoa jurídica com garantia do FGC - Instrumento financeiro cuja transferência de titularidade requeira a interveniência do emissor, incluindo instrumento financeiro não registrado/depositado, ou registrado/depositado em contas de cliente do emissor |  |
+| Titular pessoa jurídica sem garantia do FGC - Instrumento financeiro cuja transferência de titularidade requeira a interveniência do emissor, incluindo instrumento financeiro não registrado/depositado, ou registrado/depositado em contas de cliente do emissor |  |
+| Qualquer titular - Instrumento financeiro cuja titularidade possa ser transferida sem a interveniência do emissor, incluindo instrumento financeiro registrado/depositado em contas não caracterizadas como contas de cliente do emissor | (2) |
 
 (1) Para instrumentos financeiros registrados ou depositados em sistemas de registro ou de depósito centralizado autorizados pelo Banco Central do Brasil com estrutura de contas, considerar apenas as posições mantidas em contas de cliente do emissor. Para instrumentos financeiros registrados em sistemas autorizados pelo Banco Central do Brasil sem estrutura de contas, considerar apenas os registros em que o participante de registro é o próprio emissor.
 
 (2) Utilizar essa classificação para instrumentos financeiros registrados ou depositados em contas individualizadas ou em contas de cliente de instituição distinta do emissor e para registros em que o participante de registro não é o próprio emissor do instrumento, conforme o caso.
 
-<table><tr></tr><tr><td><p>Tabela III - Faixa de valor</p></td></tr><tr><td><p>Faixa de valor</p></td><td><p>Limite inferior</p></td><td><p>Limite superior</p></td></tr><tr><td><p>1</p></td><td><p>0,01</p></td><td><p>10,00</p></td></tr><tr><td><p>2</p></td><td><p>10,01</p></td><td><p>100,00</p></td></tr><tr><td><p>3</p></td><td><p>100,01</p></td><td><p>500,00</p></td></tr><tr><td><p>4</p></td><td><p>500,01</p></td><td><p>1.000,00</p></td></tr><tr><td><p>5</p></td><td><p>1.000,01</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6</p></td><td><p>2.000,01</p></td><td><p>5.000,00</p></td></tr><tr><td><p>7</p></td><td><p>5.000,01</p></td><td><p>10.000,00</p></td></tr><tr><td><p>8</p></td><td><p>10.000,01</p></td><td><p>15.000,00</p></td></tr><tr><td><p>9</p></td><td><p>15.000,01</p></td><td><p>20.000,00</p></td></tr><tr><td><p>10</p></td><td><p>20.000,01</p></td><td><p>50.000,00</p></td></tr><tr><td><p>11</p></td><td><p>50.000,01</p></td><td><p>100.000,00</p></td></tr><tr><td><p>12</p></td><td><p>100.000,01</p></td><td><p>150.000,00</p></td></tr><tr><td><p>13</p></td><td><p>150.000,01</p></td><td><p>200.000,00</p></td></tr><tr><td><p>14</p></td><td><p>200.000,01</p></td><td><p>250.000,00</p></td></tr><tr><td><p>15</p></td><td><p>250.000,01</p></td><td><p>300.000,00</p></td></tr><tr><td><p>16</p></td><td><p>300.000,01</p></td><td><p>400.000,00</p></td></tr><tr><td><p>17</p></td><td><p>400.000,01</p></td><td><p>500.000,00</p></td></tr><tr><td><p>18</p></td><td><p>500.000,01</p></td><td><p>600.000,00</p></td></tr><tr><td><p>19</p></td><td><p>600.000,01</p></td><td><p>700.000,00</p></td></tr><tr><td><p>20</p></td><td><p>700.000,01</p></td><td><p>800.000,00</p></td></tr><tr><td><p>21</p></td><td><p>800.000,01</p></td><td><p>900.000,00</p></td></tr><tr><td><p>22</p></td><td><p>900.000,01</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>23</p></td><td><p>1.000.000,01</p></td><td><p>2.000.000,00</p></td></tr><tr><td><p>24</p></td><td><p>2.000.000,01</p></td><td><p>5.000.000,00</p></td></tr><tr><td><p>25</p></td><td><p>5.000.000,01</p></td><td><p>10.000.000,00</p></td></tr><tr><td><p>26</p></td><td><p>10.000.000,01</p></td><td><p>20.000.000,00</p></td></tr><tr><td><p>27</p></td><td><p>20.000.000,01</p></td><td><p>999.999.999.999.999,00</p></td></tr></table>
+| Tabela III - Faixa de valor |  |  |
+| --- | --- | --- |
+| Faixa de valor | Limite inferior | Limite superior |
+| 1 | 0,01 | 10,00 |
+| 2 | 10,01 | 100,00 |
+| 3 | 100,01 | 500,00 |
+| 4 | 500,01 | 1.000,00 |
+| 5 | 1.000,01 | 2.000,00 |
+| 6 | 2.000,01 | 5.000,00 |
+| 7 | 5.000,01 | 10.000,00 |
+| 8 | 10.000,01 | 15.000,00 |
+| 9 | 15.000,01 | 20.000,00 |
+| 10 | 20.000,01 | 50.000,00 |
+| 11 | 50.000,01 | 100.000,00 |
+| 12 | 100.000,01 | 150.000,00 |
+| 13 | 150.000,01 | 200.000,00 |
+| 14 | 200.000,01 | 250.000,00 |
+| 15 | 250.000,01 | 300.000,00 |
+| 16 | 300.000,01 | 400.000,00 |
+| 17 | 400.000,01 | 500.000,00 |
+| 18 | 500.000,01 | 600.000,00 |
+| 19 | 600.000,01 | 700.000,00 |
+| 20 | 700.000,01 | 800.000,00 |
+| 21 | 800.000,01 | 900.000,00 |
+| 22 | 900.000,01 | 1.000.000,00 |
+| 23 | 1.000.000,01 | 2.000.000,00 |
+| 24 | 2.000.000,01 | 5.000.000,00 |
+| 25 | 5.000.000,01 | 10.000.000,00 |
+| 26 | 10.000.000,01 | 20.000.000,00 |
+| 27 | 20.000.000,01 | 999.999.999.999.999,00 |

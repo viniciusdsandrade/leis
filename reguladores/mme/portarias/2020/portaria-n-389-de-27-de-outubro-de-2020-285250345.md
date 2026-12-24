@@ -49,6 +49,325 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>TITULAR DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social</p></td>      <td rowspan="1" colspan="2"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil - Eletrobras CGT Eletrosul.</p></td>      <td rowspan="1" colspan="2"><p>02.016.507/0001-69.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>RELAÇÃO DOS ACIONISTAS DA EMPRESA TITULAR DO PROJETO (Cia. Fechada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="2"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Participação (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centrais Elétricas Brasileiras S.A. - Eletrobras.</p></td>      <td rowspan="1" colspan="2"><p>00.001.180/0001-26.</p></td>      <td rowspan="1" colspan="1"><p>99,891467.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros Acionistas.</p></td>      <td rowspan="1" colspan="2"><p>---.</p></td>      <td rowspan="1" colspan="1"><p>0,108533.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PROJETO 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Resolução Autorizativa ANEEL nº 6.845, de 30 de janeiro de 2018 - Anexo V.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 6.845, de 30 de janeiro de 2018 - Anexo V).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos à Subestação Curitiba, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Estado do Paraná.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Dezembro/2020.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PROJETO 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Resolução Autorizativa ANEEL nº 6.882, de 27 de fevereiro de 2018.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 6.882, de 27 de fevereiro de 2018).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos à Subestação Areia, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Estado do Paraná.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Março/2021.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PROJETO 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Resolução Autorizativa ANEEL nº 8.314, de 22 de outubro de 2019 - Parcial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 8.314, de 22 de outubro de 2019 - Parcial).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Ivaiporã, Siderópolis ESU, J. Lacerda-B e Joinville, e Linha de Transmissão 138 kV Biguaçu - Itajaí Fazenda, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Estados do Paraná e de Santa Catarina.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Dezembro/2021.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PROJETO 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Resolução Autorizativa ANEEL nº 7.529, de 18 de dezembro de 2018.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 7.529, de 18 de dezembro de 2018).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Desterro e Palhoça ESU, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Estado de Santa Catarina.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Dezembro/2020.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PROJETO 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Resolução Autorizativa ANEEL nº 7.576, de 22 de janeiro de 2019.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 7.576, de 22 de janeiro de 2019).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Assis, Joinville, Londrina ESU, Londrina COT e Londrina COPEL, e Linha de Transmissão 230 kV Assis - Londrina ESUL, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Estados de São Paulo, do Paraná e de Santa Catarina.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Janeiro/2022.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PROJETO 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Resolução Autorizativa ANEEL nº 8.795, de 5 de maio de 2020.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 8.795, de 5 de maio de 2020).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Foz do Chapecó, Sarandi, Londrina ESU, Guaíra, Cascavel Oeste, Siderópolis ESU e Caxias, à Linha de Transmissão 230 kV Londrina ESUL - Maringá C1, Linha de Transmissão 230 kV Cascavel Oeste - Guaíra - C1, Linha de Transmissão 230 kV Monte Claro - Nova Prata 2 - C1 e C2, Linha de Transmissão 230 kV Nova Prata 2 - Vila Maria - C1 e C2 e Linha de Transmissão 230 kV Passo Fundo - Vila Maria - C1 e C2, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Estados do Paraná, do Rio Grande do Sul e de Santa Catarina.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Maio/2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PROJETO 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Resolução Autorizativa ANEEL nº 7.152, de 3 de julho de 2018.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 7.152, de 3 de julho de 2018).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Londrina ESU e Ijuí 2, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Estados do Paraná e do Rio Grande do Sul.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Janeiro/2021.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PROJETO 8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Contrato de Conexão às Instalações de Transmissão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Contrato de Conexão às Instalações de Transmissão - CCT 40003881, de 12 de junho de 2019 (Resolução Normativa ANEEL nº 443, de 26 de julho de 2011).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços na Subestação Ijuí 2 (CCT 40003881, de 12 de junho de 2019 - Resolução Normativa ANEEL nº 443, de 2011).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Projeto de reforços em Instalação de Transmissão de Energia Elétrica, compreendendo: implantação, na Subestação Ijuí 2 - 230/69 kV, de um Módulo de Entrada de Linha 69 kV e infraestrutura necessária, para permitir a conexão da Linha de Transmissão para a futura Subestação Ceriluz 3 - 69/23 kV, de propriedade da Ceriluz.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Estado do Rio Grande do Sul.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Janeiro/2021.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PROJETO 9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Resolução Autorizativa ANEEL nº 6.042, de 20 de setembro de 2016.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 6.042, de 20 de setembro de 2016).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos à Subestação Nova Petrópolis 2, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Estado do Rio Grande do Sul.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Junho/2019.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>PROJETO 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Resolução Autorizativa ANEEL nº 4.892, de 29 de outubro de 2014.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 4.892, de 29 de outubro de 2014).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Canoinhas e Lajeado Grande, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Estados do Rio Grande do Sul e de Santa Catarina.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Março/2019.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">TITULAR DO PROJETO</td></tr>
+<tr><td colspan="2">Razão Social</td><td colspan="2">CNPJ</td></tr>
+<tr><td colspan="2">Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil - Eletrobras CGT Eletrosul.</td><td colspan="2">02.016.507/0001-69.</td></tr>
+<tr><td colspan="4">RELAÇÃO DOS ACIONISTAS DA EMPRESA TITULAR DO PROJETO (Cia. Fechada)</td></tr>
+<tr><td>Razão Social</td><td colspan="2">CNPJ</td><td>Participação (%)</td></tr>
+<tr><td>Centrais Elétricas Brasileiras S.A. - Eletrobras.</td><td colspan="2">00.001.180/0001-26.</td><td>99,891467.</td></tr>
+<tr><td>Outros Acionistas.</td><td colspan="2">---.</td><td>0,108533.</td></tr>
+<tr><td colspan="4">PROJETO 1</td></tr>
+<tr><td colspan="4">CARACTERÍSTICAS DO PROJETO</td></tr>
+<tr><td colspan="4">Outorga de Autorização</td></tr>
+<tr><td colspan="4">Resolução Autorizativa ANEEL nº 6.845, de 30 de janeiro de 2018 - Anexo V.</td></tr>
+<tr><td colspan="4">Denominação do Projeto</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 6.845, de 30 de janeiro de 2018 - Anexo V).</td></tr>
+<tr><td colspan="4">Descrição</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica, relativos à Subestação Curitiba, conforme Resolução Autorizativa.</td></tr>
+<tr><td colspan="4">Localização [UF(s)]</td></tr>
+<tr><td colspan="4">Estado do Paraná.</td></tr>
+<tr><td colspan="4">Mês/Ano de Conclusão do Projeto</td></tr>
+<tr><td colspan="4">Dezembro/2020.</td></tr>
+<tr><td colspan="4">PROJETO 2</td></tr>
+<tr><td colspan="4">CARACTERÍSTICAS DO PROJETO</td></tr>
+<tr><td colspan="4">Outorga de Autorização</td></tr>
+<tr><td colspan="4">Resolução Autorizativa ANEEL nº 6.882, de 27 de fevereiro de 2018.</td></tr>
+<tr><td colspan="4">Denominação do Projeto</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 6.882, de 27 de fevereiro de 2018).</td></tr>
+<tr><td colspan="4">Descrição</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica, relativos à Subestação Areia, conforme Resolução Autorizativa.</td></tr>
+<tr><td colspan="4">Localização [UF(s)]</td></tr>
+<tr><td colspan="4">Estado do Paraná.</td></tr>
+<tr><td colspan="4">Mês/Ano de Conclusão do Projeto</td></tr>
+<tr><td colspan="4">Março/2021.</td></tr>
+<tr><td colspan="4">PROJETO 3</td></tr>
+<tr><td colspan="4">CARACTERÍSTICAS DO PROJETO</td></tr>
+<tr><td colspan="4">Outorga de Autorização</td></tr>
+<tr><td colspan="4">Resolução Autorizativa ANEEL nº 8.314, de 22 de outubro de 2019 - Parcial.</td></tr>
+<tr><td colspan="4">Denominação do Projeto</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 8.314, de 22 de outubro de 2019 - Parcial).</td></tr>
+<tr><td colspan="4">Descrição</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Ivaiporã, Siderópolis ESU, J. Lacerda-B e Joinville, e Linha de Transmissão 138 kV Biguaçu - Itajaí Fazenda, conforme Resolução Autorizativa.</td></tr>
+<tr><td colspan="4">Localização [UF(s)]</td></tr>
+<tr><td colspan="4">Estados do Paraná e de Santa Catarina.</td></tr>
+<tr><td colspan="4">Mês/Ano de Conclusão do Projeto</td></tr>
+<tr><td colspan="4">Dezembro/2021.</td></tr>
+<tr><td colspan="4">PROJETO 4</td></tr>
+<tr><td colspan="4">CARACTERÍSTICAS DO PROJETO</td></tr>
+<tr><td colspan="4">Outorga de Autorização</td></tr>
+<tr><td colspan="4">Resolução Autorizativa ANEEL nº 7.529, de 18 de dezembro de 2018.</td></tr>
+<tr><td colspan="4">Denominação do Projeto</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 7.529, de 18 de dezembro de 2018).</td></tr>
+<tr><td colspan="4">Descrição</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Desterro e Palhoça ESU, conforme Resolução Autorizativa.</td></tr>
+<tr><td colspan="4">Localização [UF(s)]</td></tr>
+<tr><td colspan="4">Estado de Santa Catarina.</td></tr>
+<tr><td colspan="4">Mês/Ano de Conclusão do Projeto</td></tr>
+<tr><td colspan="4">Dezembro/2020.</td></tr>
+<tr><td colspan="4">PROJETO 5</td></tr>
+<tr><td colspan="4">CARACTERÍSTICAS DO PROJETO</td></tr>
+<tr><td colspan="4">Outorga de Autorização</td></tr>
+<tr><td colspan="4">Resolução Autorizativa ANEEL nº 7.576, de 22 de janeiro de 2019.</td></tr>
+<tr><td colspan="4">Denominação do Projeto</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 7.576, de 22 de janeiro de 2019).</td></tr>
+<tr><td colspan="4">Descrição</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Assis, Joinville, Londrina ESU, Londrina COT e Londrina COPEL, e Linha de Transmissão 230 kV Assis - Londrina ESUL, conforme Resolução Autorizativa.</td></tr>
+<tr><td colspan="4">Localização [UF(s)]</td></tr>
+<tr><td colspan="4">Estados de São Paulo, do Paraná e de Santa Catarina.</td></tr>
+<tr><td colspan="4">Mês/Ano de Conclusão do Projeto</td></tr>
+<tr><td colspan="4">Janeiro/2022.</td></tr>
+<tr><td colspan="4">PROJETO 6</td></tr>
+<tr><td colspan="4">CARACTERÍSTICAS DO PROJETO</td></tr>
+<tr><td colspan="4">Outorga de Autorização</td></tr>
+<tr><td colspan="4">Resolução Autorizativa ANEEL nº 8.795, de 5 de maio de 2020.</td></tr>
+<tr><td colspan="4">Denominação do Projeto</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 8.795, de 5 de maio de 2020).</td></tr>
+<tr><td colspan="4">Descrição</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Foz do Chapecó, Sarandi, Londrina ESU, Guaíra, Cascavel Oeste, Siderópolis ESU e Caxias, à Linha de Transmissão 230 kV Londrina ESUL - Maringá C1, Linha de Transmissão 230 kV Cascavel Oeste - Guaíra - C1, Linha de Transmissão 230 kV Monte Claro - Nova Prata 2 - C1 e C2, Linha de Transmissão 230 kV Nova Prata 2 - Vila Maria - C1 e C2 e Linha de Transmissão 230 kV Passo Fundo - Vila Maria - C1 e C2, conforme Resolução Autorizativa.</td></tr>
+<tr><td colspan="4">Localização [UF(s)]</td></tr>
+<tr><td colspan="4">Estados do Paraná, do Rio Grande do Sul e de Santa Catarina.</td></tr>
+<tr><td colspan="4">Mês/Ano de Conclusão do Projeto</td></tr>
+<tr><td colspan="4">Maio/2023.</td></tr>
+<tr><td colspan="4">PROJETO 7</td></tr>
+<tr><td colspan="4">CARACTERÍSTICAS DO PROJETO</td></tr>
+<tr><td colspan="4">Outorga de Autorização</td></tr>
+<tr><td colspan="4">Resolução Autorizativa ANEEL nº 7.152, de 3 de julho de 2018.</td></tr>
+<tr><td colspan="4">Denominação do Projeto</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 7.152, de 3 de julho de 2018).</td></tr>
+<tr><td colspan="4">Descrição</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Londrina ESU e Ijuí 2, conforme Resolução Autorizativa.</td></tr>
+<tr><td colspan="4">Localização [UF(s)]</td></tr>
+<tr><td colspan="4">Estados do Paraná e do Rio Grande do Sul.</td></tr>
+<tr><td colspan="4">Mês/Ano de Conclusão do Projeto</td></tr>
+<tr><td colspan="4">Janeiro/2021.</td></tr>
+<tr><td colspan="4">PROJETO 8</td></tr>
+<tr><td colspan="4">CARACTERÍSTICAS DO PROJETO</td></tr>
+<tr><td colspan="4">Contrato de Conexão às Instalações de Transmissão</td></tr>
+<tr><td colspan="4">Contrato de Conexão às Instalações de Transmissão - CCT 40003881, de 12 de junho de 2019 (Resolução Normativa ANEEL nº 443, de 26 de julho de 2011).</td></tr>
+<tr><td colspan="4">Denominação do Projeto</td></tr>
+<tr><td colspan="4">Reforços na Subestação Ijuí 2 (CCT 40003881, de 12 de junho de 2019 - Resolução Normativa ANEEL nº 443, de 2011).</td></tr>
+<tr><td colspan="4">Descrição</td></tr>
+<tr><td colspan="4">Projeto de reforços em Instalação de Transmissão de Energia Elétrica, compreendendo: implantação, na Subestação Ijuí 2 - 230/69 kV, de um Módulo de Entrada de Linha 69 kV e infraestrutura necessária, para permitir a conexão da Linha de Transmissão para a futura Subestação Ceriluz 3 - 69/23 kV, de propriedade da Ceriluz.</td></tr>
+<tr><td colspan="4">Localização [UF(s)]</td></tr>
+<tr><td colspan="4">Estado do Rio Grande do Sul.</td></tr>
+<tr><td colspan="4">Mês/Ano de Conclusão do Projeto</td></tr>
+<tr><td colspan="4">Janeiro/2021.</td></tr>
+<tr><td colspan="4">PROJETO 9</td></tr>
+<tr><td colspan="4">CARACTERÍSTICAS DO PROJETO</td></tr>
+<tr><td colspan="4">Outorga de Autorização</td></tr>
+<tr><td colspan="4">Resolução Autorizativa ANEEL nº 6.042, de 20 de setembro de 2016.</td></tr>
+<tr><td colspan="4">Denominação do Projeto</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 6.042, de 20 de setembro de 2016).</td></tr>
+<tr><td colspan="4">Descrição</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica, relativos à Subestação Nova Petrópolis 2, conforme Resolução Autorizativa.</td></tr>
+<tr><td colspan="4">Localização [UF(s)]</td></tr>
+<tr><td colspan="4">Estado do Rio Grande do Sul.</td></tr>
+<tr><td colspan="4">Mês/Ano de Conclusão do Projeto</td></tr>
+<tr><td colspan="4">Junho/2019.</td></tr>
+<tr><td colspan="4">PROJETO 10</td></tr>
+<tr><td colspan="4">CARACTERÍSTICAS DO PROJETO</td></tr>
+<tr><td colspan="4">Outorga de Autorização</td></tr>
+<tr><td colspan="4">Resolução Autorizativa ANEEL nº 4.892, de 29 de outubro de 2014.</td></tr>
+<tr><td colspan="4">Denominação do Projeto</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 4.892, de 29 de outubro de 2014).</td></tr>
+<tr><td colspan="4">Descrição</td></tr>
+<tr><td colspan="4">Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Canoinhas e Lajeado Grande, conforme Resolução Autorizativa.</td></tr>
+<tr><td colspan="4">Localização [UF(s)]</td></tr>
+<tr><td colspan="4">Estados do Rio Grande do Sul e de Santa Catarina.</td></tr>
+<tr><td colspan="4">Mês/Ano de Conclusão do Projeto</td></tr>
+<tr><td colspan="4">Março/2019.</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROJETO 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução Autorizativa ANEEL nº 5.744, de 5 de abril de 2016.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 5.744, de 5 de abril de 2016).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos à Subestação Dourados, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado de Mato Grosso do Sul.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho/2019.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROJETO 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução Autorizativa ANEEL nº 6.090, de 18 de outubro de 2016.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 6.090, de 18 de outubro de 2016).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos à Subestação Biguaçu, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado de Santa Catarina.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro/2019.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROJETO 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução Autorizativa ANEEL nº 5.861, de 31 de maio de 2016.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 5.861, de 31 de maio de 2016).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Areia, Alegrete, Atlântida 2, Anastácio, Biguaçu, Caxias, Caxias Sul 5, Campos Novos, Canoinhas ESU, Curitiba, Farroupilha, Forquilhinha, Gravataí, Gravataí 2, Itá, Ivaiporã, Jorge Lacerda B, Lageado Grande, Missões, Nova Santa Rita, Osório 2, Passo Fundo, Santa Cruz 1, Santo Ângelo, Sede (Centro de Operação Eletrosul) e Tapera 2, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estados de Mato Grosso do Sul, do Paraná, de Santa Catarina e do Rio Grande do Sul.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março/2020.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROJETO 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contrato de Conexão às Instalações de Transmissão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º Termo Aditivo ao Contrato de Conexão às Instalações de Transmissão - CCT 1101150011, de 1º de março de 2018 (Resolução Normativa ANEEL nº 443, de 26 de julho de 2011).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reforços na Subestação Itajaí - Ampliação "F" (2º Termo Aditivo ao CCT 1101150011, de 1º de março de 2018 - Resolução Normativa ANEEL nº 443, de 2011).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Projeto de Reforços em Instalação de Transmissão de Energia Elétrica, compreendendo: a implantação de dois Módulos de Entrada de Linha em 138 kV e adequações no Pátio da Subestação Itajaí, e a disponibilização das Instalações de Conexão à Acessante para atender ao Seccionamento da Linha de Transmissão 138 kV Brusque - ltajaí ltaipava.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado de Santa Catarina.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho/2019.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROJETO 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução Autorizativa ANEEL nº 7.759, de 9 de abril de 2019.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Melhorias em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 7.759, de 9 de abril de 2019).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Melhorias em Instalações de Transmissão de Energia Elétrica, relativos às Linhas de Transmissão 525 kV Areia - Bento Munhoz - C2, 230 kV Farroupilha - Monte Claro - C1, 230 kV Assis - Londrina ESU - C1, 230 kV J. Lacerda B - Palhoça ESU - C1 e 230 kV Biguaçu - J. Lacerda B - C1, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estados do Paraná, de São Paulo, de Santa Catarina e do Rio Grande do Sul.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro/2020.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROJETO 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução Autorizativa ANEEL nº 6.688, de 17 de outubro de 2017.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 6.688, de 17 de outubro de 2017).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos à Subestação Farroupilha, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado do Rio Grande do Sul.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro/2020.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROJETO 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução Autorizativa ANEEL nº 7.151, de 3 de julho de 2018.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 7.151, de 3 de julho de 2018).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos à Subestação Blumenau, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado de Santa Catarina.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro/2020.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROJETO 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARACTERÍSTICAS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outorga de Autorização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução Autorizativa ANEEL nº 7.152, de 3 de julho de 2018.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 7.152, de 3 de julho de 2018).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Londrina ESU e Ijuí 2, conforme Resolução Autorizativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estados do Paraná e do Rio Grande do Sul.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mês/Ano de Conclusão do Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro/2020.</p></td>     </tr>    </tbody>   </table>
+PROJETO 11
+
+CARACTERÍSTICAS DO PROJETO
+
+Outorga de Autorização
+
+Resolução Autorizativa ANEEL nº 5.744, de 5 de abril de 2016.
+
+Denominação do Projeto
+
+Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 5.744, de 5 de abril de 2016).
+
+Descrição
+
+Reforços em Instalações de Transmissão de Energia Elétrica, relativos à Subestação Dourados, conforme Resolução Autorizativa.
+
+Localização [UF(s)]
+
+Estado de Mato Grosso do Sul.
+
+Mês/Ano de Conclusão do Projeto
+
+Junho/2019.
+
+PROJETO 12
+
+CARACTERÍSTICAS DO PROJETO
+
+Outorga de Autorização
+
+Resolução Autorizativa ANEEL nº 6.090, de 18 de outubro de 2016.
+
+Denominação do Projeto
+
+Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 6.090, de 18 de outubro de 2016).
+
+Descrição
+
+Reforços em Instalações de Transmissão de Energia Elétrica, relativos à Subestação Biguaçu, conforme Resolução Autorizativa.
+
+Localização [UF(s)]
+
+Estado de Santa Catarina.
+
+Mês/Ano de Conclusão do Projeto
+
+Dezembro/2019.
+
+PROJETO 13
+
+CARACTERÍSTICAS DO PROJETO
+
+Outorga de Autorização
+
+Resolução Autorizativa ANEEL nº 5.861, de 31 de maio de 2016.
+
+Denominação do Projeto
+
+Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 5.861, de 31 de maio de 2016).
+
+Descrição
+
+Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Areia, Alegrete, Atlântida 2, Anastácio, Biguaçu, Caxias, Caxias Sul 5, Campos Novos, Canoinhas ESU, Curitiba, Farroupilha, Forquilhinha, Gravataí, Gravataí 2, Itá, Ivaiporã, Jorge Lacerda B, Lageado Grande, Missões, Nova Santa Rita, Osório 2, Passo Fundo, Santa Cruz 1, Santo Ângelo, Sede (Centro de Operação Eletrosul) e Tapera 2, conforme Resolução Autorizativa.
+
+Localização [UF(s)]
+
+Estados de Mato Grosso do Sul, do Paraná, de Santa Catarina e do Rio Grande do Sul.
+
+Mês/Ano de Conclusão do Projeto
+
+Março/2020.
+
+PROJETO 14
+
+CARACTERÍSTICAS DO PROJETO
+
+Contrato de Conexão às Instalações de Transmissão
+
+2º Termo Aditivo ao Contrato de Conexão às Instalações de Transmissão - CCT 1101150011, de 1º de março de 2018 (Resolução Normativa ANEEL nº 443, de 26 de julho de 2011).
+
+Denominação do Projeto
+
+Reforços na Subestação Itajaí - Ampliação "F" (2º Termo Aditivo ao CCT 1101150011, de 1º de março de 2018 - Resolução Normativa ANEEL nº 443, de 2011).
+
+Descrição
+
+Projeto de Reforços em Instalação de Transmissão de Energia Elétrica, compreendendo: a implantação de dois Módulos de Entrada de Linha em 138 kV e adequações no Pátio da Subestação Itajaí, e a disponibilização das Instalações de Conexão à Acessante para atender ao Seccionamento da Linha de Transmissão 138 kV Brusque - ltajaí ltaipava.
+
+Localização [UF(s)]
+
+Estado de Santa Catarina.
+
+Mês/Ano de Conclusão do Projeto
+
+Junho/2019.
+
+PROJETO 15
+
+CARACTERÍSTICAS DO PROJETO
+
+Outorga de Autorização
+
+Resolução Autorizativa ANEEL nº 7.759, de 9 de abril de 2019.
+
+Denominação do Projeto
+
+Melhorias em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 7.759, de 9 de abril de 2019).
+
+Descrição
+
+Melhorias em Instalações de Transmissão de Energia Elétrica, relativos às Linhas de Transmissão 525 kV Areia - Bento Munhoz - C2, 230 kV Farroupilha - Monte Claro - C1, 230 kV Assis - Londrina ESU - C1, 230 kV J. Lacerda B - Palhoça ESU - C1 e 230 kV Biguaçu - J. Lacerda B - C1, conforme Resolução Autorizativa.
+
+Localização [UF(s)]
+
+Estados do Paraná, de São Paulo, de Santa Catarina e do Rio Grande do Sul.
+
+Mês/Ano de Conclusão do Projeto
+
+Dezembro/2020.
+
+PROJETO 16
+
+CARACTERÍSTICAS DO PROJETO
+
+Outorga de Autorização
+
+Resolução Autorizativa ANEEL nº 6.688, de 17 de outubro de 2017.
+
+Denominação do Projeto
+
+Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 6.688, de 17 de outubro de 2017).
+
+Descrição
+
+Reforços em Instalações de Transmissão de Energia Elétrica, relativos à Subestação Farroupilha, conforme Resolução Autorizativa.
+
+Localização [UF(s)]
+
+Estado do Rio Grande do Sul.
+
+Mês/Ano de Conclusão do Projeto
+
+Dezembro/2020.
+
+PROJETO 17
+
+CARACTERÍSTICAS DO PROJETO
+
+Outorga de Autorização
+
+Resolução Autorizativa ANEEL nº 7.151, de 3 de julho de 2018.
+
+Denominação do Projeto
+
+Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 7.151, de 3 de julho de 2018).
+
+Descrição
+
+Reforços em Instalações de Transmissão de Energia Elétrica, relativos à Subestação Blumenau, conforme Resolução Autorizativa.
+
+Localização [UF(s)]
+
+Estado de Santa Catarina.
+
+Mês/Ano de Conclusão do Projeto
+
+Setembro/2020.
+
+PROJETO 18
+
+CARACTERÍSTICAS DO PROJETO
+
+Outorga de Autorização
+
+Resolução Autorizativa ANEEL nº 7.152, de 3 de julho de 2018.
+
+Denominação do Projeto
+
+Reforços em Instalações de Transmissão de Energia Elétrica (Resolução Autorizativa ANEEL nº 7.152, de 3 de julho de 2018).
+
+Descrição
+
+Reforços em Instalações de Transmissão de Energia Elétrica, relativos às Subestações Londrina ESU e Ijuí 2, conforme Resolução Autorizativa.
+
+Localização [UF(s)]
+
+Estados do Paraná e do Rio Grande do Sul.
+
+Mês/Ano de Conclusão do Projeto
+
+Setembro/2020.

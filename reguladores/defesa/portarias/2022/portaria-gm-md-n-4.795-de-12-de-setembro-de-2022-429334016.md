@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 37ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CREDENCIAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENGEVIX ENGENHARIA E PROJETOS S/A</p></td>      <td rowspan="1" colspan="1"><p>00.103.582/0001-31</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 1.635/MD, DE 27 DE JUNHO DE 2014</p></td>     </tr>    </tbody>   </table>
+| EED | CNPJ | PORTARIA DE CREDENCIAMENTO |
+| --- | --- | --- |
+| ENGEVIX ENGENHARIA E PROJETOS S/A | 00.103.582/0001-31 | PORTARIA Nº 1.635/MD, DE 27 DE JUNHO DE 2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

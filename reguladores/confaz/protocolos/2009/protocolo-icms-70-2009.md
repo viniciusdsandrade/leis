@@ -55,7 +55,11 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 **§ 3º** Da combinação dos §§ 1º e 2º, o remetente deve adotar as seguintes MVAs ajustadas nas operações interestaduais:
 
-<table><tr><td rowspan="3">     <p>             Alíquota interestadual de 12%       </p><p></p>               </td>    <td colspan="3">     <p>             Alíquota interna na unidade    federada de destino       </p><p></p>               </td>   </tr><tr><td>     <p>             12%       </p><p></p>               </td>    <td>     <p>             17%       </p><p></p>               </td>    <td>     <p>             18%       </p><p></p>               </td>   </tr><tr><td>     <p>             <strong>        65,86%        </strong></p><p></p>                      </td>    <td>     <p>             <strong>        75,85%        </strong></p><p></p>                      </td>    <td>     <p>             <strong>        78,00%        </strong></p><p></p>                      </td>   </tr></table>
+<table>
+<tr><td rowspan="3">Alíquota interestadual de 12%</td><td colspan="3">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>12%</td><td>17%</td><td>18%</td></tr>
+<tr><td><strong>65,86%</strong></td><td><strong>75,85%</strong></td><td><strong>78,00%</strong></td></tr>
+</table>
 
 **§ 4º** Na impossibilidade de inclusão do valor do frete na composição da base de cálculo, o recolhimento do imposto correspondente será efetuado pelo estabelecimento destinatário, acrescido dos percentuais de margem de valor agregado de que tratam os §§ 1º, 2º e 3º.
 

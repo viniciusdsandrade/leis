@@ -35,7 +35,9 @@ Presidente do Conselho
 
 ## ANEXO I — DESCRIÇÃO DE CARGO
 
-<table><tr></tr><tr><td><p>DENOMINAÇÃO DO CARGO</p></td><td><p>CLASSE</p></td><td><p>NIVEIS</p></td></tr><tr><td><p>TECNÓLOGO EM RECURSOS HUMANOS</p></td><td><p>V</p></td><td><p>81 a 100</p></td></tr></table>
+| DENOMINAÇÃO DO CARGO | CLASSE | NIVEIS |
+| --- | --- | --- |
+| TECNÓLOGO EM RECURSOS HUMANOS | V | 81 a 100 |
 
 REQUISITOS: Tecnólogo em Recursos Humanos ou Administrador, devidamente registrado no CRA-BA.
 

@@ -27,10 +27,15 @@ I - Não constatado “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CISS Consultoria em Informatica Servicos e Softwares SA</p> <p>Rua Presidente Getúlio Vargas, 834, Das Torres</p> <p>Dois Vizinhos/PR</p> <p>CEP: 85.660-000</p> </td> <td> <p>82.213.604/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0062020</p> <p>Nome: CISSPoder</p> <p>Versão: 20.0</p> <p>Código MD5: e5eea9eb5f16648b400615f922db3953</p> <p>Data do término da análise: 23/06/2020</p> </td> </tr><tr><td> <p>CISS Consultoria em Informatica Servicos e Softwares SA</p> <p>Rua Presidente Getúlio Vargas, 834, Das Torres</p> <p>Dois Vizinhos/PR</p> <p>CEP: 85.660-000</p> </td> <td> <p>82.213.604/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0072020</p> <p>Nome: CISSPoder FrontBox</p> <p>Versão: 10.0</p> <p>Código MD5: 20433e25e310d0a78d972463854b837b</p> <p>Data do término da análise: 23/06/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CISS Consultoria em Informatica Servicos e Softwares SA<br>Rua Presidente Getúlio Vargas, 834, Das Torres<br>Dois Vizinhos/PR<br>CEP: 85.660-000 | 82.213.604/0001-80 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0062020<br>Nome: CISSPoder<br>Versão: 20.0<br>Código MD5: e5eea9eb5f16648b400615f922db3953<br>Data do término da análise: 23/06/2020 |
+| CISS Consultoria em Informatica Servicos e Softwares SA<br>Rua Presidente Getúlio Vargas, 834, Das Torres<br>Dois Vizinhos/PR<br>CEP: 85.660-000 | 82.213.604/0001-80 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0072020<br>Nome: CISSPoder FrontBox<br>Versão: 10.0<br>Código MD5: 20433e25e310d0a78d972463854b837b<br>Data do término da análise: 23/06/2020 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Precisão Sistemas Eireli</p> <p>Rua Dez, 1688, Jardim Maria Paula</p> <p>Jales/SP</p> <p>CEP: 15.704-100</p> </td> <td> <p>02.433.981/0001-96</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3532020</p> <p>Nome: INOVAFARMA</p> <p>Versão: 1.67</p> <p>Código MD5: 2B7051CDA2D72B6F337D18940936E9AC</p> <p>Data do término da análise: 01/07/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Precisão Sistemas Eireli<br>Rua Dez, 1688, Jardim Maria Paula<br>Jales/SP<br>CEP: 15.704-100 | 02.433.981/0001-96 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3532020<br>Nome: INOVAFARMA<br>Versão: 1.67<br>Código MD5: 2B7051CDA2D72B6F337D18940936E9AC<br>Data do término da análise: 01/07/2020 |
 
 BRUNO PESSANHA NEGRIS

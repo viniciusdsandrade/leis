@@ -23,9 +23,15 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso da atribuição que lhe confere 
 
 **Art. 2º** Os quadros societário e diretivo da cessionária, após a operação realizada, ficarão assim constituídos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>COTAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sarah Ritzmann Siqueira Marinho</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"><p>150,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antônio de Sousa Siqueira</p></td>      <td rowspan="1" colspan="1"><p>14.850</p></td>      <td rowspan="1" colspan="1"><p>14.850,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>15.000</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>    </tbody>   </table>
+| NOME | COTAS | VALOR - R$ |
+| --- | --- | --- |
+| Sarah Ritzmann Siqueira Marinho | 150 | 150,00 |
+| Antônio de Sousa Siqueira | 14.850 | 14.850,00 |
+| TOTAL | 15.000 | 15.000,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antônio de Sousa Siqueira</p></td>      <td rowspan="1" colspan="1"><p>Administrador</p></td>     </tr>    </tbody>   </table>
+| NOME | CARGO |
+| --- | --- |
+| Antônio de Sousa Siqueira | Administrador |
 
 **Art. 3º** A execução do serviço de radiodifusão, cuja outorga é transferida por esta Portaria, reger-se-á de acordo com o Código Brasileiro de Telecomunicações, leis subsequentes e seus regulamentos.
 

@@ -35,7 +35,11 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Especial
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir, como Centro de Atendimento de Urgência Tipo II aos Pacientes com AVC - código 16.16:
 
-<table><tr></tr><tr><td><p>Estabelecimento/ Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>SANTA CASA DE BARRETOS/BARRETOS/SÃO PAULO</p></td><td><p>2092611</p></td><td><p>44.782.779/0001-10</p></td></tr><tr><td><p>Número de Leitos</p></td><td><p>05 leitos (agudos)</p></td></tr><tr><td><p>Código da habilitação</p></td><td><p>16.16 - Centro de Atendimento de Urgência Tipo II aos Pacientes com AVC</p></td></tr></table>
+| Estabelecimento/ Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| SANTA CASA DE BARRETOS/BARRETOS/SÃO PAULO | 2092611 | 44.782.779/0001-10 |
+| Número de Leitos | 05 leitos (agudos) |  |
+| Código da habilitação | 16.16 - Centro de Atendimento de Urgência Tipo II aos Pacientes com AVC |  |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 2/GM/MS, de 28 de setembro de 2017, que consolida as Normas sobre as Políticas Nacionais de Saúde do Sistema Único de Saúde, terão suspensos os efeitos de seu cadastramento.
 

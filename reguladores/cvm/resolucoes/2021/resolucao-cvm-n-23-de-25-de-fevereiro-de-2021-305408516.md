@@ -635,7 +635,8 @@ denominação ou razão social (se pessoa jurídica)
 
 2.a) Companhias Abertas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Companhias Abertas (a)</p></td>      <td rowspan="1" colspan="1"><p>Data (b)</p></td>      <td rowspan="1" colspan="1"><p>+10% (c)</p></td>     </tr>    </tbody>   </table>
+| Companhias Abertas (a) | Data (b) | +10% (c) |
+| --- | --- | --- |
 
 (a) relacionar em ordem alfabética, independentemente do ramo de atividade, todas as companhias registradas na CVM, com ações negociadas em bolsa ou mercado de balcão.
 
@@ -645,7 +646,8 @@ denominação ou razão social (se pessoa jurídica)
 
 2.b) Integrantes do Mercado de Valores Mobiliários:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Integrantes do MVM (d)</p></td>      <td rowspan="1" colspan="1"><p>Data (e)</p></td>      <td rowspan="1" colspan="1"><p>+10% (f)</p></td>     </tr>    </tbody>   </table>
+| Integrantes do MVM (d) | Data (e) | +10% (f) |
+| --- | --- | --- |
 
 (d) relacionar as instituições, sociedades ou entidades que integram o mercado de valores mobiliários, a saber: Bolsa de Valores, Corretoras de Valores Mobiliários, Distribuidoras de Valores Mobiliários, Fundos de Conversão Capital Estrangeiro, Fundos Mútuos de Ações, Fundos de Investimento Capital Estrangeiro, Prestadores de Serviço de Custódia Fungível, Sociedades de Investimento Capital Estrangeiro, Prestadores de Serviço de Emissão de Certificados, Prestadores de Serviço de Administração de Carteira, Fundos de Privatização, Fundos Imobiliários, Fundos de Cias. Emergentes, Empresas Emissoras de Certificados de Investimentos na Área Audiovisual.
 
@@ -655,7 +657,8 @@ denominação ou razão social (se pessoa jurídica)
 
 2.c) Companhias Incentivadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Companhias Incentivadas (g)</p></td>      <td rowspan="1" colspan="1"><p>Data (h)</p></td>      <td rowspan="1" colspan="1"><p>+10% (i)</p></td>     </tr>    </tbody>   </table>
+| Companhias Incentivadas (g) | Data (h) | +10% (i) |
+| --- | --- | --- |
 
 (g) relacionar as companhias beneficiárias de incentivos fiscais, previstos na Lei no 8.167/91, conforme disposto no Decreto-lei no 2.298/86.
 
@@ -669,7 +672,10 @@ denominação ou razão social (se pessoa jurídica)
 
 4) Valor do faturamento anual e horas trabalhadas em serviços de auditoria, conforme discriminado;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faturamento em Serviços de Auditoria:</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentual do faturamento em auditoria em relação ao faturamento total:</p></td>      <td rowspan="1" colspan="1"><p>%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de horas trabalhadas em auditoria no exercício:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Faturamento em Serviços de Auditoria: | R$ |
+| --- | --- |
+| Percentual do faturamento em auditoria em relação ao faturamento total: | % |
+| Total de horas trabalhadas em auditoria no exercício: |  |
 
 4-A) demonstrações contábeis (se pessoa jurídica);
 
@@ -679,11 +685,14 @@ denominação ou razão social (se pessoa jurídica)
 
 6) Número de sócios e de empregados permanentes da área técnica:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de sócios:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número total de empregados da área técnica:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Número de sócios:
+
+Número total de empregados da área técnica:
 
 7) Relação das entidades nas quais a sociedade, seus sócios e responsáveis técnicos tenham participação no capital social e que atuam ou prestam serviços no âmbito do mercado de valores mobiliários, indicando as respectivas áreas de atuação ou alterações ocorridas no período:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Entidades (denominação ou razão social)</p></td>      <td rowspan="1" colspan="1"><p>Ramo de atividade</p></td>     </tr>    </tbody>   </table>
+| Entidades (denominação ou razão social) | Ramo de atividade |
+| --- | --- |
 
 OBSERVAÇÕES IMPORTANTES QUANTO À APRESENTAÇÃO DA INFORMAÇÃO ANUAL:
 

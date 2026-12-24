@@ -27,7 +27,20 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 110 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS09/09 , de 3 de abril de 2009, torna público que estão habilitados a exercera atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal(ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     VISOR ON LINE LTDA    </p>   </td>   <td>    <p>     03.338.343/0001-59    </p>   </td>   <td>    <p>     Rua dos Andradas, 386 sala 206, Centro - São  Lourenço - MG.    </p>   </td>  </tr><tr><td>    <p>     INENTEC LTDA.    </p>   </td>   <td>    <p>     25.179.995/0001-20    </p>   </td>   <td>    <p>     Rua Alípio de Melo 18 - Bairro jardim Montanhês -  Belo Horizonte - MG.    </p>   </td>  </tr><tr><td>    <p>     ORTOMAQ LTDA.    </p>   </td>   <td>    <p>     36.999.829/0001-97    </p>   </td>   <td>    <p>     Quadra 103 Norte, Rua de Pedestre NO 3 nº19, Sala  02, Palmas - TO.    </p>   </td>  </tr><tr><td>    <p>     EMC Automação Ltda.    </p>   </td>   <td>    <p>     05.971.732/0001-42    </p>   </td>   <td>    <p>     Av. Castelo Branco 123, Bairro República, João  Monlevade - MG.    </p>   </td>  </tr><tr><td>    <p>     CLOSMAQ INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     02.625.745/0001-71    </p>   </td>   <td>    <p>     Rua Doutor Antonio da Silveira Brum Junior, nº10,  loja 26, Centro, Muriaé - MG.    </p>   </td>  </tr><tr><td>    <p>     ITAUTEC S.A    </p>   </td>   <td>    <p>     54.526.082/0004-84    </p>   </td>   <td>    <p>     Av. Wilher Winter, 301, Distrito Industrial,  Jundiaí - SP.    </p>   </td>  </tr><tr><td>    <p>     AIDC Tecnologia Ltda.    </p>   </td>   <td>    <p>     07.500.596/0001-38    </p>   </td>   <td>    <p>     Rua Oswaldo Cruz, 567, Varginha, Itajubá - MG.    </p>   </td>  </tr><tr><td>    <p>     COMPUCENTER INFORMÁTICA LTDA.    </p>   </td>   <td>    <p>     86.505.419/0001-10    </p>   </td>   <td>    <p>     Av. Belo Horizonte, 146, Martins, Uberlândia - MG    </p>   </td>  </tr><tr><td>    <p>     Foto Lab Engenharia Ltda.    </p>   </td>   <td>    <p>     02.290.397/0001-29    </p>   </td>   <td>    <p>     Rua Madre Belém, 334 Loja 02, Dianópolis - TO    </p>   </td>  </tr><tr><td>    <p>     Inforway Suprimentos Ltda.    </p>   </td>   <td>    <p>     02.419.519/0001-34    </p>   </td>   <td>    <p>     Rua do Carmo nº102, Centro, Diamantina - MG    </p>   </td>  </tr><tr><td>    <p>     Inforway Suprimentos Ltda.    </p>   </td>   <td>    <p>     02.419.519/0002-15    </p>   </td>   <td>    <p>     Rua Carmelina do Carmo Fonseca nº31, loja A, Largo  Dom João, Diamantina - MG    </p>   </td>  </tr><tr><td>    <p>     NETSUL INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     03.538.768/0001-01    </p>   </td>   <td>    <p>     Rua Dr. Cícero Rosa nº589, Bairro da Saúde, Pouso  Alegre - MG    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| VISOR ON LINE LTDA | 03.338.343/0001-59 | Rua dos Andradas, 386 sala 206, Centro - São Lourenço - MG. |
+| INENTEC LTDA. | 25.179.995/0001-20 | Rua Alípio de Melo 18 - Bairro jardim Montanhês - Belo Horizonte - MG. |
+| ORTOMAQ LTDA. | 36.999.829/0001-97 | Quadra 103 Norte, Rua de Pedestre NO 3 nº19, Sala 02, Palmas - TO. |
+| EMC Automação Ltda. | 05.971.732/0001-42 | Av. Castelo Branco 123, Bairro República, João Monlevade - MG. |
+| CLOSMAQ INFORMÁTICA LTDA | 02.625.745/0001-71 | Rua Doutor Antonio da Silveira Brum Junior, nº10, loja 26, Centro, Muriaé - MG. |
+| ITAUTEC S.A | 54.526.082/0004-84 | Av. Wilher Winter, 301, Distrito Industrial, Jundiaí - SP. |
+| AIDC Tecnologia Ltda. | 07.500.596/0001-38 | Rua Oswaldo Cruz, 567, Varginha, Itajubá - MG. |
+| COMPUCENTER INFORMÁTICA LTDA. | 86.505.419/0001-10 | Av. Belo Horizonte, 146, Martins, Uberlândia - MG |
+| Foto Lab Engenharia Ltda. | 02.290.397/0001-29 | Rua Madre Belém, 334 Loja 02, Dianópolis - TO |
+| Inforway Suprimentos Ltda. | 02.419.519/0001-34 | Rua do Carmo nº102, Centro, Diamantina - MG |
+| Inforway Suprimentos Ltda. | 02.419.519/0002-15 | Rua Carmelina do Carmo Fonseca nº31, loja A, Largo Dom João, Diamantina - MG |
+| NETSUL INFORMÁTICA LTDA | 03.538.768/0001-01 | Rua Dr. Cícero Rosa nº589, Bairro da Saúde, Pouso Alegre - MG |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 
@@ -39,7 +52,8 @@ No Despacho do Secretário-Executivo nº 110, de 4 de maiode 2009, publicado no 
 
 “
 
-<table><tr><td>    <p>     ITAUTEC S.A    </p>   </td>   <td>    <p>     54.526.082/0006-46    </p>   </td>   <td>    <p>     Av. Wilher Winter, 301, Distrito Industrial,  Jundiaí - SP.    </p>   </td>  </tr></table>
+| ITAUTEC S.A | 54.526.082/0006-46 | Av. Wilher Winter, 301, Distrito Industrial, Jundiaí - SP. |
+| --- | --- | --- |
 
 ”,
 
@@ -47,7 +61,8 @@ No Despacho do Secretário-Executivo nº 110, de 4 de maiode 2009, publicado no 
 
 “
 
-<table><tr><td>    <p>     ITAUTEC S.A    </p>   </td>   <td>    <p>     54.526.082/0004-84    </p>   </td>   <td>    <p>     Av. Wilher Winter, 301, Distrito Industrial,  Jundiaí - SP.    </p>   </td>  </tr></table>
+| ITAUTEC S.A | 54.526.082/0004-84 | Av. Wilher Winter, 301, Distrito Industrial, Jundiaí - SP. |
+| --- | --- | --- |
 
 ”.
 

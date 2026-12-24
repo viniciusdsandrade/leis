@@ -21,11 +21,31 @@ O Presidente do CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ, no exercício de s
 
 **Art. 1º** -Fica aberto o crédito adicional suplementar no valor de R$ 66.900,00 (sessenta e seis mil e novecentos reais) para a seguinte dotação em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.010</p></td>      <td rowspan="1" colspan="1"><p>INDENIZAÇÕES TRABALHISTAS</p></td>      <td rowspan="1" colspan="1"><p>49.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.005</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS TECNOL. DA INFORMAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>4.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.008</p></td>      <td rowspan="1" colspan="1"><p>SERV. LIMP, CONSERV E JARDINAGEM</p></td>      <td rowspan="1" colspan="1"><p>100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.021</p></td>      <td rowspan="1" colspan="1"><p>SERV. DE APOIO ADM. OPERACIONAL</p></td>      <td rowspan="1" colspan="1"><p>100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>INSS SOBRE SERVIÇOS PRESTADOS</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>66.900,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.1.01.01.010 | INDENIZAÇÕES TRABALHISTAS | 49.500,00 |
+| --- | --- | --- |
+| 6.3.1.3.02.01.005 | SERVIÇOS TECNOL. DA INFORMAÇÃO | 4.200,00 |
+| 6.3.1.3.02.01.008 | SERV. LIMP, CONSERV E JARDINAGEM | 100,00 |
+| 6.3.1.3.02.01.021 | SERV. DE APOIO ADM. OPERACIONAL | 100,00 |
+| 6.3.1.3.02.01.022 | DEMAIS SERVIÇOS PROFISSIONAIS | 10.000,00 |
+| 6.3.1.6.01.01.001 | INSS SOBRE SERVIÇOS PRESTADOS | 3.000,00 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 66.900,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SALÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>11.250,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>GRAT. POR TEMPO DE SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>8.750,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.003</p></td>      <td rowspan="1" colspan="1"><p>GRAT. POR EXERCICIO DE CARGO</p></td>      <td rowspan="1" colspan="1"><p>12.029,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>GRAT. DE NATAL - 13º SALÁRIO</p></td>      <td rowspan="1" colspan="1"><p>2.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>INSS ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>8.375,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.002</p></td>      <td rowspan="1" colspan="1"><p>FGTS</p></td>      <td rowspan="1" colspan="1"><p>2.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.003</p></td>      <td rowspan="1" colspan="1"><p>PIS SOBRE FOLHA DE PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>395,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.002</p></td>      <td rowspan="1" colspan="1"><p>PROG. ALIMENT. DO TRABALHADOR</p></td>      <td rowspan="1" colspan="1"><p>4.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>MATERIAL DE EXPEDIENTE</p></td>      <td rowspan="1" colspan="1"><p>2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.016</p></td>      <td rowspan="1" colspan="1"><p>MATERIAL HIGIENE, LIMP E CONSERV.</p></td>      <td rowspan="1" colspan="1"><p>4.612,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.06.004</p></td>      <td rowspan="1" colspan="1"><p>ESTACIONAMENTO</p></td>      <td rowspan="1" colspan="1"><p>2.287,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>OBRAS E INSTALAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>8.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL ANULAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>66.900,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.1.01.01.001 | SALÁRIOS | 11.250,57 |
+| --- | --- | --- |
+| 6.3.1.1.01.01.002 | GRAT. POR TEMPO DE SERVIÇOS | 8.750,00 |
+| 6.3.1.1.01.01.003 | GRAT. POR EXERCICIO DE CARGO | 12.029,26 |
+| 6.3.1.1.01.01.004 | GRAT. DE NATAL - 13º SALÁRIO | 2.000,00 |
+| 6.3.1.1.01.02.001 | INSS ENTIDADE | 8.375,00 |
+| 6.3.1.1.01.02.002 | FGTS | 2.200,00 |
+| 6.3.1.1.01.02.003 | PIS SOBRE FOLHA DE PAGAMENTO | 395,17 |
+| 6.3.1.1.01.03.002 | PROG. ALIMENT. DO TRABALHADOR | 4.500,00 |
+| 6.3.1.3.01.01.001 | MATERIAL DE EXPEDIENTE | 2.500,00 |
+| 6.3.1.3.01.01.016 | MATERIAL HIGIENE, LIMP E CONSERV. | 4.612,14 |
+| 6.3.1.3.02.06.004 | ESTACIONAMENTO | 2.287,86 |
+| 6.3.2.1.01.01.001 | OBRAS E INSTALAÇÕES | 8.000,00 |
+|  | **TOTAL ANULAÇÃO** | 66.900,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

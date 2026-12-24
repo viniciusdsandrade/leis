@@ -53,4 +53,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430700</p></td>      <td rowspan="1" colspan="1"><p>ERECHIM</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO HOSPITALAR SANTA TEREZINHA DE ERECHIM</p></td>      <td rowspan="1" colspan="1"><p>2707918</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>15.06 - UNIDADE ESPECIALIZADA EM DRC</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | 430700 | ERECHIM | FUNDAÇÃO HOSPITALAR SANTA TEREZINHA DE ERECHIM | 2707918 | ESTADUAL | 15.06 - UNIDADE ESPECIALIZADA EM DRC |

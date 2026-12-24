@@ -27,14 +27,20 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PROCEDA COMERCIO E SERVIÇOS DE COMPUTADORES LTDA</p> </td> <td> <p>02.442.046./0001-96</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UDB0142016, nome: HQZManager, versão: 2.25, código MD-5:</p> <p>29027FE0C86421EA3F3418FA850F2BA3</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PROCEDA COMERCIO E SERVIÇOS DE COMPUTADORES LTDA | 02.442.046./0001-96 | Laudo de Análise Funcional de PAF-ECF número: UDB0142016, nome: HQZManager, versão: 2.25, código MD-5:<br>29027FE0C86421EA3F3418FA850F2BA3 |
 
 2\. Fundação Universitária do Desenvolvimento do Oeste – UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MASS LABS SOFTWARE E TREINAMENTO LTDA - EPP</p> </td> <td> <p>19.534.878/0001-35</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNO2502017, nome: OMNISTATION, versão:</p> <p>5.0.1, código MD-5:</p> <p>A9AF8808014AE452B76BBF04304F3A51</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MASS LABS SOFTWARE E TREINAMENTO LTDA - EPP | 19.534.878/0001-35 | Laudo de Análise Funcional de PAF-ECF número: UNO2502017, nome: OMNISTATION, versão:<br>5.0.1, código MD-5:<br>A9AF8808014AE452B76BBF04304F3A51 |
 
 3\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MAXHOTEL SOLUCOES INTEGRADAS PARA HOTELARIA LTDA - EPP</p> </td> <td> <p>03.238.983/0001-97</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0032017, nome:</p> <p> HMAX, versão: 2017, código MD-5: 128e1b15d9a49262344c19542024edfe</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MAXHOTEL SOLUCOES INTEGRADAS PARA HOTELARIA LTDA - EPP | 03.238.983/0001-97 | Laudo de Análise Funcional de PAF-ECF número: TEC0032017, nome:<br>HMAX, versão: 2017, código MD-5: 128e1b15d9a49262344c19542024edfe |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

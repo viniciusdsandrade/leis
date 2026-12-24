@@ -23,7 +23,26 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de SECA, COBRADE: 1.4.1.2.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td></td><td><p>1 Aiuaba</p></td></tr><tr><td></td><td><p>2 Boa Viagem</p></td></tr><tr><td></td><td><p>3 Campos Sales</p></td></tr><tr><td></td><td><p>4 Cariús</p></td></tr><tr><td></td><td><p>5 Catarina</p></td></tr><tr><td></td><td><p>6 Catunda</p></td></tr><tr><td></td><td><p>7 Deputado Irapuan Pinheiro</p></td></tr><tr><td></td><td><p>8 Jaguaretama</p></td></tr><tr><td></td><td><p>9 Lavras da Mangabeira</p></td></tr><tr><td></td><td><p>10 Milhã</p></td></tr><tr><td></td><td><p>11 Mombaça</p></td></tr><tr><td></td><td><p>12 Monsenhor Tabosa</p></td></tr><tr><td></td><td><p>13 Pedra Branca</p></td></tr><tr><td></td><td><p>14 Saboeiro</p></td></tr><tr><td></td><td><p>15 Salitre</p></td></tr><tr><td></td><td><p>16 Solonópole</p></td></tr><tr><td></td><td><p>17 Tarrafas</p></td></tr><tr><td></td><td><p>18 Umirim</p></td></tr></table>
+| Nº | MUNICÍPIOS |
+| --- | --- |
+|  | 1 Aiuaba |
+|  | 2 Boa Viagem |
+|  | 3 Campos Sales |
+|  | 4 Cariús |
+|  | 5 Catarina |
+|  | 6 Catunda |
+|  | 7 Deputado Irapuan Pinheiro |
+|  | 8 Jaguaretama |
+|  | 9 Lavras da Mangabeira |
+|  | 10 Milhã |
+|  | 11 Mombaça |
+|  | 12 Monsenhor Tabosa |
+|  | 13 Pedra Branca |
+|  | 14 Saboeiro |
+|  | 15 Salitre |
+|  | 16 Solonópole |
+|  | 17 Tarrafas |
+|  | 18 Umirim |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

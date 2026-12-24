@@ -41,12 +41,59 @@ TABELA DE DOTAÇÃO DE ARMAMENTO, EQUIPAMENTO DE PROTEÇÃO BALÍSTICA E MUNIÇ�
 
 \- Dotação de Armamento Letal
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ARMAMENTO</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>PISTOLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Uso</p></td>      <td rowspan="1" colspan="1"><p>Individual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Emprego</p></td>      <td rowspan="1" colspan="1"><p>Porte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Calibre</p></td>      <td rowspan="1" colspan="1"><p>.40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Dotação</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Existente</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Munição para operação</p></td>      <td rowspan="1" colspan="1"><p>400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Munição para treinamento</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ARMAMENTO</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>PISTOLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Uso</p></td>      <td rowspan="1" colspan="1"><p>Individual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Emprego</p></td>      <td rowspan="1" colspan="1"><p>Porte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Calibre</p></td>      <td rowspan="1" colspan="1"><p>9mm parabellum</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Dotação</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Existente</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Munição para operação</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Munição para treinamento</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ARMAMENTO</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>ESPINGARDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Uso</p></td>      <td rowspan="1" colspan="1"><p>Coletivo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Emprego</p></td>      <td rowspan="1" colspan="1"><p>Porte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Calibre</p></td>      <td rowspan="1" colspan="1"><p>12 GA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Dotação</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Existente</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Munição para operação</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Munição para treinamento</p></td>      <td rowspan="1" colspan="1"><p>400</p></td>     </tr>    </tbody>   </table>
+| ARMAMENTO | TIPO | PISTOLA |
+| --- | --- | --- |
+|  | Uso | Individual |
+|  | Emprego | Porte |
+|  | Calibre | .40 |
+|  | Dotação | 10 |
+|  | Existente | 5 |
+|  | Munição para operação | 400 |
+|  | Munição para treinamento | 1.000 |
+| ARMAMENTO | TIPO | PISTOLA |
+|  | Uso | Individual |
+|  | Emprego | Porte |
+|  | Calibre | 9mm parabellum |
+|  | Dotação | 20 |
+|  | Existente | 00 |
+|  | Munição para operação | 1.000 |
+|  | Munição para treinamento | 20.000 |
+| ARMAMENTO | TIPO | ESPINGARDA |
+|  | Uso | Coletivo |
+|  | Emprego | Porte |
+|  | Calibre | 12 GA |
+|  | Dotação | 04 |
+|  | Existente | 00 |
+|  | Munição para operação | 40 |
+|  | Munição para treinamento | 400 |
 
 1\. Dotação de Armamento Não Letal
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="3"><p>ESPARGIDOR DE AGENTE INCAPACITANTE PARA DEFESA PESSOAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uso</p></td>      <td rowspan="1" colspan="3"><p>Individual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo</p></td>      <td rowspan="1" colspan="1"><p>Lacrimogênio</p></td>      <td rowspan="1" colspan="1"><p>Pimenta</p></td>      <td rowspan="1" colspan="1"><p>Pimenta (uso coletivo)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dotação</p></td>      <td rowspan="1" colspan="3"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="3"><p>CARTUCHO ANTI-DISTÚRBIO CALIBRE 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uso</p></td>      <td rowspan="1" colspan="3"><p>Coletivo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo</p></td>      <td rowspan="1" colspan="3"><p>Borracha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dotação</p></td>      <td rowspan="1" colspan="3"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="3"><p>PISTOLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uso</p></td>      <td rowspan="1" colspan="3"><p>Individual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo</p></td>      <td rowspan="1" colspan="3"><p>Dispositivo eletro incapacitante - lançadora de dardos energizados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dotação</p></td>      <td rowspan="1" colspan="3"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="3"><p>CARTUCHO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uso</p></td>      <td rowspan="1" colspan="3"><p>Individual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo</p></td>      <td rowspan="1" colspan="3"><p>Cartucho para pistola lançadora de dardos energizados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dotação</p></td>      <td rowspan="1" colspan="3"><p>100</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>TIPO</td><td colspan="3">ESPARGIDOR DE AGENTE INCAPACITANTE PARA DEFESA PESSOAL</td></tr>
+<tr><td>Uso</td><td colspan="3">Individual</td></tr>
+<tr><td>Modelo</td><td>Lacrimogênio</td><td>Pimenta</td><td>Pimenta (uso coletivo)</td></tr>
+<tr><td>Dotação</td><td colspan="3">50</td></tr>
+<tr><td>TIPO</td><td colspan="3">CARTUCHO ANTI-DISTÚRBIO CALIBRE 12</td></tr>
+<tr><td>Uso</td><td colspan="3">Coletivo</td></tr>
+<tr><td>Modelo</td><td colspan="3">Borracha</td></tr>
+<tr><td>Dotação</td><td colspan="3">100</td></tr>
+<tr><td>TIPO</td><td colspan="3">PISTOLA</td></tr>
+<tr><td>Uso</td><td colspan="3">Individual</td></tr>
+<tr><td>Modelo</td><td colspan="3">Dispositivo eletro incapacitante - lançadora de dardos energizados</td></tr>
+<tr><td>Dotação</td><td colspan="3">10</td></tr>
+<tr><td>TIPO</td><td colspan="3">CARTUCHO</td></tr>
+<tr><td>Uso</td><td colspan="3">Individual</td></tr>
+<tr><td>Modelo</td><td colspan="3">Cartucho para pistola lançadora de dardos energizados</td></tr>
+<tr><td>Dotação</td><td colspan="3">100</td></tr>
+</table>
 
 2\. Dotação de Equipamento de Proteção Balística
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>COLETE À PROVA DE BALA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uso</p></td>      <td rowspan="1" colspan="1"><p>Individual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível de Proteção</p></td>      <td rowspan="1" colspan="1"><p>III-A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dotação</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Existente</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>    </tbody>   </table>
+| TIPO | COLETE À PROVA DE BALA |
+| --- | --- |
+| Uso | Individual |
+| Nível de Proteção | III-A |
+| Dotação | 20 |
+| Existente | 12 |

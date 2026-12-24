@@ -43,4 +43,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p><p></p></td>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p><p></p></td>      <td rowspan="1" colspan="1"><p>CNES</p><p></p></td>      <td rowspan="1" colspan="1"><p>TIPO CEO</p><p></p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p><p></p></td>      <td rowspan="1" colspan="1"><p>PEDIDO</p><p></p></td>      <td rowspan="1" colspan="1"><p>PORTARIA CREDENCIAMENTO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>354340</p><p></p></td>      <td rowspan="1" colspan="1"><p>SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>RIBEIRÃO PRETO</p><p></p></td>      <td rowspan="1" colspan="1"><p>3594416</p><p></p></td>      <td rowspan="1" colspan="1"><p>2</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p><p></p></td>      <td rowspan="1" colspan="1"><p>DESCREDENCIAMENTO</p><p></p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 590/GM/MS, de 20/04/2005;</p><p></p><p>Portaria nº 816/GM/MS, de 10/05/2013.</p><p></p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO | PEDIDO | PORTARIA CREDENCIAMENTO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 354340 | SP | RIBEIRÃO PRETO | 3594416 | 2 | MUNICIPAL | DESCREDENCIAMENTO | Portaria nº 590/GM/MS, de 20/04/2005;<br>Portaria nº 816/GM/MS, de 10/05/2013. |

@@ -21,6 +21,8 @@ O SECRETÁRIO DE COMUNICAÇÃO SOCIAL ELETRÔNICA DO MINISTÉRIO DAS COMUNICAÇ�
 
 **Art. 1º** O Anexo I da Portaria MCOM nº 8.355, de 2 de fevereiro de 2023, passa a vigorar com o acréscimo de autorização para a flexibilização do horário de transmissão do Programa Oficial de Informações dos Poderes da República (A Voz do Brasil) para às 23h, nos dias 6 e 10, 11, 12, 13 e 14 de abril de 2023, em decorrência da realização da 61ª Exposição Agropecuária e Industrial de Londrina e 29ª Internacional, no estado do Paraná, conforme indicado na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Evento</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Abrangência</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61ª Exposição Agropecuária e Industrial de Londrina e 29ª Internacional</p></td>      <td rowspan="1" colspan="1"><p>06, 10, 11, 12, 13 e 14/04/2023</p></td>      <td rowspan="1" colspan="1"><p>Flexibilização</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>     </tr>    </tbody>   </table>
+| Evento | Data | Modalidade | Abrangência | Município | UF |
+| --- | --- | --- | --- | --- | --- |
+| 61ª Exposição Agropecuária e Industrial de Londrina e 29ª Internacional | 06, 10, 11, 12, 13 e 14/04/2023 | Flexibilização | Estadual | - | PR |
 
 WILSON DINIZ WELLISCH

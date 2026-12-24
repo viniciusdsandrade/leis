@@ -33,4 +33,9 @@ ANEXO ÚNICO
 
 ## ANEXO XI — INFORMAÇÕES SOBRE CERTIDÃO DE REGULARIDADE FISCAL PERANTE A FAZENDA NACIONAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Informação sobre a existência de Certidão Negativa (CND) ou Certidão Positiva com Efeitos de Negativa (CPDEN) válida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Informações sobre a data de emissão e a validade da CND ou CPDEN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Informações referentes à autenticidade da Certidão emitida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>No caso de existência de impedimento para emissão de CND ou CPDEN, informação se a pendência é de débitos com o sistema de seguridade social, nos termos do art. 195 da Constituição Federal de 1998</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>No caso de existência de impedimento para emissão de CND ou CPDEN, informação se a pendência é de débitos previdenciários</p></td>     </tr>    </tbody>   </table>
+| 1 | Informação sobre a existência de Certidão Negativa (CND) ou Certidão Positiva com Efeitos de Negativa (CPDEN) válida |
+| --- | --- |
+| 2 | Informações sobre a data de emissão e a validade da CND ou CPDEN |
+| 3 | Informações referentes à autenticidade da Certidão emitida |
+| 4 | No caso de existência de impedimento para emissão de CND ou CPDEN, informação se a pendência é de débitos com o sistema de seguridade social, nos termos do art. 195 da Constituição Federal de 1998 |
+| 5 | No caso de existência de impedimento para emissão de CND ou CPDEN, informação se a pendência é de débitos previdenciários |

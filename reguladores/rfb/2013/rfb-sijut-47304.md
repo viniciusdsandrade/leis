@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47304/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47304/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47304"
-sha256_texto: "87fa1847861e24be8834483acd031eefa80fb30ef1275e2c1ecc7425de7cc1bd"
+sha256_texto: "cbc0912a0cb5bf720955df2ef4a4a1a0275f5cbbd358f3d787f517c945aa2d27"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 359, de 23 de outubro de 2013
@@ -25,7 +25,10 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluído como Ajudante de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>YGOR PONTES PORTO RIBEIRO </p>    </td>    <td>    <p>131.026.787-18 </p>    </td>    <td>    <p>10074.723073/2013-96 </p>    </td>   </tr>   <tr>    <td>    <p>LEANDRO IGNES RODRIGUES DE    SÁ </p>    </td>    <td>    <p>124.341.147-33    </p>    </td>    <td>    <p>10074.723072/2013-41 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| YGOR PONTES PORTO RIBEIRO | 131.026.787-18 | 10074.723073/2013-96 |
+| LEANDRO IGNES RODRIGUES DE SÁ | 124.341.147-33 | 10074.723072/2013-41 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65436/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65436/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65436"
-sha256_texto: "3200a8a183ff5ad27616acd444b821ec9644ac7519b0e8904c1e95495878c443"
+sha256_texto: "fcf79deef95bf705620f32371cd9862f1550e60c122cc04ad0d486b85ede43ca"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 12, de 19 de junho de 2015
@@ -27,23 +27,35 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM URUGUAIANA-RS, no uso das atribuiçõ
 
 ENGENHARIA ELETRO/ELETRÔNICA:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Edson  			Antônio de Oliveira</p>  		</td>  		<td>  			<p>CREA-SP  			0601616522</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Celso  			Antônio Zugno Filippini</p>  		</td>  		<td>  			<p>CREA-RS  			35489</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Renato  			Borenstein</p>  		</td>  		<td>  			<p>CREA-RS  			35490</p>  		</td>  	</tr>  </table>
+| Edson Antônio de Oliveira | CREA-SP 0601616522 |
+| --- | --- |
+| Celso Antônio Zugno Filippini | CREA-RS 35489 |
+| Renato Borenstein | CREA-RS 35490 |
 
 ENGENHARIA MECÂNICA:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Antônio  			Sérgio Tomazetti</p>  		</td>  		<td>  			<p>CREA-RS  			63485</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Antônio  			Carlos Azevedo Formiga</p>  		</td>  		<td>  			<p>CREA-RS  			09650</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Thyago  			de Lellys Faria Monção</p>  		</td>  		<td>  			<p>CREA-MG  			82824</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Carlos  			Alberto Pugliese</p>  		</td>  		<td>  			<p>CREA-RS  			38553</p>  		</td>  	</tr>  </table>
+| Antônio Sérgio Tomazetti | CREA-RS 63485 |
+| --- | --- |
+| Antônio Carlos Azevedo Formiga | CREA-RS 09650 |
+| Thyago de Lellys Faria Monção | CREA-MG 82824 |
+| Carlos Alberto Pugliese | CREA-RS 38553 |
 
 ENGENHARIA QUÍMICA:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Elizabeth  			Duarte Delgado Brandolt</p>  		</td>  		<td>  			<p>CREA-RS  			44674</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nadia  			Elisabeth Leal de Mello</p>  		</td>  		<td>  			<p>CREA-RS  			82760</p>  		</td>  	</tr>  </table>
+| Elizabeth Duarte Delgado Brandolt | CREA-RS 44674 |
+| --- | --- |
+| Nadia Elisabeth Leal de Mello | CREA-RS 82760 |
 
 ENGENHARIA TÊXTIL:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Alexandre  			Eduardo Santos Ratton</p>  		</td>  		<td>  			<p>CREA-SP  			5060857105</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Eduardo  			Ferreira Navas</p>  		</td>  		<td>  			<p>CREA-SP  			5062550086</p>  		</td>  	</tr>  </table>
+| Alexandre Eduardo Santos Ratton | CREA-SP 5060857105 |
+| --- | --- |
+| Eduardo Ferreira Navas | CREA-SP 5062550086 |
 
 MEDICINA VETERINÁRIA:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Leonardo  			Midon Claus</p>  		</td>  		<td>  			<p>CRMV-RS  			12268</p>  		</td>  	</tr>  </table>
+| Leonardo Midon Claus | CRMV-RS 12268 |
+| --- | --- |
 
 **Art. 2º** - Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

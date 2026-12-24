@@ -29,4 +29,6 @@ EDUARDO PAZUELLO
 
 ## Anexo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p><p></p></td>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p><p></p></td>      <td rowspan="1" colspan="1"><p>CNES</p><p></p></td>      <td rowspan="1" colspan="1"><p>TIPO CEO</p><p></p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p><p></p></td>      <td rowspan="1" colspan="1"><p>PEDIDO</p><p></p></td>      <td rowspan="1" colspan="1"><p>PORTARIA CREDENCIAMENTO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>521890</p><p></p></td>      <td rowspan="1" colspan="1"><p>GO</p><p></p></td>      <td rowspan="1" colspan="1"><p>RUBIATABA</p><p></p></td>      <td rowspan="1" colspan="1"><p>7241283</p><p></p></td>      <td rowspan="1" colspan="1"><p>1</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p><p></p></td>      <td rowspan="1" colspan="1"><p>DESCREDENCIAMENTO</p><p></p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 1180/GM/MS de 29/05/14</p><p></p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO | PEDIDO | PORTARIA CREDENCIAMENTO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 521890 | GO | RUBIATABA | 7241283 | 1 | MUNICIPAL | DESCREDENCIAMENTO | Portaria nº 1180/GM/MS de 29/05/14 |

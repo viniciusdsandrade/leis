@@ -111,7 +111,34 @@ III - Terá altura mínima de meio centímetro e será impresso em rodapé de um
 
 Parágrafo Único: Cada letra da série será representada por duas posições numéricas de acordo com a tabela abaixo:
 
-<table><tr><td>     <p>      LETRA     </p>    </td>    <td>     <p>      REPRESENTAÇÃO NUMÉRICA     </p>    </td>   </tr><tr><td>     <p>      A     </p>    </td>    <td>     <p>      00     </p>    </td>   </tr><tr><td>     <p>      B     </p>    </td>    <td>     <p>      01     </p>    </td>   </tr><tr><td>     <p>      C     </p>    </td>    <td>     <p>      02     </p>    </td>   </tr><tr><td>     <p>      D     </p>    </td>    <td>     <p>      03     </p>    </td>   </tr><tr><td>     <p>      E     </p>    </td>    <td>     <p>      04     </p>    </td>   </tr><tr><td>     <p>      F     </p>    </td>    <td>     <p>      05     </p>    </td>   </tr><tr><td>     <p>      G     </p>    </td>    <td>     <p>      06     </p>    </td>   </tr><tr><td>     <p>      H     </p>    </td>    <td>     <p>      07     </p>    </td>   </tr><tr><td>     <p>      I     </p>    </td>    <td>     <p>      08     </p>    </td>   </tr><tr><td>     <p>      J     </p>    </td>    <td>     <p>      09     </p>    </td>   </tr><tr><td>     <p>      K     </p>    </td>    <td>     <p>      10     </p>    </td>   </tr><tr><td>     <p>      L     </p>    </td>    <td>     <p>      11     </p>    </td>   </tr><tr><td>     <p>      M     </p>    </td>    <td>     <p>      12     </p>    </td>   </tr><tr><td>     <p>      N     </p>    </td>    <td>     <p>      13     </p>    </td>   </tr><tr><td>     <p>      O     </p>    </td>    <td>     <p>      14     </p>    </td>   </tr><tr><td>     <p>      P     </p>    </td>    <td>     <p>      15     </p>    </td>   </tr><tr><td>     <p>      Q     </p>    </td>    <td>     <p>      16     </p>    </td>   </tr><tr><td>     <p>      R     </p>    </td>    <td>     <p>      17     </p>    </td>   </tr><tr><td>     <p>      S     </p>    </td>    <td>     <p>      18     </p>    </td>   </tr><tr><td>     <p>      T     </p>    </td>    <td>     <p>      19     </p>    </td>   </tr><tr><td>     <p>      U     </p>    </td>    <td>     <p>      20     </p>    </td>   </tr><tr><td>     <p>      V     </p>    </td>    <td>     <p>      21     </p>    </td>   </tr><tr><td>     <p>      W     </p>    </td>    <td>     <p>      22     </p>    </td>   </tr><tr><td>     <p>      X     </p>    </td>    <td>     <p>      23     </p>    </td>   </tr><tr><td>     <p>      Y     </p>    </td>    <td>     <p>      24     </p>    </td>   </tr><tr><td>     <p>      Z     </p>    </td>    <td>     <p>      25     </p>    </td>   </tr></table>
+| LETRA | REPRESENTAÇÃO NUMÉRICA |
+| --- | --- |
+| A | 00 |
+| B | 01 |
+| C | 02 |
+| D | 03 |
+| E | 04 |
+| F | 05 |
+| G | 06 |
+| H | 07 |
+| I | 08 |
+| J | 09 |
+| K | 10 |
+| L | 11 |
+| M | 12 |
+| N | 13 |
+| O | 14 |
+| P | 15 |
+| Q | 16 |
+| R | 17 |
+| S | 18 |
+| T | 19 |
+| U | 20 |
+| V | 21 |
+| W | 22 |
+| X | 23 |
+| Y | 24 |
+| Z | 25 |
 
 **Art. 6º** O FS-DA de que trata o inciso I da cláusula quarta do Convênio ICMS 110/08 deverá apresentar ainda as seguintes especificações:
 
@@ -141,8 +168,8 @@ MANUEL DOS ANJOS MARQUES TEIXEIRA
 
 ## ANEXO I
 
-## ANEXO II — <table><tr><td>      </td>     </tr><tr><td>      </td>      <td>       </td>     </tr></table>
+## ANEXO II — 
 
-## ANEXO III — <table><tr><td>      </td>     </tr><tr><td>      </td>      <td>       </td>     </tr></table>
+## ANEXO III — 
 
 ## ANEXO IV

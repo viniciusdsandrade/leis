@@ -23,11 +23,19 @@ O Presidente do Conselho Regional de Contabilidade do Ceará, no uso de suas atr
 
 **Art. 1º** - Abrir crédito adicional especial no valor de R$ 15.304,20 (quinze mil trezentos e quatro reais e vinte centavos) conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>SUPLEMENTAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2.02.09.015</p></td>      <td rowspan="1" colspan="1"><p>PATROCÍNIOS</p></td>      <td rowspan="1" colspan="1"><p>15.304,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>15.304,20</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | **DESCRIÇÃO** | **SUPLEMENTAÇÃO** |
+| --- | --- | --- |
+| 6.2.1.2.02.09.015 | PATROCÍNIOS | 15.304,20 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 15.304,20 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito especial é com fonte de recursos proveniente do excesso de arrecadação como segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.015</p></td>      <td rowspan="1" colspan="1"><p>GÊNEROS DE ALIMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>LOC. BENS MÓVEIS, MÁQ. E EQUIP.</p></td>      <td rowspan="1" colspan="1"><p>3.304,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>9.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>15.304,20</strong></p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.01.01.015 | GÊNEROS DE ALIMENTAÇÃO | 3.000,00 |
+| 6.3.1.3.02.01.026 | LOC. BENS MÓVEIS, MÁQ. E EQUIP. | 3.304,20 |
+| 6.3.1.3.02.01.022 | DEMAIS SERVIÇOS PROFISSIONAIS | 9.000,00 |
+|  | **TOTAL SUPLEMENTAÇÃO** | **15.304,20** |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua assinatura.
 

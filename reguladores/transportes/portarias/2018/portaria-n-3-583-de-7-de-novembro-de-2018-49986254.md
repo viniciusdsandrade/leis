@@ -33,7 +33,9 @@ LUIZ FELIPE CARDOSO DE CARVALHO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: RIO GRANDE DO SUL</p><p>Processo nº: 50000.040004/2017-55</p></td></tr></table>
+Unidade da Federação: RIO GRANDE DO SUL
+
+Processo nº: 50000.040004/2017-55
 
 PROGRAMA DE TRABALHO 2018 - 2ª Alteração
 
@@ -43,22 +45,129 @@ Relação de Empreendimentos
 
 A - Programa de Estudos e Projetos Rodoviários de Engenharia
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Detalhamento do trecho</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>1</p></td><td><p>RSC-480</p></td><td><p>Entroncamento ERS-406 (Gôio-Ên) - Erval Grande, nas proximidades do km 5+000. - Escorregamento</p></td><td><p>1.026.370,00</p></td></tr><tr><td><p>2</p></td><td><p>ERS-118</p></td><td><p>Lami - Hospital Itapuã (118ERS0170,118ERS01)</p></td><td><p>642.184,00</p></td></tr><tr><td><p>3</p></td><td><p>RSC-453/ERS-486</p></td><td><p>Tainhas - Terra de Areia - ROTA DO SOL (Medidas Compensatórias) Parques Nacionais Aparados da Serra e Serra Geral.</p></td><td><p>501.538,56</p></td></tr><tr><td><p>4</p></td><td><p>RSC-471</p></td><td><p>Encruzilhada do Sul - Canguçú Lote II (Medidas Compensatórias do Licenciamento Ambiental) - Parque Estadual de Itapeva</p></td><td><p>392.002,00</p></td></tr><tr><td><p>5</p></td><td><p>ERS-149</p></td><td><p>Faxinal do Soturno - Estabilização de Taludes</p></td><td><p>380.000,00</p></td></tr><tr><td><p>6</p></td><td><p>ERS-734</p></td><td><p>Entr. BRS-392 - Rio Grande (Travessia Urbana de Rio Grande)</p></td><td><p>378.416,44</p></td></tr><tr><td><p>7</p></td><td><p>RSC-471</p></td><td><p>Barros Cassal - Vera Cruz - Santa Cruz do Sul-RS (Medidas Compensatórias) - Reserva Biológica Ibirapuitã.</p></td><td><p>365.533,00</p></td></tr><tr><td><p>8</p></td><td><p>ERS-010</p></td><td><p>Rodovia do Progresso-Entroncamento BRS-290 (p/Porto Alegre) - Entroncamento ERS-239 (Sapiranga)</p></td><td><p>317.835,00</p></td></tr><tr><td><p>9</p></td><td><p>ERS-430</p></td><td><p>Tapejara - Charrua e Contorno Leste de Tapejara</p></td><td><p>300.000,00</p></td></tr><tr><td><p>10</p></td><td><p>ERS-342</p></td><td><p>Entr. BRS-158 (Cruz Alta) - Entr. BRS-285 (Ijuí)</p></td><td><p>300.000,00</p></td></tr><tr><td><p>11</p></td><td><p>ERS-344</p></td><td><p>Entr. BRS-472 (Contorno de Santa Rosa) - Entr. BRS-472 (p/Três de Maio)</p></td><td><p>300.000,00</p></td></tr><tr><td><p>12</p></td><td><p>ERS-118</p></td><td><p>Entr. BRS-116 (Sapucaia do Sul) - Entr.BRS-290 (Gravataí) e Ruas Laterais na Travessia Urbana de Esteio e Sapucaia do Sul</p></td><td><p>300.000,00</p></td></tr><tr><td><p>13</p></td><td><p>ERS-110</p></td><td><p>Entroncamento BRS-285 (Bom Jesus) - Divisa RS/SC (Rio Pelotas),</p></td><td><p>292.482,00</p></td></tr><tr><td><p>14</p></td><td><p>ERS-149</p></td><td><p>Entr.Ers-348 (A) (p/Ivorá) - Entr.Ers-348 (B) (P/Dona Francisca) às margens do Rio Soturno</p></td><td><p>266.095,00</p></td></tr><tr><td><p>15</p></td><td><p>RSC-453/ ERS-486</p></td><td><p>Trecho: Tainhas - Terra de Areia - ROTA DO SOL. (Medidas Compensatórias) - Estação Ecológica Aratinga.</p></td><td><p>244.451,00</p></td></tr><tr><td><p>16</p></td><td><p>ERS-118</p></td><td><p>Entr. BRS-290 (Gravataí) - Entr.ERS-040 (Viamão)</p></td><td><p>207.000,00</p></td></tr><tr><td><p>17</p></td><td><p>RSC-453</p></td><td><p>Contorno de Caxias do Sul</p></td><td><p>206.521,00</p></td></tr><tr><td><p>18</p></td><td><p>ERS-441</p></td><td><p>Nova Prata - Vista Alegre do Prata</p></td><td><p>200.930,00</p></td></tr><tr><td><p>19</p></td><td><p>ERS- 344</p></td><td><p>Lote II - Interseção de acesso à Tuparendi</p></td><td><p>200.000,00</p></td></tr><tr><td></td><td><p>ERS- 342</p></td><td><p>Interseção de acesso à Independência</p></td><td></td></tr><tr><td></td><td><p>ERS- 344</p></td><td><p>Interseção de acesso à Alfândega de Porto Mauá</p></td><td></td></tr><tr><td></td><td><p>ERS- 342</p></td><td><p>Interseção de acesso à Três de Maio e Horizontina</p></td><td></td></tr><tr><td></td><td><p>ERS- 344</p></td><td><p>Interseção de acesso ao Distrito Industrial de Giruá</p></td><td></td></tr><tr><td><p>20</p></td><td><p>ERS-486</p></td><td><p>Monitoramento da Fauna na Rota do Sol</p></td><td><p>152.429,30</p></td></tr><tr><td><p>21</p></td><td><p>VRS-824</p></td><td><p>XV de Novembro - Fortaleza dos Valos - Reconstrução da Transposição do Lago Barragem Passo Real</p></td><td><p>150.000,00</p></td></tr><tr><td><p>22</p></td><td><p>ERS-407</p></td><td><p>Entr. BRS-101 (Morro Alto) - Entr. ERS-389 (Xangrilá)</p></td><td><p>100.000,00</p></td></tr><tr><td><p>23</p></td><td><p>ERS-324</p></td><td><p>Entr. ERS-129 (B) (p/ Guaporé) - Entr. ERS-135 (p/ Passo Fundo)</p></td><td><p>100.000,00</p></td></tr><tr><td><p>24</p></td><td><p>RSC-153</p></td><td><p>Acesso a Herveiras - Entroncamento RSC-287/ERS-412 (Vera Cruz) e entre os quilômetros 316+600 e 317+100 - Escorregamento</p></td><td><p>100.000,00</p></td></tr><tr><td><p>25</p></td><td><p>Diversas</p></td><td><p>Análise de Criticidade dos Escorregamentos das Rodovias Estaduais</p></td><td><p>100.000,00</p></td></tr><tr><td><p>26</p></td><td><p>ERS-451</p></td><td><p>Não-Me-Toque / Colorado</p></td><td><p>100.000,00</p></td></tr><tr><td><p>27</p></td><td><p>ERS-437</p></td><td><p>Entroncamento BRS-470 (Vila Flores) - Entroncamento ERS-448 (p/Nova Roma do Sul)</p></td><td><p>100.000,00</p></td></tr><tr><td><p>28</p></td><td><p>RSC-287</p></td><td><p>Cerro Chato - Santa Maria</p></td><td><p>50.000,00</p></td></tr><tr><td><p>29</p></td><td><p>ERS-437/448</p></td><td><p>Antônio Prado - Entr. ERS-448 - Entr. ERS-437 - Nova Roma do Sul</p></td><td><p>50.000,00</p></td></tr><tr><td><p>30</p></td><td><p>ERS-162</p></td><td><p>Entr.BRS-392(Guarani das Missões)-Entr.ERS-344/ERS-307 (Santa Rosa) e Contorno de Guarani das Missões</p></td><td><p>46.400,70</p></td></tr><tr><td><p>31</p></td><td><p>ERS-511</p></td><td><p>Ponte sobre o Rio Vacacaí Mirim</p></td><td><p>30.000,00</p></td></tr><tr><td><p>32</p></td><td><p>ERS-342</p></td><td><p>OAC-Boa Vista do Cadeado-Rio Conceição</p></td><td><p>10.000,00</p></td></tr><tr><td></td><td><p>ERS-342</p></td><td><p>OAC-Boa Vista do Cadeado-Arroio sem Nome</p></td><td></td></tr><tr><td></td><td><p>ERS-591</p></td><td><p>OAC-Ametista do Sul-Arroio Mel</p></td><td></td></tr><tr><td></td><td><p>472AM9110</p></td><td><p>OAC-Nova Candelária-Vila Ivagaci-Arroio Almeida</p></td><td></td></tr><tr><td></td><td><p>424AM0010</p></td><td><p>OAC-Acesso a Canudos do Vale-Arroio Araguari</p></td><td></td></tr><tr><td></td><td><p>424AM0010</p></td><td><p>OAC-Acesso a Canudos do Vale-Arroio Alegre</p></td><td></td></tr><tr><td></td><td><p>ERS-608</p></td><td><p>OAC-Pedras Altas-BRS-293-Arroio Passo do Pires</p></td><td></td></tr><tr><td></td><td><p>421AM0020</p></td><td><p>OAC-ERS-421-Sério-Arroio Alegre</p></td><td></td></tr><tr><td></td><td><p>ERS-428</p></td><td><p>OAC-Água Santa-Entr. BRS-285-Rio Carreteiro</p></td><td></td></tr><tr><td><p>Total do Programa A</p></td><td><p>7.910.188,00</p></td></tr></table>
+| Rodovia | Detalhamento do trecho | Custo (R$1,00) |  |
+| --- | --- | --- | --- |
+| 1 | RSC-480 | Entroncamento ERS-406 (Gôio-Ên) - Erval Grande, nas proximidades do km 5+000. - Escorregamento | 1.026.370,00 |
+| 2 | ERS-118 | Lami - Hospital Itapuã (118ERS0170,118ERS01) | 642.184,00 |
+| 3 | RSC-453/ERS-486 | Tainhas - Terra de Areia - ROTA DO SOL (Medidas Compensatórias) Parques Nacionais Aparados da Serra e Serra Geral. | 501.538,56 |
+| 4 | RSC-471 | Encruzilhada do Sul - Canguçú Lote II (Medidas Compensatórias do Licenciamento Ambiental) - Parque Estadual de Itapeva | 392.002,00 |
+| 5 | ERS-149 | Faxinal do Soturno - Estabilização de Taludes | 380.000,00 |
+| 6 | ERS-734 | Entr. BRS-392 - Rio Grande (Travessia Urbana de Rio Grande) | 378.416,44 |
+| 7 | RSC-471 | Barros Cassal - Vera Cruz - Santa Cruz do Sul-RS (Medidas Compensatórias) - Reserva Biológica Ibirapuitã. | 365.533,00 |
+| 8 | ERS-010 | Rodovia do Progresso-Entroncamento BRS-290 (p/Porto Alegre) - Entroncamento ERS-239 (Sapiranga) | 317.835,00 |
+| 9 | ERS-430 | Tapejara - Charrua e Contorno Leste de Tapejara | 300.000,00 |
+| 10 | ERS-342 | Entr. BRS-158 (Cruz Alta) - Entr. BRS-285 (Ijuí) | 300.000,00 |
+| 11 | ERS-344 | Entr. BRS-472 (Contorno de Santa Rosa) - Entr. BRS-472 (p/Três de Maio) | 300.000,00 |
+| 12 | ERS-118 | Entr. BRS-116 (Sapucaia do Sul) - Entr.BRS-290 (Gravataí) e Ruas Laterais na Travessia Urbana de Esteio e Sapucaia do Sul | 300.000,00 |
+| 13 | ERS-110 | Entroncamento BRS-285 (Bom Jesus) - Divisa RS/SC (Rio Pelotas), | 292.482,00 |
+| 14 | ERS-149 | Entr.Ers-348 (A) (p/Ivorá) - Entr.Ers-348 (B) (P/Dona Francisca) às margens do Rio Soturno | 266.095,00 |
+| 15 | RSC-453/ ERS-486 | Trecho: Tainhas - Terra de Areia - ROTA DO SOL. (Medidas Compensatórias) - Estação Ecológica Aratinga. | 244.451,00 |
+| 16 | ERS-118 | Entr. BRS-290 (Gravataí) - Entr.ERS-040 (Viamão) | 207.000,00 |
+| 17 | RSC-453 | Contorno de Caxias do Sul | 206.521,00 |
+| 18 | ERS-441 | Nova Prata - Vista Alegre do Prata | 200.930,00 |
+| 19 | ERS- 344 | Lote II - Interseção de acesso à Tuparendi | 200.000,00 |
+|  | ERS- 342 | Interseção de acesso à Independência |  |
+|  | ERS- 344 | Interseção de acesso à Alfândega de Porto Mauá |  |
+|  | ERS- 342 | Interseção de acesso à Três de Maio e Horizontina |  |
+|  | ERS- 344 | Interseção de acesso ao Distrito Industrial de Giruá |  |
+| 20 | ERS-486 | Monitoramento da Fauna na Rota do Sol | 152.429,30 |
+| 21 | VRS-824 | XV de Novembro - Fortaleza dos Valos - Reconstrução da Transposição do Lago Barragem Passo Real | 150.000,00 |
+| 22 | ERS-407 | Entr. BRS-101 (Morro Alto) - Entr. ERS-389 (Xangrilá) | 100.000,00 |
+| 23 | ERS-324 | Entr. ERS-129 (B) (p/ Guaporé) - Entr. ERS-135 (p/ Passo Fundo) | 100.000,00 |
+| 24 | RSC-153 | Acesso a Herveiras - Entroncamento RSC-287/ERS-412 (Vera Cruz) e entre os quilômetros 316+600 e 317+100 - Escorregamento | 100.000,00 |
+| 25 | Diversas | Análise de Criticidade dos Escorregamentos das Rodovias Estaduais | 100.000,00 |
+| 26 | ERS-451 | Não-Me-Toque / Colorado | 100.000,00 |
+| 27 | ERS-437 | Entroncamento BRS-470 (Vila Flores) - Entroncamento ERS-448 (p/Nova Roma do Sul) | 100.000,00 |
+| 28 | RSC-287 | Cerro Chato - Santa Maria | 50.000,00 |
+| 29 | ERS-437/448 | Antônio Prado - Entr. ERS-448 - Entr. ERS-437 - Nova Roma do Sul | 50.000,00 |
+| 30 | ERS-162 | Entr.BRS-392(Guarani das Missões)-Entr.ERS-344/ERS-307 (Santa Rosa) e Contorno de Guarani das Missões | 46.400,70 |
+| 31 | ERS-511 | Ponte sobre o Rio Vacacaí Mirim | 30.000,00 |
+| 32 | ERS-342 | OAC-Boa Vista do Cadeado-Rio Conceição | 10.000,00 |
+|  | ERS-342 | OAC-Boa Vista do Cadeado-Arroio sem Nome |  |
+|  | ERS-591 | OAC-Ametista do Sul-Arroio Mel |  |
+|  | 472AM9110 | OAC-Nova Candelária-Vila Ivagaci-Arroio Almeida |  |
+|  | 424AM0010 | OAC-Acesso a Canudos do Vale-Arroio Araguari |  |
+|  | 424AM0010 | OAC-Acesso a Canudos do Vale-Arroio Alegre |  |
+|  | ERS-608 | OAC-Pedras Altas-BRS-293-Arroio Passo do Pires |  |
+|  | 421AM0020 | OAC-ERS-421-Sério-Arroio Alegre |  |
+|  | ERS-428 | OAC-Água Santa-Entr. BRS-285-Rio Carreteiro |  |
+| Total do Programa A | 7.910.188,00 |  |  |
 
 B - Programa de Interligação de Municípios
 
-<table><tr></tr><tr><td><p><em>B1- Pavimentação de Rodovias</em></p></td></tr><tr><td><p>Rodovia</p></td><td><p>Detalhamento do trecho</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>33</p></td><td><p>ERS-165</p></td><td><p>Entr. VRS-839 - Entr. ERS-307 (Cândido Godói)</p></td><td><p>14.400.000,00</p></td></tr><tr><td><p>34</p></td><td><p>VRS-826</p></td><td><p>Entr. ERS-122 - Alto Feliz</p></td><td><p>5.400.000,00</p></td></tr><tr><td><p>35</p></td><td><p>ERS-020</p></td><td><p>Cambará do Sul - São José dos Ausentes</p></td><td><p>4.200.000,00</p></td></tr><tr><td><p>36</p></td><td><p>ERS-030</p></td><td><p>Entr. ERS-030 - Caraá</p></td><td><p>3.500.000,00</p></td></tr><tr><td><p>37</p></td><td><p>ERS-403</p></td><td><p>Cachoeira do Sul - Rio Pardo</p></td><td><p>3.450.000,00</p></td></tr><tr><td><p>38</p></td><td><p>ERS-342</p></td><td><p>Entr. BRS-158 (Cruz Alta) - Entr. BRS-285 (Ijuí) - Interseção 4(Ac. Norte a Cruz Alta)</p></td><td><p>3.400.000,00</p></td></tr><tr><td><p>39</p></td><td><p>ERS-342</p></td><td><p>Entr. BRS-158 (Cruz Alta) - Entr. BRS-285 (Ijuí) - Interseção 5(Ac. CCGL)</p></td><td><p>2.500.000,00</p></td></tr><tr><td><p>40</p></td><td><p>ERS-734</p></td><td><p>Entr. BRS-392 - Rio Grande</p></td><td><p>1.500.000,00</p></td></tr><tr><td><p>41</p></td><td><p>ERS-348</p></td><td><p>Ivorá - São João do Polesine e Acesso a Faxinal do Soturno (Lote 2)</p></td><td><p>1.500.000,00</p></td></tr><tr><td><p>42</p></td><td><p>VRS-853/ ERS-634</p></td><td><p>Dom Pedrito - Três Vendas (bueiros)</p></td><td><p>1.250.000,00</p></td></tr><tr><td><p>43</p></td><td><p>ERS-165</p></td><td><p>Cerro Largo - Rolador</p></td><td><p>950.000,00</p></td></tr><tr><td><p>44</p></td><td><p>ERS-566</p></td><td><p>Alegrete - Maçambará</p></td><td><p>900.000,00</p></td></tr><tr><td><p>45</p></td><td><p>ERS-126</p></td><td><p>Sáo Jorge - Guabijú - Nova Araçá (Acesso a São Jorge)</p></td><td><p>800.000,00</p></td></tr><tr><td><p>46</p></td><td><p>ERS-706</p></td><td><p>Serviços remanescentes Pedro Osório - Entroc. BRS 293</p></td><td><p>800.000,00</p></td></tr><tr><td><p>47</p></td><td><p>ERS-400</p></td><td><p>Lagoa Bonita do Sul, final do calçamento em frente cemitério</p></td><td><p>800.000,00</p></td></tr><tr><td><p>48</p></td><td><p>ERS-425</p></td><td><p>Nova Bréscia - Coqueiro Baixo (Lote II)</p></td><td><p>775.000,00</p></td></tr><tr><td><p>49</p></td><td><p>ERS-528</p></td><td><p>Av. Breitenbasch - Sta Teresinha - Acesso Pinheirinho do Vale</p></td><td><p>700.000,00</p></td></tr><tr><td><p>50</p></td><td><p>RSC-453 ERS-486</p></td><td><p>Recuperação do Passivo Ambiental Rota do Sol</p></td><td><p>700.000,00</p></td></tr><tr><td><p>51</p></td><td><p>ERS-330</p></td><td><p>São Bento - Tesouras</p></td><td><p>600.000,00</p></td></tr><tr><td><p>52</p></td><td><p>ERS-239</p></td><td><p>Campo Bom - Novo Hamburgo (Arroio Pampa -Cabeceiras)</p></td><td><p>583.653,00</p></td></tr><tr><td><p>53</p></td><td><p>ERS-506</p></td><td><p>Ibirubá - Vila Santo Antônio</p></td><td><p>400.000,00</p></td></tr><tr><td><p>54</p></td><td><p>ERS-486 / RSC-453</p></td><td><p>Serviços referentes ao Projeto de Recuperação de Área Degradada - PRAD - Canteiro de Obras - GRUPO ROTA DO SOL</p></td><td><p>300.000,00</p></td></tr><tr><td><p>55</p></td><td><p>ERS-325</p></td><td><p>Pinhal - Novo Tiradentes</p></td><td><p>300.000,00</p></td></tr><tr><td><p>56</p></td><td><p>ERS-332</p></td><td><p>Cabeceiras da ponte do Arroio Taipa</p></td><td><p>300.000,00</p></td></tr><tr><td><p>57</p></td><td><p>ERS-355</p></td><td><p>Aterros da Ponte Arroio Retiro</p></td><td><p>150.000,00</p></td></tr><tr><td><p>58</p></td><td><p>VRS-806</p></td><td><p>Acesso Ponte Rio Caverá</p></td><td><p>100.000,00</p></td></tr><tr><td><p>59</p></td><td><p>ERS-324</p></td><td><p>Iraí - Planalto (Remanescentes)</p></td><td><p>50.000,00</p></td></tr><tr><td><p>60</p></td><td><p>ERS-482</p></td><td><p>Capitão - Arroio do Meio (Lote I)</p></td><td><p>50.000,00</p></td></tr><tr><td><p>61</p></td><td><p>RSC-392</p></td><td><p>Tupanciretã - Entr. BR-377/392 (Santa Tecla)</p></td><td><p>50.000,00</p></td></tr><tr><td><p>62</p></td><td><p>RSC-473</p></td><td><p>Torquato Severo -Entr. BR-293(Bagé)</p></td><td><p>49.900,00</p></td></tr><tr><td><p><em>Subtotal B1</em></p></td><td><p>50.458.553,00</p></td></tr><tr><td><p><em>B2 - Construção de Obras de Arte Especial</em></p></td></tr><tr><td><p>Rodovia</p></td><td><p>Detalhamento do trecho</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>63</p></td><td><p>ERS-702</p></td><td><p>Ponte sobre o Rio Piratini</p></td><td><p>4.485.000,00</p></td></tr><tr><td><p>64</p></td><td><p>ERS-239</p></td><td><p>Ponte sobre o Arroio Pampa</p></td><td><p>1.400.000,00</p></td></tr><tr><td><p>65</p></td><td><p>ERS-020</p></td><td><p>Ponte Sobre o Rio dos Sinos</p></td><td><p>1.250.000,00</p></td></tr><tr><td><p>66</p></td><td><p>ERS-426</p></td><td><p>Ponte Acesso Severiano de Almeida</p></td><td><p>360.000,00</p></td></tr><tr><td><p>67</p></td><td><p>VRS-809</p></td><td><p>Ponte sobre o Arroio Passo da Areia</p></td><td><p>210.000,00</p></td></tr><tr><td><p><em>Subtotal B2</em></p></td><td><p>7.705.000,00</p></td></tr><tr><td><p><em>B3 - Consultoria</em></p></td></tr><tr><td><p>Serviço</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>68. Apoio Técnico às Obras Integrantes do Programa</p></td><td><p>50.000,00</p></td></tr><tr><td><p><em>Subtotal B3</em></p></td><td><p>50.000,00</p></td></tr><tr><td><p>Total do Programa B</p></td><td><p>58.213.553,00</p></td></tr></table>
+| *B1- Pavimentação de Rodovias* |  |  |  |
+| --- | --- | --- | --- |
+| Rodovia | Detalhamento do trecho | Custo (R$1,00) |  |
+| 33 | ERS-165 | Entr. VRS-839 - Entr. ERS-307 (Cândido Godói) | 14.400.000,00 |
+| 34 | VRS-826 | Entr. ERS-122 - Alto Feliz | 5.400.000,00 |
+| 35 | ERS-020 | Cambará do Sul - São José dos Ausentes | 4.200.000,00 |
+| 36 | ERS-030 | Entr. ERS-030 - Caraá | 3.500.000,00 |
+| 37 | ERS-403 | Cachoeira do Sul - Rio Pardo | 3.450.000,00 |
+| 38 | ERS-342 | Entr. BRS-158 (Cruz Alta) - Entr. BRS-285 (Ijuí) - Interseção 4(Ac. Norte a Cruz Alta) | 3.400.000,00 |
+| 39 | ERS-342 | Entr. BRS-158 (Cruz Alta) - Entr. BRS-285 (Ijuí) - Interseção 5(Ac. CCGL) | 2.500.000,00 |
+| 40 | ERS-734 | Entr. BRS-392 - Rio Grande | 1.500.000,00 |
+| 41 | ERS-348 | Ivorá - São João do Polesine e Acesso a Faxinal do Soturno (Lote 2) | 1.500.000,00 |
+| 42 | VRS-853/ ERS-634 | Dom Pedrito - Três Vendas (bueiros) | 1.250.000,00 |
+| 43 | ERS-165 | Cerro Largo - Rolador | 950.000,00 |
+| 44 | ERS-566 | Alegrete - Maçambará | 900.000,00 |
+| 45 | ERS-126 | Sáo Jorge - Guabijú - Nova Araçá (Acesso a São Jorge) | 800.000,00 |
+| 46 | ERS-706 | Serviços remanescentes Pedro Osório - Entroc. BRS 293 | 800.000,00 |
+| 47 | ERS-400 | Lagoa Bonita do Sul, final do calçamento em frente cemitério | 800.000,00 |
+| 48 | ERS-425 | Nova Bréscia - Coqueiro Baixo (Lote II) | 775.000,00 |
+| 49 | ERS-528 | Av. Breitenbasch - Sta Teresinha - Acesso Pinheirinho do Vale | 700.000,00 |
+| 50 | RSC-453 ERS-486 | Recuperação do Passivo Ambiental Rota do Sol | 700.000,00 |
+| 51 | ERS-330 | São Bento - Tesouras | 600.000,00 |
+| 52 | ERS-239 | Campo Bom - Novo Hamburgo (Arroio Pampa -Cabeceiras) | 583.653,00 |
+| 53 | ERS-506 | Ibirubá - Vila Santo Antônio | 400.000,00 |
+| 54 | ERS-486 / RSC-453 | Serviços referentes ao Projeto de Recuperação de Área Degradada - PRAD - Canteiro de Obras - GRUPO ROTA DO SOL | 300.000,00 |
+| 55 | ERS-325 | Pinhal - Novo Tiradentes | 300.000,00 |
+| 56 | ERS-332 | Cabeceiras da ponte do Arroio Taipa | 300.000,00 |
+| 57 | ERS-355 | Aterros da Ponte Arroio Retiro | 150.000,00 |
+| 58 | VRS-806 | Acesso Ponte Rio Caverá | 100.000,00 |
+| 59 | ERS-324 | Iraí - Planalto (Remanescentes) | 50.000,00 |
+| 60 | ERS-482 | Capitão - Arroio do Meio (Lote I) | 50.000,00 |
+| 61 | RSC-392 | Tupanciretã - Entr. BR-377/392 (Santa Tecla) | 50.000,00 |
+| 62 | RSC-473 | Torquato Severo -Entr. BR-293(Bagé) | 49.900,00 |
+| *Subtotal B1* | 50.458.553,00 |  |  |
+| *B2 - Construção de Obras de Arte Especial* |  |  |  |
+| Rodovia | Detalhamento do trecho | Custo (R$1,00) |  |
+| 63 | ERS-702 | Ponte sobre o Rio Piratini | 4.485.000,00 |
+| 64 | ERS-239 | Ponte sobre o Arroio Pampa | 1.400.000,00 |
+| 65 | ERS-020 | Ponte Sobre o Rio dos Sinos | 1.250.000,00 |
+| 66 | ERS-426 | Ponte Acesso Severiano de Almeida | 360.000,00 |
+| 67 | VRS-809 | Ponte sobre o Arroio Passo da Areia | 210.000,00 |
+| *Subtotal B2* | 7.705.000,00 |  |  |
+| *B3 - Consultoria* |  |  |  |
+| Serviço | Custo (R$1,00) |  |  |
+| 68. Apoio Técnico às Obras Integrantes do Programa | 50.000,00 |  |  |
+| *Subtotal B3* | 50.000,00 |  |  |
+| Total do Programa B | 58.213.553,00 |  |  |
 
 C - Programa de Conservação Rotineira de Rodovias Estaduais
 
-<table><tr></tr><tr><td><p>Detalhamento do trecho</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>69</p></td><td><p>Rede Pavimentada e Não Pavimentada</p></td><td><p>15.100.000,00</p></td></tr><tr><td><p>Total do Programa C</p></td><td><p>15.100.000,00</p></td></tr></table>
+| Detalhamento do trecho | Custo (R$1,00) |  |
+| --- | --- | --- |
+| 69 | Rede Pavimentada e Não Pavimentada | 15.100.000,00 |
+| Total do Programa C | 15.100.000,00 |  |
 
 D- Programa de Obras Aeroportuárias
 
-<table><tr></tr><tr><td><p>Serviço</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>70</p></td><td><p>Aeroporto de Caxias do Sul</p></td><td><p>300.000,00</p></td></tr><tr><td><p>71</p></td><td><p>Aeroporto de Passo Fundo</p></td><td><p>1.371.546,39</p></td></tr><tr><td><p>72</p></td><td><p>Aeroporto de Santo Ângelo</p></td><td><p>365.000,00</p></td></tr><tr><td><p>73</p></td><td><p>Aeroportos delegados (Passo Fundo, Rio Grande, Caxias do Sul, Erechim, Santa Vitória do Palmar, Carazinho, Torres, Santo Ângelo, Ijuí, Capão da Canoa, Santa Rosa e Vacaria)</p></td><td><p>1.051.200,00</p></td></tr><tr><td><p>Total do Programa D</p></td><td><p>3.087.746,39</p></td></tr></table>
+| Serviço | Custo (R$1,00) |  |
+| --- | --- | --- |
+| 70 | Aeroporto de Caxias do Sul | 300.000,00 |
+| 71 | Aeroporto de Passo Fundo | 1.371.546,39 |
+| 72 | Aeroporto de Santo Ângelo | 365.000,00 |
+| 73 | Aeroportos delegados (Passo Fundo, Rio Grande, Caxias do Sul, Erechim, Santa Vitória do Palmar, Carazinho, Torres, Santo Ângelo, Ijuí, Capão da Canoa, Santa Rosa e Vacaria) | 1.051.200,00 |
+| Total do Programa D | 3.087.746,39 |  |
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>PROGRAMAS</p></td><td><p>1º TRI</p></td><td><p>2º TRI</p></td><td><p>3º TRI</p></td><td><p>4º TRI</p></td><td><p>Total</p></td></tr><tr><td><p>A. Programa de Estudos e Projetos Rodoviários de Engenharia</p></td><td><p>152.429,30</p></td><td><p>640.000,</p></td><td><p>608.577,</p></td><td><p>6.509.181,70</p></td><td><p>7.910.188,</p></td></tr><tr><td><p>B. Programa de Interligações dos Municípios</p></td><td><p>14.930.000,00</p></td><td><p>14.320.000,</p></td><td><p>9.950.000,</p></td><td><p>19.013.553,</p></td><td><p>58.213.553,</p></td></tr><tr><td><p>C. Programa de Conservação Rotineira de Rodovias Estaduais</p></td><td><p>11.000.000,00</p></td><td><p>4.000.000,</p></td><td><p>100.000,</p></td><td><p>0,00</p></td><td><p>15.100.000,</p></td></tr><tr><td><p>D. Programa de Obras Aeroportuárias</p></td><td><p>53.008,07</p></td><td><p>824.251,01</p></td><td><p>589.414,</p></td><td><p>1.621.073,31</p></td><td><p>3.087.746,39</p></td></tr><tr><td><p>Total</p></td><td><p>26.135.437,37</p></td><td><p>19.784.251,01</p></td><td><p>11.247.991,00</p></td><td><p>27.143.808,01</p></td><td><p>84.311.487,39</p></td></tr></table>
+| PROGRAMAS | 1º TRI | 2º TRI | 3º TRI | 4º TRI | Total |
+| --- | --- | --- | --- | --- | --- |
+| A. Programa de Estudos e Projetos Rodoviários de Engenharia | 152.429,30 | 640.000, | 608.577, | 6.509.181,70 | 7.910.188, |
+| B. Programa de Interligações dos Municípios | 14.930.000,00 | 14.320.000, | 9.950.000, | 19.013.553, | 58.213.553, |
+| C. Programa de Conservação Rotineira de Rodovias Estaduais | 11.000.000,00 | 4.000.000, | 100.000, | 0,00 | 15.100.000, |
+| D. Programa de Obras Aeroportuárias | 53.008,07 | 824.251,01 | 589.414, | 1.621.073,31 | 3.087.746,39 |
+| Total | 26.135.437,37 | 19.784.251,01 | 11.247.991,00 | 27.143.808,01 | 84.311.487,39 |

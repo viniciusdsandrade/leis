@@ -21,7 +21,9 @@ A SECRETÁRIA DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a alienação onerosa do bem a seguir discriminado, mediante venda, precedida de licitação, na modalidade concorrência pública eletrônica, nos termos das Leis nº 8.666, de 21 de junho de 1993, e nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cartório</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Imóvel</p></td>      <td rowspan="1" colspan="1"><p>Área (m²)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>Brasília</p></td>      <td rowspan="1" colspan="1"><p>SQS 102, Bloco J, Apartamento 503, Asa Sul</p></td>      <td rowspan="1" colspan="1"><p>142.691</p></td>      <td rowspan="1" colspan="1"><p>Cartório de 1º Ofício do Registro de Imóveis do Distrito Federal</p></td>      <td rowspan="1" colspan="1"><p>Apartamento</p></td>      <td rowspan="1" colspan="1"><p>Privativa: 112,04</p></td>     </tr>    </tbody>   </table>
+| Item | UF | Município | Endereço | Matrícula | Cartório | Tipo de Imóvel | Área (m²) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | DF | Brasília | SQS 102, Bloco J, Apartamento 503, Asa Sul | 142.691 | Cartório de 1º Ofício do Registro de Imóveis do Distrito Federal | Apartamento | Privativa: 112,04 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

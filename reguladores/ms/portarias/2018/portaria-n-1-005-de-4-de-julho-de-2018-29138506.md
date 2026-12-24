@@ -25,7 +25,9 @@ O Secretário de Atenção à Saúde, no uso de suas atribuições,
 
 "Art. 1º Fica habilitado o estabelecimento de saúde a seguir descrito como Unidade de Atenção Especializada em Oftalmologia, código 05.03:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Razão Social/Nome fantasia/Município/Estado</p></td><td><p>Gestão</p></td></tr><tr><td><p>07.774.211/0001-20</p></td><td><p>5022517</p></td><td><p>HOF Hospital Oftalmológico Dra Cynthia Charone/ Centro Especializado em Olhos Ltda/Belém/PA.</p></td><td><p>Municipal</p></td></tr></table>
+| CNPJ | CNES | Razão Social/Nome fantasia/Município/Estado | Gestão |
+| --- | --- | --- | --- |
+| 07.774.211/0001-20 | 5022517 | HOF Hospital Oftalmológico Dra Cynthia Charone/ Centro Especializado em Olhos Ltda/Belém/PA. | Municipal |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

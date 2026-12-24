@@ -225,7 +225,29 @@ PAULO ROBERTO REBELLO FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Formulário de Inscrição do Programa Especial de Escala Adequada - PEA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro na ANS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caso aprovada a entrada no PEA, a saída ordenada voluntária da operadora será viabilizada por meio de:</p><p>( ) Oferta de referências operacionais e cadastro de beneficiários.</p><p>( ) Transferência total de carteira.</p><p>( ) Transferência de controle societário.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tendo optado pela transferência total de carteira ou de controle societário, informar, abaixo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social da operadora adquirente:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro na ANS da operadora adquirente:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A operadora pretende resgatar os ativos garantidores vinculados à ANS para quitação do pagamento da dívida com a rede assistencial?</p><p>( ) Sim ( ) Não</p></td>     </tr>    </tbody>   </table>
+Formulário de Inscrição do Programa Especial de Escala Adequada - PEA
+
+Razão Social:
+
+Registro na ANS:
+
+Caso aprovada a entrada no PEA, a saída ordenada voluntária da operadora será viabilizada por meio de:
+
+( ) Oferta de referências operacionais e cadastro de beneficiários.
+
+( ) Transferência total de carteira.
+
+( ) Transferência de controle societário.
+
+Tendo optado pela transferência total de carteira ou de controle societário, informar, abaixo:
+
+Razão Social da operadora adquirente:
+
+Registro na ANS da operadora adquirente:
+
+A operadora pretende resgatar os ativos garantidores vinculados à ANS para quitação do pagamento da dívida com a rede assistencial?
+
+( ) Sim ( ) Não
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ de \_\_\_\_\_\_\_\_\_\_.
 

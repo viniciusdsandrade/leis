@@ -31,8 +31,19 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO MIRANTE LTDA.</p></td>      <td rowspan="1" colspan="1"><p>Habilitada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>FISTEL nº : 08008001500 - canal 232</p></td>      <td rowspan="1" colspan="1"><p>Habilitada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>FISTEL nº : 50416256708 - canal 226</p></td>      <td rowspan="1" colspan="1"><p>Habilitada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>H. M. M. CASTRO &amp; CIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>Habilitada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>AURORA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>Habilitada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desistente</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CURIMÃ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>Desistente</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° Lugar<br>(empate) | RÁDIO MIRANTE LTDA. | Habilitada |
+| 1° Lugar<br>(empate) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>FISTEL nº : 08008001500 - canal 232 | Habilitada |
+| 1° Lugar<br>(empate) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>FISTEL nº : 50416256708 - canal 226 | Habilitada |
+| 4° Lugar<br>(empate) | H. M. M. CASTRO &amp; CIA LTDA. | Habilitada |
+| 4° Lugar<br>(empate) | AURORA FM LTDA. | Habilitada |
+| Desistente | RÁDIO CURIMÃ LTDA. | Desistente |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 208/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.013512/2020-67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO E TV DIFUSORA DO MARANHÃO LTDA..</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 208/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.013512/2020-67 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

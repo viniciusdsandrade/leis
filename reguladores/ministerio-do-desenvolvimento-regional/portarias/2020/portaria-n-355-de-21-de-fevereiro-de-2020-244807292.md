@@ -23,7 +23,50 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de ESTIAGEM, COBRADE: 1.4.1.1.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>1</p></td><td><p>Água Branca</p></td></tr><tr><td><p>2</p></td><td><p>Arapiraca</p></td></tr><tr><td><p>3</p></td><td><p>Batalha</p></td></tr><tr><td><p>4</p></td><td><p>Belém</p></td></tr><tr><td><p>5</p></td><td><p>Belo Monte</p></td></tr><tr><td><p>6</p></td><td><p>Cacimbinhas</p></td></tr><tr><td><p>7</p></td><td><p>Canapi</p></td></tr><tr><td><p>8</p></td><td><p>Carneiros</p></td></tr><tr><td><p>9</p></td><td><p>Coité do Nóia</p></td></tr><tr><td><p>10</p></td><td><p>Craíbas</p></td></tr><tr><td><p>11</p></td><td><p>Delmiro Gouveia</p></td></tr><tr><td><p>12</p></td><td><p>Dois Riachos</p></td></tr><tr><td><p>13</p></td><td><p>Estrela de Alagoas</p></td></tr><tr><td><p>14</p></td><td><p>Girau do Ponciano</p></td></tr><tr><td><p>15</p></td><td><p>Igaci</p></td></tr><tr><td><p>16</p></td><td><p>Inhapi</p></td></tr><tr><td><p>17</p></td><td><p>Jacaré dos Homens</p></td></tr><tr><td><p>18</p></td><td><p>Jaramataia</p></td></tr><tr><td><p>19</p></td><td><p>Lagoa da Canoa</p></td></tr><tr><td><p>20</p></td><td><p>Major Izidoro</p></td></tr><tr><td><p>21</p></td><td><p>Maravilha</p></td></tr><tr><td><p>22</p></td><td><p>Mata Grande</p></td></tr><tr><td><p>23</p></td><td><p>Minador do Negrão</p></td></tr><tr><td><p>24</p></td><td><p>Monteirópolis</p></td></tr><tr><td><p>25</p></td><td><p>Olho D'Água das Flores</p></td></tr><tr><td><p>26</p></td><td><p>Olho D'Água do Casado</p></td></tr><tr><td><p>27</p></td><td><p>Olho D'Água Grande</p></td></tr><tr><td><p>28</p></td><td><p>Olivença</p></td></tr><tr><td><p>29</p></td><td><p>Ouro Branco</p></td></tr><tr><td><p>30</p></td><td><p>Palestina</p></td></tr><tr><td><p>31</p></td><td><p>Palmeira dos Índios</p></td></tr><tr><td><p>32</p></td><td><p>Pão de Açúcar</p></td></tr><tr><td><p>33</p></td><td><p>Pariconha</p></td></tr><tr><td><p>34</p></td><td><p>Paulo Jacinto</p></td></tr><tr><td><p>35</p></td><td><p>Piranhas</p></td></tr><tr><td><p>36</p></td><td><p>Poço das Trincheiras</p></td></tr><tr><td><p>37</p></td><td><p>Quebrangulo</p></td></tr><tr><td><p>38</p></td><td><p>Santana do Ipanema</p></td></tr><tr><td><p>39</p></td><td><p>São José da Tapera</p></td></tr><tr><td><p>40</p></td><td><p>Senador Rui Palmeira</p></td></tr><tr><td><p>41</p></td><td><p>Tanque D'Arca</p></td></tr><tr><td><p>42</p></td><td><p>Traipu</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 1 | Água Branca |
+| 2 | Arapiraca |
+| 3 | Batalha |
+| 4 | Belém |
+| 5 | Belo Monte |
+| 6 | Cacimbinhas |
+| 7 | Canapi |
+| 8 | Carneiros |
+| 9 | Coité do Nóia |
+| 10 | Craíbas |
+| 11 | Delmiro Gouveia |
+| 12 | Dois Riachos |
+| 13 | Estrela de Alagoas |
+| 14 | Girau do Ponciano |
+| 15 | Igaci |
+| 16 | Inhapi |
+| 17 | Jacaré dos Homens |
+| 18 | Jaramataia |
+| 19 | Lagoa da Canoa |
+| 20 | Major Izidoro |
+| 21 | Maravilha |
+| 22 | Mata Grande |
+| 23 | Minador do Negrão |
+| 24 | Monteirópolis |
+| 25 | Olho D'Água das Flores |
+| 26 | Olho D'Água do Casado |
+| 27 | Olho D'Água Grande |
+| 28 | Olivença |
+| 29 | Ouro Branco |
+| 30 | Palestina |
+| 31 | Palmeira dos Índios |
+| 32 | Pão de Açúcar |
+| 33 | Pariconha |
+| 34 | Paulo Jacinto |
+| 35 | Piranhas |
+| 36 | Poço das Trincheiras |
+| 37 | Quebrangulo |
+| 38 | Santana do Ipanema |
+| 39 | São José da Tapera |
+| 40 | Senador Rui Palmeira |
+| 41 | Tanque D'Arca |
+| 42 | Traipu |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

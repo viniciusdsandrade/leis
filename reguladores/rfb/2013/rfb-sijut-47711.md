@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47711/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47711/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47711"
-sha256_texto: "bb7b9a7013889a3383394f6d9a55d13609689544c2260834c4fe7f708a143161"
+sha256_texto: "610e9589c9cc0137781ebd17b8563638ca43684415b44f0b3a88f8d43eee245d"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/MGA nº 3, de 11 de novembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MARINGÁ/PR, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – suspensão de sua atividades relativas a seu objeto social ou não auferimento de receita bruta por nove meses consecutivos – a pessoa jurídica relacionada no quadro abaixo, conforme os fatos relatados nos processos administrativos respectivos, com efeitos a partir de 1º de dezembro de 2013.
 
-<table>   <tr>    <td>    <p> Razão Social</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>CONSTRUTORA    KWITSCHAL LTDA - EPP</p>    </td>    <td>    <p>84.845.700/0001-77</p>    </td>    <td>    <p>10950.727.146/2013-43</p>    </td>   </tr>  </table>
+| Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| CONSTRUTORA KWITSCHAL LTDA - EPP | 84.845.700/0001-77 | 10950.727.146/2013-43 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

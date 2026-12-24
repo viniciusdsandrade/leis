@@ -23,7 +23,10 @@ CONSIDERANDO a necessidade de ajustes para o melhor desempenho de unidades admin
 
 **Art. 1º** Realocar os seguintes cargos na Estrutura Regimental desta Autarquia:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade administrativa de Origem</p></td>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Categoria</p></td>      <td rowspan="1" colspan="1"><p>Nível</p></td>      <td rowspan="1" colspan="1"><p>Unidade administrativa de Destino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Comunicação Social (Ascom)</p><p>Coordenação de Mídias Sociais e Publicidades(Comisp)</p></td>      <td rowspan="1" colspan="1"><p>FCE</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Diretoria de Gestão, Articulação e Projetos Educacionais (Digap)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria de Gestão, Articulação e Projetos Educacionais (Digap)</p><p>Assessor da Digap</p></td>      <td rowspan="1" colspan="1"><p>CCE</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Comunicação Social (Ascom)</p></td>     </tr>    </tbody>   </table>
+| Unidade administrativa de Origem | Código | Categoria | Nível | Unidade administrativa de Destino |
+| --- | --- | --- | --- | --- |
+| Coordenação-Geral de Comunicação Social (Ascom)<br>Coordenação de Mídias Sociais e Publicidades(Comisp) | FCE | 1 | 10 | Diretoria de Gestão, Articulação e Projetos Educacionais (Digap) |
+| Diretoria de Gestão, Articulação e Projetos Educacionais (Digap)<br>Assessor da Digap | CCE | 2 | 10 | Coordenação-Geral de Comunicação Social (Ascom) |
 
 **Art. 2º** Alterar a categoria do cargo FCE 1.10 da Digap para FCE 2.10, que passará a ser denominado Assessor da Digap.
 

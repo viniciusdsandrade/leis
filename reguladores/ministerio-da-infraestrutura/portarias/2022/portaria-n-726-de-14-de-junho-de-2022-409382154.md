@@ -35,7 +35,9 @@ FELIPE FERNANDES QUEIROZ
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação:<strong>AMAZONAS</strong></p><p>Processo nº 50000.027504/2021- 88</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação:**AMAZONAS**
+
+Processo nº 50000.027504/2021- 88
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2022
 
@@ -43,8 +45,20 @@ Relação de Empreendimentos
 
 A - Programa de Manutenção, Recuperação e Conservação de Rodovias
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Item</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Rodovias</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Trecho</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Valor (R$)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>AM-352 (Estrada de Novo Airão )</p></td>      <td rowspan="1" colspan="1"><p>km 0 ao km 93,8 ( Sede do município de Novo Airão)</p></td>      <td rowspan="1" colspan="1"><p>11.063.713,51</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>Total do Programa</strong></p></td>      <td rowspan="1" colspan="1"><p></p><p><strong>11.063.713,51</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Item</strong></td><td><strong>Rodovias</strong></td><td><strong>Trecho</strong></td><td><strong>Valor (R$)</strong></td></tr>
+<tr><td>1</td><td>AM-352 (Estrada de Novo Airão )</td><td>km 0 ao km 93,8 ( Sede do município de Novo Airão)</td><td>11.063.713,51</td></tr>
+<tr><td colspan="3"><strong>Total do Programa</strong></td><td><strong>11.063.713,51</strong></td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Discriminação</strong></p></td>      <td rowspan="1" colspan="4"><p><strong>Trimestre</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Total (R$)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>1º</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>2º</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>3º</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>4º</strong></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - Programa de Manutenção, Recuperação e Conservação de</p></td>      <td rowspan="1" colspan="1"><p><strong>_</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>_</strong></p></td>      <td rowspan="1" colspan="1"><p>5.108.155,18</p></td>      <td rowspan="1" colspan="1"><p>5.955.558,33</p></td>      <td rowspan="1" colspan="1"><p>11.063.713,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodovias (AM-352 - Estrada de Novo Airão )</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Total da Unidade da Federação</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>_</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>_</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>5.108.155,18</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>5.955.558,33</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>11.063.713,51</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Discriminação</strong></td><td colspan="4"><strong>Trimestre</strong></td><td><strong>Total (R$)</strong></td></tr>
+<tr><td></td><td><strong>1º</strong></td><td><strong>2º</strong></td><td><strong>3º</strong></td><td><strong>4º</strong></td><td></td></tr>
+<tr><td>A - Programa de Manutenção, Recuperação e Conservação de</td><td><strong>_</strong></td><td><strong>_</strong></td><td>5.108.155,18</td><td>5.955.558,33</td><td>11.063.713,51</td></tr>
+<tr><td>Rodovias (AM-352 - Estrada de Novo Airão )</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td><strong>Total da Unidade da Federação</strong></td><td><strong>_</strong></td><td><strong>_</strong></td><td><strong>5.108.155,18</strong></td><td><strong>5.955.558,33</strong></td><td><strong>11.063.713,51</strong></td></tr>
+</table>

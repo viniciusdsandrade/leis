@@ -33,11 +33,19 @@ Considerando as alterações promovidas pelos Gestores Municipais nos cadastros 
 
 **Art. 1º** Ficam desabilitados os Centros de Especialidades Odontológicas (CEO) listados a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME DE FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td></tr><tr><td><p>SP</p></td><td><p>350410</p></td><td><p>ATIBAIA</p></td><td><p>POSTO DE SAUDE DO CENTRO ATIBAIA</p></td><td><p>2066629</p></td><td><p>Municipal</p></td><td><p>II</p></td></tr><tr><td><p>SP</p></td><td><p>353550</p></td><td><p>PARAGUAÇU PAULISTA</p></td><td><p>CENTRO DE SAUDE DE PARAGUACU PAULISTA</p></td><td><p>2086557</p></td><td><p>Municipal</p></td><td><p>I</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | NOME DE FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO |
+| SP | 350410 | ATIBAIA | POSTO DE SAUDE DO CENTRO ATIBAIA | 2066629 | Municipal | II |
+| SP | 353550 | PARAGUAÇU PAULISTA | CENTRO DE SAUDE DE PARAGUACU PAULISTA | 2086557 | Municipal | I |
 
 **Art. 2º** Ficam habilitados os seguintes Centros de Especialidades Odontológicas (CEO):
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME DE FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td></tr><tr><td><p>SP</p></td><td><p>350410</p></td><td><p>ATIBAIA</p></td><td><p>CENTRO DE ESPECIALIDADES ODONTOLOGICAS ATIBAIA</p></td><td><p>7842376</p></td><td><p>Municipal</p></td><td><p>II</p></td></tr><tr><td><p>SP</p></td><td><p>353550</p></td><td><p>PARAGUAÇU PAULISTA</p></td><td><p>CENTRO DE ESPEC ODONTOLOGICAS DR JOAO TARCIO DE PAIVA</p></td><td><p>9539220</p></td><td><p>Municipal</p></td><td><p>I</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | NOME DE FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO |
+| SP | 350410 | ATIBAIA | CENTRO DE ESPECIALIDADES ODONTOLOGICAS ATIBAIA | 7842376 | Municipal | II |
+| SP | 353550 | PARAGUAÇU PAULISTA | CENTRO DE ESPEC ODONTOLOGICAS DR JOAO TARCIO DE PAIVA | 9539220 | Municipal | I |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

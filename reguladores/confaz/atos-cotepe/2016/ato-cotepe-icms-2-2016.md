@@ -25,7 +25,17 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art. 1º** Os prazos para transmissão eletrônica de informações relativas às operações interestaduais com combustíveis derivados de petróleo em que o imposto tenha sido retido anteriormente e nas operações com álcool anidro combustível ou biodiesel B100 referidas respectivamente nos Capítulos III e IV do Convênio ICMS 110/07, de 28 de setembro de 2007, ficam alterados em relação ao mês de fevereiro de 2016, para as operações realizadas em janeiro de 2016, mantidos os prazos dos meses restantes, conforme quadro a seguir:
 
-<table><tbody><tr><td colspan="2"> <p><strong>CALENDÁRIO 2016</strong></p> </td> </tr><tr><td> <p><strong>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</strong></p> </td> <td> <p><strong>MÊS DE TRANSMISSÃO</strong></p> </td> </tr><tr><td></td> <td> <p>FEVEREIRO</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>1</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>2, 3</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>4</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>1, 2, 3, 4</p> </td> </tr><tr><td> <p>V - a</p> </td> <td> <p>Até dia 13</p> </td> </tr><tr><td> <p>V - b</p> </td> <td> <p>Até dia 23</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>CALENDÁRIO 2016</strong></td></tr>
+<tr><td><strong>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</strong></td><td><strong>MÊS DE TRANSMISSÃO</strong></td></tr>
+<tr><td></td><td>FEVEREIRO</td></tr>
+<tr><td>I</td><td>1</td></tr>
+<tr><td>II</td><td>2, 3</td></tr>
+<tr><td>III</td><td>4</td></tr>
+<tr><td>IV</td><td>1, 2, 3, 4</td></tr>
+<tr><td>V - a</td><td>Até dia 13</td></tr>
+<tr><td>V - b</td><td>Até dia 23</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de fevereiro de 2016.
 

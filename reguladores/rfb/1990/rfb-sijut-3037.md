@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3037/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3037/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3037"
-sha256_texto: "f44ab14c8cda69ac8876bbd85a4de258b68ddfe5a17e0a679f2c47a30a877e1a"
+sha256_texto: "558090c7ee59b74ec5f2b29453f1f31bcb270ee640a0052167f0963e5691a3ba"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 195, de 1º de novembro de 1990
@@ -27,7 +27,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 30 de outubro a 05 de novembro de 1990 é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR    (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>30/10/90</p>    </td>    <td>    <p>74,4458</p>    </td>   </tr>   <tr>    <td>    <p>31/10/90</p>    </td>    <td>    <p>75,1118</p>    </td>   </tr>   <tr>    <td>    <p>01/11/90</p>    </td>    <td>    <p>75,7837</p>    </td>   </tr>   <tr>    <td>    <p>02/11/90</p>    </td>    <td>    <p>76,2482</p>    </td>   </tr>   <tr>    <td>    <p>03/11/90</p>    </td>    <td>    <p>76,2482</p>    </td>   </tr>   <tr>    <td>    <p>04/11/90</p>    </td>    <td>    <p>76,2482</p>    </td>   </tr>   <tr>    <td>    <p>05/11/90</p>    </td>    <td>    <p>76,2482</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 30/10/90 | 74,4458 |
+| 31/10/90 | 75,1118 |
+| 01/11/90 | 75,7837 |
+| 02/11/90 | 76,2482 |
+| 03/11/90 | 76,2482 |
+| 04/11/90 | 76,2482 |
+| 05/11/90 | 76,2482 |
 
 SANDRO MARTINS SILVA
 

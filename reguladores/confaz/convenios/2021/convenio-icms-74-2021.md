@@ -30,7 +30,10 @@ I - os itens 11.0 e 12.0 do Anexo IV:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>11.0</p> </td> <td> <p>03.011.00</p> </td> <td> <p>2202.10.00</p> <p>2202.99.00</p> </td> <td> <p>Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02 e 03.011.01</p> </td> </tr><tr><td> <p>12.0</p> </td> <td> <p>03.012.0</p> </td> <td> <p>2106.90.10</p> </td> <td> <p>Xarope ou extrato concentrado destinados ao preparo de refrigerante em máquina “pré-mix” ou “post-mix”, exceto o classificado no CEST 03.012.01</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 11.0 | 03.011.00 | 2202.10.00<br>2202.99.00 | Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02 e 03.011.01 |
+| 12.0 | 03.012.0 | 2106.90.10 | Xarope ou extrato concentrado destinados ao preparo de refrigerante em máquina “pré-mix” ou “post-mix”, exceto o classificado no CEST 03.012.01 |
 
 ”;
 
@@ -38,7 +41,12 @@ II - os itens 2.0, 3.0, 4.0 e 6.0 do Anexo XII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>2.0</p> </td> <td> <p>11.002.00</p> </td> <td> <p>3401.20.90</p> <p>3808.94.19</p> </td> <td> <p>Sabões, desinfetantes e sanitizantes, todos em pó, flocos, palhetas, grânulos ou outras formas semelhantes, para lavar roupas</p> </td> </tr><tr><td> <p>3.0</p> </td> <td> <p>11.003.00</p> </td> <td> <p>3401.20.90<br> 3808.94.19</p> </td> <td> <p>Sabões, desinfetantes e sanitizantes, todos líquidos para lavar roupas</p> </td> </tr><tr><td> <p>4.0</p> </td> <td> <p>11.004.00</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes</p> </td> </tr><tr><td> <p>6.0</p> </td> <td> <p>11.006.00</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>Detergentes líquidos para lavar roupa, inclusive adicionados de propriedades desinfetantes ou sanitizantes</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 2.0 | 11.002.00 | 3401.20.90<br>3808.94.19 | Sabões, desinfetantes e sanitizantes, todos em pó, flocos, palhetas, grânulos ou outras formas semelhantes, para lavar roupas |
+| 3.0 | 11.003.00 | 3401.20.90<br>3808.94.19 | Sabões, desinfetantes e sanitizantes, todos líquidos para lavar roupas |
+| 4.0 | 11.004.00 | 3402.20.00 | Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes |
+| 6.0 | 11.006.00 | 3402.20.00 | Detergentes líquidos para lavar roupa, inclusive adicionados de propriedades desinfetantes ou sanitizantes |
 
 ”;
 
@@ -48,7 +56,9 @@ a) o item 11.0 em “BEBIDAS NÃO ALCOÓLICAS CONSTANTES DOS ANEXOS IV E XVII”
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>11.0</p> </td> <td> <p>03.011.00</p> </td> <td> <p>2202.10.00</p> <p>2202.99.00</p> </td> <td> <p>Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02 e 03.011.01</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 11.0 | 03.011.00 | 2202.10.00<br>2202.99.00 | Demais refrigerantes, exceto os classificados no CEST 03.010.00, 03.010.01, 03.010.02 e 03.011.01 |
 
 ”;
 
@@ -56,7 +66,10 @@ b) - os itens 1 e 3 em “DETERGENTES CONSTANTES DO ANEXO XII”:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>11.004.00</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>11.006.00</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>Detergentes líquidos para lavar roupa, inclusive adicionados de propriedades desinfetantes ou sanitizantes</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 1 | 11.004.00 | 3402.20.00 | Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes |
+| 3 | 11.006.00 | 3402.20.00 | Detergentes líquidos para lavar roupa, inclusive adicionados de propriedades desinfetantes ou sanitizantes |
 
 ”.
 
@@ -66,7 +79,13 @@ I – os itens 12.1, 21.5, 21.6, 22.5 e 22.6 ao Anexo IV:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>12.1</p> </td> <td> <p>03.012.01</p> </td> <td> <p>2106.90.10</p> </td> <td> <p>Cápsula de refrigerante</p> </td> </tr><tr><td> <p>21.5</p> </td> <td> <p>03.021.05</p> </td> <td> <p>2203.00.00</p> </td> <td> <p>Cerveja em embalagem PET</p> </td> </tr><tr><td> <p>21.6</p> </td> <td> <p>03.021.06</p> </td> <td> <p>2203.00.00</p> </td> <td> <p>Cerveja em outras embalagens</p> </td> </tr><tr><td> <p>22.5</p> </td> <td> <p>03.022.05</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool em embalagem PET</p> </td> </tr><tr><td> <p>22.6</p> </td> <td> <p>03.022.06</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool em outras embalagens</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 12.1 | 03.012.01 | 2106.90.10 | Cápsula de refrigerante |
+| 21.5 | 03.021.05 | 2203.00.00 | Cerveja em embalagem PET |
+| 21.6 | 03.021.06 | 2203.00.00 | Cerveja em outras embalagens |
+| 22.5 | 03.022.05 | 2202.91.00 | Cerveja sem álcool em embalagem PET |
+| 22.6 | 03.022.06 | 2202.91.00 | Cerveja sem álcool em outras embalagens |
 
 ”;
 
@@ -74,7 +93,10 @@ II - os itens 43 e 44 em “BEBIDAS NÃO ALCOÓLICAS CONSTANTES DOS ANEXOS IV E 
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>03.022.05</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool em embalagem PET</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>03.022.06</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool em outras embalagens</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 43 | 03.022.05 | 2202.91.00 | Cerveja sem álcool em embalagem PET |
+| 44 | 03.022.06 | 2202.91.00 | Cerveja sem álcool em outras embalagens |
 
 ”.
 

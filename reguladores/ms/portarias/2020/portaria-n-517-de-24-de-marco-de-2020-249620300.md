@@ -47,4 +47,8 @@ LUIZ HENRIQUE MANDETTA
 
 EQUIPES DE ATENÇÃO PRIMÁRIA CREDENCIADAS
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Novos Credenciamentos - EAP</p></td></tr><tr><td><p>ES</p></td><td><p>320130</p></td><td><p>CARIACICA</p></td><td><p>3</p></td></tr><tr><td><p>PE</p></td><td><p>261070</p></td><td><p>PAULISTA</p></td><td><p>3</p></td></tr><tr><td><p>PR</p></td><td><p>412550</p></td><td><p>SÃO JOSÉ DOS PINHAIS</p></td><td><p>10</p></td></tr></table>
+| UF | IBGE | Município | Novos Credenciamentos - EAP |
+| --- | --- | --- | --- |
+| ES | 320130 | CARIACICA | 3 |
+| PE | 261070 | PAULISTA | 3 |
+| PR | 412550 | SÃO JOSÉ DOS PINHAIS | 10 |

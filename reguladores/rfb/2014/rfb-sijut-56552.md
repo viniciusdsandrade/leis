@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56552/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56552/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56552"
-sha256_texto: "e6cca8181c3b4b21ea4ad1ca3f40d348672569eec06a92ebe6a653ff0f303376"
+sha256_texto: "5cb1b24ac4ddf21064f3243e85c80ceb06bdab2989a4aa5de5a02d2066d43d52"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 23, de 26 de setembro de 2014
@@ -27,7 +27,11 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANÁLISE TRIBUTÁRIA - SEORT, no uso da co
 
 **Art. 2º** - O estabelecimento fica obrigado ao cumprimento das normas previstas na IN RFB nº 976, de 2009, e demais atos normativos que regem a matéria, sob pena de cancelamento do registro, na forma do artigo 7º da referida Instrução Normativa.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome:</p>  		</td>  		<td colspan="2">  			<p>LW  			EDITORA DISTRIB. E ASSESSORIA DE COMUNICACAO LTDA   			</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>02.254.727/0001-20  			  			</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>End.:</p>  		</td>  		<td>  			<p>CALC  			DAS ORQUIDEAS, 95, ANDAR 1   			</p>  		</td>  		<td>  			<p>ALPHAVILLE</p>  		</td>  		<td>  			<p>BARUERI  			- SP</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>Nome:</td><td colspan="2">LW EDITORA DISTRIB. E ASSESSORIA DE COMUNICACAO LTDA</td><td></td></tr>
+<tr><td>CNPJ:</td><td>02.254.727/0001-20</td><td></td><td></td></tr>
+<tr><td>End.:</td><td>CALC DAS ORQUIDEAS, 95, ANDAR 1</td><td>ALPHAVILLE</td><td>BARUERI - SP</td></tr>
+</table>
 
 **Artigo 3º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

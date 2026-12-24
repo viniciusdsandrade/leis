@@ -51,14 +51,45 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO I — Municípios com mudança de tipo de ESF para ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>7</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1303569</p></td><td><p>Rio Preto da Eva</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td></td><td><p>3</p></td><td><p>12</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| PA | 1501709 | Bragança | 7 |
+| PA | 1507201 | São Domingos do Capim | 4 |
+| AM | 1303569 | Rio Preto da Eva | 1 |
+| Total |  | 3 | 12 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Número de Unidade de Apoio</p></td><td><p>Número de Embarcação</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td><td><p>0001481371</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td><td><p>0000020931</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td><td><p>0001606158</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td><td><p>0001582283</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td><td><p>0000020907</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td><td><p>0000021083</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td><td><p>0000020915</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>1</p></td><td><p>0000031356</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>1</p></td><td><p>0000031259</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>1</p></td><td><p>0000031313</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>1</p></td><td><p>0001629794</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1303569</p></td><td><p>Rio Preto da Eva</p></td><td><p>1</p></td><td><p>0000013943</p></td><td><p>3</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Número de Unidade de Apoio | Número de Embarcação |
+| --- | --- | --- | --- | --- | --- | --- |
+| PA | 1501709 | Bragança | 1 | 0001481371 | 1 | 1 |
+| PA | 1501709 | Bragança | 1 | 0000020931 | 1 | 1 |
+| PA | 1501709 | Bragança | 1 | 0001606158 | 1 | 1 |
+| PA | 1501709 | Bragança | 1 | 0001582283 | 1 | 1 |
+| PA | 1501709 | Bragança | 1 | 0000020907 | 1 | 1 |
+| PA | 1501709 | Bragança | 1 | 0000021083 | 1 | 1 |
+| PA | 1501709 | Bragança | 1 | 0000020915 | 1 | 1 |
+| PA | 1507201 | São Domingos do Capim | 1 | 0000031356 | - | 1 |
+| PA | 1507201 | São Domingos do Capim | 1 | 0000031259 | - | 1 |
+| PA | 1507201 | São Domingos do Capim | 1 | 0000031313 | - | 1 |
+| PA | 1507201 | São Domingos do Capim | 1 | 0001629794 | - | 1 |
+| AM | 1303569 | Rio Preto da Eva | 1 | 0000013943 | 3 | 2 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td><td><p>0001481371</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td><td><p>0000020931</p></td><td><p>9*</p></td><td><p>1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td><td><p>0001606158</p></td><td><p>4*</p></td><td><p>1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td><td><p>0001582283</p></td><td><p>4*</p></td><td><p>-</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td><td><p>0000020907</p></td><td><p>10*</p></td><td><p>-</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td><td><p>0000021083</p></td><td><p>6*</p></td><td><p>-</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501709</p></td><td><p>Bragança</p></td><td><p>1</p></td><td><p>0000020915</p></td><td><p>6*</p></td><td><p>1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>1</p></td><td><p>0000031356</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>1</p></td><td><p>0000031259</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>1</p></td><td><p>0000031313</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>PA</p></td><td><p>1507201</p></td><td><p>São Domingos do Capim</p></td><td><p>1</p></td><td><p>0001629794</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AM</p></td><td><p>1303569</p></td><td><p>Rio Preto da Eva</p></td><td><p>1</p></td><td><p>0000013943</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 1501709 | Bragança | 1 | 0001481371 | - | - | 1 | - | 1 |
+| PA | 1501709 | Bragança | 1 | 0000020931 | 9\* | 1 | 1 | - | 1 |
+| PA | 1501709 | Bragança | 1 | 0001606158 | 4\* | 1 | 1 | - | 1 |
+| PA | 1501709 | Bragança | 1 | 0001582283 | 4\* | - | 1 | - | 1 |
+| PA | 1501709 | Bragança | 1 | 0000020907 | 10\* | - | 1 | - | 1 |
+| PA | 1501709 | Bragança | 1 | 0000021083 | 6\* | - | 1 | - | 1 |
+| PA | 1501709 | Bragança | 1 | 0000020915 | 6\* | 1 | 1 | - | 1 |
+| PA | 1507201 | São Domingos do Capim | 1 | 0000031356 | - | - | - | - | - |
+| PA | 1507201 | São Domingos do Capim | 1 | 0000031259 | - | - | - | - | - |
+| PA | 1507201 | São Domingos do Capim | 1 | 0000031313 | - | - | - | - | - |
+| PA | 1507201 | São Domingos do Capim | 1 | 0001629794 | - | - | - | - | - |
+| AM | 1303569 | Rio Preto da Eva | 1 | 0000013943 | 1 | 1 | 2 | - | 2 |
 
 \*Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFR já se encontram credenciados para o respectivo município.

@@ -35,10 +35,16 @@ JOENIA WAPICHANA
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ADMINISTRAÇÃO E GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Dages</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>--------------------------------------</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Recursos Logísticos</p></td>      <td rowspan="1" colspan="1"><p>CGRL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.05</p></td>     </tr>    </tbody>   </table>
+| DIRETORIA DE ADMINISTRAÇÃO E GESTÃO | Dages | 1 | Diretor | CCE 1.15 |
+| --- | --- | --- | --- | --- |
+| -------------------------------------- |  |  |  |  |
+| Coordenação-Geral de Recursos Logísticos | CGRL | 1 | Assistente Técnico | CCE 2.05 |
 
 ................................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE PROTEÇÃO TERRITORIAL</p></td>      <td rowspan="1" colspan="1"><p>DPT</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>------------------------------------------</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Geoprocessamento</p></td>      <td rowspan="1" colspan="1"><p>CGGeo</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.05</p></td>     </tr>    </tbody>   </table>
+| DIRETORIA DE PROTEÇÃO TERRITORIAL | DPT | 1 | Diretor | CCE 1.15 |
+| --- | --- | --- | --- | --- |
+| ------------------------------------------ |  |  |  |  |
+| Coordenação-Geral de Geoprocessamento | CGGeo | 1 | Assistente Técnico | FCE 2.05 |
 
 ........................................................................................................................." (NR)

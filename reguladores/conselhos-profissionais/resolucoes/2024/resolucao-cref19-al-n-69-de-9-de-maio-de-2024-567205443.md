@@ -25,35 +25,82 @@ O PLENÁRIO DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 19ª REGIÃO - CREF19/
 
 **§1º** - Dos Créditos Suplementares Base Legal dos Créditos Adicionais: Inciso I do art. 41 da Lei 4.320/64: Despesas Correntes - Créditos Adicionais Suplementares
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="2"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Valores em Reais (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09/05/2024</p></td>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.01.03.002</p></td>      <td rowspan="1" colspan="1"><p>Máquinas e Equipamentos</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.197,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09/05/2024</p></td>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.01.03.006</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos de Processamento de Dados</p></td>      <td rowspan="1" colspan="1"><p>R$ 119.906,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Soma das Suplementações das Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 132.103,56</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>DATA</td><td colspan="2">DESCRIÇÃO</td><td>Valores em Reais (R$)</td></tr>
+<tr><td>09/05/2024</td><td>6.2.2.1.1.02.01.03.002</td><td>Máquinas e Equipamentos</td><td>R$ 12.197,00</td></tr>
+<tr><td>09/05/2024</td><td>6.2.2.1.1.02.01.03.006</td><td>Equipamentos de Processamento de Dados</td><td>R$ 119.906,56</td></tr>
+<tr><td colspan="3">Soma das Suplementações das Despesas de Capital</td><td>R$ 132.103,56</td></tr>
+</table>
 
 **§2º** - Créditos Adicionais Especial Base Legal: Inciso II, do art. 41 da Lei 4.320/64: Despesa Corrente - Créditos Adicionais Especiais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="2"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Valores em Reais (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09/05/2024</p></td>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.02.03.001</p></td>      <td rowspan="1" colspan="1"><p>Edifícios</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.164.528,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Soma das Suplementações das Despesas Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.164.528,30</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>DATA</td><td colspan="2">DESCRIÇÃO</td><td>Valores em Reais (R$)</td></tr>
+<tr><td>09/05/2024</td><td>6.2.2.1.1.02.02.03.001</td><td>Edifícios</td><td>R$ 1.164.528,30</td></tr>
+<tr><td colspan="3">Soma das Suplementações das Despesas Corrente</td><td>R$ 1.164.528,30</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de Crédito Adicional Suplementar</p></td>      <td rowspan="1" colspan="1"><p>R$ 132.103,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de Crédito Adicional Especial</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.164.528,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE CRÉDITO ADICIONAL SUPLEMENTAR E ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.296.631,86</p></td>     </tr>    </tbody>   </table>
+| Total de Crédito Adicional Suplementar | R$ 132.103,56 |
+| --- | --- |
+| Total de Crédito Adicional Especial | R$ 1.164.528,30 |
+| TOTAL DE CRÉDITO ADICIONAL SUPLEMENTAR E ESPECIAL | R$ 1.296.631,86 |
 
 **§3º** - Origem dos Recursos Base legal: Inciso II, § 1°, do art. 43 da Lei n° 4.320/64: I - Receita Corrente - Excesso de Arrecadação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="2"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Valores em Reais (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09/05/2024</p></td>      <td rowspan="1" colspan="1"><p>6.2.1.1.1.07.07</p></td>      <td rowspan="1" colspan="1"><p>Fundo de Desenvolvimento dos CREFs</p></td>      <td rowspan="1" colspan="1"><p>R$ 181.610,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Soma das Receitas por Excesso de Arrecadação</p></td>      <td rowspan="1" colspan="1"><p>R$ 181.610,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>DATA</td><td colspan="2">DESCRIÇÃO</td><td>Valores em Reais (R$)</td></tr>
+<tr><td>09/05/2024</td><td>6.2.1.1.1.07.07</td><td>Fundo de Desenvolvimento dos CREFs</td><td>R$ 181.610,00</td></tr>
+<tr><td colspan="3">Soma das Receitas por Excesso de Arrecadação</td><td>R$ 181.610,00</td></tr>
+</table>
 
 II - Receita de Capital - Excesso de Arrecadação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="2"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Valores em Reais (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09/05/2024</p></td>      <td rowspan="1" colspan="1"><p>6.2.1.1.2.04.01.02</p></td>      <td rowspan="1" colspan="1"><p>Auxílios - Fundo de Desenvolvimento dos CREFs</p></td>      <td rowspan="1" colspan="1"><p>R$ 270.400,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Soma das Suplementações da Receita Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 270.400,56</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>DATA</td><td colspan="2">DESCRIÇÃO</td><td>Valores em Reais (R$)</td></tr>
+<tr><td>09/05/2024</td><td>6.2.1.1.2.04.01.02</td><td>Auxílios - Fundo de Desenvolvimento dos CREFs</td><td>R$ 270.400,56</td></tr>
+<tr><td colspan="3">Soma das Suplementações da Receita Capital</td><td>R$ 270.400,56</td></tr>
+</table>
 
 Base legal: Inciso III, § 1°, do art. 43 da Lei n° 4.320/64: II - Despesas de Capital - Anulação Parcial ou Total de dotações orçamentarias ou de créditos adicionais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="2"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Valores em Reais (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09/05/2024</p></td>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.01.04.001</p></td>      <td rowspan="1" colspan="1"><p>Edifícios</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.164.528,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09/05/2024</p></td>      <td rowspan="1" colspan="1"><p>6.2.2.1.1.02.02.02.002</p></td>      <td rowspan="1" colspan="1"><p>Máquinas e Equipamentos</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.197,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Soma das despesas correntes por Anulação Parcial ou Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.176.725,30</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>DATA</td><td colspan="2">DESCRIÇÃO</td><td>Valores em Reais (R$)</td></tr>
+<tr><td>09/05/2024</td><td>6.2.2.1.1.02.01.04.001</td><td>Edifícios</td><td>R$ 1.164.528,30</td></tr>
+<tr><td>09/05/2024</td><td>6.2.2.1.1.02.02.02.002</td><td>Máquinas e Equipamentos</td><td>R$ 12.197,00</td></tr>
+<tr><td colspan="3">Soma das despesas correntes por Anulação Parcial ou Total</td><td>R$ 1.176.725,30</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Total da Fonte de Recurso de Excesso de Arrecadação</p></td>      <td rowspan="1" colspan="1"><p>R$ 452.010,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total da Fonte de Recurso de Anulação Parcial de Dotação</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.176.725,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DA ORIGEM DE RECURSO DE ADICIONAL SUPLEMENTAR E ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.628.735,86</p></td>     </tr>    </tbody>   </table>
+| Total da Fonte de Recurso de Excesso de Arrecadação | R$ 452.010,56 |
+| --- | --- |
+| Total da Fonte de Recurso de Anulação Parcial de Dotação | R$ 1.176.725,30 |
+| TOTAL DA ORIGEM DE RECURSO DE ADICIONAL SUPLEMENTAR E ESPECIAL | R$ 1.628.735,86 |
 
 **Art. 2º** - Realização de diminuição de receita corrente, pela estimativa de insuficiência de arrecadação e realocação de tipo de receita. §1 - Receitas Correntes - Cancelamento Parcial e Total de tipo de receita
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="2"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Valores em Reais (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09/05/2024</p></td>      <td rowspan="1" colspan="1"><p>6.2.1.1.1.07.01</p></td>      <td rowspan="1" colspan="1"><p>Subvenções</p></td>      <td rowspan="1" colspan="1"><p>R$ 42.029,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09/05/2024</p></td>      <td rowspan="1" colspan="1"><p>6.2.1.1.1.07.06</p></td>      <td rowspan="1" colspan="1"><p>Fundo Nacional de Apoio aos Conselhos</p></td>      <td rowspan="1" colspan="1"><p>R$ 290.074,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Soma das Receitas Correntes por Cancelamento Parcial ou Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 332.104,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>DATA</td><td colspan="2">DESCRIÇÃO</td><td>Valores em Reais (R$)</td></tr>
+<tr><td>09/05/2024</td><td>6.2.1.1.1.07.01</td><td>Subvenções</td><td>R$ 42.029,06</td></tr>
+<tr><td>09/05/2024</td><td>6.2.1.1.1.07.06</td><td>Fundo Nacional de Apoio aos Conselhos</td><td>R$ 290.074,94</td></tr>
+<tr><td colspan="3">Soma das Receitas Correntes por Cancelamento Parcial ou Total</td><td>R$ 332.104,00</td></tr>
+</table>
 
 **Art. 3º** - O orçamento reformulado do exercício 2024 do Conselho Regional de Educação Física da 19ª Região - CREF4/AL, passa a vigorar da seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RECEITAS</p></td>      <td rowspan="1" colspan="2"><p>DESPESAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correntes</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.597.198,82</p></td>      <td rowspan="1" colspan="1"><p>Correntes</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.215.692,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.434.928,86</p></td>      <td rowspan="1" colspan="1"><p>Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.816.434,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.032.127,68</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.032.127,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superávit Financeiro de Exerc. Anterior</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Orçado + Superávit Financeiro</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.032.127,68</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RECEITAS</td><td colspan="2">DESPESAS</td></tr>
+<tr><td>Correntes</td><td>R$ 3.597.198,82</td><td>Correntes</td><td>R$ 3.215.692,82</td></tr>
+<tr><td>Capital</td><td>R$ 1.434.928,86</td><td>Capital</td><td>R$ 1.816.434,86</td></tr>
+<tr><td>Total</td><td>R$ 5.032.127,68</td><td>Total</td><td>R$ 5.032.127,68</td></tr>
+<tr><td>Superávit Financeiro de Exerc. Anterior</td><td>0,00</td><td></td><td></td></tr>
+<tr><td>Total Orçado + Superávit Financeiro</td><td>R$ 5.032.127,68</td><td></td><td></td></tr>
+</table>
 
 Parágrafo Único: O orçamento reformulado passa a vigorar no valor de R$ 5.032.027,68.
 

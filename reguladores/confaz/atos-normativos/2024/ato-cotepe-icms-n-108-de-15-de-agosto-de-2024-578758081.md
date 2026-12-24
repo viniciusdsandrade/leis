@@ -27,7 +27,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO GRANDE DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>33.611.500/0182-47</p></td>      <td rowspan="1" colspan="1"><p>236/0046572</p></td>      <td rowspan="1" colspan="1"><p>GERDAU S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>07.358.761/0007-54</p></td>      <td rowspan="1" colspan="1"><p>132/0117934</p></td>      <td rowspan="1" colspan="1"><p>GERDAU AÇOS LONGOS S.A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO GRANDE DO SUL</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>6</td><td>RS</td><td>33.611.500/0182-47</td><td>236/0046572</td><td>GERDAU S.A.</td></tr>
+<tr><td>7</td><td>RS</td><td>07.358.761/0007-54</td><td>132/0117934</td><td>GERDAU AÇOS LONGOS S.A.</td></tr>
+</table>
 
 ".
 

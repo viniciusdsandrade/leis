@@ -33,4 +33,17 @@ ANEXO ÚNICO
 
 Calendário das Reuniões Ordinárias Públicas da Diretoria Colegiada da ANM no ano de 2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ROP</p></td>      <td rowspan="1" colspan="1"><p>Mês</p></td>      <td rowspan="1" colspan="1"><p>Dia do mês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47ª</p></td>      <td rowspan="1" colspan="1"><p>Janeiro</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48ª</p></td>      <td rowspan="1" colspan="1"><p>Fevereiro</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49ª</p></td>      <td rowspan="1" colspan="1"><p>Março</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50ª</p></td>      <td rowspan="1" colspan="1"><p>Abril</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51ª</p></td>      <td rowspan="1" colspan="1"><p>Maio</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52ª</p></td>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53ª</p></td>      <td rowspan="1" colspan="1"><p>Julho</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54ª</p></td>      <td rowspan="1" colspan="1"><p>Agosto</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55ª</p></td>      <td rowspan="1" colspan="1"><p>Setembro</p></td>      <td rowspan="1" colspan="1"><p>27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56ª</p></td>      <td rowspan="1" colspan="1"><p>Outubro</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57ª</p></td>      <td rowspan="1" colspan="1"><p>Novembro</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58ª</p></td>      <td rowspan="1" colspan="1"><p>Dezembro</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>    </tbody>   </table>
+| ROP | Mês | Dia do mês |
+| --- | --- | --- |
+| 47ª | Janeiro | 25 |
+| 48ª | Fevereiro | 15 |
+| 49ª | Março | 29 |
+| 50ª | Abril | 26 |
+| 51ª | Maio | 31 |
+| 52ª | Junho | 28 |
+| 53ª | Julho | 26 |
+| 54ª | Agosto | 30 |
+| 55ª | Setembro | 27 |
+| 56ª | Outubro | 25 |
+| 57ª | Novembro | 29 |
+| 58ª | Dezembro | 13 |

@@ -27,7 +27,22 @@ Divulga o preço de referência para os produtos derivados da farinha de trigo, 
 
 **Art. 1º** As unidades federadas signatárias do Protocolo ICMS 50/05 , de 16 de dezembro de 2005, adotarão os seguintes preços de referências para os produtos derivados da farinha de trigo:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td colspan="2"> <p>Produto Preço</p> </td> <td> <p>Referência (Kg)</p> </td> </tr><tr><td rowspan="4"> <p>1</p> </td> <td rowspan="4"> <p>Massas</p> <p>Alimentícias  </p> </td> <td> <p>Granoduro</p> </td> <td> <p>R$ 6,50</p> </td> </tr><tr><td> <p>Comum</p> </td> <td> <p>R$ 2,20</p> </td> </tr><tr><td> <p>Sêmola</p> </td> <td> <p>R$ 2,70</p> </td> </tr><tr><td> <p>Macarrão instantâneo</p> </td> <td> <p>R$ 5,80</p> </td> </tr><tr><td rowspan="8"> <p>2</p> </td> <td rowspan="8"> <p>Biscoitos e Bolachas</p> </td> <td> <p>Cream Cracker e Água e Sal  </p> </td> <td> <p>R$ 3,30  </p> </td> </tr><tr><td> <p>Maria, Maisena, Amanteigado, Leite  </p> </td> <td> <p>R$ 4,40  </p> </td> </tr><tr><td> <p>Recheados e Tortinhas  </p> </td> <td> <p>R$ 6,00  </p> </td> </tr><tr><td> <p>Waffers  </p> </td> <td> <p>R$ 7,20  </p> </td> </tr><tr><td> <p>Populares (ensacados maior ou igual a 400 gramas)  </p> </td> <td> <p>R$ 2,10  </p> </td> </tr><tr><td> <p>Com cobertura  </p> </td> <td> <p>R$ 13,00  </p> </td> </tr><tr><td> <p>Aperitivos  </p> </td> <td> <p>R$ 5,50  </p> </td> </tr><tr><td> <p>Panetones  </p> </td> <td> <p>R$ 6,00  </p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Demais produtos</p> </td> <td> <p>Demais massas alimentícias, biscoitos, bolachas, bolos, pães, e outros derivados da farinha de trigo</p> </td> <td> <p>R$ 7,80  </p> </td> </tr></tbody></table>
+<table>
+<tr><td>Item</td><td colspan="2">Produto Preço</td><td>Referência (Kg)</td></tr>
+<tr><td rowspan="4">1</td><td rowspan="4">Massas<br>Alimentícias</td><td>Granoduro</td><td>R$ 6,50</td></tr>
+<tr><td>Comum</td><td>R$ 2,20</td></tr>
+<tr><td>Sêmola</td><td>R$ 2,70</td></tr>
+<tr><td>Macarrão instantâneo</td><td>R$ 5,80</td></tr>
+<tr><td rowspan="8">2</td><td rowspan="8">Biscoitos e Bolachas</td><td>Cream Cracker e Água e Sal</td><td>R$ 3,30</td></tr>
+<tr><td>Maria, Maisena, Amanteigado, Leite</td><td>R$ 4,40</td></tr>
+<tr><td>Recheados e Tortinhas</td><td>R$ 6,00</td></tr>
+<tr><td>Waffers</td><td>R$ 7,20</td></tr>
+<tr><td>Populares (ensacados maior ou igual a 400 gramas)</td><td>R$ 2,10</td></tr>
+<tr><td>Com cobertura</td><td>R$ 13,00</td></tr>
+<tr><td>Aperitivos</td><td>R$ 5,50</td></tr>
+<tr><td>Panetones</td><td>R$ 6,00</td></tr>
+<tr><td>3</td><td>Demais produtos</td><td>Demais massas alimentícias, biscoitos, bolachas, bolos, pães, e outros derivados da farinha de trigo</td><td>R$ 7,80</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao de sua publicação.
 

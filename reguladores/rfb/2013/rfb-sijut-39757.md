@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39757/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39757/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39757"
-sha256_texto: "7342d7a8eaebec8bd6d604917c638ae37e6474587e0450eb5a896f28438df2a8"
+sha256_texto: "c4ea1de5bd5455bdf84734547c52610d903455bb14f41f3f3f24c759fbbdf2b4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 52, de 25 de fevereiro de 2013
@@ -27,7 +27,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso da atribui
 
 **Art. 2º** O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Classificação Fiscal </p>    </td>    <td>    <p>Tipo do Recipiente </p>    </td>    <td>    <p>Capacidade do Recipiente </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino </p>    </td>    <td>    <p>Torcello </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino    Cabernet Sauvignon </p>    </td>    <td>    <p>Torcello </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino    Merlot </p>    </td>    <td>    <p>Torcello </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>750 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino    Tannat </p>    </td>    <td>    <p>Torcello </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>750 ml </p>    </td>   </tr>   <tr>    <td>    <p>* Vinho Branco Espumante    Natural Brut </p>    </td>    <td>    <p>Torcello </p>    </td>    <td>    <p>2204.10.10 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>750 ml </p>    </td>   </tr>   <tr>    <td>    <p>* Vinho Moscatel Espumante </p>    </td>    <td>    <p>Torcello </p>    </td>    <td>    <p>2204.10.90 </p>    </td>    <td>    <p>não retornável </p>    </td>    <td>    <p>750 ml </p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Vinho Tinto Seco Fino | Torcello | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto Seco Fino Cabernet Sauvignon | Torcello | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto Seco Fino Merlot | Torcello | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto Seco Fino Tannat | Torcello | 2204.21.00 | não retornável | 750 ml |
+| \* Vinho Branco Espumante Natural Brut | Torcello | 2204.10.10 | não retornável | 750 ml |
+| \* Vinho Moscatel Espumante | Torcello | 2204.10.90 | não retornável | 750 ml |
 
 Produtos engarrafados sob encomenda nas dependências da empresa Domno do Brasil Indústria e Comérco Ltda, CNPJ nº 09.276.690/0001-80, sob responsabilidade da Vinícola Torcello Ltda.
 

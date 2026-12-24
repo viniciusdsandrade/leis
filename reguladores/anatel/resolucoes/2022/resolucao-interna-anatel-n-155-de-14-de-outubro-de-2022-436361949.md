@@ -33,7 +33,12 @@ CONSIDERANDO o constante dos autos do Processo nº 53500.322422/2022-82, resolve
 
 **Art. 2º** Em razão da transformação, o quantitativo final dos cargos comissionados citados no art. 1º estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto no Anexo I da Portaria nº 372, de 16 de maio de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade após a</strong></p><p><strong>Resolução Interna nº 155/2022</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quantidade proposta</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGE-IV</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-V</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-II</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CA-II</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>    </tbody>   </table>
+| **Código** | **Quantidade após a**<br>**Resolução Interna nº 155/2022** | **Quantidade proposta** |
+| --- | --- | --- |
+| CGE-IV | 3 | 2 |
+| CCT-V | 75 | 74 |
+| CCT-II | 2 | 1 |
+| CA-II | 18 | 19 |
 
 **Art. 3º** Esta Resolução Interna entrará em vigor na data de sua publicação no Diário Oficial da União, nos termos do art. 23 da Lei nº 9.986, de 18 de julho de 2000.
 

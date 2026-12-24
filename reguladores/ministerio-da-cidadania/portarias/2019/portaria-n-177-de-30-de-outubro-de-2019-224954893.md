@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art.1º** - Certificar que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo 01420.100075/2019-20:
 
-<table><tr></tr><tr><td><p>COMUNIDADE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTADO</p></td></tr><tr><td><p>POVOADOS CONDURU, CONCEIÇÃO E ABANA FOGO DO PA SÃO BENEDITO</p></td><td><p>SANTA RITA E</p><p>ITAPECURU-MIRIM</p></td><td><p>MA</p></td></tr></table>
+| COMUNIDADE | MUNICÍPIO | ESTADO |
+| --- | --- | --- |
+| POVOADOS CONDURU, CONCEIÇÃO E ABANA FOGO DO PA SÃO BENEDITO | SANTA RITA E<br>ITAPECURU-MIRIM | MA |
 
 **Art.2º** - Autorizar o registro da presente certificação no Livro de Cadastro Geral nº 019, sob o nº 2.776, às fls. 198.
 

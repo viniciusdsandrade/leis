@@ -37,7 +37,19 @@ ORIENTAÇÃO OCPC 01 (R1)
 
 Entidades de Incorporação Imobiliária
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Índice</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objetivo e alcance</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação do custo do imóvel, objeto da incorporação imobiliária</p></td>      <td rowspan="1" colspan="1"><p>2 - 9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa com comissão de venda</p></td>      <td rowspan="1" colspan="1"><p>10 - 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesa com propaganda, marketing, promoção e outras atividades correlatas</p></td>      <td rowspan="1" colspan="1"><p>12 - 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gastos diretamente relacionados com a construção do estande de vendas e do apartamento-modelo, bem como aqueles para aquisição das mobílias e da decoração do estande de vendas e do apartamento-modelo do empreendimento imobiliário</p></td>      <td rowspan="1" colspan="1"><p>14 - 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Permuta física</p></td>      <td rowspan="1" colspan="1"><p>20 - 23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Provisão para garantia</p></td>      <td rowspan="1" colspan="1"><p>24 - 26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro de operação de cessão de recebível imobiliário</p></td>      <td rowspan="1" colspan="1"><p>27 - 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ajuste a valor presente</p></td>      <td rowspan="1" colspan="1"><p>33 - 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação na demonstração do resultado da atualização monetária e dos juros das contas a receber de unidades concluídas e entregues</p></td>      <td rowspan="1" colspan="1"><p>35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disposições transitórias</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>     </tr>    </tbody>   </table>
+| Índice | Item |
+| --- | --- |
+| Objetivo e alcance | 1 |
+| Formação do custo do imóvel, objeto da incorporação imobiliária | 2 - 9 |
+| Despesa com comissão de venda | 10 - 11 |
+| Despesa com propaganda, marketing, promoção e outras atividades correlatas | 12 - 13 |
+| Gastos diretamente relacionados com a construção do estande de vendas e do apartamento-modelo, bem como aqueles para aquisição das mobílias e da decoração do estande de vendas e do apartamento-modelo do empreendimento imobiliário | 14 - 19 |
+| Permuta física | 20 - 23 |
+| Provisão para garantia | 24 - 26 |
+| Registro de operação de cessão de recebível imobiliário | 27 - 32 |
+| Ajuste a valor presente | 33 - 34 |
+| Classificação na demonstração do resultado da atualização monetária e dos juros das contas a receber de unidades concluídas e entregues | 35 |
+| Disposições transitórias | 36 |
 
 Objetivo e alcance
 

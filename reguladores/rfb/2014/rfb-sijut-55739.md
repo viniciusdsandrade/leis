@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55739/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55739/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55739"
-sha256_texto: "1c79b6007e0a95d7acd1f022b32b26fc393a3b72583f03e074a58dbae6364407"
+sha256_texto: "271a02c8132b387d4ad91cc901a907684782e6c3af15b3a069574b0fc774477a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 110, de 29 de agosto de 2014
@@ -25,7 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA, no uso das atribuições qu
 
 **Art. 1º** Autorizar o fornecimento de 9.828 selos de controle tipo Vinho, cor amarela, para selagem pelo fabricante no exterior, à empresa Importadora de Alimentos Mendoza LTDA, CNPJ nº 09.030.447/0001-88, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 09101/0119, na categoria de Importador, conforme discriminado abaixo:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Produto  				(em garrafas de vidro) Características físicas</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>QTDE.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750 ml withe wine LOS CLOP Malbec Rosé 2014</p>  			</td>  			<td>  				<p>LOS  				CLOP</p>  			</td>  			<td>  				<p>1.080</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750 ml red wine LOS CLOP Pinot Noir 2014</p>  			</td>  			<td>  				<p>LOS  				CLOP</p>  			</td>  			<td>  				<p>1.008</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750 ml red wine LOS CLOP Malbec 2014</p>  			</td>  			<td>  				<p>LOS  				CLOP</p>  			</td>  			<td>  				<p>2.160</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750 ml red wine LOS CLOP Cabernet Sauvignon 2014</p>  			</td>  			<td>  				<p>LOS  				CLOP</p>  			</td>  			<td>  				<p>1.080</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750 ml red wine LOS CLOP Estate Malbec 2013</p>  			</td>  			<td>  				<p>LOS  				CLOP</p>  			</td>  			<td>  				<p>1.800</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750 ml red wine LOS CLOP Reserva Cabernet Sauvignon  2011</p>  			</td>  			<td>  				<p>LOS  				CLOP</p>  			</td>  			<td>  				<p>900</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Garrafas  				de 750 ml red wine LOS CLOP Reserva Malbec  				2011</p>  			</td>  			<td>  				<p>LOS  				CLOP</p>  			</td>  			<td>  				<p>1.800</p>  			</td>  		</tr>  	</table>
+| Produto (em garrafas de vidro) Características físicas | MARCA COMERCIAL | QTDE. |
+| --- | --- | --- |
+| Garrafas de 750 ml withe wine LOS CLOP Malbec Rosé 2014 | LOS CLOP | 1.080 |
+| Garrafas de 750 ml red wine LOS CLOP Pinot Noir 2014 | LOS CLOP | 1.008 |
+| Garrafas de 750 ml red wine LOS CLOP Malbec 2014 | LOS CLOP | 2.160 |
+| Garrafas de 750 ml red wine LOS CLOP Cabernet Sauvignon 2014 | LOS CLOP | 1.080 |
+| Garrafas de 750 ml red wine LOS CLOP Estate Malbec 2013 | LOS CLOP | 1.800 |
+| Garrafas de 750 ml red wine LOS CLOP Reserva Cabernet Sauvignon 2011 | LOS CLOP | 900 |
+| Garrafas de 750 ml red wine LOS CLOP Reserva Malbec 2011 | LOS CLOP | 1.800 |
 
 **Art. 2º** O presente Ato Declaratório entra em vigor na data de sua publicação no Diário Oficial da União.
 

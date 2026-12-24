@@ -63,4 +63,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE REFORMA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PI</p></td><td><p>PAQUETA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE PAQUETA</p></td><td><p>11648048000118001</p></td><td><p>11680007</p></td><td><p>152.994,00</p></td><td><p>152.994,00</p></td><td><p>10301201585810022</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>152.994,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | PAQUETA | FUNDO MUNICIPAL DE SAUDE DE PAQUETA | 11648048000118001 | 11680007 | 152.994,00 | 152.994,00 | 10301201585810022 |
+| TOTAL | 1 PROPOSTAS |  | 152.994,00 |  |  |  |  |

@@ -29,4 +29,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>NO_PROPOSTA</p></td><td><p>VALOR_PROPOSTA</p></td><td><p>CÓDIGO_EMENDA</p></td><td><p>VALOR_PARLAMENTAR</p></td><td><p>FUNCIONAL_PROGRAMÁTICA</p></td></tr><tr><td><p>SP</p></td><td><p>ELIAS FAUSTO</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000281612201900</p></td><td><p>118.224,00</p></td><td><p>10660001</p></td><td><p>118.224,00</p></td><td><p>1030120152E890035</p></td></tr><tr><td><p>AM</p></td><td><p>MAUES</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE - FMS</p></td><td><p>36000281542201900</p></td><td><p>100.000,00</p></td><td><p>29100008</p></td><td><p>100.000,00</p></td><td><p>1030120152E890214</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CÓDIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | ELIAS FAUSTO | FUNDO MUNICIPAL DE SAÚDE | 36000281612201900 | 118.224,00 | 10660001 | 118.224,00 | 1030120152E890035 |
+| AM | MAUES | FUNDO MUNICIPAL DE SAÚDE - FMS | 36000281542201900 | 100.000,00 | 29100008 | 100.000,00 | 1030120152E890214 |

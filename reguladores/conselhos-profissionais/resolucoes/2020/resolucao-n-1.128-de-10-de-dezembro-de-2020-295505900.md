@@ -229,7 +229,23 @@ Termo de Confissão e Reconhecimento de Dívida
 
 Programa de Recuperação de Créditos Fiscais e Tributários
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DEVEDOR</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENDEREÇO COMPLETO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARTEIRA DE IDENTIDADE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGISTRO CREA</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REPRESENTANTE LEGAL (se houver)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENDEREÇO COMPLETO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARTEIRA DE IDENTIDADE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+DEVEDOR
+
+ENDEREÇO COMPLETO
+
+CPF
+
+CARTEIRA DE IDENTIDADE
+
+REGISTRO CREA
+
+REPRESENTANTE LEGAL (se houver)
+
+ENDEREÇO COMPLETO
+
+CPF
+
+CARTEIRA DE IDENTIDADE
 
 O \_\_\_\_\_\_\_\_, doravante denominado CREDOR, e a empresa (se pessoa jurídica) ou profissional (a) \_\_\_\_\_\_\_\_\_, doravante denominado DEVEDOR (A);
 
@@ -239,11 +255,18 @@ Celebrar acordo de confissão de dívida em relação aos débitos referentes a 
 
 Cláusula primeira: Pelo presente Termo de Confissão de Dívida, o (a) Devedor (a), acima identificado (a), reconhece e confessa dever ao Conselho (indicar o nome do Conselho credor por extenso) o valor de R$ (......................) acrescido de todos os encargos devidos até esta data, e de honorários advocatícios (quando devidos), conforme demonstrativo(s) de débito(s) abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MEMÓRIA DE CÁLCULO DO DÉBITO</p><p>(nos campos da tabela, deverão ser discriminados o valor do principal, atualização monetária, multas, juros moratórios e demais despesas que houver, tais como despesas processuais ou honorários advocatícios)</p></td>     </tr>    </tbody>   </table>
+MEMÓRIA DE CÁLCULO DO DÉBITO
+
+(nos campos da tabela, deverão ser discriminados o valor do principal, atualização monetária, multas, juros moratórios e demais despesas que houver, tais como despesas processuais ou honorários advocatícios)
 
 Cláusula segunda: Para efeitos do presente acordo, do montante acima apurado o CREDOR concede ao DEVEDOR um desconto de XX (indicar percentual de desconto) por cento dos juros de mora, passando a dívida para o valor final de R$ (indicar o valor acordado, inclusive por extenso), de acordo com a opção indicada na tabela progressiva abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FORMA DE PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>DESCONTO NOS JUROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) À vista</p></td>      <td rowspan="1" colspan="1"><p>Até 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) 1 a 12 parcelas</p></td>      <td rowspan="1" colspan="1"><p>Até 70%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) 13 a 24 parcelas</p></td>      <td rowspan="1" colspan="1"><p>Até 50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) 25 a 36 parcelas</p></td>      <td rowspan="1" colspan="1"><p>Até 30%</p></td>     </tr>    </tbody>   </table>
+| FORMA DE PAGAMENTO | DESCONTO NOS JUROS |
+| --- | --- |
+| ( ) À vista | Até 100% |
+| ( ) 1 a 12 parcelas | Até 70% |
+| ( ) 13 a 24 parcelas | Até 50% |
+| ( ) 25 a 36 parcelas | Até 30% |
 
 Cláusula terceira: O (A) DEVEDOR (A), na melhor forma de direito, em caráter irrevogável e irretratável, compromete-se a pagar o total do débito da seguinte forma:
 
@@ -293,7 +316,20 @@ Parcelamento de débitos inscritos em dívida ativa
 
 (baseado na Seção V, do Capítulo I, da Resolução)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DEVEDOR</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENDEREÇO COMPLETO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARTEIRA DE IDENTIDADE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGISTRO CREA</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REPRESENTANTE LEGAL (se houver)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENDEREÇO COMPLETO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARTEIRA DE IDENTIDADE</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGISTRO CREA</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>DEVEDOR</td><td></td></tr>
+<tr><td>ENDEREÇO COMPLETO</td><td></td></tr>
+<tr><td>CPF</td><td></td></tr>
+<tr><td>CARTEIRA DE IDENTIDADE</td><td></td></tr>
+<tr><td>REGISTRO CREA</td><td></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>REPRESENTANTE LEGAL (se houver)</td><td></td></tr>
+<tr><td>ENDEREÇO COMPLETO</td><td></td></tr>
+<tr><td>CPF</td><td></td></tr>
+<tr><td>CARTEIRA DE IDENTIDADE</td><td></td></tr>
+<tr><td>REGISTRO CREA</td><td></td></tr>
+</table>
 
 O \_\_\_\_\_\_\_\_, doravante denominado CREDOR, e a empresa (se pessoa jurídica) ou profissional (a) \_\_\_, doravante denominado DEVEDOR (A);
 
@@ -303,7 +339,9 @@ Celebrar acordo em relação aos débitos referentes a (descrever as origens dos
 
 Cláusula primeira: Pelo presente Termo de Confissão de Dívida, o (a) Devedor (a), acima identificado (a), reconhece e confessa dever ao Conselho (indicar o nome do Conselho credor por extenso) o valor de R$ (......................) acrescido de todos os encargos devidos até esta data, e de honorários advocatícios, quando devidos, conforme demonstrativo(s) de débito(s) abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MEMÓRIA DE CÁLCULO DO DÉBITO</p><p>(nos campos da tabela, deverão ser discriminados o valor do principal, atualização monetária, multas, juros moratórios e demais despesas que houver, tais como despesas processuais ou honorários advocatícios)</p></td>     </tr>    </tbody>   </table>
+MEMÓRIA DE CÁLCULO DO DÉBITO
+
+(nos campos da tabela, deverão ser discriminados o valor do principal, atualização monetária, multas, juros moratórios e demais despesas que houver, tais como despesas processuais ou honorários advocatícios)
 
 Cláusula segunda: O (A) DEVEDOR (A), na melhor forma de direito, em caráter irrevogável e irretratável, compromete-se a pagar o total do débito acima indicado da seguinte forma:
 

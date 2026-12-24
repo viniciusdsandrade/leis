@@ -23,7 +23,9 @@ A SECRETARIA NACIONAL DE INCLUSÃO SOCIAL E PRODUTIVA RURAL, no uso das atribui�
 
 **Art. 1º** Fica autorizado o parceiro mencionado abaixo a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (SICONV) no instrumento de ajuste firmado com a União, por intermédio do Ministério da Cidadania, conforme as condições e valores abaixo descritos:
 
-<table><tr></tr><tr><td><p>Organização da Sociedade Civil</p></td><td><p>Nº Termo de Colaboração</p></td><td><p>Nº Siconv</p></td><td><p>Processo</p></td><td><p>Valor OBTV para Convenente</p></td></tr><tr><td><p>Associação Humana Povo para Povo Brasil</p></td><td><p>018/2018</p></td><td><p>880614</p></td><td><p>71000.042854/2018-49</p></td><td><p>R$ 20.508,64</p></td></tr></table>
+| Organização da Sociedade Civil | Nº Termo de Colaboração | Nº Siconv | Processo | Valor OBTV para Convenente |
+| --- | --- | --- | --- | --- |
+| Associação Humana Povo para Povo Brasil | 018/2018 | 880614 | 71000.042854/2018-49 | R$ 20.508,64 |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de sua publicação.
 

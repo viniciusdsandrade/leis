@@ -103,6 +103,25 @@ ANEXO ÚNICO
 
 "ANEXO III-A DO CONVÊNIO ICMS Nº 38, DE 30 DE MARÇO DE 2012
 
-<table><tbody><tr><td colspan="3"> <p>LAUDO DE AVALIAÇÃO</p> </td> </tr><tr><td colspan="3"> <p>SÍNDROME DE DOWN</p> </td> </tr><tr><td colspan="2"> <p>Serviço Médico/Unidade de Saúde: _____________________________________</p> <p> </p> </td> <td> <p>Data:___/___/___</p> </td> </tr><tr><td colspan="3"> <p>IDENTIFICAÇÃO DO REQUERENTE E DADOS COMPLEMENTARES</p> </td> </tr><tr><td colspan="3"> <p>Nome:</p> </td> </tr><tr><td> <p>Data de Nascimento:    /    /</p> </td> <td colspan="2"> <p>Sexo:            Masculino              Feminino </p> </td> </tr><tr><td> <p>Identidade no</p> </td> <td> <p>Órgão Emissor:</p> </td> <td> <p>UF:</p> </td> </tr><tr><td colspan="3"> <p>Mãe:</p> </td> </tr><tr><td colspan="3"> <p>Pai:</p> </td> </tr><tr><td colspan="3"> <p>Responsável (Representante legal):</p> </td> </tr><tr><td colspan="3"> <p>Endereço:</p> </td> </tr><tr><td colspan="3"> <p>Bairro:</p> </td> </tr><tr><td> <p>Cidade</p> </td> <td> <p>CEP:</p> </td> <td> <p>UF:</p> </td> </tr><tr><td> <p>Fone:</p> </td> <td colspan="2"> <p>Email:</p> </td> </tr><tr><td colspan="3"> <p>Atestamos, para a finalidade de concessão do benefício, que o requerente retro qualificado possui a deficiência abaixo assinalada:</p> </td> </tr><tr><td colspan="3"> <p>        Síndrome de Down - Q.90 (CID-10) - atendido cumulativamente os critérios de deficiência, deficiência permanente e incapacidade de que trata a cláusula segunda do Convênio ICMS 38/12.</p> </td> </tr><tr><td colspan="3"> <p>Descrição Detalhada da Deficiência</p> <p> </p> <p> </p> </td> </tr><tr><td colspan="2"> <p> </p> <p>_______________________</p> <p>Assinatura</p> <p>Carimbo e registro do CRM</p> <p> </p> <p>Nome: ________________________________________</p> <p>Endereço: _____________________________________</p> </td> <td> <p>UNIDADE EMISSORA DO LAUDO</p> <p>Identificação:</p> <p>CNPJ:</p> <p>Nome e CPF do responsável:   </p> <p>_______________</p> <p>Assinatura do responsável</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">LAUDO DE AVALIAÇÃO</td></tr>
+<tr><td colspan="3">SÍNDROME DE DOWN</td></tr>
+<tr><td colspan="2">Serviço Médico/Unidade de Saúde: _____________________________________</td><td>Data:___/___/___</td></tr>
+<tr><td colspan="3">IDENTIFICAÇÃO DO REQUERENTE E DADOS COMPLEMENTARES</td></tr>
+<tr><td colspan="3">Nome:</td></tr>
+<tr><td>Data de Nascimento: / /</td><td colspan="2">Sexo: Masculino Feminino</td></tr>
+<tr><td>Identidade no</td><td>Órgão Emissor:</td><td>UF:</td></tr>
+<tr><td colspan="3">Mãe:</td></tr>
+<tr><td colspan="3">Pai:</td></tr>
+<tr><td colspan="3">Responsável (Representante legal):</td></tr>
+<tr><td colspan="3">Endereço:</td></tr>
+<tr><td colspan="3">Bairro:</td></tr>
+<tr><td>Cidade</td><td>CEP:</td><td>UF:</td></tr>
+<tr><td>Fone:</td><td colspan="2">Email:</td></tr>
+<tr><td colspan="3">Atestamos, para a finalidade de concessão do benefício, que o requerente retro qualificado possui a deficiência abaixo assinalada:</td></tr>
+<tr><td colspan="3">Síndrome de Down - Q.90 (CID-10) - atendido cumulativamente os critérios de deficiência, deficiência permanente e incapacidade de que trata a cláusula segunda do Convênio ICMS 38/12.</td></tr>
+<tr><td colspan="3">Descrição Detalhada da Deficiência</td></tr>
+<tr><td colspan="2">_______________________<br>Assinatura<br>Carimbo e registro do CRM<br>Nome: ________________________________________<br>Endereço: _____________________________________</td><td>UNIDADE EMISSORA DO LAUDO<br>Identificação:<br>CNPJ:<br>Nome e CPF do responsável:<br>_______________<br>Assinatura do responsável</td></tr>
+</table>
 
 ”.

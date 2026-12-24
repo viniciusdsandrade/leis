@@ -27,7 +27,10 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, na sua 188ª Reunião
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>34.1</p> </td> <td> <p>SubGT Portal da DIFAL</p> </td> <td> <p>Inclusão e atualização de informações no Portal da DIFAL</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>GT72 - Atualização de NCM</p> </td> <td> <p>Promover a atualização de Nomenclatura Comum do Mercosul - NCM - em decorrência da atualização de novos códigos.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 34.1 | SubGT Portal da DIFAL | Inclusão e atualização de informações no Portal da DIFAL |
+| 35 | GT72 - Atualização de NCM | Promover a atualização de Nomenclatura Comum do Mercosul - NCM - em decorrência da atualização de novos códigos. |
 
 ”.
 

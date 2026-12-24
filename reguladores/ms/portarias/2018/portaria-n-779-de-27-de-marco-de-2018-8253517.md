@@ -45,4 +45,6 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>NUP SEI</p></td><td><p>Valor do</p><p>repasse anual</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>MA</p></td><td><p>Coelho Neto</p></td><td><p>210340</p></td><td><p>9005064</p></td><td><p>Opção I</p></td><td><p>02 (médicos)</p></td><td><p>82.66</p></td><td><p>25000.036761/2018-68</p></td><td><p>R$ 600.000,00</p></td><td><p>Municipal</p></td><td><p>16828</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Nº de Profissionais Médicos 24h | CÓD | NUP SEI | Valor do<br>repasse anual | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | Coelho Neto | 210340 | 9005064 | Opção I | 02 (médicos) | 82.66 | 25000.036761/2018-68 | R$ 600.000,00 | Municipal | 16828 |

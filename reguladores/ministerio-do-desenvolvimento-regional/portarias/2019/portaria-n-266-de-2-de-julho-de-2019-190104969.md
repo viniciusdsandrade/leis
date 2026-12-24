@@ -29,8 +29,14 @@ ANGELO JOSÉ DE NEGREIROS GUERRA
 
 VALOR DA TARIFA D ÁGUA, PARCELA K2, PARA O PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2019.
 
-<table><tr></tr><tr><td><p>Coordenadoria</p><p>CEST/CE</p></td><td><p>Perímetro Irrigado</p></td><td><p>Tarifa d'água K2</p></td></tr><tr><td></td><td></td><td><p>K2.1 (R$/1000m3)</p></td><td><p>K2.2 (R$/ha/mês)</p></td></tr><tr><td></td><td><p>Baixo Acaraú (Pequenos Produtores e técnicos)</p></td><td><p>19,00</p><p>22,00</p></td><td><p>30,00</p></td></tr><tr><td></td><td><p>Baixo Acaraú (Empresa e propriedades adjacentes)</p></td><td></td><td><p>30,00</p></td></tr></table>
+| Coordenadoria<br>CEST/CE | Perímetro Irrigado | Tarifa d'água K2 |  |
+| --- | --- | --- | --- |
+|  |  | K2.1 (R$/1000m3) | K2.2 (R$/ha/mês) |
+|  | Baixo Acaraú (Pequenos Produtores e técnicos) | 19,00<br>22,00 | 30,00 |
+|  | Baixo Acaraú (Empresa e propriedades adjacentes) |  | 30,00 |
 
 ## ANEXO II — PREVISÃO DE ARRECADAÇÃO DA TARIFA K2 DO PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2019
 
-<table><tr></tr><tr><td><p>Coordenadoria</p></td><td><p>Projeto de Irrigação</p></td><td><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td></tr><tr><td><p>CEST-CE</p></td><td><p>Baixo Acaraú</p></td><td><p>1.217.597,82</p></td><td><p>1.192.952,46</p></td><td><p>2.410.550,28</p></td></tr></table>
+| Coordenadoria | Projeto de Irrigação | Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$ |  |  |
+| --- | --- | --- | --- | --- |
+| CEST-CE | Baixo Acaraú | 1.217.597,82 | 1.192.952,46 | 2.410.550,28 |

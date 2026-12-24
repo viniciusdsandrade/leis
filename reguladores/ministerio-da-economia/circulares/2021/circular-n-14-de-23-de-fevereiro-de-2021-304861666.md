@@ -23,6 +23,10 @@ Considerando a Circular SECEX no74, de 29 de outubro de 2020, publicada no Diár
 
 Tornar públicos os novos prazos que servirão de parâmetro para o restante da revisão em comento, iniciada por intermédio da Circular SECEX nº 13, de 4 de março de 2020, publicada no Diário Oficial da União - D.O.U. de 5 de março de 2020.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Disposição legal - Decreto no 8.058, de 2013</p></td>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="1"><p>Datas previstas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 61</p></td>      <td rowspan="1" colspan="1"><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td>      <td rowspan="1" colspan="1"><p>01/03/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 62</p></td>      <td rowspan="1" colspan="1"><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td>      <td rowspan="1" colspan="1"><p>22/03/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 63</p></td>      <td rowspan="1" colspan="1"><p>Expedição, pela SDCOM, do parecer de determinação final</p></td>      <td rowspan="1" colspan="1"><p>05/04/2021</p></td>     </tr>    </tbody>   </table>
+| Disposição legal - Decreto no 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 01/03/2021 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 22/03/2021 |
+| art. 63 | Expedição, pela SDCOM, do parecer de determinação final | 05/04/2021 |
 
 LUCAS FERRAZ

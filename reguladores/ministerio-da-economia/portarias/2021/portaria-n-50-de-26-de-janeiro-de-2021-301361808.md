@@ -31,19 +31,25 @@ Inscrição SUFRAMA: 200111051
 
 Razão Social: GTK INDÚSTRIA E COMÉRCIO DE PRODUTOS ELETRÔNICOS LTDA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0668</p></td>      <td rowspan="1" colspan="1"><p>AMPLIFICADOR DE SINAIS DE MICRO-ONDAS DE BAIXO RUÍDO (LNB) PARA BANDA C</p></td>      <td rowspan="1" colspan="1"><p>0188/2006</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>03/08/2006</p></td>      <td rowspan="1" colspan="1"><p>Implantação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0668 | AMPLIFICADOR DE SINAIS DE MICRO-ONDAS DE BAIXO RUÍDO (LNB) PARA BANDA C | 0188/2006 | RESOLUÇÃO | 03/08/2006 | Implantação |
 
 Inscrição SUFRAMA: 201069016
 
 Razão Social: PORTELA INDUSTRIA E COMERCIO DE MADEIRAS LTDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0406</p></td>      <td rowspan="1" colspan="1"><p>MADEIRA BENEFICIADA</p></td>      <td rowspan="1" colspan="1"><p>0058/2004</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>02/03/2004</p></td>      <td rowspan="1" colspan="1"><p>Implantação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0406 | MADEIRA BENEFICIADA | 0058/2004 | RESOLUÇÃO | 02/03/2004 | Implantação |
 
 Inscrição SUFRAMA: 201197014
 
 Razão Social: POLYAROMAS PREPARADOS E EXTRATOS LTDA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0264</p></td>      <td rowspan="1" colspan="1"><p>CONCENTRADO, BASE E EDULCORANTE PARA BEBIDAS NÃO ALCOÓLICAS</p></td>      <td rowspan="1" colspan="1"><p>0183/2006</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>03/08/2006</p></td>      <td rowspan="1" colspan="1"><p>Implantação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0264 | CONCENTRADO, BASE E EDULCORANTE PARA BEBIDAS NÃO ALCOÓLICAS | 0183/2006 | RESOLUÇÃO | 03/08/2006 | Implantação |
 
 ANEXO 2 - Enquadramento no art. nº 47 da Resolução nº 204/2019
 
@@ -51,34 +57,49 @@ Inscrição SUFRAMA: 200496018
 
 Razão Social: ALVA DA AMAZ. INDÚSTRIA QUÍMICA LTDA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0489</p></td>      <td rowspan="1" colspan="1"><p>CERA</p></td>      <td rowspan="1" colspan="1"><p>0141/2012</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>28/06/2012</p></td>      <td rowspan="1" colspan="1"><p>Atualização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0487</p></td>      <td rowspan="1" colspan="1"><p>DESINFETANTE</p></td>      <td rowspan="1" colspan="1"><p>0141/2012</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>28/06/2012</p></td>      <td rowspan="1" colspan="1"><p>Atualização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0482</p></td>      <td rowspan="1" colspan="1"><p>DETERGENTE</p></td>      <td rowspan="1" colspan="1"><p>0141/2012</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>28/06/2012</p></td>      <td rowspan="1" colspan="1"><p>Atualização</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0489 | CERA | 0141/2012 | RESOLUÇÃO | 28/06/2012 | Atualização |
+| 0487 | DESINFETANTE | 0141/2012 | RESOLUÇÃO | 28/06/2012 | Atualização |
+| 0482 | DETERGENTE | 0141/2012 | RESOLUÇÃO | 28/06/2012 | Atualização |
 
 Inscrição SUFRAMA: 200163418
 
 Razão Social: DIGITRON DA AMAZÔNIA INDÚSTRIA E COMÉRCIO S. A.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0309</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE DIGITAL DE PROCESSAMENTO DE PEQUENO PORTE MONTADA EM UM MESMO CORPO OU GABINETE - (UCP)</p></td>      <td rowspan="1" colspan="1"><p>0100/2015</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>30/04/2015</p></td>      <td rowspan="1" colspan="1"><p>Implantação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0309 | UNIDADE DIGITAL DE PROCESSAMENTO DE PEQUENO PORTE MONTADA EM UM MESMO CORPO OU GABINETE - (UCP) | 0100/2015 | RESOLUÇÃO | 30/04/2015 | Implantação |
 
 Inscrição SUFRAMA: 200111051
 
 Razão Social: GTK INDÚSTRIA E COMÉRCIO DE PRODUTOS ELETRÔNICOS LTDA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1194</p></td>      <td rowspan="1" colspan="1"><p>GRAVADOR/REPRODUTOR DIGITAL DE SINAIS DE ÁUDIO E VÍDEO PARA SISTEMA DE SEGURANÇA</p></td>      <td rowspan="1" colspan="1"><p>0157/2013</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>17/10/2013</p></td>      <td rowspan="1" colspan="1"><p>Diversificação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1194 | GRAVADOR/REPRODUTOR DIGITAL DE SINAIS DE ÁUDIO E VÍDEO PARA SISTEMA DE SEGURANÇA | 0157/2013 | RESOLUÇÃO | 17/10/2013 | Diversificação |
 
 Inscrição SUFRAMA: 200947010
 
 Razão Social: PLASTIPAK PACKAGING DA AMAZÔNIA LTDA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0576</p></td>      <td rowspan="1" colspan="1"><p>PRÉ-FORMA - PET PARA RECIPIENTE</p></td>      <td rowspan="1" colspan="1"><p>0022/2013</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>28/02/2013</p></td>      <td rowspan="1" colspan="1"><p>Atualização</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0576 | PRÉ-FORMA - PET PARA RECIPIENTE | 0022/2013 | RESOLUÇÃO | 28/02/2013 | Atualização |
 
 Inscrição SUFRAMA: 201523019
 
 Razão Social: SALCOMP INDUSTRIAL ELETRÔNICA DA AMAZÔNIA LTDA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1307</p></td>      <td rowspan="1" colspan="1"><p>FIOS E CABOS COM CONECTORES PARA MÁQUINAS E APARELHOS DOS CAPÍTULOS 84 E 85 DA NCM</p></td>      <td rowspan="1" colspan="1"><p>0483/2014</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>11/12/2014</p></td>      <td rowspan="1" colspan="1"><p>Ampliação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1432</p></td>      <td rowspan="1" colspan="1"><p>TRANSFORMADOR ELÉTRICO DE POTÊNCIA NÃO SUPERIOR A 3KVA, COM NÚCLEO DE PÓ FERROMAGNÉTICO</p></td>      <td rowspan="1" colspan="1"><p>0483/2014</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>11/12/2014</p></td>      <td rowspan="1" colspan="1"><p>Ampliação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1307 | FIOS E CABOS COM CONECTORES PARA MÁQUINAS E APARELHOS DOS CAPÍTULOS 84 E 85 DA NCM | 0483/2014 | PORTARIA | 11/12/2014 | Ampliação |
+| 1432 | TRANSFORMADOR ELÉTRICO DE POTÊNCIA NÃO SUPERIOR A 3KVA, COM NÚCLEO DE PÓ FERROMAGNÉTICO | 0483/2014 | PORTARIA | 11/12/2014 | Ampliação |
 
 Inscrição SUFRAMA: 201233010
 
 Razão Social: VNI INDÚSTRIA E COMÉRCIO DE EMBARCAÇÕES LTDA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Nro.Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Doc.</p></td>      <td rowspan="1" colspan="1"><p>Data Doc.</p></td>      <td rowspan="1" colspan="1"><p>Tipo Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1090</p></td>      <td rowspan="1" colspan="1"><p>EMBARCAÇÃO DE FIBRA DE VIDRO</p></td>      <td rowspan="1" colspan="1"><p>0142/2000</p></td>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>05/10/2000</p></td>      <td rowspan="1" colspan="1"><p>Implantação</p></td>     </tr>    </tbody>   </table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1090 | EMBARCAÇÃO DE FIBRA DE VIDRO | 0142/2000 | RESOLUÇÃO | 05/10/2000 | Implantação |

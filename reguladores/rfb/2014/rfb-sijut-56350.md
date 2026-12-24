@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56350/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56350/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56350"
-sha256_texto: "602ec99925218223cbb1252c34f21272d0497c0a39be3e203cb2381a8172c557"
+sha256_texto: "987cc684ba55ef82cf7d0c1e4646706ab1bb90082832a55e6a30b4942170654a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LON nº 96, de 15 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM LONDRINA-PR, no uso das atribuições
 
 **Art. 1°** - Incluir no Registro de Ajudante de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>Nome</p>  				</td>  				<td>  					<p>CPF</p>  				</td>  				<td>  					<p>Nº  					processo</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>MARCELO  					DE CONTI</p>  				</td>  				<td>  					<p>434.537.919-91</p>  				</td>  				<td>  					<p>10930.721768/2014-87</p>  				</td>  			</tr>  		</table>
+| Nome | CPF | Nº processo |
+| --- | --- | --- |
+| MARCELO DE CONTI | 434.537.919-91 | 10930.721768/2014-87 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

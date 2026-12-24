@@ -35,7 +35,23 @@ Diretor-Geral
 
 Tabela Tarifária para o Transporte de Carga
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Mercadoria</p></td>      <td rowspan="1" colspan="2"><p>Parcela Fixa</p></td>      <td rowspan="1" colspan="2"><p>Parcela Variável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adubos e Fertilizantes</p></td>      <td rowspan="1" colspan="1"><p>75,89</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>      <td rowspan="1" colspan="1"><p>0,1874</p></td>      <td rowspan="1" colspan="1"><p>R$/t.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cimento, Cal e Clínquer</p></td>      <td rowspan="1" colspan="1"><p>47,31</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>      <td rowspan="1" colspan="1"><p>0,1845</p></td>      <td rowspan="1" colspan="1"><p>R$/t.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açúcar</p></td>      <td rowspan="1" colspan="1"><p>37,75</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>      <td rowspan="1" colspan="1"><p>0,2810</p></td>      <td rowspan="1" colspan="1"><p>R$/t.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Óleo Vegetal</p></td>      <td rowspan="1" colspan="1"><p>69,35</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>      <td rowspan="1" colspan="1"><p>0,1568</p></td>      <td rowspan="1" colspan="1"><p>R$/t.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grãos e Farelos</p></td>      <td rowspan="1" colspan="1"><p>40,40</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>      <td rowspan="1" colspan="1"><p>0,1266</p></td>      <td rowspan="1" colspan="1"><p>R$/t.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Combustíveis</p></td>      <td rowspan="1" colspan="1"><p>61,22</p></td>      <td rowspan="1" colspan="1"><p>R$/m³</p></td>      <td rowspan="1" colspan="1"><p>0,5967</p></td>      <td rowspan="1" colspan="1"><p>R$/m³.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Algodão</p></td>      <td rowspan="1" colspan="1"><p>57,03</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>      <td rowspan="1" colspan="1"><p>0,2229</p></td>      <td rowspan="1" colspan="1"><p>R$/t.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contêiner Vazio de 20 Pés</p></td>      <td rowspan="1" colspan="1"><p>338,09</p></td>      <td rowspan="1" colspan="1"><p>R$/TEU</p></td>      <td rowspan="1" colspan="1"><p>2,5045</p></td>      <td rowspan="1" colspan="1"><p>R$/TEU.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contêiner Vazio de 40 Pés</p></td>      <td rowspan="1" colspan="1"><p>608,54</p></td>      <td rowspan="1" colspan="1"><p>R$/TEU</p></td>      <td rowspan="1" colspan="1"><p>4,5081</p></td>      <td rowspan="1" colspan="1"><p>R$/TEU.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contêiner Cheio de 20 Pés</p></td>      <td rowspan="1" colspan="1"><p>472,24</p></td>      <td rowspan="1" colspan="1"><p>R$/TEU</p></td>      <td rowspan="1" colspan="1"><p>3,4973</p></td>      <td rowspan="1" colspan="1"><p>R$/TEU.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contêiner Cheio de 40 Pés</p></td>      <td rowspan="1" colspan="1"><p>850,04</p></td>      <td rowspan="1" colspan="1"><p>R$/TEU</p></td>      <td rowspan="1" colspan="1"><p>6,2954</p></td>      <td rowspan="1" colspan="1"><p>R$/TEU.km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais Produtos</p></td>      <td rowspan="1" colspan="1"><p>37,47</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>      <td rowspan="1" colspan="1"><p>0,1794</p></td>      <td rowspan="1" colspan="1"><p>R$/t.km</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Mercadoria</td><td colspan="2">Parcela Fixa</td><td colspan="2">Parcela Variável</td></tr>
+<tr><td></td><td>Valor</td><td>Unidade</td><td>Valor</td><td>Unidade</td></tr>
+<tr><td>Adubos e Fertilizantes</td><td>75,89</td><td>R$/t</td><td>0,1874</td><td>R$/t.km</td></tr>
+<tr><td>Cimento, Cal e Clínquer</td><td>47,31</td><td>R$/t</td><td>0,1845</td><td>R$/t.km</td></tr>
+<tr><td>Açúcar</td><td>37,75</td><td>R$/t</td><td>0,2810</td><td>R$/t.km</td></tr>
+<tr><td>Óleo Vegetal</td><td>69,35</td><td>R$/t</td><td>0,1568</td><td>R$/t.km</td></tr>
+<tr><td>Grãos e Farelos</td><td>40,40</td><td>R$/t</td><td>0,1266</td><td>R$/t.km</td></tr>
+<tr><td>Combustíveis</td><td>61,22</td><td>R$/m³</td><td>0,5967</td><td>R$/m³.km</td></tr>
+<tr><td>Algodão</td><td>57,03</td><td>R$/t</td><td>0,2229</td><td>R$/t.km</td></tr>
+<tr><td>Contêiner Vazio de 20 Pés</td><td>338,09</td><td>R$/TEU</td><td>2,5045</td><td>R$/TEU.km</td></tr>
+<tr><td>Contêiner Vazio de 40 Pés</td><td>608,54</td><td>R$/TEU</td><td>4,5081</td><td>R$/TEU.km</td></tr>
+<tr><td>Contêiner Cheio de 20 Pés</td><td>472,24</td><td>R$/TEU</td><td>3,4973</td><td>R$/TEU.km</td></tr>
+<tr><td>Contêiner Cheio de 40 Pés</td><td>850,04</td><td>R$/TEU</td><td>6,2954</td><td>R$/TEU.km</td></tr>
+<tr><td>Demais Produtos</td><td>37,47</td><td>R$/t</td><td>0,1794</td><td>R$/t.km</td></tr>
+</table>
 
 Fórmula de Cálculo:
 
@@ -55,6 +71,11 @@ Dist = distância em quilômetros da estação de origem à estação de destino
 
 Tabela Tarifária para o Direito de Passagem Exigível da Rumo Malha Central S/A
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Tabela de Direito de Passagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direito de Passagem Exigível da Rumo Malha Central S/A</p></td>      <td rowspan="1" colspan="1"><p>Tarifa</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>38,94</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Tabela de Direito de Passagem</td></tr>
+<tr><td>Direito de Passagem Exigível da Rumo Malha Central S/A</td><td>Tarifa</td><td>Unidade</td></tr>
+<tr><td></td><td>38,94</td><td>R$/t</td></tr>
+</table>
 
 O simulador tarifário, para consultas às combinações de mercadorias, quilometragens e tarifas, encontra-se disponível no sítio eletrônico da ANTT.

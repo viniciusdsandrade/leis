@@ -29,4 +29,7 @@ JUSCELINO FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Classe do Canal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.000911/2024-91</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Poções</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.000940/2024-53</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>Cáceres</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>    </tbody>   </table>
+| Processo | UF | Município | Canal Digital | Classe do Canal |
+| --- | --- | --- | --- | --- |
+| 53115.000911/2024-91 | BA | Poções | 13 | B |
+| 53115.000940/2024-53 | MT | Cáceres | 16 | B |

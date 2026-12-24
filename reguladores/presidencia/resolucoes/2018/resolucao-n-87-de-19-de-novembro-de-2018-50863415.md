@@ -31,4 +31,8 @@ Presidente do Comitê Executivo de Gestão
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>NCM</strong></p></td><td><p><strong>Descrição</strong></p></td><td><p><strong>Alíquota</strong></p></td><td><p><strong>Quota</strong></p></td><td><p><strong>Prazo</strong></p></td><td><p><strong>Início</strong></p></td><td><p><strong>Resolução</strong></p></td></tr><tr><td><p>2921.11.21</p></td><td><p>Dimetilamina</p></td><td><p>2%</p></td><td><p>12.000 toneladas</p></td><td><p>12 meses</p></td><td><p>23/01/2019</p></td><td><p>87/2018</p></td></tr><tr><td><p>3002.20.27</p></td><td><p>Ex 001 - Contra a difteria, tétano e pertussis, acelular</p></td><td><p>0%</p></td><td><p>5.000.000 doses</p></td><td><p>12 meses</p></td><td><p>01/12/2018</p></td><td><p>87/2018</p></td></tr><tr><td><p>3002.20.29</p></td><td><p>Ex 001 - Contra o vírus do Papiloma Humano Tetravalente Recombinante (contra tipos 6, 11, 16, 18)</p></td><td><p>0%</p></td><td><p>10.000.000 doses</p></td><td><p>12 meses</p></td><td><p>01/12/2018</p></td><td><p>87/2018</p></td></tr></table>
+| **NCM** | **Descrição** | **Alíquota** | **Quota** | **Prazo** | **Início** | **Resolução** |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2921.11.21 | Dimetilamina | 2% | 12.000 toneladas | 12 meses | 23/01/2019 | 87/2018 |
+| 3002.20.27 | Ex 001 - Contra a difteria, tétano e pertussis, acelular | 0% | 5.000.000 doses | 12 meses | 01/12/2018 | 87/2018 |
+| 3002.20.29 | Ex 001 - Contra o vírus do Papiloma Humano Tetravalente Recombinante (contra tipos 6, 11, 16, 18) | 0% | 10.000.000 doses | 12 meses | 01/12/2018 | 87/2018 |

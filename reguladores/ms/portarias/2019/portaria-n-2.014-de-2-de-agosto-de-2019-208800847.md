@@ -47,8 +47,36 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Anexo I - Municípios Bloqueados</p></td></tr><tr><td><p>Município</p></td><td><p>Código IBGE</p></td><td><p>UF</p></td></tr><tr><td><p>Morro Cabeça no Tempo</p></td><td><p>220665</p></td><td><p>Piauí</p></td></tr><tr><td><p>São João do Cariri</p></td><td><p>251400</p></td><td><p>Paraíba</p></td></tr><tr><td><p>Senador Cortes</p></td><td><p>316560</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Morro do Pilar</p></td><td><p>314370</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Lamim</p></td><td><p>313790</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Douradoquara</p></td><td><p>312350</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Dores do Turvo</p></td><td><p>312330</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Ibitirama</p></td><td><p>320255</p></td><td><p>Espírito Santo</p></td></tr><tr><td><p>Antonina</p></td><td><p>410120</p></td><td><p>Paraná</p></td></tr><tr><td><p>Ipiranga</p></td><td><p>411050</p></td><td><p>Paraná</p></td></tr><tr><td><p>Guapirama</p></td><td><p>410900</p></td><td><p>Paraná</p></td></tr><tr><td><p>Nossa Senhora das Graças</p></td><td><p>411640</p></td><td><p>Paraná</p></td></tr><tr><td><p>Paranapoema</p></td><td><p>411830</p></td><td><p>Paraná</p></td></tr><tr><td><p>Santa Amélia</p></td><td><p>412310</p></td><td><p>Paraná</p></td></tr><tr><td><p>Tibagi</p></td><td><p>412750</p></td><td><p>Paraná</p></td></tr><tr><td><p>Cerro Negro</p></td><td><p>420417</p></td><td><p>Santa Catarina</p></td></tr><tr><td><p>Timbé do Sul</p></td><td><p>421810</p></td><td><p>Santa Catarina</p></td></tr><tr><td><p>Vidal Ramos</p></td><td><p>421920</p></td><td><p>Santa Catarina</p></td></tr></table>
+| Anexo I - Municípios Bloqueados |  |  |
+| --- | --- | --- |
+| Município | Código IBGE | UF |
+| Morro Cabeça no Tempo | 220665 | Piauí |
+| São João do Cariri | 251400 | Paraíba |
+| Senador Cortes | 316560 | Minas Gerais |
+| Morro do Pilar | 314370 | Minas Gerais |
+| Lamim | 313790 | Minas Gerais |
+| Douradoquara | 312350 | Minas Gerais |
+| Dores do Turvo | 312330 | Minas Gerais |
+| Ibitirama | 320255 | Espírito Santo |
+| Antonina | 410120 | Paraná |
+| Ipiranga | 411050 | Paraná |
+| Guapirama | 410900 | Paraná |
+| Nossa Senhora das Graças | 411640 | Paraná |
+| Paranapoema | 411830 | Paraná |
+| Santa Amélia | 412310 | Paraná |
+| Tibagi | 412750 | Paraná |
+| Cerro Negro | 420417 | Santa Catarina |
+| Timbé do Sul | 421810 | Santa Catarina |
+| Vidal Ramos | 421920 | Santa Catarina |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Anexo II - Municípios Desbloqueados</p></td></tr><tr><td><p>Município</p></td><td><p>Código IBGE</p></td><td><p>UF</p></td></tr><tr><td><p>Riacho de Santo Antonio</p></td><td><p>251278</p></td><td><p>Paraíba</p></td></tr><tr><td><p>Monte Formoso</p></td><td><p>314315</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Paineiras</p></td><td><p>314640</p></td><td><p>Minas Gerais</p></td></tr><tr><td><p>Paranacity</p></td><td><p>411810</p></td><td><p>Paraná</p></td></tr><tr><td><p>Jacuizinho</p></td><td><p>431087</p></td><td><p>Rio Grande do Sul</p></td></tr><tr><td><p>Manoel Viana</p></td><td><p>431175</p></td><td><p>Rio Grande do Sul</p></td></tr></table>
+| Anexo II - Municípios Desbloqueados |  |  |
+| --- | --- | --- |
+| Município | Código IBGE | UF |
+| Riacho de Santo Antonio | 251278 | Paraíba |
+| Monte Formoso | 314315 | Minas Gerais |
+| Paineiras | 314640 | Minas Gerais |
+| Paranacity | 411810 | Paraná |
+| Jacuizinho | 431087 | Rio Grande do Sul |
+| Manoel Viana | 431175 | Rio Grande do Sul |

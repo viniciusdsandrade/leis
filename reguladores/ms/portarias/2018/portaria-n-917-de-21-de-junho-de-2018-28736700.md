@@ -39,7 +39,15 @@ FÍGADO: 24.09
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 02 18 MG 06</p></td></tr><tr><td><p>II - denominação: Hospital Mater Dei S.A</p></td></tr><tr><td><p>III - CNPJ: 16.676.520/0001-59</p></td></tr><tr><td><p>IV - CNES: 0027995</p></td></tr><tr><td><p>V - endereço: Rua Mato Grosso, n° 1.100, Bairro: Santo Agostinho, Belo Horizonte/MG, CEP: 30.190-081.</p></td></tr></table>
+I - Nº do SNT: 2 02 18 MG 06
+
+II - denominação: Hospital Mater Dei S.A
+
+III - CNPJ: 16.676.520/0001-59
+
+IV - CNES: 0027995
+
+V - endereço: Rua Mato Grosso, n° 1.100, Bairro: Santo Agostinho, Belo Horizonte/MG, CEP: 30.190-081.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -47,7 +55,39 @@ FÍGADO: 24.09
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 18 MG 09</p></td></tr><tr><td><p>II - responsável técnico: Marcus Eduardo Valadares Meireles Martins da costa, cirurgião geral, CRM 18696;</p><p>III - membro: Marcelo Wagner Farah, cirurgião geral, CRM 24826;</p></td></tr><tr><td><p>IV - membro: Leonardo Soares Lopes, cirurgião geral, CRM 35332;</p><p>V - membro: Bruno Parreira de Melo, cirurgião geral, CRM 42772;</p></td></tr><tr><td><p>VI - membro: Henrique Camilo Martins da Costa, cirurgião geral, CRM 49817;</p><p>VII - membro: Cláudio Holanda Maciel, cirurgião geral, CRM 55247;</p></td></tr><tr><td><p>VIII - membro: Rafael Brandão Bittencourt, cirurgião geral, CRM 54152;</p></td></tr><tr><td><p>IX - membro: Diego Andrade Costa Mota, cirurgião geral, CRM 50374;</p><p>X - membro: Osvaldo Flávio de Melo Couto, hepatologista, CRM 33040;</p></td></tr><tr><td><p>XI - membro: Lincoln Antinossi Cordeiro da Mata, hepatologista, CRM 38215;</p><p>XII - membro: Leandro Ribeiro de Carvalho e Fonseca, hepatologista, CRM 30693;</p></td></tr><tr><td><p>XIII - membro: Anselmo Dornas Moura, intensivista, CRM 21499;</p><p>XIV - membro: Euler Pace Lasmar, nefrologista, CRM 4900;</p><p>XV - membro: Renato Hebert Guimarães Silva, anestesiologista, CRM 27149;</p></td></tr><tr><td><p>XVI - membro: André Luiz dos Santos Barra, anestesiologista, CRM 42294;</p><p>XVII - membro: Júnio Rios Melo, anestesiologista, CRM 35791.</p></td></tr></table>
+I - Nº do SNT 1 02 18 MG 09
+
+II - responsável técnico: Marcus Eduardo Valadares Meireles Martins da costa, cirurgião geral, CRM 18696;
+
+III - membro: Marcelo Wagner Farah, cirurgião geral, CRM 24826;
+
+IV - membro: Leonardo Soares Lopes, cirurgião geral, CRM 35332;
+
+V - membro: Bruno Parreira de Melo, cirurgião geral, CRM 42772;
+
+VI - membro: Henrique Camilo Martins da Costa, cirurgião geral, CRM 49817;
+
+VII - membro: Cláudio Holanda Maciel, cirurgião geral, CRM 55247;
+
+VIII - membro: Rafael Brandão Bittencourt, cirurgião geral, CRM 54152;
+
+IX - membro: Diego Andrade Costa Mota, cirurgião geral, CRM 50374;
+
+X - membro: Osvaldo Flávio de Melo Couto, hepatologista, CRM 33040;
+
+XI - membro: Lincoln Antinossi Cordeiro da Mata, hepatologista, CRM 38215;
+
+XII - membro: Leandro Ribeiro de Carvalho e Fonseca, hepatologista, CRM 30693;
+
+XIII - membro: Anselmo Dornas Moura, intensivista, CRM 21499;
+
+XIV - membro: Euler Pace Lasmar, nefrologista, CRM 4900;
+
+XV - membro: Renato Hebert Guimarães Silva, anestesiologista, CRM 27149;
+
+XVI - membro: André Luiz dos Santos Barra, anestesiologista, CRM 42294;
+
+XVII - membro: Júnio Rios Melo, anestesiologista, CRM 35791.
 
 **Art. 3°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de um ano a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

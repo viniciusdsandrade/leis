@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46394/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46394/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46394"
-sha256_texto: "fa58685ae2c5db9dc344a644e49a5d03c4eeb0624573fab80eb38c26cb1635b7"
+sha256_texto: "52c3d4dee67bbeb553992b5cc06aff5d43ae89b4274c204a49c0521950f610f3"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 51, de 26 de setembro de 2013
@@ -27,7 +27,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em vista a
 
 Parágrafo Único. A exclusão de que trata este artigo produzirá efeitos a partir do mês seguinte à ciência deste ato, de acordo com § 2º, art.5º da Lei 9964/2000.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DATA DE EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>55.977.409/0001-54 </p>    </td>    <td>    <p>CALÇADOS ROSIFINI LTDA -ME </p>    </td>    <td>    <p>12915.000639/2011-22 </p>    </td>    <td>    <p>Parágrafo Único </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 55.977.409/0001-54 | CALÇADOS ROSIFINI LTDA -ME | 12915.000639/2011-22 | Parágrafo Único |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

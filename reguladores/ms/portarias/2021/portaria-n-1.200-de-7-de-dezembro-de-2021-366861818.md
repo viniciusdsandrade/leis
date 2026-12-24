@@ -33,7 +33,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitado, como Unidade de Assistência de Alta Complexidade em Oncologia (UNACON), com Serviço de Radioterapia, Código 17.07, o estabelecimento de saúde a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314800</p></td>      <td rowspan="1" colspan="1"><p>PATOS DE MINAS</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL SÃO LUCAS/HOSPITAL SÃO LUCAS LTDA</p></td>      <td rowspan="1" colspan="1"><p>2196972</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>23.347.958/0001-59</p></td>      <td rowspan="1" colspan="1"><p>UNACON COM SERVIÇO DE RADIOTERAPIA</p></td>      <td rowspan="1" colspan="1"><p>17.07</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | RAZÃO SOCIAL/NOME FANTASIA | CNES | GESTÃO | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 314800 | PATOS DE MINAS | HOSPITAL SÃO LUCAS/HOSPITAL SÃO LUCAS LTDA | 2196972 | MUNICIPAL | 23.347.958/0001-59 | UNACON COM SERVIÇO DE RADIOTERAPIA | 17.07 |
 
 **Art. 2º** Fica excluído o código de habilitação 17.07 -UNACON com Serviço de Radioterapia do Hospital São Lucas.
 

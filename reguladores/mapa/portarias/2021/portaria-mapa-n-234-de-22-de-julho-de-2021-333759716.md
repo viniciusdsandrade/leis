@@ -55,7 +55,8 @@ Os condutores se obrigam a observar as normas do Código Nacional de Trânsito e
 
 Esta autorização será válida durante a vigência da Carteira Nacional de Habilitação (CNH) do respectivo servidor indicado no Anexo deste documento, devendo o setor de transporte ou unidade equivalente verificar a validade do documento antes da entrega do veículo oficial ao condutor.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME COMPLETO</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE DE EXERCÍCIO</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA SIAPE</p></td>      <td rowspan="1" colspan="1"><p>Nº CNH</p></td>      <td rowspan="1" colspan="1"><p>CATEGORIA</p></td>      <td rowspan="1" colspan="1"><p>VALIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| NOME COMPLETO | CARGO/ FUNÇÃO | UNIDADE DE EXERCÍCIO | MATRÍCULA SIAPE | Nº CNH | CATEGORIA | VALIDADE |
+| --- | --- | --- | --- | --- | --- | --- |
 
 (NOME DO TITULAR DA UNIDADE DELEGADA)
 

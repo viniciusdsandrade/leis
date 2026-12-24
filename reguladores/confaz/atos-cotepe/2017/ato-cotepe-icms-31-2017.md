@@ -27,7 +27,14 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 “
 
-<table><tbody><tr><td colspan="2"> <p>CALENDÁRIO 2017</p> </td> </tr><tr><td> <p>Contribuintes a que se refere o §2º da Cláusula Oitava</p> </td> <td> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>NOV </p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível de contribuinte substituído</p> </td> <td> <p>3 </p> </td> </tr><tr><td> <p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p> </td> <td> <p>6 </p> </td> </tr><tr><td> <p>Refinarias</p> </td> <td> <p>Até dia 13 </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">CALENDÁRIO 2017</td></tr>
+<tr><td>Contribuintes a que se refere o §2º da Cláusula Oitava</td><td>MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>NOV</td></tr>
+<tr><td>Distribuidores que adquiriram combustível de contribuinte substituído</td><td>3</td></tr>
+<tr><td>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</td><td>6</td></tr>
+<tr><td>Refinarias</td><td>Até dia 13</td></tr>
+</table>
 
 ”.
 

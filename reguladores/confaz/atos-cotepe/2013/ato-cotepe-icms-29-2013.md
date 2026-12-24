@@ -34,4 +34,6 @@ MANUEL DOS ANJOS MARQUES TEIXEIRA
 
 ANEXO ÚNICO
 
-<table><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>       NOME      </p>     </td>     <td>      <p>       CNPJ      </p>     </td>    </tr><tr><td>      <p>       01      </p>     </td>     <td>      <p>       SA GL Events Services      </p>     </td>     <td>      <p>       18.199.510/0001-03      </p>     </td>    </tr></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 01 | SA GL Events Services | 18.199.510/0001-03 |

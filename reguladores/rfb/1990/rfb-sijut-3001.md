@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3001/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3001/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3001"
-sha256_texto: "8809634928e8f543666321b277647ff45f558f0d84cfa66a95c6cc6ada67d4a7"
+sha256_texto: "ecf4e1d330707032a3f7614e6d6aa03db2f8911c5e1c7196ab784317dd3dba72"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 183, de 5 de outubro de 1990
@@ -27,6 +27,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 02 a 09 de outubro de 1990 é o seguinte:
 
-<table>  	<col>  	<col>  	<tr>  		<td><p>  			DIA</p>  		</td>  		<td><p>  			VALOR  			(Cr$)</p>  		</td>  	</tr>  	<tr>  		<td><p>  			02/10/90</p>  		</td>  		<td><p>  			67,0072</p>  		</td>  	</tr>  	<tr>  		<td><p>  			03/10/90</p>  		</td>  		<td><p>  			67,3698</p>  		</td>  	</tr>  	<tr>  		<td><p>  			04/10/90</p>  		</td>  		<td><p>  			67,3698</p>  		</td>  	</tr>  	<tr>  		<td><p>  			05/10/90</p>  		</td>  		<td><p>  			67,7343</p>  		</td>  	</tr>  	<tr>  		<td><p>  			06/10/90</p>  		</td>  		<td><p>  			68.1008</p>  		</td>  	</tr>  	<tr>  		<td><p>  			07/10/90</p>  		</td>  		<td><p>  			68.1008</p>  		</td>  	</tr>  	<tr>  		<td><p>  			08/10/90</p>  		</td>  		<td><p>  			68.1008</p>  		</td>  	</tr>  	<tr>  		<td><p>  			09/10/90</p>  		</td>  		<td><p>  			68.1008</p>  		</td>  	</tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 02/10/90 | 67,0072 |
+| 03/10/90 | 67,3698 |
+| 04/10/90 | 67,3698 |
+| 05/10/90 | 67,7343 |
+| 06/10/90 | 68.1008 |
+| 07/10/90 | 68.1008 |
+| 08/10/90 | 68.1008 |
+| 09/10/90 | 68.1008 |
 
 SANDRO MARTINS SILVA

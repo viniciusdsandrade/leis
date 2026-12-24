@@ -27,4 +27,14 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alessandra Collares Brinhol</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>17829</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caroline Fernandes Possebon</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>18695</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dienifer dos Santos Rodrigues</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>18402</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Everton André Janke</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>18244</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luiz Henrique Camargo Francisquet</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>17961</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mônica Seidel Coitinho da Silva</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>18436</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nara da Rosa Pegoraro</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>17656</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rayan Montagna</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>18311</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sabrina Lopes Mota</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>10857</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| Alessandra Collares Brinhol | 17829 | RS |
+| Caroline Fernandes Possebon | 18695 | RS |
+| Dienifer dos Santos Rodrigues | 18402 | RS |
+| Everton André Janke | 18244 | RS |
+| Luiz Henrique Camargo Francisquet | 17961 | RS |
+| Mônica Seidel Coitinho da Silva | 18436 | RS |
+| Nara da Rosa Pegoraro | 17656 | RS |
+| Rayan Montagna | 18311 | RS |
+| Sabrina Lopes Mota | 10857 | RS |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3777/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3777/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3777"
-sha256_texto: "06dc87a05074006cc93c5542222078ae9eabb94dae5eae9314ea9117754e5ed9"
+sha256_texto: "ef590c77e1631ca45144a89065fbe903639dd887847865dd1119cd8b16457e9b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 14, de 2 de agosto de 2010
@@ -29,4 +29,90 @@ JOSÉ BARROSO TOSTES NETO
 
 ANEXO ÚNICO
 
-<table>  	<tr>  		<td>  			<p>Nome  			do veículo: JINBEI<br>Versão: TOPIC SL<br>Capacidade  			de transporte: 13 (treze) pessoas sentadas, incluindo o  			condutor<br>Tipo de Ignição: por  			centelha<br>Cilindradas: 1977 cm³ Marca: Jinbei<br>Fabricante:  			Jinbei Automobile Company Limited<br>Ano/modelo: 2010/2011</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do veículo: JINBEI<br>Versão: GRAN TOPIC  			VAN<br>Capacidade de transporte: 13 (treze) pessoas sentadas,  			incluindo o condutor<br>Tipo de Ignição: por  			centelha<br>Cilindradas: 1977 cm³<br>Marca: Jinbei  			Fabricante: Jinbei Automobile Company Limited<br>Ano/modelo:  			2010/2011</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do veículo: JINBEI<br>Versão: TOPIC L<br>Capacidade  			de transporte: 13 (treze) pessoas sentadas, incluindo o  			condutor<br>Tipo de Ignição: por  			centelha<br>Cilindradas: 1977 cm³ Marca: Jinbei<br>Fabricante:  			Jinbei Automobile Company Limited<br>Ano/modelo: 2010/2010</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do veículo: JINBEI<br>Versão: TOPIC L<br>Capacidade  			de transporte: 13 (treze) pessoas sentadas, incluindo o  			condutor<br>Tipo de Ignição: por  			centelha<br>Cilindradas: 1977 cm³ Marca: Jinbei<br>Fabricante:  			Jinbei Automobile Company Limited<br>Ano/modelo: 2010/2011</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do veículo: JINBEI<br>Versão: TOPIC SL<br>Capacidade  			de transporte: 13 (treze) pessoas sentadas, incluindo o  			condutor<br>Tipo de Ignição: por  			centelha<br>Cilindradas: 1977 cm³ <br>Marca:  			Jinbei<br>Fabricante: Jinbei Automobile Company  			Limited<br>Ano/modelo: 2010/2010</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do veículo: JINBEI<br>Versão: GRAN TOPIC  			VAN<br>Capacidade de transporte: 13 (treze) pessoas sentadas,  			incluindo o condutor<br>Tipo de Ignição: por  			centelha<br>Cilindradas: 1977 cm³<br>Marca:  			Jinbei<br>Fabricante: Jinbei Automobile Company  			Limited<br>Ano/modelo: 2010/2010</p>  		</td>  	</tr>  </table>
+Nome do veículo: JINBEI
+
+Versão: TOPIC SL
+
+Capacidade de transporte: 13 (treze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por centelha
+
+Cilindradas: 1977 cm³ Marca: Jinbei
+
+Fabricante: Jinbei Automobile Company Limited
+
+Ano/modelo: 2010/2011
+
+Nome do veículo: JINBEI
+
+Versão: GRAN TOPIC VAN
+
+Capacidade de transporte: 13 (treze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por centelha
+
+Cilindradas: 1977 cm³
+
+Marca: Jinbei Fabricante: Jinbei Automobile Company Limited
+
+Ano/modelo: 2010/2011
+
+Nome do veículo: JINBEI
+
+Versão: TOPIC L
+
+Capacidade de transporte: 13 (treze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por centelha
+
+Cilindradas: 1977 cm³ Marca: Jinbei
+
+Fabricante: Jinbei Automobile Company Limited
+
+Ano/modelo: 2010/2010
+
+Nome do veículo: JINBEI
+
+Versão: TOPIC L
+
+Capacidade de transporte: 13 (treze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por centelha
+
+Cilindradas: 1977 cm³ Marca: Jinbei
+
+Fabricante: Jinbei Automobile Company Limited
+
+Ano/modelo: 2010/2011
+
+Nome do veículo: JINBEI
+
+Versão: TOPIC SL
+
+Capacidade de transporte: 13 (treze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por centelha
+
+Cilindradas: 1977 cm³
+
+Marca: Jinbei
+
+Fabricante: Jinbei Automobile Company Limited
+
+Ano/modelo: 2010/2010
+
+Nome do veículo: JINBEI
+
+Versão: GRAN TOPIC VAN
+
+Capacidade de transporte: 13 (treze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por centelha
+
+Cilindradas: 1977 cm³
+
+Marca: Jinbei
+
+Fabricante: Jinbei Automobile Company Limited
+
+Ano/modelo: 2010/2010

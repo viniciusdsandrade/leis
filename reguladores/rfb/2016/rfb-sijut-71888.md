@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71888/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71888/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71888"
-sha256_texto: "2ecbf9c51f13bd5625be00683503043943f65ec2d713aad31b6b22484d37c72a"
+sha256_texto: "50ecd1ce800416d5ab83d81e04ce6cb666cbb51683e0c1b82b6b0d6d22215fbd"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 20, de 29 de fevereiro de 2016
@@ -25,7 +25,23 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art. 1°- Habilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações nos exatos termos da Portaria SPDE MME nº 289, de 02 de setembro de 2015, publicada no D.O.U de 03 de setembro de 2015.
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			USINA DE ENERGIA EOLICA CUTIA S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			21.917.808/0001-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:  			51.233.22781/75</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENQUADRAMENTO  			AO REIDI: Portaria SPDE/MME Nº 289, de 02 de setembro de  			2015, publicada no DOU de 03 de setembro de 2015.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NOME  			DO PROJETO:  EOL DREEN CUTIA  Central Geradora Eólica  			denominada EOL Dreen Cutia, compreendendo: I – quatorze  			Unidades Geradoras de 1.800 kW, totalizando 25.200 kW de  			capacidade instalada; e</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>II  			– Sistema de Transmissão de Interesse Restrito  			constituído de uma Subestação Elevadora do  			tipo convencional com Barramento Simples, composta por um  			Transformador 34,5/138 kV-27 MVA, duas Entradas de Linha na Tensão  			34,5 kV com Disjuntores em Cubículo e uma Saída de  			Linha 138kV com Disjuntor e uma Linha de Transmissão em 138  			kV, Circuito Simples com cerca de vinte e sete quilômetros  			de extensão,  conectando a Subestação  			Elevadora ao Barramento da ICG João Câmara II, de  			propriedade da Companhia Hidroelétrica do São  			Francisco – CHESF     			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ATO  			AUTORIZATIVO:  Resolução Autorizativa Aneel nº  			3.258, de 13 de dezembro de 2011, e transferida pela Resolução  			Aturoizativa Aneel nº 5.259, de 09 de junho de 2015.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: 01/01/2015 a 30/09/2017  			conforme anexo da Portaria SPDE/MME 289/2015.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA: Energia Elétrica.</p>  		</td>  	</tr>  </table>
+EMPRESA: USINA DE ENERGIA EOLICA CUTIA S/A
+
+CNPJ: 21.917.808/0001-08
+
+CEI: 51.233.22781/75
+
+ENQUADRAMENTO AO REIDI: Portaria SPDE/MME Nº 289, de 02 de setembro de 2015, publicada no DOU de 03 de setembro de 2015.
+
+NOME DO PROJETO: EOL DREEN CUTIA Central Geradora Eólica denominada EOL Dreen Cutia, compreendendo: I – quatorze Unidades Geradoras de 1.800 kW, totalizando 25.200 kW de capacidade instalada; e
+
+II – Sistema de Transmissão de Interesse Restrito constituído de uma Subestação Elevadora do tipo convencional com Barramento Simples, composta por um Transformador 34,5/138 kV-27 MVA, duas Entradas de Linha na Tensão 34,5 kV com Disjuntores em Cubículo e uma Saída de Linha 138kV com Disjuntor e uma Linha de Transmissão em 138 kV, Circuito Simples com cerca de vinte e sete quilômetros de extensão, conectando a Subestação Elevadora ao Barramento da ICG João Câmara II, de propriedade da Companhia Hidroelétrica do São Francisco – CHESF
+
+ATO AUTORIZATIVO: Resolução Autorizativa Aneel nº 3.258, de 13 de dezembro de 2011, e transferida pela Resolução Aturoizativa Aneel nº 5.259, de 09 de junho de 2015.
+
+PRAZO ESTIMADO DE EXECUÇÃO: 01/01/2015 a 30/09/2017 conforme anexo da Portaria SPDE/MME 289/2015.
+
+SETOR DE INFRAESTRUTURA: Energia Elétrica.
 
 **Art. 2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

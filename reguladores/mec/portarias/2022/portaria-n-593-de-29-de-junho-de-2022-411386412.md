@@ -23,7 +23,12 @@ O SECRETÁRIO DE EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA SUBSTITUTO DO MINISTÉRI
 
 **Art. 1º** Estabelecer o valor a ser empenhado e transferido pelo Fundo Nacional de Desenvolvimento da Educação - FNDE, conforme quadro abaixo, à instituição que teve sua proposta aprovada no âmbito da Linha de Fomento da Bolsa-Formação 2021 - Qualifica Mais Emprega Mais (Mapa de Demandas). O valor a ser repassado é referente à execução da oferta de cursos de qualificação profissional na ação da Bolsa-Formação, prevista na Lei nº 12.513, de 26 de outubro de 2011:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>Secretaria de Estado da Ciência, Tecnologia, Inovação, Educação Profissional e Desenvolvimento Econômico</p></td>      <td rowspan="1" colspan="1"><p>06.656.711/0001-03</p></td>      <td rowspan="1" colspan="1"><p>23000.025607/2021-31</p></td>      <td rowspan="1" colspan="1"><p>452.382,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>452.382,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>Instituição</td><td>CNPJ</td><td>Processo</td><td>Total</td></tr>
+<tr><td>ES</td><td>Secretaria de Estado da Ciência, Tecnologia, Inovação, Educação Profissional e Desenvolvimento Econômico</td><td>06.656.711/0001-03</td><td>23000.025607/2021-31</td><td>452.382,00</td></tr>
+<tr><td colspan="4">Total</td><td>452.382,00</td></tr>
+</table>
 
 **Art. 2º** O empenho e a transferência de que se tratam o art. 1º desta Portaria deverão ser emitidos à conta da Classificação Funcional Programática: 12.363.5012.21B4.26298.0001 - Apoio à Formação Profissional e Tecnológica - Plano Interno LFP06P1901N Novos Caminhos - Vagas - transferência estados e municípios, Plano Orçamentário 0002.
 

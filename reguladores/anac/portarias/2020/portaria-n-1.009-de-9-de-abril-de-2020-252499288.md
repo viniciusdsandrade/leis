@@ -27,4 +27,15 @@ ROBERTO DA ROSA COSTA
 
 ## ANEXO I — ANEXO À PORTARIA Nº 2.325/SAS, DE 31 DE JULHO DE 2019
 
-<table><tr></tr><tr><td><p>Calendário de Atividades</p><p>Aeroportos Coordenados e de Interesse</p><p>Resolução no338/2014</p></td><td><p>Inverno 2020</p><p>W20</p></td></tr><tr><td><p>Divulgação da Declaração de Capacidade</p></td><td><p>13/04/2020</p></td></tr><tr><td><p>Divulgação da Lista de Histórico (SHL)</p></td><td><p>20/04/2020</p></td></tr><tr><td><p>Limite para Validação dos Históricos de Slot (AHD)</p></td><td><p>07/05/2020</p></td></tr><tr><td><p>Limite para a Submissão Inicial (ISD)</p></td><td><p>14/05/2020</p></td></tr><tr><td><p>Divulgação da Alocação Inicial (SAL)</p></td><td><p>04/06/2020</p></td></tr><tr><td><p>Conferência Internacional de Slot (SC)</p></td><td><p>SC146 Cancelada</p></td></tr><tr><td><p>Limite para Devolução de Slot (SRD)</p></td><td><p>15/08/2020</p></td></tr><tr><td><p>Conferência Nacional de Slot (SCB)</p></td><td><p>19/08/2020 a 21/08/2020</p></td></tr><tr><td><p>Divulgação da Base de Referência (BDR)</p></td><td><p>31/08/2020</p></td></tr><tr><td><p>Vigência da Temporada</p></td><td><p>25/10/2020 a 27/03/2021</p></td></tr></table>
+| Calendário de Atividades<br>Aeroportos Coordenados e de Interesse<br>Resolução no338/2014 | Inverno 2020<br>W20 |
+| --- | --- |
+| Divulgação da Declaração de Capacidade | 13/04/2020 |
+| Divulgação da Lista de Histórico (SHL) | 20/04/2020 |
+| Limite para Validação dos Históricos de Slot (AHD) | 07/05/2020 |
+| Limite para a Submissão Inicial (ISD) | 14/05/2020 |
+| Divulgação da Alocação Inicial (SAL) | 04/06/2020 |
+| Conferência Internacional de Slot (SC) | SC146 Cancelada |
+| Limite para Devolução de Slot (SRD) | 15/08/2020 |
+| Conferência Nacional de Slot (SCB) | 19/08/2020 a 21/08/2020 |
+| Divulgação da Base de Referência (BDR) | 31/08/2020 |
+| Vigência da Temporada | 25/10/2020 a 27/03/2021 |

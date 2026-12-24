@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64890/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64890/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64890"
-sha256_texto: "abf33201f5581193e23642b2a6bc14cacd72caa65a6ddbeb1cfb754b222b3245"
+sha256_texto: "6287bb27f9b08e31e6b68ea43c111913a6f355641c554afaeec001e599d65e38"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 91, de 5 de junho de 2015
@@ -41,4 +41,9 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.560.074/0001-08</p>  		</td>  		<td>  			<p>VINHO  			TINTO DE MESA BORDO SUAVE - POSITANO - PRODUTOS CARRETEIRO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.530.728/0001-49</p>  		</td>  		<td>  			<p>CARVALHEIRA  			GRÃO FINO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.930.072/0002-97</p>  		</td>  		<td>  			<p>TEACHER'S  			HIGHLAND CREAM</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.30.20</p>  		</td>  		<td>  			<p>T</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.930.072/0002-97</p>  		</td>  		<td>  			<p>TEACHER'S  			HIGHLAND CREAM</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.30.20</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 02.560.074/0001-08 | VINHO TINTO DE MESA BORDO SUAVE - POSITANO - PRODUTOS CARRETEIRO | De 671ml até 1000ml | 2204.21.00 | D |
+| 05.530.728/0001-49 | CARVALHEIRA GRÃO FINO | De 376ml até 670ml | 2208.40.00 | N |
+| 50.930.072/0002-97 | TEACHER'S HIGHLAND CREAM | De 671ml até 1000ml | 2208.30.20 | T |
+| 50.930.072/0002-97 | TEACHER'S HIGHLAND CREAM | De 181ml até 375ml | 2208.30.20 | N |

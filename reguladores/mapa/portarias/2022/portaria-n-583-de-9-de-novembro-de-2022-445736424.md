@@ -23,7 +23,9 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 ANIMAIS AQUÁTICOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº da CDA - Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1240 - SP</p></td>      <td rowspan="1" colspan="1"><p>Daniel de Oliveira Abreu</p></td>      <td rowspan="1" colspan="1"><p>19.730</p></td>      <td rowspan="1" colspan="1"><p>SAA-PRC-2022/11032 - Jales</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº | Nº da CDA - Regional |
+| --- | --- | --- | --- |
+| 1240 - SP | Daniel de Oliveira Abreu | 19.730 | SAA-PRC-2022/11032 - Jales |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2023 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

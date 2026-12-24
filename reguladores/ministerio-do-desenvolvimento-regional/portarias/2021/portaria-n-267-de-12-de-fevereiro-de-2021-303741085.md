@@ -37,4 +37,6 @@ ROGÉRIO MARINHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vespasiano</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>1401.2.2212/2017</p></td>      <td rowspan="1" colspan="1"><p>Obras de Qualificação Viária</p></td>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal (CAIXA)</p></td>      <td rowspan="1" colspan="1"><p>16.705.750,00</p></td>     </tr>    </tbody>   </table>
+| Município | UF | Protocolo | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- |
+| Vespasiano | MG | 1401.2.2212/2017 | Obras de Qualificação Viária | Caixa Econômica Federal (CAIXA) | 16.705.750,00 |

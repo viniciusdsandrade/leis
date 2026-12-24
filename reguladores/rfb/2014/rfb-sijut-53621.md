@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53621/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53621/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53621"
-sha256_texto: "9da3cf4a8a58024282865bf03cd0465ceb08f1d7e6ba091882b686b0f9604ea2"
+sha256_texto: "9127f3fda041133340862d540d30162c8d67f8adfbcf1a4b04c375a57265085d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 153, de 24 de junho de 2014
@@ -31,7 +31,12 @@ DATA INÍCIO VIGÊNCIA: 05/05/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GILLES  			LEONARD TONOLI</p>  		</td>  		<td>  			<p>062.642.937-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ISABEL  			MARIA FRANCO FERNANDES</p>  		</td>  		<td>  			<p>062.642.897-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BLANDINE  			THERESE EDITH FRANCE LASSAU</p>  		</td>  		<td>  			<p>062.642.917-06</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MICA  			JANE WONG</p>  		</td>  		<td>  			<p>062.643.177-80</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| GILLES LEONARD TONOLI | 062.642.937-41 |
+| ISABEL MARIA FRANCO FERNANDES | 062.642.897-10 |
+| BLANDINE THERESE EDITH FRANCE LASSAU | 062.642.917-06 |
+| MICA JANE WONG | 062.643.177-80 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

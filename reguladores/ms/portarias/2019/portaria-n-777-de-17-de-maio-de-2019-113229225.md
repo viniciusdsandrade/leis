@@ -47,4 +47,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Nº de leitos qualificados cancelados</p></td><td><p>Portaria PAR-RC (leitos GAR)</p></td><td><p>Valor anual repassado</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>SP</p></td><td><p>Santa Casa de Santo Amaro</p></td><td><p>2075962</p></td><td><p>M</p></td><td><p>07</p></td><td><p>1.668, de 5 de agosto de 2014</p></td><td><p>R$ 477.785,00</p></td></tr></table>
+| UF | IBGE | Município | Estabelecimento | CNES | Gestão | Nº de leitos qualificados cancelados | Portaria PAR-RC (leitos GAR) | Valor anual repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 355030 | SP | Santa Casa de Santo Amaro | 2075962 | M | 07 | 1.668, de 5 de agosto de 2014 | R$ 477.785,00 |

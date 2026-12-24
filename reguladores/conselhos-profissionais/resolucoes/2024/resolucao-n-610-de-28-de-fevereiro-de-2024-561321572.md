@@ -31,13 +31,30 @@ CONSIDERANDO o parecer favorável da Câmara de Controle Interno do CRCSE de nº
 
 SUPLEMENTA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.026</p></td>      <td rowspan="1" colspan="1"><p>Locação de Bens Móveis, Máquina e Equipamentos</p></td>      <td rowspan="1" colspan="1"><p>37.677,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.002</p></td>      <td rowspan="1" colspan="1"><p>Diárias-Conselheiros</p></td>      <td rowspan="1" colspan="1"><p>6.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>INVESTIMENTOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>Reformas</p></td>      <td rowspan="1" colspan="1"><p>258.618,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.002</p></td>      <td rowspan="1" colspan="1"><p>Máqunas Equipamentos</p></td>      <td rowspan="1" colspan="1"><p>54.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>256.296,11</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>6.3.1</td><td>DESPESAS CORRENTES</td><td></td></tr>
+<tr><td>6.3.1.3</td><td>USO DE BENS E SERVIÇOS</td><td></td></tr>
+<tr><td>6.3.1.3.02</td><td>SERVIÇOS</td><td></td></tr>
+<tr><td>6.3.1.3.02.01.026</td><td>Locação de Bens Móveis, Máquina e Equipamentos</td><td>37.677,13</td></tr>
+<tr><td>6.3.1.3.02.03.002</td><td>Diárias-Conselheiros</td><td>6.000,00</td></tr>
+<tr><td>6.3.2</td><td>DESPESAS DE CAPITAL</td><td></td></tr>
+<tr><td>6.3.2.1</td><td>INVESTIMENTOS</td><td></td></tr>
+<tr><td>6.3.2.1.01.01.002</td><td>Reformas</td><td>258.618,98</td></tr>
+<tr><td>6.3.2.1.03.01.002</td><td>Máqunas Equipamentos</td><td>54.000,00</td></tr>
+<tr><td colspan="2">TOTAL</td><td>256.296,11</td></tr>
+</table>
 
 **Art. 2°** - Os recursos utilizados para a cobertura do Crédito Adicional Especial e Suplementar serão oriundos do Superávit Financeiro de exercícios anteriores, conforme especificado abaixo:
 
 ANULA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3</p></td>      <td rowspan="1" colspan="1"><p>PREVISÃO ADICIONAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Superávit Financeiro</p></td>      <td rowspan="1" colspan="1"><p>356.296,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>356.296,11</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>6.2.3</td><td>PREVISÃO ADICIONAL</td><td></td></tr>
+<tr><td>6.2.3.1.01.01.001</td><td>Superávit Financeiro</td><td>356.296,11</td></tr>
+<tr><td colspan="2">TOTAL</td><td>356.296,11</td></tr>
+</table>
 
 **Art. 3°** - Esta Resolução terá vigência a partir desta data.
 

@@ -29,7 +29,26 @@ Considerando a avaliação técnica do Departamento de Gestão e Incorporação 
 
 **Art. 1º** Fica incluído, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o procedimento relacionado a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCEDIMENTO:</p></td>      <td rowspan="1" colspan="1"><p>02.02.03.131-4 - DOSAGEM DE ANTICORPO ANTI-ACHR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>CONSISTE NA APLICAÇÃO DE TÉCNICAS LABORATORIAIS A FIM DE DOSAR OS NÍVEIS DE ANTICORPO ANTIRRECEPTOR DE ACETILCOLINA (ANTI-ACHR) PARA DIAGNOSTICAR A MIASTENIA GRAVIS.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento:</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial; 02 - Hospitalar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Média Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>04 - Fundo de Ações Estratégicas e Compensações (FAEC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sub-Tipo de Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>0077 - Exames Sorológicos e Imunológicos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>02 - BPA (Individualizado); 04 - AIH (Proc. Especial)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Ambulatorial:</p></td>      <td rowspan="1" colspan="1"><p>R$ 86,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Total Ambulatorial:</p></td>      <td rowspan="1" colspan="1"><p>R$ 86,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Hospitalar:</p></td>      <td rowspan="1" colspan="1"><p>R$ 86,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Profissional:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Total Hospitalar:</p></td>      <td rowspan="1" colspan="1"><p>R$ 86,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO:</p></td>      <td rowspan="1" colspan="1"><p>221105 - Biólogo</p><p>221205 - Biomédico</p><p>223415 - Farmacêutico analista clínico</p><p>225335 - Médico patologista clínico / medicina laboratorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Classificação:</p></td>      <td rowspan="1" colspan="1"><p>145/003 - Exames sorológicos e imunológicos (Serviço de Diagnóstico por Laboratório Clínico)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renases:</p></td>      <td rowspan="1" colspan="1"><p>092 - Exames Complementares de Diagnóstico: Exames Sorológicos e Imunológicos</p></td>     </tr>    </tbody>   </table>
+| PROCEDIMENTO: | 02.02.03.131-4 - DOSAGEM DE ANTICORPO ANTI-ACHR |
+| --- | --- |
+| Descrição: | CONSISTE NA APLICAÇÃO DE TÉCNICAS LABORATORIAIS A FIM DE DOSAR OS NÍVEIS DE ANTICORPO ANTIRRECEPTOR DE ACETILCOLINA (ANTI-ACHR) PARA DIAGNOSTICAR A MIASTENIA GRAVIS. |
+| Modalidade de Atendimento: | 01 - Ambulatorial; 02 - Hospitalar |
+| Complexidade: | Média Complexidade |
+| Financiamento: | 04 - Fundo de Ações Estratégicas e Compensações (FAEC) |
+| Sub-Tipo de Financiamento: | 0077 - Exames Sorológicos e Imunológicos |
+| Instrumento de Registro: | 02 - BPA (Individualizado); 04 - AIH (Proc. Especial) |
+| Sexo: | Ambos |
+| Quantidade Máxima: | 1 |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Valor Serviço Ambulatorial: | R$ 86,20 |
+| Valor Total Ambulatorial: | R$ 86,20 |
+| Valor Serviço Hospitalar: | R$ 86,20 |
+| Valor Serviço Profissional: | R$ 0,00 |
+| Valor Total Hospitalar: | R$ 86,20 |
+| CBO: | 221105 - Biólogo<br>221205 - Biomédico<br>223415 - Farmacêutico analista clínico<br>225335 - Médico patologista clínico / medicina laboratorial |
+| Serviço Classificação: | 145/003 - Exames sorológicos e imunológicos (Serviço de Diagnóstico por Laboratório Clínico) |
+| Renases: | 092 - Exames Complementares de Diagnóstico: Exames Sorológicos e Imunológicos |
 
 **§ 1º** O procedimento de que trata o caput será financiado por meio do Fundo de Ações Estratégicas e Compensação (FAEC), por um período de 6 (seis) meses para a formação de série histórica necessária à sua incorporação ao Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC), de Estados, Municípios e do Distrito Federal.
 

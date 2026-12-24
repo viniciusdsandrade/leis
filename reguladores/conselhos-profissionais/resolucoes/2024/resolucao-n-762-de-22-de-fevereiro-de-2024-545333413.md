@@ -73,7 +73,13 @@ II - Pagamento regular das parcelas do crédito apurado e consolidado no respect
 
 **Art. 7º** - Os créditos fiscais apurados e não-pagos, objeto de adesão ao PRF/CFF/CRF serão parcelados em até 36 (trinta e seis) parcelas mensais e sucessivas, vencíveis no último dia útil de cada mês, pagos com redução progressiva sobre multa e juros de acordo com o número de parcelas na seguinte proporção:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de parcelas</p></td>      <td rowspan="1" colspan="1"><p>Desconto Multa</p></td>      <td rowspan="1" colspan="1"><p>Desconto Juros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cota Única</p></td>      <td rowspan="1" colspan="1"><p>99%</p></td>      <td rowspan="1" colspan="1"><p>99%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 a 9</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10 a 16</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17 a 24</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25 a 36</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>     </tr>    </tbody>   </table>
+| Quantidade de parcelas | Desconto Multa | Desconto Juros |
+| --- | --- | --- |
+| Cota Única | 99% | 99% |
+| 2 a 9 | 80% | 80% |
+| 10 a 16 | 60% | 60% |
+| 17 a 24 | 40% | 40% |
+| 25 a 36 | 20% | 20% |
 
 **Parágrafo único** - Após o vencimento incidirá sobre o valor da parcela multa de 2% (dois por cento), a SELIC - Taxa Referencial do Sistema Especial de Liquidação e Custódio, além do juro de mora de 1% (um por cento) ao mês.
 

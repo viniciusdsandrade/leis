@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43879/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43879/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43879"
-sha256_texto: "8c1a598f4ca08e05d217670a6f5d882d547b2da0eb1f4e58dd28d37f3e5964e1"
+sha256_texto: "9705eaee3f10c2eb2858f99c7a032e55750709db688b13b73e06a31a03ea10b5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 67, de 15 de julho de 2013
@@ -25,7 +25,14 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 22 e 39, inciso I da Instrução Normativa RFB nº 1.183, em virtude de não terem sido localizadas em seus respectivos domicílios tributários informados à Receita Federal do Brasil:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO </p>    </td>    <td>    <p>INSCRIÇÃO CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>12448.726642/2012-12 </p>    </td>    <td>    <p>40.432.155/0001-11 </p>    </td>    <td>    <p>G &amp; A SERVICE MACHINE    LTDA. </p>    </td>   </tr>   <tr>    <td>    <p>12448.731087/2012-32 </p>    </td>    <td>    <p>06.932.804/0001-05    </p>    </td>    <td>    <p>HAIR LARISSA MARTIN LTDA. - ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.734213/2012-19 </p>    </td>    <td>    <p>07.431.534/0001-11 </p>    </td>    <td>    <p>UNIVERSAL FORMATURAS LTDA. -    ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.734888/2012-50 </p>    </td>    <td>    <p>02.805.608/0001-19 </p>    </td>    <td>    <p>DYKAN COMERCIAL LTDA. </p>    </td>   </tr>   <tr>    <td>    <p>12448.737167/2012-00 </p>    </td>    <td>    <p>33.860.024/0001-70 </p>    </td>    <td>    <p>RESTAURANTE NOVO HAMBURGO    LTDA. </p>    </td>   </tr>   <tr>    <td>    <p>12448.737398/2012-13 </p>    </td>    <td>    <p>00.414.228/0001-28 </p>    </td>    <td>    <p>REM SISTEMS S/C LTDA. </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 12448.726642/2012-12 | 40.432.155/0001-11 | G &amp; A SERVICE MACHINE LTDA. |
+| 12448.731087/2012-32 | 06.932.804/0001-05 | HAIR LARISSA MARTIN LTDA. - ME |
+| 12448.734213/2012-19 | 07.431.534/0001-11 | UNIVERSAL FORMATURAS LTDA. - ME |
+| 12448.734888/2012-50 | 02.805.608/0001-19 | DYKAN COMERCIAL LTDA. |
+| 12448.737167/2012-00 | 33.860.024/0001-70 | RESTAURANTE NOVO HAMBURGO LTDA. |
+| 12448.737398/2012-13 | 00.414.228/0001-28 | REM SISTEMS S/C LTDA. |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

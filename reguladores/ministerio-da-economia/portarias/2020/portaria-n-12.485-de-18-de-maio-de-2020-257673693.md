@@ -37,8 +37,42 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25101 - Ministério da Economia - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2213</p></td><td><p>Modernização Trabalhista e Trabalho Digno</p></td><td><p>51.641.629.500</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>08 331</p></td><td><p>2213 21C2</p></td><td><p>Benefício Emergencial de Manutenção do Emprego e da Renda</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>51.641.629.500</p></td></tr><tr><td><p>08 331</p></td><td><p>2213 21C2 6500</p></td><td><p>Benefício Emergencial de Manutenção do Emprego e da Renda - Nacional (Crédito Extraordinário)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>51.641.629.500</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>15.528.684.194</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>34.477.139.542</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>1.437.517.792</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>191.075.228</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>7.212.744</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>51.641.629.500</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>51.641.629.500</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25101 - Ministério da Economia - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2213 | Modernização Trabalhista e Trabalho Digno | 51.641.629.500 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 08 331 | 2213 21C2 | Benefício Emergencial de Manutenção do Emprego e da Renda |  |  |  |  |  |  | 51.641.629.500 |
+| 08 331 | 2213 21C2 6500 | Benefício Emergencial de Manutenção do Emprego e da Renda - Nacional (Crédito Extraordinário) |  |  |  |  |  |  | 51.641.629.500 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 100 | 15.528.684.194 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 188 | 34.477.139.542 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 300 | 1.437.517.792 |
+|  |  |  | S | 3 | 2 | 90 | 0 | 188 | 191.075.228 |
+|  |  |  | S | 4 | 2 | 90 | 0 | 188 | 7.212.744 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 51.641.629.500 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 51.641.629.500 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25101 - Ministério da Economia - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0032</p></td><td><p>Programa de Gestão e Manutenção do Poder Executivo</p></td><td><p>51.641.629.500</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>08 331</p></td><td><p>0032 21C2</p></td><td><p>Benefício Emergencial de Manutenção do Emprego e da Renda</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>51.641.629.500</p></td></tr><tr><td><p>08 331</p></td><td><p>0032 21C2 6500</p></td><td><p>Benefício Emergencial de Manutenção do Emprego e da Renda - Nacional (Crédito Extraordinário)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>51.641.629.500</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>15.528.684.194</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>34.477.139.542</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>1.437.517.792</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>191.075.228</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>7.212.744</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>51.641.629.500</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>51.641.629.500</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25101 - Ministério da Economia - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0032 | Programa de Gestão e Manutenção do Poder Executivo | 51.641.629.500 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 08 331 | 0032 21C2 | Benefício Emergencial de Manutenção do Emprego e da Renda |  |  |  |  |  |  | 51.641.629.500 |
+| 08 331 | 0032 21C2 6500 | Benefício Emergencial de Manutenção do Emprego e da Renda - Nacional (Crédito Extraordinário) |  |  |  |  |  |  | 51.641.629.500 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 100 | 15.528.684.194 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 188 | 34.477.139.542 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 300 | 1.437.517.792 |
+|  |  |  | S | 3 | 2 | 90 | 0 | 188 | 191.075.228 |
+|  |  |  | S | 4 | 2 | 90 | 0 | 188 | 7.212.744 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 51.641.629.500 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 51.641.629.500 |  |  |  |  |  |  |  |  |

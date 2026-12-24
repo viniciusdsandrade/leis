@@ -29,4 +29,14 @@ ERNO HARZHEIN
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>RESULTADO</p></td></tr><tr><td><p>DANIELE DE MELLO VIEIRA ROCHA BRANDAO</p></td><td><p>XXX.581.715-XX</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>EDMUNDO DE MELO XAVIER NETO</p></td><td><p>XXX.023.224-XX</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>FABIANA PRADO DOS SANTOS NOGUEIRA</p></td><td><p>XXX.707.896-XX</p></td><td><p>INDEFERIDO</p></td></tr><tr><td><p>FABÍOLA LYS DE MEDEIROS</p></td><td><p>XXX.665.684-XX</p></td><td><p>INDEFERIDO</p></td></tr><tr><td><p>ILIANE REZER BERTÃO</p></td><td><p>XXX.700.160-XX</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>JOÃO EUDES MAGALHÃES</p></td><td><p>XXX.861.974-XX</p></td><td><p>INDEFERIDO</p></td></tr><tr><td><p>MARIA JOSYCLEY NOVAIS LANDIM SOARES</p></td><td><p>XXX.041.993-XX</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>MARINHO MORAES DE LIMA II</p></td><td><p>XXX.613.016-XX</p></td><td><p>INDEFERIDO</p></td></tr><tr><td><p>SAMANTA HOSOKAWA DIAS DE NÓVOA ROCHA</p></td><td><p>XXX.014.392-XX</p></td><td><p>DEFERIDO</p></td></tr></table>
+| NOME | CPF | RESULTADO |
+| --- | --- | --- |
+| DANIELE DE MELLO VIEIRA ROCHA BRANDAO | XXX.581.715-XX | DEFERIDO |
+| EDMUNDO DE MELO XAVIER NETO | XXX.023.224-XX | DEFERIDO |
+| FABIANA PRADO DOS SANTOS NOGUEIRA | XXX.707.896-XX | INDEFERIDO |
+| FABÍOLA LYS DE MEDEIROS | XXX.665.684-XX | INDEFERIDO |
+| ILIANE REZER BERTÃO | XXX.700.160-XX | DEFERIDO |
+| JOÃO EUDES MAGALHÃES | XXX.861.974-XX | INDEFERIDO |
+| MARIA JOSYCLEY NOVAIS LANDIM SOARES | XXX.041.993-XX | DEFERIDO |
+| MARINHO MORAES DE LIMA II | XXX.613.016-XX | INDEFERIDO |
+| SAMANTA HOSOKAWA DIAS DE NÓVOA ROCHA | XXX.014.392-XX | DEFERIDO |

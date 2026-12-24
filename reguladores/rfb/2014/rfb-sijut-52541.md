@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52541/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52541/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52541"
-sha256_texto: "c3d0179722ad7af507972b6764f7afd4c2d0fc2002cada2d6dfec2d23d1db535"
+sha256_texto: "f08962bc6953956b236b8a5e70bfe6d5e1cd5c1e97c8a6c228b0a984530e999c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 138, de 16 de maio de 2014
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 10.800 (dez mil e oitocentos) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca comercial</p>    </td>    <td>    <p>Características do produto</p>    </td>   </tr>   <tr>    <td>    <p>6.600</p>    </td>    <td>    <p>550</p>    </td>    <td>    <p>Jack Daniel´s</p>    </td>    <td>    <p>Uísque americano, em caixas de 12    garrafas de 1000 ml 40 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>3.888</p>    </td>    <td>    <p>648</p>    </td>    <td>    <p>Jack Daniel´s Single    Barrel Redesign</p>    </td>    <td>    <p>Uísque americano, em caixas de 06    garrafas de 750 ml 47 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>312</p>    </td>    <td>    <p>52</p>    </td>    <td>    <p>JD Single Barrel/Buy    the Barrel Redesign</p>    </td>    <td>    <p>Uísque americano, em caixas de 06    garrafas de 750 ml 47 GL idade até 8 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 6.600 | 550 | Jack Daniel´s | Uísque americano, em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 3.888 | 648 | Jack Daniel´s Single Barrel Redesign | Uísque americano, em caixas de 06 garrafas de 750 ml 47 GL idade até 8 anos. |
+| 312 | 52 | JD Single Barrel/Buy the Barrel Redesign | Uísque americano, em caixas de 06 garrafas de 750 ml 47 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

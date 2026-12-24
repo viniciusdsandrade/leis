@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67868/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67868/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67868"
-sha256_texto: "316929390a6cd3a4d8182bff46b65125305651e81cf3307a08794e10f8b31571"
+sha256_texto: "11668cdc463adc85caeb7525ccdd67360beb4df82f890e566cc3ff0a5e42b0b0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 236, de 16 de setembro de 2015
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 13.200 (treze mil e duzentos) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Unidade</p>  			</td>  			<td>  				<p>Caixa</p>  			</td>  			<td>  				<p>Marca  				Comercial </p>  			</td>  			<td>  				<p>Características  				do Produto </p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10.560</p>  			</td>  			<td>  				<p>880</p>  			</td>  			<td>  				<p>Jack  				Daniel´s</p>  			</td>  			<td>  				<p>Uísque  				americano, em caixas de 12 garrafas de 1.000 ml, 40% GL idade até  				8 anos.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>2.640</p>  			</td>  			<td>  				<p>440</p>  			</td>  			<td>  				<p>Woodford  				Reserve</p>  			</td>  			<td>  				<p>Uísque  				americano, em caixas de 6 garrafas de 750 ml 40% GL idade até  				8 anos.</p>  			</td>  		</tr>  	</table>
+| Unidade | Caixa | Marca Comercial | Características do Produto |
+| --- | --- | --- | --- |
+| 10.560 | 880 | Jack Daniel´s | Uísque americano, em caixas de 12 garrafas de 1.000 ml, 40% GL idade até 8 anos. |
+| 2.640 | 440 | Woodford Reserve | Uísque americano, em caixas de 6 garrafas de 750 ml 40% GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

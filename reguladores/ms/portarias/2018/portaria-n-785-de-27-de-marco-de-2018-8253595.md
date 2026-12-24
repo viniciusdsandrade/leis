@@ -45,4 +45,6 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>NUP SEI</p></td><td><p>Valor repassado anualmente</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>MG</p></td><td><p>Abaeté</p></td><td><p>310020</p></td><td><p>93895395</p></td><td><p>Opção III</p></td><td><p>4 (quatro)</p></td><td><p>82.41</p></td><td><p>25000.042433/2018-09</p></td><td><p>R$ 1.200.000,00</p></td><td><p>Municipal</p></td><td><p>19137</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Nº de Profissionais Médicos 24h | CÓD | NUP SEI | Valor repassado anualmente | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Abaeté | 310020 | 93895395 | Opção III | 4 (quatro) | 82.41 | 25000.042433/2018-09 | R$ 1.200.000,00 | Municipal | 19137 |

@@ -23,7 +23,9 @@ A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR,
 
 **Art. 1º** Alterar a denominação da seguinte área de avaliação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação Anterior</p></td>      <td rowspan="1" colspan="1"><p>Denominação Atual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comunicação e Informação</p></td>      <td rowspan="1" colspan="1"><p>Comunicação e Informação e Museologia</p></td>     </tr>    </tbody>   </table>
+| Denominação Anterior | Denominação Atual |
+| --- | --- |
+| Comunicação e Informação | Comunicação e Informação e Museologia |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

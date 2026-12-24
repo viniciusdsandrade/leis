@@ -21,7 +21,31 @@ A SECRETÁRIA NACIONAL DE ASSISTÊNCIA SOCIAL, no uso das atribuições que lhe 
 
 **Art. 1º** Extinguir os processos listados nesta Portaria em face de ausência de adoção, por parte dos respectivos Convenentes, das medidas saneadoras requeridas pela Diretoria do Fundo Nacional de Assistência Social, bem como por força do decreto Nº 9.528, de 15 de outubro de 2018, que extingue os restos a pagar não processados no exercício de 2018
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>CONVÊNIO</p></td><td><p>ENTE</p></td><td><p>CONVENENTE</p></td><td><p>UF</p></td></tr><tr><td><p>71001.000187/2016-55</p></td><td><p>827851</p></td><td><p>Município</p></td><td><p>OURINHOS</p></td><td><p>SP</p></td></tr><tr><td><p>71001.004212/2016-70</p></td><td><p>827845</p></td><td><p>Município</p></td><td><p>ITAPERUCU</p></td><td><p>PR</p></td></tr><tr><td><p>71001.004224/2016-02</p></td><td><p>827863</p></td><td><p>Município</p></td><td><p>COLATINA</p></td><td><p>ES</p></td></tr><tr><td><p>71001.004221/2016-61</p></td><td><p>827862</p></td><td><p>Município</p></td><td><p>COLATINA</p></td><td><p>ES</p></td></tr><tr><td><p>71001.000177/2016-10</p></td><td><p>827919</p></td><td><p>Município</p></td><td><p>ARCO-IRIS</p></td><td><p>SP</p></td></tr><tr><td><p>71001.004126/2016-67</p></td><td><p>827792</p></td><td><p>Município</p></td><td><p>MARECHAL FLORIANO</p></td><td><p>ES</p></td></tr><tr><td><p>71001.004101/2016-63</p></td><td><p>827330</p></td><td><p>Município</p></td><td><p>JOAO NEIVA</p></td><td><p>ES</p></td></tr><tr><td><p>71001.000167/2016-84</p></td><td><p>827832</p></td><td><p>Município</p></td><td><p>TARTARUGALZINHO</p></td><td><p>AP</p></td></tr><tr><td><p>71001.004154/2016-84</p></td><td><p>827921</p></td><td><p>Município</p></td><td><p>JOAO PESSOA</p></td><td><p>PB</p></td></tr><tr><td><p>71001.004222/2016-13</p></td><td><p>827834</p></td><td><p>Município</p></td><td><p>JOAO PESSOA</p></td><td><p>PB</p></td></tr><tr><td><p>71001.001550/2016-50</p></td><td><p>827810</p></td><td><p>Município</p></td><td><p>SANTA RITA DO PASSA QUATRO</p></td><td><p>SP</p></td></tr><tr><td><p>71001.001542/2016-11</p></td><td><p>827902</p></td><td><p>Município</p></td><td><p>RIBEIRAO DO PINHAL</p></td><td><p>PR</p></td></tr><tr><td><p>71001.000197/2016-91</p></td><td><p>828025</p></td><td><p>Estado</p></td><td><p>ESTADO DA PARAÍBA</p></td><td><p>PB</p></td></tr><tr><td><p>71001.000069/2016-47</p></td><td><p>827878</p></td><td><p>Município</p></td><td><p>SANTO ANDRE</p></td><td><p>SP</p></td></tr><tr><td><p>71001.000180/2016-33</p></td><td><p>827938</p></td><td><p>Município</p></td><td><p>OLINDA</p></td><td><p>PE</p></td></tr><tr><td><p>71001.001602/2016-98</p></td><td><p>827818</p></td><td><p>Município</p></td><td><p>NATAL</p></td><td><p>RN</p></td></tr><tr><td><p>71001.038372/2016-12</p></td><td><p>837443</p></td><td><p>Município</p></td><td><p>CONCEICAO DO MATO DENTRO</p></td><td><p>MG</p></td></tr><tr><td><p>71001.038392/2016-93</p></td><td><p>837431</p></td><td><p>Município</p></td><td><p>TAQUARI</p></td><td><p>RS</p></td></tr><tr><td><p>71001.038382/2016-58</p></td><td><p>837408</p></td><td><p>Município</p></td><td><p>JABOATAO DOS GUARARAPES</p></td><td><p>PE</p></td></tr><tr><td><p>71001.029890/2016-45</p></td><td><p>837436</p></td><td><p>Estado</p></td><td><p>ESTADO DE MATO GROSSO</p></td><td><p>MT</p></td></tr><tr><td><p>71001.029874/2016-52</p></td><td><p>837429</p></td><td><p>Município</p></td><td><p>TUPA</p></td><td><p>SP</p></td></tr><tr><td><p>71001.029906/2016-10</p></td><td><p>840328</p></td><td><p>Estado</p></td><td><p>ESTADO DE CEARA</p></td><td><p>CE</p></td></tr><tr><td><p>71001.040178/2016-05</p></td><td><p>842005</p></td><td><p>Município</p></td><td><p>COLATINA</p></td><td><p>ES</p></td></tr></table>
+| PROCESSO | CONVÊNIO | ENTE | CONVENENTE | UF |
+| --- | --- | --- | --- | --- |
+| 71001.000187/2016-55 | 827851 | Município | OURINHOS | SP |
+| 71001.004212/2016-70 | 827845 | Município | ITAPERUCU | PR |
+| 71001.004224/2016-02 | 827863 | Município | COLATINA | ES |
+| 71001.004221/2016-61 | 827862 | Município | COLATINA | ES |
+| 71001.000177/2016-10 | 827919 | Município | ARCO-IRIS | SP |
+| 71001.004126/2016-67 | 827792 | Município | MARECHAL FLORIANO | ES |
+| 71001.004101/2016-63 | 827330 | Município | JOAO NEIVA | ES |
+| 71001.000167/2016-84 | 827832 | Município | TARTARUGALZINHO | AP |
+| 71001.004154/2016-84 | 827921 | Município | JOAO PESSOA | PB |
+| 71001.004222/2016-13 | 827834 | Município | JOAO PESSOA | PB |
+| 71001.001550/2016-50 | 827810 | Município | SANTA RITA DO PASSA QUATRO | SP |
+| 71001.001542/2016-11 | 827902 | Município | RIBEIRAO DO PINHAL | PR |
+| 71001.000197/2016-91 | 828025 | Estado | ESTADO DA PARAÍBA | PB |
+| 71001.000069/2016-47 | 827878 | Município | SANTO ANDRE | SP |
+| 71001.000180/2016-33 | 827938 | Município | OLINDA | PE |
+| 71001.001602/2016-98 | 827818 | Município | NATAL | RN |
+| 71001.038372/2016-12 | 837443 | Município | CONCEICAO DO MATO DENTRO | MG |
+| 71001.038392/2016-93 | 837431 | Município | TAQUARI | RS |
+| 71001.038382/2016-58 | 837408 | Município | JABOATAO DOS GUARARAPES | PE |
+| 71001.029890/2016-45 | 837436 | Estado | ESTADO DE MATO GROSSO | MT |
+| 71001.029874/2016-52 | 837429 | Município | TUPA | SP |
+| 71001.029906/2016-10 | 840328 | Estado | ESTADO DE CEARA | CE |
+| 71001.040178/2016-05 | 842005 | Município | COLATINA | ES |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua assinatura. A presente Portaria deve ser publicada, por extrato, no Diário Oficial da União, em conformidade à legislação vigente, para ciência dos interessados, produzindo efeitos legais, desde sua assinatura.
 

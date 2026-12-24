@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43079/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43079/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43079"
-sha256_texto: "5895a387439ccde211267f9de006cc20bcb86fb74d9dcb648de776da34ec9c97"
+sha256_texto: "8eee31fc1d7c6fa910a2c25a7a552c6d5560d7202947fa3153c38b95d7b8b97d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 20, de 14 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>04.700.400/0001-60</p>    </td>    <td>    <p>K INDÚSTRIA E COMÉRCIO E CONFECÇÕES LTDA</p>    </td>    <td>    <p>10580.724.659/2013-58</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 04.700.400/0001-60 | K INDÚSTRIA E COMÉRCIO E CONFECÇÕES LTDA | 10580.724.659/2013-58 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

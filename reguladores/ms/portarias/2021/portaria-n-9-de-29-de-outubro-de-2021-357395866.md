@@ -29,7 +29,9 @@ Considerando o constante dos autos do processo nº 25000.151135/2021-04, resolve
 
 Saúde Pas Medicina e Odonto - ANS nº 409243
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renan Kreitchmann</p></td>      <td rowspan="1" colspan="1"><p>816.227.910-53</p></td>      <td rowspan="1" colspan="1"><p>CRM - RS 31412</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Renan Kreitchmann | 816.227.910-53 | CRM - RS 31412 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

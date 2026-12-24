@@ -25,7 +25,16 @@ O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 **Art. 1º** Ficam acrescidos ao Anexo Único do Ato COTEPE/ICMS 50/13, de 21 de novembro 2013, as seguintes pessoas beneficiadas:
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Football Federation Australia Limited</p> </td> <td> <p>19.887.789/0001-72</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>United States Soccer Federation Inc.</p> </td> <td> <p>19.933.590/0001-33</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Real Federacion Española de Fútbol</p> </td> <td> <p>19.914.543/0001-42</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Korea Football Association</p> </td> <td> <p>19.967.654/0001-17</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Univision Communications Inc.</p> </td> <td> <p>19.943.198/0001-75</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Swiss Football Association</p> </td> <td> <p>19.959.837/0001-90</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Royal Netherlands Football Association</p> </td> <td> <p>19.990.547/0001-00</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Federação Portuguesa de Futebol</p> </td> <td> <p>19.967.903/0001-74</p> </td> </tr></tbody></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 19 | Football Federation Australia Limited | 19.887.789/0001-72 |
+| 20 | United States Soccer Federation Inc. | 19.933.590/0001-33 |
+| 21 | Real Federacion Española de Fútbol | 19.914.543/0001-42 |
+| 22 | Korea Football Association | 19.967.654/0001-17 |
+| 23 | Univision Communications Inc. | 19.943.198/0001-75 |
+| 24 | Swiss Football Association | 19.959.837/0001-90 |
+| 25 | Royal Netherlands Football Association | 19.990.547/0001-00 |
+| 26 | Federação Portuguesa de Futebol | 19.967.903/0001-74 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

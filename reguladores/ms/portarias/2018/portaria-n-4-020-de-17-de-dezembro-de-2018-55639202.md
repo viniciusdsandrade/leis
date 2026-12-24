@@ -37,7 +37,14 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 **Art. 1º** Fica atualizada a habilitação do estabelecimento de saúde como Referência Hospitalar na Atenção à Saúde em Gestação de Alto Risco Tipo 2 (Cód. Habilitação 14.14) e habilitados os leitos de Gestação de Alto Risco-GAR, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>NUP</p></td><td><p>25000.160154/2015-75</p></td></tr><tr><td><p>Município</p></td><td><p>Mossoró</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Hospital Maternidade Almeida Castro</p></td></tr><tr><td><p>CNES</p></td><td><p>2410281</p></td></tr><tr><td><p>Nível de Referência</p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Código de Habilitação</p></td><td><p>14.14</p></td></tr><tr><td><p>Nº de leitos</p></td><td><p>10</p></td></tr></table>
+| NUP | 25000.160154/2015-75 |
+| --- | --- |
+| Município | Mossoró |
+| Estabelecimento de Saúde | Hospital Maternidade Almeida Castro |
+| CNES | 2410281 |
+| Nível de Referência | Tipo 2 |
+| Código de Habilitação | 14.14 |
+| Nº de leitos | 10 |
 
 **Parágrafo único.** O estabelecimento de saúde está sujeito à avaliação por técnicos da Secretaria de Atenção à Saúde (SAS/MS) e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, poderá ter suspensos os efeitos de sua habilitação.
 

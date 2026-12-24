@@ -31,4 +31,23 @@ CAIO VIEIRA DE MELLO
 
 PROGRAMAÇÃO ANUAL DA APLICAÇÃO DOS DEPÓSITOS ESPECIAIS DO FAT - EXERCÍCIO DE 2018 - PDE/2018
 
-<table><tr></tr><tr><td><p>,PROGRAMAS E LINHAS DE CRÉDITO ESPECIAIS</p></td><td><p>,VALOR (R$ milhões)</p></td></tr><tr><td></td><td><p>,Alocações Autorizadas pelo ,CODEFAT - Resolução n.º 805 , de ,24 ,. ,04 ,.201 ,8 ,.</p></td><td><p>, AJUSTES DA PDE</p></td><td><p>,</p></td></tr><tr><td></td><td></td><td><p>,ACRÉSCIMO</p></td><td><p>,REDUÇÃO</p></td><td><p>,Nova Distribuição da PDE/201 ,8 ,</p></td></tr><tr><td><p>,PROGRAMAS</p></td><td><p>,2. ,475 ,,0</p></td><td></td><td></td><td><p>,2 ,. ,47 ,5 ,,0</p></td></tr><tr><td><p>,FAT - FOMENTAR</p></td><td><p>,400 ,,0</p></td><td></td><td><p>,260 ,,0</p></td><td><p>,14 ,0,0</p></td></tr><tr><td><p>EMPRESAS COM FAT. ATÉ 10 MILHÕES</p></td><td><p>400,0</p></td><td></td><td><p>260,0</p></td><td><p>140,0</p></td></tr><tr><td><p>,FAT - PNMPO</p></td><td><p>,70 ,0 ,,0</p></td><td></td><td><p>,500,0</p></td><td><p>,2 ,0 ,0,0</p></td></tr><tr><td><p>,FAT - INOVACRED</p></td><td><p>,6 ,0 ,,0</p></td><td></td><td><p>,40,0</p></td><td><p>,2 ,0,0</p></td></tr><tr><td><p>EMPRESAS COM FAT. ATÉ 10 MILHÕES</p></td><td><p>50,0</p></td><td></td><td><p>40,0</p></td><td><p>10,0</p></td></tr><tr><td><p>MÉDIAS EMPRESAS</p></td><td><p>10,0</p></td><td></td><td></td><td><p>10,0</p></td></tr><tr><td><p>,PROGER URBANO</p></td><td><p>,715,0</p></td><td><p>,500,0</p></td><td></td><td><p>,1 ,. ,215 ,,0</p></td></tr><tr><td><p>INVESTIMENTO</p></td><td><p>300,0</p></td><td></td><td></td><td><p>300,0</p></td></tr><tr><td><p>CAPITAL DE GIRO</p></td><td><p>400,0</p></td><td><p>500,0</p></td><td></td><td><p>900,0</p></td></tr><tr><td><p>PROGER EXPORTAÇÃO</p></td><td><p>15,0</p></td><td></td><td></td><td><p>15,0</p></td></tr><tr><td><p>,PRONAF</p></td><td><p>,600,0</p></td><td><p>,30 ,0 ,,0</p></td><td></td><td><p>,90 ,0,0</p></td></tr><tr><td><p>INVESTIMENTO</p></td><td><p>600,0</p></td><td><p>300,0</p></td><td></td><td><p>900,0</p></td></tr><tr><td><p>,LINHAS DE CRÉDITO ESPECIAIS</p></td><td><p>,35,0</p></td><td></td><td></td><td><p>,35 ,,0</p></td></tr><tr><td><p>,FAT - TAXISTA</p></td><td><p>,35,0</p></td><td></td><td></td><td><p>,35 ,,0</p></td></tr><tr><td><p>,TOTAL</p></td><td><p>,2.510 ,,0</p></td><td></td><td></td><td><p>,2.510 ,,0</p></td></tr></table>
+| ,PROGRAMAS E LINHAS DE CRÉDITO ESPECIAIS | ,VALOR (R$ milhões) |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | ,Alocações Autorizadas pelo ,CODEFAT - Resolução n.º 805 , de ,24 ,. ,04 ,.201 ,8 ,. | , AJUSTES DA PDE | , |  |
+|  |  | ,ACRÉSCIMO | ,REDUÇÃO | ,Nova Distribuição da PDE/201 ,8 , |
+| ,PROGRAMAS | ,2. ,475 ,,0 |  |  | ,2 ,. ,47 ,5 ,,0 |
+| ,FAT - FOMENTAR | ,400 ,,0 |  | ,260 ,,0 | ,14 ,0,0 |
+| EMPRESAS COM FAT. ATÉ 10 MILHÕES | 400,0 |  | 260,0 | 140,0 |
+| ,FAT - PNMPO | ,70 ,0 ,,0 |  | ,500,0 | ,2 ,0 ,0,0 |
+| ,FAT - INOVACRED | ,6 ,0 ,,0 |  | ,40,0 | ,2 ,0,0 |
+| EMPRESAS COM FAT. ATÉ 10 MILHÕES | 50,0 |  | 40,0 | 10,0 |
+| MÉDIAS EMPRESAS | 10,0 |  |  | 10,0 |
+| ,PROGER URBANO | ,715,0 | ,500,0 |  | ,1 ,. ,215 ,,0 |
+| INVESTIMENTO | 300,0 |  |  | 300,0 |
+| CAPITAL DE GIRO | 400,0 | 500,0 |  | 900,0 |
+| PROGER EXPORTAÇÃO | 15,0 |  |  | 15,0 |
+| ,PRONAF | ,600,0 | ,30 ,0 ,,0 |  | ,90 ,0,0 |
+| INVESTIMENTO | 600,0 | 300,0 |  | 900,0 |
+| ,LINHAS DE CRÉDITO ESPECIAIS | ,35,0 |  |  | ,35 ,,0 |
+| ,FAT - TAXISTA | ,35,0 |  |  | ,35 ,,0 |
+| ,TOTAL | ,2.510 ,,0 |  |  | ,2.510 ,,0 |

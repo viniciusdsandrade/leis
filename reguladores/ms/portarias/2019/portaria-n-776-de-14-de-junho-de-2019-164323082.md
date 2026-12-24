@@ -29,15 +29,55 @@ Considerando a avaliação técnica da Coordenação Geral de Atenção Hospital
 
 **Art. 1º** Fica desabilitado o número de leitos de Unidades de Terapia Intensiva (UTI), dos hospitais a seguir relacionados:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>GO</p></td></tr><tr><td><p>Município</p></td><td><p>APARECIDA DE GOIÂNIA</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>HOSPITAL ENCORE - HOSPITAL SÃO BERNARDO LTDA</p></td></tr><tr><td><p>Gestão</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>CNES</p></td><td><p>2589761</p></td></tr><tr><td><p>TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO</p></td><td><p>08 LEITOS UTI ADULTO - Cód: 26.01</p></td></tr><tr><td><p>Nº DE LEITO SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO</p></td><td><p>04 LEITOS UTI ADULTO - Cód. 26.01;</p></td></tr><tr><td><p>TOTAL LEITOS DE UTI HABILITADOS SUS REMANESCENTES</p></td><td><p>04 LEITOS ADULTO - Cód. 26.01;</p></td></tr></table>
+| UF | GO |
+| --- | --- |
+| Município | APARECIDA DE GOIÂNIA |
+| Estabelecimento | HOSPITAL ENCORE - HOSPITAL SÃO BERNARDO LTDA |
+| Gestão | MUNICIPAL |
+| CNES | 2589761 |
+| TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO | 08 LEITOS UTI ADULTO - Cód: 26.01 |
+| Nº DE LEITO SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO | 04 LEITOS UTI ADULTO - Cód. 26.01; |
+| TOTAL LEITOS DE UTI HABILITADOS SUS REMANESCENTES | 04 LEITOS ADULTO - Cód. 26.01; |
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>GO</p></td></tr><tr><td><p>Município</p></td><td><p>GOIÂNIA</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>HOSPITAL DAS CLÍNICAS</p></td></tr><tr><td><p>Gestão</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>CNES</p></td><td><p>2338424</p></td></tr><tr><td><p>TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO</p></td><td><p>16 LEITOS UTI ADULTO - Cód. 26.01;</p><p>01 LEITO UNID CORONARIANA - Cód. 26.08</p><p></p></td></tr><tr><td><p>Nº DE LEITO SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO</p></td><td><p>02 LEITOS UTI ADULTO - Cód. 26.01;</p><p>01 LEITO UNID CORONARIANA - Cód. 26.08</p></td></tr><tr><td><p>TOTAL LEITOS DE UTI HABILITADOS SUS REMANESCENTES</p></td><td><p>14 LEITOS UTI ADULTO TIPO II - Cód. 26.01; e 0 LEITOS DE UCO- Cód. 26.08</p></td></tr></table>
+| UF | GO |
+| --- | --- |
+| Município | GOIÂNIA |
+| Estabelecimento | HOSPITAL DAS CLÍNICAS |
+| Gestão | MUNICIPAL |
+| CNES | 2338424 |
+| TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO | 16 LEITOS UTI ADULTO - Cód. 26.01;<br>01 LEITO UNID CORONARIANA - Cód. 26.08 |
+| Nº DE LEITO SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO | 02 LEITOS UTI ADULTO - Cód. 26.01;<br>01 LEITO UNID CORONARIANA - Cód. 26.08 |
+| TOTAL LEITOS DE UTI HABILITADOS SUS REMANESCENTES | 14 LEITOS UTI ADULTO TIPO II - Cód. 26.01; e 0 LEITOS DE UCO- Cód. 26.08 |
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>GO</p></td></tr><tr><td><p>Município</p></td><td><p>GOIÂNIA</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>HOSPITAL E MATERNIDADE SANTA BÁRBARA - TEODORO E VASCONCELOS LTDA</p></td></tr><tr><td><p>Gestão</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>CNES</p></td><td><p>2337754</p></td></tr><tr><td><p>TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO</p></td><td><p>03 LEITOS PEDIÁTRICOS - Cód. 26.03;</p></td></tr><tr><td><p>Nº DE LEITOS SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO</p></td><td><p>03 LEITOS PEDIÁTRICOS - Cód. 26.03;</p></td></tr><tr><td><p>TOTAL LEITOS DE UTI HABILITADOS SUS REMANESCENTES</p></td><td><p>0 LEITO PEDIÁTRICO - Cód. 26.03</p></td></tr></table>
+| UF | GO |
+| --- | --- |
+| Município | GOIÂNIA |
+| Estabelecimento | HOSPITAL E MATERNIDADE SANTA BÁRBARA - TEODORO E VASCONCELOS LTDA |
+| Gestão | MUNICIPAL |
+| CNES | 2337754 |
+| TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO | 03 LEITOS PEDIÁTRICOS - Cód. 26.03; |
+| Nº DE LEITOS SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO | 03 LEITOS PEDIÁTRICOS - Cód. 26.03; |
+| TOTAL LEITOS DE UTI HABILITADOS SUS REMANESCENTES | 0 LEITO PEDIÁTRICO - Cód. 26.03 |
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>GO</p></td></tr><tr><td><p>Município</p></td><td><p>GOIÂNIA</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>HOSPITAL INFANTIL DE CAMPINAS - CLÍNICA INFANTIL DE CAMPINAS</p></td></tr><tr><td><p>Gestão</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>CNES</p></td><td><p>2337851</p></td></tr><tr><td><p>TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO</p></td><td><p>06 LEITOS PEDIÁTRICOS - Cód. 26.03;</p></td></tr><tr><td><p>Nº DE LEITO SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO</p></td><td><p>03 LEITOS PEDIÁTRICOS - Cód. 26.03;</p></td></tr><tr><td><p>TOTAL LEITOS DE UTI HABILITADOS SUS REMANESCENTES</p></td><td><p>03 LEITOS PEDIÁTRICOS - Cód.26.03</p></td></tr></table>
+| UF | GO |
+| --- | --- |
+| Município | GOIÂNIA |
+| Estabelecimento | HOSPITAL INFANTIL DE CAMPINAS - CLÍNICA INFANTIL DE CAMPINAS |
+| Gestão | MUNICIPAL |
+| CNES | 2337851 |
+| TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO | 06 LEITOS PEDIÁTRICOS - Cód. 26.03; |
+| Nº DE LEITO SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO | 03 LEITOS PEDIÁTRICOS - Cód. 26.03; |
+| TOTAL LEITOS DE UTI HABILITADOS SUS REMANESCENTES | 03 LEITOS PEDIÁTRICOS - Cód.26.03 |
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>GO</p></td></tr><tr><td><p>Município</p></td><td><p>GOIÂNIA</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>HOSPITAL E MATERNIDADE VILA NOVA LTDA</p></td></tr><tr><td><p>Gestão</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>CNES</p></td><td><p>2338378</p></td></tr><tr><td><p>TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO</p></td><td><p>04 LEITOS DE UTIN - Cód. 26.10;</p></td></tr><tr><td><p>Nº DE LEITOS SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO</p></td><td><p>04 LEITOS DE UTIN - Cód. 26.10;</p></td></tr><tr><td><p>TOTAL LEITOS DE UTI HABILITADOS SUS REMANESCENTES</p></td><td><p>0 LEITOS DE UTIN - Cód. 26.10</p></td></tr></table>
+| UF | GO |
+| --- | --- |
+| Município | GOIÂNIA |
+| Estabelecimento | HOSPITAL E MATERNIDADE VILA NOVA LTDA |
+| Gestão | MUNICIPAL |
+| CNES | 2338378 |
+| TOTAL DE LEITOS HABILITADOS SUS e CÓDIGO DE HABILITAÇÃO | 04 LEITOS DE UTIN - Cód. 26.10; |
+| Nº DE LEITOS SUS A DESABILITAR e CÓDIGO DE HABILITAÇÃO | 04 LEITOS DE UTIN - Cód. 26.10; |
+| TOTAL LEITOS DE UTI HABILITADOS SUS REMANESCENTES | 0 LEITOS DE UTIN - Cód. 26.10 |
 
 **Parágrafo único.** O recurso financeiro relativo à diária de custeio dos leitos de UTI ora desabilitados foram custeados pelo Estado de Goiás e/ou Municípios.
 

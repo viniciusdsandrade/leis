@@ -35,7 +35,15 @@ Considerando finalmente a aprovação da presente Resolução pelo Conselho Plen
 
 a) Quadro de Cargos de Provimento Efetivo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRUPO OCUPACIONAL</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES DE APOIO OPERACIONAL E ADMINISTRATIVO</p></td>      <td rowspan="1" colspan="1"><p>101</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar de Serviços Gerais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>102</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>103.1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico Administrativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico de Informática</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>103.2</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico de Tesouraria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE DE NÍVEL SUPERIOR</p></td>      <td rowspan="1" colspan="1"><p>201</p></td>      <td rowspan="1" colspan="1"><p>Analista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>201.1</p></td>      <td rowspan="1" colspan="1"><p>Analista/Jornalista</p></td>     </tr>    </tbody>   </table>
+| GRUPO OCUPACIONAL | CÓDIGO | CARGO |
+| --- | --- | --- |
+| ATIVIDADES DE APOIO OPERACIONAL E ADMINISTRATIVO | 101 | Auxiliar de Serviços Gerais |
+|  | 102 | Auxiliar Administrativo |
+|  | 103.1 | Assistente Técnico Administrativo |
+|  |  | Assistente Técnico de Informática |
+|  | 103.2 | Assistente Técnico de Tesouraria |
+| ATIVIDADE DE NÍVEL SUPERIOR | 201 | Analista |
+|  | 201.1 | Analista/Jornalista |
 
 **Art. 2º** - Alterar o artigo 6º da Resolução CFESS n o 510/2007, que passa a ter a seguinte redação:
 
@@ -45,7 +53,11 @@ a) Quadro de Cargos de Provimento Efetivo
 
 **Art. 7º** Os Cargos em Comissão estão classificados em Cargo Comissionado Gerencial - CCG e Cargo Comissionado de Assessoria - CCA, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CÓDIGO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA DO CARGO</p><p>COMISSIONADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCG</p></td>      <td rowspan="1" colspan="1"><p>- Coordenador/a Administrativo-Financeiro</p><p>- Coordenador/a de Relações Técnico-Institucionais</p><p>- Coordenador/a de Normas e Procedimentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>- Assessor/a em Serviço Social</p><p>- Assessor/a de Comunicação e Imprensa</p><p>- Assessor/a de Tecnologia da Informação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>- Assessor/a de Gestão Documental</p><p>- Assessor/a de Gestão do Trabalho</p><p>- Assessor/a Jurídico/a</p><p>- Assessor/a de Planejamento e Finanças</p></td>     </tr>    </tbody>   </table>
+| **CÓDIGO** | NOMENCLATURA DO CARGO<br>COMISSIONADO |
+| --- | --- |
+| CCG | - Coordenador/a Administrativo-Financeiro<br>- Coordenador/a de Relações Técnico-Institucionais<br>- Coordenador/a de Normas e Procedimentos |
+| CCA | - Assessor/a em Serviço Social<br>- Assessor/a de Comunicação e Imprensa<br>- Assessor/a de Tecnologia da Informação |
+|  | - Assessor/a de Gestão Documental<br>- Assessor/a de Gestão do Trabalho<br>- Assessor/a Jurídico/a<br>- Assessor/a de Planejamento e Finanças |
 
 **Art. 4º** Os cargos classificados como Cargo Comissionado Gerencial - CCG passam a ter as seguintes descrições e especificações, no âmbito do anexo II da Resolução CFESS n o 510/2007 (Seção II do Capítulo I):
 
@@ -629,7 +641,18 @@ IV - REQUISITOS PARA OCUPAÇÃO DO CARGO
 
 **Art. 11** A Tabela de Remuneração dos Cargos em Comissão, prevista no Anexo III da Resolução CFESS n o 510/2007, passa a ter a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código</strong></p></td>      <td rowspan="1" colspan="1"><p>Nomenclatura</p></td>      <td rowspan="1" colspan="1"><p>Maio/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCG</p></td>      <td rowspan="1" colspan="1"><p>Coordenador/a Administrativo-Financeiro</p></td>      <td rowspan="1" colspan="1"><p>R$ 16.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCG</p></td>      <td rowspan="1" colspan="1"><p>Coordenador/a de Relações Técnico-Institucionais</p></td>      <td rowspan="1" colspan="1"><p>R$ 16.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCG</p></td>      <td rowspan="1" colspan="1"><p>Coordenador/a de Normas e Procedimentos</p></td>      <td rowspan="1" colspan="1"><p>R$ 16.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>Assessor/a em Serviço Social</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.848,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>Assessor/a de Comunicação Social</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.848,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>Assessor/a de Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.848,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>Assessor/a de Gestão Documental</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.848,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>Assessor/a de Gestão do Trabalho</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.848,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>Assessor/a Jurídico/a</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.848,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>Assessor/a de Planejamento e Finanças</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.848,43</p></td>     </tr>    </tbody>   </table>
+| **Código** | Nomenclatura | Maio/2022 |
+| --- | --- | --- |
+| CCG | Coordenador/a Administrativo-Financeiro | R$ 16.600,00 |
+| CCG | Coordenador/a de Relações Técnico-Institucionais | R$ 16.600,00 |
+| CCG | Coordenador/a de Normas e Procedimentos | R$ 16.600,00 |
+| CCA | Assessor/a em Serviço Social | R$ 13.848,43 |
+| CCA | Assessor/a de Comunicação Social | R$ 13.848,43 |
+| CCA | Assessor/a de Tecnologia da Informação | R$ 13.848,43 |
+| CCA | Assessor/a de Gestão Documental | R$ 13.848,43 |
+| CCA | Assessor/a de Gestão do Trabalho | R$ 13.848,43 |
+| CCA | Assessor/a Jurídico/a | R$ 13.848,43 |
+| CCA | Assessor/a de Planejamento e Finanças | R$ 13.848,43 |
 
 **Art. 12** Esta Resolução entra em vigor na data de sua publicação no Diário Oficial da União, surtindo efeitos retroativos desde 1° de dezembro de 2022.
 

@@ -43,7 +43,15 @@ V - o valor para pagamento após 31/03/2019 será de R$ 527,68 (Quinhentos e Vin
 
 **Art. 2º** Fixar a anuidade devida por pessoa jurídica inscrita, em valores proporcionais ao capital social declarado em seu contrato social, como segue:
 
-<table><tr></tr><tr><td><p>CAPITAL SOCIAL</p></td></tr><tr><td><p>Até R$ 500,00</p></td><td><p>144,74</p></td></tr><tr><td><p>R$ 501,00 até 2.500,00</p></td><td><p>300,02</p></td></tr><tr><td><p>R$ 2.501,00 até 4.500,00</p></td><td><p>447,77</p></td></tr><tr><td><p>R$ 4.501,00 até 10.500,00</p></td><td><p>597,02</p></td></tr><tr><td><p>R$ 10.501,00 até 50.000,00</p></td><td><p>746,29</p></td></tr><tr><td><p>R$ 50.001,00 até 100.000,00</p></td><td><p>898,55</p></td></tr><tr><td><p>Acima de R$ 100.000,00</p></td><td><p>1.498,59</p></td></tr></table>
+| CAPITAL SOCIAL |  |
+| --- | --- |
+| Até R$ 500,00 | 144,74 |
+| R$ 501,00 até 2.500,00 | 300,02 |
+| R$ 2.501,00 até 4.500,00 | 447,77 |
+| R$ 4.501,00 até 10.500,00 | 597,02 |
+| R$ 10.501,00 até 50.000,00 | 746,29 |
+| R$ 50.001,00 até 100.000,00 | 898,55 |
+| Acima de R$ 100.000,00 | 1.498,59 |
 
 **Parágrafo único.** Será cobrado complemento da anuidade à pessoa jurídica, sempre que houver atualização do seu capital social.
 
@@ -57,7 +65,21 @@ V - o valor para pagamento após 31/03/2019 será de R$ 527,68 (Quinhentos e Vin
 
 **Art. 5º** As taxas, emolumentos e serviços terão os seguintes valores em Reais:
 
-<table><tr></tr><tr><td><p>a) Inscrição de Pessoa Física</p></td><td><p>67,84</p></td></tr><tr><td><p>b) Inscrição de Pessoa Jurídica</p></td><td><p>278,91</p></td></tr><tr><td><p>c) Cédula de Identidade</p></td><td><p>46,73</p></td></tr><tr><td><p>d) Carteira de Identidade Profissional</p></td><td><p>67,84</p></td></tr><tr><td><p>e) Segunda Via de Cédula</p></td><td><p>82,92</p></td></tr><tr><td><p>f) Segunda Via de Carteira</p></td><td><p>135,69</p></td></tr><tr><td><p>g) Certidões / Certificados / Atestados / Renovação de TRT</p></td><td><p>46,73</p></td></tr><tr><td><p>h) Certidão de Acervo Técnico</p></td><td><p>67,84</p></td></tr><tr><td><p>i) Registro Secundário</p></td><td><p>55,78</p></td></tr><tr><td><p>j) Título de Especialista</p></td><td><p>281,94</p></td></tr><tr><td><p>l) Termo de Responsabilidade Técnica - TRT</p></td><td><p>186,95</p></td></tr><tr><td><p>m) Multa Eleitoral (20% da anuidade)</p></td><td><p>105,53</p></td></tr><tr><td><p>n) Taxa de Solicitação de Cancelamento/Licença de Registro/Transferência</p></td><td><p>36,18</p></td></tr><tr><td><p>o) Anotação de Responsabilidade Técnica - ART</p></td><td><p>48,23</p></td></tr></table>
+| a) Inscrição de Pessoa Física | 67,84 |
+| --- | --- |
+| b) Inscrição de Pessoa Jurídica | 278,91 |
+| c) Cédula de Identidade | 46,73 |
+| d) Carteira de Identidade Profissional | 67,84 |
+| e) Segunda Via de Cédula | 82,92 |
+| f) Segunda Via de Carteira | 135,69 |
+| g) Certidões / Certificados / Atestados / Renovação de TRT | 46,73 |
+| h) Certidão de Acervo Técnico | 67,84 |
+| i) Registro Secundário | 55,78 |
+| j) Título de Especialista | 281,94 |
+| l) Termo de Responsabilidade Técnica - TRT | 186,95 |
+| m) Multa Eleitoral (20% da anuidade) | 105,53 |
+| n) Taxa de Solicitação de Cancelamento/Licença de Registro/Transferência | 36,18 |
+| o) Anotação de Responsabilidade Técnica - ART | 48,23 |
 
 **Parágrafo único.** Estão isentos de cobrança a Certidão de regularidade, a declaração de inexistência de débito e a de processo ético-disciplinar junto ao CRBio, bem como a Certidão de Acervo Técnico expedida por via eletrônica.
 

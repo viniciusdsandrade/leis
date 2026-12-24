@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45000/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45000/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45000"
-sha256_texto: "4ed8b40a80a12ffa00674dba11c8fd65429682067254d210fc669a72c24fd395"
+sha256_texto: "6c7468e7d1e7662ff971f068c3b1ea52c6eabe41b92b6950ae41ded7dbc0408e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF10 nº 10, de 12 de agosto de 2013
@@ -37,7 +37,12 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 10ª REGIÃO FISCAL, no exerc�
 
 **Art. 4º** O produto constante do caput do art. 2º será recebido pelo contribuinte SUBSTITUTO com suspensão do IPI e utilizado para a industrialização dos produtos a seguir relacionados:
 
-<table>   <tr>    <td>    <p>Descrição Do Produto </p>    </td>    <td>    <p>Finalidade </p>    </td>    <td>    <p>Código/Tipi </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Falsos tecidos, mesmo impregnados, revestidos,    recobertos ou estratificados, de filamentos sintéticos ou artificiais, de    peso não superior a 25g/m2 - de polipropileno. </p>    </td>    <td>    <p>Produto acabado </p>    </td>    <td>    <p>5603.11.30 </p>    </td>    <td>    <p>0 </p>    </td>   </tr>   <tr>    <td>    <p>Falsos tecidos, mesmo impregnados, revestidos,    recobertos ou estratificados, de filamentos sintéticos ou artificiais, de    peso superior a 25g/m2 mas não superior a 70g/m2 - de polipro-pileno. </p>    </td>    <td>    <p>Produto acabado </p>    </td>    <td>    <p>5603.12.40 </p>    </td>    <td>    <p>0 </p>    </td>   </tr>   <tr>    <td>    <p>Falsos tecidos, mesmo impregnados, revestidos,    recobertos ou estratificados, de filamentos sintéticos ou artificiais, de    peso superior a 70g/m2 mas não superior a 150g/m2 -de poli-propileno. </p>    </td>    <td>    <p>Produto acabado </p>    </td>    <td>    <p>5603.13.40 </p>    </td>    <td>    <p>0 </p>    </td>   </tr>   <tr>    <td>    <p>Falsos tecidos, mesmo impregnados, revestidos,    recobertos ou estratificados, de filamentos sintéticos ou artificiais, de    peso superior a 150g/m2 - de polipropileno. </p>    </td>    <td>    <p>Produto acabado </p>    </td>    <td>    <p>5603.14.30 </p>    </td>    <td>    <p>0 </p>    </td>   </tr>  </table>
+| Descrição Do Produto | Finalidade | Código/Tipi | Alíquota |
+| --- | --- | --- | --- |
+| Falsos tecidos, mesmo impregnados, revestidos, recobertos ou estratificados, de filamentos sintéticos ou artificiais, de peso não superior a 25g/m2 - de polipropileno. | Produto acabado | 5603.11.30 | 0 |
+| Falsos tecidos, mesmo impregnados, revestidos, recobertos ou estratificados, de filamentos sintéticos ou artificiais, de peso superior a 25g/m2 mas não superior a 70g/m2 - de polipro-pileno. | Produto acabado | 5603.12.40 | 0 |
+| Falsos tecidos, mesmo impregnados, revestidos, recobertos ou estratificados, de filamentos sintéticos ou artificiais, de peso superior a 70g/m2 mas não superior a 150g/m2 -de poli-propileno. | Produto acabado | 5603.13.40 | 0 |
+| Falsos tecidos, mesmo impregnados, revestidos, recobertos ou estratificados, de filamentos sintéticos ou artificiais, de peso superior a 150g/m2 - de polipropileno. | Produto acabado | 5603.14.30 | 0 |
 
 **Art. 5º** Este Ato Declaratório Executivo não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos arts. 2º e 4º.
 

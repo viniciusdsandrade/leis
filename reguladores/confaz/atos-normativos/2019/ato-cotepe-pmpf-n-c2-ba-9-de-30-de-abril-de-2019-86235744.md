@@ -23,7 +23,11 @@ O Diretor do Conselho Nacional de Política Fazendária - CONFAZ, no uso das atr
 
 CONSIDERANDO a solicitação da Secretaria de Fazenda do Estado do AMAPÁ por meio de mensagem eletrônica do dia 30.04.2019, registrada no processo SEI nº 12004.100428/2019-19, fica alterado o Ato COTEPE/PMPF 08/19, de 24 de abril de 2019, na linha referente à unidade federada supracitada:
 
-<table><tr></tr><tr><td><p>PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL</p></td></tr><tr><td><p>UF</p></td><td><p>GAC</p></td><td><p>GAP</p></td><td><p>DIESEL S10</p></td><td><p>ÓLEO DIESEL</p></td><td><p>GLP (P13)</p></td><td><p>GLP</p></td><td><p>QAV</p></td><td><p>AEHC</p></td><td><p>GNV</p></td><td><p>GNI</p></td><td><p>ÓLEO COMBUSTÍVEL</p></td></tr><tr><td></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ kg)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ m³)</p></td><td><p>(R$/ litro)</p></td><td><p>(R$/ Kg)</p></td></tr><tr><td><p>AP</p></td><td><p>*4,0120</p></td><td><p>*4,0120</p></td><td><p>*4,6660</p></td><td><p>*4,2120</p></td><td><p>6,0162</p></td><td><p>6,0162</p></td><td><p>-</p></td><td><p>*3,8500</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| PREÇO MÉDIO PONDERADO AO CONSUMIDOR FINAL |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UF | GAC | GAP | DIESEL S10 | ÓLEO DIESEL | GLP (P13) | GLP | QAV | AEHC | GNV | GNI | ÓLEO COMBUSTÍVEL |  |
+|  | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ litro) | (R$/ kg) | (R$/ kg) | (R$/ litro) | (R$/ litro) | (R$/ m³) | (R$/ m³) | (R$/ litro) | (R$/ Kg) |
+| AP | \*4,0120 | \*4,0120 | \*4,6660 | \*4,2120 | 6,0162 | 6,0162 | - | \*3,8500 | - | - | - | - |
 
 Notas Explicativas:
 

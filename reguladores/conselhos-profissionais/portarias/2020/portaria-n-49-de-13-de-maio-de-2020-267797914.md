@@ -21,11 +21,17 @@ O Presidente do CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ, no exercício de s
 
 **Art. 1º** -Fica aberto o crédito adicional suplementar no valor de R$ 9.000,00 (nove mil reais )para a seguinte dotação em cumprimento a Lei 4.320/64:
 
-<table><tr></tr><tr><td><p>RUBRICA</p></td><td><p>DESCRIÇÃO</p></td><td><p>SUPLEMENTAÇÃO</p></td></tr><tr><td><p>6.3.2.1.03.01.002</p></td><td><p>MÁQUINAS E EQUIPAMENTOS</p></td><td><p>9.000,00</p></td></tr><tr><td></td><td><p>TOTAL SUPLEMENTAÇÃO</p></td><td><p>9.000,00</p></td></tr></table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.2.1.03.01.002 | MÁQUINAS E EQUIPAMENTOS | 9.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 9.000,00 |
 
 **Art. 2º** - Os recursos para cobertura deste Crédito Suplementar serão provenientes da anulação parcial das seguintes dotações:
 
-<table><tr></tr><tr><td><p>RUBRICA</p></td><td><p>DESCRIÇÃO</p></td><td><p>ANULAÇÃO</p></td></tr><tr><td><p>6.3.1.3.02.01.009</p></td><td><p>SERV. DE SEG. PREDIAL E PREVENTIVA</p></td><td><p>9.000,00</p></td></tr><tr><td></td><td><p>TOTAL ANULAÇÃO</p></td><td><p>9.000,00</p></td></tr></table>
+| RUBRICA | DESCRIÇÃO | ANULAÇÃO |
+| --- | --- | --- |
+| 6.3.1.3.02.01.009 | SERV. DE SEG. PREDIAL E PREVENTIVA | 9.000,00 |
+|  | TOTAL ANULAÇÃO | 9.000,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

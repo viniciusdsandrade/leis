@@ -21,7 +21,9 @@ A REITORA SUBSTITUTA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 **Art. 1º** ALTERAR, na estrutura organizacional da Pró-Reitoria de Ensino do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - PROEN/IFAM, a Função Gratificada da Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>PARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação da Procuradoria Educacional - CPED</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>      <td rowspan="1" colspan="1"><p>FG-03</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | DE | PARA |
+| --- | --- | --- |
+| Coordenação da Procuradoria Educacional - CPED | FG-02 | FG-03 |
 
 **Art. 2º** Esta Portaria entra em vigor a partir da data de sua publicação.
 

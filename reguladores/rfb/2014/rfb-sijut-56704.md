@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56704/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56704/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56704"
-sha256_texto: "d6cc77c12784e84c98f17d66611ab4ba828a768c27b55613a7d7e2d7a3828730"
+sha256_texto: "ad28a6a14cd8f6a781b36c86c6eaf3b507016a89b46900601eeb3672fab200b9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 280, de 30 de setembro de 2014
@@ -25,6 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 6.912 (seis mil, novecentos e doze) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4.800</p>  		</td>  		<td>  			<p>400</p>  		</td>  		<td>  			<p>Glenfiddich</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 750ml, puro malte, 12  			anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>756</p>  		</td>  		<td>  			<p>63</p>  		</td>  		<td>  			<p>Glenfiddich</p>  		</td>  		<td>  			<p>Uisque  			escocês em caixas de 12 garrafas de 750 ml, puro malte, 15  			anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>900</p>  		</td>  		<td>  			<p>150</p>  		</td>  		<td>  			<p>Balvenie</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 6 garrafas de 700 ml, puro malte, 12  			anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>456</p>  		</td>  		<td>  			<p>38</p>  		</td>  		<td>  			<p>Glenfiddich</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 750 ml, puro malte, 18  			anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 4.800 | 400 | Glenfiddich | Uísque escocês em caixas de 12 garrafas de 750ml, puro malte, 12 anos. |
+| 756 | 63 | Glenfiddich | Uisque escocês em caixas de 12 garrafas de 750 ml, puro malte, 15 anos. |
+| 900 | 150 | Balvenie | Uísque escocês em caixas de 6 garrafas de 700 ml, puro malte, 12 anos. |
+| 456 | 38 | Glenfiddich | Uísque escocês em caixas de 12 garrafas de 750 ml, puro malte, 18 anos. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

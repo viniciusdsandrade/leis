@@ -21,7 +21,14 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1º** - Divulgar a relação das empresas selecionadas e das suplentes, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Festival de Locarno", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 27-E de 15 de janeiro de 2019, conforme abaixo discriminado, na ordem de pontuação conferida segundo os critérios do regulamento do Programa de Apoio à Participação Brasileira em Eventos Internacionais 2019:
 
-<table><tr></tr><tr><td><p>PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA</p><p>EM EVENTOS INTERNACIONAIS 2019</p><p>FESTIVAL DE LOCARNO</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Estúdio Giz Produções Ltda. - ME</p></td></tr><tr><td><p>2</p></td><td><p>Aquarela Produções Culturais Ltda.</p></td></tr><tr><td><p>3</p></td><td><p>Multiverso Filmes Produções Artísticas Ltda.</p></td></tr><tr><td><p>4</p></td><td><p>Parnaioca Cinematográfica Ltda. ME</p></td></tr><tr><td><p>5</p></td><td><p>34 Filmes Ltda. ME</p></td></tr></table>
+| PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS INTERNACIONAIS 2019<br>FESTIVAL DE LOCARNO |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Estúdio Giz Produções Ltda. - ME |
+| 2 | Aquarela Produções Culturais Ltda. |
+| 3 | Multiverso Filmes Produções Artísticas Ltda. |
+| 4 | Parnaioca Cinematográfica Ltda. ME |
+| 5 | 34 Filmes Ltda. ME |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

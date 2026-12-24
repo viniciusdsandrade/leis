@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43386/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43386/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43386"
-sha256_texto: "029d448969cac1f323e609b5d25c74914f3f8557c2c5c0e32ff914a9e0abf75a"
+sha256_texto: "def6d69790ed85611fbd850c7dd1b178bd4be2e0c1a74b2d77b79acf9b14f40b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 21, de 27 de junho de 2013
@@ -39,12 +39,13 @@ ANEXO ÚNICO
 
 Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
-<table>   <tr>    <td>    <p>50.010.64397/02</p>    </td>   </tr>  </table>
+50.010.64397/02
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
 Relação das MATRÍCULAS CEI das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>01.652.556/0001-25</p>    </td>    <td>    <p>56.891.880/0001-98</p>    </td>   </tr>  </table>
+| 01.652.556/0001-25 | 56.891.880/0001-98 |
+| --- | --- |
 
 Relação dos CNPJ das pessoas jurídicas excluídas

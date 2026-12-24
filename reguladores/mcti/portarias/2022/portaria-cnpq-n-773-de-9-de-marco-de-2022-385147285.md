@@ -23,7 +23,10 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 Art 2º As atividades de coleta e de remessa estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alexander Romeo Vitarelli</p></td>      <td rowspan="1" colspan="1"><p>University of New England</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dalton James McKinstry</p></td>      <td rowspan="1" colspan="1"><p>City University of New York</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Alexander Romeo Vitarelli | University of New England | Americana |
+| Dalton James McKinstry | City University of New York | Americana |
 
 **Art. 3º** As atividades de coleta autorizadas por meio desta Portaria ficam limitadas às áreas nos municípios do estado do Ceará (CE): Crato, Jardim, Barbalha e Santana do Cariri.
 

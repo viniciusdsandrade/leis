@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64410/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64410/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64410"
-sha256_texto: "92386509a4f1632eb6dde84a789644cea81e41b768b794ed5d63722e1abd5974"
+sha256_texto: "0f5de3b155e9acd970498fa9b79936964d5f0bd1752379f95d0ee7acd840662b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 126, de 21 de maio de 2015
@@ -39,4 +39,8 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td colspan="2">  			<p>ENQUADRAMENTO  			(letra/ nº recibo )</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.024.399/0001-64</p>  		</td>  		<td>  			<p>QUAREZEMIN</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2204.21.00-03</p>  		</td>  		<td>  			<p>D</p>  		</td>  		<td>  			<p>06570903748808</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.024.399/0001-64</p>  		</td>  		<td>  			<p>MARGUERITA  			QUAREZEMIN</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00-03</p>  		</td>  		<td>  			<p>I</p>  		</td>  		<td>  			<p>06571330748812</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo )</td></tr>
+<tr><td>05.024.399/0001-64</td><td>QUAREZEMIN</td><td>De 181ml até 375ml</td><td>2204.21.00-03</td><td>D</td><td>06570903748808</td></tr>
+<tr><td>05.024.399/0001-64</td><td>MARGUERITA QUAREZEMIN</td><td>De 671ml até 1000ml</td><td>2204.21.00-03</td><td>I</td><td>06571330748812</td></tr>
+</table>

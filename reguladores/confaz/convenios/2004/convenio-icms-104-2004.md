@@ -35,7 +35,14 @@ Ficam acrescentados os itens adiante indicados ao Anexo Único do Convênio ICMS
 
 "
 
-<table><tr><td>               <p>      ITEM     </p>    </td>    <td>               <p>      PRODUTO     </p>    </td>    <td>               <p>      PRINCÍPIO ATIVO     </p>    </td>   </tr><tr><td>               <p>      03     </p>    </td>    <td>               <p>      -     </p>    </td>    <td>               <p>      Anticorpo monoclonal humanizado com afinidade específica ao antígeno – CD-52 – Aletuzumab     </p>    </td>   </tr><tr><td>               <p>      04     </p>    </td>    <td>               <p>      -     </p>    </td>    <td>               <p>      Atazanavir     </p>    </td>   </tr><tr><td>               <p>      05     </p>    </td>    <td>               <p>      -     </p>    </td>    <td>               <p>      Bevacizumab     </p>    </td>   </tr><tr><td>               <p>      06     </p>    </td>    <td>               <p>      -     </p>    </td>    <td>               <p>      Erlotinib     </p>    </td>   </tr><tr><td>               <p>      07     </p>    </td>    <td>               <p>      -     </p>    </td>    <td>               <p>      Imunoglobulina – IGG1     </p>    </td>   </tr><tr><td>               <p>      08     </p>    </td>    <td>               <p>      -     </p>    </td>    <td>               <p>      Tipranavir     </p>    </td>   </tr></table>
+| ITEM | PRODUTO | PRINCÍPIO ATIVO |
+| --- | --- | --- |
+| 03 | - | Anticorpo monoclonal humanizado com afinidade específica ao antígeno – CD-52 – Aletuzumab |
+| 04 | - | Atazanavir |
+| 05 | - | Bevacizumab |
+| 06 | - | Erlotinib |
+| 07 | - | Imunoglobulina – IGG1 |
+| 08 | - | Tipranavir |
 
 ".
 

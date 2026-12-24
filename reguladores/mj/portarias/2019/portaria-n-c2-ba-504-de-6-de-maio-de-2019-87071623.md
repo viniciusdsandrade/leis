@@ -25,7 +25,11 @@ O MINISTRO DE ESTADO DA JUSTIÇA E SEGURANÇA PÚBLICA, no uso das atribuições
 
 ## ANEXO XX — QUADRO DE PERMUTAS ENTRE CARGOS EM COMISSÃO DO GRUPO-DIREÇÃO E ASSESSORAMENTO SUPERIORES - DAS E FUNÇÕES COMISSIONADAS DO PODER EXECUTIVO - FCPE
 
-<table><tr></tr><tr><td><p>NÚMERO DO ANEXO À PORTARIA Nº 160, DE 15 DE FEVEREIRO DE 2019</p></td><td><p>NOME DO CARGO</p></td><td><p>CARGO DE ACORDO COM O DECRETO Nº 9.662/2019 DAS/FCPE</p></td><td><p>SITUAÇÃO ATUAL</p><p>(APÓS PERMUTA)</p></td><td><p>NÚMERO DO ANEXO À PORTARIA Nº 160, DE 15 DE FEVEREIRO DE 2019</p></td><td><p>NOME DO CARGO</p></td><td><p>CARGO DE ACORDO COM O DECRETO Nº 9.662/2019 DAS/FCPE</p></td><td><p>SITUAÇÃO ATUAL (APÓS PERMUTA)</p></td></tr><tr><td><p>ANEXO VIII</p></td><td><p>Chefe do Serviço de Apoio Técnico da Subsecretaria de Planejamento e Orçamento da Secretaria-Executiva</p></td><td><p>DAS 101.1</p></td><td><p>FCPE 101.1</p></td><td><p>ANEXO VIII</p></td><td><p>Chefe do Serviço de Execução da Programação Orçamentária da Administração Direta, da Divisão de Orçamento da Administração Direta, da Coordenação de Orçamento, da Coordenação-Geral de Orçamento e Finanças, da Subsecretaria de Planejamento e Orçamento da Secretaria-Executiva</p></td><td><p>FCPE 101.1</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>ANEXO X</p></td><td><p>Coordenador de Políticas de Justiça da Coordenação-Geral de Assuntos Judiciários do Departamento de Promoção de Políticas de Justiça da Secretária Nacional de Justiça do Ministério da Justiça e Segurança Pública</p></td><td><p>FCPE 101.3</p></td><td><p>DAS 101.3</p></td><td><p>ANEXO X</p></td><td><p>Coordenador de Elegibilidade da Coordenação-Geral do Comitê Nacional para os Refugiados do Departamento de Migrações de Secretária Nacional de Justiça do Ministério da Justiça e Segurança Pública</p></td><td><p>DAS 101.3</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>ANEXO XII</p></td><td><p>Assessor Técnico do Chefe de Gabinete do Secretário Nacional de Políticas sobre Drogas</p></td><td><p>FCPE 102.3</p></td><td><p>DAS 102.3</p></td><td><p>ANEXO XII</p></td><td><p>Assessor Técnico do Diretor de Políticas Públicas e Articulação Institucional da Secretaria Nacional de Políticas sobre Drogas</p></td><td><p>DAS 102.3</p></td><td><p>FCPE 102.3</p></td></tr></table>
+| NÚMERO DO ANEXO À PORTARIA Nº 160, DE 15 DE FEVEREIRO DE 2019 | NOME DO CARGO | CARGO DE ACORDO COM O DECRETO Nº 9.662/2019 DAS/FCPE | SITUAÇÃO ATUAL<br>(APÓS PERMUTA) | NÚMERO DO ANEXO À PORTARIA Nº 160, DE 15 DE FEVEREIRO DE 2019 | NOME DO CARGO | CARGO DE ACORDO COM O DECRETO Nº 9.662/2019 DAS/FCPE | SITUAÇÃO ATUAL (APÓS PERMUTA) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANEXO VIII | Chefe do Serviço de Apoio Técnico da Subsecretaria de Planejamento e Orçamento da Secretaria-Executiva | DAS 101.1 | FCPE 101.1 | ANEXO VIII | Chefe do Serviço de Execução da Programação Orçamentária da Administração Direta, da Divisão de Orçamento da Administração Direta, da Coordenação de Orçamento, da Coordenação-Geral de Orçamento e Finanças, da Subsecretaria de Planejamento e Orçamento da Secretaria-Executiva | FCPE 101.1 | DAS 101.1 |
+| ANEXO X | Coordenador de Políticas de Justiça da Coordenação-Geral de Assuntos Judiciários do Departamento de Promoção de Políticas de Justiça da Secretária Nacional de Justiça do Ministério da Justiça e Segurança Pública | FCPE 101.3 | DAS 101.3 | ANEXO X | Coordenador de Elegibilidade da Coordenação-Geral do Comitê Nacional para os Refugiados do Departamento de Migrações de Secretária Nacional de Justiça do Ministério da Justiça e Segurança Pública | DAS 101.3 | FCPE 101.3 |
+| ANEXO XII | Assessor Técnico do Chefe de Gabinete do Secretário Nacional de Políticas sobre Drogas | FCPE 102.3 | DAS 102.3 | ANEXO XII | Assessor Técnico do Diretor de Políticas Públicas e Articulação Institucional da Secretaria Nacional de Políticas sobre Drogas | DAS 102.3 | FCPE 102.3 |
 
 .................................................................................................................................................."(NR)
 
@@ -35,15 +39,26 @@ O MINISTRO DE ESTADO DA JUSTIÇA E SEGURANÇA PÚBLICA, no uso das atribuições
 
 CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA-EXECUTIVA
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/FCPE/FG</p></td></tr><tr><td><p>SECRETARIA-EXECUTIVA</p></td><td><p>1</p></td><td><p>Secretário-Executivo</p></td><td><p>NE</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/FCPE/FG |
+| --- | --- | --- | --- |
+| SECRETARIA-EXECUTIVA | 1 | Secretário-Executivo | NE |
 
 ..........................................................................................................................................................
 
-<table><tr></tr><tr><td><p>SUBSECRETARIA DE PLANEJAMENTO E ORÇAMENTO</p></td><td><p>1</p></td><td><p>Subsecretário</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Divisão de Apoio</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Serviço de Apoio Técnico</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Gestão Estratégica e Inovação Institucional</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr></table>
+| SUBSECRETARIA DE PLANEJAMENTO E ORÇAMENTO | 1 | Subsecretário | DAS 101.5 |
+| --- | --- | --- | --- |
+|  | 1 | Assistente Técnico | DAS 102.1 |
+| Divisão de Apoio | 1 | Chefe | DAS 101.2 |
+| Serviço de Apoio Técnico | 1 | Chefe | FCPE 101.1 |
+| Coordenação-Geral de Gestão Estratégica e Inovação Institucional | 1 | Coordenador-Geral | FCPE 101.4 |
 
 ..........................................................................................................................................................
 
-<table><tr></tr><tr><td><p>Serviço de Execução da Programação Orçamentária da Administração Direta</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Divisão de Orçamento de Pessoal</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr><tr><td><p>Coordenação de Finanças</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Gestão das Emendas Parlamentares</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.2</p></td></tr></table>
+| Serviço de Execução da Programação Orçamentária da Administração Direta | 1 | Chefe | DAS 101.1 |
+| --- | --- | --- | --- |
+| Divisão de Orçamento de Pessoal | 1 | Chefe | FCPE 101.2 |
+| Coordenação de Finanças | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Gestão das Emendas Parlamentares | 1 | Chefe | FCPE 101.2 |
 
 ....................................................................................................................................................(NR)
 
@@ -51,15 +66,29 @@ CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA-EXECUTIVA
 
 SECRETARIA NACIONAL DE JUSTIÇA
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/FCPE/FG</p></td></tr><tr><td><p>SECRETARIA NACIONAL DE JUSTIÇA</p></td><td><p>1</p></td><td><p>Secretário</p></td><td><p>DAS 101.6</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/FCPE/FG |
+| --- | --- | --- | --- |
+| SECRETARIA NACIONAL DE JUSTIÇA | 1 | Secretário | DAS 101.6 |
 
 ..........................................................................................................................................................
 
-<table><tr></tr><tr><td><p>DEPARTAMENTO DE PROMOÇÃO DE POLÍTICAS DE JUSTIÇA</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação de Classificação Indicativa</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Serviço de Classificação Indicativa</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>FCPE 101.1</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Assuntos Judiciários</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação de Políticas de Justiça</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>DAS 101.3</p></td></tr><tr><td><p>Divisão de Assuntos Estratégicos</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr></table>
+| DEPARTAMENTO DE PROMOÇÃO DE POLÍTICAS DE JUSTIÇA | 1 | Diretor | DAS 101.5 |
+| --- | --- | --- | --- |
+| Coordenação de Classificação Indicativa | 1 | Coordenador | FCPE 101.3 |
+| Serviço de Classificação Indicativa | 1 | Chefe | FCPE 101.1 |
+| Coordenação-Geral de Assuntos Judiciários | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação de Políticas de Justiça | 1 | Coordenador | DAS 101.3 |
+| Divisão de Assuntos Estratégicos | 1 | Chefe | DAS 101.2 |
 
 .........................................................................................................................................................
 
-<table><tr></tr><tr><td><p>Coordenação-Geral do Comitê Nacional para os Refugiados</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>FCPE 102.1</p></td></tr><tr><td><p>Coordenação de Elegibilidade</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Coordenação de Políticas de Refúgio</p></td><td><p>1</p></td><td><p>Coordenador</p></td><td><p>FCPE 101.3</p></td></tr><tr><td><p>Divisão de Soluções Duradouras</p></td><td><p>1</p></td><td><p>Chefe</p></td><td><p>DAS 101.2</p></td></tr></table>
+| Coordenação-Geral do Comitê Nacional para os Refugiados | 1 | Coordenador-Geral | FCPE 101.4 |
+| --- | --- | --- | --- |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+|  | 1 | Assistente Técnico | FCPE 102.1 |
+| Coordenação de Elegibilidade | 1 | Coordenador | FCPE 101.3 |
+| Coordenação de Políticas de Refúgio | 1 | Coordenador | FCPE 101.3 |
+| Divisão de Soluções Duradouras | 1 | Chefe | DAS 101.2 |
 
 ....................................................................................................................................................(NR)
 
@@ -67,11 +96,19 @@ SECRETARIA NACIONAL DE JUSTIÇA
 
 SECRETARIA NACIONAL DE POLÍTICAS SOBRE DROGAS
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO</p></td><td><p>NE/DAS/FCPE/FG</p></td></tr><tr><td><p>SECRETARIA NACIONAL DE POLÍTICAS SOBRE DROGAS</p></td><td><p>1</p></td><td><p>Secretário</p></td><td><p>DAS 101.6</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Gabinete</p></td><td><p>1</p></td><td><p>Chefe de Gabinete</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>DAS 102.3</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assistente Técnico</p></td><td><p>DAS 102.1</p></td></tr></table>
+| UNIDADE | CARGO/FUNÇÃO/Nº | DENOMINAÇÃO | NE/DAS/FCPE/FG |
+| --- | --- | --- | --- |
+| SECRETARIA NACIONAL DE POLÍTICAS SOBRE DROGAS | 1 | Secretário | DAS 101.6 |
+| Gabinete | 1 | Chefe de Gabinete | DAS 101.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente Técnico | DAS 102.1 |
 
 ..........................................................................................................................................................
 
-<table><tr></tr><tr><td><p>DIRETORIA DE POLÍTICAS PÚBLICAS E ARTICULAÇÃO INSTITUCIONAL</p></td><td><p>1</p></td><td><p>Diretor</p></td><td><p>DAS 101.5</p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Assessor Técnico</p></td><td><p>FCPE 102.3</p></td></tr><tr><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Políticas Públicas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr></table>
+| DIRETORIA DE POLÍTICAS PÚBLICAS E ARTICULAÇÃO INSTITUCIONAL | 1 | Diretor | DAS 101.5 |
+| --- | --- | --- | --- |
+|  | 1 | Assessor Técnico | FCPE 102.3 |
+| Coordenação-Geral de Políticas Públicas | 1 | Coordenador-Geral | DAS 101.4 |
 
 ..................................................................................................................................................."(NR)
 

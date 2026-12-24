@@ -25,7 +25,9 @@ O SECRETÁRIO EXECUTIVO DO MINISTÉRIO DA SAÚDE, no uso das suas atribuições 
 
 "Art. 2º................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>2024-00000337</p></td>      <td rowspan="1" colspan="1"><p>25000.179828/2024-04</p></td>      <td rowspan="1" colspan="1"><p>Implantação de Atividades Esportivas Voltadas para Saúde e Qualidade de Vida da Pessoa Com Deficiência Intelectual e Múltiplas</p></td>      <td rowspan="1" colspan="1"><p>Associação de Pais e Amigos dos Excepcionais de Rolândia</p></td>      <td rowspan="1" colspan="1"><p>75.342.691/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2024-00000600</p></td>      <td rowspan="1" colspan="1"><p>25000.159900/2024-79</p></td>      <td rowspan="1" colspan="1"><p>APAE, por escolha melhor</p></td>      <td rowspan="1" colspan="1"><p>Associação de Pais e Amigos dos Excepcionais de Turvo</p></td>      <td rowspan="1" colspan="1"><p>03.401.009/0001-00</p></td>     </tr>    </tbody>   </table>
+| 2024-00000337 | 25000.179828/2024-04 | Implantação de Atividades Esportivas Voltadas para Saúde e Qualidade de Vida da Pessoa Com Deficiência Intelectual e Múltiplas | Associação de Pais e Amigos dos Excepcionais de Rolândia | 75.342.691/0001-00 |
+| --- | --- | --- | --- | --- |
+| 2024-00000600 | 25000.159900/2024-79 | APAE, por escolha melhor | Associação de Pais e Amigos dos Excepcionais de Turvo | 03.401.009/0001-00 |
 
 (NR)"
 

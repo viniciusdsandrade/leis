@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2156/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2156/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2156"
-sha256_texto: "d9cb93af35cb347e90e974b6c2ef244062785d604cb6ccb88a0b4d34eb7707f5"
+sha256_texto: "edc144589aa267a4421a5b875c8539712172ca57484c50bde34323124095c8be"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 63, de 2 de outubro de 1997
@@ -27,7 +27,7 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso de suas atribuições, e tendo em vista
 
 NÚMERO NÚMERO VALOR DA MERCADORIA LOCAL IMPORTADOR DE REGISTRO DI DE EMBARQUE (US$ FOB) (CGC/CPF) 05964994000260 970533741-1 98.737,00 96606579000100 970108646-5 13.516,00
 
-<table>      <tbody>        <tr>          <td>            <div>                   NÚMERO          NÚMERO       VALOR DA MERCADORIA LOCAL     IMPORTADOR    DE REGISTRO DI     DE EMBARQUE (US$ FOB)     (CGC/CPF)  05964994000260    970533741-1            98.737,00  96606579000100    970108646-5            13.516,00            </div>          </td>        </tr>      </tbody>    </table>
+NÚMERO NÚMERO VALOR DA MERCADORIA LOCAL IMPORTADOR DE REGISTRO DI DE EMBARQUE (US$ FOB) (CGC/CPF) 05964994000260 970533741-1 98.737,00 96606579000100 970108646-5 13.516,00
 
 2\. Este ato declaratório entra em vigor na data de sua publicação.
 

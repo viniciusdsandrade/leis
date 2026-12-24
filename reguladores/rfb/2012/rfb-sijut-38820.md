@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/38820/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/38820/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "38820"
-sha256_texto: "e2d5f3036a7a9e30c369af4cfaefd472e3f73abdc2a296a01d8033eab40f7f37"
+sha256_texto: "c4f94b439c02789ea9cf2d58fa57b46e5bb299fe740aef0bf2ff7f59770a96df"
 baixado_em: "2026-10-21"
 ---
 # Portaria Sutri nº 2306, de 24 de outubro de 2012
@@ -35,4 +35,26 @@ ANEXO ÚNICO
 
 RELAÇÃO DE PROCESSOS A SEREM TRANSFERIDOS DA DRJ/ FORTALEZA (CE) PARA A DRJ/ CAMPO GRANDE (MS)
 
-<table>   <tr>    <td>    <p>10315.720377/2012-31 </p>    </td>   </tr>   <tr>    <td>    <p>10315.720376/2012-96 </p>    </td>   </tr>   <tr>    <td>    <p>10320.721501/2012-14 </p>    </td>   </tr>   <tr>    <td>    <p>10320.721502/2012-51 </p>    </td>   </tr>   <tr>    <td>    <p>10315.720097/2012-22 </p>    </td>   </tr>   <tr>    <td>    <p>10315.720104/2012-96 </p>    </td>   </tr>   <tr>    <td>    <p>10380.724234/2012-14 </p>    </td>   </tr>   <tr>    <td>    <p>10380.724236/2012-11 </p>    </td>   </tr>   <tr>    <td>    <p>10325.720474/2012-12 </p>    </td>   </tr>   <tr>    <td>    <p>10325.720475/2012-59 </p>    </td>   </tr>   <tr>    <td>    <p>10380.733206/2011-15 </p>    </td>   </tr>   <tr>    <td>    <p>10380.733208/2011-04 </p>    </td>   </tr>  </table>
+10315.720377/2012-31
+
+10315.720376/2012-96
+
+10320.721501/2012-14
+
+10320.721502/2012-51
+
+10315.720097/2012-22
+
+10315.720104/2012-96
+
+10380.724234/2012-14
+
+10380.724236/2012-11
+
+10325.720474/2012-12
+
+10325.720475/2012-59
+
+10380.733206/2011-15
+
+10380.733208/2011-04

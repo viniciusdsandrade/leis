@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/37902/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/37902/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "37902"
-sha256_texto: "77aa7829a30dce7eb0ca4bb6c4b8b2a4385dcc687f92fd37bbf9effb2301247b"
+sha256_texto: "93774ba236055bda8a2ba58787aaa4562b37ac7cb77fbc4aa3ceba342ff48be2"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 206, de 15 de maio de 2012
@@ -41,4 +41,18 @@ GUIDO MANTEGA
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Código </p>    </td>    <td>    <p>Descrição CNAE </p>    </td>   </tr>   <tr>    <td>    <p>13.1 </p>    </td>    <td>    <p>Preparação e fiação de fibras têxteis </p>    </td>   </tr>   <tr>    <td>    <p>13.2 </p>    </td>    <td>    <p>Tecelagem, exceto malha </p>    </td>   </tr>   <tr>    <td>    <p>13.3 </p>    </td>    <td>    <p>Fabricação de tecidos de malha </p>    </td>   </tr>   <tr>    <td>    <p>13.4 </p>    </td>    <td>    <p>Acabamentos em fios, tecidos e artefatos têxteis </p>    </td>   </tr>   <tr>    <td>    <p>13.5 </p>    </td>    <td>    <p>Fabricação de artefatos têxteis, exceto vestuário </p>    </td>   </tr>   <tr>    <td>    <p>14.1 </p>    </td>    <td>    <p>Confecção de artigos do vestuário e acessórios </p>    </td>   </tr>   <tr>    <td>    <p>14.2 </p>    </td>    <td>    <p>Fabricação de artigos de malharia e tricotagem </p>    </td>   </tr>   <tr>    <td>    <p>15.1 </p>    </td>    <td>    <p>Curtimento e outras preparações de couro </p>    </td>   </tr>   <tr>    <td>    <p>15.2 </p>    </td>    <td>    <p>Fabricação artigos para viagem e artefatos diversos de    couro </p>    </td>   </tr>   <tr>    <td>    <p>15.3 </p>    </td>    <td>    <p>Fabricação de calçados </p>    </td>   </tr>   <tr>    <td>    <p>15.4 </p>    </td>    <td>    <p>Fabricação de partes para calçados, de qualquer material </p>    </td>   </tr>   <tr>    <td>    <p>29.4 </p>    </td>    <td>    <p>Fabricação de peças e acessórios para veículos automotores    </p>    </td>   </tr>   <tr>    <td>    <p>31.0 </p>    </td>    <td>    <p>Fabricação de móveis </p>    </td>   </tr>  </table>
+| Código | Descrição CNAE |
+| --- | --- |
+| 13.1 | Preparação e fiação de fibras têxteis |
+| 13.2 | Tecelagem, exceto malha |
+| 13.3 | Fabricação de tecidos de malha |
+| 13.4 | Acabamentos em fios, tecidos e artefatos têxteis |
+| 13.5 | Fabricação de artefatos têxteis, exceto vestuário |
+| 14.1 | Confecção de artigos do vestuário e acessórios |
+| 14.2 | Fabricação de artigos de malharia e tricotagem |
+| 15.1 | Curtimento e outras preparações de couro |
+| 15.2 | Fabricação artigos para viagem e artefatos diversos de couro |
+| 15.3 | Fabricação de calçados |
+| 15.4 | Fabricação de partes para calçados, de qualquer material |
+| 29.4 | Fabricação de peças e acessórios para veículos automotores |
+| 31.0 | Fabricação de móveis |

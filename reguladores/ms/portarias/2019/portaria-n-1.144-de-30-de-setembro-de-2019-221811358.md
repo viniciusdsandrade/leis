@@ -31,7 +31,11 @@ Considerando a avaliação das áreas técnicas do Departamento de Atenção Esp
 
 **Art. 1º** Ficam alterados, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, os nomes, descrições e atributos dos procedimentos a seguir especificados:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOME</p></td><td><p>ALTERAÇÕES</p></td></tr><tr><td><p>07.02.03.010-4</p></td><td><p>COMPONENTE ACETABULAR METALICO DE FIXACAO BIOLOGICA PRIMARIA / REVISAO</p></td><td><p>Incluir descrição: Prótese para artroplastia de quadril primária ou de revisão. Na artroplastia de revisão, o componente acetabular poderá ser de material metálico diverso daquele da implantação primária.</p></td></tr><tr><td><p>07.02.03.013-9</p></td><td><p>COMPONENTE CEFÁLICO P/ ARTROPLASTIA TOTAL DO QUADRIL (INCLUI PROTESE).</p></td><td><p>Incluir descrição: Consiste em Prótese para substituição da articulação do quadril. O procedimento tem como foco o restabelecimento da</p></td></tr><tr><td></td><td></td><td><p>função da articulação coxofemoral a partir da troca da articulação do quadril por prótese articulada de materiais metálicos biocompatíveis.</p></td></tr></table>
+| CÓDIGO | NOME | ALTERAÇÕES |
+| --- | --- | --- |
+| 07.02.03.010-4 | COMPONENTE ACETABULAR METALICO DE FIXACAO BIOLOGICA PRIMARIA / REVISAO | Incluir descrição: Prótese para artroplastia de quadril primária ou de revisão. Na artroplastia de revisão, o componente acetabular poderá ser de material metálico diverso daquele da implantação primária. |
+| 07.02.03.013-9 | COMPONENTE CEFÁLICO P/ ARTROPLASTIA TOTAL DO QUADRIL (INCLUI PROTESE). | Incluir descrição: Consiste em Prótese para substituição da articulação do quadril. O procedimento tem como foco o restabelecimento da |
+|  |  | função da articulação coxofemoral a partir da troca da articulação do quadril por prótese articulada de materiais metálicos biocompatíveis. |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão dos Sistemas de Informação em Saúde do Departamento de Regulação, Avaliação e Controle de Sistemas (CGSI/DRAC) da Secretaria de Atenção Especializada à Saúde a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS (SIGTAP) com vistas a implantar as alterações definidas por esta Portaria.
 

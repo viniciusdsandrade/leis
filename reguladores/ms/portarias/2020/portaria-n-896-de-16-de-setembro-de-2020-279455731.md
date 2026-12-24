@@ -27,7 +27,10 @@ Considerando a avaliação da Coordenação Geral do Componente Especializado da
 
 **Art. 1º** Ficam alterados os atributos do medicamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, conforme se segue:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO/NOME</p></td><td rowspan="1" colspan="1"><p>ALTERAÇÕES</p></td></tr><tr><td rowspan="1" colspan="1"><p>06.04.38.010-0 ETANERCEPTE 50 mg INJETÁVEL (POR FRASCO AMPOLA OU SERINGA PREENCHIDA) (BIOSSIMILAR A)</p></td><td rowspan="1" colspan="1"><p>Excluir CID-10: M48.8</p><p>Incluir CID-10: M46.8</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Idade mínima: de 0 mês(es) para 18 anos</p></td></tr></table>
+| CÓDIGO/NOME | ALTERAÇÕES |
+| --- | --- |
+| 06.04.38.010-0 ETANERCEPTE 50 mg INJETÁVEL (POR FRASCO AMPOLA OU SERINGA PREENCHIDA) (BIOSSIMILAR A) | Excluir CID-10: M48.8<br>Incluir CID-10: M46.8 |
+|  | Idade mínima: de 0 mês(es) para 18 anos |
 
 **Art. 2º** Cabe a Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde (CGSI/DRAC/SAES/MS) a adoção de providências necessárias para adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e Órteses, Próteses e Materiais Especiais do SUS - SIGTAP e o Repositório de Terminologias em Saúde - RTS, com vistas a implantar as alterações definidas por esta Portaria.
 

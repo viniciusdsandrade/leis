@@ -37,7 +37,9 @@ O Anexo Único do Convênio ICMS 87/02 , de 28 de junho de 2002, fica acrescido 
 
 "
 
-<table><tr><td>            <p>     Item    </p>   </td>   <td>            <p>     Fármacos    </p>   </td>   <td>            <p>     NBM/SH-NCM     <br>     Fármacos    </p>   </td>   <td>            <p>     Medicamentos    </p>   </td>   <td>            <p>     NBM/SH-NCM     <br>     Medicamentos    </p>   </td>  </tr><tr><td>            <p>     119    </p>   </td>   <td>            <p>     Levodopa + Carbidopa + Entacapona    </p>   </td>   <td>            <p>     2937.39.11/    </p>    <p>     2928.00.20/    </p>    <p>     2922.50.99    </p>   </td>   <td>            <p>     Levodopa 50 mg + Carbidopa 12,5 mg + Entacapona 200 mg - por comprimido    </p>    <p>     Levodopa 100 mg + Carbidopa 25 mg + Entacapona 200 mg - por comprimido    </p>    <p>     Levodopa 150 mg + Carbidopa 37,5 mg + Entacapona 200 mg - por comprimido    </p>   </td>   <td>            <p>     3003.90.49/    </p>    <p>     3004.90.39    </p>   </td>  </tr></table>
+| Item | Fármacos | NBM/SH-NCM<br>Fármacos | Medicamentos | NBM/SH-NCM<br>Medicamentos |
+| --- | --- | --- | --- | --- |
+| 119 | Levodopa + Carbidopa + Entacapona | 2937.39.11/<br>2928.00.20/<br>2922.50.99 | Levodopa 50 mg + Carbidopa 12,5 mg + Entacapona 200 mg - por comprimido<br>Levodopa 100 mg + Carbidopa 25 mg + Entacapona 200 mg - por comprimido<br>Levodopa 150 mg + Carbidopa 37,5 mg + Entacapona 200 mg - por comprimido | 3003.90.49/<br>3004.90.39 |
 
 ".
 

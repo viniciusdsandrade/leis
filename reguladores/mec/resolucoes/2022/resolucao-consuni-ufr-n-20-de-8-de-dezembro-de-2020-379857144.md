@@ -263,4 +263,27 @@ Presidente do Conselho
 
 MODELO DE PLANO DE TRABALHO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>IDENTIFICAÇAO DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Título do Projeto</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Unidade Proponente</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>IDENTIFICAÇAO DOS PARTÍCIPES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p><strong>Universidade Federal de Rondonópolis</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Fundação Contratada:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>COORDENADOR(A) DO PROJETO 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome completo</p></td>      <td rowspan="1" colspan="1"><p>CPF/Matrícula SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Telefone fixo:</p></td>      <td rowspan="1" colspan="2"><p>Telefone celular:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>E-mail:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Banco e Agência:</p></td>      <td rowspan="1" colspan="1"><p>Conta corrente específica:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CLASSIFICAÇAO DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>Desenvolvimento Cientifico e Tecnológico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>Desenvolvimento Institucional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>Ensino de Pós Graduação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>Extensão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>Pesquisa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>Editoração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>Inovação Tecnológica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="3"><p>Outros: (Especificar)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">IDENTIFICAÇAO DO PROJETO</td></tr>
+<tr><td colspan="2">Título do Projeto</td><td></td><td></td></tr>
+<tr><td colspan="2">Unidade Proponente</td><td></td><td></td></tr>
+<tr><td colspan="4">IDENTIFICAÇAO DOS PARTÍCIPES</td></tr>
+<tr><td colspan="4"><strong>Universidade Federal de Rondonópolis</strong></td></tr>
+<tr><td colspan="4">Fundação Contratada:</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">COORDENADOR(A) DO PROJETO 1</td></tr>
+<tr><td colspan="3">Nome completo</td><td>CPF/Matrícula SIAPE:</td></tr>
+<tr><td colspan="2">Telefone fixo:</td><td colspan="2">Telefone celular:</td></tr>
+<tr><td colspan="4">E-mail:</td></tr>
+<tr><td colspan="3">Banco e Agência:</td><td>Conta corrente específica:</td></tr>
+<tr><td colspan="4">CLASSIFICAÇAO DO PROJETO</td></tr>
+<tr><td></td><td colspan="3">Desenvolvimento Cientifico e Tecnológico</td></tr>
+<tr><td></td><td colspan="3">Desenvolvimento Institucional</td></tr>
+<tr><td></td><td colspan="3">Ensino de Pós Graduação</td></tr>
+<tr><td></td><td colspan="3">Extensão</td></tr>
+<tr><td></td><td colspan="3">Pesquisa</td></tr>
+<tr><td></td><td colspan="3">Editoração</td></tr>
+<tr><td></td><td colspan="3">Inovação Tecnológica</td></tr>
+<tr><td></td><td colspan="3">Outros: (Especificar)</td></tr>
+</table>

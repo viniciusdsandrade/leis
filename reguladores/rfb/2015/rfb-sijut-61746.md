@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61746/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61746/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61746"
-sha256_texto: "a57f07d62019a329927e4e0d98e6972f1880ed3208593dabcd9009aa73dbb4c4"
+sha256_texto: "5bf57a6b81a5539f989b2f51b9573d6bd3e056f5281ead1408e37bc87be44f69"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 14, de 2 de março de 2015
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 – Inaptidão das empresas abaixo relacionadas, em razão de a pessoa jurídica não ter sido localizada no endereço informado no CNPJ:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.244.436/0001-40</p>  		</td>  		<td>  			<p>SEQUI-SERVIÇOS  			E EQUIPAMENTOS LTDA- ME   			</p>  		</td>  		<td>  			<p>10580.730.535/2014-92</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14.437.230/0001-27</p>  		</td>  		<td>  			<p>SERTEL  			SERVIÇOS DE INSTALAÇÕES TERMICAS LTDA</p>  		</td>  		<td>  			<p>10580.721.349/2015-43</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 05.244.436/0001-40 | SEQUI-SERVIÇOS E EQUIPAMENTOS LTDA- ME | 10580.730.535/2014-92 |
+| 14.437.230/0001-27 | SERTEL SERVIÇOS DE INSTALAÇÕES TERMICAS LTDA | 10580.721.349/2015-43 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

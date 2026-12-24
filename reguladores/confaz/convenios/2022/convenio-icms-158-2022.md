@@ -39,7 +39,9 @@ CONVÊNIO
 
 **Cláusula quarta** A linha referente ao Estado do Espírito Santo fica acrescida ao Anexo Único do Convênio ICMS nº 123/22 com a seguinte redação:
 
-<table><tbody><tr><td> <p>UF</p> <p> </p> </td> <td> <p>RELAÇÃO PROPORCIONAL</p> <p> </p> </td> </tr><tr><td> <p>ES</p> </td> <td> <p>84,30%</p> </td> </tr></tbody></table>
+| UF | RELAÇÃO PROPORCIONAL |
+| --- | --- |
+| ES | 84,30% |
 
 **Cláusula quinta** As disposições contidas no Convênio ICMS nº 123/22 ficam prorrogadas até 31 de dezembro de 2022.
 

@@ -37,7 +37,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 17.935</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2173565</p></td><td><p>Hospital Nossa Senhora das Mercês - São João Del Rei/MG</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>10</p></td></tr></table>
+| Proposta SAIPS: 17.935 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2173565 | Hospital Nossa Senhora das Mercês - São João Del Rei/MG |  |
+| Leito: 26.01 Adulto |  | 10 |
 
 **Art. 2º** A referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 
@@ -55,4 +58,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>CÓD</p></td><td><p>N° de leitos</p></td><td><p>Valor anual</p></td></tr><tr><td><p>MG</p></td><td><p>316250</p></td><td><p>São João Del Rei</p></td><td><p>2173565</p></td><td><p>Hospital Nossa Senhora das Mercês</p></td><td><p>Municipal</p></td><td><p>82.18</p></td><td><p>04</p></td><td><p>R$ 1.051.200,00</p></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | CÓD | N° de leitos | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 316250 | São João Del Rei | 2173565 | Hospital Nossa Senhora das Mercês | Municipal | 82.18 | 04 | R$ 1.051.200,00 |

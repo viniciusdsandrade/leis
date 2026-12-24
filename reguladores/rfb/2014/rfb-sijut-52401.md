@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52401/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52401/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52401"
-sha256_texto: "6ebc0d2c63ff52d5eb79452f16a829fca7502914727f4e08629709f30e4d73f8"
+sha256_texto: "964fc0d4cfe83938c89b14eb6fe99f5e7055d27d158e2e9f5b80d0835ab2b573"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 20, de 12 de maio de 2014
@@ -27,7 +27,11 @@ Art.1º.- O estabelecimento da empresa CELIA DELGADO DUQUE, CNPJ 03.428.191/0001
 
 Art. 2º.- O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE DO RECIPIENTE (ml)</p>    </td>   </tr>   <tr>    <td>    <p>DUQUE AMBURANA OURO</p>    </td>    <td>    <p>750</p>    </td>   </tr>   <tr>    <td>    <p>DUQUE CARVALHO OURO</p>    </td>    <td>    <p>750</p>    </td>   </tr>   <tr>    <td>    <p>DUQUE    PRATA</p>    </td>    <td>    <p>750</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE (ml) |
+| --- | --- |
+| DUQUE AMBURANA OURO | 750 |
+| DUQUE CARVALHO OURO | 750 |
+| DUQUE PRATA | 750 |
 
 **Art. 3º** – A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

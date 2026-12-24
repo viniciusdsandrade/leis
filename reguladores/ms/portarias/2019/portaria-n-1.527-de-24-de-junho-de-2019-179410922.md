@@ -51,4 +51,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>PROPOSTA</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO</p></td><td><p>NUP - SEI</p></td><td><p>VALOR ANUAL DE QUALIFICAÇÃO R$</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>SC</p></td><td><p>Herval D'Oeste</p></td><td><p>420670</p><p></p></td><td><p>7584717</p></td><td><p>96774</p></td><td><p>Opção III</p></td><td><p>82.41</p></td><td><p>25000.087119/2015-02</p></td><td><p>840.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | PROPOSTA | CUSTEIO | CÓDIGO DE INCENTIVO | NUP - SEI | VALOR ANUAL DE QUALIFICAÇÃO R$ | GESTÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Herval D'Oeste | 420670 | 7584717 | 96774 | Opção III | 82.41 | 25000.087119/2015-02 | 840.000,00 | Municipal |

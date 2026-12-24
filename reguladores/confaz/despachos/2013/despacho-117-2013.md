@@ -25,6 +25,11 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 117 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>ELO AUTOMAÇÃO COMERCIAL LTDA.</p> </td> <td> <p>04.320.803/0001-84</p> </td> <td> <p>Praça Godofredo Leopoldino de Azeredo nº 205 Qd.19 Lt.6-E - Setor Coimbra</p> <p>Goiânia-GO</p> <p>CEP: 74535-540</p> </td> </tr><tr><td> <p>DATA BIT COMERCIO E SERVIÇOS EM INFORMATICA LTDA</p> </td> <td> <p>12.513692/0001-50</p> </td> <td> <p>Av. Princesa Isabel,320 SALA 01 - Parque Recreio</p> <p>Contegem - MG</p> <p>CEP: 32110-000</p> </td> </tr><tr><td> <p>SYNDATA INFORMÁTICA E AUTOMAÇÃO COMERCIAL LTDA.</p> </td> <td> <p>08.957.132/0001-18</p> </td> <td> <p>Avenida Perimetral nº 1971 Qd. R-05 Lt. 25 - Setor Oeste</p> <p>Goiânia-GO</p> <p>CEP: 74.125-095</p> </td> </tr><tr><td> <p>VIA COMPUTADORES LTDA.</p> </td> <td> <p>07.598.729/0001-50</p> </td> <td> <p>Rua Dr. Herbster, 132,</p> <p>Centro, Pedro Leopoldo, MG</p> <p>CEP: 33600-000</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| ELO AUTOMAÇÃO COMERCIAL LTDA. | 04.320.803/0001-84 | Praça Godofredo Leopoldino de Azeredo nº 205 Qd.19 Lt.6-E - Setor Coimbra<br>Goiânia-GO<br>CEP: 74535-540 |
+| DATA BIT COMERCIO E SERVIÇOS EM INFORMATICA LTDA | 12.513692/0001-50 | Av. Princesa Isabel,320 SALA 01 - Parque Recreio<br>Contegem - MG<br>CEP: 32110-000 |
+| SYNDATA INFORMÁTICA E AUTOMAÇÃO COMERCIAL LTDA. | 08.957.132/0001-18 | Avenida Perimetral nº 1971 Qd. R-05 Lt. 25 - Setor Oeste<br>Goiânia-GO<br>CEP: 74.125-095 |
+| VIA COMPUTADORES LTDA. | 07.598.729/0001-50 | Rua Dr. Herbster, 132,<br>Centro, Pedro Leopoldo, MG<br>CEP: 33600-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

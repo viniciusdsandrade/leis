@@ -45,4 +45,10 @@ CAIO MARIO PAES DE ANDRADE
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Função</p></td><td rowspan="1" colspan="1"><p>Quantidade</p></td></tr><tr><td rowspan="1" colspan="1"><p>Agente de Pesquisas e Mapeamento</p></td><td rowspan="1" colspan="1"><p>5.623</p></td></tr><tr><td rowspan="1" colspan="1"><p>Supervisor de Coleta e Qualidade</p></td><td rowspan="1" colspan="1"><p>552</p></td></tr><tr><td rowspan="1" colspan="1"><p>Agente de Pesquisas por Telefone</p></td><td rowspan="1" colspan="1"><p>300</p></td></tr><tr><td rowspan="1" colspan="1"><p>Supervisor de Pesquisas</p></td><td rowspan="1" colspan="1"><p>25</p></td></tr><tr><td rowspan="1" colspan="1"><p>Total</p></td><td rowspan="1" colspan="1"><p>6.500</p></td></tr></table>
+| Função | Quantidade |
+| --- | --- |
+| Agente de Pesquisas e Mapeamento | 5.623 |
+| Supervisor de Coleta e Qualidade | 552 |
+| Agente de Pesquisas por Telefone | 300 |
+| Supervisor de Pesquisas | 25 |
+| Total | 6.500 |

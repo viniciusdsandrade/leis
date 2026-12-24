@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE SUBSTITUTO, no uso da atribuiçã
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.170052/2023-78</p></td>      <td rowspan="1" colspan="1"><p>XXX.881.829-XX</p></td>      <td rowspan="1" colspan="1"><p>LUCAS MATHEUS FORQUIM</p></td>      <td rowspan="1" colspan="1"><p>4106126</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>MANDIRITUBA</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.143700/2023-13</p></td>      <td rowspan="1" colspan="1"><p>XXX.716.855-XX</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL BACELAR LEITE</p></td>      <td rowspan="1" colspan="1"><p>4306050</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>TIO HUGO</p></td>      <td rowspan="1" colspan="1"><p>05/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.170052/2023-78 | XXX.881.829-XX | LUCAS MATHEUS FORQUIM | 4106126 | PR | MANDIRITUBA | 08/04/2024 |
+| 25000.143700/2023-13 | XXX.716.855-XX | RAFAEL BACELAR LEITE | 4306050 | RS | TIO HUGO | 05/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.170052/2023-78</p></td>      <td rowspan="1" colspan="1"><p>XXX.881.829-XX</p></td>      <td rowspan="1" colspan="1"><p>LUCAS MATHEUS FORQUIM</p></td>      <td rowspan="1" colspan="1"><p>4306285</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>TIO HUGO</p></td>      <td rowspan="1" colspan="1"><p>19/09/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.143700/2023-13</p></td>      <td rowspan="1" colspan="1"><p>XXX.716.855-XX</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL BACELAR LEITE</p></td>      <td rowspan="1" colspan="1"><p>4106294</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>MANDIRITUBA</p></td>      <td rowspan="1" colspan="1"><p>19/09/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.170052/2023-78 | XXX.881.829-XX | LUCAS MATHEUS FORQUIM | 4306285 | RS | TIO HUGO | 19/09/2024 |
+| 25000.143700/2023-13 | XXX.716.855-XX | RAFAEL BACELAR LEITE | 4106294 | PR | MANDIRITUBA | 19/09/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

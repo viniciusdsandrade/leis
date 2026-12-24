@@ -33,7 +33,12 @@ CONVÊNIO
 
 Ficam incluídos na relação constante da cláusula primeira do Convênio ICMS 67/95 , de 26 de outubro de 1995, os produtos a seguir especificados, classificados nos códigos a seguir indicados da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH:
 
-<table><tr><td>               <p>      DESCRIÇÃO DO PRODUTO     </p>    </td>    <td>               <p>      CLASSIFICAÇÃO FISCAL     </p>    </td>   </tr><tr><td>               <p>      tira de aço alto carbono, laminada a frio     </p>    </td>    <td>               <p>      7226.20.0000 e 7226.92.0000     </p>    </td>   </tr><tr><td>               <p>      tira de aço baixo carbono, laminada a frio, metalizada     </p>    </td>    <td>               <p>      7212.29.0000     </p>    </td>   </tr><tr><td>               <p>      tira de aço inoxidável, laminada a frio     </p>    </td>    <td>               <p>      7220.20.0000     </p>    </td>   </tr><tr><td>               <p>      tira de níquel, laminada a frio     </p>    </td>    <td>               <p>      7226.92.0000     </p>    </td>   </tr></table>
+| DESCRIÇÃO DO PRODUTO | CLASSIFICAÇÃO FISCAL |
+| --- | --- |
+| tira de aço alto carbono, laminada a frio | 7226.20.0000 e 7226.92.0000 |
+| tira de aço baixo carbono, laminada a frio, metalizada | 7212.29.0000 |
+| tira de aço inoxidável, laminada a frio | 7220.20.0000 |
+| tira de níquel, laminada a frio | 7226.92.0000 |
 
 **Cláusula segunda**
 

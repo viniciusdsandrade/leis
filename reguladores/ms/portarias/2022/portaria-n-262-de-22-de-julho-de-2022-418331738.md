@@ -39,11 +39,19 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Estado da Saúde - HEMOSC</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 82.951.245/0022-93</p><p>CNES: 4059956</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Secretaria de Estado da Saúde - HEMOSC</td><td>CNPJ: 82.951.245/0022-93<br>CNES: 4059956</td></tr>
+</table>
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grupo de Apoio à Criança com Câncer - Bahia</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 32.605.917/0001-06</p><p>CNES: 3966445</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Grupo de Apoio à Criança com Câncer - Bahia</td><td>CNPJ: 32.605.917/0001-06<br>CNES: 3966445</td></tr>
+</table>
 
 **Art. 2º** Ficam recadastrados os estabelecimentos de saúde abaixo relacionados, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -51,11 +59,19 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria de Estado da Saúde - HEMOSC</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 82.951.245/0022-93</p><p>CNES: 4059956</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Secretaria de Estado da Saúde - HEMOSC</td><td>CNPJ: 82.951.245/0022-93<br>CNES: 4059956</td></tr>
+</table>
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grupo de Apoio à Criança com Câncer - Bahia</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 32.605.917/0001-06</p><p>CNES: 3966445</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Grupo de Apoio à Criança com Câncer - Bahia</td><td>CNPJ: 32.605.917/0001-06<br>CNES: 3966445</td></tr>
+</table>
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

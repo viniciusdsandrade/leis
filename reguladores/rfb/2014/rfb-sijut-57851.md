@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57851/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57851/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57851"
-sha256_texto: "14f1c218437f45ac2b66864f78d24e1f23fed6f35b34492c624a55a8971fd794"
+sha256_texto: "b978073273e6c9f7d21235caa48fac750b329644251773f8f8bea1876612da84"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 57, de 30 de outubro de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 – Nulidade dos estabelecimentos abaixo, em razão de vício verificado nos seus documentos de constituição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.195.324/0001-95</p>  		</td>  		<td>  			<p>NOSSO  			COMÉRCIO DE ALIMENTOS LTDA - ME</p>  		</td>  		<td>  			<p>10580.720895/2011-33</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.470.534/0001-60</p>  		</td>  		<td>  			<p>FABIO  			MAURO DE MEDEIROS E ALBUQUERQUE 74222317691</p>  		</td>  		<td>  			<p>12965.001612/2010-81</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 01.195.324/0001-95 | NOSSO COMÉRCIO DE ALIMENTOS LTDA - ME | 10580.720895/2011-33 |
+| 12.470.534/0001-60 | FABIO MAURO DE MEDEIROS E ALBUQUERQUE 74222317691 | 12965.001612/2010-81 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

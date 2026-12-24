@@ -27,11 +27,19 @@ CONSIDERANDO o comunicado ao Ministério da Economia, em cumprimento à Portaria
 
 I - Alteração da TBP conforme quadro abaixo a partir de zero hora do dia 1º de janeiro de 2020;
 
-<table><tr></tr><tr><td><p>QUADRO DE TARIFA BÁSICA (TB)</p></td></tr><tr><td><p>Categorias</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td></tr><tr><td><p>dez/18</p></td><td><p>3,61493</p></td><td><p>7,22985</p></td><td><p>10,84478</p></td><td><p>14,45970</p></td><td><p>18,07463</p></td><td><p>21,68955</p></td><td><p>5,42239</p></td><td><p>7,22985</p></td></tr><tr><td><p>dez/19</p></td><td><p>3,52586</p></td><td><p>7,05171</p></td><td><p>10,57757</p></td><td><p>14,10343</p></td><td><p>17,62928</p></td><td><p>21,15514</p></td><td><p>5,28878</p></td><td><p>7,05171</p></td></tr></table>
+| QUADRO DE TARIFA BÁSICA (TB) |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Categorias | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| dez/18 | 3,61493 | 7,22985 | 10,84478 | 14,45970 | 18,07463 | 21,68955 | 5,42239 | 7,22985 |
+| dez/19 | 3,52586 | 7,05171 | 10,57757 | 14,10343 | 17,62928 | 21,15514 | 5,28878 | 7,05171 |
 
 II - Alteração da TBP conforme quadro abaixo a partir de zero hora do dia 1º de janeiro de 2021;
 
-<table><tr></tr><tr><td><p>QUADRO DE TARIFA BÁSICA (TB)</p></td></tr><tr><td><p>Categorias</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td></tr><tr><td><p>dez/19</p></td><td><p>3,52586</p></td><td><p>7,05171</p></td><td><p>10,57757</p></td><td><p>14,10343</p></td><td><p>17,62928</p></td><td><p>21,15514</p></td><td><p>5,28878</p></td><td><p>7,05171</p></td></tr><tr><td><p>dez/20</p></td><td><p>3,58205</p></td><td><p>7,16411</p></td><td><p>10,74616</p></td><td><p>14,32821</p></td><td><p>17,91027</p></td><td><p>21,49232</p></td><td><p>5,37309</p></td><td><p>7,16411</p></td></tr></table>
+| QUADRO DE TARIFA BÁSICA (TB) |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Categorias | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| dez/19 | 3,52586 | 7,05171 | 10,57757 | 14,10343 | 17,62928 | 21,15514 | 5,28878 | 7,05171 |
+| dez/20 | 3,58205 | 7,16411 | 10,74616 | 14,32821 | 17,91027 | 21,49232 | 5,37309 | 7,16411 |
 
 **Parágrafo único.** As disposições do Quadro Tarifário do item II estão sujeitas às alterações decorrentes da revisão tarifária com vigência a partir de 1º de janeiro de 2021.
 
@@ -39,11 +47,17 @@ II - Alteração da TBP conforme quadro abaixo a partir de zero hora do dia 1º 
 
 **Art. 3º** Alterar, em consequência, as Tarifas Básicas de Pedágio reajustadas, antes do arredondamento, segundo o quadro a seguir:
 
-<table><tr></tr><tr><td><p>QUADRO DE TARIFA BÁSICA (TB) REAJUSTADAS (Categoria Estadual)</p></td></tr><tr><td><p>Categorias</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td></tr><tr><td><p>dez/19</p></td><td><p>12,43289</p></td><td><p>24,86578</p></td><td><p>37,29867</p></td><td><p>49,73156</p></td><td><p>62,16444</p></td><td><p>74,59733</p></td><td><p>18,64933</p></td><td><p>24,86578</p></td></tr></table>
+| QUADRO DE TARIFA BÁSICA (TB) REAJUSTADAS (Categoria Estadual) |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Categorias | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| dez/19 | 12,43289 | 24,86578 | 37,29867 | 49,73156 | 62,16444 | 74,59733 | 18,64933 | 24,86578 |
 
 **Art. 4º** Alterar, em consequência, as Tarifas Básicas de Pedágio reajustadas, após o arredondamento, segundo o Quadro a seguir:
 
-<table><tr></tr><tr><td><p>QUADRO DE TARIFA BÁSICA (TB) REAJUSTADAS (Categoria Estadual) (R$)</p></td></tr><tr><td><p>Categorias</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td></tr><tr><td><p>dez/19</p></td><td><p>12,40</p></td><td><p>24,90</p></td><td><p>37,30</p></td><td><p>49,70</p></td><td><p>62,20</p></td><td><p>74,60</p></td><td><p>18,60</p></td><td><p>24,90</p></td></tr></table>
+| QUADRO DE TARIFA BÁSICA (TB) REAJUSTADAS (Categoria Estadual) (R$) |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Categorias | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| dez/19 | 12,40 | 24,90 | 37,30 | 49,70 | 62,20 | 74,60 | 18,60 | 24,90 |
 
 **Art. 5º** Alterar, na forma da tabela anexa, a Tarifa Básica de Pedágio reajustada, para a categoria 1, após arredondamento, de R$ 12,30 (doze reais e trinta centavos) para R$ 12,40 (doze reais e quarenta centavos) nas praças de pedágio.
 
@@ -59,4 +73,13 @@ TABELA DE TARIFAS
 
 Praças Retiro (P1), Capão Seco (P2), Glória (P3), Pavão (P4) e Cristal (P5)
 
-<table><tr></tr><tr><td><p>Categoria de Veículo</p></td><td><p>Tipo de Veículo</p></td><td><p>Número de Eixos</p></td><td><p>Rodagem</p></td><td><p>Valores a serem Praticados (R$)</p></td></tr><tr><td><p>1</p></td><td><p>Automóvel, caminhonete e furgão</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>12,40</p></td></tr><tr><td><p>2</p></td><td><p>Caminhão leve, ônibus, caminhão-trator e furgão</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>24,90</p></td></tr><tr><td><p>3</p></td><td><p>Caminhão, caminhão-trator, caminhão-trator com semi-reboque e ônibus</p></td><td><p>3</p></td><td><p>Dupla</p></td><td><p>37,30</p></td></tr><tr><td><p>4</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>4</p></td><td><p>Dupla</p></td><td><p>49,70</p></td></tr><tr><td><p>5</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>5</p></td><td><p>Dupla</p></td><td><p>62,20</p></td></tr><tr><td><p>6</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>6</p></td><td><p>Dupla</p></td><td><p>74,60</p></td></tr><tr><td><p>7</p></td><td><p>Automóvel e caminhonete com semi-reboque</p></td><td><p>3</p></td><td><p>Simples</p></td><td><p>18,60</p></td></tr><tr><td><p>8</p></td><td><p>Automóvel e caminhonete com reboque</p></td><td><p>4</p></td><td><p>Simples</p></td><td><p>24,90</p></td></tr></table>
+| Categoria de Veículo | Tipo de Veículo | Número de Eixos | Rodagem | Valores a serem Praticados (R$) |
+| --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | Simples | 12,40 |
+| 2 | Caminhão leve, ônibus, caminhão-trator e furgão | 2 | Dupla | 24,90 |
+| 3 | Caminhão, caminhão-trator, caminhão-trator com semi-reboque e ônibus | 3 | Dupla | 37,30 |
+| 4 | Caminhão com reboque e caminhão-trator com semi-reboque | 4 | Dupla | 49,70 |
+| 5 | Caminhão com reboque e caminhão-trator com semi-reboque | 5 | Dupla | 62,20 |
+| 6 | Caminhão com reboque e caminhão-trator com semi-reboque | 6 | Dupla | 74,60 |
+| 7 | Automóvel e caminhonete com semi-reboque | 3 | Simples | 18,60 |
+| 8 | Automóvel e caminhonete com reboque | 4 | Simples | 24,90 |

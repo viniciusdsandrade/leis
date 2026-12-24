@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>PROPOSTA</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO</p></td><td><p>NUP - SEI</p></td><td><p>VALOR ANUAL DE QUALIFICAÇÃO (R$)</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>PR</p></td><td><p>Coronel Vivida</p></td><td><p>410650</p></td><td><p>7096518</p></td><td><p>64474</p></td><td><p>Opção III</p></td><td><p>82.01</p></td><td><p>25000.072474/2013-15</p></td><td><p>840.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | PROPOSTA | CUSTEIO | CÓDIGO DE INCENTIVO | NUP - SEI | VALOR ANUAL DE QUALIFICAÇÃO (R$) | GESTÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | Coronel Vivida | 410650 | 7096518 | 64474 | Opção III | 82.01 | 25000.072474/2013-15 | 840.000,00 | Municipal |

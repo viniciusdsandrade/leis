@@ -37,16 +37,37 @@ Presidente do ComitêSubstituto
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Relação de Ex Tarifários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8407.21.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 053</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419.50.21</p></td>      <td rowspan="1" colspan="1"><p>Ex 106</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8431.20.11</p></td>      <td rowspan="1" colspan="1"><p>Ex 120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8454.30.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 090, Ex 091</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479.82.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 324</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.12.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 011, Ex 012, Ex 020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9019.20.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 047</p></td>     </tr>    </tbody>   </table>
+| NCM | Relação de Ex Tarifários |
+| --- | --- |
+| 8407.21.90 | Ex 053 |
+| 8419.50.21 | Ex 106 |
+| 8431.20.11 | Ex 120 |
+| 8454.30.10 | Ex 090, Ex 091 |
+| 8479.82.10 | Ex 324 |
+| 9018.12.90 | Ex 011, Ex 012, Ex 020 |
+| 9019.20.90 | Ex 047 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Relação de Ex Tarifários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.80.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 160</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419.89.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 307</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.10.11</p></td>      <td rowspan="1" colspan="1"><p>Ex 145, Ex 146</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.10.21</p></td>      <td rowspan="1" colspan="1"><p>Ex 071, Ex 072, Ex 073, Ex 074, Ex 087, Ex 088, Ex 089, Ex 090, Ex 091, Ex 092, Ex 093, Ex 094, Ex 096</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.10.29</p></td>      <td rowspan="1" colspan="1"><p>Ex 008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504.40.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 636</p></td>     </tr>    </tbody>   </table>
+| NCM | Relação de Ex Tarifários |
+| --- | --- |
+| 8414.80.19 | Ex 160 |
+| 8419.89.99 | Ex 307 |
+| 8477.10.11 | Ex 145, Ex 146 |
+| 8477.10.21 | Ex 071, Ex 072, Ex 073, Ex 074, Ex 087, Ex 088, Ex 089, Ex 090, Ex 091, Ex 092, Ex 093, Ex 094, Ex 096 |
+| 8477.10.29 | Ex 008 |
+| 8504.40.90 | Ex 636 |
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Relação de Ex Tarifários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.62.55</p></td>      <td rowspan="1" colspan="1"><p>Ex 017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.62.77</p></td>      <td rowspan="1" colspan="1"><p>Ex 027</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8537.10.20</p></td>      <td rowspan="1" colspan="1"><p>Ex 074</p></td>     </tr>    </tbody>   </table>
+| NCM | Relação de Ex Tarifários |
+| --- | --- |
+| 8517.62.55 | Ex 017 |
+| 8517.62.77 | Ex 027 |
+| 8537.10.20 | Ex 074 |
 
 ## ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Relação de Ex Tarifários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.62.77</p></td>      <td rowspan="1" colspan="1"><p>Ex 057</p></td>     </tr>    </tbody>   </table>
+| NCM | Relação de Ex Tarifários |
+| --- | --- |
+| 8517.62.77 | Ex 057 |

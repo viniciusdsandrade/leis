@@ -35,4 +35,9 @@ Presidente do Banco Central do Brasil
 
 Limite anual para contratação de operações de crédito com os órgãos e entidades do setor público, a ser observado pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil.
 
-<table><tr></tr><tr><td><p>Ano</p></td><td><p>Operações com garantia da União</p></td><td><p>Operações sem garantia da União</p></td><td><p>Total</p></td></tr><tr><td><p>2018</p></td><td><p>Até R$13.000.000.000,00</p></td><td><p>Até R$11.000.000.000,00</p></td><td><p>Até R$24.000.000.000,00</p></td></tr><tr><td><p>2019</p></td><td><p>Até R$13.500.000.000,00</p></td><td><p>Até R$11.000.000.000,00</p></td><td><p>Até R$24.500.000.000,00</p></td></tr><tr><td><p>2020</p></td><td><p>Até R$4.500.000.000,00</p></td><td><p>Para órgãos e entidades dos Estados, do Distrito Federal e dos Municípios</p><p>Até R$7.500.000.000,00</p></td><td><p>Até R$12.400.000.000,00</p></td></tr><tr><td></td><td></td><td><p>Para órgãos e entidades da União</p><p>Até R$400.000.000,00</p></td><td></td></tr></table>
+| Ano | Operações com garantia da União | Operações sem garantia da União | Total |
+| --- | --- | --- | --- |
+| 2018 | Até R$13.000.000.000,00 | Até R$11.000.000.000,00 | Até R$24.000.000.000,00 |
+| 2019 | Até R$13.500.000.000,00 | Até R$11.000.000.000,00 | Até R$24.500.000.000,00 |
+| 2020 | Até R$4.500.000.000,00 | Para órgãos e entidades dos Estados, do Distrito Federal e dos Municípios<br>Até R$7.500.000.000,00 | Até R$12.400.000.000,00 |
+|  |  | Para órgãos e entidades da União<br>Até R$400.000.000,00 |  |

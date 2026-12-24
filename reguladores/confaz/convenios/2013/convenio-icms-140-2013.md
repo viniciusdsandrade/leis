@@ -31,11 +31,15 @@ CONVÊNIO
 
 **Cláusula primeira**O item 51 do Anexo Único do Convênio ICMS 01/99, de 2 de março de 1999, passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>EQUIPAMENTOS E INSUMOS</p> </td> </tr><tr><td> <p>"51</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Clipe venoso de prata ou titânio"</p> </td> </tr></tbody></table>
+| ITEM | NCM | EQUIPAMENTOS E INSUMOS |
+| --- | --- | --- |
+| "51 | 9018.90.95 | Clipe venoso de prata ou titânio" |
 
 **Cláusula segunda** Fica acrescido o item 196 ao Anexo Único do Convênio ICMS 01/99, de 2 de março de 1999, com a seguinte redação:
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>EQUIPAMENTOS E INSUMOS</p> </td> </tr><tr><td> <p>"196</p> </td> <td> <p>9021.90.11</p> </td> <td> <p>Cardio-Desfibrilador Implantável"</p> </td> </tr></tbody></table>
+| ITEM | NCM | EQUIPAMENTOS E INSUMOS |
+| --- | --- | --- |
+| "196 | 9021.90.11 | Cardio-Desfibrilador Implantável" |
 
 Revogada a cláusula terceira pelo Conv. ICMS 66/19, efeitos a partir de 01.09.19.
 

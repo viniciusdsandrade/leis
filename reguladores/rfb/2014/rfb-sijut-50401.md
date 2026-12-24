@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50401/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50401/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50401"
-sha256_texto: "bda54153ad6c24c8340b289f98e5cb46a6eaa7846ab6649e58728201bca52524"
+sha256_texto: "9fe99bdce6ccbb80b367dcf80a9f9d9d76aca24f86e03d4b3ee6b907262e13c0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 10, de 5 de março de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>68.811.439/0001-38 </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>89.407.118/0001-42 </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+68.811.439/0001-38
+
+89.407.118/0001-42

@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.063134/2014-76</p></td><td><p>LILIAN COBIELLAS FERNANDES</p></td><td><p>2300636</p></td><td><p>CE</p></td><td><p>INDEPENDENCIA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.063134/2014-76 | LILIAN COBIELLAS FERNANDES | 2300636 | CE | INDEPENDENCIA |

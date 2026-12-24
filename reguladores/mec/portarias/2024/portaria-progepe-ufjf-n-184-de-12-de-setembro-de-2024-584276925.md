@@ -31,7 +31,13 @@ A - CAMPUS JUIZ DE FORA
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO BARBOSA DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>9,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARIA PRISCILA WERMELINGER ÁVILA</p></td>      <td rowspan="1" colspan="1"><p>8,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MARITZA FABIANY BREDER CARUSO</p></td>      <td rowspan="1" colspan="1"><p>8,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA ALVES TREVIZANI</p></td>      <td rowspan="1" colspan="1"><p>7,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>THIAGO FERREIRA TIMOTEO</p></td>      <td rowspan="1" colspan="1"><p>7,43</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | LEONARDO BARBOSA DE ALMEIDA | 9,11 |
+| 2º | MARIA PRISCILA WERMELINGER ÁVILA | 8,28 |
+| 3º | MARITZA FABIANY BREDER CARUSO | 8,15 |
+| 4º | GABRIELA ALVES TREVIZANI | 7,78 |
+| 5º | THIAGO FERREIRA TIMOTEO | 7,43 |
 
 2 - FACULDADE DE ODONTOLOGIA
 
@@ -41,13 +47,16 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUÍS FELIPE MARQUES DE RESENDE</p></td>      <td rowspan="1" colspan="1"><p>8,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO KEIGO LOPES NAKAGAWA</p></td>      <td rowspan="1" colspan="1"><p>8,53</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | LUÍS FELIPE MARQUES DE RESENDE | 8,70 |
+| 2º | RODRIGO KEIGO LOPES NAKAGAWA | 8,53 |
 
 2.1.2 - Concurso nº 21 - Processo nº 23071.948470/2023-12 (01 vaga)
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATO APROVADO
 
 3- INSTITUTO DE ARTES E DESIGN
 
@@ -59,11 +68,17 @@ Classe A, Professor Assistente A, Nível 1 - Regime de Trabalho: 40 horas semana
 
 a) Relação de Candidatos: Ampla Concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MÔNICA COSTER PONTE</p></td>      <td rowspan="1" colspan="1"><p>8,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CAROLINA CERQUEIRA CORREA</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MARINA DE AGUIAR CASALI DIAS</p></td>      <td rowspan="1" colspan="1"><p>7,52</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | MÔNICA COSTER PONTE | 8,76 |
+| 2º | CAROLINA CERQUEIRA CORREA | 8,33 |
+| 3º | MARINA DE AGUIAR CASALI DIAS | 7,52 |
 
 b) Relação de Candidatos: Pessoa Negra
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CAROLINA CERQUEIRA CORREA</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | CAROLINA CERQUEIRA CORREA | 8,33 |
 
 4- INSTITUTO DE CIÊNCIAS BIOLÓGICAS
 
@@ -75,11 +90,17 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 a) Relação de Candidatos: Ampla Concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>THIAGO PEREIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>8,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARA LÚCIA DE CAMPOS RESENDE</p></td>      <td rowspan="1" colspan="1"><p>7,21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>LUAN CRISTIAN DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,98</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | THIAGO PEREIRA DA SILVA | 8,50 |
+| 2º | MARA LÚCIA DE CAMPOS RESENDE | 7,21 |
+| 3º | LUAN CRISTIAN DA SILVA | 6,98 |
 
 b) Relação de Candidatos: Pessoa Negra
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUAN CRISTIAN DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,98</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | LUAN CRISTIAN DA SILVA | 6,98 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

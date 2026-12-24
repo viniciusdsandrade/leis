@@ -49,4 +49,16 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIOS CREDENCIADOS - EQUIPE DE CONSULTÓRIO NA RUA
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Novo Credenciamento</p></td><td><p>Total após credenciamento*</p></td></tr><tr><td></td><td></td><td></td><td><p>CNR 1</p></td><td><p>CNR 2</p></td><td><p>CNR 3</p></td><td><p>CNR 1</p></td><td><p>CNR 2</p></td><td><p>CNR 3</p></td></tr><tr><td><p>GO</p></td><td><p>522140</p></td><td><p>Trindade</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PB</p></td><td><p>251370</p></td><td><p>Santa Rita</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>PR</p></td><td><p>410480</p></td><td><p>Cascavel</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>PR</p></td><td><p>411370</p></td><td><p>Londrina</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>RJ</p></td><td><p>330040</p></td><td><p>Barra Mansa</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>RJ</p></td><td><p>330380</p></td><td><p>Paraty</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>352900</p></td><td><p>Marília</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>353440</p></td><td><p>Osasco</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>São Paulo</p></td><td><p>0</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>18</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4</p></td><td><p>3</p></td><td><p>3</p></td><td><p>4</p></td><td><p>3</p></td><td><p>19</p></td></tr></table>
+| Estado | IBGE | Município | Novo Credenciamento | Total após credenciamento\* |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | CNR 1 | CNR 2 | CNR 3 | CNR 1 | CNR 2 | CNR 3 |
+| GO | 522140 | Trindade | 1 | 0 | 0 | 1 | 0 | 0 |
+| PB | 251370 | Santa Rita | 0 | 1 | 0 | 0 | 1 | 0 |
+| PR | 410480 | Cascavel | 0 | 0 | 1 | 0 | 0 | 1 |
+| PR | 411370 | Londrina | 0 | 1 | 0 | 0 | 1 | 0 |
+| RJ | 330040 | Barra Mansa | 1 | 0 | 0 | 1 | 0 | 0 |
+| RJ | 330380 | Paraty | 1 | 0 | 0 | 1 | 0 | 0 |
+| SP | 352900 | Marília | 1 | 0 | 0 | 1 | 0 | 0 |
+| SP | 353440 | Osasco | 0 | 1 | 0 | 0 | 1 | 0 |
+| SP | 355030 | São Paulo | 0 | 0 | 2 | 0 | 0 | 18 |
+| TOTAL | 4 | 3 | 3 | 4 | 3 | 19 |  |  |

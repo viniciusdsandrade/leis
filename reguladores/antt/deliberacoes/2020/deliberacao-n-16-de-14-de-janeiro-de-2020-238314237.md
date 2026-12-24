@@ -31,7 +31,24 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Tabela</p></td><td><p>Parcela Fixa</p></td><td><p>Parcela Variável</p></td></tr><tr><td></td><td><p>Valor</p></td><td><p>Unidade</p></td><td><p>Faixa 1</p></td><td><p>Faixa 2</p></td><td><p>Faixa 3</p></td><td><p>Faixa 4</p></td><td><p>Unidade</p></td></tr><tr><td></td><td></td><td></td><td><p>0-400 km</p></td><td><p>401-800 km</p></td><td><p>801-1600 km</p></td><td><p>Acima 1600 km</p></td><td></td></tr><tr><td><p>Açúcar</p></td><td><p>12,27</p></td><td><p>R$/t</p></td><td><p>0,1001</p></td><td><p>0,0900</p></td><td><p>0,0801</p></td><td><p>0,0600</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Adubos e fertilizantes</p></td><td><p>12,27</p></td><td><p>R$/t</p></td><td><p>0,0822</p></td><td><p>0,0739</p></td><td><p>0,0658</p></td><td><p>0,0493</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Álcool</p></td><td><p>15,33</p></td><td><p>R$/m3</p></td><td><p>0,1073</p></td><td><p>0,0966</p></td><td><p>0,0858</p></td><td><p>0,0643</p></td><td><p>R$/m3.km</p></td></tr><tr><td><p>Calcário Siderúrgico</p></td><td><p>12,27</p></td><td><p>R$/t</p></td><td><p>0,0228</p></td><td><p>0,0204</p></td><td><p>0,0182</p></td><td><p>0,0136</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Contêiner Cheio de 20 Pés</p></td><td><p>571,72</p></td><td><p>R$/con</p></td><td><p>0,8528</p></td><td><p>0,7677</p></td><td><p>0,6823</p></td><td><p>0,5117</p></td><td><p>R$/con.km</p></td></tr><tr><td><p>Contêiner Cheio de 40 Pés</p></td><td><p>1.146,06</p></td><td><p>R$/con</p></td><td><p>1,6865</p></td><td><p>1,5179</p></td><td><p>1,3492</p></td><td><p>1,0119</p></td><td><p>R$/con.km</p></td></tr><tr><td><p>Contêiner Vazio de 20 Pés</p></td><td><p>330,61</p></td><td><p>R$/con</p></td><td><p>0,3681</p></td><td><p>0,3313</p></td><td><p>0,2945</p></td><td><p>0,2208</p></td><td><p>R$/con.km</p></td></tr><tr><td><p>Contêiner Vazio de 40 Pés</p></td><td><p>567,28</p></td><td><p>R$/con</p></td><td><p>0,5482</p></td><td><p>0,4934</p></td><td><p>0,4386</p></td><td><p>0,3289</p></td><td><p>R$/con.km</p></td></tr><tr><td><p>Demais produtos</p></td><td><p>17,59</p></td><td><p>R$/t</p></td><td><p>0,1609</p></td><td><p>0,1448</p></td><td><p>0,1288</p></td><td><p>0,0966</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Escória</p></td><td><p>12,27</p></td><td><p>R$/t</p></td><td><p>0,1113</p></td><td><p>0,1001</p></td><td><p>0,0890</p></td><td><p>0,0667</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Gasolina</p></td><td><p>16,49</p></td><td><p>R$/m3</p></td><td><p>0,1316</p></td><td><p>0,1183</p></td><td><p>0,1052</p></td><td><p>0,0789</p></td><td><p>R$/m3.km</p></td></tr><tr><td><p>Óleo Diesel</p></td><td><p>14,60</p></td><td><p>R$/m3</p></td><td><p>0,1137</p></td><td><p>0,1025</p></td><td><p>0,0911</p></td><td><p>0,0683</p></td><td><p>R$/m3.km</p></td></tr><tr><td><p>Produtos Siderúrgicos</p></td><td><p>12,27</p></td><td><p>R$/t</p></td><td><p>0,1182</p></td><td><p>0,1064</p></td><td><p>0,0945</p></td><td><p>0,0709</p></td><td><p>R$/t.km</p></td></tr><tr><td><p>Veículos</p></td><td><p>224,33</p></td><td><p>R$/vg</p></td><td><p>1,9087</p></td><td><p>1,7177</p></td><td><p>1,5269</p></td><td><p>1,1452</p></td><td><p>R$/vg.km</p></td></tr></table>
+| Tabela | Parcela Fixa | Parcela Variável |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Valor | Unidade | Faixa 1 | Faixa 2 | Faixa 3 | Faixa 4 | Unidade |
+|  |  |  | 0-400 km | 401-800 km | 801-1600 km | Acima 1600 km |  |
+| Açúcar | 12,27 | R$/t | 0,1001 | 0,0900 | 0,0801 | 0,0600 | R$/t.km |
+| Adubos e fertilizantes | 12,27 | R$/t | 0,0822 | 0,0739 | 0,0658 | 0,0493 | R$/t.km |
+| Álcool | 15,33 | R$/m3 | 0,1073 | 0,0966 | 0,0858 | 0,0643 | R$/m3.km |
+| Calcário Siderúrgico | 12,27 | R$/t | 0,0228 | 0,0204 | 0,0182 | 0,0136 | R$/t.km |
+| Contêiner Cheio de 20 Pés | 571,72 | R$/con | 0,8528 | 0,7677 | 0,6823 | 0,5117 | R$/con.km |
+| Contêiner Cheio de 40 Pés | 1.146,06 | R$/con | 1,6865 | 1,5179 | 1,3492 | 1,0119 | R$/con.km |
+| Contêiner Vazio de 20 Pés | 330,61 | R$/con | 0,3681 | 0,3313 | 0,2945 | 0,2208 | R$/con.km |
+| Contêiner Vazio de 40 Pés | 567,28 | R$/con | 0,5482 | 0,4934 | 0,4386 | 0,3289 | R$/con.km |
+| Demais produtos | 17,59 | R$/t | 0,1609 | 0,1448 | 0,1288 | 0,0966 | R$/t.km |
+| Escória | 12,27 | R$/t | 0,1113 | 0,1001 | 0,0890 | 0,0667 | R$/t.km |
+| Gasolina | 16,49 | R$/m3 | 0,1316 | 0,1183 | 0,1052 | 0,0789 | R$/m3.km |
+| Óleo Diesel | 14,60 | R$/m3 | 0,1137 | 0,1025 | 0,0911 | 0,0683 | R$/m3.km |
+| Produtos Siderúrgicos | 12,27 | R$/t | 0,1182 | 0,1064 | 0,0945 | 0,0709 | R$/t.km |
+| Veículos | 224,33 | R$/vg | 1,9087 | 1,7177 | 1,5269 | 1,1452 | R$/vg.km |
 
 Fórmula de Cálculo:
 

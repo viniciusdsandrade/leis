@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52755/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52755/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52755"
-sha256_texto: "d638221659f344ff204078b300e99f239662bb370e85bee4b6d4e82938d1d284"
+sha256_texto: "ea34d9592e25aa0b3b3da32e4a3b765bcbbbc5e23fca25da8dadcad3ea9752b9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PFO nº 9, de 23 de maio de 2014
@@ -27,7 +27,9 @@ A DELEGADA - SUBSTITUTA DA RECEITA FEDERAL DO BRASIL EM PASSO FUNDO (RS), no uso
 
 **Art. 2º** O estabelecimento supracitado está autorizado a engarrafar os seguintes produtos:
 
-<table>   <tr>    <td>    <p>Produto</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Classificação Fiscal</p>    </td>    <td>    <p>Capacidade do Recipiente (ml)</p>    </td>    <td>    <p>Registro no MAPA</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Cabernet Sauvignon</p>    </td>    <td>    <p>Vinhedo Soliman</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>RS-13699    00001-1</p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Classificação Fiscal | Capacidade do Recipiente (ml) | Registro no MAPA |
+| --- | --- | --- | --- | --- |
+| Vinho Cabernet Sauvignon | Vinhedo Soliman | 2204.21.00 | 750 ml | RS-13699 00001-1 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

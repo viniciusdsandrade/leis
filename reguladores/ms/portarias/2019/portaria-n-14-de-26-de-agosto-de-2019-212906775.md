@@ -35,4 +35,7 @@ ERNO HARZHEIM
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.008605/2019-98</p></td><td><p>JUAN LUIS PEREZ JORGE</p></td><td><p>2700232</p></td><td><p>AL</p></td><td><p>OLHO D'AGUA DAS FLORES</p></td></tr><tr><td><p>25000.006593/2019-67</p></td><td><p>LISBETH SANCHEZ CARRERA</p></td><td><p>2700231</p></td><td><p>AL</p></td><td><p>IGREJA NOVA</p><p></p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.008605/2019-98 | JUAN LUIS PEREZ JORGE | 2700232 | AL | OLHO D'AGUA DAS FLORES |
+| 25000.006593/2019-67 | LISBETH SANCHEZ CARRERA | 2700231 | AL | IGREJA NOVA |

@@ -29,7 +29,13 @@ Classe/Nível: D I/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARCIO SEIJI SUGANUMA</p></td>      <td rowspan="1" colspan="1"><p>9,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MAURILIO DA SILVA MORRONE</p></td>      <td rowspan="1" colspan="1"><p>8,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANE ALINE LOPES COSTA</p></td>      <td rowspan="1" colspan="1"><p>8,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>EDUARDO BREVIGLIERI</p></td>      <td rowspan="1" colspan="1"><p>8,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>LUCIELLE MERLYM BERTOLLI</p></td>      <td rowspan="1" colspan="1"><p>8,53</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | MARCIO SEIJI SUGANUMA | 9,05 |
+| 2º | MAURILIO DA SILVA MORRONE | 8,93 |
+| 3º | CRISTIANE ALINE LOPES COSTA | 8,79 |
+| 4º | EDUARDO BREVIGLIERI | 8,56 |
+| 5º | LUCIELLE MERLYM BERTOLLI | 8,53 |
 
 Lista de Pessoas com Deficiência:
 

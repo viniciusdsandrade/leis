@@ -33,7 +33,9 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Saúde Men
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - no montante anual de R$ 207.689,52 (duzentos e sete mil e seiscentos e oitenta e nove reais e cinquenta e dois centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado da Bahia e Município de São Sebastião do Passé.
 
-<table><tr></tr><tr><td><p><strong>I</strong>BGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>VALOR CUSTEIO COMPLEMENTAÇÃO (R$ ANO)</p></td></tr><tr><td><p>292950</p></td><td><p>BA</p></td><td><p>SÃO SEBASTIÃO DO PASSÉ</p></td><td><p>5551528</p></td><td><p>MUNICIPAL</p></td><td><p>CAPS I</p></td><td><p>207.689,52</p></td></tr></table>
+| **I**BGE | UF | MUNICÍPIO | CNES | GESTÃO | TIPO | VALOR CUSTEIO COMPLEMENTAÇÃO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 292950 | BA | SÃO SEBASTIÃO DO PASSÉ | 5551528 | MUNICIPAL | CAPS I | 207.689,52 |
 
 **Parágrafo único.** O recurso refere-se à incorporação de recursos descritos na Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

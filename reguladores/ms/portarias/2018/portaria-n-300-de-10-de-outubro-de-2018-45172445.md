@@ -29,4 +29,6 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>RN</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.204721/2015-11</p></td><td><p>LUZ MARIA ALFONSO MATIENZO</p></td><td><p>2400409</p></td><td><p>RN</p></td><td><p>2400409</p></td><td><p>SÃO FRANCISCO DO OESTE/RN</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | RN | MUNICÍPIO |
+| --- | --- | --- | --- | --- | --- |
+| 25000.204721/2015-11 | LUZ MARIA ALFONSO MATIENZO | 2400409 | RN | 2400409 | SÃO FRANCISCO DO OESTE/RN |

@@ -27,7 +27,9 @@ Considerando a Portaria nº 3.485/GM/MS de 18 de dezembro de 2017, que estabelec
 
 **Art.1º** Fica alterado o atributo referente ao valor do medicamento pertencente ao CEAF, conforme se segue:
 
-<table><tr></tr><tr><td><p>PROCEDIMENTO / CÓDIGO/NOME</p></td><td><p>ALTERAÇÕES</p></td></tr><tr><td><p>06.04.49.001-1 ENTACAPONA 200 MG (POR COMPRIMIDO)</p></td><td><p>Valor SA: R$ 0,00 - Valor Total Ambulatorial: R$ 0,00</p></td></tr></table>
+| PROCEDIMENTO / CÓDIGO/NOME | ALTERAÇÕES |
+| --- | --- |
+| 06.04.49.001-1 ENTACAPONA 200 MG (POR COMPRIMIDO) | Valor SA: R$ 0,00 - Valor Total Ambulatorial: R$ 0,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais no Sistema de Informação Ambulatorial do SUS - SIA/SUS a partir da competência fevereiro de 2019.
 

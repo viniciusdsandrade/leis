@@ -33,4 +33,11 @@ Diretor-Geral
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>2022</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Meta (TKU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açailândia - Porto Nacional</p></td>      <td rowspan="1" colspan="1"><p>5.205.260.254</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal Suzano</p></td>      <td rowspan="1" colspan="1"><p>30.800.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Total</strong></p></td>      <td rowspan="1" colspan="1"><p>5.236.060.254</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>2022</strong></td></tr>
+<tr><td>Trecho</td><td>Meta (TKU)</td></tr>
+<tr><td>Açailândia - Porto Nacional</td><td>5.205.260.254</td></tr>
+<tr><td>Ramal Suzano</td><td>30.800.000</td></tr>
+<tr><td><strong>Total</strong></td><td>5.236.060.254</td></tr>
+</table>

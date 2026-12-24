@@ -23,7 +23,15 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1\. Concursos Públicos homologados pela Portaria nº 2.042 de 12/12/2022 publicada no DOU de 20/12/2022, seção 1, páginas 154 a 156 :
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Edital</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Nível</p></td>      <td rowspan="1" colspan="1"><p>Campus</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70/2022</p></td>      <td rowspan="1" colspan="1"><p>Assistente de Alunos</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Juiz de Fora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Técnico de Laboratório: Área Biologia</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Juiz de Fora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Técnico de Laboratório: Área Física</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Juiz de Fora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Técnico de Laboratório: Área Anatomia</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Juiz de Fora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Auditor</p></td>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>Juiz de Fora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Pedagogo</p></td>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>Juiz de Fora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Técnico em Assuntos Educacionais</p></td>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>Governador Valadares</p></td>     </tr>    </tbody>   </table>
+| Edital | Cargo | Nível | Campus |
+| --- | --- | --- | --- |
+| 70/2022 | Assistente de Alunos | C | Juiz de Fora |
+|  | Técnico de Laboratório: Área Biologia | D | Juiz de Fora |
+|  | Técnico de Laboratório: Área Física | D | Juiz de Fora |
+|  | Técnico de Laboratório: Área Anatomia | D | Juiz de Fora |
+|  | Auditor | E | Juiz de Fora |
+|  | Pedagogo | E | Juiz de Fora |
+|  | Técnico em Assuntos Educacionais | E | Governador Valadares |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

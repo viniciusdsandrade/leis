@@ -43,7 +43,15 @@ VIII - associação sem fins lucrativos com atividades de concessionária de ali
 
 **§ 2º** Para as demais pessoas jurídicas não incluídas neste artigo, serão adotados os valores abaixo conforme a faixa de capital social da empresa:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FAIXAS DO CAPITAL SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>VALORES - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 983,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 50.000,01 até R$ 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.966,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 200.000,01 até R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.950,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 500.000,01 até R$ 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.933,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 1.000.000,01 até R$ 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.916,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 2.000.000,01 até R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.900,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.866,89</p></td>     </tr>    </tbody>   </table>
+| FAIXAS DO CAPITAL SOCIAL | VALORES - R$ |
+| --- | --- |
+| Até R$ 50.000,00 | R$ 983,36 |
+| De R$ 50.000,01 até R$ 200.000,00 | R$ 1.966,72 |
+| De R$ 200.000,01 até R$ 500.000,00 | R$ 2.950,07 |
+| De R$ 500.000,01 até R$ 1.000.000,00 | R$ 3.933,46 |
+| De R$ 1.000.000,01 até R$ 2.000.000,00 | R$ 4.916,80 |
+| De R$ 2.000.000,01 até R$ 10.000.000,00 | R$ 5.900,17 |
+| Acima de R$ 10.000.000,00 | R$ 7.866,89 |
 
 **§ 3º** As empresas cujo único sócio seja Nutricionista regularmente inscrito no seu respectivo CRN enquadradas em quaisquer das situações previstas no § 1º deste artigo, uma vez requerida a isenção, ficarão dispensadas do pagamento de anuidades dos exercícios subsequentes desde que não tenha alteração contratual que modifique o quadro societário.
 

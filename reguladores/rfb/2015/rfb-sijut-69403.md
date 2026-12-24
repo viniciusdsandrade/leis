@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69403/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69403/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69403"
-sha256_texto: "1df536ee13e9dd6ecb78f1a86992940779b4b8602fed6a783912a8f732db577b"
+sha256_texto: "01a3b0c7dc06d58745860fd17c0f6b7afec99abac5af89fcf2bada419fa2b2f6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 78, de 3 de novembro de 2015
@@ -27,7 +27,13 @@ A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DELEGACIA DA REC
 
 a
 
-<table>  						<col>  						<col>  						<tr>  							<td>  								<p>CPF</p>  							</td>  							<td>  								<p>Contribuinte</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>422.372.383-91</p>  							</td>  							<td>  								<p>Francisco  								Wellington Teles</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>043.828.131-40</p>  							</td>  							<td>  								<p>Francis  								Weliton Telles</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>600.572.663-36</p>  							</td>  							<td>  								<p>Francisco  								Wellinhton Teles</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>644.524.683-49</p>  							</td>  							<td>  								<p>Willians  								Teles do Nascimento</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>382.643.584-20</p>  							</td>  							<td>  								<p>Francisco  								Wellington Teles</p>  							</td>  						</tr>  					</table>
+| CPF | Contribuinte |
+| --- | --- |
+| 422.372.383-91 | Francisco Wellington Teles |
+| 043.828.131-40 | Francis Weliton Telles |
+| 600.572.663-36 | Francisco Wellinhton Teles |
+| 644.524.683-49 | Willians Teles do Nascimento |
+| 382.643.584-20 | Francisco Wellington Teles |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação, produzindo seus efeitos desde a data da criação indevida desta inscrição.
 

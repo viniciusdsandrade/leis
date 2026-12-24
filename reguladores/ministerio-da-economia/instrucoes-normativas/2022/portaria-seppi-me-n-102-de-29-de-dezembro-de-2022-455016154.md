@@ -59,28 +59,265 @@ BRUNO WESTIN PRADO SOARES LEAL
 
 Caracterização geral do projeto ou programa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="13"><p>Título do projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituição:</p></td>      <td rowspan="1" colspan="12"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Responsável:</p></td>      <td rowspan="1" colspan="12"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo:</p></td>      <td rowspan="1" colspan="12"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="5"></td>      <td rowspan="1" colspan="3"><p>Telefone:</p></td>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="13"></td>     </tr>     <tr>      <td rowspan="1" colspan="13"><p>Classificação setorial:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>Setor</p></td>      <td rowspan="1" colspan="5"><p>Subsetor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>Escolher um item.</p></td>      <td rowspan="1" colspan="5"><p>Escolher um item.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"><p>·Outro ___________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"><p>Tipo de ativo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>·Ativo novo</p><p>·Ativo existente</p></td>      <td rowspan="1" colspan="2"><p>·outros:____</p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"><p>Localização Geográfica:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"></td>     </tr>     <tr>      <td rowspan="1" colspan="13"><p>Principais partes interessadas (<em>stakeholders</em>):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"></td>     </tr>     <tr>      <td rowspan="1" colspan="13"><p>Amparo legal-normativo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"></td>     </tr>     <tr>      <td rowspan="1" colspan="13"><p>Estágio de maturidade do projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"><p><em>(Preencher tabela a seguir)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Etapas<em>(marcar se aplicável)</em></p></td>      <td rowspan="1" colspan="3"><p>Não iniciado</p></td>      <td rowspan="1" colspan="5"><p>Em contratação</p></td>      <td rowspan="1" colspan="2"><p>Em desenvolvimento</p></td>      <td rowspan="1" colspan="1"><p>Concluído</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>·Anteprojeto</p></td>      <td rowspan="1" colspan="3"><p>·</p></td>      <td rowspan="1" colspan="5"><p>·</p></td>      <td rowspan="1" colspan="2"><p>·</p></td>      <td rowspan="1" colspan="1"><p>·</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>·EVTEA</p></td>      <td rowspan="1" colspan="3"><p>·</p></td>      <td rowspan="1" colspan="5"><p>·</p></td>      <td rowspan="1" colspan="2"><p>·</p></td>      <td rowspan="1" colspan="1"><p>·</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>·EIA / RIMA</p></td>      <td rowspan="1" colspan="3"><p>·</p></td>      <td rowspan="1" colspan="5"><p>·</p></td>      <td rowspan="1" colspan="2"><p>·</p></td>      <td rowspan="1" colspan="1"><p>·</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>·Projeto Básico</p></td>      <td rowspan="1" colspan="3"><p>·</p></td>      <td rowspan="1" colspan="5"><p>·</p></td>      <td rowspan="1" colspan="2"><p>·</p></td>      <td rowspan="1" colspan="1"><p>·</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>·Projeto Executivo</p></td>      <td rowspan="1" colspan="3"><p>·</p></td>      <td rowspan="1" colspan="5"><p>·</p></td>      <td rowspan="1" colspan="2"><p>·</p></td>      <td rowspan="1" colspan="1"><p>·</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>·Análise TCU</p></td>      <td rowspan="1" colspan="3"><p>·</p></td>      <td rowspan="1" colspan="5"><p>_</p></td>      <td rowspan="1" colspan="2"><p>·</p></td>      <td rowspan="1" colspan="1"><p>·</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>·Consulta Pública</p></td>      <td rowspan="1" colspan="3"><p>·</p></td>      <td rowspan="1" colspan="5"><p>_</p></td>      <td rowspan="1" colspan="2"><p>·</p></td>      <td rowspan="1" colspan="1"><p>·</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>·Licitação</p></td>      <td rowspan="1" colspan="3"><p>·</p></td>      <td rowspan="1" colspan="5"><p>·</p></td>      <td rowspan="1" colspan="2"><p>·</p></td>      <td rowspan="1" colspan="1"><p>·</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>·Implantação (Obras)</p></td>      <td rowspan="1" colspan="3"><p>·</p></td>      <td rowspan="1" colspan="5"><p>·</p></td>      <td rowspan="1" colspan="2"><p>·</p></td>      <td rowspan="1" colspan="1"><p>·</p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"><p>Observações complementares<em>:</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"><p>Licenciamento Ambiental:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"><p><em>Marcar quais licenças já foram obtidas</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>·provisória</p></td>      <td rowspan="1" colspan="4"><p>·instalação</p></td>      <td rowspan="1" colspan="4"><p>·Operação</p></td>      <td rowspan="1" colspan="2"><p>·Não aplicável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"></td>     </tr>     <tr>      <td rowspan="1" colspan="13"><p>Observações complementares:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"></td>     </tr>     <tr>      <td rowspan="1" colspan="13"><p>Resumo do histórico do projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="13"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="13">Título do projeto</td></tr>
+<tr><td colspan="13"></td></tr>
+<tr><td>Instituição:</td><td colspan="12"></td></tr>
+<tr><td>Responsável:</td><td colspan="12"></td></tr>
+<tr><td>Cargo:</td><td colspan="12"></td></tr>
+<tr><td>E-mail:</td><td colspan="5"></td><td colspan="3">Telefone:</td><td colspan="4"></td></tr>
+<tr><td colspan="13"></td></tr>
+<tr><td colspan="13">Classificação setorial:</td></tr>
+<tr><td colspan="13"></td></tr>
+<tr><td colspan="8">Setor</td><td colspan="5">Subsetor</td></tr>
+<tr><td colspan="8">Escolher um item.</td><td colspan="5">Escolher um item.</td></tr>
+<tr><td colspan="13">·Outro ___________</td></tr>
+<tr><td colspan="13">Tipo de ativo:</td></tr>
+<tr><td colspan="2">·Ativo novo<br>·Ativo existente</td><td colspan="2">·outros:____</td></tr>
+<tr><td colspan="13">Localização Geográfica:</td></tr>
+<tr><td colspan="13"></td></tr>
+<tr><td colspan="13">Principais partes interessadas (<em>stakeholders</em>):</td></tr>
+<tr><td colspan="13"></td></tr>
+<tr><td colspan="13">Amparo legal-normativo:</td></tr>
+<tr><td colspan="13"></td></tr>
+<tr><td colspan="13">Estágio de maturidade do projeto:</td></tr>
+<tr><td colspan="13"><em>(Preencher tabela a seguir)</em></td></tr>
+<tr><td colspan="2">Etapas<em>(marcar se aplicável)</em></td><td colspan="3">Não iniciado</td><td colspan="5">Em contratação</td><td colspan="2">Em desenvolvimento</td><td>Concluído</td></tr>
+<tr><td colspan="2">·Anteprojeto</td><td colspan="3">·</td><td colspan="5">·</td><td colspan="2">·</td><td>·</td></tr>
+<tr><td colspan="2">·EVTEA</td><td colspan="3">·</td><td colspan="5">·</td><td colspan="2">·</td><td>·</td></tr>
+<tr><td colspan="2">·EIA / RIMA</td><td colspan="3">·</td><td colspan="5">·</td><td colspan="2">·</td><td>·</td></tr>
+<tr><td colspan="2">·Projeto Básico</td><td colspan="3">·</td><td colspan="5">·</td><td colspan="2">·</td><td>·</td></tr>
+<tr><td colspan="2">·Projeto Executivo</td><td colspan="3">·</td><td colspan="5">·</td><td colspan="2">·</td><td>·</td></tr>
+<tr><td colspan="2">·Análise TCU</td><td colspan="3">·</td><td colspan="5">_</td><td colspan="2">·</td><td>·</td></tr>
+<tr><td colspan="2">·Consulta Pública</td><td colspan="3">·</td><td colspan="5">_</td><td colspan="2">·</td><td>·</td></tr>
+<tr><td colspan="2">·Licitação</td><td colspan="3">·</td><td colspan="5">·</td><td colspan="2">·</td><td>·</td></tr>
+<tr><td colspan="2">·Implantação (Obras)</td><td colspan="3">·</td><td colspan="5">·</td><td colspan="2">·</td><td>·</td></tr>
+<tr><td colspan="13">Observações complementares<em>:</em></td></tr>
+<tr><td colspan="13">Licenciamento Ambiental:</td></tr>
+<tr><td colspan="13"><em>Marcar quais licenças já foram obtidas</em></td></tr>
+<tr><td colspan="3">·provisória</td><td colspan="4">·instalação</td><td colspan="4">·Operação</td><td colspan="2">·Não aplicável</td></tr>
+<tr><td colspan="13"></td></tr>
+<tr><td colspan="13">Observações complementares:</td></tr>
+<tr><td colspan="13"></td></tr>
+<tr><td colspan="13">Resumo do histórico do projeto:</td></tr>
+<tr><td colspan="13"></td></tr>
+</table>
 
 Dimensão Estratégica
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Definição da área de estudo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Vinculação a diretrizes internacionais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Vinculação a estratégias nacionais, políticas e planos setoriais e estratégias locais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Contextualização socioeconômica:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Programas, projetos e serviços existentes na área de estudo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Determinação do déficit e Identificação do Problema:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Objetivos:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Delimitar o escopo potencial (Unidade Autossuficiente de Análise):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Benefícios econômicos esperados:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe de benefícios</p></td>      <td rowspan="1" colspan="1"><p><em>Benefício</em></p></td>      <td rowspan="1" colspan="1"><p><em>Grupo (s) beneficiário(s)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pecuniário</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantitativo (não -pecuniário)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Qualitativo</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Principais riscos:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Restrições e Dependências:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Definição da área de estudo:</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Vinculação a diretrizes internacionais:</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Vinculação a estratégias nacionais, políticas e planos setoriais e estratégias locais:</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Contextualização socioeconômica:</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Programas, projetos e serviços existentes na área de estudo:</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Determinação do déficit e Identificação do Problema:</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Objetivos:</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Delimitar o escopo potencial (Unidade Autossuficiente de Análise):</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Benefícios econômicos esperados:</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td>Classe de benefícios</td><td><em>Benefício</em></td><td><em>Grupo (s) beneficiário(s)</em></td></tr>
+<tr><td>Pecuniário</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Quantitativo (não -pecuniário)</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Qualitativo</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Principais riscos:</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Restrições e Dependências:</td></tr>
+<tr><td colspan="3"></td></tr>
+</table>
 
 Avaliação preliminar de Impacto Ambiental e Social
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Compatibilidade com os Requisitos Legais:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificar as vulnerabilidades, restrições ou impedimentos socioambientais que podem afetar o desenvolvimento do projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(1) O projeto está localizado na Amazônia Legal?</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Sim. Identifique: _______________________________________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(2) O projeto interfere em Cavidades Naturais Subterrâneas?</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Sim. Identifique: _______________________________________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(3) O projeto interfere em patrimônio arqueológico?</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Sim. Identifique: _______________________________________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(4) O projeto interfere em terra indígena?</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Sim. Identifique: _______________________________________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(5) O projeto interfere em território quilombola?</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Sim. Identifique: _______________________________________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(6) O projeto interfere em área de risco ou endêmica de malária?</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Sim. Identifique: _______________________________________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(7) O projeto interfere diretamente ou na zona de amortecimento de unidade de conservação (de proteção integral ou uso sustentável)?</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Sim:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Municipal:_____________________________________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Estadual:______________________________________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Federal:_______________________________________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificar as áreas ambientalmente sensíveis que podem ser afetadas pelo desenvolvimento do projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>(A identificação de quaisquer destes aspectos indica a necessidade de adoção de medidas de tratamento para os casos de ocorrência de impactos positivos ou negativos decorrentes das atividades previstas)</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(1) O projeto está localizado em área ambientalmente estratégica/sensível?</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Sim. Identifique:______________________________________________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplos:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(2) O projeto implica supressão de vegetação em área de Aplicação da Lei nº 11.428, de 2006 (Lei da Mata Atlântica)?</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Não</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Considerações sobre riscos associados a Mudanças Climáticas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Compatibilidade com os Requisitos Legais:
+
+Identificar as vulnerabilidades, restrições ou impedimentos socioambientais que podem afetar o desenvolvimento do projeto:
+
+(1) O projeto está localizado na Amazônia Legal?
+
+( ) Não
+
+( ) Sim. Identifique: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+(2) O projeto interfere em Cavidades Naturais Subterrâneas?
+
+( ) Não
+
+( ) Sim. Identifique: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+(3) O projeto interfere em patrimônio arqueológico?
+
+( ) Não
+
+( ) Sim. Identifique: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+(4) O projeto interfere em terra indígena?
+
+( ) Não
+
+( ) Sim. Identifique: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+(5) O projeto interfere em território quilombola?
+
+( ) Não
+
+( ) Sim. Identifique: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+(6) O projeto interfere em área de risco ou endêmica de malária?
+
+( ) Não
+
+( ) Sim. Identifique: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+(7) O projeto interfere diretamente ou na zona de amortecimento de unidade de conservação (de proteção integral ou uso sustentável)?
+
+( ) Não
+
+( ) Sim:
+
+( ) Municipal:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+( ) Estadual:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+( ) Federal:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Identificar as áreas ambientalmente sensíveis que podem ser afetadas pelo desenvolvimento do projeto:
+
+*(A identificação de quaisquer destes aspectos indica a necessidade de adoção de medidas de tratamento para os casos de ocorrência de impactos positivos ou negativos decorrentes das atividades previstas)*
+
+(1) O projeto está localizado em área ambientalmente estratégica/sensível?
+
+( ) Não
+
+( ) Sim. Identifique:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Exemplos:
+
+(2) O projeto implica supressão de vegetação em área de Aplicação da Lei nº 11.428, de 2006 (Lei da Mata Atlântica)?
+
+( ) Não
+
+( ) Sim
+
+Considerações sobre riscos associados a Mudanças Climáticas:
 
 Dimensão Econômica
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>Definir os fatores críticos de sucesso:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Fatores Críticos de Sucesso</p></td>      <td rowspan="1" colspan="3"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Definir a lista longa de soluções alternativas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Matriz de Opções:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Escolha p/ Lista Curta</p></td>      <td rowspan="1" colspan="1"><p>Cenários</p></td>      <td rowspan="1" colspan="1"><p>Escopo</p><p>(Qual(is) alcance/ localização/ serviço(s))</p></td>      <td rowspan="1" colspan="1"><p>Soluções</p><p>(Como? Qual tecnologia?)</p></td>      <td rowspan="1" colspan="1"><p>Fornecedor (Quem?)</p></td>      <td rowspan="1" colspan="1"><p>Implementação (Quando? De uma vez? Em fases?)</p></td>      <td rowspan="1" colspan="1"><p>Financiamento (Quem paga?)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não Fazer Nada</p><p>"Business as Usual" - BAU</p></td>      <td rowspan="1" colspan="1"><p><em>Qual a cobertura do serviço existente?</em></p></td>      <td rowspan="1" colspan="1"><p><em>Como o serviço existente é entregue?</em></p></td>      <td rowspan="1" colspan="1"><p><em>Quem presta o serviço existente?</em></p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p><em>De onde vêm os recursos para custear o serviço existente?</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Menos Ambicioso</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Intermediário 1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Intermediário 2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ambicioso</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mais Ambicioso</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Detalhar as alternativas da lista curta:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Identificar abordagem mais vantajosa:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">Definir os fatores críticos de sucesso:</td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="4">Fatores Críticos de Sucesso</td><td colspan="3">Descrição</td></tr>
+<tr><td colspan="4"></td><td colspan="3"></td></tr>
+<tr><td colspan="4"></td><td colspan="3"></td></tr>
+<tr><td colspan="4"></td><td colspan="3"></td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="7">Definir a lista longa de soluções alternativas:</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="7">Matriz de Opções:</td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td>Escolha p/ Lista Curta</td><td>Cenários</td><td>Escopo<br>(Qual(is) alcance/ localização/ serviço(s))</td><td>Soluções<br>(Como? Qual tecnologia?)</td><td>Fornecedor (Quem?)</td><td>Implementação (Quando? De uma vez? Em fases?)</td><td>Financiamento (Quem paga?)</td></tr>
+<tr><td></td><td>Não Fazer Nada<br>"Business as Usual" - BAU</td><td><em>Qual a cobertura do serviço existente?</em></td><td><em>Como o serviço existente é entregue?</em></td><td><em>Quem presta o serviço existente?</em></td><td>-</td><td><em>De onde vêm os recursos para custear o serviço existente?</em></td></tr>
+<tr><td></td><td>Menos Ambicioso</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>Intermediário 1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>Intermediário 2</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>Ambicioso</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>Mais Ambicioso</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="7"></td></tr>
+<tr><td colspan="7">Detalhar as alternativas da lista curta:</td></tr>
+<tr><td>.</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>.</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>.</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="7">Identificar abordagem mais vantajosa:</td></tr>
+<tr><td colspan="7"></td></tr>
+</table>
 
 Dimensão Comercial
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Identificar opções de contratação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Opção de Arranjo 1</em></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Contratações e Autorizações/Permissões a cargo do Governo</em></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Racional para escolha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Contratações e Autorizações/Permissões a cargo do Parceiro Privado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Racional para escolha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Identificar lista de possíveis licitantes:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Identificar opções de contratação:</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td><em>Opção de Arranjo 1</em></td><td></td></tr>
+<tr><td><em>Contratações e Autorizações/Permissões a cargo do Governo</em></td><td></td></tr>
+<tr><td>Serviço</td><td>Racional para escolha</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Contratações e Autorizações/Permissões a cargo do Parceiro Privado</td></tr>
+<tr><td>Serviço</td><td>Racional para escolha</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Identificar lista de possíveis licitantes:</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 Dimensão Financeira
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Capacidade de custear o projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Potenciais Fontes de Financiamento:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Capacidade de custear o projeto:
+
+Potenciais Fontes de Financiamento:
 
 Dimensão Gerencial
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Equipe do projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Plano de Gerenciamento de Projeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Engajamento das Partes Interessadas e Gestão da Mudança:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Plano preliminar de Realização de Benefícios Públicos (preparação para análise<em>ex-post</em>):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Benefício</p></td>      <td rowspan="1" colspan="1"><p>Como será entregue</p></td>      <td rowspan="1" colspan="1"><p>Como mensurar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Estratégia e Plano preliminares de Gestão de Risco:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Equipe do projeto:</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Plano de Gerenciamento de Projeto:</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Engajamento das Partes Interessadas e Gestão da Mudança:</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Plano preliminar de Realização de Benefícios Públicos (preparação para análise<em>ex-post</em>):</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Benefício</td><td>Como será entregue</td><td>Como mensurar</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Estratégia e Plano preliminares de Gestão de Risco:</td></tr>
+<tr><td colspan="3"></td></tr>
+</table>

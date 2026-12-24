@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42711/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42711/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42711"
-sha256_texto: "7799116a8385932540859191bdc8cece83cbca63cf26ebbed68a1c5da2f68e3d"
+sha256_texto: "bdfde4c781663be492d3e04e52cdd9ba1de3cbd234151ebbcabdf04add8a13d0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 25, de 7 de junho de 2013
@@ -27,7 +27,10 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 Art. 2º.- O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE DE RECIPIENTES(ml)</p>    </td>   </tr>   <tr>    <td>    <p>MACENA </p>    </td>    <td>    <p>200, 300, 500, 670,700 e 1000 </p>    </td>   </tr>   <tr>    <td>    <p>MACENA PRATA </p>    </td>    <td>    <p>200, 300, 500, 670,700 e 1000 </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE DE RECIPIENTES(ml) |
+| --- | --- |
+| MACENA | 200, 300, 500, 670,700 e 1000 |
+| MACENA PRATA | 200, 300, 500, 670,700 e 1000 |
 
 **Art. 3º** - A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

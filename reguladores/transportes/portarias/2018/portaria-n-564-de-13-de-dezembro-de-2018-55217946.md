@@ -25,7 +25,16 @@ O MINISTRO DE ESTADO DOS TRANSPORTES, PORTOS E AVIAÇÃO CIVIL, no uso das atrib
 
 **Art. 2º** O quantitativo de vagas por cargo e classe de cada carreira, destinadas à promoção de que trata o art. 1º desta portaria, são os constantes do quadro a seguir:
 
-<table><tr></tr><tr><td><p>Cargo</p></td><td><p>Classe</p></td><td><p>Vagas Disponíveis</p></td></tr><tr><td><p>Analista em Infraestrutura de Transportes</p></td><td><p>ESPECIAL</p></td><td><p>145</p></td></tr><tr><td></td><td><p>B</p></td><td><p>44</p></td></tr><tr><td><p>Analista Administrativo</p></td><td><p>ESPECIAL</p></td><td><p>60</p></td></tr><tr><td></td><td><p>B</p></td><td><p>58</p></td></tr><tr><td><p>Técnico de Suporte em Infraestrutura de Transportes</p></td><td><p>ESPECIAL</p></td><td><p>345</p></td></tr><tr><td></td><td><p>B</p></td><td><p>621</p></td></tr><tr><td><p>Técnico Administrativo</p></td><td><p>ESPECIAL</p></td><td><p>21</p></td></tr><tr><td></td><td><p>B</p></td><td><p>58</p></td></tr></table>
+| Cargo | Classe | Vagas Disponíveis |
+| --- | --- | --- |
+| Analista em Infraestrutura de Transportes | ESPECIAL | 145 |
+|  | B | 44 |
+| Analista Administrativo | ESPECIAL | 60 |
+|  | B | 58 |
+| Técnico de Suporte em Infraestrutura de Transportes | ESPECIAL | 345 |
+|  | B | 621 |
+| Técnico Administrativo | ESPECIAL | 21 |
+|  | B | 58 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

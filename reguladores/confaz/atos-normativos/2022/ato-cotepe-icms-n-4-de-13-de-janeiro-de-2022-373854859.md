@@ -29,7 +29,8 @@ CONSIDERANDO que a empresa abaixo relacionada recebeu manifestação favorável 
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA: ARES AEROESPACIAL E DEFESA S/A</p><p>CNPJ: 33.966.391/0001-52 IE: 80.169.337</p><p>END: Estrada São Mateus, 293 - Jardim Primavera</p><p>Duque de Caxias-RJ, CEP: 25.215-283</p></td>     </tr>    </tbody>   </table>
+| 2 | EMPRESA: ARES AEROESPACIAL E DEFESA S/A<br>CNPJ: 33.966.391/0001-52 IE: 80.169.337<br>END: Estrada São Mateus, 293 - Jardim Primavera<br>Duque de Caxias-RJ, CEP: 25.215-283 |
+| --- | --- |
 
 **Art.2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

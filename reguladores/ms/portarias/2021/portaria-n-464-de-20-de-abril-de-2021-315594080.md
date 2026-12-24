@@ -37,4 +37,6 @@ SERGIO YOSHIMASA OKANE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>320000</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.693.060,87</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | GESTÃO | VALOR |
+| --- | --- | --- | --- |
+| ES | 320000 | ESTADUAL | R$ 6.693.060,87 |

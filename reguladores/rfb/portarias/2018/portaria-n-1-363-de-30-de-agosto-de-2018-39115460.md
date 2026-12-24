@@ -31,11 +31,107 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confe
 
 I - na 7ª Região Fiscal, fica alterada a Unidade de Jurisdição dos Serviços Aduaneiros (B) dos municípios constantes da tabela abaixo:
 
-<table><tr></tr><tr><td><p>RF</p></td><td><p>Município</p></td><td><p>Unidade de Jurisdição dos Serviços Aduaneiros (B)</p></td></tr><tr><td><p>07</p></td><td><p>Angra dos Reis</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Aperibé</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Araruama</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Areal</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Armação dos Búzios</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Arraial do Cabo</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Barra do Piraí</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Barra Mansa</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Belford Roxo</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Bom Jardim</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Bom Jesus do Itabapoana</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Cabo Frio</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Cachoeiras de Macacu</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Cambuci</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Campos dos Goytacazes</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Cantagalo</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Carapebus</p></td><td><p>DRF - Macaé (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Cardoso Moreira</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Carmo</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Casimiro de Abreu</p></td><td><p>DRF - Macaé (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Comendador Levy Gasparian</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Conceição de Macabu</p></td><td><p>DRF - Macaé (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Cordeiro</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Duas Barras</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Duque de Caxias</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Engenheiro Paulo de Frontin</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Guapimirim</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Iguaba Grande</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Itaboraí</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Itaguaí</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Italva</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Itaocara</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Itaperuna</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Itatiaia</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Japeri</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Laje do Muriaé</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Macaé</p></td><td><p>DRF - Macaé (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Macuco</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Magé</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Mangaratiba</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Maricá</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Mendes</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Mesquita</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Miguel Pereira</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Miracema</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Natividade</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Nilópolis</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Niterói</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Nova Friburgo</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Nova Iguaçu</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Paracambi</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Paraíba do Sul</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Parati</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Paty do Alferes</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Petrópolis</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Pinheiral</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Piraí</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Porciúncula</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Porto Real</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Quatis</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Queimados</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Quissamã</p></td><td><p>DRF - Macaé (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Resende</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Rio Bonito</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Rio Claro</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Rio das Flores</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Rio das Ostras</p></td><td><p>DRF - Macaé (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Santa Maria Madalena</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Santo Antônio de Pádua</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>São Fidélis</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>São Francisco de Itabapoana</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>São Gonçalo</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>São João da Barra</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>São João de Meriti</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>São José de Ubá</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>São José do Vale do Rio Preto</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>São Pedro da Aldeia</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>São Sebastião do Alto</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Sapucaia</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Saquarema</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Seropédica</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Silva Jardim</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Sumidouro</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Tanguá</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Teresópolis</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Trajano de Moraes</p></td><td><p>DRF - Niterói (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Três Rios</p></td><td><p>DRF - Nova Iguaçu (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Valença</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Varre-Sai</p></td><td><p>DRF - Campos dos Goytacazes (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Vassouras</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr><tr><td><p>07</p></td><td><p>Volta Redonda</p></td><td><p>DRF - Volta Redonda (RJ)</p></td></tr></table>
+| RF | Município | Unidade de Jurisdição dos Serviços Aduaneiros (B) |
+| --- | --- | --- |
+| 07 | Angra dos Reis | DRF - Volta Redonda (RJ) |
+| 07 | Aperibé | DRF - Campos dos Goytacazes (RJ) |
+| 07 | Araruama | DRF - Niterói (RJ) |
+| 07 | Areal | DRF - Nova Iguaçu (RJ) |
+| 07 | Armação dos Búzios | DRF - Niterói (RJ) |
+| 07 | Arraial do Cabo | DRF - Niterói (RJ) |
+| 07 | Barra do Piraí | DRF - Volta Redonda (RJ) |
+| 07 | Barra Mansa | DRF - Volta Redonda (RJ) |
+| 07 | Belford Roxo | DRF - Nova Iguaçu (RJ) |
+| 07 | Bom Jardim | DRF - Niterói (RJ) |
+| 07 | Bom Jesus do Itabapoana | DRF - Campos dos Goytacazes (RJ) |
+| 07 | Cabo Frio | DRF - Niterói (RJ) |
+| 07 | Cachoeiras de Macacu | DRF - Niterói (RJ) |
+| 07 | Cambuci | DRF - Campos dos Goytacazes (RJ) |
+| 07 | Campos dos Goytacazes | DRF - Campos dos Goytacazes (RJ) |
+| 07 | Cantagalo | DRF - Niterói (RJ) |
+| 07 | Carapebus | DRF - Macaé (RJ) |
+| 07 | Cardoso Moreira | DRF - Campos dos Goytacazes (RJ) |
+| 07 | Carmo | DRF - Niterói (RJ) |
+| 07 | Casimiro de Abreu | DRF - Macaé (RJ) |
+| 07 | Comendador Levy Gasparian | DRF - Nova Iguaçu (RJ) |
+| 07 | Conceição de Macabu | DRF - Macaé (RJ) |
+| 07 | Cordeiro | DRF - Niterói (RJ) |
+| 07 | Duas Barras | DRF - Niterói (RJ) |
+| 07 | Duque de Caxias | DRF - Nova Iguaçu (RJ) |
+| 07 | Engenheiro Paulo de Frontin | DRF - Volta Redonda (RJ) |
+| 07 | Guapimirim | DRF - Nova Iguaçu (RJ) |
+| 07 | Iguaba Grande | DRF - Niterói (RJ) |
+| 07 | Itaboraí | DRF - Niterói (RJ) |
+| 07 | Itaguaí | DRF - Nova Iguaçu (RJ) |
+| 07 | Italva | DRF - Campos dos Goytacazes (RJ) |
+| 07 | Itaocara | DRF - Campos dos Goytacazes (RJ) |
+| 07 | Itaperuna | DRF - Campos dos Goytacazes (RJ) |
+| 07 | Itatiaia | DRF - Volta Redonda (RJ) |
+| 07 | Japeri | DRF - Nova Iguaçu (RJ) |
+| 07 | Laje do Muriaé | DRF - Campos dos Goytacazes (RJ) |
+| 07 | Macaé | DRF - Macaé (RJ) |
+| 07 | Macuco | DRF - Niterói (RJ) |
+| 07 | Magé | DRF - Nova Iguaçu (RJ) |
+| 07 | Mangaratiba | DRF - Nova Iguaçu (RJ) |
+| 07 | Maricá | DRF - Niterói (RJ) |
+| 07 | Mendes | DRF - Volta Redonda (RJ) |
+| 07 | Mesquita | DRF - Nova Iguaçu (RJ) |
+| 07 | Miguel Pereira | DRF - Volta Redonda (RJ) |
+| 07 | Miracema | DRF - Campos dos Goytacazes (RJ) |
+| 07 | Natividade | DRF - Campos dos Goytacazes (RJ) |
+| 07 | Nilópolis | DRF - Nova Iguaçu (RJ) |
+| 07 | Niterói | DRF - Niterói (RJ) |
+| 07 | Nova Friburgo | DRF - Niterói (RJ) |
+| 07 | Nova Iguaçu | DRF - Nova Iguaçu (RJ) |
+| 07 | Paracambi | DRF - Nova Iguaçu (RJ) |
+| 07 | Paraíba do Sul | DRF - Nova Iguaçu (RJ) |
+| 07 | Parati | DRF - Volta Redonda (RJ) |
+| 07 | Paty do Alferes | DRF - Volta Redonda (RJ) |
+| 07 | Petrópolis | DRF - Nova Iguaçu (RJ) |
+| 07 | Pinheiral | DRF - Volta Redonda (RJ) |
+| 07 | Piraí | DRF - Volta Redonda (RJ) |
+| 07 | Porciúncula | DRF - Campos dos Goytacazes (RJ) |
+| 07 | Porto Real | DRF - Volta Redonda (RJ) |
+| 07 | Quatis | DRF - Volta Redonda (RJ) |
+| 07 | Queimados | DRF - Nova Iguaçu (RJ) |
+| 07 | Quissamã | DRF - Macaé (RJ) |
+| 07 | Resende | DRF - Volta Redonda (RJ) |
+| 07 | Rio Bonito | DRF - Niterói (RJ) |
+| 07 | Rio Claro | DRF - Volta Redonda (RJ) |
+| 07 | Rio das Flores | DRF - Volta Redonda (RJ) |
+| 07 | Rio das Ostras | DRF - Macaé (RJ) |
+| 07 | Santa Maria Madalena | DRF - Niterói (RJ) |
+| 07 | Santo Antônio de Pádua | DRF - Campos dos Goytacazes (RJ) |
+| 07 | São Fidélis | DRF - Campos dos Goytacazes (RJ) |
+| 07 | São Francisco de Itabapoana | DRF - Campos dos Goytacazes (RJ) |
+| 07 | São Gonçalo | DRF - Niterói (RJ) |
+| 07 | São João da Barra | DRF - Campos dos Goytacazes (RJ) |
+| 07 | São João de Meriti | DRF - Nova Iguaçu (RJ) |
+| 07 | São José de Ubá | DRF - Campos dos Goytacazes (RJ) |
+| 07 | São José do Vale do Rio Preto | DRF - Nova Iguaçu (RJ) |
+| 07 | São Pedro da Aldeia | DRF - Niterói (RJ) |
+| 07 | São Sebastião do Alto | DRF - Niterói (RJ) |
+| 07 | Sapucaia | DRF - Nova Iguaçu (RJ) |
+| 07 | Saquarema | DRF - Niterói (RJ) |
+| 07 | Seropédica | DRF - Nova Iguaçu (RJ) |
+| 07 | Silva Jardim | DRF - Niterói (RJ) |
+| 07 | Sumidouro | DRF - Niterói (RJ) |
+| 07 | Tanguá | DRF - Niterói (RJ) |
+| 07 | Teresópolis | DRF - Nova Iguaçu (RJ) |
+| 07 | Trajano de Moraes | DRF - Niterói (RJ) |
+| 07 | Três Rios | DRF - Nova Iguaçu (RJ) |
+| 07 | Valença | DRF - Volta Redonda (RJ) |
+| 07 | Varre-Sai | DRF - Campos dos Goytacazes (RJ) |
+| 07 | Vassouras | DRF - Volta Redonda (RJ) |
+| 07 | Volta Redonda | DRF - Volta Redonda (RJ) |
 
 II - na 8ª Região Fiscal, fica alterada a Unidade de Jurisdição dos Serviços Aduaneiros (B) dos municípios constantes da tabela abaixo:
 
-<table><tr></tr><tr><td><p>RF</p></td><td><p>Município</p></td><td><p>Unidade de Jurisdição dos Serviços Aduaneiros (B)</p></td></tr><tr><td><p>8ª</p></td><td><p>Descalvado</p></td><td><p>DRF - Araraquara (SP)</p></td></tr><tr><td><p>8ª</p></td><td><p>Itapevi</p></td><td><p>ALF - São Paulo (SP)</p></td></tr><tr><td><p>8ª</p></td><td><p>São Paulo</p></td><td><p>ALF - São Paulo (SP)</p></td></tr></table>
+| RF | Município | Unidade de Jurisdição dos Serviços Aduaneiros (B) |
+| --- | --- | --- |
+| 8ª | Descalvado | DRF - Araraquara (SP) |
+| 8ª | Itapevi | ALF - São Paulo (SP) |
+| 8ª | São Paulo | ALF - São Paulo (SP) |
 
 **Art. 3º** Ficam excluídas da 8ª Região Fiscal as seguintes Unidades de Jurisdição dos Serviços Aduaneiros constantes do Anexo III da Portaria RFB nº 2.466, de 2010:
 
@@ -55,4 +151,37 @@ CONTRIBUINTES SOB JURISDIÇÃO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASI
 
 (Anexo IV da Portaria RFB nº 2.466, de 28 de dezembro de 2010)
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Descrição na Classificação Nacional de Atividades Econômicas (CNAE)</p></td></tr><tr><td><p>I</p></td><td><p>Bancos comerciais;</p></td></tr><tr><td><p>II</p></td><td><p>Bancos múltiplos;</p></td></tr><tr><td><p>III</p></td><td><p>Bancos de investimento;</p></td></tr><tr><td><p>IV</p></td><td><p>Bancos de desenvolvimento;</p></td></tr><tr><td><p>V</p></td><td><p>Bancos cooperativos;</p></td></tr><tr><td><p>VI</p></td><td><p>Caixas econômicas;</p></td></tr><tr><td><p>VII</p></td><td><p>Sociedades de crédito, financiamento e investimento;</p></td></tr><tr><td><p>VIII</p></td><td><p>Sociedades de crédito imobiliário;</p></td></tr><tr><td><p>IX</p></td><td><p>Sociedades de arrendamento mercantil;</p></td></tr><tr><td><p>X</p></td><td><p>Companhias hipotecárias;</p></td></tr><tr><td><p>XI</p></td><td><p>Corretoras de títulos e valores mobiliários;</p></td></tr><tr><td><p>XII</p></td><td><p>Distribuidoras de títulos e valores mobiliários;</p></td></tr><tr><td><p>XIII</p></td><td><p>Corretoras de câmbio;</p></td></tr><tr><td><p>XIV</p></td><td><p>Corretoras de mercadorias;</p></td></tr><tr><td><p>XV</p></td><td><p>Sociedades de investimento;</p></td></tr><tr><td><p>XVI</p></td><td><p>Escritórios de representação de bancos estrangeiros;</p></td></tr><tr><td><p>XVII</p></td><td><p>Bolsas de valores, de mercadorias, de futuros e assemelhados;</p></td></tr><tr><td><p>XVIII</p></td><td><p>Administradoras de mercado de balcão organizado;</p></td></tr><tr><td><p>XIX</p></td><td><p>Entidades de liquidação e compensação;</p></td></tr><tr><td><p>XX</p></td><td><p>Empresas de seguro privado;</p></td></tr><tr><td><p>XXI</p></td><td><p>Empresas de resseguro;</p></td></tr><tr><td><p>XXII</p></td><td><p>Empresas de capitalização;</p></td></tr><tr><td><p>XXIII</p></td><td><p>Entidades de previdência privada;</p></td></tr><tr><td><p>XXIV</p></td><td><p>Fundos de investimento;</p></td></tr><tr><td><p>XXV</p></td><td><p>Clubes de investimento;</p></td></tr><tr><td><p>XXVI</p></td><td><p>Holdings de instituições financeiras;</p></td></tr><tr><td><p>XXVII</p></td><td><p>Securitização de créditos;</p></td></tr><tr><td><p>XXVIII</p></td><td><p>Instituidores de arranjos de pagamento e instituições de pagamento;</p></td></tr><tr><td><p>XXIX</p></td><td><p>Administradoras de cartões de crédito;</p></td></tr><tr><td><p>XXX</p></td><td><p>Operadoras de cartões de débito;</p></td></tr><tr><td><p>XXXI</p></td><td><p>Bancos de câmbio;</p></td></tr><tr><td><p>XXXII</p></td><td><p>Associações de poupança e empréstimo.</p></td></tr></table>
+| Item | Descrição na Classificação Nacional de Atividades Econômicas (CNAE) |
+| --- | --- |
+| I | Bancos comerciais; |
+| II | Bancos múltiplos; |
+| III | Bancos de investimento; |
+| IV | Bancos de desenvolvimento; |
+| V | Bancos cooperativos; |
+| VI | Caixas econômicas; |
+| VII | Sociedades de crédito, financiamento e investimento; |
+| VIII | Sociedades de crédito imobiliário; |
+| IX | Sociedades de arrendamento mercantil; |
+| X | Companhias hipotecárias; |
+| XI | Corretoras de títulos e valores mobiliários; |
+| XII | Distribuidoras de títulos e valores mobiliários; |
+| XIII | Corretoras de câmbio; |
+| XIV | Corretoras de mercadorias; |
+| XV | Sociedades de investimento; |
+| XVI | Escritórios de representação de bancos estrangeiros; |
+| XVII | Bolsas de valores, de mercadorias, de futuros e assemelhados; |
+| XVIII | Administradoras de mercado de balcão organizado; |
+| XIX | Entidades de liquidação e compensação; |
+| XX | Empresas de seguro privado; |
+| XXI | Empresas de resseguro; |
+| XXII | Empresas de capitalização; |
+| XXIII | Entidades de previdência privada; |
+| XXIV | Fundos de investimento; |
+| XXV | Clubes de investimento; |
+| XXVI | Holdings de instituições financeiras; |
+| XXVII | Securitização de créditos; |
+| XXVIII | Instituidores de arranjos de pagamento e instituições de pagamento; |
+| XXIX | Administradoras de cartões de crédito; |
+| XXX | Operadoras de cartões de débito; |
+| XXXI | Bancos de câmbio; |
+| XXXII | Associações de poupança e empréstimo. |

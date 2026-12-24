@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42290/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42290/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42290"
-sha256_texto: "a20900c186bb030ac5f0d0a237b4b65dd011fee07e5d0352d7f761f91c443137"
+sha256_texto: "555bfd9401eaa6feed4dff674ce063f97bf7a7174564ac9f1d91c8850b84644b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 63, de 24 de maio de 2013
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 3.816 (três mil, oitocentos e dezesseis) selos para importação, código 9829-14, Tipo Uísque, cor amarelo, todos destinados à selagem no exterior dos produtos e quantidades abaixo especificados:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca comercial</p>    </td>    <td>    <p>Características do produto</p>    </td>   </tr>   <tr>    <td>    <p>3.648</p>    </td>    <td>    <p>152</p>    </td>    <td>    <p>Uísque Johnnie Walker Blue Label</p>    </td>    <td>    <p>Em caixas de 24 garrafas de    200 ml 40 GL idade acima de12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>156</p>    </td>    <td>    <p>52</p>    </td>    <td>    <p>Uísque Johnnie Walker Blue Label</p>    </td>    <td>    <p>Em caixas de 3 garrafas de    1.750 ml 40 GL idade acima de12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>12</p>    </td>    <td>    <p>6</p>    </td>    <td>    <p>Uísque Johnnie Walker Blue Label</p>    </td>    <td>    <p>Em caixas de 2 garrafas de    3.000 ml 40 GL idade acima de12 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 3.648 | 152 | Uísque Johnnie Walker Blue Label | Em caixas de 24 garrafas de 200 ml 40 GL idade acima de12 anos. |
+| 156 | 52 | Uísque Johnnie Walker Blue Label | Em caixas de 3 garrafas de 1.750 ml 40 GL idade acima de12 anos. |
+| 12 | 6 | Uísque Johnnie Walker Blue Label | Em caixas de 2 garrafas de 3.000 ml 40 GL idade acima de12 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

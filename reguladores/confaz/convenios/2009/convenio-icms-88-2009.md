@@ -27,7 +27,8 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>III</p> </td> <td> <p>Algodão, atadura, esparadrapo, haste flexível ou não, com uma ou ambas extremidades de algodão, gazes, pensos, sinapismos, e outros, impregnados ou recobertos de substâncias farmacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, bem como para higiene ou limpeza.</p> </td> <td> <p>3005 e 5601</p> </td> </tr></tbody></table>
+| III | Algodão, atadura, esparadrapo, haste flexível ou não, com uma ou ambas extremidades de algodão, gazes, pensos, sinapismos, e outros, impregnados ou recobertos de substâncias farmacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, bem como para higiene ou limpeza. | 3005 e 5601 |
+| --- | --- | --- |
 
 ”.
 

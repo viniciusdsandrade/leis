@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>UNISYS BRASIL LTDA.</p> </td> <td> <p>33.426.420/0009-40</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0322013, nome: TPLinux_AT, versão:</p> <p>AT.7.c00, código: MD-5: bb04bb392be65d0b982d1025de1ecbc3</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| UNISYS BRASIL LTDA. | 33.426.420/0009-40 | Laudo de Análise Funcional de PAF-ECF número: INA0322013, nome: TPLinux\_AT, versão:<br>AT.7.c00, código: MD-5: bb04bb392be65d0b982d1025de1ecbc3 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

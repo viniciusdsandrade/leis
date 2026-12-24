@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47029/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47029/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47029"
-sha256_texto: "8bc21af1dc75143d032c6d9ba2ec8353441b3f83e5f8e5f89e4c3c10d95f9beb"
+sha256_texto: "66807391b8569a7c0fcdb485bcb8a1e86482a445144d035a5b2db18c95d904b3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 64, de 14 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Cancelamento, de ofício, do CPF abaixo relacionado, em razão de multiplicidade de inscrição:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>084.922.997-97 </p>    </td>    <td>    <p>ALCILANDA REGES FERREIRA </p>    </td>    <td>    <p>10783.721.342/2013-83 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 084.922.997-97 | ALCILANDA REGES FERREIRA | 10783.721.342/2013-83 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

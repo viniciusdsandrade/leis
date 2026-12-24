@@ -45,4 +45,12 @@ IX CICLO - 2018
 
 (Portaria FUNARTE/PRESIDÊNCIA N° 346/2010)
 
-<table><tr></tr><tr><td><p>METAS GLOBAIS</p></td></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td><td><p>UNIDADE</p></td><td><p>PREVISTO</p></td><td><p>REALIZADO</p></td><td><p>INDICADOR %</p></td><td><p>AVALIAÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>DESEMPENHO</p></td><td><p>PONTUAÇÃO</p></td></tr><tr><td><p>MG-01</p></td><td><p>Administração da Unidade</p></td><td><p>Homem/hora</p></td><td><p>284.592</p></td><td><p>271.040</p></td><td><p>95,2381</p></td><td><p>D</p></td><td><p>20,0000</p></td></tr><tr><td><p>MG-02</p></td><td><p>Fomento a Projetos em Arte e Cultura</p></td><td><p>Projeto Apoiado</p></td><td><p>10</p></td><td><p>15</p></td><td><p>150,0000</p></td><td><p>D</p></td><td><p>20,0000</p></td></tr><tr><td><p>MG-03</p></td><td><p>Preservação, Identificação e Inventário de Acervos Culturais</p></td><td><p>Bem Preservado</p></td><td><p>70.000</p></td><td><p>167.980</p></td><td><p>239,9714</p></td><td><p>D</p></td><td><p>20,0000</p></td></tr><tr><td><p>MG-04</p></td><td><p>Funcionamento de Espaços Culturais</p></td><td><p>Público Atendido</p></td><td><p>250.000</p></td><td><p>245.226</p></td><td><p>98,0904</p></td><td><p>D</p></td><td><p>20,0000</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>4</p></td><td><p>80,0000</p></td></tr></table>
+| METAS GLOBAIS |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CÓDIGO | ESPECIFICAÇÃO | UNIDADE | PREVISTO | REALIZADO | INDICADOR % | AVALIAÇÃO |  |
+|  |  |  |  |  |  | DESEMPENHO | PONTUAÇÃO |
+| MG-01 | Administração da Unidade | Homem/hora | 284.592 | 271.040 | 95,2381 | D | 20,0000 |
+| MG-02 | Fomento a Projetos em Arte e Cultura | Projeto Apoiado | 10 | 15 | 150,0000 | D | 20,0000 |
+| MG-03 | Preservação, Identificação e Inventário de Acervos Culturais | Bem Preservado | 70.000 | 167.980 | 239,9714 | D | 20,0000 |
+| MG-04 | Funcionamento de Espaços Culturais | Público Atendido | 250.000 | 245.226 | 98,0904 | D | 20,0000 |
+| TOTAL |  |  |  |  | 4 | 80,0000 |  |

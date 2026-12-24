@@ -29,7 +29,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Tributação do
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>RIO GRANDE DO NORTE </strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>RN</p> </td> <td> <p>Diesel, GLP, Gasolina</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>44.186.763/0002-25</p> </td> <td> <p>206057393</p> </td> <td> <p>3R POTIGUAR S.A.</p> </td> <td> <p>1º.05.2023 para diesel e GLP;</p> <p>1º.06.2023 para gasolina</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>RN</p> </td> <td> <p>Diesel, GLP, Gasolina</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>33.000.167/1049-00</p> </td> <td> <p>200671391</p> </td> <td> <p>PETROLEO BRASILEIRO S.A.</p> </td> <td> <p>1º.05.2023 para diesel e GLP;</p> <p>1º.06.2023 para gasolina</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>RN</p> </td> <td> <p>Diesel, GLP, Gasolina</p> </td> <td> <p>IMPORTAÇÃO E TRANSFERÊNCIA</p> </td> <td> <p>33.000.167/1091-11</p> </td> <td> <p>200180541</p> </td> <td> <p>PETROLEO BRASILEIRO S.A.</p> </td> <td> <p>1º.05.2023 para diesel e GLP;</p> <p>1º.06.2023 para gasolina</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>RIO GRANDE DO NORTE</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>1</td><td>RN</td><td>Diesel, GLP, Gasolina</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>44.186.763/0002-25</td><td>206057393</td><td>3R POTIGUAR S.A.</td><td>1º.05.2023 para diesel e GLP;<br>1º.06.2023 para gasolina</td></tr>
+<tr><td>2</td><td>RN</td><td>Diesel, GLP, Gasolina</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>33.000.167/1049-00</td><td>200671391</td><td>PETROLEO BRASILEIRO S.A.</td><td>1º.05.2023 para diesel e GLP;<br>1º.06.2023 para gasolina</td></tr>
+<tr><td>3</td><td>RN</td><td>Diesel, GLP, Gasolina</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>33.000.167/1091-11</td><td>200180541</td><td>PETROLEO BRASILEIRO S.A.</td><td>1º.05.2023 para diesel e GLP;<br>1º.06.2023 para gasolina</td></tr>
+</table>
 
 ”.
 

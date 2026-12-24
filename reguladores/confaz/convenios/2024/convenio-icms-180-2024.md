@@ -39,7 +39,9 @@ II – o § 3º:
 
 **“ANEXO VII**
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>19.0</p> </td> <td> <p>06.019.00</p> </td> <td> <p>2710</p> </td> <td> <p>Naftas, exceto a Nafta petroquímica.</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 19.0 | 06.019.00 | 2710 | Naftas, exceto a Nafta petroquímica. |
 
 ”.
 

@@ -155,26 +155,85 @@ Nova redação dada ao Anexo Único pelo Ajuste SINIEF 40/21, efeitos a partir d
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td colspan="3"> <p> </p> <p>DECLARAÇÃO DE CONFIRMAÇÃO DE RECEBIMENTO</p> <p> </p> <p>DA MERCADORIA DESTINADA AO PROGRAMA DE SEGURANÇA ALIMENTAR E NUTRICIONAL</p> <p> </p> <p>DATA ______/___________/_____</p> <p> </p> </td> </tr><tr><td colspan="3"> <p> </p> <p>RECEBEDOR</p> <p> </p> </td> </tr><tr><td colspan="3"> <p> </p> <p>NOME RAZÃO SOCIAL</p> <p> </p> </td> </tr><tr><td> <p> </p> <p>CNPJ/CPF</p> <p> </p> </td> <td colspan="2"> <p> </p> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td colspan="3"> <p> </p> <p>ENDEREÇO</p> <p> </p> </td> </tr><tr><td> <p> </p> <p>BAIRRO</p> <p> </p> </td> <td> <p> </p> <p>MUNICÍPIO – UF</p> </td> <td> <p> </p> <p>CEP</p> </td> </tr><tr><td colspan="3"> <p> </p> <p>NOME DO RESPONSÁVEL</p> <p> </p> </td> </tr><tr><td> <p> </p> <p>CARGO</p> <p> </p> </td> <td colspan="2"> <p> </p> <p>TELEFONE</p> </td> </tr><tr><td> <p> </p> <p>TRANSPORTADORA</p> <p> </p> </td> <td colspan="2"> <p> </p> <p>PLACA</p> </td> </tr><tr><td> <p>ENTIDADE ASSISTENCIAL OU UNIDADE MUNICIPAL BENEFICIADAS</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Nº DE PESSOAS ATENDIDAS</p> </td> </tr><tr><td> <p> </p> <p>1.</p> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> <p>2.</p> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> <p>3.</p> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>.</p> <p>..</p> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p> </p> <p>ASSINATURA</p> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">DECLARAÇÃO DE CONFIRMAÇÃO DE RECEBIMENTO<br>DA MERCADORIA DESTINADA AO PROGRAMA DE SEGURANÇA ALIMENTAR E NUTRICIONAL<br>DATA ______/___________/_____</td></tr>
+<tr><td colspan="3">RECEBEDOR</td></tr>
+<tr><td colspan="3">NOME RAZÃO SOCIAL</td></tr>
+<tr><td>CNPJ/CPF</td><td colspan="2">INSCRIÇÃO ESTADUAL</td></tr>
+<tr><td colspan="3">ENDEREÇO</td></tr>
+<tr><td>BAIRRO</td><td>MUNICÍPIO – UF</td><td>CEP</td></tr>
+<tr><td colspan="3">NOME DO RESPONSÁVEL</td></tr>
+<tr><td>CARGO</td><td colspan="2">TELEFONE</td></tr>
+<tr><td>TRANSPORTADORA</td><td colspan="2">PLACA</td></tr>
+<tr><td>ENTIDADE ASSISTENCIAL OU UNIDADE MUNICIPAL BENEFICIADAS</td><td>CNPJ</td><td>Nº DE PESSOAS ATENDIDAS</td></tr>
+<tr><td>1.</td><td></td><td></td></tr>
+<tr><td>2.</td><td></td><td></td></tr>
+<tr><td>3.</td><td></td><td></td></tr>
+<tr><td>.<br>..</td><td></td><td></td></tr>
+<tr><td colspan="2">ASSINATURA</td><td></td></tr>
+</table>
 
 Redação anterior dada ao Anexo Único pelo Ajuste SINIEF 14/07, efeitos de 18.12.07 a 30.11.21.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>DECLARAÇÃO DE CONFIRMAÇÃO DE RECEBIMENTO</p> <p> DA MERCADORIA DESTINADA AO FOME ZERO</p> <p>DATA ______/___________/_____</p> </td> </tr></tbody></table>
+DECLARAÇÃO DE CONFIRMAÇÃO DE RECEBIMENTO
 
-<table><tbody><tr><td> <p>CERTIFICADO Nº</p> </td> <td> <p>NOTA FISCAL Nº</p> </td> </tr></tbody></table>
+DA MERCADORIA DESTINADA AO FOME ZERO
 
-<table><tbody><tr><td colspan="5"> <p>DOADOR</p> </td> </tr><tr><td colspan="5"> <p>NOME RAZÃO SOCIAL</p> </td> </tr><tr><td colspan="2"> <p>CNPJ/CPF</p> </td> <td colspan="3"> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td colspan="5"> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>BAIRRO</p> </td> <td colspan="3"> <p>MUNICÍPIO – UF</p> </td> <td> <p>CEP</p> </td> </tr><tr><td colspan="5"> <p>NOME DO RESPONSÁVEL</p> </td> </tr><tr><td colspan="3"> <p>CARGO</p> </td> <td colspan="2"> <p>FONE</p> </td> </tr><tr><td colspan="5"> <p>ASSINATURA</p> </td> </tr></tbody></table>
+DATA \_\_\_\_\_\_/\_\_\_\_\_\_\_\_\_\_\_/\_\_\_\_\_
 
-<table><tbody><tr><td colspan="6"> <p>RECEBEDOR</p> </td> </tr><tr><td colspan="6"> <p>NOME RAZÃO SOCIAL</p> </td> </tr><tr><td colspan="3"> <p>CNPJ/CPF</p> </td> <td colspan="3"> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td colspan="6"> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>BAIRRO</p> </td> <td colspan="4"> <p>MUNICÍPIO – UF</p> </td> <td> <p>CEP</p> </td> </tr><tr><td colspan="6"> <p>NOME DO RESPONSÁVEL</p> </td> </tr><tr><td colspan="4"> <p>CARGO</p> </td> <td colspan="2"> <p>FONE</p> </td> </tr><tr><td colspan="6"> <p>ASSINATURA</p> </td> </tr><tr><td colspan="2"> <p>TRANSPORTADORA</p> </td> <td colspan="4"> <p>PLACA</p> </td> </tr></tbody></table>
+| CERTIFICADO Nº | NOTA FISCAL Nº |
+| --- | --- |
+
+<table>
+<tr><td colspan="5">DOADOR</td></tr>
+<tr><td colspan="5">NOME RAZÃO SOCIAL</td></tr>
+<tr><td colspan="2">CNPJ/CPF</td><td colspan="3">INSCRIÇÃO ESTADUAL</td></tr>
+<tr><td colspan="5">ENDEREÇO</td></tr>
+<tr><td>BAIRRO</td><td colspan="3">MUNICÍPIO – UF</td><td>CEP</td></tr>
+<tr><td colspan="5">NOME DO RESPONSÁVEL</td></tr>
+<tr><td colspan="3">CARGO</td><td colspan="2">FONE</td></tr>
+<tr><td colspan="5">ASSINATURA</td></tr>
+</table>
+
+<table>
+<tr><td colspan="6">RECEBEDOR</td></tr>
+<tr><td colspan="6">NOME RAZÃO SOCIAL</td></tr>
+<tr><td colspan="3">CNPJ/CPF</td><td colspan="3">INSCRIÇÃO ESTADUAL</td></tr>
+<tr><td colspan="6">ENDEREÇO</td></tr>
+<tr><td>BAIRRO</td><td colspan="4">MUNICÍPIO – UF</td><td>CEP</td></tr>
+<tr><td colspan="6">NOME DO RESPONSÁVEL</td></tr>
+<tr><td colspan="4">CARGO</td><td colspan="2">FONE</td></tr>
+<tr><td colspan="6">ASSINATURA</td></tr>
+<tr><td colspan="2">TRANSPORTADORA</td><td colspan="4">PLACA</td></tr>
+</table>
 
 Redação original, efeitos até 17.12.07.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>DECLARAÇÃO DE CONFIRMAÇÃO DE RECEBIMENTO</p> <p> DA MERCADORIA DESTINADA AO FOME ZERO</p> <p>DATA ______/___________/_____</p> </td> </tr></tbody></table>
+DECLARAÇÃO DE CONFIRMAÇÃO DE RECEBIMENTO
 
-<table><tbody><tr><td> <p>DOADOR</p> </td> <td colspan="3"> <p>CERTIFICADO Nº</p> </td> <td colspan="3"> <p>NOTA FISCAL Nº</p> </td> </tr><tr><td colspan="7"> <p>NOME RAZÃO SOCIAL</p> </td> </tr><tr><td colspan="7"> <p>ENDEREÇO</p> </td> </tr><tr><td colspan="3"> <p>BAIRRO</p> </td> <td colspan="4"> <p>MUNICÍPIO – UF</p> </td> </tr><tr><td colspan="2"> <p>CEP</p> </td> <td colspan="4"> <p>CNPJ/CPF</p> </td> <td> <p>INSC. EST.</p> </td> </tr><tr><td colspan="5"> <p>RESPONSÁVEL</p> </td> <td colspan="2"> <p>FONE</p> </td> </tr><tr><td colspan="7"> <p>ASSINATURA</p> </td> </tr></tbody></table>
+DA MERCADORIA DESTINADA AO FOME ZERO
 
-<table><tbody><tr><td colspan="3"> <p>RECEBEDOR</p> </td> </tr><tr><td colspan="3"> <p>NOME RAZÃO SOCIAL</p> </td> </tr><tr><td colspan="3"> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>BAIRRO</p> </td> <td colspan="2"> <p>CNPJ/CPF</p> </td> </tr><tr><td colspan="2"> <p>RESPONSÁVEL</p> </td> <td> <p> ASSINATURA</p> </td> </tr><tr><td colspan="2"> <p>TRANSPORTADORA</p> </td> <td> <p>PLACA</p> </td> </tr></tbody></table>
+DATA \_\_\_\_\_\_/\_\_\_\_\_\_\_\_\_\_\_/\_\_\_\_\_
+
+<table>
+<tr><td>DOADOR</td><td colspan="3">CERTIFICADO Nº</td><td colspan="3">NOTA FISCAL Nº</td></tr>
+<tr><td colspan="7">NOME RAZÃO SOCIAL</td></tr>
+<tr><td colspan="7">ENDEREÇO</td></tr>
+<tr><td colspan="3">BAIRRO</td><td colspan="4">MUNICÍPIO – UF</td></tr>
+<tr><td colspan="2">CEP</td><td colspan="4">CNPJ/CPF</td><td>INSC. EST.</td></tr>
+<tr><td colspan="5">RESPONSÁVEL</td><td colspan="2">FONE</td></tr>
+<tr><td colspan="7">ASSINATURA</td></tr>
+</table>
+
+<table>
+<tr><td colspan="3">RECEBEDOR</td></tr>
+<tr><td colspan="3">NOME RAZÃO SOCIAL</td></tr>
+<tr><td colspan="3">ENDEREÇO</td></tr>
+<tr><td>BAIRRO</td><td colspan="2">CNPJ/CPF</td></tr>
+<tr><td colspan="2">RESPONSÁVEL</td><td>ASSINATURA</td></tr>
+<tr><td colspan="2">TRANSPORTADORA</td><td>PLACA</td></tr>
+</table>

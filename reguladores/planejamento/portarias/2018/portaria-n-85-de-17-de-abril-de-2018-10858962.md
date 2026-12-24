@@ -33,7 +33,12 @@ REDUÇÃO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>39000</p></td><td><p>Ministério dos Transportes, Portos e Aviação Civil</p></td><td><p>50.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>50.000.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p><strong>TOTAL</strong></p></td><td><p>50.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>50.000.000</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 39000 | Ministério dos Transportes, Portos e Aviação Civil | 50.000.000 | 0 | 0 | 0 | 50.000.000 |
+|  | **TOTAL** | 50.000.000 | 0 | 0 | 0 | 50.000.000 |
 
 ## ANEXO II
 
@@ -43,4 +48,9 @@ ACRÉSCIMO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>39000</p></td><td><p>Ministério dos Transportes, Portos e Aviação Civil</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>50.000.000</p></td><td><p>50.000.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p><strong>TOTAL</strong></p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>50.000.000</p></td><td><p>50.000.000</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 39000 | Ministério dos Transportes, Portos e Aviação Civil | 0 | 0 | 0 | 50.000.000 | 50.000.000 |
+|  | **TOTAL** | 0 | 0 | 0 | 50.000.000 | 50.000.000 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73895/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73895/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73895"
-sha256_texto: "4409fd6fe2a85e9e45616122b7891210107af8847761b132d7e3f28f997374ae"
+sha256_texto: "4751b2898c859d84ec890cad9bf534a7cd6828281d172b36d828664f9fd61e16"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 11, de 12 de maio de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ - Autorizado o fornecimento de 11.400 (onze mil e quatrocentos) sel
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CARACTERÍSTICA  			DO PRODUTO</p>  		</td>  		<td>  			<p>QUANT.  			CAIXAS</p>  		</td>  		<td>  			<p>QUANT.  			UNIDADES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JIM  			BEAM WHITE BOURBON WHISKEY</p>  		</td>  		<td>  			<p>Caixa  			com 12 garrafas de 1 litro, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>950</p>  		</td>  		<td>  			<p>11.400</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICA DO PRODUTO | QUANT. CAIXAS | QUANT. UNIDADES |
+| --- | --- | --- | --- |
+| JIM BEAM WHITE BOURBON WHISKEY | Caixa com 12 garrafas de 1 litro, 40 GL, idade até 8 anos | 950 | 11.400 |
 
 Art. 2~~º~~ - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

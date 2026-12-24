@@ -47,13 +47,25 @@ Considerando a necessidade de intensificar, ampliar e diversificar as ações or
 
 **Art. 1º** Fica desabilitado o Centro de Atenção Psicossocial (CAPS AD III) e a Unidade de Acolhimento Adulto (UAA), conforme descritos a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEDUZIDO (R$) ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410600</p></td>      <td rowspan="1" colspan="1"><p>CONGONHINHAS</p></td>      <td rowspan="1" colspan="1"><p>7535627</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CAPS AD III</p></td>      <td rowspan="1" colspan="1"><p>06.35 - CAPS AD III</p></td>      <td rowspan="1" colspan="1"><p>1.260.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410600</p></td>      <td rowspan="1" colspan="1"><p>CONGONHINHAS</p></td>      <td rowspan="1" colspan="1"><p>7535627</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>UAA</p></td>      <td rowspan="1" colspan="1"><p>82.21 - UAA</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.560.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td><td>GESTÃO</td><td>TIPO</td><td>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</td><td>VALOR A SER DEDUZIDO (R$) ANO</td></tr>
+<tr><td>PR</td><td>410600</td><td>CONGONHINHAS</td><td>7535627</td><td>MUNICIPAL</td><td>CAPS AD III</td><td>06.35 - CAPS AD III</td><td>1.260.000,00</td></tr>
+<tr><td>PR</td><td>410600</td><td>CONGONHINHAS</td><td>7535627</td><td>MUNICIPAL</td><td>UAA</td><td>82.21 - UAA</td><td>300.000,00</td></tr>
+<tr><td colspan="7">TOTAL</td><td>1.560.000,00</td></tr>
+</table>
 
 **Parágrafo único.** A desabilitação do CAPS AD III e da Unidade de Acolhimento Adulto, constantes no caput deste art., terão seus recursos de incentivo de custeio deduzidos e remanejados do Teto MAC do Município de Congonhinhas (PR).
 
 **Art. 2º** Fica habilitado o Centro de Atenção Psicossocial (CAPS) e a Unidade de Acolhimento Adulto (UAA), conforme descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER INCORPORADO (R$) ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410640</p></td>      <td rowspan="1" colspan="1"><p>CORNÉLIO PROCÓPIO</p></td>      <td rowspan="1" colspan="1"><p>9395253</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CAPS AD III</p></td>      <td rowspan="1" colspan="1"><p>06.35 - CAPS AD III</p></td>      <td rowspan="1" colspan="1"><p>1.260.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410640</p></td>      <td rowspan="1" colspan="1"><p>CORNÉLIO PROCÓPIO</p></td>      <td rowspan="1" colspan="1"><p>9395253</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>UAA</p></td>      <td rowspan="1" colspan="1"><p>82.21 - UAA</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.560.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td><td>GESTÃO</td><td>TIPO</td><td>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</td><td>VALOR A SER INCORPORADO (R$) ANO</td></tr>
+<tr><td>PR</td><td>410640</td><td>CORNÉLIO PROCÓPIO</td><td>9395253</td><td>MUNICIPAL</td><td>CAPS AD III</td><td>06.35 - CAPS AD III</td><td>1.260.000,00</td></tr>
+<tr><td>PR</td><td>410640</td><td>CORNÉLIO PROCÓPIO</td><td>9395253</td><td>MUNICIPAL</td><td>UAA</td><td>82.21 - UAA</td><td>300.000,00</td></tr>
+<tr><td colspan="7">TOTAL</td><td>1.560.000,00</td></tr>
+</table>
 
 **Parágrafo único.** O recurso referente à habilitação do CAPS AD III (CNES 7535627) e à Unidade de Acolhimento Adulto (CNES 7535627), no montante anual de R$ 1.560.000,00 (um milhão quinhentos e sessenta mil reais) para os serviços descritos no caput deste art., será remanejado da Portaria nº 1.670/GM/MS, de 2 de outubro de 2015, incorporado ao Teto de Média e Alta Complexidade (MAC), do Município de Congonhinhas (PR), para o Teto de Média e Alta Complexidade (MAC), de Cornélio Procópio (PR), não acarretando impacto financeiro ao Ministério da Saúde.
 

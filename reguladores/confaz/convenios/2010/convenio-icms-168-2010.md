@@ -33,6 +33,8 @@ I - o § 2º da cláusula primeira:
 
 II - os itens V e VI do Anexo Único:
 
-<table><tbody><tr><td> <p> V </p> </td> <td> <p> Piche, Pez, Betume e Asfalto </p> </td> <td> <p> 2706.00.00, 2713, 2714 e 2715.00.00 </p> </td> </tr><tr><td> <p> VI </p> </td> <td> <p> Produtos impermeabilizantes, imunizantes para madeira, alvenaria e cerâmica, colas (exceto cola escolar branca e colorida em bastão ou líquida nas posições NCM 3506.1090 e 3506.9190) e adesivos. </p> </td> <td> <p> 2707, 2713, 2714, 2715.00.00, 3214, 3506, 3808, 3824, 3907, 3910, 6807 </p> </td> </tr></tbody></table>
+| V | Piche, Pez, Betume e Asfalto | 2706.00.00, 2713, 2714 e 2715.00.00 |
+| --- | --- | --- |
+| VI | Produtos impermeabilizantes, imunizantes para madeira, alvenaria e cerâmica, colas (exceto cola escolar branca e colorida em bastão ou líquida nas posições NCM 3506.1090 e 3506.9190) e adesivos. | 2707, 2713, 2714, 2715.00.00, 3214, 3506, 3808, 3824, 3907, 3910, 6807 |
 
 **Cláusula segunda** Este convênio entra em vigor na data de sua publicação no Diário Oficial da União produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.

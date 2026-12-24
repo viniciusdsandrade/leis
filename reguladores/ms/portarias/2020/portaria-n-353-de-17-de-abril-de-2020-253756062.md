@@ -37,4 +37,7 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>RR</p></td><td><p>140000</p></td><td><p>GESTÃO ESTADUAL</p></td><td><p>ESTADUAL</p></td><td><p>725.000,00</p></td></tr><tr><td><p>TOTAL R$</p></td><td><p>725.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | VALOR R$ |
+| --- | --- | --- | --- | --- |
+| RR | 140000 | GESTÃO ESTADUAL | ESTADUAL | 725.000,00 |
+| TOTAL R$ | 725.000,00 |  |  |  |

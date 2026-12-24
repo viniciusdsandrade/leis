@@ -27,7 +27,12 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Fazenda do Estado do T
 
 **Art. 1º** O campo referente ao Estado do Tocantins, com o item 1, fica acrescido ao Anexo Único do Ato COTEPE/ICMS nº 3, de 13 de janeiro de 2022, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: TOCANTINS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DO TTD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>50.290.329/0084-30</p></td>      <td rowspan="1" colspan="1"><p>GRANOL INDÚSTRIA COMÉRCIO E EXPORTAÇÃO S/A</p></td>      <td rowspan="1" colspan="1"><p>1º.01.2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: TOCANTINS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DO TTD</td></tr>
+<tr><td>1</td><td>TO</td><td>50.290.329/0084-30</td><td>GRANOL INDÚSTRIA COMÉRCIO E EXPORTAÇÃO S/A</td><td>1º.01.2022</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

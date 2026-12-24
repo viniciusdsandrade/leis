@@ -31,11 +31,19 @@ Considerando as alterações promovidas pelos gestores municipais nos cadastros 
 
 **Art. 1º** Ficam desabilitados os Centros de Especialidades Odontológicas (CEO) a seguir relacionados:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME DE FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td></tr><tr><td><p>MA</p></td><td><p>210820</p></td><td><p>PEDREIRAS</p></td><td><p>CENTRO DE SAÚDE DR CARLOS MELO</p></td><td><p>2457660</p></td><td><p>Municipal</p></td><td><p>II</p></td></tr><tr><td><p>PE</p></td><td><p>261080</p></td><td><p>PEDRA</p></td><td><p>UNIDADE HOSPITALAR JUSTINO ALVES BEZERRA</p></td><td><p>2639106</p></td><td><p>Municipal</p></td><td><p>II</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | NOME DE FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO |
+| MA | 210820 | PEDREIRAS | CENTRO DE SAÚDE DR CARLOS MELO | 2457660 | Municipal | II |
+| PE | 261080 | PEDRA | UNIDADE HOSPITALAR JUSTINO ALVES BEZERRA | 2639106 | Municipal | II |
 
 **Art. 2º** Ficam habilitados os Centros de Especialidades Odontológicas (CEO) a seguir descritos:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME DE FANTASIA</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td></tr><tr><td><p>MA</p></td><td><p>210820</p></td><td><p>PEDREIRAS</p></td><td><p>CENTRO DE ESPECIALIDADES ODONTOLÓGICA DE PEDREIRAS</p></td><td><p>7210558</p></td><td><p>Municipal</p></td><td><p>II</p></td></tr><tr><td><p>PE</p></td><td><p>261080</p></td><td><p>PEDRA</p></td><td><p>CEO PEDRA</p></td><td><p>9388931</p></td><td><p>Municipal</p></td><td><p>II</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | NOME DE FANTASIA | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | CEO TIPO |
+| MA | 210820 | PEDREIRAS | CENTRO DE ESPECIALIDADES ODONTOLÓGICA DE PEDREIRAS | 7210558 | Municipal | II |
+| PE | 261080 | PEDRA | CEO PEDRA | 9388931 | Municipal | II |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

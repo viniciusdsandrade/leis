@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica alterado, o número de leitos da Unidade de Tratamento Intensivo - UTI Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS 14.106</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2244357</p></td><td><p>Hospital de Caridade de Santiago - Santiago/RS</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>09</p></td></tr></table>
+| Proposta SAIPS 14.106 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2244357 | Hospital de Caridade de Santiago - Santiago/RS |  |
+| Leito: 26.01 Adulto |  | 09 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, título X, terão suspensos os efeitos de seu cadastramento.
 
@@ -47,4 +50,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>Proposta SAIPS</p></td><td><p>GESTÃO</p></td><td><p>LEITOS UTI ADULTO TIPO II - NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>RS</p></td><td><p>Santiago</p></td><td><p>Hospital de Caridade de Santiago</p></td><td><p>2244357</p></td><td><p>14.106</p></td><td><p>ESTADUAL</p></td><td><p>2</p></td><td><p>279.572,48</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | Proposta SAIPS | GESTÃO | LEITOS UTI ADULTO TIPO II - NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Santiago | Hospital de Caridade de Santiago | 2244357 | 14.106 | ESTADUAL | 2 | 279.572,48 |

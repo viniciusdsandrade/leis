@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66650/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66650/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66650"
-sha256_texto: "0b9cb39a7fd2e22ffec381519b0f80bfe101ad80494a042a112bc5972cebf18e"
+sha256_texto: "d2d4627f180be822b3f61b4736c0a3180697caf07734889557e48a679e4d8aee"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FSA nº 10, de 29 de julho de 2015
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FEIRA DE SANTANA-BA, no uso das atrib
 
 **Art. 1º** Inscrito no Registro Especial instituído pelo art. 1º da Lei nº 11.945, de 4 de junho de 2009, o estabelecimento abaixo especificado, para a atividade de usuário: empresa jornalística ou editora que explore a indústria de livro, jornal ou periódico, de que trata o inciso II do § 1º do art. 1º da Instrução Normativa RFB nº 976, de 7 de dezembro de 2009, e alterações posteriores, observado o que ficou decidido no processo nº 10530.721670/2014-32:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial</p>  		</td>  		<td>  			<p>Maria  			Inez da Silva Nobre Mota - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Endereço</p>  		</td>  		<td>  			<p>Rua  			Eduardo Brito, nº 234, 1º andar, Centro - Juazeiro-BA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>11.076.118/0001-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo  			Administrativo</p>  		</td>  		<td>  			<p>10530.721670/2014-32</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Registro  			Especial</p>  		</td>  		<td>  			<p>UP-05102/0060</p>  		</td>  	</tr>  </table>
+| Nome Empresarial | Maria Inez da Silva Nobre Mota - ME |
+| --- | --- |
+| Endereço | Rua Eduardo Brito, nº 234, 1º andar, Centro - Juazeiro-BA |
+| CNPJ | 11.076.118/0001-10 |
+| Processo Administrativo | 10530.721670/2014-32 |
+| Registro Especial | UP-05102/0060 |
 
 **Art. 2º** A pessoa jurídica fica obrigada a apresentar a Declaração Especial de Informações Relativas ao Controle de Papel Imune (DIF-Papel Imune), assim como cumprir todas as obrigações previstas na Instrução Normativa RFB nº 976, de 7 de dezembro de 2009, e alterações posteriores, sob pena de cancelamento do Registro Especial, bem como observar os demais atos legais e normativos pertinentes.
 

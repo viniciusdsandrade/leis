@@ -25,7 +25,13 @@ Considerando o que consta do processo nº 00065.038594/2024-52, resolve:
 
 **Art. 1º** Excluir os aeródromos de uso privativo e os helipontos de uso privativo abaixo do cadastro de aeródromos da ANAC, fechando-os ao tráfego aéreo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Denominação</p></td>      <td rowspan="1" colspan="1"><p>Código Identificador de Aeródromo - CIAD</p></td>      <td rowspan="1" colspan="1"><p>Município (UF)</p></td>      <td rowspan="1" colspan="1"><p>Ponto de referência do aeródromo (coordenadas geográficas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heliponto</p></td>      <td rowspan="1" colspan="1"><p>Vilacóptero II</p></td>      <td rowspan="1" colspan="1"><p>ES0017</p></td>      <td rowspan="1" colspan="1"><p>Vila Velha (ES)</p></td>      <td rowspan="1" colspan="1"><p>20° 30' 11'' S / 040° 22' 24'' W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aeródromo</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Mangue Che II</p></td>      <td rowspan="1" colspan="1"><p>GO0133</p></td>      <td rowspan="1" colspan="1"><p>Itarumã (GO)</p></td>      <td rowspan="1" colspan="1"><p>18° 40' 12'' S / 051° 35' 07'' W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heliponto</p></td>      <td rowspan="1" colspan="1"><p>Mediterrâneo</p></td>      <td rowspan="1" colspan="1"><p>SP0305</p></td>      <td rowspan="1" colspan="1"><p>Cotia (SP)</p></td>      <td rowspan="1" colspan="1"><p>23° 35' 35'' S / 046° 51' 11'' W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heliponto</p></td>      <td rowspan="1" colspan="1"><p>Riachuelo/Matriz</p></td>      <td rowspan="1" colspan="1"><p>SP0484</p></td>      <td rowspan="1" colspan="1"><p>São Paulo (SP)</p></td>      <td rowspan="1" colspan="1"><p>23° 30' 4'' S / 046° 38' 47'' W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heliponto</p></td>      <td rowspan="1" colspan="1"><p>Deus é Amor</p></td>      <td rowspan="1" colspan="1"><p>SP0481</p></td>      <td rowspan="1" colspan="1"><p>São Paulo (SP)</p></td>      <td rowspan="1" colspan="1"><p>23° 33' 21'' S / 046° 37' 29'' W</p></td>     </tr>    </tbody>   </table>
+| Tipo | Denominação | Código Identificador de Aeródromo - CIAD | Município (UF) | Ponto de referência do aeródromo (coordenadas geográficas) |
+| --- | --- | --- | --- | --- |
+| Heliponto | Vilacóptero II | ES0017 | Vila Velha (ES) | 20° 30' 11'' S / 040° 22' 24'' W |
+| Aeródromo | Fazenda Mangue Che II | GO0133 | Itarumã (GO) | 18° 40' 12'' S / 051° 35' 07'' W |
+| Heliponto | Mediterrâneo | SP0305 | Cotia (SP) | 23° 35' 35'' S / 046° 51' 11'' W |
+| Heliponto | Riachuelo/Matriz | SP0484 | São Paulo (SP) | 23° 30' 4'' S / 046° 38' 47'' W |
+| Heliponto | Deus é Amor | SP0481 | São Paulo (SP) | 23° 33' 21'' S / 046° 37' 29'' W |
 
 **Art. 2º** Ficam revogadas:
 

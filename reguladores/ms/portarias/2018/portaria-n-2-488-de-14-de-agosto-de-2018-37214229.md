@@ -37,7 +37,14 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 **Art. 1º** Fica habilitada a Casa de Gestante, Bebê e Puérpera da Maternidade Dona Evangelina Rosa - Referência Hospitalar na Atenção à Saúde em Gestação de Alto Risco - GAR - Tipo 2 - CNES 2323397, conforme descrito a seguir.
 
-<table><tr></tr><tr><td><p>Nº Proposta SAIPS</p></td><td><p>17416</p></td></tr><tr><td><p>Município</p></td><td><p>Teresina/PI</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Casa da Gestante, Bebê e Puérpera da Maternidade Dona Evangelina Rosa-PI</p></td></tr><tr><td><p>CNES</p></td><td><p>2323397</p></td></tr><tr><td><p>Código de Habilitação</p></td><td><p>14.14</p></td></tr><tr><td><p>Nº de leitos da CGBP</p></td><td><p>20</p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p>CGBP (com 20 camas)</p></td><td><p>Código de habilitação 14.15</p></td></tr></table>
+| Nº Proposta SAIPS | 17416 |
+| --- | --- |
+| Município | Teresina/PI |
+| Estabelecimento de Saúde | Casa da Gestante, Bebê e Puérpera da Maternidade Dona Evangelina Rosa-PI |
+| CNES | 2323397 |
+| Código de Habilitação | 14.14 |
+| Nº de leitos da CGBP | 20 |
+| CGBP (com 20 camas) | Código de habilitação 14.15 |
 
 **Parágrafo único.** A referida unidade poderá ser submetida a avaliação por técnicos da Secretaria de Atenção à Saúde - SAS/MS e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, terão suspensos os efeitos de sua habilitação.
 

@@ -25,11 +25,19 @@ CONSIDERANDO o não atendimento até a presente data ao Edital de Convocação n
 
 PROJETO DE ASSENTAMENTO DANDARA
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CÓDIGO SIPRA</p></td><td><p>Nº DO LOTE</p></td><td><p>AGROVILA</p></td></tr><tr><td><p>REGINA CONCEIÇÃO NUNES TAMANQUEIRA DE MELLO</p></td><td><p>SP02210000169</p></td><td><p>73</p></td><td><p>IRMÃ DOROTY</p></td></tr><tr><td><p>MANOEL JACINTO DE OLIVEIRA</p></td><td><p>SP02210000063</p></td><td><p>PR - 10</p></td><td><p>FLORESTA</p></td></tr><tr><td><p>JOSÉ DE ARAUJO</p></td><td><p>SP02210000173</p></td><td><p>PR - 23</p></td><td><p>FLORESTA</p></td></tr></table>
+| NOME | CÓDIGO SIPRA | Nº DO LOTE | AGROVILA |
+| --- | --- | --- | --- |
+| REGINA CONCEIÇÃO NUNES TAMANQUEIRA DE MELLO | SP02210000169 | 73 | IRMÃ DOROTY |
+| MANOEL JACINTO DE OLIVEIRA | SP02210000063 | PR - 10 | FLORESTA |
+| JOSÉ DE ARAUJO | SP02210000173 | PR - 23 | FLORESTA |
 
 PROJETO DE ASSENTAMENTO FAZENDA REUNIDAS
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CÓDIGO SIPRA</p></td><td><p>N° DO LOTE</p></td><td><p>AGROVILA</p></td></tr><tr><td><p>CLEUSA PEREIRA VALERIANO</p></td><td><p>SP001100000574</p></td><td><p>137 - E</p></td><td><p>CENTRAL</p></td></tr><tr><td><p>MARIA ELISABETE TEIXEIRA DOS SANTOS</p></td><td><p>SP001100000598</p></td><td><p>72 - D</p></td><td><p>JOSÉ BONIFÁCIO</p></td></tr><tr><td><p>MARIA DE LOURDES LOPES DO NASCIMENTO</p></td><td><p>SP001100000026</p></td><td><p>207 - D</p></td><td><p>PENÁPOLIS</p></td></tr></table>
+| NOME | CÓDIGO SIPRA | N° DO LOTE | AGROVILA |
+| --- | --- | --- | --- |
+| CLEUSA PEREIRA VALERIANO | SP001100000574 | 137 - E | CENTRAL |
+| MARIA ELISABETE TEIXEIRA DOS SANTOS | SP001100000598 | 72 - D | JOSÉ BONIFÁCIO |
+| MARIA DE LOURDES LOPES DO NASCIMENTO | SP001100000026 | 207 - D | PENÁPOLIS |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

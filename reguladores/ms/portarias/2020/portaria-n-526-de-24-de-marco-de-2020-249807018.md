@@ -53,12 +53,24 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — MUNICÍPIO COM CREDENCIADO DE UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UBSF</p></td><td><p>Com Consultório Odontológico</p></td></tr><tr><td><p>AM</p></td><td><p>1303007</p></td><td><p>Nhamundá</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>150680</p></td><td><p>Santarem</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1303957</p></td><td><p>São Sebastião do Uatumã</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | UBSF | Com Consultório Odontológico |
+| --- | --- | --- | --- | --- |
+| AM | 1303007 | Nhamundá | 1 | 1 |
+| PA | 150680 | Santarem | 1 | 1 |
+| AM | 1303957 | São Sebastião do Uatumã | 1 | 1 |
 
 ## ANEXO II — EMBARCAÇÕES E UNIDADES DE APOIO DAS UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da UBSF/ESFF</p></td><td><p>Quantidade de Unidade de Apoio</p></td><td><p>Quantidade da Embarcação de pequeno porte</p></td></tr><tr><td><p>AM</p></td><td><p>1303007</p></td><td><p>Nhamundá</p></td><td><p>1680714</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>PA</p></td><td><p>150680</p></td><td><p>Santarem</p></td><td><p>1688731</p></td><td><p>4</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1303957</p></td><td><p>São Sebastião do Uatumã</p></td><td><p>14427</p></td><td><p>4</p></td><td><p>4</p></td></tr></table>
+| UF | IBGE | Município | INE da UBSF/ESFF | Quantidade de Unidade de Apoio | Quantidade da Embarcação de pequeno porte |
+| --- | --- | --- | --- | --- | --- |
+| AM | 1303007 | Nhamundá | 1680714 | 4 | 4 |
+| PA | 150680 | Santarem | 1688731 | 4 | 1 |
+| AM | 1303957 | São Sebastião do Uatumã | 14427 | 4 | 4 |
 
 ## ANEXO III — NÚMERO DE PROFISSIONAIS ACRESCIDOS À COMPOSIÇÃO MÍNIMA DA UBSF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da UBSF/ESFF</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico (Enfermagem l)</p></td><td><p>Auxiliar ou Técnico (Saúde Bucal)</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1303007</p></td><td><p>Nhamundá</p></td><td><p>1680714</p></td><td><p>-</p></td><td><p>12</p></td><td><p>11</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>150680</p></td><td><p>Santarem</p></td><td><p>1688731</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1303957</p></td><td><p>São Sebastião do Uatumã</p></td><td><p>14427</p></td><td><p>6</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p><p></p></td></tr></table>
+| UF | IBGE | Município | INE da UBSF/ESFF | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico (Enfermagem l) | Auxiliar ou Técnico (Saúde Bucal) | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1303007 | Nhamundá | 1680714 | - | 12 | 11 | 1 | 2 |
+| PA | 150680 | Santarem | 1688731 | - | - | 2 | - | 2 |
+| AM | 1303957 | São Sebastião do Uatumã | 14427 | 6 | 2 | 1 | 1 | 2 |

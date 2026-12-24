@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64901/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64901/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64901"
-sha256_texto: "e0e12d6c7ba16c63ff8cbe7ca39c506996e6f155972deaa410f3d98f20692f91"
+sha256_texto: "78bab38934f0fa1486a67ef3acd2dd29e5bc654a68c60f34fa1c2e628720766d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 33, de 5 de junho de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ, no uso das atribuições qu
 
 1\. Incluir no Registro de Ajudante de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CESAR  			DESIDERIO</p>  		</td>  		<td>  			<p>155.915.838-73</p>  		</td>  		<td>  			<p>10831.721895/2015-85</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo nº |
+| --- | --- | --- |
+| CESAR DESIDERIO | 155.915.838-73 | 10831.721895/2015-85 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -27,4 +27,19 @@ JOSÉ RICARDO DE MATOS CUNHA
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ELIS REGINA LUSA</p></td>      <td rowspan="1" colspan="1"><p>20139</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ROBERTO MALLMANN</p></td>      <td rowspan="1" colspan="1"><p>21301</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIELE SANTOS MOCELLIN</p></td>      <td rowspan="1" colspan="1"><p>21424</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOÃO PEDRO MIELKE MACHADO</p></td>      <td rowspan="1" colspan="1"><p>21370</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FELIPE GOULART ALMIRON</p></td>      <td rowspan="1" colspan="1"><p>18118</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MICHELLY MACHADO ROSALES</p></td>      <td rowspan="1" colspan="1"><p>21244</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VINICIUS ONZI GRAZZIOTIN</p></td>      <td rowspan="1" colspan="1"><p>21523</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RÓGER LUAN SEHNEM</p></td>      <td rowspan="1" colspan="1"><p>21150</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MURILO GOULART LUZ</p></td>      <td rowspan="1" colspan="1"><p>21444</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>WELLEN APARECIDA DE MELLO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>21190</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PATRICIA RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>21545</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NÁDIA DANIELE PERONI</p></td>      <td rowspan="1" colspan="1"><p>15162</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ELOISA RENATA LUZ</p></td>      <td rowspan="1" colspan="1"><p>21174</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAFAELA CINARA MORONI DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>21449</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ELIS REGINA LUSA | 20139 | RS |
+| ROBERTO MALLMANN | 21301 | RS |
+| GABRIELE SANTOS MOCELLIN | 21424 | RS |
+| JOÃO PEDRO MIELKE MACHADO | 21370 | RS |
+| FELIPE GOULART ALMIRON | 18118 | RS |
+| MICHELLY MACHADO ROSALES | 21244 | RS |
+| VINICIUS ONZI GRAZZIOTIN | 21523 | RS |
+| RÓGER LUAN SEHNEM | 21150 | RS |
+| MURILO GOULART LUZ | 21444 | RS |
+| WELLEN APARECIDA DE MELLO DA SILVA | 21190 | RS |
+| PATRICIA RODRIGUES | 21545 | RS |
+| NÁDIA DANIELE PERONI | 15162 | RS |
+| ELOISA RENATA LUZ | 21174 | RS |
+| RAFAELA CINARA MORONI DA SILVA | 21449 | RS |

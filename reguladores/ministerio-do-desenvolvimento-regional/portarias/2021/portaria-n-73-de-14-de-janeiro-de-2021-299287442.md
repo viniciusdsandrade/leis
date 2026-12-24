@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Cerro Largo</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>2.588</p></td>      <td rowspan="1" colspan="1"><p>25/11/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.010390/2020-25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Redentora</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>3.263</p></td>      <td rowspan="1" colspan="1"><p>27/11/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.010457/2021-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Quilombo</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>321</p></td>      <td rowspan="1" colspan="1"><p>29/10/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.010418/2020-24</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Cerro Largo | Estiagem - 1.4.1.1.0 | 2.588 | 25/11/2020 | 59051.010390/2020-25 |
+| RS | Redentora | Estiagem - 1.4.1.1.0 | 3.263 | 27/11/2020 | 59051.010457/2021-11 |
+| SC | Quilombo | Estiagem - 1.4.1.1.0 | 321 | 29/10/2020 | 59051.010418/2020-24 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

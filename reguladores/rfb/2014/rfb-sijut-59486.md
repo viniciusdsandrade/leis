@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59486/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59486/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59486"
-sha256_texto: "0d9d6bc75fba0778ac7217cabcd434c337a51292e71bbcbc4838c2e8678a1e42"
+sha256_texto: "2065aaf8762b608dbcfacb0a49d71cb48b9056a292e3f7c8de8c553144b19da9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo RFB nº 8, de 17 de dezembro de 2014
@@ -33,4 +33,9 @@ CARLOS ALBERTO FREITAS BARRETO
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Código  			TIPI</p>  		</td>  		<td>  			<p>DESCRIÇÃO</p>  		</td>  		<td>  			<p>Alíquota  			(%)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3808.93.28</p>  		</td>  		<td>  			<p>Outros,  			à base de hexazinona</p>  		</td>  		<td>  			<p>0</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8527.13.00</p>  		</td>  		<td>  			<p>-  			- Outros aparelhos combinados com um aparelho de gravação  			ou de reprodução de som</p>  		</td>  		<td>  			<p>20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8527.21.00</p>  		</td>  		<td>  			<p>-  			- Combinados com um aparelho de gravação ou de  			reprodução de som</p>  		</td>  		<td>  			<p>10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>8527.91.00</p>  		</td>  		<td>  			<p>-  			-Combinados com um aparelho de gravação ou de  			reprodução de som</p>  		</td>  		<td>  			<p>20</p>  		</td>  	</tr>  </table>
+| Código TIPI | DESCRIÇÃO | Alíquota (%) |
+| --- | --- | --- |
+| 3808.93.28 | Outros, à base de hexazinona | 0 |
+| 8527.13.00 | - - Outros aparelhos combinados com um aparelho de gravação ou de reprodução de som | 20 |
+| 8527.21.00 | - - Combinados com um aparelho de gravação ou de reprodução de som | 10 |
+| 8527.91.00 | - -Combinados com um aparelho de gravação ou de reprodução de som | 20 |

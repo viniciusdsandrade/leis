@@ -31,7 +31,10 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada - C
 
 **Art. 1º** Fica alterada a habilitação do Hospital Evangélico de Curitiba, localizado em Curitiba/PR, para UNACON com Serviço de Hematologia e Radioterapia de Complexo Hospitalar, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CNES</p></td><td><p>Código da habilitação</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital Evangélico de Curitiba</p></td><td><p>0015245</p></td><td><p>17.07 e 17.08</p></td><td><p>UNACON com Serviço de Radioterapia e Hematologia</p></td><td><p>76.575.604/0002-09</p></td></tr><tr><td><p>Clínica RADION - Curitiba/PR</p></td><td><p>9130780</p></td><td><p>17.15</p></td><td><p>Serviço de Radioterapia de Complexo Hospitalar</p></td><td><p>18.833.591/0001-43</p></td></tr></table>
+| Estabelecimento - Município/UF | CNES | Código da habilitação | Habilitação | CNPJ |
+| --- | --- | --- | --- | --- |
+| Hospital Evangélico de Curitiba | 0015245 | 17.07 e 17.08 | UNACON com Serviço de Radioterapia e Hematologia | 76.575.604/0002-09 |
+| Clínica RADION - Curitiba/PR | 9130780 | 17.15 | Serviço de Radioterapia de Complexo Hospitalar | 18.833.591/0001-43 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 1.765.955,37 (um milhão, setecentos e sessenta e cinco mil novecentos e cinquenta e cinco reais e trinta e sete centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar-MAC do Estado do Paraná e do Município de Curitiba.
 

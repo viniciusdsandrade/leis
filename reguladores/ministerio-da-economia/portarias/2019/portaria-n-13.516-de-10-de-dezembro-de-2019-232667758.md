@@ -31,7 +31,12 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>52000</p></td><td><p>Ministério da Defesa</p></td><td><p>71.772.821</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>71.772.821</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p><strong>TOTAL</strong></p></td><td></td><td><p>71.772.821</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>71.772.821</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 52000 | Ministério da Defesa | 71.772.821 | 0 | 0 | 0 | 71.772.821 |
+| **TOTAL** |  | 71.772.821 | 0 | 0 | 0 | 71.772.821 |
 
 ## ANEXO II — ACRÉSCIMO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO
 
@@ -39,4 +44,9 @@ R$ 1,00
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>52000</p></td><td><p>Ministério da Defesa</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>71.772.821</p></td><td><p>71.772.821</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p><strong>TOTAL</strong></p></td><td></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>71.772.821</p></td><td><p>71.772.821</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 52000 | Ministério da Defesa | 0 | 0 | 0 | 71.772.821 | 71.772.821 |
+| **TOTAL** |  | 0 | 0 | 0 | 71.772.821 | 71.772.821 |

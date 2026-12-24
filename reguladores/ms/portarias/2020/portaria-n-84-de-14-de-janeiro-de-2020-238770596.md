@@ -51,8 +51,156 @@ Considerando Portaria nº 2.663/GM/MS, de 9 de outubro de 2019, que define os va
 
 LUIZ HENRIQUE MANDETTA
 
-## ANEXO I — <table><tr></tr><tr><td><p>UF</p></td><td><p>Resolução CIB</p></td></tr><tr><td><p>MT</p></td><td><p>Resolução nº 110, de 12 de dezembro de 2019</p></td></tr></table>
+## ANEXO I —
+
+| UF | Resolução CIB |
+| --- | --- |
+| MT | Resolução nº 110, de 12 de dezembro de 2019 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>PFVS ANUAL (R$)</p></td></tr><tr><td><p>MT</p></td><td><p>510000</p></td><td><p>SES/MT</p></td><td><p>7.769.058,17</p></td></tr><tr><td><p>MT</p></td><td><p>510010</p></td><td><p>Acorizal</p></td><td><p>28.070,52</p></td></tr><tr><td><p>MT</p></td><td><p>510020</p></td><td><p>Água Boa</p></td><td><p>82.078,35</p></td></tr><tr><td><p>MT</p></td><td><p>510025</p></td><td><p>Alta Floresta</p></td><td><p>258.473,35</p></td></tr><tr><td><p>MT</p></td><td><p>510030</p></td><td><p>Alto Araguaia</p></td><td><p>93.195,60</p></td></tr><tr><td><p>MT</p></td><td><p>510035</p></td><td><p>Alto Boa Vista</p></td><td><p>33.299,90</p></td></tr><tr><td><p>MT</p></td><td><p>510040</p></td><td><p>Alto Garças</p></td><td><p>38.632,20</p></td></tr><tr><td><p>MT</p></td><td><p>510050</p></td><td><p>Alto Paraguai</p></td><td><p>56.033,28</p></td></tr><tr><td><p>MT</p></td><td><p>510060</p></td><td><p>Alto Taquari</p></td><td><p>34.324,10</p></td></tr><tr><td><p>MT</p></td><td><p>510080</p></td><td><p>Apiacás</p></td><td><p>49.924,10</p></td></tr><tr><td><p>MT</p></td><td><p>510100</p></td><td><p>Araguaiana</p></td><td><p>13.273,02</p></td></tr><tr><td><p>MT</p></td><td><p>510120</p></td><td><p>Araguainha</p></td><td><p>12.425,82</p></td></tr><tr><td><p>MT</p></td><td><p>510125</p></td><td><p>Araputanga</p></td><td><p>54.347,05</p></td></tr><tr><td><p>MT</p></td><td><p>510130</p></td><td><p>Arenápolis</p></td><td><p>31.674,25</p></td></tr><tr><td><p>MT</p></td><td><p>510140</p></td><td><p>Aripuanã</p></td><td><p>109.988,55</p></td></tr><tr><td><p>MT</p></td><td><p>510160</p></td><td><p>Barão de Melgaço</p></td><td><p>26.371,20</p></td></tr><tr><td><p>MT</p></td><td><p>510170</p></td><td><p>Barra do Bugres</p></td><td><p>112.707,40</p></td></tr><tr><td><p>MT</p></td><td><p>510180</p></td><td><p>Barra do Garças</p></td><td><p>197.562,90</p></td></tr><tr><td><p>MT</p></td><td><p>510185</p></td><td><p>Bom Jesus do Araguaia</p></td><td><p>32.269,90</p></td></tr><tr><td><p>MT</p></td><td><p>510190</p></td><td><p>Brasnorte</p></td><td><p>96.243,20</p></td></tr><tr><td><p>MT</p></td><td><p>510250</p></td><td><p>Cáceres</p></td><td><p>305.757,85</p></td></tr><tr><td><p>MT</p></td><td><p>510260</p></td><td><p>Campinápolis</p></td><td><p>51.543,10</p></td></tr><tr><td><p>MT</p></td><td><p>510263</p></td><td><p>Campo Novo do Parecis</p></td><td><p>112.395,85</p></td></tr><tr><td><p>MT</p></td><td><p>510267</p></td><td><p>Campo Verde</p></td><td><p>133.775,55</p></td></tr><tr><td><p>MT</p></td><td><p>510268</p></td><td><p>Campos de Júlio</p></td><td><p>33.536,80</p></td></tr><tr><td><p>MT</p></td><td><p>510269</p></td><td><p>Canabrava do Norte</p></td><td><p>30.757,92</p></td></tr><tr><td><p>MT</p></td><td><p>510270</p></td><td><p>Canarana</p></td><td><p>106.641,05</p></td></tr><tr><td><p>MT</p></td><td><p>510279</p></td><td><p>Carlinda</p></td><td><p>52.200,40</p></td></tr><tr><td><p>MT</p></td><td><p>510285</p></td><td><p>Castanheira</p></td><td><p>43.538,10</p></td></tr><tr><td><p>MT</p></td><td><p>510300</p></td><td><p>Chapada dos Guimarães</p></td><td><p>63.814,15</p></td></tr><tr><td><p>MT</p></td><td><p>510305</p></td><td><p>Cláudia</p></td><td><p>60.337,40</p></td></tr><tr><td><p>MT</p></td><td><p>510310</p></td><td><p>Cocalinho</p></td><td><p>51.281,52</p></td></tr><tr><td><p>MT</p></td><td><p>510320</p></td><td><p>Colíder</p></td><td><p>166.334,70</p></td></tr><tr><td><p>MT</p></td><td><p>510325</p></td><td><p>Colniza</p></td><td><p>186.229,15</p></td></tr><tr><td><p>MT</p></td><td><p>510330</p></td><td><p>Comodoro</p></td><td><p>102.649,80</p></td></tr><tr><td><p>MT</p></td><td><p>510335</p></td><td><p>Confresa</p></td><td><p>151.775,65</p></td></tr><tr><td><p>MT</p></td><td><p>510336</p></td><td><p>Conquista D'Oeste</p></td><td><p>14.765,17</p></td></tr><tr><td><p>MT</p></td><td><p>510337</p></td><td><p>Cotriguaçu</p></td><td><p>96.248,35</p></td></tr><tr><td><p>MT</p></td><td><p>510340</p></td><td><p>Cuiabá</p></td><td><p>2.637.827,46</p></td></tr><tr><td><p>MT</p></td><td><p>510343</p></td><td><p>Curvelândia</p></td><td><p>16.914,15</p></td></tr><tr><td><p>MT</p></td><td><p>510345</p></td><td><p>Denise</p></td><td><p>30.535,25</p></td></tr><tr><td><p>MT</p></td><td><p>510350</p></td><td><p>Diamantino</p></td><td><p>71.334,90</p></td></tr><tr><td><p>MT</p></td><td><p>510360</p></td><td><p>Dom Aquino</p></td><td><p>26.722,95</p></td></tr><tr><td><p>MT</p></td><td><p>510370</p></td><td><p>Feliz Natal</p></td><td><p>69.272,65</p></td></tr><tr><td><p>MT</p></td><td><p>510380</p></td><td><p>Figueirópolis d'Oeste</p></td><td><p>13.496,40</p></td></tr><tr><td><p>MT</p></td><td><p>510385</p></td><td><p>Gaúcha do Norte</p></td><td><p>37.574,40</p></td></tr><tr><td><p>MT</p></td><td><p>510390</p></td><td><p>General Carneiro</p></td><td><p>17.865,55</p></td></tr><tr><td><p>MT</p></td><td><p>510395</p></td><td><p>Glória d'Oeste</p></td><td><p>13.248,07</p></td></tr><tr><td><p>MT</p></td><td><p>510410</p></td><td><p>Guarantã do Norte</p></td><td><p>177.675,00</p></td></tr><tr><td><p>MT</p></td><td><p>510420</p></td><td><p>Guiratinga</p></td><td><p>48.960,25</p></td></tr><tr><td><p>MT</p></td><td><p>510450</p></td><td><p>Indiavaí</p></td><td><p>14.040,83</p></td></tr><tr><td><p>MT</p></td><td><p>510452</p></td><td><p>Ipiranga do Norte</p></td><td><p>24.022,85</p></td></tr><tr><td><p>MT</p></td><td><p>510454</p></td><td><p>Itanhangá</p></td><td><p>21.426,60</p></td></tr><tr><td><p>MT</p></td><td><p>510455</p></td><td><p>Itaúba</p></td><td><p>27.049,43</p></td></tr><tr><td><p>MT</p></td><td><p>510460</p></td><td><p>Itiquira</p></td><td><p>42.843,15</p></td></tr><tr><td><p>MT</p></td><td><p>510480</p></td><td><p>Jaciara</p></td><td><p>89.220,55</p></td></tr><tr><td><p>MT</p></td><td><p>510490</p></td><td><p>Jangada</p></td><td><p>26.786,60</p></td></tr><tr><td><p>MT</p></td><td><p>510500</p></td><td><p>Jauru</p></td><td><p>30.975,61</p></td></tr><tr><td><p>MT</p></td><td><p>510510</p></td><td><p>Juara</p></td><td><p>174.332,65</p></td></tr><tr><td><p>MT</p></td><td><p>510515</p></td><td><p>Juína</p></td><td><p>204.861,85</p></td></tr><tr><td><p>MT</p></td><td><p>510517</p></td><td><p>Juruena</p></td><td><p>76.801,95</p></td></tr><tr><td><p>MT</p></td><td><p>510520</p></td><td><p>Juscimeira</p></td><td><p>36.752,85</p></td></tr><tr><td><p>MT</p></td><td><p>510523</p></td><td><p>Lambari d'Oeste</p></td><td><p>19.721,45</p></td></tr><tr><td><p>MT</p></td><td><p>510525</p></td><td><p>Lucas do Rio Verde</p></td><td><p>316.802,25</p></td></tr><tr><td><p>MT</p></td><td><p>510530</p></td><td><p>Luciára</p></td><td><p>12.879,00</p></td></tr><tr><td><p>MT</p></td><td><p>510550</p></td><td><p>Vila Bela da Santíssima Trindade</p></td><td><p>52.038,90</p></td></tr><tr><td><p>MT</p></td><td><p>510558</p></td><td><p>Marcelândia</p></td><td><p>76.750,18</p></td></tr><tr><td><p>MT</p></td><td><p>510560</p></td><td><p>Matupá</p></td><td><p>81.730,50</p></td></tr><tr><td><p>MT</p></td><td><p>510562</p></td><td><p>Mirassol d'Oeste</p></td><td><p>89.672,80</p></td></tr><tr><td><p>MT</p></td><td><p>510590</p></td><td><p>Nobres</p></td><td><p>49.971,95</p></td></tr><tr><td><p>MT</p></td><td><p>510600</p></td><td><p>Nortelândia</p></td><td><p>19.748,25</p></td></tr><tr><td><p>MT</p></td><td><p>510610</p></td><td><p>Nossa Senhora do Livramento</p></td><td><p>68.802,84</p></td></tr><tr><td><p>MT</p></td><td><p>510615</p></td><td><p>Nova Bandeirantes</p></td><td><p>74.535,95</p></td></tr><tr><td><p>MT</p></td><td><p>510617</p></td><td><p>Nova Nazaré</p></td><td><p>15.233,19</p></td></tr><tr><td><p>MT</p></td><td><p>510618</p></td><td><p>Nova Lacerda</p></td><td><p>21.232,30</p></td></tr><tr><td><p>MT</p></td><td><p>510619</p></td><td><p>Nova Santa Helena</p></td><td><p>13.758,84</p></td></tr><tr><td><p>MT</p></td><td><p>510620</p></td><td><p>Nova Brasilândia</p></td><td><p>13.773,30</p></td></tr><tr><td><p>MT</p></td><td><p>510621</p></td><td><p>Nova Canaã do Norte</p></td><td><p>63.798,20</p></td></tr><tr><td><p>MT</p></td><td><p>510622</p></td><td><p>Nova Mutum</p></td><td><p>142.733,45</p></td></tr><tr><td><p>MT</p></td><td><p>510623</p></td><td><p>Nova Olímpia</p></td><td><p>65.207,75</p></td></tr><tr><td><p>MT</p></td><td><p>510624</p></td><td><p>Nova Ubiratã</p></td><td><p>58.462,80</p></td></tr><tr><td><p>MT</p></td><td><p>510625</p></td><td><p>Nova Xavantina</p></td><td><p>69.140,65</p></td></tr><tr><td><p>MT</p></td><td><p>510626</p></td><td><p>Novo Mundo</p></td><td><p>44.959,50</p></td></tr><tr><td><p>MT</p></td><td><p>510627</p></td><td><p>Novo Horizonte do Norte</p></td><td><p>19.961,40</p></td></tr><tr><td><p>MT</p></td><td><p>510628</p></td><td><p>Novo São Joaquim</p></td><td><p>33.659,52</p></td></tr><tr><td><p>MT</p></td><td><p>510629</p></td><td><p>Paranaíta</p></td><td><p>56.052,60</p></td></tr><tr><td><p>MT</p></td><td><p>510630</p></td><td><p>Paranatinga</p></td><td><p>111.301,80</p></td></tr><tr><td><p>MT</p></td><td><p>510631</p></td><td><p>Novo Santo Antônio</p></td><td><p>15.085,22</p></td></tr><tr><td><p>MT</p></td><td><p>510637</p></td><td><p>Pedra Preta</p></td><td><p>56.832,75</p></td></tr><tr><td><p>MT</p></td><td><p>510642</p></td><td><p>Peixoto de Azevedo</p></td><td><p>173.194,50</p></td></tr><tr><td><p>MT</p></td><td><p>510645</p></td><td><p>Planalto da Serra</p></td><td><p>13.087,89</p></td></tr><tr><td><p>MT</p></td><td><p>510650</p></td><td><p>Poconé</p></td><td><p>108.007,35</p></td></tr><tr><td><p>MT</p></td><td><p>510665</p></td><td><p>Pontal do Araguaia</p></td><td><p>21.396,45</p></td></tr><tr><td><p>MT</p></td><td><p>510670</p></td><td><p>Ponte Branca</p></td><td><p>12.692,25</p></td></tr><tr><td><p>MT</p></td><td><p>510675</p></td><td><p>Pontes e Lacerda</p></td><td><p>146.837,20</p></td></tr><tr><td><p>MT</p></td><td><p>510677</p></td><td><p>Porto Alegre do Norte</p></td><td><p>61.774,25</p></td></tr><tr><td><p>MT</p></td><td><p>510680</p></td><td><p>Porto dos Gaúchos</p></td><td><p>29.812,52</p></td></tr><tr><td><p>MT</p></td><td><p>510682</p></td><td><p>Porto Esperidião</p></td><td><p>38.870,05</p></td></tr><tr><td><p>MT</p></td><td><p>510685</p></td><td><p>Porto Estrela</p></td><td><p>13.404,63</p></td></tr><tr><td><p>MT</p></td><td><p>510700</p></td><td><p>Poxoréo</p></td><td><p>53.549,75</p></td></tr><tr><td><p>MT</p></td><td><p>510704</p></td><td><p>Primavera do Leste</p></td><td><p>198.631,55</p></td></tr><tr><td><p>MT</p></td><td><p>510706</p></td><td><p>Querência</p></td><td><p>85.036,80</p></td></tr><tr><td><p>MT</p></td><td><p>510710</p></td><td><p>São José dos Quatro Marcos</p></td><td><p>61.814,20</p></td></tr><tr><td><p>MT</p></td><td><p>510715</p></td><td><p>Reserva do Cabaçal</p></td><td><p>13.300,77</p></td></tr><tr><td><p>MT</p></td><td><p>510718</p></td><td><p>Ribeirão Cascalheira</p></td><td><p>50.449,40</p></td></tr><tr><td><p>MT</p></td><td><p>510719</p></td><td><p>Ribeirãozinho</p></td><td><p>13.401,27</p></td></tr><tr><td><p>MT</p></td><td><p>510720</p></td><td><p>Rio Branco</p></td><td><p>16.813,65</p></td></tr><tr><td><p>MT</p></td><td><p>510724</p></td><td><p>Santa Carmem</p></td><td><p>35.339,52</p></td></tr><tr><td><p>MT</p></td><td><p>510726</p></td><td><p>Santo Afonso</p></td><td><p>13.387,00</p></td></tr><tr><td><p>MT</p></td><td><p>510729</p></td><td><p>São José do Povo</p></td><td><p>14.340,63</p></td></tr><tr><td><p>MT</p></td><td><p>510730</p></td><td><p>São José do Rio Claro</p></td><td><p>66.088,80</p></td></tr><tr><td><p>MT</p></td><td><p>510735</p></td><td><p>São José do Xingu</p></td><td><p>36.094,14</p></td></tr><tr><td><p>MT</p></td><td><p>510740</p></td><td><p>São Pedro da Cipa</p></td><td><p>15.212,35</p></td></tr><tr><td><p>MT</p></td><td><p>510757</p></td><td><p>Rondolândia</p></td><td><p>27.817,80</p></td></tr><tr><td><p>MT</p></td><td><p>510760</p></td><td><p>Rondonópolis</p></td><td><p>744.758,60</p></td></tr><tr><td><p>MT</p></td><td><p>510770</p></td><td><p>Rosário Oeste</p></td><td><p>56.641,80</p></td></tr><tr><td><p>MT</p></td><td><p>510774</p></td><td><p>Santa Cruz do Xingu</p></td><td><p>15.278,66</p></td></tr><tr><td><p>MT</p></td><td><p>510775</p></td><td><p>Salto do Céu</p></td><td><p>13.520,14</p></td></tr><tr><td><p>MT</p></td><td><p>510776</p></td><td><p>Santa Rita do Trivelato</p></td><td><p>15.789,17</p></td></tr><tr><td><p>MT</p></td><td><p>510777</p></td><td><p>Santa Terezinha</p></td><td><p>41.452,35</p></td></tr><tr><td><p>MT</p></td><td><p>510779</p></td><td><p>Santo Antônio do Leste</p></td><td><p>16.449,42</p></td></tr><tr><td><p>MT</p></td><td><p>510780</p></td><td><p>Santo Antônio do Leverger</p></td><td><p>61.613,20</p></td></tr><tr><td><p>MT</p></td><td><p>510785</p></td><td><p>São Félix do Araguaia</p></td><td><p>58.143,50</p></td></tr><tr><td><p>MT</p></td><td><p>510787</p></td><td><p>Sapezal</p></td><td><p>125.170,75</p></td></tr><tr><td><p>MT</p></td><td><p>510788</p></td><td><p>Serra Nova Dourada</p></td><td><p>13.953,12</p></td></tr><tr><td><p>MT</p></td><td><p>510790</p></td><td><p>Sinop</p></td><td><p>699.751,10</p></td></tr><tr><td><p>MT</p></td><td><p>510792</p></td><td><p>Sorriso</p></td><td><p>438.898,45</p></td></tr><tr><td><p>MT</p></td><td><p>510794</p></td><td><p>Tabaporã</p></td><td><p>63.892,06</p></td></tr><tr><td><p>MT</p></td><td><p>510795</p></td><td><p>Tangará da Serra</p></td><td><p>331.073,80</p></td></tr><tr><td><p>MT</p></td><td><p>510800</p></td><td><p>Tapurah</p></td><td><p>66.780,05</p></td></tr><tr><td><p>MT</p></td><td><p>510805</p></td><td><p>Terra Nova do Norte</p></td><td><p>55.804,60</p></td></tr><tr><td><p>MT</p></td><td><p>510810</p></td><td><p>Tesouro</p></td><td><p>14.274,01</p></td></tr><tr><td><p>MT</p></td><td><p>510820</p></td><td><p>Torixoréu</p></td><td><p>13.592,59</p></td></tr><tr><td><p>MT</p></td><td><p>510830</p></td><td><p>União do Sul</p></td><td><p>23.839,90</p></td></tr><tr><td><p>MT</p></td><td><p>510835</p></td><td><p>Vale de São Domingos</p></td><td><p>13.232,70</p></td></tr><tr><td><p>MT</p></td><td><p>510840</p></td><td><p>Várzea Grande</p></td><td><p>917.943,55</p></td></tr><tr><td><p>MT</p></td><td><p>510850</p></td><td><p>Vera</p></td><td><p>56.140,15</p></td></tr><tr><td><p>MT</p></td><td><p>510860</p></td><td><p>Vila Rica</p></td><td><p>127.900,25</p></td></tr><tr><td><p>MT</p></td><td><p>510880</p></td><td><p>Nova Guarita</p></td><td><p>23.765,85</p></td></tr><tr><td><p>MT</p></td><td><p>510885</p></td><td><p>Nova Marilândia</p></td><td><p>13.877,99</p></td></tr><tr><td><p>MT</p></td><td><p>510890</p></td><td><p>Nova Maringá</p></td><td><p>42.137,30</p></td></tr><tr><td><p>MT</p></td><td><p>510895</p></td><td><p>Nova Monte Verde</p></td><td><p>45.433,30</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>TOTAL:</p></td><td><p>21.919.387,74</p></td></tr></table>
+| UF | CÓD. IBGE | ENTE FEDERATIVO | PFVS ANUAL (R$) |
+| --- | --- | --- | --- |
+| MT | 510000 | SES/MT | 7.769.058,17 |
+| MT | 510010 | Acorizal | 28.070,52 |
+| MT | 510020 | Água Boa | 82.078,35 |
+| MT | 510025 | Alta Floresta | 258.473,35 |
+| MT | 510030 | Alto Araguaia | 93.195,60 |
+| MT | 510035 | Alto Boa Vista | 33.299,90 |
+| MT | 510040 | Alto Garças | 38.632,20 |
+| MT | 510050 | Alto Paraguai | 56.033,28 |
+| MT | 510060 | Alto Taquari | 34.324,10 |
+| MT | 510080 | Apiacás | 49.924,10 |
+| MT | 510100 | Araguaiana | 13.273,02 |
+| MT | 510120 | Araguainha | 12.425,82 |
+| MT | 510125 | Araputanga | 54.347,05 |
+| MT | 510130 | Arenápolis | 31.674,25 |
+| MT | 510140 | Aripuanã | 109.988,55 |
+| MT | 510160 | Barão de Melgaço | 26.371,20 |
+| MT | 510170 | Barra do Bugres | 112.707,40 |
+| MT | 510180 | Barra do Garças | 197.562,90 |
+| MT | 510185 | Bom Jesus do Araguaia | 32.269,90 |
+| MT | 510190 | Brasnorte | 96.243,20 |
+| MT | 510250 | Cáceres | 305.757,85 |
+| MT | 510260 | Campinápolis | 51.543,10 |
+| MT | 510263 | Campo Novo do Parecis | 112.395,85 |
+| MT | 510267 | Campo Verde | 133.775,55 |
+| MT | 510268 | Campos de Júlio | 33.536,80 |
+| MT | 510269 | Canabrava do Norte | 30.757,92 |
+| MT | 510270 | Canarana | 106.641,05 |
+| MT | 510279 | Carlinda | 52.200,40 |
+| MT | 510285 | Castanheira | 43.538,10 |
+| MT | 510300 | Chapada dos Guimarães | 63.814,15 |
+| MT | 510305 | Cláudia | 60.337,40 |
+| MT | 510310 | Cocalinho | 51.281,52 |
+| MT | 510320 | Colíder | 166.334,70 |
+| MT | 510325 | Colniza | 186.229,15 |
+| MT | 510330 | Comodoro | 102.649,80 |
+| MT | 510335 | Confresa | 151.775,65 |
+| MT | 510336 | Conquista D'Oeste | 14.765,17 |
+| MT | 510337 | Cotriguaçu | 96.248,35 |
+| MT | 510340 | Cuiabá | 2.637.827,46 |
+| MT | 510343 | Curvelândia | 16.914,15 |
+| MT | 510345 | Denise | 30.535,25 |
+| MT | 510350 | Diamantino | 71.334,90 |
+| MT | 510360 | Dom Aquino | 26.722,95 |
+| MT | 510370 | Feliz Natal | 69.272,65 |
+| MT | 510380 | Figueirópolis d'Oeste | 13.496,40 |
+| MT | 510385 | Gaúcha do Norte | 37.574,40 |
+| MT | 510390 | General Carneiro | 17.865,55 |
+| MT | 510395 | Glória d'Oeste | 13.248,07 |
+| MT | 510410 | Guarantã do Norte | 177.675,00 |
+| MT | 510420 | Guiratinga | 48.960,25 |
+| MT | 510450 | Indiavaí | 14.040,83 |
+| MT | 510452 | Ipiranga do Norte | 24.022,85 |
+| MT | 510454 | Itanhangá | 21.426,60 |
+| MT | 510455 | Itaúba | 27.049,43 |
+| MT | 510460 | Itiquira | 42.843,15 |
+| MT | 510480 | Jaciara | 89.220,55 |
+| MT | 510490 | Jangada | 26.786,60 |
+| MT | 510500 | Jauru | 30.975,61 |
+| MT | 510510 | Juara | 174.332,65 |
+| MT | 510515 | Juína | 204.861,85 |
+| MT | 510517 | Juruena | 76.801,95 |
+| MT | 510520 | Juscimeira | 36.752,85 |
+| MT | 510523 | Lambari d'Oeste | 19.721,45 |
+| MT | 510525 | Lucas do Rio Verde | 316.802,25 |
+| MT | 510530 | Luciára | 12.879,00 |
+| MT | 510550 | Vila Bela da Santíssima Trindade | 52.038,90 |
+| MT | 510558 | Marcelândia | 76.750,18 |
+| MT | 510560 | Matupá | 81.730,50 |
+| MT | 510562 | Mirassol d'Oeste | 89.672,80 |
+| MT | 510590 | Nobres | 49.971,95 |
+| MT | 510600 | Nortelândia | 19.748,25 |
+| MT | 510610 | Nossa Senhora do Livramento | 68.802,84 |
+| MT | 510615 | Nova Bandeirantes | 74.535,95 |
+| MT | 510617 | Nova Nazaré | 15.233,19 |
+| MT | 510618 | Nova Lacerda | 21.232,30 |
+| MT | 510619 | Nova Santa Helena | 13.758,84 |
+| MT | 510620 | Nova Brasilândia | 13.773,30 |
+| MT | 510621 | Nova Canaã do Norte | 63.798,20 |
+| MT | 510622 | Nova Mutum | 142.733,45 |
+| MT | 510623 | Nova Olímpia | 65.207,75 |
+| MT | 510624 | Nova Ubiratã | 58.462,80 |
+| MT | 510625 | Nova Xavantina | 69.140,65 |
+| MT | 510626 | Novo Mundo | 44.959,50 |
+| MT | 510627 | Novo Horizonte do Norte | 19.961,40 |
+| MT | 510628 | Novo São Joaquim | 33.659,52 |
+| MT | 510629 | Paranaíta | 56.052,60 |
+| MT | 510630 | Paranatinga | 111.301,80 |
+| MT | 510631 | Novo Santo Antônio | 15.085,22 |
+| MT | 510637 | Pedra Preta | 56.832,75 |
+| MT | 510642 | Peixoto de Azevedo | 173.194,50 |
+| MT | 510645 | Planalto da Serra | 13.087,89 |
+| MT | 510650 | Poconé | 108.007,35 |
+| MT | 510665 | Pontal do Araguaia | 21.396,45 |
+| MT | 510670 | Ponte Branca | 12.692,25 |
+| MT | 510675 | Pontes e Lacerda | 146.837,20 |
+| MT | 510677 | Porto Alegre do Norte | 61.774,25 |
+| MT | 510680 | Porto dos Gaúchos | 29.812,52 |
+| MT | 510682 | Porto Esperidião | 38.870,05 |
+| MT | 510685 | Porto Estrela | 13.404,63 |
+| MT | 510700 | Poxoréo | 53.549,75 |
+| MT | 510704 | Primavera do Leste | 198.631,55 |
+| MT | 510706 | Querência | 85.036,80 |
+| MT | 510710 | São José dos Quatro Marcos | 61.814,20 |
+| MT | 510715 | Reserva do Cabaçal | 13.300,77 |
+| MT | 510718 | Ribeirão Cascalheira | 50.449,40 |
+| MT | 510719 | Ribeirãozinho | 13.401,27 |
+| MT | 510720 | Rio Branco | 16.813,65 |
+| MT | 510724 | Santa Carmem | 35.339,52 |
+| MT | 510726 | Santo Afonso | 13.387,00 |
+| MT | 510729 | São José do Povo | 14.340,63 |
+| MT | 510730 | São José do Rio Claro | 66.088,80 |
+| MT | 510735 | São José do Xingu | 36.094,14 |
+| MT | 510740 | São Pedro da Cipa | 15.212,35 |
+| MT | 510757 | Rondolândia | 27.817,80 |
+| MT | 510760 | Rondonópolis | 744.758,60 |
+| MT | 510770 | Rosário Oeste | 56.641,80 |
+| MT | 510774 | Santa Cruz do Xingu | 15.278,66 |
+| MT | 510775 | Salto do Céu | 13.520,14 |
+| MT | 510776 | Santa Rita do Trivelato | 15.789,17 |
+| MT | 510777 | Santa Terezinha | 41.452,35 |
+| MT | 510779 | Santo Antônio do Leste | 16.449,42 |
+| MT | 510780 | Santo Antônio do Leverger | 61.613,20 |
+| MT | 510785 | São Félix do Araguaia | 58.143,50 |
+| MT | 510787 | Sapezal | 125.170,75 |
+| MT | 510788 | Serra Nova Dourada | 13.953,12 |
+| MT | 510790 | Sinop | 699.751,10 |
+| MT | 510792 | Sorriso | 438.898,45 |
+| MT | 510794 | Tabaporã | 63.892,06 |
+| MT | 510795 | Tangará da Serra | 331.073,80 |
+| MT | 510800 | Tapurah | 66.780,05 |
+| MT | 510805 | Terra Nova do Norte | 55.804,60 |
+| MT | 510810 | Tesouro | 14.274,01 |
+| MT | 510820 | Torixoréu | 13.592,59 |
+| MT | 510830 | União do Sul | 23.839,90 |
+| MT | 510835 | Vale de São Domingos | 13.232,70 |
+| MT | 510840 | Várzea Grande | 917.943,55 |
+| MT | 510850 | Vera | 56.140,15 |
+| MT | 510860 | Vila Rica | 127.900,25 |
+| MT | 510880 | Nova Guarita | 23.765,85 |
+| MT | 510885 | Nova Marilândia | 13.877,99 |
+| MT | 510890 | Nova Maringá | 42.137,30 |
+| MT | 510895 | Nova Monte Verde | 45.433,30 |
+|  |  | TOTAL: | 21.919.387,74 |

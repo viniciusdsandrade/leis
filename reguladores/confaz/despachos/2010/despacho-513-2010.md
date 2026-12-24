@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Expede Distribuidora Ltda     </p>    </td>    <td>     <p>      02.393.351/0001-35     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  TEC0212010, nome: X-LIFE, versão: 1.4, código MD-5:  62578178884393826EB44963BE8F1CCC     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Expede Distribuidora Ltda | 02.393.351/0001-35 | Laudo de Análise Funcional de PAF-ECF número TEC0212010, nome: X-LIFE, versão: 1.4, código MD-5: 62578178884393826EB44963BE8F1CCC |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -31,7 +31,12 @@ Considerando as informações do Sistema de Informação da Iniciativa Hospital 
 
 **Art. 1º** Ficam desabilitados os estabelecimentos de saúde a seguir relacionados, no Sistema de Informações Hospitalares do Sistema Único de Saúde - SIH/SUS, como Hospitais Amigos da Criança:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>CNPJ/CGC</p></td><td><p>Razão Social</p></td><td><p>Fantasia</p></td><td><p>Município</p></td><td><p>UF</p></td></tr><tr><td><p>2504537</p></td><td><p>08.778.268/0027-08</p></td><td><p>Hospital Distrital Deputado Manoel Gonçalves de Abrantes</p></td><td><p>Secretaria de Estado da Saúde SES</p></td><td><p>Sousa</p></td><td><p>PB</p></td></tr><tr><td><p>2592266</p></td><td><p>08.999.716/0005-80</p></td><td><p>Hospital e Maternidade Nossa Senhora do Carmo</p></td><td><p>Hospital e Maternidade Nossa Senhora do Carmo</p></td><td><p>Lastro</p></td><td><p>PB</p></td></tr><tr><td><p>2605392</p></td><td><p>088892970001-08</p></td><td><p>Unidade Mista de Saúde João Moisés de Sousa</p></td><td><p>Município de Nova Olinda</p></td><td><p>Nova Olinda</p></td><td><p>PB</p></td></tr><tr><td><p>2613417</p></td><td><p>09.030.263/0001-18</p></td><td><p>Casa de Saúde e Maternidade Nossa Senhora da Luz</p></td><td><p>Casa de Saúde e Maternidade Nossa Senhora da Luz</p></td><td><p>Guarabira</p></td><td><p>PB</p></td></tr></table>
+| CNES | CNPJ/CGC | Razão Social | Fantasia | Município | UF |
+| --- | --- | --- | --- | --- | --- |
+| 2504537 | 08.778.268/0027-08 | Hospital Distrital Deputado Manoel Gonçalves de Abrantes | Secretaria de Estado da Saúde SES | Sousa | PB |
+| 2592266 | 08.999.716/0005-80 | Hospital e Maternidade Nossa Senhora do Carmo | Hospital e Maternidade Nossa Senhora do Carmo | Lastro | PB |
+| 2605392 | 088892970001-08 | Unidade Mista de Saúde João Moisés de Sousa | Município de Nova Olinda | Nova Olinda | PB |
+| 2613417 | 09.030.263/0001-18 | Casa de Saúde e Maternidade Nossa Senhora da Luz | Casa de Saúde e Maternidade Nossa Senhora da Luz | Guarabira | PB |
 
 **Art. 2º** Fica autorizada a Coordenação-Geral dos Sistemas de Informação - CGSI/DRAC/SAES/MS, a excluir, do Sistema de Cadastro Nacional de Estabelecimento de Saúde - SCNES, a habilitação das unidades descriminadas no art. 1º desta Portaria, na competência posterior à sua publicação.
 

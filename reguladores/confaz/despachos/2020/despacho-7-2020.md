@@ -27,10 +27,14 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Deltacon Consultoria e Informática Ltda</p> <p>Rua Tiradentes, 55, Kobrasol</p> <p>São José/SC</p> <p>CEP: 88.102-040</p> </td> <td> <p>81.788.960/0001-60</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0022020</p> <p>Nome: SISTEMA DELTACON WINDOWS</p> <p>Versão: 20.2</p> <p>Código MD5: 498bce65e6da2fe70dd796a66912bfea FrenteCX</p> <p>Data do término da análise: 10/02/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Deltacon Consultoria e Informática Ltda<br>Rua Tiradentes, 55, Kobrasol<br>São José/SC<br>CEP: 88.102-040 | 81.788.960/0001-60 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0022020<br>Nome: SISTEMA DELTACON WINDOWS<br>Versão: 20.2<br>Código MD5: 498bce65e6da2fe70dd796a66912bfea FrenteCX<br>Data do término da análise: 10/02/2020 |
 
 b) Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>New Choice Informática Ltda – ME.</p> <p>Avenida das Américas, 3959, loja 122, Barra da Tijuca</p> <p>Rio de Janeiro/RJ</p> <p>CEP: 22.631-003</p> </td> <td> <p>02.077.111/0001-21</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FSO0022020</p> <p>Nome: Choice PDV</p> <p>Versão: 3.0.7.0</p> <p>Código MD5: 90C06084259D0FE63CA369B8BB724C67</p> <p>Data do término da análise: 04/02/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| New Choice Informática Ltda – ME.<br>Avenida das Américas, 3959, loja 122, Barra da Tijuca<br>Rio de Janeiro/RJ<br>CEP: 22.631-003 | 02.077.111/0001-21 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FSO0022020<br>Nome: Choice PDV<br>Versão: 3.0.7.0<br>Código MD5: 90C06084259D0FE63CA369B8BB724C67<br>Data do término da análise: 04/02/2020 |
 
 BRUNO PESSANHA NEGRIS

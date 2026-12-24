@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46364/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46364/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46364"
-sha256_texto: "484f992610a3a202e8421fd34877e7e0456c72250c020640aec6a05f20b9e772"
+sha256_texto: "57a4a6105599e11ea153bd8c3e1ce5c3ef91c3c527bb986792cbf5edae72d193"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 6, de 24 de setembro de 2013
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM SÃO BORJA, no us
 
 **Art. 1º.** INCLUIR no Registro de Despachantes Aduaneiros a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11077-720468/2013-70 </p>    </td>    <td>    <p>Sandra da Silva Rodrigues </p>    </td>    <td>    <p>008.547.660-90 </p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11077-720468/2013-70 | Sandra da Silva Rodrigues | 008.547.660-90 |
 
 **Art. 2º.** CANCELAR a inscrição no Registro de Ajudantes de Despachante Aduaneiro, em razão da inclusão no Registro de Despachantes Aduaneiros, da seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO</p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>10A.02.692</p>    </td>    <td>    <p>Sandra da Silva Rodrigues </p>    </td>    <td>    <p>008.547.660-90 </p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.02.692 | Sandra da Silva Rodrigues | 008.547.660-90 |
 
 **Art. 3º.** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

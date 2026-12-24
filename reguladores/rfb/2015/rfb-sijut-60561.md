@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60561/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60561/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60561"
-sha256_texto: "15b76bc236dec8aff74397cfa4d7c44dddd5a048d06000031e2fc3b380780e62"
+sha256_texto: "573a47d89bde332864a82a7c96e52af35f81409e1c99f16f5b7a3ea61e92266a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 13, de 26 de janeiro de 2015
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL EM RECIFE/PE, no uso das atribuições que lhe con
 
 Art. Único. Tornar cancelada a inscrição no CPF de número abaixo indicado, por determinação judicial.
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF  				CANCELADO</p>  			</td>  			<td>  				<p>CONTRIBUINTE</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>561.929.594-04</p>  			</td>  			<td>  				<p>DJALMA  				FERREIRA DA SILVA</p>  			</td>  		</tr>  	</table>
+| CPF CANCELADO | CONTRIBUINTE |
+| --- | --- |
+| 561.929.594-04 | DJALMA FERREIRA DA SILVA |
 
 MAURÍCIO MACIEL VALENÇA FILHO

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59630/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59630/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59630"
-sha256_texto: "f7edf3a1add0518adf193320a259a1d19874a1ca62c54c3b47461c1b066fc60b"
+sha256_texto: "5430b1aed000070079096ebd099a6388a5acef69a5808c6c831ba57ac0592f7c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Delex/SPO nº 50, de 17 de dezembro de 2014
@@ -27,6 +27,8 @@ I)-Declarar INAPTA a inscrição no Cadastro Nacional de Pessoas Jurídicas (CNP
 
 II)-Considerar INIDÔNEOS, os documentos da pessoa jurídica abaixo identificada, ou seja, não produzindo efeitos tributários em favor de terceiro interessado, a partir da data da publicação do Ato Declaratório Executivo(ADE), nos termos do artigo 82 da Lei nº 9.430/96 c/c os artigos 39, inciso II, § 2º, 42 e 43 da IN RFB nº 1.470/2014, sem prejuízo das demais sanções previstas na legislação, em razão de a empresa ter sido declarada inapta, e tudo o mais que consta no processo administrativo acima mencionado.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Empresa:  			SPUMOL QUIMICA INDUSTRIA E COMERCIO LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			: 55.508.501/0001-75</p>  		</td>  	</tr>  </table>
+Empresa: SPUMOL QUIMICA INDUSTRIA E COMERCIO LTDA
+
+CNPJ : 55.508.501/0001-75
 
 RONALDO DAL FABBRO

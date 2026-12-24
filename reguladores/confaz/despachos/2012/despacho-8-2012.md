@@ -25,6 +25,9 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 EscolaPolitécnica de Minas Gerais – POLIMIG
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Cheff  Solutions Tecnologia do Brasil Ltda       </p><p></p>               </td>    <td>     <p>             04.442.150/0001-06       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL5002011, nome: Pocket Cheff Touch,  versão: 1.9.4, código MD-5:       </p><p></p>                <p>             3b314e884a0802cd7caf0932b8a2b193  *Touch       </p><p></p>               </td>   </tr><tr><td>     <p>             Cheff  Solutions Tecnologia do Brasil Ltda       </p><p></p>               </td>    <td>     <p>             04.442.150/0001-06       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL4962011, nome: Pocket Cheff Caixa,  versão: 1.9.4, código MD-5: a824b5afdbb70ca62c903c95ee55a85b*Caixa       </p><p></p>                <p>                    </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Cheff Solutions Tecnologia do Brasil Ltda | 04.442.150/0001-06 | Laudo de Análise Funcional de PAF-ECF número POL5002011, nome: Pocket Cheff Touch, versão: 1.9.4, código MD-5:<br>3b314e884a0802cd7caf0932b8a2b193 \*Touch |
+| Cheff Solutions Tecnologia do Brasil Ltda | 04.442.150/0001-06 | Laudo de Análise Funcional de PAF-ECF número POL4962011, nome: Pocket Cheff Caixa, versão: 1.9.4, código MD-5: a824b5afdbb70ca62c903c95ee55a85b\*Caixa |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

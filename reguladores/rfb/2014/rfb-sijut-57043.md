@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57043/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57043/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57043"
-sha256_texto: "9f18cd8dd8e922391f47e6d056e05f48debba1d10d10d9eaea55609939d7af8a"
+sha256_texto: "ee140fc43553ba8bfdb7d3160f49de90b8b7a76708b0fb6bb91ce7c152be645c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 171, de 7 de outubro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIRO, no us
 
 **Art. 1º** Cancelado a seguinte inscrição no registro de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Marcelo  			de Lima Felgueiras</p>  		</td>  		<td>  			<p>092.807.777-26</p>  		</td>  		<td>  			<p>10074.721622/2014-79</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| Marcelo de Lima Felgueiras | 092.807.777-26 | 10074.721622/2014-79 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

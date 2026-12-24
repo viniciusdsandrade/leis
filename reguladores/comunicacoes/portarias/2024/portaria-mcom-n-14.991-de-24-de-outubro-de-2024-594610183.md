@@ -31,8 +31,20 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO MIRANTE LTDA.</p></td>      <td rowspan="1" colspan="1"><p>Habilitada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>FISTEL: 08008001500 - Canal 232</p></td>      <td rowspan="1" colspan="1"><p>Habilitada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3° Lugar</p></td>      <td rowspan="1" colspan="1"><p>SKC COMUNICAÇÃO E EVENTOS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>Habilitada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>F E B PEIXOTO &amp; CIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>Habilitada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>H. M. M. CASTRO &amp; CIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>Habilitada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>AURORA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>Habilitada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desistente</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CURIMÃ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>Desistente</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° Lugar<br>(Empate) | RÁDIO MIRANTE LTDA. | Habilitada |
+| 1° Lugar<br>(Empate) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>FISTEL: 08008001500 - Canal 232 | Habilitada |
+| 3° Lugar | SKC COMUNICAÇÃO E EVENTOS LTDA. | Habilitada |
+| 4° Lugar<br>(Empate) | F E B PEIXOTO &amp; CIA LTDA. | Habilitada |
+| 4° Lugar<br>(Empate) | H. M. M. CASTRO &amp; CIA LTDA. | Habilitada |
+| 4° Lugar<br>(Empate) | AURORA FM LTDA. | Habilitada |
+| Desistente | RÁDIO CURIMÃ LTDA. | Desistente |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 241/2024.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.013462/2020-18.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO E TV DIFUSORA DO MARANHÃO LTDA..</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 241/2024. |
+| --- | --- |
+| Processo Administrativo | nº 53115.013462/2020-18. |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

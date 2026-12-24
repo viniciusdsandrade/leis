@@ -39,7 +39,9 @@ TRANSPLANTE DE RIM: 24.08
 
 GOIÂNIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 10 GO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Erika Nien Hua Lee, nefrologista, CRM 12461-GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 10 GO 01
+
+VIII - membro: Erika Nien Hua Lee, nefrologista, CRM 12461-GO.
 
 **Art. 2** º Esta Portaria entra em vigor na data de sua publicação.
 

@@ -127,7 +127,8 @@ EDUARDO BERGAMASCHI FELIZOLA
 
 Eu,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_(nome completo), CPF \_\_\_\_\_\_\_\_\_\_\_\_\_\_, matrícula SIAPE nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, nos termos do inciso IV do art. 3º do Decreto nº 11.069 ,de 2022, opto pela realização da(s) atividade(s) descrita(s) no quadro abaixo, ficando dispensado de compensar a carga horária de trabalho, bem como do recebimento da Gratificação de Encargo por Curso ou Concurso - GECC.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Descrição da atividade</p></td>      <td rowspan="1" colspan="1"><p>Instituição patrocinadora da atividade</p></td>      <td rowspan="1" colspan="1"><p>Local de realização da atividade</p></td>      <td rowspan="1" colspan="1"><p>Data de realização da atividade</p></td>      <td rowspan="1" colspan="1"><p>Carga horária realizada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Atividade | Descrição da atividade | Instituição patrocinadora da atividade | Local de realização da atividade | Data de realização da atividade | Carga horária realizada |
+| --- | --- | --- | --- | --- | --- |
 
 Local, \_\_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ de \_\_\_\_\_\_\_
 
@@ -145,7 +146,16 @@ Assinatura da Chefia Imediata
 
 Pela presente DECLARAÇÃO DE EXECUÇÃO DE ATIVIDADES, eu \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, (nome completo) matrícula SIAPE no \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, ocupante do cargo de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ (denominação, código, etc.) do Quadro de Pessoal do \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, em exercício na (o) \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, declaro ter participado, no ano em curso, das seguintes atividades relacionadas a curso, concurso público ou exame vestibular, previstas no art. 76-A da Lei no 8.112, de 11 de dezembro de 1990, e no Decreto no 11.069, de 10 de maio de 2022:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Horas trabalhadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DE HORAS TRABALHADAS NO ANO EM CURSO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td>Atividades</td><td>Instituição</td><td>Horas trabalhadas</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="2">TOTAL DE HORAS TRABALHADAS NO ANO EM CURSO</td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+</table>
 
 Declaro, sob minha inteira responsabilidade, serem exatas e verdadeiras as informações aqui prestadas.
 

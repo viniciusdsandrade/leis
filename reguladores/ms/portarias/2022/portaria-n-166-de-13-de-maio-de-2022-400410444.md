@@ -39,19 +39,35 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Irmandade da Santa Casa de Misericórdia de São Paulo</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 62.779.145/0001-90</p><p>CNES: 2688689</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Irmandade da Santa Casa de Misericórdia de São Paulo</td><td>CNPJ: 62.779.145/0001-90<br>CNES: 2688689</td></tr>
+</table>
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Dr. Amaral Carvalho</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 50.753.755/0001-35</p><p>CNES: 2083086</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Fundação Dr. Amaral Carvalho</td><td>CNPJ: 50.753.755/0001-35<br>CNES: 2083086</td></tr>
+</table>
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Universidade Federal do Paraná - Laboratório de Histocompatibilidade LIGH</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 75.095.679/0001-49</p><p>CNES: 0016586</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Universidade Federal do Paraná - Laboratório de Histocompatibilidade LIGH</td><td>CNPJ: 75.095.679/0001-49<br>CNES: 0016586</td></tr>
+</table>
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Simile Instituto de Imunologia Aplicada LTDA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 05.843.135/0001-32</p><p>CNES: 6392520</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Simile Instituto de Imunologia Aplicada LTDA</td><td>CNPJ: 05.843.135/0001-32<br>CNES: 6392520</td></tr>
+</table>
 
 **Art. 2º** Ficam recadastrados os estabelecimentos de saúde abaixo relacionados, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -59,19 +75,35 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Irmandade da Santa Casa de Misericórdia de São Paulo</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 62.779.145/0001-90</p><p>CNES: 2688689</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Irmandade da Santa Casa de Misericórdia de São Paulo</td><td>CNPJ: 62.779.145/0001-90<br>CNES: 2688689</td></tr>
+</table>
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Dr. Amaral Carvalho</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 50.753.755/0001-35</p><p>CNES: 2083086</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Fundação Dr. Amaral Carvalho</td><td>CNPJ: 50.753.755/0001-35<br>CNES: 2083086</td></tr>
+</table>
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Universidade Federal do Paraná - Laboratório de Histocompatibilidade LIGH</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 75.095.679/0001-49</p><p>CNES: 0016586</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Universidade Federal do Paraná - Laboratório de Histocompatibilidade LIGH</td><td>CNPJ: 75.095.679/0001-49<br>CNES: 0016586</td></tr>
+</table>
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Simile Instituto de Imunologia Aplicada LTDA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 05.843.135/0001-32</p><p>CNES: 6392520</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Simile Instituto de Imunologia Aplicada LTDA</td><td>CNPJ: 05.843.135/0001-32<br>CNES: 6392520</td></tr>
+</table>
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

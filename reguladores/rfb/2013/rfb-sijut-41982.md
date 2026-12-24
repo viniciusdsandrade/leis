@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41982/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41982/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41982"
-sha256_texto: "9220c2b6bd5f8faf968ce141bb2975487306e9070dab378456349bb4875d97ee"
+sha256_texto: "9530efe5756ae975236afa761c3878c9d8ab4b1515527075b649d0ede9326b8e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 148, de 15 de maio de 2013
@@ -25,6 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso da atribuiç�
 
 **Artigo 1º.** Baixadas as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, por inexistência de fato conforme disposto no artigo 27, inciso II, da IN RFB nº 1.183/2011 e de acordo com o apurado nos respectivos processos administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>LOKALTO    COMÉRCIO DE VEÍCULOS LTDA</p>    </td>    <td>    <p>01.627.311/0001-48</p>    </td>    <td>    <p>11.624.720001/2013-86</p>    </td>   </tr>   <tr>    <td>    <p>TECNOBRAZ    CONSULTORIA E TREINAMENTO EMPRESARIAL LTDA -ME</p>    </td>    <td>    <p>09.064.067/0001-64</p>    </td>    <td>    <p>11.624.720017/2013-99</p>    </td>   </tr>   <tr>    <td>    <p>TRANSPORTE    E VIAGENS EXPRESSO GUARATUBA LTDA</p>    </td>    <td>    <p>08.598.442/0001-93</p>    </td>    <td>    <p>11.624.720026/2013-80</p>    </td>   </tr>   <tr>    <td>    <p>TELEDAM    INSTALAÇÃO DE EQUIPAMENTOS DE TELECOMUNICAÇÃO LTDA –ME </p>    </td>    <td>    <p>00.419.404/0001-14</p>    </td>    <td>    <p>10980.729137/2012-59</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| LOKALTO COMÉRCIO DE VEÍCULOS LTDA | 01.627.311/0001-48 | 11.624.720001/2013-86 |
+| TECNOBRAZ CONSULTORIA E TREINAMENTO EMPRESARIAL LTDA -ME | 09.064.067/0001-64 | 11.624.720017/2013-99 |
+| TRANSPORTE E VIAGENS EXPRESSO GUARATUBA LTDA | 08.598.442/0001-93 | 11.624.720026/2013-80 |
+| TELEDAM INSTALAÇÃO DE EQUIPAMENTOS DE TELECOMUNICAÇÃO LTDA –ME | 00.419.404/0001-14 | 10980.729137/2012-59 |
 
 ARTHUR CEZAR ROCHA CAZELLA

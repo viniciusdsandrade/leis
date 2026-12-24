@@ -27,18 +27,31 @@ Publicado no DOU em 09.10.15
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Linx Sistemas e Consultoria Ltda</p> <p> </p> </td> <td> <p> </p> <p>54.517.628/0001-98</p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1752015R1, nome: LINXPOS, versão: 7.5, código MD-5:</p> <p>25B5E4CF10C5A2C669D07B7A20C0D694 *LINXPOS</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Linx Sistemas e Consultoria Ltda | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF número: POL1752015R1, nome: LINXPOS, versão: 7.5, código MD-5:<br>25B5E4CF10C5A2C669D07B7A20C0D694 \*LINXPOS |
 
 2\. Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ – UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Infoeste Tecnologia em Informática Eirele Me</p> <p> </p> <p> </p> </td> <td> <p> </p> <p>00.115.723/0001-36</p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO1952015, nome: Infopremium, versão: 2.7, código MD-5:</p> <p>6EE37CFAB9325149663A228CC86E4702</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Infoeste Tecnologia em Informática Eirele Me | 00.115.723/0001-36 | Laudo de Análise Funcional PAF-ECF número: UNO1952015, nome: Infopremium, versão: 2.7, código MD-5:<br>6EE37CFAB9325149663A228CC86E4702 |
 
 3\. FUNDAÇÃO VISCONDE DE CAIRU - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>IDEIA TECNOLOGIA CONSULTORIA E DESENVOLVIMENTO DE SISTEMAS LTDA</p> <p> </p> </td> <td> <p> </p> <p>17.661.013/0001-04</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0772015, nome:IDEIAPDV , versão: 1.5.0.0, código MD-5:</p> <p>FF1D393D720509ECDF8C470DA4012DC7 IdeiaPDV</p> </td> </tr><tr><td> <p> </p> <p>R B dos Santos</p> <p> </p> </td> <td> <p> </p> <p>70.005.566/0001-91</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0762015, nome: Caixa VIP, versão: 3.24, código MD-5:</p> <p>1c8192e0719a61cffa6b6b36412c6f6f</p> </td> </tr><tr><td> <p> </p> <p>NET BUSINESS LTDA</p> <p> </p> </td> <td> <p> </p> <p>08.982.133/0001-12</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0712015, nome: PAF NETBUSINESS, versão: 6.0.0.0 , código MD-5:</p> <p>e0981ee9ae82eaa4eaee7e4f87cc5070</p> </td> </tr><tr><td> <p> </p> <p>SNOOPING TECNOLOGIA LTDA - ME</p> <p> </p> <p> </p> </td> <td> <p> </p> <p>11.011.290/0001-95</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0792015, nome: pPaf, versão: 1.1.0 , código MD-5:</p> <p>9AFF87B0517ED8F3BEB7178470F11D0A</p> </td> </tr><tr><td> <p> </p> <p>Savassi Engenharia, Consultoria e Informática S/A</p> <p> </p> </td> <td> <p> </p> <p>03.070.409/0001-72</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0722015R1, nome:SINAC-PAF, versão: 2.02.01 , código MD-5:</p> <p>661ee8e69fb1828d705c199b60fc8b14 </p> </td> </tr><tr><td> <p> </p> <p>Queiroz Moura Sistemas de Automação Ltda.</p> <p> </p> </td> <td> <p> </p> <p>07.420.452/0001-71</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0782015R1, nome:Bitfarma, versão: 6.00 , código MD-5:</p> <p>fd049e232944a30ed5325652e9fe7cbf</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| IDEIA TECNOLOGIA CONSULTORIA E DESENVOLVIMENTO DE SISTEMAS LTDA | 17.661.013/0001-04 | Laudo de Análise Funcional PAF-ECF número: FVC0772015, nome:IDEIAPDV , versão: 1.5.0.0, código MD-5:<br>FF1D393D720509ECDF8C470DA4012DC7 IdeiaPDV |
+| R B dos Santos | 70.005.566/0001-91 | Laudo de Análise Funcional PAF-ECF número: FVC0762015, nome: Caixa VIP, versão: 3.24, código MD-5:<br>1c8192e0719a61cffa6b6b36412c6f6f |
+| NET BUSINESS LTDA | 08.982.133/0001-12 | Laudo de Análise Funcional PAF-ECF número: FVC0712015, nome: PAF NETBUSINESS, versão: 6.0.0.0 , código MD-5:<br>e0981ee9ae82eaa4eaee7e4f87cc5070 |
+| SNOOPING TECNOLOGIA LTDA - ME | 11.011.290/0001-95 | Laudo de Análise Funcional PAF-ECF número: FVC0792015, nome: pPaf, versão: 1.1.0 , código MD-5:<br>9AFF87B0517ED8F3BEB7178470F11D0A |
+| Savassi Engenharia, Consultoria e Informática S/A | 03.070.409/0001-72 | Laudo de Análise Funcional PAF-ECF número: FVC0722015R1, nome:SINAC-PAF, versão: 2.02.01 , código MD-5:<br>661ee8e69fb1828d705c199b60fc8b14 |
+| Queiroz Moura Sistemas de Automação Ltda. | 07.420.452/0001-71 | Laudo de Análise Funcional PAF-ECF número: FVC0782015R1, nome:Bitfarma, versão: 6.00 , código MD-5:<br>fd049e232944a30ed5325652e9fe7cbf |
 
 4\. Universidade Federal de Gioás – UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SAT SISTEMA COMERCIO DE INFORMÁTICA LTDA ME</p> </td> <td> <p> </p> <p>09.376.659/0001-11</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFG0102015, nome: SAT-SISTEMA DE AUTOMAÇÃO, versão: 2015PAF, código MD-5:</p> <p>025c83a60b55b563ceadab788b89df99</p> <p>*SATPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SAT SISTEMA COMERCIO DE INFORMÁTICA LTDA ME | 09.376.659/0001-11 | Laudo de Análise Funcional PAF-ECF número: UFG0102015, nome: SAT-SISTEMA DE AUTOMAÇÃO, versão: 2015PAF, código MD-5:<br>025c83a60b55b563ceadab788b89df99<br>\*SATPDV |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

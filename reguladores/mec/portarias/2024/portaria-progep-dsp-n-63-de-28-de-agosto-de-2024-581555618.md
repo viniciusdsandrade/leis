@@ -27,6 +27,11 @@ Considerando, ainda, o teor da Nota nº 00231/2024/DEPJUR/PFUFPB/PGF/AGU, que es
 
 I. Declarar o novo prazo de validade do Concurso Público para Professore Efetivo do Magistério Superior, conforme abaixo discriminado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>Concursos Públicos de Provas e Títulos para Professores Efetivos do Magistério Superior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abertura</p></td>      <td rowspan="1" colspan="1"><p>Departamento/Centro</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Homologação</p></td>      <td rowspan="1" colspan="1"><p>Validade inicial</p></td>      <td rowspan="1" colspan="1"><p>Período de Suspensão</p></td>      <td rowspan="1" colspan="1"><p>Validade Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edital 57/2022, DOU 244, seção 3, págs. 120-126</p></td>      <td rowspan="1" colspan="1"><p>Ciências Farmacêuticas/CCS</p></td>      <td rowspan="1" colspan="1"><p>Tecnologia de Alimentos, Bromatologia, Nutracêuticos e Suplementação Alimenta</p></td>      <td rowspan="1" colspan="1"><p>Edital CCS 3/2023, DOU 140, 25/07/2023, seção 3, pág. 80</p></td>      <td rowspan="1" colspan="1"><p>25/07/2024</p></td>      <td rowspan="1" colspan="1"><p>28/07/2023 a 24/07/2024</p></td>      <td rowspan="1" colspan="1"><p>22/07/2025</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">Concursos Públicos de Provas e Títulos para Professores Efetivos do Magistério Superior</td></tr>
+<tr><td>Abertura</td><td>Departamento/Centro</td><td>Área</td><td>Homologação</td><td>Validade inicial</td><td>Período de Suspensão</td><td>Validade Final</td></tr>
+<tr><td>Edital 57/2022, DOU 244, seção 3, págs. 120-126</td><td>Ciências Farmacêuticas/CCS</td><td>Tecnologia de Alimentos, Bromatologia, Nutracêuticos e Suplementação Alimenta</td><td>Edital CCS 3/2023, DOU 140, 25/07/2023, seção 3, pág. 80</td><td>25/07/2024</td><td>28/07/2023 a 24/07/2024</td><td>22/07/2025</td></tr>
+</table>
 
 VALDINEY VELOSO GOUVEIA

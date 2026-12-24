@@ -31,7 +31,12 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td> <p>242</p> </td> <td> <p>Alentuzumabe</p> </td> <td> <p>3002.13.00</p> </td> <td> <p>Alentuzumabe 10 mg/mL - Solução para diluição para infusão</p> </td> <td> <p>3002.15.90</p> </td> </tr><tr><td> <p>243</p> </td> <td> <p>Ocrelizumabe</p> </td> <td> <p>3002.13.00</p> </td> <td> <p>Ocrelizumabe 30 mg/ml SOL DIL INFUS IV CT FA VD TRANS X 10 ml</p> </td> <td> <p>3002.15.90</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td>242</td><td>Alentuzumabe</td><td>3002.13.00</td><td>Alentuzumabe 10 mg/mL - Solução para diluição para infusão</td><td>3002.15.90</td></tr>
+<tr><td>243</td><td>Ocrelizumabe</td><td>3002.13.00</td><td>Ocrelizumabe 30 mg/ml SOL DIL INFUS IV CT FA VD TRANS X 10 ml</td><td>3002.15.90</td></tr>
+</table>
 
 ”.
 

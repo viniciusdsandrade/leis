@@ -35,7 +35,9 @@ RIM: 24.08
 
 ESPIRITO SANTO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 00 ES 02</p></td></tr><tr><td><p>II - membro: Sérgio Elias Gobbi, nefrologista, CRM 7563.</p></td></tr></table>
+I - Nº do SNT 1 01 00 ES 02
+
+II - membro: Sérgio Elias Gobbi, nefrologista, CRM 7563.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.606/SAS/MS, de 13 de outubro de 2017, publicada no Diário Oficial da União nº 202, de 20 de outubro de 2017, seção 1, página 174 e 175 o membro a seguir:
 
@@ -43,7 +45,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 03 SP 49</p></td></tr><tr><td><p>II - membro: Henrique Silva Delloiagono, oftalmologista, CRM 151831.</p></td></tr></table>
+I - Nº do SNT 1 11 03 SP 49
+
+II - membro: Henrique Silva Delloiagono, oftalmologista, CRM 151831.
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação.
 

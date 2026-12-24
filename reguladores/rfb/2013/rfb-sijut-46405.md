@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46405/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46405/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46405"
-sha256_texto: "52a500b197087cac6ae5f4b3136aaf99cfea09fa75dde843c8ff4d38d7c4028f"
+sha256_texto: "6ffb554691dca62d92b735dc65c96273336bec17529a2441ee8160d073d0a3b0"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/SAO nº 107, de 26 de setembro de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTO ÂNGELO/RS, tendo em vista a co
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5o da Lei no 9.964, de 10 de abril de 2000 - “inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000”, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DT. EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>90.478.074/0001-20 </p>    </td>    <td>    <p>PEDRAS BASALTO TRÊS DE MAIO    LTDA -ME </p>    </td>    <td>    <p>11070.722141/2013-01 </p>    </td>    <td>    <p>01/10/2013 </p>    </td>   </tr>   <tr>    <td>    <p>92.028.679/0001-45 </p>    </td>    <td>    <p>AUTO PEÇAS MACHRY LTDA -ME </p>    </td>    <td>    <p>11070.722249/2013-95 </p>    </td>    <td>    <p>01/10/2013 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 90.478.074/0001-20 | PEDRAS BASALTO TRÊS DE MAIO LTDA -ME | 11070.722141/2013-01 | 01/10/2013 |
+| 92.028.679/0001-45 | AUTO PEÇAS MACHRY LTDA -ME | 11070.722249/2013-95 | 01/10/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

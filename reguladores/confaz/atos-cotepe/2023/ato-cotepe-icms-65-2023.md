@@ -39,7 +39,17 @@ b) os prazos de transmissão de informações a que se referem o § 1° da cláu
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>CALENDÁRIO 2023</strong></p> </td> </tr><tr><td> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA DO CONVÊNIO ICMS 110/07 E INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 199/22</p> </td> <td> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>JUN </p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>1,2 </p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>3,4,5</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>6 </p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>1,2,3,4,5,6</p> </td> </tr><tr><td> <p>V – a</p> </td> <td> <p>Até dia 13 </p> </td> </tr><tr><td> <p>V – b</p> </td> <td> <p>Até dia 23 </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>CALENDÁRIO 2023</strong></td></tr>
+<tr><td>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA DO CONVÊNIO ICMS 110/07 E INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 199/22</td><td>MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>JUN</td></tr>
+<tr><td>I</td><td>1,2</td></tr>
+<tr><td>II</td><td>3,4,5</td></tr>
+<tr><td>III</td><td>6</td></tr>
+<tr><td>IV</td><td>1,2,3,4,5,6</td></tr>
+<tr><td>V – a</td><td>Até dia 13</td></tr>
+<tr><td>V – b</td><td>Até dia 23</td></tr>
+</table>
 
 ”.
 

@@ -37,4 +37,6 @@ GUSTAVO H. RIGODANZO CANUTO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>UF</p></td><td><p>N. Protocolo</p></td><td><p>Objeto da Proposta</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Aparecida do Taboado</p></td><td><p>MS</p></td><td><p>4088.2.1009/2019</p></td><td><p>Obras de Qualificação Viária</p></td><td><p>Caixa Econômica Federal (CAIXA)</p></td><td><p>R$14.249.858,85</p></td></tr></table>
+| Município | UF | N. Protocolo | Objeto da Proposta | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- | --- |
+| Aparecida do Taboado | MS | 4088.2.1009/2019 | Obras de Qualificação Viária | Caixa Econômica Federal (CAIXA) | R$14.249.858,85 |

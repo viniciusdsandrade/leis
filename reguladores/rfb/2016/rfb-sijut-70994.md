@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70994/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70994/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70994"
-sha256_texto: "193c58a7f6dfdf5de3a559dbf995e5c60233c008724a8728c7b841c668293d12"
+sha256_texto: "7837c296b04a3255c3b65115e299ffc9bea2af35ef2ee0e5fc8f1a45cec72ec7"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 3, de 18 de janeiro de 2016
@@ -27,6 +27,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuições que 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			Marca  			Comercial  		</td>  		<td>  			Características  			do Produto  		</td>  		<td>  			<p>Quantidade  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			JW  			RED LABEL   		</td>  		<td>  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL,  idade até 8 anos   			  		</td>  		<td>  			<p>33.004</p>  		</td>  	</tr>  	<tr>  		<td>  			WHITE  			HORSE  		</td>  		<td>  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL,  idade até 8 anos  		</td>  		<td>  			<p>105.360</p>  		</td>  	</tr>  	<tr>  		<td>  			WHITE  			HORSE  		</td>  		<td>  			Caixas  			de 12 garrafas de 500 ml, 40 GL,  idade até 8 anos  		</td>  		<td>  			<p>11.148</p>  		</td>  	</tr>  	<tr>  		<td>  			JW  			RED LABEL  		</td>  		<td>  			Caixas  			de 6 garrafas de 1.500 ml, 40 GL,  idade até 8 anos  		</td>  		<td>  			<p>6.564</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| JW RED LABEL | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 33.004 |
+| WHITE HORSE | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 105.360 |
+| WHITE HORSE | Caixas de 12 garrafas de 500 ml, 40 GL, idade até 8 anos | 11.148 |
+| JW RED LABEL | Caixas de 6 garrafas de 1.500 ml, 40 GL, idade até 8 anos | 6.564 |
 
 DARCI MENDES DE CARVALHO FILHO

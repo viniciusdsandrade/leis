@@ -129,24 +129,66 @@ Redação anterior acrescida o parágrafo único à cláusula sétima pelo Conv.
 
 Nova redação dada ao ANEXO I pelo Conv. ICMS 92/25, efeitos a partir 25.07.25
 
-<table><tbody><tr><td colspan="8"> <p>ANEXO I - PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS</p> <p>COMPOSTOS DE IMPOSTO E MULTA</p> </td> </tr><tr><td rowspan="2"> <p>PERÍODO</p> <p>DE</p> <p>ADESÃO</p> <p>(definido em regulamentação)</p> </td> <td colspan="7"> <p>PRAZO DE PAGAMENTO</p> </td> </tr><tr><td> <p>À VISTA</p> <p> </p> </td> <td> <p>DE 2 A 30 PARCELAS</p> <p> </p> </td> <td> <p>DE 31 A 60 PARCELAS</p> <p> </p> </td> <td> <p>DE 61 A 90 PARCELAS</p> <p> </p> </td> <td> <p>DE 91 A 120 PARCELAS</p> <p> </p> </td> <td> <p>DE 121 A 150 PARCELAS</p> <p> </p> </td> <td> <p>DE 151 A 180 PARCELAS</p> <p> </p> </td> </tr><tr><td> <p>1º e 2º mês</p> </td> <td> <p>100%</p> </td> <td> <p>97,5%</p> </td> <td> <p>95%</p> </td> <td> <p>92,5%</p> </td> <td> <p>90%</p> </td> <td> <p>87,5%</p> </td> <td> <p>85%</p> </td> </tr><tr><td> <p>3º e 4º mês</p> </td> <td> <p>95%</p> </td> <td> <p>92,5%</p> </td> <td> <p>90%</p> </td> <td> <p>87,5%</p> </td> <td> <p>85%</p> </td> <td> <p>82,5%</p> </td> <td> <p>80%</p> </td> </tr><tr><td> <p>5º e 6º mês</p> </td> <td> <p>90%</p> </td> <td> <p>87,5%</p> </td> <td> <p>85%</p> </td> <td> <p>82,5%</p> </td> <td> <p>80%</p> </td> <td> <p>77,5%</p> </td> <td> <p>75%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8">ANEXO I - PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS<br>COMPOSTOS DE IMPOSTO E MULTA</td></tr>
+<tr><td rowspan="2">PERÍODO<br>DE<br>ADESÃO<br>(definido em regulamentação)</td><td colspan="7">PRAZO DE PAGAMENTO</td></tr>
+<tr><td>À VISTA</td><td>DE 2 A 30 PARCELAS</td><td>DE 31 A 60 PARCELAS</td><td>DE 61 A 90 PARCELAS</td><td>DE 91 A 120 PARCELAS</td><td>DE 121 A 150 PARCELAS</td><td>DE 151 A 180 PARCELAS</td></tr>
+<tr><td>1º e 2º mês</td><td>100%</td><td>97,5%</td><td>95%</td><td>92,5%</td><td>90%</td><td>87,5%</td><td>85%</td></tr>
+<tr><td>3º e 4º mês</td><td>95%</td><td>92,5%</td><td>90%</td><td>87,5%</td><td>85%</td><td>82,5%</td><td>80%</td></tr>
+<tr><td>5º e 6º mês</td><td>90%</td><td>87,5%</td><td>85%</td><td>82,5%</td><td>80%</td><td>77,5%</td><td>75%</td></tr>
+</table>
 
 Redação anterior dada ao ANEXO I pelo Conv. ICMS 194/22, efeitos 22.12.22 a 24.07.25
 
-<table><tbody><tr><td colspan="8"> <p>ANEXO I - PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS</p> <p>COMPOSTOS DE IMPOSTO E MULTA</p> </td> </tr><tr><td rowspan="2"> <p>PERÍODO</p> <p>DE</p> <p>ADESÃO</p> </td> <td colspan="7"> <p>PRAZO DE PAGAMENTO</p> </td> </tr><tr><td> <p>À VISTA</p> </td> <td> <p>DE 2 A 30 PARCELAS</p> </td> <td> <p>DE 31 A 60 PARCELAS</p> </td> <td> <p>DE 61 A 90 PARCELAS</p> </td> <td> <p>DE 91 A 120 PARCELAS</p> </td> <td> <p>DE 121 A 150 PARCELAS</p> </td> <td> <p>DE 151 A 180 PARCELAS</p> <p> </p> </td> </tr><tr><td> <p>De 1º/03 a 30/04/2023</p> </td> <td> <p>100%</p> </td> <td> <p>97,5%</p> </td> <td> <p>95%</p> </td> <td> <p>92,5%</p> </td> <td> <p>90%</p> </td> <td> <p>87,5%</p> </td> <td> <p>85% </p> </td> </tr><tr><td> <p>De 1º/05 a 30/06/2023</p> </td> <td> <p>95%</p> </td> <td> <p>92,5%</p> </td> <td> <p>90%</p> </td> <td> <p>87,5%</p> </td> <td> <p>85%</p> </td> <td> <p>82,5%</p> </td> <td> <p>80% </p> </td> </tr><tr><td> <p>De 1º/07 a 31/08/2023</p> </td> <td> <p>90%</p> </td> <td> <p>87,5%</p> </td> <td> <p>85%</p> </td> <td> <p>82,5%</p> </td> <td> <p>80%</p> </td> <td> <p>77,5%</p> </td> <td> <p>75% </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8">ANEXO I - PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS<br>COMPOSTOS DE IMPOSTO E MULTA</td></tr>
+<tr><td rowspan="2">PERÍODO<br>DE<br>ADESÃO</td><td colspan="7">PRAZO DE PAGAMENTO</td></tr>
+<tr><td>À VISTA</td><td>DE 2 A 30 PARCELAS</td><td>DE 31 A 60 PARCELAS</td><td>DE 61 A 90 PARCELAS</td><td>DE 91 A 120 PARCELAS</td><td>DE 121 A 150 PARCELAS</td><td>DE 151 A 180 PARCELAS</td></tr>
+<tr><td>De 1º/03 a 30/04/2023</td><td>100%</td><td>97,5%</td><td>95%</td><td>92,5%</td><td>90%</td><td>87,5%</td><td>85%</td></tr>
+<tr><td>De 1º/05 a 30/06/2023</td><td>95%</td><td>92,5%</td><td>90%</td><td>87,5%</td><td>85%</td><td>82,5%</td><td>80%</td></tr>
+<tr><td>De 1º/07 a 31/08/2023</td><td>90%</td><td>87,5%</td><td>85%</td><td>82,5%</td><td>80%</td><td>77,5%</td><td>75%</td></tr>
+</table>
 
 Redação original, efeitos até 21.12.22
 
-<table><tbody><tr><td colspan="5"> <p>ANEXO I - PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS</p> <p>COMPOSTOS DE IMPOSTO E MULTA</p> </td> </tr><tr><td rowspan="2"> <p>PERÍODO DE ADESÃO</p> </td> <td colspan="4"> <p>PRAZO DE PAGAMENTO</p> </td> </tr><tr><td> <p>À VISTA</p> </td> <td> <p>DE 2 A 12 PARCELAS</p> </td> <td> <p>DE 13 A 30 PARCELAS</p> </td> <td> <p>DE 31 A 60 PARCELAS</p> </td> </tr><tr><td> <p>De 1º/07 a 31/08/2021</p> </td> <td> <p>100%</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> </tr><tr><td> <p>De 1º/09 a 29/10/2021</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> </tr><tr><td> <p>De 1º/11 a 30/12/2021</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>75%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5">ANEXO I - PERCENTUAIS DE REDUÇÃO DA MULTA E DOS JUROS PARA DÉBITOS<br>COMPOSTOS DE IMPOSTO E MULTA</td></tr>
+<tr><td rowspan="2">PERÍODO DE ADESÃO</td><td colspan="4">PRAZO DE PAGAMENTO</td></tr>
+<tr><td>À VISTA</td><td>DE 2 A 12 PARCELAS</td><td>DE 13 A 30 PARCELAS</td><td>DE 31 A 60 PARCELAS</td></tr>
+<tr><td>De 1º/07 a 31/08/2021</td><td>100%</td><td>95%</td><td>90%</td><td>85%</td></tr>
+<tr><td>De 1º/09 a 29/10/2021</td><td>95%</td><td>90%</td><td>85%</td><td>80%</td></tr>
+<tr><td>De 1º/11 a 30/12/2021</td><td>90%</td><td>85%</td><td>80%</td><td>75%</td></tr>
+</table>
 
 Nova redação dada ao ANEXO II pelo Conv. ICMS 92/25, efeitos a partir 25.07.25
 
-<table><tbody><tr><td colspan="8"> <p>ANEXO II - PERCENTUAIS DE REDUÇÃO DA MULTA PARA DÉBITOS</p> <p>COMPOSTOS APENAS DE MULTA</p> </td> </tr><tr><td rowspan="2"> <p>PERÍODO</p> <p>DE</p> <p>ADESÃO</p> <p>(definido em regulamentação)</p> </td> <td colspan="7"> <p>PRAZO DE PAGAMENTO</p> </td> </tr><tr><td> <p>À VISTA</p> </td> <td> <p>DE 2 A 30 PARCELAS</p> </td> <td> <p>DE 31 A 60 PARCELAS</p> </td> <td> <p>DE 61 A 90 PARCELAS</p> <p> </p> </td> <td> <p>DE 91 A 120 PARCELAS</p> </td> <td> <p>DE 121 A 150 PARCELAS</p> </td> <td> <p>DE 151 A 180 PARCELAS</p> </td> </tr><tr><td> <p>1º e 2º mês</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>77,5%</p> </td> <td> <p>70%</p> </td> <td> <p>60%</p> </td> <td> <p>50%</p> </td> </tr><tr><td> <p>3º e 4º mês</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>72,5%</p> </td> <td> <p>65%</p> </td> <td> <p>55%</p> </td> <td> <p>45%</p> </td> </tr><tr><td> <p>5º e 6º mês</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>75%</p> </td> <td> <p>67,5%</p> </td> <td> <p>60%</p> </td> <td> <p>50%</p> </td> <td> <p>40%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8">ANEXO II - PERCENTUAIS DE REDUÇÃO DA MULTA PARA DÉBITOS<br>COMPOSTOS APENAS DE MULTA</td></tr>
+<tr><td rowspan="2">PERÍODO<br>DE<br>ADESÃO<br>(definido em regulamentação)</td><td colspan="7">PRAZO DE PAGAMENTO</td></tr>
+<tr><td>À VISTA</td><td>DE 2 A 30 PARCELAS</td><td>DE 31 A 60 PARCELAS</td><td>DE 61 A 90 PARCELAS</td><td>DE 91 A 120 PARCELAS</td><td>DE 121 A 150 PARCELAS</td><td>DE 151 A 180 PARCELAS</td></tr>
+<tr><td>1º e 2º mês</td><td>95%</td><td>90%</td><td>85%</td><td>77,5%</td><td>70%</td><td>60%</td><td>50%</td></tr>
+<tr><td>3º e 4º mês</td><td>90%</td><td>85%</td><td>80%</td><td>72,5%</td><td>65%</td><td>55%</td><td>45%</td></tr>
+<tr><td>5º e 6º mês</td><td>85%</td><td>80%</td><td>75%</td><td>67,5%</td><td>60%</td><td>50%</td><td>40%</td></tr>
+</table>
 
 Redação anterior dada ao ANEXO II pelo Conv. ICMS 194/22, efeitos 22.12.22 a 24.07.25
 
-<table><tbody><tr><td colspan="8"> <p>ANEXO II - PERCENTUAIS DE REDUÇÃO DA MULTA PARA DÉBITOS</p> <p>COMPOSTOS APENAS DE MULTA</p> </td> </tr><tr><td rowspan="2"> <p>PERÍODO</p> <p>DE</p> <p>ADESÃO</p> </td> <td colspan="7"> <p>PRAZO DE PAGAMENTO</p> </td> </tr><tr><td> <p>À VISTA</p> </td> <td> <p>DE 2 A 30 PARCELAS</p> </td> <td> <p>DE 31 A 60 PARCELAS</p> </td> <td> <p>DE 61 A 90 PARCELAS</p> </td> <td> <p>DE 91 A 120 PARCELAS</p> </td> <td> <p>DE 121 A 150 PARCELAS</p> </td> <td> <p>DE 151 A 180 PARCELAS</p> </td> </tr><tr><td> <p>De 1º/03 a 30/04/2023</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>77,5%</p> </td> <td> <p>70%</p> </td> <td> <p>60%</p> </td> <td> <p>50%</p> </td> </tr><tr><td> <p>De 1º/05 a 30/06/2023</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>72,5%</p> </td> <td> <p>65%</p> </td> <td> <p>55%</p> </td> <td> <p>45%</p> </td> </tr><tr><td> <p>De 1º/07 a 31/08/2023</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>75%</p> </td> <td> <p>67,5%</p> </td> <td> <p>60%</p> </td> <td> <p>50%</p> </td> <td> <p>40%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8">ANEXO II - PERCENTUAIS DE REDUÇÃO DA MULTA PARA DÉBITOS<br>COMPOSTOS APENAS DE MULTA</td></tr>
+<tr><td rowspan="2">PERÍODO<br>DE<br>ADESÃO</td><td colspan="7">PRAZO DE PAGAMENTO</td></tr>
+<tr><td>À VISTA</td><td>DE 2 A 30 PARCELAS</td><td>DE 31 A 60 PARCELAS</td><td>DE 61 A 90 PARCELAS</td><td>DE 91 A 120 PARCELAS</td><td>DE 121 A 150 PARCELAS</td><td>DE 151 A 180 PARCELAS</td></tr>
+<tr><td>De 1º/03 a 30/04/2023</td><td>95%</td><td>90%</td><td>85%</td><td>77,5%</td><td>70%</td><td>60%</td><td>50%</td></tr>
+<tr><td>De 1º/05 a 30/06/2023</td><td>90%</td><td>85%</td><td>80%</td><td>72,5%</td><td>65%</td><td>55%</td><td>45%</td></tr>
+<tr><td>De 1º/07 a 31/08/2023</td><td>85%</td><td>80%</td><td>75%</td><td>67,5%</td><td>60%</td><td>50%</td><td>40%</td></tr>
+</table>
 
 Redação original, efeitos até 21.12.22
 
-<table><tbody><tr><td colspan="5"> <p>ANEXO II - PERCENTUAIS DE REDUÇÃO DA MULTA PARA DÉBITOS</p> <p>COMPOSTOS APENAS DE MULTA</p> </td> </tr><tr><td rowspan="2"> <p>PERÍODO DE ADESÃO</p> </td> <td colspan="4"> <p>PRAZO DE PAGAMENTO</p> </td> </tr><tr><td> <p>À VISTA</p> </td> <td> <p>DE 2 A 12 PARCELAS</p> </td> <td> <p>DE 13 A 30 PARCELAS</p> </td> <td> <p>DE 31 A 60 PARCELAS</p> </td> </tr><tr><td> <p>De 1º/07 a 31/08/2021</p> </td> <td> <p>95%</p> </td> <td> <p>85%</p> </td> <td> <p>70%</p> </td> <td> <p>50%</p> </td> </tr><tr><td> <p>De 1º/09 a 29/10/2021</p> </td> <td> <p>90%</p> </td> <td> <p>80%</p> </td> <td> <p>65%</p> </td> <td> <p>45%</p> </td> </tr><tr><td> <p>De 1º/11 a 30/12/2021</p> </td> <td> <p>85%</p> </td> <td> <p>75%</p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5">ANEXO II - PERCENTUAIS DE REDUÇÃO DA MULTA PARA DÉBITOS<br>COMPOSTOS APENAS DE MULTA</td></tr>
+<tr><td rowspan="2">PERÍODO DE ADESÃO</td><td colspan="4">PRAZO DE PAGAMENTO</td></tr>
+<tr><td>À VISTA</td><td>DE 2 A 12 PARCELAS</td><td>DE 13 A 30 PARCELAS</td><td>DE 31 A 60 PARCELAS</td></tr>
+<tr><td>De 1º/07 a 31/08/2021</td><td>95%</td><td>85%</td><td>70%</td><td>50%</td></tr>
+<tr><td>De 1º/09 a 29/10/2021</td><td>90%</td><td>80%</td><td>65%</td><td>45%</td></tr>
+<tr><td>De 1º/11 a 30/12/2021</td><td>85%</td><td>75%</td><td>60%</td><td>40%</td></tr>
+</table>

@@ -33,38 +33,98 @@ JAMIL MEGID JUNIOR
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: DISTRITO FEDERAL</p></td></tr><tr><td><p>Processo nº: 50000.037725/2018-69</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO PARA 2019 - 1ª Alteração</p><p>Programa de Trabalho contendo as alterações propostas pelo Distrito Federal, recebido em de 19 de junho de 2019.</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Relação de Empreendimentos</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>A - Programa de Restauração de Rodovias</p></td></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Custo (R$ 1,00)</p></td></tr><tr><td><p>01. DF-051</p></td><td><p>EPGU - DF-003 (EPIA) a interseção de Acesso ao Guará II</p></td><td><p>1.583.870,44</p></td></tr><tr><td><p>02. VC-361</p></td><td><p>Acesso na VC-361 e marginal DF-480</p></td><td><p>2.580.958,81</p></td></tr><tr><td><p>Total do programa A</p></td><td><p>4.164.829,25</p></td></tr></table>
+| Unidade da Federação: DISTRITO FEDERAL |  |  |
+| --- | --- | --- |
+| Processo nº: 50000.037725/2018-69 |  |  |
+| PROGRAMA DE TRABALHO PARA 2019 - 1ª Alteração<br>Programa de Trabalho contendo as alterações propostas pelo Distrito Federal, recebido em de 19 de junho de 2019. |  |  |
+| Relação de Empreendimentos |  |  |
+| A - Programa de Restauração de Rodovias |  |  |
+| Rodovia | Trecho | Custo (R$ 1,00) |
+| 01. DF-051 | EPGU - DF-003 (EPIA) a interseção de Acesso ao Guará II | 1.583.870,44 |
+| 02. VC-361 | Acesso na VC-361 e marginal DF-480 | 2.580.958,81 |
+| Total do programa A | 4.164.829,25 |  |
 
 B - Programa de Implantação de Ciclovias
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p><p>Custo (R$ 1,00)</p></td></tr><tr><td><p>01. DF-001(EPCT)</p></td><td><p>Entroncamento DF-170 - Entroncamento BR-010/020/030/DF-003/DF-150 (Parque Rodoviário do DER-DF) - 1ª etapa</p><p>219.315,97</p></td></tr><tr><td><p>Total do Programa B</p><p>219.315,97</p></td></tr><tr><td></td><td></td></tr></table>
+| Rodovia | Trecho<br>Custo (R$ 1,00) |
+| --- | --- |
+| 01. DF-001(EPCT) | Entroncamento DF-170 - Entroncamento BR-010/020/030/DF-003/DF-150 (Parque Rodoviário do DER-DF) - 1ª etapa<br>219.315,97 |
+| Total do Programa B<br>219.315,97 |  |
 
 C - Programa de Pavimentação
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p><p>Custo (R$ 1,00)</p></td></tr><tr><td><p>01. DF-285</p></td><td><p>DF-285 até a interseção com a DF-100</p><p>3.705.086,48</p></td></tr><tr><td><p>02. DF-001</p></td><td><p>Entroncamento DF-430 ao Entroncamento DF-170 - Morada dos Pássaros</p><p>14.445.987,81</p></td></tr><tr><td><p>Total do programa Construção de Pontos C</p><p>18.161.074,29</p></td></tr></table>
+| Rodovia | Trecho<br>Custo (R$ 1,00) |
+| --- | --- |
+| 01. DF-285 | DF-285 até a interseção com a DF-100<br>3.705.086,48 |
+| 02. DF-001 | Entroncamento DF-430 ao Entroncamento DF-170 - Morada dos Pássaros<br>14.445.987,81 |
+| Total do programa Construção de Pontos C<br>18.161.074,29 |  |
 
 D - Programa de Recuperação de Obras de Artes Especiais - Passarelas
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Custo (R$ 1,00)</p></td></tr><tr><td><p>01. DF-001</p></td><td><p>Passarelas de responsabilidade do DER-DF</p></td><td><p>4.305.631,24</p></td></tr><tr><td><p>Total do programa D</p></td><td><p>4.305.631,24</p></td></tr></table>
+| Rodovia | Trecho | Custo (R$ 1,00) |
+| --- | --- | --- |
+| 01. DF-001 | Passarelas de responsabilidade do DER-DF | 4.305.631,24 |
+| Total do programa D | 4.305.631,24 |  |
 
 E - Programa de Aquisição de Equipamentos
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Descrição</p></td><td><p>Quantidades</p></td><td><p>Custo Unitário</p></td><td><p>Custo</p><p>(R$ 1,00)</p></td></tr><tr><td><p>01</p></td><td><p>Motoniveladora</p></td><td><p>3</p></td><td><p>532.890,00</p></td><td><p>1.598.670,00</p></td></tr><tr><td><p>02</p></td><td><p>Pá Mecânica 924h 1,8M3 Caterpillar</p></td><td><p>3</p></td><td><p>323.350,00</p></td><td><p>970.050,00</p></td></tr><tr><td><p>03</p></td><td><p>Escavadeira Hidráulica</p></td><td><p>2</p></td><td><p>418.995,00</p></td><td><p>837.990,00</p></td></tr><tr><td><p>04</p></td><td><p>Rolo Compactador Pneumático</p></td><td><p>1</p></td><td><p>428.000,00</p></td><td><p>428.000,00</p></td></tr><tr><td><p>05</p></td><td><p>Rolo Compactador Tipo CG11</p></td><td><p>5</p></td><td><p>170.000,00</p></td><td><p>850.000,00</p></td></tr><tr><td><p>06</p></td><td><p>Caminhão Espargidor de Asfalto</p></td><td><p>1</p></td><td><p>374.500,00</p></td><td><p>374.500,00</p></td></tr><tr><td><p>07</p></td><td><p>Retroescavadeira</p></td><td><p>1</p></td><td><p>259.271,11</p></td><td><p>259.271,11</p></td></tr><tr><td><p>08</p></td><td><p>Grade de Discos Hidráulica</p></td><td><p>5</p></td><td><p>20.400,00</p></td><td><p>102.000,00</p></td></tr><tr><td><p>09</p></td><td><p>Caminhão Lubrificador</p></td><td><p>5</p></td><td><p>338.500,00</p></td><td><p>1.692.500,00</p></td></tr><tr><td><p>10</p></td><td><p>Caminhão Basculante Trucado</p></td><td><p>28</p></td><td><p>284.000,00</p></td><td><p>7.952.000,00</p></td></tr><tr><td><p>11</p></td><td><p>Betoneira</p></td><td><p>5</p></td><td><p>4.370,00</p></td><td><p>21.850,00</p></td></tr><tr><td><p>12</p></td><td><p>Minicarregadeira</p></td><td><p>4</p></td><td><p>266.445,00</p></td><td><p>1.065.780,00</p></td></tr><tr><td><p>Total do Programa Aquisição equipamentos</p></td><td><p>63</p></td><td></td><td><p>16.152.661,11</p></td></tr></table>
+| Item | Descrição | Quantidades | Custo Unitário | Custo<br>(R$ 1,00) |
+| --- | --- | --- | --- | --- |
+| 01 | Motoniveladora | 3 | 532.890,00 | 1.598.670,00 |
+| 02 | Pá Mecânica 924h 1,8M3 Caterpillar | 3 | 323.350,00 | 970.050,00 |
+| 03 | Escavadeira Hidráulica | 2 | 418.995,00 | 837.990,00 |
+| 04 | Rolo Compactador Pneumático | 1 | 428.000,00 | 428.000,00 |
+| 05 | Rolo Compactador Tipo CG11 | 5 | 170.000,00 | 850.000,00 |
+| 06 | Caminhão Espargidor de Asfalto | 1 | 374.500,00 | 374.500,00 |
+| 07 | Retroescavadeira | 1 | 259.271,11 | 259.271,11 |
+| 08 | Grade de Discos Hidráulica | 5 | 20.400,00 | 102.000,00 |
+| 09 | Caminhão Lubrificador | 5 | 338.500,00 | 1.692.500,00 |
+| 10 | Caminhão Basculante Trucado | 28 | 284.000,00 | 7.952.000,00 |
+| 11 | Betoneira | 5 | 4.370,00 | 21.850,00 |
+| 12 | Minicarregadeira | 4 | 266.445,00 | 1.065.780,00 |
+| Total do Programa Aquisição equipamentos | 63 |  | 16.152.661,11 |  |
 
 F - Programa de Construção de Passarelas
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Custo (R$ 1,00)</p></td></tr><tr><td><p>01. DF-020</p></td><td><p>Km 16,0 Próximo a Associação dos Moradores do Condomínio Vivendas Nova Petrópolis</p></td><td><p>2.880.334,15</p></td></tr><tr><td><p>Total do programa E</p></td><td><p>2.880.334,15</p></td></tr></table>
+| Rodovia | Trecho | Custo (R$ 1,00) |
+| --- | --- | --- |
+| 01. DF-020 | Km 16,0 Próximo a Associação dos Moradores do Condomínio Vivendas Nova Petrópolis | 2.880.334,15 |
+| Total do programa E | 2.880.334,15 |  |
 
 G - Programa de Obras Complementares para construção de Passarelas
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Custo (R$ 1,00)</p></td></tr><tr><td><p>01. DF-095</p></td><td><p>Km 9,0 e 8,0</p></td><td><p>659.071,81</p></td></tr><tr><td><p>Total do programa E</p></td><td><p>659.071,81</p></td></tr></table>
+| Rodovia | Trecho | Custo (R$ 1,00) |
+| --- | --- | --- |
+| 01. DF-095 | Km 9,0 e 8,0 | 659.071,81 |
+| Total do programa E | 659.071,81 |  |
 
 H - Programa de Construção de Pontes
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Custo (R$ 1,00)</p></td></tr><tr><td><p>01. DF-079</p></td><td><p>Entre a DF-075 (EPNB) e DF-085 (EPTG)</p></td><td><p>1.594.869,18</p></td></tr><tr><td><p>Total do programa E</p></td><td><p>1.594.869,18</p></td></tr></table>
+| Rodovia | Trecho | Custo (R$ 1,00) |
+| --- | --- | --- |
+| 01. DF-079 | Entre a DF-075 (EPNB) e DF-085 (EPTG) | 1.594.869,18 |
+| Total do programa E | 1.594.869,18 |  |
 
 I - Programa de Manutenção de Equipamentos
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Custo (R$ 1,00)</p></td></tr><tr><td><p>01. DF</p></td><td><p>Veículos</p></td><td><p>937.578,00</p></td></tr><tr><td><p>02. DF</p></td><td><p>Máquinas</p></td><td><p>153.293,00</p></td></tr><tr><td><p>Total do programa E</p></td><td><p>1.090.871,00</p></td></tr></table>
+| Rodovia | Trecho | Custo (R$ 1,00) |
+| --- | --- | --- |
+| 01. DF | Veículos | 937.578,00 |
+| 02. DF | Máquinas | 153.293,00 |
+| Total do programa E | 1.090.871,00 |  |
 
-<table><tr><td><p>Cronograma Financeiro</p></td></tr><tr><td><p>(Valores em R$ 1,00)</p></td></tr><tr><td><p>Discriminação</p></td><td><p>Trimestre</p></td><td><p>Total Programa</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td></td></tr><tr><td><p>A - Programa de Restauração de Rodovias</p></td><td><p>00,0</p></td><td><p>00,0</p></td><td><p>2.082.414,62</p></td><td><p>2.082414,41</p></td><td><p>4.164.829,25</p></td></tr><tr><td><p>B - Programa de Implantação de Ciclovias</p></td><td><p>00,0</p></td><td><p>73.105,33</p></td><td><p>73.105,32</p></td><td><p>73.105,32</p></td><td><p>219.315,97</p></td></tr><tr><td><p>C - Programa de Pavimentação de</p></td><td><p>00,0</p></td><td><p>4.818.662,61</p></td><td><p>6.671.205,84</p></td><td><p>6.671.205,84</p></td><td><p>18.161.074,29</p></td></tr><tr><td><p>D - Programa de Recuperação de Obras de Artes Especiais - Passarelas</p></td><td></td><td><p>1.435.210,42</p></td><td><p>1.435.210,41</p></td><td><p>1.435.210,41</p></td><td><p>4.305.631,24</p></td></tr><tr><td><p>E - Programa de aquisição de equipamentos</p></td><td><p>428.000,00</p></td><td><p>15.724.611,11</p></td><td><p>0,00</p></td><td><p>0,00</p></td><td><p>16.152.611,11</p></td></tr><tr><td><p>F - Programa de Construção de Passarelas</p></td><td><p>0,0</p></td><td><p>960.111,39</p></td><td><p>960.111,38</p></td><td><p>960.111,38</p></td><td><p>2.880.334,15</p></td></tr><tr><td><p>G - Programa de Obras Complementares para Construção de Passarelas</p></td><td><p>0,00</p></td><td><p>219.690,61</p></td><td><p>219.690,60</p></td><td><p>219.690,60</p></td><td><p>659.071,81</p></td></tr><tr><td><p>H - Programa de Construção de pontes</p></td><td><p>0,00</p></td><td><p>0,00</p></td><td><p>797.434,59</p></td><td><p>797.434,59</p></td><td><p>1.594.869,18</p></td></tr><tr><td><p>I - Programa de Manutenção de Equipamentos</p></td><td><p>0,00</p></td><td><p>363.623,66</p></td><td><p>363.623,67</p></td><td><p>363.623,67</p></td><td><p>1.090.871,00</p></td></tr><tr><td><p>Total da Unidade da Federação</p></td><td><p>428.000,00</p></td><td><p>23.595.015,13</p></td><td><p>12.602.796,43</p></td><td><p>12.602.796,44</p></td><td><p>49.228.608,00</p></td></tr></table>
+| Cronograma Financeiro |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| (Valores em R$ 1,00) |  |  |  |  |  |
+| Discriminação | Trimestre | Total Programa |  |  |  |
+|  | 1º | 2º | 3º | 4º |  |
+| A - Programa de Restauração de Rodovias | 00,0 | 00,0 | 2.082.414,62 | 2.082414,41 | 4.164.829,25 |
+| B - Programa de Implantação de Ciclovias | 00,0 | 73.105,33 | 73.105,32 | 73.105,32 | 219.315,97 |
+| C - Programa de Pavimentação de | 00,0 | 4.818.662,61 | 6.671.205,84 | 6.671.205,84 | 18.161.074,29 |
+| D - Programa de Recuperação de Obras de Artes Especiais - Passarelas |  | 1.435.210,42 | 1.435.210,41 | 1.435.210,41 | 4.305.631,24 |
+| E - Programa de aquisição de equipamentos | 428.000,00 | 15.724.611,11 | 0,00 | 0,00 | 16.152.611,11 |
+| F - Programa de Construção de Passarelas | 0,0 | 960.111,39 | 960.111,38 | 960.111,38 | 2.880.334,15 |
+| G - Programa de Obras Complementares para Construção de Passarelas | 0,00 | 219.690,61 | 219.690,60 | 219.690,60 | 659.071,81 |
+| H - Programa de Construção de pontes | 0,00 | 0,00 | 797.434,59 | 797.434,59 | 1.594.869,18 |
+| I - Programa de Manutenção de Equipamentos | 0,00 | 363.623,66 | 363.623,67 | 363.623,67 | 1.090.871,00 |
+| Total da Unidade da Federação | 428.000,00 | 23.595.015,13 | 12.602.796,43 | 12.602.796,44 | 49.228.608,00 |

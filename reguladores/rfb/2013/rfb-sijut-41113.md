@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41113/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41113/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41113"
-sha256_texto: "9d6cfc2c4ca078a928a4f41afc2515149b60352a55fc848611a63919d534b5b0"
+sha256_texto: "631184001c36dc0b045e3a0a5d81d931b6bb50201d216c878e0fe1c15500bd19"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 8, de 15 de abril de 2013
@@ -25,11 +25,17 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1º** Cancelar no Registro de Ajudantes de Despachante Aduaneiro, em razão de incluir no Registro de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nº REGISTRO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>7A/04.080 </p>    </td>    <td>    <p>ANNA PAULA MOSCON FLORENCIO </p>    </td>    <td>    <p>120.388.187-89 </p>    </td>    <td>    <p>12466.003107/2007-04</p>    </td>   </tr>   <tr>    <td>    <p>7A/03.486 </p>    </td>    <td>    <p>THIAGO PETERLE DE AGUIAR </p>    </td>    <td>    <p>093.567.697-02 </p>    </td>    <td>    <p>12466.000705/2006-32 </p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7A/04.080 | ANNA PAULA MOSCON FLORENCIO | 120.388.187-89 | 12466.003107/2007-04 |
+| 7A/03.486 | THIAGO PETERLE DE AGUIAR | 093.567.697-02 | 12466.000705/2006-32 |
 
 **Art. 2º** Incluir no Registro de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>ANNA PAULA MOSCON FLORENCIO </p>    </td>    <td>    <p>120.388.187-89 </p>    </td>    <td>    <p>12466.721433/2012-56</p>    </td>   </tr>   <tr>    <td>    <p>THIAGO PETERLE DE AGUIAR </p>    </td>    <td>    <p>093.567.697-02 </p>    </td>    <td>    <p>12466.723337/2012-42</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ANNA PAULA MOSCON FLORENCIO | 120.388.187-89 | 12466.721433/2012-56 |
+| THIAGO PETERLE DE AGUIAR | 093.567.697-02 | 12466.723337/2012-42 |
 
 **Art. 3º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

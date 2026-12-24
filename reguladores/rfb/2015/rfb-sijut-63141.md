@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63141/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63141/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63141"
-sha256_texto: "e2676e495b49526dc92e2e494781e7242a5f68b98b36fa7b4b063eb083d8865d"
+sha256_texto: "5c362ea55c37dcaa1aaf2bf4595609a62b0e5456698a32cf0407f8f030059e0d"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF08 nº 38, de 7 de abril de 2015
@@ -33,4 +33,123 @@ JOSÉ GUILHERME ANTUNES DE VASCONCELOS
 
 Anexo Único
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Número  			da Família</p>  		</td>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Origem</p>  		</td>  		<td>  			<p>CNPJ  			Básico (8 posições)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>002488632715090912154970</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>006394665420031016150934</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>006741059825021012155721</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>07142959</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>007448986529061012157015</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>008629265007080912157202</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>012943234712111012153537</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01490445</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>021959922009060912150886</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>07671622</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>025192417507070912151828</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>59318022</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>025953241431051012156199</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>029484410528050912153310</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>07142959</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>029833784525021012151494</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>07142959</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>030462175410060912156263</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>06251845</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>035265491920040912159768</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>038903883007080912156050</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>041971988111090912158602</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>10704183</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>056100863230090912152615</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>057159622925040912154445</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>059880364512111012155298</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01490445</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>061259384809110912155082</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>04792463</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>063437254210060912157002</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>06251845</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>064040337820040912158940</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>066198263820031016159571</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>068311789614100912150113</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>73005225</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>069229046406070912152030</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>59318022</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>071377306107080912155674</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>081376973117080912153986</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>59318022</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>084817378926081012150132</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>089919027213091012159773</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>090425810110060912153728</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>06251845</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>094856902229120912150683</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>09224418</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>095709544707080912154233</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>103126904320040912158796</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>112723069410060912156461</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>06251845</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>113936832228050912150186</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>07142959</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>117648995310060912153706</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>06251845</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>117718773712081012157216</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>120074715131031012154384</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>123157633825040912156006</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>123533165821021012150062</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>123882724120040912152482</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>127523766420040912159210</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>130591904819100912157142</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>132120112423031016155943</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>134312306627091012157921</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>137329205120040912151996</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>139258127925021012154308</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>07142959</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>147725650931070912158414</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>151778316911090912153064</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>10704183</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>154487494409110912156805</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>04792463</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>159318044420040912155497</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>161498996412111012153871</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01490445</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>168091608020040912154815</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>169606362414100912154152</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>73005225</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>172842406820040912150405</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>177308462319100912151727</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>179686742907080912158056</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>184814082120040912152266</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>190685489130100912153335</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>191424786607080912153628</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>197674994628050912151884</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>07142959</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>198209009410060912150721</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>06251845</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>201357404828050912154781</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>07142959</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>206863918526081012155896</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>212853845610060912155797</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>06251845</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>214698718928050912155963</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>07142959</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>218679743320040912155795</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>221911732331120912150083</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>225329762011090912150083</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>10704183</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>227946674807080912154218</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>229662250707080912157760</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>230295976528050912151057</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>07142959</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>232615584507080912156726</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>238181126007070912153133</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>59318022</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>250095158820040912157317</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>252220288331071012154243</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>254805576920040912151008</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>258818658113091012150300</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>259110549522100912158534</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>276955172807080912150146</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>281106799425040912150382</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>283074913929091012158585</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>288026883812110912159174</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>04792463</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>290876801507080912157731</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>294431810210060912159747</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>06251845</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>296454951910060912159302</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>06251845</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>310244793015090912156917</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>312834507320040912152976</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>313512357828050912150062</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>07142959</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>318122338609021016157288</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>319844103030110912156273</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>323548626425021012153454</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>07142959</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>327417394927091012151884</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>333406400020040912157371</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>334017720407080912155171</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>334596760109110912150807</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>04792463</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>335922217307080912151750</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>338809392220040912153187</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>341991159207080912150161</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>342060010220040912158023</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>343727961625040912157073</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01989635</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>346284777817080912159057</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>59318022</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>349293942511090912155560</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>10704183</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>355514518409110912150851</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>04792463</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>356658268612111012153600</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01490445</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>357466571520031016156558</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>360457228507080912157047</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>362999611029091012157917</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>369616097908060912157509</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>06251845</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>376640850209110912150673</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>04792463</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>381755614030041012155943</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>387526521225021012155302</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>07142959</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>390211401814100912150192</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>73005225</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>393449069928050912158888</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>07142959</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>415785589612111012152791</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01490445</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>421714159431080912151439</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>53041034</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>428328397920031016150256</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>09468039</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>428867248112111012150898</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>01490445</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>428956088707080912159380</p>  		</td>  		<td>  			<p>DRF  			- Araraquara</p>  		</td>  		<td>  			<p>08182386</p>  		</td>  	</tr>  </table>
+| Número da Família | Delegacia da Receita Federal do Brasil de Origem | CNPJ Básico (8 posições) |
+| --- | --- | --- |
+| 002488632715090912154970 | DRF - Araraquara | 09468039 |
+| 006394665420031016150934 | DRF - Araraquara | 09468039 |
+| 006741059825021012155721 | DRF - Araraquara | 07142959 |
+| 007448986529061012157015 | DRF - Araraquara | 53041034 |
+| 008629265007080912157202 | DRF - Araraquara | 08182386 |
+| 012943234712111012153537 | DRF - Araraquara | 01490445 |
+| 021959922009060912150886 | DRF - Araraquara | 07671622 |
+| 025192417507070912151828 | DRF - Araraquara | 59318022 |
+| 025953241431051012156199 | DRF - Araraquara | 53041034 |
+| 029484410528050912153310 | DRF - Araraquara | 07142959 |
+| 029833784525021012151494 | DRF - Araraquara | 07142959 |
+| 030462175410060912156263 | DRF - Araraquara | 06251845 |
+| 035265491920040912159768 | DRF - Araraquara | 01989635 |
+| 038903883007080912156050 | DRF - Araraquara | 08182386 |
+| 041971988111090912158602 | DRF - Araraquara | 10704183 |
+| 056100863230090912152615 | DRF - Araraquara | 53041034 |
+| 057159622925040912154445 | DRF - Araraquara | 01989635 |
+| 059880364512111012155298 | DRF - Araraquara | 01490445 |
+| 061259384809110912155082 | DRF - Araraquara | 04792463 |
+| 063437254210060912157002 | DRF - Araraquara | 06251845 |
+| 064040337820040912158940 | DRF - Araraquara | 01989635 |
+| 066198263820031016159571 | DRF - Araraquara | 09468039 |
+| 068311789614100912150113 | DRF - Araraquara | 73005225 |
+| 069229046406070912152030 | DRF - Araraquara | 59318022 |
+| 071377306107080912155674 | DRF - Araraquara | 08182386 |
+| 081376973117080912153986 | DRF - Araraquara | 59318022 |
+| 084817378926081012150132 | DRF - Araraquara | 53041034 |
+| 089919027213091012159773 | DRF - Araraquara | 53041034 |
+| 090425810110060912153728 | DRF - Araraquara | 06251845 |
+| 094856902229120912150683 | DRF - Araraquara | 09224418 |
+| 095709544707080912154233 | DRF - Araraquara | 08182386 |
+| 103126904320040912158796 | DRF - Araraquara | 01989635 |
+| 112723069410060912156461 | DRF - Araraquara | 06251845 |
+| 113936832228050912150186 | DRF - Araraquara | 07142959 |
+| 117648995310060912153706 | DRF - Araraquara | 06251845 |
+| 117718773712081012157216 | DRF - Araraquara | 53041034 |
+| 120074715131031012154384 | DRF - Araraquara | 53041034 |
+| 123157633825040912156006 | DRF - Araraquara | 01989635 |
+| 123533165821021012150062 | DRF - Araraquara | 53041034 |
+| 123882724120040912152482 | DRF - Araraquara | 01989635 |
+| 127523766420040912159210 | DRF - Araraquara | 01989635 |
+| 130591904819100912157142 | DRF - Araraquara | 09468039 |
+| 132120112423031016155943 | DRF - Araraquara | 09468039 |
+| 134312306627091012157921 | DRF - Araraquara | 53041034 |
+| 137329205120040912151996 | DRF - Araraquara | 01989635 |
+| 139258127925021012154308 | DRF - Araraquara | 07142959 |
+| 147725650931070912158414 | DRF - Araraquara | 53041034 |
+| 151778316911090912153064 | DRF - Araraquara | 10704183 |
+| 154487494409110912156805 | DRF - Araraquara | 04792463 |
+| 159318044420040912155497 | DRF - Araraquara | 01989635 |
+| 161498996412111012153871 | DRF - Araraquara | 01490445 |
+| 168091608020040912154815 | DRF - Araraquara | 01989635 |
+| 169606362414100912154152 | DRF - Araraquara | 73005225 |
+| 172842406820040912150405 | DRF - Araraquara | 01989635 |
+| 177308462319100912151727 | DRF - Araraquara | 09468039 |
+| 179686742907080912158056 | DRF - Araraquara | 08182386 |
+| 184814082120040912152266 | DRF - Araraquara | 01989635 |
+| 190685489130100912153335 | DRF - Araraquara | 53041034 |
+| 191424786607080912153628 | DRF - Araraquara | 08182386 |
+| 197674994628050912151884 | DRF - Araraquara | 07142959 |
+| 198209009410060912150721 | DRF - Araraquara | 06251845 |
+| 201357404828050912154781 | DRF - Araraquara | 07142959 |
+| 206863918526081012155896 | DRF - Araraquara | 53041034 |
+| 212853845610060912155797 | DRF - Araraquara | 06251845 |
+| 214698718928050912155963 | DRF - Araraquara | 07142959 |
+| 218679743320040912155795 | DRF - Araraquara | 01989635 |
+| 221911732331120912150083 | DRF - Araraquara | 53041034 |
+| 225329762011090912150083 | DRF - Araraquara | 10704183 |
+| 227946674807080912154218 | DRF - Araraquara | 08182386 |
+| 229662250707080912157760 | DRF - Araraquara | 08182386 |
+| 230295976528050912151057 | DRF - Araraquara | 07142959 |
+| 232615584507080912156726 | DRF - Araraquara | 08182386 |
+| 238181126007070912153133 | DRF - Araraquara | 59318022 |
+| 250095158820040912157317 | DRF - Araraquara | 01989635 |
+| 252220288331071012154243 | DRF - Araraquara | 53041034 |
+| 254805576920040912151008 | DRF - Araraquara | 01989635 |
+| 258818658113091012150300 | DRF - Araraquara | 53041034 |
+| 259110549522100912158534 | DRF - Araraquara | 09468039 |
+| 276955172807080912150146 | DRF - Araraquara | 08182386 |
+| 281106799425040912150382 | DRF - Araraquara | 01989635 |
+| 283074913929091012158585 | DRF - Araraquara | 53041034 |
+| 288026883812110912159174 | DRF - Araraquara | 04792463 |
+| 290876801507080912157731 | DRF - Araraquara | 08182386 |
+| 294431810210060912159747 | DRF - Araraquara | 06251845 |
+| 296454951910060912159302 | DRF - Araraquara | 06251845 |
+| 310244793015090912156917 | DRF - Araraquara | 09468039 |
+| 312834507320040912152976 | DRF - Araraquara | 01989635 |
+| 313512357828050912150062 | DRF - Araraquara | 07142959 |
+| 318122338609021016157288 | DRF - Araraquara | 09468039 |
+| 319844103030110912156273 | DRF - Araraquara | 53041034 |
+| 323548626425021012153454 | DRF - Araraquara | 07142959 |
+| 327417394927091012151884 | DRF - Araraquara | 53041034 |
+| 333406400020040912157371 | DRF - Araraquara | 01989635 |
+| 334017720407080912155171 | DRF - Araraquara | 08182386 |
+| 334596760109110912150807 | DRF - Araraquara | 04792463 |
+| 335922217307080912151750 | DRF - Araraquara | 08182386 |
+| 338809392220040912153187 | DRF - Araraquara | 01989635 |
+| 341991159207080912150161 | DRF - Araraquara | 08182386 |
+| 342060010220040912158023 | DRF - Araraquara | 01989635 |
+| 343727961625040912157073 | DRF - Araraquara | 01989635 |
+| 346284777817080912159057 | DRF - Araraquara | 59318022 |
+| 349293942511090912155560 | DRF - Araraquara | 10704183 |
+| 355514518409110912150851 | DRF - Araraquara | 04792463 |
+| 356658268612111012153600 | DRF - Araraquara | 01490445 |
+| 357466571520031016156558 | DRF - Araraquara | 09468039 |
+| 360457228507080912157047 | DRF - Araraquara | 08182386 |
+| 362999611029091012157917 | DRF - Araraquara | 53041034 |
+| 369616097908060912157509 | DRF - Araraquara | 06251845 |
+| 376640850209110912150673 | DRF - Araraquara | 04792463 |
+| 381755614030041012155943 | DRF - Araraquara | 53041034 |
+| 387526521225021012155302 | DRF - Araraquara | 07142959 |
+| 390211401814100912150192 | DRF - Araraquara | 73005225 |
+| 393449069928050912158888 | DRF - Araraquara | 07142959 |
+| 415785589612111012152791 | DRF - Araraquara | 01490445 |
+| 421714159431080912151439 | DRF - Araraquara | 53041034 |
+| 428328397920031016150256 | DRF - Araraquara | 09468039 |
+| 428867248112111012150898 | DRF - Araraquara | 01490445 |
+| 428956088707080912159380 | DRF - Araraquara | 08182386 |

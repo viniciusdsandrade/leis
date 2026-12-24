@@ -41,4 +41,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Gestão</p></td><td><p>Portaria de habilitação/ qualificação</p></td><td><p>Valor mensal a ser suspenso a partir da publicação da Portaria</p></td><td><p></p><p>NUP-SEI</p></td></tr><tr><td><p>MG</p></td><td><p>Manhuaçu</p></td><td><p>313940</p></td><td><p></p><p>2785722</p><p></p></td><td><p>UPA 24h</p><p>Porte II</p></td><td><p>Municipal</p></td><td><p>nº 5/GM/MS</p><p>de 9 de janeiro de 2012.</p></td><td><p>R$ 175.000,00</p></td><td><p>25000.220738/2011-83</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | Gestão | Portaria de habilitação/ qualificação | Valor mensal a ser suspenso a partir da publicação da Portaria | NUP-SEI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Manhuaçu | 313940 | 2785722 | UPA 24h<br>Porte II | Municipal | nº 5/GM/MS<br>de 9 de janeiro de 2012. | R$ 175.000,00 | 25000.220738/2011-83 |

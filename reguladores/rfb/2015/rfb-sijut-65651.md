@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65651/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65651/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65651"
-sha256_texto: "4dd4695fb57aea1615ebf4994748e2428b0f25bafd6405416c99304e9bd28b1b"
+sha256_texto: "0dcb8fe68c22f07ec97fc525928c5007edc2db18e1196ef3f9a5e329c7a90a49"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 106, de 25 de junho de 2015
@@ -25,7 +25,9 @@ A DELEGADA ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro nos artigos 27, IV, 31 e 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TEMTUDO  			COMÉRCIO DE AUTO PEÇAS PARA VEÍCULOS LTDA -  			ME</p>  		</td>  		<td>  			<p>09.509.439/0001-19</p>  		</td>  		<td>  			<p>19515.720612/2015-35</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| TEMTUDO COMÉRCIO DE AUTO PEÇAS PARA VEÍCULOS LTDA - ME | 09.509.439/0001-19 | 19515.720612/2015-35 |
 
 **Art. 2º** A presente baixa de ofício baseia-se em informação do órgão de registro competente – Junta Comercial do Estado de São Paulo, no qual o contribuinte registrou o Distrato Social datado de 30/01/2014, conforme documento datado de 31/01/2014, protocolizado sob o nº 044.648/14-5.
 

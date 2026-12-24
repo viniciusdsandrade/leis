@@ -137,7 +137,13 @@ Mata de São João, BA, 16 de dezembro de 2005.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Quantidade de ECF em uso</p> </td> <td> <p>Valor do Crédito Outorgado por equipamento</p> </td> <td> <p>Número de Parcelas Mensais para Apropriação</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>R$ 80,00</p> </td> <td> <p>1</p> </td> </tr><tr><td> <p>2 a 7</p> </td> <td> <p>R$ 75,00</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p>8 a 13</p> </td> <td> <p>R$ 70,00</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p>14 a 19</p> </td> <td> <p>R$ 65,00</p> </td> <td> <p>3</p> </td> </tr><tr><td> <p>Mais de 20</p> </td> <td> <p>R$ 60,00</p> </td> <td> <p>3</p> </td> </tr></tbody></table>
+| Quantidade de ECF em uso | Valor do Crédito Outorgado por equipamento | Número de Parcelas Mensais para Apropriação |
+| --- | --- | --- |
+| 1 | R$ 80,00 | 1 |
+| 2 a 7 | R$ 75,00 | 2 |
+| 8 a 13 | R$ 70,00 | 2 |
+| 14 a 19 | R$ 65,00 | 3 |
+| Mais de 20 | R$ 60,00 | 3 |
 
 Observações:
 

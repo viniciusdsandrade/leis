@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68859/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68859/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68859"
-sha256_texto: "fd91e91052c5d1f3c3c36a217390d825b405d452b5663766224f9e673be36a3c"
+sha256_texto: "6850a3bae2e3d1f7a40a7f22b4bb2e9a4e9b4568e8648bd467dc2ec09d472bf7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 12, de 23 de outubro de 2015
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso da compe
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>e-Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>002.561.790-77</p>  		</td>  		<td>  			<p>MARIELE  			CADONÁ</p>  		</td>  		<td>  			<p>10916.720016/2015-68</p>  		</td>  	</tr>  </table>
+| CPF | Nome | e-Processo |
+| --- | --- | --- |
+| 002.561.790-77 | MARIELE CADONÁ | 10916.720016/2015-68 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -39,4 +39,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td><td><p>Estabelecimento</p></td><td><p>Nº proposta SAIPS</p></td><td><p>Valor</p><p>(parcela única)</p></td></tr><tr><td><p>AL</p></td><td><p>São Miguel dos Campos</p></td><td><p>270860</p></td><td><p>Municipal</p></td><td><p>Unidade de Acolhimento Adulto</p></td><td><p>101466</p></td><td><p>R$ 70.000,00</p></td></tr><tr><td><p>AL</p></td><td><p>São Miguel dos Campos</p></td><td><p>270860</p></td><td><p>Municipal</p></td><td><p>Unidade de Acolhimento Adulto</p></td><td><p>101468</p></td><td><p>R$ 70.000,00</p></td></tr></table>
+| UF | Município | IBGE | Gestão | Estabelecimento | Nº proposta SAIPS | Valor<br>(parcela única) |
+| --- | --- | --- | --- | --- | --- | --- |
+| AL | São Miguel dos Campos | 270860 | Municipal | Unidade de Acolhimento Adulto | 101466 | R$ 70.000,00 |
+| AL | São Miguel dos Campos | 270860 | Municipal | Unidade de Acolhimento Adulto | 101468 | R$ 70.000,00 |

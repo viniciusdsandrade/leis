@@ -37,7 +37,11 @@ Considerando a documentação apresentada pelo Município de Foz do Iguaçu/PR n
 
 **Art. 1º** Ficam habilitados leitos da Unidade de Terapia Intensiva - UTI Adulto Tipo II, do estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>PR</p></td><td><p>410830</p></td><td><p>FOZ DO IGUAÇU</p></td><td><p>HOSPITAL MUNICIPAL PADRE GERMANO LAUCK</p></td><td><p>5061989</p></td><td><p>MUNICIPAL</p></td><td><p>102101</p></td><td><p>UTI ADULTO TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>10</p></td><td><p>30</p></td><td><p>2.628.000,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>-</p></td><td><p>9</p></td><td></td><td><p>1.258.076,16</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3.886.076,16</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 410830 | FOZ DO IGUAÇU | HOSPITAL MUNICIPAL PADRE GERMANO LAUCK | 5061989 | MUNICIPAL | 102101 | UTI ADULTO TIPO II | 26.01 - UTI II ADULTO | 82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA | 10 | 30 | 2.628.000,00 |
+|  |  |  |  |  |  |  |  | 26.01 - UTI II ADULTO | - | 9 |  | 1.258.076,16 |
+| TOTAL | 3.886.076,16 |  |  |  |  |  |  |  |  |  |  |  |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde - SAES/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

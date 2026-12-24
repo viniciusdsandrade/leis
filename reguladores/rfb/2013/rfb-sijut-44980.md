@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44980/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44980/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44980"
-sha256_texto: "21104a5bfc879ade8eeccd7d40d5adb8e75ace0bbe0d1985dbea905bb30f7c96"
+sha256_texto: "87a85f9915375c97238687c2bffb5b4c4adc17b50621133bf2450f6bb9e8eda7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 114, de 10 de julho de 2013
@@ -25,6 +25,12 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribui
 
 Art. Único. Tornar canceladas as inscrições no CPF de números abaixo indicados, por decisão administrativa.
 
-<table>   <tr>    <td>    <p>CPF CANCELADO </p>    </td>    <td>    <p>CONTRIBUINTE </p>    </td>   </tr>   <tr>    <td>    <p>068.950.424-15 </p>    </td>    <td>    <p>ADACI VICTOR DE SANTANA </p>    </td>   </tr>   <tr>    <td>    <p>397.452.444-49 </p>    </td>    <td>    <p>ADAI MARIA DOS SANTOS </p>    </td>   </tr>   <tr>    <td>    <p>031.395.914-54 </p>    </td>    <td>    <p>ADAILTON MARCELO DA SILVA </p>    </td>   </tr>   <tr>    <td>    <p>881.515.574-00 </p>    </td>    <td>    <p>ADAIR RAIMUNDO FERREIRA </p>    </td>   </tr>   <tr>    <td>    <p>371.483.384-68 </p>    </td>    <td>    <p>ADALBERTO BEZERRA DA SILVA </p>    </td>   </tr>  </table>
+| CPF CANCELADO | CONTRIBUINTE |
+| --- | --- |
+| 068.950.424-15 | ADACI VICTOR DE SANTANA |
+| 397.452.444-49 | ADAI MARIA DOS SANTOS |
+| 031.395.914-54 | ADAILTON MARCELO DA SILVA |
+| 881.515.574-00 | ADAIR RAIMUNDO FERREIRA |
+| 371.483.384-68 | ADALBERTO BEZERRA DA SILVA |
 
 PAULO JOSÉ ANTUNES DE LIRA

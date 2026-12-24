@@ -143,11 +143,28 @@ XII - Manter conhecimento atualizado sobre normas relacionadas à sua área de a
 
 ESTRUTURA DOS CARGOS EM COMISSÃO (LIVRE PROVIMENTO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão Superior</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidência</p></td>      <td rowspan="1" colspan="1"><p>Procurador-Chefe</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidência</p></td>      <td rowspan="1" colspan="1"><p>Controlador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Gerente de Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Gerente de Comunicação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Assessor Jurídico-Financeiro</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenador Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Gerente de Administração e RH</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>    </tbody>   </table>
+| Órgão Superior | Cargo | Quantidade |
+| --- | --- | --- |
+| Presidência | Procurador-Chefe | 1 |
+| Presidência | Controlador | 1 |
+| Diretoria | Gerente de Tecnologia da Informação | 1 |
+| Diretoria | Gerente de Comunicação | 1 |
+| Diretoria | Assessor Jurídico-Financeiro | 1 |
+| Diretoria | Coordenador Geral | 1 |
+| Diretoria | Gerente de Administração e RH | 1 |
+|  | TOTAL | 7 |
 
 ESTRUTURA DOS CARGOS DE CONFIANÇA (PROVIMENTO EFETIVO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão Superior</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Processo</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Contador</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Atendimento</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Crédito e Cobrança</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Gestão de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação DEFIS</p></td>      <td rowspan="1" colspan="1"><p>Supervisor de Fiscalização</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>    </tbody>   </table>
+| Órgão Superior | Cargo | Quantidade |
+| --- | --- | --- |
+| Diretoria | Coordenador de Processo | 1 |
+| Diretoria | Contador | 1 |
+| Diretoria | Coordenador de Atendimento | 1 |
+| Diretoria | Coordenador de Crédito e Cobrança | 1 |
+| Diretoria | Coordenador de Gestão de Pessoas | 1 |
+| Coordenação DEFIS | Supervisor de Fiscalização | 2 |
+|  | TOTAL | 7 |
 
 **Art. 2º** - Essa Resolução entra em vigor na data da sua publicação no Diário Oficial da União.
 

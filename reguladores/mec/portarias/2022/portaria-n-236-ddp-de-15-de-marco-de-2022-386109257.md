@@ -29,7 +29,10 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>SIMONE FARIAS ANTUNEZ REIS</p></td>      <td rowspan="1" colspan="1"><p>8,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>BIANCA DEL PONTE DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>7,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | SIMONE FARIAS ANTUNEZ REIS | 8,08 |
+| 2º | BIANCA DEL PONTE DA SILVA | 7,60 |
 
 Lista de Pessoas com Deficiência:
 

@@ -21,7 +21,11 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Unidades</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Datas</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porto Alegre / RS</p></td>      <td rowspan="1" colspan="1"><p>14 a 18 de novembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande / RS</p></td>      <td rowspan="1" colspan="1"><p>21 e 22 de novembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pelotas / RS</p></td>      <td rowspan="1" colspan="1"><p>23 a 25 de novembro de 2022</p></td>     </tr>    </tbody>   </table>
+| **Unidades** | **Datas** |
+| --- | --- |
+| Porto Alegre / RS | 14 a 18 de novembro de 2022 |
+| Rio Grande / RS | 21 e 22 de novembro de 2022 |
+| Pelotas / RS | 23 a 25 de novembro de 2022 |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art.1º** - Certificar que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo 01420.011208/2013-07:
 
-<table><tr></tr><tr><td><p>COMUNIDADE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTADO</p></td></tr><tr><td><p>AREIAS PEQUENAS</p></td><td><p>ARAQUARI</p></td><td><p>SC</p></td></tr></table>
+| COMUNIDADE | MUNICÍPIO | ESTADO |
+| --- | --- | --- |
+| AREIAS PEQUENAS | ARAQUARI | SC |
 
 **Art.2º** Autorizar o registro da presente certificação no Livro de Cadastro Geral nº 020, sob o nº 2.781, às fls. 004.
 

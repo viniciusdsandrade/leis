@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43305/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43305/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43305"
-sha256_texto: "8114c9019a2792630192ac32e4f41c2053a4098976bb39592d2db0c406f127ba"
+sha256_texto: "796d761de15eefa8fafad702b2643e7d370628bbe3198352fbedbfeb43eed2dd"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/SHA nº 2, de 20 de junho de 2013
@@ -25,7 +25,9 @@ O INSPETOR DA RECEITA FEDERAL DO BRASIL EM SANTA HELENA/PR, no uso da competênc
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>067.888.729-29 </p>    </td>    <td>    <p>PABLO RENAN SEBBENN </p>    </td>    <td>    <p>10955.720052/2013-01 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 067.888.729-29 | PABLO RENAN SEBBENN | 10955.720052/2013-01 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

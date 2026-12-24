@@ -33,4 +33,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Babaçulândia</p></td>      <td rowspan="1" colspan="1"><p>1703008</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE |
+| --- | --- | --- |
+| TO | Babaçulândia | 1703008 |

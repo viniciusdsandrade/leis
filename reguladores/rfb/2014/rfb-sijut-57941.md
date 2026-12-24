@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57941/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57941/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57941"
-sha256_texto: "dee98e34665bd07e719311249792795a3d4a1576fe5d38e7606dd863a87af20b"
+sha256_texto: "0f09c06bad5637ed4ab871757a25ab7cebc214c3c4446ca16f93ab41ed9013cd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 259, de 4 de novembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL EM RECIFE/PE, no uso das atribuições que
 
 Art. Único. Tornar cancelada a inscrição no CPF de número abaixo indicado, por determinação judicial.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF  			CANCELADO</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>962.597.604-34</p>  		</td>  		<td>  			<p>MARIA  			ANTONIA DA SILVA</p>  		</td>  	</tr>  </table>
+| CPF CANCELADO | CONTRIBUINTE |
+| --- | --- |
+| 962.597.604-34 | MARIA ANTONIA DA SILVA |
 
 EMÍLIO GERMANI JUNIOR

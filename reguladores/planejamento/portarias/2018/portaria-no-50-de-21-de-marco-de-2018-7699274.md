@@ -33,4 +33,16 @@ AMPLIAÇÃO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Demais</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Outras</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>24000</p></td><td><p>Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.350.000</p></td><td><p>1.350.000</p></td></tr><tr><td><p>26000</p></td><td><p>Ministério da Educação</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>25.600.000</p></td><td><p>25.600.000</p></td></tr><tr><td><p>30000</p></td><td><p>Ministério da Justiça e Segurança Pública</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>12.470.000</p></td><td><p>12.470.000</p></td></tr><tr><td><p>36000</p></td><td><p>Ministério da Saúde</p></td><td><p>1.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>104.300.000</p></td><td><p>105.300.000</p></td></tr><tr><td><p>40000</p></td><td><p>Ministério do Trabalho</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>200.000</p></td><td><p>200.000</p></td></tr><tr><td><p>51000</p></td><td><p>Ministério do Esporte</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>35.760.000</p></td><td><p>35.760.000</p></td></tr><tr><td><p>54000</p></td><td><p>Ministério do Turismo</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>60.300.000</p></td><td><p>60.300.000</p></td></tr><tr><td><p>56000</p></td><td><p>Ministério das Cidades</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>178.050.000</p></td><td><p>178.050.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>1.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>418.030.000</p></td><td><p>419.030.000</p></td></tr></table>
+| Órgão | Demais |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Outras | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 24000 | Ministério da Ciência, Tecnologia, Inovações e Comunicações | 0 | 0 | 0 | 1.350.000 | 1.350.000 |
+| 26000 | Ministério da Educação | 0 | 0 | 0 | 25.600.000 | 25.600.000 |
+| 30000 | Ministério da Justiça e Segurança Pública | 0 | 0 | 0 | 12.470.000 | 12.470.000 |
+| 36000 | Ministério da Saúde | 1.000.000 | 0 | 0 | 104.300.000 | 105.300.000 |
+| 40000 | Ministério do Trabalho | 0 | 0 | 0 | 200.000 | 200.000 |
+| 51000 | Ministério do Esporte | 0 | 0 | 0 | 35.760.000 | 35.760.000 |
+| 54000 | Ministério do Turismo | 0 | 0 | 0 | 60.300.000 | 60.300.000 |
+| 56000 | Ministério das Cidades | 0 | 0 | 0 | 178.050.000 | 178.050.000 |
+|  | TOTAL | 1.000.000 | 0 | 0 | 418.030.000 | 419.030.000 |

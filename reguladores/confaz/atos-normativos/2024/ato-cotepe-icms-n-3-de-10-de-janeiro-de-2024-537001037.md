@@ -29,7 +29,12 @@ I - o item 3 ao campo referente ao Estado de Mato Grosso do Sul:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>MATO GROSSO DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/</p><p>OPERAÇÕES</p><p>INTERNAS</p></td>      <td rowspan="1" colspan="1"><p>29.316.596/0002-04</p></td>      <td rowspan="1" colspan="1"><p>28.452.997-4</p></td>      <td rowspan="1" colspan="1"><p>INPASA AGROINDUSTRIAL S/A</p></td>      <td rowspan="1" colspan="1"><p>26.12.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">MATO GROSSO DO SUL</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>3</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/<br>OPERAÇÕES<br>INTERNAS</td><td>29.316.596/0002-04</td><td>28.452.997-4</td><td>INPASA AGROINDUSTRIAL S/A</td><td>26.12.2023</td></tr>
+</table>
 
 ";
 
@@ -37,7 +42,13 @@ II - os itens 37 e 38 ao campo referente ao Estado do Paraná:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>PARANÁ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/</p><p>OPERAÇÕES</p><p>INTERNAS</p></td>      <td rowspan="1" colspan="1"><p>45.335.934/0008-99</p></td>      <td rowspan="1" colspan="1"><p>91039701-02</p></td>      <td rowspan="1" colspan="1"><p>ECE S/A</p></td>      <td rowspan="1" colspan="1"><p>1º.01.2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/</p><p>OPERAÇÕES</p><p>INTERNAS</p></td>      <td rowspan="1" colspan="1"><p>45.335.934/0005-46</p></td>      <td rowspan="1" colspan="1"><p>91038162-86</p></td>      <td rowspan="1" colspan="1"><p>ECE S/A</p></td>      <td rowspan="1" colspan="1"><p>1º.01.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">PARANÁ</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>37</td><td>PR</td><td>EAC</td><td>IMPORTAÇÃO/<br>OPERAÇÕES<br>INTERNAS</td><td>45.335.934/0008-99</td><td>91039701-02</td><td>ECE S/A</td><td>1º.01.2024</td></tr>
+<tr><td>38</td><td>PR</td><td>EAC</td><td>IMPORTAÇÃO/<br>OPERAÇÕES<br>INTERNAS</td><td>45.335.934/0005-46</td><td>91038162-86</td><td>ECE S/A</td><td>1º.01.2024</td></tr>
+</table>
 
 ".
 

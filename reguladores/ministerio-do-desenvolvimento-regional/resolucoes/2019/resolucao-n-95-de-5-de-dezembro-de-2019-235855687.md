@@ -25,7 +25,12 @@ O PRESIDENTE DO CONSELHO DELIBERATIVO DO DESENVOLVIMENTO DO CENTRO-OESTE (CONDEL
 
 **Art. 2º** Estabelecer que as reuniões ocorrerão às segundas-feiras, nas datas previstas na tabela abaixo:
 
-<table><tr></tr><tr><td><p>Reunião</p></td><td><p>Data</p></td><td><p>Dia</p></td><td><p>Local/ UF</p></td></tr><tr><td><p>14ª Reunião Ordinária</p></td><td><p>16/03/2020</p></td><td><p>Segunda-Feira</p></td><td><p>Brasília (DF)</p></td></tr><tr><td><p>15ª Reunião Ordinária</p></td><td><p>15/06/2020</p></td><td><p>Segunda-Feira</p></td><td><p>Brasília (DF)</p></td></tr><tr><td><p>16ª Reunião Ordinária</p></td><td><p>14/09/2020</p></td><td><p>Segunda-Feira</p></td><td><p>Brasília (DF)</p></td></tr><tr><td><p>17ª Reunião Ordinária</p></td><td><p>07/12/2020</p></td><td><p>Segunda-Feira</p></td><td><p>Brasília (DF)</p></td></tr></table>
+| Reunião | Data | Dia | Local/ UF |
+| --- | --- | --- | --- |
+| 14ª Reunião Ordinária | 16/03/2020 | Segunda-Feira | Brasília (DF) |
+| 15ª Reunião Ordinária | 15/06/2020 | Segunda-Feira | Brasília (DF) |
+| 16ª Reunião Ordinária | 14/09/2020 | Segunda-Feira | Brasília (DF) |
+| 17ª Reunião Ordinária | 07/12/2020 | Segunda-Feira | Brasília (DF) |
 
 **Art. 3º** Ocorrendo problemas de natureza operacional ou legal, impeditivos do cumprimento do calendário anual fixado, ficará a Secretaria-Executiva autorizada a suspender, antecipar ou adiar as reuniões programadas, cientificando os Conselheiros, conforme o § 4° do art. 18 do Regimento Interno.
 

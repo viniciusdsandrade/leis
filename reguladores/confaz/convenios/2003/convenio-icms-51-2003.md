@@ -29,13 +29,20 @@ CONVÊNIO
 
 Os itens 4 e 76 do Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passam a vigorar com a seguinte redação:
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      4     </p>    </td>    <td>               <p>      TELEMAR NORTE LESTE S/A     </p>    </td>    <td>               <p>      Rio de Janeiro-RJ     </p>    </td>    <td>               <p>      Todo Território Nacional     </p>    </td>   </tr><tr><td>               <p>      76     </p>    </td>    <td>               <p>      TNL PCS S/A     </p>    </td>    <td>               <p>      Rio de Janeiro-RJ     </p>    </td>    <td>               <p>      Todo Território Nacional     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 4 | TELEMAR NORTE LESTE S/A | Rio de Janeiro-RJ | Todo Território Nacional |
+| 76 | TNL PCS S/A | Rio de Janeiro-RJ | Todo Território Nacional |
 
 **Cláusula segunda**
 
 O Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998, passa a vigorar acrescido dos itens 82, 83 e 84 com a seguinte redação:
 
-<table><tr><td>               <p>      Item     </p>    </td>    <td>               <p>      Empresa     </p>    </td>    <td>               <p>      Sede     </p>    </td>    <td>               <p>      Área de Atuação     </p>    </td>   </tr><tr><td>               <p>      82     </p>    </td>    <td>               <p>      AEROTECH TELECOMUNICAÇÕES LTDA.     </p>    </td>    <td>               <p>      São Paulo – SP     </p>    </td>    <td>               <p>      SP, RJ, MG, PR, RS, DF e GO.     </p>    </td>   </tr><tr><td>               <p>      83     </p>    </td>    <td>               <p>      TELEMAIS S/A     </p>    </td>    <td>               <p>      Rio de Janeiro - RJ     </p>    </td>    <td>               <p>      RS     </p>    </td>   </tr><tr><td>               <p>      84     </p>    </td>    <td>               <p>      ALBRA TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>               <p>      Rio de Janeiro - RJ     </p>    </td>    <td>               <p>      PR e SC     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 82 | AEROTECH TELECOMUNICAÇÕES LTDA. | São Paulo – SP | SP, RJ, MG, PR, RS, DF e GO. |
+| 83 | TELEMAIS S/A | Rio de Janeiro - RJ | RS |
+| 84 | ALBRA TELECOMUNICAÇÕES LTDA | Rio de Janeiro - RJ | PR e SC |
 
 **Cláusula terceira**
 

@@ -325,7 +325,14 @@ Esplanada dos Ministérios, Bloco J, térreo. Brasília - DF, CEP 70053-900
 
 **§ 8º** As cotas tarifárias de exportação do produto e as respectivas preferências são as seguintes:
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Cota</p></td><td><p>Preferência tarifária</p></td></tr><tr><td><p>01/01/2013 - 31/12/2013</p></td><td><p>391 toneladas</p></td><td><p>67%</p></td></tr><tr><td><p>01/01/2014 - 31/12/2014</p></td><td><p>403 toneladas</p></td><td><p>73%</p></td></tr><tr><td><p>01/01/2015 - 31/12/2015</p></td><td><p>415 toneladas</p></td><td><p>80%</p></td></tr><tr><td><p>01/01/2016 - 31/12/2016</p></td><td><p>428 toneladas</p></td><td><p>87%</p></td></tr><tr><td><p>01/01/2017 - 31/12/2017</p></td><td><p>441 toneladas</p></td><td><p>93%</p></td></tr><tr><td><p>01/01/2018 - 31/12/2018</p></td><td><p>454 toneladas</p></td><td><p>100%</p></td></tr></table>
+| Período | Cota | Preferência tarifária |
+| --- | --- | --- |
+| 01/01/2013 - 31/12/2013 | 391 toneladas | 67% |
+| 01/01/2014 - 31/12/2014 | 403 toneladas | 73% |
+| 01/01/2015 - 31/12/2015 | 415 toneladas | 80% |
+| 01/01/2016 - 31/12/2016 | 428 toneladas | 87% |
+| 01/01/2017 - 31/12/2017 | 441 toneladas | 93% |
+| 01/01/2018 - 31/12/2018 | 454 toneladas | 100% |
 
 ##### Seção IV — Capítulo 16 - Outras Preparações de Carnes de Aves
 
@@ -347,7 +354,12 @@ Esplanada dos Ministérios, Bloco J, térreo. Brasília - DF, CEP 70053-900
 
 **Art. 11.** A distribuição da cota tarifária anual de exportação de produtos elencados acima para países da União Europeia ao amparo do Regulamento da Comissão Europeia nº 616/2007, de 4 de junho de 2007, se dará conforme a tabela abaixo e a exportação ficará sujeita aos mesmos procedimentos de distribuição de certificados de origem para os bens referidos no artigo 8º deste Anexo.
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>COTA (TONELADAS)</p></td></tr><tr><td><p>1602.32.10</p></td><td><p>15.800</p></td></tr><tr><td><p>1602.32.20</p></td><td><p>79.477</p></td></tr><tr><td><p>1602.32.30</p></td><td><p>62.905</p></td></tr><tr><td><p>1602.32.90</p></td><td><p>295</p></td></tr></table>
+| NCM | COTA (TONELADAS) |
+| --- | --- |
+| 1602.32.10 | 15.800 |
+| 1602.32.20 | 79.477 |
+| 1602.32.30 | 62.905 |
+| 1602.32.90 | 295 |
 
 **§ 1º** Para fins de cálculo da cota-performance, será considerada a exportação para a União Europeia do subitem da NCM do produto a ser exportado no período de 36 (trinta e seis) meses anteriores ao início de cada ano-cota (1º de julho).
 
@@ -409,7 +421,15 @@ IV - 35% (trinta e cinco por cento), equivalentes a US$ 417.640.000,00 (quatroce
 
 **§ 3º** A parcela da cota a que se referem os incisos II, III e IV do Caput deste artigo será distribuída conforme a tabela abaixo.
 
-<table><tr></tr><tr><td><p>Empresas</p></td><td><p>Total US$</p></td></tr><tr><td><p>FCA FIAT CHRYSLER AUTOMÓVEIS BRASIL LTDA</p></td><td><p>269.871.000,00</p></td></tr><tr><td><p>GENERAL MOTORS DO BRASIL LTDA</p></td><td><p>235.580.000,00</p></td></tr><tr><td><p>MAN LATIN AMÉRICA INDÚSTRIA E COMÉRCIO DE VEÍCULOS LTDA</p></td><td><p>45.718.000,00</p></td></tr><tr><td><p>NISSAN DO BRASIL AUTOMÓVEIS LTDA</p></td><td><p>65.393.000,00</p></td></tr><tr><td><p>RENAULT DO BRASIL S.A</p></td><td><p>115.701.000,00</p></td></tr><tr><td><p>VOLKSWAGEN DO BRASIL INDÚSTRIA DE VEÍCULOS AUTOMOTORES LTDA</p></td><td><p>341.669.000,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>1.073.932.000,00</p></td></tr></table>
+| Empresas | Total US$ |
+| --- | --- |
+| FCA FIAT CHRYSLER AUTOMÓVEIS BRASIL LTDA | 269.871.000,00 |
+| GENERAL MOTORS DO BRASIL LTDA | 235.580.000,00 |
+| MAN LATIN AMÉRICA INDÚSTRIA E COMÉRCIO DE VEÍCULOS LTDA | 45.718.000,00 |
+| NISSAN DO BRASIL AUTOMÓVEIS LTDA | 65.393.000,00 |
+| RENAULT DO BRASIL S.A | 115.701.000,00 |
+| VOLKSWAGEN DO BRASIL INDÚSTRIA DE VEÍCULOS AUTOMOTORES LTDA | 341.669.000,00 |
+| Total Geral | 1.073.932.000,00 |
 
 **§ 4º** Serão redistribuídos para a reserva técnica, nos dias 4 de setembro de 2018 e 10 de janeiro de 2019, os saldos de cota para os quais não houver intenção de utilização por parte das empresas contempladas, bem como os saldos de cota das empresas que não se manifestarem na forma prevista no §5º.
 
@@ -441,7 +461,19 @@ IV - Após a divisão prevista no inciso III, caso seja necessário, serão prom
 
 **§ 1º** As cotas atribuídas a cada empresa, conforme procedimentos descritos nos incisos II, III e IV, encontram-se consignadas, por VCR, na tabela abaixo.
 
-<table><tr></tr><tr><td><p>Empresas</p></td><td><p>Total Unidades</p><p>VCR = 50%</p></td><td><p>Total Unidades</p><p>VCR = 35%</p></td></tr><tr><td><p>VOLKSWAGEN DO BRASIL INDÚSTRIA DE VEÍCULOS AUTOMOTORES LTDA</p></td><td><p>5.424</p></td><td><p>-</p></td></tr><tr><td><p>FORD MOTOR COMPANY BRASIL LTDA</p></td><td><p>-</p></td><td><p>3.237</p></td></tr><tr><td><p>GENERAL MOTORS DO BRASIL LTDA</p></td><td><p>4.190</p></td><td><p>-</p></td></tr><tr><td><p>RENAULT DO BRASIL S.A</p></td><td><p>2.545</p></td><td><p>115</p></td></tr><tr><td><p>FCA FIAT CHRYSLER AUTOMÓVEIS BRASIL LTDA</p></td><td><p>2.305</p></td><td><p>690</p></td></tr><tr><td><p>HONDA AUTOMOVEIS DO BRASIL LTDA</p></td><td><p>1.201</p></td><td><p>-</p></td></tr><tr><td><p>TOYOTA DO BRASIL LTDA</p></td><td><p>1.603</p></td><td><p>-</p></td></tr><tr><td><p>CNH INDUSTRIAL BRASIL LTDA.</p></td><td><p>496</p></td><td><p>-</p></td></tr><tr><td><p>PEUGEOT-CITROËN DO BRASIL AUTOMÓVEIS LTDA</p></td><td><p>759</p></td><td><p>-</p></td></tr><tr><td><p>NISSAN DO BRASIL AUTOMÓVEIS LTDA</p></td><td><p>477</p></td><td><p>272</p></td></tr><tr><td><p>JAGUAR LAND ROVER AMÉRICA LATINA E CARIBE</p></td><td><p>-</p></td><td><p>436</p></td></tr></table>
+| Empresas | Total Unidades<br>VCR = 50% | Total Unidades<br>VCR = 35% |
+| --- | --- | --- |
+| VOLKSWAGEN DO BRASIL INDÚSTRIA DE VEÍCULOS AUTOMOTORES LTDA | 5.424 | - |
+| FORD MOTOR COMPANY BRASIL LTDA | - | 3.237 |
+| GENERAL MOTORS DO BRASIL LTDA | 4.190 | - |
+| RENAULT DO BRASIL S.A | 2.545 | 115 |
+| FCA FIAT CHRYSLER AUTOMÓVEIS BRASIL LTDA | 2.305 | 690 |
+| HONDA AUTOMOVEIS DO BRASIL LTDA | 1.201 | - |
+| TOYOTA DO BRASIL LTDA | 1.603 | - |
+| CNH INDUSTRIAL BRASIL LTDA. | 496 | - |
+| PEUGEOT-CITROËN DO BRASIL AUTOMÓVEIS LTDA | 759 | - |
+| NISSAN DO BRASIL AUTOMÓVEIS LTDA | 477 | 272 |
+| JAGUAR LAND ROVER AMÉRICA LATINA E CARIBE | - | 436 |
 
 **§ 2º** A reserva técnica a que se refere o inciso I do caput será distribuída a novos exportadores não contemplados nos demais incisos ou às empresas contempladas, desde que tenham encerrado a parcela a elas originalmente consignada, e será distribuída por ordem de apresentação dos pedidos, conforme estabelecido no §3º.
 

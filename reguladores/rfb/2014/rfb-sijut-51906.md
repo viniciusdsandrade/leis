@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51906/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51906/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51906"
-sha256_texto: "cfbcc1d253d15d75d8436ea1963e450e22b6c8d477994ac7d18db84a3a3ae1c4"
+sha256_texto: "7dd1336779955fd59c0ffbc60d4df515252670f01da67397e4ee8276bc4c33be"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 4, de 22 de abril de 2014
@@ -43,4 +43,51 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.138.907/0001-11</p>    </td>    <td>    <p>ITAPEMA CORRETORA DE SEGUROS LTDA - EP</p>    </td>   </tr>   <tr>    <td>    <p>00.397.911/0001-02</p>    </td>    <td>    <p>RAM EMPREENDIMENTOS E PARTICIPAÇÕES</p>    </td>   </tr>   <tr>    <td>    <p>01.198.897/0001-72</p>    </td>    <td>    <p>FERNANDO GOLOMBIESKI - EPP</p>    </td>   </tr>   <tr>    <td>    <p>01.267.730/0001-16</p>    </td>    <td>    <p>FREEPOINT – IMPORTAÇÃO LTDA - EPP</p>    </td>   </tr>   <tr>    <td>    <p>01.550.875/0001- 20</p>    </td>    <td>    <p>FERRAGEM MASERA LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>01.814.989/0001-30</p>    </td>    <td>    <p>PM COMUNICAÇÃO LTDA</p>    </td>   </tr>   <tr>    <td>    <p>03.094.114/0001-36</p>    </td>    <td>    <p>VITORIA PROVEDORA LOGISTICA LTDA</p>    </td>   </tr>   <tr>    <td>    <p>03.579.468/0001-70</p>    </td>    <td>    <p>ATN TELECOM INDUSTRIA E COMERCIO LTDA</p>    </td>   </tr>   <tr>    <td>    <p>05.730.939/0001-25</p>    </td>    <td>    <p>AL – FESTAS E LOCAÇÕES LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>68.762.509/0001-05</p>    </td>    <td>    <p>CR CORRETORA DE SEGUROS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>73.496.051/0001-20</p>    </td>    <td>    <p>DJ ALUGUEL DE COMPUTADORES LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>87.038.022/0001-29</p>    </td>    <td>    <p>ARFORM PLASTICOS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>87.569.125/0001-15</p>    </td>    <td>    <p>MULTIQUIMICA TRADE REPRESENTAÇÕES E C</p>    </td>   </tr>   <tr>    <td>    <p>88.461.868/0001-30</p>    </td>    <td>    <p>TEKKI EXPOSITORES INDUSTRIA E COMERCIO </p>    </td>   </tr>   <tr>    <td>    <p>89.952.626/0001-01</p>    </td>    <td>    <p>BERTI &amp; CIA LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>90.385.980/0001-80</p>    </td>    <td>    <p>SARDE COM DE CONFECÇÕES LTDA - EP</p>    </td>   </tr>   <tr>    <td>    <p>90.425.281/0001-17</p>    </td>    <td>    <p>DESPORT     EXPORTAÇÃO LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>90.831.223/0001-93</p>    </td>    <td>    <p>GIRLENE MACHADO SALOMON - ME</p>    </td>   </tr>   <tr>    <td>    <p>90.848.342/0001-59</p>    </td>    <td>    <p>COMERCIAL AUTOCOR LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>90.885.294/0001-79</p>    </td>    <td>    <p>LANCHERIA DEMARI LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>90.987.652/0001-54</p>    </td>    <td>    <p>FH – INDUSTRIA DE MOVEIS E ESQUADRIAS LTDA</p>    </td>   </tr>   <tr>    <td>    <p>91.307.314/0001-97</p>    </td>    <td>    <p>A BRUXA - COMERCIO DE PERF. E COSMETICOS</p>    </td>   </tr>   <tr>    <td>    <p>91.627.117/0001-55</p>    </td>    <td>    <p>DELMAQ - MAQUINAS E ACESSORIOS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>91.697.581/0001-18</p>    </td>    <td>    <p>CCM CLINICA CIRURGICA SOCIEDADE SIMPLES</p>    </td>   </tr>   <tr>    <td>    <p>91.731.687/0001-90</p>    </td>    <td>    <p>PAULINO SILVEIRA DE OLIVEIRA - ME </p>    </td>   </tr>   <tr>    <td>    <p>91.838.847/0001-03</p>    </td>    <td>    <p>A R CARDOSO - EPP</p>    </td>   </tr>   <tr>    <td>    <p>92.080.647/0001-99</p>    </td>    <td>    <p>CENTER NATAÇÃO LAZER E EXERCÍCIOS DIA</p>    </td>   </tr>   <tr>    <td>    <p>92.325.794/0001-81</p>    </td>    <td>    <p>PROJETO ESCOLA DE 1 GRAU INCOMPLETO LTDA</p>    </td>   </tr>   <tr>    <td>    <p>92.329.382/0001-10</p>    </td>    <td>    <p>INFOCOM NETWORK SERVIÇOS DE INFORMATICA</p>    </td>   </tr>   <tr>    <td>    <p>92.680.875/0001-08</p>    </td>    <td>    <p>PERCI M SILVA CIA LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>92.798.214/0001-73</p>    </td>    <td>    <p>AMARILDO BOFF MAGNUS - ME</p>    </td>   </tr>   <tr>    <td>    <p>92.932.938/0001-68</p>    </td>    <td>    <p>COPAGA CONSTRUTORA E PAVIMENTADORA GAU</p>    </td>   </tr>   <tr>    <td>    <p>93.168.409/0001-00</p>    </td>    <td>    <p>GEESDORF INDUSTRIA E COM DE PLASTICOS</p>    </td>   </tr>   <tr>    <td>    <p>93.580.843/0001-95</p>    </td>    <td>    <p>BS -     MAQUINAS E  EQUIP. DE    SOLDA  LTDA</p>    </td>   </tr>   <tr>    <td>    <p>93.632.529/0001-09</p>    </td>    <td>    <p>MATERIAIS DE CONSTR. MASCARENHAS  LTDA</p>    </td>   </tr>   <tr>    <td>    <p>93.797.702/0001-29</p>    </td>    <td>    <p>ATOS CONTABEIS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>93.916.179/0001-02</p>    </td>    <td>    <p>USADISCOS PRODUÇÕES FONOGRAFICAS LTDA</p>    </td>   </tr>   <tr>    <td>    <p>94.151.990/0001-02</p>    </td>    <td>    <p>TRANS R M TRANSPORTES R M LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>94.220.415/0001-14</p>    </td>    <td>    <p>ARPEL MATERIAIS DE CONSTRUÇÃO LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>94.396.595/0001-90</p>    </td>    <td>    <p>PLASTIPEL DISTRIBUIDORA  DE DESCARTAVEIS</p>    </td>   </tr>   <tr>    <td>    <p>94.550.472/0001-61</p>    </td>    <td>    <p>MARCOS DE MALTA VIEGAS - ME</p>    </td>   </tr>   <tr>    <td>    <p>94.564.796/0001-59</p>    </td>    <td>    <p>SUPERMERCADO MAGGI BORGES LTDA</p>    </td>   </tr>   <tr>    <td>    <p>94.602.414/0001-34</p>    </td>    <td>    <p>COMERCIAL -  STAINARTE  MOVEIS E DECORAÇÕES</p>    </td>   </tr>   <tr>    <td>    <p>94.602.547/0001-00</p>    </td>    <td>    <p>EDITORA -     PROJETO LTDA - EPP</p>    </td>   </tr>   <tr>    <td>    <p>94.890.456/0001-18</p>    </td>    <td>    <p>MUNDO ELETRICO LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>94.996.873/0001-40</p>    </td>    <td>    <p>SISTENGE CONSTRUÇÕES E INSTALAÇÕES LTDA</p>    </td>   </tr>   <tr>    <td>    <p>97.002.562/0001-06</p>    </td>    <td>    <p>SOCIEDADE DE EDUCAÇÃO E CULTURA DE POA</p>    </td>   </tr>  </table>
+| 00.138.907/0001-11 | ITAPEMA CORRETORA DE SEGUROS LTDA - EP |
+| --- | --- |
+| 00.397.911/0001-02 | RAM EMPREENDIMENTOS E PARTICIPAÇÕES |
+| 01.198.897/0001-72 | FERNANDO GOLOMBIESKI - EPP |
+| 01.267.730/0001-16 | FREEPOINT – IMPORTAÇÃO LTDA - EPP |
+| 01.550.875/0001- 20 | FERRAGEM MASERA LTDA - ME |
+| 01.814.989/0001-30 | PM COMUNICAÇÃO LTDA |
+| 03.094.114/0001-36 | VITORIA PROVEDORA LOGISTICA LTDA |
+| 03.579.468/0001-70 | ATN TELECOM INDUSTRIA E COMERCIO LTDA |
+| 05.730.939/0001-25 | AL – FESTAS E LOCAÇÕES LTDA - ME |
+| 68.762.509/0001-05 | CR CORRETORA DE SEGUROS LTDA - ME |
+| 73.496.051/0001-20 | DJ ALUGUEL DE COMPUTADORES LTDA - ME |
+| 87.038.022/0001-29 | ARFORM PLASTICOS LTDA - ME |
+| 87.569.125/0001-15 | MULTIQUIMICA TRADE REPRESENTAÇÕES E C |
+| 88.461.868/0001-30 | TEKKI EXPOSITORES INDUSTRIA E COMERCIO |
+| 89.952.626/0001-01 | BERTI &amp; CIA LTDA - ME |
+| 90.385.980/0001-80 | SARDE COM DE CONFECÇÕES LTDA - EP |
+| 90.425.281/0001-17 | DESPORT EXPORTAÇÃO LTDA - ME |
+| 90.831.223/0001-93 | GIRLENE MACHADO SALOMON - ME |
+| 90.848.342/0001-59 | COMERCIAL AUTOCOR LTDA - ME |
+| 90.885.294/0001-79 | LANCHERIA DEMARI LTDA - ME |
+| 90.987.652/0001-54 | FH – INDUSTRIA DE MOVEIS E ESQUADRIAS LTDA |
+| 91.307.314/0001-97 | A BRUXA - COMERCIO DE PERF. E COSMETICOS |
+| 91.627.117/0001-55 | DELMAQ - MAQUINAS E ACESSORIOS LTDA - ME |
+| 91.697.581/0001-18 | CCM CLINICA CIRURGICA SOCIEDADE SIMPLES |
+| 91.731.687/0001-90 | PAULINO SILVEIRA DE OLIVEIRA - ME |
+| 91.838.847/0001-03 | A R CARDOSO - EPP |
+| 92.080.647/0001-99 | CENTER NATAÇÃO LAZER E EXERCÍCIOS DIA |
+| 92.325.794/0001-81 | PROJETO ESCOLA DE 1 GRAU INCOMPLETO LTDA |
+| 92.329.382/0001-10 | INFOCOM NETWORK SERVIÇOS DE INFORMATICA |
+| 92.680.875/0001-08 | PERCI M SILVA CIA LTDA - ME |
+| 92.798.214/0001-73 | AMARILDO BOFF MAGNUS - ME |
+| 92.932.938/0001-68 | COPAGA CONSTRUTORA E PAVIMENTADORA GAU |
+| 93.168.409/0001-00 | GEESDORF INDUSTRIA E COM DE PLASTICOS |
+| 93.580.843/0001-95 | BS - MAQUINAS E EQUIP. DE SOLDA LTDA |
+| 93.632.529/0001-09 | MATERIAIS DE CONSTR. MASCARENHAS LTDA |
+| 93.797.702/0001-29 | ATOS CONTABEIS LTDA - ME |
+| 93.916.179/0001-02 | USADISCOS PRODUÇÕES FONOGRAFICAS LTDA |
+| 94.151.990/0001-02 | TRANS R M TRANSPORTES R M LTDA - ME |
+| 94.220.415/0001-14 | ARPEL MATERIAIS DE CONSTRUÇÃO LTDA - ME |
+| 94.396.595/0001-90 | PLASTIPEL DISTRIBUIDORA DE DESCARTAVEIS |
+| 94.550.472/0001-61 | MARCOS DE MALTA VIEGAS - ME |
+| 94.564.796/0001-59 | SUPERMERCADO MAGGI BORGES LTDA |
+| 94.602.414/0001-34 | COMERCIAL - STAINARTE MOVEIS E DECORAÇÕES |
+| 94.602.547/0001-00 | EDITORA - PROJETO LTDA - EPP |
+| 94.890.456/0001-18 | MUNDO ELETRICO LTDA - ME |
+| 94.996.873/0001-40 | SISTENGE CONSTRUÇÕES E INSTALAÇÕES LTDA |
+| 97.002.562/0001-06 | SOCIEDADE DE EDUCAÇÃO E CULTURA DE POA |

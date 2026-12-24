@@ -437,4 +437,14 @@ Diretor-Geral
 
 Tabela de Emolumentos
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Solicitação</p> 			</td> 			<td> 			<p>Valor</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Licença Originária</p> 			</td> 			<td> 			<p>R$370,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Autorização de Viagem Ocasional (Empresa Brasileira)</p> 			</td> 			<td> 			<p>R$210,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Autorização de Trânsito</p> 			</td> 			<td> 			<p>R$50,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Autorização de Transporte Rodoviário Internacional de Carga Própria</p> 			</td> 			<td> 			<p>R$210,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Modificação de Frota</p> 			</td> 			<td> 			<p>R$150,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Licença Complementar (Empresa Estrangeira)</p> 			</td> 			<td> 			<p>R$370,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Relação de Frota (Modelo "A")</p> 			</td> 			<td> 			<p>R$50,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Renovação de Licenças</p> 			</td> 			<td> 			<p>R$290,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2ª Via de Licenças</p> 			</td> 			<td> 			<p>R$190,00</p> 			</td> 		</tr> 	</tbody> </table>
+| Solicitação | Valor |
+| --- | --- |
+| Licença Originária | R$370,00 |
+| Autorização de Viagem Ocasional (Empresa Brasileira) | R$210,00 |
+| Autorização de Trânsito | R$50,00 |
+| Autorização de Transporte Rodoviário Internacional de Carga Própria | R$210,00 |
+| Modificação de Frota | R$150,00 |
+| Licença Complementar (Empresa Estrangeira) | R$370,00 |
+| Relação de Frota (Modelo "A") | R$50,00 |
+| Renovação de Licenças | R$290,00 |
+| 2ª Via de Licenças | R$190,00 |

@@ -57,4 +57,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE CAMAS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>250750</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PESSOA</p></td>      <td rowspan="1" colspan="1"><p>MATERNIDADE CÂNDIDA VARGAS</p></td>      <td rowspan="1" colspan="1"><p>2399644</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>14.15 - CASA DA GESTANTE, BEBÊ E PUÉRPERA</p></td>      <td rowspan="1" colspan="1"><p>360.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº DE CAMAS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | 250750 | JOÃO PESSOA | MATERNIDADE CÂNDIDA VARGAS | 2399644 | MUNICIPAL | 15 | 14.15 - CASA DA GESTANTE, BEBÊ E PUÉRPERA | 360.000,00 |

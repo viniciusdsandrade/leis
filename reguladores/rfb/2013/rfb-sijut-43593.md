@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43593/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43593/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43593"
-sha256_texto: "0061f32682fa47ba01728881edf76a719529f6e96c66d013777478f1d4da5bd1"
+sha256_texto: "b1c0a6d6257d8995d52c0a6351c7c3c0b902938d92b6c550a1cb62e25a7e9a8b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/MAC nº 9, de 27 de junho de 2013
@@ -43,4 +43,5 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.165.477/0001-90</p>    </td>    <td>    <p>12.379.442/0001-70</p>    </td>    <td>    <p>24.239.865/0001-73</p>    </td>   </tr>  </table>
+| 01.165.477/0001-90 | 12.379.442/0001-70 | 24.239.865/0001-73 |
+| --- | --- | --- |

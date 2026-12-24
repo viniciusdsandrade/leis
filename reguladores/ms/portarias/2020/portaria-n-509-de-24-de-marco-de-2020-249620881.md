@@ -51,12 +51,50 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — MUNICÍPIOS COM MUDANÇA DE TIPO DE ESF PARA ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1303007</p></td><td><p>Nhamundá</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>130410</p></td><td><p>Tapauá</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>130410</p></td><td><p>Tapauá</p></td><td><p>1</p></td></tr><tr><td><p>AP</p></td><td><p>160080</p></td><td><p>Vitória do Jari</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501501</p></td><td><p>Benevides</p></td><td><p>1</p></td></tr><tr><td><p>TOTAL</p></td><td><p>11</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| AM | 1301852 | Iranduba | 1 |
+| AM | 1301852 | Iranduba | 1 |
+| AM | 1301852 | Iranduba | 1 |
+| AM | 1301852 | Iranduba | 1 |
+| AM | 1301852 | Iranduba | 1 |
+| AM | 1303007 | Nhamundá | 1 |
+| AM | 1300300 | Autazes | 1 |
+| AM | 130410 | Tapauá | 1 |
+| AM | 130410 | Tapauá | 1 |
+| AP | 160080 | Vitória do Jari | 1 |
+| PA | 1501501 | Benevides | 1 |
+| TOTAL | 11 |  |  |
 
 ## ANEXO II — EMBARCAÇÕES DE PEQUENO PORTE E UNIDADES DE APOIO DAS ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da ESFR</p></td><td><p>Quantidade de Unidade de Apoio</p></td><td><p>Quantidade de Embarcação</p></td></tr><tr><td><p>AM</p></td><td><p>130410</p></td><td><p>Tapauá</p></td><td><p>14702</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>130410</p></td><td><p>Tapauá</p></td><td><p>14699</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1527215</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>9210</p></td><td><p>3</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1607588</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1617265</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>9113</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1303007</p></td><td><p>Nhamundá</p></td><td><p>13099</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1641662</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AP</p></td><td><p>160080</p></td><td><p>Vitória do Jari</p></td><td><p>35637</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501501</p></td><td><p>Benevides</p></td><td><p>1638599</p></td><td><p>2</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Quantidade de Unidade de Apoio | Quantidade de Embarcação |
+| --- | --- | --- | --- | --- | --- |
+| AM | 130410 | Tapauá | 14702 | 4 | 4 |
+| AM | 130410 | Tapauá | 14699 | 4 | 4 |
+| AM | 1301852 | Iranduba | 1527215 | 4 | 2 |
+| AM | 1301852 | Iranduba | 9210 | 3 | 2 |
+| AM | 1301852 | Iranduba | 1607588 | 2 | 2 |
+| AM | 1301852 | Iranduba | 1617265 | 2 | 2 |
+| AM | 1301852 | Iranduba | 9113 | 2 | 2 |
+| AM | 1303007 | Nhamundá | 13099 | 4 | 4 |
+| AM | 1300300 | Autazes | 1641662 | 4 | 4 |
+| AP | 160080 | Vitória do Jari | 35637 | 1 | 1 |
+| PA | 1501501 | Benevides | 1638599 | 2 | 1 |
 
 ## ANEXO III — NÚMERO DE PROFISSIONAIS ACRESCIDOS À COMPOSIÇÃO MÍNIMA DA ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da ESFR</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>9210</p></td><td><p>6*</p></td><td><p>3</p></td><td><p>3</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1607588</p></td><td><p>6*</p></td><td><p>3</p></td><td><p>3</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1617265</p></td><td><p>4*</p></td><td><p>2</p></td><td><p>3</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1527215</p></td><td><p>7</p></td><td><p>7</p></td><td><p>10</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>9113</p></td><td><p>7*</p></td><td><p>3</p></td><td><p>4</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1303007</p></td><td><p>Nhamundá</p></td><td><p>13099</p></td><td><p>-</p></td><td><p>12</p></td><td><p>11</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1641662</p></td><td><p>4*</p></td><td><p>-</p></td><td><p>4</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>130410</p></td><td><p>Tapauá</p></td><td><p>14702</p></td><td><p>6</p></td><td><p>3</p></td><td><p>4</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>130410</p></td><td><p>Tapauá</p></td><td><p>14699</p></td><td><p>4</p></td><td><p>4</p></td><td><p>4</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AP</p></td><td><p>160080</p></td><td><p>Vitória do Jari</p></td><td><p>35637</p></td><td><p>12</p></td><td><p>2</p></td><td><p>3</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1501501</p></td><td><p>Benevides</p></td><td><p>1638599</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>* Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFR já se encontram credenciados para o respectivo município.</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1301852 | Iranduba | 9210 | 6\* | 3 | 3 | 1 | 2 |
+| AM | 1301852 | Iranduba | 1607588 | 6\* | 3 | 3 | 1 | 2 |
+| AM | 1301852 | Iranduba | 1617265 | 4\* | 2 | 3 | 1 | 2 |
+| AM | 1301852 | Iranduba | 1527215 | 7 | 7 | 10 | 1 | 2 |
+| AM | 1301852 | Iranduba | 9113 | 7\* | 3 | 4 | 1 | 2 |
+| AM | 1303007 | Nhamundá | 13099 | - | 12 | 11 | 1 | 2 |
+| AM | 1300300 | Autazes | 1641662 | 4\* | - | 4 | - | 2 |
+| AM | 130410 | Tapauá | 14702 | 6 | 3 | 4 | - | 2 |
+| AM | 130410 | Tapauá | 14699 | 4 | 4 | 4 | - | 2 |
+| AP | 160080 | Vitória do Jari | 35637 | 12 | 2 | 3 | 1 | 2 |
+| PA | 1501501 | Benevides | 1638599 | - | - | 1 | - | 1 |
+| \* Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFR já se encontram credenciados para o respectivo município. |  |  |  |  |  |  |  |  |

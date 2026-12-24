@@ -33,12 +33,22 @@ AYRTON GALICIANI MARTINELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>154188</p></td><td><p>Fenachim, 30 Anos</p></td><td><p>AM9 Produções LTDA - ME</p></td><td><p>13 apresentações culturais durante a realização da Festa Nacional do Chimarrão 2016, no município de Venâncio Aires/RS.</p></td><td><p>475.425,00</p></td></tr><tr><td><p>184217</p></td><td><p>Orquestra Filarmônica Jovem No Interior</p></td><td><p>Beethoven Empreendimentos Culturais e Participações LTDA. - ME</p></td><td><p>5 (cinco) concertos de música sinfônica com uma orquestra jovem.</p></td><td><p>180.935,00</p></td></tr><tr><td><p>186292</p></td><td><p>Extravios</p></td><td><p>Trocadilhos 1000 Produções Artísticas LTDA</p></td><td><p>Show música popular brasileira com a cantora Leila Pinheiro acompanhada de um músico. Criação, montagem e Temporada.</p></td><td><p>200.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 154188 | Fenachim, 30 Anos | AM9 Produções LTDA - ME | 13 apresentações culturais durante a realização da Festa Nacional do Chimarrão 2016, no município de Venâncio Aires/RS. | 475.425,00 |
+| 184217 | Orquestra Filarmônica Jovem No Interior | Beethoven Empreendimentos Culturais e Participações LTDA. - ME | 5 (cinco) concertos de música sinfônica com uma orquestra jovem. | 180.935,00 |
+| 186292 | Extravios | Trocadilhos 1000 Produções Artísticas LTDA | Show música popular brasileira com a cantora Leila Pinheiro acompanhada de um músico. Criação, montagem e Temporada. | 200.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>119416</p></td><td><p>TV IMAGO - Manutenção de WebTV e Produção de Conteúdo</p></td><td><p>Imago Produtora de Vídeo S/C LTDA</p></td><td><p>WebTV dedicada à produção e veiculação de conteúdo cultural e artístico não contemplado pelas mídias tradicionais.</p></td><td><p>340.000,00</p></td></tr><tr><td><p>133160</p></td><td><p>Semana Farroupilha</p></td><td><p>Centro de Tradições Gaúchas Galpão da Saudade</p></td><td><p>Evento denominado Semana Farroupilha, em Serafina Corrêa, com a participação de artistas locais e 05 grupos de danças folclóricas.</p></td><td><p>30.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 119416 | TV IMAGO - Manutenção de WebTV e Produção de Conteúdo | Imago Produtora de Vídeo S/C LTDA | WebTV dedicada à produção e veiculação de conteúdo cultural e artístico não contemplado pelas mídias tradicionais. | 340.000,00 |
+| 133160 | Semana Farroupilha | Centro de Tradições Gaúchas Galpão da Saudade | Evento denominado Semana Farroupilha, em Serafina Corrêa, com a participação de artistas locais e 05 grupos de danças folclóricas. | 30.000,00 |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>070746</p></td><td><p>Havana Café/2007</p></td><td><p>Lobo Consultoria Empresarial S/C LTDA</p></td><td><p>Retomar a turnê do espetáculo HAVANA CAFÉ nas cidades do Rio de Janeiro, Belo Horizonte, São Paulo e Brasília.</p></td><td><p>140.000,00</p></td></tr><tr><td><p>120738</p></td><td><p>Festival El Mapa de Todos / 2012 - Música, integração &amp; cultura digital</p></td><td><p>Sara Soyaux De Almeida ROSA - ME</p></td><td><p>16 apresentações musicais de artistas ibero-americanos e um seminário sobre integração musical em Porto Alegre.</p></td><td><p>150.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 070746 | Havana Café/2007 | Lobo Consultoria Empresarial S/C LTDA | Retomar a turnê do espetáculo HAVANA CAFÉ nas cidades do Rio de Janeiro, Belo Horizonte, São Paulo e Brasília. | 140.000,00 |
+| 120738 | Festival El Mapa de Todos / 2012 - Música, integração &amp; cultura digital | Sara Soyaux De Almeida ROSA - ME | 16 apresentações musicais de artistas ibero-americanos e um seminário sobre integração musical em Porto Alegre. | 150.000,00 |

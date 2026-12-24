@@ -37,4 +37,6 @@ ROGÉRIO MARINHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 02) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento (R$)</p></td></tr><tr><td><p>Serra-ES</p></td><td><p>1397.2.2212/2017</p></td><td><p>Implantação de Faixa Exclusiva para Transporte Público Coletivo nas Avenidas de Acesso à Rotatória do "O".</p></td><td><p>CAIXA</p></td><td><p>44.631.440,88</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento (R$) |
+| --- | --- | --- | --- | --- |
+| Serra-ES | 1397.2.2212/2017 | Implantação de Faixa Exclusiva para Transporte Público Coletivo nas Avenidas de Acesso à Rotatória do "O". | CAIXA | 44.631.440,88 |

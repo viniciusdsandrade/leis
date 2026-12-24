@@ -55,4 +55,6 @@ RICARDO BARROS
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p>MG</p></td><td><p>Pirapora</p></td><td><p>Centro Socioeducativo de Pirapora - CSEP</p></td><td><p>Municipal</p></td><td><p>54</p></td><td><p></p><p>R$ 8.556,00</p><p></p></td><td><p></p><p>R$ 8.556,00</p><p></p></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | Pirapora | Centro Socioeducativo de Pirapora - CSEP | Municipal | 54 | R$ 8.556,00 | R$ 8.556,00 |

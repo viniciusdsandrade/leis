@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71695/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71695/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71695"
-sha256_texto: "866cfc8978db97236cc220acb6f36e71fd99cb02a681d5a3be29366b41cbd254"
+sha256_texto: "6df91a30dbce7ff186f3d3fb2f336d3210111e2b0e69dfce6862f6e7accb423e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 7, de 3 de fevereiro de 2016
@@ -27,7 +27,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE NOVA IGUACU/RJ, usando de suas atribu
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>João  			Barbosa Silva</p>  		</td>  		<td>  			<p>046.846.027-61</p>  		</td>  		<td>  			<p>Benisio  			Carvalho Gomes   			</p>  		</td>  		<td>  			<p>046.325.217-95</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Damiao  			Pereira de Souza</p>  		</td>  		<td>  			<p>046.325.907-62</p>  		</td>  		<td>  			<p>Paulinely  			Leitão de Menezes   			</p>  		</td>  		<td>  			<p>046.846.037-33</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Elisângela  			Reis de Brito</p>  		</td>  		<td>  			<p>048.351.817-43</p>  		</td>  		<td>  			<p>Leandro  			de Sá Amaral</p>  		</td>  		<td>  			<p>035.227.147-76</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Gelson  			Rodrigues Souza</p>  		</td>  		<td>  			<p>035.846.207-08</p>  		</td>  		<td>  			<p>Robelio  			Madureira</p>  		</td>  		<td>  			<p>048.351.927-88</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Jonas  			Trindade</p>  		</td>  		<td>  			<p>048.351.157-91</p>  		</td>  		<td>  			<p>William  			de Souza</p>  		</td>  		<td>  			<p>035.846.297-56</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Luiz  			Mendonca Azevedo</p>  		</td>  		<td>  			<p>035.846.287-84</p>  		</td>  		<td>  			<p>Alexandre  			Santos Martins</p>  		</td>  		<td>  			<p>035.226.147-12</p>  		</td>  	</tr>  </table>
+| João Barbosa Silva | 046.846.027-61 | Benisio Carvalho Gomes | 046.325.217-95 |
+| --- | --- | --- | --- |
+| Damiao Pereira de Souza | 046.325.907-62 | Paulinely Leitão de Menezes | 046.846.037-33 |
+| Elisângela Reis de Brito | 048.351.817-43 | Leandro de Sá Amaral | 035.227.147-76 |
+| Gelson Rodrigues Souza | 035.846.207-08 | Robelio Madureira | 048.351.927-88 |
+| Jonas Trindade | 048.351.157-91 | William de Souza | 035.846.297-56 |
+| Luiz Mendonca Azevedo | 035.846.287-84 | Alexandre Santos Martins | 035.226.147-12 |
 
 **Art. 2º** – Este ADE entra em vigor na data de sua publicação.
 

@@ -53,4 +53,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>211220</p></td><td><p>MA</p></td><td><p>TIMON</p></td><td><p>7361572</p></td><td><p>MUNICIPAL</p></td><td><p>48.353</p></td><td><p>MOTOCICLETA (MOTOLÂNCIA)</p></td><td><p>82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLÂNCIA 192</p></td><td><p>84.000,00</p></td></tr><tr><td><p>210780</p></td><td><p>MA</p></td><td><p>PARNARAMA</p></td><td><p>7798067</p></td><td><p>MUNICIPAL</p></td><td><p>59.053</p></td><td><p>USB</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>157.500,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>241.500,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 211220 | MA | TIMON | 7361572 | MUNICIPAL | 48.353 | MOTOCICLETA (MOTOLÂNCIA) | 82.48 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR MOTOLÂNCIA 192 | 84.000,00 |
+| 210780 | MA | PARNARAMA | 7798067 | MUNICIPAL | 59.053 | USB | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 157.500,00 |
+| TOTAL | 241.500,00 |  |  |  |  |  |  |  |

@@ -35,7 +35,11 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Especial
 
 **Art. 1º** Fica habilitado como Centro de Atendimento de Urgência, Tipo III, aos Pacientes com AVC - código 16.17, o estabelecimento a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Estabelecimento/ Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>HOSPITAL SANTA CASA DE MONTES CLAROS- IRMANDADE NOSSA SENHORA DAS MERCES DE MONTES CLAROS</p></td><td><p>2149990</p></td><td><p>22.669.931/0001-10</p></td></tr><tr><td><p>Número de Leitos</p></td><td><p>20 leitos (integrais)</p></td></tr><tr><td><p>Código da habilitação</p></td><td><p>16.17 - Centro de Atendimento de Urgência, Tipo III, aos Pacientes com AVC</p></td></tr></table>
+| Estabelecimento/ Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| HOSPITAL SANTA CASA DE MONTES CLAROS- IRMANDADE NOSSA SENHORA DAS MERCES DE MONTES CLAROS | 2149990 | 22.669.931/0001-10 |
+| Número de Leitos | 20 leitos (integrais) |  |
+| Código da habilitação | 16.17 - Centro de Atendimento de Urgência, Tipo III, aos Pacientes com AVC |  |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 2/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

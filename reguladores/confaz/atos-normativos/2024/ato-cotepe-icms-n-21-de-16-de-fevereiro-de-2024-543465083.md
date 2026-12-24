@@ -31,7 +31,12 @@ I - o item 23 ao campo referente ao Estado da Bahia:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO</p><p>(IMPORTAÇÃO/TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/TRANSFERÊNCIA/OPERAÇÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p>45.335.934/0044-52</p></td>      <td rowspan="1" colspan="1"><p>214051638</p></td>      <td rowspan="1" colspan="1"><p>ECE S/A</p></td>      <td rowspan="1" colspan="1"><p>16.02.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>23</td><td>BA</td><td>EAC</td><td>IMPORTAÇÃO/TRANSFERÊNCIA/OPERAÇÃO INTERNA</td><td>45.335.934/0044-52</td><td>214051638</td><td>ECE S/A</td><td>16.02.2024</td></tr>
+</table>
 
 ";
 
@@ -39,7 +44,12 @@ II - o item 205 ao campo referente ao Estado de São Paulo:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO</p><p>(IMPORTAÇÃO/TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>205</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p>04.969.941/0001-99</p></td>      <td rowspan="1" colspan="1"><p>550000018111</p></td>      <td rowspan="1" colspan="1"><p>USINA BELA VISTA S/A</p></td>      <td rowspan="1" colspan="1"><p>06.07.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">SÃO PAULO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>205</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</td><td>04.969.941/0001-99</td><td>550000018111</td><td>USINA BELA VISTA S/A</td><td>06.07.2023</td></tr>
+</table>
 
 ".
 

@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>RCKY Informática Ltda</p> <p>Rua Maria Carlota, 773, Vila Esperança</p> <p>São Paulo/SP</p> <p>CEP: 03.647-000</p> </td> <td> <p>00.163.903/0001-93</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0022022</p> <p>Nome: MASTER RETAIL</p> <p>Versão: 3.2</p> <p>Código MD5: 9461cca3237f9e9abec34597da98ff87</p> <p>Data do término da análise: 13/07/2022</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RCKY Informática Ltda<br>Rua Maria Carlota, 773, Vila Esperança<br>São Paulo/SP<br>CEP: 03.647-000 | 00.163.903/0001-93 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0022022<br>Nome: MASTER RETAIL<br>Versão: 3.2<br>Código MD5: 9461cca3237f9e9abec34597da98ff87<br>Data do término da análise: 13/07/2022 |
 
 RENATA LARISSA SILVESTRE

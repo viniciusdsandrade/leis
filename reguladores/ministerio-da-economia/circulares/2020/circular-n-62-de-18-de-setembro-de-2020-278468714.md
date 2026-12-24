@@ -21,36 +21,81 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR SUBSTITUTO, DA SECRETARIA ESPECIAL DE COMÉR
 
 1) Tornar público o cronograma a seguir, com previsão de prazos que servirá de parâmetro para o prosseguimento da investigação de dumping nas importações de cilindros para GNV, comumente classificados no subitem 7311.00.00 da Nomenclatura Comum do Mercosul - NCM, originários da China, e de dano à indústria doméstica decorrente de tal prática, conforme decidido na Circular Secex nº 60, de 4 de setembro de 2020, publicada no Diário Oficial da União - D.O.U. de 8 de setembro de 2020:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Disposição Legal</p><p>Decreto nº 8.058, de 2013</p></td><td rowspan="1" colspan="1"><p>Prazos</p></td><td rowspan="1" colspan="1"><p>Datas Previstas</p></td></tr><tr><td rowspan="1" colspan="1"><p>art.59</p></td><td rowspan="1" colspan="1"><p>Encerramento da fase probatória da investigação</p></td><td rowspan="1" colspan="1"><p>6 de janeiro de 2021</p></td></tr><tr><td rowspan="1" colspan="1"><p>art. 60</p></td><td rowspan="1" colspan="1"><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p></td><td rowspan="1" colspan="1"><p>26 de janeiro de 2021</p></td></tr><tr><td rowspan="1" colspan="1"><p>art. 61</p></td><td rowspan="1" colspan="1"><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td><td rowspan="1" colspan="1"><p>25 de fevereiro de 2021</p></td></tr><tr><td rowspan="1" colspan="1"><p>art. 62</p></td><td rowspan="1" colspan="1"><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td><td rowspan="1" colspan="1"><p>17 de março de 2021</p></td></tr><tr><td rowspan="1" colspan="1"><p>art. 63</p></td><td rowspan="1" colspan="1"><p>Expedição, pela SDCOM, do parecer de determinação final</p></td><td rowspan="1" colspan="1"><p>6 de abril de 2021</p></td></tr></table>
+| Disposição Legal<br>Decreto nº 8.058, de 2013 | Prazos | Datas Previstas |
+| --- | --- | --- |
+| art.59 | Encerramento da fase probatória da investigação | 6 de janeiro de 2021 |
+| art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 26 de janeiro de 2021 |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 25 de fevereiro de 2021 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 17 de março de 2021 |
+| art. 63 | Expedição, pela SDCOM, do parecer de determinação final | 6 de abril de 2021 |
 
 2) Retificar os seguintes trechos do Anexo I da Circular Secex nº 60, de 4 de setembro de 2020, publicada no Diário Oficial da União - D.O.U. de 8 de setembro de 2020:
 
 I - no item 2.4, onde se lê:
 
-<table><tr></tr><tr><td rowspan="1" colspan="3"><p>Preferências Tarifárias</p><p>NCM 7311.00.00</p></td></tr><tr><td rowspan="1" colspan="1"><p>País</p></td><td rowspan="1" colspan="1"><p>Base Legal</p></td><td rowspan="1" colspan="1"><p>Preferência (%)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Argentina</p></td><td rowspan="1" colspan="1"><p>ACE 18 - Mercosul</p></td><td rowspan="1" colspan="1"><p>100%</p></td></tr><tr><td rowspan="1" colspan="1"><p>Israel</p></td><td rowspan="1" colspan="1"><p>ALC-Mercosul-Israel</p></td><td rowspan="1" colspan="1"><p>10%</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ilhas do Canal (Jersey)</p></td><td rowspan="1" colspan="1"><p>ACE 35 - Mercosul-Chile</p></td><td rowspan="1" colspan="1"><p>100%</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Preferências Tarifárias<br>NCM 7311.00.00</td></tr>
+<tr><td>País</td><td>Base Legal</td><td>Preferência (%)</td></tr>
+<tr><td>Argentina</td><td>ACE 18 - Mercosul</td><td>100%</td></tr>
+<tr><td>Israel</td><td>ALC-Mercosul-Israel</td><td>10%</td></tr>
+<tr><td>Ilhas do Canal (Jersey)</td><td>ACE 35 - Mercosul-Chile</td><td>100%</td></tr>
+</table>
 
 leia-se:
 
-<table><tr></tr><tr><td rowspan="1" colspan="3"><p>Preferências Tarifárias</p><p>NCM 7311.00.00</p></td></tr><tr><td rowspan="1" colspan="1"><p>País</p></td><td rowspan="1" colspan="1"><p>Base Legal</p></td><td rowspan="1" colspan="1"><p>Preferência (%)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Argentina</p></td><td rowspan="1" colspan="1"><p>ACE 18 - Mercosul</p></td><td rowspan="1" colspan="1"><p>100%</p></td></tr><tr><td rowspan="1" colspan="1"><p>Bolívia</p></td><td rowspan="1" colspan="1"><p>ACE 36 - Mercosul / Bolívia</p></td><td rowspan="1" colspan="1"><p>100%</p></td></tr><tr><td rowspan="1" colspan="1"><p>Chile</p></td><td rowspan="1" colspan="1"><p>ACE 35 - Mercosul / Chile</p></td><td rowspan="1" colspan="1"><p>100%</p></td></tr><tr><td rowspan="1" colspan="1"><p>Colômbia</p></td><td rowspan="1" colspan="1"><p>ACE 72 - Mercosul / Colômbia</p></td><td rowspan="1" colspan="1"><p>100%</p></td></tr><tr><td rowspan="1" colspan="1"><p>Cuba</p></td><td rowspan="1" colspan="1"><p>ACE 62 - Mercosul / Cuba</p></td><td rowspan="1" colspan="1"><p>100%</p></td></tr><tr><td rowspan="1" colspan="1"><p>Egito</p></td><td rowspan="1" colspan="1"><p>Mercosul / Egito</p></td><td rowspan="1" colspan="1"><p>30%</p></td></tr><tr><td rowspan="1" colspan="1"><p>Equador</p></td><td rowspan="1" colspan="1"><p>ACE 59 - Mercosul / Equador</p></td><td rowspan="1" colspan="1"><p>100%</p></td></tr><tr><td rowspan="1" colspan="1"><p>Israel</p></td><td rowspan="1" colspan="1"><p>Mercosul / Israel</p></td><td rowspan="1" colspan="1"><p>100%</p></td></tr><tr><td rowspan="1" colspan="1"><p>Paraguai</p></td><td rowspan="1" colspan="1"><p>ACE 18 - Mercosul</p></td><td rowspan="1" colspan="1"><p>100%</p></td></tr><tr><td rowspan="1" colspan="1"><p>Peru</p></td><td rowspan="1" colspan="1"><p>ACE 58 - Mercosul / Peru</p></td><td rowspan="1" colspan="1"><p>100%</p></td></tr><tr><td rowspan="1" colspan="1"><p>Uruguai</p></td><td rowspan="1" colspan="1"><p>ACE 18 - Mercosul</p></td><td rowspan="1" colspan="1"><p>100%</p></td></tr><tr><td rowspan="1" colspan="1"><p>Venezuela</p></td><td rowspan="1" colspan="1"><p>ACE 69 - Brasil / Venezuela</p></td><td rowspan="1" colspan="1"><p>100%</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Preferências Tarifárias<br>NCM 7311.00.00</td></tr>
+<tr><td>País</td><td>Base Legal</td><td>Preferência (%)</td></tr>
+<tr><td>Argentina</td><td>ACE 18 - Mercosul</td><td>100%</td></tr>
+<tr><td>Bolívia</td><td>ACE 36 - Mercosul / Bolívia</td><td>100%</td></tr>
+<tr><td>Chile</td><td>ACE 35 - Mercosul / Chile</td><td>100%</td></tr>
+<tr><td>Colômbia</td><td>ACE 72 - Mercosul / Colômbia</td><td>100%</td></tr>
+<tr><td>Cuba</td><td>ACE 62 - Mercosul / Cuba</td><td>100%</td></tr>
+<tr><td>Egito</td><td>Mercosul / Egito</td><td>30%</td></tr>
+<tr><td>Equador</td><td>ACE 59 - Mercosul / Equador</td><td>100%</td></tr>
+<tr><td>Israel</td><td>Mercosul / Israel</td><td>100%</td></tr>
+<tr><td>Paraguai</td><td>ACE 18 - Mercosul</td><td>100%</td></tr>
+<tr><td>Peru</td><td>ACE 58 - Mercosul / Peru</td><td>100%</td></tr>
+<tr><td>Uruguai</td><td>ACE 18 - Mercosul</td><td>100%</td></tr>
+<tr><td>Venezuela</td><td>ACE 69 - Brasil / Venezuela</td><td>100%</td></tr>
+</table>
 
 II - no item 4.4.2.3.2, onde se lê:
 
 "Dessa forma, o preço de exportação da Sinoma Chengdu, na condição ex fabrica, ponderado pelos CODIPs exportados pela empresa, apurado para fins de determinação preliminar, alcançou US$ 101,76/unidade (cem e um dólares estadunidenses e setenta e seis centavos), cujo cálculo se detalha na tabela a seguir.
 
-<table><tr><td rowspan="1" colspan="3"><p>Preço de Exportação</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor ex fabrica (US$)</p></td><td rowspan="1" colspan="1"><p>Volume (unid)</p></td><td rowspan="1" colspan="1"><p>Preço de Exportação ex fabrica (US$/unid)</p></td></tr><tr><td rowspan="1" colspan="1"><p>[RESTRITO]</p></td><td rowspan="1" colspan="1"><p>[RESTRITO]</p></td><td rowspan="1" colspan="1"><p>101,76</p></td></tr></table>
+<table>
+<tr><td colspan="3">Preço de Exportação</td></tr>
+<tr><td>Valor ex fabrica (US$)</td><td>Volume (unid)</td><td>Preço de Exportação ex fabrica (US$/unid)</td></tr>
+<tr><td>[RESTRITO]</td><td>[RESTRITO]</td><td>101,76</td></tr>
+</table>
 
 leia-se:
 
 "Dessa forma, o preço de exportação da Sinoma Chengdu, na condição ex fabrica, ponderado pelos CODIPs exportados pela empresa, apurado para fins de determinação preliminar, alcançou US$ 101,22/unidade (cento e um dólares estadunidenses e vinte e dois centavos), cujo cálculo se detalha na tabela a seguir.
 
-<table><tr><td rowspan="1" colspan="3"><p>Preço de Exportação</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor ex fabrica (US$)</p></td><td rowspan="1" colspan="1"><p>Volume (unid)</p></td><td rowspan="1" colspan="1"><p>Preço de Exportação ex fabrica (US$/unid)</p></td></tr><tr><td rowspan="1" colspan="1"><p>[RESTRITO]</p></td><td rowspan="1" colspan="1"><p>[RESTRITO]</p></td><td rowspan="1" colspan="1"><p>101,22</p></td></tr></table>
+<table>
+<tr><td colspan="3">Preço de Exportação</td></tr>
+<tr><td>Valor ex fabrica (US$)</td><td>Volume (unid)</td><td>Preço de Exportação ex fabrica (US$/unid)</td></tr>
+<tr><td>[RESTRITO]</td><td>[RESTRITO]</td><td>101,22</td></tr>
+</table>
 
 III - no item 4.4.2.3.3, onde se lê:
 
-<table><tr><td rowspan="1" colspan="4"><p>Margem de Dumping</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor Normal</p><p>(US$/unid)</p></td><td rowspan="1" colspan="1"><p>Preço de Exportação</p><p>(US$/unid)</p></td><td rowspan="1" colspan="1"><p>Margem de Dumping Absoluta</p><p>(US$/unid)</p></td><td rowspan="1" colspan="1"><p>Margem de Dumping Relativa</p><p>(%)</p></td></tr><tr><td rowspan="1" colspan="1"><p>125,89</p></td><td rowspan="1" colspan="1"><p>101,76</p></td><td rowspan="1" colspan="1"><p>24,13</p></td><td rowspan="1" colspan="1"><p>23,7%</p></td></tr></table>
+<table>
+<tr><td colspan="4">Margem de Dumping</td></tr>
+<tr><td>Valor Normal<br>(US$/unid)</td><td>Preço de Exportação<br>(US$/unid)</td><td>Margem de Dumping Absoluta<br>(US$/unid)</td><td>Margem de Dumping Relativa<br>(%)</td></tr>
+<tr><td>125,89</td><td>101,76</td><td>24,13</td><td>23,7%</td></tr>
+</table>
 
 leia-se:
 
-<table><tr><td rowspan="1" colspan="4"><p>Margem de Dumping</p></td></tr><tr><td rowspan="1" colspan="1"><p>Valor Normal</p><p>(US$/unid)</p></td><td rowspan="1" colspan="1"><p>Preço de Exportação</p><p>(US$/unid)</p></td><td rowspan="1" colspan="1"><p>Margem de Dumping Absoluta</p><p>(US$/unid)</p></td><td rowspan="1" colspan="1"><p>Margem de Dumping Relativa</p><p>(%)</p></td></tr><tr><td rowspan="1" colspan="1"><p>125,89</p></td><td rowspan="1" colspan="1"><p>101,22</p></td><td rowspan="1" colspan="1"><p>24,67</p></td><td rowspan="1" colspan="1"><p>24,4%</p></td></tr></table>
+<table>
+<tr><td colspan="4">Margem de Dumping</td></tr>
+<tr><td>Valor Normal<br>(US$/unid)</td><td>Preço de Exportação<br>(US$/unid)</td><td>Margem de Dumping Absoluta<br>(US$/unid)</td><td>Margem de Dumping Relativa<br>(%)</td></tr>
+<tr><td>125,89</td><td>101,22</td><td>24,67</td><td>24,4%</td></tr>
+</table>
 
 LEONARDO DINIZ LAHUD

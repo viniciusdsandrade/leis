@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41863/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41863/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41863"
-sha256_texto: "444951253b595140adefd715ee95f36eb1592e40b860ccc3b52c2a12b85943bc"
+sha256_texto: "ec9801f1b9fdfa1f5924cd4bea24090ee19aa1ad5a10e635a33042c310d35cc8"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/POA nº 44, de 10 de maio de 2013
@@ -25,7 +25,9 @@ O Delegado da Receita Federal do Brasil em Porto Alegre, tendo em vista a compet
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por determinação judicial relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme registrado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME    EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>89.525.661/0001-44</p>    </td>    <td>    <p>SERRALHERIA    IRMÃOS MARTINS LTDA</p>    </td>    <td>    <p>11095.003222/2008-54</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 89.525.661/0001-44 | SERRALHERIA IRMÃOS MARTINS LTDA | 11095.003222/2008-54 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43537/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43537/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43537"
-sha256_texto: "054607dce4e4a348291e6098589abf60b15f6951f4bb1f93f923a64ffc9d22c7"
+sha256_texto: "c4fd83be23e61c0906737e99740e01ab7fa883280ec2d2f888e4bd3492558099"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 13, de 14 de junho de 2013
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL EM FRANCA, no uso das atribuições que lhe são c
 
 **Art. 1º** Fica(m) cancelada(s) a(s) inscrição(ões) da pessoa física a seguir identificada, no Cadastro de Pessoas Físicas (CPF), com efeitos a partir da data de publicação desse ADE, conforme incisos I e III, do artigo 30 da IN RFB nº 1042/2010, devido à multiplicidade de inscrição para um mesmo contribuinte.
 
-<table>   <tr>    <td>    <p>CPFs CANCELADOS </p>    </td>   </tr>   <tr>    <td>    <p>137.223.666-07 </p>    </td>   </tr>   <tr>    <td>    <p>137.018.066-75 </p>    </td>   </tr>  </table>
+CPFs CANCELADOS
+
+137.223.666-07
+
+137.018.066-75
 
 Motivo: Multiplicidade de Inscrição/Decisão Administrativa.
 

@@ -21,7 +21,16 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 03/2019, publicado no DOU de 29/11/2019.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Faculdade de Economia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Economia</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Teoria Econômica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.058596/2021-19</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Ord Classif Geral</strong></p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Edilberto Tiago de Almeida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Emanuel da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Ana Cláudia Annegues da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Camila Cardoso Pereira</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Faculdade de Economia |
+| --- | --- |
+| Departamento: Economia | Área de Conhecimento: Teoria Econômica |
+| Classe: Adjunto A | Regime de Trabalho: DE |
+| Processo: 23066.058596/2021-19 | Vagas: 01 |
+| **Ord Classif Geral** | Nome |
+| 1º | Edilberto Tiago de Almeida |
+| 2º | Lucas Emanuel da Silva |
+| 3º | Ana Cláudia Annegues da Silva |
+| 4º | Camila Cardoso Pereira |
 
 CATIA CRISTINA PEREIRA SANTANA DE CARDOSO MELO
 

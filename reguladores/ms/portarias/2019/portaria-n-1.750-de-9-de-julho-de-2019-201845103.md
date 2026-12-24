@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>316250</p></td><td><p>MG</p></td><td><p>SÃO JOÃO DEL REI</p></td><td><p>HOSPITAL NOSSA SENHORA DAS MERCES</p></td><td><p>2173565</p></td><td><p>MUNICIPAL</p></td><td><p>25.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TRAUMATO-ORTOPEDIA</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 316250 | MG | SÃO JOÃO DEL REI | HOSPITAL NOSSA SENHORA DAS MERCES | 2173565 | MUNICIPAL | 25.01 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM TRAUMATO-ORTOPEDIA |

@@ -27,13 +27,17 @@ Onde se lê:
 
 III - REGIÃO NORDESTE - PESSOAS FÍSICAS (MESTRES E MESTRAS) PREMIADAS:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Candidato(a)</p></td><td><p>CPF</p></td><td><p>Cidade</p></td><td><p>UF</p></td><td><p>Região</p></td><td><p>Nota Fase de Classificação</p></td><td><p>Situação</p></td></tr><tr><td><p>10</p></td><td><p>Kleber Umbelino Lopes Filho</p></td><td><p>508.206.483-53</p></td><td><p>São Luís</p></td><td><p>MA</p></td><td><p>Nordeste</p></td><td><p>100</p></td><td><p>PREMIADA</p></td></tr></table>
+| Nº | Candidato(a) | CPF | Cidade | UF | Região | Nota Fase de Classificação | Situação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 | Kleber Umbelino Lopes Filho | 508.206.483-53 | São Luís | MA | Nordeste | 100 | PREMIADA |
 
 Leia-se:
 
 III - REGIÃO NORDESTE - PESSOAS FÍSICAS (MESTRES E MESTRAS) PREMIADAS:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td></td><td><p>Candidato(a)</p></td><td><p>CPF</p></td><td><p>Cidade</p></td><td><p>UF</p></td><td><p>Região</p></td><td><p>Nota Fase de Classificação</p></td><td><p>Situação</p></td></tr><tr><td><p>10</p></td><td></td><td><p>Kleber Umbelino Lopes Filho</p></td><td><p>242.547.113-87</p></td><td><p>São Luís</p></td><td><p>MA</p></td><td><p>Nordeste</p></td><td><p>100</p></td><td><p>PREMIADA</p></td></tr></table>
+| Nº | Candidato(a) | CPF | Cidade | UF | Região | Nota Fase de Classificação | Situação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 | Kleber Umbelino Lopes Filho | 242.547.113-87 | São Luís | MA | Nordeste | 100 | PREMIADA |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

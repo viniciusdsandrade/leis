@@ -39,4 +39,8 @@ LUANA KONZEN NUNES
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Nº</p> 			</td> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>NOME</p> 			</td> 			<td> 			<p>DATA DE PREENCHIMENTO</p> 			</td> 			<td> 			<p>VAGAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>São João dos Patos</p> 			</td> 			<td> 			<p>02/05/2019</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>São João da Serra</p> 			</td> 			<td> 			<p>02/05/2019</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Pé de Serra</p> 			</td> 			<td> 			<p>02/05/2019</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 	</tbody> </table>
+| Nº | UF | NOME | DATA DE PREENCHIMENTO | VAGAS |
+| --- | --- | --- | --- | --- |
+| 1 | MA | São João dos Patos | 02/05/2019 | 150 |
+| 2 | PI | São João da Serra | 02/05/2019 | 50 |
+| 3 | BA | Pé de Serra | 02/05/2019 | 100 |

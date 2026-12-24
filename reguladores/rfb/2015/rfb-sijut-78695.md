@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/78695/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/78695/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "78695"
-sha256_texto: "bedb90f8087008480bb451e3a99230f7673a5cbfc17af851874123329f5e5474"
+sha256_texto: "8021d5334c6a7cc8d25b8340edc07cc68f0c9d262ee983a9e49938711a8ee68b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CBA nº 101, de 10 de abril de 2015
@@ -27,7 +27,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM CUIABÁ-MT, no uso das atribuições 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TAILER  			MATHEUS ALVES RODRIGUES</p>  		</td>  		<td>  			<p>037.104.731-52</p>  		</td>  		<td>  			<p>13153.720031/2015-73</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| TAILER MATHEUS ALVES RODRIGUES | 037.104.731-52 | 13153.720031/2015-73 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

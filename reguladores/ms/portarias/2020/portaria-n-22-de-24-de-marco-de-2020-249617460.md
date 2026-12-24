@@ -29,4 +29,6 @@ ERNO HARZHEIM
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.217481/2018-59</p></td><td><p>PATRÍCIA RAFAELA SOBREIRA DE LIMA</p></td><td><p>2400423</p></td><td><p>RN</p></td><td><p>NOVA CRUZ/RN</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.217481/2018-59 | PATRÍCIA RAFAELA SOBREIRA DE LIMA | 2400423 | RN | NOVA CRUZ/RN |

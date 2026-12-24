@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4157/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4157/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4157"
-sha256_texto: "cd0b6a8cf4cd09587285ec27c80dbec7db7cb702af416a2091ecd5ecb9f7d7e4"
+sha256_texto: "449ba340c3ab9f28b320223b24384c550a4d0d60699f09f7a7faed6174778b6d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 25, de 30 de abril de 2003
@@ -35,4 +35,7 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL EMPRESA FABRICANTE MARCA COMERCIAL VIGÊNCIA I INDÚSTRIA E COMÉRCIO REI LTDA. PENTA VERMELHO 22/04/2003 I INDÚSTRIA E COMÉRCIO REI LTDA. PENTA AZUL 22/04/2003
 
-<table>   <tbody><tr>    <td>    <p><strong>CLASSE FISCAL</strong></p>     </td>    <td>    <p><strong>EMPRESA FABRICANTE</strong></p>    </td>    <td>    MARCA    COMERCIAL    </td>    <td>     <p><strong>VIGÊNCIA</strong></p>    </td>    </tr>   <tr>    <td>    <p>I</p>    </td>    <td>     <p>INDÚSTRIA E COMÉRCIO REI LTDA.</p>    </td>    <td>    <p>PENTA VERMELHO</p>    </td>    <td>    <p>22/04/2003</p>     </td>    </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>INDÚSTRIA E COMÉRCIO REI LTDA.</p>     </td>    <td>    <p>PENTA AZUL</p>    </td>    <td>    <p>22/04/2003</p>    </td>    </tr>   </tbody></table>
+| **CLASSE FISCAL** | **EMPRESA FABRICANTE** | MARCA COMERCIAL | **VIGÊNCIA** |
+| --- | --- | --- | --- |
+| I | INDÚSTRIA E COMÉRCIO REI LTDA. | PENTA VERMELHO | 22/04/2003 |
+| I | INDÚSTRIA E COMÉRCIO REI LTDA. | PENTA AZUL | 22/04/2003 |

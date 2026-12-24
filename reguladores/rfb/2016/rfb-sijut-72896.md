@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72896/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72896/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72896"
-sha256_texto: "aeded4200692b9f56af809e35b3b0cb37ed2a397c18a7afb390d0729bf1689ac"
+sha256_texto: "2ced228bc92e3bb38d275ac9ed0cee9df96c1c6a864b2b3b9a9964caf8ce2d71"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 18, de 8 de abril de 2016
@@ -27,7 +27,16 @@ Artigo 1~~º~~ - Autorizar o fornecimento de 334.800 (trezentos e trinta e quatr
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  		<td>  			<p>Unidades</p>  		</td>  		<td>  			<p>Caixas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Whiskey  			Jameson</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 1 litro de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>13.200</p>  		</td>  		<td>  			<p>1.100</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vodca  			Absolut</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 1 litro de vodca, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>55.200</p>  		</td>  		<td>  			<p>4.600</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vodca  			Absolut</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 750 ml de vodca, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>108.000</p>  		</td>  		<td>  			<p>9.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ballantines  			Finest</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 1 litro de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>57.600</p>  		</td>  		<td>  			<p>4.800</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ballantines  			Finest</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 750 ml de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>105.600</p>  		</td>  		<td>  			<p>8.800</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ballantines  			12YO</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 750 ml de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>21.120</p>  		</td>  		<td>  			<p>1.760</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chivas  			Regal 12YO</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 1 litro de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>71.280</p>  		</td>  		<td>  			<p>5.940</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chivas  			Regal 12YO</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 750 ml de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>66.000</p>  		</td>  		<td>  			<p>5.500</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do produto | Unidades | Caixas |
+| --- | --- | --- | --- |
+| Whiskey Jameson | Caixas com 12 garrafas de 1 litro de uísque, de graduação alcoólica de 40% | 13.200 | 1.100 |
+| Vodca Absolut | Caixas com 12 garrafas de 1 litro de vodca, de graduação alcoólica de 40% | 55.200 | 4.600 |
+| Vodca Absolut | Caixas com 12 garrafas de 750 ml de vodca, de graduação alcoólica de 40% | 108.000 | 9.000 |
+| Ballantines Finest | Caixas com 12 garrafas de 1 litro de uísque, de graduação alcoólica de 40% | 57.600 | 4.800 |
+| Ballantines Finest | Caixas com 12 garrafas de 750 ml de uísque, de graduação alcoólica de 40% | 105.600 | 8.800 |
+| Ballantines 12YO | Caixas com 12 garrafas de 750 ml de uísque, de graduação alcoólica de 40% | 21.120 | 1.760 |
+| Chivas Regal 12YO | Caixas com 12 garrafas de 1 litro de uísque, de graduação alcoólica de 40% | 71.280 | 5.940 |
+| Chivas Regal 12YO | Caixas com 12 garrafas de 750 ml de uísque, de graduação alcoólica de 40% | 66.000 | 5.500 |
 
 Artigo 2~~º~~ - O importador terá o prazo de quinze dias, contados da publicação deste Ato Declaratório Executivo, para efetuar o pagamento dos selos e retirá-los nesta Delegacia da Receita Federal do Brasil.
 

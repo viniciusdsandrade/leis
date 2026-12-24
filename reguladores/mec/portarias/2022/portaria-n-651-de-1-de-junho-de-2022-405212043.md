@@ -21,6 +21,13 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 01/2021, publicado no DOU de 04/08/2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Instituto de Geociências</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Geologia</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Geologia Econômica e Mapeamento Geológico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 40 horas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.021754/2022-58</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ord Classif Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo Winck Lopes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Gustavo Souza Craveiro</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Instituto de Geociências |
+| --- | --- |
+| Departamento: Geologia | Área de Conhecimento: Geologia Econômica e Mapeamento Geológico |
+| Classe: Adjunto A | Regime de Trabalho: 40 horas |
+| Processo: 23066.021754/2022-58 | Vagas: 01 |
+| Ord Classif Geral | Nome |
+| 1º | Rodrigo Winck Lopes |
+| 2º | Gustavo Souza Craveiro |
 
 DENISE VIEIRA DA SILVA

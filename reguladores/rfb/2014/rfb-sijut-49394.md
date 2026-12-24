@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49394/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49394/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49394"
-sha256_texto: "1a9ac8943a7258aff66cc420fb6c9750373c2dca0fb16a4dd28c7b88f67b5d25"
+sha256_texto: "cfa772d99a4944e4f3e0d8bc380f296e7ebd31383c9dd2104886ad002c8d2c86"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PPE nº 1, de 21 de janeiro de 2014
@@ -43,8 +43,15 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CPF da pessoa física excluída
 
-<table>   <tr>    <td>    <p>080.346.908-05</p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>   </tr>  </table>
+| 080.346.908-05 | - | - |
+| --- | --- | --- |
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.002.735/0001-54</p>    </td>    <td>    <p>44.919.322/0001-04</p>    </td>    <td>    <p>66.599.390/0001-76</p>    </td>   </tr>   <tr>    <td>    <p>00.507.031/0001-33</p>    </td>    <td>    <p>52.212.594/0001-06</p>    </td>    <td>    <p>67.100.776/0001-54</p>    </td>   </tr>   <tr>    <td>    <p>03.429.053/0001-10</p>    </td>    <td>    <p>53.968.749/0001-93</p>    </td>    <td>    <p>68.302.876/0001-26</p>    </td>   </tr>   <tr>    <td>    <p>03.664.764/0001-70</p>    </td>    <td>    <p>54.228.283/0001-52</p>    </td>    <td>    <p>73.104.648/0001-81</p>    </td>   </tr>   <tr>    <td>    <p>04.286.580/0001-86</p>    </td>    <td>    <p>56.037.989/0001-62</p>    </td>    <td>    <p>96.258.371/0001-47</p>    </td>   </tr>   <tr>    <td>    <p>04.372.247/0001-90</p>    </td>    <td>    <p>65.955.726/0001-23</p>    </td>    <td>    <p>-</p>    </td>   </tr>  </table>
+| 00.002.735/0001-54 | 44.919.322/0001-04 | 66.599.390/0001-76 |
+| --- | --- | --- |
+| 00.507.031/0001-33 | 52.212.594/0001-06 | 67.100.776/0001-54 |
+| 03.429.053/0001-10 | 53.968.749/0001-93 | 68.302.876/0001-26 |
+| 03.664.764/0001-70 | 54.228.283/0001-52 | 73.104.648/0001-81 |
+| 04.286.580/0001-86 | 56.037.989/0001-62 | 96.258.371/0001-47 |
+| 04.372.247/0001-90 | 65.955.726/0001-23 | - |

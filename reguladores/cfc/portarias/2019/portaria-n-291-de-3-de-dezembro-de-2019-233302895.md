@@ -33,13 +33,40 @@ Considerando a necessidade de suplementar a despesa estimada anteriormente, para
 
 SUPLEMENTAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>1.243.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>343.000,00</p></td></tr><tr><td><p>6.3.1.2</p></td><td><p>BENEFÍCIOS ASSISTENCIAIS</p></td><td><p>8.000,00</p></td></tr><tr><td><p>6.3.1.2.01</p></td><td><p>BENEFÍCIOS ASSISTENCIAIS</p></td><td><p>8.000,00</p></td></tr><tr><td><p>6.3.1.2.01.01</p></td><td><p>BENEFÍCIOS ASSISTENCIAIS</p></td><td><p>8.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>135.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>135.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>135.000,00</p></td></tr><tr><td><p>6.3.1.5</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>200.000,00</p></td></tr><tr><td><p>6.3.1.5.01</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>200.000,00</p></td></tr><tr><td><p>6.3.1.5.01.01</p></td><td><p>SUBVENÇÕES</p></td><td><p>200.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>900.000,00</p></td></tr><tr><td><p>6.3.2.2</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>400.000,00</p></td></tr><tr><td><p>6.3.2.2.01</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>400.000,00</p></td></tr><tr><td><p>6.3.2.2.01.01</p></td><td><p>EMPRÉSTIMOS CONCEDIDOS</p></td><td><p>400.000,00</p></td></tr><tr><td><p>6.3.2.4</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>500.000,00</p></td></tr><tr><td><p>6.3.2.4.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>500.000,00</p></td></tr><tr><td><p>6.3.2.4.01.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>500.000,00</p></td></tr><tr><td><p>TOTAL DAS SUPLEMENTAÇÕES</p></td><td><p>1.243.000,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 1.243.000,00 |
+| 6.3.1 | DESPESAS CORRENTES | 343.000,00 |
+| 6.3.1.2 | BENEFÍCIOS ASSISTENCIAIS | 8.000,00 |
+| 6.3.1.2.01 | BENEFÍCIOS ASSISTENCIAIS | 8.000,00 |
+| 6.3.1.2.01.01 | BENEFÍCIOS ASSISTENCIAIS | 8.000,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 135.000,00 |
+| 6.3.1.3.02 | SERVIÇOS | 135.000,00 |
+| 6.3.1.3.02.01 | SERVIÇOS | 135.000,00 |
+| 6.3.1.5 | TRANSFERÊNCIAS CORRENTES | 200.000,00 |
+| 6.3.1.5.01 | TRANSFERÊNCIAS CORRENTES | 200.000,00 |
+| 6.3.1.5.01.01 | SUBVENÇÕES | 200.000,00 |
+| 6.3.2 | DESPESAS DE CAPITAL | 900.000,00 |
+| 6.3.2.2 | EMPRÉSTIMOS CONCEDIDOS | 400.000,00 |
+| 6.3.2.2.01 | EMPRÉSTIMOS CONCEDIDOS | 400.000,00 |
+| 6.3.2.2.01.01 | EMPRÉSTIMOS CONCEDIDOS | 400.000,00 |
+| 6.3.2.4 | TRANSFERÊNCIAS DE CAPITAL | 500.000,00 |
+| 6.3.2.4.01 | TRANSFERÊNCIAS DE CAPITAL | 500.000,00 |
+| 6.3.2.4.01.01 | TRANSFERÊNCIAS DE CAPITAL | 500.000,00 |
+| TOTAL DAS SUPLEMENTAÇÕES | 1.243.000,00 |  |
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
 ANULAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>1.243.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.243.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>USO DE BENS E SERVIÇOS</p></td><td><p>1.243.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>SERVIÇOS</p></td><td><p>1.243.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>SERVIÇOS</p></td><td><p>1.243.000,00</p></td></tr><tr><td><p>TOTAL DAS ANULAÇÕES</p></td><td><p>1.243.000,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 1.243.000,00 |
+| 6.3.1 | DESPESAS CORRENTES | 1.243.000,00 |
+| 6.3.1.3 | USO DE BENS E SERVIÇOS | 1.243.000,00 |
+| 6.3.1.3.02 | SERVIÇOS | 1.243.000,00 |
+| 6.3.1.3.02.01 | SERVIÇOS | 1.243.000,00 |
+| TOTAL DAS ANULAÇÕES | 1.243.000,00 |  |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua assinatura.
 

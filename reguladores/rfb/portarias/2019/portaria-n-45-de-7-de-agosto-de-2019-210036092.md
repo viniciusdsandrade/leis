@@ -21,7 +21,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BELÉM, tendo em vista a competência
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - Refis, por estarem configuradas as hipóteses de exclusão previstas nos incisos I, II, VIII e XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000, as pessoas jurídicas relacionadas abaixo, com efeitos a partir do mês subsequente à publicação deste ato, considerando tudo o que consta nos respectivos processos administrativos.
 
-<table><tr></tr><tr><td><p>NOME EMPRESARIAL</p></td><td><p>CNPJ</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>CASABLANCA POUSADAS LTDA</p></td><td><p>04.720.330/0001-02</p></td><td><p>10280-722.102/2018-71</p></td></tr><tr><td><p>ROSIMAR R DA COSTA</p></td><td><p>63.867.964/0001-51</p></td><td><p>10280-721.201/2019-17</p></td></tr><tr><td><p>PANIFICADORA SERRA DA ESTRELA LIMITADA MICROEMPRESA</p></td><td><p>83.274.258/0001-03</p></td><td><p>10280-722.186/2019-24</p></td></tr><tr><td><p>J L P PESSOA</p></td><td><p>84.200.484/0001-02</p></td><td><p>18380-720.029/2019-68</p></td></tr></table>
+| NOME EMPRESARIAL | CNPJ | PROCESSO |
+| --- | --- | --- |
+| CASABLANCA POUSADAS LTDA | 04.720.330/0001-02 | 10280-722.102/2018-71 |
+| ROSIMAR R DA COSTA | 63.867.964/0001-51 | 10280-721.201/2019-17 |
+| PANIFICADORA SERRA DA ESTRELA LIMITADA MICROEMPRESA | 83.274.258/0001-03 | 10280-722.186/2019-24 |
+| J L P PESSOA | 84.200.484/0001-02 | 18380-720.029/2019-68 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -43,4 +43,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Central de Regulação</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>Porte</p></td>      <td rowspan="1" colspan="1"><p>Valor Anual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>500270</p></td>      <td rowspan="1" colspan="1"><p>SMS</p></td>      <td rowspan="1" colspan="1"><p>Campo Grande</p></td>      <td rowspan="1" colspan="1"><p>Hospitalar</p></td>      <td rowspan="1" colspan="1"><p>5347149</p></td>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>799.200,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | Entidade | Município | Central de Regulação | CNES | Porte | Valor Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MS | 500270 | SMS | Campo Grande | Hospitalar | 5347149 | III | 799.200,00 |

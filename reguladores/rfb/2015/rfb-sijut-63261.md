@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63261/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63261/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63261"
-sha256_texto: "933bf065efb9304adcd4e96bd6a0962cc502871532741fd28a8e601cfe918ba2"
+sha256_texto: "3ea9fa6d9d3c495f299e0b9f5288c0256cdd5a37dd0a67029e2ca0e114864541"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 49, de 15 de abril de 2015
@@ -27,7 +27,24 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 “Art. 2º O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Seco Fino Chardonnay</p>  		</td>  		<td>  			<p>Marco  			Luigi</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Cabernet Sauvignon</p>  		</td>  		<td>  			<p>Marco  			Luigi</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Malbec</p>  		</td>  		<td>  			<p>Marco  			Luigi</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Marselan</p>  		</td>  		<td>  			<p>Marco  			Luigi</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Merlot</p>  		</td>  		<td>  			<p>Marco  			Luigi</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Cabernet Sauvignon</p>  		</td>  		<td>  			<p>Tributo</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Cabernet Sauvignon</p>  		</td>  		<td>  			<p>Tributo</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>5.000  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Merlot</p>  		</td>  		<td>  			<p>Tributo</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Merlot</p>  		</td>  		<td>  			<p>Tributo</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>5.000  			ml</p>  		</td>  	</tr>  	<tr>  		<td colspan="5">  			<p>Produtos  			elaborados e engarrafados por Cooperativa Vinícola  			Garibaldi Ltda. -  CNPJ 90.049.156/0001-50 –  			Garibaldi(RS).</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Espumante Natural Brut</p>  		</td>  		<td>  			<p>Marco  			Luigi</p>  		</td>  		<td>  			<p>2204.10.10</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Moscato Espumante</p>  		</td>  		<td>  			<p>Marco  			Luigi</p>  		</td>  		<td>  			<p>2204.10.90</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Espumante Natural Brut</p>  		</td>  		<td>  			<p>Tributo</p>  		</td>  		<td>  			<p>2204.10.10</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Espumante Natural Brut Prosseco</p>  		</td>  		<td>  			<p>Tributo</p>  		</td>  		<td>  			<p>2204.10.10</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Espumante Natural Demi-Sec</p>  		</td>  		<td>  			<p>Tributo</p>  		</td>  		<td>  			<p>2204.10.10</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>Descrição do Produto</td><td>Marca Comercial</td><td>Classificação Fiscal</td><td>Tipo do Recipiente</td><td>Capacidade do Recipiente</td></tr>
+<tr><td>Vinho Branco Seco Fino Chardonnay</td><td>Marco Luigi</td><td>2204.21.00</td><td>Não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Tinto Seco Fino Cabernet Sauvignon</td><td>Marco Luigi</td><td>2204.21.00</td><td>Não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Tinto Seco Fino Malbec</td><td>Marco Luigi</td><td>2204.21.00</td><td>Não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Tinto Seco Fino Marselan</td><td>Marco Luigi</td><td>2204.21.00</td><td>Não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Tinto Seco Fino Merlot</td><td>Marco Luigi</td><td>2204.21.00</td><td>Não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Tinto Seco Fino Cabernet Sauvignon</td><td>Tributo</td><td>2204.21.00</td><td>Não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Tinto Seco Fino Cabernet Sauvignon</td><td>Tributo</td><td>2204.29.11</td><td>Não retornável</td><td>5.000 ml</td></tr>
+<tr><td>Vinho Tinto Seco Fino Merlot</td><td>Tributo</td><td>2204.21.00</td><td>Não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Tinto Seco Fino Merlot</td><td>Tributo</td><td>2204.29.11</td><td>Não retornável</td><td>5.000 ml</td></tr>
+<tr><td colspan="5">Produtos elaborados e engarrafados por Cooperativa Vinícola Garibaldi Ltda. - CNPJ 90.049.156/0001-50 – Garibaldi(RS).</td></tr>
+<tr><td>Vinho Branco Espumante Natural Brut</td><td>Marco Luigi</td><td>2204.10.10</td><td>Não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Branco Moscato Espumante</td><td>Marco Luigi</td><td>2204.10.90</td><td>Não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Branco Espumante Natural Brut</td><td>Tributo</td><td>2204.10.10</td><td>Não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Branco Espumante Natural Brut Prosseco</td><td>Tributo</td><td>2204.10.10</td><td>Não retornável</td><td>750 ml</td></tr>
+<tr><td>Vinho Branco Espumante Natural Demi-Sec</td><td>Tributo</td><td>2204.10.10</td><td>Não retornável</td><td>750 ml</td></tr>
+</table>
 
 .”
 

@@ -23,7 +23,12 @@ O MINISTRO DE ESTADO DA CIDADANIA, no uso das competências lhe atribuídas pelo
 
 **Art. 1º** Prorrogar de Ofício a vigência dos Convênios a seguir relacionados, celebrados pela União, por intermédio do Ministério da Cidadania, em decorrência do atraso no cumprimento do cronograma de desembolso e na liberação de recursos, conforme apurado na Nota Técnica nº 38/2019, constante no processo nº 71000.008963/2019-18.
 
-<table><tr></tr><tr><td><p>Ordem</p></td><td><p>Nº do Processo</p></td><td><p>Convenente/UF</p></td><td><p>Convênio</p></td><td><p>SICONV</p></td><td><p>Data Final da Vigência Alterada</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>De</p></td><td><p>Para</p></td></tr><tr><td><p>1</p></td><td><p>71000.023749/2012-15</p></td><td><p>Secretaria de Estado da Agricultura, Pecuária, Pesca e Aquicultura/Alagoas</p></td><td><p>002/2012</p></td><td><p>769890</p></td><td><p>30/06/2019</p></td><td><p>30/12/2019</p></td></tr><tr><td><p>2</p></td><td><p>71000.078562/2017-63</p></td><td><p>Secretaria de Agricultura, Abastecimento e Desenvolvimento Rural/Distrito Federal</p></td><td><p>042/2017</p></td><td><p>857294</p></td><td><p>30/06/2019</p></td><td><p>27/10/2019</p></td></tr><tr><td><p>3</p></td><td><p>71000.029425/2016-14</p></td><td><p>Secretaria de Estado da Agricultura Familiar/Maranhão</p></td><td><p>001/2016</p></td><td><p>827965</p></td><td><p>31/12/2019</p></td><td><p>22/07/2020</p></td></tr></table>
+| Ordem | Nº do Processo | Convenente/UF | Convênio | SICONV | Data Final da Vigência Alterada |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | De | Para |
+| 1 | 71000.023749/2012-15 | Secretaria de Estado da Agricultura, Pecuária, Pesca e Aquicultura/Alagoas | 002/2012 | 769890 | 30/06/2019 | 30/12/2019 |
+| 2 | 71000.078562/2017-63 | Secretaria de Agricultura, Abastecimento e Desenvolvimento Rural/Distrito Federal | 042/2017 | 857294 | 30/06/2019 | 27/10/2019 |
+| 3 | 71000.029425/2016-14 | Secretaria de Estado da Agricultura Familiar/Maranhão | 001/2016 | 827965 | 31/12/2019 | 22/07/2020 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

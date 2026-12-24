@@ -41,7 +41,15 @@ CORAÇÃO: 24.11
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 03 18 PE 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Memorial São José/Rede Dor São Luiz.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 06.047.087/0092-76 .</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2517140 .</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Governador Agamenon Magalhães, n° 2291, Bairro: Santo Amaro, Recife/PE, CEP: 50.100 - 010.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 03 18 PE 03
+
+I - denominação: Hospital Memorial São José/Rede Dor São Luiz.
+
+II - CNPJ: 06.047.087/0092-76 .
+
+III - CNES: 2517140 .
+
+IV - endereço: Governador Agamenon Magalhães, n° 2291, Bairro: Santo Amaro, Recife/PE, CEP: 50.100 - 010.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,33 @@ CORAÇÃO: 24.11
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 18 PE 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Fernando Ribeiro de Moraes Neto, cirurgião cardiovascular, CRM 9398-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Ana Cintia Carneiro Leao, anestesiologista, CRM 12.687-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Anna Paula Lins Duarte, anestesiologista, CRM 10.041-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Antonio Silvino de Souza Teles, anestesiologista, CRM 11050-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Carlos Roberto Ribeiro de Moraes, cirurgião cardiovascular, CRM 1631-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Deuzeny de Oliveira Tenorio, cardiologista, CRM 3034-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Edmilson Cardoso dos Santos Filho, cirurgião cardiovascular, CRM 12006-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Euclides Martins Tenório, cirurgião cardiovascular, CRM 8113-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Fabiana Michelle Feitosa de Oliveira, cirurgiã cardiovascular, CRM 17185-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Flavio Hilton Feijo Cavalcanti Silva, clínica médica, CRM 16613-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Mariana Peixoto Carvalho de Alencar, cardiologista pediátrica, CRM 18.145-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Tereza Arraes de Alencar Pinheiro, cardiologista pediátrica, CRM 16.798-PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Waston Vieira Silva, anestesiologista, CRM 17951-PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 18 PE 03
+
+I - responsável técnico: Fernando Ribeiro de Moraes Neto, cirurgião cardiovascular, CRM 9398-PE;
+
+II - membro: Ana Cintia Carneiro Leao, anestesiologista, CRM 12.687-PE;
+
+III - membro: Anna Paula Lins Duarte, anestesiologista, CRM 10.041-PE;
+
+IV - membro: Antonio Silvino de Souza Teles, anestesiologista, CRM 11050-PE;
+
+V - membro: Carlos Roberto Ribeiro de Moraes, cirurgião cardiovascular, CRM 1631-PE;
+
+VI - membro: Deuzeny de Oliveira Tenorio, cardiologista, CRM 3034-PE;
+
+VII - membro: Edmilson Cardoso dos Santos Filho, cirurgião cardiovascular, CRM 12006-PE;
+
+VIII - membro: Euclides Martins Tenório, cirurgião cardiovascular, CRM 8113-PE;
+
+IX - membro: Fabiana Michelle Feitosa de Oliveira, cirurgiã cardiovascular, CRM 17185-PE;
+
+X - membro: Flavio Hilton Feijo Cavalcanti Silva, clínica médica, CRM 16613-PE;
+
+XI - membro: Mariana Peixoto Carvalho de Alencar, cardiologista pediátrica, CRM 18.145-PE;
+
+XII - membro: Tereza Arraes de Alencar Pinheiro, cardiologista pediátrica, CRM 16.798-PE;
+
+XIII - membro: Waston Vieira Silva, anestesiologista, CRM 17951-PE.
 
 **Art. 3°** A renovação de autorização concedida por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terá validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

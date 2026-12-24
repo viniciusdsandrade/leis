@@ -21,7 +21,23 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Boa Nova</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>017</p></td><td><p>19/02/2020</p></td><td><p>59051.008435/2020-00</p></td></tr><tr><td><p>MA</p></td><td><p>Grajaú</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>09</p></td><td><p>11/03/2020</p></td><td><p>59051.008247/2020-73</p></td></tr><tr><td><p>MG</p></td><td><p>Acaiaca</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>604</p></td><td><p>13/02/2020</p></td><td><p>59051.008055/2020-67</p></td></tr><tr><td><p>PA</p></td><td><p>Aveiro</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>023</p></td><td><p>20/02/2020</p></td><td><p>59051.008183/2020-19</p></td></tr><tr><td><p>PA</p></td><td><p>Itupiranga</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>015</p></td><td><p>21/03/2020</p></td><td><p>59051.008275/2020-91</p></td></tr><tr><td><p>PA</p></td><td><p>Parauapebas</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>364</p></td><td><p>26/03/2020</p></td><td><p>59051.008336/2020-10</p></td></tr><tr><td><p>RS</p></td><td><p>Benjamin Constant do Sul</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2.070</p></td><td><p>27/03/2020</p></td><td><p>59051.008448/2020-71</p></td></tr><tr><td><p>RS</p></td><td><p>Boa Vista do Cadeado</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>917</p></td><td><p>13/03/2020</p></td><td><p>59051.008398/2020-21</p></td></tr><tr><td><p>RS</p></td><td><p>Eugênio de Castro</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1821</p></td><td><p>19/03/2020</p></td><td><p>59051.008437/2020-91</p></td></tr><tr><td><p>RS</p></td><td><p>Itaara</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2306</p></td><td><p>10/03/2020</p></td><td><p>59051.008260/2020-22</p></td></tr><tr><td><p>RS</p></td><td><p>Itacurubi</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>009</p></td><td><p>17/03/2020</p></td><td><p>59051.008438/2020-35</p></td></tr><tr><td><p>RS</p></td><td><p>Paraí</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>002</p></td><td><p>13/01/2020</p></td><td><p>59051.008188/2020-33</p></td></tr><tr><td><p>RS</p></td><td><p>Machadinho</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>549</p></td><td><p>20/03/2020</p></td><td><p>59051.008420/2020-33</p></td></tr><tr><td><p>RS</p></td><td><p>Saldanha Marinho</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>036</p></td><td><p>31/03/2020</p></td><td><p>59051.008431/2020-13</p></td></tr><tr><td><p>RS</p></td><td><p>São José do Ouro</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>018</p></td><td><p>17/03/2020</p></td><td><p>59051.008441/2020-59</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Boa Nova | Estiagem - 1.4.1.1.0 | 017 | 19/02/2020 | 59051.008435/2020-00 |
+| MA | Grajaú | Inundações - 1.2.1.0.0 | 09 | 11/03/2020 | 59051.008247/2020-73 |
+| MG | Acaiaca | Chuvas Intensas - 1.3.2.1.4 | 604 | 13/02/2020 | 59051.008055/2020-67 |
+| PA | Aveiro | Inundações - 1.2.1.0.0 | 023 | 20/02/2020 | 59051.008183/2020-19 |
+| PA | Itupiranga | Chuvas Intensas - 1.3.2.1.4 | 015 | 21/03/2020 | 59051.008275/2020-91 |
+| PA | Parauapebas | Inundações - 1.2.1.0.0 | 364 | 26/03/2020 | 59051.008336/2020-10 |
+| RS | Benjamin Constant do Sul | Estiagem - 1.4.1.1.0 | 2.070 | 27/03/2020 | 59051.008448/2020-71 |
+| RS | Boa Vista do Cadeado | Estiagem - 1.4.1.1.0 | 917 | 13/03/2020 | 59051.008398/2020-21 |
+| RS | Eugênio de Castro | Estiagem - 1.4.1.1.0 | 1821 | 19/03/2020 | 59051.008437/2020-91 |
+| RS | Itaara | Estiagem - 1.4.1.1.0 | 2306 | 10/03/2020 | 59051.008260/2020-22 |
+| RS | Itacurubi | Estiagem - 1.4.1.1.0 | 009 | 17/03/2020 | 59051.008438/2020-35 |
+| RS | Paraí | Estiagem - 1.4.1.1.0 | 002 | 13/01/2020 | 59051.008188/2020-33 |
+| RS | Machadinho | Estiagem - 1.4.1.1.0 | 549 | 20/03/2020 | 59051.008420/2020-33 |
+| RS | Saldanha Marinho | Estiagem - 1.4.1.1.0 | 036 | 31/03/2020 | 59051.008431/2020-13 |
+| RS | São José do Ouro | Estiagem - 1.4.1.1.0 | 018 | 17/03/2020 | 59051.008441/2020-59 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

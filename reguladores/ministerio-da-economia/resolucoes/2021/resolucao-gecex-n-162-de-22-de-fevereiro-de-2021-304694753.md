@@ -23,7 +23,11 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Ficam incluídos no Anexo Único da Resolução nº 17, de 17 de março de 2020, do Comitê-Executivo de Gestão da Câmara de Comércio Exterior, os itens relacionados abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2933.49.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 007 - Besilato de cisatracúrio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2934.30.10</p></td>      <td rowspan="1" colspan="1"><p>Maleato de metotrimeprazina (maleato de levomepromazina)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2934.99.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Brometo de rocurônio</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO |
+| --- | --- |
+| 2933.49.90 | Ex 007 - Besilato de cisatracúrio |
+| 2934.30.10 | Maleato de metotrimeprazina (maleato de levomepromazina) |
+| 2934.99.19 | Ex 001 - Brometo de rocurônio |
 
 **Art. 2º** Esta Resolução entrará em vigor no dia seguinte à data de sua publicação.
 

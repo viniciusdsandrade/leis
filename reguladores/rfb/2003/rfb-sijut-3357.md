@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3357/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3357/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3357"
-sha256_texto: "8c0beff87bbccc8b9ef89c2fe38cf1e8ca20b0857ae3299781fc725d60f35045"
+sha256_texto: "51d83b2fb2cd51e1c9ed803edaf9530fa3dbce1dc22926dafabf635d78e0d946"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 5, de 25 de fevereiro de 2003
@@ -31,199 +31,232 @@ Capacidade do Recipiente: de 181 ml a 375 ml
 
 85.142.420/0001-65 Birita 101 2206.00.90 85.142.420/0001-65 3 Pipas 2206.00.90
 
-<table>   <tbody><tr>    <td>    <p>85.142.420/0001-65</p>      <p>85.142.420/0001-65</p>      </td>     <td>    <p>Birita 101</p>      <p>3 Pipas</p>      </td>    <td>    <p>2206.00.90</p>      <p>2206.00.90</p>       </td>    </tr>  </tbody></table>
+| 85.142.420/0001-65<br>85.142.420/0001-65 | Birita 101<br>3 Pipas | 2206.00.90<br>2206.00.90 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra D
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>    <tbody><tr>    <td>    <p><strong>CNPJ</strong></p>      </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>      </td>    <td>     <p><strong>CÓD. TIPI/NCM</strong></p>      </td>    </tr>  </tbody></table>
+| **CNPJ** | **MARCA COMERCIAL** | **CÓD. TIPI/NCM** |
+| --- | --- | --- |
 
 Capacidade do Recipiente: até 180ml
 
 00.999.018/0001/49 Macaubana 2208.40.00
 
-<table>   <tbody><tr>    <td>    <p>00.999.018/0001/49</p>      </td>    <td>    <p>Macaubana</p>       </td>    <td>    <p>2208.40.00 </p>      </td>    </tr>  </tbody></table>
+| 00.999.018/0001/49 | Macaubana | 2208.40.00 |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 85.142.420/0001-65 85.142.420/0001-65 Birita 101 3 Pipas 2206.00.90 2206.00.90
 
-<table>   <tbody><tr>    <td>    <p>85.142.420/0001-65</p>      <p>85.142.420/0001-65</p>      </td>     <td>    <p>Birita 101</p>      <p>3 Pipas</p>      </td>    <td>    <p>2206.00.90</p>      <p>2206.00.90</p>       </td>    </tr>  </tbody></table>
+| 85.142.420/0001-65<br>85.142.420/0001-65 | Birita 101<br>3 Pipas | 2206.00.90<br>2206.00.90 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra E
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>    <tbody><tr>    <td>    <p><strong>CNPJ</strong></p>      </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>      </td>    <td>     <p><strong>CÓD. TIPI/NCM</strong></p>      </td>    </tr>  </tbody></table>
+| **CNPJ** | **MARCA COMERCIAL** | **CÓD. TIPI/NCM** |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 376 a 670 ml
 
 30.547.814/0001-01 56.925.019/0001-01 Catuaba Jacutinga Catuaba Felina 2205.10.00 2205.10.00
 
-<table>   <tbody><tr>    <td>    <p>30.547.814/0001-01</p>      <p>56.925.019/0001-01</p>      </td>    <td>    <p>Catuaba Jacutinga</p>       <p>Catuaba Felina</p>      </td>    <td>    <p>2205.10.00</p>      <p>2205.10.00</p>      </td>    </tr>   </tbody></table>
+| 30.547.814/0001-01<br>56.925.019/0001-01 | Catuaba Jacutinga<br>Catuaba Felina | 2205.10.00<br>2205.10.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra F
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>    <tbody><tr>    <td>    <p><strong>CNPJ</strong></p>      </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>      </td>    <td>     <p><strong>CÓD. TIPI/NCM</strong></p>      </td>    </tr>  </tbody></table>
+| **CNPJ** | **MARCA COMERCIAL** | **CÓD. TIPI/NCM** |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 181 ml a 375 ml
 
 18.209.155/0001-06 85.142.420/0001-65 Selene Kislla 2208.40.00 2208.90.00
 
-<table>    <tbody><tr>    <td>    <p>18.209.155/0001-06</p>      <p>85.142.420/0001-65</p>      </td>    <td>    <p>Selene</p>       <p>Kislla</p>      </td>    <td>    <p>2208.40.00</p>      <p>2208.90.00</p>      </td>    </tr>   </tbody></table>
+| 18.209.155/0001-06<br>85.142.420/0001-65 | Selene<br>Kislla | 2208.40.00<br>2208.90.00 |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 376 a 670 ml
 
 56.925.019/0001-01 Rabo de Galo Rei de Terreiro 2208.90.00
 
-<table>   <tbody><tr>    <td>     <p>56.925.019/0001-01</p>      </td>    <td>    <p>Rabo de Galo Rei de Terreiro</p>      </td>    <td>    <p>2208.90.00</p>       </td>    </tr>  </tbody></table>
+| 56.925.019/0001-01 | Rabo de Galo Rei de Terreiro | 2208.90.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra G
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>    <tbody><tr>    <td>    <p><strong>CNPJ</strong></p>      </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>      </td>    <td>     <p><strong>CÓD. TIPI/NCM</strong></p>      </td>    </tr>  </tbody></table>
+| **CNPJ** | **MARCA COMERCIAL** | **CÓD. TIPI/NCM** |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 181 ml a 375 ml
 
 03.246.312/0001-78 Xiboquinha Philadelphia 2208.90.00
 
-<table>   <tbody><tr>    <td>    <p>03.246.312/0001-78</p>      </td>    <td>    <p>Xiboquinha Philadelphia</p>      </td>     <td>    <p>2208.90.00</p>      </td>    </tr>  </tbody></table>
+| 03.246.312/0001-78 | Xiboquinha Philadelphia | 2208.90.00 |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 376 ml a 670 ml
 
 00.999.018/0001-49 Macaubana 2208.40.00
 
-<table>   <tbody><tr>    <td>    <p>00.999.018/0001-49</p>      </td>    <td>    <p>Macaubana</p>       </td>    <td>    <p>2208.40.00</p>      </td>    </tr>  </tbody></table>
+| 00.999.018/0001-49 | Macaubana | 2208.40.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra H
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>    <tbody><tr>    <td>    <p><strong>CNPJ</strong></p>      </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>      </td>    <td>     <p><strong>CÓD. TIPI/NCM</strong></p>      </td>    </tr>  </tbody></table>
+| **CNPJ** | **MARCA COMERCIAL** | **CÓD. TIPI/NCM** |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671ml a 1000 ml
 
 02.799.358/0001-51 94.553.906/000-87 89.962.773/0001-62 91.923.367/0001-32 Bambini Bianco Rey San Martin Monte Belo 2205.10.00 2205.10.00 2205.10.00 2205.10.00
 
-<table>   <tbody><tr>    <td>    <p>02.799.358/0001-51</p>      <p>94.553.906/000-87</p>       <p>89.962.773/0001-62</p>      <p>91.923.367/0001-32</p>      </td>    <td>    <p>Bambini Bianco</p>      <p>Rey</p>      <p>San Martin</p>       <p>Monte Belo</p>      </td>    <td>    <p>2205.10.00</p>      <p>2205.10.00</p>      <p>2205.10.00</p>      <p>2205.10.00</p>       </td>    </tr>  </tbody></table>
+| 02.799.358/0001-51<br>94.553.906/000-87<br>89.962.773/0001-62<br>91.923.367/0001-32 | Bambini Bianco<br>Rey<br>San Martin<br>Monte Belo | 2205.10.00<br>2205.10.00<br>2205.10.00<br>2205.10.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra I
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>    <tbody><tr>    <td>    <p><strong>CNPJ</strong></p>      </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>      </td>    <td>     <p><strong>CÓD. TIPI/NCM</strong></p>      </td>    </tr>  </tbody></table>
+| **CNPJ** | **MARCA COMERCIAL** | **CÓD. TIPI/NCM** |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 376 ml a 670 ml
 
 58.551.326/001-97 75.477.893/0001-60 Do Barril Xodó 2208.40.00 2208.40.00
 
-<table>   <tbody><tr>    <td>    <p>58.551.326/001-97</p>      <p>75.477.893/0001-60</p>      </td>    <td>    <p>Do Barril</p>       <p>Xodó</p>      </td>    <td>    <p>2208.40.00</p>      <p>2208.40.00</p>      </td>    </tr>   </tbody></table>
+| 58.551.326/001-97<br>75.477.893/0001-60 | Do Barril<br>Xodó | 2208.40.00<br>2208.40.00 |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 02.799.358/0001-51 Sanjo-zé 2208.90.00
 
-<table>   <tbody><tr>    <td>     <p>02.799.358/0001-51</p>      </td>    <td>    <p>Sanjo-zé</p>      </td>    <td>    <p> 2208.90.00</p>       </td>    </tr>  </tbody></table>
+| 02.799.358/0001-51 | Sanjo-zé | 2208.90.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra J
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>    <tbody><tr>    <td>    <p><strong>CNPJ</strong></p>      </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>      </td>    <td>     <p><strong>CÓD. TIPI/NCM</strong></p>      </td>    </tr>  </tbody></table>
+| **CNPJ** | **MARCA COMERCIAL** | **CÓD. TIPI/NCM** |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 85.142.420/0001-65 Kislla 2208.90.00
 
-<table>   <tbody><tr>    <td>    <p>85.142.420/0001-65</p>      </td>    <td>    <p>Kislla</p>      </td>     <td>    <p>2208.90.00</p>      </td>    </tr>  </tbody></table>
+| 85.142.420/0001-65 | Kislla | 2208.90.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra K
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>    <tbody><tr>    <td>    <p><strong>CNPJ</strong></p>      </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>      </td>    <td>     <p><strong>CÓD. TIPI/NCM</strong></p>      </td>    </tr>  </tbody></table>
+| **CNPJ** | **MARCA COMERCIAL** | **CÓD. TIPI/NCM** |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 02.134.918/0001-59 91.923.367/0001-32 97 Monte Belo 2208.90.00 2208.90.00
 
-<table>   <tbody><tr>    <td>    <p>02.134.918/0001-59</p>      <p>91.923.367/0001-32</p>      </td>     <td>    <p>97</p>      <p>Monte Belo</p>      </td>    <td>    <p>2208.90.00</p>      <p>2208.90.00</p>       </td>    </tr>  </tbody></table>
+| 02.134.918/0001-59<br>91.923.367/0001-32 | 97<br>Monte Belo | 2208.90.00<br>2208.90.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra L
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>    <tbody><tr>    <td>    <p><strong>CNPJ</strong></p>      </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>      </td>    <td>     <p><strong>CÓD. TIPI/NCM</strong></p>      </td>    </tr>  </tbody></table>
+| **CNPJ** | **MARCA COMERCIAL** | **CÓD. TIPI/NCM** |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 02.799.358/0001-51 02.799.358/0001-51 Fogo Caliente Super 10 2208.70.00 2208.40.00
 
-<table>   <tbody><tr>    <td>    <p>02.799.358/0001-51</p>      <p>02.799.358/0001-51</p>      </td>    <td>    <p>Fogo Caliente</p>       <p>Super 10</p>      </td>    <td>    <p>2208.70.00</p>      <p>2208.40.00</p>      </td>    </tr>   </tbody></table>
+| 02.799.358/0001-51<br>02.799.358/0001-51 | Fogo Caliente<br>Super 10 | 2208.70.00<br>2208.40.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra N
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>    <tbody><tr>    <td>    <p><strong>CNPJ</strong></p>      </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>      </td>    <td>     <p><strong>CÓD. TIPI/NCM</strong></p>      </td>    </tr>  </tbody></table>
+| **CNPJ** | **MARCA COMERCIAL** | **CÓD. TIPI/NCM** |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 376 ml a 670 ml
 
 00.102.683/0001-98 Jacaré 2208.40.00
 
-<table>    <tbody><tr>    <td>    <p>00.102.683/0001-98</p>      </td>    <td>    <p>Jacaré</p>      </td>    <td>     <p>2208.40.00</p>      </td>    </tr>  </tbody></table>
+| 00.102.683/0001-98 | Jacaré | 2208.40.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra P
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>    <tbody><tr>    <td>    <p><strong>CNPJ</strong></p>      </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>      </td>    <td>     <p><strong>CÓD. TIPI/NCM</strong></p>      </td>    </tr>  </tbody></table>
+| **CNPJ** | **MARCA COMERCIAL** | **CÓD. TIPI/NCM** |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 04.078.533/0001-47 Enseada 2205.10.00
 
-<table>   <tbody><tr>    <td>    <p>04.078.533/0001-47</p>      </td>    <td>    <p>Enseada</p>       </td>    <td>    <p>2205.10.00</p>      </td>    </tr>  </tbody></table>
+| 04.078.533/0001-47 | Enseada | 2205.10.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra Q
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>    <tbody><tr>    <td>    <p><strong>CNPJ</strong></p>      </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>      </td>    <td>     <p><strong>CÓD. TIPI/NCM</strong></p>      </td>    </tr>  </tbody></table>
+| **CNPJ** | **MARCA COMERCIAL** | **CÓD. TIPI/NCM** |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 00.102.683/0001-98 Goiás 2208.90.00
 
-<table>   <tbody><tr>    <td>    <p>00.102.683/0001-98</p>      </td>     <td>    <p>Goiás</p>      </td>    <td>    <p>2208.90.00</p>      </td>    </tr>  </tbody></table>
+| 00.102.683/0001-98 | Goiás | 2208.90.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra R
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>    <tbody><tr>    <td>    <p><strong>CNPJ</strong></p>      </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>      </td>    <td>     <p><strong>CÓD. TIPI/NCM</strong></p>      </td>    </tr>  </tbody></table>
+| **CNPJ** | **MARCA COMERCIAL** | **CÓD. TIPI/NCM** |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 00.102.683/0001-98 Goiás 2208.70.00
 
-<table>   <tbody><tr>    <td>     <p>00.102.683/0001-98</p>      </td>    <td>    <p>Goiás</p>      </td>    <td>    <p>2208.70.00</p>       </td>    </tr>  </tbody></table>
+| 00.102.683/0001-98 | Goiás | 2208.70.00 |
+| --- | --- | --- |
 
 Produtos Classificados na Letra S
 
 CNPJ MARCA COMERCIAL CÓD. TIPI/NCM
 
-<table>    <tbody><tr>    <td>    <p><strong>CNPJ</strong></p>      </td>    <td>    <p><strong>MARCA COMERCIAL</strong></p>      </td>    <td>     <p><strong>CÓD. TIPI/NCM</strong></p>      </td>    </tr>  </tbody></table>
+| **CNPJ** | **MARCA COMERCIAL** | **CÓD. TIPI/NCM** |
+| --- | --- | --- |
 
 Capacidade do Recipiente: de 671 ml a 1000 ml
 
 04.078.533/0001-47 04.078.533/0001-47 04.078.533/0001-47 Abusada Leão Bravo Enseada 2208.90.00 2208.90.00 2208.70.00
 
-<table>   <tbody><tr>    <td>    <p>04.078.533/0001-47</p>      <p>04.078.533/0001-47</p>      <p>04.078.533/0001-47</p>      </td>     <td>    <p>Abusada</p>      <p>Leão Bravo</p>      <p>Enseada</p>      </td>    <td>    <p>2208.90.00</p>       <p>2208.90.00</p>      <p>2208.70.00</p>           </td>    </tr>  </tbody></table>
+| 04.078.533/0001-47<br>04.078.533/0001-47<br>04.078.533/0001-47 | Abusada<br>Leão Bravo<br>Enseada | 2208.90.00<br>2208.90.00<br>2208.70.00 |
+| --- | --- | --- |
 
 **Art. 2º** Este Ato Declaratório Executivo produz efeitos a partir de 1º de março de 2003.
 

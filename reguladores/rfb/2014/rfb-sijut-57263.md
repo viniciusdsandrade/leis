@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57263/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57263/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57263"
-sha256_texto: "eece2aa68dd84f9cf5de14325fdd9272d1a6a1ef9a86654b1a4fbfe4c7c004c5"
+sha256_texto: "f04c17c5a4a59fa0a68d284aa76df1ba699df1bfec9d744db42889e71b09430f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 173, de 13 de outubro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIRO, no us
 
 **Art. 1º** Cancelada a seguinte inscrição no registro de Ajudante de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>José  			Luiz Lopes de Andrade</p>  		</td>  		<td>  			<p>026.318.818-34</p>  		</td>  		<td>  			<p>10074.721653/2014-20</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| José Luiz Lopes de Andrade | 026.318.818-34 | 10074.721653/2014-20 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

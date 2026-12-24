@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62142/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62142/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62142"
-sha256_texto: "24b7230cdcd5374591964ed531784549b42b4595528bbae56c36194f910b8537"
+sha256_texto: "cc08249fc486409cb5129599f50b34ad7a14bd77d92af5a0be83e894617e85d1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 23, de 13 de março de 2015
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIRO, no us
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCELO  			MOTA CORREIA</p>  		</td>  		<td>  			<p>014.025.727-60</p>  		</td>  		<td>  			<p>10074.720138/2015-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCOS  			PAULO BARRETO FERREIRA</p>  		</td>  		<td>  			<p>057.002.337-89</p>  		</td>  		<td>  			<p>10074.720070/2015-62</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>UDISON  			ARAUJO RANGEL</p>  		</td>  		<td>  			<p>129.887.337-16</p>  		</td>  		<td>  			<p>10074.720077/2015-84</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| MARCELO MOTA CORREIA | 014.025.727-60 | 10074.720138/2015-11 |
+| MARCOS PAULO BARRETO FERREIRA | 057.002.337-89 | 10074.720070/2015-62 |
+| UDISON ARAUJO RANGEL | 129.887.337-16 | 10074.720077/2015-84 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -27,6 +27,286 @@ O MINISTRO DE ESTADO DO PLANEJAMENTO, DESENVOLVIMENTO E GESTÃO, tendo em vista 
 
 ESTEVES PEDRO COLNAGO JUNIOR
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25- Energia</p></td><td><p>124.190.000</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>133.763.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>124.190.000</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>133.763.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25- Energia</p></td><td><p>124.190.000</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>124.190.000</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>9.573.099</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>133.763.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2022- Combustíveis</p></td><td><p>93.000.000</p></td></tr><tr><td><p>2053- Petróleo e Gás</p></td><td><p>31.190.000</p></td></tr><tr><td><p>2086- Transporte Aquaviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>133.763.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR ÓRGÃO</p></td></tr><tr><td><p>32000- Ministério de Minas e Energia</p></td><td><p>124.190.000</p></td></tr><tr><td><p>39000- Ministério dos Transportes, Portos e Aviação Civil</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>133.763.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495- Recursos do Orçamento de Investimento</p></td><td><p>133.763.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>133.763.099</p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753 - Combustíveis Minerais</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>124.190.000</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2022 - Combustíveis</p></td><td><p>93.000.000</p></td></tr><tr><td><p>2053 - Petróleo e Gás</p></td><td><p>31.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753 - Combustíveis Minerais</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>124.190.000</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2022 - Combustíveis</p></td><td><p>93.000.000</p></td></tr><tr><td><p>2053 - Petróleo e Gás</p></td><td><p>31.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2022</p></td><td><p>Combustíveis</p></td><td><p>93.000.000</p></td></tr><tr><td></td><td></td><td><p>PROJETOS</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 753</p></td><td><p>2022 1P65</p></td><td><p>Implantação da Refinaria Abreu e Lima, em Recife (PE)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>93.000.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2022 1P65 0026</p></td><td><p>Implantação da Refinaria Abreu e Lima, em Recife (PE) - No Estado de Pernambuco</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>93.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>5</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>93.000.000</p></td></tr><tr><td><p>2053</p></td><td><p>Petróleo e Gás</p></td><td><p>31.190.000</p></td></tr><tr><td></td><td></td><td><p>PROJETOS</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 753</p></td><td><p>2053 14KK</p></td><td><p>Ampliação da Capacidade de Processamento de Gás Natural no Terminal de Cabiúnas (RJ), Fase II, para 28 MM m3/dia na Bacia de Santos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>31.190.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 14KK 0033</p></td><td><p>Ampliação da Capacidade de Processamento de Gás Natural no Terminal de Cabiúnas (RJ), Fase II, para 28 MM m3/dia na Bacia de Santos - No Estado do Rio de Janeiro</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>31.190.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>5</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>31.190.000</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>784 - Transporte Hidroviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>9.573.099</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2086 - Transporte Aquaviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>39211 - Companhia Docas do Espírito Santo - CODESA</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil</p></td><td></td></tr><tr><td><p>UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>784 - Transporte Hidroviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>9.573.099</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2086 - Transporte Aquaviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil</p></td></tr><tr><td><p>UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2086</p></td><td><p>Transporte Aquaviário</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td><td><p>PROJETOS</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 784</p></td><td><p>2086 143D</p></td><td><p>Construção de Cais na Região dos Dolfins do Atalaia, no Porto de Vitória (ES)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>9.573.099</p></td></tr><tr><td><p>26 784</p></td><td><p>2086 143D 0032</p></td><td><p>Construção de Cais na Região dos Dolfins do Atalaia, no Porto de Vitória (ES) - No Estado do Espírito Santo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td><td><p>Obra executada (percentual de execução física): 3</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td></tr></table>
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25- Energia | 124.190.000 |  |  |  |  |  |  |  |  |
+| 26- Transporte | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 133.763.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 124.190.000 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 133.763.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25- Energia | 124.190.000 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 124.190.000 |  |  |  |  |  |  |  |  |
+| 26- Transporte | 9.573.099 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 133.763.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2022- Combustíveis | 93.000.000 |  |  |  |  |  |  |  |  |
+| 2053- Petróleo e Gás | 31.190.000 |  |  |  |  |  |  |  |  |
+| 2086- Transporte Aquaviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 133.763.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR ÓRGÃO |  |  |  |  |  |  |  |  |  |
+| 32000- Ministério de Minas e Energia | 124.190.000 |  |  |  |  |  |  |  |  |
+| 39000- Ministério dos Transportes, Portos e Aviação Civil | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 133.763.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495- Recursos do Orçamento de Investimento | 133.763.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 133.763.099 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753 - Combustíveis Minerais | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 124.190.000 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2022 - Combustíveis | 93.000.000 |  |  |  |  |  |  |  |  |
+| 2053 - Petróleo e Gás | 31.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 32230 - Petróleo Brasileiro S.A. - PETROBRAS | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753 - Combustíveis Minerais | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 124.190.000 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2022 - Combustíveis | 93.000.000 |  |  |  |  |  |  |  |  |
+| 2053 - Petróleo e Gás | 31.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2022 | Combustíveis | 93.000.000 |  |  |  |  |  |  |  |
+|  |  | PROJETOS |  |  |  |  |  |  |  |
+| 25 753 | 2022 1P65 | Implantação da Refinaria Abreu e Lima, em Recife (PE) |  |  |  |  |  |  | 93.000.000 |
+| 25 753 | 2022 1P65 0026 | Implantação da Refinaria Abreu e Lima, em Recife (PE) - No Estado de Pernambuco |  |  |  |  |  |  | 93.000.000 |
+|  |  |  | I | 4-INV | 5 | 90 | 0 | 495 | 93.000.000 |
+| 2053 | Petróleo e Gás | 31.190.000 |  |  |  |  |  |  |  |
+|  |  | PROJETOS |  |  |  |  |  |  |  |
+| 25 753 | 2053 14KK | Ampliação da Capacidade de Processamento de Gás Natural no Terminal de Cabiúnas (RJ), Fase II, para 28 MM m3/dia na Bacia de Santos |  |  |  |  |  |  | 31.190.000 |
+| 25 753 | 2053 14KK 0033 | Ampliação da Capacidade de Processamento de Gás Natural no Terminal de Cabiúnas (RJ), Fase II, para 28 MM m3/dia na Bacia de Santos - No Estado do Rio de Janeiro |  |  |  |  |  |  | 31.190.000 |
+|  |  |  | I | 4-INV | 5 | 90 | 0 | 495 | 31.190.000 |
+| TOTAL - INVESTIMENTOS | 124.190.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 784 - Transporte Hidroviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 9.573.099 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2086 - Transporte Aquaviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 39211 - Companhia Docas do Espírito Santo - CODESA | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 784 - Transporte Hidroviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 9.573.099 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2086 - Transporte Aquaviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2086 | Transporte Aquaviário | 9.573.099 |  |  |  |  |  |  |  |
+|  |  | PROJETOS |  |  |  |  |  |  |  |
+| 26 784 | 2086 143D | Construção de Cais na Região dos Dolfins do Atalaia, no Porto de Vitória (ES) |  |  |  |  |  |  | 9.573.099 |
+| 26 784 | 2086 143D 0032 | Construção de Cais na Região dos Dolfins do Atalaia, no Porto de Vitória (ES) - No Estado do Espírito Santo |  |  |  |  |  |  | 9.573.099 |
+|  |  | Obra executada (percentual de execução física): 3 | I | 4-INV | 3 | 90 | 0 | 495 | 9.573.099 |
+| TOTAL - INVESTIMENTOS | 9.573.099 |  |  |  |  |  |  |  |  |
 
-<table><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25- Energia</p></td><td><p>124.190.000</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>133.763.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>124.190.000</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>133.763.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25- Energia</p></td><td><p>124.190.000</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>124.190.000</p></td></tr><tr><td><p>26- Transporte</p></td><td><p>9.573.099</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>133.763.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2022- Combustíveis</p></td><td><p>124.190.000</p></td></tr><tr><td><p>2086- Transporte Aquaviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>133.763.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR ÓRGÃO</p></td></tr><tr><td><p>32000- Ministério de Minas e Energia</p></td><td><p>124.190.000</p></td></tr><tr><td><p>39000- Ministério dos Transportes, Portos e Aviação Civil</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>133.763.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495- Recursos do Orçamento de Investimento</p></td><td><p>133.763.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>133.763.099</p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753 - Combustíveis Minerais</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>124.190.000</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2022 - Combustíveis</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753 - Combustíveis Minerais</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>124.190.000</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2022 - Combustíveis</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>124.190.000</p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2022</p></td><td><p>Combustíveis</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td><td><p>PROJETOS</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 753</p></td><td><p>2022 12O9</p></td><td><p>Implantação de Refinaria no Complexo Petroquímico do Rio de Janeiro, com Capacidade Nominal de 150 mil bpd (RJ)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>124.190.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2022 12O9 0033</p></td><td><p>Implantação de Refinaria no Complexo Petroquímico do Rio de Janeiro, com Capacidade Nominal de 150 mil bpd (RJ) - No Estado do Rio de Janeiro</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>5</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>124.190.000</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>124.190.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>784 - Transporte Hidroviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>9.573.099</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2086 - Transporte Aquaviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>39211 - Companhia Docas do Espírito Santo - CODESA</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil</p></td><td></td></tr><tr><td><p>UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>784 - Transporte Hidroviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>26 - Transporte</p></td><td><p>9.573.099</p></td></tr><tr><td><p>784- Transporte Hidroviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2086 - Transporte Aquaviário</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>9.573.099</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>9.573.099</p></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil</p></td></tr><tr><td><p>UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2086</p></td><td><p>Transporte Aquaviário</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td><td><p>PROJETOS</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>26 784</p></td><td><p>2086 14KJ</p></td><td><p>Implantação de Sistema de Apoio à Gestão de Tráfego de Navios</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.396.865</p></td></tr><tr><td><p>26 784</p></td><td><p>2086 14KJ 0032</p></td><td><p>Implantação de Sistema de Apoio à Gestão de Tráfego de Navios - No Estado do Espírito Santo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.396.865</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>1.396.865</p></td></tr><tr><td><p>26 784</p></td><td><p>2086 14KM</p></td><td><p>Implantação de Sistema Portuário de Monitoramento de Cargas e da Cadeia Logística</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.044.145</p></td></tr><tr><td><p>26 784</p></td><td><p>2086 14KM 0032</p></td><td><p>Implantação de Sistema Portuário de Monitoramento de Cargas e da Cadeia Logística - No Estado do Espírito Santo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.044.145</p></td></tr><tr><td></td><td></td><td><p>Implantação realizada (percentual de execução física): 17</p></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>7.044.145</p></td></tr><tr><td><p>26 784</p></td><td><p>2086 14RC</p></td><td><p>Implantação do Programa de Conformidade do Gerenciamento de Resíduos Sólidos e Efluentes Líquidos nos Portos Marítimos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.132.089</p></td></tr><tr><td><p>26 784</p></td><td><p>2086 14RC 0032</p></td><td><p>Implantação do Programa de Conformidade do Gerenciamento de Resíduos Sólidos e Efluentes Líquidos nos Portos Marítimos - No Estado do Espírito Santo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.132.089</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>1.132.089</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>9.573.099</p></td></tr><tr><td></td><td></td></tr></table>
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25- Energia | 124.190.000 |  |  |  |  |  |  |  |  |
+| 26- Transporte | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 133.763.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 124.190.000 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 133.763.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25- Energia | 124.190.000 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 124.190.000 |  |  |  |  |  |  |  |  |
+| 26- Transporte | 9.573.099 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 133.763.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2022- Combustíveis | 124.190.000 |  |  |  |  |  |  |  |  |
+| 2086- Transporte Aquaviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 133.763.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR ÓRGÃO |  |  |  |  |  |  |  |  |  |
+| 32000- Ministério de Minas e Energia | 124.190.000 |  |  |  |  |  |  |  |  |
+| 39000- Ministério dos Transportes, Portos e Aviação Civil | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 133.763.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495- Recursos do Orçamento de Investimento | 133.763.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 133.763.099 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753 - Combustíveis Minerais | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 124.190.000 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2022 - Combustíveis | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 32230 - Petróleo Brasileiro S.A. - PETROBRAS | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753 - Combustíveis Minerais | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 124.190.000 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2022 - Combustíveis | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 124.190.000 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 124.190.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2022 | Combustíveis | 124.190.000 |  |  |  |  |  |  |  |
+|  |  | PROJETOS |  |  |  |  |  |  |  |
+| 25 753 | 2022 12O9 | Implantação de Refinaria no Complexo Petroquímico do Rio de Janeiro, com Capacidade Nominal de 150 mil bpd (RJ) |  |  |  |  |  |  | 124.190.000 |
+| 25 753 | 2022 12O9 0033 | Implantação de Refinaria no Complexo Petroquímico do Rio de Janeiro, com Capacidade Nominal de 150 mil bpd (RJ) - No Estado do Rio de Janeiro |  |  |  |  |  |  | 124.190.000 |
+|  |  |  | I | 4-INV | 5 | 90 | 0 | 495 | 124.190.000 |
+| TOTAL - INVESTIMENTOS | 124.190.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 784 - Transporte Hidroviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 9.573.099 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2086 - Transporte Aquaviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 39211 - Companhia Docas do Espírito Santo - CODESA | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 784 - Transporte Hidroviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 26 - Transporte | 9.573.099 |  |  |  |  |  |  |  |  |
+| 784- Transporte Hidroviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2086 - Transporte Aquaviário | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 9.573.099 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 9.573.099 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 39000 - Ministério dos Transportes, Portos e Aviação Civil |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2086 | Transporte Aquaviário | 9.573.099 |  |  |  |  |  |  |  |
+|  |  | PROJETOS |  |  |  |  |  |  |  |
+| 26 784 | 2086 14KJ | Implantação de Sistema de Apoio à Gestão de Tráfego de Navios |  |  |  |  |  |  | 1.396.865 |
+| 26 784 | 2086 14KJ 0032 | Implantação de Sistema de Apoio à Gestão de Tráfego de Navios - No Estado do Espírito Santo |  |  |  |  |  |  | 1.396.865 |
+|  |  |  | I | 4-INV | 3 | 90 | 0 | 495 | 1.396.865 |
+| 26 784 | 2086 14KM | Implantação de Sistema Portuário de Monitoramento de Cargas e da Cadeia Logística |  |  |  |  |  |  | 7.044.145 |
+| 26 784 | 2086 14KM 0032 | Implantação de Sistema Portuário de Monitoramento de Cargas e da Cadeia Logística - No Estado do Espírito Santo |  |  |  |  |  |  | 7.044.145 |
+|  |  | Implantação realizada (percentual de execução física): 17 | I | 4-INV | 3 | 90 | 0 | 495 | 7.044.145 |
+| 26 784 | 2086 14RC | Implantação do Programa de Conformidade do Gerenciamento de Resíduos Sólidos e Efluentes Líquidos nos Portos Marítimos |  |  |  |  |  |  | 1.132.089 |
+| 26 784 | 2086 14RC 0032 | Implantação do Programa de Conformidade do Gerenciamento de Resíduos Sólidos e Efluentes Líquidos nos Portos Marítimos - No Estado do Espírito Santo |  |  |  |  |  |  | 1.132.089 |
+|  |  |  | I | 4-INV | 3 | 90 | 0 | 495 | 1.132.089 |
+| TOTAL - INVESTIMENTOS | 9.573.099 |  |  |  |  |  |  |  |  |

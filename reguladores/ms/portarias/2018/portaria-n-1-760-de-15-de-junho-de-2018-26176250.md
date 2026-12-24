@@ -37,7 +37,10 @@ Considerando a responsabilidade do Ministério da Saúde pelo monitoramento da u
 
 MUNICÍPIO CREDENCIADO - LABORATÓRIO REGIONAL DE PRÓTESE DENTÁRIA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>VALOR MENSAL</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>PB</p></td><td><p>2505279</p></td><td><p>CURRAL DE CIMA</p></td><td><p>MUNICIPAL</p></td><td><p>R$ 7.500,00</p></td><td><p>R$ 90.000,00</p></td></tr><tr><td><p>TOTAL:</p></td><td><p>R$ 90.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | VALOR MENSAL | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- |
+| PB | 2505279 | CURRAL DE CIMA | MUNICIPAL | R$ 7.500,00 | R$ 90.000,00 |
+| TOTAL: | R$ 90.000,00 |  |  |  |  |
 
 **Parágrafo único.** Os recursos orçamentários, objeto desta Portaria, correrão por conta do orçamento do Ministério da Saúde, devendo onerar a Funcional Programática 10.301.2015.219A - Piso de Atenção Básica em Saúde- Plano Orçamentário PO - 0003 - Atenção à Saúde Bucal.
 

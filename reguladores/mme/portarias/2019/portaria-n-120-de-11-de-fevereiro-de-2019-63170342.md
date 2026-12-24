@@ -115,14 +115,57 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Jose Castellanos Ybarra</p></td><td><p>CPF: 057.682.497-61</p></td></tr><tr><td><p>Responsável técnico: Herbert Laier Junior</p></td><td><p>CPF: 005.589.339-20</p></td></tr><tr><td><p>Contador: Silvio Marcelino Bobrowski</p></td><td><p>CPF: 714.342.320-34</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>279.972.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>66.528.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>0</p></td></tr><tr><td><p>Total (1)</p></td><td><p>346.500.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>256.267.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>60.895.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>0</p></td></tr><tr><td><p>Total (2)</p></td><td><p>317.162.000,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de fevereiro de 2023 a 1º de janeiro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Jose Castellanos Ybarra | CPF: 057.682.497-61 |
+| Responsável técnico: Herbert Laier Junior | CPF: 005.589.339-20 |
+| Contador: Silvio Marcelino Bobrowski | CPF: 714.342.320-34 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 279.972.000,00 |
+| Serviços | 66.528.000,00 |
+| Outros | 0 |
+| Total (1) | 346.500.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 256.267.000,00 |
+| Serviços | 60.895.000,00 |
+| Outros | 0 |
+| Total (2) | 317.162.000,00 |
+| Período de execução do projeto: De 1º de fevereiro de 2023 a 1º de janeiro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Enerfín do Brasil Sociedade de Energia Ltda.</p><p>Eólica São Fernando Ltda.</p><p>Enerfín Enervento Exterior, S.L.</p></td><td><p>CNPJ</p><p>07.219.024/0001-85</p><p>19.258.397/0001-44</p><p>16.885.705/0001-73</p></td><td><p>Participação</p><p>0,1 %</p><p>0,01 %</p><p>99,89 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Enerfín do Brasil Sociedade de Energia Ltda.<br>Eólica São Fernando Ltda.<br>Enerfín Enervento Exterior, S.L. | CNPJ<br>07.219.024/0001-85<br>19.258.397/0001-44<br>16.885.705/0001-73 | Participação<br>0,1 %<br>0,01 %<br>99,89 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL São Fernando 2</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>829.441</p></td><td><p>9.426.658</p></td></tr><tr><td><p>2</p></td><td><p>829.231</p></td><td><p>9.426.294</p></td></tr><tr><td><p>3</p></td><td><p>829.021</p></td><td><p>9.425.930</p></td></tr><tr><td><p>4</p></td><td><p>828.811</p></td><td><p>9.425.566</p></td></tr><tr><td><p>5</p></td><td><p>828.601</p></td><td><p>9.425.203</p></td></tr><tr><td><p>6</p></td><td><p>828.391</p></td><td><p>9.424.839</p></td></tr><tr><td><p>7</p></td><td><p>828.181</p></td><td><p>9.424.475</p></td></tr><tr><td><p>8</p></td><td><p>827.971</p></td><td><p>9.424.112</p></td></tr><tr><td><p>9</p></td><td><p>828.982</p></td><td><p>9.428.863</p></td></tr><tr><td><p>10</p></td><td><p>828.772</p></td><td><p>9.428.499</p></td></tr><tr><td><p>11</p></td><td><p>828.562</p></td><td><p>9.428.135</p></td></tr><tr><td><p>12</p></td><td><p>828.352</p></td><td><p>9.427.771</p></td></tr><tr><td><p>13</p></td><td><p>828.142</p></td><td><p>9.427.408</p></td></tr><tr><td><p>14</p></td><td><p>827.932</p></td><td><p>9.427.044</p></td></tr><tr><td><p>15</p></td><td><p>827.722</p></td><td><p>9.426.680</p></td></tr><tr><td><p>16</p></td><td><p>827.512</p></td><td><p>9.426.316</p></td></tr><tr><td><p>17</p></td><td><p>827.302</p></td><td><p>9.425.953</p></td></tr><tr><td><p>18</p></td><td><p>827.092</p></td><td><p>9.425.589</p></td></tr><tr><td><p>19</p></td><td><p>826.882</p></td><td><p>9.425.225</p></td></tr><tr><td><p>20</p></td><td><p>826.558</p></td><td><p>9.424.664</p></td></tr><tr><td><p>21</p></td><td><p>826.348</p></td><td><p>9.424.301</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL São Fernando 2 |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 829.441 | 9.426.658 |
+| 2 | 829.231 | 9.426.294 |
+| 3 | 829.021 | 9.425.930 |
+| 4 | 828.811 | 9.425.566 |
+| 5 | 828.601 | 9.425.203 |
+| 6 | 828.391 | 9.424.839 |
+| 7 | 828.181 | 9.424.475 |
+| 8 | 827.971 | 9.424.112 |
+| 9 | 828.982 | 9.428.863 |
+| 10 | 828.772 | 9.428.499 |
+| 11 | 828.562 | 9.428.135 |
+| 12 | 828.352 | 9.427.771 |
+| 13 | 828.142 | 9.427.408 |
+| 14 | 827.932 | 9.427.044 |
+| 15 | 827.722 | 9.426.680 |
+| 16 | 827.512 | 9.426.316 |
+| 17 | 827.302 | 9.425.953 |
+| 18 | 827.092 | 9.425.589 |
+| 19 | 826.882 | 9.425.225 |
+| 20 | 826.558 | 9.424.664 |
+| 21 | 826.348 | 9.424.301 |
 
 Fuso/Datum: 24S/SIRGAS2000.

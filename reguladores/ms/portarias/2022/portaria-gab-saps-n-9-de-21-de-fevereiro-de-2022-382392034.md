@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PROCESSO RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CPF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.124680/2019-03</p></td>      <td rowspan="1" colspan="1"><p>XXX.471.101- XX</p></td>      <td rowspan="1" colspan="1"><p>JOSE FABIO COSTA DE JESUS</p></td>      <td rowspan="1" colspan="1"><p>5200786</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>MINEIROS</p></td>     </tr>    </tbody>   </table>
+| **PROCESSO RMS** | **CPF** | **NOME** | **RMS** | **UF** | **MUNICÍPIO** |
+| --- | --- | --- | --- | --- | --- |
+| 25000.124680/2019-03 | XXX.471.101- XX | JOSE FABIO COSTA DE JESUS | 5200786 | GO | MINEIROS |

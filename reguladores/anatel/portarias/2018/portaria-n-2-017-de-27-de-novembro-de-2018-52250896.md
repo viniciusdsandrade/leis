@@ -31,7 +31,14 @@ CONSIDERANDO o constante dos autos do processo nº 53500.053490/2018-18; resolve
 
 **Art. 4º** Em razão das transformações, o quantitativo final de Cargos Comissionados Técnicos, códigos CCT-V, CCT-IV, CCT-III, CCT-II e de Cargos Comissionados de Gerência Executiva, código CGE-IV e CGE-III, estarão distribuídos conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Quantidade após a Portaria nº 1846/2018</p></td><td><p>Quantidade Proposta</p></td></tr><tr><td><p>CGE - IV</p></td><td><p>3</p></td><td><p>2</p></td></tr><tr><td><p>CGE - III</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>CCT - V</p></td><td><p>67</p></td><td><p>66</p></td></tr><tr><td><p>CCT - IV</p></td><td><p>276</p></td><td><p>277</p></td></tr><tr><td><p>CCT - III</p></td><td><p>99</p></td><td><p>97</p></td></tr><tr><td><p>CCT - II</p></td><td><p>3</p></td><td><p>2</p></td></tr></table>
+| Código | Quantidade após a Portaria nº 1846/2018 | Quantidade Proposta |
+| --- | --- | --- |
+| CGE - IV | 3 | 2 |
+| CGE - III | 1 | 2 |
+| CCT - V | 67 | 66 |
+| CCT - IV | 276 | 277 |
+| CCT - III | 99 | 97 |
+| CCT - II | 3 | 2 |
 
 **Art. 5º** Esta Portaria entrará em vigor na data da sua publicação.
 

@@ -35,7 +35,15 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 02 99 PR 29</p></td></tr><tr><td><p>II - denominação: Hospital de Clínicas da Universidade Federal do Paraná</p></td></tr><tr><td><p>III - CNPJ: 75.095.679/0001-49</p></td></tr><tr><td><p>IV - CNES: 2384299</p></td></tr><tr><td><p>V - endereço: Rua General Carneiro, nº 181, Bairro: Centro, Curitiba/PR, CEP: 80.060-900.</p></td></tr></table>
+I - Nº do SNT: 2 02 99 PR 29
+
+II - denominação: Hospital de Clínicas da Universidade Federal do Paraná
+
+III - CNPJ: 75.095.679/0001-49
+
+IV - CNES: 2384299
+
+V - endereço: Rua General Carneiro, nº 181, Bairro: Centro, Curitiba/PR, CEP: 80.060-900.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -43,7 +51,31 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 99 PR 11</p></td></tr><tr><td><p>II - responsável técnico: Júlio César Uili Coelho, cirurgião do aparelho digestivo, CRM 5072;</p><p>III - membro: Alexandre Coutinho Teixeira de Freitas, cirurgião do aparelho digestivo, CRM 13545;</p></td></tr><tr><td><p>IV - membro: Júlio César Wiederkehr, cirurgião geral, CRM 8843;</p><p>V - membro: Marco Aurélio Raeder da Costa, cirurgião do aparelho digestivo, CRM 16549;</p><p>VI - membro: Jorge Eduardo Fouto Matias, cirurgião do aparelho digestivo, CRM 9155;</p></td></tr><tr><td><p>VII - membro: Mônica Beatriz Parolin, hepatologista, CRM 10581;</p><p>VIII - membro: Clementino Zeni Neto, cirurgião do aparelho digestivo, CRM 9559;</p><p>IX - membro: José Luiz de Godoy, cirurgião pediátrico, CRM 10432;</p></td></tr><tr><td><p>X - membro: Eduardo Lopes Martins, cirurgião do aparelho digestivo, CRM 12459;</p><p>XI - membro: Jose Geraldo Auerswald Calomeno, cirurgião do aparelho digestivo, CRM 7452;</p></td></tr><tr><td><p>XII - membro: Maria Célia Barbosa Fabrício de Melo, anestesiologista, CRM 9881;</p><p>XIII - membro: Sérgio Bernardo Tenorio, anestesiologista , CRM 5044.</p></td></tr></table>
+I - Nº do SNT 1 02 99 PR 11
+
+II - responsável técnico: Júlio César Uili Coelho, cirurgião do aparelho digestivo, CRM 5072;
+
+III - membro: Alexandre Coutinho Teixeira de Freitas, cirurgião do aparelho digestivo, CRM 13545;
+
+IV - membro: Júlio César Wiederkehr, cirurgião geral, CRM 8843;
+
+V - membro: Marco Aurélio Raeder da Costa, cirurgião do aparelho digestivo, CRM 16549;
+
+VI - membro: Jorge Eduardo Fouto Matias, cirurgião do aparelho digestivo, CRM 9155;
+
+VII - membro: Mônica Beatriz Parolin, hepatologista, CRM 10581;
+
+VIII - membro: Clementino Zeni Neto, cirurgião do aparelho digestivo, CRM 9559;
+
+IX - membro: José Luiz de Godoy, cirurgião pediátrico, CRM 10432;
+
+X - membro: Eduardo Lopes Martins, cirurgião do aparelho digestivo, CRM 12459;
+
+XI - membro: Jose Geraldo Auerswald Calomeno, cirurgião do aparelho digestivo, CRM 7452;
+
+XII - membro: Maria Célia Barbosa Fabrício de Melo, anestesiologista, CRM 9881;
+
+XIII - membro: Sérgio Bernardo Tenorio, anestesiologista , CRM 5044.
 
 **Art. 3°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

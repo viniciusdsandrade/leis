@@ -27,6 +27,19 @@ C O N VÊ N I O
 
 **Cláusula primeira** Fica excluído o Estado de Minas Gerais do Convênio ICMS 77/11, de 5 de agosto de 2011, passando o seu Anexo Único a vigorar com a seguinte redação:
 
-<table><tbody><tr><td colspan="3"> <p>“ANEXO ÚNICO</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UNIDADES FEDERADAS</p> </td> <td> <p>DATA</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Mato Grosso</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Santa Catarina</p> </td> <td> <p>01/10/2013</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Sergipe</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>São Paulo</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Bahia</p> </td> <td> <p>01/09/2012</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Goiás</p> </td> <td> <p>01/09/2012</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Maranhão</p> </td> <td> <p>01/01/2013</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Rondônia</p> </td> <td> <p>01/03/2014</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Pernambuco</p> </td> <td> <p>01/01/2016</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Paraná</p> </td> <td> <p>01/08/2015</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">“ANEXO ÚNICO</td></tr>
+<tr><td>ITEM</td><td>UNIDADES FEDERADAS</td><td>DATA</td></tr>
+<tr><td>1</td><td>Mato Grosso</td><td>01/01/2012</td></tr>
+<tr><td>2</td><td>Santa Catarina</td><td>01/10/2013</td></tr>
+<tr><td>3</td><td>Sergipe</td><td>01/01/2012</td></tr>
+<tr><td>4</td><td>São Paulo</td><td>01/01/2012</td></tr>
+<tr><td>5</td><td>Bahia</td><td>01/09/2012</td></tr>
+<tr><td>6</td><td>Goiás</td><td>01/09/2012</td></tr>
+<tr><td>7</td><td>Maranhão</td><td>01/01/2013</td></tr>
+<tr><td>8</td><td>Rondônia</td><td>01/03/2014</td></tr>
+<tr><td>9</td><td>Pernambuco</td><td>01/01/2016</td></tr>
+<tr><td>10</td><td>Paraná</td><td>01/08/2015</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data de sua publicação no Diário Oficial da União.

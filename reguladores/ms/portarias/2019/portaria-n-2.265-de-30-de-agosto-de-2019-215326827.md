@@ -37,7 +37,9 @@ Considerando a proposta aprovada no SAIPS nº 100439, constante do NUP-SEI nº 2
 
 **Parágrafo único.** A qualificação será válida por três anos, podendo ser renovada mediante novo processo de avaliação pela CGURG/DAHU/SAES/MS, conforme § 1º do inciso V do art. 83, do Capítulo V, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Código de Incentivo</p></td><td><p>SIPAR</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>PA</p></td><td><p>Santarém</p></td><td><p>150680</p></td><td><p>7530005</p></td><td><p>Opção VIII</p></td><td><p>82.03</p></td><td><p>25000.200205/2014-28</p></td><td><p>R$ 3.900.000,00</p></td><td><p>Municipal</p></td><td><p>100439</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Código de Incentivo | SIPAR | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | Santarém | 150680 | 7530005 | Opção VIII | 82.03 | 25000.200205/2014-28 | R$ 3.900.000,00 | Municipal | 100439 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

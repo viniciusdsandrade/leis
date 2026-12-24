@@ -25,7 +25,9 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 **Art. 1º** O item 25 do Anexo Único do Ato COTEPE/ICMS nº 13, de 13 de março de 2013, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - Matriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>DB3 SERVICOS DE TELECOMUNICACOES LTDA</p></td>      <td rowspan="1" colspan="1"><p>41.644.220/0001-35</p></td>      <td rowspan="1" colspan="1"><p>Fortaleza - CE</p></td>      <td rowspan="1" colspan="1"><p>AM, AP, BA, CE, DF, MA, MS, MT, PA, PB, PE, PI, RO, RR e SP</p></td>     </tr>    </tbody>   </table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 25 | DB3 SERVICOS DE TELECOMUNICACOES LTDA | 41.644.220/0001-35 | Fortaleza - CE | AM, AP, BA, CE, DF, MA, MS, MT, PA, PB, PE, PI, RO, RR e SP |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
 

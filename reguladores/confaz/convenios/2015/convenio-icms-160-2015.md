@@ -29,13 +29,59 @@ CONVÊNIO
 
 “5.1. O arquivo deverá ser composto por registros que contenham as seguintes informações, classificadas pelo número do documento fiscal, em ordem crescente:
 
-<table><tbody><tr><td rowspan="2"> <p>Nº</p> </td> <td rowspan="2"> <p>CONTEÚDO</p> </td> <td rowspan="2"> <p>TAM.</p> <p> </p> </td> <td colspan="2"> <p>POSIÇÃO</p> </td> <td rowspan="2"> <p>FORMATO</p> </td> </tr><tr><td> <p>INICIAL</p> </td> <td> <p>FINAL</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>CNPJ ou CPF</p> </td> <td> <p>14</p> </td> <td> <p>1</p> </td> <td> <p>14</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>IE</p> </td> <td> <p>14</p> </td> <td> <p>15</p> </td> <td> <p>28</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Razão Social</p> </td> <td> <p>35</p> </td> <td> <p>29</p> </td> <td> <p>63</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>UF</p> </td> <td> <p>2</p> </td> <td> <p>64</p> </td> <td> <p>65</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Classe de Consumo</p> </td> <td> <p>1</p> </td> <td> <p>66</p> </td> <td> <p>66</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Fase ou Tipo de Utilização</p> </td> <td> <p>1</p> </td> <td> <p>67</p> </td> <td> <p>67</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Grupo de Tensão</p> </td> <td> <p>2</p> </td> <td> <p>68</p> </td> <td> <p>69</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Código de Identificação do consumidor ou assinante</p> </td> <td> <p>12</p> </td> <td> <p>70</p> </td> <td> <p>81</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Data de emissão</p> </td> <td> <p>8</p> </td> <td> <p>82</p> </td> <td> <p>89</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Modelo</p> </td> <td> <p>2</p> </td> <td> <p>90</p> </td> <td> <p>91</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Série</p> </td> <td> <p>3</p> </td> <td> <p>92</p> </td> <td> <p>94</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Número</p> </td> <td> <p>9</p> </td> <td> <p>95</p> </td> <td> <p>103</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Código de Autenticação Digital do documento fiscal</p> </td> <td> <p>32</p> </td> <td> <p>104</p> </td> <td> <p>135</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Valor Total (com 2 decimais)</p> </td> <td> <p>12</p> </td> <td> <p>136</p> </td> <td> <p>147</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>BC ICMS (com 2 decimais)</p> </td> <td> <p>12</p> </td> <td> <p>148</p> </td> <td> <p>159</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>ICMS destacado (com 2 decimais)</p> </td> <td> <p>12</p> </td> <td> <p>160</p> </td> <td> <p>171</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Operações isentas ou não tributadas (com 2 decimais)</p> </td> <td> <p>12</p> </td> <td> <p>172</p> </td> <td> <p>183</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Outros valores (com 2 decimais)</p> </td> <td> <p>12</p> </td> <td> <p>184</p> </td> <td> <p>195</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Situação do documento</p> </td> <td> <p>1</p> </td> <td> <p>196</p> </td> <td> <p>196</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Ano e Mês de referência de apuração</p> </td> <td> <p>4</p> </td> <td> <p>197</p> </td> <td> <p>200</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Referência ao item da NF</p> </td> <td> <p>9</p> </td> <td> <p>201</p> </td> <td> <p>209</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Número do terminal telefônico ou da unidade consumidora</p> </td> <td> <p>12</p> </td> <td> <p>210</p> </td> <td> <p>221</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Indicação do tipo de informação contida no campo 1</p> </td> <td> <p>1</p> </td> <td> <p>222</p> </td> <td> <p>222</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Tipo de cliente</p> </td> <td> <p>2</p> </td> <td> <p>223</p> </td> <td> <p>224</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Subclasse de consumo</p> </td> <td> <p>2</p> </td> <td> <p>225</p> </td> <td> <p>226</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Número do terminal telefônico principal</p> </td> <td> <p>12</p> </td> <td> <p>227</p> </td> <td> <p>238</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>CNPJ do emitente</p> </td> <td> <p>14</p> </td> <td> <p>239</p> </td> <td> <p>252</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>Número ou código da fatura comercial</p> </td> <td> <p>20</p> </td> <td> <p>253</p> </td> <td> <p>272</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>29 </p> </td> <td> <p>Valor total da fatura comercial</p> </td> <td> <p>12</p> </td> <td> <p>273</p> </td> <td> <p>284</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>Data de leitura anterior</p> </td> <td> <p>8</p> </td> <td> <p>285</p> </td> <td> <p>292</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Data de leitura atual</p> </td> <td> <p>8</p> </td> <td> <p>293</p> </td> <td> <p>300</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>Brancos - reservado para uso futuro</p> </td> <td> <p>50</p> </td> <td> <p>301</p> </td> <td> <p>350</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>Brancos - reservado para uso futuro</p> </td> <td> <p>8</p> </td> <td> <p>351</p> </td> <td> <p>358</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>Informações adicionais</p> </td> <td> <p>30</p> </td> <td> <p>359</p> </td> <td> <p>388</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>Brancos - reservado para uso futuro</p> </td> <td> <p>5</p> </td> <td> <p>389</p> </td> <td> <p>393</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>Código de Autenticação Digital do registro</p> </td> <td> <p>32</p> </td> <td> <p>394</p> </td> <td> <p>425</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Total</p> </td> <td> <p>425</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Nº</td><td rowspan="2">CONTEÚDO</td><td rowspan="2">TAM.</td><td colspan="2">POSIÇÃO</td><td rowspan="2">FORMATO</td></tr>
+<tr><td>INICIAL</td><td>FINAL</td></tr>
+<tr><td>01</td><td>CNPJ ou CPF</td><td>14</td><td>1</td><td>14</td><td>N</td></tr>
+<tr><td>02</td><td>IE</td><td>14</td><td>15</td><td>28</td><td>X</td></tr>
+<tr><td>03</td><td>Razão Social</td><td>35</td><td>29</td><td>63</td><td>X</td></tr>
+<tr><td>04</td><td>UF</td><td>2</td><td>64</td><td>65</td><td>X</td></tr>
+<tr><td>05</td><td>Classe de Consumo</td><td>1</td><td>66</td><td>66</td><td>N</td></tr>
+<tr><td>06</td><td>Fase ou Tipo de Utilização</td><td>1</td><td>67</td><td>67</td><td>N</td></tr>
+<tr><td>07</td><td>Grupo de Tensão</td><td>2</td><td>68</td><td>69</td><td>N</td></tr>
+<tr><td>08</td><td>Código de Identificação do consumidor ou assinante</td><td>12</td><td>70</td><td>81</td><td>X</td></tr>
+<tr><td>09</td><td>Data de emissão</td><td>8</td><td>82</td><td>89</td><td>N</td></tr>
+<tr><td>10</td><td>Modelo</td><td>2</td><td>90</td><td>91</td><td>N</td></tr>
+<tr><td>11</td><td>Série</td><td>3</td><td>92</td><td>94</td><td>X</td></tr>
+<tr><td>12</td><td>Número</td><td>9</td><td>95</td><td>103</td><td>N</td></tr>
+<tr><td>13</td><td>Código de Autenticação Digital do documento fiscal</td><td>32</td><td>104</td><td>135</td><td>X</td></tr>
+<tr><td>14</td><td>Valor Total (com 2 decimais)</td><td>12</td><td>136</td><td>147</td><td>N</td></tr>
+<tr><td>15</td><td>BC ICMS (com 2 decimais)</td><td>12</td><td>148</td><td>159</td><td>N</td></tr>
+<tr><td>16</td><td>ICMS destacado (com 2 decimais)</td><td>12</td><td>160</td><td>171</td><td>N</td></tr>
+<tr><td>17</td><td>Operações isentas ou não tributadas (com 2 decimais)</td><td>12</td><td>172</td><td>183</td><td>N</td></tr>
+<tr><td>18</td><td>Outros valores (com 2 decimais)</td><td>12</td><td>184</td><td>195</td><td>N</td></tr>
+<tr><td>19</td><td>Situação do documento</td><td>1</td><td>196</td><td>196</td><td>X</td></tr>
+<tr><td>20</td><td>Ano e Mês de referência de apuração</td><td>4</td><td>197</td><td>200</td><td>N</td></tr>
+<tr><td>21</td><td>Referência ao item da NF</td><td>9</td><td>201</td><td>209</td><td>N</td></tr>
+<tr><td>22</td><td>Número do terminal telefônico ou da unidade consumidora</td><td>12</td><td>210</td><td>221</td><td>X</td></tr>
+<tr><td>23</td><td>Indicação do tipo de informação contida no campo 1</td><td>1</td><td>222</td><td>222</td><td>N</td></tr>
+<tr><td>24</td><td>Tipo de cliente</td><td>2</td><td>223</td><td>224</td><td>N</td></tr>
+<tr><td>25</td><td>Subclasse de consumo</td><td>2</td><td>225</td><td>226</td><td>N</td></tr>
+<tr><td>26</td><td>Número do terminal telefônico principal</td><td>12</td><td>227</td><td>238</td><td>X</td></tr>
+<tr><td>27</td><td>CNPJ do emitente</td><td>14</td><td>239</td><td>252</td><td>N</td></tr>
+<tr><td>28</td><td>Número ou código da fatura comercial</td><td>20</td><td>253</td><td>272</td><td>X</td></tr>
+<tr><td>29</td><td>Valor total da fatura comercial</td><td>12</td><td>273</td><td>284</td><td>N</td></tr>
+<tr><td>30</td><td>Data de leitura anterior</td><td>8</td><td>285</td><td>292</td><td>N</td></tr>
+<tr><td>31</td><td>Data de leitura atual</td><td>8</td><td>293</td><td>300</td><td>N</td></tr>
+<tr><td>32</td><td>Brancos - reservado para uso futuro</td><td>50</td><td>301</td><td>350</td><td>X</td></tr>
+<tr><td>33</td><td>Brancos - reservado para uso futuro</td><td>8</td><td>351</td><td>358</td><td>N</td></tr>
+<tr><td>34</td><td>Informações adicionais</td><td>30</td><td>359</td><td>388</td><td>X</td></tr>
+<tr><td>35</td><td>Brancos - reservado para uso futuro</td><td>5</td><td>389</td><td>393</td><td>X</td></tr>
+<tr><td>36</td><td>Código de Autenticação Digital do registro</td><td>32</td><td>394</td><td>425</td><td>X</td></tr>
+<tr><td></td><td>Total</td><td>425</td><td></td><td></td><td></td></tr>
+</table>
 
 ”
 
 “5.2.5.2. Campo 26 - Em se tratando de plano de prestação de serviço telefônico corporativo, familiar ou similares, informar o número do terminal telefônico principal do plano. Informar a localidade de registro e o número no formato “LLNNNNNNNN”, onde “LL” é o código da localidade e “NNNNNNNN”, o número de identificação do terminal telefônico principal. No caso de número de identificação do terminal com 9 (nove) dígitos, utilizar o formato “LLNNNNNNNNN”. Para planos individuais e nota fiscal modelo 6, o campo deve ser preenchido com brancos. A seguir, exemplo hipotético de preenchimento dos campos dos registros mestre referentes a um plano corporativo composto por 4 terminais telefônicos, sendo que o primeiro é o terminal principal. O quinto registro refere-se a um terminal telefônico de plano individual, não relacionado com os anteriores:
 
-<table><tbody><tr><td> <p>TERMINAL</p> </td> <td> <p>CAMPO 22 DO REGISTRO MESTRE</p> </td> <td> <p>CAMPO 26 DO REGISTRO MESTRE</p> </td> </tr><tr><td> <p>(11)95555-0001</p> </td> <td> <p>11955550001</p> </td> <td> <p>11955550001</p> </td> </tr><tr><td> <p>(11)95555-0002</p> </td> <td> <p>11955550002</p> </td> <td> <p>11955550001</p> </td> </tr><tr><td> <p>(11)95555-0003</p> </td> <td> <p>11955550003</p> </td> <td> <p>11955550001</p> </td> </tr><tr><td> <p>(11)95555-0004</p> </td> <td> <p>11955550004</p> </td> <td> <p>11955550001</p> </td> </tr><tr><td> <p>(11)99999-1234</p> </td> <td> <p>11999991234</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| TERMINAL | CAMPO 22 DO REGISTRO MESTRE | CAMPO 26 DO REGISTRO MESTRE |
+| --- | --- | --- |
+| (11)95555-0001 | 11955550001 | 11955550001 |
+| (11)95555-0002 | 11955550002 | 11955550001 |
+| (11)95555-0003 | 11955550003 | 11955550001 |
+| (11)95555-0004 | 11955550004 | 11955550001 |
+| (11)99999-1234 | 11999991234 |  |
 
 ”
 
@@ -45,7 +91,32 @@ CONVÊNIO
 
 “7.1. O arquivo deverá ser composto por registros que contenham as seguintes informações, devendo ser apresentado um registro para cada documento fiscal contido no Arquivo MESTRE DE DOCUMENTO FISCAL, classificados pelo número do documento fiscal, em ordem crescente:
 
-<table><tbody><tr><td rowspan="2"> <p>Nº </p> </td> <td rowspan="2"> <p>CONTEÚDO</p> </td> <td rowspan="2"> <p>TAM.</p> </td> <td colspan="2"> <p>POSIÇÃO</p> </td> <td rowspan="2"> <p>FORMATO</p> </td> </tr><tr><td> <p>INICIAL</p> </td> <td> <p>FINAL</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>CNPJ ou CPF</p> </td> <td> <p>14</p> </td> <td> <p>1</p> </td> <td> <p>14</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>IE</p> </td> <td> <p>14</p> </td> <td> <p>15</p> </td> <td> <p>28</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Razão Social</p> </td> <td> <p>35</p> </td> <td> <p>29</p> </td> <td> <p>63</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Logradouro</p> </td> <td> <p>45</p> </td> <td> <p>64</p> </td> <td> <p>108</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Número</p> </td> <td> <p>5</p> </td> <td> <p>109</p> </td> <td> <p>113</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Complemento</p> </td> <td> <p>15</p> </td> <td> <p>114</p> </td> <td> <p>128</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>CEP</p> </td> <td> <p>8</p> </td> <td> <p>129</p> </td> <td> <p>136</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Bairro</p> </td> <td> <p>15</p> </td> <td> <p>137</p> </td> <td> <p>151</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Município</p> </td> <td> <p>30</p> </td> <td> <p>152</p> </td> <td> <p>181</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>UF</p> </td> <td> <p>2</p> </td> <td> <p>182</p> </td> <td> <p>183</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Telefone de contato</p> </td> <td> <p>12</p> </td> <td> <p>184</p> </td> <td> <p>195</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Código de identificação do consumidor ou assinante</p> </td> <td> <p>12</p> </td> <td> <p>196</p> </td> <td> <p>207</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Número do terminal telefônico ou da unidade consumidora</p> </td> <td> <p>12</p> </td> <td> <p>208</p> </td> <td> <p>219</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>UF de habilitação do terminal telefônico</p> </td> <td> <p>2</p> </td> <td> <p>220</p> </td> <td> <p>221</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Data de emissão</p> </td> <td> <p>8</p> </td> <td> <p>222</p> </td> <td> <p>229</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Modelo</p> </td> <td> <p>2</p> </td> <td> <p>230</p> </td> <td> <p>231</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Série</p> </td> <td> <p>3</p> </td> <td> <p>232</p> </td> <td> <p>234</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Número</p> </td> <td> <p>9</p> </td> <td> <p>235</p> </td> <td> <p>243</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Código do Município</p> </td> <td> <p>7</p> </td> <td> <p>244</p> </td> <td> <p>250</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Brancos - reservado para uso futuro</p> </td> <td> <p>5</p> </td> <td> <p>251</p> </td> <td> <p>255</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Código de Autenticação Digital do registro</p> </td> <td> <p>32</p> </td> <td> <p>256</p> </td> <td> <p>287</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Total</p> </td> <td> <p>287</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Nº</td><td rowspan="2">CONTEÚDO</td><td rowspan="2">TAM.</td><td colspan="2">POSIÇÃO</td><td rowspan="2">FORMATO</td></tr>
+<tr><td>INICIAL</td><td>FINAL</td></tr>
+<tr><td>1</td><td>CNPJ ou CPF</td><td>14</td><td>1</td><td>14</td><td>N</td></tr>
+<tr><td>2</td><td>IE</td><td>14</td><td>15</td><td>28</td><td>X</td></tr>
+<tr><td>3</td><td>Razão Social</td><td>35</td><td>29</td><td>63</td><td>X</td></tr>
+<tr><td>4</td><td>Logradouro</td><td>45</td><td>64</td><td>108</td><td>X</td></tr>
+<tr><td>5</td><td>Número</td><td>5</td><td>109</td><td>113</td><td>N</td></tr>
+<tr><td>6</td><td>Complemento</td><td>15</td><td>114</td><td>128</td><td>X</td></tr>
+<tr><td>7</td><td>CEP</td><td>8</td><td>129</td><td>136</td><td>N</td></tr>
+<tr><td>8</td><td>Bairro</td><td>15</td><td>137</td><td>151</td><td>X</td></tr>
+<tr><td>9</td><td>Município</td><td>30</td><td>152</td><td>181</td><td>X</td></tr>
+<tr><td>10</td><td>UF</td><td>2</td><td>182</td><td>183</td><td>X</td></tr>
+<tr><td>11</td><td>Telefone de contato</td><td>12</td><td>184</td><td>195</td><td>X</td></tr>
+<tr><td>12</td><td>Código de identificação do consumidor ou assinante</td><td>12</td><td>196</td><td>207</td><td>X</td></tr>
+<tr><td>13</td><td>Número do terminal telefônico ou da unidade consumidora</td><td>12</td><td>208</td><td>219</td><td>X</td></tr>
+<tr><td>14</td><td>UF de habilitação do terminal telefônico</td><td>2</td><td>220</td><td>221</td><td>X</td></tr>
+<tr><td>15</td><td>Data de emissão</td><td>8</td><td>222</td><td>229</td><td>N</td></tr>
+<tr><td>16</td><td>Modelo</td><td>2</td><td>230</td><td>231</td><td>N</td></tr>
+<tr><td>17</td><td>Série</td><td>3</td><td>232</td><td>234</td><td>X</td></tr>
+<tr><td>18</td><td>Número</td><td>9</td><td>235</td><td>243</td><td>N</td></tr>
+<tr><td>19</td><td>Código do Município</td><td>7</td><td>244</td><td>250</td><td>N</td></tr>
+<tr><td>20</td><td>Brancos - reservado para uso futuro</td><td>5</td><td>251</td><td>255</td><td>X</td></tr>
+<tr><td>21</td><td>Código de Autenticação Digital do registro</td><td>32</td><td>256</td><td>287</td><td>X</td></tr>
+<tr><td></td><td>Total</td><td>287</td><td></td><td></td><td></td></tr>
+</table>
 
 ”
 

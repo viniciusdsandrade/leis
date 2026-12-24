@@ -25,7 +25,11 @@ O Presidente do Conselho Federal de Nutricionistas (CFN), no exercício das comp
 
 CRN-6 - PROPOSTA ORÇAMENTÁRIA - 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 11.109.493,07</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 11.109.493,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 603.394,52</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 603.394,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 11.712.887,59</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 11.712.887,59</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 11.109.493,07 | Despesa Corrente: 11.109.493,07 |
+| Receita Capital: 603.394,52 | Despesa Capital: 603.394,52 |
+| TOTAL: 11.712.887,59 | TOTAL: 11.712.887,59 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

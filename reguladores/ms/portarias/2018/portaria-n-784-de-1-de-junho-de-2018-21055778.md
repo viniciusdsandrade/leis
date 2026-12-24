@@ -29,7 +29,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica reabilitado o Hospital São Vicente de Paulo/Instituto Walfredo Guedes Pereira, localizado em João Pessoa/PB como Unidade de Assistência de Alta Complexidade em Oncologia - UNACON (Código 17.06).
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital São Vicente de Paulo/Instituto Walfredo Guedes Pereira - João Pessoa/PB</p></td><td><p>2399776</p></td><td><p>UNACON</p></td><td><p>09.124.165/0001-40</p></td></tr></table>
+| Estabelecimento - Município/UF | CNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Hospital São Vicente de Paulo/Instituto Walfredo Guedes Pereira - João Pessoa/PB | 2399776 | UNACON | 09.124.165/0001-40 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

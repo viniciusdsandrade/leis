@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>210330</p></td><td><p>MA</p></td><td><p>Codó</p></td><td><p>6931960</p></td><td><p>Estadual</p></td><td><p>53693</p></td><td><p>Opção V</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO V</p></td><td><p>SIM</p></td><td><p>1.950.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CUSTEIO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | AMAZÔNIA LEGAL | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 210330 | MA | Codó | 6931960 | Estadual | 53693 | Opção V | 82.02 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO V | SIM | 1.950.000,00 |

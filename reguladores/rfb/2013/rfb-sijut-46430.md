@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46430/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46430/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46430"
-sha256_texto: "0f5beaa8f578c6d42135a3e388cda0d99d6682861009907d0b92b110dd5d5237"
+sha256_texto: "129facc44f3dd97ed3ca27248051fc46e4518ae9471672283e8b8f5c0387b1a6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CCI nº 24, de 23 de setembro de 2013
@@ -27,7 +27,14 @@ O AUDITOR-FISCAL DA RECEITA FEDERAL DO BRASIL abaixo identificado, no uso da com
 
 **Art. 2º** - Vincular o presente ADE ao projeto aprovado pela Portaria do Ministério de Minas e Energia MME nº 101, de 13 de setembro de 2012 (DOU de 14/9/12), e ao Contrato de Empreitada Integral por Preço Global para a Implantação do Parque Eólico São Cristóvão, celebrado entre o interessado e a empresa CENTRAL EÓLICA SÃO CRISTÓVÃO S/A, CNPJ nº 10.272.500/0001-36, pessoa jurídica habilitada no REIDI, conforme abaixo:
 
-<table>   <tr>    <td>    <p>Identificação do Projeto </p>    </td>    <td>    <p>EOL SÃO CRISTÓVÃO </p>    </td>   </tr>   <tr>    <td>    <p>Localização </p>    </td>    <td>    <p>Município de Trairi/CE </p>    </td>   </tr>   <tr>    <td>    <p>Matrícula CEI </p>    </td>    <td>    <p>51.217.59808/72 </p>    </td>   </tr>   <tr>    <td>    <p>Setor da infraestrutura favorecido </p>    </td>    <td>    <p>Energia </p>    </td>   </tr>   <tr>    <td>    <p>Tipo </p>    </td>    <td>    <p>Central Geradora Eólica </p>    </td>   </tr>   <tr>    <td>    <p>Prazo estimado para execução </p>    </td>    <td>    <p>Março/2014 </p>    </td>   </tr>   <tr>    <td>    <p>Enquadramento </p>    </td>    <td>    <p>Art. 3º, II, da Portaria MME nº 319, de26/9/08 </p>    </td>   </tr>  </table>
+| Identificação do Projeto | EOL SÃO CRISTÓVÃO |
+| --- | --- |
+| Localização | Município de Trairi/CE |
+| Matrícula CEI | 51.217.59808/72 |
+| Setor da infraestrutura favorecido | Energia |
+| Tipo | Central Geradora Eólica |
+| Prazo estimado para execução | Março/2014 |
+| Enquadramento | Art. 3º, II, da Portaria MME nº 319, de26/9/08 |
 
 **Art. 3º** - O prazo para fruição do beneficio extingue-se após decorridos 5 (cinco) anos contados da data da HABILITAÇÃO da pessoa jurídica titular do projeto.
 

@@ -21,6 +21,14 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar os resultados dos Concursos Públicos para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 01/2023, publicado no Diário Oficial da União de 04/07/2023, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola Politécnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Ciência e Tecnologia dos Materiais</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Lavra de Mina a Céu Aberto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Assistente A/A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.085827/2023-11</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Rafael Franco e Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo Luis de Souza</p></td>     </tr>    </tbody>   </table>
+| *Campus*: Salvador | Unidade Universitária: Escola Politécnica |
+| --- | --- |
+| Departamento: Ciência e Tecnologia dos Materiais | Área de Conhecimento: Lavra de Mina a Céu Aberto |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Assistente A/A | Regime de Trabalho: Dedicação Exclusiva |
+| Processo: 23066.085827/2023-11 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Rafael Franco e Silva |
+| 2º | Rodrigo Luis de Souza |
 
 JEILSON BARRETO ANDRADE

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62952/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62952/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62952"
-sha256_texto: "83f3a45afb102768b8f4d646ad1712c39e160b1542e5012f28a0214505626561"
+sha256_texto: "2051cf5fdbc4014af3f472efbf51e5f793fd89ffe29398c1d67157acafa3e6fa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 5, de 7 de abril de 2015
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>08.977.225/0001-04</p>  		</td>  		<td>  			<p>09.133.307/0001-35</p>  		</td>  		<td>  			<p>09.287.178/0001-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>160.832.454-00</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+| 08.977.225/0001-04 | 09.133.307/0001-35 | 09.287.178/0001-30 |
+| --- | --- | --- |
+| 160.832.454-00 |  |  |

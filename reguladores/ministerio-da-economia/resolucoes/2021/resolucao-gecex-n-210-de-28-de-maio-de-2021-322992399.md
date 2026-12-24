@@ -23,7 +23,9 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Fica incluído no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 15 de dezembro de 2016, pelo período de noventa dias a partir do início da vigência desta resolução, conforme descrição, alíquota e quota a seguir discriminada:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NCM</strong></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA (%)</p></td>      <td rowspan="1" colspan="1"><p>QUOTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1513.29.10</p></td>      <td rowspan="1" colspan="1"><p>De amêndoa de palma (palmiste) (coconote)</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>59.500 toneladas</p></td>     </tr>    </tbody>   </table>
+| **NCM** | DESCRIÇÃO | ALÍQUOTA (%) | QUOTA |
+| --- | --- | --- | --- |
+| 1513.29.10 | De amêndoa de palma (palmiste) (coconote) | 0 | 59.500 toneladas |
 
 **Art. 2º** A Secretaria de Comércio Exterior do Ministério da Economia editará norma complementar, visando estabelecer os critérios de alocação das quotas mencionadas nesta Resolução.
 

@@ -41,4 +41,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE AUTORIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS DE SUPORTE VENTILATÓRIO PULMONAR</p></td>      <td rowspan="1" colspan="1"><p>COMPETÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>280030</p></td>      <td rowspan="1" colspan="1"><p>ARACAJU</p></td>      <td rowspan="1" colspan="1"><p>175404</p></td>      <td rowspan="1" colspan="1"><p>RETAGUARDA COVID 19 CAPS JAEL PATRICIO DE LIMA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA GM/MS Nº 936, DE 10/05/2021</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | PORTARIA DE AUTORIZAÇÃO | Nº DE LEITOS DE SUPORTE VENTILATÓRIO PULMONAR | COMPETÊNCIA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SE | 280030 | ARACAJU | 175404 | RETAGUARDA COVID 19 CAPS JAEL PATRICIO DE LIMA | MUNICIPAL | PORTARIA GM/MS Nº 936, DE 10/05/2021 | 20 |  |

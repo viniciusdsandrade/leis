@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56803/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56803/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56803"
-sha256_texto: "0b4b20acaaf066adcbaf8f041c85f97d98ac819780d798a618162fc7776a6971"
+sha256_texto: "57fed92fabe2cb158ea1da6b727c11f9ed23011f8153b62f6ebaaf8ef354f368"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 283, de 2 de outubro de 2014
@@ -25,7 +25,10 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 **Artigo 1º** – Autorizar o fornecimento de 2.760 (dois mil, setecentos e sessenta) selos de controle código TIPI 2208.30, cor amarelo, tipo Uísque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa INTERFOOD IMPORTAÇÃO LTDA, CNPJ 36.357.994/0002-26, para os produtos e quantidades abaixo informados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Qtde  			de Caixas</p>  		</td>  		<td>  			<p>Total  			de Un.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHISKY  			LAPHROAIG QUARTER</p>  		</td>  		<td>  			<p>Caixas  			com 6 garrafas de 700 ml</p>  		</td>  		<td>  			<p>60  			caixas</p>  		</td>  		<td>  			<p>360</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHISKY  			LAPHROAIG SELECT</p>  		</td>  		<td>  			<p>Caixas  			com 6 garrafas de 700 ml</p>  		</td>  		<td>  			<p>400  			caixas</p>  		</td>  		<td>  			<p>2.400</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Qtde de Caixas | Total de Un. |
+| --- | --- | --- | --- |
+| WHISKY LAPHROAIG QUARTER | Caixas com 6 garrafas de 700 ml | 60 caixas | 360 |
+| WHISKY LAPHROAIG SELECT | Caixas com 6 garrafas de 700 ml | 400 caixas | 2.400 |
 
 **Artigo 2º** – O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -33,4 +33,10 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Crixás</p></td>      <td rowspan="1" colspan="1"><p>5206404</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Flores de Goiás</p></td>      <td rowspan="1" colspan="1"><p>5207907</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Itapaci</p></td>      <td rowspan="1" colspan="1"><p>5210901</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Itapirapuã</p></td>      <td rowspan="1" colspan="1"><p>5211008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Mara Rosa</p></td>      <td rowspan="1" colspan="1"><p>5212808</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE |
+| --- | --- | --- |
+| GO | Crixás | 5206404 |
+| GO | Flores de Goiás | 5207907 |
+| GO | Itapaci | 5210901 |
+| GO | Itapirapuã | 5211008 |
+| GO | Mara Rosa | 5212808 |

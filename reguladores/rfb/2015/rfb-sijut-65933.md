@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65933/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65933/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65933"
-sha256_texto: "84cffb8adf8e452dae8a6c26e048515e97cf2991eb5beeef91b4e3ccc3d0af64"
+sha256_texto: "338006eea6dc8d2f48a47b8cf4cb4ec0294042e6c508bc9fd9be5f96c506efe4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 66, de 6 de julho de 2015
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, tendo em vista a constatação de vício no ato de inscrição praticado perante o CNPJ, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ELZA  			GONÇALVES DE OLIVEIRA 01993345957</p>  		</td>  		<td>  			<p>20.407.661/0001-43</p>  		</td>  		<td>  			<p>19985.721648/2015-08</p>  		</td>  		<td>  			<p>07/06/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JURACI  			GONCALVES MARTINS 56698992968</p>  		</td>  		<td>  			<p>21.762.542/0001-71</p>  		</td>  		<td>  			<p>19985.721733/2015-68</p>  		</td>  		<td>  			<p>28/01/2015</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| ELZA GONÇALVES DE OLIVEIRA 01993345957 | 20.407.661/0001-43 | 19985.721648/2015-08 | 07/06/2014 |
+| JURACI GONCALVES MARTINS 56698992968 | 21.762.542/0001-71 | 19985.721733/2015-68 | 28/01/2015 |
 
 ARTHUR CEZAR ROCHA CAZELLA

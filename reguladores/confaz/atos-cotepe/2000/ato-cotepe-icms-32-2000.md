@@ -256,7 +256,11 @@ PUBLICADO NO DOU DE 6/6/00
 
 5.3.7.4. nesta leitura, os parâmetros para os endereços de programação devem ser:
 
-<table><tr><td>     <p>      Endereço     </p>    </td>    <td>     <p>      Parâmetro     </p>    </td>   </tr><tr><td>     <p>      02,    04     </p>    </td>    <td>     <p>      1     </p>    </td>   </tr><tr><td>     <p>      07,    19, 24     </p>    </td>    <td>     <p>      0     </p>    </td>   </tr><tr><td>     <p>      Demais     </p>    </td>    <td>     <p>      Livre     </p>    </td>   </tr></table>
+| Endereço | Parâmetro |
+| --- | --- |
+| 02, 04 | 1 |
+| 07, 19, 24 | 0 |
+| Demais | Livre |
 
 5.3.7.4.1. fica a critério da unidade federada a definição do parâmetro para o endereço 08, sendo que o parâmetro 0 (zero) desabilita o registro direto nos departamentos e o parâmetro 1 (um) habilita o registro;
 

@@ -23,7 +23,10 @@ O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO
 
 UNIDADE: COORDENAÇÃO-GERAL DE SUPORTE TÉCNICO E ADMINISTRATIVO - CGSTA/GAB-SE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Entregas esperadas</p></td>      <td rowspan="1" colspan="1"><p>Faixa de complexidade da atividade</p></td>      <td rowspan="1" colspan="1"><p>Tempo de execução da atividade em regime presencial</p></td>      <td rowspan="1" colspan="1"><p>Tempo de execução da atividade em regime teletrabalho</p></td>      <td rowspan="1" colspan="1"><p>Ganho de percentual de produtividade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação, suporte técnico e monitoramento do Sistema de Concessão de Diárias e Passagens - SCDP</p></td>      <td rowspan="1" colspan="1"><p>SCDP coordenado e monitorado</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>40h</p></td>      <td rowspan="1" colspan="1"><p>40h</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestão e monitoramento do SINC - Sistema Integrado de Nomeações e Consultas</p></td>      <td rowspan="1" colspan="1"><p>SINC gerido e monitorado</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>40h</p></td>      <td rowspan="1" colspan="1"><p>40h</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>     </tr>    </tbody>   </table>
+| Atividade | Entregas esperadas | Faixa de complexidade da atividade | Tempo de execução da atividade em regime presencial | Tempo de execução da atividade em regime teletrabalho | Ganho de percentual de produtividade |
+| --- | --- | --- | --- | --- | --- |
+| Coordenação, suporte técnico e monitoramento do Sistema de Concessão de Diárias e Passagens - SCDP | SCDP coordenado e monitorado | B | 40h | 40h | 0% |
+| Gestão e monitoramento do SINC - Sistema Integrado de Nomeações e Consultas | SINC gerido e monitorado | B | 40h | 40h | 0% |
 
 **Art. 2º** Esta Portaria entra em vigor em 8 de agosto de 2022.
 

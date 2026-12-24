@@ -51,7 +51,17 @@ Dessa forma, com base no parecer mencionado, a presente revisão foi iniciada po
 
 A Resolução Camex n. 6, de 15 de janeiro de 2020, publicada no DOU em 17 de janeiro de 2020, encerrou a investigação com a prorrogação do direito antidumping definitivo, por até cinco anos, aplicado às importações brasileiras de objetos de louça para mesa, independente do seu grau de porosidade, comumente classificadas nos itens 6911.10.10, 6911.10.90, 6911.90.00 e 6912.00.00 da Nomenclatura Comum do MERCOSUL - NCM, originárias da República Popular da China, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por quilograma, nos montantes abaixo especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Direito antidumping - Objetos de louça para mesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping (US$/kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>China</p></td>      <td rowspan="1" colspan="1"><p>Guangxi Xin Fu Yuan Co., Ltd</p></td>      <td rowspan="1" colspan="1"><p>1,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Empresas chinesas identificadas no Anexo II e não constantes desta tabela</p></td>      <td rowspan="1" colspan="1"><p>3,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Guangdong Baofeng Ceramic Technology Development Co.,Ltd.</p></td>      <td rowspan="1" colspan="1"><p>5,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Liling Santang Ceramics Manufacturing Co., Ltd.</p></td>      <td rowspan="1" colspan="1"><p>5,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Shenzhen Yuking Trading Co., Ltd.</p></td>      <td rowspan="1" colspan="1"><p>5,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>5,14</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Direito antidumping - Objetos de louça para mesa</td></tr>
+<tr><td>Origem</td><td>Produtor/Exportador</td><td>Direito Antidumping (US$/kg)</td></tr>
+<tr><td>China</td><td>Guangxi Xin Fu Yuan Co., Ltd</td><td>1,84</td></tr>
+<tr><td></td><td>Empresas chinesas identificadas no Anexo II e não constantes desta tabela</td><td>3,84</td></tr>
+<tr><td></td><td>Guangdong Baofeng Ceramic Technology Development Co.,Ltd.</td><td>5,14</td></tr>
+<tr><td></td><td>Liling Santang Ceramics Manufacturing Co., Ltd.</td><td>5,14</td></tr>
+<tr><td></td><td>Shenzhen Yuking Trading Co., Ltd.</td><td>5,14</td></tr>
+<tr><td></td><td>Demais</td><td>5,14</td></tr>
+</table>
 
 Registre-se que o compromisso de preços vigente durante a aplicação da medida original encerrou sua vigência a partir da publicação da Resolução Camex n. 6, de 2020. Todas as importações estão sujeitas ao recolhimento do direito antidumping, conforme as alíquotas discriminadas na tabela acima.
 
@@ -81,7 +91,11 @@ No dia 3 de maio de 2021, foi publicada no D.O.U. a Circular SECEX no30, de 30 d
 
 Foi publicada, ainda, no D.O.U. de 9 de junho de 2021, a Circular SECEX no41, de 8 de junho de 2021, por meio da qual a Secex tornou públicos novos prazos que servem de parâmetro para o restante desta avaliação de escopo, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Disposição legal - Portaria Secex nº 42, de 2016</p></td>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="1"><p>Datas previstas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art.13, inciso IV</p></td>      <td rowspan="1" colspan="1"><p>Encerramento da fase de manifestações e submissão de elementos de prova</p></td>      <td rowspan="1" colspan="1"><p>11/06/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art.13, inciso V</p></td>      <td rowspan="1" colspan="1"><p>Encerramento da fase de submissão de comentários finais</p></td>      <td rowspan="1" colspan="1"><p>01/07/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art.13, inciso VI</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de determinação final da avaliação de escopo</p></td>      <td rowspan="1" colspan="1"><p>21/07/2021</p></td>     </tr>    </tbody>   </table>
+| Disposição legal - Portaria Secex nº 42, de 2016 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art.13, inciso IV | Encerramento da fase de manifestações e submissão de elementos de prova | 11/06/2021 |
+| art.13, inciso V | Encerramento da fase de submissão de comentários finais | 01/07/2021 |
+| art.13, inciso VI | Elaboração de determinação final da avaliação de escopo | 21/07/2021 |
 
 2.5 Do encerramento da fase de instrução
 
@@ -281,7 +295,15 @@ A esse respeito, deve-se ressaltar que a interpretação acerca da extensão da 
 
 Desse modo, recorreu-se, inicialmente, aos parâmetros estabelecidos nas investigações anteriores no intuito de subsidiar a compreensão do alcance inicial da definição de produto. Para tanto, buscou-se os dados de importação da investigação original e da revisão de final de período, com objetivo de analisar o tratamento dispensado às importações dos produtos objetos da avaliação de escopo. Os dados são apresentados na tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Original</p></td>      <td rowspan="1" colspan="2"><p>Revisão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtos</p></td>      <td rowspan="1" colspan="1"><p>Produto objeto</p></td>      <td rowspan="1" colspan="1"><p>Produto não objeto</p></td>      <td rowspan="1" colspan="1"><p>Produto objeto</p></td>      <td rowspan="1" colspan="1"><p>Produto não objeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bandejas</p></td>      <td rowspan="1" colspan="1"><p>98,1%</p></td>      <td rowspan="1" colspan="1"><p>1,9%</p></td>      <td rowspan="1" colspan="1"><p>99,9%</p></td>      <td rowspan="1" colspan="1"><p>0,1%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tábuas de Corte</p></td>      <td rowspan="1" colspan="1"><p>100,0%</p></td>      <td rowspan="1" colspan="1"><p>0,0%</p></td>      <td rowspan="1" colspan="1"><p>100,0%</p></td>      <td rowspan="1" colspan="1"><p>0,0%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apoios para copos</p></td>      <td rowspan="1" colspan="1"><p>100,0%</p></td>      <td rowspan="1" colspan="1"><p>0,0%</p></td>      <td rowspan="1" colspan="1"><p>100,0%</p></td>      <td rowspan="1" colspan="1"><p>0,0%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descansos de panela</p></td>      <td rowspan="1" colspan="1"><p>100,0%</p></td>      <td rowspan="1" colspan="1"><p>0,0%</p></td>      <td rowspan="1" colspan="1"><p>100,0%</p></td>      <td rowspan="1" colspan="1"><p>0,0%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td colspan="2">Original</td><td colspan="2">Revisão</td></tr>
+<tr><td>Produtos</td><td>Produto objeto</td><td>Produto não objeto</td><td>Produto objeto</td><td>Produto não objeto</td></tr>
+<tr><td>Bandejas</td><td>98,1%</td><td>1,9%</td><td>99,9%</td><td>0,1%</td></tr>
+<tr><td>Tábuas de Corte</td><td>100,0%</td><td>0,0%</td><td>100,0%</td><td>0,0%</td></tr>
+<tr><td>Apoios para copos</td><td>100,0%</td><td>0,0%</td><td>100,0%</td><td>0,0%</td></tr>
+<tr><td>Descansos de panela</td><td>100,0%</td><td>0,0%</td><td>100,0%</td><td>0,0%</td></tr>
+</table>
 
 Conforme a tabela, verificou-se que 100% das operações de importação cuja descrição contemplava os produtos tábuas de corte, apoios para copos e descansos de panela foram classificadas como produto objeto da investigação, tanto na investigação original, quanto na revisão de final de período. De forma similar, quase a totalidade operações de importação cuja descrição contemplava bandejas foram classificadas como produto objeto das investigações. Diante disso, é possível inferir que os objetos do pleito em tela foram considerados como produto objeto nas investigações original e de revisão para apuração da prática de dumping nas investigações em destaque.
 

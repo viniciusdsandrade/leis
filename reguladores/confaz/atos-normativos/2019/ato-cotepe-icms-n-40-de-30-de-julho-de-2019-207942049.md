@@ -33,4 +33,6 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>RIO GRANDE DO SUL</p></td></tr><tr><td><p>45.</p></td><td><p>AEROMOT- AERONAVES E MOTORES S/A.</p><p>CNPJ: 92.833.110/0001-52</p><p>I.E: 096/0173390</p></td></tr></table>
+| RIO GRANDE DO SUL |  |
+| --- | --- |
+| 45. | AEROMOT- AERONAVES E MOTORES S/A.<br>CNPJ: 92.833.110/0001-52<br>I.E: 096/0173390 |

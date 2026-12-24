@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55364/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55364/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55364"
-sha256_texto: "2ce1a54dcaccbe7fa02779d7dd5b21e9ce079a7b6fe5c74123e9fd1aa732680c"
+sha256_texto: "1c73175a13c320863d1efd10f16bd76e3eac21cddd506ff0c66860c78db27b2f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 16, de 20 de agosto de 2014
@@ -25,7 +25,9 @@ O Delegado-Adjunto da Receita Federal do Brasil em Santo Ângelo, no uso da atri
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DEBORA  			INES KOBER BOHN DEOBALD</p>  		</td>  		<td>  			<p>899.960.110-20  			  			</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| DEBORA INES KOBER BOHN DEOBALD | 899.960.110-20 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

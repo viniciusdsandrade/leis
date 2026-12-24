@@ -25,7 +25,15 @@ Considerando a solicitação recebida da Secretaria de Fazenda do Estado do Esp�
 
 **Art. 1º** Os itens 4 a 7 ficam acrescidos no campo referente ao Estado do Espírito Santo do Anexo Único do Ato COTEPE/ICMS nº 5, de 10 de janeiro de 2020, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: ESPÍRITO SANTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>29.496.603/0002-99</p></td>      <td rowspan="1" colspan="1"><p>083.512.77-2</p></td>      <td rowspan="1" colspan="1"><p>BGM PETRÓLEO &amp; GÁS LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>00.271.847/0001-00</p></td>      <td rowspan="1" colspan="1"><p>082.827.43-5</p></td>      <td rowspan="1" colspan="1"><p>IMETAME ENERGIA LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>06.341.155/0001-78</p></td>      <td rowspan="1" colspan="1"><p>082.279.48-9</p></td>      <td rowspan="1" colspan="1"><p>SBM CAPIXABA OPERACOES MARITIMAS LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>07.283.129/0001-01</p></td>      <td rowspan="1" colspan="1"><p>082.310.14-9</p></td>      <td rowspan="1" colspan="1"><p>OPERAÇÕES MARITIMAS EM MAR PROFUNDO BRASILEIRO LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: ESPÍRITO SANTO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>4</td><td>ES</td><td>29.496.603/0002-99</td><td>083.512.77-2</td><td>BGM PETRÓLEO &amp; GÁS LTDA</td></tr>
+<tr><td>5</td><td>ES</td><td>00.271.847/0001-00</td><td>082.827.43-5</td><td>IMETAME ENERGIA LTDA</td></tr>
+<tr><td>6</td><td>ES</td><td>06.341.155/0001-78</td><td>082.279.48-9</td><td>SBM CAPIXABA OPERACOES MARITIMAS LTDA</td></tr>
+<tr><td>7</td><td>ES</td><td>07.283.129/0001-01</td><td>082.310.14-9</td><td>OPERAÇÕES MARITIMAS EM MAR PROFUNDO BRASILEIRO LTDA</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

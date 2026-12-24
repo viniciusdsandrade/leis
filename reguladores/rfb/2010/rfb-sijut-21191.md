@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/21191/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/21191/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "21191"
-sha256_texto: "8e08270285c5029a88a9a9d6eac276f29c7c4efd9eecb177594a3aa051a33272"
+sha256_texto: "e91437947e4d6211ae0fa8fdbdd97cfeeedd73d67438605c07ee8c68897d01d0"
 baixado_em: "2026-10-21"
 ---
 # Portaria Conjunta PGFN / RFB nº 17, de 8 de setembro de 2010
@@ -51,7 +51,45 @@ INFORMAÇÕES COMPLEMENTARES PARA RETIFICAÇÃO DE DEPÓSITOS JUDICIAIS/EXTRAJUD
 
 INFORMAÇÕES COMPLEMENTARES PARA RETIFICAÇÃO DE DEPÓSITOS JUDICIAIS/EXTRAJUDICIAIS TRANSFERIDOS À CONTA ÚNICA DO TESOURO NACIONAL
 
-<table>   <tbody><tr>    <td>    <p>01 -    NÚMERO DA CONTA </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>02 - NOME    DO CONTRIBUINTE </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>03 -    SEÇÃO JUDICIÁRIA </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>04 - VARA    </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>05 -    AÇÃO/CLASSE </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>06 -    AUTOR </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>07 - RÉU </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>08 -    PERÍODO DE APURAÇÃO/COMPETÊNCIA </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>09 - CPF,    CNPJ, DEBCAD, CEI, NIT/PIS/PASEP </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>10 -    CÓDIGO DA RECEITA </p>     </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>    <p>11 - N<del>º</del>     DO PROCESSO </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>     <p>12 - N<del>º</del>    DE REFERÊNCIA </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td>    <p>13 - DATA    DE VENCIMENTO </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td>    <p>14 - DATA    DO DEPÓSITO </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td>    <p>15 -    VALOR DO PRINCIPAL </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td>    <p>16 -    VALOR DA MULTA </p>    </td>    <td>    <p> </p>    </td>    </tr>    <tr>    <td>    <p>17 -    JUROS E/OU ENCARGOS - DL n<del>º</del> 1.025/69 E/OU OUTROS </p>    </td>    <td>    <p> </p>    </td>     </tr>   <tr>    <td>    <p>18 -    VALOR TOTAL </p>    </td>    <td>    <p> </p>    </td>     </tr>   <tr>    <td>    <p>19 -    RESPONSÁVEL PELAS INFORMAÇÕES (NOME E CPF) </p>    </td>    <td>    <p> </p>    </td>     </tr>   <tr>    <td>    <p>20 -    UNIDADE DA RFB E DATA </p>    </td>    <td>    <p> </p>    </td>     </tr>  </tbody></table>
+01 - NÚMERO DA CONTA
+
+02 - NOME DO CONTRIBUINTE
+
+03 - SEÇÃO JUDICIÁRIA
+
+04 - VARA
+
+05 - AÇÃO/CLASSE
+
+06 - AUTOR
+
+07 - RÉU
+
+08 - PERÍODO DE APURAÇÃO/COMPETÊNCIA
+
+09 - CPF, CNPJ, DEBCAD, CEI, NIT/PIS/PASEP
+
+10 - CÓDIGO DA RECEITA
+
+11 - N~~º~~ DO PROCESSO
+
+12 - N~~º~~ DE REFERÊNCIA
+
+13 - DATA DE VENCIMENTO
+
+14 - DATA DO DEPÓSITO
+
+15 - VALOR DO PRINCIPAL
+
+16 - VALOR DA MULTA
+
+17 - JUROS E/OU ENCARGOS - DL n~~º~~ 1.025/69 E/OU OUTROS
+
+18 - VALOR TOTAL
+
+19 - RESPONSÁVEL PELAS INFORMAÇÕES (NOME E CPF)
+
+20 - UNIDADE DA RFB E DATA
 
 (Portaria MF n~~º~~ 531, de 12 de novembro de 2009, art. 4~~º~~).
 

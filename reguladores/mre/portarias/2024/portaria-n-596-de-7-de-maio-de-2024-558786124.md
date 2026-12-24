@@ -21,6 +21,9 @@ A MINISTRA DE ESTADO, SUBSTITUTA, DAS RELAÇÕES EXTERIORES, de acordo com o dis
 
 Conceder passaporte diplomático, com base no art. 6.º, § 3.º, do Decreto 5.978, de 4 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Orgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mauricio de Albuquerque Wanderley</p></td>      <td rowspan="1" colspan="1"><p>Auditor Federal de Controle Externo</p></td>      <td rowspan="1" colspan="1"><p>Tribunal de Contas da União - TCU</p></td>      <td rowspan="1" colspan="1"><p>01/01/2031</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Josiana Aguiar Wanderley</p></td>      <td rowspan="1" colspan="1"><p>Cônjuge</p></td>      <td rowspan="1" colspan="1"><p>Tribunal de Contas da União - TCU</p></td>      <td rowspan="1" colspan="1"><p>01/01/2031</p></td>     </tr>    </tbody>   </table>
+| Nome | Função | Orgão | Validade do passaporte |
+| --- | --- | --- | --- |
+| Mauricio de Albuquerque Wanderley | Auditor Federal de Controle Externo | Tribunal de Contas da União - TCU | 01/01/2031 |
+| Josiana Aguiar Wanderley | Cônjuge | Tribunal de Contas da União - TCU | 01/01/2031 |
 
 MARIA LAURA DA ROCHA

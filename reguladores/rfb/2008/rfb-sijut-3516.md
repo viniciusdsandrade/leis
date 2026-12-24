@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3516/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3516/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3516"
-sha256_texto: "23bdee31bf26bf0c89e72414656c1ee34a5f3a2cae0eb23a05f0f2667864d46f"
+sha256_texto: "ca9ff2658a442ca605bda04e18f08e0f93cc83aa051ed4dc0fd62b838d4c328d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 8, de 7 de março de 2008
@@ -31,6 +31,12 @@ FEVEREIRO/2008
 
 Código Moeda Cotação Compra R$ Cotação Venda R$ 220 Dólar dos Estados Unidos 1,68250 1,68330 978 Euro 2,55513 2,55685 425 Franco Suíço 1,61306 1,61432 470 Iene Japonês 0,016179 0,016190 540 Libra Esterlina 3,34296 3,34623
 
-<table>    <tbody><tr>       <td>     <p>Código</p>        </td>          <td>     <p>Moeda</p>        </td>          <td>     <p>Cotação     Compra R$</p>          </td>          <td>     <p>Cotação     Venda R$</p>        </td>         </tr>    <tr>     <td>     <p>220</p>          </td>          <td>     <p>Dólar dos     Estados Unidos</p>        </td>          <td>     <p>1,68250</p>        </td>          <td>       <p>1,68330</p>        </td>         </tr>    <tr>     <td>     <p>978</p>        </td>          <td>       <p>Euro</p>        </td>          <td>     <p>2,55513</p>        </td>          <td>     <p>2,55685</p>          </td>         </tr>    <tr>     <td>     <p>425</p>        </td>          <td>     <p>Franco     Suíço</p>          </td>          <td>     <p>1,61306</p>        </td>          <td>     <p>1,61432</p>        </td>         </tr>      <tr>     <td>     <p>470</p>        </td>          <td>     <p>Iene     Japonês</p>        </td>          <td>       <p>0,016179</p>        </td>          <td>     <p>0,016190</p>        </td>         </tr>    <tr>     <td>       <p>540</p>        </td>          <td>     <p>Libra     Esterlina</p>        </td>          <td>     <p>3,34296</p>          </td>          <td>     <p>3,34623</p>        </td>         </tr>   </tbody></table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 1,68250 | 1,68330 |
+| 978 | Euro | 2,55513 | 2,55685 |
+| 425 | Franco Suíço | 1,61306 | 1,61432 |
+| 470 | Iene Japonês | 0,016179 | 0,016190 |
+| 540 | Libra Esterlina | 3,34296 | 3,34623 |
 
 AFONSO LUIZ DA SILVA FILHO

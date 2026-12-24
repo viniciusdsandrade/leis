@@ -39,4 +39,11 @@ JOAO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>GO</p></td><td><p>520465</p></td><td><p>Campinaçu</p></td></tr><tr><td><p>MG</p></td><td><p>310945</p></td><td><p>Cabeceira Grande</p></td></tr><tr><td><p>MG</p></td><td><p>315725</p></td><td><p>Santa Bárbara do Leste</p></td></tr><tr><td><p>PI</p></td><td><p>220970</p></td><td><p>São Francisco do Piauí</p></td></tr><tr><td><p>PR</p></td><td><p>412710</p></td><td><p>Telêmaco Borba</p></td></tr><tr><td><p>RJ</p></td><td><p>330360</p></td><td><p>Paracambi</p></td></tr></table>
+| UF | CÓDIGO IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| GO | 520465 | Campinaçu |
+| MG | 310945 | Cabeceira Grande |
+| MG | 315725 | Santa Bárbara do Leste |
+| PI | 220970 | São Francisco do Piauí |
+| PR | 412710 | Telêmaco Borba |
+| RJ | 330360 | Paracambi |

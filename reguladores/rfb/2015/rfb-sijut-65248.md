@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65248/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65248/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65248"
-sha256_texto: "7af591b128879d48937dcc16ce66a04f55988c109204b55145161decf5291bb1"
+sha256_texto: "9fe5603401ce2f83b4e62733e820d661a948519c6abc2e760044d92467d00c35"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 116, de 11 de junho de 2015
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso I do art. 5º, da Lei no 9.964, de 10 de abril de 2000, por infração ao disposto nos incisos III e VI do mesmo diploma, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DT.  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.138.946/0001-76</p>  		</td>  		<td>  			<p>RIG  			ROSEMBERG INDUSTRIA GRAFICA LTDA</p>  		</td>  		<td>  			<p>16191.720036/2012-95</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 62.138.946/0001-76 | RIG ROSEMBERG INDUSTRIA GRAFICA LTDA | 16191.720036/2012-95 | 01/07/2015 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

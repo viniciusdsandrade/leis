@@ -31,7 +31,11 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda do Estado de Minas Gerais
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>94.</p></td>      <td rowspan="1" colspan="1"><p>CM COMERCIO, MANUTENCAO E REPRESENTACAO AERONAUTICA LTDA</p><p>CNPJ: 50.387.194/0001-06</p><p>IE: 0045989910045</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MINAS GERAIS</td></tr>
+<tr><td>94.</td><td>CM COMERCIO, MANUTENCAO E REPRESENTACAO AERONAUTICA LTDA<br>CNPJ: 50.387.194/0001-06<br>IE: 0045989910045</td></tr>
+</table>
 
 ".
 

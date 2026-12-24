@@ -21,7 +21,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO T
 
 **Art. 1º** Após resultado da apuração do Processo Administrativo nº 23036.006883/2019-78, publicar os resultados do Conceito Enade, do Indicador de Diferença entre os Desempenhos Observado e Esperado (IDD) e do Conceito Preliminar de Curso (CPC) referentes ao ano de 2019 do curso infracitado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO DA IES</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO CURSO</p></td>      <td rowspan="1" colspan="1"><p>CONCEITO ENADE</p></td>      <td rowspan="1" colspan="1"><p>IDD</p></td>      <td rowspan="1" colspan="1"><p>CPC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>430</p></td>      <td rowspan="1" colspan="1"><p>83604</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO DA IES | CÓDIGO DO CURSO | CONCEITO ENADE | IDD | CPC |
+| --- | --- | --- | --- | --- |
+| 430 | 83604 | 5 | 5 | 4 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

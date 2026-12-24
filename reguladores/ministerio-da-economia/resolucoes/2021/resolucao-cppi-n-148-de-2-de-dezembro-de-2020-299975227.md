@@ -41,4 +41,6 @@ Secretária Especial do Programa de Parcerias de Investimentos
 
 ## ANEXO I — CRONOGRAMA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Projeto</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de publicação de edital</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de leilão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BR-163/MS</p></td>      <td rowspan="1" colspan="1"><p>1º Semestre de 2022</p></td>      <td rowspan="1" colspan="1"><p>2º Semestre de 2022</p></td>     </tr>    </tbody>   </table>
+| Projeto | Estimativa de publicação de edital | Estimativa de leilão |
+| --- | --- | --- |
+| BR-163/MS | 1º Semestre de 2022 | 2º Semestre de 2022 |

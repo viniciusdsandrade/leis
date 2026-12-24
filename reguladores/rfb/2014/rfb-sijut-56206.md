@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56206/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56206/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56206"
-sha256_texto: "a6c537da6cf06cdf306ab28d2b372a56ff7846af7baae3e24338734090835f1c"
+sha256_texto: "f15f9b58c31c9d4a936861a68524b264c34f6294d20e5df74014aab7f34e4455"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ARF/PET nº 65, de 10 de setembro de 2014
@@ -25,7 +25,10 @@ O AGENTE DA RECEITA FEDERAL DO BRASIL EM PETRÓPOLIS-RJ, no uso das atribuiçõe
 
 **Art. 1º** – A NULIDADE das inscrições no Cadastro Nacional de Pessoas Físicas abaixo relacionadas, em virtude de ter sido constatado vício no ato de sua inscrição.
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>CONTRIBUINTE</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  			<td>  				<p>DATA  				DE EFEITO</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>139.572.047-98</p>  			</td>  			<td>  				<p>CARLOS  				ALBERTO PEREIRA DA SILVA</p>  			</td>  			<td>  				<p>13748.000333/2008-11</p>  			</td>  			<td>  				<p>13/12/2007</p>  			</td>  			<td>  				<p>139.572.047-98</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>139.572.037-16</p>  			</td>  			<td>  				<p>CARLOS  				ALBERTO PEREIRA DA SILVA</p>  			</td>  			<td>  				<p>13748.000333/2008-11</p>  			</td>  			<td>  				<p>13/12/2007</p>  			</td>  			<td>  				<p>139.572.037-16</p>  			</td>  		</tr>  	</table>
+| CPF | CONTRIBUINTE | PROCESSO | DATA DE EFEITO | CPF |
+| --- | --- | --- | --- | --- |
+| 139.572.047-98 | CARLOS ALBERTO PEREIRA DA SILVA | 13748.000333/2008-11 | 13/12/2007 | 139.572.047-98 |
+| 139.572.037-16 | CARLOS ALBERTO PEREIRA DA SILVA | 13748.000333/2008-11 | 13/12/2007 | 139.572.037-16 |
 
 **Art. 2º** – Este Ato Declaratório Executivo entra em vigor na data de sua publicação, produzindo efeitos nas respectivas datas acima indicadas.
 

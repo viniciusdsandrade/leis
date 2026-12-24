@@ -23,7 +23,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a renovação de bolsa da aluna do curso de Doutorado do Programa de Pós-Graduação em Biotecnologia, mantido pelo Inmetro, matriculada na Turma 2019, conforme descrito abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do(a) Aluno(a)</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pâmella de Assunção Oliveira</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>     </tr>    </tbody>   </table>
+| Nome do(a) Aluno(a) | Nível da Bolsa |
+| --- | --- |
+| Pâmella de Assunção Oliveira | DCT-5B 100% |
 
 **Art. 2º** A bolsa terá vigência de 04 (quatro) meses, a contar de 01/12/2022, condicionada à disponibilidade orçamentária e financeira, não ultrapassando o limite de 48 (quarenta e oito) meses de prazo regulamentar previsto para cumprimento do cronograma de atividades do curso.
 

@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.028003/2014-42</p></td><td><p>ROBERTO SUAREZ ALVAREZ</p></td><td><p>1500393</p></td><td><p>PA</p></td><td><p>ABAETUBA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.028003/2014-42 | ROBERTO SUAREZ ALVAREZ | 1500393 | PA | ABAETUBA |

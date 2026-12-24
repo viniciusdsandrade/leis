@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3979/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3979/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3979"
-sha256_texto: "c72cee982cbc43a3d9fdfb2411a9fe2a3178ae93110a31000ee3d4205f2156ee"
+sha256_texto: "f3dc58dc811c6304fe2290cfaa9eda29454977259bf5f58e1047d0c9b032ba80"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 20, de 9 de março de 2005
@@ -31,4 +31,66 @@ ANEXO ÚNICO
 
 Nome dos veículos: 311 CDI e 313 CDI Sprinter Versão: Microônibus (transporte de passageiros), com entre eixos de 3000 mm Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.150cm³ Marca: Mercedes-Benz Fabricante: DaimlerChrysler Argentina SAFICIM Ano/modelo: 2005/2005 Nome dos veículos: 311 CDI e 313 CDI Sprinter Versão: Microônibus (transporte de passageiros), com entre eixos de 3550 mm Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.150cm³ Marca: Mercedes-Benz Fabricante: DaimlerChrysler Argentina SAFICIM Ano/modelo: 2005/2005 Nome dos veículos: 311 CDI e 313 CDI Sprinter Versão: Microônibus (transporte de passageiros), com entre eixos de 3000 mm Capacidade de transporte: 13 (treze) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.150cm³ Marca: Mercedes-Benz Fabricante: DaimlerChrysler Argentina SAFICIM Ano/modelo: 2005/2005 Nome dos veículos: 311 CDI e 313 CDI Sprinter Versão: Microônibus (transporte de passageiros), com entre eixos de 3550 mm Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.150cm³ Marca: Mercedes-Benz Fabricante: DaimlerChrysler Argentina SAFICIM Ano/modelo: 2005/2005
 
-<table>    <tbody><tr>    <td>    <p>Nome dos veículos: 311 CDI    e 313 CDI Sprinter </p>    </td>    </tr>   <tr>    <td>    <p>Versão:    Microônibus (transporte de passageiros), com entre eixos de 3000 mm </p>     </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 10 (dez) pessoas sentadas, incluindo o motorista </p>    </td>    </tr>   <tr>     <td>    <p>Tipo de    Ignição: por compressão a diesel </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.150cm³ </p>    </td>     </tr>   <tr>    <td>    <p>Marca:    Mercedes-Benz </p>    </td>    </tr>   <tr>    <td>     <p>Fabricante:    DaimlerChrysler Argentina SAFICIM </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>    </td>    </tr>    <tr>    <td>    <p>Nome dos veículos: 311 CDI    e 313 CDI Sprinter </p>    </td>    </tr>   <tr>    <td>    <p>Versão:    Microônibus (transporte de passageiros), com entre eixos de 3550 mm </p>     </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 10 (dez) pessoas sentadas, incluindo o motorista </p>    </td>    </tr>   <tr>     <td>    <p>Tipo de    Ignição: por compressão a diesel </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.150cm³ </p>    </td>     </tr>   <tr>    <td>    <p>Marca:    Mercedes-Benz </p>    </td>    </tr>   <tr>    <td>     <p>Fabricante:    DaimlerChrysler Argentina SAFICIM </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>    </td>    </tr>    <tr>    <td>    <p>Nome dos veículos: 311 CDI    e 313 CDI Sprinter </p>    </td>    </tr>   <tr>    <td>    <p>Versão:    Microônibus (transporte de passageiros), com entre eixos de 3000 mm </p>     </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 13 (treze) pessoas sentadas, incluindo o motorista </p>    </td>    </tr>   <tr>     <td>    <p>Tipo de    Ignição: por compressão a diesel </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.150cm³ </p>    </td>     </tr>   <tr>    <td>    <p>Marca:    Mercedes-Benz </p>    </td>    </tr>   <tr>    <td>     <p>Fabricante:    DaimlerChrysler Argentina SAFICIM </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>    </td>    </tr>    <tr>    <td>    <p>Nome dos veículos: 311 CDI    e 313 CDI Sprinter </p>    </td>    </tr>   <tr>    <td>    <p>Versão:    Microônibus (transporte de passageiros), com entre eixos de 3550 mm </p>     </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista </p>    </td>    </tr>   <tr>     <td>    <p>Tipo de Ignição: por    compressão a diesel </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.150cm³ </p>    </td>     </tr>   <tr>    <td>    <p>Marca:    Mercedes-Benz </p>    </td>    </tr>   <tr>    <td>     <p>Fabricante:    DaimlerChrysler Argentina SAFICIM </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2005/2005 </p>    </td>    </tr>   </tbody></table>
+Nome dos veículos: 311 CDI e 313 CDI Sprinter
+
+Versão: Microônibus (transporte de passageiros), com entre eixos de 3000 mm
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.150cm³
+
+Marca: Mercedes-Benz
+
+Fabricante: DaimlerChrysler Argentina SAFICIM
+
+Ano/modelo: 2005/2005
+
+Nome dos veículos: 311 CDI e 313 CDI Sprinter
+
+Versão: Microônibus (transporte de passageiros), com entre eixos de 3550 mm
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.150cm³
+
+Marca: Mercedes-Benz
+
+Fabricante: DaimlerChrysler Argentina SAFICIM
+
+Ano/modelo: 2005/2005
+
+Nome dos veículos: 311 CDI e 313 CDI Sprinter
+
+Versão: Microônibus (transporte de passageiros), com entre eixos de 3000 mm
+
+Capacidade de transporte: 13 (treze) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.150cm³
+
+Marca: Mercedes-Benz
+
+Fabricante: DaimlerChrysler Argentina SAFICIM
+
+Ano/modelo: 2005/2005
+
+Nome dos veículos: 311 CDI e 313 CDI Sprinter
+
+Versão: Microônibus (transporte de passageiros), com entre eixos de 3550 mm
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.150cm³
+
+Marca: Mercedes-Benz
+
+Fabricante: DaimlerChrysler Argentina SAFICIM
+
+Ano/modelo: 2005/2005

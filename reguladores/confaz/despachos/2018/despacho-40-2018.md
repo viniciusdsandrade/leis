@@ -27,14 +27,23 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Quantus Comercio de Informática Ltda – ME</p> </td> <td> <p>03.222.778/0001-33</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1152017, nome: RAPINUS PDV XXI, versão: 3.0, código</p> <p>MD-5:</p> <p>694528C9E4512E1A20540A76F131363C *RAPINUSPDV.</p> </td> </tr><tr><td> <p>Sênior Sistemas S/A</p> </td> <td> <p>80.680.093/0001-81</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0042018, nome: Sênior Ponto de Venda GSW, versão: 7.1, código</p> <p>MD-5:</p> <p>26F261EAE29003E7249188ECBEC0E99E *FRENTECAIXA.</p> </td> </tr><tr><td> <p>Casa de Software S/A</p> </td> <td> <p>23.326.549/0001-76</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0052018, nome: Sistema de Venda de Passagens, versão: 27, código</p> <p>MD-5:</p> <p>49ABEA19410CDD0860AE524A3F819BA4 *VPECF.FMX</p> </td> </tr><tr><td> <p>G I C Services Ltda</p> </td> <td> <p>05.275.681/0001-14</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0082018, nome: MAXIPOS, versão: 02.00.00, código</p> <p>MD-5:</p> <p>D60506A6EDAEE88A450122D8A49FD943 *MAXIPOS.JAR</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Quantus Comercio de Informática Ltda – ME | 03.222.778/0001-33 | Laudo de Análise Funcional de PAF-ECF número: POL1152017, nome: RAPINUS PDV XXI, versão: 3.0, código<br>MD-5:<br>694528C9E4512E1A20540A76F131363C \*RAPINUSPDV. |
+| Sênior Sistemas S/A | 80.680.093/0001-81 | Laudo de Análise Funcional de PAF-ECF número: POL0042018, nome: Sênior Ponto de Venda GSW, versão: 7.1, código<br>MD-5:<br>26F261EAE29003E7249188ECBEC0E99E \*FRENTECAIXA. |
+| Casa de Software S/A | 23.326.549/0001-76 | Laudo de Análise Funcional de PAF-ECF número: POL0052018, nome: Sistema de Venda de Passagens, versão: 27, código<br>MD-5:<br>49ABEA19410CDD0860AE524A3F819BA4 \*VPECF.FMX |
+| G I C Services Ltda | 05.275.681/0001-14 | Laudo de Análise Funcional de PAF-ECF número: POL0082018, nome: MAXIPOS, versão: 02.00.00, código<br>MD-5:<br>D60506A6EDAEE88A450122D8A49FD943 \*MAXIPOS.JAR |
 
 2\. Fundação Instituto Nacional de Telecomunicações – FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>G&amp;M Soluções Ltda</p> </td> <td> <p> </p> <p>02.787.690/0001-04</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0032018, nome:</p> <p>Quick Ticket, versão: 4.15.26, código</p> <p>MD-5:</p> <p>5A29EB27B25103453AF9D27E7766A98F</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| G&amp;M Soluções Ltda | 02.787.690/0001-04 | Laudo de Análise Funcional de PAF-ECF número: INA0032018, nome:<br>Quick Ticket, versão: 4.15.26, código<br>MD-5:<br>5A29EB27B25103453AF9D27E7766A98F |
 
 3\. Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Megasul Informática Ltda</p> </td> <td> <p> </p> <p>80.967.805/0001-48</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0032018, nome:</p> <p>SPDV, versão: 2.18.2.3, código</p> <p>MD-5:</p> <p>0ae6aac687e0ad041f0956abe1c6c11d</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Megasul Informática Ltda | 80.967.805/0001-48 | Laudo de Análise Funcional de PAF-ECF número: TEC0032018, nome:<br>SPDV, versão: 2.18.2.3, código<br>MD-5:<br>0ae6aac687e0ad041f0956abe1c6c11d |
 
 BRUNO PESSANHA NEGRIS

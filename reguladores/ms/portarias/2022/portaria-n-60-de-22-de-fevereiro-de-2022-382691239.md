@@ -41,7 +41,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 00 PA 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Clínica de Olhos Dr. Sérgio Cruz LTDA / Centro Ocular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 83.338.897/0001-95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3832325</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Av. Almirante Wandernkolk, nº 1.094, Bairro: Umarizal, Belém/PA, CEP: 66.055-030.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 00 PA 04
+
+I - denominação: Clínica de Olhos Dr. Sérgio Cruz LTDA / Centro Ocular
+
+II - CNPJ: 83.338.897/0001-95
+
+III - CNES: 3832325
+
+IV - endereço: Av. Almirante Wandernkolk, nº 1.094, Bairro: Umarizal, Belém/PA, CEP: 66.055-030.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria - para estabelecimento de saúde - terá validade até maio/2023, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017 e conforme solicitação da Central Estadual de Transplantes do Pará.
 

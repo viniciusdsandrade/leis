@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57602/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57602/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57602"
-sha256_texto: "75b2212dd7f8cca5204d4cc0d739b4c8129fb1f9d0698db948c0a1321b0709e1"
+sha256_texto: "a802baa380add548b45ca18d97f08eb7690ebd2deda54b5b153db9af6de6c31d"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/FOR nº 204, de 21 de outubro de 2014
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FORTALEZA - CE, tendo em vista a comp
 
 Artigo único. Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5°, inciso II (inadimplência por três meses consecutivos ou seis alternados relativamente a tributo ou contribuição abrangidos pelo REFIS, inclusive os com vencimento após 29/02/2000) da Lei n° 9.964, de 10 de abril de 2000, as pessoas jurídicas abaixo relacionadas, com efeitos a partir de 03 de novembro de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.074.879/0001-32</p>  		</td>  		<td>  			<p>Construtora  			Perdigão Figueiredo LTDA</p>  		</td>  		<td>  			<p>10380.726118/2014-00</p>  		</td>  		<td>  			<p>03/11/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.298.758/0001-37</p>  		</td>  		<td>  			<p>NGB  			Transporte e Turismo LTDA</p>  		</td>  		<td>  			<p>10380.726211/2014-14</p>  		</td>  		<td>  			<p>03/11/2014</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA EFEITO |
+| --- | --- | --- | --- |
+| 11.074.879/0001-32 | Construtora Perdigão Figueiredo LTDA | 10380.726118/2014-00 | 03/11/2014 |
+| 12.298.758/0001-37 | NGB Transporte e Turismo LTDA | 10380.726211/2014-14 | 03/11/2014 |
 
 ERCILIA LEITÃO BERNARDO

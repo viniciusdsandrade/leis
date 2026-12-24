@@ -43,4 +43,14 @@ NÍSIA TRINDADE DE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Programa de Trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>10.302.5118.8585.6517</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130008</p></td>      <td rowspan="1" colspan="1"><p>ANAMÃ</p></td>      <td rowspan="1" colspan="1"><p>R$562.330,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130080</p></td>      <td rowspan="1" colspan="1"><p>BORBA</p></td>      <td rowspan="1" colspan="1"><p>R$1.625.391,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130130</p></td>      <td rowspan="1" colspan="1"><p>CODAJÁS</p></td>      <td rowspan="1" colspan="1"><p>R$1.004.067,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130185</p></td>      <td rowspan="1" colspan="1"><p>IRANDUBA</p></td>      <td rowspan="1" colspan="1"><p>R$150.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130320</p></td>      <td rowspan="1" colspan="1"><p>NOVO AIRÃO</p></td>      <td rowspan="1" colspan="1"><p>R$300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.641.789,47</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>Programa de Trabalho</td></tr>
+<tr><td></td><td></td><td></td><td>10.302.5118.8585.6517</td></tr>
+<tr><td>AM</td><td>130008</td><td>ANAMÃ</td><td>R$562.330,63</td></tr>
+<tr><td>AM</td><td>130080</td><td>BORBA</td><td>R$1.625.391,39</td></tr>
+<tr><td>AM</td><td>130130</td><td>CODAJÁS</td><td>R$1.004.067,45</td></tr>
+<tr><td>AM</td><td>130185</td><td>IRANDUBA</td><td>R$150.000,00</td></tr>
+<tr><td>AM</td><td>130320</td><td>NOVO AIRÃO</td><td>R$300.000,00</td></tr>
+<tr><td colspan="3">TOTAL GERAL</td><td>R$ 3.641.789,47</td></tr>
+</table>

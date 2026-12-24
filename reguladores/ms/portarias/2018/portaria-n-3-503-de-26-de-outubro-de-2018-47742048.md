@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Município de Aparecida/SP no Sis
 
 **Art. 1º** Fica habilitado o Centro de Atenção Psicossocial a seguir relacionado, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>Plano Interno</p></td><td><p>CNPJ</p></td><td><p>Gestão</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>AL</p></td><td><p>Aparecida</p></td><td><p>350250</p></td><td><p>CAPS I</p></td><td><p>2036320</p></td><td><p>RSM-RSME</p></td><td><p>13.604.785/0001-53</p></td><td><p>Municipal</p></td><td><p>9822</p></td><td><p>R$ 339.660,00</p></td></tr></table>
+| UF | Município | Código do IBGE | Tipo | CNES | Plano Interno | CNPJ | Gestão | Número da Proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | Aparecida | 350250 | CAPS I | 2036320 | RSM-RSME | 13.604.785/0001-53 | Municipal | 9822 | R$ 339.660,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de 339.660,00 (trezentos e trinta e nove mil e seiscentos e sessenta reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de São Paulo e Município de Aparecida (SP).
 

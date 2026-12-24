@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48118/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48118/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48118"
-sha256_texto: "64d46d6a0fea26364a3c1da951ce10b380ae38c48057f7e4f92eb6d72f502def"
+sha256_texto: "ab4be9c87cad29adb95865784d8bcccfc416522b1bf6575c979dfe60d00e04d5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 239, de 26 de novembro de 2013
@@ -39,4 +39,8 @@ ARI SILVIO DE SOUZA
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO Letra (Nº    recibo) </p>    </td>   </tr>   <tr>    <td>    <p>86.530.912/0001-90 </p>    </td>    <td>    <p>URU LIMAO </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2206.00.90-00 </p>    </td>    <td>    <p>B </p>    </td>    <td>    <p>06025706743356 </p>    </td>   </tr>   <tr>    <td>    <p>86.530.912/0001-90 </p>    </td>    <td>    <p>URU LIMAO </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90-00 </p>    </td>    <td>    <p>D </p>    </td>    <td>    <p>06025805743357 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO Letra (Nº recibo)</td></tr>
+<tr><td>86.530.912/0001-90</td><td>URU LIMAO</td><td>De 181ml até 375ml</td><td>2206.00.90-00</td><td>B</td><td>06025706743356</td></tr>
+<tr><td>86.530.912/0001-90</td><td>URU LIMAO</td><td>De 671ml até 1000ml</td><td>2206.00.90-00</td><td>D</td><td>06025805743357</td></tr>
+</table>

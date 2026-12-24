@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154181
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154181/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154181"
-sha256_texto: "fbe4baad98665cc788780ba69c57f9d4ce8a421deae8a872bc4febf11a354dc1"
+sha256_texto: "d84b111cb39079f1f3b868301c0f8b006bd38142283ef3cc093cb0effe501a33"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRRF07 nº 1216, de 16 de outubro de 2026
@@ -30,4 +30,34 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 7ª REGIÃO FISCAL, no uso das
 CLAUDINEY CUBEIRO DOS SANTOS  
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td colspan="1" rowspan="1">EQUIPE REGIONAL</td><td colspan="1" rowspan="1">DELEGACIA DIRIGENTE</td></tr><tr><td colspan="1" rowspan="1">Equipe de Execução do Direito Creditório de Compensação a Pedido (Eqcre-Comp)</td><td colspan="1" rowspan="1">DRF - Niterói</td></tr><tr><td colspan="1" rowspan="1">Equipe de Execução do Direito Creditório de Contencioso (Eqcre-Contper)</td><td colspan="1" rowspan="1">DRF - Niterói</td></tr><tr><td colspan="1" rowspan="1">Equipe de Execução do Direito Creditório de Restituição de Pessoa Física (Eqcre-Restpf)</td><td colspan="1" rowspan="1">DRF - Niterói</td></tr><tr><td colspan="1" rowspan="1">Equipe de Execução do Direito Creditório de Restituição de Pessoa Jurídica (Eqcre-Restpj)</td><td colspan="1" rowspan="1">DRF - Niterói</td></tr><tr><td colspan="1" rowspan="1">Equipe de Auditoria do Direito Creditório de PIS e COFINS (Eqaud-PIS/COFINS)</td><td colspan="1" rowspan="1">DRF - Niterói</td></tr><tr><td colspan="1" rowspan="1">Equipe de Auditoria do Direito Creditório de IPI (Eqaud-IPI)</td><td colspan="1" rowspan="1">DRF - Niterói</td></tr><tr><td colspan="1" rowspan="1">Equipe de Auditoria do Direito Creditório de IRPJ e CSLL (Eqaud-IRPJ/CSLL)</td><td colspan="1" rowspan="1">DRF - Niterói</td></tr><tr><td colspan="1" rowspan="1">Equipe de Auditoria do Direito Creditório do SIMPLES (Eqaud-SIMPLES)</td><td colspan="1" rowspan="1">DRF - Niterói</td></tr><tr><td colspan="1" rowspan="1">Equipe de Auditoria do Direito Creditório de Compensação de Crédito Previdenciário (Eqaud-Compprev)</td><td colspan="1" rowspan="1">DRF - Niterói</td></tr><tr><td colspan="1" rowspan="1">Equipe de Auditoria do Direito Creditório de Restituição de Crédito Previdenciário (Eqaud-Restprev)</td><td colspan="1" rowspan="1">DRF - Niterói</td></tr><tr><td colspan="1" rowspan="1">Equipe de Auditoria do Direito Creditório dos Créditos de IRPF (Eqaud-IRPF)</td><td colspan="1" rowspan="1">DRF - Niterói</td></tr><tr><td colspan="1" rowspan="1">Equipe de Auditoria do Direito Creditório dos Demais Tributos Fazendários (Eqaud-Demfaz)</td><td colspan="1" rowspan="1">DRF - Niterói</td></tr><tr><td colspan="1" rowspan="1">Equipe de Contencioso Judicial de Controle do Crédito Tributário Sub Judice (Ecoj-Ctsj)</td><td colspan="1" rowspan="1">DRF - Nova Iguaçu</td></tr><tr><td colspan="1" rowspan="1">Equipe de Contencioso Judicial de Auditoria Interna do Crédito Tributário Sub Judice (Ecoj-Audisj)</td><td colspan="1" rowspan="1">DRF - Nova Iguaçu</td></tr><tr><td colspan="1" rowspan="1">Equipe de Revisão do Crédito Tributário Fazendário (Eqrev-Revfaz)</td><td colspan="1" rowspan="1">DRF - Nova Iguaçu</td></tr><tr><td colspan="1" rowspan="1">Equipe de Revisão do Crédito Tributário Previdenciário (Eqrev-Revprev)</td><td colspan="1" rowspan="1">DRF - Nova Iguaçu</td></tr><tr><td colspan="1" rowspan="1">Equipe de Revisão do Crédito Tributário por Alegação de Pagamento (Eqrev-Revpag)</td><td colspan="1" rowspan="1">DRF - Nova Iguaçu</td></tr><tr><td colspan="1" rowspan="1">Equipe de Parcelamento Responsável por Demandas Externas e Gerenciamento de Cobrança de Parcelamento (Eqpar-Parcjud)</td><td colspan="1" rowspan="1">DRF - Rio de Janeiro I</td></tr><tr><td colspan="1" rowspan="1">Equipe de Cobrança do Crédito Tributário Convencional (Ecob-Cob)</td><td colspan="1" rowspan="1">DRF - Rio de Janeiro I</td></tr><tr><td colspan="1" rowspan="1">Equipe de Cobrança do Crédito Tributário Especial (Ecob-CAE)</td><td colspan="1" rowspan="1">DRF - Rio de Janeiro I</td></tr><tr><td colspan="1" rowspan="1">Equipe Nacional de Transação de Créditos Tributários (Enat)</td><td colspan="1" rowspan="1">DRF - Rio de Janeiro I</td></tr><tr><td colspan="1" rowspan="1">Equipe de Operacionalização da Transação de Créditos Tributários (Enot I)</td><td colspan="1" rowspan="1">DRF - Rio de Janeiro I</td></tr><tr><td colspan="1" rowspan="1">Equipe de Operacionalização da Transação de Créditos Tributários (Enot II)</td><td colspan="1" rowspan="1">DRF - Rio de Janeiro I</td></tr><tr><td colspan="1" rowspan="1">Equipe de Garantia do Crédito Tributário (Egar)</td><td colspan="1" rowspan="1">DRF - Rio de Janeiro I</td></tr><tr><td colspan="1" rowspan="1">Equipe de Cadastros (Ecad)</td><td colspan="1" rowspan="1">DRF - Rio de Janeiro I</td></tr><tr><td colspan="1" rowspan="1">Equipe de Órgãos do Poder Público (Eopp)</td><td colspan="1" rowspan="1">DRF - Rio de Janeiro I</td></tr><tr><td colspan="1" rowspan="1">Equipe de Contencioso Judicial de Informações Judiciais (Ecoj-Infoms)</td><td colspan="1" rowspan="1">DRF - Rio de Janeiro II</td></tr><tr><td colspan="1" rowspan="1">Equipe de Parcelamento Convencional e do Simples Nacional (Eqpar-Parconv)</td><td colspan="1" rowspan="1">DRF - Rio de Janeiro II</td></tr><tr><td colspan="1" rowspan="1">Equipe de Parcelamentos Especiais (Eqpar-Parcesp)</td><td colspan="1" rowspan="1">DRF - Rio de Janeiro II</td></tr></table>
+| EQUIPE REGIONAL | DELEGACIA DIRIGENTE |
+| --- | --- |
+| Equipe de Execução do Direito Creditório de Compensação a Pedido (Eqcre-Comp) | DRF - Niterói |
+| Equipe de Execução do Direito Creditório de Contencioso (Eqcre-Contper) | DRF - Niterói |
+| Equipe de Execução do Direito Creditório de Restituição de Pessoa Física (Eqcre-Restpf) | DRF - Niterói |
+| Equipe de Execução do Direito Creditório de Restituição de Pessoa Jurídica (Eqcre-Restpj) | DRF - Niterói |
+| Equipe de Auditoria do Direito Creditório de PIS e COFINS (Eqaud-PIS/COFINS) | DRF - Niterói |
+| Equipe de Auditoria do Direito Creditório de IPI (Eqaud-IPI) | DRF - Niterói |
+| Equipe de Auditoria do Direito Creditório de IRPJ e CSLL (Eqaud-IRPJ/CSLL) | DRF - Niterói |
+| Equipe de Auditoria do Direito Creditório do SIMPLES (Eqaud-SIMPLES) | DRF - Niterói |
+| Equipe de Auditoria do Direito Creditório de Compensação de Crédito Previdenciário (Eqaud-Compprev) | DRF - Niterói |
+| Equipe de Auditoria do Direito Creditório de Restituição de Crédito Previdenciário (Eqaud-Restprev) | DRF - Niterói |
+| Equipe de Auditoria do Direito Creditório dos Créditos de IRPF (Eqaud-IRPF) | DRF - Niterói |
+| Equipe de Auditoria do Direito Creditório dos Demais Tributos Fazendários (Eqaud-Demfaz) | DRF - Niterói |
+| Equipe de Contencioso Judicial de Controle do Crédito Tributário Sub Judice (Ecoj-Ctsj) | DRF - Nova Iguaçu |
+| Equipe de Contencioso Judicial de Auditoria Interna do Crédito Tributário Sub Judice (Ecoj-Audisj) | DRF - Nova Iguaçu |
+| Equipe de Revisão do Crédito Tributário Fazendário (Eqrev-Revfaz) | DRF - Nova Iguaçu |
+| Equipe de Revisão do Crédito Tributário Previdenciário (Eqrev-Revprev) | DRF - Nova Iguaçu |
+| Equipe de Revisão do Crédito Tributário por Alegação de Pagamento (Eqrev-Revpag) | DRF - Nova Iguaçu |
+| Equipe de Parcelamento Responsável por Demandas Externas e Gerenciamento de Cobrança de Parcelamento (Eqpar-Parcjud) | DRF - Rio de Janeiro I |
+| Equipe de Cobrança do Crédito Tributário Convencional (Ecob-Cob) | DRF - Rio de Janeiro I |
+| Equipe de Cobrança do Crédito Tributário Especial (Ecob-CAE) | DRF - Rio de Janeiro I |
+| Equipe Nacional de Transação de Créditos Tributários (Enat) | DRF - Rio de Janeiro I |
+| Equipe de Operacionalização da Transação de Créditos Tributários (Enot I) | DRF - Rio de Janeiro I |
+| Equipe de Operacionalização da Transação de Créditos Tributários (Enot II) | DRF - Rio de Janeiro I |
+| Equipe de Garantia do Crédito Tributário (Egar) | DRF - Rio de Janeiro I |
+| Equipe de Cadastros (Ecad) | DRF - Rio de Janeiro I |
+| Equipe de Órgãos do Poder Público (Eopp) | DRF - Rio de Janeiro I |
+| Equipe de Contencioso Judicial de Informações Judiciais (Ecoj-Infoms) | DRF - Rio de Janeiro II |
+| Equipe de Parcelamento Convencional e do Simples Nacional (Eqpar-Parconv) | DRF - Rio de Janeiro II |
+| Equipe de Parcelamentos Especiais (Eqpar-Parcesp) | DRF - Rio de Janeiro II |

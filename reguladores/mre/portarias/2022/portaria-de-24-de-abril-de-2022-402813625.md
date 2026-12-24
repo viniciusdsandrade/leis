@@ -21,6 +21,9 @@ O MINISTRO DE ESTADO DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art.
 
 Conceder passaporte diplomático, com base no art. 6.º, § 3.º, do Decreto 5.978, de 4 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Missão</p></td>      <td rowspan="1" colspan="1"><p>Orgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Walter Guerra Silva</p></td>      <td rowspan="1" colspan="1"><p>Escrivão de Polícia Federal</p></td>      <td rowspan="1" colspan="1"><p>Adido Policial Federal Adjunto</p></td>      <td rowspan="1" colspan="1"><p>Polícia Federal</p></td>      <td rowspan="1" colspan="1"><p>26/12/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Silvana Cappato Guerra Silva</p></td>      <td rowspan="1" colspan="1"><p>Dependente</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Polícia Federal</p></td>      <td rowspan="1" colspan="1"><p>26/12/2025</p></td>     </tr>    </tbody>   </table>
+| Nomes | Cargo | Missão | Orgão | Validade do passaporte |
+| --- | --- | --- | --- | --- |
+| Walter Guerra Silva | Escrivão de Polícia Federal | Adido Policial Federal Adjunto | Polícia Federal | 26/12/2025 |
+| Silvana Cappato Guerra Silva | Dependente | - | Polícia Federal | 26/12/2025 |
 
 CARLOS ALBERTO FRANCO FRANÇA

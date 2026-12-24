@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58631/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58631/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58631"
-sha256_texto: "09f7e2783b2de6c9f392e584545902bb4f73e8f96dfd3b125b039af9ff109e4f"
+sha256_texto: "e92e0849450fb9c0498b588a35036bc14eae4567a2b2737886af28580270eec5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 305, de 24 de novembro de 2014
@@ -25,7 +25,9 @@ A DELEGADA-SUBSTITUTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DIÓGENES  			MODAS LTDA</p>  		</td>  		<td>  			<p>08.596.312/0001-11</p>  		</td>  		<td>  			<p>19515.720526/2014-41</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| DIÓGENES MODAS LTDA | 08.596.312/0001-11 | 19515.720526/2014-41 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 38, de 17 de setembro de 2014, publicado no DOU nº 183, de 23 de setembro de 2014, pág. 89, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

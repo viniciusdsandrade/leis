@@ -51,4 +51,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>CUSTEIO</p></td><td><p>CÓD</p></td><td><p>NUP-SEI</p></td><td><p>VALOR ANUAL DE RENOVAÇÃO (R$)</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA</p></td></tr><tr><td><p>MG</p></td><td><p>São João Del Rei</p></td><td><p>316250</p></td><td><p>6798128</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.101321/2015-46</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td><td><p>68434</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | CUSTEIO | CÓD | NUP-SEI | VALOR ANUAL DE RENOVAÇÃO (R$) | GESTÃO | PROPOSTA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | São João Del Rei | 316250 | 6798128 | Opção V | 82.02 | 25000.101321/2015-46 | R$ 1.500.000,00 | Municipal | 68434 |

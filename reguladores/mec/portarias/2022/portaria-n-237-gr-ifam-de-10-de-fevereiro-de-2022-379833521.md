@@ -21,15 +21,24 @@ O REITOR SUBSTITUTO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO
 
 I. EXTINGUIR, da estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/campus Manaus Centro, a Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DESCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Geral de Gestão de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>    </tbody>   </table>
+| **DESCRIÇÃO** | CÓDIGO |
+| --- | --- |
+| Coordenação Geral de Gestão de Pessoas | FG-01 |
 
 II. CRIAR, na estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/campus Manaus Centro, o Departamento, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento de Gestão de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>CD-04</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO | CÓDIGO |
+| --- | --- |
+| Departamento de Gestão de Pessoas | CD-04 |
 
 III. ALTERAR, na estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/campus Manaus Centro, a Função Gratificada, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="2"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>De</p></td>      <td rowspan="1" colspan="1"><p>Para</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Orçamento e Finanças</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>NOMENCLATURA</td><td colspan="2">CÓDIGO</td></tr>
+<tr><td></td><td>De</td><td>Para</td></tr>
+<tr><td>Coordenação de Orçamento e Finanças</td><td>FG-02</td><td>FG-01</td></tr>
+</table>
 
 IV. Esta Portaria entra em vigor a partir desta data.
 

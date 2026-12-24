@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48935/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48935/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48935"
-sha256_texto: "39f1e043d13ce272e31ab83f691d57c2327e08ee7c71b3502b6c9fb742190e02"
+sha256_texto: "d9b44ba9cc520025dabe9f5bdcd73e34420c77fe4e56b80edcd8d0daf7d2d7b4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VRA nº 35, de 26 de dezembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM VOLTA REDONDA - RJ, NA 7a REGIÃO FIS
 
 **Art. 1°** Incluir no Registro de Ajudante de Despachantes Aduaneiros, à seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>ALANA DE FREITAS BERARDO</p>    </td>    <td>    <p>126.089.99778</p>    </td>    <td>    <p>13044.720162/201326</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ALANA DE FREITAS BERARDO | 126.089.99778 | 13044.720162/201326 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

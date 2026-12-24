@@ -55,4 +55,9 @@ NÍSIA TRINDADE LIMA
 
 Identificações Nacionais de Equipe - INE por município referente às equipes de Saúde da Família - eSF para fins da transferência dos incentivos de custeio federal, acompanhamento, monitoramento e avaliação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>IED</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>140010</p></td>      <td rowspan="1" colspan="1"><p>BOA VISTA</p></td>      <td rowspan="1" colspan="1"><p>0002341956</p></td>      <td rowspan="1" colspan="1"><p>Equipe de Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>1 MUNICÍPIO</p></td>      <td rowspan="1" colspan="2"><p>1 eSF</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>INE</td><td>DESCRIÇÃO</td><td>IED</td></tr>
+<tr><td>RR</td><td>140010</td><td>BOA VISTA</td><td>0002341956</td><td>Equipe de Saúde da Família</td><td>4</td></tr>
+<tr><td colspan="3">1 MUNICÍPIO</td><td colspan="2">1 eSF</td><td>-</td></tr>
+</table>

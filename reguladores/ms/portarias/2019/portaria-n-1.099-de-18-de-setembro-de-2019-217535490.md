@@ -39,7 +39,15 @@ CORAÇÃO: 24.11
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 03 19 PR 03</p></td></tr><tr><td><p>II - denominação: Hospital do Rocio/ Maternidade e Cirurgia Nossa Senhora do Rocio S.A.</p></td></tr><tr><td><p>III - CNPJ: 75.802.348/0001-00</p></td></tr><tr><td><p>IV - CNES: 0013846</p></td></tr><tr><td><p>V - endereço: Rua Maria Aparecida de Oliveira, nº 599, Bairro: Loteamento São Jeron, Campo Largo/PR, CEP: 83.606-177.</p></td></tr></table>
+I - Nº do SNT: 2 03 19 PR 03
+
+II - denominação: Hospital do Rocio/ Maternidade e Cirurgia Nossa Senhora do Rocio S.A.
+
+III - CNPJ: 75.802.348/0001-00
+
+IV - CNES: 0013846
+
+V - endereço: Rua Maria Aparecida de Oliveira, nº 599, Bairro: Loteamento São Jeron, Campo Largo/PR, CEP: 83.606-177.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -47,7 +55,21 @@ CORAÇÃO: 24.11
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 03 19 PR 03</p></td></tr><tr><td><p>II - responsável técnico: Leonardo Andrade Mulinari, cirurgião cardiovascular, CRM 9999;</p></td></tr><tr><td><p>III - membro: Gustavo Klug Pimentel, cirurgião cardiovascular, CRM 16228;</p></td></tr><tr><td><p>IV - membro: Fábio Binhara Navarro, cirurgião cardiovascular, CRM 15839;</p></td></tr><tr><td><p>V - membro: Vinícius Nicolau Woitowicz, cirurgião cardiovascular e cirurgião torácico, CRM 15091;</p></td></tr><tr><td><p>VI - membro: Marcely Gimenes Bonatto, cardiologista, CRM 29594;</p></td></tr><tr><td><p>VII - membro: Arthur Ruzzon Cardoso, anestesiologista, CRM 27902;</p></td></tr><tr><td><p>VIII - membro: Mileni Furlaneto Celinski, anestesiologista, CRM 28573.</p></td></tr></table>
+I - Nº do SNT: 1 03 19 PR 03
+
+II - responsável técnico: Leonardo Andrade Mulinari, cirurgião cardiovascular, CRM 9999;
+
+III - membro: Gustavo Klug Pimentel, cirurgião cardiovascular, CRM 16228;
+
+IV - membro: Fábio Binhara Navarro, cirurgião cardiovascular, CRM 15839;
+
+V - membro: Vinícius Nicolau Woitowicz, cirurgião cardiovascular e cirurgião torácico, CRM 15091;
+
+VI - membro: Marcely Gimenes Bonatto, cardiologista, CRM 29594;
+
+VII - membro: Arthur Ruzzon Cardoso, anestesiologista, CRM 27902;
+
+VIII - membro: Mileni Furlaneto Celinski, anestesiologista, CRM 28573.
 
 **Art. 3º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de um ano a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

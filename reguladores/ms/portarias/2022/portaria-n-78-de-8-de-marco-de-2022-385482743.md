@@ -41,7 +41,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 MARANHÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 11 MA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: EBSERH Hospital Universitário de São Luís</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.126.437/0004-96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2726653</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Barão de Itapary, nº 227, Bairro: Centro, São Luís/MA, CEP: 65.020-070.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 11 MA 01
+
+I - Denominação: EBSERH Hospital Universitário de São Luís
+
+II - CNPJ: 15.126.437/0004-96
+
+III - CNES: 2726653
+
+IV - Endereço: Rua Barão de Itapary, nº 227, Bairro: Centro, São Luís/MA, CEP: 65.020-070.
 
 **Art. 2º** Fica concedida renovação de autorização ao Banco de Pele do estabelecimento de saúde a seguir identificado:
 
@@ -49,7 +57,15 @@ BANCO DE PELE: 24.19
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 53 12 SP 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: HC da FMUSP - Hospital das Clínicas São Paulo / Fundação Faculdade de Medicina MEC MPAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 56.577.059/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2078015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Dr. Ovídio Pires de Campos, nº 225, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 05.403-010.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 53 12 SP 04
+
+I - Denominação: HC da FMUSP - Hospital das Clínicas São Paulo / Fundação Faculdade de Medicina MEC MPAS
+
+II - CNPJ: 56.577.059/0001-00
+
+III - CNES: 2078015
+
+IV - Endereço: Rua Dr. Ovídio Pires de Campos, nº 225, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 05.403-010.
 
 **Art. 3º** As renovações de autorização concedidas por meio desta portaria terão validade de quatro anos.
 

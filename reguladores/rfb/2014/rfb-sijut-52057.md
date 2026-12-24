@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52057/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52057/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52057"
-sha256_texto: "a8d869f4a17a0b858aeb69212a20117722f48eca8eeeaee257c68775a4e0be1b"
+sha256_texto: "5e86cd06dfccae293e33e87cb4d980bad14538561bbd24824be1e203c913b48e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 5, de 17 de abril de 2014
@@ -27,7 +27,9 @@ RESOLVE:
 
 **Art. 1º** Conceder Registro de Ajudante Despachante Aduaneiro, em razão da solicitação da interessada:
 
-<table>   <tr>    <td>    <p>CPF</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>076.883.269-15</p>    </td>    <td>    <p>IRINEU THEISS</p>    </td>    <td>    <p>12719.720173/2014-44</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 076.883.269-15 | IRINEU THEISS | 12719.720173/2014-44 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

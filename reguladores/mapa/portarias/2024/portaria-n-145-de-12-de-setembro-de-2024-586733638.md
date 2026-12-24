@@ -27,4 +27,38 @@ JOSÉ CLEBER DIAS DE SOUZA
 
 ## ANEXO I — MEDICOS VETERINARIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUIDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ME</p></td>      <td rowspan="1" colspan="1"><p>CRMV</p></td>      <td rowspan="1" colspan="1"><p>uf</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MILENA MAIRA KRAEMER WENDLANT</p></td>      <td rowspan="1" colspan="1"><p>23024</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>KARINE CARVALHO CASTRO</p></td>      <td rowspan="1" colspan="1"><p>22814</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOSE NICOLAS DOS SANTOS SCHMIESCKI</p></td>      <td rowspan="1" colspan="1"><p>22590NO</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ELVIS GEAN DE OLIVEIRA MACHADO</p></td>      <td rowspan="1" colspan="1"><p>23090</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRUNA MARTINS PARODES</p></td>      <td rowspan="1" colspan="1"><p>21723</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MILENA ZAGO GAAB</p></td>      <td rowspan="1" colspan="1"><p>22788</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAROLINE PIRES BARTZ</p></td>      <td rowspan="1" colspan="1"><p>22408</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIEGO JOSE HAAS</p></td>      <td rowspan="1" colspan="1"><p>22197</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCELO DE SOUZA RUAS</p></td>      <td rowspan="1" colspan="1"><p>22332</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOSE LUIZ AVILA TERRA</p></td>      <td rowspan="1" colspan="1"><p>22078</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDERSON ROSA DA SILVEIRA</p></td>      <td rowspan="1" colspan="1"><p>22225</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CRISIANI BALBE BRAGA</p></td>      <td rowspan="1" colspan="1"><p>18290</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LOUISE MACIEL FERNANDES</p></td>      <td rowspan="1" colspan="1"><p>21248</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CINTIA KAYSER</p></td>      <td rowspan="1" colspan="1"><p>05650</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ROBERTA FERREIRA NUNES</p></td>      <td rowspan="1" colspan="1"><p>23316</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RICARDO GONCALVES SERAFIM</p></td>      <td rowspan="1" colspan="1"><p>22344</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ROBERTA NUNES</p></td>      <td rowspan="1" colspan="1"><p>23316</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDRE FERNANDO REINHEIMER REIS</p></td>      <td rowspan="1" colspan="1"><p>19762</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CRISIANI BALBE BRAGA</p></td>      <td rowspan="1" colspan="1"><p>18290</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIELI DONINI SALIN</p></td>      <td rowspan="1" colspan="1"><p>19263</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATHEUS FERREIRA DE MATTOS</p></td>      <td rowspan="1" colspan="1"><p>22561</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SAMUEL HEEMANN</p></td>      <td rowspan="1" colspan="1"><p>10777</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>WILLIAN CORREA LOGUERCIO PAIVA</p></td>      <td rowspan="1" colspan="1"><p>22565</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VANESSA ZANON BALZAN</p></td>      <td rowspan="1" colspan="1"><p>22833</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA PAULA DAROS</p></td>      <td rowspan="1" colspan="1"><p>22955</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IVANA NEUMANN</p></td>      <td rowspan="1" colspan="1"><p>23202</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDUARDO FERNANDES GRIPA</p></td>      <td rowspan="1" colspan="1"><p>22614</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA ROBERTA NEHLS</p></td>      <td rowspan="1" colspan="1"><p>23061</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GUILHERME MARKUS</p></td>      <td rowspan="1" colspan="1"><p>22227</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIEGO BORBA MULLER</p></td>      <td rowspan="1" colspan="1"><p>17466</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ROMULO STEVAM PIZZINATTO MANICA</p></td>      <td rowspan="1" colspan="1"><p>22852</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULIO CESAR CAMILLO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>23028</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIELE MACHADO FORTI</p></td>      <td rowspan="1" colspan="1"><p>23277</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| ME | CRMV | uf |
+| --- | --- | --- |
+| MILENA MAIRA KRAEMER WENDLANT | 23024 | RS |
+| KARINE CARVALHO CASTRO | 22814 | RS |
+| JOSE NICOLAS DOS SANTOS SCHMIESCKI | 22590NO | RS |
+| ELVIS GEAN DE OLIVEIRA MACHADO | 23090 | RS |
+| BRUNA MARTINS PARODES | 21723 | RS |
+| MILENA ZAGO GAAB | 22788 | RS |
+| CAROLINE PIRES BARTZ | 22408 | RS |
+| DIEGO JOSE HAAS | 22197 | RS |
+| MARCELO DE SOUZA RUAS | 22332 | RS |
+| JOSE LUIZ AVILA TERRA | 22078 | RS |
+| ANDERSON ROSA DA SILVEIRA | 22225 | RS |
+| CRISIANI BALBE BRAGA | 18290 | RS |
+| LOUISE MACIEL FERNANDES | 21248 | RS |
+| CINTIA KAYSER | 05650 | RS |
+| ROBERTA FERREIRA NUNES | 23316 | RS |
+| RICARDO GONCALVES SERAFIM | 22344 | RS |
+| ROBERTA NUNES | 23316 | RS |
+| ANDRE FERNANDO REINHEIMER REIS | 19762 | RS |
+| CRISIANI BALBE BRAGA | 18290 | RS |
+| GABRIELI DONINI SALIN | 19263 | RS |
+| MATHEUS FERREIRA DE MATTOS | 22561 | RS |
+| SAMUEL HEEMANN | 10777 | RS |
+| WILLIAN CORREA LOGUERCIO PAIVA | 22565 | RS |
+| VANESSA ZANON BALZAN | 22833 | RS |
+| ANA PAULA DAROS | 22955 | RS |
+| IVANA NEUMANN | 23202 | RS |
+| EDUARDO FERNANDES GRIPA | 22614 | RS |
+| ANA ROBERTA NEHLS | 23061 | RS |
+| GUILHERME MARKUS | 22227 | RS |
+| DIEGO BORBA MULLER | 17466 | RS |
+| ROMULO STEVAM PIZZINATTO MANICA | 22852 | RS |
+| JULIO CESAR CAMILLO DE OLIVEIRA | 23028 | RS |
+| GABRIELE MACHADO FORTI | 23277 | RS |

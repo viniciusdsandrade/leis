@@ -31,4 +31,9 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>JBL TURISMO LTDA</p></td><td><p>16.989.036/0001-80</p></td><td><p>88</p></td></tr><tr><td><p>ROTAS DE VIAÇÃO DO TRIÂNGULO LTDA</p></td><td><p>18.449.504/0001-59</p></td><td><p>102</p></td></tr><tr><td><p>VIAÇÃO PERNAMBUCANA TRANSPORTE E TURISMO LTDA</p></td><td><p>07.175.375/0001-31</p></td><td><p>137</p></td></tr><tr><td><p>VIAÇÃO RIO GRANDE LTDA</p></td><td><p>44.780.328/0001-43</p></td><td><p>142</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| JBL TURISMO LTDA | 16.989.036/0001-80 | 88 |
+| ROTAS DE VIAÇÃO DO TRIÂNGULO LTDA | 18.449.504/0001-59 | 102 |
+| VIAÇÃO PERNAMBUCANA TRANSPORTE E TURISMO LTDA | 07.175.375/0001-31 | 137 |
+| VIAÇÃO RIO GRANDE LTDA | 44.780.328/0001-43 | 142 |

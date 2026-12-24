@@ -25,116 +25,293 @@ JADIR JOSE PELA
 
 ## ANEXO I — MODALIDADE - AMPLA CONCORRÊNCIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Assistente de Aluno*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1068540</p></td>      <td rowspan="1" colspan="1"><p>ÍCARO BATISTA GOLTARA</p></td>      <td rowspan="1" colspan="1"><p>89,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1078050</p></td>      <td rowspan="1" colspan="1"><p>RICARDO NOGUEIRA DE CASTRO</p></td>      <td rowspan="1" colspan="1"><p>86,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1033520</p></td>      <td rowspan="1" colspan="1"><p>MYLENA DA SILVA GOMES</p></td>      <td rowspan="1" colspan="1"><p>86,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1053840*</p></td>      <td rowspan="1" colspan="1"><p>ELIANE CUZZUOL RANGEL</p></td>      <td rowspan="1" colspan="1"><p>84,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Assistente de Aluno\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1068540 | ÍCARO BATISTA GOLTARA | 89,00 | 1º |
+| 1078050 | RICARDO NOGUEIRA DE CASTRO | 86,00 | 2º |
+| 1033520 | MYLENA DA SILVA GOMES | 86,00 | 3º |
+| 1053840\* | ELIANE CUZZUOL RANGEL | 84,00 | 4º |
 
 \*Não houve classificados na modalidade PcD. Vaga revertida para Ampla Concorrência.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Assistente em Administração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1016200*</p></td>      <td rowspan="1" colspan="1"><p>CARLOS AUGUSTO SOUZA CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>91,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1058430</p></td>      <td rowspan="1" colspan="1"><p>PAULA BRUMATTI WUTKUOSKY</p></td>      <td rowspan="1" colspan="1"><p>88,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1044410</p></td>      <td rowspan="1" colspan="1"><p>MARCOS GOMES DOS REIS</p></td>      <td rowspan="1" colspan="1"><p>85,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1007900</p></td>      <td rowspan="1" colspan="1"><p>FELIPE LEVIN ZAMBRONI</p></td>      <td rowspan="1" colspan="1"><p>85,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1066110</p></td>      <td rowspan="1" colspan="1"><p>ANGÉLICA RANGEL ZANETTI BASTOS</p></td>      <td rowspan="1" colspan="1"><p>84,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1076720</p></td>      <td rowspan="1" colspan="1"><p>VINICIUS GONÇALVES LANGA</p></td>      <td rowspan="1" colspan="1"><p>84,00</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1045320</p></td>      <td rowspan="1" colspan="1"><p>CAMILE DA CUNHA REIS CALIL DE AQUINO</p></td>      <td rowspan="1" colspan="1"><p>83,00</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1068000</p></td>      <td rowspan="1" colspan="1"><p>TATIANA BRANDÃO BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1064130</p></td>      <td rowspan="1" colspan="1"><p>DEVERSON WULPI FRAGA</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1035960</p></td>      <td rowspan="1" colspan="1"><p>VANCLEIA COSTA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>10º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1063290</p></td>      <td rowspan="1" colspan="1"><p>THIAGO JUNQUEIRA FERRAZ</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>11º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1064890</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO SIQUEIRA MARANHÃO</p></td>      <td rowspan="1" colspan="1"><p>81,00</p></td>      <td rowspan="1" colspan="1"><p>12º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1006600</p></td>      <td rowspan="1" colspan="1"><p>IZABELA RAMALHO RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>81,00</p></td>      <td rowspan="1" colspan="1"><p>13º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1034390</p></td>      <td rowspan="1" colspan="1"><p>MATEUS ESPINDOLA DE BRITO</p></td>      <td rowspan="1" colspan="1"><p>81,00</p></td>      <td rowspan="1" colspan="1"><p>14º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1008290</p></td>      <td rowspan="1" colspan="1"><p>RAFAELA SALOMÉA DE OLIVEIRA ARAKI ENDLICH</p></td>      <td rowspan="1" colspan="1"><p>81,00</p></td>      <td rowspan="1" colspan="1"><p>15º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1023180</p></td>      <td rowspan="1" colspan="1"><p>GABRIELLA SILVA TATAGIBA BELMUDS</p></td>      <td rowspan="1" colspan="1"><p>81,00</p></td>      <td rowspan="1" colspan="1"><p>16º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1040240</p></td>      <td rowspan="1" colspan="1"><p>MARINA MARTINS PEDRINHA PÁDUA</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>17º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1049260</p></td>      <td rowspan="1" colspan="1"><p>PRISCILA NIVEA LEITE MORESCHI</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>18º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1039140</p></td>      <td rowspan="1" colspan="1"><p>MATHEUS MORENO DE ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>19º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1007970</p></td>      <td rowspan="1" colspan="1"><p>THAIANI CANDOTTE MENDONÇA DE MOURA</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>20º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Assistente em Administração |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1016200\* | CARLOS AUGUSTO SOUZA CARVALHO | 91,00 | 1º |
+| 1058430 | PAULA BRUMATTI WUTKUOSKY | 88,00 | 2º |
+| 1044410 | MARCOS GOMES DOS REIS | 85,00 | 3º |
+| 1007900 | FELIPE LEVIN ZAMBRONI | 85,00 | 4º |
+| 1066110 | ANGÉLICA RANGEL ZANETTI BASTOS | 84,00 | 5º |
+| 1076720 | VINICIUS GONÇALVES LANGA | 84,00 | 6º |
+| 1045320 | CAMILE DA CUNHA REIS CALIL DE AQUINO | 83,00 | 7º |
+| 1068000 | TATIANA BRANDÃO BARBOSA | 82,00 | 8º |
+| 1064130 | DEVERSON WULPI FRAGA | 82,00 | 9º |
+| 1035960 | VANCLEIA COSTA SANTOS | 82,00 | 10º |
+| 1063290 | THIAGO JUNQUEIRA FERRAZ | 82,00 | 11º |
+| 1064890 | RODRIGO SIQUEIRA MARANHÃO | 81,00 | 12º |
+| 1006600 | IZABELA RAMALHO RIBEIRO | 81,00 | 13º |
+| 1034390 | MATEUS ESPINDOLA DE BRITO | 81,00 | 14º |
+| 1008290 | RAFAELA SALOMÉA DE OLIVEIRA ARAKI ENDLICH | 81,00 | 15º |
+| 1023180 | GABRIELLA SILVA TATAGIBA BELMUDS | 81,00 | 16º |
+| 1040240 | MARINA MARTINS PEDRINHA PÁDUA | 80,00 | 17º |
+| 1049260 | PRISCILA NIVEA LEITE MORESCHI | 80,00 | 18º |
+| 1039140 | MATHEUS MORENO DE ANDRADE | 80,00 | 19º |
+| 1007970 | THAIANI CANDOTTE MENDONÇA DE MOURA | 80,00 | 20º |
 
 \*Candidato inscrito na modalidade PcD com nota suficiente para figurar na 1ª colocação
 
 na modalidade Ampla Concorrência, nos termos do subitem 12.14 do Edital 02/2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico em Agropecuária*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1065410</p></td>      <td rowspan="1" colspan="1"><p>ALEXANDRE MORAIS BORGES</p></td>      <td rowspan="1" colspan="1"><p>79,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1007840</p></td>      <td rowspan="1" colspan="1"><p>WILIAN RODRIGUES RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>79,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1086100</p></td>      <td rowspan="1" colspan="1"><p>MAICKEL LUCAS SCHAEFFER</p></td>      <td rowspan="1" colspan="1"><p>73,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1063140</p></td>      <td rowspan="1" colspan="1"><p>PATRICIA ALVAREZ CABANEZ</p></td>      <td rowspan="1" colspan="1"><p>70,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1075810</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME MEDIOTE</p></td>      <td rowspan="1" colspan="1"><p>67,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1013970</p></td>      <td rowspan="1" colspan="1"><p>RÔMULO ANDRÉ BELTRAME</p></td>      <td rowspan="1" colspan="1"><p>66,00</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1065810</p></td>      <td rowspan="1" colspan="1"><p>TALYS MORATTI LEMOS DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>65,00</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1087420</p></td>      <td rowspan="1" colspan="1"><p>SAUL DE ANDRADE JÚNIOR</p></td>      <td rowspan="1" colspan="1"><p>64,00</p></td>      <td rowspan="1" colspan="1"><p>8º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1086910</p></td>      <td rowspan="1" colspan="1"><p>MATHEUS VINÍCIUS PIEPER</p></td>      <td rowspan="1" colspan="1"><p>64,00</p></td>      <td rowspan="1" colspan="1"><p>9º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1053000</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL ALMEIDA PIN</p></td>      <td rowspan="1" colspan="1"><p>64,00</p></td>      <td rowspan="1" colspan="1"><p>10º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Técnico em Agropecuária\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1065410 | ALEXANDRE MORAIS BORGES | 79,00 | 1º |
+| 1007840 | WILIAN RODRIGUES RIBEIRO | 79,00 | 2º |
+| 1086100 | MAICKEL LUCAS SCHAEFFER | 73,00 | 3º |
+| 1063140 | PATRICIA ALVAREZ CABANEZ | 70,00 | 4º |
+| 1075810 | GUILHERME MEDIOTE | 67,00 | 5º |
+| 1013970 | RÔMULO ANDRÉ BELTRAME | 66,00 | 6º |
+| 1065810 | TALYS MORATTI LEMOS DE OLIVEIRA | 65,00 | 7º |
+| 1087420 | SAUL DE ANDRADE JÚNIOR | 64,00 | 8º |
+| 1086910 | MATHEUS VINÍCIUS PIEPER | 64,00 | 9º |
+| 1053000 | GABRIEL ALMEIDA PIN | 64,00 | 10º |
 
 \*Não houve classificados na modalidade PcD. Vaga revertida para Ampla Concorrência.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico em Contabilidade*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1075640</p></td>      <td rowspan="1" colspan="1"><p>DÉBORA PARADELLA AMARAL FLORENTINO</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1008760</p></td>      <td rowspan="1" colspan="1"><p>TIAGO TEIXEIRA TEZOLINI</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1009990</p></td>      <td rowspan="1" colspan="1"><p>ANDRÉ LUIZ MADEIRA RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1017160</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA ANACLETO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Técnico em Contabilidade\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1075640 | DÉBORA PARADELLA AMARAL FLORENTINO | 82,00 | 1º |
+| 1008760 | TIAGO TEIXEIRA TEZOLINI | 80,00 | 2º |
+| 1009990 | ANDRÉ LUIZ MADEIRA RODRIGUES | 80,00 | 3º |
+| 1017160 | GABRIELA ANACLETO DA SILVA | 80,00 | 4º |
 
 \*Não houve inscritos na modalidade PcD. Vaga revertida para Ampla Concorrência.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico de Tecnologia da Informação*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1016410</p></td>      <td rowspan="1" colspan="1"><p>RICARDO VIEIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>77,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1084820</p></td>      <td rowspan="1" colspan="1"><p>MARCELO JOSE RAMOS</p></td>      <td rowspan="1" colspan="1"><p>67,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1054370</p></td>      <td rowspan="1" colspan="1"><p>OCTÁVIO STOFEL OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>60,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1069700</p></td>      <td rowspan="1" colspan="1"><p>ANDRÉ ALFONSO PEIXOTO</p></td>      <td rowspan="1" colspan="1"><p>60,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Técnico de Tecnologia da Informação\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1016410 | RICARDO VIEIRA DA SILVA | 77,00 | 1º |
+| 1084820 | MARCELO JOSE RAMOS | 67,00 | 2º |
+| 1054370 | OCTÁVIO STOFEL OLIVEIRA | 60,00 | 3º |
+| 1069700 | ANDRÉ ALFONSO PEIXOTO | 60,00 | 4º |
 
 \*Não houve classificados na modalidade Pretos ou Pardos e não houve inscritos na modalidade PcD.
 
 Vagas revertidas para Ampla Concorrência.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico de Laboratório/ Área: Biologia*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1048020</p></td>      <td rowspan="1" colspan="1"><p>RÔMULO AUGUSTO COTTA DÂNGELO</p></td>      <td rowspan="1" colspan="1"><p>90,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1082120</p></td>      <td rowspan="1" colspan="1"><p>MARCOS VINICIUS NOGUEIRA LAVAGNOLI PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>89,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1077840</p></td>      <td rowspan="1" colspan="1"><p>THIAGO FIORILLO MARIANI</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1088170</p></td>      <td rowspan="1" colspan="1"><p>JOÃO LUIZ GUEDES DA FONSECA</p></td>      <td rowspan="1" colspan="1"><p>78,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Técnico de Laboratório/ Área: Biologia\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1048020 | RÔMULO AUGUSTO COTTA DÂNGELO | 90,00 | 1º |
+| 1082120 | MARCOS VINICIUS NOGUEIRA LAVAGNOLI PEREIRA | 89,00 | 2º |
+| 1077840 | THIAGO FIORILLO MARIANI | 80,00 | 3º |
+| 1088170 | JOÃO LUIZ GUEDES DA FONSECA | 78,00 | 4º |
 
 \*Não houve inscritos na modalidade PcD. Vaga revertida para Ampla Concorrência.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico de Laboratório/ Área: Química*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1001540</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL MANTOVANELI SOUSA</p></td>      <td rowspan="1" colspan="1"><p>69,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1065160</p></td>      <td rowspan="1" colspan="1"><p>LUMA BARBOSA MAGNAGO</p></td>      <td rowspan="1" colspan="1"><p>64,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1041500</p></td>      <td rowspan="1" colspan="1"><p>FERNANDO SILVA BETIM</p></td>      <td rowspan="1" colspan="1"><p>63,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1031320</p></td>      <td rowspan="1" colspan="1"><p>RIAN RIBEIRO SOARES</p></td>      <td rowspan="1" colspan="1"><p>62,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1002040</p></td>      <td rowspan="1" colspan="1"><p>RONALDO AUGUSTO DE SOUZA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>61,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1067290</p></td>      <td rowspan="1" colspan="1"><p>DIEGO RANGEL CARDOSO SILVA</p></td>      <td rowspan="1" colspan="1"><p>61,00</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Técnico de Laboratório/ Área: Química\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1001540 | RAFAEL MANTOVANELI SOUSA | 69,00 | 1º |
+| 1065160 | LUMA BARBOSA MAGNAGO | 64,00 | 2º |
+| 1041500 | FERNANDO SILVA BETIM | 63,00 | 3º |
+| 1031320 | RIAN RIBEIRO SOARES | 62,00 | 4º |
+| 1002040 | RONALDO AUGUSTO DE SOUZA SANTOS | 61,00 | 5º |
+| 1067290 | DIEGO RANGEL CARDOSO SILVA | 61,00 | 6º |
 
 \*Não houve classificados na modalidade Pretos ou Pardos e não houve inscritos na modalidade PcD.
 
 Vagas revertidas para Ampla Concorrência.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Analista de Tecnologia da Informação*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1057340</p></td>      <td rowspan="1" colspan="1"><p>ALESSANDER BOTTI BENEVIDES</p></td>      <td rowspan="1" colspan="1"><p>89,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1070670</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME NICCHIO PINOTTE</p></td>      <td rowspan="1" colspan="1"><p>85,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1021810</p></td>      <td rowspan="1" colspan="1"><p>MURILO MARCHETTE</p></td>      <td rowspan="1" colspan="1"><p>84,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1003170</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME CARLOS RODRIGUES DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1071840</p></td>      <td rowspan="1" colspan="1"><p>ISAIAS FREDERICK JANUARIO</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1026680</p></td>      <td rowspan="1" colspan="1"><p>MARIA DA PAZ RODRIGUES VERAS</p></td>      <td rowspan="1" colspan="1"><p>79,00</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1052880</p></td>      <td rowspan="1" colspan="1"><p>WANCHARLE SEBASTIÃO QUIRINO</p></td>      <td rowspan="1" colspan="1"><p>77,00</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Analista de Tecnologia da Informação\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1057340 | ALESSANDER BOTTI BENEVIDES | 89,00 | 1º |
+| 1070670 | GUILHERME NICCHIO PINOTTE | 85,00 | 2º |
+| 1021810 | MURILO MARCHETTE | 84,00 | 3º |
+| 1003170 | GUILHERME CARLOS RODRIGUES DE OLIVEIRA | 82,00 | 4º |
+| 1071840 | ISAIAS FREDERICK JANUARIO | 80,00 | 5º |
+| 1026680 | MARIA DA PAZ RODRIGUES VERAS | 79,00 | 6º |
+| 1052880 | WANCHARLE SEBASTIÃO QUIRINO | 77,00 | 7º |
 
 \*Não houve classificados na modalidade PcD. Vaga revertida para Ampla Concorrência.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Bibliotecário - Documentalista*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1054240</p></td>      <td rowspan="1" colspan="1"><p>FELIPE FERNANDES KLAJN</p></td>      <td rowspan="1" colspan="1"><p>81,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1072860</p></td>      <td rowspan="1" colspan="1"><p>KELLEN DOS SANTOS SILVA</p></td>      <td rowspan="1" colspan="1"><p>79,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1038240**</p></td>      <td rowspan="1" colspan="1"><p>BARBARA AMARAL BAPTISTA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>77,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1028250</p></td>      <td rowspan="1" colspan="1"><p>LUIZA CORREIA LIMA FELIX</p></td>      <td rowspan="1" colspan="1"><p>76,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1028220</p></td>      <td rowspan="1" colspan="1"><p>JÚLIA SCHETTINO JACOB DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>76,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1059940</p></td>      <td rowspan="1" colspan="1"><p>MATEUS SCARIOT</p></td>      <td rowspan="1" colspan="1"><p>74,00</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1074120</p></td>      <td rowspan="1" colspan="1"><p>RENAN ROSSI</p></td>      <td rowspan="1" colspan="1"><p>74,00</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Bibliotecário - Documentalista\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1054240 | FELIPE FERNANDES KLAJN | 81,00 | 1º |
+| 1072860 | KELLEN DOS SANTOS SILVA | 79,00 | 2º |
+| 1038240\*\* | BARBARA AMARAL BAPTISTA DA SILVA | 77,00 | 3º |
+| 1028250 | LUIZA CORREIA LIMA FELIX | 76,00 | 4º |
+| 1028220 | JÚLIA SCHETTINO JACOB DOS SANTOS | 76,00 | 5º |
+| 1059940 | MATEUS SCARIOT | 74,00 | 6º |
+| 1074120 | RENAN ROSSI | 74,00 | 7º |
 
 \*Não houve inscritos na modalidade PcD. Vaga revertida para Ampla Concorrência.
 
 \*\*Candidato inscrito na modalidade Preto ou Pardo com nota suficiente para figurar na 3ª colocação, nos termos do subitem 12.12 do Edital 02/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Contador*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1047540</p></td>      <td rowspan="1" colspan="1"><p>VALQUIRIA APARECIDA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>85,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1084380</p></td>      <td rowspan="1" colspan="1"><p>KEICYANNE MOREIRA MACHADO VAZ</p></td>      <td rowspan="1" colspan="1"><p>69,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1022480</p></td>      <td rowspan="1" colspan="1"><p>FABIEL ROSSI</p></td>      <td rowspan="1" colspan="1"><p>66,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1063170</p></td>      <td rowspan="1" colspan="1"><p>JOAO IGNACIO BORGO VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>66,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Contador\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1047540 | VALQUIRIA APARECIDA DOS SANTOS | 85,00 | 1º |
+| 1084380 | KEICYANNE MOREIRA MACHADO VAZ | 69,00 | 2º |
+| 1022480 | FABIEL ROSSI | 66,00 | 3º |
+| 1063170 | JOAO IGNACIO BORGO VIEIRA | 66,00 | 4º |
 
 \*Não houve classificados na modalidade PcD. Vaga revertida para Ampla Concorrência.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Engenheiro Agrônomo*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1070600</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO DAVI DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1068820</p></td>      <td rowspan="1" colspan="1"><p>PAULA ABIKO NAVARRO CARRION</p></td>      <td rowspan="1" colspan="1"><p>78,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1021070</p></td>      <td rowspan="1" colspan="1"><p>LUIS CARLOS LOOSE COELHO</p></td>      <td rowspan="1" colspan="1"><p>75,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1085510</p></td>      <td rowspan="1" colspan="1"><p>PLINIO ANTONIO GUERRA FILHO</p></td>      <td rowspan="1" colspan="1"><p>75,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Engenheiro Agrônomo\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1070600 | FRANCISCO DAVI DA SILVA | 80,00 | 1º |
+| 1068820 | PAULA ABIKO NAVARRO CARRION | 78,00 | 2º |
+| 1021070 | LUIS CARLOS LOOSE COELHO | 75,00 | 3º |
+| 1085510 | PLINIO ANTONIO GUERRA FILHO | 75,00 | 4º |
 
 \*Não houve classificados na modalidade PcD. Vaga revertida para Ampla Concorrência.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Médico-Área*</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1003320</p></td>      <td rowspan="1" colspan="1"><p>LUIZA SEIDEL DALA BERNARDINA</p></td>      <td rowspan="1" colspan="1"><p>81,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1031090</p></td>      <td rowspan="1" colspan="1"><p>GUSTAVO ALBERTASSE DUTRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>78,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1040760</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL DA SILVA MACHADO</p></td>      <td rowspan="1" colspan="1"><p>77,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1002190</p></td>      <td rowspan="1" colspan="1"><p>EDMÉA MÔNICO SALGADO</p></td>      <td rowspan="1" colspan="1"><p>75,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Médico-Área\* |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1003320 | LUIZA SEIDEL DALA BERNARDINA | 81,00 | 1º |
+| 1031090 | GUSTAVO ALBERTASSE DUTRA DA SILVA | 78,00 | 2º |
+| 1040760 | RAFAEL DA SILVA MACHADO | 77,00 | 3º |
+| 1002190 | EDMÉA MÔNICO SALGADO | 75,00 | 4º |
 
 \*Não houve inscritos na modalidade PcD. Vaga revertida para Ampla Concorrência.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Pedagogo-Área</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1078040</p></td>      <td rowspan="1" colspan="1"><p>MARIA ANNA XAVIER SERRA CARNEIRO DE NOVAES</p></td>      <td rowspan="1" colspan="1"><p>89,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1034030</p></td>      <td rowspan="1" colspan="1"><p>ALANA RANGEL BARRETO SOAVE</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1034750</p></td>      <td rowspan="1" colspan="1"><p>LARISSA POLYANNA MOLINA</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Pedagogo-Área |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1078040 | MARIA ANNA XAVIER SERRA CARNEIRO DE NOVAES | 89,00 | 1º |
+| 1034030 | ALANA RANGEL BARRETO SOAVE | 82,00 | 2º |
+| 1034750 | LARISSA POLYANNA MOLINA | 80,00 | 3º |
 
 ## ANEXO II — MODALIDADE - PRETOS OU PARDOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Assistente de Aluno</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1057170</p></td>      <td rowspan="1" colspan="1"><p>GRAZIELE SOARES DELMASSO</p></td>      <td rowspan="1" colspan="1"><p>78,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Assistente de Aluno |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1057170 | GRAZIELE SOARES DELMASSO | 78,00 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Assistente em Administração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1006970</p></td>      <td rowspan="1" colspan="1"><p>ANA BEATRIZ FONSECA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>83,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1009050</p></td>      <td rowspan="1" colspan="1"><p>JORDAN RODRIGUES DE QUEIROZ</p></td>      <td rowspan="1" colspan="1"><p>81,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1031160</p></td>      <td rowspan="1" colspan="1"><p>WANESSA RODRIGUES FERNANDES</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1064150</p></td>      <td rowspan="1" colspan="1"><p>EDUARDO ROSSETO GODOY</p></td>      <td rowspan="1" colspan="1"><p>76,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Assistente em Administração |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1006970 | ANA BEATRIZ FONSECA DOS SANTOS | 83,00 | 1º |
+| 1009050 | JORDAN RODRIGUES DE QUEIROZ | 81,00 | 2º |
+| 1031160 | WANESSA RODRIGUES FERNANDES | 80,00 | 3º |
+| 1064150 | EDUARDO ROSSETO GODOY | 76,00 | 4º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico em Agropecuária</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1079950</p></td>      <td rowspan="1" colspan="1"><p>VERÔNICA DOS SANTOS CLAUDIO BISPO</p></td>      <td rowspan="1" colspan="1"><p>64,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Técnico em Agropecuária |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1079950 | VERÔNICA DOS SANTOS CLAUDIO BISPO | 64,00 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico em Contabilidade</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1009490</p></td>      <td rowspan="1" colspan="1"><p>ANA PAULA TERRA DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>79,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Técnico em Contabilidade |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1009490 | ANA PAULA TERRA DE SOUZA | 79,00 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico de Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não houve classificados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Cargo: Técnico de Tecnologia da Informação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico de Laboratório/ Área: Biologia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1071580</p></td>      <td rowspan="1" colspan="1"><p>CARLA CARVALHO DE AGUIAR</p></td>      <td rowspan="1" colspan="1"><p>62,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+Não houve classificados
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico de Laboratório/ Área: Química</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não houve classificados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+|  | Cargo: Técnico de Laboratório/ Área: Biologia |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1071580 | CARLA CARVALHO DE AGUIAR | 62,00 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Analista de Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1006900</p></td>      <td rowspan="1" colspan="1"><p>EDVAN MOREIRA BOMFIM</p></td>      <td rowspan="1" colspan="1"><p>65,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1010030</p></td>      <td rowspan="1" colspan="1"><p>CLEBER GOMES DE OLIVEIRA JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>61,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+Cargo: Técnico de Laboratório/ Área: Química
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Bibliotecário - Documentalista</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1020010</p></td>      <td rowspan="1" colspan="1"><p>ANA PAULA RAMOS RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>81,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1069100</p></td>      <td rowspan="1" colspan="1"><p>ANA PAULA DE SOUZA RUBIM</p></td>      <td rowspan="1" colspan="1"><p>73,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+Não houve classificados
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Contador</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1086410</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANO JOSÉ DA LUZ</p></td>      <td rowspan="1" colspan="1"><p>67,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Analista de Tecnologia da Informação |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1006900 | EDVAN MOREIRA BOMFIM | 65,00 | 1º |
+| 1010030 | CLEBER GOMES DE OLIVEIRA JUNIOR | 61,00 | 2º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Engenheiro Agrônomo</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1028310</p></td>      <td rowspan="1" colspan="1"><p>FILIPE HUBNER</p></td>      <td rowspan="1" colspan="1"><p>62,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Bibliotecário - Documentalista |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1020010 | ANA PAULA RAMOS RIBEIRO | 81,00 | 1º |
+| 1069100 | ANA PAULA DE SOUZA RUBIM | 73,00 | 2º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Médico-Área</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1086170</p></td>      <td rowspan="1" colspan="1"><p>JÉSSICA DA SILVA CONCEIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>71,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Contador |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1086410 | CRISTIANO JOSÉ DA LUZ | 67,00 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Pedagogo-Área</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1060480</p></td>      <td rowspan="1" colspan="1"><p>ALINE FREITAS PEREIRA DA SILVA BELIENI</p></td>      <td rowspan="1" colspan="1"><p>70,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+|  | Cargo: Engenheiro Agrônomo |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1028310 | FILIPE HUBNER | 62,00 | 1º |
+
+|  | Cargo: Médico-Área |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1086170 | JÉSSICA DA SILVA CONCEIÇÃO | 71,00 | 1º |
+
+|  | Cargo: Pedagogo-Área |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1060480 | ALINE FREITAS PEREIRA DA SILVA BELIENI | 70,00 | 1º |
 
 ## ANEXO III — MODALIDADE - PcD
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Assistente de Aluno</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não houve classificados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Cargo: Assistente de Aluno
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Assistente em Administração</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1058120</p></td>      <td rowspan="1" colspan="1"><p>HUGO MARTINS DE CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>60,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+Não houve classificados
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico em Agropecuária</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não houve classificados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+|  | Cargo: Assistente em Administração |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1058120 | HUGO MARTINS DE CARVALHO | 60,00 | 1º |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico em Contabilidade</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não houve candidatos inscritos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Cargo: Técnico em Agropecuária
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico de Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não houve candidatos inscritos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Não houve classificados
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico de Laboratório/ Área: Biologia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não houve candidatos inscritos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Cargo: Técnico em Contabilidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Técnico de Laboratório/ Área: Química</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não houve candidatos inscritos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Não houve candidatos inscritos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Analista de Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não houve classificados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Cargo: Técnico de Tecnologia da Informação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Bibliotecário - Documentalista</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não houve candidatos inscritos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Não houve candidatos inscritos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Contador</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não houve classificados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Cargo: Técnico de Laboratório/ Área: Biologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Engenheiro Agrônomo</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não houve classificados</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Não houve candidatos inscritos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Médico-Área</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Não houve candidatos inscritos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Cargo: Técnico de Laboratório/ Área: Química
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cargo: Pedagogo-Área</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Posição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1016490</p></td>      <td rowspan="1" colspan="1"><p>JOSE JUNIOR FERRARI DE OLIVEIRA SILVA</p></td>      <td rowspan="1" colspan="1"><p>67,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+Não houve candidatos inscritos
+
+Cargo: Analista de Tecnologia da Informação
+
+Não houve classificados
+
+Cargo: Bibliotecário - Documentalista
+
+Não houve candidatos inscritos
+
+Cargo: Contador
+
+Não houve classificados
+
+Cargo: Engenheiro Agrônomo
+
+Não houve classificados
+
+Cargo: Médico-Área
+
+Não houve candidatos inscritos
+
+|  | Cargo: Pedagogo-Área |  |  |
+| --- | --- | --- | --- |
+| Inscrição | Nome | Nota Final | Posição |
+| 1016490 | JOSE JUNIOR FERRARI DE OLIVEIRA SILVA | 67,00 | 1º |

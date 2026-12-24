@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42243/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42243/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42243"
-sha256_texto: "a205ea7486d8690ddb195c9418140be6fadd28d9e99d6100b048cc06c18fdd42"
+sha256_texto: "c25500522efb70132b201b8acc29bf15574c2e8346e981558c789ff8ad809819"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 60, de 23 de maio de 2013
@@ -25,6 +25,7 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Prorrogo por 90 dias o prazo para registro de declaração de importação relativo aos produtos constantes do Ato Declaratório Executivo nº 12, de 26 de fevereiro de 2013, publicado no Diário Oficial da União Nº 39, do dia 27 de fevereiro de 2013, Seção 1, página 96, a saber:
 
-<table>   <tr>    <td>    <p>23.880</p>    </td>    <td>    <p>1.990</p>    </td>    <td>    <p>Uísque Johnnie Walker Double Black</p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos.</p>    </td>   </tr>  </table>
+| 23.880 | 1.990 | Uísque Johnnie Walker Double Black | Em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. |
+| --- | --- | --- | --- |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

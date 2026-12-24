@@ -21,7 +21,10 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar as funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>514</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Secretaria de Administração Predial - SEAP</p></td>      <td rowspan="1" colspan="1"><p>FC-05 de Supervisor do Núcleo de Serviço Predial da Justiça da Infância e da Juventude - NSPJIJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7892</p></td>      <td rowspan="1" colspan="1"><p>FC-02 da Secretaria de Administração Predial - SEAP</p></td>      <td rowspan="1" colspan="1"><p>FC-02 do Núcleo de Serviço Predial da Justiça da Infância e da Juventude - NSPJIJ</p></td>     </tr>    </tbody>   </table>
+| item | código FC | origem (nível, descrição e localização FC) | destino (nível, descrição e localização FC) |
+| --- | --- | --- | --- |
+| 1 | 514 | FC-05 da Secretaria de Administração Predial - SEAP | FC-05 de Supervisor do Núcleo de Serviço Predial da Justiça da Infância e da Juventude - NSPJIJ |
+| 2 | 7892 | FC-02 da Secretaria de Administração Predial - SEAP | FC-02 do Núcleo de Serviço Predial da Justiça da Infância e da Juventude - NSPJIJ |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

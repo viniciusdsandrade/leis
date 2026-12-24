@@ -31,4 +31,8 @@ RESULTADO FINAL DO PROCESSO SELETIVO
 
 ÁREA DE ESTUDO: Letras-Inglês - 40 Horas - Campus Cariacica
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CANDIDATO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>PONTUAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CLASSIFICAÇÃO</strong></p><p><strong>FINAL</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>ANA SARA MANHABUSQUE GALVAO</p></td>      <td rowspan="1" colspan="1"><p>66,18</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>005</p></td>      <td rowspan="1" colspan="1"><p>MILA COSTA LOPES</p></td>      <td rowspan="1" colspan="1"><p>55,80</p></td>      <td rowspan="1" colspan="1"><p>2.º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>LETICIA GARCIA SENNA</p></td>      <td rowspan="1" colspan="1"><p>41,00</p></td>      <td rowspan="1" colspan="1"><p>3.º</p></td>     </tr>    </tbody>   </table>
+| **INSCRIÇÃO** | **CANDIDATO** | **PONTUAÇÃO** | **CLASSIFICAÇÃO**<br>**FINAL** |
+| --- | --- | --- | --- |
+| 001 | ANA SARA MANHABUSQUE GALVAO | 66,18 | 1º |
+| 005 | MILA COSTA LOPES | 55,80 | 2.º |
+| 002 | LETICIA GARCIA SENNA | 41,00 | 3.º |

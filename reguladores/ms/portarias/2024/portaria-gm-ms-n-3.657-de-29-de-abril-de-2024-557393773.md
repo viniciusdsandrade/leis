@@ -39,4 +39,7 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420910</p></td>      <td rowspan="1" colspan="1"><p>JOINVILLE</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL INFANTIL DR JESER AMARANTE FARIA</p></td>      <td rowspan="1" colspan="1"><p>6048692</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.538.956,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420930</p></td>      <td rowspan="1" colspan="1"><p>LAGES</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL E MATERNIDADE TEREZA RAMOS</p></td>      <td rowspan="1" colspan="1"><p>2504332</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.451.802,46</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICIPIO | ESTABELECIMENTO | CNES | GESTÃO | TOTAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| SC | 420910 | JOINVILLE | HOSPITAL INFANTIL DR JESER AMARANTE FARIA | 6048692 | ESTADUAL | R$ 1.538.956,87 |
+| SC | 420930 | LAGES | HOSPITAL E MATERNIDADE TEREZA RAMOS | 2504332 | ESTADUAL | R$ 3.451.802,46 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46358/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46358/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46358"
-sha256_texto: "8113efaf67c8ab65d0b6ea36847387400a0810e662f493cc7ad79d7c88b7488c"
+sha256_texto: "d86688fb0139c56086fd13a966459db5e96286b8a3f51062ad94afc55d8aca9a"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 50, de 25 de setembro de 2013
@@ -27,7 +27,12 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em vista a
 
 Parágrafo Único - A exclusão de que trata este artigo produzirá efeitos a partir do mês seguinte à ciência deste ato, de acordo com § 2º, art.5º da Lei 9964/2000.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>EMPRE-</p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>D ATA </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p>SARIAL </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>DE </p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>45.015.336/0001-66 </p>    </td>    <td colspan="2">    <p>CENTRO TÉCNCO RONCAR LT-</p>    </td>    <td>    <p>12915.000636/2011-99 </p>    </td>    <td>    <p>10/2013 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>NOME</td><td>EMPRE-</td><td>PROCESSO</td><td>D ATA</td></tr>
+<tr><td></td><td>SARIAL</td><td></td><td></td><td>DE</td></tr>
+<tr><td></td><td></td><td></td><td></td><td>EFEITO</td></tr>
+<tr><td>45.015.336/0001-66</td><td colspan="2">CENTRO TÉCNCO RONCAR LT-</td><td>12915.000636/2011-99</td><td>10/2013</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

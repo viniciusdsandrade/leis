@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 44ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CREDENCIAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>ROCKWELL COLLINS DO BRASIL LTDA.</p></td>      <td rowspan="1" colspan="1"><p>02.048.100/0001-13</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 2.056/MD, DE 15 DE AGOSTO DE 2014.</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ | PORTARIA DE CREDENCIAMENTO |
+| --- | --- | --- | --- |
+| 1. | ROCKWELL COLLINS DO BRASIL LTDA. | 02.048.100/0001-13 | PORTARIA Nº 2.056/MD, DE 15 DE AGOSTO DE 2014. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

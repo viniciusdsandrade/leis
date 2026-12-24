@@ -41,7 +41,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO NORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 10 RN 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: HUOL Hospital Universitário Onofre Lopes/Universidade Federal do Rio Grande do Norte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 24.365.710/0013-17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2653982</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Nilo Peçanha, nº620, Bairro: Petrópolis, Natal/RN, CEP: 59.012-300.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 10 RN 01
+
+I - denominação: HUOL Hospital Universitário Onofre Lopes/Universidade Federal do Rio Grande do Norte
+
+II - CNPJ: 24.365.710/0013-17
+
+III - CNES: 2653982
+
+IV - endereço: Avenida Nilo Peçanha, nº620, Bairro: Petrópolis, Natal/RN, CEP: 59.012-300.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria para o estabelecimento de saúde terá validade de 1 (um) ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -23,7 +23,18 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e remessa de dados biológicos e científicos estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Thomas Robert Walla</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>Biology Colorado Mesa University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julia Michelle Allen</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>Virginia Institute of Technology</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mohamed ElSayed Fahim Sallam</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>Uniformed Service University of the Health Sciences</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Niyomi House</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>Virginia Institute of Technology</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Harold Francis Greeney III</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>Yanayacu Biological Station</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guillaume Charron</p></td>      <td rowspan="1" colspan="1"><p>Canadense</p></td>      <td rowspan="1" colspan="1"><p>University of Sherbrooke</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hughes La Vigne</p></td>      <td rowspan="1" colspan="1"><p>Canadense</p></td>      <td rowspan="1" colspan="1"><p>University of Sherbrooke</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julien Rachiele-Tremblay</p></td>      <td rowspan="1" colspan="1"><p>Canadense</p></td>      <td rowspan="1" colspan="1"><p>University of Sherbrooke</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denita Mychele Weeks</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>Biology Colorado Mesa University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Etienne Lalib</p></td>      <td rowspan="1" colspan="1"><p>Canadense</p></td>      <td rowspan="1" colspan="1"><p>University of Montreal</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Thomas Robert Walla | Americana | Biology Colorado Mesa University |
+| Julia Michelle Allen | Americana | Virginia Institute of Technology |
+| Mohamed ElSayed Fahim Sallam | Americana | Uniformed Service University of the Health Sciences |
+| Niyomi House | Americana | Virginia Institute of Technology |
+| Harold Francis Greeney III | Americana | Yanayacu Biological Station |
+| Guillaume Charron | Canadense | University of Sherbrooke |
+| Hughes La Vigne | Canadense | University of Sherbrooke |
+| Julien Rachiele-Tremblay | Canadense | University of Sherbrooke |
+| Denita Mychele Weeks | Americana | Biology Colorado Mesa University |
+| Etienne Lalib | Canadense | University of Montreal |
 
 **Art. 3º** As atividades de coleta com finalidade científica têm autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO nº 94230-1, e da Agência Nacional de Aviação Civil - ANAC, cadastro nº PP-020240314, PP-020241402, PP-202404141, PP-020240416 para a localidade Estação Experimental de Silvicultura Tropical, base Manejo Florestal, em Manaus/AM, ZF2 2° 38' 17.85" S / 60° 9' 25.43" O.
 

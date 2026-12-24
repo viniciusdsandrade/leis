@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143626
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143626/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143626"
-sha256_texto: "d5ec660b8c9bf25ccd6ca02be9612c9b361fdeb1f04728eae70aa3e24e03ce91"
+sha256_texto: "ff2e0b92e95a21f4b5cb30ec59d00929444275db9b8cf870c95e960181d5fca3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 193, de 27 de outubro de 1989
@@ -25,7 +25,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 24 a 30 de outubro de 1989, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>24.10.89</p>    </td>    <td>    <p>4,5736</p>    </td>   </tr>   <tr>    <td>    <p>25.10.89</p>    </td>    <td>    <p>4,6469</p>    </td>   </tr>   <tr>    <td>    <p>26.10.89</p>    </td>    <td>    <p>4,7214</p>    </td>   </tr>   <tr>    <td>    <p>27.10.89</p>    </td>    <td>    <p>4,7972</p>    </td>   </tr>   <tr>    <td>    <p>28.10.89</p>    </td>    <td>    <p>4,8788</p>    </td>   </tr>   <tr>    <td>    <p>29.10.89</p>    </td>    <td>    <p>4,8788</p>    </td>   </tr>   <tr>    <td>    <p>30.10.89</p>    </td>    <td>    <p>4,8788</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 24.10.89 | 4,5736 |
+| 25.10.89 | 4,6469 |
+| 26.10.89 | 4,7214 |
+| 27.10.89 | 4,7972 |
+| 28.10.89 | 4,8788 |
+| 29.10.89 | 4,8788 |
+| 30.10.89 | 4,8788 |
 
 SANDRO MARTINS SILVA
 

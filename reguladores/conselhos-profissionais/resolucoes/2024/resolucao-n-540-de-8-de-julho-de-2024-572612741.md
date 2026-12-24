@@ -37,17 +37,44 @@ CONSIDERANDO a deliberação em reunião do Plenário realizada em 05 de julho d
 
 **Parágrafo único** - Os créditos supramencionados terão como Fonte de Recurso, conforme demonstrado abaixo, o superávit financeiro apurado em balanço patrimonial do exercício anterior, nos termos do inciso I, do art. 43 da Lei nº 4.320/1964:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.762.639,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.1.4.01.01.001 | SUPERÁVIT FINANCEIRO | R$ 13.762.639,00 |
+| --- | --- | --- |
 
 **Art. 2º** - Os créditos adicionais suplementares e especiais totalizam R$ 13.762.639,00 (treze milhões, setecentos e sessenta e dois mil, seiscentos e trinta e nove reais) seguindo o seguinte desdobramento sintético:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.708.320,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.045</p></td>      <td rowspan="1" colspan="1"><p>OUTROS MATERIAIS DE CONSUMO</p></td>      <td rowspan="1" colspan="1"><p>R$ 82.320,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.050</p></td>      <td rowspan="1" colspan="1"><p>SISTEMAS DE INFORMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>R$ 126.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.080</p></td>      <td rowspan="1" colspan="1"><p>POSTAGEM DE CORRESPONDÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.099</p></td>      <td rowspan="1" colspan="1"><p>CONVÊNIOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.103</p></td>      <td rowspan="1" colspan="1"><p>PATROCÍNIOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>DESPESA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.054.319,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.005</p></td>      <td rowspan="1" colspan="1"><p>MAQUINAS E EQUIPAMENTOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.881.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.008</p></td>      <td rowspan="1" colspan="1"><p>VEÍCULOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.310.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.009</p></td>      <td rowspan="1" colspan="1"><p>EQUIPAMENTOS DE INFORMÁTICA E TELEFONIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 430.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.024</p></td>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.432.619,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL DA DESPESA</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.762.639,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.2.1.01.01 | DESPESA CORRENTE | R$ 3.708.320,00 |
+| --- | --- | --- |
+| 6.2.2.1.01.01.045 | OUTROS MATERIAIS DE CONSUMO | R$ 82.320,00 |
+| 6.2.2.1.01.01.050 | SISTEMAS DE INFORMÁTICA | R$ 126.000,00 |
+| 6.2.2.1.01.01.080 | POSTAGEM DE CORRESPONDÊNCIA | R$ 500.000,00 |
+| 6.2.2.1.01.01.099 | CONVÊNIOS | R$ 2.000.000,00 |
+| 6.2.2.1.01.01.103 | PATROCÍNIOS | R$ 1.000.000,00 |
+| 6.2.2.1.01.02 | DESPESA DE CAPITAL | R$ 10.054.319,00 |
+| 6.2.2.1.01.02.005 | MAQUINAS E EQUIPAMENTOS | R$ 2.881.200,00 |
+| 6.2.2.1.01.02.008 | VEÍCULOS | R$ 2.310.000,00 |
+| 6.2.2.1.01.02.009 | EQUIPAMENTOS DE INFORMÁTICA E TELEFONIA | R$ 430.500,00 |
+| 6.2.2.1.01.02.024 | TRANSFERÊNCIA DE CAPITAL | R$ 4.432.619,00 |
+|  | TOTAL DA DESPESA | R$ 13.762.639,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de Crédito Adicional Suplementar</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.762.639,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de Crédito Adicional Especial</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE CRÉDITO ADICIONAL SUPLEMENTAR E ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.762.639,00</p></td>     </tr>    </tbody>   </table>
+| Total de Crédito Adicional Suplementar | R$ 12.762.639,00 |
+| --- | --- |
+| Total de Crédito Adicional Especial | R$ 1.000.000,00 |
+| TOTAL DE CRÉDITO ADICIONAL SUPLEMENTAR E ESPECIAL | R$ 13.762.639,00 |
 
 **Art. 3º** - O Orçamento do CONFEF para o Exercício de 2024, após a reformulação, passa a vigorar da seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>RECEITA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 60.721.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>PERCENTUAL DA RECEITA LEGAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 40.300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.04</p></td>      <td rowspan="1" colspan="1"><p>EXPLORAÇÃO DE SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.05</p></td>      <td rowspan="1" colspan="1"><p>FINANCEIRAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.07</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>R$ 21.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4.01</p></td>      <td rowspan="1" colspan="1"><p>PREVISÃO ADICIONAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.762.639,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.762.639,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL DA RECEITA</p></td>      <td rowspan="1" colspan="1"><p>R$ 74.483.639,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 56.620.121,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>DESPESA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.863.517,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL DA DESPESA</p></td>      <td rowspan="1" colspan="1"><p>R$ 74.483,639,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.1.1.01 | RECEITA CORRENTE | R$ 60.721.000,00 |
+| --- | --- | --- |
+| 6.2.1.1.01.02 | PERCENTUAL DA RECEITA LEGAL | R$ 40.300.000,00 |
+| 6.2.1.1.01.04 | EXPLORAÇÃO DE SERVIÇOS | R$ 5.400.000,00 |
+| 6.2.1.1.01.05 | FINANCEIRAS | R$ 15.000.000,00 |
+| 6.2.1.1.01.07 | OUTRAS RECEITAS CORRENTES | R$ 21.000,00 |
+| 6.2.1.4.01 | PREVISÃO ADICIONAL | R$ 13.762.639,00 |
+| 6.2.1.4.01.01.001 | SUPERÁVIT FINANCEIRO | R$ 13.762.639,00 |
+|  | TOTAL DA RECEITA | R$ 74.483.639,00 |
+| 6.2.2.1.01.01 | DESPESA CORRENTE | R$ 56.620.121,01 |
+| 6.2.2.1.01.02 | DESPESA DE CAPITAL | R$ 17.863.517,99 |
+|  | TOTAL DA DESPESA | R$ 74.483,639,00 |
 
 **Art. 4º** - Esta Resolução entra em vigor na data de sua publicação.
 

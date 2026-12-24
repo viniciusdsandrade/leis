@@ -23,6 +23,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 **O Diretor do Conselho Nacional de Política Fazendária - CONFAZ, no** uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, com base no § 2º da cláusula quinquagésima quinta do Convênio ICMS 09/09, de 3 de abril de 2009, bem como no § 1º do artigo 1º e no art. 11, ambos do Ato COTEPE ICMS 04/10, de 11 de março de 2010, torna público que a Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 293ª Reunião Extraordinária, realizada no dia 9 de dezembro de 2019, em Brasília, DF aprovou o credenciamento da empresa fabricante - convertedora abaixo identificada para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF, conforme ANÁLISE E APROVAÇÃO PELO ESTADO DE SANTA CATARINA registrada no processo SEF/SC 0015167/2019 e no Processo SEI/ME 12004.101173/2019-10:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>NOLDIN IMPRESSÕES EIRELI</p> </td> <td> <p>RUA JOAQUIM ZUCCO, 546 - BAIRRO NOVA BRASÍLIA – BRUSQUE/SC</p> </td> <td> <p> </p> <p>72.214.752/0001-66</p> <p> </p> </td> <td> <p>252.688.031</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| NOLDIN IMPRESSÕES EIRELI | RUA JOAQUIM ZUCCO, 546 - BAIRRO NOVA BRASÍLIA – BRUSQUE/SC | 72.214.752/0001-66 | 252.688.031 |
 
 BRUNO PESSANHA NEGRIS

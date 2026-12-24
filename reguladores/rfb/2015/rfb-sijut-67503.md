@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67503/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67503/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67503"
-sha256_texto: "6324b984408ed2a729043e81f68a07661382ad365214494d7512645423057f8f"
+sha256_texto: "102b1fa9f838b7a5a6ffb1bc9ef9e3d3f008d9e79b178801d7d8e2fbc0c17026"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 357, de 21 de agosto de 2015
@@ -41,4 +41,7 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NI</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>27.533.082/0001-96</p>  		</td>  		<td>  			<p>CALTEC  			ENGENHARIA LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>33.026.311/0001-89</p>  		</td>  		<td>  			<p>DISTRIBUIDORA  			DE GRAMPEADORES BOSTITCH LTDA - ME</p>  		</td>  	</tr>  </table>
+| NI | NOME |
+| --- | --- |
+| 27.533.082/0001-96 | CALTEC ENGENHARIA LTDA - ME |
+| 33.026.311/0001-89 | DISTRIBUIDORA DE GRAMPEADORES BOSTITCH LTDA - ME |

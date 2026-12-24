@@ -29,7 +29,14 @@ MANOBRAS MÍNIMAS POR QUADRIMESTRE
 
 b) ZP-03 - Belém, Complexo Portuário Vila do Conde e Adjacências (PA)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TRECHO</p></td>      <td rowspan="1" colspan="1"><p>Nº MÍNIMO DE MANOBRAS DE PRATICAGEM EXIGIDAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>SALINÓPOLIS/ESPADARTE x MOSQUEIRO</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>MOSQUEIRO BELÉM</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>MOSQUEIRO X VILA DO CONDE</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>ATRACAÇÃO/DESATRACAÇÃO NOS PORTOS DA ÁREA PORTUÁRIA DE VILA DO CONDE</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>ATRACAÇÃO/DESATRACAÇÃO BELÉM/MIRAMAR/OUTEIRO</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>    </tbody>   </table>
+|  | TRECHO | Nº MÍNIMO DE MANOBRAS DE PRATICAGEM EXIGIDAS |
+| --- | --- | --- |
+| A | SALINÓPOLIS/ESPADARTE x MOSQUEIRO | 3 |
+| B | MOSQUEIRO BELÉM | 3 |
+| C | MOSQUEIRO X VILA DO CONDE | 3 |
+| D | ATRACAÇÃO/DESATRACAÇÃO NOS PORTOS DA ÁREA PORTUÁRIA DE VILA DO CONDE | 8 |
+| E | ATRACAÇÃO/DESATRACAÇÃO BELÉM/MIRAMAR/OUTEIRO | 3 |
+|  | TOTAL | 20 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da publicação em DOU.
 

@@ -33,7 +33,10 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitado, como Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia, sob o código de habilitação 2501, o estabelecimento de saúde a seguir discriminado:
 
-<table><tr></tr><tr><td><p>Nome fantasia/Razão Social /Município</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Serviço/Classificação</p></td></tr><tr><td><p>Hospital Metropolitano Dr. Célio Castro/Serviço Social Autônomo Hospital Metropolitano Doutor Celio/Belo Horizonte</p></td><td><p>7866801</p></td><td><p>22.012907/0001-03</p></td><td><p>155/001</p></td><td><p>Serviço de Traumatologia e Ortopedia</p></td></tr><tr><td></td><td></td><td></td><td><p>155/003</p></td><td><p>Serviço de Traumatologia e Ortopedia de Urgência</p></td></tr></table>
+| Nome fantasia/Razão Social /Município | CNES | CNPJ | Serviço/Classificação |  |
+| --- | --- | --- | --- | --- |
+| Hospital Metropolitano Dr. Célio Castro/Serviço Social Autônomo Hospital Metropolitano Doutor Celio/Belo Horizonte | 7866801 | 22.012907/0001-03 | 155/001 | Serviço de Traumatologia e Ortopedia |
+|  |  |  | 155/003 | Serviço de Traumatologia e Ortopedia de Urgência |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 478.480,68 (quatrocentos e setenta e oito mil quatrocentos e oitenta reais e sessenta e oito centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de Minas Gerais e Município de Belo Horizonte - IBGE 310620.
 

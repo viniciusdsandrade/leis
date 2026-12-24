@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Bannach</p></td>      <td rowspan="1" colspan="1"><p>Enxurradas - 1.2.2.0.0</p></td>      <td rowspan="1" colspan="1"><p>008</p></td>      <td rowspan="1" colspan="1"><p>29/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.029066/2024-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Embu-Guaçu</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>3.269</p></td>      <td rowspan="1" colspan="1"><p>15/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028809/2024-29</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PA | Bannach | Enxurradas - 1.2.2.0.0 | 008 | 29/01/2024 | 59051.029066/2024-12 |
+| SP | Embu-Guaçu | Chuvas Intensas - 1.3.2.1.4 | 3.269 | 15/01/2024 | 59051.028809/2024-29 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

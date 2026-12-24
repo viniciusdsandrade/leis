@@ -27,7 +27,9 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, na sua 307ª Reunião
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>34.</p> </td> <td> <p>GT71 – DIFAL</p> </td> <td> <p>Debater, promover estudos, propor normas e trocar experiências relacionadas à diferença entre as alíquotas interna da unidade federada de destino e interestadual nas operações e prestações destinadas a consumidor final não contribuinte do ICMS – DIFAL.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 34. | GT71 – DIFAL | Debater, promover estudos, propor normas e trocar experiências relacionadas à diferença entre as alíquotas interna da unidade federada de destino e interestadual nas operações e prestações destinadas a consumidor final não contribuinte do ICMS – DIFAL. |
 
 ”.
 

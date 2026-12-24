@@ -55,4 +55,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO</p><p>DO INCENTIVO</p></td><td><p>Nº DE LEITOS</p><p>QUALIFICADOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>330580</p></td><td><p>RJ</p></td><td><p>TERESÓPOLIS</p></td><td><p>HOSPITAL SÃO JOSÉ</p></td><td><p>2292386</p></td><td><p>MUNICIPAL</p></td><td><p>UTI II</p></td><td><p>82.18 - UTI REDE DE</p><p>URGÊNCIA E EMERGÊNCIA</p></td><td><p>2</p></td><td><p>246.027,52</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO<br>DO INCENTIVO | Nº DE LEITOS<br>QUALIFICADOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330580 | RJ | TERESÓPOLIS | HOSPITAL SÃO JOSÉ | 2292386 | MUNICIPAL | UTI II | 82.18 - UTI REDE DE<br>URGÊNCIA E EMERGÊNCIA | 2 | 246.027,52 |

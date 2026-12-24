@@ -47,4 +47,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>410000</p></td><td><p>PR</p></td><td><p>FRANCISCO BELTRÃO</p></td><td><p>HOSPITAL REGIONAL DO SUDOESTE WALTER ALBERTO PECOITS F B</p></td><td><p>6424341</p></td><td><p>ESTADUAL</p></td><td><p>0801 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE CARDIOVASCULAR</p></td><td><p>769.898,40</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>0806 - CIRURGIA VASCULAR E PROCEDIMENTOS ENDOVASCULARES EXTRACARDÍACOS</p></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 410000 | PR | FRANCISCO BELTRÃO | HOSPITAL REGIONAL DO SUDOESTE WALTER ALBERTO PECOITS F B | 6424341 | ESTADUAL | 0801 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE CARDIOVASCULAR | 769.898,40 |
+|  |  |  |  |  |  | 0806 - CIRURGIA VASCULAR E PROCEDIMENTOS ENDOVASCULARES EXTRACARDÍACOS |  |

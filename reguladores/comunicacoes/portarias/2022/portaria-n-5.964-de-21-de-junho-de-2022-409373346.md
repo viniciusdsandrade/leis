@@ -23,6 +23,8 @@ O DIRETOR DO DEPARTAMENTO DE INOVAÇÃO, REGULAMENTAÇÃO E FISCALIZAÇÃO, no u
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° do Processo</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Sanção</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53900.030757/2014</p></td>      <td rowspan="1" colspan="1"><p>Rádio Vera Cruz FM Ltda</p></td>      <td rowspan="1" colspan="1"><p>FM</p></td>      <td rowspan="1" colspan="1"><p>Santo Antônio do Sudoeste</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Arquivamento</p></td>      <td rowspan="1" colspan="1"><p>Portaria DEIRF n° 5964 de 21/06/2022</p></td>     </tr>    </tbody>   </table>
+| N° do Processo | Entidade | Serviço | Município | UF | Sanção | Portaria |
+| --- | --- | --- | --- | --- | --- | --- |
+| 53900.030757/2014 | Rádio Vera Cruz FM Ltda | FM | Santo Antônio do Sudoeste | PR | Arquivamento | Portaria DEIRF n° 5964 de 21/06/2022 |
 
 OTAVIO VIEGAS CAIXETA

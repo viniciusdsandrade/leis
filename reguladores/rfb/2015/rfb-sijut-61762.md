@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61762/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61762/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61762"
-sha256_texto: "cd0d3e95c1862e9d0c7fc2db935dfe0191f9b7b9bf93ee6738acb44630c58517"
+sha256_texto: "0752da2a89d5138390fcb3aa990f9e87e7f4a3ef02c2920cfd99e695d36a5aa9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ARF/SRA nº 1, de 4 de março de 2015
@@ -25,6 +25,8 @@ O AGENTE DA RECEITA FEDERAL DO BRASIL EM SANTA ROSA,RS, no uso das atribuições
 
 O cancelamento por decisão judicial ( Processo 124/1.14.0000796/3 Vara Adjunta da Direção do Foro de Comarca de Santo Cristo,RS ) do CPF abaixo relacionado, tendo em vista o disposto no inciso IV do Art. 16 da IN RFB 1.548, de 13 de fevereiro de 2015:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13063.720061/2015-99</p>  		</td>  		<td>  			<p>ILIANA  			ISABEL KOCHE DA SILVA</p>  		</td>  		<td>  			<p>029.285.750-06</p>  		</td>  	</tr>  </table>
+| PROCESSO | CONTRIBUINTE | CPF |
+| --- | --- | --- |
+| 13063.720061/2015-99 | ILIANA ISABEL KOCHE DA SILVA | 029.285.750-06 |
 
 MARCOS POHL

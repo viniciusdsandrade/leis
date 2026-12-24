@@ -139,7 +139,13 @@ Em atenção ao § 9odo art. 175 do Decreto no8.058, de 2013, a versão restrita
 
 No dia 9 de agosto de 2017, foi publicada no D.O.U. a Circular SECEX no46, de 8 de agosto de 2017, por meio da qual a Secretaria de Comércio Exterior (SECEX) tornou públicos os prazos que servem de parâmetro para esta revisão, conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p>Disposição legal - Decreto no 8.058, de 2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>art.59</p></td><td><p>Encerramento da fase probatória da investigação</p></td><td><p>13 de novembro de 2017</p></td></tr><tr><td><p>art. 60</p></td><td><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p></td><td><p>4 de dezembro de 2017</p></td></tr><tr><td><p>art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td><td><p>19 de dezembro de 2017</p></td></tr><tr><td><p>art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td><td><p>8 de janeiro de 2018</p></td></tr><tr><td><p>art. 63</p></td><td><p>Expedição do parecer de determinação final</p></td><td><p>29 de janeiro de 2018</p></td></tr></table>
+| Disposição legal - Decreto no 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art.59 | Encerramento da fase probatória da investigação | 13 de novembro de 2017 |
+| art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 4 de dezembro de 2017 |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 19 de dezembro de 2017 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 8 de janeiro de 2018 |
+| art. 63 | Expedição do parecer de determinação final | 29 de janeiro de 2018 |
 
 Por meio dos Ofícios de nos02.194 a 02.203/2017/CONNC/DECOM/SECEX, de 9 de agosto de 2017, todas as partes interessadas da presente revisão foram notificadas sobre a publicação da referida circular.
 
@@ -217,7 +223,18 @@ b)2. Do produto similar produzido no Brasil
 
 O produto fabricado no Brasil é o magnésio metálico em forma bruta, comercializado na forma de lingotes de 11 kg que, em geral, possuem as seguintes dimensões: 640 mm de comprimento; 76 mm de altura; 145 mm de largura da base e 79 mm de largura do topo. Os principais insumos utilizados na fabricação do magnésio metálico são: dolomita, quartzo, carvão vegetal e chapa de aço. As especificações químicas constam da tabela abaixo.
 
-<table><tr><td><p>Especificações químicas do magnésio</p></td></tr><tr><td><p>ELEMENTO</p></td><td><p>Especificação</p></td></tr><tr><td><p>Magnésio (Mg) %</p></td><td><p>99,8 mínimo</p></td></tr><tr><td><p>Alumínio (Al) %</p></td><td><p>0,05 máximo</p></td></tr><tr><td><p>Zinco (Zn) %</p></td><td><p>0,008 máximo</p></td></tr><tr><td><p>Manganês (Mn) %</p></td><td><p>0,25 máximo</p></td></tr><tr><td><p>Silício (Si) %</p></td><td><p>0,03 máximo</p></td></tr><tr><td><p>Cobre (Cu) PPM</p></td><td><p>100 máximo</p></td></tr><tr><td><p>Níquel (Ni) PPM</p></td><td><p>20 máximo</p></td></tr><tr><td><p>Ferro (Fe) PPM</p></td><td><p>90 máximo</p></td></tr><tr><td><p>Cálcio (Ca) PPM</p></td><td><p>60 máximo</p></td></tr></table>
+| Especificações químicas do magnésio |  |
+| --- | --- |
+| ELEMENTO | Especificação |
+| Magnésio (Mg) % | 99,8 mínimo |
+| Alumínio (Al) % | 0,05 máximo |
+| Zinco (Zn) % | 0,008 máximo |
+| Manganês (Mn) % | 0,25 máximo |
+| Silício (Si) % | 0,03 máximo |
+| Cobre (Cu) PPM | 100 máximo |
+| Níquel (Ni) PPM | 20 máximo |
+| Ferro (Fe) PPM | 90 máximo |
+| Cálcio (Ca) PPM | 60 máximo |
 
 O magnésio metálico produzido pela RIMA, como importante elemento de liga, é utilizado tradicionalmente pelos seguintes setores: (i) indústria de alumínio, que o utiliza para a produção de latas para bebidas, peças automotivas, componentes aeroespaciais, produtos extrudados e laminados; (ii) indústria de metais, para a produção de metais especiais; (iii) indústria de ferroligas, na produção de ferro-silício-magnésio e de ligas de alumínio; (iv) indústria química, como agente de reações químicas de síntese orgânica e como redutor na produção de metais como titânio e zircônio; e (v) indústria de fundição, como elemento nodulizante do ferro fundido.
 
@@ -253,7 +270,21 @@ A alíquota do Imposto de Importação manteve-se inalterada em 6% para o item d
 
 Cabe destacar que o referido item é objeto das seguintes preferências tarifárias, concedidas pelo Brasil/Mercosul, que reduzem a alíquota do Imposto de Importação incidente sobre o produto sob análise:
 
-<table><tr><td><p>Preferências Tarifárias - NCM 8104.11.00</p></td></tr><tr><td><p>País/Bloco</p></td><td><p>Base Legal</p></td><td><p>Preferência Tarifária</p></td></tr><tr><td><p>Argentina</p></td><td><p>ACE18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Bolívia</p></td><td><p>ACE36-MERCOSUL-Bolivia</p></td><td><p>100%</p></td></tr><tr><td><p>Chile</p></td><td><p>ACE35-MERCOSUL-Chile</p></td><td><p>100%</p></td></tr><tr><td><p>Colômbia</p></td><td><p>ACE59 - MERCOSUL - Colômbia</p></td><td><p>100%</p></td></tr><tr><td><p>Cuba</p></td><td><p>APTR04 - Cuba - Brasil</p></td><td><p>28%</p></td></tr><tr><td><p>Equador</p></td><td><p>ACE59 - MERCOSUL - Equador</p></td><td><p>100%</p></td></tr><tr><td><p>Israel</p></td><td><p>ALC-Mercosul-Israel</p></td><td><p>100%</p></td></tr><tr><td><p>México</p></td><td><p>APTR04 - México - Brasil</p></td><td><p>20%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>ACE18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Peru</p></td><td><p>ACE58 - Mercosul - Peru</p></td><td><p>100%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Venezuela</p></td><td><p>APTR04 - Venezuela - Brasil</p></td><td><p>28%</p></td></tr></table>
+| Preferências Tarifárias - NCM 8104.11.00 |  |  |
+| --- | --- | --- |
+| País/Bloco | Base Legal | Preferência Tarifária |
+| Argentina | ACE18 - Mercosul | 100% |
+| Bolívia | ACE36-MERCOSUL-Bolivia | 100% |
+| Chile | ACE35-MERCOSUL-Chile | 100% |
+| Colômbia | ACE59 - MERCOSUL - Colômbia | 100% |
+| Cuba | APTR04 - Cuba - Brasil | 28% |
+| Equador | ACE59 - MERCOSUL - Equador | 100% |
+| Israel | ALC-Mercosul-Israel | 100% |
+| México | APTR04 - México - Brasil | 20% |
+| Paraguai | ACE18 - Mercosul | 100% |
+| Peru | ACE58 - Mercosul - Peru | 100% |
+| Uruguai | ACE18 - Mercosul | 100% |
+| Venezuela | APTR04 - Venezuela - Brasil | 28% |
 
 b)4. Da similaridade
 
@@ -315,7 +346,11 @@ Cabe destacar que o custo da carnalita, matéria-prima utilizada pelos produtore
 
 Dessa forma, com base na composição química da carnalita (KCl.MgCl2.6H2O) e na sua massa molecular (272 kg), bem como na massa molecular dos seus componentes (cloreto de potássio, cloreto de magnésio e água, respectivamente, 72kg, 92kg e 108kg), foi realizado cálculo para obtenção do valor da carnalita a partir dos preços dos componentes. Esses, por sua vez, foram obtidos no sítio eletrônico Trade Map, conforme os dados de importação da Rússia dos principais fornecedores de cada elemento durante P5 (e já contendo o valor relativo ao imposto de importação), conforme demonstrado a seguir:
 
-<table><tr></tr><tr><td><p>Elemento químico contido na carnalita</p></td><td><p>Percentual contido na carnalita (A)</p></td><td><p>Preço unitário do elemento químico contido na carnalita (US$/kg) (B)</p></td><td><p>Composição do preço da carnalita (C=A*B) (US$/kg)</p></td></tr><tr><td><p>Cloreto de potássio (KCl)</p></td><td><p>26,47%</p></td><td><p>0,2415</p></td><td><p>0,0639</p></td></tr><tr><td><p>Cloreto de magnésio (MgCl2)</p></td><td><p>33,82%</p></td><td><p>0,4559</p></td><td><p>0,1542</p></td></tr><tr><td><p>Composição do preço da carnalita (US$/kg)</p></td><td><p>0,2181</p></td></tr></table>
+| Elemento químico contido na carnalita | Percentual contido na carnalita (A) | Preço unitário do elemento químico contido na carnalita (US$/kg) (B) | Composição do preço da carnalita (C=A\*B) (US$/kg) |
+| --- | --- | --- | --- |
+| Cloreto de potássio (KCl) | 26,47% | 0,2415 | 0,0639 |
+| Cloreto de magnésio (MgCl2) | 33,82% | 0,4559 | 0,1542 |
+| Composição do preço da carnalita (US$/kg) | 0,2181 |  |  |
 
 O coeficiente de consumo de carnalita foi baseado em documento apresentado em conferência internacional de magnésio, realizada no ano 2000, em Israel, acerca da tecnologia eletrolítica utilizada pelos produtores russos. Na célula eletrolítica, o rendimento no processamento da carnalita é de 77,2%, conforme quadro de performance apresentado na publicação. Nesse sentido, para produzir uma tonelada de magnésio metálico considerando este rendimento, é necessário consumir 14.680,48 kg de carnalita. Os coeficientes de consumo das demais matérias-primas foram baseados na experiência da RIMA, e comprovados na verificação in loco na peticionária.
 
@@ -331,7 +366,32 @@ Com relação à determinação de despesas e lucro, tomou-se como base o demons
 
 Desse modo, para fins de início desta revisão, apurou-se o valor normal construído para a Rússia, na condição ex fabrica, conforme a metodologia descrita anteriormente. O resultado, qual seja US$ 9.154,62/t (nove mil, cento e cinquenta e quatro dólares estadunidenses e sessenta e dois centavos por tonelada), resta demonstrado na tabela a seguir:
 
-<table><tr></tr><tr><td><p>Rússia - Valor normal construído</p></td><td><p>Custo unitário</p></td><td><p>Coeficiente técnico</p></td><td><p>Preço US$/t</p></td></tr><tr><td><p>1. Custo de fabricação</p></td><td><p>-</p></td><td><p>-</p></td><td><p>6.198,39</p></td></tr><tr><td><p>1.1 Matéria-prima</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3.289,49</p></td></tr><tr><td><p>1.1.1 Carnalita</p></td><td><p>0,22 US$/kg</p></td><td><p>14.680,48 kg/t</p></td><td><p>3.201,81</p></td></tr><tr><td><p>1.1.2 Pasta eletródica</p></td><td><p>0,59 US$/kg</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.1.3 Nitrogênio líquido</p></td><td><p>0,11 US$/kg</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.1.4 Cloreto de sódio</p></td><td><p>0,02 US$/kg</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.2 Utilidades</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1.149,00</p></td></tr><tr><td><p>1.2.1 Energia elétrica</p></td><td><p>0,04 US$/kwh</p></td><td><p>19.500,00 kwh/t</p></td><td><p>780,00</p></td></tr><tr><td><p>1.2.2 Óleo combustível</p></td><td><p>0,36 US$/kg</p></td><td><p>1.025,00 kg/t</p></td><td><p>369,00</p></td></tr><tr><td><p>1.3 Mão de obra</p></td><td><p>-</p></td><td><p>-</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.3.1 Mão de obra direta</p></td><td><p>4,17 US$/hora</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.3.2 Mão de obra indireta</p></td><td><p>4,17 US$/hora</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.3.3 Outros gastos com pessoal</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.4 Outros custos</p></td><td></td><td></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.4.1 Materiais diretos</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.4.2 Gastos gerais de fabricação</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.4.3 Gastos com transportes</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.5 Depreciação</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>2. Despesas gerais e administrativas</p></td><td></td><td><p>6,69% do custo</p></td><td><p>414,67</p></td></tr><tr><td><p>3. Despesas comerciais</p></td><td></td><td><p>7,69% do custo</p></td><td><p>476,66</p></td></tr><tr><td><p>4. Despesas financeiras</p></td><td></td><td><p>0,88% do custo</p></td><td><p>54,55</p></td></tr><tr><td><p>5. Custo total (1+2+3+4)</p></td><td></td><td></td><td><p>7.144,26</p></td></tr><tr><td><p>6. Lucro operacional</p></td><td></td><td><p>21,96% do preço ex fabrica</p></td><td><p>2.010,35</p></td></tr><tr><td><p>7. Valor normal construído (preço ex fabrica) (5+6)</p></td><td></td><td></td><td><p>9.154,62</p></td></tr></table>
+| Rússia - Valor normal construído | Custo unitário | Coeficiente técnico | Preço US$/t |
+| --- | --- | --- | --- |
+| 1. Custo de fabricação | - | - | 6.198,39 |
+| 1.1 Matéria-prima | - | - | 3.289,49 |
+| 1.1.1 Carnalita | 0,22 US$/kg | 14.680,48 kg/t | 3.201,81 |
+| 1.1.2 Pasta eletródica | 0,59 US$/kg | [CONF.] | [CONF.] |
+| 1.1.3 Nitrogênio líquido | 0,11 US$/kg | [CONF.] | [CONF.] |
+| 1.1.4 Cloreto de sódio | 0,02 US$/kg | [CONF.] | [CONF.] |
+| 1.2 Utilidades | - | - | 1.149,00 |
+| 1.2.1 Energia elétrica | 0,04 US$/kwh | 19.500,00 kwh/t | 780,00 |
+| 1.2.2 Óleo combustível | 0,36 US$/kg | 1.025,00 kg/t | 369,00 |
+| 1.3 Mão de obra | - | - | [CONF.] |
+| 1.3.1 Mão de obra direta | 4,17 US$/hora | [CONF.] | [CONF.] |
+| 1.3.2 Mão de obra indireta | 4,17 US$/hora | [CONF.] | [CONF.] |
+| 1.3.3 Outros gastos com pessoal |  | [CONF.] | [CONF.] |
+| 1.4 Outros custos |  |  | [CONF.] |
+| 1.4.1 Materiais diretos |  | [CONF.] | [CONF.] |
+| 1.4.2 Gastos gerais de fabricação |  | [CONF.] | [CONF.] |
+| 1.4.3 Gastos com transportes |  | [CONF.] | [CONF.] |
+| 1.5 Depreciação |  | [CONF.] | [CONF.] |
+| 2. Despesas gerais e administrativas |  | 6,69% do custo | 414,67 |
+| 3. Despesas comerciais |  | 7,69% do custo | 476,66 |
+| 4. Despesas financeiras |  | 0,88% do custo | 54,55 |
+| 5. Custo total (1+2+3+4) |  |  | 7.144,26 |
+| 6. Lucro operacional |  | 21,96% do preço ex fabrica | 2.010,35 |
+| 7. Valor normal construído (preço ex fabrica) (5+6) |  |  | 9.154,62 |
 
 Com vistas a determinar a probabilidade de retomada do dumping, caso haja a extinção do direito atualmente em vigor, buscou-se internalizar o valor normal da Rússia no mercado brasileiro, para viabilizar sua comparação com o preço médio de venda do produto similar doméstico no mesmo mercado, uma vez que não foram verificadas exportações da Rússia para o Brasil no período de análise da continuação/retomada do dumping.
 
@@ -343,7 +403,20 @@ Em seguida, para determinar o preço CIF no porto brasileiro, foram adicionados 
 
 A fim de internalizar o valor normal CIF no mercado brasileiro, verificou-se a necessidade de adicionar os valores relativos às despesas de internação (3% do valor CIF), ao AFRMM (25% sobre o valor do frete internacional) e ao Imposto de Importação no Brasil (6% sobre o preço CIF). O percentual relativo às despesas de internação corresponde àquele utilizado na investigação original. A conversão do preço CIF em dólares estadunidenses para reais foi realizada utilizando-se a taxa de câmbio média do período de investigação de retomada de dumping, obtida com base nas taxas de câmbio diárias oficiais publicadas pelo Banco Central do Brasil (taxa de câmbio BRL-US$ de 3,6273). O resultado, qual seja R$ 36.862,74/t (trinta e seis mil, oitocentos e sessenta e dois reais e setenta e quatro centavos por tonelada), resta demonstrado na tabela a seguir:
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>Preço Unitário</p></td></tr><tr><td><p>(A) Preço ex fabrica de venda do produto no mercado do país exportador</p></td><td><p>9.154,62 (US$/t)</p></td></tr><tr><td><p>(B) Frete interno no país exportador</p></td><td><p>110,50 (US$/t)</p></td></tr><tr><td><p>(C) Preço FOB (A+B)</p></td><td><p>9.265,12 (US$/t)</p></td></tr><tr><td><p>(D) Frete internacional</p></td><td><p>39,18 (US$/t)</p></td></tr><tr><td><p>(E) Seguro internacional</p></td><td><p>10,19 (US$/t)</p></td></tr><tr><td><p>(F) Preço CIF (C+D+E)</p></td><td><p>9.314,49 (US$/t)</p></td></tr><tr><td><p>(G) Imposto de Importação (6% s/CIF)</p></td><td><p>558,87 (US$/t)</p></td></tr><tr><td><p>(H) AFRMM (25% s/ frete marítimo)</p></td><td><p>9,79 (US$/t)</p></td></tr><tr><td><p>(I) Despesas de Internação (3% s/CIF)</p></td><td><p>279,43 (US$/t)</p></td></tr><tr><td><p>(J) Preço CIF Internado (F+G+H+I)</p></td><td><p>10.162,59 (US$/t)</p></td></tr><tr><td><p>(K) Taxa de Câmbio</p></td><td><p>3,63</p></td></tr><tr><td><p>(L) Preço CIF Internado</p></td><td><p>36.862,74 (R$/t)</p></td></tr></table>
+| Rubrica | Preço Unitário |
+| --- | --- |
+| (A) Preço ex fabrica de venda do produto no mercado do país exportador | 9.154,62 (US$/t) |
+| (B) Frete interno no país exportador | 110,50 (US$/t) |
+| (C) Preço FOB (A+B) | 9.265,12 (US$/t) |
+| (D) Frete internacional | 39,18 (US$/t) |
+| (E) Seguro internacional | 10,19 (US$/t) |
+| (F) Preço CIF (C+D+E) | 9.314,49 (US$/t) |
+| (G) Imposto de Importação (6% s/CIF) | 558,87 (US$/t) |
+| (H) AFRMM (25% s/ frete marítimo) | 9,79 (US$/t) |
+| (I) Despesas de Internação (3% s/CIF) | 279,43 (US$/t) |
+| (J) Preço CIF Internado (F+G+H+I) | 10.162,59 (US$/t) |
+| (K) Taxa de Câmbio | 3,63 |
+| (L) Preço CIF Internado | 36.862,74 (R$/t) |
 
 5.1.3 Do preço médio de venda do produto similar no mercado brasileiro
 
@@ -357,7 +430,9 @@ O cálculo realizado para avaliar se há probabilidade de retomada de dumping es
 
 Comparação entre valor normal internalizado e preço da indústria doméstica (R$/t)
 
-<table><tr></tr><tr><td><p>Valor Normal CIF internado da Rússia (A)</p></td><td><p>Preço da indústria doméstica (B)</p></td><td><p>Diferença</p><p>(C=A-B)</p></td></tr><tr><td><p>36.862,74</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr></table>
+| Valor Normal CIF internado da Rússia (A) | Preço da indústria doméstica (B) | Diferença<br>(C=A-B) |
+| --- | --- | --- |
+| 36.862,74 | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Desse modo, para fins de início desta revisão, apurou-se que a diferença na comparação entre o valor normal internalizado no mercado brasileiro e o preço da indústria doméstica foi R$ [CONFIDENCIAL], demonstrando, portanto, que, caso o direito antidumping seja extinto, para que as importações russas sejam competitivas em relação ao produto similar nacional, muito provavelmente haverá a retomada da prática de dumping nas exportações de magnésio metálico da Rússia para o Brasil.
 
@@ -373,11 +448,49 @@ Tendo isso em vista, o valor normal da Rússia internado no Brasil alcançou R$ 
 
 Construção do Valor Normal
 
-<table><tr></tr><tr><td><p>Rússia - Valor normal construído</p></td><td><p>Custo unitário</p></td><td><p>Coeficiente técnico</p></td><td><p>Preço US$/t</p></td></tr><tr><td><p>1. Custo de fabricação</p></td><td><p>-</p></td><td><p>-</p></td><td><p>6.195,69</p></td></tr><tr><td><p>1.1 Matéria-prima</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3.289,49</p></td></tr><tr><td><p>1.1.1 Carnalita</p></td><td><p>0,22 US$/kg</p></td><td><p>14.680,48 kg/t</p></td><td><p>3.201,81</p></td></tr><tr><td><p>1.1.2 Pasta eletródica</p></td><td><p>0,59 US$/kg</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.1.3 Nitrogênio líquido</p></td><td><p>0,11 US$/kg</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.1.4 Cloreto de sódio</p></td><td><p>0,02 US$/kg</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.2 Utilidades</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1.149,00</p></td></tr><tr><td><p>1.2.1 Energia elétrica</p></td><td><p>0,04 US$/kwh</p></td><td><p>19.500,00 kwh/t</p></td><td><p>780,00</p></td></tr><tr><td><p>1.2.2 Óleo combustível</p></td><td><p>0,36 US$/kg</p></td><td><p>1.025,00 kg/t</p></td><td><p>369,00</p></td></tr><tr><td><p>1.3 Mão de obra</p></td><td><p>-</p></td><td><p>-</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.3.1 Mão de obra direta</p></td><td><p>4,17 US$/hora</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.3.2 Mão de obra indireta</p></td><td><p>4,17 US$/hora</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.3.3 Outros gastos com pessoal</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.4 Outros custos</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.4.1 Materiais diretos</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.4.2 Gastos gerais de fabricação</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.4.3 Gastos com transportes</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>1.5 Depreciação</p></td><td></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>2. Despesas gerais e administrativas</p></td><td></td><td><p>6,69% do custo</p></td><td><p>414,49</p></td></tr><tr><td><p>3. Despesas comerciais</p></td><td></td><td><p>7,69% do custo</p></td><td><p>476,45</p></td></tr><tr><td><p>4. Despesas financeiras</p></td><td></td><td><p>0,88% do custo</p></td><td><p>54,52</p></td></tr><tr><td><p>5. Custo total (1+2+3+4)</p></td><td></td><td></td><td><p>7.141,15</p></td></tr><tr><td><p>6. Lucro operacional</p></td><td></td><td><p>21,96% do preço ex fabrica</p></td><td><p>2.009,48</p></td></tr><tr><td><p>7. Valor normal construído (preço ex fabrica) (5+6)</p></td><td></td><td></td><td><p>9.150,62</p></td></tr></table>
+| Rússia - Valor normal construído | Custo unitário | Coeficiente técnico | Preço US$/t |
+| --- | --- | --- | --- |
+| 1. Custo de fabricação | - | - | 6.195,69 |
+| 1.1 Matéria-prima | - | - | 3.289,49 |
+| 1.1.1 Carnalita | 0,22 US$/kg | 14.680,48 kg/t | 3.201,81 |
+| 1.1.2 Pasta eletródica | 0,59 US$/kg | [CONF.] | [CONF.] |
+| 1.1.3 Nitrogênio líquido | 0,11 US$/kg | [CONF.] | [CONF.] |
+| 1.1.4 Cloreto de sódio | 0,02 US$/kg | [CONF.] | [CONF.] |
+| 1.2 Utilidades | - | - | 1.149,00 |
+| 1.2.1 Energia elétrica | 0,04 US$/kwh | 19.500,00 kwh/t | 780,00 |
+| 1.2.2 Óleo combustível | 0,36 US$/kg | 1.025,00 kg/t | 369,00 |
+| 1.3 Mão de obra | - | - | [CONF.] |
+| 1.3.1 Mão de obra direta | 4,17 US$/hora | [CONF.] | [CONF.] |
+| 1.3.2 Mão de obra indireta | 4,17 US$/hora | [CONF.] | [CONF.] |
+| 1.3.3 Outros gastos com pessoal |  | [CONF.] | [CONF.] |
+| 1.4 Outros custos |  | [CONF.] | [CONF.] |
+| 1.4.1 Materiais diretos |  | [CONF.] | [CONF.] |
+| 1.4.2 Gastos gerais de fabricação |  | [CONF.] | [CONF.] |
+| 1.4.3 Gastos com transportes |  | [CONF.] | [CONF.] |
+| 1.5 Depreciação |  | [CONF.] | [CONF.] |
+| 2. Despesas gerais e administrativas |  | 6,69% do custo | 414,49 |
+| 3. Despesas comerciais |  | 7,69% do custo | 476,45 |
+| 4. Despesas financeiras |  | 0,88% do custo | 54,52 |
+| 5. Custo total (1+2+3+4) |  |  | 7.141,15 |
+| 6. Lucro operacional |  | 21,96% do preço ex fabrica | 2.009,48 |
+| 7. Valor normal construído (preço ex fabrica) (5+6) |  |  | 9.150,62 |
 
 Internação do Valor Normal Construído
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>Preço Unitário</p></td></tr><tr><td><p>(A) Preço ex fabrica de venda do produto no mercado do país exportador</p></td><td><p>9.150,62 (US$/t)</p></td></tr><tr><td><p>(B) Frete interno no país exportador</p></td><td><p>110,50 (US$/t)</p></td></tr><tr><td><p>(C) Preço FOB (A+B)</p></td><td><p>9.261,12 (US$/t)</p></td></tr><tr><td><p>(D) Frete internacional</p></td><td><p>39,18 (US$/t)</p></td></tr><tr><td><p>(E) Seguro internacional</p></td><td><p>10,19 (US$/t)</p></td></tr><tr><td><p>(F) Preço CIF (C+D+E)</p></td><td><p>9.310,49 (US$/t)</p></td></tr><tr><td><p>(G) Imposto de Importação (6% s/CIF)</p></td><td><p>558,63 (US$/t)</p></td></tr><tr><td><p>(H) AFRMM (25% s/ frete marítimo)</p></td><td><p>9,79 (US$/t)</p></td></tr><tr><td><p>(I) Despesas de Internação (2,68% s/CIF)</p></td><td><p>249,52 (US$/t)</p></td></tr><tr><td><p>(J) Preço CIF Internado (F+G+H+I)</p></td><td><p>10.128,43 (US$/t)</p></td></tr><tr><td><p>(K) Taxa de Câmbio</p></td><td><p>3,6198</p></td></tr><tr><td><p>(L) Preço CIF Internado</p></td><td><p>36.662,72 (R$/t)</p></td></tr></table>
+| Rubrica | Preço Unitário |
+| --- | --- |
+| (A) Preço ex fabrica de venda do produto no mercado do país exportador | 9.150,62 (US$/t) |
+| (B) Frete interno no país exportador | 110,50 (US$/t) |
+| (C) Preço FOB (A+B) | 9.261,12 (US$/t) |
+| (D) Frete internacional | 39,18 (US$/t) |
+| (E) Seguro internacional | 10,19 (US$/t) |
+| (F) Preço CIF (C+D+E) | 9.310,49 (US$/t) |
+| (G) Imposto de Importação (6% s/CIF) | 558,63 (US$/t) |
+| (H) AFRMM (25% s/ frete marítimo) | 9,79 (US$/t) |
+| (I) Despesas de Internação (2,68% s/CIF) | 249,52 (US$/t) |
+| (J) Preço CIF Internado (F+G+H+I) | 10.128,43 (US$/t) |
+| (K) Taxa de Câmbio | 3,6198 |
+| (L) Preço CIF Internado | 36.662,72 (R$/t) |
 
 5.2.2 Da comparação entre o valor normal internado e o preço médio de venda do produto similar no mercado brasileiro
 
@@ -385,7 +498,9 @@ O cálculo realizado para avaliar se há probabilidade de retomada de dumping es
 
 Comparação entre valor normal internalizado e preço da indústria doméstica (R$/t)
 
-<table><tr></tr><tr><td><p>Valor Normal CIF internado da Rússia (A)</p></td><td><p>Preço da indústria doméstica (B)</p></td><td><p>Diferença</p><p>(C=A-B)</p></td></tr><tr><td><p>36.662,72</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr></table>
+| Valor Normal CIF internado da Rússia (A) | Preço da indústria doméstica (B) | Diferença<br>(C=A-B) |
+| --- | --- | --- |
+| 36.662,72 | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Desse modo, para fins de determinação final, apurou-se que a diferença na comparação entre o valor normal internalizado no mercado brasileiro e o preço da indústria doméstica foi R$ [CONFIDENCIAL], demonstrando, portanto, que, caso o direito antidumping seja extinto, para que as importações russas sejam competitivas em relação ao produto similar nacional, muito provavelmente haverá a retomada da prática de dumping nas exportações de magnésio metálico da Rússia para o Brasil.
 
@@ -411,7 +526,9 @@ Acerca da manifestação da CBA de que seria injustificável o argumento de exis
 
 A fim de avaliar o potencial exportador da Rússia, a indústria doméstica apresentou os seguintes dados dessa origem, em toneladas, extraídos das publicações "2015 Minerals Yearbook" e "Mineral Commodity Summaries, January 2016", ambas do United States Geological Survey. A partir das estatísticas das referidas publicações e daquelas disponibilizadas no sítio eletrônico do Trade Map, foi montado o seguinte quadro referente a 2015: a) capacidade produtiva; b) produção; c) consumo cativo para produção de titânio; d) exportações; e e) excedente de produção. Ressalte-se que não estavam disponíveis informações acerca de outras aplicações de magnésio metálico, no mercado interno russo, além da produção de titânio.
 
-<table><tr></tr><tr><td><p>(3) Capacidade (t)</p></td><td><p>(4) Produção (t)</p></td><td><p>(5) Consumo cativo para produção de titânio (t)</p></td><td><p>(6) Exportações (t)</p></td><td><p>(7) Excedente de produção (t) (2-3-4)</p></td></tr><tr><td><p>80.000</p></td><td><p>60.000</p></td><td><p>42.000</p></td><td><p>3.280</p></td><td><p>14.720</p></td></tr></table>
+| (3) Capacidade (t) | (4) Produção (t) | (5) Consumo cativo para produção de titânio (t) | (6) Exportações (t) | (7) Excedente de produção (t) (2-3-4) |
+| --- | --- | --- | --- | --- |
+| 80.000 | 60.000 | 42.000 | 3.280 | 14.720 |
 
 Destaque-se o elevado excedente de produção. Uma vez que as estatísticas sobre a capacidade, produção, consumo e exportações da Rússia somente estavam disponíveis até o ano de 2015, esses dados foram comparados com o mercado brasileiro do referido ano, com base nas quantidades vendidas no mercado interno da indústria doméstica e as quantidades importadas totais apuradas com base nos dados de importação fornecidos pela RFB. As vendas da indústria doméstica foram consideradas brutas para esse fim, uma vez que as devoluções foram informadas apenas para os períodos de análise de dano. Ressalte-se que, na Nota Técnica no27, de 19 de dezembro de 2017, havia sido realizada estimativa do mercado brasileiro em 2015. Contudo, para fins de determinação final, o mercado desse ano foi apurado com base nos dados efetivos de importação e de vendas da RIMA. Dessa forma, o mercado brasileiro em 2015 totalizou [CONFIDENCIAL] t. O excedente de produção que poderia ser exportado para o Brasil corresponde a [CONFIDENCIAL]% do mercado brasileiro de magnésio metálico em 2015. Ademais, se fosse considerada a capacidade ociosa, o volume que poderia ser exportado da Rússia para o Brasil (20.000 t + 14.720 t) corresponderia a aproximadamente [CONFIDENCIAL] vezes o mercado brasileiro.
 
@@ -423,7 +540,14 @@ Cabe ressaltar, no entanto, que todos os dados de capacidade, produção, consum
 
 Acerca das alterações nas condições de mercado, a peticionária indicou publicação ("Global Primary Magnesium Supply and Demand Balance 2014"- Publicado em 2015 pela consultoria especializada CM Group) que listava projetos de novas fábricas anunciados em diversos países, exceto China. Destaque-se que a capacidade a ser instalada equivale a um volume adicional significativo, de 220.000 toneladas por ano, equivalente a 11,5% da capacidade já instalada em 2015, segundo a publicação "2015 Minerals Yearbook" do United States Geological Survey. Ainda que nenhuma dessas novas fábricas esteja localizada na Rússia, as novas plantas alterariam as condições de mercado, uma vez que o volume adicional do produto a ser ofertado pelos demais países poderia deslocar as exportações originárias da Rússia de determinados mercados e tornar o mercado brasileiro mais atraente.
 
-<table><tr><td><p>Previsão de instalação de novas plantas</p></td></tr><tr><td><p>País/Região</p></td><td><p>Capacidade (toneladas por ano)</p></td><td><p>Ano previsto para início da produção</p></td></tr><tr><td><p>Oriente Médio</p></td><td><p>35.000</p></td><td><p>2018</p></td></tr><tr><td><p>Noruega</p></td><td><p>65.000</p></td><td><p>2018</p></td></tr><tr><td><p>Estados Unidos da América</p></td><td><p>30.000</p></td><td><p>2017</p></td></tr><tr><td><p>Austrália</p></td><td><p>40.000</p></td><td><p>2017</p></td></tr><tr><td><p>Canadá</p></td><td><p>50.000</p></td><td><p>2018</p></td></tr></table>
+| Previsão de instalação de novas plantas |  |  |
+| --- | --- | --- |
+| País/Região | Capacidade (toneladas por ano) | Ano previsto para início da produção |
+| Oriente Médio | 35.000 | 2018 |
+| Noruega | 65.000 | 2018 |
+| Estados Unidos da América | 30.000 | 2017 |
+| Austrália | 40.000 | 2017 |
+| Canadá | 50.000 | 2018 |
 
 5.5. Da aplicação de medidas de defesa comercial
 
@@ -467,7 +591,18 @@ A tabela seguinte apresenta os volumes de importações totais de magnésio met�
 
 Importações Totais (t)
 
-<table><tr></tr><tr><td><p>Origens</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Rússia</p></td><td><p>100,0</p></td><td><p>78,6</p></td><td><p>60,4</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Total sob análise</p></td><td><p>100,0</p></td><td><p>78,6</p></td><td><p>60,4</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Áustria</p></td><td><p>100,0</p></td><td><p>146,3</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>636,5</p></td><td><p>612,2</p></td><td><p>124,2</p></td><td><p>185,7</p></td></tr><tr><td><p>Estados Unidos da América</p></td><td><p>100,0</p></td><td><p>2.938,3</p></td><td><p>2.101,5</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Israel</p></td><td><p>100,0</p></td><td><p>91,8</p></td><td><p>59,7</p></td><td><p>142,7</p></td><td><p>98,5</p></td></tr><tr><td><p>Malásia</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>958,2</p></td><td><p>947,4</p></td><td><p>-</p></td></tr><tr><td><p>Suíça</p></td><td><p>100,0</p></td><td><p>54,5</p></td><td><p>-</p></td><td><p>1,1</p></td><td><p>-</p></td></tr><tr><td><p>Total (exceto sob análise)</p></td><td><p>100,0</p></td><td><p>170,0</p></td><td><p>160,4</p></td><td><p>183,3</p></td><td><p>95,6</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>151,6</p></td><td><p>140,2</p></td><td><p>146,3</p></td><td><p>76,3</p></td></tr></table>
+| Origens | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Rússia | 100,0 | 78,6 | 60,4 | - | - |
+| Total sob análise | 100,0 | 78,6 | 60,4 | - | - |
+| Áustria | 100,0 | 146,3 | - | - | - |
+| China | 100,0 | 636,5 | 612,2 | 124,2 | 185,7 |
+| Estados Unidos da América | 100,0 | 2.938,3 | 2.101,5 | - | - |
+| Israel | 100,0 | 91,8 | 59,7 | 142,7 | 98,5 |
+| Malásia | - | 100,0 | 958,2 | 947,4 | - |
+| Suíça | 100,0 | 54,5 | - | 1,1 | - |
+| Total (exceto sob análise) | 100,0 | 170,0 | 160,4 | 183,3 | 95,6 |
+| Total Geral | 100,0 | 151,6 | 140,2 | 146,3 | 76,3 |
 
 As importações brasileiras de magnésio metálico originárias da Rússia ocorreram somente nos três primeiros períodos. O volume das importações brasileiras da origem em análise apresentou retração de 21,4% de P1 para P2 e de 23,2% de P2 para P3. Tendo em vista que não ocorrem importações do produto objeto da revisão em P4 e P5, considerando-se os extremos da séria (P1 a P5), as importações da origem em análise diminuíram 100%.
 
@@ -483,7 +618,18 @@ As tabelas a seguir apresentam a evolução do valor total e do preço CIF das i
 
 Valor das Importações Totais CIF (Mil US$)
 
-<table><tr></tr><tr><td><p>Origens</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Rússia</p></td><td><p>100,0</p></td><td><p>70,0</p></td><td><p>51,3</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Total sob análise</p></td><td><p>100,0</p></td><td><p>70,0</p></td><td><p>51,3</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Áustria</p></td><td><p>100,0</p></td><td><p>144,7</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>552,3</p></td><td><p>496,1</p></td><td><p>96,2</p></td><td><p>104,7</p></td></tr><tr><td><p>Estados Unidos da América</p></td><td><p>100,0</p></td><td><p>2.947,5</p></td><td><p>2.101,3</p></td><td><p>-</p></td><td><p>0,3</p></td></tr><tr><td><p>Israel</p></td><td><p>100,0</p></td><td><p>99,7</p></td><td><p>64,9</p></td><td><p>145,9</p></td><td><p>100,9</p></td></tr><tr><td><p>Malásia</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>940,1</p></td><td><p>909,1</p></td><td><p>-</p></td></tr><tr><td><p>Suíça</p></td><td><p>100,0</p></td><td><p>45,1</p></td><td><p>-</p></td><td><p>6,4</p></td><td><p>-</p></td></tr><tr><td><p>Total (exceto sob análise)</p></td><td><p>100,0</p></td><td><p>173,5</p></td><td><p>162,0</p></td><td><p>185,4</p></td><td><p>96,8</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>152,2</p></td><td><p>139,3</p></td><td><p>147,3</p></td><td><p>76,9</p></td></tr></table>
+| Origens | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Rússia | 100,0 | 70,0 | 51,3 | - | - |
+| Total sob análise | 100,0 | 70,0 | 51,3 | - | - |
+| Áustria | 100,0 | 144,7 | - | - | - |
+| China | 100,0 | 552,3 | 496,1 | 96,2 | 104,7 |
+| Estados Unidos da América | 100,0 | 2.947,5 | 2.101,3 | - | 0,3 |
+| Israel | 100,0 | 99,7 | 64,9 | 145,9 | 100,9 |
+| Malásia | - | 100,0 | 940,1 | 909,1 | - |
+| Suíça | 100,0 | 45,1 | - | 6,4 | - |
+| Total (exceto sob análise) | 100,0 | 173,5 | 162,0 | 185,4 | 96,8 |
+| Total Geral | 100,0 | 152,2 | 139,3 | 147,3 | 76,9 |
 
 O valor, em US$ CIF, das importações da origem sob análise diminuiu 30% de P1 para P2 e 26,7% de P2 para P3. Conforme já mencionado, não houve importações da origem sob análise em P4 e P5. Dessa forma, quando comparado o período P1 com o período P5, o valor das importações brasileiras de magnésio metálico provenientes da Rússia apresentou queda de 100%.
 
@@ -493,7 +639,18 @@ Já o valor total das importações aumentou 52,2% e 5,8% de P1 para P2 e de P3 
 
 Preço das Importações Totais (US$ CIF/t)
 
-<table><tr></tr><tr><td><p>Origens</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Rússia</p></td><td><p>100,0</p></td><td><p>89,0</p></td><td><p>84,9</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Total sob análise</p></td><td><p>100,0</p></td><td><p>89,0</p></td><td><p>84,9</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Áustria</p></td><td><p>100,0</p></td><td><p>98,9</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>86,8</p></td><td><p>81,0</p></td><td><p>77,4</p></td><td><p>56,4</p></td></tr><tr><td><p>Estados Unidos da América</p></td><td><p>100,0</p></td><td><p>100,3</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Israel</p></td><td><p>100,0</p></td><td><p>108,6</p></td><td><p>108,7</p></td><td><p>102,2</p></td><td><p>102,5</p></td></tr><tr><td><p>Malásia</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>98,1</p></td><td><p>96,0</p></td><td><p>-</p></td></tr><tr><td><p>Suíça</p></td><td><p>100,0</p></td><td><p>82,6</p></td><td><p>-</p></td><td><p>559,6</p></td><td><p>-</p></td></tr><tr><td><p>Total (exceto sob análise)</p></td><td><p>100,0</p></td><td><p>102,0</p></td><td><p>101,0</p></td><td><p>101,2</p></td><td><p>101,2</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>100,4</p></td><td><p>99,3</p></td><td><p>100,7</p></td><td><p>100,8</p></td></tr></table>
+| Origens | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Rússia | 100,0 | 89,0 | 84,9 | - | - |
+| Total sob análise | 100,0 | 89,0 | 84,9 | - | - |
+| Áustria | 100,0 | 98,9 | - | - | - |
+| China | 100,0 | 86,8 | 81,0 | 77,4 | 56,4 |
+| Estados Unidos da América | 100,0 | 100,3 | 100,0 | - | - |
+| Israel | 100,0 | 108,6 | 108,7 | 102,2 | 102,5 |
+| Malásia | - | 100,0 | 98,1 | 96,0 | - |
+| Suíça | 100,0 | 82,6 | - | 559,6 | - |
+| Total (exceto sob análise) | 100,0 | 102,0 | 101,0 | 101,2 | 101,2 |
+| Total Geral | 100,0 | 100,4 | 99,3 | 100,7 | 100,8 |
 
 O preço médio das importações brasileiras de magnésio metálico provenientes da origem sob análise diminuiu 11% de P1 para P2 e 4,6% de P2 para P3. Como não houve importações da origem sob análise em P4 e P5, resta prejudicada a análise do preço médio considerando esses períodos. Considerando-se os períodos em que ocorreram importações da Rússia, houve queda do preço do produto objeto do direito antidumping em 15,1% (P1 a P3).
 
@@ -507,7 +664,13 @@ Para dimensionar o mercado brasileiro de magnésio metálico, foram consideradas
 
 Mercado Brasileiro (t)
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Vendas Indústria Doméstica</p></td><td><p>Vendas Outras Empresas</p></td><td><p>Importações Origens Investigadas</p></td><td><p>Importações Outras Origens</p></td><td><p>Mercado Brasileiro</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>106,1</p></td><td><p>-</p></td><td><p>78,6</p></td><td><p>170,0</p></td><td><p>131,0</p></td></tr><tr><td><p>P3</p></td><td><p>93,6</p></td><td><p>-</p></td><td><p>60,4</p></td><td><p>160,4</p></td><td><p>119,2</p></td></tr><tr><td><p>P4</p></td><td><p>72,4</p></td><td><p>-</p></td><td><p>-</p></td><td><p>183,3</p></td><td><p>112,9</p></td></tr><tr><td><p>P5</p></td><td><p>161,6</p></td><td><p>-</p></td><td><p>-</p></td><td><p>95,6</p></td><td><p>114,8</p></td></tr></table>
+| Período | Vendas Indústria Doméstica | Vendas Outras Empresas | Importações Origens Investigadas | Importações Outras Origens | Mercado Brasileiro |
+| --- | --- | --- | --- | --- | --- |
+| P1 | 100,0 | - | 100,0 | 100,0 | 100,0 |
+| P2 | 106,1 | - | 78,6 | 170,0 | 131,0 |
+| P3 | 93,6 | - | 60,4 | 160,4 | 119,2 |
+| P4 | 72,4 | - | - | 183,3 | 112,9 |
+| P5 | 161,6 | - | - | 95,6 | 114,8 |
 
 Cabe ressaltar que não houve consumo cativo por parte da peticionária durante o período de investigação, o que fez com que mercado brasileiro e consumo nacional aparente se equivalessem.
 
@@ -521,7 +684,13 @@ A tabela a seguir apresenta a participação das importações no mercado brasil
 
 Participação das Importações no Mercado Brasileiro
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Mercado Brasileiro</p><p>(t)</p></td><td><p>Participação Importações</p><p>Investigadas (%)</p></td><td><p>Participação Importações</p><p>Outras origens (%)</p></td><td><p>Participação Importações Totais (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>131,0</p></td><td><p>78,6</p></td><td><p>60,0</p></td><td><p>170,0</p></td></tr><tr><td><p>P3</p></td><td><p>119,2</p></td><td><p>60,4</p></td><td><p>50,7</p></td><td><p>160,4</p></td></tr><tr><td><p>P4</p></td><td><p>112,9</p></td><td><p>-</p></td><td><p>-</p></td><td><p>183,3</p></td></tr><tr><td><p>P5</p></td><td><p>114,8</p></td><td><p>-</p></td><td><p>-</p></td><td><p>95,6</p></td></tr></table>
+| Período | Mercado Brasileiro<br>(t) | Participação Importações<br>Investigadas (%) | Participação Importações<br>Outras origens (%) | Participação Importações Totais (%) |
+| --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 131,0 | 78,6 | 60,0 | 170,0 |
+| P3 | 119,2 | 60,4 | 50,7 | 160,4 |
+| P4 | 112,9 | - | - | 183,3 |
+| P5 | 114,8 | - | - | 95,6 |
 
 Observou-se que a participação das importações investigadas no mercado brasileiro apresentou quedas de [CONFIDENCIAL] p.p. de P1 para P2, de [CONFIDENCIAL] p.p. de P2 para P3 e de [CONFIDENCIAL] p.p. de P3 para P4, quando passaram a ser inexistentes. Considerando todo o período (P1 a P5), a participação de tais importações caiu [CONFIDENCIAL] p.p.
 
@@ -535,7 +704,14 @@ A tabela a seguir apresenta a relação entre as importações investigadas e a 
 
 Importações Investigadas e Produção Nacional
 
-<table><tr></tr><tr><td></td><td><p>Produção Nacional (t)</p></td><td><p>Importações investigadas (t)</p></td><td><p>[(B) / (A)]</p></td></tr><tr><td></td><td><p>(A)</p></td><td><p>(B)</p></td><td><p>%</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>105,5</p></td><td><p>78,6</p></td><td><p>74,5</p></td></tr><tr><td><p>P3</p></td><td><p>94,1</p></td><td><p>60,4</p></td><td><p>64,2</p></td></tr><tr><td><p>P4</p></td><td><p>73,8</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>P5</p></td><td><p>163,7</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+|  | Produção Nacional (t) | Importações investigadas (t) | [(B) / (A)] |
+| --- | --- | --- | --- |
+|  | (A) | (B) | % |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 105,5 | 78,6 | 74,5 |
+| P3 | 94,1 | 60,4 | 64,2 |
+| P4 | 73,8 | - | - |
+| P5 | 163,7 | - | - |
 
 Observou-se que a relação entre as importações investigadas e a produção nacional de magnésio metálico diminuiu [CONFIDENCIAL] p.p. de P1 para P2, [CONFIDENCIAL] p.p. de P2 para P3 e [CONFIDENCIAL] p.p. de P3 para P4, quando as importações da origem investigada cessaram. Ao considerar-se todo o período (P1 a P5), essa relação apresentou queda de [CONFIDENCIAL] p.p.
 
@@ -583,7 +759,13 @@ De acordo com a metodologia aplicada, os valores em reais correntes de cada per�
 
 A tabela a seguir apresenta as vendas da indústria doméstica de magnésio metálico de fabricação própria, destinadas ao mercado interno, conforme informado na petição e nas informações adicionais e confirmado durante a verificação in loco. As vendas apresentadas estão líquidas de devoluções. Ressalte-se que não foram realizadas vendas no mercado externo.
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Vendas Totais (t)</p></td><td><p>Vendas no</p><p>Mercado Interno (t)</p></td><td><p>%</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>106,1</p></td><td><p>106,1</p></td><td><p>100,0</p></td></tr><tr><td><p>P3</p></td><td><p>93,6</p></td><td><p>93,6</p></td><td><p>100,0</p></td></tr><tr><td><p>P4</p></td><td><p>72,4</p></td><td><p>72,4</p></td><td><p>100,0</p></td></tr><tr><td><p>P5</p></td><td><p>161,6</p></td><td><p>161,6</p></td><td><p>100,0</p></td></tr></table>
+| Período | Vendas Totais (t) | Vendas no<br>Mercado Interno (t) | % |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 106,1 | 106,1 | 100,0 |
+| P3 | 93,6 | 93,6 | 100,0 |
+| P4 | 72,4 | 72,4 | 100,0 |
+| P5 | 161,6 | 161,6 | 100,0 |
 
 O volume de vendas totais de magnésio metálico, o qual foi inteiramente destinado ao mercado interno, registrou aumento de 6,1% de P1 para P2, redução de 11,8% de P2 para P3 e de 22,6% de P3 para P4 e novo crescimento de 123,1% de P4 para P5. Ao se considerar todo o período de análise, o volume de vendas da indústria doméstica para o mercado interno apresentou aumento de 61,6%.
 
@@ -593,7 +775,13 @@ A tabela a seguir apresenta a participação das vendas da indústria doméstica
 
 Participação das Vendas da Indústria Doméstica no Mercado Brasileiro
 
-<table><tr></tr><tr><td></td><td><p>Vendas no Mercado Interno (t)</p></td><td><p>Mercado Brasileiro (t)</p></td><td><p>Participação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>106,1</p></td><td><p>131,0</p></td><td><p>80,9</p></td></tr><tr><td><p>P3</p></td><td><p>93,6</p></td><td><p>119,2</p></td><td><p>78,5</p></td></tr><tr><td><p>P4</p></td><td><p>72,4</p></td><td><p>112,9</p></td><td><p>64,1</p></td></tr><tr><td><p>P5</p></td><td><p>161,6</p></td><td><p>114,8</p></td><td><p>140,7</p></td></tr></table>
+|  | Vendas no Mercado Interno (t) | Mercado Brasileiro (t) | Participação (%) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 106,1 | 131,0 | 80,9 |
+| P3 | 93,6 | 119,2 | 78,5 |
+| P4 | 72,4 | 112,9 | 64,1 |
+| P5 | 161,6 | 114,8 | 140,7 |
 
 A participação das vendas da indústria doméstica no mercado brasileiro de magnésio metálico registrou redução de [CONFIDENCIAL] p.p. de P1 para P2, de [CONFIDENCIAL] p.p. de P2 para P3 e de [CONFIDENCIAL] p.p. de P3 para P4. De P4 para P5 apresentou crescimento de [CONFIDENCIAL] p.p. Ao se analisar o período de P1 a P5, verificou-se aumento nessa participação de [CONFIDENCIAL] p.p.
 
@@ -607,13 +795,23 @@ Entendeu-se que a metodologia adotada pela empresa para reportar a capacidade ef
 
 Dessa forma, a metodologia foi alterada para o cálculo da capacidade instalada efetiva da peticionária. A capacidade instalada efetiva foi calculada com base na capacidade nominal e levou em consideração os dias efetivos de produção (descontando 1 dia de parada programada por mês), conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Quantidade de fornos</p></td><td><p>3</p></td></tr><tr><td><p>Capacidade instalada nominal por dia, por forno</p></td><td><p>7.500 kg/dia</p></td></tr><tr><td><p>Capacidade instalada nominal por dia</p></td><td><p>22.500 kg/dia</p><p>(7.500 kg/dia * 3 fornos)</p></td></tr><tr><td><p>Capacidade instalada efetiva por ano</p></td><td><p>7.942.500 kg/ano</p><p>(22.500 kg/dia * 353 dias)</p></td></tr></table>
+| Quantidade de fornos | 3 |
+| --- | --- |
+| Capacidade instalada nominal por dia, por forno | 7.500 kg/dia |
+| Capacidade instalada nominal por dia | 22.500 kg/dia<br>(7.500 kg/dia \* 3 fornos) |
+| Capacidade instalada efetiva por ano | 7.942.500 kg/ano<br>(22.500 kg/dia \* 353 dias) |
 
 A tabela a seguir apresenta a capacidade instalada efetiva da indústria doméstica, sua produção e o grau de ocupação dessa capacidade, após o ajuste realizado. O grau de ocupação foi obtido por meio da divisão da quantidade produzida pela capacidade instalada efetiva. Ressalte-se que não são produzidos outros produtos na linha de produção de magnésio metálico.
 
 Capacidade Instalada, Produção e Grau de Ocupação
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Capacidade instalada efetiva (t)</p></td><td><p>Produção do produto similar (t)</p></td><td><p>Grau de ocupação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>100,0</p></td><td><p>105,5</p></td><td><p>105,5</p></td></tr><tr><td><p>P3</p></td><td><p>100,0</p></td><td><p>94,1</p></td><td><p>94,1</p></td></tr><tr><td><p>P4</p></td><td><p>100,0</p></td><td><p>73,8</p></td><td><p>73,8</p></td></tr><tr><td><p>P5</p></td><td><p>100,0</p></td><td><p>163,7</p></td><td><p>163,7</p></td></tr></table>
+| Período | Capacidade instalada efetiva (t) | Produção do produto similar (t) | Grau de ocupação (%) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 100,0 | 105,5 | 105,5 |
+| P3 | 100,0 | 94,1 | 94,1 |
+| P4 | 100,0 | 73,8 | 73,8 |
+| P5 | 100,0 | 163,7 | 163,7 |
 
 O volume de produção do produto similar da indústria doméstica aumentou 5,5% de P1 para P2 e retraiu 10,8% de P2 para P3 e 21,6% de P3 para P4. Já de P4 para P5 apresentou crescimento de 122%. Ao se avaliar todo o período de análise, observou-se acréscimo de 63,7% na fabricação do produto similar doméstico.
 
@@ -625,7 +823,13 @@ A tabela a seguir indica o estoque acumulado no final de cada período analisado
 
 Estoque final (t)
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Produção</p></td><td><p>Vendas no mercado interno</p></td><td><p>Outras entradas/saídas</p></td><td><p>Estoque final</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>(100,0)</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>105,5</p></td><td><p>106,1</p></td><td><p>(34,3)</p></td><td><p>35,5</p></td></tr><tr><td><p>P3</p></td><td><p>94,1</p></td><td><p>93,6</p></td><td><p>(12,9)</p></td><td><p>8,9</p></td></tr><tr><td><p>P4</p></td><td><p>73,8</p></td><td><p>72,4</p></td><td><p>(14,3)</p></td><td><p>18,4</p></td></tr><tr><td><p>P5</p></td><td><p>163,7</p></td><td><p>161,6</p></td><td><p>(24,3)</p></td><td><p>12,6</p></td></tr></table>
+| Período | Produção | Vendas no mercado interno | Outras entradas/saídas | Estoque final |
+| --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | (100,0) | 100,0 |
+| P2 | 105,5 | 106,1 | (34,3) | 35,5 |
+| P3 | 94,1 | 93,6 | (12,9) | 8,9 |
+| P4 | 73,8 | 72,4 | (14,3) | 18,4 |
+| P5 | 163,7 | 161,6 | (24,3) | 12,6 |
 
 O volume de estoque final de magnésio metálico da indústria doméstica diminuiu 64,5% de P1 para P2 e 74,7% de P2 para P3. De P3 para P4 houve aumento do estoque final em 103,9%, enquanto de P4 para P5 houve diminuição de 31%. Ao se avaliar todo o período de análise de dano, observou-se diminuição de 87,4% no estoque final.
 
@@ -635,7 +839,13 @@ A tabela a seguir, por sua vez, apresenta a relação entre o estoque acumulado 
 
 Relação estoque final/produção
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Estoque final (t)</p></td><td><p>Produção (t)</p></td><td><p>Relação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>35,5</p></td><td><p>105,5</p></td><td><p>33,6</p></td></tr><tr><td><p>P3</p></td><td><p>8,9</p></td><td><p>94,1</p></td><td><p>9,5</p></td></tr><tr><td><p>P4</p></td><td><p>18,4</p></td><td><p>73,8</p></td><td><p>24,9</p></td></tr><tr><td><p>P5</p></td><td><p>12,6</p></td><td><p>163,7</p></td><td><p>7,7</p></td></tr></table>
+| Período | Estoque final (t) | Produção (t) | Relação (%) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 35,5 | 105,5 | 33,6 |
+| P3 | 8,9 | 94,1 | 9,5 |
+| P4 | 18,4 | 73,8 | 24,9 |
+| P5 | 12,6 | 163,7 | 7,7 |
 
 A relação estoque final/produção apresentou o seguinte comportamento ao longo do período: diminuições consecutivas de [CONFIDENCIAL] p.p., de P1 para P2 e de [CONFIDENCIAL] p.p. de P2 para P3. Já de P3 para P4 a relação estoque final/produção aumentou [CONFIDENCIAL] p.p. e, de P4 para P5, diminuiu novamente [CONFIDENCIAL] p.p. Considerando os extremos da série, de P1 a P5, a relação estoque final/produção acumulou decréscimo de [CONFIDENCIAL] p.p.
 
@@ -659,7 +869,11 @@ Em relação ao número de empregados e à massa salarial de vendas, foi alterad
 
 Número de empregados
 
-<table><tr></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de Produção</p></td><td><p>100,0</p></td><td><p>89,0</p></td><td><p>80,6</p></td><td><p>57,0</p></td><td><p>84,2</p></td></tr><tr><td><p>Administração e Vendas</p></td><td><p>100,0</p></td><td><p>87,0</p></td><td><p>66,7</p></td><td><p>47,7</p></td><td><p>107,7</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>88,7</p></td><td><p>78,9</p></td><td><p>55,8</p></td><td><p>87,0</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Linha de Produção | 100,0 | 89,0 | 80,6 | 57,0 | 84,2 |
+| Administração e Vendas | 100,0 | 87,0 | 66,7 | 47,7 | 107,7 |
+| Total | 100,0 | 88,7 | 78,9 | 55,8 | 87,0 |
 
 Verificou-se que o número de empregados que atuam na linha de produção de magnésio metálico apresentou variação negativa de 11% de P1 para P2, de 9,6% de P2 para P3 e de 29,5% de P3 para P4. De P4 para P5 houve aumento nesse indicador de 48,1%. Ao se analisar os extremos da série, o número de empregados ligados à produção diminuiu 16%.
 
@@ -669,13 +883,23 @@ O número total de empregados seguiu a mesma tendência do número de empregados
 
 Produtividade por empregado
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Empregados ligados à linha de produção</p></td><td><p>Produção (t)</p></td><td><p>Produção por empregado da linha da produção (toneladas/empregado)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>89,0</p></td><td><p>105,5</p></td><td><p>118,6</p></td></tr><tr><td><p>P3</p></td><td><p>80,6</p></td><td><p>94,1</p></td><td><p>116,7</p></td></tr><tr><td><p>P4</p></td><td><p>57,0</p></td><td><p>73,8</p></td><td><p>129,5</p></td></tr><tr><td><p>P5</p></td><td><p>84,2</p></td><td><p>163,7</p></td><td><p>194,5</p></td></tr></table>
+| Período | Empregados ligados à linha de produção | Produção (t) | Produção por empregado da linha da produção (toneladas/empregado) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 89,0 | 105,5 | 118,6 |
+| P3 | 80,6 | 94,1 | 116,7 |
+| P4 | 57,0 | 73,8 | 129,5 |
+| P5 | 84,2 | 163,7 | 194,5 |
 
 A produtividade por empregado envolvido na produção de magnésio metálico aumentou em quase todos os períodos: 19,2% de P1 para P2, 11,8% de P3 para P4 e 49,5% de P4 para P5. Somente de P2 para P3 houve decréscimo, da ordem de 2,3%. Ao se considerar o período de P1 a P5, a produtividade por empregado aumentou 94,5%.
 
 Massa Salarial (mil R$ atualizados)
 
-<table><tr></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de Produção</p></td><td><p>100,0</p></td><td><p>106,1</p></td><td><p>92,9</p></td><td><p>85,5</p></td><td><p>133,3</p></td></tr><tr><td><p>Administração e Vendas</p></td><td><p>100,0</p></td><td><p>110,4</p></td><td><p>104,1</p></td><td><p>88,6</p></td><td><p>202,5</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>107,0</p></td><td><p>95,3</p></td><td><p>86,1</p></td><td><p>148,0</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Linha de Produção | 100,0 | 106,1 | 92,9 | 85,5 | 133,3 |
+| Administração e Vendas | 100,0 | 110,4 | 104,1 | 88,6 | 202,5 |
+| Total | 100,0 | 107,0 | 95,3 | 86,1 | 148,0 |
 
 A massa salarial dos empregados da linha de produção cresceu 6,1% de P1 para P2, diminuiu 12,5% de P2 para P3 e 8% de P3 para P4 e voltou a aumentar 56% de P4 para P5. Ao se considerar todo o período de análise, de P1 para P5, a massa salarial dos empregados ligados à produção aumentou 33,3%.
 
@@ -691,7 +915,14 @@ A tabela a seguir apresenta a evolução da receita líquida de vendas do produt
 
 Receita líquida das vendas da indústria doméstica (mil R$ atualizados)
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>---</p></td><td><p>Mercado Interno</p></td></tr><tr><td></td><td><p>Receita Total</p></td><td><p>Valor</p></td><td><p>% total</p></td></tr><tr><td><p>P1</p></td><td><p>[CONF.]</p></td><td><p>100,0</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>[CONF.]</p></td><td><p>107,0</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>[CONF.]</p></td><td><p>95,4</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>[CONF.]</p></td><td><p>96,6</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>[CONF.]</p></td><td><p>212,6</p></td><td><p>[CONF.]</p></td></tr></table>
+| Período | --- | Mercado Interno |  |
+| --- | --- | --- | --- |
+|  | Receita Total | Valor | % total |
+| P1 | [CONF.] | 100,0 | [CONF.] |
+| P2 | [CONF.] | 107,0 | [CONF.] |
+| P3 | [CONF.] | 95,4 | [CONF.] |
+| P4 | [CONF.] | 96,6 | [CONF.] |
+| P5 | [CONF.] | 212,6 | [CONF.] |
 
 A receita líquida referente às vendas do produto similar, as quais são inteiramente destinadas ao mercado interno, registrou aumento de 7% de P1 para P2, seguida de queda de 10,9% de P2 para P3, e novos aumentos de 1,2% de P3 para P4 e de 120,2% P4 para P5. Ao se considerarem os extremos da série, notou-se crescimento de 112,6% da receita líquida de vendas no mercado interno.
 
@@ -701,7 +932,13 @@ Os preços médios ponderados de venda, apresentados na tabela a seguir, foram o
 
 Preço médio da indústria doméstica (R$ atualizados/t)
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Venda no Mercado Interno</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>100,9</p></td></tr><tr><td><p>P3</p></td><td><p>101,9</p></td></tr><tr><td><p>P4</p></td><td><p>133,4</p></td></tr><tr><td><p>P5</p></td><td><p>131,6</p></td></tr></table>
+| Período | Venda no Mercado Interno |
+| --- | --- |
+| P1 | 100,0 |
+| P2 | 100,9 |
+| P3 | 101,9 |
+| P4 | 133,4 |
+| P5 | 131,6 |
 
 Observou-se que o preço médio do produto similar doméstico vendido no mercado interno, com exceção de P5, aumentou em todos os períodos: 0,9% de P1 para P2, 1,0% de P2 para P3 e 30,8% de P3 para P4. No último período, entretanto, apresentou diminuição de 1,3% com relação a P4. Ao se considerar todos os períodos da série, de P1 a P5, verificou-se aumento de 31,6% do preço médio da indústria doméstica.
 
@@ -719,11 +956,28 @@ A peticionária também apresentou, na manifestação referida anteriormente, no
 
 Demonstração de resultados (mil R$ atualizados)
 
-<table><tr></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>107,0</p></td><td><p>95,4</p></td><td><p>96,6</p></td><td><p>212,6</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>107,0</p></td><td><p>91,9</p></td><td><p>91,5</p></td><td><p>207,7</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>107,8</p></td><td><p>137,7</p></td><td><p>157,6</p></td><td><p>272,6</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>124,0</p></td><td><p>125,0</p></td><td><p>138,8</p></td><td><p>258,7</p></td></tr><tr><td><p>Despesas gerais e administrativas</p></td><td><p>100,0</p></td><td><p>139,9</p></td><td><p>126,5</p></td><td><p>139,8</p></td><td><p>261,4</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>111,7</p></td><td><p>113,2</p></td><td><p>138,8</p></td><td><p>246,1</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>100,0</p></td><td><p>106,7</p></td><td><p>128,3</p></td><td><p>137,3</p></td><td><p>260,7</p></td></tr><tr><td><p>Outras despesas (receitas) operacionais (OD)</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>(100,0)</p></td><td><p>(151,5)</p></td><td><p>(103,6)</p></td><td><p>(106,9)</p></td><td><p>(235,3)</p></td></tr><tr><td><p>Resultado Operacional (exceto RF)</p></td><td><p>(100,0)</p></td><td><p>(673,3)</p></td><td><p>183,6</p></td><td><p>246,6</p></td><td><p>60,9</p></td></tr><tr><td><p>Resultado Operacional (exceto RF e OD)</p></td><td><p>(100,0)</p></td><td><p>(673,3)</p></td><td><p>183,6</p></td><td><p>246,6</p></td><td><p>60,9</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Receita Líquida | 100,0 | 107,0 | 95,4 | 96,6 | 212,6 |
+| CPV | 100,0 | 107,0 | 91,9 | 91,5 | 207,7 |
+| Resultado Bruto | 100,0 | 107,8 | 137,7 | 157,6 | 272,6 |
+| Despesas Operacionais | 100,0 | 124,0 | 125,0 | 138,8 | 258,7 |
+| Despesas gerais e administrativas | 100,0 | 139,9 | 126,5 | 139,8 | 261,4 |
+| Despesas com vendas | 100,0 | 111,7 | 113,2 | 138,8 | 246,1 |
+| Resultado financeiro (RF) | 100,0 | 106,7 | 128,3 | 137,3 | 260,7 |
+| Outras despesas (receitas) operacionais (OD) | - | - | - | - | - |
+| Resultado Operacional | (100,0) | (151,5) | (103,6) | (106,9) | (235,3) |
+| Resultado Operacional (exceto RF) | (100,0) | (673,3) | 183,6 | 246,6 | 60,9 |
+| Resultado Operacional (exceto RF e OD) | (100,0) | (673,3) | 183,6 | 246,6 | 60,9 |
 
 Margens de lucro (%)
 
-<table><tr></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Margem Bruta</p></td><td><p>100,0</p></td><td><p>100,7</p></td><td><p>144,3</p></td><td><p>163,3</p></td><td><p>128,2</p></td></tr><tr><td><p>Margem Operacional</p></td><td><p>(100,0)</p></td><td><p>(141,5)</p></td><td><p>(108,6)</p></td><td><p>(110,7)</p></td><td><p>(110,6)</p></td></tr><tr><td><p>Margem Operacional (exceto RF)</p></td><td><p>(100,0)</p></td><td><p>(628,9)</p></td><td><p>192,5</p></td><td><p>255,4</p></td><td><p>28,6</p></td></tr><tr><td><p>Margem Operacional (exceto RF e OD)</p></td><td><p>(100,0)</p></td><td><p>(628,9)</p></td><td><p>192,5</p></td><td><p>255,4</p></td><td><p>28,6</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Margem Bruta | 100,0 | 100,7 | 144,3 | 163,3 | 128,2 |
+| Margem Operacional | (100,0) | (141,5) | (108,6) | (110,7) | (110,6) |
+| Margem Operacional (exceto RF) | (100,0) | (628,9) | 192,5 | 255,4 | 28,6 |
+| Margem Operacional (exceto RF e OD) | (100,0) | (628,9) | 192,5 | 255,4 | 28,6 |
 
 O resultado bruto da indústria doméstica auferido com a venda de magnésio metálico no mercado interno apresentou aumento em todos os períodos analisados: 7,8% de P1 para P2, 27,8% de P2 para P3, 14,5% de P3 para P4 e 72,9% de P4 para P5. Considerando o período como um todo, de P1 para P5, o resultado bruto registrou incremento de 172,6%.
 
@@ -741,7 +995,19 @@ A tabela a seguir, por sua vez, apresenta a demonstração de resultados por ton
 
 Demonstração de resultados unitária (R$ atualizados/t)
 
-<table><tr></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>100,9</p></td><td><p>101,9</p></td><td><p>133,4</p></td><td><p>131,6</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>100,9</p></td><td><p>98,2</p></td><td><p>126,4</p></td><td><p>128,6</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>101,6</p></td><td><p>147,1</p></td><td><p>217,7</p></td><td><p>168,7</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>116,9</p></td><td><p>133,5</p></td><td><p>191,6</p></td><td><p>160,1</p></td></tr><tr><td><p>Despesas gerais e administrativas</p></td><td><p>100,0</p></td><td><p>131,9</p></td><td><p>135,2</p></td><td><p>193,0</p></td><td><p>161,8</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>105,3</p></td><td><p>120,9</p></td><td><p>191,7</p></td><td><p>152,3</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>100,0</p></td><td><p>100,6</p></td><td><p>137,0</p></td><td><p>189,6</p></td><td><p>161,4</p></td></tr><tr><td><p>Outras despesas (receitas) operacionais (OD)</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>(100,0)</p></td><td><p>(142,8)</p></td><td><p>(110,7)</p></td><td><p>(147,7)</p></td><td><p>(145,6)</p></td></tr><tr><td><p>Resultado Operacional (exceto RF)</p></td><td><p>(100,0)</p></td><td><p>(634,7)</p></td><td><p>196,2</p></td><td><p>340,6</p></td><td><p>37,7</p></td></tr><tr><td><p>Resultado Operacional (exceto RF e OD)</p></td><td><p>(100,0)</p></td><td><p>(634,7)</p></td><td><p>196,2</p></td><td><p>340,6</p></td><td><p>37,7</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Receita Líquida | 100,0 | 100,9 | 101,9 | 133,4 | 131,6 |
+| CPV | 100,0 | 100,9 | 98,2 | 126,4 | 128,6 |
+| Resultado Bruto | 100,0 | 101,6 | 147,1 | 217,7 | 168,7 |
+| Despesas Operacionais | 100,0 | 116,9 | 133,5 | 191,6 | 160,1 |
+| Despesas gerais e administrativas | 100,0 | 131,9 | 135,2 | 193,0 | 161,8 |
+| Despesas com vendas | 100,0 | 105,3 | 120,9 | 191,7 | 152,3 |
+| Resultado financeiro (RF) | 100,0 | 100,6 | 137,0 | 189,6 | 161,4 |
+| Outras despesas (receitas) operacionais (OD) | - | - | - | - | - |
+| Resultado Operacional | (100,0) | (142,8) | (110,7) | (147,7) | (145,6) |
+| Resultado Operacional (exceto RF) | (100,0) | (634,7) | 196,2 | 340,6 | 37,7 |
+| Resultado Operacional (exceto RF e OD) | (100,0) | (634,7) | 196,2 | 340,6 | 37,7 |
 
 O CPV unitário aumentou em quase todos os períodos: 0,9% de P1 para P2, 28,7% de P3 para P4 e 1,7% de P4 para P5. Apenas de P2 para P3 houve redução de 2,6%. Considerando todo o período de análise (P1 para P5), houve um aumento de 28,6%.
 
@@ -759,7 +1025,18 @@ A tabela a seguir apresenta os custos unitários de produção, associados à fa
 
 Após os esclarecimentos obtidos na verificação in loco, alterou-se a classificação da energia elétrica, dos "[CONFIDENCIAL]" e os " [CONFIDENCIAL]" de matéria-prima para utilidades.
 
-<table><tr><td><p>Evolução do custo de produção (R$ corrigidos/t)</p></td></tr><tr><td><p>Período</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Custos variáveis (A)</p></td><td><p>100,0</p></td><td><p>100,5</p></td><td><p>96,7</p></td><td><p>129,7</p></td><td><p>143,7</p></td></tr><tr><td><p>Matéria-prima</p></td><td><p>100,0</p></td><td><p>104,4</p></td><td><p>103,5</p></td><td><p>82,6</p></td><td><p>94,0</p></td></tr><tr><td><p>Outros insumos</p></td><td><p>100,0</p></td><td><p>104,4</p></td><td><p>105,9</p></td><td><p>100,5</p></td><td><p>104,9</p></td></tr><tr><td><p>Utilidades</p></td><td><p>100,0</p></td><td><p>95,2</p></td><td><p>86,6</p></td><td><p>184,6</p></td><td><p>204,9</p></td></tr><tr><td><p>Custos fixos (B)</p></td><td><p>100,0</p></td><td><p>101,8</p></td><td><p>100,3</p></td><td><p>121,2</p></td><td><p>101,7</p></td></tr><tr><td><p>Mão de obra direta</p></td><td><p>100,0</p></td><td><p>116,6</p></td><td><p>102,2</p></td><td><p>109,6</p></td><td><p>54,9</p></td></tr><tr><td><p>Depreciação</p></td><td><p>100,0</p></td><td><p>82,5</p></td><td><p>88,2</p></td><td><p>97,8</p></td><td><p>95,3</p></td></tr><tr><td><p>Outros custos fixos</p></td><td><p>100,0</p></td><td><p>101,7</p></td><td><p>104,3</p></td><td><p>137,1</p></td><td><p>129,8</p></td></tr><tr><td><p>Custo de produção (A+B)</p></td><td><p>100,0</p></td><td><p>100,9</p></td><td><p>98,0</p></td><td><p>126,6</p></td><td><p>128,3</p></td></tr></table>
+| Evolução do custo de produção (R$ corrigidos/t) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Período | P1 | P2 | P3 | P4 | P5 |
+| Custos variáveis (A) | 100,0 | 100,5 | 96,7 | 129,7 | 143,7 |
+| Matéria-prima | 100,0 | 104,4 | 103,5 | 82,6 | 94,0 |
+| Outros insumos | 100,0 | 104,4 | 105,9 | 100,5 | 104,9 |
+| Utilidades | 100,0 | 95,2 | 86,6 | 184,6 | 204,9 |
+| Custos fixos (B) | 100,0 | 101,8 | 100,3 | 121,2 | 101,7 |
+| Mão de obra direta | 100,0 | 116,6 | 102,2 | 109,6 | 54,9 |
+| Depreciação | 100,0 | 82,5 | 88,2 | 97,8 | 95,3 |
+| Outros custos fixos | 100,0 | 101,7 | 104,3 | 137,1 | 129,8 |
+| Custo de produção (A+B) | 100,0 | 100,9 | 98,0 | 126,6 | 128,3 |
 
 Verificou-se que o custo de produção por tonelada do produto aumentou 0,9% de P1 para P2, diminuiu 2,9% de P2 para P3 e apresentou novos aumentos de 29,1% de P3 para P4 e de 1,4% de P4 para P5. Ao se considerar os extremos da série, de P1 para P5, o custo de produção por tonelada aumentou 28,3%.
 
@@ -769,7 +1046,13 @@ A relação entre o custo de produção e o preço indica a participação desse
 
 Participação do custo de produção no preço de venda (R$ corrigidos/t)
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Custo de Produção (A)</p></td><td><p>Preço no Mercado Interno (B)</p></td><td><p>(A) / (B) (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>100,9</p></td><td><p>100,9</p></td><td><p>100,0</p></td></tr><tr><td><p>P3</p></td><td><p>98,0</p></td><td><p>101,9</p></td><td><p>96,2</p></td></tr><tr><td><p>P4</p></td><td><p>126,6</p></td><td><p>133,4</p></td><td><p>94,9</p></td></tr><tr><td><p>P5</p></td><td><p>128,3</p></td><td><p>131,6</p></td><td><p>97,5</p></td></tr></table>
+| Período | Custo de Produção (A) | Preço no Mercado Interno (B) | (A) / (B) (%) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 100,9 | 100,9 | 100,0 |
+| P3 | 98,0 | 101,9 | 96,2 |
+| P4 | 126,6 | 133,4 | 94,9 |
+| P5 | 128,3 | 131,6 | 97,5 |
 
 Observou-se que a relação entre o custo de produção e o preço de venda da indústria doméstica aumentou [CONFIDENCIAL] p.p. de P1 para P2, diminuiu [CONFIDENCIAL] p.p de P2 para P3 e [CONFIDENCIAL]p.p. de P3 para P4, e cresceu [CONFIDENCIAL] p.p. de P4 para P5. Ao se analisarem os extremos da série, de P1 a P5, a relação custo/preço reduziu [CONFIDENCIAL]p.p.
 
@@ -779,7 +1062,12 @@ A tabela a seguir mostra o fluxo de caixa da RIMA. Ressalte-se que os valores de
 
 Fluxo de caixa (mil R$ atualizados)
 
-<table><tr></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Caixa líquido gerado pelas atividades operacionais</p></td><td><p>100,0</p></td><td><p>1.467,4</p></td><td><p>2.261,4</p></td><td><p>(101,7)</p></td><td><p>(31,6)</p></td></tr><tr><td><p>Caixa líquido das atividades de investimentos</p></td><td><p>100,0</p></td><td><p>(2.618,4)</p></td><td><p>(5.089,7)</p></td><td><p>1.216,1</p></td><td><p>(1.843,8)</p></td></tr><tr><td><p>Caixa líquido das atividades de financiamento</p></td><td><p>100,0</p></td><td><p>251,6</p></td><td><p>88,8</p></td><td><p>291,1</p></td><td><p>(55,5)</p></td></tr><tr><td><p>Aumento (redução) líquido(a) nas disponibilidades</p></td><td><p>100,0</p></td><td><p>277,8</p></td><td><p>132,7</p></td><td><p>282,6</p></td><td><p>(151,5)</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Caixa líquido gerado pelas atividades operacionais | 100,0 | 1.467,4 | 2.261,4 | (101,7) | (31,6) |
+| Caixa líquido das atividades de investimentos | 100,0 | (2.618,4) | (5.089,7) | 1.216,1 | (1.843,8) |
+| Caixa líquido das atividades de financiamento | 100,0 | 251,6 | 88,8 | 291,1 | (55,5) |
+| Aumento (redução) líquido(a) nas disponibilidades | 100,0 | 277,8 | 132,7 | 282,6 | (151,5) |
 
 Observou-se que o caixa líquido total gerado nas atividades da indústria doméstica apresentou valor negativo somente em P5, influenciado, principalmente, pelas atividades de investimentos e de financiamento. A variação líquida das disponibilidades oscilou ao longo dos períodos analisados: aumentou 177,8% de P1 para P2, seguido de contração de 52,2% de P2 para P3, novo aumento de 112,9% de P3 para P4 e redução de 153,6% de P4 para P5. Ao se analisar o período como um todo (P1 a P5), o caixa líquido total retraiu-se em 251,5%.
 
@@ -789,7 +1077,11 @@ A tabela a seguir apresenta o retorno sobre investimentos, apresentado na petiç
 
 Retorno sobre investimentos (em mil R$ e em %)
 
-<table><tr></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Lucro líquido (A)</p></td><td><p>100,0</p></td><td><p>141,5</p></td><td><p>409,1</p></td><td><p>(76,5)</p></td><td><p>274,9</p></td></tr><tr><td><p>Ativo total (B)</p></td><td><p>100,0</p></td><td><p>111,7</p></td><td><p>120,0</p></td><td><p>119,6</p></td><td><p>134,9</p></td></tr><tr><td><p>Retorno sobre o investimento Total (A/B) (%)</p></td><td><p>100,0</p></td><td><p>126,6</p></td><td><p>340,9</p></td><td><p>(64,0)</p></td><td><p>203,7</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Lucro líquido (A) | 100,0 | 141,5 | 409,1 | (76,5) | 274,9 |
+| Ativo total (B) | 100,0 | 111,7 | 120,0 | 119,6 | 134,9 |
+| Retorno sobre o investimento Total (A/B) (%) | 100,0 | 126,6 | 340,9 | (64,0) | 203,7 |
 
 O retorno sobre investimentos apresentou aumentos em quase todos os períodos: [CONFIDENCIAL] p.p. de P1 para P2, [CONFIDENCIAL] p.p. de P2 para P3 e [CONFIDENCIAL] de P4 para P5. Houve redução apenas de P3 para P4 da ordem de [CONFIDENCIAL] p.p. Por fim, analisando os extremos da série, de P1 a P5, o retorno sobre investimentos aumentou [CONFIDENCIAL] p.p.
 
@@ -801,7 +1093,10 @@ O índice de liquidez geral indica a capacidade de pagamento das obrigações de
 
 Capacidade de captar recursos ou investimentos
 
-<table><tr></tr><tr><td><p>----</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Índice de liquidez geral</p></td><td><p>100,0</p></td><td><p>89,9</p></td><td><p>81,0</p></td><td><p>76,7</p></td><td><p>85,4</p></td></tr><tr><td><p>Índice de liquidez corrente</p></td><td><p>100,0</p></td><td><p>109,3</p></td><td><p>103,5</p></td><td><p>124,2</p></td><td><p>107,5</p></td></tr></table>
+| ---- | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Índice de liquidez geral | 100,0 | 89,9 | 81,0 | 76,7 | 85,4 |
+| Índice de liquidez corrente | 100,0 | 109,3 | 103,5 | 124,2 | 107,5 |
 
 O índice de liquidez geral apresentou diminuições sucessivas: 10% de P1 para P2, 10% de P2 para P3 e 4,9% de P3 para P4. Já de P4 para P5, esse índice aumentou 11,7%. Ao se considerar todo o período de análise, de P1 para P5, esse indicador apresentou queda de 14%. O índice de liquidez corrente, por sua vez, oscilou ao longo do período: aumentou 9,7% de P1 para P2, diminuiu 5,7% de P2 para P3, cresceu 20,1% de P3 para P4 e recuou 13,4% de P4 para P5. Considerando os extremos da série, observou-se aumento de 7,6%.
 
@@ -891,7 +1186,18 @@ O preço de venda da indústria doméstica no mercado interno foi obtido pela ra
 
 Preço Médio CIF Internado e Subcotação (R$/t)
 
-<table><tr></tr><tr><td><p>Rubrica</p></td><td><p>Preço Unitário (R$/t)</p></td></tr><tr><td><p>(A) Preço FOB (A+B)</p></td><td><p>6.430,60</p></td></tr><tr><td><p>(B) Frete internacional</p></td><td><p>141,82</p></td></tr><tr><td><p>(C) Seguro internacional (0,11% * A)</p></td><td><p>7,07</p></td></tr><tr><td><p>(D) Preço CIF (A+B+C)</p></td><td><p>6.579,49</p></td></tr><tr><td><p>(E) Imposto de Importação (6% * D)</p></td><td><p>394,77</p></td></tr><tr><td><p>(F) AFRMM (25% * B)</p></td><td><p>35,46</p></td></tr><tr><td><p>(G) Despesas de Internação (2,68% *D)</p></td><td><p>176,33</p></td></tr><tr><td><p>(H) Preço CIF Internado (D+E+F+G)</p></td><td><p>7.186,05</p></td></tr><tr><td><p>(I) Preço da Indústria Doméstica</p></td><td><p>[CONFID.]</p></td></tr><tr><td><p>(J) Subcotação (H-I)</p></td><td><p>[CONFID.]</p></td></tr></table>
+| Rubrica | Preço Unitário (R$/t) |
+| --- | --- |
+| (A) Preço FOB (A+B) | 6.430,60 |
+| (B) Frete internacional | 141,82 |
+| (C) Seguro internacional (0,11% \* A) | 7,07 |
+| (D) Preço CIF (A+B+C) | 6.579,49 |
+| (E) Imposto de Importação (6% \* D) | 394,77 |
+| (F) AFRMM (25% \* B) | 35,46 |
+| (G) Despesas de Internação (2,68% \*D) | 176,33 |
+| (H) Preço CIF Internado (D+E+F+G) | 7.186,05 |
+| (I) Preço da Indústria Doméstica | [CONFID.] |
+| (J) Subcotação (H-I) | [CONFID.] |
 
 Da tabela acima, depreende-se que, na hipótese de a Rússia voltar a exportar magnésio metálico a preços semelhantes aos praticados para o seu maior destino de exportação, suas importações entrariam no Brasil com preços subcotados em relação ao preço da indústria doméstica.
 

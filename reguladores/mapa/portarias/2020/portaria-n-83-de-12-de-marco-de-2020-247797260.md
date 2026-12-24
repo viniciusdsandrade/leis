@@ -23,7 +23,16 @@ O SUPERINTENDENTE SUBSTITUTO FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO N
 
 EQUÍDEOS:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV-SP nº</p></td></tr><tr><td><p>1086 - SP</p></td><td><p>Ana Carolina Cyrino Fogaça</p></td><td><p>46.901</p></td></tr><tr><td><p>1087 - SP</p></td><td><p>Aretha de Barros Penha</p></td><td><p>38.502</p></td></tr><tr><td><p>1088 - SP</p></td><td><p>Caroline Keli Lopes Oliveira</p></td><td><p>27.418</p></td></tr><tr><td><p>1089 - SP</p></td><td><p>Clayton Oliveira Camargo</p></td><td><p>44.412</p></td></tr><tr><td><p>1090 - SP</p></td><td><p>Daniela Piva</p></td><td><p>47.677</p></td></tr><tr><td><p>1091 - SP</p></td><td><p>Henrique Fonseca de Moraes Junior</p></td><td><p>04.776</p></td></tr><tr><td><p>1092 - SP</p></td><td><p>Julia de Assis Arantes</p></td><td><p>36.112</p></td></tr><tr><td><p>1093 - SP</p></td><td><p>Pollyara Pamela Fragoso de Morais</p></td><td><p>39.848</p></td></tr></table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1086 - SP | Ana Carolina Cyrino Fogaça | 46.901 |
+| 1087 - SP | Aretha de Barros Penha | 38.502 |
+| 1088 - SP | Caroline Keli Lopes Oliveira | 27.418 |
+| 1089 - SP | Clayton Oliveira Camargo | 44.412 |
+| 1090 - SP | Daniela Piva | 47.677 |
+| 1091 - SP | Henrique Fonseca de Moraes Junior | 04.776 |
+| 1092 - SP | Julia de Assis Arantes | 36.112 |
+| 1093 - SP | Pollyara Pamela Fragoso de Morais | 39.848 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2020 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

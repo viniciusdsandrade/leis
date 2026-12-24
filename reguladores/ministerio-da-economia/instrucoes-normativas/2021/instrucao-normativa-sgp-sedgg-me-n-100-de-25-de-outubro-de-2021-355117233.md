@@ -133,11 +133,32 @@ Eu, \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, ma
 
 [ASSINATURA DO(A) REQUERENTE]
 
-## ANEXO II — <table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>FORMULÁRIO AFASTAMENTO PARA SERVIR EM ORGANISMO INTERNACIONAL</p>  			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+## ANEXO II —
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>1. IDENTIFICAÇÃO DO (A) REQUERENTE</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Nome / Nome Social:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>CPF:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Órgão/Entidade de Origem</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Matrícula/Matrícula SIAPE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Telefone:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>E-mail:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>2. DADOS DO AFASTAMENTO</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Organismo Internacional</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Cargo ocupado:</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Período do afastamento</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Data de início do afastamento</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+FORMULÁRIO AFASTAMENTO PARA SERVIR EM ORGANISMO INTERNACIONAL
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>3. REQUERIMENTO</p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p>4. CONTRIBUIÇÃO PARA O PLANO DE SEGURIDADE SOCIAL</p> 			</td> 		</tr> 		<tr> 			<td colspan="2" rowspan="1"> 			<p> </p>  			<p>( ) Opto por não recolher para o Regime de Previdência do Servidor Público, ciente de que não farei jus aos benefícios do referido regime.</p>  			<p>( ) Opto por recolher para o Regime de Previdência do Servidor Público, ciente de que farei jus aos benefícios do referido regime.</p>  			<p> </p>  			<p>_____________________________________</p>  			<p>NOME DO (A) REQUERENTE</p>  			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">1. IDENTIFICAÇÃO DO (A) REQUERENTE</td></tr>
+<tr><td>Nome / Nome Social:</td><td></td></tr>
+<tr><td>CPF:</td><td></td></tr>
+<tr><td>Órgão/Entidade de Origem</td><td></td></tr>
+<tr><td>Matrícula/Matrícula SIAPE</td><td></td></tr>
+<tr><td>Telefone:</td><td></td></tr>
+<tr><td>E-mail:</td><td></td></tr>
+<tr><td colspan="2">2. DADOS DO AFASTAMENTO</td></tr>
+<tr><td>Organismo Internacional</td><td></td></tr>
+<tr><td>Cargo ocupado:</td><td></td></tr>
+<tr><td>Período do afastamento</td><td></td></tr>
+<tr><td>Data de início do afastamento</td><td></td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td colspan="2">3. REQUERIMENTO</td></tr>
+<tr><td colspan="2">4. CONTRIBUIÇÃO PARA O PLANO DE SEGURIDADE SOCIAL</td></tr>
+<tr><td colspan="2">( ) Opto por não recolher para o Regime de Previdência do Servidor Público, ciente de que não farei jus aos benefícios do referido regime.<br>( ) Opto por recolher para o Regime de Previdência do Servidor Público, ciente de que farei jus aos benefícios do referido regime.<br>_____________________________________<br>NOME DO (A) REQUERENTE</td></tr>
+</table>
 
 ## ANEXO III — OFICIO Nº______
 

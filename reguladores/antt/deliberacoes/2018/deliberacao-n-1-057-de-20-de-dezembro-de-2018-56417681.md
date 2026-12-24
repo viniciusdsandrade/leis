@@ -51,4 +51,14 @@ TABELA DE TARIFAS
 
 Praças P1, P2, P3, P4 e P5
 
-<table><tr></tr><tr><td><p>Categoria de Veículo</p></td><td><p>Tipo de Veículo</p></td><td><p>Número de Eixos</p></td><td><p>Rodagem</p></td><td><p>Multiplicador da Tarifa</p></td><td><p>Valores a serem Praticados</p></td></tr><tr><td><p>1</p></td><td><p>Automóvel, caminhonete e furgão</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>1,00</p></td><td><p>6,50</p></td></tr><tr><td><p>2</p></td><td><p>Caminhão leve, ônibus, caminhão-trator e furgão</p></td><td><p>2</p></td><td><p>Dupla</p></td><td><p>2,00</p></td><td><p>13,00</p></td></tr><tr><td><p>3</p></td><td><p>Automóvel e caminhonete com semi-reboque</p></td><td><p>3</p></td><td><p>Simples</p></td><td><p>1,50</p></td><td><p>9,75</p></td></tr><tr><td><p>4</p></td><td><p>Caminhão, caminhão-trator, caminhão-trator com semi-reboque e ônibus</p></td><td><p>3</p></td><td><p>Dupla</p></td><td><p>3,00</p></td><td><p>19,50</p></td></tr><tr><td><p>5</p></td><td><p>Automóvel e caminhonete com reboque</p></td><td><p>4</p></td><td><p>Simples</p></td><td><p>2,00</p></td><td><p>13,00</p></td></tr><tr><td><p>6</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>4</p></td><td><p>Dupla</p></td><td><p>4,00</p></td><td><p>26,00</p></td></tr><tr><td><p>7</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>5</p></td><td><p>Dupla</p></td><td><p>5,00</p></td><td><p>32,50</p></td></tr><tr><td><p>8</p></td><td><p>Caminhão com reboque e caminhão-trator com semi-reboque</p></td><td><p>6</p></td><td><p>Dupla</p></td><td><p>6,00</p></td><td><p>39,00</p></td></tr><tr><td><p>9</p></td><td><p>Motocicletas, motonetas e bicicletas motorizadas</p></td><td><p>2</p></td><td><p>Simples</p></td><td><p>0,50</p></td><td><p>3,25</p></td></tr></table>
+| Categoria de Veículo | Tipo de Veículo | Número de Eixos | Rodagem | Multiplicador da Tarifa | Valores a serem Praticados |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Automóvel, caminhonete e furgão | 2 | Simples | 1,00 | 6,50 |
+| 2 | Caminhão leve, ônibus, caminhão-trator e furgão | 2 | Dupla | 2,00 | 13,00 |
+| 3 | Automóvel e caminhonete com semi-reboque | 3 | Simples | 1,50 | 9,75 |
+| 4 | Caminhão, caminhão-trator, caminhão-trator com semi-reboque e ônibus | 3 | Dupla | 3,00 | 19,50 |
+| 5 | Automóvel e caminhonete com reboque | 4 | Simples | 2,00 | 13,00 |
+| 6 | Caminhão com reboque e caminhão-trator com semi-reboque | 4 | Dupla | 4,00 | 26,00 |
+| 7 | Caminhão com reboque e caminhão-trator com semi-reboque | 5 | Dupla | 5,00 | 32,50 |
+| 8 | Caminhão com reboque e caminhão-trator com semi-reboque | 6 | Dupla | 6,00 | 39,00 |
+| 9 | Motocicletas, motonetas e bicicletas motorizadas | 2 | Simples | 0,50 | 3,25 |

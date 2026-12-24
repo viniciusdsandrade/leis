@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa Luxpryme Indústria e Comércio de Equipamentos Eletrônicos Eireli, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 15.427.001/0001-94, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Painel de sinalização de rota de fuga, a diodo emissor de luz ("LED"), baseado em técnica digital.</p></td><td><p>Autônoma; Permanente; 12/24.</p></td></tr><tr><td><p>Conversor estático CA/CC, baseado em técnica digital, próprio para equipamentos de iluminação de emergência</p></td><td><p>12Vcc; 24 Vcc; Painel Rebaixador.</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Painel de sinalização de rota de fuga, a diodo emissor de luz ("LED"), baseado em técnica digital. | Autônoma; Permanente; 12/24. |
+| Conversor estático CA/CC, baseado em técnica digital, próprio para equipamentos de iluminação de emergência | 12Vcc; 24 Vcc; Painel Rebaixador. |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

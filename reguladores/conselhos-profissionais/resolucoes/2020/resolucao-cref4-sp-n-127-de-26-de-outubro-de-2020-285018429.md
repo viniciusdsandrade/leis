@@ -39,7 +39,10 @@ CONSIDERANDO a deliberação pelo Plenário do Conselho Regional de Educação F
 
 **§ 1º** - O pagamento da anuidade a que se refere este artigo poderá ser efetuado nos seguintes prazos e condições:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamento à vista com desconto até 31/03/2021</p></td>      <td rowspan="1" colspan="1"><p>Pagamento à vista com desconto até 30/06/2021</p></td>      <td rowspan="1" colspan="1"><p>Pagamento em 06 parcelas, sem desconto, com início em julho de 2021</p></td>      <td rowspan="1" colspan="1"><p>Pagamento sem desconto, parcela única, de 01/07 a 30/12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desconto de 55 %</p></td>      <td rowspan="1" colspan="1"><p>Desc onto de 5 0%</p></td>      <td rowspan="1" colspan="1"><p>Sem desconto</p></td>      <td rowspan="1" colspan="1"><p>Sem desconto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 271,38</p></td>      <td rowspan="1" colspan="1"><p>R$ 301,53</p></td>      <td rowspan="1" colspan="1"><p>6x R$100,51</p></td>      <td rowspan="1" colspan="1"><p>R$ 603,07</p></td>     </tr>    </tbody>   </table>
+| Pagamento à vista com desconto até 31/03/2021 | Pagamento à vista com desconto até 30/06/2021 | Pagamento em 06 parcelas, sem desconto, com início em julho de 2021 | Pagamento sem desconto, parcela única, de 01/07 a 30/12 |
+| --- | --- | --- | --- |
+| Desconto de 55 % | Desc onto de 5 0% | Sem desconto | Sem desconto |
+| R$ 271,38 | R$ 301,53 | 6x R$100,51 | R$ 603,07 |
 
 I - até 31 de março de 2021, com 55% de desconto, totalizando o valor de R$ 271,38 (duzentos e setenta e um reais e trinta e oito centavos), em parcela única;
 
@@ -65,7 +68,10 @@ IV - em 06 (seis) parcelas mensais, iguais e sucessivas, sem juros e sem multa, 
 
 **§ 1º** À pessoa jurídica será concedido desconto de 70% do valor da anuidade para pagamentos nos meses de janeiro, fevereiro e março e 65% nos meses de abril, maio e junho além da possibilidade de parcelamento em 6 (seis) parcelas do valor sem desconto, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamento à vista com desconto de 70% até 31/03/2021</p></td>      <td rowspan="1" colspan="1"><p>Pagamento à vista com desconto de 65% entre 01/04/2021 até 30/06/2021</p></td>      <td rowspan="1" colspan="1"><p>Pagamento em 06 parcelas, sem desconto, com início em julho de 2021</p></td>      <td rowspan="1" colspan="1"><p>Pagamento sem desconto, parcela única, de 01/07 a 30/12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desconto de 70%</p></td>      <td rowspan="1" colspan="1"><p>Desconto de 65%</p></td>      <td rowspan="1" colspan="1"><p>Sem desconto</p></td>      <td rowspan="1" colspan="1"><p>Sem desconto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 447,12</p></td>      <td rowspan="1" colspan="1"><p>R$ 521,64</p></td>      <td rowspan="1" colspan="1"><p>06x R$ 248,40</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>     </tr>    </tbody>   </table>
+| Pagamento à vista com desconto de 70% até 31/03/2021 | Pagamento à vista com desconto de 65% entre 01/04/2021 até 30/06/2021 | Pagamento em 06 parcelas, sem desconto, com início em julho de 2021 | Pagamento sem desconto, parcela única, de 01/07 a 30/12 |
+| --- | --- | --- | --- |
+| Desconto de 70% | Desconto de 65% | Sem desconto | Sem desconto |
+| R$ 447,12 | R$ 521,64 | 06x R$ 248,40 | R$ 1.490,40 |
 
 **§ 2º** - O pagamento da anuidade da pessoa jurídica poderá ser efetuado com parcelamento sem desconto em até 6 (seis) parcelas mensais, iguais e sucessivas, sem juros e sem multa, com primeiro vencimento em 30 de julho de 2021.
 

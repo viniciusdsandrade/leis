@@ -33,7 +33,9 @@ REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇ
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Dez</p></td></tr><tr><td><p>53000 Ministério do Desenvolvimento Regional</p></td><td><p>1.000.000</p></td></tr></table>
+| ÓRGÃOS | Até Dez |
+| --- | --- |
+| 53000 Ministério do Desenvolvimento Regional | 1.000.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +47,11 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Dez</p></td></tr><tr><td><p>20000 Presidência da República</p></td><td><p>9.215</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>668.650</p></td></tr><tr><td><p>Total</p></td><td><p>677.865</p></td></tr></table>
+| ÓRGÃOS | Até Dez |
+| --- | --- |
+| 20000 Presidência da República | 9.215 |
+| 52000 Ministério da Defesa | 668.650 |
+| Total | 677.865 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -57,7 +63,9 @@ REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇ
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Dez</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>668.650</p></td></tr></table>
+| ÓRGÃOS | Até Dez |
+| --- | --- |
+| 52000 Ministério da Defesa | 668.650 |
 
 1\. Fontes: 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -69,7 +77,9 @@ REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇ
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Dez</p></td></tr><tr><td><p>20000 Presidência da República</p></td><td><p>9.215</p></td></tr></table>
+| ÓRGÃOS | Até Dez |
+| --- | --- |
+| 20000 Presidência da República | 9.215 |
 
 1\. Exclui emendas impositivas.
 
@@ -79,6 +89,8 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Dez</p></td></tr><tr><td><p>53000 Ministério do Desenvolvimento Regional</p></td><td><p>1.000.000</p></td></tr></table>
+| ÓRGÃOS | Até Dez |
+| --- | --- |
+| 53000 Ministério do Desenvolvimento Regional | 1.000.000 |
 
 1\. Exclui emendas impositivas.

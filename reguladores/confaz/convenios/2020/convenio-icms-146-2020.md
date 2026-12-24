@@ -35,7 +35,11 @@ CONVÊNIO
 
 MÁQUINAS E IMPLEMENTOS AGRÍCOLAS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM/SH</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>10.1</p> </td> <td> <p>Aparelho para projetar, dispersar ou pulverizar fungicidas, inseticidas e outros produtos para combate a pragas, de uso agrícola, manuais</p> </td> <td> <p>8424.41.00</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>10.2</p> </td> <td> <p>Outros aparelhos para projetar, dispersar ou pulverizar fungicidas, inseticidas e outros produtos para combate a pragas, de uso agrícola</p> </td> <td> <p>8424.49.00</p> </td> <td> <p> </p> <p> </p> </td> </tr><tr><td> <p>13.5</p> </td> <td> <p>Espalhadores de estrume e distribuidores de adubos (fertilizantes)</p> </td> <td> <p>8432.41.00 8432.42.00</p> </td> <td> <p> </p> <p> </p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NCM/SH |
+| --- | --- | --- |
+| 10.1 | Aparelho para projetar, dispersar ou pulverizar fungicidas, inseticidas e outros produtos para combate a pragas, de uso agrícola, manuais | 8424.41.00 |
+| 10.2 | Outros aparelhos para projetar, dispersar ou pulverizar fungicidas, inseticidas e outros produtos para combate a pragas, de uso agrícola | 8424.49.00 |
+| 13.5 | Espalhadores de estrume e distribuidores de adubos (fertilizantes) | 8432.41.00 8432.42.00 |
 
 ”.
 

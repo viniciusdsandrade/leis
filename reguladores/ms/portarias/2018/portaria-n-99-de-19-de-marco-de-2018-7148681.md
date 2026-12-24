@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.006493/2017-79</p></td><td><p>LISNEIDIS PUENTES VERANO</p></td><td><p>2601077</p></td><td><p>PE</p></td><td><p>PALMARES</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.006493/2017-79 | LISNEIDIS PUENTES VERANO | 2601077 | PE | PALMARES |

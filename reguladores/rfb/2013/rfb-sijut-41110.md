@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41110/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41110/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41110"
-sha256_texto: "78b7af05b5ee492b92a0f96cc140bbd44fecedff3829cdb5676767c084e8ae22"
+sha256_texto: "0ebf3d5617462b90f61d5353a520e6efb2edc38b1947568dc641c68c99b89f08"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 49, de 10 de abril de 2013
@@ -27,7 +27,12 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RECIFE, no uso das atribuiç�
 
 **Art. 2º.** Fica o benefício à redução, mencionado no artigo 1º, concedido apenas ao estabelecimento FILIAL, CNPJ nº 10.144.076/0002-14, localizado na Rodovia BR 408, km 55 - Engenho Diamante - Zona Rural de Nazaré da Mata (PE), limitando-se apenas aos produtos/quantidades a seguir descritos, conforme Laudo Constitutivo nº 0211/2012, ficando excluídas do benefício as demais atividades objetos da empresa em questão.
 
-<table>   <tr>    <td colspan="2">    <p>Produção de Aves abatidas </p>    </td>   </tr>   <tr>    <td>    <p>Capacidade Incentivada Anual </p>    </td>    <td>    <p>45.000 (toneladas/ano) </p>    </td>   </tr>   <tr>    <td>    <p>Prazo de Vigência do Benefício </p>    </td>    <td>    <p>10 anos </p>    </td>   </tr>   <tr>    <td>    <p>Período de Fruição </p>    </td>    <td>    <p>01/01/2012 a 31/12/2021 </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="2">Produção de Aves abatidas</td></tr>
+<tr><td>Capacidade Incentivada Anual</td><td>45.000 (toneladas/ano)</td></tr>
+<tr><td>Prazo de Vigência do Benefício</td><td>10 anos</td></tr>
+<tr><td>Período de Fruição</td><td>01/01/2012 a 31/12/2021</td></tr>
+</table>
 
 **Art. 3º.** Demais critérios e condições deverão obedecer aos estabelecidos no Laudo Constitutivo nº 0211/2012 e na Instrução Normativa SRF nº 267/2002.
 

@@ -25,7 +25,33 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 2ª REGIÃO FISCAL, no uso das
 
 ANEXO II da Portaria SRRF02 nº 234, de 08 de maio de 2020
 
-<table><tr></tr><tr><td><p>RELAÇÃO DE SERVIÇOS COM ATENDIMENTO EXCLUSIVAMENTE POR E-MAIL</p></td></tr><tr><td><p>Consultar, Inscrever, Alterar e Regularizar CPF</p></td></tr><tr><td><p>Inscrever, Alterar e Baixar inscrição no CNPJ</p></td></tr><tr><td><p>Alterar, Consultar e Cancelar matrícula CEI</p></td></tr><tr><td><p>Alterar e Consultar inscrição no CAEPF</p></td></tr><tr><td><p>Alterar e Consultar inscrição no CNO</p></td></tr><tr><td><p>Inscrever, Alterar, Cancelar e Consultar Cadastro de Imóvel Rural</p></td></tr><tr><td><p>Solicitar retificação de DARF e de GPS</p></td></tr><tr><td><p>Solicitar emissão de Certidão de Regularidade Fiscal (Certidão Negativa)</p></td></tr><tr><td><p>Solicitar regularização de obra de construção civil</p></td></tr><tr><td><p>Regularizar Débitos - Aviso de Cobrança</p></td></tr><tr><td><p>Malha Fiscal IRPF - Entregar Documentos</p></td></tr><tr><td><p>Orientação Fazendária e Previdenciária</p></td></tr><tr><td><p>Solicitar emissão de DARF e GPS</p></td></tr></table>
+RELAÇÃO DE SERVIÇOS COM ATENDIMENTO EXCLUSIVAMENTE POR E-MAIL
+
+Consultar, Inscrever, Alterar e Regularizar CPF
+
+Inscrever, Alterar e Baixar inscrição no CNPJ
+
+Alterar, Consultar e Cancelar matrícula CEI
+
+Alterar e Consultar inscrição no CAEPF
+
+Alterar e Consultar inscrição no CNO
+
+Inscrever, Alterar, Cancelar e Consultar Cadastro de Imóvel Rural
+
+Solicitar retificação de DARF e de GPS
+
+Solicitar emissão de Certidão de Regularidade Fiscal (Certidão Negativa)
+
+Solicitar regularização de obra de construção civil
+
+Regularizar Débitos - Aviso de Cobrança
+
+Malha Fiscal IRPF - Entregar Documentos
+
+Orientação Fazendária e Previdenciária
+
+Solicitar emissão de DARF e GPS
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -27,4 +27,6 @@ SANDRO MARTINS DOLGHI
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº do Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Desistência</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da Petição</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BOSTON SCIENTIFIC DO BRASIL LTDA - 01.513.946/0001-14</p></td>      <td rowspan="1" colspan="1"><p>25351.447955/2021-19</p></td>      <td rowspan="1" colspan="1"><p>4807929/22-4</p></td>      <td rowspan="1" colspan="1"><p>1664051/22-9</p></td>      <td rowspan="1" colspan="1"><p>80236 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências ou precauções</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº do Processo** | **Expediente do Pedido de Desistência** | **Expediente da Petição** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| BOSTON SCIENTIFIC DO BRASIL LTDA - 01.513.946/0001-14 | 25351.447955/2021-19 | 4807929/22-4 | 1664051/22-9 | 80236 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências ou precauções |

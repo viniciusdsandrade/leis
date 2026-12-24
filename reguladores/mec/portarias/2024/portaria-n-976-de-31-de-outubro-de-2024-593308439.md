@@ -21,7 +21,12 @@ O SECRETÁRIO EXECUTIVO DO MINISTÉRIO DA EDUCAÇÃO, no uso de suas atribuiçõ
 
 **Art. 1º** Destinar, para fins de reversão voluntária, a vaga de Técnico em Assuntos Educacionais, nível superior, com as seguintes especificações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Ceará</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantitativo de vagas para reversão voluntária</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código de vaga</p></td>      <td rowspan="1" colspan="1"><p>5007822</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Técnico em Assuntos Educacionais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Escolaridade</p></td>      <td rowspan="1" colspan="1"><p>Superior</p></td>     </tr>    </tbody>   </table>
+| Unidade | Universidade Federal do Ceará |
+| --- | --- |
+| Quantitativo de vagas para reversão voluntária | 1 |
+| Código de vaga | 5007822 |
+| Cargo | Técnico em Assuntos Educacionais |
+| Escolaridade | Superior |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

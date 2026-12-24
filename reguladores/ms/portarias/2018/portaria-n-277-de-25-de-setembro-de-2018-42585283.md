@@ -29,4 +29,6 @@ CLAUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.438117/2017-40</p></td><td><p>REGINA MARIA ALVES LINO CARVALHO</p></td><td><p>2700367</p></td><td><p>AL</p></td><td><p>VIÇOSA/AL</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.438117/2017-40 | REGINA MARIA ALVES LINO CARVALHO | 2700367 | AL | VIÇOSA/AL |

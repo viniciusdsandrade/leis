@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54019/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54019/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54019"
-sha256_texto: "9bab722b4488b7873cea9e81c7e04077e398562bd46f1f1e22ec8ac4874618d9"
+sha256_texto: "676ec92f61321feeb129b5a02a5da3f6e3f2a099886718155761faac966569af"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 128, de 10 de julho de 2014
@@ -27,7 +27,11 @@ Anular as inscrições, no Cadastro Nacional de Pessoa Jurídica (CNPJ), dos con
 
 A anulação das inscrições é motivada pela constatação de mais de um número de inscrição para a mesma pessoa jurídica (multiplicidade de inscrição), conforme previsto no inciso I do art. 33 da supracitada IN.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			Nº:   			</p>  		</td>  		<td>  			<p>CONTRIBUINTE:  			  			</p>  		</td>  		<td>  			<p>CNPJ:  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13069.720212/2013-97</p>  		</td>  		<td>  			<p>DE  			LUCA ADVOGADOS ASSOCIADOS</p>  		</td>  		<td>  			<p>03.064.044/0001-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13069.720085/2014-15</p>  		</td>  		<td>  			<p>D&amp;S  			BATERIAS AUTOMOTIVAS LTDA – ME</p>  		</td>  		<td>  			<p>19.518.179/0001-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13069.720212/2013-97</p>  		</td>  		<td>  			<p>FENIX  			ASSESSORIA EMPRESARIAL E COMERCIAL LTDA</p>  		</td>  		<td>  			<p>03.742.655/0001-23</p>  		</td>  	</tr>  </table>
+| PROCESSO Nº: | CONTRIBUINTE: | CNPJ: |
+| --- | --- | --- |
+| 13069.720212/2013-97 | DE LUCA ADVOGADOS ASSOCIADOS | 03.064.044/0001-73 |
+| 13069.720085/2014-15 | D&amp;S BATERIAS AUTOMOTIVAS LTDA – ME | 19.518.179/0001-00 |
+| 13069.720212/2013-97 | FENIX ASSESSORIA EMPRESARIAL E COMERCIAL LTDA | 03.742.655/0001-23 |
 
 Data de cancelamento: efeitos a partir da data de inscrição.
 

@@ -25,6 +25,10 @@ baixado_em: 2026-11-28
 
 **Nº 076 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p> </p> <p> </p> <p> Juvenal Chaves dos Santos</p> <p> </p> </td> <td> <p> </p> <p> </p> <p> 22.221.563/0001-42</p> </td> <td> <p>Rua Professora Stella Cochrane, 340 BL "C" apto 401</p> <p>Bairro: Itaperi</p> <p>Fortaleza - Ce</p> <p>CEP: 60.743-670</p> </td> </tr><tr><td> <p> </p> <p>Infor Print Soluções em Informática</p> </td> <td> <p> </p> <p>12.444.072/0001-07</p> </td> <td> <p>Rua- São Paulo, 1288 – CENTRO –</p> <p>JUAZEIRO DO NORTE - CE</p> <p>CEP: 63.050-262</p> </td> </tr><tr><td> <p> </p> <p> </p> <p>MJ COMERCIO E SERVIÇO DE INFORMÁTICA LTDA</p> <p> </p> </td> <td> <p> </p> <p> </p> <p>10.285.063/0001-95</p> </td> <td> <p>RUA DR. JOSE LOURENÇO, N1300,  JOAQUIM TÁVORA</p> <p>FORTALEZA-CE</p> <p>CEP: 60.115-282</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| Juvenal Chaves dos Santos | 22.221.563/0001-42 | Rua Professora Stella Cochrane, 340 BL "C" apto 401<br>Bairro: Itaperi<br>Fortaleza - Ce<br>CEP: 60.743-670 |
+| Infor Print Soluções em Informática | 12.444.072/0001-07 | Rua- São Paulo, 1288 – CENTRO –<br>JUAZEIRO DO NORTE - CE<br>CEP: 63.050-262 |
+| MJ COMERCIO E SERVIÇO DE INFORMÁTICA LTDA | 10.285.063/0001-95 | RUA DR. JOSE LOURENÇO, N1300, JOAQUIM TÁVORA<br>FORTALEZA-CE<br>CEP: 60.115-282 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

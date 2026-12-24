@@ -45,4 +45,9 @@ EDUARDO PAZUELLO
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DE EMENDAS PARLAMENTARES DESTINADOS AO ENFRENTAMENTO DA EMERGÊNCIA DE SAÚDE PÚBLICA DE IMPORTÂNCIA INTERNACIONAL DECORRENTE DO CORONAVÍRUS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>ENTIDADE</p></td><td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td><td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td><td rowspan="1" colspan="1"><p>VALOR POR PARLAMENTAR (R$)</p></td><td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td rowspan="1" colspan="1"><p>RN</p></td><td rowspan="1" colspan="1"><p>JOAO DIAS</p></td><td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE</p></td><td rowspan="1" colspan="1"><p>19000335052202000</p></td><td rowspan="1" colspan="1"><p>71210015</p></td><td rowspan="1" colspan="1"><p>329.413,00</p></td><td rowspan="1" colspan="1"><p>329.413,00</p></td><td rowspan="1" colspan="1"><p>10122501821C06517</p></td></tr><tr><td rowspan="1" colspan="3"><p>TOTAL</p></td><td rowspan="1" colspan="1"><p>1 PROPOSTAS</p></td><td rowspan="1" colspan="2"></td><td rowspan="1" colspan="1"><p>329.413,00</p></td><td rowspan="1" colspan="1"></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR PARLAMENTAR (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>RN</td><td>JOAO DIAS</td><td>FUNDO MUNICIPAL DE SAUDE</td><td>19000335052202000</td><td>71210015</td><td>329.413,00</td><td>329.413,00</td><td>10122501821C06517</td></tr>
+<tr><td colspan="3">TOTAL</td><td>1 PROPOSTAS</td><td colspan="2"></td><td>329.413,00</td><td></td></tr>
+</table>

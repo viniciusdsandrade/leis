@@ -57,4 +57,12 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>520870</p></td>      <td rowspan="1" colspan="1"><p>GOIÂNIA</p></td>      <td rowspan="1" colspan="1"><p>3024504</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>115298</p></td>      <td rowspan="1" colspan="1"><p>UAI</p></td>      <td rowspan="1" colspan="1"><p>82.28 - UA ADULTO</p></td>      <td rowspan="1" colspan="1"><p>360.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>GO Total</p></td>      <td rowspan="1" colspan="1"><p>360.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410640</p></td>      <td rowspan="1" colspan="1"><p>CORNÉLIO PROCÓPIO</p></td>      <td rowspan="1" colspan="1"><p>9395253</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>111599</p></td>      <td rowspan="1" colspan="1"><p>UAA</p></td>      <td rowspan="1" colspan="1"><p>82.29 - UA INFANTO JUVENIL</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>PR Total</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>R$ 660.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td><td>GESTÃO</td><td>Nº PROPOSTA SAIPS</td><td>TIPO</td><td>CÓDIGO E DESCRIÇÃO DO INCENTIVO</td><td>VALOR ANUAL</td></tr>
+<tr><td>GO</td><td>520870</td><td>GOIÂNIA</td><td>3024504</td><td>MUNICIPAL</td><td>115298</td><td>UAI</td><td>82.28 - UA ADULTO</td><td>360.000,00</td></tr>
+<tr><td colspan="8">GO Total</td><td>360.000,00</td></tr>
+<tr><td>PR</td><td>410640</td><td>CORNÉLIO PROCÓPIO</td><td>9395253</td><td>MUNICIPAL</td><td>111599</td><td>UAA</td><td>82.29 - UA INFANTO JUVENIL</td><td>300.000,00</td></tr>
+<tr><td colspan="8">PR Total</td><td>300.000,00</td></tr>
+<tr><td colspan="8">Total Geral</td><td>R$ 660.000,00</td></tr>
+</table>

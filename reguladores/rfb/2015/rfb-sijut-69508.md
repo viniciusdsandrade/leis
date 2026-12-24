@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69508/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69508/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69508"
-sha256_texto: "c50f5b6b96d3d89f718d8500df81d32de794fe9062b1dbcdad0f44e23b6238ae"
+sha256_texto: "c54fca4ed4384dbe011e72a7927f5c3ff8e6e2dbec1c2d2423128c836df3dd0d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 115, de 13 de novembro de 2015
@@ -27,7 +27,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 a
 
-<table>  						<col>  						<tr>  							<td>  								<p>Nome  								Empresarial: Algar Multimídia S/A</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>CNPJ:  								04.622.116/0001-13</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Nome  								do Projeto: Projeto Novas Fronteiras - Radial Goiânia</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Nº  								da Portaria de Autorização do Projeto: Portaria  								nº 2.407, de 3 de junho de 2015, do Departamento de  								Indústria, Ciência e Tecnologia do Ministério  								das Comunicações, publicada no DOU de 11 de  								junho de 2015, seção 1, pág. 35.</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Prazo  								Estimado do Projeto: 01/04/2015 a 30/12/2016.</p>  							</td>  						</tr>  					</table>
+Nome Empresarial: Algar Multimídia S/A
+
+CNPJ: 04.622.116/0001-13
+
+Nome do Projeto: Projeto Novas Fronteiras - Radial Goiânia
+
+Nº da Portaria de Autorização do Projeto: Portaria nº 2.407, de 3 de junho de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 11 de junho de 2015, seção 1, pág. 35.
+
+Prazo Estimado do Projeto: 01/04/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

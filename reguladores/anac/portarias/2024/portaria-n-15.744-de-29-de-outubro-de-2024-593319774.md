@@ -25,7 +25,11 @@ Considerando o que consta do processo nº 00065.045480/2024-69, resolve:
 
 **Art. 1º** Excluir o aeródromo de uso privativo e os helipontos de uso privativo abaixo do cadastro de aeródromos da ANAC, fechando-os ao tráfego aéreo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Denominação</p></td>      <td rowspan="1" colspan="1"><p>Código Identificador de Aeródromo - CIAD</p></td>      <td rowspan="1" colspan="1"><p>Município (UF)</p></td>      <td rowspan="1" colspan="1"><p>Ponto de referência do aeródromo (coordenadas geográficas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heliponto</p></td>      <td rowspan="1" colspan="1"><p>Mendes</p></td>      <td rowspan="1" colspan="1"><p>SP0544</p></td>      <td rowspan="1" colspan="1"><p>Santos (SP)</p></td>      <td rowspan="1" colspan="1"><p>23° 57' 35'' S / 046° 20' 08'' W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heliponto</p></td>      <td rowspan="1" colspan="1"><p>Edifício São Luís Gonzaga</p></td>      <td rowspan="1" colspan="1"><p>SP0351</p></td>      <td rowspan="1" colspan="1"><p>São Paulo (SP)</p></td>      <td rowspan="1" colspan="1"><p>23° 33' 24'' S / 046° 39' 40'' W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aeródromo</p></td>      <td rowspan="1" colspan="1"><p>Fazenda Santa Marina</p></td>      <td rowspan="1" colspan="1"><p>PA0123</p></td>      <td rowspan="1" colspan="1"><p>Santa Maria das Barreiras (PA)</p></td>      <td rowspan="1" colspan="1"><p>08° 52' 05'' S / 050° 28' 46'' W</p></td>     </tr>    </tbody>   </table>
+| Tipo | Denominação | Código Identificador de Aeródromo - CIAD | Município (UF) | Ponto de referência do aeródromo (coordenadas geográficas) |
+| --- | --- | --- | --- | --- |
+| Heliponto | Mendes | SP0544 | Santos (SP) | 23° 57' 35'' S / 046° 20' 08'' W |
+| Heliponto | Edifício São Luís Gonzaga | SP0351 | São Paulo (SP) | 23° 33' 24'' S / 046° 39' 40'' W |
+| Aeródromo | Fazenda Santa Marina | PA0123 | Santa Maria das Barreiras (PA) | 08° 52' 05'' S / 050° 28' 46'' W |
 
 **Art. 2º** Ficam revogadas:
 

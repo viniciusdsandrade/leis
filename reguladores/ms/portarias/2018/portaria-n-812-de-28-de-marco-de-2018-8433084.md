@@ -31,7 +31,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir relacionado, como Serviço de Referência para o Diagnóstico Mamário (SDM), Porte I, Código de Habilitação 17.20.
 
-<table><tr></tr><tr><td><p>ESTADO</p></td><td><p>MUNICIPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>PORTE POPULACIONAL</p></td></tr><tr><td><p>SP</p></td><td><p>Bauru</p></td><td><p>Maternidade Santa Isabel</p></td><td><p>2790580</p></td><td><p>150.000 a 299.999 habitantes</p></td></tr></table>
+| ESTADO | MUNICIPIO | ESTABELECIMENTO | CNES | PORTE POPULACIONAL |
+| --- | --- | --- | --- | --- |
+| SP | Bauru | Maternidade Santa Isabel | 2790580 | 150.000 a 299.999 habitantes |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 5.739,00 (cinco mil setecentos e trinta e nove reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de São Paulo.
 

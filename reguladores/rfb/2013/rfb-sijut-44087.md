@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44087/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44087/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44087"
-sha256_texto: "c248c82b12f9fa6642495282fa88b76f65220467a08f43584511d56f523c00aa"
+sha256_texto: "3fe6136f61957667f976ec405bc8122abe5d33a9822d5334fe3d02889da4a7bf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 218, de 19 de julho de 2013
@@ -25,6 +25,8 @@ JANAÍNA CAVALCANTI BEZERRA DE MELO, Chefe da Seção de Programação, Avaliaç
 
 1\. Autorizar o fornecimento de 30(trinta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidade </p>    </td>   </tr>   <tr>    <td>    <p>CHIVAS REGAL 25 YEARS</p>    </td>    <td>    <p>Caixas de 3 garrafas de 700 ml, 40 GL, idade 25 anos</p>    </td>    <td>    <p>30</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| CHIVAS REGAL 25 YEARS | Caixas de 3 garrafas de 700 ml, 40 GL, idade 25 anos | 30 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

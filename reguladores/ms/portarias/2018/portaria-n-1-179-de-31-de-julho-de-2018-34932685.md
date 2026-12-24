@@ -33,29 +33,65 @@ NÍVEL D: 24.29
 
 ALAGOAS
 
-<table><tr></tr><tr><td><p>I - denominação: SANTA CASA DE MISERICORDIA DE MACEIÓ.</p></td></tr><tr><td><p>II - CNPJ: 12.307.187/0001-50</p></td></tr><tr><td><p>III - CNES: 2007037</p></td></tr><tr><td><p>IV - endereço:Rua Barão de Maceió, nº 288 Bairro: Centro, Maceió/AL. CEP: 57020-360.</p></td></tr></table>
+I - denominação: SANTA CASA DE MISERICORDIA DE MACEIÓ.
+
+II - CNPJ: 12.307.187/0001-50
+
+III - CNES: 2007037
+
+IV - endereço:Rua Barão de Maceió, nº 288 Bairro: Centro, Maceió/AL. CEP: 57020-360.
 
 NÍVEL B: 24.27
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - denominação:HGF HOSPITAL GERAL DE FORTALEZA</p></td></tr><tr><td><p>II - CNPJ: 07.954.571/0014-29</p></td></tr><tr><td><p>III - CNES: 2497654</p></td></tr><tr><td><p>IV - endereço:Rua Avila Goulart, nº 900, Bairro: Papicu, Fortaleza/CE. CEP: 60150-160.</p></td></tr></table>
+I - denominação:HGF HOSPITAL GERAL DE FORTALEZA
+
+II - CNPJ: 07.954.571/0014-29
+
+III - CNES: 2497654
+
+IV - endereço:Rua Avila Goulart, nº 900, Bairro: Papicu, Fortaleza/CE. CEP: 60150-160.
 
 NÍVEL A: 24.26
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - denominação:INSTITUTO DE CARDIOLOGIA DO DISTRITO FEDERAL.</p></td></tr><tr><td><p>II - CNPJ: 92.898.550/0006-00</p></td></tr><tr><td><p>III - CNES: 3276678</p></td></tr><tr><td><p>IV - endereço:Estrada Parque Contorno do Bosque, S/N, Bairro: Cruzeiro Novo. Brasília - DF. CEP: 70673-623.</p></td></tr></table>
+I - denominação:INSTITUTO DE CARDIOLOGIA DO DISTRITO FEDERAL.
+
+II - CNPJ: 92.898.550/0006-00
+
+III - CNES: 3276678
+
+IV - endereço:Estrada Parque Contorno do Bosque, S/N, Bairro: Cruzeiro Novo. Brasília - DF. CEP: 70673-623.
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - denominação:HOSPITAL ANGELINA CARON</p></td></tr><tr><td><p>II - CNPJ: 07.088.017/0001-91</p></td></tr><tr><td><p>III - CNES: 0013633</p></td></tr><tr><td><p>IV - endereço:Rodovia do Caqui, nº 1150, Bairro: Aracatuba, Campina Grande do Sul/PR. CEP: 83430-000.</p></td></tr></table>
+I - denominação:HOSPITAL ANGELINA CARON
 
-<table><tr></tr><tr><td><p>I - denominação: HOSPITAL INFANTIL PEQUENO PRÍNCIPE.</p></td></tr><tr><td><p>II - CNPJ: 76.591.569/0001-30</p></td></tr><tr><td><p>III - CNES: 0015563</p></td></tr><tr><td><p>IV - endereço:Rua Desembargador Mota, 1070, Bairro: Água verde - Curitiba/PR - CEP: 80250-060.</p></td></tr></table>
+II - CNPJ: 07.088.017/0001-91
+
+III - CNES: 0013633
+
+IV - endereço:Rodovia do Caqui, nº 1150, Bairro: Aracatuba, Campina Grande do Sul/PR. CEP: 83430-000.
+
+I - denominação: HOSPITAL INFANTIL PEQUENO PRÍNCIPE.
+
+II - CNPJ: 76.591.569/0001-30
+
+III - CNES: 0015563
+
+IV - endereço:Rua Desembargador Mota, 1070, Bairro: Água verde - Curitiba/PR - CEP: 80250-060.
 
 NÍVEL D: 24.29
 
-<table><tr></tr><tr><td><p>I - denominação: HOSPITAL UNIVERSITARIO CAJURU.</p></td></tr><tr><td><p>II - CNPJ: 76.659.820/0002-32</p></td></tr><tr><td><p>III - CNES: 0015407</p></td></tr><tr><td><p>IV - endereço: Avenida São José, 300, Bairro: Cristo Rei - Curitiba/PR - CEP: 80050-350.</p></td></tr></table>
+I - denominação: HOSPITAL UNIVERSITARIO CAJURU.
+
+II - CNPJ: 76.659.820/0002-32
+
+III - CNES: 0015407
+
+IV - endereço: Avenida São José, 300, Bairro: Cristo Rei - Curitiba/PR - CEP: 80050-350.
 
 **Art. 2º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de dois anos a contar da data desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

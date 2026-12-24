@@ -85,7 +85,11 @@ O produto em tela contempla variações em razão do aço, diâmetro, espessura 
 
 Com relação ao processo produtivo, os tubos originários da China e da Coreia do Sul são fabricados pelos processos de solda por resistência elétrica (ERW) ou solda longitudinal por arco submerso (SAWL ou LSAW). Em razão do processo produtivo, há variação das matérias-primas e do material secundário. A escolha de um ou outro processo de fabricação leva em conta a produtividade da planta, o custo do aço (bobina ou chapa) e a preferência do cliente. Dessa forma, há, basicamente, três diferenças relevantes entre esses processos:
 
-<table><tr></tr><tr><td></td><td><p><em>ERW</em></p></td><td><p><em>SAWL</em></p></td></tr><tr><td><p>Matéria-prima</p></td><td><p>Bobina de aço</p></td><td><p>Chapa de aço</p></td></tr><tr><td><p>Processo de conformação</p></td><td><p>Sequência de rolos de conformação em processo contínuo</p></td><td><p>Conformação por prensa "<em>UOE</em>" ou "<em>JCOE</em>",</p></td></tr><tr><td><p>Processo de solda</p></td><td><p>Resistência Elétrica</p></td><td><p>Arco Submerso</p></td></tr></table>
+|  | *ERW* | *SAWL* |
+| --- | --- | --- |
+| Matéria-prima | Bobina de aço | Chapa de aço |
+| Processo de conformação | Sequência de rolos de conformação em processo contínuo | Conformação por prensa "*UOE*" ou "*JCOE*", |
+| Processo de solda | Resistência Elétrica | Arco Submerso |
 
 Especificamente sobre os processos de solda, a peticionária apontou que outras variações do processo podem ser encontradas na norma API 5L, versão 2012, porém tais processos seriam pouco usuais.
 
@@ -199,13 +203,40 @@ O produto similar é vendido para consumidores finais ou distribuidores.
 
 Os tubos objeto da petição usualmente se classificam nos códigos 7305.11.00, 7305.12.00 e 7306.19.00 da NCM, descritos a seguir:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>TEC (%)</p></td></tr><tr><td><p>7305</p></td><td><p>Outros tubos (por exemplo, soldados ou rebitados), de secção circular, de diâmetro exterior superior à 406,4 mm, de ferro ou aço.</p></td><td><p>14</p></td></tr><tr><td><p>7305.1</p></td><td><p>- Tubos do tipo utilizado em oleodutos ou gasodutos:</p></td></tr><tr><td><p>7305.11.00</p></td><td><p>Soldados longitudinalmente por arco imerso</p></td></tr><tr><td><p>7305.12.00</p></td><td><p>Outros, soldados longitudinalmente</p></td></tr><tr><td><p>7306</p></td><td><p>Outros tubos e perfis ocos (por exemplo: soldados, rebitados, agrafados ou com os bordos simplesmente aproximados), de ferro ou aço</p></td></tr><tr><td><p>7306.1</p></td><td><p>- Tubos do tipo utilizado em oleodutos ou gasodutos:</p></td></tr><tr><td><p>7306.19.00</p></td><td><p>- Outros</p></td></tr></table>
+| NCM | DESCRIÇÃO | TEC (%) |
+| --- | --- | --- |
+| 7305 | Outros tubos (por exemplo, soldados ou rebitados), de secção circular, de diâmetro exterior superior à 406,4 mm, de ferro ou aço. | 14 |
+| 7305.1 | - Tubos do tipo utilizado em oleodutos ou gasodutos: |  |
+| 7305.11.00 | Soldados longitudinalmente por arco imerso |  |
+| 7305.12.00 | Outros, soldados longitudinalmente |  |
+| 7306 | Outros tubos e perfis ocos (por exemplo: soldados, rebitados, agrafados ou com os bordos simplesmente aproximados), de ferro ou aço |  |
+| 7306.1 | - Tubos do tipo utilizado em oleodutos ou gasodutos: |  |
+| 7306.19.00 | - Outros |  |
 
 Deve-se ressaltar que há Acordos de Complementação Econômica (ACE), de Livre Comércio (ALC) e de Preferências Tarifárias (APTR) celebrados pelo Brasil, que reduzem a alíquota do Imposto de Importação incidente sobre o produto em tela. A tabela a seguir apresenta, por país, a preferência tarifária concedida e seu respectivo Acordo:
 
-<table><tr></tr><tr><td><p>Preferências Tarifárias às Importações brasileiras - NCM 7305.11.00, 7305.12.00</p></td></tr><tr><td><p>País</p></td><td><p>Base Legal</p></td><td><p>Preferência Tarifária</p></td></tr><tr><td><p>Argentina</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Bolívia</p></td><td><p>ACE36 - Mercosul - Bolívia</p></td><td><p>100%</p></td></tr><tr><td><p>Chile</p></td><td><p>ACE35 - Mercosul - Chile</p></td><td><p>100%</p></td></tr><tr><td><p>Colômbia</p></td><td><p>ACE59 - Mercosul - Colômbia</p></td><td><p>60%</p></td></tr><tr><td><p>Cuba</p></td><td><p>APTR04 - Cuba - Brasil</p></td><td><p>28%</p></td></tr><tr><td><p>Equador</p></td><td><p>ACE 59 - Mercosul - Equador</p></td><td><p>69%</p></td></tr><tr><td><p>Israel</p></td><td><p>ALC - Mercosul - Israel</p></td><td><p>90%</p></td></tr><tr><td><p>México</p></td><td><p>APTR04 - México - Brasil</p></td><td><p>20%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Peru</p></td><td><p>ACE 58 - Mercosul - Peru</p></td><td><p>100%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Venezuela</p></td><td><p>APTR04 - Venezuela - Brasil</p></td><td><p>28%</p></td></tr></table>
+| Preferências Tarifárias às Importações brasileiras - NCM 7305.11.00, 7305.12.00 |  |  |
+| --- | --- | --- |
+| País | Base Legal | Preferência Tarifária |
+| Argentina | ACE 18 - Mercosul | 100% |
+| Bolívia | ACE36 - Mercosul - Bolívia | 100% |
+| Chile | ACE35 - Mercosul - Chile | 100% |
+| Colômbia | ACE59 - Mercosul - Colômbia | 60% |
+| Cuba | APTR04 - Cuba - Brasil | 28% |
+| Equador | ACE 59 - Mercosul - Equador | 69% |
+| Israel | ALC - Mercosul - Israel | 90% |
+| México | APTR04 - México - Brasil | 20% |
+| Paraguai | ACE 18 - Mercosul | 100% |
+| Peru | ACE 58 - Mercosul - Peru | 100% |
+| Uruguai | ACE 18 - Mercosul | 100% |
+| Venezuela | APTR04 - Venezuela - Brasil | 28% |
 
-<table><tr></tr><tr><td><p>Preferências Tarifárias às Importações brasileiras - NCM 7306.19.00</p></td></tr><tr><td><p>País</p></td><td><p>Base Legal</p></td><td><p>Preferência Tarifária</p></td></tr><tr><td><p>Argentina</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE 18 - Mercosul</p></td><td><p>100%</p></td></tr></table>
+| Preferências Tarifárias às Importações brasileiras - NCM 7306.19.00 |  |  |
+| --- | --- | --- |
+| País | Base Legal | Preferência Tarifária |
+| Argentina | ACE 18 - Mercosul | 100% |
+| Paraguai | ACE 18 - Mercosul | 100% |
+| Uruguai | ACE 18 - Mercosul | 100% |
 
 2.4. Da similaridade
 
@@ -261,7 +292,9 @@ Inicialmente, apurou-se o montante dispendido com a principal matéria-prima uti
 
 Desta forma, para o valor normal construído obteve-se os seguintes valores:
 
-<table><tr></tr><tr><td><p>Valor Normal Construído</p></td><td><p>Coreia do Sul (US$/t)</p></td></tr><tr><td><p>Tubos de aço com costura</p></td><td><p>868,08</p></td></tr></table>
+| Valor Normal Construído | Coreia do Sul (US$/t) |
+| --- | --- |
+| Tubos de aço com costura | 868,08 |
 
 4.1.2. Do preço de exportação
 
@@ -269,7 +302,10 @@ Consoante alínea "c" do Art. 5.2 do Acordo Antidumping, incorporado ao ordename
 
 Para fins de apuração do preço de exportação dos tubos de aço carbono da Coreia do Sul para o Brasil, foram consideradas as respectivas exportações destinadas ao mercado brasileiro efetuadas no período de análise de indícios de dumping, ou seja, as exportações realizadas de julho de 2016 a junho de 2017. Os dados referentes aos preços de exportação foram apurados tendo por base os dados detalhados das importações brasileiras, disponibilizados pela RFB, na condição FOB, excluindo-se as importações de produtos identificados como não sendo o produto objeto da petição.
 
-<table><tr><td><p>Preço de Exportação</p></td></tr><tr><td><p>Valor FOB (US$)</p></td><td><p>Volume (t)</p></td><td><p>Preço de Exportação FOB (US$/t)</p></td></tr><tr><td><p>264.204,99</p></td><td><p>308,11</p></td><td><p>857,51</p></td></tr></table>
+| Preço de Exportação |  |  |
+| --- | --- | --- |
+| Valor FOB (US$) | Volume (t) | Preço de Exportação FOB (US$/t) |
+| 264.204,99 | 308,11 | 857,51 |
 
 Desse modo, dividindo-se o valor total FOB das importações do produto objeto da petição, no período de análise de indícios de dumping, pelo respectivo volume importado, em toneladas, apurou-se o preço de exportação de US$ 857,51/t (oitocentos e cinquenta e sete dólares estadunidenses e cinquenta e um centavos por tonelada), na condição FOB.
 
@@ -281,7 +317,10 @@ Cabe ressaltar que, para fins desta análise, considerou-se que a comparação, 
 
 Apresentam-se a seguir as margens de dumping absoluta e relativa apuradas para a Coreia do Sul.
 
-<table><tr></tr><tr><td><p>Margem de Dumping</p></td></tr><tr><td><p>Valor Normal</p><p>US$/t</p></td><td><p>Preço de Exportação</p><p>US$/t</p></td><td><p>Margem de Dumping Absoluta</p><p>US$/t</p></td><td><p>Margem de Dumping Relativa</p><p>(%)</p></td></tr><tr><td><p>868,08</p></td><td><p>857,51</p></td><td><p>10,57</p></td><td><p>1,2%</p></td></tr></table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal<br>US$/t | Preço de Exportação<br>US$/t | Margem de Dumping Absoluta<br>US$/t | Margem de Dumping Relativa<br>(%) |
+| 868,08 | 857,51 | 10,57 | 1,2% |
 
 4.2. Da China
 
@@ -289,7 +328,9 @@ Apresentam-se a seguir as margens de dumping absoluta e relativa apuradas para a
 
 Com relação ao valor normal da China, a metodologia empregada em sua construção foi descrita na seção 4.1.1, considerando como fonte de preços do aço a média de preços na China disponibilizada pela publicação Cru Monitor Steel, tendo sido obtidos os valores apresentados abaixo:
 
-<table><tr></tr><tr><td><p>Valor Normal Construído</p></td><td><p>China (US$/t)</p></td></tr><tr><td><p>Tubos de aço com costura</p></td><td><p>885,73</p></td></tr></table>
+| Valor Normal Construído | China (US$/t) |
+| --- | --- |
+| Tubos de aço com costura | 885,73 |
 
 4.2.2. Do preço de exportação
 
@@ -297,7 +338,10 @@ Consoante alínea "c" do Art. 5.2 do Acordo Antidumping, incorporado ao ordename
 
 Para fins de apuração do preço de exportação dos tubos de aço carbono da China para o Brasil, foram consideradas as respectivas exportações destinadas ao mercado brasileiro efetuadas no período de análise de indícios de dumping, ou seja, as exportações realizadas de julho de 2016 a junho de 2017. Os dados referentes aos preços de exportação foram apurados tendo por base os dados detalhados das importações brasileiras, disponibilizados pela RFB, na condição FOB, excluindo-se as importações de produtos identificados como não sendo o produto objeto da petição.
 
-<table><tr></tr><tr><td><p>Preço de Exportação</p></td></tr><tr><td><p>Valor FOB (US$)</p></td><td><p>Volume (t)</p></td><td><p>Preço de Exportação FOB (US$/t)</p></td></tr><tr><td><p>1.155.981,33</p></td><td><p>1.813,22</p></td><td><p>637,53</p></td></tr></table>
+| Preço de Exportação |  |  |
+| --- | --- | --- |
+| Valor FOB (US$) | Volume (t) | Preço de Exportação FOB (US$/t) |
+| 1.155.981,33 | 1.813,22 | 637,53 |
 
 Desse modo, dividindo-se o valor total FOB das importações do produto objeto da petição, no período de análise de indícios de dumping, pelo respectivo volume importado, em toneladas, apurou-se o preço de exportação de US$ 637,53/t (seiscentos e trinta e sete dólares estadunidenses e cinquenta e três centavos por tonelada), na condição FOB.
 
@@ -309,7 +353,10 @@ Cabe ressaltar que, para fins desta análise, considerou-se que a comparação, 
 
 Apresentam-se a seguir as margens de dumping absoluta e relativa apuradas para a China.
 
-<table><tr></tr><tr><td><p>Margem de Dumping</p></td></tr><tr><td><p>Valor Normal</p><p>US$/t</p></td><td><p>Preço de Exportação</p><p>US$/t</p></td><td><p>Margem de Dumping Absoluta</p><p>US$/t</p></td><td><p>Margem de Dumping Relativa</p><p>(%)</p></td></tr><tr><td><p>885,73</p></td><td><p>637,53</p></td><td><p>248,20</p></td><td><p>38,9%</p></td></tr></table>
+| Margem de Dumping |  |  |  |
+| --- | --- | --- | --- |
+| Valor Normal<br>US$/t | Preço de Exportação<br>US$/t | Margem de Dumping Absoluta<br>US$/t | Margem de Dumping Relativa<br>(%) |
+| 885,73 | 637,53 | 248,20 | 38,9% |
 
 4.3. Da conclusão sobre os indícios de dumping
 
@@ -357,7 +404,18 @@ vi. outras peças como joelhos, caixas, argolas etc.
 
 A tabela seguinte apresenta os volumes de importações totais de tubos de aço carbono no período de análise de indícios de dano à indústria doméstica:
 
-<table><tr></tr><tr><td><p>Importações totais (t)</p></td></tr><tr><td><p>Origem</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China</p></td><td><p>100</p></td><td><p>199,1</p></td><td><p>122,6</p></td><td><p>68,2</p></td><td><p>.56,1</p></td></tr><tr><td><p>Total (objeto petição)</p></td><td><p>100</p></td><td><p>199,1</p></td><td><p>122,6</p></td><td><p>68,2</p></td><td><p>156,1</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100</p></td><td><p>97,8</p></td><td><p>182,0</p></td><td><p>66,9</p></td><td><p>18,3</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100</p></td><td><p>86,3</p></td><td><p>2,6</p></td><td><p>0,0</p></td><td><p>-</p></td></tr><tr><td><p>Estados Unidos da América</p></td><td><p>100</p></td><td><p>350,6</p></td><td><p>16,9</p></td><td><p>-</p></td><td><p>3,4</p></td></tr><tr><td><p>Japão</p></td><td><p>100</p></td><td><p>-</p></td><td><p>52,4</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Demais Origens</p></td><td><p>100</p></td><td><p>89,1</p></td><td><p>122,4</p></td><td><p>248,6</p></td><td><p>60,9</p></td></tr><tr><td><p>Total (exceto obj. petição)</p></td><td><p>100</p></td><td><p>94,9</p></td><td><p>81,0</p></td><td><p>32,6</p></td><td><p>8,9</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100</p></td><td><p>118,5</p></td><td><p>90,4</p></td><td><p>40,7</p></td><td><p>42,2</p></td></tr></table>
+| Importações totais (t) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Origem | P1 | P2 | P3 | P4 | P5 |
+| China | 100 | 199,1 | 122,6 | 68,2 | .56,1 |
+| Total (objeto petição) | 100 | 199,1 | 122,6 | 68,2 | 156,1 |
+| Coreia do Sul | 100 | 97,8 | 182,0 | 66,9 | 18,3 |
+| Alemanha | 100 | 86,3 | 2,6 | 0,0 | - |
+| Estados Unidos da América | 100 | 350,6 | 16,9 | - | 3,4 |
+| Japão | 100 | - | 52,4 | - | - |
+| Demais Origens | 100 | 89,1 | 122,4 | 248,6 | 60,9 |
+| Total (exceto obj. petição) | 100 | 94,9 | 81,0 | 32,6 | 8,9 |
+| Total Geral | 100 | 118,5 | 90,4 | 40,7 | 42,2 |
 
 O volume das importações brasileiras de tubos de aço carbono da China aumentou 99,1% em P2, reduziu 38,4% em P3 e 44,4% em P4 e voltou a aumentar 128,9% em P5, sempre em relação ao período anterior. Quando considerado todo o período de investigação (P1 - P5), observou-se incremento de 56,1%.
 
@@ -373,7 +431,18 @@ Visando a tornar a análise do valor das importações mais uniforme, consideran
 
 As tabelas a seguir apresentam a evolução do valor e do preço CIF das importações totais de tubos de aço carbono no período de análise de indícios de dano à indústria doméstica. Tanto o valor total quanto os preços praticados na condição FOB encontram-se disponíveis no Anexo I deste documento.
 
-<table><tr></tr><tr><td><p>Valor das importações totais (em número índice)</p></td></tr><tr><td><p>Origem</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China</p></td><td><p>100</p></td><td><p>174,5</p></td><td><p>81,5</p></td><td><p>34,2</p></td><td><p>101,2</p></td></tr><tr><td><p>Total (objeto petição)</p></td><td><p>100</p></td><td><p>174,5</p></td><td><p>81,5</p></td><td><p>34,2</p></td><td><p>101,2</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100</p></td><td><p>87,4</p></td><td><p>206,1</p></td><td><p>61,5</p></td><td><p>14,3</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100</p></td><td><p>140,3</p></td><td><p>3,7</p></td><td><p>0,0</p></td><td><p>-</p></td></tr><tr><td><p>Estados Unidos da América</p></td><td><p>100</p></td><td><p>172,2</p></td><td><p>21,4</p></td><td><p>-</p></td><td><p>13,1</p></td></tr><tr><td><p>Japão</p></td><td><p>100</p></td><td><p>-</p></td><td><p>64,1</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Demais Origens</p></td><td><p>100</p></td><td><p>104,6</p></td><td><p>108,4</p></td><td><p>232,4</p></td><td><p>58,6</p></td></tr><tr><td><p>Total (exceto obj. petição)</p></td><td><p>100</p></td><td><p>122,4</p></td><td><p>72,2</p></td><td><p>25,1</p></td><td><p>6,2</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100</p></td><td><p>131,6</p></td><td><p>73,9</p></td><td><p>26,7</p></td><td><p>23,0</p></td></tr></table>
+| Valor das importações totais (em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Origem | P1 | P2 | P3 | P4 | P5 |
+| China | 100 | 174,5 | 81,5 | 34,2 | 101,2 |
+| Total (objeto petição) | 100 | 174,5 | 81,5 | 34,2 | 101,2 |
+| Coreia do Sul | 100 | 87,4 | 206,1 | 61,5 | 14,3 |
+| Alemanha | 100 | 140,3 | 3,7 | 0,0 | - |
+| Estados Unidos da América | 100 | 172,2 | 21,4 | - | 13,1 |
+| Japão | 100 | - | 64,1 | - | - |
+| Demais Origens | 100 | 104,6 | 108,4 | 232,4 | 58,6 |
+| Total (exceto obj. petição) | 100 | 122,4 | 72,2 | 25,1 | 6,2 |
+| Total Geral | 100 | 131,6 | 73,9 | 26,7 | 23,0 |
 
 Verificou-se o seguinte comportamento dos valores importados da origem objeto da petição: aumento de 74,5% de P1 para P2, reduções de 53,3% de P2 para P3 e 58% de P3 para P4 e incremento de 195,7% de P4 para P5. Quando considerado todo o período investigado, de P1 a P5, verificou-se incremento de 1,2%.
 
@@ -381,7 +450,18 @@ Quando analisadas as importações das demais origens, foi registrado aumento de
 
 O valor total das importações brasileiras, comparativamente ao período anterior, cresceu 31,6% em P2 e diminuiu 43,9%, 63,8% e 14,1% em P3, P4 e P5, sempre em relação ao período anterior. Se comparados P1 e P5, houve queda de 77% no valor total dessas importações.
 
-<table><tr></tr><tr><td><p>Preço das importações totais (US$ CIF/t)</p></td></tr><tr><td><p>Origem</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>87,7</p></td><td><p>66,4</p></td><td><p>50,2</p></td><td><p>64,9</p></td></tr><tr><td><p>Total (objeto petição)</p></td><td><p>100,0</p></td><td><p>87,7</p></td><td><p>66,4</p></td><td><p>50,2</p></td><td><p>64,9</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100,0</p></td><td><p>89,3</p></td><td><p>113,2</p></td><td><p>91,8</p></td><td><p>78,1</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>162,5</p></td><td><p>143,7</p></td><td><p>1.348,1</p></td><td><p>-</p></td></tr><tr><td><p>Estados Unidos da América</p></td><td><p>100,0</p></td><td><p>49,1</p></td><td><p>127,2</p></td><td><p>-</p></td><td><p>379,8</p></td></tr><tr><td><p>Japão</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>122,4</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Demais Origens</p></td><td><p>100,0</p></td><td><p>117,4</p></td><td><p>88,5</p></td><td><p>93,4</p></td><td><p>96,1</p></td></tr><tr><td><p>Total (exceto obj. petição)</p></td><td><p>100,0</p></td><td><p>129,0</p></td><td><p>89,2</p></td><td><p>77,0</p></td><td><p>70,0</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>111,1</p></td><td><p>81,7</p></td><td><p>65,7</p></td><td><p>54,5</p></td></tr></table>
+| Preço das importações totais (US$ CIF/t) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Origem | P1 | P2 | P3 | P4 | P5 |
+| China | 100,0 | 87,7 | 66,4 | 50,2 | 64,9 |
+| Total (objeto petição) | 100,0 | 87,7 | 66,4 | 50,2 | 64,9 |
+| Coreia do Sul | 100,0 | 89,3 | 113,2 | 91,8 | 78,1 |
+| Alemanha | 100,0 | 162,5 | 143,7 | 1.348,1 | - |
+| Estados Unidos da América | 100,0 | 49,1 | 127,2 | - | 379,8 |
+| Japão | 100,0 | - | 122,4 | - | - |
+| Demais Origens | 100,0 | 117,4 | 88,5 | 93,4 | 96,1 |
+| Total (exceto obj. petição) | 100,0 | 129,0 | 89,2 | 77,0 | 70,0 |
+| Total Geral | 100,0 | 111,1 | 81,7 | 65,7 | 54,5 |
 
 Observou-se que o preço CIF médio por tonelada ponderado das importações brasileiras de tubo de aço carbono da origem objeto da petição apresentou reduções de 12,3% de P1 para P2, de 24,2% de P2 para P3, de 24,4% de P3 para P4, crescendo 29,2% de P4 para P5. De P1 para P5, o preço de tais importações acumulou queda de 35,1%.
 
@@ -399,7 +479,14 @@ Para dimensionar o mercado brasileiro de tubos de aço carbono, foram considerad
 
 Ressalta-se que os dados referentes as vendas do outro produtor nacional foram recebidos e juntados aos autos do processo. Entretanto, dado o caráter confidencial da petição de início de investigação, não houve na solicitação de informações a menção expressa a existência de petição e do processo de defesa comercial, logo, não foi possível apresentação dos dados do outro produtor nacional e do mercado brasileiro de maneira restrita:
 
-<table><tr></tr><tr><td><p>Mercado Brasileiro (t)</p></td></tr><tr><td><p>Período</p></td><td><p>Vendas indústria doméstica</p></td><td><p>Vendas Outro Produtor Nacional</p></td><td><p>Importações origem investigada</p></td><td><p>Importações outras origens</p></td><td><p>Mercado brasileiro</p></td></tr><tr><td><p>P1</p></td><td><p>100</p></td><td><p>[CONF.]</p></td><td><p>100</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>74,5</p></td><td><p>[CONF.]</p></td><td><p>199,1</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>23,5</p></td><td><p>[CONF.]</p></td><td><p>122,6</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>17,8</p></td><td><p>[CONF.]</p></td><td><p>68,2</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>16,1</p></td><td><p>[CONF.]</p></td><td><p>156,1</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Mercado Brasileiro (t) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Período | Vendas indústria doméstica | Vendas Outro Produtor Nacional | Importações origem investigada | Importações outras origens | Mercado brasileiro |
+| P1 | 100 | [CONF.] | 100 | [CONF.] | [CONF.] |
+| P2 | 74,5 | [CONF.] | 199,1 | [CONF.] | [CONF.] |
+| P3 | 23,5 | [CONF.] | 122,6 | [CONF.] | [CONF.] |
+| P4 | 17,8 | [CONF.] | 68,2 | [CONF.] | [CONF.] |
+| P5 | 16,1 | [CONF.] | 156,1 | [CONF.] | [CONF.] |
 
 Verificou-se que o mercado brasileiro apresentou contração em todos os períodos da análise de indícios de dano.
 
@@ -409,7 +496,14 @@ Verificou-se que o mercado brasileiro apresentou contração em todos os períod
 
 A tabela a seguir apresenta a participação das importações no mercado brasileiro de tubos de aço carbono.
 
-<table><tr></tr><tr><td><p>Participação no mercado brasileiro</p></td></tr><tr><td><p>Período</p></td><td><p>Mercado brasileiro (t) (A)</p></td><td><p>Importações origem investigada (t) (B)</p></td><td><p>Participação no mercado brasileiro (%) (B/A)</p></td><td><p>Importações outras</p><p>origens (t)</p><p>(C)</p></td><td><p>Participação no mercado brasileiro (%) (C/A)</p></td></tr><tr><td><p>P1</p></td><td><p>[CONF.]</p></td><td><p>100</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>[CONF.]</p></td><td><p>199,1</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>[CONF.]</p></td><td><p>122,6</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>[CONF.]</p></td><td><p>68,2</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>[CONF.]</p></td><td><p>156,1</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td><td><p>[CONF.]</p></td></tr></table>
+| Participação no mercado brasileiro |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Período | Mercado brasileiro (t) (A) | Importações origem investigada (t) (B) | Participação no mercado brasileiro (%) (B/A) | Importações outras<br>origens (t)<br>(C) | Participação no mercado brasileiro (%) (C/A) |
+| P1 | [CONF.] | 100 | [CONF.] | [CONF.] | [CONF.] |
+| P2 | [CONF.] | 199,1 | [CONF.] | [CONF.] | [CONF.] |
+| P3 | [CONF.] | 122,6 | [CONF.] | [CONF.] | [CONF.] |
+| P4 | [CONF.] | 68,2 | [CONF.] | [CONF.] | [CONF.] |
+| P5 | [CONF.] | 156,1 | [CONF.] | [CONF.] | [CONF.] |
 
 Observou-se que a participação das importações da origens investigadas no mercado brasileiro apresentou aumentos de de P1 para P2 e de P2 para P3, teve queda de de P3 para P4 e apresentou novo incremento de P4 para P5. Considerando todo o período (de P1 para P5), a participação de tais importações aumentou atingindo seu zênite em P5.
 
@@ -419,7 +513,14 @@ No que se refere às outras origens, houve aumento na participação no mercado 
 
 A tabela a seguir apresenta a relação entre as importações de tubos de aço carbono das origens investigadas e a produção nacional do produto similar apresentada pela peticionária e pelo outro produtor nacional, relembrando que conforme apontando anteriormente neste documento, as vendas do outro produtor foram consideradas como equivalentes a sua produção.
 
-<table><tr></tr><tr><td><p>Importações da origem investigada e produção nacional</p></td></tr><tr><td></td><td><p>Produção nacional (t)</p><p>(A)</p></td><td><p>Importações da origem investigada (t)</p><p>(B)</p></td><td><p>[(B)/(A)] (%)</p></td></tr><tr><td><p>P1</p></td><td><p>[CONF.]</p></td><td><p>100</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>[CONF.]</p></td><td><p>199,1</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>[CONF.]</p></td><td><p>122,6</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>[CONF.]</p></td><td><p>68,2</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>[CONF.]</p></td><td><p>156,1</p></td><td><p>[CONF.]</p></td></tr></table>
+| Importações da origem investigada e produção nacional |  |  |  |
+| --- | --- | --- | --- |
+|  | Produção nacional (t)<br>(A) | Importações da origem investigada (t)<br>(B) | [(B)/(A)] (%) |
+| P1 | [CONF.] | 100 | [CONF.] |
+| P2 | [CONF.] | 199,1 | [CONF.] |
+| P3 | [CONF.] | 122,6 | [CONF.] |
+| P4 | [CONF.] | 68,2 | [CONF.] |
+| P5 | [CONF.] | 156,1 | [CONF.] |
 
 Observou-se que a relação entre as importações da origens investigadas e a produção de tubos de aço carbono apresentou aumentos em P2 e em P3, respectivamente, sempre em relação ao período anterior. De P3 para P4, apresentou queda, seguido por incremento de P4 para P5. Ao considerar-se todo o período, essa relação apresentou crescimento.
 
@@ -455,7 +556,14 @@ Destaque-se que os indicadores econômico-financeiros apresentados neste documen
 
 A tabela a seguir apresenta as vendas da indústria doméstica de tubos de aço carbono, destinadas ao mercado interno e ao mercado externo, conforme informadas pela peticionária. As vendas apresentadas estão líquidas de devoluções.
 
-<table><tr></tr><tr><td><p>Vendas da indústria doméstica (em números índices)</p></td></tr><tr><td></td><td><p>Vendas totais</p></td><td><p>Vendas no mercado interno</p></td><td><p>Participação no total</p></td><td><p>Vendas no mercado externo</p></td><td><p>Participação no total</p></td></tr><tr><td><p>P1</p></td><td><p>100,00</p></td><td><p>100</p></td><td><p>100</p></td><td><p>100</p></td><td><p>100</p></td></tr><tr><td><p>P2</p></td><td><p>86,4</p></td><td><p>74,5</p></td><td><p>86,2</p></td><td><p>517,2</p></td><td><p>596,3</p></td></tr><tr><td><p>P3</p></td><td><p>23,5</p></td><td><p>23,5</p></td><td><p>99,9</p></td><td><p>24,8</p></td><td><p>103,7</p></td></tr><tr><td><p>P4</p></td><td><p>18,6</p></td><td><p>17,8</p></td><td><p>95,7</p></td><td><p>48,2</p></td><td><p>255,6</p></td></tr><tr><td><p>P5</p></td><td><p>16,1</p></td><td><p>16,1</p></td><td><p>100,4</p></td><td><p>13,5</p></td><td><p>85,2</p></td></tr></table>
+| Vendas da indústria doméstica (em números índices) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Vendas totais | Vendas no mercado interno | Participação no total | Vendas no mercado externo | Participação no total |
+| P1 | 100,00 | 100 | 100 | 100 | 100 |
+| P2 | 86,4 | 74,5 | 86,2 | 517,2 | 596,3 |
+| P3 | 23,5 | 23,5 | 99,9 | 24,8 | 103,7 |
+| P4 | 18,6 | 17,8 | 95,7 | 48,2 | 255,6 |
+| P5 | 16,1 | 16,1 | 100,4 | 13,5 | 85,2 |
 
 Observou-se que o volume de vendas destinado ao mercado interno apresentou queda em todos os períodos de análise, nos seguintes percentuais: 25,5% em P2, 68,4% em P3, 24,2% em P4 e 9,5% em P5, sempre em relação ao período imediatamente anterior. Ao se considerar todo o período de investigação (P1 a P5), o volume de vendas da indústria doméstica para o mercado interno apresentou contração de 83,9%.
 
@@ -467,7 +575,14 @@ As vendas totais da indústria doméstica acompanharam a evolução das vendas n
 
 A tabela a seguir apresenta a participação de mercado das vendas da indústria doméstica destinadas ao mercado brasileiro.
 
-<table><tr></tr><tr><td><p>Participação das vendas da indústria doméstica no mercado brasileiro (em número índice)</p></td></tr><tr><td></td><td><p>Mercado brasileiro</p></td><td><p>Vendas peticionária</p></td><td><p>Participação</p></td></tr><tr><td><p>P1</p></td><td><p>[CONF.]</p></td><td><p>100</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>[CONF.]</p></td><td><p>74,46</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>[CONF.]</p></td><td><p>23,53</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>[CONF.]</p></td><td><p>17,83</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>[CONF.]</p></td><td><p>16,15</p></td><td><p>[CONF.]</p></td></tr></table>
+| Participação das vendas da indústria doméstica no mercado brasileiro (em número índice) |  |  |  |
+| --- | --- | --- | --- |
+|  | Mercado brasileiro | Vendas peticionária | Participação |
+| P1 | [CONF.] | 100 | [CONF.] |
+| P2 | [CONF.] | 74,46 | [CONF.] |
+| P3 | [CONF.] | 23,53 | [CONF.] |
+| P4 | [CONF.] | 17,83 | [CONF.] |
+| P5 | [CONF.] | 16,15 | [CONF.] |
 
 A participação das vendas da indústria doméstica no mercado brasileiro de tubos de aço carbono caiu de P1 para P2 e de P2 para P3, crescendo de P3 para P4 e de P4 para P5. Tomando-se todo o período de investigação (de P1 para P5), verificou-se queda na participação das vendas da indústria doméstica no mercado brasileiro.
 
@@ -479,13 +594,20 @@ Para se obter a capacidade instalada, a peticionária utilizou os parâmetros de
 
 A produtividade em t/h foi multiplicada pelas horas possíveis (6.240,54 horas), obtendo-se a capacidade nominal, calculada por meio da seguinte fórmula:
 
-<table><tr></tr><tr><td><p>(365 dias - 12 feriados anuais) / 7 dias na semana * 5,5 dias trabalhados por semana * 22,5 h trabalhadas por dia.</p></td></tr></table>
+(365 dias - 12 feriados anuais) / 7 dias na semana \* 5,5 dias trabalhados por semana \* 22,5 h trabalhadas por dia.
 
 Para cálculo da capacidade efetiva foram computadas as paradas programadas considerando 15% de perdas, encontrando as horas disponíveis, totalizando 5.304,46 horas. Além das paradas programadas, foi considerado o grau de utilização disponível standard (UD) das plantas, que retrata históricos de produtividade de cada planta.
 
 Dessa forma, para obtenção da capacidade efetiva, multiplicou-se a produtividade pelas horas disponíveis e posteriormente pela UD histórica de cada planta. Cabe ressaltar que a capacidade instalada é compartilhada com a produção de produtos outros que não o produto similar.
 
-<table><tr></tr><tr><td><p>Capacidade instalada, produção e grau de ocupação</p></td></tr><tr><td></td><td><p>Capacidade instalada efetiva</p><p>(t)</p></td><td><p>Produção Produto Similar</p><p>(t)</p></td><td><p>Produção Outros Produtos</p><p>(t)</p></td><td><p>Grau de ocupação</p><p>(%)</p></td></tr><tr><td><p>P1</p></td><td><p>100</p></td><td><p>100</p></td><td><p>100</p></td><td><p>100</p></td></tr><tr><td><p>P2</p></td><td><p>100</p></td><td><p>72,4</p></td><td><p>21,9</p></td><td><p>27,8</p></td></tr><tr><td><p>P3</p></td><td><p>100</p></td><td><p>20,5</p></td><td><p>43,0</p></td><td><p>40,4</p></td></tr><tr><td><p>P4</p></td><td><p>100</p></td><td><p>18,2</p></td><td><p>33,4</p></td><td><p>31,5</p></td></tr><tr><td><p>P5</p></td><td><p>100</p></td><td><p>24,5</p></td><td><p>19,6</p></td><td><p>20,2</p></td></tr></table>
+| Capacidade instalada, produção e grau de ocupação |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Capacidade instalada efetiva<br>(t) | Produção Produto Similar<br>(t) | Produção Outros Produtos<br>(t) | Grau de ocupação<br>(%) |
+| P1 | 100 | 100 | 100 | 100 |
+| P2 | 100 | 72,4 | 21,9 | 27,8 |
+| P3 | 100 | 20,5 | 43,0 | 40,4 |
+| P4 | 100 | 18,2 | 33,4 | 31,5 |
+| P5 | 100 | 24,5 | 19,6 | 20,2 |
 
 A capacidade instalada efetiva não apresentou modificações de P1 para P5, de acordo com a metodologia sugerida pela peticionária. Já o volume de produção do produto similar da indústria doméstica apresentou redução de P1 para P4, apresentando recuperação de P4 para P5. Observando-se a evolução período a período, verificam-se quedas de 27,6% em P2, 71,6% em P3 e 11,4% em P4, sempre em relação ao período imediatamente anterior, seguido por incremento de 34,7% de P4 para P5. Considerando-se o período de P1 a P5, houve decréscimo de 75,5% no volume de produção da indústria doméstica.
 
@@ -499,13 +621,27 @@ Dado que não houve alterações na capacidade instalada efetiva, a redução no
 
 A tabela a seguir indica o estoque acumulado no final de cada período de análise de indícios de dano:
 
-<table><tr></tr><tr><td><p>Estoque Final (em número índice)</p></td></tr><tr><td></td><td><p>Produção</p></td><td><p>Vendas no Mercado Interno</p></td><td><p>Vendas no Mercado Externo</p></td><td><p>Importações (-) Revendas</p></td><td><p>Consumo Cativo</p></td><td><p>Outras</p><p>Entradas / Saídas</p></td><td><p>Estoque Final</p></td></tr><tr><td><p>P1</p></td><td><p>100</p></td><td><p>100</p></td><td><p>100</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100</p></td><td><p>100</p></td></tr><tr><td><p>P2</p></td><td><p>72,4</p></td><td><p>74,5</p></td><td><p>517,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>194,2</p></td><td><p>18,8</p></td></tr><tr><td><p>P3</p></td><td><p>20,5</p></td><td><p>23,5</p></td><td><p>24,2</p></td><td><p>100</p></td><td><p>-</p></td><td><p>92,1</p></td><td><p>25,8</p></td></tr><tr><td><p>P4</p></td><td><p>18,2</p></td><td><p>17,8</p></td><td><p>48,2</p></td><td><p>-</p></td><td><p>-</p></td><td><p>24,1</p></td><td><p>21,3</p></td></tr><tr><td><p>P5</p></td><td><p>24,5</p></td><td><p>16,1</p></td><td><p>13,5</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-60,5</p></td><td><p>51,8</p></td></tr></table>
+| Estoque Final (em número índice) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Produção | Vendas no Mercado Interno | Vendas no Mercado Externo | Importações (-) Revendas | Consumo Cativo | Outras<br>Entradas / Saídas | Estoque Final |
+| P1 | 100 | 100 | 100 | - | - | 100 | 100 |
+| P2 | 72,4 | 74,5 | 517,0 | - | - | 194,2 | 18,8 |
+| P3 | 20,5 | 23,5 | 24,2 | 100 | - | 92,1 | 25,8 |
+| P4 | 18,2 | 17,8 | 48,2 | - | - | 24,1 | 21,3 |
+| P5 | 24,5 | 16,1 | 13,5 | - | - | -60,5 | 51,8 |
 
 O volume do estoque final de tubos de aço carbono oscilou no decorrer dos períodos: diminuiu 81,2% de P1 para P2, aumentou 36,8% de P2 para P3, caiu 17,3% de P3 para P4 e cresceu 142,8% de P4 para P5. Considerando-se os extremos da série (P1 a P5), o volume do estoque final da indústria doméstica caiu 48,2%. Destaca-se que a evolução do estoque deve ser analisada levando-se em conta que a peticionária não produz para formar estoques, pois o produto similar é feito sob encomenda, considerando as necessidades de cada projeto.
 
 A tabela a seguir, por sua vez, apresenta a relação entre o estoque acumulado e a produção da indústria doméstica em cada período de investigação.
 
-<table><tr></tr><tr><td><p>Relação estoque final/produção</p></td></tr><tr><td></td><td><p>Estoque final (t)</p><p>(A)</p></td><td><p>Produção (t)</p><p>(B)</p></td><td><p>Relação A/B</p><p>(%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>18,8</p></td><td><p>72,4</p></td><td><p>26,1</p></td></tr><tr><td><p>P3</p></td><td><p>25,8</p></td><td><p>20,5</p></td><td><p>125,2</p></td></tr><tr><td><p>P4</p></td><td><p>21,3</p></td><td><p>18,2</p></td><td><p>117,1</p></td></tr><tr><td><p>P5</p></td><td><p>51,8</p></td><td><p>24,5</p></td><td><p>210,8</p></td></tr></table>
+| Relação estoque final/produção |  |  |  |
+| --- | --- | --- | --- |
+|  | Estoque final (t)<br>(A) | Produção (t)<br>(B) | Relação A/B<br>(%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 18,8 | 72,4 | 26,1 |
+| P3 | 25,8 | 20,5 | 125,2 |
+| P4 | 21,3 | 18,2 | 117,1 |
+| P5 | 51,8 | 24,5 | 210,8 |
 
 A relação estoque final/produção decresceu de P1 para P2, aumentou de P2 para P3, reduziu de P3 para P4. De P4 para P5 houve aumento. Considerando-se os extremos da série, a relação estoque final/produção aumentou.
 
@@ -517,7 +653,12 @@ De acordo com a petição inicial, para apuração do número de empregados e da
 
 Para apurar a mão de obra indireta, da mesma forma, esse fator foi aplicado ao número total de funcionários alocados nos centros de custos indiretos (como por exemplo transporte e usinagem). Já para o número de funcionários dos setores de administração e de vendas, bem como para os terceirizados, também foi calculado um fator, porém, neste caso, foi considerado o volume de vendas, ao invés do volume de produção.
 
-<table><tr></tr><tr><td><p>Número de empregados</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de produção</p></td><td><p>100,0</p></td><td><p>128,1</p></td><td><p>37,5</p></td><td><p>20,8</p></td><td><p>46,9</p></td></tr><tr><td><p>Administração e vendas</p></td><td><p>100,0</p></td><td><p>258,8</p></td><td><p>79,4</p></td><td><p>29,4</p></td><td><p>52,9</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>161,5</p></td><td><p>49,2</p></td><td><p>23,1</p></td><td><p>48,5</p></td></tr></table>
+| Número de empregados |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Linha de produção | 100,0 | 128,1 | 37,5 | 20,8 | 46,9 |
+| Administração e vendas | 100,0 | 258,8 | 79,4 | 29,4 | 52,9 |
+| Total | 100,0 | 161,5 | 49,2 | 23,1 | 48,5 |
 
 Verificou-se que o número de empregados que atuam na linha de produção de tubos de aço carbono aumentou 28,1% de P1 para P2, caiu 70,7% de P2 para P3 e 44,4% de P3 para P4, voltando a aumentar em 125% de P4 para P5. Ao se analisarem os extremos da série, o número de empregados ligados à produção reduziu 52,6%.
 
@@ -527,13 +668,25 @@ Por sua vez, o número total de empregados aumentou de P1 para P2 (61,5%), reduz
 
 A tabela a seguir apresenta a produtividade por empregado da indústria doméstica em cada período de análise.
 
-<table><tr></tr><tr><td><p>Produtividade por empregado</p></td></tr><tr><td></td><td><p>Empregados ligados à produção</p></td><td><p>Produção</p><p>(t)</p></td><td><p>Produção por empregado envolvido na produção (t)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>129,5</p></td><td><p>72,4</p></td><td><p>56,2</p></td></tr><tr><td><p>P3</p></td><td><p>37,9</p></td><td><p>20,5</p></td><td><p>53,7</p></td></tr><tr><td><p>P4</p></td><td><p>21,1</p></td><td><p>18,2</p></td><td><p>85,8</p></td></tr><tr><td><p>P5</p></td><td><p>47,4</p></td><td><p>24,5</p></td><td><p>51,7</p></td></tr></table>
+| Produtividade por empregado |  |  |  |
+| --- | --- | --- | --- |
+|  | Empregados ligados à produção | Produção<br>(t) | Produção por empregado envolvido na produção (t) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 129,5 | 72,4 | 56,2 |
+| P3 | 37,9 | 20,5 | 53,7 |
+| P4 | 21,1 | 18,2 | 85,8 |
+| P5 | 47,4 | 24,5 | 51,7 |
 
 A produtividade por empregado ligado à produção apresentou reduções de 43,8% de P1 para P2 e de 4,5% de P2 para P3, seguido por aumento de 59,9% de P3 para P4, voltando a reduzir, 39,8% de P4 para P5. Considerando-se todo o período de investigação, de P1 para P5, a produtividade por empregado diminuiu 48,3%, como consequência da redução da produção (80,3%) em proporção superior a contração do número de empregados ligados à produção (52,6%) no mesmo período.
 
 As informações sobre a massa salarial relacionada à produção/venda de tubos de aço carbono pela indústria doméstica encontram-se sumarizadas na tabela a seguir.
 
-<table><tr></tr><tr><td><p>Massa salarial (mil R$ atualizados)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Produção</p></td><td><p>100,0</p></td><td><p>137,6</p></td><td><p>35,1</p></td><td><p>36,4</p></td><td><p>39,2</p></td></tr><tr><td><p>Administração e vendas</p></td><td><p>100,0</p></td><td><p>238,9</p></td><td><p>75,8</p></td><td><p>30,9</p></td><td><p>48,4</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>203,3</p></td><td><p>61,5</p></td><td><p>32,8</p></td><td><p>45,2</p></td></tr></table>
+| Massa salarial (mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Produção | 100,0 | 137,6 | 35,1 | 36,4 | 39,2 |
+| Administração e vendas | 100,0 | 238,9 | 75,8 | 30,9 | 48,4 |
+| Total | 100,0 | 203,3 | 61,5 | 32,8 | 45,2 |
 
 A massa salarial dos empregados ligados à produção apresentou aumento de 37,6% de P1 para P2, seguido por retração de 74,5% de P2 para P3, apresentando leve recuperação de P3 para P4 com incremento de 3,9%, voltando a crescer 7,7% de P4 para P5. Ao considerar-se todo o período de análise de indícios de dano, de P1 para P5, a massa salarial dos empregados ligados à produção do produto similar apresentou redução de 60,8%.
 
@@ -547,7 +700,15 @@ Com relação à massa salarial total, observou-se contração de 54,8% ao longo
 
 A receita líquida da indústria doméstica refere-se às vendas líquidas de tubos de aço carbono de produção própria, já deduzidos tributos e devoluções, bem como as despesas de frete interno.
 
-<table><tr></tr><tr><td><p>Receita líquida das vendas da indústria doméstica (mil R$ atualizados)</p></td></tr><tr><td></td><td><p>Receita total</p></td><td><p>Mercado interno</p></td><td><p>Mercado externo</p></td></tr><tr><td></td><td><p>Valor</p></td><td><p>Valor</p></td><td><p>%</p></td><td><p>Valor</p></td><td><p>%</p></td></tr><tr><td><p>P1</p></td><td><p>[CONF.]</p></td><td><p>100</p></td><td><p>[CONF.]</p></td><td><p>100</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>[CONF.]</p></td><td><p>73,8</p></td><td><p>[CONF.]</p></td><td><p>888</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>[CONF.]</p></td><td><p>20,9</p></td><td><p>[CONF.]</p></td><td><p>48,9</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>[CONF.]</p></td><td><p>13,1</p></td><td><p>[CONF.]</p></td><td><p>123,1</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>[CONF.]</p></td><td><p>11,9</p></td><td><p>[CONF.]</p></td><td><p>19,4</p></td><td><p>[CONF.]</p></td></tr></table>
+| Receita líquida das vendas da indústria doméstica (mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Receita total | Mercado interno | Mercado externo |  |  |
+|  | Valor | Valor | % | Valor | % |
+| P1 | [CONF.] | 100 | [CONF.] | 100 | [CONF.] |
+| P2 | [CONF.] | 73,8 | [CONF.] | 888 | [CONF.] |
+| P3 | [CONF.] | 20,9 | [CONF.] | 48,9 | [CONF.] |
+| P4 | [CONF.] | 13,1 | [CONF.] | 123,1 | [CONF.] |
+| P5 | [CONF.] | 11,9 | [CONF.] | 19,4 | [CONF.] |
 
 A receita líquida referente às vendas no mercado interno apresentou redução em todos os períodos da análise de dano, sendo as reduções: 26,2% de P1 para P2, 71,6% de P2 para P3, 37,3% de P3 para P4 e 9,4% de P4 para P5. Ao se considerar todo o período de análise, a receita líquida obtida com as vendas de tubos de aço carbono no mercado interno apresentou retração de 88,1%.
 
@@ -559,7 +720,14 @@ Por sua vez a receita líquida total também apresentou contração em todos os 
 
 Os preços médios ponderados de venda, apresentados na tabela a seguir, foram obtidos pela razão entre as receitas líquidas e as quantidades vendidas apresentadas anteriormente. Os preços médios de venda no mercado interno apresentados se referem exclusivamente às vendas de fabricação própria.
 
-<table><tr></tr><tr><td><p>Preço médio de venda da indústria doméstica (R$ atualizados/t)</p></td></tr><tr><td><p>Período</p></td><td><p>Preço</p><p>(mercado interno fabricação própria)</p></td><td><p>Preço</p><p>(mercado externo)</p></td></tr><tr><td><p>P1</p></td><td><p>100</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>99,1</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>89,0</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>73,6</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>73,7</p></td><td><p>[CONF.]</p></td></tr></table>
+| Preço médio de venda da indústria doméstica (R$ atualizados/t) |  |  |
+| --- | --- | --- |
+| Período | Preço<br>(mercado interno fabricação própria) | Preço<br>(mercado externo) |
+| P1 | 100 | [CONF.] |
+| P2 | 99,1 | [CONF.] |
+| P3 | 89,0 | [CONF.] |
+| P4 | 73,6 | [CONF.] |
+| P5 | 73,7 | [CONF.] |
 
 Observou-se que o preço médio dos tubos de aço carbono de fabricação própria vendidos no mercado interno reduziu-se ao longo do período de indícios de dano, com exceção do último período quando se manteve praticamente estável. Assim, o preço médio do produto similar vendido no mercado interno apresentou quedas de 0,9% em P2, 10,1% em P3, 17,3% em P4, e aumentou 0,1% em P5, sempre na comparação com o período imediatamente anterior. Quando analisados os extremos da série (P1 a P5), o preço médio de venda da indústria doméstica no mercado interno diminuiu 26,3%.
 
@@ -575,9 +743,28 @@ O esforço de venda e comercialização e as despesas operacionais associadas n�
 
 Destaca-se que, apesar das informações apresentadas pela peticionária, a autoridade investigadora solicitou, por meio de informação complementar, a apresentação do demonstrativo de resultados utilizando o faturamento líquido como critério de rateio. Os quadros a seguir apresentam a demonstração de resultados e as margens obtidas com o rateio com base no faturamento líquido e na quantidade:
 
-<table><tr></tr><tr><td><p>Demonstração de resultados - rateio faturamento líquido (em número índice)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>73,8</p></td><td><p>20,9</p></td><td><p>13,1</p></td><td><p>11,9</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>67,2</p></td><td><p>21,5</p></td><td><p>14,1</p></td><td><p>11,6</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>93,0</p></td><td><p>19,2</p></td><td><p>10,4</p></td><td><p>12,7</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>375,8</p></td><td><p>152,4</p></td><td><p>49,3</p></td><td><p>58,4</p></td></tr><tr><td><p>Despesas gerais e administrativas</p></td><td><p>100,0</p></td><td><p>154,6</p></td><td><p>60,6</p></td><td><p>19,7</p></td><td><p>29,0</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>129,5</p></td><td><p>48,9</p></td><td><p>13,5</p></td><td><p>20,7</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>-100,0</p></td><td><p>-3,5</p></td><td><p>6,0</p></td><td><p>1,3</p></td><td><p>-0,3</p></td></tr><tr><td><p>Outras despesas (receitas) operacionais (OD)</p></td><td><p>-100,0</p></td><td><p>8,8</p></td><td><p>-72,1</p></td><td><p>16,4</p></td><td><p>-159,0</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>100,0</p></td><td><p>54,8</p></td><td><p>1,2</p></td><td><p>5,2</p></td><td><p>6,6</p></td></tr><tr><td><p>Resultado Operacional (exceto RF)</p></td><td><p>100,0</p></td><td><p>67,9</p></td><td><p>3,1</p></td><td><p>6,8</p></td><td><p>8,2</p></td></tr><tr><td><p>Resultado Operacional (exceto RF e OD)</p></td><td><p>100,0</p></td><td><p>68,8</p></td><td><p>2,3</p></td><td><p>7,1</p></td><td><p>6,5</p></td></tr></table>
+| Demonstração de resultados - rateio faturamento líquido (em número índice) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Receita Líquida | 100,0 | 73,8 | 20,9 | 13,1 | 11,9 |
+| CPV | 100,0 | 67,2 | 21,5 | 14,1 | 11,6 |
+| Resultado Bruto | 100,0 | 93,0 | 19,2 | 10,4 | 12,7 |
+| Despesas Operacionais | 100,0 | 375,8 | 152,4 | 49,3 | 58,4 |
+| Despesas gerais e administrativas | 100,0 | 154,6 | 60,6 | 19,7 | 29,0 |
+| Despesas com vendas | 100,0 | 129,5 | 48,9 | 13,5 | 20,7 |
+| Resultado financeiro (RF) | -100,0 | -3,5 | 6,0 | 1,3 | -0,3 |
+| Outras despesas (receitas) operacionais (OD) | -100,0 | 8,8 | -72,1 | 16,4 | -159,0 |
+| Resultado Operacional | 100,0 | 54,8 | 1,2 | 5,2 | 6,6 |
+| Resultado Operacional (exceto RF) | 100,0 | 67,9 | 3,1 | 6,8 | 8,2 |
+| Resultado Operacional (exceto RF e OD) | 100,0 | 68,8 | 2,3 | 7,1 | 6,5 |
 
-<table><tr></tr><tr><td><p>Margens de lucro (%)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Margem bruta</p></td><td><p>100,0</p></td><td><p>125,9</p></td><td><p>91,8</p></td><td><p>79,2</p></td><td><p>107,1</p></td></tr><tr><td><p>Margem operacional</p></td><td><p>100,0</p></td><td><p>74,6</p></td><td><p>5,8</p></td><td><p>39,3</p></td><td><p>55,4</p></td></tr><tr><td><p>Margem operacional (exceto RF)</p></td><td><p>100,0</p></td><td><p>91,6</p></td><td><p>14,5</p></td><td><p>52,0</p></td><td><p>68,7</p></td></tr><tr><td><p>Margem operacional (exceto RF e OD)</p></td><td><p>100,0</p></td><td><p>93,2</p></td><td><p>10,7</p></td><td><p>53,7</p></td><td><p>54,8</p></td></tr></table>
+| Margens de lucro (%) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Margem bruta | 100,0 | 125,9 | 91,8 | 79,2 | 107,1 |
+| Margem operacional | 100,0 | 74,6 | 5,8 | 39,3 | 55,4 |
+| Margem operacional (exceto RF) | 100,0 | 91,6 | 14,5 | 52,0 | 68,7 |
+| Margem operacional (exceto RF e OD) | 100,0 | 93,2 | 10,7 | 53,7 | 54,8 |
 
 O resultado bruto com as vendas de tubos de aço carbono no mercado interno teve quedas de 7% de P1 para P2, 79,3% de P2 para P3 e 45,7% de P3 para P4, invertendo a tendência de P4 para P5, quando se observa crescimento de 22,1%. Ao se observarem os extremos da série, o resultado bruto verificado em P5 foi 87,3% menor que o resultado bruto verificado em P1.
 
@@ -597,7 +784,20 @@ A margem operacional sem o resultado financeiro e outras despesas/receitas opera
 
 A tabela abaixo apresenta o demonstrativo de resultados obtido com a venda do produto similar no mercado interno, por tonelada vendida.
 
-<table><tr></tr><tr><td><p>Demonstração de resultados (em número índice) - rateio faturamento líquido</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita líquida</p></td><td><p>100,0</p></td><td><p>99,1</p></td><td><p>89,0</p></td><td><p>73,6</p></td><td><p>73,7</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>90,2</p></td><td><p>91,5</p></td><td><p>78,8</p></td><td><p>71,9</p></td></tr><tr><td><p>Resultado bruto</p></td><td><p>100,0</p></td><td><p>124,9</p></td><td><p>81,7</p></td><td><p>58,5</p></td><td><p>78,9</p></td></tr><tr><td><p>Despesas operacionais</p></td><td><p>100,0</p></td><td><p>504,7</p></td><td><p>647,7</p></td><td><p>276,7</p></td><td><p>361,9</p></td></tr><tr><td><p>Despesas gerais e administrativas</p></td><td><p>100,0</p></td><td><p>207,7</p></td><td><p>257,8</p></td><td><p>110,2</p></td><td><p>179,6</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>173,9</p></td><td><p>207,8</p></td><td><p>75,7</p></td><td><p>128,3</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>-100,0</p></td><td><p>-4,7</p></td><td><p>25,3</p></td><td><p>7,5</p></td><td><p>-1,8</p></td></tr><tr><td><p>Outras despesas (receitas) operacionais (OD)</p></td><td><p>-100,0</p></td><td><p>11,9</p></td><td><p>-306,7</p></td><td><p>91,7</p></td><td><p>-985,2</p></td></tr><tr><td><p>Resultado operacional</p></td><td><p>100,0</p></td><td><p>73,5</p></td><td><p>5,1</p></td><td><p>29,0</p></td><td><p>40,6</p></td></tr><tr><td><p>Resultado operacional (exceto RF)</p></td><td><p>100,0</p></td><td><p>91,3</p></td><td><p>13,0</p></td><td><p>38,3</p></td><td><p>50,6</p></td></tr><tr><td><p>Resultado operacional (exceto RF e OD)</p></td><td><p>100,0</p></td><td><p>92,4</p></td><td><p>9,8</p></td><td><p>39,8</p></td><td><p>40,5</p></td></tr></table>
+| Demonstração de resultados (em número índice) - rateio faturamento líquido |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Receita líquida | 100,0 | 99,1 | 89,0 | 73,6 | 73,7 |
+| CPV | 100,0 | 90,2 | 91,5 | 78,8 | 71,9 |
+| Resultado bruto | 100,0 | 124,9 | 81,7 | 58,5 | 78,9 |
+| Despesas operacionais | 100,0 | 504,7 | 647,7 | 276,7 | 361,9 |
+| Despesas gerais e administrativas | 100,0 | 207,7 | 257,8 | 110,2 | 179,6 |
+| Despesas com vendas | 100,0 | 173,9 | 207,8 | 75,7 | 128,3 |
+| Resultado financeiro (RF) | -100,0 | -4,7 | 25,3 | 7,5 | -1,8 |
+| Outras despesas (receitas) operacionais (OD) | -100,0 | 11,9 | -306,7 | 91,7 | -985,2 |
+| Resultado operacional | 100,0 | 73,5 | 5,1 | 29,0 | 40,6 |
+| Resultado operacional (exceto RF) | 100,0 | 91,3 | 13,0 | 38,3 | 50,6 |
+| Resultado operacional (exceto RF e OD) | 100,0 | 92,4 | 9,8 | 39,8 | 40,5 |
 
 O CPV unitário apresentou em redução de 9,8% de P1 para P2, seguido por leve incremento de 1,5% de P2 para P3, voltando a cair 13,9% de P3 para P4 e 8,8% de P4 para P5. Dessa forma, quando comparados os extremos da série, o CPV unitário acumulou retração de 28,1%.
 
@@ -611,9 +811,30 @@ Por fim, quando considerado o resultado operacional sem o resultado financeiro e
 
 Adicionalmente, procedeu-se a análise do demonstrativo do resultado e das margens considerando o critério de rateio proposto pela peticionária, i.e., despesas operacionais rateadas com base na quantidade comercializada:
 
-<table><tr></tr><tr><td><p>Demonstração de resultados - rateio quantidade comercializada (em número indíce)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>73,8</p></td><td><p>20,9</p></td><td><p>13,1</p></td><td><p>11,9</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>67,2</p></td><td><p>21,5</p></td><td><p>14,1</p></td><td><p>11,6</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>93,0</p></td><td><p>19,2</p></td><td><p>10,4</p></td><td><p>12,7</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>436,1</p></td><td><p>188,2</p></td><td><p>69,7</p></td><td><p>85,6</p></td></tr><tr><td><p>Despesas gerais e administrativas</p></td><td><p>100,0</p></td><td><p>179,5</p></td><td><p>74,9</p></td><td><p>27,8</p></td><td><p>42,5</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>150,3</p></td><td><p>60,4</p></td><td><p>19,1</p></td><td><p>30,3</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>-100,0</p></td><td><p>-4,1</p></td><td><p>7,4</p></td><td><p>1,9</p></td><td><p>-0,4</p></td></tr><tr><td><p>Outras despesas (receitas) operacionais (OD)</p></td><td><p>-100,0</p></td><td><p>10,3</p></td><td><p>-89,1</p></td><td><p>23,1</p></td><td><p>-232,9</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>100,0</p></td><td><p>0,2</p></td><td><p>-26,5</p></td><td><p>-5,6</p></td><td><p>-7,0</p></td></tr><tr><td><p>Resultado Operacional (exceto RF)</p></td><td><p>100,0</p></td><td><p>-2,4</p></td><td><p>-39,7</p></td><td><p>-8,1</p></td><td><p>-12,1</p></td></tr><tr><td><p>Resultado Operacional (exceto RF e OD)</p></td><td><p>100,0</p></td><td><p>-2,2</p></td><td><p>-43,5</p></td><td><p>-7,7</p></td><td><p>-19,3</p></td></tr></table>
+| Demonstração de resultados - rateio quantidade comercializada (em número indíce) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Receita Líquida | 100,0 | 73,8 | 20,9 | 13,1 | 11,9 |
+| CPV | 100,0 | 67,2 | 21,5 | 14,1 | 11,6 |
+| Resultado Bruto | 100,0 | 93,0 | 19,2 | 10,4 | 12,7 |
+| Despesas Operacionais | 100,0 | 436,1 | 188,2 | 69,7 | 85,6 |
+| Despesas gerais e administrativas | 100,0 | 179,5 | 74,9 | 27,8 | 42,5 |
+| Despesas com vendas | 100,0 | 150,3 | 60,4 | 19,1 | 30,3 |
+| Resultado financeiro (RF) | -100,0 | -4,1 | 7,4 | 1,9 | -0,4 |
+| Outras despesas (receitas) operacionais (OD) | -100,0 | 10,3 | -89,1 | 23,1 | -232,9 |
+| Resultado Operacional | 100,0 | 0,2 | -26,5 | -5,6 | -7,0 |
+| Resultado Operacional (exceto RF) | 100,0 | -2,4 | -39,7 | -8,1 | -12,1 |
+| Resultado Operacional (exceto RF e OD) | 100,0 | -2,2 | -43,5 | -7,7 | -19,3 |
 
-<table><tr></tr><tr><td><p>Margens de lucro (%)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Margem bruta</p></td><td><p>100,0</p></td><td><p>125,9</p></td><td><p>91,8</p></td><td><p>79,2</p></td><td><p>107,1</p></td></tr><tr><td><p>Margem operacional</p></td><td><p>100,0</p></td><td><p>0,5</p></td><td><p>-125,9</p></td><td><p>-42,3</p></td><td><p>-58,2</p></td></tr><tr><td><p>Margem operacional (exceto RF)</p></td><td><p>100,0</p></td><td><p>-3,4</p></td><td><p>-190,7</p></td><td><p>-62,7</p></td><td><p>-101,7</p></td></tr><tr><td><p>Margem operacional (exceto RF e OD)</p></td><td><p>100,0</p></td><td><p>-2,6</p></td><td><p>-207,8</p></td><td><p>-59,1</p></td><td><p>-162,6</p></td></tr><tr><td><p>Fonte: peticionária</p></td></tr><tr><td><p>Elaboração: DECOM</p></td></tr></table>
+| Margens de lucro (%) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Margem bruta | 100,0 | 125,9 | 91,8 | 79,2 | 107,1 |
+| Margem operacional | 100,0 | 0,5 | -125,9 | -42,3 | -58,2 |
+| Margem operacional (exceto RF) | 100,0 | -3,4 | -190,7 | -62,7 | -101,7 |
+| Margem operacional (exceto RF e OD) | 100,0 | -2,6 | -207,8 | -59,1 | -162,6 |
+| Fonte: peticionária |  |  |  |  |  |
+| Elaboração: DECOM |  |  |  |  |  |
 
 Ao se adotar o critério de rateio proposto pela indústria doméstica, verifica-se o seguinte comportamento quando ao resultado operacional: retrações de 99,8% de P1 para P2 e 11.942,9% de P2 para P3, crescimento de 78,9% de P3 para P4 e contração de 24,6% de P4 para P5. Considerando-se todo o período de investigação de indícios de dano, o resultado operacional diminuiu 107, tornando-se negativo a partir de P3, período de pior resultado.
 
@@ -629,7 +850,20 @@ A margem operacional sem o resultado financeiro e outras despesas/receitas opera
 
 A tabela abaixo apresenta o demonstrativo de resultados obtido com a venda do produto similar no mercado interno, levando-se em consideração o ratei das despesas com base na quantidade, por tonelada vendida:
 
-<table><tr></tr><tr><td><p>Demonstração de resultados (em número índice) - rateio quantidade comercializada</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita líquida</p></td><td><p>100,0</p></td><td><p>99,1</p></td><td><p>89,0</p></td><td><p>73,6</p></td><td><p>73,7</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>90,2</p></td><td><p>91,5</p></td><td><p>78,8</p></td><td><p>71,9</p></td></tr><tr><td><p>Resultado bruto</p></td><td><p>100,0</p></td><td><p>124,9</p></td><td><p>81,7</p></td><td><p>58,5</p></td><td><p>78,9</p></td></tr><tr><td><p>Despesas operacionais</p></td><td><p>100,0</p></td><td><p>585,7</p></td><td><p>799,8</p></td><td><p>390,6</p></td><td><p>530,0</p></td></tr><tr><td><p>Despesas gerais e administrativas</p></td><td><p>100,0</p></td><td><p>241,0</p></td><td><p>318,3</p></td><td><p>155,6</p></td><td><p>263,1</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>201,8</p></td><td><p>256,6</p></td><td><p>106,8</p></td><td><p>187,9</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>-100,0</p></td><td><p>-5,5</p></td><td><p>31,3</p></td><td><p>10,6</p></td><td><p>-2,6</p></td></tr><tr><td><p>Outras despesas (receitas) operacionais (OD)</p></td><td><p>-100,0</p></td><td><p>13,7</p></td><td><p>-378,5</p></td><td><p>129,5</p></td><td><p>-1.442,1</p></td></tr><tr><td><p>Resultado operacional</p></td><td><p>100,0</p></td><td><p>0,3</p></td><td><p>-112,5</p></td><td><p>-31,3</p></td><td><p>-43,1</p></td></tr><tr><td><p>Resultado operacional (exceto RF)</p></td><td><p>100,0</p></td><td><p>-3,3</p></td><td><p>-168,7</p></td><td><p>-45,7</p></td><td><p>-74,8</p></td></tr><tr><td><p>Resultado operacional (exceto RF e OD)</p></td><td><p>100,0</p></td><td><p>-3,0</p></td><td><p>-184,9</p></td><td><p>-43,2</p></td><td><p>-119,7</p></td></tr></table>
+| Demonstração de resultados (em número índice) - rateio quantidade comercializada |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Receita líquida | 100,0 | 99,1 | 89,0 | 73,6 | 73,7 |
+| CPV | 100,0 | 90,2 | 91,5 | 78,8 | 71,9 |
+| Resultado bruto | 100,0 | 124,9 | 81,7 | 58,5 | 78,9 |
+| Despesas operacionais | 100,0 | 585,7 | 799,8 | 390,6 | 530,0 |
+| Despesas gerais e administrativas | 100,0 | 241,0 | 318,3 | 155,6 | 263,1 |
+| Despesas com vendas | 100,0 | 201,8 | 256,6 | 106,8 | 187,9 |
+| Resultado financeiro (RF) | -100,0 | -5,5 | 31,3 | 10,6 | -2,6 |
+| Outras despesas (receitas) operacionais (OD) | -100,0 | 13,7 | -378,5 | 129,5 | -1.442,1 |
+| Resultado operacional | 100,0 | 0,3 | -112,5 | -31,3 | -43,1 |
+| Resultado operacional (exceto RF) | 100,0 | -3,3 | -168,7 | -45,7 | -74,8 |
+| Resultado operacional (exceto RF e OD) | 100,0 | -3,0 | -184,9 | -43,2 | -119,7 |
 
 Observa-se que as despesas operacionais por tonelada comercializada representavam [CONF.]% do preço de comercialização em P1, passando a representar [CONF.]% em P5, ou seja, um aumento de [CONF.]p.p. Tal aumento indica que a adoção do critério de rateio proposto pela empresa implicaria reconhecer que o dano à lucratividade é decorrente da forma de alocação de despesas.
 
@@ -641,7 +875,15 @@ Dessa forma, por não permitir adequada avaliação dos indicadores de dano, a a
 
 A tabela a seguir apresenta o custo de produção associado à fabricação de tubo aço carbono pela indústria doméstica, para cada período de investigação de dano.
 
-<table><tr></tr><tr><td><p>Custo de produção (R$ atualizados/t)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>1 - Custos variáveis</p></td><td><p>100,0</p></td><td><p>92,9</p></td><td><p>87,7</p></td><td><p>79,5</p></td><td><p>72,3</p></td></tr><tr><td><p>Matéria-prima</p></td><td><p>100,0</p></td><td><p>88,7</p></td><td><p>104,3</p></td><td><p>92,0</p></td><td><p>86,6</p></td></tr><tr><td><p>Outros insumos</p></td><td><p>100,0</p></td><td><p>112,6</p></td><td><p>5,1</p></td><td><p>9,7</p></td><td><p>-</p></td></tr><tr><td><p>Utilidades</p></td><td><p>100,0</p></td><td><p>104,2</p></td><td><p>128,9</p></td><td><p>224,6</p></td><td><p>114,7</p></td></tr><tr><td><p>2 - Custos fixos</p></td><td><p>100,0</p></td><td><p>138,4</p></td><td><p>119,1</p></td><td><p>96,3</p></td><td><p>80,5</p></td></tr><tr><td><p>3 - Custo de produção (1+2)</p></td><td><p>100,0</p></td><td><p>98,4</p></td><td><p>91,6</p></td><td><p>81,5</p></td><td><p>73,3</p></td></tr></table>
+| Custo de produção (R$ atualizados/t) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| 1 - Custos variáveis | 100,0 | 92,9 | 87,7 | 79,5 | 72,3 |
+| Matéria-prima | 100,0 | 88,7 | 104,3 | 92,0 | 86,6 |
+| Outros insumos | 100,0 | 112,6 | 5,1 | 9,7 | - |
+| Utilidades | 100,0 | 104,2 | 128,9 | 224,6 | 114,7 |
+| 2 - Custos fixos | 100,0 | 138,4 | 119,1 | 96,3 | 80,5 |
+| 3 - Custo de produção (1+2) | 100,0 | 98,4 | 91,6 | 81,5 | 73,3 |
 
 O custo de produção por tonelada do produto similar apresentou diminuição em todos os períodos da análise de dano: 1,6% de P1 para P2, 7% de P2 para P3, 11% de P3 para P4 e 10,1% de P4 para P5. Ao se considerarem os extremos da série, o custo de produção reduziu 26,7%.
 
@@ -649,7 +891,14 @@ O custo de produção por tonelada do produto similar apresentou diminuição em
 
 A relação entre o custo e o preço, explicitada na tabela seguinte, indica a participação desse custo no preço de venda da indústria doméstica, no mercado interno, ao longo do período de indícios de dano.
 
-<table><tr></tr><tr><td><p>Participação do custo de produção no preço de venda</p></td></tr><tr><td></td><td><p>Custo de produção</p><p>(R$ atualizados/t) (A)</p></td><td><p>Preço de venda mercado interno</p><p>(R$ atualizados/t) (B)</p></td><td><p>Relação</p><p>(A)/(B) (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P2</p></td><td><p>98,4</p></td><td><p>98,4</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P3</p></td><td><p>91,6</p></td><td><p>88,3</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P4</p></td><td><p>81,5</p></td><td><p>73,0</p></td><td><p>[CONF.]</p></td></tr><tr><td><p>P5</p></td><td><p>73,3</p></td><td><p>73,3</p></td><td><p>[CONF.]</p></td></tr></table>
+| Participação do custo de produção no preço de venda |  |  |  |
+| --- | --- | --- | --- |
+|  | Custo de produção<br>(R$ atualizados/t) (A) | Preço de venda mercado interno<br>(R$ atualizados/t) (B) | Relação<br>(A)/(B) (%) |
+| P1 | 100,0 | 100,0 | [CONF.] |
+| P2 | 98,4 | 98,4 | [CONF.] |
+| P3 | 91,6 | 88,3 | [CONF.] |
+| P4 | 81,5 | 73,0 | [CONF.] |
+| P5 | 73,3 | 73,3 | [CONF.] |
 
 Observou-se que a relação entre o custo de produção e o preço praticado pela indústria doméstica no mercado interno [CONF.], apresentando deterioração de P2 para P3 e de P3 para P4. No período seguinte, de P4 para P5, a relação custo/preço apresentou melhoria com redução. Ao considerar o período como um todo (P1 a P5), essa relação [CONF.].
 
@@ -671,7 +920,17 @@ Por fim, os preços internados do produto das origens sob análise, assim obtido
 
 A tabela a seguir demonstra os cálculos efetuados e os valores de subcotação obtidos para China e para cada período de indícios de dano.
 
-<table><tr></tr><tr><td><p>Preço médio CIF internado e subcotação - Origem investigada</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>100</p></td><td><p>99,23</p></td><td><p>86,28</p></td><td><p>89,48</p></td><td><p>102,57</p></td></tr><tr><td><p>Imposto de importação (R$/t)</p></td><td><p>100</p></td><td><p>99,23</p></td><td><p>86,28</p></td><td><p>89,48</p></td><td><p>102,57</p></td></tr><tr><td><p>AFRMM (R$/t)</p></td><td><p>100</p></td><td><p>100,61</p></td><td><p>61,16</p></td><td><p>28,53</p></td><td><p>99,54</p></td></tr><tr><td><p>Despesas de internação (R$/t)</p></td><td><p>100</p></td><td><p>99,24</p></td><td><p>86,28</p></td><td><p>89,49</p></td><td><p>102,58</p></td></tr><tr><td><p>CIF Internado (R$/t)</p></td><td><p>100</p></td><td><p>99,27</p></td><td><p>85,61</p></td><td><p>87,85</p></td><td><p>102,49</p></td></tr><tr><td><p>CIF Internado (R$ atualizados/t) (a)</p></td><td><p>100</p></td><td><p>92,82</p></td><td><p>78,33</p></td><td><p>73,83</p></td><td><p>81,64</p></td></tr><tr><td><p>Preço da indústria doméstica (R$ atualizados/t) (b)</p></td><td><p>100</p></td><td><p>99,07</p></td><td><p>89,04</p></td><td><p>73,62</p></td><td><p>73,66</p></td></tr><tr><td><p>Subcotação (R$ atualizados/t) (b-a)</p></td><td><p>100</p></td><td><p>126,14</p></td><td><p>135,43</p></td><td><p>72,74</p></td><td><p>39,14</p></td></tr></table>
+| Preço médio CIF internado e subcotação - Origem investigada |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Preço CIF (R$/t) | 100 | 99,23 | 86,28 | 89,48 | 102,57 |
+| Imposto de importação (R$/t) | 100 | 99,23 | 86,28 | 89,48 | 102,57 |
+| AFRMM (R$/t) | 100 | 100,61 | 61,16 | 28,53 | 99,54 |
+| Despesas de internação (R$/t) | 100 | 99,24 | 86,28 | 89,49 | 102,58 |
+| CIF Internado (R$/t) | 100 | 99,27 | 85,61 | 87,85 | 102,49 |
+| CIF Internado (R$ atualizados/t) (a) | 100 | 92,82 | 78,33 | 73,83 | 81,64 |
+| Preço da indústria doméstica (R$ atualizados/t) (b) | 100 | 99,07 | 89,04 | 73,62 | 73,66 |
+| Subcotação (R$ atualizados/t) (b-a) | 100 | 126,14 | 135,43 | 72,74 | 39,14 |
 
 Da análise da tabela anterior, constatou-se que o preço médio ponderado do produto importado da China, internado no Brasil, esteve subcotado em relação ao preço da indústria doméstica em todos os períodos.
 
@@ -699,7 +958,13 @@ Tendo em vista a impossibilidade de a empresa apresentar fluxo de caixa completo
 
 A tabela a seguir mostra o fluxo de caixa apresentado pela indústria doméstica por meio da petição de início de investigação.
 
-<table><tr></tr><tr><td><p>Fluxo de caixa (mil R$ atualizados)</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Caixa líquido gerado pelas atividades operacionais</p></td><td><p>100,00</p></td><td><p>55,46</p></td><td><p>-79,11</p></td><td><p>160,96</p></td><td><p>-6,46</p></td></tr><tr><td><p>Caixa líquido das atividades de investimentos</p></td><td><p>100,00</p></td><td><p>121,37</p></td><td><p>-47,50</p></td><td><p>51,56</p></td><td><p>-38,99</p></td></tr><tr><td><p>Caixa líquido das atividades de financiamento</p></td><td><p>100,00</p></td><td><p>69,34</p></td><td><p>-98,11</p></td><td><p>223,65</p></td><td><p>94,18</p></td></tr><tr><td><p>Aumento/redução líquido(a) nas disponibilidades</p></td><td><p>100,00</p></td><td><p>-83,32</p></td><td><p>-84,83</p></td><td><p>188,05</p></td><td><p>-192,78</p></td></tr></table>
+| Fluxo de caixa (mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Caixa líquido gerado pelas atividades operacionais | 100,00 | 55,46 | -79,11 | 160,96 | -6,46 |
+| Caixa líquido das atividades de investimentos | 100,00 | 121,37 | -47,50 | 51,56 | -38,99 |
+| Caixa líquido das atividades de financiamento | 100,00 | 69,34 | -98,11 | 223,65 | 94,18 |
+| Aumento/redução líquido(a) nas disponibilidades | 100,00 | -83,32 | -84,83 | 188,05 | -192,78 |
 
 Observou-se que o caixa líquido total gerado nas atividades da empresa oscilou ao longo do período de análise de dano. A geração de caixa foi positiva em P1, reduzindo-se 183,3% no período seguinte, em P2, mantendo-se negativa em P3, com redução de 1,8%, crescendo 321,7% no interstício subsequente, de P3 para P4, voltando a cair 202,5% de P4 para P5. Entre P1 e P5, o caixa líquido total gerado nas atividades da empresa apresentou contração de 292,8%.
 
@@ -707,7 +972,14 @@ Observou-se que o caixa líquido total gerado nas atividades da empresa oscilou 
 
 A tabela a seguir apresenta o retorno sobre investimentos, apresentado pela peticionária, considerando a divisão do seu lucro líquido pelo valor do ativo total de cada período. Assim, o cálculo refere-se ao lucro e ativo da empresa como um todo, e não somente ao relacionado ao produto similar.
 
-<table><tr></tr><tr><td><p>Retorno sobre investimentos</p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Lucro líquido (A) (Mil R$)</p></td><td><p>100,00</p></td><td><p>-110,69</p></td><td><p>-156,49</p></td><td><p>164,36</p></td><td><p>6,14</p></td></tr><tr><td><p>Ativo total (B) (Mil R$)</p></td><td><p>100,00</p></td><td><p>84,39</p></td><td><p>88,76</p></td><td><p>68,63</p></td><td><p>56,85</p></td></tr><tr><td><p>Retorno (A/B) (%)</p></td><td><p>100,00</p></td><td><p>-131,33</p></td><td><p>-177,11</p></td><td><p>239,76</p></td><td><p>10,84</p></td></tr><tr><td><p>Fonte: Indústria doméstica</p></td></tr><tr><td><p>Elaboração: DECOM</p></td></tr></table>
+| Retorno sobre investimentos |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Lucro líquido (A) (Mil R$) | 100,00 | -110,69 | -156,49 | 164,36 | 6,14 |
+| Ativo total (B) (Mil R$) | 100,00 | 84,39 | 88,76 | 68,63 | 56,85 |
+| Retorno (A/B) (%) | 100,00 | -131,33 | -177,11 | 239,76 | 10,84 |
+| Fonte: Indústria doméstica |  |  |  |  |  |
+| Elaboração: DECOM |  |  |  |  |  |
 
 A taxa de retorno sobre investimentos da indústria doméstica caiu de P1 para P2 e de P2 para P3, crescendo de P3 para P4, voltando a reduzir de P4 para P5. Considerando a totalidade do período de investigação, houve queda do indicador em questão.
 

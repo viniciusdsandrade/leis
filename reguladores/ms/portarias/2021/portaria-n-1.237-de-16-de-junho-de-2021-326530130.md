@@ -83,4 +83,13 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I — PARÂMETROS PARA O CÁLCULO DOS VALORES DO FINLACEN
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTE</p></td>      <td rowspan="1" colspan="4"><p>NÍVEL/VALOR DO REPASSE MENSAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>      <td rowspan="1" colspan="1"><p>40.000,00</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>40.000,00</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>      <td rowspan="1" colspan="1"><p>70.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>      <td rowspan="1" colspan="1"><p>70.000,00</p></td>      <td rowspan="1" colspan="1"><p>80.000,00</p></td>      <td rowspan="1" colspan="1"><p>90.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>70.000,00</p></td>      <td rowspan="1" colspan="1"><p>80.000,00</p></td>      <td rowspan="1" colspan="1"><p>90.000,00</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>90.000,00</p></td>      <td rowspan="1" colspan="1"><p>110.000,00</p></td>      <td rowspan="1" colspan="1"><p>130.000,00</p></td>      <td rowspan="1" colspan="1"><p>150.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>PORTE</td><td colspan="4">NÍVEL/VALOR DO REPASSE MENSAL</td></tr>
+<tr><td></td><td>A</td><td>B</td><td>C</td><td>D</td></tr>
+<tr><td>I</td><td>30.000,00</td><td>40.000,00</td><td>50.000,00</td><td>60.000,00</td></tr>
+<tr><td>II</td><td>40.000,00</td><td>50.000,00</td><td>60.000,00</td><td>70.000,00</td></tr>
+<tr><td>III</td><td>60.000,00</td><td>70.000,00</td><td>80.000,00</td><td>90.000,00</td></tr>
+<tr><td>IV</td><td>70.000,00</td><td>80.000,00</td><td>90.000,00</td><td>100.000,00</td></tr>
+<tr><td>V</td><td>90.000,00</td><td>110.000,00</td><td>130.000,00</td><td>150.000,00</td></tr>
+</table>

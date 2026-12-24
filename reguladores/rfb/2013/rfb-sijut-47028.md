@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47028/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47028/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47028"
-sha256_texto: "e922dd72eaf428a7d60f430a9b83dfdd6e62298ea4608c1dfd87d8cacd87ab5e"
+sha256_texto: "c264f40a73ac463e10030a24790e246f0682eddb4cb6a50ad82c0688269551cf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/AJU nº 29, de 16 de outubro de 2013
@@ -41,10 +41,12 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento.
 
 Relação dos CPF das pessoas físicas excluídas:
 
-<table>   <tr>    <td>    <p>071.516.754-53</p>    </td>    <td>    <p>662.834.185-20</p>    </td>   </tr>  </table>
+| 071.516.754-53 | 662.834.185-20 |
+| --- | --- |
 
 Encerramento do prazo do parcelamento com saldo sem recolhimento.
 
 Relação dos CNPJ das pessoas jurídica excluídas:
 
-<table>   <tr>    <td>    <p>32.751.836/0001-14</p>    </td>    <td>    <p>-</p>    </td>   </tr>  </table>
+| 32.751.836/0001-14 | - |
+| --- | --- |

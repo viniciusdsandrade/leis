@@ -55,4 +55,11 @@ LUIZ HENRIQUE MANDETTA
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor mensal a ser repassado</p></td></tr><tr><td><p>RS</p></td><td><p>Porto Alegre</p></td><td><p>Centro de Internação Provisória Carlos Santos (CIPCS)</p></td><td><p>Municipal</p></td><td><p>107</p></td><td><p>R$ 10.695,00</p><p></p></td><td><p>R$ 58.822,50</p></td></tr><tr><td></td><td></td><td><p>Centro de Atendimento Socioeducativo Padre Cacique (CASE PC)</p></td><td></td><td><p>105</p></td><td><p>R$ 10.695,00</p><p></p></td><td></td></tr><tr><td></td><td></td><td><p>Comunidade Socioeducativa (CSE)</p></td><td></td><td><p>77</p></td><td><p>R$ 8556,00</p></td><td></td></tr><tr><td></td><td></td><td><p>Centro de Atendimento Socioeducativo POA I (CASE POA I)</p></td><td></td><td><p>134</p></td><td><p>R$ 10.695,00</p><p></p></td><td></td></tr><tr><td></td><td></td><td><p>Centro de Atendimento Socioeducativo POA II (CASE POA II)</p></td><td></td><td><p>140</p></td><td><p>R$ 10.695,00</p><p></p></td><td></td></tr><tr><td></td><td></td><td><p>Centro de Atendimento Socioeducativo Feminino (CASEF)</p></td><td></td><td><p>30</p></td><td><p>R$7.486,50</p></td><td></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor mensal a ser repassado |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | Porto Alegre | Centro de Internação Provisória Carlos Santos (CIPCS) | Municipal | 107 | R$ 10.695,00 | R$ 58.822,50 |
+|  |  | Centro de Atendimento Socioeducativo Padre Cacique (CASE PC) |  | 105 | R$ 10.695,00 |  |
+|  |  | Comunidade Socioeducativa (CSE) |  | 77 | R$ 8556,00 |  |
+|  |  | Centro de Atendimento Socioeducativo POA I (CASE POA I) |  | 134 | R$ 10.695,00 |  |
+|  |  | Centro de Atendimento Socioeducativo POA II (CASE POA II) |  | 140 | R$ 10.695,00 |  |
+|  |  | Centro de Atendimento Socioeducativo Feminino (CASEF) |  | 30 | R$7.486,50 |  |

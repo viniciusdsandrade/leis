@@ -91,7 +91,21 @@ TP = CL / (1 + TA) + TAC + CFC, sendo:
 
 \- CL = pontuação correspondente à classe em que o servidor se encontra na carreira, com máximo de 10 pontos, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - I</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - II</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - III</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - I</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - II</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - III</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - I</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - II</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - III</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>S - I</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>S - II</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>S - III</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>S - IV</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>    </tbody>   </table>
+| Classe | Pontos |
+| --- | --- |
+| A - I | 0 |
+| A - II | 0 |
+| A - III | 0 |
+| B - I | 1 |
+| B - II | 2 |
+| B - III | 3 |
+| C - I | 4 |
+| C - II | 5 |
+| C - III | 6 |
+| S - I | 7 |
+| S - II | 8 |
+| S - III | 9 |
+| S - IV | 10 |
 
 \- TA = tempo em anos de afastamentos anteriores para pós-graduação stricto sensu ou pós-doutorado na carreira com remuneração, considerando anos, meses e dias.
 
@@ -107,7 +121,15 @@ TP = CL / (1 + TA) + TAC + CFC, sendo:
 
 A variável CFC (Cargo ou Função Comissionada) será calculada da seguinte forma\*:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupação de cargo ou função comissionada NES, DAS-6, DAS-5, CCE 18, CCE 17, CCE 16, CCE 15 ou equivalentes desde o ingresso na carreira</p></td>      <td rowspan="1" colspan="1"><p>0,4 ponto por ano completo**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupação de cargo ou função comissionada DAS-4, CCE 14, CCE 13 ou equivalente desde o ingresso na carreira</p></td>      <td rowspan="1" colspan="1"><p>0,3 ponto por ano completo**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupação de cargo ou função comissionada DAS-3, CCE 12, CCE 11, CCE 10 ou equivalente desde o ingresso na carreira</p></td>      <td rowspan="1" colspan="1"><p>0,2 ponto por ano completo**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupação de cargo ou função comissionada DAS-2, CCE 9, CCE 8, CCE 7 ou equivalente desde o ingresso na carreira</p></td>      <td rowspan="1" colspan="1"><p>0,1 ponto por ano completo**</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupação de cargo ou função comissionada DAS-1, CCE 6, CCE 5 ou equivalente desde o ingresso na carreira</p></td>      <td rowspan="1" colspan="1"><p>0,05 ponto por ano completo**</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Ocupação de cargo ou função comissionada NES, DAS-6, DAS-5, CCE 18, CCE 17, CCE 16, CCE 15 ou equivalentes desde o ingresso na carreira</td><td>0,4 ponto por ano completo**</td></tr>
+<tr><td>Ocupação de cargo ou função comissionada DAS-4, CCE 14, CCE 13 ou equivalente desde o ingresso na carreira</td><td>0,3 ponto por ano completo**</td></tr>
+<tr><td>Ocupação de cargo ou função comissionada DAS-3, CCE 12, CCE 11, CCE 10 ou equivalente desde o ingresso na carreira</td><td>0,2 ponto por ano completo**</td></tr>
+<tr><td>Ocupação de cargo ou função comissionada DAS-2, CCE 9, CCE 8, CCE 7 ou equivalente desde o ingresso na carreira</td><td>0,1 ponto por ano completo**</td></tr>
+<tr><td>Ocupação de cargo ou função comissionada DAS-1, CCE 6, CCE 5 ou equivalente desde o ingresso na carreira</td><td>0,05 ponto por ano completo**</td></tr>
+</table>
 
 \* Serão considerados para a pontuação até 10 anos completos de ocupação de cargos ou funções comissionadas. Caso o candidato apresente comprovantes que totalizem mais de 10 anos completos, serão considerados aqueles com ocupação de cargos e funções mais altas, ou seja, os de maior pontuação.
 
@@ -123,11 +145,44 @@ PP = 2,5\*A + 2,0\*B + 3,0\*C + 2,0\*D + 0,5\*QIE, sendo:
 
 Ficha de Análise do Bloco Projeto de Pesquisa, Qualidade da Instituição de Ensino e Exposição de Motivos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Membro do Comitê Consultivo:</p></td>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Candidato nº:</p></td>      <td rowspan="1" colspan="4"><p>Avaliado em: / /</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Tema de interesse da Administração (informado pelo candidato):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo efetivo:</p></td>      <td rowspan="1" colspan="4"><p>Cargo em comissão ou função de confiança atual:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Área de competências da unidade de exercício:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Título do trabalho:</p></td>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituição de ensino:</p></td>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa:</p></td>      <td rowspan="1" colspan="4"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Mestrado</p></td>      <td rowspan="1" colspan="1"><p>( ) Doutorado</p></td>      <td rowspan="1" colspan="3"><p>( ) Pós-doutorado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Alinhamento aos temas de interesse da administração</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Atenção:o candidato cujo Projeto de Pesquisa, segundo decisão majoritária ou consensual do Comitê Consultivo, não estiver alinhado a ao menos um dos temas de interesse da administração será desclassificado.</p><p>( ) formulação, implementação, controle, monitoramento e avaliação de políticas públicas relacionadas à ampliação da inserção internacional da economia brasileira e maximização dos resultados do comércio exterior, inclusive pela superação de barreiras comerciais e desenvolvimento de políticas de fomento à exportação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>( ) elevação do empreendedorismo, da produtividade, da competitividade, do emprego e da inovação dos setores produtivos e de serviços nacionais, inclusive de microempresas e empresas de pequeno porte, com vistas a ampliar a inserção internacional da economia brasileira</p><p>( ) estímulo à inovação, à propriedade intelectual, à aplicação e à transferência de tecnologias, bem como a atração de investimentos estrangeiros, para melhoria da inserção do Brasil na economia internacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>( ) medidas econômicas, aduaneiras e tributárias que impactem a ampliação da inserção internacional da economia brasileira e a elevação da produtividade, da competitividade, do emprego e da inovação dos setores produtivos e de serviços nacionais</p><p>( ) desenvolvimento sustentável, meio ambiente, mudanças climáticas e seus impactos na inserção econômica internacional da economia brasileira</p><p>( ) cooperação e governança econômica internacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Caso avalie que o Projeto de Pesquisa não esteja alinhado a nenhum dos temas de interesse, justifique aqui sua avaliação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Avaliação dos critérios</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Pontue de 0 a 10, ao lado de cada critério, a fim de indicar a nota que melhor representa o seu julgamento sobre a motivação apresentada e sobre a qualidade do projeto de pesquisa, considerando: 0 - Não atende minimamente / 10 - Atende plenamente</p><p>Em caso de nota menor ou igual a 5 em qualquer critério de seleção, preencha a última coluna da direita com a justificativa para a nota atribuída.</p><p>Atenção:O candidato que, na média da pontuação dos membros do Comitê Consultivo, obtiver pontuação inferior a 80% dos pontos possíveis na avaliação do bloco Projeto de Pesquisa, Qualidade da Instituição de Ensino e Exposição de Motivos será desclassificado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Critério</p></td>      <td rowspan="1" colspan="2"><p>Pontuação</p></td>      <td rowspan="1" colspan="2"><p>Justificativa se pontuação &lt;= 5:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relevância do problema de pesquisa</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correção metodológica, coerência e adequação da pesquisa ao problema de pesquisa</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relevância e aplicabilidade dos resultados esperados para a Administração Pública Federal</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Importância das competências a serem desenvolvidas, considerando as atribuições do cargo efetivo, do cargo em comissão ou da função de confiança do servidor e/ou da área de competências da sua unidade de exercício</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>TOTAL</strong></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Membro do Comitê Consultivo:</td><td colspan="4"></td></tr>
+<tr><td>Candidato nº:</td><td colspan="4">Avaliado em: / /</td></tr>
+<tr><td colspan="5">Tema de interesse da Administração (informado pelo candidato):</td></tr>
+<tr><td>Cargo efetivo:</td><td colspan="4">Cargo em comissão ou função de confiança atual:</td></tr>
+<tr><td colspan="5">Área de competências da unidade de exercício:</td></tr>
+<tr><td>Título do trabalho:</td><td colspan="4"></td></tr>
+<tr><td>Instituição de ensino:</td><td colspan="4"></td></tr>
+<tr><td>Programa:</td><td colspan="4"></td></tr>
+<tr><td>( ) Mestrado</td><td>( ) Doutorado</td><td colspan="3">( ) Pós-doutorado</td></tr>
+<tr><td colspan="5"><strong>Alinhamento aos temas de interesse da administração</strong></td></tr>
+<tr><td colspan="5">Atenção:o candidato cujo Projeto de Pesquisa, segundo decisão majoritária ou consensual do Comitê Consultivo, não estiver alinhado a ao menos um dos temas de interesse da administração será desclassificado.<br>( ) formulação, implementação, controle, monitoramento e avaliação de políticas públicas relacionadas à ampliação da inserção internacional da economia brasileira e maximização dos resultados do comércio exterior, inclusive pela superação de barreiras comerciais e desenvolvimento de políticas de fomento à exportação</td></tr>
+<tr><td colspan="5">( ) elevação do empreendedorismo, da produtividade, da competitividade, do emprego e da inovação dos setores produtivos e de serviços nacionais, inclusive de microempresas e empresas de pequeno porte, com vistas a ampliar a inserção internacional da economia brasileira<br>( ) estímulo à inovação, à propriedade intelectual, à aplicação e à transferência de tecnologias, bem como a atração de investimentos estrangeiros, para melhoria da inserção do Brasil na economia internacional</td></tr>
+<tr><td colspan="5">( ) medidas econômicas, aduaneiras e tributárias que impactem a ampliação da inserção internacional da economia brasileira e a elevação da produtividade, da competitividade, do emprego e da inovação dos setores produtivos e de serviços nacionais<br>( ) desenvolvimento sustentável, meio ambiente, mudanças climáticas e seus impactos na inserção econômica internacional da economia brasileira<br>( ) cooperação e governança econômica internacional</td></tr>
+<tr><td colspan="5">Caso avalie que o Projeto de Pesquisa não esteja alinhado a nenhum dos temas de interesse, justifique aqui sua avaliação:</td></tr>
+<tr><td colspan="5"><strong>Avaliação dos critérios</strong></td></tr>
+<tr><td colspan="5">Pontue de 0 a 10, ao lado de cada critério, a fim de indicar a nota que melhor representa o seu julgamento sobre a motivação apresentada e sobre a qualidade do projeto de pesquisa, considerando: 0 - Não atende minimamente / 10 - Atende plenamente<br>Em caso de nota menor ou igual a 5 em qualquer critério de seleção, preencha a última coluna da direita com a justificativa para a nota atribuída.<br>Atenção:O candidato que, na média da pontuação dos membros do Comitê Consultivo, obtiver pontuação inferior a 80% dos pontos possíveis na avaliação do bloco Projeto de Pesquisa, Qualidade da Instituição de Ensino e Exposição de Motivos será desclassificado.</td></tr>
+<tr><td>Critério</td><td colspan="2">Pontuação</td><td colspan="2">Justificativa se pontuação &lt;= 5:</td></tr>
+<tr><td>Relevância do problema de pesquisa</td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td>Correção metodológica, coerência e adequação da pesquisa ao problema de pesquisa</td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td>Relevância e aplicabilidade dos resultados esperados para a Administração Pública Federal</td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td>Importância das competências a serem desenvolvidas, considerando as atribuições do cargo efetivo, do cargo em comissão ou da função de confiança do servidor e/ou da área de competências da sua unidade de exercício</td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td><strong>TOTAL</strong></td><td></td><td colspan="2"></td><td></td></tr>
+</table>
 
 \- QIE, a Qualidade da Instituição de Ensino será pontuada conforme a posição global da instituição de ensino na última edição do ranking de uma das classificações internacionais de que trata o §3º do Art. 3º desta Portaria:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Posição no ranking</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Pontos</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1-100</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101-200</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>201-400</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>401-600</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>601-800</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>801-1000</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1001-1200</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&gt; 1200</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| **Posição no ranking** | **Pontos** |
+| --- | --- |
+| 1-100 | 10 |
+| 101-200 | 8 |
+| 201-400 | 6 |
+| 401-600 | 4 |
+| 601-800 | 3 |
+| 801-1000 | 2 |
+| 1001-1200 | 1 |
+| &gt; 1200 | 0 |
 
 Observação 1: Considera-se última edição do ranking a edição mais recente publicamente disponível na data da inscrição no processo seletivo.
 

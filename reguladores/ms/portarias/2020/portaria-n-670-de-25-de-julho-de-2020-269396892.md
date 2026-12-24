@@ -39,7 +39,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 20 SP 19</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Instituto do Câncer do Estado de São Paulo/Secretaria de Estado da Saúde de São Paulo</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 46.374.500/0164-30</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 6123740</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Avenida Dr. Arnaldo, n° 251, Bairro: Cerqueira César, São Paulo/SP, CEP: 01.246-000.</p></td></tr></table>
+Nº do SNT: 2 21 20 SP 19
+
+I - denominação: Instituto do Câncer do Estado de São Paulo/Secretaria de Estado da Saúde de São Paulo
+
+II - CNPJ: 46.374.500/0164-30
+
+III - CNES: 6123740
+
+IV - endereço: Avenida Dr. Arnaldo, n° 251, Bairro: Cerqueira César, São Paulo/SP, CEP: 01.246-000.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -47,7 +55,21 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 20 SP 20</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Vanderson Geraldo Rocha,hematologista e hemoterapeuta, CRM 144445;</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - membro: Livia Caroline Barbosa Mariano, hematologista e hemoterapeuta, CRM 135006;</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - membro: Marina Fonseca Dias dos Santos, hematologista e hemoterapeuta, CRM 121846;</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - membro: Thales Dalessandro Meneguin Pereira, hematologista e hemoterapeuta, CRM 112136;</p></td></tr><tr><td rowspan="1" colspan="1"><p>V - membro: Aliana Meneses Ferreira, hematologista e hemoterapeuta, CRM 158591;</p></td></tr><tr><td rowspan="1" colspan="1"><p>VI - membro: Marcelo Junqueira Atanazio, hematologista e hemoterapeuta, CRM 151735</p></td></tr><tr><td rowspan="1" colspan="1"><p>VII - membro: Madson Correia de Farias, hematologista e hemoterapeuta, CRM 159960</p></td></tr></table>
+Nº do SNT: 1 21 20 SP 20
+
+I - responsável técnico: Vanderson Geraldo Rocha,hematologista e hemoterapeuta, CRM 144445;
+
+II - membro: Livia Caroline Barbosa Mariano, hematologista e hemoterapeuta, CRM 135006;
+
+III - membro: Marina Fonseca Dias dos Santos, hematologista e hemoterapeuta, CRM 121846;
+
+IV - membro: Thales Dalessandro Meneguin Pereira, hematologista e hemoterapeuta, CRM 112136;
+
+V - membro: Aliana Meneses Ferreira, hematologista e hemoterapeuta, CRM 158591;
+
+VI - membro: Marcelo Junqueira Atanazio, hematologista e hemoterapeuta, CRM 151735
+
+VII - membro: Madson Correia de Farias, hematologista e hemoterapeuta, CRM 159960
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de um ano a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

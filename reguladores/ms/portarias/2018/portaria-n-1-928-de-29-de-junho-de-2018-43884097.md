@@ -21,6 +21,8 @@ PORTARIA Nº 1.928, DE 29 DE JUNHO DE 2018
 
 ANEXO (\*)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Gestão</p></td><td><p>Portaria de habilitação/qualificação</p></td><td><p>Valor Mensal a ser suspenso a partir da competência agosto/2017</p></td><td><p></p><p>NUP-SEI</p></td><td><p>Programa de trabalho</p></td></tr><tr><td><p>PR</p></td><td><p>São José dos Pinhais</p></td><td><p>412550</p></td><td><p>6712169</p></td><td><p>UPA 24h Porte I, Ampliada</p></td><td><p>Municipal</p></td><td><p></p><p>Nº 617/GM/MS de 26/05/2015</p><p></p></td><td><p>R$ 100.000,00</p></td><td><p>25000.414729/2017-47</p></td><td><p>10.302.2015.8585.0041</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | Gestão | Portaria de habilitação/qualificação | Valor Mensal a ser suspenso a partir da competência agosto/2017 | NUP-SEI | Programa de trabalho |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | São José dos Pinhais | 412550 | 6712169 | UPA 24h Porte I, Ampliada | Municipal | Nº 617/GM/MS de 26/05/2015 | R$ 100.000,00 | 25000.414729/2017-47 | 10.302.2015.8585.0041 |
 
 Republicada por ter saído no Diário Oficial da União nº 125, de 2 de julho de 2018, Seção 1, página 79, com incorreções no original.

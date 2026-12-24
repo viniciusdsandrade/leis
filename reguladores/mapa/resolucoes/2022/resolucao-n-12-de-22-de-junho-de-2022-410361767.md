@@ -23,7 +23,9 @@ A Comissão Especial de Recursos (CER) do Programa de Garantia da Atividade Agro
 
 **Art. 1º** Não dar provimento, por unanimidade na votação, ao pedido de revisão dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Item</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>N° CER</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Mutuário</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Ref Bac</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Proagro</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.006284/2020-13</p></td>      <td rowspan="1" colspan="1"><p>Marcio Luiz De Carli</p></td>      <td rowspan="1" colspan="1"><p>20190827823</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>    </tbody>   </table>
+| **Item** | **N° CER** | **Mutuário** | **Ref Bac** | **Proagro** |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.006284/2020-13 | Marcio Luiz De Carli | 20190827823 | Tradicional |
 
 **Art. 2º.** Esta Resolução entra em vigor na data de sua publicação.
 

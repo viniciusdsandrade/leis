@@ -33,7 +33,10 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 CLVIII - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 143, de 6 de janeiro de 2021, publicada no D.O.U. de 7 de janeiro de 2021:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3907.40.90</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>2%</p></td>      <td rowspan="1" colspan="1"><p>10.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>14/01/2021 a 13/07/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 002 - Em grânulos (pellets)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3907.40.90 | Outros | 2% | 10.000 toneladas | 14/01/2021 a 13/07/2021 |
+|  | Ex 002 - Em grânulos (pellets) |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 
@@ -47,7 +50,9 @@ e) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 CLIX - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 143, de 6 de janeiro de 2021, publicada no D.O.U. de 7 de janeiro de 2021:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8452.10.00</p></td>      <td rowspan="1" colspan="1"><p>- Máquinas de costura de uso doméstico</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>500.000 unidades</p></td>      <td rowspan="1" colspan="1"><p>14/01/2021 a 13/01/2022</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 8452.10.00 | - Máquinas de costura de uso doméstico | 0% | 500.000 unidades | 14/01/2021 a 13/01/2022 |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

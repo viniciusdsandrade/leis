@@ -33,7 +33,16 @@ II - quando da utilização de contêiner, originalmente utilizado para transpor
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Prazo</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18.7.2.16</p></td>      <td rowspan="1" colspan="1"><p>6 meses</p></td>      <td rowspan="1" colspan="1"><p>escavação manual de tubulão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18.7.2.23</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>      <td rowspan="1" colspan="1"><p>fundação por meio de tubulão de ar comprimido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18.8.6.7, "b"</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>      <td rowspan="1" colspan="1"><p>escadas com degrau antiderrapante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18.10.1.13</p></td>      <td rowspan="1" colspan="1"><p>36 meses (novos)</p><p>60 meses (usados)</p></td>      <td rowspan="1" colspan="1"><p>climatização de máquinas autopropelidas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18.10.1.25, "b"</p></td>      <td rowspan="1" colspan="1"><p>24 meses (novos)</p><p>48 meses (usados)</p></td>      <td rowspan="1" colspan="1"><p>climatização de equipamentos de guindar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18.10.1.45, "f"</p></td>      <td rowspan="1" colspan="1"><p>24 meses</p></td>      <td rowspan="1" colspan="1"><p>tensão de 24V em guincho coluna</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18.11.18, "b"</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>      <td rowspan="1" colspan="1"><p>horímetro do elevador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18.12.35, "h"</p></td>      <td rowspan="1" colspan="1"><p>12 meses</p></td>      <td rowspan="1" colspan="1"><p>horímetro da PEMT</p></td>     </tr>    </tbody>   </table>
+| Item | Prazo | Descrição |
+| --- | --- | --- |
+| 18.7.2.16 | 6 meses | escavação manual de tubulão |
+| 18.7.2.23 | 24 meses | fundação por meio de tubulão de ar comprimido |
+| 18.8.6.7, "b" | 24 meses | escadas com degrau antiderrapante |
+| 18.10.1.13 | 36 meses (novos)<br>60 meses (usados) | climatização de máquinas autopropelidas |
+| 18.10.1.25, "b" | 24 meses (novos)<br>48 meses (usados) | climatização de equipamentos de guindar |
+| 18.10.1.45, "f" | 24 meses | tensão de 24V em guincho coluna |
+| 18.11.18, "b" | 12 meses | horímetro do elevador |
+| 18.12.35, "h" | 12 meses | horímetro da PEMT |
 
 " (NR)
 

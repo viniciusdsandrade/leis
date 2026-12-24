@@ -37,4 +37,6 @@ LUIZ OTAVIO FRANCO DUARTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>170000</p></td>      <td rowspan="1" colspan="1"><p>SECRETARIA DE ESTADO DA SAÚDE DO TOCANTINS</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.619.608,05</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | VALOR |
+| --- | --- | --- | --- | --- |
+| TO | 170000 | SECRETARIA DE ESTADO DA SAÚDE DO TOCANTINS | ESTADUAL | R$ 2.619.608,05 |

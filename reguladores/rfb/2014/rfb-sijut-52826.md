@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52826/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52826/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52826"
-sha256_texto: "77c2bdb289918467a212064c6d631f6e20d3d150748c2358831853cbf46548f8"
+sha256_texto: "47bf48c23f1e8703cc99118744f6d4e3ca2570094673c04db38db937ba5e4305"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 6, de 29 de maio de 2014
@@ -41,4 +41,10 @@ Relação dos CNPJ das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>   <tr>    <td>    <p>00.377.784/0001-71</p>    </td>    <td>    <p>15.535.420/0001-40</p>    </td>   </tr>   <tr>    <td>    <p>00.762.069/0001-52</p>    </td>    <td>    <p>24.623.654/0001-30</p>    </td>   </tr>   <tr>    <td>    <p>01.080.234/0001-59</p>    </td>    <td>    <p>26.850.008/0001-30</p>    </td>   </tr>   <tr>    <td>    <p>02.818.890/0001-79</p>    </td>    <td>    <p>33.762.667/0001-80</p>    </td>   </tr>   <tr>    <td>    <p>03.330.255/0001-00</p>    </td>    <td>    <p>70.391.784/0001-01</p>    </td>   </tr>   <tr>    <td>    <p>03.707.171/0001-43</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.377.784/0001-71 | 15.535.420/0001-40 |
+| --- | --- |
+| 00.762.069/0001-52 | 24.623.654/0001-30 |
+| 01.080.234/0001-59 | 26.850.008/0001-30 |
+| 02.818.890/0001-79 | 33.762.667/0001-80 |
+| 03.330.255/0001-00 | 70.391.784/0001-01 |
+| 03.707.171/0001-43 |  |

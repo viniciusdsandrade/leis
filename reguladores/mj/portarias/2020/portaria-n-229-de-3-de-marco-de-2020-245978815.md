@@ -19,7 +19,23 @@ PORTARIA Nº 229, DE 3 DE MARÇO DE 2020
 
 O Coordenador de Política de Classificação Indicativa - Substituto, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-<table><tr><td><p>Série: MEMÓRIAS DO BRASIL (Brasil - 2017)</p></td></tr><tr><td><p>Produtor(es): Têm Dendê Produções Ltda ME</p></td></tr><tr><td><p>Diretor(es): Vânia Lima/Walkiria Hamu/Rodrigo de Luna/Diogo Oliveira</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Documentário</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Drogas , Nudez e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.000352/2020-40</p></td></tr><tr><td><p>Requerente: TÊM DENDÊ PRODUÇÕES</p></td></tr></table>
+Série: MEMÓRIAS DO BRASIL (Brasil - 2017)
+
+Produtor(es): Têm Dendê Produções Ltda ME
+
+Diretor(es): Vânia Lima/Walkiria Hamu/Rodrigo de Luna/Diogo Oliveira
+
+Classificação Pretendida: livre
+
+Gênero: Documentário
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Drogas , Nudez e Linguagem Imprópria
+
+Processo: 08017.000352/2020-40
+
+Requerente: TÊM DENDÊ PRODUÇÕES
 
 EDUARDO DE ARAÚJO NEPOMUCENO
 
@@ -27,7 +43,25 @@ PORTARIA Nº 230, DE 3 DE MARÇO DE 2020
 
 O Coordenador de Política de Classificação Indicativa - Substituto, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-<table><tr><td><p>Filme: BONI BONITA (Brasil - 2019)</p></td></tr><tr><td><p>Produtor(es): Nimboo`s, Werner Cine &amp; Urano Films</p></td></tr><tr><td><p>Diretor(es): Daniel Barosa</p></td></tr><tr><td><p>Distribuidor(es): 02 PRODUÇÕES ARTÍSTICAS E CINEMATOGRÁFICA LTDA</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p></td></tr><tr><td><p>Contém: Violência , Conteúdo Sexual e Drogas Lícitas</p></td></tr><tr><td><p>Processo: 08017.000410/2020-35</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr></table>
+Filme: BONI BONITA (Brasil - 2019)
+
+Produtor(es): Nimboo\`s, Werner Cine &amp; Urano Films
+
+Diretor(es): Daniel Barosa
+
+Distribuidor(es): 02 PRODUÇÕES ARTÍSTICAS E CINEMATOGRÁFICA LTDA
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Contém: Violência , Conteúdo Sexual e Drogas Lícitas
+
+Processo: 08017.000410/2020-35
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
 
 EDUARDO DE ARAÚJO NEPOMUCENO
 
@@ -35,7 +69,25 @@ PORTARIA Nº 231, DE 3 DE MARÇO DE 2020
 
 O Coordenador de Política de Classificação Indicativa - Substituto, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-<table><tr><td><p>Filme: FIM DE FESTA (Brasil - 2020)</p></td></tr><tr><td><p>Produtor(es): João Vieria Jr/Nara Aragão</p></td></tr><tr><td><p>Diretor(es): Hilton Lacerda</p></td></tr><tr><td><p>Distribuidor(es): IMOVISION</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p></td></tr><tr><td><p>Contém: Drogas , Conteúdo Sexual e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.000445/2020-74</p></td></tr><tr><td><p>Requerente: IMOVISION - TAG CULTURAL DISTRIBUIDORA DE FILMES LTDA.</p></td></tr></table>
+Filme: FIM DE FESTA (Brasil - 2020)
+
+Produtor(es): João Vieria Jr/Nara Aragão
+
+Diretor(es): Hilton Lacerda
+
+Distribuidor(es): IMOVISION
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Contém: Drogas , Conteúdo Sexual e Linguagem Imprópria
+
+Processo: 08017.000445/2020-74
+
+Requerente: IMOVISION - TAG CULTURAL DISTRIBUIDORA DE FILMES LTDA.
 
 EDUARDO DE ARAÚJO NEPOMUCENO
 
@@ -43,6 +95,24 @@ PORTARIA Nº 232, DE 3 DE MARÇO DE 2020
 
 O Coordenador de Política de Classificação Indicativa - Substituto, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-<table><tr><td><p>Filme: SEBERG CONTRA TODOS (SEBERG, Estados Unidos da América / Reino Unido - 2019)</p></td></tr><tr><td><p>Produtor(es): Universal Pictures</p></td></tr><tr><td><p>Diretor(es): Benedict Andrews</p></td></tr><tr><td><p>Distribuidor(es): CINECOLOR DO BRASIL</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Drogas , Violência e Conteúdo Sexual</p></td></tr><tr><td><p>Processo: 08017.000400/2020-08</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr></table>
+Filme: SEBERG CONTRA TODOS (SEBERG, Estados Unidos da América / Reino Unido - 2019)
+
+Produtor(es): Universal Pictures
+
+Diretor(es): Benedict Andrews
+
+Distribuidor(es): CINECOLOR DO BRASIL
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Drogas , Violência e Conteúdo Sexual
+
+Processo: 08017.000400/2020-08
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
 
 EDUARDO DE ARAÚJO NEPOMUCENO

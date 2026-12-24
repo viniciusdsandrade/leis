@@ -23,7 +23,9 @@ A Secretária de Atenção Especializada à Saúde, no uso de suas atribuições
 
 **Art. 1º** Fica excluída, do Anexo da Portaria SAES/MS nº 619, de 16 de setembro de 2022, publicada no Diário Oficial da União (DOU) nº 179, de 20 de setembro de 2022, Seção 1, página 95, a seguinte Instituição:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>Nº CNPJ</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>DATA INÍCIO DA CERTIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DATA FIM DA CERTIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DATA DA VALIDADE PRORROGADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>07.287.865/0001-20</p></td>      <td rowspan="1" colspan="1"><p>INSTITUICAO ESPIRITA NOSSO LAR</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>25000.195812/2018-92</p></td>      <td rowspan="1" colspan="1"><p>01/01/2019</p></td>      <td rowspan="1" colspan="1"><p>31/12/2021</p></td>      <td rowspan="1" colspan="1"><p>31/12/2022</p></td>     </tr>    </tbody>   </table>
+| ITEM | Nº CNPJ | ENTIDADE | UF | PROCESSO | DATA INÍCIO DA CERTIFICAÇÃO | DATA FIM DA CERTIFICAÇÃO | DATA DA VALIDADE PRORROGADA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 9 | 07.287.865/0001-20 | INSTITUICAO ESPIRITA NOSSO LAR | CE | 25000.195812/2018-92 | 01/01/2019 | 31/12/2021 | 31/12/2022 |
 
 **Parágrafo único.** A Instituição não fazer jus da aplicação do artigo 40, § 1º, da Lei Complementar nº 187/2021.
 

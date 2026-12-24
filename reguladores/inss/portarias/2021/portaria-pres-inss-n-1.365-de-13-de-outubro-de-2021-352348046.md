@@ -35,4 +35,164 @@ LEONARDO JOSÉ ROLIM GUIMARÃES
 
 CRONOGRAMA DE CENTRALIZAÇÃO DOS SERVIÇOS DE CONCESSÃO E DE MANUTENÇÃO DAS APOSENTADORIAS E PENSÕES DAS AUTARQUIAS E FUNDAÇÕES PÚBLICAS FEDERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OUTUBRO - 2021</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Campina Grande - UFCG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Superintendência do Desenvolvimento do Centro-Oeste - SUDECO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Recôncavo da Bahia - UFRB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Comissão de Valores Mobiliários - CVM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal de Alagoas - IFAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal Sul Sudeste do Pará - UNIFESSPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Conselho Administrativo e defesa Econômica - CADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Oeste da Bahia - UFOB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade da Integração Internacional da Lusofonia Afro-Brasileira - UNILAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Sul da Bahia - UFSB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agência Espacial Brasileira - AEB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal da Integração Latino - Americana - UNILA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Cariri - UFCA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Acre - IFAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Amapá - IFAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agência Nacional do Cinema - ANCINE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal de Mato Grosso do Sul - IFMS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Alexandre de Gusmão - FAG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Cultural Palmares - FCP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal da Fronteira Sul - UFFS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANEIRO - 2022</p></td>      <td rowspan="1" colspan="1"><p>Instituto Federal de Brasília - IFB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de São Paulo - UNIFESP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Superintendência Nacional de Previdência Complementar - PREVIC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agência Nacional de Águas e Saneamento Básico - ANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade Federal do Pampa - UNIPAMPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade Federal do Vale do São Francisco - UNIVASF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agência Nacional de Energia Elétrica - ANEEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade Federal do ABC - UFABC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Tocantins - IFTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agência Nacional de Saúde Suplementar - ANS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal de Rondônia - IFRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Oeste do Pará - UFOPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agência Nacional de Transportes Aquaviários - ANTAQ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Paraná - IFPR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Superintendência do Desenvolvimento do Nordeste - SUDENE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira - INEP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FEVEREIRO - 2022</p></td>      <td rowspan="1" colspan="1"><p>Fundação Osório - FOSORIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade Federal do Tocantins - UFT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Superintendência do Desenvolvimento da Amazônia - SUDAM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade Federal do Amapá - UNIFAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Escola Nacional de Administração Pública - ENAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agência Nacional do Petróleo, Gás Natural e Biocombustíveis - ANP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Sertão Pernambucano - IFSertãoPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal Vales do Jequitinhonha e Mucuri - UFVJM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto de Pesquisas Jardim Botânico do Rio de Janeiro - JBRJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Casa de Rui Barbosa - FCRB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade Federal da Grande Dourados - UFGD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal Baiano - IFBaiano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARÇO - 2022</p></td>      <td rowspan="1" colspan="1"><p>Instituto Federal Farroupilha - IFFar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - CAPES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal de Roraima - IFRR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agência Nacional de Transportes Terrestres - ANTT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agência Nacional de Telecomunicações - ANATEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Norte de Minas Gerais - IFNMG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agência Nacional de Aviação Civil - ANAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal Catarinense - IFC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Ciências da Saúde de Porto Alegre - UFCSPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Roraima - UFRR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Triângulo Mineiro - IFTM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal Goiano - IFGoiano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Brasileiro de Museus - IBRAM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Alfenas - UNIFAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Rio Grande do Sul - IFRS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Superintendência Zona Franca de Manaus - SUFRAMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Joaquim Nabuco - FJN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Jorge Duprat Figueiredo de Segurança e Medicina do Trabalho - Fundacentro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal Rural do Semiárido - UFERSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Biblioteca Nacional - BN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade Federal de São João del-Rei - FUNREI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Superintendência de Seguros Privados - SUSEP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Sul de Minas Gerais - IFSuldeMinas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Nacional de Artes - FUNARTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ABRIL DE 2022</p></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Piauí - IFPI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Sudeste de Minas Gerais - IFSudesteMG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Amazonas - IFAM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade Federal de Rondônia - UNIR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal de Minas Gerais - IFMG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal de Sergipe - IFS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal Rural da Amazônia - UFRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal de Mato Grosso - IFMT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Rio de Janeiro - IFRJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Maranhão - IFMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Itajubá - UNIFEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Pará - IFPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal de Goiás - IFG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal Sul Rio-Grandense - IFSul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundo Nacional de desenvolvimento da Educação - FNDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Rio Grande do Norte - IFRN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal Fluminense - IFFluminense</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal de Santa Catarina - IFSC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal de São Paulo - IFSP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Lavras - UFLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAIO - 2022</p></td>      <td rowspan="1" colspan="1"><p>Instituto Federal da Paraíba - IFPB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Nacional da Propriedade Industrial - INPI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agência Nacional de Mineração - ANM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal da Bahia - IFBA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Ceará - IFCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Acre - UFAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Conselho Nacional de Desenvolvimento Científico e Tecnológico - CNPQ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Chico Mendes de Conservação da Biodiversidade - ICMBio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto de Pesquisa Econômica Aplicada - IPEA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Nacional de Metrologia, Qualidade e Tecnologia - INMETRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal do Espírito Santo - IFES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Centro Federal de Educação Tecnológica de Minas Gerais - CEFET-MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Federal de Pernambuco - IFPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto do Patrimônio Histórico e Artístico Nacional - IPHAN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade Federal de Ouro Preto - UFOP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Tecnológica Federal do Paraná - UTFPR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Centro Federal de Educação Tecnológica Celso Suckow da Fonseca - CEFET-RJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agência Nacional de Vigilância Sanitária - ANVISA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de São Carlos - UFSCar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Rio Grande - FURG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade do Rio de Janeiro - UNIRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade Federal de Sergipe - UFS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal Rural de Pernambuco - UFRPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Departamento Nacional de Infraestrutura de Transportes - DNIT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal Rural do Rio de Janeiro - UFRRJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade do Amazonas - UFAM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade do Maranhão - UFMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Piauí - UFPI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Juiz de Fora - UFJF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Mato Grosso do Sul - UFMS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade Federal de Pelotas - UFPel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Nacional do Índio - FUNAI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JUNHO - 2022</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Triangulo Mineiro - UFTM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Mato Grosso - UFTM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Comissão Nacional de Energia Nuclear - CNEN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Alagoas - UFAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Oswaldo Cruz - Fiocruz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Colégio Pedro II - CP2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade de Brasília - UNB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Espirito Santo - UFES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Goiás - UFG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Pará - UFPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Viçosa - UFV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Santa Maria - UFSM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Universidade Federal de Uberlândia - UFU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Ceará - UFC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Santa Catarina - UFSC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Paraná - UFPR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Pernambuco - UFPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JULHO - 2022</p></td>      <td rowspan="1" colspan="1"><p>Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Rio Grande do Sul - UFRGS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Rio Grande do Norte - UFRN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal da Paraíba - UFPB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal da Bahia - UFBA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AGOSTO - 2022</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal Fluminense - UFF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Nacional de Colonização e Reforma Agrária - INCRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Minas Gerais - UFMG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Departamento Nacional de Obras Contra as Secas - DNOCS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Instituto Brasileiro de Geografia e Estatística - IBGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal Do Rio De Janeiro - UFRJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Fundação Nacional de Saúde - FUNASA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Norte do Tocantins - UFNT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Catalão - UFCAT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Rondonópolis - UFR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Agreste de Pernambuco - UFAPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SETEMBRO - 2022</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Jataí - UFJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Universidade Federal do Delta do Parnaíba - UFDPar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Banco Central do Brasil - BACEN</p></td>     </tr>    </tbody>   </table>
+| OUTUBRO - 2021 | Universidade Federal de Campina Grande - UFCG |
+| --- | --- |
+|  | Superintendência do Desenvolvimento do Centro-Oeste - SUDECO |
+|  | Universidade Federal do Recôncavo da Bahia - UFRB |
+|  | Comissão de Valores Mobiliários - CVM |
+|  | Instituto Federal de Alagoas - IFAL |
+|  | Universidade Federal Sul Sudeste do Pará - UNIFESSPA |
+|  | Conselho Administrativo e defesa Econômica - CADE |
+|  | Universidade Federal do Oeste da Bahia - UFOB |
+|  | Universidade da Integração Internacional da Lusofonia Afro-Brasileira - UNILAB |
+|  | Universidade Federal do Sul da Bahia - UFSB |
+|  | Agência Espacial Brasileira - AEB |
+|  | Universidade Federal da Integração Latino - Americana - UNILA |
+|  | Universidade Federal do Cariri - UFCA |
+|  | Instituto Federal do Acre - IFAC |
+|  | Instituto Federal do Amapá - IFAP |
+|  | Agência Nacional do Cinema - ANCINE |
+|  | Instituto Federal de Mato Grosso do Sul - IFMS |
+|  | Fundação Alexandre de Gusmão - FAG |
+|  | Fundação Cultural Palmares - FCP |
+|  | Universidade Federal da Fronteira Sul - UFFS |
+| JANEIRO - 2022 | Instituto Federal de Brasília - IFB |
+|  | Universidade Federal de São Paulo - UNIFESP |
+|  | Superintendência Nacional de Previdência Complementar - PREVIC |
+|  | Agência Nacional de Águas e Saneamento Básico - ANA |
+|  | Fundação Universidade Federal do Pampa - UNIPAMPA |
+|  | Fundação Universidade Federal do Vale do São Francisco - UNIVASF |
+|  | Agência Nacional de Energia Elétrica - ANEEL |
+|  | Fundação Universidade Federal do ABC - UFABC |
+|  | Instituto Federal do Tocantins - IFTO |
+|  | Agência Nacional de Saúde Suplementar - ANS |
+|  | Instituto Federal de Rondônia - IFRO |
+|  | Universidade Federal do Oeste do Pará - UFOPA |
+|  | Agência Nacional de Transportes Aquaviários - ANTAQ |
+|  | Instituto Federal do Paraná - IFPR |
+|  | Superintendência do Desenvolvimento do Nordeste - SUDENE |
+|  | Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira - INEP |
+| FEVEREIRO - 2022 | Fundação Osório - FOSORIO |
+|  | Fundação Universidade Federal do Tocantins - UFT |
+|  | Superintendência do Desenvolvimento da Amazônia - SUDAM |
+|  | Fundação Universidade Federal do Amapá - UNIFAP |
+|  | Fundação Escola Nacional de Administração Pública - ENAP |
+|  | Agência Nacional do Petróleo, Gás Natural e Biocombustíveis - ANP |
+|  | Instituto Federal do Sertão Pernambucano - IFSertãoPE |
+|  | Universidade Federal Vales do Jequitinhonha e Mucuri - UFVJM |
+|  | Instituto de Pesquisas Jardim Botânico do Rio de Janeiro - JBRJ |
+|  | Fundação Casa de Rui Barbosa - FCRB |
+|  | Fundação Universidade Federal da Grande Dourados - UFGD |
+|  | Instituto Federal Baiano - IFBaiano |
+| MARÇO - 2022 | Instituto Federal Farroupilha - IFFar |
+|  | Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - CAPES |
+|  | Instituto Federal de Roraima - IFRR |
+|  | Agência Nacional de Transportes Terrestres - ANTT |
+|  | Agência Nacional de Telecomunicações - ANATEL |
+|  | Instituto Federal do Norte de Minas Gerais - IFNMG |
+|  | Agência Nacional de Aviação Civil - ANAC |
+|  | Instituto Federal Catarinense - IFC |
+|  | Universidade Federal de Ciências da Saúde de Porto Alegre - UFCSPA |
+|  | Universidade Federal de Roraima - UFRR |
+|  | Instituto Federal do Triângulo Mineiro - IFTM |
+|  | Instituto Federal Goiano - IFGoiano |
+|  | Instituto Brasileiro de Museus - IBRAM |
+|  | Universidade Federal de Alfenas - UNIFAL |
+|  | Instituto Federal do Rio Grande do Sul - IFRS |
+|  | Superintendência Zona Franca de Manaus - SUFRAMA |
+|  | Fundação Joaquim Nabuco - FJN |
+|  | Fundação Jorge Duprat Figueiredo de Segurança e Medicina do Trabalho - Fundacentro |
+|  | Universidade Federal Rural do Semiárido - UFERSA |
+|  | Fundação Biblioteca Nacional - BN |
+|  | Fundação Universidade Federal de São João del-Rei - FUNREI |
+|  | Superintendência de Seguros Privados - SUSEP |
+|  | Instituto Federal do Sul de Minas Gerais - IFSuldeMinas |
+|  | Fundação Nacional de Artes - FUNARTE |
+| ABRIL DE 2022 | Instituto Federal do Piauí - IFPI |
+|  | Instituto Federal do Sudeste de Minas Gerais - IFSudesteMG |
+|  | Instituto Federal do Amazonas - IFAM |
+|  | Fundação Universidade Federal de Rondônia - UNIR |
+|  | Instituto Federal de Minas Gerais - IFMG |
+|  | Instituto Federal de Sergipe - IFS |
+|  | Universidade Federal Rural da Amazônia - UFRA |
+|  | Instituto Federal de Mato Grosso - IFMT |
+|  | Instituto Federal do Rio de Janeiro - IFRJ |
+|  | Instituto Federal do Maranhão - IFMA |
+|  | Universidade Federal de Itajubá - UNIFEI |
+|  | Instituto Federal do Pará - IFPA |
+|  | Instituto Federal de Goiás - IFG |
+|  | Instituto Federal Sul Rio-Grandense - IFSul |
+|  | Fundo Nacional de desenvolvimento da Educação - FNDE |
+|  | Instituto Federal do Rio Grande do Norte - IFRN |
+|  | Instituto Federal Fluminense - IFFluminense |
+|  | Instituto Federal de Santa Catarina - IFSC |
+|  | Instituto Federal de São Paulo - IFSP |
+|  | Universidade Federal de Lavras - UFLA |
+| MAIO - 2022 | Instituto Federal da Paraíba - IFPB |
+|  | Instituto Nacional da Propriedade Industrial - INPI |
+|  | Agência Nacional de Mineração - ANM |
+|  | Instituto Federal da Bahia - IFBA |
+|  | Instituto Federal do Ceará - IFCE |
+|  | Universidade Federal do Acre - UFAC |
+|  | Conselho Nacional de Desenvolvimento Científico e Tecnológico - CNPQ |
+|  | Instituto Chico Mendes de Conservação da Biodiversidade - ICMBio |
+|  | Instituto de Pesquisa Econômica Aplicada - IPEA |
+|  | Instituto Nacional de Metrologia, Qualidade e Tecnologia - INMETRO |
+|  | Instituto Federal do Espírito Santo - IFES |
+|  | Centro Federal de Educação Tecnológica de Minas Gerais - CEFET-MG |
+|  | Instituto Federal de Pernambuco - IFPE |
+|  | Instituto do Patrimônio Histórico e Artístico Nacional - IPHAN |
+|  | Fundação Universidade Federal de Ouro Preto - UFOP |
+|  | Universidade Tecnológica Federal do Paraná - UTFPR |
+|  | Centro Federal de Educação Tecnológica Celso Suckow da Fonseca - CEFET-RJ |
+|  | Agência Nacional de Vigilância Sanitária - ANVISA |
+|  | Universidade Federal de São Carlos - UFSCar |
+|  | Universidade Federal do Rio Grande - FURG |
+|  | Universidade do Rio de Janeiro - UNIRIO |
+|  | Fundação Universidade Federal de Sergipe - UFS |
+|  | Universidade Federal Rural de Pernambuco - UFRPE |
+|  | Departamento Nacional de Infraestrutura de Transportes - DNIT |
+|  | Universidade Federal Rural do Rio de Janeiro - UFRRJ |
+|  | Fundação Universidade do Amazonas - UFAM |
+|  | Fundação Universidade do Maranhão - UFMA |
+|  | Universidade Federal do Piauí - UFPI |
+|  | Universidade Federal de Juiz de Fora - UFJF |
+|  | Universidade Federal de Mato Grosso do Sul - UFMS |
+|  | Fundação Universidade Federal de Pelotas - UFPel |
+|  | Fundação Nacional do Índio - FUNAI |
+| JUNHO - 2022 | Universidade Federal do Triangulo Mineiro - UFTM |
+|  | Universidade Federal de Mato Grosso - UFTM |
+|  | Comissão Nacional de Energia Nuclear - CNEN |
+|  | Universidade Federal de Alagoas - UFAL |
+|  | Fundação Oswaldo Cruz - Fiocruz |
+|  | Colégio Pedro II - CP2 |
+|  | Fundação Universidade de Brasília - UNB |
+|  | Universidade Federal do Espirito Santo - UFES |
+|  | Universidade Federal de Goiás - UFG |
+|  | Universidade Federal do Pará - UFPA |
+|  | Universidade Federal de Viçosa - UFV |
+|  | Universidade Federal de Santa Maria - UFSM |
+|  | Fundação Universidade Federal de Uberlândia - UFU |
+|  | Universidade Federal do Ceará - UFC |
+|  | Universidade Federal de Santa Catarina - UFSC |
+|  | Universidade Federal do Paraná - UFPR |
+|  | Universidade Federal de Pernambuco - UFPE |
+| JULHO - 2022 | Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA |
+|  | Universidade Federal do Rio Grande do Sul - UFRGS |
+|  | Universidade Federal do Rio Grande do Norte - UFRN |
+|  | Universidade Federal da Paraíba - UFPB |
+|  | Universidade Federal da Bahia - UFBA |
+| AGOSTO - 2022 | Universidade Federal Fluminense - UFF |
+|  | Instituto Nacional de Colonização e Reforma Agrária - INCRA |
+|  | Universidade Federal de Minas Gerais - UFMG |
+|  | Departamento Nacional de Obras Contra as Secas - DNOCS |
+|  | Instituto Brasileiro de Geografia e Estatística - IBGE |
+|  | Universidade Federal Do Rio De Janeiro - UFRJ |
+|  | Fundação Nacional de Saúde - FUNASA |
+|  | Universidade Federal do Norte do Tocantins - UFNT |
+|  | Universidade Federal do Catalão - UFCAT |
+|  | Universidade Federal do Rondonópolis - UFR |
+|  | Universidade Federal do Agreste de Pernambuco - UFAPE |
+| SETEMBRO - 2022 | Universidade Federal do Jataí - UFJ |
+|  | Universidade Federal do Delta do Parnaíba - UFDPar |
+|  | Banco Central do Brasil - BACEN |

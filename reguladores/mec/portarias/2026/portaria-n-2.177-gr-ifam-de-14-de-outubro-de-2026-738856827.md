@@ -23,11 +23,16 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO AMAZONAS (
 
 **Art. 1º** Art. 1º Alterar na estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas (IFAM) Campus Manaus Centro, a Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Vice Coordenação do PPGET</p></td>      <td rowspan="1" colspan="1"><p>PPGET</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARA</p></td>      <td rowspan="1" colspan="1"><p>Vice Coordenação do PPGET</p></td>      <td rowspan="1" colspan="1"><p>PPGET</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>    </tbody>   </table>
+|  | NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- | --- |
+| DE | Vice Coordenação do PPGET | PPGET | FG-04 |
+| PARA | Vice Coordenação do PPGET | PPGET | S/F |
 
 **Art. 2º** Criar na estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas (IFAM) Campus Manaus Centro, a Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Editorial da Revista de Estudos e Pesquisas sobre o Ensino Tecnológico (EDUCITEC)</p></td>      <td rowspan="1" colspan="1"><p>Programa de Pós-Graduação em Ensino Tecnológico (PPGET)</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação Editorial da Revista de Estudos e Pesquisas sobre o Ensino Tecnológico (EDUCITEC) | Programa de Pós-Graduação em Ensino Tecnológico (PPGET) | FG-04 |
 
 **Art. 3º** Compete à Coordenação Editorial da Revista de Estudos e Pesquisas sobre o Ensino Tecnológico (EDUCITEC):
 

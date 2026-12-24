@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52497/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52497/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52497"
-sha256_texto: "6cd39c795ccb2f2ec88c6653e8c29b623698d26d8ea07aeae5bdcac184f7b180"
+sha256_texto: "3c479abd786b2c5390c1cf90bdf6727c147d1c4f171e77f5a3c2f7be7ec8b31d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 7, de 15 de maio de 2014
@@ -25,7 +25,13 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE DESPACHO ADUANEIRO DA INSPETORIA DA RECEITA FE
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nome</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Nº processo</p>    </td>   </tr>   <tr>    <td>    <p>CAMILA MARTINS</p>    </td>    <td>    <p>320.190.448-11</p>    </td>    <td>    <p>15165.721198/2014-67</p>    </td>   </tr>   <tr>    <td>    <p>MAYCOM VINICIUS SOUZA</p>    </td>    <td>    <p>080.939.139-20</p>    </td>    <td>    <p>15165.721199/2014-10</p>    </td>   </tr>   <tr>    <td>    <p>JOAO ALEX VIEIRA DOS SANTOS</p>    </td>    <td>    <p>092.633.989-33</p>    </td>    <td>    <p>15165.721200/2014-06</p>    </td>   </tr>   <tr>    <td>    <p>JANAINA PERUSSOLO DOS SANTOS</p>    </td>    <td>    <p>046.200.129-63</p>    </td>    <td>    <p>15165.721243/2014-83</p>    </td>   </tr>   <tr>    <td>    <p>MOISES BASILIO FERREIRA</p>    </td>    <td>    <p>017.518.489-57</p>    </td>    <td>    <p>15165.721246/2014-17</p>    </td>   </tr>  </table>
+| Nome | CPF | Nº processo |
+| --- | --- | --- |
+| CAMILA MARTINS | 320.190.448-11 | 15165.721198/2014-67 |
+| MAYCOM VINICIUS SOUZA | 080.939.139-20 | 15165.721199/2014-10 |
+| JOAO ALEX VIEIRA DOS SANTOS | 092.633.989-33 | 15165.721200/2014-06 |
+| JANAINA PERUSSOLO DOS SANTOS | 046.200.129-63 | 15165.721243/2014-83 |
+| MOISES BASILIO FERREIRA | 017.518.489-57 | 15165.721246/2014-17 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

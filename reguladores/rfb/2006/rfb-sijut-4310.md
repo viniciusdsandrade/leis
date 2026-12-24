@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4310/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4310/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4310"
-sha256_texto: "91b881879f53e01d5cdb7a6bf159079c1d41ec5a6d1f2a9e864fa3a8475557f8"
+sha256_texto: "8dbc1197988afee16da0a005301ba3e1e2c3156dca52ed9968c5a5845010ae44"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 29, de 22 de junho de 2006
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome do veículo: Urbanuss Ecoss Versão: Ônibus Urbano Capacidade de transporte: 63 (sessenta e três) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão a diesel Cilindradas: 4.800cm³ Marca: Busscar Fabricante: Busscar Ônibus S.A. Ano/modelo: 2006/2006
 
-<table>    <tbody><tr>    <td>    <p>Nome do veículo: Urbanuss Ecoss</p>    <p>Versão: Ônibus Urbano</p>    <p>Capacidade de transporte: 63 (sessenta e três)    pessoas sentadas, incluindo o condutor</p>    <p>Tipo de Ignição: por compressão a diesel</p>    <p>Cilindradas: 4.800cm³</p>     <p>Marca: Busscar</p>    <p>Fabricante: Busscar Ônibus S.A.</p>    <p>Ano/modelo: 2006/2006</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: Urbanuss Ecoss
+
+Versão: Ônibus Urbano
+
+Capacidade de transporte: 63 (sessenta e três) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 4.800cm³
+
+Marca: Busscar
+
+Fabricante: Busscar Ônibus S.A.
+
+Ano/modelo: 2006/2006

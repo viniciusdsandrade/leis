@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60723/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60723/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60723"
-sha256_texto: "60f5c271980fb96a70fb4ca3c0aa2e5e0ad8b13f4fa7098865a7036eeea24fd9"
+sha256_texto: "de80449eb934f4ed89a4903a9ef1abc10957d32f20d8c374f8e1c6aaae36fb64"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 13, de 2 de fevereiro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionadas, por não terem sido localizadas no endereço informado no CNPJ.
 
-<table>  			<col>  			<col>  			<tr>  				<td>  					<p>CNPJ</p>  				</td>  				<td>  					<p>Empresa - Nome Empresarial</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>60.845.542/0001-97</p>  				</td>  				<td>  					<p>INDUSTRIA METALURGICA TREMAG LTDA</p>  				</td>  			</tr>  		</table>
+| CNPJ | Empresa - Nome Empresarial |
+| --- | --- |
+| 60.845.542/0001-97 | INDUSTRIA METALURGICA TREMAG LTDA |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

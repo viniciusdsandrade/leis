@@ -27,4 +27,6 @@ GRAZIELA COSTA ARAÚJO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Laboratório  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente</p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF  </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Motivação</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HB Soluções Lta.</p><p></p></td>      <td rowspan="1" colspan="1"><p>2046043219</p><p></p></td>      <td rowspan="1" colspan="1"><p>Avenida São Paulo , 1875 - Bloco A - Vila São Domingos</p><p></p></td>      <td rowspan="1" colspan="1"><p>Sorocaba/SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>07.282.716/0001-78</p><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ | Motivação |
+| --- | --- | --- | --- | --- | --- |
+| HB Soluções Lta. | 2046043219 | Avenida São Paulo , 1875 - Bloco A - Vila São Domingos | Sorocaba/SP | 07.282.716/0001-78 |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45982/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45982/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45982"
-sha256_texto: "9eacb43683f4b021e70897b99bdbceaa34f61dd383496b9b96da8050bf9c899a"
+sha256_texto: "cf1193c245f51c0d44ba65f31d9c27b75f0a1b2788454d1e3dbeaf030129eedb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 44, de 6 de setembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Inaptidão do cadastro abaixo, em razão de a Pessoa Jurídica não ter sido localizada no endereço informado no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>RAZÃO SOCIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>10.454.872/0001-83</p>    </td>    <td>    <p>MASTER SERVICE TERCEIRIZAÇÃO LTDA -EPP</p>    </td>    <td>    <p>10580.727287/2013-11</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 10.454.872/0001-83 | MASTER SERVICE TERCEIRIZAÇÃO LTDA -EPP | 10580.727287/2013-11 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

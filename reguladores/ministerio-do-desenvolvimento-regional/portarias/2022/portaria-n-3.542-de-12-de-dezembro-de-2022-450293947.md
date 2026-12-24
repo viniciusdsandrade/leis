@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Paraúna</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>202</p></td>      <td rowspan="1" colspan="1"><p>30/11/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.018563/2022-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Águas Mornas</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>169</p></td>      <td rowspan="1" colspan="1"><p>03/12/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.018659/2022-83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Brusque</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>9.359</p></td>      <td rowspan="1" colspan="1"><p>01/12/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.018682/2022-78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Canelinha</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>3296</p></td>      <td rowspan="1" colspan="1"><p>01/12/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.018676/2022-11</p></td>     </tr>    </tbody>   </table>
+| **UF** | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| GO | Paraúna | Chuvas Intensas - 1.3.2.1.4 | 202 | 30/11/2022 | 59051.018563/2022-15 |
+| SC | Águas Mornas | Chuvas Intensas - 1.3.2.1.4 | 169 | 03/12/2022 | 59051.018659/2022-83 |
+| SC | Brusque | Chuvas Intensas - 1.3.2.1.4 | 9.359 | 01/12/2022 | 59051.018682/2022-78 |
+| SC | Canelinha | Chuvas Intensas - 1.3.2.1.4 | 3296 | 01/12/2022 | 59051.018676/2022-11 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

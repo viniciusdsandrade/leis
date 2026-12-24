@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61856/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61856/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61856"
-sha256_texto: "81bd3fd6047d08fa81df03bbe78f745b1974823b972030347a8828a7daef1d33"
+sha256_texto: "f3447009b96576e664a2c6ab06ef429aaaf7645743f3a4968be309a8035e742d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 1, de 9 de março de 2015
@@ -43,8 +43,12 @@ ANEXO ÚNICO
 
 Relação das pessoas jurídicas (CNPJs) excluídas do Parcelamento Especial (Paes)
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.034.368/0001-70</p>  		</td>  		<td>  			<p>15.843.303/0001-43</p>  		</td>  		<td>  			<p>51.676.336/0001-00</p>  		</td>  		<td>  			<p>64.116.734/0001-13</p>  		</td>  	</tr>  </table>
+| CNPJ | CNPJ | CNPJ | CNPJ |
+| --- | --- | --- | --- |
+| 00.034.368/0001-70 | 15.843.303/0001-43 | 51.676.336/0001-00 | 64.116.734/0001-13 |
 
 Relação da pessoa física (CPF) excluída do Parcelamento Especial (Paes)
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>017.570.408-20</p>  		</td>  		<td>  			<p>*****************</p>  		</td>  		<td>  			<p>*****************</p>  		</td>  		<td>  			<p>*****************</p>  		</td>  	</tr>  </table>
+| CPF | CPF | CPF | CPF |
+| --- | --- | --- | --- |
+| 017.570.408-20 | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |

@@ -111,4 +111,9 @@ d) Caso o animal, bem como seu genitor, ainda estiver em teste de progênie, apr
 
 Tabela 1. Produção mínima de leite em 305 dias
 
-<table><tr></tr><tr><td><p>Raça</p></td><td><p>Produção de leite em 305 dias (kg)</p></td></tr><tr><td><p>Gir</p></td><td><p>3.755</p></td></tr><tr><td><p>Guzerá</p></td><td><p>2.194</p></td></tr><tr><td><p>Sindi</p></td><td><p>1.688</p></td></tr><tr><td><p>Demais raças</p></td><td><p>1.688</p></td></tr></table>
+| Raça | Produção de leite em 305 dias (kg) |
+| --- | --- |
+| Gir | 3.755 |
+| Guzerá | 2.194 |
+| Sindi | 1.688 |
+| Demais raças | 1.688 |

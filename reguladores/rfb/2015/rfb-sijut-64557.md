@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64557/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64557/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64557"
-sha256_texto: "b7d7f36f0702ba131f40453e3a5442e9865d5f740201ccbe0ff33ce38cc69514"
+sha256_texto: "2191408c08db7cb637086c403a8a29c4ead83ec39dc37c1c926e7bb5c12ca813"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 42, de 25 de maio de 2015
@@ -43,4 +43,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ de pessoa jurídica excluída
 
-<table>  	<col>  	<tr>  		<td>  			<p>16.302.960/0001-46  			  			</p>  		</td>  	</tr>  </table>
+16.302.960/0001-46

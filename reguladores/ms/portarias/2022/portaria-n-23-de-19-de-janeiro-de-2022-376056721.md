@@ -29,7 +29,9 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Ficam desabilitados leitos da Unidade de Terapia Intensiva (UTI) Adulto Tipo I, do estabelecimento de saúde a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS DESABILITADOS</p></td>      <td rowspan="1" colspan="1"><p>TOTAL Nº DE LEITOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>230440</p></td>      <td rowspan="1" colspan="1"><p>ARACAJU</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DE CIRURGIA</p></td>      <td rowspan="1" colspan="1"><p>0002283</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>UTI I ADULTO</p></td>      <td rowspan="1" colspan="1"><p>26.96 - UTI I ADULTO</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO | Nº DE LEITOS DESABILITADOS | TOTAL Nº DE LEITOS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SE | 230440 | ARACAJU | HOSPITAL DE CIRURGIA | 0002283 | ESTADUAL | UTI I ADULTO | 26.96 - UTI I ADULTO | 8 | 0 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

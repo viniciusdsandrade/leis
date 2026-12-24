@@ -23,7 +23,15 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS - SEST consid
 
 **Art. 1º** Fixar o limite máximo do quadro de pessoal próprio da das empresas: Companhia de Geração Térmica de Energia Elétrica - CGTEE; Companhia Hidro Elétrica do São Francisco - Chesf; Centrais Elétricas Brasileiras S.A. - Eletrobras; Centrais Elétricas do Norte do Brasil - Eletronorte; Eletrobras Termonuclear S.A. - Eletronuclear; Eletrosul - Centrais Elétricas S.A; e Furnas - Centrais Elétricas S.A, conforme o números de vagas descritos a seguir:
 
-<table><tr></tr><tr><td><p>Empresa Estatal Federal</p></td><td><p>Quadro Permanente</p></td><td><p>Anistiados</p></td><td><p>Quadro Geral</p></td></tr><tr><td><p>CGTEE</p></td><td><p>413</p></td><td><p>0</p></td><td><p>413</p></td></tr><tr><td><p>Chesf</p></td><td><p>4.170</p></td><td><p>71</p></td><td><p>4.241</p></td></tr><tr><td><p>Eletrobras</p></td><td><p>979</p></td><td><p>132</p></td><td><p>1.111</p></td></tr><tr><td><p>Eletronorte</p></td><td><p>2.933</p></td><td><p>173</p></td><td><p>3.106</p></td></tr><tr><td><p>Eletronuclear</p></td><td><p>2.072</p></td><td><p>38</p></td><td><p>2.110</p></td></tr><tr><td><p>Eletrosul</p></td><td><p>1.223</p></td><td><p>267</p></td><td><p>1.490</p></td></tr><tr><td><p>Furnas</p></td><td><p>2.852</p></td><td><p>28</p></td><td><p>2.880</p></td></tr></table>
+| Empresa Estatal Federal | Quadro Permanente | Anistiados | Quadro Geral |
+| --- | --- | --- | --- |
+| CGTEE | 413 | 0 | 413 |
+| Chesf | 4.170 | 71 | 4.241 |
+| Eletrobras | 979 | 132 | 1.111 |
+| Eletronorte | 2.933 | 173 | 3.106 |
+| Eletronuclear | 2.072 | 38 | 2.110 |
+| Eletrosul | 1.223 | 267 | 1.490 |
+| Furnas | 2.852 | 28 | 2.880 |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas estatais federais ficam contabilizados, à exceção dos empregados com contrato de trabalho suspenso por motivo de aposentadoria por invalidez, os empregados efetivos, ingressantes por intermédio de concursos públicos, os empregados que possuem cargos, empregos ou funções comissionadas, os empregados e servidores cedidos, os empregados anistiados com base na Lei nº 8.878, de 11.5.1994, os empregados reintegrados, os empregados contratados por prazo determinado e os empregados que estão afastados por doença, por acidente de trabalho ou por qualquer outra razão.
 

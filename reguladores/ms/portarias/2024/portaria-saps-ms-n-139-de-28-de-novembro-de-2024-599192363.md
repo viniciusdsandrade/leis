@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE SUBSTITUTO, no uso da atribuiçã
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.140286/2023-91</p></td>      <td rowspan="1" colspan="1"><p>XXX.528.962-XX</p></td>      <td rowspan="1" colspan="1"><p>ALCINÉIA OLIVEIRA DE ARAÚJO BENÍCIO</p></td>      <td rowspan="1" colspan="1"><p>3305850</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>JAPERI</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.140286/2023-91 | XXX.528.962-XX | ALCINÉIA OLIVEIRA DE ARAÚJO BENÍCIO | 3305850 | RJ | JAPERI | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.140286/2023-91</p></td>      <td rowspan="1" colspan="1"><p>XXX.528.962-XX</p></td>      <td rowspan="1" colspan="1"><p>ALCINÉIA OLIVEIRA DE ARAÚJO BENÍCIO</p></td>      <td rowspan="1" colspan="1"><p>3305850</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>MIGUEL PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>07/10/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.140286/2023-91 | XXX.528.962-XX | ALCINÉIA OLIVEIRA DE ARAÚJO BENÍCIO | 3305850 | RJ | MIGUEL PEREIRA | 07/10/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

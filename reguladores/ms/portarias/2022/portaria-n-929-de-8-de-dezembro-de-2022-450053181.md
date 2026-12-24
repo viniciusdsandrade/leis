@@ -31,7 +31,10 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica habilitado, como Unidade de Assistência de Alta Complexidade em Oncologia - UNACON com Serviço de Radioterapia de Complexo Hospitalar, códigos 17.06 e 17.15, o estabelecimento a seguir relacionado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (CÓDIGO DO CNES)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (Descrição)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Casa de Misericórdia de Patos de Minas/ Patos de Minas/MG</p></td>      <td rowspan="1" colspan="1"><p>9650105</p></td>      <td rowspan="1" colspan="1"><p>20.734.323/0002-05</p></td>      <td rowspan="1" colspan="1"><p>17.06</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Assistência de Alta Complexidade em Oncologia (UNACON)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro Oncológico AZ/ Patos de Minas/MG</p></td>      <td rowspan="1" colspan="1"><p>6442560</p></td>      <td rowspan="1" colspan="1"><p>05.643.344/0001-32</p></td>      <td rowspan="1" colspan="1"><p>17.15</p></td>      <td rowspan="1" colspan="1"><p>Serviço de Radioterapia de Complexo Hospitalar</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO (CÓDIGO DO CNES) | TIPO DE HABILITAÇÃO (Descrição) |
+| --- | --- | --- | --- | --- |
+| Santa Casa de Misericórdia de Patos de Minas/ Patos de Minas/MG | 9650105 | 20.734.323/0002-05 | 17.06 | Unidade de Assistência de Alta Complexidade em Oncologia (UNACON) |
+| Centro Oncológico AZ/ Patos de Minas/MG | 6442560 | 05.643.344/0001-32 | 17.15 | Serviço de Radioterapia de Complexo Hospitalar |
 
 **Art. 2º** A validade desta habilitação será de 24 (vinte e quatro) meses, e neste período os estabelecimentos de saúde serão monitorados pela CGAE/DAET/SAES/MS, para verificação do cumprimento dos parâmetros estabelecidos.
 

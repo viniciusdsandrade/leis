@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a Situação de Emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Cotegipe</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>113</p></td>      <td rowspan="1" colspan="1"><p>31/12/2020</p></td>      <td rowspan="1" colspan="1"><p>59051.010558/2021-83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>São Francisco do Sul</p></td>      <td rowspan="1" colspan="1"><p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>3.518</p></td>      <td rowspan="1" colspan="1"><p>01/01/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.010523/2021-44</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Cotegipe | Estiagem - 1.4.1.1.0 | 113 | 31/12/2020 | 59051.010558/2021-83 |
+| SC | São Francisco do Sul | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 3.518 | 01/01/2021 | 59051.010523/2021-44 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

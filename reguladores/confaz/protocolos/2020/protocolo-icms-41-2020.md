@@ -131,12 +131,26 @@ Redação original, efeitos até 24.11.25.
 
 ## Anexo I — ESTABELECIMENTO ENCOMENDANTE (MATO GROSSO)
 
-<table><tbody><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>I.E.</p> </td> <td> <p>C.N.P.J.</p> </td> </tr><tr><td> <p>CJ SELECTA S.A.</p> </td> <td> <p>Primavera do Leste – MT</p> </td> <td> <p>13.426.111-9</p> </td> <td> <p>00.969.790/0019-47</p> </td> </tr><tr><td colspan="4"> <p>Endereço: Av. Campo Grande, nº 998, Sala 09. Bairro Cidade Primavera I. CEP: 78.850‑000 – Primavera do Leste/MT.</p> </td> </tr></tbody></table>
+<table>
+<tr><td>RAZÃO SOCIAL</td><td>MUNICÍPIO</td><td>I.E.</td><td>C.N.P.J.</td></tr>
+<tr><td>CJ SELECTA S.A.</td><td>Primavera do Leste – MT</td><td>13.426.111-9</td><td>00.969.790/0019-47</td></tr>
+<tr><td colspan="4">Endereço: Av. Campo Grande, nº 998, Sala 09. Bairro Cidade Primavera I. CEP: 78.850‑000 – Primavera do Leste/MT.</td></tr>
+</table>
 
 ## ANEXO I — ESTABELECIMENTOS ENCOMENDANTES (MATO GROSSO)
 
-<table><tbody><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p></p> <p>MUNICÍPIO</p> <p></p> </td> <td> <p></p> <p>I.E.</p> <p></p> </td> <td> <p></p> <p>C.N.P.J.</p> <p></p> </td> </tr><tr><td> <p>CJ SELECTA S.A.</p> </td> <td> <p>Barra do Garças – MT</p> </td> <td> <p>13.401.201-1</p> </td> <td> <p>00.969.790/0018-66</p> </td> </tr><tr><td colspan="4"> <p>Endereço: Rua Carlos Gomes, nº 43, Quadra 20, Lote 04, Salas 01 e 02 – Bairro Campinas – Barra do Garças/MT – CEP 78.600-000.</p> </td> </tr><tr><td> <p>CJ SELECTA S.A.</p> </td> <td> <p>Querência – MT</p> </td> <td> <p>13.426.111-9</p> </td> <td> <p>00.969.790/0019-47</p> </td> </tr><tr><td colspan="4"> <p>Endereço: Av. Central, nº 1290, Quadra 01, Lote 02A 04A, sala 05, 1º andar, Setor D, CEP: 78.643‑000 – Querência/MT.</p> </td> </tr></tbody></table>
+<table>
+<tr><td>RAZÃO SOCIAL</td><td>MUNICÍPIO</td><td>I.E.</td><td>C.N.P.J.</td></tr>
+<tr><td>CJ SELECTA S.A.</td><td>Barra do Garças – MT</td><td>13.401.201-1</td><td>00.969.790/0018-66</td></tr>
+<tr><td colspan="4">Endereço: Rua Carlos Gomes, nº 43, Quadra 20, Lote 04, Salas 01 e 02 – Bairro Campinas – Barra do Garças/MT – CEP 78.600-000.</td></tr>
+<tr><td>CJ SELECTA S.A.</td><td>Querência – MT</td><td>13.426.111-9</td><td>00.969.790/0019-47</td></tr>
+<tr><td colspan="4">Endereço: Av. Central, nº 1290, Quadra 01, Lote 02A 04A, sala 05, 1º andar, Setor D, CEP: 78.643‑000 – Querência/MT.</td></tr>
+</table>
 
 ## ANEXO II — ESTABELECIMENTO INDUSTRIALIZADOR (MINAS GERAIS)
 
-<table><tbody><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>I.E.</p> </td> <td> <p>C.N.P.J.</p> </td> </tr><tr><td> <p>CJ SELECTA S.A.</p> </td> <td> <p>Araguari – MG</p> </td> <td> <p>035193694.00-64</p> </td> <td> <p>00.969.790/0005-41</p> </td> </tr><tr><td colspan="4"> <p>Endereço: Rod. MG 029, S/Nº, Km 2,6, Distrito Industrial, CEP: 38.446-306 – Araguari/MG.</p> </td> </tr></tbody></table>
+<table>
+<tr><td>RAZÃO SOCIAL</td><td>MUNICÍPIO</td><td>I.E.</td><td>C.N.P.J.</td></tr>
+<tr><td>CJ SELECTA S.A.</td><td>Araguari – MG</td><td>035193694.00-64</td><td>00.969.790/0005-41</td></tr>
+<tr><td colspan="4">Endereço: Rod. MG 029, S/Nº, Km 2,6, Distrito Industrial, CEP: 38.446-306 – Araguari/MG.</td></tr>
+</table>

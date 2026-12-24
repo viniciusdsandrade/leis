@@ -25,9 +25,17 @@ A Presidenta do Conselho Federal de Nutrição (CFN), no exercício das competê
 
 CRN-6 - PROPOSTA ORÇAMENTÁRIA - 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITAS - R$</p></td>      <td rowspan="1" colspan="1"><p>%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 12.094.450,00</p></td>      <td rowspan="1" colspan="1"><p>95,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 603.395,00</p></td>      <td rowspan="1" colspan="1"><p>4,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 12.697.845,00</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>    </tbody>   </table>
+| RECEITAS - R$ | % |
+| --- | --- |
+| Receita Corrente: 12.094.450,00 | 95,25 |
+| Receita Capital: 603.395,00 | 4,75 |
+| TOTAL: 12.697.845,00 | 100 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESPESA - R$</p></td>      <td rowspan="1" colspan="1"><p>%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 12.094.450,00</p></td>      <td rowspan="1" colspan="1"><p>95,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 603.395,00</p></td>      <td rowspan="1" colspan="1"><p>4,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 12.697.845,00</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>    </tbody>   </table>
+| DESPESA - R$ | % |
+| --- | --- |
+| Receita Corrente: 12.094.450,00 | 95,25 |
+| Receita Capital: 603.395,00 | 4,75 |
+| TOTAL: 12.697.845,00 | 100 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

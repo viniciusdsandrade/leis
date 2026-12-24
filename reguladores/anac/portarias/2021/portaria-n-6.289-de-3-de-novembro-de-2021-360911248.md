@@ -31,11 +31,25 @@ Considerando o que consta do processo nº 00058.046175/2021-31, resolve:
 
 Receita Teto
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código ICAO</p></td>      <td rowspan="1" colspan="1"><p>Aeroporto</p></td>      <td rowspan="1" colspan="1"><p>RT (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBGO</p></td>      <td rowspan="1" colspan="1"><p>Goiânia / GO - Santa Genoveva</p></td>      <td rowspan="1" colspan="1"><p>42,0511</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBSL</p></td>      <td rowspan="1" colspan="1"><p>São Luís / MA - Marechal Cunha Machado</p></td>      <td rowspan="1" colspan="1"><p>41,2622</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBTE</p></td>      <td rowspan="1" colspan="1"><p>Teresina / PI - Senador Petrônio Portella</p></td>      <td rowspan="1" colspan="1"><p>41,4564</p></td>     </tr>    </tbody>   </table>
+| Código ICAO | Aeroporto | RT (R$) |
+| --- | --- | --- |
+| SBGO | Goiânia / GO - Santa Genoveva | 42,0511 |
+| SBSL | São Luís / MA - Marechal Cunha Machado | 41,2622 |
+| SBTE | Teresina / PI - Senador Petrônio Portella | 41,4564 |
 
 Tarifa de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor sobre o peso bruto verificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 1,0955</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações:</p><p>1. Cobrança mínima: R$ 73,09 (setenta e três reais e nove centavos);</p><p>2. Esta tabela aplica-se à carga com permanência máxima de 24 (vinte e quatro) horas no TECA;</p><p>3. Excedido o prazo de 24 (vinte e quatro) horas após a entrada da carga no TECA, deverão ser aplicadas as tarifas de armazenagem e capatazia vigentes no aeroporto.</p></td>     </tr>    </tbody>   </table>
+Valor sobre o peso bruto verificado
+
+R$ 1,0955
+
+Observações:
+
+1. Cobrança mínima: R$ 73,09 (setenta e três reais e nove centavos);
+
+2. Esta tabela aplica-se à carga com permanência máxima de 24 (vinte e quatro) horas no TECA;
+
+3. Excedido o prazo de 24 (vinte e quatro) horas após a entrada da carga no TECA, deverão ser aplicadas as tarifas de armazenagem e capatazia vigentes no aeroporto.
 
 **Art. 2º** Os novos valores passam a vigorar na Data de Eficácia do Contrato de Concessão.
 
@@ -73,4 +87,11 @@ Neste sentido, todos os dados de tetos tarifários são armazenados com 4 casas 
 
 A tabela adiante indica a quantidade de casas decimais da publicação e os percentuais aplicados de acordo com a cláusula 3.2 do Anexo 4 - Tarifas.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Quantidade de casas decimais publicadas e respectiva atualização aplicada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarifas</p></td>      <td rowspan="1" colspan="1"><p>Decimais</p></td>      <td rowspan="1" colspan="1"><p>Reajuste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Teto</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,3112%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Teto Tarifário de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>4,3112%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Teto Tarifário de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito - Cobrança mínima</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>4,3112%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Quantidade de casas decimais publicadas e respectiva atualização aplicada</td></tr>
+<tr><td>Tarifas</td><td>Decimais</td><td>Reajuste</td></tr>
+<tr><td>Receita Teto</td><td>4</td><td>4,3112%</td></tr>
+<tr><td>Teto Tarifário de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito</td><td>4</td><td>4,3112%</td></tr>
+<tr><td>Teto Tarifário de Capatazia da Carga Importada em Trânsito e Carga Exportada em Trânsito - Cobrança mínima</td><td>2</td><td>4,3112%</td></tr>
+</table>

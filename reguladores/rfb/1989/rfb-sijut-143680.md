@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143680
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143680/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143680"
-sha256_texto: "67da4b84cb9d0d5483884e203a7d30fb265efd59db7071d624df4b6ae83cd3f3"
+sha256_texto: "b7b2063b5af11324266cb8890cf7294593bc0a289df89ba065c27795629ffc1c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 206, de 17 de novembro de 1989
@@ -25,7 +25,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 14 a 20 de novembro de 1989, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>14.11.89</p>    </td>    <td>    <p>5,7441</p>    </td>   </tr>   <tr>    <td>    <p>15.11.89</p>    </td>    <td>    <p>5,8403</p>    </td>   </tr>   <tr>    <td>    <p>16.11.89</p>    </td>    <td>    <p>5,8403</p>    </td>   </tr>   <tr>    <td>    <p>17.11.89</p>    </td>    <td>    <p>5,9400</p>    </td>   </tr>   <tr>    <td>    <p>18.11.89</p>    </td>    <td>    <p>6,0414</p>    </td>   </tr>   <tr>    <td>    <p>19.11.89</p>    </td>    <td>    <p>6,0414</p>    </td>   </tr>   <tr>    <td>    <p>20.11.89</p>    </td>    <td>    <p>6,0414</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 14.11.89 | 5,7441 |
+| 15.11.89 | 5,8403 |
+| 16.11.89 | 5,8403 |
+| 17.11.89 | 5,9400 |
+| 18.11.89 | 6,0414 |
+| 19.11.89 | 6,0414 |
+| 20.11.89 | 6,0414 |
 
 SANDRO MARTINS SILVA
 

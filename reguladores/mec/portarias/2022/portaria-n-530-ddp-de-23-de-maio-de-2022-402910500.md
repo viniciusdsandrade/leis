@@ -27,6 +27,11 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Thayane Lodete Bilésimo</p></td>      <td rowspan="1" colspan="1"><p>9,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Maria Luísa Tonetto</p></td>      <td rowspan="1" colspan="1"><p>8,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Fernando Reus da Rosa</p></td>      <td rowspan="1" colspan="1"><p>7,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Maria Cristina Guth</p></td>      <td rowspan="1" colspan="1"><p>7,41</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Thayane Lodete Bilésimo | 9,35 |
+| 2º | Maria Luísa Tonetto | 8,61 |
+| 3º | Fernando Reus da Rosa | 7,73 |
+| 4º | Maria Cristina Guth | 7,41 |
 
 ELIETE WARQUEN BAHIA COSTA

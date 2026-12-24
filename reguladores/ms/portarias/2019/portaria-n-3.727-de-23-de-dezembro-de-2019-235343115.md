@@ -29,4 +29,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>NO_PROPOSTA</p></td><td><p>VALOR_PROPOSTA</p></td><td><p>CÓDIGO_EMENDA</p></td><td><p>VALOR_PARLAMENTAR</p></td><td><p>FUNCIONAL_PROGRAMÁTICA</p></td></tr><tr><td><p>AC</p></td><td><p>BRASILEIA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000281257201900</p></td><td><p>150.000,00</p></td><td><p>24240001</p></td><td><p>150.000,00</p></td><td><p>1030120152E890012</p></td></tr><tr><td><p>AL</p></td><td><p>OLHO D'AGUA GRANDE</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DO MUNICÍPIO DE OLHO DAGUA GRANDE</p></td><td><p>36000277506201900</p></td><td><p>150.000,00</p></td><td><p>22890003</p></td><td><p>150.000,00</p></td><td><p>1030120152E890027</p></td></tr><tr><td><p>AC</p></td><td><p>TARAUACA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE TARAUACA</p></td><td><p>36000281254201900</p></td><td><p>399.032,00</p></td><td><p>29140007</p></td><td><p>399.032,00</p></td><td><p>1030120152E890012</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CÓDIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AC | BRASILEIA | FUNDO MUNICIPAL DE SAÚDE | 36000281257201900 | 150.000,00 | 24240001 | 150.000,00 | 1030120152E890012 |
+| AL | OLHO D'AGUA GRANDE | FUNDO MUNICIPAL DE SAÚDE DO MUNICÍPIO DE OLHO DAGUA GRANDE | 36000277506201900 | 150.000,00 | 22890003 | 150.000,00 | 1030120152E890027 |
+| AC | TARAUACA | FUNDO MUNICIPAL DE SAÚDE DE TARAUACA | 36000281254201900 | 399.032,00 | 29140007 | 399.032,00 | 1030120152E890012 |

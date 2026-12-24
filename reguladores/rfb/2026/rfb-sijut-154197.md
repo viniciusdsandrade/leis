@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154197
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154197/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154197"
-sha256_texto: "eb3d05b8d8013fe7cbb414a51a8829ca9b50b1952df06e0b6edfc28c01db57a0"
+sha256_texto: "22ad7edaa6d85e3563b1b90d9f04f12b22c15fa2eba1dc8cecd5f934fa68c025"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo Cosit nº 43, de 19 de outubro de 2026
@@ -33,8 +33,50 @@ ANEXO ÚNICO
 
 Anexo Único
 
-<table>   <tr>    <td>    <p>Nome do veículo: Horizon</p>    <p>Capacidade de passageiros: de 10 até 67</p>    <p>Tipo de ignição: eletrônica</p>    <p>Potência: 300 kW</p>    </td>   </tr>   <tr>    <td>    <p>Fabricante: Mascarello</p>    <p>Ano/Modelo: 2025/2026, 2026/2026, 2026/2027</p>    <p>Versão: urbano</p>    <p>Volume interno do habitáculo (dm³): 47.491,53</p>    </td>   </tr>  </table>
+Nome do veículo: Horizon
 
-<table>   <tr>    <td>    <p>Nome do veículo: Horizon</p>    <p>Capacidade de passageiros: de 10 até 52</p>    <p>Tipo de ignição: eletrônica</p>    <p>Potência: 165 kW, 280 kW, 470 kW, 520 kW e    588 kW</p>    </td>   </tr>   <tr>    <td>    <p>Fabricante: Mascarello</p>    <p>Ano/Modelo: 2025/2026, 2026/2026, 2026/2027</p>    <p>Versão: urbano</p>    <p>Volume interno do habitáculo (dm³): 57.710,07</p>    </td>   </tr>  </table>
+Capacidade de passageiros: de 10 até 67
 
-<table>   <tr>    <td>    <p>Nome do veículo:    Horizon</p>    <p>Capacidade de    passageiros: de 10 até 77</p>    <p>Tipo de ignição:    eletrônica</p>    <p>Cilindrada (cm³): 425    kW</p>    </td>   </tr>   <tr>    <td>    <p>Fabricante:    Mascarello</p>    <p>Ano/Modelo:    2025/2026, 2026/2026, 2026/2027</p>    <p>Versão: urbano</p>    <p>Volume interno do    habitáculo (dm³): 57.710,07</p>    </td>   </tr>  </table>
+Tipo de ignição: eletrônica
+
+Potência: 300 kW
+
+Fabricante: Mascarello
+
+Ano/Modelo: 2025/2026, 2026/2026, 2026/2027
+
+Versão: urbano
+
+Volume interno do habitáculo (dm³): 47.491,53
+
+Nome do veículo: Horizon
+
+Capacidade de passageiros: de 10 até 52
+
+Tipo de ignição: eletrônica
+
+Potência: 165 kW, 280 kW, 470 kW, 520 kW e 588 kW
+
+Fabricante: Mascarello
+
+Ano/Modelo: 2025/2026, 2026/2026, 2026/2027
+
+Versão: urbano
+
+Volume interno do habitáculo (dm³): 57.710,07
+
+Nome do veículo: Horizon
+
+Capacidade de passageiros: de 10 até 77
+
+Tipo de ignição: eletrônica
+
+Cilindrada (cm³): 425 kW
+
+Fabricante: Mascarello
+
+Ano/Modelo: 2025/2026, 2026/2026, 2026/2027
+
+Versão: urbano
+
+Volume interno do habitáculo (dm³): 57.710,07

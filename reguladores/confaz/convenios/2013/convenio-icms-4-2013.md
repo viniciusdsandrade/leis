@@ -31,7 +31,9 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NBM/SH</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>"Riser" de perfuração</p> </td> <td> <p>7304.29</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NBM/SH |
+| --- | --- | --- |
+| 3 | "Riser" de perfuração | 7304.29 |
 
 ”
 

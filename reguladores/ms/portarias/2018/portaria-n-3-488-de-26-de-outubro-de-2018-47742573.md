@@ -55,4 +55,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>ESTABELECIMENTO</p></td><td><p>COMPONENTE</p></td><td><p>GESTÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>250690</p></td><td><p>ITABAIANA</p></td><td><p>6644996</p></td><td><p>Hospital Regional de Itabaiana</p></td><td><p>Porta de Entrada Hospitalar de Urgência</p></td><td><p>ESTADUAL</p></td><td><p>1.200.000,00</p></td></tr></table>
+| IBGE | MUNICÍPIO | CNES | ESTABELECIMENTO | COMPONENTE | GESTÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| 250690 | ITABAIANA | 6644996 | Hospital Regional de Itabaiana | Porta de Entrada Hospitalar de Urgência | ESTADUAL | 1.200.000,00 |

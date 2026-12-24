@@ -27,30 +27,50 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SOFTVAR SOLUÇÕES EM INFORMÁTICA LTDA - ME.</p> </td> <td> <p>06.246.012/0001-87</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3042014, nome: MainRetail - CachRegister., versão: 1.7, código MD-5: 118FE4E6132B4C22FBF3633CFD200757 *CASHREGISTER</p> </td> </tr><tr><td> <p>SIDIINFO SISTEMAS DIGITAIS INFORMÁTICA LTDA ME</p> </td> <td> <p>04.260.756/0001-20</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3142014, nome: SDPDV, versão: 5.6.0.406, código MD-5: B9FFA5CB26CEE4A15902702407C94FAB*SDPDV</p> </td> </tr><tr><td> <p>JPA DE MELO TECNOLOGIA - ME</p> </td> <td> <p>16.878.244/0001-01</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3152014, nome: MDPDV, versão: 10.4, código MD-5: 901F69A4AD251397E3DE8EFE5603EC0D *MDPDV</p> </td> </tr><tr><td> <p>BEMATECH S.A</p> </td> <td> <p>82.373.077/0001-71</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3172014, nome: Bematech Varejo, versão: 2014.11, código MD-5: 83D9EF1E5FCA6F42BCBA2F431D9FAEB8 *IPDVLIB</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOFTVAR SOLUÇÕES EM INFORMÁTICA LTDA - ME. | 06.246.012/0001-87 | Laudo de Análise Funcional de PAF-ECF número: POL3042014, nome: MainRetail - CachRegister., versão: 1.7, código MD-5: 118FE4E6132B4C22FBF3633CFD200757 \*CASHREGISTER |
+| SIDIINFO SISTEMAS DIGITAIS INFORMÁTICA LTDA ME | 04.260.756/0001-20 | Laudo de Análise Funcional de PAF-ECF número: POL3142014, nome: SDPDV, versão: 5.6.0.406, código MD-5: B9FFA5CB26CEE4A15902702407C94FAB\*SDPDV |
+| JPA DE MELO TECNOLOGIA - ME | 16.878.244/0001-01 | Laudo de Análise Funcional de PAF-ECF número: POL3152014, nome: MDPDV, versão: 10.4, código MD-5: 901F69A4AD251397E3DE8EFE5603EC0D \*MDPDV |
+| BEMATECH S.A | 82.373.077/0001-71 | Laudo de Análise Funcional de PAF-ECF número: POL3172014, nome: Bematech Varejo, versão: 2014.11, código MD-5: 83D9EF1E5FCA6F42BCBA2F431D9FAEB8 \*IPDVLIB |
 
 2\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>KOINONIA SOFTWARE LTDA.</p> </td> <td> <p>85.093.250/0001-76</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0592014,  nome: Ponto de Venda Hábil, versão: 7.3, código MD5: 6B19A44DE31DF47999BE5DF683175766</p> </td> </tr><tr><td> <p>KOINONIA SOFTWARE LTDA.</p> </td> <td> <p>85.093.250/0001-76</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0602014,  nome: PDV do Hábil Enterprise, versão: 1.5, código MD5: 879BB5C1518936A902E00E526EDEB12E</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| KOINONIA SOFTWARE LTDA. | 85.093.250/0001-76 | Laudo de Análise Funcional de PAF-ECF número: IFL0592014, nome: Ponto de Venda Hábil, versão: 7.3, código MD5: 6B19A44DE31DF47999BE5DF683175766 |
+| KOINONIA SOFTWARE LTDA. | 85.093.250/0001-76 | Laudo de Análise Funcional de PAF-ECF número: IFL0602014, nome: PDV do Hábil Enterprise, versão: 1.5, código MD5: 879BB5C1518936A902E00E526EDEB12E |
 
 3\. Universidade Federal de Goiás - UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SIAGRI SISTEMAS DE GESTÃO LTDA.</p> </td> <td> <p>02.435.301/0001-73</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF</p> <p>número: UFG0192014, nome: SIAGRI AGRIBUSINESS - PONTO DE VENDAS, versão: 3.5.17.0, código MD-5:</p> <p>de1b517ac96c44ef067074fbce3f1ed1*SAgrVecf</p> </td> </tr><tr><td> <p>CGM DESENVOLVIMENTO DE SISTEMAS LTDA - ME</p> </td> <td> <p>11.150.472/0001-47</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF</p> <p>número: UFG0202014, nome: ACTUS, versão: 2.03t, código MD-5: 2a526fd1f2070688c4d5816dd9dac870 *actus</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SIAGRI SISTEMAS DE GESTÃO LTDA. | 02.435.301/0001-73 | Laudo de Análise Funcional PAF-ECF<br>número: UFG0192014, nome: SIAGRI AGRIBUSINESS - PONTO DE VENDAS, versão: 3.5.17.0, código MD-5:<br>de1b517ac96c44ef067074fbce3f1ed1\*SAgrVecf |
+| CGM DESENVOLVIMENTO DE SISTEMAS LTDA - ME | 11.150.472/0001-47 | Laudo de Análise Funcional PAF-ECF<br>número: UFG0202014, nome: ACTUS, versão: 2.03t, código MD-5: 2a526fd1f2070688c4d5816dd9dac870 \*actus |
 
 4\. Universidade Vale do Rio Doce - UNIVALE - FPF
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>HW SISTEMAS E COMPUTADORES LTDA</p> </td> <td> <p>03.530.705/0001-09</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FPF0162014, nome: FISCAL, versão: 4.1, código MD5: 2c69152c5c17736bb8aef35335dd37fe</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| HW SISTEMAS E COMPUTADORES LTDA | 03.530.705/0001-09 | Laudo de Análise Funcional de PAF-ECF número: FPF0162014, nome: FISCAL, versão: 4.1, código MD5: 2c69152c5c17736bb8aef35335dd37fe |
 
 5\. Pontifícia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0272014R1, nome: EASY LINX FRENTE LOJA, versão: V02.09, código MD-5:  34637b1ab1b6d86b01933a66a513747e</p> </td> </tr><tr><td> <p>VISUAL MIX LTDA</p> </td> <td> <p>01.548.637/0001-80</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0702014, nome: VISUAL STORE, versão: 100a-005, código MD-5:  bb9db82ec504bebf0eddb9f786ddfbd0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: PSP0272014R1, nome: EASY LINX FRENTE LOJA, versão: V02.09, código MD-5: 34637b1ab1b6d86b01933a66a513747e |
+| VISUAL MIX LTDA | 01.548.637/0001-80 | Laudo de Análise Funcional de PAF-ECF número: PSP0702014, nome: VISUAL STORE, versão: 100a-005, código MD-5: bb9db82ec504bebf0eddb9f786ddfbd0 |
 
 6\. Universidade Potiguar - UNP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>OLIMPUS TECNOLOGIA EM SISTEMAS LTDA.</p> </td> <td> <p>07.557.635/0001-33</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNP1302014, nome: CRONOS PDV,  versão: 2.2.96, código MD-5: 6a56bf7f8cf0c0c4561574cab2a7a52f*PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| OLIMPUS TECNOLOGIA EM SISTEMAS LTDA. | 07.557.635/0001-33 | Laudo de Análise Funcional de PAF-ECF número: UNP1302014, nome: CRONOS PDV, versão: 2.2.96, código MD-5: 6a56bf7f8cf0c0c4561574cab2a7a52f\*PDV |
 
 7\. Universidade Luterana do Brasil - ( ULBRA)
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SGI SISTEMAS DE INFORMATIZACAO LTDA - EP</p> </td> <td> <p>85.185.841/0001-73</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: ULB0042014, nome: SÓLIDUS PDV, versão: 1.3.0, código MD-5: 2AFE551DCEAC4DF7455F001C1AD607F0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SGI SISTEMAS DE INFORMATIZACAO LTDA - EP | 85.185.841/0001-73 | Laudo de Análise Funcional PAF-ECF número: ULB0042014, nome: SÓLIDUS PDV, versão: 1.3.0, código MD-5: 2AFE551DCEAC4DF7455F001C1AD607F0 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -25,7 +25,9 @@ Considerando os pareceres favoráveis dos respectivos gestores locais do SUS, re
 
 **Art. 1º** Fica habilitada a unidade de saúde abaixo no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 12 leitos, em regime de Hospital Dia:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>PR</p></td><td><p>Umuarama</p></td><td><p>7845138</p></td><td><p>81.270.548/0002-34</p></td><td><p>União Oeste Paranaense de Estudos de Combate ao Câncer - UOPECAN</p></td><td><p>Estadual</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| PR | Umuarama | 7845138 | 81.270.548/0002-34 | União Oeste Paranaense de Estudos de Combate ao Câncer - UOPECAN | Estadual |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará alteração no teto financeiro do estado e/ou município.
 

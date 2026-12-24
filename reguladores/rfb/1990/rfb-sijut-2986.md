@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2986/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2986/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2986"
-sha256_texto: "d9029b0ff50b8965f03155f9de5fe40e2fcadf95fa0e440cad39b7b782b0e90a"
+sha256_texto: "19ac822171815459137a6ed556eb0b4972c424f34e37aff0dca11e0f69b98aa8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 179, de 28 de setembro de 1990
@@ -27,7 +27,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 25 de setembro a 01 de outubro de 1990 é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR    (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>25.09.90</p>    </td>    <td>    <p>64,0417</p>    </td>   </tr>   <tr>    <td>    <p>26.09.90</p>    </td>    <td>    <p>64,4889</p>    </td>   </tr>   <tr>    <td>    <p>27.09.90</p>    </td>    <td>    <p>64,9392</p>    </td>   </tr>   <tr>    <td>    <p>28.09.90</p>    </td>    <td>    <p>65,6852 </p>    </td>   </tr>   <tr>    <td>    <p>29.09.90</p>    </td>    <td>    <p>66,6465</p>    </td>   </tr>   <tr>    <td>    <p>30.09.90</p>    </td>    <td>    <p>66,6465</p>    </td>   </tr>   <tr>    <td>    <p>01.10.90</p>    </td>    <td>    <p>66,6465</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 25.09.90 | 64,0417 |
+| 26.09.90 | 64,4889 |
+| 27.09.90 | 64,9392 |
+| 28.09.90 | 65,6852 |
+| 29.09.90 | 66,6465 |
+| 30.09.90 | 66,6465 |
+| 01.10.90 | 66,6465 |
 
 SANDRO MARTINS SILVA
 

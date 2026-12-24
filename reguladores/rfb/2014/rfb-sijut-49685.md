@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49685/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49685/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49685"
-sha256_texto: "c2320626ba966d866651bb5a62522f831b099da9a75e2c385d5a8a662501c0da"
+sha256_texto: "ebe01795de66c141fbd3cdb3ee7ea87a66be020b5abb02a797dfc8a880eed59a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 1, de 3 de fevereiro de 2014
@@ -25,11 +25,16 @@ O Inspetor - Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortal
 
 **Art. 1º** Incluído no Registro de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>VINICIUS LEITÃO VASCONCELOS </p>    </td>    <td>    <p>771.096.433-87 </p>    </td>    <td>    <p>11131.720018/2014-66 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| VINICIUS LEITÃO VASCONCELOS | 771.096.433-87 | 11131.720018/2014-66 |
 
 **Art. 2º** Incluídos no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>DAVID DE OLIVEIRA E SILVA </p>    </td>    <td>    <p>821.701.263-68 </p>    </td>    <td>    <p>11131.720056/2014-19 </p>    </td>   </tr>   <tr>    <td>    <p>UITALO DA SILVA MONTEIRO </p>    </td>    <td>    <p>023.704.463-31 </p>    </td>    <td>    <p>11131.720015/2014-22 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| DAVID DE OLIVEIRA E SILVA | 821.701.263-68 | 11131.720056/2014-19 |
+| UITALO DA SILVA MONTEIRO | 023.704.463-31 | 11131.720015/2014-22 |
 
 **Art. 3º** O Despachante Aduaneiro e Ajudante de Despachante Aduaneiro retromencionados deverão, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - CADADUANA, para sua efetivação junto ao Registro Informatizado de Despachante Aduaneiro e Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 08/06/2012, publicado no DOU de 11/06/2012, alterado pelo ADE-COANA nº 27, de 17 de setembro de 2013.
 

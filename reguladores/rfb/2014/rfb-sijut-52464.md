@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52464/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52464/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52464"
-sha256_texto: "b3b78ddf64823c90ca47f4a498d4a8c6ce5c0f90e42392e9ce255565f2afd8fb"
+sha256_texto: "0e6819121c876b6354cc030bf123396f3654397537c63a56fd18f811c73b8d55"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 21, de 14 de maio de 2014
@@ -27,7 +27,9 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 **Art. 2º.** - O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar o produto abaixo discriminado:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE DO RECIPIENTE (ml)</p>    </td>   </tr>   <tr>    <td>    <p>J5</p>    </td>    <td>    <p>670 e 700</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE (ml) |
+| --- | --- |
+| J5 | 670 e 700 |
 
 **Art. 3º** – A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

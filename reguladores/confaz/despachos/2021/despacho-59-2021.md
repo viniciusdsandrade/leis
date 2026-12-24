@@ -27,6 +27,9 @@ I - Não constatada “não conformidade”:
 
 a) Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Raia Drogasil S/A</p> <p>Av. Corifeu de Azevedo Marques, 3097, Vila Butantã</p> <p>São Paulo/SP</p> <p>CEP: 05.339-900</p> </td> <td> <p>61.585.865/0001-51</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0042021</p> <p>Nome: PDVRD</p> <p>Versão: 5.062</p> <p>Código MD5: 3F801693F4A764D59EBDC96C67138E7A</p> <p>Data do término da análise: 08/07/2021</p> </td> </tr><tr><td> <p>Onclick Sistemas de Informação Limitada</p> <p>R Hygino Muzy Filho, 529, Sala 135, Mirante</p> <p>Marília/SP</p> <p>CEP: 17.525-901</p> </td> <td> <p>04.449.943/0001-57</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0052021</p> <p>Nome: OCS PAF</p> <p>Versão: 6.0.0.1</p> <p>Código MD5: 8E85C3067C811E7E4EF5052D4DC5F858</p> <p>Data do término da análise: 13/07/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Raia Drogasil S/A<br>Av. Corifeu de Azevedo Marques, 3097, Vila Butantã<br>São Paulo/SP<br>CEP: 05.339-900 | 61.585.865/0001-51 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0042021<br>Nome: PDVRD<br>Versão: 5.062<br>Código MD5: 3F801693F4A764D59EBDC96C67138E7A<br>Data do término da análise: 08/07/2021 |
+| Onclick Sistemas de Informação Limitada<br>R Hygino Muzy Filho, 529, Sala 135, Mirante<br>Marília/SP<br>CEP: 17.525-901 | 04.449.943/0001-57 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UDB0052021<br>Nome: OCS PAF<br>Versão: 6.0.0.1<br>Código MD5: 8E85C3067C811E7E4EF5052D4DC5F858<br>Data do término da análise: 13/07/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

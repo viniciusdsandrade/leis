@@ -27,6 +27,10 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Magali Moser</p></td>      <td rowspan="1" colspan="1"><p>9,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Janaíne Kronbauer dos Santos</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Carolina Teixeira Weber Dall'Agnese</p></td>      <td rowspan="1" colspan="1"><p>7,70</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Magali Moser | 9,31 |
+| 2º | Janaíne Kronbauer dos Santos | 8,33 |
+| 3º | Carolina Teixeira Weber Dall'Agnese | 7,70 |
 
 ELIETE WARQUEN BAHIA COSTA

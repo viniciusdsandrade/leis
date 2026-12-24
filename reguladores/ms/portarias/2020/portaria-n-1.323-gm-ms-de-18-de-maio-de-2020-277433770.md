@@ -43,6 +43,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>TIPO CEO</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>290840</p></td><td rowspan="1" colspan="1"><p>BA</p></td><td rowspan="1" colspan="1"><p>CONCEIÇÃO DO COITÉ</p></td><td rowspan="1" colspan="1"><p>3900037</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| 290840 | BA | CONCEIÇÃO DO COITÉ | 3900037 | 1 | MUNICIPAL |
 
 Republicada por ter saído no Diário Oficial da União, nº 97, de 22 de maio de 2020, Seção 1, página 150, com incorreções no original.

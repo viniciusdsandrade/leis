@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>RS</p></td><td><p>Jaboticaba</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>46</p></td><td><p>07/04/2020</p></td><td><p>59051.008553/2020-18</p></td></tr><tr><td><p>RS</p></td><td><p>Seberi</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>30</p></td><td><p>06/04/2020</p></td><td><p>59051.008529/2020-71</p></td></tr><tr><td><p>SC</p></td><td><p>Riqueza</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3824</p></td><td><p>13/03/2020</p></td><td><p>59051.008530/2020-03</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Jaboticaba | Estiagem - 1.4.1.1.0 | 46 | 07/04/2020 | 59051.008553/2020-18 |
+| RS | Seberi | Estiagem - 1.4.1.1.0 | 30 | 06/04/2020 | 59051.008529/2020-71 |
+| SC | Riqueza | Estiagem - 1.4.1.1.0 | 3824 | 13/03/2020 | 59051.008530/2020-03 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

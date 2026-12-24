@@ -23,7 +23,12 @@ O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, no uso das at
 
 **Art.1º** Fixar as vagas por classe para os cargos das carreiras de Especialista em Regulação de Serviços Públicos de Energia, Analista Administrativo e Técnico Administrativo, do quadro de pessoal da ANEEL, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Classe</strong></p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>S</p></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Padrão</p></td>      <td rowspan="1" colspan="1"><p>I, II, III, IV e V</p></td>      <td rowspan="1" colspan="1"><p>I, II, III, IV e V</p></td>      <td rowspan="1" colspan="1"><p>I, II e III</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista Administrativo</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>65</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especialista em Regulação</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>      <td rowspan="1" colspan="1"><p>230</p></td>      <td rowspan="1" colspan="1"><p>365</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico Administrativo</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>110</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>    </tbody>   </table>
+| **Classe** | A | B | S | **TOTAL** |
+| --- | --- | --- | --- | --- |
+| Padrão | I, II, III, IV e V | I, II, III, IV e V | I, II e III |  |
+| Analista Administrativo | 5 | 65 | 130 | 200 |
+| Especialista em Regulação | 5 | 130 | 230 | 365 |
+| Técnico Administrativo | 10 | 80 | 110 | 200 |
 
 **Art. 2º** Revogar a Portaria nº 6.424, de 30 de junho de 2020.
 

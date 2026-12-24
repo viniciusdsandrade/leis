@@ -33,7 +33,17 @@ CONSIDERANDO os valores de diárias e auxílios de representação da Resoluçã
 
 **Art. 2º** Os valores praticados pelo CREFITO-18 serão os informados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>DIÁRIAS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CONSELHEIROS E REPRESENTANTES</p></td>      <td rowspan="1" colspan="2"><p>FUNCIONÁRIOS CIRCUNSCRIÇÃO RO</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONÁRIOS FORA CIRCUSCRIÇÃO RO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 350,00</p></td>      <td rowspan="1" colspan="2"><p>R$ 230,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MEIA-DIÁRIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 175,00</p></td>      <td rowspan="1" colspan="2"><p>R$ 115,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 175,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>AUXÍLIO DE REPRESENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CONSELHEIROS, REPRESENTANTES E FUNCIONÁRIOS</p></td>      <td rowspan="1" colspan="2"><p>R$ 175,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>JETON</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CONSELHEIROS</p></td>      <td rowspan="1" colspan="2"><p>R$ 175,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>DIÁRIAS</strong></td></tr>
+<tr><td></td><td>CONSELHEIROS E REPRESENTANTES</td><td colspan="2">FUNCIONÁRIOS CIRCUNSCRIÇÃO RO</td><td>FUNCIONÁRIOS FORA CIRCUSCRIÇÃO RO</td></tr>
+<tr><td>DIÁRIA</td><td>R$ 350,00</td><td colspan="2">R$ 230,00</td><td>R$ 350,00</td></tr>
+<tr><td>MEIA-DIÁRIA</td><td>R$ 175,00</td><td colspan="2">R$ 115,00</td><td>R$ 175,00</td></tr>
+<tr><td colspan="5">AUXÍLIO DE REPRESENTAÇÃO</td></tr>
+<tr><td colspan="3">CONSELHEIROS, REPRESENTANTES E FUNCIONÁRIOS</td><td colspan="2">R$ 175,00</td></tr>
+<tr><td colspan="5">JETON</td></tr>
+<tr><td colspan="3">CONSELHEIROS</td><td colspan="2">R$ 175,00</td></tr>
+</table>
 
 **Parágrafo único.** A concessão de diárias, jetons e auxílios de representação no âmbito do CREFITO-18, se dará conforme estabelecido em Resolução própria.
 

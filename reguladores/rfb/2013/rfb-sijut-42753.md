@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42753/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42753/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42753"
-sha256_texto: "fe52ebcec5b790d9773c5b10681124324c1c08df5ebe9a2401a51cff8aa34f7e"
+sha256_texto: "52a1fb79ba8f6c9899e1c28516adb8cda71290da64698944002d85dd57b331b9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 93, de 7 de junho de 2013
@@ -25,6 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RECIFE, PE, no uso das atribu
 
 1\. Autorizar o fornecimento de 1.128.840 (um milhão, cento e vinte e oito mil, oitocentos e quarenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa DIAGEO BRASIL LTDA., CNPJ nº 62.166.848/0003-04, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/034, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Quantidade de Unidade</p>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>JW RED LABEL</p>    <p> </p>    </td>    <td>    <p>Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até    8 anos</p>    </td>    <td>    <p>889.920</p>    </td>   </tr>   <tr>    <td>    <p>JW BLACK LABE</p>    </td>    <td>    <p>Caixas    de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>    </td>    <td>    <p>238.920</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| JW RED LABEL | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 889.920 |
+| JW BLACK LABE | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 238.920 |
 
 JOSÉ ANTUNES DE LIRA

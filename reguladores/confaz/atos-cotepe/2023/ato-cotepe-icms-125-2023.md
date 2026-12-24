@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>RJ</p> </td> <td> <p>33.633.471/0001- 96</p> </td> <td> <p>12.344.104</p> </td> <td> <p>YINSON BORONIA SERVIÇOS DE OPERAÇÃO LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>26</td><td>RJ</td><td>33.633.471/0001- 96</td><td>12.344.104</td><td>YINSON BORONIA SERVIÇOS DE OPERAÇÃO LTDA</td></tr>
+</table>
 
 ”.
 

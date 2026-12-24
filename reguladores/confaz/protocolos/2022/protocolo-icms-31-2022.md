@@ -29,7 +29,10 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NBM/SH</p> </td> <td> <p>% MVA-INTERNA</p> </td> <td> <p>ALIQ.<br> INTERNA</p> </td> <td> <p>% MVA AJUSTADA ORIGEM 7%</p> </td> <td> <p>% MVA AJUSTADA ORIGEM 12%</p> </td> <td> <p>% MVA AJUSTADA ORIGEM 4%</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Sabões, desinfetantes e sanitizantes, todos em pó, flocos, palhetas, grânulos ou outras formas semelhantes, para lavar roupas.</p> </td> <td> <p>3401.20.90</p> <p>3808.94.19</p> </td> <td> <p>20</p> </td> <td> <p>12%</p> </td> <td> <p>20,00%</p> </td> <td> <p>20,00%</p> </td> <td> <p>23,87%</p> </td> </tr><tr><td> <p>5.1</p> </td> <td> <p>Detergente líquido para lavar roupa, inclusive adicionados de propriedades desinfetantes ou sanitizantes.</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>28</p> </td> <td> <p>17%</p> </td> <td> <p>43,42%</p> </td> <td> <p>35,71%</p> </td> <td> <p>48,05%</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NBM/SH | % MVA-INTERNA | ALIQ.<br>INTERNA | % MVA AJUSTADA ORIGEM 7% | % MVA AJUSTADA ORIGEM 12% | % MVA AJUSTADA ORIGEM 4% |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 4 | Sabões, desinfetantes e sanitizantes, todos em pó, flocos, palhetas, grânulos ou outras formas semelhantes, para lavar roupas. | 3401.20.90<br>3808.94.19 | 20 | 12% | 20,00% | 20,00% | 23,87% |
+| 5.1 | Detergente líquido para lavar roupa, inclusive adicionados de propriedades desinfetantes ou sanitizantes. | 3402.20.00 | 28 | 17% | 43,42% | 35,71% | 48,05% |
 
 ”.
 
@@ -37,7 +40,10 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NBM/SH</p> </td> <td> <p>% MVA-INTERNA</p> </td> <td> <p>ALIQ.<br> INTERNA</p> </td> <td> <p>% MVA AJUSTADA ORIGEM 7%</p> </td> <td> <p>% MVA AJUSTADA ORIGEM 12%</p> </td> <td> <p>% MVA AJUSTADA ORIGEM 4%</p> </td> </tr><tr><td> <p>4.1</p> </td> <td> <p>Sabões, desinfetantes e sanitizantes, todos líquidos para lavar roupas.</p> </td> <td> <p>3401.20.90</p> <p>3808.94.19</p> </td> <td> <p>20</p> </td> <td> <p>12%</p> </td> <td> <p>20,00%</p> </td> <td> <p>20,00%</p> </td> <td> <p>23,87%</p> </td> </tr><tr><td> <p>5.2</p> </td> <td> <p>Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes.</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>20</p> </td> <td> <p>12%</p> </td> <td> <p>20,00%</p> </td> <td> <p>20,00%</p> </td> <td> <p>23,87%</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NBM/SH | % MVA-INTERNA | ALIQ.<br>INTERNA | % MVA AJUSTADA ORIGEM 7% | % MVA AJUSTADA ORIGEM 12% | % MVA AJUSTADA ORIGEM 4% |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 4.1 | Sabões, desinfetantes e sanitizantes, todos líquidos para lavar roupas. | 3401.20.90<br>3808.94.19 | 20 | 12% | 20,00% | 20,00% | 23,87% |
+| 5.2 | Detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes, inclusive adicionados de propriedades desinfetantes ou sanitizantes. | 3402.20.00 | 20 | 12% | 20,00% | 20,00% | 23,87% |
 
 ”.
 

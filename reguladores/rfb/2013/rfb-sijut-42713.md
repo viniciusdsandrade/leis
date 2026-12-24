@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42713/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42713/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42713"
-sha256_texto: "b69cef54d2eeae9455a3172ac3cf6ff21453a591b3923da0e2713bde159bfeee"
+sha256_texto: "343be567965ee3e06f7a7e8c3c1890cf9f73db0c5dcef1bbf2ad6de1fcf66de8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/VIT nº 41, de 5 de junho de 2013
@@ -35,4 +35,8 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>28.515.583/0001-02 </p>    </td>    <td>    <p>CACHOEIRA DA ONÇA (RECIPIENTE RETORNAVEL) </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>28.515.583/0001-02 </p>    </td>    <td>    <p>CACHOEIRA DA ONÇA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>K</p>    </td>   </tr>   <tr>    <td>    <p>39.310.081/0001-61 </p>    </td>    <td>    <p>GREEM APPLE </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>I</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 28.515.583/0001-02 | CACHOEIRA DA ONÇA (RECIPIENTE RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | G |
+| 28.515.583/0001-02 | CACHOEIRA DA ONÇA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | K |
+| 39.310.081/0001-61 | GREEM APPLE | De 671ml até 1000ml | 2206.00.90 Ex 01 | I |

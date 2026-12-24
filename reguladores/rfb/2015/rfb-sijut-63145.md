@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63145/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63145/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63145"
-sha256_texto: "4ef09a02e47aee69def8ca4cd9d2f02b3011c897cd08b85dbd99df97d5ce7a9b"
+sha256_texto: "c2a43c49d88ee5c2c93d8ed8db91d23bcb175703849e02da8a457c824b110a1e"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF08 nº 45, de 10 de abril de 2015
@@ -33,4 +33,30 @@ JOSÉ GUILHERME ANTUNES DE VASCONCELOS
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Número  			da Família</p>  		</td>  		<td>  			<p>Delegacia  			da Receita Federal do Brasil de Origem</p>  		</td>  		<td>  			<p>CNPJ  			básico (8 posições)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>010885212831011117040799</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>88309620</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>014697620820121013048247</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>44682318</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>024916479019111213041855</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>10291050</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>031971688921071113045741</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>07896611</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>094027690222101017047716</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>44682318</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>094827578825101213046036</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02737015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>107790045003071013042820</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02737015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>124419469224061113047606</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>07896611</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>145109504631101213049498</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>10291050</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>182597188931011117043913</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>88309620</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>205953126416011313040725</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>04463193</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>218598180603071013044000</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02737015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>224852674221101017040035</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>44682318</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>256999096922101017040437</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>44682318</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>268262289003071013040608</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02737015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>288438590521121013049240</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>44682318</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>289368181220121013043926</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>44682318</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>297377718303071013042911</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02737015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>301482607821101017042018</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>44682318</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>305203746722031013043919</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02737015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>328377928803071217042322</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02737015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>378465350006111213048161</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>10291050</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>410130099422101017047594</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>44682318</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>415638146622101017044230</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>44682318</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>419286765722031013044000</p>  		</td>  		<td>  			<p>Derat  			- São Paulo</p>  		</td>  		<td>  			<p>02737015</p>  		</td>  	</tr>  </table>
+| Número da Família | Delegacia da Receita Federal do Brasil de Origem | CNPJ básico (8 posições) |
+| --- | --- | --- |
+| 010885212831011117040799 | Derat - São Paulo | 88309620 |
+| 014697620820121013048247 | Derat - São Paulo | 44682318 |
+| 024916479019111213041855 | Derat - São Paulo | 10291050 |
+| 031971688921071113045741 | Derat - São Paulo | 07896611 |
+| 094027690222101017047716 | Derat - São Paulo | 44682318 |
+| 094827578825101213046036 | Derat - São Paulo | 02737015 |
+| 107790045003071013042820 | Derat - São Paulo | 02737015 |
+| 124419469224061113047606 | Derat - São Paulo | 07896611 |
+| 145109504631101213049498 | Derat - São Paulo | 10291050 |
+| 182597188931011117043913 | Derat - São Paulo | 88309620 |
+| 205953126416011313040725 | Derat - São Paulo | 04463193 |
+| 218598180603071013044000 | Derat - São Paulo | 02737015 |
+| 224852674221101017040035 | Derat - São Paulo | 44682318 |
+| 256999096922101017040437 | Derat - São Paulo | 44682318 |
+| 268262289003071013040608 | Derat - São Paulo | 02737015 |
+| 288438590521121013049240 | Derat - São Paulo | 44682318 |
+| 289368181220121013043926 | Derat - São Paulo | 44682318 |
+| 297377718303071013042911 | Derat - São Paulo | 02737015 |
+| 301482607821101017042018 | Derat - São Paulo | 44682318 |
+| 305203746722031013043919 | Derat - São Paulo | 02737015 |
+| 328377928803071217042322 | Derat - São Paulo | 02737015 |
+| 378465350006111213048161 | Derat - São Paulo | 10291050 |
+| 410130099422101017047594 | Derat - São Paulo | 44682318 |
+| 415638146622101017044230 | Derat - São Paulo | 44682318 |
+| 419286765722031013044000 | Derat - São Paulo | 02737015 |

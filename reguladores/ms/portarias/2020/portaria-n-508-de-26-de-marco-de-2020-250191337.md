@@ -49,6 +49,9 @@ LUIZ HENRIQUE MANDETTA
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor a ser repassado mensalmente</p></td></tr><tr><td><p>SP</p></td><td><p>Iaras</p></td><td><p>CASA Três Rios e CASA Rio Novo</p></td><td><p>Municipal</p></td><td><p>202</p></td><td><p>R$10.695,00</p><p></p></td><td><p>R$21.390,00</p></td></tr><tr><td><p>SP</p></td><td><p>Iaras</p></td><td><p>CASA Madre Teresa de Calcutá I e CASA Madre Teresa de Calcutá II</p></td><td><p>Municipal</p></td><td><p>124</p></td><td><p>R$10.695,00</p></td><td></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | Iaras | CASA Três Rios e CASA Rio Novo | Municipal | 202 | R$10.695,00 | R$21.390,00 |
+| SP | Iaras | CASA Madre Teresa de Calcutá I e CASA Madre Teresa de Calcutá II | Municipal | 124 | R$10.695,00 |  |
 
 Republicado por ter saído no Diário Oficial da União nº 58, de 25 de março de 2020, Seção 1, página 81, com incorreções no original.

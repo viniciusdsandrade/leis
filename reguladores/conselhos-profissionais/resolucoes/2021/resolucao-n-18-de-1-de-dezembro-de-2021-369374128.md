@@ -37,11 +37,18 @@ ANEXO II - TABELA DE VALORES
 
 A) DIÁRIAS (VALORES EM REAIS)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>Presidentes</strong></p><p><strong>Diretores</strong></p><p><strong>Conselheiros</strong></p><p><strong>Procuradoria Jurídica</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Funções de</strong></p><p><strong>Nível Superior</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Funções de Nível Médio</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Funções de Nível Fundamental</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTADO SEDE DO CONSELHO</p></td>      <td rowspan="1" colspan="1"><p>R$ 665,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 551,95</p></td>      <td rowspan="1" colspan="1"><p>R$ 400,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OUTRAS UNIDADES FEDERATIVAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 950,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 788,50</p></td>      <td rowspan="1" colspan="1"><p>R$ 470,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 380,00</p></td>     </tr>    </tbody>   </table>
+|  | **Presidentes**<br>**Diretores**<br>**Conselheiros**<br>**Procuradoria Jurídica** | **Funções de**<br>**Nível Superior** | **Funções de Nível Médio** | **Funções de Nível Fundamental** |
+| --- | --- | --- | --- | --- |
+| ESTADO SEDE DO CONSELHO | R$ 665,00 | R$ 551,95 | R$ 400,00 | R$ 350,00 |
+| OUTRAS UNIDADES FEDERATIVAS | R$ 950,00 | R$ 788,50 | R$ 470,00 | R$ 380,00 |
 
 B) JETOM:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Jetom:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros Efetivos e Suplentes</p></td>      <td rowspan="1" colspan="1"><p>R$ 950,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Jetom:</td></tr>
+<tr><td>Conselheiros Efetivos e Suplentes</td><td>R$ 950,00</td></tr>
+</table>
 
 **Art. 2º** - Permanecem inalterados todos os demais artigos da resolução CREFITO-10 nº 12.
 

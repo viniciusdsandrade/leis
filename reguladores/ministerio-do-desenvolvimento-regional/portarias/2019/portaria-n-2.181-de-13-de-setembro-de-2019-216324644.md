@@ -21,7 +21,13 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>Desastre</p> 			</td> 			<td> 			<p>Decreto</p> 			</td> 			<td> 			<p>Data</p> 			</td> 			<td> 			<p>Processo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Iuiú</p> 			</td> 			<td> 			<p>Estiagem - 1.4.1.1.0</p> 			</td> 			<td> 			<p>042</p> 			</td> 			<td> 			<p>19/07/2019</p> 			</td> 			<td> 			<p>59051.007334/2019-70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Manoel Vitorino</p> 			</td> 			<td> 			<p>Seca - 1.4.1.2.0</p> 			</td> 			<td> 			<p>063</p> 			</td> 			<td> 			<p>28/08/2019</p> 			</td> 			<td> 			<p>59051.007353/2019-04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Caracol</p> 			</td> 			<td> 			<p>Estiagem - 1.4.1.1.0</p> 			</td> 			<td> 			<p>37</p> 			</td> 			<td> 			<p>08/07/2019</p> 			</td> 			<td> 			<p>59051.007200/2019-59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Pio IX</p> 			</td> 			<td> 			<p>Seca - 1.4.1.2.0</p> 			</td> 			<td> 			<p>023</p> 			</td> 			<td> 			<p>24/07/2019</p> 			</td> 			<td> 			<p>59051.007298/2019-44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Goiana</p> 			</td> 			<td> 			<p>Chuvas Intensas - 1.3.2.1.4</p> 			</td> 			<td> 			<p>016</p> 			</td> 			<td> 			<p>25/07/2019</p> 			</td> 			<td> 			<p>59051.007238/2019-21</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Iuiú | Estiagem - 1.4.1.1.0 | 042 | 19/07/2019 | 59051.007334/2019-70 |
+| BA | Manoel Vitorino | Seca - 1.4.1.2.0 | 063 | 28/08/2019 | 59051.007353/2019-04 |
+| PI | Caracol | Estiagem - 1.4.1.1.0 | 37 | 08/07/2019 | 59051.007200/2019-59 |
+| PI | Pio IX | Seca - 1.4.1.2.0 | 023 | 24/07/2019 | 59051.007298/2019-44 |
+| PE | Goiana | Chuvas Intensas - 1.3.2.1.4 | 016 | 25/07/2019 | 59051.007238/2019-21 |
 
 ArtVA. 2º Esta portaria entra em vigor na data de sua publicação.
 

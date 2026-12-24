@@ -29,4 +29,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR EMENTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>PIEDADE</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE</p></td>      <td rowspan="1" colspan="1"><p>36000596839202400</p></td>      <td rowspan="1" colspan="1"><p>2528000719970001</p></td>      <td rowspan="1" colspan="1"><p>R$ 300.000,00</p><p>R$ 350.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 650.000,00</p></td>      <td rowspan="1" colspan="1"><p>10.301.5119.2E89.003510.301.5119.2E89.0001</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENTA | VALOR POR EMENTA (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | PIEDADE | FUNDO MUNICIPAL DE SAUDE | 36000596839202400 | 2528000719970001 | R$ 300.000,00<br>R$ 350.000,00 | R$ 650.000,00 | 10.301.5119.2E89.003510.301.5119.2E89.0001 |

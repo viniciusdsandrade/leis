@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69410/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69410/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69410"
-sha256_texto: "210f1ca0ef08dac942d30ff36d444157217899dead0ee89ae432b0133b9e26d3"
+sha256_texto: "1eb2bc0bf937ca341ec41b246b8e9565d5b975696b146f2a2993cdcf13f7908d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 22, de 10 de novembro de 2015
@@ -27,7 +27,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERABA (MG), no uso de suas atribui�
 
 a
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>CPF</p>  							</td>  							<td>  								<p>CONTRIBUINTE</p>  							</td>  							<td>  								<p>DATA  								DE INSCRIÇÃO</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>083.414.336-48</p>  							</td>  							<td>  								<p>Nair  								Aparecida Favaro   								</p>  							</td>  							<td>  								<p>28/05/2004</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>015.644.536-00</p>  							</td>  							<td>  								<p>Nair  								Aparecida Favaro   								</p>  							</td>  							<td>  								<p>20/06/2002</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>367.612.628-95</p>  							</td>  							<td>  								<p>Nair  								Soares Lima</p>  							</td>  							<td>  								<p>22/03/2005</p>  							</td>  						</tr>  					</table>
+| CPF | CONTRIBUINTE | DATA DE INSCRIÇÃO |
+| --- | --- | --- |
+| 083.414.336-48 | Nair Aparecida Favaro | 28/05/2004 |
+| 015.644.536-00 | Nair Aparecida Favaro | 20/06/2002 |
+| 367.612.628-95 | Nair Soares Lima | 22/03/2005 |
 
 **Art. 2º.** Atribuir ao CPF 046.406.418-00 de Nair Aparecida Favaro a condição de ponta de cadeia de todos os CPFs. que serão anulados.
 

@@ -31,7 +31,9 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p><strong>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</strong></p></td><td><p><strong>Até Jun</strong></p></td><td><p><strong>Até Jul</strong></p></td><td><p><strong>Até Ago</strong></p></td><td><p><strong>Até Set</strong></p></td><td><p><strong>Até Out</strong></p></td><td><p><strong>Até Nov</strong></p></td><td><p><strong>Até Dez</strong></p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>1.645.821</p></td><td><p>1.645.821</p></td><td><p>1.645.821</p></td><td><p>1.645.821</p></td><td><p>1.645.821</p></td><td><p>1.645.821</p></td><td><p>1.645.821</p></td></tr></table>
+| **ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS** | **Até Jun** | **Até Jul** | **Até Ago** | **Até Set** | **Até Out** | **Até Nov** | **Até Dez** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 52000 Ministério da Defesa | 1.645.821 | 1.645.821 | 1.645.821 | 1.645.821 | 1.645.821 | 1.645.821 | 1.645.821 |
 
 1.Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 293, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

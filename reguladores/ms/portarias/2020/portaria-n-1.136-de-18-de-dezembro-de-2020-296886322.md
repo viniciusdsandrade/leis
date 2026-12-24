@@ -31,9 +31,52 @@ Considerando a avaliação das áreas técnicas do Departamento de Regulação, 
 
 **Art. 1º** Ficam incluídos na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, os procedimentos a seguir especificados:Parágrafo único. A inclusão de que trata o caput tem caráter temporário e a realização efetiva das teleconsultas deverá ser comprovada mediante registro em prontuário do paciente ou documento que o substitua.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>03.01.01.030-7 - TELECONSULTA MÉDICA NA ATENÇÃO ESPECIALIZADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>CONSULTA CLÍNICA DO PROFISSIONAL MÉDICO NA ATENÇÃO ESPECIALIZADA, REALIZADA À DISTÂNCIA POR MEIO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento:</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Média Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>06 - Média e Alta Complexidade (MAC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>02 - BPA (individualizado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima:</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributos Complementares</p></td>      <td rowspan="1" colspan="1"><p>Exige CNS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Ambulatorial (SA):</p></td>      <td rowspan="1" colspan="1"><p>R$ 10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Família CBO</p></td>      <td rowspan="1" colspan="1"><p>2231 Médicos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2251 Médicos Clínicos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2252 Médicos em Especialidades Cirúrgicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2253 Médicos em Medicina Diagnóstica e Terapêutica</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 03.01.01.030-7 - TELECONSULTA MÉDICA NA ATENÇÃO ESPECIALIZADA |
+| --- | --- |
+| Descrição: | CONSULTA CLÍNICA DO PROFISSIONAL MÉDICO NA ATENÇÃO ESPECIALIZADA, REALIZADA À DISTÂNCIA POR MEIO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO. |
+| Modalidade de Atendimento: | 01 - Ambulatorial |
+| Complexidade: | Média Complexidade |
+| Financiamento: | 06 - Média e Alta Complexidade (MAC) |
+| Instrumento de Registro: | 02 - BPA (individualizado) |
+| Quantidade máxima: | 1 |
+| Sexo: | Ambos |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Atributos Complementares | Exige CNS |
+| Valor Serviço Ambulatorial (SA): | R$ 10,00 |
+| Valor Ambulatorial Total: | R$ 10,00 |
+| Família CBO | 2231 Médicos |
+|  | 2251 Médicos Clínicos |
+|  | 2252 Médicos em Especialidades Cirúrgicas |
+|  | 2253 Médicos em Medicina Diagnóstica e Terapêutica |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>03.01.01.031-5 - TELECONSULTA DE PROFISSIONAIS DE NÍVEL SUPERIOR NA ATENÇÃO ESPECIALIZADA (EXCETO MÉDICO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>CONSULTA CLINICA DE PROFISSIONAIS DE SAÚDE (EXCETO MÉDICO) DE NÍVEL SUPERIOR NA ATENÇÃO ESPECIALIZADA, REALIZADA À DISTÂNCIA POR MEIO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento:</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Média Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>06 - Média e Alta Complexidade (MAC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>02 - BPA (individualizado)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima:</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Ambulatorial (SA):</p></td>      <td rowspan="1" colspan="1"><p>R$ 6,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 6,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributos Complementares</p></td>      <td rowspan="1" colspan="1"><p>Exige CNS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Família CBO</p></td>      <td rowspan="1" colspan="1"><p>2232 Cirurgiões Dentistas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2234 Farmacêuticos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2235 Enfermeiros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2236 Fisioterapeutas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2237 Nutricionistas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2238 Fonoaudiólogos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2239 Terapeutas Ocupacionais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2515 Psicólogos e Psicanalistas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2516 Assistentes Sociais e Economistas Domésticos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p>226305 Musicoterapeuta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>224140 Profissional de Educação Física na Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>226320 Naturólogo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>229425 Psicopedagogo</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 03.01.01.031-5 - TELECONSULTA DE PROFISSIONAIS DE NÍVEL SUPERIOR NA ATENÇÃO ESPECIALIZADA (EXCETO MÉDICO) |
+| --- | --- |
+| Descrição: | CONSULTA CLINICA DE PROFISSIONAIS DE SAÚDE (EXCETO MÉDICO) DE NÍVEL SUPERIOR NA ATENÇÃO ESPECIALIZADA, REALIZADA À DISTÂNCIA POR MEIO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO. |
+| Modalidade de Atendimento: | 01 - Ambulatorial |
+| Complexidade: | Média Complexidade |
+| Financiamento: | 06 - Média e Alta Complexidade (MAC) |
+| Instrumento de Registro: | 02 - BPA (individualizado) |
+| Quantidade máxima: | 1 |
+| Sexo: | Ambos |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Valor Serviço Ambulatorial (SA): | R$ 6,30 |
+| Valor Ambulatorial Total: | R$ 6,30 |
+| Atributos Complementares | Exige CNS |
+| Família CBO | 2232 Cirurgiões Dentistas |
+|  | 2234 Farmacêuticos |
+|  | 2235 Enfermeiros |
+|  | 2236 Fisioterapeutas |
+|  | 2237 Nutricionistas |
+|  | 2238 Fonoaudiólogos |
+|  | 2239 Terapeutas Ocupacionais |
+|  | 2515 Psicólogos e Psicanalistas |
+|  | 2516 Assistentes Sociais e Economistas Domésticos |
+| CBO | 226305 Musicoterapeuta |
+|  | 224140 Profissional de Educação Física na Saúde |
+|  | 226320 Naturólogo |
+|  | 229425 Psicopedagogo |
 
 **Parágrafo único.** A inclusão de que trata o caput tem caráter temporário e a realização efetiva das teleconsultas deverá ser comprovada mediante registro em prontuário do paciente ou documento que o substitua.
 

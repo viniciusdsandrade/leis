@@ -81,4 +81,20 @@ VIII - o anexo único passa a vigorar conforme o Anexo Único deste ajuste.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td colspan="3"> <p> </p> <p>DECLARAÇÃO DE CONFIRMAÇÃO DE RECEBIMENTO</p> <p> </p> <p>DA MERCADORIA DESTINADA AO PROGRAMA DE SEGURANÇA ALIMENTAR E NUTRICIONAL</p> <p> </p> <p>DATA ______/___________/_____</p> <p> </p> </td> </tr><tr><td colspan="3"> <p> </p> <p>RECEBEDOR</p> <p> </p> </td> </tr><tr><td colspan="3"> <p> </p> <p>NOME RAZÃO SOCIAL</p> <p> </p> </td> </tr><tr><td> <p> </p> <p>CNPJ/CPF</p> <p> </p> </td> <td colspan="2"> <p> </p> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td colspan="3"> <p> </p> <p>ENDEREÇO</p> <p> </p> </td> </tr><tr><td> <p> </p> <p>BAIRRO</p> <p> </p> </td> <td> <p> </p> <p>MUNICÍPIO – UF</p> </td> <td> <p> </p> <p>CEP</p> </td> </tr><tr><td colspan="3"> <p> </p> <p>NOME DO RESPONSÁVEL</p> <p> </p> </td> </tr><tr><td> <p> </p> <p>CARGO</p> <p> </p> </td> <td colspan="2"> <p> </p> <p>TELEFONE</p> </td> </tr><tr><td> <p> </p> <p>TRANSPORTADORA</p> <p> </p> </td> <td colspan="2"> <p> </p> <p>PLACA</p> </td> </tr><tr><td> <p>ENTIDADE ASSISTENCIAL OU UNIDADE MUNICIPAL BENEFICIADAS</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Nº DE PESSOAS ATENDIDAS</p> </td> </tr><tr><td> <p> </p> <p>1.</p> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> <p>2.</p> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> <p>3.</p> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>.</p> <p>..</p> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td colspan="2"> <p> </p> <p>ASSINATURA</p> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">DECLARAÇÃO DE CONFIRMAÇÃO DE RECEBIMENTO<br>DA MERCADORIA DESTINADA AO PROGRAMA DE SEGURANÇA ALIMENTAR E NUTRICIONAL<br>DATA ______/___________/_____</td></tr>
+<tr><td colspan="3">RECEBEDOR</td></tr>
+<tr><td colspan="3">NOME RAZÃO SOCIAL</td></tr>
+<tr><td>CNPJ/CPF</td><td colspan="2">INSCRIÇÃO ESTADUAL</td></tr>
+<tr><td colspan="3">ENDEREÇO</td></tr>
+<tr><td>BAIRRO</td><td>MUNICÍPIO – UF</td><td>CEP</td></tr>
+<tr><td colspan="3">NOME DO RESPONSÁVEL</td></tr>
+<tr><td>CARGO</td><td colspan="2">TELEFONE</td></tr>
+<tr><td>TRANSPORTADORA</td><td colspan="2">PLACA</td></tr>
+<tr><td>ENTIDADE ASSISTENCIAL OU UNIDADE MUNICIPAL BENEFICIADAS</td><td>CNPJ</td><td>Nº DE PESSOAS ATENDIDAS</td></tr>
+<tr><td>1.</td><td></td><td></td></tr>
+<tr><td>2.</td><td></td><td></td></tr>
+<tr><td>3.</td><td></td><td></td></tr>
+<tr><td>.<br>..</td><td></td><td></td></tr>
+<tr><td colspan="2">ASSINATURA</td><td></td></tr>
+</table>

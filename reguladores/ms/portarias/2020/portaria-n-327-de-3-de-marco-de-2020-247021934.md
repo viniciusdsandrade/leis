@@ -31,7 +31,12 @@ Considerando o Titulo I, Capítulo III, Seção I da Portaria de Consolidação 
 
 **Art. 2º** Fica estabelecido o prazo de 30 (trinta) dias, contados a partir da publicação desta Portaria, para formalizar a adesão do Município ao "Programa de Volta para Casa" junto à Secretaria de Atenção Primária à Saúde/Ministério da Saúde.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td></tr><tr><td><p>RS</p></td><td><p>Santo Antônio da Patrulha</p></td><td><p>431760</p></td></tr><tr><td><p>BA</p></td><td><p>Pé De Serra</p></td><td><p>292405</p></td></tr><tr><td><p>PR</p></td><td><p>Cornélio Procópio</p></td><td><p>410640</p></td></tr><tr><td><p>RS</p></td><td><p>Progresso</p></td><td><p>431515</p></td></tr></table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| RS | Santo Antônio da Patrulha | 431760 |
+| BA | Pé De Serra | 292405 |
+| PR | Cornélio Procópio | 410640 |
+| RS | Progresso | 431515 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

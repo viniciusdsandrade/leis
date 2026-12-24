@@ -29,11 +29,15 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitado como Laboratório de Exame Citopatológico do Colo do Útero (código 32.02), o estabelecimento a seguir:
 
-<table><tr></tr><tr><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital São Francisco - Tupã/SP</p></td><td><p>2080672</p></td><td><p>Laboratório Tipo I</p></td><td><p>54.722.822/0001-05</p></td></tr></table>
+| Estabelecimento | CNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Hospital São Francisco - Tupã/SP | 2080672 | Laboratório Tipo I | 54.722.822/0001-05 |
 
 **Art. 2º** Fica habilitado, como Laboratório de Exame Citopatológico do Colo do Útero (código 32.02), o estabelecimento a seguir:
 
-<table><tr></tr><tr><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Santa Casa - Tupã/SP</p></td><td><p>2080664</p></td><td><p>Laboratório Tipo I</p></td><td><p>72.547.623/0001-90</p></td></tr></table>
+| Estabelecimento | CNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Santa Casa - Tupã/SP | 2080664 | Laboratório Tipo I | 72.547.623/0001-90 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

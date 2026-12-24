@@ -39,4 +39,15 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Cana Verde/MG</p></td>      <td rowspan="1" colspan="1"><p>311190</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.091,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Onça de Pitangui</p></td>      <td rowspan="1" colspan="1"><p>314580</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.424,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Raposos</p></td>      <td rowspan="1" colspan="1"><p>315390</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.888,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Santa Cruz de Salinas</p></td>      <td rowspan="1" colspan="1"><p>315737</p></td>      <td rowspan="1" colspan="1"><p>R$ 12.516,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>São Francisco do Glória</p></td>      <td rowspan="1" colspan="1"><p>316140</p></td>      <td rowspan="1" colspan="1"><p>R$ 14.268,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>São Lourenço</p></td>      <td rowspan="1" colspan="1"><p>316370</p></td>      <td rowspan="1" colspan="1"><p>R$ 104.637,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Tapejara</p></td>      <td rowspan="1" colspan="1"><p>412680</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.086,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>São Fidélis</p></td>      <td rowspan="1" colspan="1"><p>330480</p></td>      <td rowspan="1" colspan="1"><p>R$ 62.789,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Florianópolis</p></td>      <td rowspan="1" colspan="1"><p>420540</p></td>      <td rowspan="1" colspan="1"><p>R$ 987.063,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Registro</p></td>      <td rowspan="1" colspan="1"><p>354260</p></td>      <td rowspan="1" colspan="1"><p>R$ 99.112,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | TOTAL |
+| --- | --- | --- | --- |
+| MG | Cana Verde/MG | 311190 | R$ 20.091,00 |
+| MG | Onça de Pitangui | 314580 | R$ 8.424,00 |
+| MG | Raposos | 315390 | R$ 13.888,00 |
+| MG | Santa Cruz de Salinas | 315737 | R$ 12.516,00 |
+| MG | São Francisco do Glória | 316140 | R$ 14.268,00 |
+| MG | São Lourenço | 316370 | R$ 104.637,00 |
+| PR | Tapejara | 412680 | R$ 20.086,00 |
+| RJ | São Fidélis | 330480 | R$ 62.789,00 |
+| SC | Florianópolis | 420540 | R$ 987.063,00 |
+| SP | Registro | 354260 | R$ 99.112,00 |

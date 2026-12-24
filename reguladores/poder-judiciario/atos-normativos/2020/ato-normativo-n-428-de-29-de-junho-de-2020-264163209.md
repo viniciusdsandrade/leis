@@ -39,4 +39,30 @@ Almirante de Esquadra
 
 ## ANEXO
 
-<table><tr><td><p>ÓRGÃO: 13000 - Justiça Militar da União</p></td></tr><tr><td><p>UNIDADE: 13101 - Justiça Militar da União</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0033</p></td><td><p>Programa de Gestão e Manutenção do Poder Judiciário</p></td><td><p>1.800.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>02 301</p></td><td><p>0033 2004</p></td><td><p>Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.800.000</p></td></tr><tr><td><p>02 301</p></td><td><p>0033 2004 0001</p></td><td><p>Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.800.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.800.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>1.800.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.800.000</p></td></tr><tr><td><p></p><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 13000 - Justiça Militar da União</p></td></tr><tr><td><p>UNIDADE: 13101 - Justiça Militar da União</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0033</p></td><td><p>Programa de Gestão e Manutenção do Poder Judiciário</p></td><td><p>1.800.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>02 061</p></td><td><p>0033 4225</p></td><td><p>Processamento de Causas e Gestão Administrativa na Justiça Militar da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.800.000</p></td></tr><tr><td><p>02 061</p></td><td><p>0033 4225 0001</p></td><td><p>Processamento de Causas e Gestão Administrativa na Justiça Militar da União - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.800.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.800.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.800.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.800.000</p></td></tr></table>
+| ÓRGÃO: 13000 - Justiça Militar da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 13101 - Justiça Militar da União |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0033 | Programa de Gestão e Manutenção do Poder Judiciário | 1.800.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 02 301 | 0033 2004 | Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes |  |  |  |  |  |  | 1.800.000 |
+| 02 301 | 0033 2004 0001 | Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes - Nacional |  |  |  |  |  |  | 1.800.000 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 100 | 1.800.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 1.800.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.800.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 13000 - Justiça Militar da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 13101 - Justiça Militar da União |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0033 | Programa de Gestão e Manutenção do Poder Judiciário | 1.800.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 02 061 | 0033 4225 | Processamento de Causas e Gestão Administrativa na Justiça Militar da União |  |  |  |  |  |  | 1.800.000 |
+| 02 061 | 0033 4225 0001 | Processamento de Causas e Gestão Administrativa na Justiça Militar da União - Nacional |  |  |  |  |  |  | 1.800.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 1.800.000 |
+| TOTAL - FISCAL | 1.800.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.800.000 |  |  |  |  |  |  |  |  |

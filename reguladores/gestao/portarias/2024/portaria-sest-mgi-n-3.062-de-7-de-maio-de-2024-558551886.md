@@ -23,7 +23,9 @@ A SECRETÁRIA DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS DO MINISTÉRI
 
 **Art. 1º** Fixar o limite para o quantitativo de pessoal próprio da Empresa de Tecnologia e Informações da Previdência Social - Dataprev, conforme disposto no quadro abaixo: em 3.582 empregados, sendo 3.537 do quadro permanente e 45 do quadro temporário de anistiados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>Quadro Permanente</p></td>      <td rowspan="1" colspan="1"><p>Quadro em Extinção</p></td>      <td rowspan="1" colspan="1"><p>Quadro Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dataprev</p></td>      <td rowspan="1" colspan="1"><p>3.537</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>3.582</p></td>     </tr>    </tbody>   </table>
+| Empresa | Quadro Permanente | Quadro em Extinção | Quadro Total |
+| --- | --- | --- | --- |
+| Dataprev | 3.537 | 45 | 3.582 |
 
 Parágrafo Primeiro: As vagas destinadas aos empregados temporários/readmitidos sob a condição de anistiados ou reintegrados, cujos quantitativos estão especificados nesta Portaria como "Quadro em Extinção", deverão ser extintas ao término dos contratos de seus atuais ocupantes.
 

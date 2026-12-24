@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70546/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70546/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70546"
-sha256_texto: "d4d5e2761207c6ed99fb3ed2825695373663163daa4d027df68e6e9b83590f47"
+sha256_texto: "e4ce6ca89e20f6a281b9ac76d542170de5ebf311e448172138cde9cce0ac640b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 36, de 17 de dezembro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das atribuições
 
 Art. 1~~º~~ Declarar NULO o CPF abaixo relacionado:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>PROC.  				ADMINISTRATIVO   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>899.685.241-53  				  				</p>  			</td>  			<td>  				<p>LUIZ  				AREVALOS QUINHONEZ   				</p>  			</td>  			<td>  				<p>13161.721730/2015-31  				  				</p>  			</td>  		</tr>  	</table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 899.685.241-53 | LUIZ AREVALOS QUINHONEZ | 13161.721730/2015-31 |
 
 ELVIS CAIÇARA DA SILVA
 

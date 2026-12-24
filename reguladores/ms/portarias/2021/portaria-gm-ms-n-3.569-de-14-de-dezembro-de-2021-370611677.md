@@ -31,11 +31,39 @@ Considerando a correspondente avaliação pela Coordenação-Geral do Sistema Na
 
 **Art. 1º** Ficam excluídos, por unificação, da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, Procedimentos do Grupo 05- Transplante de Órgãos, Tecidos e Células, Subgrupo 05-Transplante de órgãos, Tecidos e Células FO 01-Transplante de Tecidos e Células os procedimentos a seguir especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05.05.01.010-0</p></td>      <td rowspan="1" colspan="1"><p>TRANSPLANTE DE CÓRNEA (EM CIRURGIAS COMBINADAS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05.05.01.011-9</p></td>      <td rowspan="1" colspan="1"><p>TRANSPLANTE DE CÓRNEA (EM REOPERAÇÕES)</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | NOME |
+| --- | --- |
+| 05.05.01.010-0 | TRANSPLANTE DE CÓRNEA (EM CIRURGIAS COMBINADAS) |
+| 05.05.01.011-9 | TRANSPLANTE DE CÓRNEA (EM REOPERAÇÕES) |
 
 **Art. 2º** Fica incluído, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, no Grupo 05- Transplante de Órgãos, Tecidos e Células, Subgrupo 05-Transplante de órgãos, Tecidos e Células FO 01-Transplante de Tecidos e Células o procedimento a seguir especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>05.05.01.013-5- TRANSPLANTE DE CÓRNEA (EM CIRURGIAS COMBINADAS OU EM REOPERAÇÕES)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>CONSISTE NA SUBSTITUIÇÃO CIRÚRGICA DE CÓRNEA DE RECEPTOR SELECIONADO DA LISTA ÚNICA GERENCIADA PELA CET, DISPONIBILIZADA POR UM BANCO DE TECIDOS AUTORIZADO PELO SNT, A PARTIR DE CÓRNEA OBTIDA DE DOADOR FALECIDO, COMBINADA COM UMA REOPERAÇÃO OFTALMOLÓGICA OU OUTRA CIRURGIA OFTALMOLÓGICA, NO MESMO TEMPO CIRÚRGICO. É OBRIGATÓRIO O REGISTRO DO CID SECUNDÁRIO QUANDO SE TRATAR DE RETRANSPLANTE.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Códigos de Origens</p></td>      <td rowspan="1" colspan="1"><p>05.05.01.010-0; 05.05.01.011-9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>AC - Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade:</p></td>      <td rowspan="1" colspan="1"><p>01-Ambulatorial; 02 - Hospitalar; 03-Hospital Dia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>03 - AIH (Proc. Principal); 06-APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>04 - Fundo de Ações Estratégicas e Compensação (FAEC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Subtipo de Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>0032-Transplantes de Órgãos, Tecidos e Células</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Ambulatorial SA:</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.070,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Ambulatorial:</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.070,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Hospitalar SH:</p></td>      <td rowspan="1" colspan="1"><p>R$ 870,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Profissional SP:</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.070,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar:</p></td>      <td rowspan="1" colspan="1"><p>001 - Inclui valor da anestesia, 049-Permite Informação de Equipe Cirúrgica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média Permanência:</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pontos:</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especialidade do Leito:</p></td>      <td rowspan="1" colspan="1"><p>01 - Cirúrgico; 07 Pediátricos; 09 Leito Dia/Cirúrgicos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO:</p></td>      <td rowspan="1" colspan="1"><p>2252-65 Médico Oftalmologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID:</p></td>      <td rowspan="1" colspan="1"><p>H17.0 - Leucoma aderente; H17.1 - Outra opacidade central da córnea; H17.8 - Outras cicatrizes e opacidades da córnea; 17.9- Cicatriz e opacidade não especificada da córnea; H18.1 - Ceratopatia bolhosa; H18.4- Degeneração da Córnea; H18.6 - Ceratocone; H18.7 - Outras deformidades da córnea; H18.9 - Transtorno não especificado da córnea</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Habilitação:</p></td>      <td rowspan="1" colspan="1"><p>2407 - Transplante de córnea/esclera</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renases:</p></td>      <td rowspan="1" colspan="1"><p>144 - Transplantes</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 05.05.01.013-5- TRANSPLANTE DE CÓRNEA (EM CIRURGIAS COMBINADAS OU EM REOPERAÇÕES) |
+| --- | --- |
+| Descrição: | CONSISTE NA SUBSTITUIÇÃO CIRÚRGICA DE CÓRNEA DE RECEPTOR SELECIONADO DA LISTA ÚNICA GERENCIADA PELA CET, DISPONIBILIZADA POR UM BANCO DE TECIDOS AUTORIZADO PELO SNT, A PARTIR DE CÓRNEA OBTIDA DE DOADOR FALECIDO, COMBINADA COM UMA REOPERAÇÃO OFTALMOLÓGICA OU OUTRA CIRURGIA OFTALMOLÓGICA, NO MESMO TEMPO CIRÚRGICO. É OBRIGATÓRIO O REGISTRO DO CID SECUNDÁRIO QUANDO SE TRATAR DE RETRANSPLANTE. |
+| Códigos de Origens | 05.05.01.010-0; 05.05.01.011-9 |
+| Complexidade: | AC - Alta Complexidade |
+| Modalidade: | 01-Ambulatorial; 02 - Hospitalar; 03-Hospital Dia |
+| Instrumento de Registro: | 03 - AIH (Proc. Principal); 06-APAC (Proc. Principal) |
+| Tipo de Financiamento: | 04 - Fundo de Ações Estratégicas e Compensação (FAEC) |
+| Subtipo de Financiamento: | 0032-Transplantes de Órgãos, Tecidos e Células |
+| Serviço Ambulatorial SA: | R$ 2.070,00 |
+| Total Ambulatorial: | R$ 2.070,00 |
+| Serviço Hospitalar SH: | R$ 870,00 |
+| Serviço Profissional SP: | R$ 1.200,00 |
+| Valor Hospitalar Total: | R$ 2.070,00 |
+| Atributo Complementar: | 001 - Inclui valor da anestesia, 049-Permite Informação de Equipe Cirúrgica |
+| Sexo: | Ambos |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Quantidade Máxima: | 01 |
+| Média Permanência: | 01 |
+| Pontos: | 500 |
+| Especialidade do Leito: | 01 - Cirúrgico; 07 Pediátricos; 09 Leito Dia/Cirúrgicos |
+| CBO: | 2252-65 Médico Oftalmologista |
+| CID: | H17.0 - Leucoma aderente; H17.1 - Outra opacidade central da córnea; H17.8 - Outras cicatrizes e opacidades da córnea; 17.9- Cicatriz e opacidade não especificada da córnea; H18.1 - Ceratopatia bolhosa; H18.4- Degeneração da Córnea; H18.6 - Ceratocone; H18.7 - Outras deformidades da córnea; H18.9 - Transtorno não especificado da córnea |
+| Habilitação: | 2407 - Transplante de córnea/esclera |
+| Renases: | 144 - Transplantes |
 
 **Art. 3º** O recurso orçamentário, objeto desta Portaria, correrá por conta do orçamento do Ministério da Saúde, devendo onerar o Programa de Trabalho 10.302.5018.8585 - Atenção à Saúde da População para procedimentos em Média e Alta Complexidade - Plano Orçamentário 0005 (Fundo de Ações Estratégicas e Compensação - FAEC).
 

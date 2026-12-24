@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73874/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73874/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73874"
-sha256_texto: "145fd548e7407600cf85334afb91c2bce32baf6845d6f9209f414fefd70c561a"
+sha256_texto: "bd2aa5ee6e8bc4696e859f2756a7c43d04e7143b88e0d015f0b33987a0e863d0"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 61, de 13 de maio de 2016
@@ -27,6 +27,11 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			  			Marca  			Comercial  		</td>  		<td>  			  			Características  			do Produto  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			  			BEEFEATER  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 750 ml, 45 GL  		</td>  		<td>  			<p>27.000</p>  		</td>  	</tr>  	<tr>  		<td>  			  			BALLANTINES  			12 YEARS  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos  		</td>  		<td>  			<p>9.000</p>  		</td>  	</tr>  	<tr>  		<td>  			  			CHIVAS  			REGAL 12 YEARS  		</td>  		<td>  			  			Caixas  			de 12 garrafas de 750 ml, 40 GL, idade 12 anos  		</td>  		<td>  			<p>10.800</p>  		</td>  	</tr>  	<tr>  		<td>  			  			CHIVAS  			REGAL EXTRA  		</td>  		<td>  			  			Caixas  			de 6 garrafas de 750 ml, 40 GL, idade 3 anos  		</td>  		<td>  			<p>5.850</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| BEEFEATER | Caixas de 12 garrafas de 750 ml, 45 GL | 27.000 |
+| BALLANTINES 12 YEARS | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 12 anos | 9.000 |
+| CHIVAS REGAL 12 YEARS | Caixas de 12 garrafas de 750 ml, 40 GL, idade 12 anos | 10.800 |
+| CHIVAS REGAL EXTRA | Caixas de 6 garrafas de 750 ml, 40 GL, idade 3 anos | 5.850 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

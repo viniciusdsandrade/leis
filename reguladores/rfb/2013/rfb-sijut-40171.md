@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40171/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40171/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40171"
-sha256_texto: "673078b4f9289e97cd027ed846e90b3b187798a49db0b97cc5a626506d4c63db"
+sha256_texto: "19b108588867770f1d4cab2992e0fdc92f555b365353ff009405206eb02865c5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 26, de 26 de fevereiro de 2013
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribui
 
 Art. Único. Baixar de Oficio, por cancelamento, as inscrições no CNPJ de número abaixo indicado, por estar o referido número cadastral CANCELADO na JUCEPE com base na Lei 8.934/1994.
 
-<table>   <tr>    <td>    <p>CNPJ BAIXADO / PROCESSO </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>70.054.987/0001-86</p>    <p>10480.004151/2003-96</p>    </td>    <td>    <p>CINEMA LUX LTDA-ME</p>    </td>   </tr>  </table>
+| CNPJ BAIXADO / PROCESSO | NOME EMPRESARIAL |
+| --- | --- |
+| 70.054.987/0001-86<br>10480.004151/2003-96 | CINEMA LUX LTDA-ME |
 
 PAULO JOSÉ ANTUNES DE LIRA

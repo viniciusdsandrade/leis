@@ -39,7 +39,15 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 16 SP 39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Adriana Zuolo Coppini, gastroenterologista e hepatologista, CRM 70286- SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Silvio Julio Bittencourt Yamamura, anestesiologista, CRM 117280-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Andre Hoelz Borghi, anestesiologista, CRM 201176-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Iron Pires de Abreu Neto, cirurgião do aparelho digestivo, CRM 147920- SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 16 SP 39
+
+II - membro: Adriana Zuolo Coppini, gastroenterologista e hepatologista, CRM 70286- SP
+
+III - membro: Silvio Julio Bittencourt Yamamura, anestesiologista, CRM 117280-SP;
+
+IV - membro: Andre Hoelz Borghi, anestesiologista, CRM 201176-SP;
+
+V - membro: Iron Pires de Abreu Neto, cirurgião do aparelho digestivo, CRM 147920- SP.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

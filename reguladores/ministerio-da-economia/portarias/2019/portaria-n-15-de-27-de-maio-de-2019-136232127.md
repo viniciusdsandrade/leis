@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "XIV - Portaria SECINT nº 421, de 22 de maio de 2019, publicada no D.O.U. de 23 de maio de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2823.00.10</p></td><td><p>Tipo anatase</p></td><td><p>2%</p></td><td><p>12.000 toneladas</p></td><td><p>27/05/2019 a 26/05/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2823.00.10 | Tipo anatase | 2% | 12.000 toneladas | 27/05/2019 a 26/05/2020 |
 
 ................................................................................
 
@@ -49,13 +51,18 @@ c) será concedida inicialmente a cada empresa uma cota máxima de 300 toneladas
 
 "XVII - Portaria SECINT nº 421, de 22 de maio de 2019, publicada no D.O.U. de 23 de maio de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>1513.29.10</p></td><td><p>De amêndoa de palma (palmiste) (coconote)</p></td><td><p>2%</p></td><td><p>224.785 toneladas</p></td><td><p>27/05/2019 a 26/05/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 1513.29.10 | De amêndoa de palma (palmiste) (coconote) | 2% | 224.785 toneladas | 27/05/2019 a 26/05/2020 |
 
 ......................................................................" (NR)
 
 "LXXXI - Portaria SECINT nº 421, de 22 de maio de 2019, publicada no D.O.U. de 23 de maio de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3909.31.00</p></td><td><p>-- Poli(isocianato de fenil metileno) (MDI bruto, MDI polimérico)</p></td><td><p>2%</p></td><td><p>105.000 toneladas</p></td><td><p>27/05/2019 a 26/05/2020</p></td></tr><tr><td></td><td><p>Ex 001 - MDI polimérico, apresentado na forma líquida, sem carga</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3909.31.00 | -- Poli(isocianato de fenil metileno) (MDI bruto, MDI polimérico) | 2% | 105.000 toneladas | 27/05/2019 a 26/05/2020 |
+|  | Ex 001 - MDI polimérico, apresentado na forma líquida, sem carga |  |  |  |
 
 ................................................................................
 
@@ -65,7 +72,10 @@ b) quando do pedido de LI, o importador deverá fazer constar, no campo "Especif
 
 "CVIII - Portaria SECINT nº 421, de 22 de maio de 2019, publicada no D.O.U. de 23 de maio de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>8535.90.00</p></td><td><p>- Outros</p></td><td><p>2%</p></td><td><p>500 unidades</p></td><td><p>27/05/2019 a 26/05/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Comutador de tensão com derivações sob carga, com ampolas à vácuo, para tensão nominal de 15 kV até 362 kV e corrente de 250 A até 3.000 A</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 8535.90.00 | - Outros | 2% | 500 unidades | 27/05/2019 a 26/05/2020 |
+|  | Ex 001 - Comutador de tensão com derivações sob carga, com ampolas à vácuo, para tensão nominal de 15 kV até 362 kV e corrente de 250 A até 3.000 A |  |  |  |
 
 ................................................................................
 
@@ -75,7 +85,10 @@ b) quando do pedido de LI, o importador deverá fazer constar, no campo "Especif
 
 "CXXI - Portaria SECINT nº 421, de 22 de maio de 2019, publicada no D.O.U. de 23 de maio de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3302.90.90</p></td><td><p>Outras</p></td><td><p>2%</p></td><td><p>1.250 toneladas</p></td><td><p>27/05/2019 a 26/05/2020</p></td></tr><tr><td></td><td><p>Ex 001- Misturas à base de substâncias odoríferas, apresentadas sob a forma de microcápsulas, dos tipos utilizados como matérias-primas nas indústrias de produtos para cuidados pessoais e de limpeza</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3302.90.90 | Outras | 2% | 1.250 toneladas | 27/05/2019 a 26/05/2020 |
+|  | Ex 001- Misturas à base de substâncias odoríferas, apresentadas sob a forma de microcápsulas, dos tipos utilizados como matérias-primas nas indústrias de produtos para cuidados pessoais e de limpeza |  |  |  |
 
 ................................................................................
 
@@ -87,7 +100,10 @@ b) quando do pedido de LI, o importador deverá fazer constar, no campo "Especif
 
 "CXXXIV - Portaria SECINT nº 421, de 22 de maio de 2019, publicada no D.O.U. de 23 de maio de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>8505.11.00</p></td><td><p>-- De metal</p></td><td><p>2%</p></td><td><p>360.000 unidades</p></td><td><p>27/05/2019 a 26/05/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Imã permanente de neodímio-ferro-boro (NdFeB) ou outra composição de metais de terras raras, para geração de campo magnético de alta performance, do tipo utilizado em motores e geradores</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 8505.11.00 | -- De metal | 2% | 360.000 unidades | 27/05/2019 a 26/05/2020 |
+|  | Ex 001 - Imã permanente de neodímio-ferro-boro (NdFeB) ou outra composição de metais de terras raras, para geração de campo magnético de alta performance, do tipo utilizado em motores e geradores |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

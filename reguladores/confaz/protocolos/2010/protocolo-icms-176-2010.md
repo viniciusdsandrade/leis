@@ -137,7 +137,8 @@ Em XX de XXXXXX de 20XX
 
 **Nº XX - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** em conformidade com o disposto no inciso I do art. 3º do Ato COTEPE/ICMS nº 10/09, de 19 de março de 2009, divulga a identificação eletrônica por meio do código MD-5 (Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demais arquivos auxiliares necessários ao funcionamento do programa eECFc com os equipamentos ECF da marca , CNPJ nº , ficando cancelado o Despacho nº XX, de XX de XXXX de XXXX:
 
-<table><tr><td>      <p>               NOME        </p><p></p>                  </td>     <td>      <p>               DATA        </p><p></p>                  </td>     <td>      <p>               AUTENTICAÇÃO ELETRÔNICA    (CÓDIGO MD-5)        </p><p></p>                  </td>    </tr><tr><td>      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>    </tr><tr><td>      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>    </tr><tr><td>      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>     <td>      <p>                       </p><p></p>                  </td>    </tr></table>
+| NOME | DATA | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- | --- |
 
 **Cláusula terceira** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
 

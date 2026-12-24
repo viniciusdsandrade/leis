@@ -31,4 +31,17 @@ CAIO VIEIRA DE MELO
 
 ## ANEXO I
 
-<table><tr><td><p>DEMAIS DESPESAS</p></td></tr><tr><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>UG Responsável</p></td><td><p>Limite até Dez/2018</p></td></tr><tr><td><p>FUNDACENTRO</p></td><td><p>453.673</p></td></tr><tr><td><p>Secretaria Nacional de Economia Solidária - SENAES</p></td><td><p>300.000</p></td></tr><tr><td><p>Secretaria de Inspeção do Trabalho - SIT</p></td><td><p>43.047</p></td></tr><tr><td><p>Secretaria Executiva - SE</p></td><td><p>679.821</p></td></tr><tr><td><p>Secretaria de Relações do Trabalho - SRT</p></td><td><p>255.806</p></td></tr><tr><td><p>Secretaria de Políticas Públicas de Emprego - SPPE</p></td><td><p>1.422.720</p></td></tr><tr><td><p>Gabinete do Ministro - GM</p></td><td><p>2.308.197</p></td></tr><tr><td><p>Subsecretaria de Orçamento e Administração - SOAD</p></td><td><p>879.024</p></td></tr><tr><td><p>Superintendências Regionais do Trabalho e Emprego</p></td><td><p>622.546</p></td></tr><tr><td><p>TOTAL</p></td><td><p>6.964.834</p></td></tr></table>
+| DEMAIS DESPESAS |  |
+| --- | --- |
+|  | R$ 1,00 |
+| UG Responsável | Limite até Dez/2018 |
+| FUNDACENTRO | 453.673 |
+| Secretaria Nacional de Economia Solidária - SENAES | 300.000 |
+| Secretaria de Inspeção do Trabalho - SIT | 43.047 |
+| Secretaria Executiva - SE | 679.821 |
+| Secretaria de Relações do Trabalho - SRT | 255.806 |
+| Secretaria de Políticas Públicas de Emprego - SPPE | 1.422.720 |
+| Gabinete do Ministro - GM | 2.308.197 |
+| Subsecretaria de Orçamento e Administração - SOAD | 879.024 |
+| Superintendências Regionais do Trabalho e Emprego | 622.546 |
+| TOTAL | 6.964.834 |

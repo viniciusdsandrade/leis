@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58703/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58703/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58703"
-sha256_texto: "247069f8fc84fee4573960a8782a556e94b163e94d8895eb9a339c997b4b72a1"
+sha256_texto: "70e5243575c18b86f1f8ac95321e11c3333264b52d7fbeaa0769e560fb0c1f70"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 277, de 24 de novembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL EM RECIFE/PE, no uso das atribuições que
 
 Art. Único. Tornar cancelada a inscrição no CPF de número abaixo indicado, por determinação judicial.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF  			CANCELADO</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>113.766.804-08</p>  		</td>  		<td>  			<p>LUCAS  			COLLIN PEREIRA</p>  		</td>  	</tr>  </table>
+| CPF CANCELADO | CONTRIBUINTE |
+| --- | --- |
+| 113.766.804-08 | LUCAS COLLIN PEREIRA |
 
 EMÍLIO GERMANI JUNIOR

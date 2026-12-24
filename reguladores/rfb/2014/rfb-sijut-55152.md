@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55152/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55152/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55152"
-sha256_texto: "45cf482b63b07e17221f9ff4969db9f515420c9fc49e3fe19c93c4af03dafc9a"
+sha256_texto: "631bd7396049940cb42ee61244b88275c8437186ac2282f547a972ce68361a21"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LIM nº 4, de 22 de julho de 2014
@@ -33,4 +33,9 @@ ANEXO ÚNICO
 
 Relação dos CNPJ das pessoas jurídicas cuja exclusão do Parcelamento Excepcional (Paex) é tornada sem efeito
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>00.299.964/0001-82</p>  		</td>  		<td>  			<p>02.634.779/0001-22</p>  		</td>  		<td>  			<p>55.353.577/0001-79</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.466.696/0001-46</p>  		</td>  		<td>  			<p>02.972.778/0001-98</p>  		</td>  		<td>  			<p>63.916.621/0001-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.051.253/0001-57</p>  		</td>  		<td>  			<p>03.175.458/0001-70</p>  		</td>  		<td>  			<p>65.825.903/0001-57</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.192.440/0001-50</p>  		</td>  		<td>  			<p>03.668.497/0001-09</p>  		</td>  		<td>  			<p>67.092.585/0001-98</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.854.695/0001-31</p>  		</td>  		<td>  			<p>04.616.733/0001-06</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+| 00.299.964/0001-82 | 02.634.779/0001-22 | 55.353.577/0001-79 |
+| --- | --- | --- |
+| 00.466.696/0001-46 | 02.972.778/0001-98 | 63.916.621/0001-30 |
+| 01.051.253/0001-57 | 03.175.458/0001-70 | 65.825.903/0001-57 |
+| 01.192.440/0001-50 | 03.668.497/0001-09 | 67.092.585/0001-98 |
+| 01.854.695/0001-31 | 04.616.733/0001-06 |  |

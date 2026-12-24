@@ -27,4 +27,6 @@ ALEXANDRE PEREIRA DA SILVA
 
 ANEXO (Autorização de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201806787</p></td>      <td rowspan="1" colspan="1"><p>CIÊNCIAS CONTÁBEIS (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>114</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE DE AGRONOMIA UNA DE ITUMBIARA</p></td>      <td rowspan="1" colspan="1"><p>FACEB EDUCACAO LTDA</p></td>      <td rowspan="1" colspan="1"><p>RUA RUI DE ALMEIDA, 507, CENTRO, ITUMBIARA/GO</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 201806787 | CIÊNCIAS CONTÁBEIS (Bacharelado) | 114 | FACULDADE DE AGRONOMIA UNA DE ITUMBIARA | FACEB EDUCACAO LTDA | RUA RUI DE ALMEIDA, 507, CENTRO, ITUMBIARA/GO |

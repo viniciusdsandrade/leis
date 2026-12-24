@@ -31,7 +31,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitada a APAE Três de Maio, como Centro Especializado em Reabilitação previsto na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, ANEXO VI.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Código e Descrição das Habilitações</p></td><td><p>Código e Descrição dos Incentivos</p></td><td><p>Custeio anual</p></td><td><p>Custeio mensal</p></td><td><p>CNPJ do Fundo de Saúde</p></td></tr><tr><td><p>RS</p></td><td><p>Três de Maio</p></td><td><p>37839</p></td><td><p>APAE Três de Maio</p></td><td><p>3545822</p></td><td><p>Estadual</p></td><td><p>22.09 - Intelectual</p><p>22.10 - Auditiva</p></td><td><p>82.23 CER II</p></td><td><p>R$ 1.680.000,00</p></td><td><p>R$ 140.000,00</p></td><td><p>87.182.846/0001-78</p></td></tr></table>
+| UF | Município | Número da Proposta SAIPS | Estabelecimento | CNES | Gestão | Código e Descrição das Habilitações | Código e Descrição dos Incentivos | Custeio anual | Custeio mensal | CNPJ do Fundo de Saúde |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Três de Maio | 37839 | APAE Três de Maio | 3545822 | Estadual | 22.09 - Intelectual<br>22.10 - Auditiva | 82.23 CER II | R$ 1.680.000,00 | R$ 140.000,00 | 87.182.846/0001-78 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 1.680.000,00 (um milhão e seiscentos e oitenta mil reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Rio Grande do Sul.
 

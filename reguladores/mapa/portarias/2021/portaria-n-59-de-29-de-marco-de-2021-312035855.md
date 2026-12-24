@@ -57,38 +57,332 @@ II. 29. A. PAÍS DE DESTINO: ARGENTINA
 
 REQUISITOS FITOSSANITÁRIOS PARA Zea mays
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 3:</strong>Sementes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código:</strong>ZEAMX 2 13 01 03 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório a ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil <strong>:</strong></p><p><strong>DA5</strong><strong>-</strong>O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foi detectado<em>Eragrostis plana.</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong><strong>-</strong>O envio se encontra livre de<em>Eragrostis plana</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Uruguai <strong>:</strong></p><p><strong>DA5</strong><strong>-</strong>O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados<em>Eragrostis plana e Clavibacter michiganensis</em>subsp.<em>nebraskensis.</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong><strong>-</strong>O envio se encontra livre de<em>Eragrostis plana e Clavibacter michiganensis</em>subsp.<em>nebraskensis</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p><p>Não há Declarações Adicionais para Paraguai.</p></td>     </tr>    </tbody>   </table>
+**CATEGORIA 4**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 3</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 9</strong>: Grãos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código:</strong>ZEAMX 1 13 01 09 3 (Grão para consumo)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde).</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Brasil, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+**CLASSE 3:**Sementes
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 3</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 4:</strong>Frutas e hortaliças</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código:</strong>ZEAMX 1 24 01 04 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde).</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Brasil, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+**Código:**ZEAMX 2 13 01 03 4
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório a ingresso.
+
+**Declarações Adicionais:**
+
+Brasil **:**
+
+**DA5-**O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foi detectado*Eragrostis plana.*
+
+ou
+
+**DA15-**O envio se encontra livre de*Eragrostis plana*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Uruguai **:**
+
+**DA5-**O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados*Eragrostis plana e Clavibacter michiganensis*subsp.*nebraskensis.*
+
+ou
+
+**DA15-**O envio se encontra livre de*Eragrostis plana e Clavibacter michiganensis*subsp.*nebraskensis*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Não há Declarações Adicionais para Paraguai.
+
+**CATEGORIA 3**
+
+**CLASSE 9**: Grãos
+
+**Código:**ZEAMX 1 13 01 09 3 (Grão para consumo)
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde).
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**Declarações Adicionais:**
+
+Não há Declarações Adicionais para Brasil, Paraguai e Uruguai.
+
+**CATEGORIA 3**
+
+**CLASSE 4:**Frutas e hortaliças
+
+**Código:**ZEAMX 1 24 01 04 3
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde).
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**Declarações Adicionais:**
+
+Não há Declarações Adicionais para Brasil, Paraguai e Uruguai.
 
 II. 29. B. PAÍS DE DESTINO: BRASIL
 
 REQUISITOS FITOSSANITÁRIOS PARA Zea mays
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 3</strong>: Sementes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código:</strong>ZEAMX 2 13 01 03 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório a ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Argentina <strong>:</strong></p><p><strong>DA5</strong><strong>-</strong>O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados<em>Amaranthus palmeri, Pantoea stewartii</em>e<em>Thlaspi arvense</em>.</p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong><strong>-</strong>O envio se encontra livre de<em>Amaranthus palmeri, Pantoea stewartii</em>e<em>Thlaspi arvense</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Uruguai <strong>:</strong></p><p><strong>DA5</strong>- O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados<em>Amaranthus palmeri e Clavibacter michiganensis</em>subsp.<em>nebraskensis</em>.</p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong>- O envio se encontra livre de<em>Amaranthus palmeri e Clavibacter michiganensis</em>subsp.<em>nebraskensis</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p><p>Não há Declarações Adicionais para Paraguai.</p></td>     </tr>    </tbody>   </table>
+**CATEGORIA 4**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 3</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 9:</strong>Grãos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código:</strong>ZEAMX 1 13 01 09 3 (Grão para consumo)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório a ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Argentina <strong>:</strong></p><p><strong>DA2</strong><strong>-</strong>O envio foi tratado com 2 g/m³ de fosfina por 72 horas à temperatura acima de 20°C ou 96 horas a 15 - 20°C ou 120 horas a 10 - 15°C para o controle de<em>Latheticus oryzae</em>e<em>Sitophilus granarius</em>, sob supervisão oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Uruguai: </p><p><strong>DA2</strong><strong>-</strong>O envio foi tratado com 1 a 3 g/m³ de fosfina por 72 horas à temperatura acima de 20°C ou 96 horas a 16 - 20°C ou 120 horas a 12 - 15°C ou 192 horas a 5 - 12°C para o controle de<em>Latheticus oryzae</em>e<em>Sitophilus granarius,</em>sob supervisão oficial.</p><p>Não há Declarações Adicionais para Paraguai.</p></td>     </tr>    </tbody>   </table>
+**CLASSE 3**: Sementes
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 3</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 4:</strong>Frutas e hortaliças</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código:</strong>ZEAMX 1 24 01 04 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde).</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.</p></td>     </tr>    </tbody>   </table>
+**Código:**ZEAMX 2 13 01 03 4
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório a ingresso.
+
+**Declarações Adicionais:**
+
+Argentina **:**
+
+**DA5-**O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados*Amaranthus palmeri, Pantoea stewartii*e*Thlaspi arvense*.
+
+ou
+
+**DA15-**O envio se encontra livre de*Amaranthus palmeri, Pantoea stewartii*e*Thlaspi arvense*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Uruguai **:**
+
+**DA5**- O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados*Amaranthus palmeri e Clavibacter michiganensis*subsp.*nebraskensis*.
+
+ou
+
+**DA15**- O envio se encontra livre de*Amaranthus palmeri e Clavibacter michiganensis*subsp.*nebraskensis*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Não há Declarações Adicionais para Paraguai.
+
+**CATEGORIA 3**
+
+**CLASSE 9:**Grãos
+
+**Código:**ZEAMX 1 13 01 09 3 (Grão para consumo)
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório a ingresso.
+
+**Declarações Adicionais:**
+
+Argentina **:**
+
+**DA2-**O envio foi tratado com 2 g/m³ de fosfina por 72 horas à temperatura acima de 20°C ou 96 horas a 15 - 20°C ou 120 horas a 10 - 15°C para o controle de*Latheticus oryzae*e*Sitophilus granarius*, sob supervisão oficial.
+
+Uruguai:
+
+**DA2-**O envio foi tratado com 1 a 3 g/m³ de fosfina por 72 horas à temperatura acima de 20°C ou 96 horas a 16 - 20°C ou 120 horas a 12 - 15°C ou 192 horas a 5 - 12°C para o controle de*Latheticus oryzae*e*Sitophilus granarius,*sob supervisão oficial.
+
+Não há Declarações Adicionais para Paraguai.
+
+**CATEGORIA 3**
+
+**CLASSE 4:**Frutas e hortaliças
+
+**Código:**ZEAMX 1 24 01 04 3
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde).
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**Declarações Adicionais:**
+
+Não há Declarações Adicionais para Argentina, Paraguai e Uruguai.
 
 II. 29. C. PAÍS DE DESTINO: PARAGUAI
 
 REQUISITOS FITOSSANITÁRIOS PARA Zea mays
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 3:</strong>Sementes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código:</strong>ZEAMX 2 13 01 03 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório a ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Argentina <strong>:</strong></p><p><strong>DA5</strong>- O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados<em>Amaranthus palmeri, Aphelenchoides besseyi, Pantoea ananatis, Pantoea stewartii,</em>e<em>Thlaspi arvense</em>.</p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong><strong>-</strong>O envio se encontra livre de<em>Amaranthus palmeri, Aphelenchoides besseyi, Pantoea ananatis, Pantoea stewartii,</em>e<em>Thlaspi arvense</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil <strong>:</strong></p><p><strong>DA5</strong>- O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados<em>Amaranthus palmeri, Aphelenchoides besseyi, Eragrostis plana</em>e<em>Pantoea ananatis</em>.</p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong><strong>-</strong>O envio se encontra livre de<em>Amaranthus palmeri, Aphelenchoides besseyi, Eragrostis plana</em>e<em>Pantoea ananatis</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Uruguai <strong>:</strong></p><p><strong>DA5</strong><strong>-</strong>O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados<em>Amaranthus palmeri, Clavibacter michiganensis</em>subsp.<em>Nebraskensis</em>e<em>Eragrostis plana.</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong><strong>-</strong>O envio se encontra livre de<em>Amaranthus palmeri, Clavibacter michiganensis</em>subsp.<em>Nebraskensis</em>e<em>Eragrostis plana</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>    </tbody>   </table>
+**CATEGORIA 4**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 3</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 9:</strong>Grãos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código:</strong>ZEAMX 1 13 01 09 3 (Grão para consumo)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde), onde se certifiquem as Declarações Adicionais solicitadas.</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório a ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Argentina <strong>:</strong></p><p><strong>DA2</strong><strong>-</strong>O envio foi tratado com 2 g/m³ de fosfina por 72 horas à temperatura acima de 20°C ou 96 horas a 15 - 20°C ou 120 horas a 10 - 15°C para o controle de<em>Latheticus oryzae</em>e<em>Sitophilus granarius</em>, sob supervisão oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Uruguai: </p><p><strong>DA2</strong><strong>-</strong>O envio foi tratado com 1 a 3 g/m³ de fosfina por 72 horas à temperatura acima de 20°C ou 96 horas a 16 - 20°C ou 120 horas a 12 - 15°C ou 192 horas a 5 - 12°C para o controle de<em>Latheticus oryzae</em>e<em>Sitophilus granarius,</em>sob supervisão oficial.</p><p>Não há Declarações Adicionais para Brasil.</p></td>     </tr>    </tbody>   </table>
+**CLASSE 3:**Sementes
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 3</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 4:</strong>Frutas e hortaliças</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código:</strong>ZEAMX 1 24 01 04 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde).</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Brasil e Uruguai.</p></td>     </tr>    </tbody>   </table>
+**Código:**ZEAMX 2 13 01 03 4
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório a ingresso.
+
+**Declarações Adicionais:**
+
+Argentina **:**
+
+**DA5**- O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados*Amaranthus palmeri, Aphelenchoides besseyi, Pantoea ananatis, Pantoea stewartii,*e*Thlaspi arvense*.
+
+ou
+
+**DA15-**O envio se encontra livre de*Amaranthus palmeri, Aphelenchoides besseyi, Pantoea ananatis, Pantoea stewartii,*e*Thlaspi arvense*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Brasil **:**
+
+**DA5**- O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados*Amaranthus palmeri, Aphelenchoides besseyi, Eragrostis plana*e*Pantoea ananatis*.
+
+ou
+
+**DA15-**O envio se encontra livre de*Amaranthus palmeri, Aphelenchoides besseyi, Eragrostis plana*e*Pantoea ananatis*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Uruguai **:**
+
+**DA5-**O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados*Amaranthus palmeri, Clavibacter michiganensis*subsp.*Nebraskensis*e*Eragrostis plana.*
+
+ou
+
+**DA15-**O envio se encontra livre de*Amaranthus palmeri, Clavibacter michiganensis*subsp.*Nebraskensis*e*Eragrostis plana*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+**CATEGORIA 3**
+
+**CLASSE 9:**Grãos
+
+**Código:**ZEAMX 1 13 01 09 3 (Grão para consumo)
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório a ingresso.
+
+**Declarações Adicionais:**
+
+Argentina **:**
+
+**DA2-**O envio foi tratado com 2 g/m³ de fosfina por 72 horas à temperatura acima de 20°C ou 96 horas a 15 - 20°C ou 120 horas a 10 - 15°C para o controle de*Latheticus oryzae*e*Sitophilus granarius*, sob supervisão oficial.
+
+Uruguai:
+
+**DA2-**O envio foi tratado com 1 a 3 g/m³ de fosfina por 72 horas à temperatura acima de 20°C ou 96 horas a 16 - 20°C ou 120 horas a 12 - 15°C ou 192 horas a 5 - 12°C para o controle de*Latheticus oryzae*e*Sitophilus granarius,*sob supervisão oficial.
+
+Não há Declarações Adicionais para Brasil.
+
+**CATEGORIA 3**
+
+**CLASSE 4:**Frutas e hortaliças
+
+**Código:**ZEAMX 1 24 01 04 3
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde).
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**Declarações Adicionais:**
+
+Não há Declarações Adicionais para Argentina, Brasil e Uruguai.
 
 II. 29. D. PAÍS DE DESTINO: URUGUAI
 
 REQUISITOS FITOSSANITÁRIOS PARA Zea mays
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 4</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 3:</strong>Sementes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código:</strong>ZEAMX 2 13 01 03 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde), onde se certifiquem as Declarações Adicionais solicitadas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R4</strong>- Produto sujeito a Análise Oficial de Laboratório a ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R8</strong>- Ingressará a Depósito Quarentenário sob controle oficial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R12</strong>- Deverá cumprir ao disposto nos Standards Específicos para a Produção de Materiais de Propagação de Milho do Uruguai.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Argentina <strong>:</strong></p><p><strong>DA5</strong><strong>-</strong>O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados<em>Aphelenchoides besseyi, Pantoea ananatis, Pantoea stewartii e Thlaspi arvense.</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong><strong>-</strong>O envio se encontra livre de<em>Aphelenchoides besseyi, Pantoea ananatis, Pantoea stewartii e Thlaspi arvense</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p> Brasil <strong>:</strong></p><p><strong>DA5</strong><strong>-</strong>O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados<em>Aphelenchoides besseyi</em>e<em>Pantoea ananatis.</em></p><p>ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DA15</strong><strong>-</strong>O envio se encontra livre de<em>Aphelenchoides besseyi</em>e<em>Pantoea ananatis</em>, de acordo com o resultado da análise oficial de laboratório Nº ( ).</p><p>Não há Declarações Adicionais para Paraguai.</p></td>     </tr>    </tbody>   </table>
+**CATEGORIA 4**
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 3</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 9:</strong>Grãos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código:</strong>ZEAMX 1 13 01 09 3 (Grão para consumo)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde).</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Brasil e Paraguai.</p></td>     </tr>    </tbody>   </table>
+**CLASSE 3:**Sementes
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CATEGORIA 3</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CLASSE 4:</strong>Frutas e hortaliças</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código:</strong>ZEAMX 1 24 01 04 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Requisitos fitossanitários:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>R0</strong>- Requer Permissão Fitossanitária de Importação.</p><p><strong>R2</strong>- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde).</p><p><strong>R1</strong>- Requer inspeção fitossanitária ao ingresso.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Declarações Adicionais:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não há Declarações Adicionais para Argentina, Brasil e Paraguai.</p></td>     </tr>    </tbody>   </table>
+**Código:**ZEAMX 2 13 01 03 4
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde), onde se certifiquem as Declarações Adicionais solicitadas.
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**R4**- Produto sujeito a Análise Oficial de Laboratório a ingresso.
+
+**R8**- Ingressará a Depósito Quarentenário sob controle oficial.
+
+**R12**- Deverá cumprir ao disposto nos Standards Específicos para a Produção de Materiais de Propagação de Milho do Uruguai.
+
+**Declarações Adicionais:**
+
+Argentina **:**
+
+**DA5-**O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados*Aphelenchoides besseyi, Pantoea ananatis, Pantoea stewartii e Thlaspi arvense.*
+
+ou
+
+**DA15-**O envio se encontra livre de*Aphelenchoides besseyi, Pantoea ananatis, Pantoea stewartii e Thlaspi arvense*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Brasil **:**
+
+**DA5-**O campo de produção de sementes foi submetido a inspeção oficial antes da colheita e não foram detectados*Aphelenchoides besseyi*e*Pantoea ananatis.*
+
+ou
+
+**DA15-**O envio se encontra livre de*Aphelenchoides besseyi*e*Pantoea ananatis*, de acordo com o resultado da análise oficial de laboratório Nº ( ).
+
+Não há Declarações Adicionais para Paraguai.
+
+**CATEGORIA 3**
+
+**CLASSE 9:**Grãos
+
+**Código:**ZEAMX 1 13 01 09 3 (Grão para consumo)
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde).
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**Declarações Adicionais:**
+
+Não há Declarações Adicionais para Argentina, Brasil e Paraguai.
+
+**CATEGORIA 3**
+
+**CLASSE 4:**Frutas e hortaliças
+
+**Código:**ZEAMX 1 24 01 04 3
+
+**Requisitos fitossanitários:**
+
+**R0**- Requer Permissão Fitossanitária de Importação.
+
+**R2**- O envio deve vir acompanhado pelo CF (ou pelo CFR, se corresponde).
+
+**R1**- Requer inspeção fitossanitária ao ingresso.
+
+**Declarações Adicionais:**
+
+Não há Declarações Adicionais para Argentina, Brasil e Paraguai.

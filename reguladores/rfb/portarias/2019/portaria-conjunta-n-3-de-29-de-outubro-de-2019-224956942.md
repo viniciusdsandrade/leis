@@ -37,4 +37,13 @@ Anexo Único
 
 Integrantes do Gaefis03
 
-<table><tr></tr><tr><td><p>Nome</p></td><td><p>Lotação</p></td></tr><tr><td><p>Alexandre Guilherme Vasconcelos</p></td><td><p>RFB/SRRF03/DIRAC</p></td></tr><tr><td><p>Rafaela Franco Abreu</p></td><td><p>PFN/CE</p></td></tr><tr><td><p>Danielle Mendes Pinheiro</p></td><td><p>PFN/CE</p></td></tr><tr><td><p>Gadafy de Matos Zaidam</p></td><td><p>RFB/DRF/TSA</p></td></tr><tr><td><p>Joana Marta Onofre de Araújo</p></td><td><p>PFN/CE</p></td></tr><tr><td><p>Raul Rocha de Pádua Filho</p></td><td><p>RFB/DRF/TSA</p></td></tr><tr><td><p>Suzy Mary Cavalcante Rolim</p></td><td><p>RFB/SRRF03/DIRAC</p></td></tr><tr><td><p>Victor Canuto Alexandrino</p></td><td><p>RFB/DRF/TSA</p></td></tr></table>
+| Nome | Lotação |
+| --- | --- |
+| Alexandre Guilherme Vasconcelos | RFB/SRRF03/DIRAC |
+| Rafaela Franco Abreu | PFN/CE |
+| Danielle Mendes Pinheiro | PFN/CE |
+| Gadafy de Matos Zaidam | RFB/DRF/TSA |
+| Joana Marta Onofre de Araújo | PFN/CE |
+| Raul Rocha de Pádua Filho | RFB/DRF/TSA |
+| Suzy Mary Cavalcante Rolim | RFB/SRRF03/DIRAC |
+| Victor Canuto Alexandrino | RFB/DRF/TSA |

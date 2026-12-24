@@ -31,7 +31,21 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td colspan="2" rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="8"> <p>82</p> </td> <td rowspan="4"> <p>Quetiapina</p> </td> <td rowspan="8"> <p>2934.99.69</p> </td> <td colspan="2"> <p>Quetiapina 25 mg – por comprimido revestido ou comprimido revestido com liberação prolongada</p> </td> <td rowspan="8"> <p>3003.90.89/ 3004.90.79</p> </td> </tr><tr><td colspan="2"> <p>Quetiapina 100 mg - por comprimido revestido ou comprimido revestido com liberação prolongada</p> </td> </tr><tr><td colspan="2"> <p>Quetiapina 200 mg - por comprimido revestido ou comprimido revestido com liberação prolongada</p> </td> </tr><tr><td colspan="2"> <p>Quetiapina 300 mg - por comprimido revestido ou comprimido revestido com liberação prolongada</p> </td> </tr><tr><td rowspan="4"> <p>Hemifumarato de Quetiapina</p> </td> <td colspan="2"> <p>Hemifumarato de Quetiapina 25 mg - por comprimido revestido ou comprimido revestido com liberação prolongada</p> </td> </tr><tr><td colspan="2"> <p>Hemifumarato de Quetiapina 100 mg - por comprimido revestido ou comprimido revestido com liberação prolongada</p> </td> </tr><tr><td colspan="2"> <p>Hemifumarato de Quetiapina 200 mg - por comprimido revestido ou comprimido revestido com liberação prolongada</p> </td> </tr><tr><td colspan="2"> <p>Hemifumarato de Quetiapina 300 mg - por comprimido revestido ou comprimido revestido com liberação prolongada</p> </td> </tr><tr><td> <p>96</p> </td> <td> <p>Somatropina</p> </td> <td> <p>2937.11.00</p> </td> <td colspan="2"> <p>Somatropina - 4 UI - injetável - por frasco-ampola ou carpule</p> <p>Somatropina - 12 UI - Injetável - por frasco-ampola ou carpule</p> <p>Somatropina - 15 UI - por frasco-ampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule</p> <p>Somatropina - 16 UI - por frasco-ampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule</p> <p>Somatropina - 18 UI - por frasco-ampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule</p> <p>Somatropina - 24 UI - por frasco-ampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule</p> <p>Somatropina - 30 UI - por frasco-ampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule</p> <p>Somatropina - 36 UI - por frasco-ampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule</p> <p>Somatropina - 45 UI - por frasco-ampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule</p> </td> <td> <p>3003.39.29/</p> <p>3004.39.29</p> </td> </tr><tr><td></td> <td colspan="2"></td> <td></td> <td></td> <td></td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td colspan="2" rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="8">82</td><td rowspan="4">Quetiapina</td><td rowspan="8">2934.99.69</td><td colspan="2">Quetiapina 25 mg – por comprimido revestido ou comprimido revestido com liberação prolongada</td><td rowspan="8">3003.90.89/ 3004.90.79</td></tr>
+<tr><td colspan="2">Quetiapina 100 mg - por comprimido revestido ou comprimido revestido com liberação prolongada</td></tr>
+<tr><td colspan="2">Quetiapina 200 mg - por comprimido revestido ou comprimido revestido com liberação prolongada</td></tr>
+<tr><td colspan="2">Quetiapina 300 mg - por comprimido revestido ou comprimido revestido com liberação prolongada</td></tr>
+<tr><td rowspan="4">Hemifumarato de Quetiapina</td><td colspan="2">Hemifumarato de Quetiapina 25 mg - por comprimido revestido ou comprimido revestido com liberação prolongada</td></tr>
+<tr><td colspan="2">Hemifumarato de Quetiapina 100 mg - por comprimido revestido ou comprimido revestido com liberação prolongada</td></tr>
+<tr><td colspan="2">Hemifumarato de Quetiapina 200 mg - por comprimido revestido ou comprimido revestido com liberação prolongada</td></tr>
+<tr><td colspan="2">Hemifumarato de Quetiapina 300 mg - por comprimido revestido ou comprimido revestido com liberação prolongada</td></tr>
+<tr><td>96</td><td>Somatropina</td><td>2937.11.00</td><td colspan="2">Somatropina - 4 UI - injetável - por frasco-ampola ou carpule<br>Somatropina - 12 UI - Injetável - por frasco-ampola ou carpule<br>Somatropina - 15 UI - por frasco-ampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule<br>Somatropina - 16 UI - por frasco-ampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule<br>Somatropina - 18 UI - por frasco-ampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule<br>Somatropina - 24 UI - por frasco-ampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule<br>Somatropina - 30 UI - por frasco-ampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule<br>Somatropina - 36 UI - por frasco-ampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule<br>Somatropina - 45 UI - por frasco-ampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule</td><td>3003.39.29/<br>3004.39.29</td></tr>
+<tr><td></td><td colspan="2"></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 ”.
 
@@ -39,7 +53,9 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>FÁRMACOS</p> </td> <td> <p>NCM FÁRMACOS</p> </td> <td> <p>MEDICAMENTOS</p> </td> <td> <p>NCM MEDICAMENTOS</p> </td> </tr><tr><td> <p>270</p> </td> <td> <p>Imiglucerase</p> </td> <td> <p>3507.90.39</p> </td> <td> <p>Imiglucerase 400 U. – pó liofilizado para solução injetável</p> </td> <td> <p>3003.90.29/ 3004.90.19</p> </td> </tr></tbody></table>
+| ITEM | FÁRMACOS | NCM FÁRMACOS | MEDICAMENTOS | NCM MEDICAMENTOS |
+| --- | --- | --- | --- | --- |
+| 270 | Imiglucerase | 3507.90.39 | Imiglucerase 400 U. – pó liofilizado para solução injetável | 3003.90.29/ 3004.90.19 |
 
 ”.
 

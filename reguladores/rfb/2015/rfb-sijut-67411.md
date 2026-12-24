@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67411/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67411/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67411"
-sha256_texto: "2773872ddefa204c48db233f7b30d986f3d5cb2a4006e207be0766486c8653eb"
+sha256_texto: "f6dd83035e4a26685b288ae939458a8f5a6ad40a965148e92f74f951846e5230"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/MOS nº 53, de 28 de agosto de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MOSSORÓ/RN, tendo em vista a compet�
 
 **Art. 1°** - Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do artigo 5° da Lei 9.964, de 10 de abril de 2000 - inadimplência por três meses consecutivos ou seis alternados relativamente às parcelas do débito consolidado, considerada inclusive a decorrente do recolhimento inferior aos percentuais mínimos legalmente definidos, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de 1° de setembro de 2015, conforme propostas exaradas nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.404.112/0001-82</p>  		</td>  		<td>  			<p>Macofil  			Material de Construção Ltda – ME</p>  		</td>  		<td>  			<p>13433.720929/2015-03</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 09.404.112/0001-82 | Macofil Material de Construção Ltda – ME | 13433.720929/2015-03 |
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

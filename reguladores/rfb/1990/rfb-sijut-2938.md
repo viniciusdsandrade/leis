@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2938/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2938/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2938"
-sha256_texto: "1347a975c2729532fdcd790b8bda40f492fee5624ccd8059c0f67d66a416674e"
+sha256_texto: "42d1d5e4e244cb64259d553332dfdd4f9c158a97ffc052d6d17e9c9aa1a78487"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 168, de 31 de agosto de 1990
@@ -27,6 +27,14 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO EM EXERCÍCIO, no uso de suas atribuiç
 
 DECLARA que o valor do BTN Fiscal, no período de 28 de agosto a 03 de setembro de 1990 é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR    (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>28/08/90</p>    </td>    <td>    <p>57,2955</p>    </td>   </tr>   <tr>    <td>    <p>29/08/90</p>    </td>    <td>    <p>57,5896</p>    </td>   </tr>   <tr>    <td>    <p>30/08/90</p>    </td>    <td>    <p>57,8851</p>    </td>   </tr>   <tr>    <td>    <p>31/08/90</p>    </td>    <td>    <p>58,3944</p>    </td>   </tr>   <tr>    <td>    <p>01/09/90</p>    </td>    <td>    <p>59,0576</p>    </td>   </tr>   <tr>    <td>    <p>02/09/90</p>    </td>    <td>    <p>59,0576</p>    </td>   </tr>   <tr>    <td>    <p>03/09/90</p>    </td>    <td>    <p>59,0576</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 28/08/90 | 57,2955 |
+| 29/08/90 | 57,5896 |
+| 30/08/90 | 57,8851 |
+| 31/08/90 | 58,3944 |
+| 01/09/90 | 59,0576 |
+| 02/09/90 | 59,0576 |
+| 03/09/90 | 59,0576 |
 
 SILVIO SÉRGIO NOGUERES LIMA

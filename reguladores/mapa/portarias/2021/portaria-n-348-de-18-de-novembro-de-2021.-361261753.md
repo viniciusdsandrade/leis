@@ -27,4 +27,11 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARLA AUGUSTA SASSI DA GARCIA</p></td>      <td rowspan="1" colspan="1"><p>15818</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDUARDO LUIZ FONTANA</p></td>      <td rowspan="1" colspan="1"><p>19313</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HUGO LEONARDO FORMENTINI</p></td>      <td rowspan="1" colspan="1"><p>17353</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JORGE ALBERTO CASTRO MORAES</p></td>      <td rowspan="1" colspan="1"><p>3508</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUIS HENRIQUE ROSSI PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>19681</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NATHAN DE BARROS FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>19673</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| CARLA AUGUSTA SASSI DA GARCIA | 15818 | RS |
+| EDUARDO LUIZ FONTANA | 19313 | RS |
+| HUGO LEONARDO FORMENTINI | 17353 | RS |
+| JORGE ALBERTO CASTRO MORAES | 3508 | RS |
+| LUIS HENRIQUE ROSSI PEREIRA | 19681 | RS |
+| NATHAN DE BARROS FERREIRA | 19673 | RS |

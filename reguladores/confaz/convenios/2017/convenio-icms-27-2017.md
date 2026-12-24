@@ -31,7 +31,12 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>6.0</p> </td> <td> <p>17.006.00</p> </td> <td> <p>1806.90.00</p> </td> <td> <p>Achocolatados em pó, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.006.02</p> </td> </tr><tr><td> <p>96.0</p> </td> <td> <p>17.096.00</p> </td> <td> <p>0901</p> </td> <td> <p>Café torrado e moído, em embalagens de conteúdo inferior ou igual a 2 kg, exceto os classificados no CEST 17.096.04</p> </td> </tr><tr><td> <p>107.0</p> </td> <td> <p>17.107.00</p> </td> <td> <p>2101.1</p> </td> <td> <p>Extratos, essências e concentrados de café e preparações à base destes extratos, essências ou concentrados ou à base de café, em embalagens de conteúdo inferior ou igual a 500 g, exceto os classificados no CEST 17.107.01 e 17.109.00</p> </td> </tr><tr><td> <p>108.0</p> </td> <td> <p>17.108.00</p> </td> <td> <p>2101.20</p> </td> <td> <p>Extratos, essências e concentrados de chá ou de mate e preparações à base destes extratos, essências ou concentrados ou à base de chá ou de mate, em embalagens de conteúdo inferior ou igual a 500 g, exceto as bebidas prontas à base de mate ou chá e os itens classificados no CEST 17.108.01</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 6.0 | 17.006.00 | 1806.90.00 | Achocolatados em pó, em embalagens de conteúdo inferior ou igual a 1 kg, exceto os classificados no CEST 17.006.02 |
+| 96.0 | 17.096.00 | 0901 | Café torrado e moído, em embalagens de conteúdo inferior ou igual a 2 kg, exceto os classificados no CEST 17.096.04 |
+| 107.0 | 17.107.00 | 2101.1 | Extratos, essências e concentrados de café e preparações à base destes extratos, essências ou concentrados ou à base de café, em embalagens de conteúdo inferior ou igual a 500 g, exceto os classificados no CEST 17.107.01 e 17.109.00 |
+| 108.0 | 17.108.00 | 2101.20 | Extratos, essências e concentrados de chá ou de mate e preparações à base destes extratos, essências ou concentrados ou à base de chá ou de mate, em embalagens de conteúdo inferior ou igual a 500 g, exceto as bebidas prontas à base de mate ou chá e os itens classificados no CEST 17.108.01 |
 
 ”.
 
@@ -39,7 +44,12 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>6.2</p> </td> <td> <p>17.006.02</p> </td> <td> <p>1806.90.00</p> </td> <td> <p>Achocolatados em pó, em cápsulas</p> </td> </tr><tr><td> <p>96.4</p> </td> <td> <p>17.096.04</p> </td> <td> <p>0901</p> </td> <td> <p>Café torrado e moído, em cápsulas</p> </td> </tr><tr><td> <p>107.1</p> </td> <td> <p>17.107.01</p> </td> <td> <p>2101.1</p> </td> <td> <p>Extratos, essências e concentrados de café e preparações à base destes extratos, essências ou concentrados ou à base de café, em cápsulas</p> </td> </tr><tr><td> <p>108.1</p> </td> <td> <p>17.108.01</p> </td> <td> <p>2101.20</p> </td> <td> <p>Extratos, essências e concentrados de chá ou de mate e preparações à base destes extratos, essências ou concentrados ou à base de chá ou de mate, em cápsulas</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 6.2 | 17.006.02 | 1806.90.00 | Achocolatados em pó, em cápsulas |
+| 96.4 | 17.096.04 | 0901 | Café torrado e moído, em cápsulas |
+| 107.1 | 17.107.01 | 2101.1 | Extratos, essências e concentrados de café e preparações à base destes extratos, essências ou concentrados ou à base de café, em cápsulas |
+| 108.1 | 17.108.01 | 2101.20 | Extratos, essências e concentrados de chá ou de mate e preparações à base destes extratos, essências ou concentrados ou à base de chá ou de mate, em cápsulas |
 
 ”.
 
@@ -53,13 +63,15 @@ Na tabela da cláusula primeira do Convênio ICMS 27/17, de 7 de abril de 2017, 
 
 “
 
-<table><tbody><tr><td> <p>107.0</p> </td> <td> <p>17.107.00</p> </td> <td> <p>2101.1</p> </td> <td> <p>... exceto os classificados no CEST 17.107.01</p> </td> </tr></tbody></table>
+| 107.0 | 17.107.00 | 2101.1 | ... exceto os classificados no CEST 17.107.01 |
+| --- | --- | --- | --- |
 
 ”;
 
 **leia-se:** “
 
-<table><tbody><tr><td> <p>107.0</p> </td> <td> <p>17.107.00</p> </td> <td> <p>2101.1</p> </td> <td> <p>... exceto os classificados no CEST 17.107.01 e 17.109.00</p> </td> </tr></tbody></table>
+| 107.0 | 17.107.00 | 2101.1 | ... exceto os classificados no CEST 17.107.01 e 17.109.00 |
+| --- | --- | --- | --- |
 
 ”.
 

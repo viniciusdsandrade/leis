@@ -41,7 +41,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT 3 51 12 PE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Denominação: Instituto de Medicina Integral Professor Fernando Figueira -IMIP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 10.988.301/0001-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 0000434</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Rua dos Coelhos, Nº 300 - Bairro Boa Vista - Recife/PE - CEP: 50.070-050</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT 3 51 12 PE 02
+
+II - Denominação: Instituto de Medicina Integral Professor Fernando Figueira -IMIP
+
+III - CNPJ: 10.988.301/0001-29
+
+IV - CNES: 0000434
+
+V - Endereço: Rua dos Coelhos, Nº 300 - Bairro Boa Vista - Recife/PE - CEP: 50.070-050
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos.
 

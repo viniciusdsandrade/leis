@@ -86,7 +86,28 @@ Endereço Eletrônico para Solução de Dúvidas sobre a Remessa e Preenchimento
 
 Origem do Documento
 
-<table> 	<tbody> 		<tr> 			<td> 				Código Cadoc</td> 			<td> 				Segmentos</td> 			<td> 				Subsegmentos</td> 		</tr> 		<tr> 			<td> 				05.1.3.014-0          </td> 			<td> 				Agências de Fomento ou de Desenvolvimento</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				12.1.3.273-9</td> 			<td> 				Associações de Poupança e Empréstimo</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				20.1.3.272-1</td> 			<td> 				Bancos Comerciais</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				21.1.3.004-8</td> 			<td> 				Sociedades Corretoras de Câmbio</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				22.1.3.271-2</td> 			<td> 				Bancos de Desenvolvimento</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				24.1.3.478-7</td> 			<td> 				Bancos de Investimento</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				26.1.3.274-9</td> 			<td> 				Bancos Múltiplos</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				27.1.3.011-1</td> 			<td> 				Bancos de Câmbio</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				28.1.3.002-4</td> 			<td> 				Banco Nacional de Desenvolvimento Econômico e Social</td> 			<td> 				Instituição única</td> 		</tr> 		<tr> 			<td> 				38.1.3.003-8</td> 			<td> 				Caixa Econômica Federal</td> 			<td> 				Instituição única</td> 		</tr> 		<tr> 			<td> 				39.1.3.034-3</td> 			<td> 				Companhias Hipotecárias</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				46.1.3.001-3</td> 			<td> 				Conglomerados Prudenciais</td> 			<td> 				(*)</td> 		</tr> 		<tr> 			<td> 				43.1.3.007-8</td> 			<td> 				Cooperativas Centrais de Crédito</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				44.1.3.270-7</td> 			<td> 				Cooperativas de Crédito</td> 			<td> 				(***)</td> 		</tr> 		<tr> 			<td> 				45.1.3.005-2</td> 			<td> 				Confederações de Cooperativas de Crédito</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				77.1.3.271-2</td> 			<td> 				Sociedades de Arrendamento Mercantil</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				79.1.3.473-2</td> 			<td> 				Sociedades Corretoras de Títulos e Valores Mobiliários</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				81.1.3.271-5</td> 			<td> 				Sociedades de Crédito, Financiamento e Investimento</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				83.1.3.273-7</td> 			<td> 				Sociedades de Crédito Imobiliário</td> 			<td> 				(*) (**)</td> 		</tr> 		<tr> 			<td> 				85.1.3.473-3</td> 			<td> 				Sociedades Distribuidoras de Títulos e Valores Mobiliários</td> 			<td> 				(*) (**)</td> 		</tr> 	</tbody> </table>
+| Código Cadoc | Segmentos | Subsegmentos |
+| --- | --- | --- |
+| 05.1.3.014-0 | Agências de Fomento ou de Desenvolvimento | (\*) (\*\*) |
+| 12.1.3.273-9 | Associações de Poupança e Empréstimo | (\*) (\*\*) |
+| 20.1.3.272-1 | Bancos Comerciais | (\*) (\*\*) |
+| 21.1.3.004-8 | Sociedades Corretoras de Câmbio | (\*) (\*\*) |
+| 22.1.3.271-2 | Bancos de Desenvolvimento | (\*) (\*\*) |
+| 24.1.3.478-7 | Bancos de Investimento | (\*) (\*\*) |
+| 26.1.3.274-9 | Bancos Múltiplos | (\*) (\*\*) |
+| 27.1.3.011-1 | Bancos de Câmbio | (\*) (\*\*) |
+| 28.1.3.002-4 | Banco Nacional de Desenvolvimento Econômico e Social | Instituição única |
+| 38.1.3.003-8 | Caixa Econômica Federal | Instituição única |
+| 39.1.3.034-3 | Companhias Hipotecárias | (\*) (\*\*) |
+| 46.1.3.001-3 | Conglomerados Prudenciais | (\*) |
+| 43.1.3.007-8 | Cooperativas Centrais de Crédito | (\*) (\*\*) |
+| 44.1.3.270-7 | Cooperativas de Crédito | (\*\*\*) |
+| 45.1.3.005-2 | Confederações de Cooperativas de Crédito | (\*) (\*\*) |
+| 77.1.3.271-2 | Sociedades de Arrendamento Mercantil | (\*) (\*\*) |
+| 79.1.3.473-2 | Sociedades Corretoras de Títulos e Valores Mobiliários | (\*) (\*\*) |
+| 81.1.3.271-5 | Sociedades de Crédito, Financiamento e Investimento | (\*) (\*\*) |
+| 83.1.3.273-7 | Sociedades de Crédito Imobiliário | (\*) (\*\*) |
+| 85.1.3.473-3 | Sociedades Distribuidoras de Títulos e Valores Mobiliários | (\*) (\*\*) |
 
 (\*) instituição líder de conglomerado prudencial, quando as informações a ele estiverem relacionadas ou
 

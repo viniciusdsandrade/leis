@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55595/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55595/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55595"
-sha256_texto: "d5f5f333394911521a4e710dcefa325dbaf0852d7c1b0008f53577039eacc520"
+sha256_texto: "c226836290249274a116fb7aede19ab150880c23fe03b1d8549131172712af41"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 8, de 26 de agosto de 2014
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE ADJUNTO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE 
 
 **Art. 1º** Com fundamento no art. 810 do Decreto nº 6.759, de 5 de fevereiro de 2009, alterado pelo Decreto nº 7.213, de 15 de junho de 2010, fica inscrita no Registro de Despachantes Aduaneiros, com automática exclusão do Registro de Ajudantes de Despachante Aduaneiro, as seguintes pessoas físicas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>KAUE  			STAINIK FREIRE DA ROCHA</p>  		</td>  		<td>  			<p>055.055.919-14</p>  		</td>  		<td>  			<p>10921.720480/2014-02</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FELIPE  			FREIRE DE SOUZA ROCHA</p>  		</td>  		<td>  			<p>004.161.389-93</p>  		</td>  		<td>  			<p>10921.720481/2014-49</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| KAUE STAINIK FREIRE DA ROCHA | 055.055.919-14 | 10921.720480/2014-02 |
+| FELIPE FREIRE DE SOUZA ROCHA | 004.161.389-93 | 10921.720481/2014-49 |
 
 **Art. 2º** Os Despachantes Aduaneiros acima mencionados, deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Despachantes Aduaneiros, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

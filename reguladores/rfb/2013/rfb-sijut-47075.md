@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47075/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47075/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47075"
-sha256_texto: "8f1b15e0c4b9aec742e02879ee6347a05d6782b0667aac5cc61216a838e48c0e"
+sha256_texto: "19a539f2df9fea6b4bedc1e83aee2d2b284f7530182553de8729c21ff102c6f1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SDR nº 9, de 17 de outubro de 2013
@@ -37,4 +37,10 @@ LUCIANO FREITAS MACIEL
 
 ## ANEXO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>CONTRATANTE </p>    </td>    <td>    <p>Nº DO CONTRATO </p>    </td>    <td>    <p>TERMO FINAL </p>    </td>   </tr>   <tr>    <td>    <p>15.630.064/0001-43 </p>    </td>    <td>    <p>BP ENERGY DO BRASIL LTDA</p>    </td>    <td>    <p>CWO-816 </p>    </td>    <td>    <p>10/04/2014 </p>    </td>   </tr>   <tr>    <td>    <p>15.630.064/0002-24 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>15.630.064/0003-05 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>15.630.064/0004-96 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>15.630.064/0005-77 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| CNPJ | CONTRATANTE | Nº DO CONTRATO | TERMO FINAL |
+| --- | --- | --- | --- |
+| 15.630.064/0001-43 | BP ENERGY DO BRASIL LTDA | CWO-816 | 10/04/2014 |
+| 15.630.064/0002-24 |  |  |  |
+| 15.630.064/0003-05 |  |  |  |
+| 15.630.064/0004-96 |  |  |  |
+| 15.630.064/0005-77 |  |  |  |

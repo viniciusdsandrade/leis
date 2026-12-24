@@ -31,4 +31,7 @@ ISABELA CARDOSO DE MATOS PINTO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>ESTADO</p></td>      <td rowspan="1" colspan="1"><p>Valor Transferido Maio - Agosto 2023 Portaria GM/MS 1.135 de 16 de Agosto de 2023.</p></td>      <td rowspan="1" colspan="1"><p>Valor Atualizado</p><p>Maio - Agosto 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>BAHIA</p></td>      <td rowspan="1" colspan="1"><p>117.552.822,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 92.753.936,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>MINAS GERAIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 46.416.113,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 37.868.341,64</p></td>     </tr>    </tbody>   </table>
+| UF | ESTADO | Valor Transferido Maio - Agosto 2023 Portaria GM/MS 1.135 de 16 de Agosto de 2023. | Valor Atualizado<br>Maio - Agosto 2023 |
+| --- | --- | --- | --- |
+| BA | BAHIA | 117.552.822,00 | R$ 92.753.936,24 |
+| MG | MINAS GERAIS | R$ 46.416.113,00 | R$ 37.868.341,64 |

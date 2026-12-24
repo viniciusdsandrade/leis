@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42482/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42482/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42482"
-sha256_texto: "0608364de74642e85b5d51cad714ac576379b59bc8e8bb58c9ceb791fa60f4a8"
+sha256_texto: "18ba6ed62d14a65039e782aabd2ce9a3b08878b33d59887751b532c07bab495d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/SPO nº 10, de 20 de maio de 2013
@@ -27,11 +27,18 @@ MARIA ASCENÇÃO VILELA DIMA, Auditora-Fiscal da Receita Federal do Brasil, matr
 
 Alteração do NCM conferido anteriormente no ADE nº 25, da IRF/SP/Serviço de despacho Aduaneiro, de 14 de fevereiro de 2008:
 
-<table>   <tr>    <td>    <p>DESCRIÇÃO </p>    </td>    <td>    <p>MODELO </p>    </td>    <td>    <p>NCM </p>    </td>   </tr>   <tr>    <td>    <p>RACKS(berços) Metálicos </p>    </td>    <td>    <p>RMEG2181 </p>    </td>    <td>    <p>7326.90.90 </p>    </td>   </tr>   <tr>    <td>    <p>RACKS(berços) Metálicos </p>    </td>    <td>    <p>HQ04057E </p>    </td>    <td>    <p>7326.90.90 </p>    </td>   </tr>   <tr>    <td>    <p>RACKS(berços) Metálicos </p>    </td>    <td>    <p>S/nr </p>    </td>    <td>    <p>7326.90.90 </p>    </td>   </tr>   <tr>    <td>    <p>RACKS(berços) Metálicos </p>    </td>    <td>    <p>RACKZE35 </p>    </td>    <td>    <p>7326.90.90 </p>    </td>   </tr>  </table>
+| DESCRIÇÃO | MODELO | NCM |
+| --- | --- | --- |
+| RACKS(berços) Metálicos | RMEG2181 | 7326.90.90 |
+| RACKS(berços) Metálicos | HQ04057E | 7326.90.90 |
+| RACKS(berços) Metálicos | S/nr | 7326.90.90 |
+| RACKS(berços) Metálicos | RACKZE35 | 7326.90.90 |
 
 Inclusão de novas mercadorias:
 
-<table>   <tr>    <td>    <p> </p>    </td>    <td>    <p>Part Number </p>    </td>    <td>    <p>NCM </p>    </td>    <td>    <p>VALOR (USD) </p>    </td>    <td>    <p>SALDO TOTAL </p>    </td>   </tr>   <tr>    <td>    <p>RACKS(berços) Metálicos </p>    </td>    <td>    <p>IEP1DV </p>    </td>    <td>    <p>7326.90.90 </p>    </td>    <td>    <p>1,131.00 </p>    </td>    <td>    <p>340 </p>    </td>   </tr>  </table>
+|  | Part Number | NCM | VALOR (USD) | SALDO TOTAL |
+| --- | --- | --- | --- | --- |
+| RACKS(berços) Metálicos | IEP1DV | 7326.90.90 | 1,131.00 | 340 |
 
 **Art. 2º** Este Ato entra em vigor na data da sua publicação.
 

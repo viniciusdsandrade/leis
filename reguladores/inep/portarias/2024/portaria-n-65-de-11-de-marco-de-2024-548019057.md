@@ -21,7 +21,11 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO T
 
 **Art. 1º** Credenciar como Postos Aplicadores do exame para obtenção do Certificado de Proficiência em Língua Portuguesa para Estrangeiros - Celpe-Bras, as seguintes instituições:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo SEI</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Responsável</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23036.004503/2022-66</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Heidelberg - Alemanha</p></td>      <td rowspan="1" colspan="1"><p>Profª Drª Ulrike Mönnich-Lux</p></td>      <td rowspan="1" colspan="1"><p>Bergheimer Str. 20 69115 Heidelberg, Alemanha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23036.007193/2019-36</p></td>      <td rowspan="1" colspan="1"><p>Lagos State University - Nigéria</p></td>      <td rowspan="1" colspan="1"><p>Prof. (Dr.) Ajayi Tayo Julius</p></td>      <td rowspan="1" colspan="1"><p>Badagry Expressway, RMB. 0001, LASU Post Office, Oio, Lagos, Nigeria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23036.004941/2022-24</p></td>      <td rowspan="1" colspan="1"><p>Universidade Jaguelônica de Cracóvia - Polônia</p></td>      <td rowspan="1" colspan="1"><p>Prof. Dr. Gabriel Borowski</p></td>      <td rowspan="1" colspan="1"><p>Al. Mickiewicza 9A, 31-120, Kraków, Polônia</p></td>     </tr>    </tbody>   </table>
+| Processo SEI | Instituição | Responsável | Endereço |
+| --- | --- | --- | --- |
+| 23036.004503/2022-66 | Universidade de Heidelberg - Alemanha | Profª Drª Ulrike Mönnich-Lux | Bergheimer Str. 20 69115 Heidelberg, Alemanha |
+| 23036.007193/2019-36 | Lagos State University - Nigéria | Prof. (Dr.) Ajayi Tayo Julius | Badagry Expressway, RMB. 0001, LASU Post Office, Oio, Lagos, Nigeria |
+| 23036.004941/2022-24 | Universidade Jaguelônica de Cracóvia - Polônia | Prof. Dr. Gabriel Borowski | Al. Mickiewicza 9A, 31-120, Kraków, Polônia |
 
 **Art. 2º** O prazo de credenciamento como posto aplicador não expira, desde que o posto atue em pelo menos uma edição do Celpe-Bras a cada 03 (três) anos.
 

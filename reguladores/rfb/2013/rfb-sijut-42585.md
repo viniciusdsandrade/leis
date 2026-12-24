@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42585/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42585/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42585"
-sha256_texto: "72f2474d44d4677cdbd62368e5caec27612e7c3f109288eec35f999fce6a9fc7"
+sha256_texto: "0a2474cf13ee0a0e0b81610e04f0d7980f5f6210fb6d10d0a4ae8705af8f4f31"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 10, de 29 de maio de 2013
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Inaptidão do cadastro abaixo, em razão de a Pessoa Jurídica não ter sido localizada no endereço informado no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>08.814.883/0001-85 </p>    </td>    <td>    <p>ELÉTRICA SERTÃO COMÉRCIO DE MATERIAIS ELÉTRICOS E    HIDRÁULICOS LTDA - ME </p>    </td>    <td>    <p>10580.723790/2013-06 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 08.814.883/0001-85 | ELÉTRICA SERTÃO COMÉRCIO DE MATERIAIS ELÉTRICOS E HIDRÁULICOS LTDA - ME | 10580.723790/2013-06 |
 
 RAIMUNDO PIRES DE SANTANA FILHO

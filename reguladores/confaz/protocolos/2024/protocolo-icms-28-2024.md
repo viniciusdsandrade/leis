@@ -29,7 +29,11 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>TOTALENERGIES  EP  BRASIL  LTDA.  -  FPSO - Sepetiba</p> </td> <td> <p>02.461.767/0017-00</p> </td> <td> <p>82.430.723</p> <p>(IE “centralizadora”)</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA. - FPSO-Sepetiba</p> </td> <td> <p>10.456.016/0053-98</p> </td> <td> <p>87.833.248 (IE“centralizadora”)</p> </td> </tr><tr><td> <p>PETRO RIO JAGUAR PETRÓLEO S/A.</p> </td> <td> <p>02.031.413/0009-16</p> </td> <td> <p>12.604.130</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| TOTALENERGIES EP BRASIL LTDA. - FPSO - Sepetiba | 02.461.767/0017-00 | 82.430.723<br>(IE “centralizadora”) |
+| SHELL BRASIL PETRÓLEO LTDA. - FPSO-Sepetiba | 10.456.016/0053-98 | 87.833.248 (IE“centralizadora”) |
+| PETRO RIO JAGUAR PETRÓLEO S/A. | 02.031.413/0009-16 | 12.604.130 |
 
 ”.
 

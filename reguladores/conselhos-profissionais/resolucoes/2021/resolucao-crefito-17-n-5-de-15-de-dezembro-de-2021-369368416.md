@@ -37,4 +37,10 @@ Presidente do Conselho
 
 ## ANEXO I — RESUMO DA 1ª REFORMULAÇÃO - ORÇAMENTÁRIA DO CREFITO-17 DO EXERCÍCIO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COFFITO</p></td>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas e Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>134.400,00</p></td>      <td rowspan="1" colspan="1"><p>134.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas e Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBTOTAL</p></td>      <td rowspan="1" colspan="1"><p>134.400,00</p></td>      <td rowspan="1" colspan="1"><p>134.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superávit</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>134.400,00</p></td>      <td rowspan="1" colspan="1"><p>134.400,00</p></td>     </tr>    </tbody>   </table>
+| COFFITO | RECEITA | DESPESA |
+| --- | --- | --- |
+| Receitas e Despesas Correntes | 134.400,00 | 134.400,00 |
+| Receitas e Despesas de Capital | 0,00 | 0,00 |
+| SUBTOTAL | 134.400,00 | 134.400,00 |
+| Superávit | 0,00 | 0,00 |
+| TOTAL | 134.400,00 | 134.400,00 |

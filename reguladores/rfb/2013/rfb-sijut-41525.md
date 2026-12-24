@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41525/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41525/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41525"
-sha256_texto: "ee6d3f1b3da1f0e495e78d25ec0180744e4e0a66bff0f6094ce255e97e488b33"
+sha256_texto: "dfc18c2a1f3dd3bba619be225532e611be248eb81146f1e68e2666d0fe9fb71e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 18, de 30 de abril de 2013
@@ -25,7 +25,9 @@ Pelo presente ATO DECLARATÓRIO EXECUTIVO, o Delegado da Receita Federal do Bras
 
 **Art. 1º** - Baixada de ofício a inscrição no CNPJ - Cadastro Nacional da Pessoa Jurídica, por motivo de inexistente de fato, o contribuinte abaixo.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>10.629.981/0001-94</p>    </td>    <td>    <p>MILHO VERDE COMERCIO ATACADISTA DE CEREAIS LTDA</p>    </td>    <td>    <p>10140.722424/2012-20</p>    </td>   </tr>  </table>
+| CNPJ | CONTRIBUINTE | PROCESSO |
+| --- | --- | --- |
+| 10.629.981/0001-94 | MILHO VERDE COMERCIO ATACADISTA DE CEREAIS LTDA | 10140.722424/2012-20 |
 
 **Art. 2º** - O presente Ato Declaratório entra em vigor na data de sua publicação.
 

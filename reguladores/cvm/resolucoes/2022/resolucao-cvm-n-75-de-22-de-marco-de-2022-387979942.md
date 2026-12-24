@@ -39,7 +39,36 @@ ADOÇÃO INICIAL DAS NORMAS INTERNACIONAIS DE CONTABILIDADE
 
 Correlação às Normas Internacionais de Contabilidade - IFRS 1 (BV2010)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INTRODUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>IN1 - IN9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2 - 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO E MENSURAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>6 - 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Balanço patrimonial de abertura em IFRSs</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Políticas contábeis</p></td>      <td rowspan="1" colspan="1"><p>7 - 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exceções à aplicação retrospectiva de outras IFRSs</p></td>      <td rowspan="1" colspan="1"><p>13 - 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estimativas</p></td>      <td rowspan="1" colspan="1"><p>14 - 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isenções de outras IFRSs</p></td>      <td rowspan="1" colspan="1"><p>18 - 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APRESENTAÇÃO E EVIDENCIAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>20 - 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Informação comparativa</p></td>      <td rowspan="1" colspan="1"><p>21 - 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Informação comparativa e resumo histórico divergente das IFRSs</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Explicação da transição para as IFRSs</p></td>      <td rowspan="1" colspan="1"><p>23 - 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conciliações</p></td>      <td rowspan="1" colspan="1"><p>24 - 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Designação de ativos financeiros ou passivos financeiros</p></td>      <td rowspan="1" colspan="1"><p>29 - 29A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uso do custo atribuído (<em>deemed cost</em>) para ativo imobilizado e propriedade para investimento</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uso do custo atribuído (<em>deemed cost</em>) para ativos intangíveis, investimentos em controladas, controladas em conjunto e coligadas e outros ativos</p></td>      <td rowspan="1" colspan="1"><p>31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uso do custo atribuído para ativos de petróleo e gás</p></td>      <td rowspan="1" colspan="1"><p>31A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demostrações contábeis intermediárias</p></td>      <td rowspan="1" colspan="1"><p>32 - 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INÍCIO DE VIGÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>34 - 39B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISPOSIÇÃO ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE A - Glossário de termos utilizados no Pronunciamento</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE B - Exceções à aplicação retroativa de outras IFRSs</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE C - Isenções para combinação de negócios</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE D - Isenções de outras IFRSs</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE E - (Eliminado)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GUIA DE IMPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOTA EXPLICATIVA AO PRONUNCIAMENTO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| INTRODUÇÃO | IN1 - IN9 |
+| OBJETIVO | 1 |
+| ALCANCE | 2 - 5 |
+| RECONHECIMENTO E MENSURAÇÃO | 6 - 19 |
+| Balanço patrimonial de abertura em IFRSs | 6 |
+| Políticas contábeis | 7 - 12 |
+| Exceções à aplicação retrospectiva de outras IFRSs | 13 - 17 |
+| Estimativas | 14 - 17 |
+| Isenções de outras IFRSs | 18 - 19 |
+| APRESENTAÇÃO E EVIDENCIAÇÃO | 20 - 33 |
+| Informação comparativa | 21 - 22 |
+| Informação comparativa e resumo histórico divergente das IFRSs | 22 |
+| Explicação da transição para as IFRSs | 23 - 33 |
+| Conciliações | 24 - 28 |
+| Designação de ativos financeiros ou passivos financeiros | 29 - 29A |
+| Uso do custo atribuído (*deemed cost*) para ativo imobilizado e propriedade para investimento | 30 |
+| Uso do custo atribuído (*deemed cost*) para ativos intangíveis, investimentos em controladas, controladas em conjunto e coligadas e outros ativos | 31 |
+| Uso do custo atribuído para ativos de petróleo e gás | 31A |
+| Demostrações contábeis intermediárias | 32 - 33 |
+| INÍCIO DE VIGÊNCIA | 34 - 39B |
+| DISPOSIÇÃO ESPECIAL | 40 |
+| APÊNDICE A - Glossário de termos utilizados no Pronunciamento |  |
+| APÊNDICE B - Exceções à aplicação retroativa de outras IFRSs |  |
+| APÊNDICE C - Isenções para combinação de negócios |  |
+| APÊNDICE D - Isenções de outras IFRSs |  |
+| APÊNDICE E - (Eliminado) |  |
+| GUIA DE IMPLEMENTAÇÃO |  |
+| NOTA EXPLICATIVA AO PRONUNCIAMENTO |  |
 
 Introdução
 
@@ -139,7 +168,31 @@ Políticas contábeis
 
 8A. Adicionalmente ao previsto no item 8, a aplicação antecipada de uma nova IFRS está condicionada ao fato de essa nova IFRS, ainda não obrigatória, ter sido admitida pelo Comitê de Pronunciamentos Contábeis e, quando aplicável, condicionada à aprovação prévia pelo órgão regulador a que a entidade esteja subordinada, quando esse órgão requerer a adoção das IFRSs para as entidades reguladas.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Exemplo: Aplicação consistente da última versão de uma IFRS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contexto</p><p>O encerramento do primeiro período de divulgação em IFRSs da entidade "A" é 31 de dezembro de 2010. A entidade "A" decide apresentar informações comparativas apenas para um ano (veja item 21). Portanto, sua data de transição para as IFRSs é a abertura do exercício social em 1º de janeiro de 2009 (ou de forma equivalente, o encerramento do</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>exercício social em 31 de dezembro de 2008). A entidade "A" apresentou</p><p>suas demonstrações contábeis anuais pelas práticas contábeis adotadas no Brasil e por este CPC para 31 de dezembro de cada ano, incluindo 31 de dezembro de 2009.</p><p>Aplicação das exigências</p><p>A entidade "A" é exigida a aplicar as IFRSs em vigor para os períodos encerrados em 31 de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dezembro de 2010, na elaboração e apresentação de:</p><p>(a) seu balanço patrimonial de abertura em IFRSs de 1º de janeiro de 2009;</p><p>(b) suas demonstrações contábeis anuais para o exercício encerrado em 31 de dezembro de 2010 (com as informações comparativas de 2009), incluindo o balanço patrimonial, a demonstração do resultado, a demonstração do resultado abrangente, a demonstração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>das mutações do patrimônio líquido, a demonstração do valor adicionado (se requerida por órgão regulador ou apresentada espontaneamente) e a</p><p>demonstração dos fluxos de caixa de 31 de dezembro de 2010 (com as informações comparativas de 2009) e respectivas notas explicativas (com as informações comparativas de 2009).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Se uma nova IFRS ainda não for obrigatória, porém permitir sua aplicação antecipada, a entidade "A" pode, mas não é obrigada aplicar essa nova IFRS em suas primeiras demonstrações contábeis em IFRSs, desde que também atenda ao requisito do item 8A.</p></td>     </tr>    </tbody>   </table>
+Exemplo: Aplicação consistente da última versão de uma IFRS
+
+Contexto
+
+O encerramento do primeiro período de divulgação em IFRSs da entidade "A" é 31 de dezembro de 2010. A entidade "A" decide apresentar informações comparativas apenas para um ano (veja item 21). Portanto, sua data de transição para as IFRSs é a abertura do exercício social em 1º de janeiro de 2009 (ou de forma equivalente, o encerramento do
+
+exercício social em 31 de dezembro de 2008). A entidade "A" apresentou
+
+suas demonstrações contábeis anuais pelas práticas contábeis adotadas no Brasil e por este CPC para 31 de dezembro de cada ano, incluindo 31 de dezembro de 2009.
+
+Aplicação das exigências
+
+A entidade "A" é exigida a aplicar as IFRSs em vigor para os períodos encerrados em 31 de
+
+dezembro de 2010, na elaboração e apresentação de:
+
+(a) seu balanço patrimonial de abertura em IFRSs de 1º de janeiro de 2009;
+
+(b) suas demonstrações contábeis anuais para o exercício encerrado em 31 de dezembro de 2010 (com as informações comparativas de 2009), incluindo o balanço patrimonial, a demonstração do resultado, a demonstração do resultado abrangente, a demonstração
+
+das mutações do patrimônio líquido, a demonstração do valor adicionado (se requerida por órgão regulador ou apresentada espontaneamente) e a
+
+demonstração dos fluxos de caixa de 31 de dezembro de 2010 (com as informações comparativas de 2009) e respectivas notas explicativas (com as informações comparativas de 2009).
+
+Se uma nova IFRS ainda não for obrigatória, porém permitir sua aplicação antecipada, a entidade "A" pode, mas não é obrigada aplicar essa nova IFRS em suas primeiras demonstrações contábeis em IFRSs, desde que também atenda ao requisito do item 8A.
 
 9.As disposições transitórias em outras IFRSs são aplicáveis às mudanças de políticas contábeis feitas pela entidade que já utiliza as IFRSs e tais disposições transitórias não são aplicáveis na transição para as IFRSs de uma adotante pela primeira vez, exceto pelo especificado nos Apêndices B a D.
 
@@ -799,7 +852,53 @@ Por exemplo, as práticas contábeis anteriores podem ter exigido que a entidade
 
 (c) Caso 3 - As práticas contábeis anteriores não exigiram estimativas de itens similares na data de transição para as IFRSs. As estimativas de acordo com as IFRSs para aquela data refletem condições existentes naquela data. Em especial, estimativas de preços de mercado, taxas de juros e taxas de câmbio na data de transição para as IFRSs refletem condições de mercado naquela data. Isso é consistente com a distinção na IAS 10 (CPC 24) entre os ajustes por eventos subsequentes que exigem ajustes nos saldos contábeis e aqueles que não exigem tais ajustes.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IG Exemplo 1 - Estimativas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contexto</p><p>As primeiras demonstrações contábeis da entidade "A" em IFRSs correspondem ao período encerrado em 31 de dezembro de 2010 e incluem informação comparativa para um ano. Em suas demonstrações contábeis pelas práticas contábeis anteriores para 31 de dezembro de 2008 e de 2009, a entidade "A":</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(a) fez estimativas de despesas e provisões por competência naquelas datas;</p><p>(b) contabilizou em regime de caixa um plano definido de benefícios de aposentadoria; e</p><p>(c) não reconheceu uma provisão referente a uma ação judicial decorrente de eventos que ocorreram em setembro de 2009. Quando a ação judicial foi concluída, em 30 de junho de 2010, a entidade foi exigida a pagar $ 1.000, o que aconteceu em 10 de julho de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2010.</p><p>Na elaboração de suas primeiras demonstrações contábeis em IFRSs, a entidade "A" concluiu que suas estimativas de despesas e provisões por competência em 31 de dezembro de 2008 e 2009, pelas práticas contábeis anteriores, foram feitas com políticas contábeis consistentes com as IFRSs. Embora tendo descoberto que algumas das</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>provisões estavam superestimadas e outras subestimadas, a entidade "A" concluiu que tais estimativas estavam razoáveis e que, portanto, nenhum erro ocorreu. Como resultado, a contabilização dessas super e subestimativas exigiram os ajustes de rotina para estimativas contábeis de acordo com a IAS 8 (Pronunciamento Técnico CPC 23).</p><p>Aplicação das exigências</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Na elaboração de seu balanço patrimonial de abertura em IFRSs para 1º de janeiro de 2009 e do balanço patrimonial comparativo de 31 de dezembro de 2009, a entidade "A":</p><p>(a) não ajustou as estimativas anteriores das despesas e provisões por competência; e</p><p>(b) fez as necessárias estimativas (em regime de competência) para contabilizar o plano de aposentadoria de acordo com a norma IAS 19 -<em>Employee Benefits</em>(Pronunciamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnico CPC 33 - Benefícios a Empregados). As premissas atuariais da entidade "A" em 1º de janeiro de 2009 e 31 de dezembro de 2009 não refletiam condições posteriores àquelas datas. Por exemplo:</p><p>(i) as taxas de desconto da entidade "A" em 1º de janeiro de 2009 e 31 de dezembro de 2009 para o plano de aposentadoria e as provisões refletiam condições de mercado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>dessas datas; e</p><p>(ii) as premissas atuariais em 1º de janeiro de 2009 e 31 de dezembro de 2009 sobre as taxas futuras de rotatividade de empregados não refletiam condições ocorridas após essas datas - tal como um aumento significativo nas taxas estimadas de rotatividade de empregados em função do encurtamento do plano de aposentadoria em 2010.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O tratamento da ação judicial em 31 de dezembro de 2009 depende das razões pelas quais a entidade "A" não reconheceu a provisão pelas práticas contábeis anteriores naquela data.</p><p>Premissa 1 - As práticas contábeis anteriores foram consistentes com o previsto na IAS 37 -<em>Provisions, Contingent Liabilities and Contingent Assets</em>(Pronunciamento Técnico CPC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25 - Provisões, Passivos Contingentes e Ativos Contingentes). A entidade "A" concluiu que o critério de reconhecimento não foi atendido. Nesse caso, as premissas da entidade "A" em conformidade com as IFRSs são consistentes com as premissas pelas práticas contábeis anteriores. Portanto, a entidade "A" não reconhece a provisão em 31 de dezembro de 2009.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Premissa 2 - As práticas contábeis anteriores não foram consistentes com o disposto na IAS 37 (Pronunciamento Técnico CPC 25). Portanto, a entidade "A" desenvolveu estimativas de acordo com a IAS 37 (CPC 25). Pelo disposto na IAS 37, a entidade "A" deve determinar se existe uma obrigação ao fim do período de divulgação, levando em conta todas as evidências disponíveis inclusive alguma evidência adicional em função de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>eventos subsequentes ao encerramento do período de divulgação. Da mesma forma, de acordo com a IAS 10 -<em>Events after the Reporting Period</em>(Pronunciamento Técnico CPC 24 - Evento Subsequente), a solução da ação judicial após o período de divulgação é um evento subsequente que requer ajuste contábil se ele confirmar que a entidade tinha uma obrigação presente naquela data. Nessa situação, a solução da ação judicial confirma</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>que a entidade "A" tinha uma obrigação em setembro de 2009 (quando o evento ocorreu e que deu origem à ação judicial). Portanto, a entidade "A" deve reconhecer uma provisão em 31 de dezembro de 2009. A entidade "A" deve mensurar essa provisão pelo cálculo do valor presente em 31 de dezembro de 2009 do valor pago em 10 de julho de 2010 ($ 1.000), usando a taxa de desconto que está de acordo com o CPC 25 e que reflete</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>as condições de mercado de 31 de dezembro de 2009.</p></td>     </tr>    </tbody>   </table>
+IG Exemplo 1 - Estimativas
+
+Contexto
+
+As primeiras demonstrações contábeis da entidade "A" em IFRSs correspondem ao período encerrado em 31 de dezembro de 2010 e incluem informação comparativa para um ano. Em suas demonstrações contábeis pelas práticas contábeis anteriores para 31 de dezembro de 2008 e de 2009, a entidade "A":
+
+(a) fez estimativas de despesas e provisões por competência naquelas datas;
+
+(b) contabilizou em regime de caixa um plano definido de benefícios de aposentadoria; e
+
+(c) não reconheceu uma provisão referente a uma ação judicial decorrente de eventos que ocorreram em setembro de 2009. Quando a ação judicial foi concluída, em 30 de junho de 2010, a entidade foi exigida a pagar $ 1.000, o que aconteceu em 10 de julho de
+
+2010.
+
+Na elaboração de suas primeiras demonstrações contábeis em IFRSs, a entidade "A" concluiu que suas estimativas de despesas e provisões por competência em 31 de dezembro de 2008 e 2009, pelas práticas contábeis anteriores, foram feitas com políticas contábeis consistentes com as IFRSs. Embora tendo descoberto que algumas das
+
+provisões estavam superestimadas e outras subestimadas, a entidade "A" concluiu que tais estimativas estavam razoáveis e que, portanto, nenhum erro ocorreu. Como resultado, a contabilização dessas super e subestimativas exigiram os ajustes de rotina para estimativas contábeis de acordo com a IAS 8 (Pronunciamento Técnico CPC 23).
+
+Aplicação das exigências
+
+Na elaboração de seu balanço patrimonial de abertura em IFRSs para 1º de janeiro de 2009 e do balanço patrimonial comparativo de 31 de dezembro de 2009, a entidade "A":
+
+(a) não ajustou as estimativas anteriores das despesas e provisões por competência; e
+
+(b) fez as necessárias estimativas (em regime de competência) para contabilizar o plano de aposentadoria de acordo com a norma IAS 19 -*Employee Benefits*(Pronunciamento
+
+Técnico CPC 33 - Benefícios a Empregados). As premissas atuariais da entidade "A" em 1º de janeiro de 2009 e 31 de dezembro de 2009 não refletiam condições posteriores àquelas datas. Por exemplo:
+
+(i) as taxas de desconto da entidade "A" em 1º de janeiro de 2009 e 31 de dezembro de 2009 para o plano de aposentadoria e as provisões refletiam condições de mercado
+
+dessas datas; e
+
+(ii) as premissas atuariais em 1º de janeiro de 2009 e 31 de dezembro de 2009 sobre as taxas futuras de rotatividade de empregados não refletiam condições ocorridas após essas datas - tal como um aumento significativo nas taxas estimadas de rotatividade de empregados em função do encurtamento do plano de aposentadoria em 2010.
+
+O tratamento da ação judicial em 31 de dezembro de 2009 depende das razões pelas quais a entidade "A" não reconheceu a provisão pelas práticas contábeis anteriores naquela data.
+
+Premissa 1 - As práticas contábeis anteriores foram consistentes com o previsto na IAS 37 -*Provisions, Contingent Liabilities and Contingent Assets*(Pronunciamento Técnico CPC
+
+25 - Provisões, Passivos Contingentes e Ativos Contingentes). A entidade "A" concluiu que o critério de reconhecimento não foi atendido. Nesse caso, as premissas da entidade "A" em conformidade com as IFRSs são consistentes com as premissas pelas práticas contábeis anteriores. Portanto, a entidade "A" não reconhece a provisão em 31 de dezembro de 2009.
+
+Premissa 2 - As práticas contábeis anteriores não foram consistentes com o disposto na IAS 37 (Pronunciamento Técnico CPC 25). Portanto, a entidade "A" desenvolveu estimativas de acordo com a IAS 37 (CPC 25). Pelo disposto na IAS 37, a entidade "A" deve determinar se existe uma obrigação ao fim do período de divulgação, levando em conta todas as evidências disponíveis inclusive alguma evidência adicional em função de
+
+eventos subsequentes ao encerramento do período de divulgação. Da mesma forma, de acordo com a IAS 10 -*Events after the Reporting Period*(Pronunciamento Técnico CPC 24 - Evento Subsequente), a solução da ação judicial após o período de divulgação é um evento subsequente que requer ajuste contábil se ele confirmar que a entidade tinha uma obrigação presente naquela data. Nessa situação, a solução da ação judicial confirma
+
+que a entidade "A" tinha uma obrigação em setembro de 2009 (quando o evento ocorreu e que deu origem à ação judicial). Portanto, a entidade "A" deve reconhecer uma provisão em 31 de dezembro de 2009. A entidade "A" deve mensurar essa provisão pelo cálculo do valor presente em 31 de dezembro de 2009 do valor pago em 10 de julho de 2010 ($ 1.000), usando a taxa de desconto que está de acordo com o CPC 25 e que reflete
+
+as condições de mercado de 31 de dezembro de 2009.
 
 IG4. O disposto nos itens 14 a 17 do Pronunciamento Técnico CPC 37 não anula as exigências de outras IFRSs quanto às classificações ou mensurações baseadas em circunstâncias existentes em datas específicas. Exemplos disso incluem:
 
@@ -867,17 +966,159 @@ IFRS 3 - Business Combinations (Pronunciamento Técnico CPC 15 - Combinação de
 
 IG22. Os exemplos a seguir ilustram os efeitos do Apêndice C do Pronunciamento Técnico CPC 37, assumindo-se que uma adotante pela primeira vez faça uso das isenções previstas.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IG Exemplo 2 - Combinação de negócios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contexto</p><p>As primeiras demonstrações contábeis em IFRSs da entidade "B" correspondem ao período encerrado em 31 de dezembro de 2010 e incluem informação comparativa somente de 2009. Em 1º de julho de 2006, a entidade "B" adquiriu 100% da controlada "C". De acordo com as práticas contábeis anteriores, a entidade "B":</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(a) classificou a combinação de negócios como aquisição pela entidade "B";</p><p>(b) mensurou os ativos adquiridos e os passivos assumidos aos seguintes valores, pelas práticas contábeis anteriores em 31 de dezembro de 2008 (data de transição para as IFRSs):</p><p>(i) ativos identificáveis menos os passivos para os quais as IFRSs exigem mensuração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>baseada no custo após a combinação de negócios: $ 200 (cuja base fiscal é de $ 150 e a alíquota de imposto é de 30%);</p><p>(ii) passivos de aposentadoria (sendo $ 130 o valor presente de obrigações de benefícios definidos, mensurado de acordo com o Pronunciamento Técnico CPC 33, e $ 100 de valor justo dos ativos do plano): $ zero (porque a entidade "B" usou o regime de caixa para</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>contabilizar as aposentadorias de acordo com as práticas contábeis anteriores). A base fiscal do passivo de aposentadoria também é zero;</p><p>(iii) ágio fundamentado em rentabilidade futura (<em>goodwill</em>): $ 180;</p><p>(c) não reconheceu, na data da aquisição, impostos diferidos decorrentes de diferenças temporárias associadas com os ativos identificáveis adquiridos e os passivos assumidos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aplicação das exigências</p><p>Em seu balanço patrimonial consolidado de abertura em IFRSs, a entidade "B":</p><p>(a) deve classificar a combinação de negócios como aquisição pela entidade "B" mesmo que, pelas IFRSs, ela tivesse de ser classificada como aquisição reversa pela controlada "C" (item C4 (a) do Pronunciamento Técnico CPC 37);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(b) não deve ajustar a amortização acumulada do ágio por rentabilidade futura (<em>goodwill</em>). A entidade "B" testou o ágio por rentabilidade futura (<em>goodwill</em>) em relação ao seu valor recuperável, conforme a IAS 36 (Pronunciamento Técnico CPC 01), reconhecendo a perda resultante com base nas condições existentes na data de transição para as IFRSs. Em não havendo nenhuma perda em relação ao valor recuperável, o valor contábil do ágio deve</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>permanecer em $ 180 (item C4(g) do Pronunciamento Técnico CPC 37)</p><p>(c) para aqueles ativos identificáveis adquiridos (líquidos dos passivos assumidos) em que as IFRSs exigem uma mensuração baseada no custo após a combinação, a entidade "B" deve tratar os respectivos valores contábeis de acordo com as práticas contábeis anteriores imediatamente após a combinação de negócios como sendo seus respectivos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>custos atribuídos naquela data (item C4(e) do Pronunciamento Técnico CPC 37);</p><p>(d) não deve restabelecer a depreciação e a amortização acumuladas dos ativos líquidos identificados em (c), a menos que as taxas e métodos de depreciação pelas práticas contábeis anteriores resultem em valores materialmente diferentes daqueles calculados de acordo com as IFRSs (por exemplo, se eles foram adotados somente para fins fiscais e</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>não refletem adequadamente a vida útil estimada dos ativos de acordo com as IFRSs). Se nenhum restabelecimento é feito, o valor contábil dos ativos em questão, no balanço patrimonial de abertura em IFRSs, deve ser igual aos respectivos valores contábeis pelas práticas contábeis anteriores na data de transição para as IFRSs ($ 200) (item IG7);</p><p>(e) caso exista alguma indicação de que os ativos identificados apresentam perdas em</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>relação ao seu valor recuperável, os ativos devem ser testados com base nas condições que existiam na data de transição para as IFRSs (ver IAS 36 - Pronunciamento Técnico CPC 01);</p><p>(f) deve reconhecer o passivo de aposentadoria e o mensurar ao valor presente das obrigações com o benefício definido ($ 130) menos o valor justo dos ativos do plano ($</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100), resultando no valor contábil de $ 30, cuja contrapartida é um débito de $ 30 em lucros ou prejuízos acumulados (item C4(d) do Pronunciamento Técnico CPC 37). Contudo, se a controlada "C" adotou as IFRSs em período anterior, a entidade "B" deve mensurar o passivo de aposentadoria pelo mesmo montante que foi reconhecido nas demonstrações contábeis da controlada "C" (item D17 do Pronunciamento Técnico CPC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37 e IG Exemplo 9);</p><p>(g) deve reconhecer o imposto diferido passivo de $ 6 (30% de $ 20) decorrente da:</p><p>(i) diferença temporária tributável de $ 50 ($ 200 menos $ 150) proveniente dos ativos adquiridos e os passivos assumidos (exceto os de aposentadoria), menos a</p><p>(ii) diferença temporária dedutível de $ 30 ($ 30 menos zero) proveniente do passivo de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>aposentadoria.</p><p>A entidade deve reconhecer o aumento no imposto diferido passivo como redução de lucros ou prejuízos acumulados (item C4(k) do Pronunciamento Técnico CPC 37). Caso a diferença temporária tributável seja decorrente do reconhecimento inicial do ágio por rentabilidade futura (goodwill), a entidade "B" não deve reconhecer o imposto diferido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>passivo resultante (item 15(a) da IAS 12 - Income Taxes, Pronunciamento Técnico CPC 32 - Tributos sobre o Lucro).</p></td>     </tr>    </tbody>   </table>
+IG Exemplo 2 - Combinação de negócios
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IG Exemplo 3 - Combinação de negócios - provisão para reestruturação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contexto</p><p>As primeiras demonstrações contábeis em IFRSs da entidade "D" correspondem ao período findo em 31 de dezembro de 2010 e incluem informação comparativa somente de 2009. Em 1º de julho de 2008, a entidade "D" adquiriu 100% da controlada "E". Pelas práticas contábeis anteriores a entidade "D" reconheceu a provisão para reestruturação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(não descontada) de $ 100 que não teria se qualificado como passivo identificável de acordo com o CPC 15. O reconhecimento dessa provisão para reestruturação aumentou o ágio por rentabilidade futura (<em>goodwill</em>) em $ 100. Em 31 de dezembro de 2008 (data de transição para as IFRSs), a entidade "D":</p><p>(a) já havia desembolsado $ 60 de custos de reestruturação; e</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(b) estimou que teria de desembolsar mais $ 40 em 2009, em valor nominal, e que o efeito de trazer esse montante a valor presente era imaterial. Em 31 de dezembro de 2008, esses custos futuros não se qualificaram para o reconhecimento como uma provisão conforme a IAS 37 -<em>Provisions, Contingent Liabilities and Contingent Assets</em>(Pronunciamento Técnico CPC 25 - Provisões, Passivos Contingentes e Ativos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contingentes).</p><p>Aplicação das exigências</p><p>Em seu balanço patrimonial de abertura em IFRSs, a entidade "D":</p><p>(a) não deve reconhecer a provisão de reestruturação (item C4(c) do Pronunciamento Técnico CPC 37);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(b) não deve ajustar o montante determinado para o ágio por rentabilidade futura (<em>goodwill</em>). Contudo, a Entidade "D" deve testar o ágio em relação ao seu valor recuperável, de acordo com a IAS 36 -<em>Impairment of Assets</em>(Pronunciamento Técnico CPC 01 - Redução ao Valor Recuperável de Ativos), e deve reconhecer eventual perda resultante (item C4(g) do Pronunciamento Técnico CPC 37);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(c) em função de (a) e (b), os lucros ou prejuízos acumulados, no balanço patrimonial de abertura em IFRSs, tiveram o aumento de $ 40 (antes do imposto de renda e do</p><p>reconhecimento de perdas por redução ao valor recuperável), comparado ao saldo pelas práticas contábeis anteriores.</p></td>     </tr>    </tbody>   </table>
+Contexto
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IG Exemplo 4 - Combinação de negócios - ativo intangível</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contexto</p><p>As primeiras demonstrações contábeis em IFRSs da entidade "F" correspondem ao período findo em 31 de dezembro de 2010 e incluem informação comparativa somente de 2009. Em 1º de julho de 2006, a entidade "F" adquiriu 75% da controlada "G". De acordo com as práticas contábeis anteriores, a entidade "F" determinou o valor contábil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>inicial de $ 200 para ativos intangíveis que não teriam se qualificado para reconhecimento de acordo com a IAS 38 - Intangible Assets (Pronunciamento Técnico CPC 04 - Ativo Intangível). A base fiscal dos ativos intangíveis era zero, dando origem ao imposto diferido passivo de $ 60 (30% de $ 200).</p><p>Em 31 de dezembro de 2008 (data de transição para as IFRSs), o valor contábil dos ativos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>intangíveis pelas práticas contábeis anteriores era $ 160 e o montante do imposto diferido passivo era $ 48 (30% de 160).</p><p>Aplicação das exigências</p><p>Em razão de os ativos intangíveis não se qualificarem para o reconhecimento como ativos separados em conformidade com a IAS 38, a entidade "F" deve transferir os valores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>correspondentes a eles para o ágio por rentabilidade futura (<em>goodwill</em>), juntamente com o imposto diferido passivo ($ 48) e da participação dos não controladores (item C4(g)(i) do Pronunciamento Técnico CPC 37). A parte dos não controladores em questão é de $ 28 [($ 160 - $ 48) x 25%]. Portanto, o aumento líquido no ágio por rentabilidade futura (<em>goodwill</em>) foi $ 84, sendo os $ 160 dos ativos intangíveis, menos $ 48 do imposto diferido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>passivo e menos $ 28 da parte pertinente aos não controladores.</p><p>A entidade "F" deve testar o ágio por rentabilidade futura (<em>goodwill</em>) em relação ao seu valor recuperável, de acordo com a IAS 36 -<em>Impairment</em>of Assets (Pronunciamento Técnico CPC 01 - Redução ao Valor Recuperável de Ativos) e deve reconhecer a perda resultante baseando-se nas condições existentes na data de transição para as IFRSs (item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C4(g)(ii) do Pronunciamento Técnico CPC 37).</p></td>     </tr>    </tbody>   </table>
+As primeiras demonstrações contábeis em IFRSs da entidade "B" correspondem ao período encerrado em 31 de dezembro de 2010 e incluem informação comparativa somente de 2009. Em 1º de julho de 2006, a entidade "B" adquiriu 100% da controlada "C". De acordo com as práticas contábeis anteriores, a entidade "B":
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IG Exemplo 5 (Eliminado)</p></td>     </tr>    </tbody>   </table>
+(a) classificou a combinação de negócios como aquisição pela entidade "B";
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IG Exemplo 6 - Combinação de negócios - controlada não consolidada de acordo com as práticas contábeis anteriores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contexto</p><p>A data de transição para as IFRSs da controladora "J" é 1º de janeiro de 2009. De acordo com as práticas contábeis anteriores, a controladora "J" não consolidou seus 75% de participação na controlada "K", adquirida em combinação de negócios de 15 de julho de 2006. Em 1º de janeiro de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2009:</p><p>(a) o custo do investimento de "J" na controlada "K" é de $ 180;</p><p>(b) pelas IFRSs, a controlada K teria mensurado seus ativos em $ 500 e seus passivos (incluindo impostos diferidos de acordo com a IAS 12 -<em>Income Taxes</em>, Pronunciamento Técnico CPC 32 - Tributos sobre o Lucro)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>em $ 300. Nessas bases, os ativos líquidos da controlada K seriam de $ 200 pelas IFRSs.</p><p>Aplicação das exigências</p><p>A controladora "J" deve consolidar a controlada "K". O balanço patrimonial consolidado em 1º de janeiro de 2009 deve incluir:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(a) os ativos da controlada "K" em $ 500 e os passivos em $ 300;</p><p>(b) a participação dos não controladores de $ 50 [($ 500 - $ 300) x 25%]; e</p><p>(c) ágio por rentabilidade futura (<em>goodwill</em>) de $ 30 [$ 180 de custo - ($ 500 - $ 300) x 75%] (item C4(j) do Pronunciamento Técnico CPC 37). A controladora "J" deve testar o ágio por rentabilidade futura (<em>goodwill</em>) em</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>relação ao seu valor recuperável de acordo com a IAS 36 -<em>Impairment of Assets</em>(Pronunciamento Técnico CPC 01 - Redução ao Valor Recuperável de Ativos) e deve reconhecer eventual perda resultante baseada nas condições existentes na data de transição para as IFRSs (item C4(g)(ii) do Pronunciamento Técnico CPC 37).</p></td>     </tr>    </tbody>   </table>
+(b) mensurou os ativos adquiridos e os passivos assumidos aos seguintes valores, pelas práticas contábeis anteriores em 31 de dezembro de 2008 (data de transição para as IFRSs):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IG Exemplo 7 - Combinação de negócios - arrendamento financeiro não capitalizado de acordo com as práticas contábeis anteriores</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contexto</p><p>A data de transição para as IFRSs da controladora "L" é 1º de janeiro de 2009. A controladora "L" adquiriu a controlada "M" em 15 de janeiro de 2006 e não capitalizou os arrendamentos financeiros da controlada "M". Se a controlada "M" elaborasse demonstrações contábeis em conformidade com as IFRSs, ela teria reconhecido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>obrigações de arrendamento financeiro de $ 300 e ativos de arrendamento de $ 250 em 1º de janeiro de 2009.</p><p>Aplicação das exigências</p><p>Em seu balanço patrimonial consolidado em IFRSs, a controladora "L" deve reconhecer obrigações de arrendamento financeiro de $ 300 e ativos de arrendamento de $ 250, e o</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ajuste de $ 50 em lucros ou prejuízos acumulados (item C4(f)).</p></td>     </tr>    </tbody>   </table>
+(i) ativos identificáveis menos os passivos para os quais as IFRSs exigem mensuração
+
+baseada no custo após a combinação de negócios: $ 200 (cuja base fiscal é de $ 150 e a alíquota de imposto é de 30%);
+
+(ii) passivos de aposentadoria (sendo $ 130 o valor presente de obrigações de benefícios definidos, mensurado de acordo com o Pronunciamento Técnico CPC 33, e $ 100 de valor justo dos ativos do plano): $ zero (porque a entidade "B" usou o regime de caixa para
+
+contabilizar as aposentadorias de acordo com as práticas contábeis anteriores). A base fiscal do passivo de aposentadoria também é zero;
+
+(iii) ágio fundamentado em rentabilidade futura (*goodwill*): $ 180;
+
+(c) não reconheceu, na data da aquisição, impostos diferidos decorrentes de diferenças temporárias associadas com os ativos identificáveis adquiridos e os passivos assumidos.
+
+Aplicação das exigências
+
+Em seu balanço patrimonial consolidado de abertura em IFRSs, a entidade "B":
+
+(a) deve classificar a combinação de negócios como aquisição pela entidade "B" mesmo que, pelas IFRSs, ela tivesse de ser classificada como aquisição reversa pela controlada "C" (item C4 (a) do Pronunciamento Técnico CPC 37);
+
+(b) não deve ajustar a amortização acumulada do ágio por rentabilidade futura (*goodwill*). A entidade "B" testou o ágio por rentabilidade futura (*goodwill*) em relação ao seu valor recuperável, conforme a IAS 36 (Pronunciamento Técnico CPC 01), reconhecendo a perda resultante com base nas condições existentes na data de transição para as IFRSs. Em não havendo nenhuma perda em relação ao valor recuperável, o valor contábil do ágio deve
+
+permanecer em $ 180 (item C4(g) do Pronunciamento Técnico CPC 37)
+
+(c) para aqueles ativos identificáveis adquiridos (líquidos dos passivos assumidos) em que as IFRSs exigem uma mensuração baseada no custo após a combinação, a entidade "B" deve tratar os respectivos valores contábeis de acordo com as práticas contábeis anteriores imediatamente após a combinação de negócios como sendo seus respectivos
+
+custos atribuídos naquela data (item C4(e) do Pronunciamento Técnico CPC 37);
+
+(d) não deve restabelecer a depreciação e a amortização acumuladas dos ativos líquidos identificados em (c), a menos que as taxas e métodos de depreciação pelas práticas contábeis anteriores resultem em valores materialmente diferentes daqueles calculados de acordo com as IFRSs (por exemplo, se eles foram adotados somente para fins fiscais e
+
+não refletem adequadamente a vida útil estimada dos ativos de acordo com as IFRSs). Se nenhum restabelecimento é feito, o valor contábil dos ativos em questão, no balanço patrimonial de abertura em IFRSs, deve ser igual aos respectivos valores contábeis pelas práticas contábeis anteriores na data de transição para as IFRSs ($ 200) (item IG7);
+
+(e) caso exista alguma indicação de que os ativos identificados apresentam perdas em
+
+relação ao seu valor recuperável, os ativos devem ser testados com base nas condições que existiam na data de transição para as IFRSs (ver IAS 36 - Pronunciamento Técnico CPC 01);
+
+(f) deve reconhecer o passivo de aposentadoria e o mensurar ao valor presente das obrigações com o benefício definido ($ 130) menos o valor justo dos ativos do plano ($
+
+100), resultando no valor contábil de $ 30, cuja contrapartida é um débito de $ 30 em lucros ou prejuízos acumulados (item C4(d) do Pronunciamento Técnico CPC 37). Contudo, se a controlada "C" adotou as IFRSs em período anterior, a entidade "B" deve mensurar o passivo de aposentadoria pelo mesmo montante que foi reconhecido nas demonstrações contábeis da controlada "C" (item D17 do Pronunciamento Técnico CPC
+
+37 e IG Exemplo 9);
+
+(g) deve reconhecer o imposto diferido passivo de $ 6 (30% de $ 20) decorrente da:
+
+(i) diferença temporária tributável de $ 50 ($ 200 menos $ 150) proveniente dos ativos adquiridos e os passivos assumidos (exceto os de aposentadoria), menos a
+
+(ii) diferença temporária dedutível de $ 30 ($ 30 menos zero) proveniente do passivo de
+
+aposentadoria.
+
+A entidade deve reconhecer o aumento no imposto diferido passivo como redução de lucros ou prejuízos acumulados (item C4(k) do Pronunciamento Técnico CPC 37). Caso a diferença temporária tributável seja decorrente do reconhecimento inicial do ágio por rentabilidade futura (goodwill), a entidade "B" não deve reconhecer o imposto diferido
+
+passivo resultante (item 15(a) da IAS 12 - Income Taxes, Pronunciamento Técnico CPC 32 - Tributos sobre o Lucro).
+
+IG Exemplo 3 - Combinação de negócios - provisão para reestruturação
+
+Contexto
+
+As primeiras demonstrações contábeis em IFRSs da entidade "D" correspondem ao período findo em 31 de dezembro de 2010 e incluem informação comparativa somente de 2009. Em 1º de julho de 2008, a entidade "D" adquiriu 100% da controlada "E". Pelas práticas contábeis anteriores a entidade "D" reconheceu a provisão para reestruturação
+
+(não descontada) de $ 100 que não teria se qualificado como passivo identificável de acordo com o CPC 15. O reconhecimento dessa provisão para reestruturação aumentou o ágio por rentabilidade futura (*goodwill*) em $ 100. Em 31 de dezembro de 2008 (data de transição para as IFRSs), a entidade "D":
+
+(a) já havia desembolsado $ 60 de custos de reestruturação; e
+
+(b) estimou que teria de desembolsar mais $ 40 em 2009, em valor nominal, e que o efeito de trazer esse montante a valor presente era imaterial. Em 31 de dezembro de 2008, esses custos futuros não se qualificaram para o reconhecimento como uma provisão conforme a IAS 37 -*Provisions, Contingent Liabilities and Contingent Assets*(Pronunciamento Técnico CPC 25 - Provisões, Passivos Contingentes e Ativos
+
+Contingentes).
+
+Aplicação das exigências
+
+Em seu balanço patrimonial de abertura em IFRSs, a entidade "D":
+
+(a) não deve reconhecer a provisão de reestruturação (item C4(c) do Pronunciamento Técnico CPC 37);
+
+(b) não deve ajustar o montante determinado para o ágio por rentabilidade futura (*goodwill*). Contudo, a Entidade "D" deve testar o ágio em relação ao seu valor recuperável, de acordo com a IAS 36 -*Impairment of Assets*(Pronunciamento Técnico CPC 01 - Redução ao Valor Recuperável de Ativos), e deve reconhecer eventual perda resultante (item C4(g) do Pronunciamento Técnico CPC 37);
+
+(c) em função de (a) e (b), os lucros ou prejuízos acumulados, no balanço patrimonial de abertura em IFRSs, tiveram o aumento de $ 40 (antes do imposto de renda e do
+
+reconhecimento de perdas por redução ao valor recuperável), comparado ao saldo pelas práticas contábeis anteriores.
+
+IG Exemplo 4 - Combinação de negócios - ativo intangível
+
+Contexto
+
+As primeiras demonstrações contábeis em IFRSs da entidade "F" correspondem ao período findo em 31 de dezembro de 2010 e incluem informação comparativa somente de 2009. Em 1º de julho de 2006, a entidade "F" adquiriu 75% da controlada "G". De acordo com as práticas contábeis anteriores, a entidade "F" determinou o valor contábil
+
+inicial de $ 200 para ativos intangíveis que não teriam se qualificado para reconhecimento de acordo com a IAS 38 - Intangible Assets (Pronunciamento Técnico CPC 04 - Ativo Intangível). A base fiscal dos ativos intangíveis era zero, dando origem ao imposto diferido passivo de $ 60 (30% de $ 200).
+
+Em 31 de dezembro de 2008 (data de transição para as IFRSs), o valor contábil dos ativos
+
+intangíveis pelas práticas contábeis anteriores era $ 160 e o montante do imposto diferido passivo era $ 48 (30% de 160).
+
+Aplicação das exigências
+
+Em razão de os ativos intangíveis não se qualificarem para o reconhecimento como ativos separados em conformidade com a IAS 38, a entidade "F" deve transferir os valores
+
+correspondentes a eles para o ágio por rentabilidade futura (*goodwill*), juntamente com o imposto diferido passivo ($ 48) e da participação dos não controladores (item C4(g)(i) do Pronunciamento Técnico CPC 37). A parte dos não controladores em questão é de $ 28 [($ 160 - $ 48) x 25%]. Portanto, o aumento líquido no ágio por rentabilidade futura (*goodwill*) foi $ 84, sendo os $ 160 dos ativos intangíveis, menos $ 48 do imposto diferido
+
+passivo e menos $ 28 da parte pertinente aos não controladores.
+
+A entidade "F" deve testar o ágio por rentabilidade futura (*goodwill*) em relação ao seu valor recuperável, de acordo com a IAS 36 -*Impairment*of Assets (Pronunciamento Técnico CPC 01 - Redução ao Valor Recuperável de Ativos) e deve reconhecer a perda resultante baseando-se nas condições existentes na data de transição para as IFRSs (item
+
+C4(g)(ii) do Pronunciamento Técnico CPC 37).
+
+IG Exemplo 5 (Eliminado)
+
+IG Exemplo 6 - Combinação de negócios - controlada não consolidada de acordo com as práticas contábeis anteriores
+
+Contexto
+
+A data de transição para as IFRSs da controladora "J" é 1º de janeiro de 2009. De acordo com as práticas contábeis anteriores, a controladora "J" não consolidou seus 75% de participação na controlada "K", adquirida em combinação de negócios de 15 de julho de 2006. Em 1º de janeiro de
+
+2009:
+
+(a) o custo do investimento de "J" na controlada "K" é de $ 180;
+
+(b) pelas IFRSs, a controlada K teria mensurado seus ativos em $ 500 e seus passivos (incluindo impostos diferidos de acordo com a IAS 12 -*Income Taxes*, Pronunciamento Técnico CPC 32 - Tributos sobre o Lucro)
+
+em $ 300. Nessas bases, os ativos líquidos da controlada K seriam de $ 200 pelas IFRSs.
+
+Aplicação das exigências
+
+A controladora "J" deve consolidar a controlada "K". O balanço patrimonial consolidado em 1º de janeiro de 2009 deve incluir:
+
+(a) os ativos da controlada "K" em $ 500 e os passivos em $ 300;
+
+(b) a participação dos não controladores de $ 50 [($ 500 - $ 300) x 25%]; e
+
+(c) ágio por rentabilidade futura (*goodwill*) de $ 30 [$ 180 de custo - ($ 500 - $ 300) x 75%] (item C4(j) do Pronunciamento Técnico CPC 37). A controladora "J" deve testar o ágio por rentabilidade futura (*goodwill*) em
+
+relação ao seu valor recuperável de acordo com a IAS 36 -*Impairment of Assets*(Pronunciamento Técnico CPC 01 - Redução ao Valor Recuperável de Ativos) e deve reconhecer eventual perda resultante baseada nas condições existentes na data de transição para as IFRSs (item C4(g)(ii) do Pronunciamento Técnico CPC 37).
+
+IG Exemplo 7 - Combinação de negócios - arrendamento financeiro não capitalizado de acordo com as práticas contábeis anteriores
+
+Contexto
+
+A data de transição para as IFRSs da controladora "L" é 1º de janeiro de 2009. A controladora "L" adquiriu a controlada "M" em 15 de janeiro de 2006 e não capitalizou os arrendamentos financeiros da controlada "M". Se a controlada "M" elaborasse demonstrações contábeis em conformidade com as IFRSs, ela teria reconhecido
+
+obrigações de arrendamento financeiro de $ 300 e ativos de arrendamento de $ 250 em 1º de janeiro de 2009.
+
+Aplicação das exigências
+
+Em seu balanço patrimonial consolidado em IFRSs, a controladora "L" deve reconhecer obrigações de arrendamento financeiro de $ 300 e ativos de arrendamento de $ 250, e o
+
+ajuste de $ 50 em lucros ou prejuízos acumulados (item C4(f)).
 
 IG 23-25. (Eliminados).
 
@@ -897,9 +1138,37 @@ IG28. Quando a adotante pela primeira vez ajusta os valores contábeis dos ativo
 
 IG29. Os IG Exemplos 8 e 9 a seguir ilustram os itens D16 e D17 do Pronunciamento Técnico CPC 37, os quais tratam de casos onde controladora e controlada tornam-se adotantes pela primeira vez em diferentes datas.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IG Exemplo 8 - Controladora adota as IFRSs antes da controlada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contexto</p><p>A controladora "N" apresentou suas primeiras demonstrações contábeis em IFRSs em 2005. Sua controlada estrangeira "O", subsidiária integral da controladora "N" desde a sua formação, elabora informações de acordo com as IFRSs para fins internos de consolidação a partir daquela data, porém a controlada "O" não apresentará suas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>primeiras demonstrações contábeis em IFRSs até 2010.</p><p>Aplicação das exigências</p><p>Se a controlada "O" aplicar o item D16(a) do Pronunciamento Técnico CPC 37, os valores contábeis de seus ativos e passivos devem ser os mesmos em ambos os balanços patrimoniais, o de abertura em IFRSs em 1º de janeiro de 2009 e o consolidado da</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>controladora "N" (exceto pelos ajustes por conta dos procedimentos de consolidação) e devem ser baseados na data de transição para as IFRSs da controladora "N".</p><p>Alternativamente, a controlada "O", conforme dispõe o item D16(b) do Pronunciamento Técnico CPC 37, pode mensurar seus ativos ou passivos baseando-se em sua própria data de transição para as IFRSs (1º de janeiro de 2009). Contudo, o fato de aquela controlada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>"O" tornar-se uma adotante pela primeira vez em 2010 não deve mudar os valores contábeis de seus ativos e passivos nas demonstrações contábeis consolidadas da controladora "N".</p></td>     </tr>    </tbody>   </table>
+IG Exemplo 8 - Controladora adota as IFRSs antes da controlada
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IG Exemplo 9 - Controlada adota as IFRSs antes da controladora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contexto</p><p>A controladora "P" apresentará suas primeiras demonstrações contábeis consolidadas em IFRSs em 2010. Sua subsidiária estrangeira "Q", subsidiária integral da controladora "P" desde a sua formação, apresentou suas primeiras demonstrações contábeis em IFRSs em 2005. Até 2010, a controlada "Q" elabora informações para fins internos de consolidação,</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de acordo com as práticas contábeis anteriores da controladora "P".</p><p>Aplicação das exigências</p><p>Os valores contábeis dos ativos e passivos da controlada "Q" em 1º de janeiro de 2009 devem ser os mesmos tanto no balanço patrimonial de abertura consolidado em IFRSs da controladora "P", quanto nas demonstrações contábeis da controlada "Q" (exceto pelos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ajustes por conta dos procedimentos de consolidação) e devem ser baseados na data de transição para as IFRSs da controlada "Q". O fato de a controladora P" tornar-se adotante pela primeira vez em 2010 não deve mudar esses valores contábeis (item D17 do Pronunciamento Técnico CPC 37).</p></td>     </tr>    </tbody>   </table>
+Contexto
+
+A controladora "N" apresentou suas primeiras demonstrações contábeis em IFRSs em 2005. Sua controlada estrangeira "O", subsidiária integral da controladora "N" desde a sua formação, elabora informações de acordo com as IFRSs para fins internos de consolidação a partir daquela data, porém a controlada "O" não apresentará suas
+
+primeiras demonstrações contábeis em IFRSs até 2010.
+
+Aplicação das exigências
+
+Se a controlada "O" aplicar o item D16(a) do Pronunciamento Técnico CPC 37, os valores contábeis de seus ativos e passivos devem ser os mesmos em ambos os balanços patrimoniais, o de abertura em IFRSs em 1º de janeiro de 2009 e o consolidado da
+
+controladora "N" (exceto pelos ajustes por conta dos procedimentos de consolidação) e devem ser baseados na data de transição para as IFRSs da controladora "N".
+
+Alternativamente, a controlada "O", conforme dispõe o item D16(b) do Pronunciamento Técnico CPC 37, pode mensurar seus ativos ou passivos baseando-se em sua própria data de transição para as IFRSs (1º de janeiro de 2009). Contudo, o fato de aquela controlada
+
+"O" tornar-se uma adotante pela primeira vez em 2010 não deve mudar os valores contábeis de seus ativos e passivos nas demonstrações contábeis consolidadas da controladora "N".
+
+IG Exemplo 9 - Controlada adota as IFRSs antes da controladora
+
+Contexto
+
+A controladora "P" apresentará suas primeiras demonstrações contábeis consolidadas em IFRSs em 2010. Sua subsidiária estrangeira "Q", subsidiária integral da controladora "P" desde a sua formação, apresentou suas primeiras demonstrações contábeis em IFRSs em 2005. Até 2010, a controlada "Q" elabora informações para fins internos de consolidação,
+
+de acordo com as práticas contábeis anteriores da controladora "P".
+
+Aplicação das exigências
+
+Os valores contábeis dos ativos e passivos da controlada "Q" em 1º de janeiro de 2009 devem ser os mesmos tanto no balanço patrimonial de abertura consolidado em IFRSs da controladora "P", quanto nas demonstrações contábeis da controlada "Q" (exceto pelos
+
+ajustes por conta dos procedimentos de consolidação) e devem ser baseados na data de transição para as IFRSs da controlada "Q". O fato de a controladora P" tornar-se adotante pela primeira vez em 2010 não deve mudar esses valores contábeis (item D17 do Pronunciamento Técnico CPC 37).
 
 IG30. O disposto nos itens D16 e D17 do Pronunciamento Técnico CPC 37 não anula as seguintes exigências:
 
@@ -935,7 +1204,43 @@ IG37. A norma IAS 34 (Pronunciamento Técnico CPC 21) deve ser aplicada quando a
 
 IG38. A entidade deve aplicar as IFRSs em cada demonstração contábil intermediária que apresentar de acordo com a IAS 34 (Pronunciamento Técnico CPC 21) para a parte do período coberto por suas primeiras demonstrações contábeis em IFRSs. Em especial, o item 32 do Pronunciamento Técnico CPC 37 exige que a entidade evidencie várias conciliações (ver IG Exemplo 10).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IG Exemplo 10 - Demonstração intermediária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contexto</p><p>As primeiras demonstrações contábeis em IFRSs da entidade "R" correspondem ao período encerrado em 31 de dezembro de 2010, e sua primeira divulgação contábil intermediária de acordo com a IAS 34 (Pronunciamento Técnico CPC 21) corresponde ao trimestre encerrado em 31 de março de 2010. A entidade "R" elaborou suas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>demonstrações contábeis anuais, para o ano findo em 31 de dezembro de 2009, pelas práticas contábeis anteriores, bem como as divulgações trimestrais durante todo o ano de 2009.</p><p>Aplicação das exigências</p><p>Em cada demonstração contábil intermediária trimestral de 2010, a entidade "R" incluiu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>conciliações:</p><p>(a) de seu patrimônio líquido pelas práticas contábeis anteriores ao fim do trimestre comparativo de 2009 com o seu patrimônio líquido de acordo com as IFRSs na mesma data; e</p><p>(b) de seu resultado e resultado abrangente pelas práticas contábeis anteriores para o</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>trimestre comparável de 2009 (corrente e acumulado no ano) com o resultado e o resultado abrangente total de acordo com as IFRSs.</p><p>Adicionalmente à conciliação exigida pelas alíneas (a) e (b) acima e às divulgações exigidas pela IAS 34 (Pronunciamento Técnico CPC 21), a demonstração contábil intermediária do primeiro trimestre de 2010 da entidade "R" deve incluir conciliações (ou</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>referências cruzadas com outro documento publicado que inclua tais conciliações) de:</p><p>(a) seu patrimônio líquido pelas práticas contábeis anteriores em 1º de janeiro de 2009 e em 31 de dezembro de 2009 com o seu patrimônio líquido em tais datas de acordo com as IFRSs; e</p><p>(b) seu resultado e resultado abrangente de 2009 pelas práticas contábeis anteriores para</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>o seu resultado e resultado abrangente total de 2009 de acordo com as IFRSs.</p><p>Cada uma das conciliações acima deve fornecer detalhes suficientes para capacitar os usuários ao entendimento dos ajustes materiais no balanço patrimonial, na demonstração do resultado e na demonstração do resultado abrangente. A entidade "R" também deve esclarecer ajustes materiais na demonstração dos fluxos de caixa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Se a entidade "R" toma conhecimento de erros cometidos quando do uso das práticas contábeis anteriores, a conciliação deve distinguir a correção desses erros das mudanças de política contábil.</p><p>Se a entidade "R", em suas demonstrações contábeis anuais mais recentes pelas práticas contábeis anteriores, não evidenciou informação material ao entendimento do período</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>intermediário corrente, suas demonstrações contábeis intermediárias de 2010 devem evidenciar tais informações ou incluir referência cruzada a outro documento publicado que as contenha (item 33 do Pronunciamento Técnico CPC 37). Os mesmos procedimentos devem ser utilizados para a demonstração do valor adicionado.</p></td>     </tr>    </tbody>   </table>
+IG Exemplo 10 - Demonstração intermediária
+
+Contexto
+
+As primeiras demonstrações contábeis em IFRSs da entidade "R" correspondem ao período encerrado em 31 de dezembro de 2010, e sua primeira divulgação contábil intermediária de acordo com a IAS 34 (Pronunciamento Técnico CPC 21) corresponde ao trimestre encerrado em 31 de março de 2010. A entidade "R" elaborou suas
+
+demonstrações contábeis anuais, para o ano findo em 31 de dezembro de 2009, pelas práticas contábeis anteriores, bem como as divulgações trimestrais durante todo o ano de 2009.
+
+Aplicação das exigências
+
+Em cada demonstração contábil intermediária trimestral de 2010, a entidade "R" incluiu
+
+conciliações:
+
+(a) de seu patrimônio líquido pelas práticas contábeis anteriores ao fim do trimestre comparativo de 2009 com o seu patrimônio líquido de acordo com as IFRSs na mesma data; e
+
+(b) de seu resultado e resultado abrangente pelas práticas contábeis anteriores para o
+
+trimestre comparável de 2009 (corrente e acumulado no ano) com o resultado e o resultado abrangente total de acordo com as IFRSs.
+
+Adicionalmente à conciliação exigida pelas alíneas (a) e (b) acima e às divulgações exigidas pela IAS 34 (Pronunciamento Técnico CPC 21), a demonstração contábil intermediária do primeiro trimestre de 2010 da entidade "R" deve incluir conciliações (ou
+
+referências cruzadas com outro documento publicado que inclua tais conciliações) de:
+
+(a) seu patrimônio líquido pelas práticas contábeis anteriores em 1º de janeiro de 2009 e em 31 de dezembro de 2009 com o seu patrimônio líquido em tais datas de acordo com as IFRSs; e
+
+(b) seu resultado e resultado abrangente de 2009 pelas práticas contábeis anteriores para
+
+o seu resultado e resultado abrangente total de 2009 de acordo com as IFRSs.
+
+Cada uma das conciliações acima deve fornecer detalhes suficientes para capacitar os usuários ao entendimento dos ajustes materiais no balanço patrimonial, na demonstração do resultado e na demonstração do resultado abrangente. A entidade "R" também deve esclarecer ajustes materiais na demonstração dos fluxos de caixa.
+
+Se a entidade "R" toma conhecimento de erros cometidos quando do uso das práticas contábeis anteriores, a conciliação deve distinguir a correção desses erros das mudanças de política contábil.
+
+Se a entidade "R", em suas demonstrações contábeis anuais mais recentes pelas práticas contábeis anteriores, não evidenciou informação material ao entendimento do período
+
+intermediário corrente, suas demonstrações contábeis intermediárias de 2010 devem evidenciar tais informações ou incluir referência cruzada a outro documento publicado que as contenha (item 33 do Pronunciamento Técnico CPC 37). Os mesmos procedimentos devem ser utilizados para a demonstração do valor adicionado.
 
 IG39-IG 51. (Eliminados).
 
@@ -991,23 +1296,155 @@ Explicação da transição para as IFRSs
 
 IG63. Os itens 24(a) e (b), 25 e 26 do Pronunciamento Técnico CPC 37 exigem que a adotante pela primeira vez evidencie conciliações que forneçam detalhes suficientes para capacitar os usuários ao entendimento dos ajustes materiais no balanço patrimonial, demonstração do resultado, demonstração do resultado abrangente e, se aplicável, na demonstração dos fluxos de caixa. Os itens 24(a) e 24(b) exigem conciliações específicas do patrimônio líquido, do resultado e do resultado abrangente total. O IG Exemplo 11 mostra o modo de atender a essas exigências.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IG Exemplo 11 - Conciliação do patrimônio líquido, do resultado e do resultado abrangente total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contexto</p><p>Uma entidade adotou pela primeira vez as IFRSs em 2010, sendo a data de transição para as IFRSs em 1º de janeiro de 2009. Suas últimas demonstrações contábeis pelas práticas contábeis anteriores correspondem ao ano findo em 31 de dezembro de 2009.</p><p>Aplicação das exigências</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>As primeiras demonstrações contábeis em IFRSs da entidade incluem as conciliações e as respectivas notas explicativas, conforme abaixo demonstrado.</p><p>Entre outras coisas, este exemplo inclui a conciliação do patrimônio líquido na data de transição para as IFRSs (1º de janeiro de 2009). As IFRSs também exigem uma conciliação no fim do último período apresentado pelas práticas contábeis anteriores (não incluído</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>neste exemplo).</p><p>Na prática, este exemplo pode ser útil para incluir referências cruzadas para políticas contábeis e suportar análises que fornecem explicações adicionais dos ajustes mostrados na conciliação abaixo.</p><p>Se a adotante pela primeira vez tomar ciência de erros ocorridos pelas práticas contábeis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>anteriores, as conciliações devem distinguir a correção dos erros em relação às mudanças de políticas contábeis (item 26 do Pronunciamento Técnico CPC 37). Este exemplo não ilustra a divulgação de correção de erro.</p><p>Este exemplo não representa a realidade brasileira imediatamente antes da adoção inicial das IFRSs.</p></td>     </tr>    </tbody>   </table>
+IG Exemplo 11 - Conciliação do patrimônio líquido, do resultado e do resultado abrangente total
+
+Contexto
+
+Uma entidade adotou pela primeira vez as IFRSs em 2010, sendo a data de transição para as IFRSs em 1º de janeiro de 2009. Suas últimas demonstrações contábeis pelas práticas contábeis anteriores correspondem ao ano findo em 31 de dezembro de 2009.
+
+Aplicação das exigências
+
+As primeiras demonstrações contábeis em IFRSs da entidade incluem as conciliações e as respectivas notas explicativas, conforme abaixo demonstrado.
+
+Entre outras coisas, este exemplo inclui a conciliação do patrimônio líquido na data de transição para as IFRSs (1º de janeiro de 2009). As IFRSs também exigem uma conciliação no fim do último período apresentado pelas práticas contábeis anteriores (não incluído
+
+neste exemplo).
+
+Na prática, este exemplo pode ser útil para incluir referências cruzadas para políticas contábeis e suportar análises que fornecem explicações adicionais dos ajustes mostrados na conciliação abaixo.
+
+Se a adotante pela primeira vez tomar ciência de erros ocorridos pelas práticas contábeis
+
+anteriores, as conciliações devem distinguir a correção dos erros em relação às mudanças de políticas contábeis (item 26 do Pronunciamento Técnico CPC 37). Este exemplo não ilustra a divulgação de correção de erro.
+
+Este exemplo não representa a realidade brasileira imediatamente antes da adoção inicial das IFRSs.
 
 Conciliação do patrimônio líquido em 1º de janeiro de 2009 (data de transição)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Contas</p></td>      <td rowspan="1" colspan="1"><p>Práticas contábeis anteriores</p><p>$</p></td>      <td rowspan="1" colspan="1"><p>Efeito da transição para as IFRSs</p><p>$</p></td>      <td rowspan="1" colspan="1"><p>IFRSs</p><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(1) Ativo imobilizado</p></td>      <td rowspan="1" colspan="1"><p>8.299</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>8.399</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(2) Ágio (<em>goodwill</em>)</p></td>      <td rowspan="1" colspan="1"><p>1.220</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"><p>1.370</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(2) Ativos intangíveis</p></td>      <td rowspan="1" colspan="1"><p>208</p></td>      <td rowspan="1" colspan="1"><p>(150)</p></td>      <td rowspan="1" colspan="1"><p>58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(3) Ativos financeiros</p></td>      <td rowspan="1" colspan="1"><p>3.471</p></td>      <td rowspan="1" colspan="1"><p>420</p></td>      <td rowspan="1" colspan="1"><p>3.891</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total dos ativos não circulantes</p></td>      <td rowspan="1" colspan="1"><p>13.198</p></td>      <td rowspan="1" colspan="1"><p>520</p></td>      <td rowspan="1" colspan="1"><p>13.718</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Clientes e outros recebíveis</p></td>      <td rowspan="1" colspan="1"><p>3.710</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>3.710</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(4) Estoques</p></td>      <td rowspan="1" colspan="1"><p>2.962</p></td>      <td rowspan="1" colspan="1"><p>400</p></td>      <td rowspan="1" colspan="1"><p>3.362</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(5) Outros valores a receber</p></td>      <td rowspan="1" colspan="1"><p>333</p></td>      <td rowspan="1" colspan="1"><p>431</p></td>      <td rowspan="1" colspan="1"><p>764</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caixa e equivalentes de caixa</p></td>      <td rowspan="1" colspan="1"><p>748</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>748</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total dos ativos circulantes</p></td>      <td rowspan="1" colspan="1"><p>7.753</p></td>      <td rowspan="1" colspan="1"><p>831</p></td>      <td rowspan="1" colspan="1"><p>8.584</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total dos ativos</p></td>      <td rowspan="1" colspan="1"><p>20.951</p></td>      <td rowspan="1" colspan="1"><p>1.351</p></td>      <td rowspan="1" colspan="1"><p>22.302</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empréstimos e financiamentos</p></td>      <td rowspan="1" colspan="1"><p>9.396</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>9.396</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fornecedores e outros exigíveis</p></td>      <td rowspan="1" colspan="1"><p>4.124</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>4.124</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(6) Benefícios a empregados</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(7) Provisão de reestruturação</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>(250)</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Impostos correntes a pagar</p></td>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(8) Impostos diferidos</p></td>      <td rowspan="1" colspan="1"><p>579</p></td>      <td rowspan="1" colspan="1"><p>460</p></td>      <td rowspan="1" colspan="1"><p>1.039</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total dos passivos</p></td>      <td rowspan="1" colspan="1"><p>14.391</p></td>      <td rowspan="1" colspan="1"><p>276</p></td>      <td rowspan="1" colspan="1"><p>14.667</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total dos ativos menos passivos</p></td>      <td rowspan="1" colspan="1"><p>6.560</p></td>      <td rowspan="1" colspan="1"><p>1.075</p></td>      <td rowspan="1" colspan="1"><p>7.635</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capital social</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(5) Ajustes de<em>hedge</em></p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>302</p></td>      <td rowspan="1" colspan="1"><p>302</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(9) Reservas de lucros</p></td>      <td rowspan="1" colspan="1"><p>5.060</p></td>      <td rowspan="1" colspan="1"><p>773</p></td>      <td rowspan="1" colspan="1"><p>5.833</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do patrimônio líquido</p></td>      <td rowspan="1" colspan="1"><p>6.560</p></td>      <td rowspan="1" colspan="1"><p>1.075</p></td>      <td rowspan="1" colspan="1"><p>7.635</p></td>     </tr>    </tbody>   </table>
+| Contas | Práticas contábeis anteriores<br>$ | Efeito da transição para as IFRSs<br>$ | IFRSs<br>$ |
+| --- | --- | --- | --- |
+| (1) Ativo imobilizado | 8.299 | 100 | 8.399 |
+| (2) Ágio (*goodwill*) | 1.220 | 150 | 1.370 |
+| (2) Ativos intangíveis | 208 | (150) | 58 |
+| (3) Ativos financeiros | 3.471 | 420 | 3.891 |
+| Total dos ativos não circulantes | 13.198 | 520 | 13.718 |
+| Clientes e outros recebíveis | 3.710 | 0 | 3.710 |
+| (4) Estoques | 2.962 | 400 | 3.362 |
+| (5) Outros valores a receber | 333 | 431 | 764 |
+| Caixa e equivalentes de caixa | 748 | 0 | 748 |
+| Total dos ativos circulantes | 7.753 | 831 | 8.584 |
+| Total dos ativos | 20.951 | 1.351 | 22.302 |
+| Empréstimos e financiamentos | 9.396 | 0 | 9.396 |
+| Fornecedores e outros exigíveis | 4.124 | 0 | 4.124 |
+| (6) Benefícios a empregados | 0 | 66 | 66 |
+| (7) Provisão de reestruturação | 250 | (250) | 0 |
+| Impostos correntes a pagar | 42 | 0 | 42 |
+| (8) Impostos diferidos | 579 | 460 | 1.039 |
+| Total dos passivos | 14.391 | 276 | 14.667 |
+| Total dos ativos menos passivos | 6.560 | 1.075 | 7.635 |
+| Capital social | 1.500 | 0 | 1.500 |
+| (5) Ajustes de*hedge* | 0 | 302 | 302 |
+| (9) Reservas de lucros | 5.060 | 773 | 5.833 |
+| Total do patrimônio líquido | 6.560 | 1.075 | 7.635 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Notas explicativas da conciliação do patrimônio líquido em 1º de janeiro 2009:</p><p>(1) A depreciação pelas práticas contábeis anteriores foi influenciada por exigências fiscais, porém, de acordo com as IFRSs elas devem refletir a vida útil dos ativos. O ajuste acumulado aumentou o saldo contábil do ativo imobilizado em $ 100.</p><p>(2) Os ativos intangíveis pelas práticas contábeis anteriores incluíram $ 150 referentes a</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>itens transferidos para o ágio por rentabilidade futura (<em>goodwill</em>) porque não se qualificaram para o reconhecimento como ativos intangíveis de acordo com as IFRSs.</p><p>(3) Os ativos financeiros passaram a ser classificados pelo valor justo por meio do resultado de acordo com as IFRSs e estão contabilizados ao valor justo de $ 3.891. Pelas práticas contábeis anteriores eles foram contabilizados ao custo de $ 3.471. O ganho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>resultante de $ 294 ($ 420 menos o imposto diferido de $ 126) foi incluído em reservas de lucros (via lucros acumulados).</p><p>(4) Os estoques incluem $ 400 de custos de produção indiretos, fixos e variáveis, de acordo com as IFRSs. Pelas práticas contábeis anteriores os custos indiretos foram excluídos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(5) Os ganhos não realizados de $ 431 sobre contratos a termo vincendos em moeda estrangeira foram reconhecidos de acordo com as IFRSs, mas não pelas práticas contábeis anteriores. O ganho resultante de $ 302 ($ 431 menos o imposto diferido de $ 129) foi incluído em ajustes de<em>hedge</em>porque os contratos destinam-se a proteger vendas projetadas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(6) O passivo de aposentadoria de $ 66 foi reconhecido de acordo com as IFRSs, mas não pelas práticas contábeis anteriores, visto que se utilizou como base o uso do regime de caixa.</p><p>(7) A provisão de reestruturação de $ 250 referente às atividades da matriz foi reconhecida pelas práticas contábeis anteriores, mas não se qualificou para</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>reconhecimento como passivo de acordo com as IFRSs.</p><p>(8) As variações abaixo aumentaram o imposto diferido passivo como segue:</p><p>Ajustes de<em>hedge</em>(nota 5) $ 129</p><p>Reservas de lucros $ 331 </p><p>Aumento do imposto diferido $ 460</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Em razão de a base fiscal dos itens reclassificados dos ativos intangíveis para o ágio por rentabilidade futura (<em>goodwill</em>) (nota 2), em 1º de janeiro de 2009, ser igual aos seus valores contábeis naquela data, a reclassificação deles não afetou o imposto diferido passivo.</p><p>(9) Os ajustes em lucros acumulados (reservas de lucros, depois) foram os seguintes:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação (nota 1) $ 100</p><p>Ativos financeiros (nota 3) $ 420</p><p>Custos indiretos de produção (nota 4) $ 400</p><p>Passivo de aposentadoria (nota 6) $ (66)</p><p>Provisão de reestruturação (nota 7) $ 250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Efeito dos impostos $ (331) </p><p>Total do ajuste em lucros acumulados (reservas de lucros) $ 773</p></td>     </tr>    </tbody>   </table>
+Notas explicativas da conciliação do patrimônio líquido em 1º de janeiro 2009:
+
+(1) A depreciação pelas práticas contábeis anteriores foi influenciada por exigências fiscais, porém, de acordo com as IFRSs elas devem refletir a vida útil dos ativos. O ajuste acumulado aumentou o saldo contábil do ativo imobilizado em $ 100.
+
+(2) Os ativos intangíveis pelas práticas contábeis anteriores incluíram $ 150 referentes a
+
+itens transferidos para o ágio por rentabilidade futura (*goodwill*) porque não se qualificaram para o reconhecimento como ativos intangíveis de acordo com as IFRSs.
+
+(3) Os ativos financeiros passaram a ser classificados pelo valor justo por meio do resultado de acordo com as IFRSs e estão contabilizados ao valor justo de $ 3.891. Pelas práticas contábeis anteriores eles foram contabilizados ao custo de $ 3.471. O ganho
+
+resultante de $ 294 ($ 420 menos o imposto diferido de $ 126) foi incluído em reservas de lucros (via lucros acumulados).
+
+(4) Os estoques incluem $ 400 de custos de produção indiretos, fixos e variáveis, de acordo com as IFRSs. Pelas práticas contábeis anteriores os custos indiretos foram excluídos.
+
+(5) Os ganhos não realizados de $ 431 sobre contratos a termo vincendos em moeda estrangeira foram reconhecidos de acordo com as IFRSs, mas não pelas práticas contábeis anteriores. O ganho resultante de $ 302 ($ 431 menos o imposto diferido de $ 129) foi incluído em ajustes de*hedge*porque os contratos destinam-se a proteger vendas projetadas.
+
+(6) O passivo de aposentadoria de $ 66 foi reconhecido de acordo com as IFRSs, mas não pelas práticas contábeis anteriores, visto que se utilizou como base o uso do regime de caixa.
+
+(7) A provisão de reestruturação de $ 250 referente às atividades da matriz foi reconhecida pelas práticas contábeis anteriores, mas não se qualificou para
+
+reconhecimento como passivo de acordo com as IFRSs.
+
+(8) As variações abaixo aumentaram o imposto diferido passivo como segue:
+
+Ajustes de*hedge*(nota 5) $ 129
+
+Reservas de lucros $ 331
+
+Aumento do imposto diferido $ 460
+
+Em razão de a base fiscal dos itens reclassificados dos ativos intangíveis para o ágio por rentabilidade futura (*goodwill*) (nota 2), em 1º de janeiro de 2009, ser igual aos seus valores contábeis naquela data, a reclassificação deles não afetou o imposto diferido passivo.
+
+(9) Os ajustes em lucros acumulados (reservas de lucros, depois) foram os seguintes:
+
+Depreciação (nota 1) $ 100
+
+Ativos financeiros (nota 3) $ 420
+
+Custos indiretos de produção (nota 4) $ 400
+
+Passivo de aposentadoria (nota 6) $ (66)
+
+Provisão de reestruturação (nota 7) $ 250
+
+Efeito dos impostos $ (331)
+
+Total do ajuste em lucros acumulados (reservas de lucros) $ 773
 
 Conciliação do resultado de 2009
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Contas</p></td>      <td rowspan="1" colspan="1"><p>Práticas contábeis anteriores</p><p>$</p></td>      <td rowspan="1" colspan="1"><p>Efeito da transição para as IFRSs</p><p>$</p></td>      <td rowspan="1" colspan="1"><p>IFRSs</p><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas</p></td>      <td rowspan="1" colspan="1"><p>20.910</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>20.910</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(1,2,3) Custo das vendas</p></td>      <td rowspan="1" colspan="1"><p>(15.283)</p></td>      <td rowspan="1" colspan="1"><p>(97)</p></td>      <td rowspan="1" colspan="1"><p>(15.380)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro bruto</p></td>      <td rowspan="1" colspan="1"><p>5.627</p></td>      <td rowspan="1" colspan="1"><p>(97)</p></td>      <td rowspan="1" colspan="1"><p>5.530</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(6) Outras receitas</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>180</p></td>      <td rowspan="1" colspan="1"><p>180</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(1) Despesas de distribuição</p></td>      <td rowspan="1" colspan="1"><p>(1.907)</p></td>      <td rowspan="1" colspan="1"><p>(30)</p></td>      <td rowspan="1" colspan="1"><p>(1.937)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(1,4)Despesas administrativas</p></td>      <td rowspan="1" colspan="1"><p>(2.842)</p></td>      <td rowspan="1" colspan="1"><p>(300)</p></td>      <td rowspan="1" colspan="1"><p>(3.142)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas financeiras</p></td>      <td rowspan="1" colspan="1"><p>1.446</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1.446</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesas financeiras</p></td>      <td rowspan="1" colspan="1"><p>(1.902)</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>(1.902)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucro antes dos impostos</p></td>      <td rowspan="1" colspan="1"><p>422</p></td>      <td rowspan="1" colspan="1"><p>(247)</p></td>      <td rowspan="1" colspan="1"><p>(175)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(5)Impostos sobre o resultado</p></td>      <td rowspan="1" colspan="1"><p>(158)</p></td>      <td rowspan="1" colspan="1"><p>74</p></td>      <td rowspan="1" colspan="1"><p>(84)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado do período</p></td>      <td rowspan="1" colspan="1"><p>264</p></td>      <td rowspan="1" colspan="1"><p>(173)</p></td>      <td rowspan="1" colspan="1"><p>91</p></td>     </tr>    </tbody>   </table>
+| Contas | Práticas contábeis anteriores<br>$ | Efeito da transição para as IFRSs<br>$ | IFRSs<br>$ |
+| --- | --- | --- | --- |
+| Receitas | 20.910 | 0 | 20.910 |
+| (1,2,3) Custo das vendas | (15.283) | (97) | (15.380) |
+| Lucro bruto | 5.627 | (97) | 5.530 |
+| (6) Outras receitas | 0 | 180 | 180 |
+| (1) Despesas de distribuição | (1.907) | (30) | (1.937) |
+| (1,4)Despesas administrativas | (2.842) | (300) | (3.142) |
+| Receitas financeiras | 1.446 | 0 | 1.446 |
+| Despesas financeiras | (1.902) | 0 | (1.902) |
+| Lucro antes dos impostos | 422 | (247) | (175) |
+| (5)Impostos sobre o resultado | (158) | 74 | (84) |
+| Resultado do período | 264 | (173) | 91 |
 
 Conciliação do resultado abrangente de 2009
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Contas</p></td>      <td rowspan="1" colspan="1"><p>Práticas contábeis anteriores</p><p>$</p></td>      <td rowspan="1" colspan="1"><p>Efeito da transição para as IFRSs</p><p>$</p></td>      <td rowspan="1" colspan="1"><p>IFRSs</p><p>$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado do período</p></td>      <td rowspan="1" colspan="1"><p>264</p></td>      <td rowspan="1" colspan="1"><p>(173)</p></td>      <td rowspan="1" colspan="1"><p>91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(7) Proteção de fluxo de caixa</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>(40)</p></td>      <td rowspan="1" colspan="1"><p>(40)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(8) Imposto sobre os demais resultados abrangentes</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>(29)</p></td>      <td rowspan="1" colspan="1"><p>(29)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros resultados abrangentes</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>(69)</p></td>      <td rowspan="1" colspan="1"><p>(69)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do resultado abrangente</p></td>      <td rowspan="1" colspan="1"><p>264</p></td>      <td rowspan="1" colspan="1"><p>(242)</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>    </tbody>   </table>
+| Contas | Práticas contábeis anteriores<br>$ | Efeito da transição para as IFRSs<br>$ | IFRSs<br>$ |
+| --- | --- | --- | --- |
+| Resultado do período | 264 | (173) | 91 |
+| (7) Proteção de fluxo de caixa | 0 | (40) | (40) |
+| (8) Imposto sobre os demais resultados abrangentes | 0 | (29) | (29) |
+| Outros resultados abrangentes | 0 | (69) | (69) |
+| Total do resultado abrangente | 264 | (242) | 22 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Notas explicativas da conciliação do resultado e do resultado abrangente de 2009:</p><p>(1) O passivo de aposentadoria foi reconhecido de acordo com as IFRSs, porém ele não foi reconhecido pelas práticas contábeis anteriores. Durante 2009, ele teve o aumento de $ 130, causando o aumento de $ 50 no custo das vendas, de $ 30 nas despesas de distribuição e de $ 50 nas despesas administrativas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(2) O custo das vendas está maior em $ 47 porque, pelas IFRSs, os estoques incluem custos de produção indiretos (fixos e variáveis) e não pelas práticas contábeis anteriores.</p><p>(3) A depreciação, pelas práticas contábeis anteriores, foi influenciada por exigências fiscais, mas pelas IFRSs, ela deve refletir a vida útil dos ativos. O efeito no resultado de 2009 não foi material.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(4) Pelas práticas contábeis anteriores foi reconhecida a provisão de reestruturação de $ 250 em 1º de janeiro de 2009, a qual se qualificou para reconhecimento pelas IFRSs somente em 31 de dezembro de 2009. De acordo com as IFRSs, isso aumentou as despesas administrativas de 2009.</p><p>(5) Os ajustes 1 a 4 acima levaram a uma redução de $ 128 na despesa de imposto de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>renda diferido.</p><p>(6) Os ativos financeiros ao valor justo por meio do resultado de acordo com as IFRSs tiveram um aumento de valor de $ 180 durante 2009. Eles foram contabilizados ao custo pelas práticas contábeis anteriores. As mudanças no valor justo foram incluídas em ‘outras receitas’.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(7) O valor justo dos contratos a termo em moeda estrangeira que constituíam efetiva proteção de transações projetadas diminuiu em $ 40 durante o ano de 2009.</p><p>(8) Os ajustes 6 e 7 acima levaram ao aumento de $ 29 na despesa de imposto de renda diferido.</p><p>Explicação de ajustes materiais na demonstração dos fluxos de caixa de 2009:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Os impostos sobre o resultado de $ 133, pagos durante 2009, estão classificados como caixa das atividades operacionais de acordo com as IFRSs, porém eles foram incluídos em categoria separada de fluxo de caixa de impostos, conforme as práticas contábeis anteriores. Não existe nenhuma outra diferença material entre a demonstração dos fluxos de caixa apresentada de acordo com as IFRSs e aquelas apresentadas de acordo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>com políticas contábeis anteriores.</p></td>     </tr>    </tbody>   </table>
+Notas explicativas da conciliação do resultado e do resultado abrangente de 2009:
+
+(1) O passivo de aposentadoria foi reconhecido de acordo com as IFRSs, porém ele não foi reconhecido pelas práticas contábeis anteriores. Durante 2009, ele teve o aumento de $ 130, causando o aumento de $ 50 no custo das vendas, de $ 30 nas despesas de distribuição e de $ 50 nas despesas administrativas.
+
+(2) O custo das vendas está maior em $ 47 porque, pelas IFRSs, os estoques incluem custos de produção indiretos (fixos e variáveis) e não pelas práticas contábeis anteriores.
+
+(3) A depreciação, pelas práticas contábeis anteriores, foi influenciada por exigências fiscais, mas pelas IFRSs, ela deve refletir a vida útil dos ativos. O efeito no resultado de 2009 não foi material.
+
+(4) Pelas práticas contábeis anteriores foi reconhecida a provisão de reestruturação de $ 250 em 1º de janeiro de 2009, a qual se qualificou para reconhecimento pelas IFRSs somente em 31 de dezembro de 2009. De acordo com as IFRSs, isso aumentou as despesas administrativas de 2009.
+
+(5) Os ajustes 1 a 4 acima levaram a uma redução de $ 128 na despesa de imposto de
+
+renda diferido.
+
+(6) Os ativos financeiros ao valor justo por meio do resultado de acordo com as IFRSs tiveram um aumento de valor de $ 180 durante 2009. Eles foram contabilizados ao custo pelas práticas contábeis anteriores. As mudanças no valor justo foram incluídas em ‘outras receitas’.
+
+(7) O valor justo dos contratos a termo em moeda estrangeira que constituíam efetiva proteção de transações projetadas diminuiu em $ 40 durante o ano de 2009.
+
+(8) Os ajustes 6 e 7 acima levaram ao aumento de $ 29 na despesa de imposto de renda diferido.
+
+Explicação de ajustes materiais na demonstração dos fluxos de caixa de 2009:
+
+Os impostos sobre o resultado de $ 133, pagos durante 2009, estão classificados como caixa das atividades operacionais de acordo com as IFRSs, porém eles foram incluídos em categoria separada de fluxo de caixa de impostos, conforme as práticas contábeis anteriores. Não existe nenhuma outra diferença material entre a demonstração dos fluxos de caixa apresentada de acordo com as IFRSs e aquelas apresentadas de acordo
+
+com políticas contábeis anteriores.
 
 IG64-65. (Eliminados).
 
@@ -1023,7 +1460,35 @@ IG202. A IFRIC 1 (Interpretação Técnica ICPC 12 - Mudanças em Passivos por D
 
 IG203. O item D21 do Pronunciamento Técnico CPC 37 provê uma isenção transitória. Em vez de contabilizar retrospectivamente as variações desse modo, as entidades podem incluir no custo depreciado dos ativos o valor calculado pelo desconto do passivo correspondente na data de transição para as IFRSs para trás, e depreciando-o a partir de quando o passivo estiver incorrido pela primeira vez. IG Exemplo 201 ilustra os efeitos da aplicação dessa isenção, assumindo que a entidade contabiliza seus ativos imobilizados pelo modelo do custo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IG Exemplo 201 - Variações nas obrigações presentes de desativação, restauração e outros passivos similares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contexto</p><p>As primeiras demonstrações contábeis em IFRSs da entidade correspondem ao período encerrado em 31 de dezembro de 2010 e incluem informação comparativa somente para 2009. Portanto, a data de transição para as IFRSs é 1º de janeiro de 2009.</p><p>A entidade adquiriu uma fábrica de energia em 1º de janeiro de 2006, com vida útil de 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>anos.</p><p>Na data de transição para as IFRSs, a entidade estima os custos de desativação para daqui a 37 anos em $ 470 e estima como sendo adequada para esse passivo a taxa de desconto (ajustada ao risco) de 5% ao ano. A entidade julga que essa adequada taxa de desconto não mudou desde 1º de janeiro de 2006.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aplicação das exigências</p><p>O passivo de desativação a ser reconhecido na data de transição é de $ 77 ($ 470 descontado por 37 anos a 5% ao ano).</p><p>Descontando esse passivo por mais três anos, ou seja, para apurar seu valor em 1º de janeiro de 2006, o passivo de desativação a valor presente na data da aquisição, a ser</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>incluído no custo do ativo, resulta em $ 67. A depreciação acumulada sobre esse aumento de valor no custo do ativo será então $ 67 x 3/40 = $ 5.</p><p>O montante reconhecido no balanço patrimonial de abertura em IFRSs na data de transição para as IFRSs (1º de janeiro de 2009) é, resumidamente:</p><p>Custo de desativação incluído no custo do ativo $ 67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Depreciação acumulada $ (5)</p><p>Passivo de desativação $ (77) </p><p>Ativos líquidos/lucros acumulados $ (15)</p></td>     </tr>    </tbody>   </table>
+IG Exemplo 201 - Variações nas obrigações presentes de desativação, restauração e outros passivos similares
+
+Contexto
+
+As primeiras demonstrações contábeis em IFRSs da entidade correspondem ao período encerrado em 31 de dezembro de 2010 e incluem informação comparativa somente para 2009. Portanto, a data de transição para as IFRSs é 1º de janeiro de 2009.
+
+A entidade adquiriu uma fábrica de energia em 1º de janeiro de 2006, com vida útil de 40
+
+anos.
+
+Na data de transição para as IFRSs, a entidade estima os custos de desativação para daqui a 37 anos em $ 470 e estima como sendo adequada para esse passivo a taxa de desconto (ajustada ao risco) de 5% ao ano. A entidade julga que essa adequada taxa de desconto não mudou desde 1º de janeiro de 2006.
+
+Aplicação das exigências
+
+O passivo de desativação a ser reconhecido na data de transição é de $ 77 ($ 470 descontado por 37 anos a 5% ao ano).
+
+Descontando esse passivo por mais três anos, ou seja, para apurar seu valor em 1º de janeiro de 2006, o passivo de desativação a valor presente na data da aquisição, a ser
+
+incluído no custo do ativo, resulta em $ 67. A depreciação acumulada sobre esse aumento de valor no custo do ativo será então $ 67 x 3/40 = $ 5.
+
+O montante reconhecido no balanço patrimonial de abertura em IFRSs na data de transição para as IFRSs (1º de janeiro de 2009) é, resumidamente:
+
+Custo de desativação incluído no custo do ativo $ 67
+
+Depreciação acumulada $ (5)
+
+Passivo de desativação $ (77)
+
+Ativos líquidos/lucros acumulados $ (15)
 
 IG204-206. (Eliminados).
 

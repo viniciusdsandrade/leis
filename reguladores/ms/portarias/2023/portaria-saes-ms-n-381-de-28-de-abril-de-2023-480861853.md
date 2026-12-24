@@ -45,7 +45,15 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 23 DF 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Santa Luzia - Rede Dor São Luiz S A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 06.047.087/0041-26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3005402</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: SHLS 716 Conjunto E Lote 05, Bairro: Asa Sul, Brasília/DF, CEP 70.390-903.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 23 DF 06
+
+I - denominação: Hospital Santa Luzia - Rede Dor São Luiz S A
+
+II - CNPJ: 06.047.087/0041-26
+
+III - CNES: 3005402
+
+IV - endereço: SHLS 716 Conjunto E Lote 05, Bairro: Asa Sul, Brasília/DF, CEP 70.390-903.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e alogênico não aparentado à equipe de saúde a seguir identificada:
 
@@ -57,7 +65,19 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 DF 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Gustavo Bettarello, hematologista e hemoterapeuta, CRM 13639 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Fernando Sérgio Blumm Ferreira, hematologista e hemoterapeuta, CRM 11650 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Flávia Dias Xavier, hematologista e hemoterapeuta CRM 13591 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Gabriel de Carvalho Pereira, hematologista e hemoterapeuta, CRM 21386 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Priscila dos Reis Carvalho, hematologista e hemoterapeuta, CRM 21976 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Rafael Fernandes Pessoa Mendes, hematologista e hemoterapeuta, CRM 26769 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 23 DF 08
+
+I - responsável técnico: Gustavo Bettarello, hematologista e hemoterapeuta, CRM 13639 - DF;
+
+II - membro: Fernando Sérgio Blumm Ferreira, hematologista e hemoterapeuta, CRM 11650 - DF;
+
+III - membro: Flávia Dias Xavier, hematologista e hemoterapeuta CRM 13591 - DF;
+
+IV - membro: Gabriel de Carvalho Pereira, hematologista e hemoterapeuta, CRM 21386 - DF;
+
+V - membro: Priscila dos Reis Carvalho, hematologista e hemoterapeuta, CRM 21976 - DF;
+
+VI - membro: Rafael Fernandes Pessoa Mendes, hematologista e hemoterapeuta, CRM 26769 - DF.
 
 **Art. 3°** Fica concedida autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -65,11 +85,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 23 RJ 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Nelson Batista Sena Júnior, oftalmologista, CRM 52955531 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 23 RJ 22
+
+I - responsável técnico: Nelson Batista Sena Júnior, oftalmologista, CRM 52955531 - RJ.
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 23 MS 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Jaqueline Pozzolo Ogeda, oftalmologista, CRM 13451 - MS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 23 MS 05
+
+I - responsável técnico: Jaqueline Pozzolo Ogeda, oftalmologista, CRM 13451 - MS.
 
 **Art. 4º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimento de saúde - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

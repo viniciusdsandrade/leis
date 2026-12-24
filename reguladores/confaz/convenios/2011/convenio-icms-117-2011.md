@@ -47,7 +47,11 @@ I - o subitem 20A.1.7:
 
 Tabela de Código da identificação do tipo de receita
 
-<table><tbody><tr><td> <p>Código</p> </td> <td> <p>Descrição do código de identificação do tipo de receita</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Receita própria</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Receita de terceiros</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Ressarcimento - utilizar este código somente nas hipóteses de estorno de débito do imposto, em que as correspondentes deduções do valor do serviço, da base de cálculo e do respectivo imposto, são lançados no documento fiscal com sinal negativo nos termos do Convênio ICMS 126/98.</p> </td> </tr></tbody></table>
+| Código | Descrição do código de identificação do tipo de receita |
+| --- | --- |
+| 1 | Receita própria |
+| 2 | Receita de terceiros |
+| 3 | Ressarcimento - utilizar este código somente nas hipóteses de estorno de débito do imposto, em que as correspondentes deduções do valor do serviço, da base de cálculo e do respectivo imposto, são lançados no documento fiscal com sinal negativo nos termos do Convênio ICMS 126/98. |
 
 ”
 
@@ -57,7 +61,11 @@ II- o subitem 20B.1.6:
 
 Tabela de Código da identificação do tipo de receita
 
-<table><tbody><tr><td> <p>Código</p> </td> <td> <p>Descrição do código de identificação do tipo de receita</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Receita própria</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Receita de terceiros</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Ressarcimento - utilizar este código somente nas hipóteses de estorno de débito do imposto, em que as correspondentes deduções do valor do serviço, da base de cálculo e do respectivo imposto, são lançados no documento fiscal com sinal negativo nos termos do Convênio ICMS 126/98.</p> </td> </tr></tbody></table>
+| Código | Descrição do código de identificação do tipo de receita |
+| --- | --- |
+| 1 | Receita própria |
+| 2 | Receita de terceiros |
+| 3 | Ressarcimento - utilizar este código somente nas hipóteses de estorno de débito do imposto, em que as correspondentes deduções do valor do serviço, da base de cálculo e do respectivo imposto, são lançados no documento fiscal com sinal negativo nos termos do Convênio ICMS 126/98. |
 
 ”
 

@@ -73,4 +73,16 @@ Vice-Presidente do Conselho
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>01 a 15/10/2024</p></td>      <td rowspan="1" colspan="1"><p>Prazo para apresentar pedido de habilitação perante a Comissão Eleitoral para representante de entidades e organizações de Assistência Social eleitoras(or) ou eleitoras(or) e candidatas(os)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29/10/2024</p></td>      <td rowspan="1" colspan="1"><p>Prazo final da análise dos pedidos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30/10/2024</p></td>      <td rowspan="1" colspan="1"><p>Transmissão da matéria para a Imprensa Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31/10/2024</p></td>      <td rowspan="1" colspan="1"><p>Publicação no DOU da relação de candidatas(os) e Eleitoras(es) Habilitadas(os)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04/11/2024 a 08/11/2024</p></td>      <td rowspan="1" colspan="1"><p>Prazo para ingressar com recurso junto à Subcomissão de Recurso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11/11/2024 a 14/11/2024</p></td>      <td rowspan="1" colspan="1"><p>Prazo final para julgamento de recursos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18/11/2024</p></td>      <td rowspan="1" colspan="1"><p>Transmissão da matéria para a Imprensa Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19/11/2024</p></td>      <td rowspan="1" colspan="1"><p>Publicação no DOU do ato de homologação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25/11/2024</p></td>      <td rowspan="1" colspan="1"><p>Assembleia de Eleição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27/11/2024</p></td>      <td rowspan="1" colspan="1"><p>Transmissão da matéria para a Imprensa Nacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29/11/2024</p></td>      <td rowspan="1" colspan="1"><p>Prazo final para publicação da portaria no DOU da nomeação da(o) Conselheira(o) conforme o Decreto nº 5.003/2004.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06/12/2024</p></td>      <td rowspan="1" colspan="1"><p>Posse</p></td>     </tr>    </tbody>   </table>
+| 01 a 15/10/2024 | Prazo para apresentar pedido de habilitação perante a Comissão Eleitoral para representante de entidades e organizações de Assistência Social eleitoras(or) ou eleitoras(or) e candidatas(os) |
+| --- | --- |
+| 29/10/2024 | Prazo final da análise dos pedidos |
+| 30/10/2024 | Transmissão da matéria para a Imprensa Nacional |
+| 31/10/2024 | Publicação no DOU da relação de candidatas(os) e Eleitoras(es) Habilitadas(os) |
+| 04/11/2024 a 08/11/2024 | Prazo para ingressar com recurso junto à Subcomissão de Recurso |
+| 11/11/2024 a 14/11/2024 | Prazo final para julgamento de recursos |
+| 18/11/2024 | Transmissão da matéria para a Imprensa Nacional |
+| 19/11/2024 | Publicação no DOU do ato de homologação |
+| 25/11/2024 | Assembleia de Eleição |
+| 27/11/2024 | Transmissão da matéria para a Imprensa Nacional |
+| 29/11/2024 | Prazo final para publicação da portaria no DOU da nomeação da(o) Conselheira(o) conforme o Decreto nº 5.003/2004. |
+| 06/12/2024 | Posse |

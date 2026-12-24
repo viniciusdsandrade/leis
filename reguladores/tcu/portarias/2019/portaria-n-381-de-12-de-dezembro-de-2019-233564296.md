@@ -33,7 +33,41 @@ JOSÉ MUCIO MONTEIRO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 03000 - Tribunal de Contas da União</p></td></tr><tr><td><p>UNIDADE: 03101 - Tribunal de Contas da União</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0089</p></td><td><p>Previdência de Inativos e Pensionistas da União</p></td><td><p>5.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Operações Especiais</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>09 272</p></td><td><p>0089 0181</p></td><td><p>Aposentadorias e Pensões Civis da União</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>5.000.000</p></td></tr><tr><td><p>09 272</p></td><td><p>0089 0181 0001</p></td><td><p>Aposentadorias e Pensões Civis da União - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>5.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>S</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>5.000.000</p></td></tr><tr><td><p>0550</p></td><td><p>Controle Externo</p></td><td><p>6.300.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividades</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>01 301</p></td><td><p>0550 2004</p></td><td><p>Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>6.300.000</p></td></tr><tr><td><p>01 301</p></td><td><p>0550 2004 0001</p></td><td><p>Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>6.300.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>6.300.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>11.300.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>11.300.000</p></td></tr><tr><td></td><td><p></p></td></tr><tr><td><p>ÓRGÃO: 03000 - Tribunal de Contas da União</p></td></tr><tr><td><p>UNIDADE: 03101 - Tribunal de Contas da União</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNC</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0550</p></td><td><p>Controle Externo</p></td><td><p>11.300.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>Atividades</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>01 122</p></td><td><p>0550 20TP</p></td><td><p>Ativos Civis da União</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>5.000.000</p></td></tr><tr><td><p>01 122</p></td><td><p>0550 20TP 0001</p></td><td><p>Ativos Civis da União - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>5.000.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>5.000.000</p></td></tr><tr><td><p>01 331</p></td><td><p>0550 212B</p></td><td><p>Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>6.300.000</p></td></tr><tr><td><p>01 331</p></td><td><p>0550 212B 0001</p></td><td><p>Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes - Nacional</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>6.300.000</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>6.300.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>11.300.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>11.300.000</p></td></tr><tr><td></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| ÓRGÃO: 03000 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 03101 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0089 | Previdência de Inativos e Pensionistas da União | 5.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 272 | 0089 0181 | Aposentadorias e Pensões Civis da União |  |  |  |  |  |  | 5.000.000 |
+| 09 272 | 0089 0181 0001 | Aposentadorias e Pensões Civis da União - Nacional |  |  |  |  |  |  | 5.000.000 |
+|  |  |  | S | 1 | 1 | 90 | 0 | 100 | 5.000.000 |
+| 0550 | Controle Externo | 6.300.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 01 301 | 0550 2004 | Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes |  |  |  |  |  |  | 6.300.000 |
+| 01 301 | 0550 2004 0001 | Assistência Médica e Odontológica aos Servidores Civis, Empregados, Militares e seus Dependentes - Nacional |  |  |  |  |  |  | 6.300.000 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 100 | 6.300.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 11.300.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 11.300.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 03000 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 03101 - Tribunal de Contas da União |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNC | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0550 | Controle Externo | 11.300.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 01 122 | 0550 20TP | Ativos Civis da União |  |  |  |  |  |  | 5.000.000 |
+| 01 122 | 0550 20TP 0001 | Ativos Civis da União - Nacional |  |  |  |  |  |  | 5.000.000 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 5.000.000 |
+| 01 331 | 0550 212B | Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes |  |  |  |  |  |  | 6.300.000 |
+| 01 331 | 0550 212B 0001 | Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes - Nacional |  |  |  |  |  |  | 6.300.000 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 100 | 6.300.000 |
+| TOTAL - FISCAL | 11.300.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 11.300.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO III
 
@@ -43,6 +77,20 @@ JOSÉ MUCIO MONTEIRO
 
 Em Reais
 
-<table><tr></tr><tr><td><p>Mês</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>Outras Despesas Correntes e Capital</p></td><td><p>Total Mensal</p></td></tr><tr><td><p>Janeiro</p></td><td><p>157.949.211,00</p></td><td><p>6.719.458,00</p></td><td><p>164.668.669,00</p></td></tr><tr><td><p>Fevereiro</p></td><td><p>157.949.211,00</p></td><td><p>29.444.082,00</p></td><td><p>187.393.293,00</p></td></tr><tr><td><p>Março</p></td><td><p>157.949.211,00</p></td><td><p>24.507.324,00</p></td><td><p>182.456.535,00</p></td></tr><tr><td><p>Abril</p></td><td><p>162.393.656,00</p></td><td><p>24.879.047,00</p></td><td><p>187.272.703,00</p></td></tr><tr><td><p>Maio</p></td><td><p>162.393.656,00</p></td><td><p>24.879.047,00</p></td><td><p>187.272.703,00</p></td></tr><tr><td><p>Junho</p></td><td><p>181.473.462,00</p></td><td><p>24.878.816,00</p></td><td><p>206.352.278,00</p></td></tr><tr><td><p>Julho</p></td><td><p>159.213.688,00</p></td><td><p>24.878.816,00</p></td><td><p>184.092.504,00</p></td></tr><tr><td><p>Agosto</p></td><td><p>159.213.688,00</p></td><td><p>24.878.479,00</p></td><td><p>184.092.167,00</p></td></tr><tr><td><p>Setembro</p></td><td><p>159.213.688,00</p></td><td><p>24.878.477,00</p></td><td><p>184.092.165,00</p></td></tr><tr><td><p>Outubro</p></td><td><p>165.380.354,00</p></td><td><p>18.714.893,00</p></td><td><p>184.095.247,00</p></td></tr><tr><td><p>Novembro</p></td><td><p>165.380.354,00</p></td><td><p>18.714.893,00</p></td><td><p>184.095.247,00</p></td></tr><tr><td><p>Dezembro</p></td><td><p>165.380.319,00</p></td><td><p>28.731.043,00</p></td><td><p>194.111.362,00</p></td></tr><tr><td><p>Total</p></td><td><p>1.953.890.498,00</p></td><td><p>276.104.375,00</p></td><td><p>2.229.994.873,00</p></td></tr></table>
+| Mês | Pessoal e Encargos Sociais | Outras Despesas Correntes e Capital | Total Mensal |
+| --- | --- | --- | --- |
+| Janeiro | 157.949.211,00 | 6.719.458,00 | 164.668.669,00 |
+| Fevereiro | 157.949.211,00 | 29.444.082,00 | 187.393.293,00 |
+| Março | 157.949.211,00 | 24.507.324,00 | 182.456.535,00 |
+| Abril | 162.393.656,00 | 24.879.047,00 | 187.272.703,00 |
+| Maio | 162.393.656,00 | 24.879.047,00 | 187.272.703,00 |
+| Junho | 181.473.462,00 | 24.878.816,00 | 206.352.278,00 |
+| Julho | 159.213.688,00 | 24.878.816,00 | 184.092.504,00 |
+| Agosto | 159.213.688,00 | 24.878.479,00 | 184.092.167,00 |
+| Setembro | 159.213.688,00 | 24.878.477,00 | 184.092.165,00 |
+| Outubro | 165.380.354,00 | 18.714.893,00 | 184.095.247,00 |
+| Novembro | 165.380.354,00 | 18.714.893,00 | 184.095.247,00 |
+| Dezembro | 165.380.319,00 | 28.731.043,00 | 194.111.362,00 |
+| Total | 1.953.890.498,00 | 276.104.375,00 | 2.229.994.873,00 |
 
 "

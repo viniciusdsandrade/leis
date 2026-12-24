@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47321/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47321/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47321"
-sha256_texto: "53b149a221f041c1b31ca9de9a8834bf324bd5c41434a54bd057ab8e349e8945"
+sha256_texto: "752ee6657262f2aafc9f569729a2d045879146b87b90588278a27840f9bf89c5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 223, de 24 de outubro de 2013
@@ -25,6 +25,56 @@ O CHEFE DA DIVISÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DELEGACIA DA REC
 
 Declarar nulos os CPF´s descritos abaixo por indícios de irregularidade na inscrição nos termos dos arts. 32, 33 e do art. 34 da IN RFB nº 1.042/2010.
 
-<table>   <tr>    <td>    <p>PROCESSO:</p>    </td>    <td>    <p>CONTRIBUINTE:</p>    </td>    <td>    <p>CPF:</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>MARIO    MELLO SOARES</p>    </td>    <td>    <p>414.113.758-82</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>MARCOS    VINICIUS DIA TAVARES</p>    </td>    <td>    <p>414.113.768-54</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>MANOEL    COBE DOS SANTOS JUNIOR</p>    </td>    <td>    <p>414.113.778-26</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>VICTOR    DIAS SANTANA</p>    </td>    <td>    <p>414.113.788-06</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>LUIZ PAULO    DE OLIVEIRA SANTANA</p>    </td>    <td>    <p>414.113.808-86</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>FRANCISCO    ALVES NETO</p>    </td>    <td>    <p>414.113.848-73</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>SEBASTIAO    VIEIRA</p>    </td>    <td>    <p>414.113.858-45</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>RODRIGO    VERGILIO MORAES LOPES</p>    </td>    <td>    <p>414.113.868-17</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>ROGERIO    OLIVEIRA XAVIER </p>    </td>    <td>    <p>414.113.878-99</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>ROGERIO    BARREIRO</p>    </td>    <td>    <p>414.113.888-60</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>MANUEL    VITORINO CORREIA</p>    </td>    <td>    <p>414.113.898-32</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>ERNESTO    RODRIGUES </p>    </td>    <td>    <p>414.217.188-71</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>ANILTO    AMARAL DE SOUZA</p>    </td>    <td>    <p>414.217.198-43</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>WALTER    DOMINGOS BRANCO</p>    </td>    <td>    <p>414.217.208-50    </p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>LEANDRO    LOPES NOVOA GARCIA</p>    </td>    <td>    <p>414.217.218-21</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>SILVIO LUIS PETIN ANTONIO</p>    </td>    <td>    <p>414.217.228-01</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>VIDAL    VARELLA FILHO</p>    </td>    <td>    <p>414.217.238-75</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>RICARDO    BOCUTO</p>    </td>    <td>    <p>414.217.258-19</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>MARCELO    MARQUES SANTOS</p>    </td>    <td>    <p>414.217.268-90</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>RUBENS    NUNES PINHEIRO JUNIOR</p>    </td>    <td>    <p>414.217.278-62</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>EDISON    FERNANDES VIEIRA FILHO</p>    </td>    <td>    <p>414.217.298-06</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>PAULO DE    ARAUJO</p>    </td>    <td>    <p>414.217.308-12</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>EDNILSON    LIMA DE MATOS</p>    </td>    <td>    <p>414.217.318-94</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>MARCIO    CESAR FIANDRA GIL</p>    </td>    <td>    <p>414.217.328-66</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>RUBENS    AZEVEDO DO AMARAL</p>    </td>    <td>    <p>414.217.338-38</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>JULIO    RICARDO ZEFERINO</p>    </td>    <td>    <p>414.217.348-00</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>MARCOS    WANDREY ESPURIO</p>    </td>    <td>    <p>414.217.358-81</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>ROBERTO    GARCIA</p>    </td>    <td>    <p>414.217.378-25</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>VALMIRAL    AMARAL</p>    </td>    <td>    <p>414.217.478-98</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>ROGERIO DE    OLIVEIRA DO NASCIMENTO</p>    </td>    <td>    <p>414.217.488-60</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>FERNANDO    DOS SANTOS</p>    </td>    <td>    <p>414.217.498-31</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>ANTONIO CARLOS TISO </p>    </td>    <td>    <p>414.217.548-35</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>ROMUALDO    GAMBA</p>    </td>    <td>    <p>414.217.558-07</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>AGNALDO    JOSE NOGUEIRA DA CRUZ</p>    </td>    <td>    <p>414.217.588-22</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>DAVID    MONTEIRO DA COSTA</p>    </td>    <td>    <p>414.217.598-02</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>GIVANILDO    TIMOTEO DE OLIVEIRA</p>    </td>    <td>    <p>414.229.858-57</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>CARLOS    HENRIQUE DE SOUZA RIBEIRO</p>    </td>    <td>    <p>414.229.868-29</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>GIVALDO    ALVES DA SILVA</p>    </td>    <td>    <p>414.229.878-09</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>ANTONIO CARLOS DEL BONNE</p>    </td>    <td>    <p>414.229.898-44</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>SERGIO    LUIZ COSTA</p>    </td>    <td>    <p>414.229.908-50</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>CARLOS    LUIZ DAS NEVES RIBEIRO</p>    </td>    <td>    <p>414.230.148-98</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>LUIZ    CARLOS DE OLIVEIRA FARIAS</p>    </td>    <td>    <p>414.230.168-31</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>ALEX    PAVELSKI DE PINHO</p>    </td>    <td>    <p>414.230.288-48</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>RICARDO    AUGUSTO DA SILVA</p>    </td>    <td>    <p>414.230.298-10</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>FLAVIO    MOURA LOURENCO</p>    </td>    <td>    <p>414.230.308-26</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>ALEXANDRE    REZENDE CREGO</p>    </td>    <td>    <p>414.230.318-06</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>FABIO    BRITO CADOK</p>    </td>    <td>    <p>414.230.328-70</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>AGNALDO    CARDOSO DE OLIVEIRA</p>    </td>    <td>    <p>414.230.338-41</p>    </td>   </tr>   <tr>    <td>    <p>14.311.720248/2013-14</p>    </td>    <td>    <p>ALEXANDRE    EUZEBIO EGIDIO</p>    </td>    <td>    <p>414.230.348-13</p>    </td>   </tr>  </table>
+| PROCESSO: | CONTRIBUINTE: | CPF: |
+| --- | --- | --- |
+| 14.311.720248/2013-14 | MARIO MELLO SOARES | 414.113.758-82 |
+| 14.311.720248/2013-14 | MARCOS VINICIUS DIA TAVARES | 414.113.768-54 |
+| 14.311.720248/2013-14 | MANOEL COBE DOS SANTOS JUNIOR | 414.113.778-26 |
+| 14.311.720248/2013-14 | VICTOR DIAS SANTANA | 414.113.788-06 |
+| 14.311.720248/2013-14 | LUIZ PAULO DE OLIVEIRA SANTANA | 414.113.808-86 |
+| 14.311.720248/2013-14 | FRANCISCO ALVES NETO | 414.113.848-73 |
+| 14.311.720248/2013-14 | SEBASTIAO VIEIRA | 414.113.858-45 |
+| 14.311.720248/2013-14 | RODRIGO VERGILIO MORAES LOPES | 414.113.868-17 |
+| 14.311.720248/2013-14 | ROGERIO OLIVEIRA XAVIER | 414.113.878-99 |
+| 14.311.720248/2013-14 | ROGERIO BARREIRO | 414.113.888-60 |
+| 14.311.720248/2013-14 | MANUEL VITORINO CORREIA | 414.113.898-32 |
+| 14.311.720248/2013-14 | ERNESTO RODRIGUES | 414.217.188-71 |
+| 14.311.720248/2013-14 | ANILTO AMARAL DE SOUZA | 414.217.198-43 |
+| 14.311.720248/2013-14 | WALTER DOMINGOS BRANCO | 414.217.208-50 |
+| 14.311.720248/2013-14 | LEANDRO LOPES NOVOA GARCIA | 414.217.218-21 |
+| 14.311.720248/2013-14 | SILVIO LUIS PETIN ANTONIO | 414.217.228-01 |
+| 14.311.720248/2013-14 | VIDAL VARELLA FILHO | 414.217.238-75 |
+| 14.311.720248/2013-14 | RICARDO BOCUTO | 414.217.258-19 |
+| 14.311.720248/2013-14 | MARCELO MARQUES SANTOS | 414.217.268-90 |
+| 14.311.720248/2013-14 | RUBENS NUNES PINHEIRO JUNIOR | 414.217.278-62 |
+| 14.311.720248/2013-14 | EDISON FERNANDES VIEIRA FILHO | 414.217.298-06 |
+| 14.311.720248/2013-14 | PAULO DE ARAUJO | 414.217.308-12 |
+| 14.311.720248/2013-14 | EDNILSON LIMA DE MATOS | 414.217.318-94 |
+| 14.311.720248/2013-14 | MARCIO CESAR FIANDRA GIL | 414.217.328-66 |
+| 14.311.720248/2013-14 | RUBENS AZEVEDO DO AMARAL | 414.217.338-38 |
+| 14.311.720248/2013-14 | JULIO RICARDO ZEFERINO | 414.217.348-00 |
+| 14.311.720248/2013-14 | MARCOS WANDREY ESPURIO | 414.217.358-81 |
+| 14.311.720248/2013-14 | ROBERTO GARCIA | 414.217.378-25 |
+| 14.311.720248/2013-14 | VALMIRAL AMARAL | 414.217.478-98 |
+| 14.311.720248/2013-14 | ROGERIO DE OLIVEIRA DO NASCIMENTO | 414.217.488-60 |
+| 14.311.720248/2013-14 | FERNANDO DOS SANTOS | 414.217.498-31 |
+| 14.311.720248/2013-14 | ANTONIO CARLOS TISO | 414.217.548-35 |
+| 14.311.720248/2013-14 | ROMUALDO GAMBA | 414.217.558-07 |
+| 14.311.720248/2013-14 | AGNALDO JOSE NOGUEIRA DA CRUZ | 414.217.588-22 |
+| 14.311.720248/2013-14 | DAVID MONTEIRO DA COSTA | 414.217.598-02 |
+| 14.311.720248/2013-14 | GIVANILDO TIMOTEO DE OLIVEIRA | 414.229.858-57 |
+| 14.311.720248/2013-14 | CARLOS HENRIQUE DE SOUZA RIBEIRO | 414.229.868-29 |
+| 14.311.720248/2013-14 | GIVALDO ALVES DA SILVA | 414.229.878-09 |
+| 14.311.720248/2013-14 | ANTONIO CARLOS DEL BONNE | 414.229.898-44 |
+| 14.311.720248/2013-14 | SERGIO LUIZ COSTA | 414.229.908-50 |
+| 14.311.720248/2013-14 | CARLOS LUIZ DAS NEVES RIBEIRO | 414.230.148-98 |
+| 14.311.720248/2013-14 | LUIZ CARLOS DE OLIVEIRA FARIAS | 414.230.168-31 |
+| 14.311.720248/2013-14 | ALEX PAVELSKI DE PINHO | 414.230.288-48 |
+| 14.311.720248/2013-14 | RICARDO AUGUSTO DA SILVA | 414.230.298-10 |
+| 14.311.720248/2013-14 | FLAVIO MOURA LOURENCO | 414.230.308-26 |
+| 14.311.720248/2013-14 | ALEXANDRE REZENDE CREGO | 414.230.318-06 |
+| 14.311.720248/2013-14 | FABIO BRITO CADOK | 414.230.328-70 |
+| 14.311.720248/2013-14 | AGNALDO CARDOSO DE OLIVEIRA | 414.230.338-41 |
+| 14.311.720248/2013-14 | ALEXANDRE EUZEBIO EGIDIO | 414.230.348-13 |
 
 PAULO DE OLIVEIRA ABRAHAO

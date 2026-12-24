@@ -21,7 +21,10 @@ O REITOR PRO TEMPORE DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 I. ALTERAR, na Estrutura Organizacional do Instituto Federal de Educação Ciência e Tecnologia do Amazonas - IFAM/Campus São Gabriel da Cachoeira a Coordenação, conforme especificação a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOMENCLATURA</strong></p></td>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>PARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Registro Acadêmico - CRA</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Estágio - CEST</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>    </tbody>   </table>
+| **NOMENCLATURA** | DE | PARA |
+| --- | --- | --- |
+| Coordenação de Registro Acadêmico - CRA | FG-02 | FG-01 |
+| Coordenação de Estágio - CEST | FG-01 | FG-02 |
 
 II. Esta Portaria entra em vigor a partir da data de sua publicação.
 

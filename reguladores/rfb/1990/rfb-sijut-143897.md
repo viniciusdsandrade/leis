@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143897
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143897/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143897"
-sha256_texto: "2ec536a22e77f90d1fac8a78e1b81c4936963ce5718aae22c3a734e610f5ed3e"
+sha256_texto: "392d0f3b7c1289b615e443b9b946bfd9a3eeff340bcbb12edac0a6514ec90e0f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 128, de 13 de julho de 1990
@@ -26,7 +26,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 10 a 16 de julho de 1990, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR    (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>10.07.90</p>    </td>    <td>    <p>49,4273</p>    </td>   </tr>   <tr>    <td>    <p>11.07.90</p>    </td>    <td>    <p>49,6339</p>    </td>   </tr>   <tr>    <td>    <p>12.07.90</p>    </td>    <td>    <p>49,8414</p>    </td>   </tr>   <tr>    <td>    <p>13.07.90</p>    </td>    <td>    <p>50,0497</p>    </td>   </tr>   <tr>    <td>    <p>14.07.90</p>    </td>    <td>    <p>50,2588</p>    </td>   </tr>   <tr>    <td>    <p>15.07.90</p>    </td>    <td>    <p>50,2588</p>    </td>   </tr>   <tr>    <td>    <p>16.07.90</p>    </td>    <td>    <p>50,2588</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 10.07.90 | 49,4273 |
+| 11.07.90 | 49,6339 |
+| 12.07.90 | 49,8414 |
+| 13.07.90 | 50,0497 |
+| 14.07.90 | 50,2588 |
+| 15.07.90 | 50,2588 |
+| 16.07.90 | 50,2588 |
 
 SANDRO MARTINS SILVA
 

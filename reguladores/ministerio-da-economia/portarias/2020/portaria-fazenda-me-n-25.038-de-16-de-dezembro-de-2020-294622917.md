@@ -33,7 +33,12 @@ REDUÇÃO NO ANEXO II AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRONOG
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td>      <td rowspan="1" colspan="1"><p>80.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32000 Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p>7.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81000 Ministério da Mulher, da Família e dos Direitos Humanos</p></td>      <td rowspan="1" colspan="1"><p>829</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>87.829</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações | 80.000 |
+| 32000 Ministério de Minas e Energia | 7.000 |
+| 81000 Ministério da Mulher, da Família e dos Direitos Humanos | 829 |
+| Total | 87.829 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +50,12 @@ ACRÉSCIMO NO ANEXO II AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRONO
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>928.782</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30211 Conselho Administrativo de Defesa Econômica - CADE*</p></td>      <td rowspan="1" colspan="1"><p>516</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000 Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>127.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.056.298</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 25000 Ministério da Economia | 928.782 |
+| 30211 Conselho Administrativo de Defesa Econômica - CADE\* | 516 |
+| 54000 Ministério do Turismo | 127.000 |
+| Total | 1.056.298 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -59,7 +69,9 @@ ACRÉSCIMO NO ANEXO IIII AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRO
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td>      <td rowspan="1" colspan="1"><p>80.000</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 24000 Ministério da Ciência, Tecnologia, Inovações e Comunicações | 80.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -71,7 +83,12 @@ REDUÇÃO NO ANEXO IV AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRONOG
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>928.782</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000 Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>5.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>939.782</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 25000 Ministério da Economia | 928.782 |
+| 44000 Ministério do Meio Ambiente | 6.000 |
+| 54000 Ministério do Turismo | 5.000 |
+| Total | 939.782 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -83,7 +100,11 @@ ACRÉSCIMO NO ANEXO IV AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRONO
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32000 Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p>7.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81000 Ministério da Mulher, da Família e dos Direitos Humanos</p></td>      <td rowspan="1" colspan="1"><p>317</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>7.317</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 32000 Ministério de Minas e Energia | 7.000 |
+| 81000 Ministério da Mulher, da Família e dos Direitos Humanos | 317 |
+| Total | 7.317 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -95,7 +116,9 @@ REDUÇÃO NO ANEXO VIII AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRON
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000 Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>2.000</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 54000 Ministério do Turismo | 2.000 |
 
 ## ANEXO VII
 
@@ -103,7 +126,9 @@ ACRÉSCIMO NO ANEXO VIII AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRO
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81000 Ministério da Mulher, da Família e dos Direitos Humanos</p></td>      <td rowspan="1" colspan="1"><p>450</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 81000 Ministério da Mulher, da Família e dos Direitos Humanos | 450 |
 
 ## ANEXO VIII
 
@@ -111,7 +136,11 @@ REDUÇÃO NO ANEXO X AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRONOGR
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30211 Conselho Administrativo de Defesa Econômica - CADE*</p></td>      <td rowspan="1" colspan="1"><p>516</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000 Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>120.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>120.516</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 30211 Conselho Administrativo de Defesa Econômica - CADE\* | 516 |
+| 54000 Ministério do Turismo | 120.000 |
+| Total | 120.516 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -123,7 +152,9 @@ ACRÉSCIMO NO ANEXO X AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRONOG
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente</p></td>      <td rowspan="1" colspan="1"><p>6.000</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 44000 Ministério do Meio Ambiente | 6.000 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -133,6 +164,8 @@ ACRÉSCIMO NO ANEXO XIII AO DECRETO Nº 10.249, DE 19 DE FEVEREIRO DE 2020 - CRO
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81000 Ministério da Mulher, da Família e dos Direitos Humanos</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 81000 Ministério da Mulher, da Família e dos Direitos Humanos | 62 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

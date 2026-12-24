@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59732/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59732/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59732"
-sha256_texto: "d8088d5f1cab91d9d583118b388be27efdf47cbd3d18cffc1e479d76677029e7"
+sha256_texto: "866d425310f94a715e79be34db41b21d263b2b477054ce34556bd97d3beea01f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 77, de 22 de dezembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionadas, por não terem sido localizadas no endereço informado no CNPJ.
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>Empresa  				- Nome Empresarial</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>02.040.451/0001-88</p>  			</td>  			<td>  				<p>LIMA  				TORNEARIA LTDA</p>  			</td>  		</tr>  	</table>
+| CNPJ | Empresa - Nome Empresarial |
+| --- | --- |
+| 02.040.451/0001-88 | LIMA TORNEARIA LTDA |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

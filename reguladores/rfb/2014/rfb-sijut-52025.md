@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52025/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52025/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52025"
-sha256_texto: "18e4f639422c2ade6d17f1e49e0e453d7f24771209584e2cffc9add31011ad0a"
+sha256_texto: "ec68b0c97506cfa6efa8e6e6b15d35a2216047583fec551e1f5d66967f90f929"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 48, de 28 de abril de 2014
@@ -29,7 +29,14 @@ DECLARA:
 
 **Art. 2º** O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Descição do Produto</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Classificação Fiscal</p>    </td>    <td>    <p>Tipo do Recipiente</p>    </td>    <td>    <p>Capacidade do Recipiente</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Rosado Seco Isabel</p>    </td>    <td>    <p>Castello Mattei</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Rosado Seco Isabel</p>    </td>    <td>    <p>Castello Mattei</p>    </td>    <td>    <p>2204.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Rosado Seco Fino Merlot</p>    </td>    <td>    <p>Castello Mattei</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Isabel</p>    </td>    <td>    <p>Castello Mattei</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Isabel</p>    </td>    <td>    <p>Castello Mattei</p>    </td>    <td>    <p>2204.29.11</p>    </td>    <td>    <p>retornável</p>    </td>    <td>    <p>4.600 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Merlot</p>    </td>    <td>    <p>Castello Mattei</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>não retornável</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>  </table>
+| Descição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Vinho Rosado Seco Isabel | Castello Mattei | 2204.21.00 | não retornável | 750 ml |
+| Vinho Rosado Seco Isabel | Castello Mattei | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Rosado Seco Fino Merlot | Castello Mattei | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto Seco Isabel | Castello Mattei | 2204.21.00 | não retornável | 750 ml |
+| Vinho Tinto Seco Isabel | Castello Mattei | 2204.29.11 | retornável | 4.600 ml |
+| Vinho Tinto Seco Fino Merlot | Castello Mattei | 2204.21.00 | não retornável | 750 ml |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

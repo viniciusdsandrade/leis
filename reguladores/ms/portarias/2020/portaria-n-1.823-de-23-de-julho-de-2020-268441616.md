@@ -49,4 +49,7 @@ INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO CO
 
 REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Média de adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p></p><p></p><p></p><p>PR</p><p></p><p></p></td><td><p>Ponta Grossa</p></td><td><p>CENSE</p></td><td><p></p><p></p><p></p><p>Municipal</p><p></p><p></p></td><td><p>207</p></td><td><p>R$ 10.695,00</p></td><td><p>R$ 13.903,50</p></td></tr><tr><td></td><td></td><td><p>Casa de Semiliberdade</p></td><td></td><td><p>18</p></td><td><p>R$ 3.208,50</p><p></p></td><td></td></tr></table>
+| UF | Município | Unidade | Gestão | Média de adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | Ponta Grossa | CENSE | Municipal | 207 | R$ 10.695,00 | R$ 13.903,50 |
+|  |  | Casa de Semiliberdade |  | 18 | R$ 3.208,50 |  |

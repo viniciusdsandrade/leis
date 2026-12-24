@@ -21,7 +21,10 @@ O SECRETÁRIO DO PATRIMÔNIO DA UNIÃO, DO MINISTÉRIO DA GESTÃO E DA INOVAÇÃ
 
 **Art. 1º** Autorizar a alienação onerosa, mediante VENDA DIRETA, dos imóveis a seguir discriminados, nos termos da Portaria SPU/ME Nº 5.343 (DOU, Seção 1, pág 24, 13/06/2022), das Leis nº 14.133, de 01 de abril de 2021, e nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cartório</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Maceió</p></td>      <td rowspan="1" colspan="1"><p>Rua do Livramento, nº 148, Sala nº 1201, Centro</p></td>      <td rowspan="1" colspan="1"><p>969</p></td>      <td rowspan="1" colspan="1"><p>2º Cartório de Registro de Imóveis Maceió - AL</p></td>      <td rowspan="1" colspan="1"><p>Sala</p></td>      <td rowspan="1" colspan="1"><p>27,60 m²</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Maceió</p></td>      <td rowspan="1" colspan="1"><p>Rua do Livramento, nº 148, Sala nº 1202, Centro</p></td>      <td rowspan="1" colspan="1"><p>970</p></td>      <td rowspan="1" colspan="1"><p>2º Cartório de Registro de Imóveis Maceió - AL</p></td>      <td rowspan="1" colspan="1"><p>Sala</p></td>      <td rowspan="1" colspan="1"><p>27,60 m²</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Área |
+| --- | --- | --- | --- | --- | --- | --- |
+| AL | Maceió | Rua do Livramento, nº 148, Sala nº 1201, Centro | 969 | 2º Cartório de Registro de Imóveis Maceió - AL | Sala | 27,60 m² |
+| AL | Maceió | Rua do Livramento, nº 148, Sala nº 1202, Centro | 970 | 2º Cartório de Registro de Imóveis Maceió - AL | Sala | 27,60 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

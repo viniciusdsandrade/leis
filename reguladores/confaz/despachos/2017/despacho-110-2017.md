@@ -27,14 +27,21 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Totvs Brasília Software Ltda</p> </td> <td> <p> </p> <p>07.577.599/0005-01</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL0402017,nome: PCINF2030 Auto Serviço, versão: 27.01.201, código MD-5:</p> <p>94074C8E60D8ED1BD48E5646360BA432 *PCINF2030MG</p> </td> </tr><tr><td> <p> </p> <p>TOTVS S.A.</p> </td> <td> <p> </p> <p>53.113.791/0001-22</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL0852017,nome: PROTHEUS, versão: POL0852017, código MD-5:</p> <p>318022D007DF354542FC2977A32A476B</p> <p>*SIGAPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Totvs Brasília Software Ltda | 07.577.599/0005-01 | Laudo de Análise Funcional de PAF-ECF número:POL0402017,nome: PCINF2030 Auto Serviço, versão: 27.01.201, código MD-5:<br>94074C8E60D8ED1BD48E5646360BA432 \*PCINF2030MG |
+| TOTVS S.A. | 53.113.791/0001-22 | Laudo de Análise Funcional de PAF-ECF número:POL0852017,nome: PROTHEUS, versão: POL0852017, código MD-5:<br>318022D007DF354542FC2977A32A476B<br>\*SIGAPAF |
 
 2\. Faculdades Integradas Espírito-Santenses - FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SOFT TECH INFORMÁTICA LTDA</p> </td> <td> <p> </p> <p>02.991.419/0001-88</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número FAE0082017, nome: SG3 - PAF/ECF, versão: 2017, código MD-5:</p> <p>B1C9B2B2544634075818C3825CAFE492</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOFT TECH INFORMÁTICA LTDA | 02.991.419/0001-88 | Laudo de Análise Funcional de PAF-ECF número FAE0082017, nome: SG3 - PAF/ECF, versão: 2017, código MD-5:<br>B1C9B2B2544634075818C3825CAFE492 |
 
 3\. Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>JOCSAN BEZERRA SANTOS -ME</p> </td> <td> <p> </p> <p>05.864.986/0001-61</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número UDB0042017, nome: SisECF, versão:8.0, código MD-5:</p> <p>5591B7322027F38ECB45EAC051849C24</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JOCSAN BEZERRA SANTOS -ME | 05.864.986/0001-61 | Laudo de Análise Funcional de PAF-ECF número UDB0042017, nome: SisECF, versão:8.0, código MD-5:<br>5591B7322027F38ECB45EAC051849C24 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

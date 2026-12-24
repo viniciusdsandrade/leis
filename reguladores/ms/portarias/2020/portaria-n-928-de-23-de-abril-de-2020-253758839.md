@@ -51,4 +51,6 @@ NELSON TEICH
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>AC</p></td><td><p>120000</p></td><td><p>RIO BRANCO</p></td><td><p>HOSPITAL GERAL DE CLÍNICAS DE RIO BRANCO</p></td><td></td><td><p>2001578</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO II - COVID 19</p></td><td><p>26.12 - UTI ADULTO II - COVID 19</p></td><td><p>10</p></td><td><p>10</p></td><td><p>1.440.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AC | 120000 | RIO BRANCO | HOSPITAL GERAL DE CLÍNICAS DE RIO BRANCO | 2001578 | ESTADUAL | UTI ADULTO II - COVID 19 | 26.12 - UTI ADULTO II - COVID 19 | 10 | 10 | 1.440.000,00 |

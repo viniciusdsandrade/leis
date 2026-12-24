@@ -27,7 +27,9 @@ Considerando os pareceres favoráveis dos respectivos gestores locais do SUS, re
 
 **Art. 1º** Fica habilitado o Hospital Municipal do Olho de Duque de Caxias/RJ em regime de Hospital Dia, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 10 leitos, na modalidade de assistência, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>RJ</p></td><td><p>Duque de Caxias</p></td><td><p>9193723</p></td><td><p>28.120.493/0001-12</p></td><td><p>Hospital Municipal do Olho de Duque de Caxias</p></td><td><p>Municipal</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| RJ | Duque de Caxias | 9193723 | 28.120.493/0001-12 | Hospital Municipal do Olho de Duque de Caxias | Municipal |
 
 **Art. 2º** A habilitação concedida por esta Portaria, não acarretará alteração no teto financeiro do estado e/ou município.
 

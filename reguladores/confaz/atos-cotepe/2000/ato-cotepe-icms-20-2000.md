@@ -99,11 +99,27 @@ baixado_em: 2026-11-28
 
 2.5.5.1. internas:
 
-<table><tr><td>     <p>                                    Porta       </p><p></p>               </td>    <td>     <p>             Tipo de Conector       </p><p></p>               </td>    <td>     <p>             Função       </p><p></p>               </td>   </tr><tr><td>     <p>             CN1       </p><p></p>               </td>    <td>     <p>             Barra de pinos 2X17 com header       </p><p></p>               </td>    <td>     <p>             Expansão de memória (       <em>        compact flash       </em>       )       </p><p></p>               </td>   </tr><tr><td>     <p>             CN2       </p><p></p>               </td>    <td>     <p>             Barra de pinos 1X2       </p><p></p>               </td>    <td>     <p>             Para intervenção técnica       </p><p></p>               </td>   </tr><tr><td>     <p>             JP1       </p><p></p>               </td>    <td>     <p>             Barra de pinos 1x2       </p><p></p>               </td>    <td>     <p>             Para       <em>        reset       </em>       externo       </p><p></p>               </td>   </tr><tr><td>     <p>             JP2 e JP23       </p><p></p>               </td>    <td>     <p>             Barra de pinos 2x17       </p><p></p>               </td>    <td>     <p>             Comunicação com a Memória Fiscal       </p><p></p>               </td>   </tr><tr><td>     <p>             JP4       </p><p></p>               </td>    <td>     <p>             Barra de pinos 1X3       </p><p></p>               </td>    <td>     <p>             Selecionar tamanho da EPROM       </p><p></p>               </td>   </tr><tr><td>     <p>             JP5       </p><p></p>               </td>    <td>     <p>             Barra de pinos 2X13       </p><p></p>               </td>    <td>     <p>             Comunicação com placa impressora       </p><p></p>               </td>   </tr><tr><td>     <p>             JP7       </p><p></p>               </td>    <td>     <p>             DB9, macho       </p><p></p>               </td>    <td>     <p>             Comunicação RS232       </p><p></p>               </td>   </tr><tr><td>     <p>             JP10       </p><p></p>               </td>    <td>     <p>             DIN 6 pinos       </p><p></p>               </td>    <td>     <p>             Entrada de alimentação da fonte externa       </p><p></p>               </td>   </tr><tr><td>     <p>             JP11       </p><p></p>               </td>    <td>     <p>             RJ11       </p><p></p>               </td>    <td>     <p>             Gaveta       </p><p></p>               </td>   </tr><tr><td>     <p>             JP12       </p><p></p>               </td>    <td>     <p>             Barra de pinos 1X2       </p><p></p>               </td>    <td>     <p>             Ligar e desligar a bateria       </p><p></p>               </td>   </tr><tr><td>     <p>             Chave SW1       </p><p></p>               </td>    <td>     <p>             Push SW       </p><p></p>               </td>    <td>     <p>             Emissão de relatório       </p><p></p>               </td>   </tr></table>
+| Porta | Tipo de Conector | Função |
+| --- | --- | --- |
+| CN1 | Barra de pinos 2X17 com header | Expansão de memória ( *compact flash* ) |
+| CN2 | Barra de pinos 1X2 | Para intervenção técnica |
+| JP1 | Barra de pinos 1x2 | Para *reset* externo |
+| JP2 e JP23 | Barra de pinos 2x17 | Comunicação com a Memória Fiscal |
+| JP4 | Barra de pinos 1X3 | Selecionar tamanho da EPROM |
+| JP5 | Barra de pinos 2X13 | Comunicação com placa impressora |
+| JP7 | DB9, macho | Comunicação RS232 |
+| JP10 | DIN 6 pinos | Entrada de alimentação da fonte externa |
+| JP11 | RJ11 | Gaveta |
+| JP12 | Barra de pinos 1X2 | Ligar e desligar a bateria |
+| Chave SW1 | Push SW | Emissão de relatório |
 
 2.5.5.2. externas:
 
-<table><tr><td>     <p>             Tipo de Conector       </p><p></p>               </td>    <td>     <p>             Função       </p><p></p>               </td>   </tr><tr><td>     <p>             DB9A, macho       </p><p></p>               </td>    <td>     <p>             Comunicação serial       </p><p></p>               </td>   </tr><tr><td>     <p>             Mini DIN 6 CT90       </p><p></p>               </td>    <td>     <p>             Entrada alimentação DC – fonte externa       </p><p></p>               </td>   </tr><tr><td>     <p>             Código MJA0606KE06       </p><p></p>               </td>    <td>     <p>             Gaveta       </p><p></p>               </td>   </tr></table>
+| Tipo de Conector | Função |
+| --- | --- |
+| DB9A, macho | Comunicação serial |
+| Mini DIN 6 CT90 | Entrada alimentação DC – fonte externa |
+| Código MJA0606KE06 | Gaveta |
 
 2.6. Memória Fiscal:
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3411/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3411/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3411"
-sha256_texto: "bff55a42bd1a8761c26bcc3b7fc0c7524882ecb6e3d73d17166f09d10210b609"
+sha256_texto: "35a4f3b26b07523d209876d21984cb9cae0c103575e5a3b8113e1fffa637adfd"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 6, de 26 de janeiro de 2006
@@ -35,4 +35,10 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VIGÊNCIA I 21 15/10/2005 I REI 15/10/2005 I MEGA 15/10/2005 I KA 15/10/2005 I TE 15/10/2005
 
-<table>   <tbody><tr>    <td>    <p>CLASSE FISCAL</p>    </td>     <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>VIGÊNCIA</p>    </td>    </tr>   <tr>     <td>    <p>I</p>    </td>    <td>    <p>21</p>    </td>    <td>    <p>15/10/2005</p>     </td>    </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>REI</p>     </td>    <td>    <p>15/10/2005</p>    </td>    </tr>   <tr>    <td>    <p>I</p>     </td>    <td>    <p>MEGA</p>    </td>    <td>    <p>15/10/2005</p>    </td>    </tr>    <tr>    <td>    <p>I</p>    </td>    <td>    <p>KA</p>    </td>    <td>     <p>15/10/2005</p>    </td>    </tr>   <tr>    <td>    <p>I</p>    </td>    <td>     <p>TE</p>    </td>    <td>    <p>15/10/2005</p>    </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VIGÊNCIA |
+| --- | --- | --- |
+| I | 21 | 15/10/2005 |
+| I | REI | 15/10/2005 |
+| I | MEGA | 15/10/2005 |
+| I | KA | 15/10/2005 |
+| I | TE | 15/10/2005 |

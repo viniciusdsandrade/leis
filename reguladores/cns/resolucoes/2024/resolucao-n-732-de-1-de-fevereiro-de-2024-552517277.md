@@ -479,7 +479,49 @@ VIII - pessoas que atuarem na qualidade de apoio para a realização da Etapa Na
 
 ## ANEXO II — DISTRIBUIÇÃO DE VAGAS DA 4ª CONFERÊNCIA NACIONAL DE GESTÃO DO TRABALHO E DA EDUCAÇÃO NA SAÚDE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ESTADO/REGIÃO</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DELEGADOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Norte</p></td>      <td rowspan="1" colspan="1"><p>220</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Nordeste</p></td>      <td rowspan="1" colspan="1"><p>412</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alagoas</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sergipe</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Centro-Oeste</p></td>      <td rowspan="1" colspan="1"><p>152</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distrito Federal</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiás</p></td>      <td rowspan="1" colspan="1"><p>48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso do Sul</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Sudeste</p></td>      <td rowspan="1" colspan="1"><p>392</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>180</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Sul</p></td>      <td rowspan="1" colspan="1"><p>176</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de Delegados dos Estados</p></td>      <td rowspan="1" colspan="1"><p>1.352</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de Delegados Nacionais (Conselheiros - Titular e um Suplente)</p></td>      <td rowspan="1" colspan="1"><p>96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de Delegados Nacionais (Indicados por Fóruns)</p></td>      <td rowspan="1" colspan="1"><p>48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de Delegados de Conferências Livres</p></td>      <td rowspan="1" colspan="1"><p>180</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Delegação Indígena</p></td>      <td rowspan="1" colspan="1"><p>76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE DELEGADOS NA CONFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>1.752</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de Convidados (Nacionais e Internacionais)</p></td>      <td rowspan="1" colspan="1"><p>458</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Participantes Externos das Autogestionadas</p></td>      <td rowspan="1" colspan="1"><p>210</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE PARTICIPANTES NA CONFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>2.420</p></td>     </tr>    </tbody>   </table>
+| ESTADO/REGIÃO | TOTAL DELEGADOS |
+| --- | --- |
+| Região Norte | 220 |
+| Acre | 24 |
+| Amapá | 24 |
+| Amazonas | 36 |
+| Pará | 52 |
+| Rondônia | 32 |
+| Roraima | 24 |
+| Tocantins | 28 |
+| Região Nordeste | 412 |
+| Alagoas | 36 |
+| Bahia | 76 |
+| Ceará | 56 |
+| Maranhão | 48 |
+| Paraíba | 36 |
+| Pernambuco | 56 |
+| Piauí | 36 |
+| Rio Grande do Norte | 36 |
+| Sergipe | 32 |
+| Região Centro-Oeste | 152 |
+| Distrito Federal | 36 |
+| Goiás | 48 |
+| Mato Grosso | 36 |
+| Mato Grosso do Sul | 32 |
+| Região Sudeste | 392 |
+| Espírito Santo | 36 |
+| Minas Gerais | 96 |
+| Rio de Janeiro | 80 |
+| São Paulo | 180 |
+| Região Sul | 176 |
+| Paraná | 64 |
+| Rio Grande do Sul | 64 |
+| Santa Catarina | 48 |
+| Total de Delegados dos Estados | 1.352 |
+| Total de Delegados Nacionais (Conselheiros - Titular e um Suplente) | 96 |
+| Total de Delegados Nacionais (Indicados por Fóruns) | 48 |
+| Total de Delegados de Conferências Livres | 180 |
+| Delegação Indígena | 76 |
+| TOTAL DE DELEGADOS NA CONFERÊNCIA | 1.752 |
+| Total de Convidados (Nacionais e Internacionais) | 458 |
+| Total Participantes Externos das Autogestionadas | 210 |
+| TOTAL DE PARTICIPANTES NA CONFERÊNCIA | 2.420 |
 
 ## ANEXO III — DIRETRIZES METODOLÓGICAS PARA A 4ª CONFERÊNCIA NACIONAL DE GESTÃO DO TRABALHO E DA EDUCAÇÃO NA SAÚDE (4ª CNGTES)
 

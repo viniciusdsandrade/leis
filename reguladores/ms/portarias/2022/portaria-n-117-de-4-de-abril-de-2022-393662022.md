@@ -39,7 +39,11 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HEMOCE Centro de Hematologia e Hemoterapia do Ceará</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 07.954.571/0114-91</p><p>CNES: 2479958</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>HEMOCE Centro de Hematologia e Hemoterapia do Ceará</td><td>CNPJ: 07.954.571/0114-91<br>CNES: 2479958</td></tr>
+</table>
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -47,7 +51,11 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HEMOCE Centro de Hematologia e Hemoterapia do Ceará</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 07.954.571/0114-91</p><p>CNES: 2479958</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>HEMOCE Centro de Hematologia e Hemoterapia do Ceará</td><td>CNPJ: 07.954.571/0114-91<br>CNES: 2479958</td></tr>
+</table>
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

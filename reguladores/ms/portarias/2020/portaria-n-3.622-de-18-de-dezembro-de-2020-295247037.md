@@ -53,4 +53,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>IBGE</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p><p></p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p><p></p></td>      <td rowspan="1" colspan="1"><p>CNES</p><p></p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p><p></p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>353870</p><p></p></td>      <td rowspan="1" colspan="1"><p>PIRACICABA</p><p></p></td>      <td rowspan="1" colspan="1"><p>SANTA CASA DE PIRACICABA</p><p></p></td>      <td rowspan="1" colspan="1"><p>2772310</p><p></p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p><p></p></td>      <td rowspan="1" colspan="1"><p>15.06 - UNIDADE ESPECIALIZADA EM DRC</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | 353870 | PIRACICABA | SANTA CASA DE PIRACICABA | 2772310 | MUNICIPAL | 15.06 - UNIDADE ESPECIALIZADA EM DRC |

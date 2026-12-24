@@ -23,7 +23,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a renovação de bolsa concedida a aluna matriculada em 2019 no curso de Doutorado do Programa de Pós-Graduação em Metrologia, mantido pelo Inmetro, conforme quadros abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aluno(a) Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Turma</p></td>      <td rowspan="1" colspan="1"><p>Período de Renovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olivia Woyames Pinto</p></td>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Abril a Junho/2023</p></td>     </tr>    </tbody>   </table>
+| Aluno(a) Bolsista | Turma | Período de Renovação |
+| --- | --- | --- |
+| Olivia Woyames Pinto | 2019 | Abril a Junho/2023 |
 
 **Art. 2º** A bolsa terá duração inicial de 3 (três) meses, a contar de 01/04/2023, podendo ser renovada por igual período, em conformidade com o tempo de prorrogação excepcional dos cursos de pós-graduação, definido com base nas Portarias CAPES nº 55, de 29/04/2020 e nº 121, de 19/08/2020, em virtude dos atrasos causados pela Pandemia da COVID-19, bem como estará condicionada à disponibilidade orçamentária e financeira do Inmetro.
 

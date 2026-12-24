@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51059/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51059/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51059"
-sha256_texto: "5c241d3191909a8883214dcc720724129b9cfa1e04b457fb534786e1b36672cd"
+sha256_texto: "1065fb966d278c47ccecef98c6fa40277be6539a97057df9033c2568a52075c3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 69, de 18 de março de 2014
@@ -25,6 +25,8 @@ DANIEL DE SOUZA TRIGUEIRO, Chefe Substituto da Seção de Programação, Avalia�
 
 1\. Autorizar o fornecimento de 426(quatrocentos e vinte e seis) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>GLENLIVET 15 YEARS F    OAK CAN CORK</p>    </td>    <td>    <p>Caixas de garrafas de 1.000 ml, 40 GL, idade 15 anos, puro malte</p>    </td>    <td>    <p>426</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GLENLIVET 15 YEARS F OAK CAN CORK | Caixas de garrafas de 1.000 ml, 40 GL, idade 15 anos, puro malte | 426 |
 
 DANIEL DE SOUZA TRIGUEIRO

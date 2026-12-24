@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58914/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58914/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58914"
-sha256_texto: "6b0ceba1de1197e7d538b40132520ad5f6c70b1b68bbffca5daaed1940449f09"
+sha256_texto: "fee50fb6d2a92e4664214bef1507dc708541133b558a6aaa1519ad258b56c1f1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 73, de 1º de dezembro de 2014
@@ -27,6 +27,10 @@ Declarar BAIXADA de ofício a inscrição no Cadastro Nacional da Pessoa Jurídi
 
 A declaração de baixa baseia-se na ausência da regularização cadastral e pelo não atendimento da intimação do edital publicado no DOU, nos termos do § 2º do artigo 29 da IN RFB 1.470/2014, sendo constatada a inexistência de fato do contribuinte de acordo com a alínea b do inciso II do artigo 27 da Instrução Normativa 1.470, de 30/05/2014, devido a não localização da empresa no endereço informado a RFB, não localização dos integrantes do QSA, seu representante no CNPJ e o preposto dele.
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO:  			10875.723023/2014-64</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			ALLEANZA INDUSTRIA E COMERCIO DE PECAS AUTOMOTIVAS LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			10.480.268/0001-21</p>  		</td>  	</tr>  </table>
+PROCESSO: 10875.723023/2014-64
+
+CONTRIBUINTE: ALLEANZA INDUSTRIA E COMERCIO DE PECAS AUTOMOTIVAS LTDA - ME
+
+CNPJ: 10.480.268/0001-21
 
 PAULO ANTONIO ESPÍNDOLA GONZÁLEZ

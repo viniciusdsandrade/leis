@@ -53,4 +53,7 @@ GILBERTO OCCHI
 
 Custeio de Central de Regulação organizada no âmbito do Sistema Único de Saúde - SUS
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>ENTIDADE</p></td><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>TIPO DE CENTRAL DE REGULAÇÃO</p></td><td><p>PORTE</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>RJ</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE PETRÓPOLIS</p></td><td><p>MUNICIPAL</p></td><td><p>AMBULATORIAL E HOSPITALAR</p></td><td><p>II</p></td><td><p>820.800,00</p></td></tr><tr><td><p>TOTAL:</p></td><td><p>820.800,00</p></td></tr></table>
+| UF | ENTIDADE | CENTRAL DE REGULAÇÃO | TIPO DE CENTRAL DE REGULAÇÃO | PORTE | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- |
+| RJ | FUNDO MUNICIPAL DE SAÚDE DE PETRÓPOLIS | MUNICIPAL | AMBULATORIAL E HOSPITALAR | II | 820.800,00 |
+| TOTAL: | 820.800,00 |  |  |  |  |

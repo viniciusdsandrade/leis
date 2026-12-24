@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40614/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40614/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40614"
-sha256_texto: "6846468a0738eca003e92a4a9a3f5e41ede364f1863d7905d0f93e2159ba736d"
+sha256_texto: "e6d2640f23382456716d8f1e1b7c7505ef233e178d374c3f4140ca2bcf37b190"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 47, de 27 de março de 2013
@@ -27,6 +27,8 @@ MARTA AQUINO DE OLIVEIRA REGO, Chefe da Seção de Programação, Avaliação e 
 
 Marca Comercial Características do Produto Quantidade de Unidade GRANT'S FAMILY RESERVE Caixa de 12 garrafas de 1 litro, 40GL, idade até 8 anos 105.600
 
-<table>   <tr>    <td>    Marca    Comercial    </td>    <td>    Características    do Produto    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>GRANT'S    FAMILY RESERVE</p>    </td>    <td>    <p>Caixa de 12 garrafas de 1 litro, 40GL, idade    até  8 anos</p>    </td>    <td>    <p>105.600</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GRANT'S FAMILY RESERVE | Caixa de 12 garrafas de 1 litro, 40GL, idade até 8 anos | 105.600 |
 
 MARTA AQUINO DE OLIVEIRA REGO

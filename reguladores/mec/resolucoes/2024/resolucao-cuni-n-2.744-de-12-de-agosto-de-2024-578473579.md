@@ -21,7 +21,26 @@ O Conselho Universitário da Universidade Federal de Ouro Preto, em sua Reunião
 
 **Art. 1º** Homologar o resultado final do Concurso Público para o provimento de cargos da carreira Técnico-Administrativa em Educação, objeto do EDITAL PROGEP Nº 87, de 21 de dezembro de 2023, conforme disposto:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Cargo: 202 - Arquivista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CAMPUS: OURO PRETO / MARIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100095</p></td>      <td rowspan="1" colspan="1"><p>WELLINGTON DE OLIVEIRA VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>86,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102779</p></td>      <td rowspan="1" colspan="1"><p>DIEGO JOSE SALES DE ARAUJO</p></td>      <td rowspan="1" colspan="1"><p>84,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103636</p></td>      <td rowspan="1" colspan="1"><p>FLAVIANO PEREIRA FERNANDES</p></td>      <td rowspan="1" colspan="1"><p>83,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102462</p></td>      <td rowspan="1" colspan="1"><p>MARCOS VOLPIN JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101059</p></td>      <td rowspan="1" colspan="1"><p>TATIANA COSTA ROSA</p></td>      <td rowspan="1" colspan="1"><p>82,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101419</p></td>      <td rowspan="1" colspan="1"><p>DANIEL DA SILVA VARGAS</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: NEGROS (PRETOS E PARDOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101234</p></td>      <td rowspan="1" colspan="1"><p>GRAZIELA DA COSTA</p></td>      <td rowspan="1" colspan="1"><p>74,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101224</p></td>      <td rowspan="1" colspan="1"><p>RAUL BRUNO DUTRA</p></td>      <td rowspan="1" colspan="1"><p>62,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: PcD (Pessoa com Deficiência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidatos aprovados.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Cargo: 202 - Arquivista</td></tr>
+<tr><td colspan="4">CAMPUS: OURO PRETO / MARIANA</td></tr>
+<tr><td colspan="4">MODALIDADE: AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>INSCRIÇÃO</td><td>NOME</td><td>PONTUAÇÃO</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td>100095</td><td>WELLINGTON DE OLIVEIRA VIEIRA</td><td>86,00</td><td>1º</td></tr>
+<tr><td>102779</td><td>DIEGO JOSE SALES DE ARAUJO</td><td>84,00</td><td>2º</td></tr>
+<tr><td>103636</td><td>FLAVIANO PEREIRA FERNANDES</td><td>83,00</td><td>3º</td></tr>
+<tr><td>102462</td><td>MARCOS VOLPIN JUNIOR</td><td>82,00</td><td>4º</td></tr>
+<tr><td>101059</td><td>TATIANA COSTA ROSA</td><td>82,00</td><td>5º</td></tr>
+<tr><td>101419</td><td>DANIEL DA SILVA VARGAS</td><td>80,00</td><td>6º</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: NEGROS (PRETOS E PARDOS)</td></tr>
+<tr><td>101234</td><td>GRAZIELA DA COSTA</td><td>74,00</td><td>1º</td></tr>
+<tr><td>101224</td><td>RAUL BRUNO DUTRA</td><td>62,00</td><td>2º</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: PcD (Pessoa com Deficiência)</td></tr>
+<tr><td colspan="4">Não houve candidatos aprovados.</td></tr>
+</table>
 
 **Art. 2º** O prazo de validade do Concurso Público de Provas e Títulos, tratado nesta Resolução, será de dois anos, prorrogável por igual período, contado a partir da data de publicação da homologação do concurso no Diário Oficial da União, conforme o disposto no item 1.5 do Edital PROGEP 87/2023.
 

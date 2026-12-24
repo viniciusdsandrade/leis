@@ -29,4 +29,66 @@ Art. 3oEsta Portaria entra em vigor na data de sua publicação.
 
 MARCELO PACHECO DOS GUARANYS
 
-<table><tr><td><p>ÓRGÃO: 22000 - Ministério da Agricultura, Pecuária e Abastecimento</p></td></tr><tr><td><p>UNIDADE: 22201 - Instituto Nacional de Colonização e Reforma Agrária - INCRA</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2034</p></td><td><p>Promoção da Igualdade Racial e Superação do Racismo</p></td><td><p>535.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>21 631</p></td><td><p>2034 210Z</p></td><td><p>Reconhecimento e Indenização de Territórios Quilombolas</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>535.000</p></td></tr><tr><td><p>21 631</p></td><td><p>2034 210Z 0001</p></td><td><p>Reconhecimento e Indenização de Territórios Quilombolas - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>535.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>5</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>176</p></td><td><p>535.000</p></td></tr><tr><td><p>2105</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>244.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>21 122</p></td><td><p>2105 2000</p></td><td><p>Administração da Unidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>244.000</p></td></tr><tr><td><p>21 122</p></td><td><p>2105 2000 0001</p></td><td><p>Administração da Unidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>244.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>176</p></td><td><p>244.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>779.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>779.000</p></td></tr><tr><td><p>ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional</p></td></tr><tr><td><p>UNIDADE: 53210 - Agência Nacional de Águas - ANA</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2084</p></td><td><p>Recursos Hídricos</p></td><td><p>3.347.549</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>18 544</p></td><td><p>2084 20WI</p></td><td><p>Implementação da Política Nacional de Recursos Hídricos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.347.549</p></td></tr><tr><td><p>18 544</p></td><td><p>2084 20WI 0001</p></td><td><p>Implementação da Política Nacional de Recursos Hídricos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.347.549</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>183</p></td><td><p>3.347.549</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>3.347.549</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>3.347.549</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 22000 - Ministério da Agricultura, Pecuária e Abastecimento</p></td></tr><tr><td><p>UNIDADE: 22201 - Instituto Nacional de Colonização e Reforma Agrária - INCRA</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2034</p></td><td><p>Promoção da Igualdade Racial e Superação do Racismo</p></td><td><p>535.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>21 631</p></td><td><p>2034 210Z</p></td><td><p>Reconhecimento e Indenização de Territórios Quilombolas</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>535.000</p></td></tr><tr><td><p>21 631</p></td><td><p>2034 210Z 0001</p></td><td><p>Reconhecimento e Indenização de Territórios Quilombolas - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>535.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>176</p></td><td><p>535.000</p></td></tr><tr><td><p>2105</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>244.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>21 122</p></td><td><p>2105 2000</p></td><td><p>Administração da Unidade</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>244.000</p></td></tr><tr><td><p>21 122</p></td><td><p>2105 2000 0001</p></td><td><p>Administração da Unidade - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>244.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>176</p></td><td><p>244.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>779.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>779.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional</p></td></tr><tr><td><p>UNIDADE: 53210 - Agência Nacional de Águas - ANA</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2084</p></td><td><p>Recursos Hídricos</p></td><td><p>3.347.549</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>18 544</p></td><td><p>2084 20WI</p></td><td><p>Implementação da Política Nacional de Recursos Hídricos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.347.549</p></td></tr><tr><td><p>18 544</p></td><td><p>2084 20WI 0001</p></td><td><p>Implementação da Política Nacional de Recursos Hídricos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.347.549</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>183</p></td><td><p>3.347.549</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>3.347.549</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>3.347.549</p></td></tr></table>
+| ÓRGÃO: 22000 - Ministério da Agricultura, Pecuária e Abastecimento |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 22201 - Instituto Nacional de Colonização e Reforma Agrária - INCRA |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2034 | Promoção da Igualdade Racial e Superação do Racismo | 535.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 21 631 | 2034 210Z | Reconhecimento e Indenização de Territórios Quilombolas |  |  |  |  |  |  | 535.000 |
+| 21 631 | 2034 210Z 0001 | Reconhecimento e Indenização de Territórios Quilombolas - Nacional |  |  |  |  |  |  | 535.000 |
+|  |  |  | F | 5 | 2 | 90 | 0 | 176 | 535.000 |
+| 2105 | Programa de Gestão e Manutenção do Ministério da Agricultura, Pecuária e Abastecimento | 244.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 21 122 | 2105 2000 | Administração da Unidade |  |  |  |  |  |  | 244.000 |
+| 21 122 | 2105 2000 0001 | Administração da Unidade - Nacional |  |  |  |  |  |  | 244.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 176 | 244.000 |
+| TOTAL - FISCAL | 779.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 779.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 53210 - Agência Nacional de Águas - ANA |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2084 | Recursos Hídricos | 3.347.549 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 18 544 | 2084 20WI | Implementação da Política Nacional de Recursos Hídricos |  |  |  |  |  |  | 3.347.549 |
+| 18 544 | 2084 20WI 0001 | Implementação da Política Nacional de Recursos Hídricos - Nacional |  |  |  |  |  |  | 3.347.549 |
+|  |  |  | F | 4 | 1 | 90 | 0 | 183 | 3.347.549 |
+| TOTAL - FISCAL | 3.347.549 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 3.347.549 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 22000 - Ministério da Agricultura, Pecuária e Abastecimento |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 22201 - Instituto Nacional de Colonização e Reforma Agrária - INCRA |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2034 | Promoção da Igualdade Racial e Superação do Racismo | 535.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 21 631 | 2034 210Z | Reconhecimento e Indenização de Territórios Quilombolas |  |  |  |  |  |  | 535.000 |
+| 21 631 | 2034 210Z 0001 | Reconhecimento e Indenização de Territórios Quilombolas - Nacional |  |  |  |  |  |  | 535.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 176 | 535.000 |
+| 2105 | Programa de Gestão e Manutenção do Ministério da Agricultura, Pecuária e Abastecimento | 244.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 21 122 | 2105 2000 | Administração da Unidade |  |  |  |  |  |  | 244.000 |
+| 21 122 | 2105 2000 0001 | Administração da Unidade - Nacional |  |  |  |  |  |  | 244.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 176 | 244.000 |
+| TOTAL - FISCAL | 779.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 779.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 53000 - Ministério do Desenvolvimento Regional |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 53210 - Agência Nacional de Águas - ANA |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2084 | Recursos Hídricos | 3.347.549 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 18 544 | 2084 20WI | Implementação da Política Nacional de Recursos Hídricos |  |  |  |  |  |  | 3.347.549 |
+| 18 544 | 2084 20WI 0001 | Implementação da Política Nacional de Recursos Hídricos - Nacional |  |  |  |  |  |  | 3.347.549 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 183 | 3.347.549 |
+| TOTAL - FISCAL | 3.347.549 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 3.347.549 |  |  |  |  |  |  |  |  |

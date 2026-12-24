@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70057/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70057/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70057"
-sha256_texto: "d196584611323eeeece2e08b28f26047b2e07c63bd0ecabfbc15f3fbce4c9a0e"
+sha256_texto: "c29b20b0f52c36e26816e69c8cf131e9fad17bcbbddb1c8b59e2ba12347318bf"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/PPA nº 22, de 2 de dezembro de 2015
@@ -27,7 +27,14 @@ O INSPETOR CHEFE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM PONTA PORÃ/MS, no u
 
 Novo segmento
 
-<table>  		<colgroup>  			<col>  			<col>  		</colgroup>  		<colgroup>  			<col>  			<col>  		</colgroup>  		<tbody>  			<tr>  				<td>  					<p>Piloto</p>  				</td>  				<td>  					<p>Dados  					do Veículo</p>  				</td>  				<td>  					<p>Data  					do Evento</p>  				</td>  				<td>  					<p>Local  					do Evento</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>Agenor  					Blans Rodrigues</p>  				</td>  				<td>  					<p>Moto:  					KX 250F Cor verde</p>  				</td>  				<td>  					<p>05/12/2015  					e 06/12/2015</p>  				</td>  				<td>  					<p>Maracaju-MS</p>  				</td>  			</tr>  			<tr>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>Chassi:  					JKAKXMZC2FA025424</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>Moto:  					KX 250F Cor verde</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>Chassi:  					JKAKXMZC3FA026100</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>Moto:  					KX 450F</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  			</tr>  			<tr>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>Chassi:  					JKAKXGFCOEA024695</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  			</tr>  		</tbody>  	</table>
+| Piloto | Dados do Veículo | Data do Evento | Local do Evento |
+| --- | --- | --- | --- |
+| Agenor Blans Rodrigues | Moto: KX 250F Cor verde | 05/12/2015 e 06/12/2015 | Maracaju-MS |
+|  | Chassi: JKAKXMZC2FA025424 |  |  |
+|  | Moto: KX 250F Cor verde |  |  |
+|  | Chassi: JKAKXMZC3FA026100 |  |  |
+|  | Moto: KX 450F |  |  |
+|  | Chassi: JKAKXGFCOEA024695 |  |  |
 
 Art. 2~~º~~ - Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

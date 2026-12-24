@@ -43,4 +43,56 @@ Motivação: Considerando que os Respiradores para Particulados (N95, PFF2 ou eq
 
 A medida de fiscalização pode ser reconsiderada caso laudo emitido por Laboratório acreditado pelo Inmetro ateste eficiência de filtração em concordância com o padrão requerido para Respiradores para Particulados (N95, PFF2 ou equivalente).
 
-<table><tr></tr><tr><td><p></p></td><td><p>Fabricante</p></td><td><p>Modelo do Respirador</p></td><td><p>País de Fabricação</p></td></tr><tr><td><p></p></td><td><p>Allmed</p></td><td><p>KN95 Particulate Respirator LP220002</p></td><td><p>China</p></td></tr><tr><td><p></p></td><td><p>Bei Bei (Dong Shan) Protective Supplies Co., LTD</p></td><td><p>B707</p></td><td><p>China</p></td></tr><tr><td><p></p></td><td><p>Changsha JNEYL Medical Equipment Co., Ltd</p></td><td><p>JN-9501</p></td><td><p>China</p></td></tr><tr><td><p></p></td><td><p>Chengde Technology Co.</p></td><td><p>KN95 (PM 2.5) Protective Mask</p></td><td><p>China</p></td></tr><tr><td><p>China Nano Technology Co., Ltd</p></td><td><p>ZN6005 ZN8005</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Creative Concepts Manufacturing Ltd</p></td><td><p>02669, 02676, KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>CTT CO. Ltd.</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Dongguan Huagang Communication Technology C. Ltd</p></td><td><p>KN95-A; KN95-B</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Dongguan Leihuo Medical Device Co., LTD</p></td><td><p>CPFM-100, CPFM-101, LH-KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Dongguan Xianda Medical Equipment Co., Ltd</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Fujian Pageone Garment Co., Ltd</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Fujian Yongtai Sanlian Garment Co., Ltd.</p></td><td><p>N95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Guangzhou Aiyinmei Co., LTD</p></td><td><p>A&amp;F KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Guangdong Fei Fan MStar Technology Ltd.</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Guangzhou Improve Medical Instruments Co., LTD</p></td><td><p>PPDS N95 Respirator and Surgical Mask Model No. PPDS Ear Hook M</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Guangdong Nuokang Medical Technology Co., Ltd.</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Guangzhou Sunjoy Auto Supplies Co., LTD</p></td><td><p>Earhook folding type K1-K100 Headband folding type K1-K100</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Guangdong ZhiZhen Biological Medicine Co., LTD</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Henan Fengzhihuang Industrial Co., Ltd</p></td><td><p>HF/KN95-3</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Huizhou Huinuo Technology Co., LTD</p></td><td><p>HV-N White 9501A, HV-N White 9501B</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Huizhou Jiahe Cubic Technology Co., LTD</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Huizhou Lexuslance Technology Co. Ltd</p></td><td><p>LK-003</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Improve Medical (Hunan) Co. Ltd.</p></td><td><p>PPDS Strap Headband M PPDS Ear Hook M</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Jiangsu Weichuangli New Materials Co., Ltd.</p></td><td><p>WCL-0075</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Jiangsu Yimao Filter Media Co., Ltd</p></td><td><p>9570K</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Jiangxi Hornet Industrial Co. Ltd.</p></td><td><p>S-KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Jinhua Jiadaifu Medical Supplies Co. Ltd</p></td><td><p>KN95 FFP2</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Jinan Vhold Co., LTD</p></td><td><p>VH-95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Juntech (Jiaxing) Healthcare Materials Co. Ltd</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Lanshan Shendun Technology Co.</p></td><td><p>SD-KN95-01, SD-KN95-02, SD-KN95- C01, SDKN95-C02</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Panzhihua Gangcheng Group Yasheng Industrial Co., Ltd.</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Qingdao Orphila Medical Technology Co. LTD.</p></td><td><p>OM-KN95-FFP2</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Qingyuan Leite Technology Development Co.</p></td><td><p>GV-0095A, GVHKN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Raxwell Industrial Technology (Shanghai) Co., Ltd.</p></td><td><p>RX9501</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Shandong Daddy's Choice Health Science and Technology Co., Ltd</p></td><td><p>Purism KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Shandong Shengquan New Material Co., Ltd</p></td><td><p>SNN70370B (Willow leaf form valveless)</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Shanghai Yunqing Industrial Co.,Ltd.</p></td><td><p>YQD95 KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Shauguan Taijie Protection Technology Co. Ltd.</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Shenzhen Horb Technology Corp., Ltd</p></td><td><p>1.7.02.02.0001</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Shenzhen Missadola Technology Co., Ltd, dba 1AK Medical Supplies</p></td><td><p>2626-1 KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Tianjin Benmo Medical Equipment Co., Ltd.</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Weini Technology Development Co., Ltd</p></td><td><p>KN95 958, KN95 951</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Yiwu Henghao household products Co., Ltd</p></td><td><p>HH-KN95-001</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Yiwu Yifan Knitting Co. Ltd</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Zhangzhou Easepal Industrial Corp.</p></td><td><p>MASK-104</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Zhejiang Baiyi Intelligent Garment Co LTD</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Zhejiang Shengtai Baby Products Co Ltd</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Zhende Medical Co., LTD</p></td><td><p>N9501F</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Zhengzhou Ripe Medical Technology Co., LTD</p></td><td><p>Disposable Protective Mask KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>Zhengzhou Wanshenshan Healthcare PPE Co., Ltd.</p></td><td><p>KN95</p></td><td><p>China</p></td><td><p></p></td></tr><tr><td><p>ZhongKang protective equipment technology (Guangzhou) Co., Ltd</p></td><td><p>ZK601</p></td><td><p>China</p></td><td><p></p></td></tr></table>
+|  | Fabricante | Modelo do Respirador | País de Fabricação |
+| --- | --- | --- | --- |
+|  | Allmed | KN95 Particulate Respirator LP220002 | China |
+|  | Bei Bei (Dong Shan) Protective Supplies Co., LTD | B707 | China |
+|  | Changsha JNEYL Medical Equipment Co., Ltd | JN-9501 | China |
+|  | Chengde Technology Co. | KN95 (PM 2.5) Protective Mask | China |
+| China Nano Technology Co., Ltd | ZN6005 ZN8005 | China |  |
+| Creative Concepts Manufacturing Ltd | 02669, 02676, KN95 | China |  |
+| CTT CO. Ltd. | KN95 | China |  |
+| Dongguan Huagang Communication Technology C. Ltd | KN95-A; KN95-B | China |  |
+| Dongguan Leihuo Medical Device Co., LTD | CPFM-100, CPFM-101, LH-KN95 | China |  |
+| Dongguan Xianda Medical Equipment Co., Ltd | KN95 | China |  |
+| Fujian Pageone Garment Co., Ltd | KN95 | China |  |
+| Fujian Yongtai Sanlian Garment Co., Ltd. | N95 | China |  |
+| Guangzhou Aiyinmei Co., LTD | A&amp;F KN95 | China |  |
+| Guangdong Fei Fan MStar Technology Ltd. | KN95 | China |  |
+| Guangzhou Improve Medical Instruments Co., LTD | PPDS N95 Respirator and Surgical Mask Model No. PPDS Ear Hook M | China |  |
+| Guangdong Nuokang Medical Technology Co., Ltd. | KN95 | China |  |
+| Guangzhou Sunjoy Auto Supplies Co., LTD | Earhook folding type K1-K100 Headband folding type K1-K100 | China |  |
+| Guangdong ZhiZhen Biological Medicine Co., LTD | KN95 | China |  |
+| Henan Fengzhihuang Industrial Co., Ltd | HF/KN95-3 | China |  |
+| Huizhou Huinuo Technology Co., LTD | HV-N White 9501A, HV-N White 9501B | China |  |
+| Huizhou Jiahe Cubic Technology Co., LTD | KN95 | China |  |
+| Huizhou Lexuslance Technology Co. Ltd | LK-003 | China |  |
+| Improve Medical (Hunan) Co. Ltd. | PPDS Strap Headband M PPDS Ear Hook M | China |  |
+| Jiangsu Weichuangli New Materials Co., Ltd. | WCL-0075 | China |  |
+| Jiangsu Yimao Filter Media Co., Ltd | 9570K | China |  |
+| Jiangxi Hornet Industrial Co. Ltd. | S-KN95 | China |  |
+| Jinhua Jiadaifu Medical Supplies Co. Ltd | KN95 FFP2 | China |  |
+| Jinan Vhold Co., LTD | VH-95 | China |  |
+| Juntech (Jiaxing) Healthcare Materials Co. Ltd | KN95 | China |  |
+| Lanshan Shendun Technology Co. | SD-KN95-01, SD-KN95-02, SD-KN95- C01, SDKN95-C02 | China |  |
+| Panzhihua Gangcheng Group Yasheng Industrial Co., Ltd. | KN95 | China |  |
+| Qingdao Orphila Medical Technology Co. LTD. | OM-KN95-FFP2 | China |  |
+| Qingyuan Leite Technology Development Co. | GV-0095A, GVHKN95 | China |  |
+| Raxwell Industrial Technology (Shanghai) Co., Ltd. | RX9501 | China |  |
+| Shandong Daddy's Choice Health Science and Technology Co., Ltd | Purism KN95 | China |  |
+| Shandong Shengquan New Material Co., Ltd | SNN70370B (Willow leaf form valveless) | China |  |
+| Shanghai Yunqing Industrial Co.,Ltd. | YQD95 KN95 | China |  |
+| Shauguan Taijie Protection Technology Co. Ltd. | KN95 | China |  |
+| Shenzhen Horb Technology Corp., Ltd | 1.7.02.02.0001 | China |  |
+| Shenzhen Missadola Technology Co., Ltd, dba 1AK Medical Supplies | 2626-1 KN95 | China |  |
+| Tianjin Benmo Medical Equipment Co., Ltd. | KN95 | China |  |
+| Weini Technology Development Co., Ltd | KN95 958, KN95 951 | China |  |
+| Yiwu Henghao household products Co., Ltd | HH-KN95-001 | China |  |
+| Yiwu Yifan Knitting Co. Ltd | KN95 | China |  |
+| Zhangzhou Easepal Industrial Corp. | MASK-104 | China |  |
+| Zhejiang Baiyi Intelligent Garment Co LTD | KN95 | China |  |
+| Zhejiang Shengtai Baby Products Co Ltd | KN95 | China |  |
+| Zhende Medical Co., LTD | N9501F | China |  |
+| Zhengzhou Ripe Medical Technology Co., LTD | Disposable Protective Mask KN95 | China |  |
+| Zhengzhou Wanshenshan Healthcare PPE Co., Ltd. | KN95 | China |  |
+| ZhongKang protective equipment technology (Guangzhou) Co., Ltd | ZK601 | China |  |

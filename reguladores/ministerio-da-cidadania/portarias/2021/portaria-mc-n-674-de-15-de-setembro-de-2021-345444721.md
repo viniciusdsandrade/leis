@@ -51,4 +51,9 @@ JOÃO INÁCIO RIBEIRO ROMA NETO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>QTD DE MICRO-ÔNIBUS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>SP</em></p></td>      <td rowspan="1" colspan="1"><p><em>ANALÂNDIA</em></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>SP</em></p></td>      <td rowspan="1" colspan="1"><p><em>ITARIRI</em></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>SP</em></p></td>      <td rowspan="1" colspan="1"><p><em>MIRACATU</em></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>SP</em></p></td>      <td rowspan="1" colspan="1"><p><em>SANTA RITA D' OESTE</em></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | QTD DE MICRO-ÔNIBUS |
+| --- | --- | --- |
+| *SP* | *ANALÂNDIA* | 1 |
+| *SP* | *ITARIRI* | 1 |
+| *SP* | *MIRACATU* | 1 |
+| *SP* | *SANTA RITA D' OESTE* | 1 |

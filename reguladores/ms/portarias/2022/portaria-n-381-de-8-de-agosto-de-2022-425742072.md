@@ -39,15 +39,23 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 MG 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Gustavo Heleno de Albuquerque Temponi, oftalmologista, CRM 31555 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 MG 06
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 MG 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Paulo Phillipe do Valle Ricardo Moreira, oftalmologista, CRM 87711 - MG.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Gustavo Heleno de Albuquerque Temponi, oftalmologista, CRM 31555 - MG.
+
+Nº do SNT: 1 11 22 MG 07
+
+I - responsável técnico: Paulo Phillipe do Valle Ricardo Moreira, oftalmologista, CRM 87711 - MG.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 SP 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Diogenes Jose Cristovam Caldeira, oftalmologista, CRM 161912 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 SP 19
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 SP 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Natalia Lopes Amorim, oftalmologista, CRM 152938 - SP.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Diogenes Jose Cristovam Caldeira, oftalmologista, CRM 161912 - SP.
+
+Nº do SNT: 1 11 22 SP 20
+
+I - responsável técnico: Natalia Lopes Amorim, oftalmologista, CRM 152938 - SP.
 
 **Art. 2º** As autorizações concedidas por meio desta Portaria - às equipes de saúde especializadas - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

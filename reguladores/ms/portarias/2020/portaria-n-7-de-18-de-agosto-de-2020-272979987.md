@@ -29,7 +29,11 @@ Considerando o constante dos autos do processo nº 25000.106212/2020-82, resolve
 
 Centro Clínico Gaúcho - ANS nº 39.280-4
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>NOME</p></td><td rowspan="1" colspan="1"><p>CPF</p></td><td rowspan="1" colspan="1"><p>REGISTRO</p></td></tr><tr><td rowspan="1" colspan="1"><p>Francisco Antonio Santa Helena</p></td><td rowspan="1" colspan="1"><p>184.963.850-00</p></td><td rowspan="1" colspan="1"><p>CRM - RS 6492</p></td></tr><tr><td rowspan="1" colspan="1"><p>Gustavo Almeida Bielinski</p></td><td rowspan="1" colspan="1"><p>943.025.880-04</p></td><td rowspan="1" colspan="1"><p>CRM - RS 025901</p></td></tr><tr><td rowspan="1" colspan="1"><p>Mauro Medeiros Borges</p></td><td rowspan="1" colspan="1"><p>289.568.180-53</p></td><td rowspan="1" colspan="1"><p>CRM - RS 11124</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Francisco Antonio Santa Helena | 184.963.850-00 | CRM - RS 6492 |
+| Gustavo Almeida Bielinski | 943.025.880-04 | CRM - RS 025901 |
+| Mauro Medeiros Borges | 289.568.180-53 | CRM - RS 11124 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

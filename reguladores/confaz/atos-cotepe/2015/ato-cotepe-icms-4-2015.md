@@ -29,4 +29,33 @@ baixado_em: 2026-11-28
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p><strong>Produto</strong></p> </td> <td> <p><strong>Temperatura</strong></p> </td> <td> <p><strong>Gasolina A</strong></p> </td> <td> <p><strong>Óleo Diesel</strong></p> </td> </tr><tr><td> <p><strong>UF</strong></p> </td> <td> <p><strong>º C</strong></p> </td> <td> <p><strong>Fator</strong></p> </td> <td> <p><strong>Fator</strong></p> </td> </tr><tr><td> <p><strong>AC</strong></p> </td> <td> <p><strong>27,0</strong></p> </td> <td> <p>0,9923</p> </td> <td> <p>0,9943</p> </td> </tr><tr><td> <p><strong>AL</strong></p> </td> <td> <p><strong>27,5</strong></p> </td> <td> <p>0,9917</p> </td> <td> <p>0,9939</p> </td> </tr><tr><td> <p><strong>AM</strong></p> </td> <td> <p><strong>29,0</strong></p> </td> <td> <p>0,9901</p> </td> <td> <p>0,9927</p> </td> </tr><tr><td> <p><strong>AP</strong></p> </td> <td> <p><strong>28,0</strong></p> </td> <td> <p>0,9912</p> </td> <td> <p>0,9935</p> </td> </tr><tr><td> <p><strong>BA</strong></p> </td> <td> <p><strong>27,0</strong></p> </td> <td> <p>0,9923</p> </td> <td> <p>0,9943</p> </td> </tr><tr><td> <p><strong>CE</strong></p> </td> <td> <p><strong>29,0</strong></p> </td> <td> <p>0,9901</p> </td> <td> <p>0,9927</p> </td> </tr><tr><td> <p><strong>DF</strong></p> </td> <td> <p><strong>23,5</strong></p> </td> <td> <p>0,9962</p> </td> <td> <p>0,9971</p> </td> </tr><tr><td> <p><strong>ES</strong></p> </td> <td> <p><strong>25,5</strong></p> </td> <td> <p>0,9945</p> </td> <td> <p>0,9955</p> </td> </tr><tr><td> <p><strong>GO</strong></p> </td> <td> <p><strong>25,5</strong></p> </td> <td> <p>0,9940</p> </td> <td> <p>0,9955</p> </td> </tr><tr><td> <p><strong>MA</strong></p> </td> <td> <p><strong>29,5</strong></p> </td> <td> <p>0,9895</p> </td> <td> <p>0,9923</p> </td> </tr><tr><td> <p><strong>MG</strong></p> </td> <td> <p><strong>24,0</strong></p> </td> <td> <p>0,9956</p> </td> <td> <p>0,9967</p> </td> </tr><tr><td> <p><strong>MS</strong></p> </td> <td> <p><strong>25,5</strong></p> </td> <td> <p>0,9945</p> </td> <td> <p>0,9955</p> </td> </tr><tr><td> <p><strong>MT</strong></p> </td> <td> <p><strong>27,0</strong></p> </td> <td> <p>0,9923</p> </td> <td> <p>0,9943</p> </td> </tr><tr><td> <p><strong>PA</strong></p> </td> <td> <p><strong>29,0</strong></p> </td> <td> <p>0,9901</p> </td> <td> <p>0,9927</p> </td> </tr><tr><td> <p><strong>PB</strong></p> </td> <td> <p><strong>27,5</strong></p> </td> <td> <p>0,9917</p> </td> <td> <p>0,9939</p> </td> </tr><tr><td> <p><strong>PE</strong></p> </td> <td> <p><strong>27,5</strong></p> </td> <td> <p>0,9917</p> </td> <td> <p>0,9939</p> </td> </tr><tr><td> <p><strong>PI</strong></p> </td> <td> <p><strong>30,0</strong></p> </td> <td> <p>0,9890</p> </td> <td> <p>0,9918</p> </td> </tr><tr><td> <p><strong>PR</strong></p> </td> <td> <p><strong>22,0</strong></p> </td> <td> <p>0,9978</p> </td> <td> <p>0,9984</p> </td> </tr><tr><td> <p><strong>RJ</strong></p> </td> <td> <p><strong>24,0</strong></p> </td> <td> <p>0,9956</p> </td> <td> <p>0,9967</p> </td> </tr><tr><td> <p><strong>RN</strong></p> </td> <td> <p><strong>29,5</strong></p> </td> <td> <p>0,9895</p> </td> <td> <p>0,9923</p> </td> </tr><tr><td> <p><strong>RO</strong></p> </td> <td> <p><strong>27,5</strong></p> </td> <td> <p>0,9917</p> </td> <td> <p>0,9939</p> </td> </tr><tr><td> <p><strong>RR</strong></p> </td> <td> <p><strong>29,5</strong></p> </td> <td> <p>0,9895</p> </td> <td> <p>0,9923</p> </td> </tr><tr><td> <p><strong>RS</strong></p> </td> <td> <p><strong>20,0</strong></p> </td> <td> <p>1,0000</p> </td> <td> <p>1,0000</p> </td> </tr><tr><td> <p><strong>SC</strong></p> </td> <td> <p><strong>20,0</strong></p> </td> <td> <p>1,0000</p> </td> <td> <p>1,0000</p> </td> </tr><tr><td> <p><strong>SE</strong></p> </td> <td> <p><strong>27,5</strong></p> </td> <td> <p>0,9917</p> </td> <td> <p>0,9939</p> </td> </tr><tr><td> <p><strong>SP</strong></p> </td> <td> <p><strong>23,0</strong></p> </td> <td> <p>0,9967</p> </td> <td> <p>0,9976</p> </td> </tr><tr><td> <p><strong>TO</strong></p> </td> <td> <p><strong>28,5</strong></p> </td> <td> <p>0,9906</p> </td> <td> <p>0,9931</p> </td> </tr></tbody></table>
+| **Produto** | **Temperatura** | **Gasolina A** | **Óleo Diesel** |
+| --- | --- | --- | --- |
+| **UF** | **º C** | **Fator** | **Fator** |
+| **AC** | **27,0** | 0,9923 | 0,9943 |
+| **AL** | **27,5** | 0,9917 | 0,9939 |
+| **AM** | **29,0** | 0,9901 | 0,9927 |
+| **AP** | **28,0** | 0,9912 | 0,9935 |
+| **BA** | **27,0** | 0,9923 | 0,9943 |
+| **CE** | **29,0** | 0,9901 | 0,9927 |
+| **DF** | **23,5** | 0,9962 | 0,9971 |
+| **ES** | **25,5** | 0,9945 | 0,9955 |
+| **GO** | **25,5** | 0,9940 | 0,9955 |
+| **MA** | **29,5** | 0,9895 | 0,9923 |
+| **MG** | **24,0** | 0,9956 | 0,9967 |
+| **MS** | **25,5** | 0,9945 | 0,9955 |
+| **MT** | **27,0** | 0,9923 | 0,9943 |
+| **PA** | **29,0** | 0,9901 | 0,9927 |
+| **PB** | **27,5** | 0,9917 | 0,9939 |
+| **PE** | **27,5** | 0,9917 | 0,9939 |
+| **PI** | **30,0** | 0,9890 | 0,9918 |
+| **PR** | **22,0** | 0,9978 | 0,9984 |
+| **RJ** | **24,0** | 0,9956 | 0,9967 |
+| **RN** | **29,5** | 0,9895 | 0,9923 |
+| **RO** | **27,5** | 0,9917 | 0,9939 |
+| **RR** | **29,5** | 0,9895 | 0,9923 |
+| **RS** | **20,0** | 1,0000 | 1,0000 |
+| **SC** | **20,0** | 1,0000 | 1,0000 |
+| **SE** | **27,5** | 0,9917 | 0,9939 |
+| **SP** | **23,0** | 0,9967 | 0,9976 |
+| **TO** | **28,5** | 0,9906 | 0,9931 |

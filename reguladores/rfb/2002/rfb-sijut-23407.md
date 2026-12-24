@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/23407/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/23407/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "23407"
-sha256_texto: "67cd9f491e658234497ee80788a023de3ffaf826f7f0787aefd7bbff335fd943"
+sha256_texto: "5676dbf59f10c91ee9df83649a36b561e9b2571b3cd7b76d861a89838eb7a961"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 120, de 24 de maio de 2002
@@ -31,7 +31,18 @@ O MINISTRO DE ESTADO DA FAZENDA, no uso da atribuição que lhe confere o art. 8
 
 FUNDOS/PROGRAMAS DISTRIBUIÇÃO PERCENTUAL FUNDOS DE INVESTIMENTO 60,00 FINOR 30,88 FINAM 27,44 FUNRES 1,68 PROGRAMAS ESPECIAIS 40,00 PIN - FINOR 12,38 PIN - FINAM 11,10 PROTERRA - FINOR 8,42 PROTERRA - FINAM 8,10 TOTAL 100,00
 
-<table>   <tbody><tr>     <td>    <p>FUNDOS/PROGRAMAS DISTRIBUIÇÃO    PERCENTUAL </p>      </td>    <td><p> </p></td>       </tr>   <tr>    <td>    <p>FUNDOS DE INVESTIMENTO </p>       </td>    <td>    <p>60,00 </p>      </td>    </tr>   <tr>    <td>    <p>FINOR </p>       </td>    <td>    <p>30,88 </p>      </td>    </tr>   <tr>    <td>    <p>FINAM </p>       </td>    <td>    <p>27,44 </p>      </td>    </tr>   <tr>    <td>    <p>FUNRES </p>       </td>    <td>    <p>1,68 </p>      </td>    </tr>   <tr>    <td>    <p>PROGRAMAS ESPECIAIS </p>       </td>    <td>    <p>40,00 </p>      </td>    </tr>   <tr>    <td>    <p>PIN - FINOR </p>       </td>    <td>    <p>12,38 </p>      </td>    </tr>   <tr>    <td>    <p>PIN - FINAM </p>       </td>    <td>    <p>11,10 </p>      </td>    </tr>   <tr>    <td>    <p>PROTERRA - FINOR </p>       </td>    <td>    <p>8,42 </p>      </td>    </tr>   <tr>    <td>    <p>PROTERRA - FINAM </p>       </td>    <td>    <p>8,10 </p>      </td>    </tr>   <tr>    <td>    <p>TOTAL </p>       </td>    <td>    <p>100,00 </p>           </td>    </tr>  </tbody></table>
+| FUNDOS/PROGRAMAS DISTRIBUIÇÃO PERCENTUAL |  |
+| --- | --- |
+| FUNDOS DE INVESTIMENTO | 60,00 |
+| FINOR | 30,88 |
+| FINAM | 27,44 |
+| FUNRES | 1,68 |
+| PROGRAMAS ESPECIAIS | 40,00 |
+| PIN - FINOR | 12,38 |
+| PIN - FINAM | 11,10 |
+| PROTERRA - FINOR | 8,42 |
+| PROTERRA - FINAM | 8,10 |
+| TOTAL | 100,00 |
 
 **Art. 3º** Se o valor total repassado aos fundos e programas, relativo ao ano-calendário de 2002, resultar superior ao valor apurado com base nas opções constantes das declarações de rendimentos, o fundo beneficiado com o repasse deverá devolver o excedente ao Tesouro Nacional, no prazo de trinta dias do recebimento da fita magnética que contém o resultado do processamento das declarações.
 

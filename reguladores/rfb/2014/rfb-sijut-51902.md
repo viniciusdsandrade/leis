@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51902/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51902/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51902"
-sha256_texto: "f83231184e571b60e76730269653424ea98bfccc55e74661fbd7648408ac276b"
+sha256_texto: "d44cc66fc3bca62f532eb0c406b87d8a0d21efe0a7ab5d1f6ef585c91a891292"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 8, de 22 de abril de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.364.863/0001-00</p>    </td>    <td>    <p>02.332.508/0001-12</p>    </td>    <td>    <p>88.901.665/0001-17</p>    </td>    <td>    <p>89.733.729/0001-80</p>    </td>   </tr>   <tr>    <td>    <p>91.129.460/0001-70</p>    </td>    <td>    <p>93.805.638/0001-80</p>    </td>    <td>    <p>93.886.422/0001-97</p>    </td>    <td>    <p>94.401.551/0001-00</p>    </td>   </tr>  </table>
+| 01.364.863/0001-00 | 02.332.508/0001-12 | 88.901.665/0001-17 | 89.733.729/0001-80 |
+| --- | --- | --- | --- |
+| 91.129.460/0001-70 | 93.805.638/0001-80 | 93.886.422/0001-97 | 94.401.551/0001-00 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70690/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70690/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70690"
-sha256_texto: "01c9bc31e749edbaba1d6d3e1ca7dc2cfa5670d47ce31d691939ba9df95f3856"
+sha256_texto: "9ecfef2dff09b7cc9ab4f71443b81d66376ac92d3b28d9507f7343a4d2740100"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 10, de 28 de dezembro de 2015
@@ -27,7 +27,9 @@ O Chefe do Serviço de Controle e Acompanhamento Tributário da Delegacia da Rec
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VILLA  			PLASTIC COMERCIO ATACADISTA DE EMBALAGENS EIRELI - EPP     			  			</p>  		</td>  		<td>  			<p>20.155.795/0001-14  			  			</p>  		</td>  		<td>  			<p>13896.721388/2015-85</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo |
+| --- | --- | --- |
+| VILLA PLASTIC COMERCIO ATACADISTA DE EMBALAGENS EIRELI - EPP | 20.155.795/0001-14 | 13896.721388/2015-85 |
 
 **Art. 2º** A baixa cadastral tem efeitos a partir de 29/04/2014.
 

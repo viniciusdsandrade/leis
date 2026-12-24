@@ -29,7 +29,11 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: ESPÍRITO SANTO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>ES</p> </td> <td> <p>04.033.930/0002-83</p> </td> <td> <p>082.647.51-8</p> </td> <td> <p>ONGC CAMPOS LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: ESPÍRITO SANTO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>3</td><td>ES</td><td>04.033.930/0002-83</td><td>082.647.51-8</td><td>ONGC CAMPOS LTDA</td></tr>
+</table>
 
 ”.
 

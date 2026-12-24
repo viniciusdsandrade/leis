@@ -33,7 +33,9 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA DE INFRAESTRUTURA DE TRANSPORTE E DA MOBILIDADE URBANA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa/Área de aplicação</p></td>      <td rowspan="1" colspan="1"><p>Metas físicas**</p></td>      <td rowspan="1" colspan="1"><p>Empregos Gerados</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Transporte*</p></td>      <td rowspan="1" colspan="1"><p>2.929.500</p></td>      <td rowspan="1" colspan="1"><p>57.750</p></td>      <td rowspan="1" colspan="1"><p>2.500.000</p></td>     </tr>    </tbody>   </table>
+| Programa/Área de aplicação | Metas físicas\*\* | Empregos Gerados | Valor (R$ 1.000,00) |
+| --- | --- | --- | --- |
+| Pró-Transporte\* | 2.929.500 | 57.750 | 2.500.000 |
 
 \* Mutuários Público e Privado
 
@@ -51,7 +53,14 @@ DISTRIBUIÇÃO DE RECURSOS POR REGIÃO
 
 PROGRAMA DE INFRAESTRUTURA DE TRANSPORTE E DA MOBILIDADE URBANA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO GEOGRÁFICA</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE</p></td>      <td rowspan="1" colspan="1"><p>384.346</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE</p></td>      <td rowspan="1" colspan="1"><p>251.551</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>1.458.200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUL</p></td>      <td rowspan="1" colspan="1"><p>251.934</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CENTRO-OESTE</p></td>      <td rowspan="1" colspan="1"><p>153.969</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRASIL</p></td>      <td rowspan="1" colspan="1"><p>2.500.000</p></td>     </tr>    </tbody>   </table>
+| REGIÃO GEOGRÁFICA | VALOR (R$ 1.000,00) |
+| --- | --- |
+| NORTE | 384.346 |
+| NORDESTE | 251.551 |
+| SUDESTE | 1.458.200 |
+| SUL | 251.934 |
+| CENTRO-OESTE | 153.969 |
+| BRASIL | 2.500.000 |
 
 " (NR)
 
@@ -73,7 +82,14 @@ DISTRIBUIÇÃO ORÇAMENTO OPERACIONAL
 
 1.1 Por Regiões Geográficas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Geográfica</p></td>      <td rowspan="1" colspan="1"><p>Orçamento Oneroso*</p></td>      <td rowspan="1" colspan="1"><p>Pró-Moradia</p></td>      <td rowspan="1" colspan="1"><p>Descontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Norte</p></td>      <td rowspan="1" colspan="1"><p>3.854.977</p></td>      <td rowspan="1" colspan="1"><p>528.408</p></td>      <td rowspan="1" colspan="1"><p>458.511</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nordeste</p></td>      <td rowspan="1" colspan="1"><p>23.225.519</p></td>      <td rowspan="1" colspan="1"><p>395.511</p></td>      <td rowspan="1" colspan="1"><p>4.866.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sudeste</p></td>      <td rowspan="1" colspan="1"><p>65.169.504</p></td>      <td rowspan="1" colspan="1"><p>153.427</p></td>      <td rowspan="1" colspan="1"><p>3.607.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sul</p></td>      <td rowspan="1" colspan="1"><p>23.900.000</p></td>      <td rowspan="1" colspan="1"><p>129.141</p></td>      <td rowspan="1" colspan="1"><p>1.442.489</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro-Oeste</p></td>      <td rowspan="1" colspan="1"><p>15.000.000</p></td>      <td rowspan="1" colspan="1"><p>93.513</p></td>      <td rowspan="1" colspan="1"><p>1.626.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>131.150.000</p></td>      <td rowspan="1" colspan="1"><p>1.300.000</p></td>      <td rowspan="1" colspan="1"><p>12.000.000</p></td>     </tr>    </tbody>   </table>
+| Região Geográfica | Orçamento Oneroso\* | Pró-Moradia | Descontos |
+| --- | --- | --- | --- |
+| Norte | 3.854.977 | 528.408 | 458.511 |
+| Nordeste | 23.225.519 | 395.511 | 4.866.000 |
+| Sudeste | 65.169.504 | 153.427 | 3.607.000 |
+| Sul | 23.900.000 | 129.141 | 1.442.489 |
+| Centro-Oeste | 15.000.000 | 93.513 | 1.626.000 |
+| TOTAL | 131.150.000 | 1.300.000 | 12.000.000 |
 
 \*Programas: Apoio à Produção de Habitações, Carta de Crédito Individual, Carta de Crédito Associativo e Pró-Cotista.
 
@@ -85,7 +101,14 @@ DISTRIBUIÇÃO ORÇAMENTO OPERACIONAL
 
 1.2. Por programas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="1"><p>Orçamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apoio à Produção de Habitações</p></td>      <td rowspan="1" colspan="1"><p>72.800.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de Crédito Individual</p></td>      <td rowspan="1" colspan="1"><p>52.800.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de Crédito Associativo</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Cotista</p></td>      <td rowspan="1" colspan="1"><p>5.500.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Moradia</p></td>      <td rowspan="1" colspan="1"><p>1.300.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>132.450.000</p></td>     </tr>    </tbody>   </table>
+| Programa | Orçamento |
+| --- | --- |
+| Apoio à Produção de Habitações | 72.800.000 |
+| Carta de Crédito Individual | 52.800.000 |
+| Carta de Crédito Associativo | 50.000 |
+| Pró-Cotista | 5.500.000 |
+| Pró-Moradia | 1.300.000 |
+| TOTAL | 132.450.000 |
 
 "(NR)
 
@@ -97,7 +120,9 @@ Unidades Habitacionais - UH produzidas/Famílias Atendidas e Postos de Emprego g
 
 (quantidade)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UH produzidas/Famílias atendidas</p></td>      <td rowspan="1" colspan="1"><p>651.676</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Postos de emprego gerados</p></td>      <td rowspan="1" colspan="1"><p>3.037.650</p></td>     </tr>    </tbody>   </table>
+| UH produzidas/Famílias atendidas | 651.676 |
+| --- | --- |
+| Postos de emprego gerados | 3.037.650 |
 
 ......................................................................
 
@@ -119,7 +144,11 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA DE DESENVOLVIMENTO URBANO - PRÓ-CIDADES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa/Área de aplicação</p></td>      <td rowspan="1" colspan="1"><p>Metas físicas**</p></td>      <td rowspan="1" colspan="1"><p>Empregos Gerados</p></td>      <td rowspan="1" colspan="1"><p>Valores (Em R$1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Cidades - Setor Público</p></td>      <td rowspan="1" colspan="1"><p>820.260</p></td>      <td rowspan="1" colspan="1"><p>16.170</p></td>      <td rowspan="1" colspan="1"><p>700.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Cidades - Setor Privado</p></td>      <td rowspan="1" colspan="1"><p>351.540</p></td>      <td rowspan="1" colspan="1"><p>6.930</p></td>      <td rowspan="1" colspan="1"><p>300.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL - Pró-Cidades</p></td>      <td rowspan="1" colspan="1"><p>1.171.800</p></td>      <td rowspan="1" colspan="1"><p>23.100</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>     </tr>    </tbody>   </table>
+| Programa/Área de aplicação | Metas físicas\*\* | Empregos Gerados | Valores (Em R$1.000,00) |
+| --- | --- | --- | --- |
+| Pró-Cidades - Setor Público | 820.260 | 16.170 | 700.000 |
+| Pró-Cidades - Setor Privado | 351.540 | 6.930 | 300.000 |
+| TOTAL - Pró-Cidades | 1.171.800 | 23.100 | 1.000.000 |
 
 \*\*Metas Físicas: Unidade de medida - Habitantes beneficiados
 
@@ -135,7 +164,14 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA DE DESENVOLVIMENTO URBANO - PRÓ-CIDADES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO GEOGRÁFICA</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE</p></td>      <td rowspan="1" colspan="1"><p>140.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE</p></td>      <td rowspan="1" colspan="1"><p>240.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>350.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUL</p></td>      <td rowspan="1" colspan="1"><p>150.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CENTRO-OESTE</p></td>      <td rowspan="1" colspan="1"><p>120.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRASIL</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>     </tr>    </tbody>   </table>
+| REGIÃO GEOGRÁFICA | VALOR (R$ 1.000,00) |
+| --- | --- |
+| NORTE | 140.000 |
+| NORDESTE | 240.000 |
+| SUDESTE | 350.000 |
+| SUL | 150.000 |
+| CENTRO-OESTE | 120.000 |
+| BRASIL | 1.000.000 |
 
 " (NR)
 
@@ -153,7 +189,9 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA SANEAMENTO PARA TODOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa/ Área de Aplicação</p></td>      <td rowspan="1" colspan="1"><p>Metas Físicas**</p></td>      <td rowspan="1" colspan="1"><p>Empregos Gerados</p></td>      <td rowspan="1" colspan="1"><p>Valores (Em R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saneamento para Todos*</p></td>      <td rowspan="1" colspan="1"><p>4.277.070</p></td>      <td rowspan="1" colspan="1"><p>84.315</p></td>      <td rowspan="1" colspan="1"><p>3.650.000,00</p></td>     </tr>    </tbody>   </table>
+| Programa/ Área de Aplicação | Metas Físicas\*\* | Empregos Gerados | Valores (Em R$ 1.000,00) |
+| --- | --- | --- | --- |
+| Saneamento para Todos\* | 4.277.070 | 84.315 | 3.650.000,00 |
 
 \* Mutuários Público e Privado
 
@@ -171,7 +209,14 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA SANEAMENTO PARA TODOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO GEOGRÁFICA</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE</p></td>      <td rowspan="1" colspan="1"><p>39.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>3.215.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUL</p></td>      <td rowspan="1" colspan="1"><p>318.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CENTRO-OESTE</p></td>      <td rowspan="1" colspan="1"><p>78.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRASIL</p></td>      <td rowspan="1" colspan="1"><p>3.650.000</p></td>     </tr>    </tbody>   </table>
+| REGIÃO GEOGRÁFICA | VALOR (R$ 1.000,00) |
+| --- | --- |
+| NORTE | 39.000 |
+| NORDESTE | 0 |
+| SUDESTE | 3.215.000 |
+| SUL | 318.000 |
+| CENTRO-OESTE | 78.000 |
+| BRASIL | 3.650.000 |
 
 " (NR)
 

@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO</p><p>R$ ANO</p></td></tr><tr><td><p>330185</p></td><td><p>RJ</p></td><td><p>GUAPIMIRIM</p></td><td><p>7933711</p></td><td><p>MUNICIPAL</p></td><td><p>9479</p></td><td><p>USB</p></td><td><p>82.50 -j24</p><p>UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>157.500,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO<br>R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330185 | RJ | GUAPIMIRIM | 7933711 | MUNICIPAL | 9479 | USB | 82.50 -j24<br>UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 157.500,00 |

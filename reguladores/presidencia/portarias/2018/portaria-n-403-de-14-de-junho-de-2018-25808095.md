@@ -31,4 +31,6 @@ JOSÉ RICARDO RAMOS ROSENO
 
 (Safra 2016/2017)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Novo Triunfo</p> 			</td> 			<td> 			<p>2923050</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| BA | Novo Triunfo | 2923050 |

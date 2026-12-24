@@ -29,7 +29,8 @@ P R O T O C O L O
 
 “ANEXO ÚNICO
 
-<table><tr><td>      <p>               38        </p><p></p>                  </td>     <td>      <p>               4818.10.00        </p><p></p>                  </td>     <td>      <p>               Papel    higiênico - folha dupla e tripla        </p><p></p>                  </td>    </tr></table>
+| 38 | 4818.10.00 | Papel higiênico - folha dupla e tripla |
+| --- | --- | --- |
 
 “
 

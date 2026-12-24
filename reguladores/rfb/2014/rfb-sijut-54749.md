@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54749/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54749/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54749"
-sha256_texto: "0650eaa65988ccb97e3a2e90c1f472b2f78ece5ec262894666dee3e9b98ac28d"
+sha256_texto: "7b0f74943cc65333efd689f617d072ca7cfb7d0ef0fd153b6d3b777606a3aeaf"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 15, de 1º de agosto de 2014
@@ -25,15 +25,21 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 1\. CANCELAR, a pedido, conforme Processo nº 11050.721413/2014-66, o registro de Despachante Aduaneiro de:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10D.01.969</p>  		</td>  		<td>  			<p>Alex  			Sander Carré Chagas</p>  		</td>  		<td>  			<p>648.622.590-49</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10D.01.969 | Alex Sander Carré Chagas | 648.622.590-49 |
 
 2\. INCLUIR no Registro de Despachantes Aduaneiros a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Levi  			Presa Furtado</p>  		</td>  		<td>  			<p>963.110.020-00</p>  		</td>  		<td>  			<p>11050.721513/2014-92</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| Levi Presa Furtado | 963.110.020-00 | 11050.721513/2014-92 |
 
 3\. CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, da seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10A.01.727</p>  		</td>  		<td>  			<p>Levi  			Presa Furtado</p>  		</td>  		<td>  			<p>963.110.020-00</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.01.727 | Levi Presa Furtado | 963.110.020-00 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54492/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54492/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54492"
-sha256_texto: "14fb51bed52ebd943e71e4655a1a240c95653c67e957b6b578371f39d0d8857c"
+sha256_texto: "e13526c53f03d7f30983d2618e490560849f2948e16079de52cc5615cdf43ece"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 37, de 24 de julho de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão das empresas abaixo relacionadas, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.437.645/0001-96</p>  		</td>  		<td>  			<p>DUTRA  			BASTOS ALIMENTOS LTDA</p>  		</td>  		<td>  			<p>10580.002680/2008-31</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>41.974.486/0001-46</p>  		</td>  		<td>  			<p>L  			N COMÉRCIO ATACADISTA DE CEREAIS E RERESENTAÇÃO  			LTDA</p>  		</td>  		<td>  			<p>10580.002681/2008-86</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 00.437.645/0001-96 | DUTRA BASTOS ALIMENTOS LTDA | 10580.002680/2008-31 |
+| 41.974.486/0001-46 | L N COMÉRCIO ATACADISTA DE CEREAIS E RERESENTAÇÃO LTDA | 10580.002681/2008-86 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

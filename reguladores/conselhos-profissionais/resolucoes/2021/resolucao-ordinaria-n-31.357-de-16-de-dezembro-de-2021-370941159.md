@@ -27,7 +27,12 @@ PROPOSTA ORÇAMENTÁRIA - EXERCÍCIO DE 2022
 
 CONSELHO: Conselho Federal de Química
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Discriminação</strong></p></td>      <td rowspan="1" colspan="1"><p>Receita</p></td>      <td rowspan="1" colspan="1"><p>Despesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 74.926.611,71</p></td>      <td rowspan="1" colspan="1"><p>R$ 88.372.323,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.545.038,89</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.600.795,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESERVA DE CONTINGÊNCIA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 1.498.532,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$<strong>95.471.650,60</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$</strong><strong>95.471.650,60</strong></p></td>     </tr>    </tbody>   </table>
+| **Discriminação** | Receita | Despesa |
+| --- | --- | --- |
+| CORRENTE | R$ 74.926.611,71 | R$ 88.372.323,37 |
+| CAPITAL | R$ 20.545.038,89 | R$ 5.600.795,00 |
+| RESERVA DE CONTINGÊNCIA |  | R$ 1.498.532,23 |
+| TOTAL | R$**95.471.650,60** | **R$95.471.650,60** |
 
 **Art. 2º** Esta resolução entra em vigor na data de sua publicação.
 

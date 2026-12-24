@@ -25,7 +25,18 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 **Art. 1º** Os itens 3 a 9 ficam acrescidos no campo referente ao Estado do Rio de Janeiro do Anexo Único do Ato COTEPE/ICMS nº 25, de 07 de junho de 2021, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>03.571.723/0003-09</p></td>      <td rowspan="1" colspan="1"><p>78.776.587</p></td>      <td rowspan="1" colspan="1"><p>PETROGAL BRASIL S.A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>03.571.723/0008-05</p></td>      <td rowspan="1" colspan="1"><p>79.588.326</p></td>      <td rowspan="1" colspan="1"><p>PETROGAL BRASIL S.A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>03.571.723/0009-96</p></td>      <td rowspan="1" colspan="1"><p>79.943.410</p></td>      <td rowspan="1" colspan="1"><p>PETROGAL BRASIL S.A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>03.571.723/0011-00</p></td>      <td rowspan="1" colspan="1"><p>86.985.110</p></td>      <td rowspan="1" colspan="1"><p>PETROGAL BRASIL S.A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>03.571.723/0012-91</p></td>      <td rowspan="1" colspan="1"><p>87.110.273</p></td>      <td rowspan="1" colspan="1"><p>PETROGAL BRASIL S.A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>03.571.723/0013-72</p></td>      <td rowspan="1" colspan="1"><p>87.182.401</p></td>      <td rowspan="1" colspan="1"><p>PETROGAL BRASIL S.A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>00.150.046/0001-97</p></td>      <td rowspan="1" colspan="1"><p>85.894.404</p></td>      <td rowspan="1" colspan="1"><p>Shell Energy do Brasil Gás Ltda</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>3</td><td>RJ</td><td>03.571.723/0003-09</td><td>78.776.587</td><td>PETROGAL BRASIL S.A</td></tr>
+<tr><td>4</td><td>RJ</td><td>03.571.723/0008-05</td><td>79.588.326</td><td>PETROGAL BRASIL S.A</td></tr>
+<tr><td>5</td><td>RJ</td><td>03.571.723/0009-96</td><td>79.943.410</td><td>PETROGAL BRASIL S.A</td></tr>
+<tr><td>6</td><td>RJ</td><td>03.571.723/0011-00</td><td>86.985.110</td><td>PETROGAL BRASIL S.A</td></tr>
+<tr><td>7</td><td>RJ</td><td>03.571.723/0012-91</td><td>87.110.273</td><td>PETROGAL BRASIL S.A</td></tr>
+<tr><td>8</td><td>RJ</td><td>03.571.723/0013-72</td><td>87.182.401</td><td>PETROGAL BRASIL S.A</td></tr>
+<tr><td>9</td><td>RJ</td><td>00.150.046/0001-97</td><td>85.894.404</td><td>Shell Energy do Brasil Gás Ltda</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

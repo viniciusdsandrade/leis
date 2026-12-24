@@ -45,12 +45,44 @@ Substituta
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Unidade Federada: BAHIA</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>BA</p></td><td><p>33.000.167/0236-67</p></td><td><p>002.604.576</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>2</p></td><td><p>BA</p></td><td><p>33.000.167/0237-48</p></td><td><p>014.699.614</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>3</p></td><td><p>BA</p></td><td><p>33.000.167/1122-52</p></td><td><p>000.950.123</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>4</p></td><td><p>BA</p></td><td><p>33.000.167/0143-23</p></td><td><p>009.073.803</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>5</p></td><td><p>BA</p></td><td><p>33.000.167/0024-06</p></td><td><p>065.636.403</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>6</p></td><td><p>BA</p></td><td><p>33.000.167/0230-71</p></td><td><p>010.578.478</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr></table>
+| Unidade Federada: BAHIA |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | BA | 33.000.167/0236-67 | 002.604.576 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 2 | BA | 33.000.167/0237-48 | 014.699.614 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 3 | BA | 33.000.167/1122-52 | 000.950.123 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 4 | BA | 33.000.167/0143-23 | 009.073.803 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 5 | BA | 33.000.167/0024-06 | 065.636.403 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 6 | BA | 33.000.167/0230-71 | 010.578.478 | PETROLEO BRASILEIRO S/A - PETROBRAS |
 
-<table><tr></tr><tr><td><p>Unidade Federada: ESPÍRITO SANTO</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>ES</p></td><td><p>33.000.167/0004-54</p></td><td><p>082.119.36-8</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>2</p></td><td><p>ES</p></td><td><p>33.000.167/0118-12</p></td><td><p>082.472.93-9</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>3</p></td><td><p>ES</p></td><td><p>33.000.167/0114-99</p></td><td><p>082.480.67-2</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>4</p></td><td><p>ES</p></td><td><p>06.248.349/0004-76</p></td><td><p>082.509.85-9</p></td><td><p>Transportadora Associada de Gás S.A - TAG</p></td></tr><tr><td><p>5</p></td><td><p>ES</p></td><td><p>06.248.349/0031-49</p></td><td><p>082.843.33-3</p></td><td><p>Transportadora Associada de Gás S.A - TAG</p></td></tr></table>
+| Unidade Federada: ESPÍRITO SANTO |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | ES | 33.000.167/0004-54 | 082.119.36-8 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 2 | ES | 33.000.167/0118-12 | 082.472.93-9 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 3 | ES | 33.000.167/0114-99 | 082.480.67-2 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 4 | ES | 06.248.349/0004-76 | 082.509.85-9 | Transportadora Associada de Gás S.A - TAG |
+| 5 | ES | 06.248.349/0031-49 | 082.843.33-3 | Transportadora Associada de Gás S.A - TAG |
 
-<table><tr></tr><tr><td><p>Unidade Federada: MATO GROSSO DO SUL</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>MS</p></td><td><p>33.000.167/1128-48</p></td><td><p>28.299.877-2</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>2</p></td><td><p>MS</p></td><td><p>01.891.441/0004-36</p></td><td><p>28.308.770-6</p></td><td><p>TRANSPORTADORA BRASILEIRA GASODUTO BOLÍVIA-BRASIL S/A</p></td></tr></table>
+| Unidade Federada: MATO GROSSO DO SUL |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | MS | 33.000.167/1128-48 | 28.299.877-2 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 2 | MS | 01.891.441/0004-36 | 28.308.770-6 | TRANSPORTADORA BRASILEIRA GASODUTO BOLÍVIA-BRASIL S/A |
 
-<table><tr></tr><tr><td><p>Unidade Federada: RIO DE JANEIRO</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>RJ</p></td><td><p>06.248.349/0002-04</p></td><td><p>78.410.124</p></td><td><p>Transportadora Associada de Gás SA - TAG</p></td></tr></table>
+| Unidade Federada: RIO DE JANEIRO |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | RJ | 06.248.349/0002-04 | 78.410.124 | Transportadora Associada de Gás SA - TAG |
 
-<table><tr></tr><tr><td><p>Unidade Federada: SÃO PAULO</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>SP</p></td><td><p>01.891.441/0022-18</p></td><td><p>513.051.740.117</p></td><td><p>TBG - TRANSPORTADORA BRASILEIRA GASODUTO BOLÍVIA BRASIL S/A</p></td></tr><tr><td><p>2</p></td><td><p>SP</p></td><td><p>33.000.167/0643-47</p></td><td><p>513.000.018.111</p></td><td><p>PETROLEO BRASILEIRO S/A PETROBRAS</p></td></tr><tr><td><p>3</p></td><td><p>SP</p></td><td><p>33.000.167/0852-63</p></td><td><p>442.015.107.111</p></td><td><p>PETROLEO BRASILEIRO S/A PETROBRAS</p></td></tr><tr><td><p>4</p></td><td><p>SP</p></td><td><p>33.000.167/0026-60</p></td><td><p>116.853.090.116</p></td><td><p>PETROLEO BRASILEIRO S/A PETROBRAS</p></td></tr><tr><td><p>5</p></td><td><p>SP</p></td><td><p>33.000.167/0116-50</p></td><td><p>283.116.731.111</p></td><td><p>PETROLEO BRASILEIRO S/A PETROBRAS</p></td></tr><tr><td><p>6</p></td><td><p>SP</p></td><td><p>33.000.167/0822-48</p></td><td><p>645.032.876.116</p></td><td><p>PETROLEO BRASILEIRO S/A PETROBRAS</p></td></tr><tr><td><p>7</p></td><td><p>SP</p></td><td><p>33.000.167/0121-18</p></td><td><p>254.131.407.110</p></td><td><p>PETROLEO BRASILEIRO S/A PETROBRAS</p></td></tr><tr><td><p>8</p></td><td><p>SP</p></td><td><p>33.000.167/0147-57</p></td><td><p>283.001.526.117</p></td><td><p>PETROLEO BRASILEIRO S/A PETROBRAS</p></td></tr></table>
+| Unidade Federada: SÃO PAULO |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | SP | 01.891.441/0022-18 | 513.051.740.117 | TBG - TRANSPORTADORA BRASILEIRA GASODUTO BOLÍVIA BRASIL S/A |
+| 2 | SP | 33.000.167/0643-47 | 513.000.018.111 | PETROLEO BRASILEIRO S/A PETROBRAS |
+| 3 | SP | 33.000.167/0852-63 | 442.015.107.111 | PETROLEO BRASILEIRO S/A PETROBRAS |
+| 4 | SP | 33.000.167/0026-60 | 116.853.090.116 | PETROLEO BRASILEIRO S/A PETROBRAS |
+| 5 | SP | 33.000.167/0116-50 | 283.116.731.111 | PETROLEO BRASILEIRO S/A PETROBRAS |
+| 6 | SP | 33.000.167/0822-48 | 645.032.876.116 | PETROLEO BRASILEIRO S/A PETROBRAS |
+| 7 | SP | 33.000.167/0121-18 | 254.131.407.110 | PETROLEO BRASILEIRO S/A PETROBRAS |
+| 8 | SP | 33.000.167/0147-57 | 283.001.526.117 | PETROLEO BRASILEIRO S/A PETROBRAS |

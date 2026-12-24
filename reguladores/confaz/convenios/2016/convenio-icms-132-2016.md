@@ -31,7 +31,9 @@ I - os itens 61 e 62 do Anexo II:
 
 “
 
-<table><tbody><tr><td> <p>61.0</p> </td> <td> <p>01.061.00</p> </td> <td> <p>8527.21.00</p> </td> <td> <p>Aparelhos receptores de radiodifusão que só funcionem com fonte externa de energia combinados com um aparelho de gravação ou de reprodução de som, do tipo utilizado em veículos automóveis</p> </td> </tr><tr><td> <p>62.0</p> </td> <td> <p>01.062.00</p> </td> <td> <p>8527.29.00</p> </td> <td> <p>Outros aparelhos receptores de radiodifusão que só funcionem com fonte externa de energia, do tipo utilizado em veículos automóveis</p> </td> </tr></tbody></table>
+| 61.0 | 01.061.00 | 8527.21.00 | Aparelhos receptores de radiodifusão que só funcionem com fonte externa de energia combinados com um aparelho de gravação ou de reprodução de som, do tipo utilizado em veículos automóveis |
+| --- | --- | --- | --- |
+| 62.0 | 01.062.00 | 8527.29.00 | Outros aparelhos receptores de radiodifusão que só funcionem com fonte externa de energia, do tipo utilizado em veículos automóveis |
 
 ”;
 
@@ -39,7 +41,9 @@ II - os itens 13 e 19 do Anexo IX:
 
 “
 
-<table><tbody><tr><td> <p>13.0</p> </td> <td> <p>08.013.00</p> </td> <td> <p>8207</p> </td> <td> <p>Outras ferramentas intercambiáveis para ferramentas manuais, mesmo mecânicas, ou para máquinas-ferramentas (por exemplo, de embutir, estampar, puncionar, furar, tornear, aparafusar), incluídas as fieiras de estiragem ou de extrusão, para metais, e as ferramentas de perfuração ou de sondagem, exceto forma ou gabarito de produtos em epoxy e as classificadas no CEST 08.012.00</p> </td> </tr><tr><td> <p>19.0</p> </td> <td> <p>08.019.00</p> </td> <td> <p>8467</p> </td> <td> <p>Ferramentas pneumáticas, hidráulicas ou com motor (elétrico ou não elétrico) incorporado, de uso manual, exceto o descrito no CEST 08.019.01</p> </td> </tr></tbody></table>
+| 13.0 | 08.013.00 | 8207 | Outras ferramentas intercambiáveis para ferramentas manuais, mesmo mecânicas, ou para máquinas-ferramentas (por exemplo, de embutir, estampar, puncionar, furar, tornear, aparafusar), incluídas as fieiras de estiragem ou de extrusão, para metais, e as ferramentas de perfuração ou de sondagem, exceto forma ou gabarito de produtos em epoxy e as classificadas no CEST 08.012.00 |
+| --- | --- | --- | --- |
+| 19.0 | 08.019.00 | 8467 | Ferramentas pneumáticas, hidráulicas ou com motor (elétrico ou não elétrico) incorporado, de uso manual, exceto o descrito no CEST 08.019.01 |
 
 ”;
 
@@ -47,7 +51,10 @@ III - o item 53.2 e 107 do Anexo XVIII:
 
 “
 
-<table><tbody><tr><td> <p>53.2</p> </td> <td> <p>17.053.02</p> </td> <td> <p>1905.31.00</p> </td> <td> <p>Biscoitos e bolachas derivados de farinha de trigo dos tipos "cream cracker" e "água e sal" de consumo popular </p> </td> </tr><tr><td> <p>54.2</p> </td> <td> <p>17.054.02</p> </td> <td> <p>1905.31.00</p> </td> <td> <p>Biscoitos e bolachas não derivados de farinha de trigo dos tipos "cream cracker" e "água e sal" de consumo popular</p> </td> </tr><tr><td> <p>107.0</p> </td> <td> <p>17.107.00</p> </td> <td> <p>2101.1</p> </td> <td> <p>Extratos, essências e concentrados de café e preparações à base destes extratos, essências ou concentrados ou à base de café, em embalagens de conteúdo inferior ou igual a 500 g, exceto as preparações indicadas no CEST 17.109.00</p> </td> </tr></tbody></table>
+| 53.2 | 17.053.02 | 1905.31.00 | Biscoitos e bolachas derivados de farinha de trigo dos tipos "cream cracker" e "água e sal" de consumo popular |
+| --- | --- | --- | --- |
+| 54.2 | 17.054.02 | 1905.31.00 | Biscoitos e bolachas não derivados de farinha de trigo dos tipos "cream cracker" e "água e sal" de consumo popular |
+| 107.0 | 17.107.00 | 2101.1 | Extratos, essências e concentrados de café e preparações à base destes extratos, essências ou concentrados ou à base de café, em embalagens de conteúdo inferior ou igual a 500 g, exceto as preparações indicadas no CEST 17.109.00 |
 
 ”.
 
@@ -55,7 +62,8 @@ III - o item 53.2 e 107 do Anexo XVIII:
 
 “
 
-<table><tbody><tr><td> <p>19.1</p> </td> <td> <p>08.019.01</p> </td> <td> <p>8467.81.00</p> </td> <td> <p>Moto-serras portáteis de corrente, com motor incorporado, não elétrico, de uso agrícola</p> </td> </tr></tbody></table>
+| 19.1 | 08.019.01 | 8467.81.00 | Moto-serras portáteis de corrente, com motor incorporado, não elétrico, de uso agrícola |
+| --- | --- | --- | --- |
 
 “.
 

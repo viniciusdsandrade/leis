@@ -47,4 +47,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>312770</p></td>      <td rowspan="1" colspan="1"><p>GOVERNADOR VALADARES</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL BOM SAMARITANO</p></td>      <td rowspan="1" colspan="1"><p>2118661</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>132707</p></td>      <td rowspan="1" colspan="1"><p>17.08 - UNACON COM SERVIÇO DE HEMATOLOGIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 603.139,75</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 312770 | GOVERNADOR VALADARES | HOSPITAL BOM SAMARITANO | 2118661 | MUNICIPAL | 132707 | 17.08 - UNACON COM SERVIÇO DE HEMATOLOGIA | R$ 603.139,75 |

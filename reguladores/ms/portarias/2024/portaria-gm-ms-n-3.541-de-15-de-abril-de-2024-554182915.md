@@ -39,4 +39,7 @@ NÍSIA TRINDADE LIMA
 
 ANEXO SUSPENSÃO DA TRANSFERÊNCIA DO INCENTIVO FINANCEIRO EM FUNÇÃO DE IRREGULARIDADES IDENTIFICADAS POR ÓRGÃOS DE CONTROLE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Equipe</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>Motivo da Suspensão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Pindaré Mirim</p></td>      <td rowspan="1" colspan="1"><p>Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>3824062</p></td>      <td rowspan="1" colspan="1"><p>0000005536</p></td>      <td rowspan="1" colspan="1"><p>Descumprimento de carga horária Profissional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Pindaré Mirim</p></td>      <td rowspan="1" colspan="1"><p>Saúde Bucal</p></td>      <td rowspan="1" colspan="1"><p>3824062</p></td>      <td rowspan="1" colspan="1"><p>0001777599</p></td>      <td rowspan="1" colspan="1"><p>Descumprimento de carga horária Profissional</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Equipe | CNES | INE | Motivo da Suspensão |
+| --- | --- | --- | --- | --- | --- |
+| MA | Pindaré Mirim | Saúde da Família | 3824062 | 0000005536 | Descumprimento de carga horária Profissional |
+| MA | Pindaré Mirim | Saúde Bucal | 3824062 | 0001777599 | Descumprimento de carga horária Profissional |

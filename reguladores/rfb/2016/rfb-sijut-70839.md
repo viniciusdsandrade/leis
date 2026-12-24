@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70839/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70839/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70839"
-sha256_texto: "b4c5d2ce28492e9611c82797edbe0d7b005deef458d388903f387bb13bdd5771"
+sha256_texto: "53231859b6728c2ce1e348902f4b45a5ded5aff81c9a417d515e5eff6dd9e9d0"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 3, de 8 de janeiro de 2016
@@ -25,7 +25,13 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL, EM FORTALEZA-CE, no uso das 
 
 NULA a inscrição no Cadastro Nacional de Pessoas Jurídicas do Ministério da Fazenda CNPJ, conforme relação abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME  			DO MEI</p>  		</td>  		<td>  			<p>Nº  			CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10380.731.145/2014-96</p>  		</td>  		<td>  			<p>BRUNO  			CAMPOS MASCARENHAS LOPES</p>  		</td>  		<td>  			<p>13.048.869/0001-58</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10331.720.102/2015-41</p>  		</td>  		<td>  			<p>ANA  			CLAUDIA COSTA DA SILVA SANTOS</p>  		</td>  		<td>  			<p>20.551.223/0001-54</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13310.720.087/2015-78</p>  		</td>  		<td>  			<p>ANTONIO  			CELIO ARGENTINO DE SOUSA</p>  		</td>  		<td>  			<p>20.673.319/0001-95</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13310.720.085/2015-89</p>  		</td>  		<td>  			<p>PAULO  			CUNHA DE OLIVEIRA</p>  		</td>  		<td>  			<p>19.524.895/0001-91</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>13310.720.081/2015-09</p>  		</td>  		<td>  			<p>NICOLAU  			MAURICIO MOTA</p>  		</td>  		<td>  			<p>20.764.432/0001-86</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME DO MEI | Nº CNPJ |
+| --- | --- | --- |
+| 10380.731.145/2014-96 | BRUNO CAMPOS MASCARENHAS LOPES | 13.048.869/0001-58 |
+| 10331.720.102/2015-41 | ANA CLAUDIA COSTA DA SILVA SANTOS | 20.551.223/0001-54 |
+| 13310.720.087/2015-78 | ANTONIO CELIO ARGENTINO DE SOUSA | 20.673.319/0001-95 |
+| 13310.720.085/2015-89 | PAULO CUNHA DE OLIVEIRA | 19.524.895/0001-91 |
+| 13310.720.081/2015-09 | NICOLAU MAURICIO MOTA | 20.764.432/0001-86 |
 
 Haja vista ter sido constatado vício no ato cadastral das supracitadas pessoas jurídicas.
 

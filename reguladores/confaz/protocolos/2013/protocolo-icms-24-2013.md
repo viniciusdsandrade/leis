@@ -31,7 +31,14 @@ P R O T O C O L O
 
 “XXIV - VINHOS
 
-<table><tr><td rowspan="2">     <p>      ITEM     </p>    </td>    <td rowspan="2">     <p>      ESPÉCIES DE BEBIDAS     </p>    </td>    <td rowspan="2">     <p>      PREÇO FINAL     </p>    </td>    <td>    </td>   </tr><tr><td>    </td>   </tr><tr><td>     <p>      1.1     </p>    </td>    <td>     <p>      vinhos, cavas, champagnes, espumantes, filtrados    doces, proseccos, sangria e sidras, importados     </p>    </td>    <td>     <p>      ------------     </p>     <p>      </p><p>              </p>         </td>    <td>    </td>   </tr><tr><td>     <p>      1.2     </p>    </td>    <td>     <p>      Produtos nacionais classificadas na posição    2204.10 da NCM/SH     </p>    </td>    <td>     <p>      -------------     </p>    </td>    <td>    </td>   </tr><tr><td>     <p>      1.3     </p>    </td>    <td>     <p>      vinhos, cavas, champagnes, espumantes, filtrados    doces, proseccos, sangria e sidras, nacionais, exceto produtos nacionais classificados    na posição 2204.10 da NCM/SH     </p>    </td>    <td>     <p>      -------------     </p>    </td>    <td>    </td>   </tr><tr><td>     <p>      24.4     </p>    </td>    <td>     <p>      Demais bebidas     </p>    </td>    <td>     <p>      -------------     </p>    </td>    <td>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">ITEM</td><td rowspan="2">ESPÉCIES DE BEBIDAS</td><td rowspan="2">PREÇO FINAL</td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>1.1</td><td>vinhos, cavas, champagnes, espumantes, filtrados doces, proseccos, sangria e sidras, importados</td><td>------------</td><td></td></tr>
+<tr><td>1.2</td><td>Produtos nacionais classificadas na posição 2204.10 da NCM/SH</td><td>-------------</td><td></td></tr>
+<tr><td>1.3</td><td>vinhos, cavas, champagnes, espumantes, filtrados doces, proseccos, sangria e sidras, nacionais, exceto produtos nacionais classificados na posição 2204.10 da NCM/SH</td><td>-------------</td><td></td></tr>
+<tr><td>24.4</td><td>Demais bebidas</td><td>-------------</td><td></td></tr>
+</table>
 
 .“.
 
@@ -47,7 +54,11 @@ No Anexo Único do Protocolo ICMS 24/13 de 13 de março de 2013, publicado no DO
 
 “XXIV - VINHOS
 
-<table><tr><td rowspan="2">     <p>      ITEM     </p>    </td>    <td rowspan="2">     <p>      ESPÉCIES DE BEBIDAS     </p>    </td>    <td rowspan="2">     <p>      PREÇO FINAL     </p>    </td>    <td>    </td>   </tr><tr><td>    </td>   </tr><tr><td>     <p>      1.4     </p>    </td>    <td>     <p>      Demais bebidas     </p>    </td>    <td>     <p>      -------------     </p>    </td>    <td>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">ITEM</td><td rowspan="2">ESPÉCIES DE BEBIDAS</td><td rowspan="2">PREÇO FINAL</td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>1.4</td><td>Demais bebidas</td><td>-------------</td><td></td></tr>
+</table>
 
 ...“;
 
@@ -55,7 +66,11 @@ No Anexo Único do Protocolo ICMS 24/13 de 13 de março de 2013, publicado no DO
 
 “XXIV - VINHOS
 
-<table><tr><td rowspan="2">     <p>      ITEM     </p>    </td>    <td rowspan="2">     <p>      ESPÉCIES DE BEBIDAS     </p>    </td>    <td rowspan="2">     <p>      PREÇO FINAL     </p>    </td>    <td>    </td>   </tr><tr><td>    </td>   </tr><tr><td>     <p>      24.4     </p>    </td>    <td>     <p>      Demais bebidas     </p>    </td>    <td>     <p>      -------------     </p>    </td>    <td>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">ITEM</td><td rowspan="2">ESPÉCIES DE BEBIDAS</td><td rowspan="2">PREÇO FINAL</td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>24.4</td><td>Demais bebidas</td><td>-------------</td><td></td></tr>
+</table>
 
 ...“.
 

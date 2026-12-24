@@ -49,4 +49,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>MG</p></td><td><p>314330</p></td><td><p>MONTES CLAROS</p></td><td><p>3425924</p></td><td><p>MUNICIPAL</p></td><td><p>18185</p></td><td><p>UAA</p></td><td><p>82.28 - UA ADULTO</p></td><td><p>300.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315180</p></td><td><p>POÇOS DE CALDAS</p></td><td><p>6645135</p></td><td><p>MUNICIPAL</p></td><td><p>42615</p></td><td><p>UAI</p></td><td><p>82.29 - UA INFANTO JUVENIL</p></td><td><p>360.000,00</p></td></tr><tr><td><p></p></td><td><p>TOTAL</p></td><td><p>660.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 314330 | MONTES CLAROS | 3425924 | MUNICIPAL | 18185 | UAA | 82.28 - UA ADULTO | 300.000,00 |
+| MG | 315180 | POÇOS DE CALDAS | 6645135 | MUNICIPAL | 42615 | UAI | 82.29 - UA INFANTO JUVENIL | 360.000,00 |
+|  | TOTAL | 660.000,00 |  |  |  |  |  |  |

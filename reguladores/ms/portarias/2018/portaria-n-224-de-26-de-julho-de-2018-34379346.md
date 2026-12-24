@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.183431/2016-07</p></td><td><p>ALEXIS RODRIGUES HUNG</p></td><td><p>2400406</p></td><td><p>RN</p></td><td><p>LAGOA D'ANTAS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.183431/2016-07 | ALEXIS RODRIGUES HUNG | 2400406 | RN | LAGOA D'ANTAS |

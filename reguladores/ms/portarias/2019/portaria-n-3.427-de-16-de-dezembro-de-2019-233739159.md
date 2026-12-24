@@ -59,4 +59,7 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE REFORMA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RJ</p></td><td><p>NITEROI</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE NITEROI</p></td><td><p>11249035000119021</p></td><td><p>24970022</p></td><td><p>399.991,00</p></td><td><p>399.991,00</p></td><td><p>10301201585817414</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>399.991,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | NITEROI | FUNDO MUNICIPAL DE SAUDE DE NITEROI | 11249035000119021 | 24970022 | 399.991,00 | 399.991,00 | 10301201585817414 |
+| TOTAL | 1 PROPOSTAS |  | 399.991,00 |  |  |  |  |

@@ -21,7 +21,10 @@ A Gerente de Laboratórios de Saúde Pública, no uso das atribuições que lhe 
 
 **Art. 1º** Habilitar, na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS), conforme o disposto na Resolução de Diretoria Colegiada - RDC nº 390, de 26 de maio de 2020, os laboratórios abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código na REBLAS  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Nome do Laboratório  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente</p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF  </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ  </p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>131</p><p></p></td>      <td rowspan="1" colspan="1"><p>Analítica Análises Físico-Químicas, Microbiológicas e Comércio Ltda.</p><p></p></td>      <td rowspan="1" colspan="1"><p>0769754/21-0</p><p></p></td>      <td rowspan="1" colspan="1"><p>Rua Giovani Batista Raffo, 12 - Chacará Estância Paulista, 120</p><p></p><p> </p></td>      <td rowspan="1" colspan="1"><p>Suzano/SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>04.543.147/0001-89</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>017</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nanocore Biotecnologia S/A</p><p></p></td>      <td rowspan="1" colspan="1"><p>0820346/21-7</p><p></p></td>      <td rowspan="1" colspan="1"><p>Rua James Clerk Maxwell, 401 - Condomínio Techno Park</p><p></p></td>      <td rowspan="1" colspan="1"><p>Campinas/SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>05.818.663/0001-31</p><p></p></td>     </tr>    </tbody>   </table>
+| Código na REBLAS | Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ |
+| --- | --- | --- | --- | --- | --- |
+| 131 | Analítica Análises Físico-Químicas, Microbiológicas e Comércio Ltda. | 0769754/21-0 | Rua Giovani Batista Raffo, 12 - Chacará Estância Paulista, 120 | Suzano/SP | 04.543.147/0001-89 |
+| 017 | Nanocore Biotecnologia S/A | 0820346/21-7 | Rua James Clerk Maxwell, 401 - Condomínio Techno Park | Campinas/SP | 05.818.663/0001-31 |
 
 **Art. 2º** O período de vigência da habilitação será de quatro anos, a contar da data de publicação.
 

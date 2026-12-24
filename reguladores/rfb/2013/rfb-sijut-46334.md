@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46334/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46334/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46334"
-sha256_texto: "b2939371f662923b2a23cdc6c650ad404b10ae856db31d76cac817c8ed7a25e0"
+sha256_texto: "c494789856e5a93849f1083604408f5c17befcbdeba39c1ff4151831d1dc59a3"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CGE nº 92, de 24 de setembro de 2013
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE (MS), tendo em vista a 
 
 **Art. 1º** - Excluir do Programa de Recuperação Fiscal - Refis, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência por seis meses alternados relativamente aos tributos e contribuições abrangidos pelo Refis (prestações do parcelamento e tributos/contribuições correntes), as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 1º de outubro de 2013, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>37.572.849/0001-40 </p>    </td>    <td>    <p>CIFRA VIGL. SEG. E TRANSP.    VALORES LTDA </p>    </td>    <td>    <p>19719.000065/2013-10 </p>    </td>   </tr>   <tr>    <td>    <p>03.976.578/0001-76 </p>    </td>    <td>    <p>SEGURA SEG. IND. BANC. E DE    VALORES LTDA </p>    </td>    <td>    <p>19719.000064/2013-75 </p>    </td>   </tr>  </table>
+| 37.572.849/0001-40 | CIFRA VIGL. SEG. E TRANSP. VALORES LTDA | 19719.000065/2013-10 |
+| --- | --- | --- |
+| 03.976.578/0001-76 | SEGURA SEG. IND. BANC. E DE VALORES LTDA | 19719.000064/2013-75 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

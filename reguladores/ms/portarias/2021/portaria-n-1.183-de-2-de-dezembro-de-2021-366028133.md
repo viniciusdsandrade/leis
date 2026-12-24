@@ -41,4 +41,6 @@ SERGIO YOSHIMASA OKANE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF ORIGEM</p></td>      <td rowspan="1" colspan="1"><p>IBGE ORIGEM</p></td>      <td rowspan="1" colspan="1"><p>GESTOR ORIGEM</p></td>      <td rowspan="1" colspan="1"><p>UF DESTINO</p></td>      <td rowspan="1" colspan="1"><p>IBGE DESTINO</p></td>      <td rowspan="1" colspan="1"><p>GESTOR DESTINO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DE REMANEJAMENTO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>311430</p></td>      <td rowspan="1" colspan="1"><p>Carmo do Paranaíba</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>313750</p></td>      <td rowspan="1" colspan="1"><p>Lagoa Formosa</p></td>      <td rowspan="1" colspan="1"><p>50.512,94</p></td>     </tr>    </tbody>   </table>
+| UF ORIGEM | IBGE ORIGEM | GESTOR ORIGEM | UF DESTINO | IBGE DESTINO | GESTOR DESTINO | VALOR DE REMANEJAMENTO (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | 311430 | Carmo do Paranaíba | MG | 313750 | Lagoa Formosa | 50.512,94 |

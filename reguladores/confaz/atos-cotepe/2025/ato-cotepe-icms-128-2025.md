@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria de Fazenda do Estado do Acre recebid
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>ACRE</strong></p> </td> </tr><tr><td> <p>9.</p> </td> <td> <p>RIO BRANCO AEROTÁXI LTDA</p> <p>CNPJ: 84.316.421/0001-16</p> <p>IE: 01.000.447/001-79</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>ACRE</strong></td></tr>
+<tr><td>9.</td><td>RIO BRANCO AEROTÁXI LTDA<br>CNPJ: 84.316.421/0001-16<br>IE: 01.000.447/001-79</td></tr>
+</table>
 
 ”.
 

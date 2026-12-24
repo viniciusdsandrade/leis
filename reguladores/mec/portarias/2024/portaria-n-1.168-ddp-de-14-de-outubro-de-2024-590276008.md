@@ -29,6 +29,9 @@ Nº de Vagas: 01 (uma)
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Susana Medeiros Vieira</p></td>      <td rowspan="1" colspan="1"><p>9,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Suelen Bueno</p></td>      <td rowspan="1" colspan="1"><p>7,98</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Susana Medeiros Vieira | 9,76 |
+| 2º | Suelen Bueno | 7,98 |
 
 CARLA CERDOTE DA SILVA

@@ -25,7 +25,13 @@ Considerando a reunião do CDR, havida na data de 09 de julho de 2018;
 
 Considerando o contido nos processos abaixo relacionados.
 
-<table><tr></tr><tr><td><p>INTERESSADO</p></td><td><p>CPF</p></td><td><p>PROCESSO</p></td><td><p>ENDEREÇO</p></td></tr><tr><td><p>MARIA SPINDOLA DE ATAÍDES</p></td><td><p>394.925.241-04</p></td><td><p>54700.000069/2017-21</p></td><td><p>RESERVA D, GLEBA 02 LT 532</p></td></tr><tr><td><p>NIVALDO FIRMINO DE LIMA</p></td><td><p>398.382.341-68</p></td><td><p>54700.000424/2016-81</p></td><td><p>GLEBA 03, RESERVA J, LT 782,1</p></td></tr><tr><td><p>ANTONIO LUIZ BARTMANN</p></td><td><p>240.927.700-49</p></td><td><p>54000094790/2018-42</p></td><td><p>GLEBA 04, LT 957, INCRA 09.</p></td></tr><tr><td><p>ANTONIO MASCENA</p></td><td><p>247.479.391-72</p></td><td><p>54000.083018/2018-03</p></td><td><p>GLEBA 04, LT 862, INCRA 09</p></td></tr><tr><td><p>ROBSON PEREIRA DA SILVA</p></td><td><p>505.812.441.68</p></td><td><p>54700.000425/2016-26</p></td><td><p>GLEBA 03, RESERVA J, LT 782.2,</p><p></p></td></tr></table>
+| INTERESSADO | CPF | PROCESSO | ENDEREÇO |
+| --- | --- | --- | --- |
+| MARIA SPINDOLA DE ATAÍDES | 394.925.241-04 | 54700.000069/2017-21 | RESERVA D, GLEBA 02 LT 532 |
+| NIVALDO FIRMINO DE LIMA | 398.382.341-68 | 54700.000424/2016-81 | GLEBA 03, RESERVA J, LT 782,1 |
+| ANTONIO LUIZ BARTMANN | 240.927.700-49 | 54000094790/2018-42 | GLEBA 04, LT 957, INCRA 09. |
+| ANTONIO MASCENA | 247.479.391-72 | 54000.083018/2018-03 | GLEBA 04, LT 862, INCRA 09 |
+| ROBSON PEREIRA DA SILVA | 505.812.441.68 | 54700.000425/2016-26 | GLEBA 03, RESERVA J, LT 782.2, |
 
 **Art. 1º** Decide aprovar a liberação de todos os Títulos relacionados, com intuito de promover a Reforma Agrária
 

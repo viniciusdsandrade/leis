@@ -29,6 +29,10 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Erika Pequeno dos Santos</p></td>      <td rowspan="1" colspan="1"><p>8,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Eduardo Pandini Barros</p></td>      <td rowspan="1" colspan="1"><p>8,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Yuri Triska</p></td>      <td rowspan="1" colspan="1"><p>8,04</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Erika Pequeno dos Santos | 8,96 |
+| 2º | Eduardo Pandini Barros | 8,20 |
+| 3º | Yuri Triska | 8,04 |
 
 NILTON JORGE DE QUADRA

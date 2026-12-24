@@ -31,7 +31,10 @@ Considerando a Portaria nº 759/GM/MS, de 27 de março de 2018, que habilita o M
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICIPIO</p></td><td><p>UNIDADE</p></td><td><p>GESTÃO</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade (R$)</p></td><td><p>Valor total a ser repassado mensalmente (R$)</p></td></tr><tr><td><p>RJ</p></td><td><p>Campos dos Goytacazes</p></td><td><p>CRIAAD Campos dos Goytacazes</p></td><td><p>Municipal</p></td><td><p>26</p></td><td><p>R$ 3.208,50</p></td><td><p>R$ 13.903,50</p></td></tr><tr><td></td><td></td><td><p>CENSE Professora Marlene Henrique Alves</p></td><td></td><td><p>283</p></td><td><p>R$ 10.695,00</p></td><td></td></tr></table>
+| UF | MUNICIPIO | UNIDADE | GESTÃO | Total de Adolescentes | Valor mensal por Unidade (R$) | Valor total a ser repassado mensalmente (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| RJ | Campos dos Goytacazes | CRIAAD Campos dos Goytacazes | Municipal | 26 | R$ 3.208,50 | R$ 13.903,50 |
+|  |  | CENSE Professora Marlene Henrique Alves |  | 283 | R$ 10.695,00 |  |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

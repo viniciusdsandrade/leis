@@ -23,7 +23,11 @@ O PRESIDENTE DA COMISSÃO PERMANENTE DE ANÁLISE DE BENFEITORIAS - CPAB, institu
 
 **Art. 2º** Considerar como derivadas da ocupação de boa-fé, em conformidade com o estabelecido no Art. 1º, as benfeitorias instaladas pelos ocupantes não indígenas abaixo relacionados e, portanto, passíveis de indenização:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Laudo</p></td><td><p>Ocupante</p></td><td><p>Denominação do Imóvel</p></td><td><p>Id_Laudo</p></td></tr><tr><td><p>1</p></td><td><p>01</p></td><td><p>Osias Ângelo da Silva</p></td><td><p>Casa Klisma</p></td><td><p>24.438</p></td></tr><tr><td><p>2</p></td><td><p>02</p></td><td><p>Irenilde Brandão de Oliveira</p></td><td><p>Sem denominação</p></td><td><p>24.437</p></td></tr><tr><td><p>3</p></td><td><p>03</p></td><td><p>Divino Lucas Ferreira</p></td><td><p>Eldorado</p></td><td><p>24.439</p></td></tr></table>
+| Nº | Laudo | Ocupante | Denominação do Imóvel | Id\_Laudo |
+| --- | --- | --- | --- | --- |
+| 1 | 01 | Osias Ângelo da Silva | Casa Klisma | 24.438 |
+| 2 | 02 | Irenilde Brandão de Oliveira | Sem denominação | 24.437 |
+| 3 | 03 | Divino Lucas Ferreira | Eldorado | 24.439 |
 
 Com relação ao laudo nº 01, considerando a informação nos autos da existência de acordo verbal de compra e venda da ocupação, cabe confirmar no processo da indenização pelas benfeitorias de boa-fé se a ocupação referente a este laudo foi transferida a indígena Sueli Melgueira. Caso constatado a transação, e caso a atual ocupante pertença ao grupo indígena que tradicionalmente ocupa a terra indígena, não será devido o pagamento pelas benfeitorias.
 

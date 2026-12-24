@@ -27,10 +27,19 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>R&amp;R CORREIA INFORMÁTICA LTDA</p> </td> <td> <p>68.753.318/0001-87</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2032013, nome: Amipaf, versão: 1.6.0.0, código: MD-5: 080CD31E0AED1EC4A9B7313FF236685B *PAFECF</p> </td> </tr><tr><td> <p>EDITORA VOZES LTDA</p> </td> <td> <p>31.127.301/0001-04</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1432013, nome: Varejo, versão: 2013.1, código: MD-5: 7e8643da723c0401611b55fe76b63aae *Varejo</p> </td> </tr><tr><td> <p>SOFTDATA SISTEMAS DE ITACOARA LTDA</p> </td> <td> <p>09.573.666/0001-03</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1612013, nome: SOFTCOMMERCE, versão: 5.0.0, código: MD-5: de0839b360ef1206426ef3ca8515d99d *SoftPDV</p> </td> </tr><tr><td> <p>SIFAT PROGRAMAS DE INFORMÁTICA LTDA</p> </td> <td> <p>00.689.700/0001-35</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1892013, nome: SiFat - Frente de Caixa, versão: 3.5, código: MD-5: 023C75181E0768CA696F8D0AB2BB59EC*MYFRENTECAIXA</p> </td> </tr><tr><td> <p>MISTERCHEF SISTEMAS DE AUTOMAÇÃO LTDA</p> </td> <td> <p>09.605.375/0001-50</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2312013, nome: BEMATECH MISTERCHEF, versão: 01.59, código: MD-5: ED06014AC167B70DB2D15D6EB2F2AB21 *MISTERCHEFNET</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| R&amp;R CORREIA INFORMÁTICA LTDA | 68.753.318/0001-87 | Laudo de Análise Funcional de PAF-ECF número: POL2032013, nome: Amipaf, versão: 1.6.0.0, código: MD-5: 080CD31E0AED1EC4A9B7313FF236685B \*PAFECF |
+| EDITORA VOZES LTDA | 31.127.301/0001-04 | Laudo de Análise Funcional de PAF-ECF número: POL1432013, nome: Varejo, versão: 2013.1, código: MD-5: 7e8643da723c0401611b55fe76b63aae \*Varejo |
+| SOFTDATA SISTEMAS DE ITACOARA LTDA | 09.573.666/0001-03 | Laudo de Análise Funcional de PAF-ECF número: POL1612013, nome: SOFTCOMMERCE, versão: 5.0.0, código: MD-5: de0839b360ef1206426ef3ca8515d99d \*SoftPDV |
+| SIFAT PROGRAMAS DE INFORMÁTICA LTDA | 00.689.700/0001-35 | Laudo de Análise Funcional de PAF-ECF número: POL1892013, nome: SiFat - Frente de Caixa, versão: 3.5, código: MD-5: 023C75181E0768CA696F8D0AB2BB59EC\*MYFRENTECAIXA |
+| MISTERCHEF SISTEMAS DE AUTOMAÇÃO LTDA | 09.605.375/0001-50 | Laudo de Análise Funcional de PAF-ECF número: POL2312013, nome: BEMATECH MISTERCHEF, versão: 01.59, código: MD-5: ED06014AC167B70DB2D15D6EB2F2AB21 \*MISTERCHEFNET |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0152013, nome: D-PDV WINDOWS, versão: 1.7.7.0, código: MD-5: 620e1ebaca44efa29c2598ad39d7e66b</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0162013, nome: D-PDV LINUX, versão: 02.0.7, código: MD-5: 5701a1bb600358bf96a7c40c33ce8bd9</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: PRS0152013, nome: D-PDV WINDOWS, versão: 1.7.7.0, código: MD-5: 620e1ebaca44efa29c2598ad39d7e66b |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: PRS0162013, nome: D-PDV LINUX, versão: 02.0.7, código: MD-5: 5701a1bb600358bf96a7c40c33ce8bd9 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

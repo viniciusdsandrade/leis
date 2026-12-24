@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53766/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53766/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53766"
-sha256_texto: "01d514bcf592cad5755f9383c9008f7a4f4ae3544230a2c3f3cfd0dd3fbe9a01"
+sha256_texto: "4f835fd75c3dd5eb3f50726bc7fde657d7d96f1046a081f6bf0a1460a61d4bb3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BLU nº 27, de 1º de julho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BLUMENAU/SC, no uso da competência c
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>061.669.799-67</p>  		</td>  		<td>  			<p>DAISY  			DA LUZ</p>  		</td>  		<td>  			<p>13971.722184/2014-31</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 061.669.799-67 | DAISY DA LUZ | 13971.722184/2014-31 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

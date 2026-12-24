@@ -25,7 +25,14 @@ CONSIDERANDO o decidido na 51ª Reunião Plenária, do XVIII Plenário do Consel
 
 **Art. 1º** - Aprovar a primeira Reformulação Orçamentária do Conselho Regional de Psicologia - 8ª Região, para o exercício de 2021, conforme o que segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>10.955.837,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>10.848.387,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>00,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>107.450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Total</p></td>      <td rowspan="1" colspan="1"><p>10.955.837,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Total</p></td>      <td rowspan="1" colspan="1"><p>10.955.837,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Crédito Adicional por Fonte ( Superávit Financeiro )</p></td>      <td rowspan="1" colspan="1"><p>385.00,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>Orçamento Bruto</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>11.340.837,00</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Receita Corrente</td><td>10.955.837,00</td><td>Despesa Corrente</td><td>10.848.387,00</td></tr>
+<tr><td>Receita de Capital</td><td>00,00</td><td>Despesa de Capital</td><td>107.450,00</td></tr>
+<tr><td>Receita Total</td><td>10.955.837,00</td><td>Despesa Total</td><td>10.955.837,00</td></tr>
+<tr><td colspan="3">Crédito Adicional por Fonte ( Superávit Financeiro )</td><td>385.00,00</td></tr>
+<tr><td colspan="3"><strong>Orçamento Bruto</strong></td><td><strong>11.340.837,00</strong></td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

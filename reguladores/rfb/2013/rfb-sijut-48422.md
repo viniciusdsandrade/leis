@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48422/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48422/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48422"
-sha256_texto: "c37164291f15327a9ab73edb3c9a50f3076d6b85825c2d265812e04273ada35f"
+sha256_texto: "f033a7b94a2067a85a5ce242201391e30eae13b882b5d2a47a03d8c3fb3db3b1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 279, de 19 de novembro de 2013
@@ -25,7 +25,9 @@ A DELEGADA ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>CA COMÉRCIO ATACADISTA DE    ELETROELETRÔNICOS E INFORMÁTICA LTDA.</p>    </td>    <td>    <p>10.905.666/0001-42</p>    </td>    <td>    <p>19515.721968/2013-24</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| CA COMÉRCIO ATACADISTA DE ELETROELETRÔNICOS E INFORMÁTICA LTDA. | 10.905.666/0001-42 | 19515.721968/2013-24 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 52, de 23 de setembro de 2013, publicado no DOU nº 188, de 27 de setembro de 2013, pág. 104, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

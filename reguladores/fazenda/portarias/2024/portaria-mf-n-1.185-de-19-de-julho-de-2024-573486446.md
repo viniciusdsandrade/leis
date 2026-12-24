@@ -31,7 +31,14 @@ FERNANDO HADDAD
 
 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42000 Ministério da Cultura</p></td>      <td rowspan="1" colspan="1"><p>40.000</p></td>      <td rowspan="1" colspan="1"><p>71.643</p></td>      <td rowspan="1" colspan="1"><p>75.643</p></td>      <td rowspan="1" colspan="1"><p>70.309</p></td>      <td rowspan="1" colspan="1"><p>51.333</p></td>      <td rowspan="1" colspan="1"><p>60.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>27.028</p></td>      <td rowspan="1" colspan="1"><p>27.028</p></td>      <td rowspan="1" colspan="1"><p>27.028</p></td>      <td rowspan="1" colspan="1"><p>27.028</p></td>      <td rowspan="1" colspan="1"><p>27.028</p></td>      <td rowspan="1" colspan="1"><p>27.028</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>67.028</p></td>      <td rowspan="1" colspan="1"><p>98.670</p></td>      <td rowspan="1" colspan="1"><p>102.670</p></td>      <td rowspan="1" colspan="1"><p>97.337</p></td>      <td rowspan="1" colspan="1"><p>78.361</p></td>      <td rowspan="1" colspan="1"><p>87.028</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>42000 Ministério da Cultura</td><td>40.000</td><td>71.643</td><td>75.643</td><td>70.309</td><td>51.333</td><td>60.000</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>27.028</td><td>27.028</td><td>27.028</td><td>27.028</td><td>27.028</td><td>27.028</td></tr>
+<tr><td>Total</td><td>67.028</td><td>98.670</td><td>102.670</td><td>97.337</td><td>78.361</td><td>87.028</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -45,7 +52,12 @@ VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO T
 
 REDUÇÃO NO ANEXO V DO DECRETO Nº 11.927, DE 22 DE FEVEREIRO DE 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DE EMENDAS DE COMISSÃO (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 8), NAS FONTES TESOURO ESPECIFICADAS (1)(2)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emendas de Comissão</p></td>      <td rowspan="1" colspan="1"><p>27.028</p></td>      <td rowspan="1" colspan="1"><p>27.028</p></td>      <td rowspan="1" colspan="1"><p>27.028</p></td>      <td rowspan="1" colspan="1"><p>27.028</p></td>      <td rowspan="1" colspan="1"><p>27.028</p></td>      <td rowspan="1" colspan="1"><p>27.028</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>Emendas de Comissão</td><td>27.028</td><td>27.028</td><td>27.028</td><td>27.028</td><td>27.028</td><td>27.028</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 

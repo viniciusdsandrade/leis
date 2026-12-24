@@ -33,4 +33,6 @@ JORGE SEIF JÚNIOR
 
 RELAÇÃO DA INSCRIÇÃO NO REGISTRO GERAL DA ATIVIDADE PESQUEIRA - RGP E A LICENÇA DE PESCADOR PROFISSIONAL EFETIVADO NO ESTADO DE MINAS GERAIS.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO SEI</p></td>      <td rowspan="1" colspan="1"><p>RGP</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MOTIVO DA SUSPENSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>STHEFANO TEODORO DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>045.******43</p></td>      <td rowspan="1" colspan="1"><p>21028.007407/2021-62</p></td>      <td rowspan="1" colspan="1"><p>MG-P1103630-9</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Inciso II do Art. 19 da Portaria SAP/MAPA nº 265, de 29 de junho de 2021.</p></td>     </tr>    </tbody>   </table>
+| Nome | CPF | PROCESSO SEI | RGP | UF | MOTIVO DA SUSPENSÃO |
+| --- | --- | --- | --- | --- | --- |
+| STHEFANO TEODORO DE SOUZA | 045.\*\*\*\*\*\*43 | 21028.007407/2021-62 | MG-P1103630-9 | MG | Inciso II do Art. 19 da Portaria SAP/MAPA nº 265, de 29 de junho de 2021. |

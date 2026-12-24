@@ -33,7 +33,12 @@ Os percentuais constantes no Anexo I do Convênio ICMS 37/00 , de 26 de junho de
 
 ## ANEXO I — OPERAÇÕES REALIZADAS POR DISTRIBUIDORA
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="3">               <p>      Álcool Hidratado     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td colspan="2">               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td rowspan="2">               <p>      RR     </p>    </td>    <td rowspan="2">               <p>      25,82%     </p>    </td>    <td>               <p>      Alíquota 7%     </p>    </td>    <td>               <p>      Alíquota 12%     </p>    </td>   </tr><tr><td>               <p>      54,15%     </p>    </td>    <td>               <p>      39,98%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="3">Álcool Hidratado</td></tr>
+<tr><td>Operações Internas</td><td colspan="2">Operações Interestaduais</td></tr>
+<tr><td rowspan="2">RR</td><td rowspan="2">25,82%</td><td>Alíquota 7%</td><td>Alíquota 12%</td></tr>
+<tr><td>54,15%</td><td>39,98%</td></tr>
+</table>
 
 **Cláusula segunda**
 
@@ -41,13 +46,25 @@ Os percentuais constantes no Anexo II do Convênio ICMS 03/99 , de 16 de abril d
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gás Liquefeito de Petróleo – GLP     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      DF     </p>    </td>    <td>               <p>      224,82%     </p>    </td>    <td>               <p>      269,12%     </p>    </td>   </tr><tr><td>               <p>      MT     </p>    </td>    <td>               <p>      234,65%     </p>    </td>    <td>               <p>      315,41%     </p>    </td>   </tr><tr><td>               <p>      RR     </p>    </td>    <td>               <p>      169,57%     </p>    </td>    <td>               <p>      223,38%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gás Liquefeito de Petróleo – GLP</td></tr>
+<tr><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>DF</td><td>224,82%</td><td>269,12%</td></tr>
+<tr><td>MT</td><td>234,65%</td><td>315,41%</td></tr>
+<tr><td>RR</td><td>169,57%</td><td>223,38%</td></tr>
+</table>
 
 **Cláusula terceira**
 
 Os percentuais constantes no Anexo II do Convênio ICMS 37/00 , de 26 de junho de 2000, aplicáveis ao Distrito Federal, Mato Grosso e à Roraima, ficam alterados como segue, relativamente a gás liquefeito de petróleo - GLP:
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gás Liquefeito de Petróleo - GLP     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      DF     </p>    </td>    <td>               <p>      183,43%     </p>    </td>    <td>               <p>      222,08%     </p>    </td>   </tr><tr><td>               <p>      MT     </p>    </td>    <td>               <p>      190,73%     </p>    </td>    <td>               <p>      262,48%     </p>    </td>   </tr><tr><td>               <p>      RR     </p>    </td>    <td>               <p>      131,64%     </p>    </td>    <td>               <p>      179,10%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gás Liquefeito de Petróleo - GLP</td></tr>
+<tr><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>DF</td><td>183,43%</td><td>222,08%</td></tr>
+<tr><td>MT</td><td>190,73%</td><td>262,48%</td></tr>
+<tr><td>RR</td><td>131,64%</td><td>179,10%</td></tr>
+</table>
 
 **Cláusula quarta**
 
@@ -55,7 +72,13 @@ Os percentuais constantes no Anexo II do Convênio ICMS 03/99 , de 16 de abril d
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      MG     </p>    </td>    <td>               <p>      97,86%     </p>    </td>    <td>               <p>      163,81%     </p>    </td>   </tr><tr><td>               <p>      RJ     </p>    </td>    <td>               <p>      71,42%     </p>    </td>    <td>               <p>      144,88%     </p>    </td>   </tr><tr><td>               <p>      RR     </p>    </td>    <td>               <p>      114,57%     </p>    </td>    <td>               <p>      168,23%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td></tr>
+<tr><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>MG</td><td>97,86%</td><td>163,81%</td></tr>
+<tr><td>RJ</td><td>71,42%</td><td>144,88%</td></tr>
+<tr><td>RR</td><td>114,57%</td><td>168,23%</td></tr>
+</table>
 
 **Cláusula quinta**
 
@@ -63,7 +86,13 @@ Os percentuais constantes no Anexo II do Convênio ICMS 37/00 , de 26 de junho d
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      MG     </p>    </td>    <td>               <p>      65,96%     </p>    </td>    <td>               <p>      121,29%     </p>    </td>   </tr><tr><td>               <p>      RJ     </p>    </td>    <td>               <p>      45,13%     </p>    </td>    <td>               <p>      107,33%     </p>    </td>   </tr><tr><td>               <p>      RR     </p>    </td>    <td>               <p>      79,99%     </p>    </td>    <td>               <p>      124,99%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td></tr>
+<tr><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>MG</td><td>65,96%</td><td>121,29%</td></tr>
+<tr><td>RJ</td><td>45,13%</td><td>107,33%</td></tr>
+<tr><td>RR</td><td>79,99%</td><td>124,99%</td></tr>
+</table>
 
 **Cláusula sexta**
 
@@ -71,7 +100,11 @@ Os percentuais constantes no Anexo II do Convênio ICMS 03/99 , de 16 de abril d
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Óleo Diesel     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      SE     </p>    </td>    <td>               <p>      45,14%     </p>    </td>    <td>               <p>      74,88%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Óleo Diesel</td></tr>
+<tr><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>SE</td><td>45,14%</td><td>74,88%</td></tr>
+</table>
 
 **Cláusula sétima**
 
@@ -79,7 +112,11 @@ Os percentuais constantes no Anexo II do Convênio ICMS 37/00 , de 26 de junho d
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Óleo Diesel     </p>    </td>   </tr><tr><td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      SE     </p>    </td>    <td>               <p>      23,16%     </p>    </td>    <td>               <p>      48,38%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Óleo Diesel</td></tr>
+<tr><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>SE</td><td>23,16%</td><td>48,38%</td></tr>
+</table>
 
 **Cláusula oitava**
 

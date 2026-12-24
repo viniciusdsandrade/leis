@@ -25,6 +25,8 @@ baixado_em: 2026-11-28
 
 Nº 082 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p> </p> <p>ASTAK – INFORMATICA E CONTABILIDADE LTDA ME</p> <p> </p> </td> <td> <p> </p> <p>14.362.439/0001-79</p> </td> <td> <p>QND 03  CASA 22  PARTE B</p> <p>TAGUATINGA NORTE</p> <p>BRASILIA – DF</p> <p>CEP: 72.120-030</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| ASTAK – INFORMATICA E CONTABILIDADE LTDA ME | 14.362.439/0001-79 | QND 03 CASA 22 PARTE B<br>TAGUATINGA NORTE<br>BRASILIA – DF<br>CEP: 72.120-030 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

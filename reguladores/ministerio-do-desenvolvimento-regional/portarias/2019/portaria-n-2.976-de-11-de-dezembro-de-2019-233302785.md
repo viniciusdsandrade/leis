@@ -21,7 +21,20 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Barra da Estiva</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>080</p></td><td><p>31/10/2019</p></td><td><p>59051.007653/2019-85</p></td></tr><tr><td><p>CE</p></td><td><p>Limoeiro do Norte</p></td><td><p>Rompimento/colapso de barragens - 2.4.2.0.0</p></td><td><p>132</p></td><td><p>27/06/2019</p></td><td><p>59051.007124/2019-81</p></td></tr><tr><td><p>CE</p></td><td><p>Quixeré</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>1.157</p></td><td><p>23/09/2019</p></td><td><p>59051.007524/2019-97</p></td></tr><tr><td><p>ES</p></td><td><p>Alegre</p></td><td><p>Tempestade Local Convectiva/ Vendaval - 1.3.2.1.5</p></td><td><p>11.459</p></td><td><p>12/11/2019</p></td><td><p>59051.007638/2019-37</p></td></tr><tr><td><p>MG</p></td><td><p>Leme do Prado</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1028</p></td><td><p>03/10/2019</p></td><td><p>59051.007540/2019-80</p></td></tr><tr><td><p>MG</p></td><td><p>Viçosa</p></td><td><p>Tempestade Local Convectiva/Granizo - 1.3.2.1.3</p></td><td><p>5.373</p></td><td><p>30/10/2019</p></td><td><p>59051.007537/2019-66</p></td></tr><tr><td><p>RS</p></td><td><p>Cachoeira do Sul</p></td><td><p>Tempestade Local Convectiva/Vendaval - 1.3.2.1.5</p></td><td><p>45</p></td><td><p>05/11/2019</p></td><td><p>59051.007545/2019-11</p></td></tr><tr><td><p>RS</p></td><td><p>Canguçu</p></td><td><p>Tempestade Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>8.100</p></td><td><p>31/10/2019</p></td><td><p>59051.007590/2019-67</p></td></tr><tr><td><p>RS</p></td><td><p>Dom Pedrito</p></td><td><p>Tempestade Local Convectiva/Vendaval - 1.3.2.1.5</p></td><td><p>91</p></td><td><p>29/10/2019</p></td><td><p>59051.007634/2019-59</p></td></tr><tr><td><p>RS</p></td><td><p>Pedras Altas</p></td><td><p>Tempestade Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>2062</p></td><td><p>12/11/2019</p></td><td><p>59051.007635/2019-01</p></td></tr><tr><td><p>RS</p></td><td><p>São Lourenço do Sul</p></td><td><p>Tempestade Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>5.197</p></td><td><p>15/11/2019</p></td><td><p>59051.007631/2019-15</p></td></tr><tr><td><p>SC</p></td><td><p>Itaiópolis</p></td><td><p>Tempestade Local Convectiva/Granizo - 1.3.2.1.3</p></td><td><p>2.231</p></td><td><p>29/10/2019</p></td><td><p>59051.007612/2019-99</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Barra da Estiva | Estiagem - 1.4.1.1.0 | 080 | 31/10/2019 | 59051.007653/2019-85 |
+| CE | Limoeiro do Norte | Rompimento/colapso de barragens - 2.4.2.0.0 | 132 | 27/06/2019 | 59051.007124/2019-81 |
+| CE | Quixeré | Seca - 1.4.1.2.0 | 1.157 | 23/09/2019 | 59051.007524/2019-97 |
+| ES | Alegre | Tempestade Local Convectiva/ Vendaval - 1.3.2.1.5 | 11.459 | 12/11/2019 | 59051.007638/2019-37 |
+| MG | Leme do Prado | Estiagem - 1.4.1.1.0 | 1028 | 03/10/2019 | 59051.007540/2019-80 |
+| MG | Viçosa | Tempestade Local Convectiva/Granizo - 1.3.2.1.3 | 5.373 | 30/10/2019 | 59051.007537/2019-66 |
+| RS | Cachoeira do Sul | Tempestade Local Convectiva/Vendaval - 1.3.2.1.5 | 45 | 05/11/2019 | 59051.007545/2019-11 |
+| RS | Canguçu | Tempestade Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 8.100 | 31/10/2019 | 59051.007590/2019-67 |
+| RS | Dom Pedrito | Tempestade Local Convectiva/Vendaval - 1.3.2.1.5 | 91 | 29/10/2019 | 59051.007634/2019-59 |
+| RS | Pedras Altas | Tempestade Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 2062 | 12/11/2019 | 59051.007635/2019-01 |
+| RS | São Lourenço do Sul | Tempestade Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 5.197 | 15/11/2019 | 59051.007631/2019-15 |
+| SC | Itaiópolis | Tempestade Local Convectiva/Granizo - 1.3.2.1.3 | 2.231 | 29/10/2019 | 59051.007612/2019-99 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

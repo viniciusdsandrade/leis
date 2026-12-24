@@ -33,7 +33,13 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 **Art. 1º** Fica atualizada a habilitação do estabelecimento de saúde a seguir descrito como Referência Hospitalar na Atenção à Saúde em GAR - Tipo 2 (72 leitos):
 
-<table><tr></tr><tr><td><p> Município</p></td><td><p>Aracaju/SE</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Maternidade Nossa Senhora de Lourdes</p></td></tr><tr><td><p>CNES</p></td><td><p>5714397</p></td></tr><tr><td><p>Nível de Referência</p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Código de Habilitação</p></td><td><p>14.14</p></td></tr><tr><td><p>Nº de leitos GAR</p></td><td><p>72</p></td></tr></table>
+| Município | Aracaju/SE |
+| --- | --- |
+| Estabelecimento de Saúde | Maternidade Nossa Senhora de Lourdes |
+| CNES | 5714397 |
+| Nível de Referência | Tipo 2 |
+| Código de Habilitação | 14.14 |
+| Nº de leitos GAR | 72 |
 
 **Parágrafo único.** O estabelecimento de saúde está sujeito à avaliação por técnicos da Secretaria de Atenção à Saúde (SAS/MS) e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, poderá ter suspensos os efeitos de sua habilitação.
 

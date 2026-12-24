@@ -27,15 +27,53 @@ Artº 1º - Constituir a COMISSÃO DE AVALIAÇÃO dos animais que serão submeti
 
 I - Representante do Serviço Veterinário Oficial do governo federal;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIDOR - médicos veterinários Auditores Fiscais Federais Agropecuários:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALEJANDRA MULLER</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMANDA SANTOS SARTORI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDRÉ VARGAS DE OLIVEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EDISON ECKERT FAUTH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FÁBIO URRUTH DO AMARAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GILSON RENATO EVANGELISTA DE SOUZA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LILIANE ALVES SCHEID</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOÃO FRANCISCO WEBER BISOL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OTÁVIO AUGUSTO LEIRIA HEINZ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RODRIGO TEIXEIRA PEREIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ROJANNA GIRARDI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TAÍS OLTRAMARI BARNASQUE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOMAZ GELSON PEZZINI</p></td>     </tr>    </tbody>   </table>
+SERVIDOR - médicos veterinários Auditores Fiscais Federais Agropecuários:
+
+ALEJANDRA MULLER
+
+AMANDA SANTOS SARTORI
+
+ANDRÉ VARGAS DE OLIVEIRA
+
+EDISON ECKERT FAUTH
+
+FÁBIO URRUTH DO AMARAL
+
+GILSON RENATO EVANGELISTA DE SOUZA
+
+LILIANE ALVES SCHEID
+
+JOÃO FRANCISCO WEBER BISOL
+
+OTÁVIO AUGUSTO LEIRIA HEINZ
+
+RODRIGO TEIXEIRA PEREIRA
+
+ROJANNA GIRARDI
+
+TAÍS OLTRAMARI BARNASQUE
+
+TOMAZ GELSON PEZZINI
 
 II - Representante do Serviço Veterinário Oficial do governo estadual;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIDORES da SEAPI-RS</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PABLO SANTINI CHARÃO</p></td>      <td rowspan="1" colspan="1"><p>Analista Agropecuário e Florestal - Zootecnista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCELO SEBE FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>Fiscal Estadual Agropecuário - Médico Veterinário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA PAULA BURIN FRUE</p></td>      <td rowspan="1" colspan="1"><p>Fiscal Estadual Agropecuário - Médico Veterinário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENATA MARQUES</p></td>      <td rowspan="1" colspan="1"><p>Fiscal Estadual Agropecuário - Médico Veterinário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCIMAR LIMA MARTINS</p></td>      <td rowspan="1" colspan="1"><p>Fiscal Estadual Agropecuário - Médico Veterinário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARINA DE MATTOS FERRASSO</p></td>      <td rowspan="1" colspan="1"><p>Fiscal Estadual Agropecuário - Médico Veterinário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDREIA DE OLIVEIRA BECKER</p></td>      <td rowspan="1" colspan="1"><p>Fiscal Estadual Agropecuário - Médico Veterinário</p></td>     </tr>    </tbody>   </table>
+| SERVIDORES da SEAPI-RS | CARGO |
+| --- | --- |
+| PABLO SANTINI CHARÃO | Analista Agropecuário e Florestal - Zootecnista |
+| MARCELO SEBE FERREIRA | Fiscal Estadual Agropecuário - Médico Veterinário |
+| ANA PAULA BURIN FRUE | Fiscal Estadual Agropecuário - Médico Veterinário |
+| RENATA MARQUES | Fiscal Estadual Agropecuário - Médico Veterinário |
+| LUCIMAR LIMA MARTINS | Fiscal Estadual Agropecuário - Médico Veterinário |
+| MARINA DE MATTOS FERRASSO | Fiscal Estadual Agropecuário - Médico Veterinário |
+| ANDREIA DE OLIVEIRA BECKER | Fiscal Estadual Agropecuário - Médico Veterinário |
 
 III - Representante do setor privado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIDOR - médicos veterinários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SAMUEL METZ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOVANI FELIPETTO</p></td>     </tr>    </tbody>   </table>
+SERVIDOR - médicos veterinários
+
+SAMUEL METZ
+
+JOVANI FELIPETTO
 
 **Art. 2º** A chefia da comissão de avaliação estará sob a responsabilidade do representante do Serviço Veterinário Oficial do governo federal.
 

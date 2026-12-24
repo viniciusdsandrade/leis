@@ -21,6 +21,13 @@ A Pró-Reitora de Desenvolvimento de Pessoas, no uso das atribuições previstas
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 03/2019, publicado no DOU de 29/11/2019.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Faculdade de Economia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Economia</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Economia Política Internacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.001719/2022-12</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Ord Classif Geral</strong></p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Trentin Rech</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Kaiza Correia da Silva Oliveira</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Faculdade de Economia |
+| --- | --- |
+| Departamento: Economia | Área de Conhecimento: Economia Política Internacional |
+| Classe: Adjunto A | Regime de Trabalho: DE |
+| Processo: 23066.001719/2022-12 | Vagas: 01 |
+| **Ord Classif Geral** | Nome |
+| 1º | Lucas Trentin Rech |
+| 2º | Kaiza Correia da Silva Oliveira |
 
 DENISE VIEIRA DA SILVA

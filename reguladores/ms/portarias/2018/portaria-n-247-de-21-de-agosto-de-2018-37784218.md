@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.132216/2016-30</p></td><td><p>JUDITH GONZALEZ TORRES</p></td><td><p>2902269</p></td><td><p>BA</p></td><td><p>EUNÁPOLIS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.132216/2016-30 | JUDITH GONZALEZ TORRES | 2902269 | BA | EUNÁPOLIS |

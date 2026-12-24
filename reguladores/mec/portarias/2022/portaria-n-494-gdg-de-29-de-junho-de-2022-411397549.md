@@ -23,35 +23,67 @@ Homologar o Resultado do Processo Seletivo Simplificado destinado à Contrataç�
 
 ÁREA DE ESTUDO/DISCIPLINA: Edificações - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0025</p></td>      <td rowspan="1" colspan="1"><p>Yustane Paula Dietrich</p></td>      <td rowspan="1" colspan="1"><p>72,40</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0003</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Bianchi Deleprani</p></td>      <td rowspan="1" colspan="1"><p>67,30</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0013</p></td>      <td rowspan="1" colspan="1"><p>Yargo Pezzin Souza</p></td>      <td rowspan="1" colspan="1"><p>65,60</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0018</p></td>      <td rowspan="1" colspan="1"><p>João Pedro Vasconcellos</p></td>      <td rowspan="1" colspan="1"><p>58,80</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0032</p></td>      <td rowspan="1" colspan="1"><p>Henrique de Oliveira Ferreira</p></td>      <td rowspan="1" colspan="1"><p>53,20</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0025 | Yustane Paula Dietrich | 72,40 | 1º |
+| 0003 | Fernanda Bianchi Deleprani | 67,30 | 2º |
+| 0013 | Yargo Pezzin Souza | 65,60 | 3º |
+| 0018 | João Pedro Vasconcellos | 58,80 | 4º |
+| 0032 | Henrique de Oliveira Ferreira | 53,20 | 5º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Eletrotécnica - 20h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Não houve candidato aprovado</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| - | Não houve candidato aprovado | - | - |
 
 ÁREA DE ESTUDO/DISCIPLINA: Eletrotécnica - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Não houve candidato aprovado</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| - | Não houve candidato aprovado | - | - |
 
 ÁREA DE ESTUDO/DISCIPLINA: Física - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0027</p></td>      <td rowspan="1" colspan="1"><p>Helder Hipólito Chávez Sanchez</p></td>      <td rowspan="1" colspan="1"><p>89,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0026</p></td>      <td rowspan="1" colspan="1"><p>Ozeias Mauricio Pereira</p></td>      <td rowspan="1" colspan="1"><p>81,60</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0011</p></td>      <td rowspan="1" colspan="1"><p>Jenifer Geribola Pinheiro</p></td>      <td rowspan="1" colspan="1"><p>80,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0036</p></td>      <td rowspan="1" colspan="1"><p>Jeferson Rodrigues Rocha</p></td>      <td rowspan="1" colspan="1"><p>65,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0027 | Helder Hipólito Chávez Sanchez | 89,20 | 1º |
+| 0026 | Ozeias Mauricio Pereira | 81,60 | 2º |
+| 0011 | Jenifer Geribola Pinheiro | 80,00 | 3º |
+| 0036 | Jeferson Rodrigues Rocha | 65,00 | 4º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Informática - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0028</p></td>      <td rowspan="1" colspan="1"><p>Jefferson de Oliveira Balduino</p></td>      <td rowspan="1" colspan="1"><p>84,70</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0028 | Jefferson de Oliveira Balduino | 84,70 | 1º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Letras-Português/Linguística - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0029</p></td>      <td rowspan="1" colspan="1"><p>Vivian Pinto Riolo</p></td>      <td rowspan="1" colspan="1"><p>86,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0001</p></td>      <td rowspan="1" colspan="1"><p>Jean Carlos Pereira</p></td>      <td rowspan="1" colspan="1"><p>74,70</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0015</p></td>      <td rowspan="1" colspan="1"><p>Caroliny Batista Massariol</p></td>      <td rowspan="1" colspan="1"><p>68,20</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0030</p></td>      <td rowspan="1" colspan="1"><p>Amanda Ribeiro de Almeida</p></td>      <td rowspan="1" colspan="1"><p>47,20</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0029 | Vivian Pinto Riolo | 86,60 | 1º |
+| 0001 | Jean Carlos Pereira | 74,70 | 2º |
+| 0015 | Caroliny Batista Massariol | 68,20 | 3º |
+| 0030 | Amanda Ribeiro de Almeida | 47,20 | 4º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Segurança do Trabalho - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0007</p></td>      <td rowspan="1" colspan="1"><p>Thiara Cezana Gomes</p></td>      <td rowspan="1" colspan="1"><p>78,40</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0040</p></td>      <td rowspan="1" colspan="1"><p>Lucas Moraes Rufini de Souza</p></td>      <td rowspan="1" colspan="1"><p>73,50</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0033</p></td>      <td rowspan="1" colspan="1"><p>Angela Aparecida de Souza</p></td>      <td rowspan="1" colspan="1"><p>72,60</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0022</p></td>      <td rowspan="1" colspan="1"><p>Daniela Bahiense de Oliveira Vargas</p></td>      <td rowspan="1" colspan="1"><p>68,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0017</p></td>      <td rowspan="1" colspan="1"><p>Renata Estevam</p></td>      <td rowspan="1" colspan="1"><p>65,20</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0007 | Thiara Cezana Gomes | 78,40 | 1º |
+| 0040 | Lucas Moraes Rufini de Souza | 73,50 | 2º |
+| 0033 | Angela Aparecida de Souza | 72,60 | 3º |
+| 0022 | Daniela Bahiense de Oliveira Vargas | 68,00 | 4º |
+| 0017 | Renata Estevam | 65,20 | 5º |
 
 ÁREA DE ESTUDO/DISCIPLINA: Turismo - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOME DO CANDIDATO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0010</p></td>      <td rowspan="1" colspan="1"><p>Rúbia Abreu Perini</p></td>      <td rowspan="1" colspan="1"><p>74,40</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0008</p></td>      <td rowspan="1" colspan="1"><p>Danilo Macruz Inácio</p></td>      <td rowspan="1" colspan="1"><p>70,40</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0031</p></td>      <td rowspan="1" colspan="1"><p>Osmar Monteiro da Silva</p></td>      <td rowspan="1" colspan="1"><p>68,30</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| **Nº DE INSCRIÇÃO** | NOME DO CANDIDATO | PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 0010 | Rúbia Abreu Perini | 74,40 | 1º |
+| 0008 | Danilo Macruz Inácio | 70,40 | 2º |
+| 0031 | Osmar Monteiro da Silva | 68,30 | 3º |
 
 HUDSON LUIZ COGO
 

@@ -31,7 +31,10 @@ Considerando a Portaria de Consolidação n° 6/GM/MS, de 28 de setembro de 2017
 
 **Parágrafo único.** O não atendimento às condições e características definidas nas Portarias nº 283/GM/MS, de 22 de fevereiro de 2005, e nas Portarias de Consolidação nº 5/GM/MS, de 28 de setembro de 2017 e nº 6/GM/MS, de 28 de setembro de 2017, pelos Municípios pleiteantes, implica, a qualquer tempo, no descredenciamento da Unidade de Saúde.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. M.</p></td><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFI-CAÇÃO</p></td><td><p>INCENTIVO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td><td><p>IMPLANTAÇÃO</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>VERA CRUZ</p></td><td><p>9144161</p></td><td><p>Municipal</p></td><td><p>II</p></td><td><p>R$75.000,00</p></td></tr></table>
+| UF | CÓD. M. | MUNICÍPIO | CÓDIGO NO CNES | TIPO DE REPASSE | CLASSIFI-CAÇÃO | INCENTIVO |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | CEO TIPO | IMPLANTAÇÃO |
+| SP | 355030 | VERA CRUZ | 9144161 | Municipal | II | R$75.000,00 |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência, em parcela única, do recurso de antecipação do incentivo financeiro de implantação para o Fundo Municipal de Saúde correspondente.
 

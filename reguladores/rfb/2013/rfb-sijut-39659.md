@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39659/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39659/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39659"
-sha256_texto: "7adc494941d56ede0c876efbaa504261321f4f724fd46085965256487dd303b5"
+sha256_texto: "b36f1f76ae676cf0013498c8dc2325d1bdece96c0f5e84fdf89b0faa9e3d92fe"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 16, de 18 de fevereiro de 2013
@@ -27,11 +27,15 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA E
 
 **Art. 2º** A responsabilidade aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Código/TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>FOLHA DE ALUMINIO EM    BOBINA, LIGA. (produtos adquiridos em diversas gramaturas e larguras </p>    </td>    <td>    <p>7607.1190</p>    </td>    <td>    <p>5% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Código/TIPI | Alíquota |
+| --- | --- | --- |
+| FOLHA DE ALUMINIO EM BOBINA, LIGA. (produtos adquiridos em diversas gramaturas e larguras | 7607.1190 | 5% |
 
 **Art. 3º** Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir:
 
-<table>   <tr>    <td>    <p>Descrição do Produto </p>    </td>    <td>    <p>Finalidade </p>    </td>    <td>    <p>Código/TIPI </p>    </td>    <td>    <p>Alíquota </p>    </td>   </tr>   <tr>    <td>    <p>Embalagem impressa    personalizada para produtos alimentícios, classificados nos capítulos da TIPI    (descritos abaixo) como: biscoitos, snacks, café, sorvete, cereais, sache de    condimentos, sopa, caldo, refresco em pó e bolo, em bobinas </p>    </td>    <td>    <p>Embalagem para produtos alimentícios    </p>    </td>    <td>    <p>76071990 </p>    </td>    <td>    <p>5% </p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código/TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Embalagem impressa personalizada para produtos alimentícios, classificados nos capítulos da TIPI (descritos abaixo) como: biscoitos, snacks, café, sorvete, cereais, sache de condimentos, sopa, caldo, refresco em pó e bolo, em bobinas | Embalagem para produtos alimentícios | 76071990 | 5% |
 
 **Art. 4º** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

@@ -23,11 +23,17 @@ A PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMET
 
 TABELA 1 - MESTRADO ACADÊMICO EM METROLOGIA - TURMA 2019
 
-<table><tr></tr><tr><td><p>Alunos Selecionados</p></td><td><p>Nível de Bolsa Concedida</p></td></tr><tr><td><p>Désirée Souza Gonçalves</p></td><td><p>DCT-7A 100%</p></td></tr></table>
+| Alunos Selecionados | Nível de Bolsa Concedida |
+| --- | --- |
+| Désirée Souza Gonçalves | DCT-7A 100% |
 
 TABELA 2 - DOUTORADO ACADÊMICO EM METROLOGIA - TURMA 2019
 
-<table><tr></tr><tr><td><p>Alunos Selecionados</p></td><td><p>Nível de Bolsa Concedida</p></td></tr><tr><td><p>André Luis Martins de Souza</p></td><td><p>DCT-5B 100%</p></td></tr><tr><td><p>Olívia Woyames Pinto</p></td><td><p>DCT-5B 100%</p></td></tr><tr><td><p>Ruan Carvalho Mayworm</p></td><td><p>DCT-5B 100%</p></td></tr></table>
+| Alunos Selecionados | Nível de Bolsa Concedida |
+| --- | --- |
+| André Luis Martins de Souza | DCT-5B 100% |
+| Olívia Woyames Pinto | DCT-5B 100% |
+| Ruan Carvalho Mayworm | DCT-5B 100% |
 
 **Art. 2º** As bolsas terão duração inicial de 12 (doze) meses, a contar de 01/05/2019, admitindo-se renovação, de acordo com a disponibilidade orçamentária e financeira, para cumprimento do cronograma de atividades do curso.
 

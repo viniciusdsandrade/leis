@@ -23,6 +23,8 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 220** - O **Secretário Executivo do Conselho Nacionalde Política Fazendária - CONFAZ** , no uso das atribuições que lhe sãoconferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e emcumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09 , de 03 de abrilde 2009, torna público que está habilitada a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) oseguinte estabelecimento:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     BORELLI INFORMÁTICA, EQUIPAMENTOS E SERVIÇOS  LTDA    </p>   </td>   <td>    <p>     07.960.570/0001-72    </p>   </td>   <td>    <p>     R. Com. Norberto, 326-Sl. 4    </p>    <p>     Centro    </p>    <p>     Guarapuava - PR    </p>    <p>     CEP: 85.010-140    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| BORELLI INFORMÁTICA, EQUIPAMENTOS E SERVIÇOS LTDA | 07.960.570/0001-72 | R. Com. Norberto, 326-Sl. 4<br>Centro<br>Guarapuava - PR<br>CEP: 85.010-140 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

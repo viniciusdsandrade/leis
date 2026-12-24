@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71404/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71404/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71404"
-sha256_texto: "d2b72edd5a0556db9fa7ebfeb15030fe2832fe3eeaaec8b084aba53ab97a8f86"
+sha256_texto: "5e528fa780f8b2c7cf2032e6e1b0111bc03ed356d58be535b8d3c0a1834824ed"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 25, de 3 de fevereiro de 2016
@@ -27,7 +27,13 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>10070.000585/0715-14</p>  			</td>  			<td>  				<p>11.217.375/0001-24</p>  			</td>  			<td>  				<p>ELETROPORT  				COMERCIO DE ELETRO ELETRONICOS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10070.000586/0715-69</p>  			</td>  			<td>  				<p>14.929.260/0001-50</p>  			</td>  			<td>  				<p>MEG  				FER COMERCIO DE FERRO E ACO LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10070.000589/0715-01</p>  			</td>  			<td>  				<p>97.541.798/0001-10</p>  			</td>  			<td>  				<p>COMEFERR  				COMERCIO DE FERRO LTDA</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10070.000588/0715-58</p>  			</td>  			<td>  				<p>11.178.038/0001-75</p>  			</td>  			<td>  				<p>ZIMBA  				COMERCIO DE SUBPRODUTOS BOVINOS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10070.000587/0715-11</p>  			</td>  			<td>  				<p>15.079.838/0001-90</p>  			</td>  			<td>  				<p>STN  				COMPANY COMERCIAL E REPRESENTACOES LTDA</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 10070.000585/0715-14 | 11.217.375/0001-24 | ELETROPORT COMERCIO DE ELETRO ELETRONICOS LTDA - ME |
+| 10070.000586/0715-69 | 14.929.260/0001-50 | MEG FER COMERCIO DE FERRO E ACO LTDA |
+| 10070.000589/0715-01 | 97.541.798/0001-10 | COMEFERR COMERCIO DE FERRO LTDA |
+| 10070.000588/0715-58 | 11.178.038/0001-75 | ZIMBA COMERCIO DE SUBPRODUTOS BOVINOS LTDA - ME |
+| 10070.000587/0715-11 | 15.079.838/0001-90 | STN COMPANY COMERCIAL E REPRESENTACOES LTDA |
 
 **Art. 2º** - Este Ato Declaratório EXECUTIVO entra em vigor na data de sua publicação.
 

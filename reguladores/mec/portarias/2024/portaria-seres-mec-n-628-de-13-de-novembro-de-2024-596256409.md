@@ -31,4 +31,6 @@ MARTA ABRAMO
 
 ANEXO (Autorização de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202126746</p></td>      <td rowspan="1" colspan="1"><p>MARKETING (Tecnológico)</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE UNITBRASIL</p></td>      <td rowspan="1" colspan="1"><p>ACADEMIA SUL-AMERICANA DE EDUCACAO E TREINAMENTOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>AVENIDA TIMBIRAS, 1228, - DE 74/75 AO FIM, CIDADE NOVA, MANAUS/AM</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202126746 | MARKETING (Tecnológico) | 150 | FACULDADE UNITBRASIL | ACADEMIA SUL-AMERICANA DE EDUCACAO E TREINAMENTOS LTDA | AVENIDA TIMBIRAS, 1228, - DE 74/75 AO FIM, CIDADE NOVA, MANAUS/AM |

@@ -29,7 +29,10 @@ Parágrafo 3 - A GTA mencionada neste artigo, deverá ser emitida com base na GT
 
 EGRESSOS DE EVENTOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV - SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº do processo SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1305-SP</p></td>      <td rowspan="1" colspan="1"><p>Isabela de Cássia Novais Matthes Rossi</p></td>      <td rowspan="1" colspan="1"><p>64.436</p></td>      <td rowspan="1" colspan="1"><p>21052.023713/2023-19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1306-SP</p></td>      <td rowspan="1" colspan="1"><p>Vitor Lucas Figueira dos Santos</p></td>      <td rowspan="1" colspan="1"><p>36.320</p></td>      <td rowspan="1" colspan="1"><p>21052.023697/2023-56</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV - SP nº | Nº do processo SEI |
+| --- | --- | --- | --- |
+| 1305-SP | Isabela de Cássia Novais Matthes Rossi | 64.436 | 21052.023713/2023-19 |
+| 1306-SP | Vitor Lucas Figueira dos Santos | 36.320 | 21052.023697/2023-56 |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2.013.
 

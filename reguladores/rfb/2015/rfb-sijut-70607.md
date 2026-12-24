@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70607/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70607/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70607"
-sha256_texto: "b8f0526cf21ef40f0176f956f37811dc43620b234b3ddf9521c8df0549ab3b40"
+sha256_texto: "354940413d227c91ce227fcb70f41a915a0d9baac97c0c0bf9b996470540c0df"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 78, de 21 de dezembro de 2015
@@ -27,7 +27,12 @@ O INSPETOR CHEFE ADJUNTO DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIR
 
 Novo segmento
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>Nome</p>  				</td>  				<td>  					<p>CPF</p>  				</td>  				<td>  					<p>Processo</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>EDUARDO  					LUIZ SOARES BARRETO</p>  				</td>  				<td>  					<p>118.659.057-20</p>  				</td>  				<td>  					<p>10074.720395/2015-45</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>GABRIEL  					HENRIQUE DE ARAUJO SANTOS</p>  				</td>  				<td>  					<p>137.685.477-52</p>  				</td>  				<td>  					<p>10074.720401/2015-64</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>ILANA  					FERREIRA AZEVEDO</p>  				</td>  				<td>  					<p>161.122.237-08</p>  				</td>  				<td>  					<p>10074.720440/2015-61</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>TIAGO  					SANTOS SENA</p>  				</td>  				<td>  					<p>130.737.757-22</p>  				</td>  				<td>  					<p>10074.720508/2015-11</p>  				</td>  			</tr>  		</table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| EDUARDO LUIZ SOARES BARRETO | 118.659.057-20 | 10074.720395/2015-45 |
+| GABRIEL HENRIQUE DE ARAUJO SANTOS | 137.685.477-52 | 10074.720401/2015-64 |
+| ILANA FERREIRA AZEVEDO | 161.122.237-08 | 10074.720440/2015-61 |
+| TIAGO SANTOS SENA | 130.737.757-22 | 10074.720508/2015-11 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -31,4 +31,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.438133/2017-32</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>XXX.124.526.XX</p></td>      <td rowspan="1" colspan="1"><p>LAURISSE MALUF FRANCO</p></td>      <td rowspan="1" colspan="1"><p>3101865</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>UBERABA</p></td>      <td rowspan="1" colspan="1"><p>14/03/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.438133/2017-32 | XXX.124.526.XX | LAURISSE MALUF FRANCO | 3101865 | MG | UBERABA | 14/03/2023 |

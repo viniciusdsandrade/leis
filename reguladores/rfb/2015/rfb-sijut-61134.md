@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61134/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61134/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61134"
-sha256_texto: "da31e9b59fe628cf08add178d21791eb99d1e67922ff893e925bb7780fbecde8"
+sha256_texto: "a23b72720d3f33d86b9eecf791aeba3920030977d9c5a587e641e316231425c7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 39, de 11 de fevereiro de 2015
@@ -31,7 +31,12 @@ DATA INÍCIO VIGÊNCIA: 02/02/2015
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME   				</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ANNA LEVINA   				</p>  			</td>  			<td>  				<p>063.069.657-85</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>MATTHIAS KUNZEL</p>  			</td>  			<td>  				<p>063.076.647-97</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>MICHAEL JAMES DOWNING</p>  			</td>  			<td>  				<p>063.069.687-09</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PETAR ZELENOVIC</p>  			</td>  			<td>  				<p>063.080.957-70</p>  			</td>  		</tr>  	</table>
+| NOME | CPF |
+| --- | --- |
+| ANNA LEVINA | 063.069.657-85 |
+| MATTHIAS KUNZEL | 063.076.647-97 |
+| MICHAEL JAMES DOWNING | 063.069.687-09 |
+| PETAR ZELENOVIC | 063.080.957-70 |
 
 **Art. 2º** - O aludido benefício será aplicado à matriz e a todos os seus estabelecimentos.
 

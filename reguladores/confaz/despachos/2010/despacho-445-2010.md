@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional – PAF – ECF Nºs.
 
 1\. Fundação Educacional Serra dos Órgãos - FESO
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Softguild Informática Ltda    </p>   </td>   <td>    <p>     39.446.331/0001-95    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  FSO0482010, nome: IPDV, versão: 1.0, código MD-5:  d9d7559e13f7e4cb8f42729955c7048a    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Softguild Informática Ltda | 39.446.331/0001-95 | Laudo de Análise Funcional de PAF-ECF número FSO0482010, nome: IPDV, versão: 1.0, código MD-5: d9d7559e13f7e4cb8f42729955c7048a |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

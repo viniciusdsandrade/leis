@@ -45,6 +45,8 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Portaria de Habilitação</p></td><td><p>Classificação anterior da Habilitação</p></td><td><p>Nova</p><p>Classificação da Habilitação</p></td><td><p></p><p>CÓD</p></td><td><p></p><p>Valor do acréscimo</p><p>anual no Teto MAC</p><p></p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p></p><p>Proposta</p><p></p></td></tr><tr><td><p>GO</p></td><td><p>Mineiros</p></td><td><p>521310</p></td><td><p>7813767</p></td><td><p>Nº 3.150/GM/MS, de 28/12/2016</p></td><td><p>UPA 24h</p><p>Porte I</p></td><td><p>UPA 24h</p><p>Opção V (6 médicos)</p></td><td><p>82.42</p></td><td><p>R$ 900.000,00</p></td><td><p>25000.480133/</p><p>2017-35</p></td><td><p>Municipal</p></td><td><p>17644</p></td></tr></table>
+| UF | Município | IBGE | CNES | Portaria de Habilitação | Classificação anterior da Habilitação | Nova<br>Classificação da Habilitação | CÓD | Valor do acréscimo<br>anual no Teto MAC | SIPAR | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Mineiros | 521310 | 7813767 | Nº 3.150/GM/MS, de 28/12/2016 | UPA 24h<br>Porte I | UPA 24h<br>Opção V (6 médicos) | 82.42 | R$ 900.000,00 | 25000.480133/<br>2017-35 | Municipal | 17644 |
 
-<table><tr></tr><tr><td><p>TOTAL IMPACTO ANUAL R$ 900.000,00</p></td></tr></table>
+TOTAL IMPACTO ANUAL R$ 900.000,00

@@ -41,7 +41,15 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 03 MG 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericórdia de Passos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 23.278.898/0001-60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2775999</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Santa Casa, nº 164, Bairro: Santa Casa, Passos/MG, CEP: 37.904-020.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 03 MG 09
+
+I - denominação: Irmandade da Santa Casa de Misericórdia de Passos
+
+II - CNPJ: 23.278.898/0001-60
+
+III - CNES: 2775999
+
+IV - endereço: Rua Santa Casa, nº 164, Bairro: Santa Casa, Passos/MG, CEP: 37.904-020.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,11 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 MG 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Patrick Jones Figueiredo, oftalmologista, CRM 27323 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Patrick Reis Morais, oftalmologista, CRM 37075 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 01 MG 10
+
+I - responsável técnico: Patrick Jones Figueiredo, oftalmologista, CRM 27323 - MG;
+
+II - membro: Patrick Reis Morais, oftalmologista, CRM 37075 - MG.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento de saúde e equipe especializada - terão validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

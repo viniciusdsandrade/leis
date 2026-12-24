@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62416/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62416/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62416"
-sha256_texto: "92db1e1c031d32a708e765dd3eec1cbece200f2bfe44ae1b6947ff5b6cd1bdd2"
+sha256_texto: "7d36fca8d87d96136c3cea2de87450093223dacab26d7af93ca531e85ef2e875"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 31, de 23 de março de 2015
@@ -25,6 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, tendo em vista a constatação de vício no ato de inscrição praticado perante o CNPJ, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE  EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DANTE  			BRASIL HOMERO BABBON 04242920253</p>  		</td>  		<td>  			<p>12.649.718/0001-92</p>  		</td>  		<td>  			<p>13210.720045/2015-65</p>  		</td>  		<td>  			<p>09/10/2010</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DOMINGOS  			SOUZA DAS MERCE 17272610204</p>  		</td>  		<td>  			<p>11.968.271/0001-51</p>  		</td>  		<td>  			<p>13210.720046/2015-18</p>  		</td>  		<td>  			<p>19/05/2010</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSE  			NEVES PINTO 09332391220</p>  		</td>  		<td>  			<p>12.944.318/0001-00</p>  		</td>  		<td>  			<p>13210.720047/2015-54</p>  		</td>  		<td>  			<p>01/12/2010</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COSMIO  			BERTOLDO DA SILVA 47182016249</p>  		</td>  		<td>  			<p>13.037.884/0001-09</p>  		</td>  		<td>  			<p>13210.720048/2015-07</p>  		</td>  		<td>  			<p>22/12/2010</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARCOS  			FERREIRA 02314756916</p>  		</td>  		<td>  			<p>13.643.467/0001-00</p>  		</td>  		<td>  			<p>13921.720047/2015-38</p>  		</td>  		<td>  			<p>14/05/2011</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| DANTE BRASIL HOMERO BABBON 04242920253 | 12.649.718/0001-92 | 13210.720045/2015-65 | 09/10/2010 |
+| DOMINGOS SOUZA DAS MERCE 17272610204 | 11.968.271/0001-51 | 13210.720046/2015-18 | 19/05/2010 |
+| JOSE NEVES PINTO 09332391220 | 12.944.318/0001-00 | 13210.720047/2015-54 | 01/12/2010 |
+| COSMIO BERTOLDO DA SILVA 47182016249 | 13.037.884/0001-09 | 13210.720048/2015-07 | 22/12/2010 |
+| MARCOS FERREIRA 02314756916 | 13.643.467/0001-00 | 13921.720047/2015-38 | 14/05/2011 |
 
 ARTHUR CEZAR ROCHA CAZELLA

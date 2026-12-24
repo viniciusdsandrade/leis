@@ -25,19 +25,27 @@ Considerando o disposto nas Diretrizes nºs 5, 6, 7, 8, 11 e 12, de 5 abril de 2
 
 **Art. 1º** A alíquota**ad valorem**do Imposto de Importação da mercadoria classificada na Nomenclatura Comum do Mercosul, fica alterada para dois por cento por um período de doze meses conforme quota discriminada a seguir:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Quota</p></td></tr><tr><td><p>7502.10.10</p></td><td><p>Catodos</p></td><td><p>7.200 toneladas</p></td></tr></table>
+| NCM | Descrição | Quota |
+| --- | --- | --- |
+| 7502.10.10 | Catodos | 7.200 toneladas |
 
 **Parágrafo único.** A alíquota correspondente ao código 7502.10.10 da Nomenclatura Comum do Mercosul constante do Anexo I da Resolução nº 125, de 15 de dezembro de 2016, passa a ser assinalada com o sinal gráfico "\*\*" enquanto vigorar a referida redução tarifária.
 
 **Art. 2º** A alíquota**ad valorem**do Imposto de Importação da mercadoria classificada na Nomenclatura Comum do Mercosul, fica alterada para dois por cento por um período de doze meses a partir de 24 de abril de 2018 conforme quota discriminada a seguir:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Quota</p></td></tr><tr><td><p>2823.00.10</p></td><td><p>Tipo anatase</p></td><td><p>8.000 toneladas</p></td></tr></table>
+| NCM | Descrição | Quota |
+| --- | --- | --- |
+| 2823.00.10 | Tipo anatase | 8.000 toneladas |
 
 **Parágrafo único.** A alíquota correspondente ao código 2823.00.10 da Nomenclatura Comum do Mercosul constantes do Anexo I da Resolução nº 125, de 2016, permanece assinalada com o sinal gráfico "\*\*" enquanto vigorar a referida redução tarifária.
 
 **Art. 3º** As alíquotas**ad valorem**do Imposto de Importação das mercadorias classificadas na Nomenclatura Comum do Mercosul, ficam alteradas para dois por cento por um período de doze meses a partir de 11 de maio de 2018 conforme quota discriminadas a seguir:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Quota</p></td></tr><tr><td><p>1513.29.10</p></td><td><p>De amêndoa de palma (palmiste) (coconote)</p></td><td><p>224.785 toneladas</p></td></tr><tr><td><p>8535.90.00</p></td><td><p>Outros</p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - Comutador de tensão com derivações sob carga, com ampolas à vácuo, para tensão nominal de 15 kV até 362 kV e corrente de 250 A até 3.000 A</p></td><td><p>500 unidades</p></td></tr></table>
+| NCM | Descrição | Quota |
+| --- | --- | --- |
+| 1513.29.10 | De amêndoa de palma (palmiste) (coconote) | 224.785 toneladas |
+| 8535.90.00 | Outros |  |
+|  | Ex 001 - Comutador de tensão com derivações sob carga, com ampolas à vácuo, para tensão nominal de 15 kV até 362 kV e corrente de 250 A até 3.000 A | 500 unidades |
 
 **Parágrafo único.** As alíquotas correspondentes aos códigos 1513.29.10 e 8535.90.00 da Nomenclatura Comum do Mercosul constantes do Anexo I da Resolução nº 125, de 2016 permanece assinalada com o sinal gráfico "\*\*" enquanto vigorar a referida redução tarifária.
 

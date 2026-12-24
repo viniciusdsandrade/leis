@@ -43,4 +43,8 @@ ANTONIO JOSÉ GONÇALVES HENRIQUES
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTE</p></td><td><p>CNPJ</p></td><td><p>NÚMERO PROGRAMAÇÃO</p></td><td><p>EMENDA</p></td><td><p>AÇÃO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>VALOR DE CUSTEIO</p></td><td><p>VALOR DE INVESTIMENTO</p></td><td><p>VALOR TOTAL DA PROGRAMAÇÃO</p></td></tr><tr><td><p>RS</p></td><td><p>CACHOEIRINHA</p></td><td><p>FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL DE CACHOEIRINHA</p></td><td><p>14.847.292/0001-07</p></td><td><p>430310320180001</p></td><td><p>-</p></td><td><p>2A69</p></td><td><p>0824420372A690001</p></td><td><p>R$ 192.000,00</p></td><td><p>R$ -</p></td><td><p>R$ 192.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>CHAPADA</p></td><td><p>FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL DE CHAPADA</p></td><td><p>14.308.499/0001-03</p></td><td><p>430530620180001</p></td><td><p>-</p></td><td><p>2A69</p></td><td><p>0824420372A690001</p></td><td><p>R$ 124.800,00</p></td><td><p>R$ -</p></td><td><p>R$ 124.800,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>R$ 316.800,00</p></td><td><p>R$ -</p></td><td><p>R$ 316.800,00</p></td></tr></table>
+| UF | MUNICÍPIO | ENTE | CNPJ | NÚMERO PROGRAMAÇÃO | EMENDA | AÇÃO | FUNCIONAL PROGRAMÁTICA | VALOR DE CUSTEIO | VALOR DE INVESTIMENTO | VALOR TOTAL DA PROGRAMAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | CACHOEIRINHA | FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL DE CACHOEIRINHA | 14.847.292/0001-07 | 430310320180001 | - | 2A69 | 0824420372A690001 | R$ 192.000,00 | R$ - | R$ 192.000,00 |
+| RS | CHAPADA | FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL DE CHAPADA | 14.308.499/0001-03 | 430530620180001 | - | 2A69 | 0824420372A690001 | R$ 124.800,00 | R$ - | R$ 124.800,00 |
+| Total Geral | R$ 316.800,00 | R$ - | R$ 316.800,00 |  |  |  |  |  |  |  |

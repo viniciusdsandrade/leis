@@ -27,7 +27,16 @@ O **Secretário-Executivo da Secretaria-Executiva do Conselho Nacional de Polít
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>CALENDÁRIO 2024</strong></p> </td> </tr><tr><td> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA DO CONVÊNIO ICMS 110/07;</p> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 199/22;</p> <p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 15/23</p> </td> <td> <p>MÊS DE TRANSMISSÃO</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>1</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>2 e 3</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>4 e 8</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>1,2,3,4,8</p> </td> </tr><tr><td> <p>V – a</p> </td> <td> <p>Até dia 13</p> </td> </tr><tr><td> <p>V – b</p> </td> <td> <p>Até dia 23</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>CALENDÁRIO 2024</strong></td></tr>
+<tr><td>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA DO CONVÊNIO ICMS 110/07;<br>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 199/22;<br>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 15/23</td><td>MÊS DE TRANSMISSÃO</td></tr>
+<tr><td>I</td><td>1</td></tr>
+<tr><td>II</td><td>2 e 3</td></tr>
+<tr><td>III</td><td>4 e 8</td></tr>
+<tr><td>IV</td><td>1,2,3,4,8</td></tr>
+<tr><td>V – a</td><td>Até dia 13</td></tr>
+<tr><td>V – b</td><td>Até dia 23</td></tr>
+</table>
 
 ”.
 

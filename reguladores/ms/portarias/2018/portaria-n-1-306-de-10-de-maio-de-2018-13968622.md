@@ -37,7 +37,11 @@ Considerando a inserção de leitos de enfermaria clínica de retaguarda no Cada
 
 **Art. 2º** Os recursos financeiros estabelecidos no art. 1° desta Portaria referem-se ao custeio de 5 (cinco) leitos de enfermaria clínica de retaguarda novos e 5 (cinco) leitos existentes qualificados, disponíveis ao SUS, do Hospital São Camilo, CNES 2385880, localizado no Município de Imbituba/SC, previstos no Plano de Ação Regional da Rede de Atenção às Urgências e Emergências do Estado e Municípios de Santa Catarina, constante da Portaria nº 3.408/GM/MS, de 29 de dezembro de 2016, conforme a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>Leitos de enfermaria clínica de retaguarda</p></td><td><p>Valor anual</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Novos</p></td><td><p>Qualificados</p></td><td></td></tr><tr><td><p>SC</p></td><td><p>Imbituba</p></td><td><p>2385880</p></td><td><p>Hospital São Camilo</p></td><td><p>Estadual</p></td><td><p>5</p></td><td><p>5</p></td><td><p>R$ 775.625,00</p></td></tr><tr><td><p>Total</p></td><td><p>R$ 465.375,00</p></td><td><p>R$ 310.250,00</p></td><td></td></tr></table>
+| UF | Município | CNES | Estabelecimento | Gestão | Leitos de enfermaria clínica de retaguarda | Valor anual |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | Novos | Qualificados |  |
+| SC | Imbituba | 2385880 | Hospital São Camilo | Estadual | 5 | 5 | R$ 775.625,00 |
+| Total | R$ 465.375,00 | R$ 310.250,00 |  |  |  |  |  |
 
 **Art. 3º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência, regular e automática, dos recursos estabelecidos no art. 1º desta Portaria, em parcelas mensais, ao Fundo Estadual de Saúde de Santa Catarina, mediante processo autorizativo encaminhado pela Secretaria responsável pelo programa de trabalho.
 

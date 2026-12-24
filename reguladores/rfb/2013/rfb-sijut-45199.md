@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45199/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45199/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45199"
-sha256_texto: "eebc0faf96ea34bcd76328de92e631be5bb0da9b13afb5b380ee3222f27d7ace"
+sha256_texto: "cab74df6e1ab036f49f0f405a07756205ff80e823358908bb7002b96b379a36d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 4, de 26 de agosto de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação do CNPJ da pessoa jurídica excluída
 
-<table>   <tr>    <td>    <p>03.568.782/0001-58</p>    </td>    <td>    <p>MARIA ROASNAGELA DA    SILVA - ME</p>    </td>   </tr>  </table>
+| 03.568.782/0001-58 | MARIA ROASNAGELA DA SILVA - ME |
+| --- | --- |

@@ -33,7 +33,9 @@ Considerando a correspondente avaliação pelo Departamento de Atenção Hospita
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar no montante anual de 199.934,16 (cento e noventa e nove mil, novecentos e trinta e quatro reais e dezesseis centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado do Rio Grande do Sul, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>NOME FANTASIA</p></td><td><p>VALOR MENSAL</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>2228556</p></td><td><p>HOSPITAL NOSSA SENHORA MEDIANEIRA DE PLANALTO/RS</p></td><td><p>R$ 16.661,18</p></td><td><p>R$ 199.934,16</p></td></tr></table>
+| CNES | NOME FANTASIA | VALOR MENSAL | VALOR ANUAL |
+| --- | --- | --- | --- |
+| 2228556 | HOSPITAL NOSSA SENHORA MEDIANEIRA DE PLANALTO/RS | R$ 16.661,18 | R$ 199.934,16 |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência, regular e automática, do montante estabelecido no art. 1º, ao Fundo Estadual de Saúde do Rio Grande do Sul, em parcelas mensais, mediante processo autorizativo encaminhado pela Secretaria de Atenção Especializada à Saúde.
 

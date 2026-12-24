@@ -27,15 +27,32 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 I - os itens 4 e 5 no campo referente ao Estado da Bahia:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>03.342.704/0001-30</p></td>      <td rowspan="1" colspan="1"><p>053.780.638</p></td>      <td rowspan="1" colspan="1"><p>PETRORECONCAVO S/A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>40.768.701/0001-90</p></td>      <td rowspan="1" colspan="1"><p>176.379.209</p></td>      <td rowspan="1" colspan="1"><p>SPE MIRANGA S/A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>4</td><td>BA</td><td>03.342.704/0001-30</td><td>053.780.638</td><td>PETRORECONCAVO S/A.</td></tr>
+<tr><td>5</td><td>BA</td><td>40.768.701/0001-90</td><td>176.379.209</td><td>SPE MIRANGA S/A.</td></tr>
+</table>
 
 II - o campo referente ao Estado do Espírito Santo, com o item 1:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: ESPÍRITO SANTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/0118-12</p></td>      <td rowspan="1" colspan="1"><p>082.472.93-9</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S A PETROBRAS (UTGC)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: ESPÍRITO SANTO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>1</td><td>ES</td><td>33.000.167/0118-12</td><td>082.472.93-9</td><td>PETROLEO BRASILEIRO S A PETROBRAS (UTGC)</td></tr>
+</table>
 
 III - os itens 12 e 13 no campo referente ao Estado do Rio de Janeiro:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>10.456.016/0028-87</p></td>      <td rowspan="1" colspan="1"><p>87.271.277</p></td>      <td rowspan="1" colspan="1"><p>SHELL BRASIL PETROLEO LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>10.456.016/0026-15</p></td>      <td rowspan="1" colspan="1"><p>87.271.269</p></td>      <td rowspan="1" colspan="1"><p>SHELL BRASIL PETROLEO LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>12</td><td>RJ</td><td>10.456.016/0028-87</td><td>87.271.277</td><td>SHELL BRASIL PETROLEO LTDA</td></tr>
+<tr><td>13</td><td>RJ</td><td>10.456.016/0026-15</td><td>87.271.269</td><td>SHELL BRASIL PETROLEO LTDA</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

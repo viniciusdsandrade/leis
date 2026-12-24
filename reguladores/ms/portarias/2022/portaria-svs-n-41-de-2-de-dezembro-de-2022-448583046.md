@@ -35,4 +35,6 @@ ARNALDO CORREIA DE MEDEIROS
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Incentivo - Parcela única (R$)</p></td>      <td rowspan="1" colspan="1"><p>Repasse anual (R$)</p></td>      <td rowspan="1" colspan="1"><p>TOTAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>2211001</p></td>      <td rowspan="1" colspan="1"><p>TERESINA</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>CEREST</p></td>      <td rowspan="1" colspan="1"><p>82.40 - CEREST REGIONAL</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>      <td rowspan="1" colspan="1"><p>360.0000,00</p></td>      <td rowspan="1" colspan="1"><p>410.000,00</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | DESCRIÇÃO | CÓDIGO DA HABILITAÇÃO | Incentivo - Parcela única (R$) | Repasse anual (R$) | TOTAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | 2211001 | TERESINA | ESTADUAL | CEREST | 82.40 - CEREST REGIONAL | 50.000,00 | 360.0000,00 | 410.000,00 |

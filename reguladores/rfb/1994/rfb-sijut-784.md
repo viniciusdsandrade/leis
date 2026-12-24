@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/784/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/784/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "784"
-sha256_texto: "aa28a29a27ec594e315671ac131d2f84baf80e0cfab8048c8ac19e353f1d7d86"
+sha256_texto: "75fdbc124ca9bf55319b1d7cef57d90844a0bf96f73df6e69d0fd761e7074087"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 10, de 28 de janeiro de 1994
@@ -31,7 +31,25 @@ TABELA I
 
 CLASSES IPI-CR$ CLASSES IPI-CR$ CLASSES IPI-CR$ A 26,32 I 123,68 R 732,10 B 31,67 J 150,05 S 893,28 C 38,21 K 183,46 T 1.089,47 D 45,92 L 223,01 U 1.328,82 E 56,55 M 271,85 V 1.621,13 F 68,89 N 331,60 X 1.976,90 G 82,98 O 403,83 Y 2.412,33 H 100,67 P 492,67 Z 3.590,03 Q 599,76
 
-<table>    <tr>      <td>         CLASSES  IPI-CR$ CLASSES  IPI-CR$  CLASSES  IPI-CR$          </td>    </tr>    <tr>      <td>         A          26,32    I       123,68     R       732,10          </td>    </tr>    <tr>      <td>         B          31,67    J       150,05     S       893,28          </td>    </tr>    <tr>      <td>         C          38,21    K       183,46     T     1.089,47          </td>    </tr>    <tr>      <td>         D          45,92    L       223,01     U     1.328,82          </td>    </tr>    <tr>      <td>         E          56,55    M       271,85     V     1.621,13          </td>    </tr>    <tr>      <td>         F          68,89    N       331,60     X     1.976,90          </td>    </tr>    <tr>      <td>         G          82,98    O       403,83     Y     2.412,33          </td>    </tr>    <tr>      <td>         H         100,67    P       492,67     Z     3.590,03          </td>    </tr>    <tr>      <td>                             Q       599,76          </td>    </tr>  </table>
+CLASSES IPI-CR$ CLASSES IPI-CR$ CLASSES IPI-CR$
+
+A 26,32 I 123,68 R 732,10
+
+B 31,67 J 150,05 S 893,28
+
+C 38,21 K 183,46 T 1.089,47
+
+D 45,92 L 223,01 U 1.328,82
+
+E 56,55 M 271,85 V 1.621,13
+
+F 68,89 N 331,60 X 1.976,90
+
+G 82,98 O 403,83 Y 2.412,33
+
+H 100,67 P 492,67 Z 3.590,03
+
+Q 599,76
 
 TABELA II
 

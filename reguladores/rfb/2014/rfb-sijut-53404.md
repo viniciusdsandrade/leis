@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53404/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53404/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53404"
-sha256_texto: "443fbc80b6f24ef0afeb210db0ec0106f7908fed23a7985a4168e5fea8bf1b71"
+sha256_texto: "d4086a412d171eb2155b3c71ffd0e123ddf3fbf3c9306c9b1ba872212c6738b7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 141, de 16 de junho de 2014
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art.1º** - TORNAR INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da sociedade abaixo, conforme os artigos 22 e 39, inciso I, da Instrução Normativa RFB nº 1.470/2014, em virtude de não ter sido localizada em seu domicílio tributário:
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p> INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>18470.723702/2014-06</p>  			</td>  			<td>  				<p>02.663.233/0001-08</p>  			</td>  			<td>  				<p>REDES  				- COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO  				LTDA.</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 18470.723702/2014-06 | 02.663.233/0001-08 | REDES - COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO LTDA. |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

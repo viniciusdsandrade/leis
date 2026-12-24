@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68893/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68893/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68893"
-sha256_texto: "8c696f93d0201fdafa2667d31a211548b68c2f419de6b0ba581414c3db0d5be4"
+sha256_texto: "3b155634b5e9b627f3240489b5786a88b96e26c1135188ea145798daff377b69"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 197, de 27 de outubro de 2015
@@ -41,4 +41,4 @@ Relação dos CNPJs e CPFs dos sujeitos passivos excluídos do Parcelamento Exce
 
 Novo segmento
 
-<table>  	<col>  	<tr>  		<td>  			<p>00.298.956/0001-11  			  			</p>  		</td>  	</tr>  </table>
+00.298.956/0001-11

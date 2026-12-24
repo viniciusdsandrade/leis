@@ -93,4 +93,15 @@ VII - 0808.10.00 (Maçã).
 
 Tabela: Número máximo de notificações internacionais por produto
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="3"><p>Natureza do problema relatado na Notificação Internacional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"><p>Presença de contaminantes</p></td>      <td rowspan="1" colspan="1"><p>Presença de Resíduos</p></td>      <td rowspan="1" colspan="1"><p>Outras não conformidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pimenta do Gênero Piper, não triturada nem em pó</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Castanha do Brasil com e sem casca</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uva</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manga</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Melão</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mamão</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maçã</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td colspan="3">Natureza do problema relatado na Notificação Internacional</td></tr>
+<tr><td>Produto</td><td>Presença de contaminantes</td><td>Presença de Resíduos</td><td>Outras não conformidades</td></tr>
+<tr><td>Pimenta do Gênero Piper, não triturada nem em pó</td><td>6</td><td>2</td><td>2</td></tr>
+<tr><td>Castanha do Brasil com e sem casca</td><td>2</td><td>2</td><td>2</td></tr>
+<tr><td>Uva</td><td>2</td><td>2</td><td>2</td></tr>
+<tr><td>Manga</td><td>2</td><td>2</td><td>2</td></tr>
+<tr><td>Melão</td><td>2</td><td>2</td><td>2</td></tr>
+<tr><td>Mamão</td><td>2</td><td>2</td><td>2</td></tr>
+<tr><td>Maçã</td><td>2</td><td>2</td><td>2</td></tr>
+</table>

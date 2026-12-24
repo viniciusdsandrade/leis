@@ -35,6 +35,20 @@ ANEXO ÚNICO DA PORTARIA-TCU Nº 207, DE 23 DE DEZEMBRO DE 2020
 
 Em Reais
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>Mês</p></td><td rowspan="1" colspan="1"><p>Pessoal e Encargos Sociais</p></td><td rowspan="1" colspan="1"><p>Outras Despesas Correntes e Capital</p></td><td rowspan="1" colspan="1"><p>Total Mensal</p></td></tr><tr><td rowspan="1" colspan="1"><p>Janeiro</p></td><td rowspan="1" colspan="1"><p>169.243.351,00</p></td><td rowspan="1" colspan="1"><p>26.716.259,00</p></td><td rowspan="1" colspan="1"><p>195.959.610,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Fevereiro</p></td><td rowspan="1" colspan="1"><p>158.565.602,00</p></td><td rowspan="1" colspan="1"><p>26.716.259,00</p></td><td rowspan="1" colspan="1"><p>185.281.861,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Março</p></td><td rowspan="1" colspan="1"><p>158.565.602,00</p></td><td rowspan="1" colspan="1"><p>26.716.259,00</p></td><td rowspan="1" colspan="1"><p>185.281.861,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Abril</p></td><td rowspan="1" colspan="1"><p>158.565.602,00</p></td><td rowspan="1" colspan="1"><p>26.716.259,00</p></td><td rowspan="1" colspan="1"><p>185.281.861,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Maio</p></td><td rowspan="1" colspan="1"><p>158.565.602,00</p></td><td rowspan="1" colspan="1"><p>26.716.259,00</p></td><td rowspan="1" colspan="1"><p>185.281.861,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Junho</p></td><td rowspan="1" colspan="1"><p>158.565.602,00</p></td><td rowspan="1" colspan="1"><p>26.716.260,00</p></td><td rowspan="1" colspan="1"><p>185.281.862,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Julho</p></td><td rowspan="1" colspan="1"><p>158.565.602,00</p></td><td rowspan="1" colspan="1"><p>26.716.260,00</p></td><td rowspan="1" colspan="1"><p>185.281.862,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Agosto</p></td><td rowspan="1" colspan="1"><p>158.565.601,00</p></td><td rowspan="1" colspan="1"><p>26.716.260,00</p></td><td rowspan="1" colspan="1"><p>185.281.861,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Setembro</p></td><td rowspan="1" colspan="1"><p>158.565.601,00</p></td><td rowspan="1" colspan="1"><p>26.716.260,00</p></td><td rowspan="1" colspan="1"><p>185.281.861,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Outubro</p></td><td rowspan="1" colspan="1"><p>158.565.601,00</p></td><td rowspan="1" colspan="1"><p>26.716.260,00</p></td><td rowspan="1" colspan="1"><p>185.281.861,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Novembro</p></td><td rowspan="1" colspan="1"><p>173.565.601,00</p></td><td rowspan="1" colspan="1"><p>10.304.087,00</p></td><td rowspan="1" colspan="1"><p>183.869.688,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Dezembro</p></td><td rowspan="1" colspan="1"><p>157.715.579,00</p></td><td rowspan="1" colspan="1"><p>26.628.430,00</p></td><td rowspan="1" colspan="1"><p>184.344.009,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>Total</p></td><td rowspan="1" colspan="1"><p>1.927.614.946,00</p></td><td rowspan="1" colspan="1"><p>304.095.112,00</p></td><td rowspan="1" colspan="1"><p>2.231.710.058,00</p></td></tr></tbody></table>
+| Mês | Pessoal e Encargos Sociais | Outras Despesas Correntes e Capital | Total Mensal |
+| --- | --- | --- | --- |
+| Janeiro | 169.243.351,00 | 26.716.259,00 | 195.959.610,00 |
+| Fevereiro | 158.565.602,00 | 26.716.259,00 | 185.281.861,00 |
+| Março | 158.565.602,00 | 26.716.259,00 | 185.281.861,00 |
+| Abril | 158.565.602,00 | 26.716.259,00 | 185.281.861,00 |
+| Maio | 158.565.602,00 | 26.716.259,00 | 185.281.861,00 |
+| Junho | 158.565.602,00 | 26.716.260,00 | 185.281.862,00 |
+| Julho | 158.565.602,00 | 26.716.260,00 | 185.281.862,00 |
+| Agosto | 158.565.601,00 | 26.716.260,00 | 185.281.861,00 |
+| Setembro | 158.565.601,00 | 26.716.260,00 | 185.281.861,00 |
+| Outubro | 158.565.601,00 | 26.716.260,00 | 185.281.861,00 |
+| Novembro | 173.565.601,00 | 10.304.087,00 | 183.869.688,00 |
+| Dezembro | 157.715.579,00 | 26.628.430,00 | 184.344.009,00 |
+| Total | 1.927.614.946,00 | 304.095.112,00 | 2.231.710.058,00 |
 
 "

@@ -33,7 +33,9 @@ CONVÊNIO
 
 Fica acrescentado o item a seguir indicado no Anexo I do Convênio ICM 04/89 , de 21 de fevereiro de 1989.
 
-<table><tr><td>               <p>      SEQ     </p>    </td>    <td>               <p>      ENTIDADE     </p>    </td>    <td>               <p>      NATUREZA     </p>    </td>    <td>               <p>      SEDE     </p>    </td>   </tr><tr><td>               <p>      109     </p>    </td>    <td>               <p>      IRIDIUM SUDAMÉRICA-BRASIL LTDA     </p>    </td>    <td>               <p>      4     </p>    </td>    <td>               <p>      Rio de Janeiro     </p>    </td>   </tr></table>
+| SEQ | ENTIDADE | NATUREZA | SEDE |
+| --- | --- | --- | --- |
+| 109 | IRIDIUM SUDAMÉRICA-BRASIL LTDA | 4 | Rio de Janeiro |
 
 Cláusula segunda
 

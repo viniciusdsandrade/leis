@@ -21,7 +21,17 @@ O VICE-REITOR DA UNIVERSIDADE FEDERAL DE SERGIPE, NO EXERCÍCIO DA REITORIA, no 
 
 **Art. 1º** - Homologar o resultado do Concurso Público de Provas e Títulos para Professor Efetivo do Departamento de Educação e Ciências Agrárias e da Terra/Campus do Sertão, objeto do Edital nº 001/2022, publicado no D.O.U. em 21/01/2022, e no Correio de Sergipe em 22/01/2022, retificado através dos Editais de Retificação nº 1, 2 e 3, publicados no DOU em 10/02/2022, 07/03/2022 e 26/04/2022, respectivamente, e Edital Complementar, publicado no D.O.U em 18/03/2022, conforme informações que seguem:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Matérias de Ensino</strong></p></td>      <td rowspan="1" colspan="1"><p>I, II, III e IV Bloco Comum</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Disciplinas</strong></p></td>      <td rowspan="1" colspan="1"><p>Ações Integradas em Ciências Agrárias I, II, III, IV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Cargo/Nível</strong></p></td>      <td rowspan="1" colspan="1"><p>Adjunto-A - Nível I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Regime de Trabalho</strong></p></td>      <td rowspan="1" colspan="1"><p>Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Resultado Final</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Ampla Concorrência</strong></p></td>      <td rowspan="1" colspan="1"><p>1º LUGAR: CECÍLIA TAYSE MUNIZ TEIXEIRA - 72,71</p><p>2º LUGAR: FLÁVIO MARQUES CASTANHO BARRERO - 72,27</p><p>3º LUGAR: GEUSA DA PURIFICAÇÃO PEREIRA - 71,40</p><p>4º LUGAR: DÉBORA MOREIRA DE OLIVEIRA MOURA - 71,22</p><p>5º LUGAR: FÁBIO NASCIMENTO DE JESUS - 66,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Cotas (Lei nº 12.990/2014)</strong></p></td>      <td rowspan="1" colspan="1"><p>1º LUGAR: GEUSA DA PURIFICAÇÃO PEREIRA - 71,40</p><p>2º LUGAR: FÁBIO NASCIMENTO DE JESUS - 66,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Cotas (Decreto nº 3.298/1999)</strong></p></td>      <td rowspan="1" colspan="1"><p>Nenhum candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Matérias de Ensino</strong></td><td>I, II, III e IV Bloco Comum</td></tr>
+<tr><td><strong>Disciplinas</strong></td><td>Ações Integradas em Ciências Agrárias I, II, III, IV</td></tr>
+<tr><td><strong>Cargo/Nível</strong></td><td>Adjunto-A - Nível I</td></tr>
+<tr><td><strong>Regime de Trabalho</strong></td><td>Dedicação Exclusiva</td></tr>
+<tr><td colspan="2"><strong>Resultado Final</strong></td></tr>
+<tr><td><strong>Ampla Concorrência</strong></td><td>1º LUGAR: CECÍLIA TAYSE MUNIZ TEIXEIRA - 72,71<br>2º LUGAR: FLÁVIO MARQUES CASTANHO BARRERO - 72,27<br>3º LUGAR: GEUSA DA PURIFICAÇÃO PEREIRA - 71,40<br>4º LUGAR: DÉBORA MOREIRA DE OLIVEIRA MOURA - 71,22<br>5º LUGAR: FÁBIO NASCIMENTO DE JESUS - 66,84</td></tr>
+<tr><td><strong>Cotas (Lei nº 12.990/2014)</strong></td><td>1º LUGAR: GEUSA DA PURIFICAÇÃO PEREIRA - 71,40<br>2º LUGAR: FÁBIO NASCIMENTO DE JESUS - 66,84</td></tr>
+<tr><td><strong>Cotas (Decreto nº 3.298/1999)</strong></td><td>Nenhum candidato aprovado</td></tr>
+</table>
 
 **Art. 2º** - Esta PORTARIA entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -39,7 +39,16 @@ Considerando a solicitação de redistribuição da cota anual para cadastro de 
 
 **Art. 1º** Fica redistribuída a cota anual para cadastro de novos doadores voluntários de medula óssea do estado de São Paulo na forma do quadro a seguir:
 
-<table><tr></tr><tr><td><p>Resolução CIB/SP</p></td><td><p>Município/UF</p></td><td></td><td><p>Gestão</p></td><td><p>Laboratório</p></td><td><p>Número de Cadastros de DVMO/ano</p></td></tr><tr><td><p>Nº13/2018</p></td><td><p>Ribeirão Preto/SP</p></td><td></td><td><p>Estadual</p></td><td><p>Fundação Hemocentro de Ribeirão Preto</p><p>CNES: 2047438</p></td><td><p>25.970</p></td></tr><tr><td></td><td><p>Campinas/SP</p></td><td></td><td><p>Estadual</p></td><td><p>Universidade Estadual de Campinas</p><p>CNES: 2079798</p></td><td><p>19.020</p></td></tr><tr><td></td><td><p>São Paulo/SP</p></td><td></td><td><p>Estadual</p></td><td><p>Irmandade da Santa Casa de Misericórdia de São Paulo</p><p>CNES: 2688689</p></td><td><p>4.800</p></td></tr><tr><td></td><td><p>São Paulo/SP</p></td><td></td><td><p>Municipal</p></td><td><p>Associação Fundo de Incentivo à Pesquisa</p><p>CNES: 2089025</p></td><td><p>3.000</p></td></tr><tr><td></td><td><p>São José do Rio Preto/SP</p></td><td></td><td><p>Estadual</p></td><td><p>Fundação Faculdade Regional de Medicina de São José do Rio Preto/SP</p><p>CNES: 2077396</p></td><td><p>11.640</p></td></tr><tr><td></td><td><p>Jaú/SP</p></td><td></td><td><p>Estadual</p></td><td><p>Fundação Dr. Amaral Carvalho</p><p>CNES: 2083086</p></td><td><p>4.680</p></td></tr><tr><td></td><td><p>Barretos/SP</p></td><td></td><td><p>Estadual</p></td><td><p>Fundação Pio XII Barretos</p><p>CNES: 2090236</p></td><td><p>2.400</p></td></tr><tr><td></td><td><p>Bauru/SP</p></td><td></td><td><p>Estadual</p></td><td><p>Laboratório de Imunogenética do Instituto Lauro de Souza Lima</p><p>CNES: 2790734</p></td><td><p>600</p></td></tr></table>
+| Resolução CIB/SP | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº13/2018 | Ribeirão Preto/SP | Estadual | Fundação Hemocentro de Ribeirão Preto<br>CNES: 2047438 | 25.970 |
+|  | Campinas/SP | Estadual | Universidade Estadual de Campinas<br>CNES: 2079798 | 19.020 |
+|  | São Paulo/SP | Estadual | Irmandade da Santa Casa de Misericórdia de São Paulo<br>CNES: 2688689 | 4.800 |
+|  | São Paulo/SP | Municipal | Associação Fundo de Incentivo à Pesquisa<br>CNES: 2089025 | 3.000 |
+|  | São José do Rio Preto/SP | Estadual | Fundação Faculdade Regional de Medicina de São José do Rio Preto/SP<br>CNES: 2077396 | 11.640 |
+|  | Jaú/SP | Estadual | Fundação Dr. Amaral Carvalho<br>CNES: 2083086 | 4.680 |
+|  | Barretos/SP | Estadual | Fundação Pio XII Barretos<br>CNES: 2090236 | 2.400 |
+|  | Bauru/SP | Estadual | Laboratório de Imunogenética do Instituto Lauro de Souza Lima<br>CNES: 2790734 | 600 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos financeiros a partir de sua publicação.
 

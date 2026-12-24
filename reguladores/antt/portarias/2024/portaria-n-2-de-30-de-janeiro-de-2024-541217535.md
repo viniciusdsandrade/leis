@@ -21,7 +21,13 @@ O superintendente de Gestão da Agência Nacional de Transportes Terrestres - AN
 
 **Art. 1º** Alterar o Anexo da Portaria nº 9, de 8 de junho de 2022, que passa a vigorar com a seguinte alteração:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="3"><p>Rumo Malha Central S/A - RMC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representante</p></td>      <td rowspan="1" colspan="1"><p>Titular</p></td>      <td rowspan="1" colspan="1"><p>Suplente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANTT</p></td>      <td rowspan="1" colspan="1"><p>Luiz Carlos Alexandrino Lima</p></td>      <td rowspan="1" colspan="1"><p>Carlos José Dias Santiago Junior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ferrovia</p></td>      <td rowspan="1" colspan="1"><p>Alexandre Porto Mendes de Souza</p></td>      <td rowspan="1" colspan="1"><p>Mayhara Monteiro Pereira Chaves Gagno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Usuário</p></td>      <td rowspan="1" colspan="1"><p>Daniel Furlan Amaral</p></td>      <td rowspan="1" colspan="1"><p>Alexandre Barra Vieira</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="3">Rumo Malha Central S/A - RMC</td></tr>
+<tr><td>Representante</td><td>Titular</td><td>Suplente</td></tr>
+<tr><td>ANTT</td><td>Luiz Carlos Alexandrino Lima</td><td>Carlos José Dias Santiago Junior</td></tr>
+<tr><td>Ferrovia</td><td>Alexandre Porto Mendes de Souza</td><td>Mayhara Monteiro Pereira Chaves Gagno</td></tr>
+<tr><td>Usuário</td><td>Daniel Furlan Amaral</td><td>Alexandre Barra Vieira</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação
 

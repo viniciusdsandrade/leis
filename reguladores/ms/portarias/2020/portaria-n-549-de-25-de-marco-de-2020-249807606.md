@@ -43,4 +43,24 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>CNES</p></td><td><p>DESCRIÇÃO</p></td><td><p>PORTARIA QUALIFICAÇÃO</p></td><td><p>VALOR ANUAL A SER RESTABELECIDO R$</p></td></tr><tr><td><p>520870</p></td><td><p>GO</p></td><td><p>GOIÂNIA</p></td><td><p>MUNICIPAL</p></td><td><p>6940455</p></td><td><p>CRU</p></td><td><p>PORTARIA Nº 2.511/GM/MS, DE 11/11/2014</p></td><td><p>R$ 335.118,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>7036558</p></td><td><p>USA</p></td><td></td><td><p>R$ 116.652,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>7036531</p></td><td><p>USA</p></td><td></td><td><p>R$ 116.652,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>7036574</p></td><td><p>USA</p></td><td></td><td><p>R$ 116.652,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>7036566</p></td><td><p>USA</p></td><td></td><td><p>R$ 116.652,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>6945163</p></td><td><p>USB</p></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>6945171</p></td><td><p>USB</p></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>6945155</p></td><td><p>USB</p></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>7036590</p></td><td><p>USB</p></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>7036620</p></td><td><p>USB</p></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>6945147</p></td><td><p>USB</p></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>7036604</p></td><td><p>USB</p></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>7036582</p></td><td><p>USB</p></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>7036639</p></td><td><p>USB</p></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>7036612</p></td><td><p>USB</p></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>6944523</p></td><td><p>USB</p></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>6945120</p></td><td><p>USB</p></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>6945139</p></td><td><p>USB</p></td><td></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 2.173.590,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | GESTÃO | CNES | DESCRIÇÃO | PORTARIA QUALIFICAÇÃO | VALOR ANUAL A SER RESTABELECIDO R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 520870 | GO | GOIÂNIA | MUNICIPAL | 6940455 | CRU | PORTARIA Nº 2.511/GM/MS, DE 11/11/2014 | R$ 335.118,00 |
+|  |  |  |  | 7036558 | USA |  | R$ 116.652,00 |
+|  |  |  |  | 7036531 | USA |  | R$ 116.652,00 |
+|  |  |  |  | 7036574 | USA |  | R$ 116.652,00 |
+|  |  |  |  | 7036566 | USA |  | R$ 116.652,00 |
+|  |  |  |  | 6945163 | USB |  | R$ 105.528,00 |
+|  |  |  |  | 6945171 | USB |  | R$ 105.528,00 |
+|  |  |  |  | 6945155 | USB |  | R$ 105.528,00 |
+|  |  |  |  | 7036590 | USB |  | R$ 105.528,00 |
+|  |  |  |  | 7036620 | USB |  | R$ 105.528,00 |
+|  |  |  |  | 6945147 | USB |  | R$ 105.528,00 |
+|  |  |  |  | 7036604 | USB |  | R$ 105.528,00 |
+|  |  |  |  | 7036582 | USB |  | R$ 105.528,00 |
+|  |  |  |  | 7036639 | USB |  | R$ 105.528,00 |
+|  |  |  |  | 7036612 | USB |  | R$ 105.528,00 |
+|  |  |  |  | 6944523 | USB |  | R$ 105.528,00 |
+|  |  |  |  | 6945120 | USB |  | R$ 105.528,00 |
+|  |  |  |  | 6945139 | USB |  | R$ 105.528,00 |
+| TOTAL | R$ 2.173.590,00 |  |  |  |  |  |  |

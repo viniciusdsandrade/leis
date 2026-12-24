@@ -131,7 +131,11 @@ IX - O objetivo da oferta de benefícios eventuais é assegurar a dignidade e a 
 
 6.5 Cabe orientar o seguinte para duas situações distintas:
 
-<table><tr></tr><tr><td><p>I - Benefícios Eventuais não estão regulamentados:</p></td></tr><tr><td><p>Será necessário regulamentar os benefícios eventuais de forma bastante rápida. A norma elaborada deverá estar de acordo com as normativas e orientações do SUAS, e prever a oferta na situação de calamidade.</p></td><td><p>O Município poderá editar um Decreto, observando as deliberações do Conselho Municipal de Assistência Social quanto aos critérios e prazos para acesso aos benefícios eventuais.</p></td><td><p>Os prazos poderão seguir a referência de duração prevista para a situação de calamidade em decorrência da pandemia de COVID-19. Os critérios devem estar em conformidade com as diretrizes e princípios do SUAS.</p></td></tr><tr><td><p>II - Regulamentação em desacordo com o SUAS</p></td></tr><tr><td><p>A situação de calamidade provocada pela pandemia da COVID-19 tem proporções inéditas e exige tomada rápida de providências. Isso também exige que princípios e diretrizes do SUAS sejam respeitados.</p></td><td><p>A regulamentação garante a oferta dos benefícios eventuais na lógica do direito, com critérios objetivos e transparentes a serem observados na concessão.</p></td><td><p>Cessada a situação de calamidade, é importante que a gestão municipal atue em conjunto com o Conselho local e o Poder Legislativo para realizar a adequação normativa dos benefícios eventuais e inserir a legislação específica dentro da Lei Municipal do SUAS.</p></td></tr></table>
+| I - Benefícios Eventuais não estão regulamentados: |  |  |
+| --- | --- | --- |
+| Será necessário regulamentar os benefícios eventuais de forma bastante rápida. A norma elaborada deverá estar de acordo com as normativas e orientações do SUAS, e prever a oferta na situação de calamidade. | O Município poderá editar um Decreto, observando as deliberações do Conselho Municipal de Assistência Social quanto aos critérios e prazos para acesso aos benefícios eventuais. | Os prazos poderão seguir a referência de duração prevista para a situação de calamidade em decorrência da pandemia de COVID-19. Os critérios devem estar em conformidade com as diretrizes e princípios do SUAS. |
+| II - Regulamentação em desacordo com o SUAS |  |  |
+| A situação de calamidade provocada pela pandemia da COVID-19 tem proporções inéditas e exige tomada rápida de providências. Isso também exige que princípios e diretrizes do SUAS sejam respeitados. | A regulamentação garante a oferta dos benefícios eventuais na lógica do direito, com critérios objetivos e transparentes a serem observados na concessão. | Cessada a situação de calamidade, é importante que a gestão municipal atue em conjunto com o Conselho local e o Poder Legislativo para realizar a adequação normativa dos benefícios eventuais e inserir a legislação específica dentro da Lei Municipal do SUAS. |
 
 6.6 Em complementaridade, é fundamental enfatizar os seguintes aspectos:
 
@@ -171,7 +175,11 @@ IX - O objetivo da oferta de benefícios eventuais é assegurar a dignidade e a 
 
 8.2 Isto foi especificamente tratado nos dispositivos acerca das competências da União, dos estados, dos municípios e do DF, conforme se vê no quadro a seguir:
 
-<table><tr></tr><tr><td><p>UNIÃO</p></td><td><p>ESTADOS</p></td><td><p>MUNICÍPIOS E DF</p></td></tr><tr><td><p>Tem a atribuição legal de definir e elaborar normas gerais, orientar e assessorar estados e municípios acerca de benefícios eventuais. A Lei Orgânica de Assistência Social - LOAS não define como de competência da esfera federal o repasse de recurso financeiro para participação no custeio da oferta de benefícios eventuais.</p></td><td><p>Compete aos Estados prestar apoio técnico e destinar recursos financeiros aos municípios para participar no custeio da oferta dos benefícios eventuais, a título de cofinanciamento.</p></td><td><p>São os responsáveis por destinar recursos financeiros para custeio do pagamento dos benefícios eventuais, além de regulamentar tais benefícios e organizar sua oferta.</p></td></tr><tr><td><p>FUNDAMENTO LEGAL:</p></td></tr><tr><td><p>Art. 12 da LOAS.</p></td><td><p>Art. 13 da LOAS, inciso I.</p></td><td><p>Art. 14, inciso I; Art. 15, inciso I.</p></td></tr></table>
+| UNIÃO | ESTADOS | MUNICÍPIOS E DF |
+| --- | --- | --- |
+| Tem a atribuição legal de definir e elaborar normas gerais, orientar e assessorar estados e municípios acerca de benefícios eventuais. A Lei Orgânica de Assistência Social - LOAS não define como de competência da esfera federal o repasse de recurso financeiro para participação no custeio da oferta de benefícios eventuais. | Compete aos Estados prestar apoio técnico e destinar recursos financeiros aos municípios para participar no custeio da oferta dos benefícios eventuais, a título de cofinanciamento. | São os responsáveis por destinar recursos financeiros para custeio do pagamento dos benefícios eventuais, além de regulamentar tais benefícios e organizar sua oferta. |
+| FUNDAMENTO LEGAL: |  |  |
+| Art. 12 da LOAS. | Art. 13 da LOAS, inciso I. | Art. 14, inciso I; Art. 15, inciso I. |
 
 8.3 IMPORTANTE observar que conforme disposto na Portaria MC nº 1/2020, os recursos federais associados ao IGD-SUAS não podem ser utilizados em despesas relativas a ofertas realizadas diretamente aos beneficiários, como os benefícios eventuais.
 
@@ -221,7 +229,10 @@ IX - O objetivo da oferta de benefícios eventuais é assegurar a dignidade e a 
 
 9.5 O ato formal de oferta de benefícios eventuais é diferente de uma doação. No âmbito do trabalho social com famílias no SUAS, a oferta ou concessão envolve o processo de análise e reconhecimento do direito ao benefício eventual feito por profissionais da rede socioassistencial conforme regulamentação local.
 
-<table><tr></tr><tr><td><p>DIREITO</p></td><td><p>DOAÇÃO</p></td></tr><tr><td><p>No âmbito da política pública de Assistência Social, toda oferta deve ocorrer na perspectiva do direito.</p><p>A proteção social é garantida aos cidadãos e cidadãs por meios legais e critérios normativos - conhecidos e reclamáveis - que estão em consonância com a Política Nacional de Assistência Social - PNAS.</p></td><td><p>A doação é um ato de solidariedade caracterizado por ações voluntárias e de caridade, sem necessariamente contar com um parâmetro para sua realização.</p></td></tr><tr><td><p>A LOAS é a norma de referência da política pública da Assistência Social e não prevê ofertas em caráter de doação. Assim como o SUAS não prevê qualquer ação na esfera dos entes federados e da gestão relacionada à doação de bens ou valores.</p></td><td></td></tr></table>
+| DIREITO | DOAÇÃO |
+| --- | --- |
+| No âmbito da política pública de Assistência Social, toda oferta deve ocorrer na perspectiva do direito.<br>A proteção social é garantida aos cidadãos e cidadãs por meios legais e critérios normativos - conhecidos e reclamáveis - que estão em consonância com a Política Nacional de Assistência Social - PNAS. | A doação é um ato de solidariedade caracterizado por ações voluntárias e de caridade, sem necessariamente contar com um parâmetro para sua realização. |
+| A LOAS é a norma de referência da política pública da Assistência Social e não prevê ofertas em caráter de doação. Assim como o SUAS não prevê qualquer ação na esfera dos entes federados e da gestão relacionada à doação de bens ou valores. |  |
 
 10\. CONCLUSÃO
 

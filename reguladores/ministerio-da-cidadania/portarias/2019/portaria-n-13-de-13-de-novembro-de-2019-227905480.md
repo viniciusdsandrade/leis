@@ -27,11 +27,15 @@ O Secretário da Diversidade Cultural da Secretaria Especial da Cultura do Minis
 
 I - PESSOAS FÍSICAS (MESTRES E MESTRAS) PEDIDOS DE RECONSIDERAÇÃO INDEFERIDOS:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Candidato(a)</p></td><td><p>CPF</p></td><td><p>Cidade</p></td><td><p>UF</p></td><td><p>Região</p></td><td><p>Situação</p></td></tr><tr><td><p>1</p></td><td><p>Renato Cardoso Monteiro</p></td><td><p>625.741.162-91</p></td><td><p>Magalhães Barata</p></td><td><p>PA</p></td><td><p>Norte</p></td><td><p>Indeferido</p></td></tr></table>
+| Nº | Candidato(a) | CPF | Cidade | UF | Região | Situação |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Renato Cardoso Monteiro | 625.741.162-91 | Magalhães Barata | PA | Norte | Indeferido |
 
 II - PESSOAS JURÍDICAS - PEDIDOS DE RECONSIDERAÇÃO INDEFERIDOS:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Instituição</p></td><td><p>CNPJ</p></td><td><p>Cidade</p></td><td><p>UF</p></td><td><p>Região</p></td><td><p>Situação</p></td></tr><tr><td><p>1</p></td><td><p>Liga Cultural de Bois de Arcoverde</p></td><td><p>14.688.686/0001-50</p></td><td><p>Arcoverde</p></td><td><p>PE</p></td><td><p>Nordeste</p></td><td><p>Indeferido</p></td></tr></table>
+| Nº | Instituição | CNPJ | Cidade | UF | Região | Situação |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Liga Cultural de Bois de Arcoverde | 14.688.686/0001-50 | Arcoverde | PE | Nordeste | Indeferido |
 
 **Art. 3º.** Esta Portaria entra em vigor na data de sua publicação.
 

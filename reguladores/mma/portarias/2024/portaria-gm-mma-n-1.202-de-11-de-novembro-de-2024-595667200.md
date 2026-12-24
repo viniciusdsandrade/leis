@@ -35,8 +35,101 @@ JOÃO PAULO RIBEIRO CAPOBIANCO
 
 ## ANEXO I — LISTA DE MUNICÍPIOS SITUADOS NO BIOMA AMAZÔNIA CONSIDERADOS PRIORITÁRIOS PARA AÇÕES DE PREVENÇÃO, CONTROLE E REDUÇÃO DOS DESMATAMENTOS E DEGRADAÇÃO FLORESTAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1500602</p></td>      <td rowspan="1" colspan="1"><p>Altamira</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1500859</p></td>      <td rowspan="1" colspan="1"><p>Anapu</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5100805</p></td>      <td rowspan="1" colspan="1"><p>Apiacás</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1300144</p></td>      <td rowspan="1" colspan="1"><p>Apuí</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5101407</p></td>      <td rowspan="1" colspan="1"><p>Aripuanã</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1501253</p></td>      <td rowspan="1" colspan="1"><p>Bannach</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1300706</p></td>      <td rowspan="1" colspan="1"><p>Boca do Acre</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5101852</p></td>      <td rowspan="1" colspan="1"><p>Bom Jesus do Araguaia</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1100452</p></td>      <td rowspan="1" colspan="1"><p>Buritis</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1100809</p></td>      <td rowspan="1" colspan="1"><p>Candeias do Jamari</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1300904</p></td>      <td rowspan="1" colspan="1"><p>Canutama</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5103056</p></td>      <td rowspan="1" colspan="1"><p>Cláudia</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5103254</p></td>      <td rowspan="1" colspan="1"><p>Colniza</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5103304</p></td>      <td rowspan="1" colspan="1"><p>Comodoro</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5103353</p></td>      <td rowspan="1" colspan="1"><p>Confresa</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5103361</p></td>      <td rowspan="1" colspan="1"><p>Conquista D'Oeste</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5103379</p></td>      <td rowspan="1" colspan="1"><p>Cotriguaçu</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1100940</p></td>      <td rowspan="1" colspan="1"><p>Cujubim</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1502764</p></td>      <td rowspan="1" colspan="1"><p>Cumaru do Norte</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1502939</p></td>      <td rowspan="1" colspan="1"><p>Dom Eliseu</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1200302</p></td>      <td rowspan="1" colspan="1"><p>Feijó</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5103700</p></td>      <td rowspan="1" colspan="1"><p>Feliz Natal</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5103858</p></td>      <td rowspan="1" colspan="1"><p>Gaúcha do Norte</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5104104</p></td>      <td rowspan="1" colspan="1"><p>Guarantã do Norte</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1301704</p></td>      <td rowspan="1" colspan="1"><p>Humaitá</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1503606</p></td>      <td rowspan="1" colspan="1"><p>Itaituba</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1302009</p></td>      <td rowspan="1" colspan="1"><p>Itapiranga</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1503705</p></td>      <td rowspan="1" colspan="1"><p>Itupiranga</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1503754</p></td>      <td rowspan="1" colspan="1"><p>Jacareacanga</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5105101</p></td>      <td rowspan="1" colspan="1"><p>Juara</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5105150</p></td>      <td rowspan="1" colspan="1"><p>Juína</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1302405</p></td>      <td rowspan="1" colspan="1"><p>Lábrea</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1100130</p></td>      <td rowspan="1" colspan="1"><p>Machadinho D'Oeste</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1302603</p></td>      <td rowspan="1" colspan="1"><p>Manaus</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1302702</p></td>      <td rowspan="1" colspan="1"><p>Manicoré</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1200344</p></td>      <td rowspan="1" colspan="1"><p>Manoel Urbano</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1504208</p></td>      <td rowspan="1" colspan="1"><p>Marabá</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5105580</p></td>      <td rowspan="1" colspan="1"><p>Marcelândia</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1302900</p></td>      <td rowspan="1" colspan="1"><p>Maués</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1504455</p></td>      <td rowspan="1" colspan="1"><p>Medicilândia</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1504703</p></td>      <td rowspan="1" colspan="1"><p>Moju</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1504752</p></td>      <td rowspan="1" colspan="1"><p>Mojuí dos Campos</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1400308</p></td>      <td rowspan="1" colspan="1"><p>Mucajaí</p></td>      <td rowspan="1" colspan="1"><p>RR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5106158</p></td>      <td rowspan="1" colspan="1"><p>Nova Bandeirantes</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1100338</p></td>      <td rowspan="1" colspan="1"><p>Nova Mamoré</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5108907</p></td>      <td rowspan="1" colspan="1"><p>Nova Maringá</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5106240</p></td>      <td rowspan="1" colspan="1"><p>Nova Ubiratã</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1303304</p></td>      <td rowspan="1" colspan="1"><p>Novo Aripuanã</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1505031</p></td>      <td rowspan="1" colspan="1"><p>Novo Progresso</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1505064</p></td>      <td rowspan="1" colspan="1"><p>Novo Repartimento</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1505486</p></td>      <td rowspan="1" colspan="1"><p>Pacajá</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1505502</p></td>      <td rowspan="1" colspan="1"><p>Paragominas</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5106299</p></td>      <td rowspan="1" colspan="1"><p>Paranaíta</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5106307</p></td>      <td rowspan="1" colspan="1"><p>Paranatinga</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5106422</p></td>      <td rowspan="1" colspan="1"><p>Peixoto de Azevedo</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1505650</p></td>      <td rowspan="1" colspan="1"><p>Placas</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1505809</p></td>      <td rowspan="1" colspan="1"><p>Portel</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5106802</p></td>      <td rowspan="1" colspan="1"><p>Porto dos Gaúchos</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1100205</p></td>      <td rowspan="1" colspan="1"><p>Porto Velho</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1506005</p></td>      <td rowspan="1" colspan="1"><p>Prainha</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5107065</p></td>      <td rowspan="1" colspan="1"><p>Querência</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5107180</p></td>      <td rowspan="1" colspan="1"><p>Ribeirão Cascalheira</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1200401</p></td>      <td rowspan="1" colspan="1"><p>Rio Branco</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5107578</p></td>      <td rowspan="1" colspan="1"><p>Rondolândia</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1506187</p></td>      <td rowspan="1" colspan="1"><p>Rondon do Pará</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1400472</p></td>      <td rowspan="1" colspan="1"><p>Rorainópolis</p></td>      <td rowspan="1" colspan="1"><p>RR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1506195</p></td>      <td rowspan="1" colspan="1"><p>Rurópolis</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1506583</p></td>      <td rowspan="1" colspan="1"><p>Santa Maria das Barreiras</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5107776</p></td>      <td rowspan="1" colspan="1"><p>Santa Terezinha</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1506708</p></td>      <td rowspan="1" colspan="1"><p>Santana do Araguaia</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5107859</p></td>      <td rowspan="1" colspan="1"><p>São Félix do Araguaia</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1507300</p></td>      <td rowspan="1" colspan="1"><p>São Félix do Xingu</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5107354</p></td>      <td rowspan="1" colspan="1"><p>São José do Xingu</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1200500</p></td>      <td rowspan="1" colspan="1"><p>Sena Madureira</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1507805</p></td>      <td rowspan="1" colspan="1"><p>Senador José Porfírio</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1200609</p></td>      <td rowspan="1" colspan="1"><p>Tarauacá</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1508050</p></td>      <td rowspan="1" colspan="1"><p>Trairão</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1508126</p></td>      <td rowspan="1" colspan="1"><p>Ulianópolis</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5108303</p></td>      <td rowspan="1" colspan="1"><p>União do Sul</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1508159</p></td>      <td rowspan="1" colspan="1"><p>Uruará</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5105507</p></td>      <td rowspan="1" colspan="1"><p>Vila Bela da Santíssima Trindade</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>    </tbody>   </table>
+| Código | Município | UF |
+| --- | --- | --- |
+| 1500602 | Altamira | PA |
+| 1500859 | Anapu | PA |
+| 5100805 | Apiacás | MT |
+| 1300144 | Apuí | AM |
+| 5101407 | Aripuanã | MT |
+| 1501253 | Bannach | PA |
+| 1300706 | Boca do Acre | AM |
+| 5101852 | Bom Jesus do Araguaia | MT |
+| 1100452 | Buritis | RO |
+| 1100809 | Candeias do Jamari | RO |
+| 1300904 | Canutama | AM |
+| 5103056 | Cláudia | MT |
+| 5103254 | Colniza | MT |
+| 5103304 | Comodoro | MT |
+| 5103353 | Confresa | MT |
+| 5103361 | Conquista D'Oeste | MT |
+| 5103379 | Cotriguaçu | MT |
+| 1100940 | Cujubim | RO |
+| 1502764 | Cumaru do Norte | PA |
+| 1502939 | Dom Eliseu | PA |
+| 1200302 | Feijó | AC |
+| 5103700 | Feliz Natal | MT |
+| 5103858 | Gaúcha do Norte | MT |
+| 5104104 | Guarantã do Norte | MT |
+| 1301704 | Humaitá | AM |
+| 1503606 | Itaituba | PA |
+| 1302009 | Itapiranga | AM |
+| 1503705 | Itupiranga | PA |
+| 1503754 | Jacareacanga | PA |
+| 5105101 | Juara | MT |
+| 5105150 | Juína | MT |
+| 1302405 | Lábrea | AM |
+| 1100130 | Machadinho D'Oeste | RO |
+| 1302603 | Manaus | AM |
+| 1302702 | Manicoré | AM |
+| 1200344 | Manoel Urbano | AC |
+| 1504208 | Marabá | PA |
+| 5105580 | Marcelândia | MT |
+| 1302900 | Maués | AM |
+| 1504455 | Medicilândia | PA |
+| 1504703 | Moju | PA |
+| 1504752 | Mojuí dos Campos | PA |
+| 1400308 | Mucajaí | RR |
+| 5106158 | Nova Bandeirantes | MT |
+| 1100338 | Nova Mamoré | RO |
+| 5108907 | Nova Maringá | MT |
+| 5106240 | Nova Ubiratã | MT |
+| 1303304 | Novo Aripuanã | AM |
+| 1505031 | Novo Progresso | PA |
+| 1505064 | Novo Repartimento | PA |
+| 1505486 | Pacajá | PA |
+| 1505502 | Paragominas | PA |
+| 5106299 | Paranaíta | MT |
+| 5106307 | Paranatinga | MT |
+| 5106422 | Peixoto de Azevedo | MT |
+| 1505650 | Placas | PA |
+| 1505809 | Portel | PA |
+| 5106802 | Porto dos Gaúchos | MT |
+| 1100205 | Porto Velho | RO |
+| 1506005 | Prainha | PA |
+| 5107065 | Querência | MT |
+| 5107180 | Ribeirão Cascalheira | MT |
+| 1200401 | Rio Branco | AC |
+| 5107578 | Rondolândia | MT |
+| 1506187 | Rondon do Pará | PA |
+| 1400472 | Rorainópolis | RR |
+| 1506195 | Rurópolis | PA |
+| 1506583 | Santa Maria das Barreiras | PA |
+| 5107776 | Santa Terezinha | MT |
+| 1506708 | Santana do Araguaia | PA |
+| 5107859 | São Félix do Araguaia | MT |
+| 1507300 | São Félix do Xingu | PA |
+| 5107354 | São José do Xingu | MT |
+| 1200500 | Sena Madureira | AC |
+| 1507805 | Senador José Porfírio | PA |
+| 1200609 | Tarauacá | AC |
+| 1508050 | Trairão | PA |
+| 1508126 | Ulianópolis | PA |
+| 5108303 | União do Sul | MT |
+| 1508159 | Uruará | PA |
+| 5105507 | Vila Bela da Santíssima Trindade | MT |
 
 ## ANEXO II — LISTA DE MUNICÍPIOS COM DESMATAMENTO MONITORADO E SOB CONTROLE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5100250</p></td>      <td rowspan="1" colspan="1"><p>Alta Floresta</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5100359</p></td>      <td rowspan="1" colspan="1"><p>Alto Boa Vista</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2100600</p></td>      <td rowspan="1" colspan="1"><p>Amarante do Maranhão</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1501725</p></td>      <td rowspan="1" colspan="1"><p>Brasil Novo</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5101902</p></td>      <td rowspan="1" colspan="1"><p>Brasnorte</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1100189</p></td>      <td rowspan="1" colspan="1"><p>Pimenta Bueno</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5107248</p></td>      <td rowspan="1" colspan="1"><p>Santa Carmem</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1507953</p></td>      <td rowspan="1" colspan="1"><p>Tailândia</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5108006</p></td>      <td rowspan="1" colspan="1"><p>Tapurah</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5108600</p></td>      <td rowspan="1" colspan="1"><p>Vila Rica</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>     </tr>    </tbody>   </table>
+| Código | Município | UF |
+| --- | --- | --- |
+| 5100250 | Alta Floresta | MT |
+| 5100359 | Alto Boa Vista | MT |
+| 2100600 | Amarante do Maranhão | MA |
+| 1501725 | Brasil Novo | PA |
+| 5101902 | Brasnorte | MT |
+| 1100189 | Pimenta Bueno | RO |
+| 5107248 | Santa Carmem | MT |
+| 1507953 | Tailândia | PA |
+| 5108006 | Tapurah | MT |
+| 5108600 | Vila Rica | MT |

@@ -37,13 +37,37 @@ Considerando a necessidade de fixar prazos de resposta aos atos públicos de lib
 
 Tabela 1
 
-<table><tr></tr><tr><td><p>Ato público de liberação</p></td><td><p>Prazo máximo (dias)</p></td></tr><tr><td><p>Anuência para importação</p></td><td><p>30</p></td></tr><tr><td><p>Registro de objetos</p></td><td><p>55</p></td></tr><tr><td><p>Registro de declaração do fornecedor - Serviço</p></td><td><p>100</p></td></tr><tr><td><p>Aprovação de modelo de instrumento de medição</p></td><td><p>150</p></td></tr><tr><td><p>Verificação inicial de instrumento de medição</p></td><td><p>30</p></td></tr><tr><td><p>Autorização para declaração de conformidade em substituição à verificação inicial pelo fabricante</p></td><td><p>60</p></td></tr><tr><td><p>Autorização para declaração de conformidade em substituição à verificação inicial pelo importador ou reparador</p></td><td><p>120</p></td></tr><tr><td><p>Verificação subsequente de cronotacógrafos</p></td><td><p>30</p></td></tr><tr><td><p>Autorização para fins de reparo e manutenção de instrumentos de medição regulamentados</p></td><td><p>60</p></td></tr></table>
+| Ato público de liberação | Prazo máximo (dias) |
+| --- | --- |
+| Anuência para importação | 30 |
+| Registro de objetos | 55 |
+| Registro de declaração do fornecedor - Serviço | 100 |
+| Aprovação de modelo de instrumento de medição | 150 |
+| Verificação inicial de instrumento de medição | 30 |
+| Autorização para declaração de conformidade em substituição à verificação inicial pelo fabricante | 60 |
+| Autorização para declaração de conformidade em substituição à verificação inicial pelo importador ou reparador | 120 |
+| Verificação subsequente de cronotacógrafos | 30 |
+| Autorização para fins de reparo e manutenção de instrumentos de medição regulamentados | 60 |
 
 **Art. 3º** Não são considerados atos públicos de liberação, no conceito do Decreto nº 10.178, de 18 de dezembro de 2019 e, portanto, isentas de seus efeitos, as atividades listadas na Tabela 2, a seguir:
 
 Tabela 2
 
-<table><tr></tr><tr><td><p>Atos</p></td></tr><tr><td><p>Acreditação</p></td></tr><tr><td><p>Calibração de Instrumento de Medição</p></td></tr><tr><td><p>Desenvolvimento, Preparação e Certificação de Materiais de Referência</p></td></tr><tr><td><p>Ensaio de Produto</p></td></tr><tr><td><p>Organização de Ensaio de Proficiência e Comparações Interlaboratoriais</p></td></tr><tr><td><p>Verificação Subsequente Periódica de Instrumento de Medição, a exceção de cronotacógrafo</p></td></tr><tr><td><p>Verificação Subsequente Pós-Reparo de Instrumento de Medição</p></td></tr></table>
+Atos
+
+Acreditação
+
+Calibração de Instrumento de Medição
+
+Desenvolvimento, Preparação e Certificação de Materiais de Referência
+
+Ensaio de Produto
+
+Organização de Ensaio de Proficiência e Comparações Interlaboratoriais
+
+Verificação Subsequente Periódica de Instrumento de Medição, a exceção de cronotacógrafo
+
+Verificação Subsequente Pós-Reparo de Instrumento de Medição
 
 **Art. 4º** Esta Portaria entra em vigor em 1º de fevereiro de 2020.
 

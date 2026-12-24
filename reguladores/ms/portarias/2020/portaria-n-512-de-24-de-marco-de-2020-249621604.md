@@ -55,4 +55,9 @@ LUIZ HENRIQUE MANDETTA
 
 NÚMERO DE PROFISSIONAIS ACRESCIDOS À COMPOSIÇÃO MÍNIMA DAS ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da ESFR</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico Enfermagem</p></td><td><p>Auxiliar ou Técnico Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>9148</p></td><td><p>-</p></td><td><p>-</p></td><td><p>7</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1676008</p></td><td><p>-</p></td><td><p>-</p></td><td><p>7</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>1675990</p></td><td><p>-</p></td><td><p>-</p></td><td><p>7</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AM</p></td><td><p>1301852</p></td><td><p>Iranduba</p></td><td><p>9253</p></td><td><p>-</p></td><td><p>-</p></td><td><p>7</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico Enfermagem | Auxiliar ou Técnico Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1301852 | Iranduba | 9148 | - | - | 7 | - | - |
+| AM | 1301852 | Iranduba | 1676008 | - | - | 7 | - | - |
+| AM | 1301852 | Iranduba | 1675990 | - | - | 7 | - | - |
+| AM | 1301852 | Iranduba | 9253 | - | - | 7 | - | - |

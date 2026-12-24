@@ -127,8 +127,28 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Ralph Rueda</p></td><td><p>CPF: 209.413.231-53</p></td></tr><tr><td><p>Representante legal: Drauzio Antônio Medeiros</p></td><td><p>CPF: 589.746.878-87</p></td></tr><tr><td><p>Responsável técnico: Itamar Dias Duarte</p></td><td><p>CPF: 001.728.471-68</p></td></tr><tr><td><p>Contador: Antônio Pádua de Castro Alves</p></td><td><p>CPF: 141.431.271-72</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>18.903.030,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>35.896.760,00</p></td></tr><tr><td><p>Outros</p></td><td><p>1.342.360,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>56.142.150,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>17.154.490,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>32.576.310,00</p></td></tr><tr><td><p>Outros</p></td><td><p>1.342.360,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>51.073.160,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de julho de 2022 a 1º de janeiro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Ralph Rueda | CPF: 209.413.231-53 |
+| Representante legal: Drauzio Antônio Medeiros | CPF: 589.746.878-87 |
+| Responsável técnico: Itamar Dias Duarte | CPF: 001.728.471-68 |
+| Contador: Antônio Pádua de Castro Alves | CPF: 141.431.271-72 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 18.903.030,00 |
+| Serviços | 35.896.760,00 |
+| Outros | 1.342.360,00 |
+| Total (1) | 56.142.150,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 17.154.490,00 |
+| Serviços | 32.576.310,00 |
+| Outros | 1.342.360,00 |
+| Total (2) | 51.073.160,00 |
+| Período de execução do projeto: De 1º de julho de 2022 a 1º de janeiro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Pan Partners Administração Patrimonial Ltda.</p></td><td><p>CNPJ</p><p>14.812.369/0001-03</p></td><td><p>Participação</p><p>100 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Pan Partners Administração Patrimonial Ltda. | CNPJ<br>14.812.369/0001-03 | Participação<br>100 % |

@@ -35,4 +35,3 @@ Vide, para aplicação em AL, o Despacho 132/16.
 
 **Cláusula terceira** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do 1º dia do segundo mês subseqüente ao da publicação.
 
-<table><tbody><tr><td></td> <td></td> </tr></tbody></table>

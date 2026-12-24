@@ -39,7 +39,11 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laboratório de Imunologia e Histocompatibilidade do Instituto Estadual de Hematologia Arthur Siqueira Cavalcanti - HEMORIO</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 42.498.717/0010-46</p><p>CNES: 2295067</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Laboratório de Imunologia e Histocompatibilidade do Instituto Estadual de Hematologia Arthur Siqueira Cavalcanti - HEMORIO</td><td>CNPJ: 42.498.717/0010-46<br>CNES: 2295067</td></tr>
+</table>
 
 **Art. 2º** A autorização e a habilitação concedida por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

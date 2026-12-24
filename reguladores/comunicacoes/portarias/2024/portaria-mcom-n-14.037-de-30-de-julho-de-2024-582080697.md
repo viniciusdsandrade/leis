@@ -31,8 +31,20 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO ALDO CARVALHO DE COMUNICAÇÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CIDADE MORENA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>GC COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO GUAJARÁ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO CULTURAL DE RADIODIFUSÃO EDUCATIVA COSTA DOURADA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>BH &amp; MARINHO COMUNICAÇÕES LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>R C RADIODIFUSÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1º LUGAR | FUNDAÇÃO ALDO CARVALHO DE COMUNICAÇÃO SOCIAL | HABILITADA |
+| 2º LUGAR (EMPATE) | RÁDIO CIDADE MORENA FM LTDA. | HABILITADA |
+| 2º LUGAR (EMPATE) | GC COMUNICAÇÃO LTDA. | HABILITADA |
+| 2º LUGAR (EMPATE) | RÁDIO GUAJARÁ LTDA. | HABILITADA |
+| 5º LUGAR | FUNDAÇÃO CULTURAL DE RADIODIFUSÃO EDUCATIVA COSTA DOURADA | HABILITADA |
+| 6º LUGAR (EMPATE) | BH &amp; MARINHO COMUNICAÇÕES LTDA. | HABILITADA |
+| 6º LUGAR (EMPATE) | R C RADIODIFUSÃO LTDA. | HABILITADA |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 115/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.007227/2020-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO CIDADE MORENA FM LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 115/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.007227/2020-15 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO CIDADE MORENA FM LTDA. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

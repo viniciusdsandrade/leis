@@ -31,7 +31,9 @@ Considerando a correspondente avaliação da Coordenação Geral de Atenção Ho
 
 **Art. 1º** Ficam desabilitados leitos da Unidade de Tratamento Intensivo - UTI do estabelecimento de saúde conforme a seguir descrito:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td><td><p>Nº DE LEITOS EXISTENTES</p></td><td><p>TOTAL Nº DE LEITOS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td></tr><tr><td><p>431490</p></td><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>HOSPITAL DE PRONTO SOCORRO</p></td><td><p>2778718</p></td><td><p>MUNICIPAL</p></td><td><p>9</p></td><td><p>27</p></td><td><p>18</p></td><td><p>26.01- UTI II ADULTO</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº DE LEITOS DESABILITADOS | Nº DE LEITOS EXISTENTES | TOTAL Nº DE LEITOS | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 431490 | RS | PORTO ALEGRE | HOSPITAL DE PRONTO SOCORRO | 2778718 | MUNICIPAL | 9 | 27 | 18 | 26.01- UTI II ADULTO |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

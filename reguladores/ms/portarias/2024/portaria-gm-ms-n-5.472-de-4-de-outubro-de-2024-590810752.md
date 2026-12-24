@@ -47,4 +47,23 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento</p></td>      <td rowspan="1" colspan="1"><p>02.02.04.018 -6 TESTE DE ELASTASE PANCREÁTICA FECAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>O teste de Elastase-1 fecal (EL-1) é uma determinação quantitativa laboratorial, não invasiva, realizada em amostra de fezes, utilizada para avaliação da função pancreática exócrina no diagnóstico ou exclusão de insuficiência pancreática exócrina em pacientes com Fibrose Cística.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de Atendimento</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial; 02 - Hospitalar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>Média Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento</p></td>      <td rowspan="1" colspan="1"><p>04 - Fundo de Ações Estratégicas e Compensações (FAEC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Subtipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>0085 - Exames coprológicos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>02 - BPA (Individualizado); 04 - AIH (Proc. Especial);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Ambulatorial</p></td>      <td rowspan="1" colspan="1"><p>R$ 124,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Total Ambulatorial</p></td>      <td rowspan="1" colspan="1"><p>R$ 124,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Hospitalar</p></td>      <td rowspan="1" colspan="1"><p>R$ 124,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Serviço Profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Total Hospitalar</p></td>      <td rowspan="1" colspan="1"><p>R$ 124,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"><p>2211-05 - Biólogo2212-05 - Biomédico2234-15 - Farmacêutico analista clínico2253-35 - Médico patologista clínico / medicina laboratorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/Classificação</p></td>      <td rowspan="1" colspan="1"><p>145 Serviço de Diagnóstico por Laboratório Clínico / 004 Exames Coprológicos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renases</p></td>      <td rowspan="1" colspan="1"><p>087 - Exames Complementares de Diagnóstico: Exames Coprológicos, 092 - Exame complementares de diagnóstico: Exames Sorológicos e imunológicos;</p></td>     </tr>    </tbody>   </table>
+| Procedimento | 02.02.04.018 -6 TESTE DE ELASTASE PANCREÁTICA FECAL |
+| --- | --- |
+| Descrição | O teste de Elastase-1 fecal (EL-1) é uma determinação quantitativa laboratorial, não invasiva, realizada em amostra de fezes, utilizada para avaliação da função pancreática exócrina no diagnóstico ou exclusão de insuficiência pancreática exócrina em pacientes com Fibrose Cística. |
+| Modalidade de Atendimento | 01 - Ambulatorial; 02 - Hospitalar |
+| Complexidade | Média Complexidade |
+| Financiamento | 04 - Fundo de Ações Estratégicas e Compensações (FAEC) |
+| Subtipo de Financiamento | 0085 - Exames coprológicos |
+| Instrumento de Registro | 02 - BPA (Individualizado); 04 - AIH (Proc. Especial); |
+| Sexo | Ambos |
+| Quantidade Máxima | 1 |
+| Idade Mínima | 0 meses |
+| Idade Máxima | 130 anos |
+| Valor Serviço Ambulatorial | R$ 124,00 |
+| Valor Total Ambulatorial | R$ 124,00 |
+| Valor Serviço Hospitalar | R$ 124,00 |
+| Valor Serviço Profissional | R$ 0,00 |
+| Valor Total Hospitalar | R$ 124,00 |
+| CBO | 2211-05 - Biólogo2212-05 - Biomédico2234-15 - Farmacêutico analista clínico2253-35 - Médico patologista clínico / medicina laboratorial |
+| Serviço/Classificação | 145 Serviço de Diagnóstico por Laboratório Clínico / 004 Exames Coprológicos |
+| Renases | 087 - Exames Complementares de Diagnóstico: Exames Coprológicos, 092 - Exame complementares de diagnóstico: Exames Sorológicos e imunológicos; |

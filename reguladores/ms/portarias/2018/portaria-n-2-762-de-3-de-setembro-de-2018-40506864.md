@@ -29,11 +29,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica reclassificado para tipo III, o número de leitos da Unidade de Tratamento Intensivo Adulto, Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 34.036</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2561492</p></td><td><p>Hospital Universitário Walter Cantídio - Fortaleza/CE</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.04 Adulto</p></td><td><p></p></td><td><p>06</p></td></tr></table>
+| Proposta SAIPS: 34.036 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2561492 | Hospital Universitário Walter Cantídio - Fortaleza/CE |  |
+| Leito: 26.04 Adulto |  | 06 |
 
 **Art. 2º** Fica habilitado, o número de leitos da Unidade de Tratamento Intensiva, Tipo III, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 34.037</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 2561492</p></td><td><p>Hospital Universitário Walter Cantídio - Fortaleza/CE</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.04 Adulto</p></td><td><p></p></td><td><p>02</p></td></tr></table>
+| Proposta SAIPS: 34.037 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2561492 | Hospital Universitário Walter Cantídio - Fortaleza/CE |  |
+| Leito: 26.04 Adulto |  | 02 |
 
 **Art. 3º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 
@@ -51,4 +57,12 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Proposta SAIPS</p></td><td><p>LEITOS NOVOS UTI TIPO II</p></td><td><p>RECLASSIFICAÇÃO LEITOS UTI</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>TIPO II PARA</p></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>TIPO III</p></td><td></td></tr><tr><td><p>CE</p></td><td><p>Fortaleza</p></td><td><p>Hospital Universitário Walter Cantídio</p></td><td><p>2561492</p></td><td><p>Municipal</p></td><td><p>34.036*</p></td><td><p></p></td><td><p>6</p></td><td><p>R$ 52.402,32</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>34.037**</p></td><td><p>2</p></td><td><p></p></td><td><p>R$ 297.039,92</p></td></tr><tr><td><p>TOTAL IMPACTO FINANCEIRO</p></td><td><p>2</p></td><td><p>6</p></td><td><p>R$ 349.442,24</p></td></tr><tr><td><p>* Reclassificação tipo II p/ III: Cálculo realizado, considerando apenas 6 leitos, taxa de ocupação de 80%, com diferença de diária de custeio no valor de R$ 29,91.</p></td></tr><tr><td><p>**Leitos novos: Cálculo realizado, considerando uma taxa de ocupação de 80%, com diária de custeio no valor de R$ 508,63</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Proposta SAIPS | LEITOS NOVOS UTI TIPO II | RECLASSIFICAÇÃO LEITOS UTI | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | TIPO II PARA |  |
+|  |  |  |  |  |  |  | TIPO III |  |
+| CE | Fortaleza | Hospital Universitário Walter Cantídio | 2561492 | Municipal | 34.036\* |  | 6 | R$ 52.402,32 |
+|  |  |  |  |  | 34.037\*\* | 2 |  | R$ 297.039,92 |
+| TOTAL IMPACTO FINANCEIRO | 2 | 6 | R$ 349.442,24 |  |  |  |  |  |
+| \* Reclassificação tipo II p/ III: Cálculo realizado, considerando apenas 6 leitos, taxa de ocupação de 80%, com diferença de diária de custeio no valor de R$ 29,91. |  |  |  |  |  |  |  |  |
+| \*\*Leitos novos: Cálculo realizado, considerando uma taxa de ocupação de 80%, com diária de custeio no valor de R$ 508,63 |  |  |  |  |  |  |  |  |

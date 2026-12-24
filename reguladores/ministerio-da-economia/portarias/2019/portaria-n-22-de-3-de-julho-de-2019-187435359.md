@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "LIV- Portaria SECINT nº 468, de 27 de junho de 2019, publicada no D.O.U. de 2 de julho de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2921.19.23</p></td><td><p>Monoisopropilamina e seus sais</p></td><td><p>2%</p></td><td><p>26.282 toneladas</p></td><td><p>14/08/2019 a 13/08/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2921.19.23 | Monoisopropilamina e seus sais | 2% | 26.282 toneladas | 14/08/2019 a 13/08/2020 |
 
 ................................................................................
 
@@ -33,7 +35,9 @@ d) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "LXXIV - Portaria SECINT nº 468, de 27 de junho de 2019, publicada no D.O.U. de 2 de julho de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5503.30.00</p></td><td><p>- Acrílicas ou modacrílicas</p></td><td><p>2%</p></td><td><p>9.000 toneladas</p></td><td><p>14/08/2019 a 13/08/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5503.30.00 | - Acrílicas ou modacrílicas | 2% | 9.000 toneladas | 14/08/2019 a 13/08/2020 |
 
 ................................................................................
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49833/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49833/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49833"
-sha256_texto: "683e61763d2853be36cc67a6ea1f8148c635feda73476a90b536a76335b667fe"
+sha256_texto: "f7e4443d2acff13ded91c8c44294ad006835a63c3ca1ee6816386d257eb90526"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 4, de 6 de fevereiro de 2014
@@ -43,8 +43,12 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação de Matrículas CEI das pessoas físicas excluídas:
 
-<table>   <tr>    <td>    <p>36.200.01559/09 </p>    </td>    <td>    <p>36.220.00638/00 </p>    </td>    <td>    <p>44.290.00753/05 </p>    </td>    <td>    <p>50.009.69087/09 </p>    </td>   </tr>   <tr>    <td>    <p>50.010.23300/06 </p>    </td>    <td>    <p>50.010.24223/01 </p>    </td>    <td>    <p>50.010.24332/09 </p>    </td>    <td>    <p>50.010.51632/06 </p>    </td>   </tr>  </table>
+| 36.200.01559/09 | 36.220.00638/00 | 44.290.00753/05 | 50.009.69087/09 |
+| --- | --- | --- | --- |
+| 50.010.23300/06 | 50.010.24223/01 | 50.010.24332/09 | 50.010.51632/06 |
 
 CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>01.530.281/0001-57 </p>    </td>    <td>    <p>04.535.574/0001-15 </p>    </td>    <td>    <p>89.702.716/0001-44 </p>    </td>   </tr>   <tr>    <td>    <p>90.272.329/0001-02 </p>    </td>    <td>    <p>95.147.955/0001-82 </p>    </td>    <td>    <p>97.013.080/0001-51 </p>    </td>   </tr>  </table>
+| 01.530.281/0001-57 | 04.535.574/0001-15 | 89.702.716/0001-44 |
+| --- | --- | --- |
+| 90.272.329/0001-02 | 95.147.955/0001-82 | 97.013.080/0001-51 |

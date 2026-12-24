@@ -35,7 +35,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 11 MG 17</p></td></tr><tr><td><p>II - Denominação: Hospital Regional João Penido/Fundação Hospital do Estado de Minas Gerais FHEMIG</p></td></tr><tr><td><p>III - CNPJ: 19.843.929/0010-00</p></td></tr><tr><td><p>IV - CNES: 2111624</p></td></tr><tr><td><p>V - Endereço: Avenida Juiz de Fora, n° 2555, Bairro: Grama, Juiz de Fora /MG, CEP: 36.048-001.</p></td></tr></table>
+I - Nº do SNT 3 51 11 MG 17
+
+II - Denominação: Hospital Regional João Penido/Fundação Hospital do Estado de Minas Gerais FHEMIG
+
+III - CNPJ: 19.843.929/0010-00
+
+IV - CNES: 2111624
+
+V - Endereço: Avenida Juiz de Fora, n° 2555, Bairro: Grama, Juiz de Fora /MG, CEP: 36.048-001.
 
 **Art. 2º** Fica concedida renovação de autorização ao Banco de Tecido Músculo Esquelético do estabelecimento de saúde a seguir identificado:
 
@@ -43,7 +51,15 @@ BANCO DE TECIDO MÚSCULO ESQUELÉTICO: 24.15
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 53 17 RJ 07</p><p>II - Denominação: MS Instituto Nacional de Traumatologia e Ortopedia Jamil Haddad</p><p>III - CNPJ: 00.394.544/0212-63</p></td></tr><tr><td><p>IV - CNES: 2273276</p><p>V - Endereço: Avenida Brasil, n° 500, Bairro: São Cristovão, Rio de Janeiro/RJ, CEP: 20.940-070.</p></td></tr></table>
+I - Nº do SNT 3 53 17 RJ 07
+
+II - Denominação: MS Instituto Nacional de Traumatologia e Ortopedia Jamil Haddad
+
+III - CNPJ: 00.394.544/0212-63
+
+IV - CNES: 2273276
+
+V - Endereço: Avenida Brasil, n° 500, Bairro: São Cristovão, Rio de Janeiro/RJ, CEP: 20.940-070.
 
 **Art. 3º** As renovações de autorização concedidas por meio desta Portaria terão validade de quatro anos a contar desta publicação.
 

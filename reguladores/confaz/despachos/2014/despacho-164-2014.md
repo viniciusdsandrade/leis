@@ -25,22 +25,37 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     SOLEL AUTOMAÇÃO COMERCIAL LTDA    </p>   </td>   <td>    <p>     00.245.119/0001-24    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número: POL2022014,  nome: GwPdvE, versão: 6.4, código MD-5: DC21B067CD0E0E696EFD088A0CD19764  *GWPDVE    </p>   </td>  </tr><tr><td>    <p>     GETWAY AUTOMAÇÃO COMERCIAL LTDA.    </p>   </td>   <td>    <p>     61.701.363/0001-49    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL2012014, nome: GwPdv, versão: 6.4, código MD-5:    </p>    <p>     2EE15251F3CD0B8F9BCFD322D865A91E *GWPDV    </p>   </td>  </tr><tr><td>    <p>     LSoft Informática e Internet Ltda - ME    </p>   </td>   <td>    <p>     07.390.623/0001-67    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL2242014, nome: LSoft PAF, versão: 1.1.0.0, código MD-5:    </p>    <p>     ECC38BB01DC8EBF24E2666AFA7CF7FC9 *LSoftPAF    </p>   </td>  </tr><tr><td>    <p>     SOLL AUTOMAÇÃO COMERCIAL LTDA    </p>   </td>   <td>    <p>     03.956.607/0001-38    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL2002014, nome: GwPdvL, versão: 6.4, código MD-5:    </p>    <p>     D204CD496C2391963FDDAC0EA1B1EC74 *GWPDVL    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOLEL AUTOMAÇÃO COMERCIAL LTDA | 00.245.119/0001-24 | Laudo de Análise Funcional de PAF-ECF número: POL2022014, nome: GwPdvE, versão: 6.4, código MD-5: DC21B067CD0E0E696EFD088A0CD19764 \*GWPDVE |
+| GETWAY AUTOMAÇÃO COMERCIAL LTDA. | 61.701.363/0001-49 | Laudo de Análise Funcional de PAF-ECF número: POL2012014, nome: GwPdv, versão: 6.4, código MD-5:<br>2EE15251F3CD0B8F9BCFD322D865A91E \*GWPDV |
+| LSoft Informática e Internet Ltda - ME | 07.390.623/0001-67 | Laudo de Análise Funcional de PAF-ECF número: POL2242014, nome: LSoft PAF, versão: 1.1.0.0, código MD-5:<br>ECC38BB01DC8EBF24E2666AFA7CF7FC9 \*LSoftPAF |
+| SOLL AUTOMAÇÃO COMERCIAL LTDA | 03.956.607/0001-38 | Laudo de Análise Funcional de PAF-ECF número: POL2002014, nome: GwPdvL, versão: 6.4, código MD-5:<br>D204CD496C2391963FDDAC0EA1B1EC74 \*GWPDVL |
 
 2\. Pontifícia Universidade Católica do Rio Grande doSul – PUCRS
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Koch Tecnologia Ltda-ME    </p>   </td>   <td>    <p>     03.435.892/0001-41    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF    </p>    <p>     número: PRS0272014R1, nome: Infokoch versão: 2014.0,  código MD-5:    </p>    <p>     12435ce828c29b7f4dd1c3d8a78c32df                      *InfoKoch    </p>   </td>  </tr><tr><td>    <p>     Lion Informatica LTDA - ME    </p>   </td>   <td>    <p>     02.236.914/0001-81    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF    </p>    <p>     número: PRS0262014R1, nome: Sicre – Sistema de  Crediário, versão: 4.00, código MD-5:    </p>    <p>     133df29c04f494ce60cb342468a67e9a *CAIXA    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Koch Tecnologia Ltda-ME | 03.435.892/0001-41 | Laudo de Análise Funcional de PAF-ECF<br>número: PRS0272014R1, nome: Infokoch versão: 2014.0, código MD-5:<br>12435ce828c29b7f4dd1c3d8a78c32df \*InfoKoch |
+| Lion Informatica LTDA - ME | 02.236.914/0001-81 | Laudo de Análise Funcional de PAF-ECF<br>número: PRS0262014R1, nome: Sicre – Sistema de Crediário, versão: 4.00, código MD-5:<br>133df29c04f494ce60cb342468a67e9a \*CAIXA |
 
 3\. Universidade do Sul de Santa Catarina – UNS
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     NACIONAL AUTOMAÇÃO &amp; SERVIÇOS LTDA    </p>   </td>   <td>    <p>     01.816.199/0001-93    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF    </p>    <p>     número: UNS0402014, nome: NACIONAL SISTEMAS, versão:  3.1, código MD-5:    </p>    <p>     0aa3447300883c12d8ac112c9f814e4e pdv    </p>   </td>  </tr><tr><td>    <p>     TRIER COMERCIO DE SOFTWARE LTDA EPP    </p>   </td>   <td>    <p>     03.009.299/0001-33    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF    </p>    <p>     número: UNS0392014, nome: SGF – DATAFLEX, versão:  1.05, código MD-5:    </p>    <p>     ee28e1e58747fe2faf61b43b916c323e    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NACIONAL AUTOMAÇÃO &amp; SERVIÇOS LTDA | 01.816.199/0001-93 | Laudo de Análise Funcional de PAF-ECF<br>número: UNS0402014, nome: NACIONAL SISTEMAS, versão: 3.1, código MD-5:<br>0aa3447300883c12d8ac112c9f814e4e pdv |
+| TRIER COMERCIO DE SOFTWARE LTDA EPP | 03.009.299/0001-33 | Laudo de Análise Funcional de PAF-ECF<br>número: UNS0392014, nome: SGF – DATAFLEX, versão: 1.05, código MD-5:<br>ee28e1e58747fe2faf61b43b916c323e |
 
 4\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     METHOD COMÉRCIO E SERVIÇO DE INFORMÁTICA LTDA  - EPP    </p>   </td>   <td>    <p>     82.882.903/0001-08    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  TEC0232014, nome: Fator, versão: 2.0.0, código MD-5:    </p>    <p>     6E07675702BF0FB5111CE982CC2EEB66    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| METHOD COMÉRCIO E SERVIÇO DE INFORMÁTICA LTDA - EPP | 82.882.903/0001-08 | Laudo de Análise Funcional de PAF-ECF número: TEC0232014, nome: Fator, versão: 2.0.0, código MD-5:<br>6E07675702BF0FB5111CE982CC2EEB66 |
 
 5\. FundaçãoInstituto Nacional de Telecomunicações – FINATEL
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>                      Bematech SA    </p>   </td>   <td>    <p>     82.373.077/00001-71    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  INA0162014, nome:SMARTECF HCENTER, versão: 110618, código: MD-5:  487E3295B315E516D9F73F0D8643C4AD    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Bematech SA | 82.373.077/00001-71 | Laudo de Análise Funcional de PAF-ECF número: INA0162014, nome:SMARTECF HCENTER, versão: 110618, código: MD-5: 487E3295B315E516D9F73F0D8643C4AD |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

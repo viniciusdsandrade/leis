@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47077/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47077/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47077"
-sha256_texto: "42226b1fb2acd254a32105e7fa81f6879cc06876b9aed53dbac77073f369dcd9"
+sha256_texto: "9069867201b673723f0ccaf3c179d2296817101d4955eaf2a6d8ff95f96d8102"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 65, de 16 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>07.072.914/0001-07 </p>    </td>    <td>    <p>A L CERQUEIRA REIS </p>    </td>    <td>    <p>10580.727.585/2013-10 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 07.072.914/0001-07 | A L CERQUEIRA REIS | 10580.727.585/2013-10 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

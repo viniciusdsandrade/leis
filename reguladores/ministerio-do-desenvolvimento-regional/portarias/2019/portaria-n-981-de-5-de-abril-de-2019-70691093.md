@@ -21,7 +21,15 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AM</p></td><td><p>Carauari</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>010</p></td><td><p>22/03/2019</p></td><td><p>59051.006730/2019-80</p></td></tr><tr><td><p>BA</p></td><td><p>Candiba</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>021</p></td><td><p>07/03/2019</p></td><td><p>59051.006700/2019-73</p></td></tr><tr><td><p>MG</p></td><td><p>Bandeira</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>06</p></td><td><p>19/02/2019</p></td><td><p>59051.006714/2019-97</p></td></tr><tr><td><p>MT</p></td><td><p>General Carneiro</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>016</p></td><td><p>08/03/2019</p></td><td><p>59051.006663/2019-01</p></td></tr><tr><td><p>RO</p></td><td><p>Campo Novo de Rondônia</p></td><td><p>Tempestade Local Convectiva/Chuvas intensas - 1.3.2.1.4</p></td><td><p>008</p></td><td><p>15/02/2019</p></td><td><p>59051.006590/2019-40</p></td></tr><tr><td><p>RO</p></td><td><p>Nova Mamoré</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>5.042</p></td><td><p>22/02/2019</p></td><td><p>59051.006656/2019-00</p></td></tr><tr><td><p>RS</p></td><td><p>Trindade do Sul</p></td><td><p>Tempestade Local Convectiva/Chuvas intensas - 1.3.2.1.4</p></td><td><p>015</p></td><td><p>14/03/2019</p></td><td><p>59051.006713/2019-42</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Carauari | Inundações - 1.2.1.0.0 | 010 | 22/03/2019 | 59051.006730/2019-80 |
+| BA | Candiba | Estiagem - 1.4.1.1.0 | 021 | 07/03/2019 | 59051.006700/2019-73 |
+| MG | Bandeira | Estiagem - 1.4.1.1.0 | 06 | 19/02/2019 | 59051.006714/2019-97 |
+| MT | General Carneiro | Enxurradas - 1.2.2.0.0 | 016 | 08/03/2019 | 59051.006663/2019-01 |
+| RO | Campo Novo de Rondônia | Tempestade Local Convectiva/Chuvas intensas - 1.3.2.1.4 | 008 | 15/02/2019 | 59051.006590/2019-40 |
+| RO | Nova Mamoré | Inundações - 1.2.1.0.0 | 5.042 | 22/02/2019 | 59051.006656/2019-00 |
+| RS | Trindade do Sul | Tempestade Local Convectiva/Chuvas intensas - 1.3.2.1.4 | 015 | 14/03/2019 | 59051.006713/2019-42 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

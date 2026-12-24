@@ -27,7 +27,9 @@ A **Comissão Técnica Permanente do ICMS-COTEPE/ICMS**, na sua 304ª Reunião E
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>1.9</p> </td> <td> <p>SubGT Análise de Benefícios Fiscais do Setor Gás e Petróleo</p> </td> <td> <p>Debater, promover estudos e propor matérias relacionadas ao tratamento dado pelas unidades federadas à manutenção dos benefícios fiscais concedidos ao setor gás e petróleo.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 1.9 | SubGT Análise de Benefícios Fiscais do Setor Gás e Petróleo | Debater, promover estudos e propor matérias relacionadas ao tratamento dado pelas unidades federadas à manutenção dos benefícios fiscais concedidos ao setor gás e petróleo. |
 
 ”.
 

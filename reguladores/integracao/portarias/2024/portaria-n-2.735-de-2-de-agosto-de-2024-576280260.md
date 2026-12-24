@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>São Miguel do Iguaçu</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>318</p></td>      <td rowspan="1" colspan="1"><p>02/07/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.036547/2024-76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Cerro Largo</p></td>      <td rowspan="1" colspan="1"><p>Chuvas intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>2.842</p></td>      <td rowspan="1" colspan="1"><p>09/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033750/2024-91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Sagrada Família</p></td>      <td rowspan="1" colspan="1"><p>Granizo - 1.3.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>0052</p></td>      <td rowspan="1" colspan="1"><p>27/06/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.036590/2024-31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Araranguá</p></td>      <td rowspan="1" colspan="1"><p>Chuvas intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>11.746</p></td>      <td rowspan="1" colspan="1"><p>13/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.036447/2024-40</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | São Miguel do Iguaçu | Vendaval - 1.3.2.1.5 | 318 | 02/07/2024 | 59051.036547/2024-76 |
+| RS | Cerro Largo | Chuvas intensas - 1.3.2.1.4 | 2.842 | 09/05/2024 | 59051.033750/2024-91 |
+| RS | Sagrada Família | Granizo - 1.3.2.1.3 | 0052 | 27/06/2024 | 59051.036590/2024-31 |
+| SC | Araranguá | Chuvas intensas - 1.3.2.1.4 | 11.746 | 13/05/2024 | 59051.036447/2024-40 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71916/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71916/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71916"
-sha256_texto: "15997eed45d7deef7d18690d448bf89ad278c09b444d35abc48639968587e7e1"
+sha256_texto: "7962ce40be2717cc0cc7763a53fe621cae0cc07e03631a4998ba7607d8f44377"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Cosit nº 7, de 1º de março de 2016
@@ -31,7 +31,13 @@ Art. 2~~º~~ As cotações das principais moedas a serem utilizadas nas condiç�
 
 Fevereiro/2016
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Código  				  				</p>  			</td>  			<td>  				<p>Moeda  				  				</p>  			</td>  			<td>  				<p>Cotação  				Compra R$   				</p>  			</td>  			<td>  				<p>Cotação  				Venda R$   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>220  				  				</p>  			</td>  			<td>  				<p>Dólar dos  				Estados Unidos   				</p>  			</td>  			<td>  				<p>3,9790  				  				</p>  			</td>  			<td>  				<p>3,9796  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>978  				  				</p>  			</td>  			<td>  				<p>Euro   				</p>  			</td>  			<td>  				<p>4,3224  				  				</p>  			</td>  			<td>  				<p>4,3234  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>425  				  				</p>  			</td>  			<td>  				<p>Franco Suíço  				  				</p>  			</td>  			<td>  				<p>3,9938  				  				</p>  			</td>  			<td>  				<p>3,9980  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>470  				  				</p>  			</td>  			<td>  				<p>Iene Japonês  				  				</p>  			</td>  			<td>  				<p>0,03524  				  				</p>  			</td>  			<td>  				<p>0,03526  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>540  				  				</p>  			</td>  			<td>  				<p>Libra Esterlina   				</p>  			</td>  			<td>  				<p>5,5420  				  				</p>  			</td>  			<td>  				<p>5,5436  				  				</p>  			</td>  		</tr>  	</table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 3,9790 | 3,9796 |
+| 978 | Euro | 4,3224 | 4,3234 |
+| 425 | Franco Suíço | 3,9938 | 3,9980 |
+| 470 | Iene Japonês | 0,03524 | 0,03526 |
+| 540 | Libra Esterlina | 5,5420 | 5,5436 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação na internet, no endereço http://rfb.gov.br.
 

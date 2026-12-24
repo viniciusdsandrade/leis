@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70776/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70776/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70776"
-sha256_texto: "84c41bb77c0b117cd6126b75dd1737586c770bed2cf575e373c2b454c9efcd79"
+sha256_texto: "124dbbfd230203b406643775415ab811e62e03b15e655dfec139379673a5e6cb"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 1, de 5 de janeiro de 2016
@@ -25,7 +25,9 @@ A DELEGADA SUBSTITUTA DA RECEITA FEDERAL DO BRASIL EM SÃO BERNARDO DO CAMPO, SP
 
 Art. 1~~º~~ - Autorizado o fornecimento de 6.720 (seis mil, setecentos e vinte) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para os produtos e quantidades a seguir especificados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CARACTERÍSTICA  			DO PRODUTO</p>  		</td>  		<td>  			<p>QUANT.  			CAIXAS</p>  		</td>  		<td>  			<p>QUANT.  			UNIDADES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MAKER'S  			MARK BOURBON WHISKY</p>  		</td>  		<td>  			<p>Caixa  			com 12 garrafas de 750 ml, 40 GL, idade até 4 anos</p>  		</td>  		<td>  			<p>560</p>  		</td>  		<td>  			<p>6.720</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICA DO PRODUTO | QUANT. CAIXAS | QUANT. UNIDADES |
+| --- | --- | --- | --- |
+| MAKER'S MARK BOURBON WHISKY | Caixa com 12 garrafas de 750 ml, 40 GL, idade até 4 anos | 560 | 6.720 |
 
 Art. 2~~º~~ - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

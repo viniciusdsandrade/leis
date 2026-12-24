@@ -35,14 +35,29 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Bahia</p><p>Processo nº 50000. 031861/2023-11</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Bahia
+
+Processo nº 50000. 031861/2023-11
 
 3ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
 Relação do Empreendimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Obras e Serviços de Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>Proposta Aprovada da 3ª Alteração 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimento</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obras e Serviços de Infraestrutura no Sistema de Transportes/BA</p></td>      <td rowspan="1" colspan="1"><p>18.981.285,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>18.981.285,62</p></td>     </tr>    </tbody>   </table>
+| Programa de Obras e Serviços de Infraestrutura | Proposta Aprovada da 3ª Alteração 2024 |
+| --- | --- |
+| Investimento | Valor R$ |
+| Obras e Serviços de Infraestrutura no Sistema de Transportes/BA | 18.981.285,62 |
+| Total do Programa | 18.981.285,62 |
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>Programa de Obras e Serviços de Infraestrutura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total Programa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Construção de Ponte na Rodovia BA-120 / UAUÁ - Monte Santo</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.572.690,99</p></td>      <td rowspan="1" colspan="1"><p>6.572.690,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Restauração de Rodovia na BA-148, acesso Norte Brumado</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Restauração de Rodovia BA233/BA411, Tanque Grande - Retiro de Serrinha - Barra do Ichu -Candeal - Tanquinho</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>12.438.594,63</p></td>      <td rowspan="1" colspan="1"><p>12.438.594,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>18.981.285,62</p></td>      <td rowspan="1" colspan="1"><p>18.981.285,62</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">Programa de Obras e Serviços de Infraestrutura</td></tr>
+<tr><td>Discriminação</td><td colspan="4">Trimestre</td><td>Total Programa</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Construção de Ponte na Rodovia BA-120 / UAUÁ - Monte Santo</td><td>-</td><td>-</td><td>-</td><td>6.572.690,99</td><td>6.572.690,99</td></tr>
+<tr><td>Restauração de Rodovia na BA-148, acesso Norte Brumado</td><td>-</td><td>-</td><td>-</td><td>0,00</td><td>0,00</td></tr>
+<tr><td>Restauração de Rodovia BA233/BA411, Tanque Grande - Retiro de Serrinha - Barra do Ichu -Candeal - Tanquinho</td><td>-</td><td>-</td><td>-</td><td>12.438.594,63</td><td>12.438.594,63</td></tr>
+<tr><td>Total do Programa</td><td>-</td><td>-</td><td>-</td><td>18.981.285,62</td><td>18.981.285,62</td></tr>
+</table>

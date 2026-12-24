@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51646/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51646/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51646"
-sha256_texto: "1fe0971ab990359d23bb5c4ce120905ad19f3ac6f3609c87c344bd71668b3206"
+sha256_texto: "781af0c3f73bb44c351c8d686c978c60ca9a6ba30602e7d9c5611f8da85c0844"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 17, de 11 de abril de 2014
@@ -27,7 +27,10 @@ Art.1º.- O estabelecimento da empresa ALARICO AUGUSTO GOMES - ME, CNPJ 21.492.0
 
 Art. 2º.- O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>RECIPIENTES( em ml)</p>    </td>   </tr>   <tr>    <td>    <p>JEQUERI </p>    </td>    <td>    <p>50, 275, 300 e 970</p>    </td>   </tr>   <tr>    <td>    <p>TIRA MÁGOA</p>    </td>    <td>    <p>50, 275,    300, 500, 700 e 970</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | RECIPIENTES( em ml) |
+| --- | --- |
+| JEQUERI | 50, 275, 300 e 970 |
+| TIRA MÁGOA | 50, 275, 300, 500, 700 e 970 |
 
 **Art. 3º** – A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

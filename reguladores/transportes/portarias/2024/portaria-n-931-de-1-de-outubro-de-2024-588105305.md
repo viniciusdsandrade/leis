@@ -35,14 +35,35 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Rio Grande do Sul</p><p>Processo nº 50000.032714/2023-50</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Rio Grande do Sul
+
+Processo nº 50000.032714/2023-50
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
 Relação dos Empreendimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="1"><p>Investimento</p></td>      <td rowspan="1" colspan="1"><p>Proposta Aprovada da 1ª Alteração 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Rodoviário</p></td>      <td rowspan="1" colspan="1"><p>Conservação Rotineira de Rodovias pavimentadas e não pavimentadas do Estado do Rio Grande do Sul, numa extensão de 10.444,5 km.</p></td>      <td rowspan="1" colspan="1"><p>45.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Obras e serviços de revitalização e modernização de pintura de sinalização horizontal e vertical, melhoras/reformas/conforto do</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Aeroportuário</p></td>      <td rowspan="1" colspan="1"><p>terminal de passageiros, modernização de infraestrutura aeroportuária, melhorias no sistema conta incêndio- SCI, cercamento padrão ICAO, acesso e urbanização, medição de atrito das</p></td>      <td rowspan="1" colspan="1"><p>1.500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>pistas de pouso/decolagem, contratação de supervisão ambiental e execução das exigências apontadas em</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Aeroportos delegados: Caxias do Sul, Passo Fundo, Rio Grande, Erechim, Carazinho, Torres, Santo Ângelo e Capão da Canoa.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Hidroviário (Rio Jacuí)</p></td>      <td rowspan="1" colspan="1"><p>Modernização da Infraestrutura e equipamentos do Estaleiro em Triunfo. Modernização das embarcações que compõem o parque náutico do Departamento</p></td>      <td rowspan="1" colspan="1"><p>1.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>de Hidrovias, Autorizações e Outorgas. Aquisição de embarcações para execução de serviços de batimetria e apoio ao parque náutico.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>47.700.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Programa</td><td>Investimento</td><td>Proposta Aprovada da 1ª Alteração 2024</td></tr>
+<tr><td>1</td><td>Rodoviário</td><td>Conservação Rotineira de Rodovias pavimentadas e não pavimentadas do Estado do Rio Grande do Sul, numa extensão de 10.444,5 km.</td><td>45.000.000,00</td></tr>
+<tr><td></td><td></td><td>Obras e serviços de revitalização e modernização de pintura de sinalização horizontal e vertical, melhoras/reformas/conforto do</td><td></td></tr>
+<tr><td>2</td><td>Aeroportuário</td><td>terminal de passageiros, modernização de infraestrutura aeroportuária, melhorias no sistema conta incêndio- SCI, cercamento padrão ICAO, acesso e urbanização, medição de atrito das</td><td>1.500.000,00</td></tr>
+<tr><td></td><td></td><td>pistas de pouso/decolagem, contratação de supervisão ambiental e execução das exigências apontadas em</td><td></td></tr>
+<tr><td></td><td></td><td>Aeroportos delegados: Caxias do Sul, Passo Fundo, Rio Grande, Erechim, Carazinho, Torres, Santo Ângelo e Capão da Canoa.</td><td></td></tr>
+<tr><td>3</td><td>Hidroviário (Rio Jacuí)</td><td>Modernização da Infraestrutura e equipamentos do Estaleiro em Triunfo. Modernização das embarcações que compõem o parque náutico do Departamento</td><td>1.200.000,00</td></tr>
+<tr><td></td><td></td><td>de Hidrovias, Autorizações e Outorgas. Aquisição de embarcações para execução de serviços de batimetria e apoio ao parque náutico.</td><td></td></tr>
+<tr><td colspan="3">Total do Programa</td><td>47.700.000,00</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programas</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A. Programa de Conservação Rotineira de Rodovias Estaduais</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>4.126.713,00</p></td>      <td rowspan="1" colspan="1"><p>40.873.287,00</p></td>      <td rowspan="1" colspan="1"><p>45.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B. Programa de Obras Aeroportuárias</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>800.000,00</p></td>      <td rowspan="1" colspan="1"><p>700.000,00</p></td>      <td rowspan="1" colspan="1"><p>1.500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C. Programa Hidrovias do Rio Jacuí</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>700.000,00</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>      <td rowspan="1" colspan="1"><p>1.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total da Unidade da Federação</p></td>      <td rowspan="1" colspan="1"><p>5.626.713,00</p></td>      <td rowspan="1" colspan="1"><p>42.073.287,00</p></td>      <td rowspan="1" colspan="1"><p>47.700.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Programas</td><td colspan="4">Trimestre</td><td>Total (R$)</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>A. Programa de Conservação Rotineira de Rodovias Estaduais</td><td>-</td><td>-</td><td>4.126.713,00</td><td>40.873.287,00</td><td>45.000.000,00</td></tr>
+<tr><td>B. Programa de Obras Aeroportuárias</td><td>-</td><td>-</td><td>800.000,00</td><td>700.000,00</td><td>1.500.000,00</td></tr>
+<tr><td>C. Programa Hidrovias do Rio Jacuí</td><td>-</td><td>-</td><td>700.000,00</td><td>500.000,00</td><td>1.200.000,00</td></tr>
+<tr><td colspan="3">Total da Unidade da Federação</td><td>5.626.713,00</td><td>42.073.287,00</td><td>47.700.000,00</td></tr>
+</table>

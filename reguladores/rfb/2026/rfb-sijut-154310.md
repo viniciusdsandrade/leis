@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154310
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154310/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154310"
-sha256_texto: "ef96db4c0cafad00b275fdf98358c1e7f7cbc8f900b91f97af200875025fbdf7"
+sha256_texto: "958875f3e951b7ccb8ed8a46910b099cd8b7a4e471330449f2fa00553cd5e1d9"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo SRRF10 nº 17, de 22 de outubro de 2026
@@ -27,7 +27,9 @@ O SUPERINTENDENTE REGIONAL DA RECEITA FEDERAL DO BRASIL NA 10ª REGIÃO FISCAL, 
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>UL ORIGEM</p>    </td>    <td>    <p>RA ORIGEM</p>    </td>    <td>    <p>UL    DESTINO</p>    </td>    <td>    <p>RA    DESTINO</p>    </td>    <td>    <p>Sequencial    da rota</p>    </td>   </tr>   <tr>    <td>    <p>ALF/RGE</p>    <p>1017700</p>    </td>    <td>    <p>Inst.    Port. Mar. Alf. Uso público - Tecon Rio Grande - Rio Grande/RS -</p>    <p>0301304</p>    </td>    <td>    <p>ALF/POA</p>    <p>1017800</p>    </td>    <td>    <p>Eadi -    Multi Armazens LTDA - Novo Hamburgo/RS -</p>    <p>0403201</p>    </td>    <td>    <p>00001</p>    </td>   </tr>  </table>
+| UL ORIGEM | RA ORIGEM | UL DESTINO | RA DESTINO | Sequencial da rota |
+| --- | --- | --- | --- | --- |
+| ALF/RGE<br>1017700 | Inst. Port. Mar. Alf. Uso público - Tecon Rio Grande - Rio Grande/RS -<br>0301304 | ALF/POA<br>1017800 | Eadi - Multi Armazens LTDA - Novo Hamburgo/RS -<br>0403201 | 00001 |
 
 **Art. 2º** A simplificação nas operações de Trânsito Aduaneiro se aplica aos trânsitos aduaneiros realizados exclusivamente pelos seguintes tipos de veículos/carroceria:
 

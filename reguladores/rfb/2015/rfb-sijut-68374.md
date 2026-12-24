@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68374/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68374/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68374"
-sha256_texto: "49f33f69e95be38cb1cf4d79948911f37b0ebe911b57f1b49c4449e9d27cc381"
+sha256_texto: "343d6c0e3cd04b167e984d447c29087898c9b7053c314b469f97f62d19e3787c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 139, de 6 de outubro de 2015
@@ -25,6 +25,8 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 Autorizar o fornecimento de 3.600 (três mil e seiscentos) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GLENLIVET  			FOUNDERS RESERVE</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 750 ml, idade até 3 anos</p>  		</td>  		<td>  			<p>3.600</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GLENLIVET FOUNDERS RESERVE | Caixas de 12 garrafas de 750 ml, idade até 3 anos | 3.600 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

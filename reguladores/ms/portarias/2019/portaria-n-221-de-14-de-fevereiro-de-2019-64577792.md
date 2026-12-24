@@ -37,7 +37,15 @@ BANCO DE TECIDO MÚSCULO ESQUELÉTICO: 24.15
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 52 17 PR 01</p></td></tr><tr><td><p>II - Denominação: Associação Paranaense de Educação e Cultura</p></td></tr><tr><td><p>III - CNPJ: 76.659.820/0003-13</p><p>IV - CNES: 0015482</p><p>V - Endereço: Rua Imaculada Conceição, nº 1.155, Bairro: Prado Velho, Curitiba/PR, CEP: 80.215-901.</p></td></tr></table>
+I - Nº do SNT 3 52 17 PR 01
+
+II - Denominação: Associação Paranaense de Educação e Cultura
+
+III - CNPJ: 76.659.820/0003-13
+
+IV - CNES: 0015482
+
+V - Endereço: Rua Imaculada Conceição, nº 1.155, Bairro: Prado Velho, Curitiba/PR, CEP: 80.215-901.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de dois meses a contar desta publicação.
 

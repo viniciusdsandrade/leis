@@ -61,4 +61,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Ente Habilitado para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB):
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Entidade</p></td><td><p>Nº da Proposta</p></td><td><p>Código da Emenda</p></td><td><p>Valor por Parlamentar (R$)</p></td><td><p>Valor Toral da Proposta (R$)</p></td><td><p>Funcional Programática</p></td></tr><tr><td><p>CE</p></td><td><p>CHOROZINHO</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE CHOROZINHO</p></td><td><p>36000195647201800</p></td><td><p>37780010</p></td><td><p>1.000.000,00</p></td><td><p>1.000.000,00</p></td><td><p>10122201545251088</p></td></tr></table>
+| UF | Município | Entidade | Nº da Proposta | Código da Emenda | Valor por Parlamentar (R$) | Valor Toral da Proposta (R$) | Funcional Programática |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | CHOROZINHO | FUNDO MUNICIPAL DE SAÚDE DE CHOROZINHO | 36000195647201800 | 37780010 | 1.000.000,00 | 1.000.000,00 | 10122201545251088 |

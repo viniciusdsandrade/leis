@@ -27,7 +27,9 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria da Fazenda do Estado do
 
 "
 
-<table><tr></tr><tr><td></td><td><p>EMPRESA</p></td><td><p>ENDEREÇO</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>C.N.P.J</p></td><td><p>COR DOS "PALETES" E "CONTENTORES"</p></td><td><p>MARCA DISTINTIVA</p></td></tr><tr><td><p>21</p></td><td><p>B.O. Paper Brasil Industria de Papeis Ltda</p></td><td><p>Rod Municipal Dr 001, S/N. Km 7, Bairro Fazenda Barra Mansa, CEP.: 84990-000, Arapoti - Paraná</p></td><td><p>20600588-25</p></td><td><p>07.632.665/0001-67</p></td><td><p>MADEIRA DE EUCALIPTO</p></td><td><p>"BO PAPER"</p></td></tr></table>
+|  | EMPRESA | ENDEREÇO | INSCRIÇÃO ESTADUAL | C.N.P.J | COR DOS "PALETES" E "CONTENTORES" | MARCA DISTINTIVA |
+| --- | --- | --- | --- | --- | --- | --- |
+| 21 | B.O. Paper Brasil Industria de Papeis Ltda | Rod Municipal Dr 001, S/N. Km 7, Bairro Fazenda Barra Mansa, CEP.: 84990-000, Arapoti - Paraná | 20600588-25 | 07.632.665/0001-67 | MADEIRA DE EUCALIPTO | "BO PAPER" |
 
 .".
 

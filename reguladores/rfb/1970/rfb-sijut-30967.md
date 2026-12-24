@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30967/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30967/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30967"
-sha256_texto: "83b9f663f42c48968276b2545a63bbf390ec131d38f3b79f18187a344c73b494"
+sha256_texto: "6701ba7bfdaf8b93f955658f7b6bb09c0872f31b56604adac14ceedfe25c6d86"
 baixado_em: "2026-10-21"
 ---
 # Parecer Normativo CST nº 173, de 27 de julho de 1970
@@ -43,6 +43,8 @@ Correlação dos artigos dos Regulamentos do Imposto de Renda:
 
 RIR 66 RIR 75 RIR 80 RIR 94 RIR 99 Art. 225 Art. 140 Art. 88 Art. 140 Art. 163
 
-<table>   <tbody><tr>    <td>    <p>RIR 66</p>    </td>     <td>    <p>RIR 75</p>    </td>    <td>    <p>RIR 80</p>    </td>    <td>    <p>RIR 94</p>     </td>    <td>    <p>RIR 99</p>    </td>    </tr>   <tr>    <td>    <p>Art. 225</p>     </td>    <td>    <p>Art. 140</p>    </td>    <td>    <p>Art. 88</p>    </td>    <td>     <p>Art. 140</p>    </td>    <td>    <p>Art. 163</p>    </td>    </tr>  </tbody></table>
+| RIR 66 | RIR 75 | RIR 80 | RIR 94 | RIR 99 |
+| --- | --- | --- | --- | --- |
+| Art. 225 | Art. 140 | Art. 88 | Art. 140 | Art. 163 |
 
 Pareceres correlacionados: 370, de 1970; e 170, de 1974.

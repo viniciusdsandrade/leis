@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51436/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51436/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51436"
-sha256_texto: "20e97247fe3659839548b9c00b96dbd09909fac3319eb306a2a569fff362cf6a"
+sha256_texto: "86e50555aed92d2f6bff92149d30b60506a1f396ba3f7dae906758f9bd2abc95"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Coana nº 7, de 31 de março de 2014
@@ -35,4 +35,31 @@ ANEXO ÚNICO
 
 CÓDIGO DE IDENTIFICAÇÃO DA EMPRESA DE TRANSPORTE EXPRESSO (Anexo II ao ADE COANA nº 1, de 2012)
 
-<table>   <tr>    <td>    <p>NOME DA EMPRESA</p>    </td>    <td>    <p>CÓDIGO</p>    </td>   </tr>   <tr>    <td>    <p>AIR LINK EXPRESS LTDA (UNITED COMEX INTERNATIONAL) </p>    </td>    <td>    <p>UCI </p>    </td>   </tr>   <tr>    <td>    <p>BRAXLOG COURIER INTERNACIONAL </p>    </td>    <td>    <p>BRA </p>    </td>   </tr>   <tr>    <td>    <p>CGF TRANSPORTES INTERNACIONAIS LTDA </p>    </td>    <td>    <p>CGF </p>    </td>   </tr>   <tr>    <td>    <p>CRIFER COURIER TRANSPORTES INTERNACIONAIS LTDA </p>    </td>    <td>    <p>CRI </p>    </td>   </tr>   <tr>    <td>    <p>CSW EXPRESS TRANSPORTES LTDA </p>    </td>    <td>    <p>CSW</p>    </td>   </tr>   <tr>    <td>    <p>DHL WORLDWIDE EXPRESS BRASIL LTDA </p>    </td>    <td>    <p>DHL </p>    </td>   </tr>   <tr>    <td>    <p>DKU REMESSAS EXPRESSAS - EIRELI – EPP </p>    </td>    <td>    <p>DKU </p>    </td>   </tr>   <tr>    <td>    <p>DREAMLOG    COURIER SERVICE YACON LTDA - ME </p>    </td>    <td>    <p>DCS </p>    </td>   </tr>   <tr>    <td>    <p>ENCOMENDAS E TRANSPORTES DE CARGAS PONTUAL LTDA </p>    </td>    <td>    <p>PAC </p>    </td>   </tr>   <tr>    <td>    <p>FEDERAL    EXPRESS CORPORATION </p>    </td>    <td>    <p>FDX </p>    </td>   </tr>   <tr>    <td>    <p>HALLEY EXPRESS COMISSARIA DE DESPACHOS E REPR. LTDA </p>    </td>    <td>    <p>HAL </p>    </td>   </tr>   <tr>    <td>    <p>INTERNACIONAL LATINO AMERICANA DE SERVIÇOS LTDA </p>    </td>    <td>    <p>INT </p>    </td>   </tr>   <tr>    <td>    <p>LOG3 LOGISTICA LTDA - EPP </p>    </td>    <td>    <p>LOG </p>    </td>   </tr>   <tr>    <td>    <p>MESSENGER EXPRESS TRANSPORTES INTERNACIONAIS LTDA </p>    </td>    <td>    <p>MEX </p>    </td>   </tr>   <tr>    <td>    <p>PHOENEX CARGO AGENCIAMENTO DE CARGA AÉREA LTDA. </p>    </td>    <td>    <p>PEX </p>    </td>   </tr>   <tr>    <td>    <p>QUALITY    PLUS CONS ENC E SEV INTL LTDA </p>    </td>    <td>    <p>QPL </p>    </td>   </tr>   <tr>    <td>    <p>SKY    EXPRESS COURIER S/C LTDA </p>    </td>    <td>    <p>SEC </p>    </td>   </tr>   <tr>    <td>    <p>SKYNET    WORLDWIDE EXPRESS SERVIÇOS DE COURIER LTDA </p>    </td>    <td>    <p>SKY </p>    </td>   </tr>   <tr>    <td>    <p>SKYPOSTAL SERVIÇOS DE COURIER LTDA </p>    </td>    <td>    <p>SPO </p>    </td>   </tr>   <tr>    <td>    <p>SKYRACER EXPRESS LTDA </p>    </td>    <td>    <p>SRA </p>    </td>   </tr>   <tr>    <td>    <p>SMART EXPRESS SERVIÇOS EXPRESSOS </p>    </td>    <td>    <p>SMX </p>    </td>   </tr>   <tr>    <td>    <p>TALUZZO AGENCIAMENTO DE CARGAS EXPRESSAS LTDA </p>    </td>    <td>    <p>TAL </p>    </td>   </tr>   <tr>    <td>    <p>TAM LINHAS AEREAS S/A </p>    </td>    <td>    <p>TAM </p>    </td>   </tr>   <tr>    <td>    <p>TNT EXPRESS BRASIL LTDA </p>    </td>    <td>    <p>TNT </p>    </td>   </tr>   <tr>    <td>    <p>UPS DO BRASIL REMESSAS EXPRESSAS LTDA </p>    </td>    <td>    <p>UPS </p>    </td>   </tr>   <tr>    <td>    <p>WORLD COURIER DO BRASIL TRANSPORTES INTERNACIONAIS    LTDA </p>    </td>    <td>    <p>WCB </p>    </td>   </tr>  </table>
+| NOME DA EMPRESA | CÓDIGO |
+| --- | --- |
+| AIR LINK EXPRESS LTDA (UNITED COMEX INTERNATIONAL) | UCI |
+| BRAXLOG COURIER INTERNACIONAL | BRA |
+| CGF TRANSPORTES INTERNACIONAIS LTDA | CGF |
+| CRIFER COURIER TRANSPORTES INTERNACIONAIS LTDA | CRI |
+| CSW EXPRESS TRANSPORTES LTDA | CSW |
+| DHL WORLDWIDE EXPRESS BRASIL LTDA | DHL |
+| DKU REMESSAS EXPRESSAS - EIRELI – EPP | DKU |
+| DREAMLOG COURIER SERVICE YACON LTDA - ME | DCS |
+| ENCOMENDAS E TRANSPORTES DE CARGAS PONTUAL LTDA | PAC |
+| FEDERAL EXPRESS CORPORATION | FDX |
+| HALLEY EXPRESS COMISSARIA DE DESPACHOS E REPR. LTDA | HAL |
+| INTERNACIONAL LATINO AMERICANA DE SERVIÇOS LTDA | INT |
+| LOG3 LOGISTICA LTDA - EPP | LOG |
+| MESSENGER EXPRESS TRANSPORTES INTERNACIONAIS LTDA | MEX |
+| PHOENEX CARGO AGENCIAMENTO DE CARGA AÉREA LTDA. | PEX |
+| QUALITY PLUS CONS ENC E SEV INTL LTDA | QPL |
+| SKY EXPRESS COURIER S/C LTDA | SEC |
+| SKYNET WORLDWIDE EXPRESS SERVIÇOS DE COURIER LTDA | SKY |
+| SKYPOSTAL SERVIÇOS DE COURIER LTDA | SPO |
+| SKYRACER EXPRESS LTDA | SRA |
+| SMART EXPRESS SERVIÇOS EXPRESSOS | SMX |
+| TALUZZO AGENCIAMENTO DE CARGAS EXPRESSAS LTDA | TAL |
+| TAM LINHAS AEREAS S/A | TAM |
+| TNT EXPRESS BRASIL LTDA | TNT |
+| UPS DO BRASIL REMESSAS EXPRESSAS LTDA | UPS |
+| WORLD COURIER DO BRASIL TRANSPORTES INTERNACIONAIS LTDA | WCB |

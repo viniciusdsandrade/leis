@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48409/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48409/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48409"
-sha256_texto: "2b3af283c678e1961a036816794e43e6c4f7f5dd03cc6eed654e99153e194103"
+sha256_texto: "7c49cb8d58db7df2ec191201547b1ba6d9c1b33f94ecc4c56c780f192379dc1d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MCE nº 11, de 5 de dezembro de 2013
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM MACAÉ - RJ, no uso das atribuições
 
 **Artigo 1º** Incluir no Registro de Ajudante de Despachante Aduaneiro, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Interessado </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>LÍVIA CRISTINA BRUNO    GUIMENES </p>    </td>    <td>    <p>120.340.987-73 </p>    </td>    <td>    <p>12747.720126/2013-82 </p>    </td>   </tr>  </table>
+| Interessado | CPF | Processo |
+| --- | --- | --- |
+| LÍVIA CRISTINA BRUNO GUIMENES | 120.340.987-73 | 12747.720126/2013-82 |
 
 **Artigo 2º** Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

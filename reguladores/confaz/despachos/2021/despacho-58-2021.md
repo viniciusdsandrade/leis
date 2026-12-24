@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Adm. Informática Ltda Rua Independência, Sala 3 e 4, 960, La Salle</p> <p>Xanxerê/SC</p> <p>CEP: 89.820-000</p> </td> <td> <p>72.195.316/0001-97</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3872021</p> <p>Nome: ADMECF</p> <p>Versão: 7.0</p> <p>Código MD5: F18693A1C357A47768BC05361C0CF08D</p> <p>Data do término da análise: 18/08/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Adm. Informática Ltda Rua Independência, Sala 3 e 4, 960, La Salle<br>Xanxerê/SC<br>CEP: 89.820-000 | 72.195.316/0001-97 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3872021<br>Nome: ADMECF<br>Versão: 7.0<br>Código MD5: F18693A1C357A47768BC05361C0CF08D<br>Data do término da análise: 18/08/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

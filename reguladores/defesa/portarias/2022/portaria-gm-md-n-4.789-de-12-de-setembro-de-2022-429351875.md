@@ -25,7 +25,10 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 37ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>ADVANCED TECHNOLOGIES COMÉRCIO E INDÚSTRIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>37.229.774/0001-07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>ITAGUAÍ CONSTRUÇÕES NAVAIS</p></td>      <td rowspan="1" colspan="1"><p>10.827.182/0001-22</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ |
+| --- | --- | --- |
+| 1. | ADVANCED TECHNOLOGIES COMÉRCIO E INDÚSTRIA LTDA | 37.229.774/0001-07 |
+| 2. | ITAGUAÍ CONSTRUÇÕES NAVAIS | 10.827.182/0001-22 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

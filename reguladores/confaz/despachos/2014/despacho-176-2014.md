@@ -28,18 +28,27 @@ baixado_em: 2026-11-28
 
 1.Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>                                        CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           L &amp; F Tecnologia e Sistemas e Comércio LTDA - ME                </p><p></p>            </td>   <td>    <p>           04.834.837/0001-97                </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número: POL2372014, nome:                               Movimento_Paf                             , versão:                6.1.11                ,  código      </p><p></p>             <p>           MD-5:                6520990A38CFB88011E0D37F33317954 *                     Movimento_Paf                                    </p><p></p>                  </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| L &amp; F Tecnologia e Sistemas e Comércio LTDA - ME | 04.834.837/0001-97 | Laudo de Análise Funcional de PAF-ECF número: POL2372014, nome: Movimento\_Paf , versão: 6.1.11 , código<br>MD-5: 6520990A38CFB88011E0D37F33317954 \* Movimento\_Paf |
 
 2\. Fundação Visconde de Cairu – FVC
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>                                         CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           </p><p>              </p>             <p>           </p><p>              </p>             <p>                  Netsoftware                      Informática             Ltda                      </p><p></p>            </td>   <td>    <p>           </p><p>              </p>             <p>           </p><p>              </p>             <p>           16.264.186/0001-26                </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional PAF-ECF número: FVC0782014, nome:                PDVNET NS                , versão:                9.0                ,  código MD-5:      </p><p></p>             <p>           80b1b81ca3e12e2db42ffbc678e974cb      </p><p></p>             <p>           </p><p>              </p>            </td>  </tr><tr><td>    <p>           Porto Sistemas Ltda.                </p><p></p>            </td>   <td>    <p>           04.676.673/0001-17                </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional PAF-ECF número: FVC0772014, nome:                DEFINITIVO  - PDV                ,  versão:                       1.5-2014                   , código                      MD-5:      </p><p></p>             <p>           45e378f9db5fc00677569f5cb33bf9fc                </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Netsoftware Informática Ltda | 16.264.186/0001-26 | Laudo de Análise Funcional PAF-ECF número: FVC0782014, nome: PDVNET NS , versão: 9.0 , código MD-5:<br>80b1b81ca3e12e2db42ffbc678e974cb |
+| Porto Sistemas Ltda. | 04.676.673/0001-17 | Laudo de Análise Funcional PAF-ECF número: FVC0772014, nome: DEFINITIVO - PDV , versão: 1.5-2014 , código MD-5:<br>45e378f9db5fc00677569f5cb33bf9fc |
 
 **3.Universidade Potiguar – UNP**
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA                </p><p></p>            </td>   <td>    <p>           CNPJ                </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           </p><p>              </p>             <p>           QUALISOFT  INFORMÁTICA EIRELI      </p><p></p>            </td>   <td>    <p>           </p><p>              </p>             <p>           73.611.774/0001-22      </p><p></p>            </td>   <td>    <p>           Laudo                                         de                           Análise                           Funcional de PAF-ECF número: UNP1232014,  nome:                                      ,                versão:                3.0,                                    código MD-5:      </p><p></p>             <p>           3a8e2a93ba073b4c68c09496c335a223      </p><p></p>             <p>           *                     QualisoftPDV                   </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| QUALISOFT INFORMÁTICA EIRELI | 73.611.774/0001-22 | Laudo de Análise Funcional de PAF-ECF número: UNP1232014, nome: , versão: 3.0, código MD-5:<br>3a8e2a93ba073b4c68c09496c335a223<br>\* QualisoftPDV |
 
 4\. UniversidadeLuterana do Brasil - (ULBRA)
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA                </p><p></p>            </td>   <td>    <p>           CNPJ                </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           </p><p>              </p>             <p>           VENDABEM  Informática LTDA      </p><p></p>            </td>   <td>    <p>           </p><p>              </p>             <p>           93.919.603/0001-72      </p><p></p>            </td>   <td>    <p>           Laudo de Análise Funcional PAF-ECF número: ULB0012014,  nome: VENDABEM, versão: 6.1, código MD-5:      </p><p></p>             <p>           305571380ce214de353febaab6459f1a      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VENDABEM Informática LTDA | 93.919.603/0001-72 | Laudo de Análise Funcional PAF-ECF número: ULB0012014, nome: VENDABEM, versão: 6.1, código MD-5:<br>305571380ce214de353febaab6459f1a |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

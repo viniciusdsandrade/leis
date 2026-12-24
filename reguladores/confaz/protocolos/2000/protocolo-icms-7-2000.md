@@ -39,4 +39,21 @@ Salvador, BA, 24 de março de 2000.
 
 ANEXO ÚNICO
 
-<table><tr><td>               <p>      ITEM     </p>    </td>    <td>               <p>      ESPECIFICAÇÃO     </p>    </td>    <td>               <p>      CÓDIGO NBM/SH     </p>    </td>   </tr><tr><td>               <p>      I     </p>    </td>    <td>               <p>      FITAS MAGNÉTICAS De largura não superior a 4 mm     </p>    </td>    <td>          </td>   </tr><tr><td>          </td>    <td>               <p>      - em cassetes     </p>    </td>    <td>               <p>      8523.11.10     </p>    </td>   </tr><tr><td>          </td>    <td>               <p>      - outras     </p>    </td>    <td>               <p>      8523.11. 90     </p>    </td>   </tr><tr><td>               <p>      II     </p>    </td>    <td>               <p>      FITAS MAGNÉTICAS De largura superior a 4 mm mas não superior a 6,5 mm     </p>    </td>    <td>               <p>      8523.12.00     </p>    </td>   </tr><tr><td>               <p>      III     </p>    </td>    <td>               <p>      FITAS MAGNÉTICAS De largura superior a 6,5 mm     </p>    </td>    <td>          </td>   </tr><tr><td>          </td>    <td>               <p>      - em rolos ou carretéis, de largura inferior ou igual a 50,8 mm (2")     </p>    </td>    <td>               <p>      8523.13.10     </p>    </td>   </tr><tr><td>          </td>    <td>               <p>      - em cassetes para gravação de vídeo     </p>    </td>    <td>               <p>      8523.13.20     </p>    </td>   </tr><tr><td>          </td>    <td>               <p>      - outras     </p>    </td>    <td>               <p>      8523.13.90     </p>    </td>   </tr><tr><td>               <p>      IV     </p>    </td>    <td>               <p>      DISCOS FONOGRÁFICOS     </p>    </td>    <td>               <p>      8524.10.00     </p>    </td>   </tr><tr><td>               <p>      V     </p>    </td>    <td>               <p>      DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER" Para reprodução apenas do som     </p>    </td>    <td>               <p>      8524.32.00     </p>    </td>   </tr><tr><td>               <p>      VI     </p>    </td>    <td>               <p>      OUTROS DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER"     </p>    </td>    <td>               <p>      8524.39.00     </p>    </td>   </tr><tr><td>               <p>      VII     </p>    </td>    <td>               <p>      OUTRAS FITAS MAGNÉTICAS De largura não superior a 4 mm     </p>    </td>    <td>          </td>   </tr><tr><td>          </td>    <td>               <p>      - em cartuchos ou cassetes     </p>    </td>    <td>               <p>      8524.51.10     </p>    </td>   </tr><tr><td>          </td>    <td>               <p>      - outras     </p>    </td>    <td>               <p>      8524.51.90     </p>    </td>   </tr><tr><td>               <p>      VIII     </p>    </td>    <td>               <p>      OUTRAS FITAS MAGNÉTICAS De largura superior a 4 mm mas não superior a 6,5 mm     </p>    </td>    <td>               <p>      8524.52.00     </p>    </td>   </tr><tr><td>               <p>      IX     </p>    </td>    <td>               <p>      OUTRAS FITAS MAGNÉTICAS De largura superior a 6,5 mm     </p>    </td>    <td>               <p>      8524.53.00     </p>    </td>   </tr></table>
+| ITEM | ESPECIFICAÇÃO | CÓDIGO NBM/SH |
+| --- | --- | --- |
+| I | FITAS MAGNÉTICAS De largura não superior a 4 mm |  |
+|  | - em cassetes | 8523.11.10 |
+|  | - outras | 8523.11. 90 |
+| II | FITAS MAGNÉTICAS De largura superior a 4 mm mas não superior a 6,5 mm | 8523.12.00 |
+| III | FITAS MAGNÉTICAS De largura superior a 6,5 mm |  |
+|  | - em rolos ou carretéis, de largura inferior ou igual a 50,8 mm (2") | 8523.13.10 |
+|  | - em cassetes para gravação de vídeo | 8523.13.20 |
+|  | - outras | 8523.13.90 |
+| IV | DISCOS FONOGRÁFICOS | 8524.10.00 |
+| V | DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER" Para reprodução apenas do som | 8524.32.00 |
+| VI | OUTROS DISCOS PARA SISTEMAS DE LEITURA POR RAIO "LASER" | 8524.39.00 |
+| VII | OUTRAS FITAS MAGNÉTICAS De largura não superior a 4 mm |  |
+|  | - em cartuchos ou cassetes | 8524.51.10 |
+|  | - outras | 8524.51.90 |
+| VIII | OUTRAS FITAS MAGNÉTICAS De largura superior a 4 mm mas não superior a 6,5 mm | 8524.52.00 |
+| IX | OUTRAS FITAS MAGNÉTICAS De largura superior a 6,5 mm | 8524.53.00 |

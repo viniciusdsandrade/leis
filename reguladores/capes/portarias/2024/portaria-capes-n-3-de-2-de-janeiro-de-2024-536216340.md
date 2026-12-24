@@ -33,7 +33,10 @@ O PRESIDENTE SUBSTITUTO DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVE
 
 **Art. 3º** O preenchimento do Coleta do ano base 2023 seguirá os prazos definidos na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Descrição da atividade</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Preenchimento</p></td>      <td rowspan="1" colspan="1"><p>Preenchimento e chancela dos dados pelo coordenador do programa de pós-graduação.</p></td>      <td rowspan="1" colspan="1"><p>Até 12/04/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Homologação</p></td>      <td rowspan="1" colspan="1"><p>Homologação dos dados pela Pró-Reitoria ou equivalente.</p></td>      <td rowspan="1" colspan="1"><p>Até 19/04/2024</p></td>     </tr>    </tbody>   </table>
+| Atividade | Descrição da atividade | Data |
+| --- | --- | --- |
+| Preenchimento | Preenchimento e chancela dos dados pelo coordenador do programa de pós-graduação. | Até 12/04/2024 |
+| Homologação | Homologação dos dados pela Pró-Reitoria ou equivalente. | Até 19/04/2024 |
 
 #### CAPÍTULO II — ALTERAÇÕES NOS PROGRAMAS DE PÓS-GRADUAÇÃO STRICTO SENSU
 
@@ -59,11 +62,23 @@ VI- migração;
 
 I- análise do 1º semestre do ano de 2024; e
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>ANÁLISE DO 1º SEMESTRE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alteração</p></td>      <td rowspan="1" colspan="1"><p>Submissão pelos Programas</p></td>      <td rowspan="1" colspan="1"><p>Análise técnica pela DAV</p></td>      <td rowspan="1" colspan="1"><p>Análise de mérito feita pelas áreas</p></td>      <td rowspan="1" colspan="1"><p>Deliberação pelo CTC-ES</p></td>      <td rowspan="1" colspan="1"><p>Processamento e Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança de nome;</p><p>Mudança de área de avaliação;</p><p>Mudança na forma de atuação</p></td>      <td rowspan="1" colspan="1"><p>02/01/2024 a 15/03/2024</p></td>      <td rowspan="1" colspan="1"><p>18/03/2024 a 17/05/2024</p></td>      <td rowspan="1" colspan="1"><p>Até 28/6/2024</p></td>      <td rowspan="1" colspan="1"><p>Não se aplica</p></td>      <td rowspan="1" colspan="1"><p>Até 12/07/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança de modalidade;</p><p>Fusão;</p><p>Migração.</p></td>      <td rowspan="1" colspan="1"><p>02/01/2024 a 15/03/2024</p></td>      <td rowspan="1" colspan="1"><p>18/03/2024 a 17/05/2024</p></td>      <td rowspan="1" colspan="1"><p>Até 28/06/2024</p></td>      <td rowspan="1" colspan="1"><p>Até 30/08/2024</p></td>      <td rowspan="1" colspan="1"><p>Até 13/09/2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">ANÁLISE DO 1º SEMESTRE</td></tr>
+<tr><td>Alteração</td><td>Submissão pelos Programas</td><td>Análise técnica pela DAV</td><td>Análise de mérito feita pelas áreas</td><td>Deliberação pelo CTC-ES</td><td>Processamento e Resultado</td></tr>
+<tr><td>Mudança de nome;<br>Mudança de área de avaliação;<br>Mudança na forma de atuação</td><td>02/01/2024 a 15/03/2024</td><td>18/03/2024 a 17/05/2024</td><td>Até 28/6/2024</td><td>Não se aplica</td><td>Até 12/07/2024</td></tr>
+<tr><td>Mudança de modalidade;<br>Fusão;<br>Migração.</td><td>02/01/2024 a 15/03/2024</td><td>18/03/2024 a 17/05/2024</td><td>Até 28/06/2024</td><td>Até 30/08/2024</td><td>Até 13/09/2024</td></tr>
+</table>
 
 II- análise do 2º semestre do ano de 2024.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>ANÁLISE DO 2º SEMESTRE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alteração</p></td>      <td rowspan="1" colspan="1"><p>Submissão pelos Programas</p></td>      <td rowspan="1" colspan="1"><p>Análise técnica pela DAV</p></td>      <td rowspan="1" colspan="1"><p>Análise de mérito feita pelas áreas</p></td>      <td rowspan="1" colspan="1"><p>Deliberação pelo CTC-ES</p></td>      <td rowspan="1" colspan="1"><p>Processamento e Resultado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança de nome;</p><p>Mudança de área de avaliação;</p><p>Mudança na forma de atuação</p></td>      <td rowspan="1" colspan="1"><p>01/08/2024 a 27/09/2024</p></td>      <td rowspan="1" colspan="1"><p>30/09/2024 a 29/11/2024</p></td>      <td rowspan="1" colspan="1"><p>Até 12/02/2025</p></td>      <td rowspan="1" colspan="1"><p>Não se aplica</p></td>      <td rowspan="1" colspan="1"><p>Até 28/02/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mudança de modalidade;</p><p>Fusão;</p><p>Migração.</p></td>      <td rowspan="1" colspan="1"><p>01/08/2024 a 27/09/2024</p></td>      <td rowspan="1" colspan="1"><p>30/09/2024 a</p><p>29/11/2024</p></td>      <td rowspan="1" colspan="1"><p>Até 12/02/2025</p></td>      <td rowspan="1" colspan="1"><p>Até 14/03/2025</p></td>      <td rowspan="1" colspan="1"><p>Até 28/03/2025</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">ANÁLISE DO 2º SEMESTRE</td></tr>
+<tr><td>Alteração</td><td>Submissão pelos Programas</td><td>Análise técnica pela DAV</td><td>Análise de mérito feita pelas áreas</td><td>Deliberação pelo CTC-ES</td><td>Processamento e Resultado</td></tr>
+<tr><td>Mudança de nome;<br>Mudança de área de avaliação;<br>Mudança na forma de atuação</td><td>01/08/2024 a 27/09/2024</td><td>30/09/2024 a 29/11/2024</td><td>Até 12/02/2025</td><td>Não se aplica</td><td>Até 28/02/2025</td></tr>
+<tr><td>Mudança de modalidade;<br>Fusão;<br>Migração.</td><td>01/08/2024 a 27/09/2024</td><td>30/09/2024 a<br>29/11/2024</td><td>Até 12/02/2025</td><td>Até 14/03/2025</td><td>Até 28/03/2025</td></tr>
+</table>
 
 **Parágrafo único.** A mudança de nomenclatura poderá ser solicitada a qualquer tempo, mas os pedidos serão analisados nos prazos definidos nos incisos I e II desse artigo.
 
@@ -75,7 +90,10 @@ II- análise do 2º semestre do ano de 2024.
 
 .
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Submissão do 1º semestre de 2024</p></td>      <td rowspan="1" colspan="1"><p>05/02/2024 a 26/03/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Submissão do 2º semestre de 2024</p></td>      <td rowspan="1" colspan="1"><p>01/08/2024 a 27/09/2024</p></td>     </tr>    </tbody>   </table>
+| Atividade | Data |
+| --- | --- |
+| Submissão do 1º semestre de 2024 | 05/02/2024 a 26/03/2024 |
+| Submissão do 2º semestre de 2024 | 01/08/2024 a 27/09/2024 |
 
 **Art. 10.** Esta portaria entra em vigor na data de sua publicação.
 

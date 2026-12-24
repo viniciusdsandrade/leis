@@ -71,7 +71,9 @@ Aços duplex, que incluem elementos que lhes dão características de aços aust
 
 17\. Em relação ao processo produtivo do produto, afirma-se que uma bobina é resultado da fusão de materiais químicos em um forno (com temperaturas acima dos 1.500º C), resultando na liga que se pretende obter. Por exemplo, no caso da liga de aço inoxidável AISI/ABNT 430, a seguinte composição química (em percentual) é:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>AISI/ ABNT</p></td>      <td rowspan="1" colspan="1"><p>Carbono</p></td>      <td rowspan="1" colspan="1"><p>Silício</p></td>      <td rowspan="1" colspan="1"><p>Manganésio</p></td>      <td rowspan="1" colspan="1"><p>Fósforo</p></td>      <td rowspan="1" colspan="1"><p>Enxofre</p></td>      <td rowspan="1" colspan="1"><p>Cromo</p></td>      <td rowspan="1" colspan="1"><p>Níquel</p></td>      <td rowspan="1" colspan="1"><p>Outros</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>430</p></td>      <td rowspan="1" colspan="1"><p>0,08</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0,04</p></td>      <td rowspan="1" colspan="1"><p>0,015</p></td>      <td rowspan="1" colspan="1"><p>16 ~ 18</p></td>      <td rowspan="1" colspan="1"><p>0,75</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| AISI/ ABNT | Carbono | Silício | Manganésio | Fósforo | Enxofre | Cromo | Níquel | Outros |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 430 | 0,08 | 1 | 1 | 0,04 | 0,015 | 16 \~ 18 | 0,75 | - |
 
 18\. O produto que sai da aciaria é uma chapa bruta e grossa. Essa chapa passa na sequência por um processo de laminação em que é esticada "com rolos" até formar as bobinas.
 

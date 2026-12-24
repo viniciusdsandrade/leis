@@ -37,4 +37,8 @@ HELVÉCIO MIRANDA MAGALHÃES JUNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código do Gestor</p></td>      <td rowspan="1" colspan="1"><p>Descrição do Gestor</p></td>      <td rowspan="1" colspan="1"><p>Gestão do Recurso</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>140000</p></td>      <td rowspan="1" colspan="1"><p>RORAIMA</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>1.732.984,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>140010</p></td>      <td rowspan="1" colspan="1"><p>BOA VISTA</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>102.905,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Total da UF</p></td>      <td rowspan="1" colspan="1"><p>1.835.890,37</p></td>     </tr>    </tbody>   </table>
+| Código do Gestor | Descrição do Gestor | Gestão do Recurso | Valor |
+| --- | --- | --- | --- |
+| 140000 | RORAIMA | Estadual | 1.732.984,90 |
+| 140010 | BOA VISTA | Municipal | 102.905,47 |
+|  |  | Total da UF | 1.835.890,37 |

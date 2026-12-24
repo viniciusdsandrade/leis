@@ -21,7 +21,15 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>PA</p></td><td><p>Brasil Novo</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>1.129</p></td><td><p>23/03/2020</p></td><td><p>59051.008460/2020-85</p></td></tr><tr><td><p>PE</p></td><td><p>Sertânia</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>013</p></td><td><p>19/03/2020</p></td><td><p>59051.008387/2020-41</p></td></tr><tr><td><p>RS</p></td><td><p>Colinas</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1.346-04</p></td><td><p>30/03/2020</p></td><td><p>59051.008592/2020-15</p></td></tr><tr><td><p>RS</p></td><td><p>Ernestina</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>015</p></td><td><p>11/03/2020</p></td><td><p>59051.008283/2020-37</p></td></tr><tr><td><p>RS</p></td><td><p>Pedro Osório</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>5836</p></td><td><p>05/03/2020</p></td><td><p>59051.008296/2020-14</p></td></tr><tr><td><p>SC</p></td><td><p>Atalanta</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>11</p></td><td><p>25/03/2020</p></td><td><p>59051.008323/2020-41</p></td></tr><tr><td><p>SC</p></td><td><p>Tigrinhos</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>132</p></td><td><p>31/03/2020</p></td><td><p>59051.008386/2020-05</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PA | Brasil Novo | Enxurradas - 1.2.2.0.0 | 1.129 | 23/03/2020 | 59051.008460/2020-85 |
+| PE | Sertânia | Enxurradas - 1.2.2.0.0 | 013 | 19/03/2020 | 59051.008387/2020-41 |
+| RS | Colinas | Estiagem - 1.4.1.1.0 | 1.346-04 | 30/03/2020 | 59051.008592/2020-15 |
+| RS | Ernestina | Estiagem - 1.4.1.1.0 | 015 | 11/03/2020 | 59051.008283/2020-37 |
+| RS | Pedro Osório | Estiagem - 1.4.1.1.0 | 5836 | 05/03/2020 | 59051.008296/2020-14 |
+| SC | Atalanta | Estiagem - 1.4.1.1.0 | 11 | 25/03/2020 | 59051.008323/2020-41 |
+| SC | Tigrinhos | Estiagem - 1.4.1.1.0 | 132 | 31/03/2020 | 59051.008386/2020-05 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

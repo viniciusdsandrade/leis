@@ -23,7 +23,27 @@ O DIRETOR - PRESIDENTE SUBSTITUTO DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no us
 
 QUADRO DE DISTRIBUIÇÃO DOS QUANTITATIVOS DE CARGOS COMISSIONADOS DA ANCINE
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>DAS-UNITÁRIO</p></td><td><p>QTDE.</p></td><td><p>VALOR TOTAL</p></td><td><p>VALOR FINANCEIRO TOTAL</p></td></tr><tr><td><p>CD I</p></td><td><p>6,45</p></td><td><p>1</p></td><td><p>6,45</p></td><td><p>R$ 17.432,15</p></td></tr><tr><td><p>CD II</p></td><td><p>6,13</p></td><td><p>3</p></td><td><p>18,39</p></td><td><p>R$ 49.681,62</p></td></tr><tr><td><p>CGE I</p></td><td><p>5,81</p></td><td><p>5</p></td><td><p>29,05</p></td><td><p>R$ 78.444,60</p></td></tr><tr><td><p>CGE II</p></td><td><p>5,16</p></td><td><p>12</p></td><td><p>61,92</p></td><td><p>R$ 167.348,50</p></td></tr><tr><td><p>CGE III</p></td><td><p>4,84</p></td><td><p>3</p></td><td><p>14,52</p></td><td><p>R$ 39.222,30</p></td></tr><tr><td><p>CGE IV</p></td><td><p>3,23</p></td><td><p>14</p></td><td><p>45,22</p></td><td><p>R$ 122.024,80</p></td></tr><tr><td><p>CA I</p></td><td><p>5,16</p></td><td><p>9</p></td><td><p>46,44</p></td><td><p>R$ 125.511,40</p></td></tr><tr><td><p>CA II</p></td><td><p>4,84</p></td><td><p>1</p></td><td><p>4,84</p></td><td><p>R$ 13.074,10</p></td></tr><tr><td><p>CA III</p></td><td><p>1,35</p></td><td><p>7</p></td><td><p>9,45</p></td><td><p>R$ 25.478,88</p></td></tr><tr><td><p>CAS I</p></td><td><p>1,02</p></td><td><p>2</p></td><td><p>2,04</p></td><td><p>R$ 5.506,84</p></td></tr><tr><td><p>CAS II</p></td><td><p>0,88</p></td><td><p>5</p></td><td><p>4,40</p></td><td><p>R$ 11.931,45</p></td></tr><tr><td><p>SUBTOTAL I</p></td><td><p>62</p></td><td><p>242,72</p></td><td><p><em>R$ 655.656,70</em></p></td></tr><tr><td><p>CCT V</p></td><td><p>1,23</p></td><td><p>69</p></td><td><p>84,87</p></td><td><p>R$ 228.686,70</p></td></tr><tr><td><p>CCT IV</p></td><td><p>0,9</p></td><td><p>13</p></td><td><p>11,70</p></td><td><p>R$ 31.485,48</p></td></tr><tr><td><p>CCT III</p></td><td><p>0,45</p></td><td><p>33</p></td><td><p>14,85</p></td><td><p>R$ 40.555,02</p></td></tr><tr><td><p>CCT II</p></td><td><p>0,40</p></td><td><p>6</p></td><td><p>2,40</p></td><td><p>R$ 6.500,28</p></td></tr><tr><td><p>CCT I</p></td><td><p>0,36</p></td><td><p>5</p></td><td><p>1,80</p></td><td><p>R$ 4.796,45</p></td></tr><tr><td><p>SUBTOTAL II</p></td><td><p>126</p></td><td><p>115,62</p></td><td><p><em>R$ 312.023,90</em></p></td></tr><tr><td><p>TOTAL</p></td><td><p>188</p></td><td><p>358,34</p></td><td><p>R$ 967.680,60</p></td></tr></table>
+| CÓDIGO | DAS-UNITÁRIO | QTDE. | VALOR TOTAL | VALOR FINANCEIRO TOTAL |
+| --- | --- | --- | --- | --- |
+| CD I | 6,45 | 1 | 6,45 | R$ 17.432,15 |
+| CD II | 6,13 | 3 | 18,39 | R$ 49.681,62 |
+| CGE I | 5,81 | 5 | 29,05 | R$ 78.444,60 |
+| CGE II | 5,16 | 12 | 61,92 | R$ 167.348,50 |
+| CGE III | 4,84 | 3 | 14,52 | R$ 39.222,30 |
+| CGE IV | 3,23 | 14 | 45,22 | R$ 122.024,80 |
+| CA I | 5,16 | 9 | 46,44 | R$ 125.511,40 |
+| CA II | 4,84 | 1 | 4,84 | R$ 13.074,10 |
+| CA III | 1,35 | 7 | 9,45 | R$ 25.478,88 |
+| CAS I | 1,02 | 2 | 2,04 | R$ 5.506,84 |
+| CAS II | 0,88 | 5 | 4,40 | R$ 11.931,45 |
+| SUBTOTAL I | 62 | 242,72 | *R$ 655.656,70* |  |
+| CCT V | 1,23 | 69 | 84,87 | R$ 228.686,70 |
+| CCT IV | 0,9 | 13 | 11,70 | R$ 31.485,48 |
+| CCT III | 0,45 | 33 | 14,85 | R$ 40.555,02 |
+| CCT II | 0,40 | 6 | 2,40 | R$ 6.500,28 |
+| CCT I | 0,36 | 5 | 1,80 | R$ 4.796,45 |
+| SUBTOTAL II | 126 | 115,62 | *R$ 312.023,90* |  |
+| TOTAL | 188 | 358,34 | R$ 967.680,60 |  |
 
 **Art. 2º** Esta alteração não resulta em aumento de despesa, permanecendo um saldo remanescente de 0,22.
 

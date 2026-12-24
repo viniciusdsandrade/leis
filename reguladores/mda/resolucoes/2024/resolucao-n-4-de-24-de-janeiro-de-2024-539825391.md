@@ -29,7 +29,11 @@ CONSIDERANDO os documentos 33251653 e 33252123, constantes do processo SEI nº 5
 
 **Art. 1º** Aprovar a destinação das áreas não destinadas das seguintes glebas públicas federais à Fundação Nacional dos Povos Indígenas - Funai, para usufruto dos grupos indígenas Kanela do Araguaia e Apurinã:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GLEBA</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>ÁREA (ha)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Afluente</p></td>      <td rowspan="1" colspan="1"><p>Boca do Acre</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>3.572,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bom Lugar</p></td>      <td rowspan="1" colspan="1"><p>Boca do Acre</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>16.402,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Pedro</p></td>      <td rowspan="1" colspan="1"><p>Luciara</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>2.477,63</p></td>     </tr>    </tbody>   </table>
+| GLEBA | MUNICÍPIO | UF | ÁREA (ha) |
+| --- | --- | --- | --- |
+| Afluente | Boca do Acre | AM | 3.572,93 |
+| Bom Lugar | Boca do Acre | AM | 16.402,35 |
+| São Pedro | Luciara | MT | 2.477,63 |
 
 **Art. 2º** Recomendar ao Instituto Nacional de Colonização e Reforma Agrária - Incra a transferência de domínio das glebas constantes da referida Resolução à Secretaria do Patrimônio da União - SPU;
 

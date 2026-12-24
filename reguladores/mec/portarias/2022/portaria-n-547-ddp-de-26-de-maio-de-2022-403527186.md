@@ -29,7 +29,11 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>SCHEILA ANELISE PEREIRA DUTRA</p></td>      <td rowspan="1" colspan="1"><p>8,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>FRANK BELETTINI</p></td>      <td rowspan="1" colspan="1"><p>8,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>FELIPE DO NASCIMENTO VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | SCHEILA ANELISE PEREIRA DUTRA | 8,68 |
+| 2º | FRANK BELETTINI | 8,63 |
+| 3º | FELIPE DO NASCIMENTO VIEIRA | 8,60 |
 
 Lista de Pessoas com Deficiência:
 

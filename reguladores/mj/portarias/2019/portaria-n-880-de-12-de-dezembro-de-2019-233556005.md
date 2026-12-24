@@ -381,11 +381,20 @@ Nos termos da Lei nº 12.527, de 18 de novembro de 2011, e de sua regulamentaç�
 
 Dados da Informação:
 
-<table><tr></tr><tr><td><p>Nome(s) completo(s) do(s) titular(es) da informação</p></td><td><p></p></td></tr><tr><td><p>Descrição da Informação</p></td><td><p></p></td></tr><tr><td><p>Finalidade do acesso</p></td><td><p></p></td></tr><tr><td><p>Forma de acesso</p></td><td><p>[acesso local], [cópia]</p></td></tr><tr><td><p>Data do acesso</p></td><td><p></p></td></tr><tr><td><p>Prazo de acesso (quando aplicável)</p></td><td><p>Entre [00:00] e [00:00]</p></td></tr></table>
+| Nome(s) completo(s) do(s) titular(es) da informação |  |
+| --- | --- |
+| Descrição da Informação |  |
+| Finalidade do acesso |  |
+| Forma de acesso | [acesso local], [cópia] |
+| Data do acesso |  |
+| Prazo de acesso (quando aplicável) | Entre [00:00] e [00:00] |
 
 Dados do requerente:
 
-<table><tr></tr><tr><td><p>Documento de Identificação</p></td><td><p>[CPF/RG]</p></td></tr><tr><td><p>Endereço residencial</p></td><td><p></p></td></tr><tr><td><p>Telefone</p></td><td><p></p></td></tr></table>
+| Documento de Identificação | [CPF/RG] |
+| --- | --- |
+| Endereço residencial |  |
+| Telefone |  |
 
 Nome completo
 
@@ -419,13 +428,44 @@ GRAU DE SIGILO:
 
 (idêntico ao grau de sigilo do documento)
 
-<table><tr></tr><tr><td><p>TERMO DE CLASSIFICAÇÃO DE INFORMAÇÃO</p></td></tr><tr><td><p>ÓRGÃO/ENTIDADE: Ministério da Justiça e Segurança Pública</p></td></tr><tr><td><p>CÓDIGO DE INDEXAÇÃO:</p></td></tr><tr><td><p>GRAU DE SIGILO:</p></td></tr><tr><td><p>CATEGORIA:</p></td></tr><tr><td><p>TIPO DE DOCUMENTO:</p></td></tr><tr><td><p>DATA DE PRODUÇÃO:</p></td></tr><tr><td><p>FUNDAMENTO LEGAL PARA CLASSIFICAÇÃO:</p></td></tr><tr><td><p>RAZÕES PARA A CLASSIFICAÇÃO:</p><p>(idêntico ao grau de sigilo do documento)</p></td></tr><tr><td><p>PRAZO DA RESTRIÇÃO DE ACESSO:</p></td></tr><tr><td><p>DATA DE CLASSIFICAÇÃO:</p></td></tr><tr><td><p>AUTORIDADE CLASSIFICADORA</p></td><td><p>Nome:</p></td></tr></table>
+| TERMO DE CLASSIFICAÇÃO DE INFORMAÇÃO |  |
+| --- | --- |
+| ÓRGÃO/ENTIDADE: Ministério da Justiça e Segurança Pública |  |
+| CÓDIGO DE INDEXAÇÃO: |  |
+| GRAU DE SIGILO: |  |
+| CATEGORIA: |  |
+| TIPO DE DOCUMENTO: |  |
+| DATA DE PRODUÇÃO: |  |
+| FUNDAMENTO LEGAL PARA CLASSIFICAÇÃO: |  |
+| RAZÕES PARA A CLASSIFICAÇÃO:<br>(idêntico ao grau de sigilo do documento) |  |
+| PRAZO DA RESTRIÇÃO DE ACESSO: |  |
+| DATA DE CLASSIFICAÇÃO: |  |
+| AUTORIDADE CLASSIFICADORA | Nome: |
 
-<table><tr></tr><tr><td><p></p></td><td><p>Cargo:</p></td></tr><tr><td><p>AUTORIDADE RATIFICADORA</p><p>(quando aplicável)</p></td><td><p>Nome:</p></td></tr><tr><td></td><td><p>Cargo:</p></td></tr><tr><td><p>DESCLASSIFICAÇÃO em  /  / ________</p><p>(quando aplicável)</p></td><td><p>Nome:</p></td></tr><tr><td></td><td><p>Cargo:</p></td></tr><tr><td><p>RECLASSIFICAÇÃO em  /  / _______</p><p>(quando aplicável)</p></td><td><p>Nome:</p></td></tr><tr><td></td><td><p>Cargo:</p></td></tr><tr><td><p>REDUÇÃO DE PRAZO em  /  / _______</p><p>(quando aplicável)</p></td><td><p>Nome:</p></td></tr><tr><td></td><td><p>Cargo:</p></td></tr><tr><td><p>PRORROGAÇÃO DE PRAZO em  /  /  </p><p>(quando aplicável)</p></td><td><p>Nome:</p></td></tr><tr><td></td><td><p>Cargo:</p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p>ASSINATURA DA AUTORIDADE CLASSIFICADORA</p></td><td></td></tr><tr><td><p>ASSINATURA DA AUTORIDADE RATIFICADORA (quando aplicável)</p></td></tr><tr><td><p>ASSINATURA DA AUTORIDADE responsável por DESCLASSIFICAÇÃO (quando aplicável)</p></td></tr><tr><td><p>ASSINATURA DA AUTORIDADE responsável por RECLASSIFICAÇÃO (quando aplicável)</p></td></tr><tr><td><p>ASSINATURA DA AUTORIDADE responsável por REDUÇÃO DE PRAZO (quando aplicável)</p></td></tr><tr><td><p>ASSINATURA DA AUTORIDADE responsável por PRORROGAÇÃO DE PRAZO (quando aplicável)</p></td></tr></table>
+|  | Cargo: |
+| --- | --- |
+| AUTORIDADE RATIFICADORA<br>(quando aplicável) | Nome: |
+|  | Cargo: |
+| DESCLASSIFICAÇÃO em / / \_\_\_\_\_\_\_\_<br>(quando aplicável) | Nome: |
+|  | Cargo: |
+| RECLASSIFICAÇÃO em / / \_\_\_\_\_\_\_<br>(quando aplicável) | Nome: |
+|  | Cargo: |
+| REDUÇÃO DE PRAZO em / / \_\_\_\_\_\_\_<br>(quando aplicável) | Nome: |
+|  | Cargo: |
+| PRORROGAÇÃO DE PRAZO em / /<br>(quando aplicável) | Nome: |
+|  | Cargo: |
+| ASSINATURA DA AUTORIDADE CLASSIFICADORA |  |
+| ASSINATURA DA AUTORIDADE RATIFICADORA (quando aplicável) |  |
+| ASSINATURA DA AUTORIDADE responsável por DESCLASSIFICAÇÃO (quando aplicável) |  |
+| ASSINATURA DA AUTORIDADE responsável por RECLASSIFICAÇÃO (quando aplicável) |  |
+| ASSINATURA DA AUTORIDADE responsável por REDUÇÃO DE PRAZO (quando aplicável) |  |
+| ASSINATURA DA AUTORIDADE responsável por PRORROGAÇÃO DE PRAZO (quando aplicável) |  |
 
 ## ANEXO IV — MAPA DE INFORMAÇÕES DO PROCESSO
 
-<table><tr></tr><tr><td><p>MAPA DE INFORMAÇÕES COM RESTRIÇÃO DE ACESSO</p><p>PROCESSO NUP:  </p></td></tr><tr><td><p>Tipo de documento</p></td><td><p>Número do documento</p></td><td><p>Assunto</p></td><td><p>Fundamento legal</p></td><td><p>Grau de sigilo (se classificado nos termos da LAI)</p></td><td><p>Folha Nº</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| MAPA DE INFORMAÇÕES COM RESTRIÇÃO DE ACESSO<br>PROCESSO NUP: |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Tipo de documento | Número do documento | Assunto | Fundamento legal | Grau de sigilo (se classificado nos termos da LAI) | Folha Nº |
 
 ## ANEXO V — TERMO DE CUSTÓDIA DE DOCUMENTO CLASSIFICADO EM GRAU DE SIGILO
 
@@ -433,7 +473,17 @@ Por este ato, compromete-se o Ministério da Justiça e Segurança Pública, nos
 
 No ato de recebimento, atestou-se a integridade do lacre do envelope e a autenticidade do Documento/Processo nele contido.
 
-<table><tr></tr><tr><td><p>Número do Documento</p></td><td><p></p></td></tr><tr><td><p>Data do documento</p></td><td><p></p></td></tr><tr><td><p>Órgão de Origem</p></td><td><p></p></td></tr><tr><td><p>NUP do respectivo processo</p></td><td><p></p></td></tr><tr><td><p>Fundamento legal da restrição de acesso</p></td><td><p></p></td></tr><tr><td><p>Prazo de custódia (quando aplicável)</p></td><td><p></p></td></tr></table>
+Número do Documento
+
+Data do documento
+
+Órgão de Origem
+
+NUP do respectivo processo
+
+Fundamento legal da restrição de acesso
+
+Prazo de custódia (quando aplicável)
 
 [local],[data]
 

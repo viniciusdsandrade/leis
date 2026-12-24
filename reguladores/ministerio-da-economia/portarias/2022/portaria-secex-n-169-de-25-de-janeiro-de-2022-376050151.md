@@ -207,7 +207,15 @@ Obs: Anexar documentação pertinente no SEI/ME.
 
 4.3. Forneça os preços médios mensais de exportação (em US$) para o Brasil, por país de origem, nos últimos 5 anos até 2 meses antes da data da entrega da petição:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>País A</p></td>      <td rowspan="1" colspan="1"><p>País B</p></td>      <td rowspan="1" colspan="1"><p>País...</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Preço FOB</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Frete</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Seguro</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Preço CIF</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Imposto de Importação</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros custos de imp.(especifique)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+|  | País A | País B | País... |
+| --- | --- | --- | --- |
+| Preço FOB |  |  |  |
+| Frete |  |  |  |
+| Seguro |  |  |  |
+| Preço CIF |  |  |  |
+| Imposto de Importação |  |  |  |
+| Outros custos de imp.(especifique) |  |  |  |
+| Total |  |  |  |
 
 4.4. Dados do potencial de exportação para o Brasil - capacidade de produção efetiva ou potencial do(s) país(es) exportadores para o Brasil - Identifique a(s) fonte(s) utilizadas
 
@@ -255,7 +263,17 @@ Caso se trate de produto sazonal, apresentar as informações solicitadas agrega
 
 5.2.3. Em relação ao produto similar e/ou diretamente concorrente ao produto importado, apresente a estrutura de custo, discriminada de acordo com os itens abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Coeficiente Técnico</p></td>      <td rowspan="1" colspan="1"><p>Preço Unitário</p></td>      <td rowspan="1" colspan="1"><p>CustoTotal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Matéria prima (especifique)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Mão-de-obra direta</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Outros Custos (especifique)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d)Total Custo de Produção (A+B+C)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e)Despesas Administrativas (especifique)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Despesas Comerciais (especifique)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Custo Total (D+E+F)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Lucro</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Preço " ex-fábrica" (G+H)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+|  | Coeficiente Técnico | Preço Unitário | CustoTotal |
+| --- | --- | --- | --- |
+| a) Matéria prima (especifique) |  |  |  |
+| b) Mão-de-obra direta |  |  |  |
+| c) Outros Custos (especifique) |  |  |  |
+| d)Total Custo de Produção (A+B+C) |  |  |  |
+| e)Despesas Administrativas (especifique) |  |  |  |
+| f) Despesas Comerciais (especifique) |  |  |  |
+| g) Custo Total (D+E+F) |  |  |  |
+| h) Lucro |  |  |  |
+| i) Preço " ex-fábrica" (G+H) |  |  |  |
 
 5.2.4. Em relação ao produto em questão, apresente:
 
@@ -271,7 +289,22 @@ b) diferenças na tecnologia de produção utilizada pela empresa e a(s) utiliza
 
 5.2.8. Apresente os investimentos realizados pela empresa de acordo com o quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Itens</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Produtos em questão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1) Treinamento de Pessoal</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2) Gastos em manutenção</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3) Ampliação capacidade</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4) Melhoria tecnológica</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produto</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aquisição de tecnologia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desenvolvimento de tecnologia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aquisição de tecnologia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desenvolvimento de tecnologia</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5) Técnicas gerenciais</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6) Rede de distribuição</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7) Assistência consumidor</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8) Outros (especificar)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Itens | Total | A | B | C | Produtos em questão |
+| --- | --- | --- | --- | --- | --- |
+| 1) Treinamento de Pessoal |  |  |  |  |  |
+| 2) Gastos em manutenção |  |  |  |  |  |
+| 3) Ampliação capacidade |  |  |  |  |  |
+| 4) Melhoria tecnológica |  |  |  |  |  |
+| Produto |  |  |  |  |  |
+| Aquisição de tecnologia |  |  |  |  |  |
+| Desenvolvimento de tecnologia |  |  |  |  |  |
+| Processo |  |  |  |  |  |
+| Aquisição de tecnologia |  |  |  |  |  |
+| Desenvolvimento de tecnologia |  |  |  |  |  |
+| 5) Técnicas gerenciais |  |  |  |  |  |
+| 6) Rede de distribuição |  |  |  |  |  |
+| 7) Assistência consumidor |  |  |  |  |  |
+| 8) Outros (especificar) |  |  |  |  |  |
 
 a) Forneça uma descrição detalhada dos gastos acima relacionados, por item, especificando seus objetivos e resultados alcançados em termos de eficiência/competitividade.
 

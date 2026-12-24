@@ -49,4 +49,20 @@ Diretor de Fiscalização
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Tabela I - Tipo de instrumento financeiro representativo do crédito objeto de garantia do FGC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Depósitos à vista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Depósitos de poupança</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Depósitos a prazo sem garantia especial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>Depósitos a prazo com garantia especial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>Letras de Câmbio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI</p></td>      <td rowspan="1" colspan="1"><p>Letras Hipotecárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII</p></td>      <td rowspan="1" colspan="1"><p>Letras de Crédito do Agronegócio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII</p></td>      <td rowspan="1" colspan="1"><p>Letras de Crédito Imobiliário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX</p></td>      <td rowspan="1" colspan="1"><p>Depósitos não movimentáveis por cheque</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X</p></td>      <td rowspan="1" colspan="1"><p>Operações compromissadas tendo como objeto títulos de emissão de empresa ligada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI</p></td>      <td rowspan="1" colspan="1"><p>Depósitos mantidos em contas inativas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII</p></td>      <td rowspan="1" colspan="1"><p>Letras de Crédito do Desenvolvimento</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Tabela I - Tipo de instrumento financeiro representativo do crédito objeto de garantia do FGC</td></tr>
+<tr><td>Nº</td><td>Descrição</td></tr>
+<tr><td>I</td><td>Depósitos à vista</td></tr>
+<tr><td>II</td><td>Depósitos de poupança</td></tr>
+<tr><td>III</td><td>Depósitos a prazo sem garantia especial</td></tr>
+<tr><td>IV</td><td>Depósitos a prazo com garantia especial</td></tr>
+<tr><td>V</td><td>Letras de Câmbio</td></tr>
+<tr><td>VI</td><td>Letras Hipotecárias</td></tr>
+<tr><td>VII</td><td>Letras de Crédito do Agronegócio</td></tr>
+<tr><td>VIII</td><td>Letras de Crédito Imobiliário</td></tr>
+<tr><td>IX</td><td>Depósitos não movimentáveis por cheque</td></tr>
+<tr><td>X</td><td>Operações compromissadas tendo como objeto títulos de emissão de empresa ligada</td></tr>
+<tr><td>XI</td><td>Depósitos mantidos em contas inativas</td></tr>
+<tr><td>XII</td><td>Letras de Crédito do Desenvolvimento</td></tr>
+</table>

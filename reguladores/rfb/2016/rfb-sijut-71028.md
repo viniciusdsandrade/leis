@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71028/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71028/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71028"
-sha256_texto: "8c32c88e0b7c6d1a08126ee5ea8b297905793eb0c9f094a890bc7064efcd97d4"
+sha256_texto: "98e8d09b3699caee6e0ec8aadcac61b5a07707406f6085053c99c76b73f4dab2"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/OSA nº 6, de 20 de janeiro de 2016
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>02.093.907/0001-78</p>  		</td>  		<td>  			<p>03.077.405/0001-16</p>  		</td>  	</tr>  </table>
+| 02.093.907/0001-78 | 03.077.405/0001-16 |
+| --- | --- |

@@ -27,7 +27,9 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>OBS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>00.330.845/0001-45</p></td>      <td rowspan="1" colspan="1"><p>Serviço Brasileiro de Apoio às Micro e Pequenas Empresas - SEBRAE</p></td>      <td rowspan="1" colspan="1"><p>----</p></td>     </tr>    </tbody>   </table>
+| Item | CNPJ | Razão Social | OBS |
+| --- | --- | --- | --- |
+| 1 | 00.330.845/0001-45 | Serviço Brasileiro de Apoio às Micro e Pequenas Empresas - SEBRAE | ---- |
 
 Presidente da COTEPE/ICMS - Carlos Henrique de Azevedo Oliveira, Receita Federal do Brasil - Adriano Pereira Subirá, Procuradoria Geral da Fazenda Nacional - PGFN - Adriano Chiari da Silva, Acre - Breno Geovane Azevedo Caetano, Alagoas - Carlos Alberto Messias, Amapá - Robledo Gregório Trindade, Amazonas - Felipe Crespo Ferreira, Bahia - Ely Dantas de Souza Cruz, Ceará - Diego Santana de Araújo, Distrito Federal - Viviane Alencar Carvalho Lincoln, Espírito Santo - Rômulo Eugênio de Siqueira Chaves, Goiás - Elder Souto Silva Pinto, Maranhão - Luís Henrique Vigário Loureiro, Mato Grosso - Patrícia Bento Gonçalves Vilela, Mato Grosso do Sul - Miguel Antônio Marcon, Minas Gerais - Fausto Santana da Silva, Pará - Rafael Carlos Camera, Paraíba Fernando Pires Marinho Júnior, Paraná - Mateus Mendonça Bosque, Pernambuco - Manoel de Lemos Vasconcelos, Piauí - Gardênia Maria Braga de Carvalho, Rio de Janeiro - José Estevam Fernandes de Oliveira, Rio Grande do Norte - Luiz Augusto Dutra da Silva, Rio Grande do Sul - Roberta Zanatta Martignago, Rondônia - Emerson Boritza, Roraima - Larissa Góes de Souza, Santa Catarina - Ramon Santos de Medeiros, São Paulo - Luís Fernando dos Santos Martinelli, Sergipe - Rogério Luiz Santos Freitas, Tocantins - Antônio Teixeira Brito Filho.
 

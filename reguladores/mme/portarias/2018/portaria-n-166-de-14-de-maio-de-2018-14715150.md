@@ -107,8 +107,28 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Carlos Ewandro Naegele Moreira.</p></td><td><p>CPF: 391.142.017-04.</p></td></tr><tr><td><p>Representante legal: Aurelio Ricardo Bustilho de Oliveira.</p></td><td><p>CPF: 002.533.027-65.</p></td></tr><tr><td><p>Responsável técnico: Thiego Ferreira Bello.</p></td><td><p>CPF: 104.781.987-28.</p></td></tr><tr><td><p>Contador: Elço Góes de Assis.</p></td><td><p>CPF: 028.058.327-36.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>202.078.800,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>29.650.000,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>11.950.000,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>243.678.800,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>183.386.510,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>26.907.380,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>10.844.630,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>221.138.520,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de janeiro de 2020 a 1º de janeiro de 2021.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Carlos Ewandro Naegele Moreira. | CPF: 391.142.017-04. |
+| Representante legal: Aurelio Ricardo Bustilho de Oliveira. | CPF: 002.533.027-65. |
+| Responsável técnico: Thiego Ferreira Bello. | CPF: 104.781.987-28. |
+| Contador: Elço Góes de Assis. | CPF: 028.058.327-36. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 202.078.800,00. |
+| Serviços | 29.650.000,00. |
+| Outros | 11.950.000,00. |
+| Total (1) | 243.678.800,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 183.386.510,00. |
+| Serviços | 26.907.380,00. |
+| Outros | 10.844.630,00. |
+| Total (2) | 221.138.520,00. |
+| Período de execução do projeto: De 1º de janeiro de 2020 a 1º de janeiro de 2021. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Alba Energia Ltda.</p><p>Enel Green Power Brasil Participações Ltda.</p></td><td><p>CNPJ</p><p>15.062.184/0001-91</p><p>08.084.537/0001-99</p></td><td><p>Participação</p><p>0,1 %</p><p>99,9 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Alba Energia Ltda.<br>Enel Green Power Brasil Participações Ltda. | CNPJ<br>15.062.184/0001-91<br>08.084.537/0001-99 | Participação<br>0,1 %<br>99,9 % |

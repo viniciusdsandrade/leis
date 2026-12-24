@@ -33,12 +33,27 @@ DAMARES REGINA ALVES
 
 ## ANEXO I — Estrutura Atual
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA NACIONAL DE POLÍTICAS PARA AS MULHERES</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário Adjunto</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-------------------------</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>-------------------------</p></td>      <td rowspan="1" colspan="1"><p>------------------</p></td>     </tr>    </tbody>   </table>
+| SECRETARIA NACIONAL DE POLÍTICAS PARA AS MULHERES | 1 | Secretário | DAS 101.6 |
+| --- | --- | --- | --- |
+|  | 1 | Secretário Adjunto | DAS 101.5 |
+|  | 5 | Assessor | DAS 102.4 |
+| ------------------------- |  | ------------------------- | ------------------ |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSULTORIA JURÍDICA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Consultor Jurídico</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Consultor Jurídico Adjunto</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-------------------------------------------</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>--------------------</p></td>      <td rowspan="1" colspan="1"><p>----------------</p></td>     </tr>    </tbody>   </table>
+| CONSULTORIA JURÍDICA | 1 | Consultor Jurídico | FCPE 101.5 |
+| --- | --- | --- | --- |
+|  | 1 | Consultor Jurídico Adjunto | FCPE 101.4 |
+|  | 1 | Assessor | DAS 102.4 |
+| ------------------------------------------- |  | -------------------- | ---------------- |
 
 ## ANEXO II — Estrutura Proposta
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA NACIONAL DE POLÍTICAS PARA AS MULHERES</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário Adjunto</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-------------------------</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>-------------------------</p></td>      <td rowspan="1" colspan="1"><p>------------------</p></td>     </tr>    </tbody>   </table>
+| SECRETARIA NACIONAL DE POLÍTICAS PARA AS MULHERES | 1 | Secretário | DAS 101.6 |
+| --- | --- | --- | --- |
+|  | 1 | Secretário Adjunto | DAS 101.5 |
+|  | 6 | Assessor | DAS 102.4 |
+| ------------------------- |  | ------------------------- | ------------------ |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSULTORIA JURÍDICA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Consultor Jurídico</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Consultor Jurídico Adjunto</p></td>      <td rowspan="1" colspan="1"><p>FCPE 101.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-------------------------------------------</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>--------------------</p></td>      <td rowspan="1" colspan="1"><p>----------------</p></td>     </tr>    </tbody>   </table>
+| CONSULTORIA JURÍDICA | 1 | Consultor Jurídico | FCPE 101.5 |
+| --- | --- | --- | --- |
+|  | 1 | Consultor Jurídico Adjunto | FCPE 101.4 |
+| ------------------------------------------- |  | -------------------- | ---------------- |

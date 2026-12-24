@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72745/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72745/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72745"
-sha256_texto: "92f5d3d3e47d1c6e291df06b8ff5556b82d2cbdc4f105a3c57db9b61c5140e30"
+sha256_texto: "afd314beda87599f09afbed84d4d18a9e20f731e550a2fff0a33096b9c2edf5b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 14, de 30 de março de 2016
@@ -27,6 +27,14 @@ ABANDONADAS as mercadorias constantes dos processos abaixo relacionados, de acor
 
 A
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			do Processo</p>  		</td>  		<td>  			<p>Edital  			de Intimação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18203.720454/2015-74</p>  		</td>  		<td>  			<p>0710200/7241/15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18203.720455/2015-19</p>  		</td>  		<td>  			<p>0710200/7242/15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18203.720456/2015-63</p>  		</td>  		<td>  			<p>0710200/7244/15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18203.720458/2015-52</p>  		</td>  		<td>  			<p>0710200/7245/15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18203.720569/2015-69</p>  		</td>  		<td>  			<p>0710200/7304/15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18203.720004/2016-62</p>  		</td>  		<td>  			<p>0710200/7004/16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18203.720006/2016-51</p>  		</td>  		<td>  			<p>0710200/7006/16</p>  		</td>  	</tr>  </table>
+| Nº do Processo | Edital de Intimação |
+| --- | --- |
+| 18203.720454/2015-74 | 0710200/7241/15 |
+| 18203.720455/2015-19 | 0710200/7242/15 |
+| 18203.720456/2015-63 | 0710200/7244/15 |
+| 18203.720458/2015-52 | 0710200/7245/15 |
+| 18203.720569/2015-69 | 0710200/7304/15 |
+| 18203.720004/2016-62 | 0710200/7004/16 |
+| 18203.720006/2016-51 | 0710200/7006/16 |
 
 RICARDO ROMANINI ALCHAAR

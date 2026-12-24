@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1041/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1041/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1041"
-sha256_texto: "1b3012ca0f16ea02fe254412ff0bf964c2ccf0f9150536552159bfb30871edac"
+sha256_texto: "e15e873082592773bcd845109f412e6dc2730ff8e1be1ef9a86e7232fcc51e15"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 16, de 7 de abril de 1995
@@ -27,6 +27,6 @@ Declara que os valores de ressarcimento dos selos de controle, por milheiro de u
 
 Empresa Classe Valor Vigência A R$ 33,94 B R$ 38,38 C R$ 43,23 Souza Cruz S.A. D R$ 48,48 6 de abril de 1995 E R$ 54,54 F R$ 62,62 G R$ 70,70 A R$ 33,94 B R$ 38,38 C R$ 43,63 Philip Morris Marketing S.A. D R$ 48,88 5 de abril de 1995 E R$ 54,94 F R$ 64,64 G R$ 72,72 SUDAN Indústira e Comércio de Cigarros Ltda A R$ 30,30 13 de abril de 1995 CIBRASA Indústria e Comércio de Tabacos SA A R$ 30,30 15 de abril de 1995 Produto Estrangeiro Especial R$ 87,26 1º de abril de 1995
 
-<table>      <tbody>        <tr>          <td>            Empresa             Classe       Valor          Vigência                         A        R$ 33,94                         B        R$ 38,38                         C        R$ 43,23  Souza Cruz S.A.        D        R$ 48,48    6 de abril de 1995                         E        R$ 54,54                         F        R$ 62,62                         G        R$ 70,70                         A        R$ 33,94                         B        R$ 38,38                         C        R$ 43,63  Philip Morris  Marketing S.A.         D        R$ 48,88    5 de abril de 1995                         E        R$ 54,94                         F        R$ 64,64                         G        R$ 72,72  SUDAN Indústira e  Comércio de Cigar-  ros  Ltda              A        R$ 30,30   13 de abril de 1995  CIBRASA Indústria e  Comércio de Tabacos  SA                     A        R$ 30,30   15 de abril de 1995  Produto Estrangeiro  Especial   R$ 87,26   1º de abril de 1995            </td>        </tr>      </tbody>    </table>
+Empresa Classe Valor Vigência A R$ 33,94 B R$ 38,38 C R$ 43,23 Souza Cruz S.A. D R$ 48,48 6 de abril de 1995 E R$ 54,54 F R$ 62,62 G R$ 70,70 A R$ 33,94 B R$ 38,38 C R$ 43,63 Philip Morris Marketing S.A. D R$ 48,88 5 de abril de 1995 E R$ 54,94 F R$ 64,64 G R$ 72,72 SUDAN Indústira e Comércio de Cigar- ros Ltda A R$ 30,30 13 de abril de 1995 CIBRASA Indústria e Comércio de Tabacos SA A R$ 30,30 15 de abril de 1995 Produto Estrangeiro Especial R$ 87,26 1º de abril de 1995
 
 EVERARDO MACIEL

@@ -27,6 +27,10 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 N°de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>José Douglas Alves dos Santos</p></td>      <td rowspan="1" colspan="1"><p>9,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Aline Furtado</p></td>      <td rowspan="1" colspan="1"><p>7,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Patrica Machado</p></td>      <td rowspan="1" colspan="1"><p>7,18</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | José Douglas Alves dos Santos | 9,33 |
+| 2º | Aline Furtado | 7,23 |
+| 3º | Patrica Machado | 7,18 |
 
 ELIETE WARQUEN BAHIA COSTA

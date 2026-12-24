@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54434/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54434/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54434"
-sha256_texto: "336e1d1f870c93f4189400d0624654f3145b210e8032eede7cfa1dbe1f72a515"
+sha256_texto: "e93a1d88825ec68273a663b2e8cff68b75e2f2919493f9d128f97db81e168fd2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 92, de 22 de julho de 2014
@@ -31,7 +31,15 @@ CNPJ: 14.702.820/0001-30
 
 Rua Júlio Cesar Setenareski, nº 1851, São José dos Pinhais - Pr.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto  			(em garrafas de vidro)</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINHO  			TINTO DE MESA  SECO</p>  		</td>  		<td>  			<p>VINHOS  			DO ITALIANO</p>  		</td>  		<td>  			<p>750,  			2000 e 4600 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINHO  			TINTO DE MESA  SUAVE</p>  		</td>  		<td>  			<p>VINHOS  			DO ITALIANO</p>  		</td>  		<td>  			<p>750,  			2000 e  4600 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINHO  			TINTO DE MESA DEMI-SECO</p>  		</td>  		<td>  			<p>VINHOS  			DO ITALIANO</p>  		</td>  		<td>  			<p>750,  			2000 e  4600 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINHO  			ROSE SUAVE</p>  		</td>  		<td>  			<p>VINHOS  			DO ITALIANO</p>  		</td>  		<td>  			<p>750,  			2000 e  4600 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINHO  			BRANCO SECO</p>  		</td>  		<td>  			<p>VINHOS  			DO ITALIANO</p>  		</td>  		<td>  			<p>750,  			2000 e  4600 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINHO  			BRANCO SUAVE</p>  		</td>  		<td>  			<p>VINHOS  			DO ITALIANO</p>  		</td>  		<td>  			<p>750,  			2000 e  4600 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINHO  			TINTO ZUCCHERO</p>  		</td>  		<td>  			<p>VINHOS  			DO ITALIANO</p>  		</td>  		<td>  			<p>750,  			2000 e  4600 ml</p>  		</td>  	</tr>  </table>
+| Produto (em garrafas de vidro) | MARCA COMERCIAL | CAPACIDADE |
+| --- | --- | --- |
+| VINHO TINTO DE MESA SECO | VINHOS DO ITALIANO | 750, 2000 e 4600 ml |
+| VINHO TINTO DE MESA SUAVE | VINHOS DO ITALIANO | 750, 2000 e 4600 ml |
+| VINHO TINTO DE MESA DEMI-SECO | VINHOS DO ITALIANO | 750, 2000 e 4600 ml |
+| VINHO ROSE SUAVE | VINHOS DO ITALIANO | 750, 2000 e 4600 ml |
+| VINHO BRANCO SECO | VINHOS DO ITALIANO | 750, 2000 e 4600 ml |
+| VINHO BRANCO SUAVE | VINHOS DO ITALIANO | 750, 2000 e 4600 ml |
+| VINHO TINTO ZUCCHERO | VINHOS DO ITALIANO | 750, 2000 e 4600 ml |
 
 **Art. 2º** O estabelecimento inscrito fica obrigado ao cumprimento das normas previstas na Instrução Normativa RFB n° 1.432 de 2013 e demais atos normativos que regem a matéria, sob pena de cancelamento do registro nos termos do artigo 8º da referida Instrução Normativa.
 

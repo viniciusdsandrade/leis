@@ -31,4 +31,44 @@ ALEXANDRE ESPINOSA BRAVO BARBOSA
 
 Portaria CMPF nº 5, de 25 de janeiro de 2024 (PGR-00022336/2024).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Calendário Geral de Correições Ordinárias Biénio: 2024-2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>Unidades Correicionadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março</p></td>      <td rowspan="1" colspan="1"><p>PR-Paraíba e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ofícios de Juizados Especiais Federais/Custos Legis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PRR da 5ª Região</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abril</p></td>      <td rowspan="1" colspan="1"><p>PR-Goiás e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Santa Catarina e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Pernambuco PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Espírito Santo ePRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PRR da 4ª Região</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio</p></td>      <td rowspan="1" colspan="1"><p>PR-São Paulo e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Piauí e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PRR da 2ª Região</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"><p>PR-Amapá e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Pará e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Rio de Janeiro e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Maranhão e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PRR da 3ª Região</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agosto</p></td>      <td rowspan="1" colspan="1"><p>PR-Alagoas e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Mato Grosso e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Paraná e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Sergipe e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Acre e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Rondônia e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro</p></td>      <td rowspan="1" colspan="1"><p>PR-Amazonas e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Roraima e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Mato Grosso do Sul e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR- Rio Grande do Sul e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PRR da 1ª Região</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outubro</p></td>      <td rowspan="1" colspan="1"><p>PR-Ceará e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Minas Gerais e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PRR da 6ª Região</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro</p></td>      <td rowspan="1" colspan="1"><p>PR-Bahia e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Distrito Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Tocantins e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-Rio Grande do Norte e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Procuradoria Geral da República</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CCRs, PFDC e NAOPs</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Calendário Geral de Correições Ordinárias Biénio: 2024-2025</td></tr>
+<tr><td>MÊS</td><td>Unidades Correicionadas</td></tr>
+<tr><td>Março</td><td>PR-Paraíba e PRMs</td></tr>
+<tr><td></td><td>Ofícios de Juizados Especiais Federais/Custos Legis</td></tr>
+<tr><td></td><td>PRR da 5ª Região</td></tr>
+<tr><td>Abril</td><td>PR-Goiás e PRMs</td></tr>
+<tr><td></td><td>PR-Santa Catarina e PRMs</td></tr>
+<tr><td></td><td>PR-Pernambuco PRMs</td></tr>
+<tr><td></td><td>PR-Espírito Santo ePRMs</td></tr>
+<tr><td></td><td>PRR da 4ª Região</td></tr>
+<tr><td>Maio</td><td>PR-São Paulo e PRMs</td></tr>
+<tr><td></td><td>PR-Piauí e PRMs</td></tr>
+<tr><td></td><td>PRR da 2ª Região</td></tr>
+<tr><td>Junho</td><td>PR-Amapá e PRMs</td></tr>
+<tr><td></td><td>PR-Pará e PRMs</td></tr>
+<tr><td></td><td>PR-Rio de Janeiro e PRMs</td></tr>
+<tr><td></td><td>PR-Maranhão e PRMs</td></tr>
+<tr><td></td><td>PRR da 3ª Região</td></tr>
+<tr><td>Agosto</td><td>PR-Alagoas e PRMs</td></tr>
+<tr><td></td><td>PR-Mato Grosso e PRMs</td></tr>
+<tr><td></td><td>PR-Paraná e PRMs</td></tr>
+<tr><td></td><td>PR-Sergipe e PRMs</td></tr>
+<tr><td></td><td>PR-Acre e PRMs</td></tr>
+<tr><td></td><td>PR-Rondônia e PRMs</td></tr>
+<tr><td>Setembro</td><td>PR-Amazonas e PRMs</td></tr>
+<tr><td></td><td>PR-Roraima e PRMs</td></tr>
+<tr><td></td><td>PR-Mato Grosso do Sul e PRMs</td></tr>
+<tr><td></td><td>PR- Rio Grande do Sul e PRMs</td></tr>
+<tr><td></td><td>PRR da 1ª Região</td></tr>
+<tr><td>Outubro</td><td>PR-Ceará e PRMs</td></tr>
+<tr><td></td><td>PR-Minas Gerais e PRMs</td></tr>
+<tr><td></td><td>PRR da 6ª Região</td></tr>
+<tr><td>Novembro</td><td>PR-Bahia e PRMs</td></tr>
+<tr><td></td><td>PR-Distrito Federal</td></tr>
+<tr><td></td><td>PR-Tocantins e PRMs</td></tr>
+<tr><td></td><td>PR-Rio Grande do Norte e PRMs</td></tr>
+<tr><td></td><td>Procuradoria Geral da República</td></tr>
+<tr><td></td><td>CCRs, PFDC e NAOPs</td></tr>
+</table>

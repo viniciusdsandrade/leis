@@ -31,4 +31,30 @@ Diretor-Geral Em exercício
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>RAZÃO SOCIAL</strong></p></td><td><p>TAF</p></td><td><p>CNPJ</p></td></tr><tr><td><p>BRANBUS FRETAMENTO E TRANSPORTE LTDA</p></td><td><p>41.7128</p></td><td><p>09.598.499/0001-55</p></td></tr><tr><td><p>BRUBUSS TRANSPORTE E TURISMO - EIRELI</p></td><td><p>35.2101</p></td><td><p>21.567.205/0001-23</p></td></tr><tr><td><p>DIEGO NEVES TRANSPORTES EIRELI</p></td><td><p>43.3819</p></td><td><p>03.133.846/0001-98</p></td></tr><tr><td><p>EDMUNDO A. VOSS TURISMO EIRELI</p></td><td><p>42.8808</p></td><td><p>21.487.845/0001-23</p></td></tr><tr><td><p>EDMUNDO A. VOSS TURISMO EIRELI</p></td><td><p>42.8808</p></td><td><p>21.487.845/0001-23</p></td></tr><tr><td><p>ESPAÇO TRANSPORTES TURISMO LTDA</p></td><td><p>31.8758</p></td><td><p>20.766.494/0001-27</p></td></tr><tr><td><p>ESPAÇO TRANSPORTES TURISMO LTDA</p></td><td><p>31.8758</p></td><td><p>20.766.494/0001-27</p></td></tr><tr><td><p>EXPRESSO FLOR E CANDEIA EIRELI</p></td><td><p>31.2007</p></td><td><p>26.052.821/0001-65</p></td></tr><tr><td><p>GELLI-TUR TRANSPORTE LTDA</p></td><td><p>41.1736</p></td><td><p>08.706.610/0001-17</p></td></tr><tr><td><p>GIOVANI &amp; BERE TRANSPORTES E COMÉRCIO DE ARMARINHOS LTDA</p></td><td><p>42.2234</p></td><td><p>21.012.742/0001-07</p></td></tr><tr><td><p>IMPULSO TURISMO &amp; TRANSPORTES LTDA</p></td><td><p>31.2973</p></td><td><p>01.475.971/0001-50</p></td></tr><tr><td><p>JB TURISMO EIRELI</p></td><td><p>31.8659</p></td><td><p>16.923.566/0001-25</p></td></tr><tr><td><p>JOSÉ ALVES CARDOSO EIRELI</p></td><td><p>50.2720</p></td><td><p>27.149.112/0001-65</p></td></tr><tr><td><p>MANCHINI TRANSPORTES E TURISMO LTDA</p></td><td><p>41.6900</p></td><td><p>04.460.545/0001-31</p></td></tr><tr><td><p>PARATY FRETAMENTO E TURISMO LTDA.</p></td><td><p>35.0676</p></td><td><p>67.063.271/0001-67</p></td></tr><tr><td><p>RAPOSO E SILVA TRANSPORTES DE PASSAGEIROS LTDA</p></td><td><p>31.6257</p></td><td><p>10.195.520/0001-50</p></td></tr><tr><td><p>ROMERO TURISMO LTDA</p></td><td><p>31.2912</p></td><td><p>05.157.288/0001-26</p></td></tr><tr><td><p>SANDRA TUR TRANSPORTE DE PASSAGEIROS LTDA</p></td><td><p>41.2195</p></td><td><p>24.129.354/0001-07</p></td></tr><tr><td><p>SHIGUIHARA TURISMO LTDA</p></td><td><p>42.5142</p></td><td><p>04.251.620/0001-54</p></td></tr><tr><td><p>SOYAMA TURISMO LTDA</p></td><td><p>35.0387</p></td><td><p>49.080.393/0001-80</p></td></tr><tr><td><p>TRANSFER SERVICE LTDA</p></td><td><p>35.3419</p></td><td><p>03.474.081/0001-50</p></td></tr><tr><td><p>TRANSPORTES E TURISMO ITALY LTDA.</p></td><td><p>42.1402</p></td><td><p>01.952.683/0001-40</p></td></tr><tr><td><p>VIAÇÃO JACAREÍ LTDA</p></td><td><p>35.0303</p></td><td><p>50.479.476/0001-25</p></td></tr><tr><td><p>VIAÇÃO MIMO LTDA</p></td><td><p>35.1463</p></td><td><p>01.274.689/0001-05</p></td></tr><tr><td><p>VIAÇÃO NOVO HORIZONTE LTDA.</p></td><td><p>31.0882</p></td><td><p>19.532.829/0001-63</p></td></tr></table>
+| **RAZÃO SOCIAL** | TAF | CNPJ |
+| --- | --- | --- |
+| BRANBUS FRETAMENTO E TRANSPORTE LTDA | 41.7128 | 09.598.499/0001-55 |
+| BRUBUSS TRANSPORTE E TURISMO - EIRELI | 35.2101 | 21.567.205/0001-23 |
+| DIEGO NEVES TRANSPORTES EIRELI | 43.3819 | 03.133.846/0001-98 |
+| EDMUNDO A. VOSS TURISMO EIRELI | 42.8808 | 21.487.845/0001-23 |
+| EDMUNDO A. VOSS TURISMO EIRELI | 42.8808 | 21.487.845/0001-23 |
+| ESPAÇO TRANSPORTES TURISMO LTDA | 31.8758 | 20.766.494/0001-27 |
+| ESPAÇO TRANSPORTES TURISMO LTDA | 31.8758 | 20.766.494/0001-27 |
+| EXPRESSO FLOR E CANDEIA EIRELI | 31.2007 | 26.052.821/0001-65 |
+| GELLI-TUR TRANSPORTE LTDA | 41.1736 | 08.706.610/0001-17 |
+| GIOVANI &amp; BERE TRANSPORTES E COMÉRCIO DE ARMARINHOS LTDA | 42.2234 | 21.012.742/0001-07 |
+| IMPULSO TURISMO &amp; TRANSPORTES LTDA | 31.2973 | 01.475.971/0001-50 |
+| JB TURISMO EIRELI | 31.8659 | 16.923.566/0001-25 |
+| JOSÉ ALVES CARDOSO EIRELI | 50.2720 | 27.149.112/0001-65 |
+| MANCHINI TRANSPORTES E TURISMO LTDA | 41.6900 | 04.460.545/0001-31 |
+| PARATY FRETAMENTO E TURISMO LTDA. | 35.0676 | 67.063.271/0001-67 |
+| RAPOSO E SILVA TRANSPORTES DE PASSAGEIROS LTDA | 31.6257 | 10.195.520/0001-50 |
+| ROMERO TURISMO LTDA | 31.2912 | 05.157.288/0001-26 |
+| SANDRA TUR TRANSPORTE DE PASSAGEIROS LTDA | 41.2195 | 24.129.354/0001-07 |
+| SHIGUIHARA TURISMO LTDA | 42.5142 | 04.251.620/0001-54 |
+| SOYAMA TURISMO LTDA | 35.0387 | 49.080.393/0001-80 |
+| TRANSFER SERVICE LTDA | 35.3419 | 03.474.081/0001-50 |
+| TRANSPORTES E TURISMO ITALY LTDA. | 42.1402 | 01.952.683/0001-40 |
+| VIAÇÃO JACAREÍ LTDA | 35.0303 | 50.479.476/0001-25 |
+| VIAÇÃO MIMO LTDA | 35.1463 | 01.274.689/0001-05 |
+| VIAÇÃO NOVO HORIZONTE LTDA. | 31.0882 | 19.532.829/0001-63 |

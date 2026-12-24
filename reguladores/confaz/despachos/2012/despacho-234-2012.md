@@ -23,6 +23,10 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 234 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ** ,no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS09/09 , de 03 de abril de 2009, torna público que está habilitada a exercera atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal(ECF) o seguinte estabelecimento:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     RIAVI TECNOLOGIA EM INFORMATICA LTDA ME    </p>   </td>   <td>    <p>     11.170.078/0001-70    </p>   </td>   <td>    <p>     Rua José Serpa Ferraz, 147 – Nova Cidade    </p>    <p>     Itaboraí - RJ    </p>    <p>     CEP: 24.800-000    </p>   </td>  </tr><tr><td>    <p>     RB CODE - INDUSTRIA DE SUPRIMENTOS E  EQUIPAMENTOS DE AUTOMAÇÃO LTDA    </p>   </td>   <td>    <p>     07.586.045/0001-39    </p>   </td>   <td>    <p>     Av. Dr. Tacito Vianna Rodrigues, 300 A - Paraiso    </p>    <p>     Resende – SP    </p>    <p>     CEP: 27.536-000    </p>   </td>  </tr><tr><td>    <p>     RB CODE - INDUSTRIA DE SUPRIMENTOS E  EQUIPAMENTOS DE AUTOMAÇÃO LTDA (Filial)    </p>   </td>   <td>    <p>     07.586.045/0002-10    </p>   </td>   <td>    <p>     Av. Tambore, 1393 - Alphaville Centro Industrial  e Empresarial    </p>    <p>     Barueri – SP    </p>    <p>     CEP: 06.460-000    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| RIAVI TECNOLOGIA EM INFORMATICA LTDA ME | 11.170.078/0001-70 | Rua José Serpa Ferraz, 147 – Nova Cidade<br>Itaboraí - RJ<br>CEP: 24.800-000 |
+| RB CODE - INDUSTRIA DE SUPRIMENTOS E EQUIPAMENTOS DE AUTOMAÇÃO LTDA | 07.586.045/0001-39 | Av. Dr. Tacito Vianna Rodrigues, 300 A - Paraiso<br>Resende – SP<br>CEP: 27.536-000 |
+| RB CODE - INDUSTRIA DE SUPRIMENTOS E EQUIPAMENTOS DE AUTOMAÇÃO LTDA (Filial) | 07.586.045/0002-10 | Av. Tambore, 1393 - Alphaville Centro Industrial e Empresarial<br>Barueri – SP<br>CEP: 06.460-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

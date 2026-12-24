@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52827/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52827/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52827"
-sha256_texto: "916549415fbde3db625bbce68e6e057a1cf815af288365148be8c780d2f92474"
+sha256_texto: "f43587c8ba083060bcf68142b7f75af4cae305bf1e8a9a5e23b92e18c73a379d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 7, de 29 de maio de 2014
@@ -41,4 +41,5 @@ Relação dos CNPJ das pessoas excluídas do Parcelamento Especial (Paex).
 
 Motivo: Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento parcial.
 
-<table>   <tr>    <td>    <p>03.456.940/0001-88</p>    </td>    <td>    <p>36.816.353/0001-01</p>    </td>   </tr>  </table>
+| 03.456.940/0001-88 | 36.816.353/0001-01 |
+| --- | --- |

@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado da Bahi
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: BAHIA</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>BA</p> </td> <td> <p>42.087.254/0018-87</p> </td> <td> <p>066.657.860</p> </td> <td> <p>BAKER HUGHES DO BRASIL LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: BAHIA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>9</td><td>BA</td><td>42.087.254/0018-87</td><td>066.657.860</td><td>BAKER HUGHES DO BRASIL LTDA</td></tr>
+</table>
 
 ”.
 

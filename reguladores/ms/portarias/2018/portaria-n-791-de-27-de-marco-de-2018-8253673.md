@@ -27,7 +27,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art.1º** Fica habilitado o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 21.348</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 0013846</p></td><td><p>Hospital do Rocio - Maternidade e Cirurgia Nossa Senhora do Rocio S A - Campo Largo/PR</p></td><td><p></p></td></tr><tr><td><p>Leito: 28.02 UCINCo</p></td><td><p></p></td><td><p>08</p></td></tr></table>
+| Proposta SAIPS: 21.348 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 0013846 | Hospital do Rocio - Maternidade e Cirurgia Nossa Senhora do Rocio S A - Campo Largo/PR |  |
+| Leito: 28.02 UCINCo |  | 08 |
 
 **Art. 2º** Fica determinada a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017 - Título IV, terão suspensos os efeitos de seu cadastramento.
 

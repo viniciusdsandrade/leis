@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45400/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45400/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45400"
-sha256_texto: "8b54be7bd2d9ec67e4779410d9b3ad8cb6b079905a3390585cc86923a342c01c"
+sha256_texto: "19b6fc1967e8e16747b9fb1c2e9f55d672259d18609da17f59da837189fb7743"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LIM nº 8, de 29 de agosto de 2013
@@ -33,4 +33,16 @@ FRANCISCO CARLOS SERRANO
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>01.307.936/0001-22 </p>    </td>    <td>    <p>51 ICE </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 Ex 02 </p>    </td>    <td>    <p>E </p>    </td>   </tr>   <tr>    <td>    <p>01.307.936/0001-22 </p>    </td>    <td>    <p>XXX ORGASM (BATIDAS A BASE DE AGUARDENTE DE CANA) </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>F </p>    </td>   </tr>   <tr>    <td>    <p>03.485.775/0001-92 </p>    </td>    <td>    <p>PIRASSUNUNGA 51 (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>E </p>    </td>   </tr>   <tr>    <td>    <p>03.485.775/0001-92 </p>    </td>    <td>    <p>51 PIRASSUNUNGA OURO (AGUARDENTE COMPOSTA) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>   <tr>    <td>    <p>09.155.239/0001-05 </p>    </td>    <td>    <p>CACHAÇA ENGENHO PEQUENO (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>G </p>    </td>   </tr>   <tr>    <td>    <p>10.566.279/0001-29 </p>    </td>    <td>    <p>SCARANELLO </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.70.00 </p>    </td>    <td>    <p>I </p>    </td>   </tr>   <tr>    <td>    <p>58.551.326/0001-97 </p>    </td>    <td>    <p>VILLA VELHA (RECIPIENTE RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>F </p>    </td>   </tr>   <tr>    <td>    <p>58.551.326/0001-97 </p>    </td>    <td>    <p>VILLA VELHA (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>58.551.326/0001-97 </p>    </td>    <td>    <p>BALALAIKA ICE </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.90.00 Ex 02 </p>    </td>    <td>    <p>E </p>    </td>   </tr>   <tr>    <td>    <p>58.551.326/0001-97 </p>    </td>    <td>    <p>BALALAIKA </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.60.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>59.190.660/0001-25 </p>    </td>    <td>    <p>CASA DO ENGENHO/CAIPURINHA(RECIPIENTE NAO- RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 01.307.936/0001-22 | 51 ICE | De 181ml até 375ml | 2208.90.00 Ex 02 | E |
+| 01.307.936/0001-22 | XXX ORGASM (BATIDAS A BASE DE AGUARDENTE DE CANA) | De 181ml até 375ml | 2208.90.00 | F |
+| 03.485.775/0001-92 | PIRASSUNUNGA 51 (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | E |
+| 03.485.775/0001-92 | 51 PIRASSUNUNGA OURO (AGUARDENTE COMPOSTA) | De 671ml até 1000ml | 2208.90.00 | K |
+| 09.155.239/0001-05 | CACHAÇA ENGENHO PEQUENO (RECIPIENTE NAO-RETORNAVEL) | Até 180ml | 2208.40.00 | G |
+| 10.566.279/0001-29 | SCARANELLO | De 181ml até 375ml | 2208.70.00 | I |
+| 58.551.326/0001-97 | VILLA VELHA (RECIPIENTE RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | F |
+| 58.551.326/0001-97 | VILLA VELHA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | H |
+| 58.551.326/0001-97 | BALALAIKA ICE | De 181ml até 375ml | 2208.90.00 Ex 02 | E |
+| 58.551.326/0001-97 | BALALAIKA | De 671ml até 1000ml | 2208.60.00 | L |
+| 59.190.660/0001-25 | CASA DO ENGENHO/CAIPURINHA(RECIPIENTE NAO- RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | N |

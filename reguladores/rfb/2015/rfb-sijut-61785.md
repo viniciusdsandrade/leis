@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61785/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61785/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61785"
-sha256_texto: "ff9b0e14e4c3e0885f35baa54d29ef610c0bf48f69afa7ae4f69b02045f087c9"
+sha256_texto: "f47a2c0787d549253e2ba2a050ce8dbb5676d98ee06273a972a541464f4d6ac5"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/MAC nº 1, de 5 de março de 2015
@@ -25,7 +25,12 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM MACEIÓ/AL, tendo em vista a compet�
 
 **Art. 1°** Excluir do Programa de Recuperação Fiscal - REFIS, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme registrado nos processos administrativos a seguir a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DO EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.343.158/0001-43</p>  		</td>  		<td>  			<p>LABORATÓRIO  			FARMECÊUTICO DE ALAGOAS S/A</p>  		</td>  		<td>  			<p>11657.720112/2014-96</p>  		</td>  		<td>  			<p>10/03/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.519.773/0001-68</p>  		</td>  		<td>  			<p>LEMAN  			MOVEIS E ELETRODOMESTICO</p>  		</td>  		<td>  			<p>11657.000927/2013-74</p>  		</td>  		<td>  			<p>10/03/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>24.317.810/0001-34</p>  		</td>  		<td>  			<p>JOAO  			BATISTA DE SOUZA BUFFET - ME</p>  		</td>  		<td>  			<p>11657.000926/2013-20</p>  		</td>  		<td>  			<p>10/03/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>70.014.477/0001-01</p>  		</td>  		<td>  			<p>DOVER  			COM E TURISMO LTDA  - EPP</p>  		</td>  		<td>  			<p>11657.000924/2013-31</p>  		</td>  		<td>  			<p>10/03/2015</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DO EFEITO |
+| --- | --- | --- | --- |
+| 12.343.158/0001-43 | LABORATÓRIO FARMECÊUTICO DE ALAGOAS S/A | 11657.720112/2014-96 | 10/03/2015 |
+| 12.519.773/0001-68 | LEMAN MOVEIS E ELETRODOMESTICO | 11657.000927/2013-74 | 10/03/2015 |
+| 24.317.810/0001-34 | JOAO BATISTA DE SOUZA BUFFET - ME | 11657.000926/2013-20 | 10/03/2015 |
+| 70.014.477/0001-01 | DOVER COM E TURISMO LTDA - EPP | 11657.000924/2013-31 | 10/03/2015 |
 
 **Art. 2°** A exclusão deve-se ao fato de que foi caracterizada a incidência na hipótese prevista no art. 5º, II da Lei nº 9.964, de 2000 (inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive os com vencimento após 29 de fevereiro de 2000) e no art. 5º, XI, da retro citada Lei (a pessoa jurídica optante pelo REFIS será dele excluída nas seguintes hipóteses, mediante ato do Comitê Gestor: XI – suspensão de suas atividades relativas a seu objeto social ou não auferimento de receita bruta por nove meses consecutivos). Tais ocorrências constam detalhadas na "Representação para Exclusão do REFIS" nos processos acima discriminados, conforme a infringência da pessoa jurídica à legislação de regência.
 

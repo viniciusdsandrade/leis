@@ -35,7 +35,15 @@ SIMONE TEBET
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="6"><p>Despesas Primárias Discricionárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="2"><p>Emendas Impositivas</p></td>      <td rowspan="1" colspan="3"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>I - LIMITES ATÉ SETEMBRO</p></td>      <td rowspan="1" colspan="1"><p>Individuais (RP 6)</p></td>      <td rowspan="1" colspan="1"><p>Bancada (RP 7)</p></td>      <td rowspan="1" colspan="1"><p>Comissão (RP 8)</p></td>      <td rowspan="1" colspan="1"><p>RP 2</p></td>      <td rowspan="1" colspan="1"><p>RP 3</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Fazenda</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>794.499.519</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>794.499.519</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1.400.000.000</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>      <td rowspan="1" colspan="1"><p>1.900.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL ANTECIPADO</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>2.194.499.519</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>      <td rowspan="1" colspan="1"><p>2.694.499.519</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"></td><td colspan="6">Despesas Primárias Discricionárias</td></tr>
+<tr><td colspan="2">Órgãos/Unidades Orçamentárias</td><td colspan="2">Emendas Impositivas</td><td colspan="3">Demais</td><td>Total</td></tr>
+<tr><td colspan="2">I - LIMITES ATÉ SETEMBRO</td><td>Individuais (RP 6)</td><td>Bancada (RP 7)</td><td>Comissão (RP 8)</td><td>RP 2</td><td>RP 3</td><td></td></tr>
+<tr><td>25000</td><td>Ministério da Fazenda</td><td>0</td><td>0</td><td>0</td><td>794.499.519</td><td>0</td><td>794.499.519</td></tr>
+<tr><td>26000</td><td>Ministério da Educação</td><td>0</td><td>0</td><td>0</td><td>1.400.000.000</td><td>500.000.000</td><td>1.900.000.000</td></tr>
+<tr><td colspan="2">TOTAL ANTECIPADO</td><td>0</td><td>0</td><td>0</td><td>2.194.499.519</td><td>500.000.000</td><td>2.694.499.519</td></tr>
+</table>
 
 ## ANEXO II — ANTECIPAÇÃO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
@@ -43,4 +51,12 @@ R$ 1,00
 
 R$ 1,00
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="6"><p>Despesas Primárias Discricionárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgãos/Unidades Orçamentárias</p></td>      <td rowspan="1" colspan="2"><p>Emendas Impositivas</p></td>      <td rowspan="1" colspan="3"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>II - LIMITES ATÉ NOVEMBRO</p></td>      <td rowspan="1" colspan="1"><p>Individuais (RP 6)</p></td>      <td rowspan="1" colspan="1"><p>Bancada (RP 7)</p></td>      <td rowspan="1" colspan="1"><p>Comissão (RP 8)</p></td>      <td rowspan="1" colspan="1"><p>RP 2</p></td>      <td rowspan="1" colspan="1"><p>RP 3</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Fazenda</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>794.499.519</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>794.499.519</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000</p></td>      <td rowspan="1" colspan="1"><p>Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1.400.000.000</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>      <td rowspan="1" colspan="1"><p>1.900.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL ANTECIPADO</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>2.194.499.519</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>      <td rowspan="1" colspan="1"><p>2.694.499.519</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"></td><td colspan="6">Despesas Primárias Discricionárias</td></tr>
+<tr><td colspan="2">Órgãos/Unidades Orçamentárias</td><td colspan="2">Emendas Impositivas</td><td colspan="3">Demais</td><td>Total</td></tr>
+<tr><td colspan="2">II - LIMITES ATÉ NOVEMBRO</td><td>Individuais (RP 6)</td><td>Bancada (RP 7)</td><td>Comissão (RP 8)</td><td>RP 2</td><td>RP 3</td><td></td></tr>
+<tr><td>25000</td><td>Ministério da Fazenda</td><td>0</td><td>0</td><td>0</td><td>794.499.519</td><td>0</td><td>794.499.519</td></tr>
+<tr><td>26000</td><td>Ministério da Educação</td><td>0</td><td>0</td><td>0</td><td>1.400.000.000</td><td>500.000.000</td><td>1.900.000.000</td></tr>
+<tr><td colspan="2">TOTAL ANTECIPADO</td><td>0</td><td>0</td><td>0</td><td>2.194.499.519</td><td>500.000.000</td><td>2.694.499.519</td></tr>
+</table>

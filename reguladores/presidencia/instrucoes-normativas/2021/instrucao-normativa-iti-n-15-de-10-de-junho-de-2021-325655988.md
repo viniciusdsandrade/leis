@@ -43,11 +43,26 @@ Versão 1.0
 
 CONTROLE DE ALTERAÇÕES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ato que aprovou a alteração</p></td>      <td rowspan="1" colspan="1"><p>Item alterado</p></td>      <td rowspan="1" colspan="1"><p>Descrição da alteração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IN ITI nº 15, de</p><p>10.06.2021</p><p>Versão 1.0</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Criação do DOC-ICP-09.01, que estabelece os critérios para aplicação de penalidades na ICP-Brasil.</p></td>     </tr>    </tbody>   </table>
+| Ato que aprovou a alteração | Item alterado | Descrição da alteração |
+| --- | --- | --- |
+| IN ITI nº 15, de<br>10.06.2021<br>Versão 1.0 |  | Criação do DOC-ICP-09.01, que estabelece os critérios para aplicação de penalidades na ICP-Brasil. |
 
 LISTA DE SIGLAS E ACRÔNIMOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>Autoridade Certificadora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC RAIZ</p></td>      <td rowspan="1" colspan="1"><p>Autoridade Certificadora Raiz da ICP-Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CFTV</p></td>      <td rowspan="1" colspan="1"><p>Circuito Fechado de Televisão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CG ICP-BRASIL</p></td>      <td rowspan="1" colspan="1"><p>Comitê Gestor da ICP-Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DAFN</p></td>      <td rowspan="1" colspan="1"><p>Diretoria de Auditoria, Fiscalização e Normalização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FCT</p></td>      <td rowspan="1" colspan="1"><p>Fonte Confiável do Tempo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICP-BRASIL</p></td>      <td rowspan="1" colspan="1"><p>Infraestrutura de Chaves Públicas Brasileira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LCR</p></td>      <td rowspan="1" colspan="1"><p>Lista de Certificados Revogados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAF</p></td>      <td rowspan="1" colspan="1"><p>Processo Administrativo de Fiscalização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PC</p></td>      <td rowspan="1" colspan="1"><p>Política de Certificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PSCert</p></td>      <td rowspan="1" colspan="1"><p>Prestador de Serviço de Certificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RF</p></td>      <td rowspan="1" colspan="1"><p>Relatório de Fiscalização</p></td>     </tr>    </tbody>   </table>
+| SIGLA | DESCRIÇÃO |
+| --- | --- |
+| AC | Autoridade Certificadora |
+| AC RAIZ | Autoridade Certificadora Raiz da ICP-Brasil |
+| CFTV | Circuito Fechado de Televisão |
+| CG ICP-BRASIL | Comitê Gestor da ICP-Brasil |
+| DAFN | Diretoria de Auditoria, Fiscalização e Normalização |
+| FCT | Fonte Confiável do Tempo |
+| ICP-BRASIL | Infraestrutura de Chaves Públicas Brasileira |
+| LCR | Lista de Certificados Revogados |
+| PAF | Processo Administrativo de Fiscalização |
+| PC | Política de Certificado |
+| PSCert | Prestador de Serviço de Certificação |
+| RF | Relatório de Fiscalização |
 
 1 DISPOSIÇÕES GERAIS
 

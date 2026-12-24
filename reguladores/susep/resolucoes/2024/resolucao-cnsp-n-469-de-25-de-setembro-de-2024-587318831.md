@@ -27,11 +27,23 @@ A SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, no uso da atribuição que lhe 
 
 I - uma parcela fixa, conforme quadro abaixo, de acordo com a quantidade tratada de pedidos de indenização referentes a acidentes ocorridos em 2023, independentemente do momento dos pedidos, observados os prazos prescricionais pertinentes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de pedidos tratados</p></td>      <td rowspan="1" colspan="1"><p>Preço Fixo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 400.000 pedidos de indenização</p></td>      <td rowspan="1" colspan="1"><p>R$ 157.056.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 400.001 e 500.000 pedidos de indenização</p></td>      <td rowspan="1" colspan="1"><p>R$ 160.544.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entre 500.001 e 600.000 pedidos de indenização</p></td>      <td rowspan="1" colspan="1"><p>R$ 164.039.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A partir de 600.001 pedidos de indenização</p></td>      <td rowspan="1" colspan="1"><p>R$ 167.533.800,00</p></td>     </tr>    </tbody>   </table>
+| Quantidade de pedidos tratados | Preço Fixo |
+| --- | --- |
+| Até 400.000 pedidos de indenização | R$ 157.056.000,00 |
+| Entre 400.001 e 500.000 pedidos de indenização | R$ 160.544.400,00 |
+| Entre 500.001 e 600.000 pedidos de indenização | R$ 164.039.100,00 |
+| A partir de 600.001 pedidos de indenização | R$ 167.533.800,00 |
 
 II - uma parcela variável, a ser paga mensalmente, com preço unitário por processo executado conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Executado</p></td>      <td rowspan="1" colspan="1"><p>Preço Unitário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise de mérito (por pedido analisado)</p></td>      <td rowspan="1" colspan="1"><p>R$ 116,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Perícia documental (por laudo)</p></td>      <td rowspan="1" colspan="1"><p>R$ 211,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Perícia Clínica Teleconsulta (por laudo)</p></td>      <td rowspan="1" colspan="1"><p>R$ 381,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Perícia Clínica Presencial (por laudo)</p></td>      <td rowspan="1" colspan="1"><p>R$ 381,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Perícia Clínica Domiciliar (por laudo)</p></td>      <td rowspan="1" colspan="1"><p>R$ 900,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representação judicial (por ato processual)</p></td>      <td rowspan="1" colspan="1"><p>Conforme Tabela do Anexo</p></td>     </tr>    </tbody>   </table>
+| Processo Executado | Preço Unitário |
+| --- | --- |
+| Análise de mérito (por pedido analisado) | R$ 116,00 |
+| Perícia documental (por laudo) | R$ 211,80 |
+| Perícia Clínica Teleconsulta (por laudo) | R$ 381,24 |
+| Perícia Clínica Presencial (por laudo) | R$ 381,24 |
+| Perícia Clínica Domiciliar (por laudo) | R$ 900,15 |
+| Representação judicial (por ato processual) | Conforme Tabela do Anexo |
 
 **Art. 3º** A diferença de remuneração apurada entre os valores definidos no art. 2º desta Resolução e a assegurada pelo art. 2º, § 2º, da Lei nº 14.544, de 4 de abril de 2023, somente poderá ser debitada do fundo mutualista do SPVAT após a retomada dos pagamentos das indenizações referentes aos acidentes ocorridos após 14 de novembro de 2023 e desde que não prejudique a evolução desses pagamentos, considerando os critérios que serão estabelecidos na regulamentação do art. 19 da Lei Complementar nº 207, de 16 de maio de 2024.
 
@@ -43,4 +55,55 @@ ALESSANDRO SERAFIN OCTAVIANI LUIS
 
 TABELA DE PREÇOS CORRESPONDENTES À REPRESENTAÇÃO JUDICIAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO ATO (PROCESSOS CÍVEIS - POLO PASSIVO)</p></td>      <td rowspan="1" colspan="1"><p>PREÇO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C01</p></td>      <td rowspan="1" colspan="1"><p>Audiência de conciliação</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C02</p></td>      <td rowspan="1" colspan="1"><p>Contestação</p></td>      <td rowspan="1" colspan="1"><p>322,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C03</p></td>      <td rowspan="1" colspan="1"><p>Impugnação tipo 3 (impugnação à AJG)</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C04</p></td>      <td rowspan="1" colspan="1"><p>Audiência de instrução - tipo 2</p></td>      <td rowspan="1" colspan="1"><p>322,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C05</p></td>      <td rowspan="1" colspan="1"><p>Manifestações processuais</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C06</p></td>      <td rowspan="1" colspan="1"><p>Quesitos Perícia (impugnação tipo 3)</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C07</p></td>      <td rowspan="1" colspan="1"><p>Quesitos complementares Perícia (impugnação tipo 3)</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C08</p></td>      <td rowspan="1" colspan="1"><p>Impugnação ao laudo pericial (impugnação tipo 3)</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C09</p></td>      <td rowspan="1" colspan="1"><p>Agravo</p></td>      <td rowspan="1" colspan="1"><p>322,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C10</p></td>      <td rowspan="1" colspan="1"><p>Contraminuta</p></td>      <td rowspan="1" colspan="1"><p>322,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C11</p></td>      <td rowspan="1" colspan="1"><p>Razões finais</p></td>      <td rowspan="1" colspan="1"><p>161,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C12</p></td>      <td rowspan="1" colspan="1"><p>Embargos de declaração (tipo 2)</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C13</p></td>      <td rowspan="1" colspan="1"><p>Apelação/Recurso Inominado</p></td>      <td rowspan="1" colspan="1"><p>322,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C14</p></td>      <td rowspan="1" colspan="1"><p>Contrarrazões ao recurso do autor</p></td>      <td rowspan="1" colspan="1"><p>322,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C15</p></td>      <td rowspan="1" colspan="1"><p>Memoriais (Memorial/Razões finais)</p></td>      <td rowspan="1" colspan="1"><p>161,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C16</p></td>      <td rowspan="1" colspan="1"><p>Recurso</p></td>      <td rowspan="1" colspan="1"><p>322,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C17</p></td>      <td rowspan="1" colspan="1"><p>Mandado de Segurança</p></td>      <td rowspan="1" colspan="1"><p>161,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C18</p></td>      <td rowspan="1" colspan="1"><p>Exceção de pré-executividade</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C19</p></td>      <td rowspan="1" colspan="1"><p>Impugnação ao Cumprimento de sentença</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C20</p></td>      <td rowspan="1" colspan="1"><p>Conciliação frutífera (audiência tipo 2)</p></td>      <td rowspan="1" colspan="1"><p>322,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO ATO (PROCESSOS CRIMINAIS / PENAIS)</p></td>      <td rowspan="1" colspan="1"><p>PREÇO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P01</p></td>      <td rowspan="1" colspan="1"><p>Habilitação como assistente</p></td>      <td rowspan="1" colspan="1"><p>564,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P02</p></td>      <td rowspan="1" colspan="1"><p>Manifestações processuais</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P03</p></td>      <td rowspan="1" colspan="1"><p>Acompanhamento de Queixa Crime/ audiência de custódia / representação</p></td>      <td rowspan="1" colspan="1"><p>645,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P04</p></td>      <td rowspan="1" colspan="1"><p>Acompanhamento de flagrante ou de depoimento/declaração em fase de inquérito</p></td>      <td rowspan="1" colspan="1"><p>564,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P05</p></td>      <td rowspan="1" colspan="1"><p>Audiência tipo 4 - audiência de oitiva de testemunha/conciliação em JEC</p></td>      <td rowspan="1" colspan="1"><p>564,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P06</p></td>      <td rowspan="1" colspan="1"><p>Audiência tipo 5 (instrução / julgamento)</p></td>      <td rowspan="1" colspan="1"><p>1.016,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P07</p></td>      <td rowspan="1" colspan="1"><p>Recurso</p></td>      <td rowspan="1" colspan="1"><p>322,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P08</p></td>      <td rowspan="1" colspan="1"><p>Contrarrazões</p></td>      <td rowspan="1" colspan="1"><p>322,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO ATO (POLO ATIVO)</p></td>      <td rowspan="1" colspan="1"><p>PREÇO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A01</p></td>      <td rowspan="1" colspan="1"><p>Iniciais</p></td>      <td rowspan="1" colspan="1"><p>161,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A02</p></td>      <td rowspan="1" colspan="1"><p>Constrição patrimônio / hasta frutífera</p></td>      <td rowspan="1" colspan="1"><p>645,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A03</p></td>      <td rowspan="1" colspan="1"><p>Hasta infrutífera</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A04</p></td>      <td rowspan="1" colspan="1"><p>Audiência de conciliação frutífera</p></td>      <td rowspan="1" colspan="1"><p>645,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A05</p></td>      <td rowspan="1" colspan="1"><p>Audiência de conciliação</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A06</p></td>      <td rowspan="1" colspan="1"><p>Carta precatória</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A07</p></td>      <td rowspan="1" colspan="1"><p>Citação efetivada (exceto edital e hora certa)</p></td>      <td rowspan="1" colspan="1"><p>242,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A08</p></td>      <td rowspan="1" colspan="1"><p>Citação (edital e hora certa)</p></td>      <td rowspan="1" colspan="1"><p>64,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A09</p></td>      <td rowspan="1" colspan="1"><p>Embargos à arrematação/adjudicação</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A10</p></td>      <td rowspan="1" colspan="1"><p>Impugnação a embargos</p></td>      <td rowspan="1" colspan="1"><p>161,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A11</p></td>      <td rowspan="1" colspan="1"><p>Impugnações diversas</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A12</p></td>      <td rowspan="1" colspan="1"><p>Manifestações processuais</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A13</p></td>      <td rowspan="1" colspan="1"><p>Memoriais/razões finais</p></td>      <td rowspan="1" colspan="1"><p>161,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A14</p></td>      <td rowspan="1" colspan="1"><p>Embargos de declaração</p></td>      <td rowspan="1" colspan="1"><p>80,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A15</p></td>      <td rowspan="1" colspan="1"><p>Recurso</p></td>      <td rowspan="1" colspan="1"><p>322,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A16</p></td>      <td rowspan="1" colspan="1"><p>Contrarrazões ao recurso do autor</p></td>      <td rowspan="1" colspan="1"><p>322,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>CUSTO DOS DESLOCAMENTOS (POR DISTÂNCIA)</p></td>      <td rowspan="1" colspan="1"><p>PREÇO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D01</p></td>      <td rowspan="1" colspan="1"><p>Até 50 km</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D02</p></td>      <td rowspan="1" colspan="1"><p>De 51 a 100 km</p></td>      <td rowspan="1" colspan="1"><p>203,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D03</p></td>      <td rowspan="1" colspan="1"><p>Para cada fração de 50 km acima de 100km</p></td>      <td rowspan="1" colspan="1"><p>112,94</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | DESCRIÇÃO DO ATO (PROCESSOS CÍVEIS - POLO PASSIVO) | PREÇO (R$) |
+| --- | --- | --- |
+| C01 | Audiência de conciliação | 80,67 |
+| C02 | Contestação | 322,67 |
+| C03 | Impugnação tipo 3 (impugnação à AJG) | 80,67 |
+| C04 | Audiência de instrução - tipo 2 | 322,67 |
+| C05 | Manifestações processuais | 80,67 |
+| C06 | Quesitos Perícia (impugnação tipo 3) | 80,67 |
+| C07 | Quesitos complementares Perícia (impugnação tipo 3) | 80,67 |
+| C08 | Impugnação ao laudo pericial (impugnação tipo 3) | 80,67 |
+| C09 | Agravo | 322,67 |
+| C10 | Contraminuta | 322,67 |
+| C11 | Razões finais | 161,34 |
+| C12 | Embargos de declaração (tipo 2) | 80,67 |
+| C13 | Apelação/Recurso Inominado | 322,67 |
+| C14 | Contrarrazões ao recurso do autor | 322,67 |
+| C15 | Memoriais (Memorial/Razões finais) | 161,34 |
+| C16 | Recurso | 322,67 |
+| C17 | Mandado de Segurança | 161,34 |
+| C18 | Exceção de pré-executividade | 80,67 |
+| C19 | Impugnação ao Cumprimento de sentença | 80,67 |
+| C20 | Conciliação frutífera (audiência tipo 2) | 322,67 |
+| CÓDIGO | DESCRIÇÃO DO ATO (PROCESSOS CRIMINAIS / PENAIS) | PREÇO (R$) |
+| P01 | Habilitação como assistente | 564,68 |
+| P02 | Manifestações processuais | 80,67 |
+| P03 | Acompanhamento de Queixa Crime/ audiência de custódia / representação | 645,35 |
+| P04 | Acompanhamento de flagrante ou de depoimento/declaração em fase de inquérito | 564,68 |
+| P05 | Audiência tipo 4 - audiência de oitiva de testemunha/conciliação em JEC | 564,68 |
+| P06 | Audiência tipo 5 (instrução / julgamento) | 1.016,43 |
+| P07 | Recurso | 322,67 |
+| P08 | Contrarrazões | 322,67 |
+| CÓDIGO | DESCRIÇÃO DO ATO (POLO ATIVO) | PREÇO (R$) |
+| A01 | Iniciais | 161,34 |
+| A02 | Constrição patrimônio / hasta frutífera | 645,35 |
+| A03 | Hasta infrutífera | 80,67 |
+| A04 | Audiência de conciliação frutífera | 645,35 |
+| A05 | Audiência de conciliação | 80,67 |
+| A06 | Carta precatória | 80,67 |
+| A07 | Citação efetivada (exceto edital e hora certa) | 242,01 |
+| A08 | Citação (edital e hora certa) | 64,53 |
+| A09 | Embargos à arrematação/adjudicação | 80,67 |
+| A10 | Impugnação a embargos | 161,34 |
+| A11 | Impugnações diversas | 80,67 |
+| A12 | Manifestações processuais | 80,67 |
+| A13 | Memoriais/razões finais | 161,34 |
+| A14 | Embargos de declaração | 80,67 |
+| A15 | Recurso | 322,67 |
+| A16 | Contrarrazões ao recurso do autor | 322,67 |
+| CÓDIGO | CUSTO DOS DESLOCAMENTOS (POR DISTÂNCIA) | PREÇO (R$) |
+| D01 | Até 50 km | - |
+| D02 | De 51 a 100 km | 203,29 |
+| D03 | Para cada fração de 50 km acima de 100km | 112,94 |

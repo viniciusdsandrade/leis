@@ -21,7 +21,9 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das atribuições, tendo em vist
 
 **Art. 1º** Classificar como Leve a seguinte infração prevista em diploma normativo, relativo ao serviço de retransmissão de televisão e ao serviço de repetição de televisão, e não constante especificamente no Anexo IV do Regulamento de Sanções Administrativas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INFRAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO</p></td>      <td rowspan="1" colspan="1"><p>DIPLOMA NORMATIVO</p></td>      <td rowspan="1" colspan="1"><p>GRADAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PONTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Executar o serviço com as características referentes à recepção dos sinais diferentes das autorizadas pelo Poder Concedente.</p></td>      <td rowspan="1" colspan="1"><p>RTV, RpTV</p></td>      <td rowspan="1" colspan="1"><p>Art. 27 do Decreto nº 5.371/2005.</p></td>      <td rowspan="1" colspan="1"><p>Leve</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>    </tbody>   </table>
+| INFRAÇÃO | SERVIÇO | DIPLOMA NORMATIVO | GRADAÇÃO | PONTOS |
+| --- | --- | --- | --- | --- |
+| Executar o serviço com as características referentes à recepção dos sinais diferentes das autorizadas pelo Poder Concedente. | RTV, RpTV | Art. 27 do Decreto nº 5.371/2005. | Leve | 2 |
 
 **Art. 2º** Eventualmente, e de forma justificada, as circunstâncias do caso concreto podem ser invocadas para alterar o grau de reprovabilidade da conduta e, portanto, a gradação de sua gravidade, bem como sanção e pontuação atribuídas.
 

@@ -27,10 +27,14 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Hard Shop Informática Ltda</p> <p>Rua Papa João XXIII, 471, Raichaski</p> <p>Içara/SC</p> <p>CEP: 88.820-000</p> </td> <td> <p>02.171.827/0001-93</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0162020</p> <p>Nome: SINCA PAF-ECF</p> <p>Versão: 2020.0.8036</p> <p>Código MD5: 33425d0d484b86bc2171da9bf6610717 SINCA PAF-ECF</p> <p>Data do término da análise: 28/05/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Hard Shop Informática Ltda<br>Rua Papa João XXIII, 471, Raichaski<br>Içara/SC<br>CEP: 88.820-000 | 02.171.827/0001-93 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0162020<br>Nome: SINCA PAF-ECF<br>Versão: 2020.0.8036<br>Código MD5: 33425d0d484b86bc2171da9bf6610717 SINCA PAF-ECF<br>Data do término da análise: 28/05/2020 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Desbravador Software Ltda</p> <p>Rua Marechal José B. Bormann, 1001-E, Jardim Itália</p> <p>Chapecó/SC</p> <p>CEP: 89.802-121</p> </td> <td> <p>82.176.983/0001-86</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3482020</p> <p>Nome: DESBRAVADOR GAS STATION</p> <p>Versão: DSL 1.7</p> <p>Código MD5: 45BC8DA8A685DBD4DB8055CDD343B2B4</p> <p>Data do término da análise: 03/06/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Desbravador Software Ltda<br>Rua Marechal José B. Bormann, 1001-E, Jardim Itália<br>Chapecó/SC<br>CEP: 89.802-121 | 82.176.983/0001-86 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3482020<br>Nome: DESBRAVADOR GAS STATION<br>Versão: DSL 1.7<br>Código MD5: 45BC8DA8A685DBD4DB8055CDD343B2B4<br>Data do término da análise: 03/06/2020 |
 
 BRUNO PESSANHA NEGRIS

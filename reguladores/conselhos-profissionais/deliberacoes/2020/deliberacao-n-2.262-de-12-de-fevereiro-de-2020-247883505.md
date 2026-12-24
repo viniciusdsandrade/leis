@@ -205,14 +205,61 @@ Art. 24- A liberação de diárias e passagens fica condicionada a regularizaç�
 
 **Art. 27** - As diárias para fora do Estado do Rio de Janeiro, dentro do Estado do Rio de Janeiro e Região metropolitana seguem os seguintes valores:
 
-<table><tr></tr><tr><td><p>VALORES DE DIÁRIAS PARA FORA DO ESTADO DO RIO DE JANEIRO</p></td></tr><tr><td><p>DIRETORIA/CONSELHEIROS</p></td><td><p>616,00</p></td></tr><tr><td><p>EMPREGADOS, ASSESSORES E CONVIDADOS DA DIRETORIA</p></td><td><p>554,00</p></td></tr><tr><td><p>NÍVEL TÉCNICO/MÉDIO</p></td><td><p>492,00</p></td></tr><tr><td><p>NÍVEL FUNDAMENTAL</p></td><td><p>431,00</p></td></tr><tr><td><p>DESLOCAMENTOS PARA O EXTERIOR DO PAÍS</p></td><td><p>1.232,00</p></td></tr><tr><td></td></tr><tr><td><p>VALORES DE DIÁRIAS DENTRO DO ESTADO DO RIO DE JANEIRO</p></td></tr><tr><td><p>DIRETORIA/CONSELHEIROS</p></td><td><p>431,00</p></td></tr><tr><td><p>EMPREGADOS, ASSESSORES E CONVIDADOS DA DIRETORIA</p></td><td><p>387,00</p></td></tr><tr><td><p>NÍVEL TÉCNICO</p></td><td><p>344,00</p></td></tr><tr><td><p>NÍVEL FUNDAMENTAL</p></td><td><p>301,00</p></td></tr><tr><td><p>DESLOCAMENTOS COM USO CARRO DO CRF E SEM PERNOITE</p></td><td><p>-</p></td></tr><tr><td><p>DESLOCAMENTOS SEM USO CARRO DO CRF E SEM PERNOITE</p></td><td><p>-</p></td></tr></table>
+| VALORES DE DIÁRIAS PARA FORA DO ESTADO DO RIO DE JANEIRO |  |
+| --- | --- |
+| DIRETORIA/CONSELHEIROS | 616,00 |
+| EMPREGADOS, ASSESSORES E CONVIDADOS DA DIRETORIA | 554,00 |
+| NÍVEL TÉCNICO/MÉDIO | 492,00 |
+| NÍVEL FUNDAMENTAL | 431,00 |
+| DESLOCAMENTOS PARA O EXTERIOR DO PAÍS | 1.232,00 |
+| VALORES DE DIÁRIAS DENTRO DO ESTADO DO RIO DE JANEIRO |  |
+| DIRETORIA/CONSELHEIROS | 431,00 |
+| EMPREGADOS, ASSESSORES E CONVIDADOS DA DIRETORIA | 387,00 |
+| NÍVEL TÉCNICO | 344,00 |
+| NÍVEL FUNDAMENTAL | 301,00 |
+| DESLOCAMENTOS COM USO CARRO DO CRF E SEM PERNOITE | - |
+| DESLOCAMENTOS SEM USO CARRO DO CRF E SEM PERNOITE | - |
 
-<table><tr></tr><tr><td><p>REGIÃO METROPOLITANA</p></td></tr><tr><td><p>Belford Roxo</p></td><td><p>Niterói</p></td></tr><tr><td><p>Cachoeiras de Macacu</p></td><td><p>Nova Iguaçu</p></td></tr><tr><td><p>Duque de Caxias</p></td><td><p>Paracambi</p></td></tr><tr><td><p>Guapimirim</p></td><td><p>Petrópolis</p></td></tr><tr><td><p>Itaboraí</p></td><td><p>Queimados</p></td></tr><tr><td><p>Itaguaí</p></td><td><p>Rio Bonito</p></td></tr><tr><td><p>Japeri</p></td><td><p>São Gonçalo</p></td></tr><tr><td><p>Magé</p></td><td><p>São João de Meriti</p></td></tr><tr><td><p>Maricá</p></td><td><p>Seropédica</p></td></tr><tr><td><p>Mesquita</p></td><td><p>Tanguá</p></td></tr><tr><td><p>Nilópolis</p></td><td></td></tr></table>
+| REGIÃO METROPOLITANA |  |
+| --- | --- |
+| Belford Roxo | Niterói |
+| Cachoeiras de Macacu | Nova Iguaçu |
+| Duque de Caxias | Paracambi |
+| Guapimirim | Petrópolis |
+| Itaboraí | Queimados |
+| Itaguaí | Rio Bonito |
+| Japeri | São Gonçalo |
+| Magé | São João de Meriti |
+| Maricá | Seropédica |
+| Mesquita | Tanguá |
+| Nilópolis |  |
 
 Art. 28- Esta Deliberação entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>RELATÓRIO DE VIAGEM</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>IDENTIFICAÇÃO DO BENEFICIÁRIO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>NOME:</p></td></tr><tr><td><p>CARGO/FUNÇÃO:</p></td><td><p>CPF Nº:</p></td></tr><tr><td><p>ENDEREÇO:</p></td></tr><tr><td><p>CIDADE:</p></td><td><p>ESTADO:</p></td></tr><tr><td><p>CEP:</p></td><td><p>FONE:</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>INFORMAÇÕES SOBRE O DESLOCAMENTO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>PERÍODO DE DESLOCAMENTO:</p></td></tr><tr><td><p>Nº DE DIÁRIAS:</p></td><td><p>VALOR RECEBIDO:</p></td></tr><tr><td><p>RELATÓRIO DAS ATIVIDADES DESENVOLVIDAS E/OU IDENTIFICAÇÃO DO EVENTO:</p></td></tr><tr><td><p></p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>INFORMAÇÕES SOBRE O TRANSPORTE</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>DESLOCAMENTO INICIAL</p></td></tr><tr><td><p>EMPRESA:</p></td><td><p>VOO:</p></td></tr><tr><td><p>ORIGEM:</p></td><td><p>DESTINO:</p></td></tr><tr><td><p>DATA E HORA DE SAÍDA:</p></td><td><p>DATA E HORA DE CHEGADA:</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>DESLOCAMENTO DE RETORNO</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>EMPRESA:</p></td><td><p>VOO:</p></td></tr><tr><td><p>ORIGEM:</p></td><td><p>DESTINO:</p></td></tr><tr><td><p>DATA E HORA DE SAÍDA:</p></td><td><p>DATA E HORA DE CHEGADA:</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>ASSINATURA DO BENEFICIÁRIO:</p></td><td><p>DATA:</p></td></tr><tr><td><p>RECEBIDO NO CRF POR:</p></td><td><p>DATA:</p></td></tr></table>
+| RELATÓRIO DE VIAGEM |  |
+| --- | --- |
+| IDENTIFICAÇÃO DO BENEFICIÁRIO |  |
+| NOME: |  |
+| CARGO/FUNÇÃO: | CPF Nº: |
+| ENDEREÇO: |  |
+| CIDADE: | ESTADO: |
+| CEP: | FONE: |
+| INFORMAÇÕES SOBRE O DESLOCAMENTO |  |
+| PERÍODO DE DESLOCAMENTO: |  |
+| Nº DE DIÁRIAS: | VALOR RECEBIDO: |
+| RELATÓRIO DAS ATIVIDADES DESENVOLVIDAS E/OU IDENTIFICAÇÃO DO EVENTO: |  |
+| INFORMAÇÕES SOBRE O TRANSPORTE |  |
+| DESLOCAMENTO INICIAL |  |
+| EMPRESA: | VOO: |
+| ORIGEM: | DESTINO: |
+| DATA E HORA DE SAÍDA: | DATA E HORA DE CHEGADA: |
+| DESLOCAMENTO DE RETORNO |  |
+| EMPRESA: | VOO: |
+| ORIGEM: | DESTINO: |
+| DATA E HORA DE SAÍDA: | DATA E HORA DE CHEGADA: |
+| ASSINATURA DO BENEFICIÁRIO: | DATA: |
+| RECEBIDO NO CRF POR: | DATA: |
 
 Tania Maria Lemos Mouço

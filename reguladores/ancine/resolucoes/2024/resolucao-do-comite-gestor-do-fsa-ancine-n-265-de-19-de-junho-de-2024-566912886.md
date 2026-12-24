@@ -79,7 +79,12 @@ c) Prioridade 3 - Projetos de Modernização e Reforma: Projetos que visam atual
 
 VIII- Custo financeiro e prazo de amortização:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MODALIDADE</p></td>      <td rowspan="1" colspan="1"><p>TAXA</p></td>      <td rowspan="1" colspan="1"><p>PRAZO TOTAL</p></td>      <td rowspan="1" colspan="1"><p>PRAZO DE CARÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I. Infraestrutura: projetos realizados nas regiões Norte ou Nordeste, bem como projetos de construção de salas em cidades sem cinemas.</p></td>      <td rowspan="1" colspan="1"><p>TR + 0,5% a.a.</p></td>      <td rowspan="1" colspan="1"><p>Até 12 ANOS</p></td>      <td rowspan="1" colspan="1"><p>Até 4 ANOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I. Infraestrutura: demais projetos.</p></td>      <td rowspan="1" colspan="1"><p>TR + 2,0% a.a.</p></td>      <td rowspan="1" colspan="1"><p>Até 12 ANOS</p></td>      <td rowspan="1" colspan="1"><p>Até 4 ANOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II. Inovação e Acessibilidade.</p></td>      <td rowspan="1" colspan="1"><p>TR + 0,5% a.a.</p></td>      <td rowspan="1" colspan="1"><p>Até 8 ANOS</p></td>      <td rowspan="1" colspan="1"><p>Até 2 ANOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III. Conteúdo e Comercialização.</p></td>      <td rowspan="1" colspan="1"><p>TR + 2,0% a.a.</p></td>      <td rowspan="1" colspan="1"><p>Até 8 ANOS</p></td>      <td rowspan="1" colspan="1"><p>Até 2 ANOS</p></td>     </tr>    </tbody>   </table>
+| MODALIDADE | TAXA | PRAZO TOTAL | PRAZO DE CARÊNCIA |
+| --- | --- | --- | --- |
+| I. Infraestrutura: projetos realizados nas regiões Norte ou Nordeste, bem como projetos de construção de salas em cidades sem cinemas. | TR + 0,5% a.a. | Até 12 ANOS | Até 4 ANOS |
+| I. Infraestrutura: demais projetos. | TR + 2,0% a.a. | Até 12 ANOS | Até 4 ANOS |
+| II. Inovação e Acessibilidade. | TR + 0,5% a.a. | Até 8 ANOS | Até 2 ANOS |
+| III. Conteúdo e Comercialização. | TR + 2,0% a.a. | Até 8 ANOS | Até 2 ANOS |
 
 a) na definição dos prazos de carência e de amortização serão observadas pela ANCINE e pelos Agentes Financeiros as características do projeto, especialmente no que se refere ao seu prazo de execução;
 

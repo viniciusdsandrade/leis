@@ -29,7 +29,10 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Cândido Detoni Gazzoni</p></td>      <td rowspan="1" colspan="1"><p>7,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Christian Jean Abes</p></td>      <td rowspan="1" colspan="1"><p>7,95</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Cândido Detoni Gazzoni | 7,98 |
+| 2º | Christian Jean Abes | 7,95 |
 
 Lista de pessoas candidatas trans:
 

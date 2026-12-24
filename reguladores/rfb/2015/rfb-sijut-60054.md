@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60054/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60054/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60054"
-sha256_texto: "56e41f7a9ecaa7f9a097a9a1f751f2d03c4a558f98b0c73a0779351e96126212"
+sha256_texto: "196f08408b1130315fa3832fdbfe650e3916db2b3e65ea4fa3410e7786908d0b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 1, de 8 de janeiro de 2015
@@ -25,6 +25,12 @@ O Chefe do Serviço de Controle e Acompanhamento Tributário da Delegacia da Rec
 
 **Art. 1º.** Declarar INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ, abaixo descrita:
 
-<table>  	<col>  	<tr>  		<td>  			<p>Empresa:  			CONSTRUTORA COJANCO LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			52.753.233/0001-69</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo:  			13896-720.019/2015-75</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Efeito  			da inaptidão a partir de: 18/11/2014</p>  		</td>  	</tr>  </table>
+Empresa: CONSTRUTORA COJANCO LTDA
+
+CNPJ: 52.753.233/0001-69
+
+Processo: 13896-720.019/2015-75
+
+Efeito da inaptidão a partir de: 18/11/2014
 
 GUILHERME BASTOS GOLDSTEIN

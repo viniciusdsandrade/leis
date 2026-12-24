@@ -25,9 +25,15 @@ CONSIDERANDO o decidido na 15ª Reunião Plenária, do XVII Plenário do Conselh
 
 CONSELHO REGIONAL DE PSICOLOGIA - 17ª REGIÃO
 
-<table><tr></tr><tr><td><p>Receitas Correntes</p></td><td><p>R$ 2.518.195,53</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>TOTAL DA RECEITA</p></td><td><p>R$ 2.218.195,53</p></td></tr></table>
+| Receitas Correntes | R$ 2.518.195,53 |
+| --- | --- |
+| Receitas de Capital | R$ 0,00 |
+| TOTAL DA RECEITA | R$ 2.218.195,53 |
 
-<table><tr></tr><tr><td><p>Despesas Correntes</p></td><td><p>R$ 1.482.433,47</p></td></tr><tr><td><p>Despesas de Capitais</p></td><td><p>R$ 1.035.762,06</p></td></tr><tr><td><p>TOTAL DA DESPESA</p></td><td><p>R$ 2.518.195,53</p></td></tr></table>
+| Despesas Correntes | R$ 1.482.433,47 |
+| --- | --- |
+| Despesas de Capitais | R$ 1.035.762,06 |
+| TOTAL DA DESPESA | R$ 2.518.195,53 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

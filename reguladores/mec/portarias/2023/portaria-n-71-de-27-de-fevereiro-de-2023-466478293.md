@@ -23,6 +23,8 @@ Homologar o Resultado Final do Processo Seletivo Simplificado de Contratação d
 
 ## ANEXO I — Área: LETRAS-PORTUGUÊS - 40horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota da Prova de Títulos</p></td>      <td rowspan="1" colspan="1"><p>Nota da Prova de Desempenho Didático</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>008LET2023</p></td>      <td rowspan="1" colspan="1"><p>LAURIANY GIESY BABILON DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>25,50</p></td>      <td rowspan="1" colspan="1"><p>60,33</p></td>      <td rowspan="1" colspan="1"><p>46,40</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| N° de Inscrição | Nome do Candidato | Nota da Prova de Títulos | Nota da Prova de Desempenho Didático | Nota Final | Classificação |
+| --- | --- | --- | --- | --- | --- |
+| 008LET2023 | LAURIANY GIESY BABILON DE SOUZA | 25,50 | 60,33 | 46,40 | 1º |
 
 MAIRA MACIEL MATTOS DE OLIVEIRA

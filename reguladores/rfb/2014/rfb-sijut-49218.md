@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49218/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49218/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49218"
-sha256_texto: "2671082de963f40f72f6089ce341cef384bbde0bb53d9f8d32ec0639867bebab"
+sha256_texto: "35f3e43727358f288011f928c9e191e89e5f755042f503f4b1627a9e5e625810"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 7, de 15 de janeiro de 2014
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso das atribuiçõ
 
 **Artigo 1º.** Baixadas as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, por inexistência de fato conforme disposto no artigo 27, inciso II, da IN RFB nº 1.183/2011 e de acordo com o apurado nos respectivos processos administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>DOZE COMERCIAL IMPORTADORA E    EXPORTADORA LTDA ME </p>    </td>    <td>    <p>05.303.364/0001-64 </p>    </td>    <td>    <p>10980.724912/2013-61 </p>    </td>   </tr>   <tr>    <td>    <p>JOÃO CARLOS MOREIRA DO    ROSÁRIO ME </p>    </td>    <td>    <p>09.116.842/0001-88 </p>    </td>    <td>    <p>10907.720586/2011-33 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| DOZE COMERCIAL IMPORTADORA E EXPORTADORA LTDA ME | 05.303.364/0001-64 | 10980.724912/2013-61 |
+| JOÃO CARLOS MOREIRA DO ROSÁRIO ME | 09.116.842/0001-88 | 10907.720586/2011-33 |
 
 ARTHUR CEZAR ROCHA CAZELLA

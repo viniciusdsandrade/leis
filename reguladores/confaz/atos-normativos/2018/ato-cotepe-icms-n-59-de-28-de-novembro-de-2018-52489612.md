@@ -27,7 +27,13 @@ CONSIDERANDO a regularização da situação fiscal junto ao Estado do Rio de Ja
 
 **Art.1º** Fica incluída no Anexo Único do Ato COTEPE/ICMS 46/15, de 3 de dezembro de 2015, no campo referente ao Estado do Rio de Janeiro, a empresa abaixo indicada:
 
-<table><tr></tr><tr><td><p><strong>Rio de Janeiro</strong></p></td></tr><tr><td><p><strong>Projeto Candidato</strong></p></td><td><p><strong>Fornecedor</strong></p></td><td><p><strong>Cidade/ Estado</strong></p></td><td><p><strong>Valor do Contrato</strong></p></td><td><p><strong>Valor do Contrato</strong></p><p>(1EUR = 2,98543 BRL)</p></td></tr><tr><td></td><td></td><td><p>Engie Axima do Brasil Instalacão de Ar Cond e Refrigeracao Ltda</p><p>CNPJ: 17.394.332/0001-09</p></td><td></td><td></td><td></td></tr><tr><td><p>AT-1</p></td><td><p>Unidade de Ar Condicionado</p></td><td><p>IE: 79.947.555</p><p>Endereço: Rua Bento Lisboa, Nº 19 - Catete - CEP: 22.221-010</p></td><td><p>Rio de Janeiro - RJ</p></td><td><p>1.808.784,66 €</p></td><td><p>R$ 5.400.000,00</p></td></tr><tr><td></td><td><p>Sistema de</p></td><td><p>Engie Axima do Brasil Instalacão de Ar Cond e Refrigeracao Ltda</p></td><td></td><td></td><td></td></tr><tr><td><p>LF-3</p></td><td><p>Resfriamento de Estoque de Mantimentos</p></td><td><p>CNPJ: 17.394.332/0001-09</p><p>IE: 79.947.555</p><p>Endereço: Rua Bento Lisboa, Nº 19 - Catete - CEP: 22.221-010</p></td><td><p>Rio de Janeiro - RJ</p></td><td><p>382.329,51 €</p></td><td><p>R$ 1.141.418,00</p></td></tr></table>
+| **Rio de Janeiro** |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| **Projeto Candidato** | **Fornecedor** | **Cidade/ Estado** | **Valor do Contrato** | **Valor do Contrato**<br>(1EUR = 2,98543 BRL) |  |
+|  |  | Engie Axima do Brasil Instalacão de Ar Cond e Refrigeracao Ltda<br>CNPJ: 17.394.332/0001-09 |  |  |  |
+| AT-1 | Unidade de Ar Condicionado | IE: 79.947.555<br>Endereço: Rua Bento Lisboa, Nº 19 - Catete - CEP: 22.221-010 | Rio de Janeiro - RJ | 1.808.784,66 € | R$ 5.400.000,00 |
+|  | Sistema de | Engie Axima do Brasil Instalacão de Ar Cond e Refrigeracao Ltda |  |  |  |
+| LF-3 | Resfriamento de Estoque de Mantimentos | CNPJ: 17.394.332/0001-09<br>IE: 79.947.555<br>Endereço: Rua Bento Lisboa, Nº 19 - Catete - CEP: 22.221-010 | Rio de Janeiro - RJ | 382.329,51 € | R$ 1.141.418,00 |
 
 **Art.2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

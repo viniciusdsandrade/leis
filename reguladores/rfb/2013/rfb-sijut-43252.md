@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43252/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43252/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43252"
-sha256_texto: "eaa3b15a6c04f37d57facd22fa15630d8f215ba9ff447d4820ed257ace6deab1"
+sha256_texto: "202f22088b33b0f48ca5fe7721ce21b69ee58612abd83efcc445ab1fce4899f2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 146, de 17 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro nos artigos 27, IV, 31 e 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa: </p>    </td>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>Processo: </p>    </td>   </tr>   <tr>    <td>    <p>VZ SANTO COMÉRCIO DE GÊNEROS ALIMENTÍCIOS LTDA. </p>    </td>    <td>    <p>05.668.417/0001-40 </p>    </td>    <td>    <p>19515.721201/2013-03 </p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| VZ SANTO COMÉRCIO DE GÊNEROS ALIMENTÍCIOS LTDA. | 05.668.417/0001-40 | 19515.721201/2013-03 |
 
 **Art. 2º** A presente baixa de ofício baseia-se em informação do órgão de registro competente - Junta Comercial do Estado de São Paulo, no qual o registro foi cancelado, em face de distrato social datado de 01/02/2010, protocolizado sob o nº 29.684/10-9.
 

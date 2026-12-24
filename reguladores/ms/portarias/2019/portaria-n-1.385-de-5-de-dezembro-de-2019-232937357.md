@@ -35,7 +35,11 @@ RIM: 24.08
 
 ACRE
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 10 AC 01</p></td></tr><tr><td><p>II - membro: Jarinne Camilo Landim Nasserala, nefrologista, CRM 1212;</p></td></tr><tr><td><p>III - membro: Alessandro Corrêa Prudente dos Santos, urologista, CRM 1648.</p></td></tr></table>
+Nº do SNT 1 01 10 AC 01
+
+II - membro: Jarinne Camilo Landim Nasserala, nefrologista, CRM 1212;
+
+III - membro: Alessandro Corrêa Prudente dos Santos, urologista, CRM 1648.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

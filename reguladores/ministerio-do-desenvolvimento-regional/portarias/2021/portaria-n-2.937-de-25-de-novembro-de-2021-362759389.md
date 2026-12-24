@@ -23,7 +23,16 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL DO MINISTÉRIO DO DESENVOLVI
 
 **Art. 2º** O Grupo de Trabalho será composto pelos seguintes representantes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Loiane Ferreira de Souza</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Proteção e Defesa Civil</p></td>      <td rowspan="1" colspan="1"><p>Presidente titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucas Mikosz</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Proteção e Defesa Civil</p></td>      <td rowspan="1" colspan="1"><p>Suplente do presidente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinthia Soares de Araújo Gonçalves Oliveira</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Proteção e Defesa Civil</p></td>      <td rowspan="1" colspan="1"><p>Membro titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Talime Teleska Waldow dos Santos</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Proteção e Defesa Civil</p></td>      <td rowspan="1" colspan="1"><p>Membro titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodrigo Werner da Silva Ferreira</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Executiva de Defesa Civil - Rio de Janeiro/RJ</p></td>      <td rowspan="1" colspan="1"><p>Membro titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniela da Cunha Lopes</p></td>      <td rowspan="1" colspan="1"><p>Consultora em Gestão de Riscos e Desastres</p></td>      <td rowspan="1" colspan="1"><p>Membro titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniel Silva da Silva</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria Estadual de Proteção e Defesa Civil/RS</p></td>      <td rowspan="1" colspan="1"><p>Membro titular</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>George Luiz Pereira Santos</p></td>      <td rowspan="1" colspan="1"><p>Corpo de Bombeiros do estado do Acre</p></td>      <td rowspan="1" colspan="1"><p>Membro titular</p></td>     </tr>    </tbody>   </table>
+| Nome | Órgão | Situação |
+| --- | --- | --- |
+| Loiane Ferreira de Souza | Secretaria Nacional de Proteção e Defesa Civil | Presidente titular |
+| Lucas Mikosz | Secretaria Nacional de Proteção e Defesa Civil | Suplente do presidente |
+| Cinthia Soares de Araújo Gonçalves Oliveira | Secretaria Nacional de Proteção e Defesa Civil | Membro titular |
+| Talime Teleska Waldow dos Santos | Secretaria Nacional de Proteção e Defesa Civil | Membro titular |
+| Rodrigo Werner da Silva Ferreira | Secretaria Executiva de Defesa Civil - Rio de Janeiro/RJ | Membro titular |
+| Daniela da Cunha Lopes | Consultora em Gestão de Riscos e Desastres | Membro titular |
+| Daniel Silva da Silva | Coordenadoria Estadual de Proteção e Defesa Civil/RS | Membro titular |
+| George Luiz Pereira Santos | Corpo de Bombeiros do estado do Acre | Membro titular |
 
 **Art. 3º** Estabelecer o prazo de 180 (cento e oitenta) dias para a conclusão dos trabalhos.
 

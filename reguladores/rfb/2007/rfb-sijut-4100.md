@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4100/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4100/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4100"
-sha256_texto: "ca588cd7ca808e4acdaeffa971a54f7138b6f7c3c1f65c73ceb76b3a025c24ff"
+sha256_texto: "bb604e20487dbe2125419bb261f108d4d7a307b24ee8f9f5b18da11a2f3b8eed"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 23, de 8 de agosto de 2007
@@ -31,6 +31,12 @@ Julho/2007
 
 Código Moeda Cotação Compra R$ Cotação Venda R$ 220 Dólar dos Estados Unidos 1,87680 1,87760 978 Euro 2,56765 2,56950 425 Franco Suíço 1,56023 1,56128 470 Iene Japonês 0,015786 0,015799 540 Libra Esterlina 3,81629 3,81885
 
-<table>   <tr>    <td>    <p>Código</p>    </td>    <td>    <p>Moeda</p>    </td>    <td>    <p>Cotação Compra R$</p>    </td>    <td>    <p>Cotação Venda R$</p>    </td>   </tr>   <tr>    <td>    <p>220</p>    </td>    <td>    <p>Dólar dos Estados Unidos</p>    </td>    <td>    <p>1,87680</p>    </td>    <td>    <p>1,87760</p>    </td>   </tr>   <tr>    <td>    <p>978</p>    </td>    <td>    <p>Euro</p>    </td>    <td>    <p>2,56765</p>    </td>    <td>    <p>2,56950</p>    </td>   </tr>   <tr>    <td>    <p>425</p>    </td>    <td>    <p>Franco Suíço</p>    </td>    <td>    <p>1,56023</p>    </td>    <td>    <p>1,56128</p>    </td>   </tr>   <tr>    <td>    <p>470</p>    </td>    <td>    <p>Iene Japonês</p>    </td>    <td>    <p>0,015786</p>    </td>    <td>    <p>0,015799</p>    </td>   </tr>   <tr>    <td>    <p>540</p>    </td>    <td>    <p>Libra Esterlina</p>    </td>    <td>    <p>3,81629</p>    </td>    <td>    <p>3,81885</p>    </td>   </tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 1,87680 | 1,87760 |
+| 978 | Euro | 2,56765 | 2,56950 |
+| 425 | Franco Suíço | 1,56023 | 1,56128 |
+| 470 | Iene Japonês | 0,015786 | 0,015799 |
+| 540 | Libra Esterlina | 3,81629 | 3,81885 |
 
 ADALTO LACERDA DA SILVA

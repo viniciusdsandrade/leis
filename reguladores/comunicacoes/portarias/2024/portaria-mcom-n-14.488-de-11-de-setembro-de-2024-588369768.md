@@ -31,8 +31,20 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° Lugar</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO MIRANTE LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>FISTEL 50416256708</p><p>CANAL 226</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>FISTEL 08008001500</p><p>CANAL 232</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>AURORA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>H.M.M CASTRO &amp; CIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° Lugar</p><p>(empate)</p></td>      <td rowspan="1" colspan="1"><p>SISTEMA DE TELEVISÃO RIO URU LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desistente</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CURIMÃ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>DESISTENTE</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° Lugar | RÁDIO MIRANTE LTDA. | HABILITADA |
+| 2° Lugar<br>(empate) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>FISTEL 50416256708<br>CANAL 226 | HABILITADA |
+| 2° Lugar<br>(empate) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>FISTEL 08008001500<br>CANAL 232 | HABILITADA |
+| 4° Lugar<br>(empate) | AURORA FM LTDA. | HABILITADA |
+| 4° Lugar<br>(empate) | H.M.M CASTRO &amp; CIA LTDA. | HABILITADA |
+| 4° Lugar<br>(empate) | SISTEMA DE TELEVISÃO RIO URU LTDA. | HABILITADA |
+| Desistente | RÁDIO CURIMÃ LTDA. | DESISTENTE |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 158/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.013496/2020-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 158/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.013496/2020-11 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO E TV DIFUSORA DO MARANHÃO LTDA. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

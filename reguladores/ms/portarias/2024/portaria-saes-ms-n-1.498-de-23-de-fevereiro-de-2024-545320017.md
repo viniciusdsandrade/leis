@@ -39,4 +39,6 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>WM PATOLOGIA DIAGNOSTICA/ ARAGUAÍNA/TO</p></td>      <td rowspan="1" colspan="1"><p>0768855</p></td>      <td rowspan="1" colspan="1"><p>37.859.895/0001-24</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO DE EXAME CITOPATOLÓGICO DO COLO DO ÚTERO - TIPO I.</p></td>      <td rowspan="1" colspan="1"><p>32.02</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| WM PATOLOGIA DIAGNOSTICA/ ARAGUAÍNA/TO | 0768855 | 37.859.895/0001-24 | LABORATÓRIO DE EXAME CITOPATOLÓGICO DO COLO DO ÚTERO - TIPO I. | 32.02 |

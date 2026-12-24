@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61734/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61734/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61734"
-sha256_texto: "29513dc74d8dffdd7e4c7f7b934168ab093a3bc27bf514619bf74e2268e22b63"
+sha256_texto: "c342f46c05b8a7b4620f4579e322db86df4931d5083de2aff9abaae093d47b43"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 4, de 3 de março de 2015
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE/RS, no uso das atr
 
 **Art. 1º** INCLUIR no Registro de Ajudantes de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>008.045.310-48</p>  		</td>  		<td>  			<p>JEISON  			BENEDET HERMEL</p>  		</td>  		<td>  			<p>10521.720036/2015-72</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>015.574.450-01</p>  		</td>  		<td>  			<p>RENATA  			CASSURIAGA GARCIA</p>  		</td>  		<td>  			<p>10521.720039/2015-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>014.587.780-96</p>  		</td>  		<td>  			<p>PIETRO  			FRAQUELLI LINDERMANN</p>  		</td>  		<td>  			<p>10521.720040/2015-31</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 008.045.310-48 | JEISON BENEDET HERMEL | 10521.720036/2015-72 |
+| 015.574.450-01 | RENATA CASSURIAGA GARCIA | 10521.720039/2015-14 |
+| 014.587.780-96 | PIETRO FRAQUELLI LINDERMANN | 10521.720040/2015-31 |
 
 **Art. 2º** Os Ajudantes de Despachantes Aduaneiros deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachantes Aduaneiros, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 27, de 17 de setembro de 2013.
 

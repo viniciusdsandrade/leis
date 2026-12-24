@@ -59,4 +59,30 @@ FRANCISCO LESSA RIBEIRO JÚNIOR
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>ANEXO ÚNICO</p></td></tr><tr><td><p>Equipe de Contencioso Administrativo (ECOA)</p></td></tr><tr><td><p>Delegado Dirigente</p></td><td><p>Delegado da Receita Federal do Brasil em Salvador/BA</p></td></tr><tr><td><p>Supervisor de Equipe</p><p>Supervisor de Equipe Substituto</p></td><td><p>Ricardo José Dantas de Santana</p><p>José Ivan Brito Dantas</p></td></tr><tr><td><p>Gerir e executar as atividades do contencioso fiscal decorrentes de lançamento de ofício ou eletrônico, nos termos do inciso IV, V e VIII do art. 284, do Regimento Interno da Secretaria da Receita Federal do Brasil (RFB), aprovado pela Portaria MF nº 430, de 09 de outubro de 2017, publicada no Diário Oficial da União (DOU) de 11 de outubro de 2017; gerir e</p></td></tr><tr><td><p>executar os procedimentos de controle dos processos de representação fiscal para fins penais, nos termos do inciso I, do art. 284, do Regimento Interno da Secretaria da Receita Federal do Brasil (RFB), aprovado pela Portaria MF nº 430, de 09 de outubro de 2017, publicada no Diário Oficial da União (DOU) de 11 de outubro de 2017.</p></td></tr><tr><td><p>COMPONENTES DA EQUIPE</p></td></tr><tr><td><p>Nome</p></td><td><p>Cargo e Lotação</p></td><td><p>Regime de Dedicação</p></td></tr><tr><td><p>Anádia Santos Arimatéa</p></td><td><p>Analista Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Antonio de Araujo Chaves Neto</p></td><td><p>Analista Tributário - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Ataa Damuedo Doria Prata</p></td><td><p>Analista Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Carlos Alberto de Andrade Rocha</p></td><td><p>Analista Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Carlos Gomes dos Santos</p></td><td><p>Analista Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Daniela Ribeiro de Andrade</p></td><td><p>Analista Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Ernany Barbosa Pamplona</p></td><td><p>Analista Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Flavia Auto de Souza Leao</p></td><td><p>Analista Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Giuliano Bruno Neves de Lima</p></td><td><p>Analista Tributário - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Gustavo Moreira Pujals Wisnheski</p></td><td><p>Analista Tributário - DRF/LFS</p></td><td><p>Integral</p></td></tr><tr><td><p>Jose Cesar Bittencourt Andrade</p></td><td><p>Analista Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Jose Ivan Brito Dantas</p></td><td><p>Analista Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Leonardo Caldas Nunes Pereira</p></td><td><p>Analista Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Luciane Santos Nogueira Guimaraes</p></td><td><p>Analista Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Marcus Augusto Chagas Sampaio</p></td><td><p>Analista Tributário - DRF/LFS</p></td><td><p>Integral</p></td></tr><tr><td><p>Maria Bernadete Anjos Guimaraes Silva</p></td><td><p>Técnico do Seguro Social - DRF/LFS</p></td><td><p>Integral</p></td></tr><tr><td><p>Polyana Oliveira Ferreira</p></td><td><p>Analista Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Suzana Patricia Bezerra Rocha</p></td><td><p>Analista Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr></table>
+| ANEXO ÚNICO |  |  |
+| --- | --- | --- |
+| Equipe de Contencioso Administrativo (ECOA) |  |  |
+| Delegado Dirigente | Delegado da Receita Federal do Brasil em Salvador/BA |  |
+| Supervisor de Equipe<br>Supervisor de Equipe Substituto | Ricardo José Dantas de Santana<br>José Ivan Brito Dantas |  |
+| Gerir e executar as atividades do contencioso fiscal decorrentes de lançamento de ofício ou eletrônico, nos termos do inciso IV, V e VIII do art. 284, do Regimento Interno da Secretaria da Receita Federal do Brasil (RFB), aprovado pela Portaria MF nº 430, de 09 de outubro de 2017, publicada no Diário Oficial da União (DOU) de 11 de outubro de 2017; gerir e |  |  |
+| executar os procedimentos de controle dos processos de representação fiscal para fins penais, nos termos do inciso I, do art. 284, do Regimento Interno da Secretaria da Receita Federal do Brasil (RFB), aprovado pela Portaria MF nº 430, de 09 de outubro de 2017, publicada no Diário Oficial da União (DOU) de 11 de outubro de 2017. |  |  |
+| COMPONENTES DA EQUIPE |  |  |
+| Nome | Cargo e Lotação | Regime de Dedicação |
+| Anádia Santos Arimatéa | Analista Tributário - DRF/AJU | Integral |
+| Antonio de Araujo Chaves Neto | Analista Tributário - DRF/VCA | Integral |
+| Ataa Damuedo Doria Prata | Analista Tributário - DRF/AJU | Integral |
+| Carlos Alberto de Andrade Rocha | Analista Tributário - DRF/SDR | Integral |
+| Carlos Gomes dos Santos | Analista Tributário - DRF/SDR | Integral |
+| Daniela Ribeiro de Andrade | Analista Tributário - DRF/SDR | Integral |
+| Ernany Barbosa Pamplona | Analista Tributário - DRF/FSA | Integral |
+| Flavia Auto de Souza Leao | Analista Tributário - DRF/AJU | Integral |
+| Giuliano Bruno Neves de Lima | Analista Tributário - DRF/ITA | Integral |
+| Gustavo Moreira Pujals Wisnheski | Analista Tributário - DRF/LFS | Integral |
+| Jose Cesar Bittencourt Andrade | Analista Tributário - DRF/SDR | Integral |
+| Jose Ivan Brito Dantas | Analista Tributário - DRF/SDR | Integral |
+| Leonardo Caldas Nunes Pereira | Analista Tributário - DRF/FSA | Integral |
+| Luciane Santos Nogueira Guimaraes | Analista Tributário - DRF/SDR | Integral |
+| Marcus Augusto Chagas Sampaio | Analista Tributário - DRF/LFS | Integral |
+| Maria Bernadete Anjos Guimaraes Silva | Técnico do Seguro Social - DRF/LFS | Integral |
+| Polyana Oliveira Ferreira | Analista Tributário - DRF/FSA | Integral |
+| Suzana Patricia Bezerra Rocha | Analista Tributário - DRF/SDR | Integral |

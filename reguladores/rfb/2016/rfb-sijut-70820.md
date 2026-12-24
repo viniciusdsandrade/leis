@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70820/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70820/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70820"
-sha256_texto: "5b591cfe50ed7123beeb7fdede96639c36f0ea6848161f3d2a3dc07fb157fadf"
+sha256_texto: "4617d4f42c2bd284bf2fce79ef97d7f61894ab4dade3e173d1c55723e4e6499c"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/ITJ nº 1, de 6 de janeiro de 2016
@@ -27,7 +27,10 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE ITAJAÍ/
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CLEITON  			DA SILVA MARASCHI</p>  		</td>  		<td>  			<p>055.206.399-14</p>  		</td>  		<td>  			<p>10909.722665/2015-92</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DAVISON  			RITA</p>  		</td>  		<td>  			<p>041.187.489-67</p>  		</td>  		<td>  			<p>10909.722591/2015-94</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo nº |
+| --- | --- | --- |
+| CLEITON DA SILVA MARASCHI | 055.206.399-14 | 10909.722665/2015-92 |
+| DAVISON RITA | 041.187.489-67 | 10909.722591/2015-94 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados, também deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

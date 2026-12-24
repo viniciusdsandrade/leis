@@ -31,7 +31,11 @@ P R O T O C O L O
 
 TRANSPORTADORES AUTORIZADOS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>UF</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>23.265.559/0002-20</p> </td> <td> <p>005466260.00-22</p> </td> <td> <p>GISELE DE LOURDES DE ARRUDA LTDA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>65.785.567/0001-66</p> </td> <td> <p>54757600003</p> </td> <td> <p>CONEXAO AGRO PARTICIPACOES E ADMINISTRACAO LTDA</p> </td> <td> <p>MG</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>41.322.469/0001-24</p> </td> <td> <p>179.014.547.116</p> </td> <td> <p>TRANSPORTES E SERVICOS PERIM LTDA</p> </td> <td> <p>SP</p> </td> </tr></tbody></table>
+| ITEM | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL | UF |
+| --- | --- | --- | --- | --- |
+| 3 | 23.265.559/0002-20 | 005466260.00-22 | GISELE DE LOURDES DE ARRUDA LTDA | MG |
+| 4 | 65.785.567/0001-66 | 54757600003 | CONEXAO AGRO PARTICIPACOES E ADMINISTRACAO LTDA | MG |
+| 5 | 41.322.469/0001-24 | 179.014.547.116 | TRANSPORTES E SERVICOS PERIM LTDA | SP |
 
 ”.
 

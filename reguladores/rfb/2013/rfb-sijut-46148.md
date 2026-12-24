@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46148/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46148/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46148"
-sha256_texto: "ce0dc318e30661259a858a5753ca26ed7722f3d30a372376a3a3680fd90db78b"
+sha256_texto: "bb7732555870ffb65683701c8c41a6fb4672af5a942fe1cec5aa3c9f6d5a6d34"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 404, de 17 de setembro de 2013
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II e XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - II - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, e XI - suspensão de suas atividades relativas a seu objeto social ou não auferimento de receita bruta por nove meses consecutivos, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DT. EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>59.290.239/0001-96 </p>    </td>    <td>    <p>BRASINCA S/A ADMINISTRAÇÃO E    SERVIÇOS </p>    </td>    <td>    <p>16152.000140/2007-69 </p>    </td>    <td>    <p>01/05/2010 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 59.290.239/0001-96 | BRASINCA S/A ADMINISTRAÇÃO E SERVIÇOS | 16152.000140/2007-69 | 01/05/2010 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

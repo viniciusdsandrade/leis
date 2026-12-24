@@ -23,11 +23,28 @@ O PRESIDENTE DO CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA 19ª REGIÃO - CREF19/AL
 
 **Art. 2º** - As receitas foram previstas observando o seguinte desdobramento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>RECEITA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.099.447,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>RECEITA - CONSELHO REGIONAL DE EDUCAÇÃO</p><p>FÍSICA DA 19ª REGIÃO - CREF19/AL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.716.606,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.04</p></td>      <td rowspan="1" colspan="1"><p>EXPLORAÇÃO DE SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.05</p></td>      <td rowspan="1" colspan="1"><p>FINANCEIRAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 282.040,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.06</p></td>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>R$ 30.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.07</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>R$ 65.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.08</p></td>      <td rowspan="1" colspan="1"><p>INDENIZAÇÕES E RESTITUIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.02</p></td>      <td rowspan="1" colspan="1"><p>RECEITA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.013.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.02.05</p></td>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.013.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DAS DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.112.447,34</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>6.2.1.1.01</td><td>RECEITA CORRENTE</td><td>R$ 2.099.447,34</td></tr>
+<tr><td>6.2.1.1.01.01</td><td>RECEITA - CONSELHO REGIONAL DE EDUCAÇÃO<br>FÍSICA DA 19ª REGIÃO - CREF19/AL</td><td>R$ 1.716.606,52</td></tr>
+<tr><td>6.2.1.1.01.04</td><td>EXPLORAÇÃO DE SERVIÇOS</td><td>R$ 800,00</td></tr>
+<tr><td>6.2.1.1.01.05</td><td>FINANCEIRAS</td><td>R$ 282.040,82</td></tr>
+<tr><td>6.2.1.1.01.06</td><td>TRANSFERÊNCIA</td><td>R$ 30.000,00</td></tr>
+<tr><td>6.2.1.1.01.07</td><td>OUTRAS RECEITAS CORRENTES</td><td>R$ 65.000,00</td></tr>
+<tr><td>6.2.1.1.01.08</td><td>INDENIZAÇÕES E RESTITUIÇÕES</td><td>R$ 5.000,00</td></tr>
+<tr><td>6.2.1.1.02</td><td>RECEITA DE CAPITAL</td><td>R$ 2.013.000,00</td></tr>
+<tr><td>6.2.1.1.02.05</td><td>TRANSFERÊNCIA DE CAPITAL</td><td>R$ 2.013.000,00</td></tr>
+<tr><td colspan="2">TOTAL DAS DESPESAS</td><td>R$ 4.112.447,34</td></tr>
+</table>
 
 **Art. 3º** - As despesas foram fixadas em observância ao seguinte desdobramento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.099.447,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.013.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DAS DESPESAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.112.447,34</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>6.2.2.1.01.01</td><td>DESPESAS CORRENTE</td><td>R$ 2.099.447,34</td></tr>
+<tr><td>6.2.2.1.01.02</td><td>DESPESAS DE CAPITAL</td><td>R$ 2.013.000,00</td></tr>
+<tr><td colspan="2">TOTAL DAS DESPESAS</td><td>R$ 4.112.447,34</td></tr>
+</table>
 
 **Art. 4º** - Para abertura de créditos adicionais, conforme estabelecido no Título V da Lei Federal 4.230/64 será exigida, obrigatoriamente, a indicação das fontes de recurso, ficando o Presidente autorizado a abrir créditos suplementares até o limite de 50% (cinquenta por cento) do total do orçamento. §1º - Apurando-se superávit financeiro em exercícios anteriores, fica, o Presidente, autorizado a abrir créditos suplementares superiores ao limite estabelecido no caput deste artigo na rubrica 6.2.2.2.01.01.001 - Reserva de Contingências Orçamentárias. §2º - Apurado superávit financeiro em exercícios anteriores, fica o Presidente autorizado a abrir créditos especiais até o limite do somatório deste.
 

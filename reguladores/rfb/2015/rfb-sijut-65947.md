@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65947/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65947/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65947"
-sha256_texto: "08d4231818486ed203a50ecf02aed78a823f62df40eb369e77725cf2131636c7"
+sha256_texto: "2d137f07e65702a90ba2b0297d3904d2faf264fc56e23bbcccb7e5bceff17323"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 73, de 8 de julho de 2015
@@ -37,4 +37,5 @@ ROSIMEIRE APARECIDA DA SILVA CASTILHOS
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>26.237.529/0001-17</p>  		</td>  		<td>  			<p>-</p>  		</td>  		<td>  			<p>-</p>  		</td>  	</tr>  </table>
+| 26.237.529/0001-17 | - | - |
+| --- | --- | --- |

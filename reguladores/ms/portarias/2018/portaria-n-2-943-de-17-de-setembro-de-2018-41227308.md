@@ -63,4 +63,10 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ENTIDADE</p> 			</td> 			<td> 			<p>Nº DA PROPOSTA</p> 			</td> 			<td> 			<p>CÓD. EMENDA</p> 			</td> 			<td> 			<p>VALOR POR PARLAMENTAR (R$)</p> 			</td> 			<td> 			<p>VALOR TOTAL DA PROPOSTA (R$)</p> 			</td> 			<td> 			<p>FUNCIONAL PROGRAMÁTICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>ALCOBACA</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE DE ALCOBACA-BA</p> 			</td> 			<td> 			<p>36000219355201800</p> 			</td> 			<td> 			<p>27410001</p> 			</td> 			<td> 			<p>500.000,00</p> 			</td> 			<td> 			<p>500.000,00</p> 			</td> 			<td> 			<p>10122201545250029</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>NOVA IGUACU DE GOIAS</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE DE NOVA IGUACU DE GOIAS</p> 			</td> 			<td> 			<p>36000219434201800</p> 			</td> 			<td> 			<p>25510004</p> 			</td> 			<td> 			<p>160.000,00</p> 			</td> 			<td> 			<p>160.000,00</p> 			</td> 			<td> 			<p>10122201545250050</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TOTAL</p> 			</td> 			<td> 			<p>2 PROPOSTAS</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>660.000,00</p> 			</td> 			<td> </td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR PARLAMENTAR (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>BA</td><td>ALCOBACA</td><td>FUNDO MUNICIPAL DE SAUDE DE ALCOBACA-BA</td><td>36000219355201800</td><td>27410001</td><td>500.000,00</td><td>500.000,00</td><td>10122201545250029</td></tr>
+<tr><td>GO</td><td>NOVA IGUACU DE GOIAS</td><td>FUNDO MUNICIPAL DE SAUDE DE NOVA IGUACU DE GOIAS</td><td>36000219434201800</td><td>25510004</td><td>160.000,00</td><td>160.000,00</td><td>10122201545250050</td></tr>
+<tr><td colspan="3">TOTAL</td><td>2 PROPOSTAS</td><td></td><td></td><td>660.000,00</td><td></td></tr>
+</table>

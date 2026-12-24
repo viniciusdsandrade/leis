@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70754/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70754/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70754"
-sha256_texto: "43d22aa1264b46cd2113c335d7ea99ae608120ccb398d67cc928a772c3e754ac"
+sha256_texto: "87ed357aa488b9ad132a4a634d5891ac7b44a8aadddc715724c579626481faba"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 37, de 30 de dezembro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das atribuições
 
 **Art. 1º** Declarar NULO o CPF abaixo relacionado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROC.  			ADMINISTRATIVO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>700.582.671-07</p>  		</td>  		<td>  			<p>FLORA  			SOUZA</p>  		</td>  		<td>  			<p>15300.720125/2015-37</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 700.582.671-07 | FLORA SOUZA | 15300.720125/2015-37 |
 
 ELVIS CAIÇARA DA SILVA
 

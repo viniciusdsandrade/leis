@@ -29,7 +29,17 @@ Considerando o Decreto-Lei nº 200, de 25 de fevereiro de 1967, que dispõe sobr
 
 **Art. 1º.** Fica delegada aos gestores dos Departamentos do CRF-SP e, em seus impedimentos legais ou eventuais ausências, aos respectivos substitutos nomeados, a competência para assinatura dos seguintes documentos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Estrutura Organizacional</p></td>      <td rowspan="1" colspan="1"><p>Documentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LICITAÇÕES E CONTRATOS</p></td>      <td rowspan="1" colspan="1"><p>Ofícios de resposta aos interessados, licitantes e fornecedores na fase interna e externa do processo de licitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GESTÃO DE PESSOAS</p></td>      <td rowspan="1" colspan="1"><p>Contratos de Trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATENDIMENTO E REGISTRO</p></td>      <td rowspan="1" colspan="1"><p>Certidões e ofícios em geral. Excetua-se os ofícios encaminhados ao CFF e ao Ministério da Educação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FISCALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Ofícios sobre irregularidades constatadas - art. 10, alínea "c" da Lei nº. 3.820/60 (Vigilâncias Sanitárias, Ministério Público, PROCON-SP, órgãos policiais etc.)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Consulta técnica à vigilância sanitária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ofício resposta ao MP (denúncias e protocolos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ofícios diversos para dirimir dúvidas (ANVISA, CVS, GVS, MAPA, SINFAR-SP e demais Conselhos Profissionais). Excetua-se os encaminhados ao CFF cuja assinatura compete ao Presidente do CRF-SP.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Notificação de Recolhimento de Multa para pessoa jurídica.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ofícios de resposta decorrentes de procedimentos de fiscalização e orientações farmacêuticas</p></td>     </tr>    </tbody>   </table>
+| Estrutura Organizacional | Documentos |
+| --- | --- |
+| LICITAÇÕES E CONTRATOS | Ofícios de resposta aos interessados, licitantes e fornecedores na fase interna e externa do processo de licitação |
+| GESTÃO DE PESSOAS | Contratos de Trabalho |
+| ATENDIMENTO E REGISTRO | Certidões e ofícios em geral. Excetua-se os ofícios encaminhados ao CFF e ao Ministério da Educação. |
+| FISCALIZAÇÃO | Ofícios sobre irregularidades constatadas - art. 10, alínea "c" da Lei nº. 3.820/60 (Vigilâncias Sanitárias, Ministério Público, PROCON-SP, órgãos policiais etc.) |
+|  | Consulta técnica à vigilância sanitária |
+|  | Ofício resposta ao MP (denúncias e protocolos) |
+|  | Ofícios diversos para dirimir dúvidas (ANVISA, CVS, GVS, MAPA, SINFAR-SP e demais Conselhos Profissionais). Excetua-se os encaminhados ao CFF cuja assinatura compete ao Presidente do CRF-SP. |
+|  | Notificação de Recolhimento de Multa para pessoa jurídica. |
+|  | Ofícios de resposta decorrentes de procedimentos de fiscalização e orientações farmacêuticas |
 
 **Parágrafo único.** As assinaturas mencionadas no caput deste artigo poderão ser realizadas por intermédio do sistema Autentique, na modalidade avançada, e seguirão as diretrizes contidas na Lei nº 14.063/2020, regulamentadas pelo Decreto nº 10.543/2020, sem prejuízo de outras normas que venham a substituí-las.
 

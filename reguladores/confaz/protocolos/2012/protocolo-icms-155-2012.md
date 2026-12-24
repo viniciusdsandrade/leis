@@ -33,7 +33,9 @@ P R O T O C O L O
 
 “ANEXO ÚNICO
 
-<table><tr><td>     <p>      CÓDIGO NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      9503.00     </p>    </td>    <td>     <p>      Triciclos, patinetes, carros de pedais e outros    brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros    brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo    animados; quebra-cabeças (“puzzles”) de qualquer tipo             </p><p></p>               </td>   </tr></table>
+| CÓDIGO NCM/SH | DESCRIÇÃO |
+| --- | --- |
+| 9503.00 | Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo |
 
 “
 

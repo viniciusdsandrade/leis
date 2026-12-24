@@ -39,4 +39,6 @@ ALEXANDRE BALDY
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Prefeitura Municipal de Pouso Alegre/MG</p></td><td><p>800.245.0910/2017</p></td><td><p>Obras de Qualificação Viária, Elaboração de Estudos e Projetos e Elaboração de Plano de Mobilidade Urbana</p></td><td><p>Caixa Econômica Federal - CAIXA</p></td><td><p>R$ 30.000.000,00</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de Pouso Alegre/MG | 800.245.0910/2017 | Obras de Qualificação Viária, Elaboração de Estudos e Projetos e Elaboração de Plano de Mobilidade Urbana | Caixa Econômica Federal - CAIXA | R$ 30.000.000,00 |

@@ -165,14 +165,41 @@ ANTÔNIO AUGUSTO BRANDÃO DE ARAS
 
 ## ANEXO I — SOLICITAÇÃO DE REEMBOLSO PREVISTA NO DO § 3º DO ART. 8º
 
-<table><tr></tr><tr><td><p>Dados do Proposto</p></td></tr><tr><td><p>Nome do interessado:</p></td></tr><tr><td><p>Cargo:</p></td><td><p>Função:</p></td><td><p>Lotação:</p></td></tr><tr><td><p>Conta Corrente:</p></td><td><p>Agência:</p></td><td><p>Banco:</p></td><td><p>CPF:</p></td></tr><tr><td><p>Dados da Viagem</p></td></tr><tr><td><p>Origem:</p></td><td><p>Destino:</p></td></tr><tr><td><p>Justificativa da Viagem:</p></td></tr><tr><td><p>Data do Deslocamento:</p></td><td></td></tr><tr><td><p>Dados do veículo</p></td></tr><tr><td><p>Marca:</p></td><td><p>Tipo/Modelo:</p></td><td><p>Placa:</p></td></tr><tr><td><p>Odômetro na Saída:</p></td><td><p>Odômetro na Chegada:</p></td><td><p>Quilômetros Percorridos:</p></td></tr><tr><td><p>Declaração do requerente</p></td></tr><tr><td><p>Declaro serem verdadeiras as informações aqui prestadas.</p></td></tr><tr><td><p>__________________</p><p>Local</p></td><td><p>_____/_____/__________</p><p>Data</p></td><td><p>_______________________</p><p>Assinatura</p></td></tr><tr><td><p>Ordenador</p></td></tr><tr><td><p>Autorizo a indenização na forma e limites estabelecidos da Portaria CNMP/PRESI nº_______________.</p></td></tr><tr><td><p>________________________</p><p>Local</p></td><td><p>_____/_____/__________</p><p>Data</p></td><td><p>_______________________</p><p>Assinatura</p></td></tr></table>
+| Dados do Proposto |  |  |  |
+| --- | --- | --- | --- |
+| Nome do interessado: |  |  |  |
+| Cargo: | Função: | Lotação: |  |
+| Conta Corrente: | Agência: | Banco: | CPF: |
+| Dados da Viagem |  |  |  |
+| Origem: | Destino: |  |  |
+| Justificativa da Viagem: |  |  |  |
+| Data do Deslocamento: |  |  |  |
+| Dados do veículo |  |  |  |
+| Marca: | Tipo/Modelo: | Placa: |  |
+| Odômetro na Saída: | Odômetro na Chegada: | Quilômetros Percorridos: |  |
+| Declaração do requerente |  |  |  |
+| Declaro serem verdadeiras as informações aqui prestadas. |  |  |  |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Local | \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_\_\_\_\_\_<br>Data | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura |  |
+| Ordenador |  |  |  |
+| Autorizo a indenização na forma e limites estabelecidos da Portaria CNMP/PRESI nº\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_. |  |  |  |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Local | \_\_\_\_\_/\_\_\_\_\_/\_\_\_\_\_\_\_\_\_\_<br>Data | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura |  |
 
 ## ANEXO II — TABELA - A
 
-<table><tr></tr><tr><td><p>VALOR DA INDENIZAÇÃO PREVISTA NO ART. 8º, § 3º</p></td></tr><tr><td><p></p></td><td><p>VALOR POR QUILÔMETRO</p></td></tr><tr><td><p>CARGO</p></td><td><p>de 1 até 250 Km</p></td><td><p>de 251 até 500 Km</p></td><td><p>de 501 até 750 Km</p></td><td><p>De 751 até 1.000 Km</p></td></tr><tr><td><p>Todos os cargos</p></td><td><p>R$ 1,07</p></td><td><p>R$ 1,22</p></td><td><p>R$ 1,38</p></td><td><p>R$ 1,53</p></td></tr></table>
+| VALOR DA INDENIZAÇÃO PREVISTA NO ART. 8º, § 3º |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | VALOR POR QUILÔMETRO |  |  |  |
+| CARGO | de 1 até 250 Km | de 251 até 500 Km | de 501 até 750 Km | De 751 até 1.000 Km |
+| Todos os cargos | R$ 1,07 | R$ 1,22 | R$ 1,38 | R$ 1,53 |
 
 TABELA - B
 
 LIMITES PARA INDENIZAÇÃO POR DESPESA COM TRANSPORTE DE MOBILIÁRIO E BAGAGEM, PREVISTA NO ART. 10
 
-<table><tr></tr><tr><td><p>Distância rodoviária entre as cidades de origem e de destino (em Km)</p></td><td><p>Percentual incidente sobre o subsídio do Conselheiro ou do Membro do Ministério Público em exercício no CNMP, conforme o caso.</p></td></tr><tr><td></td><td><p>Conselheiro ou Membro do Ministério Público em exercício no CNMP</p></td><td><p>Com um dependente</p></td><td><p>Com dois ou mais dependentes</p></td></tr><tr><td><p>De 0 a 500</p></td><td><p>8,33%</p></td><td><p>16,67%</p></td><td><p>25,00%</p></td></tr><tr><td><p>Acima de 500 a 1.500</p></td><td><p>16,67%</p></td><td><p>33,33%</p></td><td><p>50,00%</p></td></tr><tr><td><p>Acima de 1.500 a 3.000</p></td><td><p>25,00%</p></td><td><p>50,00%</p></td><td><p>75,00%</p></td></tr><tr><td><p>Acima de 3.000</p></td><td><p>33,33%</p></td><td><p>66,67%</p></td><td><p>100,00%</p></td></tr></table>
+| Distância rodoviária entre as cidades de origem e de destino (em Km) | Percentual incidente sobre o subsídio do Conselheiro ou do Membro do Ministério Público em exercício no CNMP, conforme o caso. |  |  |
+| --- | --- | --- | --- |
+|  | Conselheiro ou Membro do Ministério Público em exercício no CNMP | Com um dependente | Com dois ou mais dependentes |
+| De 0 a 500 | 8,33% | 16,67% | 25,00% |
+| Acima de 500 a 1.500 | 16,67% | 33,33% | 50,00% |
+| Acima de 1.500 a 3.000 | 25,00% | 50,00% | 75,00% |
+| Acima de 3.000 | 33,33% | 66,67% | 100,00% |

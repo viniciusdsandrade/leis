@@ -27,22 +27,38 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VDG Sistemas Informática Ltda</p> </td> <td> <p>10.208.526/0001-15</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0342013, nome: Prosys, versão: 4.3.7.0, código MD-5: 524A0096E8C3F56F7FFE168D597A668D *PROPISTA</p> </td> </tr><tr><td> <p>Cheff Solutions Tecnologia do Brasil Ltda</p> </td> <td> <p>04.442.150/0001-06</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0232013, nome: POCKET CHEFF CAIXA, versão: 1.10, código MD-5: 604a75fe3d2b226a19af5c01b182e081 *Caixa</p> </td> </tr><tr><td> <p>Cheff Solutions Tecnologia do Brasil Ltda</p> </td> <td> <p>04.442.150/0001-06</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0292013, nome: Pocket Cheff Touch, versão: 1.10, código MD-5: b9898f7c3b4f0f565005868e70d303e5 *Touch</p> </td> </tr><tr><td> <p>System One Automação Ltda ME</p> </td> <td> <p>13.669.214/0001-05</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL5342012, nome: Gestão E&amp;C , versão: 1.0.0, código MD-5: C9415CBBBAC12F412D5652C4309A02D9 *SOFC</p> </td> </tr><tr><td> <p> </p> <p>A Suprema Comércio e Indústria Ltda</p> <p> </p> </td> <td> <p>13.006.655/0001-19</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL5582012, nome: SupremaTec – Frente de Loja , versão: 2.0, código MD-5: 72AE2BA25941ECC515083782E0835D11 *FrentedeLoja</p> </td> </tr><tr><td> <p> </p> <p>Lazarim &amp; Travaglia Ltda</p> <p> </p> </td> <td> <p>00.608.804/0001-78</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL0152013, nome: ECF ADICION, versão: 4.03.0, código MD-5: 533E927B55869F4E5916A87D70D91480 *cupom</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VDG Sistemas Informática Ltda | 10.208.526/0001-15 | Laudo de Análise Funcional de PAF-ECF número POL0342013, nome: Prosys, versão: 4.3.7.0, código MD-5: 524A0096E8C3F56F7FFE168D597A668D \*PROPISTA |
+| Cheff Solutions Tecnologia do Brasil Ltda | 04.442.150/0001-06 | Laudo de Análise Funcional de PAF-ECF número POL0232013, nome: POCKET CHEFF CAIXA, versão: 1.10, código MD-5: 604a75fe3d2b226a19af5c01b182e081 \*Caixa |
+| Cheff Solutions Tecnologia do Brasil Ltda | 04.442.150/0001-06 | Laudo de Análise Funcional de PAF-ECF número POL0292013, nome: Pocket Cheff Touch, versão: 1.10, código MD-5: b9898f7c3b4f0f565005868e70d303e5 \*Touch |
+| System One Automação Ltda ME | 13.669.214/0001-05 | Laudo de Análise Funcional de PAF-ECF número POL5342012, nome: Gestão E&amp;C , versão: 1.0.0, código MD-5: C9415CBBBAC12F412D5652C4309A02D9 \*SOFC |
+| A Suprema Comércio e Indústria Ltda | 13.006.655/0001-19 | Laudo de Análise Funcional de PAF-ECF número POL5582012, nome: SupremaTec – Frente de Loja , versão: 2.0, código MD-5: 72AE2BA25941ECC515083782E0835D11 \*FrentedeLoja |
+| Lazarim &amp; Travaglia Ltda | 00.608.804/0001-78 | Laudo de Análise Funcional de PAF-ECF número POL0152013, nome: ECF ADICION, versão: 4.03.0, código MD-5: 533E927B55869F4E5916A87D70D91480 \*cupom |
 
 2\. Universidade Comunitária da Região de Chapecó – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Advantis Comércio e Serviços de Informática Ltda</p> </td> <td> <p>02.611.618/0001-13</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNO1072013, nome: AMS, versão: 3.2, código: MD-5: 55FBDBD4A84CE1B2416906ACC453A332</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Advantis Comércio e Serviços de Informática Ltda | 02.611.618/0001-13 | Laudo de Análise Funcional de PAF-ECF número: UNO1072013, nome: AMS, versão: 3.2, código: MD-5: 55FBDBD4A84CE1B2416906ACC453A332 |
 
 3\. Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>New Choice Informática Ltda</p> </td> <td> <p>02.077.111/0001-21</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FSO0012013, nome: Choice PDV, versão: 3.0.5.0, código: MD-5: D4DC630A9D8E3ED7BF9158E7B2539246</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| New Choice Informática Ltda | 02.077.111/0001-21 | Laudo de Análise Funcional de PAF-ECF número: FSO0012013, nome: Choice PDV, versão: 3.0.5.0, código: MD-5: D4DC630A9D8E3ED7BF9158E7B2539246 |
 
 4\. Universidade Federal do Piauí - UFPI
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Soluções Evandro Informática Ltda</p> </td> <td> <p>05.255.471/0001-64</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UPI001/2013, nome: SEIFISCA, versão: 1.20c, código: MD-5: 0056afbb23ae39053773b1b723644f90</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Soluções Evandro Informática Ltda | 05.255.471/0001-64 | Laudo de Análise Funcional de PAF-ECF número: UPI001/2013, nome: SEIFISCA, versão: 1.20c, código: MD-5: 0056afbb23ae39053773b1b723644f90 |
 
 5\. Faculdade Idez
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Paulo Oliveira Júnior ME</p> </td> <td> <p>74.023.391/0001-04</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: i101332012, nome: PRO-PDV, versão: 1.0, código: MD-5: f393416192b1e3b0b8e41697d8fc17a5 *execut\PRO-PDV</p> </td> </tr><tr><td> <p>Bertosoft Serviços de Informática Ltda</p> </td> <td> <p>01.150.940/0001-20</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: i101412012, nome: AUCOM, versão: 2.1.0.0, código: MD-5: 072b8cf1565a194b1de833054c5ae82d *PAFECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Paulo Oliveira Júnior ME | 74.023.391/0001-04 | Laudo de Análise Funcional de PAF-ECF número: i101332012, nome: PRO-PDV, versão: 1.0, código: MD-5: f393416192b1e3b0b8e41697d8fc17a5 \*execut\PRO-PDV |
+| Bertosoft Serviços de Informática Ltda | 01.150.940/0001-20 | Laudo de Análise Funcional de PAF-ECF número: i101412012, nome: AUCOM, versão: 2.1.0.0, código: MD-5: 072b8cf1565a194b1de833054c5ae82d \*PAFECF |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

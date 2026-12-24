@@ -61,7 +61,14 @@ IV - quarta etapa: final do trigésimo-segundo mês.
 
 **Art. 6º** Para a mensuração dos fatores a que se refere o art. 2º, deve a chefia imediata, por ocasião das avaliações, atribuir a pontuação de um a seis (1 - 6) pontos, conforme tabela de níveis e critérios de avaliação abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Níveis</p></td>      <td rowspan="1" colspan="1"><p>Critérios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>insuficiente - não atingiu o esperado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>fraco - atingiu abaixo do esperado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>regular - atingiu parcialmente o esperado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>bom - atingiu o esperado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>muito bom - superou o esperado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>excelente - excedeu muito ao esperado.</p></td>     </tr>    </tbody>   </table>
+| Níveis | Critérios |
+| --- | --- |
+| 1 | insuficiente - não atingiu o esperado. |
+| 2 | fraco - atingiu abaixo do esperado. |
+| 3 | regular - atingiu parcialmente o esperado. |
+| 4 | bom - atingiu o esperado. |
+| 5 | muito bom - superou o esperado. |
+| 6 | excelente - excedeu muito ao esperado. |
 
 **Parágrafo único.** Eventuais observações ou correções deverão ser anotadas em campo próprio no formulário de avaliação.
 
@@ -205,26 +212,278 @@ ROGÉRIO MARINHO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ANEXO I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO DE ESTÁGIO PROBATÓRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de Avaliação:</p></td>      <td rowspan="1" colspan="2"><p>1ª Avaliação ( ) 2ª Avaliação ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>3ª Avaliação ( ) 4ª Avaliação ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Houve Afastamento/Licença: ( ) Sim ( ) Não</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Afastamento/Licença:</p></td>      <td rowspan="1" colspan="1"><p>Período:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Identificação do Servidor:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Cargo efetivo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data da Nomeação:</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº:</p></td>      <td rowspan="1" colspan="1"><p>Data do exercício:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo ou Função comissionada ocupada (DAS/FCPE/FCT/FG ou outro tipo de Gratificação):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Identificação da Chefia imediata:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Servidor:</p></td>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Cargo efetivo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo ou Função comissionada (DAS/FCPE):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>NÍVEIS E CRITÉRIOS DE AVALIAÇÃO (pontuação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Níveis</p></td>      <td rowspan="1" colspan="2"><p>Critérios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="2"><p>INSUFICIENTE - não atingiu o esperado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="2"><p>FRACO - atingiu abaixo do esperado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="2"><p>REGULAR - atingiu parcialmente o esperado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="2"><p>BOM - atingiu o esperado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="2"><p>MUITO BOM - superou o esperado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="2"><p>EXCELENTE - excedeu muito ao esperado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>FATORES DE AVALIAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Quesito I - ASSIDUIDADE (frequência, regularidade, permanência e dedicação)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>1. Comparece regularmente ao trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>2. É pontual no horário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3. Permanece no trabalho durante o expediente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>4. Dedica-se à execução das tarefas, evitando interrupções e conversas desnecessárias ao trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>soma:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>média do quesito:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Quesito II - DISCIPLINA (comportamento discreto, ponderado e de acordo com os padrões do Órgão)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>1. Ajusta-se às situações ambientais. Sabe receber/acatar crítica e aceitar mudanças</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>2. Coopera e participa efetivamente dos trabalhos em equipe, revelando consciência de grupo.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3. Assimila ensinamentos e faz transferências de aprendizagem. Sabe receber e dar "feed-back".</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>4. Demonstra zelo pelo trabalho. Mantém reserva sobre assunto de interesse, exclusivamente, interno.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>5. Informa, tempestivamente, imprevistos que impeçam o seu comparecimento ou cumprimento de horário.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>6. Demonstra humildade no relacionamento interpessoal.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>7. É atencioso no contato com terceiros (pessoalmente ou ao telefone)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>8. Sabe valorizar os aspectos humanos do trabalho.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>soma:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>média do quesito:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ANEXO I</td></tr>
+<tr><td colspan="3">FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO DE ESTÁGIO PROBATÓRIO</td></tr>
+<tr><td>Período de Avaliação:</td><td colspan="2">1ª Avaliação ( ) 2ª Avaliação ( )</td></tr>
+<tr><td></td><td colspan="2">3ª Avaliação ( ) 4ª Avaliação ( )</td></tr>
+<tr><td>Houve Afastamento/Licença: ( ) Sim ( ) Não</td><td>Tipo de Afastamento/Licença:</td><td>Período:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Identificação do Servidor:</td></tr>
+<tr><td>Nome:</td><td>SIAPE:</td><td>Cargo efetivo:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Lotação:</td><td>E-mail:</td><td>Telefone:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Data da Nomeação:</td><td>Portaria nº:</td><td>Data do exercício:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Cargo ou Função comissionada ocupada (DAS/FCPE/FCT/FG ou outro tipo de Gratificação):</td></tr>
+<tr><td colspan="3">Identificação da Chefia imediata:</td></tr>
+<tr><td>Servidor:</td><td>SIAPE:</td><td>Cargo efetivo:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Lotação:</td><td>E-mail:</td><td>Telefone:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Cargo ou Função comissionada (DAS/FCPE):</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">NÍVEIS E CRITÉRIOS DE AVALIAÇÃO (pontuação)</td></tr>
+<tr><td>Níveis</td><td colspan="2">Critérios</td></tr>
+<tr><td>1</td><td colspan="2">INSUFICIENTE - não atingiu o esperado.</td></tr>
+<tr><td>2</td><td colspan="2">FRACO - atingiu abaixo do esperado.</td></tr>
+<tr><td>3</td><td colspan="2">REGULAR - atingiu parcialmente o esperado.</td></tr>
+<tr><td>4</td><td colspan="2">BOM - atingiu o esperado.</td></tr>
+<tr><td>5</td><td colspan="2">MUITO BOM - superou o esperado.</td></tr>
+<tr><td>6</td><td colspan="2">EXCELENTE - excedeu muito ao esperado.</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">FATORES DE AVALIAÇÃO</td></tr>
+<tr><td colspan="3">Quesito I - ASSIDUIDADE (frequência, regularidade, permanência e dedicação)</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">1. Comparece regularmente ao trabalho</td></tr>
+<tr><td colspan="3">2. É pontual no horário</td></tr>
+<tr><td colspan="3">3. Permanece no trabalho durante o expediente</td></tr>
+<tr><td colspan="3">4. Dedica-se à execução das tarefas, evitando interrupções e conversas desnecessárias ao trabalho</td></tr>
+<tr><td colspan="2">soma:</td><td></td></tr>
+<tr><td colspan="2">média do quesito:</td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Quesito II - DISCIPLINA (comportamento discreto, ponderado e de acordo com os padrões do Órgão)</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">1. Ajusta-se às situações ambientais. Sabe receber/acatar crítica e aceitar mudanças</td></tr>
+<tr><td colspan="3">2. Coopera e participa efetivamente dos trabalhos em equipe, revelando consciência de grupo.</td></tr>
+<tr><td colspan="3">3. Assimila ensinamentos e faz transferências de aprendizagem. Sabe receber e dar "feed-back".</td></tr>
+<tr><td colspan="3">4. Demonstra zelo pelo trabalho. Mantém reserva sobre assunto de interesse, exclusivamente, interno.</td></tr>
+<tr><td colspan="3">5. Informa, tempestivamente, imprevistos que impeçam o seu comparecimento ou cumprimento de horário.</td></tr>
+<tr><td colspan="3">6. Demonstra humildade no relacionamento interpessoal.</td></tr>
+<tr><td colspan="3">7. É atencioso no contato com terceiros (pessoalmente ou ao telefone)</td></tr>
+<tr><td colspan="3">8. Sabe valorizar os aspectos humanos do trabalho.</td></tr>
+<tr><td colspan="2">soma:</td><td></td></tr>
+<tr><td colspan="2">média do quesito:</td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Quesito III - CAPACIDADE DE INICIATIVA (independência e autonomia na atuação, dentro dos limites)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>1. Procura conhecer a Instituição, inteirando-se da sua estrutura e funcionamento.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>2. Investe no autodesenvolvimento. Procura atualizar-se, conhecer a legislação, instruções, normas e manuais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3. Busca orientação para solucionar problemas/dúvidas do dia-a-dia e resolver situações embaraçosas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>4. Faz sugestões e críticas para retroalimentação, com criatividade.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>5. Contribui para o desenvolvimento organizacional com sua experiência.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>6. Encaminha, correta e adequadamente, os assuntos que fogem à sua alçada decisória.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>7. Coloca-se à disposição da administração, espontaneamente, para aprender outros serviços e auxiliar os colegas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>soma:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>média do quesito:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Quesito IV - PRODUTIVIDADE (rendimento compatível com as condições de trabalho e as variáveis de contexto)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>1. Organiza as tarefas, observando as prioridades.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Racionaliza o tempo na execução das tarefas. Aproveita eventual disponibilidade de forma producente.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Trabalha de forma regular e constante. Agiliza o ritmo de trabalho em situações excepcionais/picos.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>4. Executa as tarefas, corretamente, com qualidade e boa apresentação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Utiliza máquina/equipamentos dentro de sua melhor capacidade produtiva, segundo orientações técnicas.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>soma:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>média do quesito:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Quesito V - RESPONSABILIDADE (conduta moral e ética profissional)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>1. Inspira confiança, revela-se como indivíduo honesto, íntegro, sincero e imparcial.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>2. É fiel aos seus compromissos e assume as obrigações de trabalho.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3. Age com firmeza, discrição e coerência de atitudes compatíveis com o trabalho.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>4. Apresenta predisposições para fazer as coisas corretamente.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>5. Respeita e obedece à legislação, utiliza-se do poder discricionário de forma consciente e justa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>6. Zela pelo patrimônio da Instituição, evita desperdícios de material e gastos desnecessários.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>soma:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>média do quesito:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Observações: Pontos positivos e negativos, sugestões de melhorias.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) CONCORDO com a avaliação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) NÃO CONCORDO com a avaliação e solicitarei ao avaliador pedido de reconsideração devidamente justificado, no prazo de até dez dias a contar da data de ciência.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Assinatura Servidor Avaliado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Assinatura Chefia Imediata</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Quesito III - CAPACIDADE DE INICIATIVA (independência e autonomia na atuação, dentro dos limites)</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">1. Procura conhecer a Instituição, inteirando-se da sua estrutura e funcionamento.</td></tr>
+<tr><td colspan="3">2. Investe no autodesenvolvimento. Procura atualizar-se, conhecer a legislação, instruções, normas e manuais.</td></tr>
+<tr><td colspan="3">3. Busca orientação para solucionar problemas/dúvidas do dia-a-dia e resolver situações embaraçosas.</td></tr>
+<tr><td colspan="3">4. Faz sugestões e críticas para retroalimentação, com criatividade.</td></tr>
+<tr><td colspan="3">5. Contribui para o desenvolvimento organizacional com sua experiência.</td></tr>
+<tr><td colspan="3">6. Encaminha, correta e adequadamente, os assuntos que fogem à sua alçada decisória.</td></tr>
+<tr><td colspan="3">7. Coloca-se à disposição da administração, espontaneamente, para aprender outros serviços e auxiliar os colegas.</td></tr>
+<tr><td colspan="2">soma:</td><td></td></tr>
+<tr><td colspan="2">média do quesito:</td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Quesito IV - PRODUTIVIDADE (rendimento compatível com as condições de trabalho e as variáveis de contexto)</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">1. Organiza as tarefas, observando as prioridades.</td></tr>
+<tr><td>2. Racionaliza o tempo na execução das tarefas. Aproveita eventual disponibilidade de forma producente.</td><td></td><td></td></tr>
+<tr><td>3. Trabalha de forma regular e constante. Agiliza o ritmo de trabalho em situações excepcionais/picos.</td><td></td><td></td></tr>
+<tr><td colspan="3">4. Executa as tarefas, corretamente, com qualidade e boa apresentação.</td></tr>
+<tr><td>5. Utiliza máquina/equipamentos dentro de sua melhor capacidade produtiva, segundo orientações técnicas.</td><td></td><td></td></tr>
+<tr><td colspan="2">soma:</td><td></td></tr>
+<tr><td colspan="2">média do quesito:</td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Quesito V - RESPONSABILIDADE (conduta moral e ética profissional)</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">1. Inspira confiança, revela-se como indivíduo honesto, íntegro, sincero e imparcial.</td></tr>
+<tr><td colspan="3">2. É fiel aos seus compromissos e assume as obrigações de trabalho.</td></tr>
+<tr><td colspan="3">3. Age com firmeza, discrição e coerência de atitudes compatíveis com o trabalho.</td></tr>
+<tr><td colspan="3">4. Apresenta predisposições para fazer as coisas corretamente.</td></tr>
+<tr><td colspan="3">5. Respeita e obedece à legislação, utiliza-se do poder discricionário de forma consciente e justa.</td></tr>
+<tr><td colspan="3">6. Zela pelo patrimônio da Instituição, evita desperdícios de material e gastos desnecessários.</td></tr>
+<tr><td colspan="2">soma:</td><td></td></tr>
+<tr><td colspan="2">média do quesito:</td><td></td></tr>
+<tr><td colspan="3">Observações: Pontos positivos e negativos, sugestões de melhorias.</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">( ) CONCORDO com a avaliação</td></tr>
+<tr><td colspan="3">( ) NÃO CONCORDO com a avaliação e solicitarei ao avaliador pedido de reconsideração devidamente justificado, no prazo de até dez dias a contar da data de ciência.</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Assinatura Servidor Avaliado</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Assinatura Chefia Imediata</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ANEXO II - PEDIDO DE RECONSIDERAÇÃO OU RECURSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de Avaliação:</p></td>      <td rowspan="1" colspan="2"><p>1ª Avaliação ( ) 2ª Avaliação ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>3ª Avaliação ( ) 4ª Avaliação ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Identificação do Servidor Avaliado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Cargo Efetivo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Lotação e Exercício:</p></td>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo ou Função comissionada ocupada (DAS/FCPE/FCT/FG, outras Gratificações):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Identificação da Chefia imediata/avaliador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Servidor:</p></td>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Cargo Efetivo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de lotação e exercício:</p></td>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo ou Função comissionada ocupada (DAS/FCPE):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Tipo de Pedido (Marque um X em uma das opções abaixo)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Pedido de Reconsideração à chefia imediata/avaliador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Recurso à CAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Objeto do Pedido com Justificativa Fundamentada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Referente aos Fatores de Avaliação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Assiduidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Disciplina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Capacidade de Iniciativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Produtividade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Responsabilidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Assinatura Servidor Avaliado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ANEXO II - PEDIDO DE RECONSIDERAÇÃO OU RECURSO</td></tr>
+<tr><td>Período de Avaliação:</td><td colspan="2">1ª Avaliação ( ) 2ª Avaliação ( )</td></tr>
+<tr><td></td><td colspan="2">3ª Avaliação ( ) 4ª Avaliação ( )</td></tr>
+<tr><td colspan="3">Identificação do Servidor Avaliado</td></tr>
+<tr><td>Nome:</td><td>SIAPE:</td><td>Cargo Efetivo:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Unidade de Lotação e Exercício:</td><td>E-mail:</td><td>Telefone:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Cargo ou Função comissionada ocupada (DAS/FCPE/FCT/FG, outras Gratificações):</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Identificação da Chefia imediata/avaliador</td></tr>
+<tr><td>Servidor:</td><td>SIAPE:</td><td>Cargo Efetivo:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Unidade de lotação e exercício:</td><td>E-mail:</td><td>Telefone:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Cargo ou Função comissionada ocupada (DAS/FCPE):</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Tipo de Pedido (Marque um X em uma das opções abaixo)</td></tr>
+<tr><td colspan="3">( ) Pedido de Reconsideração à chefia imediata/avaliador</td></tr>
+<tr><td colspan="3">( ) Recurso à CAD</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Objeto do Pedido com Justificativa Fundamentada</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Referente aos Fatores de Avaliação:</td></tr>
+<tr><td colspan="3">( ) Assiduidade</td></tr>
+<tr><td colspan="3">( ) Disciplina</td></tr>
+<tr><td colspan="3">( ) Capacidade de Iniciativa</td></tr>
+<tr><td colspan="3">( ) Produtividade</td></tr>
+<tr><td colspan="3">( ) Responsabilidade</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Assinatura Servidor Avaliado</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ANEXO III - PLANO DE ACOMPANHAMENTO DO ESTÁGIO PROBATÓRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de Avaliação:</p></td>      <td rowspan="1" colspan="2"><p>Avaliação referente à etapa de estágio probatório da</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>1ª Avaliação ( ) 2ª Avaliação ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>3ª Avaliação ( ) 4ª Avaliação ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Identificação do Servidor Avaliado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Cargo Efetivo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Lotação e Exercício:</p></td>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo ou Função comissionada ocupada (DAS/FCPE/FCT,FG, outras Gratificações):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Identificação da Chefia imediata/avaliador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Servidor:</p></td>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Cargo Efetivo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de lotação e exercício:</p></td>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo ou Função comissionada ocupada (DAS/FCPE):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Após análise Total do Formulário de Avaliação de Desempenho (Marque um X em uma das opções abaixo)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Se faz necessária adoção das medidas citadas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) A curto prazo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) A médio prazo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) A longo prazo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Áreas a serem Desenvolvidas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>1 -</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>2 -</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3 -</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Sugestões de Ações/observações:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Responsável pelo preenchimento: servidor, chefia imediata e CGGP.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Assinatura Servidor Avaliado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Assinatura Chefia imediata</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Assinatura CGGP</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ANEXO III - PLANO DE ACOMPANHAMENTO DO ESTÁGIO PROBATÓRIO</td></tr>
+<tr><td>Período de Avaliação:</td><td colspan="2">Avaliação referente à etapa de estágio probatório da</td></tr>
+<tr><td></td><td colspan="2">1ª Avaliação ( ) 2ª Avaliação ( )</td></tr>
+<tr><td></td><td colspan="2">3ª Avaliação ( ) 4ª Avaliação ( )</td></tr>
+<tr><td colspan="3">Identificação do Servidor Avaliado</td></tr>
+<tr><td>Nome:</td><td>SIAPE:</td><td>Cargo Efetivo:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Unidade de Lotação e Exercício:</td><td>E-mail:</td><td>Telefone:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Cargo ou Função comissionada ocupada (DAS/FCPE/FCT,FG, outras Gratificações):</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Identificação da Chefia imediata/avaliador</td></tr>
+<tr><td>Servidor:</td><td>SIAPE:</td><td>Cargo Efetivo:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Unidade de lotação e exercício:</td><td>E-mail:</td><td>Telefone:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Cargo ou Função comissionada ocupada (DAS/FCPE):</td></tr>
+<tr><td colspan="3">Após análise Total do Formulário de Avaliação de Desempenho (Marque um X em uma das opções abaixo)</td></tr>
+<tr><td colspan="3">( ) Se faz necessária adoção das medidas citadas:</td></tr>
+<tr><td colspan="3">( ) A curto prazo</td></tr>
+<tr><td colspan="3">( ) A médio prazo</td></tr>
+<tr><td colspan="3">( ) A longo prazo</td></tr>
+<tr><td colspan="3">Áreas a serem Desenvolvidas</td></tr>
+<tr><td colspan="3">1 -</td></tr>
+<tr><td colspan="3">2 -</td></tr>
+<tr><td colspan="3">3 -</td></tr>
+<tr><td colspan="3">Sugestões de Ações/observações:</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Responsável pelo preenchimento: servidor, chefia imediata e CGGP.</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Assinatura Servidor Avaliado</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Assinatura Chefia imediata</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Assinatura CGGP</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ANEXO IV - FORMULÁRIO DE CONSOLIDAÇÃO DAS AVALIAÇÕES DE DESEMPENHO DE ESTÁGIO PROBATÓRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de Avaliação:</p></td>      <td rowspan="1" colspan="2"><p>Período de duração de todo o estágio probatório:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Identificação do Servidor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Cargo efetivo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data da Nomeação:</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº:</p></td>      <td rowspan="1" colspan="1"><p>Data do exercício:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo ou Função comissionada ocupada (DAS/FCPE/FCT/FG ou outro tipo de Gratificação):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Afastamento/Licença</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Afastamento/Licença:</p></td>      <td rowspan="1" colspan="1"><p>Período:</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de dias:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ANEXO IV - FORMULÁRIO DE CONSOLIDAÇÃO DAS AVALIAÇÕES DE DESEMPENHO DE ESTÁGIO PROBATÓRIO</td></tr>
+<tr><td>Período de Avaliação:</td><td colspan="2">Período de duração de todo o estágio probatório:</td></tr>
+<tr><td></td><td colspan="2"></td></tr>
+<tr><td colspan="3">Identificação do Servidor</td></tr>
+<tr><td>Nome:</td><td>SIAPE:</td><td>Cargo efetivo:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Lotação:</td><td>E-mail:</td><td>Telefone:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Data da Nomeação:</td><td>Portaria nº:</td><td>Data do exercício:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="2">Cargo ou Função comissionada ocupada (DAS/FCPE/FCT/FG ou outro tipo de Gratificação):</td><td></td></tr>
+<tr><td colspan="3">Afastamento/Licença</td></tr>
+<tr><td>Tipo de Afastamento/Licença:</td><td>Período:</td><td>Quantidade de dias:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Fatores de Avaliação</p></td>      <td rowspan="1" colspan="2"><p>Avaliações Parciais</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Média do Quesito</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1ª Aval.</p></td>      <td rowspan="1" colspan="1"><p>2ª Aval.</p></td>      <td rowspan="1" colspan="1"><p>3ª Aval.</p></td>      <td rowspan="1" colspan="1"><p>4ª Aval.</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Assiduidade</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Disciplina</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Capacidade de Iniciativa</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Produtividade</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Responsabilidade</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Resultado Final</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Fatores de Avaliação</td><td colspan="2">Avaliações Parciais</td><td></td><td></td><td>Média do Quesito</td></tr>
+<tr><td></td><td>1ª Aval.</td><td>2ª Aval.</td><td>3ª Aval.</td><td>4ª Aval.</td><td></td></tr>
+<tr><td>1. Assiduidade</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2. Disciplina</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3. Capacidade de Iniciativa</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4. Produtividade</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5. Responsabilidade</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Resultado Final</td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Parecer da Coordenação-Geral de Gestão de Pessoas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Servidor Habilitado no Estágio Probatório</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Servidor Inabilitado no Estágio Probatório</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Considerações:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parecer da Comissão de Acompanhamento da Avaliação de Desempenho (CAD)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Servidor Habilitado no Estágio Probatório</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Servidor Inabilitado no Estágio Probatório</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Considerações:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Assinatura Coordenação Geral de Gestão de Pessoas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Assinatura Presidente da Comissão de Acompanhamento da Avaliação de Desempenho</p></td>     </tr>    </tbody>   </table>
+Parecer da Coordenação-Geral de Gestão de Pessoas
+
+( ) Servidor Habilitado no Estágio Probatório
+
+( ) Servidor Inabilitado no Estágio Probatório
+
+Considerações:
+
+Parecer da Comissão de Acompanhamento da Avaliação de Desempenho (CAD)
+
+( ) Servidor Habilitado no Estágio Probatório
+
+( ) Servidor Inabilitado no Estágio Probatório
+
+Considerações:
+
+Assinatura Coordenação Geral de Gestão de Pessoas
+
+Assinatura Presidente da Comissão de Acompanhamento da Avaliação de Desempenho
 
 ## ANEXO V
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ANEXO V - DECISÃO/PARECER REFERENTE AO PEDIDO DE RECONSIDERAÇÃO OU RECURSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de Avaliação:</p></td>      <td rowspan="1" colspan="2"><p>1ª Avaliação ( ) 2ª Avaliação ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>3ª Avaliação ( ) 4ª Avaliação ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p>Resultado Final ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Identificação do Servidor Avaliado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Cargo Efetivo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de Lotação e Exercício:</p></td>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo ou Função comissionada ocupada (DAS/FCPE/FCT,FG, outras Gratificações):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Identificação da Chefia imediata/avaliador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Servidor:</p></td>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Cargo Efetivo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade de lotação e exercício:</p></td>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo ou Função comissionada ocupada (DAS/FCPE):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Tipo de Pedido (Marque um X em uma das opções abaixo)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Pedido de Reconsideração à chefia imediata/avaliador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Recurso à CAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Resposta ao Objeto do Pedido:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Deferimento pleno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Deferimento parcial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Indeferimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Considerações/informações: (justificativa da Decisão/Parecer). A assinatura será do responsável pela decisão.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Assinatura Chefia/avaliador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Assinatura/Comissão de Acompanhamento da Avaliação de Desempenho (CAD)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ANEXO V - DECISÃO/PARECER REFERENTE AO PEDIDO DE RECONSIDERAÇÃO OU RECURSO</td></tr>
+<tr><td>Período de Avaliação:</td><td colspan="2">1ª Avaliação ( ) 2ª Avaliação ( )</td></tr>
+<tr><td></td><td colspan="2">3ª Avaliação ( ) 4ª Avaliação ( )</td></tr>
+<tr><td></td><td colspan="2">Resultado Final ( )</td></tr>
+<tr><td colspan="3">Identificação do Servidor Avaliado</td></tr>
+<tr><td>Nome:</td><td>SIAPE:</td><td>Cargo Efetivo:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Unidade de Lotação e Exercício:</td><td>E-mail:</td><td>Telefone:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Cargo ou Função comissionada ocupada (DAS/FCPE/FCT,FG, outras Gratificações):</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Identificação da Chefia imediata/avaliador</td></tr>
+<tr><td>Servidor:</td><td>SIAPE:</td><td>Cargo Efetivo:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Unidade de lotação e exercício:</td><td>E-mail:</td><td>Telefone:</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Cargo ou Função comissionada ocupada (DAS/FCPE):</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Tipo de Pedido (Marque um X em uma das opções abaixo)</td></tr>
+<tr><td colspan="3">( ) Pedido de Reconsideração à chefia imediata/avaliador</td></tr>
+<tr><td colspan="3">( ) Recurso à CAD</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Resposta ao Objeto do Pedido:</td></tr>
+<tr><td colspan="3">( ) Deferimento pleno</td></tr>
+<tr><td colspan="3">( ) Deferimento parcial</td></tr>
+<tr><td colspan="3">( ) Indeferimento</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Considerações/informações: (justificativa da Decisão/Parecer). A assinatura será do responsável pela decisão.</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Assinatura Chefia/avaliador</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">Assinatura/Comissão de Acompanhamento da Avaliação de Desempenho (CAD)</td></tr>
+</table>

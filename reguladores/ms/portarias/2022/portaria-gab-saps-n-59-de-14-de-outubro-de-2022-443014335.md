@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO RMS</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.053854/2017-76</p></td>      <td rowspan="1" colspan="1"><p>XXX.927.734-XX</p></td>      <td rowspan="1" colspan="1"><p>ALYSSON MEDEIROS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>2301532</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>IGUATU</p></td>     </tr>    </tbody>   </table>
+| PROCESSO RMS | CPF | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- | --- |
+| 25000.053854/2017-76 | XXX.927.734-XX | ALYSSON MEDEIROS DA SILVA | 2301532 | CE | IGUATU |

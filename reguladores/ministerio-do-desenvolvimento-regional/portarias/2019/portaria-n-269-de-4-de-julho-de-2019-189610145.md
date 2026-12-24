@@ -27,8 +27,15 @@ Angelo José de Negreiros Guerra
 
 ANEXO I - VALOR DA TARIFA D ÁGUA, PARCELA K2, PARA O PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2019.
 
-<table><tr></tr><tr><td><p>Coordenadoria</p><p>CEST/CE</p></td><td><p>Perímetro Irrigado</p></td><td><p>Tarifa d'água K2</p></td></tr><tr><td></td><td></td><td><p>K2.1 (R$/1000m3)</p></td><td><p>K2.2 (R$/ha/mês)</p></td></tr><tr><td></td><td><p>Jaguaribe Apodi(Pequenos Produtores</p></td><td><p>103,74</p></td><td><p>16,33</p></td></tr><tr><td></td><td><p>Jaaguaribe Apodi (Médio Produtor)</p></td><td></td><td><p>22,10</p></td></tr><tr><td></td><td><p>Jaguaribe Apodi (Empresas)</p></td><td></td><td><p>27,99</p></td></tr></table>
+| Coordenadoria<br>CEST/CE | Perímetro Irrigado | Tarifa d'água K2 |  |
+| --- | --- | --- | --- |
+|  |  | K2.1 (R$/1000m3) | K2.2 (R$/ha/mês) |
+|  | Jaguaribe Apodi(Pequenos Produtores | 103,74 | 16,33 |
+|  | Jaaguaribe Apodi (Médio Produtor) |  | 22,10 |
+|  | Jaguaribe Apodi (Empresas) |  | 27,99 |
 
 ANEXO II - PREVISÃO DE ARRECADAÇÃO DA TARIFA K2 DO PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2019
 
-<table><tr></tr><tr><td><p>Coordenadoria</p></td><td><p>Perímetro Irrigado</p></td><td><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td></tr><tr><td><p>CEST-CE</p></td><td><p>Jaguaribe Apodi</p></td><td></td><td><p>2.007.724,00</p></td><td><p>2.007.724,00</p></td></tr></table>
+| Coordenadoria | Perímetro Irrigado | Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$ |  |  |
+| --- | --- | --- | --- | --- |
+| CEST-CE | Jaguaribe Apodi |  | 2.007.724,00 | 2.007.724,00 |

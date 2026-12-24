@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68910/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68910/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68910"
-sha256_texto: "e49daef16a5b34393271e26e9030501b023cd86c5b0a98373a527719c5618f2f"
+sha256_texto: "59720205af4943c75619d0adc7e8ee5469d607275143a4890ca9e50af86b9c8c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 150, de 27 de outubro de 2015
@@ -27,6 +27,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BALLANTINES  			FINEST</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos</p>  		</td>  		<td>  			<p>46.080</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BEEFEATER  			24</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 750 ml, 45 GL</p>  		</td>  		<td>  			<p>600</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| BALLANTINES FINEST | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade 3 anos | 46.080 |
+| BEEFEATER 24 | Caixas de 6 garrafas de 750 ml, 45 GL | 600 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

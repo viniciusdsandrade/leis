@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE no uso da atribuição que lhe co
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.140062/2023-89</p></td>      <td rowspan="1" colspan="1"><p>XXX.625.059-XX</p></td>      <td rowspan="1" colspan="1"><p>AIZAMACH WASHINGTON DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>3305848</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>JAPERI</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.140062/2023-89 | XXX.625.059-XX | AIZAMACH WASHINGTON DE OLIVEIRA | 3305848 | RJ | JAPERI | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.140062/2023-89</p></td>      <td rowspan="1" colspan="1"><p>XXX.625.059-XX</p></td>      <td rowspan="1" colspan="1"><p>AIZAMACH WASHINGTON DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>4106293</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>FOZ DO IGUAÇU</p></td>      <td rowspan="1" colspan="1"><p>23/09/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.140062/2023-89 | XXX.625.059-XX | AIZAMACH WASHINGTON DE OLIVEIRA | 4106293 | PR | FOZ DO IGUAÇU | 23/09/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

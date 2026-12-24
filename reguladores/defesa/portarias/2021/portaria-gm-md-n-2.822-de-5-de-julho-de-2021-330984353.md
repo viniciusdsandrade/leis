@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 33ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>MAC JEE INDUSTRIA DE DEFESA LTDA</p></td>      <td rowspan="1" colspan="1"><p>17.285.030/0001-94</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ |
+| --- | --- | --- |
+| 1. | MAC JEE INDUSTRIA DE DEFESA LTDA | 17.285.030/0001-94 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

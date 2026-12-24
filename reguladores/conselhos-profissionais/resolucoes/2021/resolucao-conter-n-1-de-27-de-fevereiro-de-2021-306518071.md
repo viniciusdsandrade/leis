@@ -107,6 +107,21 @@ Diretor-Secretário
 
 TABELA DE VALORES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA</p></td>      <td rowspan="1" colspan="1"><p>LIMITE DE VALORES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA DE CONSELHEIROS FEDERAIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 780,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA DE CONSELHEIROS REGIONAIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 668,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA DOS EMPREGADOS DO SISTEMA</p></td>      <td rowspan="1" colspan="1"><p>R$ 400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA DOS DEMAIS COLABORADORES</p></td>      <td rowspan="1" colspan="1"><p>R$ 557,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA INTERNACIONAL (AMÉRICA DO SUL)</p></td>      <td rowspan="1" colspan="1"><p>US$ 400,00 (dólar americano)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA INTERNACIONAL (DEMAIS PAÍSES)</p></td>      <td rowspan="1" colspan="1"><p>US$ 600,00 (dólar americano)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>JETON</em>EM REUNIÕES PRESENCIAIS - CONTER</p></td>      <td rowspan="1" colspan="1"><p>R$ 390,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>JETON</em>EM REUNIÕES PRESENCIAIS - REGIONAIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 334,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>JETON</em>EM REUNIÕES VIRTUAIS - CONTER</p></td>      <td rowspan="1" colspan="1"><p>R$ 273,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>JETON</em>EM REUNIÕES VIRTUAIS - REGIONAIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 234,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VERBA INDENIZATÓRIA - CONTER</p></td>      <td rowspan="1" colspan="1"><p>R$ 390,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VERBA INDENIZATÓRIA - REGIONAIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 334,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUXÍLIO DE REPRESENTAÇÃO - CONTER</p></td>      <td rowspan="1" colspan="1"><p>R$ 390,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUXÍLIO DE REPRESENTAÇÃO - REGIONAIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 334,00</p></td>     </tr>    </tbody>   </table>
+| CATEGORIA | LIMITE DE VALORES |
+| --- | --- |
+| DIÁRIA DE CONSELHEIROS FEDERAIS | R$ 780,00 |
+| DIÁRIA DE CONSELHEIROS REGIONAIS | R$ 668,00 |
+| DIÁRIA DOS EMPREGADOS DO SISTEMA | R$ 400,00 |
+| DIÁRIA DOS DEMAIS COLABORADORES | R$ 557,00 |
+| DIÁRIA INTERNACIONAL (AMÉRICA DO SUL) | US$ 400,00 (dólar americano) |
+| DIÁRIA INTERNACIONAL (DEMAIS PAÍSES) | US$ 600,00 (dólar americano) |
+| *JETON*EM REUNIÕES PRESENCIAIS - CONTER | R$ 390,00 |
+| *JETON*EM REUNIÕES PRESENCIAIS - REGIONAIS | R$ 334,00 |
+| *JETON*EM REUNIÕES VIRTUAIS - CONTER | R$ 273,00 |
+| *JETON*EM REUNIÕES VIRTUAIS - REGIONAIS | R$ 234,00 |
+| VERBA INDENIZATÓRIA - CONTER | R$ 390,00 |
+| VERBA INDENIZATÓRIA - REGIONAIS | R$ 334,00 |
+| AUXÍLIO DE REPRESENTAÇÃO - CONTER | R$ 390,00 |
+| AUXÍLIO DE REPRESENTAÇÃO - REGIONAIS | R$ 334,00 |
 
 (\*) valores corrigidos com base em pesquisa de preço de mercado, sede

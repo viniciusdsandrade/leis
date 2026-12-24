@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69040/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69040/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69040"
-sha256_texto: "3700399917c1d1f742210076a636afef1c23d92bf1030137a61ec8c658d43a88"
+sha256_texto: "7061d10dbbd8b6de1e63e9ced5eef86f807f0e124d8bb7f7dfbfb0ee5b351a6d"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/CPS nº 7, de 10 de fevereiro de 2012
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CAMPINAS/SP, tendo em vista a compet
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5°, inciso I e II, combinado com o art. 3°, inciso V e VI, da Lei n° 9.964, de 10 de abril de 2000 – falta do cumprimento regular das obrigações para com o Fundo de Garantia do Tempo de Serviço – FGTS e inadimplemento de tributos correntes, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme proposta de exclusão da PSFN/CPS exarados nos processos administrativos a seguir indicados.
 
-<table>  							<col>  							<col>  							<col>  							<col>  							<tr>  								<td>  									<p>PROCESSO  									  									</p>  								</td>  								<td>  									<p>NOME  									  									</p>  								</td>  								<td>  									<p>CNPJ  									  									</p>  								</td>  								<td>  									<p>EFEITOS  									  									</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>12971.008151/2011-79  									  									</p>  								</td>  								<td>  									<p>FRANHO  									MAQUINAS E EQUIPAMENTOS   									</p>  								</td>  								<td>  									<p>61.065.264/0001-18  									  									</p>  								</td>  								<td>  									<p>01/03/2012  									  									</p>  								</td>  							</tr>  						</table>
+| PROCESSO | NOME | CNPJ | EFEITOS |
+| --- | --- | --- | --- |
+| 12971.008151/2011-79 | FRANHO MAQUINAS E EQUIPAMENTOS | 61.065.264/0001-18 | 01/03/2012 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

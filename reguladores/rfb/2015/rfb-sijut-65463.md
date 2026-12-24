@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65463/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65463/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65463"
-sha256_texto: "8e28109744076b47d46f612efce96d3f9ccff0bdd0b08c95317bbc65f246a096"
+sha256_texto: "854b2184a1457a9faf94277e1c0ca5a23519071cd1271d85852fc8b236c6381e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 13, de 22 de junho de 2015
@@ -27,7 +27,12 @@ Art.1º.- O estabelecimento da empresa E M D CASTRO FURTADO - ME, CNPJ 08.208.37
 
 Art. 2º.- O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			DO RECIPIENTE (ml)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> KAYANA</p>  		</td>  		<td>  			<p>600</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TARUANA  			(Carvalho)</p>  		</td>  		<td>  			<p>700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TARUANA  			OURO (Toneis de Castanheira)</p>  		</td>  		<td>  			<p>50,  			160 e 700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TARUANA  			PRATA (Toneis de Jequitibá Rosa)</p>  		</td>  		<td>  			<p>50  			e 700</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE (ml) |
+| --- | --- |
+| KAYANA | 600 |
+| TARUANA (Carvalho) | 700 |
+| TARUANA OURO (Toneis de Castanheira) | 50, 160 e 700 |
+| TARUANA PRATA (Toneis de Jequitibá Rosa) | 50 e 700 |
 
 **Art. 3º** – A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

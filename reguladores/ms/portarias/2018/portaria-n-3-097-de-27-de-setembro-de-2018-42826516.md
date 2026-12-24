@@ -33,7 +33,9 @@ Considerando a manifestação da Secretaria de Saúde do Estado de Distrito Fede
 
 **Art. 1º** Fica habilitado, como Unidade de Assistência de Alta Complexidade em Nefrologia com hemodiálise e Unidade de Assistência de Alta Complexidade em Nefrologia com diálise peritoneal, códigos 15.04 e 15.05, o seguinte estabelecimento de saúde:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>18.783.509/0001-13</p></td><td><p>7491484</p></td><td><p>CLÍNICA DE NEFROLOGIA RENAL VIDA/ CLÍNICA DE NEFROLOGIA RENAL VIDA LTDA/BRASÍLIA/DF</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 18.783.509/0001-13 | 7491484 | CLÍNICA DE NEFROLOGIA RENAL VIDA/ CLÍNICA DE NEFROLOGIA RENAL VIDA LTDA/BRASÍLIA/DF |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação - FAEC no montante anual de R$ 3.759.513,14 (três milhões, setecentos e cinquenta e nove mil quinhentos e trezes reais e quatorze centavos), ao Distrito Federal, destinado ao custeio da Nefrologia.
 

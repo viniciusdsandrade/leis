@@ -27,6 +27,10 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Jhaison Costa de Faria</p></td>      <td rowspan="1" colspan="1"><p>9,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Greivin Antonio Núñez González</p></td>      <td rowspan="1" colspan="1"><p>8,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Julia Medeiros</p></td>      <td rowspan="1" colspan="1"><p>7,73</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Jhaison Costa de Faria | 9,53 |
+| 2º | Greivin Antonio Núñez González | 8,00 |
+| 3º | Julia Medeiros | 7,73 |
 
 CARLA CERDOTE DA SILVA

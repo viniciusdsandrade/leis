@@ -21,7 +21,19 @@ O DEFENSOR AUXILIAR DA CORREGEDORIA-GERAL FEDERAL, em substituição ao Exmo. CO
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidades</p></td>      <td rowspan="1" colspan="1"><p>Datas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Criciúma/SC</p></td>      <td rowspan="1" colspan="1"><p>18 e 19 de fevereiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Florianópolis/ SC</p></td>      <td rowspan="1" colspan="1"><p>22 a 24 de fevereiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Joinville/SC</p></td>      <td rowspan="1" colspan="1"><p>24 a 26 de fevereiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uruguaiana/RS</p></td>      <td rowspan="1" colspan="1"><p>04 e 05 de março</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pelotas/RS</p></td>      <td rowspan="1" colspan="1"><p>08 e 09 de março</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande/RS</p></td>      <td rowspan="1" colspan="1"><p>10 e 11 de março</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bagé/RS</p></td>      <td rowspan="1" colspan="1"><p>12 a 15 de março</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Maria/RS</p></td>      <td rowspan="1" colspan="1"><p>16 e 17 de março</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ribeirão Preto e Jales/SP</p></td>      <td rowspan="1" colspan="1"><p>12 a 14 de abril</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campinas/SP</p></td>      <td rowspan="1" colspan="1"><p>15 e 16 de abril</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guarulhos/SP</p></td>      <td rowspan="1" colspan="1"><p>22 e 23 de abril</p></td>     </tr>    </tbody>   </table>
+| Unidades | Datas |
+| --- | --- |
+| Criciúma/SC | 18 e 19 de fevereiro |
+| Florianópolis/ SC | 22 a 24 de fevereiro |
+| Joinville/SC | 24 a 26 de fevereiro |
+| Uruguaiana/RS | 04 e 05 de março |
+| Pelotas/RS | 08 e 09 de março |
+| Rio Grande/RS | 10 e 11 de março |
+| Bagé/RS | 12 a 15 de março |
+| Santa Maria/RS | 16 e 17 de março |
+| Ribeirão Preto e Jales/SP | 12 a 14 de abril |
+| Campinas/SP | 15 e 16 de abril |
+| Guarulhos/SP | 22 e 23 de abril |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

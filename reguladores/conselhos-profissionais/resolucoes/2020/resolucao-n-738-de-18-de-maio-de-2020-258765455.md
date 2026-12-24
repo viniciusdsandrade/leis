@@ -47,7 +47,22 @@ resolve:
 
 II. REQUISITOS ESPECÍFICOS:
 
-<table><tr></tr><tr><td><p>CARGO</p></td><td><p>REQUISITOS ESPECÍFICOS</p></td></tr><tr><td><p>Auxiliar de Serviços Gerais</p></td><td><p>Ensino fundamental completo.</p></td></tr><tr><td><p>Auxiliar Administrativo</p></td><td><p>Ensino médio completo. Para atuação na área de tecnologia é desejável cursos e conhecimentos específicos em áreas tais como: informática, processamento de dados, programação e editoração eletrônica, entre outros.</p></td></tr><tr><td><p>Assistente Administrativo</p></td><td><p>Ensino médio completo</p></td></tr><tr><td><p>Secretário Executivo</p></td><td><p>Curso superior completo em Secretariado Executivo e Registro em Conselho de Fiscalização do exercício profissional ou em órgão equivalente.</p></td></tr><tr><td><p>Assessor Jurídico</p></td><td><p>Curso superior completo em Direito e Registro em Conselho de Fiscalização do exercício profissional. Desejável Pós-graduação.</p></td></tr><tr><td><p>Contador</p></td><td><p>Curso superior completo em Ciências Contábeis e Registro em Conselho de Fiscalização do exercício profissional. Desejável Pós-graduação.</p></td></tr><tr><td><p>Fiscal</p></td><td><p>Curso superior completo em Ciências Contábeis e Registro em Conselho de Fiscalização do exercício profissional. Desejável Pós-graduação. Desejável Carteira Nacional de Habilitação.</p></td></tr><tr><td><p>Superintendente Executivo</p></td><td><p>Curso superior completo. Desejável Pós-graduação.</p></td></tr><tr><td><p>Assessor da Presidência</p></td><td><p>Ensino superior completo. Desejável Pós-graduação.</p></td></tr><tr><td><p>Assessor de Imprensa</p></td><td><p>Curso superior completo e Registro em Conselho de Fiscalização do exercício profissional ou em Órgão equivalente. Desejável Pós-graduação.</p></td></tr><tr><td><p>Assessor de Comunicação</p></td><td><p>Curso médio completo. Desejável Curso Superior completo.</p></td></tr><tr><td><p>Coordenador</p></td><td><p>Curso médio completo. Desejável Curso Superior completo.</p></td></tr><tr><td><p>Gerente</p></td><td><p>Ensino médio completo. Desejável Curso Superior completo.</p></td></tr><tr><td><p>Procurador Jurídico</p></td><td><p>Curso superior completo em Direito e Registro em Conselho de Fiscalização do exercício profissional. Desejável Pós-graduação.</p></td></tr></table>
+| CARGO | REQUISITOS ESPECÍFICOS |
+| --- | --- |
+| Auxiliar de Serviços Gerais | Ensino fundamental completo. |
+| Auxiliar Administrativo | Ensino médio completo. Para atuação na área de tecnologia é desejável cursos e conhecimentos específicos em áreas tais como: informática, processamento de dados, programação e editoração eletrônica, entre outros. |
+| Assistente Administrativo | Ensino médio completo |
+| Secretário Executivo | Curso superior completo em Secretariado Executivo e Registro em Conselho de Fiscalização do exercício profissional ou em órgão equivalente. |
+| Assessor Jurídico | Curso superior completo em Direito e Registro em Conselho de Fiscalização do exercício profissional. Desejável Pós-graduação. |
+| Contador | Curso superior completo em Ciências Contábeis e Registro em Conselho de Fiscalização do exercício profissional. Desejável Pós-graduação. |
+| Fiscal | Curso superior completo em Ciências Contábeis e Registro em Conselho de Fiscalização do exercício profissional. Desejável Pós-graduação. Desejável Carteira Nacional de Habilitação. |
+| Superintendente Executivo | Curso superior completo. Desejável Pós-graduação. |
+| Assessor da Presidência | Ensino superior completo. Desejável Pós-graduação. |
+| Assessor de Imprensa | Curso superior completo e Registro em Conselho de Fiscalização do exercício profissional ou em Órgão equivalente. Desejável Pós-graduação. |
+| Assessor de Comunicação | Curso médio completo. Desejável Curso Superior completo. |
+| Coordenador | Curso médio completo. Desejável Curso Superior completo. |
+| Gerente | Ensino médio completo. Desejável Curso Superior completo. |
+| Procurador Jurídico | Curso superior completo em Direito e Registro em Conselho de Fiscalização do exercício profissional. Desejável Pós-graduação. |
 
 **Art. 40.** Progressão Horizontal por Merecimento, deste Plano de Carreira, Cargos e Salários, decorre de forma sequencial, nível a nível, até atingir o último nível da categoria em que está enquadrado. Deve ocorrer a cada 02 (dois) anos, com lançamento no mês de Julho, com a apuração iniciando-se no mês de Março e encerrando-se no prazo máximo de 90 (noventa) dias, mediante aprovação em avaliação de desempenho, aplicada pela Coordenadoria de Recursos Humanos e Departamento Pessoal e devidamente aprovada pela Presidência do CRCCE.
 
@@ -69,7 +84,15 @@ APÊNDICE 2
 
 VALORES DAS REMUNERAÇÕES E DAS GRATIFICAÇÕES INERENTES AO EXERCÍCIO DOS CARGOS COMISSIONADOS
 
-<table><tr></tr><tr><td><p>CARGO COMISSIONADO</p></td><td></td></tr><tr><td><p>NOME DO CARGO</p></td><td><p>REMUNERAÇÃO</p><p>(em Reais)</p></td><td><p>OPÇÃO AO FUNCIONÁRIO COM CARGO EFETIVO</p></td><td><p>GRATIFICAÇÃO</p><p>ATRIBUÍDA AO CARGO</p></td></tr><tr><td><p>Superintendente Executivo</p></td><td><p>7.495,21</p></td><td><p>Salário base do cargo efetivo acrescido de gratificação, nos termos do art. 20, desta Resolução.</p></td><td><p>3.007,46</p></td></tr><tr><td><p>Coordenador</p></td><td><p>4.871,89</p></td><td><p>Salário base do cargo efetivo, acrescido de gratificação, nos termos do art. 20, desta Resolução.</p></td><td><p>1.503,73</p></td></tr><tr><td><p>Assessor da Presidência - Nível 1</p></td><td><p>4.871,89</p></td><td><p>Salário base do cargo efetivo acrescido de gratificação, nos termos do art. 20, desta Resolução.</p></td><td><p>1.503,73</p></td></tr><tr><td><p>Assessor da Presidência -Nível 2</p></td><td><p>2.231,12</p></td><td><p>Salário base do cargo efetivo acrescido de gratificação, nos termos do art. 20, desta Resolução.</p></td><td><p>601,48</p></td></tr><tr><td><p>Assessor de Imprensa</p></td><td><p>2.923,13</p></td><td><p>Salário base do cargo efetivo acrescido de gratificação, nos termos do art. 20, desta Resolução.</p></td><td><p>601,48</p></td></tr><tr><td><p>Assessor de Comunicação</p></td><td><p>2.630,82</p></td><td><p>Salário base do cargo efetivo acrescido de gratificação, nos termos do art. 20, desta Resolução.</p></td><td><p>601,48</p></td></tr></table>
+| CARGO COMISSIONADO |  |  |  |
+| --- | --- | --- | --- |
+| NOME DO CARGO | REMUNERAÇÃO<br>(em Reais) | OPÇÃO AO FUNCIONÁRIO COM CARGO EFETIVO | GRATIFICAÇÃO<br>ATRIBUÍDA AO CARGO |
+| Superintendente Executivo | 7.495,21 | Salário base do cargo efetivo acrescido de gratificação, nos termos do art. 20, desta Resolução. | 3.007,46 |
+| Coordenador | 4.871,89 | Salário base do cargo efetivo, acrescido de gratificação, nos termos do art. 20, desta Resolução. | 1.503,73 |
+| Assessor da Presidência - Nível 1 | 4.871,89 | Salário base do cargo efetivo acrescido de gratificação, nos termos do art. 20, desta Resolução. | 1.503,73 |
+| Assessor da Presidência -Nível 2 | 2.231,12 | Salário base do cargo efetivo acrescido de gratificação, nos termos do art. 20, desta Resolução. | 601,48 |
+| Assessor de Imprensa | 2.923,13 | Salário base do cargo efetivo acrescido de gratificação, nos termos do art. 20, desta Resolução. | 601,48 |
+| Assessor de Comunicação | 2.630,82 | Salário base do cargo efetivo acrescido de gratificação, nos termos do art. 20, desta Resolução. | 601,48 |
 
 APÊNDICE 9
 

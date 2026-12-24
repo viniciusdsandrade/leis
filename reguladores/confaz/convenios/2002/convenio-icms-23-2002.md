@@ -37,7 +37,16 @@ Fica alterada a classificação da Nomenclatura Brasileira de Mercadorias e Sist
 
 MÁQUINAS E EQUIPAMENTOS NACIONAIS E IMPORTADOS
 
-<table><tr><td>               <p>      ITEM     </p>    </td>    <td>               <p>      DESCRIÇÃO     </p>    </td>    <td>               <p>      quant.     </p>    </td>    <td>               <p>      Unid.     </p>    </td>    <td>               <p>      CLASSIFICAÇÃO - NBM     </p>    </td>   </tr><tr><td colspan="5">               <p>      EQUIPAMENTOS PRINCIPAIS DAS ESTAÇÕES     </p>    </td>   </tr><tr><td colspan="5">               <p>      ............................................................................................................................................     </p>    </td>   </tr><tr><td>               <p>      4     </p>    </td>    <td>               <p>      Pára-Raios 500kV     </p>    </td>    <td>               <p>      16     </p>    </td>    <td>               <p>      Unid.     </p>    </td>    <td>               <p>      8535.40.90     </p>    </td>   </tr><tr><td>               <p>      5     </p>    </td>    <td>               <p>      Pára-Raios 54kV     </p>    </td>    <td>               <p>      1     </p>    </td>    <td>               <p>      Unid.     </p>    </td>    <td>               <p>      8535.40.90     </p>    </td>   </tr><tr><td>               <p>      6     </p>    </td>    <td>               <p>      Seccionador s/lâmina de terra 500kV     </p>    </td>    <td>               <p>      11     </p>    </td>    <td>               <p>      Unid.     </p>    </td>    <td>               <p>      8535.30.29     </p>    </td>   </tr><tr><td>               <p>      7     </p>    </td>    <td>               <p>      Seccionador c/lâmina de terra 500kV     </p>    </td>    <td>               <p>      5     </p>    </td>    <td>               <p>      Unid.     </p>    </td>    <td>               <p>      8535.30.29     </p>    </td>   </tr><tr><td colspan="5">               <p>      ............................................................................................................................................     </p>    </td>   </tr></table>
+<table>
+<tr><td>ITEM</td><td>DESCRIÇÃO</td><td>quant.</td><td>Unid.</td><td>CLASSIFICAÇÃO - NBM</td></tr>
+<tr><td colspan="5">EQUIPAMENTOS PRINCIPAIS DAS ESTAÇÕES</td></tr>
+<tr><td colspan="5">............................................................................................................................................</td></tr>
+<tr><td>4</td><td>Pára-Raios 500kV</td><td>16</td><td>Unid.</td><td>8535.40.90</td></tr>
+<tr><td>5</td><td>Pára-Raios 54kV</td><td>1</td><td>Unid.</td><td>8535.40.90</td></tr>
+<tr><td>6</td><td>Seccionador s/lâmina de terra 500kV</td><td>11</td><td>Unid.</td><td>8535.30.29</td></tr>
+<tr><td>7</td><td>Seccionador c/lâmina de terra 500kV</td><td>5</td><td>Unid.</td><td>8535.30.29</td></tr>
+<tr><td colspan="5">............................................................................................................................................</td></tr>
+</table>
 
 **Cláusula segunda**
 

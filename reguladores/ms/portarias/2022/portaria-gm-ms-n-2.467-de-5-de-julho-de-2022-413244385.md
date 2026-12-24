@@ -41,4 +41,13 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>270030</p></td>      <td rowspan="1" colspan="1"><p>ARAPIRACA</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>639.126,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>270430</p></td>      <td rowspan="1" colspan="1"><p>MACEIO</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>976.346,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130260</p></td>      <td rowspan="1" colspan="1"><p>MANAUS</p></td>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>1.085.134,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>520110</p></td>      <td rowspan="1" colspan="1"><p>ANAPOLIS</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>482.926,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>520870</p></td>      <td rowspan="1" colspan="1"><p>GOIANIA</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>2.533.820,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>5.717.354,92</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>VALOR ANUAL R$</td></tr>
+<tr><td>AL</td><td>270030</td><td>ARAPIRACA</td><td>M</td><td>639.126,09</td></tr>
+<tr><td>AL</td><td>270430</td><td>MACEIO</td><td>M</td><td>976.346,02</td></tr>
+<tr><td>AM</td><td>130260</td><td>MANAUS</td><td>E</td><td>1.085.134,97</td></tr>
+<tr><td>GO</td><td>520110</td><td>ANAPOLIS</td><td>M</td><td>482.926,99</td></tr>
+<tr><td>GO</td><td>520870</td><td>GOIANIA</td><td>M</td><td>2.533.820,85</td></tr>
+<tr><td colspan="4">TOTAL</td><td>5.717.354,92</td></tr>
+</table>

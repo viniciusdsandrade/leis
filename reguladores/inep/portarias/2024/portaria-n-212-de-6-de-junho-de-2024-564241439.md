@@ -29,4 +29,33 @@ MANUEL FERNANDO PALACIOS DA CUNHA E MELO
 
 ## ANEXO I — VALORES MÁXIMOS A SEREM REPASSADOS AOS CONVENENTES - CPNU 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Valores Adicionais - CPNU 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>R$ 49.414,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>R$ 80.131,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>R$ 171.182,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>R$ 91.646,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>R$ 507.627,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>R$ 204.936,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>R$ 321.129,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>R$ 72.781,21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>R$ 139.099,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>R$ 255.230,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>R$ 392.615,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>R$ 90.677,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>R$ 118.800,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>R$ 386.070,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>R$ 102.066,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>R$ 242.516,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>R$ 158.764,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>R$ 136.813,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>R$ 366.358,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>R$ 92.639,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>R$ 81.317,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>R$ 40.913,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>R$ 172.799,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>R$ 104.937,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>R$ 72.861,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>R$ 368.528,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>R$ 55.180,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.877.042,08</p></td>     </tr>    </tbody>   </table>
+| UF | Valores Adicionais - CPNU 2024 |
+| --- | --- |
+| AC | R$ 49.414,05 |
+| AL | R$ 80.131,92 |
+| AM | R$ 171.182,22 |
+| AP | R$ 91.646,85 |
+| BA | R$ 507.627,44 |
+| CE | R$ 204.936,19 |
+| DF | R$ 321.129,69 |
+| ES | R$ 72.781,21 |
+| GO | R$ 139.099,50 |
+| MA | R$ 255.230,28 |
+| MG | R$ 392.615,87 |
+| MS | R$ 90.677,48 |
+| MT | R$ 118.800,93 |
+| PA | R$ 386.070,24 |
+| PB | R$ 102.066,36 |
+| PE | R$ 242.516,19 |
+| PI | R$ 158.764,38 |
+| PR | R$ 136.813,98 |
+| RJ | R$ 366.358,98 |
+| RN | R$ 92.639,69 |
+| RO | R$ 81.317,76 |
+| RR | R$ 40.913,16 |
+| RS | R$ 172.799,73 |
+| SC | R$ 104.937,37 |
+| SE | R$ 72.861,27 |
+| SP | R$ 368.528,54 |
+| TO | R$ 55.180,80 |
+| TOTAL | R$ 4.877.042,08 |

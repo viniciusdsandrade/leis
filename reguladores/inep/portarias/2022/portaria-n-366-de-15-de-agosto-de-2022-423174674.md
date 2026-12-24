@@ -27,4 +27,7 @@ CARLOS EDUARDO MORENO SAMPAIO
 
 ## ANEXO I — RESULTADOS FINAIS - PARTICIPANTE APROVADO SUBJUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CO_INSCRICAO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nome</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>211120210369824</p></td>      <td rowspan="1" colspan="1"><p>BISMARCK MARTIN ORTEGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>211120210420932</p></td>      <td rowspan="1" colspan="1"><p>TATIANE LIBERALI</p></td>     </tr>    </tbody>   </table>
+| **Nº** | **CO\_INSCRICAO** | **Nome** |
+| --- | --- | --- |
+| 1 | 211120210369824 | BISMARCK MARTIN ORTEGA |
+| 2 | 211120210420932 | TATIANE LIBERALI |

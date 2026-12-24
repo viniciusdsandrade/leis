@@ -27,7 +27,9 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>1.13</p> </td> <td> <p>SubGT SINAC</p> </td> <td> <p>Debater, promover estudos sobre o compartilhamento entre as unidades federadas de informações, protegidas ou não por sigilo fiscal, relacionadas ao segmento de combustível e o desenvolvimento e gestão do Sistema SINAC - Sistema Nacional de Troca de Informações do Segmento de Combustível.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 1.13 | SubGT SINAC | Debater, promover estudos sobre o compartilhamento entre as unidades federadas de informações, protegidas ou não por sigilo fiscal, relacionadas ao segmento de combustível e o desenvolvimento e gestão do Sistema SINAC - Sistema Nacional de Troca de Informações do Segmento de Combustível. |
 
 ”.
 

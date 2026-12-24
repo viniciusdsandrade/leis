@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF -ECF.
 
 1\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p> </p> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Automatize Sistemas Ltda.</p> </td> <td> <p>03.495.483/0001-30</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0272013, nome: Venda Fácil, versão: 1.0, código MD-5: 87e2b57fbaec1e5559ab35de5682be0a</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Automatize Sistemas Ltda. | 03.495.483/0001-30 | Laudo de Análise Funcional de PAF-ECF número: PRS0272013, nome: Venda Fácil, versão: 1.0, código MD-5: 87e2b57fbaec1e5559ab35de5682be0a |
 
 2\. Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Opção Virtual Tecnologia e Serviços Ltda. -ME</p> </td> <td> <p>15.353.349/0001-84</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número UDB0132013, nome: ATENDPAF, versão: 3.0, código MD-5: 8DD069E5C441F2798EA36913D59C20EE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Opção Virtual Tecnologia e Serviços Ltda. -ME | 15.353.349/0001-84 | Laudo de Análise Funcional de PAF-ECF número UDB0132013, nome: ATENDPAF, versão: 3.0, código MD-5: 8DD069E5C441F2798EA36913D59C20EE |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

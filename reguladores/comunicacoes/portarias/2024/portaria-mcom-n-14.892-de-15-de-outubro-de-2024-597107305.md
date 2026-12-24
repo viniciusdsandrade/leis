@@ -31,8 +31,24 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO MIRANTE LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO NAGIB HAICKEL</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO SOUSÂNDRADE DE APOIO AO DESENVOLVIMENTO DA UNIVERSIDADE FEDERAL DO MARANHÃO</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CIDADE SÃO LUIS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>SAMCLER COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR</p><p>(EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>SISTEMA ALELUIA DE COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>AURORA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>KENEDY BATISTA MENEZES LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESISTENTE</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CURIMÃ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>DESISTENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INABILITADA</p></td>      <td rowspan="1" colspan="1"><p>L DE J DOS SANTOS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>INABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° LUGAR | RÁDIO MIRANTE LTDA. | HABILITADA |
+| 2° LUGAR | FUNDAÇÃO NAGIB HAICKEL | HABILITADA |
+| 3° LUGAR | FUNDAÇÃO SOUSÂNDRADE DE APOIO AO DESENVOLVIMENTO DA UNIVERSIDADE FEDERAL DO MARANHÃO | HABILITADA |
+| 4° LUGAR<br>(EMPATE) | RÁDIO CIDADE SÃO LUIS LTDA. | HABILITADA |
+| 4° LUGAR<br>(EMPATE) | SAMCLER COMUNICAÇÃO LTDA. | HABILITADA |
+| 4° LUGAR<br>(EMPATE) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA. | HABILITADA |
+| 7° LUGAR | SISTEMA ALELUIA DE COMUNICAÇÃO LTDA. | HABILITADA |
+| 8° LUGAR (EMPATE) | AURORA FM LTDA. | HABILITADA |
+| 8° LUGAR (EMPATE) | KENEDY BATISTA MENEZES LTDA. | HABILITADA |
+| DESISTENTE | RÁDIO CURIMÃ LTDA. | DESISTENTE |
+| INABILITADA | L DE J DOS SANTOS LTDA. | INABILITADA |
 
 ## ANEXO II — Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 233/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.008523/2020-25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO MIRANTE LTDA..</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 233/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.008523/2020-25 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO MIRANTE LTDA.. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

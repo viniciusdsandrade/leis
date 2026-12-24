@@ -29,7 +29,9 @@ Considerando a avaliação da Coordenação Geral de Atenção Especializada do 
 
 **Art. 1º** Fica reabilitado o Hospital do Câncer de Maringá, localizado no município de Maringá/PR, como Unidade de Assistência de Alta Complexidade em Oncologia (UNACON), com Serviços de Radioterapia e Hematologia (Código 17.07 e 17.08).
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>HABILITAÇÃO</p></td></tr><tr><td><p>PR</p></td><td><p>Maringá</p></td><td><p>Hospital do Câncer de Maringá</p></td><td><p>2586169</p></td><td><p>78.189.537/0001-39</p></td><td><p>UNACON com Serviços de Radioterapia e Hematologia</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | CNPJ | HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| PR | Maringá | Hospital do Câncer de Maringá | 2586169 | 78.189.537/0001-39 | UNACON com Serviços de Radioterapia e Hematologia |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

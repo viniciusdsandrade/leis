@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52773/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52773/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52773"
-sha256_texto: "ac709b54670c3cb82d95e0b87deb65441b0064fe0f94a04fe4b20fcfe43f2da7"
+sha256_texto: "747cfc399262dff9fdedbfc7bf734cd556733806db68f20cdcc96bd6e5720735"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 271, de 21 de maio de 2014
@@ -25,7 +25,14 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>54.837.273/0001-14</p>    </td>    <td>    <p>L.J. COMERCIO E    CONSTRUCOES LTDA - EPP</p>    </td>    <td>    <p>16152.720083/2014-67</p>    </td>   </tr>   <tr>    <td>    <p>60.568.573/0001-48</p>    </td>    <td>    <p>SAN SIRO INTERNATIONAL    INDUSTRIAS DE PARAFUSOS LIMITADA</p>    </td>    <td>    <p>16152.720084/2014-10</p>    </td>   </tr>   <tr>    <td>    <p>62.415.096/0001-06</p>    </td>    <td>    <p>SAN SIRO PARAFUSOS E    METALURGIA LIMITADA - EPP</p>    </td>    <td>    <p>16152.720085/2014-56</p>    </td>   </tr>   <tr>    <td>    <p>60.536.562/0001-86</p>    </td>    <td>    <p>CARELU ESTOFADOS E    DECORACOES LTDA - ME</p>    </td>    <td>    <p>16152.720086/2014-09</p>    </td>   </tr>   <tr>    <td>    <p>59.797.837/0001-56</p>    </td>    <td>    <p>PROCEDE INFORMATICA LTDA</p>    </td>    <td>    <p>16152.720087/2014-45</p>    </td>   </tr>   <tr>    <td>    <p>00.989.712/0001-85</p>    </td>    <td>    <p>MJ PARTICIPACAO E    EMPREENDIMENTOS LTDA - ME</p>    </td>    <td>    <p>16152.720088/2014-90</p>    </td>   </tr>  </table>
+| CNPJ | NOME | Processo |
+| --- | --- | --- |
+| 54.837.273/0001-14 | L.J. COMERCIO E CONSTRUCOES LTDA - EPP | 16152.720083/2014-67 |
+| 60.568.573/0001-48 | SAN SIRO INTERNATIONAL INDUSTRIAS DE PARAFUSOS LIMITADA | 16152.720084/2014-10 |
+| 62.415.096/0001-06 | SAN SIRO PARAFUSOS E METALURGIA LIMITADA - EPP | 16152.720085/2014-56 |
+| 60.536.562/0001-86 | CARELU ESTOFADOS E DECORACOES LTDA - ME | 16152.720086/2014-09 |
+| 59.797.837/0001-56 | PROCEDE INFORMATICA LTDA | 16152.720087/2014-45 |
+| 00.989.712/0001-85 | MJ PARTICIPACAO E EMPREENDIMENTOS LTDA - ME | 16152.720088/2014-90 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

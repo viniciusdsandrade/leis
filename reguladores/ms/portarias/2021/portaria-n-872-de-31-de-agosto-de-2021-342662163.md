@@ -37,4 +37,7 @@ SERGIO YOSHIMASA OKANE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Valor remanejamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>520140</p></td>      <td rowspan="1" colspan="1"><p>Aparecida de Goiânia</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>-40.844,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>520870</p></td>      <td rowspan="1" colspan="1"><p>Goiânia</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>40.844,72</p></td>     </tr>    </tbody>   </table>
+| UF | Código IBGE | Município | Gestão | Valor remanejamento |
+| --- | --- | --- | --- | --- |
+| GO | 520140 | Aparecida de Goiânia | Municipal | -40.844,72 |
+| GO | 520870 | Goiânia | Municipal | 40.844,72 |

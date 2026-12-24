@@ -29,7 +29,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica reabilitado como Unidade de Assistência de Alta Complexidade em Oncologia (UNACON), com Serviço de Hematologia, código de habilitação 17.08, o estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>TIPO DE HABILITAÇÃO</p></td><td><p>CÓDIGO DA HABILITAÇÃO</p></td></tr><tr><td><p>Hospital Geral de Fortaleza/Secretaria Estadual de Saúde do Ceará/ Fortaleza/CE</p><p></p></td><td><p>2497654</p></td><td><p>07.954.571/0014-29</p></td><td><p>UNACON com serviço de Hematologia</p></td><td><p>17.08</p></td></tr></table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| Hospital Geral de Fortaleza/Secretaria Estadual de Saúde do Ceará/ Fortaleza/CE | 2497654 | 07.954.571/0014-29 | UNACON com serviço de Hematologia | 17.08 |
 
 **Art. 2º** Fica estabelecido que não haverá alocação de recurso financeiro para essa reabilitação.
 

@@ -57,8 +57,12 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410690</p></td>      <td rowspan="1" colspan="1"><p>CURITIBA</p></td>      <td rowspan="1" colspan="1"><p>CLÍNICA EVANGÉLICO</p></td>      <td rowspan="1" colspan="1"><p>0015377</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>15.05 - ATENÇÃO ESPECIALIZADA EM DRC COM DIÁLISE PERITONEAL</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | 410690 | CURITIBA | CLÍNICA EVANGÉLICO | 0015377 | MUNICIPAL | 15.05 - ATENÇÃO ESPECIALIZADA EM DRC COM DIÁLISE PERITONEAL |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410690</p></td>      <td rowspan="1" colspan="1"><p>CURITIBA</p></td>      <td rowspan="1" colspan="1"><p>COMPLEXO HOSPITAL DE CLÍNICAS</p></td>      <td rowspan="1" colspan="1"><p>2384299</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>15.05 - ATENÇÃO ESPECIALIZADA EM DRC COM DIÁLISE PERITONEAL</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | 410690 | CURITIBA | COMPLEXO HOSPITAL DE CLÍNICAS | 2384299 | MUNICIPAL | 15.05 - ATENÇÃO ESPECIALIZADA EM DRC COM DIÁLISE PERITONEAL |

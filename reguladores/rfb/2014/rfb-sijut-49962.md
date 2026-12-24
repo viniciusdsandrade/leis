@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49962/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49962/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49962"
-sha256_texto: "99129f0955a22233b984071a0feb1b08c4d3e6af3fb0efee141696d675e4c3e4"
+sha256_texto: "d8e17ffecce8eb2588043d4a4aa8b14e25017bf962f60673bc26b87cd08cdf81"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 6, de 10 de fevereiro de 2014
@@ -39,4 +39,4 @@ ANEXO ÚNICO
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>65.824.666/0001-00 </p>    </td>   </tr>  </table>
+65.824.666/0001-00

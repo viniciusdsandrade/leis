@@ -23,7 +23,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1o** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista na Lei no 9.964, de 10 de abril de 2000, em seu artigo 3º, inciso VI e em seu artigo 5º, incisos I, II, V e XI, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme proposta exarada no processo administrativo a seguir indicado.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>NOME EMPRESARIAL</p></td><td><p>PROCESSO</p></td><td><p>DT. EFEITO</p></td></tr><tr><td><p>61.575.734/0001-93</p></td><td><p>AUTO VIAÇÃO SÃO LUIZ LTDA</p></td><td><p>16191.010.346/2019-74</p></td><td><p>01/06/2020</p></td></tr></table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 61.575.734/0001-93 | AUTO VIAÇÃO SÃO LUIZ LTDA | 16191.010.346/2019-74 | 01/06/2020 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -29,4 +29,15 @@ RAFAEL JOSE BOTELHO FARIA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Calendário de Atividades Aeroportos Coordenados e Facilitados</p><p>Resolução nº 682/2022</p></td>      <td rowspan="1" colspan="1"><p>Temporada Verão 2024 (V24)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da Declaração de Capacidade</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da Lista de Histórico de Slots (SHL)</p></td>      <td rowspan="1" colspan="1"><p>11/09/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limite para Validação dos Históricos de Slots (AHD)</p></td>      <td rowspan="1" colspan="1"><p>28/09/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limite para a Submissão Inicial (ISD)</p></td>      <td rowspan="1" colspan="1"><p>05/10/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da Alocação Inicial (SAL)</p></td>      <td rowspan="1" colspan="1"><p>02/11/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conferência Internacional de Slots (SC)</p></td>      <td rowspan="1" colspan="1"><p>14/11/2023 a 17/11/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Limite para Devolução de Séries de Slots (SRD)</p></td>      <td rowspan="1" colspan="1"><p>15/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conferência Nacional de Slots (SCB)</p></td>      <td rowspan="1" colspan="1"><p>17/01/2024 a 19/01/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação da Base de Referência (BDR)</p></td>      <td rowspan="1" colspan="1"><p>31/01/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vigência da Temporada</p></td>      <td rowspan="1" colspan="1"><p>31/03/2024 a 26/10/2024</p></td>     </tr>    </tbody>   </table>
+| Calendário de Atividades Aeroportos Coordenados e Facilitados<br>Resolução nº 682/2022 | Temporada Verão 2024 (V24) |
+| --- | --- |
+| Divulgação da Declaração de Capacidade | 04/09/2023 |
+| Divulgação da Lista de Histórico de Slots (SHL) | 11/09/2023 |
+| Limite para Validação dos Históricos de Slots (AHD) | 28/09/2023 |
+| Limite para a Submissão Inicial (ISD) | 05/10/2023 |
+| Divulgação da Alocação Inicial (SAL) | 02/11/2023 |
+| Conferência Internacional de Slots (SC) | 14/11/2023 a 17/11/2023 |
+| Limite para Devolução de Séries de Slots (SRD) | 15/12/2023 |
+| Conferência Nacional de Slots (SCB) | 17/01/2024 a 19/01/2024 |
+| Divulgação da Base de Referência (BDR) | 31/01/2024 |
+| Vigência da Temporada | 31/03/2024 a 26/10/2024 |

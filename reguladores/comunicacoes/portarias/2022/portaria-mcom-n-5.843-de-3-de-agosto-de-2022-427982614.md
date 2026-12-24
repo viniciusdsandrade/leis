@@ -31,4 +31,9 @@ MAXIMILIANO SALVADORI MARTINHÃO
 
 ## ANEXO I — RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>CAMPO VERDE</p></td>      <td rowspan="1" colspan="1"><p>41 (quarenta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R07933</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>ITIQUIRA (Ouro Branco)</p></td>      <td rowspan="1" colspan="1"><p>41 (quarenta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R07958</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>NOVA OLÍMPIA</p></td>      <td rowspan="1" colspan="1"><p>41 (quarenta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R07963</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>ROSÁRIO OESTE</p></td>      <td rowspan="1" colspan="1"><p>41 (quarenta e um)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R07971</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| MT | CAMPO VERDE | 41 (quarenta e um) | Primário | SEQ-R07933 |
+| MT | ITIQUIRA (Ouro Branco) | 41 (quarenta e um) | Primário | SEQ-R07958 |
+| MT | NOVA OLÍMPIA | 41 (quarenta e um) | Primário | SEQ-R07963 |
+| MT | ROSÁRIO OESTE | 41 (quarenta e um) | Primário | SEQ-R07971 |

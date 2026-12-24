@@ -21,7 +21,9 @@ O PRESIDENTE SUBSTITUTO DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuiçõe
 
 **Art.1º** Esta portaria certifica que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo nº 01420.100313/2023-83:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Comunidade</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Estado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COMPRA FIADO</p></td>      <td rowspan="1" colspan="1"><p>GILBUÉS</p></td>      <td rowspan="1" colspan="1"><p>PI</p></td>     </tr>    </tbody>   </table>
+| Comunidade | Município | Estado |
+| --- | --- | --- |
+| COMPRA FIADO | GILBUÉS | PI |
 
 **Art.2º** Fica autorizado o registro da presente certificação no Livro de Cadastro Geral nº 20, sob o nº 2934, às fls.157.
 

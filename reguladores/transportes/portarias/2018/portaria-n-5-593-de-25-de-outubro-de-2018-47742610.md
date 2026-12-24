@@ -39,10 +39,20 @@ RELATÓRIO DE ACOMPANHAMENTO DO 2º TRIMESTRE DE TELETRABALHO
 
 2\. Avaliação dos servidores por área
 
-<table><tr></tr><tr><td><p>Unidade</p></td><td><p>Total de servidores</p></td><td><p>Quantidade de servidores que participaram da experiência (a)*</p></td><td><p>Quantidade de servidores que participaram e atenderam aos requisitos exigidos nas demandas</p></td><td><p>% que atenderam os requisitos exigidos nas demandas (b/a)* 100</p></td></tr><tr><td><p>AUDINT</p></td><td><p>15</p></td><td><p>10</p></td><td><p>10</p></td><td><p>100</p></td></tr><tr><td><p>TOTAL DE HORAS ACUMULADAS EM REGIME DE TELETRABALHO NO 2º TRIMESTRE</p></td><td><p>776</p></td></tr></table>
+| Unidade | Total de servidores | Quantidade de servidores que participaram da experiência (a)\* | Quantidade de servidores que participaram e atenderam aos requisitos exigidos nas demandas | % que atenderam os requisitos exigidos nas demandas (b/a)\* 100 |
+| --- | --- | --- | --- | --- |
+| AUDINT | 15 | 10 | 10 | 100 |
+| TOTAL DE HORAS ACUMULADAS EM REGIME DE TELETRABALHO NO 2º TRIMESTRE | 776 |  |  |  |
 
 \* Respeitou-se o limite de 30% dos servidores em regime de Teletrabalho simultâneo
 
 3\. Avaliação das atividades
 
-<table><tr></tr><tr><td><p>Unidade</p></td><td><p>Atividade</p></td><td><p>Ganho de produtividade esperado na atividade</p></td><td><p>Total de ocorrências em teletrabalho</p></td><td><p>Total de ocorrências que atenderam aos requisitos exigidos nas demanda</p></td></tr><tr><td><p>AUDINT</p></td><td><p>Elaboração de Manual</p></td><td><p>15%</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Nota Técnica de baixa complexidade</p></td><td><p>15%</p></td><td><p>77</p></td><td><p>77</p></td></tr><tr><td></td><td><p>Nota Técnica de média complexidade</p></td><td><p>15%</p></td><td><p>6</p></td><td><p>6</p></td></tr><tr><td></td><td><p>Parecer em Reconhecimento de Dívida</p></td><td><p>15%</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Relatório Preliminar de Auditoria</p></td><td><p>15%</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Relatório Final de Auditoria</p></td><td><p>15%</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| Unidade | Atividade | Ganho de produtividade esperado na atividade | Total de ocorrências em teletrabalho | Total de ocorrências que atenderam aos requisitos exigidos nas demanda |
+| --- | --- | --- | --- | --- |
+| AUDINT | Elaboração de Manual | 15% | 2 | 2 |
+|  | Nota Técnica de baixa complexidade | 15% | 77 | 77 |
+|  | Nota Técnica de média complexidade | 15% | 6 | 6 |
+|  | Parecer em Reconhecimento de Dívida | 15% | 1 | 1 |
+|  | Relatório Preliminar de Auditoria | 15% | 2 | 2 |
+|  | Relatório Final de Auditoria | 15% | 1 | 1 |

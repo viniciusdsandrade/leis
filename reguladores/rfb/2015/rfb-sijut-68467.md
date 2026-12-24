@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68467/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68467/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68467"
-sha256_texto: "b311fbe0b7f2110374a07f6f2fb2810f16b9230e45fcc04c41d8e984aa56327a"
+sha256_texto: "29e817888fb7c486477ba8b163209954c2140755d6f47bc334e57f1542fb8650"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 88, de 9 de outubro de 2015
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA/PR, no uso das atribuições
 
 Art. Único - Declarar CANCELADA a seguinte Certidão Positiva Com Efeitos de Negativa de Débitos Relativos às Contribuições Previdenciárias e às de Terceiros, emitida com erro de dados, em nome de ARTIBA INCORPORAÇÕES IMOBILIÁRIAS LTDA. - ME – CEI nº 51.217.08852/74 :
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Número  			de Controle</p>  		</td>  		<td>  			<p>Data  			de Emissão</p>  		</td>  		<td>  			<p>Local  			de Emissão</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>224362014-88888852</p>  		</td>  		<td>  			<p>04/09/2014</p>  		</td>  		<td>  			<p>RFB</p>  		</td>  	</tr>  </table>
+| Número de Controle | Data de Emissão | Local de Emissão |
+| --- | --- | --- |
+| 224362014-88888852 | 04/09/2014 | RFB |
 
 ARTHUR CEZAR ROCHA CAZELLA

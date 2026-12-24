@@ -33,6 +33,23 @@ CARLOS ALBERTO FRANCO FRANÇA
 
 "..............................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>............................................................................................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EUA</p></td>      <td rowspan="1" colspan="1"><p>Atlanta</p></td>      <td rowspan="1" colspan="1"><p>46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Boston - FCG</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Chicago</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Hartford</p></td>      <td rowspan="1" colspan="1"><p>47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Houston</p></td>      <td rowspan="1" colspan="1"><p>49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Los Angeles</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Miami</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nova York</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Orlando</p></td>      <td rowspan="1" colspan="1"><p>44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>São Francisco</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Washington</p></td>      <td rowspan="1" colspan="1"><p>47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>.................................................................................................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>França</p></td>      <td rowspan="1" colspan="1"><p>Marselha</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Paris - FCG</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">............................................................................................................................</td></tr>
+<tr><td>EUA</td><td>Atlanta</td><td>46</td></tr>
+<tr><td></td><td>Boston - FCG</td><td>53</td></tr>
+<tr><td></td><td>Chicago</td><td>53</td></tr>
+<tr><td></td><td>Hartford</td><td>47</td></tr>
+<tr><td></td><td>Houston</td><td>49</td></tr>
+<tr><td></td><td>Los Angeles</td><td>62</td></tr>
+<tr><td></td><td>Miami</td><td>53</td></tr>
+<tr><td></td><td>Nova York</td><td>80</td></tr>
+<tr><td></td><td>Orlando</td><td>44</td></tr>
+<tr><td></td><td>São Francisco</td><td>73</td></tr>
+<tr><td></td><td>Washington</td><td>47</td></tr>
+<tr><td colspan="3">.................................................................................................................................</td></tr>
+<tr><td>França</td><td>Marselha</td><td>55</td></tr>
+<tr><td></td><td>Paris - FCG</td><td>62</td></tr>
+</table>
 
 "(NR)

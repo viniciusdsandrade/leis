@@ -23,7 +23,13 @@ Permutas de Cargos e Funções Comissionadas do Poder Executivo Federal junto ao
 
 **Art. 1º** Considerando o disposto no artigo nº 16 do Decreto 9.739, de 28 de março de 2019, ficam efetivadas as seguintes permutas entre cargos em comissão do Grupo - Direção e Assessoramento Superiores - DAS e Funções Comissionadas do Poder Executivo - FCPE, no âmbito da estrutura organizacional desta Autarquia, conforme discriminado abaixo:
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>UNIDADE ORGANIZACIONAL</p></td><td rowspan="1" colspan="2"><p>DAS/FCPE/NÍVEL</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Situação Atual</p></td><td rowspan="1" colspan="1"><p>Situação Nova</p></td></tr><tr><td rowspan="1" colspan="1"><p>Coordenação-Geral de Auditoria e Fiscalização- CGAFI - DAFN</p></td><td rowspan="1" colspan="1"><p>FCPE-101.4</p></td><td rowspan="1" colspan="1"><p>DAS-101.4</p></td></tr><tr><td rowspan="1" colspan="1"><p>Procuradoria Federal Especializada - PFESP</p></td><td rowspan="1" colspan="1"><p>DAS-101.4</p></td><td rowspan="1" colspan="1"><p>FCPE-101.4</p></td></tr></tbody></table>
+<table>
+<tr></tr>
+<tr><td>UNIDADE ORGANIZACIONAL</td><td colspan="2">DAS/FCPE/NÍVEL</td></tr>
+<tr><td></td><td>Situação Atual</td><td>Situação Nova</td></tr>
+<tr><td>Coordenação-Geral de Auditoria e Fiscalização- CGAFI - DAFN</td><td>FCPE-101.4</td><td>DAS-101.4</td></tr>
+<tr><td>Procuradoria Federal Especializada - PFESP</td><td>DAS-101.4</td><td>FCPE-101.4</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor a partir de 10 de novembro de 2020.
 

@@ -45,8 +45,41 @@ EDUARDO PAZUELLO
 
 ## ANEXO I — RELAÇÃO DOS MUNICÍPIOS BLOQUEADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código Município (IBGE)</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>120043</p></td>      <td rowspan="1" colspan="1"><p>Santa Rosa do Purus</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>316340</p></td>      <td rowspan="1" colspan="1"><p>São José do Goiabal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>316560</p></td>      <td rowspan="1" colspan="1"><p>Senador Cortês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>311380</p></td>      <td rowspan="1" colspan="1"><p>Carmesia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>311490</p></td>      <td rowspan="1" colspan="1"><p>Casa Grande</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>310330</p></td>      <td rowspan="1" colspan="1"><p>Aracitaba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410270</p></td>      <td rowspan="1" colspan="1"><p>Barra do Jacaré</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>421505</p></td>      <td rowspan="1" colspan="1"><p>Rio Rufino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>420417</p></td>      <td rowspan="1" colspan="1"><p>Cerro Negro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430087</p></td>      <td rowspan="1" colspan="1"><p>Ararica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>432035</p></td>      <td rowspan="1" colspan="1"><p>Sentinela do Sul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>510035</p></td>      <td rowspan="1" colspan="1"><p>Alto Boa Vista</p></td>     </tr>    </tbody>   </table>
+| UF | Código Município (IBGE) | Município |
+| --- | --- | --- |
+| AC | 120043 | Santa Rosa do Purus |
+| MG | 316340 | São José do Goiabal |
+| MG | 316560 | Senador Cortês |
+| MG | 311380 | Carmesia |
+| MG | 311490 | Casa Grande |
+| MG | 310330 | Aracitaba |
+| PR | 410270 | Barra do Jacaré |
+| SC | 421505 | Rio Rufino |
+| SC | 420417 | Cerro Negro |
+| RS | 430087 | Ararica |
+| RS | 432035 | Sentinela do Sul |
+| MT | 510035 | Alto Boa Vista |
 
 ## ANEXO II — RELAÇÃO DOS MUNICÍPIOS DESBLOQUEADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código Município (IBGE)</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>110080</p></td>      <td rowspan="1" colspan="1"><p>Candeias do Jamari</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130280</p></td>      <td rowspan="1" colspan="1"><p>Maraa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>317030</p></td>      <td rowspan="1" colspan="1"><p>Umburatiba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314700</p></td>      <td rowspan="1" colspan="1"><p>Paracatu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314370</p></td>      <td rowspan="1" colspan="1"><p>Morro do Pilar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>314055</p></td>      <td rowspan="1" colspan="1"><p>Mata Verde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>310163</p></td>      <td rowspan="1" colspan="1"><p>Alfredo Vasconcelos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>310680</p></td>      <td rowspan="1" colspan="1"><p>Bias Fortes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>320270</p></td>      <td rowspan="1" colspan="1"><p>Itaguacu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>330330</p></td>      <td rowspan="1" colspan="1"><p>Niteroi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>350310</p></td>      <td rowspan="1" colspan="1"><p>Arandu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>352760</p></td>      <td rowspan="1" colspan="1"><p>Luis Antonio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410340</p></td>      <td rowspan="1" colspan="1"><p>Cafeara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>411065</p></td>      <td rowspan="1" colspan="1"><p>Iracema do Oeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412320</p></td>      <td rowspan="1" colspan="1"><p>Santa Cecilia do Pavao</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>421895</p></td>      <td rowspan="1" colspan="1"><p>Urupema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430140</p></td>      <td rowspan="1" colspan="1"><p>Arvorezinha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>432132</p></td>      <td rowspan="1" colspan="1"><p>Taquarucu do Sul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>521645</p></td>      <td rowspan="1" colspan="1"><p>Perolandia</p></td>     </tr>    </tbody>   </table>
+| UF | Código Município (IBGE) | Município |
+| --- | --- | --- |
+| RO | 110080 | Candeias do Jamari |
+| AM | 130280 | Maraa |
+| MG | 317030 | Umburatiba |
+| MG | 314700 | Paracatu |
+| MG | 314370 | Morro do Pilar |
+| MG | 314055 | Mata Verde |
+| MG | 310163 | Alfredo Vasconcelos |
+| MG | 310680 | Bias Fortes |
+| ES | 320270 | Itaguacu |
+| RJ | 330330 | Niteroi |
+| SP | 350310 | Arandu |
+| SP | 352760 | Luis Antonio |
+| PR | 410340 | Cafeara |
+| PR | 411065 | Iracema do Oeste |
+| PR | 412320 | Santa Cecilia do Pavao |
+| SC | 421895 | Urupema |
+| RS | 430140 | Arvorezinha |
+| RS | 432132 | Taquarucu do Sul |
+| GO | 521645 | Perolandia |

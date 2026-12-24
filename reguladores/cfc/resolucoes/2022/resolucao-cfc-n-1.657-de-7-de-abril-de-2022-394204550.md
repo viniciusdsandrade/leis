@@ -25,7 +25,23 @@ O CONSELHO FEDERAL DE CONTABILIDADE, no exercício de suas atribuições legais 
 
 Suplementação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Conta</strong></p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e encargos</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>Benefícios a pessoal</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.03.</p></td>      <td rowspan="1" colspan="1"><p>Vale transporte</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>841.250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>841.250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03</p></td>      <td rowspan="1" colspan="1"><p>Diárias</p></td>      <td rowspan="1" colspan="1"><p>272.250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04</p></td>      <td rowspan="1" colspan="1"><p>Passagens</p></td>      <td rowspan="1" colspan="1"><p>569.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5</p></td>      <td rowspan="1" colspan="1"><p>Transferências correntes</p></td>      <td rowspan="1" colspan="1"><p>1.130.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.5.01.01</p></td>      <td rowspan="1" colspan="1"><p>Subvenções</p></td>      <td rowspan="1" colspan="1"><p>1.130.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>2.050.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4</p></td>      <td rowspan="1" colspan="1"><p>Transferências de capital</p></td>      <td rowspan="1" colspan="1"><p>2.050.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4.01.01</p></td>      <td rowspan="1" colspan="1"><p>Auxílios</p></td>      <td rowspan="1" colspan="1"><p>2.050.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>4.031.250,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Conta</strong></td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3.1.1</td><td>Pessoal e encargos</td><td>10.000,00</td></tr>
+<tr><td>6.3.1.1.01</td><td>Benefícios a pessoal</td><td>10.000,00</td></tr>
+<tr><td>6.3.1.1.01.03.</td><td>Vale transporte</td><td>10.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>841.250,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>841.250,00</td></tr>
+<tr><td>6.3.1.3.02.03</td><td>Diárias</td><td>272.250,00</td></tr>
+<tr><td>6.3.1.3.02.04</td><td>Passagens</td><td>569.000,00</td></tr>
+<tr><td>6.3.1.5</td><td>Transferências correntes</td><td>1.130.000,00</td></tr>
+<tr><td>6.3.1.5.01.01</td><td>Subvenções</td><td>1.130.000,00</td></tr>
+<tr><td>6.3.2</td><td>Despesas de capital</td><td>2.050.000,00</td></tr>
+<tr><td>6.3.2.4</td><td>Transferências de capital</td><td>2.050.000,00</td></tr>
+<tr><td>6.3.2.4.01.01</td><td>Auxílios</td><td>2.050.000,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>4.031.250,00</td></tr>
+</table>
 
 **Art. 2º** Será utilizado como fonte de recurso o Superávit Financeiro de Exercício Anterior.
 

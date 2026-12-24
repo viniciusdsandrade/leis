@@ -29,7 +29,10 @@ I - o campo referente ao Estado de Pernambuco, com o item 1:
 
 "
 
-<table><tr></tr><tr><td><p>Unidade Federada: PERNAMBUCO</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>PE</p></td><td><p>33.000.167/1111-08</p></td><td><p>0140241-28</p></td><td><p>Petróleo Brasileiro S.A. - PETROBRAS</p></td></tr></table>
+| Unidade Federada: PERNAMBUCO |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | PE | 33.000.167/1111-08 | 0140241-28 | Petróleo Brasileiro S.A. - PETROBRAS |
 
 ";
 
@@ -37,7 +40,10 @@ II - o item 4, no campo referente ao Estado do Rio Grande do Norte:
 
 "
 
-<table><tr></tr><tr><td><p>Unidade Federada: RIO GRANDE DO NORTE</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>4</p></td><td><p>RN</p></td><td><p>06.248.349/0016-00</p></td><td><p>20.210.248-3</p></td><td><p>Transportadora Associada de Gás S.A. - TAG</p></td></tr></table>
+| Unidade Federada: RIO GRANDE DO NORTE |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 4 | RN | 06.248.349/0016-00 | 20.210.248-3 | Transportadora Associada de Gás S.A. - TAG |
 
 ".
 

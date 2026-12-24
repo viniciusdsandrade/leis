@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde do Departamento 
 
 **Art. 1º** Fica habilitada a Clínica de Nefrologia de Açailândia como Unidade Especializada em DRC com TRS/Diálise Tipo IV com hemodiálise, código 15.13:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome/Razão Social/Município/UF</p></td></tr><tr><td><p>14.271.298/0001-89</p></td><td><p>7965214</p></td><td><p>CNA CLINICA DE NEFROLOGIA DE ACAILANDIA/ CNA CLINICA DE NEFROLOGIA DE ACAILANDIA LTDA ME/ ACAILANDIA/ MA</p></td></tr></table>
+| CNPJ | CNES | Nome/Razão Social/Município/UF |
+| --- | --- | --- |
+| 14.271.298/0001-89 | 7965214 | CNA CLINICA DE NEFROLOGIA DE ACAILANDIA/ CNA CLINICA DE NEFROLOGIA DE ACAILANDIA LTDA ME/ ACAILANDIA/ MA |
 
 **Art. 2º** - Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação - FAEC no montante anual de R$ 3.172.248,36 (três milhões, cento e setenta e dois mil duzentos e quarenta e oito reais e trinta e seis centavos), ao Estado do Maranhão, destinado ao custeio da Nefrologia.
 

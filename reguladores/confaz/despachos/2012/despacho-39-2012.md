@@ -27,14 +27,21 @@ baixado_em: 2026-11-28
 
 **1.EscolaPolitécnica de Minas Gerais – POLIMIG**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           DT Rio Comércio e  Serviços Ltda      </p><p></p>            </td>   <td>    <p>           39.065.966/0001-42      </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número POL0862012, nome: PS 2000 PAF, versão: 7.00,  código MD-5: ACF9E10E0067A8BF3A01598B5FDFB65D *PDV      </p><p></p>            </td>  </tr><tr><td>    <p>           Soft-Line Araçatuba  Soluções em Tecnologia da Informação Ltda ME      </p><p></p>            </td>   <td>    <p>           59.763.490/0001-20      </p><p></p>            </td>   <td>    <p>           Laudo de Análise  Funcional de PAF-ECF número POL0332012, nome: Combus-SL, versão: 5.2, código  MD-5: 2D7ACF926F8046AF01DB41BB2752DB62 *MENUPAF      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DT Rio Comércio e Serviços Ltda | 39.065.966/0001-42 | Laudo de Análise Funcional de PAF-ECF número POL0862012, nome: PS 2000 PAF, versão: 7.00, código MD-5: ACF9E10E0067A8BF3A01598B5FDFB65D \*PDV |
+| Soft-Line Araçatuba Soluções em Tecnologia da Informação Ltda ME | 59.763.490/0001-20 | Laudo de Análise Funcional de PAF-ECF número POL0332012, nome: Combus-SL, versão: 5.2, código MD-5: 2D7ACF926F8046AF01DB41BB2752DB62 \*MENUPAF |
 
 **2.** Fundação EducacionalSerra dos Órgãos – FESO
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           New Choice Informática Ltda      </p><p></p>            </td>   <td>    <p>           02.077.111/0001-21      </p><p></p>            </td>   <td>    <p>           Laudo de  Análise Funcional de PAF-ECF número FSO0052012, nome: CHOICE PDV, versão:  3.0.5.0, código MD-5: 97c247e52b86f7d3d0f7d3d0f432c77dcb0b44      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| New Choice Informática Ltda | 02.077.111/0001-21 | Laudo de Análise Funcional de PAF-ECF número FSO0052012, nome: CHOICE PDV, versão: 3.0.5.0, código MD-5: 97c247e52b86f7d3d0f7d3d0f432c77dcb0b44 |
 
 **3.** Fundação InstitutoNacional de Telecomunicações – INATEL
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           SBF Comércio de Produtos Esportivos Ltda      </p><p></p>            </td>   <td>    <p>           06.347.409/0001-65      </p><p></p>            </td>   <td>    <p>           Laudo de  Análise Funcional de PAF-ECF número INA0162012, nome: Sistema de Automação de  Lojas, versão: 9.8, código MD-5: 70657f5baaafed37985b2540cfaa4039      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SBF Comércio de Produtos Esportivos Ltda | 06.347.409/0001-65 | Laudo de Análise Funcional de PAF-ECF número INA0162012, nome: Sistema de Automação de Lojas, versão: 9.8, código MD-5: 70657f5baaafed37985b2540cfaa4039 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -39,7 +39,9 @@ CÓRNEA/ESCLERA: 24.07
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 23 ES 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Marcos Rogério Arantes Andião, oftalmologista, CRM 9187 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 23 ES 06
+
+I - responsável técnico: Marcos Rogério Arantes Andião, oftalmologista, CRM 9187 - ES.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -47,7 +49,11 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 23 RJ 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Bruno Fernandes Vargas, ortopedista e traumatologista, CRM 52998613-RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Marcos Henrique Cockrane Prangel, ortopedista e traumatologista, CRM 52820164-RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 23 RJ 18
+
+I - responsável técnico: Bruno Fernandes Vargas, ortopedista e traumatologista, CRM 52998613-RJ;
+
+II - membro: Marcos Henrique Cockrane Prangel, ortopedista e traumatologista, CRM 52820164-RJ.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipes especializadas - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

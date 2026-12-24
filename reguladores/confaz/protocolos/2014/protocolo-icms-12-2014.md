@@ -33,7 +33,23 @@ P R O T O C O L O
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>detergentes líquidos, exceto para lavar roupa</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>3402</p> </td> <td> <p>outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto as da posição 34.01 e os produtos descritos nos itens 4, 5 e 5.1</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>3505.10.00, <br> 3506.91.20, <br> 3809.91.90, <br> 3905.12.00</p> </td> <td> <p>facilitadores e goma para passar roupa</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>2207</p> </td> <td> <p>álcool etílico para limpeza</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>2710.12.90</p> </td> <td> <p>óleo para conservação e limpeza de móveis e outros artigos de madeira</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>2801.10.00, <br> 2828.10.00, <br> 28.28, <br> 2933.69.11, <br> 2933.69.19, <br> 3808.94</p> </td> <td> <p>dicloro estabilizado; ácido tricloro isocianúrico; hipocloritos, hipoclorito de cálcio comercial, cloritos, hipobromitos, nas formas líquida, sólida, gasosa, em tabletes pó, granulado, pastilhas ou em tabletes e demais desinfetantes para uso em piscinas; cloradores flutuantes de qualquer tipo, tamanho ou composição</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>28.15</p> </td> <td> <p>limpador abrasivo e/ou soda cáustica em forma ou embalagem para uso direto de conteúdo igual ou inferior a 25 litros ou 25 kg</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>2827.32.00, <br> 2827.49.21, <br> 2833.22.00, <br> 2924.1</p> </td> <td> <p>floculantes clarificantes, decantadores à base de cloretos, oxicloretos, hidrocloretos; sulfatos de alumínio e outros sais de alumínio; todos na forma líquida, granulada, em pó, pastilhas, tabletes, todos utilizados em piscinas e em embalagem de conteúdo igual ou inferior a 25 litros ou 25 kg</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>2836.20.10, <br> 2836.30.00, <br> 2836.50.00</p> </td> <td> <p>barrilha leve, carbonatos de sódio, carbonato de cálcio; hidrogeno carbonato de sódio ou bicarbonado de sódio; todos utilizados em piscinas e em embalagem de conteúdo igual ou inferior a 25 kg</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>2923.90.90</p> </td> <td> <p>clarificante em embalagem de conteúdo igual ou inferior a 25 litros</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>2931.00.79, <br> 2931.90.79</p> </td> <td> <p>controlador de metais em embalagem de conteúdo igual ou inferior a 25 litros</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>3402.90.39</p> </td> <td> <p>limpa-bordas em embalagem de conteúdo igual ou inferior a 25 litros</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>2815.30.00, <br> 2842.10.90, <br> 2922.13, <br> 2923.90.90, <br> 3808.92, <br> 3808.93, <br> 3808.94, <br> 3808.99</p> </td> <td> <p>algicidas; removedores de gordura e oleosidade, à base de sais, peróxido-sulfato de sódio ou potássio; todos utilizados em piscinas e em embalagens de conteúdo igual ou inferior a 25 litros</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>3824.90.49</p> </td> <td> <p>produtos para limpeza pesada em embalagem de conteúdo igual ou inferior a 25 litros ou 25 kg</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>2806.10.20, <br> 2807.00.10, <br> 2809.20.1, <br> 3824.90.79</p> </td> <td> <p>redutor de pH: produtos em solução aquosa ou não, de ácidos clorídricos, sulfúrico, fosfórico, e outros redutores de pH da posição 3824.90.79, todos utilizados em piscinas e em embalagem de conteúdo igual ou inferior a 5 litros</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 5 | 3402.20.00 | detergentes líquidos, exceto para lavar roupa |
+| 6 | 3402 | outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto as da posição 34.01 e os produtos descritos nos itens 4, 5 e 5.1 |
+| 9 | 3505.10.00,<br>3506.91.20,<br>3809.91.90,<br>3905.12.00 | facilitadores e goma para passar roupa |
+| 14 | 2207 | álcool etílico para limpeza |
+| 15 | 2710.12.90 | óleo para conservação e limpeza de móveis e outros artigos de madeira |
+| 16 | 2801.10.00,<br>2828.10.00,<br>28.28,<br>2933.69.11,<br>2933.69.19,<br>3808.94 | dicloro estabilizado; ácido tricloro isocianúrico; hipocloritos, hipoclorito de cálcio comercial, cloritos, hipobromitos, nas formas líquida, sólida, gasosa, em tabletes pó, granulado, pastilhas ou em tabletes e demais desinfetantes para uso em piscinas; cloradores flutuantes de qualquer tipo, tamanho ou composição |
+| 19 | 28.15 | limpador abrasivo e/ou soda cáustica em forma ou embalagem para uso direto de conteúdo igual ou inferior a 25 litros ou 25 kg |
+| 21 | 2827.32.00,<br>2827.49.21,<br>2833.22.00,<br>2924.1 | floculantes clarificantes, decantadores à base de cloretos, oxicloretos, hidrocloretos; sulfatos de alumínio e outros sais de alumínio; todos na forma líquida, granulada, em pó, pastilhas, tabletes, todos utilizados em piscinas e em embalagem de conteúdo igual ou inferior a 25 litros ou 25 kg |
+| 23 | 2836.20.10,<br>2836.30.00,<br>2836.50.00 | barrilha leve, carbonatos de sódio, carbonato de cálcio; hidrogeno carbonato de sódio ou bicarbonado de sódio; todos utilizados em piscinas e em embalagem de conteúdo igual ou inferior a 25 kg |
+| 26 | 2923.90.90 | clarificante em embalagem de conteúdo igual ou inferior a 25 litros |
+| 27 | 2931.00.79,<br>2931.90.79 | controlador de metais em embalagem de conteúdo igual ou inferior a 25 litros |
+| 29 | 3402.90.39 | limpa-bordas em embalagem de conteúdo igual ou inferior a 25 litros |
+| 32 | 2815.30.00,<br>2842.10.90,<br>2922.13,<br>2923.90.90,<br>3808.92,<br>3808.93,<br>3808.94,<br>3808.99 | algicidas; removedores de gordura e oleosidade, à base de sais, peróxido-sulfato de sódio ou potássio; todos utilizados em piscinas e em embalagens de conteúdo igual ou inferior a 25 litros |
+| 34 | 3824.90.49 | produtos para limpeza pesada em embalagem de conteúdo igual ou inferior a 25 litros ou 25 kg |
+| 35 | 2806.10.20,<br>2807.00.10,<br>2809.20.1,<br>3824.90.79 | redutor de pH: produtos em solução aquosa ou não, de ácidos clorídricos, sulfúrico, fosfórico, e outros redutores de pH da posição 3824.90.79, todos utilizados em piscinas e em embalagem de conteúdo igual ou inferior a 5 litros |
 
 .”
 
@@ -41,7 +57,9 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>5.1</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>detergente líquido para lavar roupa</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 5.1 | 3402.20.00 | detergente líquido para lavar roupa |
 
 .”
 
@@ -59,7 +77,9 @@ Na cláusula primeira do Protocolo ICMS 12/14 de 21 de março de 2014, publicado
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>3402</p> </td> <td> <p>outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto as da posição 34.01 e os produtos descritos nos itens 4, 5 e 5.1</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 7 | 3402 | outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto as da posição 34.01 e os produtos descritos nos itens 4, 5 e 5.1 |
 
 ...”.
 
@@ -69,7 +89,9 @@ Na cláusula primeira do Protocolo ICMS 12/14 de 21 de março de 2014, publicado
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>3402</p> </td> <td> <p>outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto as da posição 34.01 e os produtos descritos nos itens 4, 5 e 5.1</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 6 | 3402 | outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto as da posição 34.01 e os produtos descritos nos itens 4, 5 e 5.1 |
 
 ...”.
 

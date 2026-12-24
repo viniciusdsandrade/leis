@@ -39,7 +39,11 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Universidade Estadual de Maringá - Laboratório Imunogenética da UEM</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 79.151.312/0001-56</p><p>CNES: 2586738</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Fundação Universidade Estadual de Maringá - Laboratório Imunogenética da UEM</td><td>CNPJ: 79.151.312/0001-56<br>CNES: 2586738</td></tr>
+</table>
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -47,7 +51,11 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Universidade Estadual de Maringá - Laboratório Imunogenética da UEM</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 79.151.312/0001-56</p><p>CNES: 2586738</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Fundação Universidade Estadual de Maringá - Laboratório Imunogenética da UEM</td><td>CNPJ: 79.151.312/0001-56<br>CNES: 2586738</td></tr>
+</table>
 
 **Art. 3º** A renovação de autorização e o recadastramento concedido por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

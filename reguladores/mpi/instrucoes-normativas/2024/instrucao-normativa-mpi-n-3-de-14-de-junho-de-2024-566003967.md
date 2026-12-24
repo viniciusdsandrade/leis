@@ -335,31 +335,104 @@ ELOY TERENA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Proposto:</p></td>      <td rowspan="1" colspan="1"><p>() Servidor</p></td>      <td rowspan="1" colspan="1"><p>() Assessor</p><p>Especial</p></td>      <td rowspan="1" colspan="1"><p>()</p><p>Convidado</p></td>      <td rowspan="1" colspan="1"><p>() Colaborador</p></td>      <td rowspan="1" colspan="1"><p>( ) Empregado Público</p></td>     </tr>    </tbody>   </table>
+| Proposto: | () Servidor | () Assessor<br>Especial | ()<br>Convidado | () Colaborador | ( ) Empregado Público |
+| --- | --- | --- | --- | --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>INDICAÇÃO DO PROPOSTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome completo:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade*:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Caso seja a primeira viagem do requerente, preencher os campos abaixo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da Mãe:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data de Nascimento:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número da Identidade:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão Emissor:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">INDICAÇÃO DO PROPOSTO:</td></tr>
+<tr><td>Nome completo:</td><td></td></tr>
+<tr><td>Cargo:</td><td></td></tr>
+<tr><td>Matrícula SIAPE:</td><td></td></tr>
+<tr><td>CPF:</td><td></td></tr>
+<tr><td>Unidade*:</td><td></td></tr>
+<tr><td>Telefone:</td><td></td></tr>
+<tr><td>E-mail:</td><td></td></tr>
+<tr><td colspan="2">Caso seja a primeira viagem do requerente, preencher os campos abaixo:</td></tr>
+<tr><td>Nome da Mãe:</td><td></td></tr>
+<tr><td>Data de Nascimento:</td><td></td></tr>
+<tr><td>Número da Identidade:</td><td></td></tr>
+<tr><td>Órgão Emissor:</td><td></td></tr>
+<tr><td>Sexo:</td><td></td></tr>
+</table>
 
 \*Unidade: Gabinetes / Secretaria / Departamento / Diretoria.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MOTIVO DA VIAGEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MOTIVO DA VIAGEM</td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>HÁ NECESSIDADE DO PAGAMENTO DE DIÁRIAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não. Justificativa:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">HÁ NECESSIDADE DO PAGAMENTO DE DIÁRIAS</td></tr>
+<tr><td>( )</td><td>Sim</td></tr>
+<tr><td>( )</td><td>Não. Justificativa:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DADOS BANCÁRIOS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banco nº:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agência:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta Corrente:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DADOS BANCÁRIOS:</td></tr>
+<tr><td>Banco nº:</td><td></td></tr>
+<tr><td>Agência:</td><td></td></tr>
+<tr><td>Conta Corrente:</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>DADOS DO ROTEIRO DA MISSÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cidade de Origem:</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Data da Ida:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cidade de Destino:</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Data da Volta:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Início das Atividades/Serviço</p></td>      <td rowspan="1" colspan="1"><p>Dia:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Hora:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Término da Atividade/Serviço</p></td>      <td rowspan="1" colspan="1"><p>Dia:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Hora:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">DADOS DO ROTEIRO DA MISSÃO:</td></tr>
+<tr><td>Cidade de Origem:</td><td colspan="2"></td><td>Data da Ida:</td><td></td></tr>
+<tr><td>Cidade de Destino:</td><td colspan="2"></td><td>Data da Volta:</td><td></td></tr>
+<tr><td>Início das Atividades/Serviço</td><td>Dia:</td><td></td><td>Hora:</td><td></td></tr>
+<tr><td>Término da Atividade/Serviço</td><td>Dia:</td><td></td><td>Hora:</td><td></td></tr>
+</table>
 
 OBS.: O início do horário da atividade/serviço, não deve ser confundido com horário do voo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>HÁ NECESSIDADE DA COMPRA DE PASSAGENS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não. Justificativa:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">HÁ NECESSIDADE DA COMPRA DE PASSAGENS</td></tr>
+<tr><td>( )</td><td>Sim</td></tr>
+<tr><td>( )</td><td>Não. Justificativa:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>SUGESTÃO DE VOOS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>IDA</p></td>      <td rowspan="1" colspan="2"><p>VOLTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Data:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Horário:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Horário:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">SUGESTÃO DE VOOS:</td></tr>
+<tr><td colspan="2">IDA</td><td colspan="2">VOLTA</td></tr>
+<tr><td>Data:</td><td></td><td>Data:</td><td></td></tr>
+<tr><td>Horário:</td><td></td><td>Horário:</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Anexado a este processo, documentos como convites formais, folders de cursos, agendas oficiais de autoridades, etc.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Sim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não. Justificativa:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Anexado a este processo, documentos como convites formais, folders de cursos, agendas oficiais de autoridades, etc.</td></tr>
+<tr><td>( )</td><td>Sim</td></tr>
+<tr><td>( )</td><td>Não. Justificativa:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Em caso de necessidade de Autorização Excepcional (*), utilize o campo abaixo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Hipóteses de deslocamentos da viagem, com justificativa consubstanciada para excepcionalidade da viagem.</p><p>De acordo com o disposto no art. 8º do Decreto nº 10.193, de 27 de dezembro de 2019.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="2"><p>I - por período superior a cinco dias contínuos;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Justifique:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="2"><p>II - em quantidade superior a trinta diárias intercaladas por pessoa no ano;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Justifique:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="2"><p>III - de mais de cinco pessoas para o mesmo evento;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Justifique:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="2"><p>IV - que envolvam o pagamento de diárias nos finais de semana;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Em caso de necessidade de Autorização Excepcional (*), utilize o campo abaixo:</td></tr>
+<tr><td colspan="3">Hipóteses de deslocamentos da viagem, com justificativa consubstanciada para excepcionalidade da viagem.<br>De acordo com o disposto no art. 8º do Decreto nº 10.193, de 27 de dezembro de 2019.</td></tr>
+<tr><td>( )</td><td colspan="2">I - por período superior a cinco dias contínuos;</td></tr>
+<tr><td colspan="2">Justifique:</td><td></td></tr>
+<tr><td>( )</td><td colspan="2">II - em quantidade superior a trinta diárias intercaladas por pessoa no ano;</td></tr>
+<tr><td colspan="2">Justifique:</td><td></td></tr>
+<tr><td>( )</td><td colspan="2">III - de mais de cinco pessoas para o mesmo evento;</td></tr>
+<tr><td colspan="2">Justifique:</td><td></td></tr>
+<tr><td>( )</td><td colspan="2">IV - que envolvam o pagamento de diárias nos finais de semana;</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Justifique:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="2"><p>V - com prazo de antecedência inferior a quinze dias da data de partida.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Justifique:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Justifique:</td><td></td></tr>
+<tr><td>( )</td><td colspan="2">V - com prazo de antecedência inferior a quinze dias da data de partida.</td></tr>
+<tr><td colspan="2">Justifique:</td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 Documento assinado eletronicamente
 
@@ -373,13 +446,29 @@ NOME COMPLETO DA AUTORIDADE SUPERIOR
 
 Cargo da Autoridade superior
 
-## ANEXO II — <table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>RELATÓRIO DE VIAGEM</p></td>     </tr>    </tbody>   </table>
+## ANEXO II —
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="4"><p>IDENTIFICAÇÃO DO PROPOSTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Matrícula SIAPE:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Código:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão de exercício:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>    </tbody>   </table>
+RELATÓRIO DE VIAGEM
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="4"><p>IDENTIFICAÇÃO DO AFASTAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autorização do afastamento:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Percurso:</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saída:</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Chegada:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="4">IDENTIFICAÇÃO DO PROPOSTO</td></tr>
+<tr><td>Nome:</td><td></td><td>Matrícula SIAPE:</td><td></td></tr>
+<tr><td>Cargo:</td><td></td><td>Código:</td><td></td></tr>
+<tr><td>Órgão de exercício:</td><td colspan="3"></td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>DESCRIÇÃO SUCINTA DA VIAGEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data:</p></td>      <td rowspan="1" colspan="1"><p>Atividades:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="4">IDENTIFICAÇÃO DO AFASTAMENTO</td></tr>
+<tr><td>Autorização do afastamento:</td><td colspan="3"></td></tr>
+<tr><td>Percurso:</td><td colspan="3"></td></tr>
+<tr><td>Saída:</td><td></td><td>Chegada:</td><td></td></tr>
+</table>
+
+<table>
+<tr><td colspan="2">DESCRIÇÃO SUCINTA DA VIAGEM</td></tr>
+<tr><td>Data:</td><td>Atividades:</td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 Documento assinado eletronicamente
 

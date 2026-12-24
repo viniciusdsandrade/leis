@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52520/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52520/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52520"
-sha256_texto: "9e839330fe02dca06e699e27129e237c00d425bc7053fcf185aec31a6e79cf7e"
+sha256_texto: "bf09700200c3bb7a64119ba1dfd3ff00eb05887737ba8618857360a120e10116"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FLO nº 2, de 15 de maio de 2014
@@ -43,4 +43,13 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p> CNPJ</p>    </td>   </tr>   <tr>    <td>    <p>ARAUJO E MARTINS EMPREENDIMENTOS LTDA</p>    </td>    <td>    <p>00.136.186/0001-00</p>    </td>   </tr>   <tr>    <td>    <p>A DE ARAUJO LUZ INDUSTRIA E COMERCIO</p>    </td>    <td>    <p>03.240.510/0001-24</p>    </td>   </tr>   <tr>    <td>    <p>MM MATERIAL DE CONSTRUCAO LTDA - EPP</p>    </td>    <td>    <p>07.084.080/0001-50</p>    </td>   </tr>   <tr>    <td>    <p>LUIZ GONZAGA DE MATOS - ME</p>    </td>    <td>    <p>07.691.769/0001-42</p>    </td>   </tr>   <tr>    <td>    <p>ANTONIO ESPEDITO DA LUZ COELHO - ME</p>    </td>    <td>    <p>10.323.012/0001-00</p>    </td>   </tr>   <tr>    <td>    <p>JONAS HOSANO DE SOUSA - ME</p>    </td>    <td>    <p>23.500.606/0001-91</p>    </td>   </tr>   <tr>    <td>    <p>R BARROSO DE CARVALHO - ME</p>    </td>    <td>    <p>23.512.999/0001-53</p>    </td>   </tr>   <tr>    <td>    <p>DANTAS E BARROS LTDA - EPP</p>    </td>    <td>    <p>23.621.840/0001-77</p>    </td>   </tr>  </table>
+| NOME | CNPJ |
+| --- | --- |
+| ARAUJO E MARTINS EMPREENDIMENTOS LTDA | 00.136.186/0001-00 |
+| A DE ARAUJO LUZ INDUSTRIA E COMERCIO | 03.240.510/0001-24 |
+| MM MATERIAL DE CONSTRUCAO LTDA - EPP | 07.084.080/0001-50 |
+| LUIZ GONZAGA DE MATOS - ME | 07.691.769/0001-42 |
+| ANTONIO ESPEDITO DA LUZ COELHO - ME | 10.323.012/0001-00 |
+| JONAS HOSANO DE SOUSA - ME | 23.500.606/0001-91 |
+| R BARROSO DE CARVALHO - ME | 23.512.999/0001-53 |
+| DANTAS E BARROS LTDA - EPP | 23.621.840/0001-77 |

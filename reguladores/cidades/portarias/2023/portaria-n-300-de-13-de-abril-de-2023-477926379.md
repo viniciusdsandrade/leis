@@ -29,4 +29,7 @@ JADER FONTENELLE BARBALHO FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL</p></td>      <td rowspan="1" colspan="1"><p>PRAZO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apresentação de documentos técnicos, institucionais e jurídicos ao Agente Financeiro credenciado</p></td>      <td rowspan="1" colspan="1"><p>Agentes Promotores</p></td>      <td rowspan="1" colspan="1"><p>31/10/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise dos documentos técnicos, institucionais e jurídicos e contratação do financiamento entre Agente Financeiro, Agentes Promotores e famílias atendidas com regularização fundiária</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro e Agentes Promotores</p></td>      <td rowspan="1" colspan="1"><p>30/11/2023</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO | RESPONSÁVEL | PRAZO |
+| --- | --- | --- |
+| Apresentação de documentos técnicos, institucionais e jurídicos ao Agente Financeiro credenciado | Agentes Promotores | 31/10/2023 |
+| Análise dos documentos técnicos, institucionais e jurídicos e contratação do financiamento entre Agente Financeiro, Agentes Promotores e famílias atendidas com regularização fundiária | Agente Financeiro e Agentes Promotores | 30/11/2023 |

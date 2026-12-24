@@ -29,19 +29,28 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>WA Serviços e Comercio de Produtos de Informática Eireli EPP</p> </td> <td> <p> </p> <p>02.388.757/0001-20</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0102016, nome: Wagestão – Gestão de Estoque e Faturamento Integrados, versão: 9.5, código MD5: 358BD862C6830F21D0EC3563B54200C6 *WAPDV</p> </td> </tr><tr><td> <p> </p> <p>PB e RL Processamento de Dados Ltda - EPP</p> </td> <td> <p> </p> <p>57.814.881/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2362015, nome: SPARTAKUS, versão: V14.04.00, código MD5: DB8257FC8574CA723C9ABC32003F34AA *SPARTAKUS</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| WA Serviços e Comercio de Produtos de Informática Eireli EPP | 02.388.757/0001-20 | Laudo de Análise Funcional PAF-ECF número: POL0102016, nome: Wagestão – Gestão de Estoque e Faturamento Integrados, versão: 9.5, código MD5: 358BD862C6830F21D0EC3563B54200C6 \*WAPDV |
+| PB e RL Processamento de Dados Ltda - EPP | 57.814.881/0001-00 | Laudo de Análise Funcional PAF-ECF número: POL2362015, nome: SPARTAKUS, versão: V14.04.00, código MD5: DB8257FC8574CA723C9ABC32003F34AA \*SPARTAKUS |
 
 2\. Fundação Visconde de Cairu –FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Anicassio Silva CPF: 07769708796 ME</p> </td> <td> <p> </p> <p>14.556.648.0001.53</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0052015, nome: LojasFacil, versão: 1.1.0.0, código MD5: 5c8410a581ca504b674a21c7b11b6687</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Anicassio Silva CPF: 07769708796 ME | 14.556.648.0001.53 | Laudo de Análise Funcional PAF-ECF número:FVC0052015, nome: LojasFacil, versão: 1.1.0.0, código MD5: 5c8410a581ca504b674a21c7b11b6687 |
 
 3\. Pontifícia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Varejonline Tecnologia e Informática Ltda.</p> <p> </p> </td> <td> <p> </p> <p>23.479.438/0001-08</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:PSP0162015R2, nome: PDV VAREJONLINE, versão: 4.0, código MD5:</p> <p>9428C1CC03CA43DA67A2DE36A7598FB0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Varejonline Tecnologia e Informática Ltda. | 23.479.438/0001-08 | Laudo de Análise Funcional PAF-ECF número:PSP0162015R2, nome: PDV VAREJONLINE, versão: 4.0, código MD5:<br>9428C1CC03CA43DA67A2DE36A7598FB0 |
 
 4\. Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ – UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Smallsoft Tecnologia em Informática Eireli</p> </td> <td> <p> </p> <p>07.426.598/0001-24</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UN02022015, nome: SMALL COMMERCE, versão: 2016.0.0,2, código MD5: 6D3FC3844F34872F374A621904A4E6FE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Smallsoft Tecnologia em Informática Eireli | 07.426.598/0001-24 | Laudo de Análise Funcional PAF-ECF número: UN02022015, nome: SMALL COMMERCE, versão: 2016.0.0,2, código MD5: 6D3FC3844F34872F374A621904A4E6FE |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

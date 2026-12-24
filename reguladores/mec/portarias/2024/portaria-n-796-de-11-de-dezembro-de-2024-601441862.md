@@ -23,12 +23,42 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 04/2024, publicado no Diário Oficial da União de 10/07/2024, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Vitória da Conquista</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto Multidisciplinar em Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Instituto Multidisciplinar em Saúde</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Saúde Mental / Internato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Auxiliar</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.078730/2024-32</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Leonardo de Novaes Ataíde</p></td>     </tr>    </tbody>   </table>
+| *Campus*: Vitória da Conquista | Unidade Universitária: Instituto Multidisciplinar em Saúde |
+| --- | --- |
+| Departamento: Instituto Multidisciplinar em Saúde | Área de Conhecimento: Saúde Mental / Internato |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Auxiliar | Regime de Trabalho: 20 Horas Semanais |
+| Processo: 23066.078730/2024-32 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Leonardo de Novaes Ataíde |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Vitória da Conquista</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto Multidisciplinar em Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Instituto Multidisciplinar em Saúde</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Pediatria / Internato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Auxiliar</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.078706/2024-01</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Thainá Souza Andrade Cavalcante</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Heitor de Sousa Mota</p></td>     </tr>    </tbody>   </table>
+| *Campus*: Vitória da Conquista | Unidade Universitária: Instituto Multidisciplinar em Saúde |
+| --- | --- |
+| Departamento: Instituto Multidisciplinar em Saúde | Área de Conhecimento: Pediatria / Internato |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Auxiliar | Regime de Trabalho: 20 Horas Semanais |
+| Processo: 23066.078706/2024-01 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Thainá Souza Andrade Cavalcante |
+| 2º | Heitor de Sousa Mota |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Vitória da Conquista</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto Multidisciplinar em Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Instituto Multidisciplinar em Saúde</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Ginecologia e Obstetrícia: Saúde da Pessoa Adulta / Internato</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Auxiliar</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.078672/2024-47</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Renata Sobreira de Oliveira</p></td>     </tr>    </tbody>   </table>
+| *Campus*: Vitória da Conquista | Unidade Universitária: Instituto Multidisciplinar em Saúde |
+| --- | --- |
+| Departamento: Instituto Multidisciplinar em Saúde | Área de Conhecimento: Ginecologia e Obstetrícia: Saúde da Pessoa Adulta / Internato |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Auxiliar | Regime de Trabalho: 20 Horas Semanais |
+| Processo: 23066.078672/2024-47 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Renata Sobreira de Oliveira |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Campus</em>: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Computação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Ciência da Computação</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Inteligência Artificial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto / A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.077070/2024-72</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Não houve candidato aprovado.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><em>Campus</em>: Salvador</td><td>Unidade Universitária: Instituto de Computação</td></tr>
+<tr><td>Departamento: Ciência da Computação</td><td>Área de Conhecimento: Inteligência Artificial</td></tr>
+<tr><td>Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td>Denominação: Professor Adjunto / A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td>Processo: 23066.077070/2024-72</td><td>Vagas: 2</td></tr>
+<tr><td colspan="2">Não houve candidato aprovado.</td></tr>
+</table>
 
 JEILSON BARRETO ANDRADE

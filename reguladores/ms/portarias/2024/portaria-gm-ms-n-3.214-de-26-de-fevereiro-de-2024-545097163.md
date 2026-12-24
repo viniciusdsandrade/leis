@@ -37,8 +37,26 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I — VALORES DESTINADOS AOS ESTADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>DISTRITO FEDERAL</p></td>      <td rowspan="1" colspan="1"><p>530000</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.523.758,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.523.758,32</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>GESTÃO ESTADUAL</td><td>IBGE</td><td>Total</td></tr>
+<tr><td>DF</td><td>DISTRITO FEDERAL</td><td>530000</td><td>R$ 5.523.758,32</td></tr>
+<tr><td colspan="3">TOTAL</td><td>R$ 5.523.758,32</td></tr>
+</table>
 
 ## ANEXO II — VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Valparaíso de Goiás</p></td>      <td rowspan="1" colspan="1"><p>522185</p></td>      <td rowspan="1" colspan="1"><p>R$ 236.081,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Entre Rios de Minas</p></td>      <td rowspan="1" colspan="1"><p>312390</p></td>      <td rowspan="1" colspan="1"><p>R$ 32.325,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Itabira</p></td>      <td rowspan="1" colspan="1"><p>313170</p></td>      <td rowspan="1" colspan="1"><p>R$ 449.739,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Lagoa Santa</p></td>      <td rowspan="1" colspan="1"><p>313760</p></td>      <td rowspan="1" colspan="1"><p>R$ 141.223,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Mateus Leme</p></td>      <td rowspan="1" colspan="1"><p>314070</p></td>      <td rowspan="1" colspan="1"><p>R$ 71.648,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>São João Del Rei</p></td>      <td rowspan="1" colspan="1"><p>316250</p></td>      <td rowspan="1" colspan="1"><p>R$ 148.714,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Angra dos Reis</p></td>      <td rowspan="1" colspan="1"><p>330010</p></td>      <td rowspan="1" colspan="1"><p>R$ 552.027,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>330455</p></td>      <td rowspan="1" colspan="1"><p>R$ 16.237.485,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Guararema</p></td>      <td rowspan="1" colspan="1"><p>351830</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.359,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.884.605,27</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>GESTÃO MUNICIPAL</td><td>IBGE</td><td>Total</td></tr>
+<tr><td>GO</td><td>Valparaíso de Goiás</td><td>522185</td><td>R$ 236.081,69</td></tr>
+<tr><td>MG</td><td>Entre Rios de Minas</td><td>312390</td><td>R$ 32.325,39</td></tr>
+<tr><td>MG</td><td>Itabira</td><td>313170</td><td>R$ 449.739,62</td></tr>
+<tr><td>MG</td><td>Lagoa Santa</td><td>313760</td><td>R$ 141.223,09</td></tr>
+<tr><td>MG</td><td>Mateus Leme</td><td>314070</td><td>R$ 71.648,16</td></tr>
+<tr><td>MG</td><td>São João Del Rei</td><td>316250</td><td>R$ 148.714,04</td></tr>
+<tr><td>RJ</td><td>Angra dos Reis</td><td>330010</td><td>R$ 552.027,92</td></tr>
+<tr><td>RJ</td><td>Rio de Janeiro</td><td>330455</td><td>R$ 16.237.485,43</td></tr>
+<tr><td>SP</td><td>Guararema</td><td>351830</td><td>R$ 15.359,93</td></tr>
+<tr><td colspan="3">TOTAL</td><td>R$ 17.884.605,27</td></tr>
+</table>

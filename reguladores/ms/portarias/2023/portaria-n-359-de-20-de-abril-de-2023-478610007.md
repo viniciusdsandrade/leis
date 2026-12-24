@@ -37,4 +37,17 @@ HELVÉCIO MIRANDA MAGALHÃES JUNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO DO GESTOR</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO GESTOR</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO DO RECURSO</p></td>      <td rowspan="1" colspan="1"><p>VALOR R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>270000</p></td>      <td rowspan="1" colspan="1"><p>ALAGOAS</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>2.835.357,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>270430</p></td>      <td rowspan="1" colspan="1"><p>MACEIÓ</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>1.453.549,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>270860</p></td>      <td rowspan="1" colspan="1"><p>SÃO MIGUEL DOS CAMPOS</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>245.095,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>270630</p></td>      <td rowspan="1" colspan="1"><p>PALMEIRA DOS ÍNDIOS</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>939.637,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>270230</p></td>      <td rowspan="1" colspan="1"><p>CORURIPE</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>270.060,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>270690</p></td>      <td rowspan="1" colspan="1"><p>PILAR</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>1.286.437,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>270670</p></td>      <td rowspan="1" colspan="1"><p>PENEDO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>1.025.031,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>270800</p></td>      <td rowspan="1" colspan="1"><p>SANTANA DO IPANEMA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>1.048.387,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>270915</p></td>      <td rowspan="1" colspan="1"><p>TEOTÔNIO VILELA</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>362.190,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>9.465.746,06</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CÓDIGO DO GESTOR</td><td>DESCRIÇÃO DO GESTOR</td><td>GESTÃO DO RECURSO</td><td>VALOR R$</td></tr>
+<tr><td>270000</td><td>ALAGOAS</td><td>ESTADUAL</td><td>2.835.357,05</td></tr>
+<tr><td>270430</td><td>MACEIÓ</td><td>MUNICIPAL</td><td>1.453.549,63</td></tr>
+<tr><td>270860</td><td>SÃO MIGUEL DOS CAMPOS</td><td>MUNICIPAL</td><td>245.095,70</td></tr>
+<tr><td>270630</td><td>PALMEIRA DOS ÍNDIOS</td><td>MUNICIPAL</td><td>939.637,58</td></tr>
+<tr><td>270230</td><td>CORURIPE</td><td>MUNICIPAL</td><td>270.060,00</td></tr>
+<tr><td>270690</td><td>PILAR</td><td>MUNICIPAL</td><td>1.286.437,40</td></tr>
+<tr><td>270670</td><td>PENEDO</td><td>MUNICIPAL</td><td>1.025.031,00</td></tr>
+<tr><td>270800</td><td>SANTANA DO IPANEMA</td><td>MUNICIPAL</td><td>1.048.387,10</td></tr>
+<tr><td>270915</td><td>TEOTÔNIO VILELA</td><td>MUNICIPAL</td><td>362.190,60</td></tr>
+<tr><td colspan="3">Total</td><td>9.465.746,06</td></tr>
+</table>

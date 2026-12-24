@@ -37,7 +37,9 @@ FÍGADO: 24.09
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 15 PE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Diogo Sales de Souza Vidal, cirurgião geral e do aparelho digestivo, CRM 15744 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 15 PE 02
+
+VI - membro: Diogo Sales de Souza Vidal, cirurgião geral e do aparelho digestivo, CRM 15744 - PE.
 
 **Art. 2º** Ficam excluídos da equipe de transplante habilitada no art. 15 da Portaria SAS/MS nº 78, de 22 de janeiro de 2019, publicada no Diário Oficial da União nº 18, de 25 de janeiro de 2019, seção 1, páginas 32 e 34, os membros a seguir:
 
@@ -45,7 +47,11 @@ RIM: 24.08
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 12 PA 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Aluizio Goncalves da Fonseca, urologista, CRM 5320 - PA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Fernando Jordao de Souza, urologista, CRM 1471 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 12 PA 05
+
+III - membro: Aluizio Goncalves da Fonseca, urologista, CRM 5320 - PA;
+
+IV - membro: Fernando Jordao de Souza, urologista, CRM 1471 - PA.
 
 **Art. 3º** Fica excluído da equipe de transplante habilitada no art. 9º da Portaria SAS/MS nº 1.763, de 20 de novembro de 2017, publicada no Diário Oficial da União nº 224, de 23 de novembro de 2017, seção 1, páginas 67 e 68, o membro a seguir:
 
@@ -53,7 +59,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 11 PA 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Aline Andreza Henderson de Castro, oftalmologista, CRM 9007 - PA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 11 PA 05
+
+VI - membro: Aline Andreza Henderson de Castro, oftalmologista, CRM 9007 - PA.
 
 **Art. 4º** Ficam excluídos da equipe de transplante habilitada no art. 14 da Portaria SAS/MS nº 1.188, de 31 de julho de 2018, publicada no Diário Oficial da União nº 148, de 2 de agosto de 2018, seção 1, páginas 55 e 57, os membros a seguir:
 
@@ -65,7 +73,11 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 16 SP 37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Guilherme Fleury Perini, hematologista e hemoterapeuta, CRM 114634 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Jairo Jose do Nascimento Sobrinho, hematologista e hemoterapeuta, CRM 81059 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 16 SP 37
+
+IX - membro: Guilherme Fleury Perini, hematologista e hemoterapeuta, CRM 114634 - SP;
+
+XIV - membro: Jairo Jose do Nascimento Sobrinho, hematologista e hemoterapeuta, CRM 81059 - SP.
 
 **Art. 5º** Fica excluído da equipe de transplante habilitada no art. 11 da Portaria SAS/MS nº 563, de 9 de maio de 2018, , publicada no Diário Oficial da União nº 92, de 15 de maio de 2018, seção 1, páginas 43 e 44, o membro a seguir:
 
@@ -75,7 +87,9 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 08 SP 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Guilherme Fleury Perini, hematologista e hemoterapeuta, CRM 114634 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 08 SP 28
+
+XI - membro: Guilherme Fleury Perini, hematologista e hemoterapeuta, CRM 114634 - SP.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

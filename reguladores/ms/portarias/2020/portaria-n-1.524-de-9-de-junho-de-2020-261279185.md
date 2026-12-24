@@ -43,4 +43,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO / ESTADO</p></td><td><p>GESTÃO</p></td><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>TIPO DE CENTRAL</p></td><td><p>PORTE</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>CNES</p></td><td><p>VALOR ANUAL</p></td><td><p>VALOR MENSAL</p></td></tr><tr><td><p>MG</p></td><td><p>317010</p></td><td><p>Uberaba / Minas Gerais</p></td><td><p>Municipal</p></td><td><p>Macrorregião Triângulo Sul Micro Uberaba</p></td><td><p>Ambulatorial</p></td><td><p>II</p></td><td><p>Portaria nº 1.791/GM/MS, de 25/08/2014 (DOU de 26/08/2014)</p></td><td><p>7172745</p></td><td><p>R$ 216.000,00</p></td><td><p>R$ 18.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO / ESTADO | GESTÃO | CENTRAL DE REGULAÇÃO | TIPO DE CENTRAL | PORTE | PORTARIA DE HABILITAÇÃO | CNES | VALOR ANUAL | VALOR MENSAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 317010 | Uberaba / Minas Gerais | Municipal | Macrorregião Triângulo Sul Micro Uberaba | Ambulatorial | II | Portaria nº 1.791/GM/MS, de 25/08/2014 (DOU de 26/08/2014) | 7172745 | R$ 216.000,00 | R$ 18.000,00 |

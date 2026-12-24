@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47074/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47074/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47074"
-sha256_texto: "bf7f14e94ae153686adc5627ef9d48bf0357949634c50d3f48d85f2bb52b8568"
+sha256_texto: "c5c1a2b39d584bb548035c1e771f72d12c33fe0f8b91dc12991abee8c6045c23"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 16, de 17 de outubro de 2013
@@ -27,7 +27,9 @@ O Delegado da Receita Federal do Brasil em Natal-RN, no uso da atribuição que 
 
 B BEZERRA DA SILVA ANVASADORA LTDA - ME, CNPJ nº 17.930.556/0001-80
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO </p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>ORIGINAL (Recipiente não re-</p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>A </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- |
+| ORIGINAL (Recipiente não re- | Até 180ml | 2208.40.00 | A |
 
 **Art. 2º** As Classes de enquadramentos previstas neste ADE, salvo nos casos expressamente definidos, referem-se aos produtos comercializados somente em vasilhame do tipo retornável.
 

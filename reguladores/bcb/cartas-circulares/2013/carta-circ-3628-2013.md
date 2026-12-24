@@ -166,7 +166,28 @@ Endereço Eletrônico para Solução de Dúvidas sobre o Preenchimento do Docume
 
 Origem do Documento:
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					Código Cadoc</p> 			</td> 			<td> 				<p> 					Segmentos</p> 			</td> 			<td> 				<p> 					Subsegmentos</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					05.1.3.010-2</p> 			</td> 			<td> 				<p> 					Agências de Fomento ou de Desenvolvimento</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					12.1.3.270-8</p> 			</td> 			<td> 				<p> 					Associações de Poupança e Empréstimo</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					20.1.3.268-0</p> 			</td> 			<td> 				<p> 					Bancos Comerciais</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					21.1.3.001-4</p> 			</td> 			<td> 				<p> 					Sociedades Corretoras de Câmbio</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					22.1.3.268-8</p> 			</td> 			<td> 				<p> 					Bancos de Desenvolvimento</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					24.1.3.474-9</p> 			</td> 			<td> 				<p> 					Bancos de Investimento</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					26.1.3.270-1</p> 			</td> 			<td> 				<p> 					Bancos Múltiplos</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					27.1.3.000-8</p> 			</td> 			<td> 				<p> 					Bancos de Câmbio</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					28.0.3.640-3</p> 			</td> 			<td> 				<p> 					Banco Nacional de Desenvolvimento Econômico e Social</p> 			</td> 			<td> 				<p> 					Instituição única</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					38.1.3.001-4</p> 			</td> 			<td> 				<p> 					Caixa Econômica Federal</p> 			</td> 			<td> 				<p> 					Instituição única</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					39.1.3.031-2</p> 			</td> 			<td> 				<p> 					Companhias Hipotecárias</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					42.1.3.267-5</p> 			</td> 			<td> 				<p> 					Conglomerados Financeiros</p> 			</td> 			<td> 				<p> 					(**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					43.1.3.004-7</p> 			</td> 			<td> 				<p> 					Cooperativas Centrais de Crédito</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					44.1.3.267-3</p> 			</td> 			<td> 				<p> 					Cooperativas de Crédito</p> 			</td> 			<td> 				<p> 					(***)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					45.1.3.003-8</p> 			</td> 			<td> 				<p> 					Confederações de Cooperativas de Crédito</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					77.1.3.268-8</p> 			</td> 			<td> 				<p> 					Sociedades de Arrendamento Mercantil</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					79.1.3.467-7</p> 			</td> 			<td> 				<p> 					Sociedades Corretoras de Títulos e Valores Mobiliários</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					81.1.3.268-1</p> 			</td> 			<td> 				<p> 					Sociedades de Crédito, Financiamento e Investimento</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					83.1.3.270-6</p> 			</td> 			<td> 				<p> 					Sociedades de Crédito Imobiliário</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					85.1.3.467-8</p> 			</td> 			<td> 				<p> 					Sociedades Distribuidoras de Títulos e Valores Mobiliários</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 	</tbody> </table>
+| Código Cadoc | Segmentos | Subsegmentos |
+| --- | --- | --- |
+| 05.1.3.010-2 | Agências de Fomento ou de Desenvolvimento | (\*) |
+| 12.1.3.270-8 | Associações de Poupança e Empréstimo | (\*) |
+| 20.1.3.268-0 | Bancos Comerciais | Todas as instituições |
+| 21.1.3.001-4 | Sociedades Corretoras de Câmbio | (\*) |
+| 22.1.3.268-8 | Bancos de Desenvolvimento | Todas as instituições |
+| 24.1.3.474-9 | Bancos de Investimento | Todas as instituições |
+| 26.1.3.270-1 | Bancos Múltiplos | Todas as instituições |
+| 27.1.3.000-8 | Bancos de Câmbio | Todas as instituições |
+| 28.0.3.640-3 | Banco Nacional de Desenvolvimento Econômico e Social | Instituição única |
+| 38.1.3.001-4 | Caixa Econômica Federal | Instituição única |
+| 39.1.3.031-2 | Companhias Hipotecárias | (\*) |
+| 42.1.3.267-5 | Conglomerados Financeiros | (\*\*) |
+| 43.1.3.004-7 | Cooperativas Centrais de Crédito | (\*) |
+| 44.1.3.267-3 | Cooperativas de Crédito | (\*\*\*) |
+| 45.1.3.003-8 | Confederações de Cooperativas de Crédito | (\*) |
+| 77.1.3.268-8 | Sociedades de Arrendamento Mercantil | (\*) |
+| 79.1.3.467-7 | Sociedades Corretoras de Títulos e Valores Mobiliários | (\*) |
+| 81.1.3.268-1 | Sociedades de Crédito, Financiamento e Investimento | (\*) |
+| 83.1.3.270-6 | Sociedades de Crédito Imobiliário | (\*) |
+| 85.1.3.467-8 | Sociedades Distribuidoras de Títulos e Valores Mobiliários | (\*) |
 
 (\*) Todas as instituições, exceto aquelas cuja parcela RWA&lt;sub>MPAD&lt;/sub> dos ativos ponderados pelo risco (RWA), nos trinta dias úteis imediatamente anteriores à respectiva data-base, seja inferior a R$30.000.000,00 (trinta milhões de reais) e a 0,5 (cinco décimos) do Patrimônio de Referência (PR) definido nos termos da Resolução nº 4.192, de 1º de março de 2013.
 
@@ -216,6 +237,8 @@ Endereço Eletrônico para Solução de Dúvidas sobre o Preenchimento do Docume
 
 Origem do Documento:
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					Código Cadoc</p> 			</td> 			<td> 				<p> 					Segmentos</p> 			</td> 			<td> 				<p> 					Subsegmentos</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					42.1.3.267-5</p> 			</td> 			<td> 				<p> 					Conglomerados Financeiros</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 	</tbody> </table>
+| Código Cadoc | Segmentos | Subsegmentos |
+| --- | --- | --- |
+| 42.1.3.267-5 | Conglomerados Financeiros | (\*) |
 
 (\*) Todas as instituições, exceto aquelas cuja parcela RWAMPAD dos ativos ponderados pelo risco (RWA), nos trinta dias úteis imediatamente anteriores à respectiva data-base, seja inferior a R$30.000.000,00 (trinta milhões de reais) e a 0,5 (cinco décimos) do Patrimônio de Referência (PR) definido nos termos da Resolução nº 4.192, de 2013, e desde que o conglomerado financeiro não contenha instituição constituída sob a forma de banco múltiplo, banco comercial, banco de câmbio ou banco de investimento.

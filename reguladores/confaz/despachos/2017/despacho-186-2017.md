@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ABRSOFT TECNOLOGIA LTDA</p> </td> <td> <p>12.596.735/0001-09</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0632017R1, nome: BIZ PAF, versão: 1.00, código</p> <p>MD5:  3c0a762fbaf90e60774ca4d580c088c7 CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ABRSOFT TECNOLOGIA LTDA | 12.596.735/0001-09 | Laudo de Análise Funcional PAF-ECF número: FVC0632017R1, nome: BIZ PAF, versão: 1.00, código<br>MD5: 3c0a762fbaf90e60774ca4d580c088c7 CAIXA |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

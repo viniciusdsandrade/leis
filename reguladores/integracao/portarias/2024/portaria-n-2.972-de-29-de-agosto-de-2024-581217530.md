@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Manacapuru</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>2.221</p></td>      <td rowspan="1" colspan="1"><p>15/08/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.036880/2024-85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>Tartarugalzinho</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>187</p></td>      <td rowspan="1" colspan="1"><p>20/07/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.036847/2024-55</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Manacapuru | Estiagem - 1.4.1.1.0 | 2.221 | 15/08/2024 | 59051.036880/2024-85 |
+| AP | Tartarugalzinho | Vendaval - 1.3.2.1.5 | 187 | 20/07/2024 | 59051.036847/2024-55 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -29,7 +29,23 @@ CONVÊNIO
 
 **Cláusula primeira** O percentual de redução da base de cálculo do ICMS, constante na lista dos produtos semi-elaborados a que se refere a cláusula terceira do Convênio ICMS 15/91 , de 25 de abril de 1991, relativo aos produtos a seguir especificados, classificados nos códigos da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH indicados, fica alterado para 100% (cem por cento):
 
-<table><tbody><tr><td>  <p>DESCRIÇÃO DO PRODUTO</p> </td> <td>  <p>CLASSIFICAÇÃO FISCAL</p> </td> </tr><tr><td>  <p>presunto cozido</p> </td> <td>  <p>1601.00.0000</p> </td> </tr><tr><td>  <p>salsicha de frango</p> </td> <td>  <p>1601.00.0000</p> </td> </tr><tr><td>  <p>salsicha de frango defumada</p> </td> <td>  <p>1601.00.0000</p> </td> </tr><tr><td>  <p>salsicha hot dog</p> </td> <td>  <p>1601.00.0000</p> </td> </tr><tr><td>  <p>salsicha hot dog sem corante</p> </td> <td>  <p>1601.00.0000</p> </td> </tr><tr><td>  <p>salsicha bovina</p> </td> <td>  <p>1601.00.0000</p> </td> </tr><tr><td>  <p>salame tipo italiano</p> </td> <td>  <p>1601.00.0000</p> </td> </tr><tr><td>  <p>salame tipo italiano fatiado</p> </td> <td>  <p>1601.00.0000</p> </td> </tr><tr><td>  <p>salame tipo hamburguês</p> </td> <td>  <p>1601.00.0000</p> </td> </tr><tr><td>  <p>salame tipo hamburguês fatiado</p> </td> <td>  <p>1601.00.0000</p> </td> </tr><tr><td>  <p>patê de presunto em vidro</p> </td> <td>  <p>1602.10.9900</p> </td> </tr><tr><td>  <p>patê de bacon em vidro</p> </td> <td>  <p>1602.10.9900</p> </td> </tr><tr><td>  <p>patê de fígado em vidro</p> </td> <td>  <p>1602.10.9900</p> </td> </tr><tr><td>  <p>nugget de frango congelado</p> </td> <td>  <p>1602.39.9901</p> </td> </tr><tr><td>  <p>steak de frango congelado</p> </td> <td>  <p>1602.39.9901</p> </td> </tr></tbody></table>
+| DESCRIÇÃO DO PRODUTO | CLASSIFICAÇÃO FISCAL |
+| --- | --- |
+| presunto cozido | 1601.00.0000 |
+| salsicha de frango | 1601.00.0000 |
+| salsicha de frango defumada | 1601.00.0000 |
+| salsicha hot dog | 1601.00.0000 |
+| salsicha hot dog sem corante | 1601.00.0000 |
+| salsicha bovina | 1601.00.0000 |
+| salame tipo italiano | 1601.00.0000 |
+| salame tipo italiano fatiado | 1601.00.0000 |
+| salame tipo hamburguês | 1601.00.0000 |
+| salame tipo hamburguês fatiado | 1601.00.0000 |
+| patê de presunto em vidro | 1602.10.9900 |
+| patê de bacon em vidro | 1602.10.9900 |
+| patê de fígado em vidro | 1602.10.9900 |
+| nugget de frango congelado | 1602.39.9901 |
+| steak de frango congelado | 1602.39.9901 |
 
 **Cláusula segunda** Este Convênio entra em vigor na data da publicação de sua ratificação nacional.
 

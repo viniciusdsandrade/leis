@@ -23,7 +23,9 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica excluída a proposta do Município descrito a seguir, constante do Anexo da Portaria nº 1.652/GM/MS, de 26 de junho de 2019, publicada, no Diário Oficial da União nº 123, de 28 de junho de 2019, Seção 1, páginas 212 a 213.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PE</p></td><td><p>GLORIA DO GOITA</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>11393101000119011</p></td><td><p>27230001</p></td><td><p>235.000,00</p></td><td><p>235.000,00</p></td><td><p>10302201585350026</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | GLORIA DO GOITA | FUNDO MUNICIPAL DE SAÚDE | 11393101000119011 | 27230001 | 235.000,00 | 235.000,00 | 10302201585350026 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -39,4 +39,7 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>TIPO DE REPASSE</p></td><td><p>CLASSIFICAÇÃO</p></td><td><p>INCENTIVO</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>CEO TIPO</p></td><td><p>IMPLANTAÇÃO</p></td></tr><tr><td><p>PE</p></td><td><p>261110</p></td><td><p>PETROLINA</p></td><td><p>MUNICIPAL</p></td><td><p>III</p></td><td><p>R$ 120.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | TIPO DE REPASSE | CLASSIFICAÇÃO | INCENTIVO |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  | CEO TIPO | IMPLANTAÇÃO |
+| PE | 261110 | PETROLINA | MUNICIPAL | III | R$ 120.000,00 |

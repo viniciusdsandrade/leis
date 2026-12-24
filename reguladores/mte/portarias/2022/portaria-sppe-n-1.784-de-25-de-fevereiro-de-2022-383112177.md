@@ -45,7 +45,8 @@ i) Execução Física:
 
 4\. Apresentação dos resultados alcançados relativos às ações efetivas de fomento à geração de Emprego e renda (Portaria nº. 6.892/2021), conforme modelo abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ação</p></td>      <td rowspan="1" colspan="1"><p>Meta (Programada)</p></td>      <td rowspan="1" colspan="1"><p>Resultado Alcançado</p></td>     </tr>    </tbody>   </table>
+| Ação | Meta (Programada) | Resultado Alcançado |
+| --- | --- | --- |
 
 ii) Execução Financeira:
 
@@ -55,7 +56,8 @@ ii) Execução Financeira:
 
 3\. Identificação das despesas executadas com recursos do FAT, conforme modelo abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Rubrica</p></td>      <td rowspan="1" colspan="1"><p>Pessoa física ou jurídica contratada</p></td>      <td rowspan="1" colspan="1"><p>Valor contratado</p></td>      <td rowspan="1" colspan="1"><p>Valor pago</p></td>     </tr>    </tbody>   </table>
+| Rubrica | Pessoa física ou jurídica contratada | Valor contratado | Valor pago |
+| --- | --- | --- | --- |
 
 iii) Análise de Gestão:
 

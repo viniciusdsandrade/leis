@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.010625/2018-48</p></td><td><p>DOUGLAS BAPTISTA TORMENA</p></td><td><p>4101492</p></td><td><p>PR</p></td><td><p>ALTONIA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.010625/2018-48 | DOUGLAS BAPTISTA TORMENA | 4101492 | PR | ALTONIA |

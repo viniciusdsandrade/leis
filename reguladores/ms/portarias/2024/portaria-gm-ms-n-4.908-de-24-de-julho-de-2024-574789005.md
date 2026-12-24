@@ -23,7 +23,9 @@ A MINISTRA DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica sem efeito a seguinte proposta, constante no Anexo da Portaria GM/MS nº 4.335, de 7 de junho de 2024, publicada no Diário Oficial da União nº 109, de 10 de junho de 2024, Seção 1, página 92.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR EMENDA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>MUZAMBINHO</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE</p></td>      <td rowspan="1" colspan="1"><p>36000614685202400</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>      <td rowspan="1" colspan="1"><p>39570004</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>      <td rowspan="1" colspan="1"><p>1030251182E900031</p></td>      <td rowspan="1" colspan="1"><p>6527892</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR EMENDA (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | MUZAMBINHO | FUNDO MUNICIPAL DE SAUDE | 36000614685202400 | 200.000,00 | 39570004 | 200.000,00 | 1030251182E900031 | 6527892 | 200.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -29,7 +29,12 @@ CONSIDERANDO as solicitações recebidas da Secretaria de Fazenda do Estado do R
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>RJ</p> </td> <td> <p>30.653.538/0003-28</p> </td> <td> <p>12.428.804</p> </td> <td> <p>PETRONAS PETRÓLEO BRASIL LTDA</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>RJ</p> </td> <td> <p>30.653.538/0004-09</p> </td> <td> <p>12.428.812</p> </td> <td> <p>PETRONAS PETRÓLEO BRASIL LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>20</td><td>RJ</td><td>30.653.538/0003-28</td><td>12.428.804</td><td>PETRONAS PETRÓLEO BRASIL LTDA</td></tr>
+<tr><td>21</td><td>RJ</td><td>30.653.538/0004-09</td><td>12.428.812</td><td>PETRONAS PETRÓLEO BRASIL LTDA</td></tr>
+</table>
 
 ”.
 

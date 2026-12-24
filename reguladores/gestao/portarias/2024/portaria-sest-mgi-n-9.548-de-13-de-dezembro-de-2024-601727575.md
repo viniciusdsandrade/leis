@@ -23,7 +23,11 @@ A SECRETÁRIA DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS DO MINISTÉRI
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio da Empresa Brasileira de Serviços Hospitalares - Ebserh em 70.835 (setenta mil, oitocentas e trinta e cinco) vagas, conforme demonstradas no Quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Permanente</p></td>      <td rowspan="1" colspan="1"><p>68.417</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Transitório (Servidores estatutários RJU não substituíveis)</p></td>      <td rowspan="1" colspan="1"><p>2.418</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>70.835</p></td>     </tr>    </tbody>   </table>
+| Tipo | Quantidade |
+| --- | --- |
+| Quadro Permanente | 68.417 |
+| Quadro Transitório (Servidores estatutários RJU não substituíveis) | 2.418 |
+| Total | 70.835 |
 
 Parágrafo único: As vagas destinadas aos empregados do quadro transitório, cujo quantitativo está especificado nesta Portaria como "Quadro Transitório (Servidores estatutários RJU não substituíveis)", deverão ser extintas ao término dos contratos de seus atuais ocupantes.
 

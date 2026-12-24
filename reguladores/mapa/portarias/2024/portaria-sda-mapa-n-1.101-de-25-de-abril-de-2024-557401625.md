@@ -41,7 +41,7 @@ ALLAN ROGÉRIO DE ALVARENGA
 
 ## ANEXO I — PORTARIA SDA/MAPA Nº XXX, XX DE XXXX DE XXXX
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Estabelece os critérios e requisitos de transição para o credenciamento e monitoramento de laboratórios pelo Ministério da Agricultura e Pecuária.</p></td>     </tr>    </tbody>   </table>
+Estabelece os critérios e requisitos de transição para o credenciamento e monitoramento de laboratórios pelo Ministério da Agricultura e Pecuária.
 
 O SECRETÁRIO DE DEFESA AGROPECUÁRIA, do Ministério da Agricultura e Pecuária, no uso das atribuições que lhe conferem os arts. 22 e 49, do Anexo I, do Decreto nº 11.332, de 1º de janeiro de 2023, tendo em vista o disposto na Lei nº 14.515, de 29 de dezembro de 2022, na Lei n° 8.171, de 17 de janeiro de 1991, na Lei nº 10.711, de 05 de agosto de 2003, no Decreto nº 5.741, de 30 de março de 2006, e o que consta do Processo nº 21000.021099/2022-77, resolve:
 

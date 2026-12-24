@@ -23,7 +23,9 @@ O Presidente da COFIEX, no uso de suas atribuições conferidas pelo Parágrafo 
 
 Autorizar, com as ressalvas estipuladas, a preparação do Projeto nos seguintes termos:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>1. Nome:</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Infraestrutura Hídrica na Paraíba Sistema Adutor Transparaíba Ramal Curimataú 2ª Etapa e Sistema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Adutor da Microrregião 89</p></td>     </tr>    </tbody>   </table>
+| 1. Nome: | Projeto de Infraestrutura Hídrica na Paraíba Sistema Adutor Transparaíba Ramal Curimataú 2ª Etapa e Sistema |
+| --- | --- |
+|  | Adutor da Microrregião 89 |
 
 2\. Mutuário: Estado da Paraíba
 

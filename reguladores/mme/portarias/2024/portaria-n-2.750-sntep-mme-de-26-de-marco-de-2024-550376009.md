@@ -43,8 +43,48 @@ THIAGO VASCONCELLOS BARRAL FERREIRA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>PROCESSO Nº 48340.001087/2024-93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CONCESSIONÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Companhia Energética do Ceará - COELCE</p></td>      <td rowspan="1" colspan="1"><p>07.047.251/0001-70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Contrato de Concessão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Contrato de Concessão nº 001/1998-ANEEL, de 13 de maio de 1998.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>PESSOA JURÍDICA CONTROLADORA DA CONCESSIONÁRIA (Cia. Aberta)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="2"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enel Brasil S.A.</p></td>      <td rowspan="1" colspan="2"><p>07.523.555/0001-67.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Expansão, Renovação ou Melhoria da Infraestrutura de Distribuição de Energia Elétrica, não incluídos os investimentos em obras do Programa "LUZ PARA TODOS" ou com Participação Financeira de Terceiros, constantes do Plano de Desenvolvimento da Distribuição - PDD de referência, apresentado à ANEEL no Ano Base (A) de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Investimentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano de Referência</p></td>      <td rowspan="1" colspan="1"><p>Valor Anual (R$)</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2023</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.253.871.444,58</p></td>      <td rowspan="1" colspan="1"><p>(Planejado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2024</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.347.800.941,51</p></td>      <td rowspan="1" colspan="1"><p>(Planejado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Estado do Ceará.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">PROCESSO Nº 48340.001087/2024-93</td></tr>
+<tr><td colspan="3">CONCESSIONÁRIA</td></tr>
+<tr><td colspan="2">Razão Social</td><td>CNPJ</td></tr>
+<tr><td colspan="2">Companhia Energética do Ceará - COELCE</td><td>07.047.251/0001-70</td></tr>
+<tr><td colspan="3">Contrato de Concessão</td></tr>
+<tr><td colspan="3">Contrato de Concessão nº 001/1998-ANEEL, de 13 de maio de 1998.</td></tr>
+<tr><td colspan="3">PESSOA JURÍDICA CONTROLADORA DA CONCESSIONÁRIA (Cia. Aberta)</td></tr>
+<tr><td>Razão Social</td><td colspan="2">CNPJ</td></tr>
+<tr><td>Enel Brasil S.A.</td><td colspan="2">07.523.555/0001-67.</td></tr>
+<tr><td colspan="3">PROJETO</td></tr>
+<tr><td colspan="3">Descrição</td></tr>
+<tr><td colspan="3">Expansão, Renovação ou Melhoria da Infraestrutura de Distribuição de Energia Elétrica, não incluídos os investimentos em obras do Programa "LUZ PARA TODOS" ou com Participação Financeira de Terceiros, constantes do Plano de Desenvolvimento da Distribuição - PDD de referência, apresentado à ANEEL no Ano Base (A) de 2023.</td></tr>
+<tr><td colspan="3">Investimentos</td></tr>
+<tr><td>Ano de Referência</td><td>Valor Anual (R$)</td><td>Situação</td></tr>
+<tr><td>2023</td><td>R$ 1.253.871.444,58</td><td>(Planejado)</td></tr>
+<tr><td>2024</td><td>R$ 1.347.800.941,51</td><td>(Planejado)</td></tr>
+<tr><td colspan="3">Localização [UF(s)]</td></tr>
+<tr><td colspan="3">Estado do Ceará.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>PROCESSO Nº 48340.001162/2024-16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CONCESSIONÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Celesc Distribuição S. A</p></td>      <td rowspan="1" colspan="1"><p>08.336.783/0001-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Contrato de Concessão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Quinto termo Aditivo ao Contrato de Concessão nº 56/1999, de 09 de dezembro de 2015.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>RELAÇÃO DOS ACIONISTAS DA CONCESSIONÁRIA (Cia. Mista)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Participação (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centrais Elétricas de Santa Catarina S. A.</p></td>      <td rowspan="1" colspan="1"><p>83.878.892/0001-55</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Expansão, Renovação ou Melhoria da Infraestrutura de Distribuição de Energia Elétrica, não incluídos os investimentos em obras do Programa "LUZ PARA TODOS" ou com Participação Financeira de Terceiros, constantes do Plano de Desenvolvimento da Distribuição - PDD de referência, apresentado à ANEEL em 2023 tendo 2024 como Ano Base (A).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Investimentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano de Referência</p></td>      <td rowspan="1" colspan="1"><p>Valor Anual (R$)</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2024</p></td>      <td rowspan="1" colspan="1"><p>R$ 471.363.700,72</p></td>      <td rowspan="1" colspan="1"><p>(Planejado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2025</p></td>      <td rowspan="1" colspan="1"><p>R$ 682.841.177,14</p></td>      <td rowspan="1" colspan="1"><p>(Planejado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Localização [UF(s)]</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Estado de Santa Catarina.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">PROCESSO Nº 48340.001162/2024-16</td></tr>
+<tr><td colspan="3">CONCESSIONÁRIA</td></tr>
+<tr><td colspan="2">Razão Social</td><td>CNPJ</td></tr>
+<tr><td colspan="2">Celesc Distribuição S. A</td><td>08.336.783/0001-90</td></tr>
+<tr><td colspan="3">Contrato de Concessão</td></tr>
+<tr><td colspan="3">Quinto termo Aditivo ao Contrato de Concessão nº 56/1999, de 09 de dezembro de 2015.</td></tr>
+<tr><td colspan="3">RELAÇÃO DOS ACIONISTAS DA CONCESSIONÁRIA (Cia. Mista)</td></tr>
+<tr><td>Razão Social</td><td>CNPJ</td><td>Participação (%)</td></tr>
+<tr><td>Centrais Elétricas de Santa Catarina S. A.</td><td>83.878.892/0001-55</td><td>100</td></tr>
+<tr><td colspan="3">PROJETO</td></tr>
+<tr><td colspan="3">Descrição</td></tr>
+<tr><td colspan="3">Expansão, Renovação ou Melhoria da Infraestrutura de Distribuição de Energia Elétrica, não incluídos os investimentos em obras do Programa "LUZ PARA TODOS" ou com Participação Financeira de Terceiros, constantes do Plano de Desenvolvimento da Distribuição - PDD de referência, apresentado à ANEEL em 2023 tendo 2024 como Ano Base (A).</td></tr>
+<tr><td colspan="3">Investimentos</td></tr>
+<tr><td>Ano de Referência</td><td>Valor Anual (R$)</td><td>Situação</td></tr>
+<tr><td>2024</td><td>R$ 471.363.700,72</td><td>(Planejado)</td></tr>
+<tr><td>2025</td><td>R$ 682.841.177,14</td><td>(Planejado)</td></tr>
+<tr><td colspan="3">Localização [UF(s)]</td></tr>
+<tr><td colspan="3">Estado de Santa Catarina.</td></tr>
+</table>

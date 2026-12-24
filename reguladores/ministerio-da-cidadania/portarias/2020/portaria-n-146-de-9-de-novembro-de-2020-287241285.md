@@ -87,7 +87,9 @@ NOTA TÉCNICA Nº 32/2020
 
 3.13. Finalmente, as Orientações Técnicas sobre Benefícios Eventuais no SUAS, publicadas pela Secretaria Nacional de Assistência Social - SNAS em dezembro de 2018, estabelecem a distinção entre doação e direito, replicada no quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DIREITO</p></td>      <td rowspan="1" colspan="1"><p>DOAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>No âmbito da Política Pública, toda oferta deve ocorrer na perspectiva do direito.</p><p>A proteção social é garantida ao cidadão por meio de critérios normativos, conhecidos e reclamáveis, que estão em consonância com a Política Nacional de Assistência Social - PNAS.</p><p>A regulamentação garante a oferta dos benefícios eventuais na lógica do direito, com critérios objetivos e transparentes a serem observados na concessão.</p></td>      <td rowspan="1" colspan="1"><p>A doação é um ato de solidariedade caracterizado por ações voluntárias e de caridade.</p><p>A LOAS é a norma de referência da política pública da Assistência Social e não prevê ofertas em caráter de doação.</p><p>O SUAS não prevê qualquer ação na esfera dos entes federados e da gestão relacionada à doação de alimentos.</p></td>     </tr>    </tbody>   </table>
+| DIREITO | DOAÇÃO |
+| --- | --- |
+| No âmbito da Política Pública, toda oferta deve ocorrer na perspectiva do direito.<br>A proteção social é garantida ao cidadão por meio de critérios normativos, conhecidos e reclamáveis, que estão em consonância com a Política Nacional de Assistência Social - PNAS.<br>A regulamentação garante a oferta dos benefícios eventuais na lógica do direito, com critérios objetivos e transparentes a serem observados na concessão. | A doação é um ato de solidariedade caracterizado por ações voluntárias e de caridade.<br>A LOAS é a norma de referência da política pública da Assistência Social e não prevê ofertas em caráter de doação.<br>O SUAS não prevê qualquer ação na esfera dos entes federados e da gestão relacionada à doação de alimentos. |
 
 4\. CONCLUSÃO
 

@@ -31,4 +31,29 @@ MARCOS MONTES
 
 TABELA DE PREÇOS MÍNIMOS DOS PRODUTOS DE EXTRATIVISMO - SAFRA 2020
 
-<table><tr></tr><tr><td><p>Produtos</p></td><td><p>Regiões e estados amparados</p></td><td><p>Preços Mínimos (R$/kg)</p></td><td><p>Variação</p></td><td><p>Período de Vigência</p></td></tr><tr><td></td><td></td><td><p>2019</p></td><td><p>2020</p></td><td></td><td></td></tr><tr><td><p>Açaí (fruto)</p></td><td><p>Nordeste e Norte</p></td><td><p>1,63</p></td><td><p>1,41</p></td><td><p>-13,50%</p></td><td><p>Jan/2020 a Dez/2020</p></td></tr><tr><td><p>Andiroba (amêndoa)</p></td><td><p>Nordeste e Norte</p></td><td><p>2,10</p></td><td><p>0,94</p></td><td><p>-55,24%</p></td><td></td></tr><tr><td><p>Babaçu (amêndoa)</p></td><td><p>Nordeste, Norte e MT</p></td><td><p>3,04</p></td><td><p>3,82</p></td><td><p>25,66%</p></td><td></td></tr><tr><td><p>Baru (amêndoa)</p></td><td><p>Centro-Oeste, MG, SP e TO</p></td><td><p>16,11</p></td><td><p>25,50</p></td><td><p>58,29%</p></td><td></td></tr><tr><td><p>Borracha natural (cernambi)</p></td><td><p>Norte (exceto TO) e norte do MT1</p></td><td><p>5,58</p></td><td><p>5,58</p></td><td><p>0,00%</p></td><td></td></tr><tr><td><p>Buriti (fruto)</p></td><td><p>Norte</p></td><td><p>1,29</p></td><td><p>1,24</p></td><td><p>-3,88%</p></td><td></td></tr><tr><td><p>Cacau (amêndoa)</p></td><td><p>Amazonas e Amapá</p></td><td><p>7,57</p></td><td><p>7,79</p></td><td><p>2,91%</p></td><td></td></tr><tr><td><p>Castanha-do-brasil (com casca)</p></td><td><p>Norte (exceto AM) e MT</p></td><td><p>0,89</p></td><td><p>1,75</p></td><td><p>96,63%</p></td><td></td></tr><tr><td></td><td><p>AM</p></td><td><p>0,89</p></td><td><p>2,44</p></td><td><p>174,16%</p></td><td></td></tr><tr><td><p>Juçara (fruto)</p></td><td><p>Sul</p></td><td><p>3,06</p></td><td><p>1,98</p></td><td><p>-35,29%</p></td><td></td></tr><tr><td></td><td><p>Sudeste</p></td><td><p>3,06</p></td><td><p>3,24</p></td><td><p>5,88%</p></td><td></td></tr><tr><td><p>Macaúba (fruto)</p></td><td><p>Nordeste e Norte</p></td><td><p>0,76</p></td><td><p>0,40</p></td><td><p>-47,37%</p></td><td></td></tr><tr><td></td><td><p>Centro-Oeste e Sudeste</p></td><td><p>0,57</p></td><td><p>0,44</p></td><td><p>-22,81%</p></td><td></td></tr><tr><td><p>Mangaba (fruto)</p></td><td><p>Nordeste</p></td><td><p>2,68</p></td><td><p>2,36</p></td><td><p>-11,94%</p></td><td></td></tr><tr><td></td><td><p>Centro-Oeste e Sudeste</p></td><td><p>1,68</p></td><td><p>1,91</p></td><td><p>13,69%</p></td><td></td></tr><tr><td><p>Murumuru (fruto)</p></td><td><p>Norte</p></td><td><p>0,44</p></td><td><p>1,03</p></td><td><p>134,09%</p></td><td></td></tr><tr><td><p>Pequi (fruto)</p></td><td><p>Centro-Oeste, Nordeste, Norte e Sudeste</p></td><td><p>0,62</p></td><td><p>0,47</p></td><td><p>-24,19%</p></td><td></td></tr><tr><td><p>Piaçava (fibra)</p></td><td><p>Norte</p></td><td><p>2,26</p></td><td><p>2,41</p></td><td><p>6,64%</p></td><td></td></tr><tr><td></td><td><p>BA</p></td><td><p>2,11</p></td><td><p>2,41</p></td><td><p>14,22%</p></td><td></td></tr><tr><td><p>Pinhão (fruto)</p></td><td><p>Sul, MG e SP</p></td><td><p>3,52</p></td><td><p>3,49</p></td><td><p>-0,85%</p></td><td></td></tr><tr><td><p>Pirarucu (de manejo)</p></td><td><p>AM</p></td><td><p>--</p></td><td><p>7,83</p></td><td><p>--</p></td><td></td></tr><tr><td><p>Umbu (fruto)</p></td><td><p>Nordeste e MG</p></td><td><p>0,71</p></td><td><p>0,84</p></td><td><p>18,31%</p></td><td></td></tr><tr><td><p>1 Borracha no norte do MT: apenas os municípios de Alta Floresta, Aripuanã, Barra do Garças, Brasnorte, Castanheira, Colider, Colniza, Comodoro, Cotriguaçu, Gaúcha do Norte, Juara, Juína, Juruena, Nobres, Nova Mutum, Novo Horizonte, Paranatinga, Porto dos Gaúchos, Rondolândia, São José do Rio Claro, Vera, Nova Lacerda, Vila Bela da Santíssima Trindade, Porto Espiridião, Indiavaí, Rio Branco, Lambari D'Oeste e Denise.</p></td></tr><tr><td></td></tr></table>
+| Produtos | Regiões e estados amparados | Preços Mínimos (R$/kg) | Variação | Período de Vigência |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | 2019 | 2020 |  |  |
+| Açaí (fruto) | Nordeste e Norte | 1,63 | 1,41 | -13,50% | Jan/2020 a Dez/2020 |
+| Andiroba (amêndoa) | Nordeste e Norte | 2,10 | 0,94 | -55,24% |  |
+| Babaçu (amêndoa) | Nordeste, Norte e MT | 3,04 | 3,82 | 25,66% |  |
+| Baru (amêndoa) | Centro-Oeste, MG, SP e TO | 16,11 | 25,50 | 58,29% |  |
+| Borracha natural (cernambi) | Norte (exceto TO) e norte do MT1 | 5,58 | 5,58 | 0,00% |  |
+| Buriti (fruto) | Norte | 1,29 | 1,24 | -3,88% |  |
+| Cacau (amêndoa) | Amazonas e Amapá | 7,57 | 7,79 | 2,91% |  |
+| Castanha-do-brasil (com casca) | Norte (exceto AM) e MT | 0,89 | 1,75 | 96,63% |  |
+|  | AM | 0,89 | 2,44 | 174,16% |  |
+| Juçara (fruto) | Sul | 3,06 | 1,98 | -35,29% |  |
+|  | Sudeste | 3,06 | 3,24 | 5,88% |  |
+| Macaúba (fruto) | Nordeste e Norte | 0,76 | 0,40 | -47,37% |  |
+|  | Centro-Oeste e Sudeste | 0,57 | 0,44 | -22,81% |  |
+| Mangaba (fruto) | Nordeste | 2,68 | 2,36 | -11,94% |  |
+|  | Centro-Oeste e Sudeste | 1,68 | 1,91 | 13,69% |  |
+| Murumuru (fruto) | Norte | 0,44 | 1,03 | 134,09% |  |
+| Pequi (fruto) | Centro-Oeste, Nordeste, Norte e Sudeste | 0,62 | 0,47 | -24,19% |  |
+| Piaçava (fibra) | Norte | 2,26 | 2,41 | 6,64% |  |
+|  | BA | 2,11 | 2,41 | 14,22% |  |
+| Pinhão (fruto) | Sul, MG e SP | 3,52 | 3,49 | -0,85% |  |
+| Pirarucu (de manejo) | AM | -- | 7,83 | -- |  |
+| Umbu (fruto) | Nordeste e MG | 0,71 | 0,84 | 18,31% |  |
+| 1 Borracha no norte do MT: apenas os municípios de Alta Floresta, Aripuanã, Barra do Garças, Brasnorte, Castanheira, Colider, Colniza, Comodoro, Cotriguaçu, Gaúcha do Norte, Juara, Juína, Juruena, Nobres, Nova Mutum, Novo Horizonte, Paranatinga, Porto dos Gaúchos, Rondolândia, São José do Rio Claro, Vera, Nova Lacerda, Vila Bela da Santíssima Trindade, Porto Espiridião, Indiavaí, Rio Branco, Lambari D'Oeste e Denise. |  |  |  |  |  |

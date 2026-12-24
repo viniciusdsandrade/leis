@@ -33,7 +33,13 @@ Diretor-Geral
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Mercadoria</p></td>      <td rowspan="1" colspan="2"><p>Parcela Fixa</p></td>      <td rowspan="1" colspan="5"><p>Parcela Variável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Faixa 1</p></td>      <td rowspan="1" colspan="1"><p>Faixa 2</p></td>      <td rowspan="1" colspan="1"><p>Faixa 3</p></td>      <td rowspan="1" colspan="1"><p>Faixa 4</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>0-400 km</p></td>      <td rowspan="1" colspan="1"><p>401-800 km</p></td>      <td rowspan="1" colspan="1"><p>801-1600 km</p></td>      <td rowspan="1" colspan="1"><p>acima 1600 km</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Celulose</p></td>      <td rowspan="1" colspan="1"><p>21,37</p></td>      <td rowspan="1" colspan="1"><p>R$/t</p></td>      <td rowspan="1" colspan="1"><p>0,1431</p></td>      <td rowspan="1" colspan="1"><p>0,1288</p></td>      <td rowspan="1" colspan="1"><p>0,1145</p></td>      <td rowspan="1" colspan="1"><p>0,0859</p></td>      <td rowspan="1" colspan="1"><p>R$/t.km</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Mercadoria</td><td colspan="2">Parcela Fixa</td><td colspan="5">Parcela Variável</td></tr>
+<tr><td></td><td>Valor</td><td>Unidade</td><td>Faixa 1</td><td>Faixa 2</td><td>Faixa 3</td><td>Faixa 4</td><td>Unidade</td></tr>
+<tr><td></td><td></td><td></td><td>0-400 km</td><td>401-800 km</td><td>801-1600 km</td><td>acima 1600 km</td><td></td></tr>
+<tr><td>Celulose</td><td>21,37</td><td>R$/t</td><td>0,1431</td><td>0,1288</td><td>0,1145</td><td>0,0859</td><td>R$/t.km</td></tr>
+</table>
 
 Fórmula de Cálculo:
 

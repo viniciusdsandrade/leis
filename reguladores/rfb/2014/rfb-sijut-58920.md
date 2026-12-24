@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58920/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58920/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58920"
-sha256_texto: "57bb6eacfeead286bc955575790e506f1ff29e3adcb0e1849e57ab9c9e0b7f9e"
+sha256_texto: "4fb6e37c493774c979db85366f1c18df5343aa3c85015ff6f240eff197b379bb"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 129, de 1º de dezembro de 2014
@@ -27,7 +27,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em 
 
 Parágrafo Único – As exclusões de que trata este artigo produzirá efeitos a partir do mês seguinte à ciência deste ato, de acordo com §2º, art.5º da Lei 9964/2000.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>57.577.041/0001-62</p>  		</td>  		<td>  			<p>VORAX  			ELETROMECANICA LTDA EPP</p>  		</td>  		<td>  			<p>12915-000419/2014-41</p>  		</td>  		<td>  			<p> PÁRAG.  			ÚNICO</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 57.577.041/0001-62 | VORAX ELETROMECANICA LTDA EPP | 12915-000419/2014-41 | PÁRAG. ÚNICO |
 
 **Art. 2º** – É facultado ao sujeito passivo, no prazo de 15 (quinze) dias, contados da data da publicação desta portaria, apresentar recurso administrativo dirigido ao Senhor Procurador Seccional da Fazenda Nacional em Ribeirão Preto/SP, na Av. Doutor Francisco Junqueira, 2625, Jardim Macedo, Ribeirão Preto.
 

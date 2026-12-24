@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>BA</p></td><td><p>290000</p></td><td><p>SALVADOR</p></td><td><p>INSTITUTO COUTO MAIA</p></td><td><p>0005428</p></td><td><p>ESTADUAL</p></td><td><p>119491</p></td><td><p>UTI ADULTO TIPO III</p></td><td><p>26.04 - UTI III ADULTO</p></td><td><p>10</p></td><td><p>10</p></td><td><p>R$ 1.485.199,60</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 290000 | SALVADOR | INSTITUTO COUTO MAIA | 0005428 | ESTADUAL | 119491 | UTI ADULTO TIPO III | 26.04 - UTI III ADULTO | 10 | 10 | R$ 1.485.199,60 |

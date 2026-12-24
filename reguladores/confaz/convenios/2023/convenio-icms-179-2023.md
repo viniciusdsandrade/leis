@@ -31,7 +31,12 @@ CONVÊNIO
 
 **“ANEXO II**
 
-<table><tbody><tr><td colspan="5"> <p>PERCENTUAIS DE REDUÇÃO APLICÁVEIS PARA DÉBITOS COMPOSTOS APENAS DE MULTA AUTÔNOMA</p> </td> </tr><tr><td> <p>ADESÃO</p> </td> <td> <p>PAGAMENTO</p> <p>A VISTA</p> </td> <td> <p>DE 2 A 30</p> <p>PARCELAS</p> </td> <td> <p>DE 31 A 60</p> <p>PARCELAS</p> </td> <td> <p>DE 61 A 90</p> <p>PARCELAS</p> </td> </tr><tr><td> <p>De 06/12 a 28/12/2023</p> </td> <td> <p>95%</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> </tr><tr><td> <p>De 29/12 a 29/02/2024</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>75%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5">PERCENTUAIS DE REDUÇÃO APLICÁVEIS PARA DÉBITOS COMPOSTOS APENAS DE MULTA AUTÔNOMA</td></tr>
+<tr><td>ADESÃO</td><td>PAGAMENTO<br>A VISTA</td><td>DE 2 A 30<br>PARCELAS</td><td>DE 31 A 60<br>PARCELAS</td><td>DE 61 A 90<br>PARCELAS</td></tr>
+<tr><td>De 06/12 a 28/12/2023</td><td>95%</td><td>90%</td><td>85%</td><td>80%</td></tr>
+<tr><td>De 29/12 a 29/02/2024</td><td>90%</td><td>85%</td><td>80%</td><td>75%</td></tr>
+</table>
 
 ”.
 

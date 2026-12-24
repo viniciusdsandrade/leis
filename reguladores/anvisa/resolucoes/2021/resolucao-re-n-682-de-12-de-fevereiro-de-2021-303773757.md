@@ -21,7 +21,10 @@ O Gerente de Laboratórios de Saúde Pública, Substituto, no uso das atribuiç�
 
 **Art. 1º** Indeferir a solicitação de habilitação do laboratório abaixo relacionado na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Laboratório </p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ </p><p></p></td>      <td rowspan="1" colspan="1"><p>Motivação </p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E.P Engenharia do Processo Ltda.</p></td>      <td rowspan="1" colspan="1"><p>Rua Claudino Barbosa, 528, Macedo</p><p></p></td>      <td rowspan="1" colspan="1"><p>Guarulhos/SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>51.931.954/0002-30</p></td>      <td rowspan="1" colspan="1"><p>Descumprimento do inciso II do art. 7º da Resolução de Diretoria Colegiada - RDC nº 390/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laboprime Laboratórios Ltda.</p></td>      <td rowspan="1" colspan="1"><p>Rua Fritz Lorenz, 674 - Quintino</p><p></p></td>      <td rowspan="1" colspan="1"><p>Timbó/SC</p><p></p></td>      <td rowspan="1" colspan="1"><p>15.428.335/0001-82</p></td>      <td rowspan="1" colspan="1"><p>Descumprimento do artigo 7º, inciso II e do artigo 8º da Resolução de Diretoria Colegiada - RDC nº 390/2020.</p></td>     </tr>    </tbody>   </table>
+| Nome do Laboratório | Endereço | Cidade/UF | CNPJ | Motivação |
+| --- | --- | --- | --- | --- |
+| E.P Engenharia do Processo Ltda. | Rua Claudino Barbosa, 528, Macedo | Guarulhos/SP | 51.931.954/0002-30 | Descumprimento do inciso II do art. 7º da Resolução de Diretoria Colegiada - RDC nº 390/2020 |
+| Laboprime Laboratórios Ltda. | Rua Fritz Lorenz, 674 - Quintino | Timbó/SC | 15.428.335/0001-82 | Descumprimento do artigo 7º, inciso II e do artigo 8º da Resolução de Diretoria Colegiada - RDC nº 390/2020. |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

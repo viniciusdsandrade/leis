@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52545/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52545/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52545"
-sha256_texto: "a745894d407fe62968136d80740ed5483a664ca4eb7f03657c82ef925b0b768d"
+sha256_texto: "660b7860bc7ab7c9178c1191b8a97cc281b01e0b33761f638235848935e98e68"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 58, de 16 de maio de 2014
@@ -25,7 +25,16 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 **Art. 1º** Fica autorizado o fornecimento de 1.620 (mil seiscentos e vinte) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Grappolo SA, localizado em Cartage 1188 – Godoy Cruz – Mendoza – Argentina:
 
-<table>   <tr>    <td>    <p>Descrição do Produto</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Capacidade</p>    </td>    <td>    <p>Safra</p>    </td>    <td>    <p>Graduação Alcoólica</p>    </td>    <td>    <p>Unidades Importadas</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino </p>    </td>    <td>    <p>Bressia Profundo</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2008</p>    </td>    <td>    <p>14,4%</p>    </td>    <td>    <p>120</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino </p>    </td>    <td>    <p>Bressia Profundo</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2009</p>    </td>    <td>    <p>14,5%</p>    </td>    <td>    <p>330</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Espumante Branco Fino</p>    </td>    <td>    <p>Bressia Royale</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2013</p>    </td>    <td>    <p>12,5%</p>    </td>    <td>    <p>120</p>    </td>   </tr>   <tr>    <td>    <p>Vinho  Branco    Seco Fino </p>    </td>    <td>    <p>Lagrima Canela</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>14%</p>    </td>    <td>    <p>30</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Fino Chardonnay</p>    </td>    <td>    <p>Monteagrelo</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2012</p>    </td>    <td>    <p>14%</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Cabernet Franc</p>    </td>    <td>    <p>Monteagrelo</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>14,3%</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Malbec</p>    </td>    <td>    <p>Monteagrelo</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>14,5%</p>    </td>    <td>    <p>240</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Syrah </p>    </td>    <td>    <p>Monteagrelo</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2010</p>    </td>    <td>    <p>14,3%</p>    </td>    <td>    <p>180</p>    </td>   </tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Tinto Seco Fino | Bressia Profundo | 750 ml | 2008 | 14,4% | 120 |
+| Vinho Tinto Seco Fino | Bressia Profundo | 750 ml | 2009 | 14,5% | 330 |
+| Vinho Espumante Branco Fino | Bressia Royale | 750 ml | 2013 | 12,5% | 120 |
+| Vinho Branco Seco Fino | Lagrima Canela | 750 ml | 2011 | 14% | 30 |
+| Vinho Branco Seco Fino Chardonnay | Monteagrelo | 750 ml | 2012 | 14% | 300 |
+| Vinho Tinto Seco Fino Cabernet Franc | Monteagrelo | 750 ml | 2011 | 14,3% | 300 |
+| Vinho Tinto Seco Fino Malbec | Monteagrelo | 750 ml | 2011 | 14,5% | 240 |
+| Vinho Tinto Seco Fino Syrah | Monteagrelo | 750 ml | 2010 | 14,3% | 180 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

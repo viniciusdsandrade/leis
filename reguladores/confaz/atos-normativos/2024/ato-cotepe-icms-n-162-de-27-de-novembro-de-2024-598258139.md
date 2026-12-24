@@ -27,7 +27,12 @@ Art. O item 9 fica acrescido ao campo referente ao Estado da Bahia do Anexo Úni
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>11.253.257/0002-52</p></td>      <td rowspan="1" colspan="1"><p>011.256.735</p></td>      <td rowspan="1" colspan="1"><p>ENAUTA ENERGIA S.A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>9</td><td>BA</td><td>11.253.257/0002-52</td><td>011.256.735</td><td>ENAUTA ENERGIA S.A</td></tr>
+</table>
 
 ".
 

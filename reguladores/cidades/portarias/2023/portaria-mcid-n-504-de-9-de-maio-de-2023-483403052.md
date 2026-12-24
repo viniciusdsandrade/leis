@@ -43,4 +43,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 EMPREENDIMENTO SELECIONADO NO PROCESSO SELETIVO - IN MDR nº 30/2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município Beneficiado</p></td>      <td rowspan="1" colspan="1"><p>carta-consulta</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Aparecida de Goiânia</p></td>      <td rowspan="1" colspan="1"><p>2524.1.0110/2020-R</p></td>      <td rowspan="1" colspan="1"><p>Saneamento de Goiás S/A - SANEAGO</p></td>      <td rowspan="1" colspan="1"><p>Abastecimento de Água</p></td>      <td rowspan="1" colspan="1"><p>Ampliação e Melhoria do SIAA de Aparecida de Goiânia e Goiânia - Linhão Central e Linhão Oeste</p></td>     </tr>    </tbody>   </table>
+| UF | Município Beneficiado | carta-consulta | Proponente | Modalidade | Empreendimento |
+| --- | --- | --- | --- | --- | --- |
+| GO | Aparecida de Goiânia | 2524.1.0110/2020-R | Saneamento de Goiás S/A - SANEAGO | Abastecimento de Água | Ampliação e Melhoria do SIAA de Aparecida de Goiânia e Goiânia - Linhão Central e Linhão Oeste |

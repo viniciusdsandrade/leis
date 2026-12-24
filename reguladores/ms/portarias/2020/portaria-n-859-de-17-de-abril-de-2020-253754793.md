@@ -31,7 +31,10 @@ Considerando a Medida Provisória nº 940, de 2 de abril de 2020, que abre créd
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e dos Serviços Públicos de Saúde no montante de R$ 181.149,10 (cento e oitenta um mil cento e quarenta e nove reais e dez centavos), a ser disponibilizado em parcela única aos Municípios de Paraíso das Águas/MS e Alta Floresta D'Oeste/RO, conforme abaixo:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>Valor</p></td></tr><tr><td><p>500627</p></td><td><p>MS</p></td><td><p>Paraíso das Águas</p></td><td><p>Municipal</p></td><td><p>13.395,87</p></td></tr><tr><td><p>110001</p></td><td><p>RO</p></td><td><p>Alta Floresta d'Oeste</p></td><td><p>Municipal</p></td><td><p>167.753,23</p></td></tr></table>
+| IBGE | UF | Município | Gestão | Valor |
+| --- | --- | --- | --- | --- |
+| 500627 | MS | Paraíso das Águas | Municipal | 13.395,87 |
+| 110001 | RO | Alta Floresta d'Oeste | Municipal | 167.753,23 |
 
 **§ 1º** Para o Município de Paraíso das Águas (MS), o valor a ser repassado é referente à competência financeira fevereiro de 2020 do Piso de Atenção Básica-PAB.
 

@@ -49,12 +49,60 @@ RODRIGO LIMP NASCIMENTO
 
 ## ANEXO I — Módulos das Regras de Comercialização versão 2019
 
-<table><tr></tr><tr><td><p>Módulo</p></td><td><p>Vigência</p></td><td><p>Versão aprovada</p></td></tr><tr><td><p>Preço de Liquidação das Diferenças</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Medição Contábil</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Garantia Física</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Contratos</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Comprometimento de Usinas</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Encargos</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Consolidação de Resultados</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Penalidades de Energia</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Cálculo do Desconto Aplicado à TUSD/TUST</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Reajuste dos Parâmetros da Receita de Contrato de Comercialização de Energia no Ambiente Regulado (CCEAR)</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Receita de Venda de CCEAR</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Contratação de Energia de Reserva</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Mecanismo de Compensação de Sobras e Déficits</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Alocação de Geração Própria</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr><tr><td><p>Glossário de Termos / Interpretações e Relação de Acrônimos</p></td><td><p>jan/19</p></td><td><p>2019.1.0</p></td></tr></table>
+| Módulo | Vigência | Versão aprovada |
+| --- | --- | --- |
+| Preço de Liquidação das Diferenças | jan/19 | 2019.1.0 |
+| Medição Contábil | jan/19 | 2019.1.0 |
+| Garantia Física | jan/19 | 2019.1.0 |
+| Contratos | jan/19 | 2019.1.0 |
+| Comprometimento de Usinas | jan/19 | 2019.1.0 |
+| Encargos | jan/19 | 2019.1.0 |
+| Consolidação de Resultados | jan/19 | 2019.1.0 |
+| Penalidades de Energia | jan/19 | 2019.1.0 |
+| Cálculo do Desconto Aplicado à TUSD/TUST | jan/19 | 2019.1.0 |
+| Reajuste dos Parâmetros da Receita de Contrato de Comercialização de Energia no Ambiente Regulado (CCEAR) | jan/19 | 2019.1.0 |
+| Receita de Venda de CCEAR | jan/19 | 2019.1.0 |
+| Contratação de Energia de Reserva | jan/19 | 2019.1.0 |
+| Mecanismo de Compensação de Sobras e Déficits | jan/19 | 2019.1.0 |
+| Alocação de Geração Própria | jan/19 | 2019.1.0 |
+| Glossário de Termos / Interpretações e Relação de Acrônimos | jan/19 | 2019.1.0 |
 
 ## ANEXO II — Módulos das Regras de Comercialização versão 2020
 
-<table><tr></tr><tr><td><p>Módulo</p></td><td><p>Vigência</p></td><td><p>Versão aprovada</p></td></tr><tr><td><p>Preço de Liquidação das Diferenças</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Medição Física</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Medição Contábil</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Garantia Física</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Mecanismo de Realocação de Energia</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Contratos</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Balanço Energético</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Tratamento de Exposições</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Comprometimento de Usinas</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Encargos</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Consolidação de Resultados</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Penalidades de Energia</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Cálculo do Desconto Aplicado à TUSD/TUST</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Reajuste dos Parâmetros da Receita de Contrato de Comercialização de Energia no Ambiente Regulado (CCEAR)</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Receita de Venda de CCEAR</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Contratação de Energia de Reserva</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Mecanismo de Compensação de Sobras e Déficits</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Votos e Contribuição Associativa</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Alocação de Geração Própria</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Regime de Cotas de Garantia Física e Energia Nuclear</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Repasse do Risco Hidrológico do ACR</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr><tr><td><p>Glossário de Termos / Interpretações e Relação de Acrônimos</p></td><td><p>jan/20</p></td><td><p>2020.1.0</p></td></tr></table>
+| Módulo | Vigência | Versão aprovada |
+| --- | --- | --- |
+| Preço de Liquidação das Diferenças | jan/20 | 2020.1.0 |
+| Medição Física | jan/20 | 2020.1.0 |
+| Medição Contábil | jan/20 | 2020.1.0 |
+| Garantia Física | jan/20 | 2020.1.0 |
+| Mecanismo de Realocação de Energia | jan/20 | 2020.1.0 |
+| Contratos | jan/20 | 2020.1.0 |
+| Balanço Energético | jan/20 | 2020.1.0 |
+| Tratamento de Exposições | jan/20 | 2020.1.0 |
+| Comprometimento de Usinas | jan/20 | 2020.1.0 |
+| Encargos | jan/20 | 2020.1.0 |
+| Consolidação de Resultados | jan/20 | 2020.1.0 |
+| Penalidades de Energia | jan/20 | 2020.1.0 |
+| Cálculo do Desconto Aplicado à TUSD/TUST | jan/20 | 2020.1.0 |
+| Reajuste dos Parâmetros da Receita de Contrato de Comercialização de Energia no Ambiente Regulado (CCEAR) | jan/20 | 2020.1.0 |
+| Receita de Venda de CCEAR | jan/20 | 2020.1.0 |
+| Contratação de Energia de Reserva | jan/20 | 2020.1.0 |
+| Mecanismo de Compensação de Sobras e Déficits | jan/20 | 2020.1.0 |
+| Votos e Contribuição Associativa | jan/20 | 2020.1.0 |
+| Alocação de Geração Própria | jan/20 | 2020.1.0 |
+| Regime de Cotas de Garantia Física e Energia Nuclear | jan/20 | 2020.1.0 |
+| Repasse do Risco Hidrológico do ACR | jan/20 | 2020.1.0 |
+| Glossário de Termos / Interpretações e Relação de Acrônimos | jan/20 | 2020.1.0 |
 
 ## ANEXO III — Módulos das Regras de Comercialização
 
-<table><tr></tr><tr><td><p>Módulo</p></td><td><p>Vigência</p></td><td><p>Versão aprovada</p></td></tr><tr><td><p>Receita de Venda de CCEAR</p></td><td><p>mai/16</p></td><td><p>2016.2.4</p></td></tr><tr><td><p>Receita de Venda de CCEAR</p></td><td><p>jul/16</p></td><td><p>2016.3.4</p></td></tr><tr><td><p>Contratos</p></td><td><p>jan/17</p></td><td><p>2017.2.2</p></td></tr><tr><td><p>Receita de Venda de CCEAR</p></td><td><p>jan/17</p></td><td><p>2017.2.2</p></td></tr><tr><td><p>Mecanismo de Compensação de Sobras e Déficits</p></td><td><p>jan/17</p></td><td><p>2017.2.2</p></td></tr><tr><td><p>Contratos</p></td><td><p>jan/18</p></td><td><p>2018.1.1</p></td></tr><tr><td><p>Receita de Venda de CCEAR</p></td><td><p>jan/18</p></td><td><p>2018.1.1</p></td></tr><tr><td><p>Mecanismo de Compensação de Sobras e Déficits</p></td><td><p>jan/18</p></td><td><p>2018.1.1</p></td></tr></table>
+| Módulo | Vigência | Versão aprovada |
+| --- | --- | --- |
+| Receita de Venda de CCEAR | mai/16 | 2016.2.4 |
+| Receita de Venda de CCEAR | jul/16 | 2016.3.4 |
+| Contratos | jan/17 | 2017.2.2 |
+| Receita de Venda de CCEAR | jan/17 | 2017.2.2 |
+| Mecanismo de Compensação de Sobras e Déficits | jan/17 | 2017.2.2 |
+| Contratos | jan/18 | 2018.1.1 |
+| Receita de Venda de CCEAR | jan/18 | 2018.1.1 |
+| Mecanismo de Compensação de Sobras e Déficits | jan/18 | 2018.1.1 |

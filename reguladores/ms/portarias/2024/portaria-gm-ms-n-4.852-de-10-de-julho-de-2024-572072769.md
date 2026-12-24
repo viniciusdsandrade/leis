@@ -39,4 +39,9 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Cunha Porã</p></td>      <td rowspan="1" colspan="1"><p>420470</p></td>      <td rowspan="1" colspan="1"><p>R$ 21.188,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Apiaí</p></td>      <td rowspan="1" colspan="1"><p>350270</p></td>      <td rowspan="1" colspan="1"><p>R$ 56.198,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Itaí</p></td>      <td rowspan="1" colspan="1"><p>352180</p></td>      <td rowspan="1" colspan="1"><p>R$ 25.157,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Sumaré</p></td>      <td rowspan="1" colspan="1"><p>355240</p></td>      <td rowspan="1" colspan="1"><p>R$ 187.032,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | TOTAL |
+| --- | --- | --- | --- |
+| SC | Cunha Porã | 420470 | R$ 21.188,00 |
+| SP | Apiaí | 350270 | R$ 56.198,00 |
+| SP | Itaí | 352180 | R$ 25.157,00 |
+| SP | Sumaré | 355240 | R$ 187.032,00 |

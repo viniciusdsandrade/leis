@@ -31,4 +31,14 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Unidade Federada: SÃO PAULO</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>SP</p></td><td><p>01.891.441/0022-18</p></td><td><p>513.051.740.117</p></td><td><p>TBG - TRANSPORTADORA BRASILEIRA GASODUTO BOLÍVIA BRASIL S/A</p></td></tr><tr><td><p>2</p></td><td><p>SP</p></td><td><p>33.000.167/0643-47</p></td><td><p>513.000.018.111</p></td><td><p>PETROLEO BRASILEIRO S/A PETROBRAS</p></td></tr><tr><td><p>3</p></td><td><p>SP</p></td><td><p>33.000.167/0852-63</p></td><td><p>442.015.107.111</p></td><td><p>PETROLEO BRASILEIRO S/A PETROBRAS</p></td></tr><tr><td><p>4</p></td><td><p>SP</p></td><td><p>33.000.167/0026-60</p></td><td><p>116.853.090.116</p></td><td><p>PETROLEO BRASILEIRO S/A PETROBRAS</p></td></tr><tr><td><p>5</p></td><td><p>SP</p></td><td><p>33.000.167/0116-50</p></td><td><p>283.116.731.111</p></td><td><p>PETROLEO BRASILEIRO S/A PETROBRAS</p></td></tr><tr><td><p>6</p></td><td><p>SP</p></td><td><p>33.000.167/0822-48</p></td><td><p>645.032.876.116</p></td><td><p>PETROLEO BRASILEIRO S/A PETROBRAS</p></td></tr><tr><td><p>7</p></td><td><p>SP</p></td><td><p>33.000.167/0121-18</p></td><td><p>254.131.407.110</p></td><td><p>PETROLEO BRASILEIRO S/A PETROBRAS</p></td></tr><tr><td><p>8</p></td><td><p>SP</p></td><td><p>33.000.167/0147-57</p></td><td><p>283.001.526.117</p></td><td><p>PETROLEO BRASILEIRO S/A PETROBRAS</p></td></tr></table>
+| Unidade Federada: SÃO PAULO |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | SP | 01.891.441/0022-18 | 513.051.740.117 | TBG - TRANSPORTADORA BRASILEIRA GASODUTO BOLÍVIA BRASIL S/A |
+| 2 | SP | 33.000.167/0643-47 | 513.000.018.111 | PETROLEO BRASILEIRO S/A PETROBRAS |
+| 3 | SP | 33.000.167/0852-63 | 442.015.107.111 | PETROLEO BRASILEIRO S/A PETROBRAS |
+| 4 | SP | 33.000.167/0026-60 | 116.853.090.116 | PETROLEO BRASILEIRO S/A PETROBRAS |
+| 5 | SP | 33.000.167/0116-50 | 283.116.731.111 | PETROLEO BRASILEIRO S/A PETROBRAS |
+| 6 | SP | 33.000.167/0822-48 | 645.032.876.116 | PETROLEO BRASILEIRO S/A PETROBRAS |
+| 7 | SP | 33.000.167/0121-18 | 254.131.407.110 | PETROLEO BRASILEIRO S/A PETROBRAS |
+| 8 | SP | 33.000.167/0147-57 | 283.001.526.117 | PETROLEO BRASILEIRO S/A PETROBRAS |

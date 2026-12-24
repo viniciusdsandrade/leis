@@ -35,7 +35,15 @@ PÂNCREAS: 24.04
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 32 15 PR 08</p></td></tr><tr><td><p>I - denominação: Hospital Universitário Evangélico Mackenzie/ Instituto Presbiteriano Mackenzie</p></td></tr><tr><td><p>II - CNPJ: 60.967.551/0021-02</p></td></tr><tr><td><p>III - CNES: 0015245</p></td></tr><tr><td><p>IV - endereço: Augusto Stellfeld, nº 1908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80730-150.</p></td></tr></table>
+Nº do SNT: 2 32 15 PR 08
+
+I - denominação: Hospital Universitário Evangélico Mackenzie/ Instituto Presbiteriano Mackenzie
+
+II - CNPJ: 60.967.551/0021-02
+
+III - CNES: 0015245
+
+IV - endereço: Augusto Stellfeld, nº 1908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80730-150.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de rim/pâncreas conjugado ao estabelecimento de saúde a seguir identificado:
 
@@ -43,7 +51,15 @@ RIM/PÂNCREAS 24.05
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 31 15 PR 06</p></td></tr><tr><td><p>I - denominação: Hospital Universitario Evangélico Mackenzie/ Instituto Presbiteriano Mackenzie</p></td></tr><tr><td><p>II - CNPJ: 60.967.551/0021-02</p></td></tr><tr><td><p>III - CNES: 0015245</p></td></tr><tr><td><p>IV - endereço: Augusto Stellfeld, nº 1908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80730-150.</p></td></tr></table>
+Nº do SNT: 2 31 15 PR 06
+
+I - denominação: Hospital Universitario Evangélico Mackenzie/ Instituto Presbiteriano Mackenzie
+
+II - CNPJ: 60.967.551/0021-02
+
+III - CNES: 0015245
+
+IV - endereço: Augusto Stellfeld, nº 1908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80730-150.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de pâncreas à equipe de saúde a seguir identificada:
 
@@ -51,7 +67,23 @@ PÂNCREAS: 24.04
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 32 15 PR 06</p></td></tr><tr><td><p>I - responsável técnico: Fábio Porto Silveira, cirurgião geral e do aparelho digestivo, CRM 19570;</p></td></tr><tr><td><p>II - membro: Fábio Silveira, cirurgião geral e do aparelho digestivo, CRM 20009;</p></td></tr><tr><td><p>III - membro: Paulo Eduardo Dietrich Jaworski, urologista, CRM 23663;</p></td></tr><tr><td><p>IV - membro: Murilo Minoru Murata, urologista, CRM 23816;</p></td></tr><tr><td><p>V - membro: Carolina Maria Pozzi, nefrologista, CRM 19705;</p></td></tr><tr><td><p>VI - membro: Miguel Carlos Riella, nefrologista, CRM 2370;</p></td></tr><tr><td><p>VII - membro: Mirnaluci Paulino Ribeiro Gama, endocrinologista, CRM 3228;</p></td></tr><tr><td><p>VIII - membro: Alberto David Fadul Filho, anestesiologista, CRM 26704.</p></td></tr></table>
+Nº do SNT: 1 32 15 PR 06
+
+I - responsável técnico: Fábio Porto Silveira, cirurgião geral e do aparelho digestivo, CRM 19570;
+
+II - membro: Fábio Silveira, cirurgião geral e do aparelho digestivo, CRM 20009;
+
+III - membro: Paulo Eduardo Dietrich Jaworski, urologista, CRM 23663;
+
+IV - membro: Murilo Minoru Murata, urologista, CRM 23816;
+
+V - membro: Carolina Maria Pozzi, nefrologista, CRM 19705;
+
+VI - membro: Miguel Carlos Riella, nefrologista, CRM 2370;
+
+VII - membro: Mirnaluci Paulino Ribeiro Gama, endocrinologista, CRM 3228;
+
+VIII - membro: Alberto David Fadul Filho, anestesiologista, CRM 26704.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de rim/pâncreas conjugado à equipe de saúde a seguir identificada:
 
@@ -59,7 +91,23 @@ RIM/PÂNCREAS 24.05
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 31 15 PR 04</p></td></tr><tr><td><p>I - responsável técnico: Fábio Porto Silveira, cirurgião geral e do aparelho digestivo, CRM 19570;</p></td></tr><tr><td><p>II - membro: Fábio Silveira, cirurgião geral e do aparelho digestivo, CRM 20009;</p></td></tr><tr><td><p>III - membro: Paulo Eduardo Dietrich Jaworski, urologista, CRM 23663;</p></td></tr><tr><td><p>IV - membro: Murilo Minoru Murata, urologista, CRM 23816;</p></td></tr><tr><td><p>V - membro: Carolina Maria Pozzi, nefrologista, CRM 19705;</p></td></tr><tr><td><p>VI - membro: Miguel Carlos Riella, nefrologista, CRM 2370;</p></td></tr><tr><td><p>VII - membro: Mirnaluci Paulino Ribeiro Gama, endocrinologista, CRM 3228;</p></td></tr><tr><td><p>VIII - membro: Alberto David Fadul Filho, anestesiologista, CRM 26704.</p></td></tr></table>
+Nº do SNT: 1 31 15 PR 04
+
+I - responsável técnico: Fábio Porto Silveira, cirurgião geral e do aparelho digestivo, CRM 19570;
+
+II - membro: Fábio Silveira, cirurgião geral e do aparelho digestivo, CRM 20009;
+
+III - membro: Paulo Eduardo Dietrich Jaworski, urologista, CRM 23663;
+
+IV - membro: Murilo Minoru Murata, urologista, CRM 23816;
+
+V - membro: Carolina Maria Pozzi, nefrologista, CRM 19705;
+
+VI - membro: Miguel Carlos Riella, nefrologista, CRM 2370;
+
+VII - membro: Mirnaluci Paulino Ribeiro Gama, endocrinologista, CRM 3228;
+
+VIII - membro: Alberto David Fadul Filho, anestesiologista, CRM 26704.
 
 **Art. 5°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de um ano a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

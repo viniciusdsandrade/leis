@@ -79,7 +79,8 @@ Declaração de Execução de Atividades
 
 1\. Eu, [nome completo], matrícula SIAPE nº [número], ocupante do cargo de [denominação], do Quadro de Pessoal do [órgão público de origem], em exercício na(o) [órgão público de exercício], declaro ter participado, no ano em curso, das seguintes atividades relacionadas a curso, concurso público ou exame vestibular previstas no artigo 76-A da Lei nº 8.112/1990 e regulamentadas no Decreto nº 6.114/2007:
 
-<table><tr></tr><tr><td><p>Atividades</p></td><td><p>Instituição</p></td><td><p>Período</p></td><td><p>Horas trabalhadas</p></td><td><p>Total de horas trabalhadas no ano em curso</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr></table>
+| Atividades | Instituição | Período | Horas trabalhadas | Total de horas trabalhadas no ano em curso |
+| --- | --- | --- | --- | --- |
 
 2\. Estou integralmente de acordo com as condições estabelecidas no Termo de Condições Gerais de Prestação de Serviços abaixo, especialmente no tocante às condições de realização dos serviços, metodologia, carga horária, valor da hora trabalhada, forma de pagamento e obrigações.
 
@@ -145,8 +146,28 @@ Diretor do Serviço Exterior
 
 I - Instrutoria, tutoria, elaboração de material para curso de aperfeiçoamento e treinamento:
 
-<table><tr></tr><tr><td><p>Descrição do serviço</p></td><td><p>Equivalência com o Anexo I do Decreto nº 6.114/2007</p></td><td><p>Porcentagem</p></td></tr><tr><td><p>Curso de Aperfeiçoamento</p></td><td><p>Instrutoria -titular</p></td><td><p>Instrutoria em curso de formação de carreiras</p></td><td><p>1,28%</p></td></tr><tr><td></td><td><p>Instrutoria -assistente</p></td><td></td><td><p>1,28%</p></td></tr><tr><td><p>Curso de Treinamento</p></td><td><p>Coordenação técnica e pedagógica (presencial)</p></td><td><p>Coordenação técnica e pedagógica</p></td><td><p>0,73%</p></td></tr><tr><td></td><td><p>Instrutoria (presencial)</p></td><td><p>Instrutoria em curso de desenvolvimento e aperfeiçoamento</p></td><td><p>0,97%</p></td></tr><tr><td></td><td><p>Elaboração de questão de prova</p></td><td><p>Elaboração de questão de prova</p></td><td><p>0,73%</p></td></tr><tr><td></td><td><p>Correção de prova discursiva</p></td><td><p>Correção de prova discursiva</p></td><td><p>0,73%</p></td></tr><tr><td></td><td><p>Julgamento de recurso</p></td><td><p>Julgamento de recurso</p></td><td><p>0,73%</p></td></tr><tr><td><p>Palestra</p></td><td><p>Atividade de conferencista e de palestrante em evento de capacitação</p></td><td><p>1,28%</p></td></tr><tr><td><p>Elaboração de material didático</p></td><td><p>Elaboração de material didático</p></td><td><p>0,46%</p></td></tr><tr><td><p>Elaboração de material multimídia para curso a distância</p></td><td><p>Elaboração de material multimídia para curso a distância</p></td><td><p>0,46%</p></td></tr><tr><td><p>Tutoria em curso a distância</p></td><td><p>Tutoria em curso a distância</p></td><td><p>0,46%</p></td></tr></table>
+| Descrição do serviço | Equivalência com o Anexo I do Decreto nº 6.114/2007 | Porcentagem |  |
+| --- | --- | --- | --- |
+| Curso de Aperfeiçoamento | Instrutoria -titular | Instrutoria em curso de formação de carreiras | 1,28% |
+|  | Instrutoria -assistente |  | 1,28% |
+| Curso de Treinamento | Coordenação técnica e pedagógica (presencial) | Coordenação técnica e pedagógica | 0,73% |
+|  | Instrutoria (presencial) | Instrutoria em curso de desenvolvimento e aperfeiçoamento | 0,97% |
+|  | Elaboração de questão de prova | Elaboração de questão de prova | 0,73% |
+|  | Correção de prova discursiva | Correção de prova discursiva | 0,73% |
+|  | Julgamento de recurso | Julgamento de recurso | 0,73% |
+| Palestra | Atividade de conferencista e de palestrante em evento de capacitação | 1,28% |  |
+| Elaboração de material didático | Elaboração de material didático | 0,46% |  |
+| Elaboração de material multimídia para curso a distância | Elaboração de material multimídia para curso a distância | 0,46% |  |
+| Tutoria em curso a distância | Tutoria em curso a distância | 0,46% |  |
 
 II - Banca examinadora, comissão e logística de preparação e de realização de concurso público:
 
-<table><tr></tr><tr><td><p>Descrição do serviço</p></td><td><p>Equivalência com o Anexo I do Decreto nº 6.114/2007</p></td><td><p>Porcentagem</p><p></p></td></tr><tr><td><p>Planejamento</p></td><td><p>Planejamento</p></td><td><p>0,73%</p></td></tr><tr><td><p>Coordenação</p></td><td><p>Coordenação</p></td><td><p>0,73%</p></td></tr><tr><td><p>Elaboração de questão de prova</p></td><td><p>Elaboração de questão de prova</p></td><td><p>0,73%</p></td></tr><tr><td><p>Análise crítica de questão de prova</p></td><td><p>Análise crítica de questão de prova</p></td><td><p>0,73%</p></td></tr><tr><td><p>Correção de prova discursiva</p></td><td><p>Correção de prova discursiva</p></td><td><p>0,73%</p></td></tr><tr><td><p>Julgamento de recurso</p></td><td><p>Julgamento de recurso</p></td><td><p>0,73%</p></td></tr><tr><td><p>Exame oral e entrevista com candidatos submetidos a comissão</p></td><td><p>Exame oral</p></td><td><p>0,73%</p></td></tr></table>
+| Descrição do serviço | Equivalência com o Anexo I do Decreto nº 6.114/2007 | Porcentagem |
+| --- | --- | --- |
+| Planejamento | Planejamento | 0,73% |
+| Coordenação | Coordenação | 0,73% |
+| Elaboração de questão de prova | Elaboração de questão de prova | 0,73% |
+| Análise crítica de questão de prova | Análise crítica de questão de prova | 0,73% |
+| Correção de prova discursiva | Correção de prova discursiva | 0,73% |
+| Julgamento de recurso | Julgamento de recurso | 0,73% |
+| Exame oral e entrevista com candidatos submetidos a comissão | Exame oral | 0,73% |

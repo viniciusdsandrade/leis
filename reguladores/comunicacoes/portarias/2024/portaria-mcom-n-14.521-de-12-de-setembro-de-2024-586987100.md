@@ -31,8 +31,20 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° Lugar</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO EDUCATIVA E CULTURAL AMAZÔNIA VIVA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO CULTURAL DE RADIODIFUSÃO EDUCATIVA COSTA DOURADA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CIDADE MORENA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO PROVÍNCIA FM STEREO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO GUAJARÁ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° Lugar</p><p>(Empate)</p></td>      <td rowspan="1" colspan="1"><p>BELÉM RÁDIO DIFUSÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7° Lugar</p></td>      <td rowspan="1" colspan="1"><p>R C RADIODIFUSÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° Lugar | FUNDAÇÃO EDUCATIVA E CULTURAL AMAZÔNIA VIVA | HABILITADA |
+| 2° Lugar<br>(Empate) | FUNDAÇÃO CULTURAL DE RADIODIFUSÃO EDUCATIVA COSTA DOURADA | HABILITADA |
+| 2° Lugar<br>(Empate) | RÁDIO CIDADE MORENA FM LTDA. | HABILITADA |
+| 2° Lugar<br>(Empate) | RÁDIO PROVÍNCIA FM STEREO LTDA. | HABILITADA |
+| 2° Lugar<br>(Empate) | RÁDIO GUAJARÁ LTDA. | HABILITADA |
+| 2° Lugar<br>(Empate) | BELÉM RÁDIO DIFUSÃO LTDA. | HABILITADA |
+| 7° Lugar | R C RADIODIFUSÃO LTDA. | HABILITADA |
 
 ANEXO II Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 168/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.013157/2020-26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e R C RADIODIFUSÃO LTDA .</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 168/2024 |
+| --- | --- |
+| Processo Administrativo | nº 53115.013157/2020-26 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e R C RADIODIFUSÃO LTDA . |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |

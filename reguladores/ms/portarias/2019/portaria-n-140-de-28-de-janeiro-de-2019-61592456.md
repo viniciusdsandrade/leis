@@ -35,7 +35,15 @@ VÁLVULA CARDÍACA: 24.23
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 41 13 PR 01</p></td></tr><tr><td><p>II - denominação: Hospital do Rocio/ Maternidade e Cirurgia Nossa Senhora do Rocio S A</p></td></tr><tr><td><p>III - CNPJ: 75.802.348/0001-00</p></td></tr><tr><td><p>IV - CNES: 0013846</p></td></tr><tr><td><p>V - endereço: Rua Maria Aparecida de Oliveira, nº 599, Bairro: Loteamento São Jeron, Campo Largo/PR, CEP: 83606-177.</p></td></tr></table>
+I - Nº do SNT: 2 41 13 PR 01
+
+II - denominação: Hospital do Rocio/ Maternidade e Cirurgia Nossa Senhora do Rocio S A
+
+III - CNPJ: 75.802.348/0001-00
+
+IV - CNES: 0013846
+
+V - endereço: Rua Maria Aparecida de Oliveira, nº 599, Bairro: Loteamento São Jeron, Campo Largo/PR, CEP: 83606-177.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de válvula cardíaca humana à equipe de saúde a seguir identificada:
 
@@ -43,7 +51,15 @@ VÁLVULA CARDÍACA: 24.23
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 41 13 PR 02</p></td></tr><tr><td><p>II - responsável técnico: Gustavo Klug Pimentel, cirurgião cardiovascular, CRM 16228;</p></td></tr><tr><td><p>III - membro: Leonardo Andrade Mulinari, cirurgião cardiovascular, CRM 9999;</p></td></tr><tr><td><p>IV - membro: Fábio Binhara Navarro, cirurgião cardiovascular, CRM 15839;</p></td></tr><tr><td><p>V - membro: Vinícius Nicolau Woitowicz, cirurgião cardiovascular, CRM 15091.</p></td></tr></table>
+I - Nº do SNT: 1 41 13 PR 02
+
+II - responsável técnico: Gustavo Klug Pimentel, cirurgião cardiovascular, CRM 16228;
+
+III - membro: Leonardo Andrade Mulinari, cirurgião cardiovascular, CRM 9999;
+
+IV - membro: Fábio Binhara Navarro, cirurgião cardiovascular, CRM 15839;
+
+V - membro: Vinícius Nicolau Woitowicz, cirurgião cardiovascular, CRM 15091.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

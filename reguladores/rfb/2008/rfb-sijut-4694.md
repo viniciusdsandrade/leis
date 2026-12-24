@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4694/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4694/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4694"
-sha256_texto: "c8fc2f5362d835618eecf62f9854117368b4b7196c6dcc9fd5e06f365c390ee9"
+sha256_texto: "b5c67e7e42068a51f5cfa00c5d0947314df63bec4f2630ece1505f74264aca75"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 42, de 10 de setembro de 2008
@@ -27,7 +27,9 @@ O SECRETÁRIO ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência I Maço Shelton Mint Menthol KS SOF 25/8/2008
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal                    </p>          <div>          </div>        </td>        <td>          <p>Embalagem                    </p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial                    </p>          <div>          </div>        </td>        <td>          <p>Versão                    </p>          <div>          </div>        </td>        <td>          <p>Vigência                    </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I                    </p>          <div>          </div>        </td>        <td>          <p>Maço                    </p>          <div>          </div>        </td>        <td>          <p>Shelton                                        </p>          <div>          </div>        </td>        <td>          <p>Mint           Menthol KS SOF                                        </p>          <div>          </div>        </td>        <td>          <p>25/8/2008</p></td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| I | Maço | Shelton | Mint Menthol KS SOF | 25/8/2008 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

@@ -39,4 +39,14 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Rio Quente</p></td>      <td rowspan="1" colspan="1"><p>521878</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.684,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Antônio Carlos</p></td>      <td rowspan="1" colspan="1"><p>310290</p></td>      <td rowspan="1" colspan="1"><p>R$ 32.865,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Caraí</p></td>      <td rowspan="1" colspan="1"><p>311300</p></td>      <td rowspan="1" colspan="1"><p>R$ 36.642,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Chapada do Norte</p></td>      <td rowspan="1" colspan="1"><p>311610</p></td>      <td rowspan="1" colspan="1"><p>R$ 41.796,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Coração de Jesus</p></td>      <td rowspan="1" colspan="1"><p>311880</p></td>      <td rowspan="1" colspan="1"><p>R$ 78.243,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Inhapim</p></td>      <td rowspan="1" colspan="1"><p>313090</p></td>      <td rowspan="1" colspan="1"><p>R$ 55.565,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Jaboticatubas</p></td>      <td rowspan="1" colspan="1"><p>313460</p></td>      <td rowspan="1" colspan="1"><p>R$ 33.868,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Ubaporanga</p></td>      <td rowspan="1" colspan="1"><p>317005</p></td>      <td rowspan="1" colspan="1"><p>R$ 33.024,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Marialva</p></td>      <td rowspan="1" colspan="1"><p>411480</p></td>      <td rowspan="1" colspan="1"><p>R$ 51.138,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | TOTAL |
+| --- | --- | --- | --- |
+| GO | Rio Quente | 521878 | R$ 10.684,00 |
+| MG | Antônio Carlos | 310290 | R$ 32.865,00 |
+| MG | Caraí | 311300 | R$ 36.642,00 |
+| MG | Chapada do Norte | 311610 | R$ 41.796,00 |
+| MG | Coração de Jesus | 311880 | R$ 78.243,00 |
+| MG | Inhapim | 313090 | R$ 55.565,00 |
+| MG | Jaboticatubas | 313460 | R$ 33.868,00 |
+| MG | Ubaporanga | 317005 | R$ 33.024,00 |
+| PR | Marialva | 411480 | R$ 51.138,00 |

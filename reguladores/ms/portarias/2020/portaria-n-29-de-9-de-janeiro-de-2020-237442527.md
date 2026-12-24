@@ -41,7 +41,9 @@ Considerando a manifestação por parte do Município de São José do Ouro/RS p
 
 **Art. 1º** Fica desabilitada a Unidade de Suporte Básico - USB destinada ao Serviço de Atendimento Móvel de Urgência - SAMU 192, no Município de São José do Ouro - RS, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>VALOR A SER DEDUZIDO (R$ ANO)</p></td><td><p>PERÍODO REFERENCIADO</p></td><td><p>VALOR A SER DEVOLVIDO</p></td></tr><tr><td><p>RS</p></td><td><p>431860</p></td><td><p>SÃO JOSÉ DO OURO</p></td><td><p>7003420</p></td><td><p>MUNICIPAL</p></td><td><p>USB</p></td><td><p>PORTARIA Nº 299/GM/MS, DE 25 DE FEVEREIRO DE 2011</p></td><td><p>R$ 157.500,00</p></td><td><p>DE JANEIRO À JUNHO DE 2019</p></td><td><p>R$ 78.750,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | PORTARIA DE HABILITAÇÃO | VALOR A SER DEDUZIDO (R$ ANO) | PERÍODO REFERENCIADO | VALOR A SER DEVOLVIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 431860 | SÃO JOSÉ DO OURO | 7003420 | MUNICIPAL | USB | PORTARIA Nº 299/GM/MS, DE 25 DE FEVEREIRO DE 2011 | R$ 157.500,00 | DE JANEIRO À JUNHO DE 2019 | R$ 78.750,00 |
 
 **Parágrafo único.** A desabilitação constante do caput desse artigo, cessa os efeitos da suspensão constante da Portaria nº 1.402/GM/MS, de 18 de junho de 2019.
 
@@ -53,7 +55,9 @@ Considerando a manifestação por parte do Município de São José do Ouro/RS p
 
 **Art. 4º** Fica determinada a devolução da ambulância doada pelo Ministério da Saúde para o Município de São José do Ouro (RS), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>CRU</p></td><td><p>CHASSI DO VEÍCULO A SER DEVOLVIDO</p></td><td><p>MARCA/MODELO</p></td><td><p>TERMO DE DOAÇÃO</p></td></tr><tr><td><p>RS</p></td><td><p>431860</p></td><td><p>SÃO JOSÉ DO OURO</p></td><td><p>7003420</p></td><td><p>MUNICIPAL</p></td><td><p>USB</p></td><td><p>PORTO ALEGRE (ESTADUAL)</p></td><td><p>8AC906633KE154165</p></td><td><p>MERCEDES SPRINTER</p></td><td><p>0448/2018</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | CRU | CHASSI DO VEÍCULO A SER DEVOLVIDO | MARCA/MODELO | TERMO DE DOAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 431860 | SÃO JOSÉ DO OURO | 7003420 | MUNICIPAL | USB | PORTO ALEGRE (ESTADUAL) | 8AC906633KE154165 | MERCEDES SPRINTER | 0448/2018 |
 
 **§ 1º** A respectiva gestão competente deverá comprovar, através de laudo técnico, no prazo máximo de 30 dias a contar da publicação desta Portaria, que a ambulância a ser restituída encontra-se em plenas condições de uso.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54606/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54606/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54606"
-sha256_texto: "29b288c521301779c3480a9f8b338bb8276ea2a6ec43e5f672a1e547c86f20d4"
+sha256_texto: "2a41d39593acc3fa6a55c4010d1cc276f7abd8c37878a664e1f4215bde313d70"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 17, de 15 de julho de 2014
@@ -29,19 +29,39 @@ O INSPETOR CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE MANAUS (
 
 MECÂNICA
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>INTERESSADO</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cláudio  			Osny Lindenmeyer</p>  		</td>  		<td>  			<p>407.616.490-34</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Thyago  			de Lellys Faria Monção</p>  		</td>  		<td>  			<p>087.161.227-55</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Márcio  			Tilly Moutinho da Silva</p>  		</td>  		<td>  			<p>318.798.088-03</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Fábio  			dos Reis Bentes</p>  		</td>  		<td>  			<p>677.407.822-20</p>  		</td>  	</tr>  </table>
+| INTERESSADO | CPF |
+| --- | --- |
+| Cláudio Osny Lindenmeyer | 407.616.490-34 |
+| Thyago de Lellys Faria Monção | 087.161.227-55 |
+| Márcio Tilly Moutinho da Silva | 318.798.088-03 |
+| Fábio dos Reis Bentes | 677.407.822-20 |
 
 ELETRÔNICA
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>INTERESSADO</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>César  			Odorico da Costa</p>  		</td>  		<td>  			<p>346.894.272-91</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Jesse  			Jason Silva Souza</p>  		</td>  		<td>  			<p>412.921.202-82</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>João  			Renato Hering Kvacek</p>  		</td>  		<td>  			<p>056.530.568-98</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>João  			Ricardo de Souza Melo</p>  		</td>  		<td>  			<p>242.947.722-04</p>  		</td>  	</tr>  </table>
+| INTERESSADO | CPF |
+| --- | --- |
+| César Odorico da Costa | 346.894.272-91 |
+| Jesse Jason Silva Souza | 412.921.202-82 |
+| João Renato Hering Kvacek | 056.530.568-98 |
+| João Ricardo de Souza Melo | 242.947.722-04 |
 
 QUANTIFICAÇÃO
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>INTERESSADO</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Antônio  			Francisco dos Santos</p>  		</td>  		<td>  			<p>389.349.817-68</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Francisco  			Cipriani Filho</p>  		</td>  		<td>  			<p>359.973.207-82</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Thyago  			de Lellys Faria Monção</p>  		</td>  		<td>  			<p>087.161.227-55</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>José  			Cláudio Braga da Silva</p>  		</td>  		<td>  			<p>379.839.542-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Talles  			Eduardo Ferreira</p>  		</td>  		<td>  			<p>326.980.078-93</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Roberto  			Renê de Carvalho</p>  		</td>  		<td>  			<p>006.103.990-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Fernando  			Henrique Camargo Freitas</p>  		</td>  		<td>  			<p>007.827.460-55</p>  		</td>  	</tr>  </table>
+| INTERESSADO | CPF |
+| --- | --- |
+| Antônio Francisco dos Santos | 389.349.817-68 |
+| Francisco Cipriani Filho | 359.973.207-82 |
+| Thyago de Lellys Faria Monção | 087.161.227-55 |
+| José Cláudio Braga da Silva | 379.839.542-04 |
+| Talles Eduardo Ferreira | 326.980.078-93 |
+| Roberto Renê de Carvalho | 006.103.990-04 |
+| Fernando Henrique Camargo Freitas | 007.827.460-55 |
 
 METALOGRAFIA
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>INTERESSADO</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>José  			Moutinho Moreira da Silva</p>  		</td>  		<td>  			<p>802.237.028-20</p>  		</td>  	</tr>  </table>
+| INTERESSADO | CPF |
+| --- | --- |
+| José Moutinho Moreira da Silva | 802.237.028-20 |
 
 **Art. 3º** – O credenciamento dos profissionais aqui relacionados terá vigência de 02 (dois) anos, contados da data de publicação deste Ato Declaratório Executivo.
 

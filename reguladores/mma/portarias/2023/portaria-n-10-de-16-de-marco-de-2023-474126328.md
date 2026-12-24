@@ -125,10 +125,21 @@ IV - viabilizar junto às áreas competentes as providências necessárias para 
 
 (A QUE SE REFERE AOS ARTS. 1º E 2º DA PORTARIA Nº 10, DE 16 DE MARÇO DE 2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIÇO</p></td>      <td rowspan="1" colspan="1"><p>DIURNO</p></td>      <td rowspan="1" colspan="1"><p>NOTURNO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Visita Guiada Premium</p></td>      <td rowspan="1" colspan="1"><p>R$ 353,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 590,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Visita Guiada Premium Express</p></td>      <td rowspan="1" colspan="1"><p>R$ 235,00</p></td>      <td rowspan="1" colspan="1"><p>não disponível</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transporte Circular</p></td>      <td rowspan="1" colspan="1"><p>R$ 35,00</p></td>      <td rowspan="1" colspan="1"><p>não disponível</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Visita Guiada a Pé</p></td>      <td rowspan="1" colspan="1"><p>R$ 23,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 59,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Visita Guiada VIP</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.179,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.768,00</p></td>     </tr>    </tbody>   </table>
+| SERVIÇO | DIURNO | NOTURNO |
+| --- | --- | --- |
+| Visita Guiada Premium | R$ 353,00 | R$ 590,00 |
+| Visita Guiada Premium Express | R$ 235,00 | não disponível |
+| Transporte Circular | R$ 35,00 | não disponível |
+| Visita Guiada a Pé | R$ 23,00 | R$ 59,00 |
+| Visita Guiada VIP | R$ 1.179,00 | R$ 1.768,00 |
 
 TABELA DE PREÇOS
 
 Os valores dos ingressos para o Arboreto do JBRJ estão subdivididos nas seguintes categorias:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ingresso</p></td>      <td rowspan="1" colspan="1"><p>Desconto</p></td>      <td rowspan="1" colspan="1"><p>Valores(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Público em geral</p></td>      <td rowspan="1" colspan="1"><p>---</p></td>      <td rowspan="1" colspan="1"><p>73,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desconto Mercosul (aplicável a residentes dos países do Mercosul)</p></td>      <td rowspan="1" colspan="1"><p>25%</p></td>      <td rowspan="1" colspan="1"><p>55,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desconto Brasil (aplicável a residentes no país)</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>      <td rowspan="1" colspan="1"><p>29,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desconto Rio de Janeiro (aplicável a residentes da Região Metropolitana do Rio de Janeiro)</p></td>      <td rowspan="1" colspan="1"><p>75%</p></td>      <td rowspan="1" colspan="1"><p>18,00</p></td>     </tr>    </tbody>   </table>
+| Ingresso | Desconto | Valores(R$) |
+| --- | --- | --- |
+| Público em geral | --- | 73,00 |
+| Desconto Mercosul (aplicável a residentes dos países do Mercosul) | 25% | 55,00 |
+| Desconto Brasil (aplicável a residentes no país) | 60% | 29,00 |
+| Desconto Rio de Janeiro (aplicável a residentes da Região Metropolitana do Rio de Janeiro) | 75% | 18,00 |

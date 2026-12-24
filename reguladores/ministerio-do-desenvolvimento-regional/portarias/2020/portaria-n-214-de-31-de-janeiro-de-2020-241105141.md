@@ -23,7 +23,103 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 conforme tabela abaixo:
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>01</p></td><td><p>Açucena</p></td></tr><tr><td><p>02</p></td><td><p>Aimorés</p></td></tr><tr><td><p>03</p></td><td><p>Alto Rio Doce</p></td></tr><tr><td><p>04</p></td><td><p>Alvinópolis</p></td></tr><tr><td><p>05</p></td><td><p>Araponga</p></td></tr><tr><td><p>06</p></td><td><p>Argirita</p></td></tr><tr><td><p>07</p></td><td><p>Astolfo Dutra</p></td></tr><tr><td><p>08</p></td><td><p>Baldim</p></td></tr><tr><td><p>09</p></td><td><p>Bandeira</p></td></tr><tr><td><p>10</p></td><td><p>Barra Longa</p></td></tr><tr><td><p>11</p></td><td><p>Bela Vista de Minas</p></td></tr><tr><td><p>12</p></td><td><p>Buenópolis</p></td></tr><tr><td><p>13</p></td><td><p>Brasília De Minas</p></td></tr><tr><td><p>14</p></td><td><p>Bugre</p></td></tr><tr><td><p>15</p></td><td><p>Caiana</p></td></tr><tr><td><p>16</p></td><td><p>Caratinga</p></td></tr><tr><td><p>17</p></td><td><p>Carmo da Mata</p></td></tr><tr><td><p>18</p></td><td><p>Catas Altas</p></td></tr><tr><td><p>19</p></td><td><p>Chalé</p></td></tr><tr><td><p>20</p></td><td><p>Coimbra</p></td></tr><tr><td><p>21</p></td><td><p>Conceição de Ipanema</p></td></tr><tr><td><p>22</p></td><td><p>Conselheiro Pena</p></td></tr><tr><td><p>23</p></td><td><p>Córrego Novo</p></td></tr><tr><td><p>24</p></td><td><p>Dionísio</p></td></tr><tr><td><p>25</p></td><td><p>Dom Cavati</p></td></tr><tr><td><p>26</p></td><td><p>Dona Euzébia</p></td></tr><tr><td><p>27</p></td><td><p>Engenheiro Caldas</p></td></tr><tr><td><p>28</p></td><td><p>Esmeraldas</p></td></tr><tr><td><p>29</p></td><td><p>Ferros</p></td></tr><tr><td><p>30</p></td><td><p>Franciscópolis</p></td></tr><tr><td><p>31</p></td><td><p>Galiléia</p></td></tr><tr><td><p>32</p></td><td><p>Goiabeira</p></td></tr><tr><td><p>33</p></td><td><p>Gouveia</p></td></tr><tr><td><p>34</p></td><td><p>Governador Valadares</p></td></tr><tr><td><p>35</p></td><td><p>Guaranésia</p></td></tr><tr><td><p>36</p></td><td><p>Guiricema</p></td></tr><tr><td><p>37</p></td><td><p>Iapu</p></td></tr><tr><td><p>38</p></td><td><p>Inhapim</p></td></tr><tr><td><p>39</p></td><td><p>Itabira</p></td></tr><tr><td><p>40</p></td><td><p>Itabirito</p></td></tr><tr><td><p>41</p></td><td><p>Itacarambi</p></td></tr><tr><td><p>42</p></td><td><p>Itaipé</p></td></tr><tr><td><p>43</p></td><td><p>Itambacuri</p></td></tr><tr><td><p>44</p></td><td><p>Itanhomi</p></td></tr><tr><td><p>45</p></td><td><p>Jaboticatubas</p></td></tr><tr><td><p>46</p></td><td><p>Jequeri</p></td></tr><tr><td><p>47</p></td><td><p>Jequitibá</p></td></tr><tr><td><p>48</p></td><td><p>João Monlevade</p></td></tr><tr><td><p>49</p></td><td><p>Lassance</p></td></tr><tr><td><p>50</p></td><td><p>Maria da Fé</p></td></tr><tr><td><p>51</p></td><td><p>Martins Soares</p></td></tr><tr><td><p>52</p></td><td><p>Miraí</p></td></tr><tr><td><p>53</p></td><td><p>Morro do Pilar</p></td></tr><tr><td><p>54</p></td><td><p>Nanuque</p></td></tr><tr><td><p>55</p></td><td><p>Naque</p></td></tr><tr><td><p>56</p></td><td><p>Nepomuceno</p></td></tr><tr><td><p>57</p></td><td><p>Ninheira</p></td></tr><tr><td><p>58</p></td><td><p>Onça de Pitangui</p></td></tr><tr><td><p>59</p></td><td><p>Oratórios</p></td></tr><tr><td><p>60</p></td><td><p>Ouro Preto</p></td></tr><tr><td><p>61</p></td><td><p>Pains</p></td></tr><tr><td><p>62</p></td><td><p>Pará de Minas</p></td></tr><tr><td><p>63</p></td><td><p>Periquito</p></td></tr><tr><td><p>64</p></td><td><p>Pingo D'água</p></td></tr><tr><td><p>65</p></td><td><p>Ponto Chique</p></td></tr><tr><td><p>66</p></td><td><p>Presidente Juscelino</p></td></tr><tr><td><p>67</p></td><td><p>Reduto</p></td></tr><tr><td><p>68</p></td><td><p>Rio Pardo de Minas</p></td></tr><tr><td><p>69</p></td><td><p>Santa Bárbara do Leste</p></td></tr><tr><td><p>70</p></td><td><p>Santa Rita de Minas</p></td></tr><tr><td><p>71</p></td><td><p>Santa Rita do Sapucaí</p></td></tr><tr><td><p>72</p></td><td><p>Santana de Pirapama</p></td></tr><tr><td><p>73</p></td><td><p>Santana do Jacaré</p></td></tr><tr><td><p>74</p></td><td><p>Santana do Paraíso</p></td></tr><tr><td><p>75</p></td><td><p>Santana do Riacho</p></td></tr><tr><td><p>76</p></td><td><p>Santo Antônio do Monte</p></td></tr><tr><td><p>77</p></td><td><p>Santo Hipólito</p></td></tr><tr><td><p>78</p></td><td><p>São Domingos do Prata</p></td></tr><tr><td><p>79</p></td><td><p>São Francisco</p></td></tr><tr><td><p>80</p></td><td><p>São Geraldo do Baixio</p></td></tr><tr><td><p>81</p></td><td><p>São José da Lapa</p></td></tr><tr><td><p>82</p></td><td><p>São José do Goiabal</p></td></tr><tr><td><p>83</p></td><td><p>São Pedro dos Ferros</p></td></tr><tr><td><p>84</p></td><td><p>São Sebastião da Vargem Alegre</p></td></tr><tr><td><p>85</p></td><td><p>Sem-Peixe</p></td></tr><tr><td><p>86</p></td><td><p>Senhora dos Remédios</p></td></tr><tr><td><p>87</p></td><td><p>Sericita</p></td></tr><tr><td><p>88</p></td><td><p>Sete Lagoas</p></td></tr><tr><td><p>89</p></td><td><p>Sobrália</p></td></tr><tr><td><p>90</p></td><td><p>Taparuba</p></td></tr><tr><td><p>91</p></td><td><p>Tarumirim</p></td></tr><tr><td><p>92</p></td><td><p>Tumiritinga</p></td></tr><tr><td><p>93</p></td><td><p>Ubaporanga</p></td></tr><tr><td><p>94</p></td><td><p>Vespasiano</p></td></tr><tr><td><p>95</p></td><td><p>Viçosa</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 01 | Açucena |
+| 02 | Aimorés |
+| 03 | Alto Rio Doce |
+| 04 | Alvinópolis |
+| 05 | Araponga |
+| 06 | Argirita |
+| 07 | Astolfo Dutra |
+| 08 | Baldim |
+| 09 | Bandeira |
+| 10 | Barra Longa |
+| 11 | Bela Vista de Minas |
+| 12 | Buenópolis |
+| 13 | Brasília De Minas |
+| 14 | Bugre |
+| 15 | Caiana |
+| 16 | Caratinga |
+| 17 | Carmo da Mata |
+| 18 | Catas Altas |
+| 19 | Chalé |
+| 20 | Coimbra |
+| 21 | Conceição de Ipanema |
+| 22 | Conselheiro Pena |
+| 23 | Córrego Novo |
+| 24 | Dionísio |
+| 25 | Dom Cavati |
+| 26 | Dona Euzébia |
+| 27 | Engenheiro Caldas |
+| 28 | Esmeraldas |
+| 29 | Ferros |
+| 30 | Franciscópolis |
+| 31 | Galiléia |
+| 32 | Goiabeira |
+| 33 | Gouveia |
+| 34 | Governador Valadares |
+| 35 | Guaranésia |
+| 36 | Guiricema |
+| 37 | Iapu |
+| 38 | Inhapim |
+| 39 | Itabira |
+| 40 | Itabirito |
+| 41 | Itacarambi |
+| 42 | Itaipé |
+| 43 | Itambacuri |
+| 44 | Itanhomi |
+| 45 | Jaboticatubas |
+| 46 | Jequeri |
+| 47 | Jequitibá |
+| 48 | João Monlevade |
+| 49 | Lassance |
+| 50 | Maria da Fé |
+| 51 | Martins Soares |
+| 52 | Miraí |
+| 53 | Morro do Pilar |
+| 54 | Nanuque |
+| 55 | Naque |
+| 56 | Nepomuceno |
+| 57 | Ninheira |
+| 58 | Onça de Pitangui |
+| 59 | Oratórios |
+| 60 | Ouro Preto |
+| 61 | Pains |
+| 62 | Pará de Minas |
+| 63 | Periquito |
+| 64 | Pingo D'água |
+| 65 | Ponto Chique |
+| 66 | Presidente Juscelino |
+| 67 | Reduto |
+| 68 | Rio Pardo de Minas |
+| 69 | Santa Bárbara do Leste |
+| 70 | Santa Rita de Minas |
+| 71 | Santa Rita do Sapucaí |
+| 72 | Santana de Pirapama |
+| 73 | Santana do Jacaré |
+| 74 | Santana do Paraíso |
+| 75 | Santana do Riacho |
+| 76 | Santo Antônio do Monte |
+| 77 | Santo Hipólito |
+| 78 | São Domingos do Prata |
+| 79 | São Francisco |
+| 80 | São Geraldo do Baixio |
+| 81 | São José da Lapa |
+| 82 | São José do Goiabal |
+| 83 | São Pedro dos Ferros |
+| 84 | São Sebastião da Vargem Alegre |
+| 85 | Sem-Peixe |
+| 86 | Senhora dos Remédios |
+| 87 | Sericita |
+| 88 | Sete Lagoas |
+| 89 | Sobrália |
+| 90 | Taparuba |
+| 91 | Tarumirim |
+| 92 | Tumiritinga |
+| 93 | Ubaporanga |
+| 94 | Vespasiano |
+| 95 | Viçosa |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

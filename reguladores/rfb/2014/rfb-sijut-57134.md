@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57134/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57134/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57134"
-sha256_texto: "7e7ffa6114852c4991eb0491e40c9db2d57d402dc9bec807fa45b9752ffbefb3"
+sha256_texto: "f796673423e0eea0a82d8c0f44321003f6e15f712f56a06b981540c8f2781d7c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MAC nº 16, de 1º de outubro de 2014
@@ -35,4 +35,9 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.509.834/0001-43</p>  		</td>  		<td>  			<p>ESCORREGA</p>  		</td>  		<td>  			<p>De  			671 ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.509.834/0001-43</p>  		</td>  		<td>  			<p>ESCORREGA  			GOLD</p>  		</td>  		<td>  			<p>De  			671 ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.509.834/0001-43</p>  		</td>  		<td>  			<p>CACHAÇA  			ESCORREGA</p>  		</td>  		<td>  			<p>De  			181 ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.509.834/0001-43</p>  		</td>  		<td>  			<p>CACHAÇA  			ESCORREGA GOLD</p>  		</td>  		<td>  			<p>De  			181 ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 11.509.834/0001-43 | ESCORREGA | De 671 ml até 1000ml | 2208.40.00 | P |
+| 11.509.834/0001-43 | ESCORREGA GOLD | De 671 ml até 1000ml | 2208.40.00 | Q |
+| 11.509.834/0001-43 | CACHAÇA ESCORREGA | De 181 ml até 375ml | 2208.40.00 | K |
+| 11.509.834/0001-43 | CACHAÇA ESCORREGA GOLD | De 181 ml até 375ml | 2208.40.00 | K |

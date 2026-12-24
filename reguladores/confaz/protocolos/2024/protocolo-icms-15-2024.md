@@ -29,7 +29,9 @@ PROTOCOLO
 
 “ANEXO I (ESTABELECIMENTO DE MINAS GERAIS)
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>SIGMA MINERACAO S.A.</p> </td> <td> <p>16.482.121/0003-19</p> </td> <td> <p>002.771825.01-30</p> </td> </tr></tbody></table>
+|  | NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| 3 | SIGMA MINERACAO S.A. | 16.482.121/0003-19 | 002.771825.01-30 |
 
 .”.
 

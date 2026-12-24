@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39522/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39522/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39522"
-sha256_texto: "0b365ff2a72e8dd34fef442756db69aa882894a05cbddac97e4be34e3f0b9561"
+sha256_texto: "4e34a423c69a2e8948ab88d64e5c580fa899d76240b05945fb5269cb3b3c0bfa"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 22, de 18 de fevereiro de 2013
@@ -25,6 +25,8 @@ MARTA AQUINO DE OLIVEIRA REGO, Chefe da Seção de Programação, Avaliação e 
 
 1\. Autorizar o fornecimento de 120 (cento e vinte) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidade </p>    </td>   </tr>   <tr>    <td>    <p>CHIVAS REGAL PININFARINA    LEVEL 2</p>    </td>    <td>    <p>Caixas de 1 garrafa de 750    ml, 40 GL, idade 18 anos</p>    </td>    <td>    <p>120</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| CHIVAS REGAL PININFARINA LEVEL 2 | Caixas de 1 garrafa de 750 ml, 40 GL, idade 18 anos | 120 |
 
 MARTA AQUINO DE OLIVEIRA REGO

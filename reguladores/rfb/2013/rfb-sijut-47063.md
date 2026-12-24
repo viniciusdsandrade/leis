@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47063/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47063/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47063"
-sha256_texto: "60a3d313e7d45b77e554b8c68491f1aabec3ca534ff44c6f378e484bb2cdc381"
+sha256_texto: "c6eabf4538b3a386a00bd76f7ab338fb29b45dbdf47a68eba31964c9c9d1e8e0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 35, de 9 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO - RS, no uso das atribu
 
 SUSPENSA a inscrição abaixo, no Cadastro Nacional de Pessoa Jurídica (CNPJ), por determinação judicial, tendo em vista o disposto no art. 36, VIII da Instrução Normativa RFB nº 1.183, de 19 de agosto de 2011:
 
-<table>   <tr>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>   </tr>   <tr>    <td>    <p>11065.723767/2013-03 </p>    </td>    <td>    <p>JOSE FRANCISCO SCHUCH PRIEBE </p>    </td>    <td>    <p>97.164.719/0001-08 </p>    </td>   </tr>  </table>
+| PROCESSO | CONTRIBUINTE | CNPJ |
+| --- | --- | --- |
+| 11065.723767/2013-03 | JOSE FRANCISCO SCHUCH PRIEBE | 97.164.719/0001-08 |
 
 Os efeitos deste Ato Declaratório se darão a partir da data de sua publicação.
 

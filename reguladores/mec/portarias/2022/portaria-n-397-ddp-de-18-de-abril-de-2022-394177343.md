@@ -29,7 +29,10 @@ Nº de Vagas: 01 (uma) sendo esta, preferencialmente, reservada para candidatos 
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Leandro Antonio de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>8,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Daiane Quadros de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>7,36</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Leandro Antonio de Oliveira | 8,06 |
+| 2º | Daiane Quadros de Oliveira | 7,36 |
 
 Lista de Pessoas com Deficiência:
 

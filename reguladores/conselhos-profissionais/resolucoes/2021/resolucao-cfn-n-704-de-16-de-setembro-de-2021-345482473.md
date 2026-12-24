@@ -23,7 +23,11 @@ O Conselho Federal de Nutricionistas (CFN), no exercício das competências prev
 
 CFN - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RECEITAS - R$</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESPESAS - R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 13.484.621,44</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 13.484.621,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 1.743.500,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 1.743.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 15.228.121,44</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 15.228.121,44</p></td>     </tr>    </tbody>   </table>
+| **RECEITAS - R$** | **DESPESAS - R$** |
+| --- | --- |
+| Receita Corrente: 13.484.621,44 | Despesa Corrente: 13.484.621,44 |
+| Receita Capital: 1.743.500,00 | Despesa Capital: 1.743.500,00 |
+| TOTAL: 15.228.121,44 | TOTAL: 15.228.121,44 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação com efeitos a partir de 15 de setembro de 2021.
 

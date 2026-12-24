@@ -31,7 +31,10 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Economia do Distrito
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>DISTRITO FEDERAL</strong></p> </td> </tr><tr><td> <p>6.</p> </td> <td> <p>TOPOCART TOPOGRAFIA ENGENHARIA E AEROLEVANTAMENTOS LTDA</p> <p>CNPJ: 26.994.285/0001-17</p> <p>IE: 07.310.862/001-30</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>DISTRITO FEDERAL</strong></td></tr>
+<tr><td>6.</td><td>TOPOCART TOPOGRAFIA ENGENHARIA E AEROLEVANTAMENTOS LTDA<br>CNPJ: 26.994.285/0001-17<br>IE: 07.310.862/001-30</td></tr>
+</table>
 
 ”.
 

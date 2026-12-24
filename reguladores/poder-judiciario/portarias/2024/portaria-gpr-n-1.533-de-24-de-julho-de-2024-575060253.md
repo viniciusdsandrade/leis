@@ -21,15 +21,30 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Agregar os valores das funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5570</p></td>      <td rowspan="1" colspan="1"><p>FC-03 de Encarregado do Posto de Assessoramento sobre Usuários de Drogas - PASUD</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5574</p></td>      <td rowspan="1" colspan="1"><p>FC-01 do Posto de Assessoramento sobre Usuários de Drogas - PASUD</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.694,66</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>código FC</td><td>origem (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>5570</td><td>FC-03 de Encarregado do Posto de Assessoramento sobre Usuários de Drogas - PASUD</td><td>R$ 1.549,52</td></tr>
+<tr><td>2</td><td>5574</td><td>FC-01 do Posto de Assessoramento sobre Usuários de Drogas - PASUD</td><td>R$ 1.145,14</td></tr>
+<tr><td colspan="3">total</td><td>R$ 2.694,66</td></tr>
+</table>
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação da função comissionada abaixo relacionada, destinando-a conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>FC-05 de Supervisor do Núcleo de Assessoramento Psicossocial às Audiências de Custódia - NUAPAC</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 186,36</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>destino (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>FC-05 de Supervisor do Núcleo de Assessoramento Psicossocial às Audiências de Custódia - NUAPAC</td><td>R$ 2.508,30</td></tr>
+<tr><td colspan="2">total</td><td>R$ 2.508,30</td></tr>
+<tr><td colspan="2">saldo</td><td>R$ 186,36</td></tr>
+</table>
 
 **Art. 3º** Remanejar as funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5585</p></td>      <td rowspan="1" colspan="1"><p>FC-03 de Encarregado do Posto de Assessoramento Psicossocial às Audiências de Custódia - PAAC</p></td>      <td rowspan="1" colspan="1"><p>FC-03 do Núcleo de Assessoramento Psicossocial às Audiências de Custódia - NUAPAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5572</p></td>      <td rowspan="1" colspan="1"><p>FC-01 do Posto de Assessoramento Psicossocial às Audiências de Custódia - PAAC</p></td>      <td rowspan="1" colspan="1"><p>FC-01 do Núcleo de Assessoramento às Varas Cíveis e de Família - NERAF</p></td>     </tr>    </tbody>   </table>
+| item | código FC | origem (nível, descrição e localização FC) | destino (nível, descrição e localização FC) |
+| --- | --- | --- | --- |
+| 1 | 5585 | FC-03 de Encarregado do Posto de Assessoramento Psicossocial às Audiências de Custódia - PAAC | FC-03 do Núcleo de Assessoramento Psicossocial às Audiências de Custódia - NUAPAC |
+| 2 | 5572 | FC-01 do Posto de Assessoramento Psicossocial às Audiências de Custódia - PAAC | FC-01 do Núcleo de Assessoramento às Varas Cíveis e de Família - NERAF |
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

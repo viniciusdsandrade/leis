@@ -31,11 +31,30 @@ Considerando a análise da execução orçamentária, em que foi verificada a ne
 
 **Art. 1º** Aprovar o Crédito Adicional Especial ao Orçamento do Conselho Regional de Contabilidade de Mato Grosso para o exercício financeiro de 2022, suplementando em de R$ 60.000,00 (sessenta mil reais), nas seguintes dotações:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>EXECUÇÃO DA DESPESA</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>USO DE BENS E SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01</p></td>      <td rowspan="1" colspan="1"><p>MATERIAL DE CONSUMO</p></td>      <td rowspan="1" colspan="1"><p>9.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.018</p></td>      <td rowspan="1" colspan="1"><p>MATERIAIS DE DISTRIBUIÇÃO GRATUITA</p></td>      <td rowspan="1" colspan="1"><p>9.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>51.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>51.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.007</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO DE COPA E COZINHA</p></td>      <td rowspan="1" colspan="1"><p>40.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.027</p></td>      <td rowspan="1" colspan="1"><p>LOCAÇÃO DE BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>11.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL DAS SUPLEMENTAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">SUPLEMENTAÇÃO</td><td></td></tr>
+<tr><td>CONTA</td><td>DESCRIÇÃO</td><td>VALOR</td></tr>
+<tr><td>6.3</td><td>EXECUÇÃO DA DESPESA</td><td>60.000,00</td></tr>
+<tr><td>6.3.1</td><td>DESPESAS CORRENTES</td><td>60.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>USO DE BENS E SERVIÇOS</td><td>60.000,00</td></tr>
+<tr><td>6.3.1.3.01.01</td><td>MATERIAL DE CONSUMO</td><td>9.000,00</td></tr>
+<tr><td>6.3.1.3.01.01.018</td><td>MATERIAIS DE DISTRIBUIÇÃO GRATUITA</td><td>9.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>SERVIÇOS</td><td>51.000,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>SERVIÇOS</td><td>51.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.007</td><td>SERVIÇO DE COPA E COZINHA</td><td>40.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.027</td><td>LOCAÇÃO DE BENS IMÓVEIS</td><td>11.000,00</td></tr>
+<tr><td></td><td>TOTAL DAS SUPLEMENTAÇÕES</td><td>60.000,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 **Art. 2º** O recurso utilizado para a cobertura do crédito adicional especial será oriundo do superávit financeiro apurado no exercício anterior, em conformidade com o item I, do §1º, artigo 43 da Lei nº 4320/64, conforme evidenciado no quadro a seguir:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="2"><p>PREVISÃO ADICIONAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1</p></td>      <td rowspan="1" colspan="1"><p>PREVISÃO ADICIONAL</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>60.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="2">PREVISÃO ADICIONAL</td><td></td></tr>
+<tr><td>CONTA</td><td>DESCRIÇÃO</td><td>VALOR</td></tr>
+<tr><td>6.2.3.1</td><td>PREVISÃO ADICIONAL</td><td>60.000,00</td></tr>
+<tr><td>6.2.3.1.01.01.001</td><td>SUPERÁVIT FINANCEIRO</td><td>60.000,00</td></tr>
+</table>
 
 **Art. 3º** Esta Resolução entra em vigor na data de sua assinatura.
 

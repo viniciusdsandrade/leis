@@ -31,7 +31,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mato
 
 “ANEXO II
 
-<table><tbody><tr><td colspan="8"> <p><strong>MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA/ OPERAÇÃO INTERNA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/<br> OPERAÇÕES INTERNAS</p> </td> <td> <p>61.806.722/0001-22</p> </td> <td> <p>28.963.444-0</p> </td> <td> <p>RAIZEN IGUARA RIO BRILHANTE AGROINDUSTRIAL LTDA</p> </td> <td> <p>27.11.2025</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>MS</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/<br> OPERAÇÕES INTERNAS</p> </td> <td> <p>61.806.505/0001-32</p> </td> <td> <p>28.963.445-8</p> </td> <td> <p>RAIZEN IGUARA PASSA TEMPO AGROINDUSTRIAL LTDA</p> </td> <td> <p>27.11.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>MATO GROSSO DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA/ OPERAÇÃO INTERNA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>13</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/<br>OPERAÇÕES INTERNAS</td><td>61.806.722/0001-22</td><td>28.963.444-0</td><td>RAIZEN IGUARA RIO BRILHANTE AGROINDUSTRIAL LTDA</td><td>27.11.2025</td></tr>
+<tr><td>14</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/<br>OPERAÇÕES INTERNAS</td><td>61.806.505/0001-32</td><td>28.963.445-8</td><td>RAIZEN IGUARA PASSA TEMPO AGROINDUSTRIAL LTDA</td><td>27.11.2025</td></tr>
+</table>
 
 ”.
 

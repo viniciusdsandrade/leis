@@ -33,4 +33,9 @@ CAMILO SOBREIRA DE SANTANA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO CURSO</p></td>      <td rowspan="1" colspan="1"><p>ATO AUTORIZATIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administração, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>86823</p></td>      <td rowspan="1" colspan="1"><p>Portaria MEC nº 2627, de 25 de julho de 2005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nutrição, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>86820</p></td>      <td rowspan="1" colspan="1"><p>Portaria MEC nº 2626, de 25 de julho de 2005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedagogia, licenciatura</p></td>      <td rowspan="1" colspan="1"><p>90222</p></td>      <td rowspan="1" colspan="1"><p>Portaria MEC nº 4584, de 28 de dezembro de 2005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Social, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>90220</p></td>      <td rowspan="1" colspan="1"><p>Portaria MEC nº 4583, de 28 de dezembro de 2005</p></td>     </tr>    </tbody>   </table>
+| CURSO | CÓDIGO DO CURSO | ATO AUTORIZATIVO |
+| --- | --- | --- |
+| Administração, bacharelado | 86823 | Portaria MEC nº 2627, de 25 de julho de 2005 |
+| Nutrição, bacharelado | 86820 | Portaria MEC nº 2626, de 25 de julho de 2005 |
+| Pedagogia, licenciatura | 90222 | Portaria MEC nº 4584, de 28 de dezembro de 2005 |
+| Serviço Social, bacharelado | 90220 | Portaria MEC nº 4583, de 28 de dezembro de 2005 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63032/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63032/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63032"
-sha256_texto: "c1d68101cf22dec4931241672615509369d1bee9962166459fd0c3b52bfcac7f"
+sha256_texto: "4e265cd6ce5b48a451f84c5a394c406cd1602469248a555c5dc5e8a3e267b541"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Delex/SPO nº 16, de 9 de abril de 2015
@@ -25,7 +25,13 @@ O DELEGADO ADJUNTO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Declarar INAPTA a inscrição no Cadastro Nacional de Pessoas Jurídicas (CNPJ) da pessoa jurídica abaixo identificada, com fundamento no artigo 81, § 1º, da Lei nº 9.430/96 c/c artigo 23, inciso V e § 2º, do Decreto-Lei nº 1.455/76, com redações dadas pelos artigos 59 e 60 da Lei nº 10.637/02, regulamentados pelos artigos 11 da IN SRF nº 228/02, e o constante nos artigos 37, inciso III, e 40 a 43, da IN RFB nº 1.470/14, e INIDÔNEOS os documentos por ela emitidos, nos termos do artigo 82 da Lei nº 9.430/96 e artigo 43, § 3º, inciso II, da IN RFB nº 1.470/14, por não restar comprovada a origem, a disponibilidade e a efetiva transferência dos recursos empregados em suas operações de comércio exterior, e tudo o mais que consta no processo administrativo abaixo mencionado:
 
-<table>  	<col>  	<tr>  		<td>  			<p>Empresa:  			IPSL COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO  			DE PAPÉIS LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			Nº: 09.603.926/0001-46</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Inidoneidade  			a partir de: 15/01/2009</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo  			nº: 10314.726134/2014-88</p>  		</td>  	</tr>  </table>
+Empresa: IPSL COMÉRCIO IMPORTAÇÃO E EXPORTAÇÃO DE PAPÉIS LTDA
+
+CNPJ Nº: 09.603.926/0001-46
+
+Inidoneidade a partir de: 15/01/2009
+
+Processo nº: 10314.726134/2014-88
 
 **Art. 2º** Revogar o Ato Declaratório Executivo DELEX nº 11, de 20/03/2015, publicado no DOU – Seção 1 de 24/03/2015.
 

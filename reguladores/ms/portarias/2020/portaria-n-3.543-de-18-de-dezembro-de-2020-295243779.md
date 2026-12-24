@@ -53,4 +53,7 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>351630</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO MORATO</p></td>      <td rowspan="1" colspan="1"><p>IMON INSTITUTO MORATENSE DE NEFROLOGIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>9716351</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>15.06 - UNIDADE ESPECIALIZADA EM DRC</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | 351630 | FRANCISCO MORATO | IMON INSTITUTO MORATENSE DE NEFROLOGIA LTDA | 9716351 | MUNICIPAL | 15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE |
+|  |  |  |  |  |  | 15.06 - UNIDADE ESPECIALIZADA EM DRC |

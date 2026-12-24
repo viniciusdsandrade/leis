@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/37860/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/37860/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "37860"
-sha256_texto: "becf5448ca0289bc58896174232fc8473fd9a84a0c88bcce62c3b4f1a2aeeec4"
+sha256_texto: "320148a85b4d251740f6d5167ad3f65635f4483ee23ab016f17984f7711027e7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 8, de 19 de março de 2001
@@ -33,4 +33,7 @@ ANEXO TABELA DE ENQUADRAMENTO DAS MARCAS DE CIGARROS
 
 CLASSE FISCAL EMPRESA FABRICANTE MARCA COMERCIAL VIGÊNCIA I CIA. SULAMERICANA DE TABACOS S.A. ASTRA-SUAVE FILTRO DE LUXO ASTRA-KINGSIZE FILTER 31/10/2000 III-R SUDAN-IND. COM. DE CIGARROS LTDA. SAMPOERNA A MILD SAMPOERNA A MILD MENTHOL 15/11/2000
 
-<table>   <tr>    <td>    <p><strong>CLASSE    FISCAL</strong></p>    </td>    <td>    <p><strong>EMPRESA    FABRICANTE</strong></p>    </td>    <td>    <p><strong>MARCA    COMERCIAL</strong></p>    </td>    <td>    <p><strong>VIGÊNCIA</strong></p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>CIA. SULAMERICANA DE TABACOS S.A.</p>    </td>    <td>    <p>ASTRA-SUAVE FILTRO DE LUXO ASTRA-KINGSIZE    FILTER</p>    </td>    <td>    <p>31/10/2000</p>    </td>   </tr>   <tr>    <td>    <p>III-R</p>    </td>    <td>    <p>SUDAN-IND. COM. DE CIGARROS LTDA.</p>    </td>    <td>    <p>SAMPOERNA A MILD SAMPOERNA A MILD MENTHOL</p>    </td>    <td>    <p>15/11/2000</p>    </td>   </tr>  </table>
+| **CLASSE FISCAL** | **EMPRESA FABRICANTE** | **MARCA COMERCIAL** | **VIGÊNCIA** |
+| --- | --- | --- | --- |
+| I | CIA. SULAMERICANA DE TABACOS S.A. | ASTRA-SUAVE FILTRO DE LUXO ASTRA-KINGSIZE FILTER | 31/10/2000 |
+| III-R | SUDAN-IND. COM. DE CIGARROS LTDA. | SAMPOERNA A MILD SAMPOERNA A MILD MENTHOL | 15/11/2000 |

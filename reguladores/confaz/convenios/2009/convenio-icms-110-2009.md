@@ -29,6 +29,12 @@ C O N V Ê N I O
 
 **Cláusula primeira** O Anexo Único do Convênio ICMS 87/02 , de 28 de junho de 2002, fica acrescido do item 135, com a seguinte redação:
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="3"> <p>135</p> </td> <td rowspan="3"> <p>Fosfato de Oseltamivir</p> </td> <td rowspan="3"> <p>2933.59.49</p> </td> <td> <p>Oseltamivir 30 mg - por comprimido</p> </td> <td rowspan="3"> <p>3003.90.79/</p> <p>3004.90.69</p> </td> </tr><tr><td> <p>Oseltamivir 45 mg - por comprimido</p> </td> </tr><tr><td> <p>Oseltamivir 75 mg - por comprimido</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="3">135</td><td rowspan="3">Fosfato de Oseltamivir</td><td rowspan="3">2933.59.49</td><td>Oseltamivir 30 mg - por comprimido</td><td rowspan="3">3003.90.79/<br>3004.90.69</td></tr>
+<tr><td>Oseltamivir 45 mg - por comprimido</td></tr>
+<tr><td>Oseltamivir 75 mg - por comprimido</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional.

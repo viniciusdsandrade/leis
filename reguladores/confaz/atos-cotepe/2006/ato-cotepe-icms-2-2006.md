@@ -23,6 +23,18 @@ O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 O presente ato não se aplica às operações com os produtos nominados, originários ou destinados ao Estado do Piauí.
 
-<table><tr><td colspan="2">     <p>             Produto                   </p><p></p>               </td>    <td>     <p>             Preço Referência (Kg)                   </p><p></p>               </td>   </tr><tr><td rowspan="3">     <p>             Massas Alimentícias                   </p><p></p>               </td>    <td>     <p>             Granoduro                   </p><p></p>               </td>    <td>     <p>             R$ 2,50                   </p><p></p>               </td>   </tr><tr><td>     <p>             Comum                   </p><p></p>               </td>    <td>     <p>             R$ 1,40                   </p><p></p>               </td>   </tr><tr><td>     <p>             Sêmola                   </p><p></p>               </td>    <td>     <p>             R$ 1,60                   </p><p></p>               </td>   </tr><tr><td rowspan="6">     <p>             Biscoitos       </p><p></p>                <p>             e       </p><p></p>                <p>             Bolachas       </p><p></p>               </td>    <td>     <p>             Cream    Cracker       </p><p></p>               </td>    <td>     <p>             R$ 2,30                   </p><p></p>               </td>   </tr><tr><td>     <p>             Maria, Maisena e amanteigado                   </p><p></p>               </td>    <td>     <p>             R$ 2,50                   </p><p></p>               </td>   </tr><tr><td>     <p>             Recheados                   </p><p></p>               </td>    <td>     <p>             R$ 3,10                   </p><p></p>               </td>   </tr><tr><td>     <p>             Biscoitos Waffers                   </p><p></p>               </td>    <td>     <p>             R$ 4,80                   </p><p></p>               </td>   </tr><tr><td>     <p>             Populares ensacados                   </p><p></p>               </td>    <td>     <p>             R$ 2,00                   </p><p></p>               </td>   </tr><tr><td>     <p>             Com cobertura                   </p><p></p>               </td>    <td>     <p>             R$ 6,00                   </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             Demais biscoitos, bolachas e massas    alimentícias                   </p><p></p>               </td>    <td>     <p>             R$ 3,50                   </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td colspan="2">Produto</td><td>Preço Referência (Kg)</td></tr>
+<tr><td rowspan="3">Massas Alimentícias</td><td>Granoduro</td><td>R$ 2,50</td></tr>
+<tr><td>Comum</td><td>R$ 1,40</td></tr>
+<tr><td>Sêmola</td><td>R$ 1,60</td></tr>
+<tr><td rowspan="6">Biscoitos<br>e<br>Bolachas</td><td>Cream Cracker</td><td>R$ 2,30</td></tr>
+<tr><td>Maria, Maisena e amanteigado</td><td>R$ 2,50</td></tr>
+<tr><td>Recheados</td><td>R$ 3,10</td></tr>
+<tr><td>Biscoitos Waffers</td><td>R$ 4,80</td></tr>
+<tr><td>Populares ensacados</td><td>R$ 2,00</td></tr>
+<tr><td>Com cobertura</td><td>R$ 6,00</td></tr>
+<tr><td colspan="2">Demais biscoitos, bolachas e massas alimentícias</td><td>R$ 3,50</td></tr>
+</table>
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

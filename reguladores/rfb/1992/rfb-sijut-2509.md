@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2509/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2509/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2509"
-sha256_texto: "fcef12f08ba007e34274a7a0836aaeea743b9f61c35686556902aadcbddc6b99"
+sha256_texto: "ee14b6c36b450fdf38e21a08a458f3d5f66489333322de9ec758fdbb037b90ac"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 94, de 6 de novembro de 1992
@@ -27,6 +27,6 @@ a expressão monetária da UFIR diária para os dias 9 a 11 de novembro de 1992:
 
 DIAS CR$ 09/11/92 5.065,83 10/11/92 5.120.61 11/11/92 5.175,98
 
-<table>        <tbody>          <tr>            <td>                        DIAS          CR$            09/11/92    5.065,83            10/11/92    5.120.61            11/11/92    5.175,98              </td>          </tr>        </tbody>      </table>
+DIAS CR$ 09/11/92 5.065,83 10/11/92 5.120.61 11/11/92 5.175,98
 
 ANTÔNIO CARLOS MONTEIRO

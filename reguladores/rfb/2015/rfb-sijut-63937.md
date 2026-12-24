@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63937/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63937/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63937"
-sha256_texto: "630cb3d5bc8d9da832322aab518ee5388b3d05b197c57749efdfcf6061fc861e"
+sha256_texto: "beb07881fb26a11878ef7933fecf4a223aed57166bc96fb74e4960a146ab9a6a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 158, de 4 de maio de 2015
@@ -25,11 +25,19 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - TORNAR INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 22; 37, inciso II; e 39, inciso I; da Instrução Normativa RFB nº 1.470, em virtude de não terem sido localizadas em seus domicílios tributários:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11707.720934/2014-34</p>  		</td>  		<td>  			<p>19.407.009/0001-40</p>  		</td>  		<td>  			<p>TRENDTEX  			INDUSTRIA, COMÉRCIO E FRANQUIA DE CONFECÇÕES  			LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12448.729763/2014-70</p>  		</td>  		<td>  			<p>33.749.599/0001-10</p>  		</td>  		<td>  			<p>COMPANHIA  			ADMINISTRADORA SAUER</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10010.042982/1014-00</p>  		</td>  		<td>  			<p>68.804.665/0001-91</p>  		</td>  		<td>  			<p>CONSERVIL  			CONSTRUÇÃO E SERVICOS LTDA - ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11707.720902/2014-39</p>  		</td>  		<td>  			<p>11.384.287/0001-17</p>  		</td>  		<td>  			<p>POINTEC  			PESQUISA E DESENVOLVIMENTO EXPERIMENTAL DE TECNOLOGIAS S.A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15463.721767/2014-18</p>  		</td>  		<td>  			<p>33.279.019/0001-78</p>  		</td>  		<td>  			<p>JARDIM  			VIDIGAL IMOBILIARIA LTDA - ME</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 11707.720934/2014-34 | 19.407.009/0001-40 | TRENDTEX INDUSTRIA, COMÉRCIO E FRANQUIA DE CONFECÇÕES LTDA |
+| 12448.729763/2014-70 | 33.749.599/0001-10 | COMPANHIA ADMINISTRADORA SAUER |
+| 10010.042982/1014-00 | 68.804.665/0001-91 | CONSERVIL CONSTRUÇÃO E SERVICOS LTDA - ME |
+| 11707.720902/2014-39 | 11.384.287/0001-17 | POINTEC PESQUISA E DESENVOLVIMENTO EXPERIMENTAL DE TECNOLOGIAS S.A |
+| 15463.721767/2014-18 | 33.279.019/0001-78 | JARDIM VIDIGAL IMOBILIARIA LTDA - ME |
 
 **Art. 2º** - TORNAR INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da sociedade abaixo, conforme os artigos 37, inciso I, e 38, § 2º, da Instrução Normativa RFB nº 1.470/2014, com redação dada pela Instrução Normativa RFB nº 1.511/2014, em virtude de encontrar-se omissa de declarações e demonstrativos em 2 (dois), ou mais, exercícios consecutivos:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18470.731780/2013-95</p>  		</td>  		<td>  			<p>27.853.662/0001-60</p>  		</td>  		<td>  			<p>PADENG  			INDUSTRIA E COMERCIO DE ROUPAS LTDA</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 18470.731780/2013-95 | 27.853.662/0001-60 | PADENG INDUSTRIA E COMERCIO DE ROUPAS LTDA |
 
 **Art. 3º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

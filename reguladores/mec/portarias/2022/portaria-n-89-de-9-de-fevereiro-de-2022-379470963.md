@@ -25,7 +25,15 @@ O PRESIDENTE DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO - FNDE, no uso d
 
 **Art. 2º** Em cumprimento ao item 7.12 do Edital de Convocação nº 02/2020 - CGPLI, o FNDE torna público que estão INVALIDADAS as inscrições das obras listadas abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO DA OBRA INVALIDADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0099P220201000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0100P220202000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0607P220203000000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0780P220203000000</p></td>     </tr>    </tbody>   </table>
+CÓDIGO DA OBRA INVALIDADA
+
+0099P220201000000
+
+0100P220202000000
+
+0607P220203000000
+
+0780P220203000000
 
 **Art. 3º** A lista completa das obras literárias com inscrições validadas e invalidadas encontra-se disponível no portal do FNDE, em https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/programas-do-livro/consultas-editais/editais/edital-pnld-2022.
 

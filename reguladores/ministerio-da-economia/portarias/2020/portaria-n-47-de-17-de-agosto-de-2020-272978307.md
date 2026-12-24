@@ -27,7 +27,9 @@ A minuta de portaria estará disponível na Internet, no endereço "siscomex.gov
 
 As sugestões de órgãos, entidades ou interessados deverão ser apresentadas no formato de planilha editável contendo identificação do dispositivo, texto da minuta, redação proposta, justificativa técnica e legal e dados do proponente, conforme seguinte exemplo:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Identificação do dispositivo</p></td><td rowspan="1" colspan="1"><p>Texto atual da minuta</p></td><td rowspan="1" colspan="1"><p>Redação Proposta</p></td><td rowspan="1" colspan="1"><p>Justificativa Técnica e Legal</p></td><td rowspan="1" colspan="1"><p>Dados do proponente</p></td></tr><tr><td rowspan="1" colspan="1"><p>xxxxxx</p></td><td rowspan="1" colspan="1"><p>xxxxxx</p></td><td rowspan="1" colspan="1"><p>xxxxx</p></td><td rowspan="1" colspan="1"><p>xxxxx</p></td><td rowspan="1" colspan="1"><p>xxxxx</p></td></tr></table>
+| Identificação do dispositivo | Texto atual da minuta | Redação Proposta | Justificativa Técnica e Legal | Dados do proponente |
+| --- | --- | --- | --- | --- |
+| xxxxxx | xxxxxx | xxxxx | xxxxx | xxxxx |
 
 As sugestões deverão ser enviadas para o endereço "sufac@mdic.gov.br".
 

@@ -47,4 +47,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR A SER DEDUZIDO (R$ ANO)</p></td></tr><tr><td><p>PI</p></td><td><p>221120</p></td><td><p>URUÇUÍ</p></td><td><p>7056273</p></td><td><p>MUNICIPAL</p></td><td><p>USA</p></td><td><p>82.49 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USA SAMU 192</p></td><td><p>R$ 462.000,00</p><p></p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR A SER DEDUZIDO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | 221120 | URUÇUÍ | 7056273 | MUNICIPAL | USA | 82.49 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USA SAMU 192 | R$ 462.000,00 |

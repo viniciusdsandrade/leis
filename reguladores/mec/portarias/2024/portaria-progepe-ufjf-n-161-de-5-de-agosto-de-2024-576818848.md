@@ -27,7 +27,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 37: Departamento de Letras Estrangeiras Modernas - Processo nº 23071.918598/2024-32 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARIA SILVIA DUARTE GUIMARÃES</p></td>      <td rowspan="1" colspan="1"><p>8,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>STEFANE SOARES PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,04</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MARIA SILVIA DUARTE GUIMARÃES | 8,19 |
+| 2º | STEFANE SOARES PEREIRA | 7,04 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

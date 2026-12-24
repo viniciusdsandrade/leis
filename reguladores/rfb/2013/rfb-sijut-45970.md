@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45970/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45970/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45970"
-sha256_texto: "039833c660daec059063f9df6d75b620ca452c3c69d782a1c1634a3b6a1c3006"
+sha256_texto: "c6526b3ba30a0e9af6ebf263f991bb0f286396e1de254e1031383b7dc8d32874"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 203, de 12 de setembro de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 9.870 (nove mil oitocentos e setenta) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>8.670</p>    </td>    <td>    <p>1.445</p>    </td>    <td>    <p>Gentleman    Jack</p>    </td>    <td>    <p>Uísque    americano, em caixas de 6 garrafas de 1000 ml 40 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>1.200</p>    </td>    <td>    <p>200</p>    </td>    <td>    <p>JD    Sinatra Select Tennesse Whiskey</p>    </td>    <td>    <p>Uísque    americano, em caixas de 6 garrafas de 1000 ml 45 GL idade até 8 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 8.670 | 1.445 | Gentleman Jack | Uísque americano, em caixas de 6 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 1.200 | 200 | JD Sinatra Select Tennesse Whiskey | Uísque americano, em caixas de 6 garrafas de 1000 ml 45 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

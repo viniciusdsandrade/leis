@@ -23,15 +23,41 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 Grupo 1 - Pós-Graduação em Metrologia e Qualidade
 
-<table><tr></tr><tr><td><p>Nome</p></td><td><p>Nível da Bolsa</p></td><td><p>Curso</p></td></tr><tr><td><p>Bruno Gomes Soares</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Profissional</p></td></tr><tr><td><p>Enio Borges Pinheiro Junior</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Profissional</p></td></tr><tr><td><p>Fabiane Governatori Silva</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Profissional</p></td></tr><tr><td><p>Marcelle Figueiredo de Souza</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Profissional</p></td></tr><tr><td><p>Mariana Cardoso de Oliveira</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Profissional</p></td></tr><tr><td><p>Maximiliano Soares Lemos Araujo Gobbo</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Profissional</p></td></tr><tr><td><p>Rodrigo de Oliveira Garcia Soares</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Profissional</p></td></tr><tr><td><p>Thaiana Matias de Couto Alcantara</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Profissional</p></td></tr><tr><td><p>Thiago Alvez Saturnino</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Profissional</p></td></tr></table>
+| Nome | Nível da Bolsa | Curso |
+| --- | --- | --- |
+| Bruno Gomes Soares | DCT-7A 100% | Mestrado Profissional |
+| Enio Borges Pinheiro Junior | DCT-7A 100% | Mestrado Profissional |
+| Fabiane Governatori Silva | DCT-7A 100% | Mestrado Profissional |
+| Marcelle Figueiredo de Souza | DCT-7A 100% | Mestrado Profissional |
+| Mariana Cardoso de Oliveira | DCT-7A 100% | Mestrado Profissional |
+| Maximiliano Soares Lemos Araujo Gobbo | DCT-7A 100% | Mestrado Profissional |
+| Rodrigo de Oliveira Garcia Soares | DCT-7A 100% | Mestrado Profissional |
+| Thaiana Matias de Couto Alcantara | DCT-7A 100% | Mestrado Profissional |
+| Thiago Alvez Saturnino | DCT-7A 100% | Mestrado Profissional |
 
 Grupo 2 - Pós-Graduação em Metrologia
 
-<table><tr></tr><tr><td><p>Nome</p></td><td><p>Nível da Bolsa</p></td><td><p>Curso</p></td></tr><tr><td><p>Desireé Souza Gonçalves</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Acadêmico</p></td></tr><tr><td><p>André Luiz Martins de Souza</p></td><td><p>DCT-5B 100%</p></td><td><p>Doutorado Acadêmico</p></td></tr><tr><td><p>Olívia Woyames Pinto</p></td><td><p>DCT-5B 100%</p></td><td><p>Doutorado Acadêmico</p></td></tr><tr><td><p>Ruan Carvalho Mayworm</p></td><td><p>DCT-5B 100%</p></td><td><p>Doutorado Acadêmico</p></td></tr></table>
+| Nome | Nível da Bolsa | Curso |
+| --- | --- | --- |
+| Desireé Souza Gonçalves | DCT-7A 100% | Mestrado Acadêmico |
+| André Luiz Martins de Souza | DCT-5B 100% | Doutorado Acadêmico |
+| Olívia Woyames Pinto | DCT-5B 100% | Doutorado Acadêmico |
+| Ruan Carvalho Mayworm | DCT-5B 100% | Doutorado Acadêmico |
 
 Grupo 3 - Pós-Graduação em Biotecnologia
 
-<table><tr></tr><tr><td><p>Nome</p></td><td><p>Nível da Bolsa</p></td><td><p>Curso</p></td></tr><tr><td><p>Aldo Patrick Assumpção Correa</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Acadêmico</p></td></tr><tr><td><p>Bárbara dos Santos Furtado</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Acadêmico</p></td></tr><tr><td><p>Beatriz Kopke de Assis Dal-Cheri</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Acadêmico</p></td></tr><tr><td><p>Caio Felipe de Araujo Ribas Cheohen</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Acadêmico</p></td></tr><tr><td><p>Nathália dos Santos Faria</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Acadêmico</p></td></tr><tr><td><p>Thaís Suelen Mello Lima</p></td><td><p>DCT-7A 100%</p></td><td><p>Mestrado Acadêmico</p></td></tr><tr><td><p>Alessandra Sbano da Silva</p></td><td><p>DCT-5B 100%</p></td><td><p>DoutoradoAcadêmico</p></td></tr><tr><td><p>Karen Cristine Costa Machado</p></td><td><p>DCT-5B 100%</p></td><td><p>Doutorado Acadêmico</p></td></tr><tr><td><p>Pâmella de Assunção Oliveira</p></td><td><p>DCT-5B 100%</p></td><td><p>Doutorado Acadêmico</p></td></tr><tr><td><p>Paula Cristina Dias da Silva</p></td><td><p>DCT-5B 100%</p></td><td><p>Doutorado Acadêmico</p></td></tr></table>
+| Nome | Nível da Bolsa | Curso |
+| --- | --- | --- |
+| Aldo Patrick Assumpção Correa | DCT-7A 100% | Mestrado Acadêmico |
+| Bárbara dos Santos Furtado | DCT-7A 100% | Mestrado Acadêmico |
+| Beatriz Kopke de Assis Dal-Cheri | DCT-7A 100% | Mestrado Acadêmico |
+| Caio Felipe de Araujo Ribas Cheohen | DCT-7A 100% | Mestrado Acadêmico |
+| Nathália dos Santos Faria | DCT-7A 100% | Mestrado Acadêmico |
+| Thaís Suelen Mello Lima | DCT-7A 100% | Mestrado Acadêmico |
+| Alessandra Sbano da Silva | DCT-5B 100% | DoutoradoAcadêmico |
+| Karen Cristine Costa Machado | DCT-5B 100% | Doutorado Acadêmico |
+| Pâmella de Assunção Oliveira | DCT-5B 100% | Doutorado Acadêmico |
+| Paula Cristina Dias da Silva | DCT-5B 100% | Doutorado Acadêmico |
 
 **Art. 2º** As bolsas terão duração de até 12 (doze) meses, a contar de 04/05/2020, para cumprimento do cronograma de atividades dos cursos.
 

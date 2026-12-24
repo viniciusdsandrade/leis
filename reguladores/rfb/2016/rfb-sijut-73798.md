@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73798/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73798/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73798"
-sha256_texto: "3f2ae907e441f67f6fe752e0839dfb7f5584108866c60e841bf01a6ad7365e9a"
+sha256_texto: "c705030b6165a896114c5885e657ad3c2704d9f41e12ee93441822cfee9c4263"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 242, de 5 de maio de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ - PROMOVER A NULIDADE DO ATO CADASTRAL da inscrição no Cadastro N
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15463.723332/2015-81</p>  		</td>  		<td>  			<p>10.456.509/0001-05</p>  		</td>  		<td>  			<p>LAZER  			CENTER EDITORA E GRAFICA LTDA - ME</p>  		</td>  	</tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 15463.723332/2015-81 | 10.456.509/0001-05 | LAZER CENTER EDITORA E GRAFICA LTDA - ME |
 
 Art. 2~~º~~ - Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

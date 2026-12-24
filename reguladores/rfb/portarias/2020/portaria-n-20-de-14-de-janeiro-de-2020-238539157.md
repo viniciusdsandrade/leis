@@ -41,4 +41,55 @@ GUILHERME HENRIQUE DIOGO FERREIRA
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Delegacia</p></td><td><p>Unidade de atendimento</p></td><td><p>Período de atendimento</p></td><td><p>Horário de atendimento</p></td></tr><tr><td><p>DRF Belo Horizonte</p></td><td><p>CAC Contorno</p></td><td><p>12 horas</p></td><td><p>07:00 às 19:00</p></td></tr><tr><td></td><td><p>ARF Conselheiro Lafaiete</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Ouro Preto</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Coronel Fabriciano</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF João Monlevade</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Itabira</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td><p>ALF Belo Horizonte</p></td><td><p>CAC Confins</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td><p>DRF Contagem</p></td><td><p>CAC Contagem</p></td><td><p>12 horas</p></td><td><p>07:00 às 19:00</p></td></tr><tr><td></td><td><p>ARF Betim</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td><p>DRF Divinópolis</p></td><td><p>CAC Divinópolis</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Bom Despacho</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Campo Belo</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Formiga</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Pará de Minas</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Passos</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td><p>DRF Governador Valadares</p></td><td><p>CAC Governador Valadares</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Almenara</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Caratinga</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Manhuaçu</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Teófilo Otoni</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td><p>DRF Juiz de Fora</p></td><td><p>CAC Juiz de Fora</p></td><td><p>12 horas</p></td><td><p>07:00 às 19:00</p></td></tr><tr><td></td><td><p>ARF Barbacena</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Cataguases</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Muriaé</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF São João Del Rei</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Ubá</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td><p>DRF Montes Claros</p></td><td><p>CAC Montes Claros</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Janaúba</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td><p>DRF Poços de Caldas</p></td><td><p>CAC Poços de Caldas</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Guaxupé</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF São Sebastião do Paraíso</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td><p>DRF Sete Lagoas</p></td><td><p>CAC Sete Lagoas</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Curvelo</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Paracatu</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Diamantina</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Lagoa Santa</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td><p>DRF Uberaba</p></td><td><p>CAC Uberaba</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Araxá</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Frutal</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td><p>DRF Uberlândia</p></td><td><p>CAC Uberlândia</p></td><td><p>12 horas</p></td><td><p>07:00 às 19:00</p></td></tr><tr><td></td><td><p>ARF Araguari</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Ituiutaba</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Patos de Minas</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Patrocínio</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td><p>DRF Varginha</p></td><td><p>CAC Varginha</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Alfenas</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Itajubá</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Lavras</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF Pouso Alegre</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr><tr><td></td><td><p>ARF São Lourenço</p></td><td><p>04 horas</p></td><td><p>13:00 às 17:00</p></td></tr></table>
+| Delegacia | Unidade de atendimento | Período de atendimento | Horário de atendimento |
+| --- | --- | --- | --- |
+| DRF Belo Horizonte | CAC Contorno | 12 horas | 07:00 às 19:00 |
+|  | ARF Conselheiro Lafaiete | 04 horas | 13:00 às 17:00 |
+|  | ARF Ouro Preto | 04 horas | 13:00 às 17:00 |
+|  | ARF Coronel Fabriciano | 04 horas | 13:00 às 17:00 |
+|  | ARF João Monlevade | 04 horas | 13:00 às 17:00 |
+|  | ARF Itabira | 04 horas | 13:00 às 17:00 |
+| ALF Belo Horizonte | CAC Confins | 04 horas | 13:00 às 17:00 |
+| DRF Contagem | CAC Contagem | 12 horas | 07:00 às 19:00 |
+|  | ARF Betim | 04 horas | 13:00 às 17:00 |
+| DRF Divinópolis | CAC Divinópolis | 04 horas | 13:00 às 17:00 |
+|  | ARF Bom Despacho | 04 horas | 13:00 às 17:00 |
+|  | ARF Campo Belo | 04 horas | 13:00 às 17:00 |
+|  | ARF Formiga | 04 horas | 13:00 às 17:00 |
+|  | ARF Pará de Minas | 04 horas | 13:00 às 17:00 |
+|  | ARF Passos | 04 horas | 13:00 às 17:00 |
+| DRF Governador Valadares | CAC Governador Valadares | 04 horas | 13:00 às 17:00 |
+|  | ARF Almenara | 04 horas | 13:00 às 17:00 |
+|  | ARF Caratinga | 04 horas | 13:00 às 17:00 |
+|  | ARF Manhuaçu | 04 horas | 13:00 às 17:00 |
+|  | ARF Teófilo Otoni | 04 horas | 13:00 às 17:00 |
+| DRF Juiz de Fora | CAC Juiz de Fora | 12 horas | 07:00 às 19:00 |
+|  | ARF Barbacena | 04 horas | 13:00 às 17:00 |
+|  | ARF Cataguases | 04 horas | 13:00 às 17:00 |
+|  | ARF Muriaé | 04 horas | 13:00 às 17:00 |
+|  | ARF São João Del Rei | 04 horas | 13:00 às 17:00 |
+|  | ARF Ubá | 04 horas | 13:00 às 17:00 |
+| DRF Montes Claros | CAC Montes Claros | 04 horas | 13:00 às 17:00 |
+|  | ARF Janaúba | 04 horas | 13:00 às 17:00 |
+| DRF Poços de Caldas | CAC Poços de Caldas | 04 horas | 13:00 às 17:00 |
+|  | ARF Guaxupé | 04 horas | 13:00 às 17:00 |
+|  | ARF São Sebastião do Paraíso | 04 horas | 13:00 às 17:00 |
+| DRF Sete Lagoas | CAC Sete Lagoas | 04 horas | 13:00 às 17:00 |
+|  | ARF Curvelo | 04 horas | 13:00 às 17:00 |
+|  | ARF Paracatu | 04 horas | 13:00 às 17:00 |
+|  | ARF Diamantina | 04 horas | 13:00 às 17:00 |
+|  | ARF Lagoa Santa | 04 horas | 13:00 às 17:00 |
+| DRF Uberaba | CAC Uberaba | 04 horas | 13:00 às 17:00 |
+|  | ARF Araxá | 04 horas | 13:00 às 17:00 |
+|  | ARF Frutal | 04 horas | 13:00 às 17:00 |
+| DRF Uberlândia | CAC Uberlândia | 12 horas | 07:00 às 19:00 |
+|  | ARF Araguari | 04 horas | 13:00 às 17:00 |
+|  | ARF Ituiutaba | 04 horas | 13:00 às 17:00 |
+|  | ARF Patos de Minas | 04 horas | 13:00 às 17:00 |
+|  | ARF Patrocínio | 04 horas | 13:00 às 17:00 |
+| DRF Varginha | CAC Varginha | 04 horas | 13:00 às 17:00 |
+|  | ARF Alfenas | 04 horas | 13:00 às 17:00 |
+|  | ARF Itajubá | 04 horas | 13:00 às 17:00 |
+|  | ARF Lavras | 04 horas | 13:00 às 17:00 |
+|  | ARF Pouso Alegre | 04 horas | 13:00 às 17:00 |
+|  | ARF São Lourenço | 04 horas | 13:00 às 17:00 |

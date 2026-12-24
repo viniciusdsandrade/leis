@@ -34,10 +34,18 @@ ANEXO À CARTA CIRCULAR Nº 3.705, DE 29 DE ABRIL DE 2015
 
 Se a instituição de pagamento oferece contas de pagamento pré-pagas, que dão acesso aos arranjos “A”, “B” e “C”, tendo movimentado nos últimos 12 meses:
 
-<table> 	<tbody> 		<tr> 			<td> 				- R$ 8.5 milhões (oito milhões e quinhentos mil reais) pelo arranjo de pagamento “A”;</td> 		</tr> 		<tr> 			<td> 				- R$ 1.0 milhão (hum milhão de reais) pelo arranjo de pagamento “B” ; e</td> 		</tr> 		<tr> 			<td> 				- R$ 500 mil (quinhentos mil reais) pelo arranjo de pagamento “C”.</td> 		</tr> 	</tbody> </table>
+- R$ 8.5 milhões (oito milhões e quinhentos mil reais) pelo arranjo de pagamento “A”;
+
+- R$ 1.0 milhão (hum milhão de reais) pelo arranjo de pagamento “B” ; e
+
+- R$ 500 mil (quinhentos mil reais) pelo arranjo de pagamento “C”.
 
 Então, para cada dia contido nesses 12 meses, 85% dos recursos depositados serão considerados como depositados no arranjo “A”; 10% no arranjo “B” e 5% no arranjo “C”.
 
 Dessa forma, imaginando que num determinado dia desse período estivessem depositados nas contas de pagamento pré-pagas dessa instituição de pagamento R$ 100 milhões (cem milhões de reais), naquele dia o cálculo dos recursos depositados em cada arranjo de pagamento seria:
 
-<table> 	<tbody> 		<tr> 			<td> 				- R$ 85 milhões (oitenta e cinco milhões de reais) no arranjo de pagamento “A”;</td> 		</tr> 		<tr> 			<td> 				- R$ 10 milhões (dez milhões de reais) no arranjo de pagamento “B” ; e</td> 		</tr> 		<tr> 			<td> 				- R$ 5 milhões (cinco milhões de reais) no arranjo de pagamento “C”.</td> 		</tr> 	</tbody> </table>
+- R$ 85 milhões (oitenta e cinco milhões de reais) no arranjo de pagamento “A”;
+
+- R$ 10 milhões (dez milhões de reais) no arranjo de pagamento “B” ; e
+
+- R$ 5 milhões (cinco milhões de reais) no arranjo de pagamento “C”.

@@ -35,7 +35,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 2 11 15 PR 02</p></td></tr><tr><td><p>II - denominação: Hospital de Olhos Dr. Wittmann</p></td></tr><tr><td><p>III - CNPJ: 00.682.145/0001-10</p></td></tr><tr><td><p>IV - CNES: 2501171</p></td></tr><tr><td><p>V - endereço: Rua Pedro Ramires de Melo, nº 240, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250.</p></td></tr></table>
+I - Nº do SNT 2 11 15 PR 02
+
+II - denominação: Hospital de Olhos Dr. Wittmann
+
+III - CNPJ: 00.682.145/0001-10
+
+IV - CNES: 2501171
+
+V - endereço: Rua Pedro Ramires de Melo, nº 240, Bairro: Centro, Pato Branco/PR, CEP: 85.501-250.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -43,7 +51,11 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 15 PR 01</p></td></tr><tr><td><p>II - responsável técnico: José Alfredo Wittmann, oftalmologista, CRM 6450;</p><p>III - membro: Fábio Alberto Roloff, oftalmologista, CRM 27480.</p></td></tr></table>
+I - Nº do SNT: 1 11 15 PR 01
+
+II - responsável técnico: José Alfredo Wittmann, oftalmologista, CRM 6450;
+
+III - membro: Fábio Alberto Roloff, oftalmologista, CRM 27480.
 
 **Art. 3°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

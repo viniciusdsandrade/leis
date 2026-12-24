@@ -33,4 +33,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Nome do Procedimento</p></td>      <td rowspan="1" colspan="1"><p>Alteração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05.01.07.005-2</p></td>      <td rowspan="1" colspan="1"><p>Exames para inclusão em lista de candidatos a transplante de fígado</p></td>      <td rowspan="1" colspan="1"><p>Serviço ambulatorial: R$ 2.466,00</p><p></p><p>Total ambulatorial: R$ 2.466,00</p></td>     </tr>    </tbody>   </table>
+| Código | Nome do Procedimento | Alteração |
+| --- | --- | --- |
+| 05.01.07.005-2 | Exames para inclusão em lista de candidatos a transplante de fígado | Serviço ambulatorial: R$ 2.466,00<br>Total ambulatorial: R$ 2.466,00 |

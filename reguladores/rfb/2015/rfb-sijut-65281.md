@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65281/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65281/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65281"
-sha256_texto: "4b2e8cad2721fa1c828aa2a2e4d011f9bcd59f60411cd88a3d744806188c99a0"
+sha256_texto: "de8852cc24d3bcf3f74b46cb040da2332ef2717a969eeb1e909cc53e5f22a2c4"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/ATA nº 35, de 17 de junho de 2015
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM ARAÇATUBA/SP, tendo em vista a compe
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000 – inadimplência por três meses consecutivos ou seis meses alternados relativamente às parcelas do débito consolidado; com os tributos e contribuições administrados pela Secretaria da Receita Federal do Brasil – RFB, inclusive considerados os inscritos na Dívida Ativa da União e as contribuições previdenciárias, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 01 de julho de 2015, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Nome  			Empresarial</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>53.967.147/0001-11</p>  		</td>  		<td>  			<p>C  			R A BORDINO &amp; CIA LTDA</p>  		</td>  		<td>  			<p>10820.720906/2015-39</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>43.763.275/0001-90</p>  		</td>  		<td>  			<p>CASA  			DE BATERIAS XV DE NOVEMBRO LTDA ME</p>  		</td>  		<td>  			<p>10820.720923/2015-76</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.013.609/0001-68</p>  		</td>  		<td>  			<p>AMILCAR  			BRANCO PRESENTES ME</p>  		</td>  		<td>  			<p>10820.720931/2015-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.189.584/0001-42</p>  		</td>  		<td>  			<p>IRMÃOS  			MIZUNO LTDA ME</p>  		</td>  		<td>  			<p>10820.720934/2015-56</p>  		</td>  	</tr>  </table>
+| CNPJ | Nome Empresarial | Processo |
+| --- | --- | --- |
+| 53.967.147/0001-11 | C R A BORDINO &amp; CIA LTDA | 10820.720906/2015-39 |
+| 43.763.275/0001-90 | CASA DE BATERIAS XV DE NOVEMBRO LTDA ME | 10820.720923/2015-76 |
+| 01.013.609/0001-68 | AMILCAR BRANCO PRESENTES ME | 10820.720931/2015-12 |
+| 62.189.584/0001-42 | IRMÃOS MIZUNO LTDA ME | 10820.720934/2015-56 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

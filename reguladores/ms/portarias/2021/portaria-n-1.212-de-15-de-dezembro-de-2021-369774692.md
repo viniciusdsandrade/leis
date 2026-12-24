@@ -35,7 +35,14 @@ Considerando a avaliação da Coordenação de Saúde das Mulheres - COSMU/CGCIV
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº Proposta SAIPS</p></td>      <td rowspan="1" colspan="1"><p>70594</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF/Município</p></td>      <td rowspan="1" colspan="1"><p>PE/Caruaru</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estabelecimento de Saúde</p></td>      <td rowspan="1" colspan="1"><p>Hospital de Caruaru Jesus de Nazareno</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>2351994</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível de Referência</p></td>      <td rowspan="1" colspan="1"><p>Tipo 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>14.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de leitos qualificados em GAR</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>     </tr>    </tbody>   </table>
+| Nº Proposta SAIPS | 70594 |
+| --- | --- |
+| UF/Município | PE/Caruaru |
+| Estabelecimento de Saúde | Hospital de Caruaru Jesus de Nazareno |
+| CNES | 2351994 |
+| Nível de Referência | Tipo 1 |
+| Código de Habilitação | 14.13 |
+| Nº de leitos qualificados em GAR | 34 |
 
 **§ 1º** O estabelecimento de saúde está sujeito à avaliação por técnicos da Secretaria de Atenção Primária à Saúde (SAPS/MS) e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, poderá ter suspensos os efeitos de sua habilitação.
 

@@ -27,4 +27,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PROCESSO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RMS</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICÍPIO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.123567/2019-01</p></td>      <td rowspan="1" colspan="1"><p>PAULO HENRIQUE TEIXEIRA</p></td>      <td rowspan="1" colspan="1"><p>2301496</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>CRATO</p></td>     </tr>    </tbody>   </table>
+| **PROCESSO** | **NOME** | **RMS** | **UF** | **MUNICÍPIO** |
+| --- | --- | --- | --- | --- |
+| 25000.123567/2019-01 | PAULO HENRIQUE TEIXEIRA | 2301496 | CE | CRATO |

@@ -75,4 +75,14 @@ RELAÇÃO / QUANTIDADE DE MATÉRIAS-PRIMAS
 
 IMPORTADAS – ARMANEZAMENTO SC
 
-<table><tr><td>     <p>      DESCRIÇÃO     </p>    </td>    <td>     <p>      NCM     </p>    </td>    <td>     <p>      QUANTIDADE     </p>     <p>      (KG)     </p>    </td>   </tr><tr><td>     <p>      UREIA     </p>    </td>    <td>     <p>      3102.10.10     </p>    </td>    <td>     <p>      28.655.000     </p>    </td>   </tr><tr><td>     <p>      SAF SULFATO AMONIO (GR)     </p>    </td>    <td>     <p>      3102.21.00     </p>    </td>    <td>     <p>      12.870.000     </p>    </td>   </tr><tr><td>     <p>      SAF SULFATO AMONIO (STD)     </p>    </td>    <td>     <p>      3102.21.00     </p>    </td>    <td>     <p>      21.285.000     </p>    </td>   </tr><tr><td>     <p>      SSP SUPERFOSFATO SIMPLES     </p>    </td>    <td>     <p>      3103.10.10     </p>    </td>    <td>     <p>      33.330.000     </p>    </td>   </tr><tr><td>     <p>      TSP SUPERFOSFATO TRIPLO     </p>    </td>    <td>     <p>      3103.10.30     </p>    </td>    <td>     <p>      40.095.000     </p>    </td>   </tr><tr><td>     <p>      KLC CLORETO POTASSIO     </p>    </td>    <td>     <p>      3104.20.90     </p>    </td>    <td>     <p>      105.435.000     </p>    </td>   </tr><tr><td>     <p>      MAP (MONO-AMONIO FOSFATO)     </p>    </td>    <td>     <p>      3105.40.00     </p>    </td>    <td>     <p>      42.185.000     </p>    </td>   </tr><tr><td>     <p>      NP-Fertilizantes minerais com nitrogênio (azoto) e    fósforo     </p>    </td>    <td>     <p>      3105.59.00     </p>    </td>    <td>     <p>      8.030.000     </p>    </td>   </tr><tr><td>     <p>      <strong>       TOTAL       </strong></p><p></p>               </td>    <td>     <p>      --     </p>    </td>    <td>     <p>      <strong>       291.885.000       </strong></p><p></p>               </td>   </tr></table>
+| DESCRIÇÃO | NCM | QUANTIDADE<br>(KG) |
+| --- | --- | --- |
+| UREIA | 3102.10.10 | 28.655.000 |
+| SAF SULFATO AMONIO (GR) | 3102.21.00 | 12.870.000 |
+| SAF SULFATO AMONIO (STD) | 3102.21.00 | 21.285.000 |
+| SSP SUPERFOSFATO SIMPLES | 3103.10.10 | 33.330.000 |
+| TSP SUPERFOSFATO TRIPLO | 3103.10.30 | 40.095.000 |
+| KLC CLORETO POTASSIO | 3104.20.90 | 105.435.000 |
+| MAP (MONO-AMONIO FOSFATO) | 3105.40.00 | 42.185.000 |
+| NP-Fertilizantes minerais com nitrogênio (azoto) e fósforo | 3105.59.00 | 8.030.000 |
+| **TOTAL** | -- | **291.885.000** |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50002/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50002/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50002"
-sha256_texto: "4a3012442d9df14b8b634c8e14b043e14e8fad8b9bd06635eaed262fea1d1633"
+sha256_texto: "ad868900644c5d81b95242c777eeab9b2a190b66bb5e00736436914ccb1b756d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 5, de 12 de fevereiro de 2014
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>28.204.089/0001-27 </p>    </td>    <td>    <p>28.907.749/0001-36 </p>    </td>    <td>    <p>32.329.749/0001-10 </p>    </td>   </tr>  </table>
+| 28.204.089/0001-27 | 28.907.749/0001-36 | 32.329.749/0001-10 |
+| --- | --- | --- |

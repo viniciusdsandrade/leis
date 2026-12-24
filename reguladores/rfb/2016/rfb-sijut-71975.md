@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71975/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71975/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71975"
-sha256_texto: "122612c9d6c8b898f12b1e434dc5d7e79f649856b8abcb8490bf0bcb75efed26"
+sha256_texto: "6aac0039868c58782248030db42e1dff9e6a60eb57baa4ff3752cb5f5e8f3cee"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 11, de 3 de março de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ - Autorizado o fornecimento de 23.760 ( vinte e três mil, setecent
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CARACTERÍSTICA  			DO  PRODUTO</p>  		</td>  		<td>  			<p>QUANT.  			DE  CAIXAS</p>  		</td>  		<td>  			<p>QUANT.  			DE  UNIDADES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> WHISKY  			WILD TURKEY    			</p>  		</td>  		<td>  			<p>CAIXA  			CONTENDO 12 UNIDADES DE 1 L</p>  		</td>  		<td>  			<p>1.980</p>  		</td>  		<td>  			<p> 23.760</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICA DO PRODUTO | QUANT. DE CAIXAS | QUANT. DE UNIDADES |
+| --- | --- | --- | --- |
+| WHISKY WILD TURKEY | CAIXA CONTENDO 12 UNIDADES DE 1 L | 1.980 | 23.760 |
 
 Art. 2~~º~~ - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

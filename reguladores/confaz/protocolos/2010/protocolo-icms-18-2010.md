@@ -29,7 +29,11 @@ baixado_em: 2026-11-23
 
 “(...)
 
-<table><tr><td colspan="2">      <p>               8516.71.00        </p><p></p>                  </td>     <td>      <p>               Aparelhos para preparação de café ou de chá                 </p><p></p>                          </td>     <td colspan="2">      <p>               41,92        </p><p></p>                  </td>    </tr><tr><td>      <p>               8516.72.00        </p><p></p>                  </td>     <td colspan="3">      <p>               Torradeiras        </p><p></p>                  </td>     <td>      <p>               30,01        </p><p></p>                  </td>    </tr><tr><td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>    </tr></table>
+<table>
+<tr><td colspan="2">8516.71.00</td><td>Aparelhos para preparação de café ou de chá</td><td colspan="2">41,92</td></tr>
+<tr><td>8516.72.00</td><td colspan="3">Torradeiras</td><td>30,01</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 (...)
 
@@ -39,7 +43,11 @@ baixado_em: 2026-11-23
 
 “(...)
 
-<table><tr><td colspan="2">      <p>               8516.71.00        </p><p></p>                  </td>     <td>      <p>               Outros aparelhos    eletrotérmicos para uso doméstico – Cafeteiras        </p><p></p>                  </td>     <td colspan="2">      <p>               41,92        </p><p></p>                  </td>    </tr><tr><td>      <p>               8516.72.00        </p><p></p>                  </td>     <td colspan="3">      <p>               Outros aparelhos    eletrotérmicos para uso doméstico –Torradeiras        </p><p></p>                  </td>     <td>      <p>               30,01        </p><p></p>                  </td>    </tr><tr><td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>     <td>     </td>    </tr></table>
+<table>
+<tr><td colspan="2">8516.71.00</td><td>Outros aparelhos eletrotérmicos para uso doméstico – Cafeteiras</td><td colspan="2">41,92</td></tr>
+<tr><td>8516.72.00</td><td colspan="3">Outros aparelhos eletrotérmicos para uso doméstico –Torradeiras</td><td>30,01</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 (...)
 

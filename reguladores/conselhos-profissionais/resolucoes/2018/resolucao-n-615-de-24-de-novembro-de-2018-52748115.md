@@ -23,22 +23,42 @@ Homologar as Propostas Orçamentárias dos Conselhos Regionais de Nutricionistas
 
 CRN-1 - PROPOSTA ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 3 . 500 .0 0 0, 00</p></td><td><p>Despesa Corrente: 3 . 500 . 00 0, 00</p></td></tr><tr><td><p>Receita Capital: 100.000,00</p></td><td><p>Despesa Capital: 100 .00 0 ,00</p></td></tr><tr><td><p>TOTAL: 3.600 . 00 0 , 00</p></td><td><p>TOTAL: 3 . 600 . 0 0 0 , 00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 3 . 500 .0 0 0, 00 | Despesa Corrente: 3 . 500 . 00 0, 00 |
+| Receita Capital: 100.000,00 | Despesa Capital: 100 .00 0 ,00 |
+| TOTAL: 3.600 . 00 0 , 00 | TOTAL: 3 . 600 . 0 0 0 , 00 |
 
 CRN-3 - PROPOSTA ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 14 .210.700,00</p></td><td><p>Despesa Corrente: 14 . 210 . 7 00,00</p></td></tr><tr><td><p>Receita Capital: 1.650.000,00</p></td><td><p>Despesa Capital: 1.65 0.000 ,00</p></td></tr><tr><td><p>TOTAL: 15 . 860 . 7 00,00</p></td><td><p>TOTAL: 15 . 86 0 . 7 00,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 14 .210.700,00 | Despesa Corrente: 14 . 210 . 7 00,00 |
+| Receita Capital: 1.650.000,00 | Despesa Capital: 1.65 0.000 ,00 |
+| TOTAL: 15 . 860 . 7 00,00 | TOTAL: 15 . 86 0 . 7 00,00 |
 
 CRN-8 - PROPOSTA ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 2 .736.200,00</p></td><td><p>Despesa Corrente: 2 .736.200,00</p></td></tr><tr><td><p>Receita Capital: 410.000,00</p></td><td><p>Despesa Capital: 410.000 ,00</p></td></tr><tr><td><p>TOTAL: 3.146 .200,00</p></td><td><p>TOTAL: 3.146 .200,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 2 .736.200,00 | Despesa Corrente: 2 .736.200,00 |
+| Receita Capital: 410.000,00 | Despesa Capital: 410.000 ,00 |
+| TOTAL: 3.146 .200,00 | TOTAL: 3.146 .200,00 |
 
 CRN-9 - PROPOSTA ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 5 .649.705,31</p></td><td><p>Despesa Corrente: 5 .649.705,31</p></td></tr><tr><td><p>Receita Capital: 702.650,00</p></td><td><p>Despesa Capital: 702.650 ,00</p></td></tr><tr><td><p>TOTAL: 6.352 .355,31</p></td><td><p>TOTAL: 6.352 .355,31</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 5 .649.705,31 | Despesa Corrente: 5 .649.705,31 |
+| Receita Capital: 702.650,00 | Despesa Capital: 702.650 ,00 |
+| TOTAL: 6.352 .355,31 | TOTAL: 6.352 .355,31 |
 
 CRN-10 - PROPOSTA ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 1 .923.145,92</p></td><td><p>Despesa Corrente: 1 .911.069,90</p></td></tr><tr><td><p>Receita Capital: 38.000,00</p></td><td><p>Despesa Capital: 50.076 ,02</p></td></tr><tr><td><p>TOTAL: 1.961 .145,92</p></td><td><p>TOTAL: 1.961 .145,92</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 1 .923.145,92 | Despesa Corrente: 1 .911.069,90 |
+| Receita Capital: 38.000,00 | Despesa Capital: 50.076 ,02 |
+| TOTAL: 1.961 .145,92 | TOTAL: 1.961 .145,92 |
 
 ALBANEIDE MARIA LIMA PEIXINHO

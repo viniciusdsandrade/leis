@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Fundação Universidade Regional de Blumenal - FURB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>INFOSOFT SISTEMAS LTDA</p> </td> <td> <p>73.378.903/0001-84</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: URB0272013, nome: InfoECF, versão: 0100, código: MD-5:</p> <p>d78063618a2e3e3f213d461b333622be*InfoEcf</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INFOSOFT SISTEMAS LTDA | 73.378.903/0001-84 | Laudo de Análise Funcional de PAF-ECF número: URB0272013, nome: InfoECF, versão: 0100, código: MD-5:<br>d78063618a2e3e3f213d461b333622be\*InfoEcf |
 
 2\. Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>GDI DESENVOLVIMENTO DE SISTEMAS LTDA</p> </td> <td> <p>13.408.130/0001-40</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0282013, nome: GDI-PAF, versão: 3.0.0.0, código: MD-5: 3C96C3A6C630EA7B27AA5A6F7403CDFB</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| GDI DESENVOLVIMENTO DE SISTEMAS LTDA | 13.408.130/0001-40 | Laudo de Análise Funcional de PAF-ECF número: IFL0282013, nome: GDI-PAF, versão: 3.0.0.0, código: MD-5: 3C96C3A6C630EA7B27AA5A6F7403CDFB |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

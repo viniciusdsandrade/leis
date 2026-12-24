@@ -29,7 +29,9 @@ PROTOCOLO
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>CNOOC TRADING BRASIL LTDA (CTBL)</p> </td> <td> <p>45.807.217/0001-46</p> </td> <td> <p>15.518.93-6</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| CNOOC TRADING BRASIL LTDA (CTBL) | 45.807.217/0001-46 | 15.518.93-6 |
 
 ”.
 

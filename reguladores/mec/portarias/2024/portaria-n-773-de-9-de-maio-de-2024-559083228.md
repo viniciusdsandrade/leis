@@ -21,7 +21,13 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 **Art. 1º** HOMOLOGAR o resultado do processo seletivo objeto do Edital nº 026, de 10/11/2023, publicado no D.O.U. em 10/11/2023, considerando os limites previstos no Anexo II do Decreto nº 9.739 de 28/03/2019, atualizado pelo Decreto nº 11.211/2022, conforme segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Classe/ Padrão/ Carga Horária</p></td>      <td rowspan="1" colspan="1"><p>Lista*</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FD</p></td>      <td rowspan="1" colspan="1"><p>Faculdade de Direito</p></td>      <td rowspan="1" colspan="1"><p>Assistente A, Nível 1</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>HAMILTON GOMES DE SANTANA NETO</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RUAN PATRICK TEIXEIRA DA COSTA</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>EVELINN FLORES DE OLIVEIRA CUNHA</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>LUIZA LYDIA ARRUDA DA SILVA CABRAL CHAVES</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>JARDEL ULISSES ALVES DE SOUSA</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Unidade | Área | Classe/ Padrão/ Carga Horária | Lista\* | Candidato | Classificação |
+| --- | --- | --- | --- | --- | --- |
+| FD | Faculdade de Direito | Assistente A, Nível 1 | AC | HAMILTON GOMES DE SANTANA NETO | 1º |
+|  |  |  |  | RUAN PATRICK TEIXEIRA DA COSTA | 2º |
+|  |  |  |  | EVELINN FLORES DE OLIVEIRA CUNHA | 3º |
+|  |  |  |  | LUIZA LYDIA ARRUDA DA SILVA CABRAL CHAVES | 4º |
+|  |  |  |  | JARDEL ULISSES ALVES DE SOUSA | 5º |
 
 \*AC: Ampla Concorrência \*PCD: Pessoa Com Deficiência
 

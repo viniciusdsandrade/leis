@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69509/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69509/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69509"
-sha256_texto: "a113078b0fdb3bc583be4f70918926cfec8d8fdc97d2ecc7a8693186668ae70e"
+sha256_texto: "9bfe564e502530bce2766f76d260ad60ae01a32276fbb40a7ce710f387b5aa2f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 116, de 13 de novembro de 2015
@@ -27,7 +27,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 a
 
-<table>  						<col>  						<tr>  							<td>  								<p>Nome  								Empresarial: Algar Multimídia S/A</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>CNPJ:  								04.622.116/0001-13</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Nome  								do Projeto: Projeto MPE - Jundiaí</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Nº  								da Portaria de Autorização do Projeto: Portaria  								nº 1.726, de 20 de abril de 2015, do Departamento de  								Indústria, Ciência e Tecnologia do Ministério  								das Comunicações, publicada no DOU de 23 de  								abril de 2015, seção 1, pág. 43.</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Prazo  								Estimado do Projeto: 01/04/2015 a 30/12/2016.</p>  							</td>  						</tr>  					</table>
+Nome Empresarial: Algar Multimídia S/A
+
+CNPJ: 04.622.116/0001-13
+
+Nome do Projeto: Projeto MPE - Jundiaí
+
+Nº da Portaria de Autorização do Projeto: Portaria nº 1.726, de 20 de abril de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 23 de abril de 2015, seção 1, pág. 43.
+
+Prazo Estimado do Projeto: 01/04/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

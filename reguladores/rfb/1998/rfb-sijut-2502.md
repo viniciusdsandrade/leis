@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2502/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2502/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2502"
-sha256_texto: "fcc54ebd2073cf163e4b729cf7130bc3fb4b025c65a9afdb37199e2db2f61e4e"
+sha256_texto: "3ace03e7ae8ce4f348db7da17d628c259fc5a908012ff5864c7e10c2f992fabb"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 93, de 4 de junho de 1998
@@ -27,6 +27,6 @@ Declara que os valores de ressarcimento dos selos de controle, por milheiro de u
 
 EMPRESA CLASSES VALOR-R$ VIGÊNCIA Alfredo Fantini Ind.Com. A 44,44 12 de junho Ltda. de 1998
 
-<table>      <tbody>        <tr>          <td>            EMPRESA                     CLASSES    VALOR-R$  VIGÊNCIA  Alfredo Fantini Ind.Com.       A       44,44   12 de junho  Ltda.                                             de 1998            </td>        </tr>      </tbody>    </table>
+EMPRESA CLASSES VALOR-R$ VIGÊNCIA Alfredo Fantini Ind.Com. A 44,44 12 de junho Ltda. de 1998
 
 EVERARDO MACIEL

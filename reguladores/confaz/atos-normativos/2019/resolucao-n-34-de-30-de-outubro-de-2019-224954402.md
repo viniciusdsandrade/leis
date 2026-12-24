@@ -23,7 +23,11 @@ O PRESIDENTE DO CONSELHO NACIONAL DE POLITICA FAZENDÁRIA-CONFAZ, em exercício,
 
 Art 1º Fica o Estado do Rio Grande do Norte e o Distrito Federal autorizados, nos termos do parágrafo único da cláusula quarta do Convênio ICMS 190/17, de 15 de dezembro de 2017, a REGISTRAR E DEPOSITAR na Secretaria Executiva do CONFAZ, até 27 de dezembro de 2019, relações de ATOS NORMATIVOS E ATOS CONCESSIVOS VIGENTES EM 8 DE AGOSTO DE 2017, relativos aos benefícios fiscais, instituídos por legislação estadual ou distrital publicada até 8 de agosto de 2017, em desacordo com o disposto na alínea "g" do inciso XII do § 2º do art. 155 da Constituição Federal, e a respectiva DOCUMENTAÇÃO COMPROBATÓRIA, conforme solicitações abaixo informadas, recebidas na SE/CONFAZ:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>UF</p></td><td><p>Recebimento</p></td><td><p>Registro e Depósito de:</p></td></tr><tr><td></td><td></td><td><p>Data</p></td><td><p>Forma</p></td><td></td></tr><tr><td><p>1</p></td><td><p>DISTRITO FEDERAL</p></td><td><p>14.10.2019</p></td><td><p>Correio Eletrônico</p></td><td><p>Atos Normativos Vigentes de Adesão</p></td></tr><tr><td><p>2</p></td><td><p>RIO GRANDE DO NORTE</p></td><td><p>15.10.2019</p></td><td><p>Correio Eletrônico</p></td><td><p>Ato Normativo e Ato Concessivo Vigentes de Adesão</p></td></tr></table>
+| Item | UF | Recebimento | Registro e Depósito de: |  |
+| --- | --- | --- | --- | --- |
+|  |  | Data | Forma |  |
+| 1 | DISTRITO FEDERAL | 14.10.2019 | Correio Eletrônico | Atos Normativos Vigentes de Adesão |
+| 2 | RIO GRANDE DO NORTE | 15.10.2019 | Correio Eletrônico | Ato Normativo e Ato Concessivo Vigentes de Adesão |
 
 **Art. 2º** Esta resolução entra em vigor na data da sua publicação no Diário Oficial da União.
 

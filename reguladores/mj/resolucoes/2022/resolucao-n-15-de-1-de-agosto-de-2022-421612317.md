@@ -37,4 +37,7 @@ Diretora
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade responsável</p></td>      <td rowspan="1" colspan="1"><p>13º CICLO DA AVALIAÇÃO DE DESEMPENHO INSTITUCIONAL 01/07/2022 A 30/06/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DPDS</p></td>      <td rowspan="1" colspan="1"><p>Realizar ações de etnodesenvolvimento em 10% das terras indígenas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DPT</p></td>      <td rowspan="1" colspan="1"><p>Reformar 4 Bases de Proteção Etnoambiental.</p></td>     </tr>    </tbody>   </table>
+| Unidade responsável | 13º CICLO DA AVALIAÇÃO DE DESEMPENHO INSTITUCIONAL 01/07/2022 A 30/06/2023 |
+| --- | --- |
+| DPDS | Realizar ações de etnodesenvolvimento em 10% das terras indígenas. |
+| DPT | Reformar 4 Bases de Proteção Etnoambiental. |

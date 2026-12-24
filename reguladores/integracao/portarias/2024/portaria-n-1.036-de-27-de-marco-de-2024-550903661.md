@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Bom Jesus do Itabapoana</p></td>      <td rowspan="1" colspan="1"><p>Enxurradas - 1.2.2.0.0</p></td>      <td rowspan="1" colspan="1"><p>2.230</p></td>      <td rowspan="1" colspan="1"><p>06/03/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.030649/2024-88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Bom Jesus do Itabapoana</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>2.239</p></td>      <td rowspan="1" colspan="1"><p>23/03/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.030629/2024-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Cachoeiras de Macacu</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>5.012</p></td>      <td rowspan="1" colspan="1"><p>25/03/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.030587/2024-12</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RJ | Bom Jesus do Itabapoana | Enxurradas - 1.2.2.0.0 | 2.230 | 06/03/2024 | 59051.030649/2024-88 |
+| RJ | Bom Jesus do Itabapoana | Chuvas Intensas - 1.3.2.1.4 | 2.239 | 23/03/2024 | 59051.030629/2024-15 |
+| RJ | Cachoeiras de Macacu | Chuvas Intensas - 1.3.2.1.4 | 5.012 | 25/03/2024 | 59051.030587/2024-12 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

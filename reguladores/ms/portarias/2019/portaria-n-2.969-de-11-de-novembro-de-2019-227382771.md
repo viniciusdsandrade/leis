@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL R$ (LEITOS NOVOS)</p></td></tr><tr><td><p>AL</p></td><td><p>270030</p></td><td><p>ARAPIRACA</p></td><td><p>Complexo Hospitalar Manoel André Ltda - Hospital CHAMA</p></td><td><p>2005417</p></td><td><p>MUNICIPAL</p></td><td><p>102.979</p></td><td><p>UTI ADULTO TIPO III</p></td><td><p>26.04 - UTI III ADULTO</p></td><td><p>10</p></td><td><p>20</p></td><td><p>1.485.199,60</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL R$ (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | 270030 | ARAPIRACA | Complexo Hospitalar Manoel André Ltda - Hospital CHAMA | 2005417 | MUNICIPAL | 102.979 | UTI ADULTO TIPO III | 26.04 - UTI III ADULTO | 10 | 20 | 1.485.199,60 |

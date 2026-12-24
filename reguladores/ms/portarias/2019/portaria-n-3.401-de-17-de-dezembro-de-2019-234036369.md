@@ -35,7 +35,10 @@ Considerando a manifestação da Secretaria de Estado da Saúde do Maranhão, po
 
 **Art. 1º** Fica habilitada a Casa da Gestante, Bebê e Puérpera - CGBP vinculada ao estabelecimento de saúde descrito a seguir:
 
-<table><tr></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Hospital Regional Materno Infantil de Imperatriz</p></td></tr><tr><td><p>CNES</p></td><td><p>2452383</p></td></tr><tr><td><p>Código de Habilitação</p></td><td><p>14.15</p></td></tr></table>
+| Estabelecimento de Saúde | Hospital Regional Materno Infantil de Imperatriz |
+| --- | --- |
+| CNES | 2452383 |
+| Código de Habilitação | 14.15 |
 
 **Parágrafo único.** O referido estabelecimento poderá ser submetido à avaliação por técnicos da Secretaria de Atenção Primária à Saúde - SAPS/MS e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, poderá ter suspensos os efeitos de sua habilitação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56933/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56933/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56933"
-sha256_texto: "508138d82f4330d889d5a66291bc1421a76476ad63260c7236871b5a993f55ee"
+sha256_texto: "308b85d84c7c78d356c5811891424eeca2af94c997e1cfc5758e6c481f023213"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/NHO nº 144, de 3 de outubro de 2014
@@ -27,27 +27,53 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO/RS, no uso da atribuiç
 
 Área de Química:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF/CNPJ  			Vinculado</p>  		</td>  		<td>  			<p>Classificação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Guilherme  			Augusto Araújo Duarte</p>  		</td>  		<td>  			<p>971.201.460-68</p>  		</td>  		<td>  			<p>1</p>  		</td>  	</tr>  </table>
+| NOME | CPF/CNPJ Vinculado | Classificação |
+| --- | --- | --- |
+| Guilherme Augusto Araújo Duarte | 971.201.460-68 | 1 |
 
 Área de Mecânica
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF/CNPJ  			Vinculado</p>  		</td>  		<td>  			<p>Classificação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Luciano  			Valério Lopes Soares</p>  		</td>  		<td>  			<p>644.528.830-87</p>  		</td>  		<td>  			<p>1</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cláudio  			Osny Lindemeyer</p>  		</td>  		<td>  			<p>407.616.490-34</p>  		</td>  		<td>  			<p>2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Carlos  			Darci da Rocha Freire</p>  		</td>  		<td>  			<p>335.292.720-00</p>  		</td>  		<td>  			<p>3</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Carlos  			Ernesto Fabris</p>  		</td>  		<td>  			<p>133.587.740-15</p>  		</td>  		<td>  			<p>4</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Rui  			Viana de Oliveira</p>  		</td>  		<td>  			<p>221.912.160-72</p>  		</td>  		<td>  			<p>5</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Renato  			Golin da Cunha</p>  		</td>  		<td>  			<p>152.755.660-34</p>  		</td>  		<td>  			<p>6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Márcio  			Tilly Moutinho da Silva</p>  		</td>  		<td>  			<p>318.798.088-03</p>  		</td>  		<td>  			<p>7</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Luciano  			Santana Silva</p>  		</td>  		<td>  			<p>153.840.918-60</p>  		</td>  		<td>  			<p>8</p>  		</td>  	</tr>  </table>
+| NOME | CPF/CNPJ Vinculado | Classificação |
+| --- | --- | --- |
+| Luciano Valério Lopes Soares | 644.528.830-87 | 1 |
+| Cláudio Osny Lindemeyer | 407.616.490-34 | 2 |
+| Carlos Darci da Rocha Freire | 335.292.720-00 | 3 |
+| Carlos Ernesto Fabris | 133.587.740-15 | 4 |
+| Rui Viana de Oliveira | 221.912.160-72 | 5 |
+| Renato Golin da Cunha | 152.755.660-34 | 6 |
+| Márcio Tilly Moutinho da Silva | 318.798.088-03 | 7 |
+| Luciano Santana Silva | 153.840.918-60 | 8 |
 
 Área de Eletrônica:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF/CNPJ  			Vinculado</p>  		</td>  		<td>  			<p>Classificação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Renato  			Borenstein</p>  		</td>  		<td>  			<p>352.620.280-04</p>  		</td>  		<td>  			<p>1</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ricardo  			Souza Hessel</p>  		</td>  		<td>  			<p>395.402.510-87</p>  		</td>  		<td>  			<p>2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Celso  			Antônio Zugno Filippini</p>  		</td>  		<td>  			<p>248.577.500-15</p>  		</td>  		<td>  			<p>3</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>José  			Ricardo Guedes Frei</p>  		</td>  		<td>  			<p>733.504.278-04</p>  		</td>  		<td>  			<p>4</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ronaldo  			Martins de Souza</p>  		</td>  		<td>  			<p>897.714.788-34</p>  		</td>  		<td>  			<p>5</p>  		</td>  	</tr>  </table>
+| NOME | CPF/CNPJ Vinculado | Classificação |
+| --- | --- | --- |
+| Renato Borenstein | 352.620.280-04 | 1 |
+| Ricardo Souza Hessel | 395.402.510-87 | 2 |
+| Celso Antônio Zugno Filippini | 248.577.500-15 | 3 |
+| José Ricardo Guedes Frei | 733.504.278-04 | 4 |
+| Ronaldo Martins de Souza | 897.714.788-34 | 5 |
 
 Área de Materias – Têxteis:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF/CNPJ  			Vinculado</p>  		</td>  		<td>  			<p>Classificação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Fábio  			Campos Fatalla</p>  		</td>  		<td>  			<p>069.947.618-60</p>  		</td>  		<td>  			<p>1</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ahmad  			Salah Ali</p>  		</td>  		<td>  			<p>338.970.548-17</p>  		</td>  		<td>  			<p>2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Eduardo  			Ferreira Navas</p>  		</td>  		<td>  			<p>318.085.868-08</p>  		</td>  		<td>  			<p>3</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Guilherme  			Venancio de Oliveira</p>  		</td>  		<td>  			<p>316.371.778-01</p>  		</td>  		<td>  			<p>4</p>  		</td>  	</tr>  </table>
+| NOME | CPF/CNPJ Vinculado | Classificação |
+| --- | --- | --- |
+| Fábio Campos Fatalla | 069.947.618-60 | 1 |
+| Ahmad Salah Ali | 338.970.548-17 | 2 |
+| Eduardo Ferreira Navas | 318.085.868-08 | 3 |
+| Guilherme Venancio de Oliveira | 316.371.778-01 | 4 |
 
 Área de Materias – Minerais
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF/CNPJ  			Vinculado</p>  		</td>  		<td>  			<p>Classificação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>José  			Moutinho Moreira da Silva</p>  		</td>  		<td>  			<p>802.237.028-20</p>  		</td>  		<td>  			<p>1</p>  		</td>  	</tr>  </table>
+| NOME | CPF/CNPJ Vinculado | Classificação |
+| --- | --- | --- |
+| José Moutinho Moreira da Silva | 802.237.028-20 | 1 |
 
 Área de Quantificação:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF/CNPJ  			Vinculado</p>  		</td>  		<td>  			<p>Classificação</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Talles  			Eduardo Ferreira</p>  		</td>  		<td>  			<p>326.980.078-93</p>  		</td>  		<td>  			<p>1</p>  		</td>  	</tr>  </table>
+| NOME | CPF/CNPJ Vinculado | Classificação |
+| --- | --- | --- |
+| Talles Eduardo Ferreira | 326.980.078-93 | 1 |
 
 **Art. 2º.** O credenciamento de que trata esta Portaria se dá em caráter precário, pelo prazo de dois anos a contar da publicação desta Portaria no Diário Oficial da União, podendo o prazo ser prorrogado por igual período.
 

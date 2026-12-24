@@ -35,14 +35,26 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Goiás</p><p>Processo nº 50000.031523/2023-71</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Goiás
+
+Processo nº 50000.031523/2023-71
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
 Relação dos Empreendimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa de Manutenção Rodoviária</p></td>      <td rowspan="1" colspan="1"><p>Proposta Aprovada da 1ª Alteração 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Investimento</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obras e Serviços de Infraestrutura no Sistema de Transportes</p></td>      <td rowspan="1" colspan="1"><p>38.711.367,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>38.711.367,60</p></td>     </tr>    </tbody>   </table>
+| Programa de Manutenção Rodoviária | Proposta Aprovada da 1ª Alteração 2024 |
+| --- | --- |
+| Investimento | Valor R$ |
+| Obras e Serviços de Infraestrutura no Sistema de Transportes | 38.711.367,60 |
+| Total do Programa | 38.711.367,60 |
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conservação da Malha Rodoviária Estadual (Regiões 1 a 20)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>19.355.683,80</p></td>      <td rowspan="1" colspan="1"><p>19.355.683,80</p></td>      <td rowspan="1" colspan="1"><p>38.711.367,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total da Unidade da Federação</p></td>      <td rowspan="1" colspan="1"><p>19.355.683,80</p></td>      <td rowspan="1" colspan="1"><p>19.355.683,80</p></td>      <td rowspan="1" colspan="1"><p>38.711.367,60</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Discriminação</td><td colspan="4">Trimestre</td><td>Total (R$)</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Conservação da Malha Rodoviária Estadual (Regiões 1 a 20)</td><td>-</td><td>-</td><td>19.355.683,80</td><td>19.355.683,80</td><td>38.711.367,60</td></tr>
+<tr><td colspan="3">Total da Unidade da Federação</td><td>19.355.683,80</td><td>19.355.683,80</td><td>38.711.367,60</td></tr>
+</table>

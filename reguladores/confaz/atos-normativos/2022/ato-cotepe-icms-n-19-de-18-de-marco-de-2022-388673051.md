@@ -25,11 +25,15 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 187ª Reunião Ord
 
 I - o item 1.10:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.10</p></td>      <td rowspan="1" colspan="1"><p>SubGT Controle do Varejo</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos detalhados e propor matérias relacionadas ao tratamento dado pelas unidades federadas no que concerne aos procedimentos e controles das operações nos postos revendedores de combustíveis.</p></td>     </tr>    </tbody>   </table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 1.10 | SubGT Controle do Varejo | Debater, promover estudos detalhados e propor matérias relacionadas ao tratamento dado pelas unidades federadas no que concerne aos procedimentos e controles das operações nos postos revendedores de combustíveis. |
 
 II - o item 9.2:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9.2</p></td>      <td rowspan="1" colspan="1"><p>SubGT Revisão do Convênio ICMS nº 1/99</p></td>      <td rowspan="1" colspan="1"><p>Avaliar e debater a atualização do anexo único do Convênio ICMS nº 1/99.</p></td>     </tr>    </tbody>   </table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 9.2 | SubGT Revisão do Convênio ICMS nº 1/99 | Avaliar e debater a atualização do anexo único do Convênio ICMS nº 1/99. |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

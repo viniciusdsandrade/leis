@@ -39,4 +39,25 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>Município/Estado</p></td><td><p>Valor anual (R$)</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>290070</p></td><td><p>Alagoinhas</p></td><td><p>5.355.369,60</p></td></tr><tr><td><p>290320</p></td><td><p>Barreiras</p></td><td><p>2.916.676,20</p></td></tr><tr><td><p>290460</p></td><td><p>Brumado</p></td><td><p>6.804.628,80</p></td></tr><tr><td><p>290570</p></td><td><p>Camaçari</p></td><td><p>6.543.471,84</p></td></tr><tr><td><p>291072</p></td><td><p>Eunápolis</p></td><td><p>6.406.423,56</p></td></tr><tr><td><p>291080</p></td><td><p>Feira de Santana</p></td><td><p>24.444.288,24</p></td></tr><tr><td><p>291170</p></td><td><p>Guanambi</p></td><td><p>7.188.503,88</p></td></tr><tr><td><p>291360</p></td><td><p>Ilhéus</p></td><td><p>7.099.920,84</p></td></tr><tr><td><p>291480</p></td><td><p>Itabuna</p></td><td><p>7.830.126,72</p></td></tr><tr><td><p>291750</p></td><td><p>Jacobina</p></td><td><p>3.981.194,88</p></td></tr><tr><td><p>291800</p></td><td><p>Jequié</p></td><td><p>8.630.099,16</p></td></tr><tr><td><p>291840</p></td><td><p>Juazeiro</p></td><td><p>9.898.519,20</p></td></tr><tr><td><p>292400</p></td><td><p>Paulo Afonso</p></td><td><p>8.182.600,68</p></td></tr><tr><td><p>292740</p></td><td><p>Salvador</p></td><td><p>37.213.656,12</p></td></tr><tr><td><p>292870</p></td><td><p>Santo Antônio de Jesus</p></td><td><p>6.279.434,52</p></td></tr><tr><td><p>293010</p></td><td><p>Senhor do Bonfim</p></td><td><p>6.486.119,40</p></td></tr><tr><td><p>293330</p></td><td><p>Vitória da Conquista</p></td><td><p>12.952.742,28</p></td></tr><tr><td><p>Total Gestão Municipal</p></td><td><p>168.213.775,92</p></td></tr><tr><td><p>290000</p></td><td><p>Gestão estadual</p></td><td><p>46.919.765,04</p></td></tr><tr><td><p>Total Geral</p></td><td><p>215.133.540,96</p></td></tr></table>
+| IBGE | Município/Estado | Valor anual (R$) |
+| --- | --- | --- |
+| 290070 | Alagoinhas | 5.355.369,60 |
+| 290320 | Barreiras | 2.916.676,20 |
+| 290460 | Brumado | 6.804.628,80 |
+| 290570 | Camaçari | 6.543.471,84 |
+| 291072 | Eunápolis | 6.406.423,56 |
+| 291080 | Feira de Santana | 24.444.288,24 |
+| 291170 | Guanambi | 7.188.503,88 |
+| 291360 | Ilhéus | 7.099.920,84 |
+| 291480 | Itabuna | 7.830.126,72 |
+| 291750 | Jacobina | 3.981.194,88 |
+| 291800 | Jequié | 8.630.099,16 |
+| 291840 | Juazeiro | 9.898.519,20 |
+| 292400 | Paulo Afonso | 8.182.600,68 |
+| 292740 | Salvador | 37.213.656,12 |
+| 292870 | Santo Antônio de Jesus | 6.279.434,52 |
+| 293010 | Senhor do Bonfim | 6.486.119,40 |
+| 293330 | Vitória da Conquista | 12.952.742,28 |
+| Total Gestão Municipal | 168.213.775,92 |  |
+| 290000 | Gestão estadual | 46.919.765,04 |
+| Total Geral | 215.133.540,96 |  |

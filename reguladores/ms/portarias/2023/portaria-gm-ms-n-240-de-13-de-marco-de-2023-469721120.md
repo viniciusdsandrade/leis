@@ -43,4 +43,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Nome do Município</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>510340</p></td>      <td rowspan="1" colspan="1"><p>CUIABA</p></td>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>1.270.023,12</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | Nome do Município | Gestão | Valor R$ |
+| --- | --- | --- | --- | --- |
+| MT | 510340 | CUIABA | M | 1.270.023,12 |

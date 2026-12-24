@@ -31,4 +31,6 @@ DIANA GUIMARÃES AZIN
 
 ANEXO (Autorização de Cursos)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC nº</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº de vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>201901956</p></td>      <td rowspan="1" colspan="1"><p>PEDAGOGIA (Licenciatura)</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>FACULDADE VALE DO SORRISO</p></td>      <td rowspan="1" colspan="1"><p>CENTRO DE ENSINO SUPERIOR LATINO-AMERICANO LTDA - EPP</p></td>      <td rowspan="1" colspan="1"><p>RUA DEPUTADO JOSÉ DE PAIVA GADELHA, 126, AREIAS, SOUSA/PB</p></td>     </tr>    </tbody>   </table>
+| Nº de Ordem | Registro e-MEC nº | Curso | Nº de vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 201901956 | PEDAGOGIA (Licenciatura) | 200 | FACULDADE VALE DO SORRISO | CENTRO DE ENSINO SUPERIOR LATINO-AMERICANO LTDA - EPP | RUA DEPUTADO JOSÉ DE PAIVA GADELHA, 126, AREIAS, SOUSA/PB |

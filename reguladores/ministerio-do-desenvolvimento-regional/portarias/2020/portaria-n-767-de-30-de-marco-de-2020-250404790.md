@@ -21,7 +21,28 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Barra</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>011</p></td><td><p>05/03/2020</p></td><td><p>59051.008240/2020-51</p></td></tr><tr><td><p>BA</p></td><td><p>Biritinga</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>011</p></td><td><p>09/03/2020</p></td><td><p>59051.008252/2020-86</p></td></tr><tr><td><p>BA</p></td><td><p>Vitória da Conquista</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>20.127</p></td><td><p>13/02/2020</p></td><td><p>59051.008090/2020-86</p></td></tr><tr><td><p>ES</p></td><td><p>Cariacica</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>049</p></td><td><p>05/03/2020</p></td><td><p>59051.008225/2020-11</p></td></tr><tr><td><p>ES</p></td><td><p>Viana</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>035</p></td><td><p>06/03/2020</p></td><td><p>59051.008231/2020-61</p></td></tr><tr><td><p>MG</p></td><td><p>Glaucilândia</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>27</p></td><td><p>10/12/2019</p></td><td><p>59051.008271/2020-11</p></td></tr><tr><td><p>MG</p></td><td><p>Monte Azul</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>0011</p></td><td><p>03/02/2020</p></td><td><p>59051.008270/2020-68</p></td></tr><tr><td><p>MG</p></td><td><p>Santo Antônio do Jacinto</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>033</p></td><td><p>26/12/2019</p></td><td><p>59051.008189/2020-88</p></td></tr><tr><td><p>MG</p></td><td><p>Santana do Jacaré</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>2517</p></td><td><p>06/03/2020</p></td><td><p>59051.008049/2020-18</p></td></tr><tr><td><p>RJ</p></td><td><p>Seropédica</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>1464</p></td><td><p>10/03/2020</p></td><td><p>59051.008110/2020-19</p></td></tr><tr><td><p>RS</p></td><td><p>Arroio Grande</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>061</p></td><td><p>04/03/2020</p></td><td><p>59051.008269/2020-33</p></td></tr><tr><td><p>RS</p></td><td><p>Dona Francisca</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>022</p></td><td><p>10/03/2020</p></td><td><p>59051.008273/2020-00</p></td></tr><tr><td><p>RS</p></td><td><p>Encruzilhada do Sul</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3.545</p></td><td><p>03/01/2020</p></td><td><p>59051.008187/2020-99</p></td></tr><tr><td><p>RS</p></td><td><p>Jaguari</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>018</p></td><td><p>02/03/2020</p></td><td><p>59051.008266/2020-08</p></td></tr><tr><td><p>RS</p></td><td><p>Mato Leitão</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>4.488</p></td><td><p>02/01/2020</p></td><td><p>59051.008196/2020-80</p></td></tr><tr><td><p>RS</p></td><td><p>Mormaço</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>009</p></td><td><p>05/03/2020</p></td><td><p>59051.008186/2020-44</p></td></tr><tr><td><p>RS</p></td><td><p>Nova Esperança do Sul</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>12</p></td><td><p>02/03/2020</p></td><td><p>59051.008264/2020-19</p></td></tr><tr><td><p>RS</p></td><td><p>Quinze de Novembro</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2.687</p></td><td><p>14/01/2020</p></td><td><p>59051.008236/2020-93</p></td></tr><tr><td><p>RS</p></td><td><p>Victor Graeff</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>017</p></td><td><p>02/03/2020</p></td><td><p>59051.008263/2020-66</p></td></tr><tr><td><p>RS</p></td><td><p>Vila Maria</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1916</p></td><td><p>20/01/2020</p></td><td><p>59051.008214/2020-23</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Barra | Chuvas Intensas - 1.3.2.1.4 | 011 | 05/03/2020 | 59051.008240/2020-51 |
+| BA | Biritinga | Chuvas Intensas - 1.3.2.1.4 | 011 | 09/03/2020 | 59051.008252/2020-86 |
+| BA | Vitória da Conquista | Estiagem - 1.4.1.1.0 | 20.127 | 13/02/2020 | 59051.008090/2020-86 |
+| ES | Cariacica | Chuvas Intensas - 1.3.2.1.4 | 049 | 05/03/2020 | 59051.008225/2020-11 |
+| ES | Viana | Chuvas Intensas - 1.3.2.1.4 | 035 | 06/03/2020 | 59051.008231/2020-61 |
+| MG | Glaucilândia | Estiagem - 1.4.1.1.0 | 27 | 10/12/2019 | 59051.008271/2020-11 |
+| MG | Monte Azul | Estiagem - 1.4.1.1.0 | 0011 | 03/02/2020 | 59051.008270/2020-68 |
+| MG | Santo Antônio do Jacinto | Seca - 1.4.1.2.0 | 033 | 26/12/2019 | 59051.008189/2020-88 |
+| MG | Santana do Jacaré | Inundações - 1.2.1.0.0 | 2517 | 06/03/2020 | 59051.008049/2020-18 |
+| RJ | Seropédica | Chuvas Intensas - 1.3.2.1.4 | 1464 | 10/03/2020 | 59051.008110/2020-19 |
+| RS | Arroio Grande | Estiagem - 1.4.1.1.0 | 061 | 04/03/2020 | 59051.008269/2020-33 |
+| RS | Dona Francisca | Estiagem - 1.4.1.1.0 | 022 | 10/03/2020 | 59051.008273/2020-00 |
+| RS | Encruzilhada do Sul | Estiagem - 1.4.1.1.0 | 3.545 | 03/01/2020 | 59051.008187/2020-99 |
+| RS | Jaguari | Estiagem - 1.4.1.1.0 | 018 | 02/03/2020 | 59051.008266/2020-08 |
+| RS | Mato Leitão | Estiagem - 1.4.1.1.0 | 4.488 | 02/01/2020 | 59051.008196/2020-80 |
+| RS | Mormaço | Estiagem - 1.4.1.1.0 | 009 | 05/03/2020 | 59051.008186/2020-44 |
+| RS | Nova Esperança do Sul | Estiagem - 1.4.1.1.0 | 12 | 02/03/2020 | 59051.008264/2020-19 |
+| RS | Quinze de Novembro | Estiagem - 1.4.1.1.0 | 2.687 | 14/01/2020 | 59051.008236/2020-93 |
+| RS | Victor Graeff | Estiagem - 1.4.1.1.0 | 017 | 02/03/2020 | 59051.008263/2020-66 |
+| RS | Vila Maria | Estiagem - 1.4.1.1.0 | 1916 | 20/01/2020 | 59051.008214/2020-23 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

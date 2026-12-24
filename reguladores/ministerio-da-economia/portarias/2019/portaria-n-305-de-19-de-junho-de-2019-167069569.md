@@ -31,18 +31,231 @@ PAULO GUEDES
 
 ## ANEXO I
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25- Energia</p></td><td><p>2.159.829.932</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>2.159.829.932</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>2.159.829.932</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>2.159.829.932</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25- Energia</p></td><td><p>2.159.829.932</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>2.159.829.932</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>2.159.829.932</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2053- Petróleo e Gás</p></td><td><p>2.159.829.932</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>2.159.829.932</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR ÓRGÃO</p></td></tr><tr><td><p>32000- Ministério de Minas e Energia</p></td><td><p>2.159.829.932</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>2.159.829.932</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495- Recursos do Orçamento de Investimento</p></td><td><p>2.159.829.932</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>2.159.829.932</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>434.347.732</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>434.347.732</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>434.347.732</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>434.347.732</p></td></tr></table>
+| ANEXO I | Crédito Suplementar |
+| --- | --- |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 25- Energia | 2.159.829.932 |
+| TOTAL GERAL | 2.159.829.932 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 753- Combustíveis Minerais | 2.159.829.932 |
+| TOTAL GERAL | 2.159.829.932 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 25- Energia | 2.159.829.932 |
+| 753- Combustíveis Minerais | 2.159.829.932 |
+| TOTAL GERAL | 2.159.829.932 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 2053- Petróleo e Gás | 2.159.829.932 |
+| TOTAL GERAL | 2.159.829.932 |
+| QUADRO SÍNTESE POR ÓRGÃO |  |
+| 32000- Ministério de Minas e Energia | 2.159.829.932 |
+| TOTAL GERAL | 2.159.829.932 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495- Recursos do Orçamento de Investimento | 2.159.829.932 |
+| TOTAL GERAL | 2.159.829.932 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 434.347.732 |
+| 6.1.0.0.00.00 - Recursos Próprios | 434.347.732 |
+| 6.1.1.0.00.00 - Geração Própria | 434.347.732 |
+| TOTAL GERAL | 434.347.732 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>434.347.732</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 434.347.732 |
+| --- | --- |
 
-<table><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>2.159.829.932</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>2.159.829.932</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753 - Combustíveis Minerais</p></td><td><p>2.159.829.932</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>2.159.829.932</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>2.159.829.932</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>2.159.829.932</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>2.159.829.932</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2053 - Petróleo e Gás</p></td><td><p>2.159.829.932</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>2.159.829.932</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>32282 - Petrobras Netherlands B.V. - PNBV</p></td><td><p>434.347.732</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>2.159.829.932</p></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>2.159.829.932</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>2.159.829.932</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>434.347.732</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>434.347.732</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>434.347.732</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>434.347.732</p></td></tr></table>
+| TOTAL DE RECEITAS DE CAPITAL | 0 |
+| --- | --- |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |
+| ANEXO I | Crédito Suplementar |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR FUNÇÃO |  |
+| 25 - Energia | 2.159.829.932 |
+| TOTAL GERAL | 2.159.829.932 |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |
+| 753 - Combustíveis Minerais | 2.159.829.932 |
+| TOTAL GERAL | 2.159.829.932 |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |
+| 25 - Energia | 2.159.829.932 |
+| 753- Combustíveis Minerais | 2.159.829.932 |
+| TOTAL GERAL | 2.159.829.932 |
+| QUADRO SÍNTESE POR PROGRAMA |  |
+| 2053 - Petróleo e Gás | 2.159.829.932 |
+| TOTAL GERAL | 2.159.829.932 |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |
+| 32230 - Petróleo Brasileiro S.A. - PETROBRAS | 1.725.482.200 |
+| 32282 - Petrobras Netherlands B.V. - PNBV | 434.347.732 |
+| TOTAL GERAL | 2.159.829.932 |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |
+| 495 - Recursos do Orçamento de Investimento | 2.159.829.932 |
+| TOTAL GERAL | 2.159.829.932 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 434.347.732 |
+| 6.1.0.0.00.00 - Recursos Próprios | 434.347.732 |
+| 6.1.1.0.00.00 - Geração Própria | 434.347.732 |
+| TOTAL GERAL | 434.347.732 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>434.347.732</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753 - Combustíveis Minerais</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2053 - Petróleo e Gás</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2053</p></td><td><p>Petróleo e Gás</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 753</p></td><td><p>2053 20OU</p></td><td><p>Desenvolvimento da Produção de Petróleo e Gás Natural nas Bacias de Campos e do Espírito Santo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>286.773.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 20OU 0030</p></td><td><p>Desenvolvimento da Produção de Petróleo e Gás Natural nas Bacias de Campos e do Espírito Santo - Na Região Sudeste</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>286.773.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>5</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>286.773.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 2751</p></td><td><p>Manutenção e Recuperação dos Sistemas de Produção de Óleo e Gás Natural na Região Norte</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>16.150.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 2751 0010</p></td><td><p>Manutenção e Recuperação dos Sistemas de Produção de Óleo e Gás Natural na Região Norte - Na Região Norte</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>16.150.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>16.150.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 2D01</p></td><td><p>Desenvolvimento dos Sistemas de Produção de Óleo e Gás das Bacias da Região Nordeste</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>111.393.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 2D01 0020</p></td><td><p>Desenvolvimento dos Sistemas de Produção de Óleo e Gás das Bacias da Região Nordeste - Na Região Nordeste</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>111.393.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>111.393.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 4109</p></td><td><p>Manutenção da Infraestrutura de Exploração e Produção de Óleo e Gás Natural</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>960.106.200</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 4109 0001</p></td><td><p>Manutenção da Infraestrutura de Exploração e Produção de Óleo e Gás Natural - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>960.106.200</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>960.106.200</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 4237</p></td><td><p>Manutenção dos Sistemas de Segurança, de Proteção Ambiental e de Saúde Ocupacional nas Atividades de Exploração e Produção de Petróleo e Gás Natural</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>351.060.000</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 4237 0001</p></td><td><p>Manutenção dos Sistemas de Segurança, de Proteção Ambiental e de Saúde Ocupacional nas Atividades de Exploração e Produção de Petróleo e Gás Natural - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>351.060.000</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>351.060.000</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>UNIDADE: 32282 - Petrobras Netherlands B.V. - PNBV</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>434.347.732</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>434.347.732</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753 - Combustíveis Minerais</p></td><td><p>434.347.732</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>434.347.732</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>434.347.732</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>434.347.732</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>434.347.732</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2053 - Petróleo e Gás</p></td><td><p>434.347.732</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>434.347.732</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>434.347.732</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>434.347.732</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>434.347.732</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>434.347.732</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>434.347.732</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>434.347.732</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 434.347.732 |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753 - Combustíveis Minerais | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2053 - Petróleo e Gás | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2053 | Petróleo e Gás | 1.725.482.200 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 25 753 | 2053 20OU | Desenvolvimento da Produção de Petróleo e Gás Natural nas Bacias de Campos e do Espírito Santo |  |  |  |  |  |  | 286.773.000 |
+| 25 753 | 2053 20OU 0030 | Desenvolvimento da Produção de Petróleo e Gás Natural nas Bacias de Campos e do Espírito Santo - Na Região Sudeste |  |  |  |  |  |  | 286.773.000 |
+|  |  |  | I | 4-INV | 5 | 90 | 0 | 495 | 286.773.000 |
+| 25 753 | 2053 2751 | Manutenção e Recuperação dos Sistemas de Produção de Óleo e Gás Natural na Região Norte |  |  |  |  |  |  | 16.150.000 |
+| 25 753 | 2053 2751 0010 | Manutenção e Recuperação dos Sistemas de Produção de Óleo e Gás Natural na Região Norte - Na Região Norte |  |  |  |  |  |  | 16.150.000 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 16.150.000 |
+| 25 753 | 2053 2D01 | Desenvolvimento dos Sistemas de Produção de Óleo e Gás das Bacias da Região Nordeste |  |  |  |  |  |  | 111.393.000 |
+| 25 753 | 2053 2D01 0020 | Desenvolvimento dos Sistemas de Produção de Óleo e Gás das Bacias da Região Nordeste - Na Região Nordeste |  |  |  |  |  |  | 111.393.000 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 111.393.000 |
+| 25 753 | 2053 4109 | Manutenção da Infraestrutura de Exploração e Produção de Óleo e Gás Natural |  |  |  |  |  |  | 960.106.200 |
+| 25 753 | 2053 4109 0001 | Manutenção da Infraestrutura de Exploração e Produção de Óleo e Gás Natural - Nacional |  |  |  |  |  |  | 960.106.200 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 960.106.200 |
+| 25 753 | 2053 4237 | Manutenção dos Sistemas de Segurança, de Proteção Ambiental e de Saúde Ocupacional nas Atividades de Exploração e Produção de Petróleo e Gás Natural |  |  |  |  |  |  | 351.060.000 |
+| 25 753 | 2053 4237 0001 | Manutenção dos Sistemas de Segurança, de Proteção Ambiental e de Saúde Ocupacional nas Atividades de Exploração e Produção de Petróleo e Gás Natural - Nacional |  |  |  |  |  |  | 351.060.000 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 351.060.000 |
+| TOTAL - INVESTIMENTOS | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32282 - Petrobras Netherlands B.V. - PNBV |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 434.347.732 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 434.347.732 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753 - Combustíveis Minerais | 434.347.732 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 434.347.732 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 434.347.732 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 434.347.732 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 434.347.732 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2053 - Petróleo e Gás | 434.347.732 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 434.347.732 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 434.347.732 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 434.347.732 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR RECEITA |  |  |  |  |  |  |  |  |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 434.347.732 |  |  |  |  |  |  |  |  |
+| 6.1.0.0.00.00 - Recursos Próprios | 434.347.732 |  |  |  |  |  |  |  |  |
+| 6.1.1.0.00.00 - Geração Própria | 434.347.732 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 434.347.732 |  |  |  |  |  |  |  |  |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>434.347.732</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 434.347.732 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |
 
-<table><tr></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32282 - Petrobras Netherlands B.V. - PNBV</p></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2053</p></td><td><p>Petróleo e Gás</p></td><td><p>434.347.732</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 753</p></td><td><p>2053 146Q</p></td><td><p>Construção de Unidades Estacionárias de Produção V (Período 2012-2032)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>434.347.732</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 146Q 0001</p></td><td><p>Construção de Unidades Estacionárias de Produção V (Período 2012-2032) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>434.347.732</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>5</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>434.347.732</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>434.347.732</p></td></tr></table>
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 32282 - Petrobras Netherlands B.V. - PNBV |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2053 | Petróleo e Gás | 434.347.732 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 25 753 | 2053 146Q | Construção de Unidades Estacionárias de Produção V (Período 2012-2032) |  |  |  |  |  |  | 434.347.732 |
+| 25 753 | 2053 146Q 0001 | Construção de Unidades Estacionárias de Produção V (Período 2012-2032) - Nacional |  |  |  |  |  |  | 434.347.732 |
+|  |  |  | I | 4-INV | 5 | 90 | 0 | 495 | 434.347.732 |
+| TOTAL - INVESTIMENTOS | 434.347.732 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25- Energia</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25- Energia</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2053- Petróleo e Gás</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR ÓRGÃO</p></td></tr><tr><td><p>32000- Ministério de Minas e Energia</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495- Recursos do Orçamento de Investimento</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753 - Combustíveis Minerais</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2053 - Petróleo e Gás</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS</p></td></tr><tr><td><p>32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td><td></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td><td></td></tr><tr><td><p>UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR SUBFUNÇÃO</p></td></tr><tr><td><p>753 - Combustíveis Minerais</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO</p></td></tr><tr><td><p>25 - Energia</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>753- Combustíveis Minerais</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>QUADRO SÍNTESE POR PROGRAMA</p></td></tr><tr><td><p>2053 - Petróleo e Gás</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS</p></td></tr><tr><td><p>495 - Recursos do Orçamento de Investimento</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td></tr><tr><td><p>UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS</p></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2053</p></td><td><p>Petróleo e Gás</p></td><td><p>1.725.482.200</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25 753</p></td><td><p>2053 20OQ</p></td><td><p>Manutenção da Produção de Petróleo e Gás Natural nas Bacias de Campos e do Espírito Santo</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.725.482.200</p></td></tr><tr><td><p>25 753</p></td><td><p>2053 20OQ 0030</p></td><td><p>Manutenção da Produção de Petróleo e Gás Natural nas Bacias de Campos e do Espírito Santo - Na Região Sudeste</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.725.482.200</p></td></tr><tr><td></td><td></td><td></td><td><p>I</p></td><td><p>4-INV</p></td><td><p>4</p></td><td><p>90</p></td><td><p>0</p></td><td><p>495</p></td><td><p>1.725.482.200</p></td></tr><tr><td><p>TOTAL - INVESTIMENTOS</p></td><td><p>1.725.482.200</p></td></tr></table>
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25- Energia | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25- Energia | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2053- Petróleo e Gás | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR ÓRGÃO |  |  |  |  |  |  |  |  |  |
+| 32000- Ministério de Minas e Energia | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495- Recursos do Orçamento de Investimento | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753 - Combustíveis Minerais | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2053 - Petróleo e Gás | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR UNIDADES ORÇAMENTÁRIAS |  |  |  |  |  |  |  |  |  |
+| 32230 - Petróleo Brasileiro S.A. - PETROBRAS | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 753 - Combustíveis Minerais | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FUNÇÃO/SUBFUNÇÃO |  |  |  |  |  |  |  |  |  |
+| 25 - Energia | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| 753- Combustíveis Minerais | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR PROGRAMA |  |  |  |  |  |  |  |  |  |
+| 2053 - Petróleo e Gás | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| QUADRO SÍNTESE POR FONTE E GRUPOS DE DESPESAS |  |  |  |  |  |  |  |  |  |
+| 495 - Recursos do Orçamento de Investimento | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| TOTAL GERAL | 1.725.482.200 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 32000 - Ministério de Minas e Energia |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 32230 - Petróleo Brasileiro S.A. - PETROBRAS |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2053 | Petróleo e Gás | 1.725.482.200 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 25 753 | 2053 20OQ | Manutenção da Produção de Petróleo e Gás Natural nas Bacias de Campos e do Espírito Santo |  |  |  |  |  |  | 1.725.482.200 |
+| 25 753 | 2053 20OQ 0030 | Manutenção da Produção de Petróleo e Gás Natural nas Bacias de Campos e do Espírito Santo - Na Região Sudeste |  |  |  |  |  |  | 1.725.482.200 |
+|  |  |  | I | 4-INV | 4 | 90 | 0 | 495 | 1.725.482.200 |
+| TOTAL - INVESTIMENTOS | 1.725.482.200 |  |  |  |  |  |  |  |  |

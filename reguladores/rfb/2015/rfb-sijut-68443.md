@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68443/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68443/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68443"
-sha256_texto: "af28a39cfeff84d62af158547d7caa25affe1d7ad929002f199a7e06bf0c6bb4"
+sha256_texto: "11fa79b4d20e0af4e48273db8838fbb34c5b6c62a3e67e904a73f57993eefe2c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 32, de 9 de outubro de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE MANAUS/A
 
 I - Com fundamento no § 1º do artigo 810 do decreto 6759/2009 (Regulamento Aduaneiro) fica inscrito no Registro de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, o peticionário abaixo identificado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF  			(REGISTRO)</p>  		</td>  		<td>  			<p>N.º  			DO PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LUIZ  			MORAES GUIMARÃES</p>  		</td>  		<td>  			<p>006.906.942-53</p>  		</td>  		<td>  			<p>12266.722108/2013-48</p>  		</td>  	</tr>  </table>
+| NOME | CPF (REGISTRO) | N.º DO PROCESSO |
+| --- | --- | --- |
+| LUIZ MORAES GUIMARÃES | 006.906.942-53 | 12266.722108/2013-48 |
 
 II - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

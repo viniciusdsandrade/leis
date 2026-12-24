@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70169/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70169/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70169"
-sha256_texto: "c9e4e7cf69fa389fb9ec53a6333e13b960caefa4a99b9fc8c62a680a44370fb5"
+sha256_texto: "9f53ab6674b37e51d80ab598b28e7c181f3a71539c569573544ff13b51c30257"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 209, de 7 de dezembro de 2015
@@ -27,7 +27,9 @@ O CHEFE-SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Características  				do Produto</p>  			</td>  			<td>  				<p>Total  				de Unidades</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>WHISKY  				CUTTY SARK</p>  			</td>  			<td>  				<p>900  				cx(s) com 12 garrafas de 1.000 ml</p>  			</td>  			<td>  				<p>10.800</p>  			</td>  		</tr>  	</table>
+| Marca Comercial | Características do Produto | Total de Unidades |
+| --- | --- | --- |
+| WHISKY CUTTY SARK | 900 cx(s) com 12 garrafas de 1.000 ml | 10.800 |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

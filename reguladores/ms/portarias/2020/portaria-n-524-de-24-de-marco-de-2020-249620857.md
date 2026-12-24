@@ -31,7 +31,9 @@ Considerando a manifestação da Secretaria Estadual de Saúde do Ceará atravé
 
 " Art. 2º .........
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>DESCRIÇÃO</p></td><td><p>SIPAR</p></td><td><p>GESTÃO</p></td><td><p>CÓD</p></td><td><p>PROPOSTA</p></td></tr><tr><td><p>CE</p></td><td><p>JIJOCA DE JERICOACOARA</p></td><td><p>230725</p></td><td><p>7830389</p></td><td><p>UPA 24H, PORTE I, NOVA, OPÇÃO III</p></td><td><p>25000.024328/2016-18</p></td><td><p>MUNICIPAL</p></td><td><p>82.41 - UPA 24H NOVA - HABILITADA OPÇÃO III</p></td><td><p>9573</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | DESCRIÇÃO | SIPAR | GESTÃO | CÓD | PROPOSTA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | JIJOCA DE JERICOACOARA | 230725 | 7830389 | UPA 24H, PORTE I, NOVA, OPÇÃO III | 25000.024328/2016-18 | MUNICIPAL | 82.41 - UPA 24H NOVA - HABILITADA OPÇÃO III | 9573 |
 
 **Art. 3º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência, regular e automática, do montante estabelecido no art. 2º desta Portaria, em parcelas mensais, para o Fundo Municipal de Saúde de Jijoca de Jericoacoara (CE)." (NR)
 

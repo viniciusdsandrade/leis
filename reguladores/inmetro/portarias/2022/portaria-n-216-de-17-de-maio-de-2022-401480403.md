@@ -25,11 +25,18 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 Quadro 1. Doutorado em Biotecnologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aluno(a) Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Turma</p></td>      <td rowspan="1" colspan="1"><p>Período de Renovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alessandra Sbano da Silva</p></td>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Maio a Novembro/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paula Cristina Dias da Silva</p></td>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Maio a Novembro/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tamara Silva</p></td>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Maio a Junho/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Karen Cristine Costa Machado</p></td>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Maio/2022 a Março/2023</p></td>     </tr>    </tbody>   </table>
+| Aluno(a) Bolsista | Turma | Período de Renovação |
+| --- | --- | --- |
+| Alessandra Sbano da Silva | 2018 | Maio a Novembro/2022 |
+| Paula Cristina Dias da Silva | 2018 | Maio a Novembro/2022 |
+| Tamara Silva | 2018 | Maio a Junho/2022 |
+| Karen Cristine Costa Machado | 2019 | Maio/2022 a Março/2023 |
 
 Quadro 2. Doutorado em Metrologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aluno(a) Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Turma</p></td>      <td rowspan="1" colspan="1"><p>Período de Renovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olívia Woyames Pinto</p></td>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Maio a Julho/2022</p></td>     </tr>    </tbody>   </table>
+| Aluno(a) Bolsista | Turma | Período de Renovação |
+| --- | --- | --- |
+| Olívia Woyames Pinto | 2019 | Maio a Julho/2022 |
 
 **Art. 2º** A vigência da bolsa terá duração de acordo com o prazo final regulamentar dos cursos, bem como estará condicionada à disponibilidade orçamentária e financeira do Inmetro.
 

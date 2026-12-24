@@ -29,7 +29,9 @@ Considerando a solicitação da Secretaria de Fazenda do Estado do Espírito San
 
 ESPÍRITO SANTO
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td></tr><tr><td><p>27</p></td><td><p>eisa empresa interagrícola S/A</p></td><td><p>62.356.878/0047-02</p></td></tr></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 27 | eisa empresa interagrícola S/A | 62.356.878/0047-02 |
 
 ".
 

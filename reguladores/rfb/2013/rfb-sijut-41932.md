@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41932/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41932/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41932"
-sha256_texto: "fb2ea274abedc41bf6e4b676fe27ec646f0e6a2507e55b9d1f9f7afaf0d4f127"
+sha256_texto: "00febf7988ade37a56c123082bed6d50031efb260c9b6b7d1741a7a9beeda3fb"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/PFO nº 12, de 13 de maio de 2013
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM PASSO FUNDO/RS, tendo em vista a com
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000 - pagamento irregular de parcelas, insuficientes ao pagamento dos juros-TJLP, configurando inadimplência nos termos do art. 5º, inciso II, da Lei nº 9.964/2000 - regulamentado no art. 15, inciso II, do Dec. nº 3.431/2000 -, conforme decisão do Tribunal Regional Federal da 4ª Região nos autos da Apelação/Reexame Necessário nº 5000530-12.2011.404.7104/RS, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir do mês subsequente à publicação desta Portaria, conforme Proposta/Despacho da Procuradoria Seccional da Fazenda Nacional em Passo Fundo/RS exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>92.018.753/0001-42 </p>    </td>    <td>    <p>CERAMICA PASSO FUNDO LTDA -    EPP </p>    </td>    <td>    <p>19802.000.066/2010-72 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 92.018.753/0001-42 | CERAMICA PASSO FUNDO LTDA - EPP | 19802.000.066/2010-72 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

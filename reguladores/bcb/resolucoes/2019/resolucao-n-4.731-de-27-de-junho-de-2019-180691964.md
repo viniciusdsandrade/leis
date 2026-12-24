@@ -33,8 +33,76 @@ Presidente
 
 Anexo I - Tabelas de preços de garantia para produtos amparados pelo PGPAF:
 
-<table><tr><td><p>Tabela 1 - Preços de garantia vigentes sobre as operações de custeio e de investimento com vencimento de 10/1/2019 até 9/1/2020.</p></td></tr><tr><td><p>Produtos</p></td><td><p>Regiões e Estados</p></td><td><p>Unidade</p></td><td><p>Preço Garantidor (R$/un)</p></td></tr><tr><td><p>Abacaxi</p></td><td><p>Brasil</p></td><td><p>t</p></td><td><p>584,86</p></td></tr><tr><td><p>Algodão em caroço</p></td><td><p>Sul, Sudeste, Centro-Oeste e BA</p></td><td><p>15 kg</p></td><td><p>25,77</p></td></tr><tr><td><p>Amendoim</p></td><td><p>Sul, Sudeste, Centro-Oeste e Nordeste</p></td><td><p>25kg</p></td><td><p>24,38</p></td></tr><tr><td><p>Arroz em casca natural</p></td><td><p>Sul (exceto PR)</p></td><td><p>50 kg</p></td><td><p>36,44</p></td></tr><tr><td></td><td><p>Sudeste, Centro-Oeste, Nordeste, Norte e PR</p></td><td><p>60 kg</p></td><td><p>43,21</p></td></tr><tr><td><p>Banana</p></td><td><p>Brasil (exceto SC e MT)</p></td><td><p>20 kg</p></td><td><p>11,34</p></td></tr><tr><td></td><td><p>SC e MT</p></td><td></td><td><p>6,72</p></td></tr><tr><td><p>Batata</p></td><td><p>Sul, Sudeste, Nordeste e Centro-Oeste</p></td><td><p>50 kg</p></td><td><p>39,04</p></td></tr><tr><td><p>Batata-doce</p></td><td><p>Brasil</p></td><td><p>22 kg</p></td><td><p>7,80</p></td></tr><tr><td><p>Borracha Natural Cultivada</p></td><td><p>Brasil</p></td><td><p>kg</p></td><td><p>2,16</p></td></tr><tr><td><p>Cana-de-açúcar</p></td><td><p>Nordeste e Sudeste</p></td><td><p>t</p></td><td><p>70,01</p></td></tr><tr><td><p>Carne de Caprino/Ovino</p></td><td><p>Nordeste</p></td><td><p>kg</p></td><td><p>11,52</p></td></tr><tr><td><p>Cará/Inhame</p></td><td><p>Brasil</p></td><td><p>kg</p></td><td><p>1,19</p></td></tr><tr><td><p>Cebola</p></td><td><p>Brasil</p></td><td><p>kg</p></td><td><p>0,74</p></td></tr><tr><td><p>Feijão</p></td><td><p>Brasil</p></td><td><p>60 kg</p></td><td><p>85,50</p></td></tr><tr><td><p>Feijão Caupi</p></td><td><p>Nordeste, Norte e MT</p></td><td><p>60 kg</p></td><td><p>147,97</p></td></tr><tr><td><p>Juta/Malva embonecada</p></td><td><p>Brasil</p></td><td><p>kg</p></td><td><p>2,57</p></td></tr><tr><td><p>Laranja</p></td><td><p>Brasil</p></td><td><p>40,8 kg</p></td><td><p>13,20</p></td></tr><tr><td><p>Maçã</p></td><td><p>Sul</p></td><td><p>18 kg</p></td><td><p>10,17</p></td></tr><tr><td><p>Manga</p></td><td><p>Centro-Oeste, Nordeste, Norte, Sudeste e PR</p></td><td><p>kg</p></td><td><p>1,12</p></td></tr><tr><td><p>Maracujá</p></td><td><p>Brasil</p></td><td><p>kg</p></td><td><p>1,46</p></td></tr><tr><td><p>Milho</p></td><td><p>Sul, Sudeste e Centro-Oeste (exceto MT)</p></td><td><p>60 kg</p></td><td><p>21,62</p></td></tr><tr><td></td><td><p>MT e RO</p></td><td></td><td><p>17,93</p></td></tr><tr><td><p>Pimenta do Reino</p></td><td><p>Brasil</p></td><td><p>kg</p></td><td><p>3,58</p></td></tr><tr><td><p>Raiz de Mandioca</p></td><td><p>Centro-Oeste, Sudeste e Sul</p></td><td><p>t</p></td><td><p>210,71</p></td></tr><tr><td></td><td><p>Norte e Nordeste</p></td><td></td><td><p>231,89</p></td></tr><tr><td><p>Soja</p></td><td><p>Brasil</p></td><td><p>60 kg</p></td><td><p>37,71</p></td></tr><tr><td><p>Sorgo</p></td><td><p>Sul, Sudeste e Centro-Oeste (exceto MT)</p></td><td><p>60 kg</p></td><td><p>16,62</p></td></tr><tr><td></td><td><p>MT e RO</p></td><td></td><td><p>14,07</p></td></tr><tr><td><p>Tangerina</p></td><td><p>Brasil</p></td><td><p>24 kg</p></td><td><p>11,44</p></td></tr><tr><td><p>Tomate</p></td><td><p>Brasil</p></td><td><p>kg</p></td><td><p>0,96</p></td></tr><tr><td><p>Uva</p></td><td><p>Sul, Sudeste e Nordeste</p></td><td><p>kg</p></td><td><p>1,03</p></td></tr></table>
+| Tabela 1 - Preços de garantia vigentes sobre as operações de custeio e de investimento com vencimento de 10/1/2019 até 9/1/2020. |  |  |  |
+| --- | --- | --- | --- |
+| Produtos | Regiões e Estados | Unidade | Preço Garantidor (R$/un) |
+| Abacaxi | Brasil | t | 584,86 |
+| Algodão em caroço | Sul, Sudeste, Centro-Oeste e BA | 15 kg | 25,77 |
+| Amendoim | Sul, Sudeste, Centro-Oeste e Nordeste | 25kg | 24,38 |
+| Arroz em casca natural | Sul (exceto PR) | 50 kg | 36,44 |
+|  | Sudeste, Centro-Oeste, Nordeste, Norte e PR | 60 kg | 43,21 |
+| Banana | Brasil (exceto SC e MT) | 20 kg | 11,34 |
+|  | SC e MT |  | 6,72 |
+| Batata | Sul, Sudeste, Nordeste e Centro-Oeste | 50 kg | 39,04 |
+| Batata-doce | Brasil | 22 kg | 7,80 |
+| Borracha Natural Cultivada | Brasil | kg | 2,16 |
+| Cana-de-açúcar | Nordeste e Sudeste | t | 70,01 |
+| Carne de Caprino/Ovino | Nordeste | kg | 11,52 |
+| Cará/Inhame | Brasil | kg | 1,19 |
+| Cebola | Brasil | kg | 0,74 |
+| Feijão | Brasil | 60 kg | 85,50 |
+| Feijão Caupi | Nordeste, Norte e MT | 60 kg | 147,97 |
+| Juta/Malva embonecada | Brasil | kg | 2,57 |
+| Laranja | Brasil | 40,8 kg | 13,20 |
+| Maçã | Sul | 18 kg | 10,17 |
+| Manga | Centro-Oeste, Nordeste, Norte, Sudeste e PR | kg | 1,12 |
+| Maracujá | Brasil | kg | 1,46 |
+| Milho | Sul, Sudeste e Centro-Oeste (exceto MT) | 60 kg | 21,62 |
+|  | MT e RO |  | 17,93 |
+| Pimenta do Reino | Brasil | kg | 3,58 |
+| Raiz de Mandioca | Centro-Oeste, Sudeste e Sul | t | 210,71 |
+|  | Norte e Nordeste |  | 231,89 |
+| Soja | Brasil | 60 kg | 37,71 |
+| Sorgo | Sul, Sudeste e Centro-Oeste (exceto MT) | 60 kg | 16,62 |
+|  | MT e RO |  | 14,07 |
+| Tangerina | Brasil | 24 kg | 11,44 |
+| Tomate | Brasil | kg | 0,96 |
+| Uva | Sul, Sudeste e Nordeste | kg | 1,03 |
 
-<table><tr><td><p>Tabela 2 - Preços de garantia vigentes sobre as operações de custeio e investimento com vencimento de 10/7/2019 a 9/7/2020</p></td></tr><tr><td><p>Produtos</p></td><td><p>Regiões e Estados</p></td><td><p>Unidade</p></td><td><p>Preço Garantidor</p></td></tr><tr><td></td><td></td><td></td><td><p>(R$/un)</p></td></tr><tr><td><p>Algodão em pluma</p></td><td><p>Nordeste (exceto BA-Sul) e Norte</p></td><td><p>15 kg</p></td><td><p>72,00</p></td></tr><tr><td><p>Alho</p></td><td><p>Sul</p></td><td><p>kg</p></td><td><p>5,52</p></td></tr><tr><td></td><td><p>Centro-Oeste, Nordeste e Sudeste</p></td><td></td><td><p>4,32</p></td></tr><tr><td><p>Cacau cultivado (amêndoa)</p></td><td><p>Centro-Oeste e Norte</p></td><td><p>kg</p></td><td><p>5,11</p></td></tr><tr><td></td><td><p>Nordeste e ES</p></td><td></td><td><p>8,37</p></td></tr><tr><td><p>Castanha de cajú</p></td><td><p>Nordeste e Norte</p></td><td><p>kg</p></td><td><p>3,38</p></td></tr><tr><td><p>Café Arábica</p></td><td><p>Brasil</p></td><td><p>60 kg</p></td><td><p>362,53</p></td></tr><tr><td><p>Café Robusta</p></td><td><p>BA,ES e RO</p></td><td><p>60 kg</p></td><td><p>210,13</p></td></tr><tr><td><p>Erva-Mate</p></td><td><p>Sul</p></td><td><p>kg</p></td><td><p>8,62</p></td></tr><tr><td><p>Girassol</p></td><td><p>Centro-Oeste, Sudeste, Sul</p></td><td><p>60 kg</p></td><td><p>48,19</p></td></tr><tr><td><p>Leite</p></td><td><p>Sudeste e Sul</p></td><td><p>litro</p></td><td><p>1,03</p></td></tr><tr><td></td><td><p>Centro-Oeste (exceto MT)</p></td><td></td><td><p>1,14</p></td></tr><tr><td></td><td><p>Norte e MT</p></td><td></td><td><p>0,92</p></td></tr><tr><td></td><td><p>Nordeste</p></td><td></td><td><p>1,05</p></td></tr><tr><td><p>Mamona (baga)</p></td><td><p>Brasil</p></td><td><p>60 kg</p></td><td><p>107,47</p></td></tr><tr><td><p>Mel de abelha</p></td><td><p>Brasil</p></td><td><p>kg</p></td><td><p>7,31</p></td></tr><tr><td><p>Milho</p></td><td><p>Nordeste (exceto BA, MA e PI) e Norte (exceto RO e TO)</p></td><td><p>60 kg</p></td><td><p>24,27</p></td></tr><tr><td><p>Sisal (fibra bruta beneficiada)</p></td><td><p>BA, PB e RN</p></td><td><p>kg</p></td><td><p>2,42</p></td></tr><tr><td><p>Sorgo</p></td><td><p>Nordeste e Norte (exceto RO)</p></td><td><p>60 kg</p></td><td><p>19,07</p></td></tr><tr><td><p>Trigo</p></td><td><p>Sul</p></td><td><p>60 kg</p></td><td><p>40,57</p></td></tr><tr><td></td><td><p>Sudeste</p></td><td></td><td><p>44,64</p></td></tr><tr><td></td><td><p>Centro-Oeste e BA</p></td><td></td><td><p>46,46</p></td></tr><tr><td><p>Triticale</p></td><td><p>Centro-Oeste, Sudeste e Sul</p></td><td><p>60 kg</p></td><td><p>22,73</p></td></tr></table>
+| Tabela 2 - Preços de garantia vigentes sobre as operações de custeio e investimento com vencimento de 10/7/2019 a 9/7/2020 |  |  |  |
+| --- | --- | --- | --- |
+| Produtos | Regiões e Estados | Unidade | Preço Garantidor |
+|  |  |  | (R$/un) |
+| Algodão em pluma | Nordeste (exceto BA-Sul) e Norte | 15 kg | 72,00 |
+| Alho | Sul | kg | 5,52 |
+|  | Centro-Oeste, Nordeste e Sudeste |  | 4,32 |
+| Cacau cultivado (amêndoa) | Centro-Oeste e Norte | kg | 5,11 |
+|  | Nordeste e ES |  | 8,37 |
+| Castanha de cajú | Nordeste e Norte | kg | 3,38 |
+| Café Arábica | Brasil | 60 kg | 362,53 |
+| Café Robusta | BA,ES e RO | 60 kg | 210,13 |
+| Erva-Mate | Sul | kg | 8,62 |
+| Girassol | Centro-Oeste, Sudeste, Sul | 60 kg | 48,19 |
+| Leite | Sudeste e Sul | litro | 1,03 |
+|  | Centro-Oeste (exceto MT) |  | 1,14 |
+|  | Norte e MT |  | 0,92 |
+|  | Nordeste |  | 1,05 |
+| Mamona (baga) | Brasil | 60 kg | 107,47 |
+| Mel de abelha | Brasil | kg | 7,31 |
+| Milho | Nordeste (exceto BA, MA e PI) e Norte (exceto RO e TO) | 60 kg | 24,27 |
+| Sisal (fibra bruta beneficiada) | BA, PB e RN | kg | 2,42 |
+| Sorgo | Nordeste e Norte (exceto RO) | 60 kg | 19,07 |
+| Trigo | Sul | 60 kg | 40,57 |
+|  | Sudeste |  | 44,64 |
+|  | Centro-Oeste e BA |  | 46,46 |
+| Triticale | Centro-Oeste, Sudeste e Sul | 60 kg | 22,73 |
 
-<table><tr><td><p>Tabela 3 - Preços de garantia vigentes sobre as operações de custeio e investimento com vencimento de 10/7/2019 a 9/1/2020</p></td></tr><tr><td><p>Produtos</p></td><td><p>Regiões e Estados</p></td><td><p>Unidade</p></td><td><p>Preço Garantidor</p></td></tr><tr><td></td><td></td><td></td><td><p>(R$/un)</p></td></tr><tr><td><p>Açaí (fruto)</p></td><td><p>Nordeste e Norte</p></td><td><p>kg</p></td><td><p>1,63</p></td></tr><tr><td><p>Babaçú (amêndoa)</p></td><td><p>Nordeste, Norte e MT</p></td><td><p>kg</p></td><td><p>3,04</p></td></tr><tr><td><p>Barú (amêndoa)</p></td><td><p>Centro-Oeste, MG, SP e TO</p></td><td><p>kg</p></td><td><p>16,11</p></td></tr><tr><td><p>Castanha do Brasil (em casca)</p></td><td><p>Norte</p></td><td><p>kg</p></td><td><p>0,89</p></td></tr><tr><td><p>Pó cerífero de carnaúba</p></td><td><p>Nordeste</p></td><td><p>kg</p></td><td><p>8,86</p></td></tr></table>
+| Tabela 3 - Preços de garantia vigentes sobre as operações de custeio e investimento com vencimento de 10/7/2019 a 9/1/2020 |  |  |  |
+| --- | --- | --- | --- |
+| Produtos | Regiões e Estados | Unidade | Preço Garantidor |
+|  |  |  | (R$/un) |
+| Açaí (fruto) | Nordeste e Norte | kg | 1,63 |
+| Babaçú (amêndoa) | Nordeste, Norte e MT | kg | 3,04 |
+| Barú (amêndoa) | Centro-Oeste, MG, SP e TO | kg | 16,11 |
+| Castanha do Brasil (em casca) | Norte | kg | 0,89 |
+| Pó cerífero de carnaúba | Nordeste | kg | 8,86 |

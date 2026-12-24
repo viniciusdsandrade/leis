@@ -41,8 +41,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>315690</p></td><td><p>MG</p></td><td><p>SACRAMENTO</p></td><td><p>2098881</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| 315690 | MG | SACRAMENTO | 2098881 | 1 | MUNICIPAL |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>315690</p></td><td><p>MG</p></td><td><p>SACRAMENTO</p></td><td><p>9839216</p></td><td><p>1</p></td><td><p>MUNICIPAL</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| 315690 | MG | SACRAMENTO | 9839216 | 1 | MUNICIPAL |

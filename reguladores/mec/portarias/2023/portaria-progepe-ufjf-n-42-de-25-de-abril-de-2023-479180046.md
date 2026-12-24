@@ -27,7 +27,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 35: Departamento de Artes e Design - Processo nº 23071.906967/2023-63 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PAULA MERMELSTEIN COSTA</p></td>      <td rowspan="1" colspan="1"><p>8,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ALICE COSTA SOUZA</p></td>      <td rowspan="1" colspan="1"><p>7,99</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | PAULA MERMELSTEIN COSTA | 8,23 |
+| 2º | ALICE COSTA SOUZA | 7,99 |
 
 2 - Edital nº 48/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,14 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 37: Departamento de Letras e Artes - Processo nº 23071.908121/2023-68 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARIA BEATRIZ PINTO</p></td>      <td rowspan="1" colspan="1"><p>8,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARIA LAURA MULLER DA FONSECA E SILVA</p></td>      <td rowspan="1" colspan="1"><p>8,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>BARBARA DELGADO AZEVEDO</p></td>      <td rowspan="1" colspan="1"><p>8,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>ROBERTA CRISTINA DE OLIVEIRA SACCO</p></td>      <td rowspan="1" colspan="1"><p>8,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>PILAR SILVEIRA MATTOS</p></td>      <td rowspan="1" colspan="1"><p>8,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>MARCELLA FERNANDES DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>6,45</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MARIA BEATRIZ PINTO | 8,98 |
+| 2º | MARIA LAURA MULLER DA FONSECA E SILVA | 8,73 |
+| 3º | BARBARA DELGADO AZEVEDO | 8,59 |
+| 4º | ROBERTA CRISTINA DE OLIVEIRA SACCO | 8,38 |
+| 5º | PILAR SILVEIRA MATTOS | 8,27 |
+| 6º | MARCELLA FERNANDES DE SOUZA | 6,45 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

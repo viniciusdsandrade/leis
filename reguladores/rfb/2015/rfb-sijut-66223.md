@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66223/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66223/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66223"
-sha256_texto: "5fcb9d948bf71208de05d27656ca4e4aaf2d611fe1441d594e19dd5a77eadcf3"
+sha256_texto: "34bafb7e4b166a2b7fb4e71b829e742b911ff904b7a29ab902f62ca480c984d5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 59, de 10 de julho de 2015
@@ -25,7 +25,13 @@ O AUDITOR-FISCAL DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM JOAÇABA-SC, no us
 
 **Art. 1º** – Fica a pessoa jurídica a seguir identificada CO-HABILITADA a operar no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura – REIDI, em conformidade com o disposto na Lei nº 11.488, de 15 de junho de 2007, regulamentada pelo Decreto nº 6.144, de 03 de julho de 2007, e Instrução Normativa RFB nº 758, de 25 de julho de 2007, e alterações posteriores.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial</p>  		</td>  		<td>  			<p>SETA  			ENGENHARIA S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>76.359.785/0001-55</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do projeto</p>  		</td>  		<td>  			<p>PCH  			Verde 4A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Portaria  			de aprovação do projeto</p>  		</td>  		<td>  			<p>Portaria  			MME nº 61, de 11/02/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Titularidade  			do projeto</p>  		</td>  		<td>  			<p>PHOENIX  			GERAÇÃO DE ENERGIA S.A. (CNPJ 11.150.969/0001-65)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido</p>  		</td>  		<td>  			<p>Energia</p>  		</td>  	</tr>  </table>
+| Nome empresarial | SETA ENGENHARIA S/A |
+| --- | --- |
+| CNPJ | 76.359.785/0001-55 |
+| Nome do projeto | PCH Verde 4A |
+| Portaria de aprovação do projeto | Portaria MME nº 61, de 11/02/2015 |
+| Titularidade do projeto | PHOENIX GERAÇÃO DE ENERGIA S.A. (CNPJ 11.150.969/0001-65) |
+| Setor de infraestrutura favorecido | Energia |
 
 **Art. 2º** – A co-habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do regime.
 

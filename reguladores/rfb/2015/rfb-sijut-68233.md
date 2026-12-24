@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68233/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68233/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68233"
-sha256_texto: "376c80092bcc87f832e66120298a7575692a2d42ea3ebe21d3375910d11b5f30"
+sha256_texto: "3ba0403023aeffaed442a59b2c0b414a4ca82f01b5c2d735d67616772369247e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 85, de 29 de setembro de 2015
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a Baixa da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por se encontrar com seu registro cancelado/extinto na Junta Comercial do Paraná - JUCEPAR conforme disposto no artigo 27, inciso IV da IN RFB nº 1.470/2014 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEMOS  			&amp; HARMUCHE LTDA. - ME</p>  		</td>  		<td>  			<p>03.282.314/0001-12</p>  		</td>  		<td>  			<p>19985.723521/2015-15</p>  		</td>  		<td>  			<p>13/05/2010</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| LEMOS &amp; HARMUCHE LTDA. - ME | 03.282.314/0001-12 | 19985.723521/2015-15 | 13/05/2010 |
 
 ARTHUR CEZAR ROCHA CAZELLA

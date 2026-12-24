@@ -23,7 +23,9 @@ O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que
 
 **Art. 1º** Fica habilitado como Terapia Gênica, o estabelecimento de saúde a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>BELO HORIZONTE</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DAS CLÍNICAS DA UNIVERSIDADE FEDERAL DE MINAS GERAIS</p></td>      <td rowspan="1" colspan="1"><p>0027049</p></td>      <td rowspan="1" colspan="1"><p>310620</p></td>      <td rowspan="1" colspan="1"><p>15.126.437/0015-49</p></td>      <td rowspan="1" colspan="1"><p>35.16 - TERAPIA GÊNICA</p></td>      <td rowspan="1" colspan="1"><p>25000.146298/2026-71</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | IBGE | CNPJ | CÓDIGO DE HABILITAÇÃO | PROCESSO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | BELO HORIZONTE | HOSPITAL DAS CLÍNICAS DA UNIVERSIDADE FEDERAL DE MINAS GERAIS | 0027049 | 310620 | 15.126.437/0015-49 | 35.16 - TERAPIA GÊNICA | 25000.146298/2026-71 |
 
 **Art. 2º** A habilitação do serviço será realizada sem impacto orçamentário.
 

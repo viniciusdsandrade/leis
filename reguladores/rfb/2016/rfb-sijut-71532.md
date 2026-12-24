@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71532/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71532/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71532"
-sha256_texto: "03cd7bf6cf7fd30490be55f21970e9baa7bf5a43a1e66b8cc59885fb193f29d5"
+sha256_texto: "bd59ac25a5a0ae0e0660407d68592b821a19bdd4654d1d39b70132786f170b23"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 16, de 12 de fevereiro de 2016
@@ -27,6 +27,11 @@ Autorizar o fornecimento de 122.016 (cento e vinte e dois mil e dezesseis) selos
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JW  			RED LABEL</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>16.644</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GRAND  			OLD PARR</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>30.108</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHITE  			HORSE</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>45.156</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GRAND  			OLD PARR SILVER</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos</p>  		</td>  		<td>  			<p>30.108</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| JW RED LABEL | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 16.644 |
+| GRAND OLD PARR | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 30.108 |
+| WHITE HORSE | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 45.156 |
+| GRAND OLD PARR SILVER | Caixas de 12 garrafas de 1.000 ml, 40 GL, idade até 8 anos | 30.108 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

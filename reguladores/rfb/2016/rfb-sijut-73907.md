@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73907/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73907/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73907"
-sha256_texto: "75beca8302cebd34e6f2a95f8a52ccd0f5d204c4c7f6934f1438f9dd8ad9f4d6"
+sha256_texto: "b687bc1c78a49fb406d6cd5f9367ba9b6ca66b1a98df2c4100a8ee5e8e0d76cb"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/SBA nº 6, de 12 de maio de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~. INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguin
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11077-720.187/2016-60</p>  		</td>  		<td>  			<p>GABRIELA  			MARTINS DE MOURA</p>  		</td>  		<td>  			<p>026.798.980-60</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11077-720.187/2016-60 | GABRIELA MARTINS DE MOURA | 026.798.980-60 |
 
 Art. 2~~º~~. Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

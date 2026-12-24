@@ -67,11 +67,86 @@ Grupo de Fontes de Recursos
 
 b) Códigos de Fontes de Recursos Válidos para Utilização em Registros Orçamentários e Financeiros a partir de 1ode janeiro de 2020
 
-<table><tr></tr><tr><td><p><strong>CÓDIGO</strong></p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>00</p></td><td><p>Recursos Ordinários</p></td></tr><tr><td><p>01</p></td><td><p>Transferências do Imposto sobre a Renda e sobre Produtos Industrializados</p></td></tr><tr><td><p>02</p></td><td><p>Transferência do Imposto Territorial Rural</p></td></tr><tr><td><p>04</p></td><td><p>Retorno do Fundo Social</p></td></tr><tr><td><p>06</p></td><td><p>Contribuição ao Fundo de Saúde da Polícia Militar e do Corpo de Bombeiros do Distrito Federal</p></td></tr><tr><td><p>07</p></td><td><p>Outras Compensações Financeiras</p></td></tr><tr><td><p>08</p></td><td><p>Fundo Social - Parcela Destinada à Educação Pública e à Saúde</p></td></tr><tr><td><p>11</p></td><td><p>Contribuição de Intervenção no Domínio Econômico - Combustíveis</p></td></tr><tr><td><p>13</p></td><td><p>Contribuição do Salário-Educação</p></td></tr><tr><td><p>15</p></td><td><p>Contribuição para os Programas Especiais (Pin e Proterra)</p></td></tr><tr><td><p>16</p></td><td><p>Recursos de Outorga de Direitos de Uso de Recursos Hídricos</p></td></tr><tr><td><p>17</p></td><td><p>Recursos Oriundos das Contribuições Voluntárias para o Montepio Civil</p></td></tr><tr><td><p>18</p></td><td><p>Receitas de Concursos de Prognósticos</p></td></tr><tr><td><p>19</p></td><td><p>Imposto sobre Operações Financeiras - Ouro</p></td></tr><tr><td><p>20</p></td><td><p>Contribuições sobre a Arrecadação dos Fundos de Investimentos Regionais</p></td></tr><tr><td><p>23</p></td><td><p>Contribuição para o Custeio das Pensões Militares</p></td></tr><tr><td><p>27</p></td><td><p>Custas Judiciais</p></td></tr><tr><td><p>29</p></td><td><p>Recursos de Concessões e Permissões</p></td></tr><tr><td><p>30</p></td><td><p>Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional</p></td></tr><tr><td><p>32</p></td><td><p>Recursos Destinados ao FUNDAF</p></td></tr><tr><td><p>33</p></td><td><p>Recursos do Programa de Administração Patrimonial Imobiliário</p></td></tr><tr><td><p>34</p></td><td><p>Compensações Financeiras pela Utilização de Recursos Hídricos</p></td></tr><tr><td><p>35</p></td><td><p>Cota-Parte do Adicional ao Frete para Renovação da Marinha Mercante</p></td></tr><tr><td><p>36</p></td><td><p>Recursos Vinculados a Aplicações em Outras Políticas Públicas</p></td></tr><tr><td><p>39</p></td><td><p>Alienação de Bens Apreendidos</p></td></tr><tr><td><p>40</p></td><td><p>Contribuições para os Programas PIS/PASEP</p></td></tr><tr><td><p>41</p></td><td><p>Compensações Financeiras pela Exploração de Recursos Minerais</p></td></tr><tr><td><p>42</p></td><td><p>Compensações Financeiras pela Produção de Petróleo, Gás Natural e Outros Hidrocarbonetos Fluidos</p></td></tr><tr><td><p>43</p></td><td><p>Títulos de Responsabilidade do Tesouro Nacional - Refinanciamento da Dívida Pública Federal</p></td></tr><tr><td><p>44</p></td><td><p>Títulos de Responsabilidade do Tesouro Nacional - Outras Aplicações</p></td></tr><tr><td><p>46</p></td><td><p>Operações de Crédito Internas - em Moeda</p></td></tr><tr><td><p>47</p></td><td><p>Operações de Crédito Internas - em Bens e/ou Serviços</p></td></tr><tr><td><p>48</p></td><td><p>Operações de Crédito Externas - em Moeda</p></td></tr><tr><td><p>49</p></td><td><p>Operações de Crédito Externas - em Bens e/ou Serviços</p></td></tr><tr><td><p>50</p></td><td><p>Recursos Próprios Não-Financeiros</p></td></tr><tr><td><p>51</p></td><td><p>Recursos Livres da Seguridade Social</p></td></tr><tr><td><p>52</p></td><td><p>Resultado do Banco Central</p></td></tr><tr><td><p>53</p></td><td><p>Recursos Destinados às Atividades-Fins da Seguridade Social</p></td></tr><tr><td><p>54</p></td><td><p>Recursos do Regime Geral de Previdência Social</p></td></tr><tr><td><p>55</p></td><td><p>Contribuição sobre Movimentação Financeira</p></td></tr><tr><td><p>56</p></td><td><p>Contribuição do Servidor para o Plano de Seguridade Social do Servidor Público</p></td></tr><tr><td><p>57</p></td><td><p>Receitas de Honorários de Advogados</p></td></tr><tr><td><p>59</p></td><td><p>Recursos das Operações Oficiais de Crédito - Retorno de Refinanciamento de Dívidas de Médio e Longo Prazos</p></td></tr><tr><td><p>60</p></td><td><p>Recursos das Operações Oficiais de Crédito</p></td></tr><tr><td><p>62</p></td><td><p>Recursos da União Decorrentes da Alienação de Bens e Direitos do Patrimônio Público</p></td></tr><tr><td><p>63</p></td><td><p>Recursos Próprios Decorrentes da Alienação de Bens e Direitos do Patrimônio Público</p></td></tr><tr><td><p>64</p></td><td><p>Títulos da Dívida Agrária</p></td></tr><tr><td><p>66</p></td><td><p>Recursos Financeiros de Aplicação Vinculada</p></td></tr><tr><td><p>67</p></td><td><p>Notas do Tesouro Nacional - Série "P"</p></td></tr><tr><td><p>69</p></td><td><p>Contribuição Patronal para o Plano de Seguridade Social do Servidor Público</p></td></tr><tr><td><p>71</p></td><td><p>Recursos das Operações Oficiais de Crédito - Retorno de Operações de Crédito - BEA/BIB</p></td></tr><tr><td><p>72</p></td><td><p>Outras Contribuições Econômicas</p></td></tr><tr><td><p>73</p></td><td><p>Recursos das Operações Oficiais de Crédito - Retorno de Operações de Crédito - Estados e Municípios</p></td></tr><tr><td><p>74</p></td><td><p>Taxas e Multas pelo Exercício do Poder de Polícia e Multas Provenientes de Processos Judiciais</p></td></tr><tr><td><p>75</p></td><td><p>Taxas por Serviços Públicos</p></td></tr><tr><td><p>76</p></td><td><p>Outras Contribuições Sociais</p></td></tr><tr><td><p>78</p></td><td><p>Fundo de Fiscalização das Telecomunicações</p></td></tr><tr><td><p>79</p></td><td><p>Fundo de Combate e Erradicação da Pobreza</p></td></tr><tr><td><p>80</p></td><td><p>Recursos Próprios Financeiros</p></td></tr><tr><td><p>81</p></td><td><p>Recursos de Convênios</p></td></tr><tr><td><p>83</p></td><td><p>Pagamento pelo Uso de Recursos Hídricos</p></td></tr><tr><td><p>84</p></td><td><p>Contribuições sobre a Remuneração Devida ao Trabalhador e Relativa à Despedida de Empregado sem Justa Causa</p></td></tr><tr><td><p>86</p></td><td><p>Recursos Vinculados a Aplicações em Políticas Públicas Específicas</p></td></tr><tr><td><p>87</p></td><td><p>Alienação de Títulos e Valores Mobiliários</p></td></tr><tr><td><p>88</p></td><td><p>Remuneração das Disponibilidades do Tesouro Nacional</p></td></tr><tr><td><p>93</p></td><td><p>Produto da Aplicação dos Recursos à Conta do Salário-Educação</p></td></tr><tr><td><p>94</p></td><td><p>Doações para o Combate à Fome</p></td></tr><tr><td><p>95</p></td><td><p>Doações de Entidades Internacionais</p></td></tr><tr><td><p>96</p></td><td><p>Doações de Pessoas Físicas e Instituições Públicas e Privadas Nacionais</p></td></tr><tr><td><p>97</p></td><td><p>Dividendos - União</p></td></tr></table>
+| **CÓDIGO** | ESPECIFICAÇÃO |
+| --- | --- |
+| 00 | Recursos Ordinários |
+| 01 | Transferências do Imposto sobre a Renda e sobre Produtos Industrializados |
+| 02 | Transferência do Imposto Territorial Rural |
+| 04 | Retorno do Fundo Social |
+| 06 | Contribuição ao Fundo de Saúde da Polícia Militar e do Corpo de Bombeiros do Distrito Federal |
+| 07 | Outras Compensações Financeiras |
+| 08 | Fundo Social - Parcela Destinada à Educação Pública e à Saúde |
+| 11 | Contribuição de Intervenção no Domínio Econômico - Combustíveis |
+| 13 | Contribuição do Salário-Educação |
+| 15 | Contribuição para os Programas Especiais (Pin e Proterra) |
+| 16 | Recursos de Outorga de Direitos de Uso de Recursos Hídricos |
+| 17 | Recursos Oriundos das Contribuições Voluntárias para o Montepio Civil |
+| 18 | Receitas de Concursos de Prognósticos |
+| 19 | Imposto sobre Operações Financeiras - Ouro |
+| 20 | Contribuições sobre a Arrecadação dos Fundos de Investimentos Regionais |
+| 23 | Contribuição para o Custeio das Pensões Militares |
+| 27 | Custas Judiciais |
+| 29 | Recursos de Concessões e Permissões |
+| 30 | Contribuição para o Desenvolvimento da Indústria Cinematográfica Nacional |
+| 32 | Recursos Destinados ao FUNDAF |
+| 33 | Recursos do Programa de Administração Patrimonial Imobiliário |
+| 34 | Compensações Financeiras pela Utilização de Recursos Hídricos |
+| 35 | Cota-Parte do Adicional ao Frete para Renovação da Marinha Mercante |
+| 36 | Recursos Vinculados a Aplicações em Outras Políticas Públicas |
+| 39 | Alienação de Bens Apreendidos |
+| 40 | Contribuições para os Programas PIS/PASEP |
+| 41 | Compensações Financeiras pela Exploração de Recursos Minerais |
+| 42 | Compensações Financeiras pela Produção de Petróleo, Gás Natural e Outros Hidrocarbonetos Fluidos |
+| 43 | Títulos de Responsabilidade do Tesouro Nacional - Refinanciamento da Dívida Pública Federal |
+| 44 | Títulos de Responsabilidade do Tesouro Nacional - Outras Aplicações |
+| 46 | Operações de Crédito Internas - em Moeda |
+| 47 | Operações de Crédito Internas - em Bens e/ou Serviços |
+| 48 | Operações de Crédito Externas - em Moeda |
+| 49 | Operações de Crédito Externas - em Bens e/ou Serviços |
+| 50 | Recursos Próprios Não-Financeiros |
+| 51 | Recursos Livres da Seguridade Social |
+| 52 | Resultado do Banco Central |
+| 53 | Recursos Destinados às Atividades-Fins da Seguridade Social |
+| 54 | Recursos do Regime Geral de Previdência Social |
+| 55 | Contribuição sobre Movimentação Financeira |
+| 56 | Contribuição do Servidor para o Plano de Seguridade Social do Servidor Público |
+| 57 | Receitas de Honorários de Advogados |
+| 59 | Recursos das Operações Oficiais de Crédito - Retorno de Refinanciamento de Dívidas de Médio e Longo Prazos |
+| 60 | Recursos das Operações Oficiais de Crédito |
+| 62 | Recursos da União Decorrentes da Alienação de Bens e Direitos do Patrimônio Público |
+| 63 | Recursos Próprios Decorrentes da Alienação de Bens e Direitos do Patrimônio Público |
+| 64 | Títulos da Dívida Agrária |
+| 66 | Recursos Financeiros de Aplicação Vinculada |
+| 67 | Notas do Tesouro Nacional - Série "P" |
+| 69 | Contribuição Patronal para o Plano de Seguridade Social do Servidor Público |
+| 71 | Recursos das Operações Oficiais de Crédito - Retorno de Operações de Crédito - BEA/BIB |
+| 72 | Outras Contribuições Econômicas |
+| 73 | Recursos das Operações Oficiais de Crédito - Retorno de Operações de Crédito - Estados e Municípios |
+| 74 | Taxas e Multas pelo Exercício do Poder de Polícia e Multas Provenientes de Processos Judiciais |
+| 75 | Taxas por Serviços Públicos |
+| 76 | Outras Contribuições Sociais |
+| 78 | Fundo de Fiscalização das Telecomunicações |
+| 79 | Fundo de Combate e Erradicação da Pobreza |
+| 80 | Recursos Próprios Financeiros |
+| 81 | Recursos de Convênios |
+| 83 | Pagamento pelo Uso de Recursos Hídricos |
+| 84 | Contribuições sobre a Remuneração Devida ao Trabalhador e Relativa à Despedida de Empregado sem Justa Causa |
+| 86 | Recursos Vinculados a Aplicações em Políticas Públicas Específicas |
+| 87 | Alienação de Títulos e Valores Mobiliários |
+| 88 | Remuneração das Disponibilidades do Tesouro Nacional |
+| 93 | Produto da Aplicação dos Recursos à Conta do Salário-Educação |
+| 94 | Doações para o Combate à Fome |
+| 95 | Doações de Entidades Internacionais |
+| 96 | Doações de Pessoas Físicas e Instituições Públicas e Privadas Nacionais |
+| 97 | Dividendos - União |
 
 c) Códigos de Fontes de Recursos Válidos Apenas para Utilização em Registros que Envolvam Superávit Financeiro a partir de 1ode janeiro de 2020
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>77</p></td><td><p>Fontes a Classificar</p></td></tr><tr><td><p>90</p></td><td><p>Recursos Diversos</p></td></tr><tr><td><p>99</p></td><td><p>Recursos do Fundo de Estabilização Fiscal</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 77 | Fontes a Classificar |
+| 90 | Recursos Diversos |
+| 99 | Recursos do Fundo de Estabilização Fiscal |
 
 ## ANEXO II — Grupos de Fontes de Recursos válidos a partir do exercício financeiro de 2021, inclusive na elaboração do respectivo Projeto de Lei Orçamentária Anual
 

@@ -21,6 +21,11 @@ A VICE-REITORA DA UNIVERSIDADE FEDERAL DO AMAZONAS, no exercício do cargo de Re
 
 PRORROGAR por 02 (dois) anos, a validade do Concurso Público para provimento de vagas de cargos na Carreira de Magistério Superior, objeto do Edital n° 005 de 19/01/2023, publicado no DOU em 19/01/2023, na seguinte área de conhecimento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 2.015/2023</p></td>      <td rowspan="1" colspan="2"><p>Prorrogação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (inicial)</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (final)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ICE</p></td>      <td rowspan="1" colspan="1"><p>Matemática</p></td>      <td rowspan="1" colspan="1"><p>19/10/2023 a 19/10/2025</p></td>      <td rowspan="1" colspan="1"><p>20/10/2025</p></td>      <td rowspan="1" colspan="1"><p>20/10/2027</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Unidade</td><td>Área de Conhecimento</td><td>Portaria nº 2.015/2023</td><td colspan="2">Prorrogação</td></tr>
+<tr><td></td><td></td><td></td><td>Prazo de validade (inicial)</td><td>Prazo de validade (final)</td></tr>
+<tr><td>ICE</td><td>Matemática</td><td>19/10/2023 a 19/10/2025</td><td>20/10/2025</td><td>20/10/2027</td></tr>
+</table>
 
 THEREZINHA DE JESUS PINTO FRAXE

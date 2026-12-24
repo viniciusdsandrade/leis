@@ -29,7 +29,13 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>9,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LITIANE BARBOSA MACEDO</p></td>      <td rowspan="1" colspan="1"><p>8,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ARLENE KOGLIN</p></td>      <td rowspan="1" colspan="1"><p>8,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>CASSIANO TEIXEIRA DE FREITAS FAGUNDES</p></td>      <td rowspan="1" colspan="1"><p>8,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>PATRÍCIA RODRIGUES COSTA</p></td>      <td rowspan="1" colspan="1"><p>8,36</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | LEONARDO DA SILVA | 9,27 |
+| 2º | LITIANE BARBOSA MACEDO | 8,88 |
+| 3º | ARLENE KOGLIN | 8,49 |
+| 4º | CASSIANO TEIXEIRA DE FREITAS FAGUNDES | 8,44 |
+| 5º | PATRÍCIA RODRIGUES COSTA | 8,36 |
 
 Lista de Pessoas com Deficiência:
 
@@ -37,6 +43,8 @@ NÃO HOUVE CANDIDATO INSCRITO
 
 Lista de Pessoas Negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LITIANE BARBOSA MACEDO</p></td>      <td rowspan="1" colspan="1"><p>8,88</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | LITIANE BARBOSA MACEDO | 8,88 |
 
 ELIETE WARQUEN BAHIA COSTA

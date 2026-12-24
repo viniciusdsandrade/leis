@@ -53,12 +53,28 @@ LEONARDO CARNEIRO MONTEIRO PICCIANI
 
 ## ANEXO I — QUADRO RESUMO - VALORES MENSAIS ARRECADADOS
 
-<table><tr></tr><tr><td><p>Mês</p></td><td><p>Valor</p></td></tr><tr><td><p>JANEIRO</p></td><td><p></p></td></tr><tr><td><p>FEVEREIRO</p></td><td><p></p></td></tr><tr><td><p>MARÇO</p></td><td><p></p></td></tr><tr><td><p>ABRIL</p></td><td><p></p></td></tr><tr><td><p>MAIO</p></td><td><p></p></td></tr><tr><td><p>JUNHO</p></td><td><p></p></td></tr><tr><td><p>JULHO</p></td><td><p></p></td></tr><tr><td><p>AGOSTO</p></td><td><p></p></td></tr><tr><td><p>SETEMBRO</p></td><td><p></p></td></tr><tr><td><p>OUTUBRO</p></td><td><p></p></td></tr><tr><td><p>NOVEMBRO</p></td><td><p></p></td></tr><tr><td><p>DEZEMBRO</p></td><td><p></p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td></tr></table>
+| Mês | Valor |
+| --- | --- |
+| JANEIRO |  |
+| FEVEREIRO |  |
+| MARÇO |  |
+| ABRIL |  |
+| MAIO |  |
+| JUNHO |  |
+| JULHO |  |
+| AGOSTO |  |
+| SETEMBRO |  |
+| OUTUBRO |  |
+| NOVEMBRO |  |
+| DEZEMBRO |  |
+| TOTAL |  |
 
 ## ANEXO II — QUADRO RESUMO - APLICAÇÕES DIRETAS
 
-<table><tr></tr><tr><td><p>Programa</p></td><td><p>Projeto</p></td><td><p>Objeto</p></td><td><p>Tipo de Programa/projeto (art. 21 do Decreto nº 7.984. de 2013)</p></td><td><p>Valor</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Programa | Projeto | Objeto | Tipo de Programa/projeto (art. 21 do Decreto nº 7.984. de 2013) | Valor |
+| --- | --- | --- | --- | --- |
 
 ## ANEXO III — QUADRO RESUMO - DESCENTRALIZAÇÕES PARA ENTIDADES FILIADAS
 
-<table><tr></tr><tr><td><p>Entidade Filiada</p></td><td><p>Critério de Escolha da Entidade</p></td><td><p>Programa</p></td><td><p>Projeto</p></td><td><p>Tipo de Programa/projeto (art. 21 do Decreto nº 7.984. de 2013)</p></td><td><p>Valor Pactuado de Descentralização</p></td><td><p>Valor Descentralizado</p></td><td><p>Objeto</p></td><td><p>Status da Prestação de Contas</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Entidade Filiada | Critério de Escolha da Entidade | Programa | Projeto | Tipo de Programa/projeto (art. 21 do Decreto nº 7.984. de 2013) | Valor Pactuado de Descentralização | Valor Descentralizado | Objeto | Status da Prestação de Contas |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |

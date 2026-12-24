@@ -33,12 +33,19 @@ RICARDO FADEL RIHAN
 
 ANEXO I Projeto qualificado em caráter preliminar:
 
-<table><tr></tr><tr><td><p>Nº de inscrição</p></td><td><p>Nome do Projeto</p></td><td><p>Empresa Proponente</p></td><td><p>UF</p></td><td><p>Categoria aprovada</p></td><td><p>Valor aprovado pela Comissão</p></td><td><p>Nota Critério A</p></td><td><p>Nota Critério B</p></td><td><p>Nota Critério C</p></td><td><p>Nota Critério D</p></td><td><p>Nota Critério E</p></td><td><p>Nota Final</p></td></tr><tr><td><p>on-1921928592</p></td><td><p>3º CINEFESTIVAL - Festival de Cinema do Vale do Jaguaribe</p></td><td><p>DEBERTON FILMES E PRODUÇÕES LTDA.</p></td><td><p>CE</p></td><td><p>C. R$100.000,00 até R$200.000,00</p></td><td><p>R$ 140.000,00</p></td><td><p>5</p></td><td><p>5</p></td><td><p>7</p></td><td><p>4</p></td><td><p>7</p></td><td><p>28</p></td></tr></table>
+| Nº de inscrição | Nome do Projeto | Empresa Proponente | UF | Categoria aprovada | Valor aprovado pela Comissão | Nota Critério A | Nota Critério B | Nota Critério C | Nota Critério D | Nota Critério E | Nota Final |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| on-1921928592 | 3º CINEFESTIVAL - Festival de Cinema do Vale do Jaguaribe | DEBERTON FILMES E PRODUÇÕES LTDA. | CE | C. R$100.000,00 até R$200.000,00 | R$ 140.000,00 | 5 | 5 | 7 | 4 | 7 | 28 |
 
 ANEXO II Projetos não qualificados em caráter preliminar:
 
-<table><tr></tr><tr><td><p>Nº de inscrição</p></td><td><p>Nome do Projeto</p></td><td><p>Empresa Proponente</p></td><td><p>UF</p></td><td><p>Nota Critério A</p></td><td><p>Nota Critério B</p></td><td><p>Nota Critério C</p></td><td><p>Nota Critério D</p></td><td><p>Nota Critério E</p></td><td><p>Nota Final</p></td><td><p>Motivo da não qualificação</p></td></tr><tr><td><p>on-508713863</p></td><td><p>Mostra de Cinema Itinerante de João Pessoa</p></td><td><p>Mills Estúdios Cinematográficos Serviço Audiovisuais Comunicação e Publicidade LTDA EPP</p></td><td><p>PB</p></td><td><p>5</p></td><td><p>5</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td><td><p>13</p></td><td><p>Projeto não qualificado de acordo com o subitens 1.1 e 10.6.</p></td></tr><tr><td><p>on-326769553</p></td><td><p>12a Janela Internacional de Cinema do Recife</p></td><td><p>Jaraguá Produções e Serviços LTDA</p></td><td><p>PE</p></td><td><p>10</p></td><td><p>5</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td><td><p>18</p></td><td><p>Projeto não qualificado de acordo com o subitem 10.6.</p></td></tr></table>
+| Nº de inscrição | Nome do Projeto | Empresa Proponente | UF | Nota Critério A | Nota Critério B | Nota Critério C | Nota Critério D | Nota Critério E | Nota Final | Motivo da não qualificação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| on-508713863 | Mostra de Cinema Itinerante de João Pessoa | Mills Estúdios Cinematográficos Serviço Audiovisuais Comunicação e Publicidade LTDA EPP | PB | 5 | 5 | 0 | 0 | 3 | 13 | Projeto não qualificado de acordo com o subitens 1.1 e 10.6. |
+| on-326769553 | 12a Janela Internacional de Cinema do Recife | Jaraguá Produções e Serviços LTDA | PE | 10 | 5 | 0 | 0 | 3 | 18 | Projeto não qualificado de acordo com o subitem 10.6. |
 
 ANEXO III Projeto não analisado por falta de recurso:
 
-<table><tr></tr><tr><td><p>Nº de inscrição</p></td><td><p>Nome do Projeto</p></td><td><p>Empresa Proponente</p></td><td><p>UF</p></td><td><p>Observações</p></td></tr><tr><td><p>on-835867782</p></td><td><p>12 Festival de Cinema da Lapa</p></td><td><p>Labirinto Produções LTDA ME</p></td><td><p>PR</p></td><td><p>Não analisado por não haver recursos para projetos do SUL/ES/MG.</p></td></tr></table>
+| Nº de inscrição | Nome do Projeto | Empresa Proponente | UF | Observações |
+| --- | --- | --- | --- | --- |
+| on-835867782 | 12 Festival de Cinema da Lapa | Labirinto Produções LTDA ME | PR | Não analisado por não haver recursos para projetos do SUL/ES/MG. |

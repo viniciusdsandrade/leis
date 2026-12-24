@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Estado de Rondônia na Proposta S
 
 **Art. 1º** Ficam habilitados leitos da Unidade de Terapia Intensiva Neonatal (UTIN), Tipo II, do estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>RO</p></td><td><p>110000</p></td><td><p>PORTO VELHO</p></td><td><p>CENTRO MATERNO INFANTIL REGINA PACIS</p></td><td><p>2743590</p></td><td><p>ESTADUAL</p></td><td><p>102160</p></td><td><p>UTIN TIPO II</p></td><td><p>26.10 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II</p></td><td><p>5</p></td><td><p>5</p></td><td><p>698.931,20</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RO | 110000 | PORTO VELHO | CENTRO MATERNO INFANTIL REGINA PACIS | 2743590 | ESTADUAL | 102160 | UTIN TIPO II | 26.10 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II | 5 | 5 | 698.931,20 |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde - SAES/MS e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

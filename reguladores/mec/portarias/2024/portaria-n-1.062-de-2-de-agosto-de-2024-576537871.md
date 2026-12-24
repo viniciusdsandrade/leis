@@ -21,7 +21,10 @@ A REITORA DA UNIVERSIDADE FEDERAL RURAL DO SEMI-ÁRIDO, no uso de suas atribuiç
 
 **Art. 1º** Descentralizar crédito orçamentário da ação 20RK - Funcionamento de Instituições de Ensino Superior para a Universidade Federal do Rio Grande do Norte - UFRN, objetivando subsidiar o Termo de Execução Descentralizada nº 1/2021, que tem por objeto a transferência dos sistemas SIG-UFRN, para a Concedente, conforme Plano de Trabalho aprovado, instruído no processo nº 23091.006332/2021-40. Esta descentralização foi realizada através da nota de crédito 2024NC000059 e obedece a seguinte classificação orçamentária:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Função programática /PTRES</p></td>      <td rowspan="1" colspan="1"><p>Elemento de Despesa - Especificações</p></td>      <td rowspan="1" colspan="1"><p>Fonte</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12.364.5013.20RK.0024/229708</p></td>      <td rowspan="1" colspan="1"><p>33.90.39 - Outros serviços de terceiros - pessoa jurídica</p></td>      <td rowspan="1" colspan="1"><p>1000</p></td>      <td rowspan="1" colspan="1"><p>42.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>42.000,00</p></td>     </tr>    </tbody>   </table>
+| Função programática /PTRES | Elemento de Despesa - Especificações | Fonte | Valor (R$) |
+| --- | --- | --- | --- |
+| 12.364.5013.20RK.0024/229708 | 33.90.39 - Outros serviços de terceiros - pessoa jurídica | 1000 | 42.000,00 |
+| TOTAL |  |  | 42.000,00 |
 
 **Art. 2º** A descentralização de crédito orçamentário de que trata o artigo anterior será efetuada através de parcela única. O recurso financeiro será repassado à medida das liberações financeiras encaminhadas a Ufersa pelo Tesouro Nacional até o final do atual exercício.
 

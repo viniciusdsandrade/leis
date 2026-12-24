@@ -21,7 +21,73 @@ A SUPERINTENDENTE DO PATRIMÔNIO DA UNIÃO EM RORAIMA, DA SECRETARIA DE COORDENA
 
 **Art. 1º** Declarar que, de acordo com a "Declaração de Navegabilidade dos rios de domínio da União sobrepostos às 26 glebas federais em Roraima" (10148561) elaborada pela Comissão de Identificação e Demarcação da Linha Média das Enchentes Ordinárias em Roraima no âmbito do processo nº 12600.115281/2019-32, em conformidade com o art. 20 da CF/88, ainda, são navegáveis e possuem terrenos marginais de domínio da União os seguintes cursos d'água:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Cursos d'água navegáveis de domínio da União sobrepostos às 26 Glebas Públicas Federais existentes em Roraima</p></td></tr><tr><td rowspan="1" colspan="1"><p>1. Água Boa do Univini</p></td></tr><tr><td rowspan="1" colspan="1"><p>2. Ajarani</p></td></tr><tr><td rowspan="1" colspan="1"><p>3. Alalaú</p></td></tr><tr><td rowspan="1" colspan="1"><p>4. Amajari</p></td></tr><tr><td rowspan="1" colspan="1"><p>5. Anauá</p></td></tr><tr><td rowspan="1" colspan="1"><p>6. Apiaú</p></td></tr><tr><td rowspan="1" colspan="1"><p>7. Barauana</p></td></tr><tr><td rowspan="1" colspan="1"><p>8. Branco/Uraricoera</p></td></tr><tr><td rowspan="1" colspan="1"><p>9. Branquinho</p></td></tr><tr><td rowspan="1" colspan="1"><p>10. Cachorro</p></td></tr><tr><td rowspan="1" colspan="1"><p>11. Caraurau</p></td></tr><tr><td rowspan="1" colspan="1"><p>12. Cauamé</p></td></tr><tr><td rowspan="1" colspan="1"><p>13. Ereu</p></td></tr><tr><td rowspan="1" colspan="1"><p>14. Igarapé do Arame</p></td></tr><tr><td rowspan="1" colspan="1"><p>15. Igarapé Grande</p></td></tr><tr><td rowspan="1" colspan="1"><p>16. Igarapé Pirá-Andira</p></td></tr><tr><td rowspan="1" colspan="1"><p>17. Igarapé Repartimento</p></td></tr><tr><td rowspan="1" colspan="1"><p>18. Itã</p></td></tr><tr><td rowspan="1" colspan="1"><p>19. Itapará</p></td></tr><tr><td rowspan="1" colspan="1"><p>20. Jatapu</p></td></tr><tr><td rowspan="1" colspan="1"><p>21. Jauaperí</p></td></tr><tr><td rowspan="1" colspan="1"><p>22. Javari</p></td></tr><tr><td rowspan="1" colspan="1"><p>23. Macucuau</p></td></tr><tr><td rowspan="1" colspan="1"><p>24. Maú</p></td></tr><tr><td rowspan="1" colspan="1"><p>25. Mucajaí</p></td></tr><tr><td rowspan="1" colspan="1"><p>26. Parimé</p></td></tr><tr><td rowspan="1" colspan="1"><p>27. Quitauaú</p></td></tr><tr><td rowspan="1" colspan="1"><p>28. Surumu</p></td></tr><tr><td rowspan="1" colspan="1"><p>29. Tacutu</p></td></tr><tr><td rowspan="1" colspan="1"><p>30. Trairão</p></td></tr><tr><td rowspan="1" colspan="1"><p>31. Ubaricaá</p></td></tr><tr><td rowspan="1" colspan="1"><p>32. Uraricoera</p></td></tr><tr><td rowspan="1" colspan="1"><p>33. Urubu</p></td></tr></table>
+Cursos d'água navegáveis de domínio da União sobrepostos às 26 Glebas Públicas Federais existentes em Roraima
+
+1. Água Boa do Univini
+
+2. Ajarani
+
+3. Alalaú
+
+4. Amajari
+
+5. Anauá
+
+6. Apiaú
+
+7. Barauana
+
+8. Branco/Uraricoera
+
+9. Branquinho
+
+10. Cachorro
+
+11. Caraurau
+
+12. Cauamé
+
+13. Ereu
+
+14. Igarapé do Arame
+
+15. Igarapé Grande
+
+16. Igarapé Pirá-Andira
+
+17. Igarapé Repartimento
+
+18. Itã
+
+19. Itapará
+
+20. Jatapu
+
+21. Jauaperí
+
+22. Javari
+
+23. Macucuau
+
+24. Maú
+
+25. Mucajaí
+
+26. Parimé
+
+27. Quitauaú
+
+28. Surumu
+
+29. Tacutu
+
+30. Trairão
+
+31. Ubaricaá
+
+32. Uraricoera
+
+33. Urubu
 
 **Art. 2º** Esta Portaria entra em vigor uma semana após a data de sua publicação.
 

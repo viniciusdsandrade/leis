@@ -27,7 +27,9 @@ Considerando a Nota Técnica nº 55/2020-CGAHD/DAHU/SAES/MS, constante do NUP-SE
 
 **Art. 1º** Fica habilitada, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 10 leitos, em regime de Hospital Dia, a unidade de saúde a seguir relacionada:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>CNPJ</p></td><td rowspan="1" colspan="1"><p>ENTIDADE</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td></tr><tr><td rowspan="1" colspan="1"><p>SE</p></td><td rowspan="1" colspan="1"><p>Lagarto</p></td><td rowspan="1" colspan="1"><p>6568343</p></td><td rowspan="1" colspan="1"><p>15.126.437/0031-69</p></td><td rowspan="1" colspan="1"><p>Hospital Universitário Monsenhor João Batista de Carvalho Daltro</p><p></p></td><td rowspan="1" colspan="1"><p>Estadual</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| SE | Lagarto | 6568343 | 15.126.437/0031-69 | Hospital Universitário Monsenhor João Batista de Carvalho Daltro | Estadual |
 
 **Art. 2º** A habilitação concedida por meio desta Portaria, não acarretará alteração no teto financeiro do Estado e/ou Município. O serviço de atendimento em regime de Hospital Dia não gera impacto financeiro já que, nesta modalidade de assistência, as cobranças dos procedimentos são efetuadas por meio de Autorização de Internação Hospitalar - AIH, conforme legislação.
 

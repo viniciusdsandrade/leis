@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55308/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55308/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55308"
-sha256_texto: "05aff84ea892dd8e6455bf89192dc32fe8f81c3c475bef6cf96a54288e1d2702"
+sha256_texto: "d6b1426602acb1f22f4c72f8a357f547bf4cb7198e81c82f79a35bcbbafee000"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 186, de 13 de agosto de 2014
@@ -25,6 +25,10 @@ DANIEL DE SOUZA DE TRIGUEIRO, Chefe Substituto da Seção de Programação, Aval
 
 Autorizar o fornecimento de 29.040(vinte e nove mil e quarenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, à empresa BACARDI-MARTINI DO BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ n.º 59.104.737/0009-54, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob o n.º 04101/045, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de  Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WILLIAM  			LAWSON'S</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40GL, idade até 4 anos</p>  		</td>  		<td>  			<p>28.536</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DEWAR'S  			WHITE LABEL</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40GL, idade até 8 anos</p>  		</td>  		<td>  			<p>12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DEWAR'S  			SPECIAL RESERVE</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 1.000 ml, 40GL, idade até 12 anos</p>  		</td>  		<td>  			<p>492</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| WILLIAM LAWSON'S | Caixas de 12 garrafas de 1.000 ml, 40GL, idade até 4 anos | 28.536 |
+| DEWAR'S WHITE LABEL | Caixas de 12 garrafas de 1.000 ml, 40GL, idade até 8 anos | 12 |
+| DEWAR'S SPECIAL RESERVE | Caixas de 6 garrafas de 1.000 ml, 40GL, idade até 12 anos | 492 |
 
 DANIEL DE SOUZA DE TRIGUEIRO

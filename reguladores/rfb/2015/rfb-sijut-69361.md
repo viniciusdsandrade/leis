@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69361/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69361/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69361"
-sha256_texto: "a3cfe54dd1869f4c22b3d84743b81c2f0cd9d2469058537de32d24d24678fd61"
+sha256_texto: "f18708a9371f283fa758f7456b6ebc7cf61aa75bca81e10838fc173a49e0676d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 109, de 9 de novembro de 2015
@@ -27,7 +27,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 a
 
-<table>  						<col>  						<tr>  							<td>  								<p>Nome  								Empresarial: Algar Multimídia S/A</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>CNPJ:  								04.622.116/0001-13</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Nome  								do Projeto: Projeto Novas Fronteiras - Itajaí</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Nº  								da Portaria de Autorização do Projeto: Portaria  								nº 1.827, de 28 de abril de 2015, do Departamento de  								Indústria, Ciência e Tecnologia do Ministério  								das Comunicações, publicada no DOU de 30 de  								abril de 2015, seção 1, pág. 114.</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Prazo  								Estimado do Projeto: 01/04/2015 a 30/12/2016.</p>  							</td>  						</tr>  					</table>
+Nome Empresarial: Algar Multimídia S/A
+
+CNPJ: 04.622.116/0001-13
+
+Nome do Projeto: Projeto Novas Fronteiras - Itajaí
+
+Nº da Portaria de Autorização do Projeto: Portaria nº 1.827, de 28 de abril de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 30 de abril de 2015, seção 1, pág. 114.
+
+Prazo Estimado do Projeto: 01/04/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

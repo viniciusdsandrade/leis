@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5699/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5699/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5699"
-sha256_texto: "820c7698606c591da4eead567e8310cae8d25fb870407f8c3e1076634b48d6d8"
+sha256_texto: "dd824974592055620f295b0811dd38fbc536cd5fb4b477e2e0fd61c2e5c13e99"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Interpretativo SRF nº 24, de 4 de dezembro de 2002
@@ -27,7 +27,16 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso da atribuição que lhe confere o incis
 
 123, de 14 de agosto de 1998 21, de 10 de março de 1999 127, de 29 de setembro de 1998 22, de 10 de março de 1999 11, de 1º de março de 1999 23, de 10 de março de 1999 12, de 2 de março de 1999 24, de 10 de março de 1999 16, de 3 de março de 1999 25 de 15 de março de 1999 17, de 3 de março de 1999 26, de 15 de março de 1999 18, de 3 de março de 1999 27, de 15 de março de 1999 19, de 9 de março de 1999 28, de 15 de março de 1999 20, de 9 de março de 1999 37, de 27 de abril de 1999
 
-<table>    <tbody><tr>       <td>     <p>123, de     14 de agosto de 1998 </p>        </td>          <td>     <p>21, de     10 de março de 1999 </p>        </td>         </tr>    <tr>       <td>     <p>127, de     29 de setembro de 1998 </p>        </td>          <td>     <p>22, de     10 de março de 1999 </p>        </td>         </tr>    <tr>       <td>     <p>11, de     1º de março de 1999 </p>        </td>          <td>     <p>23, de     10 de março de 1999 </p>        </td>         </tr>    <tr>       <td>     <p>12, de 2     de março de 1999 </p>        </td>          <td>     <p>24, de     10 de março de 1999 </p>        </td>         </tr>    <tr>       <td>     <p>16, de 3     de março de 1999 </p>        </td>          <td>     <p>25 de 15     de março de 1999 </p>        </td>         </tr>    <tr>       <td>     <p>17, de 3     de março de 1999 </p>        </td>          <td>     <p>26, de     15 de março de 1999 </p>        </td>         </tr>    <tr>       <td>     <p>18, de 3     de março de 1999 </p>        </td>          <td>     <p>27, de     15 de março de 1999 </p>        </td>         </tr>    <tr>       <td>     <p>19, de 9     de março de 1999 </p>        </td>          <td>     <p>28, de     15 de março de 1999 </p>        </td>         </tr>    <tr>       <td>     <p>20, de 9     de março de 1999 </p>        </td>          <td>     <p>37, de     27 de abril de 1999 </p>              </td>           </tr>   </tbody></table>
+| 123, de 14 de agosto de 1998 | 21, de 10 de março de 1999 |
+| --- | --- |
+| 127, de 29 de setembro de 1998 | 22, de 10 de março de 1999 |
+| 11, de 1º de março de 1999 | 23, de 10 de março de 1999 |
+| 12, de 2 de março de 1999 | 24, de 10 de março de 1999 |
+| 16, de 3 de março de 1999 | 25 de 15 de março de 1999 |
+| 17, de 3 de março de 1999 | 26, de 15 de março de 1999 |
+| 18, de 3 de março de 1999 | 27, de 15 de março de 1999 |
+| 19, de 9 de março de 1999 | 28, de 15 de março de 1999 |
+| 20, de 9 de março de 1999 | 37, de 27 de abril de 1999 |
 
 **Art. 2º** Para fins do disposto no art. 5º da Instrução Normativa SRF nº 249, de 25 de novembro de 2002, o enquadramento realizado antes da edição da referida Instrução Normativa, por ato específico do Secretário da Receita Federal, permanece em vigor enquanto não publicado Ato Declaratório Executivo (ADE) a que se refere o seu § 4º.
 

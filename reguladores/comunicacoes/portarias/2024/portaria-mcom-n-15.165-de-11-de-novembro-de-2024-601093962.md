@@ -29,10 +29,23 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso de suas atribuições, e observa
 
 ANEXO IHomologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO NAGIB HAICKEL</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO MIRANTE LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3° LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO SOUSÂNDRADE DE APOIO AO DESENVOLVIMENTO DA UNIVERSIDADE FEDERAL DO MARANHÃO</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>SAMCLER COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p><p>Fistel: 08008001500</p><p>Canal: 232</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>H. M. M. CASTRO &amp; CIA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6° LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>AURORA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESISTENTE</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CURIMÃ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>DESISTENTE</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1° LUGAR | FUNDAÇÃO NAGIB HAICKEL | HABILITADA |
+| 2° LUGAR | RÁDIO MIRANTE LTDA. | HABILITADA |
+| 3° LUGAR | FUNDAÇÃO SOUSÂNDRADE DE APOIO AO DESENVOLVIMENTO DA UNIVERSIDADE FEDERAL DO MARANHÃO | HABILITADA |
+| 4° LUGAR (EMPATE) | SAMCLER COMUNICAÇÃO LTDA. | HABILITADA |
+| 4° LUGAR (EMPATE) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.<br>Fistel: 08008001500<br>Canal: 232 | HABILITADA |
+| 6° LUGAR (EMPATE) | H. M. M. CASTRO &amp; CIA LTDA. | HABILITADA |
+| 6° LUGAR (EMPATE) | AURORA FM LTDA. | HABILITADA |
+| DESISTENTE | RÁDIO CURIMÃ LTDA. | DESISTENTE |
 
 ANEXO II Extrato do Contrato
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato do Contrato</p></td>      <td rowspan="1" colspan="1"><p>nº 279/2014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo Administrativo</p></td>      <td rowspan="1" colspan="1"><p>nº 53115.013493/2020-79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Partes</p></td>      <td rowspan="1" colspan="1"><p>União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO E TV DIFUSORA DO MARANHÃO LTDA..</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal.</p></td>     </tr>    </tbody>   </table>
+| Extrato do Contrato | nº 279/2014 |
+| --- | --- |
+| Processo Administrativo | nº 53115.013493/2020-79 |
+| Partes | União, por meio do MINISTÉRIO DAS COMUNICAÇÕES, e RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.. |
+| Objeto | O objeto do presente contrato é a execução do serviço de Retransmissão de Rádio na Amazônia Legal. |
 
 JUSCELINO FILHO

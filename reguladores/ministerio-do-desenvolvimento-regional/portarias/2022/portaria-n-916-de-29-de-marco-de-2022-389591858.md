@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Nova Esperança</p></td>      <td rowspan="1" colspan="1"><p>Alagamentos - 1.2.3.0.0</p></td>      <td rowspan="1" colspan="1"><p>5.648</p></td>      <td rowspan="1" colspan="1"><p>07/03/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.015345/2022-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Engenheiro Paulo de Frontin</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>194</p></td>      <td rowspan="1" colspan="1"><p>23/02/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.015367/2022-99</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Nova Esperança | Alagamentos - 1.2.3.0.0 | 5.648 | 07/03/2022 | 59051.015345/2022-29 |
+| RJ | Engenheiro Paulo de Frontin | Chuvas Intensas - 1.3.2.1.4 | 194 | 23/02/2022 | 59051.015367/2022-99 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

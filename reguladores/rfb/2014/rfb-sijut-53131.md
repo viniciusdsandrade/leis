@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53131/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53131/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53131"
-sha256_texto: "0bcea499e379b9b29780465620aa60ba53f90d587c8b0d84f62760f75da5852a"
+sha256_texto: "98ff3b4e19bfa3ca3c894c33efc187ec98e6b9d727c253ad688fd69264577c15"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 27, de 6 de junho de 2014
@@ -35,4 +35,12 @@ ANEXO ÚNICO
 
 Classificação de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.032.367/0001-85</p>  		</td>  		<td>  			<p>CANINHA  			DE SÃO MATEUS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.032.367/0001-85</p>  		</td>  		<td>  			<p>CANINHA  			DE SÃO MATEUS</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.032.367/0001-85</p>  		</td>  		<td>  			<p>CANINHA  			DE SÃO MATEUS</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.265.998/0001-35</p>  		</td>  		<td>  			<p>JATOBA  			PRATA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.265.998/0001-35</p>  		</td>  		<td>  			<p>JATOBA  			PRATA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>O</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.265.998/0001-35</p>  		</td>  		<td>  			<p>JATOBA  			OURO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.265.998/0001-35</p>  		</td>  		<td>  			<p>JATOBA  			OURO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.032.367/0001-85 | CANINHA DE SÃO MATEUS | De 671ml até 1000ml | 2208.40.00 | J |
+| 03.032.367/0001-85 | CANINHA DE SÃO MATEUS | De 376ml até 670ml | 2208.40.00 | G |
+| 03.032.367/0001-85 | CANINHA DE SÃO MATEUS | De 181ml até 375ml | 2208.40.00 | D |
+| 12.265.998/0001-35 | JATOBA PRATA | De 376ml até 670ml | 2208.40.00 | N |
+| 12.265.998/0001-35 | JATOBA PRATA | De 671ml até 1000ml | 2208.40.00 | O |
+| 12.265.998/0001-35 | JATOBA OURO | De 376ml até 670ml | 2208.40.00 | N |
+| 12.265.998/0001-35 | JATOBA OURO | De 671ml até 1000ml | 2208.40.00 | P |

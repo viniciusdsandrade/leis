@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>Vargem Alta</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>5359</p></td>      <td rowspan="1" colspan="1"><p>13/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037824/2024-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Augusto de Lima</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>035</p></td>      <td rowspan="1" colspan="1"><p>11/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037968/2024-14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Campanário</p></td>      <td rowspan="1" colspan="1"><p>Incêndio Florestal - 1.4.1.3.2</p></td>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>23/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037948/2024-43</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| ES | Vargem Alta | Estiagem - 1.4.1.1.0 | 5359 | 13/09/2024 | 59051.037824/2024-68 |
+| MG | Augusto de Lima | Seca - 1.4.1.2.0 | 035 | 11/09/2024 | 59051.037968/2024-14 |
+| MG | Campanário | Incêndio Florestal - 1.4.1.3.2 | 57 | 23/09/2024 | 59051.037948/2024-43 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

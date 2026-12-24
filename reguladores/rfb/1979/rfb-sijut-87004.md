@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/87004/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/87004/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "87004"
-sha256_texto: "32544e779309b257539819beffa996049a5796b9bddebeeb8e1de9cc8fb420d1"
+sha256_texto: "79eba1003bfa54d21a4154f8bfe67cec6a84070e47288279454993975bfc56b9"
 baixado_em: "2026-10-21"
 ---
 # Parecer Normativo CST nº 6, de 26 de janeiro de 1979
@@ -39,13 +39,28 @@ em 11.1, aquisição de 4 peças a Cr$ 2,60.
 
 Nessa hipótese do registro permanente de estoques constaria:
 
-<table>  	<tr>  		<td>  			<p> </p>  		</td>  		<td colspan="3">  			<p>Quantidade</p>  		</td>  		<td>  			<p>Preço</p>  		</td>  		<td colspan="3">  			<p>Valor  			do Estoque</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Data</p>  		</td>  		<td>  			<p>Entrada</p>  		</td>  		<td>  			<p>Saída</p>  		</td>  		<td>  			<p>Saldo</p>  		</td>  		<td>  			<p>Médio</p>  		</td>  		<td>  			<p>Entrada</p>  		</td>  		<td>  			<p>Saída</p>  		</td>  		<td>  			<p>Saldo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.1</p>  		</td>  		<td>  			<p>10</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>10</p>  		</td>  		<td>  			<p>2,00</p>  		</td>  		<td>  			<p>20,00</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>20,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.1</p>  		</td>  		<td>  			<p>8</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>18</p>  		</td>  		<td>  			<p>2,22</p>  		</td>  		<td>  			<p>20,00</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>40,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.1</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>12</p>  		</td>  		<td>  			<p>6</p>  		</td>  		<td>  			<p>2,22</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>26,64</p>  		</td>  		<td>  			<p>13,36</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.1</p>  		</td>  		<td>  			<p>4</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>10</p>  		</td>  		<td>  			<p>2,38</p>  		</td>  		<td>  			<p>10,40</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>23,76</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td></td><td colspan="3">Quantidade</td><td>Preço</td><td colspan="3">Valor do Estoque</td></tr>
+<tr><td>Data</td><td>Entrada</td><td>Saída</td><td>Saldo</td><td>Médio</td><td>Entrada</td><td>Saída</td><td>Saldo</td></tr>
+<tr><td>08.1</td><td>10</td><td></td><td>10</td><td>2,00</td><td>20,00</td><td></td><td>20,00</td></tr>
+<tr><td>09.1</td><td>8</td><td></td><td>18</td><td>2,22</td><td>20,00</td><td></td><td>40,00</td></tr>
+<tr><td>10.1</td><td></td><td>12</td><td>6</td><td>2,22</td><td></td><td>26,64</td><td>13,36</td></tr>
+<tr><td>11.1</td><td>4</td><td></td><td>10</td><td>2,38</td><td>10,40</td><td></td><td>23,76</td></tr>
+</table>
 
 Observe-se que cada entrada (a preço unitário diferente do preço médio anterior) modifica o preço médio; e que cada saída, conquanto mantenha inalterado o preço médio, altera o fator de ponde ração, e assim o preço médio que for calculado na entrada seguinte. Todavia não é incompatível com o método — e portanto aceitável do ponto de vista fiscal — que as saídas sejam registradas unicamente no fim de cada mês, desde que avaliadas ao preço médio que, sem considerar o lançamento de baixa, se verificar naquele mês.
 
 2.2 - Se, ao invés de adotado o custo médio, fosse considerado o custo das aquisições mais recentes (método contábil denominado PEPS, abreviatura de "o primeiro a entrar é o primeiro a sair"), o registro permanente de estoques mostraria, para os mesmos dados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Data</p>  		</td>  		<td>  			<p>Entrada</p>  		</td>  		<td>  			<p>Saída</p>  		</td>  		<td>  			<p>Saldo</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.1</p>  		</td>  		<td>  			<p>10x2,00=20,00</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  		<td>  			<p>10x2,00=20,00</p>  		</td>  		<td>  			<p>20,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.1</p>  		</td>  		<td>  			<p>8x2,50=20,00</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  		<td>  			<p>10x2,00=20,00</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p><br>  			</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  		<td>  			<p>8x2,50=20,00</p>  		</td>  		<td>  			<p>40,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.1</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  		<td>  			<p>10x2,00=20,00</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p><br>  			</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  		<td>  			<p>2x2,50=  			5,00</p>  		</td>  		<td>  			<p>6x2,50=15,00</p>  		</td>  		<td>  			<p>15,00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.1</p>  		</td>  		<td>  			<p>4x2,60=10,40</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  		<td>  			<p>6x2,50=15,00</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p><br>  			</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  		<td>  			<p>4x2,60=10,40</p>  		</td>  		<td>  			<p>25,40</p>  		</td>  	</tr>  </table>
+| Data | Entrada | Saída | Saldo |  |
+| --- | --- | --- | --- | --- |
+| 08.1 | 10x2,00=20,00 |  | 10x2,00=20,00 | 20,00 |
+| 09.1 | 8x2,50=20,00 |  | 10x2,00=20,00 |  |
+|  |  |  | 8x2,50=20,00 | 40,00 |
+| 10.1 |  | 10x2,00=20,00 |  |  |
+|  |  | 2x2,50= 5,00 | 6x2,50=15,00 | 15,00 |
+| 11.1 | 4x2,60=10,40 |  | 6x2,50=15,00 |  |
+|  |  |  | 4x2,60=10,40 | 25,40 |
 
 2.3 - O registro permanente de estoques pode ser feito em livro, em fichas ou em formulários contínuos emitidos por sistema de processamento. Seus saldos, após feitos ajustamentos de correntes do confronto com a contagem física, são transpostos anualmente para o livro de inventário; no exemplo, as 10 unidades em estoque estariam avaliadas por Cr$ 23,76 ou por Cr$ 25,40, conforme o critério adotado.
 

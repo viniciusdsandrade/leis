@@ -31,7 +31,13 @@ LEANDRO GRASS
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p><p>CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="2"><p>PARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento de Projetos e Obras - DPO, UORG 539</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13, de Coordenador-Geral, da Coordenação-Geral de Planejamento e Projetos - CGPP, UORG 540</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p><p>Departamento de Cooperação e Fomento - DECOF, UORG 532</p><p></p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13, de Coordenador-Geral, da Coordenação-Geral de Planejamento e Projetos - CGPP, UORG 540</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FCE 1.10, de Coordenador, da Coordenação de Ações Estratégicas - CAE, UORG 541</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FCE 1.10, de Coordenador, da Coordenação de Ações Estratégicas - CAE, UORG 541</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FCE 1.07, de Chefe, da Divisão de Apoio Técnico - DIAT, UORG 543</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>FCE 1.07, de Chefe, da Divisão de Apoio Técnico - DIAT, UORG 543</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DE</td><td>QUANTIDADE<br>CARGO/FUNÇÃO</td><td colspan="2">PARA</td></tr>
+<tr><td>Departamento de Projetos e Obras - DPO, UORG 539</td><td>FCE 1.13, de Coordenador-Geral, da Coordenação-Geral de Planejamento e Projetos - CGPP, UORG 540</td><td>1</td><td>Departamento de Cooperação e Fomento - DECOF, UORG 532</td><td>FCE 1.13, de Coordenador-Geral, da Coordenação-Geral de Planejamento e Projetos - CGPP, UORG 540</td></tr>
+<tr><td></td><td>FCE 1.10, de Coordenador, da Coordenação de Ações Estratégicas - CAE, UORG 541</td><td>1</td><td></td><td>FCE 1.10, de Coordenador, da Coordenação de Ações Estratégicas - CAE, UORG 541</td></tr>
+<tr><td></td><td>FCE 1.07, de Chefe, da Divisão de Apoio Técnico - DIAT, UORG 543</td><td>1</td><td></td><td>FCE 1.07, de Chefe, da Divisão de Apoio Técnico - DIAT, UORG 543</td></tr>
+</table>
 
 ## ANEXO II
 
@@ -41,8 +47,24 @@ ALTERAÇÕES DO QUADRO DEMONSTRATIVO DE CARGOS EM COMISSÃO E DAS FUNÇÕES DE C
 
 Quadro demonstrativo das alocações dos cargos em comissão e das funções de confiança do Departamento de Cooperação e Fomento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p><p>CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE COOPERAÇÃO E FOMENTO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.01</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | QUANTIDADE<br>CARGO/FUNÇÃO | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- |
+| DEPARTAMENTO DE COOPERAÇÃO E FOMENTO | 1 | Diretor | CCE 1.15 |
+| Coordenação-Geral | 1 | Coordenador-Geral | CCE 1.13 |
+| Coordenação-Geral | 2 | Coordenador-Geral | FCE 1.13 |
+| Coordenação | 1 | Coordenador | CCE 1.10 |
+| Coordenação | 2 | Coordenador | FCE 1.10 |
+| Divisão | 3 | Chefe | FCE 1.07 |
+| Serviço | 1 | Chefe | FCE 1.05 |
+|  | 2 | Assistente Técnico | FCE 2.01 |
 
 Quadro demonstrativo das alocações dos cargos em comissão e das funções de confiança do Departamento de Projetos e Obras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p><p>CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE PROJETOS E OBRAS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Diretor</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 2.01</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | QUANTIDADE<br>CARGO/FUNÇÃO | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- |
+| DEPARTAMENTO DE PROJETOS E OBRAS | 1 | Diretor | CCE 1.15 |
+| Coordenação-Geral | 1 | Coordenador-Geral | CCE 1.13 |
+| Coordenação | 1 | Coordenador | CCE 1.10 |
+| Coordenação | 1 | Coordenador | FCE 1.10 |
+| Divisão | 1 | Chefe | CCE 1.07 |
+|  | 2 | Assistente Técnico | FCE 2.01 |

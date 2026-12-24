@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47056/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47056/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47056"
-sha256_texto: "004e602d458e244807eab712561710f5f85e0e607ad44505105e69f639bc90ac"
+sha256_texto: "948ec168fda92b9f70bdf30ea718bd7449ddd9b36a167225ecb4e25f095ad053"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 422, de 4 de outubro de 2013
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DT. EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>69.028.355/0001-95 </p>    </td>    <td>    <p>MÁRCIA S CATERING LTDA. -EPP    </p>    </td>    <td>    <p>19839-002648/2010-76 </p>    </td>    <td>    <p>01/11/2013 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 69.028.355/0001-95 | MÁRCIA S CATERING LTDA. -EPP | 19839-002648/2010-76 | 01/11/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

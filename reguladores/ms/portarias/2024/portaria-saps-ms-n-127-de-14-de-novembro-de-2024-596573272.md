@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE SUBSTITUTO, no uso da atribuiçã
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.139829/2023-27</p></td>      <td rowspan="1" colspan="1"><p>XXX.524.662-XX</p></td>      <td rowspan="1" colspan="1"><p>GUIDO DANIEL PEREDO PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>3305802</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>ITABORAI</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.139829/2023-27 | XXX.524.662-XX | GUIDO DANIEL PEREDO PEREIRA | 3305802 | RJ | ITABORAI | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.139829/2023-27</p></td>      <td rowspan="1" colspan="1"><p>XXX.524.662-XX</p></td>      <td rowspan="1" colspan="1"><p>GUIDO DANIEL PEREDO PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>3305802</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>ITAGUAÍ</p></td>      <td rowspan="1" colspan="1"><p>13/09/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.139829/2023-27 | XXX.524.662-XX | GUIDO DANIEL PEREDO PEREIRA | 3305802 | RJ | ITAGUAÍ | 13/09/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

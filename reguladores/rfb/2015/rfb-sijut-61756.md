@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61756/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61756/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61756"
-sha256_texto: "4d5aea7eb9f1c2fcd0be9f8ce680ac15cdfb6d0f00323bd1a9012d9498b6695e"
+sha256_texto: "1f80038736ca43f10f07538c8d750abcf0c6d8f9187f06ada3b08df5fb7f363c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 29, de 3 de março de 2015
@@ -25,7 +25,11 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 **Artigo 1º** – Autorizar o fornecimento de 10.056 (dez mil e cinquenta e seis) selos de controle de IPI, cor amarelo, tipo Uísque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa AURORA BEBIDAS E ALIMENTOS FINOS LTDA, CNPJ 61.296.646/0001-52, detentor do registro especial nº 08190/003, para os produtos e quantidades abaixo informados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial   			</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Total  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THE  			FAMOUS GROUSE</p>  		</td>  		<td>  			<p> 638  			cx com 12 garrafas de 1.000 ml</p>  		</td>  		<td>  			<p>7.656</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THE  			MACALLAN AMBER</p>  		</td>  		<td>  			<p> 300  			cx com 6 garrafas de 700 ml    			</p>  		</td>  		<td>  			<p>1.800</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THE  			MACALLAN RUBY</p>  		</td>  		<td>  			<p> 100  			cx com 6 garrafas de 700 ml</p>  		</td>  		<td>  			<p>600</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Total de Unidades |
+| --- | --- | --- |
+| THE FAMOUS GROUSE | 638 cx com 12 garrafas de 1.000 ml | 7.656 |
+| THE MACALLAN AMBER | 300 cx com 6 garrafas de 700 ml | 1.800 |
+| THE MACALLAN RUBY | 100 cx com 6 garrafas de 700 ml | 600 |
 
 **Art. 2º** O presente Ato Declaratórios Executivo entra em vigor na data de sua publicação.
 

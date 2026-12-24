@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48454/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48454/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48454"
-sha256_texto: "6f19bef0ea09d86b05a2c135d23fbfd41fc87c9f834fa120643c718498854dcb"
+sha256_texto: "9c8c5afc4d093158e5c0e1b0d9e9798e1b0c6aba85a1e707b1d753e89380b5e0"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CTA nº 135, de 9 de dezembro de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA, usando da competência que 
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados em relação aos tributos e contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, as pessoas jurídicas abaixo relacionadas, com efeitos a partir de 1º de janeiro de 2014, conforme os fatos relatados e propostas exaradas nos respectivos processos administrativos.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>82.526.906/0001-09 </p>    </td>    <td>    <p>PERFISUL IND E COM DE    ESQUADRIAS DE ALUMINIO LTDA - ME </p>    </td>    <td>    <p>18042.721263/2013-58 </p>    </td>   </tr>   <tr>    <td>    <p>76.538.412/0001-41 </p>    </td>    <td>    <p>ORLANDO BERTOLDI &amp; CIA    LTDA </p>    </td>    <td>    <p>10980.726897/2013-95 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 82.526.906/0001-09 | PERFISUL IND E COM DE ESQUADRIAS DE ALUMINIO LTDA - ME | 18042.721263/2013-58 |
+| 76.538.412/0001-41 | ORLANDO BERTOLDI &amp; CIA LTDA | 10980.726897/2013-95 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

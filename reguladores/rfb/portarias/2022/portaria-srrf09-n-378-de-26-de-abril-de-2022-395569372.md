@@ -29,4 +29,12 @@ ERITON LIMA DE OLIVEIRA
 
 ANEXO único
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ARF SUSPENSA PELA PORTARIA RFB nº 157/2022</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE LOCAL DE ATENDIMENTO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE SUBORDINANTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ARF ARAPONGAS/PR</p></td>      <td rowspan="1" colspan="1"><p>ARAPONGAS/PR</p></td>      <td rowspan="1" colspan="1"><p>ARF APUCARANA/PR</p></td>      <td rowspan="1" colspan="1"><p>DRF LONDRINA/PR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ASTORGA/PR</p></td>      <td rowspan="1" colspan="1"><p>ARF APUCARANA/PR</p></td>      <td rowspan="1" colspan="1"><p>DRF LONDRINA/PR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>GUARACI/PR</p></td>      <td rowspan="1" colspan="1"><p>ARF APUCARANA/PR</p></td>      <td rowspan="1" colspan="1"><p>DRF LONDRINA/PR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>JAGUAPITÃ/PR</p></td>      <td rowspan="1" colspan="1"><p>ARF APUCARANA/PR</p></td>      <td rowspan="1" colspan="1"><p>DRF LONDRINA/PR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PITANGUEIRAS/PR</p></td>      <td rowspan="1" colspan="1"><p>ARF APUCARANA/PR</p></td>      <td rowspan="1" colspan="1"><p>DRF LONDRINA/PR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SABÁUDIA/PR</p></td>      <td rowspan="1" colspan="1"><p>ARF APUCARANA/PR</p></td>      <td rowspan="1" colspan="1"><p>DRF LONDRINA/PR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ROLÂNDIA/PR</p></td>      <td rowspan="1" colspan="1"><p>CAC LONDRINA/PR</p></td>      <td rowspan="1" colspan="1"><p>DRF LONDRINA/PR</p></td>     </tr>    </tbody>   </table>
+| ARF SUSPENSA PELA PORTARIA RFB nº 157/2022 | MUNICÍPIO | UNIDADE LOCAL DE ATENDIMENTO | UNIDADE SUBORDINANTE |
+| --- | --- | --- | --- |
+| ARF ARAPONGAS/PR | ARAPONGAS/PR | ARF APUCARANA/PR | DRF LONDRINA/PR |
+|  | ASTORGA/PR | ARF APUCARANA/PR | DRF LONDRINA/PR |
+|  | GUARACI/PR | ARF APUCARANA/PR | DRF LONDRINA/PR |
+|  | JAGUAPITÃ/PR | ARF APUCARANA/PR | DRF LONDRINA/PR |
+|  | PITANGUEIRAS/PR | ARF APUCARANA/PR | DRF LONDRINA/PR |
+|  | SABÁUDIA/PR | ARF APUCARANA/PR | DRF LONDRINA/PR |
+|  | ROLÂNDIA/PR | CAC LONDRINA/PR | DRF LONDRINA/PR |

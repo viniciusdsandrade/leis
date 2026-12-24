@@ -73,11 +73,16 @@ As normas de restrição de acesso a dados presentes na legislação definem qua
 
 É objetivo deste trabalho buscar diminuir a incerteza na aplicação e na interpretação de normas relacionadas ao compartilhamento de dados dentro do governo, em especial em três aspectos:
 
-<table><tr></tr><tr><td><p>Definição de informação a ser protegida</p></td><td><p>Embora exista a interpretação de que, em face do disposto no inciso X do art. 5º da Constituição Federal, toda a informação pessoal deve ter seu acesso a restrito, isso conflita com outras normas e princípios, como o da publicidade da informação do governo, e com práticas sociais que publicam, por exemplo, resultados de provas e de concursos. É necessário fornecer orientações mais precisas aos gestores de dados para que estes possam definir se os dados sob sua gestão são públicos ou não.</p></td></tr><tr><td><p>Detalhamento de regras de restrição de acesso</p></td><td><p>As previsões de restrição de acesso a serem aplicadas também a determinadas informações são pouco detalhadas nas normas legais. A legislação apenas estabelece comandos de que determinadas informações "são invioláveis" (inciso X do art. 5º da Constituição de 1988), que em relação a elas se deve "assegurar sigilo" (art. 50 da Lei nº 8.112, de 1990), "guardar sigilo" (art. 116, VIII, da Lei nº 8.112, de 1990 e § 23º do art. 26 da Lei nº 10.180, de 2001) e "assegurar a proteção da informação sigilosa e da informação pessoal" (art. 6º, III da Lei nº 12.527, de 2011). Contudo, nenhuma dessas normas detalha o que é ser inviolável, assegurar ou guardar sigilo, ou assegurar a proteção.</p></td></tr><tr><td><p>Melhor clareza das regras de compartilhamento dentro do governo</p></td><td><p>As informações protegidas não podem ser de livre acesso para a sociedade e o seu tratamento dentro do governo é variado. Muitas são compartilhadas regularmente, outras não. Hoje, não temos clareza sobre quais informações podem ser compartilhadas dentro do governo nem sobre como fazê-lo.</p></td></tr></table>
+| Definição de informação a ser protegida | Embora exista a interpretação de que, em face do disposto no inciso X do art. 5º da Constituição Federal, toda a informação pessoal deve ter seu acesso a restrito, isso conflita com outras normas e princípios, como o da publicidade da informação do governo, e com práticas sociais que publicam, por exemplo, resultados de provas e de concursos. É necessário fornecer orientações mais precisas aos gestores de dados para que estes possam definir se os dados sob sua gestão são públicos ou não. |
+| --- | --- |
+| Detalhamento de regras de restrição de acesso | As previsões de restrição de acesso a serem aplicadas também a determinadas informações são pouco detalhadas nas normas legais. A legislação apenas estabelece comandos de que determinadas informações "são invioláveis" (inciso X do art. 5º da Constituição de 1988), que em relação a elas se deve "assegurar sigilo" (art. 50 da Lei nº 8.112, de 1990), "guardar sigilo" (art. 116, VIII, da Lei nº 8.112, de 1990 e § 23º do art. 26 da Lei nº 10.180, de 2001) e "assegurar a proteção da informação sigilosa e da informação pessoal" (art. 6º, III da Lei nº 12.527, de 2011). Contudo, nenhuma dessas normas detalha o que é ser inviolável, assegurar ou guardar sigilo, ou assegurar a proteção. |
+| Melhor clareza das regras de compartilhamento dentro do governo | As informações protegidas não podem ser de livre acesso para a sociedade e o seu tratamento dentro do governo é variado. Muitas são compartilhadas regularmente, outras não. Hoje, não temos clareza sobre quais informações podem ser compartilhadas dentro do governo nem sobre como fazê-lo. |
 
 Além, de reduzir ambiguidades, outro objetivo é criar consensos e padrões.
 
-<table><tr></tr><tr><td><p>Mesmo tratamento no acesso a informações</p></td><td><p>Fazer com que informações iguais tenham o mesmo tratamento em todos os órgãos.</p></td></tr><tr><td><p>Procedimentos de segurança semelhantes</p></td><td><p>Adotar procedimentos de segurança da informação semelhantes em todos os órgãos e entidades governamentais.</p></td></tr></table>
+| Mesmo tratamento no acesso a informações | Fazer com que informações iguais tenham o mesmo tratamento em todos os órgãos. |
+| --- | --- |
+| Procedimentos de segurança semelhantes | Adotar procedimentos de segurança da informação semelhantes em todos os órgãos e entidades governamentais. |
 
 2.2. Categorizar compartilhamento
 
@@ -121,7 +126,11 @@ A categorização e suas implicações somente se aplicam às informações que 
 
 Estão definidas três categorias no Decreto nº 10.046, de 2019:
 
-<table><tr></tr><tr><td><p>CATEGORIA</p></td><td></td><td><p>DESCRIÇÃO</p></td><td><p>REGRAS DE COMPARTILHAMENTO</p></td></tr><tr><td><p>Ampla</p></td><td></td><td><p>Dados não protegidos por norma, portanto, públicos.</p></td><td><p>Dispensa autorização prévia pelo gestor de dados e será realizada pelos canais existentes para dados abertos e transparência ativa (art. 11).</p></td></tr><tr><td><p>Restrita</p></td><td></td><td><p>Dados protegidos por norma e compartilhados dentro do governo sem necessitar de permissão.</p></td><td><p>Regras estabelecidas pelo Comitê Central de Governança de Dados (art. 12).</p></td></tr><tr><td><p>Específica</p></td><td></td><td><p>Dados protegidos por norma, cujo compartilhamento depende de decisão do gestor de dados.</p></td><td><p>Condicionado à permissão de acesso pelo gestor de dados e ao atendimento dos requisitos definidos por este como condição para o compartilhamento (art. 14). Os dados recebidos por compartilhamento específico não serão retransmitidos ou compartilhados com outros órgãos ou entidades, exceto quando previsto expressamente na autorização concedida pelo gestor de dados ou se houver posterior permissão desse (art. 12, §2º).</p></td></tr></table>
+| CATEGORIA | DESCRIÇÃO | REGRAS DE COMPARTILHAMENTO |
+| --- | --- | --- |
+| Ampla | Dados não protegidos por norma, portanto, públicos. | Dispensa autorização prévia pelo gestor de dados e será realizada pelos canais existentes para dados abertos e transparência ativa (art. 11). |
+| Restrita | Dados protegidos por norma e compartilhados dentro do governo sem necessitar de permissão. | Regras estabelecidas pelo Comitê Central de Governança de Dados (art. 12). |
+| Específica | Dados protegidos por norma, cujo compartilhamento depende de decisão do gestor de dados. | Condicionado à permissão de acesso pelo gestor de dados e ao atendimento dos requisitos definidos por este como condição para o compartilhamento (art. 14). Os dados recebidos por compartilhamento específico não serão retransmitidos ou compartilhados com outros órgãos ou entidades, exceto quando previsto expressamente na autorização concedida pelo gestor de dados ou se houver posterior permissão desse (art. 12, §2º). |
 
 5\. REGRAS E REQUISITOS DE COMPARTILHAMENTO
 
@@ -369,7 +378,13 @@ Alguns exemplos:
 
 O gestor irá incluir suas informações dentro de uma subcategoria. Ao fazer essa inclusão, a informação já está categorizada.
 
-<table><tr></tr><tr><td><p>CATEGORIA</p></td></tr><tr><td><p>Cod</p></td><td><p>Subcategoria</p></td></tr><tr><td><p></p></td><td><p>Definição</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Canais de acesso</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Atributos de tabelas</p></td><td><p></p></td></tr></table>
+| CATEGORIA |  |
+| --- | --- |
+| Cod | Subcategoria |
+|  | Definição |
+|  | Conjunto de informações |
+|  | Canais de acesso |
+|  | Atributos de tabelas |
 
 Categoria - identifica a qual categoria pertence essa subcategoria: ampla, restrita ou específica.
 
@@ -393,13 +408,49 @@ Campo a ser preenchido pelo gestor de dados em face do conjunto de informações
 
 Essas são as subcategorias definidas pela CCGD.
 
-<table><tr></tr><tr><td><p>AMPLA</p></td></tr><tr><td><p>Cod</p></td><td><p>Subcategoria</p></td></tr><tr><td><p>A01</p></td><td><p>Definição</p></td><td><p>Informação gerada ou publicada em evento público. Exemplo: diploma universitário, informações publicadas no Diário Oficial ou outros documentos públicos oficiais.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr><tr><td><p>A02</p></td><td><p>Definição</p></td><td><p>Informação sobre o governo incluindo funcionamento, gasto e serviço. Exemplos: Funcionamento inclui estrutura organizacional, recursos, pessoal (nome e dados funcionais), horários de funcionamento. Gasto inclui compras governamentais e pagamentos a servidores. Serviço inclui lista de serviços, locais, regras de funcionamento.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr><tr><td><p>A03</p></td><td><p>Definição</p></td><td><p>Informações declaradas públicas pelos órgãos competentes com trânsito em julgado. Exemplo: informações declaradas públicas pela Comissão Mista de Reavaliação de Informações, pareceres jurídicos ou decisões judiciais.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr><tr><td><p>A04</p></td><td><p>Definição</p></td><td><p>Situação de regularidade com a APF de Pessoas Jurídicas. Exemplo: dívida ativa, certificados, certidões, alvarás, etc. Deverá incluir tipo de regularidade (qual alvará, permissão, etc.), situação (regular, irregular), validade (início e fim, se houver), nome e CNPJ.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr><tr><td><p>A05</p></td><td><p>Definição</p></td><td><p>Informações estatísticas. No caso de informações pessoais anonimizadas não basta retirar identificadores. É necessário garantir que o indivíduo não seja identificado.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr><tr><td><p>A06</p></td><td><p>Definição</p></td><td><p>Beneficiários de programas sociais do governo. Relação de beneficiários diretos de programa social do governo. Informações devem conter no mínimo o nome, CPF mascarado e valor.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr></table>
+| AMPLA |  |  |
+| --- | --- | --- |
+| Cod | Subcategoria |  |
+| A01 | Definição | Informação gerada ou publicada em evento público. Exemplo: diploma universitário, informações publicadas no Diário Oficial ou outros documentos públicos oficiais. |
+|  | Conjunto de informações |  |
+| A02 | Definição | Informação sobre o governo incluindo funcionamento, gasto e serviço. Exemplos: Funcionamento inclui estrutura organizacional, recursos, pessoal (nome e dados funcionais), horários de funcionamento. Gasto inclui compras governamentais e pagamentos a servidores. Serviço inclui lista de serviços, locais, regras de funcionamento. |
+|  | Conjunto de informações |  |
+| A03 | Definição | Informações declaradas públicas pelos órgãos competentes com trânsito em julgado. Exemplo: informações declaradas públicas pela Comissão Mista de Reavaliação de Informações, pareceres jurídicos ou decisões judiciais. |
+|  | Conjunto de informações |  |
+| A04 | Definição | Situação de regularidade com a APF de Pessoas Jurídicas. Exemplo: dívida ativa, certificados, certidões, alvarás, etc. Deverá incluir tipo de regularidade (qual alvará, permissão, etc.), situação (regular, irregular), validade (início e fim, se houver), nome e CNPJ. |
+|  | Conjunto de informações |  |
+| A05 | Definição | Informações estatísticas. No caso de informações pessoais anonimizadas não basta retirar identificadores. É necessário garantir que o indivíduo não seja identificado. |
+|  | Conjunto de informações |  |
+| A06 | Definição | Beneficiários de programas sociais do governo. Relação de beneficiários diretos de programa social do governo. Informações devem conter no mínimo o nome, CPF mascarado e valor. |
+|  | Conjunto de informações |  |
 
-<table><tr></tr><tr><td><p>RESTRITA</p></td></tr><tr><td><p>Cod</p></td><td><p>Subcategoria</p></td></tr><tr><td><p>R01</p></td><td><p>Definição</p></td><td><p>Dados cadastrais. Inclui nome, identificadores (CPF, NIS, título eleitoral, etc), data de nascimento, situação civil, endereço, contatos (telefone, e-mail, etc.), filiação, nome social.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr><tr><td><p>R02</p></td><td><p>Definição</p></td><td><p>Situação de regularidade com a APF de Pessoas FISICAS. Exemplo: CPF, dívida ativa, certificados, certidões, alvarás, etc. Deverá incluir tipo de regularidade (qual alvará, permissão, etc.), situação (regular, irregular), validade (início e fim, se houver), nome e CPF.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr><tr><td><p>R03</p></td><td><p>Definição</p></td><td><p>Beneficiários de programas sociais do governo. Informações completas sobre beneficiários de programa social do governo.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr></table>
+| RESTRITA |  |  |
+| --- | --- | --- |
+| Cod | Subcategoria |  |
+| R01 | Definição | Dados cadastrais. Inclui nome, identificadores (CPF, NIS, título eleitoral, etc), data de nascimento, situação civil, endereço, contatos (telefone, e-mail, etc.), filiação, nome social. |
+|  | Conjunto de informações |  |
+| R02 | Definição | Situação de regularidade com a APF de Pessoas FISICAS. Exemplo: CPF, dívida ativa, certificados, certidões, alvarás, etc. Deverá incluir tipo de regularidade (qual alvará, permissão, etc.), situação (regular, irregular), validade (início e fim, se houver), nome e CPF. |
+|  | Conjunto de informações |  |
+| R03 | Definição | Beneficiários de programas sociais do governo. Informações completas sobre beneficiários de programa social do governo. |
+|  | Conjunto de informações |  |
 
 Obs: \*1 Conforme Regras Gerais (item 5.1.4), na Categoria Ampla, a identificação de pessoas é com CPF mascarado. Já nas categorias Restrita e Específica, ela contém o CPF completo e demais identificações disponíveis.
 
-<table><tr></tr><tr><td><p>ESPECÍFICA</p></td></tr><tr><td><p>Cod</p></td><td><p>Subcategoria</p></td></tr><tr><td><p>E01</p></td><td><p>Definição</p></td><td><p>Informações com restrições legais sobre o compartilhamento intra governo. Informações cujas restrições legais de controle de acesso façam restrições a compartilhamentos com outros órgãos do governo. Exemplo: CTN restringe acesso a servidores da Fazenda Pública.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr><tr><td><p>E02</p></td><td><p>Definição</p></td><td><p>Segurança pública. Informações que comprometam a segurança pública.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr><tr><td><p>E03</p></td><td><p>Definição</p></td><td><p>Segurança nacional. Informações que comprometam a segurança nacional.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr><tr><td><p>E04</p></td><td><p>Definição</p></td><td><p>Informações internas de sistemas. Informações internas de sistemas que possam ter implicações sobre segurança, incluindo número IP, logs, etc.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr><tr><td><p>E05</p></td><td><p>Definição</p></td><td><p>Informações que coloque pessoas em risco. Informações que coloque pessoas em situação de risco, incluindo quantidade de fiscais em postos de fiscalização, localização de bens confiscados, beneficiados do programa de proteção a testemunha, etc.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td><p></p></td></tr><tr><td><p>E06</p></td><td><p>Definição</p></td><td><p>Informações médicas. Informações relativas a saúde do cidadão identificado.</p></td></tr><tr><td></td><td><p>Conjunto de informações</p></td><td></td></tr></table>
+| ESPECÍFICA |  |  |
+| --- | --- | --- |
+| Cod | Subcategoria |  |
+| E01 | Definição | Informações com restrições legais sobre o compartilhamento intra governo. Informações cujas restrições legais de controle de acesso façam restrições a compartilhamentos com outros órgãos do governo. Exemplo: CTN restringe acesso a servidores da Fazenda Pública. |
+|  | Conjunto de informações |  |
+| E02 | Definição | Segurança pública. Informações que comprometam a segurança pública. |
+|  | Conjunto de informações |  |
+| E03 | Definição | Segurança nacional. Informações que comprometam a segurança nacional. |
+|  | Conjunto de informações |  |
+| E04 | Definição | Informações internas de sistemas. Informações internas de sistemas que possam ter implicações sobre segurança, incluindo número IP, logs, etc. |
+|  | Conjunto de informações |  |
+| E05 | Definição | Informações que coloque pessoas em risco. Informações que coloque pessoas em situação de risco, incluindo quantidade de fiscais em postos de fiscalização, localização de bens confiscados, beneficiados do programa de proteção a testemunha, etc. |
+|  | Conjunto de informações |  |
+| E06 | Definição | Informações médicas. Informações relativas a saúde do cidadão identificado. |
+|  | Conjunto de informações |  |
 
 7\. ROTEIRO PARA PUBLICAÇÃO DE REGRAS DE COMPARTILHAMENTO PELOS ÓRGÃOS
 
@@ -407,11 +458,21 @@ Os órgãos deverão publicar sua própria versão de Regras para Compartilhamen
 
 Estão previstas 3 versões do documento, cada versão com uma ampliação do conteúdo.
 
-<table><tr></tr><tr><td><p>Versão</p></td><td><p>Data</p></td><td><p>Obs</p></td></tr><tr><td><p>1ª versão</p></td><td><p>08/04/2020</p></td><td><p>Seguindo o art. 4º do Decreto nº 10.046, de 2019.</p></td></tr><tr><td><p>2ª versão</p></td><td><p>08/07/2020</p></td><td><p>90 dias após a data de publicação das diretrizes do órgão.</p></td></tr><tr><td><p>3ª versão</p></td><td><p>08/10/2020</p></td><td><p>180 dias após a data de publicação das diretrizes do órgão.</p></td></tr></table>
+| Versão | Data | Obs |
+| --- | --- | --- |
+| 1ª versão | 08/04/2020 | Seguindo o art. 4º do Decreto nº 10.046, de 2019. |
+| 2ª versão | 08/07/2020 | 90 dias após a data de publicação das diretrizes do órgão. |
+| 3ª versão | 08/10/2020 | 180 dias após a data de publicação das diretrizes do órgão. |
 
 Conteúdo previstos para as versões.
 
-<table><tr></tr><tr><td><p>Conteúdo</p></td><td><p>1ª versão</p></td><td><p>2ª versão</p></td><td><p>3ª versão</p></td></tr><tr><td><p>Instruções e Contato para Compartilhamento Restrito</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>Instruções e Contato para Compartilhamento Específico</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>Categorização de conjuntos de informações</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>Categorização de maios acessos</p></td><td><p>--</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>Categorização de atributos tabelas</p></td><td><p>--</p></td><td><p>--</p></td><td><p>X</p></td></tr></table>
+| Conteúdo | 1ª versão | 2ª versão | 3ª versão |
+| --- | --- | --- | --- |
+| Instruções e Contato para Compartilhamento Restrito | X | X | X |
+| Instruções e Contato para Compartilhamento Específico | X | X | X |
+| Categorização de conjuntos de informações | X | X | X |
+| Categorização de maios acessos | -- | X | X |
+| Categorização de atributos tabelas | -- | -- | X |
 
 A descrição desses conteúdos está detalhada a seguir.
 

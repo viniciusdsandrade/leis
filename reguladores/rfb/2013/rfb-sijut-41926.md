@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41926/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41926/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41926"
-sha256_texto: "64d55a6a946e2ea03253f7ad005f74522e504990c29ecbe2ea879838b9bfef63"
+sha256_texto: "7dc03a291fb31588101f10287ef9682bce4da0f795fc389bb30fa247af8bcdf5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 78, de 14 de maio de 2013
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU-PR, no uso da competê
 
 **Art. 1º.** Com fundamento no artigo 810 do Decreto nº 6.759, de 2009, alterado pelo Decreto nº 7.213, de 2010, ficam inscritas no Registro de Despachante Aduaneiro, com sua automática exclusão do Registro de Ajudante as seguintes pessoas físicas:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>JOÃO BATISTA DE OLIVEIRA </p>    </td>    <td>    <p>598.845.339-20 </p>    </td>    <td>    <p>12457.723.517/2013-14 </p>    </td>   </tr>   <tr>    <td>    <p>SILVIO LORENZO CRISTALDO </p>    </td>    <td>    <p>968.291.419-15 </p>    </td>    <td>    <p>12457.724.483/2013-85 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| JOÃO BATISTA DE OLIVEIRA | 598.845.339-20 | 12457.723.517/2013-14 |
+| SILVIO LORENZO CRISTALDO | 968.291.419-15 | 12457.724.483/2013-85 |
 
 **Art. 2º.** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

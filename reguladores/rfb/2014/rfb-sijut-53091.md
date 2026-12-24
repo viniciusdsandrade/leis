@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53091/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53091/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53091"
-sha256_texto: "ac825087103fb01c28aca1ccbf54920f5bb4818a53a5b81a04d242b5dc9c611f"
+sha256_texto: "2a446f8e4cd823f19a3622ea862718bc8648e516f8c283865c34deae302c7782"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 30, de 3 de junho de 2014
@@ -31,6 +31,8 @@ O Delegado da Receita Federal do Brasil em Joaçaba - Santa Catarina, no uso das
 
 **Art. 4º** Este ato entra em vigor na data de sua publicação.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica</p>  		</td>  		<td>  			<p>CNPJ  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>J.  			Maciel e Cia Ltda. – EPP</p>  		</td>  		<td>  			<p>05.569.195/0001-09</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica | CNPJ Nº |
+| --- | --- |
+| J. Maciel e Cia Ltda. – EPP | 05.569.195/0001-09 |
 
 OTTO MARESCH

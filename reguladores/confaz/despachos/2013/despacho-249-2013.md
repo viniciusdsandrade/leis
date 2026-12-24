@@ -25,6 +25,10 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 249 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p> </p> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>Help Informática Comercio e serviços Ltda</p> </td> <td> <p>00.767.767/0001-40</p> </td> <td> <p>Rua Leonardo Mora, nº 1451 Lojas 02 e 03</p> <p>Bairro: Meireles</p> <p>Fortaleza/CE</p> <p>CEP: 60.170-040</p> </td> </tr><tr><td> <p>IMATECH COMERCIO DE COMPUTADORES LTDA</p> </td> <td> <p>07.012.039/0001-78</p> </td> <td> <p>Rua Santos Dumont, n° 412</p> <p>Bairro: Centro</p> <p>Iguatu/CE</p> <p>CEP: 63.500-000</p> </td> </tr><tr><td> <p>JORGE NEHMI COMERCIO DE COMPUTADORES LTDA</p> </td> <td> <p>07.206.059/0001-80</p> </td> <td> <p>Rua: Princesa Isabel  nº 217</p> <p>Bairro: Nova Itapira</p> <p>Itapira /SP</p> <p>CEP: 13.974-216</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| Help Informática Comercio e serviços Ltda | 00.767.767/0001-40 | Rua Leonardo Mora, nº 1451 Lojas 02 e 03<br>Bairro: Meireles<br>Fortaleza/CE<br>CEP: 60.170-040 |
+| IMATECH COMERCIO DE COMPUTADORES LTDA | 07.012.039/0001-78 | Rua Santos Dumont, n° 412<br>Bairro: Centro<br>Iguatu/CE<br>CEP: 63.500-000 |
+| JORGE NEHMI COMERCIO DE COMPUTADORES LTDA | 07.206.059/0001-80 | Rua: Princesa Isabel nº 217<br>Bairro: Nova Itapira<br>Itapira /SP<br>CEP: 13.974-216 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

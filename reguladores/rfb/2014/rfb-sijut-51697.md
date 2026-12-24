@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51697/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51697/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51697"
-sha256_texto: "ebc552f7afb6a29cba4fa97466ddeefdffbc03689a17a9089b8f7c0ea2569306"
+sha256_texto: "8b33b5156209f86db647a50521ed2dda7f997c4624484d75264d6648e747648e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 23, de 9 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA/SC, no uso da competência c
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>JAQUELINE MARTARELLO</p>    </td>    <td>    <p>008.564.849-38</p>    </td>   </tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| JAQUELINE MARTARELLO | 008.564.849-38 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -45,4 +45,6 @@ ARNALDO CORREIA DE MEDEIROS
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL A SER RESTABELECIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>280680</p></td>      <td rowspan="1" colspan="1"><p>SÃO DOMINGOS</p></td>      <td rowspan="1" colspan="1"><p>7562179</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>111284</p></td>      <td rowspan="1" colspan="1"><p>CAPS I</p></td>      <td rowspan="1" colspan="1"><p>06.16 - CAPS I</p></td>      <td rowspan="1" colspan="1"><p>R$ 339.660,00</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL A SER RESTABELECIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SE | 280680 | SÃO DOMINGOS | 7562179 | MUNICIPAL | 111284 | CAPS I | 06.16 - CAPS I | R$ 339.660,00 |

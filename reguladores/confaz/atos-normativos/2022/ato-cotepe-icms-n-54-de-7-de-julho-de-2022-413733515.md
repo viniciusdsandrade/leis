@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Fazenda do Cear
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>Unidade Federada</strong>:<strong>CEARÁ</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ITEM</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>INSCRIÇÃO ESTADUAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>RAZÃO SOCIAL</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>36.093.991/0002-22</p></td>      <td rowspan="1" colspan="1"><p>07.030.868-3</p></td>      <td rowspan="1" colspan="1"><p>3R FAZENDA BELÉM S/A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>Unidade Federada</strong>:<strong>CEARÁ</strong></td></tr>
+<tr><td><strong>ITEM</strong></td><td><strong>UF</strong></td><td><strong>CNPJ</strong></td><td><strong>INSCRIÇÃO ESTADUAL</strong></td><td><strong>RAZÃO SOCIAL</strong></td></tr>
+<tr><td>8</td><td>CE</td><td>36.093.991/0002-22</td><td>07.030.868-3</td><td>3R FAZENDA BELÉM S/A</td></tr>
+</table>
 
 ".
 

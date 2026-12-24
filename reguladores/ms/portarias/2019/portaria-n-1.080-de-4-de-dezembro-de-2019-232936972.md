@@ -43,7 +43,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO GRANDE DO NORTE
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 21 19 RN 02</p></td></tr><tr><td><p>I - denominação: Casa de Saúde São Lucas</p></td></tr><tr><td><p>II - CNPJ: 08.319.329/0001-21</p></td></tr><tr><td><p>III - CNES: 2654016</p></td></tr><tr><td><p>IV - endereço: Rua Maxaranguape, nº 614, Bairro: Tirol, Natal/RN, CEP: 59.020-160.</p></td></tr></table>
+Nº do SNT: 2 21 19 RN 02
+
+I - denominação: Casa de Saúde São Lucas
+
+II - CNPJ: 08.319.329/0001-21
+
+III - CNES: 2654016
+
+IV - endereço: Rua Maxaranguape, nº 614, Bairro: Tirol, Natal/RN, CEP: 59.020-160.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -55,7 +63,17 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO GRANDE DO NORTE
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 21 19 RN 03</p></td></tr><tr><td><p>I - responsável técnico: Henrique Eduardo Macedo Fonseca, hematologista e oncologista, CRM 2986;</p></td></tr><tr><td><p>II - membro: Kleber Giovanni Luz, infectologista, CRM 2602;</p></td></tr><tr><td><p>III - membro: Roberto Duarte Galvão, cirurgião geral, CRM 2071;</p></td></tr><tr><td><p>IV - membro: Valéria Soraya de Farias Sales, imunologista, CRM 3103;</p></td></tr><tr><td><p>V - membro: Elka Antunes Falcão de Medeiros, enfermeira oncológica, COREN 61822.</p></td></tr></table>
+Nº do SNT: 1 21 19 RN 03
+
+I - responsável técnico: Henrique Eduardo Macedo Fonseca, hematologista e oncologista, CRM 2986;
+
+II - membro: Kleber Giovanni Luz, infectologista, CRM 2602;
+
+III - membro: Roberto Duarte Galvão, cirurgião geral, CRM 2071;
+
+IV - membro: Valéria Soraya de Farias Sales, imunologista, CRM 3103;
+
+V - membro: Elka Antunes Falcão de Medeiros, enfermeira oncológica, COREN 61822.
 
 **Art. 3°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

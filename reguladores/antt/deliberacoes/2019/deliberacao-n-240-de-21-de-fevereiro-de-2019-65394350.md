@@ -41,4 +41,8 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>EXPRESSO FÊNIX VIAÇÃO LTDA.</p></td><td><p>05.849.495/0001-41</p></td><td><p>268</p></td></tr><tr><td><p>TRANS ISAAK TUIRISMO LTDA.</p></td><td><p>76.664.986/0001-66</p></td><td><p>269</p></td></tr><tr><td><p>UNIÃO TRANSPORTE INTERESTADUAL DE LUXO S.A (ÚTIL)</p></td><td><p>33.337.007/0001-52</p></td><td><p>270</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| EXPRESSO FÊNIX VIAÇÃO LTDA. | 05.849.495/0001-41 | 268 |
+| TRANS ISAAK TUIRISMO LTDA. | 76.664.986/0001-66 | 269 |
+| UNIÃO TRANSPORTE INTERESTADUAL DE LUXO S.A (ÚTIL) | 33.337.007/0001-52 | 270 |

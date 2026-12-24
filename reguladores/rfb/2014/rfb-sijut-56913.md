@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56913/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56913/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56913"
-sha256_texto: "77849288fca162db1dc54b9f47525a8a8c630f044b529fc80d6fcd1f5ffcb300"
+sha256_texto: "4c3d61e27f115ce7c405eb537f4f2a7e7f8540f0f9bf3c36454f975b40beb8b3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 298, de 3 de outubro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 20.268 (vinte mil, duzentos e sessenta e oito) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>20.268</p>  		</td>  		<td>  			<p>1.689</p>  		</td>  		<td>  			<p>Johnnie  			Walker Red Label</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas com 12 garrafas de 500 ml 40 GL idade até  			8 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 20.268 | 1.689 | Johnnie Walker Red Label | Uísque escocês em caixas com 12 garrafas de 500 ml 40 GL idade até 8 anos. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

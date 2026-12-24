@@ -33,4 +33,24 @@ CAIO VIEIRA DE MELO
 
 LOCALIZAÇÃO DAS GERÊNCIAS REGIONAIS E DAS AGÊNCIAS REGIONAIS DA SUPERINTENDÊNCIA REGIONAL DO TRABALHO NO ESTADO DO CEARÁ.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>SUPERINTENDÊNCIA REGIONAL DO TRABALHO</p></td><td><p>GERÊNCIA REGIONAL DO TRABALHO</p></td><td><p>AGÊNCIA REGIONAL</p></td></tr><tr><td><p>Ceará</p></td><td></td><td><p>Caucaia</p></td></tr><tr><td></td><td></td><td><p>Fortaleza I</p></td></tr><tr><td></td><td></td><td><p>Fortaleza II</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td><p>Crato</p></td><td><p>Iguaçu</p></td></tr><tr><td></td><td></td><td><p>Juazeiro do Norte</p></td></tr><tr><td></td><td></td><td><p>Mombaça</p></td></tr><tr><td></td><td></td><td><p>Várzea Alegre</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td><p>Maracanaú</p></td><td><p>Aracati</p></td></tr><tr><td></td><td></td><td><p>Baturité</p></td></tr><tr><td></td><td></td><td><p>Canindé</p></td></tr><tr><td></td><td></td><td><p>São Gonçalo do Amarante</p></td></tr><tr><td></td><td></td><td><p>Limoeiro do Norte</p></td></tr><tr><td></td><td></td><td><p>Maranguape</p></td></tr><tr><td></td><td></td><td><p>Quixeramobim</p></td></tr><tr><td></td><td></td><td><p>Russas</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td><p>Sobral</p></td><td><p>Camocim</p></td></tr><tr><td></td><td></td><td><p>Crateús</p></td></tr><tr><td></td><td></td><td><p>Itapipoca</p></td></tr></table>
+| UF | MUNICÍPIO |  |
+| --- | --- | --- |
+| SUPERINTENDÊNCIA REGIONAL DO TRABALHO | GERÊNCIA REGIONAL DO TRABALHO | AGÊNCIA REGIONAL |
+| Ceará |  | Caucaia |
+|  |  | Fortaleza I |
+|  |  | Fortaleza II |
+|  | Crato | Iguaçu |
+|  |  | Juazeiro do Norte |
+|  |  | Mombaça |
+|  |  | Várzea Alegre |
+|  | Maracanaú | Aracati |
+|  |  | Baturité |
+|  |  | Canindé |
+|  |  | São Gonçalo do Amarante |
+|  |  | Limoeiro do Norte |
+|  |  | Maranguape |
+|  |  | Quixeramobim |
+|  |  | Russas |
+|  | Sobral | Camocim |
+|  |  | Crateús |
+|  |  | Itapipoca |

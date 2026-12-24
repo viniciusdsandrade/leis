@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, no art.1º da Portaria nº 10.034, de 08 de novembro de 2019, os modelos de produto a seguir:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Aparelho para controle da vazão de líquidos, com display LCD e comunicação sem fio baseado em técnica digital.</p></td><td><p>MT35; MT70; MT101; MT102; MT103; MT104; Controller.</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Aparelho para controle da vazão de líquidos, com display LCD e comunicação sem fio baseado em técnica digital. | MT35; MT70; MT101; MT102; MT103; MT104; Controller. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

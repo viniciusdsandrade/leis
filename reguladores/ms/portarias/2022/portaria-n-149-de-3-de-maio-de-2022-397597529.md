@@ -37,7 +37,11 @@ CÓRNEA/ESCLERA: 24.07
 
 AMAZONAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 11 AM 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Aygara Benita da Silva Souza, CRM 8084-AM.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Lucas Ribeiro Novellino, CRM 9410-AM.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 11 AM 01
+
+VI - membro: Aygara Benita da Silva Souza, CRM 8084-AM.
+
+VII - membro: Lucas Ribeiro Novellino, CRM 9410-AM.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 6º da Portaria SAES/MS nº 681, de 6 de junho de 2019, publicada no Diário Oficial da União nº 111, de 11 de junho de 2019, seção 1, página 61, o membro a seguir:
 
@@ -45,7 +49,9 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 04 SP 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Huda Maria Noujaim, cirurgiã geral, CRM 84044-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 04 SP 34
+
+VIII - membro: Huda Maria Noujaim, cirurgiã geral, CRM 84044-SP.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 6º da Portaria SAES/MS nº 1.343, de 22 de novembro de 2019, publicada no Diário Oficial da União nº 228, de 26 de novembro de 2019, seção 1, página 54, o membro a seguir:
 
@@ -57,7 +63,9 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 19 DF 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Vinícius Burnett Aboud Souza da Eira, hematologista, CRM 23144-DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 19 DF 11
+
+V - membro: Vinícius Burnett Aboud Souza da Eira, hematologista, CRM 23144-DF.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada no art. 2º da Portaria SAES/MS nº 356, de 31 de março de 2021, publicada no Diário Oficial da União nº 66, de 9 de abril de 2021, seção 1, página 185, o membro a seguir:
 
@@ -65,7 +73,9 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 02 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Gabriel Ramos Jabur, cirurgião aparelho digestivo, CRM 25126-PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 02 PR 05
+
+XII - membro: Gabriel Ramos Jabur, cirurgião aparelho digestivo, CRM 25126-PR.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

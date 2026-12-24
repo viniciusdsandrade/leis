@@ -141,4 +141,144 @@ CLAUDIO SECCHIN
 
 CLASSIFICAÇÃO DAS NORMAS REGULAMENTADORAS
 
-<table><tr></tr><tr><td><p>Norma</p></td><td><p>Classificação da NR</p></td><td><p>Classificação dos Anexos</p></td></tr><tr><td><p>NR-01</p></td><td><p>NR Geral</p></td><td><p></p></td></tr><tr><td><p>NR-02</p></td><td><p>NR Geral</p></td><td><p></p></td></tr><tr><td><p>NR-03</p></td><td><p>NR Geral</p></td><td><p></p></td></tr><tr><td><p>NR-04</p></td><td><p>NR Geral</p></td><td><p></p></td></tr><tr><td><p>NR-05</p></td><td><p>NR Geral</p></td><td><p></p></td></tr><tr><td><p>NR-06</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>Anexo I</p></td><td><p>NR Especial</p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo II</p></td><td><p>Excluído</p></td><td><p></p></td></tr><tr><td><p>Anexo III</p></td><td><p>Excluído</p></td><td><p></p></td></tr><tr><td><p>NR-07</p></td><td><p>NR Geral</p></td><td><p></p></td></tr><tr><td><p>Quadro I</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo do Quadro I</p></td><td><p></p></td><td><p>Tipo 3</p></td></tr><tr><td><p>Quadro II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo I do Quadro II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo II do Quadro II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Quadro III</p></td><td><p></p></td><td><p>Tipo 3</p></td></tr><tr><td><p>NR-08</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>NR-09</p></td><td><p>NR Geral</p></td><td><p></p></td></tr><tr><td><p>Anexo 1</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 2</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>NR-10</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>Glossário</p></td><td><p></p></td><td><p>Tipo 3</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo III</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>NR-11</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>Anexo 1</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>NR-12</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>Anexo I</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo III</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo IV</p></td><td><p></p></td><td><p>Tipo 3</p></td></tr><tr><td><p>Anexo V</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Anexo VI</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Anexo VII</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Anexo VIII</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Anexo IX</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Anexo X</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Anexo XI</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Anexo XII</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>NR-13</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>Anexo I</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>NR-14</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>NR-15</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>Anexo 1</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 2</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 3</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Quadro 1</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Quadro 2</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Quadro 3</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 4</p></td><td><p></p></td><td><p>REVOGADO</p></td></tr><tr><td><p>Anexo 5</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 6</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo A</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo B</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo C</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 7</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 8</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 9</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 10</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 11</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 12</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo I</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo III</p></td><td><p></p></td><td><p>Tipo 3</p></td></tr><tr><td><p>Anexo 13</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 13-A</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 14</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>NR-16</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>Anexo 1</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 2</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 3</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 4</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo 5</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo (*)</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>NR-17</p></td><td><p>NR Geral</p></td><td><p></p></td></tr><tr><td><p>NR-17 - ANEXO I</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>NR-17 - ANEXO II</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>NR-18</p></td><td><p>NR Setorial</p></td><td><p></p></td></tr><tr><td><p>Anexo I</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>REVOGADO</p></td></tr><tr><td><p>Anexo III</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo IV</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>NR-19</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>Anexo I</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>NR-20</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>Anexo I</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo III</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>NR-21</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>NR-22</p></td><td><p>NR Setorial</p></td><td><p></p></td></tr><tr><td><p>Quadros Anexos</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo III</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>NR-23</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>NR-24</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>NR-25</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>NR-26</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>NR-27</p></td><td><p>Revogada</p></td><td><p></p></td></tr><tr><td><p>NR-28</p></td><td><p>NR Geral</p></td><td><p></p></td></tr><tr><td><p>Anexo I</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo I-A</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>NR-29</p></td><td><p>NR Setorial</p></td><td><p></p></td></tr><tr><td><p>Anexo I</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo III</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo IV</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo V</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo VI</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo VII</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo VIII</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo IX</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>NR-30</p></td><td><p>NR Setorial</p></td><td><p></p></td></tr><tr><td><p>Anexo I e apêndices</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Anexo II e seus quadros</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>NR-31</p></td><td><p>NR Setorial</p></td><td><p></p></td></tr><tr><td><p>Anexo I</p></td><td><p></p></td><td><p>Tipo 3</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo III</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo IV</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>NR-32</p></td><td><p>NR Setorial</p></td><td><p></p></td></tr><tr><td><p>Anexo I</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo III</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>NR-33</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>Anexo I</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 3</p></td></tr><tr><td><p>Anexo III</p></td><td><p></p></td><td><p>Tipo 3</p></td></tr><tr><td><p>NR-34</p></td><td><p>NR Setorial</p></td><td><p></p></td></tr><tr><td><p>Anexo I</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>NR-35</p></td><td><p>NR Especial</p></td><td><p></p></td></tr><tr><td><p>Anexo I</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 1</p></td></tr><tr><td><p>NR-36</p></td><td><p>NR Setorial</p></td><td><p></p></td></tr><tr><td><p>Anexo I</p></td><td><p></p></td><td><p>Tipo 3</p></td></tr><tr><td><p>Anexo II</p></td><td><p></p></td><td><p>Tipo 2</p></td></tr></table>
+| Norma | Classificação da NR | Classificação dos Anexos |
+| --- | --- | --- |
+| NR-01 | NR Geral |  |
+| NR-02 | NR Geral |  |
+| NR-03 | NR Geral |  |
+| NR-04 | NR Geral |  |
+| NR-05 | NR Geral |  |
+| NR-06 | NR Especial |  |
+| Anexo I | NR Especial | Tipo 1 |
+| Anexo II | Excluído |  |
+| Anexo III | Excluído |  |
+| NR-07 | NR Geral |  |
+| Quadro I |  | Tipo 1 |
+| Anexo do Quadro I |  | Tipo 3 |
+| Quadro II |  | Tipo 1 |
+| Anexo I do Quadro II |  | Tipo 1 |
+| Anexo II do Quadro II |  | Tipo 1 |
+| Quadro III |  | Tipo 3 |
+| NR-08 | NR Especial |  |
+| NR-09 | NR Geral |  |
+| Anexo 1 |  | Tipo 1 |
+| Anexo 2 |  | Tipo 2 |
+| NR-10 | NR Especial |  |
+| Glossário |  | Tipo 3 |
+| Anexo II |  | Tipo 1 |
+| Anexo III |  | Tipo 1 |
+| NR-11 | NR Especial |  |
+| Anexo 1 |  | Tipo 2 |
+| NR-12 | NR Especial |  |
+| Anexo I |  | Tipo 1 |
+| Anexo II |  | Tipo 1 |
+| Anexo III |  | Tipo 1 |
+| Anexo IV |  | Tipo 3 |
+| Anexo V |  | Tipo 2 |
+| Anexo VI |  | Tipo 2 |
+| Anexo VII |  | Tipo 2 |
+| Anexo VIII |  | Tipo 2 |
+| Anexo IX |  | Tipo 2 |
+| Anexo X |  | Tipo 2 |
+| Anexo XI |  | Tipo 2 |
+| Anexo XII |  | Tipo 2 |
+| NR-13 | NR Especial |  |
+| Anexo I |  | Tipo 1 |
+| Anexo II |  | Tipo 1 |
+| NR-14 | NR Especial |  |
+| NR-15 | NR Especial |  |
+| Anexo 1 |  | Tipo 1 |
+| Anexo 2 |  | Tipo 1 |
+| Anexo 3 |  | Tipo 1 |
+| Quadro 1 |  | Tipo 1 |
+| Quadro 2 |  | Tipo 1 |
+| Quadro 3 |  | Tipo 1 |
+| Anexo 4 |  | REVOGADO |
+| Anexo 5 |  | Tipo 1 |
+| Anexo 6 |  | Tipo 1 |
+| Anexo A |  | Tipo 1 |
+| Anexo B |  | Tipo 1 |
+| Anexo C |  | Tipo 1 |
+| Anexo 7 |  | Tipo 1 |
+| Anexo 8 |  | Tipo 1 |
+| Anexo 9 |  | Tipo 1 |
+| Anexo 10 |  | Tipo 1 |
+| Anexo 11 |  | Tipo 1 |
+| Anexo 12 |  | Tipo 1 |
+| Anexo I |  | Tipo 1 |
+| Anexo II |  | Tipo 1 |
+| Anexo III |  | Tipo 3 |
+| Anexo 13 |  | Tipo 1 |
+| Anexo 13-A |  | Tipo 1 |
+| Anexo 14 |  | Tipo 1 |
+| NR-16 | NR Especial |  |
+| Anexo 1 |  | Tipo 1 |
+| Anexo 2 |  | Tipo 1 |
+| Anexo 3 |  | Tipo 1 |
+| Anexo 4 |  | Tipo 1 |
+| Anexo 5 |  | Tipo 1 |
+| Anexo (\*) |  | Tipo 1 |
+| NR-17 | NR Geral |  |
+| NR-17 - ANEXO I |  | Tipo 2 |
+| NR-17 - ANEXO II |  | Tipo 2 |
+| NR-18 | NR Setorial |  |
+| Anexo I |  | Tipo 1 |
+| Anexo II |  | REVOGADO |
+| Anexo III |  | Tipo 1 |
+| Anexo IV |  | Tipo 2 |
+| NR-19 | NR Especial |  |
+| Anexo I |  | Tipo 2 |
+| Anexo II |  | Tipo 1 |
+| NR-20 | NR Especial |  |
+| Anexo I |  | Tipo 1 |
+| Anexo II |  | Tipo 1 |
+| Anexo III |  | Tipo 1 |
+| NR-21 | NR Especial |  |
+| NR-22 | NR Setorial |  |
+| Quadros Anexos |  | Tipo 1 |
+| Anexo II |  | Tipo 1 |
+| Anexo III |  | Tipo 2 |
+| NR-23 | NR Especial |  |
+| NR-24 | NR Especial |  |
+| NR-25 | NR Especial |  |
+| NR-26 | NR Especial |  |
+| NR-27 | Revogada |  |
+| NR-28 | NR Geral |  |
+| Anexo I |  | Tipo 1 |
+| Anexo I-A |  | Tipo 1 |
+| Anexo II |  | Tipo 1 |
+| NR-29 | NR Setorial |  |
+| Anexo I |  | Tipo 1 |
+| Anexo II |  | Tipo 1 |
+| Anexo III |  | Tipo 1 |
+| Anexo IV |  | Tipo 1 |
+| Anexo V |  | Tipo 1 |
+| Anexo VI |  | Tipo 1 |
+| Anexo VII |  | Tipo 1 |
+| Anexo VIII |  | Tipo 1 |
+| Anexo IX |  | Tipo 1 |
+| NR-30 | NR Setorial |  |
+| Anexo I e apêndices |  | Tipo 2 |
+| Anexo II e seus quadros |  | Tipo 2 |
+| NR-31 | NR Setorial |  |
+| Anexo I |  | Tipo 3 |
+| Anexo II |  | Tipo 1 |
+| Anexo III |  | Tipo 1 |
+| Anexo IV |  | Tipo 1 |
+| NR-32 | NR Setorial |  |
+| Anexo I |  | Tipo 1 |
+| Anexo II |  | Tipo 1 |
+| Anexo III |  | Tipo 1 |
+| NR-33 | NR Especial |  |
+| Anexo I |  | Tipo 1 |
+| Anexo II |  | Tipo 3 |
+| Anexo III |  | Tipo 3 |
+| NR-34 | NR Setorial |  |
+| Anexo I |  | Tipo 1 |
+| Anexo II |  | Tipo 1 |
+| NR-35 | NR Especial |  |
+| Anexo I |  | Tipo 2 |
+| Anexo II |  | Tipo 1 |
+| NR-36 | NR Setorial |  |
+| Anexo I |  | Tipo 3 |
+| Anexo II |  | Tipo 2 |

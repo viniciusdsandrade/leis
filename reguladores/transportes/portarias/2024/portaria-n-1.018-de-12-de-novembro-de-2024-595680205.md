@@ -35,14 +35,29 @@ RAFAEL INÁCIO MARQUES VELOSO LEMES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Alagoas</p><p>Processo nº 50000.032717/2023-93</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Alagoas
+
+Processo nº 50000.032717/2023-93
 
 4ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
 Relação dos Empreendimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="1"><p>Trecho/Serviço</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Programa de manutenção, conservação e recuperação de rodovias</p></td>      <td rowspan="1" colspan="1"><p>Rodovias: AL-101/210/410/440 - Conservação Rotineira Rodoviária - Cajueiro (126,50km)</p></td>      <td rowspan="1" colspan="1"><p>1.779.211,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Rodovias: AL-101/105/430/435/465/480 - Conservação Rotineira Rodoviária - Matriz de Camaragibe (199,00km)</p></td>      <td rowspan="1" colspan="1"><p>1.772.692,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>3.551.903,66</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Programa</td><td>Trecho/Serviço</td><td>Valor (R$)</td></tr>
+<tr><td>1</td><td>Programa de manutenção, conservação e recuperação de rodovias</td><td>Rodovias: AL-101/210/410/440 - Conservação Rotineira Rodoviária - Cajueiro (126,50km)</td><td>1.779.211,55</td></tr>
+<tr><td>2</td><td></td><td>Rodovias: AL-101/105/430/435/465/480 - Conservação Rotineira Rodoviária - Matriz de Camaragibe (199,00km)</td><td>1.772.692,11</td></tr>
+<tr><td colspan="3">Total do Programa</td><td>3.551.903,66</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Programas</p></td>      <td rowspan="1" colspan="1"><p>Trecho/Serviço</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Programa de manutenção, conservação e recuperação de rodovias</p></td>      <td rowspan="1" colspan="1"><p>Rodovias: AL-101/210/410/440 - Conservação Rotineira Rodoviária - Cajueiro (126,50km)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1.779.211,55</p></td>      <td rowspan="1" colspan="1"><p>1.779.211,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Rodovias: AL-101/105/430/435/465/480 - Conservação Rotineira Rodoviária - Matriz de Camaragibe (199,00km)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1.772.692.11</p></td>      <td rowspan="1" colspan="1"><p>1.772.692.11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3.551.903,66</p></td>      <td rowspan="1" colspan="1"><p>3.551.903,66</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item</td><td>Programas</td><td>Trecho/Serviço</td><td colspan="4">Trimestre</td><td>Total (R$)</td></tr>
+<tr><td></td><td></td><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>1</td><td>Programa de manutenção, conservação e recuperação de rodovias</td><td>Rodovias: AL-101/210/410/440 - Conservação Rotineira Rodoviária - Cajueiro (126,50km)</td><td>-</td><td>-</td><td>-</td><td>1.779.211,55</td><td>1.779.211,55</td></tr>
+<tr><td>2</td><td></td><td>Rodovias: AL-101/105/430/435/465/480 - Conservação Rotineira Rodoviária - Matriz de Camaragibe (199,00km)</td><td></td><td></td><td></td><td>1.772.692.11</td><td>1.772.692.11</td></tr>
+<tr><td colspan="3">Total Geral</td><td>-</td><td>-</td><td>-</td><td>3.551.903,66</td><td>3.551.903,66</td></tr>
+</table>

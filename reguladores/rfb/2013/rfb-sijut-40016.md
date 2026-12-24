@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40016/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40016/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40016"
-sha256_texto: "64e08bc78307e8432517945c02bb2e4c6119316678bb67cf45d46ff81e5030e2"
+sha256_texto: "f0da375d17738561efec89e1bcc9234a2dd96cfea1203e619adfbb7120ebadcd"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/BSB nº 10, de 7 de março de 2013
@@ -43,4 +43,6 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>01.026.095/0001-85</p>    </td>   </tr>   <tr>    <td>    <p>37.104.726/0001-84</p>    </td>   </tr>  </table>
+01.026.095/0001-85
+
+37.104.726/0001-84

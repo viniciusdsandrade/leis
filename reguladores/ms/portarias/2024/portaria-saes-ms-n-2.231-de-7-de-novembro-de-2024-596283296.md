@@ -45,7 +45,15 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 16 RJ 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: CHN Complexo Hospitalar de Niterói/ IMPAR Serviços Hospitalares SA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.884.855/0012-07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3065634</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua La Salle, nº 12, Bairro: Centro, Niterói/RJ, CEP: 24.020-096.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 16 RJ 03
+
+I - denominação: CHN Complexo Hospitalar de Niterói/ IMPAR Serviços Hospitalares SA
+
+II - CNPJ: 60.884.855/0012-07
+
+III - CNES: 3065634
+
+IV - endereço: Rua La Salle, nº 12, Bairro: Centro, Niterói/RJ, CEP: 24.020-096.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -53,7 +61,23 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 24 PE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: César Henrique Alves Lyra, cirurgião do aparelho digestivo, CRM 14138 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Arthur Foinquinos Krause Gonçalves, cirurgião geral e do aparelho digestivo, CRM 23009 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Sylene Coutinho Rampche de Carvalho, gastroenterologista, CRM 11715 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Leila Maria Moreira Beltrão Pereira, hepatologista, CRM 7585 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Murilo Robson Fabrício do Nascimento, anestesiologista, CRM 23565 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Roberto José Costa Lustosa, cirurgião do aparelho digestivo, CRM 15863 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Rommel Pierre de Negromonte, cirurgião geral e do aparelho digestivo, CRM 15792 - PE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Edgar Vieira do Nascimento, anestesiologista, CRM 17793 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 24 PE 01
+
+I - responsável técnico: César Henrique Alves Lyra, cirurgião do aparelho digestivo, CRM 14138 - PE;
+
+II - membro: Arthur Foinquinos Krause Gonçalves, cirurgião geral e do aparelho digestivo, CRM 23009 - PE;
+
+III - membro: Sylene Coutinho Rampche de Carvalho, gastroenterologista, CRM 11715 - PE;
+
+IV - membro: Leila Maria Moreira Beltrão Pereira, hepatologista, CRM 7585 - PE;
+
+V - membro: Murilo Robson Fabrício do Nascimento, anestesiologista, CRM 23565 - PE;
+
+VI - membro: Roberto José Costa Lustosa, cirurgião do aparelho digestivo, CRM 15863 - PE;
+
+VII - membro: Rommel Pierre de Negromonte, cirurgião geral e do aparelho digestivo, CRM 15792 - PE;
+
+VIII - membro: Edgar Vieira do Nascimento, anestesiologista, CRM 17793 - PE.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -65,7 +89,13 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 20 RJ 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico Leandro Pataro Calvao, hematologista e hemoterapeuta, CRM 52. 704415 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Roberto José Pessoa de Magalhães Filho, hematologista e hemoterapeuta, CRM 52. 679887 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Aline Cury Borchardt, hematologista e hemoterapeuta, CRM 52. 872598 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 20 RJ 20
+
+I - responsável técnico Leandro Pataro Calvao, hematologista e hemoterapeuta, CRM 52. 704415 - RJ;
+
+II - membro: Roberto José Pessoa de Magalhães Filho, hematologista e hemoterapeuta, CRM 52. 679887 - RJ;
+
+III - membro: Aline Cury Borchardt, hematologista e hemoterapeuta, CRM 52. 872598 - RJ.
 
 **Art. 4º** As autorizações concedidas por meio desta Portaria para equipes especializadas e estabelecimentos de saúde terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

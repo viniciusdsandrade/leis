@@ -23,7 +23,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMET
 
 **Art. 1º** Tornar pública a concessão de 01 (uma) bolsa, na modalidade Encomenda, para atendimento da demanda do Termo de Referência "APRIMORAMENTO DA GESTÃO DA PARTICIPAÇÃO DA COORDENAÇÃO GERAL DE ACREDITAÇÃO EM PROJETOS ESTRATÉGICOS DO INMETRO", em consonância com os critérios descritos na Portaria Inmetro nº 303, de 12 de julho de 2023, publicada no DOU de 27/07/2023, seção nº 01, página nº 11.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>BOLSISTA</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL DA BOLSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aline Praia da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-4 100%</p></td>     </tr>    </tbody>   </table>
+| BOLSISTA | NÍVEL DA BOLSA |
+| --- | --- |
+| Aline Praia da Silva | DCT-4 100% |
 
 **Art. 2º** A bolsa terá vigência inicial de até 12 (doze) meses, a contar de 01 de fevereiro de 2024, admitida 1 (uma) renovação por igual período, não ultrapassando o limite de 24 (vinte e quatro) meses conforme previsto em norma vigente e, condicionada à disponibilidade orçamentária e financeira do Inmetro.
 

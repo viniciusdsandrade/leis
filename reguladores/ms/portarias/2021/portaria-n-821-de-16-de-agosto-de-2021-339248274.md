@@ -39,7 +39,9 @@ CÓRNEA/ESCLERA: 24.07
 
 ESPIRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 ES 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Priscila Toledo Caten, oftalmologista, CRM 12682 - ES.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 21 ES 02
+
+I - responsável técnico: Priscila Toledo Caten, oftalmologista, CRM 12682 - ES.
 
 **Art. 2º** A autorização concedida por meio desta Portaria - à equipe de saúde especializada - terá validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

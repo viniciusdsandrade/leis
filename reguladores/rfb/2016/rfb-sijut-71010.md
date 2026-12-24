@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71010/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71010/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71010"
-sha256_texto: "cb6cfc2c0f6bbb3506ba1f765fc05a6057c2bf9cea5dbd2b71260888e04a419a"
+sha256_texto: "f1e7ffea12d86b03d709d08a16bace197e2c31c627aee8961f4c1ea15412b4fd"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 8, de 18 de janeiro de 2016
@@ -27,7 +27,9 @@ O CHEFE DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVIDADE FISCAL
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial   			</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Total  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHISKY  			CUTTY SARK   			</p>  		</td>  		<td>  			<p>900  			cx com 12 garrafas de 1000ml</p>  		</td>  		<td>  			<p>10.800</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Total de Unidades |
+| --- | --- | --- |
+| WHISKY CUTTY SARK | 900 cx com 12 garrafas de 1000ml | 10.800 |
 
 **Artigo 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

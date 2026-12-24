@@ -35,7 +35,8 @@ Altera o Ato COTEPE/ICMS 09/08, que dispõe sobre as especificações técnicas 
 
 **Art. 4º** A descrição do campo 17 do registro C100 que passa a ser:
 
-<table><tr><td>      <p>               17        </p><p></p>                  </td>     <td>      <p>               IND_FRT        </p><p></p>                  </td>     <td>      <p>       Indicador do tipo do frete:      </p>      <p>       0- Por conta do emitente;      </p>      <p>       1- Por conta do destinatário/remetente;      </p>      <p>       2- Por conta de terceiros;      </p>      <p>       9- Sem frete.      </p>     </td>     <td>      <p>               C        </p><p></p>                  </td>     <td>      <p>               001*        </p><p></p>                  </td>     <td>      <p>               -        </p><p></p>                  </td>    </tr></table>
+| 17 | IND\_FRT | Indicador do tipo do frete:<br>0- Por conta do emitente;<br>1- Por conta do destinatário/remetente;<br>2- Por conta de terceiros;<br>9- Sem frete. | C | 001\* | - |
+| --- | --- | --- | --- | --- | --- |
 
 **Art. 5º** O nome do campo 14 do registro D510, do campo 08 do registro D590, do campo 13 do registro D610, do campo 08 do registro D690 e do campo 08 do registro D696, para “VL\_BC\_ICMS\_UF”.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51267/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51267/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51267"
-sha256_texto: "3dce067a79e6052033475794c3597c425ec894980f5e45311382d10a0bcffa9c"
+sha256_texto: "e747b7a848bc2858fb0a610167f488e36eb6c18e521bfc64ec12c0bc20e5ff6b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Sufis nº 15, de 11 de agosto de 2010
@@ -25,7 +25,11 @@ O SUBSECRETÁRIO DE FISCALIZAÇÃO SECRETARIA DA RECEITA FEDERAL DO BRASIL SUBST
 
 **Art. 1º** O enquadramento fiscal de marcas de cigarro da empresa SOUZA CRUZ S.A., CNPJ Nº 33.009.911/0001-39, é o constante da seguinte tabela:
 
-<table>   <tr>    <td>    <p>Classe    Fiscal </p>    </td>    <td>    <p>Embalagem    </p>    </td>    <td>    <p>Marca    Comercial </p>    </td>    <td>    <p>Versão </p>    </td>    <td>    <p>Vigência    </p>    </td>   </tr>   <tr>    <td>    <p>III-R </p>    </td>    <td>    <p>Rígida </p>    </td>    <td>    <p>Dunhill </p>    </td>    <td>    <p>Nanocut Blonde Blend KS SS</p>    </td>    <td>    <p>29/6/2010    </p>    </td>   </tr>   <tr>    <td>    <p>III-R </p>    </td>    <td>    <p>Rígida </p>    </td>    <td>    <p>Dunhill </p>    </td>    <td>    <p>Nanocut Black KS SS </p>    </td>    <td>    <p>29/6/2010    </p>    </td>   </tr>   <tr>    <td>    <p>III-R </p>    </td>    <td>    <p>Rígida </p>    </td>    <td>    <p>Dunhill </p>    </td>    <td>    <p>Nanocut Red KS SS </p>    </td>    <td>    <p>29/6/2010 </p>    </td>   </tr>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-R | Rígida | Dunhill | Nanocut Blonde Blend KS SS | 29/6/2010 |
+| III-R | Rígida | Dunhill | Nanocut Black KS SS | 29/6/2010 |
+| III-R | Rígida | Dunhill | Nanocut Red KS SS | 29/6/2010 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

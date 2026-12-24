@@ -41,7 +41,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 24 MG 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Clinica Oftalmologica Dr Luciano Nasser LTDA - Laser Center</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 16.841.183/0002-99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 9788999</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: R. São Francisco, nº 710, Bairro: Centro, Montes Claros/MG, CEP: 39.400-048.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 24 MG 03
+
+I - denominação: Clinica Oftalmologica Dr Luciano Nasser LTDA - Laser Center
+
+II - CNPJ: 16.841.183/0002-99
+
+III - CNES: 9788999
+
+IV - endereço: R. São Francisco, nº 710, Bairro: Centro, Montes Claros/MG, CEP: 39.400-048.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificadas:
 
@@ -49,7 +57,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 MG 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Luciano Solia Nasser, oftalmologista, CRM 38075 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 MG 05
+
+I - responsável técnico: Luciano Solia Nasser, oftalmologista, CRM 38075 - MG.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56044/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56044/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56044"
-sha256_texto: "87dbefeefa9c6ce33c0d3b6325958667329e350238448049157a6614e83f1e35"
+sha256_texto: "6c7ae533f52b2e6ee115e65547376e5d296a041e1838bea1d6e636ab01dc4596"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 20, de 5 de setembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DE PONTA GROSSA – PR, no uso das atribuições q
 
 Artigo único. Declarar nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por vício no ato cadastral, conforme disposto no artigo 33, inciso II, da IN RFB nº 1.183/2011 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>J  			DO NASCIMENTO EMPREITEIRA DE OBRAS DE ALVENARIA - EPP</p>  		</td>  		<td>  			<p>17.638.902/0001-50</p>  		</td>  		<td>  			<p>13931.720249/2014-80</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO Nº |
+| --- | --- | --- |
+| J DO NASCIMENTO EMPREITEIRA DE OBRAS DE ALVENARIA - EPP | 17.638.902/0001-50 | 13931.720249/2014-80 |
 
 GUSTAVO LUIS HORN

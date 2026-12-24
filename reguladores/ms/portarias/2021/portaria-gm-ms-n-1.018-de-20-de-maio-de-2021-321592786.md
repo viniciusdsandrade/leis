@@ -33,13 +33,17 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitado, como Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia, o estabelecimento de saúde a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO/CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HOSPITAL VICENTINO/ SOCIEDADE BENEFICENTE SÃO CAMILO/ PONTA GROSSA/PR</p></td>      <td rowspan="1" colspan="1"><p>2686759</p></td>      <td rowspan="1" colspan="1"><p>60.975.737/0030-96</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia.</p></td>      <td rowspan="1" colspan="1"><p>25.01</p></td>      <td rowspan="1" colspan="1"><p>155-01 Serviço de Traumatologia e Ortopedia</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO DA HABILITAÇÃO | SERVIÇO/CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| HOSPITAL VICENTINO/ SOCIEDADE BENEFICENTE SÃO CAMILO/ PONTA GROSSA/PR | 2686759 | 60.975.737/0030-96 | Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia. | 25.01 | 155-01 Serviço de Traumatologia e Ortopedia |
 
 **Art. 2º** Fica excluído o código de habilitação 25.01 - Unidades de Assistência de Alta Complexidade em Traumatologia e Ortopedia - do Hospital Vicentino/PR.
 
 **Art. 3º** Fica habilitado, como Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia, o estabelecimento de saúde a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO/ CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HOSPITAL METROPOLITANA DE SARANDI/ REDE DE ASSISTENCIA À SAUDE METROPOLITANA/ SARANDI/PR</p></td>      <td rowspan="1" colspan="1"><p>2825589</p></td>      <td rowspan="1" colspan="1"><p>05.550.451/0001-16</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia.</p></td>      <td rowspan="1" colspan="1"><p>25.01</p></td>      <td rowspan="1" colspan="1"><p>155-01 Serviço de Traumatologia e Ortopedia</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO DA HABILITAÇÃO | SERVIÇO/ CLASSIFICAÇÃO |
+| --- | --- | --- | --- | --- | --- |
+| HOSPITAL METROPOLITANA DE SARANDI/ REDE DE ASSISTENCIA À SAUDE METROPOLITANA/ SARANDI/PR | 2825589 | 05.550.451/0001-16 | Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia. | 25.01 | 155-01 Serviço de Traumatologia e Ortopedia |
 
 **Art. 4°** Fica estabelecido que o custeio dessa habilitação dar-se-á por meio de remanejamento de recursos do Teto de Média e Alta Complexidade do gestor Estadual.
 

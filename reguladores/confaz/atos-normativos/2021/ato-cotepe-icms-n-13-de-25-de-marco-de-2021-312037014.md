@@ -25,7 +25,9 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 183ª Reunião Ord
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - Matriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>151</p></td>      <td rowspan="1" colspan="1"><p>VERO S/A</p></td>      <td rowspan="1" colspan="1"><p>31.748.174/0001-60</p></td>      <td rowspan="1" colspan="1"><p>São Paulo - SP</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>     </tr>    </tbody>   </table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 151 | VERO S/A | 31.748.174/0001-60 | São Paulo - SP | MG |
 
 ".
 

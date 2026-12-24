@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45831/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45831/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45831"
-sha256_texto: "df235a6aad520e8e9d750b0023539957170f986abfcf096dad0c98dcbf7f4c24"
+sha256_texto: "c07e2429aa5c84bb5597dfbba3029f9c05161b167764b7cd8917c8efe2e55ec5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 15, de 14 de junho de 2013
@@ -27,7 +27,11 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL EM FRANCA, no uso das atribuições que lh
 
 Nome: GUSTAVO HENRIQUE PARPINELLI
 
-<table>   <tr>    <td>    <p>CPFs    CANCELADOS </p>    </td>   </tr>   <tr>    <td>    <p>446.669.578-47    </p>    </td>   </tr>   <tr>    <td>    <p>138.055.946-40    </p>    </td>   </tr>  </table>
+CPFs CANCELADOS
+
+446.669.578-47
+
+138.055.946-40
 
 Motivo: Multiplicidade de Inscrição/Decisão Administrativa.
 

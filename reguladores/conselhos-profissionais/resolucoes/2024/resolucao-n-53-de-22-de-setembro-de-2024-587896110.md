@@ -77,4 +77,16 @@ ANEXO ÚNICO
 
 TABELA DE VALORES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - CONSELHEIRO E COLABORADOR EVENTUAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Diária para atividade no Estado do Rio Grande do Sul:</p></td>      <td rowspan="1" colspan="1"><p>R$ 830,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Diária para atividade em outra Unidade Federativa:</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.000,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Jeton:</p></td>      <td rowspan="1" colspan="1"><p>R$ 560,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Auxílio representação:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Em atividades internas e externas:</p></td>      <td rowspan="1" colspan="1"><p>R$ 380,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ii) Em mais de uma representação no mesmo dia:</p></td>      <td rowspan="1" colspan="1"><p>R$ 400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>iii) Em atividades em formato remoto, realizadas em ambiente virtual:</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - EMPREGADO NÃO ACOMPANHANDO PRESIDENTE E CONSELHEIRO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Diárias para custeio de despesas no Estado do Rio Grande do Sul:</p></td>      <td rowspan="1" colspan="1"><p>R$ 340,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Diária para atividade em outra Unidade Federativa:</p></td>      <td rowspan="1" colspan="1"><p>R$ 500,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - DIÁRIA DE FISCALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>R$ 340,00</p></td>     </tr>    </tbody>   </table>
+| I - CONSELHEIRO E COLABORADOR EVENTUAL |  |
+| --- | --- |
+| a) Diária para atividade no Estado do Rio Grande do Sul: | R$ 830,00 |
+| b) Diária para atividade em outra Unidade Federativa: | R$ 1.000,80 |
+| c) Jeton: | R$ 560,00 |
+| d) Auxílio representação: |  |
+| i) Em atividades internas e externas: | R$ 380,00 |
+| ii) Em mais de uma representação no mesmo dia: | R$ 400,00 |
+| iii) Em atividades em formato remoto, realizadas em ambiente virtual: | R$ 300,00 |
+| II - EMPREGADO NÃO ACOMPANHANDO PRESIDENTE E CONSELHEIRO |  |
+| a) Diárias para custeio de despesas no Estado do Rio Grande do Sul: | R$ 340,00 |
+| b) Diária para atividade em outra Unidade Federativa: | R$ 500,40 |
+| III - DIÁRIA DE FISCALIZAÇÃO | R$ 340,00 |

@@ -33,7 +33,11 @@ Considerando os dados e documentos encaminhados pela Secretaria de Estado da Sa�
 
 **§ 1º** O total do recurso MAC anual do Estado de Pernambuco fica assim distribuído:
 
-<table><tr></tr><tr><td><p>DESTINAÇÃO</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>Fundo Estadual de Saúde</p></td><td><p>1.282.411.699,43</p></td></tr><tr><td><p>Fundos Municipais de Saúde</p></td><td><p>930.903.967,61</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.213.315.667,04</p></td></tr></table>
+| DESTINAÇÃO | VALOR ANUAL (R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | 1.282.411.699,43 |
+| Fundos Municipais de Saúde | 930.903.967,61 |
+| TOTAL | 2.213.315.667,04 |
 
 **§ 2º** O Estado e os Municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br.
 

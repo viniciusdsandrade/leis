@@ -91,7 +91,23 @@ e) o subitem 8.1:
 
 "8.1 - O arquivo deverá ser composto pelos seguintes conjuntos de registros, classificados na ordem abaixo:
 
-<table><tr><td>            <p>    </p>    <p>     Tipos de Registros    </p>   </td>   <td>            <p>     Posições de Classificação    </p>   </td>   <td>            <p>     A/D    </p>   </td>   <td>            <p>     Denominação dos Campos de Classificação    </p>   </td>   <td>            <p>     Observações    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>            <p>     1º registro    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>            <p>     2º registro    </p>   </td>  </tr><tr><td>            <p>     50, 51, 53    </p>   </td>   <td>            <p>     1 a 2    </p>    <p>     31 a 38    </p>   </td>   <td>            <p>     A    </p>    <p>     A    </p>   </td>   <td>            <p>     Tipo    </p>    <p>     Data    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     54 e 56    </p>   </td>   <td>            <p>     3 a 16    </p>    <p>     19 a 21    </p>    <p>     22 a 27    </p>    <p>     35 a 37    </p>   </td>   <td>            <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>   <td>            <p>     CNPJ    </p>    <p>     Série    </p>    <p>     Número    </p>    <p>     Número do Item    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     55    </p>   </td>   <td>            <p>     31 a 38    </p>   </td>   <td>            <p>     A    </p>   </td>   <td>            <p>     Data    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     60    </p>    <p>     (subtipos M, A, D e I)    </p>   </td>   <td>            <p>     4 a 11    </p>    <p>     12 a 31    </p>    <p>     3    </p>   </td>   <td>            <p>     A    </p>    <p>     A    </p>    <p>     *    </p>   </td>   <td>            <p>     Data    </p>    <p>     Número de série de fabricação    </p>    <p>     Subtipo    </p>   </td>   <td>            <p>     *observar a seguinte ordem de classificação: Mestre/Analítico/Diário/    </p>    <p>     Item    </p>   </td>  </tr><tr><td>            <p>     60    </p>    <p>     (subtipo R)    </p>   </td>   <td>            <p>     3    </p>    <p>     4 a 9    </p>    <p>     10 a 23    </p>   </td>   <td>            <p>    </p>    <p>     A    </p>    <p>     A    </p>   </td>   <td>            <p>     Subtipo ("R")    </p>    <p>     Mês e Ano de emissão    </p>    <p>     Código da mercadoria/produto ou Serviço    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     61    </p>   </td>   <td>            <p>     1 a 2    </p>    <p>     31 a 38    </p>   </td>   <td>            <p>     A    </p>    <p>     A    </p>   </td>   <td>            <p>     Tipo    </p>    <p>     Data    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     61R    </p>   </td>   <td>            <p>     1 a 3    </p>    <p>     10 a 23    </p>   </td>   <td>            <p>     A    </p>    <p>     A    </p>   </td>   <td>            <p>     Tipo    </p>    <p>     Código da mercadoria/produto    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     70 e 71    </p>   </td>   <td>            <p>     1 a 2    </p>    <p>     31 a 38    </p>   </td>   <td>            <p>     A    </p>    <p>     A    </p>   </td>   <td>            <p>     Tipo    </p>    <p>     Data    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     74    </p>   </td>   <td>            <p>     3 a 10    </p>    <p>     11 a 24    </p>   </td>   <td>            <p>     A    </p>    <p>     A    </p>   </td>   <td>            <p>     Data    </p>    <p>     Código da mercadoria/produto    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     75    </p>   </td>   <td>            <p>     19 a 32    </p>   </td>   <td>            <p>     A    </p>   </td>   <td>            <p>     Código da mercadoria/produto ou Serviço    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     76    </p>   </td>   <td>            <p>     1 a 2    </p>    <p>     52 a 59    </p>    <p>     37 a 46    </p>   </td>   <td>            <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>   <td>            <p>     Tipo    </p>    <p>     Data    </p>    <p>     Número    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     77    </p>   </td>   <td>            <p>     3 a 16    </p>    <p>     19 a 20    </p>    <p>     21 a 22    </p>    <p>     23 a 32    </p>    <p>     38 a 40    </p>   </td>   <td>            <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>    <p>     A    </p>   </td>   <td>            <p>     CNPJ    </p>    <p>     Série    </p>    <p>     Subsérie    </p>    <p>     Número    </p>    <p>     Número do Item    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     90    </p>   </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td>            <p>     Últimos registros    </p>   </td>  </tr></table>
+| Tipos de Registros | Posições de Classificação | A/D | Denominação dos Campos de Classificação | Observações |
+| --- | --- | --- | --- | --- |
+| 10 |  |  |  | 1º registro |
+| 11 |  |  |  | 2º registro |
+| 50, 51, 53 | 1 a 2<br>31 a 38 | A<br>A | Tipo<br>Data |  |
+| 54 e 56 | 3 a 16<br>19 a 21<br>22 a 27<br>35 a 37 | A<br>A<br>A<br>A | CNPJ<br>Série<br>Número<br>Número do Item |  |
+| 55 | 31 a 38 | A | Data |  |
+| 60<br>(subtipos M, A, D e I) | 4 a 11<br>12 a 31<br>3 | A<br>A<br>\* | Data<br>Número de série de fabricação<br>Subtipo | \*observar a seguinte ordem de classificação: Mestre/Analítico/Diário/<br>Item |
+| 60<br>(subtipo R) | 3<br>4 a 9<br>10 a 23 | A<br>A | Subtipo ("R")<br>Mês e Ano de emissão<br>Código da mercadoria/produto ou Serviço |  |
+| 61 | 1 a 2<br>31 a 38 | A<br>A | Tipo<br>Data |  |
+| 61R | 1 a 3<br>10 a 23 | A<br>A | Tipo<br>Código da mercadoria/produto |  |
+| 70 e 71 | 1 a 2<br>31 a 38 | A<br>A | Tipo<br>Data |  |
+| 74 | 3 a 10<br>11 a 24 | A<br>A | Data<br>Código da mercadoria/produto |  |
+| 75 | 19 a 32 | A | Código da mercadoria/produto ou Serviço |  |
+| 76 | 1 a 2<br>52 a 59<br>37 a 46 | A<br>A<br>A | Tipo<br>Data<br>Número |  |
+| 77 | 3 a 16<br>19 a 20<br>21 a 22<br>23 a 32<br>38 a 40 | A<br>A<br>A<br>A<br>A | CNPJ<br>Série<br>Subsérie<br>Número<br>Número do Item |  |
+| 90 |  |  |  | Últimos registros |
 
 ";
 
@@ -115,7 +131,8 @@ h) o campo 15 do Item 13 - Registro Tipo 53:
 
 "
 
-<table><tr><td>            <p>     15    </p>   </td>   <td>            <p>     Código da Antecipação    </p>   </td>   <td>            <p>     Código que identifica o tipo da Antecipação Tributária    </p>   </td>   <td>            <p>     1    </p>   </td>   <td>            <p>     97    </p>   </td>   <td>            <p>     97    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr></table>
+| 15 | Código da Antecipação | Código que identifica o tipo da Antecipação Tributária | 1 | 97 | 97 | X |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ";
 
@@ -153,7 +170,8 @@ n) o campo 07 do subitem 16.4 - Registro Tipo 60 - Resumo Diário (60D):
 
 "
 
-<table><tr><td>            <p>     07    </p>   </td>   <td>            <p>     Valor da mercadoria/produto ou Serviço    </p>   </td>   <td>            <p>     Valor líquido (valor bruto diminuído dos descontos) da mercadoria/produto  acumulado no dia (com 2 decimais)    </p>   </td>   <td>            <p>     16    </p>   </td>   <td>            <p>     59    </p>   </td>   <td>            <p>     74    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr></table>
+| 07 | Valor da mercadoria/produto ou Serviço | Valor líquido (valor bruto diminuído dos descontos) da mercadoria/produto acumulado no dia (com 2 decimais) | 16 | 59 | 74 | N |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ";
 
@@ -161,7 +179,8 @@ o) o campo 10 do subitem 16.5 - Registro Tipo 60 - Item (60I):
 
 "
 
-<table><tr><td>               <p>      10     </p>    </td>    <td>               <p>      Valor da mercadoria/produto     </p>    </td>    <td>               <p>      Valor líquido (valor bruto diminuído do desconto) da mercadoria/produto (com 2 decimais)     </p>    </td>    <td>               <p>      13     </p>    </td>    <td>               <p>      70     </p>    </td>    <td>               <p>      82     </p>    </td>    <td>               <p>      N     </p>    </td>   </tr></table>
+| 10 | Valor da mercadoria/produto | Valor líquido (valor bruto diminuído do desconto) da mercadoria/produto (com 2 decimais) | 13 | 70 | 82 | N |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ";
 
@@ -169,7 +188,8 @@ p) o campo 06 do subitem 16.6 - Registro Tipo 60 - Resumo Mensal (60R):
 
 "
 
-<table><tr><td>            <p>     06    </p>   </td>   <td>            <p>     Valor da mercadoria/produto ou Serviço    </p>   </td>   <td>            <p>     Valor líquido (valor bruto diminuído do desconto) da mercadoria/produto ou serviço acumulado no mês (com 2 decimais)    </p>   </td>   <td>            <p>     16    </p>   </td>   <td>            <p>     37    </p>   </td>   <td>            <p>     52    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr></table>
+| 06 | Valor da mercadoria/produto ou Serviço | Valor líquido (valor bruto diminuído do desconto) da mercadoria/produto ou serviço acumulado no mês (com 2 decimais) | 16 | 37 | 52 | N |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ";
 
@@ -181,7 +201,8 @@ r) o campo 17 do item 18 - Registro Tipo 70:
 
 "
 
-<table><tr><td>               <p>      17     </p>    </td>    <td>               <p>      Situação     </p>    </td>    <td>               <p>      Situação do documento fiscal     </p>    </td>    <td>               <p>      1     </p>    </td>    <td>               <p>      126     </p>    </td>    <td>               <p>      126     </p>    </td>    <td>               <p>      X     </p>    </td>   </tr></table>
+| 17 | Situação | Situação do documento fiscal | 1 | 126 | 126 | X |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ";
 
@@ -191,7 +212,20 @@ s) o item 20:
 
 CÓDIGO DE PRODUTO OU SERVIÇO
 
-<table><tr><td>            <p>     Nº    </p>   </td>   <td>            <p>     Denominação do Campo    </p>   </td>   <td>            <p>     Conteúdo    </p>   </td>   <td>            <p>     Tamanho    </p>   </td>   <td colspan="2">            <p>     Posição    </p>   </td>   <td>            <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>            <p>     Tipo    </p>   </td>   <td>            <p>     "75"    </p>   </td>   <td>            <p>     2    </p>   </td>   <td>            <p>     1    </p>   </td>   <td>            <p>     2    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>            <p>     Data Inicial    </p>   </td>   <td>            <p>     Data  inicial do período de validade das informações    </p>   </td>   <td>            <p>     8    </p>   </td>   <td>            <p>     3    </p>   </td>   <td>            <p>     10    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr><tr><td>            <p>     03    </p>   </td>   <td>            <p>     Data Final    </p>   </td>   <td>            <p>     Data final do período de validade das informações    </p>   </td>   <td>            <p>     8    </p>   </td>   <td>            <p>     11    </p>   </td>   <td>            <p>     18    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>            <p>     Código  do Produto ou Serviço    </p>   </td>   <td>            <p>     Código do produto ou serviço utilizado pelo contribuinte    </p>   </td>   <td>            <p>     14    </p>   </td>   <td>            <p>     19    </p>   </td>   <td>            <p>     32    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>            <p>     Código NCM    </p>   </td>   <td>            <p>     Codificação da Nomenclatura Comum do Mercosul    </p>   </td>   <td>            <p>     8    </p>   </td>   <td>            <p>     33    </p>   </td>   <td>            <p>     40    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>            <p>     Descrição    </p>   </td>   <td>            <p>     Descrição do produto ou serviço    </p>   </td>   <td>            <p>     53    </p>   </td>   <td>            <p>     41    </p>   </td>   <td>            <p>     93    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>            <p>     Unidade de  Medida de Comercialização    </p>   </td>   <td>            <p>     Unidade de medida de comercialização do produto ( un, kg, mt, m3, sc, frd, kWh, etc..)    </p>   </td>   <td>            <p>     6    </p>   </td>   <td>            <p>     94    </p>   </td>   <td>            <p>     99    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>            <p>     Alíquota do IPI    </p>   </td>   <td>            <p>     Alíquota do IPI do produto (com 2 decimais)    </p>   </td>   <td>            <p>     5    </p>   </td>   <td>            <p>     100    </p>   </td>   <td>            <p>     104    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>            <p>     Alíquota do ICMS    </p>   </td>   <td>            <p>     Alíquota do ICMS aplicável a mercadoria ou serviço nas operações ou prestações internas ou naquelas que se tiverem iniciado no exterior (com 2 decimais)    </p>   </td>   <td>            <p>     4    </p>   </td>   <td>            <p>     105    </p>   </td>   <td>            <p>     108    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr><tr><td>            <p>     10    </p>   </td>   <td>            <p>     Redução da Base de Cálculo do ICMS    </p>   </td>   <td>            <p>     % de Redução na base de cálculo do ICMS, nas operações internas (com 2 decimais)    </p>   </td>   <td>            <p>     5    </p>   </td>   <td>            <p>     109    </p>   </td>   <td>            <p>     113    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr><tr><td>            <p>     11    </p>   </td>   <td>            <p>     Base de Cálculo do ICMS de Substituição Tributária    </p>   </td>   <td>            <p>     Base de Cálculo do ICMS de substituição tributária (com 2 decimais)    </p>   </td>   <td>            <p>     13    </p>   </td>   <td>            <p>     114    </p>   </td>   <td>            <p>     126    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"75"</td><td>2</td><td>1</td><td>2</td><td>N</td></tr>
+<tr><td>02</td><td>Data Inicial</td><td>Data inicial do período de validade das informações</td><td>8</td><td>3</td><td>10</td><td>N</td></tr>
+<tr><td>03</td><td>Data Final</td><td>Data final do período de validade das informações</td><td>8</td><td>11</td><td>18</td><td>N</td></tr>
+<tr><td>04</td><td>Código do Produto ou Serviço</td><td>Código do produto ou serviço utilizado pelo contribuinte</td><td>14</td><td>19</td><td>32</td><td>X</td></tr>
+<tr><td>05</td><td>Código NCM</td><td>Codificação da Nomenclatura Comum do Mercosul</td><td>8</td><td>33</td><td>40</td><td>X</td></tr>
+<tr><td>06</td><td>Descrição</td><td>Descrição do produto ou serviço</td><td>53</td><td>41</td><td>93</td><td>X</td></tr>
+<tr><td>07</td><td>Unidade de Medida de Comercialização</td><td>Unidade de medida de comercialização do produto ( un, kg, mt, m3, sc, frd, kWh, etc..)</td><td>6</td><td>94</td><td>99</td><td>X</td></tr>
+<tr><td>08</td><td>Alíquota do IPI</td><td>Alíquota do IPI do produto (com 2 decimais)</td><td>5</td><td>100</td><td>104</td><td>N</td></tr>
+<tr><td>09</td><td>Alíquota do ICMS</td><td>Alíquota do ICMS aplicável a mercadoria ou serviço nas operações ou prestações internas ou naquelas que se tiverem iniciado no exterior (com 2 decimais)</td><td>4</td><td>105</td><td>108</td><td>N</td></tr>
+<tr><td>10</td><td>Redução da Base de Cálculo do ICMS</td><td>% de Redução na base de cálculo do ICMS, nas operações internas (com 2 decimais)</td><td>5</td><td>109</td><td>113</td><td>N</td></tr>
+<tr><td>11</td><td>Base de Cálculo do ICMS de Substituição Tributária</td><td>Base de Cálculo do ICMS de substituição tributária (com 2 decimais)</td><td>13</td><td>114</td><td>126</td><td>N</td></tr>
+</table>
 
 20.1 - OBSERVAÇÕES
 
@@ -213,7 +247,8 @@ t) o campo 18 do item 20 A - Registro Tipo 76:
 
 "
 
-<table><tr><td>            <p>     18    </p>   </td>   <td>            <p>     Situação    </p>   </td>   <td>            <p>     Situação da nota fiscal    </p>   </td>   <td>            <p>     1    </p>   </td>   <td>            <p>     126    </p>   </td>   <td>            <p>     126    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr></table>
+| 18 | Situação | Situação da nota fiscal | 1 | 126 | 126 | X |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ";
 
@@ -221,7 +256,8 @@ u) o campo 11 do item 20 B - Registro Tipo 77:
 
 "
 
-<table><tr><td>            <p>     11    </p>   </td>   <td>            <p>     Quantidade    </p>   </td>   <td>            <p>     Quantidade do serviço (com 3 decimais)    </p>   </td>   <td>            <p>     13    </p>   </td>   <td>            <p>     52    </p>   </td>   <td>            <p>     64    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr></table>
+| 11 | Quantidade | Quantidade do serviço (com 3 decimais) | 13 | 52 | 64 | N |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ".
 
@@ -237,7 +273,8 @@ II - o campo 16 no item 13 - Registro Tipo 53:
 
 "
 
-<table><tr><td>            <p>     16    </p>   </td>   <td>            <p>     Brancos    </p>   </td>   <td>        </td>   <td>            <p>     29    </p>   </td>   <td>            <p>     98    </p>   </td>   <td>            <p>     126    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr></table>
+| 16 | Brancos | 29 | 98 | 126 | X |
+| --- | --- | --- | --- | --- | --- |
 
 ";
 
@@ -245,7 +282,13 @@ II - o subitem 13.1.8:
 
 "13.1.8 - CAMPO 15 - Preencher o campo de acordo com a tabela abaixo:
 
-<table><tr><td>            <p>     Situação    </p>   </td>   <td>            <p>     Conteúdo do Campo    </p>   </td>  </tr><tr><td>            <p>     Substituição Tributária informada pelo substituto ou pelo substituído    </p>   </td>   <td>            <p>     Branco    </p>   </td>  </tr><tr><td>            <p>     Pagamento de substituição efetuada pelo destinatário, quando não efetuada ou efetuada a menor pelo substituto    </p>   </td>   <td>            <p>     1    </p>   </td>  </tr><tr><td>            <p>     Antecipação tributária efetuada pelo destinatário apenas com complementação do diferencial de aliquota    </p>   </td>   <td>            <p>     2    </p>   </td>  </tr><tr><td>            <p>     Antecipação tributária com MVA (Margem de Valor Agregado), efetuada pelo destinatário sem encerrar a fase de tributação    </p>   </td>   <td>            <p>     3    </p>   </td>  </tr><tr><td>            <p>     Antecipação tributária com MVA (Margem de Valor Agregado), efetuada pelo destinatário encerrando a fase de tributação    </p>   </td>   <td>            <p>     4    </p>   </td>  </tr></table>
+| Situação | Conteúdo do Campo |
+| --- | --- |
+| Substituição Tributária informada pelo substituto ou pelo substituído | Branco |
+| Pagamento de substituição efetuada pelo destinatário, quando não efetuada ou efetuada a menor pelo substituto | 1 |
+| Antecipação tributária efetuada pelo destinatário apenas com complementação do diferencial de aliquota | 2 |
+| Antecipação tributária com MVA (Margem de Valor Agregado), efetuada pelo destinatário sem encerrar a fase de tributação | 3 |
+| Antecipação tributária com MVA (Margem de Valor Agregado), efetuada pelo destinatário encerrando a fase de tributação | 4 |
 
 ";
 
@@ -253,7 +296,18 @@ IV - o item 17A Registro Tipo 61 - Resumo Mensal por Item (61R):
 
 "17A Registro Tipo 61 - Resumo Mensal por Item (61R): Registro de mercadoria/produto ou serviço comercializados através de Nota Fiscal de Produtor ou Nota Fiscal de Venda a Consumidor não emitida por ECF.
 
-<table><tr><td>            <p>     Nº    </p>   </td>   <td>            <p>     Denominação do Campo    </p>   </td>   <td>            <p>     Conteúdo    </p>   </td>   <td>            <p>     Tamanho    </p>   </td>   <td colspan="2">            <p>     Posição    </p>   </td>   <td>            <p>     Formato    </p>   </td>  </tr><tr><td>            <p>     01    </p>   </td>   <td>            <p>     Tipo    </p>   </td>   <td>            <p>     "61"    </p>   </td>   <td>            <p>     02    </p>   </td>   <td>            <p>     1    </p>   </td>   <td>            <p>     2    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr><tr><td>            <p>     02    </p>   </td>   <td>            <p>     Mestre/Analítico/Resumo    </p>   </td>   <td>            <p>     "R"    </p>   </td>   <td>            <p>     01    </p>   </td>   <td>            <p>     3    </p>   </td>   <td>            <p>     3    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     03    </p>   </td>   <td>            <p>     Mês e Ano de Emissão    </p>   </td>   <td>            <p>     Mês e Ano de emissão dos documentos fiscais    </p>   </td>   <td>            <p>     06    </p>   </td>   <td>            <p>     4    </p>   </td>   <td>            <p>     9    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr><tr><td>            <p>     04    </p>   </td>   <td>            <p>     Código do Produto    </p>   </td>   <td>            <p>     Código do produto do informante    </p>   </td>   <td>            <p>     14    </p>   </td>   <td>            <p>     10    </p>   </td>   <td>            <p>     23    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr><tr><td>            <p>     05    </p>   </td>   <td>            <p>     Quantidade    </p>   </td>   <td>            <p>     Quantidade do produto acumulada vendida no mês (com 3 decimais)    </p>   </td>   <td>            <p>     13    </p>   </td>   <td>            <p>     24    </p>   </td>   <td>            <p>     36    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr><tr><td>            <p>     06    </p>   </td>   <td>            <p>     Valor Bruto do Produto    </p>   </td>   <td>            <p>     Valor bruto do produto - valor acumulado da venda do produto no mês (com 2 decimais)    </p>   </td>   <td>            <p>     16    </p>   </td>   <td>            <p>     37    </p>   </td>   <td>            <p>     52    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr><tr><td>            <p>     07    </p>   </td>   <td>            <p>     Base de Cálculo do ICMS    </p>   </td>   <td>            <p>     Base de cálculo do ICMS do valor acumulado no mês (com 2 decimais)    </p>   </td>   <td>            <p>     16    </p>   </td>   <td>            <p>     53    </p>   </td>   <td>            <p>     68    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr><tr><td>            <p>     08    </p>   </td>   <td>            <p>     Alíquota do Produto    </p>   </td>   <td>            <p>     Alíquota do ICMS do produto    </p>   </td>   <td>            <p>     04    </p>   </td>   <td>            <p>     69    </p>   </td>   <td>            <p>     72    </p>   </td>   <td>            <p>     N    </p>   </td>  </tr><tr><td>            <p>     09    </p>   </td>   <td>            <p>     Brancos    </p>   </td>   <td>            <p>     Preencher posições com espaços em branco    </p>   </td>   <td>            <p>     54    </p>   </td>   <td>            <p>     73    </p>   </td>   <td>            <p>     126    </p>   </td>   <td>            <p>     X    </p>   </td>  </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"61"</td><td>02</td><td>1</td><td>2</td><td>N</td></tr>
+<tr><td>02</td><td>Mestre/Analítico/Resumo</td><td>"R"</td><td>01</td><td>3</td><td>3</td><td>X</td></tr>
+<tr><td>03</td><td>Mês e Ano de Emissão</td><td>Mês e Ano de emissão dos documentos fiscais</td><td>06</td><td>4</td><td>9</td><td>N</td></tr>
+<tr><td>04</td><td>Código do Produto</td><td>Código do produto do informante</td><td>14</td><td>10</td><td>23</td><td>X</td></tr>
+<tr><td>05</td><td>Quantidade</td><td>Quantidade do produto acumulada vendida no mês (com 3 decimais)</td><td>13</td><td>24</td><td>36</td><td>N</td></tr>
+<tr><td>06</td><td>Valor Bruto do Produto</td><td>Valor bruto do produto - valor acumulado da venda do produto no mês (com 2 decimais)</td><td>16</td><td>37</td><td>52</td><td>N</td></tr>
+<tr><td>07</td><td>Base de Cálculo do ICMS</td><td>Base de cálculo do ICMS do valor acumulado no mês (com 2 decimais)</td><td>16</td><td>53</td><td>68</td><td>N</td></tr>
+<tr><td>08</td><td>Alíquota do Produto</td><td>Alíquota do ICMS do produto</td><td>04</td><td>69</td><td>72</td><td>N</td></tr>
+<tr><td>09</td><td>Brancos</td><td>Preencher posições com espaços em branco</td><td>54</td><td>73</td><td>126</td><td>X</td></tr>
+</table>
 
 17A.1 - Observações:
 

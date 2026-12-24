@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47060/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47060/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47060"
-sha256_texto: "70e1e7aed2ade0b69997308f5b41a5452ccbe3615e6c320c1a86e074c3e90771"
+sha256_texto: "8ec334405f152cb4dee2a1b200a5136d49058c1d10915a0d8b86379d8330ddfc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 272, de 16 de outubro de 2013
@@ -25,6 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso da atribuição
 
 **Artigo 1º.** Baixadas as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, por se encontrarem canceladas/extintas na Junta Comercial do Paraná - JUCEPAR conforme disposto no artigo 27, inciso IV da IN RFB nº 1.183/2011 e de acordo com o apurado nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>ESTILO TRANSPORTES E    LOGÍSTICA LTDA - ME </p>    </td>    <td>    <p>03.875.103/0001-93 </p>    </td>    <td>    <p>10875.721535/2013-13 </p>    </td>   </tr>   <tr>    <td>    <p>COMÉRCIO DE COMBUSTÍVEIS MC    LTDA </p>    </td>    <td>    <p>03.601.996.0001-89 </p>    </td>    <td>    <p>11637.720015/2013-51 </p>    </td>   </tr>   <tr>    <td>    <p>PROJECAR-COMÉRCIO DE    AUTOMÓVEIS LTDA -ME </p>    </td>    <td>    <p>00.601.311/0001-06 </p>    </td>    <td>    <p>19985.720174/2013-15 </p>    </td>   </tr>   <tr>    <td>    <p>STI COMÉRCIO DE EQUIPAMENTOS    ELETRO-ELETRÔNICOS LTDA - ME </p>    </td>    <td>    <p>00.734.187/0001-57 </p>    </td>    <td>    <p>10980.005696/2006-21 </p>    </td>   </tr>   <tr>    <td>    <p>DPI-DISTRIBUIDORA DE    PRODUTOS PARA INFORMÁTICA LTDA </p>    </td>    <td>    <p>00.863.414/0001-44 </p>    </td>    <td>    <p>10980.15994/2008-91 </p>    </td>   </tr>   <tr>    <td>    <p>EDITORA N.K LTDA </p>    </td>    <td>    <p>04.697.526/0001-23 </p>    </td>    <td>    <p>10980.003022/2009-35 </p>    </td>   </tr>   <tr>    <td>    <p>C D O REPRESENTAÇÕES    COMERCIAIS LTDA - ME </p>    </td>    <td>    <p>01.649.217/0001-90 </p>    </td>    <td>    <p>10980.003703/2009-01 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| ESTILO TRANSPORTES E LOGÍSTICA LTDA - ME | 03.875.103/0001-93 | 10875.721535/2013-13 |
+| COMÉRCIO DE COMBUSTÍVEIS MC LTDA | 03.601.996.0001-89 | 11637.720015/2013-51 |
+| PROJECAR-COMÉRCIO DE AUTOMÓVEIS LTDA -ME | 00.601.311/0001-06 | 19985.720174/2013-15 |
+| STI COMÉRCIO DE EQUIPAMENTOS ELETRO-ELETRÔNICOS LTDA - ME | 00.734.187/0001-57 | 10980.005696/2006-21 |
+| DPI-DISTRIBUIDORA DE PRODUTOS PARA INFORMÁTICA LTDA | 00.863.414/0001-44 | 10980.15994/2008-91 |
+| EDITORA N.K LTDA | 04.697.526/0001-23 | 10980.003022/2009-35 |
+| C D O REPRESENTAÇÕES COMERCIAIS LTDA - ME | 01.649.217/0001-90 | 10980.003703/2009-01 |
 
 ARTHUR CEZAR ROCHA CAZELLA

@@ -111,6 +111,448 @@ b) Nota Fiscal para o ENCOMENDANTE, sem destaque do valor do ICMS, na qual, alé
 
 **ANEXO ÚNICO ESTABELECIMENTO REMETENTE ( a que se refere a Cláusula primeira do Protocolo)**
 
-<table><tr><td>     <p>             1 - FILIAL ALTO    ARAGUAIA       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0037-68       <br>       I. E. 13.205.928-2       <br>       Rodovia BR 364 - km 13,5 - s/nº, Fazenda Santo Anjo - Zona Rural.       <br>       78780-000 - Alto Araguia - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             2 - FILIAL ÁGUA BOA       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0038-49       <br>       I. E. 13.206.387-5       <br>       Rodovia MT 240 - Entroncamento c/ BR 158, s/nº - Zona Rural.       <br>       78635-000 - Água Boa - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             3-FILIAL SANTA RITA    DO TRIVELATO       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0045-78       <br>       I. E. 13.206.388-3       <br>       Rodovia BR 140 - s/nº- Gleba Pacoval II.       <br>       78453-000 - Santa Rita do Trivelato - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             4 -FILIAL TAPURAH       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0048-10       <br>       I. E. 13.206.901.6       <br>       Estrada Ipiranga/Sorriso, KM 10, s/nº - Fazenda Santana - Ipiranga do Norte.       <br>       78555-000 - Tapurah - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             5 - FILIAL TAPURAH       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0049-00       <br>       I. E. 13.206.900.8       <br>       Rodovia MT 220, Km 50, s/nº - Zona Rural.       <br>       78555-000 - Tapurah - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             6 - FILIAL LUCAS DO    RIO VERDE       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0050-35       <br>       I. E. 13.207.198-3       <br>       Linha 23, Km15, s/nº. Agrovila Groslandia - Zona Rural.       <br>       78455-000 - Lucas do Rio Verde - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             7-FILIAL MATUPÁ       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0051-16       <br>       I. E. 13.207.209-2       <br>       Rodovia BR 163 Km 704, s/nº - Zona Industrial.       <br>       78525-000 - Matupá – MT       </p><p></p>               </td>   </tr><tr><td>     <p>             8-FILIAL SORRISO       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0054-69       <br>       I. E. 13.208.203.9       <br>       Rodovia MT 242 - km 56, snº - Caravaggio.       <br>       78890-000 - SORRISO - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             9-FILIAL SORRISO       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0055-40       <br>       I. E. 13.208.165.2       <br>       Rodovia BR 163 - km 742 - s/nº - Gleba Barreiro       <br>       78890-000 - SORRISO – MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             10-FILIAL SAPEZAL       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0058-92       <br>       I. E. 13.211.556.5       <br>       Rodovia MT 235, s/nº - km 121,5 - s/nº - Fazenda Carajás - Zona Rural.       <br>       78365-000 - SAPEZAL – MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             11- FILIAL    PRIMAVERA DO LESTE       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0059-73       <br>       I. E. 13.211.557-3       <br>       Rodovia MT 130, s/nº Km 50 - Fazenda Carazinho - Zona Rural       <br>       78850-000 - Primavera do Leste-MT       </p><p></p>               </td>   </tr><tr><td>     <p>             12 - FILIAL    BRASNORTE       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0060-07       <br>       I. E. 13.212.019- 4       <br>       Rodovia MT 170, s/nº, KM 180 - Zona Rural.       <br>       78350-000 - Brasnorte - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             13-FILIAL QUERÊNCIA       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0062-79       <br>       I. E. 13.212.444.0       <br>       Estrada R-20 - Quadra Cargill I - Setor Industrial       <br>       78643-000 - Querência - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             14-FILIAL CANARANA       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0063-50       <br>       I. E. 13.212.279.0       <br>       Rodovia BR 020, KM 04 - Setor Industrial.       <br>       78640-000 - Canarana - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             15-FILIAL SANTO    ANTONIO DO LESTE       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0068-64       <br>       I. E. 13.218.401.0       <br>       Avenida Odasir Cassol, s/nº - Distrito Industrial       <br>       78628-000 - Santo Antonio do Leste - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             16-FILIAL SORRISO       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0070-89       <br>       I. E. 13.218.402.8       <br>       Perimetral Norte, s/nº; KM 7 - Distrito Boa Esperança - Zona Rural.       <br>       78896-000 - Sorriso - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             17-FILIAL TABAPORÃ       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0071-60       <br>       I. E. 13.218.403.6       <br>       Rodovia MT 220, s/nº, Km 82 – Zona Rural.       <br>       78563-000 - Tabaporã - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             18-FILIAL SANTA    CARMEN       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0074-02       <br>       I. E. 13.223.993.0       <br>       Estrada Alda, s/nº - Gleba Celeste - Zona Rural       <br>       78545-000 - Santa Carmen - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             19-FILIAL DIAMANTINO       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0075-93       <br>       I. E. 13.241.870.3       <br>       Rodovia MT 235, s/nº, KM 51 - Zona Rural.       <br>       78400-000 - Diamantino - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             20 - FILIAL VERA       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0091-03       <br>       I. E. 13.238.702.6       <br>       Estrada da Vitória MT 225 s/nº, KM 05 - Zona Rural       <br>       78880-000 - Vera - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             21-FILIAL GAÚCHA DO    NORTE       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0094-56       <br>       I. E. 13.241.491.0       <br>       Rodovia MT 129, s/nº, KM 01 - Chácara 49 - Zona Rural       <br>       78875-000 - Gaúcha do Norte - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             22 - FILIAL    COMODORO       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0096-18       <br>       I. E. 13.238.806.5       <br>       Rodovia MT 235, s/nº, Km 7 - Fazenda Mano - Zona Rural.       <br>       78310-000 - Comodoro – MT .       </p><p></p>               </td>   </tr><tr><td>     <p>             23-FILIAL SÃO JOSÉ    DO XINGÚ       <br>       CARGILL AGRÍCOLA S.A       <br>       CNPJ 60.498.706/0097-07       <br>       I. E. 13.238.706.9       <br>       Rodovia BR 080, S/Nº - km 237 - Zona Rural       <br>       78663-000 - São José do Xingú - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             24 - FILIAL FELIZ    NATAL       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0098-80       <br>       I. E. 13.239.761.7       <br>       Rodovia MT 225, s/nº, Km 80 - Zona Rural.       <br>       78885-000 - Feliz Natal – MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             25 - FILIAL CLAUDIA       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0099-60       <br>       I. E. 13.241.489.9       <br>       Estrada Gladis, s/nº, Lotes 354 e 355 – Cuiabá.       <br>       78540-000 - Claudia - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             26 - FILIAL    RONDONÓPOLIS       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0143-79       <br>       I. E. 13.004.471.7       <br>       Av. Presidente Kennedy, 2096 - Centro       <br>       78700-300 - Rondonópolis - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             27 - FILIAL    PRIMAVERA DO LESTE       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0228-00       <br>       I. E. 13.141.422.4       <br>       Rod. Br 070, S/Nº - km 281 - Zona Urbana       <br>       78850-000 - Primavera do Leste-MT       </p><p></p>               </td>   </tr><tr><td>     <p>             28 - FILIAL CAMPOS    DE JÚLIO       <br>       CARGILL AGRÍCOLA S.A       <br>       CNPJ 60.498.706/0284-00       <br>       I. E. 13.173.616.7       <br>       Rua Rio Grande do Sul, s/nº - Centro.       <br>       78307-000 - Campos de Júlio - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             29 - FILIAL ALTO    GARÇAS       <br>       CARGILL AGRÍCOLA S.A       <br>       CNPJ 60.498.706/0299-96       <br>       I. E. 13.177.896-0       <br>       Av. Cuiabá, 2205 - Centro       <br>       78770-000 - Alto Garças - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             30 - FILIAL CAMPO    NOVO DO PARECIS       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0300-64       <br>       I. E. 13.177.898-6       <br>       Av. Olacyr Francisco de Moraes, 545 - Distrito Industrial.       <br>       78360-000 - Campo Novo do Parecis - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             31-FILIAL TANGARÁ    DA SERRA       <br>       CARGILL AGRÍCOLA S.A       <br>       CNPJ 60.498.706/0301-64       <br>       I. E. 13.177.897-8       <br>       Rodovia Br 364, s//nº, Ent. c/ Rod. MT 170 - Zona Rural.       <br>       78300-000 - Tangará da Serra - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             32 - FILIAL SINOP       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0314-60       <br>       I. E. 13.183.876-8       <br>       Rodovia Br 163, s/nº, Km 822 - Setor Industrial.       <br>       78550-000 - Sinop - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             33 - FILIAL SORRISO       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0315-40       <br>       I. E. 13.183.877.6       <br>       Rodovia Br 070, s/nº, - km 768 - Zona Rural.       <br>       78890-000 - Sorriso - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             34 - FILIAL ALTO    TAQUARI       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0316-93       <br>       I. E. 13.184.037-1       <br>       Rodovia MT 100, s/nº, KM 60 - Zona Rural.       <br>       78785-000 - Alto Taquari - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             35 - FILIAL CAMPO    VERDE       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0318-93       <br>       I. E. 13.184.359-1       <br>       Av. Sen. Attilio Fontana, 2020-A – Centro.       <br>       78840-000 - Campo Verde - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             36 - FILIAL LUCAS    DO RIO VERDE       <br>       CARGILL AGRÍCOLA S.A.       <br>       CNPJ 60.498.706/0323-50       <br>       I. E. 13.185.388-0       <br>       Rod. Br 163, s/nº , km 710 - Setor Industrial.       <br>       78455-000 - Lucas do Rio Verde - MT.       </p><p></p>               </td>   </tr><tr><td>     <p>             37 - FILIAL NOVA    MUTUM       <br>       CARGILL AGRÍCOLA S.A       <br>       CNPJ 60.498.706/0330-80       <br>       I. E. 13.190.277-6       <br>       Rod. Br 163, s/nº, km 583 - Distrito Industrial.       <br>       78450-000 - Nova Mutum - MT.       </p><p></p>               </td>   </tr></table>
+1 - FILIAL ALTO ARAGUAIA
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0037-68
+
+I. E. 13.205.928-2
+
+Rodovia BR 364 - km 13,5 - s/nº, Fazenda Santo Anjo - Zona Rural.
+
+78780-000 - Alto Araguia - MT.
+
+2 - FILIAL ÁGUA BOA
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0038-49
+
+I. E. 13.206.387-5
+
+Rodovia MT 240 - Entroncamento c/ BR 158, s/nº - Zona Rural.
+
+78635-000 - Água Boa - MT.
+
+3-FILIAL SANTA RITA DO TRIVELATO
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0045-78
+
+I. E. 13.206.388-3
+
+Rodovia BR 140 - s/nº- Gleba Pacoval II.
+
+78453-000 - Santa Rita do Trivelato - MT.
+
+4 -FILIAL TAPURAH
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0048-10
+
+I. E. 13.206.901.6
+
+Estrada Ipiranga/Sorriso, KM 10, s/nº - Fazenda Santana - Ipiranga do Norte.
+
+78555-000 - Tapurah - MT.
+
+5 - FILIAL TAPURAH
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0049-00
+
+I. E. 13.206.900.8
+
+Rodovia MT 220, Km 50, s/nº - Zona Rural.
+
+78555-000 - Tapurah - MT.
+
+6 - FILIAL LUCAS DO RIO VERDE
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0050-35
+
+I. E. 13.207.198-3
+
+Linha 23, Km15, s/nº. Agrovila Groslandia - Zona Rural.
+
+78455-000 - Lucas do Rio Verde - MT.
+
+7-FILIAL MATUPÁ
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0051-16
+
+I. E. 13.207.209-2
+
+Rodovia BR 163 Km 704, s/nº - Zona Industrial.
+
+78525-000 - Matupá – MT
+
+8-FILIAL SORRISO
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0054-69
+
+I. E. 13.208.203.9
+
+Rodovia MT 242 - km 56, snº - Caravaggio.
+
+78890-000 - SORRISO - MT.
+
+9-FILIAL SORRISO
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0055-40
+
+I. E. 13.208.165.2
+
+Rodovia BR 163 - km 742 - s/nº - Gleba Barreiro
+
+78890-000 - SORRISO – MT.
+
+10-FILIAL SAPEZAL
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0058-92
+
+I. E. 13.211.556.5
+
+Rodovia MT 235, s/nº - km 121,5 - s/nº - Fazenda Carajás - Zona Rural.
+
+78365-000 - SAPEZAL – MT.
+
+11- FILIAL PRIMAVERA DO LESTE
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0059-73
+
+I. E. 13.211.557-3
+
+Rodovia MT 130, s/nº Km 50 - Fazenda Carazinho - Zona Rural
+
+78850-000 - Primavera do Leste-MT
+
+12 - FILIAL BRASNORTE
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0060-07
+
+I. E. 13.212.019- 4
+
+Rodovia MT 170, s/nº, KM 180 - Zona Rural.
+
+78350-000 - Brasnorte - MT.
+
+13-FILIAL QUERÊNCIA
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0062-79
+
+I. E. 13.212.444.0
+
+Estrada R-20 - Quadra Cargill I - Setor Industrial
+
+78643-000 - Querência - MT.
+
+14-FILIAL CANARANA
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0063-50
+
+I. E. 13.212.279.0
+
+Rodovia BR 020, KM 04 - Setor Industrial.
+
+78640-000 - Canarana - MT.
+
+15-FILIAL SANTO ANTONIO DO LESTE
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0068-64
+
+I. E. 13.218.401.0
+
+Avenida Odasir Cassol, s/nº - Distrito Industrial
+
+78628-000 - Santo Antonio do Leste - MT.
+
+16-FILIAL SORRISO
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0070-89
+
+I. E. 13.218.402.8
+
+Perimetral Norte, s/nº; KM 7 - Distrito Boa Esperança - Zona Rural.
+
+78896-000 - Sorriso - MT.
+
+17-FILIAL TABAPORÃ
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0071-60
+
+I. E. 13.218.403.6
+
+Rodovia MT 220, s/nº, Km 82 – Zona Rural.
+
+78563-000 - Tabaporã - MT.
+
+18-FILIAL SANTA CARMEN
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0074-02
+
+I. E. 13.223.993.0
+
+Estrada Alda, s/nº - Gleba Celeste - Zona Rural
+
+78545-000 - Santa Carmen - MT.
+
+19-FILIAL DIAMANTINO
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0075-93
+
+I. E. 13.241.870.3
+
+Rodovia MT 235, s/nº, KM 51 - Zona Rural.
+
+78400-000 - Diamantino - MT.
+
+20 - FILIAL VERA
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0091-03
+
+I. E. 13.238.702.6
+
+Estrada da Vitória MT 225 s/nº, KM 05 - Zona Rural
+
+78880-000 - Vera - MT.
+
+21-FILIAL GAÚCHA DO NORTE
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0094-56
+
+I. E. 13.241.491.0
+
+Rodovia MT 129, s/nº, KM 01 - Chácara 49 - Zona Rural
+
+78875-000 - Gaúcha do Norte - MT.
+
+22 - FILIAL COMODORO
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0096-18
+
+I. E. 13.238.806.5
+
+Rodovia MT 235, s/nº, Km 7 - Fazenda Mano - Zona Rural.
+
+78310-000 - Comodoro – MT .
+
+23-FILIAL SÃO JOSÉ DO XINGÚ
+
+CARGILL AGRÍCOLA S.A
+
+CNPJ 60.498.706/0097-07
+
+I. E. 13.238.706.9
+
+Rodovia BR 080, S/Nº - km 237 - Zona Rural
+
+78663-000 - São José do Xingú - MT.
+
+24 - FILIAL FELIZ NATAL
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0098-80
+
+I. E. 13.239.761.7
+
+Rodovia MT 225, s/nº, Km 80 - Zona Rural.
+
+78885-000 - Feliz Natal – MT.
+
+25 - FILIAL CLAUDIA
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0099-60
+
+I. E. 13.241.489.9
+
+Estrada Gladis, s/nº, Lotes 354 e 355 – Cuiabá.
+
+78540-000 - Claudia - MT.
+
+26 - FILIAL RONDONÓPOLIS
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0143-79
+
+I. E. 13.004.471.7
+
+Av. Presidente Kennedy, 2096 - Centro
+
+78700-300 - Rondonópolis - MT.
+
+27 - FILIAL PRIMAVERA DO LESTE
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0228-00
+
+I. E. 13.141.422.4
+
+Rod. Br 070, S/Nº - km 281 - Zona Urbana
+
+78850-000 - Primavera do Leste-MT
+
+28 - FILIAL CAMPOS DE JÚLIO
+
+CARGILL AGRÍCOLA S.A
+
+CNPJ 60.498.706/0284-00
+
+I. E. 13.173.616.7
+
+Rua Rio Grande do Sul, s/nº - Centro.
+
+78307-000 - Campos de Júlio - MT.
+
+29 - FILIAL ALTO GARÇAS
+
+CARGILL AGRÍCOLA S.A
+
+CNPJ 60.498.706/0299-96
+
+I. E. 13.177.896-0
+
+Av. Cuiabá, 2205 - Centro
+
+78770-000 - Alto Garças - MT.
+
+30 - FILIAL CAMPO NOVO DO PARECIS
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0300-64
+
+I. E. 13.177.898-6
+
+Av. Olacyr Francisco de Moraes, 545 - Distrito Industrial.
+
+78360-000 - Campo Novo do Parecis - MT.
+
+31-FILIAL TANGARÁ DA SERRA
+
+CARGILL AGRÍCOLA S.A
+
+CNPJ 60.498.706/0301-64
+
+I. E. 13.177.897-8
+
+Rodovia Br 364, s//nº, Ent. c/ Rod. MT 170 - Zona Rural.
+
+78300-000 - Tangará da Serra - MT.
+
+32 - FILIAL SINOP
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0314-60
+
+I. E. 13.183.876-8
+
+Rodovia Br 163, s/nº, Km 822 - Setor Industrial.
+
+78550-000 - Sinop - MT.
+
+33 - FILIAL SORRISO
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0315-40
+
+I. E. 13.183.877.6
+
+Rodovia Br 070, s/nº, - km 768 - Zona Rural.
+
+78890-000 - Sorriso - MT.
+
+34 - FILIAL ALTO TAQUARI
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0316-93
+
+I. E. 13.184.037-1
+
+Rodovia MT 100, s/nº, KM 60 - Zona Rural.
+
+78785-000 - Alto Taquari - MT.
+
+35 - FILIAL CAMPO VERDE
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0318-93
+
+I. E. 13.184.359-1
+
+Av. Sen. Attilio Fontana, 2020-A – Centro.
+
+78840-000 - Campo Verde - MT.
+
+36 - FILIAL LUCAS DO RIO VERDE
+
+CARGILL AGRÍCOLA S.A.
+
+CNPJ 60.498.706/0323-50
+
+I. E. 13.185.388-0
+
+Rod. Br 163, s/nº , km 710 - Setor Industrial.
+
+78455-000 - Lucas do Rio Verde - MT.
+
+37 - FILIAL NOVA MUTUM
+
+CARGILL AGRÍCOLA S.A
+
+CNPJ 60.498.706/0330-80
+
+I. E. 13.190.277-6
+
+Rod. Br 163, s/nº, km 583 - Distrito Industrial.
+
+78450-000 - Nova Mutum - MT.
 
 Parte inferior do formulário

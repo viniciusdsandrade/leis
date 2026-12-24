@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46006/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46006/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46006"
-sha256_texto: "4e17e66fec91a381698a44ba2813145de2ce1a391edc808c9cde369fc821ed6d"
+sha256_texto: "3644bd4f7624befc0f7881d3d3501d6c6383e07a91cdb1e3c0b9219e2d783d5e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 49, de 13 de setembro de 2013
@@ -43,18 +43,68 @@ ANEXO ÚNICO
 
 Enquadramento de Bebidas para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td colspan="5">    <p>CNPJ: 05.278.287/0001-30 (VINICOLA ZANELLA LTDA - ME) (PJ11)</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>05.278.287/0001-30</p>    </td>    <td>    <p>VIZANEL    (FINOS) (VINHO FINO)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 05.278.287/0001-30 (VINICOLA ZANELLA LTDA - ME) (PJ11)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>05.278.287/0001-30</td><td>VIZANEL (FINOS) (VINHO FINO)</td><td>De 671ml até 1000ml</td><td>2204.21.00</td><td>J</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>CNPJ:    11.091.549/0001-55 (VINICOLA DON PEDRO LTDA) (PJ63)</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>11.091.549/0001-55</p>    </td>    <td>    <p>VINHO    BRANCO FINO SECO MOSCATO - MARCA DON PIETRO (VINHO FINO)</p>    </td>    <td>    <p>Acima de    2000ml</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>H</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 11.091.549/0001-55 (VINICOLA DON PEDRO LTDA) (PJ63)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>11.091.549/0001-55</td><td>VINHO BRANCO FINO SECO MOSCATO - MARCA DON PIETRO (VINHO FINO)</td><td>Acima de 2000ml</td><td>2204.29.00</td><td>H</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>CNPJ:    81.848.285/0001-17 (VINICOLA PANCERI LTDA – EPP) (PJ34)</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>81.848.285/0001-17</p>    </td>    <td>    <p>PANCERI    (VINHO FINO)</p>    </td>    <td>    <p>De 181ml    até 375ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>81.848.285/0001-17</p>    </td>    <td>    <p>CORTÊS    (VINHO COMUM)</p>    </td>    <td>    <p>De 181ml    até 375ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 81.848.285/0001-17 (VINICOLA PANCERI LTDA – EPP) (PJ34)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>81.848.285/0001-17</td><td>PANCERI (VINHO FINO)</td><td>De 181ml até 375ml</td><td>2204.21.00</td><td>F</td></tr>
+<tr><td>81.848.285/0001-17</td><td>CORTÊS (VINHO COMUM)</td><td>De 181ml até 375ml</td><td>2204.21.00</td><td>D</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>CNPJ:    07.809.855/0001-07 (VINICOLA SANTA AUGUSTA LTDA – ME) (PJ16)</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>07.809.855/0001-07</p>    </td>    <td>    <p>SANTA    JOANA</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.10.90</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>07.809.855/0001-07</p>    </td>    <td>    <p>MAESTRIA    (VINHO FINO)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>07.809.855/0001-07</p>    </td>    <td>    <p>IMORTALI    (VINHO FINO)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 07.809.855/0001-07 (VINICOLA SANTA AUGUSTA LTDA – ME) (PJ16)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>07.809.855/0001-07</td><td>SANTA JOANA</td><td>De 671ml até 1000ml</td><td>2204.10.90</td><td>N</td></tr>
+<tr><td>07.809.855/0001-07</td><td>MAESTRIA (VINHO FINO)</td><td>De 671ml até 1000ml</td><td>2204.21.00</td><td>J</td></tr>
+<tr><td>07.809.855/0001-07</td><td>IMORTALI (VINHO FINO)</td><td>De 671ml até 1000ml</td><td>2204.21.00</td><td>J</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>CNPJ:    00.282.782/0001-07 (VINICOLA LONGA VIDA LTDA – EPP) (PJ02)</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>00.282.782/0001-07</p>    </td>    <td>    <p>SIMONETTO'S    (VINHO COMUM)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>00.282.782/0001-07</p>    </td>    <td>    <p>LONGA VIDA    (CASCA DURA) (VINHO COMUM)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>00.282.782/0001-07</p>    </td>    <td>    <p>LONGA VIDA    (SECOS E SUAVES) (VINHO COMUM)</p>    </td>    <td>    <p>Acima de    1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>00.282.782/0001-07</p>    </td>    <td>    <p>LONGA VIDA    (VINHO COMUM)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 00.282.782/0001-07 (VINICOLA LONGA VIDA LTDA – EPP) (PJ02)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>00.282.782/0001-07</td><td>SIMONETTO'S (VINHO COMUM)</td><td>De 671ml até 1000ml</td><td>2204.21.00</td><td>D</td></tr>
+<tr><td>00.282.782/0001-07</td><td>LONGA VIDA (CASCA DURA) (VINHO COMUM)</td><td>De 671ml até 1000ml</td><td>2204.21.00</td><td>F</td></tr>
+<tr><td>00.282.782/0001-07</td><td>LONGA VIDA (SECOS E SUAVES) (VINHO COMUM)</td><td>Acima de 1000ml</td><td>2204.21.00</td><td>C</td></tr>
+<tr><td>00.282.782/0001-07</td><td>LONGA VIDA (VINHO COMUM)</td><td>De 671ml até 1000ml</td><td>2204.21.00</td><td>F</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>CNPJ:    08.627.998/0001-60 (CACHACA SONHO REAL INDUSTRIA E COMERCIO LTDA – ME) (PJ60)</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>08.627.998/0001-60</p>    </td>    <td>    <p>CACHAÇA    SONHO REAL (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 376ml    até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>08.627.998/0001-60</p>    </td>    <td>    <p>CACHAÇA    SONHO REAL PRATA (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 376ml    até 670ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>N</p>    </td>   </tr>   <tr>    <td>    <p>08.627.998/0001-60</p>    </td>    <td>    <p>CACHAÇA SONHO    REAL (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 181ml    até 375ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>K</p>    </td>   </tr>   <tr>    <td>    <p>08.627.998/0001-60</p>    </td>    <td>    <p>CACHAÇA    SONHO REAL (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>O</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 08.627.998/0001-60 (CACHACA SONHO REAL INDUSTRIA E COMERCIO LTDA – ME) (PJ60)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>08.627.998/0001-60</td><td>CACHAÇA SONHO REAL (RECIPIENTE NAO-RETORNAVEL)</td><td>De 376ml até 670ml</td><td>2208.40.00</td><td>N</td></tr>
+<tr><td>08.627.998/0001-60</td><td>CACHAÇA SONHO REAL PRATA (RECIPIENTE NAO-RETORNAVEL)</td><td>De 376ml até 670ml</td><td>2208.40.00</td><td>N</td></tr>
+<tr><td>08.627.998/0001-60</td><td>CACHAÇA SONHO REAL (RECIPIENTE NAO-RETORNAVEL)</td><td>De 181ml até 375ml</td><td>2208.40.00</td><td>K</td></tr>
+<tr><td>08.627.998/0001-60</td><td>CACHAÇA SONHO REAL (RECIPIENTE NAO-RETORNAVEL)</td><td>De 671ml até 1000ml</td><td>2208.40.00</td><td>O</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>CNPJ:    86.551.660/0012-39 - COOPERATIVA AGROPECUARIA VIDEIRENSE – ME (PJ52)</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>86.551.660/0012-39</p>    </td>    <td>    <p>SOLAR DAS    VIDEIRAS (BORDO) (VINHO COMUM)</p>    </td>    <td>    <p>Acima de    1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>86.551.660/0012-39</p>    </td>    <td>    <p>SOLAR DAS    VIDEIRAS (BORDO) (VINHO COMUM)</p>    </td>    <td>    <p>Acima de    2000ml</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>   <tr>    <td>    <p>86.551.660/0012-39</p>    </td>    <td>    <p>SOLAR DAS    VIDEIRAS (MERLOT) (VINHO FINO)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>86.551.660/0012-39</p>    </td>    <td>    <p>CHAMP    SOLAIR ROSE DEMI SEC</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.10.90</p>    </td>    <td>    <p>N</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 86.551.660/0012-39 - COOPERATIVA AGROPECUARIA VIDEIRENSE – ME (PJ52)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>86.551.660/0012-39</td><td>SOLAR DAS VIDEIRAS (BORDO) (VINHO COMUM)</td><td>Acima de 1000ml</td><td>2204.21.00</td><td>G</td></tr>
+<tr><td>86.551.660/0012-39</td><td>SOLAR DAS VIDEIRAS (BORDO) (VINHO COMUM)</td><td>Acima de 2000ml</td><td>2204.29.00</td><td>F</td></tr>
+<tr><td>86.551.660/0012-39</td><td>SOLAR DAS VIDEIRAS (MERLOT) (VINHO FINO)</td><td>De 671ml até 1000ml</td><td>2204.21.00</td><td>J</td></tr>
+<tr><td>86.551.660/0012-39</td><td>CHAMP SOLAIR ROSE DEMI SEC</td><td>De 671ml até 1000ml</td><td>2204.10.90</td><td>N</td></tr>
+</table>
 
-<table>   <tr>    <td colspan="5">    <p>CNPJ:    86.552.676/0001-03 (VINHOS RANDON LTDA) (PJ54)</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>86.552.676/0001-03</p>    </td>    <td>    <p>CANINHA    LEÃO DO VALE (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>I</p>    </td>   </tr>   <tr>    <td>    <p>86.552.676/0001-03</p>    </td>    <td>    <p>CANINHA    RANDON (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>86.552.676/0001-03</p>    </td>    <td>    <p>CANINHA    RANDON (RECIPIENTE RETORNAVEL)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>G</p>    </td>   </tr>   <tr>    <td>    <p>86.552.676/0001-03</p>    </td>    <td>    <p>RAYKOFF    BIG APPLE</p>    </td>    <td>    <p>De 376ml    até 670ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>86.552.676/0001-03</p>    </td>    <td>    <p>RAYKOFF    BIG APPLE</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>86.552.676/0001-03</p>    </td>    <td>    <p>RAYKOFF    RED FRUITS</p>    </td>    <td>    <p>De 376ml    até 670ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>C</p>    </td>   </tr>   <tr>    <td>    <p>86.552.676/0001-03</p>    </td>    <td>    <p>RAYKOFF    RED FRUITS</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 86.552.676/0001-03 (VINHOS RANDON LTDA) (PJ54)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>86.552.676/0001-03</td><td>CANINHA LEÃO DO VALE (RECIPIENTE NAO-RETORNAVEL)</td><td>De 671ml até 1000ml</td><td>2208.40.00</td><td>I</td></tr>
+<tr><td>86.552.676/0001-03</td><td>CANINHA RANDON (RECIPIENTE NAO-RETORNAVEL)</td><td>De 671ml até 1000ml</td><td>2208.40.00</td><td>J</td></tr>
+<tr><td>86.552.676/0001-03</td><td>CANINHA RANDON (RECIPIENTE RETORNAVEL)</td><td>De 671ml até 1000ml</td><td>2208.40.00</td><td>G</td></tr>
+<tr><td>86.552.676/0001-03</td><td>RAYKOFF BIG APPLE</td><td>De 376ml até 670ml</td><td>2206.00.90</td><td>C</td></tr>
+<tr><td>86.552.676/0001-03</td><td>RAYKOFF BIG APPLE</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td></tr>
+<tr><td>86.552.676/0001-03</td><td>RAYKOFF RED FRUITS</td><td>De 376ml até 670ml</td><td>2206.00.90</td><td>C</td></tr>
+<tr><td>86.552.676/0001-03</td><td>RAYKOFF RED FRUITS</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td></tr>
+</table>

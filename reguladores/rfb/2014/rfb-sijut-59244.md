@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59244/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59244/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59244"
-sha256_texto: "0f44c48129e10660610bd4a3b389d11b8e32cccd026744c5f721323f8acc477a"
+sha256_texto: "34096c656821a7e92d64fc5e4f074f26e9044835df9ff3b54c4087defe90f1b0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 191, de 9 de dezembro de 2014
@@ -25,7 +25,12 @@ O INSPETOR-CHEFE ADJUNTO DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIR
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRUNO  			LEONARDO DA SILVA SOUZA</p>  		</td>  		<td>  			<p>097.287.127-66</p>  		</td>  		<td>  			<p>10074.721779/2014-02</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JONATHAN  			PEREIRA TAVARES</p>  		</td>  		<td>  			<p>129.421.577-98</p>  		</td>  		<td>  			<p>10074.721701/2014-80</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JULIA  			ALVES VASCONCELLOS</p>  		</td>  		<td>  			<p>132.807.547-80</p>  		</td>  		<td>  			<p>10074.721702/2014-24</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WILLIAM  			XIMENES DA COSTA</p>  		</td>  		<td>  			<p>112.696.527-88</p>  		</td>  		<td>  			<p>10074.721782/2014-18</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| BRUNO LEONARDO DA SILVA SOUZA | 097.287.127-66 | 10074.721779/2014-02 |
+| JONATHAN PEREIRA TAVARES | 129.421.577-98 | 10074.721701/2014-80 |
+| JULIA ALVES VASCONCELLOS | 132.807.547-80 | 10074.721702/2014-24 |
+| WILLIAM XIMENES DA COSTA | 112.696.527-88 | 10074.721782/2014-18 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

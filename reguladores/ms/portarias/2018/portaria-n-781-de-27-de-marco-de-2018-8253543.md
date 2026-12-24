@@ -53,4 +53,7 @@ RICARDO BARROS
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p>PR</p></td><td><p>Paranavaí</p></td><td><p>CENSE Paranavaí</p></td><td><p>Municipal</p></td><td><p>28</p></td><td><p>R$ 7.486,50</p></td><td><p>R$ 10.695,00</p></td></tr><tr><td></td><td></td><td><p>Casa de Semiliberdade</p></td><td></td><td><p>12</p></td><td><p></p><p>R$ 3.208,50</p><p></p><p></p></td><td></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | Paranavaí | CENSE Paranavaí | Municipal | 28 | R$ 7.486,50 | R$ 10.695,00 |
+|  |  | Casa de Semiliberdade |  | 12 | R$ 3.208,50 |  |

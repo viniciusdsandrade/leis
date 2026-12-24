@@ -23,7 +23,12 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 Art. 1oFica alterada para dois por cento a alíquota ad valorem do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do MERCOSUL - NCM, pelo prazo de doze meses, conforme quotas e prazos discriminados na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td><td><p>PRAZO</p></td></tr><tr><td><p>3808.91.95</p></td><td><p>À base de fosfeto de alumínio</p></td><td><p>1.500 toneladas</p></td><td><p>A partir de 04/07/2020</p></td></tr><tr><td><p>5402.20.00</p></td><td><p>-Fios de alta tenacidade, de poliésteres, mesmo texturizados</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Ex 001 -<em>Fios de multifilamento de alta tenacidade, de poliésteres, exceto fios com título superior a 933 e inferior a 2.450 decitex</em></p></td><td><p>8.000 toneladas</p></td><td><p>A partir de 24/07/2020</p></td></tr><tr><td><p>7502.10.10</p></td><td><p>Catodos</p></td><td><p>7.200 toneladas</p></td><td><p>A partir de 04/07/2020</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA | PRAZO |
+| --- | --- | --- | --- |
+| 3808.91.95 | À base de fosfeto de alumínio | 1.500 toneladas | A partir de 04/07/2020 |
+| 5402.20.00 | -Fios de alta tenacidade, de poliésteres, mesmo texturizados |  |  |
+|  | Ex 001 -*Fios de multifilamento de alta tenacidade, de poliésteres, exceto fios com título superior a 933 e inferior a 2.450 decitex* | 8.000 toneladas | A partir de 24/07/2020 |
+| 7502.10.10 | Catodos | 7.200 toneladas | A partir de 04/07/2020 |
 
 **Art. 2º** As alíquotas correspondentes aos códigos acima, da Nomenclatura Comum do MERCOSUL - NCM, ficam assinaladas com o sinal gráfico \*\*, enquanto vigorarem as referidas reduções tarifárias.
 

@@ -165,4 +165,10 @@ BENEDITO GUIMARÃES AGUIAR NETO
 
 CRONOGRAMA DE PUBLICAÇÃO DE ATOS CONSOLIDADOS
 
-<table><tr></tr><tr><td><p>Etapa</p></td><td><p>Normas Relacionadas aos Seguintes Temas</p></td><td><p>Triagem</p></td><td><p>Exame</p></td><td><p>Publicação</p></td></tr><tr><td><p>Primeira</p></td><td><p>i. Avaliação da Pós-Graduação</p></td><td><p>05 de junho de 2020</p></td><td><p>31 de julho de 2020</p></td><td><p>31 de agosto de 2020</p></td></tr><tr><td><p>Segunda</p></td><td><p>i. Prestação de Contas e Cobrança Administrativa.</p></td><td></td><td><p>30 de setembro de 2020</p></td><td><p>31 de outubro de 2020</p></td></tr><tr><td><p>Terceira</p></td><td><p>i. Acesso e Divulgação da Produção Científica.</p></td><td></td><td><p>31 de outubro de 2020</p></td><td><p>30 de novembro de 2020</p></td></tr><tr><td><p>Quarta</p></td><td><p>i. Gestão Interna;</p><p>ii. Tecnologia da Informação;</p><p>iii. Órgãos Colegiados.</p></td><td></td><td><p>30 de novembro de 2020</p></td><td><p>31 de dezembro de 2020</p></td></tr><tr><td><p>Quinta</p></td><td><p>i. Normas sobre a estruturação de programas e a concessão de bolsas de estudo, auxílios e outros mecanismos de fomento à pós-graduação e à inovação tecnológica, bem como à educação básica.</p></td><td></td><td><p>30 de novembro de 2020</p></td><td><p>31 de dezembro de 2020</p></td></tr></table>
+| Etapa | Normas Relacionadas aos Seguintes Temas | Triagem | Exame | Publicação |
+| --- | --- | --- | --- | --- |
+| Primeira | i. Avaliação da Pós-Graduação | 05 de junho de 2020 | 31 de julho de 2020 | 31 de agosto de 2020 |
+| Segunda | i. Prestação de Contas e Cobrança Administrativa. |  | 30 de setembro de 2020 | 31 de outubro de 2020 |
+| Terceira | i. Acesso e Divulgação da Produção Científica. |  | 31 de outubro de 2020 | 30 de novembro de 2020 |
+| Quarta | i. Gestão Interna;<br>ii. Tecnologia da Informação;<br>iii. Órgãos Colegiados. |  | 30 de novembro de 2020 | 31 de dezembro de 2020 |
+| Quinta | i. Normas sobre a estruturação de programas e a concessão de bolsas de estudo, auxílios e outros mecanismos de fomento à pós-graduação e à inovação tecnológica, bem como à educação básica. |  | 30 de novembro de 2020 | 31 de dezembro de 2020 |

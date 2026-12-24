@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41012/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41012/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41012"
-sha256_texto: "257dc463b7527aaa8b178d0d63c26a861ae490ba0822fe546f0bae5aa267e178"
+sha256_texto: "535295ec1ead1f9a7606ae2bc302fb1562f89deb45aeab937716695ccab41c66"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 13, de 11 de abril de 2013
@@ -25,7 +25,9 @@ O Delegado da Receita Federal do Brasil em Santo Ângelo, no uso da atribuição
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>CARLINE SCHILLREFF</p>    </td>    <td>    <p>012.574.730-69</p>    </td>   </tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| CARLINE SCHILLREFF | 012.574.730-69 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

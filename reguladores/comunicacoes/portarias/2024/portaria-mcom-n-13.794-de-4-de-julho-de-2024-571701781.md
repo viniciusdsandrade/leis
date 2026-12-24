@@ -29,4 +29,7 @@ JUSCELINO FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Classe do Canal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.014944/2023-38</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Itabuna</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53115.000873/2024-77</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Conceição do Coité</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>    </tbody>   </table>
+| Processo | UF | Município | Canal Digital | Classe do Canal |
+| --- | --- | --- | --- | --- |
+| 53115.014944/2023-38 | BA | Itabuna | 7 | A |
+| 53115.000873/2024-77 | BA | Conceição do Coité | 7 | C |

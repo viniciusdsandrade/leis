@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67398/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67398/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67398"
-sha256_texto: "f67ce6b4f93e7c7a56bd931cf46587db777dcf76afe8efe5cd9a7daa7099e2c8"
+sha256_texto: "396d2ccf3fcfa89c32382df2606ea518d3e9a4a0ab8cffdd1d64c9942aec0fe5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 163, de 27 de agosto de 2015
@@ -37,4 +37,14 @@ LUIZ WESCHENFELDER
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  		<td>  			<p>MPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>88.618.939/0001-65</p>  		</td>  		<td>  			<p>ZANROSSO</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00466-2</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>89.844.617/0001-05</p>  		</td>  		<td>  			<p>CHESINI</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00465-4</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>89.844.617/0001-05</p>  		</td>  		<td>  			<p>ADEGA  			CHESINI (FINOS)</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00465-4</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>89.962.344/0001-95</p>  		</td>  		<td>  			<p>VINHO  			FINO TINTO SECO CABERNET SAUVIGNON + MERLOT - SETE IRMÃOS</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00464-6</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>89.962.773/0001-62</p>  		</td>  		<td>  			<p>PANIZZON</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00463-8</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>89.967.939/0001-33</p>  		</td>  		<td>  			<p>OREMUS</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00462-0</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90.141.912/0001-76</p>  		</td>  		<td>  			<p>HORTENCIA</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00461-1</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90.141.912/0001-76</p>  		</td>  		<td>  			<p>HORTENCIA</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>E</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00461-1</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>94.388.014/0001-78</p>  		</td>  		<td>  			<p>40  			QUARENTAO</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  		<td>  			<p>10.1.06.00-2015-00460-3</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) | MPF |
+| --- | --- | --- | --- | --- | --- |
+| 88.618.939/0001-65 | ZANROSSO | Acima de 2000ml | 2204.29.00 | D | 10.1.06.00-2015-00466-2 |
+| 89.844.617/0001-05 | CHESINI | Acima de 2000ml | 2204.29.00 | G | 10.1.06.00-2015-00465-4 |
+| 89.844.617/0001-05 | ADEGA CHESINI (FINOS) | Acima de 2000ml | 2204.29.00 | J | 10.1.06.00-2015-00465-4 |
+| 89.962.344/0001-95 | VINHO FINO TINTO SECO CABERNET SAUVIGNON + MERLOT - SETE IRMÃOS | Acima de 2000ml | 2204.29.00 | I | 10.1.06.00-2015-00464-6 |
+| 89.962.773/0001-62 | PANIZZON | Acima de 2000ml | 2204.29.00 | J | 10.1.06.00-2015-00463-8 |
+| 89.967.939/0001-33 | OREMUS | Acima de 2000ml | 2204.29.00 | J | 10.1.06.00-2015-00462-0 |
+| 90.141.912/0001-76 | HORTENCIA | Acima de 1000ml | 2204.21.00 | I | 10.1.06.00-2015-00461-1 |
+| 90.141.912/0001-76 | HORTENCIA | Acima de 1000ml | 2204.21.00 | E | 10.1.06.00-2015-00461-1 |
+| 94.388.014/0001-78 | 40 QUARENTAO | Acima de 1000ml | 2204.21.00 | D | 10.1.06.00-2015-00460-3 |

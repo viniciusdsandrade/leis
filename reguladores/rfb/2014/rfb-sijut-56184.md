@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56184/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56184/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56184"
-sha256_texto: "0b1f5d8134c19732cb6322224b8708382f0de03cc3e40cafe702e029eb484c76"
+sha256_texto: "75033897c0f2adc20abcee935b95ada1a7943f5e6f065e947b6784958ada9bb9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 99, de 10 de setembro de 2014
@@ -27,6 +27,24 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA - SANTA CATARINA, no uso das
 
 **Art. 2º** O presente Ato Declaratório entra em vigor na data de sua publicação.
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>Pessoa  				Jurídica</p>  			</td>  			<td>  				<p>CNPJ  				N.º</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ASSOCIACAO  				DE PAIS E PROF DA ESCOLA ISOLADA CASCATINHA</p>  			</td>  			<td>  				<p>01.182.850/0001-10</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>APP  				DA ESCOLA ISOLADA MUNICIPAL DE SALTINHO DO URUGUAI</p>  			</td>  			<td>  				<p>01.842.157/0001-27</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ESCOLA  				ISOLADA ESTADUAL SANTA TEREZINHA DO BONITO</p>  			</td>  			<td>  				<p>80.635.865/0001-63</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>APP  				ESCOLA ISOLADA MUNICIPAL LINHA GAVIAO</p>  			</td>  			<td>  				<p>80.633.308/0001-03</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>APP  				DO PRE ESCOLAR MUNICIPAL SORRISO DE CRIANCA</p>  			</td>  			<td>  				<p>01.878.190/0001-07</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>APP  				ESCOLA ISOLADA ESTADUAL LAGEADO BONITO</p>  			</td>  			<td>  				<p>95.990.438/0001-70</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>APP  				ESCOLA ISOLADA MUNICIPAL LINHA PEGORARO</p>  			</td>  			<td>  				<p>80.633.316/0001-50</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>APP  				DA ESCOLA ISOLADA MUNICIPAL BARRA DO TAQUARINHA</p>  			</td>  			<td>  				<p>80.637.515/0001-36</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>APP  				ESCOLA ISOLADA MUNICIPAL LINHA ALVES</p>  			</td>  			<td>  				<p>80.633.399/0001-87</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ASSOCIACAO  				DE PAIS E PROF DA ESC ISOL LH DO SALTO</p>  			</td>  			<td>  				<p>01.212.152/0001-10</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>APP  				ESCOLA ISOLADA LINHA LAMBARI</p>  			</td>  			<td>  				<p>80.633.431/0001-24</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>APP  				ESCOLA ISOLADA ESTADUAL TRES BARRAS</p>  			</td>  			<td>  				<p>80.636.111/0001-28</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>APP  				ESCOLA ISOLADA ESTADUAL AGUAS FRIAS</p>  			</td>  			<td>  				<p>01.852.182/0001-91</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>APP  				DA ESCOLA ISOLADA ESTADUAL PORTO FERREIRA</p>  			</td>  			<td>  				<p>95.990.453/0001-19</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>APP  				DA ESCOLA ISOLADA QUARTA SECCAO POLICIAL</p>  			</td>  			<td>  				<p>01.537.589/0001-24</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>APP  				ESCOLA REUNIDA GENERAL JUAREZ TAVORA</p>  			</td>  			<td>  				<p>80.633.423/0001-88</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>APP  				DA ESCOLA ISOLADA MUNICIPAL BARRA DO MAIDANA</p>  			</td>  			<td>  				<p>80.637.358/0001-69</p>  			</td>  		</tr>  	</table>
+| Pessoa Jurídica | CNPJ N.º |
+| --- | --- |
+| ASSOCIACAO DE PAIS E PROF DA ESCOLA ISOLADA CASCATINHA | 01.182.850/0001-10 |
+| APP DA ESCOLA ISOLADA MUNICIPAL DE SALTINHO DO URUGUAI | 01.842.157/0001-27 |
+| ESCOLA ISOLADA ESTADUAL SANTA TEREZINHA DO BONITO | 80.635.865/0001-63 |
+| APP ESCOLA ISOLADA MUNICIPAL LINHA GAVIAO | 80.633.308/0001-03 |
+| APP DO PRE ESCOLAR MUNICIPAL SORRISO DE CRIANCA | 01.878.190/0001-07 |
+| APP ESCOLA ISOLADA ESTADUAL LAGEADO BONITO | 95.990.438/0001-70 |
+| APP ESCOLA ISOLADA MUNICIPAL LINHA PEGORARO | 80.633.316/0001-50 |
+| APP DA ESCOLA ISOLADA MUNICIPAL BARRA DO TAQUARINHA | 80.637.515/0001-36 |
+| APP ESCOLA ISOLADA MUNICIPAL LINHA ALVES | 80.633.399/0001-87 |
+| ASSOCIACAO DE PAIS E PROF DA ESC ISOL LH DO SALTO | 01.212.152/0001-10 |
+| APP ESCOLA ISOLADA LINHA LAMBARI | 80.633.431/0001-24 |
+| APP ESCOLA ISOLADA ESTADUAL TRES BARRAS | 80.636.111/0001-28 |
+| APP ESCOLA ISOLADA ESTADUAL AGUAS FRIAS | 01.852.182/0001-91 |
+| APP DA ESCOLA ISOLADA ESTADUAL PORTO FERREIRA | 95.990.453/0001-19 |
+| APP DA ESCOLA ISOLADA QUARTA SECCAO POLICIAL | 01.537.589/0001-24 |
+| APP ESCOLA REUNIDA GENERAL JUAREZ TAVORA | 80.633.423/0001-88 |
+| APP DA ESCOLA ISOLADA MUNICIPAL BARRA DO MAIDANA | 80.637.358/0001-69 |
 
 OTTO MARESCH

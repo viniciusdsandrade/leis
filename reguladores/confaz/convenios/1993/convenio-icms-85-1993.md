@@ -152,7 +152,13 @@ Acrescido o Anexo Único pelo Conv. ICMS 92/11, efeitos a partir de 01.12.11.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>MVA-ST original (%)</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>40.11</p> </td> <td> <p>pneus, dos tipos utilizados em automóveis de passageiros (incluídos os veículos de uso misto - camionetas e os automóveis de corrida</p> </td> <td> <p>42</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>40.11</p> </td> <td> <p>pneus, dos tipos utilizados em caminhões (inclusive para os fora-de-estrada), ônibus, aviões, máquinas de terraplenagem, de construção e conservação de estradas, máquinas e tratores agrícolas, pá-carregadeira</p> </td> <td> <p>32</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>40.11</p> </td> <td> <p>pneus para motocicletas</p> </td> <td> <p>60</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>40.11</p> </td> <td> <p>outros tipos de pneus</p> </td> <td> <p>45</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>4012.90</p> <p>40.13</p> </td> <td> <p>protetores, câmaras de ar</p> </td> <td> <p>45</p> </td> </tr></tbody></table>
+| Item | NCM/SH | DESCRIÇÃO | MVA-ST original (%) |
+| --- | --- | --- | --- |
+| 1 | 40.11 | pneus, dos tipos utilizados em automóveis de passageiros (incluídos os veículos de uso misto - camionetas e os automóveis de corrida | 42 |
+| 2 | 40.11 | pneus, dos tipos utilizados em caminhões (inclusive para os fora-de-estrada), ônibus, aviões, máquinas de terraplenagem, de construção e conservação de estradas, máquinas e tratores agrícolas, pá-carregadeira | 32 |
+| 3 | 40.11 | pneus para motocicletas | 60 |
+| 4 | 40.11 | outros tipos de pneus | 45 |
+| 5 | 4012.90<br>40.13 | protetores, câmaras de ar | 45 |
 
 RETIFICAÇÃO
 

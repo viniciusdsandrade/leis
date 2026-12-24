@@ -33,4 +33,46 @@ HALIM ANTONIO GIRADE
 
 ## ANEXO
 
-<table><tr></tr><tr><td></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>DATA DE</p><p>ADESÃO</p></td><td><p>METAS ACEITAS</p></td></tr><tr><td><p>1</p></td><td><p>AL</p></td><td><p>Água Branca</p></td><td><p>05/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>2</p></td><td><p>AL</p></td><td><p>Atalaia</p></td><td><p>21/02/2018</p></td><td><p>150</p></td></tr><tr><td><p>3</p></td><td><p>AL</p></td><td><p>Belo Monte</p></td><td><p>22/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>4</p></td><td><p>AL</p></td><td><p>Carneiros</p></td><td><p>20/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>5</p></td><td><p>AL</p></td><td><p>Penedo</p></td><td><p>08/02/2018</p></td><td><p>400</p></td></tr><tr><td><p>6</p></td><td><p>AL</p></td><td><p>São José da Tapera</p></td><td><p>15/02/2018</p></td><td><p>300</p></td></tr><tr><td><p>7</p></td><td><p>BA</p></td><td><p>Anguera</p></td><td><p>20/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>8</p></td><td><p>BA</p></td><td><p>Barro Preto</p></td><td><p>21/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>9</p></td><td><p>BA</p></td><td><p>Dias D'ávila</p></td><td><p>23/02/2018</p></td><td><p>200</p></td></tr><tr><td><p>10</p></td><td><p>BA</p></td><td><p>Jiquiriçá</p></td><td><p>19/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>11</p></td><td><p>BA</p></td><td><p>Riachão Das Neves</p></td><td><p>06/02/2018</p></td><td><p>150</p></td></tr><tr><td><p>12</p></td><td><p>BA</p></td><td><p>Sapeaçu</p></td><td><p>27/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>13</p></td><td><p>BA</p></td><td><p>Senhor do Bonfim</p></td><td><p>27/02/2018</p></td><td><p>800</p></td></tr><tr><td><p>14</p></td><td><p>BA</p></td><td><p>Sítio do Mato</p></td><td><p>07/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>15</p></td><td><p>CE</p></td><td><p>Banabuiú</p></td><td><p>21/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>16</p></td><td><p>GO</p></td><td><p>Carmo do Rio Verde</p></td><td><p>05/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>17</p></td><td><p>MA</p></td><td><p>Bacabal</p></td><td><p>06/02/2018</p></td><td><p>400</p></td></tr><tr><td><p>18</p></td><td><p>MA</p></td><td><p>Brejo</p></td><td><p>21/02/2018</p></td><td><p>300</p></td></tr><tr><td><p>19</p></td><td><p>MA</p></td><td><p>Graça Aranha</p></td><td><p>07/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>20</p></td><td><p>MA</p></td><td><p>Pirapemas</p></td><td><p>19/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>21</p></td><td><p>MA</p></td><td><p>Santa Quitéria do Maranhão</p></td><td><p>21/02/2018</p></td><td><p>150</p></td></tr><tr><td><p>22</p></td><td><p>MA</p></td><td><p>São Bento</p></td><td><p>07/02/2018</p></td><td><p>400</p></td></tr><tr><td><p>23</p></td><td><p>MA</p></td><td><p>São João do Paraíso</p></td><td><p>21/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>24</p></td><td><p>MG</p></td><td><p>São Romão</p></td><td><p>23/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>25</p></td><td><p>MS</p></td><td><p>Coronel Sapucaia</p></td><td><p>20/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>26</p></td><td><p>MS</p></td><td><p>Iguatemi</p></td><td><p>05/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>27</p></td><td><p>MT</p></td><td><p>Diamantino</p></td><td><p>06/02/2018</p></td><td><p>150</p></td></tr><tr><td><p>28</p></td><td><p>PA</p></td><td><p>Chaves</p></td><td><p>05/03/2018</p></td><td><p>150</p></td></tr><tr><td><p>29</p></td><td><p>PA</p></td><td><p>Nova Timboteua</p></td><td><p>08/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>30</p></td><td><p>PB</p></td><td><p>Cuité</p></td><td><p>08/02/2018</p></td><td><p>400</p></td></tr><tr><td><p>31</p></td><td><p>PE</p></td><td><p>Belém de Maria</p></td><td><p>05/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>32</p></td><td><p>PE</p></td><td><p>Glória do Goitá</p></td><td><p>19/02/2018</p></td><td><p>150</p></td></tr><tr><td><p>33</p></td><td><p>PI</p></td><td><p>Lagoa do Barro do Piauí</p></td><td><p>02/03/2018</p></td><td><p>100</p></td></tr><tr><td><p>34</p></td><td><p>PI</p></td><td><p>Rio Grande do Piauí</p></td><td><p>26/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>35</p></td><td><p>RJ</p></td><td><p>Rio Claro</p></td><td><p>02/03/2018</p></td><td><p>200</p></td></tr><tr><td><p>36</p></td><td><p>RJ</p></td><td><p>Seropédica</p></td><td><p>23/02/2018</p></td><td><p>800</p></td></tr><tr><td><p>37</p></td><td><p>RN</p></td><td><p>Ceará-mirim</p></td><td><p>27/02/2018</p></td><td><p>200</p></td></tr><tr><td><p>38</p></td><td><p>RO</p></td><td><p>Alta Floresta D'oeste</p></td><td><p>15/02/2018</p></td><td><p>150</p></td></tr><tr><td><p>39</p></td><td><p>RO</p></td><td><p>Costa Marques</p></td><td><p>27/02/2018</p></td><td><p>100</p></td></tr><tr><td><p>40</p></td><td><p>RS</p></td><td><p>São Jerônimo</p></td><td><p>16/02/2018</p></td><td><p>150</p></td></tr><tr><td><p>41</p></td><td><p>SP</p></td><td><p>Itatinga</p></td><td><p>15/02/2018</p></td><td><p>100</p></td></tr></table>
+|  | UF | MUNICÍPIO | DATA DE<br>ADESÃO | METAS ACEITAS |
+| --- | --- | --- | --- | --- |
+| 1 | AL | Água Branca | 05/03/2018 | 100 |
+| 2 | AL | Atalaia | 21/02/2018 | 150 |
+| 3 | AL | Belo Monte | 22/02/2018 | 100 |
+| 4 | AL | Carneiros | 20/02/2018 | 100 |
+| 5 | AL | Penedo | 08/02/2018 | 400 |
+| 6 | AL | São José da Tapera | 15/02/2018 | 300 |
+| 7 | BA | Anguera | 20/02/2018 | 100 |
+| 8 | BA | Barro Preto | 21/02/2018 | 100 |
+| 9 | BA | Dias D'ávila | 23/02/2018 | 200 |
+| 10 | BA | Jiquiriçá | 19/02/2018 | 100 |
+| 11 | BA | Riachão Das Neves | 06/02/2018 | 150 |
+| 12 | BA | Sapeaçu | 27/02/2018 | 100 |
+| 13 | BA | Senhor do Bonfim | 27/02/2018 | 800 |
+| 14 | BA | Sítio do Mato | 07/02/2018 | 100 |
+| 15 | CE | Banabuiú | 21/02/2018 | 100 |
+| 16 | GO | Carmo do Rio Verde | 05/03/2018 | 100 |
+| 17 | MA | Bacabal | 06/02/2018 | 400 |
+| 18 | MA | Brejo | 21/02/2018 | 300 |
+| 19 | MA | Graça Aranha | 07/02/2018 | 100 |
+| 20 | MA | Pirapemas | 19/02/2018 | 100 |
+| 21 | MA | Santa Quitéria do Maranhão | 21/02/2018 | 150 |
+| 22 | MA | São Bento | 07/02/2018 | 400 |
+| 23 | MA | São João do Paraíso | 21/02/2018 | 100 |
+| 24 | MG | São Romão | 23/02/2018 | 100 |
+| 25 | MS | Coronel Sapucaia | 20/02/2018 | 100 |
+| 26 | MS | Iguatemi | 05/03/2018 | 100 |
+| 27 | MT | Diamantino | 06/02/2018 | 150 |
+| 28 | PA | Chaves | 05/03/2018 | 150 |
+| 29 | PA | Nova Timboteua | 08/02/2018 | 100 |
+| 30 | PB | Cuité | 08/02/2018 | 400 |
+| 31 | PE | Belém de Maria | 05/03/2018 | 100 |
+| 32 | PE | Glória do Goitá | 19/02/2018 | 150 |
+| 33 | PI | Lagoa do Barro do Piauí | 02/03/2018 | 100 |
+| 34 | PI | Rio Grande do Piauí | 26/02/2018 | 100 |
+| 35 | RJ | Rio Claro | 02/03/2018 | 200 |
+| 36 | RJ | Seropédica | 23/02/2018 | 800 |
+| 37 | RN | Ceará-mirim | 27/02/2018 | 200 |
+| 38 | RO | Alta Floresta D'oeste | 15/02/2018 | 150 |
+| 39 | RO | Costa Marques | 27/02/2018 | 100 |
+| 40 | RS | São Jerônimo | 16/02/2018 | 150 |
+| 41 | SP | Itatinga | 15/02/2018 | 100 |

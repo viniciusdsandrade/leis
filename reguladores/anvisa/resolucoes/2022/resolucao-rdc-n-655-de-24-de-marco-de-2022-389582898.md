@@ -243,16 +243,164 @@ ANTONIO BARRA TORRES
 
 ## ANEXO I — COMUNICAÇÃO DE RECOLHIMENTO À ANVISA E MENSAGEM DE ALERTA AOS CONSUMIDORES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>1 - Identificação da empresa interessada</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Razão Social:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) CNPJ:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Nome Fantasia:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Endereço completo:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Endereço eletrônico (e-mail):</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>2 - Identificação do produto objeto do recolhimento</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Denominação de venda:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Marca:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Número de regularização junto ao órgão competente, quando aplicável:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Lote:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Prazo de validade:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Data de fabricação, se houver:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Conteúdo líquido:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Forma de apresentação:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Tipo de embalagem:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>3 - Motivo do Recolhimento</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>4 - Mensagem de alerta aos consumidores</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Texto da mensagem de alerta:</p><p></p><p></p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+**1 - Identificação da empresa interessada**
+
+a) Razão Social:
+
+b) CNPJ:
+
+c) Nome Fantasia:
+
+d) Endereço completo:
+
+e) Endereço eletrônico (e-mail):
+
+**2 - Identificação do produto objeto do recolhimento**
+
+a) Denominação de venda:
+
+b) Marca:
+
+c) Número de regularização junto ao órgão competente, quando aplicável:
+
+d) Lote:
+
+e) Prazo de validade:
+
+f) Data de fabricação, se houver:
+
+g) Conteúdo líquido:
+
+h) Forma de apresentação:
+
+i) Tipo de embalagem:
+
+**3 - Motivo do Recolhimento**
+
+**4 - Mensagem de alerta aos consumidores**
+
+a) Texto da mensagem de alerta:
 
 ## ANEXO II — RELATÓRIO INICIAL DO RECOLHIMENTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>1 - Data:</strong>/ /</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>2 - Identificação da empresa interessada</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Razão Social:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) CNPJ:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Nome Fantasia:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Endereço completo:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Telefone/Fax:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Sítio eletrônico da empresa, se houver:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Endereço eletrônico (e-mail):</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>3 - No caso de empresa importadora, informar:</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Razão Social do fabricante:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Nome fantasia, se houver:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Endereço:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Cidade e País de origem:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>4 - Identificação do produto objeto do recolhimento</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Denominação de venda:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Marca:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Número de regularização junto ao órgão competente, quando aplicável:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Lote:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Data de fabricação, se houver:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Prazo de validade:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Conteúdo líquido:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Forma de apresentação:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Tipo de embalagem:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>j) Imagem do rótulo contendo o painel principal e demais painéis:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>5 - Distribuição do produto objeto do recolhimento</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Quantidade de unidades fabricadas ou importadas:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Quantidade de unidades distribuídas às empresas imediatamente posteriores na cadeia produtiva, discriminada por unidade federada e por município:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Quantidade de unidades exportada e país(es) de destino, quando aplicável:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Quantidade de unidades distribuída a programas sociais, escolas, creches, estabelecimentos de saúde e doações, quando aplicável:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Identificação das empresas imediatamente posteriores na cadeia produtiva que receberam o produto (razão social, CNPJ e endereço):</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Comprovante de comunicação do recolhimento às empresas imediatamente posteriores na cadeia produtiva:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6 - Motivo do recolhimento</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Descrição detalhada da alteração detectada e da falha de processo, incluindo data e forma de detecção, acompanhada de documentos e laudos que esclareçam os fatos:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Descrição detalhada dos critérios utilizados para definição do(s) lote(s) objeto do recolhimento:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Descrição dos riscos decorrentes do consumo do produto e suas implicações:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Informar se houve reclamação de consumidores pelo Serviço de Atendimento ao Consumidor (SAC) da empresa ou outro meio de contato, descrevendo a data, quantidade e conteúdo das reclamações:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>7 - Mensagem de alerta aos consumidores</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Data de início e fim da veiculação publicitária:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Meios de comunicação a serem utilizados, dias e horários da veiculação:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>8 - Outras observações (opcional)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+**1 - Data:**/ /
+
+**2 - Identificação da empresa interessada**
+
+a) Razão Social:
+
+b) CNPJ:
+
+c) Nome Fantasia:
+
+d) Endereço completo:
+
+e) Telefone/Fax:
+
+f) Sítio eletrônico da empresa, se houver:
+
+g) Endereço eletrônico (e-mail):
+
+**3 - No caso de empresa importadora, informar:**
+
+a) Razão Social do fabricante:
+
+b) Nome fantasia, se houver:
+
+c) Endereço:
+
+d) Cidade e País de origem:
+
+**4 - Identificação do produto objeto do recolhimento**
+
+a) Denominação de venda:
+
+b) Marca:
+
+c) Número de regularização junto ao órgão competente, quando aplicável:
+
+d) Lote:
+
+e) Data de fabricação, se houver:
+
+f) Prazo de validade:
+
+g) Conteúdo líquido:
+
+h) Forma de apresentação:
+
+i) Tipo de embalagem:
+
+j) Imagem do rótulo contendo o painel principal e demais painéis:
+
+**5 - Distribuição do produto objeto do recolhimento**
+
+a) Quantidade de unidades fabricadas ou importadas:
+
+b) Quantidade de unidades distribuídas às empresas imediatamente posteriores na cadeia produtiva, discriminada por unidade federada e por município:
+
+c) Quantidade de unidades exportada e país(es) de destino, quando aplicável:
+
+d) Quantidade de unidades distribuída a programas sociais, escolas, creches, estabelecimentos de saúde e doações, quando aplicável:
+
+e) Identificação das empresas imediatamente posteriores na cadeia produtiva que receberam o produto (razão social, CNPJ e endereço):
+
+f) Comprovante de comunicação do recolhimento às empresas imediatamente posteriores na cadeia produtiva:
+
+**6 - Motivo do recolhimento**
+
+a) Descrição detalhada da alteração detectada e da falha de processo, incluindo data e forma de detecção, acompanhada de documentos e laudos que esclareçam os fatos:
+
+b) Descrição detalhada dos critérios utilizados para definição do(s) lote(s) objeto do recolhimento:
+
+c) Descrição dos riscos decorrentes do consumo do produto e suas implicações:
+
+d) Informar se houve reclamação de consumidores pelo Serviço de Atendimento ao Consumidor (SAC) da empresa ou outro meio de contato, descrevendo a data, quantidade e conteúdo das reclamações:
+
+**7 - Mensagem de alerta aos consumidores**
+
+a) Data de início e fim da veiculação publicitária:
+
+b) Meios de comunicação a serem utilizados, dias e horários da veiculação:
+
+**8 - Outras observações (opcional)**
 
 ## ANEXO III — RELATÓRIO PERIÓDICO DO RECOLHIMENTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>1 - Acompanhamento do recolhimento</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Quantidade de unidades recolhidas do mercado de consumo, discriminada por unidade federada, município e país estrangeiro:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Percentual de unidades recolhidas em relação ao total introduzido no mercado, discriminados por unidade federada, município e país estrangeiro:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Dados atualizados sobre as reclamações de consumidores junto ao Serviço de Atendimento ao Consumidor (SAC) da empresa ou outro meio de contato, com as respectivas datas, quantidades e conteúdos das queixas:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Descrição detalhada das medidas corretivas adotadas:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Local de armazenamento provisório dos produtos recolhidos:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Destinação pretendida dos produtos recolhidos:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Qualquer intercorrência ou dificuldade que comprometa o recolhimento:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>2 - Comunicação do recolhimento</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Comprovantes de veiculação da mensagem de alerta:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>3 - Outras observações (opcional)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+**1 - Acompanhamento do recolhimento**
+
+a) Quantidade de unidades recolhidas do mercado de consumo, discriminada por unidade federada, município e país estrangeiro:
+
+b) Percentual de unidades recolhidas em relação ao total introduzido no mercado, discriminados por unidade federada, município e país estrangeiro:
+
+c) Dados atualizados sobre as reclamações de consumidores junto ao Serviço de Atendimento ao Consumidor (SAC) da empresa ou outro meio de contato, com as respectivas datas, quantidades e conteúdos das queixas:
+
+d) Descrição detalhada das medidas corretivas adotadas:
+
+e) Local de armazenamento provisório dos produtos recolhidos:
+
+f) Destinação pretendida dos produtos recolhidos:
+
+g) Qualquer intercorrência ou dificuldade que comprometa o recolhimento:
+
+**2 - Comunicação do recolhimento**
+
+a) Comprovantes de veiculação da mensagem de alerta:
+
+**3 - Outras observações (opcional)**
 
 ## ANEXO IV — RELATÓRIO CONCLUSIVO DE RECOLHIMENTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>1 - Resultado do recolhimento</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Quantidade de unidades recolhidas do mercado de consumo, discriminada por unidade federada, município e país estrangeiro:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Percentual de unidades recolhidas em relação ao total introduzido no mercado, discriminada por unidade federada, município e país estrangeiro:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Dados atualizados sobre as reclamações de consumidores junto ao Serviço de Atendimento ao Consumidor (SAC) da empresa ou outro meio de contato, com as respectivas datas, quantidades e conteúdos das queixas:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Comprovante da destinação final dos produtos recolhidos:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Qualquer intercorrência ou dificuldade que comprometa o recolhimento:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>2 - Outras observações (opcional)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+**1 - Resultado do recolhimento**
+
+a) Quantidade de unidades recolhidas do mercado de consumo, discriminada por unidade federada, município e país estrangeiro:
+
+b) Percentual de unidades recolhidas em relação ao total introduzido no mercado, discriminada por unidade federada, município e país estrangeiro:
+
+c) Dados atualizados sobre as reclamações de consumidores junto ao Serviço de Atendimento ao Consumidor (SAC) da empresa ou outro meio de contato, com as respectivas datas, quantidades e conteúdos das queixas:
+
+d) Comprovante da destinação final dos produtos recolhidos:
+
+e) Qualquer intercorrência ou dificuldade que comprometa o recolhimento:
+
+**2 - Outras observações (opcional)**

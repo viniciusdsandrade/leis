@@ -81,7 +81,11 @@ INSPETOR(A) OPERACIONAL
 
 "ANEXO II - TABELA SALARIAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CARGOS/FUNÇÕES</strong></p></td>      <td rowspan="1" colspan="1"><p>SALÁRIOS DE INGRESSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>..................................................................................</p></td>      <td rowspan="1" colspan="1"><p>..........................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inspetor(a) Operacional</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.793,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>..................................................................................</p></td>      <td rowspan="1" colspan="1"><p>..........................................................</p></td>     </tr>    </tbody>   </table>
+| **CARGOS/FUNÇÕES** | SALÁRIOS DE INGRESSO |
+| --- | --- |
+| .................................................................................. | .......................................................... |
+| Inspetor(a) Operacional | R$ 3.793,56 |
+| .................................................................................. | .......................................................... |
 
 "
 
@@ -89,7 +93,11 @@ INSPETOR(A) OPERACIONAL
 
 "ANEXO IV - SUBORDINAÇÃO ENTRE CARGOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGOS/FUNÇÕES</p></td>      <td rowspan="1" colspan="1"><p>SUPERIORES(AS) IMEDIATOS(AS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>....................................</p></td>      <td rowspan="1" colspan="1"><p>..........................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inspetor(a) Operacional</p></td>      <td rowspan="1" colspan="1"><p>Coordenador(a)-Geral ou outro(a) superior(a) designado(a) pelo(a) Presidente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>....................................</p></td>      <td rowspan="1" colspan="1"><p>..........................................................</p></td>     </tr>    </tbody>   </table>
+| CARGOS/FUNÇÕES | SUPERIORES(AS) IMEDIATOS(AS) |
+| --- | --- |
+| .................................... | .......................................................... |
+| Inspetor(a) Operacional | Coordenador(a)-Geral ou outro(a) superior(a) designado(a) pelo(a) Presidente |
+| .................................... | .......................................................... |
 
 "
 

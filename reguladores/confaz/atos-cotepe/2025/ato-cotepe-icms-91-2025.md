@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda do Estado do Rio de Janei
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>125.</p> </td> <td> <p>HELIFLITE BRASIL INTERMEDIACAO DE NEGOCIOS LTDA</p> <p>CNPJ: 37.181.249/0001-50</p> <p>IE: 11712312</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>RIO DE JANEIRO</strong></td></tr>
+<tr><td>125.</td><td>HELIFLITE BRASIL INTERMEDIACAO DE NEGOCIOS LTDA<br>CNPJ: 37.181.249/0001-50<br>IE: 11712312</td></tr>
+</table>
 
 ”.
 

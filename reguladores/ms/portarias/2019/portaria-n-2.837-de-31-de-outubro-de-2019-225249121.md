@@ -37,7 +37,9 @@ Considerando que não foram cumpridos os requisitos de Habilitação e Qualifica
 
 **Art. 1º** Fica suspenso o repasse de recurso financeiro destinado ao incentivo de custeio mensal de Habilitação e Qualificação da Unidade de Suporte Básico (USB), destinada ao Serviço de Atendimento Móvel de Urgência (SAMU 192), do Município de Tangará (SC), pertencente à Central de Regulação de Urgências de Joaçaba (Meio-Oeste), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>PORTARIA HABILITAÇÃO EM CUSTEIO</p></td><td><p>PORTARIA QUALIFICAÇÃO EM CUSTEIO</p></td><td><p>VALOR DO CUSTEIO DA HABILITAÇÃO ANUAL R$</p></td><td><p>VALOR DO INCREMENTO DE CUSTEIO DA PORTARIA N° 1403/2004 ANUAL R$</p></td><td><p>VALOR DO INCREMENTO DE CUSTEIO DA QUALIFICAÇÃO ANUAL R$</p></td><td><p>VALOR DO REPASSE A SER SUSPENSO ANUAL R$</p></td></tr><tr><td><p>421790</p></td><td><p>SC</p></td><td><p>Tangará</p></td><td><p>6979653</p></td><td><p>Municipal</p></td><td><p>USB</p></td><td><p>Portaria nº 2.058/GM/MS, de 30/08/2011</p></td><td><p>Portaria nº 2.141/GM/MS, de 26 de setembro de 2013</p></td><td><p>150.000,00</p></td><td><p>7.500,00</p></td><td><p>105.528,00</p></td><td><p>263.028,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | PORTARIA HABILITAÇÃO EM CUSTEIO | PORTARIA QUALIFICAÇÃO EM CUSTEIO | VALOR DO CUSTEIO DA HABILITAÇÃO ANUAL R$ | VALOR DO INCREMENTO DE CUSTEIO DA PORTARIA N° 1403/2004 ANUAL R$ | VALOR DO INCREMENTO DE CUSTEIO DA QUALIFICAÇÃO ANUAL R$ | VALOR DO REPASSE A SER SUSPENSO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 421790 | SC | Tangará | 6979653 | Municipal | USB | Portaria nº 2.058/GM/MS, de 30/08/2011 | Portaria nº 2.141/GM/MS, de 26 de setembro de 2013 | 150.000,00 | 7.500,00 | 105.528,00 | 263.028,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

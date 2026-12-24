@@ -39,7 +39,25 @@ João Paulo Sales Macedo
 
 APÊNDICE ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-2</p></td>      <td rowspan="1" colspan="1"><p>Pró-Reitoria de Administração (PRAD)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-2</p></td>      <td rowspan="1" colspan="1"><p>Secretaria Administrativa da PRAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-3</p></td>      <td rowspan="1" colspan="1"><p>Diretoria de Gestão Contábil e Financeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Execução Financeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Controle de Pagamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-4</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Contabilidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Execução Orçamentária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-3</p></td>      <td rowspan="1" colspan="1"><p>Diretoria Administrativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Controle de Patrimônio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Suprimentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Gestão de Contratos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Fiscalização de Contratos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-4</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Compras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Programação de Compras Anuais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Apoio Administrativo e de Compras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CD-4</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Licitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Execução Licitatória</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Execução Interna</p></td>     </tr>    </tbody>   </table>
+| CD-2 | Pró-Reitoria de Administração (PRAD) |
+| --- | --- |
+| FG-2 | Secretaria Administrativa da PRAD |
+| CD-3 | Diretoria de Gestão Contábil e Financeira |
+| FG-1 | Divisão de Execução Financeira |
+| FG-1 | Divisão de Controle de Pagamento |
+| CD-4 | Coordenadoria de Contabilidade |
+| FG-1 | Divisão de Execução Orçamentária |
+| CD-3 | Diretoria Administrativa |
+| FG-1 | Divisão de Controle de Patrimônio |
+| FG-1 | Divisão de Suprimentos |
+| FG-1 | Divisão de Gestão de Contratos |
+| FG-1 | Divisão de Fiscalização de Contratos |
+| CD-4 | Coordenadoria de Compras |
+| FG-1 | Divisão de Programação de Compras Anuais |
+| FG-1 | Divisão de Apoio Administrativo e de Compras |
+| CD-4 | Coordenadoria de Licitação |
+| FG-1 | Divisão de Execução Licitatória |
+| FG-1 | Divisão de Execução Interna |
 
 COMPETÊNCIAS DAS UNIDADES
 

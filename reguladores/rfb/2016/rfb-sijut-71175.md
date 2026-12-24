@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71175/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71175/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71175"
-sha256_texto: "77ce7ede00b04211ba3e9dc541f6f9dee8dd9a7b8a568da02f0e61d51a392881"
+sha256_texto: "66d95a58f9333ce49cab854ec01eb2ccf6e3716eb22763a490384dc6cb2e20ed"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 1, de 21 de janeiro de 2016
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nicole  			Ávila Bento</p>  		</td>  		<td>  			<p>006.469.230-21</p>  		</td>  		<td>  			<p>11050.721835/2015-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Rodolpho  			Levien</p>  		</td>  		<td>  			<p>034.022.770-26</p>  		</td>  		<td>  			<p>11050.721.836/2015-67</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Nicole Ávila Bento | 006.469.230-21 | 11050.721835/2015-12 |
+| Rodolpho Levien | 034.022.770-26 | 11050.721.836/2015-67 |
 
 CARLOS FREDERICO S. DE MIRANDA
 

@@ -45,4 +45,10 @@ PAULO SPENCER UEBEL
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Atividade</p></td><td rowspan="1" colspan="1"><p>Perfil</p></td><td rowspan="1" colspan="1"><p>Quantidade</p></td></tr><tr><td rowspan="1" colspan="1"><p>Atividades Técnicas de Complexidade Intelectual</p></td><td rowspan="1" colspan="1"><p>Direito</p></td><td rowspan="1" colspan="1"><p>37</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Arquivologia</p></td><td rowspan="1" colspan="1"><p>2</p></td></tr><tr><td rowspan="1" colspan="2"><p>Total</p></td><td rowspan="1" colspan="1"><p>39</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>Atividade</td><td>Perfil</td><td>Quantidade</td></tr>
+<tr><td>Atividades Técnicas de Complexidade Intelectual</td><td>Direito</td><td>37</td></tr>
+<tr><td></td><td>Arquivologia</td><td>2</td></tr>
+<tr><td colspan="2">Total</td><td>39</td></tr>
+</table>

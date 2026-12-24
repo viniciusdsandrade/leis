@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70808/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70808/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70808"
-sha256_texto: "8695838d09f0bc489c88e834f71dba457618545ddab1dd019ca86cfd401564b7"
+sha256_texto: "ed674b83c53f8876b8d8b58a170053e650ab25fc5bdc16a8dcc1f2cc082a54ba"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 2, de 7 de janeiro de 2016
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE MANAUS/A
 
 Art. 1~~º~~ - Com fundamento nos §§ 4~~º~~ e 5~~º~~ do artigo 810 do Regulamento Aduaneiro, ficam inscritos no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, os peticionários abaixo identificados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEONELSON   			PINTO DE LIMA</p>  		</td>  		<td>  			<p>299.886.912-20</p>  		</td>  		<td>  			<p>12266.723450/2015-27</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| LEONELSON PINTO DE LIMA | 299.886.912-20 | 12266.723450/2015-27 |
 
 Art. 2~~º~~ - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

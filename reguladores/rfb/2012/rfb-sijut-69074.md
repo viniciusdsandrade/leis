@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69074/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69074/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69074"
-sha256_texto: "8d1d91296c2c32a99710a0676ec66a1c2cd9883a7c033a5ff584be580eb507d6"
+sha256_texto: "2955cfe2ebb4564b82f4667b94b7d13ab9692fee635820d8d318efe676e11278"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/BLU nº 35, de 14 de junho de 2012
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BLUMENAU-SC com delegação de compet
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 -inadimplência por três meses consecutivos ou seis meses alternados, relativamente às parcelas mensais do REFIS ou a impostos, contribuições ou exações de competência da Secretaria da Receita Federal do Brasil - as pessoas jurídicas relacionadas no quadro abaixo, conforme os fatos relatados nos processos administrativos respectivos:
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>  								Razão  								Social   								</p>  							</td>  							<td>  								<p>  								CNPJ  								  								</p>  							</td>  							<td>  								<p>  								Processo  								  								</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>  								Rohden  								Portas e Artefatos de Madeira Ltda   								</p>  							</td>  							<td>  								<p>  								75.853.168/0001-49  								  								</p>  							</td>  							<td>  								<p>  								13971.000884/2012-17  								  								</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>  								Serviços  								Técnicos Center Som LTDA ME   								</p>  							</td>  							<td>  								<p>  								83.547.539/0001-92  								  								</p>  							</td>  							<td>  								<p>  								13971.000883/2012-64  								  								</p>  							</td>  						</tr>  					</table>
+| Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| Rohden Portas e Artefatos de Madeira Ltda | 75.853.168/0001-49 | 13971.000884/2012-17 |
+| Serviços Técnicos Center Som LTDA ME | 83.547.539/0001-92 | 13971.000883/2012-64 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

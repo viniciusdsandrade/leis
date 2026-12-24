@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>DSEI</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.170057/2023-09</p></td>      <td rowspan="1" colspan="1"><p>XXX.634.569-XX</p></td>      <td rowspan="1" colspan="1"><p>ALEX DE SANTI STAEL</p></td>      <td rowspan="1" colspan="1"><p>4106046</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>BOM SUCESSO DO SUL</p></td>      <td rowspan="1" colspan="1"><p>08/04/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | DSEI | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.170057/2023-09 | XXX.634.569-XX | ALEX DE SANTI STAEL | 4106046 | PR | BOM SUCESSO DO SUL | 08/04/2024 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>DSEI</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.170057/2023-09</p></td>      <td rowspan="1" colspan="1"><p>XXX.634.569-XX</p></td>      <td rowspan="1" colspan="1"><p>ALEX DE SANTI STAEL</p></td>      <td rowspan="1" colspan="1"><p>4106046</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>DOIS VIZINHOS</p></td>      <td rowspan="1" colspan="1"><p>07/08/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | DSEI | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.170057/2023-09 | XXX.634.569-XX | ALEX DE SANTI STAEL | 4106046 | PR | DOIS VIZINHOS | 07/08/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

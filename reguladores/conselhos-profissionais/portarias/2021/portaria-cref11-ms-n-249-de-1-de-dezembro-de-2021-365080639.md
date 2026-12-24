@@ -29,13 +29,19 @@ Onde se lê:
 
 Anexo II OUTRAS INDENIZAÇÕES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADICIONAL DE EMBARQUE E DESEMBARQUE</p></td>      <td rowspan="1" colspan="1"><p>95,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR PADRONIZADO DE RESSARCIMENTO DE TRANSPORTE</p></td>      <td rowspan="1" colspan="1"><p>0,55</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO | VALOR (R$) |
+| --- | --- |
+| ADICIONAL DE EMBARQUE E DESEMBARQUE | 95,00 |
+| VALOR PADRONIZADO DE RESSARCIMENTO DE TRANSPORTE | 0,55 |
 
 Leia-se:
 
 Anexo II OUTRAS INDENIZAÇÕES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADICIONAL DE EMBARQUE E DESEMBARQUE</p></td>      <td rowspan="1" colspan="1"><p>95,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR PADRONIZADO DE RESSARCIMENTO DE TRANSPORTE</p></td>      <td rowspan="1" colspan="1"><p>0,87</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO | VALOR (R$) |
+| --- | --- |
+| ADICIONAL DE EMBARQUE E DESEMBARQUE | 95,00 |
+| VALOR PADRONIZADO DE RESSARCIMENTO DE TRANSPORTE | 0,87 |
 
 Art.2º- Esta Resolução entra em vigor na data de sua publicação.
 

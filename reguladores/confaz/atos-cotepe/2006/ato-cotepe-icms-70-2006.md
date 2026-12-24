@@ -26,31 +26,80 @@ Registro ECF n° 084. Alteração de Registro do ECF de marca Elgin, tipo ECF-IF
 
 1\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>     <p>      1.1. Razão Social     </p>    </td>    <td>     <p>      1.2. CNPJ     </p>    </td>   </tr><tr><td>     <p>      ELGIN INDUSTRIAL DA AMAZÔNIA LTDA     </p>    </td>    <td>     <p>      14.200.166/0001-66     </p>    </td>   </tr></table>
+| 1.1. Razão Social | 1.2. CNPJ |
+| --- | --- |
+| ELGIN INDUSTRIAL DA AMAZÔNIA LTDA | 14.200.166/0001-66 |
 
 2\. IDENTIFICAÇÃO DO EQUIPAMENTO
 
-<table><tr><td colspan="3">     <p>      EQUIPAMENTO     </p>    </td>    <td colspan="3">     <p>      SOFTWARE BÁSICO             </p><p></p>               </td>   </tr><tr><td>     <p>      MARCA     </p>    </td>    <td>     <p>      TIPO     </p>    </td>    <td>     <p>      MODELO     </p>    </td>    <td>     <p>      VERSÃO     </p>    </td>    <td>     <p>      CHECKSUM     </p>    </td>    <td>     <p>      MEMÓRIA     </p>    </td>   </tr><tr><td>     <p>      ELGIN     </p>    </td>    <td>     <p>      ECF-IF     </p>    </td>    <td>     <p>      ELGIN FIT     </p>    </td>    <td>     <p>      01.00.08     </p>    </td>    <td>     <p>      9E00 hex     </p>    </td>    <td>     <p>      27C040 ou equivalente     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>MARCA</td><td>TIPO</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>MEMÓRIA</td></tr>
+<tr><td>ELGIN</td><td>ECF-IF</td><td>ELGIN FIT</td><td>01.00.08</td><td>9E00 hex</td><td>27C040 ou equivalente</td></tr>
+</table>
 
 3\. CARACTERISTICA DO EQUIPAMENTO CONFERIDA PELO SOFTWARE:
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      CARACTERISTICAS     </p>    </td>    <td>     <p>      SITUAÇÃO     </p>    </td>   </tr><tr><td>     <p>      3.1.     </p>    </td>    <td>     <p>      Cupom Fiscal para registro de prestação de serviço    de transporte de passageiro     </p>    </td>    <td>     <p>      Não     </p>    </td>   </tr><tr><td>     <p>      3.2.     </p>    </td>    <td>     <p>      Símbolo de acumulação no Totalizador Geral     </p>    </td>    <td>     <p>            </p>    </td>   </tr><tr><td>     <p>      3.3.     </p>    </td>    <td>     <p>      Cancelamento, acréscimo e desconto no Comprovante    Não-Fiscal     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td>     <p>      3.4.     </p>    </td>    <td>     <p>      Identifica no documento fiscal o consumidor, pelo    CNPJ ou CPF, em campo próprio     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td>     <p>      3.5.     </p>    </td>    <td>     <p>      Autenticação     </p>    </td>    <td>     <p>      Não     </p>    </td>   </tr><tr><td>     <p>      3.6.     </p>    </td>    <td>     <p>      Estorno de meio de pagamento     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td>     <p>      3.7.     </p>    </td>    <td>     <p>      Impressão de cheque     </p>    </td>    <td>     <p>      Não     </p>    </td>   </tr></table>
+| ITEM | CARACTERISTICAS | SITUAÇÃO |
+| --- | --- | --- |
+| 3.1. | Cupom Fiscal para registro de prestação de serviço de transporte de passageiro | Não |
+| 3.2. | Símbolo de acumulação no Totalizador Geral |  |
+| 3.3. | Cancelamento, acréscimo e desconto no Comprovante Não-Fiscal | Sim |
+| 3.4. | Identifica no documento fiscal o consumidor, pelo CNPJ ou CPF, em campo próprio | Sim |
+| 3.5. | Autenticação | Não |
+| 3.6. | Estorno de meio de pagamento | Sim |
+| 3.7. | Impressão de cheque | Não |
 
 3.2. OPERAÇÃO DE CANCELAMENTO, ACRÉSCIMO E DESCONTO:
 
-<table><tr><td colspan="6">     <p>      CANCELAMENTO     </p>    </td>    <td colspan="4">     <p>      ACRÉSCIMO     </p>    </td>    <td colspan="4">     <p>      DESCONTO     </p>    </td>   </tr><tr><td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Cupom Emitido     </p>    </td>    <td colspan="2">     <p>      Cupom em Emissão     </p>    </td>    <td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Subtotal     </p>    </td>    <td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Subtotal     </p>    </td>   </tr><tr><td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>   </tr><tr><td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Não     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Não     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Não     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Não     </p>    </td>   </tr><tr><td colspan="2">     <p>      Observação:     </p>    </td>    <td colspan="12">     <p>      Admite desconto e acréscimo em valor ou em    percentual.     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="6">CANCELAMENTO</td><td colspan="4">ACRÉSCIMO</td><td colspan="4">DESCONTO</td></tr>
+<tr><td colspan="2">Item</td><td colspan="2">Cupom Emitido</td><td colspan="2">Cupom em Emissão</td><td colspan="2">Item</td><td colspan="2">Subtotal</td><td colspan="2">Item</td><td colspan="2">Subtotal</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Não</td><td>Sim</td><td>Não</td><td>Sim</td><td>Não</td><td>Sim</td><td>Não</td></tr>
+<tr><td colspan="2">Observação:</td><td colspan="12">Admite desconto e acréscimo em valor ou em percentual.</td></tr>
+</table>
 
 4\. CARACTERISTICAS DO EQUIPAMENTO CONFERIDAS PELO HARDWARE:
 
-<table><tr><td colspan="5">     <p>      LACRAÇÃO     </p>    </td>   </tr><tr><td>     <p>      Quantidade: 02     </p>    </td>    <td colspan="4">     <p>      Local: um na lateral, utilizando fio que    transpassa orifícios em ambas as extremidades do pino de lacração e um na    parte posterior do equipamento, unindo a base fiscal à carcaça.     </p>    </td>   </tr><tr><td>     <p>      Quantidade: 01     </p>    </td>    <td colspan="4">     <p>      Interno: para lacração do dispositivo do software    básico.     </p>    </td>   </tr><tr><td colspan="5">     <p>      PLAQUETA DE IDENTIFICAÇÃO     </p>    </td>   </tr><tr><td colspan="2">     <p>      Material: Alumínio     </p>    </td>    <td>     <p>      Fixação: Rebitada     </p>    </td>    <td colspan="2">     <p>      Local: Parte lateral direita     </p>    </td>   </tr><tr><td colspan="5">     <p>      MECANISMO IMPRESSOR     </p>    </td>   </tr><tr><td colspan="2">     <p>      Marca: CITIZEN     </p>    </td>    <td>     <p>      Modelo: LT381 ou LT388     </p>    </td>    <td>     <p>      Impressão: térmico     </p>    </td>    <td>     <p>      Colunas: 48     </p>    </td>   </tr><tr><td colspan="5">     <p>      SENSOR DE PAPEL: Ótico     </p>    </td>   </tr><tr><td>     <p>             </p><p></p>         </td>    <td>     <p>             </p><p></p>         </td>    <td>     <p>             </p><p></p>         </td>    <td>     <p>             </p><p></p>         </td>    <td>     <p>             </p><p></p>         </td>   </tr></table>
+<table>
+<tr><td colspan="5">LACRAÇÃO</td></tr>
+<tr><td>Quantidade: 02</td><td colspan="4">Local: um na lateral, utilizando fio que transpassa orifícios em ambas as extremidades do pino de lacração e um na parte posterior do equipamento, unindo a base fiscal à carcaça.</td></tr>
+<tr><td>Quantidade: 01</td><td colspan="4">Interno: para lacração do dispositivo do software básico.</td></tr>
+<tr><td colspan="5">PLAQUETA DE IDENTIFICAÇÃO</td></tr>
+<tr><td colspan="2">Material: Alumínio</td><td>Fixação: Rebitada</td><td colspan="2">Local: Parte lateral direita</td></tr>
+<tr><td colspan="5">MECANISMO IMPRESSOR</td></tr>
+<tr><td colspan="2">Marca: CITIZEN</td><td>Modelo: LT381 ou LT388</td><td>Impressão: térmico</td><td>Colunas: 48</td></tr>
+<tr><td colspan="5">SENSOR DE PAPEL: Ótico</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 4.1. PORTA:
 
-<table><tr><td>     <p>      LOCAL     </p>    </td>    <td>     <p>      IDENTIFICAÇÃO     </p>    </td>    <td>     <p>      TIPO     </p>    </td>    <td>     <p>      FUNÇÃO     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CM1     </p>    </td>    <td>     <p>      3 ilhas para soldagem     </p>    </td>    <td>     <p>      Alimentação da impressora (não utilizado neste    modelo)     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CM2     </p>    </td>    <td>     <p>      Barra de pinos 2X5     </p>    </td>    <td>     <p>      Entrada de fonte de alimentação interna (não    utilizado neste modelo)     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CM3     </p>    </td>    <td>     <p>      Barra de pinos 1X5     </p>    </td>    <td>     <p>      Sensor de “fim de papel” (não utilizado neste    modelo)     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CM4     </p>    </td>    <td>     <p>      Barra de pinos 2X5     </p>    </td>    <td>     <p>      Conexão com a placa de Teclado e LEDs (ZPM025)     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CM5     </p>    </td>    <td>     <p>      Barra de pinos 2X13     </p>    </td>    <td>     <p>      Conexão com a(s) placa(s) de MFD (ZPM036)     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CF1     </p>    </td>    <td>     <p>      Fêmea para barra de pinos 2X17     </p>    </td>    <td>     <p>      Interface com a placa de potência do mecanismo    impressor (ZPM039)     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      J1     </p>    </td>    <td>     <p>      Barra de pinos 2X1     </p>    </td>    <td>     <p>      jumper para “intervenção técnica”     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      J2     </p>    </td>    <td>     <p>      Barra de pinos 2X1     </p>    </td>    <td>     <p>      jumper para corte de alimentação da memória de    trabalho     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CF2     </p>    </td>    <td>     <p>      Power 3 pinos     </p>    </td>    <td>     <p>      Entrada da fonte de alimentação externa: 0V, +24V    e chassis (TERRA)     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CF3     </p>    </td>    <td>     <p>      RJ11     </p>    </td>    <td>     <p>      Interface com a gaveta     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CF4     </p>    </td>    <td>     <p>      9 pinos     </p>    </td>    <td>     <p>      Comunicação serial (RS232) para uso do fisco     </p>    </td>   </tr><tr><td>     <p>      Interna     </p>    </td>    <td>     <p>      CF5     </p>    </td>    <td>     <p>      9 pinos     </p>    </td>    <td>     <p>      Comunicação serial (RS232) com o computador     </p>    </td>   </tr><tr><td>     <p>      Externa     </p>    </td>    <td>     <p>      COM1     </p>    </td>    <td>     <p>      DB9 fêmea     </p>    </td>    <td>     <p>      Porta serial de comunicação com computador     </p>    </td>   </tr><tr><td>     <p>      Externa     </p>    </td>    <td>     <p>      COM2     </p>    </td>    <td>     <p>      DB9 fêmea     </p>    </td>    <td>     <p>      Porta serial de comunicação para uso do fisco     </p>    </td>   </tr><tr><td>     <p>      Externa     </p>    </td>    <td>     <p>      DC IN     </p>    </td>    <td>     <p>      DIN 5 pinos     </p>    </td>    <td>     <p>      Conexão com a fonte de alimentação     </p>    </td>   </tr><tr><td>     <p>      Externa     </p>    </td>    <td>     <p>      DK     </p>    </td>    <td>     <p>      RJ11     </p>    </td>    <td>     <p>      Conexão com a gaveta     </p>    </td>   </tr></table>
+| LOCAL | IDENTIFICAÇÃO | TIPO | FUNÇÃO |
+| --- | --- | --- | --- |
+| Interna | CM1 | 3 ilhas para soldagem | Alimentação da impressora (não utilizado neste modelo) |
+| Interna | CM2 | Barra de pinos 2X5 | Entrada de fonte de alimentação interna (não utilizado neste modelo) |
+| Interna | CM3 | Barra de pinos 1X5 | Sensor de “fim de papel” (não utilizado neste modelo) |
+| Interna | CM4 | Barra de pinos 2X5 | Conexão com a placa de Teclado e LEDs (ZPM025) |
+| Interna | CM5 | Barra de pinos 2X13 | Conexão com a(s) placa(s) de MFD (ZPM036) |
+| Interna | CF1 | Fêmea para barra de pinos 2X17 | Interface com a placa de potência do mecanismo impressor (ZPM039) |
+| Interna | J1 | Barra de pinos 2X1 | jumper para “intervenção técnica” |
+| Interna | J2 | Barra de pinos 2X1 | jumper para corte de alimentação da memória de trabalho |
+| Interna | CF2 | Power 3 pinos | Entrada da fonte de alimentação externa: 0V, +24V e chassis (TERRA) |
+| Interna | CF3 | RJ11 | Interface com a gaveta |
+| Interna | CF4 | 9 pinos | Comunicação serial (RS232) para uso do fisco |
+| Interna | CF5 | 9 pinos | Comunicação serial (RS232) com o computador |
+| Externa | COM1 | DB9 fêmea | Porta serial de comunicação com computador |
+| Externa | COM2 | DB9 fêmea | Porta serial de comunicação para uso do fisco |
+| Externa | DC IN | DIN 5 pinos | Conexão com a fonte de alimentação |
+| Externa | DK | RJ11 | Conexão com a gaveta |
 
 4.2. MEMÓRIA FISCAL:
 
-<table><tr><td>     <p>      TIPO     </p>    </td>    <td>     <p>      IDENTIFICAÇÃO     </p>    </td>    <td>     <p>      CAPACIDADE     </p>    </td>    <td>     <p>      RECEPTÁCULO ADICIONAL     </p>    </td>   </tr><tr><td>     <p>      OTP EPROM     </p>    </td>    <td>     <p>      27C801 ou equivalente     </p>    </td>    <td>     <p>      1 MB     </p>    </td>    <td>     <p>      dois     </p>    </td>   </tr></table>
+| TIPO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL |
+| --- | --- | --- | --- |
+| OTP EPROM | 27C801 ou equivalente | 1 MB | dois |
 
 4.3. MEMÓRIA DE FITA-DETALHE: Com capacidade de 16 ou 64Mb, possui dois receptáculos adicionais para resinar novos recursos de hardware que implementam a Memória de Fita-detalhe.
 

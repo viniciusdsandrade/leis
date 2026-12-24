@@ -21,7 +21,9 @@ O SECRETÁRIO DO PATRIMÔNIO DA UNIÃO, DO MINISTÉRIO DA GESTÃO E DA INOVAÇÃ
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União no Espírito Santo a realizar os procedimentos para a remição de aforamento do domínio direto (17%) do imóvel da União, a seguir discriminado, a fim de consolidar a propriedade do domínio pleno em nome do foreiro regular, nos termos do artigo 16-A da Lei nº 9.636, de 15 de maio de 1998, e nas demais normas aplicáveis.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cartório</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>Vitória</p></td>      <td rowspan="1" colspan="1"><p>Avenida Nossa Senhora da Penha, 2611, Santa Lúcia</p></td>      <td rowspan="1" colspan="1"><p>81.536</p></td>      <td rowspan="1" colspan="1"><p>Registro de Imóveis da 2ª Zona de Vitória</p></td>      <td rowspan="1" colspan="1"><p>Terreno</p></td>      <td rowspan="1" colspan="1"><p>Total: 1.224,17 m²</p><p>Terreno de Marinha: 235,10 m²</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Área |
+| --- | --- | --- | --- | --- | --- | --- |
+| ES | Vitória | Avenida Nossa Senhora da Penha, 2611, Santa Lúcia | 81.536 | Registro de Imóveis da 2ª Zona de Vitória | Terreno | Total: 1.224,17 m²<br>Terreno de Marinha: 235,10 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

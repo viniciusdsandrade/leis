@@ -27,7 +27,11 @@ Considerando o artigo 2º da Lei nº 11.000/2004, que autoriza aos Conselhos de 
 
 **Art. 1º** - Dar publicidade aos valores correspondentes aos custos de serviços e expedição de documentos, entre outros, intrínsecos ao CRF/GO:
 
-<table><tr></tr><tr><td><p>SERVIÇOS E EXPEDIÇÃO DE DOCUMENTOS</p></td><td><p>VALORES EM R$</p></td></tr><tr><td><p>Serviços de Expedição ou Substituição de Carteira ou Cédula</p></td><td><p>87,12</p></td></tr><tr><td><p>Serviços de expedição de Certidão de Anotação de Atividade Profissional Farmacêutica (AAPF)</p></td><td><p>9,17</p></td></tr><tr><td><p>Cópia de processos administrativos acima de 30 (trinta) folhas</p></td><td><p>0,30 - a contar da primeira folha</p></td></tr></table>
+| SERVIÇOS E EXPEDIÇÃO DE DOCUMENTOS | VALORES EM R$ |
+| --- | --- |
+| Serviços de Expedição ou Substituição de Carteira ou Cédula | 87,12 |
+| Serviços de expedição de Certidão de Anotação de Atividade Profissional Farmacêutica (AAPF) | 9,17 |
+| Cópia de processos administrativos acima de 30 (trinta) folhas | 0,30 - a contar da primeira folha |
 
 **Art. 2º** - O pagamento dos valores estabelecidos deverão ser feito no ato do requerimento dos respectivos serviços ou documentos.
 

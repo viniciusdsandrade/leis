@@ -49,4 +49,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>Nº DE LEITOS RECLASSIFICADOS DE TIPO I PARA TIPO II</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>PR</p></td><td><p>410000</p></td><td><p>Cornélio Procópio</p></td><td><p>Centro de Excelência a Atenção Geriátrica e Gerontologia</p></td><td><p>2577380</p></td><td><p>ESTADUAL</p></td><td><p>120.695</p></td><td><p>UTI ADULTO TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>0</p></td><td><p>4</p></td><td><p>4</p></td><td><p>396.792,96</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>120.700</p></td><td><p></p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>6</p></td><td><p>0</p></td><td><p>6</p></td><td><p>838.717,44</p></td></tr><tr><td><p>TOTAL</p></td><td><p>6</p></td><td><p>4</p></td><td><p>10</p></td><td><p>1.235.510,40</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | Nº DE LEITOS RECLASSIFICADOS DE TIPO I PARA TIPO II | TOTAL DE Nº LEITOS | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | 410000 | Cornélio Procópio | Centro de Excelência a Atenção Geriátrica e Gerontologia | 2577380 | ESTADUAL | 120.695 | UTI ADULTO TIPO II | 26.01 - UTI II ADULTO | 0 | 4 | 4 | 396.792,96 |
+|  |  |  |  |  |  | 120.700 |  | 26.01 - UTI II ADULTO | 6 | 0 | 6 | 838.717,44 |
+| TOTAL | 6 | 4 | 10 | 1.235.510,40 |  |  |  |  |  |  |  |  |

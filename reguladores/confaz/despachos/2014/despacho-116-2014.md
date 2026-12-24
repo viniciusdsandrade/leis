@@ -23,6 +23,8 @@ Publica o Credenciamento de Empresa Fabricante - Convertedorade Bobina de Papel 
 
 **Nº 116 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ** ,no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º doRegimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 04/10 , de 11 demarço de 2010, publica o credenciamento das empresas fabricantes -convertedoras a seguir identificadas para fabricação de bobinas depapel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      ENDEREÇO     </p>    </td>    <td>     <p>      CNPJ     </p>     <p>             </p><p></p>         </td>    <td>     <p>      INSCRIÇÃO ESTADUAL     </p>    </td>   </tr><tr><td>     <p>      MASTER COMP INFORMÁTICA LTDA     </p>    </td>    <td>     <p>      RUA PROFESSOR MAX HUMPL, Nº 1515, CEP – 89.065-501  –BLUMENAU/SC     </p>    </td>    <td>     <p>      00.690.431/0001-27     </p>    </td>    <td>     <p>      253.369.312     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| MASTER COMP INFORMÁTICA LTDA | RUA PROFESSOR MAX HUMPL, Nº 1515, CEP – 89.065-501 –BLUMENAU/SC | 00.690.431/0001-27 | 253.369.312 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

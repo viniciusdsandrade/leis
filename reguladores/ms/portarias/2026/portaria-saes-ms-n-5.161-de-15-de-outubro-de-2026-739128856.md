@@ -23,7 +23,9 @@ O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que
 
 **Art. 1º** Fica habilitado, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos em Regime de Hospital Dia, o estabelecimento a seguir descrito.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>SANTO AUGUSTO</p></td>      <td rowspan="1" colspan="1"><p>2261065</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL BOM PASTOR</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>228730</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | Nº LEITOS | PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | SANTO AUGUSTO | 2261065 | HOSPITAL BOM PASTOR | ESTADUAL | 03 | 228730 |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará impacto financeiro ao estado e/ou município, conforme dispõe o art. 7º V, 1, do Anexo 1 do Anexo XXIV, da Portaria de Consolidação nº 2, de 28 de setembro de 2017.
 

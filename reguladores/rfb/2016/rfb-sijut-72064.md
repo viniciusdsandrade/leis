@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72064/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72064/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72064"
-sha256_texto: "3427ed63437fa75428a50e0bbcdb0d3e13849d97bdf79515f1319a6588b67816"
+sha256_texto: "aa080f44ea64f76b4aaea18b45c379c4406d9be93e59735553d10789d0588088"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 28, de 8 de março de 2016
@@ -29,6 +29,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR no uso das atribuiç�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PF&amp;PJ  			SOLUÇÕES TECNOLÓGICAS LTDA - ME</p>  		</td>  		<td>  			<p>16.742.537/0001-67</p>  		</td>  		<td>  			<p>11634.720358/2015-15</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| PF&amp;PJ SOLUÇÕES TECNOLÓGICAS LTDA - ME | 16.742.537/0001-67 | 11634.720358/2015-15 |
 
 ARTHUR CEZAR ROCHA CAZELLA

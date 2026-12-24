@@ -31,7 +31,54 @@ JEFFERSON CORITEAC
 
 ## ANEXO
 
-<table><tr><td><p>Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)</p></td></tr><tr><td><p>Programa de Garantia de Preços para Agricultura Familiar (PGPAF)</p></td></tr><tr><td><p>Bônus de OUTUBRO de 2018</p></td></tr><tr><td><p>Com base nos preços de SETEMBRO de 2018</p></td></tr><tr><td><p>Produto</p></td><td><p>UF</p></td><td><p>Unidade</p></td><td><p>Preço de Garantia (R$/unid)</p></td><td><p>Preço Médio de Mercado (R$/unid)</p></td><td><p>Bônus de Garantia de Preço (%)</p></td></tr><tr><td><p>AÇAÍ (FRUTO)</p></td><td><p>AC</p></td><td><p>kg</p></td><td><p>1,60</p></td><td><p>1,25</p></td><td><p>21,88</p></td></tr><tr><td><p>AÇAÍ (FRUTO)</p></td><td><p>AP</p></td><td><p>kg</p></td><td><p>1,60</p></td><td><p>1,18</p></td><td><p>26,25</p></td></tr><tr><td><p>AÇAÍ (FRUTO)</p></td><td><p>PA</p></td><td><p>kg</p></td><td><p>1,60</p></td><td><p>1,37</p></td><td><p>14,37</p></td></tr><tr><td><p>BABAÇU (AMÊNDOA)</p></td><td><p>TO</p></td><td><p>kg</p></td><td><p>3,04</p></td><td><p>1,50</p></td><td><p>50,66</p></td></tr><tr><td><p>BABAÇU (AMÊNDOA)</p></td><td><p>CE</p></td><td><p>kg</p></td><td><p>3,04</p></td><td><p>3,00</p></td><td><p>1,32</p></td></tr><tr><td><p>BABAÇU (AMÊNDOA)</p></td><td><p>MA</p></td><td><p>kg</p></td><td><p>3,04</p></td><td><p>1,79</p></td><td><p>41,12</p></td></tr><tr><td><p>BABAÇU (AMÊNDOA)</p></td><td><p>PI</p></td><td><p>kg</p></td><td><p>3,04</p></td><td><p>2,48</p></td><td><p>18,42</p></td></tr><tr><td><p>BANANA</p></td><td><p>ES</p></td><td><p>20 kg</p></td><td><p>11,83</p></td><td><p>8,20</p></td><td><p>30,68</p></td></tr><tr><td><p>BATATA</p></td><td><p>ES</p></td><td><p>50 kg</p></td><td><p>39,62</p></td><td><p>37,50</p></td><td><p>5,35</p></td></tr><tr><td><p>BATATA</p></td><td><p>MG</p></td><td><p>50 kg</p></td><td><p>39,62</p></td><td><p>29,17</p></td><td><p>26,38</p></td></tr><tr><td><p>BATATA</p></td><td><p>PR</p></td><td><p>50 kg</p></td><td><p>39,62</p></td><td><p>29,50</p></td><td><p>25,54</p></td></tr><tr><td><p>BATATA</p></td><td><p>RS</p></td><td><p>50 kg</p></td><td><p>39,62</p></td><td><p>30,00</p></td><td><p>24,28</p></td></tr><tr><td><p>BATATA</p></td><td><p>GO</p></td><td><p>50 kg</p></td><td><p>39,62</p></td><td><p>30,00</p></td><td><p>24,28</p></td></tr><tr><td><p>BORRACHA NATURAL CULTIVADA</p></td><td><p>MA</p></td><td><p>kg</p></td><td><p>2,16</p></td><td><p>2,00</p></td><td><p>7,41</p></td></tr><tr><td><p>BORRACHA NATURAL CULTIVADA</p></td><td><p>MT</p></td><td><p>kg</p></td><td><p>2,16</p></td><td><p>2,14</p></td><td><p>0,93</p></td></tr><tr><td><p>CACAU (AMÊNDOA)</p></td><td><p>AM</p></td><td><p>kg</p></td><td><p>5,94</p></td><td><p>4,38</p></td><td><p>26,26</p></td></tr><tr><td><p>CANA-DE-AÇÚCAR</p></td><td><p>BA</p></td><td><p>t</p></td><td><p>70,81</p></td><td><p>70,77</p></td><td><p>0,06</p></td></tr><tr><td><p>CANA-DE-AÇÚCAR</p></td><td><p>ES</p></td><td><p>t</p></td><td><p>70,81</p></td><td><p>70,55</p></td><td><p>0,37</p></td></tr><tr><td><p>CANA-DE-AÇÚCAR</p></td><td><p>RJ</p></td><td><p>t</p></td><td><p>70,81</p></td><td><p>53,80</p></td><td><p>24,02</p></td></tr><tr><td><p>CANA-DE-AÇÚCAR</p></td><td><p>SP</p></td><td><p>t</p></td><td><p>70,81</p></td><td><p>68,65</p></td><td><p>3,05</p></td></tr><tr><td><p>CARÁ/INHAME</p></td><td><p>AM</p></td><td><p>kg</p></td><td><p>1,17</p></td><td><p>0,86</p></td><td><p>26,5</p></td></tr><tr><td><p>CARÁ/INHAME</p></td><td><p>ES</p></td><td><p>kg</p></td><td><p>1,17</p></td><td><p>0,94</p></td><td><p>19,66</p></td></tr><tr><td><p>CEBOLA</p></td><td><p>BA</p></td><td><p>kg</p></td><td><p>0,72</p></td><td><p>0,48</p></td><td><p>34,72</p></td></tr><tr><td><p>CEBOLA</p></td><td><p>GO</p></td><td><p>kg</p></td><td><p>0,72</p></td><td><p>0,53</p></td><td><p>26,39</p></td></tr><tr><td><p>FEIJÃO CAUPI</p></td><td><p>PA</p></td><td><p>60 kg</p></td><td><p>135,85</p></td><td><p>90,85</p></td><td><p>33,12</p></td></tr><tr><td><p>FEIJÃO CAUPI</p></td><td><p>TO</p></td><td><p>60 kg</p></td><td><p>135,85</p></td><td><p>45,00</p></td><td><p>66,88</p></td></tr><tr><td><p>FEIJÃO CAUPI</p></td><td><p>CE</p></td><td><p>60 kg</p></td><td><p>135,85</p></td><td><p>108,14</p></td><td><p>20,4</p></td></tr><tr><td><p>FEIJÃO CAUPI</p></td><td><p>MA</p></td><td><p>60 kg</p></td><td><p>135,85</p></td><td><p>60,00</p></td><td><p>55,83</p></td></tr><tr><td><p>FEIJÃO CAUPI</p></td><td><p>PI</p></td><td><p>60 kg</p></td><td><p>135,85</p></td><td><p>100,09</p></td><td><p>26,32</p></td></tr><tr><td><p>FEIJÃO CAUPI</p></td><td><p>RN</p></td><td><p>60 kg</p></td><td><p>135,85</p></td><td><p>101,32</p></td><td><p>25,42</p></td></tr><tr><td><p>FEIJÃO CAUPI</p></td><td><p>MT</p></td><td><p>60 kg</p></td><td><p>135,85</p></td><td><p>40,77</p></td><td><p>69,99</p></td></tr><tr><td><p>MAMONA EM BAGA</p></td><td><p>CE</p></td><td><p>60 kg</p></td><td><p>101,11</p></td><td><p>72,50</p></td><td><p>28,3</p></td></tr><tr><td><p>MANGA</p></td><td><p>BA</p></td><td><p>kg</p></td><td><p>1,11</p></td><td><p>0,83</p></td><td><p>25,23</p></td></tr><tr><td><p>MARACUJÁ</p></td><td><p>ES</p></td><td><p>kg</p></td><td><p>1,28</p></td><td><p>1,23</p></td><td><p>3,91</p></td></tr><tr><td><p>MEL</p></td><td><p>BA</p></td><td><p>kg</p></td><td><p>8,00</p></td><td><p>7,25</p></td><td><p>9,38</p></td></tr><tr><td><p>MEL</p></td><td><p>PI</p></td><td><p>kg</p></td><td><p>8,00</p></td><td><p>6,95</p></td><td><p>13,12</p></td></tr><tr><td><p>MEL</p></td><td><p>RN</p></td><td><p>kg</p></td><td><p>8,00</p></td><td><p>7,07</p></td><td><p>11,62</p></td></tr><tr><td><p>MEL</p></td><td><p>MG</p></td><td><p>kg</p></td><td><p>8,00</p></td><td><p>6,98</p></td><td><p>12,75</p></td></tr><tr><td><p>MEL</p></td><td><p>PR</p></td><td><p>kg</p></td><td><p>8,00</p></td><td><p>7,25</p></td><td><p>9,38</p></td></tr><tr><td><p>MEL</p></td><td><p>RS</p></td><td><p>kg</p></td><td><p>8,00</p></td><td><p>7,21</p></td><td><p>9,88</p></td></tr><tr><td><p>RAIZ DE MANDIOCA</p></td><td><p>CE</p></td><td><p>t</p></td><td><p>245,22</p></td><td><p>204,33</p></td><td><p>16,67</p></td></tr><tr><td><p>CESTA DE PRODUTOS*</p></td><td><p>CE</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>NSA</p></td><td><p>4,17</p></td></tr></table>
+| Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Programa de Garantia de Preços para Agricultura Familiar (PGPAF) |  |  |  |  |  |
+| Bônus de OUTUBRO de 2018 |  |  |  |  |  |
+| Com base nos preços de SETEMBRO de 2018 |  |  |  |  |  |
+| Produto | UF | Unidade | Preço de Garantia (R$/unid) | Preço Médio de Mercado (R$/unid) | Bônus de Garantia de Preço (%) |
+| AÇAÍ (FRUTO) | AC | kg | 1,60 | 1,25 | 21,88 |
+| AÇAÍ (FRUTO) | AP | kg | 1,60 | 1,18 | 26,25 |
+| AÇAÍ (FRUTO) | PA | kg | 1,60 | 1,37 | 14,37 |
+| BABAÇU (AMÊNDOA) | TO | kg | 3,04 | 1,50 | 50,66 |
+| BABAÇU (AMÊNDOA) | CE | kg | 3,04 | 3,00 | 1,32 |
+| BABAÇU (AMÊNDOA) | MA | kg | 3,04 | 1,79 | 41,12 |
+| BABAÇU (AMÊNDOA) | PI | kg | 3,04 | 2,48 | 18,42 |
+| BANANA | ES | 20 kg | 11,83 | 8,20 | 30,68 |
+| BATATA | ES | 50 kg | 39,62 | 37,50 | 5,35 |
+| BATATA | MG | 50 kg | 39,62 | 29,17 | 26,38 |
+| BATATA | PR | 50 kg | 39,62 | 29,50 | 25,54 |
+| BATATA | RS | 50 kg | 39,62 | 30,00 | 24,28 |
+| BATATA | GO | 50 kg | 39,62 | 30,00 | 24,28 |
+| BORRACHA NATURAL CULTIVADA | MA | kg | 2,16 | 2,00 | 7,41 |
+| BORRACHA NATURAL CULTIVADA | MT | kg | 2,16 | 2,14 | 0,93 |
+| CACAU (AMÊNDOA) | AM | kg | 5,94 | 4,38 | 26,26 |
+| CANA-DE-AÇÚCAR | BA | t | 70,81 | 70,77 | 0,06 |
+| CANA-DE-AÇÚCAR | ES | t | 70,81 | 70,55 | 0,37 |
+| CANA-DE-AÇÚCAR | RJ | t | 70,81 | 53,80 | 24,02 |
+| CANA-DE-AÇÚCAR | SP | t | 70,81 | 68,65 | 3,05 |
+| CARÁ/INHAME | AM | kg | 1,17 | 0,86 | 26,5 |
+| CARÁ/INHAME | ES | kg | 1,17 | 0,94 | 19,66 |
+| CEBOLA | BA | kg | 0,72 | 0,48 | 34,72 |
+| CEBOLA | GO | kg | 0,72 | 0,53 | 26,39 |
+| FEIJÃO CAUPI | PA | 60 kg | 135,85 | 90,85 | 33,12 |
+| FEIJÃO CAUPI | TO | 60 kg | 135,85 | 45,00 | 66,88 |
+| FEIJÃO CAUPI | CE | 60 kg | 135,85 | 108,14 | 20,4 |
+| FEIJÃO CAUPI | MA | 60 kg | 135,85 | 60,00 | 55,83 |
+| FEIJÃO CAUPI | PI | 60 kg | 135,85 | 100,09 | 26,32 |
+| FEIJÃO CAUPI | RN | 60 kg | 135,85 | 101,32 | 25,42 |
+| FEIJÃO CAUPI | MT | 60 kg | 135,85 | 40,77 | 69,99 |
+| MAMONA EM BAGA | CE | 60 kg | 101,11 | 72,50 | 28,3 |
+| MANGA | BA | kg | 1,11 | 0,83 | 25,23 |
+| MARACUJÁ | ES | kg | 1,28 | 1,23 | 3,91 |
+| MEL | BA | kg | 8,00 | 7,25 | 9,38 |
+| MEL | PI | kg | 8,00 | 6,95 | 13,12 |
+| MEL | RN | kg | 8,00 | 7,07 | 11,62 |
+| MEL | MG | kg | 8,00 | 6,98 | 12,75 |
+| MEL | PR | kg | 8,00 | 7,25 | 9,38 |
+| MEL | RS | kg | 8,00 | 7,21 | 9,88 |
+| RAIZ DE MANDIOCA | CE | t | 245,22 | 204,33 | 16,67 |
+| CESTA DE PRODUTOS\* | CE | NSA | NSA | NSA | 4,17 |
 
 Fonte: Companhia Nacional de Abastecimento - CONAB
 
@@ -41,4 +88,3 @@ NSA - Não se aplica.
 
 \* Média ponderada dos bônus dos produtos feijão, leite, mandioca e milho.
 
-<table><tr></tr></table>

@@ -43,7 +43,11 @@ I - DIÁRIA: é a indenização para cobertura de despesas com pernoite, locomo�
 
 II - JETON: é o valor pago pelo comparecimento dos conselheiros em sessões plenárias, reuniões de diretoria e atividades judicantes, limitado a um jeton por período (matutino, vespertino ou noturno) e nas quantidades abaixo, não podendo ultrapassar o total de 10 (dez) jetons/mês:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Itens</p></td>      <td rowspan="1" colspan="1"><p>MOTIVAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE/DIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Sessão Plenária</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Reunião de Diretoria</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Atividade Judicante</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Itens | MOTIVAÇÃO | QUANTIDADE/DIA |
+| --- | --- | --- |
+| I | Sessão Plenária | 2 |
+| II | Reunião de Diretoria | 1 |
+| III | Atividade Judicante | 1 |
 
 **§ 1º** É condição para o pagamento de jetons a apresentação de lista de presença.
 

@@ -43,7 +43,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT: 3 51 06 CE 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Denominação: Hospital Geral de Fortaleza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 07.954.571/0014-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 2497654</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Rua Avila Goulart, n° 900, Bairro: Papicu, Fortaleza/CE, CEP: 60.150-160.</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT: 3 51 06 CE 02
+
+II - Denominação: Hospital Geral de Fortaleza
+
+III - CNPJ: 07.954.571/0014-29
+
+IV - CNES: 2497654
+
+V - Endereço: Rua Avila Goulart, n° 900, Bairro: Papicu, Fortaleza/CE, CEP: 60.150-160.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos.
 

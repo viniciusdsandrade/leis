@@ -41,4 +41,7 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão social</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>VIACAO GOIANIA LTDA. EM RECUPERACAO JUDICIAL</p></td><td><p>01.564.418/0001-94</p></td><td><p>272</p></td></tr><tr><td><p>TRANSBRASILIANA TRANSPORTES E TURISMO LTDA</p></td><td><p>01.016.989/0001-94</p></td><td><p>273</p></td></tr></table>
+| Razão social | CNPJ | TAR |
+| --- | --- | --- |
+| VIACAO GOIANIA LTDA. EM RECUPERACAO JUDICIAL | 01.564.418/0001-94 | 272 |
+| TRANSBRASILIANA TRANSPORTES E TURISMO LTDA | 01.016.989/0001-94 | 273 |

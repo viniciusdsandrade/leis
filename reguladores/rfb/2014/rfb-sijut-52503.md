@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52503/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52503/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52503"
-sha256_texto: "381e1af49ee80db0421f8ea9f3607756ec8803502f09367cedc3d6a2c38890e5"
+sha256_texto: "e21b9edf6332cc77e6d98f849cb1370e1f6d5a4ac19688be8d806f9616a4fe5b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 10, de 12 de maio de 2014
@@ -25,11 +25,15 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º.** INCLUIR no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11075.720599/2014-58</p>    </td>    <td>    <p>CARLOS HERMETO SILVA TAJES</p>    </td>    <td>    <p>006.167.440-05</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.720599/2014-58 | CARLOS HERMETO SILVA TAJES | 006.167.440-05 |
 
 **Art.2.** CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, a seguinte pessoa.
 
-<table>   <tr>    <td>    <p>Nº PROCESSO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>11075.001946/2005-59</p>    </td>    <td>    <p>CARLOS HERMETO SILVA TAJES</p>    </td>    <td>    <p>006.167.440-05</p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.001946/2005-59 | CARLOS HERMETO SILVA TAJES | 006.167.440-05 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

@@ -25,7 +25,9 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 177ª Reunião Ord
 
 "
 
-<table><tr></tr><tr><td><p>Item</p></td><td></td><td><p>Razão Social</p></td><td><p>CNPJ - Matriz</p></td><td><p>Sede</p></td><td><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td></tr><tr><td><p>90</p></td><td></td><td><p>TELEXPERTS TELECOMUNICAÇÕES LTDA</p></td><td><p>07.625.852/0001-13</p></td><td><p>Rio de Janeiro - RJ</p></td><td><p>AL, AM, AP, BA, DF, MG, MS, MT, PB, RJ, RO, RR, SC</p><p></p><p></p></td></tr></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 90 | TELEXPERTS TELECOMUNICAÇÕES LTDA | 07.625.852/0001-13 | Rio de Janeiro - RJ | AL, AM, AP, BA, DF, MG, MS, MT, PB, RJ, RO, RR, SC |
 
 ".
 

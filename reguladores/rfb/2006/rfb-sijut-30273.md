@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30273/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30273/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30273"
-sha256_texto: "56ee8974afe17f1370b09a58e36f87e1283570aabd489e12b013513068673091"
+sha256_texto: "bc6de6218d4c0edea6a3b2841a8a934b079181079259c25208e44980ad928ed0"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRF nº 1273, de 27 de dezembro de 2006
@@ -27,6 +27,15 @@ Artigo único. Divulgar o resultado do desempenho da arrecadação referente às
 
 ARRECADAÇÃO L
 
-<table>   <tbody><tr>     <td colspan="3">    <p>ARRECADAÇÃO    LÍQUIDA DE RESTITUIÇÕES</p>    </td>    </tr>   <tr>    <td colspan="3">    <p>Unidade:    R$ milhões</p>    </td>     </tr>   <tr>    <td>    <p>MÊS</p>    </td>    <td>    <p>MENSAL</p>    </td>     <td>    <p>ACUMULADA</p>    </td>    </tr>   <tr>    <td>    <p>Julho</p>    </td>     <td>    <p>29.056</p>    </td>    <td>    <p>29.056</p>    </td>    </tr>   <tr>     <td>    <p>Agosto</p>    </td>    <td>    <p>28.751</p>    </td>    <td>    <p>57.807</p>     </td>    </tr>   <tr>    <td>    <p>Setembro</p>    </td>    <td>    <p>30.315</p>     </td>    <td>    <p>88.121</p>    </td>    </tr>   <tr>    <td>    <p>Outubro</p>     </td>    <td>    <p>30.946</p>    </td>    <td>    <p>119.067</p>    </td>    </tr>    <tr>    <td>    <p>Novembro</p>    </td>    <td>    <p>28.609</p>    </td>    <td>     <p>147.676</p>    </td>    </tr>  </tbody></table>
+<table>
+<tr><td colspan="3">ARRECADAÇÃO LÍQUIDA DE RESTITUIÇÕES</td></tr>
+<tr><td colspan="3">Unidade: R$ milhões</td></tr>
+<tr><td>MÊS</td><td>MENSAL</td><td>ACUMULADA</td></tr>
+<tr><td>Julho</td><td>29.056</td><td>29.056</td></tr>
+<tr><td>Agosto</td><td>28.751</td><td>57.807</td></tr>
+<tr><td>Setembro</td><td>30.315</td><td>88.121</td></tr>
+<tr><td>Outubro</td><td>30.946</td><td>119.067</td></tr>
+<tr><td>Novembro</td><td>28.609</td><td>147.676</td></tr>
+</table>
 
 RICARDO JOSÉ DE SOUZA PINHEIRO

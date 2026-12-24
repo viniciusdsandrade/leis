@@ -33,4 +33,58 @@ BRUNO CÉSAR GROSSI DE SOUZA
 
 ## ANEXOS
 
-<table><tr><td><p></p></td><td></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 36000 - Ministério da Saúde</p></td></tr><tr><td><p>UNIDADE: 36901 - Fundo Nacional de Saúde</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2015</p></td><td><p>Fortalecimento do Sistema Único de Saúde (SUS)</p></td><td><p>315.500.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>10 301</p></td><td><p>2015 2E89</p></td><td><p>Incremento Temporário ao Custeio dos Serviços de Atenção Básica em Saúde para Cumprimento de Metas</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>315.500.000</p></td></tr><tr><td><p>10 301</p></td><td><p>2015 2E89 0001</p></td><td><p>Incremento Temporário ao Custeio dos Serviços de Atenção Básica em Saúde para Cumprimento de Metas - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>315.500.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>2</p></td><td><p>41</p></td><td><p>6</p></td><td><p>300</p></td><td><p>315.500.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>315.500.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>315.500.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 55000 - Ministério da Cidadania</p></td></tr><tr><td><p>UNIDADE: 55101 - Ministério da Cidadania - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2027</p></td><td><p>Cultura: dimensão essencial do Desenvolvimento</p></td><td><p>3.100.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>13 392</p></td><td><p>2027 20ZF</p></td><td><p>Promoção e Fomento à Cultura Brasileira</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.100.000</p></td></tr><tr><td><p>13 392</p></td><td><p>2027 20ZF 0001</p></td><td><p>Promoção e Fomento à Cultura Brasileira - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.100.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>1.800.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>1.300.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>3.100.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>3.100.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 36000 - Ministério da Saúde</p></td></tr><tr><td><p>UNIDADE: 36901 - Fundo Nacional de Saúde</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2015</p></td><td><p>Fortalecimento do Sistema Único de Saúde (SUS)</p></td><td><p>315.500.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>10 302</p></td><td><p>2015 2E89</p></td><td><p>Incremento Temporário ao Custeio dos Serviços de Atenção Básica em Saúde para Cumprimento de Metas</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>315.500.000</p></td></tr><tr><td><p>10 302</p></td><td><p>2015 2E89 0001</p></td><td><p>Incremento Temporário ao Custeio dos Serviços de Atenção Básica em Saúde para Cumprimento de Metas - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>315.500.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>2</p></td><td><p>41</p></td><td><p>6</p></td><td><p>300</p></td><td><p>315.500.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>315.500.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>315.500.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 55000 - Ministério da Cidadania</p></td></tr><tr><td><p>UNIDADE: 55101 - Ministério da Cidadania - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2027</p></td><td><p>Cultura: dimensão essencial do Desenvolvimento</p></td><td><p>3.100.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>13 391</p></td><td><p>2027 20ZF</p></td><td><p>Promoção e Fomento à Cultura Brasileira</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.100.000</p></td></tr><tr><td><p>13 391</p></td><td><p>2027 20ZF 0001</p></td><td><p>Promoção e Fomento à Cultura Brasileira - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>3.100.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>1.800.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>1.300.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>3.100.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>3.100.000</p></td></tr></table>
+| ÓRGÃO: 36000 - Ministério da Saúde |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 36901 - Fundo Nacional de Saúde |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2015 | Fortalecimento do Sistema Único de Saúde (SUS) | 315.500.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 10 301 | 2015 2E89 | Incremento Temporário ao Custeio dos Serviços de Atenção Básica em Saúde para Cumprimento de Metas |  |  |  |  |  |  | 315.500.000 |
+| 10 301 | 2015 2E89 0001 | Incremento Temporário ao Custeio dos Serviços de Atenção Básica em Saúde para Cumprimento de Metas - Nacional |  |  |  |  |  |  | 315.500.000 |
+|  |  |  | S | 3 | 2 | 41 | 6 | 300 | 315.500.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 315.500.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 315.500.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 55000 - Ministério da Cidadania |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 55101 - Ministério da Cidadania - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2027 | Cultura: dimensão essencial do Desenvolvimento | 3.100.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 13 392 | 2027 20ZF | Promoção e Fomento à Cultura Brasileira |  |  |  |  |  |  | 3.100.000 |
+| 13 392 | 2027 20ZF 0001 | Promoção e Fomento à Cultura Brasileira - Nacional |  |  |  |  |  |  | 3.100.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 300 | 1.800.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 300 | 1.300.000 |
+| TOTAL - FISCAL | 3.100.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 3.100.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 36000 - Ministério da Saúde |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 36901 - Fundo Nacional de Saúde |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2015 | Fortalecimento do Sistema Único de Saúde (SUS) | 315.500.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 10 302 | 2015 2E89 | Incremento Temporário ao Custeio dos Serviços de Atenção Básica em Saúde para Cumprimento de Metas |  |  |  |  |  |  | 315.500.000 |
+| 10 302 | 2015 2E89 0001 | Incremento Temporário ao Custeio dos Serviços de Atenção Básica em Saúde para Cumprimento de Metas - Nacional |  |  |  |  |  |  | 315.500.000 |
+|  |  |  | S | 3 | 2 | 41 | 6 | 300 | 315.500.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 315.500.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 315.500.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 55000 - Ministério da Cidadania |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 55101 - Ministério da Cidadania - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2027 | Cultura: dimensão essencial do Desenvolvimento | 3.100.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 13 391 | 2027 20ZF | Promoção e Fomento à Cultura Brasileira |  |  |  |  |  |  | 3.100.000 |
+| 13 391 | 2027 20ZF 0001 | Promoção e Fomento à Cultura Brasileira - Nacional |  |  |  |  |  |  | 3.100.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 300 | 1.800.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 300 | 1.300.000 |
+| TOTAL - FISCAL | 3.100.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 3.100.000 |  |  |  |  |  |  |  |  |

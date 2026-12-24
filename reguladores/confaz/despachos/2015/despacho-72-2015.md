@@ -54,7 +54,8 @@ II – 71,78% (setenta e um inteiros e setenta e oito centésimos por cento) nos
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>33.</p> </td> <td> <p>68.09</p> </td> <td> <p>Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00</p> </td> <td> <p>30</p> </td> </tr></tbody></table>
+| 33. | 68.09 | Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00 | 30 |
+| --- | --- | --- | --- |
 
 ”.
 
@@ -72,7 +73,8 @@ II – 71,78% (setenta e um inteiros e setenta e oito centésimos por cento) nos
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>33.</p> </td> <td> <p>68.09</p> </td> <td> <p>Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00</p> </td> </tr></tbody></table>
+| 33. | 68.09 | Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00 |
+| --- | --- | --- |
 
 ”.
 
@@ -90,7 +92,8 @@ II – 71,78% (setenta e um inteiros e setenta e oito centésimos por cento) nos
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>35</p> </td> <td> <p>Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00</p> </td> <td> <p>68.09</p> </td> <td> <p>34</p> </td> </tr></tbody></table>
+| 35 | Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00 | 68.09 | 34 |
+| --- | --- | --- | --- |
 
 ”.
 
@@ -108,7 +111,8 @@ II – 71,78% (setenta e um inteiros e setenta e oito centésimos por cento) nos
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>25</p> </td> <td> <p>68.09</p> </td> <td> <p>Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00</p> </td> </tr></tbody></table>
+| 25 | 68.09 | Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00 |
+| --- | --- | --- |
 
 ”.
 
@@ -126,7 +130,8 @@ II – 71,78% (setenta e um inteiros e setenta e oito centésimos por cento) nos
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>30</p> </td> <td> <p>68.09</p> </td> <td> <p>Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00</p> </td> <td> <p>30</p> </td> </tr></tbody></table>
+| 30 | 68.09 | Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00 | 30 |
+| --- | --- | --- | --- |
 
 ”.
 
@@ -144,7 +149,8 @@ II – 71,78% (setenta e um inteiros e setenta e oito centésimos por cento) nos
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>36</p> </td> <td> <p>Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00</p> </td> <td> <p>68.09</p> </td> </tr></tbody></table>
+| 36 | Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00 | 68.09 |
+| --- | --- | --- |
 
 ”.
 
@@ -162,7 +168,8 @@ II – 71,78% (setenta e um inteiros e setenta e oito centésimos por cento) nos
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>33.</p> </td> <td> <p>Obras de gesso ou de composições à base de gesso, exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00</p> </td> <td> <p>68.09</p> </td> <td> <p>34</p> </td> </tr></tbody></table>
+| 33. | Obras de gesso ou de composições à base de gesso, exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00 | 68.09 | 34 |
+| --- | --- | --- | --- |
 
 ”.
 
@@ -180,7 +187,8 @@ II – 71,78% (setenta e um inteiros e setenta e oito centésimos por cento) nos
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>36</p> </td> <td> <p>Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00</p> </td> <td> <p>68.09</p> </td> </tr></tbody></table>
+| 36 | Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00 | 68.09 |
+| --- | --- | --- |
 
 ”.
 
@@ -198,7 +206,8 @@ II – 71,78% (setenta e um inteiros e setenta e oito centésimos por cento) nos
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>36</p> </td> <td> <p>Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00</p> </td> <td> <p>68.09</p> </td> </tr></tbody></table>
+| 36 | Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00 | 68.09 |
+| --- | --- | --- |
 
 ”.
 
@@ -216,7 +225,8 @@ II – 71,78% (setenta e um inteiros e setenta e oito centésimos por cento) nos
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>36</p> </td> <td> <p>68.09</p> </td> <td> <p>Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00</p> </td> <td> <p>34</p> </td> </tr></tbody></table>
+| 36 | 68.09 | Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00 | 34 |
+| --- | --- | --- | --- |
 
 ”.
 
@@ -318,13 +328,35 @@ II – 71,78% (setenta e um inteiros e setenta e oito centésimos por cento) nos
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>2828.90.11 </p> <p>2828.90.19 </p> <p>3206.41.00 </p> <p>3808.94.19</p> </td> <td> <p>Água sanitária, branqueador ou alvejante</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>3505.10.00 </p> <p>3506.91.20 </p> <p>3905.12.00 </p> <p>3809.91.90</p> </td> <td> <p>Facilitadores e goma para passar roupa</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>22.07</p> </td> <td> <p>Álcool etílico para limpeza</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>2710.12.90</p> </td> <td> <p>Óleo para conservação e limpeza de móveis e outros artigos de madeira</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>2801.10.00 </p> <p>2828.10.00 </p> <p>2933.69.11 </p> <p>2933.69.19 </p> <p>3808.94 </p> <p>28.28</p> </td> <td> <p>Dicloro estabilizado, ácido tricloro isocianúrico, hipocloritos, hipoclorito de cálcio comercial, cloritos, hipobromitos, nas formas líquida, sólida, gasosa, em pó, granulado, pastilhas ou em tabletes e demais desinfetantes para uso em piscinas; cloradores flutuantes de qualquer tipo, tamanho ou composição</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>28.15</p> </td> <td> <p>Limpador abrasivo ou soda cáustica em forma ou embalagem para uso direto de conteúdo igual ou inferior a 25 litros ou 25 kg</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>2827.32.00</p> <p>2827.49.21</p> <p>2833.22.00</p> <p>2924.1</p> </td> <td> <p>Floculantes clarificantes, decantadores à base de cloretos, oxicloretos, hidrocloretos; sulfatos de alumínio e outros sais de alumínio - todos na forma líquida, granulada, em pó, pastilhas, tabletes, todos utilizados em piscinas e em embalagem de conteúdo igual ou inferior a 25 litros ou 25 kg</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>2836.20.10 </p> <p>2836.30.00 </p> <p>2836.50.00</p> </td> <td> <p>Barrilha leve, carbonatos de sódio, carbonato de cálcio; hidrogeno carbonato de sódio ou bicarbonato de sódio - todos utilizados em piscinas e em embalagem de conteúdo igual ou inferior a 25 kg</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>2923.90.90</p> </td> <td> <p>Clarificante em embalagem de conteúdo igual ou inferior a 25 litros</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>2931.00.79</p> <p>2931.90.79</p> </td> <td> <p>Controlador de metais em embalagem de conteúdo igual ou inferior a 25 litros</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>3402.90.39</p> </td> <td> <p>Limpa-bordas em embalagem de conteúdo igual ou inferior a 25 litros</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>34.03</p> </td> <td> <p>Preparações dos tipos utilizados para lubrificar e amaciar matérias têxteis, para untar couros, peleteria e outras matérias</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>2815.30.00</p> <p>2842.10.90</p> <p>2922.13</p> <p>2923.90.90</p> <p>3808.92</p> <p>3808.93</p> <p>3808.94</p> <p>3808.99</p> </td> <td> <p>Algicidas, removedores de gorduras e oleosidade, à base de sais, peróxido-sulfato de sódio ou potássio - todos utilizados em piscinas e em embalagem de conteúdo igual ou inferior a 25 litros</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>3824.90.49</p> </td> <td> <p>Produtos para limpeza pesada em embalagem de conteúdo igual ou inferior a 25 litros ou 25 kg</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>2806.10.20</p> <p>2807.00.10</p> <p>2809.20.1</p> <p>3824.90.79</p> </td> <td> <p>Redutor de pH: produtos em solução aquosa ou não, de ácidos clorídricos, sulfúrico, fosfórico, e outros redutores de pH do código 3824.90.79 - todos utilizados em piscinas e em embalagem de conteúdo igual ou inferior a 5 litros</p> </td> </tr></tbody></table>
+| **ITEM** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| 1 | 2828.90.11<br>2828.90.19<br>3206.41.00<br>3808.94.19 | Água sanitária, branqueador ou alvejante |
+| 5 | 3505.10.00<br>3506.91.20<br>3905.12.00<br>3809.91.90 | Facilitadores e goma para passar roupa |
+| 10 | 22.07 | Álcool etílico para limpeza |
+| 11 | 2710.12.90 | Óleo para conservação e limpeza de móveis e outros artigos de madeira |
+| 12 | 2801.10.00<br>2828.10.00<br>2933.69.11<br>2933.69.19<br>3808.94<br>28.28 | Dicloro estabilizado, ácido tricloro isocianúrico, hipocloritos, hipoclorito de cálcio comercial, cloritos, hipobromitos, nas formas líquida, sólida, gasosa, em pó, granulado, pastilhas ou em tabletes e demais desinfetantes para uso em piscinas; cloradores flutuantes de qualquer tipo, tamanho ou composição |
+| 15 | 28.15 | Limpador abrasivo ou soda cáustica em forma ou embalagem para uso direto de conteúdo igual ou inferior a 25 litros ou 25 kg |
+| 17 | 2827.32.00<br>2827.49.21<br>2833.22.00<br>2924.1 | Floculantes clarificantes, decantadores à base de cloretos, oxicloretos, hidrocloretos; sulfatos de alumínio e outros sais de alumínio - todos na forma líquida, granulada, em pó, pastilhas, tabletes, todos utilizados em piscinas e em embalagem de conteúdo igual ou inferior a 25 litros ou 25 kg |
+| 19 | 2836.20.10<br>2836.30.00<br>2836.50.00 | Barrilha leve, carbonatos de sódio, carbonato de cálcio; hidrogeno carbonato de sódio ou bicarbonato de sódio - todos utilizados em piscinas e em embalagem de conteúdo igual ou inferior a 25 kg |
+| 22 | 2923.90.90 | Clarificante em embalagem de conteúdo igual ou inferior a 25 litros |
+| 23 | 2931.00.79<br>2931.90.79 | Controlador de metais em embalagem de conteúdo igual ou inferior a 25 litros |
+| 25 | 3402.90.39 | Limpa-bordas em embalagem de conteúdo igual ou inferior a 25 litros |
+| 26 | 34.03 | Preparações dos tipos utilizados para lubrificar e amaciar matérias têxteis, para untar couros, peleteria e outras matérias |
+| 28 | 2815.30.00<br>2842.10.90<br>2922.13<br>2923.90.90<br>3808.92<br>3808.93<br>3808.94<br>3808.99 | Algicidas, removedores de gorduras e oleosidade, à base de sais, peróxido-sulfato de sódio ou potássio - todos utilizados em piscinas e em embalagem de conteúdo igual ou inferior a 25 litros |
+| 30 | 3824.90.49 | Produtos para limpeza pesada em embalagem de conteúdo igual ou inferior a 25 litros ou 25 kg |
+| 31 | 2806.10.20<br>2807.00.10<br>2809.20.1<br>3824.90.79 | Redutor de pH: produtos em solução aquosa ou não, de ácidos clorídricos, sulfúrico, fosfórico, e outros redutores de pH do código 3824.90.79 - todos utilizados em piscinas e em embalagem de conteúdo igual ou inferior a 5 litros |
 
 ”.
 
 **Cláusula segunda** Ficam acrescentados os itens 37 a 41 ao Anexo Único do Protocolo ICMS 27/10, de 20 de janeiro de 2010, com a seguinte redação:
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>3401.19.00</p> </td> <td> <p>Sabões em barras, pedaços ou figuras moldados</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>3401.20.90</p> <p>3402.20.00</p> </td> <td> <p>Sabões ou detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes; sabão líquido</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>Detergentes líquidos, exceto para lavar roupa</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>3402.20.00</p> </td> <td> <p>Detergente líquido para lavar roupa</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>34.02</p> </td> <td> <p>Outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto as da posição 34.01 da classificação NCM</p> </td> </tr></tbody></table>
+| **ITEM** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| 37 | 3401.19.00 | Sabões em barras, pedaços ou figuras moldados |
+| 38 | 3401.20.90<br>3402.20.00 | Sabões ou detergentes em pó, flocos, palhetas, grânulos ou outras formas semelhantes; sabão líquido |
+| 39 | 3402.20.00 | Detergentes líquidos, exceto para lavar roupa |
+| 40 | 3402.20.00 | Detergente líquido para lavar roupa |
+| 41 | 34.02 | Outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto as da posição 34.01 da classificação NCM |
 
 **Cláusula terceira** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 
@@ -344,7 +376,9 @@ II - da data prevista em Decreto do Poder Executivo do Estado de Minas Gerais na
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO<br> NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>7308.40.00</p> <p>7308.90</p> </td> <td> <p>Material para andaimes, para armações (cofragens) e para escoramentos (inclusive armações prontas, para estruturas de concreto armado ou argamassa armada), eletrocalhas e perfilados de ferro fundido, ferro ou aço, próprios para construção, exceto treliças de aço</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 54 | 7308.40.00<br>7308.90 | Material para andaimes, para armações (cofragens) e para escoramentos (inclusive armações prontas, para estruturas de concreto armado ou argamassa armada), eletrocalhas e perfilados de ferro fundido, ferro ou aço, próprios para construção, exceto treliças de aço |
 
 ”.
 
@@ -352,7 +386,9 @@ II - da data prevista em Decreto do Poder Executivo do Estado de Minas Gerais na
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO<br> NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>54.1</p> </td> <td> <p>7308.40.00</p> </td> <td> <p>Treliças de aço</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 54.1 | 7308.40.00 | Treliças de aço |
 
 ”.
 
@@ -376,7 +412,22 @@ II - da data prevista em Decreto do Poder Executivo do Estado de Minas Gerais na
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1.</p> </td> <td> <p>8421.21.00</p> </td> <td> <p>Aparelhos para filtrar ou depurar água – Depuradores de água, exceto os elétricos</p> </td> </tr><tr><td> <p>2.</p> </td> <td> <p>8421.21.00</p> </td> <td> <p>Aparelhos para filtrar ou depurar água - Filtros de barro</p> </td> </tr><tr><td> <p>3.</p> </td> <td> <p>8421.39.30</p> </td> <td> <p>Concentradores de oxigênio por depuração do ar, com capacidade de saída inferior ou igual a 6 litros por minuto</p> </td> </tr><tr><td> <p>4.</p> </td> <td> <p>8423.10.00</p> </td> <td> <p>Balanças para pessoas, incluídas as balanças para bebês; balanças de uso doméstico</p> </td> </tr><tr><td> <p>5.</p> </td> <td> <p>8424.20.00</p> </td> <td> <p>Pistolas aerográficas e aparelhos semelhantes</p> </td> </tr><tr><td> <p>6.</p> </td> <td> <p>8424.30.10<br> 8424.30.90<br> 8424.90.90</p> </td> <td> <p>Máquinas e aparelhos de jato de água e vapor e aparelhos de jato semelhantes e suas partes, exceto lavadoras de alta pressão</p> </td> </tr><tr><td> <p>7.</p> </td> <td> <p>8443.12.00</p> </td> <td> <p>Máquinas e aparelhos de impressão, por ofsete, dos tipos utilizados em escritórios, alimentados por folhas de formato não superior a 22cm x 36cm, quando não dobradas</p> </td> </tr><tr><td> <p>8.</p> </td> <td> <p>84.67</p> </td> <td> <p>Ferramentas pneumáticas, hidráulicas ou com motor (elétrico ou não elétrico) incorporado, de uso manual, exceto os produtos de uso agrícola e as furadeiras elétricas classificadas na NCM 8467.21.00</p> </td> </tr><tr><td> <p>9.</p> </td> <td> <p>8468.10.00 8468.90.10</p> </td> <td> <p>Maçaricos de uso manual e suas partes</p> </td> </tr><tr><td> <p>10.</p> </td> <td> <p>8468.20.00 8468.90.90</p> </td> <td> <p>Máquinas e aparelhos a gás e suas partes</p> </td> </tr><tr><td> <p>11.</p> </td> <td> <p>8515.1</p> </td> <td> <p>Máquinas e aparelhos para soldadura forte ou fraca</p> </td> </tr><tr><td> <p>12.</p> </td> <td> <p>8515.2</p> </td> <td> <p>Máquinas e aparelhos para soldar metais por resistência</p> </td> </tr><tr><td> <p>13.</p> </td> <td> <p>84.25</p> </td> <td> <p>Talhas, cadernais e moitões</p> </td> </tr><tr><td> <p>14.</p> </td> <td> <p>8515.90</p> </td> <td> <p>Partes de máquinas e aparelhos para soldadura forte ou fraca da posição 8515.1, e de máquinas e aparelhos para soldar metais por resistência da posição 8515.2 - Exceto dos produtos destinados à construção civil”</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1. | 8421.21.00 | Aparelhos para filtrar ou depurar água – Depuradores de água, exceto os elétricos |
+| 2. | 8421.21.00 | Aparelhos para filtrar ou depurar água - Filtros de barro |
+| 3. | 8421.39.30 | Concentradores de oxigênio por depuração do ar, com capacidade de saída inferior ou igual a 6 litros por minuto |
+| 4. | 8423.10.00 | Balanças para pessoas, incluídas as balanças para bebês; balanças de uso doméstico |
+| 5. | 8424.20.00 | Pistolas aerográficas e aparelhos semelhantes |
+| 6. | 8424.30.10<br>8424.30.90<br>8424.90.90 | Máquinas e aparelhos de jato de água e vapor e aparelhos de jato semelhantes e suas partes, exceto lavadoras de alta pressão |
+| 7. | 8443.12.00 | Máquinas e aparelhos de impressão, por ofsete, dos tipos utilizados em escritórios, alimentados por folhas de formato não superior a 22cm x 36cm, quando não dobradas |
+| 8. | 84.67 | Ferramentas pneumáticas, hidráulicas ou com motor (elétrico ou não elétrico) incorporado, de uso manual, exceto os produtos de uso agrícola e as furadeiras elétricas classificadas na NCM 8467.21.00 |
+| 9. | 8468.10.00 8468.90.10 | Maçaricos de uso manual e suas partes |
+| 10. | 8468.20.00 8468.90.90 | Máquinas e aparelhos a gás e suas partes |
+| 11. | 8515.1 | Máquinas e aparelhos para soldadura forte ou fraca |
+| 12. | 8515.2 | Máquinas e aparelhos para soldar metais por resistência |
+| 13. | 84.25 | Talhas, cadernais e moitões |
+| 14. | 8515.90 | Partes de máquinas e aparelhos para soldadura forte ou fraca da posição 8515.1, e de máquinas e aparelhos para soldar metais por resistência da posição 8515.2 - Exceto dos produtos destinados à construção civil” |
 
 ”.
 
@@ -400,37 +451,58 @@ II - da data prevista em Decreto do Poder Executivo do Estado de Minas Gerais, n
 
 I – CHOCOLATES
 
-<table><tbody><tr><td> <p> ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>1806.90</p> </td> <td> <p>Caixas de bombons contendo cacau, em embalagens de conteúdo igual ou inferior a 1 kg</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>1806.90</p> </td> <td> <p>Bombons, balas, caramelos, confeitos, pastilhas e outros produtos de confeitaria, contendo cacau</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 6 | 1806.90 | Caixas de bombons contendo cacau, em embalagens de conteúdo igual ou inferior a 1 kg |
+| 9 | 1806.90 | Bombons, balas, caramelos, confeitos, pastilhas e outros produtos de confeitaria, contendo cacau |
 
 II - SUCOS e BEBIDAS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>2202.90.00</p> </td> <td> <p>Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto isotônicos e energéticos</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 7 | 2202.90.00 | Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto isotônicos e energéticos |
 
 V - MOLHOS, TEMPEROS e CONDIMENTOS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>2103.20.10</p> </td> <td> <p>Catchup em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>2103.90.21 2103.90.91</p> </td> <td> <p>Condimentos e temperos compostos, incluindo molho de pimenta e outros molhos, em embalagens imediatas de conteúdo inferior ou igual a 1 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 3 gramas</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>2103.10.10</p> </td> <td> <p>Molhos de soja preparados em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>2103.30.21</p> </td> <td> <p>Mostarda preparada em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>2103.90.11</p> </td> <td> <p>Maionese em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1 | 2103.20.10 | Catchup em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas |
+| 2 | 2103.90.21 2103.90.91 | Condimentos e temperos compostos, incluindo molho de pimenta e outros molhos, em embalagens imediatas de conteúdo inferior ou igual a 1 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 3 gramas |
+| 3 | 2103.10.10 | Molhos de soja preparados em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas |
+| 5 | 2103.30.21 | Mostarda preparada em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas |
+| 6 | 2103.90.11 | Maionese em embalagens imediatas de conteúdo inferior ou igual a 650 gramas, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas |
 
 VI - BARRAS DE CEREAIS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>1806.90</p> <p>1806.31.20 1806.32.20</p> <p> </p> </td> <td> <p>Barra de cereais contendo cacau</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 2 | 1806.90<br>1806.31.20 1806.32.20 | Barra de cereais contendo cacau |
 
 III - ÓLEOS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>15.09</p> </td> <td> <p>Azeites de oliva, em recipientes com capacidade inferior a 2 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 3 | 15.09 | Azeites de oliva, em recipientes com capacidade inferior a 2 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros |
 
 X - PRODUTOS HORTÍCULAS e FRUTAS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>20.07</p> </td> <td> <p>Doces, geleias, "marmelades", purês e pastas de frutas, obtidos por cozimento, com ou sem adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo igual ou inferior a 10 gramas</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 8 | 20.07 | Doces, geleias, "marmelades", purês e pastas de frutas, obtidos por cozimento, com ou sem adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo igual ou inferior a 10 gramas |
 
 XI - OUTROS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>09.02</p> <p>1211.90.90</p> <p>2106.90.90</p> </td> <td> <p>Chá, mesmo aromatizado”</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 6 | 09.02<br>1211.90.90<br>2106.90.90 | Chá, mesmo aromatizado” |
 
 **Cláusula segunda** Fica acrescentado o item 11 ao grupo VII do Anexo Único do Protocolo ICMS 28/09, de 5 de junho de 2009:
 
 VII - PRODUTOS A BASE DE TRIGO E FARINHAS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>“11</p> </td> <td> <p>1902.30.00</p> </td> <td> <p>Massas alimentícias tipo instantâneas”</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| “11 | 1902.30.00 | Massas alimentícias tipo instantâneas” |
 
 **Cláusula terceira** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 
@@ -450,7 +522,9 @@ II - da data prevista em Decreto do Poder Executivo do Estado de Minas Gerais, n
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>8714.9</p> </td> <td> <p>Partes, peças e acessórios das bicicletas e de outros ciclos (incluindo os triciclos) da subposição 8712.00”</p> </td> </tr></tbody></table>
+| **ITEM** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| 5 | 8714.9 | Partes, peças e acessórios das bicicletas e de outros ciclos (incluindo os triciclos) da subposição 8712.00” |
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 
@@ -470,7 +544,12 @@ II - da data prevista em Decreto do Poder Executivo do Estado de Minas Gerais na
 
 **“ANEXO ÚNICO**
 
-<table><thead><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO<br> NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>“11</p> </td> <td> <p>96.08</p> </td> <td> <p>Canetas esferográficas; canetas e marcadores, com ponta de feltro ou com outras pontas porosas; canetas-tinteiro e outras canetas; estiletes para duplicadores; lapiseiras; canetas porta-penas, porta-lápis e artigos semelhantes; suas partes (incluindo as tampas e prendedores), exceto os artigos da posição 96.09</p> </td> </tr></thead><tbody><tr><td> <p>17</p> </td> <td> <p>39.16</p> </td> <td> <p>Espiral - perfil para encadernação de plástico e outros materiais das posições 39.01 a 39.14</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>3920.20.19</p> </td> <td> <p>Papel Celofane e tipo celofane</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>3926.10.00</p> </td> <td> <p>Artigos de escritório e artigos escolares de plástico e outros materiais das posições 39.01 a 39.14, exceto estojos</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| “11 | 96.08 | Canetas esferográficas; canetas e marcadores, com ponta de feltro ou com outras pontas porosas; canetas-tinteiro e outras canetas; estiletes para duplicadores; lapiseiras; canetas porta-penas, porta-lápis e artigos semelhantes; suas partes (incluindo as tampas e prendedores), exceto os artigos da posição 96.09 |
+| 17 | 39.16 | Espiral - perfil para encadernação de plástico e outros materiais das posições 39.01 a 39.14 |
+| 18 | 3920.20.19 | Papel Celofane e tipo celofane |
+| 19 | 3926.10.00 | Artigos de escritório e artigos escolares de plástico e outros materiais das posições 39.01 a 39.14, exceto estojos |
 
 ”.
 
@@ -478,7 +557,14 @@ II - da data prevista em Decreto do Poder Executivo do Estado de Minas Gerais na
 
 **Cláusula terceira** Ficam acrescentados os itens 42 a 47 ao Anexo Único do Protocolo ICMS 40/09:
 
-<table><thead><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO<br> NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>4820.10.00</p> </td> <td> <p>Livros de registro e de contabilidade, blocos de notas, de encomendas, de recibos, de apontamentos, de papel para cartas, agendas e artigos semelhantes</p> </td> </tr></thead><tbody><tr><td> <p>43</p> </td> <td> <p>4820.20.00</p> </td> <td> <p>Cadernos</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>4820.30.00</p> </td> <td> <p>Classificadores, capas para encadernação (exceto as capas para livros) e capas de processos</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>4820.40.00</p> </td> <td> <p>Formulários em blocos tipo “manifold”, mesmo com folhas intercaladas de papel-carbono</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>4820.50.00</p> </td> <td> <p>Álbuns para amostras ou para coleções</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>4820.90.00</p> </td> <td> <p>Outros</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 42 | 4820.10.00 | Livros de registro e de contabilidade, blocos de notas, de encomendas, de recibos, de apontamentos, de papel para cartas, agendas e artigos semelhantes |
+| 43 | 4820.20.00 | Cadernos |
+| 44 | 4820.30.00 | Classificadores, capas para encadernação (exceto as capas para livros) e capas de processos |
+| 45 | 4820.40.00 | Formulários em blocos tipo “manifold”, mesmo com folhas intercaladas de papel-carbono |
+| 46 | 4820.50.00 | Álbuns para amostras ou para coleções |
+| 47 | 4820.90.00 | Outros |
 
 **Cláusula quarta** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 
@@ -498,7 +584,12 @@ II - da data prevista em Decreto do Poder Executivo do Estado de Minas Gerais, n
 
 “
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>CÓDIGO NCM/SH</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>3924.10.00</p> </td> <td> <p>Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, não descartáveis</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>7323.9<br> 7418<br> 7615</p> </td> <td> <p>Artigos para serviço de mesa ou de cozinha e suas partes, de ferro fundido, ferro, aço, cobre e alumínio</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>7615.10.00</p> </td> <td> <p>Outros artefatos de uso doméstico e suas partes, de alumínio; esponjas, esfregões, luvas e artefatos semelhantes, para limpeza, polimento ou usos semelhantes, de alumínio. Formas comercializadas individualmente e em conjunto.</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>7615.10.00</p> </td> <td> <p>Outros artefatos de uso doméstico de alumínio: panelas, inclusive de pressão, frigideiras, caçarolas e assadeiras</p> </td> </tr></tbody></table>
+| **ITEM** | **CÓDIGO NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| 1 | 3924.10.00 | Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, não descartáveis |
+| 13 | 7323.9<br>7418<br>7615 | Artigos para serviço de mesa ou de cozinha e suas partes, de ferro fundido, ferro, aço, cobre e alumínio |
+| 14 | 7615.10.00 | Outros artefatos de uso doméstico e suas partes, de alumínio; esponjas, esfregões, luvas e artefatos semelhantes, para limpeza, polimento ou usos semelhantes, de alumínio. Formas comercializadas individualmente e em conjunto. |
+| 15 | 7615.10.00 | Outros artefatos de uso doméstico de alumínio: panelas, inclusive de pressão, frigideiras, caçarolas e assadeiras |
 
 ”.
 
@@ -508,7 +599,9 @@ VII - PRODUTOS A BASE DE TRIGO E FARINHAS
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1.1</p> </td> <td> <p>3924.10.00</p> </td> <td> <p>Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, descartáveis</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1.1 | 3924.10.00 | Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, descartáveis |
 
 ”.
 
@@ -530,13 +623,28 @@ II - da data prevista em Decreto do Poder Executivo do Estado de Minas Gerais, n
 
 **“ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>1211.90.90</p> </td> <td> <p>Henna (envelope em pó até 200g)</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>2847.00.00</p> </td> <td> <p>Peróxido de Hidrogênio (água oxigenada - embalagens de conteúdo igual ou inferior a 500ml)</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>2914.1</p> </td> <td> <p>Soluções à base de acetona, em embalagens de conteúdo igual ou inferior a 500 ml</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>33.01</p> </td> <td> <p>Óleos essenciais (desterpenados ou não), incluídos os chamados "concretos" ou "absolutos"; resinóides; oleorresinas de extração; soluções concentradas de óleos essenciais em gorduras, em óleos fixos, em ceras ou em matérias análogas, obtidas por<br> tratamento de flores através de substâncias gordas ou por maceração; subprodutos terpênicos residuais da desterpenação dos óleos essenciais; águas destiladas aromáticas e soluções aquosas de óleos essenciais, em embalagens de conteúdo igual ou inferior a 500 ml</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>4818.10.00</p> </td> <td> <p>Papel higiênico - folha dupla e tripla</p> </td> </tr><tr><td> <p>39.1</p> </td> <td> <p>4818.20.00</p> </td> <td> <p>Papel toalha de uso institucional do tipo comercializado em rolos igual ou superior a 80 metros e do tipo comercializado em folhas intercaladas</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>9619.00.00</p> </td> <td> <p>Fraldas</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>9619.00.00</p> </td> <td> <p>Tampões higiênicos</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>9619.00.00</p> </td> <td> <p>Absorventes higiênicos externos</p> </td> </tr><tr><td> <p>52</p> </td> <td> <p>9603.21.00</p> </td> <td> <p>Escovas de dentes, incluídas as escovas para dentaduras</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>3923.30.00</p> <p>3924.10.00</p> <p>3924.90.00</p> <p>4014.90.90</p> <p>7010.20.00</p> </td> <td> <p>Mamadeiras</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1 | 1211.90.90 | Henna (envelope em pó até 200g) |
+| 4 | 2847.00.00 | Peróxido de Hidrogênio (água oxigenada - embalagens de conteúdo igual ou inferior a 500ml) |
+| 5 | 2914.1 | Soluções à base de acetona, em embalagens de conteúdo igual ou inferior a 500 ml |
+| 7 | 33.01 | Óleos essenciais (desterpenados ou não), incluídos os chamados "concretos" ou "absolutos"; resinóides; oleorresinas de extração; soluções concentradas de óleos essenciais em gorduras, em óleos fixos, em ceras ou em matérias análogas, obtidas por<br>tratamento de flores através de substâncias gordas ou por maceração; subprodutos terpênicos residuais da desterpenação dos óleos essenciais; águas destiladas aromáticas e soluções aquosas de óleos essenciais, em embalagens de conteúdo igual ou inferior a 500 ml |
+| 38 | 4818.10.00 | Papel higiênico - folha dupla e tripla |
+| 39.1 | 4818.20.00 | Papel toalha de uso institucional do tipo comercializado em rolos igual ou superior a 80 metros e do tipo comercializado em folhas intercaladas |
+| 41 | 9619.00.00 | Fraldas |
+| 42 | 9619.00.00 | Tampões higiênicos |
+| 43 | 9619.00.00 | Absorventes higiênicos externos |
+| 52 | 9603.21.00 | Escovas de dentes, incluídas as escovas para dentaduras |
+| 57 | 3923.30.00<br>3924.10.00<br>3924.90.00<br>4014.90.90<br>7010.20.00 | Mamadeiras |
 
 ”.
 
 **Cláusula segunda** Ficam acrescentados os itens 58 e 59 ao Anexo Único do Protocolo ICMS 36/09, com a seguinte redação:
 
-<table><tbody><tr><td> <p><br> “ITEM</p> </td> <td> <p><br>  NCM/SH</p> </td> <td> <p><br>  DESCRIÇÃO</p> </td> </tr><tr><td> <p><br> 58</p> </td> <td> <p><br>  3307.90.00</p> </td> <td> <p><br>  Soluções para lentes de contato ou para olhos artificiais”</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>4818.90.90</p> </td> <td> <p>Toalhas de cozinha (papel toalha de uso doméstico)"</p> </td> </tr></tbody></table>
+| “ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 58 | 3307.90.00 | Soluções para lentes de contato ou para olhos artificiais” |
+| 59 | 4818.90.90 | Toalhas de cozinha (papel toalha de uso doméstico)" |
 
 **Cláusula terceira** Fica revogado o item 44 do Anexo Único do Protocolo ICMS 36/09.
 
@@ -558,7 +666,14 @@ II - da data prevista em Decreto do Poder Executivo do Estado de Minas Gerais, n
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO<br> NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>8418.99.00</p> </td> <td> <p>Partes de refrigeradores, congeladores, mini adegas e similares, máquinas para produção de gelo e bebedouros, descritos nos itens 8418.10.00, 8418.21.00, 8418.29.00, 8418.30.00, 8418.40.00, 8418.50.10, 8418.50.90, 8418.69.31, 8418.69.9 e 8418.69.99</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>8421.9</p> </td> <td> <p>Partes das secadoras de roupas e centrífugas de uso doméstico e dos aparelhos para filtrar ou depurar água, descritos nas subposições 8421.12, 8421.19.90 e 8421.21.00</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>8443.9</p> </td> <td> <p>Partes e acessórios de máquinas e aparelhos de impressão por meio de blocos, cilindros e outros elementos de impressão da posição 84.42; e de outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>8519</p> <p>8522</p> <p>8527.1</p> </td> <td> <p>Aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; aparelhos de radiodifusão suscetíveis de funcionarem sem fonte externa de energia; partes e acessórios. Exceto os de uso automotivo.</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>8527.9</p> </td> <td> <p>Outros aparelhos receptores para radiodifusão, mesmo combinados num invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio, inclusive caixa acústica para Home Theaters classificados na posição 8518</p> </td> </tr><tr><td> <p>66</p> </td> <td> <p>9006.10</p> </td> <td> <p>Câmeras fotográficas dos tipos utilizadas para preparação de clichês ou cilindros de impressão</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 11 | 8418.99.00 | Partes de refrigeradores, congeladores, mini adegas e similares, máquinas para produção de gelo e bebedouros, descritos nos itens 8418.10.00, 8418.21.00, 8418.29.00, 8418.30.00, 8418.40.00, 8418.50.10, 8418.50.90, 8418.69.31, 8418.69.9 e 8418.69.99 |
+| 14 | 8421.9 | Partes das secadoras de roupas e centrífugas de uso doméstico e dos aparelhos para filtrar ou depurar água, descritos nas subposições 8421.12, 8421.19.90 e 8421.21.00 |
+| 18 | 8443.9 | Partes e acessórios de máquinas e aparelhos de impressão por meio de blocos, cilindros e outros elementos de impressão da posição 84.42; e de outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si |
+| 55 | 8519<br>8522<br>8527.1 | Aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; aparelhos de radiodifusão suscetíveis de funcionarem sem fonte externa de energia; partes e acessórios. Exceto os de uso automotivo. |
+| 60 | 8527.9 | Outros aparelhos receptores para radiodifusão, mesmo combinados num invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio, inclusive caixa acústica para Home Theaters classificados na posição 8518 |
+| 66 | 9006.10 | Câmeras fotográficas dos tipos utilizadas para preparação de clichês ou cilindros de impressão |
 
 ”.
 
@@ -566,7 +681,26 @@ II - da data prevista em Decreto do Poder Executivo do Estado de Minas Gerais, n
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO<br> NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>80</p> </td> <td> <p>8414.5</p> </td> <td> <p>Ventiladores, exceto os produtos de uso agrícola</p> </td> </tr><tr><td> <p>81</p> </td> <td> <p>8414.60.00</p> </td> <td> <p>Coifas com dimensão horizontal máxima não superior a 120cm</p> </td> </tr><tr><td> <p>82</p> </td> <td> <p>8414.90.20</p> </td> <td> <p>Partes de ventiladores ou coifas aspirantes</p> </td> </tr><tr><td> <p>83</p> </td> <td> <p>8415.10</p> <p>8415.8</p> </td> <td> <p>Máquinas e aparelhos de ar-condicionado contendo um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluídos as máquinas e aparelhos em que a umidade não seja regulável separadamente</p> </td> </tr><tr><td> <p>83.1</p> </td> <td> <p>8415.90.90</p> </td> <td> <p>Outras partes para máquinas e aparelhos de ar condicionado que contenham um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluindo as máquinas e aparelhos em que a umidade não seja regulável separadamente</p> </td> </tr><tr><td> <p>84</p> </td> <td> <p>8415.10.11</p> </td> <td> <p>Aparelhos de ar condicionado tipo Split System (elementos separados) com unidade externa e interna</p> </td> </tr><tr><td> <p>85</p> </td> <td> <p>8415.10.19</p> </td> <td> <p>Aparelhos de ar condicionado com capacidade inferior ou igual a 30.000 frigorias/hora</p> </td> </tr><tr><td> <p>86</p> </td> <td> <p>8415.10.90</p> </td> <td> <p>Aparelhos de ar condicionado com capacidade acima de 30.000 frigorias/hora</p> </td> </tr><tr><td> <p>87</p> </td> <td> <p>8421.21.00</p> </td> <td> <p>Aparelhos para filtrar ou depurar água - Depuradores de água elétricos</p> </td> </tr><tr><td> <p>88</p> </td> <td> <p>8424.30.10</p> <p>8424.30.90</p> <p>8424.90.90</p> </td> <td> <p>Lavadoras de alta pressão e suas partes</p> </td> </tr><tr><td> <p>89</p> </td> <td> <p>8467.21.00</p> </td> <td> <p>Furadeiras elétricas</p> </td> </tr><tr><td> <p>90</p> </td> <td> <p>8214.90</p> <p>85.10</p> </td> <td> <p>Aparelhos ou máquinas de barbear, máquinas de cortar o cabelo ou de tosquiar e aparelhos de depilar e suas partes</p> </td> </tr><tr><td> <p>91</p> </td> <td> <p>8516.2</p> </td> <td> <p>Aparelhos elétricos para aquecimento de ambientes</p> </td> </tr><tr><td> <p>92</p> </td> <td> <p>8516.31.00</p> </td> <td> <p>Secadores de cabelo</p> </td> </tr><tr><td> <p>93</p> </td> <td> <p>8516.32.00</p> </td> <td> <p>Outros aparelhos para arranjo do cabelo</p> </td> </tr><tr><td> <p>94</p> </td> <td> <p>8415.90.10</p> </td> <td> <p>Unidades evaporadoras (internas) de aparelho de ar condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora</p> </td> </tr><tr><td> <p>95</p> </td> <td> <p>8415.90.20</p> </td> <td> <p>Unidades condensadoras (externas) de aparelho de ar condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora</p> </td> </tr><tr><td> <p>96</p> </td> <td> <p>8479.60.00</p> </td> <td> <p>Climatizadores de ar</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 80 | 8414.5 | Ventiladores, exceto os produtos de uso agrícola |
+| 81 | 8414.60.00 | Coifas com dimensão horizontal máxima não superior a 120cm |
+| 82 | 8414.90.20 | Partes de ventiladores ou coifas aspirantes |
+| 83 | 8415.10<br>8415.8 | Máquinas e aparelhos de ar-condicionado contendo um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluídos as máquinas e aparelhos em que a umidade não seja regulável separadamente |
+| 83.1 | 8415.90.90 | Outras partes para máquinas e aparelhos de ar condicionado que contenham um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluindo as máquinas e aparelhos em que a umidade não seja regulável separadamente |
+| 84 | 8415.10.11 | Aparelhos de ar condicionado tipo Split System (elementos separados) com unidade externa e interna |
+| 85 | 8415.10.19 | Aparelhos de ar condicionado com capacidade inferior ou igual a 30.000 frigorias/hora |
+| 86 | 8415.10.90 | Aparelhos de ar condicionado com capacidade acima de 30.000 frigorias/hora |
+| 87 | 8421.21.00 | Aparelhos para filtrar ou depurar água - Depuradores de água elétricos |
+| 88 | 8424.30.10<br>8424.30.90<br>8424.90.90 | Lavadoras de alta pressão e suas partes |
+| 89 | 8467.21.00 | Furadeiras elétricas |
+| 90 | 8214.90<br>85.10 | Aparelhos ou máquinas de barbear, máquinas de cortar o cabelo ou de tosquiar e aparelhos de depilar e suas partes |
+| 91 | 8516.2 | Aparelhos elétricos para aquecimento de ambientes |
+| 92 | 8516.31.00 | Secadores de cabelo |
+| 93 | 8516.32.00 | Outros aparelhos para arranjo do cabelo |
+| 94 | 8415.90.10 | Unidades evaporadoras (internas) de aparelho de ar condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora |
+| 95 | 8415.90.20 | Unidades condensadoras (externas) de aparelho de ar condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora |
+| 96 | 8479.60.00 | Climatizadores de ar |
 
 ”.
 
@@ -622,7 +756,9 @@ b) a expressão: "Procedimento autorizado pelo Protocolo ICMS .../15, de … de 
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p><strong>ENCOMENDANTE</strong></p> </td> <td> <p><strong>INDUSTRIALIZADOR</strong></p> </td> </tr><tr><td> <p><strong>J. MACEDO S.A</strong>.</p> <p>IE: 001037974.04.43</p> <p>ENDEREÇO: Rua Antonio Scodeler nº 387, Pouso Alegre, MG</p> </td> <td> <p><strong>BUNGE ALIMENTOS S.A.</strong></p> <p>IE: 20106602-65</p> <p>ENDEREÇO: Rod. BR-376 SN – KM 507,7 Ponta Grossa, PR</p> <p> </p> <p><strong>J. MACEDO S.A. </strong></p> <p>IE: 90290722-02</p> <p>ENDEREÇO: Av. Tiradentes, 3.200</p> <p>Prédio I – Jockey Club</p> <p>Londrina, PR</p> <p> </p> <p><strong>COOPAVEL COOPERATIVA </strong></p> <p><strong>AGROINDUSTRIAL </strong></p> <p>IE: 90464764-06</p> <p>ENDEREÇO: Rodovia PR 182 KM 13, S/N</p> <p>Distrito Industrial</p> <p>Cascavel, PR</p> <p><strong>INFASA INDUSTRIAL DE FARI NHAS S.A. </strong></p> <p>IE: 90380296-03</p> <p>ENDEREÇO: Rodovia PR 182 KM 13, S/N</p> <p>Santa Maria</p> <p>Santa Tereza do Oeste, PR</p> <p> </p> </td> </tr></tbody></table>
+| **ENCOMENDANTE** | **INDUSTRIALIZADOR** |
+| --- | --- |
+| **J. MACEDO S.A**.<br>IE: 001037974.04.43<br>ENDEREÇO: Rua Antonio Scodeler nº 387, Pouso Alegre, MG | **BUNGE ALIMENTOS S.A.**<br>IE: 20106602-65<br>ENDEREÇO: Rod. BR-376 SN – KM 507,7 Ponta Grossa, PR<br>**J. MACEDO S.A.**<br>IE: 90290722-02<br>ENDEREÇO: Av. Tiradentes, 3.200<br>Prédio I – Jockey Club<br>Londrina, PR<br>**COOPAVEL COOPERATIVA**<br>**AGROINDUSTRIAL**<br>IE: 90464764-06<br>ENDEREÇO: Rodovia PR 182 KM 13, S/N<br>Distrito Industrial<br>Cascavel, PR<br>**INFASA INDUSTRIAL DE FARI NHAS S.A.**<br>IE: 90380296-03<br>ENDEREÇO: Rodovia PR 182 KM 13, S/N<br>Santa Maria<br>Santa Tereza do Oeste, PR |
 
 **PROTOCOLO ICMS 33, DE 10 DE ABRIL DE 2015**
 

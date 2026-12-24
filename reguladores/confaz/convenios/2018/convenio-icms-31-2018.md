@@ -47,7 +47,24 @@ a) o item 3.3:
 
 “3.3 O arquivo deverá ser composto por registros que contenham as seguintes informações, classificadas em ordem crescente de data e CPF/CNPJ:
 
-<table><tbody><tr><td> <p><strong>Nº</strong></p> </td> <td> <p><strong>CONTEÚDO</strong></p> </td> <td> <p><strong>TAM.</strong></p> </td> <td> <p><strong>DE </strong></p> </td> <td> <p><strong>ATÉ </strong></p> </td> <td> <p><strong>TIPO</strong></p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>DATA DO CARREGAMENTO DO CRÉDITO</p> </td> <td> <p>8</p> </td> <td> <p>1</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>CPF/CNPJ DO DESTINATÁRIO</p> </td> <td> <p>14</p> </td> <td> <p>9</p> </td> <td> <p>22</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>NOME/RAZÃO SOCIAL DO DESTINATÁRIO</p> </td> <td> <p>35</p> </td> <td> <p>23</p> </td> <td> <p>57</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Nº DO TERMINAL TELEFÔNICO</p> </td> <td> <p>11</p> </td> <td> <p>58</p> </td> <td> <p>68</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>VALOR TOTAL DO CARREGAMENTO DO CRÉDITO</p> </td> <td> <p>8</p> </td> <td> <p>69</p> </td> <td> <p>76</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>CNPJ DO PONTO DE VENDA</p> </td> <td> <p>14</p> </td> <td> <p>77</p> </td> <td> <p>90</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>NOME/RAZÃO SOCIAL DO PONTO DE VENDA</p> </td> <td> <p>35</p> </td> <td> <p>91</p> </td> <td> <p>125</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>CNPJ DO DISTRIBUIDOR/RESPONSÁVEL</p> </td> <td> <p>14</p> </td> <td> <p>126</p> </td> <td> <p>139</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>NOME /RAZÃO SOCIAL DO DISTRIBUIDOR/RESPONSÁVEL</p> </td> <td> <p>35</p> </td> <td> <p>140</p> </td> <td> <p>174</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>CÓDIGO DO ITEM DE ATIVAÇÃO</p> </td> <td> <p>10</p> </td> <td> <p>175</p> </td> <td> <p>184</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>DESCRIÇÃO DO ITEM DE ATIVAÇÃO</p> </td> <td> <p>30</p> </td> <td> <p>185</p> </td> <td> <p>214</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>DEDUÇÃO POR ANTECIPAÇÃO DE CRÉDITO</p> </td> <td> <p>8</p> </td> <td> <p>215</p> </td> <td> <p>222</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>DEDUÇÃO POR TAXA DE ANTECIPAÇÃO</p> </td> <td> <p>8</p> </td> <td> <p>223</p> </td> <td> <p>230</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>DEDUÇÃO MULTA POR ATRASO</p> </td> <td> <p>8</p> </td> <td> <p>231</p> </td> <td> <p>238</p> </td> <td> <p>N</p> </td> </tr><tr><td colspan="2"> <p><strong>TOTAL</strong></p> </td> <td> <p><strong>238</strong></p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td><strong>Nº</strong></td><td><strong>CONTEÚDO</strong></td><td><strong>TAM.</strong></td><td><strong>DE</strong></td><td><strong>ATÉ</strong></td><td><strong>TIPO</strong></td></tr>
+<tr><td>1</td><td>DATA DO CARREGAMENTO DO CRÉDITO</td><td>8</td><td>1</td><td>8</td><td>N</td></tr>
+<tr><td>2</td><td>CPF/CNPJ DO DESTINATÁRIO</td><td>14</td><td>9</td><td>22</td><td>N</td></tr>
+<tr><td>3</td><td>NOME/RAZÃO SOCIAL DO DESTINATÁRIO</td><td>35</td><td>23</td><td>57</td><td>X</td></tr>
+<tr><td>4</td><td>Nº DO TERMINAL TELEFÔNICO</td><td>11</td><td>58</td><td>68</td><td>N</td></tr>
+<tr><td>5</td><td>VALOR TOTAL DO CARREGAMENTO DO CRÉDITO</td><td>8</td><td>69</td><td>76</td><td>N</td></tr>
+<tr><td>6</td><td>CNPJ DO PONTO DE VENDA</td><td>14</td><td>77</td><td>90</td><td>N</td></tr>
+<tr><td>7</td><td>NOME/RAZÃO SOCIAL DO PONTO DE VENDA</td><td>35</td><td>91</td><td>125</td><td>X</td></tr>
+<tr><td>8</td><td>CNPJ DO DISTRIBUIDOR/RESPONSÁVEL</td><td>14</td><td>126</td><td>139</td><td>N</td></tr>
+<tr><td>9</td><td>NOME /RAZÃO SOCIAL DO DISTRIBUIDOR/RESPONSÁVEL</td><td>35</td><td>140</td><td>174</td><td>X</td></tr>
+<tr><td>10</td><td>CÓDIGO DO ITEM DE ATIVAÇÃO</td><td>10</td><td>175</td><td>184</td><td>X</td></tr>
+<tr><td>11</td><td>DESCRIÇÃO DO ITEM DE ATIVAÇÃO</td><td>30</td><td>185</td><td>214</td><td>X</td></tr>
+<tr><td>12</td><td>DEDUÇÃO POR ANTECIPAÇÃO DE CRÉDITO</td><td>8</td><td>215</td><td>222</td><td>N</td></tr>
+<tr><td>13</td><td>DEDUÇÃO POR TAXA DE ANTECIPAÇÃO</td><td>8</td><td>223</td><td>230</td><td>N</td></tr>
+<tr><td>14</td><td>DEDUÇÃO MULTA POR ATRASO</td><td>8</td><td>231</td><td>238</td><td>N</td></tr>
+<tr><td colspan="2"><strong>TOTAL</strong></td><td><strong>238</strong></td><td></td><td></td><td></td></tr>
+</table>
 
 b) o item 3.4.1:
 

@@ -21,7 +21,11 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar o cargo em comissão e as funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código CJ/FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização CJ/FC)</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização CJ/FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5812</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 de Assessor do Gabinete da Segunda Vice-Presidência - GSVP</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 de Assessor da Assessoria Técnica de Sistemas e Estatística da Segunda Vice-Presidência - ATSVP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5453</p></td>      <td rowspan="1" colspan="1"><p>FC-05 do Núcleo Permanente de Mediação e Conciliação - NUPEMEC</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Assessoria Técnica de Sistemas e Estatística da Segunda Vice-Presidência - ATSVP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>5835</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Central de Apoio aos Núcleos Virtuais de Mediação e Conciliação - CANUMEC</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Assessoria Técnica de Sistemas e Estatística da Segunda Vice-Presidência - ATSVP</p></td>     </tr>    </tbody>   </table>
+| item | código CJ/FC | origem (nível, descrição e localização CJ/FC) | destino (nível, descrição e localização CJ/FC) |
+| --- | --- | --- | --- |
+| 1 | 5812 | CJ-01 de Assessor do Gabinete da Segunda Vice-Presidência - GSVP | CJ-01 de Assessor da Assessoria Técnica de Sistemas e Estatística da Segunda Vice-Presidência - ATSVP |
+| 2 | 5453 | FC-05 do Núcleo Permanente de Mediação e Conciliação - NUPEMEC | FC-05 da Assessoria Técnica de Sistemas e Estatística da Segunda Vice-Presidência - ATSVP |
+| 3 | 5835 | FC-03 da Central de Apoio aos Núcleos Virtuais de Mediação e Conciliação - CANUMEC | FC-03 da Assessoria Técnica de Sistemas e Estatística da Segunda Vice-Presidência - ATSVP |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

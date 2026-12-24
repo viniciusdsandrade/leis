@@ -21,7 +21,25 @@ O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, no uso de sua
 
 **Art. 1º** Fixar a distribuição dos quantitativos de cargos comissionados da ANEEL, conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p>QUADRO DEMONSTRATIVO DOS CARGOS COMISSIONADOS</p></td></tr><tr><td><p>CARGO COMISSIONADO DE</p></td><td><p>CÓDIGO</p></td><td><p>QUANTITATIVO</p></td></tr><tr><td><p>DIREÇÃO</p></td><td><p>CD I</p></td><td><p>01</p></td></tr><tr><td></td><td><p>CD II</p></td><td><p>04</p></td></tr><tr><td><p>GERÊNCIA EXECUTIVA</p></td><td><p>CGE I</p></td><td><p>19</p></td></tr><tr><td></td><td><p>CGE II</p></td><td><p>02</p></td></tr><tr><td></td><td><p>CGE III</p></td><td><p>17</p></td></tr><tr><td></td><td><p>CGE IV</p></td><td><p>11</p></td></tr><tr><td><p>ASSESSORIA</p></td><td><p>CA I</p></td><td><p>10</p></td></tr><tr><td></td><td><p>CA II</p></td><td><p>05</p></td></tr><tr><td></td><td><p>CA III</p></td><td><p>18</p></td></tr><tr><td><p>ASSISTÊNCIA</p></td><td><p>CAS I</p></td><td><p>01</p></td></tr><tr><td></td><td><p>CAS II</p></td><td><p>02</p></td></tr><tr><td><p>TÉCNICO</p></td><td><p>CCT V</p></td><td><p>18</p></td></tr><tr><td></td><td><p>CCT IV</p></td><td><p>82</p></td></tr><tr><td></td><td><p>CCT III</p></td><td><p>01</p></td></tr><tr><td></td><td><p>CCT II</p></td><td><p>43</p></td></tr><tr><td></td><td><p>CCT I</p></td><td><p>59</p></td></tr></table>
+| QUADRO DEMONSTRATIVO DOS CARGOS COMISSIONADOS |  |  |
+| --- | --- | --- |
+| CARGO COMISSIONADO DE | CÓDIGO | QUANTITATIVO |
+| DIREÇÃO | CD I | 01 |
+|  | CD II | 04 |
+| GERÊNCIA EXECUTIVA | CGE I | 19 |
+|  | CGE II | 02 |
+|  | CGE III | 17 |
+|  | CGE IV | 11 |
+| ASSESSORIA | CA I | 10 |
+|  | CA II | 05 |
+|  | CA III | 18 |
+| ASSISTÊNCIA | CAS I | 01 |
+|  | CAS II | 02 |
+| TÉCNICO | CCT V | 18 |
+|  | CCT IV | 82 |
+|  | CCT III | 01 |
+|  | CCT II | 43 |
+|  | CCT I | 59 |
 
 **Art. 2º** O custo total dos cargos comissionados passa a ser de R$ 1.368.332,80 (um milhão, trezentos e sessenta e oito mil, trezentos e trinta e dois reais e oitenta centavos), inferior ao limite de R$ 1.377.578,83 (um milhão, trezentos e setenta e sete mil, quinhentos e setenta e oito reais e oitenta e três centavos), definido pela Lei nº 9.986, de 18 de julho de 2000.
 

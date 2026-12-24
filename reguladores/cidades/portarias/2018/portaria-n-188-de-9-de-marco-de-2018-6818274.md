@@ -29,8 +29,29 @@ SILVANI ALVES PEREIRA
 
 ## ANEXO I — CRONOGRAMA DE ATIVIDADES
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>DATA LIMITE</p></td><td><p>RESPONSÁVEL</p></td></tr><tr><td><p>Prazo para levantamento de cláusula suspensiva parcial</p></td><td><p>30.06.2018</p></td><td><p>CAIXA e Governo Estadual / Municipal</p></td></tr></table>
+| ATIVIDADE | DATA LIMITE | RESPONSÁVEL |
+| --- | --- | --- |
+| Prazo para levantamento de cláusula suspensiva parcial | 30.06.2018 | CAIXA e Governo Estadual / Municipal |
 
 ## ANEXO II — RELAÇÃO DE TERMOS DE COMPROMISSOS ABRANGIDOS
 
-<table><tr></tr><tr><td><p>Termo de Compromisso</p></td><td><p>UF</p></td><td><p>Categoria de Proponente</p></td><td><p>Município Beneficiado</p></td><td><p>Modalidade</p></td></tr><tr><td><p>42444199</p></td><td><p>GO</p></td><td><p>Município</p></td><td><p>Cidade Ocidental</p></td><td><p>Saneamento Integrado</p></td></tr><tr><td><p>42444316</p></td><td><p>GO</p></td><td><p>Município</p></td><td><p>Luziânia</p></td><td><p>Saneamento Integrado</p></td></tr><tr><td><p>43538449</p></td><td><p>MG</p></td><td><p>Município</p></td><td><p>Belo Horizonte</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>42441916</p></td><td><p>MG</p></td><td><p>Município</p></td><td><p>Muriaé</p></td><td><p>Esgotamento Sanitário</p></td></tr><tr><td><p>44275136</p></td><td><p>MG</p></td><td><p>Município</p></td><td><p>Ribeirão das Neves</p></td><td><p>Esgotamento Sanitário</p></td></tr><tr><td><p>40250720</p></td><td><p>PE</p></td><td><p>Estado</p></td><td><p>Paulista</p></td><td><p>Estudos e Projetos</p></td></tr><tr><td><p>40249699</p></td><td><p>PR</p></td><td><p>Município</p></td><td><p>Curitiba</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>44676695</p></td><td><p>PR</p></td><td><p>Estado</p></td><td><p>Fazenda Rio Grande</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>40250166</p></td><td><p>PR</p></td><td><p>Município</p></td><td><p>Pinhais</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>42440660</p></td><td><p>RJ</p></td><td><p>Município</p></td><td><p>Barra Mansa</p></td><td><p>Esgotamento Sanitário</p></td></tr><tr><td><p>42443510</p></td><td><p>RN</p></td><td><p>Município</p></td><td><p>Natal</p></td><td><p>Saneamento Integrado</p></td></tr><tr><td><p>42436805</p></td><td><p>RO</p></td><td><p>Município</p></td><td><p>Cacoal</p></td><td><p>Abastecimento de Água</p></td></tr><tr><td><p>40253568</p></td><td><p>RS</p></td><td><p>Município</p></td><td><p>Eldorado do Sul</p></td><td><p>Estudos e Projetos</p></td></tr><tr><td><p>40252657</p></td><td><p>RS</p></td><td><p>Estado</p></td><td><p>Porto Alegre</p></td><td><p>Estudos e Projetos</p></td></tr><tr><td><p>40253234</p></td><td><p>RS</p></td><td><p>Município</p></td><td><p>São Leopoldo</p></td><td><p>Estudos e Projetos</p></td></tr><tr><td><p>42444535</p></td><td><p>SP</p></td><td><p>Município</p></td><td><p>Campinas</p></td><td><p>Saneamento Integrado</p></td></tr><tr><td><p>42006457</p></td><td><p>SP</p></td><td><p>Estado</p></td><td><p>São Paulo</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>42006562</p></td><td><p>SP</p></td><td><p>Município</p></td><td><p>São Paulo</p></td><td><p>Manejo de Águas Pluviais</p></td></tr></table>
+| Termo de Compromisso | UF | Categoria de Proponente | Município Beneficiado | Modalidade |
+| --- | --- | --- | --- | --- |
+| 42444199 | GO | Município | Cidade Ocidental | Saneamento Integrado |
+| 42444316 | GO | Município | Luziânia | Saneamento Integrado |
+| 43538449 | MG | Município | Belo Horizonte | Manejo de Águas Pluviais |
+| 42441916 | MG | Município | Muriaé | Esgotamento Sanitário |
+| 44275136 | MG | Município | Ribeirão das Neves | Esgotamento Sanitário |
+| 40250720 | PE | Estado | Paulista | Estudos e Projetos |
+| 40249699 | PR | Município | Curitiba | Manejo de Águas Pluviais |
+| 44676695 | PR | Estado | Fazenda Rio Grande | Manejo de Águas Pluviais |
+| 40250166 | PR | Município | Pinhais | Manejo de Águas Pluviais |
+| 42440660 | RJ | Município | Barra Mansa | Esgotamento Sanitário |
+| 42443510 | RN | Município | Natal | Saneamento Integrado |
+| 42436805 | RO | Município | Cacoal | Abastecimento de Água |
+| 40253568 | RS | Município | Eldorado do Sul | Estudos e Projetos |
+| 40252657 | RS | Estado | Porto Alegre | Estudos e Projetos |
+| 40253234 | RS | Município | São Leopoldo | Estudos e Projetos |
+| 42444535 | SP | Município | Campinas | Saneamento Integrado |
+| 42006457 | SP | Estado | São Paulo | Manejo de Águas Pluviais |
+| 42006562 | SP | Município | São Paulo | Manejo de Águas Pluviais |

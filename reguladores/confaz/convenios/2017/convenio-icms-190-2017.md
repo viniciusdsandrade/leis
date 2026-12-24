@@ -621,9 +621,21 @@ ANEXO ÚNICO
 
 RELAÇÃO DOS ATOS NORMATIVOS RELATIVOS ÀS ISENÇÕES, AOS INCENTIVOS E AOS BENEFÍCIOS FISCAIS OU FINANCEIROS-FISCAIS DE QUE TRATA O INCISO I DO CAPUT DO ART. 3º DA LEI COMPLEMENTAR Nº 160, DE 7 DE AGOSTO DE 2017
 
-<table><tbody><tr><td colspan="8"> <p>APÊNDICE I - ATOS NORMATIVOS VIGENTES EM 8 DE AGOSTO DE 2017</p> </td> </tr><tr><td colspan="4"> <p>UNIDADE FEDERADA (1):</p> </td> <td rowspan="2"> <p>DISPOSITIVO ESPECÍFICO (6)</p> </td> <td rowspan="2"> <p>DATA DA PUBLICAÇÃO NO DOE (7)</p> </td> <td rowspan="2"> <p>TERMO INICIAL (8)</p> </td> <td rowspan="2"> <p>OBSERVAÇÕES (9)</p> </td> </tr><tr><td> <p>ITEM (2)</p> </td> <td> <p>ATOS (3)</p> </td> <td> <p>NÚMERO (4)</p> </td> <td> <p>EMENTA OU ASSUNTO (5)</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8">APÊNDICE I - ATOS NORMATIVOS VIGENTES EM 8 DE AGOSTO DE 2017</td></tr>
+<tr><td colspan="4">UNIDADE FEDERADA (1):</td><td rowspan="2">DISPOSITIVO ESPECÍFICO (6)</td><td rowspan="2">DATA DA PUBLICAÇÃO NO DOE (7)</td><td rowspan="2">TERMO INICIAL (8)</td><td rowspan="2">OBSERVAÇÕES (9)</td></tr>
+<tr><td>ITEM (2)</td><td>ATOS (3)</td><td>NÚMERO (4)</td><td>EMENTA OU ASSUNTO (5)</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table><tbody><tr><td colspan="9"> <p>APÊNDICE II - ATOS NORMATIVOS NÃO VIGENTES EM 8 DE AGOSTO DE 2017</p> </td> </tr><tr><td colspan="4"> <p>UNIDADE FEDERADA (1):</p> </td> <td rowspan="2"> <p>DISPOSITIVO ESPECÍFICO (6)</p> </td> <td rowspan="2"> <p>DATA DA PUBLICAÇÃO NO DOE DOE (7)</p> </td> <td rowspan="2"> <p>TERMO INICIAL (8)</p> </td> <td rowspan="2"> <p>TERMO FINAL (9)</p> </td> <td rowspan="2"> <p>OBSERVAÇÕES (10)</p> </td> </tr><tr><td> <p>ITEM (2)</p> </td> <td> <p>ATOS (3)</p> </td> <td> <p>NÚMERO (4)</p> </td> <td> <p>EMENTA OU ASSUNTO (5)</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="9">APÊNDICE II - ATOS NORMATIVOS NÃO VIGENTES EM 8 DE AGOSTO DE 2017</td></tr>
+<tr><td colspan="4">UNIDADE FEDERADA (1):</td><td rowspan="2">DISPOSITIVO ESPECÍFICO (6)</td><td rowspan="2">DATA DA PUBLICAÇÃO NO DOE DOE (7)</td><td rowspan="2">TERMO INICIAL (8)</td><td rowspan="2">TERMO FINAL (9)</td><td rowspan="2">OBSERVAÇÕES (10)</td></tr>
+<tr><td>ITEM (2)</td><td>ATOS (3)</td><td>NÚMERO (4)</td><td>EMENTA OU ASSUNTO (5)</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Orientações para Preenchimento do ANEXO ÚNICO:
 

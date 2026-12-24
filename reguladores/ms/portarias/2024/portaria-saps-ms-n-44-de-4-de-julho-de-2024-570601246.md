@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.107369/2016-49</p></td>      <td rowspan="1" colspan="1"><p>XXX.655.052-XX</p></td>      <td rowspan="1" colspan="1"><p>DHEISE SANTANA ZIMMERMANN</p></td>      <td rowspan="1" colspan="1"><p>1400373</p></td>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>DISTRITO SANITARIO ESPECIAL INDIGENA YANOMAMI</p></td>      <td rowspan="1" colspan="1"><p>18/03/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.107369/2016-49 | XXX.655.052-XX | DHEISE SANTANA ZIMMERMANN | 1400373 | RR | DISTRITO SANITARIO ESPECIAL INDIGENA YANOMAMI | 18/03/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.107369/2016-49</p></td>      <td rowspan="1" colspan="1"><p>XXX.655.052-XX</p></td>      <td rowspan="1" colspan="1"><p>DHEISE SANTANA ZIMMERMANN</p></td>      <td rowspan="1" colspan="1"><p>2905931</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>DISTRITO SANITARIO ESPECIAL INDIGENA BAHIA</p></td>      <td rowspan="1" colspan="1"><p>23/04/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.107369/2016-49 | XXX.655.052-XX | DHEISE SANTANA ZIMMERMANN | 2905931 | BA | DISTRITO SANITARIO ESPECIAL INDIGENA BAHIA | 23/04/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

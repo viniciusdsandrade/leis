@@ -27,11 +27,29 @@ CONSIDERANDO deliberação na 41ª Reunião Plenária Ordinária do CREF18/PA-A,
 
 **Art. 2º** - As receitas foram previstas observando o seguinte desdobramento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RÚBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PARCIAL</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5.479.438,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>Receitas De Contribuições</p></td>      <td rowspan="1" colspan="1"><p>4.409.922,72</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.04</p></td>      <td rowspan="1" colspan="1"><p>Exploração De Serviços</p></td>      <td rowspan="1" colspan="1"><p>31.267,50</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.05</p></td>      <td rowspan="1" colspan="1"><p>Receitas Financeiras</p></td>      <td rowspan="1" colspan="1"><p>233.623,50</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.06</p></td>      <td rowspan="1" colspan="1"><p>Transferências Correntes</p></td>      <td rowspan="1" colspan="1"><p>804.625,12</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>5.479.438,84</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RÚBRICA</td><td>DESCRIÇÃO</td><td>PARCIAL</td><td>TOTAL</td></tr>
+<tr><td>6.2.1.1.01</td><td>Receitas Correntes</td><td></td><td>5.479.438,84</td></tr>
+<tr><td>6.2.1.1.01.01</td><td>Receitas De Contribuições</td><td>4.409.922,72</td><td></td></tr>
+<tr><td>6.2.1.1.01.04</td><td>Exploração De Serviços</td><td>31.267,50</td><td></td></tr>
+<tr><td>6.2.1.1.01.05</td><td>Receitas Financeiras</td><td>233.623,50</td><td></td></tr>
+<tr><td>6.2.1.1.01.06</td><td>Transferências Correntes</td><td>804.625,12</td><td></td></tr>
+<tr><td colspan="3">TOTAL</td><td>5.479.438,84</td></tr>
+</table>
 
 **Art. 3º** - As despesas foram fixadas em observância ao seguinte desdobramento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RÚBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PARCIAL</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5.174.438,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.01</p></td>      <td rowspan="1" colspan="1"><p>Pessoal, Encargos E Benefícios</p></td>      <td rowspan="1" colspan="1"><p>1.734.306,29</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.02</p></td>      <td rowspan="1" colspan="1"><p>Outras Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>3.445.132,55</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>Despesas De Capital</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.01</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>5.479.438,84</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RÚBRICA</td><td>DESCRIÇÃO</td><td>PARCIAL</td><td>TOTAL</td></tr>
+<tr><td>6.2.2.1.01.01</td><td>Despesas Correntes</td><td></td><td>5.174.438,84</td></tr>
+<tr><td>6.2.2.1.01.01.01</td><td>Pessoal, Encargos E Benefícios</td><td>1.734.306,29</td><td></td></tr>
+<tr><td>6.2.2.1.01.01.02</td><td>Outras Despesas Correntes</td><td>3.445.132,55</td><td></td></tr>
+<tr><td>6.2.2.1.01.02</td><td>Despesas De Capital</td><td></td><td>300.000,00</td></tr>
+<tr><td>6.2.2.1.01.02.01</td><td>Investimentos</td><td>300.000,00</td><td></td></tr>
+<tr><td colspan="3">TOTAL</td><td>5.479.438,84</td></tr>
+</table>
 
 **Art. 4º** - Para a abertura de créditos adicionais será exigida, obrigatoriamente, a indicação das fontes de recursos, ficando o presidente autorizado a abrir créditos suplementares, até o limite de 80% (oitenta por cento) do total deste orçamento.
 

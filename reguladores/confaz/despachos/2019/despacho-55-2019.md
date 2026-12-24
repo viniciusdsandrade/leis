@@ -27,22 +27,36 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Visual Mix Ltda ME</p> <p>Alameda Mamore, 535, Alphaville Industrial</p> <p>Barueri/SP</p> <p>CEP: 06.454-910</p> </td> <td> <p>01.548.637/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0082019</p> <p>Nome: PDV</p> <p>Versão: 2019.0.1</p> <p>Código MD5: dddc2459c470035da7c47d2d4daba61c PDV</p> <p>Data do término da análise: 08/07/2019</p> </td> </tr><tr><td> <p>LM Informática Ltda</p> <p>Rua Maria Quitéria, 495, Jardim Maristela</p> <p>Criciúma/SC</p> <p>CEP: 88.815-233</p> </td> <td> <p>01.043.658/0001-43</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0092019</p> <p>Nome: LM FISCAL</p> <p>Versão: 3.3.100.10</p> <p>Código MD5: 4eaaec31cf5c5bc0fd7c5025a0c6b002 LMFiscal</p> <p>Data do término da análise: 22/07/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Visual Mix Ltda ME<br>Alameda Mamore, 535, Alphaville Industrial<br>Barueri/SP<br>CEP: 06.454-910 | 01.548.637/0001-80 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0082019<br>Nome: PDV<br>Versão: 2019.0.1<br>Código MD5: dddc2459c470035da7c47d2d4daba61c PDV<br>Data do término da análise: 08/07/2019 |
+| LM Informática Ltda<br>Rua Maria Quitéria, 495, Jardim Maristela<br>Criciúma/SC<br>CEP: 88.815-233 | 01.043.658/0001-43 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0092019<br>Nome: LM FISCAL<br>Versão: 3.3.100.10<br>Código MD5: 4eaaec31cf5c5bc0fd7c5025a0c6b002 LMFiscal<br>Data do término da análise: 22/07/2019 |
 
 b) Fundação Visconde de Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Avatim Cheiros da Terra Patrimonial e Royalties Ltda.</p> <p>Rodovia Jorge Amaro, Km 12, Vila Cachoeira</p> <p>Ilhéus/BA</p> <p>CEP: 45.662-000</p> </td> <td> <p>19.463.221/0001-24</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0032019</p> <p>Nome: Exatto AVATIM</p> <p>Versão: 3.9</p> <p>Código MD5: 60eb3e554fccc67a18ea6203400ca7b6 extt_lja_paf</p> <p>Data do término da análise: 16/07/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Avatim Cheiros da Terra Patrimonial e Royalties Ltda.<br>Rodovia Jorge Amaro, Km 12, Vila Cachoeira<br>Ilhéus/BA<br>CEP: 45.662-000 | 19.463.221/0001-24 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0032019<br>Nome: Exatto AVATIM<br>Versão: 3.9<br>Código MD5: 60eb3e554fccc67a18ea6203400ca7b6 extt\_lja\_paf<br>Data do término da análise: 16/07/2019 |
 
 c) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Tecchapecó Sistemas Ltda</p> <p>Av. Porto Alegre, Ed. Lazio Executivo, sala 1005, Centro</p> <p>Chapecó/SC</p> <p>CEP: 89.802-130</p> </td> <td> <p>13.969.629/0001-96</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3202019</p> <p>Nome: Commerce PDV 5.0.0.0</p> <p>Versão: 5.0.0.0</p> <p>Código MD5: A44DC83432507FA029C315CCAFB69974</p> <p>Data do término da análise: 22/07/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Tecchapecó Sistemas Ltda<br>Av. Porto Alegre, Ed. Lazio Executivo, sala 1005, Centro<br>Chapecó/SC<br>CEP: 89.802-130 | 13.969.629/0001-96 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3202019<br>Nome: Commerce PDV 5.0.0.0<br>Versão: 5.0.0.0<br>Código MD5: A44DC83432507FA029C315CCAFB69974<br>Data do término da análise: 22/07/2019 |
 
 d) Instituto Filadélfia de Londrina – UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Datamicro Sistemas Ltda</p> <p>Rua Joinville, 927, 2º andar, Vila Nova</p> <p>Blumenau/SC</p> <p>CEP: 89.035-200</p> </td> <td> <p>00.586.312/0001-29</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0092019</p> <p>Nome: Caixa Express</p> <p>Versão: 7.4</p> <p>Código MD5: 659C52599F1CA88C2F86720A4A78CE40</p> <p>Data do término da análise: 11/07/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Datamicro Sistemas Ltda<br>Rua Joinville, 927, 2º andar, Vila Nova<br>Blumenau/SC<br>CEP: 89.035-200 | 00.586.312/0001-29 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0092019<br>Nome: Caixa Express<br>Versão: 7.4<br>Código MD5: 659C52599F1CA88C2F86720A4A78CE40<br>Data do término da análise: 11/07/2019 |
 
 e) Pontifícia Universidade Católica de São Paulo – PUC/SP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Visual Mix Ltda</p> <p>Alameda Mamore, 535, Andar 18, Sala 1801, Alphaville Industrial</p> <p>Barueri/SP</p> <p>CEP: 06.454-910</p> </td> <td> <p>01.548.637/0001-80</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0232019R1</p> <p>Nome: VISUALSTORE3</p> <p>Versão: 100.35.36</p> <p>Código MD5: 4d95a1b58add1accb89f4f1e6f3481aa</p> <p>Data do término da análise: 08/06/2019</p> </td> </tr><tr><td> <p>NexTI Tecnologia de Informação Ltda</p> <p>Av Olavo Moraes, 341/501, Bandeirinha</p> <p>Camaquã/RS</p> <p>CEP: 96.180-000</p> </td> <td> <p>20.994.780/0001-40</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0242019</p> <p>Nome: LOJA CAIXA</p> <p>Versão: 2019.7.25.0</p> <p>Código MD5: D11871A23F0180002A2C02E6E3FD7686</p> <p>Data do término da análise: 25/07/2019</p> </td> </tr><tr><td> <p>Raia Drogasil S/A</p> <p>Avenida Corifeu de Azevedo Marques, 3097</p> <p>São Paulo/SP</p> <p>CEP: 05.399-900</p> </td> <td> <p>61.585.865/0001-51</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0272019</p> <p>Nome: PDVRD</p> <p>Versão: 5034</p> <p>Código MD5: F4D17AE1A764F5B6EF448C452668DDD4</p> <p>Data do término da análise: 20/07/2019</p> </td> </tr><tr><td> <p>Wemake Tecnologia e Sistemas Ltda</p> <p>Rod BR 101 Norte, 5800, Artur Lundgren II</p> <p>Paulista/PE</p> <p>CEP: 53.416-710</p> </td> <td> <p>22.417.781/0001-57</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0282019</p> <p>Nome: Percent Desktop</p> <p>Versão: 7.0</p> <p>Código MD5: 18e55dc99b7054d5041ea062f95e4e02</p> <p>Data do término da análise: 25/07/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Visual Mix Ltda<br>Alameda Mamore, 535, Andar 18, Sala 1801, Alphaville Industrial<br>Barueri/SP<br>CEP: 06.454-910 | 01.548.637/0001-80 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0232019R1<br>Nome: VISUALSTORE3<br>Versão: 100.35.36<br>Código MD5: 4d95a1b58add1accb89f4f1e6f3481aa<br>Data do término da análise: 08/06/2019 |
+| NexTI Tecnologia de Informação Ltda<br>Av Olavo Moraes, 341/501, Bandeirinha<br>Camaquã/RS<br>CEP: 96.180-000 | 20.994.780/0001-40 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0242019<br>Nome: LOJA CAIXA<br>Versão: 2019.7.25.0<br>Código MD5: D11871A23F0180002A2C02E6E3FD7686<br>Data do término da análise: 25/07/2019 |
+| Raia Drogasil S/A<br>Avenida Corifeu de Azevedo Marques, 3097<br>São Paulo/SP<br>CEP: 05.399-900 | 61.585.865/0001-51 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0272019<br>Nome: PDVRD<br>Versão: 5034<br>Código MD5: F4D17AE1A764F5B6EF448C452668DDD4<br>Data do término da análise: 20/07/2019 |
+| Wemake Tecnologia e Sistemas Ltda<br>Rod BR 101 Norte, 5800, Artur Lundgren II<br>Paulista/PE<br>CEP: 53.416-710 | 22.417.781/0001-57 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0282019<br>Nome: Percent Desktop<br>Versão: 7.0<br>Código MD5: 18e55dc99b7054d5041ea062f95e4e02<br>Data do término da análise: 25/07/2019 |
 
 BRUNO PESSANHA NEGRIS

@@ -39,4 +39,85 @@ ELY HARASAWA
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>DATA PREENCHIMENTO GESTÃO</p> 			</td> 			<td> 			<p>QUANTIDADE MENSAL DE VAGAS ACEITAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>Capela</p> 			</td> 			<td> 			<p>30/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>Murici</p> 			</td> 			<td> 			<p>03/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>Codajás</p> 			</td> 			<td> 			<p>15/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>São Gabriel da Cachoeira</p> 			</td> 			<td> 			<p>30/01/2020</p> 			</td> 			<td> 			<p>200</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AP</p> 			</td> 			<td> 			<p>Pedra Branca do Amapari</p> 			</td> 			<td> 			<p>24/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AP</p> 			</td> 			<td> 			<p>Cutias</p> 			</td> 			<td> 			<p>13/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AP</p> 			</td> 			<td> 			<p>Porto Grande</p> 			</td> 			<td> 			<p>09/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Boa Nova</p> 			</td> 			<td> 			<p>07/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Gavião</p> 			</td> 			<td> 			<p>29/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Glória</p> 			</td> 			<td> 			<p>03/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Ichu</p> 			</td> 			<td> 			<p>31/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Macarani</p> 			</td> 			<td> 			<p>28/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Maracás</p> 			</td> 			<td> 			<p>16/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Palmeiras</p> 			</td> 			<td> 			<p>13/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Rio Real</p> 			</td> 			<td> 			<p>08/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>São Gabriel</p> 			</td> 			<td> 			<p>06/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Tanquinho</p> 			</td> 			<td> 			<p>24/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>Catunda</p> 			</td> 			<td> 			<p>07/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>Guaraciaba do Norte</p> 			</td> 			<td> 			<p>10/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>Umari</p> 			</td> 			<td> 			<p>15/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CE</p> 			</td> 			<td> 			<p>Varjota</p> 			</td> 			<td> 			<p>30/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>Cidade Ocidental</p> 			</td> 			<td> 			<p>23/01/2020</p> 			</td> 			<td> 			<p>200</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GO</p> 			</td> 			<td> 			<p>Jaraguá</p> 			</td> 			<td> 			<p>09/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>Barão de Grajaú</p> 			</td> 			<td> 			<p>29/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>Dom Pedro</p> 			</td> 			<td> 			<p>10/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>Fortaleza dos Nogueiras</p> 			</td> 			<td> 			<p>08/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>Peri Mirim</p> 			</td> 			<td> 			<p>27/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>Santa Helena</p> 			</td> 			<td> 			<p>10/01/2020</p> 			</td> 			<td> 			<p>300</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>Candeias</p> 			</td> 			<td> 			<p>13/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>Carlos Chagas</p> 			</td> 			<td> 			<p>02/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>Curral de Dentro</p> 			</td> 			<td> 			<p>30/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>Monte Formoso</p> 			</td> 			<td> 			<p>23/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MG</p> 			</td> 			<td> 			<p>Palma</p> 			</td> 			<td> 			<p>10/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Acará</p> 			</td> 			<td> 			<p>13/01/2020</p> 			</td> 			<td> 			<p>600</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Prainha</p> 			</td> 			<td> 			<p>21/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Redenção</p> 			</td> 			<td> 			<p>07/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>São Félix do Xingu</p> 			</td> 			<td> 			<p>14/01/2020</p> 			</td> 			<td> 			<p>200</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>Tracuateua</p> 			</td> 			<td> 			<p>16/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>Cabaceiras</p> 			</td> 			<td> 			<p>29/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>Cajazeirinhas</p> 			</td> 			<td> 			<p>14/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>Lagoa Seca</p> 			</td> 			<td> 			<p>15/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>Pedras de Fogo</p> 			</td> 			<td> 			<p>27/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>Pedro Régis</p> 			</td> 			<td> 			<p>08/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>Riachão do Bacamarte</p> 			</td> 			<td> 			<p>28/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>São Bentinho</p> 			</td> 			<td> 			<p>14/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>São Mamede</p> 			</td> 			<td> 			<p>14/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>Sossêgo</p> 			</td> 			<td> 			<p>07/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>Vieirópolis</p> 			</td> 			<td> 			<p>20/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Carnaubeira da Penha</p> 			</td> 			<td> 			<p>20/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Itaquitinga</p> 			</td> 			<td> 			<p>06/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Jatobá</p> 			</td> 			<td> 			<p>08/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Tupanatinga</p> 			</td> 			<td> 			<p>23/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>Tuparetama</p> 			</td> 			<td> 			<p>08/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Alegrete do Piauí</p> 			</td> 			<td> 			<p>27/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Altos</p> 			</td> 			<td> 			<p>20/01/2020</p> 			</td> 			<td> 			<p>300</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Barra D'Alcântara</p> 			</td> 			<td> 			<p>08/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Canto do Buriti</p> 			</td> 			<td> 			<p>31/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Coronel José Dias</p> 			</td> 			<td> 			<p>30/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Itainópolis</p> 			</td> 			<td> 			<p>13/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Luís Correia</p> 			</td> 			<td> 			<p>24/01/2020</p> 			</td> 			<td> 			<p>300</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Monte Alegre do Piauí</p> 			</td> 			<td> 			<p>31/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Novo Oriente do Piauí</p> 			</td> 			<td> 			<p>06/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Piripiri</p> 			</td> 			<td> 			<p>06/01/2020</p> 			</td> 			<td> 			<p>200</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Porto</p> 			</td> 			<td> 			<p>09/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Várzea Grande</p> 			</td> 			<td> 			<p>07/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>Porciúncula</p> 			</td> 			<td> 			<p>06/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RN</p> 			</td> 			<td> 			<p>Encanto</p> 			</td> 			<td> 			<p>13/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RN</p> 			</td> 			<td> 			<p>Pedro Avelino</p> 			</td> 			<td> 			<p>10/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RN</p> 			</td> 			<td> 			<p>Serrinha dos Pintos</p> 			</td> 			<td> 			<p>16/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SE</p> 			</td> 			<td> 			<p>Pirambu</p> 			</td> 			<td> 			<p>08/01/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SE</p> 			</td> 			<td> 			<p>Poço Verde</p> 			</td> 			<td> 			<p>23/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>Cândido Mota</p> 			</td> 			<td> 			<p>07/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>Ilha Comprida</p> 			</td> 			<td> 			<p>16/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SP</p> 			</td> 			<td> 			<p>Itaberá</p> 			</td> 			<td> 			<p>07/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TO</p> 			</td> 			<td> 			<p>Rio Sono</p> 			</td> 			<td> 			<p>16/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TO</p> 			</td> 			<td> 			<p>São Bento do Tocantins</p> 			</td> 			<td> 			<p>08/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TO</p> 			</td> 			<td> 			<p>Sítio Novo do Tocantins</p> 			</td> 			<td> 			<p>30/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TO</p> 			</td> 			<td> 			<p>Tocantinópolis</p> 			</td> 			<td> 			<p>14/01/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TO</p> 			</td> 			<td> 			<p>Wanderlândia</p> 			</td> 			<td> 			<p>24/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TO</p> 			</td> 			<td> 			<p>Xambioá</p> 			</td> 			<td> 			<p>20/01/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | MUNICÍPIO | DATA PREENCHIMENTO GESTÃO | QUANTIDADE MENSAL DE VAGAS ACEITAS |
+| --- | --- | --- | --- |
+| AL | Capela | 30/01/2020 | 100 |
+| AL | Murici | 03/01/2020 | 150 |
+| AM | Codajás | 15/01/2020 | 150 |
+| AM | São Gabriel da Cachoeira | 30/01/2020 | 200 |
+| AP | Pedra Branca do Amapari | 24/01/2020 | 100 |
+| AP | Cutias | 13/01/2020 | 100 |
+| AP | Porto Grande | 09/01/2020 | 100 |
+| BA | Boa Nova | 07/01/2020 | 100 |
+| BA | Gavião | 29/01/2020 | 50 |
+| BA | Glória | 03/01/2020 | 100 |
+| BA | Ichu | 31/01/2020 | 100 |
+| BA | Macarani | 28/01/2020 | 100 |
+| BA | Maracás | 16/01/2020 | 150 |
+| BA | Palmeiras | 13/01/2020 | 100 |
+| BA | Rio Real | 08/01/2020 | 150 |
+| BA | São Gabriel | 06/01/2020 | 100 |
+| BA | Tanquinho | 24/01/2020 | 100 |
+| CE | Catunda | 07/01/2020 | 100 |
+| CE | Guaraciaba do Norte | 10/01/2020 | 150 |
+| CE | Umari | 15/01/2020 | 100 |
+| CE | Varjota | 30/01/2020 | 100 |
+| GO | Cidade Ocidental | 23/01/2020 | 200 |
+| GO | Jaraguá | 09/01/2020 | 150 |
+| MA | Barão de Grajaú | 29/01/2020 | 100 |
+| MA | Dom Pedro | 10/01/2020 | 150 |
+| MA | Fortaleza dos Nogueiras | 08/01/2020 | 100 |
+| MA | Peri Mirim | 27/01/2020 | 100 |
+| MA | Santa Helena | 10/01/2020 | 300 |
+| MG | Candeias | 13/01/2020 | 100 |
+| MG | Carlos Chagas | 02/01/2020 | 150 |
+| MG | Curral de Dentro | 30/01/2020 | 100 |
+| MG | Monte Formoso | 23/01/2020 | 50 |
+| MG | Palma | 10/01/2020 | 50 |
+| PA | Acará | 13/01/2020 | 600 |
+| PA | Prainha | 21/01/2020 | 150 |
+| PA | Redenção | 07/01/2020 | 100 |
+| PA | São Félix do Xingu | 14/01/2020 | 200 |
+| PA | Tracuateua | 16/01/2020 | 150 |
+| PB | Cabaceiras | 29/01/2020 | 50 |
+| PB | Cajazeirinhas | 14/01/2020 | 50 |
+| PB | Lagoa Seca | 15/01/2020 | 150 |
+| PB | Pedras de Fogo | 27/01/2020 | 150 |
+| PB | Pedro Régis | 08/01/2020 | 100 |
+| PB | Riachão do Bacamarte | 28/01/2020 | 50 |
+| PB | São Bentinho | 14/01/2020 | 50 |
+| PB | São Mamede | 14/01/2020 | 100 |
+| PB | Sossêgo | 07/01/2020 | 50 |
+| PB | Vieirópolis | 20/01/2020 | 50 |
+| PE | Carnaubeira da Penha | 20/01/2020 | 100 |
+| PE | Itaquitinga | 06/01/2020 | 100 |
+| PE | Jatobá | 08/01/2020 | 100 |
+| PE | Tupanatinga | 23/01/2020 | 150 |
+| PE | Tuparetama | 08/01/2020 | 100 |
+| PI | Alegrete do Piauí | 27/01/2020 | 50 |
+| PI | Altos | 20/01/2020 | 300 |
+| PI | Barra D'Alcântara | 08/01/2020 | 50 |
+| PI | Canto do Buriti | 31/01/2020 | 150 |
+| PI | Coronel José Dias | 30/01/2020 | 100 |
+| PI | Itainópolis | 13/01/2020 | 100 |
+| PI | Luís Correia | 24/01/2020 | 300 |
+| PI | Monte Alegre do Piauí | 31/01/2020 | 100 |
+| PI | Novo Oriente do Piauí | 06/01/2020 | 50 |
+| PI | Piripiri | 06/01/2020 | 200 |
+| PI | Porto | 09/01/2020 | 100 |
+| PI | Várzea Grande | 07/01/2020 | 100 |
+| RJ | Porciúncula | 06/01/2020 | 100 |
+| RN | Encanto | 13/01/2020 | 50 |
+| RN | Pedro Avelino | 10/01/2020 | 50 |
+| RN | Serrinha dos Pintos | 16/01/2020 | 50 |
+| SE | Pirambu | 08/01/2020 | 50 |
+| SE | Poço Verde | 23/01/2020 | 150 |
+| SP | Cândido Mota | 07/01/2020 | 100 |
+| SP | Ilha Comprida | 16/01/2020 | 100 |
+| SP | Itaberá | 07/01/2020 | 100 |
+| TO | Rio Sono | 16/01/2020 | 100 |
+| TO | São Bento do Tocantins | 08/01/2020 | 100 |
+| TO | Sítio Novo do Tocantins | 30/01/2020 | 100 |
+| TO | Tocantinópolis | 14/01/2020 | 150 |
+| TO | Wanderlândia | 24/01/2020 | 100 |
+| TO | Xambioá | 20/01/2020 | 100 |

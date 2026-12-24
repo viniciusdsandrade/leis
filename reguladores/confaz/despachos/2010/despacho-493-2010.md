@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Fundação Educacional Serra dos Órgãos - FESO
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Atual &amp; Original Software Ltda ME     </p>    </td>    <td>     <p>      11.754.229/0001-38     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  FSO0542010, nome: ORIGINAL_ECF, versão: 3.0, código MD-5:  c54b5f8729c875a6958164e31d894f6e     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Atual &amp; Original Software Ltda ME | 11.754.229/0001-38 | Laudo de Análise Funcional de PAF-ECF número FSO0542010, nome: ORIGINAL\_ECF, versão: 3.0, código MD-5: c54b5f8729c875a6958164e31d894f6e |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

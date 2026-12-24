@@ -21,7 +21,15 @@ PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso de suas atribuições conferi
 
 **Art. 1º** Os prazos para o desenvolvimento do Plano Anual de Contratações, no âmbito da Fundação Cultural Palmares, serão os estabelecidos nesta portaria, conforme definido a seguir:
 
-<table><tr></tr><tr><td><p>Atividade</p></td><td><p>data</p></td></tr><tr><td><p>inclusão dos itens para contratação, nos termos do Art. 5º da IN/SEGES/ME nº 01/2019</p></td><td><p> até o dia 10 de março </p></td></tr><tr><td><p>análise das demandas encaminhadas pelos setores requisitantes e, enviá-las para aprovação do Presidente da Fundação Cultural Palmares</p></td><td><p> até 30 de março de 2019 </p></td></tr><tr><td><p>o Plano Anual de Contratações deverá ser aprovado pelo Presidente da FCP, e enviado ao Ministério da Economia por meio do Sistema PGC</p></td><td><p> até 15 de abril de 2019 </p></td></tr><tr><td><p>inclusão, exclusão ou o redimensionamento, pelo Setor Requisitante, de itens do Plano visando sua adequação à proposta orçamentária</p></td><td><p> de 1º a 15 de setembro de 2019 </p></td></tr><tr><td><p>aprovação pelo presidente da FCP das alterações propostas pelos Setores requisitantes, e envio ao Ministério da Economia por meio do Sistema PGC</p></td><td><p> de 16 a 30 de setembro de 2019 </p></td></tr><tr><td><p>segundo momento para inclusão, exclusão ou o redimensionamento, pelo Setor Requisitante, de itens do Plano visando sua adequação à proposta orçamentária</p></td><td><p> de 16 a 20 de novembro de 2019 </p></td></tr><tr><td><p>segundo momento para aprovação pelo presidente da FCP das alterações propostas pelos Setores requisitantes, e envio ao Ministério da Economia por meio do Sistema PGC</p></td><td><p> de 21 a 30 de novembro de 2019 </p></td></tr></table>
+| Atividade | data |
+| --- | --- |
+| inclusão dos itens para contratação, nos termos do Art. 5º da IN/SEGES/ME nº 01/2019 | até o dia 10 de março |
+| análise das demandas encaminhadas pelos setores requisitantes e, enviá-las para aprovação do Presidente da Fundação Cultural Palmares | até 30 de março de 2019 |
+| o Plano Anual de Contratações deverá ser aprovado pelo Presidente da FCP, e enviado ao Ministério da Economia por meio do Sistema PGC | até 15 de abril de 2019 |
+| inclusão, exclusão ou o redimensionamento, pelo Setor Requisitante, de itens do Plano visando sua adequação à proposta orçamentária | de 1º a 15 de setembro de 2019 |
+| aprovação pelo presidente da FCP das alterações propostas pelos Setores requisitantes, e envio ao Ministério da Economia por meio do Sistema PGC | de 16 a 30 de setembro de 2019 |
+| segundo momento para inclusão, exclusão ou o redimensionamento, pelo Setor Requisitante, de itens do Plano visando sua adequação à proposta orçamentária | de 16 a 20 de novembro de 2019 |
+| segundo momento para aprovação pelo presidente da FCP das alterações propostas pelos Setores requisitantes, e envio ao Ministério da Economia por meio do Sistema PGC | de 21 a 30 de novembro de 2019 |
 
 **Art. 2º** A Coordenação Geral de Gestão Interna será o órgão responsável pela análise e validação das demandas encaminhadas pelos Setores Requisitantes.
 

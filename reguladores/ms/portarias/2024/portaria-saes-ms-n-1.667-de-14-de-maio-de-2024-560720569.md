@@ -41,7 +41,15 @@ TRANSPLANTE DE RIM: 24.08
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 02 MG 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Biocor Hospital de Doenças Cardiovasculares LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ : 20.294.088/0001-09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2695634</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Alameda da Serra, nº 217, Bairro: Vila da Serra, Nova Lima/MG, CEP: 34.000-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 02 MG 13
+
+I - denominação: Biocor Hospital de Doenças Cardiovasculares LTDA
+
+II - CNPJ : 20.294.088/0001-09
+
+III - CNES: 2695634
+
+IV - endereço: Avenida Alameda da Serra, nº 217, Bairro: Vila da Serra, Nova Lima/MG, CEP: 34.000-000.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -51,7 +59,35 @@ TRANSPLANTE DE RIM: 24.08
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 02 MG 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Helcio Antonio Tavares Filho, nefrologista, CRM 18516-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Paulo Cesar Viegas Martins, urologista, CRM 26125-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Renato Teixeira Penna Mascarenhas, urologista, CRM 26073-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Bernardo Xavier Lima, urologista, CRM 23656-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Leonardo Ferber Drumond, cirurgião cardiovascular, CRM 24985-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Ektor Correia Vrandecic, cirurgião cardiovascular, CRM 33067-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Michele Hostalacio Duarte, nefrologista, CRM 28196-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII- membro: Carlos Eduardo Corradi Fonseca, urologista, CRM 11193-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Daniel Xavier Lima, urologista, CRM 33695-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Lucas Mendes Nogueira Nogueira, urologista, CRM 32117-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Mario Soto Júnior, urologista, CRM 22824-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Bayard Gontijo Filho, cirurgião cardiovascular, CRM 6272-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Fernando Antonio Fantini, cirurgião cardiovascular, CRM 8222-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Sylvia Aparecida Dias Turani, nefrologista, CRM 66945-MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 02 MG 36
+
+I - responsável técnico: Helcio Antonio Tavares Filho, nefrologista, CRM 18516-MG;
+
+II - membro: Paulo Cesar Viegas Martins, urologista, CRM 26125-MG;
+
+III - membro: Renato Teixeira Penna Mascarenhas, urologista, CRM 26073-MG;
+
+IV - membro: Bernardo Xavier Lima, urologista, CRM 23656-MG;
+
+V - membro: Leonardo Ferber Drumond, cirurgião cardiovascular, CRM 24985-MG;
+
+VI - membro: Ektor Correia Vrandecic, cirurgião cardiovascular, CRM 33067-MG;
+
+VII - membro: Michele Hostalacio Duarte, nefrologista, CRM 28196-MG;
+
+VIII- membro: Carlos Eduardo Corradi Fonseca, urologista, CRM 11193-MG;
+
+IX - membro: Daniel Xavier Lima, urologista, CRM 33695-MG;
+
+X - membro: Lucas Mendes Nogueira Nogueira, urologista, CRM 32117-MG;
+
+XI - membro: Mario Soto Júnior, urologista, CRM 22824-MG;
+
+XII - membro: Bayard Gontijo Filho, cirurgião cardiovascular, CRM 6272-MG;
+
+XIII - membro: Fernando Antonio Fantini, cirurgião cardiovascular, CRM 8222-MG;
+
+XIV - membro: Sylvia Aparecida Dias Turani, nefrologista, CRM 66945-MG.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -59,7 +95,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 00 RJ 38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Sérgio Kandelman, oftalmologista, CRM 551856-RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 00 RJ 38
+
+I - responsável técnico: Sérgio Kandelman, oftalmologista, CRM 551856-RJ.
 
 **Art. 4º** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimento de saúde - terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -29,4 +29,7 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>PROPOSTA</p></td><td><p>CÓD.</p><p>EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td></tr><tr><td><p>SP</p></td><td><p>SÃO PAULO</p></td><td><p>FUNDO ESTADUAL DE SAÚDE - FUNDES</p></td><td><p>36000195796201800</p></td><td><p>24240007</p></td><td><p>100.000,00</p></td><td><p>100.000,00</p></td><td><p>10122201545250001</p></td><td><p>PT Nº 1.524/GM/MS, de 29/05/2018</p></td></tr><tr><td><p>GO</p></td><td><p>BOM JARDIM DE GOIAS</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000185534201800</p></td><td><p>28340002</p></td><td><p>300.000,00</p></td><td><p>300.000,00</p></td><td><p>10122201545250052</p></td><td><p>1.325/GM/MS, de 03/05/2018</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | PROPOSTA | CÓD.<br>EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA | PORTARIA DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | SÃO PAULO | FUNDO ESTADUAL DE SAÚDE - FUNDES | 36000195796201800 | 24240007 | 100.000,00 | 100.000,00 | 10122201545250001 | PT Nº 1.524/GM/MS, de 29/05/2018 |
+| GO | BOM JARDIM DE GOIAS | FUNDO MUNICIPAL DE SAÚDE | 36000185534201800 | 28340002 | 300.000,00 | 300.000,00 | 10122201545250052 | 1.325/GM/MS, de 03/05/2018 |

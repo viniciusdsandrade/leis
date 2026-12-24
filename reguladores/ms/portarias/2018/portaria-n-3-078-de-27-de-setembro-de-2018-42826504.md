@@ -49,4 +49,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Opção</p></td><td><p>CÓD</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>MG</p></td><td><p>Sarzedo</p></td><td><p>316553</p></td><td><p>5922313</p></td><td><p>16637</p></td><td><p>III</p></td><td><p>82.04</p></td><td><p>25000.122707/2018-34</p></td><td><p>R$ 1.200.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Opção | CÓD | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Sarzedo | 316553 | 5922313 | 16637 | III | 82.04 | 25000.122707/2018-34 | R$ 1.200.000,00 | Municipal |

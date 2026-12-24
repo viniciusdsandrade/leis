@@ -29,7 +29,9 @@ PROTOCOLO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO<br> NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>43.1</p> </td> <td> <p>4818.90.90</p> </td> <td> <p>Toalhas de cozinha (papel toalha de uso doméstico)</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO<br>NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 43.1 | 4818.90.90 | Toalhas de cozinha (papel toalha de uso doméstico) |
 
 “.
 

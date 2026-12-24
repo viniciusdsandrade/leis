@@ -29,7 +29,13 @@ baixado_em: 2026-11-23
 
 **“ANEXO ÚNICO**
 
-<table><tr><td>      <p>               <strong>         Código NCM/SH         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         Descrição         </strong></p><p></p>                          </td>     <td>      <p>               <strong>         MVA (%) ORIGINAL         </strong></p><p></p>                          </td>    </tr><tr><td>      <p>               8712.00        </p><p></p>                  </td>     <td>      <p>               Bicicletas    e outros ciclos (incluídos os triciclos) sem motor.        </p><p></p>                  </td>     <td>      <p>               47,00        </p><p></p>                  </td>    </tr><tr><td>      <p>               4011.50.00        </p><p></p>                  </td>     <td>      <p>               Pneus    novos de borracha dos tipos utilizados em bicicletas        </p><p></p>                  </td>     <td>      <p>               64,67        </p><p></p>                  </td>    </tr><tr><td>      <p>               4013.20.00        </p><p></p>                  </td>     <td>      <p>               Câmaras    de ar de borracha novas dos tipos utilizados em bicicletas        </p><p></p>                  </td>     <td>      <p>               64,67        </p><p></p>                  </td>    </tr><tr><td>      <p>               8512.10.00        </p><p></p>                  </td>     <td>      <p>               Aparelhos    de iluminação ou de sinalização visual dos tipos utilizados em bicicletas        </p><p></p>                  </td>     <td>      <p>               64,67        </p><p></p>                  </td>    </tr><tr><td>      <p>               8714.9        </p><p></p>                  </td>     <td>      <p>               Partes e    acessórios das bicicletas        </p><p></p>                  </td>     <td>      <p>               64,67        </p><p></p>                  </td>    </tr></table>
+| **Código NCM/SH** | **Descrição** | **MVA (%) ORIGINAL** |
+| --- | --- | --- |
+| 8712.00 | Bicicletas e outros ciclos (incluídos os triciclos) sem motor. | 47,00 |
+| 4011.50.00 | Pneus novos de borracha dos tipos utilizados em bicicletas | 64,67 |
+| 4013.20.00 | Câmaras de ar de borracha novas dos tipos utilizados em bicicletas | 64,67 |
+| 8512.10.00 | Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas | 64,67 |
+| 8714.9 | Partes e acessórios das bicicletas | 64,67 |
 
 ”
 

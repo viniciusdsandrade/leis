@@ -29,11 +29,17 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LINX SISTEMAS E CONSULTORIA LTDA.</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3322014, nome: P2K Retail Suite, versão: B20V001, código MD-5:</p> <p>BA5F7A0704FFD7F24336D860D4323F15</p> <p>*COMPONENTE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA. | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número: POL3322014, nome: P2K Retail Suite, versão: B20V001, código MD-5:<br>BA5F7A0704FFD7F24336D860D4323F15<br>\*COMPONENTE |
 
 2\. Instituto de Tecnologia do Paraná - Tecpar
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>MAXHOTEL SOLUÇÕES INTEGRADAS PARA HOTELARIA LTDA - EPP</p> </td> <td> <p> </p> <p>03.238.983/0001-97</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número TEC0012015, nome: HMAX, versão: 2015, código MD-5:</p> <p>54A23511A36453DEDD5EC443CF39D030</p> </td> </tr><tr><td> <p> </p> <p>GDSOFT SOLUÇÕES EM INFORMÁTICA LTDA - ME</p> </td> <td> <p> </p> <p>09.080.001/0001-68</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número TEC0022015, nome: GODSOFT PAF, versão: 1.00.00, código MD-5:</p> <p>B25E592F2333EC21684D1D1A932DECCC</p> </td> </tr><tr><td> <p> </p> <p>ARAMO DESENVOLVIMENTO DE SISTEMAS LTDA - ME</p> </td> <td> <p> </p> <p>15.762.500/0001-38</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número TEC0352014, nome: MasterBox, versão: 2.6.0.0, código MD-5:</p> <p>18339E28196B8E46B6F5D0D57C95E295</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MAXHOTEL SOLUÇÕES INTEGRADAS PARA HOTELARIA LTDA - EPP | 03.238.983/0001-97 | Laudo de Análise Funcional de PAF-ECF número TEC0012015, nome: HMAX, versão: 2015, código MD-5:<br>54A23511A36453DEDD5EC443CF39D030 |
+| GDSOFT SOLUÇÕES EM INFORMÁTICA LTDA - ME | 09.080.001/0001-68 | Laudo de Análise Funcional de PAF-ECF número TEC0022015, nome: GODSOFT PAF, versão: 1.00.00, código MD-5:<br>B25E592F2333EC21684D1D1A932DECCC |
+| ARAMO DESENVOLVIMENTO DE SISTEMAS LTDA - ME | 15.762.500/0001-38 | Laudo de Análise Funcional de PAF-ECF número TEC0352014, nome: MasterBox, versão: 2.6.0.0, código MD-5:<br>18339E28196B8E46B6F5D0D57C95E295 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

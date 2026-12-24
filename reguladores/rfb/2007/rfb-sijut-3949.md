@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3949/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3949/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3949"
-sha256_texto: "82a0ce63095855475273103143aa9cb9de1b0286e65c8e16e9b6ce1abacbb7f4"
+sha256_texto: "4c07a916fa2c5de777620f40432d0359e236cf26f46b49a1a84d17a1b26b5919"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 19, de 26 de junho de 2007
@@ -27,7 +27,9 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que l
 
 CLASSE FISCAL EMBALAGEM MARCA COMERCIAL VERSÃO VIGÊNCIA I MAÇO DJARUM BALI MENTHOL 22/05/2007
 
-<table>    <tbody>      <tr>        <td>          <p>CLASSE           FISCAL</p>          <div>          </div>        </td>        <td>          <p>EMBALAGEM</p>          <div>          </div>        </td>        <td>          <p>MARCA           COMERCIAL</p>          <div>          </div>        </td>        <td>          <p>VERSÃO</p>          <div>          </div>        </td>        <td>          <p>VIGÊNCIA</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I</p>          <div>          </div>        </td>        <td>          <p>MAÇO</p>          <div>          </div>        </td>        <td>          <p>DJARUM           BALI</p>          <div>          </div>        </td>        <td>          <p>MENTHOL</p>          <div>          </div>        </td>        <td>          <p>22/05/2007</p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| CLASSE FISCAL | EMBALAGEM | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| I | MAÇO | DJARUM BALI | MENTHOL | 22/05/2007 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

@@ -23,9 +23,15 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso da atribuição que lhe confere 
 
 **Art. 2º** Os quadros societário e diretivo da cessionária, após a operação realizada, ficarão assim constituídos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>COTAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniel Pinheiro Farias</p></td>      <td rowspan="1" colspan="1"><p>450</p></td>      <td rowspan="1" colspan="1"><p>450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valéria Farias Morais</p></td>      <td rowspan="1" colspan="1"><p>44.550</p></td>      <td rowspan="1" colspan="1"><p>44.550,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>45.000</p></td>      <td rowspan="1" colspan="1"><p>45.000,00</p></td>     </tr>    </tbody>   </table>
+| NOME | COTAS | VALOR - R$ |
+| --- | --- | --- |
+| Daniel Pinheiro Farias | 450 | 450,00 |
+| Valéria Farias Morais | 44.550 | 44.550,00 |
+| TOTAL | 45.000 | 45.000,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valéria Farias Morais</p></td>      <td rowspan="1" colspan="1"><p>Administradora</p></td>     </tr>    </tbody>   </table>
+| NOME | CARGO |
+| --- | --- |
+| Valéria Farias Morais | Administradora |
 
 **Art. 3º** A execução do serviço de radiodifusão, cuja outorga é transferida por esta Portaria, reger-se-á de acordo com o Código Brasileiro de Telecomunicações, leis subsequentes e seus regulamentos.
 

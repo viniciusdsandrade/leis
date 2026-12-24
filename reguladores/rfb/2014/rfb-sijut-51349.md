@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51349/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51349/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51349"
-sha256_texto: "ebdd326a6524ec84c05d2e32aadc7f2e711fbddfeabbf7aa10a6561019e78edb"
+sha256_texto: "b7d999898c2e80d9562365b16f3d16de843d9e015ca8da1947108a5fbab866f9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 11, de 2 de abril de 2014
@@ -25,7 +25,9 @@ TEX O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuiçõe
 
 – Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>RAZÃO SOCIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>34.168.997/0001-05</p>    </td>    <td>    <p>PALHETA REFEIÇÕES COLETIVAS LTDA</p>    </td>    <td>    <p>10580.720103/2014-73</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 34.168.997/0001-05 | PALHETA REFEIÇÕES COLETIVAS LTDA | 10580.720103/2014-73 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

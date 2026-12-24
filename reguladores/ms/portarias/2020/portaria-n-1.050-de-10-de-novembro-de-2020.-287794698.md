@@ -39,7 +39,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 18 PR 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Clínica de Olhos Oftalmocenter / Clínica e Hospital de Olhos Oftalmocenter S S EPP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 03.766.506/0001-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2587149</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Tiradentes nº 1096, Bairro: Zona 2, Maringá/PR , CEP: 87.013-260.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 18 PR 03
+
+I - denominação: Clínica de Olhos Oftalmocenter / Clínica e Hospital de Olhos Oftalmocenter S S EPP
+
+II - CNPJ: 03.766.506/0001-02
+
+III - CNES: 2587149
+
+IV - endereço: Avenida Tiradentes nº 1096, Bairro: Zona 2, Maringá/PR , CEP: 87.013-260.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -47,7 +55,13 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 18 PR 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Laurinda Meneguette, oftalmologista, CRM 26676 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Ricardo Eizi Tokunaga, oftalmologista, CRM 22355 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Tharcila Breginski da Rocha, oftalmologista, CRM 25384 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 18 PR 03
+
+I - responsável técnico: Laurinda Meneguette, oftalmologista, CRM 26676 - PR;
+
+II - membro: Ricardo Eizi Tokunaga, oftalmologista, CRM 22355 - PR;
+
+III - membro: Tharcila Breginski da Rocha, oftalmologista, CRM 25384 - PR.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

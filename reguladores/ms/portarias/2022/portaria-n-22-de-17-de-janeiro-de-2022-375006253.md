@@ -43,7 +43,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 07 MG 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Banco de Olhos do Hospital das Clínicas da Universidade Federal de Uberlândia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 25.648.387/0001-18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2146339</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Av. Pará, n° 1.720, Bairro: Umuarama, Uberlândia/MG, CEP: 38.405-320.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 07 MG 04
+
+I - Denominação: Banco de Olhos do Hospital das Clínicas da Universidade Federal de Uberlândia
+
+II - CNPJ: 25.648.387/0001-18
+
+III - CNES: 2146339
+
+IV - Endereço: Av. Pará, n° 1.720, Bairro: Umuarama, Uberlândia/MG, CEP: 38.405-320.
 
 **Art. 2º** Fica concedida autorização ao Banco de Tecido Ocular Humano do estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 07 MG 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital de Clínicas de Uberlândia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 25.648.387/0001-18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2146355</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Av. Pará, n° 1.720, Bairro: Umuarama, Uberlândia/MG, CEP: 38.405-320.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 07 MG 04
+
+I - Denominação: Hospital de Clínicas de Uberlândia
+
+II - CNPJ: 25.648.387/0001-18
+
+III - CNES: 2146355
+
+IV - Endereço: Av. Pará, n° 1.720, Bairro: Umuarama, Uberlândia/MG, CEP: 38.405-320.
 
 **Parágrafo único.** A autorização concedida por meio desta Portaria terá validade até outubro/2023, considerando que a autorização já havia sido dada na Portaria SAES/MS nº 1.166, de 7 de outubro de 2019.
 

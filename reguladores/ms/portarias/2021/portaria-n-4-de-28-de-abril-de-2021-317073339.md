@@ -29,21 +29,30 @@ Considerando o constante dos autos do processo nº 25000.058179/2021-58, resolve
 
 Doctor Clin Operadora de Planos de Saúde Ltda. - ANS nº 34.968-2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Viviane dos Santos Couto Negrini</p></td>      <td rowspan="1" colspan="1"><p>019.308.800-22</p></td>      <td rowspan="1" colspan="1"><p>COREN - RS 000.566.899</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Viviane dos Santos Couto Negrini | 019.308.800-22 | COREN - RS 000.566.899 |
 
 Postal Saúde - Caixa de Assistência e Saúde dos Empregados dos Correios - ANS 41.913-3
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Vicente Teodoro Gomes da Silva</p></td>      <td rowspan="1" colspan="1"><p>480.010.311-87</p></td>      <td rowspan="1" colspan="1"><p>CRM - DF 011707</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| João Vicente Teodoro Gomes da Silva | 480.010.311-87 | CRM - DF 011707 |
 
 Centro Clínico Gaúcho Ltda. - ANS 39.280-4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Debora Aparecida Chiamulera</p></td>      <td rowspan="1" colspan="1"><p>022.336.779-60</p></td>      <td rowspan="1" colspan="1"><p>COREN - RS 000.097.073</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nicole Martins Soares</p></td>      <td rowspan="1" colspan="1"><p>026.023.730-28</p></td>      <td rowspan="1" colspan="1"><p>COREN - RS 000.429.400</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Debora Aparecida Chiamulera | 022.336.779-60 | COREN - RS 000.097.073 |
+| Nicole Martins Soares | 026.023.730-28 | COREN - RS 000.429.400 |
 
 **Art. 2º** - Descadastrar o profissional de saúde, da atribuição de auditor da Operadora de Planos e Seguros de Saúde abaixo relacionado:
 
 Postal Saúde - Caixa de Assistência e Saúde dos Empregados dos Correios - ANS 41.913-3
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cláudia Ramos de Miranda</p></td>      <td rowspan="1" colspan="1"><p>981.801.691-20</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF |
+| --- | --- |
+| Cláudia Ramos de Miranda | 981.801.691-20 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

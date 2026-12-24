@@ -35,4 +35,12 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COMPONENTE</p></td>      <td rowspan="1" colspan="1"><p>VALOR MENSAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pré fixado</p></td>      <td rowspan="1" colspan="1"><p>4.884.170,21</p></td>      <td rowspan="1" colspan="1"><p>58.610.042,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Incentivo de Integração ao Sistema Único de Saúde -INTEGRASUS</p></td>      <td rowspan="1" colspan="1"><p>111.159,88</p></td>      <td rowspan="1" colspan="1"><p>1.333.918,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Incentivo MS (recursos federais incorporados ao Teto Financeiro de Média e Alta Complexidade do Município de Salvador, destinados à Associação Obras Sociais Irmã Dulce - Hospital Santo Antônio)</p></td>      <td rowspan="1" colspan="1"><p>855.000,00</p></td>      <td rowspan="1" colspan="1"><p>10.260.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Incentivo de Adesão à Contratualização - IAC</p></td>      <td rowspan="1" colspan="1"><p>650.896,22</p></td>      <td rowspan="1" colspan="1"><p>7.810.754,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Subtotal Pré Fixado</p></td>      <td rowspan="1" colspan="1"><p>6.501.226,31</p></td>      <td rowspan="1" colspan="1"><p>78.014.715,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alta Complexidade</p></td>      <td rowspan="1" colspan="1"><p>1.002.969,91</p></td>      <td rowspan="1" colspan="1"><p>12.035.638,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>7.504.196,22</p></td>      <td rowspan="1" colspan="1"><p>90.050.354,64</p></td>     </tr>    </tbody>   </table>
+| COMPONENTE | VALOR MENSAL (R$) | VALOR ANUAL (R$) |
+| --- | --- | --- |
+| Pré fixado | 4.884.170,21 | 58.610.042,52 |
+| Incentivo de Integração ao Sistema Único de Saúde -INTEGRASUS | 111.159,88 | 1.333.918,56 |
+| Incentivo MS (recursos federais incorporados ao Teto Financeiro de Média e Alta Complexidade do Município de Salvador, destinados à Associação Obras Sociais Irmã Dulce - Hospital Santo Antônio) | 855.000,00 | 10.260.000,00 |
+| Incentivo de Adesão à Contratualização - IAC | 650.896,22 | 7.810.754,64 |
+| Subtotal Pré Fixado | 6.501.226,31 | 78.014.715,72 |
+| Alta Complexidade | 1.002.969,91 | 12.035.638,92 |
+| Total Geral | 7.504.196,22 | 90.050.354,64 |

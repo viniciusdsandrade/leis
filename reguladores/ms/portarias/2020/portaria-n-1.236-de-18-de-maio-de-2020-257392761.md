@@ -51,4 +51,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>Nº TOTAL DE LEITOS</p></td><td><p>VALOR CUSTEIO DIÁRIA COVID-19 (MÊS)</p></td><td><p>VALOR</p><p>R$</p></td></tr><tr><td><p>MT</p></td><td><p>510000</p></td><td><p>CÁCERES</p></td><td><p>HOSPITAL SÃO LUIZ</p></td><td><p>2395037</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>5</p></td><td><p>5</p></td><td><p>240.000,00</p></td><td><p>720.000,00</p></td></tr><tr><td></td><td><p>510795</p></td><td><p>TANGARÁ DA SERRA</p></td><td><p>HOSPITAL MUNICIPAL ARLETE DAISY CICHETTI DE BRITO</p></td><td><p>2767384</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>8</p></td><td><p>8</p></td><td><p>384.000,00</p></td><td><p>1.152.000,00</p></td></tr><tr><td><p>TOTAL R$</p></td><td><p>13</p></td><td><p>13</p></td><td><p></p></td><td><p>1.872.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | Nº TOTAL DE LEITOS | VALOR CUSTEIO DIÁRIA COVID-19 (MÊS) | VALOR<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | 510000 | CÁCERES | HOSPITAL SÃO LUIZ | 2395037 | ESTADUAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 5 | 5 | 240.000,00 | 720.000,00 |
+|  | 510795 | TANGARÁ DA SERRA | HOSPITAL MUNICIPAL ARLETE DAISY CICHETTI DE BRITO | 2767384 | MUNICIPAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 8 | 8 | 384.000,00 | 1.152.000,00 |
+| TOTAL R$ | 13 | 13 |  | 1.872.000,00 |  |  |  |  |  |  |  |

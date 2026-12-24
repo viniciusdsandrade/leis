@@ -39,13 +39,21 @@ PULMÃO: 24.10
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 21 RJ 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Alexandre Pinto Cardoso, pneumologista, CRM 52167906 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Carlos Galhardo Junior, anestesiologista, CRM 52588954 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Alexandre Rouge Felipe, intensivista e cardiologista, CRM 52667757 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 21 RJ 17
+
+III - membro: Alexandre Pinto Cardoso, pneumologista, CRM 52167906 - RJ;
+
+IV - membro: Carlos Galhardo Junior, anestesiologista, CRM 52588954 - RJ;
+
+VI - membro: Alexandre Rouge Felipe, intensivista e cardiologista, CRM 52667757 - RJ.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada pelo art. 2º da Portaria SAES/MS nº 104, de 2 de fevereiro de 2021, publicada no Diário Oficial da União nº 25, de 5 de fevereiro de 2021, seção 1, página 192, o membro a seguir:
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 72 14 SP 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Flávio Takaoka, anestesiologista, CRM 31745 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 72 14 SP 05
+
+VIII - membro: Flávio Takaoka, anestesiologista, CRM 31745 - SP.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

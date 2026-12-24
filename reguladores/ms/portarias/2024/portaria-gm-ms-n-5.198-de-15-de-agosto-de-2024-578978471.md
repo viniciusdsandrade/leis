@@ -43,4 +43,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código do IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Nº Propostas SAIPS</p></td>      <td rowspan="1" colspan="1"><p>Tipo CAPS</p></td>      <td rowspan="1" colspan="1"><p>Parcela única</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>432380</p></td>      <td rowspan="1" colspan="1"><p>Xangri-lá</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>200920</p></td>      <td rowspan="1" colspan="1"><p>CAPS I</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | Código do IBGE | Município | Gestão | Nº Propostas SAIPS | Tipo CAPS | Parcela única |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | 432380 | Xangri-lá | Municipal | 200920 | CAPS I | R$ 20.000,00 |

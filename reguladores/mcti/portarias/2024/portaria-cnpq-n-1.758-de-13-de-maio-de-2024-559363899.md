@@ -23,7 +23,10 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e remessa de dados científicos estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Robert George Martin Spencer</p></td>      <td rowspan="1" colspan="1"><p>Inglesa</p></td>      <td rowspan="1" colspan="1"><p>Florida State University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Martin Roman Kurek</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>Florida State University</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Robert George Martin Spencer | Inglesa | Florida State University |
+| Martin Roman Kurek | Americana | Florida State University |
 
 **Art. 3º** As atividades de coleta e remessa com finalidade científica têm ATO de anuência prévia nº 59 do Conselho de Defesa Nacional (CDN), publicado no Diário Oficial da União em 9 de maio de 2024, na Seção 1, página 2, para as seguintes localidades (UF - município - latitude/longitude):
 

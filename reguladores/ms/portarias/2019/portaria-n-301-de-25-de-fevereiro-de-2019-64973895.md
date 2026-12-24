@@ -39,7 +39,12 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>Nº Proposta SAIPS</p></td><td><p>77614</p></td></tr><tr><td><p>Município</p></td><td><p>Lages</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Hospital Geral e Maternidade Tereza Ramos</p></td></tr><tr><td><p>CNES</p></td><td><p>2504332</p></td></tr><tr><td><p>Código de Habilitação</p></td><td><p>14.15</p></td></tr></table>
+| Nº Proposta SAIPS | 77614 |
+| --- | --- |
+| Município | Lages |
+| Estabelecimento de Saúde | Hospital Geral e Maternidade Tereza Ramos |
+| CNES | 2504332 |
+| Código de Habilitação | 14.15 |
 
 **Parágrafo único.** O estabelecimento de saúde está sujeito à avaliação por técnicos da Secretaria de Atenção à Saúde (SAS/MS) e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, poderá ter suspensos os efeitos de sua habilitação.
 

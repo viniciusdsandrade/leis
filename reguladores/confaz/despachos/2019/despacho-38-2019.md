@@ -27,10 +27,14 @@ I - Não constatado “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LINX Sistemas e Consultoria Ltda</p> <p>Avenida Doutora Ruth Cardoso, 7221, Pinheiros</p> <p>São Paulo/SP</p> <p>CEP: 05.425-902</p> </td> <td> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0062019</p> <p>Nome: SOFTPHARMA</p> <p>Versão: 3.2</p> <p>Código MD5: a0b3782152c55b44feddd546bdb37f21</p> <p>Data do término da análise: 09/05/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX Sistemas e Consultoria Ltda<br>Avenida Doutora Ruth Cardoso, 7221, Pinheiros<br>São Paulo/SP<br>CEP: 05.425-902 | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0062019<br>Nome: SOFTPHARMA<br>Versão: 3.2<br>Código MD5: a0b3782152c55b44feddd546bdb37f21<br>Data do término da análise: 09/05/2019 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Alsti Soluções em Tecnologia Eireli</p> <p>Rua Coelho Neto, Sala 201, Edifício Suzana, Santa Rita</p> <p>Brusque/SC</p> <p>CEP: 88.352-125</p> </td> <td> <p>29.093.314/0001-68</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3192019</p> <p>Nome: ALSTI_PDV</p> <p>Versão: 1.0.0.0</p> <p>Código MD5: 4D0A9A50B78AEAA7477437506E5665E9</p> <p>Data do término da análise: 19/06/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Alsti Soluções em Tecnologia Eireli<br>Rua Coelho Neto, Sala 201, Edifício Suzana, Santa Rita<br>Brusque/SC<br>CEP: 88.352-125 | 29.093.314/0001-68 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3192019<br>Nome: ALSTI\_PDV<br>Versão: 1.0.0.0<br>Código MD5: 4D0A9A50B78AEAA7477437506E5665E9<br>Data do término da análise: 19/06/2019 |
 
 BRUNO PESSANHA NEGRIS

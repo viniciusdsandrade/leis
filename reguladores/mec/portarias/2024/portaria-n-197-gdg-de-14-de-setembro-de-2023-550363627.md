@@ -23,6 +23,10 @@ I - Homologar o Resultado Final do Processo Seletivo Simplificado destinado à C
 
 Curso/Disciplina: Biologia - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12445</p></td>      <td rowspan="1" colspan="1"><p>GEOVANA POTON ARCOBELI COLA</p></td>      <td rowspan="1" colspan="1"><p>86,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12418</p></td>      <td rowspan="1" colspan="1"><p>RICARDO JOSÉ LAVITSCHKA</p></td>      <td rowspan="1" colspan="1"><p>86,40</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12429</p></td>      <td rowspan="1" colspan="1"><p>YREXAM RODRIGUES DE SOUZA RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>75,30</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 12445 | GEOVANA POTON ARCOBELI COLA | 86,60 | 1º |
+| 12418 | RICARDO JOSÉ LAVITSCHKA | 86,40 | 2º |
+| 12429 | YREXAM RODRIGUES DE SOUZA RIBEIRO | 75,30 | 3º |
 
 GIBSON DALL'ORTO MUNIZ DA SILVA

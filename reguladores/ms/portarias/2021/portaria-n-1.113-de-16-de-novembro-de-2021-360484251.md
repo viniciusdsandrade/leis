@@ -33,7 +33,16 @@ Considerando a avaliação técnica da Coordenação de Saúde das Mulheres - CO
 
 **Art. 1º** Fica habilitado, como Serviço Hospitalar de Referência em Gestação de Alto Risco (GAR), Tipo I, o estabelecimento de saúde a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº Proposta SAIPS</p></td>      <td rowspan="1" colspan="1"><p>19033</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO MORATO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>3028399</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>46374500013920</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estabelecimento</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL ESTADUAL PROF CARLOS DA SILVA LACAZ FCO MORATO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível de Referência</p></td>      <td rowspan="1" colspan="1"><p>Tipo I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>14.13</p></td>     </tr>    </tbody>   </table>
+| UF | SP |
+| --- | --- |
+| Nº Proposta SAIPS | 19033 |
+| Município | FRANCISCO MORATO |
+| CNES | 3028399 |
+| CNPJ | 46374500013920 |
+| Estabelecimento | HOSPITAL ESTADUAL PROF CARLOS DA SILVA LACAZ FCO MORATO |
+| Gestão | Estadual |
+| Nível de Referência | Tipo I |
+| Código de Habilitação | 14.13 |
 
 **§ 1º** O custeio dos serviços decorrentes da referida habilitação será financiado com recursos do limite financeiro de Média e Alta Complexidade (MAC), do Estado de São Paulo, considerando que o estabelecimento de saúde não está contemplado no PAR-RC como referência regional para atenção a Gestação de Alto Risco.
 

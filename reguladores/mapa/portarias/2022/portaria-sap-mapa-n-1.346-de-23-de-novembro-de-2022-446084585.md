@@ -33,10 +33,18 @@ ANDREIA LINS RIBAS
 
 RELAÇÃO DAS EMBARCAÇÕES DE PESCA DA REGIÃO NORTE E DO NORDESTE QUE NÃO ATENDERAM OS CRITÉRIOS PARA CONCESSÃO DE AUTORIZAÇÃO DE PESCA NO ÂMBITO DO EDITAL DE 3 DE OUTUBRO DE 2019, DO MINISTÉRIO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO, DE ACORDO COM O ART.12 DA PORTARIA Nº 248, DE 16 DE OUTUBRO DE 2020 DA SECRETARIA DE AQUICULTURA E PESCADO MINISTÉRIO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do Processo administrativo</p></td>      <td rowspan="1" colspan="1"><p>Nome da embarcação</p></td>      <td rowspan="1" colspan="1"><p>Título de Inscrição de Embarcação</p></td>      <td rowspan="1" colspan="1"><p>Nº do RGP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21000.073907/2019-86</p></td>      <td rowspan="1" colspan="1"><p>PEDRO HENRIQUE SII</p></td>      <td rowspan="1" colspan="1"><p>162-002412-8</p></td>      <td rowspan="1" colspan="1"><p>CE-0030733-5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21000.075166/2019-78</p></td>      <td rowspan="1" colspan="1"><p>JERUSALÉM RG</p></td>      <td rowspan="1" colspan="1"><p>163-00471-98</p></td>      <td rowspan="1" colspan="1"><p>CE-0030747-9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21000.073881/2019-76</p></td>      <td rowspan="1" colspan="1"><p>ANTONIO PESCADO</p></td>      <td rowspan="1" colspan="1"><p>163-004731-7</p></td>      <td rowspan="1" colspan="1"><p>CE-0030620-5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21000.075805/2019-03</p></td>      <td rowspan="1" colspan="1"><p>ARGUS</p></td>      <td rowspan="1" colspan="1"><p>162-000755-0</p></td>      <td rowspan="1" colspan="1"><p>CE-0002730-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21000.076072/2019-16</p></td>      <td rowspan="1" colspan="1"><p>DIPESCA VI</p></td>      <td rowspan="1" colspan="1"><p>163-003776-1</p></td>      <td rowspan="1" colspan="1"><p>CE-0004864-0</p></td>     </tr>    </tbody>   </table>
+| Nº do Processo administrativo | Nome da embarcação | Título de Inscrição de Embarcação | Nº do RGP |
+| --- | --- | --- | --- |
+| 21000.073907/2019-86 | PEDRO HENRIQUE SII | 162-002412-8 | CE-0030733-5 |
+| 21000.075166/2019-78 | JERUSALÉM RG | 163-00471-98 | CE-0030747-9 |
+| 21000.073881/2019-76 | ANTONIO PESCADO | 163-004731-7 | CE-0030620-5 |
+| 21000.075805/2019-03 | ARGUS | 162-000755-0 | CE-0002730-0 |
+| 21000.076072/2019-16 | DIPESCA VI | 163-003776-1 | CE-0004864-0 |
 
 ## ANEXO II
 
 RELAÇÃO DAS EMBARCAÇÕES DE PESCA DA REGIÃO SUL E SUDESTE QUE NÃO ATENDERAM OS CRITÉRIOS PARA CONCESSÃO DE AUTORIZAÇÃO DE PESCA NO ÂMBITO DO EDITAL DE 3 DE OUTUBRO DE 2019, DO MINISTÉRIO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO, DE ACORDO COM O ART.12 DA PORTARIA Nº 248, DE 16 DE OUTUBRO DE 2020 DA SECRETARIA DE AQUICULTURA E PESCADO MINISTÉRIO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do Processo administrativo</p></td>      <td rowspan="1" colspan="1"><p>Nome da embarcação</p></td>      <td rowspan="1" colspan="1"><p>Título de Inscrição de Embarcação</p></td>      <td rowspan="1" colspan="1"><p>Nº do RGP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21000.084669/2019-34</p></td>      <td rowspan="1" colspan="1"><p>BARUK I (DEIVID JS)</p></td>      <td rowspan="1" colspan="1"><p>441-012770-5</p></td>      <td rowspan="1" colspan="1"><p>SC-0006336-4</p></td>     </tr>    </tbody>   </table>
+| Nº do Processo administrativo | Nome da embarcação | Título de Inscrição de Embarcação | Nº do RGP |
+| --- | --- | --- | --- |
+| 21000.084669/2019-34 | BARUK I (DEIVID JS) | 441-012770-5 | SC-0006336-4 |

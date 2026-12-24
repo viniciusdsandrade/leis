@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40133/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40133/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40133"
-sha256_texto: "6cc7f3631032609765fc3e85288e0b59407436b55e54e9f1815ad000ad853248"
+sha256_texto: "0453e30eea41f321338342eba12b8699cc7ca13dc5c5a1bafc357c3f31e7ddc2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 20, de 12 de março de 2013
@@ -33,4 +33,40 @@ ANEXO ÚNICO
 
 Relação das Instituições Financeiras Integrantes do Débito Automático das Quotas do Imposto de Renda da Pessoa Física (IRPF)
 
-<table>   <tr>    <td>    <p>Banco do Brasil S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco da Amazônia S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco do Nordeste do Brasil    S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco Santander (Brasil)    S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco Banestes S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco Alfa S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco do Estado do Pará S/A    </p>    </td>   </tr>   <tr>    <td>    <p>Banco do Estado do Rio    Grande do Sul S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco do Estado de Sergipe    S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco de Brasília S/A </p>    </td>   </tr>   <tr>    <td>    <p>Caixa Econômica Federal </p>    </td>   </tr>   <tr>    <td>    <p>Banco Bradesco S/A </p>    </td>   </tr>   <tr>    <td>    <p>Itaú Unibanco S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco Mercantil do Brasil    S/A </p>    </td>   </tr>   <tr>    <td>    <p>HSBC Bank Brasil S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco Safra S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco Citibank S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco Cooperativo Sicredi    S/A </p>    </td>   </tr>   <tr>    <td>    <p>Banco Cooperativo do Brasil    S/A </p>    </td>   </tr>  </table>
+Banco do Brasil S/A
+
+Banco da Amazônia S/A
+
+Banco do Nordeste do Brasil S/A
+
+Banco Santander (Brasil) S/A
+
+Banco Banestes S/A
+
+Banco Alfa S/A
+
+Banco do Estado do Pará S/A
+
+Banco do Estado do Rio Grande do Sul S/A
+
+Banco do Estado de Sergipe S/A
+
+Banco de Brasília S/A
+
+Caixa Econômica Federal
+
+Banco Bradesco S/A
+
+Itaú Unibanco S/A
+
+Banco Mercantil do Brasil S/A
+
+HSBC Bank Brasil S/A
+
+Banco Safra S/A
+
+Banco Citibank S/A
+
+Banco Cooperativo Sicredi S/A
+
+Banco Cooperativo do Brasil S/A

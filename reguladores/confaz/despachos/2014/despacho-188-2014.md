@@ -23,6 +23,8 @@ baixado_em: 2026-11-28
 
 Nº 188 - O Secretário-Executivo doConselho Nacional de Política Fazendária - CONFAZ , no uso das atribuições que lhe são conferidas pelo inciso IX, do art.5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna públicoque estão habilitadas a exercer a atividade de distribuição e revenda deequipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>           <strong>       DENOMINAÇÃO       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       CNPJ       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       ENDEREÇO       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           </p><p>              </p>             <p>           FRANCISCO  CLÁUDIO VASCONCELOS ME      </p><p></p>            </td>   <td>    <p>           41.293.549/0002-80      </p><p></p>            </td>   <td>               Rua: Lauro Maia, 34, Loja 01, Bairro: Joaquim Távora.      <p></p>                        Fortaleza-CE      <p></p>                        CEP: 60.055-210      <p></p>            </td>  </tr></table>
+| **DENOMINAÇÃO** | **CNPJ** | **ENDEREÇO** |
+| --- | --- | --- |
+| FRANCISCO CLÁUDIO VASCONCELOS ME | 41.293.549/0002-80 | Rua: Lauro Maia, 34, Loja 01, Bairro: Joaquim Távora.<br>Fortaleza-CE<br>CEP: 60.055-210 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -37,10 +37,26 @@ II - os Anexos I e II de que trata o parágrafo único da cláusula terceira.
 
 ANEXO I - DÉBITO COMPOSTO DE IMPOSTO E MULTA - A Multa será reduzida:
 
-<table><tbody><tr><td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> </tr><tr><td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> </tr><tr><td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> </tr><tr><td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> </tr><tr><td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> </tr><tr><td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> </tr><tr><td> <p>Até 31/05/2016</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> <td> <p>120</p> </td> </tr><tr><td> <p>Até R$ 50.000,00</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> <td> <p>70%</p> </td> <td> <p>-</p> </td> </tr><tr><td> <p>Acima de R$ 50.000,00</p> </td> <td> <p>85%</p> </td> <td> <p>80%</p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> </tr></tbody></table>
+| ... | ... | ... | ... | ... |
+| --- | --- | --- | --- | --- |
+| ... | ... | ... | ... | ... |
+| ... | ... | ... | ... | ... |
+| ... | ... | ... | ... | ... |
+| ... | ... | ... | ... | ... |
+| ... | ... | ... | ... | ... |
+| Até 31/05/2016 | À vista | 30 vezes | 60 vezes | 120 |
+| Até R$ 50.000,00 | 90% | 85% | 70% | - |
+| Acima de R$ 50.000,00 | 85% | 80% | 60% | 40% |
 
 ANEXO II - DÉBITO COMPOSTO APENAS DE MULTA - A Multa será reduzida:
 
-<table><tbody><tr><td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> </tr><tr><td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> </tr><tr><td rowspan="2"> <p>Até 31/05/2016</p> </td> <td> <p>À vista</p> </td> <td> <p>30 vezes</p> </td> <td> <p>60 vezes</p> </td> </tr><tr><td> <p>85%</p> </td> <td> <p>60%</p> </td> <td> <p>40%</p> </td> </tr></tbody></table>
+<table>
+<tr><td>...</td><td>...</td><td>...</td><td>...</td></tr>
+<tr><td></td><td>...</td><td>...</td><td>...</td></tr>
+<tr><td>...</td><td>...</td><td>...</td><td>...</td></tr>
+<tr><td></td><td>...</td><td>...</td><td>...</td></tr>
+<tr><td rowspan="2">Até 31/05/2016</td><td>À vista</td><td>30 vezes</td><td>60 vezes</td></tr>
+<tr><td>85%</td><td>60%</td><td>40%</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional.

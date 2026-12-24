@@ -27,7 +27,9 @@ Convenção: Creci - Conselho Regional de Corretores de Imóveis. Cofeci - Conse
 
 **Art. 1º** O valor base a ser utilizado para definição dos valores de anuidades, emolumentos e multas disciplinares devidos ao Sistema Cofeci-Creci a partir de 1° de janeiro de 2025, calculado com base no IPCA (art. 16, §§ 1º, I e II e 2º da Lei nº 6.530/78) é R$ 873,00 (oitocentos e setenta e três reais), conforme demonstrativo de atualização a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ANO DE APLICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PERÍODO DE</p><p>ATUALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>IPCA (%) ACUMULADO</p></td>      <td rowspan="1" colspan="1"><p>CÁLCULO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p><p>ARREDONDADO(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2025</p></td>      <td rowspan="1" colspan="1"><p>01/out/2023 &gt; 30/set/2024</p></td>      <td rowspan="1" colspan="1"><p>04,42%</p></td>      <td rowspan="1" colspan="1"><p>836,00x1,0442 = R$ 872,95</p></td>      <td rowspan="1" colspan="1"><p>873,00</p></td>     </tr>    </tbody>   </table>
+| ANO DE APLICAÇÃO | PERÍODO DE<br>ATUALIZAÇÃO | IPCA (%) ACUMULADO | CÁLCULO | VALOR<br>ARREDONDADO(R$) |
+| --- | --- | --- | --- | --- |
+| 2025 | 01/out/2023 &gt; 30/set/2024 | 04,42% | 836,00x1,0442 = R$ 872,95 | 873,00 |
 
 #### Capítulo II. Da Anuidade.
 
@@ -45,7 +47,16 @@ Convenção: Creci - Conselho Regional de Corretores de Imóveis. Cofeci - Conse
 
 **Art. 5º** Os valores dos créditos de anuidades lançados a débito no exercício de 2025 observarão os critérios a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I.</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Física e Empresário</p></td>      <td rowspan="1" colspan="1"><p>R$ 873,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II.</p></td>      <td rowspan="1" colspan="2"><p>Pessoa Jurídica (matriz), de acordo com os seguintes níveis de Capital Social:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a)</p></td>      <td rowspan="1" colspan="1"><p>De R$ 0,01 até R$ 70.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.746,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b)</p></td>      <td rowspan="1" colspan="1"><p>De R$ 70.001,00 até R$ 140.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.183,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c)</p></td>      <td rowspan="1" colspan="1"><p>De R$ 140.001,00 até R$ 210.000,</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.619,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d)</p></td>      <td rowspan="1" colspan="1"><p>De R$ 210.001,00 até R$ 280.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.056,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e)</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 280.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.492,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>I.</td><td>Pessoa Física e Empresário</td><td>R$ 873,00</td></tr>
+<tr><td>II.</td><td colspan="2">Pessoa Jurídica (matriz), de acordo com os seguintes níveis de Capital Social:</td></tr>
+<tr><td>a)</td><td>De R$ 0,01 até R$ 70.000,00</td><td>R$ 1.746,00</td></tr>
+<tr><td>b)</td><td>De R$ 70.001,00 até R$ 140.000,00</td><td>R$ 2.183,00</td></tr>
+<tr><td>c)</td><td>De R$ 140.001,00 até R$ 210.000,</td><td>R$ 2.619,00</td></tr>
+<tr><td>d)</td><td>De R$ 210.001,00 até R$ 280.000,00</td><td>R$ 3.056,00</td></tr>
+<tr><td>e)</td><td>Acima de R$ 280.000,00</td><td>R$ 3.492,00</td></tr>
+</table>
 
 **§ 1º** O valor do crédito de anuidade lançado no ato da inscrição será calculado pro rata temporis pelo tempo que ainda restar do ano da inscrição, conforme art. 21, parágrafo único (pessoa física) e art. 28, parágrafo único (pessoa jurídica), da Resolução-Cofeci nº 327/92.
 
@@ -55,7 +66,12 @@ Convenção: Creci - Conselho Regional de Corretores de Imóveis. Cofeci - Conse
 
 **Art. 6º** É facultado ao Creci, conceder desconto para recebimento antecipado do crédito de anuidade do exercício de 2025, observados os critérios a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA LIMITE PARA PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>DESCONTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) 15/01/2025</p></td>      <td rowspan="1" colspan="1"><p>Até 10% (dez por cento)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) 15/02/2025</p></td>      <td rowspan="1" colspan="1"><p>Até 6% (seis por cento)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) 15/03/2025</p></td>      <td rowspan="1" colspan="1"><p>Até 4% (quatro por cento)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) 31/03/2025</p></td>      <td rowspan="1" colspan="1"><p>0% (sem desconto)</p></td>     </tr>    </tbody>   </table>
+| DATA LIMITE PARA PAGAMENTO | DESCONTO |
+| --- | --- |
+| a) 15/01/2025 | Até 10% (dez por cento) |
+| b) 15/02/2025 | Até 6% (seis por cento) |
+| c) 15/03/2025 | Até 4% (quatro por cento) |
+| d) 31/03/2025 | 0% (sem desconto) |
 
 **§ 1º** Pagamento após 31 de março de 2025 implicará incidência de correção monetária, juros e multa na forma da lei.
 
@@ -67,11 +83,23 @@ Convenção: Creci - Conselho Regional de Corretores de Imóveis. Cofeci - Conse
 
 I. Pagamento por meio de cartão de crédito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DATA LIMITE PARA REQUERIMENTO DE PARCELAMENTO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE DE PARCELAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a)</p></td>      <td rowspan="1" colspan="1"><p>15/01/2025</p></td>      <td rowspan="1" colspan="1"><p>Até 12(doze) parcelas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b)</p></td>      <td rowspan="1" colspan="1"><p>15/02/2025</p></td>      <td rowspan="1" colspan="1"><p>Até 11(onze) parcelas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c)</p></td>      <td rowspan="1" colspan="1"><p>15/03/2025</p></td>      <td rowspan="1" colspan="1"><p>Até 10(dez) parcelas</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DATA LIMITE PARA REQUERIMENTO DE PARCELAMENTO</td><td>QUANTIDADE DE PARCELAS</td></tr>
+<tr><td>a)</td><td>15/01/2025</td><td>Até 12(doze) parcelas</td></tr>
+<tr><td>b)</td><td>15/02/2025</td><td>Até 11(onze) parcelas</td></tr>
+<tr><td>c)</td><td>15/03/2025</td><td>Até 10(dez) parcelas</td></tr>
+</table>
 
 II. Pagamento por meio de boleto bancário:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DATA LIMITE PARA REQUERIMENTO DE PARCELAMENTO E PAGAMENTO DA PRIMEIRA PARCELA</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE DE PARCELAS, A PRIMEIRA À VISTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a)</p></td>      <td rowspan="1" colspan="1"><p>15/01/2025</p></td>      <td rowspan="1" colspan="1"><p>Até 05 (cinco) parcelas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b)</p></td>      <td rowspan="1" colspan="1"><p>15/02/2025</p></td>      <td rowspan="1" colspan="1"><p>Até 04 (quatro) parcelas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c)</p></td>      <td rowspan="1" colspan="1"><p>15/03/2025</p></td>      <td rowspan="1" colspan="1"><p>Até 03 (três) parcelas</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DATA LIMITE PARA REQUERIMENTO DE PARCELAMENTO E PAGAMENTO DA PRIMEIRA PARCELA</td><td>QUANTIDADE DE PARCELAS, A PRIMEIRA À VISTA</td></tr>
+<tr><td>a)</td><td>15/01/2025</td><td>Até 05 (cinco) parcelas</td></tr>
+<tr><td>b)</td><td>15/02/2025</td><td>Até 04 (quatro) parcelas</td></tr>
+<tr><td>c)</td><td>15/03/2025</td><td>Até 03 (três) parcelas</td></tr>
+</table>
 
 #### Capítulo III. Dos Emolumentos.
 
@@ -85,13 +113,46 @@ II. Pagamento por meio de boleto bancário:
 
 **Art. 10** Os emolumentos serão recebidos exclusivamente em razão da prestação ou disponibilidade dos serviços a seguir especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I.</p></td>      <td rowspan="1" colspan="1"><p>PESSOA FÍSICA (PF)</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Inscrição principal</p><p>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE</p><p>NÃO INCLUI O VALOR DA ANUIDADE (Valor básico pro rata temporis)</p></td>      <td rowspan="1" colspan="1"><p>R$ 219,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Inscrição secundária - NO CRECI RECEPTOR</p><p>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE</p><p>NÃO INCLUI O VALOR DA ANUIDADE</p></td>      <td rowspan="1" colspan="1"><p>R$ 219,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>Inscrição Eventual</p><p>INCLUI EXPEDIENTES DIVERSOS</p><p>NÃO INCLUI O VALOR DA ANUIDADE</p></td>      <td rowspan="1" colspan="1"><p>R$ 219,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>Reativação de inscrição - PARA INSCRIÇÃO SUSPENSA A PEDIDO INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE</p><p>NÃO INCLUI O VALOR DA ANUIDADE</p></td>      <td rowspan="1" colspan="1"><p>R$ 219,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>Reinscrição - PARA INSCRIÇÃO CANCELADA A PEDIDO</p><p>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE</p><p>NÃO INCLUI O VALOR DA ANUIDADE</p></td>      <td rowspan="1" colspan="1"><p>R$ 219,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>Transferência de inscrição para outro Regional</p><p>PEDIDO NO REGIONAL DE ORIGEM</p></td>      <td rowspan="1" colspan="1"><p>R$ 219,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>Emissão de 2ª via da Cédula de Identidade/Regularidade</p></td>      <td rowspan="1" colspan="1"><p>R$ 88,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>Consulta prévia de nome profissional abreviado</p></td>      <td rowspan="1" colspan="1"><p>R$ 88,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>Averbação de nome profissional abreviado</p></td>      <td rowspan="1" colspan="1"><p>R$ 88,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Transformação de inscrição secundária em principal</p></td>      <td rowspan="1" colspan="1"><p>R$ 219,00</p></td>     </tr>    </tbody>   </table>
+| I. | PESSOA FÍSICA (PF) | VALOR |
+| --- | --- | --- |
+| 01 | Inscrição principal<br>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE<br>NÃO INCLUI O VALOR DA ANUIDADE (Valor básico pro rata temporis) | R$ 219,00 |
+| 02 | Inscrição secundária - NO CRECI RECEPTOR<br>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE<br>NÃO INCLUI O VALOR DA ANUIDADE | R$ 219,00 |
+| 03 | Inscrição Eventual<br>INCLUI EXPEDIENTES DIVERSOS<br>NÃO INCLUI O VALOR DA ANUIDADE | R$ 219,00 |
+| 04 | Reativação de inscrição - PARA INSCRIÇÃO SUSPENSA A PEDIDO INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE<br>NÃO INCLUI O VALOR DA ANUIDADE | R$ 219,00 |
+| 05 | Reinscrição - PARA INSCRIÇÃO CANCELADA A PEDIDO<br>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE<br>NÃO INCLUI O VALOR DA ANUIDADE | R$ 219,00 |
+| 06 | Transferência de inscrição para outro Regional<br>PEDIDO NO REGIONAL DE ORIGEM | R$ 219,00 |
+| 07 | Emissão de 2ª via da Cédula de Identidade/Regularidade | R$ 88,00 |
+| 08 | Consulta prévia de nome profissional abreviado | R$ 88,00 |
+| 09 | Averbação de nome profissional abreviado | R$ 88,00 |
+| 10 | Transformação de inscrição secundária em principal | R$ 219,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>II.</p></td>      <td rowspan="1" colspan="1"><p>PESSOA JURÍDICA (PJ)</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Inscrição (matriz ou filial em outra jurisdição)</p><p>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DE CERTIFICADO</p><p>NÃO INCLUI O VALOR DA ANUIDADE</p></td>      <td rowspan="1" colspan="1"><p>25% do valor da anuidade devida pela PJ requerente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Reativação de inscrição</p><p>PARA INSCRIÇÃO SUSPENSA A PEDIDO</p><p>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DE CERTIFICADO</p><p>NÃO INCLUI O VALOR DA ANUIDADE</p></td>      <td rowspan="1" colspan="1"><p>25% do valor da anuidade devida pela PJ requerente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Reinscrição</p><p>PARA INSCRIÇÃO CANCELADA A PEDIDO</p><p>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DE CERTIFICADO</p><p>NÃO INCLUI O VALOR DA ANUIDADE</p></td>      <td rowspan="1" colspan="1"><p>25% do valor da anuidade devida pela PJ requerente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Averbação de filial na mesma jurisdição</p><p>Art. 39, Letra D, Resolução nº 327/92</p></td>      <td rowspan="1" colspan="1"><p>20% do valor da anuidade devida pela PJ requerente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Emissão de 2ª via de Certificado de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 88,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Consulta prévia de nome de fantasia</p></td>      <td rowspan="1" colspan="1"><p>R$ 88,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Averbação de nome de fantasia</p></td>      <td rowspan="1" colspan="1"><p>R$ 88,00</p></td>     </tr>    </tbody>   </table>
+| II. | PESSOA JURÍDICA (PJ) | VALOR |
+| --- | --- | --- |
+| 11 | Inscrição (matriz ou filial em outra jurisdição)<br>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DE CERTIFICADO<br>NÃO INCLUI O VALOR DA ANUIDADE | 25% do valor da anuidade devida pela PJ requerente |
+| 12 | Reativação de inscrição<br>PARA INSCRIÇÃO SUSPENSA A PEDIDO<br>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DE CERTIFICADO<br>NÃO INCLUI O VALOR DA ANUIDADE | 25% do valor da anuidade devida pela PJ requerente |
+| 13 | Reinscrição<br>PARA INSCRIÇÃO CANCELADA A PEDIDO<br>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DE CERTIFICADO<br>NÃO INCLUI O VALOR DA ANUIDADE | 25% do valor da anuidade devida pela PJ requerente |
+| 14 | Averbação de filial na mesma jurisdição<br>Art. 39, Letra D, Resolução nº 327/92 | 20% do valor da anuidade devida pela PJ requerente |
+| 15 | Emissão de 2ª via de Certificado de Inscrição | R$ 88,00 |
+| 16 | Consulta prévia de nome de fantasia | R$ 88,00 |
+| 17 | Averbação de nome de fantasia | R$ 88,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>III.</p></td>      <td rowspan="1" colspan="1"><p>PESSOA FÍSICA E OU PESSOA JURÍDICA, CONFORME O CASO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Suspensão de inscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 219,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Prorrogação da suspensão da inscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 219,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Registro de estagiário</p><p>PAGO PELA PF OU PJ CONCEDENTE DO ESTÁGIO</p></td>      <td rowspan="1" colspan="1"><p>R$ 262,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Renovação de registro de estágio</p><p>PAGO PELA PF OU PJ CONCEDENTE DO ESTÁGIO</p></td>      <td rowspan="1" colspan="1"><p>R$ 262,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Emissão de 2ª via de comprovante de registro de estágio</p><p>PAGO PELA PF OU PJ CONCEDENTE DO ESTÁGIO</p></td>      <td rowspan="1" colspan="1"><p>R$ 88,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Certidões</p></td>      <td rowspan="1" colspan="1"><p>R$ 44,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Desarquivamento de processo</p></td>      <td rowspan="1" colspan="1"><p>R$ 44,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>Cópia de documentos sem autenticação administrativa - por folha</p></td>      <td rowspan="1" colspan="1"><p>R$ 5,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>Cópia de documentos com autenticação administrativa - por folha</p></td>      <td rowspan="1" colspan="1"><p>R$ 10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>Expedientes Diversos - RECEBIDO COMO PAGAMENTO POR SOLICITAÇÃO DE SERVIÇO NÃO ESPECIFICADO NESTA TABELA</p></td>      <td rowspan="1" colspan="1"><p>R$ 88,00</p></td>     </tr>    </tbody>   </table>
+| III. | PESSOA FÍSICA E OU PESSOA JURÍDICA, CONFORME O CASO | VALOR |
+| --- | --- | --- |
+| 18 | Suspensão de inscrição | R$ 219,00 |
+| 19 | Prorrogação da suspensão da inscrição | R$ 219,00 |
+| 20 | Registro de estagiário<br>PAGO PELA PF OU PJ CONCEDENTE DO ESTÁGIO | R$ 262,00 |
+| 21 | Renovação de registro de estágio<br>PAGO PELA PF OU PJ CONCEDENTE DO ESTÁGIO | R$ 262,00 |
+| 22 | Emissão de 2ª via de comprovante de registro de estágio<br>PAGO PELA PF OU PJ CONCEDENTE DO ESTÁGIO | R$ 88,00 |
+| 23 | Certidões | R$ 44,00 |
+| 24 | Desarquivamento de processo | R$ 44,00 |
+| 25 | Cópia de documentos sem autenticação administrativa - por folha | R$ 5,00 |
+| 26 | Cópia de documentos com autenticação administrativa - por folha | R$ 10,00 |
+| 27 | Expedientes Diversos - RECEBIDO COMO PAGAMENTO POR SOLICITAÇÃO DE SERVIÇO NÃO ESPECIFICADO NESTA TABELA | R$ 88,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IV.</p></td>      <td rowspan="1" colspan="1"><p>CADASTRO NACIONAL DE AVALIADORES IMOBILIÁRIOS - CNAI</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>Inscrição no CNAI</p></td>      <td rowspan="1" colspan="1"><p>R$ 262,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>Renovação de inscrição no CNAI</p></td>      <td rowspan="1" colspan="1"><p>R$ 262,00</p></td>     </tr>    </tbody>   </table>
+| IV. | CADASTRO NACIONAL DE AVALIADORES IMOBILIÁRIOS - CNAI | VALOR |
+| --- | --- | --- |
+| 28 | Inscrição no CNAI | R$ 262,00 |
+| 29 | Renovação de inscrição no CNAI | R$ 262,00 |
 
 **§ 1º** O Creci nominará suas receitas de emolumentos com os mesmos nomes estabelecidos neste artigo.
 
@@ -179,9 +240,10 @@ Diretor Secretário
 
 PORTARIA Nº #número#/#ano
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I - RELAÇÃO DE LANÇAMENTOS DE CRÉDITO DE ANUIDADE PARA PESSOAS FÍSICAS.</p></td>     </tr>    </tbody>   </table>
+ANEXO I - RELAÇÃO DE LANÇAMENTOS DE CRÉDITO DE ANUIDADE PARA PESSOAS FÍSICAS.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Creci</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Data da inscrição</p></td>      <td rowspan="1" colspan="1"><p>Situação da inscrição.</p></td>      <td rowspan="1" colspan="1"><p>Data do registro da situação atual da inscrição</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Creci | Nome | Data da inscrição | Situação da inscrição. | Data do registro da situação atual da inscrição | Valor (R$). |
+| --- | --- | --- | --- | --- | --- |
 
 Cidade/Uf - Data
 
@@ -191,7 +253,11 @@ Presidente
 
 PORTARIA Nº #número#/#ano
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>#TABELA 01</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE DE LANÇAMENTOS</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DOS CRÉDITOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PESSOA FÍSICA</p></td>      <td rowspan="1" colspan="1"><p>0.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 0.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PESSOA JURÍDICA</p></td>      <td rowspan="1" colspan="1"><p>0.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 0.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>0.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 0.000.000,00</p></td>     </tr>    </tbody>   </table>
+| #TABELA 01 | QUANTIDADE DE LANÇAMENTOS | VALOR TOTAL DOS CRÉDITOS |
+| --- | --- | --- |
+| PESSOA FÍSICA | 0.000,00 | R$ 0.000.000,00 |
+| PESSOA JURÍDICA | 0.000,00 | R$ 0.000.000,00 |
+| TOTAL | 0.000,00 | R$ 0.000.000,00 |
 
 #cidade-uf, data
 
@@ -203,14 +269,29 @@ PORTARIA Nº #número#/#ano
 
 Modelo a ser utilizado para parcelamento de crédito de anuidade ou de multa ainda não vencidos. TERMO DE CONFISSÃO E NEGOCIAÇÃO DE DÍVIDA (TCD). Por este Termo de Acordo e Confissão de Dívida, que entre si fazem, de um lado, como pessoa Confitente: (pessoa natural) #nome#, corretor(a) de imóveis inscrito(a) no Regional sob nº #número de inscrição#, inscrito no CPF/MF sob n.º #cpf#, residente e domiciliado à #endereço#, telefone: #telefonef#, Whatsapp #númerof#, endereço eletrônico: #e-mail# OU (pessoa jurídica) #nome#, pessoa jurídica de direito privado inscrita no Regional sob nº #número de inscrição#, inscrita no CNPJ/MF sob n.º #cnpj#, sediada à #endereço#, telefone: #telefonef#, Whatsapp #númerof#, endereço eletrônico: #e-mail#, no ato representada por #nome#, corretor(a) de imóveis inscrito(a) no Regional sob nº #número de inscrição#, inscrito no CPF/MF sob n.º #cpf#, residente e domiciliado à #endereço#, telefone: #telefonef#, WhatsApp #númerof#, endereço eletrônico: #e-mail#. E de outro lado, como Credor CONSELHO REGIONAL DE CORRETORES DE IMÓVEIS #região#ª REGIÃO - #uf# (Regional), pessoa jurídica de direito público inscrita no CNPJ/MF sob n.º #CNPJ#, com sede à #endereço#, neste ato representado por #nome do funcionário#, matrícula nº #matrícula#. As partes acima indicadas ajustam entre si firmar o presente Termo de Confissão e Negociação de Dívida (Tcd) conforme cláusulas a seguir expressas: Cláusula Primeira - Do objeto. 1.1. O presente Termo de Confissão e Negociação de Dívida (Tcd) tem por objeto o parcelamento de débito(s) de #anuidade(s) e de multa(s)#, e, se for o caso, os respectivos créditos acessórios de encargos legais e ou contratuais, custas administrativas, custas judiciais iniciais e de desenvolvimento do feito e honorários advocatícios, devidos pela pessoa Confitente ao Credor, sem efeito de novação. Cláusula Segunda - Da confissão e do valor.2.1. A pessoa Confitente reconhece e confessa inequivocamente que os débitos negociados a seguir expressos e totalizados são líquidos, certos, exigíveis e devidos ao Credor: QUADRO DESCRITIVO 01:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>EXERCÍCIO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE DE PARCELA(S)</p></td>      <td rowspan="1" colspan="1"><p>PARCELA</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>      <td rowspan="1" colspan="1"><p>DATA DE VENCIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL (R$)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RECEITA</td><td>EXERCÍCIO</td><td>QUANTIDADE DE PARCELA(S)</td><td>PARCELA</td><td>VALOR (R$)</td><td>DATA DE VENCIMENTO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="2"></td><td></td><td>TOTAL (R$)</td><td></td><td></td></tr>
+</table>
 
 2.2. O parcelamento de débito(s) de multa(s) implica abdicação da faculdade de apresentação de recurso voluntário. Cláusula Terceira - Do parcelamento: 3.1. Obriga-se a pessoa Confitente a pagar ao Credor o montante devido em parcelas mensais e sucessivas, sem juros ou despesa de cobrança, cujos valores e datas de vencimentos estão a seguir expressos: QUADRO DESCRITIVO 02:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>EXERCÍCIO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE DE PARCELA(S)</p></td>      <td rowspan="1" colspan="1"><p>PARCELA</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>      <td rowspan="1" colspan="1"><p>DATA DE VENCIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL (R$)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RECEITA</td><td>EXERCÍCIO</td><td>QUANTIDADE DE PARCELA(S)</td><td>PARCELA</td><td>VALOR (R$)</td><td>DATA DE VENCIMENTO</td></tr>
+<tr><td></td><td></td><td>5</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5</td><td>2</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5</td><td>3</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5</td><td>4</td><td></td><td></td></tr>
+<tr><td></td><td></td><td>5</td><td>5</td><td></td><td></td></tr>
+<tr><td colspan="2"></td><td></td><td>TOTAL (R$)</td><td></td><td></td></tr>
+</table>
 
 3.2. O valor de cada parcela é fixo e irreajustável até a data do respectivo vencimento. Após, se não pago, será atualizado na forma da legislação aplicável. Cláusula Quarta - Do pagamento das parcelas. 4.1. Neste ato o Credor entrega à pessoa Confitente o boleto bancário para pagamento da primeira parcela. 4.2. Os demais boletos bancários poderão ser retirados no sítio do Regional, na área restrita da pessoa Confitente, com até 10(dez) dias antecedentes ao vencimento, desde que não haja parcela anteriormente vencida e não paga. Cláusula Quinta - Das consequências da inadimplência. 5.1. A inadimplência de 02(duas) parcelas, sucessivas ou não, ou de qualquer parcela por 60(sessenta) dias ou mais, implicará, independentemente de notificação prévia: a) no vencimento antecipado das parcelas vincendas e consequente baixa do acordo formalizado no presente Termo de Confissão e Negociação de Dívida (Tcd); b) na aplicação de multa penal de 10%(dez por cento), calculada sobre o saldo devedor confessado atualizado; c) na inscrição do(s) crédito(s) em Dívida Ativa da Fazenda Pública Federal, se for o caso; d) no protesto do CPF/MF ou CNPJ/MF da pessoa confitente no Cartório de Protesto de Títulos e Documentos; e) na inscrição do CPF/MF ou CNPJ/MF da pessoa confitente no Cadin (Cadastro de Inadimplentes do Sistema Público Federal); f) no ajuizamento de ação de execução, se for o caso, com arresto/penhora de dinheiro disponível em instituição bancária ou de patrimônio da pessoa confitente que baste à satisfação do(s) crédito(s); 5.2. O não exercício de qualquer das faculdades estabelecidas pelo Credor será considerado ato de mera tolerância, não importando em novação ou alteração das cláusulas avençadas. Cláusula Sexta - Das Disposições Gerais. 6.1. A expedição de certidão positiva com efeito de negativa ocorrerá em até 10(dez) dias após o pagamento da primeira parcela, desde que não haja parcela vencida ou outros débitos. 6.2. Os valores dispostos no presente TERMO DE CONFISSÃO E NEGOCIAÇÃO DE DÍVIDA (TCD) estão atualizados até data do acordo. 6.3. A pessoa Confitente declara, sob as penas da lei, que seus dados pessoais aqui informados são verdadeiros, inclusive o domicílio fiscal, e se compromete a atualizá-los em caso de alteração posterior; 6.4. A pessoa Confitente declara que o presente Termo de Confissão e Negociação de Dívida (Tcd) foi assinado por ele na presença de funcionário do Credor. Cláusula Sétima - Do foro 7.1. As partes, de comum acordo, elegem a Seção Judiciária da Justiça Federal da capital do Estado para dirimir quaisquer situações oriundas do presente Termo de Confissão e Negociação de Dívida (Tcd), não cabendo nenhum outro foro, por mais privilegiado que possa vir a existir. E, por estarem justos e contratados, na melhor forma do direito, datam e assinam o presente Termo de Confissão e Negociação de Dívida (Tcd) em 03 (três) vias de igual teor, a fim de que produza os efeitos legais.
 
 #cidade-uf, data
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>_____________________________________</p><p>CONSELHO REGIONAL DE CORRETORES</p><p>DE IMÓVEIS</p><p>#região#ª REGIÃO - #uf</p><p>#nome completo funcionário</p><p>#CNPJ/MF nº #CNPJ</p></td>      <td rowspan="1" colspan="1"><p>________________________</p><p>#nome completo confitente</p><p>#REGIONAL nº #número</p><p>#CPF/MF nº #cpf</p></td>     </tr>    </tbody>   </table>
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>CONSELHO REGIONAL DE CORRETORES<br>DE IMÓVEIS<br>#região#ª REGIÃO - #uf<br>#nome completo funcionário<br>#CNPJ/MF nº #CNPJ | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>#nome completo confitente<br>#REGIONAL nº #número<br>#CPF/MF nº #cpf |
+| --- | --- |

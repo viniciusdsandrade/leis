@@ -33,4 +33,20 @@ ANEXO DA PORTARIA Nº 12, DE 4 DE FEVEREIRO DE 2020.
 
 Cronograma Anual de Desembolso Mensal
 
-<table><tr><td></td><td></td><td><p>R$ 1</p></td></tr><tr><td><p>MESES</p></td><td><p>Outros Custeios e Capital</p></td><td><p>Pessoal e Encargos Sociais</p></td></tr><tr><td></td><td><p>Mensal</p></td><td><p>Acumulado</p></td><td><p>Mensal</p></td><td><p>Acumulado</p></td></tr><tr><td><p>JANEIRO</p></td><td><p>1.112.759</p></td><td><p>1.112.759</p></td><td><p>6.944.000</p></td><td><p>6.944.000</p></td></tr><tr><td><p>FEVEREIRO*</p></td><td><p>10.966.000</p></td><td><p>12.078.759</p></td><td><p>6.964.000</p></td><td><p>13.908.000</p></td></tr><tr><td><p>MARÇO</p></td><td><p>10.966.000</p></td><td><p>23.044.759</p></td><td><p>6.964.000</p></td><td><p>20.872.000</p></td></tr><tr><td><p>ABRIL</p></td><td><p>10.966.000</p></td><td><p>34.010.759</p></td><td><p>6.964.000</p></td><td><p>27.836.000</p></td></tr><tr><td><p>MAIO</p></td><td><p>10.966.000</p></td><td><p>44.976.759</p></td><td><p>6.964.000</p></td><td><p>34.800.000</p></td></tr><tr><td><p>JUNHO</p></td><td><p>10.966.000</p></td><td><p>55.942.759</p></td><td><p>6.964.000</p></td><td><p>41.764.000</p></td></tr><tr><td><p>JULHO</p></td><td><p>10.966.000</p></td><td><p>66.908.759</p></td><td><p>6.964.000</p></td><td><p>48.728.000</p></td></tr><tr><td><p>AGOSTO</p></td><td><p>10.966.000</p></td><td><p>77.874.759</p></td><td><p>6.964.000</p></td><td><p>55.692.000</p></td></tr><tr><td><p>SETEMBRO</p></td><td><p>10.966.000</p></td><td><p>88.840.759</p></td><td><p>6.964.000</p></td><td><p>62.656.000</p></td></tr><tr><td><p>OUTUBRO</p></td><td><p>10.966.000</p></td><td><p>99.806.759</p></td><td><p>6.964.000</p></td><td><p>69.620.000</p></td></tr><tr><td><p>NOVEMBRO</p></td><td><p>10.966.000</p></td><td><p>110.772.759</p></td><td><p>6.964.000</p></td><td><p>76.584.000</p></td></tr><tr><td><p>DEZEMBRO</p></td><td><p>10.966.373</p></td><td><p>121.739.132</p></td><td><p>6.988.476</p></td><td><p>83.572.476</p></td></tr><tr><td><p>* Incluído os valores já liberados pela Secretaria do Tesouro Nacional</p></td></tr></table>
+|  |  | R$ 1 |  |  |
+| --- | --- | --- | --- | --- |
+| MESES | Outros Custeios e Capital | Pessoal e Encargos Sociais |  |  |
+|  | Mensal | Acumulado | Mensal | Acumulado |
+| JANEIRO | 1.112.759 | 1.112.759 | 6.944.000 | 6.944.000 |
+| FEVEREIRO\* | 10.966.000 | 12.078.759 | 6.964.000 | 13.908.000 |
+| MARÇO | 10.966.000 | 23.044.759 | 6.964.000 | 20.872.000 |
+| ABRIL | 10.966.000 | 34.010.759 | 6.964.000 | 27.836.000 |
+| MAIO | 10.966.000 | 44.976.759 | 6.964.000 | 34.800.000 |
+| JUNHO | 10.966.000 | 55.942.759 | 6.964.000 | 41.764.000 |
+| JULHO | 10.966.000 | 66.908.759 | 6.964.000 | 48.728.000 |
+| AGOSTO | 10.966.000 | 77.874.759 | 6.964.000 | 55.692.000 |
+| SETEMBRO | 10.966.000 | 88.840.759 | 6.964.000 | 62.656.000 |
+| OUTUBRO | 10.966.000 | 99.806.759 | 6.964.000 | 69.620.000 |
+| NOVEMBRO | 10.966.000 | 110.772.759 | 6.964.000 | 76.584.000 |
+| DEZEMBRO | 10.966.373 | 121.739.132 | 6.988.476 | 83.572.476 |
+| \* Incluído os valores já liberados pela Secretaria do Tesouro Nacional |  |  |  |  |

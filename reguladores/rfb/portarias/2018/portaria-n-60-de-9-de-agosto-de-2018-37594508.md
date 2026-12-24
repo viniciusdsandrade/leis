@@ -31,4 +31,7 @@ CLÁUDIA MARIA DE ANDRADE
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>META</p></td><td><p>RESULTADO</p></td></tr><tr><td><p>Desenvolvimento e Testes</p></td><td><p>1,15</p></td><td><p>1,53</p></td></tr><tr><td><p>Contagem e Validação de Pontos de Função</p></td><td><p>1,15</p></td><td><p>1,15</p></td></tr></table>
+| ATIVIDADE | META | RESULTADO |
+| --- | --- | --- |
+| Desenvolvimento e Testes | 1,15 | 1,53 |
+| Contagem e Validação de Pontos de Função | 1,15 | 1,15 |

@@ -27,12 +27,17 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Phsoft Tecnologia Ltda</p> <p>João Pedro Martins, 34, Centro</p> <p>Palhoça/SC</p> <p>CEP: 88.130-110</p> </td> <td> <p>06.153.320/0001-68</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0152019</p> <p>Nome: Synap PDV</p> <p>Versão: 1.7.0</p> <p>Código MD5: 6db51c4bae893e5ae1b5b074cdc6c6c2 PDV</p> <p>Data do término da análise: 08/10/2019</p> </td> </tr><tr><td> <p>APRESI – Prestação de Serviços de Informática Ltda</p> <p>Rua Pau Brasil, 103, Tapera</p> <p>Florianópolis/SC</p> <p>CEP: 88.049-450</p> </td> <td> <p>00.457.684/0001-55</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0162019</p> <p>Nome: FrenteDeCaixa</p> <p>Versão: 8.0</p> <p>Código MD5: 85cf74a4874f7d343fafa5c85b9bd6a3 FrenteDeCaixa</p> <p>Data do término da análise: 10/10/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Phsoft Tecnologia Ltda<br>João Pedro Martins, 34, Centro<br>Palhoça/SC<br>CEP: 88.130-110 | 06.153.320/0001-68 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0152019<br>Nome: Synap PDV<br>Versão: 1.7.0<br>Código MD5: 6db51c4bae893e5ae1b5b074cdc6c6c2 PDV<br>Data do término da análise: 08/10/2019 |
+| APRESI – Prestação de Serviços de Informática Ltda<br>Rua Pau Brasil, 103, Tapera<br>Florianópolis/SC<br>CEP: 88.049-450 | 00.457.684/0001-55 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0162019<br>Nome: FrenteDeCaixa<br>Versão: 8.0<br>Código MD5: 85cf74a4874f7d343fafa5c85b9bd6a3 FrenteDeCaixa<br>Data do término da análise: 10/10/2019 |
 
 II - Constatado “não conformidade”:
 
 a) Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Dalcatech Automação e Desenvolvimento de Software Ltda - EPP</p> <p>Rua Marechal Deodoro, 1154, Centro</p> <p>Curitiba/PR</p> <p>CEP: 80.060-010</p> </td> <td> <p>00.906.885/0001-92</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0102019</p> <p>Nome: All Food</p> <p>Versão: 6.0</p> <p>Código MD5: 51f361dc9a8fbc859ca3a059c2ccbcd6</p> <p>Data do término da análise: 26/09/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Dalcatech Automação e Desenvolvimento de Software Ltda - EPP<br>Rua Marechal Deodoro, 1154, Centro<br>Curitiba/PR<br>CEP: 80.060-010 | 00.906.885/0001-92 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0102019<br>Nome: All Food<br>Versão: 6.0<br>Código MD5: 51f361dc9a8fbc859ca3a059c2ccbcd6<br>Data do término da análise: 26/09/2019 |
 
 BRUNO PESSANHA NEGRIS

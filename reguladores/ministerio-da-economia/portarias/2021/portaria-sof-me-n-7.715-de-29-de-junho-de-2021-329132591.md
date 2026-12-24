@@ -25,15 +25,48 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Excluir, no Anexo da Portaria SOF nº 5.118, de 4 de maio de 2021, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.1.7.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Convênios da União e de Suas Entidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.1.4.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Convênios da União e de suas Entidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.2.2.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Convênios dos Estados e DF e de Suas Entidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.3.2.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Convênios dos Municípios e de Suas Entidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.4.1.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Instituições Privadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.6.1.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferências do Exterior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.9.1.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferências de Pessoas Físicas</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.7.1.7.01.0.0 | Transferências de Convênios da União e de Suas Entidades |
+| 2.4.1.4.01.0.0 | Transferências de Convênios da União e de suas Entidades |
+| 2.4.2.2.01.0.0 | Transferências de Convênios dos Estados e DF e de Suas Entidades |
+| 2.4.3.2.01.0.0 | Transferências de Convênios dos Municípios e de Suas Entidades |
+| 2.4.4.1.01.0.0 | Transferências de Instituições Privadas |
+| 2.4.6.1.01.0.0 | Transferências do Exterior |
+| 2.4.9.1.01.0.0 | Transferências de Pessoas Físicas |
 
 **Art. 2º** Modificar, no Anexo mencionado no art. 1º, a especificação das seguintes naturezas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.2.4.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferências recebidas por Órgãos e Entidades da União a partir de Convênios Celebrados com Estados, DF e suas Entidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.3.2.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferências recebidas por Órgãos e Entidades da União a partir de Convênios Celebrados com Municípios e suas Entidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.4.1.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferências recebidas por Órgãos e Entidades da União a partir de Convênios Celebrados com Instituições Privadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.6.1.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferências recebidas por Órgãos e Entidades da União a partir de Convênios Celebrados com Instituições do Exterior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.9.1.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Transferências recebidas por Órgãos e Entidades da União a partir de Convênios Celebrados com Pessoas Físicas</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.7.2.4.01.0.0 | Transferências recebidas por Órgãos e Entidades da União a partir de Convênios Celebrados com Estados, DF e suas Entidades |
+| 1.7.3.2.01.0.0 | Transferências recebidas por Órgãos e Entidades da União a partir de Convênios Celebrados com Municípios e suas Entidades |
+| 1.7.4.1.01.0.0 | Transferências recebidas por Órgãos e Entidades da União a partir de Convênios Celebrados com Instituições Privadas |
+| 1.7.6.1.01.0.0 | Transferências recebidas por Órgãos e Entidades da União a partir de Convênios Celebrados com Instituições do Exterior |
+| 1.7.9.1.01.0.0 | Transferências recebidas por Órgãos e Entidades da União a partir de Convênios Celebrados com Pessoas Físicas |
 
 **Art. 3º** Incluir, no Anexo mencionado no art. 1º, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>ESPECIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1.3.1.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Contribuições de Melhoria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.6.3.1.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outros Serviços de Atendimento à Saúde</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.1.2.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências decorrentes de Compensação Financeira pela Exploração de Recursos Naturais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.1.3.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências de Recursos do Sistema Único de Saúde - SUS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.1.4.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências Diretas do Fundo Nacional do Desenvolvimento da Educação - FNDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.1.7.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências de Convênios da União e de Suas Entidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.2.4.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências de Convênios dos Estados e DF e de Suas Entidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.3.2.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências de Convênios dos Municípios e de Suas Entidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.4.1.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências de Instituições Privadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.6.1.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências do Exterior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.9.1.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências de Pessoas Físicas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.1.1.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências de Recursos do Sistema Único de Saúde - SUS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.1.4.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências de Convênios da União e de Suas Entidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.2.2.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências de Convênios dos Estados e DF e de Suas Entidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.3.2.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências de Convênios dos Municípios e de Suas Entidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.4.1.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências de Instituições Privadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.6.1.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências do Exterior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.4.9.1.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Outras Transferências de Pessoas Físicas</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 1.1.3.1.99.0.0 | Outras Contribuições de Melhoria |
+| 1.6.3.1.99.0.0 | Outros Serviços de Atendimento à Saúde |
+| 1.7.1.2.99.0.0 | Outras Transferências decorrentes de Compensação Financeira pela Exploração de Recursos Naturais |
+| 1.7.1.3.99.0.0 | Outras Transferências de Recursos do Sistema Único de Saúde - SUS |
+| 1.7.1.4.99.0.0 | Outras Transferências Diretas do Fundo Nacional do Desenvolvimento da Educação - FNDE |
+| 1.7.1.7.99.0.0 | Outras Transferências de Convênios da União e de Suas Entidades |
+| 1.7.2.4.99.0.0 | Outras Transferências de Convênios dos Estados e DF e de Suas Entidades |
+| 1.7.3.2.99.0.0 | Outras Transferências de Convênios dos Municípios e de Suas Entidades |
+| 1.7.4.1.99.0.0 | Outras Transferências de Instituições Privadas |
+| 1.7.6.1.99.0.0 | Outras Transferências do Exterior |
+| 1.7.9.1.99.0.0 | Outras Transferências de Pessoas Físicas |
+| 2.4.1.1.99.0.0 | Outras Transferências de Recursos do Sistema Único de Saúde - SUS |
+| 2.4.1.4.99.0.0 | Outras Transferências de Convênios da União e de Suas Entidades |
+| 2.4.2.2.99.0.0 | Outras Transferências de Convênios dos Estados e DF e de Suas Entidades |
+| 2.4.3.2.99.0.0 | Outras Transferências de Convênios dos Municípios e de Suas Entidades |
+| 2.4.4.1.99.0.0 | Outras Transferências de Instituições Privadas |
+| 2.4.6.1.99.0.0 | Outras Transferências do Exterior |
+| 2.4.9.1.99.0.0 | Outras Transferências de Pessoas Físicas |
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se seus efeitos a partir do exercício financeiro de 2022, inclusive no que se refere à elaboração do respectivo Projeto de Lei Orçamentária.
 

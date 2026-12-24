@@ -59,4 +59,8 @@ NELSON TEICH
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AC</p></td><td><p>CRUZEIRO DO SUL</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11370229000120003</p></td><td><p>36400002</p></td><td><p>827.000,00</p></td><td><p>827.000,00</p></td><td><p>10301501985810012</p></td></tr><tr><td><p>PB</p></td><td><p>CONDE</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11570107000120001</p></td><td><p>39970003</p></td><td><p>765.000,00</p></td><td><p>765.000,00</p></td><td><p>10301501985810025</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>1.592.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AC | CRUZEIRO DO SUL | FUNDO MUNICIPAL DE SAUDE | 11370229000120003 | 36400002 | 827.000,00 | 827.000,00 | 10301501985810012 |
+| PB | CONDE | FUNDO MUNICIPAL DE SAUDE | 11570107000120001 | 39970003 | 765.000,00 | 765.000,00 | 10301501985810025 |
+| TOTAL | 2 PROPOSTAS |  | 1.592.000,00 |  |  |  |  |

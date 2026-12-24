@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art.1º** - Certificar que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme declaração de Autodefinição que instrui o processo administrativo 01420.100263/2019-58:
 
-<table><tr></tr><tr><td><p>COMUNIDADE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTADO</p></td></tr><tr><td><p>VILA NOVA</p></td><td><p>PALMEIRÂNDIA</p></td><td><p>MA</p></td></tr></table>
+| COMUNIDADE | MUNICÍPIO | ESTADO |
+| --- | --- | --- |
+| VILA NOVA | PALMEIRÂNDIA | MA |
 
 **Art.2º** Autorizar o registro da presente certificação no Livro de Cadastro Geral nº 019, sob o nº 2.746, às fls. 168.
 

@@ -138,15 +138,32 @@ Revisão do ECF da marca BEMATECH, tipo ECF-IF, modelo MP-40 FI II ECF-IF, homol
 
 2.5.5.1.1. portas internos:
 
-<table><tr><td>     <p>             Identificação       </p><p></p>               </td>    <td>     <p>             Conector       </p><p></p>               </td>    <td>     <p>             Jumper       </p><p></p>               </td>    <td>     <p>             Função       </p><p></p>               </td>   </tr><tr><td>                  CN1       <p></p>               </td>    <td>     <p>             Barra de pinos 2x17       </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>    <td>     <p>             Interface com a Memória Fiscal       </p><p></p>               </td>   </tr><tr><td>     <p>             CN2,    CN3, CN5,CN7, CN12, CN13       </p><p></p>               </td>    <td>     <p>             Inexistente       </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>   </tr><tr><td>     <p>             CN4       </p><p></p>               </td>    <td>     <p>             Barra de pinos 2x20       </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>    <td>     <p>             Slot de extensão - não instalado       </p><p></p>               </td>   </tr><tr><td>     <p>             CN6       </p><p></p>               </td>    <td>     <p>             Barra de pinos 1x4       </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>    <td>     <p>             Sensores de fim e pouco papel       </p><p></p>               </td>   </tr><tr><td>     <p>             CN8       </p><p></p>               </td>    <td>     <p>             Barra de pinos 1x5       </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>    <td>     <p>             Alimentação da placa controladora fiscal e    acionamento de gaveta       </p><p></p>               </td>   </tr><tr><td>     <p>             CN9       </p><p></p>               </td>    <td>     <p>             Barra de pinos 1x6       </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>    <td>     <p>             Comunicação serial com o mecanismo impressor       </p><p></p>               </td>   </tr><tr><td>     <p>             CN11       </p><p></p>               </td>    <td>           Barra de pinos 2x5         </td>    <td>     <p>                    </p><p></p>               </td>    <td>     <p>             Sensores e acionamento externo - não instalado       </p><p></p>               </td>   </tr><tr><td>     <p>             CN14       </p><p></p>               </td>    <td>     <p>             Barra de pinos 1x4       </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>    <td>     <p>             Gerador de clock para o dispositivo relógio - não    instalado       </p><p></p>               </td>   </tr><tr><td>     <p>             TEC OP       </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>    <td>     <p>             Barra de pinos 1x3       </p><p></p>               </td>    <td>     <p>             Intervenção técnica       </p><p></p>               </td>   </tr></table>
+| Identificação | Conector | Jumper | Função |
+| --- | --- | --- | --- |
+| CN1 | Barra de pinos 2x17 |  | Interface com a Memória Fiscal |
+| CN2, CN3, CN5,CN7, CN12, CN13 | Inexistente |  |  |
+| CN4 | Barra de pinos 2x20 |  | Slot de extensão - não instalado |
+| CN6 | Barra de pinos 1x4 |  | Sensores de fim e pouco papel |
+| CN8 | Barra de pinos 1x5 |  | Alimentação da placa controladora fiscal e acionamento de gaveta |
+| CN9 | Barra de pinos 1x6 |  | Comunicação serial com o mecanismo impressor |
+| CN11 | Barra de pinos 2x5 |  | Sensores e acionamento externo - não instalado |
+| CN14 | Barra de pinos 1x4 |  | Gerador de clock para o dispositivo relógio - não instalado |
+| TEC OP |  | Barra de pinos 1x3 | Intervenção técnica |
 
 2.5.5.1.2. portas externas:
 
-<table><tr><td>           Conector         </td>    <td>           Função         </td>   </tr><tr><td>                  DB9 Fêmea       <p></p>               </td>    <td>                  Comunicação    RS232 com computador       <p></p>               </td>   </tr></table>
+| Conector | Função |
+| --- | --- |
+| DB9 Fêmea | Comunicação RS232 com computador |
 
 2.5.5.2. para a placa controladora de impressão:
 
-<table><tr><td>     <p>             Porta       </p><p></p>               </td>    <td>     <p>             Conector       </p><p></p>               </td>    <td>     <p>             Função       </p><p></p>               </td>   </tr><tr><td>     <p>             Interna       </p><p></p>               </td>    <td>     <p>             DB25 - fêmea       </p><p></p>               </td>    <td>     <p>      RS232    para comunicação com a placa controladora fiscal             </p><p></p>               </td>   </tr><tr><td>     <p>             Interna       </p><p></p>               </td>    <td>     <p>             RJ45       </p><p></p>               </td>    <td>     <p>      Saída    de alimentação para a placa fiscal             </p><p></p>               </td>   </tr><tr><td>     <p>             Externa       </p><p></p>               </td>    <td>     <p>             RJ11       </p><p></p>               </td>    <td>     <p>      Acionamento    de gaveta             </p><p></p>               </td>   </tr><tr><td>     <p>             Externa       </p><p></p>               </td>    <td>     <p>             Minidin       </p><p></p>               </td>    <td>     <p>      Entrada    de alimentação             </p><p></p>               </td>   </tr></table>
+| Porta | Conector | Função |
+| --- | --- | --- |
+| Interna | DB25 - fêmea | RS232 para comunicação com a placa controladora fiscal |
+| Interna | RJ45 | Saída de alimentação para a placa fiscal |
+| Externa | RJ11 | Acionamento de gaveta |
+| Externa | Minidin | Entrada de alimentação |
 
 2.5.6. Memória Fiscal:
 

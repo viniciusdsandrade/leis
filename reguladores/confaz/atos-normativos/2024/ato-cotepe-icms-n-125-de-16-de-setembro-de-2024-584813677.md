@@ -29,7 +29,12 @@ I - o item 13 ao campo referente ao Estado de Goiás:
 
 "ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>Operação interna</p></td>      <td rowspan="1" colspan="1"><p>08.070.508/0167-67</p></td>      <td rowspan="1" colspan="1"><p>10.858378-3</p></td>      <td rowspan="1" colspan="1"><p>RAIZEN ENERGIA S.A</p></td>      <td rowspan="1" colspan="1"><p>09.09.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">GOIÁS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>13</td><td>GO</td><td>EAC</td><td>Operação interna</td><td>08.070.508/0167-67</td><td>10.858378-3</td><td>RAIZEN ENERGIA S.A</td><td>09.09.2024</td></tr>
+</table>
 
 ";
 
@@ -37,7 +42,12 @@ II - o item 4 ao campo referente ao Estado de Mato Grosso do Sul:
 
 "ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>MATO GROSSO DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/ OPERAÇÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p>49.972.326/0038-61</p></td>      <td rowspan="1" colspan="1"><p>28.442.478-1</p></td>      <td rowspan="1" colspan="1"><p>MOEMA BIOENERGIA S/A</p></td>      <td rowspan="1" colspan="1"><p>19.08.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">MATO GROSSO DO SUL</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/ INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>4</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/ OPERAÇÃO INTERNA</td><td>49.972.326/0038-61</td><td>28.442.478-1</td><td>MOEMA BIOENERGIA S/A</td><td>19.08.2024</td></tr>
+</table>
 
 ".
 

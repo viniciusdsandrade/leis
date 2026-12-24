@@ -23,15 +23,26 @@ O COMITÊ EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, tendo em vista 
 
 **Art. 1º** Ficam alteradas para dois por cento as alíquotas ad valorem do Imposto de Importação das mercadorias classificadas no seguinte código da Nomenclatura Comum do MERCOSUL - NCM, pelo prazo de doze meses, conforme quotas discriminadas na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>8537.20.90</p></td><td><p>Outros</p></td><td></td></tr><tr><td></td><td><p>Ex 001 - Equipamentos do tipo "Generator Circuit Breaker System", conhecidos comercialmente como Disjuntores de Gerador Trifásico, com tensão máxima nominal de 33 kV, corrente nominal superior ou igual 5,95 kA e inferior ou igual à 50 kA, corrente de curto-circuito simétrica superior ou igual à 63 kA e inferior ou igual à 300 kA</p></td><td><p>170 unidades</p></td></tr><tr><td><p>8537.20.90</p></td><td><p>Outros</p></td><td></td></tr><tr><td></td><td><p>Ex 002 - Equipamentos do tipo "Plug and Switch System", conhecidos como "módulos isolados a gás para proteção, conexão e manobra de transformadores, geradores ou circuitos alimentadores de alta tensão, em subestações de energia elétrica", com tensão nominal de trabalho igual ou superior a 72,5 kV, compostos de chaves seccionadoras, dispositivos de controle local e dispositivos auxiliares, podendo conter também, na sua montagem, chaves de aterramento, disjuntores, transformadores para medição de corrente e/ou potencial e supressores de surto</p></td><td><p>170 unidades</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 8537.20.90 | Outros |  |
+|  | Ex 001 - Equipamentos do tipo "Generator Circuit Breaker System", conhecidos comercialmente como Disjuntores de Gerador Trifásico, com tensão máxima nominal de 33 kV, corrente nominal superior ou igual 5,95 kA e inferior ou igual à 50 kA, corrente de curto-circuito simétrica superior ou igual à 63 kA e inferior ou igual à 300 kA | 170 unidades |
+| 8537.20.90 | Outros |  |
+|  | Ex 002 - Equipamentos do tipo "Plug and Switch System", conhecidos como "módulos isolados a gás para proteção, conexão e manobra de transformadores, geradores ou circuitos alimentadores de alta tensão, em subestações de energia elétrica", com tensão nominal de trabalho igual ou superior a 72,5 kV, compostos de chaves seccionadoras, dispositivos de controle local e dispositivos auxiliares, podendo conter também, na sua montagem, chaves de aterramento, disjuntores, transformadores para medição de corrente e/ou potencial e supressores de surto | 170 unidades |
 
 **Art. 2º** Fica alterada para dois por cento a alíquota ad valorem do Imposto de Importação da mercadoria classificada no seguinte código da Nomenclatura Comum do MERCOSUL - NCM, pelo prazo de doze meses, a partir de 30 de dezembro de 2019, conforme quotas discriminadas na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>3907.61.00</p></td><td><p>De um índice de viscosidade de 78 ml/g ou mais</p></td><td></td></tr><tr><td></td><td><p>Ex 001 - Poli(tereftalato de etileno) pós-condensado, com viscosidade intrínseca superior ou igual a 0,98 dl/g e inferior ou igual a 1,10 dl/g</p></td><td><p>10.000 toneladas</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 3907.61.00 | De um índice de viscosidade de 78 ml/g ou mais |  |
+|  | Ex 001 - Poli(tereftalato de etileno) pós-condensado, com viscosidade intrínseca superior ou igual a 0,98 dl/g e inferior ou igual a 1,10 dl/g | 10.000 toneladas |
 
 **Art. 3º** Fica alterada para dois por cento a alíquota ad valorem do Imposto de Importação da mercadoria classificada no seguinte código da Nomenclatura Comum do MERCOSUL - NCM, pelo prazo de doze meses, a partir de 2 de janeiro de 2020, conforme quotas discriminadas na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>5402.47.10</p></td><td><p>Crus</p></td><td></td></tr><tr><td></td><td><p>Ex 001 - Filamento elástico bicomponente de poliésteres, não texturizado, denominado "Elastomultiéster"</p></td><td><p>2.200 toneladas</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 5402.47.10 | Crus |  |
+|  | Ex 001 - Filamento elástico bicomponente de poliésteres, não texturizado, denominado "Elastomultiéster" | 2.200 toneladas |
 
 **Art. 4º** As alíquotas correspondentes aos códigos acima, da Nomenclatura Comum do MERCOSUL - NCM, ficam assinaladas com o sinal gráfico \*\*, enquanto vigorarem as referidas reduções tarifárias.
 

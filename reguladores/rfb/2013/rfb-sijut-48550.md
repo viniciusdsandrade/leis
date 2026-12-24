@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48550/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48550/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48550"
-sha256_texto: "0fb9009250f68e9f89eb0f251d192fab2dc3f29122e2f0d9ce8d3f5bd8af7413"
+sha256_texto: "de2920a0f278a53600cffe8f707ce256ff303823fd405bbc286a202c764d29d6"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 222, de 11 de dezembro de 2013
@@ -41,4 +41,7 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>11.846.764/0001-19 </p>    </td>    <td>    <p>CACHAÇA SERRA NOVA    (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>   <tr>    <td>    <p>11.856.283/0001-94 </p>    </td>    <td>    <p>VITORIOSA (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 11.846.764/0001-19 | CACHAÇA SERRA NOVA (RECIPIENTE NAO-RETORNAVEL) | De 181ml até 375ml | 2208.40.00 | K |
+| 11.856.283/0001-94 | VITORIOSA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |

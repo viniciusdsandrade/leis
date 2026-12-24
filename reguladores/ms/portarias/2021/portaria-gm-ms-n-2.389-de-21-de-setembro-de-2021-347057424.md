@@ -41,4 +41,6 @@ RODRIGO OTAVIO MOREIRA DA CRUZ
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE AUTORIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE LEITOS DE SUPORTE VENTILATÓRIO PULMONAR</p></td>      <td rowspan="1" colspan="1"><p>COMPETÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>293050</p></td>      <td rowspan="1" colspan="1"><p>SERRINHA</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MUNICIPAL DE SERRINHA</p></td>      <td rowspan="1" colspan="1"><p>2801914</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>PT/GM/MS Nº 644, DE 07/04/2021</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>SETEMBRO/21</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | PORTARIA DE AUTORIZAÇÃO | Nº DE LEITOS DE SUPORTE VENTILATÓRIO PULMONAR | COMPETÊNCIA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 293050 | SERRINHA | HOSPITAL MUNICIPAL DE SERRINHA | 2801914 | MUNICIPAL | PT/GM/MS Nº 644, DE 07/04/2021 | 5 | SETEMBRO/21 |

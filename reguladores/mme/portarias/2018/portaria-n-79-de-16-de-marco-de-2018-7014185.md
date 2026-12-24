@@ -35,10 +35,56 @@ EDUARDO AZEVEDO RODRIGUES
 
 ## ANEXO I — Garantias Físicas de Energia das PEQUENAS CENTRAIS HIDRELÉTRICAS - Leilão "A-4" de 2018
 
-<table><tr></tr><tr><td><p>Pequena Central Hidrelétrica</p></td><td><p>Rio</p></td><td><p>UF</p></td><td><p>Potência Instalada (MW)</p></td><td><p>Garantia Física de Energia (MWmed)</p></td></tr><tr><td><p>Açungui 2E</p></td><td><p>Açungui</p></td><td><p>PR</p></td><td><p>5,900</p></td><td><p>3,12</p></td></tr><tr><td><p>Alto Guaporé 2</p></td><td><p>Guaporé</p></td><td><p>MT</p></td><td><p>7,000</p></td><td><p>5,03</p></td></tr><tr><td><p>Bedim</p></td><td><p>Santana</p></td><td><p>PR</p></td><td><p>6,000</p></td><td><p>3,42</p></td></tr><tr><td><p>Boa Vista II</p></td><td><p>Marrecas</p></td><td><p>PR</p></td><td><p>24,000</p></td><td><p>13,61[*]</p></td></tr><tr><td><p>Brejauba</p></td><td><p>Peixe</p></td><td><p>MG</p></td><td><p>15,926</p></td><td><p>6,56</p></td></tr><tr><td><p>Cachoeira Cinco Veados</p></td><td><p>Toropi</p></td><td><p>RS</p></td><td><p>16,227</p></td><td><p>8,31[*]</p></td></tr><tr><td><p>Campo Belo</p></td><td><p>Vacas Gordas</p></td><td><p>SC</p></td><td><p>9,948</p></td><td><p>4,25</p></td></tr><tr><td><p>Cerquinha III</p></td><td><p>Cerquinha</p></td><td><p>RS</p></td><td><p>7,270</p></td><td><p>3,57[*]</p></td></tr><tr><td><p>Emas Nova</p></td><td><p>Mogi-Guaçu</p></td><td><p>SP</p></td><td><p>10,000</p></td><td><p>5,44</p></td></tr><tr><td><p>Jesuíta</p></td><td><p>Juruena</p></td><td><p>MT</p></td><td><p>22,300</p></td><td><p>18,83</p></td></tr><tr><td><p>Macacos</p></td><td><p>Jaguariaíva</p></td><td><p>PR</p></td><td><p>9,900</p></td><td><p>6,00</p></td></tr><tr><td><p>Monjolo</p></td><td><p>Do Peixe</p></td><td><p>MG</p></td><td><p>13,580</p></td><td><p>5,35</p></td></tr><tr><td><p>Poço Fundo</p></td><td><p>Machado</p></td><td><p>MG</p></td><td><p>30,000</p></td><td><p>17,08</p></td></tr><tr><td><p>Rincão São Miguel</p></td><td><p>Toropi</p></td><td><p>RS</p></td><td><p>9,750</p></td><td><p>4,19</p></td></tr><tr><td><p>Rio do Sul</p></td><td><p>Itajaí Açu</p></td><td><p>SC</p></td><td><p>10,000</p></td><td><p>5,14</p></td></tr><tr><td><p>Salgado</p></td><td><p>São Bartolomeu</p></td><td><p>GO</p></td><td><p>16,000</p></td><td><p>8,79</p></td></tr><tr><td><p>Salto do Guassupi</p></td><td><p>Guassupi</p></td><td><p>RS</p></td><td><p>12,199</p></td><td><p>6,27[*]</p></td></tr><tr><td><p>Sede II</p></td><td><p>Potiribu</p></td><td><p>RS</p></td><td><p>7,000</p></td><td><p>2,89</p></td></tr><tr><td><p>Silveira III</p></td><td><p>Silveira</p></td><td><p>RS</p></td><td><p>7,200</p></td><td><p>3,61</p></td></tr><tr><td><p>Sumidouro</p></td><td><p>Santo Antônio</p></td><td><p>MG</p></td><td><p>14,880</p></td><td><p>5,19</p></td></tr><tr><td><p>Tio Hugo</p></td><td><p>Jacui</p></td><td><p>RS</p></td><td><p>9,800</p></td><td><p>4,43</p></td></tr><tr><td><p>Touros IV</p></td><td><p>Rio dos Touros</p></td><td><p>RS</p></td><td><p>5,750</p></td><td><p>2,72</p></td></tr></table>
+| Pequena Central Hidrelétrica | Rio | UF | Potência Instalada (MW) | Garantia Física de Energia (MWmed) |
+| --- | --- | --- | --- | --- |
+| Açungui 2E | Açungui | PR | 5,900 | 3,12 |
+| Alto Guaporé 2 | Guaporé | MT | 7,000 | 5,03 |
+| Bedim | Santana | PR | 6,000 | 3,42 |
+| Boa Vista II | Marrecas | PR | 24,000 | 13,61[\*] |
+| Brejauba | Peixe | MG | 15,926 | 6,56 |
+| Cachoeira Cinco Veados | Toropi | RS | 16,227 | 8,31[\*] |
+| Campo Belo | Vacas Gordas | SC | 9,948 | 4,25 |
+| Cerquinha III | Cerquinha | RS | 7,270 | 3,57[\*] |
+| Emas Nova | Mogi-Guaçu | SP | 10,000 | 5,44 |
+| Jesuíta | Juruena | MT | 22,300 | 18,83 |
+| Macacos | Jaguariaíva | PR | 9,900 | 6,00 |
+| Monjolo | Do Peixe | MG | 13,580 | 5,35 |
+| Poço Fundo | Machado | MG | 30,000 | 17,08 |
+| Rincão São Miguel | Toropi | RS | 9,750 | 4,19 |
+| Rio do Sul | Itajaí Açu | SC | 10,000 | 5,14 |
+| Salgado | São Bartolomeu | GO | 16,000 | 8,79 |
+| Salto do Guassupi | Guassupi | RS | 12,199 | 6,27[\*] |
+| Sede II | Potiribu | RS | 7,000 | 2,89 |
+| Silveira III | Silveira | RS | 7,200 | 3,61 |
+| Sumidouro | Santo Antônio | MG | 14,880 | 5,19 |
+| Tio Hugo | Jacui | RS | 9,800 | 4,43 |
+| Touros IV | Rio dos Touros | RS | 5,750 | 2,72 |
 
 [\*] Garantia física total do empreendimento (casa de força principal + casa de força complementar).
 
 ## ANEXO II — GARANTIAS FÍSICAS DE ENERGIA DAS CENTRAIS GERADORAS HIDRELÉTRICAS - LEILÃO "A-4" DE 2018
 
-<table><tr></tr><tr><td><p>Central Geradora Hidrelétrica</p></td><td><p>Rio</p></td><td><p>UF</p></td><td><p>Potência Instalada (MW)</p></td><td><p>Garantia Física de Energia (MWmed)</p></td></tr><tr><td><p>Água Benta</p></td><td><p>Palmital</p></td><td><p>PR</p></td><td><p>1,00</p></td><td><p>0,80</p></td></tr><tr><td><p>Água Santa</p></td><td><p>Palmital</p></td><td><p>PR</p></td><td><p>1,00</p></td><td><p>0,65</p></td></tr><tr><td><p>Ano Bom</p></td><td><p>Ano Bom</p></td><td><p>SC</p></td><td><p>3,45</p></td><td><p>1,47</p></td></tr><tr><td><p>Antônio Prado</p></td><td><p>Gavião</p></td><td><p>MG</p></td><td><p>1,00</p></td><td><p>0,80</p></td></tr><tr><td><p>Aristides Maia De Souza</p></td><td><p>Lajeado Gavião</p></td><td><p>SC</p></td><td><p>1,05</p></td><td><p>0,51</p></td></tr><tr><td><p>Bonfim</p></td><td><p>Ribeirão Bonfim</p></td><td><p>GO</p></td><td><p>2,60</p></td><td><p>1,89</p></td></tr><tr><td><p>Botelho</p></td><td><p>Rio Do Alho</p></td><td><p>SC</p></td><td><p>1,00</p></td><td><p>0,59</p></td></tr><tr><td><p>Buritizal</p></td><td><p>Buritizal</p></td><td><p>MT</p></td><td><p>5,00</p></td><td><p>4,57</p></td></tr><tr><td><p>Canastra</p></td><td><p>Suaçuí Grande</p></td><td><p>MG</p></td><td><p>4,00</p></td><td><p>2,03</p></td></tr><tr><td><p>Chalé</p></td><td><p>José Pedro</p></td><td><p>MG</p></td><td><p>2,10</p></td><td><p>1,36</p></td></tr><tr><td><p>Diamantino</p></td><td><p>Diamantino</p></td><td><p>GO</p></td><td><p>3,00</p></td><td><p>2,22</p></td></tr><tr><td><p>Garcia de Angelina</p></td><td><p>Garcia</p></td><td><p>SC</p></td><td><p>2,00</p></td><td><p>1,32</p></td></tr><tr><td><p>Igrejinha</p></td><td><p>Ijuizinho</p></td><td><p>RS</p></td><td><p>4,85</p></td><td><p>2,24</p></td></tr><tr><td><p>Marombas I</p></td><td><p>Marombas</p></td><td><p>SC</p></td><td><p>3,30</p></td><td><p>1,59</p></td></tr><tr><td><p>Marombas II</p></td><td><p>Marombas</p></td><td><p>SC</p></td><td><p>1,80</p></td><td><p>0,86</p></td></tr><tr><td><p>Nova Ponte Queimada II</p></td><td><p>Rio Casca</p></td><td><p>MG</p></td><td><p>3,00</p></td><td><p>1,94</p></td></tr><tr><td><p>Ouro Branco</p></td><td><p>Mourão</p></td><td><p>PR</p></td><td><p>4,00</p></td><td><p>2,85</p></td></tr><tr><td><p>Quilombo</p></td><td><p>Ribeirão Do Quilombo</p></td><td><p>RJ</p></td><td><p>3,00</p></td><td><p>2,04</p></td></tr><tr><td><p>Ramada</p></td><td><p>Antoninha</p></td><td><p>SC</p></td><td><p>3,50</p></td><td><p>1,89</p></td></tr><tr><td><p>Santa Luiza</p></td><td><p>Santa Luiza</p></td><td><p>SC</p></td><td><p>1,30</p></td><td><p>0,58</p></td></tr><tr><td><p>Serra Vermelha</p></td><td><p>Taquari</p></td><td><p>MT</p></td><td><p>3,00</p></td><td><p>2,08</p></td></tr><tr><td><p>Suspiro</p></td><td><p>Suspiro</p></td><td><p>MT</p></td><td><p>5,00</p></td><td><p>2,90</p></td></tr></table>
+| Central Geradora Hidrelétrica | Rio | UF | Potência Instalada (MW) | Garantia Física de Energia (MWmed) |
+| --- | --- | --- | --- | --- |
+| Água Benta | Palmital | PR | 1,00 | 0,80 |
+| Água Santa | Palmital | PR | 1,00 | 0,65 |
+| Ano Bom | Ano Bom | SC | 3,45 | 1,47 |
+| Antônio Prado | Gavião | MG | 1,00 | 0,80 |
+| Aristides Maia De Souza | Lajeado Gavião | SC | 1,05 | 0,51 |
+| Bonfim | Ribeirão Bonfim | GO | 2,60 | 1,89 |
+| Botelho | Rio Do Alho | SC | 1,00 | 0,59 |
+| Buritizal | Buritizal | MT | 5,00 | 4,57 |
+| Canastra | Suaçuí Grande | MG | 4,00 | 2,03 |
+| Chalé | José Pedro | MG | 2,10 | 1,36 |
+| Diamantino | Diamantino | GO | 3,00 | 2,22 |
+| Garcia de Angelina | Garcia | SC | 2,00 | 1,32 |
+| Igrejinha | Ijuizinho | RS | 4,85 | 2,24 |
+| Marombas I | Marombas | SC | 3,30 | 1,59 |
+| Marombas II | Marombas | SC | 1,80 | 0,86 |
+| Nova Ponte Queimada II | Rio Casca | MG | 3,00 | 1,94 |
+| Ouro Branco | Mourão | PR | 4,00 | 2,85 |
+| Quilombo | Ribeirão Do Quilombo | RJ | 3,00 | 2,04 |
+| Ramada | Antoninha | SC | 3,50 | 1,89 |
+| Santa Luiza | Santa Luiza | SC | 1,30 | 0,58 |
+| Serra Vermelha | Taquari | MT | 3,00 | 2,08 |
+| Suspiro | Suspiro | MT | 5,00 | 2,90 |

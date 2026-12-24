@@ -21,7 +21,16 @@ O DIRETOR - PRESIDENTE SUBSTITUTO DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, o uso
 
 **Art. 1º** Tornar pública a aprovação pelo CGFSA, em consulta extraordinária, realizada por meio eletrônico em 16 de dezembro de 2020, do Plano Anual de Investimento do Fundo Setorial do Audiovisual - FSA relativo ao exercício de 2020, com a distribuição dos recursos pelos programas definidos no art. 47 da Medida Provisória nº 2.228-1, de 2001:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p>PLANO ANUAL DE INVESTIMENTO - 2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMAS</p></td>      <td rowspan="1" colspan="2"><p>RECURSOS</p></td>      <td rowspan="1" colspan="3"><p>MODALIDADE FINANCEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$</p></td>      <td rowspan="1" colspan="1"><p>%</p></td>      <td rowspan="1" colspan="1"><p>INVESTIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CRÉDITO</p></td>      <td rowspan="1" colspan="1"><p>APOIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRODECINE</p></td>      <td rowspan="1" colspan="1"><p>135.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>33,8%</p></td>      <td rowspan="1" colspan="1"><p>135.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRODAV</p></td>      <td rowspan="1" colspan="1"><p>135.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>33,8%</p></td>      <td rowspan="1" colspan="1"><p>135.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROINFRA</p></td>      <td rowspan="1" colspan="1"><p>129.777.787,00</p></td>      <td rowspan="1" colspan="1"><p>32,4%</p></td>      <td rowspan="1" colspan="1"><p>30.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>97.300.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.477.787,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>399.777.787,00</p></td>      <td rowspan="1" colspan="1"><p>100,00%</p></td>      <td rowspan="1" colspan="1"><p>300.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>97.300.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.477.787,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">PLANO ANUAL DE INVESTIMENTO - 2020</td></tr>
+<tr><td>PROGRAMAS</td><td colspan="2">RECURSOS</td><td colspan="3">MODALIDADE FINANCEIRA</td></tr>
+<tr><td></td><td>R$</td><td>%</td><td>INVESTIMENTO</td><td>CRÉDITO</td><td>APOIO</td></tr>
+<tr><td>PRODECINE</td><td>135.000.000,00</td><td>33,8%</td><td>135.000.000,00</td><td>0</td><td>0</td></tr>
+<tr><td>PRODAV</td><td>135.000.000,00</td><td>33,8%</td><td>135.000.000,00</td><td>0</td><td>00</td></tr>
+<tr><td>PROINFRA</td><td>129.777.787,00</td><td>32,4%</td><td>30.000.000,00</td><td>97.300.000,00</td><td>2.477.787,00</td></tr>
+<tr><td>TOTAL GERAL</td><td>399.777.787,00</td><td>100,00%</td><td>300.000.000,00</td><td>97.300.000,00</td><td>2.477.787,00</td></tr>
+</table>
 
 **Parágrafo único.** Do total dos recursos relativos à modalidade de crédito, R$ 47.300.000,00 (quarenta e sete milhões e trezentos mil reais) são destinados à operações diretas e R$ 50.000.000,00 (cinquenta milhões de reais) à operações descentralizadas.
 

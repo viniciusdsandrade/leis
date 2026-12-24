@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69125/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69125/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69125"
-sha256_texto: "d521db7a44a51d795d38569e7c86f3f6e107cde6e90b703fe01881d4df43dfab"
+sha256_texto: "1f3796e64aa03cc491c12e42c4f1bada244edfc916fc640eb1bce1088efb0356"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/SJR nº 106, de 25 de outubro de 2011
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM SÃO JOSÉ DO RIO PRETO/SP , tendo e
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – falta de auferimento de receita bruta por nove meses consecutivos, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  		<td>  			<p>DT.  			EFEITO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>49.654.395/0001-35  			  			</p>  		</td>  		<td>  			<p>MACCHIONE  			PROJETO CONSTRUÇÃO E PAVIMENTAÇÃO LTDA  			  			</p>  		</td>  		<td>  			<p>10850.722816/2011-00  			  			</p>  		</td>  		<td>  			<p>01/01/08  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 49.654.395/0001-35 | MACCHIONE PROJETO CONSTRUÇÃO E PAVIMENTAÇÃO LTDA | 10850.722816/2011-00 | 01/01/08 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

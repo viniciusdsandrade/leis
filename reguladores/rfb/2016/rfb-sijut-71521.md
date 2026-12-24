@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71521/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71521/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71521"
-sha256_texto: "ad242c0c46352c83b17460066542bfaab40c1d08310fef979b4d9b3a6e1ab225"
+sha256_texto: "9e581147507c7ac05891b446d1a0254f7bb8a33cde4c02c1758c400cca92e97f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 4, de 12 de fevereiro de 2016
@@ -27,7 +27,11 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA, no uso da competên
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TIAGO  			DA SILVA</p>  		</td>  		<td>  			<p>097.668.179-01</p>  		</td>  		<td>  			<p>10926.720073/2016-17</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANGELA  			FATIMA WINTER</p>  		</td>  		<td>  			<p>082.139.249-24</p>  		</td>  		<td>  			<p>10926.721237/2015-34</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CRISTIAN  			LUCAS BAPTISTELLA</p>  		</td>  		<td>  			<p>077.327.569-08</p>  		</td>  		<td>  			<p>10926.721238/2015-89</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| TIAGO DA SILVA | 097.668.179-01 | 10926.720073/2016-17 |
+| ANGELA FATIMA WINTER | 082.139.249-24 | 10926.721237/2015-34 |
+| CRISTIAN LUCAS BAPTISTELLA | 077.327.569-08 | 10926.721238/2015-89 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados também deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior CADADUANA, para fins da sua efetivação no Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o art. 9º, § 1º da IN RFB 1.273, de 8 de junho de 2012.
 

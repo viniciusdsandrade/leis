@@ -23,7 +23,9 @@ O COMANDANTE DA AERONÁUTICA, de acordo com o art. 23, inciso XIV, da Estrutura 
 
 **Art. 1º** Distribuir, para o ano de 2022, o efetivo do Quadro de Sargentos da Reserva de 2ª Classe Convocados (QSCon), por graduação, conforme a tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º Sargento</p></td>      <td rowspan="1" colspan="1"><p>3.700</p></td>     </tr>    </tbody>   </table>
+| Graduação | Total |
+| --- | --- |
+| 3º Sargento | 3.700 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

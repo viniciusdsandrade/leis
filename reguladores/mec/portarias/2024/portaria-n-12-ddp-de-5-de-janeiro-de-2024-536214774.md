@@ -29,7 +29,11 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>EDUARDO CAMILO INACIO</p></td>      <td rowspan="1" colspan="1"><p>8,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>NATHALIA DA CRUZ ALVES</p></td>      <td rowspan="1" colspan="1"><p>8,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MATHEUS MACHADO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>7,96</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | EDUARDO CAMILO INACIO | 8,83 |
+| 2º | NATHALIA DA CRUZ ALVES | 8,09 |
+| 3º | MATHEUS MACHADO DOS SANTOS | 7,96 |
 
 Lista de Pessoas com Deficiência:
 

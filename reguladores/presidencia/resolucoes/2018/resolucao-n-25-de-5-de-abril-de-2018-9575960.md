@@ -23,7 +23,18 @@ Prorroga direito antidumping definitivo, por um prazo de até 5 (cinco) anos, ap
 
 **Art. 1º** A aplicação do direito**antidumping**definitivo às importações brasileiras de papel cuchê leve comumente classificadas no subitem 4910.22.90 da Nomenclatura Comum do Mercosul - NCM, quando originárias da Alemanha, Bélgica, Finlândia e Suécia, fica prorrogada por até cinco anos, a ser recolhido sob a forma das seguintes alíquotas específicas fixadas em dólares estadunidenses por tonelada:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo (em US$/t)</p></td></tr><tr><td><p>Finlândia</p></td><td><p>UPM-Kymmene Corporation</p></td><td><p>133,74</p></td></tr><tr><td></td><td><p>Stora Enso Oyj</p></td><td><p>133,74</p></td></tr><tr><td></td><td><p>Sappi Finland I Oy.</p></td><td><p>133,74</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>595,29</p></td></tr><tr><td><p>Alemanha</p></td><td><p>Stora Enso Kabel GmbH</p></td><td><p>106,77</p></td></tr><tr><td></td><td><p>Norske Skog Walsum GmbH</p></td><td><p>45,94</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>106,77</p></td></tr><tr><td><p>Bélgica</p></td><td><p>Sappi Lanaken N.V.</p></td><td><p>96,96</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>96,96</p></td></tr><tr><td><p>Suécia</p></td><td><p>Todos</p></td><td><p>133,74</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo (em US$/t) |
+| --- | --- | --- |
+| Finlândia | UPM-Kymmene Corporation | 133,74 |
+|  | Stora Enso Oyj | 133,74 |
+|  | Sappi Finland I Oy. | 133,74 |
+|  | Demais | 595,29 |
+| Alemanha | Stora Enso Kabel GmbH | 106,77 |
+|  | Norske Skog Walsum GmbH | 45,94 |
+|  | Demais | 106,77 |
+| Bélgica | Sappi Lanaken N.V. | 96,96 |
+|  | Demais | 96,96 |
+| Suécia | Todos | 133,74 |
 
 **Parágrafo único.** O direito antidumping de que trata o**caput**não inclui o papel cuchê leve em tiras ou rolos de largura não superior a quinze centímetros ou em folhas nas quais nenhum lado exceda trezentos e sessenta milímetros, quando não dobradas, comumente classificado no código 4810.22.10 da NCM.
 
@@ -49,7 +60,22 @@ Nos termos do inciso III do art. 41 do Decreto no1.602, de 23 de agosto de 1995,
 
 Tendo sido verificada a existência de dumping nas exportações de papel cuchê leve para o Brasil, originárias da Alemanha, da Bélgica, do Canadá, dos EUA, da Finlândia e da Suécia, e de dano à indústria doméstica decorrente de tal prática, conforme o disposto noart. 42 do Decreto no1.602, de 1995, a investigação foi encerrada, por meio da Resolução CAMEX no25, de 19 de abril de 2012, publicada no D.O.U. de 23 de abril de 2012, com a aplicação do direito antidumping definitivo, na forma de alíquota específica, conforme a seguir:
 
-<table><tr><td><p><strong>Direito antidumping Definitivo</strong></p><p><em>Em US$/t</em></p></td></tr><tr><td><p><strong>País</strong></p></td><td><p><strong>Produtor/Exportador</strong></p></td><td><p><strong>Direito Antidumping Definitivo em (US$/t)</strong></p></td></tr><tr><td><p>EUA</p></td><td><p>Evergreen Packaging Inc.</p></td><td><p>179,69</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>473,76</p></td></tr><tr><td><p>Finlândia</p></td><td><p>UPM-Kymmene Corporation</p></td><td><p>133,74</p></td></tr><tr><td></td><td><p>Stora Enso Oyj</p></td><td><p>133,74</p></td></tr><tr><td></td><td><p>Sappi Finland I Oy.</p></td><td><p>133,74</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>595,29</p></td></tr><tr><td><p>Alemanha</p></td><td><p>Stora Enso Kabel GmbH</p></td><td><p>106,77</p></td></tr><tr><td></td><td><p>Norske Skog Walsum GmbH</p></td><td><p>45,94</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>106,77</p></td></tr><tr><td><p>Bélgica</p></td><td><p>Sappi Lanaken N.V.</p></td><td><p>96,96</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>96,96</p></td></tr><tr><td><p>Suécia</p></td><td><p>Todos</p></td><td><p>133,74</p></td></tr><tr><td><p>Canadá</p></td><td><p>Todos</p></td><td><p>153,28</p></td></tr></table>
+| **Direito antidumping Definitivo**<br>*Em US$/t* |  |  |
+| --- | --- | --- |
+| **País** | **Produtor/Exportador** | **Direito Antidumping Definitivo em (US$/t)** |
+| EUA | Evergreen Packaging Inc. | 179,69 |
+|  | Demais | 473,76 |
+| Finlândia | UPM-Kymmene Corporation | 133,74 |
+|  | Stora Enso Oyj | 133,74 |
+|  | Sappi Finland I Oy. | 133,74 |
+|  | Demais | 595,29 |
+| Alemanha | Stora Enso Kabel GmbH | 106,77 |
+|  | Norske Skog Walsum GmbH | 45,94 |
+|  | Demais | 106,77 |
+| Bélgica | Sappi Lanaken N.V. | 96,96 |
+|  | Demais | 96,96 |
+| Suécia | Todos | 133,74 |
+| Canadá | Todos | 153,28 |
 
 **2. DA REVISÃO**
 
@@ -267,7 +293,16 @@ Para o cálculo do AFRMM, foi necessário identificar as operações de importa�
 
 A conversão de dólares estadunidenses para reais foi realizada a partir da utilização da taxa de câmbio média do período de investigação de retomada de dumping, obtida com base nas taxas de câmbio diárias oficiais publicadas pelo Banco Central do Brasil (taxa de câmbio BRL-USD de 3,69508).
 
-<table><tr><td><p><strong>Valor normal da Alemanha, internalizado no mercado brasileiro</strong></p><p><em>Em US$/t e R$/t</em></p></td></tr><tr><td><p>Preço Médio na Alemanha -<strong>FOB</strong>(US$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Frete e Seguro Internacional</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>AFRMM</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Despesas de Internação</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p><strong>Preço CIF Internado (R$/t)</strong></p></td><td><p><strong>2.825,38</strong></p></td></tr></table>
+| **Valor normal da Alemanha, internalizado no mercado brasileiro**<br>*Em US$/t e R$/t* |  |
+| --- | --- |
+| Preço Médio na Alemanha -**FOB**(US$/t) | [Confidencial] |
+| Frete e Seguro Internacional | [Confidencial] |
+| Preço CIF (US$/t) | [Confidencial] |
+| Preço CIF (R$/t) | [Confidencial] |
+| Imposto de Importação | [Confidencial] |
+| AFRMM | [Confidencial] |
+| Despesas de Internação | [Confidencial] |
+| **Preço CIF Internado (R$/t)** | **2.825,38** |
 
 Desse modo, para fins de início desta revisão, apurou-se o valor normal médio para a Alemanha, internalizado no mercado brasileiro, de**R$ 2.825,38/t**(dois mil e oitocentos e vinte e cinco reais e trinta e oito centavos por tonelada).
 
@@ -281,7 +316,10 @@ Para garantir a justa comparação, foi apurado o preço de venda de papel cuch�
 
 O cálculo realizado para avaliar se há probabilidade de retomada de dumping está apresentado a seguir.
 
-<table><tr><td><p><strong>Comparação entre valor normal internalizado e preço da indústria doméstica</strong></p><p><em>Em R$/t</em></p></td></tr><tr><td><p><strong>Valor Normal CIF internado da Alemanha (A)</strong></p></td><td><p><strong>Preço da indústria doméstica (B)</strong></p></td><td><p><strong>Diferença</strong></p><p><strong>(C=A-B)</strong></p></td></tr><tr><td><p>2.825,38</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td></tr></table>
+| **Comparação entre valor normal internalizado e preço da indústria doméstica**<br>*Em R$/t* |  |  |
+| --- | --- | --- |
+| **Valor Normal CIF internado da Alemanha (A)** | **Preço da indústria doméstica (B)** | **Diferença**<br>**(C=A-B)** |
+| 2.825,38 | [confidencial] | [confidencial] |
 
 Desse modo, para fins de início desta revisão, apurou-se que a diferença na comparação entre o valor normal internalizado no mercado brasileiro e o preço da indústria doméstica foi**R$**[confidencial]**/t**([confidencial]).
 
@@ -293,7 +331,16 @@ Conforme apontado no item 5.1 deste documento, o valor normal da Bélgica foi ob
 
 Com vistas a determinar a probabilidade de retomada do dumping, caso haja a extinção do direito atualmente em vigor, buscou-se internalizar o valor normal da Bélgica no mercado brasileiro, para viabilizar sua comparação com o preço médio de venda do produto similar doméstico no mesmo mercado. Para tanto, foi utilizada a mesma metodologia descrita no item 5.1.1.1 supra.
 
-<table><tr><td><p><strong>Valor normal da Bélgica, internalizado no mercado brasileiro</strong></p><p><em>Em US$/t e R$/t</em></p></td></tr><tr><td><p>Preço Médio na Bélgica -<strong>FOB</strong>(US$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Frete e Seguro Internacional</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>AFRMM</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Despesas de Internação</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p><strong>Preço CIF Internado (R$/t)</strong></p></td><td><p><strong>2.785,32</strong></p></td></tr></table>
+| **Valor normal da Bélgica, internalizado no mercado brasileiro**<br>*Em US$/t e R$/t* |  |
+| --- | --- |
+| Preço Médio na Bélgica -**FOB**(US$/t) | [Confidencial] |
+| Frete e Seguro Internacional | [Confidencial] |
+| Preço CIF (US$/t) | [Confidencial] |
+| Preço CIF (R$/t) | [Confidencial] |
+| Imposto de Importação | [Confidencial] |
+| AFRMM | [Confidencial] |
+| Despesas de Internação | [Confidencial] |
+| **Preço CIF Internado (R$/t)** | **2.785,32** |
 
 Desse modo, para fins de início desta revisão, apurou-se o valor normal médio para a Bélgica, internalizado no mercado brasileiro, de**R$ 2.785,32/t**(dois mil e setecentos e oitenta e cinco reais e trinta e dois centavos por tonelada).
 
@@ -307,7 +354,10 @@ Para garantir a justa comparação, foi apurado o preço de venda de papel cuch�
 
 O cálculo realizado para avaliar se há probabilidade de retomada de dumping está apresentado a seguir.
 
-<table><tr><td><p><strong>Comparação entre valor normal internalizado e preço da indústria doméstica</strong></p><p><em>Em R$/t</em></p></td></tr><tr><td><p><strong>Valor Normal CIF internado da Bélgica (A)</strong></p></td><td><p><strong>Preço da indústria doméstica (B)</strong></p></td><td><p><strong>Diferença</strong></p><p><strong>(C=A-B)</strong></p></td></tr><tr><td><p>2.785,32</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td></tr></table>
+| **Comparação entre valor normal internalizado e preço da indústria doméstica**<br>*Em R$/t* |  |  |
+| --- | --- | --- |
+| **Valor Normal CIF internado da Bélgica (A)** | **Preço da indústria doméstica (B)** | **Diferença**<br>**(C=A-B)** |
+| 2.785,32 | [confidencial] | [confidencial] |
 
 Desse modo, para fins de início desta revisão, apurou-se que a diferença na comparação entre o valor normal internalizado no mercado brasileiro e o preço da indústria doméstica foi**R$**[confidencial]**/t**([confidencial]).
 
@@ -321,7 +371,16 @@ Conforme apontado no item 5.1 deste documento, o valor normal do Canadá foi obt
 
 Com vistas a determinar a probabilidade de retomada do dumping, caso haja a extinção do direito atualmente em vigor, buscou-se internalizar o valor normal do Canadá no mercado brasileiro, para viabilizar sua comparação com o preço médio de venda do produto similar doméstico no mesmo mercado. Para tanto, foi utilizada a mesma metodologia descrita no item 5.1.1.1 supra.
 
-<table><tr><td><p><strong>Valor normal do Canadá, internalizado no mercado brasileiro</strong></p><p><em>Em US$/t e R$/t</em></p></td></tr><tr><td><p>Preço Médio no Canadá -<strong>FOB</strong>(US$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Frete e Seguro Internacional</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>AFRMM</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Despesas de Internação</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p><strong>Preço CIF Internado (R$/t)</strong></p></td><td><p><strong>3.704,62</strong></p></td></tr></table>
+| **Valor normal do Canadá, internalizado no mercado brasileiro**<br>*Em US$/t e R$/t* |  |
+| --- | --- |
+| Preço Médio no Canadá -**FOB**(US$/t) | [Confidencial] |
+| Frete e Seguro Internacional | [Confidencial] |
+| Preço CIF (US$/t) | [Confidencial] |
+| Preço CIF (R$/t) | [Confidencial] |
+| Imposto de Importação | [Confidencial] |
+| AFRMM | [Confidencial] |
+| Despesas de Internação | [Confidencial] |
+| **Preço CIF Internado (R$/t)** | **3.704,62** |
 
 Desse modo, para fins de início desta revisão, apurou-se o valor normal médio para o Canadá, internalizado no mercado brasileiro, de**R$ 3.704,62/t**(três mil e setecentos e quatro reais e sessenta e dois centavos por tonelada).
 
@@ -335,7 +394,10 @@ Para garantir a justa comparação, foi apurado o preço de venda de papel cuch�
 
 O cálculo realizado para avaliar se há probabilidade de retomada de dumping está apresentado a seguir.
 
-<table><tr><td><p><strong>Comparação entre valor normal internalizado e preço da indústria doméstica</strong></p><p><em>Em R$/t</em></p></td></tr><tr><td><p><strong>Valor Normal CIF internado do Canadá (A)</strong></p></td><td><p><strong>Preço da indústria doméstica (B)</strong></p></td><td><p><strong>Diferença</strong></p><p><strong>(C=A-B)</strong></p></td></tr><tr><td><p>3.704,62</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td></tr></table>
+| **Comparação entre valor normal internalizado e preço da indústria doméstica**<br>*Em R$/t* |  |  |
+| --- | --- | --- |
+| **Valor Normal CIF internado do Canadá (A)** | **Preço da indústria doméstica (B)** | **Diferença**<br>**(C=A-B)** |
+| 3.704,62 | [confidencial] | [confidencial] |
 
 Desse modo, para fins de início desta revisão, apurou-se que a diferença na comparação entre o valor normal internalizado no mercado brasileiro e o preço da indústria doméstica foi**R$**[confidencial]**/t**([confidencial]).
 
@@ -349,7 +411,16 @@ Conforme apontado no item 5.1 deste documento, o valor normal dos EUA foi obtido
 
 Com vistas a determinar a probabilidade de retomada do dumping, caso haja a extinção do direito atualmente em vigor, buscou-se internalizar o valor normal dos EUA no mercado brasileiro, para viabilizar sua comparação com o preço médio de venda do produto similar doméstico no mesmo mercado. Para tanto, foi utilizada a mesma metodologia descrita no item 5.1.1.1 supra.
 
-<table><tr><td><p><strong>Valor normal dos EUA, internalizado no mercado brasileiro</strong></p><p><em>Em US$/t e R$/t</em></p></td></tr><tr><td><p>Preço Médio nos EUA -<strong>FOB</strong>(US$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Frete e Seguro Internacional</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>AFRMM</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Despesas de Internação</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p><strong>Preço CIF Internado (R$/t)</strong></p></td><td><p><strong>3.600,22</strong></p></td></tr></table>
+| **Valor normal dos EUA, internalizado no mercado brasileiro**<br>*Em US$/t e R$/t* |  |
+| --- | --- |
+| Preço Médio nos EUA -**FOB**(US$/t) | [Confidencial] |
+| Frete e Seguro Internacional | [Confidencial] |
+| Preço CIF (US$/t) | [Confidencial] |
+| Preço CIF (R$/t) | [Confidencial] |
+| Imposto de Importação | [Confidencial] |
+| AFRMM | [Confidencial] |
+| Despesas de Internação | [Confidencial] |
+| **Preço CIF Internado (R$/t)** | **3.600,22** |
 
 Desse modo, para fins de início desta revisão, apurou-se o valor normal médio para os EUA, internalizado no mercado brasileiro, de**R$ 3.600,22/t**(três mil e seiscentos reais e vinte e dois por tonelada).
 
@@ -363,7 +434,10 @@ Para garantir a justa comparação, foi apurado o preço de venda de papel cuch�
 
 O cálculo realizado para avaliar se há probabilidade de retomada de dumping está apresentado a seguir.
 
-<table><tr><td><p><strong>Comparação entre valor normal internalizado e preço da indústria doméstica</strong></p><p><em>Em R$/t</em></p></td></tr><tr><td><p><strong>Valor Normal CIF internado dos EUA (A)</strong></p></td><td><p><strong>Preço da indústria doméstica (B)</strong></p></td><td><p><strong>Diferença</strong></p><p><strong>(C=A-B)</strong></p></td></tr><tr><td><p>3.600,22</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td></tr></table>
+| **Comparação entre valor normal internalizado e preço da indústria doméstica**<br>*Em R$/t* |  |  |
+| --- | --- | --- |
+| **Valor Normal CIF internado dos EUA (A)** | **Preço da indústria doméstica (B)** | **Diferença**<br>**(C=A-B)** |
+| 3.600,22 | [confidencial] | [confidencial] |
 
 Desse modo, para fins de início desta revisão, apurou-se que a diferença na comparação entre o valor normal internalizado no mercado brasileiro e o preço da indústria doméstica foi**R$ R$**[confidencial]**/t**([confidencial]).
 
@@ -377,7 +451,16 @@ Conforme apontado no item 5.1 deste documento, o valor normal da Finlândia foi 
 
 Com vistas a determinar a probabilidade de retomada do dumping, caso haja a extinção do direito atualmente em vigor, buscou-se internalizar o valor normal da Finlândia no mercado brasileiro, para viabilizar sua comparação com o preço médio de venda do produto similar doméstico no mesmo mercado. Para tanto, foi utilizada a mesma metodologia descrita no item 5.1.1.1 supra.
 
-<table><tr><td><p><strong>Valor normal da Finlândia, internalizado no mercado brasileiro</strong></p><p><em>Em US$/t e R$/t</em></p></td></tr><tr><td><p>Preço Médio na Finlândia -<strong>FOB</strong>(US$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Frete e Seguro Internacional</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>AFRMM</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Despesas de Internação</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p><strong>Preço CIF Internado (R$/t)</strong></p></td><td><p><strong>2.841,40</strong></p></td></tr></table>
+| **Valor normal da Finlândia, internalizado no mercado brasileiro**<br>*Em US$/t e R$/t* |  |
+| --- | --- |
+| Preço Médio na Finlândia -**FOB**(US$/t) | [Confidencial] |
+| Frete e Seguro Internacional | [Confidencial] |
+| Preço CIF (US$/t) | [Confidencial] |
+| Preço CIF (R$/t) | [Confidencial] |
+| Imposto de Importação | [Confidencial] |
+| AFRMM | [Confidencial] |
+| Despesas de Internação | [Confidencial] |
+| **Preço CIF Internado (R$/t)** | **2.841,40** |
 
 Desse modo, para fins de início desta revisão, apurou-se o valor normal médio para a Finlândia, internalizado no mercado brasileiro, de**R$ 2.841,40/t**(dois mil e oitocentos e quarenta e um reais e quarenta centavos por tonelada).
 
@@ -391,7 +474,10 @@ Para garantir a justa comparação, foi apurado o preço de venda de papel cuch�
 
 O cálculo realizado para avaliar se há probabilidade de retomada de dumping está apresentado a seguir.
 
-<table><tr><td><p><strong>Comparação entre valor normal internalizado e preço da indústria doméstica</strong></p><p><em>Em R$/t</em></p></td></tr><tr><td><p><strong>Valor Normal CIF internado da Finlândia (A)</strong></p></td><td><p><strong>Preço da indústria doméstica (B)</strong></p></td><td><p><strong>Diferença</strong></p><p><strong>(C=A-B)</strong></p></td></tr><tr><td><p>2.841,40</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td></tr></table>
+| **Comparação entre valor normal internalizado e preço da indústria doméstica**<br>*Em R$/t* |  |  |
+| --- | --- | --- |
+| **Valor Normal CIF internado da Finlândia (A)** | **Preço da indústria doméstica (B)** | **Diferença**<br>**(C=A-B)** |
+| 2.841,40 | [confidencial] | [confidencial] |
 
 Desse modo, para fins de início desta revisão, apurou-se que a diferença na comparação entre o valor normal internalizado no mercado brasileiro e o preço da indústria doméstica foi**R$**[confidencial]**/t**([confidencial]).
 
@@ -405,7 +491,16 @@ Conforme apontado no item 5.1 deste documento, o valor normal da Suécia foi obt
 
 Com vistas a determinar a probabilidade de retomada do dumping, caso haja a extinção do direito atualmente em vigor, buscou-se internalizar o valor normal da Suécia no mercado brasileiro, para viabilizar sua comparação com o preço médio de venda do produto similar doméstico no mesmo mercado. Para tanto, foi utilizada a mesma metodologia descrita no item 5.1.1.1 supra.
 
-<table><tr><td><p><strong>Valor normal da Suécia, internalizado no mercado brasileiro</strong></p><p><em>Em US$/t e R$/t</em></p></td></tr><tr><td><p>Preço Médio na Suécia -<strong>FOB</strong>(US$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Frete e Seguro Internacional</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>AFRMM</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p>Despesas de Internação</p></td><td><p>[Confidencial]</p></td></tr><tr><td><p><strong>Preço CIF Internado (R$/t)</strong></p></td><td><p><strong>2.814,69</strong></p></td></tr></table>
+| **Valor normal da Suécia, internalizado no mercado brasileiro**<br>*Em US$/t e R$/t* |  |
+| --- | --- |
+| Preço Médio na Suécia -**FOB**(US$/t) | [Confidencial] |
+| Frete e Seguro Internacional | [Confidencial] |
+| Preço CIF (US$/t) | [Confidencial] |
+| Preço CIF (R$/t) | [Confidencial] |
+| Imposto de Importação | [Confidencial] |
+| AFRMM | [Confidencial] |
+| Despesas de Internação | [Confidencial] |
+| **Preço CIF Internado (R$/t)** | **2.814,69** |
 
 Desse modo, para fins de início desta revisão, apurou-se o valor normal médio para a Suécia, internalizado no mercado brasileiro, de**R$ 2.814,69/t**(dois mil e oitocentos e quatorze reais e sessenta e nove centavos por tonelada).
 
@@ -419,7 +514,10 @@ Para garantir a justa comparação, foi apurado o preço de venda de papel cuch�
 
 O cálculo realizado para avaliar se há probabilidade de retomada de dumping está apresentado a seguir.
 
-<table><tr><td><p><strong>Comparação entre valor normal internalizado e preço da indústria doméstica</strong></p><p><em>Em R$/t</em></p></td></tr><tr><td><p><strong>Valor Normal CIF internado da Suécia (A)</strong></p></td><td><p><strong>Preço da indústria doméstica (B)</strong></p></td><td><p><strong>Diferença</strong></p><p><strong>(C=A-B)</strong></p></td></tr><tr><td><p>2.814,69</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td></tr></table>
+| **Comparação entre valor normal internalizado e preço da indústria doméstica**<br>*Em R$/t* |  |  |
+| --- | --- | --- |
+| **Valor Normal CIF internado da Suécia (A)** | **Preço da indústria doméstica (B)** | **Diferença**<br>**(C=A-B)** |
+| 2.814,69 | [confidencial] | [confidencial] |
 
 Desse modo, para fins de início desta revisão, apurou-se que a diferença na comparação entre o valor normal internalizado no mercado brasileiro e o preço da indústria doméstica foi**R$**[confidencial]**/t**([confidencial]).
 
@@ -439,13 +537,25 @@ Nesse sentido, dado que não foram verificadas exportações em quantidades repr
 
 A fim de avaliar o potencial exportador da Alemanha, da Bélgica, da Finlândia e da Suécia, a indústria doméstica apresentou os dados de capacidade instalada dessas origens, em mil toneladas, extraídos da publicação "**Capacity Forecast - Western Europe**", publicado pela Pulp and Paper Products Council(PPPC) em janeiro de 2016. Os dados divulgados pelo relatório agregam toda a indústria de papel revestido (**coated paper**), de forma que os dados também refletem a capacidade produtiva dos papéis revestidos de gramaturas diversas do produto objeto do direito e os papéis para impressão por rotogravura, os quais não estão incluídos na definição do produto objeto do direito.
 
-<table><tr><td><p><strong>Capacidade instalada de papel revestido fabricado a partir de pasta mecânica</strong></p><p><em>Em mil toneladas</em></p></td></tr><tr><td><p><strong>Período</strong></p></td><td><p><strong>Alemanha</strong></p></td><td><p><strong>Bélgica</strong></p></td><td><p><strong>Finlândia</strong></p></td><td><p><strong>Suécia</strong></p></td><td><p><strong>Total</strong></p></td></tr><tr><td><p>2010</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p><strong>[confidencial]</strong></p></td></tr><tr><td><p>2011</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p><strong>[confidencial]</strong></p></td></tr><tr><td><p>2012</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p><strong>[confidencial]</strong></p></td></tr><tr><td><p>2013</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p><strong>[confidencial]</strong></p></td></tr><tr><td><p>2014</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p><strong>[confidencial]</strong></p></td></tr><tr><td><p>2015</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p><strong>[confidencial]</strong></p></td></tr></table>
+| **Capacidade instalada de papel revestido fabricado a partir de pasta mecânica**<br>*Em mil toneladas* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| **Período** | **Alemanha** | **Bélgica** | **Finlândia** | **Suécia** | **Total** |
+| 2010 | [confidencial] | [confidencial] | [confidencial] | [confidencial] | **[confidencial]** |
+| 2011 | [confidencial] | [confidencial] | [confidencial] | [confidencial] | **[confidencial]** |
+| 2012 | [confidencial] | [confidencial] | [confidencial] | [confidencial] | **[confidencial]** |
+| 2013 | [confidencial] | [confidencial] | [confidencial] | [confidencial] | **[confidencial]** |
+| 2014 | [confidencial] | [confidencial] | [confidencial] | [confidencial] | **[confidencial]** |
+| 2015 | [confidencial] | [confidencial] | [confidencial] | [confidencial] | **[confidencial]** |
 
 A capacidade instalada de papéis revestidos fabricados a partir de pasta mecânica da Alemanha, da Bélgica, da Finlândia e da Suécia retraiu, desde 2010, em 20%. Mais ainda, segundo a publicação, 2015 representaria o décimo ano seguido de queda. Do ápice de [confidencial] milhões de toneladas atingida em 2005, a capacidade instalada da Europa ocidental apresentou retração de 33% (3,5 milhões t) de 2005 para 2015. Essa retração pode ser explicada pela mudança no padrão de consumo, motivada pela expansão das mídias eletrônicas.
 
 O mesmo relatório, "**Capacity Forecast - Western Europe**", divulga as perspectivas de capacidade instalada para a Europa Ocidental (incluindo-se outras três origens importantes na produção de papéis revestidos fabricados a partir de pasta mecânica - França, Itália e Reino Unido). O quadro a seguir apresenta as perspectivas de capacidade instalada para a Europa Ocidental desses produtos.
 
-<table><tr><td><p><strong>Capacidade instalada prevista de papel revestido fabricado a partir de pasta mecânica</strong></p><p><em>Em mil toneladas</em></p></td></tr><tr><td></td><td><p><strong>2016*</strong></p></td><td><p><strong>2017</strong></p></td><td><p><strong>2018</strong></p></td><td><p><strong>2019</strong></p></td><td><p><strong>2020</strong></p></td></tr><tr><td><p><strong>Europa Ocidental</strong></p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td></tr><tr><td><p>*O estudo é de janeiro de 2016, razão pela qual os dados referentes à capacidade instalada desse ano constituíam uma previsão.</p></td></tr></table>
+| **Capacidade instalada prevista de papel revestido fabricado a partir de pasta mecânica**<br>*Em mil toneladas* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **2016\*** | **2017** | **2018** | **2019** | **2020** |
+| **Europa Ocidental** | [confidencial] | [confidencial] | [confidencial] | [confidencial] | [confidencial] |
+| \*O estudo é de janeiro de 2016, razão pela qual os dados referentes à capacidade instalada desse ano constituíam uma previsão. |  |  |  |  |  |
 
 Presumindo-se que a participação das origens analisadas na capacidade instalada na Europa Ocidental se mantenha a mesma observada em 2015 (75,1%, conforme os dados da publicação), a capacidade instalada prevista para os anos de 2016 a 2020 corresponderá a [confidencial] vezes a demanda brasileira de 2015.
 
@@ -461,13 +571,20 @@ Com relação à capacidade instalada nos EUA e no Canadá, durante o procedimen
 
 Ressalte-se que os dados divulgados pelo relatório agregam toda a indústria de papel revestido (**coated paper**), de forma que os dados também refletem a capacidade produtiva dos papéis revestidos de gramaturas diversas do produto objeto do direito e os papéis para impressão por rotogravura, os quais não estão incluídos na definição do produto objeto do direito. O quadro a seguir apresenta a relação entre a capacidade instalada e a demanda brasileira desses produtos, em 2015.
 
-<table><tr><td><p><strong>Participação da demanda brasileira sobre a capacidade instalada do Canadá e dos EUA</strong></p><p><em>Em mil toneladas</em></p></td></tr><tr><td><p><strong>Capacidade instalada do Canadá e dos EUA (A)</strong></p></td><td><p><strong>Demanda Brasileira (B)</strong></p></td><td><p><strong>Participação da demanda brasileira (B/A)</strong></p></td></tr><tr><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]%</p></td></tr></table>
+| **Participação da demanda brasileira sobre a capacidade instalada do Canadá e dos EUA**<br>*Em mil toneladas* |  |  |
+| --- | --- | --- |
+| **Capacidade instalada do Canadá e dos EUA (A)** | **Demanda Brasileira (B)** | **Participação da demanda brasileira (B/A)** |
+| [confidencial] | [confidencial] | [confidencial]% |
 
 A demanda brasileira desses produtos ([confidencial] t) em 2015, conforme os dados divulgados pela PPPC, representou apenas [confidencial]% da capacidade instalada de papéis revestidos fabricados a partir de pasta mecânica do Canadá e dos EUA no mesmo período.
 
 O PPPC também divulga as perspectivas de capacidade instalada para o Canadá e os EUA para os períodos subsequentes.
 
-<table><tr><td><p><strong>Capacidade instalada prevista de papel revestido fabricado a partir de pasta mecânica</strong></p><p><em>Em mil toneladas</em></p></td></tr><tr><td></td><td><p><strong>2016*</strong></p></td><td><p><strong>2017</strong></p></td><td><p><strong>2018</strong></p></td><td><p><strong>2019</strong></p></td><td><p><strong>2020</strong></p></td></tr><tr><td><p><strong>Canadá e EUA</strong></p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td><td><p>[confidencial]</p></td></tr><tr><td><p>*O estudo é de janeiro de 2016, razão pela qual os dados referentes à capacidade instalada desse ano constituíam uma previsão.</p></td></tr></table>
+| **Capacidade instalada prevista de papel revestido fabricado a partir de pasta mecânica**<br>*Em mil toneladas* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **2016\*** | **2017** | **2018** | **2019** | **2020** |
+| **Canadá e EUA** | [confidencial] | [confidencial] | [confidencial] | [confidencial] | [confidencial] |
+| \*O estudo é de janeiro de 2016, razão pela qual os dados referentes à capacidade instalada desse ano constituíam uma previsão. |  |  |  |  |  |
 
 A capacidade instalada prevista para o Canadá e para os EUA em 2016, considerados conjuntamente, ainda que inferior à capacidade instalada em 2015 (redução de 6,5%), corresponderá a mais de [confidencial] vezes a demanda brasileira.
 
@@ -535,7 +652,24 @@ Em que pese a metodologia adotada, contudo, ainda restaram importações cujas d
 
 A tabela seguinte apresenta os volumes de importações totais de papel cuchê leve no período de análise de continuação/retomada do dano à indústria doméstica:
 
-<table><tr><td><p><strong>Importações Totais</strong></p><p><em>Em t</em></p></td></tr><tr><td><p></p></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Bélgica</p></td><td><p>100,0</p></td><td><p>78,1</p></td><td><p>26,2</p></td><td><p>0,9</p></td><td><p>-</p></td></tr><tr><td><p>Canadá</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>EUA</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Finlândia</p></td><td><p>100,0</p></td><td><p>0,1</p></td><td><p>0,4</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Suécia</p></td><td><p>100,0</p></td><td><p>35,8</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2,0</p></td></tr><tr><td><p><strong>Total sob Análise</strong></p></td><td><p><strong>100,0</strong></p></td><td><p><strong>16,1</strong></p></td><td><p><strong>3,7</strong></p></td><td><p><strong>0,1</strong></p></td><td><p><strong>0,3</strong></p></td></tr><tr><td><p>Áustria</p></td><td><p>100,0</p></td><td><p>91,9</p></td><td><p>67,9</p></td><td><p>141,1</p></td><td><p>25,8</p></td></tr><tr><td><p>Itália</p></td><td><p>100,0</p></td><td><p>118,7</p></td><td><p>135,9</p></td><td><p>147,6</p></td><td><p>69,7</p></td></tr><tr><td><p>Japão</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>424,0</p></td><td><p>1.640,2</p></td><td><p>374,9</p></td></tr><tr><td><p>Reino Unido</p></td><td><p>100,0</p></td><td><p>107,7</p></td><td><p>103,3</p></td><td><p>53,5</p></td><td><p>7,7</p></td></tr><tr><td><p>Demais Origens*</p></td><td><p>100,0</p></td><td><p>81,5</p></td><td><p>13,2</p></td><td><p>6,8</p></td><td><p>0,8</p></td></tr><tr><td><p><strong>Total Exceto sob Análise</strong></p></td><td><p><strong>100,0</strong></p></td><td><p><strong>95,5</strong></p></td><td><p><strong>63,1</strong></p></td><td><p><strong>63,5</strong></p></td><td><p><strong>22,5</strong></p></td></tr><tr><td><p><strong>Total Geral</strong></p></td><td><p><strong>100,0</strong></p></td><td><p><strong>58,5</strong></p></td><td><p><strong>35,4</strong></p></td><td><p><strong>34,0</strong></p></td><td><p><strong>12,2</strong></p></td></tr><tr><td><p>*China, França, Hong Kong e Suíça.</p></td></tr></table>
+| **Importações Totais**<br>*Em t* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| Alemanha | 100,0 | - | - | - | - |
+| Bélgica | 100,0 | 78,1 | 26,2 | 0,9 | - |
+| Canadá | 100,0 | - | - | - | - |
+| EUA | 100,0 | - | - | - | - |
+| Finlândia | 100,0 | 0,1 | 0,4 | - | - |
+| Suécia | 100,0 | 35,8 | - | - | 2,0 |
+| **Total sob Análise** | **100,0** | **16,1** | **3,7** | **0,1** | **0,3** |
+| Áustria | 100,0 | 91,9 | 67,9 | 141,1 | 25,8 |
+| Itália | 100,0 | 118,7 | 135,9 | 147,6 | 69,7 |
+| Japão | 100,0 | - | 424,0 | 1.640,2 | 374,9 |
+| Reino Unido | 100,0 | 107,7 | 103,3 | 53,5 | 7,7 |
+| Demais Origens\* | 100,0 | 81,5 | 13,2 | 6,8 | 0,8 |
+| **Total Exceto sob Análise** | **100,0** | **95,5** | **63,1** | **63,5** | **22,5** |
+| **Total Geral** | **100,0** | **58,5** | **35,4** | **34,0** | **12,2** |
+| \*China, França, Hong Kong e Suíça. |  |  |  |  |  |
 
 O volume das importações brasileiras de papel cuchê leve das origens sob análise apresentou queda de 83,9% de P1 para P2, de 77,1% de P2 para P3, de 96,8% de P3 para P4, apresentando elevação de 157,8% de P4 para P5. Quando considerado todo o período de revisão (P1 a P5), observou-se diminuição de 99,7%.
 
@@ -551,7 +685,24 @@ Visando a tornar a análise do valor das importações mais uniforme, consideran
 
 As tabelas a seguir apresentam a evolução do valor total e do preço CIF das importações totais de papel cuchê leve no período de análise de continuação/retomada do dano à indústria doméstica. O valor total, bem como os preços praticados na condição FOB encontram-se disponíveis no**Anexo II**deste documento.
 
-<table><tr><td><p><strong>Valor das Importações Totais</strong></p><p><em>Em mil US$ CIF</em></p></td></tr><tr><td><p></p></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Bélgica</p></td><td><p>100,0</p></td><td><p>87,8</p></td><td><p>85,3</p></td><td><p>80,7</p></td><td><p>-</p></td></tr><tr><td><p>Canadá</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>EUA</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Finlândia</p></td><td><p>100,0</p></td><td><p>97,3</p></td><td><p>88,4</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Suécia</p></td><td><p>100,0</p></td><td><p>78,2</p></td><td><p>-</p></td><td><p>-</p></td><td><p>61,6</p></td></tr><tr><td><p><strong>Total sob Análise</strong></p></td><td><p><strong>100,0</strong></p></td><td><p><strong>83,4</strong></p></td><td><p><strong>82,5</strong></p></td><td><p><strong>77,9</strong></p></td><td><p><strong>63,5</strong></p></td></tr><tr><td><p>Áustria</p></td><td><p>100,0</p></td><td><p>95,2</p></td><td><p>91,7</p></td><td><p>88,3</p></td><td><p>78,2</p></td></tr><tr><td><p>Itália</p></td><td><p>100,0</p></td><td><p>97,2</p></td><td><p>90,3</p></td><td><p>76,5</p></td><td><p>78,5</p></td></tr><tr><td><p>Japão</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>76,1</p></td><td><p>73,5</p></td><td><p>62,5</p></td></tr><tr><td><p>Reino Unido</p></td><td><p>100,0</p></td><td><p>96,9</p></td><td><p>94,1</p></td><td><p>93,6</p></td><td><p>86,6</p></td></tr><tr><td><p>Demais Origens*</p></td><td><p>100,0</p></td><td><p>96,6</p></td><td><p>95,5</p></td><td><p>98,3</p></td><td><p>147,4</p></td></tr><tr><td><p><strong>Total Exceto sob Análise</strong></p></td><td><p><strong>100,0</strong></p></td><td><p><strong>96,7</strong></p></td><td><p><strong>91,9</strong></p></td><td><p><strong>82,4</strong></p></td><td><p><strong>80,5</strong></p></td></tr><tr><td><p><strong>Total Geral</strong></p></td><td><p><strong>100,0</strong></p></td><td><p><strong>94,9</strong></p></td><td><p><strong>91,3</strong></p></td><td><p><strong>82,3</strong></p></td><td><p><strong>80,1</strong></p></td></tr><tr><td><p>*China, França, Hong Kong e Suíça.</p></td></tr></table>
+| **Valor das Importações Totais**<br>*Em mil US$ CIF* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| Alemanha | 100,0 | - | - | - | - |
+| Bélgica | 100,0 | 87,8 | 85,3 | 80,7 | - |
+| Canadá | 100,0 | - | - | - | - |
+| EUA | 100,0 | - | - | - | - |
+| Finlândia | 100,0 | 97,3 | 88,4 | - | - |
+| Suécia | 100,0 | 78,2 | - | - | 61,6 |
+| **Total sob Análise** | **100,0** | **83,4** | **82,5** | **77,9** | **63,5** |
+| Áustria | 100,0 | 95,2 | 91,7 | 88,3 | 78,2 |
+| Itália | 100,0 | 97,2 | 90,3 | 76,5 | 78,5 |
+| Japão | 100,0 | - | 76,1 | 73,5 | 62,5 |
+| Reino Unido | 100,0 | 96,9 | 94,1 | 93,6 | 86,6 |
+| Demais Origens\* | 100,0 | 96,6 | 95,5 | 98,3 | 147,4 |
+| **Total Exceto sob Análise** | **100,0** | **96,7** | **91,9** | **82,4** | **80,5** |
+| **Total Geral** | **100,0** | **94,9** | **91,3** | **82,3** | **80,1** |
+| \*China, França, Hong Kong e Suíça. |  |  |  |  |  |
 
 Verificou-se o seguinte comportamento dos valores importados das origens investigadas: apresentou queda de 86,6% de P1 para P2, de 77,4% de P2 para P3, e de 97% de P3 para P4. No último período, de P4 para P5, verificou-se alta de 110,1%. Tomando-se todo o período de investigação de continuação/retomada de dano (P1 para P5), houve diminuição dos valores das importações brasileiras de papel cuchê leve objeto do direito antidumping de 99,8%.
 
@@ -559,7 +710,24 @@ Observou-se também que a evolução dos valores importados das outras origens a
 
 O valor total das importações brasileiras do produto objeto do direito apresentou o seguinte comportamento: queda de 44,5% de P1 para P2, de 41,8% de P2 para P3, de 13,5% de P3 para P4 e de 65,1% de P4 para P5. Considerando todo o período de investigação de continuação/retomada de dano (P1 a P5), evidenciou-se diminuição de 90,3% valor total dessas importações.
 
-<table><tr><td><p><strong>Preços das Importações Totais</strong></p><p><em>Em US$ CIF/tonelada</em></p></td></tr><tr><td><p></p></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Bélgica</p></td><td><p>100,0</p></td><td><p>87,8</p></td><td><p>85,3</p></td><td><p>80,7</p></td><td><p>-</p></td></tr><tr><td><p>Canadá</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>EUA</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Finlândia</p></td><td><p>100,0</p></td><td><p>97,3</p></td><td><p>88,4</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Suécia</p></td><td><p>100,0</p></td><td><p>78,2</p></td><td><p>-</p></td><td><p>-</p></td><td><p>61,6</p></td></tr><tr><td><p><strong>Total sob Análise</strong></p></td><td><p><strong>100,0</strong></p></td><td><p><strong>83,4</strong></p></td><td><p><strong>82,5</strong></p></td><td><p><strong>77,9</strong></p></td><td><p><strong>63,5</strong></p></td></tr><tr><td><p>Áustria</p></td><td><p>100,0</p></td><td><p>95,2</p></td><td><p>91,7</p></td><td><p>88,3</p></td><td><p>78,2</p></td></tr><tr><td><p>Itália</p></td><td><p>100,0</p></td><td><p>97,2</p></td><td><p>90,3</p></td><td><p>76,5</p></td><td><p>78,5</p></td></tr><tr><td><p>Japão</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>76,1</p></td><td><p>73,5</p></td><td><p>62,5</p></td></tr><tr><td><p>Reino Unido</p></td><td><p>100,0</p></td><td><p>96,9</p></td><td><p>94,1</p></td><td><p>93,6</p></td><td><p>86,6</p></td></tr><tr><td><p>Demais Origens*</p></td><td><p>100,0</p></td><td><p>96,6</p></td><td><p>95,5</p></td><td><p>98,3</p></td><td><p>147,4</p></td></tr><tr><td><p><strong>Total Exceto sob Análise</strong></p></td><td><p><strong>100,0</strong></p></td><td><p><strong>96,7</strong></p></td><td><p><strong>91,9</strong></p></td><td><p><strong>82,4</strong></p></td><td><p><strong>80,5</strong></p></td></tr><tr><td><p><strong>Total Geral</strong></p></td><td><p><strong>100,0</strong></p></td><td><p><strong>94,9</strong></p></td><td><p><strong>91,3</strong></p></td><td><p><strong>82,3</strong></p></td><td><p><strong>80,1</strong></p></td></tr><tr><td><p>*China, França, Hong Kong e Suíça.</p></td></tr></table>
+| **Preços das Importações Totais**<br>*Em US$ CIF/tonelada* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| Alemanha | 100,0 | - | - | - | - |
+| Bélgica | 100,0 | 87,8 | 85,3 | 80,7 | - |
+| Canadá | 100,0 | - | - | - | - |
+| EUA | 100,0 | - | - | - | - |
+| Finlândia | 100,0 | 97,3 | 88,4 | - | - |
+| Suécia | 100,0 | 78,2 | - | - | 61,6 |
+| **Total sob Análise** | **100,0** | **83,4** | **82,5** | **77,9** | **63,5** |
+| Áustria | 100,0 | 95,2 | 91,7 | 88,3 | 78,2 |
+| Itália | 100,0 | 97,2 | 90,3 | 76,5 | 78,5 |
+| Japão | 100,0 | - | 76,1 | 73,5 | 62,5 |
+| Reino Unido | 100,0 | 96,9 | 94,1 | 93,6 | 86,6 |
+| Demais Origens\* | 100,0 | 96,6 | 95,5 | 98,3 | 147,4 |
+| **Total Exceto sob Análise** | **100,0** | **96,7** | **91,9** | **82,4** | **80,5** |
+| **Total Geral** | **100,0** | **94,9** | **91,3** | **82,3** | **80,1** |
+| \*China, França, Hong Kong e Suíça. |  |  |  |  |  |
 
 Observou-se que o preço CIF médio por tonelada ponderado das importações brasileiras de papel cuchê leve das origens investigadas apresentou a seguinte evolução: queda de 16,6% de P1 para P2, queda de 1,1% de P2 para P3, de 5,6% de P3 para P4, e de 18,5% de P4 para P5. De P1 para P5, o preço de tais importações acumulou redução de 36,5%.
 
@@ -575,7 +743,14 @@ Para dimensionar o mercado brasileiro de papel cuchê leve, foram consideradas a
 
 Cabe ressaltar que a indústria doméstica não realizou importações nem revendas do produto objeto da revisão durante o período analisado. Dessa forma, as vendas internas da indústria doméstica apresentadas na tabela anterior incluem apenas as vendas de fabricação própria. Além disso, não houve consumo cativo por parte da B.O. Paper durante o período de revisão, o que fez com que o mercado brasileiro e o consumo nacional aparente, matematicamente, se equivalessem.
 
-<table><tr><td><p><strong>Mercado Brasileiro</strong></p><p>Em t</p></td></tr><tr><td><p><strong>Período</strong></p></td><td><p><strong>Vendas Indústria Doméstica</strong></p></td><td><p><strong>Importações Origens Investigadas</strong></p></td><td><p><strong>Importações Outras Origens</strong></p></td><td><p><strong>Mercado Brasileiro</strong></p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>114,7</p></td><td><p>16,1</p></td><td><p>95,5</p></td><td><p>90,4</p></td></tr><tr><td><p>P3</p></td><td><p>112,9</p></td><td><p>3,7</p></td><td><p>63,1</p></td><td><p>79,4</p></td></tr><tr><td><p>P4</p></td><td><p>101,2</p></td><td><p>0,1</p></td><td><p>63,5</p></td><td><p>72,1</p></td></tr><tr><td><p>P5</p></td><td><p>96,9</p></td><td><p>0,3</p></td><td><p>22,5</p></td><td><p>60,3</p></td></tr></table>
+| **Mercado Brasileiro**<br>Em t |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| **Período** | **Vendas Indústria Doméstica** | **Importações Origens Investigadas** | **Importações Outras Origens** | **Mercado Brasileiro** |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 114,7 | 16,1 | 95,5 | 90,4 |
+| P3 | 112,9 | 3,7 | 63,1 | 79,4 |
+| P4 | 101,2 | 0,1 | 63,5 | 72,1 |
+| P5 | 96,9 | 0,3 | 22,5 | 60,3 |
 
 Observou-se, dessa maneira, que o mercado brasileiro apresentou queda de 9,6%, de P1 para P2, de 12,2% de P2 para P3, de 9,1% de P3 para P4 e de 16,4% de P4 para P5. Durante todo o período de investigação de continuação/retomada do dano, de P1 a P5, o mercado brasileiro apresentou diminuição de 39,7%.
 
@@ -587,7 +762,14 @@ Verificou-se que as importações sob análise diminuíram [confidencial] t (99,
 
 A tabela a seguir apresenta a participação das importações no mercado brasileiro de papel cuchê leve.
 
-<table><tr><td><p><strong>Participação das Importações no Mercado Brasileiro</strong></p><p><em>Em toneladas e %</em></p></td></tr><tr><td><p><strong>Período</strong></p></td><td><p><strong>Mercado Brasileiro (t)</strong></p></td><td><p><strong>Participação Importações</strong></p><p><strong>Investigadas</strong></p></td><td><p><strong>Participação Importações</strong></p><p><strong>Outras origens</strong></p></td><td><p><strong>Participação Importações Totais</strong></p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>90,4</p></td><td><p>16,1</p></td><td><p>17,8</p></td><td><p>95,5</p></td></tr><tr><td><p>P3</p></td><td><p>79,4</p></td><td><p>3,7</p></td><td><p>4,6</p></td><td><p>63,1</p></td></tr><tr><td><p>P4</p></td><td><p>72,1</p></td><td><p>0,1</p></td><td><p>0,2</p></td><td><p>63,5</p></td></tr><tr><td><p>P5</p></td><td><p>60,3</p></td><td><p>0,3</p></td><td><p>0,5</p></td><td><p>22,5</p></td></tr></table>
+| **Participação das Importações no Mercado Brasileiro**<br>*Em toneladas e %* |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| **Período** | **Mercado Brasileiro (t)** | **Participação Importações**<br>**Investigadas** | **Participação Importações**<br>**Outras origens** | **Participação Importações Totais** |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 90,4 | 16,1 | 17,8 | 95,5 |
+| P3 | 79,4 | 3,7 | 4,6 | 63,1 |
+| P4 | 72,1 | 0,1 | 0,2 | 63,5 |
+| P5 | 60,3 | 0,3 | 0,5 | 22,5 |
 
 Observou-se que a participação das importações objeto do direito antidumping no mercado brasileiro apresentou queda de [confidencial] p.p de P1 para P2, de [confidencial] p.p. de P2 para P3, de [confidencial] p.p. de P3 para P4, e aumento de [confidencial] p.p. de P4 para P5. Considerando todo o período (P1 a P5), a participação de tais importações diminuiu [confidencial] p.p.
 
@@ -599,7 +781,14 @@ A tabela a seguir apresenta a relação entre as importações objeto do direito
 
 Cabe esclarecer que a produção nacional se refere à produção apenas da B.O. Paper, única produtora nacional de papel cuchê leve.
 
-<table><tr><td><p><strong>Importações Investigadas e Produção Nacional</strong></p><p><em>Em toneladas e %</em></p></td></tr><tr><td><p></p><p></p></td><td><p><strong>Produção Nacional</strong></p><p><strong>(A)</strong></p></td><td><p><strong>Importações investigadas</strong></p><p><strong>(B)</strong></p></td><td><p><strong>[(B) / (A)]</strong></p><p><strong>(%)</strong></p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>107,8</p></td><td><p>16,1</p></td><td><p>14,9</p></td></tr><tr><td><p>P3</p></td><td><p>103,3</p></td><td><p>3,7</p></td><td><p>3,6</p></td></tr><tr><td><p>P4</p></td><td><p>93,3</p></td><td><p>0,1</p></td><td><p>0,1</p></td></tr><tr><td><p>P5</p></td><td><p>92,8</p></td><td><p>0,3</p></td><td><p>0,3</p></td></tr></table>
+| **Importações Investigadas e Produção Nacional**<br>*Em toneladas e %* |  |  |  |
+| --- | --- | --- | --- |
+|  | **Produção Nacional**<br>**(A)** | **Importações investigadas**<br>**(B)** | **[(B) / (A)]**<br>**(%)** |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 107,8 | 16,1 | 14,9 |
+| P3 | 103,3 | 3,7 | 3,6 |
+| P4 | 93,3 | 0,1 | 0,1 |
+| P5 | 92,8 | 0,3 | 0,3 |
 
 Observou-se que a relação entre as importações investigadas e a produção nacional de papel cuchê leve diminuiu [confidencial] p.p. de P1 para P2, [confidencial] p.p. de P2 para P3, [confidencial] p.p. de P3 para P4 e manteve-se estável, tendo crescido apenas [confidencial] p.p. de P4 para P5. Assim, ao se considerar todo o período (P1 a P5), essa relação apresentou decréscimo de [confidencial] p.p.
 
@@ -663,7 +852,14 @@ De acordo com a metodologia aplicada, os valores em reais correntes de cada per�
 
 A tabela a seguir apresenta as vendas da indústria doméstica de papel cuchê leve de fabricação própria, destinadas ao mercado interno e ao mercado externo, conforme informado e verificado**in loco**. As vendas apresentadas estão líquidas de devoluções.
 
-<table><tr><td><p><strong>Vendas da Indústria Doméstica</strong></p><p><em>Em toneladas e %</em></p></td></tr><tr><td></td><td><p><strong>Vendas Totais</strong></p></td><td><p><strong>Vendas no</strong></p><p><strong>Mercado Interno</strong></p></td><td><p><strong>Participação no Total (%)</strong></p></td><td><p><strong>Vendas no Mercado Externo</strong></p></td><td><p><strong>Participação no Total (%)</strong></p></td></tr><tr><td><p><strong>P1</strong></p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p><strong>P2</strong></p></td><td><p>106,5</p></td><td><p>114,7</p></td><td><p>107,7</p></td><td><p>55,9</p></td><td><p>52,5</p></td></tr><tr><td><p><strong>P3</strong></p></td><td><p>106,4</p></td><td><p>112,9</p></td><td><p>106,1</p></td><td><p>66,7</p></td><td><p>62,7</p></td></tr><tr><td><p><strong>P4</strong></p></td><td><p>94,4</p></td><td><p>101,2</p></td><td><p>107,2</p></td><td><p>52,4</p></td><td><p>55,5</p></td></tr><tr><td><p><strong>P5</strong></p></td><td><p>89,9</p></td><td><p>96,9</p></td><td><p>107,8</p></td><td><p>46,9</p></td><td><p>52,2</p></td></tr></table>
+| **Vendas da Indústria Doméstica**<br>*Em toneladas e %* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **Vendas Totais** | **Vendas no**<br>**Mercado Interno** | **Participação no Total (%)** | **Vendas no Mercado Externo** | **Participação no Total (%)** |
+| **P1** | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| **P2** | 106,5 | 114,7 | 107,7 | 55,9 | 52,5 |
+| **P3** | 106,4 | 112,9 | 106,1 | 66,7 | 62,7 |
+| **P4** | 94,4 | 101,2 | 107,2 | 52,4 | 55,5 |
+| **P5** | 89,9 | 96,9 | 107,8 | 46,9 | 52,2 |
 
 O volume de vendas totais do produto similar de fabricação própria da indústria doméstica cresceu 6,5% de P1 para P2, seguido de constantes decréscimos de 0,1%, de P2 para P3, 11,3% de P3 para P4 e de 4,7% de P4 para P5. Tomando-se todo o período de análise, verificou-se queda de 10,1% nas vendas totais da indústria doméstica.
 
@@ -675,7 +871,14 @@ Diante disso, verificou-se que a variação do volume de vendas no mercado exter
 
 A tabela a seguir apresenta a participação das vendas da indústria doméstica de produtos de fabricação própria destinadas ao mercado interno brasileiro.
 
-<table><tr><td><p><strong>Participação das Vendas da Indústria Doméstica no Mercado Brasileiro</strong></p><p><em>Em toneladas e %</em></p></td></tr><tr><td></td><td><p><strong>Vendas no Mercado Interno</strong></p></td><td><p><strong>Mercado Brasileiro</strong></p></td><td><p><strong>Participação (%)</strong></p></td></tr><tr><td><p><strong>P1</strong></p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p><strong>P2</strong></p></td><td><p>114,7</p></td><td><p>90,4</p></td><td><p>126,9</p></td></tr><tr><td><p><strong>P3</strong></p></td><td><p>112,9</p></td><td><p>79,4</p></td><td><p>142,2</p></td></tr><tr><td><p><strong>P4</strong></p></td><td><p>101,2</p></td><td><p>72,1</p></td><td><p>140,3</p></td></tr><tr><td><p><strong>P5</strong></p></td><td><p>96,9</p></td><td><p>60,3</p></td><td><p>160,8</p></td></tr></table>
+| **Participação das Vendas da Indústria Doméstica no Mercado Brasileiro**<br>*Em toneladas e %* |  |  |  |
+| --- | --- | --- | --- |
+|  | **Vendas no Mercado Interno** | **Mercado Brasileiro** | **Participação (%)** |
+| **P1** | 100,0 | 100,0 | 100,0 |
+| **P2** | 114,7 | 90,4 | 126,9 |
+| **P3** | 112,9 | 79,4 | 142,2 |
+| **P4** | 101,2 | 72,1 | 140,3 |
+| **P5** | 96,9 | 60,3 | 160,8 |
 
 A participação das vendas da indústria doméstica no mercado brasileiro de papel cuchê leve aumentou em todos os períodos, à exceção de P3 para P4, quando caiu [confidencial] p.p. Ao longo dos períodos, a participação cresceu [confidencial] p.p., de P1 a P2, [confidencial] p.p., de P2 a P3, e [confidencial] p.p., de P4 a P5. Tomando-se todo o período de análise, a participação das vendas da indústria doméstica cresceu [confidencial] p.p., totalizando 91,3% do mercado brasileiro.
 
@@ -691,7 +894,14 @@ Os outros produtos produzidos na mesma linha de produção se referem a papéis 
 
 A tabela a seguir apresenta a capacidade instalada efetiva da indústria doméstica, sua produção e o grau de ocupação dessa capacidade:
 
-<table><tr><td><p><strong>Capacidade Instalada, Produção e Grau de Ocupação</strong></p><p><em>Em toneladas e %</em></p></td></tr><tr><td></td><td><p><strong>Capacidade Instalada Efetiva</strong></p><p><strong>(A)</strong></p></td><td><p><strong>Produção</strong></p><p>(Produto Similar)</p><p><strong>(B)</strong></p></td><td><p><strong>Produção</strong></p><p>(Outros Produtos)</p><p><strong>(C)</strong></p></td><td><p><strong>Grau de ocupação</strong></p><p><strong>(B+C)/A</strong></p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>103,2</p></td><td><p>107,8</p></td><td><p>81,9</p></td><td><p>96,9</p></td></tr><tr><td><p>P3</p></td><td><p>100,2</p></td><td><p>103,3</p></td><td><p>100,8</p></td><td><p>102,3</p></td></tr><tr><td><p>P4</p></td><td><p>96,7</p></td><td><p>93,3</p></td><td><p>91,7</p></td><td><p>96,0</p></td></tr><tr><td><p>P5</p></td><td><p>97,5</p></td><td><p>92,8</p></td><td><p>92,5</p></td><td><p>95,1</p></td></tr></table>
+| **Capacidade Instalada, Produção e Grau de Ocupação**<br>*Em toneladas e %* |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | **Capacidade Instalada Efetiva**<br>**(A)** | **Produção**<br>(Produto Similar)<br>**(B)** | **Produção**<br>(Outros Produtos)<br>**(C)** | **Grau de ocupação**<br>**(B+C)/A** |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 103,2 | 107,8 | 81,9 | 96,9 |
+| P3 | 100,2 | 103,3 | 100,8 | 102,3 |
+| P4 | 96,7 | 93,3 | 91,7 | 96,0 |
+| P5 | 97,5 | 92,8 | 92,5 | 95,1 |
 
 A capacidade instalada efetiva apresentou a seguinte evolução durante o período analisado: aumentou 3,2% de P1 para P2 e 0,9% de P4 para P5, ao passo que diminuiu 2,9% de P2 para P3 e 3,5% de P3 para P4. Considerando-se o período de análise (P1 a P5), a capacidade instalada efetiva diminuiu 2,5%.
 
@@ -703,13 +913,27 @@ A tabela a seguir indica o estoque acumulado no final de cada período analisado
 
 Ressalta-se que, em outras entradas e saídas, foram reportados amostras grátis, doações, bonificações e remessas para industrialização, retorno de papel em formato de resmas e papéis não vendáveis devolvidos ao processo de industrialização.
 
-<table><tr><td><p><strong>Estoque da Indústria Doméstica</strong></p><p><em>Em toneladas</em></p></td></tr><tr><td><p><strong>Período</strong></p></td><td><p><strong>Produção (A)</strong></p></td><td><p><strong>Vendas Internas</strong></p><p>(B)</p></td><td><p><strong>Vendas Externas (C)</strong></p></td><td><p><strong>Outras entradas e saídas (E)</strong></p></td><td><p><strong>Estoque Final</strong></p><p>(A+B-C-D+E)</p></td></tr><tr><td><p><strong>P1</strong></p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>(100,0)</p></td><td><p>100,0</p></td></tr><tr><td><p><strong>P2</strong></p></td><td><p>107,8</p></td><td><p>114,7</p></td><td><p>55,9</p></td><td><p>(24,3)</p></td><td><p>193,6</p></td></tr><tr><td><p><strong>P3</strong></p></td><td><p>103,3</p></td><td><p>112,9</p></td><td><p>66,7</p></td><td><p>(38,5)</p></td><td><p>112,5</p></td></tr><tr><td><p><strong>P4</strong></p></td><td><p>93,3</p></td><td><p>101,2</p></td><td><p>52,4</p></td><td><p>(41,3)</p></td><td><p>98,5</p></td></tr><tr><td><p><strong>P5</strong></p></td><td><p>92,8</p></td><td><p>96,9</p></td><td><p>46,9</p></td><td><p>(26,1)</p></td><td><p>240,6</p></td></tr></table>
+| **Estoque da Indústria Doméstica**<br>*Em toneladas* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| **Período** | **Produção (A)** | **Vendas Internas**<br>(B) | **Vendas Externas (C)** | **Outras entradas e saídas (E)** | **Estoque Final**<br>(A+B-C-D+E) |
+| **P1** | 100,0 | 100,0 | 100,0 | (100,0) | 100,0 |
+| **P2** | 107,8 | 114,7 | 55,9 | (24,3) | 193,6 |
+| **P3** | 103,3 | 112,9 | 66,7 | (38,5) | 112,5 |
+| **P4** | 93,3 | 101,2 | 52,4 | (41,3) | 98,5 |
+| **P5** | 92,8 | 96,9 | 46,9 | (26,1) | 240,6 |
 
 O volume de estoque final da indústria doméstica aumentou significativamente, ao longo do período de revisão, mas principalmente de P4 para P5, quando registrou aumento de 144,2%. Em P2, o movimento também foi ascendente, na ordem de 93,6%, mas as quedas de 41,9% em P3 e 12,5% em P4, com relação aos respectivos períodos anteriores, trouxeram o montante de estoque final de P4 a patamares muito próximos a P1. Desse modo, o aumento do estoque final de P1 a P5 somou 140,6%.
 
 Destaque-se também a relação entre o estoque final e a produção da indústria doméstica em cada período de análise.
 
-<table><tr><td><p><strong>Relação Estoque Final/Produção</strong></p><p><em>Em toneladas e %</em></p></td></tr><tr><td></td><td><p><strong>Estoque Final (A)</strong></p></td><td><p><strong>Produção (B)</strong></p></td><td><p><strong>Relação (%) (A/B)</strong></p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>193,6</p></td><td><p>107,8</p></td><td><p>179,6</p></td></tr><tr><td><p>P3</p></td><td><p>112,5</p></td><td><p>103,3</p></td><td><p>108,9</p></td></tr><tr><td><p>P4</p></td><td><p>98,5</p></td><td><p>93,3</p></td><td><p>105,6</p></td></tr><tr><td><p>P5</p></td><td><p>240,6</p></td><td><p>92,8</p></td><td><p>259,2</p></td></tr></table>
+| **Relação Estoque Final/Produção**<br>*Em toneladas e %* |  |  |  |
+| --- | --- | --- | --- |
+|  | **Estoque Final (A)** | **Produção (B)** | **Relação (%) (A/B)** |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 193,6 | 107,8 | 179,6 |
+| P3 | 112,5 | 103,3 | 108,9 |
+| P4 | 98,5 | 93,3 | 105,6 |
+| P5 | 240,6 | 92,8 | 259,2 |
 
 A relação estoque final/produção também vivenciou aumento substancial de [confidencial] p.p. de P1 a P5. Ao longo dos períodos, essa relação variou [confidencial] p.p., em P2, -[confidencial] p.p., em P3, -[confidencial] p.p., em P4 e [confidencial] p.p., em P5, sempre com relação ao período anterior.
 
@@ -719,7 +943,12 @@ Os dados de número de empregados que compõem a tabela a seguir foram apresenta
 
 O critério de rateio utilizado, para fins de alocar os empregados e a massa salarial somente à produção do produto similar, baseou-se na participação do volume de produção de cada produto sobre o volume total de produção da planta produtiva.
 
-<table><tr><td><p><strong>Número de Empregados</strong></p></td></tr><tr><td></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>Linha de Produção</p></td><td><p>100,0</p></td><td><p>100,4</p></td><td><p>92,1</p></td><td><p>91,9</p></td><td><p>89,8</p></td></tr><tr><td><p>Administração</p></td><td><p>100,0</p></td><td><p>111,7</p></td><td><p>124,5</p></td><td><p>117,0</p></td><td><p>112,8</p></td></tr><tr><td><p><strong>Total</strong></p></td><td><p><strong>100,0</strong></p></td><td><p><strong>102,2</strong></p></td><td><p><strong>97,3</strong></p></td><td><p><strong>95,9</strong></p></td><td><p><strong>93,5</strong></p></td></tr></table>
+| **Número de Empregados** |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| Linha de Produção | 100,0 | 100,4 | 92,1 | 91,9 | 89,8 |
+| Administração | 100,0 | 111,7 | 124,5 | 117,0 | 112,8 |
+| **Total** | **100,0** | **102,2** | **97,3** | **95,9** | **93,5** |
 
 Observou-se que apenas de P1 para P2 o número de empregados total da B.O. Paper aumentou 2,5%. Nos demais períodos, as quedas foram 4,8%, de P2 para P3, 1,7%, de P3 para P4, e 2,6%, de P4 para P5. Ao longo do período de revisão, a queda no número de empregados totalizou 6,6%.
 
@@ -729,11 +958,23 @@ Em relação ao número de empregados envolvidos no setor de administração do 
 
 Cumpre ressaltar que não foram reportados empregados relacionados a vendas, em virtude de esse serviço ser realizado por escritório terceirizado coligado, o qual é remunerando por meio de comissão sobre as vendas.
 
-<table><tr><td><p><strong>Produtividade por empregado</strong></p><p><em>Em toneladas/empregado</em></p></td></tr><tr><td><p><strong>Período</strong></p></td><td><p><strong>Empregados ligados à linha de produção</strong></p></td><td><p><strong>Produção (t)</strong></p></td><td><p><strong>Produção por empregado da linha da produção</strong></p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>100,4</p></td><td><p>107,8</p></td><td><p>107,3</p></td></tr><tr><td><p>P3</p></td><td><p>92,1</p></td><td><p>103,3</p></td><td><p>112,2</p></td></tr><tr><td><p>P4</p></td><td><p>91,9</p></td><td><p>93,3</p></td><td><p>101,5</p></td></tr><tr><td><p>P5</p></td><td><p>89,8</p></td><td><p>92,8</p></td><td><p>103,3</p></td></tr></table>
+| **Produtividade por empregado**<br>*Em toneladas/empregado* |  |  |  |
+| --- | --- | --- | --- |
+| **Período** | **Empregados ligados à linha de produção** | **Produção (t)** | **Produção por empregado da linha da produção** |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 100,4 | 107,8 | 107,3 |
+| P3 | 92,1 | 103,3 | 112,2 |
+| P4 | 91,9 | 93,3 | 101,5 |
+| P5 | 89,8 | 92,8 | 103,3 |
 
 A produtividade por empregado envolvido na produção de papel cuchê leve aumentou 7,3% de P1 para P2 e 4,5% de P2 para P3; seguida de queda de 9,5% de P3 para P4 e de nova melhora de 1,8% de P4 para P5. Ao se considerar o período de P1 a P5, a produtividade por empregado aumentou 3,4%.
 
-<table><tr><td><p><strong>Massa Salarial</strong></p><p><em>Em mil R$ atualizados</em></p></td></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de Produção</p></td><td><p>100,00</p></td><td><p>104,39</p></td><td><p>87,11</p></td><td><p>92,88</p></td><td><p>100,28</p></td></tr><tr><td><p>Administração</p></td><td><p>100,00</p></td><td><p>98,87</p></td><td><p>83,46</p></td><td><p>92,55</p></td><td><p>99,10</p></td></tr><tr><td><p>Total</p></td><td><p>100,00</p></td><td><p>103,38</p></td><td><p>86,44</p></td><td><p>92,82</p></td><td><p>100,07</p></td></tr></table>
+| **Massa Salarial**<br>*Em mil R$ atualizados* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Linha de Produção | 100,00 | 104,39 | 87,11 | 92,88 | 100,28 |
+| Administração | 100,00 | 98,87 | 83,46 | 92,55 | 99,10 |
+| Total | 100,00 | 103,38 | 86,44 | 92,82 | 100,07 |
 
 A massa salarial dos empregados da linha de produção cresceu 4,4% de P1 para P2, decresceu 16,6% de P2 para P3 e voltou a apresentar crescimentos de 6,6% e 8%, respectivamente, de P3 para P4 e de P4 para P5. Ao se considerar todo o período de análise, de P1 para P5, a massa salarial dos empregados ligados à produção aumentou 0,3%.
 
@@ -745,7 +986,15 @@ A massa salarial total apresentou comportamento similar, com crescimentos de 3,4
 
 A receita líquida da indústria doméstica refere-se às vendas líquidas de papel cuchê leve de produção própria, deduzidos os abatimentos, descontos, tributos e devoluções, bem como as despesas de frete interno.
 
-<table><tr><td><p><strong>Receita Líquida das Vendas da Indústria Doméstica</strong></p><p><em>Em mil R$ atualizados</em></p></td></tr><tr><td><p>Período</p></td><td><p><strong>---</strong></p></td><td><p><strong>Mercado Interno</strong></p></td><td><p><strong>Mercado Externo</strong></p></td></tr><tr><td></td><td><p><strong>Receita Total</strong></p></td><td><p><strong>Valor</strong></p></td><td><p><strong>% total</strong></p></td><td><p><strong>Valor</strong></p></td><td><p><strong>% total</strong></p></td></tr><tr><td><p>P1</p></td><td><p>[confidencial]</p></td><td><p>100,0</p></td><td><p>[confidencial]</p></td><td><p>100,0</p></td><td><p>[confidencial]</p></td></tr><tr><td><p>P2</p></td><td><p>[confidencial]</p></td><td><p>110,5</p></td><td><p>[confidencial]</p></td><td><p>57,9</p></td><td><p>[confidencial]</p></td></tr><tr><td><p>P3</p></td><td><p>[confidencial]</p></td><td><p>105,2</p></td><td><p>[confidencial]</p></td><td><p>71,1</p></td><td><p>[confidencial]</p></td></tr><tr><td><p>P4</p></td><td><p>[confidencial]</p></td><td><p>98,3</p></td><td><p>[confidencial]</p></td><td><p>62,8</p></td><td><p>[confidencial]</p></td></tr><tr><td><p>P5</p></td><td><p>[confidencial]</p></td><td><p>97,0</p></td><td><p>[confidencial]</p></td><td><p>67,1</p></td><td><p>[confidencial]</p></td></tr></table>
+| **Receita Líquida das Vendas da Indústria Doméstica**<br>*Em mil R$ atualizados* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Período | **---** | **Mercado Interno** | **Mercado Externo** |  |  |
+|  | **Receita Total** | **Valor** | **% total** | **Valor** | **% total** |
+| P1 | [confidencial] | 100,0 | [confidencial] | 100,0 | [confidencial] |
+| P2 | [confidencial] | 110,5 | [confidencial] | 57,9 | [confidencial] |
+| P3 | [confidencial] | 105,2 | [confidencial] | 71,1 | [confidencial] |
+| P4 | [confidencial] | 98,3 | [confidencial] | 62,8 | [confidencial] |
+| P5 | [confidencial] | 97,0 | [confidencial] | 67,1 | [confidencial] |
 
 A receita líquida referente às vendas destinadas ao mercado interno registrou aumento de 10,5% de P1 para P2, seguida de quedas de 4,7% de P2 para P3, de 6,6% de P3 para P4 e de 1,3% de P4 para P5. Ao se considerarem os extremos da série, notou-se redução de 3% da receita líquida de vendas no mercado interno.
 
@@ -757,7 +1006,14 @@ Por fim, a receita líquida total registrou aumento somente em um período, de P
 
 Os preços médios ponderados de venda, apresentados na tabela a seguir, foram obtidos pela razão entre as receitas líquidas e as respectivas quantidades vendidas.
 
-<table><tr><td><p><strong>Preço Médio de Venda da Indústria Doméstica</strong></p><p><em>Em R$ atualizados/t</em></p></td></tr><tr><td><p></p></td><td><p><strong>Preço no Mercado Interno</strong></p></td><td><p><strong>Preço no Mercado Externo</strong></p></td></tr><tr><td><p><strong>P1</strong></p></td><td><p>2.637,97</p></td><td><p>2.290,09</p></td></tr><tr><td><p><strong>P2</strong></p></td><td><p>2.540,73</p></td><td><p>2.372,84</p></td></tr><tr><td><p><strong>P3</strong></p></td><td><p>2.459,68</p></td><td><p>2.438,48</p></td></tr><tr><td><p><strong>P4</strong></p></td><td><p>2.562,47</p></td><td><p>2.745,51</p></td></tr><tr><td><p><strong>P5</strong></p></td><td><p>2.639,50</p></td><td><p>3.274,76</p></td></tr></table>
+| **Preço Médio de Venda da Indústria Doméstica**<br>*Em R$ atualizados/t* |  |  |
+| --- | --- | --- |
+|  | **Preço no Mercado Interno** | **Preço no Mercado Externo** |
+| **P1** | 2.637,97 | 2.290,09 |
+| **P2** | 2.540,73 | 2.372,84 |
+| **P3** | 2.459,68 | 2.438,48 |
+| **P4** | 2.562,47 | 2.745,51 |
+| **P5** | 2.639,50 | 3.274,76 |
 
 Observou-se que o preço médio de venda de papel cuchê leve de fabricação própria no mercado interno apresentou estabilidade ao longo do período de revisão, variando somente 0,1%. Contudo, de P1 para P2 e de P2 para P3, houve reduções de 3,7% e 3,2%, respectivamente. Já de P3 para P4 e de P4 para P5, os preços subiram 4,2% e 3%, respectivamente.
 
@@ -773,9 +1029,28 @@ Tal [confidencial] foi refletida na linha de custo de produtos vendidos da B.O. 
 
 No que tange à apuração das despesas operacionais, essas foram determinadas por meio de rateio. A apropriação do volume total de despesas entre mercado interno e externo levou em conta o percentual de participação do faturamento de cada mercado no faturamento bruto da empresa.
 
-<table><tr><td><p><strong>Demonstrativo de Resultados - Vendas para o Mercado Interno</strong></p><p><em>Em mil R$ atualizados</em></p></td></tr><tr><td><p></p></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>1. Receita Operacional Líquida</p></td><td><p>100,0</p></td><td><p>110,5</p></td><td><p>105,2</p></td><td><p>98,3</p></td><td><p>97,0</p></td></tr><tr><td><p>2. CPV</p></td><td><p>100,0</p></td><td><p>85,5</p></td><td><p>100,8</p></td><td><p>101,3</p></td><td><p>110,0</p></td></tr><tr><td><p><strong>3. Resultado Bruto</strong></p></td><td><p>100,0</p></td><td><p>270,4</p></td><td><p>133,8</p></td><td><p>79,0</p></td><td><p>13,4</p></td></tr><tr><td><p><strong>4. Despesas Operacionais</strong></p></td><td><p>100,0</p></td><td><p>133,2</p></td><td><p>180,9</p></td><td><p>51,1</p></td><td><p>20,6</p></td></tr><tr><td><p>4.1. Despesas Gerais e Administrativas</p></td><td><p>100,0</p></td><td><p>93,3</p></td><td><p>77,3</p></td><td><p>84,1</p></td><td><p>78,8</p></td></tr><tr><td><p>4.2. Despesas com Vendas</p></td><td><p>100,0</p></td><td><p>107,6</p></td><td><p>71,4</p></td><td><p>75,5</p></td><td><p>64,1</p></td></tr><tr><td><p>4.3. Resultado Financeiro</p></td><td><p>(100,0)</p></td><td><p>(68,1)</p></td><td><p>(68,6)</p></td><td><p>(155,6)</p></td><td><p>(182,0)</p></td></tr><tr><td><p>4.4 Outras Despesas (Receitas) Operacionais</p></td><td><p>(100,0)</p></td><td><p>137,0</p></td><td><p>1.784,9</p></td><td><p>498,9</p></td><td><p>580,1</p></td></tr><tr><td><p><strong>5. Resultado Operacional</strong></p></td><td><p>100,0</p></td><td><p>302,5</p></td><td><p>122,8</p></td><td><p>85,6</p></td><td><p>11,7</p></td></tr><tr><td><p><strong>6. Resultado Operacional (exceto RF)</strong></p></td><td><p>100,0</p></td><td><p>359,7</p></td><td><p>136,0</p></td><td><p>68,4</p></td><td><p>(29,8)</p></td></tr><tr><td><p><strong>7. Resultado Operacional (exceto RF e OD)</strong></p></td><td><p>100,0</p></td><td><p>367,5</p></td><td><p>166,2</p></td><td><p>77,4</p></td><td><p>(21,2)</p></td></tr></table>
+| **Demonstrativo de Resultados - Vendas para o Mercado Interno**<br>*Em mil R$ atualizados* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| 1. Receita Operacional Líquida | 100,0 | 110,5 | 105,2 | 98,3 | 97,0 |
+| 2. CPV | 100,0 | 85,5 | 100,8 | 101,3 | 110,0 |
+| **3. Resultado Bruto** | 100,0 | 270,4 | 133,8 | 79,0 | 13,4 |
+| **4. Despesas Operacionais** | 100,0 | 133,2 | 180,9 | 51,1 | 20,6 |
+| 4.1. Despesas Gerais e Administrativas | 100,0 | 93,3 | 77,3 | 84,1 | 78,8 |
+| 4.2. Despesas com Vendas | 100,0 | 107,6 | 71,4 | 75,5 | 64,1 |
+| 4.3. Resultado Financeiro | (100,0) | (68,1) | (68,6) | (155,6) | (182,0) |
+| 4.4 Outras Despesas (Receitas) Operacionais | (100,0) | 137,0 | 1.784,9 | 498,9 | 580,1 |
+| **5. Resultado Operacional** | 100,0 | 302,5 | 122,8 | 85,6 | 11,7 |
+| **6. Resultado Operacional (exceto RF)** | 100,0 | 359,7 | 136,0 | 68,4 | (29,8) |
+| **7. Resultado Operacional (exceto RF e OD)** | 100,0 | 367,5 | 166,2 | 77,4 | (21,2) |
 
-<table><tr><td><p><strong>Margens de Lucro - Vendas para o Mercado Interno</strong></p><p><em>Em %</em></p></td></tr><tr><td><p></p></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p><strong>Margem Bruta</strong></p></td><td><p><strong>100,0</strong></p></td><td><p><strong>244,7</strong></p></td><td><p><strong>127,2</strong></p></td><td><p><strong>80,4</strong></p></td><td><p><strong>13,8</strong></p></td></tr><tr><td><p><strong>Margem Operacional</strong></p></td><td><p><strong>100,0</strong></p></td><td><p><strong>273,8</strong></p></td><td><p><strong>116,7</strong></p></td><td><p><strong>87,0</strong></p></td><td><p><strong>12,1</strong></p></td></tr><tr><td><p><strong>Margem Operacional (exceto RF)</strong></p></td><td><p><strong>100,0</strong></p></td><td><p><strong>325,6</strong></p></td><td><p><strong>129,3</strong></p></td><td><p><strong>69,6</strong></p></td><td><p><strong>(30,8)</strong></p></td></tr><tr><td><p><strong>Margem Operacional (exceto RF e OD)</strong></p></td><td><p><strong>100,0</strong></p></td><td><p><strong>332,7</strong></p></td><td><p><strong>158,0</strong></p></td><td><p><strong>78,7</strong></p></td><td><p><strong>(21,9)</strong></p></td></tr></table>
+| **Margens de Lucro - Vendas para o Mercado Interno**<br>*Em %* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| **Margem Bruta** | **100,0** | **244,7** | **127,2** | **80,4** | **13,8** |
+| **Margem Operacional** | **100,0** | **273,8** | **116,7** | **87,0** | **12,1** |
+| **Margem Operacional (exceto RF)** | **100,0** | **325,6** | **129,3** | **69,6** | **(30,8)** |
+| **Margem Operacional (exceto RF e OD)** | **100,0** | **332,7** | **158,0** | **78,7** | **(21,9)** |
 
 Conforme observado, a [confidencial] provocou significativa redução no custo dos produtos vendidos em P2. Com efeito, de P1 para P2, o CPV diminuiu 14,5%, voltando a aumentar 17,8% de P2 para P3. Como os efeitos dessa [confidencial] se deram somente em P2, no período subsequente, de P3 para P4, o CPV permaneceu estável, praticamente inalterado e voltou a subir somente de P4 a P5, no patamar de 8,6%.
 
@@ -791,7 +1066,20 @@ A margem operacional mais uma vez registrou tendência semelhante: aumento de [c
 
 A tabela a seguir, por sua vez, indica a demonstração de resultados obtida com a comercialização de papel cuchê leve no mercado interno por tonelada vendida.
 
-<table><tr><td><p><strong>Demonstrativo de Resultados - Vendas para o Mercado Interno</strong></p><p><em>Em mil R$ atualizados/t</em></p></td></tr><tr><td><p></p></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>1. Receita Operacional Líquida</p></td><td><p>100,0</p></td><td><p>96,3</p></td><td><p>93,2</p></td><td><p>97,1</p></td><td><p>100,1</p></td></tr><tr><td><p>2. CPV</p></td><td><p>100,0</p></td><td><p>74,6</p></td><td><p>89,3</p></td><td><p>100,1</p></td><td><p>113,5</p></td></tr><tr><td><p><strong>3. Resultado Bruto</strong></p></td><td><p>100,0</p></td><td><p>235,7</p></td><td><p>118,6</p></td><td><p>78,1</p></td><td><p>13,8</p></td></tr><tr><td><p><strong>4. Despesas Operacionais</strong></p></td><td><p>100,0</p></td><td><p>116,1</p></td><td><p>160,3</p></td><td><p>50,5</p></td><td><p>21,3</p></td></tr><tr><td><p>4.1. Despesas Gerais e Administrativas</p></td><td><p>100,0</p></td><td><p>81,3</p></td><td><p>68,5</p></td><td><p>83,1</p></td><td><p>81,3</p></td></tr><tr><td><p>4.2. Despesas com Vendas</p></td><td><p>100,0</p></td><td><p>93,8</p></td><td><p>63,3</p></td><td><p>74,6</p></td><td><p>66,2</p></td></tr><tr><td><p>4.3. Resultado Financeiro</p></td><td><p>(100,0)</p></td><td><p>(59,4)</p></td><td><p>(60,8)</p></td><td><p>(153,8)</p></td><td><p>(187,8)</p></td></tr><tr><td><p>4.4 Outras Despesas (Receitas) Operacionais</p></td><td><p>(100,0)</p></td><td><p>119,4</p></td><td><p>1.581,4</p></td><td><p>493,1</p></td><td><p>598,6</p></td></tr><tr><td><p><strong>5. Resultado Operacional</strong></p></td><td><p>100,0</p></td><td><p>263,7</p></td><td><p>108,8</p></td><td><p>84,5</p></td><td><p>12,1</p></td></tr><tr><td><p><strong>6. Resultado Operacional (exceto RF)</strong></p></td><td><p>100,0</p></td><td><p>313,6</p></td><td><p>120,5</p></td><td><p>67,6</p></td><td><p>(30,8)</p></td></tr><tr><td><p><strong>7. Resultado Operacional (exceto RF e OD)</strong></p></td><td><p>100,0</p></td><td><p>320,4</p></td><td><p>147,3</p></td><td><p>76,5</p></td><td><p>(21,9)</p></td></tr></table>
+| **Demonstrativo de Resultados - Vendas para o Mercado Interno**<br>*Em mil R$ atualizados/t* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| 1. Receita Operacional Líquida | 100,0 | 96,3 | 93,2 | 97,1 | 100,1 |
+| 2. CPV | 100,0 | 74,6 | 89,3 | 100,1 | 113,5 |
+| **3. Resultado Bruto** | 100,0 | 235,7 | 118,6 | 78,1 | 13,8 |
+| **4. Despesas Operacionais** | 100,0 | 116,1 | 160,3 | 50,5 | 21,3 |
+| 4.1. Despesas Gerais e Administrativas | 100,0 | 81,3 | 68,5 | 83,1 | 81,3 |
+| 4.2. Despesas com Vendas | 100,0 | 93,8 | 63,3 | 74,6 | 66,2 |
+| 4.3. Resultado Financeiro | (100,0) | (59,4) | (60,8) | (153,8) | (187,8) |
+| 4.4 Outras Despesas (Receitas) Operacionais | (100,0) | 119,4 | 1.581,4 | 493,1 | 598,6 |
+| **5. Resultado Operacional** | 100,0 | 263,7 | 108,8 | 84,5 | 12,1 |
+| **6. Resultado Operacional (exceto RF)** | 100,0 | 313,6 | 120,5 | 67,6 | (30,8) |
+| **7. Resultado Operacional (exceto RF e OD)** | 100,0 | 320,4 | 147,3 | 76,5 | (21,9) |
 
 O CPV unitário diminuiu 25,4% de P1 para P2. Nos períodos seguintes, o CPV unitário se comportou de forma contrária, subindo 19,8%, de P2 para P3, 12,1%, de P3 para P4, e 13,4%, de P4 para P5. Considerando todo o período de revisão (P1 para P5), houve um aumento de 13,5%.
 
@@ -807,7 +1095,19 @@ A seu turno, o resultado operacional excluídos os efeitos do resultado financei
 
 A tabela a seguir apresenta o custo de produção associado à fabricação de papel cuchê leve pela indústria doméstica.
 
-<table><tr><td><p><strong>Custo de Produção</strong></p><p><em>Em R$ atualizados/t</em></p></td></tr><tr><td></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p><strong>1 - Custos Variáveis</strong></p></td><td><p>100,0</p></td><td><p>95,6</p></td><td><p>89,0</p></td><td><p>98,3</p></td><td><p>105,7</p></td></tr><tr><td><p>1.1 - Matéria-prima</p></td><td><p>100,0</p></td><td><p>100,2</p></td><td><p>103,8</p></td><td><p>110,2</p></td><td><p>117,6</p></td></tr><tr><td><p>1.2 - Outros insumos</p></td><td><p>100,0</p></td><td><p>98,0</p></td><td><p>99,7</p></td><td><p>108,8</p></td><td><p>113,4</p></td></tr><tr><td><p>1.3 - Utilidades</p></td><td><p>100,0</p></td><td><p>86,4</p></td><td><p>60,8</p></td><td><p>73,4</p></td><td><p>81,4</p></td></tr><tr><td><p>1.4 - Mão de obra direta</p></td><td><p>100,0</p></td><td><p>101,8</p></td><td><p>95,6</p></td><td><p>121,5</p></td><td><p>128,5</p></td></tr><tr><td><p><strong>2 - Custos Fixos</strong></p></td><td><p>100,0</p></td><td><p>99,0</p></td><td><p>95,7</p></td><td><p>100,3</p></td><td><p>95,0</p></td></tr><tr><td><p>2.1 - Mão de obra indireta</p></td><td><p>100,0</p></td><td><p>93,9</p></td><td><p>77,6</p></td><td><p>86,5</p></td><td><p>95,9</p></td></tr><tr><td><p>2.2 - Depreciação</p></td><td><p>100,0</p></td><td><p>78,7</p></td><td><p>58,5</p></td><td><p>66,5</p></td><td><p>61,1</p></td></tr><tr><td><p>2.3 - Outros custos fixos</p></td><td><p>100,0</p></td><td><p>111,7</p></td><td><p>123,7</p></td><td><p>124,1</p></td><td><p>111,1</p></td></tr><tr><td><p><strong>3 - Custo de Produção (1+2)</strong></p></td><td><p>100,0</p></td><td><p>96,2</p></td><td><p>90,2</p></td><td><p>98,7</p></td><td><p>103,7</p></td></tr></table>
+| **Custo de Produção**<br>*Em R$ atualizados/t* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| **1 - Custos Variáveis** | 100,0 | 95,6 | 89,0 | 98,3 | 105,7 |
+| 1.1 - Matéria-prima | 100,0 | 100,2 | 103,8 | 110,2 | 117,6 |
+| 1.2 - Outros insumos | 100,0 | 98,0 | 99,7 | 108,8 | 113,4 |
+| 1.3 - Utilidades | 100,0 | 86,4 | 60,8 | 73,4 | 81,4 |
+| 1.4 - Mão de obra direta | 100,0 | 101,8 | 95,6 | 121,5 | 128,5 |
+| **2 - Custos Fixos** | 100,0 | 99,0 | 95,7 | 100,3 | 95,0 |
+| 2.1 - Mão de obra indireta | 100,0 | 93,9 | 77,6 | 86,5 | 95,9 |
+| 2.2 - Depreciação | 100,0 | 78,7 | 58,5 | 66,5 | 61,1 |
+| 2.3 - Outros custos fixos | 100,0 | 111,7 | 123,7 | 124,1 | 111,1 |
+| **3 - Custo de Produção (1+2)** | 100,0 | 96,2 | 90,2 | 98,7 | 103,7 |
 
 Verificou-se que o custo de produção por tonelada do produto teve trajetória ascendente ao longo dos períodos, registrando quedas somente de P1 para P2, de 3,8%, e de P2 para P3, de 6,2%. Nos demais períodos, os crescimentos foram de 9,4%, em P4 e 5,1% em P5, com relação aos respectivos períodos anteriores. Ao se considerar os extremos da série, de P1 para P5, o custo de produção cresceu 3,7%.
 
@@ -815,7 +1115,14 @@ Verificou-se que o custo de produção por tonelada do produto teve trajetória 
 
 A relação entre o custo de produção e o preço indica a participação desse custo no preço líquido de venda da indústria doméstica no mercado interno ao longo do período de revisão. A tabela a seguir explicita essa relação:
 
-<table><tr><td><p><strong>Participação do Custo de Produção no Preço de Venda</strong></p><p><em>Em R$ atualizados/t</em></p></td></tr><tr><td><p><strong>Período</strong></p></td><td><p><strong>Custo de Produção (A)</strong></p></td><td><p><strong>Preço no Mercado Interno (B)</strong></p></td><td><p><strong>(A) / (B) (%)</strong></p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>96,2</p></td><td><p>96,3</p></td><td><p>99,9</p></td></tr><tr><td><p>P3</p></td><td><p>90,2</p></td><td><p>93,2</p></td><td><p>96,8</p></td></tr><tr><td><p>P4</p></td><td><p>98,7</p></td><td><p>97,1</p></td><td><p>101,6</p></td></tr><tr><td><p>P5</p></td><td><p>103,7</p></td><td><p>100,1</p></td><td><p>103,7</p></td></tr></table>
+| **Participação do Custo de Produção no Preço de Venda**<br>*Em R$ atualizados/t* |  |  |  |
+| --- | --- | --- | --- |
+| **Período** | **Custo de Produção (A)** | **Preço no Mercado Interno (B)** | **(A) / (B) (%)** |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 96,2 | 96,3 | 99,9 |
+| P3 | 90,2 | 93,2 | 96,8 |
+| P4 | 98,7 | 97,1 | 101,6 |
+| P5 | 103,7 | 100,1 | 103,7 |
 
 Observou-se que a relação entre o custo de produção e o preço de venda da indústria doméstica apresentou melhora de P1 a P2 e de P2 a P3 ([confidencial]p.p. e [confidencial]p.p., respectivamente), registrando movimentação no sentido contrário em P4 e P5 ([confidencial] p.p. e [confidencial]p.p.), com relação aos períodos anteriores. De P1 a P5, a participação do custo de produção no preço de venda aumentou [confidencial] p.p.
 
@@ -823,7 +1130,13 @@ Observou-se que a relação entre o custo de produção e o preço de venda da i
 
 A tabela a seguir mostra o fluxo de caixa da B.O. Paper. Ressalte-se que os valores de caixa gerados no período correspondem à totalidade das operações da empresa, uma vez que não foi possível separar os valores relacionados somente ao produto similar doméstico.
 
-<table><tr><td><p><strong>Fluxo de Caixa</strong></p><p><em>Em mil R$ atualizados</em></p></td></tr><tr><td></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>Caixa Líquido Gerado pelas Atividades Operacionais</p></td><td><p>100,0</p></td><td><p>70,2</p></td><td><p>61,2</p></td><td><p>40,3</p></td><td><p>(15,3)</p></td></tr><tr><td><p>Caixa Líquido das Atividades de Investimentos</p></td><td><p>(100,0)</p></td><td><p>(80,5)</p></td><td><p>(82,3)</p></td><td><p>(72,1)</p></td><td><p>(227,9)</p></td></tr><tr><td><p>Caixa Líquido das Atividades de Financiamento</p></td><td><p>(100,0)</p></td><td><p>(1.095,3)</p></td><td><p>(461,3)</p></td><td><p>(19,4)</p></td><td><p>(597,8)</p></td></tr><tr><td><p>Aumento (Redução) Líquido (a) nas Disponibilidades</p></td><td><p>100,0</p></td><td><p>(63,9)</p></td><td><p>7,0</p></td><td><p>39,7</p></td><td><p>(120,4)</p></td></tr></table>
+| **Fluxo de Caixa**<br>*Em mil R$ atualizados* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| Caixa Líquido Gerado pelas Atividades Operacionais | 100,0 | 70,2 | 61,2 | 40,3 | (15,3) |
+| Caixa Líquido das Atividades de Investimentos | (100,0) | (80,5) | (82,3) | (72,1) | (227,9) |
+| Caixa Líquido das Atividades de Financiamento | (100,0) | (1.095,3) | (461,3) | (19,4) | (597,8) |
+| Aumento (Redução) Líquido (a) nas Disponibilidades | 100,0 | (63,9) | 7,0 | 39,7 | (120,4) |
 
 Observou-se que o caixa líquido total gerado nas atividades da indústria doméstica apresentou valores negativos em P2 e P5, influenciados, principalmente, pelas atividades de financiamento. O último período foi o único em que foi registrado caixa líquido negativo gerado pelas atividades operacionais. A variação líquida das disponibilidades apresentou queda de 163,9%, em P2, aumento de 111%, em P3, e de 466,3% em P4, seguido de contração de 403,2% em P5, sempre com relação aos respectivos períodos anteriores. De P1 a P5, o caixa líquido total decresceu 220,4%.
 
@@ -831,7 +1144,12 @@ Observou-se que o caixa líquido total gerado nas atividades da indústria domé
 
 A tabela a seguir apresenta o retorno sobre investimentos, apresentado na petição de início da revisão, considerando a divisão dos valores dos lucros líquidos da indústria doméstica pelos ativos totais no último dia de cada período, constantes das demonstrações financeiras. Ou seja, o cálculo se refere aos lucros e ativos da empresa como um todo, e não somente aos relacionados ao produto similar doméstico.
 
-<table><tr><td><p><strong>Retorno sobre investimentos</strong></p><p><em>Em Mil R$ e em %</em></p></td></tr><tr><td></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>Lucro Líquido (A)</p></td><td><p>100,0</p></td><td><p>390,4</p></td><td><p>145,6</p></td><td><p>49,3</p></td><td><p>16,1</p></td></tr><tr><td><p>Ativo Total (B)</p></td><td><p>100,0</p></td><td><p>100,4</p></td><td><p>99,9</p></td><td><p>104,9</p></td><td><p>97,3</p></td></tr><tr><td><p>Retorno sobre o Investimento Total (A/B) (%)</p></td><td><p>100,0</p></td><td><p>388,8</p></td><td><p>145,8</p></td><td><p>47,0</p></td><td><p>16,5</p></td></tr></table>
+| **Retorno sobre investimentos**<br>*Em Mil R$ e em %* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| Lucro Líquido (A) | 100,0 | 390,4 | 145,6 | 49,3 | 16,1 |
+| Ativo Total (B) | 100,0 | 100,4 | 99,9 | 104,9 | 97,3 |
+| Retorno sobre o Investimento Total (A/B) (%) | 100,0 | 388,8 | 145,8 | 47,0 | 16,5 |
 
 De P1 para P2 o retorno sobre investimento aumentou [confidencial]p.p. Nos demais períodos, P3, P4 e P5, reduziu-se em [confidencial]p.p., em [confidencial]p.p. e em [confidencial] p.p., respectivamente, sempre na comparação com o período anterior. Por fim, analisando os extremos da série, de P1 a P5, a relação lucro líquido sobre ativo total diminuiu [confidencial]p.p.
 
@@ -841,7 +1159,11 @@ Para avaliar a capacidade de captar recursos, calcularam-se os índices de liqui
 
 O índice de liquidez geral indica a capacidade de pagamento das obrigações de curto e de longo prazo e o índice de liquidez corrente, a capacidade de pagamento das obrigações de curto prazo.
 
-<table><tr><td><p><strong>Capacidade de captar recursos ou investimentos</strong></p></td></tr><tr><td></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p><strong>Índice de Liquidez Geral</strong></p></td><td><p>100,0</p></td><td><p>120,0</p></td><td><p>123,2</p></td><td><p>91,0</p></td><td><p>63,8</p></td></tr><tr><td><p><strong>Índice de Liquidez Corrente</strong></p></td><td><p>100,0</p></td><td><p>114,6</p></td><td><p>143,8</p></td><td><p>98,2</p></td><td><p>69,8</p></td></tr></table>
+| **Capacidade de captar recursos ou investimentos** |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| **Índice de Liquidez Geral** | 100,0 | 120,0 | 123,2 | 91,0 | 63,8 |
+| **Índice de Liquidez Corrente** | 100,0 | 114,6 | 143,8 | 98,2 | 69,8 |
 
 O índice de liquidez geral registrou aumento até P3, seguido de sensível queda nos demais períodos, encerrando P5 36,2% menor que P1. De P1 para P2, o aumento no índice foi 20,1%, de P2 para P3, 2,6%, de P3 para P4, a queda foi 26%, e, de P4 para P5, 30%. O índice de liquidez corrente se desenvolveu no mesmo sentido, com crescimento de 14,6% de P1 para P2 e de 25,5%, de P2 para P3, seguido de decréscimo de 31,7% de P3 para P4 e de 28,9% de P4 para P5. Considerando os extremos da série, observou-se queda de 30,1%, de P1 para P5.
 
@@ -941,7 +1263,19 @@ A conversão de dólares estadunidenses para reais foi realizada a partir da uti
 
 O preço de venda da indústria doméstica no mercado interno foi obtido pela razão entre a receita líquida e a quantidade vendida, em toneladas, no período de análise de continuação/retomada de dumping.
 
-<table><tr><td><p><strong>Preço Médio CIF Internado e Subcotação</strong></p><p>Em US$/t e R$/t</p></td></tr><tr><td><p></p></td><td><p><strong>Alemanha</strong></p></td><td><p><strong>Bélgica</strong></p></td><td><p><strong>Canadá</strong></p></td><td><p><strong>EUA</strong></p></td><td><p><strong>Finlândia</strong></p></td><td><p><strong>Suécia</strong></p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td></tr><tr><td><p>AFRMM</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td></tr><tr><td><p>Despesas de internação</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td></tr><tr><td><p>CIF Internado (R$/t) [a]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td></tr><tr><td><p>Preço da Indústria Doméstica [b]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td><td><p>[conf.]</p></td></tr><tr><td><p><strong>Subcotação (R$/t) [b-a]</strong></p></td><td><p><strong>-</strong>[conf.]</p></td><td><p><strong>-</strong>[conf.]</p></td><td><p><strong>-</strong>[conf.]</p></td><td><p><strong>-</strong>[conf.]</p></td><td><p><strong>-</strong>[conf.]</p></td><td><p>[conf.]</p></td></tr></table>
+| **Preço Médio CIF Internado e Subcotação**<br>Em US$/t e R$/t |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | **Alemanha** | **Bélgica** | **Canadá** | **EUA** | **Finlândia** | **Suécia** |
+| Preço FOB (US$/t) | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] |
+| Frete e seguro internacionais | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] |
+| Preço CIF (US$/t) | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] |
+| Preço CIF (R$/t) | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] |
+| Imposto de Importação | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] |
+| AFRMM | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] |
+| Despesas de internação | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] |
+| CIF Internado (R$/t) [a] | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] |
+| Preço da Indústria Doméstica [b] | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] | [conf.] |
+| **Subcotação (R$/t) [b-a]** | **-**[conf.] | **-**[conf.] | **-**[conf.] | **-**[conf.] | **-**[conf.] | [conf.] |
 
 Da tabela acima, depreende-se que, na hipótese de todas as origens, exceto a Suécia, voltarem a exportar papel cuchê leve para o Brasil a preços semelhantes aos praticados para os seus respectivos destinos de exportação extrarregião, as importações entrariam no Brasil com preços superiores ao preço da indústria doméstica.
 
@@ -955,17 +1289,89 @@ Para os demais períodos desses países, que não apresentaram volumes represent
 
 A partir dos preços FOB obtidos, no caso dos períodos em que houve volumes representativos de importações, foram adicionados os valores de frete e seguro internacionais, em US$/t, e o valor CIF, em R$/t, obtidos a partir da base de dados da RFB. Já para os demais períodos sem volumes representativos de importações os valores de frete e seguro internacionais e a conversão do preço CIF para R$/t adotaram as mesmas premissas já descritas neste tópico para o cálculo da subcotação em P5. No que se refere ao Imposto de Importação, AFRMM e despesas de internação, em todos os períodos, foi também aplicada a mesma metodologia utilizada no cálculo da subcotação em P5. O preço CIF em R$/t foi atualizado com base no IPA-OG-PI, conforme índices constantes do Anexo III deste documento, para fins de comparação com os preços da indústria doméstica, também atualizados. Os preços atualizados da indústria doméstica foram corrigidos em relação aos apresentados na Nota Técnica, em função de equívoco nos índices do IPA-OG-PI anteriormente aplicados.
 
-<table><tr><td><p><strong>Preço Médio CIF Internado e Subcotação - Alemanha</strong></p><p><em>Em US$/t e R$ atualizados/t</em></p></td></tr><tr><td><p></p></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,00</p></td><td><p>85,97</p></td><td><p>83,26</p></td><td><p>76,31</p></td><td><p>71,04</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>100,00</p></td><td><p>87,17</p></td><td><p>84,42</p></td><td><p>77,37</p></td><td><p>72,02</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,00</p></td><td><p>86,04</p></td><td><p>83,32</p></td><td><p>76,37</p></td><td><p>71,09</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>100,00</p></td><td><p>96,40</p></td><td><p>98,03</p></td><td><p>102,93</p></td><td><p>121,36</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>100,00</p></td><td><p>96,40</p></td><td><p>98,03</p></td><td><p>102,93</p></td><td><p>121,36</p></td></tr><tr><td><p>AFRMM</p></td><td><p>100,00</p></td><td><p>99,21</p></td><td><p>107,89</p></td><td><p>115,78</p></td><td><p>148,61</p></td></tr><tr><td><p>Despesas de internação</p></td><td><p>100,00</p></td><td><p>96,40</p></td><td><p>98,03</p></td><td><p>102,93</p></td><td><p>121,36</p></td></tr><tr><td><p>CIF Internado (R$/t) [a]</p></td><td><p>100,00</p></td><td><p>96,40</p></td><td><p>98,03</p></td><td><p>102,94</p></td><td><p>121,36</p></td></tr><tr><td><p>Preço da Indústria Doméstica [b]</p></td><td><p>100,00</p></td><td><p>96,31</p></td><td><p>93,24</p></td><td><p>97,14</p></td><td><p>100,06</p></td></tr><tr><td><p><strong>Subcotação (R$/t) [b-a]</strong></p></td><td><p><strong>100,00</strong></p></td><td><p><strong>95,85</strong></p></td><td><p><strong>67,97</strong></p></td><td><p><strong>66,54</strong></p></td><td><p><strong>-12,40</strong></p></td></tr></table>
+| **Preço Médio CIF Internado e Subcotação - Alemanha**<br>*Em US$/t e R$ atualizados/t* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| Preço FOB (US$/t) | 100,00 | 85,97 | 83,26 | 76,31 | 71,04 |
+| Frete e seguro internacionais | 100,00 | 87,17 | 84,42 | 77,37 | 72,02 |
+| Preço CIF (US$/t) | 100,00 | 86,04 | 83,32 | 76,37 | 71,09 |
+| Preço CIF (R$/t) | 100,00 | 96,40 | 98,03 | 102,93 | 121,36 |
+| Imposto de Importação | 100,00 | 96,40 | 98,03 | 102,93 | 121,36 |
+| AFRMM | 100,00 | 99,21 | 107,89 | 115,78 | 148,61 |
+| Despesas de internação | 100,00 | 96,40 | 98,03 | 102,93 | 121,36 |
+| CIF Internado (R$/t) [a] | 100,00 | 96,40 | 98,03 | 102,94 | 121,36 |
+| Preço da Indústria Doméstica [b] | 100,00 | 96,31 | 93,24 | 97,14 | 100,06 |
+| **Subcotação (R$/t) [b-a]** | **100,00** | **95,85** | **67,97** | **66,54** | **-12,40** |
 
-<table><tr><td><p><strong>Preço Médio CIF Internado e Subcotação - Bélgica</strong></p><p><em>Em US$/t e R$ atualizados/t</em></p></td></tr><tr><td><p></p></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,00</p></td><td><p>87,95</p></td><td><p>82,83</p></td><td><p>80,93</p></td><td><p>74,67</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>100,00</p></td><td><p>85,52</p></td><td><p>138,29</p></td><td><p>79,77</p></td><td><p>73,60</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,00</p></td><td><p>87,85</p></td><td><p>85,25</p></td><td><p>80,88</p></td><td><p>74,62</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>100,00</p></td><td><p>95,19</p></td><td><p>98,35</p></td><td><p>105,69</p></td><td><p>123,51</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>100,00</p></td><td><p>95,19</p></td><td><p>98,35</p></td><td><p>105,69</p></td><td><p>123,51</p></td></tr><tr><td><p>AFRMM</p></td><td><p>100,00</p></td><td><p>97,33</p></td><td><p>176,75</p></td><td><p>119,37</p></td><td><p>151,87</p></td></tr><tr><td><p>Despesas de internação</p></td><td><p>100,00</p></td><td><p>95,19</p></td><td><p>98,35</p></td><td><p>105,69</p></td><td><p>123,51</p></td></tr><tr><td><p>CIF Internado (R$/t) [a]</p></td><td><p>100,00</p></td><td><p>95,19</p></td><td><p>98,35</p></td><td><p>105,69</p></td><td><p>123,52</p></td></tr><tr><td><p>Preço da Indústria Doméstica [b]</p></td><td><p>100,00</p></td><td><p>96,31</p></td><td><p>93,24</p></td><td><p>97,14</p></td><td><p>100,06</p></td></tr><tr><td><p><strong>Subcotação (R$/t) [b-a]</strong></p></td><td><p><strong>100,00</strong></p></td><td><p><strong>102,47</strong></p></td><td><p><strong>65,32</strong></p></td><td><p><strong>50,42</strong></p></td><td><p><strong>-28,07</strong></p></td></tr></table>
+| **Preço Médio CIF Internado e Subcotação - Bélgica**<br>*Em US$/t e R$ atualizados/t* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| Preço FOB (US$/t) | 100,00 | 87,95 | 82,83 | 80,93 | 74,67 |
+| Frete e seguro internacionais | 100,00 | 85,52 | 138,29 | 79,77 | 73,60 |
+| Preço CIF (US$/t) | 100,00 | 87,85 | 85,25 | 80,88 | 74,62 |
+| Preço CIF (R$/t) | 100,00 | 95,19 | 98,35 | 105,69 | 123,51 |
+| Imposto de Importação | 100,00 | 95,19 | 98,35 | 105,69 | 123,51 |
+| AFRMM | 100,00 | 97,33 | 176,75 | 119,37 | 151,87 |
+| Despesas de internação | 100,00 | 95,19 | 98,35 | 105,69 | 123,51 |
+| CIF Internado (R$/t) [a] | 100,00 | 95,19 | 98,35 | 105,69 | 123,52 |
+| Preço da Indústria Doméstica [b] | 100,00 | 96,31 | 93,24 | 97,14 | 100,06 |
+| **Subcotação (R$/t) [b-a]** | **100,00** | **102,47** | **65,32** | **50,42** | **-28,07** |
 
-<table><tr><td><p><strong>Preço Médio CIF Internado e Subcotação - Canadá</strong></p><p><em>Em US$/t e R$ atualizados/t</em></p></td></tr><tr><td><p></p></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,00</p></td><td><p>101,44</p></td><td><p>90,22</p></td><td><p>84,52</p></td><td><p>73,40</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>100,00</p></td><td><p>86,05</p></td><td><p>76,53</p></td><td><p>71,70</p></td><td><p>62,26</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,00</p></td><td><p>99,79</p></td><td><p>88,75</p></td><td><p>83,15</p></td><td><p>72,21</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>100,00</p></td><td><p>109,38</p></td><td><p>102,14</p></td><td><p>109,63</p></td><td><p>120,58</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>100,00</p></td><td><p>109,38</p></td><td><p>102,14</p></td><td><p>109,63</p></td><td><p>120,58</p></td></tr><tr><td><p>AFRMM</p></td><td><p>100,00</p></td><td><p>97,94</p></td><td><p>97,81</p></td><td><p>107,29</p></td><td><p>128,47</p></td></tr><tr><td><p>Despesas de internação</p></td><td><p>100,00</p></td><td><p>109,38</p></td><td><p>102,14</p></td><td><p>109,63</p></td><td><p>120,58</p></td></tr><tr><td><p>CIF Internado (R$/t) [a]</p></td><td><p>100,00</p></td><td><p>109,38</p></td><td><p>102,14</p></td><td><p>109,63</p></td><td><p>120,58</p></td></tr><tr><td><p>Preço da Indústria Doméstica [b]</p></td><td><p>100,00</p></td><td><p>96,31</p></td><td><p>93,24</p></td><td><p>97,14</p></td><td><p>100,06</p></td></tr><tr><td><p><strong>Subcotação (R$/t) [b-a]</strong></p></td><td><p><strong>100,00</strong></p></td><td><p><strong>1,92</strong></p></td><td><p><strong>28,96</strong></p></td><td><p><strong>6,88</strong></p></td><td><p><strong>-48,26</strong></p></td></tr></table>
+| **Preço Médio CIF Internado e Subcotação - Canadá**<br>*Em US$/t e R$ atualizados/t* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| Preço FOB (US$/t) | 100,00 | 101,44 | 90,22 | 84,52 | 73,40 |
+| Frete e seguro internacionais | 100,00 | 86,05 | 76,53 | 71,70 | 62,26 |
+| Preço CIF (US$/t) | 100,00 | 99,79 | 88,75 | 83,15 | 72,21 |
+| Preço CIF (R$/t) | 100,00 | 109,38 | 102,14 | 109,63 | 120,58 |
+| Imposto de Importação | 100,00 | 109,38 | 102,14 | 109,63 | 120,58 |
+| AFRMM | 100,00 | 97,94 | 97,81 | 107,29 | 128,47 |
+| Despesas de internação | 100,00 | 109,38 | 102,14 | 109,63 | 120,58 |
+| CIF Internado (R$/t) [a] | 100,00 | 109,38 | 102,14 | 109,63 | 120,58 |
+| Preço da Indústria Doméstica [b] | 100,00 | 96,31 | 93,24 | 97,14 | 100,06 |
+| **Subcotação (R$/t) [b-a]** | **100,00** | **1,92** | **28,96** | **6,88** | **-48,26** |
 
-<table><tr><td><p><strong>Preço Médio CIF Internado e Subcotação - EUA</strong></p><p><em>Em US$/t e R$ atualizados/t</em></p></td></tr><tr><td><p></p></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,00</p></td><td><p>101,70</p></td><td><p>108,96</p></td><td><p>105,93</p></td><td><p>118,68</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>100,00</p></td><td><p>101,70</p></td><td><p>108,96</p></td><td><p>105,93</p></td><td><p>118,68</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,00</p></td><td><p>101,70</p></td><td><p>108,96</p></td><td><p>105,93</p></td><td><p>118,68</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>100,00</p></td><td><p>109,35</p></td><td><p>123,02</p></td><td><p>137,02</p></td><td><p>194,43</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>100,00</p></td><td><p>109,35</p></td><td><p>123,02</p></td><td><p>137,02</p></td><td><p>194,43</p></td></tr><tr><td><p>AFRMM</p></td><td><p>100,00</p></td><td><p>115,75</p></td><td><p>139,27</p></td><td><p>158,52</p></td><td><p>244,88</p></td></tr><tr><td><p>Despesas de internação</p></td><td><p>100,00</p></td><td><p>109,35</p></td><td><p>123,02</p></td><td><p>137,02</p></td><td><p>194,43</p></td></tr><tr><td><p>CIF Internado (R$/t) [a]</p></td><td><p>100,00</p></td><td><p>109,35</p></td><td><p>123,02</p></td><td><p>137,02</p></td><td><p>194,43</p></td></tr><tr><td><p>Preço da Indústria Doméstica [b]</p></td><td><p>100,00</p></td><td><p>96,31</p></td><td><p>93,24</p></td><td><p>97,14</p></td><td><p>100,06</p></td></tr><tr><td><p><strong>Subcotação (R$/t) [b-a]</strong></p></td><td><p><strong>100,00</strong></p></td><td><p><strong>24,76</strong></p></td><td><p><strong>-70,21</strong></p></td><td><p><strong>-121,76</strong></p></td><td><p><strong>-417,93</strong></p></td></tr></table>
+| **Preço Médio CIF Internado e Subcotação - EUA**<br>*Em US$/t e R$ atualizados/t* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| Preço FOB (US$/t) | 100,00 | 101,70 | 108,96 | 105,93 | 118,68 |
+| Frete e seguro internacionais | 100,00 | 101,70 | 108,96 | 105,93 | 118,68 |
+| Preço CIF (US$/t) | 100,00 | 101,70 | 108,96 | 105,93 | 118,68 |
+| Preço CIF (R$/t) | 100,00 | 109,35 | 123,02 | 137,02 | 194,43 |
+| Imposto de Importação | 100,00 | 109,35 | 123,02 | 137,02 | 194,43 |
+| AFRMM | 100,00 | 115,75 | 139,27 | 158,52 | 244,88 |
+| Despesas de internação | 100,00 | 109,35 | 123,02 | 137,02 | 194,43 |
+| CIF Internado (R$/t) [a] | 100,00 | 109,35 | 123,02 | 137,02 | 194,43 |
+| Preço da Indústria Doméstica [b] | 100,00 | 96,31 | 93,24 | 97,14 | 100,06 |
+| **Subcotação (R$/t) [b-a]** | **100,00** | **24,76** | **-70,21** | **-121,76** | **-417,93** |
 
-<table><tr><td><p><strong>Preço Médio CIF Internado e Subcotação - Finlândia</strong></p><p><em>Em US$/t e R$ atualizados/t</em></p></td></tr><tr><td><p></p></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,00</p></td><td><p>90,96</p></td><td><p>88,31</p></td><td><p>84,10</p></td><td><p>77,48</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>100,00</p></td><td><p>88,21</p></td><td><p>85,64</p></td><td><p>81,55</p></td><td><p>75,14</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,00</p></td><td><p>90,78</p></td><td><p>88,14</p></td><td><p>83,93</p></td><td><p>77,33</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>100,00</p></td><td><p>102,14</p></td><td><p>104,13</p></td><td><p>113,60</p></td><td><p>132,57</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>100,00</p></td><td><p>102,14</p></td><td><p>104,13</p></td><td><p>113,60</p></td><td><p>132,57</p></td></tr><tr><td><p>AFRMM</p></td><td><p>100,00</p></td><td><p>100,39</p></td><td><p>109,45</p></td><td><p>122,04</p></td><td><p>155,04</p></td></tr><tr><td><p>Despesas de internação</p></td><td><p>100,00</p></td><td><p>102,14</p></td><td><p>104,13</p></td><td><p>113,60</p></td><td><p>132,57</p></td></tr><tr><td><p>CIF Internado (R$/t) [a]</p></td><td><p>100,00</p></td><td><p>102,14</p></td><td><p>104,13</p></td><td><p>113,60</p></td><td><p>132,58</p></td></tr><tr><td><p>Preço da Indústria Doméstica [b]</p></td><td><p>100,00</p></td><td><p>96,31</p></td><td><p>93,24</p></td><td><p>97,14</p></td><td><p>100,06</p></td></tr><tr><td><p><strong>Subcotação (R$/t) [b-a]</strong></p></td><td><p><strong>100,00</strong></p></td><td><p><strong>65,00</strong></p></td><td><p><strong>34,77</strong></p></td><td><p><strong>8,70</strong></p></td><td><p><strong>-74,58</strong></p></td></tr></table>
+| **Preço Médio CIF Internado e Subcotação - Finlândia**<br>*Em US$/t e R$ atualizados/t* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| Preço FOB (US$/t) | 100,00 | 90,96 | 88,31 | 84,10 | 77,48 |
+| Frete e seguro internacionais | 100,00 | 88,21 | 85,64 | 81,55 | 75,14 |
+| Preço CIF (US$/t) | 100,00 | 90,78 | 88,14 | 83,93 | 77,33 |
+| Preço CIF (R$/t) | 100,00 | 102,14 | 104,13 | 113,60 | 132,57 |
+| Imposto de Importação | 100,00 | 102,14 | 104,13 | 113,60 | 132,57 |
+| AFRMM | 100,00 | 100,39 | 109,45 | 122,04 | 155,04 |
+| Despesas de internação | 100,00 | 102,14 | 104,13 | 113,60 | 132,57 |
+| CIF Internado (R$/t) [a] | 100,00 | 102,14 | 104,13 | 113,60 | 132,58 |
+| Preço da Indústria Doméstica [b] | 100,00 | 96,31 | 93,24 | 97,14 | 100,06 |
+| **Subcotação (R$/t) [b-a]** | **100,00** | **65,00** | **34,77** | **8,70** | **-74,58** |
 
-<table><tr><td><p><strong>Preço Médio CIF Internado e Subcotação - Suécia</strong></p><p><em>Em US$/t e R$ atualizados/t</em></p></td></tr><tr><td><p></p></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,00</p></td><td><p>75,86</p></td><td><p>76,37</p></td><td><p>69,32</p></td><td><p>63,72</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>100,00</p></td><td><p>138,56</p></td><td><p>111,15</p></td><td><p>100,89</p></td><td><p>92,74</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,00</p></td><td><p>78,18</p></td><td><p>77,65</p></td><td><p>70,49</p></td><td><p>64,79</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>100,00</p></td><td><p>82,17</p></td><td><p>88,33</p></td><td><p>91,85</p></td><td><p>106,94</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>100,00</p></td><td><p>82,17</p></td><td><p>88,33</p></td><td><p>91,85</p></td><td><p>106,94</p></td></tr><tr><td><p>AFRMM</p></td><td><p>100,00</p></td><td><p>157,70</p></td><td><p>142,06</p></td><td><p>150,97</p></td><td><p>191,36</p></td></tr><tr><td><p>Despesas de internação</p></td><td><p>100,00</p></td><td><p>82,17</p></td><td><p>88,33</p></td><td><p>91,85</p></td><td><p>106,94</p></td></tr><tr><td><p>CIF Internado (R$/t) [a]</p></td><td><p>100,00</p></td><td><p>82,18</p></td><td><p>88,33</p></td><td><p>91,86</p></td><td><p>106,95</p></td></tr><tr><td><p>Preço da Indústria Doméstica [b]</p></td><td><p>100,00</p></td><td><p>96,31</p></td><td><p>93,24</p></td><td><p>97,14</p></td><td><p>100,06</p></td></tr><tr><td><p><strong>Subcotação (R$/t) [b-a]</strong></p></td><td><p><strong>100,00</strong></p></td><td><p><strong>232,77</strong></p></td><td><p><strong>140,63</strong></p></td><td><p><strong>148,11</strong></p></td><td><p><strong>33,56</strong></p></td></tr></table>
+| **Preço Médio CIF Internado e Subcotação - Suécia**<br>*Em US$/t e R$ atualizados/t* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| Preço FOB (US$/t) | 100,00 | 75,86 | 76,37 | 69,32 | 63,72 |
+| Frete e seguro internacionais | 100,00 | 138,56 | 111,15 | 100,89 | 92,74 |
+| Preço CIF (US$/t) | 100,00 | 78,18 | 77,65 | 70,49 | 64,79 |
+| Preço CIF (R$/t) | 100,00 | 82,17 | 88,33 | 91,85 | 106,94 |
+| Imposto de Importação | 100,00 | 82,17 | 88,33 | 91,85 | 106,94 |
+| AFRMM | 100,00 | 157,70 | 142,06 | 150,97 | 191,36 |
+| Despesas de internação | 100,00 | 82,17 | 88,33 | 91,85 | 106,94 |
+| CIF Internado (R$/t) [a] | 100,00 | 82,18 | 88,33 | 91,86 | 106,95 |
+| Preço da Indústria Doméstica [b] | 100,00 | 96,31 | 93,24 | 97,14 | 100,06 |
+| **Subcotação (R$/t) [b-a]** | **100,00** | **232,77** | **140,63** | **148,11** | **33,56** |
 
 As tabelas apresentadas demonstram similaridades e diferenças importantes entre as origens investigadas. Primeiramente, observa-se que as importações de todas as origens investigadas teriam estado subcotadas em relação ao preço da indústria doméstica em P1, e, como já mencionado anteriormente, sobrecotadas em P5, com exceção da Suécia. Recorda-se que o direito antidumping foi aplicado no último trimestre de P1. A partir deste momento, podemos perceber comportamentos distintos entre as importações originárias dos EUA, as do Canadá, as da Suécia e as das demais origens europeias.
 
@@ -1019,7 +1425,19 @@ Com relação às importações das outras origens, observa-se que houve reduç�
 
 Apurando-se os preços CIF da Itália internalizados no mercado brasileiro tem-se o cenário apresentado a seguir. Os preços FOB e CIF e os valores de frete e seguro internacionais foram obtidos diretamente da base de dados da RFB, enquanto para o imposto de importação, AFRMM e despesas de internação foram aplicadas as mesmas premissas descritas no item 8.3 deste documento. Ressalte-se ainda que os preços CIF internado e o da indústria doméstica foram corrigidos em relação aos constantes na Nota Técnica, em função de imprecisão no índice anteriormente aplicado para o cálculo da atualização monetária.
 
-<table><tr><td><p><strong>Preço Médio CIF Internado e Subcotação - Itália</strong></p><p><em>Em US$/t e R$ atualizados/t</em></p></td></tr><tr><td><p></p></td><td><p><strong>P1</strong></p></td><td><p><strong>P2</strong></p></td><td><p><strong>P3</strong></p></td><td><p><strong>P4</strong></p></td><td><p><strong>P5</strong></p></td></tr><tr><td><p>Preço FOB (US$/t)</p></td><td><p>100,00</p></td><td><p>95,98</p></td><td><p>89,30</p></td><td><p>76,01</p></td><td><p>78,52</p></td></tr><tr><td><p>Frete e seguro internacionais</p></td><td><p>100,00</p></td><td><p>120,44</p></td><td><p>108,93</p></td><td><p>85,69</p></td><td><p>78,35</p></td></tr><tr><td><p>Preço CIF (US$/t)</p></td><td><p>100,00</p></td><td><p>97,22</p></td><td><p>90,29</p></td><td><p>76,50</p></td><td><p>78,52</p></td></tr><tr><td><p>Preço CIF (R$/t)</p></td><td><p>100,00</p></td><td><p>104,24</p></td><td><p>103,39</p></td><td><p>104,74</p></td><td><p>128,71</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>100,00</p></td><td><p>104,24</p></td><td><p>103,39</p></td><td><p>104,74</p></td><td><p>128,71</p></td></tr><tr><td><p>AFRMM</p></td><td><p>100,00</p></td><td><p>137,08</p></td><td><p>139,23</p></td><td><p>128,23</p></td><td><p>161,66</p></td></tr><tr><td><p>Despesas de internação</p></td><td><p>100,00</p></td><td><p>104,24</p></td><td><p>103,39</p></td><td><p>104,74</p></td><td><p>128,71</p></td></tr><tr><td><p>CIF Internado (R$/t) [a]</p></td><td><p>100,00</p></td><td><p>104,24</p></td><td><p>103,39</p></td><td><p>104,74</p></td><td><p>128,71</p></td></tr><tr><td><p>Preço da Indústria Doméstica [b]</p></td><td><p>100,00</p></td><td><p>96,31</p></td><td><p>93,24</p></td><td><p>97,14</p></td><td><p>100,06</p></td></tr><tr><td><p><strong>Subcotação (R$/t) [b-a]</strong></p></td><td><p><strong>100,00</strong></p></td><td><p><strong>32,26</strong></p></td><td><p><strong>11,25</strong></p></td><td><p><strong>35,76</strong></p></td><td><p><strong>-131,34</strong></p></td></tr></table>
+| **Preço Médio CIF Internado e Subcotação - Itália**<br>*Em US$/t e R$ atualizados/t* |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | **P1** | **P2** | **P3** | **P4** | **P5** |
+| Preço FOB (US$/t) | 100,00 | 95,98 | 89,30 | 76,01 | 78,52 |
+| Frete e seguro internacionais | 100,00 | 120,44 | 108,93 | 85,69 | 78,35 |
+| Preço CIF (US$/t) | 100,00 | 97,22 | 90,29 | 76,50 | 78,52 |
+| Preço CIF (R$/t) | 100,00 | 104,24 | 103,39 | 104,74 | 128,71 |
+| Imposto de Importação | 100,00 | 104,24 | 103,39 | 104,74 | 128,71 |
+| AFRMM | 100,00 | 137,08 | 139,23 | 128,23 | 161,66 |
+| Despesas de internação | 100,00 | 104,24 | 103,39 | 104,74 | 128,71 |
+| CIF Internado (R$/t) [a] | 100,00 | 104,24 | 103,39 | 104,74 | 128,71 |
+| Preço da Indústria Doméstica [b] | 100,00 | 96,31 | 93,24 | 97,14 | 100,06 |
+| **Subcotação (R$/t) [b-a]** | **100,00** | **32,26** | **11,25** | **35,76** | **-131,34** |
 
 O preço CIF internado da Itália, em R$/t, apresentou aumentos de 22,9% de P4 para P5 e de 28,7% de P1 a P5, enquanto o da indústria doméstica registrou aumentos de 3% e de 0,1%, respectivamente aos mesmos períodos. Considerando a existência de subcotação de P1 a P4 nas importações da Itália e a quantidade em montantes significativos dessas importações (conforme exibido no tópico 6.1.1 deste documento), conclui-se que as importações da Itália podem ter contribuído para a deterioração dos dados econômico-financeiros da indústria doméstica ao longo do período analisado.
 
@@ -1115,6 +1533,18 @@ Consoante análise precedente, ficou demonstrado que a extinção dos direitos a
 
 Assim, nos termos do art. 106 do Regulamento Brasileiro, recomenda-se a prorrogação do direito antidumping em vigor aplicado às importações brasileiras de papel cuchê leve originárias desses países, por um período de até cinco anos, na forma de alíquota específica, sem alterações em relação ao direito aplicado por meio da Resolução CAMEX no 25, de 2012, conforme indicado a seguir.
 
-<table><tr><td><p><strong>Direito antidumping Definitivo</strong></p><p><em>Em US$/t</em></p></td></tr><tr><td><p><strong>País</strong></p></td><td><p><strong>Produtor/Exportador</strong></p></td><td><p><strong>Direito Antidumping Definitivo em (US$/t)</strong></p></td></tr><tr><td><p>Finlândia</p></td><td><p>UPM-Kymmene Corporation</p></td><td><p>133,74</p></td></tr><tr><td></td><td><p>Stora Enso Oyj</p></td><td><p>133,74</p></td></tr><tr><td></td><td><p>Sappi Finland I Oy.</p></td><td><p>133,74</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>595,29</p></td></tr><tr><td><p>Alemanha</p></td><td><p>Stora Enso Kabel GmbH</p></td><td><p>106,77</p></td></tr><tr><td></td><td><p>Norske Skog Walsum GmbH</p></td><td><p>45,94</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>106,77</p></td></tr><tr><td><p>Bélgica</p></td><td><p>Sappi Lanaken N.V.</p></td><td><p>96,96</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>96,96</p></td></tr><tr><td><p>Suécia</p></td><td><p>Todos</p></td><td><p>133,74</p></td></tr></table>
+| **Direito antidumping Definitivo**<br>*Em US$/t* |  |  |
+| --- | --- | --- |
+| **País** | **Produtor/Exportador** | **Direito Antidumping Definitivo em (US$/t)** |
+| Finlândia | UPM-Kymmene Corporation | 133,74 |
+|  | Stora Enso Oyj | 133,74 |
+|  | Sappi Finland I Oy. | 133,74 |
+|  | Demais | 595,29 |
+| Alemanha | Stora Enso Kabel GmbH | 106,77 |
+|  | Norske Skog Walsum GmbH | 45,94 |
+|  | Demais | 106,77 |
+| Bélgica | Sappi Lanaken N.V. | 96,96 |
+|  | Demais | 96,96 |
+| Suécia | Todos | 133,74 |
 
 Concluiu-se, ainda, que a extinção dos direitos antidumping aplicados às importações brasileiras de papel cuchê leve originárias do Canadá e dos EUA muito provavelmente não levaria à retomada do dano à indústria doméstica. Assim, não se recomenda a prorrogação dos direitos antidumping aplicados a tais países.

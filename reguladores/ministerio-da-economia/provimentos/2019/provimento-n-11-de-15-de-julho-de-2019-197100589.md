@@ -55,7 +55,14 @@ a) Emitir, mensalmente, Relatório de Produtividade pelo aplicativo FAPWEB, na f
 
 b) Ponderar (multiplicar) a quantidade de cada elemento analisado no mês pelo seu respectivo peso, conforme tabela a seguir:
 
-<table><tr></tr><tr><td><p>Fator Acidentário de Prevenção - FAP Elementos do Cálculo</p></td><td><p>PESO</p></td></tr><tr><td><p>I - Comunicações de Acidentes do Trabalho - CAT (Frequência - CATWEB/INSS)</p></td><td><p>4</p></td></tr><tr><td><p>II - Benefícios Acidentários (Frequência e Valor total pago - SUB/INSS) B91, B92, B93 e B94</p></td><td><p>5</p></td></tr><tr><td><p>III - Massa Salarial (GFIPWeb - Campo Remuneração)</p></td><td><p>2</p></td></tr><tr><td><p>IV - Número Médio de Vínculos (GFIPWeb - Campo EMPREGADOS E TRABALHADORES AVULSOS)</p></td><td><p>2</p></td></tr><tr><td><p>V - Taxa Média de Rotatividade - rescisões (campo "MOVIMENTAÇÕES"* - GFIP), admissões (campo "ADMISSÃO"** - GFIP) e de vínculos no início do ano (campo X GFIP competência) .</p></td><td><p>1</p></td></tr><tr><td><p>VI - Nexo Técnico Previdenciário Sem CAT</p></td><td><p>5</p></td></tr></table>
+| Fator Acidentário de Prevenção - FAP Elementos do Cálculo | PESO |
+| --- | --- |
+| I - Comunicações de Acidentes do Trabalho - CAT (Frequência - CATWEB/INSS) | 4 |
+| II - Benefícios Acidentários (Frequência e Valor total pago - SUB/INSS) B91, B92, B93 e B94 | 5 |
+| III - Massa Salarial (GFIPWeb - Campo Remuneração) | 2 |
+| IV - Número Médio de Vínculos (GFIPWeb - Campo EMPREGADOS E TRABALHADORES AVULSOS) | 2 |
+| V - Taxa Média de Rotatividade - rescisões (campo "MOVIMENTAÇÕES"\* - GFIP), admissões (campo "ADMISSÃO"\*\* - GFIP) e de vínculos no início do ano (campo X GFIP competência) . | 1 |
+| VI - Nexo Técnico Previdenciário Sem CAT | 5 |
 
 a) Totalizar a pontuação mensal, utilizando Relatórios de Produtividade específicos, para Trabalho Presencial e Remoto.
 

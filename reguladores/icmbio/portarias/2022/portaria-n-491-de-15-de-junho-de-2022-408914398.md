@@ -49,4 +49,95 @@ MARCOS DE CASTRO SIMANOVIC
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>GERÊNCIA REGIONAL</p><p></p></td>      <td rowspan="1" colspan="1"><p>UNIDADE ORGANIZACIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Reserva Biológica do Lago Piratuba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Estação Ecológica do Jari</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Estação Ecológica Rio Acre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Boca do Acre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Bragança</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Breves</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Carajás</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Cautário-Guaporé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Cruzeiro do Sul</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Guajará-Mirim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Sena Madureira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Tefé</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Terra do Meio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Trombetas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - ICMBio Itatupã-Cajari</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Chico Mendes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional de Pacaás Novos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional do Cabo Orange</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional do Pico da Neblina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Reserva Biológica do Abufari</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Reserva Biológica do Gurupi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Reserva Biológica do Jaru</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Reserva Extrativista do Médio Juruá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Reserva Extrativista do Médio Purus</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Reserva Extrativista Gurupá-Melgaço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Reserva Extrativista Ipaú-Anilzinho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Reserva Extrativista Ituxi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Reserva Extrativista Lago do Capanã Grande</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Reserva Extrativista Marinha de Soure</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Reserva Extrativista Verde Para Sempre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 1</p></td>      <td rowspan="1" colspan="1"><p>Unidade Especial Avançada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Área de Proteção Ambiental Delta do Parnaíba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Estação Ecológica de Murici</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Estação Ecológica de Uruçui-Una</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Estação Ecológica do Seridó</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Floresta Nacional de Palmares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada - ICMBio São Pedro e São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada - ICMBio Trindade e Martim Vaz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada - ICMBio Araripe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada - ICMBio Batoque-Prainha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada - ICMBio Cabedelo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada - ICMBio Juazeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada - ICMBio Mossoró</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada - ICMBio Noronha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada - ICMBio Paulo Afonso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada - ICMBio Sudoeste Baiano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada - Imperatriz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional da Chapada das Mesas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional da Chapada Diamantina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional da Serra da Capivara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional da Serra das Confusões</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional das Nascentes do Rio Parnaíba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional de Jericoacoara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional de Sete Cidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional do Alto Cariri</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional do Catimbau</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional dos Lençóis Maranhenses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Reserva Biológica de Pedra Talhada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Reserva Biológica de Serra Negra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Reserva Biológica do Atol das Rocas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Reserva Extrativista Marinha da Baia de Iguape</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Reserva Extrativista Marinha da Lagoa do Jequiá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 2</p></td>      <td rowspan="1" colspan="1"><p>Reserva Extrativista Marinha do Delta do Parnaíba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 3</p></td>      <td rowspan="1" colspan="1"><p>Estação Ecológica de Taiamã</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 3</p></td>      <td rowspan="1" colspan="1"><p>Estação Ecológica Serra Geral do Tocantins</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 3</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Mambaí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 3</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional Araguaia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 3</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional das Emas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 3</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional do Juruena</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 3</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional do Pantanal Matogrossense</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 3</p></td>      <td rowspan="1" colspan="1"><p>Reserva Extrativista Recanto das Araras de Terra Ronca</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 4</p></td>      <td rowspan="1" colspan="1"><p>Floresta Nacional Mário Xavier</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 4</p></td>      <td rowspan="1" colspan="1"><p>Estação Ecológica Mico-Leão-Preto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 4</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada - ICMBio Iguape</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 4</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada - ICMBio Peruaçu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 4</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada - ICMBio - Alcatrazes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 4</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional Grande Sertão Veredas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 4</p></td>      <td rowspan="1" colspan="1"><p>Reserva Biológica Augusto Ruchi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 4</p></td>      <td rowspan="1" colspan="1"><p>Reserva Biológica da Mata Escura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 4</p></td>      <td rowspan="1" colspan="1"><p>Reserva Biológica Sooretama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 4</p></td>      <td rowspan="1" colspan="1"><p>Reserva de Desenvolvimento Sustentável Nascentes Geraizeiras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 5</p></td>      <td rowspan="1" colspan="1"><p>Área de Proteção Ambiental de Ibirapuitã</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 5</p></td>      <td rowspan="1" colspan="1"><p>Estação Ecológica de Aracuri-Esmeralda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 5</p></td>      <td rowspan="1" colspan="1"><p>Estação Ecológica do Taim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 5</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Antonina-Guaraqueçaba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 5</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Aparados da Serra</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 5</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Palmas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 5</p></td>      <td rowspan="1" colspan="1"><p>Núcleo de Gestão Integrada ICMBio - Rio Paraná</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 5</p></td>      <td rowspan="1" colspan="1"><p>Parque Nacional da Lagoa do Peixe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GR 5</p></td>      <td rowspan="1" colspan="1"><p>Reserva Biológica das Perobas</p></td>     </tr>    </tbody>   </table>
+| GERÊNCIA REGIONAL | UNIDADE ORGANIZACIONAL |
+| --- | --- |
+| GR 1 | Reserva Biológica do Lago Piratuba |
+| GR 1 | Estação Ecológica do Jari |
+| GR 1 | Estação Ecológica Rio Acre |
+| GR 1 | Núcleo de Gestão Integrada ICMBio - Boca do Acre |
+| GR 1 | Núcleo de Gestão Integrada ICMBio - Bragança |
+| GR 1 | Núcleo de Gestão Integrada ICMBio - Breves |
+| GR 1 | Núcleo de Gestão Integrada ICMBio - Carajás |
+| GR 1 | Núcleo de Gestão Integrada ICMBio - Cautário-Guaporé |
+| GR 1 | Núcleo de Gestão Integrada ICMBio - Cruzeiro do Sul |
+| GR 1 | Núcleo de Gestão Integrada ICMBio - Guajará-Mirim |
+| GR 1 | Núcleo de Gestão Integrada ICMBio - Sena Madureira |
+| GR 1 | Núcleo de Gestão Integrada ICMBio - Tefé |
+| GR 1 | Núcleo de Gestão Integrada ICMBio - Terra do Meio |
+| GR 1 | Núcleo de Gestão Integrada ICMBio - Trombetas |
+| GR 1 | Núcleo de Gestão Integrada ICMBio - ICMBio Itatupã-Cajari |
+| GR 1 | Núcleo de Gestão Integrada ICMBio - Chico Mendes |
+| GR 1 | Parque Nacional de Pacaás Novos |
+| GR 1 | Parque Nacional do Cabo Orange |
+| GR 1 | Parque Nacional do Pico da Neblina |
+| GR 1 | Reserva Biológica do Abufari |
+| GR 1 | Reserva Biológica do Gurupi |
+| GR 1 | Reserva Biológica do Jaru |
+| GR 1 | Reserva Extrativista do Médio Juruá |
+| GR 1 | Reserva Extrativista do Médio Purus |
+| GR 1 | Reserva Extrativista Gurupá-Melgaço |
+| GR 1 | Reserva Extrativista Ipaú-Anilzinho |
+| GR 1 | Reserva Extrativista Ituxi |
+| GR 1 | Reserva Extrativista Lago do Capanã Grande |
+| GR 1 | Reserva Extrativista Marinha de Soure |
+| GR 1 | Reserva Extrativista Verde Para Sempre |
+| GR 1 | Unidade Especial Avançada |
+| GR 2 | Área de Proteção Ambiental Delta do Parnaíba |
+| GR 2 | Estação Ecológica de Murici |
+| GR 2 | Estação Ecológica de Uruçui-Una |
+| GR 2 | Estação Ecológica do Seridó |
+| GR 2 | Floresta Nacional de Palmares |
+| GR 2 | Núcleo de Gestão Integrada - ICMBio São Pedro e São Paulo |
+| GR 2 | Núcleo de Gestão Integrada - ICMBio Trindade e Martim Vaz |
+| GR 2 | Núcleo de Gestão Integrada - ICMBio Araripe |
+| GR 2 | Núcleo de Gestão Integrada - ICMBio Batoque-Prainha |
+| GR 2 | Núcleo de Gestão Integrada - ICMBio Cabedelo |
+| GR 2 | Núcleo de Gestão Integrada - ICMBio Juazeiro |
+| GR 2 | Núcleo de Gestão Integrada - ICMBio Mossoró |
+| GR 2 | Núcleo de Gestão Integrada - ICMBio Noronha |
+| GR 2 | Núcleo de Gestão Integrada - ICMBio Paulo Afonso |
+| GR 2 | Núcleo de Gestão Integrada - ICMBio Sudoeste Baiano |
+| GR 2 | Núcleo de Gestão Integrada - Imperatriz |
+| GR 2 | Parque Nacional da Chapada das Mesas |
+| GR 2 | Parque Nacional da Chapada Diamantina |
+| GR 2 | Parque Nacional da Serra da Capivara |
+| GR 2 | Parque Nacional da Serra das Confusões |
+| GR 2 | Parque Nacional das Nascentes do Rio Parnaíba |
+| GR 2 | Parque Nacional de Jericoacoara |
+| GR 2 | Parque Nacional de Sete Cidades |
+| GR 2 | Parque Nacional do Alto Cariri |
+| GR 2 | Parque Nacional do Catimbau |
+| GR 2 | Parque Nacional dos Lençóis Maranhenses |
+| GR 2 | Reserva Biológica de Pedra Talhada |
+| GR 2 | Reserva Biológica de Serra Negra |
+| GR 2 | Reserva Biológica do Atol das Rocas |
+| GR 2 | Reserva Extrativista Marinha da Baia de Iguape |
+| GR 2 | Reserva Extrativista Marinha da Lagoa do Jequiá |
+| GR 2 | Reserva Extrativista Marinha do Delta do Parnaíba |
+| GR 3 | Estação Ecológica de Taiamã |
+| GR 3 | Estação Ecológica Serra Geral do Tocantins |
+| GR 3 | Núcleo de Gestão Integrada ICMBio - Mambaí |
+| GR 3 | Parque Nacional Araguaia |
+| GR 3 | Parque Nacional das Emas |
+| GR 3 | Parque Nacional do Juruena |
+| GR 3 | Parque Nacional do Pantanal Matogrossense |
+| GR 3 | Reserva Extrativista Recanto das Araras de Terra Ronca |
+| GR 4 | Floresta Nacional Mário Xavier |
+| GR 4 | Estação Ecológica Mico-Leão-Preto |
+| GR 4 | Núcleo de Gestão Integrada - ICMBio Iguape |
+| GR 4 | Núcleo de Gestão Integrada - ICMBio Peruaçu |
+| GR 4 | Núcleo de Gestão Integrada - ICMBio - Alcatrazes |
+| GR 4 | Parque Nacional Grande Sertão Veredas |
+| GR 4 | Reserva Biológica Augusto Ruchi |
+| GR 4 | Reserva Biológica da Mata Escura |
+| GR 4 | Reserva Biológica Sooretama |
+| GR 4 | Reserva de Desenvolvimento Sustentável Nascentes Geraizeiras |
+| GR 5 | Área de Proteção Ambiental de Ibirapuitã |
+| GR 5 | Estação Ecológica de Aracuri-Esmeralda |
+| GR 5 | Estação Ecológica do Taim |
+| GR 5 | Núcleo de Gestão Integrada ICMBio - Antonina-Guaraqueçaba |
+| GR 5 | Núcleo de Gestão Integrada ICMBio - Aparados da Serra |
+| GR 5 | Núcleo de Gestão Integrada ICMBio - Palmas |
+| GR 5 | Núcleo de Gestão Integrada ICMBio - Rio Paraná |
+| GR 5 | Parque Nacional da Lagoa do Peixe |
+| GR 5 | Reserva Biológica das Perobas |

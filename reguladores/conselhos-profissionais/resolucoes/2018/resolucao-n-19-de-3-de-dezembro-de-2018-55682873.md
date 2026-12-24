@@ -83,7 +83,16 @@ ANEXO I - QUADRO DE VALORES
 
 AUXÍLIO DESLOCAMENTO
 
-<table><tr></tr><tr><td><p>CARGO</p></td><td><p>QUANTIDADE POR MÊS</p></td><td><p>VALOR UNITÁRIO</p></td></tr><tr><td><p>Presidente</p></td><td><p>15 (quinze)</p></td><td><p>R$112,81(cento e doze reais e oitenta e um reais),</p></td></tr><tr><td><p>Tesoureiro</p></td><td><p>12 (doze)</p></td><td><p>R$112,81(cento e doze reais e oitenta e um reais),</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Diretores/ Conselheiros</p></td><td><p>08 (oito)</p></td><td><p>R$112,81(cento e doze reais e oitenta e um reais),</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Membros de Comissão</p></td><td><p>02 (duas)</p></td><td><p>R$112,81(cento e doze reais e oitenta e um reais),</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Membros da Comissão de Ética Profissional</p></td><td><p>04 (quatro)</p></td><td><p>R$112,81(cento e doze reais e oitenta e um reais),</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Membros da Comissão de Orientação e Fiscalização</p></td><td><p>04 (quatro)</p></td><td><p>R$112,81(cento e doze reais e oitenta e um reais),</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td><p>06 (seis) *</p></td><td><p>R R$112,81(cento e doze reais e oitenta e um reais),</p></td></tr><tr><td><p>Assessores Regionais</p></td><td></td><td></td></tr><tr><td><p></p></td><td></td><td></td></tr></table>
+| CARGO | QUANTIDADE POR MÊS | VALOR UNITÁRIO |
+| --- | --- | --- |
+| Presidente | 15 (quinze) | R$112,81(cento e doze reais e oitenta e um reais), |
+| Tesoureiro | 12 (doze) | R$112,81(cento e doze reais e oitenta e um reais), |
+| Diretores/ Conselheiros | 08 (oito) | R$112,81(cento e doze reais e oitenta e um reais), |
+| Membros de Comissão | 02 (duas) | R$112,81(cento e doze reais e oitenta e um reais), |
+| Membros da Comissão de Ética Profissional | 04 (quatro) | R$112,81(cento e doze reais e oitenta e um reais), |
+| Membros da Comissão de Orientação e Fiscalização | 04 (quatro) | R$112,81(cento e doze reais e oitenta e um reais), |
+|  | 06 (seis) \* | R R$112,81(cento e doze reais e oitenta e um reais), |
+| Assessores Regionais |  |  |
 
 \* Mediante Convocação.
 
@@ -91,4 +100,8 @@ ANEXO II - QUADRO DE VALORES
 
 AUXÍLIO REPRESENTAÇÃO
 
-<table><tr></tr><tr><td><p>CARGO</p></td><td><p>QUANTIDADE POR MÊS</p></td><td><p>VALOR UNITÁRIO</p></td></tr><tr><td><p>Presidente</p></td><td><p>10 (dez)</p></td><td><p>R$ 201,82(duzentos e um reais e oitenta e dois centavos)</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Diretores /Conselheiros</p></td><td><p>05 (cinco)</p></td><td><p>R$ 181,12(cento e oitenta e um reais e doze centavos)</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Conselheiros Regionais / Demais Representantes Convocados</p></td><td><p>05 (cinco)</p></td><td><p>R$ 160,42 (cento e sessenta reais e quarenta e dois centavos)</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table>
+| CARGO | QUANTIDADE POR MÊS | VALOR UNITÁRIO |
+| --- | --- | --- |
+| Presidente | 10 (dez) | R$ 201,82(duzentos e um reais e oitenta e dois centavos) |
+| Diretores /Conselheiros | 05 (cinco) | R$ 181,12(cento e oitenta e um reais e doze centavos) |
+| Conselheiros Regionais / Demais Representantes Convocados | 05 (cinco) | R$ 160,42 (cento e sessenta reais e quarenta e dois centavos) |

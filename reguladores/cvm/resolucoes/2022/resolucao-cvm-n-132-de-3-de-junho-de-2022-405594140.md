@@ -37,7 +37,62 @@ ORIENTAÇÃO OCPC 05
 
 CONTRATOS DE CONCESSÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO E ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>1 - 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASPECTOS GERAIS APLICÁVEIS À TODAS AS CONCESSÕES</p></td>      <td rowspan="1" colspan="1"><p>7 - 51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direito de outorga ou direito da concessão (concessão onerosa)</p></td>      <td rowspan="1" colspan="1"><p>10 - 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo de ativo intangível e de ativo financeiro (bifurcado)</p></td>      <td rowspan="1" colspan="1"><p>16 - 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ajuste a valor presente do ativo financeiro</p></td>      <td rowspan="1" colspan="1"><p>21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação do ativo financeiro no balanço patrimonial</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação da remuneração do ativo finaceiro na demonstração do resultado</p></td>      <td rowspan="1" colspan="1"><p>23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Infraestrutura na fase de construção - classificação no modelo bifurcado</p></td>      <td rowspan="1" colspan="1"><p>24 - 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensuração do ativo intangível direito de outoga - contrapartida em dinheiro</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mensuração do ativo intangível direito de outorga - contrapartida em serviços de construção/melhorias</p></td>      <td rowspan="1" colspan="1"><p>29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços de construção que representam potencial de geração de receita adicional</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços de construção que não representam potencial de geração de receita adicional</p></td>      <td rowspan="1" colspan="1"><p>31 - 33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos de empréstimos</p></td>      <td rowspan="1" colspan="1"><p>34 - 35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens móveis recebidos do poder concedente</p></td>      <td rowspan="1" colspan="1"><p>36 - 37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens vinculados à concessão</p></td>      <td rowspan="1" colspan="1"><p>38 - 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adições subsequentes ao ativo intangível</p></td>      <td rowspan="1" colspan="1"><p>41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amortização do ativo intangível</p></td>      <td rowspan="1" colspan="1"><p>42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecimento da receita de construção</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Provisão para gastos correntes com manutenção e operação</p></td>      <td rowspan="1" colspan="1"><p>44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Provisão para manutenção, reparos e substituições</p></td>      <td rowspan="1" colspan="1"><p>45 - 46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aplicação retroativa da ICPC 01, na data de transição</p></td>      <td rowspan="1" colspan="1"><p>47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aplicação da ICPC 01, na data de transição, quando impraticável a aplicação retroativa</p></td>      <td rowspan="1" colspan="1"><p>48 - 50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação</p></td>      <td rowspan="1" colspan="1"><p>51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONCESSÃO DE RODOVIAS</p></td>      <td rowspan="1" colspan="1"><p>52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aplicação da ICPC 01</p></td>      <td rowspan="1" colspan="1"><p>52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONCESSÃO DE FERROVIAS</p></td>      <td rowspan="1" colspan="1"><p>53 - 62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Características dos contratos e aplicação da ICPC 01</p></td>      <td rowspan="1" colspan="1"><p>53 - 61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tratmento da infraestrutura fora do alcance da ICPC 01</p></td>      <td rowspan="1" colspan="1"><p>62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INDÚSTRIA DE ENERGIA</p></td>      <td rowspan="1" colspan="1"><p>63 - 130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade de distribuição</p></td>      <td rowspan="1" colspan="1"><p>64 - 83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Características dos contratos e aplicação da ICPC 01</p></td>      <td rowspan="1" colspan="1"><p>64 - 65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo a ser utilizado</p></td>      <td rowspan="1" colspan="1"><p>66 - 69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Método de amortização do ativo intangível com vida útil definida</p><p>(CPC 04, itens 97 a 99)</p></td>      <td rowspan="1" colspan="1"><p>70 - 73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecimento da margem da receita da construção da infraestrutura, da operação e da manutenção</p></td>      <td rowspan="1" colspan="1"><p>74 - 78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obrigações especiais</p></td>      <td rowspan="1" colspan="1"><p>79 - 83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade de transmissão</p></td>      <td rowspan="1" colspan="1"><p>84 - 96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Características dos contratos e aplicação da ICPC 01</p></td>      <td rowspan="1" colspan="1"><p>84 - 91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo a ser utilizado</p></td>      <td rowspan="1" colspan="1"><p>92 - 93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Considerações do modelo ativo financeiro</p></td>      <td rowspan="1" colspan="1"><p>94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tratamento das adições por expansão e reforço</p></td>      <td rowspan="1" colspan="1"><p>95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tratamento das adições e baixas por substituição</p></td>      <td rowspan="1" colspan="1"><p>96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade de geração</p></td>      <td rowspan="1" colspan="1"><p>97 - 130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Características dos contratos e aplicação da ICPC 01</p></td>      <td rowspan="1" colspan="1"><p>97 - 103</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modelo a ser utilizado no caso de se aplicar a ICPC 01</p></td>      <td rowspan="1" colspan="1"><p>104 - 106</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contratos de concessão de geração fora do alcance da ICPC 01</p></td>      <td rowspan="1" colspan="1"><p>107 - 108</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adoção inicial do CPC 27</p></td>      <td rowspan="1" colspan="1"><p>109 - 115</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amortização dos bens integrantes da infraestrutura de geração</p></td>      <td rowspan="1" colspan="1"><p>116 - 117</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecimento da receita dos contratos de venda de energia (PPA) pelas geradoras</p></td>      <td rowspan="1" colspan="1"><p>118</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro dos custos socioambientais relacionados à construção dos empreendimentos de energia</p></td>      <td rowspan="1" colspan="1"><p>119 - 120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro dos custos de renovação das licenças ambientais após a entrada em operação comercial do empreendimento</p></td>      <td rowspan="1" colspan="1"><p>121</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro de custos retardatários</p></td>      <td rowspan="1" colspan="1"><p>122 - 123</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesas de manutenção</p></td>      <td rowspan="1" colspan="1"><p>124</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Concessão onerosa</p></td>      <td rowspan="1" colspan="1"><p>125 - 127</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prorrogação e renovação do prazo da concessão das geradoras, transmissoras e distribuidoras</p></td>      <td rowspan="1" colspan="1"><p>128 - 130</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO E ALCANCE | 1 - 6 |
+| ASPECTOS GERAIS APLICÁVEIS À TODAS AS CONCESSÕES | 7 - 51 |
+| Direito de outorga ou direito da concessão (concessão onerosa) | 10 - 15 |
+| Modelo de ativo intangível e de ativo financeiro (bifurcado) | 16 - 20 |
+| Ajuste a valor presente do ativo financeiro | 21 |
+| Classificação do ativo financeiro no balanço patrimonial | 22 |
+| Classificação da remuneração do ativo finaceiro na demonstração do resultado | 23 |
+| Infraestrutura na fase de construção - classificação no modelo bifurcado | 24 - 27 |
+| Mensuração do ativo intangível direito de outoga - contrapartida em dinheiro | 28 |
+| Mensuração do ativo intangível direito de outorga - contrapartida em serviços de construção/melhorias | 29 |
+| Serviços de construção que representam potencial de geração de receita adicional | 30 |
+| Serviços de construção que não representam potencial de geração de receita adicional | 31 - 33 |
+| Custos de empréstimos | 34 - 35 |
+| Bens móveis recebidos do poder concedente | 36 - 37 |
+| Bens vinculados à concessão | 38 - 40 |
+| Adições subsequentes ao ativo intangível | 41 |
+| Amortização do ativo intangível | 42 |
+| Reconhecimento da receita de construção | 43 |
+| Provisão para gastos correntes com manutenção e operação | 44 |
+| Provisão para manutenção, reparos e substituições | 45 - 46 |
+| Aplicação retroativa da ICPC 01, na data de transição | 47 |
+| Aplicação da ICPC 01, na data de transição, quando impraticável a aplicação retroativa | 48 - 50 |
+| Divulgação | 51 |
+| CONCESSÃO DE RODOVIAS | 52 |
+| Aplicação da ICPC 01 | 52 |
+| CONCESSÃO DE FERROVIAS | 53 - 62 |
+| Características dos contratos e aplicação da ICPC 01 | 53 - 61 |
+| Tratmento da infraestrutura fora do alcance da ICPC 01 | 62 |
+| INDÚSTRIA DE ENERGIA | 63 - 130 |
+| Atividade de distribuição | 64 - 83 |
+| Características dos contratos e aplicação da ICPC 01 | 64 - 65 |
+| Modelo a ser utilizado | 66 - 69 |
+| Método de amortização do ativo intangível com vida útil definida<br>(CPC 04, itens 97 a 99) | 70 - 73 |
+| Reconhecimento da margem da receita da construção da infraestrutura, da operação e da manutenção | 74 - 78 |
+| Obrigações especiais | 79 - 83 |
+| Atividade de transmissão | 84 - 96 |
+| Características dos contratos e aplicação da ICPC 01 | 84 - 91 |
+| Modelo a ser utilizado | 92 - 93 |
+| Considerações do modelo ativo financeiro | 94 |
+| Tratamento das adições por expansão e reforço | 95 |
+| Tratamento das adições e baixas por substituição | 96 |
+| Atividade de geração | 97 - 130 |
+| Características dos contratos e aplicação da ICPC 01 | 97 - 103 |
+| Modelo a ser utilizado no caso de se aplicar a ICPC 01 | 104 - 106 |
+| Contratos de concessão de geração fora do alcance da ICPC 01 | 107 - 108 |
+| Adoção inicial do CPC 27 | 109 - 115 |
+| Amortização dos bens integrantes da infraestrutura de geração | 116 - 117 |
+| Reconhecimento da receita dos contratos de venda de energia (PPA) pelas geradoras | 118 |
+| Registro dos custos socioambientais relacionados à construção dos empreendimentos de energia | 119 - 120 |
+| Registro dos custos de renovação das licenças ambientais após a entrada em operação comercial do empreendimento | 121 |
+| Registro de custos retardatários | 122 - 123 |
+| Despesas de manutenção | 124 |
+| Concessão onerosa | 125 - 127 |
+| Prorrogação e renovação do prazo da concessão das geradoras, transmissoras e distribuidoras | 128 - 130 |
 
 Objetivo e alcance
 

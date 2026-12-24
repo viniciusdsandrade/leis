@@ -43,4 +43,18 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td></tr><tr><td></td><td></td><td></td><td><p>Cred_ESB_I</p></td><td><p>Desc_ESB1</p></td><td><p>ESB1_CRED_Final</p></td><td><p>Cred_ESB_II</p></td><td><p>Desc_ESB2</p></td><td><p>ESB2_CRED_Final</p></td></tr><tr><td><p>BA</p></td><td><p>290550</p></td><td><p>Caldeirão Grande</p></td><td><p>4</p></td><td><p>1</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>292140</p></td><td><p>Mirangaba</p></td><td><p>7</p></td><td><p>2</p></td><td><p>5</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>293350</p></td><td><p>Wenceslau Guimarães</p></td><td><p>9</p></td><td><p>2</p></td><td><p>7</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>GO</p></td><td><p>520460</p></td><td><p>Campestre de Goiás</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>GO</p></td><td><p>520860</p></td><td><p>Goianésia</p></td><td><p>22</p></td><td><p>10</p></td><td><p>12</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>GO</p></td><td><p>521300</p></td><td><p>Maurilândia</p></td><td><p>5</p></td><td><p>3</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>GO</p></td><td><p>521486</p></td><td><p>Nova Glória</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>SC</p></td><td><p>420120</p></td><td><p>Antônio Carlos</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>354480</p></td><td><p>Sales</p></td><td><p>3</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>355300</p></td><td><p>Taguaí</p></td><td><p>3</p></td><td><p>2</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>TO</p></td><td><p>170220</p></td><td><p>Araguatins</p></td><td><p>9</p></td><td><p>3</p></td><td><p>6</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL</p></td><td><p>68</p></td><td><p>29</p></td><td><p>39</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | ESB1 | ESB2 |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | Cred\_ESB\_I | Desc\_ESB1 | ESB1\_CRED\_Final | Cred\_ESB\_II | Desc\_ESB2 | ESB2\_CRED\_Final |
+| BA | 290550 | Caldeirão Grande | 4 | 1 | 3 | 0 | 0 | 0 |
+| BA | 292140 | Mirangaba | 7 | 2 | 5 | 0 | 0 | 0 |
+| BA | 293350 | Wenceslau Guimarães | 9 | 2 | 7 | 0 | 0 | 0 |
+| GO | 520460 | Campestre de Goiás | 2 | 1 | 1 | 0 | 0 | 0 |
+| GO | 520860 | Goianésia | 22 | 10 | 12 | 0 | 0 | 0 |
+| GO | 521300 | Maurilândia | 5 | 3 | 2 | 0 | 0 | 0 |
+| GO | 521486 | Nova Glória | 2 | 1 | 1 | 2 | 1 | 1 |
+| SC | 420120 | Antônio Carlos | 2 | 1 | 1 | 0 | 0 | 0 |
+| SP | 354480 | Sales | 3 | 3 | 0 | 0 | 0 | 0 |
+| SP | 355300 | Taguaí | 3 | 2 | 1 | 0 | 0 | 0 |
+| TO | 170220 | Araguatins | 9 | 3 | 6 | 0 | 0 | 0 |
+| TOTAL | 68 | 29 | 39 | 2 | 1 | 1 |  |  |

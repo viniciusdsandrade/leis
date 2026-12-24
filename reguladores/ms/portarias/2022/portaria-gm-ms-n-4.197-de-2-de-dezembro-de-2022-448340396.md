@@ -37,4 +37,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE INVESTIMENTO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>NUP-SEI</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DO RECURSO DE INVESTIMENTO A SER DEVOLVIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>JI-PARANÁ</p></td>      <td rowspan="1" colspan="1"><p>110012</p></td>      <td rowspan="1" colspan="1"><p>Nº 420/GM/MS, DE 23 DE FEVEREIRO DE 2018</p></td>      <td rowspan="1" colspan="1"><p>CENTRAL DE REGULAÇÃO DAS URGÊNCIAS (CRU)</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>25000.484419/2017-90</p></td>      <td rowspan="1" colspan="1"><p>474.765,21</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | PORTARIA DE INVESTIMENTO | DESCRIÇÃO | GESTÃO | NUP-SEI | VALOR TOTAL DO RECURSO DE INVESTIMENTO A SER DEVOLVIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RO | JI-PARANÁ | 110012 | Nº 420/GM/MS, DE 23 DE FEVEREIRO DE 2018 | CENTRAL DE REGULAÇÃO DAS URGÊNCIAS (CRU) | MUNICIPAL | 25000.484419/2017-90 | 474.765,21 |

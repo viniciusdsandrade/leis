@@ -35,14 +35,29 @@ RAFAEL INÁCIO MARQUES VELOSO LEMES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Tocantins</p><p>Processo nº 50000.032821/2023-88</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Tocantins
+
+Processo nº 50000.032821/2023-88
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
 Relação do Empreendimento
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Programa de Terraplanagem e pavimentação asfáltica</p></td>      <td rowspan="1" colspan="1"><p>6.882.830,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Programa de Conservação e recuperação de rodovias pavimentadas e não pavimentadas</p></td>      <td rowspan="1" colspan="1"><p>8.888.157,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total do Programa Proposto</p></td>      <td rowspan="1" colspan="1"><p>15.770.987,87</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Programa</td><td>Descrição</td><td>Valor R$</td></tr>
+<tr><td>1</td><td>Programa de Terraplanagem e pavimentação asfáltica</td><td>6.882.830,02</td></tr>
+<tr><td>2</td><td>Programa de Conservação e recuperação de rodovias pavimentadas e não pavimentadas</td><td>8.888.157,85</td></tr>
+<tr><td colspan="2">Total do Programa Proposto</td><td>15.770.987,87</td></tr>
+</table>
 
 Cronograma Físico-Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>6.882.830,02</p></td>      <td rowspan="1" colspan="1"><p>6.882.830,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>8.888.157,85</p></td>      <td rowspan="1" colspan="1"><p>8.888.157,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>15.770.987,87</p></td>      <td rowspan="1" colspan="1"><p>15.770.987,87</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Programa</td><td colspan="4">Trimestre</td><td>Total</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>1</td><td>0,00</td><td>0,00</td><td>0,00</td><td>6.882.830,02</td><td>6.882.830,02</td></tr>
+<tr><td>2</td><td>0,00</td><td>0,00</td><td>0,00</td><td>8.888.157,85</td><td>8.888.157,85</td></tr>
+<tr><td>Total Geral</td><td>0,00</td><td>0,00</td><td>0,00</td><td>15.770.987,87</td><td>15.770.987,87</td></tr>
+</table>

@@ -33,4 +33,14 @@ JUSCELINO FILHO
 
 ## ANEXO I — Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º LUGAR</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO MIRANTE LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO NAGIB HAICKEL</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º LUGAR</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO SOUSÂNDRADE DE APOIO AO DESENVOLVIMENTO DA UNIVERSIDADE FEDERAL DO MARANHÃO</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CIDADE SÃO LUIS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>SAMCLER COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO E TV DIFUSORA DO MARANHÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º LUGAR</p></td>      <td rowspan="1" colspan="1"><p>SISTEMA ALELUIA DE COMUNICAÇÃO LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>AURORA FM LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º LUGAR (EMPATE)</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO CURIMÃ LTDA.</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1º LUGAR | RÁDIO MIRANTE LTDA. | HABILITADA |
+| 2º LUGAR | FUNDAÇÃO NAGIB HAICKEL | HABILITADA |
+| 3º LUGAR | FUNDAÇÃO SOUSÂNDRADE DE APOIO AO DESENVOLVIMENTO DA UNIVERSIDADE FEDERAL DO MARANHÃO | HABILITADA |
+| 4º LUGAR (EMPATE) | RÁDIO CIDADE SÃO LUIS LTDA. | HABILITADA |
+| 4º LUGAR (EMPATE) | SAMCLER COMUNICAÇÃO LTDA. | HABILITADA |
+| 4º LUGAR (EMPATE) | RÁDIO E TV DIFUSORA DO MARANHÃO LTDA. | HABILITADA |
+| 7º LUGAR | SISTEMA ALELUIA DE COMUNICAÇÃO LTDA. | HABILITADA |
+| 8º LUGAR (EMPATE) | AURORA FM LTDA. | HABILITADA |
+| 8º LUGAR (EMPATE) | RÁDIO CURIMÃ LTDA. | HABILITADA |

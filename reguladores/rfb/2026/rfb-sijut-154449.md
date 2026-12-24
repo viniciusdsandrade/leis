@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154449
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154449/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154449"
-sha256_texto: "89df5aa79a6015290a6b800abe34d7260256b0ce5bcb0aa8b8d1d7669dbb173c"
+sha256_texto: "b69265c3da4f63c0249d9f0b2ba960101bf56e047ccf2c5971940c2b84b236ed"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo SRRF07 nº 17, de 28 de outubro de 2026
@@ -29,13 +29,17 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 7ª REGIÃO FISCAL, no uso da 
 
 Art. 2º
 
-<table>   <tr>    <td>    <p>Descrição    do Produto</p>    </td>    <td>    <p>Código    TIPI</p>    </td>    <td>    <p>Alíquota</p>    </td>   </tr>   <tr>    <td>    <p>Resina    Pet PCR - Viscosidade 78 ml/g ou mais Resina Pet PCR - Outras</p>    </td>    <td>    <p>3907.61.00</p>    <p>3907.69.00</p>    </td>    <td>    <p>3,25%</p>    <p>3,25%</p>    </td>   </tr>  </table>
+| Descrição do Produto | Código TIPI | Alíquota |
+| --- | --- | --- |
+| Resina Pet PCR - Viscosidade 78 ml/g ou mais Resina Pet PCR - Outras | 3907.61.00<br>3907.69.00 | 3,25%<br>3,25% |
 
 **Art. 3º** Os produtos constantes do art. 2º serão recebidos pelo contribuinte SUBSTITUTO com suspensão de IPI e utilizados para industrialização ou revenda, no caso de substituto equiparado a industrial, do produto a seguir relacionado:
 
 Art. 3º
 
-<table>   <tr>    <td>    <p>Descrição    do Produto</p>    </td>    <td>    <p>Finalidade</p>    </td>    <td>    <p>Código    TIPI</p>    </td>    <td>    <p>Alíquota</p>    </td>   </tr>   <tr>    <td>    <p>Pré-forma    com Rosca</p>    </td>    <td>    <p>Industrialização</p>    </td>    <td>    <p>3923.30.90    EX01</p>    </td>    <td>    <p>0,00%</p>    </td>   </tr>  </table>
+| Descrição do Produto | Finalidade | Código TIPI | Alíquota |
+| --- | --- | --- | --- |
+| Pré-forma com Rosca | Industrialização | 3923.30.90 EX01 | 0,00% |
 
 **§1º** Este Regime Especial será exercido sob os termos e condições estabelecidos no Parecer nº 17-2026 SRRF07/Difis, de 23 de outubro de 2026, a seguir explicitados:
 

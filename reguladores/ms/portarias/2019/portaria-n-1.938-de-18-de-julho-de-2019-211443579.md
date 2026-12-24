@@ -47,4 +47,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>330390</p></td><td><p>RJ</p></td><td><p>PETRÓPOLIS</p></td><td><p>HOSPITAL ALCIDES CARNEIRO</p></td><td><p>2275562</p></td><td><p>MUNICIPAL</p></td><td><p>0801 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE CARDIOVASCULAR</p></td><td><p>1.048.179,04</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>0805 - CIRURGIA VASCULAR</p></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>0806 - CIRURGIA VASCULAR E PROCEDIMENTOS ENDOVASCULARES EXTRACARDÍACOS</p></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 330390 | RJ | PETRÓPOLIS | HOSPITAL ALCIDES CARNEIRO | 2275562 | MUNICIPAL | 0801 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE CARDIOVASCULAR | 1.048.179,04 |
+|  |  |  |  |  |  | 0805 - CIRURGIA VASCULAR |  |
+|  |  |  |  |  |  | 0806 - CIRURGIA VASCULAR E PROCEDIMENTOS ENDOVASCULARES EXTRACARDÍACOS |  |

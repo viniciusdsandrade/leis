@@ -21,7 +21,9 @@ O Presidente da Comissão de Financiamentos Externos - Cofiex, no uso de suas at
 
 Autorizar, com as ressalvas estipuladas, a preparação do programa, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Nome:</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA DE SANEAMENTO INTEGRADO E URBANIZAÇÃO NO MUNICÍPIO DE SÃO LUÍS - PRÓ-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SANEAMENTO SÃO LUÍS</p></td>     </tr>    </tbody>   </table>
+| 1. Nome: | PROGRAMA DE SANEAMENTO INTEGRADO E URBANIZAÇÃO NO MUNICÍPIO DE SÃO LUÍS - PRÓ- |
+| --- | --- |
+|  | SANEAMENTO SÃO LUÍS |
 
 2\. Mutuário: Município de São Luís - MA
 

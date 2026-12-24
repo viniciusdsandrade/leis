@@ -63,13 +63,33 @@ VI - Executar, em geral, os demais atos e medidas relacionados com suas finalida
 
 (LIVRE PROVIMENTO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão Superior</p></td>      <td rowspan="1" colspan="1"><p>Cargo Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidência</p></td>      <td rowspan="1" colspan="1"><p>Procurador-Chefe 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Controlador 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Gerente de Tecnologia da Informação 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Gerente de Comunicação 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Assessor Jurídico-Financeiro 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Coordenador Geral 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Gerente de Administração e RH 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL 7</p></td>     </tr>    </tbody>   </table>
+| Órgão Superior | Cargo Quantidade |
+| --- | --- |
+| Presidência | Procurador-Chefe 1 |
+|  | Controlador 1 |
+| Diretoria | Gerente de Tecnologia da Informação 1 |
+|  | Gerente de Comunicação 1 |
+|  | Assessor Jurídico-Financeiro 1 |
+|  | Coordenador Geral 1 |
+|  | Gerente de Administração e RH 1 |
+|  | TOTAL 7 |
 
 ESTRUTURA DOS CARGOS DE CONFIANÇA
 
 (PROVIMENTO EFETIVO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão Superior</p></td>      <td rowspan="1" colspan="1"><p>Cargo Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Processo 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Planejamento 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Gabinete da Presidência 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Contador 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Auditor Interno 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Atendimento 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Crédito e Cobrança 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Coordenador de Gestão de Pessoas 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação DEFIS</p></td>      <td rowspan="1" colspan="1"><p>Supervisor de Fiscalização 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>TOTAL 10</p></td>     </tr>    </tbody>   </table>
+| Órgão Superior | Cargo Quantidade |
+| --- | --- |
+| Diretoria | Coordenador de Processo 1 |
+|  | Coordenador de Planejamento 1 |
+|  | Coordenador de Gabinete da Presidência 1 |
+|  | Contador 1 |
+|  | Auditor Interno 1 |
+|  | Coordenador de Atendimento 1 |
+|  | Coordenador de Crédito e Cobrança 1 |
+|  | Coordenador de Gestão de Pessoas 1 |
+| Coordenação DEFIS | Supervisor de Fiscalização 2 |
+|  | TOTAL 10 |
 
 **Art. 8º** Esta Resolução entra em vigor na data de sua publicação no Diário Oficial da União.
 

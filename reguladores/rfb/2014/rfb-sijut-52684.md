@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52684/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52684/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52684"
-sha256_texto: "00cc8b36bfc130963b1484b2941aa1c5908b10c9028ef800ef1bd54ea8a35b38"
+sha256_texto: "70518449a9b9b68be1b3e6c7784a9220fd4d500169b9484a13d2ccc4e1ea604a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 5, de 19 de maio de 2014
@@ -25,11 +25,18 @@ O Inspetor - Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortal
 
 **Art. 1º** Incluído no Registro de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>PAULO RENATO DANTAS REGIS</p>    </td>    <td>    <p>646.717.713-49</p>    </td>    <td>    <p>11131.720512/2014-21</p>    </td>   </tr>   <tr>    <td>    <p>JOAQUIM SOARES DE PAIVA NETO</p>    </td>    <td>    <p>763.685.133-49</p>    </td>    <td>    <p>11131.720541/2014-92</p>    </td>   </tr>   <tr>    <td>    <p>JAIR NERI NASCIMENTO</p>    </td>    <td>    <p>026.939.373-02</p>    </td>    <td>    <p>11131.720542/2014-37</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| PAULO RENATO DANTAS REGIS | 646.717.713-49 | 11131.720512/2014-21 |
+| JOAQUIM SOARES DE PAIVA NETO | 763.685.133-49 | 11131.720541/2014-92 |
+| JAIR NERI NASCIMENTO | 026.939.373-02 | 11131.720542/2014-37 |
 
 **Art. 2º** Incluídos no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>WELLINGTON DAS CHAGAS SANTOS</p>    </td>    <td>    <p>009.900.583-28</p>    </td>    <td>    <p>11131.720470/2014-28</p>    </td>   </tr>   <tr>    <td>    <p>DENIS OLIVEIRA DA SILVA</p>    </td>    <td>    <p>320.034.488-10</p>    </td>    <td>    <p>11131.720546/2014-15</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| WELLINGTON DAS CHAGAS SANTOS | 009.900.583-28 | 11131.720470/2014-28 |
+| DENIS OLIVEIRA DA SILVA | 320.034.488-10 | 11131.720546/2014-15 |
 
 **Art. 3º** O Despachante Aduaneiro e Ajudante de Despachante Aduaneiro retromencionados deverão, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Despachante Aduaneiro e Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 08/06/2012, publicado no DOU de 11/06/2012, alterado pelo ADE-COANA nº 27, de 17 de setembro de 2013.
 

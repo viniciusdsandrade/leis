@@ -33,7 +33,22 @@ JORGE SEIF JÚNIOR
 
 REGIÃO SUL
 
-<table><tr></tr><tr><td><p>Frota Pesqueira em Operação no Estado de Santa Catarina - SINDICATO DA INDÚSTRIA DA PESCA DE ITAJAÍ - SINDIPI/SC</p></td></tr><tr><td><p>NOME DAS EMPRESAS - Nº do CNPJ ou CPF</p><p>Categoria: Pescador Profissional, Armador de Pesca ou Indústria</p></td><td><p>Nome do Barco Nº do Título da Capitania dos Portos</p></td><td><p>Nº de Inscrição da Embarcação no R.G.P. M.P.A.</p></td><td><p>Previsão consumo Diesel no Período de abril a dezembro (Litros)</p></td><td><p>Previsão de Valor (R$)</p></td></tr><tr><td><p>JOSE AUGUSTO DE CASTRO (*)</p></td><td><p>BRISA C</p></td><td><p>SC-00188547</p></td><td><p>80.545,32</p></td><td><p>2.094,18</p></td></tr><tr><td><p>004.608.597-14</p></td><td><p>4010122650</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSE AUGUSTO DE CASTRO (*)</p></td><td><p>JOSE AUGUSTO IV</p></td><td><p>SC-00013151</p></td><td><p>118.333,44</p></td><td><p>3.076,67</p></td></tr><tr><td><p>004.608.597-14</p></td><td><p>3810072940</p></td><td></td><td></td><td></td></tr><tr><td><p>EVALDO KOWALSKY (*)</p></td><td><p>MACEDO IV</p></td><td><p>SC-00012535</p></td><td><p>99.843,84</p></td><td><p>2.595,94</p></td></tr><tr><td><p>121.846.409-72</p></td><td><p>4430082383</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO ANTÔNIO DOS SANTOS (*)</p></td><td><p>MAR CRISTALINO</p></td><td><p>SC-00011347</p></td><td><p>113.942,16</p></td><td><p>2.962,50</p></td></tr><tr><td><p>179.703.859-15</p></td><td><p>4430113629</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO ANTÔNIO DOS SANTOS (*)</p></td><td><p>MAR DA ENSEADA II</p></td><td><p>SC-00010197</p></td><td><p>165.886,38</p></td><td><p>4.313,05</p></td></tr><tr><td><p>179.703.859-15</p></td><td><p>4430123161</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO ANTÔNIO DOS SANTOS (*)</p></td><td><p>MAR DA ENSEADA III</p></td><td><p>SC-00168519</p></td><td><p>165.886,38</p></td><td><p>4.313,05</p></td></tr><tr><td><p>179.703.859-15</p></td><td><p>4430481377</p></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>06</p></td><td><p></p></td><td><p>744.437,52</p></td><td><p>19.355,38</p></td></tr></table>
+| Frota Pesqueira em Operação no Estado de Santa Catarina - SINDICATO DA INDÚSTRIA DA PESCA DE ITAJAÍ - SINDIPI/SC |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| NOME DAS EMPRESAS - Nº do CNPJ ou CPF<br>Categoria: Pescador Profissional, Armador de Pesca ou Indústria | Nome do Barco Nº do Título da Capitania dos Portos | Nº de Inscrição da Embarcação no R.G.P. M.P.A. | Previsão consumo Diesel no Período de abril a dezembro (Litros) | Previsão de Valor (R$) |
+| JOSE AUGUSTO DE CASTRO (\*) | BRISA C | SC-00188547 | 80.545,32 | 2.094,18 |
+| 004.608.597-14 | 4010122650 |  |  |  |
+| JOSE AUGUSTO DE CASTRO (\*) | JOSE AUGUSTO IV | SC-00013151 | 118.333,44 | 3.076,67 |
+| 004.608.597-14 | 3810072940 |  |  |  |
+| EVALDO KOWALSKY (\*) | MACEDO IV | SC-00012535 | 99.843,84 | 2.595,94 |
+| 121.846.409-72 | 4430082383 |  |  |  |
+| FRANCISCO ANTÔNIO DOS SANTOS (\*) | MAR CRISTALINO | SC-00011347 | 113.942,16 | 2.962,50 |
+| 179.703.859-15 | 4430113629 |  |  |  |
+| FRANCISCO ANTÔNIO DOS SANTOS (\*) | MAR DA ENSEADA II | SC-00010197 | 165.886,38 | 4.313,05 |
+| 179.703.859-15 | 4430123161 |  |  |  |
+| FRANCISCO ANTÔNIO DOS SANTOS (\*) | MAR DA ENSEADA III | SC-00168519 | 165.886,38 | 4.313,05 |
+| 179.703.859-15 | 4430481377 |  |  |  |
+| TOTAL | 06 |  | 744.437,52 | 19.355,38 |
 
 Habilitação por decisão judicial
 
@@ -45,34 +60,622 @@ onde se lê:
 
 REGIÃO NORTE
 
-<table><tr></tr><tr><td><p>Frota Pesqueira em Operação no Estado Pará - COOPERATIVA MISTA DE PESCA E AQUICULTURA DA REGIÃO DO SALGADO - COOMPESCAR/PA</p></td></tr><tr><td><p>NOME DAS EMPRESAS - Nº do CNPJ ou CPF</p><p>Categoria: Pescador Profissional, Armador de Pesca ou Indústria</p></td><td><p>Nome do Barco</p><p>Nº do Título da Capitania dos Portos</p></td><td><p>Nº de Inscrição da Embarcação no R.G.P. M.P.A.</p></td><td><p>Previsão consumo Diesel no Período de março a dezembro (Litros)</p></td><td><p>Previsão de Valor (R$)</p></td></tr><tr><td><p>AUGUSTO CARLOS SIMIÃO REBOUÇAS</p></td><td><p>ANNABEL</p></td><td><p>PA-00270557</p></td><td><p>51.077,52</p></td><td><p>1.353,55</p></td></tr><tr><td><p>818.207.393-68</p></td><td><p>211014753</p></td><td></td><td></td><td></td></tr><tr><td><p>CLEDILTON CONCEIÇÃO SOARES</p></td><td><p>MORGANA I</p></td><td><p>PA-00021706</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>088.199.123-68</p></td><td><p>1610047745</p></td><td></td><td></td><td></td></tr><tr><td><p>CLEDILTON CONCEIÇÃO SOARES</p></td><td><p>MORGANA III</p></td><td><p>PA-00021718</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>088.199.123-68</p></td><td><p>1210109875</p></td><td></td><td></td><td></td></tr><tr><td><p>CLEDILTON CONCEIÇÃO SOARES</p></td><td><p>MORGANA IV</p></td><td><p>PA-00098727</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>088.199.123-68</p></td><td><p>1210115956</p></td><td></td><td></td><td></td></tr><tr><td><p>CLEDILTON CONCEIÇÃO SOARES</p></td><td><p>MORGANA V</p></td><td><p>PA-00098739</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>088.199.123-68</p></td><td><p>1210115247</p></td><td></td><td></td><td></td></tr><tr><td><p>D A BURLE PESCADOS IMP E EXP EIRELI - ME</p></td><td><p>FORT IX</p></td><td><p>PA-00000198</p></td><td><p>194.487,48</p></td><td><p>5.153,92</p></td></tr><tr><td><p>23.811.489/0001-87</p></td><td><p>4430054525</p></td><td></td><td></td><td></td></tr><tr><td><p>D A BURLE PESCADOS IMP E EXP EIRELI - ME</p></td><td><p>FORT XI</p></td><td><p>PA-00000170</p></td><td><p>191.627,37</p></td><td><p>5.078,13</p></td></tr><tr><td><p>23.811.489/0001-87</p></td><td><p>4030071716</p></td><td></td><td></td><td></td></tr><tr><td><p>DEUSELITA VERAS DOS SANTOS</p></td><td><p>ATOS I</p></td><td><p>PA-00095449</p></td><td><p>89.975,02</p></td><td><p>2.384,34</p></td></tr><tr><td><p>416.551.093-91</p></td><td><p>1630038288</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO GERRY CAVALCANTE</p></td><td><p>DEUS E MAIS I</p></td><td><p>PA-00007168</p></td><td><p>34.575,55</p></td><td><p>916,25</p></td></tr><tr><td><p>423.455.373-53</p></td><td><p>1630040819</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO GERRY CAVALCANTE</p></td><td><p>DEUS É MAIS II</p></td><td><p>PA-00135580</p></td><td><p>15.716,16</p></td><td><p>416,48</p></td></tr><tr><td><p>423.455.373-53</p></td><td><p>210314915</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO GERRY CAVALCANTE</p></td><td><p>DEUS É MAIS III</p></td><td><p>PA-00011599</p></td><td><p>26.717,47</p></td><td><p>708,01</p></td></tr><tr><td><p>423.455.373-53</p></td><td><p>210301856</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO GERRY CAVALCANTE</p></td><td><p>DEUS É MAIS IV</p></td><td><p>CE-00007070</p></td><td><p>43.219,44</p></td><td><p>1.145,32</p></td></tr><tr><td><p>423.455.373-53</p></td><td><p>1630039195</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO GERRY CAVALCANTE</p></td><td><p>DEUS E MAIS V</p></td><td><p>PA-00011561</p></td><td><p>106.084,08</p></td><td><p>2.811,23</p></td></tr><tr><td><p>423.455.373-53</p></td><td><p>210284030</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO GERRY CAVALCANTE</p></td><td><p>DEUS É MAIS VI</p></td><td><p>PA-00011549</p></td><td><p>70.722,72</p></td><td><p>1.874,15</p></td></tr><tr><td><p>423.455.373-53</p></td><td><p>210308371</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO GERRY CAVALCANTE</p></td><td><p>ESPERANÇA DE DEUS I</p></td><td><p>PA-00109975</p></td><td><p>17.680,68</p></td><td><p>468,54</p></td></tr><tr><td><p>423.455.373-53</p></td><td><p>210993448</p></td><td></td><td></td><td></td></tr><tr><td><p>GENIVAR GOMES FERREIRA</p></td><td><p>ANNA KAROLINE I</p></td><td><p>PA-00007258</p></td><td><p>32.218,13</p></td><td><p>853,78</p></td></tr><tr><td><p>263.835.353-15</p></td><td><p>1630041211</p></td><td></td><td></td><td></td></tr><tr><td><p>HARISON AUGUSTO MARTINS GAMA</p></td><td><p>JESUS É AMIGO IV</p></td><td><p>PA-00194988</p></td><td><p>72.687,24</p></td><td><p>1.926,21</p></td></tr><tr><td><p>972.223.562-15</p></td><td><p>211003662</p></td><td></td><td></td><td></td></tr><tr><td><p>HARISON AUGUSTO MARTINS GAMA</p></td><td><p>JESUS É AMIGO V</p></td><td><p>PA-00242926</p></td><td><p>84.474,36</p></td><td><p>2.238,57</p></td></tr><tr><td><p>972.223.562-15</p></td><td><p>211007838</p></td><td></td><td></td><td></td></tr><tr><td><p>J A COMERCIO DE PESCADOS LTDA</p></td><td><p>CIBRADEP IX</p></td><td><p>PA-00000036</p></td><td><p>243.109,35</p></td><td><p>6.442,40</p></td></tr><tr><td><p>17.490.238/0001-45</p></td><td><p>210180871</p></td><td></td><td></td><td></td></tr><tr><td><p>J A COMERCIO DE PESCADOS LTDA</p></td><td><p>CIBRADEP VII</p></td><td><p>PA-00000048</p></td><td><p>243.109,35</p></td><td><p>6.442,40</p></td></tr><tr><td><p>17.490.238/0001-45</p></td><td><p>210180595</p></td><td></td><td></td><td></td></tr><tr><td><p>J A COMERCIO DE PESCADOS LTDA</p></td><td><p>CIBRADEP VIII</p></td><td><p>PA-00000050</p></td><td><p>243.109,35</p></td><td><p>6.442,40</p></td></tr><tr><td><p>17.490.238/0001-45</p></td><td><p>210180480</p></td><td></td><td></td><td></td></tr><tr><td><p>J. S. DE FREITAS JUNIOR PESCADOS - ME</p></td><td><p>ALICIA</p></td><td><p>PA-00311328</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>27.058.865/0001-65</p></td><td><p>211029114</p></td><td></td><td></td><td></td></tr><tr><td><p>J. S. DE FREITAS JUNIOR PESCADOS - ME</p></td><td><p>MELLINA</p></td><td><p>PA-00301717</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>27.058.865/0001-65</p></td><td><p>211014141</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSE GUILHERME FILHO</p></td><td><p>ICEBERG I</p></td><td><p>PA-00011817</p></td><td><p>30.646,51</p></td><td><p>812,13</p></td></tr><tr><td><p>429.580.833-49</p></td><td><p>1610056591</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSE VALDEMIR BESERRA DA COSTA</p></td><td><p>PROSPERIDADE I</p></td><td><p>PA-00208128</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>992.020.423-49</p></td><td><p>211005339</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ SIMÃO DE FREITAS JÚNIOR</p></td><td><p>F - JUNIOR</p></td><td><p>CE-00019707</p></td><td><p>26.957,84</p></td><td><p>714,38</p></td></tr><tr><td><p>040.161.183-36</p></td><td><p>1610037723</p></td><td></td><td></td><td></td></tr></table>
+| Frota Pesqueira em Operação no Estado Pará - COOPERATIVA MISTA DE PESCA E AQUICULTURA DA REGIÃO DO SALGADO - COOMPESCAR/PA |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| NOME DAS EMPRESAS - Nº do CNPJ ou CPF<br>Categoria: Pescador Profissional, Armador de Pesca ou Indústria | Nome do Barco<br>Nº do Título da Capitania dos Portos | Nº de Inscrição da Embarcação no R.G.P. M.P.A. | Previsão consumo Diesel no Período de março a dezembro (Litros) | Previsão de Valor (R$) |
+| AUGUSTO CARLOS SIMIÃO REBOUÇAS | ANNABEL | PA-00270557 | 51.077,52 | 1.353,55 |
+| 818.207.393-68 | 211014753 |  |  |  |
+| CLEDILTON CONCEIÇÃO SOARES | MORGANA I | PA-00021706 | 44.791,06 | 1.186,96 |
+| 088.199.123-68 | 1610047745 |  |  |  |
+| CLEDILTON CONCEIÇÃO SOARES | MORGANA III | PA-00021718 | 44.791,06 | 1.186,96 |
+| 088.199.123-68 | 1210109875 |  |  |  |
+| CLEDILTON CONCEIÇÃO SOARES | MORGANA IV | PA-00098727 | 44.791,06 | 1.186,96 |
+| 088.199.123-68 | 1210115956 |  |  |  |
+| CLEDILTON CONCEIÇÃO SOARES | MORGANA V | PA-00098739 | 44.791,06 | 1.186,96 |
+| 088.199.123-68 | 1210115247 |  |  |  |
+| D A BURLE PESCADOS IMP E EXP EIRELI - ME | FORT IX | PA-00000198 | 194.487,48 | 5.153,92 |
+| 23.811.489/0001-87 | 4430054525 |  |  |  |
+| D A BURLE PESCADOS IMP E EXP EIRELI - ME | FORT XI | PA-00000170 | 191.627,37 | 5.078,13 |
+| 23.811.489/0001-87 | 4030071716 |  |  |  |
+| DEUSELITA VERAS DOS SANTOS | ATOS I | PA-00095449 | 89.975,02 | 2.384,34 |
+| 416.551.093-91 | 1630038288 |  |  |  |
+| FRANCISCO GERRY CAVALCANTE | DEUS E MAIS I | PA-00007168 | 34.575,55 | 916,25 |
+| 423.455.373-53 | 1630040819 |  |  |  |
+| FRANCISCO GERRY CAVALCANTE | DEUS É MAIS II | PA-00135580 | 15.716,16 | 416,48 |
+| 423.455.373-53 | 210314915 |  |  |  |
+| FRANCISCO GERRY CAVALCANTE | DEUS É MAIS III | PA-00011599 | 26.717,47 | 708,01 |
+| 423.455.373-53 | 210301856 |  |  |  |
+| FRANCISCO GERRY CAVALCANTE | DEUS É MAIS IV | CE-00007070 | 43.219,44 | 1.145,32 |
+| 423.455.373-53 | 1630039195 |  |  |  |
+| FRANCISCO GERRY CAVALCANTE | DEUS E MAIS V | PA-00011561 | 106.084,08 | 2.811,23 |
+| 423.455.373-53 | 210284030 |  |  |  |
+| FRANCISCO GERRY CAVALCANTE | DEUS É MAIS VI | PA-00011549 | 70.722,72 | 1.874,15 |
+| 423.455.373-53 | 210308371 |  |  |  |
+| FRANCISCO GERRY CAVALCANTE | ESPERANÇA DE DEUS I | PA-00109975 | 17.680,68 | 468,54 |
+| 423.455.373-53 | 210993448 |  |  |  |
+| GENIVAR GOMES FERREIRA | ANNA KAROLINE I | PA-00007258 | 32.218,13 | 853,78 |
+| 263.835.353-15 | 1630041211 |  |  |  |
+| HARISON AUGUSTO MARTINS GAMA | JESUS É AMIGO IV | PA-00194988 | 72.687,24 | 1.926,21 |
+| 972.223.562-15 | 211003662 |  |  |  |
+| HARISON AUGUSTO MARTINS GAMA | JESUS É AMIGO V | PA-00242926 | 84.474,36 | 2.238,57 |
+| 972.223.562-15 | 211007838 |  |  |  |
+| J A COMERCIO DE PESCADOS LTDA | CIBRADEP IX | PA-00000036 | 243.109,35 | 6.442,40 |
+| 17.490.238/0001-45 | 210180871 |  |  |  |
+| J A COMERCIO DE PESCADOS LTDA | CIBRADEP VII | PA-00000048 | 243.109,35 | 6.442,40 |
+| 17.490.238/0001-45 | 210180595 |  |  |  |
+| J A COMERCIO DE PESCADOS LTDA | CIBRADEP VIII | PA-00000050 | 243.109,35 | 6.442,40 |
+| 17.490.238/0001-45 | 210180480 |  |  |  |
+| J. S. DE FREITAS JUNIOR PESCADOS - ME | ALICIA | PA-00311328 | 44.791,06 | 1.186,96 |
+| 27.058.865/0001-65 | 211029114 |  |  |  |
+| J. S. DE FREITAS JUNIOR PESCADOS - ME | MELLINA | PA-00301717 | 44.791,06 | 1.186,96 |
+| 27.058.865/0001-65 | 211014141 |  |  |  |
+| JOSE GUILHERME FILHO | ICEBERG I | PA-00011817 | 30.646,51 | 812,13 |
+| 429.580.833-49 | 1610056591 |  |  |  |
+| JOSE VALDEMIR BESERRA DA COSTA | PROSPERIDADE I | PA-00208128 | 44.791,06 | 1.186,96 |
+| 992.020.423-49 | 211005339 |  |  |  |
+| JOSÉ SIMÃO DE FREITAS JÚNIOR | F - JUNIOR | CE-00019707 | 26.957,84 | 714,38 |
+| 040.161.183-36 | 1610037723 |  |  |  |
 
-<table><tr></tr><tr><td><p>JOSÉ SIMÃO DE FREITAS JÚNIOR</p></td><td><p>REBOUÇAS - JR</p></td><td><p>CE-00023466</p></td><td><p>19.095,13</p></td><td><p>506,02</p></td></tr><tr><td><p>040.161.183-36</p></td><td><p>1620018489</p></td><td></td><td></td><td></td></tr><tr><td><p>JOÃO FELLIPE DE SOUSA ABDON</p></td><td><p>GELEIRA AJURUTEUA</p></td><td><p>PA-00006320</p></td><td><p>86.438,88</p></td><td><p>2.290,63</p></td></tr><tr><td><p>948.100.952-15</p></td><td><p>210284048</p></td><td></td><td></td><td></td></tr><tr><td><p>JOÃO FELLIPE DE SOUSA ABDON</p></td><td><p>GELEIRA AJURUTEUA II</p></td><td><p>PA-00006468</p></td><td><p>27.110,38</p></td><td><p>718,42</p></td></tr><tr><td><p>948.100.952-15</p></td><td><p>210302135</p></td><td></td><td></td><td></td></tr><tr><td><p>JOÃO FELLIPE DE SOUSA ABDON</p></td><td><p>GELEIRA AJURUTEUA III</p></td><td><p>PA-00047348</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>948.100.952-15</p></td><td><p>210306335</p></td><td></td><td></td><td></td></tr><tr><td><p>KATIA MARIA RISUENHO ABDON</p></td><td><p>NOVA VIDA COM JESUS IV</p></td><td><p>PA-00011695</p></td><td><p>12.965,83</p></td><td><p>343,59</p></td></tr><tr><td><p>329.893.932-34</p></td><td><p>210306289</p></td><td></td><td></td><td></td></tr><tr><td><p>KATIA MARIA RISUENHO ABDON</p></td><td><p>PATO FILHO I</p></td><td><p>PA-00011669</p></td><td><p>43.219,44</p></td><td><p>1.145,32</p></td></tr><tr><td><p>329.893.932-34</p></td><td><p>1630039861</p></td><td></td><td></td><td></td></tr><tr><td><p>LIDUINO MIGUEL DA SILVA</p></td><td><p>AUDAIR I</p></td><td><p>PA-00103807</p></td><td><p>78.580,80</p></td><td><p>2.082,39</p></td></tr><tr><td><p>228.767.823-91</p></td><td><p>210302127</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>BAILIQUE</p></td><td><p>PA-00105055</p></td><td><p>117.871,20</p></td><td><p>3.123,59</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210987171</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>CLEBER LAMAS</p></td><td><p>PA-00134626</p></td><td><p>40.469,11</p></td><td><p>1.072,43</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210231513</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>L XX</p></td><td><p>PA-00114360</p></td><td><p>27.110,38</p></td><td><p>718,42</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210322021</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LAMAS IV</p></td><td><p>PA-00096111</p></td><td><p>8.643,89</p></td><td><p>229,06</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210300540</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LAMAS XIV</p></td><td><p>PA-00101291</p></td><td><p>5.893,56</p></td><td><p>156,18</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210302305</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LAMAS XIX</p></td><td><p>PA-00096769</p></td><td><p>19.252,30</p></td><td><p>510,19</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210990236</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LAMAS XV</p></td><td><p>PA-00128397</p></td><td><p>5.893,56</p></td><td><p>156,18</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210305266</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LAMAS XVI</p></td><td><p>PA-00114268</p></td><td><p>19.252,30</p></td><td><p>510,19</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210315202</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LAMAS XVII</p></td><td><p>PA-00118608</p></td><td><p>5.893,56</p></td><td><p>156,18</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210315741</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LAMAS XVIII</p></td><td><p>PA-00118610</p></td><td><p>19.252,30</p></td><td><p>510,19</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210315750</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LXXI</p></td><td><p>PA-00132416</p></td><td><p>27.110,38</p></td><td><p>718,43</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210995718</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LXXII</p></td><td><p>PA-00157690</p></td><td><p>27.110,38</p></td><td><p>718,43</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>211000469</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>MARCIO LAMAS</p></td><td><p>PA-00128421</p></td><td><p>70.722,72</p></td><td><p>1.874,15</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210227257</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>MAURICIO LAMAS</p></td><td><p>PA-00133988</p></td><td><p>78.580,80</p></td><td><p>2.082,39</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210312301</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>MAURO LAMAS</p></td><td><p>PA-00128417</p></td><td><p>78.580,80</p></td><td><p>2.082,39</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210285958</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>NOSSA SENHORA DE NAZARÉ</p></td><td><p>PA-00096137</p></td><td><p>27.110,38</p></td><td><p>718,43</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210986123</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>NOSSA SENHORA DO PERPETUO</p></td><td><p>PA-00096157</p></td><td><p>27.110,38</p></td><td><p>718,43</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>SOCORRO PA</p></td><td></td><td></td><td></td></tr><tr><td><p></p></td><td><p>210984350</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>PESCADA</p></td><td><p>PA-00096125</p></td><td><p>19.252,30</p></td><td><p>510,19</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210985534</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>PESCADA II</p></td><td><p>PA-00101431</p></td><td><p>19.252,30</p></td><td><p>510,19</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210990546</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>PESCADA III</p></td><td><p>PA-00101427</p></td><td><p>19.252,30</p></td><td><p>510,19</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210990538</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>TONY BLAIR</p></td><td><p>PA-00101515</p></td><td><p>86.438,88</p></td><td><p>2.290,63</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210303654</p></td><td></td><td></td><td></td></tr><tr><td><p>N. Q. COMÉRCIO DE PESCADOS LTDA</p></td><td><p>MARANIL</p></td><td><p>PA-00001200</p></td><td><p>214.508,25</p></td><td><p>5.684,47</p></td></tr><tr><td><p>06.890.397/0001-10</p></td><td><p>4030059741</p></td><td></td><td></td><td></td></tr><tr><td><p>N. Q. COMÉRCIO DE PESCADOS LTDA</p></td><td><p>MARPEX V</p></td><td><p>PA-00299477</p></td><td><p>214.508,25</p></td><td><p>5.684,47</p></td></tr><tr><td><p>06.890.397/0001-10</p></td><td><p>1610049314</p></td><td></td><td></td><td></td></tr><tr><td><p>N. Q. COMÉRCIO DE PESCADOS LTDA</p></td><td><p>ORLA I</p></td><td><p>PA-00001468</p></td><td><p>214.508,25</p></td><td><p>5.684,47</p></td></tr><tr><td><p>06.890.397/0001-10</p></td><td><p>4030062041</p></td><td></td><td></td><td></td></tr><tr><td><p>N. Q. COMÉRCIO DE PESCADOS LTDA</p></td><td><p>ORLA II</p></td><td><p>PA-00000704</p></td><td><p>243.109,35</p></td><td><p>6.442,40</p></td></tr><tr><td><p>06.890.397/0001-10</p></td><td><p>210270250</p></td><td></td><td></td><td></td></tr><tr><td><p>NORTE FISH PESCADOS LTDA</p></td><td><p>MERIDIONAL VII</p></td><td><p>PA-00110404</p></td><td><p>185.907,15</p></td><td><p>4.926,54</p></td></tr><tr><td><p>13.554.519/0001-63</p></td><td><p>1610054474</p></td><td></td><td></td><td></td></tr><tr><td><p>NORTE FISH PESCADOS LTDA</p></td><td><p>NORTE FISH I</p></td><td><p>PA-00131196</p></td><td><p>214.508,25</p></td><td><p>5.684,47</p></td></tr><tr><td><p>13.554.519/0001-63</p></td><td><p>2210106931</p></td><td></td><td></td><td></td></tr><tr><td><p>RAIMUNDO RODRIGUES DA ROCHA</p></td><td><p>DARLAN I</p></td><td><p>PA-00257631</p></td><td><p>70.722,72</p></td><td><p>1.874,15</p></td></tr><tr><td><p>728.896.672-00</p></td><td><p>211012521</p></td><td></td><td></td><td></td></tr><tr><td><p>RAIMUNDO RODRIGUES DA ROCHA</p></td><td><p>DARLAN II</p></td><td><p>PA-00117826</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>728.896.672-00</p></td><td><p>210993251</p></td><td></td><td></td><td></td></tr><tr><td><p>RAIMUNDO RODRIGUES DA ROCHA</p></td><td><p>DARLAN IV</p></td><td><p>PA-00174750</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>728.896.672-00</p></td><td><p>211001848</p></td><td></td><td></td><td></td></tr><tr><td><p>RAIMUNDO RODRIGUES DA ROCHA</p></td><td><p>DARLAN V</p></td><td><p>PA-00242940</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>728.896.672-00</p></td><td><p>1620020394</p></td><td></td><td></td><td></td></tr><tr><td><p>RAIMUNDO RODRIGUES DA ROCHA</p></td><td><p>RAINON I</p></td><td><p>PA-00310370</p></td><td><p>51.077,52</p></td><td><p>1.353,55</p></td></tr><tr><td><p>004.011.512-71</p></td><td><p>211028631</p></td><td></td><td></td><td></td></tr><tr><td><p>RAIMUNDO RODRIGUES DA ROCHA</p></td><td><p>RAINON II</p></td><td><p>PA-00310666</p></td><td><p>51.077,52</p></td><td><p>1.353,55</p></td></tr><tr><td><p>004.011.512-71</p></td><td><p>211029271</p></td><td></td><td></td><td></td></tr><tr><td><p>SAMIA SOARES LIMA</p></td><td><p>MORGANA VIII</p></td><td><p>MA-00308761</p></td><td><p>113.942,16</p></td><td><p>3.019,47</p></td></tr><tr><td><p>669.400.953-49</p></td><td><p>1210145596</p></td><td></td><td></td><td></td></tr><tr><td><p>ÁGUIA PESCA INDÚSTRIA E COMÉRCIO</p><p>DE PESCADO LTDA</p></td><td><p>AMASA 75</p></td><td><p>PA-00070385</p></td><td><p>214.508,25</p></td><td><p>5.684,47</p></td></tr><tr><td><p>05.379.634/0001-10</p></td><td><p>210190116</p></td><td></td><td></td><td></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td></tr><tr><td><p>ÁGUIA PESCA INDÚSTRIA E COMÉRCIO</p></td><td><p>ÁGUIA V</p></td><td><p>PA-00042468</p></td><td><p>214.508,25</p></td><td><p>5.684,47</p></td></tr><tr><td><p>DE PESCADO LTDA</p></td><td><p>210312793</p></td><td></td><td></td><td></td></tr><tr><td><p>05.379.634/0001-10</p></td><td><p></p></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>69</p></td><td><p></p></td><td><p>5.331.247,44</p></td><td><p>141.278,06</p></td></tr></table>
+| JOSÉ SIMÃO DE FREITAS JÚNIOR | REBOUÇAS - JR | CE-00023466 | 19.095,13 | 506,02 |
+| --- | --- | --- | --- | --- |
+| 040.161.183-36 | 1620018489 |  |  |  |
+| JOÃO FELLIPE DE SOUSA ABDON | GELEIRA AJURUTEUA | PA-00006320 | 86.438,88 | 2.290,63 |
+| 948.100.952-15 | 210284048 |  |  |  |
+| JOÃO FELLIPE DE SOUSA ABDON | GELEIRA AJURUTEUA II | PA-00006468 | 27.110,38 | 718,42 |
+| 948.100.952-15 | 210302135 |  |  |  |
+| JOÃO FELLIPE DE SOUSA ABDON | GELEIRA AJURUTEUA III | PA-00047348 | 44.791,06 | 1.186,96 |
+| 948.100.952-15 | 210306335 |  |  |  |
+| KATIA MARIA RISUENHO ABDON | NOVA VIDA COM JESUS IV | PA-00011695 | 12.965,83 | 343,59 |
+| 329.893.932-34 | 210306289 |  |  |  |
+| KATIA MARIA RISUENHO ABDON | PATO FILHO I | PA-00011669 | 43.219,44 | 1.145,32 |
+| 329.893.932-34 | 1630039861 |  |  |  |
+| LIDUINO MIGUEL DA SILVA | AUDAIR I | PA-00103807 | 78.580,80 | 2.082,39 |
+| 228.767.823-91 | 210302127 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | BAILIQUE | PA-00105055 | 117.871,20 | 3.123,59 |
+| 611.452.202-82 | 210987171 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | CLEBER LAMAS | PA-00134626 | 40.469,11 | 1.072,43 |
+| 611.452.202-82 | 210231513 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | L XX | PA-00114360 | 27.110,38 | 718,42 |
+| 611.452.202-82 | 210322021 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LAMAS IV | PA-00096111 | 8.643,89 | 229,06 |
+| 611.452.202-82 | 210300540 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LAMAS XIV | PA-00101291 | 5.893,56 | 156,18 |
+| 611.452.202-82 | 210302305 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LAMAS XIX | PA-00096769 | 19.252,30 | 510,19 |
+| 611.452.202-82 | 210990236 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LAMAS XV | PA-00128397 | 5.893,56 | 156,18 |
+| 611.452.202-82 | 210305266 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LAMAS XVI | PA-00114268 | 19.252,30 | 510,19 |
+| 611.452.202-82 | 210315202 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LAMAS XVII | PA-00118608 | 5.893,56 | 156,18 |
+| 611.452.202-82 | 210315741 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LAMAS XVIII | PA-00118610 | 19.252,30 | 510,19 |
+| 611.452.202-82 | 210315750 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LXXI | PA-00132416 | 27.110,38 | 718,43 |
+| 611.452.202-82 | 210995718 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LXXII | PA-00157690 | 27.110,38 | 718,43 |
+| 611.452.202-82 | 211000469 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | MARCIO LAMAS | PA-00128421 | 70.722,72 | 1.874,15 |
+| 611.452.202-82 | 210227257 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | MAURICIO LAMAS | PA-00133988 | 78.580,80 | 2.082,39 |
+| 611.452.202-82 | 210312301 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | MAURO LAMAS | PA-00128417 | 78.580,80 | 2.082,39 |
+| 611.452.202-82 | 210285958 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | NOSSA SENHORA DE NAZARÉ | PA-00096137 | 27.110,38 | 718,43 |
+| 611.452.202-82 | 210986123 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | NOSSA SENHORA DO PERPETUO | PA-00096157 | 27.110,38 | 718,43 |
+| 611.452.202-82 | SOCORRO PA |  |  |  |
+|  | 210984350 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | PESCADA | PA-00096125 | 19.252,30 | 510,19 |
+| 611.452.202-82 | 210985534 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | PESCADA II | PA-00101431 | 19.252,30 | 510,19 |
+| 611.452.202-82 | 210990546 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | PESCADA III | PA-00101427 | 19.252,30 | 510,19 |
+| 611.452.202-82 | 210990538 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | TONY BLAIR | PA-00101515 | 86.438,88 | 2.290,63 |
+| 611.452.202-82 | 210303654 |  |  |  |
+| N. Q. COMÉRCIO DE PESCADOS LTDA | MARANIL | PA-00001200 | 214.508,25 | 5.684,47 |
+| 06.890.397/0001-10 | 4030059741 |  |  |  |
+| N. Q. COMÉRCIO DE PESCADOS LTDA | MARPEX V | PA-00299477 | 214.508,25 | 5.684,47 |
+| 06.890.397/0001-10 | 1610049314 |  |  |  |
+| N. Q. COMÉRCIO DE PESCADOS LTDA | ORLA I | PA-00001468 | 214.508,25 | 5.684,47 |
+| 06.890.397/0001-10 | 4030062041 |  |  |  |
+| N. Q. COMÉRCIO DE PESCADOS LTDA | ORLA II | PA-00000704 | 243.109,35 | 6.442,40 |
+| 06.890.397/0001-10 | 210270250 |  |  |  |
+| NORTE FISH PESCADOS LTDA | MERIDIONAL VII | PA-00110404 | 185.907,15 | 4.926,54 |
+| 13.554.519/0001-63 | 1610054474 |  |  |  |
+| NORTE FISH PESCADOS LTDA | NORTE FISH I | PA-00131196 | 214.508,25 | 5.684,47 |
+| 13.554.519/0001-63 | 2210106931 |  |  |  |
+| RAIMUNDO RODRIGUES DA ROCHA | DARLAN I | PA-00257631 | 70.722,72 | 1.874,15 |
+| 728.896.672-00 | 211012521 |  |  |  |
+| RAIMUNDO RODRIGUES DA ROCHA | DARLAN II | PA-00117826 | 44.791,06 | 1.186,96 |
+| 728.896.672-00 | 210993251 |  |  |  |
+| RAIMUNDO RODRIGUES DA ROCHA | DARLAN IV | PA-00174750 | 44.791,06 | 1.186,96 |
+| 728.896.672-00 | 211001848 |  |  |  |
+| RAIMUNDO RODRIGUES DA ROCHA | DARLAN V | PA-00242940 | 44.791,06 | 1.186,96 |
+| 728.896.672-00 | 1620020394 |  |  |  |
+| RAIMUNDO RODRIGUES DA ROCHA | RAINON I | PA-00310370 | 51.077,52 | 1.353,55 |
+| 004.011.512-71 | 211028631 |  |  |  |
+| RAIMUNDO RODRIGUES DA ROCHA | RAINON II | PA-00310666 | 51.077,52 | 1.353,55 |
+| 004.011.512-71 | 211029271 |  |  |  |
+| SAMIA SOARES LIMA | MORGANA VIII | MA-00308761 | 113.942,16 | 3.019,47 |
+| 669.400.953-49 | 1210145596 |  |  |  |
+| ÁGUIA PESCA INDÚSTRIA E COMÉRCIO<br>DE PESCADO LTDA | AMASA 75 | PA-00070385 | 214.508,25 | 5.684,47 |
+| 05.379.634/0001-10 | 210190116 |  |  |  |
+| ÁGUIA PESCA INDÚSTRIA E COMÉRCIO | ÁGUIA V | PA-00042468 | 214.508,25 | 5.684,47 |
+| DE PESCADO LTDA | 210312793 |  |  |  |
+| 05.379.634/0001-10 |  |  |  |  |
+| TOTAL | 69 |  | 5.331.247,44 | 141.278,06 |
 
-<table><tr></tr><tr><td><p>Frota Pesqueira em Operação no Estado Pará - SINDICATO DOS PEQUENOS E MÉDIOS ARMADORES DE PESCA DOS ESTADOS DO PARA E AMAPÁ - SINDIPAM/PA</p></td></tr><tr><td><p>NOME DAS EMPRESAS - Nº do CNPJ ou CPF</p><p>Categoria: Pescador Profissional, Armador de Pesca ou Indústria</p></td><td><p>Nome do Barco</p><p>Nº do Título da Capitania dos Portos</p></td><td><p>Nº de Inscrição da Embarcação no R.G.P. M.P.A.</p></td><td><p>Previsão consumo Diesel no Período de março a dezembro (Litros)</p></td><td><p>Previsão de Valor (R$)</p></td></tr><tr><td><p>ALYSSON MARTINS DE LIMA</p></td><td><p>ALYSSON</p></td><td><p>PA-00007140</p></td><td><p>43.219,44</p></td><td><p>1.145,32</p></td></tr><tr><td><p>809.579.193-87</p></td><td><p>1630040304</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTONIO CARLOS SOARES BORGES</p></td><td><p>ALAN I</p></td><td><p>PA-00131576</p></td><td><p>7.072,27</p></td><td><p>187,42</p></td></tr><tr><td><p>397.526.742-91</p></td><td><p>210306190</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTONIO CARLOS SOARES BORGES</p></td><td><p>ALAN III</p></td><td><p>PA-00131090</p></td><td><p>19.252,30</p></td><td><p>510,19</p></td></tr><tr><td><p>397.526.742-91</p></td><td><p>210306203</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTONIO CARLOS SOARES BORGES</p></td><td><p>ALAN IV</p></td><td><p>PA-00131110</p></td><td><p>17.680,68</p></td><td><p>468,54</p></td></tr><tr><td><p>397.526.742-91</p></td><td><p>210318236</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTONIO CARLOS SOARES BORGES</p></td><td><p>ALAN VI</p></td><td><p>PA-00131138</p></td><td><p>17.680,68</p></td><td><p>468,54</p></td></tr><tr><td><p>397.526.742-91</p></td><td><p>210318295</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTONIO CARLOS SOARES BORGES</p></td><td><p>ALAN VIII</p></td><td><p>PA-00095651</p></td><td><p>25.538,76</p></td><td><p>676,78</p></td></tr><tr><td><p>397.526.742-91</p></td><td><p>210301341</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTÔNIO XAVIER DE SOUZA</p></td><td><p>PITIA</p></td><td><p>PA-00006658</p></td><td><p>37.718,78</p></td><td><p>999,55</p></td></tr><tr><td><p>731.454.593-68</p></td><td><p>1610028091</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTÔNIO XAVIER DE SOUZA</p></td><td><p>ROCHELLE</p></td><td><p>PA-00006700</p></td><td><p>25.145,86</p></td><td><p>666,37</p></td></tr><tr><td><p>731.454.593-68</p></td><td><p>1610041372</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTÔNIO XAVIER DE SOUZA</p></td><td><p>SAMIRO PESCA I</p></td><td><p>AP-00224488</p></td><td><p>86.438,88</p></td><td><p>2.290,63</p></td></tr><tr><td><p>731.454.593-68</p></td><td><p>220093300</p></td><td></td><td></td><td></td></tr><tr><td><p>FLAVIO PEREIRA DE LIMA</p></td><td><p>CRISTAL IV</p></td><td><p>CE-00114684</p></td><td><p>29.204,32</p></td><td><p>773,91</p></td></tr><tr><td><p>218.561.333-20</p></td><td><p>1610056639</p></td><td></td><td></td><td></td></tr><tr><td><p>FLAVIO PEREIRA DE LIMA</p></td><td><p>CRISTAL V</p></td><td><p>CE-00115678</p></td><td><p>29.204,32</p></td><td><p>773,91</p></td></tr><tr><td><p>218.561.333-20</p></td><td><p>1610055136</p></td><td></td><td></td><td></td></tr><tr><td><p>FLAVIO PEREIRA DE LIMA</p></td><td><p>CRISTAL VI</p></td><td><p>CE-00115680</p></td><td><p>35.500,03</p></td><td><p>940,75</p></td></tr><tr><td><p>218.561.333-20</p></td><td><p>1610032217</p></td><td></td><td></td><td></td></tr><tr><td><p>FLAVIO PEREIRA DE LIMA</p></td><td><p>CRISTAL VII</p></td><td><p>CE-00115694</p></td><td><p>35.500,03</p></td><td><p>940,75</p></td></tr><tr><td><p>218.561.333-20</p></td><td><p>1610028520</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO MENDES RIBEIRO</p></td><td><p>ANA LUIZA</p></td><td><p>PA-00011747</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>219.122.543-87</p></td><td><p>1630039942</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO MENDES RIBEIRO</p></td><td><p>CAPITAO RIBEIRO II</p></td><td><p>PA-00141661</p></td><td><p>52.649,14</p></td><td><p>1.395,20</p></td></tr><tr><td><p>219.122.543-87</p></td><td><p>1210111900</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO MENDES RIBEIRO</p></td><td><p>KLYSTENNYS I</p></td><td><p>PA-00101887</p></td><td><p>27.110,38</p></td><td><p>718,43</p></td></tr><tr><td><p>219.122.543-87</p></td><td><p>210297425</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO MENDES RIBEIRO</p></td><td><p>NOVA VIDA COM JESUS III</p></td><td><p>PA-00095057</p></td><td><p>102.155,04</p></td><td><p>2.707,11</p></td></tr><tr><td><p>219.122.543-87</p></td><td><p>210986506</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO MENDES RIBEIRO</p></td><td><p>REGINALDO</p></td><td><p>PA-00101077</p></td><td><p>78.580,80</p></td><td><p>2.082,39</p></td></tr><tr><td><p>219.122.543-87</p></td><td><p>1610050266</p></td><td></td><td></td><td></td></tr><tr><td><p>GILSON MARTINS GOMES</p></td><td><p>MILAGRES</p></td><td><p>PA-00011575</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>435.274.343-72</p></td><td><p>1610056981</p></td><td></td><td></td><td></td></tr><tr><td><p>GILSON MARTINS GOMES</p></td><td><p>MILAGRES I</p></td><td><p>PA-00168355</p></td><td><p>62.864,64</p></td><td><p>1.665,91</p></td></tr><tr><td><p>435.274.343-72</p></td><td><p>211000744</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ MARIA FERREIRA DOS SANTOS</p></td><td><p>CARLOS ALBERTO VI</p></td><td><p>PA-00101647</p></td><td><p>55.006,56</p></td><td><p>1.457,67</p></td></tr><tr><td><p>244.206.543-68</p></td><td><p>1610053028</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ MARIA FERREIRA DOS SANTOS</p></td><td><p>JUANNY</p></td><td><p>PA-00006574</p></td><td><p>30.646,51</p></td><td><p>812,13</p></td></tr><tr><td><p>244.206.543-68</p></td><td><p>210318767</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ MARIA FERREIRA DOS SANTOS</p></td><td><p>JUANY III</p></td><td><p>PA-00102429</p></td><td><p>86.438,88</p></td><td><p>2.290,63</p></td></tr><tr><td><p>244.206.543-68</p></td><td><p>210297409</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ MARIA FERREIRA DOS SANTOS</p></td><td><p>JUANY IV</p></td><td><p>PA-00174596</p></td><td><p>70.722,72</p></td><td><p>1.874,15</p></td></tr><tr><td><p>244.206.543-68</p></td><td><p>211002011</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ MARIA FERREIRA DOS SANTOS</p></td><td><p>JUANY V</p></td><td><p>PA-00207880</p></td><td><p>70.722,72</p></td><td><p>1.874,15</p></td></tr><tr><td><p>244.206.543-68</p></td><td><p>211004456</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ MARIA FERREIRA DOS SANTOS</p></td><td><p>JUANY VI</p></td><td><p>AP-00230035</p></td><td><p>86.438,88</p></td><td><p>2.290,63</p></td></tr><tr><td><p>244.206.543-68</p></td><td><p>220094039</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURILIO IVAN AMARANTE DE SANTIAGO</p></td><td><p>JOAO NETO</p></td><td><p>PA-00007118</p></td><td><p>43.219,44</p></td><td><p>1.145,32</p></td></tr><tr><td><p>090.157.793-68</p></td><td><p>1630039497</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURILIO IVAN AMARANTE DE SANTIAGO</p></td><td><p>MAURILIO</p></td><td><p>PA-00007176</p></td><td><p>43.219,44</p></td><td><p>1.145,32</p></td></tr><tr><td><p>090.157.793-68</p></td><td><p>1630040878</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURILIO IVAN AMARANTE DE SANTIAGO</p></td><td><p>MAURILIO FILHO</p></td><td><p>PA-00006968</p></td><td><p>35.754,26</p></td><td><p>947,49</p></td></tr><tr><td><p>090.157.793-68</p></td><td><p>1630016853</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURILIO IVAN AMARANTE DE SANTIAGO</p></td><td><p>TERESA DE JESUS</p></td><td><p>PA-00006806</p></td><td><p>106.084,08</p></td><td><p>2.811,23</p></td></tr><tr><td><p>090.157.793-68</p></td><td><p>1610056558</p></td><td></td><td></td><td></td></tr><tr><td><p>THAIRO BARROSO BASTOS DE SANTIAGO</p></td><td><p>ANNA KAROLINE</p></td><td><p>CE-00011809</p></td><td><p>43.219,44</p></td><td><p>1.145,32</p></td></tr><tr><td><p>948.542.542-20</p></td><td><p>1610031237</p></td><td></td><td></td><td></td></tr><tr><td><p>THAIRO BARROSO BASTOS DE SANTIAGO</p></td><td><p>MARILIA SANTIAGO</p></td><td><p>PA-00007188</p></td><td><p>43.219,44</p></td><td><p>1.145,32</p></td></tr><tr><td><p>948.542.542-20</p></td><td><p>1630040886</p></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>32</p></td><td><p></p></td><td><p>1.536.790,84</p></td><td><p>40.724,98</p></td></tr></table>
+| Frota Pesqueira em Operação no Estado Pará - SINDICATO DOS PEQUENOS E MÉDIOS ARMADORES DE PESCA DOS ESTADOS DO PARA E AMAPÁ - SINDIPAM/PA |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| NOME DAS EMPRESAS - Nº do CNPJ ou CPF<br>Categoria: Pescador Profissional, Armador de Pesca ou Indústria | Nome do Barco<br>Nº do Título da Capitania dos Portos | Nº de Inscrição da Embarcação no R.G.P. M.P.A. | Previsão consumo Diesel no Período de março a dezembro (Litros) | Previsão de Valor (R$) |
+| ALYSSON MARTINS DE LIMA | ALYSSON | PA-00007140 | 43.219,44 | 1.145,32 |
+| 809.579.193-87 | 1630040304 |  |  |  |
+| ANTONIO CARLOS SOARES BORGES | ALAN I | PA-00131576 | 7.072,27 | 187,42 |
+| 397.526.742-91 | 210306190 |  |  |  |
+| ANTONIO CARLOS SOARES BORGES | ALAN III | PA-00131090 | 19.252,30 | 510,19 |
+| 397.526.742-91 | 210306203 |  |  |  |
+| ANTONIO CARLOS SOARES BORGES | ALAN IV | PA-00131110 | 17.680,68 | 468,54 |
+| 397.526.742-91 | 210318236 |  |  |  |
+| ANTONIO CARLOS SOARES BORGES | ALAN VI | PA-00131138 | 17.680,68 | 468,54 |
+| 397.526.742-91 | 210318295 |  |  |  |
+| ANTONIO CARLOS SOARES BORGES | ALAN VIII | PA-00095651 | 25.538,76 | 676,78 |
+| 397.526.742-91 | 210301341 |  |  |  |
+| ANTÔNIO XAVIER DE SOUZA | PITIA | PA-00006658 | 37.718,78 | 999,55 |
+| 731.454.593-68 | 1610028091 |  |  |  |
+| ANTÔNIO XAVIER DE SOUZA | ROCHELLE | PA-00006700 | 25.145,86 | 666,37 |
+| 731.454.593-68 | 1610041372 |  |  |  |
+| ANTÔNIO XAVIER DE SOUZA | SAMIRO PESCA I | AP-00224488 | 86.438,88 | 2.290,63 |
+| 731.454.593-68 | 220093300 |  |  |  |
+| FLAVIO PEREIRA DE LIMA | CRISTAL IV | CE-00114684 | 29.204,32 | 773,91 |
+| 218.561.333-20 | 1610056639 |  |  |  |
+| FLAVIO PEREIRA DE LIMA | CRISTAL V | CE-00115678 | 29.204,32 | 773,91 |
+| 218.561.333-20 | 1610055136 |  |  |  |
+| FLAVIO PEREIRA DE LIMA | CRISTAL VI | CE-00115680 | 35.500,03 | 940,75 |
+| 218.561.333-20 | 1610032217 |  |  |  |
+| FLAVIO PEREIRA DE LIMA | CRISTAL VII | CE-00115694 | 35.500,03 | 940,75 |
+| 218.561.333-20 | 1610028520 |  |  |  |
+| FRANCISCO MENDES RIBEIRO | ANA LUIZA | PA-00011747 | 44.791,06 | 1.186,96 |
+| 219.122.543-87 | 1630039942 |  |  |  |
+| FRANCISCO MENDES RIBEIRO | CAPITAO RIBEIRO II | PA-00141661 | 52.649,14 | 1.395,20 |
+| 219.122.543-87 | 1210111900 |  |  |  |
+| FRANCISCO MENDES RIBEIRO | KLYSTENNYS I | PA-00101887 | 27.110,38 | 718,43 |
+| 219.122.543-87 | 210297425 |  |  |  |
+| FRANCISCO MENDES RIBEIRO | NOVA VIDA COM JESUS III | PA-00095057 | 102.155,04 | 2.707,11 |
+| 219.122.543-87 | 210986506 |  |  |  |
+| FRANCISCO MENDES RIBEIRO | REGINALDO | PA-00101077 | 78.580,80 | 2.082,39 |
+| 219.122.543-87 | 1610050266 |  |  |  |
+| GILSON MARTINS GOMES | MILAGRES | PA-00011575 | 44.791,06 | 1.186,96 |
+| 435.274.343-72 | 1610056981 |  |  |  |
+| GILSON MARTINS GOMES | MILAGRES I | PA-00168355 | 62.864,64 | 1.665,91 |
+| 435.274.343-72 | 211000744 |  |  |  |
+| JOSÉ MARIA FERREIRA DOS SANTOS | CARLOS ALBERTO VI | PA-00101647 | 55.006,56 | 1.457,67 |
+| 244.206.543-68 | 1610053028 |  |  |  |
+| JOSÉ MARIA FERREIRA DOS SANTOS | JUANNY | PA-00006574 | 30.646,51 | 812,13 |
+| 244.206.543-68 | 210318767 |  |  |  |
+| JOSÉ MARIA FERREIRA DOS SANTOS | JUANY III | PA-00102429 | 86.438,88 | 2.290,63 |
+| 244.206.543-68 | 210297409 |  |  |  |
+| JOSÉ MARIA FERREIRA DOS SANTOS | JUANY IV | PA-00174596 | 70.722,72 | 1.874,15 |
+| 244.206.543-68 | 211002011 |  |  |  |
+| JOSÉ MARIA FERREIRA DOS SANTOS | JUANY V | PA-00207880 | 70.722,72 | 1.874,15 |
+| 244.206.543-68 | 211004456 |  |  |  |
+| JOSÉ MARIA FERREIRA DOS SANTOS | JUANY VI | AP-00230035 | 86.438,88 | 2.290,63 |
+| 244.206.543-68 | 220094039 |  |  |  |
+| MAURILIO IVAN AMARANTE DE SANTIAGO | JOAO NETO | PA-00007118 | 43.219,44 | 1.145,32 |
+| 090.157.793-68 | 1630039497 |  |  |  |
+| MAURILIO IVAN AMARANTE DE SANTIAGO | MAURILIO | PA-00007176 | 43.219,44 | 1.145,32 |
+| 090.157.793-68 | 1630040878 |  |  |  |
+| MAURILIO IVAN AMARANTE DE SANTIAGO | MAURILIO FILHO | PA-00006968 | 35.754,26 | 947,49 |
+| 090.157.793-68 | 1630016853 |  |  |  |
+| MAURILIO IVAN AMARANTE DE SANTIAGO | TERESA DE JESUS | PA-00006806 | 106.084,08 | 2.811,23 |
+| 090.157.793-68 | 1610056558 |  |  |  |
+| THAIRO BARROSO BASTOS DE SANTIAGO | ANNA KAROLINE | CE-00011809 | 43.219,44 | 1.145,32 |
+| 948.542.542-20 | 1610031237 |  |  |  |
+| THAIRO BARROSO BASTOS DE SANTIAGO | MARILIA SANTIAGO | PA-00007188 | 43.219,44 | 1.145,32 |
+| 948.542.542-20 | 1630040886 |  |  |  |
+| TOTAL | 32 |  | 1.536.790,84 | 40.724,98 |
 
 REGIÃO SUDESTE
 
-<table><tr></tr><tr><td><p>Frota Pesqueira em Operação no Estado Rio de Janeiro - COOPERATIVA DE PRODUTORES DA PESCA DE ANGRA DOS REIS LTDA - PROPESCAR/RJ</p></td></tr><tr><td><p>NOME DAS EMPRESAS - Nº do CNPJ ou CPF</p><p>Categoria: Pescador Profissional, Armador de Pesca ou Indústria</p></td><td><p>Nome do Barco</p><p>Nº do Título da Capitania dos Portos</p></td><td><p>Nº de Inscrição da Embarcação no R.G.P. M.P.A.</p></td><td><p>Previsão consumo Diesel no Período de março a dezembro (Litros)</p></td><td><p>Previsão de Valor (R$)</p></td></tr><tr><td><p>BENEDITO CARLOS GONÇALVES DE ANDRADE</p></td><td><p>PEQUENO BRUNO</p></td><td><p>RJ-00237107</p></td><td><p>47.191,82</p></td><td><p>1.127,88</p></td></tr><tr><td><p>568.273.267-72</p></td><td><p>3820097490</p></td><td></td><td></td><td></td></tr><tr><td><p>GELSON MARTINS</p></td><td><p>REI DAVI VI</p></td><td><p>RJ-00012275</p></td><td><p>57.625,92</p></td><td><p>1.377,26</p></td></tr><tr><td><p>427.871.067-49</p></td><td><p>4030195423</p></td><td></td><td></td><td></td></tr><tr><td><p>RICARDO GOMES LARA</p></td><td><p>RICARDO HENRIQUE I</p></td><td><p>RJ-00106577</p></td><td><p>50.846,40</p></td><td><p>1.215,23</p></td></tr><tr><td><p>613.365.647-68</p></td><td><p>4030133258</p></td><td></td><td></td><td></td></tr><tr><td><p>WILSON SERAFIM DOS REIS</p></td><td><p>ABRIGO DOS REIS I</p></td><td><p>RJ-00012187</p></td><td><p>57.625,92</p></td><td><p>1.377,26</p></td></tr><tr><td><p>233.174.267-72</p></td><td><p>3820053361</p></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>04</p></td><td><p></p></td><td><p>213.290,06</p></td><td><p>5.097,63</p></td></tr></table>
+| Frota Pesqueira em Operação no Estado Rio de Janeiro - COOPERATIVA DE PRODUTORES DA PESCA DE ANGRA DOS REIS LTDA - PROPESCAR/RJ |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| NOME DAS EMPRESAS - Nº do CNPJ ou CPF<br>Categoria: Pescador Profissional, Armador de Pesca ou Indústria | Nome do Barco<br>Nº do Título da Capitania dos Portos | Nº de Inscrição da Embarcação no R.G.P. M.P.A. | Previsão consumo Diesel no Período de março a dezembro (Litros) | Previsão de Valor (R$) |
+| BENEDITO CARLOS GONÇALVES DE ANDRADE | PEQUENO BRUNO | RJ-00237107 | 47.191,82 | 1.127,88 |
+| 568.273.267-72 | 3820097490 |  |  |  |
+| GELSON MARTINS | REI DAVI VI | RJ-00012275 | 57.625,92 | 1.377,26 |
+| 427.871.067-49 | 4030195423 |  |  |  |
+| RICARDO GOMES LARA | RICARDO HENRIQUE I | RJ-00106577 | 50.846,40 | 1.215,23 |
+| 613.365.647-68 | 4030133258 |  |  |  |
+| WILSON SERAFIM DOS REIS | ABRIGO DOS REIS I | RJ-00012187 | 57.625,92 | 1.377,26 |
+| 233.174.267-72 | 3820053361 |  |  |  |
+| TOTAL | 04 |  | 213.290,06 | 5.097,63 |
 
-<table><tr></tr><tr><td><p>Frota Pesqueira em Operação no Estado Rio de Janeiro - SINDICATO DOS ARMADORES DE PESCA DO ESTADO DO RIO DE JANEIRO - SAPERJ/RJ</p></td></tr><tr><td><p>NOME DAS EMPRESAS - Nº do CNPJ ou CPF</p><p>Categoria: Pescador Profissional, Armador de Pesca ou Indústria</p></td><td><p>Nome do Barco</p><p>Nº do Título da Capitania dos Portos</p></td><td><p>Nº de Inscrição da Embarcação no R.G.P. M.P.A.</p></td><td><p>Previsão consumo Diesel no Período de março a dezembro (Litros)</p></td><td><p>Previsão de Valor (R$)</p></td></tr><tr><td><p>AMANDA ALVES DE ALMEIDA MUJO</p></td><td><p>J.P. LOPES</p></td><td><p>RJ-00038217</p></td><td><p>154.445,94</p></td><td><p>3.691,26</p></td></tr><tr><td><p>022.332.787-55</p></td><td><p>3810168114</p></td><td></td><td></td><td></td></tr><tr><td><p>AMÉRICO FILIPE RAMOS E OUTRA</p></td><td><p>ANGA III</p></td><td><p>RJ-00003678</p></td><td><p>185.907,15</p></td><td><p>4.443,18</p></td></tr><tr><td><p>319.433.577-49</p></td><td><p>3810395382</p></td><td></td><td></td><td></td></tr><tr><td><p>AMÉRICO FILIPE RAMOS E OUTRA</p></td><td><p>SÃO JOSÉ R</p></td><td><p>SC-00009230</p></td><td><p>166.458,40</p></td><td><p>3.978,36</p></td></tr><tr><td><p>319.433.577-49</p></td><td><p>4010555777</p></td><td></td><td></td><td></td></tr><tr><td><p>AMÉRICO FILIPE RAMOS E OUTRA</p></td><td><p>VÔ JOÃO</p></td><td><p>RJ-00038729</p></td><td><p>185.907,15</p></td><td><p>4.443,18</p></td></tr><tr><td><p>319.433.577-49</p></td><td><p>3810395421</p></td><td></td><td></td><td></td></tr><tr><td><p>ANDERSON SETUBAL DOS SANTOS</p></td><td><p>IMPERADOR</p></td><td><p>SC-00009918</p></td><td><p>137.285,28</p></td><td><p>3.281,12</p></td></tr><tr><td><p>104.023.787-84</p></td><td><p>4010126477</p></td><td></td><td></td><td></td></tr><tr><td><p>ANDERSON SETUBAL DOS SANTOS</p></td><td><p>SETUBAL DE LIMA</p></td><td><p>SC-00009848</p></td><td><p>188.767,26</p></td><td><p>4.511,54</p></td></tr><tr><td><p>104.023.787-84</p></td><td><p>4010223189</p></td><td></td><td></td><td></td></tr><tr><td><p>ANIBAL RODRIGUES DE SOUSA</p></td><td><p>CARINHOSO</p></td><td><p>SP-00004314</p></td><td><p>87.519,37</p></td><td><p>2.091,71</p></td></tr><tr><td><p>869.506.907-97</p></td><td><p>4010315423</p></td><td></td><td></td><td></td></tr><tr><td><p>AURELINO COTA DOS SANTOS</p></td><td><p>VALENTE DE DAVI I</p></td><td><p>SC-00009216</p></td><td><p>171.606,60</p></td><td><p>4.101,40</p></td></tr><tr><td><p>415.410.909-00</p></td><td><p>4430067317</p></td><td></td><td></td><td></td></tr><tr><td><p>EDUARDO DE FARIA MIRANDA</p></td><td><p>JOSÉ ALMIR I</p></td><td><p>RJ-00093817</p></td><td><p>201.351,74</p></td><td><p>4.812,31</p></td></tr><tr><td><p>836.443.007-63</p></td><td><p>4010137657</p></td><td></td><td></td><td></td></tr><tr><td><p>FERNANDO DOIN DE ABREU FILGUEIRAS E OUTROS</p></td><td><p>ISAMAR III</p></td><td><p>RJ-00003558</p></td><td><p>183.047,04</p></td><td><p>4.374,82</p></td></tr><tr><td><p>012.467.107-14</p></td><td><p>3810236781</p></td><td></td><td></td><td></td></tr><tr><td><p>FERNANDO DOIN DE ABREU FILGUEIRAS E OUTROS</p></td><td><p>ISAMAR V</p></td><td><p>RJ-00003578</p></td><td><p>205.927,92</p></td><td><p>4.921,68</p></td></tr><tr><td><p>012.467.107-14</p></td><td><p>3810339032</p></td><td></td><td></td><td></td></tr><tr><td><p>FERNANDO DOIN DE ABREU FILGUEIRAS E OUTROS</p></td><td><p>LUCIANA ANDRADE</p></td><td><p>RJ-00004554</p></td><td><p>154.445,94</p></td><td><p>3.691,26</p></td></tr><tr><td><p>012.467.107-14</p></td><td><p>4010555700</p></td><td></td><td></td><td></td></tr><tr><td><p>GERALDO LOUZANO PEIXOTO DE ALENCAR</p></td><td><p>RIO AMAZONAS I</p></td><td><p>RJ-00103155</p></td><td><p>108.684,18</p></td><td><p>2.597,55</p></td></tr><tr><td><p>010.509.977-51</p></td><td><p>4430079692</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ ANTÔNIO TEIXEIRA DE SOUZA</p></td><td><p>DONA ÂNGELA</p></td><td><p>RJ-00038089</p></td><td><p>185.907,15</p></td><td><p>4.443,18</p></td></tr><tr><td><p>325.704.577-87</p></td><td><p>4430041849</p></td><td></td><td></td><td></td></tr><tr><td><p>LEONARDO TOMAZ MARQUES TORRES</p></td><td><p>MARQUES TORRES III</p></td><td><p>RJ-00004418</p></td><td><p>185.907,15</p></td><td><p>4.443,18</p></td></tr><tr><td><p>334.365.257-15</p></td><td><p>4010416246</p></td><td></td><td></td><td></td></tr><tr><td><p>LUIZ ANTÔNIO PAULINO COELHO DE CAMPOS</p></td><td><p>ONDA AZUL</p></td><td><p>RJ-00005754</p></td><td><p>152.729,87</p></td><td><p>3.650,24</p></td></tr><tr><td><p>404.665.587-91</p></td><td><p>4610040123</p></td><td></td><td></td><td></td></tr><tr><td><p>MARCELO MONTEIRO DE SOUZA</p></td><td><p>MATRIX A</p></td><td><p>SC-00013247</p></td><td><p>233.957,00</p></td><td><p>5.591,57</p></td></tr><tr><td><p>078.940.357-93</p></td><td><p>4430117942</p></td><td></td><td></td><td></td></tr><tr><td><p>MARIA DAS DORES DA SILVA RAMOS</p></td><td><p>MAR DA PÓVOA</p></td><td><p>RJ-00038279</p></td><td><p>214.508,25</p></td><td><p>5.126,75</p></td></tr><tr><td><p>329.503.497-49</p></td><td><p>3810458376</p></td><td></td><td></td><td></td></tr><tr><td><p>MARIA DAS DORES DA SILVA RAMOS</p></td><td><p>PORTO VITORIA</p></td><td><p>RJ-00038399</p></td><td><p>137.285,28</p></td><td><p>3.281,12</p></td></tr><tr><td><p>329.503.497-49</p></td><td><p>210176695</p></td><td></td><td></td><td></td></tr><tr><td><p>MOACIR BENEVIDES</p></td><td><p>POLYANNA I</p></td><td><p>RJ-00003854</p></td><td><p>74.651,76</p></td><td><p>1.784,18</p></td></tr><tr><td><p>730.344.607-91</p></td><td><p>4010056061</p></td><td></td><td></td><td></td></tr><tr><td><p>NIVERO FERNANDO AMENDOLA E OUTRO</p></td><td><p>COSTA AMENDOLA</p></td><td><p>SC-00010899</p></td><td><p>165.886,38</p></td><td><p>3.964,68</p></td></tr><tr><td><p>082.851.787-81</p></td><td><p>4430078661</p></td><td></td><td></td><td></td></tr><tr><td><p>NIVERO FERNANDO AMENDOLA E OUTRO</p></td><td><p>COSTA AMENDOLA I</p></td><td><p>SC-00010717</p></td><td><p>134.425,17</p></td><td><p>3.212,76</p></td></tr><tr><td><p>082.851.787-81</p></td><td><p>4430082031</p></td><td></td><td></td><td></td></tr><tr><td><p>NIVERO FERNANDO AMENDOLA E OUTRO</p></td><td><p>COSTA AMENDOLA II</p></td><td><p>SC-00010205</p></td><td><p>171.606,60</p></td><td><p>4.101,40</p></td></tr><tr><td><p>082.851.787-81</p></td><td><p>4430067333</p></td><td></td><td></td><td></td></tr><tr><td><p>ONACY DOS SANTOS FARIAS</p></td><td><p>CARLOS VIEIRA</p></td><td><p>RJ-00003438</p></td><td><p>55.006,56</p></td><td><p>1.314,66</p></td></tr><tr><td><p>853.193.687-04</p></td><td><p>3810211729</p></td><td></td><td></td><td></td></tr><tr><td><p>PAULO RENATO DE ANDRADE</p></td><td><p>NATALIA STRAUCH</p></td><td><p>RJ-00004518</p></td><td><p>166.458,40</p></td><td><p>3.978,36</p></td></tr><tr><td><p>800.881.397-00</p></td><td><p>4010555530</p></td><td></td><td></td><td></td></tr><tr><td><p>REGINALDO SOARES CÂMARA</p></td><td><p>BOLIVAR IV</p></td><td><p>RJ-00004160</p></td><td><p>140.520,96</p></td><td><p>3.358,45</p></td></tr><tr><td><p>845.386.437-34</p></td><td><p>4010198109</p></td><td></td><td></td><td></td></tr><tr><td><p>REGINALDO SOARES CÂMARA</p></td><td><p>FUNELLI</p></td><td><p>RJ-00005254</p></td><td><p>165.886,38</p></td><td><p>3.964,68</p></td></tr><tr><td><p>845.386.437-34</p></td><td><p>4430078084</p></td><td></td><td></td><td></td></tr><tr><td><p>REGINALDO SOARES CÂMARA</p></td><td><p>PS 101</p></td><td><p>RJ-00005586</p></td><td><p>165.886,38</p></td><td><p>3.964,68</p></td></tr><tr><td><p>845.386.437-34</p></td><td><p>4430112908</p></td><td></td><td></td><td></td></tr><tr><td><p>REINALDO JUNIOR FONSECA DE ALMEIDA MUJO</p></td><td><p>CALAMAI II</p></td><td><p>RJ-00170394</p></td><td><p>165.886,38</p></td><td><p>3.964,68</p></td></tr><tr><td><p>084.378.207-23</p></td><td><p>3810447056</p></td><td></td><td></td><td></td></tr><tr><td><p>REINALDO JUNIOR FONSECA DE ALMEIDA MUJO</p></td><td><p>CHARMOSO</p></td><td><p>RJ-00094105</p></td><td><p>191.627,37</p></td><td><p>4.579,89</p></td></tr><tr><td><p>084.378.207-23</p></td><td><p>4010133741</p></td><td></td><td></td><td></td></tr><tr><td><p>RICARDO SOARES CÂMARA</p></td><td><p>SENHORA DO MAR</p></td><td><p>RJ-00038565</p></td><td><p>137.285,28</p></td><td><p>3.281,12</p></td></tr><tr><td><p>639.431.077-87</p></td><td><p>3810057932</p></td><td></td><td></td><td></td></tr><tr><td><p>SEBASTIÃO FILIPE RAMOS</p></td><td><p>AURITA II</p></td><td><p>RJ-00107215</p></td><td><p>228.808,80</p></td><td><p>5.468,53</p></td></tr><tr><td><p>346.494.257-00</p></td><td><p>3810195235</p></td><td></td><td></td><td></td></tr><tr><td><p>SEBASTIÃO FILIPE RAMOS</p></td><td><p>DAIANA II</p></td><td><p>RJ-00005768</p></td><td><p>137.285,28</p></td><td><p>3.281,12</p></td></tr><tr><td><p>346.494.257-00</p></td><td><p>4610040131</p></td><td></td><td></td><td></td></tr><tr><td><p>SERGIO DA COSTA</p></td><td><p>PORTO FELIZ</p></td><td><p>RJ-00004088</p></td><td><p>165.886,38</p></td><td><p>3.964,68</p></td></tr><tr><td><p>766.998.469-49</p></td><td><p>4010147342</p></td><td></td><td></td><td></td></tr><tr><td><p>SERGIO DA COSTA</p></td><td><p>PORTO FELIZ I</p></td><td><p>SC-00149035</p></td><td><p>185.907,15</p></td><td><p>4.443,18</p></td></tr><tr><td><p>766.998.469-49</p></td><td><p>1610055357</p></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>35</p></td><td><p></p></td><td><p>5.694.663,90</p></td><td><p>136.102,46</p></td></tr></table>
+| Frota Pesqueira em Operação no Estado Rio de Janeiro - SINDICATO DOS ARMADORES DE PESCA DO ESTADO DO RIO DE JANEIRO - SAPERJ/RJ |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| NOME DAS EMPRESAS - Nº do CNPJ ou CPF<br>Categoria: Pescador Profissional, Armador de Pesca ou Indústria | Nome do Barco<br>Nº do Título da Capitania dos Portos | Nº de Inscrição da Embarcação no R.G.P. M.P.A. | Previsão consumo Diesel no Período de março a dezembro (Litros) | Previsão de Valor (R$) |
+| AMANDA ALVES DE ALMEIDA MUJO | J.P. LOPES | RJ-00038217 | 154.445,94 | 3.691,26 |
+| 022.332.787-55 | 3810168114 |  |  |  |
+| AMÉRICO FILIPE RAMOS E OUTRA | ANGA III | RJ-00003678 | 185.907,15 | 4.443,18 |
+| 319.433.577-49 | 3810395382 |  |  |  |
+| AMÉRICO FILIPE RAMOS E OUTRA | SÃO JOSÉ R | SC-00009230 | 166.458,40 | 3.978,36 |
+| 319.433.577-49 | 4010555777 |  |  |  |
+| AMÉRICO FILIPE RAMOS E OUTRA | VÔ JOÃO | RJ-00038729 | 185.907,15 | 4.443,18 |
+| 319.433.577-49 | 3810395421 |  |  |  |
+| ANDERSON SETUBAL DOS SANTOS | IMPERADOR | SC-00009918 | 137.285,28 | 3.281,12 |
+| 104.023.787-84 | 4010126477 |  |  |  |
+| ANDERSON SETUBAL DOS SANTOS | SETUBAL DE LIMA | SC-00009848 | 188.767,26 | 4.511,54 |
+| 104.023.787-84 | 4010223189 |  |  |  |
+| ANIBAL RODRIGUES DE SOUSA | CARINHOSO | SP-00004314 | 87.519,37 | 2.091,71 |
+| 869.506.907-97 | 4010315423 |  |  |  |
+| AURELINO COTA DOS SANTOS | VALENTE DE DAVI I | SC-00009216 | 171.606,60 | 4.101,40 |
+| 415.410.909-00 | 4430067317 |  |  |  |
+| EDUARDO DE FARIA MIRANDA | JOSÉ ALMIR I | RJ-00093817 | 201.351,74 | 4.812,31 |
+| 836.443.007-63 | 4010137657 |  |  |  |
+| FERNANDO DOIN DE ABREU FILGUEIRAS E OUTROS | ISAMAR III | RJ-00003558 | 183.047,04 | 4.374,82 |
+| 012.467.107-14 | 3810236781 |  |  |  |
+| FERNANDO DOIN DE ABREU FILGUEIRAS E OUTROS | ISAMAR V | RJ-00003578 | 205.927,92 | 4.921,68 |
+| 012.467.107-14 | 3810339032 |  |  |  |
+| FERNANDO DOIN DE ABREU FILGUEIRAS E OUTROS | LUCIANA ANDRADE | RJ-00004554 | 154.445,94 | 3.691,26 |
+| 012.467.107-14 | 4010555700 |  |  |  |
+| GERALDO LOUZANO PEIXOTO DE ALENCAR | RIO AMAZONAS I | RJ-00103155 | 108.684,18 | 2.597,55 |
+| 010.509.977-51 | 4430079692 |  |  |  |
+| JOSÉ ANTÔNIO TEIXEIRA DE SOUZA | DONA ÂNGELA | RJ-00038089 | 185.907,15 | 4.443,18 |
+| 325.704.577-87 | 4430041849 |  |  |  |
+| LEONARDO TOMAZ MARQUES TORRES | MARQUES TORRES III | RJ-00004418 | 185.907,15 | 4.443,18 |
+| 334.365.257-15 | 4010416246 |  |  |  |
+| LUIZ ANTÔNIO PAULINO COELHO DE CAMPOS | ONDA AZUL | RJ-00005754 | 152.729,87 | 3.650,24 |
+| 404.665.587-91 | 4610040123 |  |  |  |
+| MARCELO MONTEIRO DE SOUZA | MATRIX A | SC-00013247 | 233.957,00 | 5.591,57 |
+| 078.940.357-93 | 4430117942 |  |  |  |
+| MARIA DAS DORES DA SILVA RAMOS | MAR DA PÓVOA | RJ-00038279 | 214.508,25 | 5.126,75 |
+| 329.503.497-49 | 3810458376 |  |  |  |
+| MARIA DAS DORES DA SILVA RAMOS | PORTO VITORIA | RJ-00038399 | 137.285,28 | 3.281,12 |
+| 329.503.497-49 | 210176695 |  |  |  |
+| MOACIR BENEVIDES | POLYANNA I | RJ-00003854 | 74.651,76 | 1.784,18 |
+| 730.344.607-91 | 4010056061 |  |  |  |
+| NIVERO FERNANDO AMENDOLA E OUTRO | COSTA AMENDOLA | SC-00010899 | 165.886,38 | 3.964,68 |
+| 082.851.787-81 | 4430078661 |  |  |  |
+| NIVERO FERNANDO AMENDOLA E OUTRO | COSTA AMENDOLA I | SC-00010717 | 134.425,17 | 3.212,76 |
+| 082.851.787-81 | 4430082031 |  |  |  |
+| NIVERO FERNANDO AMENDOLA E OUTRO | COSTA AMENDOLA II | SC-00010205 | 171.606,60 | 4.101,40 |
+| 082.851.787-81 | 4430067333 |  |  |  |
+| ONACY DOS SANTOS FARIAS | CARLOS VIEIRA | RJ-00003438 | 55.006,56 | 1.314,66 |
+| 853.193.687-04 | 3810211729 |  |  |  |
+| PAULO RENATO DE ANDRADE | NATALIA STRAUCH | RJ-00004518 | 166.458,40 | 3.978,36 |
+| 800.881.397-00 | 4010555530 |  |  |  |
+| REGINALDO SOARES CÂMARA | BOLIVAR IV | RJ-00004160 | 140.520,96 | 3.358,45 |
+| 845.386.437-34 | 4010198109 |  |  |  |
+| REGINALDO SOARES CÂMARA | FUNELLI | RJ-00005254 | 165.886,38 | 3.964,68 |
+| 845.386.437-34 | 4430078084 |  |  |  |
+| REGINALDO SOARES CÂMARA | PS 101 | RJ-00005586 | 165.886,38 | 3.964,68 |
+| 845.386.437-34 | 4430112908 |  |  |  |
+| REINALDO JUNIOR FONSECA DE ALMEIDA MUJO | CALAMAI II | RJ-00170394 | 165.886,38 | 3.964,68 |
+| 084.378.207-23 | 3810447056 |  |  |  |
+| REINALDO JUNIOR FONSECA DE ALMEIDA MUJO | CHARMOSO | RJ-00094105 | 191.627,37 | 4.579,89 |
+| 084.378.207-23 | 4010133741 |  |  |  |
+| RICARDO SOARES CÂMARA | SENHORA DO MAR | RJ-00038565 | 137.285,28 | 3.281,12 |
+| 639.431.077-87 | 3810057932 |  |  |  |
+| SEBASTIÃO FILIPE RAMOS | AURITA II | RJ-00107215 | 228.808,80 | 5.468,53 |
+| 346.494.257-00 | 3810195235 |  |  |  |
+| SEBASTIÃO FILIPE RAMOS | DAIANA II | RJ-00005768 | 137.285,28 | 3.281,12 |
+| 346.494.257-00 | 4610040131 |  |  |  |
+| SERGIO DA COSTA | PORTO FELIZ | RJ-00004088 | 165.886,38 | 3.964,68 |
+| 766.998.469-49 | 4010147342 |  |  |  |
+| SERGIO DA COSTA | PORTO FELIZ I | SC-00149035 | 185.907,15 | 4.443,18 |
+| 766.998.469-49 | 1610055357 |  |  |  |
+| TOTAL | 35 |  | 5.694.663,90 | 136.102,46 |
 
 Leia-se:
 
 REGIÃO NORTE
 
-<table><tr></tr><tr><td><p>Frota Pesqueira em Operação no Estado Pará - COOPERATIVA MISTA DE PESCA E AQUICULTURA DA REGIÃO DO SALGADO - COOMPESCAR/PA</p></td></tr><tr><td><p>NOME DAS EMPRESAS - Nº do CNPJ ou CPF</p><p>Categoria: Pescador Profissional, Armador de Pesca ou Indústria</p></td><td><p>Nome do Barco</p><p>Nº do Título da Capitania dos Portos</p></td><td><p>Nº de Inscrição da Embarcação no R.G.P. M.P.A.</p></td><td><p>Previsão consumo Diesel no Período de março a dezembro (Litros)</p></td><td><p>Previsão de Valor (R$)</p></td></tr><tr><td><p>AUGUSTO CARLOS SIMIÃO REBOUÇAS</p></td><td><p>ANNABEL</p></td><td><p>PA-00270557</p></td><td><p>51.077,52</p></td><td><p>1.353,55</p></td></tr><tr><td><p>818.207.393-68</p></td><td><p>211014753</p></td><td></td><td></td><td></td></tr><tr><td><p>CLEDILTON CONCEIÇÃO SOARES</p></td><td><p>MORGANA I</p></td><td><p>PA-00021706</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>088.199.123-68</p></td><td><p>1610047745</p></td><td></td><td></td><td></td></tr><tr><td><p>CLEDILTON CONCEIÇÃO SOARES</p></td><td><p>MORGANA III</p></td><td><p>PA-00021718</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>088.199.123-68</p></td><td><p>1210109875</p></td><td></td><td></td><td></td></tr><tr><td><p>CLEDILTON CONCEIÇÃO SOARES</p></td><td><p>MORGANA IV</p></td><td><p>PA-00098727</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>088.199.123-68</p></td><td><p>1210115956</p></td><td></td><td></td><td></td></tr><tr><td><p>CLEDILTON CONCEIÇÃO SOARES</p></td><td><p>MORGANA V</p></td><td><p>PA-00098739</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>088.199.123-68</p></td><td><p>1210115247</p></td><td></td><td></td><td></td></tr><tr><td><p>D A BURLE PESCADOS IMP E EXP EIRELI - ME</p></td><td><p>FORT IX</p></td><td><p>PA-00000198</p></td><td><p>194.487,48</p></td><td><p>5.153,92</p></td></tr><tr><td><p>23.811.489/0001-87</p></td><td><p>4430054525</p></td><td></td><td></td><td></td></tr><tr><td><p>D A BURLE PESCADOS IMP E EXP EIRELI - ME</p></td><td><p>FORT XI</p></td><td><p>PA-00000170</p></td><td><p>191.627,37</p></td><td><p>5.078,13</p></td></tr><tr><td><p>23.811.489/0001-87</p></td><td><p>4030071716</p></td><td></td><td></td><td></td></tr><tr><td><p>DEUSELITA VERAS DOS SANTOS</p></td><td><p>ATOS I</p></td><td><p>PA-00095449</p></td><td><p>89.975,02</p></td><td><p>2.384,34</p></td></tr><tr><td><p>416.551.093-91</p></td><td><p>1630038288</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO GERRY CAVALCANTE</p></td><td><p>DEUS E MAIS I</p></td><td><p>PA-00007168</p></td><td><p>34.575,55</p></td><td><p>916,25</p></td></tr><tr><td><p>423.455.373-53</p></td><td><p>1630040819</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO GERRY CAVALCANTE</p></td><td><p>DEUS É MAIS II</p></td><td><p>PA-00135580</p></td><td><p>15.716,16</p></td><td><p>416,48</p></td></tr><tr><td><p>423.455.373-53</p></td><td><p>210314915</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO GERRY CAVALCANTE</p></td><td><p>DEUS É MAIS III</p></td><td><p>PA-00011599</p></td><td><p>26.717,47</p></td><td><p>708,01</p></td></tr><tr><td><p>423.455.373-53</p></td><td><p>210301856</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO GERRY CAVALCANTE</p></td><td><p>DEUS É MAIS IV</p></td><td><p>CE-00007070</p></td><td><p>43.219,44</p></td><td><p>1.145,32</p></td></tr><tr><td><p>423.455.373-53</p></td><td><p>1630039195</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO GERRY CAVALCANTE</p></td><td><p>DEUS E MAIS V</p></td><td><p>PA-00011561</p></td><td><p>106.084,08</p></td><td><p>2.811,23</p></td></tr><tr><td><p>423.455.373-53</p></td><td><p>210284030</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO GERRY CAVALCANTE</p></td><td><p>DEUS É MAIS VI</p></td><td><p>PA-00011549</p></td><td><p>70.722,72</p></td><td><p>1.874,15</p></td></tr><tr><td><p>423.455.373-53</p></td><td><p>210308371</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO GERRY CAVALCANTE</p></td><td><p>ESPERANÇA DE DEUS I</p></td><td><p>PA-00109975</p></td><td><p>17.680,68</p></td><td><p>468,54</p></td></tr><tr><td><p>423.455.373-53</p></td><td><p>210993448</p></td><td></td><td></td><td></td></tr><tr><td><p>GENIVAR GOMES FERREIRA</p></td><td><p>ANNA KAROLINE I</p></td><td><p>PA-00007258</p></td><td><p>32.218,13</p></td><td><p>853,78</p></td></tr><tr><td><p>263.835.353-15</p></td><td><p>1630041211</p></td><td></td><td></td><td></td></tr><tr><td><p>HARISON AUGUSTO MARTINS GAMA</p></td><td><p>JESUS É AMIGO IV</p></td><td><p>PA-00194988</p></td><td><p>72.687,24</p></td><td><p>1.926,21</p></td></tr><tr><td><p>972.223.562-15</p></td><td><p>211003662</p></td><td></td><td></td><td></td></tr><tr><td><p>HARISON AUGUSTO MARTINS GAMA</p></td><td><p>JESUS É AMIGO V</p></td><td><p>PA-00242926</p></td><td><p>84.474,36</p></td><td><p>2.238,57</p></td></tr><tr><td><p>972.223.562-15</p></td><td><p>211007838</p></td><td></td><td></td><td></td></tr><tr><td><p>J A COMERCIO DE PESCADOS LTDA</p></td><td><p>CIBRADEP IX</p></td><td><p>PA-00000036</p></td><td><p>243.109,35</p></td><td><p>6.442,40</p></td></tr><tr><td><p>17.490.238/0001-45</p></td><td><p>210180871</p></td><td></td><td></td><td></td></tr><tr><td><p>J A COMERCIO DE PESCADOS LTDA</p></td><td><p>CIBRADEP VII</p></td><td><p>PA-00000048</p></td><td><p>243.109,35</p></td><td><p>6.442,40</p></td></tr><tr><td><p>17.490.238/0001-45</p></td><td><p>210180595</p></td><td></td><td></td><td></td></tr><tr><td><p>J A COMERCIO DE PESCADOS LTDA</p></td><td><p>CIBRADEP VIII</p></td><td><p>PA-00000050</p></td><td><p>243.109,35</p></td><td><p>6.442,40</p></td></tr><tr><td><p>17.490.238/0001-45</p></td><td><p>210180480</p></td><td></td><td></td><td></td></tr><tr><td><p>J. S. DE FREITAS JUNIOR PESCADOS - ME</p></td><td><p>ALICIA</p></td><td><p>PA-00311328</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>27.058.865/0001-65</p></td><td><p>211029114</p></td><td></td><td></td><td></td></tr><tr><td><p>J. S. DE FREITAS JUNIOR PESCADOS - ME</p></td><td><p>MELLINA</p></td><td><p>PA-00301717</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>27.058.865/0001-65</p></td><td><p>211014141</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSE GUILHERME FILHO</p></td><td><p>ICEBERG I</p></td><td><p>PA-00011817</p></td><td><p>30.646,51</p></td><td><p>812,13</p></td></tr><tr><td><p>429.580.833-49</p></td><td><p>1610056591</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSE VALDEMIR BESERRA DA COSTA</p></td><td><p>PROSPERIDADE I</p></td><td><p>PA-00208128</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>992.020.423-49</p></td><td><p>211005339</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ SIMÃO DE FREITAS JÚNIOR</p></td><td><p>F - JUNIOR</p></td><td><p>CE-00019707</p></td><td><p>26.957,84</p></td><td><p>714,38</p></td></tr><tr><td><p>040.161.183-36</p></td><td><p>1610037723</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ SIMÃO DE FREITAS JÚNIOR</p></td><td><p>REBOUÇAS - JR</p></td><td><p>CE-00023466</p></td><td><p>19.095,13</p></td><td><p>506,02</p></td></tr><tr><td><p>040.161.183-36</p></td><td><p>1620018489</p></td><td></td><td></td><td></td></tr><tr><td><p>JOÃO FELLIPE DE SOUSA ABDON</p></td><td><p>GELEIRA AJURUTEUA</p></td><td><p>PA-00006320</p></td><td><p>86.438,88</p></td><td><p>2.290,63</p></td></tr><tr><td><p>948.100.952-15</p></td><td><p>210284048</p></td><td></td><td></td><td></td></tr><tr><td><p>JOÃO FELLIPE DE SOUSA ABDON</p></td><td><p>GELEIRA AJURUTEUA II</p></td><td><p>PA-00006468</p></td><td><p>27.110,38</p></td><td><p>718,42</p></td></tr><tr><td><p>948.100.952-15</p></td><td><p>210302135</p></td><td></td><td></td><td></td></tr><tr><td><p>JOÃO FELLIPE DE SOUSA ABDON</p></td><td><p>GELEIRA AJURUTEUA III</p></td><td><p>PA-00047348</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>948.100.952-15</p></td><td><p>210306335</p></td><td></td><td></td><td></td></tr><tr><td><p>KATIA MARIA RISUENHO ABDON</p></td><td><p>NOVA VIDA COM JESUS IV</p></td><td><p>PA-00011695</p></td><td><p>12.965,83</p></td><td><p>343,59</p></td></tr><tr><td><p>329.893.932-34</p></td><td><p>210306289</p></td><td></td><td></td><td></td></tr><tr><td><p>KATIA MARIA RISUENHO ABDON</p></td><td><p>PATO FILHO I</p></td><td><p>PA-00011669</p></td><td><p>43.219,44</p></td><td><p>1.145,32</p></td></tr><tr><td><p>329.893.932-34</p></td><td><p>1630039861</p></td><td></td><td></td><td></td></tr><tr><td><p>LIDUINO MIGUEL DA SILVA</p></td><td><p>AUDAIR I</p></td><td><p>PA-00103807</p></td><td><p>78.580,80</p></td><td><p>2.082,39</p></td></tr><tr><td><p>228.767.823-91</p></td><td><p>210302127</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>BAILIQUE</p></td><td><p>PA-00105055</p></td><td><p>117.871,20</p></td><td><p>3.123,59</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210987171</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>CLEBER LAMAS</p></td><td><p>PA-00134626</p></td><td><p>40.469,11</p></td><td><p>1.072,43</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210231513</p></td><td></td><td></td><td></td></tr></table>
+| Frota Pesqueira em Operação no Estado Pará - COOPERATIVA MISTA DE PESCA E AQUICULTURA DA REGIÃO DO SALGADO - COOMPESCAR/PA |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| NOME DAS EMPRESAS - Nº do CNPJ ou CPF<br>Categoria: Pescador Profissional, Armador de Pesca ou Indústria | Nome do Barco<br>Nº do Título da Capitania dos Portos | Nº de Inscrição da Embarcação no R.G.P. M.P.A. | Previsão consumo Diesel no Período de março a dezembro (Litros) | Previsão de Valor (R$) |
+| AUGUSTO CARLOS SIMIÃO REBOUÇAS | ANNABEL | PA-00270557 | 51.077,52 | 1.353,55 |
+| 818.207.393-68 | 211014753 |  |  |  |
+| CLEDILTON CONCEIÇÃO SOARES | MORGANA I | PA-00021706 | 44.791,06 | 1.186,96 |
+| 088.199.123-68 | 1610047745 |  |  |  |
+| CLEDILTON CONCEIÇÃO SOARES | MORGANA III | PA-00021718 | 44.791,06 | 1.186,96 |
+| 088.199.123-68 | 1210109875 |  |  |  |
+| CLEDILTON CONCEIÇÃO SOARES | MORGANA IV | PA-00098727 | 44.791,06 | 1.186,96 |
+| 088.199.123-68 | 1210115956 |  |  |  |
+| CLEDILTON CONCEIÇÃO SOARES | MORGANA V | PA-00098739 | 44.791,06 | 1.186,96 |
+| 088.199.123-68 | 1210115247 |  |  |  |
+| D A BURLE PESCADOS IMP E EXP EIRELI - ME | FORT IX | PA-00000198 | 194.487,48 | 5.153,92 |
+| 23.811.489/0001-87 | 4430054525 |  |  |  |
+| D A BURLE PESCADOS IMP E EXP EIRELI - ME | FORT XI | PA-00000170 | 191.627,37 | 5.078,13 |
+| 23.811.489/0001-87 | 4030071716 |  |  |  |
+| DEUSELITA VERAS DOS SANTOS | ATOS I | PA-00095449 | 89.975,02 | 2.384,34 |
+| 416.551.093-91 | 1630038288 |  |  |  |
+| FRANCISCO GERRY CAVALCANTE | DEUS E MAIS I | PA-00007168 | 34.575,55 | 916,25 |
+| 423.455.373-53 | 1630040819 |  |  |  |
+| FRANCISCO GERRY CAVALCANTE | DEUS É MAIS II | PA-00135580 | 15.716,16 | 416,48 |
+| 423.455.373-53 | 210314915 |  |  |  |
+| FRANCISCO GERRY CAVALCANTE | DEUS É MAIS III | PA-00011599 | 26.717,47 | 708,01 |
+| 423.455.373-53 | 210301856 |  |  |  |
+| FRANCISCO GERRY CAVALCANTE | DEUS É MAIS IV | CE-00007070 | 43.219,44 | 1.145,32 |
+| 423.455.373-53 | 1630039195 |  |  |  |
+| FRANCISCO GERRY CAVALCANTE | DEUS E MAIS V | PA-00011561 | 106.084,08 | 2.811,23 |
+| 423.455.373-53 | 210284030 |  |  |  |
+| FRANCISCO GERRY CAVALCANTE | DEUS É MAIS VI | PA-00011549 | 70.722,72 | 1.874,15 |
+| 423.455.373-53 | 210308371 |  |  |  |
+| FRANCISCO GERRY CAVALCANTE | ESPERANÇA DE DEUS I | PA-00109975 | 17.680,68 | 468,54 |
+| 423.455.373-53 | 210993448 |  |  |  |
+| GENIVAR GOMES FERREIRA | ANNA KAROLINE I | PA-00007258 | 32.218,13 | 853,78 |
+| 263.835.353-15 | 1630041211 |  |  |  |
+| HARISON AUGUSTO MARTINS GAMA | JESUS É AMIGO IV | PA-00194988 | 72.687,24 | 1.926,21 |
+| 972.223.562-15 | 211003662 |  |  |  |
+| HARISON AUGUSTO MARTINS GAMA | JESUS É AMIGO V | PA-00242926 | 84.474,36 | 2.238,57 |
+| 972.223.562-15 | 211007838 |  |  |  |
+| J A COMERCIO DE PESCADOS LTDA | CIBRADEP IX | PA-00000036 | 243.109,35 | 6.442,40 |
+| 17.490.238/0001-45 | 210180871 |  |  |  |
+| J A COMERCIO DE PESCADOS LTDA | CIBRADEP VII | PA-00000048 | 243.109,35 | 6.442,40 |
+| 17.490.238/0001-45 | 210180595 |  |  |  |
+| J A COMERCIO DE PESCADOS LTDA | CIBRADEP VIII | PA-00000050 | 243.109,35 | 6.442,40 |
+| 17.490.238/0001-45 | 210180480 |  |  |  |
+| J. S. DE FREITAS JUNIOR PESCADOS - ME | ALICIA | PA-00311328 | 44.791,06 | 1.186,96 |
+| 27.058.865/0001-65 | 211029114 |  |  |  |
+| J. S. DE FREITAS JUNIOR PESCADOS - ME | MELLINA | PA-00301717 | 44.791,06 | 1.186,96 |
+| 27.058.865/0001-65 | 211014141 |  |  |  |
+| JOSE GUILHERME FILHO | ICEBERG I | PA-00011817 | 30.646,51 | 812,13 |
+| 429.580.833-49 | 1610056591 |  |  |  |
+| JOSE VALDEMIR BESERRA DA COSTA | PROSPERIDADE I | PA-00208128 | 44.791,06 | 1.186,96 |
+| 992.020.423-49 | 211005339 |  |  |  |
+| JOSÉ SIMÃO DE FREITAS JÚNIOR | F - JUNIOR | CE-00019707 | 26.957,84 | 714,38 |
+| 040.161.183-36 | 1610037723 |  |  |  |
+| JOSÉ SIMÃO DE FREITAS JÚNIOR | REBOUÇAS - JR | CE-00023466 | 19.095,13 | 506,02 |
+| 040.161.183-36 | 1620018489 |  |  |  |
+| JOÃO FELLIPE DE SOUSA ABDON | GELEIRA AJURUTEUA | PA-00006320 | 86.438,88 | 2.290,63 |
+| 948.100.952-15 | 210284048 |  |  |  |
+| JOÃO FELLIPE DE SOUSA ABDON | GELEIRA AJURUTEUA II | PA-00006468 | 27.110,38 | 718,42 |
+| 948.100.952-15 | 210302135 |  |  |  |
+| JOÃO FELLIPE DE SOUSA ABDON | GELEIRA AJURUTEUA III | PA-00047348 | 44.791,06 | 1.186,96 |
+| 948.100.952-15 | 210306335 |  |  |  |
+| KATIA MARIA RISUENHO ABDON | NOVA VIDA COM JESUS IV | PA-00011695 | 12.965,83 | 343,59 |
+| 329.893.932-34 | 210306289 |  |  |  |
+| KATIA MARIA RISUENHO ABDON | PATO FILHO I | PA-00011669 | 43.219,44 | 1.145,32 |
+| 329.893.932-34 | 1630039861 |  |  |  |
+| LIDUINO MIGUEL DA SILVA | AUDAIR I | PA-00103807 | 78.580,80 | 2.082,39 |
+| 228.767.823-91 | 210302127 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | BAILIQUE | PA-00105055 | 117.871,20 | 3.123,59 |
+| 611.452.202-82 | 210987171 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | CLEBER LAMAS | PA-00134626 | 40.469,11 | 1.072,43 |
+| 611.452.202-82 | 210231513 |  |  |  |
 
-<table><tr></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>L XX</p></td><td><p>PA-00114360</p></td><td><p>27.110,38</p></td><td><p>718,42</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210322021</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LAMAS IV</p></td><td><p>PA-00096111</p></td><td><p>8.643,89</p></td><td><p>229,06</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210300540</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LAMAS XIV</p></td><td><p>PA-00101291</p></td><td><p>5.893,56</p></td><td><p>156,18</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210302305</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LAMAS XIX</p></td><td><p>PA-00096769</p></td><td><p>19.252,30</p></td><td><p>510,19</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210990236</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LAMAS XV</p></td><td><p>PA-00128397</p></td><td><p>5.893,56</p></td><td><p>156,18</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210305266</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LAMAS XVI</p></td><td><p>PA-00114268</p></td><td><p>19.252,30</p></td><td><p>510,19</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210315202</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LAMAS XVII</p></td><td><p>PA-00118608</p></td><td><p>5.893,56</p></td><td><p>156,18</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210315741</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LAMAS XVIII</p></td><td><p>PA-00118610</p></td><td><p>19.252,30</p></td><td><p>510,19</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210315750</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LXXI</p></td><td><p>PA-00132416</p></td><td><p>27.110,38</p></td><td><p>718,43</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210995718</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>LXXII</p></td><td><p>PA-00157690</p></td><td><p>27.110,38</p></td><td><p>718,43</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>211000469</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>MARCIO LAMAS</p></td><td><p>PA-00128421</p></td><td><p>70.722,72</p></td><td><p>1.874,15</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210227257</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>MAURICIO LAMAS</p></td><td><p>PA-00133988</p></td><td><p>78.580,80</p></td><td><p>2.082,39</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210312301</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>MAURO LAMAS</p></td><td><p>PA-00128417</p></td><td><p>78.580,80</p></td><td><p>2.082,39</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210285958</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>NOSSA SENHORA DE NAZARÉ</p></td><td><p>PA-00096137</p></td><td><p>27.110,38</p></td><td><p>718,43</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210986123</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>NOSSA SENHORA DO PERPETUO SOCORRO PA</p></td><td><p>PA-00096157</p></td><td><p>27.110,38</p></td><td><p>718,43</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210984350</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>PESCADA</p></td><td><p>PA-00096125</p></td><td><p>19.252,30</p></td><td><p>510,19</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210985534</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>PESCADA II</p></td><td><p>PA-00101431</p></td><td><p>19.252,30</p></td><td><p>510,19</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210990546</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>PESCADA III</p></td><td><p>PA-00101427</p></td><td><p>19.252,30</p></td><td><p>510,19</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210990538</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURICIO DAMASCENO LAMAS</p></td><td><p>TONY BLAIR</p></td><td><p>PA-00101515</p></td><td><p>86.438,88</p></td><td><p>2.290,63</p></td></tr><tr><td><p>611.452.202-82</p></td><td><p>210303654</p></td><td></td><td></td><td></td></tr><tr><td><p>N. Q. COMÉRCIO DE PESCADOS LTDA</p></td><td><p>MARANIL</p></td><td><p>PA-00001200</p></td><td><p>214.508,25</p></td><td><p>5.684,47</p></td></tr><tr><td><p>06.890.397/0001-10</p></td><td><p>4030059741</p></td><td></td><td></td><td></td></tr><tr><td><p>N. Q. COMÉRCIO DE PESCADOS LTDA</p></td><td><p>MARPEX V</p></td><td><p>PA-00299477</p></td><td><p>214.508,25</p></td><td><p>5.684,47</p></td></tr><tr><td><p>06.890.397/0001-10</p></td><td><p>1610049314</p></td><td></td><td></td><td></td></tr><tr><td><p>N. Q. COMÉRCIO DE PESCADOS LTDA</p></td><td><p>ORLA I</p></td><td><p>PA-00001468</p></td><td><p>214.508,25</p></td><td><p>5.684,47</p></td></tr><tr><td><p>06.890.397/0001-10</p></td><td><p>4030062041</p></td><td></td><td></td><td></td></tr><tr><td><p>N. Q. COMÉRCIO DE PESCADOS LTDA</p></td><td><p>ORLA II</p></td><td><p>PA-00000704</p></td><td><p>243.109,35</p></td><td><p>6.442,40</p></td></tr><tr><td><p>06.890.397/0001-10</p></td><td><p>210270250</p></td><td></td><td></td><td></td></tr><tr><td><p>NORTE FISH PESCADOS LTDA</p></td><td><p>MERIDIONAL VII</p></td><td><p>PA-00110404</p></td><td><p>185.907,15</p></td><td><p>4.926,54</p></td></tr><tr><td><p>13.554.519/0001-63</p></td><td><p>1610054474</p></td><td></td><td></td><td></td></tr><tr><td><p>NORTE FISH PESCADOS LTDA</p></td><td><p>NORTE FISH I</p></td><td><p>PA-00131196</p></td><td><p>214.508,25</p></td><td><p>5.684,47</p></td></tr><tr><td><p>13.554.519/0001-63</p></td><td><p>2210106931</p></td><td></td><td></td><td></td></tr><tr><td><p>RAIMUNDO RODRIGUES DA ROCHA</p></td><td><p>DARLAN I</p></td><td><p>PA-00257631</p></td><td><p>70.722,72</p></td><td><p>1.874,15</p></td></tr><tr><td><p>728.896.672-00</p></td><td><p>211012521</p></td><td></td><td></td><td></td></tr><tr><td><p>RAIMUNDO RODRIGUES DA ROCHA</p></td><td><p>DARLAN II</p></td><td><p>PA-00117826</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>728.896.672-00</p></td><td><p>210993251</p></td><td></td><td></td><td></td></tr><tr><td><p>RAIMUNDO RODRIGUES DA ROCHA</p></td><td><p>DARLAN IV</p></td><td><p>PA-00174750</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>728.896.672-00</p></td><td><p>211001848</p></td><td></td><td></td><td></td></tr><tr><td><p>RAIMUNDO RODRIGUES DA ROCHA</p></td><td><p>DARLAN V</p></td><td><p>PA-00242940</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>728.896.672-00</p></td><td><p>1620020394</p></td><td></td><td></td><td></td></tr><tr><td><p>RAINON TELES DOS SANTOS ROCHA</p></td><td><p>RAINON I</p></td><td><p>PA-00310370</p></td><td><p>51.077,52</p></td><td><p>1.353,55</p></td></tr><tr><td><p>004.011.512-71</p></td><td><p>211028631</p></td><td></td><td></td><td></td></tr><tr><td><p>RAINON TELES DOS SANTOS ROCHA</p></td><td><p>RAINON II</p></td><td><p>PA-00310666</p></td><td><p>51.077,52</p></td><td><p>1.353,55</p></td></tr><tr><td><p>004.011.512-71</p></td><td><p>211029271</p></td><td></td><td></td><td></td></tr><tr><td><p>SAMIA SOARES LIMA</p></td><td><p>MORGANA VIII</p></td><td><p>MA-00308761</p></td><td><p>113.942,16</p></td><td><p>3.019,47</p></td></tr><tr><td><p>669.400.953-49</p></td><td><p>1210145596</p></td><td></td><td></td><td></td></tr><tr><td><p>ÁGUIA PESCA INDÚSTRIA E COMÉRCIO</p></td><td><p>AMASA 75</p></td><td><p>PA-00070385</p></td><td><p>214.508,25</p></td><td><p>5.684,47</p></td></tr><tr><td><p>DE PESCADO LTDA</p></td><td><p>210190116</p></td><td></td><td></td><td></td></tr><tr><td><p>05.379.634/0001-10</p></td><td><p></p></td><td></td><td></td><td></td></tr><tr><td><p>ÁGUIA PESCA INDÚSTRIA E COMÉRCIO</p></td><td><p>ÁGUIA V</p></td><td><p>PA-00042468</p></td><td><p>214.508,25</p></td><td><p>5.684,47</p></td></tr><tr><td><p>DE PESCADO LTDA</p></td><td><p>210312793</p></td><td></td><td></td><td></td></tr><tr><td><p>05.379.634/0001-10</p></td><td><p></p></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>69</p></td><td><p></p></td><td><p>5.331.247,44</p></td><td><p>141.278,06</p></td></tr></table>
+| MAURICIO DAMASCENO LAMAS | L XX | PA-00114360 | 27.110,38 | 718,42 |
+| --- | --- | --- | --- | --- |
+| 611.452.202-82 | 210322021 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LAMAS IV | PA-00096111 | 8.643,89 | 229,06 |
+| 611.452.202-82 | 210300540 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LAMAS XIV | PA-00101291 | 5.893,56 | 156,18 |
+| 611.452.202-82 | 210302305 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LAMAS XIX | PA-00096769 | 19.252,30 | 510,19 |
+| 611.452.202-82 | 210990236 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LAMAS XV | PA-00128397 | 5.893,56 | 156,18 |
+| 611.452.202-82 | 210305266 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LAMAS XVI | PA-00114268 | 19.252,30 | 510,19 |
+| 611.452.202-82 | 210315202 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LAMAS XVII | PA-00118608 | 5.893,56 | 156,18 |
+| 611.452.202-82 | 210315741 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LAMAS XVIII | PA-00118610 | 19.252,30 | 510,19 |
+| 611.452.202-82 | 210315750 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LXXI | PA-00132416 | 27.110,38 | 718,43 |
+| 611.452.202-82 | 210995718 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | LXXII | PA-00157690 | 27.110,38 | 718,43 |
+| 611.452.202-82 | 211000469 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | MARCIO LAMAS | PA-00128421 | 70.722,72 | 1.874,15 |
+| 611.452.202-82 | 210227257 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | MAURICIO LAMAS | PA-00133988 | 78.580,80 | 2.082,39 |
+| 611.452.202-82 | 210312301 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | MAURO LAMAS | PA-00128417 | 78.580,80 | 2.082,39 |
+| 611.452.202-82 | 210285958 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | NOSSA SENHORA DE NAZARÉ | PA-00096137 | 27.110,38 | 718,43 |
+| 611.452.202-82 | 210986123 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | NOSSA SENHORA DO PERPETUO SOCORRO PA | PA-00096157 | 27.110,38 | 718,43 |
+| 611.452.202-82 | 210984350 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | PESCADA | PA-00096125 | 19.252,30 | 510,19 |
+| 611.452.202-82 | 210985534 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | PESCADA II | PA-00101431 | 19.252,30 | 510,19 |
+| 611.452.202-82 | 210990546 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | PESCADA III | PA-00101427 | 19.252,30 | 510,19 |
+| 611.452.202-82 | 210990538 |  |  |  |
+| MAURICIO DAMASCENO LAMAS | TONY BLAIR | PA-00101515 | 86.438,88 | 2.290,63 |
+| 611.452.202-82 | 210303654 |  |  |  |
+| N. Q. COMÉRCIO DE PESCADOS LTDA | MARANIL | PA-00001200 | 214.508,25 | 5.684,47 |
+| 06.890.397/0001-10 | 4030059741 |  |  |  |
+| N. Q. COMÉRCIO DE PESCADOS LTDA | MARPEX V | PA-00299477 | 214.508,25 | 5.684,47 |
+| 06.890.397/0001-10 | 1610049314 |  |  |  |
+| N. Q. COMÉRCIO DE PESCADOS LTDA | ORLA I | PA-00001468 | 214.508,25 | 5.684,47 |
+| 06.890.397/0001-10 | 4030062041 |  |  |  |
+| N. Q. COMÉRCIO DE PESCADOS LTDA | ORLA II | PA-00000704 | 243.109,35 | 6.442,40 |
+| 06.890.397/0001-10 | 210270250 |  |  |  |
+| NORTE FISH PESCADOS LTDA | MERIDIONAL VII | PA-00110404 | 185.907,15 | 4.926,54 |
+| 13.554.519/0001-63 | 1610054474 |  |  |  |
+| NORTE FISH PESCADOS LTDA | NORTE FISH I | PA-00131196 | 214.508,25 | 5.684,47 |
+| 13.554.519/0001-63 | 2210106931 |  |  |  |
+| RAIMUNDO RODRIGUES DA ROCHA | DARLAN I | PA-00257631 | 70.722,72 | 1.874,15 |
+| 728.896.672-00 | 211012521 |  |  |  |
+| RAIMUNDO RODRIGUES DA ROCHA | DARLAN II | PA-00117826 | 44.791,06 | 1.186,96 |
+| 728.896.672-00 | 210993251 |  |  |  |
+| RAIMUNDO RODRIGUES DA ROCHA | DARLAN IV | PA-00174750 | 44.791,06 | 1.186,96 |
+| 728.896.672-00 | 211001848 |  |  |  |
+| RAIMUNDO RODRIGUES DA ROCHA | DARLAN V | PA-00242940 | 44.791,06 | 1.186,96 |
+| 728.896.672-00 | 1620020394 |  |  |  |
+| RAINON TELES DOS SANTOS ROCHA | RAINON I | PA-00310370 | 51.077,52 | 1.353,55 |
+| 004.011.512-71 | 211028631 |  |  |  |
+| RAINON TELES DOS SANTOS ROCHA | RAINON II | PA-00310666 | 51.077,52 | 1.353,55 |
+| 004.011.512-71 | 211029271 |  |  |  |
+| SAMIA SOARES LIMA | MORGANA VIII | MA-00308761 | 113.942,16 | 3.019,47 |
+| 669.400.953-49 | 1210145596 |  |  |  |
+| ÁGUIA PESCA INDÚSTRIA E COMÉRCIO | AMASA 75 | PA-00070385 | 214.508,25 | 5.684,47 |
+| DE PESCADO LTDA | 210190116 |  |  |  |
+| 05.379.634/0001-10 |  |  |  |  |
+| ÁGUIA PESCA INDÚSTRIA E COMÉRCIO | ÁGUIA V | PA-00042468 | 214.508,25 | 5.684,47 |
+| DE PESCADO LTDA | 210312793 |  |  |  |
+| 05.379.634/0001-10 |  |  |  |  |
+| TOTAL | 69 |  | 5.331.247,44 | 141.278,06 |
 
-<table><tr></tr><tr><td><p>Frota Pesqueira em Operação no Estado Pará - SINDICATO DOS PEQUENOS E MÉDIOS ARMADORES DE PESCA DOS ESTADOS DO PARA E AMAPÁ - SINDIPAM/PA</p></td></tr><tr><td><p>NOME DAS EMPRESAS - Nº do CNPJ ou CPF</p><p>Categoria: Pescador Profissional, Armador de Pesca ou Indústria</p></td><td><p>Nome do Barco</p><p>Nº do Título da Capitania dos Portos</p></td><td><p>Nº de Inscrição da Embarcação no R.G.P. M.P.A.</p></td><td><p>Previsão consumo Diesel no Período de março a dezembro (Litros)</p></td><td><p>Previsão de Valor (R$)</p></td></tr><tr><td><p>ALYSSON MARTINS DE LIMA</p></td><td><p>ALYSSON</p></td><td><p>PA-00007140</p></td><td><p>43.219,44</p></td><td><p>1.145,32</p></td></tr><tr><td><p>809.579.193-87</p></td><td><p>1630040304</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTONIO CARLOS SOARES BORGES</p></td><td><p>ALAN I</p></td><td><p>PA-00131576</p></td><td><p>7.072,27</p></td><td><p>187,42</p></td></tr><tr><td><p>397.526.742-91</p></td><td><p>210306190</p></td><td></td><td></td><td></td></tr></table>
+| Frota Pesqueira em Operação no Estado Pará - SINDICATO DOS PEQUENOS E MÉDIOS ARMADORES DE PESCA DOS ESTADOS DO PARA E AMAPÁ - SINDIPAM/PA |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| NOME DAS EMPRESAS - Nº do CNPJ ou CPF<br>Categoria: Pescador Profissional, Armador de Pesca ou Indústria | Nome do Barco<br>Nº do Título da Capitania dos Portos | Nº de Inscrição da Embarcação no R.G.P. M.P.A. | Previsão consumo Diesel no Período de março a dezembro (Litros) | Previsão de Valor (R$) |
+| ALYSSON MARTINS DE LIMA | ALYSSON | PA-00007140 | 43.219,44 | 1.145,32 |
+| 809.579.193-87 | 1630040304 |  |  |  |
+| ANTONIO CARLOS SOARES BORGES | ALAN I | PA-00131576 | 7.072,27 | 187,42 |
+| 397.526.742-91 | 210306190 |  |  |  |
 
-<table><tr></tr><tr><td><p>ANTONIO CARLOS SOARES BORGES</p></td><td><p>ALAN III</p></td><td><p>PA-00131090</p></td><td><p>19.252,30</p></td><td><p>510,19</p></td></tr><tr><td><p>397.526.742-91</p></td><td><p>210306203</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTONIO CARLOS SOARES BORGES</p></td><td><p>ALAN IV</p></td><td><p>PA-00131110</p></td><td><p>17.680,68</p></td><td><p>468,54</p></td></tr><tr><td><p>397.526.742-91</p></td><td><p>210318236</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTONIO CARLOS SOARES BORGES</p></td><td><p>ALAN VI</p></td><td><p>PA-00131138</p></td><td><p>17.680,68</p></td><td><p>468,54</p></td></tr><tr><td><p>397.526.742-91</p></td><td><p>210318295</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTONIO CARLOS SOARES BORGES</p></td><td><p>ALAN VIII</p></td><td><p>PA-00095651</p></td><td><p>25.538,76</p></td><td><p>676,78</p></td></tr><tr><td><p>397.526.742-91</p></td><td><p>210301341</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTÔNIO XAVIER DE SOUZA</p></td><td><p>PITIA</p></td><td><p>PA-00006658</p></td><td><p>37.718,78</p></td><td><p>999,55</p></td></tr><tr><td><p>731.454.593-68</p></td><td><p>1610028091</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTÔNIO XAVIER DE SOUZA</p></td><td><p>ROCHELLE</p></td><td><p>PA-00006700</p></td><td><p>25.145,86</p></td><td><p>666,37</p></td></tr><tr><td><p>731.454.593-68</p></td><td><p>1610041372</p></td><td></td><td></td><td></td></tr><tr><td><p>ANTÔNIO XAVIER DE SOUZA</p></td><td><p>SAMIRO PESCA I</p></td><td><p>AP-00224488</p></td><td><p>86.438,88</p></td><td><p>2.290,63</p></td></tr><tr><td><p>731.454.593-68</p></td><td><p>220093300</p></td><td></td><td></td><td></td></tr><tr><td><p>FLAVIO PEREIRA DE LIMA</p></td><td><p>CRISTAL IV</p></td><td><p>CE-00114684</p></td><td><p>29.204,32</p></td><td><p>773,91</p></td></tr><tr><td><p>218.561.333-20</p></td><td><p>1610056639</p></td><td></td><td></td><td></td></tr><tr><td><p>FLAVIO PEREIRA DE LIMA</p></td><td><p>CRISTAL V</p></td><td><p>CE-00115678</p></td><td><p>29.204,32</p></td><td><p>773,91</p></td></tr><tr><td><p>218.561.333-20</p></td><td><p>1610055136</p></td><td></td><td></td><td></td></tr><tr><td><p>FLAVIO PEREIRA DE LIMA</p></td><td><p>CRISTAL VI</p></td><td><p>CE-00115680</p></td><td><p>35.943,78</p></td><td><p>952.51</p></td></tr><tr><td><p>218.561.333-20</p></td><td><p>1610032217</p></td><td></td><td></td><td></td></tr><tr><td><p>FLAVIO PEREIRA DE LIMA</p></td><td><p>CRISTAL VII</p></td><td><p>CE-00115694</p></td><td><p>35.943,78</p></td><td><p>952.51</p></td></tr><tr><td><p>218.561.333-20</p></td><td><p>1610028520</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO MENDES RIBEIRO</p></td><td><p>ANA LUIZA</p></td><td><p>PA-00011747</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>219.122.543-87</p></td><td><p>1630039942</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO MENDES RIBEIRO</p></td><td><p>CAPITAO RIBEIRO II</p></td><td><p>PA-00141661</p></td><td><p>52.649,14</p></td><td><p>1.395,20</p></td></tr><tr><td><p>219.122.543-87</p></td><td><p>1210111900</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO MENDES RIBEIRO</p></td><td><p>KLYSTENNYS I</p></td><td><p>PA-00101887</p></td><td><p>27.110,38</p></td><td><p>718,43</p></td></tr><tr><td><p>219.122.543-87</p></td><td><p>210297425</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO MENDES RIBEIRO</p></td><td><p>NOVA VIDA COM JESUS III</p></td><td><p>PA-00095057</p></td><td><p>102.155,04</p></td><td><p>2.707,11</p></td></tr><tr><td><p>219.122.543-87</p></td><td><p>210986506</p></td><td></td><td></td><td></td></tr><tr><td><p>FRANCISCO MENDES RIBEIRO</p></td><td><p>REGINALDO</p></td><td><p>PA-00101077</p></td><td><p>78.580,80</p></td><td><p>2.082,39</p></td></tr><tr><td><p>219.122.543-87</p></td><td><p>1610050266</p></td><td></td><td></td><td></td></tr><tr><td><p>GILSON MARTINS GOMES</p></td><td><p>MILAGRES</p></td><td><p>PA-00011575</p></td><td><p>44.791,06</p></td><td><p>1.186,96</p></td></tr><tr><td><p>435.274.343-72</p></td><td><p>1610056981</p></td><td></td><td></td><td></td></tr><tr><td><p>GILSON MARTINS GOMES</p></td><td><p>MILAGRES I</p></td><td><p>PA-00168355</p></td><td><p>62.864,64</p></td><td><p>1.665,91</p></td></tr><tr><td><p>435.274.343-72</p></td><td><p>211000744</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ MARIA FERREIRA DOS SANTOS</p></td><td><p>CARLOS ALBERTO VI</p></td><td><p>PA-00101647</p></td><td><p>55.006,56</p></td><td><p>1.457,67</p></td></tr><tr><td><p>244.206.543-68</p></td><td><p>1610053028</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ MARIA FERREIRA DOS SANTOS</p></td><td><p>JUANNY</p></td><td><p>PA-00006574</p></td><td><p>30.646,51</p></td><td><p>812,13</p></td></tr><tr><td><p>244.206.543-68</p></td><td><p>210318767</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ MARIA FERREIRA DOS SANTOS</p></td><td><p>JUANY III</p></td><td><p>PA-00102429</p></td><td><p>86.438,88</p></td><td><p>2.290,63</p></td></tr><tr><td><p>244.206.543-68</p></td><td><p>210297409</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ MARIA FERREIRA DOS SANTOS</p></td><td><p>JUANY IV</p></td><td><p>PA-00174596</p></td><td><p>70.722,72</p></td><td><p>1.874,15</p></td></tr><tr><td><p>244.206.543-68</p></td><td><p>211002011</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ MARIA FERREIRA DOS SANTOS</p></td><td><p>JUANY V</p></td><td><p>PA-00207880</p></td><td><p>70.722,72</p></td><td><p>1.874,15</p></td></tr><tr><td><p>244.206.543-68</p></td><td><p>211004456</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ MARIA FERREIRA DOS SANTOS</p></td><td><p>JUANY VI</p></td><td><p>AP-00230035</p></td><td><p>86.438,88</p></td><td><p>2.290,63</p></td></tr><tr><td><p>244.206.543-68</p></td><td><p>220094039</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURILIO IVAN AMARANTE DE SANTIAGO</p></td><td><p>JOAO NETO</p></td><td><p>PA-00007118</p></td><td><p>43.219,44</p></td><td><p>1.145,32</p></td></tr><tr><td><p>090.157.793-68</p></td><td><p>1630039497</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURILIO IVAN AMARANTE DE SANTIAGO</p></td><td><p>MAURILIO</p></td><td><p>PA-00007176</p></td><td><p>43.219,44</p></td><td><p>1.145,32</p></td></tr><tr><td><p>090.157.793-68</p></td><td><p>1630040878</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURILIO IVAN AMARANTE DE SANTIAGO</p></td><td><p>MAURILIO FILHO</p></td><td><p>PA-00006968</p></td><td><p>35.754,26</p></td><td><p>947,49</p></td></tr><tr><td><p>090.157.793-68</p></td><td><p>1630016853</p></td><td></td><td></td><td></td></tr><tr><td><p>MAURILIO IVAN AMARANTE DE SANTIAGO</p></td><td><p>TERESA DE JESUS</p></td><td><p>PA-00006806</p></td><td><p>106.084,08</p></td><td><p>2.811,23</p></td></tr><tr><td><p>090.157.793-68</p></td><td><p>1610056558</p></td><td></td><td></td><td></td></tr><tr><td><p>THAIRO BARROSO BASTOS DE SANTIAGO</p></td><td><p>ANNA KAROLINE</p></td><td><p>CE-00011809</p></td><td><p>43.219,44</p></td><td><p>1.145,32</p></td></tr><tr><td><p>948.542.542-20</p></td><td><p>1610031237</p></td><td></td><td></td><td></td></tr><tr><td><p>THAIRO BARROSO BASTOS DE SANTIAGO</p></td><td><p>MARILIA SANTIAGO</p></td><td><p>PA-00007188</p></td><td><p>43.219,44</p></td><td><p>1.145,32</p></td></tr><tr><td><p>948.542.542-20</p></td><td><p>1630040886</p></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>32</p></td><td><p></p></td><td><p>1.537.678,34</p></td><td><p>40.748,50</p></td></tr></table>
+| ANTONIO CARLOS SOARES BORGES | ALAN III | PA-00131090 | 19.252,30 | 510,19 |
+| --- | --- | --- | --- | --- |
+| 397.526.742-91 | 210306203 |  |  |  |
+| ANTONIO CARLOS SOARES BORGES | ALAN IV | PA-00131110 | 17.680,68 | 468,54 |
+| 397.526.742-91 | 210318236 |  |  |  |
+| ANTONIO CARLOS SOARES BORGES | ALAN VI | PA-00131138 | 17.680,68 | 468,54 |
+| 397.526.742-91 | 210318295 |  |  |  |
+| ANTONIO CARLOS SOARES BORGES | ALAN VIII | PA-00095651 | 25.538,76 | 676,78 |
+| 397.526.742-91 | 210301341 |  |  |  |
+| ANTÔNIO XAVIER DE SOUZA | PITIA | PA-00006658 | 37.718,78 | 999,55 |
+| 731.454.593-68 | 1610028091 |  |  |  |
+| ANTÔNIO XAVIER DE SOUZA | ROCHELLE | PA-00006700 | 25.145,86 | 666,37 |
+| 731.454.593-68 | 1610041372 |  |  |  |
+| ANTÔNIO XAVIER DE SOUZA | SAMIRO PESCA I | AP-00224488 | 86.438,88 | 2.290,63 |
+| 731.454.593-68 | 220093300 |  |  |  |
+| FLAVIO PEREIRA DE LIMA | CRISTAL IV | CE-00114684 | 29.204,32 | 773,91 |
+| 218.561.333-20 | 1610056639 |  |  |  |
+| FLAVIO PEREIRA DE LIMA | CRISTAL V | CE-00115678 | 29.204,32 | 773,91 |
+| 218.561.333-20 | 1610055136 |  |  |  |
+| FLAVIO PEREIRA DE LIMA | CRISTAL VI | CE-00115680 | 35.943,78 | 952.51 |
+| 218.561.333-20 | 1610032217 |  |  |  |
+| FLAVIO PEREIRA DE LIMA | CRISTAL VII | CE-00115694 | 35.943,78 | 952.51 |
+| 218.561.333-20 | 1610028520 |  |  |  |
+| FRANCISCO MENDES RIBEIRO | ANA LUIZA | PA-00011747 | 44.791,06 | 1.186,96 |
+| 219.122.543-87 | 1630039942 |  |  |  |
+| FRANCISCO MENDES RIBEIRO | CAPITAO RIBEIRO II | PA-00141661 | 52.649,14 | 1.395,20 |
+| 219.122.543-87 | 1210111900 |  |  |  |
+| FRANCISCO MENDES RIBEIRO | KLYSTENNYS I | PA-00101887 | 27.110,38 | 718,43 |
+| 219.122.543-87 | 210297425 |  |  |  |
+| FRANCISCO MENDES RIBEIRO | NOVA VIDA COM JESUS III | PA-00095057 | 102.155,04 | 2.707,11 |
+| 219.122.543-87 | 210986506 |  |  |  |
+| FRANCISCO MENDES RIBEIRO | REGINALDO | PA-00101077 | 78.580,80 | 2.082,39 |
+| 219.122.543-87 | 1610050266 |  |  |  |
+| GILSON MARTINS GOMES | MILAGRES | PA-00011575 | 44.791,06 | 1.186,96 |
+| 435.274.343-72 | 1610056981 |  |  |  |
+| GILSON MARTINS GOMES | MILAGRES I | PA-00168355 | 62.864,64 | 1.665,91 |
+| 435.274.343-72 | 211000744 |  |  |  |
+| JOSÉ MARIA FERREIRA DOS SANTOS | CARLOS ALBERTO VI | PA-00101647 | 55.006,56 | 1.457,67 |
+| 244.206.543-68 | 1610053028 |  |  |  |
+| JOSÉ MARIA FERREIRA DOS SANTOS | JUANNY | PA-00006574 | 30.646,51 | 812,13 |
+| 244.206.543-68 | 210318767 |  |  |  |
+| JOSÉ MARIA FERREIRA DOS SANTOS | JUANY III | PA-00102429 | 86.438,88 | 2.290,63 |
+| 244.206.543-68 | 210297409 |  |  |  |
+| JOSÉ MARIA FERREIRA DOS SANTOS | JUANY IV | PA-00174596 | 70.722,72 | 1.874,15 |
+| 244.206.543-68 | 211002011 |  |  |  |
+| JOSÉ MARIA FERREIRA DOS SANTOS | JUANY V | PA-00207880 | 70.722,72 | 1.874,15 |
+| 244.206.543-68 | 211004456 |  |  |  |
+| JOSÉ MARIA FERREIRA DOS SANTOS | JUANY VI | AP-00230035 | 86.438,88 | 2.290,63 |
+| 244.206.543-68 | 220094039 |  |  |  |
+| MAURILIO IVAN AMARANTE DE SANTIAGO | JOAO NETO | PA-00007118 | 43.219,44 | 1.145,32 |
+| 090.157.793-68 | 1630039497 |  |  |  |
+| MAURILIO IVAN AMARANTE DE SANTIAGO | MAURILIO | PA-00007176 | 43.219,44 | 1.145,32 |
+| 090.157.793-68 | 1630040878 |  |  |  |
+| MAURILIO IVAN AMARANTE DE SANTIAGO | MAURILIO FILHO | PA-00006968 | 35.754,26 | 947,49 |
+| 090.157.793-68 | 1630016853 |  |  |  |
+| MAURILIO IVAN AMARANTE DE SANTIAGO | TERESA DE JESUS | PA-00006806 | 106.084,08 | 2.811,23 |
+| 090.157.793-68 | 1610056558 |  |  |  |
+| THAIRO BARROSO BASTOS DE SANTIAGO | ANNA KAROLINE | CE-00011809 | 43.219,44 | 1.145,32 |
+| 948.542.542-20 | 1610031237 |  |  |  |
+| THAIRO BARROSO BASTOS DE SANTIAGO | MARILIA SANTIAGO | PA-00007188 | 43.219,44 | 1.145,32 |
+| 948.542.542-20 | 1630040886 |  |  |  |
+| TOTAL | 32 |  | 1.537.678,34 | 40.748,50 |
 
 REGIÃO SUDESTE
 
-<table><tr></tr><tr><td><p>Frota Pesqueira em Operação no Estado Rio de Janeiro - COOPERATIVA DE PRODUTORES DA PESCA DE ANGRA DOS REIS LTDA - PROPESCAR/RJ</p></td></tr><tr><td><p>NOME DAS EMPRESAS - Nº do CNPJ ou CPF</p><p>Categoria: Pescador Profissional, Armador de Pesca ou Indústria</p></td><td><p>Nome do Barco</p><p>Nº do Título da Capitania dos Portos</p></td><td><p>Nº de Inscrição da Embarcação no R.G.P. M.P.A.</p></td><td><p>Previsão consumo Diesel no Período de março a dezembro (Litros)</p></td><td><p>Previsão de Valor (R$)</p></td></tr><tr><td><p>BENEDITO CARLOS GONÇALVES DE ANDRADE</p></td><td><p>PEQUENO BRUNO</p></td><td><p>RJ-00237107</p></td><td><p>51.481,98</p></td><td><p>1.230,42</p></td></tr><tr><td><p>568.273.267-72</p></td><td><p>3820097490</p></td><td></td><td></td><td></td></tr><tr><td><p>GELSON MARTINS</p></td><td><p>REI DAVI VI</p></td><td><p>RJ-00012275</p></td><td><p>62.864,64</p></td><td><p>1.502,46</p></td></tr><tr><td><p>427.871.067-49</p></td><td><p>4030195423</p></td><td></td><td></td><td></td></tr><tr><td><p>RICARDO GOMES LARA</p></td><td><p>RICARDO HENRIQUE I</p></td><td><p>RJ-00106577</p></td><td><p>55.468,80</p></td><td><p>1.325,70</p></td></tr><tr><td><p>613.365.647-68</p></td><td><p>4030133258</p></td><td></td><td></td><td></td></tr><tr><td><p>WILSON SERAFIM DOS REIS</p></td><td><p>ABRIGO DOS REIS I</p></td><td><p>RJ-00012187</p></td><td><p>62.864,64</p></td><td><p>1.502,46</p></td></tr><tr><td><p>233.174.267-72</p></td><td><p>3820053361</p></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>04</p></td><td><p></p></td><td><p>232.680,06</p></td><td><p>5.561,04</p></td></tr></table>
+| Frota Pesqueira em Operação no Estado Rio de Janeiro - COOPERATIVA DE PRODUTORES DA PESCA DE ANGRA DOS REIS LTDA - PROPESCAR/RJ |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| NOME DAS EMPRESAS - Nº do CNPJ ou CPF<br>Categoria: Pescador Profissional, Armador de Pesca ou Indústria | Nome do Barco<br>Nº do Título da Capitania dos Portos | Nº de Inscrição da Embarcação no R.G.P. M.P.A. | Previsão consumo Diesel no Período de março a dezembro (Litros) | Previsão de Valor (R$) |
+| BENEDITO CARLOS GONÇALVES DE ANDRADE | PEQUENO BRUNO | RJ-00237107 | 51.481,98 | 1.230,42 |
+| 568.273.267-72 | 3820097490 |  |  |  |
+| GELSON MARTINS | REI DAVI VI | RJ-00012275 | 62.864,64 | 1.502,46 |
+| 427.871.067-49 | 4030195423 |  |  |  |
+| RICARDO GOMES LARA | RICARDO HENRIQUE I | RJ-00106577 | 55.468,80 | 1.325,70 |
+| 613.365.647-68 | 4030133258 |  |  |  |
+| WILSON SERAFIM DOS REIS | ABRIGO DOS REIS I | RJ-00012187 | 62.864,64 | 1.502,46 |
+| 233.174.267-72 | 3820053361 |  |  |  |
+| TOTAL | 04 |  | 232.680,06 | 5.561,04 |
 
-<table><tr></tr><tr><td><p>Frota Pesqueira em Operação no Estado Rio de Janeiro - SINDICATO DOS ARMADORES DE PESCA DO ESTADO DO RIO DE JANEIRO - SAPERJ/RJ</p></td></tr><tr><td><p>NOME DAS EMPRESAS - Nº do CNPJ ou CPF</p><p>Categoria: Pescador Profissional, Armador de Pesca ou Indústria</p></td><td><p>Nome do Barco</p><p>Nº do Título da Capitania dos Portos</p></td><td><p>Nº de Inscrição da Embarcação no R.G.P. M.P.A.</p></td><td><p>Previsão consumo Diesel no Período de março a dezembro (Litros)</p></td><td><p>Previsão de Valor (R$)</p></td></tr><tr><td><p>AMANDA ALVES DE ALMEIDA MUJO</p></td><td><p>J.P. LOPES</p></td><td><p>RJ-00038217</p></td><td><p>154.445,94</p></td><td><p>3.691,26</p></td></tr><tr><td><p>022.332.787-55</p></td><td><p>3810168114</p></td><td></td><td></td><td></td></tr><tr><td><p>AMÉRICO FILIPE RAMOS E OUTRA</p></td><td><p>ANGA III</p></td><td><p>RJ-00003678</p></td><td><p>185.907,15</p></td><td><p>4.443,18</p></td></tr><tr><td><p>319.433.577-49</p></td><td><p>3810395382</p></td><td></td><td></td><td></td></tr></table>
+| Frota Pesqueira em Operação no Estado Rio de Janeiro - SINDICATO DOS ARMADORES DE PESCA DO ESTADO DO RIO DE JANEIRO - SAPERJ/RJ |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| NOME DAS EMPRESAS - Nº do CNPJ ou CPF<br>Categoria: Pescador Profissional, Armador de Pesca ou Indústria | Nome do Barco<br>Nº do Título da Capitania dos Portos | Nº de Inscrição da Embarcação no R.G.P. M.P.A. | Previsão consumo Diesel no Período de março a dezembro (Litros) | Previsão de Valor (R$) |
+| AMANDA ALVES DE ALMEIDA MUJO | J.P. LOPES | RJ-00038217 | 154.445,94 | 3.691,26 |
+| 022.332.787-55 | 3810168114 |  |  |  |
+| AMÉRICO FILIPE RAMOS E OUTRA | ANGA III | RJ-00003678 | 185.907,15 | 4.443,18 |
+| 319.433.577-49 | 3810395382 |  |  |  |
 
-<table><tr></tr><tr><td><p>AMÉRICO FILIPE RAMOS E OUTRA</p></td><td><p>SÃO JOSÉ R</p></td><td><p>SC-00009230</p></td><td><p>166.458,40</p></td><td><p>3.978,36</p></td></tr><tr><td><p>319.433.577-49</p></td><td><p>4010555777</p></td><td></td><td></td><td></td></tr><tr><td><p>AMÉRICO FILIPE RAMOS E OUTRA</p></td><td><p>VÔ JOÃO</p></td><td><p>RJ-00038729</p></td><td><p>185.907,15</p></td><td><p>4.443,18</p></td></tr><tr><td><p>319.433.577-49</p></td><td><p>3810395421</p></td><td></td><td></td><td></td></tr><tr><td><p>ANDERSON SETUBAL DOS SANTOS</p></td><td><p>IMPERADOR</p></td><td><p>SC-00009918</p></td><td><p>137.285,28</p></td><td><p>3.281,12</p></td></tr><tr><td><p>104.023.787-84</p></td><td><p>4010126477</p></td><td></td><td></td><td></td></tr><tr><td><p>ANDERSON SETUBAL DOS SANTOS</p></td><td><p>SETUBAL DE LIMA</p></td><td><p>SC-00009848</p></td><td><p>188.767,26</p></td><td><p>4.511,54</p></td></tr><tr><td><p>104.023.787-84</p></td><td><p>4010223189</p></td><td></td><td></td><td></td></tr><tr><td><p>ANIBAL RODRIGUES DE SOUSA</p></td><td><p>CARINHOSO</p></td><td><p>SP-00004314</p></td><td><p>87.519,37</p></td><td><p>2.091,71</p></td></tr><tr><td><p>869.506.907-97</p></td><td><p>4010315423</p></td><td></td><td></td><td></td></tr><tr><td><p>AURELINO COTA DOS SANTOS</p></td><td><p>VALENTE DE DAVI I</p></td><td><p>SC-00009216</p></td><td><p>171.606,60</p></td><td><p>4.101,40</p></td></tr><tr><td><p>415.410.909-00</p></td><td><p>4430067317</p></td><td></td><td></td><td></td></tr><tr><td><p>EDUARDO DE FARIA MIRANDA</p></td><td><p>JOSÉ ALMIR I</p></td><td><p>RJ-00093817</p></td><td><p>201.351,74</p></td><td><p>4.812,31</p></td></tr><tr><td><p>836.443.007-63</p></td><td><p>4010137657</p></td><td></td><td></td><td></td></tr><tr><td><p>FERNANDO DOIN DE ABREU FILGUEIRAS E OUTROS</p></td><td><p>ISAMAR III</p></td><td><p>RJ-00003558</p></td><td><p>183.047,04</p></td><td><p>4.374,82</p></td></tr><tr><td><p>012.467.107-14</p></td><td><p>3810236781</p></td><td></td><td></td><td></td></tr><tr><td><p>FERNANDO DOIN DE ABREU FILGUEIRAS E OUTROS</p></td><td><p>ISAMAR V</p></td><td><p>RJ-00003578</p></td><td><p>205.927,92</p></td><td><p>4.921,68</p></td></tr><tr><td><p>012.467.107-14</p></td><td><p>3810339032</p></td><td></td><td></td><td></td></tr><tr><td><p>FERNANDO DOIN DE ABREU FILGUEIRAS E OUTROS</p></td><td><p>LUCIANA ANDRADE</p></td><td><p>RJ-00004554</p></td><td><p>154.445,94</p></td><td><p>3.691,26</p></td></tr><tr><td><p>012.467.107-14</p></td><td><p>4010555700</p></td><td></td><td></td><td></td></tr><tr><td><p>GERALDO LOUZANO PEIXOTO DE ALENCAR</p></td><td><p>RIO AMAZONAS I</p></td><td><p>RJ-00103155</p></td><td><p>108.684,18</p></td><td><p>2.597,55</p></td></tr><tr><td><p>010.509.977-51</p></td><td><p>4430079692</p></td><td></td><td></td><td></td></tr><tr><td><p>JOSÉ ANTÔNIO TEIXEIRA DE SOUZA</p></td><td><p>DONA ÂNGELA</p></td><td><p>RJ-00038089</p></td><td><p>185.907,15</p></td><td><p>4.443,18</p></td></tr><tr><td><p>325.704.577-87</p></td><td><p>4430041849</p></td><td></td><td></td><td></td></tr><tr><td><p>LEONARDO TOMAZ MARQUES TORRES</p></td><td><p>MARQUES TORRES III</p></td><td><p>RJ-00004418</p></td><td><p>185.907,15</p></td><td><p>4.443,18</p></td></tr><tr><td><p>334.365.257-15</p></td><td><p>4010416246</p></td><td></td><td></td><td></td></tr><tr><td><p>LUIZ ANTÔNIO PAULINO COELHO DE CAMPOS</p></td><td><p>ONDA AZUL</p></td><td><p>RJ-00005754</p></td><td><p>152.729,87</p></td><td><p>3.650,24</p></td></tr><tr><td><p>404.665.587-91</p></td><td><p>4610040123</p></td><td></td><td></td><td></td></tr><tr><td><p>MARCELO MONTEIRO DE SOUZA</p></td><td><p>MATRIX A</p></td><td><p>SC-00013247</p></td><td><p>151.244,93</p></td><td><p>3.614,75</p></td></tr><tr><td><p>078.940.357-93</p></td><td><p>4430117942</p></td><td></td><td></td><td></td></tr><tr><td><p>MARIA DAS DORES DA SILVA RAMOS</p></td><td><p>MAR DA PÓVOA</p></td><td><p>RJ-00038279</p></td><td><p>214.508,25</p></td><td><p>5.126,75</p></td></tr><tr><td><p>329.503.497-49</p></td><td><p>3810458376</p></td><td></td><td></td><td></td></tr><tr><td><p>MARIA DAS DORES DA SILVA RAMOS</p></td><td><p>PORTO VITORIA</p></td><td><p>RJ-00038399</p></td><td><p>137.285,28</p></td><td><p>3.281,12</p></td></tr><tr><td><p>329.503.497-49</p></td><td><p>210176695</p></td><td></td><td></td><td></td></tr><tr><td><p>MOACIR BENEVIDES</p></td><td><p>POLYANNA I</p></td><td><p>RJ-00003854</p></td><td><p>74.651,76</p></td><td><p>1.784,18</p></td></tr><tr><td><p>730.344.607-91</p></td><td><p>4010056061</p></td><td></td><td></td><td></td></tr><tr><td><p>NIVERO FERNANDO AMENDOLA E OUTRO</p></td><td><p>COSTA AMENDOLA</p></td><td><p>SC-00010899</p></td><td><p>165.886,38</p></td><td><p>3.964,68</p></td></tr><tr><td><p>082.851.787-81</p></td><td><p>4430078661</p></td><td></td><td></td><td></td></tr><tr><td><p>NIVERO FERNANDO AMENDOLA E OUTRO</p></td><td><p>COSTA AMENDOLA I</p></td><td><p>SC-00010717</p></td><td><p>134.425,17</p></td><td><p>3.212,76</p></td></tr><tr><td><p>082.851.787-81</p></td><td><p>4430082031</p></td><td></td><td></td><td></td></tr><tr><td><p>NIVERO FERNANDO AMENDOLA E OUTRO</p></td><td><p>COSTA AMENDOLA II</p></td><td><p>SC-00010205</p></td><td><p>171.606,60</p></td><td><p>4.101,40</p></td></tr><tr><td><p>082.851.787-81</p></td><td><p>4430067333</p></td><td></td><td></td><td></td></tr><tr><td><p>ONACY DOS SANTOS FARIAS</p></td><td><p>CARLOS VIEIRA</p></td><td><p>RJ-00003438</p></td><td><p>55.006,56</p></td><td><p>1.314,66</p></td></tr><tr><td><p>853.193.687-04</p></td><td><p>3810211729</p></td><td></td><td></td><td></td></tr><tr><td><p>PAULO RENATO DE ANDRADE</p></td><td><p>NATALIA STRAUCH</p></td><td><p>RJ-00004518</p></td><td><p>166.458,40</p></td><td><p>3.978,36</p></td></tr><tr><td><p>800.881.397-00</p></td><td><p>4010555530</p></td><td></td><td></td><td></td></tr><tr><td><p>REGINALDO SOARES CÂMARA</p></td><td><p>BOLIVAR IV</p></td><td><p>RJ-00004160</p></td><td><p>140.520,96</p></td><td><p>3.358,45</p></td></tr><tr><td><p>845.386.437-34</p></td><td><p>4010198109</p></td><td></td><td></td><td></td></tr><tr><td><p>REGINALDO SOARES CÂMARA</p></td><td><p>FUNELLI</p></td><td><p>RJ-00005254</p></td><td><p>165.886,38</p></td><td><p>3.964,68</p></td></tr><tr><td><p>845.386.437-34</p></td><td><p>4430078084</p></td><td></td><td></td><td></td></tr><tr><td><p>REGINALDO SOARES CÂMARA</p></td><td><p>PS 101</p></td><td><p>RJ-00005586</p></td><td><p>165.886,38</p></td><td><p>3.964,68</p></td></tr><tr><td><p>845.386.437-34</p></td><td><p>4430112908</p></td><td></td><td></td><td></td></tr><tr><td><p>REINALDO JUNIOR FONSECA DE ALMEIDA MUJO</p></td><td><p>CALAMAI II</p></td><td><p>RJ-00170394</p></td><td><p>165.886,38</p></td><td><p>3.964,68</p></td></tr><tr><td><p>084.378.207-23</p></td><td><p>3810447056</p></td><td></td><td></td><td></td></tr><tr><td><p>REINALDO JUNIOR FONSECA DE ALMEIDA MUJO</p></td><td><p>CHARMOSO</p></td><td><p>RJ-00094105</p></td><td><p>191.627,37</p></td><td><p>4.579,89</p></td></tr><tr><td><p>084.378.207-23</p></td><td><p>4010133741</p></td><td></td><td></td><td></td></tr><tr><td><p>RICARDO SOARES CÂMARA</p></td><td><p>SENHORA DO MAR</p></td><td><p>RJ-00038565</p></td><td><p>137.285,28</p></td><td><p>3.281,12</p></td></tr><tr><td><p>639.431.077-87</p></td><td><p>3810057932</p></td><td></td><td></td><td></td></tr><tr><td><p>SEBASTIÃO FILIPE RAMOS</p></td><td><p>AURITA II</p></td><td><p>RJ-00107215</p></td><td><p>228.808,80</p></td><td><p>5.468,53</p></td></tr><tr><td><p>346.494.257-00</p></td><td><p>3810195235</p></td><td></td><td></td><td></td></tr><tr><td><p>SEBASTIÃO FILIPE RAMOS</p></td><td><p>DAIANA II</p></td><td><p>RJ-00005768</p></td><td><p>137.285,28</p></td><td><p>3.281,12</p></td></tr><tr><td><p>346.494.257-00</p></td><td><p>4610040131</p></td><td></td><td></td><td></td></tr><tr><td><p>SERGIO DA COSTA</p></td><td><p>PORTO FELIZ</p></td><td><p>RJ-00004088</p></td><td><p>165.886,38</p></td><td><p>3.964,68</p></td></tr><tr><td><p>766.998.469-49</p></td><td><p>4010147342</p></td><td></td><td></td><td></td></tr><tr><td><p>SERGIO DA COSTA</p></td><td><p>PORTO FELIZ I</p></td><td><p>SC-00149035</p></td><td><p>185.907,15</p></td><td><p>4.443,18</p></td></tr><tr><td><p>766.998.469-49</p></td><td><p>1610055357</p></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>35</p></td><td><p></p></td><td><p>5.611.951,83</p></td><td><p>134.125,64</p></td></tr></table>
+| AMÉRICO FILIPE RAMOS E OUTRA | SÃO JOSÉ R | SC-00009230 | 166.458,40 | 3.978,36 |
+| --- | --- | --- | --- | --- |
+| 319.433.577-49 | 4010555777 |  |  |  |
+| AMÉRICO FILIPE RAMOS E OUTRA | VÔ JOÃO | RJ-00038729 | 185.907,15 | 4.443,18 |
+| 319.433.577-49 | 3810395421 |  |  |  |
+| ANDERSON SETUBAL DOS SANTOS | IMPERADOR | SC-00009918 | 137.285,28 | 3.281,12 |
+| 104.023.787-84 | 4010126477 |  |  |  |
+| ANDERSON SETUBAL DOS SANTOS | SETUBAL DE LIMA | SC-00009848 | 188.767,26 | 4.511,54 |
+| 104.023.787-84 | 4010223189 |  |  |  |
+| ANIBAL RODRIGUES DE SOUSA | CARINHOSO | SP-00004314 | 87.519,37 | 2.091,71 |
+| 869.506.907-97 | 4010315423 |  |  |  |
+| AURELINO COTA DOS SANTOS | VALENTE DE DAVI I | SC-00009216 | 171.606,60 | 4.101,40 |
+| 415.410.909-00 | 4430067317 |  |  |  |
+| EDUARDO DE FARIA MIRANDA | JOSÉ ALMIR I | RJ-00093817 | 201.351,74 | 4.812,31 |
+| 836.443.007-63 | 4010137657 |  |  |  |
+| FERNANDO DOIN DE ABREU FILGUEIRAS E OUTROS | ISAMAR III | RJ-00003558 | 183.047,04 | 4.374,82 |
+| 012.467.107-14 | 3810236781 |  |  |  |
+| FERNANDO DOIN DE ABREU FILGUEIRAS E OUTROS | ISAMAR V | RJ-00003578 | 205.927,92 | 4.921,68 |
+| 012.467.107-14 | 3810339032 |  |  |  |
+| FERNANDO DOIN DE ABREU FILGUEIRAS E OUTROS | LUCIANA ANDRADE | RJ-00004554 | 154.445,94 | 3.691,26 |
+| 012.467.107-14 | 4010555700 |  |  |  |
+| GERALDO LOUZANO PEIXOTO DE ALENCAR | RIO AMAZONAS I | RJ-00103155 | 108.684,18 | 2.597,55 |
+| 010.509.977-51 | 4430079692 |  |  |  |
+| JOSÉ ANTÔNIO TEIXEIRA DE SOUZA | DONA ÂNGELA | RJ-00038089 | 185.907,15 | 4.443,18 |
+| 325.704.577-87 | 4430041849 |  |  |  |
+| LEONARDO TOMAZ MARQUES TORRES | MARQUES TORRES III | RJ-00004418 | 185.907,15 | 4.443,18 |
+| 334.365.257-15 | 4010416246 |  |  |  |
+| LUIZ ANTÔNIO PAULINO COELHO DE CAMPOS | ONDA AZUL | RJ-00005754 | 152.729,87 | 3.650,24 |
+| 404.665.587-91 | 4610040123 |  |  |  |
+| MARCELO MONTEIRO DE SOUZA | MATRIX A | SC-00013247 | 151.244,93 | 3.614,75 |
+| 078.940.357-93 | 4430117942 |  |  |  |
+| MARIA DAS DORES DA SILVA RAMOS | MAR DA PÓVOA | RJ-00038279 | 214.508,25 | 5.126,75 |
+| 329.503.497-49 | 3810458376 |  |  |  |
+| MARIA DAS DORES DA SILVA RAMOS | PORTO VITORIA | RJ-00038399 | 137.285,28 | 3.281,12 |
+| 329.503.497-49 | 210176695 |  |  |  |
+| MOACIR BENEVIDES | POLYANNA I | RJ-00003854 | 74.651,76 | 1.784,18 |
+| 730.344.607-91 | 4010056061 |  |  |  |
+| NIVERO FERNANDO AMENDOLA E OUTRO | COSTA AMENDOLA | SC-00010899 | 165.886,38 | 3.964,68 |
+| 082.851.787-81 | 4430078661 |  |  |  |
+| NIVERO FERNANDO AMENDOLA E OUTRO | COSTA AMENDOLA I | SC-00010717 | 134.425,17 | 3.212,76 |
+| 082.851.787-81 | 4430082031 |  |  |  |
+| NIVERO FERNANDO AMENDOLA E OUTRO | COSTA AMENDOLA II | SC-00010205 | 171.606,60 | 4.101,40 |
+| 082.851.787-81 | 4430067333 |  |  |  |
+| ONACY DOS SANTOS FARIAS | CARLOS VIEIRA | RJ-00003438 | 55.006,56 | 1.314,66 |
+| 853.193.687-04 | 3810211729 |  |  |  |
+| PAULO RENATO DE ANDRADE | NATALIA STRAUCH | RJ-00004518 | 166.458,40 | 3.978,36 |
+| 800.881.397-00 | 4010555530 |  |  |  |
+| REGINALDO SOARES CÂMARA | BOLIVAR IV | RJ-00004160 | 140.520,96 | 3.358,45 |
+| 845.386.437-34 | 4010198109 |  |  |  |
+| REGINALDO SOARES CÂMARA | FUNELLI | RJ-00005254 | 165.886,38 | 3.964,68 |
+| 845.386.437-34 | 4430078084 |  |  |  |
+| REGINALDO SOARES CÂMARA | PS 101 | RJ-00005586 | 165.886,38 | 3.964,68 |
+| 845.386.437-34 | 4430112908 |  |  |  |
+| REINALDO JUNIOR FONSECA DE ALMEIDA MUJO | CALAMAI II | RJ-00170394 | 165.886,38 | 3.964,68 |
+| 084.378.207-23 | 3810447056 |  |  |  |
+| REINALDO JUNIOR FONSECA DE ALMEIDA MUJO | CHARMOSO | RJ-00094105 | 191.627,37 | 4.579,89 |
+| 084.378.207-23 | 4010133741 |  |  |  |
+| RICARDO SOARES CÂMARA | SENHORA DO MAR | RJ-00038565 | 137.285,28 | 3.281,12 |
+| 639.431.077-87 | 3810057932 |  |  |  |
+| SEBASTIÃO FILIPE RAMOS | AURITA II | RJ-00107215 | 228.808,80 | 5.468,53 |
+| 346.494.257-00 | 3810195235 |  |  |  |
+| SEBASTIÃO FILIPE RAMOS | DAIANA II | RJ-00005768 | 137.285,28 | 3.281,12 |
+| 346.494.257-00 | 4610040131 |  |  |  |
+| SERGIO DA COSTA | PORTO FELIZ | RJ-00004088 | 165.886,38 | 3.964,68 |
+| 766.998.469-49 | 4010147342 |  |  |  |
+| SERGIO DA COSTA | PORTO FELIZ I | SC-00149035 | 185.907,15 | 4.443,18 |
+| 766.998.469-49 | 1610055357 |  |  |  |
+| TOTAL | 35 |  | 5.611.951,83 | 134.125,64 |

@@ -29,4 +29,9 @@ VICTOR GODOY VEIGA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Origem</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Destino</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Cargo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quant.</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26246 UFSC</p></td>      <td rowspan="1" colspan="1"><p>26440 UFFS</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>Total</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>9</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Origem</strong></td><td><strong>Destino</strong></td><td><strong>Cargo</strong></td><td><strong>Quant.</strong></td></tr>
+<tr><td>26246 UFSC</td><td>26440 UFFS</td><td>FCC</td><td>9</td></tr>
+<tr><td colspan="3"><strong>Total</strong></td><td><strong>9</strong></td></tr>
+</table>

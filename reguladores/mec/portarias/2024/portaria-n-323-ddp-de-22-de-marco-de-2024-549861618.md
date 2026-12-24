@@ -29,7 +29,11 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Marlon de Matos de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>8,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Tatiana Nilson dos Santos</p></td>      <td rowspan="1" colspan="1"><p>8,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Bertinetti Lopes</p></td>      <td rowspan="1" colspan="1"><p>8,18</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Marlon de Matos de Oliveira | 8,67 |
+| 2º | Tatiana Nilson dos Santos | 8,41 |
+| 3º | Lucas Bertinetti Lopes | 8,18 |
 
 Lista de pessoas candidatas negras:
 

@@ -25,6 +25,8 @@ Habilitação para exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 137 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que está habilitado a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) o seguinte estabelecimento:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p> </p> <p>T J COMERCIAL LTDA EPP</p> </td> <td> <p> </p> <p> 02.174.651/0001-23</p> <p> </p> </td> <td> <p>Av. Gov. C Calls de Oliv Filho - 00083 - Bairro: Monte Castelo -</p> <p>Município: Ubajara -</p> <p>Ceará</p> <p>CEP: 62.350-000</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| T J COMERCIAL LTDA EPP | 02.174.651/0001-23 | Av. Gov. C Calls de Oliv Filho - 00083 - Bairro: Monte Castelo -<br>Município: Ubajara -<br>Ceará<br>CEP: 62.350-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

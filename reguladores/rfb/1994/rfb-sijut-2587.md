@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2587/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2587/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2587"
-sha256_texto: "18bfdfcc4599003fbba320b22d74b4632d32677ecc8fbfb0b719fed6c2520a3d"
+sha256_texto: "0085a3a92de7da184f5eec91d668ae2f5c634e98de4a94063b3b6e80d0ec885e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 103, de 28 de julho de 1994
@@ -27,8 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 29 de julho e 1º d
 
 DIA R$ 29/07/94 0,5857 01/08/94 0,5911
 
-<table>    <tbody>      <tr>        <td>                              DIA             R$                 29/07/94         0,5857                 01/08/94         0,5911          </td>      </tr>    </tbody>  </table>
-
-<table>    <tbody>      <tr>        <td>                  </td>      </tr>    </tbody>  </table>
+DIA R$ 29/07/94 0,5857 01/08/94 0,5911
 
 SÁLVIO MEDEIROS COSTA

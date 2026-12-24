@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.138511/2023-29</p></td>      <td rowspan="1" colspan="1"><p>XXX.330.976-XX</p></td>      <td rowspan="1" colspan="1"><p>THOMAZ VICTOR SOARES CORDEIRO BATISTA</p></td>      <td rowspan="1" colspan="1"><p>4306058</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>VALE DO SOL</p></td>      <td rowspan="1" colspan="1"><p>08/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.138511/2023-29 | XXX.330.976-XX | THOMAZ VICTOR SOARES CORDEIRO BATISTA | 4306058 | RS | VALE DO SOL | 08/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.138511/2023-29</p></td>      <td rowspan="1" colspan="1"><p>XXX.330.976-XX</p></td>      <td rowspan="1" colspan="1"><p>THOMAZ VICTOR SOARES CORDEIRO BATISTA</p></td>      <td rowspan="1" colspan="1"><p>4306058</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>CACHOEIRA DO SUL</p></td>      <td rowspan="1" colspan="1"><p>30/07/202</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.138511/2023-29 | XXX.330.976-XX | THOMAZ VICTOR SOARES CORDEIRO BATISTA | 4306058 | RS | CACHOEIRA DO SUL | 30/07/202 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

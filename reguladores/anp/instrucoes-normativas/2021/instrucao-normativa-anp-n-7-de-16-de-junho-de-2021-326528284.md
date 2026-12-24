@@ -213,20 +213,71 @@ Diretor-Geral
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TERMO DE SOLICITAÇÃO DE SMP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>UORG:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo:</p></td>      <td rowspan="1" colspan="1"><p>Código: (Ex. CD I):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Justificativa (Preencher apenas caso a solicitação se enquadre no art. 3º, V, desta Instrução Normativa):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Declaro ter conhecimento de todo o teor da Instrução Normativa ANP nº 7, de 16 de junho de 2021 e estar ciente de que havendo indícios de utilização indevida de aparelhos celulares,<strong>chips</strong>ou<strong>simcards</strong>, linhas telefônicas e SMP de telecomunicações, o gestor do contrato deverá dar ciência do fato à Corregedoria - CRG, sem prejuízo da eventual necessidade de ressarcimento ao erário e de responsabilização nas esferas penal, civil e administrativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>[Local e Data]</p><p>[NOME]</p><p>[Cargo]</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP</td></tr>
+<tr><td colspan="2">TERMO DE SOLICITAÇÃO DE SMP</td></tr>
+<tr><td>Nome:</td><td>UORG:</td></tr>
+<tr><td>Cargo:</td><td>Código: (Ex. CD I):</td></tr>
+<tr><td colspan="2">Justificativa (Preencher apenas caso a solicitação se enquadre no art. 3º, V, desta Instrução Normativa):</td></tr>
+<tr><td colspan="2">Declaro ter conhecimento de todo o teor da Instrução Normativa ANP nº 7, de 16 de junho de 2021 e estar ciente de que havendo indícios de utilização indevida de aparelhos celulares,<strong>chips</strong>ou<strong>simcards</strong>, linhas telefônicas e SMP de telecomunicações, o gestor do contrato deverá dar ciência do fato à Corregedoria - CRG, sem prejuízo da eventual necessidade de ressarcimento ao erário e de responsabilização nas esferas penal, civil e administrativa.</td></tr>
+<tr><td colspan="2">[Local e Data]<br>[NOME]<br>[Cargo]</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TERMO DE RESPONSABILIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marca:</p></td>      <td rowspan="1" colspan="2"><p>Modelo:</p></td>      <td rowspan="1" colspan="1"><p>Linha telefônica:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nº do IMEI - A:</p></td>      <td rowspan="1" colspan="2"><p>Nº do IMEI - B:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Usuário:</p></td>      <td rowspan="1" colspan="1"><p>UORG:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo:</p></td>      <td rowspan="1" colspan="1"><p>Código (Ex. CD I):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Valor:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Itens inclusos:</p><p>· 1 unidade de aparelho celular;</p><p>· 1 unidade de carregador;</p><p>· 1 unidade de cabo USB;</p><p>· 1 unidade de<strong>chip</strong>/<strong>simcard</strong>;</p><p>· 1 unidade de fone de ouvido.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Declaro ter conhecimento de todo o teor da Instrução Normativa ANP nº 7, de 16 de junho de 2021 e estar ciente de que havendo indícios de utilização indevida de aparelhos celulares,<strong>chips</strong>ou<strong>simcards</strong>, linhas telefônicas e SMP de telecomunicações, o gestor do contrato deverá dar ciência do fato à Corregedoria - CRG, sem prejuízo eventual ressarcimento ao erário e de responsabilização nas esferas penal, civil e administrativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>[Local e Data]</p><p>[NOME]</p><p>[Cargo]</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP</td></tr>
+<tr><td colspan="4">TERMO DE RESPONSABILIDADE</td></tr>
+<tr><td>Marca:</td><td colspan="2">Modelo:</td><td>Linha telefônica:</td></tr>
+<tr><td colspan="2">Nº do IMEI - A:</td><td colspan="2">Nº do IMEI - B:</td></tr>
+<tr><td colspan="3">Usuário:</td><td>UORG:</td></tr>
+<tr><td colspan="3">Cargo:</td><td>Código (Ex. CD I):</td></tr>
+<tr><td colspan="4">Valor:</td></tr>
+<tr><td colspan="4">Itens inclusos:<br>· 1 unidade de aparelho celular;<br>· 1 unidade de carregador;<br>· 1 unidade de cabo USB;<br>· 1 unidade de<strong>chip</strong>/<strong>simcard</strong>;<br>· 1 unidade de fone de ouvido.</td></tr>
+<tr><td colspan="4">Declaro ter conhecimento de todo o teor da Instrução Normativa ANP nº 7, de 16 de junho de 2021 e estar ciente de que havendo indícios de utilização indevida de aparelhos celulares,<strong>chips</strong>ou<strong>simcards</strong>, linhas telefônicas e SMP de telecomunicações, o gestor do contrato deverá dar ciência do fato à Corregedoria - CRG, sem prejuízo eventual ressarcimento ao erário e de responsabilização nas esferas penal, civil e administrativa.</td></tr>
+<tr><td colspan="4">[Local e Data]<br>[NOME]<br>[Cargo]</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>TERMO DE BAIXA DE RESPONSABILIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marca:</p></td>      <td rowspan="1" colspan="2"><p>Modelo:</p></td>      <td rowspan="1" colspan="1"><p>Linha telefônica:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nº do IMEI - A:</p></td>      <td rowspan="1" colspan="2"><p>Nº do IMEI - B:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Usuário:</p></td>      <td rowspan="1" colspan="1"><p>UORG:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo:</p></td>      <td rowspan="1" colspan="1"><p>Código (Ex. CD I):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Valor:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Itens devolvidos:</p><p>·1 unidade de aparelho celular;</p><p>·1 unidade de carregador;</p><p>·1 unidade de cabo USB;</p><p>·1 unidade de<strong>chip</strong>/<strong>simcard</strong>;</p><p>· 1 unidade de fone de ouvido.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Declaro que os materiais acima especificados, a partir desta data, não se encontram mais sob a responsabilidade do agente público indicado neste documento como responsável.</p><p>[Local e Data]</p><p>[NOME]</p><p>[Cargo]</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP</td></tr>
+<tr><td colspan="4">TERMO DE BAIXA DE RESPONSABILIDADE</td></tr>
+<tr><td>Marca:</td><td colspan="2">Modelo:</td><td>Linha telefônica:</td></tr>
+<tr><td colspan="2">Nº do IMEI - A:</td><td colspan="2">Nº do IMEI - B:</td></tr>
+<tr><td colspan="3">Usuário:</td><td>UORG:</td></tr>
+<tr><td colspan="3">Cargo:</td><td>Código (Ex. CD I):</td></tr>
+<tr><td colspan="4">Valor:</td></tr>
+<tr><td colspan="4">Itens devolvidos:<br>·1 unidade de aparelho celular;<br>·1 unidade de carregador;<br>·1 unidade de cabo USB;<br>·1 unidade de<strong>chip</strong>/<strong>simcard</strong>;<br>· 1 unidade de fone de ouvido.</td></tr>
+<tr><td colspan="4">Declaro que os materiais acima especificados, a partir desta data, não se encontram mais sob a responsabilidade do agente público indicado neste documento como responsável.<br>[Local e Data]<br>[NOME]<br>[Cargo]</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>AUTORIZAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Usuário:</p></td>      <td rowspan="1" colspan="1"><p>UORG:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo:</p></td>      <td rowspan="1" colspan="1"><p>Código (Ex. CD I):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de utilização:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Autorizo a utilização de SMP pelo agente público acima indicado.</p><p>[Local e Data]</p><p>[NOME]</p><p>[Cargo]</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP</td></tr>
+<tr><td colspan="2">AUTORIZAÇÃO</td></tr>
+<tr><td>Usuário:</td><td>UORG:</td></tr>
+<tr><td>Cargo:</td><td>Código (Ex. CD I):</td></tr>
+<tr><td colspan="2">Período de utilização:</td></tr>
+<tr><td colspan="2">Autorizo a utilização de SMP pelo agente público acima indicado.<br>[Local e Data]<br>[NOME]<br>[Cargo]</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TERMO DE SOLICITAÇÃO DE HABILITAÇÃO DE<strong>ROAMING</strong>INTERNACIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Linha telefônica:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Usuário:</p></td>      <td rowspan="1" colspan="1"><p>UORG:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo:</p></td>      <td rowspan="1" colspan="1"><p>Código (Ex. CD I):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem:</p></td>      <td rowspan="1" colspan="1"><p>Data de Partida:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Destino:</p></td>      <td rowspan="1" colspan="1"><p>Data de Chegada:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Declaro ter conhecimento de todo o teor da Instrução Normativa ANP nº 7, de 16 de junho de 2021 e estar ciente de que havendo indícios de utilização indevida de aparelhos celulares,<strong>chips</strong>ou<strong>simcards</strong>, linhas telefônicas e SMP de telecomunicações, o gestor do contrato deverá dar ciência do fato à Corregedoria - CRG, sem prejuízo da eventual necessidade de ressarcimento ao erário e de responsabilização nas esferas penal, civil e administrativa.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>[Local e Data]</p><p>[NOME]</p><p>[Cargo]</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">AGÊNCIA NACIONAL DO PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS - ANP</td></tr>
+<tr><td colspan="2">TERMO DE SOLICITAÇÃO DE HABILITAÇÃO DE<strong>ROAMING</strong>INTERNACIONAL</td></tr>
+<tr><td colspan="2">Linha telefônica:</td></tr>
+<tr><td>Usuário:</td><td>UORG:</td></tr>
+<tr><td>Cargo:</td><td>Código (Ex. CD I):</td></tr>
+<tr><td>Origem:</td><td>Data de Partida:</td></tr>
+<tr><td>Destino:</td><td>Data de Chegada:</td></tr>
+<tr><td colspan="2">Declaro ter conhecimento de todo o teor da Instrução Normativa ANP nº 7, de 16 de junho de 2021 e estar ciente de que havendo indícios de utilização indevida de aparelhos celulares,<strong>chips</strong>ou<strong>simcards</strong>, linhas telefônicas e SMP de telecomunicações, o gestor do contrato deverá dar ciência do fato à Corregedoria - CRG, sem prejuízo da eventual necessidade de ressarcimento ao erário e de responsabilização nas esferas penal, civil e administrativa.</td></tr>
+<tr><td colspan="2">[Local e Data]<br>[NOME]<br>[Cargo]</td></tr>
+</table>

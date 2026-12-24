@@ -41,7 +41,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT 3 51 05 RS 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II -Denominação: Irmandade Santa Casa de Misericórdia de Porto Alegre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 92.815.000/0001-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 2237253</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Professor Annes Dias, 295 Centro - CEP: 90020-160, Porto Alegre - RS</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT 3 51 05 RS 10
+
+II -Denominação: Irmandade Santa Casa de Misericórdia de Porto Alegre
+
+III - CNPJ: 92.815.000/0001-68
+
+IV - CNES: 2237253
+
+V - Endereço: Professor Annes Dias, 295 Centro - CEP: 90020-160, Porto Alegre - RS
 
 **Art. 2°** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos.
 

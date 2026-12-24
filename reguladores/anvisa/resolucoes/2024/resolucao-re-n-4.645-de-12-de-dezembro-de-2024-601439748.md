@@ -27,4 +27,7 @@ CLAUDIOSVAM MARTINS ALVES DE SOUSA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social - CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nº de Processo</p></td>      <td rowspan="1" colspan="1"><p>Expediente da petição/Processo</p></td>      <td rowspan="1" colspan="1"><p>Expediente do Pedido de Desistência</p></td>      <td rowspan="1" colspan="1"><p>Assunto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03.560.974/0001-18</p></td>      <td rowspan="1" colspan="1"><p>25351.363694/2024-10</p></td>      <td rowspan="1" colspan="1"><p>1002979/24-6</p></td>      <td rowspan="1" colspan="1"><p>1469437/24-4</p></td>      <td rowspan="1" colspan="1"><p>10821 - ENSAIOS CLÍNICOS - Atualização de Brochura do Investigador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56.994.502/0001-30</p></td>      <td rowspan="1" colspan="1"><p>25351.741355/2018-31</p></td>      <td rowspan="1" colspan="1"><p>1441487/24-2</p></td>      <td rowspan="1" colspan="1"><p>1660367/24-7</p></td>      <td rowspan="1" colspan="1"><p>10824 - ENSAIOS CLÍNICOS - Emenda Substancial a Protocolo Clínico</p></td>     </tr>    </tbody>   </table>
+| Razão Social - CNPJ | Nº de Processo | Expediente da petição/Processo | Expediente do Pedido de Desistência | Assunto |
+| --- | --- | --- | --- | --- |
+| 03.560.974/0001-18 | 25351.363694/2024-10 | 1002979/24-6 | 1469437/24-4 | 10821 - ENSAIOS CLÍNICOS - Atualização de Brochura do Investigador |
+| 56.994.502/0001-30 | 25351.741355/2018-31 | 1441487/24-2 | 1660367/24-7 | 10824 - ENSAIOS CLÍNICOS - Emenda Substancial a Protocolo Clínico |

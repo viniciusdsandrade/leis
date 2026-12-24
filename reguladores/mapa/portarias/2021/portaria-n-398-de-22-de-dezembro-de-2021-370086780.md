@@ -21,7 +21,41 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 **Art. 1** - Habilitar os Médicos Veterinários abaixo discriminados para a colheita de material e envio de amostras aos laboratórios credenciados para o diagnóstico de Mormo, observando as normas e dispositivos legais em vigor:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ORDEM</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>ALESSANDRA CAROLINE FÉLIX ZANARDI</p></td>      <td rowspan="1" colspan="1"><p>54025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>ANA CLAUDIA FUSCHILLO</p></td>      <td rowspan="1" colspan="1"><p>53259</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>AMANDA DE CASTRO GUSSON</p></td>      <td rowspan="1" colspan="1"><p>43210</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>ANA CAROLINA DO AMARAL</p></td>      <td rowspan="1" colspan="1"><p>52818</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>BEATRIZ MOREIRA ANDRIOLI</p></td>      <td rowspan="1" colspan="1"><p>48171</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>CAROLINE AMBIEL BARROS GIL DUARTE</p></td>      <td rowspan="1" colspan="1"><p>53974</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>CRISTINA AVIZ</p></td>      <td rowspan="1" colspan="1"><p>50416</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>DAIANE CENTURION RAMOS</p></td>      <td rowspan="1" colspan="1"><p>53386</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>DEISE ALINE FLORENCIO</p></td>      <td rowspan="1" colspan="1"><p>53107</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>DYEGO STEFFAN DE OLIVEIRA LIMA</p></td>      <td rowspan="1" colspan="1"><p>53417</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>FERNANDO AUGUSTO ROCCHETTO DACOSTA</p></td>      <td rowspan="1" colspan="1"><p>49218</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL JABISMAR GUELPA</p></td>      <td rowspan="1" colspan="1"><p>44137</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL SANTOS DE ARAÚJO</p></td>      <td rowspan="1" colspan="1"><p>45830</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA MARQUES VERNAGLIA</p></td>      <td rowspan="1" colspan="1"><p>55369</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>GIULIANNA PUCCI DE SOUZA PRUDENTE DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>53520</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME LUIZ GOMES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>40823</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>HEITOR CESTARI</p></td>      <td rowspan="1" colspan="1"><p>41710</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>INGRID DE SOUZA RUGANI</p></td>      <td rowspan="1" colspan="1"><p>52867</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>ISABELA ARÍCIA KEMERER</p></td>      <td rowspan="1" colspan="1"><p>53554</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>JANE IARA GARCIA</p></td>      <td rowspan="1" colspan="1"><p>53568</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>JÉSSICA CRISTINA GREGO</p></td>      <td rowspan="1" colspan="1"><p>36642</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>LAIS CECATO MOURA LEAL</p></td>      <td rowspan="1" colspan="1"><p>48733</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>LORENA FAVERO SALVADOR RICARDO</p></td>      <td rowspan="1" colspan="1"><p>49827</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>LUIS GUSTAVO VIGNOLI</p></td>      <td rowspan="1" colspan="1"><p>52416</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>MAURICIO GRAMBONI BORGO</p></td>      <td rowspan="1" colspan="1"><p>53078</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>OSVALDO APARECIDO JACHETA JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>19545</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>PAULO GUILHERME DA SILVA WEDEKIM</p></td>      <td rowspan="1" colspan="1"><p>52610</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>SARAH FABRICIO LEITE</p></td>      <td rowspan="1" colspan="1"><p>52505</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>VANESSA CRISTINA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>49728</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>VINÍCIUS RODRIGUES FERNANDES</p></td>      <td rowspan="1" colspan="1"><p>52974</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>VITOR AMADEU DE OLIVEIRA FACI</p></td>      <td rowspan="1" colspan="1"><p>52162</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>VITOR DE SOUZA SILVA</p></td>      <td rowspan="1" colspan="1"><p>42112</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>VITÓRIA ABAZ GALERO</p></td>      <td rowspan="1" colspan="1"><p>44559</p></td>     </tr>    </tbody>   </table>
+| ORDEM | NOME | CRMV-SP |
+| --- | --- | --- |
+| 1 | ALESSANDRA CAROLINE FÉLIX ZANARDI | 54025 |
+| 2 | ANA CLAUDIA FUSCHILLO | 53259 |
+| 3 | AMANDA DE CASTRO GUSSON | 43210 |
+| 4 | ANA CAROLINA DO AMARAL | 52818 |
+| 5 | BEATRIZ MOREIRA ANDRIOLI | 48171 |
+| 6 | CAROLINE AMBIEL BARROS GIL DUARTE | 53974 |
+| 7 | CRISTINA AVIZ | 50416 |
+| 8 | DAIANE CENTURION RAMOS | 53386 |
+| 9 | DEISE ALINE FLORENCIO | 53107 |
+| 10 | DYEGO STEFFAN DE OLIVEIRA LIMA | 53417 |
+| 11 | FERNANDO AUGUSTO ROCCHETTO DACOSTA | 49218 |
+| 12 | GABRIEL JABISMAR GUELPA | 44137 |
+| 13 | GABRIEL SANTOS DE ARAÚJO | 45830 |
+| 14 | GABRIELA MARQUES VERNAGLIA | 55369 |
+| 15 | GIULIANNA PUCCI DE SOUZA PRUDENTE DOS SANTOS | 53520 |
+| 16 | GUILHERME LUIZ GOMES DA SILVA | 40823 |
+| 17 | HEITOR CESTARI | 41710 |
+| 18 | INGRID DE SOUZA RUGANI | 52867 |
+| 19 | ISABELA ARÍCIA KEMERER | 53554 |
+| 20 | JANE IARA GARCIA | 53568 |
+| 21 | JÉSSICA CRISTINA GREGO | 36642 |
+| 22 | LAIS CECATO MOURA LEAL | 48733 |
+| 23 | LORENA FAVERO SALVADOR RICARDO | 49827 |
+| 24 | LUIS GUSTAVO VIGNOLI | 52416 |
+| 25 | MAURICIO GRAMBONI BORGO | 53078 |
+| 26 | OSVALDO APARECIDO JACHETA JUNIOR | 19545 |
+| 27 | PAULO GUILHERME DA SILVA WEDEKIM | 52610 |
+| 28 | SARAH FABRICIO LEITE | 52505 |
+| 29 | VANESSA CRISTINA PEREIRA | 49728 |
+| 30 | VINÍCIUS RODRIGUES FERNANDES | 52974 |
+| 31 | VITOR AMADEU DE OLIVEIRA FACI | 52162 |
+| 32 | VITOR DE SOUZA SILVA | 42112 |
+| 33 | VITÓRIA ABAZ GALERO | 44559 |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente.
 

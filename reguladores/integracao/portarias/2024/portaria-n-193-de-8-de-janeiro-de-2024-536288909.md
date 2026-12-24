@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, SUBSTITUTO, no uso da compe
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Itabirinha</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>162</p></td>      <td rowspan="1" colspan="1"><p>27/12/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.026209/2024-26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Rio Pardo de Minas</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>280</p></td>      <td rowspan="1" colspan="1"><p>14/11/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.026149/2024-41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Santo Antônio do Amparo</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>1.983</p></td>      <td rowspan="1" colspan="1"><p>20/11/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.025989/2024-97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>São José do Divino</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>044</p></td>      <td rowspan="1" colspan="1"><p>22/12/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.026208/2024-81</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MG | Itabirinha | Chuvas Intensas - 1.3.2.1.4 | 162 | 27/12/2023 | 59051.026209/2024-26 |
+| MG | Rio Pardo de Minas | Seca - 1.4.1.2.0 | 280 | 14/11/2023 | 59051.026149/2024-41 |
+| MG | Santo Antônio do Amparo | Vendaval - 1.3.2.1.5 | 1.983 | 20/11/2023 | 59051.025989/2024-97 |
+| MG | São José do Divino | Chuvas Intensas - 1.3.2.1.4 | 044 | 22/12/2023 | 59051.026208/2024-81 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria SDCI/MDIC nº 11, de 3 de fevereiro de 2017, o respectivo modelo de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Roteador de dados por rede sem fio, para monitoramento remoto de medidores de energia elétrica, baseado em técnica digital</p></td><td><p>VGW2200</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Roteador de dados por rede sem fio, para monitoramento remoto de medidores de energia elétrica, baseado em técnica digital | VGW2200 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -47,4 +47,8 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Código</p></td><td><p>Proposta</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>MA</p></td><td><p>Amarante do Maranhão</p></td><td><p>210060</p></td><td><p>6969836</p></td><td><p>01 USB</p></td><td><p>25000.091068/2014-24</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>45074</p></td><td><p>R$ 137.186,40</p></td></tr><tr><td><p>MA</p></td><td><p>Amarante do Maranhão</p></td><td><p>210060</p></td><td><p>7180071</p></td><td><p>01 USA</p></td><td><p>25000.091068/2014-24</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>13710</p></td><td><p>R$ 151.647,60</p></td></tr><tr><td><p>TOTAL/ ANO</p></td><td><p>R$ 288.834,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | SIPAR | Gestão | Código | Proposta | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | Amarante do Maranhão | 210060 | 6969836 | 01 USB | 25000.091068/2014-24 | Municipal | 82.51 | 45074 | R$ 137.186,40 |
+| MA | Amarante do Maranhão | 210060 | 7180071 | 01 USA | 25000.091068/2014-24 | Municipal | 82.51 | 13710 | R$ 151.647,60 |
+| TOTAL/ ANO | R$ 288.834,00 |  |  |  |  |  |  |  |  |

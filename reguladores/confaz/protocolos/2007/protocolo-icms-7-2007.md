@@ -51,7 +51,10 @@ O Anexo I do Protocolo ICMS 42/05 , fica acrescido dos itens 5 e 6, com a seguin
 
 "ANEXO I
 
-<table><tr><td>        </td>   <td>            <p>     NOME DA EMPRESA    </p>   </td>   <td>            <p>     CNPJ    </p>   </td>   <td>            <p>     IE    </p>   </td>   <td>            <p>     UF    </p>   </td>  </tr><tr><td>            <p>     5    </p>   </td>   <td>            <p>     FERROVIA CENTRO-ATLÂNTICA S/A    </p>   </td>   <td>            <p>     00.924.429/0006-80    </p>   </td>   <td>            <p>     10.285.297-9    </p>   </td>   <td>            <p>     GO    </p>   </td>  </tr><tr><td>            <p>     6    </p>   </td>   <td>            <p>     FERROVIA CENTRO ATLÂNTICO SUL    </p>   </td>   <td>            <p>     00.924.429/0007-60    </p>   </td>   <td>            <p>     27.092.369-1    </p>   </td>   <td>            <p>     SE    </p>   </td>  </tr></table>
+|  | NOME DA EMPRESA | CNPJ | IE | UF |
+| --- | --- | --- | --- | --- |
+| 5 | FERROVIA CENTRO-ATLÂNTICA S/A | 00.924.429/0006-80 | 10.285.297-9 | GO |
+| 6 | FERROVIA CENTRO ATLÂNTICO SUL | 00.924.429/0007-60 | 27.092.369-1 | SE |
 
 ".
 

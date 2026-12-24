@@ -27,7 +27,16 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>01.950.374/0001-30</p></td>      <td rowspan="1" colspan="1"><p>75.812.957</p></td>      <td rowspan="1" colspan="1"><p>MARINE PRODUCTION SYSTEM DO BRASIL LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>02.873.528/0013-34</p></td>      <td rowspan="1" colspan="1"><p>12.897.987</p></td>      <td rowspan="1" colspan="1"><p>BP ENERGY DO BRASIL LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>02.873.528/0014-15</p></td>      <td rowspan="1" colspan="1"><p>12.897.979</p></td>      <td rowspan="1" colspan="1"><p>BP ENERGY DO BRASIL LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>02.873.528/0015-04</p></td>      <td rowspan="1" colspan="1"><p>12.897.995</p></td>      <td rowspan="1" colspan="1"><p>BP ENERGY DO BRASIL LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>02.873.528/0001-09</p></td>      <td rowspan="1" colspan="1"><p>75.867.042</p></td>      <td rowspan="1" colspan="1"><p>BP ENERGY DO BRASIL LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>48</td><td>RJ</td><td>01.950.374/0001-30</td><td>75.812.957</td><td>MARINE PRODUCTION SYSTEM DO BRASIL LTDA.</td></tr>
+<tr><td>49</td><td>RJ</td><td>02.873.528/0013-34</td><td>12.897.987</td><td>BP ENERGY DO BRASIL LTDA.</td></tr>
+<tr><td>50</td><td>RJ</td><td>02.873.528/0014-15</td><td>12.897.979</td><td>BP ENERGY DO BRASIL LTDA.</td></tr>
+<tr><td>51</td><td>RJ</td><td>02.873.528/0015-04</td><td>12.897.995</td><td>BP ENERGY DO BRASIL LTDA.</td></tr>
+<tr><td>52</td><td>RJ</td><td>02.873.528/0001-09</td><td>75.867.042</td><td>BP ENERGY DO BRASIL LTDA.</td></tr>
+</table>
 
 ".
 

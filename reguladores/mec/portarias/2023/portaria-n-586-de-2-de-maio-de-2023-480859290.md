@@ -21,8 +21,22 @@ O Pró-Reitor de Desenvolvimento de Pessoas, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público de Provas e Títulos para a classe de Professor da Carreira do Magistério Superior desta Universidade, conforme Edital n° 04/2022, publicado no DOU de 21/07/2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Instituto de Letras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Coordenação Acadêmica de Ensino de Letras</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Língua Portuguesa com ênfase em Dialetologia, Sociolinguística e Contato entre Línguas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.022564/23-39</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Não houve candidato aprovado</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Campus: Salvador</td><td>Unidade: Instituto de Letras</td></tr>
+<tr><td>Departamento: Coordenação Acadêmica de Ensino de Letras</td><td>Área de Conhecimento: Língua Portuguesa com ênfase em Dialetologia, Sociolinguística e Contato entre Línguas</td></tr>
+<tr><td>Classe: Adjunto A</td><td>Regime de Trabalho: DE</td></tr>
+<tr><td>Processo: 23066.022564/23-39</td><td>Vagas: 1</td></tr>
+<tr><td colspan="2">Não houve candidato aprovado</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade: Instituto de Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Física do Estado Sólido</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Teoria e Fenomenologia de Partículas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe: Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: DE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo:23066.023287/2023-81</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Eduardo da Silva Almeida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Gláuber Sampaio dos Santos</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade: Instituto de Física |
+| --- | --- |
+| Departamento: Física do Estado Sólido | Área de Conhecimento: Teoria e Fenomenologia de Partículas |
+| Classe: Adjunto A | Regime de Trabalho: DE |
+| Processo:23066.023287/2023-81 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome |
+| 1º | Eduardo da Silva Almeida |
+| 2º | Gláuber Sampaio dos Santos |
 
 JEILSON BARRETO ANDRADE

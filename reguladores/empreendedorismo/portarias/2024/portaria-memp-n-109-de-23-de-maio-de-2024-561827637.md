@@ -89,13 +89,19 @@ MÁRCIO LUIZ FRANÇA GOMES
 
 ANEXO IMONTANTE DE RECURSOS DISPONÍVEL PARA RESSARCIMENTO DO DESCONTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO FINANCEIRA</p></td>      <td rowspan="1" colspan="1"><p>LIMITE DE RECURSOS PARA RESSARCIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banco do Brasil</p></td>      <td rowspan="1" colspan="1"><p>R$ 333.000.000,00 (trezentos e trinta e três milhões de reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal</p></td>      <td rowspan="1" colspan="1"><p>R$ 333.000.000,00 (trezentos e trinta e três milhões de reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A ser distribuído</p></td>      <td rowspan="1" colspan="1"><p>R$ 334.000.000,00 (trezentos e trinta e quatro milhões de reais)</p></td>     </tr>    </tbody>   </table>
+| INSTITUIÇÃO FINANCEIRA | LIMITE DE RECURSOS PARA RESSARCIMENTO |
+| --- | --- |
+| Banco do Brasil | R$ 333.000.000,00 (trezentos e trinta e três milhões de reais) |
+| Caixa Econômica Federal | R$ 333.000.000,00 (trezentos e trinta e três milhões de reais) |
+| A ser distribuído | R$ 334.000.000,00 (trezentos e trinta e quatro milhões de reais) |
 
 ANEXO IIRELAÇÃO INDIVIDUALIZADA DOS DESCONTOS CONCEDIDOS
 
 Programa Nacional de Apoio às Microempresas e Empresas de Pequeno Porte - Pronampe
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p><p>ou NOME DO</p><p>BENEFICIÁRIO</p></td>      <td rowspan="1" colspan="1"><p>CNPJ ou CPF DO</p><p>BENEFICIÁRIO</p></td>      <td rowspan="1" colspan="1"><p>LIMITE DE FATURAMENTO DO MUTUÁRIO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DE CADA</p><p>OPERAÇÃO</p><p>CONTRATADA</p></td>      <td rowspan="1" colspan="1"><p>DATA DA CONCESSÃO DO</p><p>BENEFÍCIO/</p><p>CONTRATAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO</p><p>DESCONTO</p><p>CONCEDIDO</p><p>(R$)</p></td>      <td rowspan="1" colspan="1"><p>PERCENTUAL DE DESCONTO CONCEDIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Até 360.000,00 ou Maior que R$ 360.000,00</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL<br>ou NOME DO<br>BENEFICIÁRIO | CNPJ ou CPF DO<br>BENEFICIÁRIO | LIMITE DE FATURAMENTO DO MUTUÁRIO | VALOR DE CADA<br>OPERAÇÃO<br>CONTRATADA | DATA DA CONCESSÃO DO<br>BENEFÍCIO/<br>CONTRATAÇÃO | VALOR DO<br>DESCONTO<br>CONCEDIDO<br>(R$) | PERCENTUAL DE DESCONTO CONCEDIDO |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | Até 360.000,00 ou Maior que R$ 360.000,00 |  |  |  |  |
 
 ANEXO IIIMODELO DE SOLICITAÇÃO FORMAL PARA RESSARCIMENTO E DECLARAÇÃO DE RESPONSABILIDADE
 
@@ -109,7 +115,8 @@ Dados para contato:
 
 Para fins de ressarcimento a esta instituição financeira, encaminhamos, em anexo, as planilhas com as informações dos descontos concedidos de acordo coma metodologia de cálculo, os termos e as condições estabelecidos pelo Decreto nº 11.730, de 9 de outubro de 2023, conforme abaixo demonstrado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS E ANO DE REFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DOS DESCONTOS CONCEDIDOS</p></td>      <td rowspan="1" colspan="1"><p>LIMITE DE FATURAMENTO DO MUTUÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| MÊS E ANO DE REFERÊNCIA | VALOR TOTAL DOS DESCONTOS CONCEDIDOS | LIMITE DE FATURAMENTO DO MUTUÁRIO |
+| --- | --- | --- |
 
 Os valores dos descontos concedidos, constantes no quadro acima, deverão ser atualizados até a data de ressarcimento, conforme metodologia estabelecida pela Portaria nº 109.
 

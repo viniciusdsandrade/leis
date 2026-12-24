@@ -31,7 +31,11 @@ CONSIDERANDO a solicitaﾃｧﾃ｣o recebida da Secretaria de Fazenda do Estado do Espﾃ
 
 ESPﾃ抗ITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZﾃグ SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48</p></td>      <td rowspan="1" colspan="1"><p>BRASCOF LTDA</p></td>      <td rowspan="1" colspan="1"><p>54.628.906/0002-65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>SUCDEN DO BRASIL LTDA</p></td>      <td rowspan="1" colspan="1"><p>00.308.337/0008-37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>COFCO INTERNATIONAL COMERCIO E ARMAZENAGEM DE GRﾃグS LTDA</p></td>      <td rowspan="1" colspan="1"><p>08.963.419/0003-12</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZﾃグ SOCIAL | CNPJ |
+| --- | --- | --- |
+| 48 | BRASCOF LTDA | 54.628.906/0002-65 |
+| 49 | SUCDEN DO BRASIL LTDA | 00.308.337/0008-37 |
+| 50 | COFCO INTERNATIONAL COMERCIO E ARMAZENAGEM DE GRﾃグS LTDA | 08.963.419/0003-12 |
 
 ".
 

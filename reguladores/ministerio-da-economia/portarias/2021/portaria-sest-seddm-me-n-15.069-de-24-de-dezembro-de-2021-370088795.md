@@ -25,7 +25,13 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS DA SECRETARIA
 
 **Parágrafo único.** Do total de 9.349 vagas, 775 possuem prazos de vigência limitados, e serão extintas em 27.3.2022, conforme estabelecido no quadro abaixo. Após este período, o limite para o quadro de pessoal próprio do HCPA será de 8.574 vagas, sem prazo determinado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Prazo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Próprio Permanente</p></td>      <td rowspan="1" colspan="1"><p>8.574</p></td>      <td rowspan="1" colspan="1"><p>Indeterminado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Temporário Demanda / Coronavírus</p></td>      <td rowspan="1" colspan="1"><p>775</p></td>      <td rowspan="1" colspan="1"><p>27.3.2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="2"><p>9.349</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Tipo</td><td>Quantidade</td><td>Prazo</td></tr>
+<tr><td>Quadro Próprio Permanente</td><td>8.574</td><td>Indeterminado</td></tr>
+<tr><td>Quadro Temporário Demanda / Coronavírus</td><td>775</td><td>27.3.2022</td></tr>
+<tr><td>Total</td><td colspan="2">9.349</td></tr>
+</table>
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas são considerados:
 

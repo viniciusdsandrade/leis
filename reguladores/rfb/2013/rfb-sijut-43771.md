@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43771/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43771/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43771"
-sha256_texto: "68ed2a4a7a8f53781fe4a4e9bd6c040c6ba10b52ff24c2cf73551e2668ef56fe"
+sha256_texto: "9d6bf47a8ef4e2661b05ed114eb8e1c253f7c961994f9237a4d1c40222f75fb4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/IMP nº 12, de 10 de julho de 2013
@@ -41,4 +41,13 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>23.435.605/0001-00 </p>    </td>    <td>    <p>IMABEL </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.70.00</p>    </td>    <td>    <p>L</p>    </td>   </tr>   <tr>    <td>    <p>23.435.605/0001-00 </p>    </td>    <td>    <p>FOGO MINEIRO </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.70.00</p>    </td>    <td>    <p>L</p>    </td>   </tr>   <tr>    <td>    <p>23.435.605/0001-00 </p>    </td>    <td>    <p>EMBURANA (AGUARDENTE COMPOSTA) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00</p>    </td>    <td>    <p>L</p>    </td>   </tr>   <tr>    <td>    <p>23.435.605/0001-00 </p>    </td>    <td>    <p>SÃO PAULO </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.70.00</p>    </td>    <td>    <p>L</p>    </td>   </tr>   <tr>    <td>    <p>23.435.605/0001-00 </p>    </td>    <td>    <p>SÃO PAULO (AGUARDENTE COMPOSTA DE ALCATRAO) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>23.435.605/0001-00 </p>    </td>    <td>    <p>SAO PAULO </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2205.10.00</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>23.435.605/0001-00 </p>    </td>    <td>    <p>MARANHENSE (APERITIVOS E AMARGOS) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00</p>    </td>    <td>    <p>K</p>    </td>   </tr>   <tr>    <td>    <p>23.435.605/0001-00 </p>    </td>    <td>    <p>MARANHENSE </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2205.10.00</p>    </td>    <td>    <p>E</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 23.435.605/0001-00 | IMABEL | De 671ml até 1000ml | 2208.70.00 | L |
+| 23.435.605/0001-00 | FOGO MINEIRO | De 671ml até 1000ml | 2208.70.00 | L |
+| 23.435.605/0001-00 | EMBURANA (AGUARDENTE COMPOSTA) | De 671ml até 1000ml | 2208.90.00 | L |
+| 23.435.605/0001-00 | SÃO PAULO | De 671ml até 1000ml | 2208.70.00 | L |
+| 23.435.605/0001-00 | SÃO PAULO (AGUARDENTE COMPOSTA DE ALCATRAO) | De 671ml até 1000ml | 2208.90.00 | J |
+| 23.435.605/0001-00 | SAO PAULO | De 671ml até 1000ml | 2205.10.00 | H |
+| 23.435.605/0001-00 | MARANHENSE (APERITIVOS E AMARGOS) | De 671ml até 1000ml | 2208.90.00 | K |
+| 23.435.605/0001-00 | MARANHENSE | De 376ml até 670ml | 2205.10.00 | E |

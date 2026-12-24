@@ -25,15 +25,28 @@ O Plenário do Conselho Regional de Farmácia do Estado de Pernambuco, Autarquia
 
 I - PESSOAS FÍSICAS
 
-<table><tr></tr><tr><td></td><td><p>VALOR DA ANUIDADE (R$)</p></td></tr><tr><td><p>PESSOA FÍSICA -FARMACÊUTICOS</p><p>PESSOA FÍSICA - NÍVEL MÉDIO</p></td><td><p>R$ 543,08</p><p>R$ 271,53</p></td></tr><tr><td><p>RECÉM INSCRITO</p><p>(1ª INSCRIÇÃO)</p></td><td><p>50% dos respectivos</p><p>valores para nível superior</p><p>e para nível médio</p></td></tr></table>
+|  | VALOR DA ANUIDADE (R$) |
+| --- | --- |
+| PESSOA FÍSICA -FARMACÊUTICOS<br>PESSOA FÍSICA - NÍVEL MÉDIO | R$ 543,08<br>R$ 271,53 |
+| RECÉM INSCRITO<br>(1ª INSCRIÇÃO) | 50% dos respectivos<br>valores para nível superior<br>e para nível médio |
 
 II - PESSOAS JURÍDICAS
 
-<table><tr></tr><tr><td><p>CAPITAL SOCIAL</p></td><td><p>VALOR DA ANUIDADE (R$)</p></td></tr><tr><td><p>Até 50.000,00</p></td><td><p>R$ 754,29</p></td></tr><tr><td><p>Acima de 50.000,00 e até 200.000,00</p></td><td><p>R$ 1.508,61</p></td></tr><tr><td><p>Acima de 200.000,00 e até 500.000,00</p></td><td><p>R$ 2.262,90</p></td></tr><tr><td><p>Acima de 500.000,00 e até 1.000.000,00</p></td><td><p>R$ 3.017,20</p></td></tr><tr><td><p>Acima de 1.000.000,00 e até 2.000.000,00</p></td><td><p>R$ 3.771,53</p></td></tr><tr><td><p>Acima de 2.000.000,00 e até 10.000.000,00</p></td><td><p>R$ 4.525,82</p></td></tr><tr><td><p>Acima de 10.000.000,00</p></td><td><p>R$ 6.034,41</p></td></tr></table>
+| CAPITAL SOCIAL | VALOR DA ANUIDADE (R$) |
+| --- | --- |
+| Até 50.000,00 | R$ 754,29 |
+| Acima de 50.000,00 e até 200.000,00 | R$ 1.508,61 |
+| Acima de 200.000,00 e até 500.000,00 | R$ 2.262,90 |
+| Acima de 500.000,00 e até 1.000.000,00 | R$ 3.017,20 |
+| Acima de 1.000.000,00 e até 2.000.000,00 | R$ 3.771,53 |
+| Acima de 2.000.000,00 e até 10.000.000,00 | R$ 4.525,82 |
+| Acima de 10.000.000,00 | R$ 6.034,41 |
 
 III- MULTAS
 
-<table><tr></tr><tr><td><p>Multa por infração ao Art.24 da Lei Federal 3.820/60.</p></td><td><p>R$ 2.994,00 (dois mil e novecentos e noventa e quatro reais), correspondente a três salários mínimos nacionais vigentes à época da infração, art. 1.º da Lei Federal 5.724/71.</p></td></tr><tr><td><p>Reincidência de multa ao Art. 24 da Lei 3.820/60.</p></td><td><p>R$ 5.998,00 (cinco mil novecentos e noventa e oito reais) valor elevado ao dobro no caso reincidência, Art. 1º da Lei 5.724/71.</p></td></tr></table>
+| Multa por infração ao Art.24 da Lei Federal 3.820/60. | R$ 2.994,00 (dois mil e novecentos e noventa e quatro reais), correspondente a três salários mínimos nacionais vigentes à época da infração, art. 1.º da Lei Federal 5.724/71. |
+| --- | --- |
+| Reincidência de multa ao Art. 24 da Lei 3.820/60. | R$ 5.998,00 (cinco mil novecentos e noventa e oito reais) valor elevado ao dobro no caso reincidência, Art. 1º da Lei 5.724/71. |
 
 **Art. 2º** - O pagamento da anuidade será efetuado ao Conselho Regional de Farmácia da respectiva jurisdição, até o dia 31 de março de cada exercício, com desconto de 15% (quinze por cento) se efetivado até 31 de janeiro, de 10% (dez por cento) se efetivado até 28 de fevereiro, ressalvado o ano bissexto (29 de fevereiro), ou em 6 (seis) parcelas sem desconto, vencendo-se a primeira em 31 de janeiro. Art. 3º - Se o pagamento da anuidade for efetuado após o vencimento, será acrescida multa de 20% (vinte por cento) e juros de mora de 12% (doze por cento) ao ano, nos termos do artigo 22 da Lei Federal nº 3.820/60. Art. 4º - Caso haja inadimplência quanto ao pagamento das anuidades previstas nesta resolução, será aplicado o disposto no artigo 35 da Lei Federal nº 3.820/60, observados os artigos 7º e 8º da Lei Federal nº 12.514/11. Art. 5º - Conforme a Resolução 663/2018 do CFF, os Conselhos Regionais de Farmácia deverão obedecer aos valores das anuidades definidas nesta resolução, observada a aplicação do artigo 4º, § 3º, e demais disposições da Lei Complementar nº 123/06 e suas posteriores alterações, às pessoas jurídicas enquadradas como microempreendedor individual (MEI). Art. 6º - A Resolução 663/2018 do Conselho Federal de Farmácia entrou em vigor na data de sua publicação em 26/11/2018, na pag. 218 do DOU, revogando disposições em contrário, em especial a Resolução/CFF nº 650/17, publicada no Diário Oficial da União de 04/12/2017, Seção 1, página 104. Art. 7.º - Esta deliberação se aplica ao exercício financeiro de 2019, revogando-se as disposições em contrário.
 

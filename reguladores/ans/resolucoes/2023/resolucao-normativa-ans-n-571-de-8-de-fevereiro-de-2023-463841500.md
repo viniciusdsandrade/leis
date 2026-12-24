@@ -49,13 +49,17 @@ Diretor-Presidente
 
 ANEXO I DA RESOLUÇÃO NORMATIVA Nº 465/2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCEDIMENTO</p></td>      <td rowspan="1" colspan="1"><p>SUBGRUPO</p></td>      <td rowspan="1" colspan="1"><p>GRUPO</p></td>      <td rowspan="1" colspan="1"><p>CAPÍTULO</p></td>      <td rowspan="1" colspan="1"><p>OD</p></td>      <td rowspan="1" colspan="1"><p>AMB</p></td>      <td rowspan="1" colspan="1"><p>HCO</p></td>      <td rowspan="1" colspan="1"><p>HSO</p></td>      <td rowspan="1" colspan="1"><p>REF</p></td>      <td rowspan="1" colspan="1"><p>PAC</p></td>      <td rowspan="1" colspan="1"><p>DUT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TERAPIA AVANÇADA PARA O TRATAMENTO DA ATROFIA MUSCULAR ESPINHAL (COM DIRETRIZ DE UTILIZAÇÃO)</p></td>      <td rowspan="1" colspan="1"><p>TERAPÊUTICA</p></td>      <td rowspan="1" colspan="1"><p>PROCEDIMENTOS CLÍNICOS AMBULATORIAIS E HOSPITALARES</p></td>      <td rowspan="1" colspan="1"><p>PROCEDIMENTOS CLÍNICOS AMBULATORIAIS E HOSPITALARES</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>HCO</p></td>      <td rowspan="1" colspan="1"><p>HSO</p></td>      <td rowspan="1" colspan="1"><p>REF</p></td>      <td rowspan="1" colspan="1"><p>PAC</p></td>      <td rowspan="1" colspan="1"><p>159</p></td>     </tr>    </tbody>   </table>
+| PROCEDIMENTO | SUBGRUPO | GRUPO | CAPÍTULO | OD | AMB | HCO | HSO | REF | PAC | DUT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TERAPIA AVANÇADA PARA O TRATAMENTO DA ATROFIA MUSCULAR ESPINHAL (COM DIRETRIZ DE UTILIZAÇÃO) | TERAPÊUTICA | PROCEDIMENTOS CLÍNICOS AMBULATORIAIS E HOSPITALARES | PROCEDIMENTOS CLÍNICOS AMBULATORIAIS E HOSPITALARES |  |  | HCO | HSO | REF | PAC | 159 |
 
 ANEXO II DA RESOLUÇÃO NORMATIVA Nº 465/2021
 
 64\. TERAPIA ANTINEOPLÁSICA ORAL PARA TRATAMENTO DO CÂNCER
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSTÂNCIA</p></td>      <td rowspan="1" colspan="1"><p>LOCALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>INDICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zanubrutinibe</p></td>      <td rowspan="1" colspan="1"><p>LCM - Linfoma de células do manto</p></td>      <td rowspan="1" colspan="1"><p>Tratamento de pacientes adultos com linfoma de células do manto (LCM) que receberam pelo menos uma terapia anterior</p></td>     </tr>    </tbody>   </table>
+| SUBSTÂNCIA | LOCALIZAÇÃO | INDICAÇÃO |
+| --- | --- | --- |
+| Zanubrutinibe | LCM - Linfoma de células do manto | Tratamento de pacientes adultos com linfoma de células do manto (LCM) que receberam pelo menos uma terapia anterior |
 
 65\. TERAPIA IMUNOBIOLÓGICA ENDOVENOSA, INTRAMUSCULAR OU SUBCUTÂNEA
 

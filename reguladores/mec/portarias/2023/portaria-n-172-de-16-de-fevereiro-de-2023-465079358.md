@@ -25,12 +25,14 @@ Onde se lê:
 
 [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FCC</p></td>      <td rowspan="1" colspan="1"><p>Coordenação Geral dos Cursos de Graduação - CGCG.UAEADTec</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>Coordenação Geral dos Cursos de Graduação - CGCG.UAEADTec</p></td>     </tr>    </tbody>   </table>
+| FCC | Coordenação Geral dos Cursos de Graduação - CGCG.UAEADTec | FG-01 | Coordenação Geral dos Cursos de Graduação - CGCG.UAEADTec |
+| --- | --- | --- | --- |
 
 Leia-se:
 
 [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>S/FCC</p></td>      <td rowspan="1" colspan="1"><p>Coordenação Geral dos Cursos de Graduação - CGCG.UAEADTec</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>Coordenação Geral dos Cursos de Graduação - CGCG.UAEADTec</p></td>     </tr>    </tbody>   </table>
+| S/FCC | Coordenação Geral dos Cursos de Graduação - CGCG.UAEADTec | FG-01 | Coordenação Geral dos Cursos de Graduação - CGCG.UAEADTec |
+| --- | --- | --- | --- |
 
 MARCELO BRITO CARNEIRO LEÃO

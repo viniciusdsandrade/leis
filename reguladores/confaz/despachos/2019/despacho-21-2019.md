@@ -27,20 +27,28 @@ I - Não constatado “não conformidade”:
 
 a) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MAXHOTEL Soluções Integradas para Hotelaria Ltda - EPP</p> <p>Av. Nereu Ramos, 4992, Meia Praia</p> <p>Itapema/SC</p> <p>CEP: 88.220-000</p> </td> <td> <p>03.238.983/0001-97</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0052019</p> <p>Nome: HMAX</p> <p>Versão: 2019</p> <p>Código MD5:</p> <p>918a528779ee9437449aa471fba3213b hmax</p> <p>Data do término da análise: 11/04/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MAXHOTEL Soluções Integradas para Hotelaria Ltda - EPP<br>Av. Nereu Ramos, 4992, Meia Praia<br>Itapema/SC<br>CEP: 88.220-000 | 03.238.983/0001-97 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0052019<br>Nome: HMAX<br>Versão: 2019<br>Código MD5:<br>918a528779ee9437449aa471fba3213b hmax<br>Data do término da análise: 11/04/2019 |
 
 b) Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Texs Serviços de Informática Ltda Epp</p> <p>Rua Hilda Del Nero Bisquolo, 102, Sala 2508, 25º Andar, Ed. The One Tower, Jardim Flórida</p> <p>Jundiaí/SP</p> <p>CEP: 13.208-703</p> </td> <td> <p>06.698.676/0001-87</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0062019</p> <p>Nome: CAIXA MEDICATOR</p> <p>Versão: 6.0</p> <p>Código MD5: 4EEA99FF8FEC0C955D32E0510D9C2801 *CAIXA</p> <p>Data do término da análise: 08/03/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Texs Serviços de Informática Ltda Epp<br>Rua Hilda Del Nero Bisquolo, 102, Sala 2508, 25º Andar, Ed. The One Tower, Jardim Flórida<br>Jundiaí/SP<br>CEP: 13.208-703 | 06.698.676/0001-87 | Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0062019<br>Nome: CAIXA MEDICATOR<br>Versão: 6.0<br>Código MD5: 4EEA99FF8FEC0C955D32E0510D9C2801 \*CAIXA<br>Data do término da análise: 08/03/2019 |
 
 II - Constatado “não conformidade”:
 
 a) Fundação Instituto Nacional de Telecomunicações - FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>e-Deploy Retail Solucoes De Vendas e Serviços Ltda</p> <p>Alameda Rio Negro, 500, Alphaville</p> <p>Barueri/SP</p> <p>CEP: 06.455-000</p> </td> <td> <p>31.075.652/0001-19</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0032019</p> <p>Nome: MW:POS</p> <p>Versão: 1.9.20</p> <p>Código MD5: 4F4D999FE41A321C4E8F7A547C86EAFE</p> <p>Data do término da análise: 12/04/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| e-Deploy Retail Solucoes De Vendas e Serviços Ltda<br>Alameda Rio Negro, 500, Alphaville<br>Barueri/SP<br>CEP: 06.455-000 | 31.075.652/0001-19 | Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0032019<br>Nome: MW:POS<br>Versão: 1.9.20<br>Código MD5: 4F4D999FE41A321C4E8F7A547C86EAFE<br>Data do término da análise: 12/04/2019 |
 
 b) Pontifícia Universidade Católica do Rio Grande Sul - PUC/RS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>JCS Informática Ltda</p> <p>Av. Mons Frederico Tombrock, 801, Centro</p> <p>São Ludgero/SC</p> <p>CEP: 88.730-000</p> </td> <td> <p>85.399.343/0001-23</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0092019</p> <p>Nome: PDV PLUS</p> <p>Versão: 2020</p> <p>Código MD5:</p> <p>193314aaa745ff61e2a25ebf74758ed9 *pdvplus</p> <p>Data do término da análise: 10/04/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JCS Informática Ltda<br>Av. Mons Frederico Tombrock, 801, Centro<br>São Ludgero/SC<br>CEP: 88.730-000 | 85.399.343/0001-23 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0092019<br>Nome: PDV PLUS<br>Versão: 2020<br>Código MD5:<br>193314aaa745ff61e2a25ebf74758ed9 \*pdvplus<br>Data do término da análise: 10/04/2019 |
 
 BRUNO PESSANHA NEGRIS

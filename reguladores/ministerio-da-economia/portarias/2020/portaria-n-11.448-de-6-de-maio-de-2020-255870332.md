@@ -31,8 +31,34 @@ JEFERSON LUIS BITTENCOURT
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 74000 - Operações Oficiais de Crédito</p></td></tr><tr><td><p>UNIDADE: 74101 - Recursos sob Supervisão da Secretaria do Tesouro Nacional - Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Reabertura de Crédito Especial</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( APLICAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>1031</p></td><td><p>Agropecuária Sustentável</p></td><td><p>8.560.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>20 605</p></td><td><p>1031 00RW</p></td><td><p>Subvenção Econômica em Operações de Investimento Rural e Agroindustrial destinadas a Empresas Cerealistas (Medida Provisória nº 897, de 2019)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>8.560.000</p></td></tr><tr><td><p>20 605</p></td><td><p>1031 00RW 0001</p></td><td><p>Subvenção Econômica em Operações de Investimento Rural e Agroindustrial destinadas a Empresas Cerealistas (Medida Provisória nº 897, de 2019) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>8.560.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>144</p></td><td><p>8.560.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>8.560.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>8.560.000</p></td></tr></table>
+| ÓRGÃO: 74000 - Operações Oficiais de Crédito |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 74101 - Recursos sob Supervisão da Secretaria do Tesouro Nacional - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Reabertura de Crédito Especial |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( APLICAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 1031 | Agropecuária Sustentável | 8.560.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 20 605 | 1031 00RW | Subvenção Econômica em Operações de Investimento Rural e Agroindustrial destinadas a Empresas Cerealistas (Medida Provisória nº 897, de 2019) |  |  |  |  |  |  | 8.560.000 |
+| 20 605 | 1031 00RW 0001 | Subvenção Econômica em Operações de Investimento Rural e Agroindustrial destinadas a Empresas Cerealistas (Medida Provisória nº 897, de 2019) - Nacional |  |  |  |  |  |  | 8.560.000 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 144 | 8.560.000 |
+| TOTAL - FISCAL | 8.560.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 8.560.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 74000 - Operações Oficiais de Crédito</p></td></tr><tr><td><p>UNIDADE: 74101 - Recursos sob Supervisão da Secretaria do Tesouro Nacional - Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Reabertura de Crédito Especial</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>1031</p></td><td><p>Agropecuária Sustentável</p></td><td><p>8.560.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>20 605</p></td><td><p>1031 0301</p></td><td><p>Subvenção Econômica em Operações de Investimento Rural e Agroindustrial (Lei nº 8.427, de 1992)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>8.560.000</p></td></tr><tr><td><p>20 605</p></td><td><p>1031 0301 0001</p></td><td><p>Subvenção Econômica em Operações de Investimento Rural e Agroindustrial (Lei nº 8.427, de 1992) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>8.560.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>144</p></td><td><p>8.560.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>8.560.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>8.560.000</p></td></tr></table>
+| ÓRGÃO: 74000 - Operações Oficiais de Crédito |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 74101 - Recursos sob Supervisão da Secretaria do Tesouro Nacional - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Reabertura de Crédito Especial |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 1031 | Agropecuária Sustentável | 8.560.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 20 605 | 1031 0301 | Subvenção Econômica em Operações de Investimento Rural e Agroindustrial (Lei nº 8.427, de 1992) |  |  |  |  |  |  | 8.560.000 |
+| 20 605 | 1031 0301 0001 | Subvenção Econômica em Operações de Investimento Rural e Agroindustrial (Lei nº 8.427, de 1992) - Nacional |  |  |  |  |  |  | 8.560.000 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 144 | 8.560.000 |
+| TOTAL - FISCAL | 8.560.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 8.560.000 |  |  |  |  |  |  |  |  |

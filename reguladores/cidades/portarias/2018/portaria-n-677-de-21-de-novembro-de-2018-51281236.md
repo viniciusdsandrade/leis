@@ -35,4 +35,6 @@ Inácio Bento de Morais Júnior
 
 SELEÇÃO DE PROPOSTAS REFROTA17 - PRÓ-TRANSPORTE - SETOR PRIVADO
 
-<table><tr></tr><tr><td><p>PROPONENTE</p></td><td><p>OBJETO</p></td><td><p>AGENTE FINANCEIRO</p></td><td><p>VALOR DE FINANCIAMENTO R$</p></td><td><p>MUNICÍPIOS BENEFICIADOS</p></td><td><p>Processo SEI</p></td></tr><tr><td><p>Gire Transportes Ltda.</p></td><td><p>Aquisição de 25 ônibus</p></td><td><p>Banco Mercedes-Benz do Brasil S.A.</p></td><td><p>9.500.000,00</p></td><td><p>Rio de Janeiro - RJ</p></td><td><p>80140.000837/2018-21</p></td></tr></table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIOS BENEFICIADOS | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Gire Transportes Ltda. | Aquisição de 25 ônibus | Banco Mercedes-Benz do Brasil S.A. | 9.500.000,00 | Rio de Janeiro - RJ | 80140.000837/2018-21 |

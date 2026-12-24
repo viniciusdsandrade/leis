@@ -37,7 +37,15 @@ BANCO DE SANGUE DE CORDÃO UMBILICAL E PLACENTÁRIO: 24.16
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Nº do SNT 3 51 15 SP 09</p></td></tr><tr><td><p>I - denominação: Centro de Tecidos Biológicos de Minas Gerais CETEBIO</p></td></tr><tr><td><p>II - CNPJ: 26.388.330/0024-86</p></td></tr><tr><td><p>III - CNES: 9735666</p></td></tr><tr><td><p>IV - Endereço: Rua das Goiabeiras, n° 779, Bairro: Distrito Industrial Genesco Aparecido de Oliveira, Lagoa Santa/MG, CEP 33.400-000</p></td></tr></table>
+Nº do SNT 3 51 15 SP 09
+
+I - denominação: Centro de Tecidos Biológicos de Minas Gerais CETEBIO
+
+II - CNPJ: 26.388.330/0024-86
+
+III - CNES: 9735666
+
+IV - Endereço: Rua das Goiabeiras, n° 779, Bairro: Distrito Industrial Genesco Aparecido de Oliveira, Lagoa Santa/MG, CEP 33.400-000
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

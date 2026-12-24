@@ -33,4 +33,11 @@ NÍSIA TRINDADE LIMA
 
 QUANTIDADE DE UNIDADES ODONTOLÓGICAS MÓVEIS - UOM DESCREDENCIADAS, POR MUNICÍPIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>DESCREDENCIADO</p></td>      <td rowspan="1" colspan="1"><p>CREDENCIADO ATUALIZADO APÓS DESCRENDENCIAMENTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>MACEIÓ</p></td>      <td rowspan="1" colspan="1"><p>270430</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>ARAME</p></td>      <td rowspan="1" colspan="1"><p>210095</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>SANTA RITA DO PARDO</p></td>      <td rowspan="1" colspan="1"><p>500755</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>3 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICIPIO</td><td>IBGE</td><td>DESCREDENCIADO</td><td>CREDENCIADO ATUALIZADO APÓS DESCRENDENCIAMENTOS</td></tr>
+<tr><td>AL</td><td>MACEIÓ</td><td>270430</td><td>1</td><td>0</td></tr>
+<tr><td>MA</td><td>ARAME</td><td>210095</td><td>1</td><td>0</td></tr>
+<tr><td>MS</td><td>SANTA RITA DO PARDO</td><td>500755</td><td>1</td><td>0</td></tr>
+<tr><td colspan="3">3 MUNICÍPIOS</td><td>3</td><td>0</td></tr>
+</table>

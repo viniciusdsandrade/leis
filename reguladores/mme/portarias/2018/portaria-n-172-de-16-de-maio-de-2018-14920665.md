@@ -119,14 +119,46 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Carlos Ewandro Naegele Moreira.</p></td><td><p>CPF: 391.142.017-04.</p></td></tr><tr><td><p>Representante legal: Aurelio Ricardo Bustilho de Oliveira.</p></td><td><p>CPF: 002.533.027-65.</p></td></tr><tr><td><p>Responsável técnico: Tiago Amaro Heerdt.</p></td><td><p>CPF: 001.362.080-02.</p></td></tr><tr><td><p>Contador: Elço Góes de Assis.</p></td><td><p>CPF: 028.058.327-36.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>123.849.000,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>21.532.000,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>3.115.000,00.</p></td></tr><tr><td><p><strong>Total (1)</strong></p></td><td><p>148.496.000,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>114.313.000,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>21.446.000,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>3.115.000,00.</p></td></tr><tr><td><p><strong>Total (2)</strong></p></td><td><p>138.874.000,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de março de 2022 a 1º de novembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Carlos Ewandro Naegele Moreira. | CPF: 391.142.017-04. |
+| Representante legal: Aurelio Ricardo Bustilho de Oliveira. | CPF: 002.533.027-65. |
+| Responsável técnico: Tiago Amaro Heerdt. | CPF: 001.362.080-02. |
+| Contador: Elço Góes de Assis. | CPF: 028.058.327-36. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 123.849.000,00. |
+| Serviços | 21.532.000,00. |
+| Outros | 3.115.000,00. |
+| **Total (1)** | 148.496.000,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 114.313.000,00. |
+| Serviços | 21.446.000,00. |
+| Outros | 3.115.000,00. |
+| **Total (2)** | 138.874.000,00. |
+| Período de execução do projeto: De 1º de março de 2022 a 1º de novembro de 2022. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Ventos de Santa Esperança Energias Renováveis S.A.</p><p>Enel Green Power Brasil Participações Ltda.</p></td><td><p>CNPJ</p><p>13.325.439/0001-36.</p><p>08.084.537/0001-99.</p></td><td><p>Participação</p><p>0,1 %</p><p>99,9 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Ventos de Santa Esperança Energias Renováveis S.A.<br>Enel Green Power Brasil Participações Ltda. | CNPJ<br>13.325.439/0001-36.<br>08.084.537/0001-99. | Participação<br>0,1 %<br>99,9 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de Santa Esperança 15</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>249714</p></td><td><p>8726880</p></td></tr><tr><td><p>2</p></td><td><p>249862</p></td><td><p>8727145</p></td></tr><tr><td><p>3</p></td><td><p>249948</p></td><td><p>8727427</p></td></tr><tr><td><p>4</p></td><td><p>250042</p></td><td><p>8727720</p></td></tr><tr><td><p>5</p></td><td><p>250166</p></td><td><p>8728011</p></td></tr><tr><td><p>6</p></td><td><p>250265</p></td><td><p>8728283</p></td></tr><tr><td><p>7</p></td><td><p>250412</p></td><td><p>8728549</p></td></tr><tr><td><p>8</p></td><td><p>250557</p></td><td><p>8728827</p></td></tr><tr><td><p>9</p></td><td><p>250691</p></td><td><p>8729104</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de Santa Esperança 15 |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 249714 | 8726880 |
+| 2 | 249862 | 8727145 |
+| 3 | 249948 | 8727427 |
+| 4 | 250042 | 8727720 |
+| 5 | 250166 | 8728011 |
+| 6 | 250265 | 8728283 |
+| 7 | 250412 | 8728549 |
+| 8 | 250557 | 8728827 |
+| 9 | 250691 | 8729104 |
 
 Fuso/Datum:24S/SIRGAS2000.

@@ -37,16 +37,33 @@ AYRTON GALICIANI MARTINELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>1113539</p></td><td><p>Universidade Livre do Fora do Eixo</p></td><td><p>Associação Caminho das Artes</p></td><td><p>Projeto de formação livre com ênfase no setor da cultura que prevê a realização Imersões, Colunas, Observatórios, Vivências e outros.</p></td><td><p>590.000,00</p></td></tr><tr><td><p>087845</p></td><td><p>Circuito Sinfônico 2009</p></td><td><p>APEF-CPM</p></td><td><p>Trinta concertos de música sinfônica na Região Metropolitana do Recife.</p></td><td><p>300.000,00</p></td></tr><tr><td><p>1111891</p></td><td><p>Programação e Atividades 2012 - Cine Santander Cultural</p></td><td><p>Invideo Produções Cinematográficas LTDA</p></td><td><p>Programação mensal da sala de cinema do Santander Cultural, em Porto Alegre/RS.</p></td><td><p>337.000,00</p></td></tr><tr><td><p>054167</p></td><td><p>Anônimo em Revista</p></td><td><p>Grupo Anônimo de Teatro</p></td><td><p>Projeto de manutenção das atividades de 2005, do Teatro Anônimo.</p></td><td><p>100.000,00</p></td></tr><tr><td><p>106985</p></td><td><p>Arte &amp; Consumo</p></td><td><p>CGC-CSA Consultoria e Assessoria LTDA - ME</p></td><td><p>O projeto pretende despertar a percepção dos pacientes e familiares internados e/ou em tratamento no Hospital Pequeno Príncipe.</p></td><td><p>196.500,00</p></td></tr><tr><td><p>1411522</p></td><td><p>Mostra do Filme Livre 2015</p></td><td><p>Wset Produções e Serviços LTDA.</p></td><td><p>Mostra de filmes brasileiros de todos os gêneros, formatos, durações e feitos em qualquer época.</p></td><td><p>395.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 1113539 | Universidade Livre do Fora do Eixo | Associação Caminho das Artes | Projeto de formação livre com ênfase no setor da cultura que prevê a realização Imersões, Colunas, Observatórios, Vivências e outros. | 590.000,00 |
+| 087845 | Circuito Sinfônico 2009 | APEF-CPM | Trinta concertos de música sinfônica na Região Metropolitana do Recife. | 300.000,00 |
+| 1111891 | Programação e Atividades 2012 - Cine Santander Cultural | Invideo Produções Cinematográficas LTDA | Programação mensal da sala de cinema do Santander Cultural, em Porto Alegre/RS. | 337.000,00 |
+| 054167 | Anônimo em Revista | Grupo Anônimo de Teatro | Projeto de manutenção das atividades de 2005, do Teatro Anônimo. | 100.000,00 |
+| 106985 | Arte &amp; Consumo | CGC-CSA Consultoria e Assessoria LTDA - ME | O projeto pretende despertar a percepção dos pacientes e familiares internados e/ou em tratamento no Hospital Pequeno Príncipe. | 196.500,00 |
+| 1411522 | Mostra do Filme Livre 2015 | Wset Produções e Serviços LTDA. | Mostra de filmes brasileiros de todos os gêneros, formatos, durações e feitos em qualquer época. | 395.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>110634</p></td><td><p>Cia Ópera de Santa Catarina- Temporada 2011</p></td><td><p>Associação Ópera de Santa Catarina</p></td><td><p>Montagem completa da ópera Carmen em Florianópolis, a circulação da ópera O Barbeiro de Sevilha (4 récitas).</p></td><td><p>700.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 110634 | Cia Ópera de Santa Catarina- Temporada 2011 | Associação Ópera de Santa Catarina | Montagem completa da ópera Carmen em Florianópolis, a circulação da ópera O Barbeiro de Sevilha (4 récitas). | 700.000,00 |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>111094</p></td><td><p>VELHO CHICO Ilustrado</p></td><td><p>Otoniel Fernandes Neto</p></td><td><p>Livro de arte ilustrado bilíngue português e espanhol, inspirado na cultura, história e na paisagem do Rio São Francisco.</p></td><td><p>307.140,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 111094 | VELHO CHICO Ilustrado | Otoniel Fernandes Neto | Livro de arte ilustrado bilíngue português e espanhol, inspirado na cultura, história e na paisagem do Rio São Francisco. | 307.140,00 |
 
 ## ANEXO IV
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td><td><p>VALOR A SER RESTITUÍDO AO FNC (R$)</p></td></tr><tr><td><p>128541</p></td><td><p>Circulação Musical em Minas, Goiás e São Paulo</p></td><td><p>Produtora Musical Hungria EIRELI ME</p></td><td><p>Divulgar a música instrumental, com violino e acompanhamento.</p></td><td><p>226.655,00</p></td><td><p>2.197,67</p></td></tr><tr><td><p>111593</p></td><td><p>FILO - Festival Internacional de Londrina 2011</p></td><td><p>Associação dos Amigos da Educação e Cultura Norte do Paraná</p></td><td><p>Realizar a 43ª edição do FILO - Festival Internac. de Londrina.</p></td><td><p>875.000,00</p></td><td><p>750.765,14</p></td></tr><tr><td><p>062692</p></td><td><p>Dançando a vida</p></td><td><p>Andrea Paes Leme Medeiros</p></td><td><p>Contribuir para a educação e desenvolvimento integral de meninas.</p></td><td><p>12.500,00</p></td><td><p>30.793,15</p></td></tr><tr><td><p>076352</p></td><td><p>Artista Contemp. na Form. de Arte Ed. na UFPE ( O )</p></td><td><p>Fundação de Apoio Ao Desen da Univers Fed de Pernambuco</p></td><td><p>Material didático que aborde a poética visual de artistas pernambucanos.</p></td><td><p>62.921,22</p></td><td><p>20.581,14</p></td></tr><tr><td><p>1011850</p></td><td><p>Romeu e Julieta</p></td><td><p>ELB Consultoria e Produções Culturais LTDA</p></td><td><p>Montagem de Romeu e Julieta, de William Shakespeare.</p></td><td><p>83.000,00</p></td><td><p>141,97</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO | VALOR A SER RESTITUÍDO AO FNC (R$) |
+| --- | --- | --- | --- | --- | --- |
+| 128541 | Circulação Musical em Minas, Goiás e São Paulo | Produtora Musical Hungria EIRELI ME | Divulgar a música instrumental, com violino e acompanhamento. | 226.655,00 | 2.197,67 |
+| 111593 | FILO - Festival Internacional de Londrina 2011 | Associação dos Amigos da Educação e Cultura Norte do Paraná | Realizar a 43ª edição do FILO - Festival Internac. de Londrina. | 875.000,00 | 750.765,14 |
+| 062692 | Dançando a vida | Andrea Paes Leme Medeiros | Contribuir para a educação e desenvolvimento integral de meninas. | 12.500,00 | 30.793,15 |
+| 076352 | Artista Contemp. na Form. de Arte Ed. na UFPE ( O ) | Fundação de Apoio Ao Desen da Univers Fed de Pernambuco | Material didático que aborde a poética visual de artistas pernambucanos. | 62.921,22 | 20.581,14 |
+| 1011850 | Romeu e Julieta | ELB Consultoria e Produções Culturais LTDA | Montagem de Romeu e Julieta, de William Shakespeare. | 83.000,00 | 141,97 |

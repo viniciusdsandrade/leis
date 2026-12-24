@@ -39,4 +39,11 @@ ELY HARASAWA
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Nº</p> 			</td> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>DATA PREENCHIMENTO GESTÃO</p> 			</td> 			<td> 			<p>QUANTIDADE MENSAL DE METAS ACEITAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>BA</p> 			</td> 			<td> 			<p>Riachão do Jacuípe</p> 			</td> 			<td> 			<p>27/05/2020</p> 			</td> 			<td> 			<p>150</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>ES</p> 			</td> 			<td> 			<p>Baixo Guandu</p> 			</td> 			<td> 			<p>22/05/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>Cidelândia</p> 			</td> 			<td> 			<p>20/05/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>Ibiara</p> 			</td> 			<td> 			<p>29/05/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>PB</p> 			</td> 			<td> 			<p>São José da Lagoa Tapada</p> 			</td> 			<td> 			<p>06/05/2020</p> 			</td> 			<td> 			<p>100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>PI</p> 			</td> 			<td> 			<p>Massapê do Piauí</p> 			</td> 			<td> 			<p>12/05/2020</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 	</tbody> </table>
+| Nº | UF | MUNICÍPIO | DATA PREENCHIMENTO GESTÃO | QUANTIDADE MENSAL DE METAS ACEITAS |
+| --- | --- | --- | --- | --- |
+| 1 | BA | Riachão do Jacuípe | 27/05/2020 | 150 |
+| 2 | ES | Baixo Guandu | 22/05/2020 | 50 |
+| 3 | MA | Cidelândia | 20/05/2020 | 100 |
+| 4 | PB | Ibiara | 29/05/2020 | 100 |
+| 5 | PB | São José da Lagoa Tapada | 06/05/2020 | 100 |
+| 6 | PI | Massapê do Piauí | 12/05/2020 | 50 |

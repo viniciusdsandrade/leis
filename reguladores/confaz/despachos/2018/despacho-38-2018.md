@@ -27,14 +27,21 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Pontifícia Universidade Católica de São Paulo – PUC/SP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VAREJONLINE TECNOLOGIA E INFORMATICA LTDA</p> </td> <td> <p>23.479.438/0001-08</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0072018, nome: PDV, versão: 4.3, código MD5:</p> <p>9428C1CC03CA43DA67A2DE36A7598FB0</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VAREJONLINE TECNOLOGIA E INFORMATICA LTDA | 23.479.438/0001-08 | Laudo de Análise Funcional PAF-ECF número: PSP0072018, nome: PDV, versão: 4.3, código MD5:<br>9428C1CC03CA43DA67A2DE36A7598FB0 |
 
 2\. Pontificia Universidade Católica do Rio Grande do SUL – PUC/RS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Cigam Software Corporativo Ltda</p> </td> <td> <p> </p> <p>93.578.813/0001-44</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PRS0022018, nome: CIGAM, versão: e11, código MD5:</p> <p>10f227f7c058d1d3c5de394eea3181d2</p> <p>*Cigam</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Cigam Software Corporativo Ltda | 93.578.813/0001-44 | Laudo de Análise Funcional PAF-ECF número: PRS0022018, nome: CIGAM, versão: e11, código MD5:<br>10f227f7c058d1d3c5de394eea3181d2<br>\*Cigam |
 
 3.Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>EXPEDE DISTRIBUIDORA LTDA</p> </td> <td> <p>02.393.351/0001-35</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0012018, nome: LIFE, versão: 3.0, código MD5:</p> <p>0880561004de1247fdf3f2614b571d55</p> <p>X-Life</p> </td> </tr><tr><td> <p>EXPEDE DISTRIBUIDORA LTDA</p> </td> <td> <p>02.393.351/0001-35</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0022018, nome:WAY, versão: 3.0, código MD5:</p> <p>cc1dc5543b377915e73597341716309a</p> <p>X- WAY</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EXPEDE DISTRIBUIDORA LTDA | 02.393.351/0001-35 | Laudo de Análise Funcional PAF-ECF número: UNS0012018, nome: LIFE, versão: 3.0, código MD5:<br>0880561004de1247fdf3f2614b571d55<br>X-Life |
+| EXPEDE DISTRIBUIDORA LTDA | 02.393.351/0001-35 | Laudo de Análise Funcional PAF-ECF número: UNS0022018, nome:WAY, versão: 3.0, código MD5:<br>cc1dc5543b377915e73597341716309a<br>X- WAY |
 
 BRUNO PESSANHA NEGRIS

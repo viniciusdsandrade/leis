@@ -37,7 +37,17 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 EXERCÍCIO 2020
 
-<table><tr></tr><tr><td><p>PROGRAMAS/DESCONTOS</p></td><td><p>Metas físicas</p></td><td><p>Empregos gerados</p></td><td><p>Valores em (R$ 1.000)</p></td></tr><tr><td></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td></td><td><p>(1) (2)</p></td><td><p>(2)</p></td><td></td></tr><tr><td><p>1) Pró-Moradia</p></td><td><p>21.413</p></td><td><p>23.100</p></td><td><p>1.000.000</p></td></tr><tr><td><p>2) Carta de Crédito Individual</p></td><td><p>206.066</p></td><td><p>500.340</p></td><td><p>21.659.756</p></td></tr><tr><td><p>3) Carta de Crédito Associativo</p></td><td><p>6.804</p></td><td><p>11.550</p></td><td><p>500.000</p></td></tr><tr><td><p>4) Apoio à Produção de Habitações</p></td><td><p>281.870</p></td><td><p>723.960</p></td><td><p>31.340.244</p></td></tr><tr><td><p>5) Pró-Cotista</p></td><td><p>7.956</p></td><td><p>34.650</p></td><td><p>1.500.000</p></td></tr><tr><td><p>6) Demais operações habitacionais com pessoas físicas e jurídicas</p></td><td><p>3.402</p></td><td><p>11.550</p></td><td><p>500.000</p></td></tr><tr><td><p>7) Descontos nos financiamentos a pessoas físicas</p></td><td><p>-x-</p></td><td><p>-x-</p></td><td><p>9.000.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>527.511</p></td><td><p>1.305.150</p></td><td><p>65.500.000</p></td></tr></table>
+| PROGRAMAS/DESCONTOS | Metas físicas | Empregos gerados | Valores em (R$ 1.000) |
+| --- | --- | --- | --- |
+|  | (1) (2) | (2) |  |
+| 1) Pró-Moradia | 21.413 | 23.100 | 1.000.000 |
+| 2) Carta de Crédito Individual | 206.066 | 500.340 | 21.659.756 |
+| 3) Carta de Crédito Associativo | 6.804 | 11.550 | 500.000 |
+| 4) Apoio à Produção de Habitações | 281.870 | 723.960 | 31.340.244 |
+| 5) Pró-Cotista | 7.956 | 34.650 | 1.500.000 |
+| 6) Demais operações habitacionais com pessoas físicas e jurídicas | 3.402 | 11.550 | 500.000 |
+| 7) Descontos nos financiamentos a pessoas físicas | -x- | -x- | 9.000.000 |
+| TOTAL GERAL | 527.511 | 1.305.150 | 65.500.000 |
 
 Legenda:
 
@@ -55,7 +65,41 @@ EXERCÍCIO 2020
 
 (Valores em R$ 1.000,00)
 
-<table><tr></tr><tr><td><p>UF/REGIÕES</p></td><td><p>PRÓ-MORADIA</p></td><td><p>CARTA DE CRÉDITO INDIVIDUAL</p></td><td><p>CARTA DE CRÉDITO ASSOCIATIVO</p></td><td><p>APOIO À PRODUÇÃO DE HABITAÇÕES</p></td><td><p>TOTAL</p></td></tr><tr><td><p>RO</p></td><td><p>7.622</p></td><td><p>218.394</p></td><td><p>3.811</p></td><td><p>177.954</p></td><td><p>407.781</p></td></tr><tr><td><p>AC</p></td><td><p>3.488</p></td><td><p>90.699</p></td><td><p>1.744</p></td><td><p>90.699</p></td><td><p>186.630</p></td></tr><tr><td><p>AM</p></td><td><p>27.677</p></td><td><p>462.218</p></td><td><p>13.838</p></td><td><p>719.595</p></td><td><p>1.223.328</p></td></tr><tr><td><p>RR</p></td><td><p>3.453</p></td><td><p>89.785</p></td><td><p>1.727</p></td><td><p>89.785</p></td><td><p>184.750</p></td></tr><tr><td><p>PA</p></td><td><p>44.369</p></td><td><p>800.480</p></td><td><p>22.185</p></td><td><p>982.997</p></td><td><p>1.850.031</p></td></tr><tr><td><p>AP</p></td><td><p>6.571</p></td><td><p>102.475</p></td><td><p>3.286</p></td><td><p>170.853</p></td><td><p>283.185</p></td></tr><tr><td><p>TO</p></td><td><p>6.198</p></td><td><p>161.155</p></td><td><p>20.009</p></td><td><p>161.155</p></td><td><p>348.517</p></td></tr><tr><td><p>NORTE</p></td><td><p>99.378</p></td><td><p>1.925.206</p></td><td><p>66.600</p></td><td><p>2.393.038</p></td><td><p>4.484.222</p></td></tr><tr><td><p>MA</p></td><td><p>25.147</p></td><td><p>504.570</p></td><td><p>12.574</p></td><td><p>653.831</p></td><td><p>1.196.122</p></td></tr><tr><td><p>PI</p></td><td><p>17.176</p></td><td><p>341.968</p></td><td><p>8.588</p></td><td><p>446.564</p></td><td><p>814.296</p></td></tr><tr><td><p>CE</p></td><td><p>34.396</p></td><td><p>841.344</p></td><td><p>17.198</p></td><td><p>894.302</p></td><td><p>1.787.240</p></td></tr><tr><td><p>RN</p></td><td><p>17.884</p></td><td><p>464.973</p></td><td><p>8.942</p></td><td><p>464.973</p></td><td><p>956.772</p></td></tr><tr><td><p>PB</p></td><td><p>18.023</p></td><td><p>581.738</p></td><td><p>9.011</p></td><td><p>355.436</p></td><td><p>964.208</p></td></tr><tr><td><p>PE</p></td><td><p>36.104</p></td><td><p>682.604</p></td><td><p>18.052</p></td><td><p>938.694</p></td><td><p>1.675.454</p></td></tr><tr><td><p>AL</p></td><td><p>13.038</p></td><td><p>338.985</p></td><td><p>6.519</p></td><td><p>338.985</p></td><td><p>697.527</p></td></tr><tr><td><p>SE</p></td><td><p>12.503</p></td><td><p>297.275</p></td><td><p>6.252</p></td><td><p>352.899</p></td><td><p>668.929</p></td></tr><tr><td><p>BA</p></td><td><p>65.473</p></td><td><p>1.334.546</p></td><td><p>32.736</p></td><td><p>1.463.563</p></td><td><p>2.896.318</p></td></tr><tr><td><p>NORDESTE</p></td><td><p>239.744</p></td><td><p>5.388.003</p></td><td><p>119.872</p></td><td><p>5.909.247</p></td><td><p>11.656.866</p></td></tr><tr><td><p>MG</p></td><td><p>105.747</p></td><td><p>2.602.608</p></td><td><p>52.873</p></td><td><p>2.736.847</p></td><td><p>5.498.075</p></td></tr><tr><td><p>ES</p></td><td><p>15.904</p></td><td><p>174.232</p></td><td><p>7.952</p></td><td><p>418.671</p></td><td><p>616.759</p></td></tr><tr><td><p>RJ</p></td><td><p>72.128</p></td><td><p>502.689</p></td><td><p>36.064</p></td><td><p>2.246.596</p></td><td><p>2.857.477</p></td></tr><tr><td><p>SP</p></td><td><p>243.943</p></td><td><p>4.241.949</p></td><td><p>68.569</p></td><td><p>11.533.225</p></td><td><p>16.087.686</p></td></tr><tr><td><p>SUDESTE</p></td><td><p>437.722</p></td><td><p>7.521.478</p></td><td><p>165.458</p></td><td><p>16.935.339</p></td><td><p>25.059.997</p></td></tr><tr><td><p>PR</p></td><td><p>49.457</p></td><td><p>1.750.461</p></td><td><p>35.000</p></td><td><p>1.664.090</p></td><td><p>3.499.008</p></td></tr><tr><td><p>SC</p></td><td><p>34.674</p></td><td><p>1.001.656</p></td><td><p>17.337</p></td><td><p>809.881</p></td><td><p>1.863.548</p></td></tr><tr><td><p>RS</p></td><td><p>53.763</p></td><td><p>1.283.270</p></td><td><p>26.882</p></td><td><p>1.608.261</p></td><td><p>2.972.176</p></td></tr><tr><td><p>SUL</p></td><td><p>137.894</p></td><td><p>4.035.387</p></td><td><p>79.219</p></td><td><p>4.082.232</p></td><td><p>8.334.732</p></td></tr><tr><td><p>MS</p></td><td><p>17.559</p></td><td><p>428.204</p></td><td><p>35.000</p></td><td><p>263.093</p></td><td><p>743.856</p></td></tr><tr><td><p>MT</p></td><td><p>15.801</p></td><td><p>403.825</p></td><td><p>7.900</p></td><td><p>425.459</p></td><td><p>852.985</p></td></tr><tr><td><p>GO</p></td><td><p>33.932</p></td><td><p>1.800.496</p></td><td><p>16.966</p></td><td><p>1.024.981</p></td><td><p>2.876.375</p></td></tr><tr><td><p>DF</p></td><td><p>17.970</p></td><td><p>157.157</p></td><td><p>8.985</p></td><td><p>306.855</p></td><td><p>490.967</p></td></tr><tr><td><p>CENTRO-OESTE</p></td><td><p>85.262</p></td><td><p>2.789.682</p></td><td><p>68.851</p></td><td><p>2.020.388</p></td><td><p>4.964.183</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.000.000</p></td><td><p>21.659.756</p></td><td><p>500.000</p></td><td><p>31.340.244</p></td><td><p>54.500.000</p></td></tr></table>
+| UF/REGIÕES | PRÓ-MORADIA | CARTA DE CRÉDITO INDIVIDUAL | CARTA DE CRÉDITO ASSOCIATIVO | APOIO À PRODUÇÃO DE HABITAÇÕES | TOTAL |
+| --- | --- | --- | --- | --- | --- |
+| RO | 7.622 | 218.394 | 3.811 | 177.954 | 407.781 |
+| AC | 3.488 | 90.699 | 1.744 | 90.699 | 186.630 |
+| AM | 27.677 | 462.218 | 13.838 | 719.595 | 1.223.328 |
+| RR | 3.453 | 89.785 | 1.727 | 89.785 | 184.750 |
+| PA | 44.369 | 800.480 | 22.185 | 982.997 | 1.850.031 |
+| AP | 6.571 | 102.475 | 3.286 | 170.853 | 283.185 |
+| TO | 6.198 | 161.155 | 20.009 | 161.155 | 348.517 |
+| NORTE | 99.378 | 1.925.206 | 66.600 | 2.393.038 | 4.484.222 |
+| MA | 25.147 | 504.570 | 12.574 | 653.831 | 1.196.122 |
+| PI | 17.176 | 341.968 | 8.588 | 446.564 | 814.296 |
+| CE | 34.396 | 841.344 | 17.198 | 894.302 | 1.787.240 |
+| RN | 17.884 | 464.973 | 8.942 | 464.973 | 956.772 |
+| PB | 18.023 | 581.738 | 9.011 | 355.436 | 964.208 |
+| PE | 36.104 | 682.604 | 18.052 | 938.694 | 1.675.454 |
+| AL | 13.038 | 338.985 | 6.519 | 338.985 | 697.527 |
+| SE | 12.503 | 297.275 | 6.252 | 352.899 | 668.929 |
+| BA | 65.473 | 1.334.546 | 32.736 | 1.463.563 | 2.896.318 |
+| NORDESTE | 239.744 | 5.388.003 | 119.872 | 5.909.247 | 11.656.866 |
+| MG | 105.747 | 2.602.608 | 52.873 | 2.736.847 | 5.498.075 |
+| ES | 15.904 | 174.232 | 7.952 | 418.671 | 616.759 |
+| RJ | 72.128 | 502.689 | 36.064 | 2.246.596 | 2.857.477 |
+| SP | 243.943 | 4.241.949 | 68.569 | 11.533.225 | 16.087.686 |
+| SUDESTE | 437.722 | 7.521.478 | 165.458 | 16.935.339 | 25.059.997 |
+| PR | 49.457 | 1.750.461 | 35.000 | 1.664.090 | 3.499.008 |
+| SC | 34.674 | 1.001.656 | 17.337 | 809.881 | 1.863.548 |
+| RS | 53.763 | 1.283.270 | 26.882 | 1.608.261 | 2.972.176 |
+| SUL | 137.894 | 4.035.387 | 79.219 | 4.082.232 | 8.334.732 |
+| MS | 17.559 | 428.204 | 35.000 | 263.093 | 743.856 |
+| MT | 15.801 | 403.825 | 7.900 | 425.459 | 852.985 |
+| GO | 33.932 | 1.800.496 | 16.966 | 1.024.981 | 2.876.375 |
+| DF | 17.970 | 157.157 | 8.985 | 306.855 | 490.967 |
+| CENTRO-OESTE | 85.262 | 2.789.682 | 68.851 | 2.020.388 | 4.964.183 |
+| TOTAL | 1.000.000 | 21.659.756 | 500.000 | 31.340.244 | 54.500.000 |
 
 Observação:
 

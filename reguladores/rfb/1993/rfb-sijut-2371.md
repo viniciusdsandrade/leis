@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2371/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2371/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2371"
-sha256_texto: "4b37922ec358d70223cb14dfeee69712c9de242b2a8b190d848d02a4abbb13a9"
+sha256_texto: "218e94f24475711820ff3c21a3852979c48a17bb1ef3c5004a9218052b373a45"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 80, de 18 de junho de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 21 e 22 de junho de
 
 DIAS CR$ 21/06/93 29.440,60 22/06/93 29.816,86
 
-<table>        <tbody>          <tr>            <td>                                 DIAS                     CR$                                21/06/93                 29.440,60                                22/06/93                 29.816,86            </td>          </tr>        </tbody>      </table>
+DIAS CR$ 21/06/93 29.440,60 22/06/93 29.816,86
 
 OSIRIS DE AZEVEDO LOPES FILHO

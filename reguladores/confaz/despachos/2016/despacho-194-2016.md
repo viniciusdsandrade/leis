@@ -27,14 +27,20 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>HW SISTEMAS E COMPUTADORES LTDA</p> </td> <td> <p> </p> <p>03.530.705/0001-09</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1942016, nome: Fiscal, versão: 4.1.1, código MD5: 92F167F6285E99DFDE4E2CA1820E9B04</p> <p>* FISCAL</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| HW SISTEMAS E COMPUTADORES LTDA | 03.530.705/0001-09 | Laudo de Análise Funcional PAF-ECF número: POL1942016, nome: Fiscal, versão: 4.1.1, código MD5: 92F167F6285E99DFDE4E2CA1820E9B04<br>\* FISCAL |
 
 2\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>NEW UPDATE SISTEMAS DE INFORMATICA LTDA</p> </td> <td> <p> </p> <p>09.203.932/0001-06</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: INA0182016, nome:</p> <p>NewPos , versão: 3.6.2B22, código MD5:</p> <p>698BE92F879DA5E50B8E298FBCB3F32A</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NEW UPDATE SISTEMAS DE INFORMATICA LTDA | 09.203.932/0001-06 | Laudo de Análise Funcional PAF-ECF número: INA0182016, nome:<br>NewPos , versão: 3.6.2B22, código MD5:<br>698BE92F879DA5E50B8E298FBCB3F32A |
 
 3\. Universidade do Sul de SC - UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>TECSOFT TECNOLOGIA LTDA</p> </td> <td> <p> </p> <p> 85.280.642/0001-44</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0432016, nome:</p> <p> tecLUX - Sistema de Automação Comercial, versão: 2.65, código MD5:</p> <p>2ee4b9a37ce1e264dc056567a4919ba5</p> <p> teclux</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TECSOFT TECNOLOGIA LTDA | 85.280.642/0001-44 | Laudo de Análise Funcional PAF-ECF número: UNS0432016, nome:<br>tecLUX - Sistema de Automação Comercial, versão: 2.65, código MD5:<br>2ee4b9a37ce1e264dc056567a4919ba5<br>teclux |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

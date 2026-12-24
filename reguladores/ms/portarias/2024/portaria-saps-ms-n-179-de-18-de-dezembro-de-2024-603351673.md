@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.099947/2023-95</p></td>      <td rowspan="1" colspan="1"><p>XXX.503.341-XX</p></td>      <td rowspan="1" colspan="1"><p>FLAVIA LUDIMILA DE BRITO</p></td>      <td rowspan="1" colspan="1"><p>1505785</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>BREVES</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.049465/2024-75</p></td>      <td rowspan="1" colspan="1"><p>XXX.289.672-XX</p></td>      <td rowspan="1" colspan="1"><p>MAYRO DIEGO CORREA DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>1506221</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>BELÉM</p></td>      <td rowspan="1" colspan="1"><p>01/07/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.099947/2023-95 | XXX.503.341-XX | FLAVIA LUDIMILA DE BRITO | 1505785 | PA | BREVES | 04/09/2023 |
+| 25000.049465/2024-75 | XXX.289.672-XX | MAYRO DIEGO CORREA DE ALMEIDA | 1506221 | PA | BELÉM | 01/07/2024 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UUF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.099947/2023-95</p></td>      <td rowspan="1" colspan="1"><p>XXX.503.341-XX</p></td>      <td rowspan="1" colspan="1"><p>FLAVIA LUDIMILA DE BRITO</p></td>      <td rowspan="1" colspan="1"><p>1505785</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>BELÉM</p></td>      <td rowspan="1" colspan="1"><p>03/12/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.049465/2024-75</p></td>      <td rowspan="1" colspan="1"><p>XXX.289.672-XX</p></td>      <td rowspan="1" colspan="1"><p>MAYRO DIEGO CORREA DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>1506221</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>BREVES</p></td>      <td rowspan="1" colspan="1"><p>03/12/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UUF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.099947/2023-95 | XXX.503.341-XX | FLAVIA LUDIMILA DE BRITO | 1505785 | PA | BELÉM | 03/12/2024 |
+| 25000.049465/2024-75 | XXX.289.672-XX | MAYRO DIEGO CORREA DE ALMEIDA | 1506221 | PA | BREVES | 03/12/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

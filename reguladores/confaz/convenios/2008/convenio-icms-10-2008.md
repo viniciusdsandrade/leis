@@ -29,7 +29,12 @@ C O N V Ê N I O
 
 “
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      60     </p>    </td>    <td>     <p>      BCP S/A     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      PE, AL, PB, CE, RN e PI     </p>    </td>   </tr><tr><td>     <p>      67     </p>    </td>    <td>     <p>      BCP S/A     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      RJ e ES (SMP)     </p>    </td>   </tr><tr><td>     <p>      75     </p>    </td>    <td>     <p>      GVT - GLOBAL VILLAGE TELECOM LTDA     </p>     <p>                    </p><p></p>               </td>    <td>     <p>      Maringá - PR     </p>    </td>    <td>     <p>             SC,    PR, MS, MT, TO, GO, DF, RO, AC, RS, SP, RJ, MG, BA, CE e PE (STFC Local, LDN    e LDI)       </p><p></p>               </td>   </tr><tr><td>     <p>      87     </p>    </td>    <td>     <p>      BCP S/A     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      BA, SE e MG     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 60 | BCP S/A | São Paulo - SP | PE, AL, PB, CE, RN e PI |
+| 67 | BCP S/A | São Paulo - SP | RJ e ES (SMP) |
+| 75 | GVT - GLOBAL VILLAGE TELECOM LTDA | Maringá - PR | SC, PR, MS, MT, TO, GO, DF, RO, AC, RS, SP, RJ, MG, BA, CE e PE (STFC Local, LDN e LDI) |
+| 87 | BCP S/A | São Paulo - SP | BA, SE e MG |
 
 ”.
 
@@ -37,7 +42,10 @@ C O N V Ê N I O
 
 “
 
-<table><tr><td>     <p>      129     </p>    </td>    <td>     <p>      RN BRASIL SERVIÇOS DE PROVEDORES LTDA.     </p>    </td>    <td>     <p>      Londrina - PR     </p>    </td>    <td>     <p>      Todo território nacional     </p>     <p>      (STFC)     </p>    </td>   </tr><tr><td>     <p>      130     </p>    </td>    <td>     <p>      TELECOMDADOS SERVIÇOS LTDA.     </p>    </td>    <td>     <p>      Belo Horizonte - MG     </p>    </td>    <td>     <p>      Área 31 e 37     </p>     <p>      Local, LDN e LDI     </p>    </td>   </tr><tr><td>     <p>      131     </p>    </td>    <td>     <p>      UNICEL DO BRASIL - TELECOMUNICAÇÕES LTDA.     </p>    </td>    <td>     <p>      Guarulhos - SP     </p>    </td>    <td>     <p>      Interior de SP     </p>     <p>      (SMP)     </p>    </td>   </tr></table>
+| 129 | RN BRASIL SERVIÇOS DE PROVEDORES LTDA. | Londrina - PR | Todo território nacional<br>(STFC) |
+| --- | --- | --- | --- |
+| 130 | TELECOMDADOS SERVIÇOS LTDA. | Belo Horizonte - MG | Área 31 e 37<br>Local, LDN e LDI |
+| 131 | UNICEL DO BRASIL - TELECOMUNICAÇÕES LTDA. | Guarulhos - SP | Interior de SP<br>(SMP) |
 
 ”.
 

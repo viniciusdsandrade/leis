@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59057/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59057/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59057"
-sha256_texto: "8de8ef93736b8c446e6346d43bc7c3ab81780c02c358c96018bc413496003fd9"
+sha256_texto: "34742960d185fde89b4a0ae9573a85dc08fa96606d31af7179c84311f49815fd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 155, de 3 de dezembro de 2014
@@ -25,6 +25,12 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso da
 
 **Artigo 1º.** Baixadas as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ), abaixo identificadas, por se encontrarem canceladas/extintas no respectivo órgão de registro conforme disposto no artigo 27, inciso IV, da IN RFB nº 1.470/2014 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TCHESKO’S  			BAR E RESTAURANTE LTDA – EPP</p>  		</td>  		<td>  			<p>00.130.183./0001-60</p>  		</td>  		<td>  			<p>11089.720079/2014-96</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GÊNIO  			DAS LÂMPADAS LTDA</p>  		</td>  		<td>  			<p>01.408.547/0001-93</p>  		</td>  		<td>  			<p>11089.720079/2014-96</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FRICORDIA  			COMÉRCIO DE ALIMENTOS LTDA</p>  		</td>  		<td>  			<p>02.008.918/0001-02</p>  		</td>  		<td>  			<p>11089.720079/2014-96</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SARES  			– SOCIEDADE ADMINISTRADORA DE RESTAURANTES LTDA</p>  		</td>  		<td>  			<p>03.422.327/0001-40</p>  		</td>  		<td>  			<p>11089.720079/2014-96</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>HB-VIDEO  			AUDIO LTDA</p>  		</td>  		<td>  			<p>81.462.061/0001-72</p>  		</td>  		<td>  			<p>11089.720079/2014-96</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| TCHESKO’S BAR E RESTAURANTE LTDA – EPP | 00.130.183./0001-60 | 11089.720079/2014-96 |
+| GÊNIO DAS LÂMPADAS LTDA | 01.408.547/0001-93 | 11089.720079/2014-96 |
+| FRICORDIA COMÉRCIO DE ALIMENTOS LTDA | 02.008.918/0001-02 | 11089.720079/2014-96 |
+| SARES – SOCIEDADE ADMINISTRADORA DE RESTAURANTES LTDA | 03.422.327/0001-40 | 11089.720079/2014-96 |
+| HB-VIDEO AUDIO LTDA | 81.462.061/0001-72 | 11089.720079/2014-96 |
 
 EDAIR RIBEIRO DA SILVA

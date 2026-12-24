@@ -23,11 +23,17 @@ O DIRETOR-GERAL DO DEPARTAMENTO PENITENCIÁRIO NACIONAL, no uso das atribuiçõe
 
 REDAÇÃO ANTERIOR
 
-<table><tr></tr><tr><td><p>Descrição da meta</p></td><td><p>Indicador</p></td><td><p>Formula de cálculo</p></td><td><p>Unidade de medida</p></td><td><p>Meta prevista</p></td></tr><tr><td><p>Intermediária DIRPP</p><p><em>parelhar cada unidade da federação com pelo menos: 1 veículo e 3 equipamentos de revista eletrônica</em></p></td><td><p>Quantidade de unidades da federação aparelhadas</p></td><td><p>(SOMA EA/ 27) X 100,onde:</p><p>SOMA EA - Somatório de Estados Atendidos;</p><p>27- meta inicialmente pretendida.</p></td><td><p>Unidade</p></td><td><p>100%</p></td></tr><tr><td><p>Intermediária DIRPP</p><p><em>Concluir a análise de 10 pleitos de obras com recursos do fundo a fundo.</em></p></td><td><p>Quantidade de análises de pleitos</p></td><td><p>(SOMA A/10) X 100,onde:</p><p>SOMA A - Somatório de análises;</p><p>10- meta inicialmente pretendida.</p></td><td><p><em>análise</em></p></td><td><p>100%</p></td></tr></table>
+| Descrição da meta | Indicador | Formula de cálculo | Unidade de medida | Meta prevista |
+| --- | --- | --- | --- | --- |
+| Intermediária DIRPP<br>*parelhar cada unidade da federação com pelo menos: 1 veículo e 3 equipamentos de revista eletrônica* | Quantidade de unidades da federação aparelhadas | (SOMA EA/ 27) X 100,onde:<br>SOMA EA - Somatório de Estados Atendidos;<br>27- meta inicialmente pretendida. | Unidade | 100% |
+| Intermediária DIRPP<br>*Concluir a análise de 10 pleitos de obras com recursos do fundo a fundo.* | Quantidade de análises de pleitos | (SOMA A/10) X 100,onde:<br>SOMA A - Somatório de análises;<br>10- meta inicialmente pretendida. | *análise* | 100% |
 
 NOVA REDAÇÃO
 
-<table><tr></tr><tr><td><p>Descrição da meta</p></td><td><p>Indicador</p></td><td><p>Formula de cálculo</p></td><td><p>Unidade de medida</p></td><td><p>Meta prevista</p></td></tr><tr><td><p>Intermediária DIRPP</p><p>propor instrumentos licitatórios para aparelhamento</p><p>de cada unidade da federação com pelo menos: 1 veículo e 3 equipamentos de revista eletrônica</p></td><td><p>Índice de proposição de termos de referência ou projetos básicos para instrução de procedimentos licitatórios planejados para o ciclo</p></td><td><p>(SOMA PL/PLP) X 100,</p><p>onde:</p><p>SOMA PL - Somatório dos Processos Licitatórios Propostos;</p><p>PLP - Processos Licitatórios Previstos para o ciclo</p></td><td><p>Percentual</p></td><td><p>100%</p></td></tr><tr><td><p>Intermediária DIREX</p><p><em>Concluir a análise de 10 pleitos de obras com recursos do fundo a fundo.</em></p></td><td><p>Quantidade de análises de pleitos</p></td><td><p>(SOMA A/ 10) X 100,</p><p>onde:</p><p>SOMA A - Somatório de análises;</p><p>10- meta inicialmente pretendida.</p></td><td><p><em>análise</em></p></td><td><p>100%</p></td></tr></table>
+| Descrição da meta | Indicador | Formula de cálculo | Unidade de medida | Meta prevista |
+| --- | --- | --- | --- | --- |
+| Intermediária DIRPP<br>propor instrumentos licitatórios para aparelhamento<br>de cada unidade da federação com pelo menos: 1 veículo e 3 equipamentos de revista eletrônica | Índice de proposição de termos de referência ou projetos básicos para instrução de procedimentos licitatórios planejados para o ciclo | (SOMA PL/PLP) X 100,<br>onde:<br>SOMA PL - Somatório dos Processos Licitatórios Propostos;<br>PLP - Processos Licitatórios Previstos para o ciclo | Percentual | 100% |
+| Intermediária DIREX<br>*Concluir a análise de 10 pleitos de obras com recursos do fundo a fundo.* | Quantidade de análises de pleitos | (SOMA A/ 10) X 100,<br>onde:<br>SOMA A - Somatório de análises;<br>10- meta inicialmente pretendida. | *análise* | 100% |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

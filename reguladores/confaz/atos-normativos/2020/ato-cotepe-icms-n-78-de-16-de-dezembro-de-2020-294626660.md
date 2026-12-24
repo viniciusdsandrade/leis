@@ -27,7 +27,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Amaz
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: AMAZONAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>13.612.806/0002-63</p></td>      <td rowspan="1" colspan="1"><p>05.364.237-6</p></td>      <td rowspan="1" colspan="1"><p>ROSNEFT BRASIL E&amp;P LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>13.612.806/0003-44</p></td>      <td rowspan="1" colspan="1"><p>08.000.310-9</p></td>      <td rowspan="1" colspan="1"><p>ROSNEFT BRASIL E&amp;P LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: AMAZONAS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>1</td><td>AM</td><td>13.612.806/0002-63</td><td>05.364.237-6</td><td>ROSNEFT BRASIL E&amp;P LTDA.</td></tr>
+<tr><td>2</td><td>AM</td><td>13.612.806/0003-44</td><td>08.000.310-9</td><td>ROSNEFT BRASIL E&amp;P LTDA.</td></tr>
+</table>
 
 ".
 

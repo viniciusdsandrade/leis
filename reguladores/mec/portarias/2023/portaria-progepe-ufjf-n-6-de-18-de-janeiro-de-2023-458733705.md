@@ -27,7 +27,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 63: Departamento Materno Infantil - Processo nº 23071.937089/2022-47 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ANNA PAULA MAALDI DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,13</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ANNA PAULA MAALDI DE OLIVEIRA | 7,13 |
 
 2 - Edital nº 88/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +37,14 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 65: Departamento de Projetos, História e Teorias em Arquitetura e Urbanismo - Processo nº 23071.940623/2022-01 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>YARA COELHO NEVES</p></td>      <td rowspan="1" colspan="1"><p>7,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ANGÉLICA SILVA ARRUDA VIDAL</p></td>      <td rowspan="1" colspan="1"><p>6,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MARINA LIMA CARRARA</p></td>      <td rowspan="1" colspan="1"><p>6,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>HUDSON GONÇALVES MARTINS</p></td>      <td rowspan="1" colspan="1"><p>6,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA SILVA FREITAS</p></td>      <td rowspan="1" colspan="1"><p>6,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>ANA CAROLINA SANTOS VICENTE</p></td>      <td rowspan="1" colspan="1"><p>6,01</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | YARA COELHO NEVES | 7,04 |
+| 2º | ANGÉLICA SILVA ARRUDA VIDAL | 6,84 |
+| 3º | MARINA LIMA CARRARA | 6,79 |
+| 4º | HUDSON GONÇALVES MARTINS | 6,76 |
+| 5º | FERNANDA SILVA FREITAS | 6,52 |
+| 6º | ANA CAROLINA SANTOS VICENTE | 6,01 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

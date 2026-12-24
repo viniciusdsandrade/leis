@@ -21,9 +21,26 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n. 01/2023, publicado no Diário Oficial da União de 04/07/2023, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Medicina da Bahia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Pediatria</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: MEDE27 - Internato I em Pediatria; MEDE33 - Internato II em Pediatria; MEDD82 - Pediatria; MEDE10 - Pediatria II e MEDE15 - Trabalho de Conclusão de Curso I A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Assistente A/A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 40 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.001705/2024-61</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Marina da Rocha Lordelo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Gabriela Cerqueira Caldas Pinto</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Faculdade de Medicina da Bahia |
+| --- | --- |
+| Departamento: Pediatria | Área de Conhecimento: MEDE27 - Internato I em Pediatria; MEDE33 - Internato II em Pediatria; MEDD82 - Pediatria; MEDE10 - Pediatria II e MEDE15 - Trabalho de Conclusão de Curso I A |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Assistente A/A | Regime de Trabalho: 40 Horas Semanais |
+| Processo: 23066.001705/2024-61 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Marina da Rocha Lordelo |
+| 2º | Gabriela Cerqueira Caldas Pinto |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Medicina da Bahia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Patologia e Medicina Legal</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: MEDD94 - Patologia Humana I; MEDE04 - Patologia Humana II; MEDE13 - Patologia Humana III; MEDD76 - Patologia Geral para Terapia Ocupacional; MEDC75 - Tópicos em Patologia; MED956 - Residência Médica em Patologia.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Auxiliar</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 40 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.001706/2024-13</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Christiana de Freitas Vinhas Carvalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Dario Nunes Moreira Junior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Bianca Carla Azevedo de Souza</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Faculdade de Medicina da Bahia |
+| --- | --- |
+| Departamento: Patologia e Medicina Legal | Área de Conhecimento: MEDD94 - Patologia Humana I; MEDE04 - Patologia Humana II; MEDE13 - Patologia Humana III; MEDD76 - Patologia Geral para Terapia Ocupacional; MEDC75 - Tópicos em Patologia; MED956 - Residência Médica em Patologia. |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Auxiliar | Regime de Trabalho: 40 Horas Semanais |
+| Processo: 23066.001706/2024-13 | Vagas: 2 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Christiana de Freitas Vinhas Carvalho |
+| 2º | Dario Nunes Moreira Junior |
+| 3º | Bianca Carla Azevedo de Souza |
 
 Republicada por ter saído, no DOU nº 39, de 27-2-2024, Seção 1, pág. 57, com incorreção no original.
 

@@ -25,7 +25,10 @@ Artigo 1º.Atualizar os valores cobrados para utilização do anfiteatro e do au
 
 ANEXO I - Resolução CRM-MT 03/2018
 
-<table><tr></tr><tr><td><p>Local</p></td><td><p>Lugares</p></td><td><p>Valor Locação por Período</p></td></tr><tr><td><p>Anfiteatro</p></td><td><p>192</p></td><td><p>R$ 400,00</p></td></tr><tr><td><p>Auditório</p></td><td><p>40</p></td><td><p>R$ 200,00</p></td></tr></table>
+| Local | Lugares | Valor Locação por Período |
+| --- | --- | --- |
+| Anfiteatro | 192 | R$ 400,00 |
+| Auditório | 40 | R$ 200,00 |
 
 **Artigo 2º.** Esta Resolução entrará em vigor a partir de 01 de janeiro de 2.020.
 

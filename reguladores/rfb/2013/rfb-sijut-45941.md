@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45941/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45941/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45941"
-sha256_texto: "df3081ec9939f730cc33f760e3bf8053b9de22454cd8a0474518c36cd0d44bf3"
+sha256_texto: "8f15a4164a6311c34d0426c0652d3ab93269ef8e45426d52282e971ffe13f939"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 37, de 12 de setembro de 2013
@@ -25,7 +25,10 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 Art.1º.- Inscrita no Registro Especial sob o nº 06104/173, a empresa BERNARDO PANCONI SACCHETTO - ME, CNPJ 86.648.326/0001-45, situada na Estrada Sítio Ilu Aye, Estrada de acesso Piau Goiana, s/nº, Zona Rural, Piau - MG, não alcançando este registro qualquer outro estabelecimento da mesma empresa, que exerce a atividade de engarrafador de aguardente de cana das marcas comerciais e em recipientes abaixo discriminado:
 
-<table>   <tr>    <td>    <p>MARCAS COMERCIAIS </p>    </td>    <td>    <p>CAPACIDADE DOS RECIPIENTES (ml)</p>    </td>   </tr>   <tr>    <td>    <p>CABILÊ </p>    </td>    <td>    <p>700 </p>    </td>   </tr>   <tr>    <td>    <p>CABILÊ OURO </p>    </td>    <td>    <p>700 </p>    </td>   </tr>  </table>
+| MARCAS COMERCIAIS | CAPACIDADE DOS RECIPIENTES (ml) |
+| --- | --- |
+| CABILÊ | 700 |
+| CABILÊ OURO | 700 |
 
 **Art. 2º** - O estabelecimento acima deverá cumprir as obrigações citadas na IN/SRF nº 504/2005, sob pena de suspensão ou cancelamento da inscrição.
 

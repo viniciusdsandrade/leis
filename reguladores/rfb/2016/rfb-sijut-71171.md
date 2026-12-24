@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71171/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71171/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71171"
-sha256_texto: "8592a88ecd90f23dedb35b9a4ab2b56fb9b93d908bd9ca5c8e9066b100943151"
+sha256_texto: "b083525225005f3371d64ebdb5f675f9f0c0a06e58235d2806cf67bced60f187"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 1, de 25 de janeiro de 2016
@@ -27,7 +27,10 @@ Artigo 1~~º~~ – Autorizar o fornecimento de 161.280 (cento e sessenta e um mi
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Características  				do produto</p>  			</td>  			<td>  				<p>Unidades</p>  			</td>  			<td>  				<p>Caixas</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Ballantines  				Finest</p>  			</td>  			<td>  				<p>Caixas  				com 12 garrafas de 1 litro de uísque, de graduação  				alcoólica de 40%</p>  			</td>  			<td>  				<p>161.280</p>  			</td>  			<td>  				<p>13.440</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Vodca  				Absolut</p>  			</td>  			<td>  				<p>Caixas  				com 12 garrafas de 1 litro de vodca, de graduação  				alcoólica de 40%</p>  			</td>  			<td>  				<p>132.480</p>  			</td>  			<td>  				<p>11.040</p>  			</td>  		</tr>  	</table>
+| Marca Comercial | Características do produto | Unidades | Caixas |
+| --- | --- | --- | --- |
+| Ballantines Finest | Caixas com 12 garrafas de 1 litro de uísque, de graduação alcoólica de 40% | 161.280 | 13.440 |
+| Vodca Absolut | Caixas com 12 garrafas de 1 litro de vodca, de graduação alcoólica de 40% | 132.480 | 11.040 |
 
 Artigo 2~~º~~ – O importador terá o prazo de quinze dias, contados da publicação deste Ato Declaratório Executivo, para efetuar o pagamento dos selos e retirá-los nesta Delegacia da Receita Federal do Brasil.
 

@@ -37,4 +37,6 @@ JADER FONTENELLE BARBALHO FILHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Objeto</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor de Financiamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prefeitura Municipal de São José dos Pinhais/PR</p></td>      <td rowspan="1" colspan="1"><p>4390.2.2011/2023</p></td>      <td rowspan="1" colspan="1"><p>Qualificação Viária e Plano de Mobilidade Urbana do Município de São José dos Pinhais/PR</p></td>      <td rowspan="1" colspan="1"><p>Fomento Paraná</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.000.000,00</p></td>     </tr>    </tbody>   </table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de São José dos Pinhais/PR | 4390.2.2011/2023 | Qualificação Viária e Plano de Mobilidade Urbana do Município de São José dos Pinhais/PR | Fomento Paraná | R$ 20.000.000,00 |

@@ -23,11 +23,20 @@ O Presidente do Conselho Regional de Contabilidade do Ceará, no uso de suas atr
 
 **Art. 1º** - Abrir crédito adicional suplementar no valor de R$ 330.687,96 (trezentos e trinta mil seiscentos e oitenta e sete reais e noventa e seis centavos) conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>SUPLEMENTAÇÃO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.022</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS SERVIÇOS PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>JUROS SOBRE EMPRÉSTIMOS</p></td>      <td rowspan="1" colspan="1"><p>50.130,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>EQUIP DE PROCES DE DADOS</p></td>      <td rowspan="1" colspan="1"><p>75.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.3.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>AQUISIÇÃO, REFORMA E CONSTRUÇÃO</p></td>      <td rowspan="1" colspan="1"><p>190.557,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>330.687,96</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | **DESCRIÇÃO** | **SUPLEMENTAÇÃO** |
+| --- | --- | --- |
+| 6.3.1.3.02.01.022 | DEMAIS SERVIÇOS PROFISSIONAIS | 15.000,00 |
+| 6.3.1.4.01.01.001 | JUROS SOBRE EMPRÉSTIMOS | 50.130,12 |
+| 6.3.2.1.03.01.006 | EQUIP DE PROCES DE DADOS | 75.000,00 |
+| 6.3.2.3.01.01.002 | AQUISIÇÃO, REFORMA E CONSTRUÇÃO | 190.557,84 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 330.687,96 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é com fonte de recursos proveniente do superávit financeiro de exercícios anteriores:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>SUPERÁVIT FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>330.687,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>330.687,96</p></td>     </tr>    </tbody>   </table>
+| **RUBRICA** | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.2.3.1.01.01.001 | SUPERÁVIT FINANCEIRO | 330.687,96 |
+|  | TOTAL SUPLEMENTAÇÃO | 330.687,96 |
 
 **Art. 3º** - Esta resolução entra em vigor na data de sua assinatura.
 

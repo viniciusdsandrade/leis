@@ -21,7 +21,15 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 Art.1°- Divulgar a relação das empresas selecionadas, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Guadalajara Film Market", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE nº27-E de 15 de janeiro de 2019, conforme abaixo discriminado, na ordem de pontuação conferida segundo os critérios do regulamento do Programa de Apoio à Participação Brasileira em Eventos Internacionais 2019:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2"> 			<p>PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS INTERNACIONAIS 2019 GUADALAJARA FILM MARKET</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Coevos Filmes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Sendero Filmes LTDA ME</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Cinemascópio Produções Cinematográficas e Artísticas Ltda.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Multiverso Filmes Produções Artísticas Ltda.</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS INTERNACIONAIS 2019 GUADALAJARA FILM MARKET</td></tr>
+<tr><td colspan="2">RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO</td></tr>
+<tr><td>1</td><td>Coevos Filmes</td></tr>
+<tr><td>2</td><td>Sendero Filmes LTDA ME</td></tr>
+<tr><td>3</td><td>Cinemascópio Produções Cinematográficas e Artísticas Ltda.</td></tr>
+<tr><td>4</td><td>Multiverso Filmes Produções Artísticas Ltda.</td></tr>
+</table>
 
 Art.2°- Esta Portaria entra em vigor na data de sua publicação.
 

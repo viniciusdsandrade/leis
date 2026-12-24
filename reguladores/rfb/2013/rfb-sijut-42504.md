@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42504/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42504/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42504"
-sha256_texto: "3645f23361a6c7cd257c0943cfd97556fce3c873df0a8d18dfb2e05df3644749"
+sha256_texto: "6ae9ee9c996ca97cbd37d288b9d924eb650a3ffebe5d9bbf004a618b3cd35d3f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/VRA nº 3, de 31 de maio de 2013
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.408.580/0001-50</p>    </td>   </tr>   <tr>    <td>    <p>28.869.592/0001-00</p>    </td>   </tr>   <tr>    <td>    <p>29.831.534/0001-41 </p>    </td>   </tr>  </table>
+00.408.580/0001-50
+
+28.869.592/0001-00
+
+29.831.534/0001-41

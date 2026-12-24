@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62918/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62918/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62918"
-sha256_texto: "48cb37167cc1694aaaf67078568fd3c28439394353fc0d1c08c81d02d7765268"
+sha256_texto: "0357ba41fa4bbe5ce918ad9b8f404fe0c01021df7c47d5ce8d3e72c8971df0b1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 101, de 6 de abril de 2015
@@ -43,4 +43,7 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 RELAÇÃO DOS CNPJ das PESSOAS JURÍDICAS EXCLUÍDAS (DRF 07108) LOTE 69
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NI</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.352.093/0001-13</p>  		</td>  		<td>  			<p>TECHSHOP  			COMERCIO DE PRODUTOS DE INFORMATICA LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.738.139/0001-62</p>  		</td>  		<td>  			<p>BAZAR  			339 COMERCIAL ELETRICA E HIDRAULICA LTDA – E</p>  		</td>  	</tr>  </table>
+| NI | NOME |
+| --- | --- |
+| 00.352.093/0001-13 | TECHSHOP COMERCIO DE PRODUTOS DE INFORMATICA LTDA |
+| 02.738.139/0001-62 | BAZAR 339 COMERCIAL ELETRICA E HIDRAULICA LTDA – E |

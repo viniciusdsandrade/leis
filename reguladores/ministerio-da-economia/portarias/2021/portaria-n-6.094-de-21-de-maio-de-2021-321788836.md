@@ -27,7 +27,9 @@ Considerando a necessidade de identificar, no Orçamento, as despesas financiada
 
 Art. 1oIncluir, no Anexo II da Portaria SECAD/SOF nº 15.073, de 26 de dezembro de 2019, o seguinte grupo de fonte de recursos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Recursos de Operações de Crédito Ressalvadas pela Lei de Crédito Adicional da Regra de Ouro</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 8 | Recursos de Operações de Crédito Ressalvadas pela Lei de Crédito Adicional da Regra de Ouro |
 
 Art. 2oEsta Portaria entra em vigor na data de sua publicação.
 

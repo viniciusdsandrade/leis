@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4653/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4653/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4653"
-sha256_texto: "9e1814f108f0830635bdeede194f3f556b97493bfce0a8ab25780d297d3b2f4f"
+sha256_texto: "1d51b33b6c4cfc35b63b7012f4ada91993cc8cfb3a45e2d0fdd63af316f70a15"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosar nº 41, de 6 de junho de 2001
@@ -27,6 +27,6 @@ Artigo único. Dar publicidade ao número total de parcelamentos deferidos e res
 
 ------------------------------------ RF PARCELAMENTO VALOR PARCELADO DEFERIDO (R$) ------------------------------------ 1a 1.151 10.505.580,77 2a 642 4.546.435,71 3a 549 3.884.570,21 4a 800 4.516.462,42 5a 572 5.159.768,09 6a 1.195 11.853.464,70 7a 1.211 18.249.559,11 8a 3.317 56.474.304,90 9a 1.175 15.341.268,73 10a 771 21.362.909,05 ------------------------------------ TOTAL 11.383 151.894.323,69 ------------------------------------
 
-<table>        <tbody>          <tr>            <td>              ------------------------------------               RF    PARCELAMENTO  VALOR PARCELADO                       DEFERIDO          (R$)              ------------------------------------               1a      1.151      10.505.580,77               2a        642       4.546.435,71               3a        549       3.884.570,21               4a        800       4.516.462,42               5a        572       5.159.768,09               6a      1.195      11.853.464,70               7a      1.211      18.249.559,11               8a      3.317      56.474.304,90               9a      1.175      15.341.268,73              10a        771      21.362.909,05              ------------------------------------              TOTAL     11.383     151.894.323,69              ------------------------------------            </td>          </tr>        </tbody>      </table>
+------------------------------------ RF PARCELAMENTO VALOR PARCELADO DEFERIDO (R$) ------------------------------------ 1a 1.151 10.505.580,77 2a 642 4.546.435,71 3a 549 3.884.570,21 4a 800 4.516.462,42 5a 572 5.159.768,09 6a 1.195 11.853.464,70 7a 1.211 18.249.559,11 8a 3.317 56.474.304,90 9a 1.175 15.341.268,73 10a 771 21.362.909,05 ------------------------------------ TOTAL 11.383 151.894.323,69 ------------------------------------
 
 MICHIAKI HASHIMURA

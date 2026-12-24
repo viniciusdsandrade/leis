@@ -29,9 +29,20 @@ Considerando Parecer Jurídico DJ nº 012/2019; delibera:
 
 **Artigo 1º** - Relacionar e dar publicidade aos valores correspondentes aos custos de serviços e expedição de documentos para o exercício 2020, conforme quadros abaixo:
 
-<table><tr></tr><tr><td><p>ESPÉCIES DE SERVIÇOS E CUSTOS DE EMISSÃO DO CRF/SC - Pessoa Física</p></td><td><p>VALOR (R$)</p></td></tr><tr><td><p>Expedição de Carteira/cédula de Identidade Profissional</p></td><td><p>18,93</p></td></tr><tr><td><p>Substituição ou 2ª Via de Carteira/cédula de Identidade Profissional</p></td><td><p>31,55</p></td></tr><tr><td><p>Certidões</p></td><td><p>18,93</p></td></tr><tr><td><p>Inscrição Pessoa Física - Nível superior</p></td><td><p>31,55</p></td></tr><tr><td><p>Inscrição Pessoa Física - Nível superior 1ª Inscrição</p></td><td><p>15,78</p></td></tr><tr><td><p>Inscrição Pessoa Física - Nível médio</p></td><td><p>15,78</p></td></tr><tr><td><p>Inscrição Pessoa Física - Nível médio 1ª inscrição</p></td><td><p>7,89</p></td></tr></table>
+| ESPÉCIES DE SERVIÇOS E CUSTOS DE EMISSÃO DO CRF/SC - Pessoa Física | VALOR (R$) |
+| --- | --- |
+| Expedição de Carteira/cédula de Identidade Profissional | 18,93 |
+| Substituição ou 2ª Via de Carteira/cédula de Identidade Profissional | 31,55 |
+| Certidões | 18,93 |
+| Inscrição Pessoa Física - Nível superior | 31,55 |
+| Inscrição Pessoa Física - Nível superior 1ª Inscrição | 15,78 |
+| Inscrição Pessoa Física - Nível médio | 15,78 |
+| Inscrição Pessoa Física - Nível médio 1ª inscrição | 7,89 |
 
-<table><tr></tr><tr><td><p>ESPÉCIES DE SERVIÇOS E CUSTOS DE EMISSÃO DO CRF/SC - Pessoa Jurídica</p></td><td><p>VALOR (R$)</p></td></tr><tr><td><p>Inscrição de pessoa jurídica</p></td><td><p>63,10</p></td></tr><tr><td><p>Expedição de Certidão</p></td><td><p>18,93</p></td></tr></table>
+| ESPÉCIES DE SERVIÇOS E CUSTOS DE EMISSÃO DO CRF/SC - Pessoa Jurídica | VALOR (R$) |
+| --- | --- |
+| Inscrição de pessoa jurídica | 63,10 |
+| Expedição de Certidão | 18,93 |
 
 **Art. 2º** - Caso a empresa não altere quaisquer dos dados contidos na certidão de regularidade técnica (CRT) 2019 e opte por expedir a CRT 2020 apenas por meio do site do CRF/SC (documento eletrônico através do acesso restrito), não haverá necessidade de recolhimento dos custos de emissão da referida certidão.
 

@@ -41,7 +41,9 @@ Art.º 2 O Anexo da Portaria nº 2.400/GM/MS, de 19 de outubro de 2012, passa a 
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>UPA I</p></td><td><p>Valor Anual</p></td><td><p>CNES</p></td><td><p>Proposta/SISPAG</p></td><td><p>Gestão</p></td></tr><tr><td><p>Seabra UPA 24h Seabra Jorge Alves de Oliveira</p></td><td><p>1</p></td><td><p>1.200.000,00</p></td><td><p>7084129</p></td><td><p>13922.604000/1090-01</p></td><td><p>MUNICIPAL</p></td></tr></table>
+| Município | UPA I | Valor Anual | CNES | Proposta/SISPAG | Gestão |
+| --- | --- | --- | --- | --- | --- |
+| Seabra UPA 24h Seabra Jorge Alves de Oliveira | 1 | 1.200.000,00 | 7084129 | 13922.604000/1090-01 | MUNICIPAL |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

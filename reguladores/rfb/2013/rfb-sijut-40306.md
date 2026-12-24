@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40306/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40306/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40306"
-sha256_texto: "5614ec06a5450bb012841fd0d6fc40874c562191def08192eb05ad1dd5a2a730"
+sha256_texto: "c6bf86fef242004bc50a47750fc1ea317f8adaa374cca38de9e2dcb2d4139912"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 30, de 14 de março de 2013
@@ -35,4 +35,8 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO (letra/ nº    recibo) </p>    </td>   </tr>   <tr>    <td>    <p>04.812.366/0001-16 </p>    </td>    <td>    <p>CANAFITA (RECIPIENTE    RETORNAVEL) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>M </p>    </td>    <td>    <p>05652304739622 </p>    </td>   </tr>   <tr>    <td>    <p>04.812.366/0001-16 </p>    </td>    <td>    <p>CANAFITA (RECIPIENTE    RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>P </p>    </td>    <td>    <p>05652403739623 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo)</td></tr>
+<tr><td>04.812.366/0001-16</td><td>CANAFITA (RECIPIENTE RETORNAVEL)</td><td>De 376ml até 670ml</td><td>2208.40.00</td><td>M</td><td>05652304739622</td></tr>
+<tr><td>04.812.366/0001-16</td><td>CANAFITA (RECIPIENTE RETORNAVEL)</td><td>De 671ml até 1000ml</td><td>2208.40.00</td><td>P</td><td>05652403739623</td></tr>
+</table>

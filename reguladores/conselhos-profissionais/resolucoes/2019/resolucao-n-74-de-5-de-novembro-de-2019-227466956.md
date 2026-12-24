@@ -37,11 +37,23 @@ O Presidente do CONSELHO REGIONAL DE EDUCAÇÃO FÍSICA DA 14ª REGIÃO - CREF 1
 
 Tabela 1: Dos valores da diária dentro da jurisdição da 14ª Região - Goiás e Tocantins
 
-<table><tr></tr><tr><td><p>Cargo</p></td><td><p>Valor da Diária</p></td></tr><tr><td><p>Conselheiros, representantes e/ou colaboradores eventuais</p></td><td><p>R$ 440,00 (quatrocentos e quarenta reais)</p></td></tr><tr><td><p>Empregados enquadrados na tabela de nível superior</p></td><td><p>R$ 400,00 (quatrocentos reais)</p></td></tr><tr><td><p>Empregados enquadrados na tabela de nível médio</p></td><td><p>R$ 360,00 (trezentos e sessenta reais)</p></td></tr><tr><td><p>Ocupantes de cargo em comissão</p></td><td><p>R$400,00 (quatrocentos reais)</p></td></tr><tr><td><p>Ocupantes de função gratificada</p></td><td><p>R$ 400,00 (quatrocentos reais)</p></td></tr></table>
+| Cargo | Valor da Diária |
+| --- | --- |
+| Conselheiros, representantes e/ou colaboradores eventuais | R$ 440,00 (quatrocentos e quarenta reais) |
+| Empregados enquadrados na tabela de nível superior | R$ 400,00 (quatrocentos reais) |
+| Empregados enquadrados na tabela de nível médio | R$ 360,00 (trezentos e sessenta reais) |
+| Ocupantes de cargo em comissão | R$400,00 (quatrocentos reais) |
+| Ocupantes de função gratificada | R$ 400,00 (quatrocentos reais) |
 
 Tabela 2: Dos valores da diária fora da jurisdição da 14ª Região - Goiás e Tocantins
 
-<table><tr></tr><tr><td><p>Cargo</p></td><td><p>Valor da Diária</p></td></tr><tr><td><p>Conselheiros, representantes e/ou colaboradores eventuais</p></td><td><p>R$ 700,00 (setecentos reais)</p></td></tr><tr><td><p>Empregados enquadrados na tabela de nível superior</p></td><td><p>R$ 600,00(seiscentos reais)</p></td></tr><tr><td><p>Empregados enquadrados na tabela de nível médio</p></td><td><p>R$ 550,00 (quinhentos e cinqüenta reais)</p></td></tr><tr><td><p>Ocupantes de cargo em comissão</p></td><td><p>R$600,00 (seiscentos reais)</p></td></tr><tr><td><p>Ocupantes de função gratificada</p></td><td><p>R$ 600,00 (seiscentos reais)</p></td></tr></table>
+| Cargo | Valor da Diária |
+| --- | --- |
+| Conselheiros, representantes e/ou colaboradores eventuais | R$ 700,00 (setecentos reais) |
+| Empregados enquadrados na tabela de nível superior | R$ 600,00(seiscentos reais) |
+| Empregados enquadrados na tabela de nível médio | R$ 550,00 (quinhentos e cinqüenta reais) |
+| Ocupantes de cargo em comissão | R$600,00 (seiscentos reais) |
+| Ocupantes de função gratificada | R$ 600,00 (seiscentos reais) |
 
 Do Ressarcimento de Despesa com Transporte e da Aquisição de Passagens não Aéreas
 

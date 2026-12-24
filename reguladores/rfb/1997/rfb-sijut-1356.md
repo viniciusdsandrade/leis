@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1356/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1356/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1356"
-sha256_texto: "fae1b234ed4e02afa5052ee1e64417958659eb4e745df410caae9ceef4d8d0f5"
+sha256_texto: "7abb30afb011b1a55104971dded444125af6c628ef4f59829d0a6bc964a878b6"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 25, de 9 de maio de 1997
@@ -29,6 +29,8 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso da delegação de competência conferid
 
 CGC MARCA COMERCIAL CÓD.TIPI/ CAP. LET. NCM 00.670.417/0001-61 Brazilian Tropical Soft Drink 2208.90.00 250 ml B 59.272.344/0001-00 Crioulo 2208.70.00 750 ml K 61.070.694/000128 Daiti 2208.70.00 730 ml 33.856.394/0001-33 100 Piper's 2208.30.00 1000 ml 33.856.394/0001-33 Passport 2208.30.00 1000 ml S 33.856.394/0001-33 Something Special 2208.30.00 1000 ml
 
-<table>        <tbody>          <tr>            <td>              <div>                     CGC             MARCA COMERCIAL    CÓD.TIPI/NCM   CAP.  LET.                                                    </div>              00.670.417/0001-61  Brazilian Tropical                                       Soft Drink          2208.90.00   250ml   B                  59.272.344/0001-00      Crioulo          2208.70.00   750ml   K                  61.070.694/000128        Daiti           2208.70.00   730ml                  33.856.394/0001-33    100 Piper's        2208.30.00  1000ml                  33.856.394/0001-33     Passport          2208.30.00  1000 ml  S                  33.856.394/0001-33  Something Special    2208.30.00  1000 ml                </td>          </tr>        </tbody>      </table>
+CGC MARCA COMERCIAL CÓD.TIPI/NCM CAP. LET.
+
+00.670.417/0001-61 Brazilian Tropical Soft Drink 2208.90.00 250ml B 59.272.344/0001-00 Crioulo 2208.70.00 750ml K 61.070.694/000128 Daiti 2208.70.00 730ml 33.856.394/0001-33 100 Piper's 2208.30.00 1000ml 33.856.394/0001-33 Passport 2208.30.00 1000 ml S 33.856.394/0001-33 Something Special 2208.30.00 1000 ml
 
 EVERARDO MACIEL

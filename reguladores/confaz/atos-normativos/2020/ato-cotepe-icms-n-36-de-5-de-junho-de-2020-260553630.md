@@ -25,11 +25,15 @@ CONSIDERANDO as solicitações encaminhadas pela Secretaria de Fazenda do Estado
 
 **Art. 1º** Fica incluído no Anexo Único do Ato COTEPE/ICMS 67/19, de 3 de dezembro de 2019, o item 536 no campo referente ao Estado de São Paulo, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>SÃO PAULO</p></td></tr><tr><td><p>536.</p></td><td><p>JET AVIONICS EQUIPAMENTOS AERONÁUTICOS LTDA.</p><p>CNPJ: 02.866.969/0001-75</p><p>I.E: 115.325.203.118</p></td></tr></table>
+| SÃO PAULO |  |
+| --- | --- |
+| 536. | JET AVIONICS EQUIPAMENTOS AERONÁUTICOS LTDA.<br>CNPJ: 02.866.969/0001-75<br>I.E: 115.325.203.118 |
 
 **Art. 2º** Fica excluído do Anexo Único do Ato COTEPE/ICMS 67/19 o item 87, no campo referente ao Estado de São Paulo:
 
-<table><tr></tr><tr><td><p>SÃO PAULO</p></td></tr><tr><td><p>87.</p></td><td><p>BECKER DO BRASIL LTDA</p><p>CNPJ: 04.736.999/0002-73</p><p>IE: 645.967.918.119</p></td></tr></table>
+| SÃO PAULO |  |
+| --- | --- |
+| 87. | BECKER DO BRASIL LTDA<br>CNPJ: 04.736.999/0002-73<br>IE: 645.967.918.119 |
 
 **Art. 3º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

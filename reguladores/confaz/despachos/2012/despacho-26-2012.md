@@ -31,31 +31,65 @@ Osrepresentantes das unidades federadas signatárias do Protocolo ICMS 41//06 me
 
 1\. TERMODESCRITIVO FUNCIONAL:
 
-<table><tr><td>    <p>           NÚMERO      </p><p></p>            </td>   <td>    <p>           DATA  DA EMISSÃO      </p><p></p>            </td>   <td>    <p>           FINALIDADE      </p><p></p>            </td>   <td>    <p>           LEGISLAÇÃO  APLICÁVEL      </p><p></p>            </td>   <td>    <p>           LAUDO  DE      <em>       HARDWARE      </em>      , SE FOR O CASO (órgão  técnico e número)      </p><p></p>            </td>  </tr><tr><td>    <p>           001/2012      </p><p></p>            </td>   <td>    <p>           10/02/2012      </p><p></p>            </td>   <td>    <p>           Análise  de Revisão      </p><p></p>            </td>   <td>    <p>           Convênio  ICMS 85/01      </p><p></p>            </td>   <td>    <p>           IPT  123 634-205      </p><p></p>            </td>  </tr></table>
+| NÚMERO | DATA DA EMISSÃO | FINALIDADE | LEGISLAÇÃO APLICÁVEL | LAUDO DE *HARDWARE* , SE FOR O CASO (órgão técnico e número) |
+| --- | --- | --- | --- | --- |
+| 001/2012 | 10/02/2012 | Análise de Revisão | Convênio ICMS 85/01 | IPT 123 634-205 |
 
 2.IDENTIFICAÇÃO DO EQUIPAMENTO E DO SOFTWARE BÁSICO:
 
-<table><tr><td colspan="4">    <p>           EQUIPAMENTO      </p><p></p>            </td>   <td colspan="3">    <p>           <em>       SOFTWARE      </em>                BÁSICO      </p><p></p>            </td>  </tr><tr><td colspan="2">    <p>           TIPO      </p><p></p>            </td>   <td>    <p>           MARCA      </p><p></p>            </td>   <td>    <p>           MODELO      </p><p></p>            </td>   <td>    <p>           VERSÃO      </p><p></p>            </td>   <td>    <p>           <em>       CHECKSUM      </em>                </p><p></p>            </td>   <td>    <p>           DISPOSITIVO      </p><p></p>            </td>  </tr><tr><td colspan="2">    <p>           ECF-IF                </p><p></p>            </td>   <td>    <p>           IBM                </p><p></p>            </td>   <td>    <p>           4610-SJ6                </p><p></p>            </td>   <td>    <p>           01.00.03                </p><p></p>            </td>   <td>    <p>           EB14                </p><p></p>            </td>   <td>    <p>           EPROM, M27C4001-45XF1      </p><p></p>            </td>  </tr><tr><td colspan="7">    <p>           AUTENTICAÇÕES  DO      <em>       SOFTWARE      </em>      BÁSICO ATRAVÉS DE ALGORITMOS COM FUNÇÃO DE      <em>       HASH      </em>      OBTIDOS  COM A UTILIZAÇÃO DO PROGRAMA HEX WORKSHOP:      </p><p></p>            </td>  </tr><tr><td>    <p>           MD5      </p><p></p>            </td>   <td colspan="6">    <p>           69D47828DBDBEBAE3C26E2B7C553D0CC      <br><br>           </p><p></p>            </td>  </tr><tr><td>    <p>           SHA1      </p><p></p>            </td>   <td colspan="6">    <p>           AA95F3D07593133CE774959923F285F012E7D928             </p><p></p>                  </td>  </tr><tr><td>    <p>           CHAVE  PÚBLICA (MÓDULO)      </p><p></p>            </td>   <td colspan="6">    <p>                            B8B8C76F9837973BBFB5D0E1B077B8780654101E6E08602E792D                </p><p></p>             <p>                               BB45AD219A55C47BA528C99053393E0D0DEB30610E7CD9350A0      </p><p></p>             <p>                               D525043E74D83C430BBBDCBE1191E19D14244775BDC1763F3CD      </p><p></p>             <p>                               FAD255534A970CEFC6DD9768C0D5FCCF1C306F5CBFE0744ECD7      </p><p></p>             <p>                               D19BACF8C05391EB3AE47B7F6B04A69F60068E23167676150A9      </p><p></p>            </td>  </tr><tr><td>    <p>           CHAVE  PÚBLICA (EXPOENTE PÚBLICO)      </p><p></p>            </td>   <td colspan="6">    <p>           010001                </p><p></p>            </td>  </tr><tr><td colspan="7">    <p>           O CÓDIGO NACIONAL DE IDENTIFICAÇÃO DE EQUIPAMENTO  ECF (CNIEE) PARA ESTE MODELO E VERSÃO DE SOFTWARE BÁSICO É: 18.13.02                                     </p><p></p>            </td>  </tr><tr><td>    <p>                 </p><p></p>            </td>   <td>    <p>                 </p><p></p>            </td>   <td>    <p>                 </p><p></p>            </td>   <td>    <p>                 </p><p></p>            </td>   <td>    <p>                 </p><p></p>            </td>   <td>    <p>                 </p><p></p>            </td>   <td>    <p>                 </p><p></p>            </td>  </tr></table>
+<table>
+<tr><td colspan="4">EQUIPAMENTO</td><td colspan="3"><em>SOFTWARE</em> BÁSICO</td></tr>
+<tr><td colspan="2">TIPO</td><td>MARCA</td><td>MODELO</td><td>VERSÃO</td><td><em>CHECKSUM</em></td><td>DISPOSITIVO</td></tr>
+<tr><td colspan="2">ECF-IF</td><td>IBM</td><td>4610-SJ6</td><td>01.00.03</td><td>EB14</td><td>EPROM, M27C4001-45XF1</td></tr>
+<tr><td colspan="7">AUTENTICAÇÕES DO <em>SOFTWARE</em> BÁSICO ATRAVÉS DE ALGORITMOS COM FUNÇÃO DE <em>HASH</em> OBTIDOS COM A UTILIZAÇÃO DO PROGRAMA HEX WORKSHOP:</td></tr>
+<tr><td>MD5</td><td colspan="6">69D47828DBDBEBAE3C26E2B7C553D0CC</td></tr>
+<tr><td>SHA1</td><td colspan="6">AA95F3D07593133CE774959923F285F012E7D928</td></tr>
+<tr><td>CHAVE PÚBLICA (MÓDULO)</td><td colspan="6">B8B8C76F9837973BBFB5D0E1B077B8780654101E6E08602E792D<br>BB45AD219A55C47BA528C99053393E0D0DEB30610E7CD9350A0<br>D525043E74D83C430BBBDCBE1191E19D14244775BDC1763F3CD<br>FAD255534A970CEFC6DD9768C0D5FCCF1C306F5CBFE0744ECD7<br>D19BACF8C05391EB3AE47B7F6B04A69F60068E23167676150A9</td></tr>
+<tr><td>CHAVE PÚBLICA (EXPOENTE PÚBLICO)</td><td colspan="6">010001</td></tr>
+<tr><td colspan="7">O CÓDIGO NACIONAL DE IDENTIFICAÇÃO DE EQUIPAMENTO ECF (CNIEE) PARA ESTE MODELO E VERSÃO DE SOFTWARE BÁSICO É: 18.13.02</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 2.1IDENTIFICAÇÃO E CODIFICAÇÃO DO NÚMERO DE FABRICAÇÃO DO EQUIPAMENTO:
 
-<table><tr><td>    <p>           FORMATAÇAO  GERAL:                </p><p></p>             <p>           FFMMAALLLLLLLLLLLLLL                </p><p></p>            </td>   <td>    <p>           Vinte caracteres alfanuméricos                </p><p></p>            </td>  </tr><tr><td>    <p>           FF (COD. FABRICANTE):      </p><p></p>            </td>   <td>    <p>           IB      </p><p></p>            </td>  </tr><tr><td>    <p>           MM (MODELO):                </p><p></p>            </td>   <td>    <p>           04                </p><p></p>            </td>  </tr><tr><td>    <p>           AA                </p><p></p>            </td>   <td>    <p>           Ano de fabricação do equipamento                </p><p></p>            </td>  </tr><tr><td>    <p>           LLLLLLLLLLLLLL                </p><p></p>            </td>   <td>    <p>           Caracteres seqüenciais livres atribuídos pelo  fabricante                </p><p></p>            </td>  </tr></table>
+| FORMATAÇAO GERAL:<br>FFMMAALLLLLLLLLLLLLL | Vinte caracteres alfanuméricos |
+| --- | --- |
+| FF (COD. FABRICANTE): | IB |
+| MM (MODELO): | 04 |
+| AA | Ano de fabricação do equipamento |
+| LLLLLLLLLLLLLL | Caracteres seqüenciais livres atribuídos pelo fabricante |
 
 3.IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>    <p>           RAZÃO  SOCIAL      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           INSCRIÇÃO  ESTADUAL (NO ESTADO DE LOCALIZAÇÃO)      </p><p></p>            </td>  </tr><tr><td>    <p>           IBM  BRASIL INDÚSTRIA, MÁQUINAS E SERVIÇOS LTDA.      </p><p></p>            </td>   <td>    <p>           33.372.251/0001-56      </p><p></p>            </td>   <td>    <p>           ISENTA      </p><p></p>            </td>  </tr></table>
+| RAZÃO SOCIAL | CNPJ | INSCRIÇÃO ESTADUAL (NO ESTADO DE LOCALIZAÇÃO) |
+| --- | --- | --- |
+| IBM BRASIL INDÚSTRIA, MÁQUINAS E SERVIÇOS LTDA. | 33.372.251/0001-56 | ISENTA |
 
 4.CARACTERISTICA DO EQUIPAMENTO CONFERIDA PELO *SOFTWARE BÁSICO* :
 
-<table><tr><td>    <p>           ITEM      </p><p></p>            </td>   <td>    <p>           CARACTERISTICAS      </p><p></p>            </td>   <td>    <p>           SITUAÇÃO      </p><p></p>            </td>  </tr><tr><td>    <p>           4.1.      </p><p></p>            </td>   <td>    <p>           Cupom  Fiscal para registro de prestação de serviço de transporte de passageiro      </p><p></p>            </td>   <td>    <p>           Não      </p><p></p>            </td>  </tr><tr><td>    <p>           4.2.      </p><p></p>            </td>   <td>    <p>           Autenticação      </p><p></p>            </td>   <td>    <p>           Não      </p><p></p>            </td>  </tr><tr><td>    <p>           4.3.      </p><p></p>            </td>   <td>    <p>           Impressão  de cheque      </p><p></p>            </td>   <td>    <p>           Não      </p><p></p>            </td>  </tr></table>
+| ITEM | CARACTERISTICAS | SITUAÇÃO |
+| --- | --- | --- |
+| 4.1. | Cupom Fiscal para registro de prestação de serviço de transporte de passageiro | Não |
+| 4.2. | Autenticação | Não |
+| 4.3. | Impressão de cheque | Não |
 
 5.OPERAÇÕES DE CANCELAMENTOS:
 
-<table><tr><td colspan="14">    <p>           CANCELAMENTOS                </p><p></p>            </td>  </tr><tr><td colspan="2">    <p>           ITEM      </p><p></p>            </td>   <td colspan="2">    <p>           CUPOM EMITIDO      </p><p></p>            </td>   <td colspan="2">    <p>           CUPOM EM EMISSÃO      </p><p></p>            </td>   <td colspan="2">    <p>           OPERAÇÃO ACRÉSC.                ITEM                </p><p></p>            </td>   <td colspan="2">    <p>           OPERAÇÃO      </p><p></p>             <p>           DESCONTO                ITEM                </p><p></p>            </td>   <td colspan="2">    <p>           OPERAÇÃO ACRÉSC.                SUBTOTAL                </p><p></p>            </td>   <td colspan="2">    <p>           OPERAÇÃO DESCONTO      </p><p></p>             <p>           SUBTOTAL      </p><p></p>            </td>  </tr><tr><td>    <p>           ICM                S                </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           I                SSQN      </p><p></p>            </td>   <td>    <p>           I                CMS      </p><p></p>            </td>   <td>    <p>           ISSQ                N                </p><p></p>            </td>   <td>    <p>           I                CMS      </p><p></p>            </td>   <td>    <p>           ISSQ                N                </p><p></p>            </td>   <td>    <p>           I                CMS      </p><p></p>            </td>   <td>    <p>           ISSQ                N                </p><p></p>            </td>   <td>    <p>           I                CMS      </p><p></p>            </td>   <td>    <p>           ISSQ                N                </p><p></p>            </td>   <td>    <p>           I                CMS                </p><p></p>            </td>   <td>    <p>           ISSQN                </p><p></p>            </td>  </tr><tr><td>    <p>           Si                m                </p><p></p>            </td>   <td>    <p>           Si                m                </p><p></p>            </td>   <td>    <p>           Si                m                </p><p></p>            </td>   <td>    <p>           Si                m                </p><p></p>            </td>   <td>    <p>           Si                m                </p><p></p>            </td>   <td>    <p>           Si                m                </p><p></p>            </td>   <td>    <p>           Si                m                </p><p></p>            </td>   <td>    <p>           Si                m                </p><p></p>            </td>   <td>    <p>           Si                m                </p><p></p>            </td>   <td>    <p>           Si                m                </p><p></p>            </td>   <td>    <p>           Si                m                </p><p></p>            </td>   <td>    <p>           Si                m                </p><p></p>            </td>   <td>    <p>           Si                m                </p><p></p>            </td>   <td>    <p>           Si                m                </p><p></p>            </td>  </tr></table>
+<table>
+<tr><td colspan="14">CANCELAMENTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">CUPOM EMITIDO</td><td colspan="2">CUPOM EM EMISSÃO</td><td colspan="2">OPERAÇÃO ACRÉSC. ITEM</td><td colspan="2">OPERAÇÃO<br>DESCONTO ITEM</td><td colspan="2">OPERAÇÃO ACRÉSC. SUBTOTAL</td><td colspan="2">OPERAÇÃO DESCONTO<br>SUBTOTAL</td></tr>
+<tr><td>ICM S</td><td>ISSQN</td><td>ICMS</td><td>I SSQN</td><td>I CMS</td><td>ISSQ N</td><td>I CMS</td><td>ISSQ N</td><td>I CMS</td><td>ISSQ N</td><td>I CMS</td><td>ISSQ N</td><td>I CMS</td><td>ISSQN</td></tr>
+<tr><td>Si m</td><td>Si m</td><td>Si m</td><td>Si m</td><td>Si m</td><td>Si m</td><td>Si m</td><td>Si m</td><td>Si m</td><td>Si m</td><td>Si m</td><td>Si m</td><td>Si m</td><td>Si m</td></tr>
+</table>
 
 6.OPERAÇÕES DE ACRÉSCIMOS E DESCONTOS:
 
-<table><tr><td colspan="4">    <p>           ACRÉSCIMOS      </p><p></p>            </td>   <td colspan="4">    <p>           DESCONTOS      </p><p></p>            </td>  </tr><tr><td colspan="2">    <p>           ITEM      </p><p></p>            </td>   <td colspan="2">    <p>           SUBTOTAL      </p><p></p>            </td>   <td colspan="2">    <p>           ITEM      </p><p></p>            </td>   <td colspan="2">    <p>           SUBTOTAL      </p><p></p>            </td>  </tr><tr><td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>   <td>    <p>           ICMS      </p><p></p>            </td>   <td>    <p>           ISSQN      </p><p></p>            </td>  </tr><tr><td>    <p>           Sim      </p><p></p>            </td>   <td>    <p>           Sim      </p><p></p>            </td>   <td>    <p>           Sim      </p><p></p>            </td>   <td>    <p>           Sim      </p><p></p>            </td>   <td>    <p>           Sim      </p><p></p>            </td>   <td>    <p>           Sim      </p><p></p>            </td>   <td>    <p>           Sim      </p><p></p>            </td>   <td>    <p>           Sim      </p><p></p>            </td>  </tr></table>
+<table>
+<tr><td colspan="4">ACRÉSCIMOS</td><td colspan="4">DESCONTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+</table>
 
 7.TOTALIZADORES:
 
@@ -71,35 +105,65 @@ Asidentificações textuais e siglas dos indicadores obedecem às disposições 
 
 10.SIMBOLO INDICADOR DE ACUMULAÇÃO DE VALOR NO TOTALIZADOR GERAL (GT)
 
-<table><tr><td>    <p>           SIMBOLO:      </p><p></p>            </td>   <td>    <p>           ¤      </p><p></p>            </td>   <td>    <p>           LOCAL  DE IMPRESSÃO NO CUPOM FISCAL:      </p><p></p>            </td>   <td>    <p>           À  direita do valor do item      </p><p></p>            </td>  </tr></table>
+| SIMBOLO: | ¤ | LOCAL DE IMPRESSÃO NO CUPOM FISCAL: | À direita do valor do item |
+| --- | --- | --- | --- |
 
 11.CARACTERÍSTICAS DO EQUIPAMENTO CONFERIDAS PELO HARDWARE:
 
 11.1SISTEMA DE LACRAÇÃO:
 
-<table><tr><td>    <p>           QTDE  DE LACRES      </p><p></p>            </td>   <td>    <p>           LOCAL  DE INSTALAÇÃO      </p><p></p>            </td>  </tr><tr><td>    <p>           01  EXTERNO      </p><p></p>             <p>                  </p><p></p>            </td>   <td>    <p>           A  base do ECF que contém os componentes fiscais é fechada com quatro parafusos  e encaixada na estrutura do Equipamento onde está o mecanismo impressor. Essa  base possui uma aba vazada para a passagem do parafuso de fixação da base da  estrutura do ECF                . Nessa aba há dois orifícios transversais  alinhados. O fio de aço, revestido com material isolante passa pelo primeiro  orifício da aba, por um dos dois orifícios contidos no corpo do parafuso  metálico tipo fenda de cabeça chata e circular e pelo outro orifício da aba,  onde nas duas pontas desse fio é atracado o lacre plástico.                </p><p></p>            </td>  </tr><tr><td>    <p>           01  INTERNO      </p><p></p>            </td>   <td>    <p>           A Memória de Fita-detalhe (MFD) é  resinada em um invólucro plástico e este é preso na PCF por dois parafusos.  Um invólucro plástico recobre a EPROM do Software Básico (SB) tendo um dos lados  encaixado na PCF. Um parafuso metálico tipo fenda de cabeça chata e circular,  transpassa a aba do invólucro que envolve o Software Básico, a aba do  invólucro da MFD e, posteriormente, a PCF prendendo-os na estrutura metálica  da base que contém os componentes fiscais. O fio de aço revestido com  material isolante passa por um dos dois orifícios contidos na cabeça do  parafuso e pelo orifício da aba do invólucro do SB, onde nas duas pontas  desse fio é atracado o lacre plástico.      </p><p></p>            </td>  </tr></table>
+| QTDE DE LACRES | LOCAL DE INSTALAÇÃO |
+| --- | --- |
+| 01 EXTERNO | A base do ECF que contém os componentes fiscais é fechada com quatro parafusos e encaixada na estrutura do Equipamento onde está o mecanismo impressor. Essa base possui uma aba vazada para a passagem do parafuso de fixação da base da estrutura do ECF . Nessa aba há dois orifícios transversais alinhados. O fio de aço, revestido com material isolante passa pelo primeiro orifício da aba, por um dos dois orifícios contidos no corpo do parafuso metálico tipo fenda de cabeça chata e circular e pelo outro orifício da aba, onde nas duas pontas desse fio é atracado o lacre plástico. |
+| 01 INTERNO | A Memória de Fita-detalhe (MFD) é resinada em um invólucro plástico e este é preso na PCF por dois parafusos. Um invólucro plástico recobre a EPROM do Software Básico (SB) tendo um dos lados encaixado na PCF. Um parafuso metálico tipo fenda de cabeça chata e circular, transpassa a aba do invólucro que envolve o Software Básico, a aba do invólucro da MFD e, posteriormente, a PCF prendendo-os na estrutura metálica da base que contém os componentes fiscais. O fio de aço revestido com material isolante passa por um dos dois orifícios contidos na cabeça do parafuso e pelo orifício da aba do invólucro do SB, onde nas duas pontas desse fio é atracado o lacre plástico. |
 
 11.2PLAQUETA DE IDENTIFICAÇÃO:
 
-<table><tr><td>    <p>           MATERIAL      </p><p></p>            </td>   <td>    <p>           FIXAÇÃO      </p><p></p>            </td>   <td>    <p>           LOCALIZAÇÃO      </p><p></p>            </td>  </tr><tr><td>    <p>           Alumínio                </p><p></p>            </td>   <td>    <p>                               Rebites  (2 unid.)                </p><p></p>            </td>   <td>    <p>           Parte  traseira, lateral direita inferior do ECF      </p><p></p>            </td>  </tr></table>
+| MATERIAL | FIXAÇÃO | LOCALIZAÇÃO |
+| --- | --- | --- |
+| Alumínio | Rebites (2 unid.) | Parte traseira, lateral direita inferior do ECF |
 
 11.3MECANISMO IMPRESSOR:
 
-<table><tr><td>    <p>           MARCA      </p><p></p>            </td>   <td>    <p>           MODELO      </p><p></p>            </td>   <td>    <p>           TIPO      </p><p></p>            </td>   <td>    <p>           COLUNAS      </p><p></p>            </td>   <td>    <p>           ALIMENTAÇÃO  DE PAPEL      </p><p></p>            </td>  </tr><tr><td>    <p>           IBM      </p><p></p>            </td>   <td>    <p>           4610-TM6      </p><p></p>            </td>   <td>    <p>           Térmico      </p><p></p>            </td>   <td>    <p>           48                </p><p></p>            </td>   <td>    <p>           Sistema Mecânico Automático                </p><p></p>            </td>  </tr></table>
+| MARCA | MODELO | TIPO | COLUNAS | ALIMENTAÇÃO DE PAPEL |
+| --- | --- | --- | --- | --- |
+| IBM | 4610-TM6 | Térmico | 48 | Sistema Mecânico Automático |
 
 11.4 MEMÓRIAFISCAL:
 
-<table><tr><td>    <p>           TIPO      </p><p></p>            </td>   <td>    <p>           IDENTIFICAÇÃO      </p><p></p>            </td>   <td>    <p>           CAPACIDADE      </p><p></p>            </td>   <td>    <p>           RECEPTÁCULO  ADICIONAL      </p><p></p>            </td>  </tr><tr><td>    <p>           OTPROM      </p><p></p>            </td>   <td>    <p>                               AT27LV040A (2 unidades)                </p><p></p>            </td>   <td>    <p>           1  MB      </p><p></p>            </td>   <td>    <p>           Não  Possui      </p><p></p>            </td>  </tr></table>
+| TIPO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL |
+| --- | --- | --- | --- |
+| OTPROM | AT27LV040A (2 unidades) | 1 MB | Não Possui |
 
 11.5.MEMÓRIA DE FITA DETALHE:
 
-<table><tr><td>    <p>           TIPO      </p><p></p>            </td>   <td>    <p>           IDENTIFICAÇÃO      </p><p></p>            </td>   <td>    <p>           CAPACIDADE      </p><p></p>            </td>   <td>    <p>           RECEPTÁCULO  ADICIONAL      </p><p></p>            </td>   <td>    <p>           TIPO  DE FIXAÇÃO      </p><p></p>            </td>  </tr><tr><td>    <p>           NAND FLASH      </p><p></p>            </td>   <td>    <p>           NAND08GW3B2A      <br>      MT29F8G08xxAxAWP      <br>      MT29F16G08xxAxAWP      <br>      MT29F32G08xxAxAWP                </p><p></p>            </td>   <td>    <p>           1  GB      </p><p></p>            </td>   <td>    <p>           Não  Possui      </p><p></p>            </td>   <td>    <p>           Barra  de Pinos 2X25      </p><p></p>            </td>  </tr><tr><td colspan="5">    <p>           Observação:  O Fabricante disponibiliza Módulos de MFD resinados que podem ser  substituídos.      </p><p></p>            </td>  </tr></table>
+<table>
+<tr><td>TIPO</td><td>IDENTIFICAÇÃO</td><td>CAPACIDADE</td><td>RECEPTÁCULO ADICIONAL</td><td>TIPO DE FIXAÇÃO</td></tr>
+<tr><td>NAND FLASH</td><td>NAND08GW3B2A<br>MT29F8G08xxAxAWP<br>MT29F16G08xxAxAWP<br>MT29F32G08xxAxAWP</td><td>1 GB</td><td>Não Possui</td><td>Barra de Pinos 2X25</td></tr>
+<tr><td colspan="5">Observação: O Fabricante disponibiliza Módulos de MFD resinados que podem ser substituídos.</td></tr>
+</table>
 
 11.6.PORTAS:
 
 11.6.1.PLACA CONTROLADORA FISCAL:
 
-<table><tr><td>    <p>           PORTA      </p><p></p>            </td>   <td>    <p>           TIPO  DE CONECTOR      </p><p></p>            </td>   <td>    <p>           DESCRIÇÃO      </p><p></p>            </td>  </tr><tr><td>    <p>           J6      </p><p></p>            </td>   <td>    <p>           2X DB9 (Fêmea)      </p><p></p>            </td>   <td>    <p>           Interface  de comunicação (Usuário e Fisco)      </p><p></p>            </td>  </tr><tr><td>    <p>           J2      </p><p></p>            </td>   <td>    <p>           RJ11      </p><p></p>            </td>   <td>    <p>           Interface  para Gaveta      </p><p></p>            </td>  </tr><tr><td>    <p>           J5      </p><p></p>            </td>   <td>    <p>           Molex  Power      </p><p></p>            </td>   <td>    <p>           Conector  de Alimentação com 3 pinos      </p><p></p>            </td>  </tr><tr><td>    <p>           SW3      </p><p></p>            </td>   <td>    <p>           Chave  de Pressão      </p><p></p>            </td>   <td>    <p>           Botão  de “Seleção”      </p><p></p>            </td>  </tr><tr><td>    <p>           SW4      </p><p></p>            </td>   <td>    <p>           Chave  de Pressão      </p><p></p>            </td>   <td>    <p>           Botão  de “Confirma”      </p><p></p>            </td>  </tr><tr><td>    <p>           J10      </p><p></p>            </td>   <td>    <p>           USB      </p><p></p>            </td>   <td>    <p>           Interface  USB para Usuário      </p><p></p>            </td>  </tr><tr><td>    <p>           J9      </p><p></p>            </td>   <td>    <p>           Barra  de Pinos 2X25      </p><p></p>            </td>   <td>    <p>           Conector  2X25 (Fêmea) da Memória Fiscal      </p><p></p>            </td>  </tr><tr><td>    <p>           J15      </p><p></p>            </td>   <td>    <p>           Conector      </p><p></p>            </td>   <td>    <p>           Interliga  Solução Fiscal com Mecanismo de Impressão      </p><p></p>            </td>  </tr><tr><td>    <p>           J4      </p><p></p>            </td>   <td>    <p>           Barra  de Pinos 1X3      </p><p></p>            </td>   <td>    <p>           Pinos  de Jumper para MIT e FISCAL      </p><p></p>            </td>  </tr><tr><td>    <p>           J17      </p><p></p>            </td>   <td>    <p>           Barra  de Pinos 1X3      </p><p></p>            </td>   <td>    <p>           Barra  de Pinos 1X3 Polarizado para Micro-Chave      </p><p></p>            </td>  </tr><tr><td>    <p>           J16      </p><p></p>            </td>   <td>    <p>           Barra  de Pinos 2X25      </p><p></p>            </td>   <td>    <p>           Conector  2X25 (Fêmea) da Memória Fita Detalhe      </p><p></p>            </td>  </tr><tr><td>    <p>           J13,  J12      </p><p></p>            </td>   <td>    <p>           Barra  de Pinos 2X4      </p><p></p>            </td>   <td>    <p>           Barra  de Pinos 2X4 para verificação da DLP(MF e MFD)      </p><p></p>            </td>  </tr><tr><td>    <p>           BT1      </p><p></p>            </td>   <td>    <p>           Bateria      </p><p></p>            </td>   <td>    <p>           Bateria  de Litium para memória RAM      </p><p></p>            </td>  </tr><tr><td>    <p>           U5      </p><p></p>            </td>   <td>    <p>           Memória      </p><p></p>            </td>   <td>    <p>           Módulo  de Memória RAM      </p><p></p>            </td>  </tr><tr><td>    <p>           U3      </p><p></p>            </td>   <td>    <p>           Base  com 32 pinos      </p><p></p>            </td>   <td>    <p>           Dispositivo  para conexão do SB      </p><p></p>            </td>  </tr></table>
+| PORTA | TIPO DE CONECTOR | DESCRIÇÃO |
+| --- | --- | --- |
+| J6 | 2X DB9 (Fêmea) | Interface de comunicação (Usuário e Fisco) |
+| J2 | RJ11 | Interface para Gaveta |
+| J5 | Molex Power | Conector de Alimentação com 3 pinos |
+| SW3 | Chave de Pressão | Botão de “Seleção” |
+| SW4 | Chave de Pressão | Botão de “Confirma” |
+| J10 | USB | Interface USB para Usuário |
+| J9 | Barra de Pinos 2X25 | Conector 2X25 (Fêmea) da Memória Fiscal |
+| J15 | Conector | Interliga Solução Fiscal com Mecanismo de Impressão |
+| J4 | Barra de Pinos 1X3 | Pinos de Jumper para MIT e FISCAL |
+| J17 | Barra de Pinos 1X3 | Barra de Pinos 1X3 Polarizado para Micro-Chave |
+| J16 | Barra de Pinos 2X25 | Conector 2X25 (Fêmea) da Memória Fita Detalhe |
+| J13, J12 | Barra de Pinos 2X4 | Barra de Pinos 2X4 para verificação da DLP(MF e MFD) |
+| BT1 | Bateria | Bateria de Litium para memória RAM |
+| U5 | Memória | Módulo de Memória RAM |
+| U3 | Base com 32 pinos | Dispositivo para conexão do SB |
 
 12\. PROCEDIMENTOS PARA EMISSÃO DE LEITURAS:
 
@@ -191,10 +255,44 @@ c) imediatamente, quando intimado pelo Fisco.
 
 14.REPRESENTANTES DAS UNIDADES FEDERADAS SIGNATÁRIAS DO PROTOCOLO ICMS 41/06INTEGRANTES DA EQUIPE DE ANÁLISE FUNCIONAL:
 
-<table><tr><td colspan="2">     <p>             COORDENADOR OPERACIONAL       </p><p></p>               </td>   </tr><tr><td>     <p>             NOME:  LAURISMAR BRAZ DA COSTA       </p><p></p>               </td>    <td>     <p>             UF:  GO       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             DEMAIS INTEGRANTES DA EQUIPE DE  ANÁLISE       </p><p></p>               </td>   </tr><tr><td>     <p>             NOME:  WELLINGTON MIJOLÁRIO       </p><p></p>               </td>    <td>     <p>             UF:  GO       </p><p></p>               </td>   </tr><tr><td>     <p>             NOME:  SIDNEI LAERTE DE MORAES       </p><p></p>               </td>    <td>     <p>             UF:  PR       </p><p></p>               </td>   </tr><tr><td>     <p>             NOME:  ALEXANDRE TEIXEIRA DE CARVALHO       </p><p></p>               </td>    <td>     <p>             UF:  TO       </p><p></p>               </td>   </tr><tr><td>     <p>             NOME:  IVANETE SOARES DE ARAGÃO       </p><p></p>               </td>    <td>     <p>             UF:  BA       </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td colspan="2">COORDENADOR OPERACIONAL</td></tr>
+<tr><td>NOME: LAURISMAR BRAZ DA COSTA</td><td>UF: GO</td></tr>
+<tr><td colspan="2">DEMAIS INTEGRANTES DA EQUIPE DE ANÁLISE</td></tr>
+<tr><td>NOME: WELLINGTON MIJOLÁRIO</td><td>UF: GO</td></tr>
+<tr><td>NOME: SIDNEI LAERTE DE MORAES</td><td>UF: PR</td></tr>
+<tr><td>NOME: ALEXANDRE TEIXEIRA DE CARVALHO</td><td>UF: TO</td></tr>
+<tr><td>NOME: IVANETE SOARES DE ARAGÃO</td><td>UF: BA</td></tr>
+</table>
 
 15\. REPRESENTANTES DO FABRICANTE NA ANÁLISE FUNCIONAL:
 
-<table><tr><td>     <p>             NOME:  Alexandre Rodrigues Talarico       <br>       CPF: 120.550.638-12                                             <br>       Cargo ou Função: Gerente de Produtos       </p><p></p>                <p>             NOME:  Hillar Kaarna       <br>       CPF: 521.470.708-82       <br>       Cargo ou Função: Especialista Técnico       </p><p></p>                <p>             NOME:  Facundo Matias Gutierrez       <br>       ID: 33.420.844       <br>       Cargo ou Função: Programador       </p><p></p>                <p>             NOME:  Carlos Marcelo Garaglia       <br>       ID: 17751455       <br>       Cargo ou Função: Programador       </p><p></p>                <p>                    </p><p></p>               </td>   </tr><tr><td>     <p>             Local  e data da análise: Goiânia (Go), 10 de Fevereiro de 2012.       </p><p></p>                <p>              Assinatura  do Coordenador Operacional:       </p><p></p>               </td>   </tr></table>
+NOME: Alexandre Rodrigues Talarico
+
+CPF: 120.550.638-12
+
+Cargo ou Função: Gerente de Produtos
+
+NOME: Hillar Kaarna
+
+CPF: 521.470.708-82
+
+Cargo ou Função: Especialista Técnico
+
+NOME: Facundo Matias Gutierrez
+
+ID: 33.420.844
+
+Cargo ou Função: Programador
+
+NOME: Carlos Marcelo Garaglia
+
+ID: 17751455
+
+Cargo ou Função: Programador
+
+Local e data da análise: Goiânia (Go), 10 de Fevereiro de 2012.
+
+Assinatura do Coordenador Operacional:
 
 MANUELDOS ANJOS MARQUES TEIXEIRA

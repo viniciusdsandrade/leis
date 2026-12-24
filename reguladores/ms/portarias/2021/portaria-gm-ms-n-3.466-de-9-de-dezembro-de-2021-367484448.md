@@ -73,28 +73,160 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO IBGE</p></td>      <td rowspan="1" colspan="1"><p>VALOR (EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiás</p></td>      <td rowspan="1" colspan="1"><p>520000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>310000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>410000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>330000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>430000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>420000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>350000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2.100.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | CÓDIGO DO IBGE | VALOR (EM R$) |
+| --- | --- | --- |
+| Goiás | 520000 | 300.000,00 |
+| Minas Gerais | 310000 | 300.000,00 |
+| Paraná | 410000 | 300.000,00 |
+| Rio de Janeiro | 330000 | 300.000,00 |
+| Rio Grande do Sul | 430000 | 300.000,00 |
+| Santa Catarina | 420000 | 300.000,00 |
+| São Paulo | 350000 | 300.000,00 |
+| Total |  | 2.100.000,00 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO IBGE</p></td>      <td rowspan="1" colspan="1"><p>VALOR (EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>130000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>230000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>320000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiás</p></td>      <td rowspan="1" colspan="1"><p>520000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>210000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>250000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>260000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>220000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>330000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>350000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>3.000.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | CÓDIGO DO IBGE | VALOR (EM R$) |
+| --- | --- | --- |
+| Amazonas | 130000 | 300.000,00 |
+| Ceará | 230000 | 300.000,00 |
+| Espírito Santo | 320000 | 300.000,00 |
+| Goiás | 520000 | 300.000,00 |
+| Maranhão | 210000 | 300.000,00 |
+| Paraíba | 250000 | 300.000,00 |
+| Pernambuco | 260000 | 300.000,00 |
+| Piauí | 220000 | 300.000,00 |
+| Rio de Janeiro | 330000 | 300.000,00 |
+| São Paulo | 350000 | 300.000,00 |
+| Total |  | 3.000.000,00 |
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO IBGE</p></td>      <td rowspan="1" colspan="1"><p>VALOR (EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>290000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>210000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>110000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>600.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | CÓDIGO DO IBGE | VALOR (EM R$) |
+| --- | --- | --- |
+| Bahia | 290000 | 200.000,00 |
+| Maranhão | 210000 | 200.000,00 |
+| Rondônia | 110000 | 200.000,00 |
+| Total |  | 600.000,00 |
 
 ## ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO IBGE</p></td>      <td rowspan="1" colspan="1"><p>VALOR (EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>120000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alagoas</p></td>      <td rowspan="1" colspan="1"><p>270000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>160000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>130000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>290000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>230000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distrito Federal</p></td>      <td rowspan="1" colspan="1"><p>530000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>320000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiás</p></td>      <td rowspan="1" colspan="1"><p>520000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>210000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>510000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso do Sul</p></td>      <td rowspan="1" colspan="1"><p>500000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>310000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>150000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>410000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>250000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>260000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>220000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>330000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>430000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>240000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>110000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>140000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>420000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sergipe</p></td>      <td rowspan="1" colspan="1"><p>280000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>350000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>170000</p></td>      <td rowspan="1" colspan="1"><p>290.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>7.830.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | CÓDIGO DO IBGE | VALOR (EM R$) |
+| --- | --- | --- |
+| Acre | 120000 | 290.000,00 |
+| Alagoas | 270000 | 290.000,00 |
+| Amapá | 160000 | 290.000,00 |
+| Amazonas | 130000 | 290.000,00 |
+| Bahia | 290000 | 290.000,00 |
+| Ceará | 230000 | 290.000,00 |
+| Distrito Federal | 530000 | 290.000,00 |
+| Espírito Santo | 320000 | 290.000,00 |
+| Goiás | 520000 | 290.000,00 |
+| Maranhão | 210000 | 290.000,00 |
+| Mato Grosso | 510000 | 290.000,00 |
+| Mato Grosso do Sul | 500000 | 290.000,00 |
+| Minas Gerais | 310000 | 290.000,00 |
+| Pará | 150000 | 290.000,00 |
+| Paraná | 410000 | 290.000,00 |
+| Paraíba | 250000 | 290.000,00 |
+| Pernambuco | 260000 | 290.000,00 |
+| Piauí | 220000 | 290.000,00 |
+| Rio de Janeiro | 330000 | 290.000,00 |
+| Rio Grande do Sul | 430000 | 290.000,00 |
+| Rio Grande do Norte | 240000 | 290.000,00 |
+| Rondônia | 110000 | 290.000,00 |
+| Roraima | 140000 | 290.000,00 |
+| Santa Catarina | 420000 | 290.000,00 |
+| Sergipe | 280000 | 290.000,00 |
+| São Paulo | 350000 | 290.000,00 |
+| Tocantins | 170000 | 290.000,00 |
+| Total |  | 7.830.000,00 |
 
 ## ANEXO V
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO IBGE</p></td>      <td rowspan="1" colspan="1"><p>VALOR (EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>120000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alagoas</p></td>      <td rowspan="1" colspan="1"><p>270000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>160000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>130000</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>290000</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>230000</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distrito Federal</p></td>      <td rowspan="1" colspan="1"><p>530000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>320000</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiás</p></td>      <td rowspan="1" colspan="1"><p>520000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>210000</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>510000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso do Sul</p></td>      <td rowspan="1" colspan="1"><p>500000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>310000</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>150000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>410000</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>250000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>260000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>220000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>330000</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>430000</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>240000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>110000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>140000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>420000</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sergipe</p></td>      <td rowspan="1" colspan="1"><p>280000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>350000</p></td>      <td rowspan="1" colspan="1"><p>500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>170000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>8.100.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | CÓDIGO DO IBGE | VALOR (EM R$) |
+| --- | --- | --- |
+| Acre | 120000 | 100.000,00 |
+| Alagoas | 270000 | 100.000,00 |
+| Amapá | 160000 | 100.000,00 |
+| Amazonas | 130000 | 400.000,00 |
+| Bahia | 290000 | 400.000,00 |
+| Ceará | 230000 | 500.000,00 |
+| Distrito Federal | 530000 | 300.000,00 |
+| Espírito Santo | 320000 | 400.000,00 |
+| Goiás | 520000 | 300.000,00 |
+| Maranhão | 210000 | 400.000,00 |
+| Mato Grosso | 510000 | 300.000,00 |
+| Mato Grosso do Sul | 500000 | 200.000,00 |
+| Minas Gerais | 310000 | 500.000,00 |
+| Pará | 150000 | 200.000,00 |
+| Paraná | 410000 | 500.000,00 |
+| Paraíba | 250000 | 300.000,00 |
+| Pernambuco | 260000 | 300.000,00 |
+| Piauí | 220000 | 200.000,00 |
+| Rio de Janeiro | 330000 | 500.000,00 |
+| Rio Grande do Sul | 430000 | 500.000,00 |
+| Rio Grande do Norte | 240000 | 200.000,00 |
+| Rondônia | 110000 | 200.000,00 |
+| Roraima | 140000 | 100.000,00 |
+| Santa Catarina | 420000 | 400.000,00 |
+| Sergipe | 280000 | 100.000,00 |
+| São Paulo | 350000 | 500.000,00 |
+| Tocantins | 170000 | 100.000,00 |
+| Total |  | 8.100.000,00 |
 
 ## ANEXO VI
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO IBGE</p></td>      <td rowspan="1" colspan="1"><p>VALOR (EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>120000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alagoas</p></td>      <td rowspan="1" colspan="1"><p>270000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>160000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>130000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>290000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>230000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distrito Federal</p></td>      <td rowspan="1" colspan="1"><p>530000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>320000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiás</p></td>      <td rowspan="1" colspan="1"><p>520000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>210000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>510000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso do Sul</p></td>      <td rowspan="1" colspan="1"><p>500000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>310000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>150000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>410000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>250000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>260000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>220000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>330000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>430000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>240000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>110000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>140000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>420000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sergipe</p></td>      <td rowspan="1" colspan="1"><p>280000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>350000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>170000</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2.700.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | CÓDIGO DO IBGE | VALOR (EM R$) |
+| --- | --- | --- |
+| Acre | 120000 | 100.000,00 |
+| Alagoas | 270000 | 100.000,00 |
+| Amapá | 160000 | 100.000,00 |
+| Amazonas | 130000 | 100.000,00 |
+| Bahia | 290000 | 100.000,00 |
+| Ceará | 230000 | 100.000,00 |
+| Distrito Federal | 530000 | 100.000,00 |
+| Espírito Santo | 320000 | 100.000,00 |
+| Goiás | 520000 | 100.000,00 |
+| Maranhão | 210000 | 100.000,00 |
+| Mato Grosso | 510000 | 100.000,00 |
+| Mato Grosso do Sul | 500000 | 100.000,00 |
+| Minas Gerais | 310000 | 100.000,00 |
+| Pará | 150000 | 100.000,00 |
+| Paraná | 410000 | 100.000,00 |
+| Paraíba | 250000 | 100.000,00 |
+| Pernambuco | 260000 | 100.000,00 |
+| Piauí | 220000 | 100.000,00 |
+| Rio de Janeiro | 330000 | 100.000,00 |
+| Rio Grande do Sul | 430000 | 100.000,00 |
+| Rio Grande do Norte | 240000 | 100.000,00 |
+| Rondônia | 110000 | 100.000,00 |
+| Roraima | 140000 | 100.000,00 |
+| Santa Catarina | 420000 | 100.000,00 |
+| Sergipe | 280000 | 100.000,00 |
+| São Paulo | 350000 | 100.000,00 |
+| Tocantins | 170000 | 100.000,00 |
+| Total |  | 2.700.000,00 |
 
 ## ANEXO VII
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>LACEN/UF</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO IBGE</p></td>      <td rowspan="1" colspan="1"><p>VALOR (EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>160000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>290000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>230000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distrito Federal</p></td>      <td rowspan="1" colspan="1"><p>530000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>320000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiás</p></td>      <td rowspan="1" colspan="1"><p>520000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>510000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>310000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>150000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>410000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>260000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>330000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>240000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>430000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>420000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>350000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>170000</p></td>      <td rowspan="1" colspan="1"><p>380.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>6.460.000,00</p></td>     </tr>    </tbody>   </table>
+| LACEN/UF | CÓDIGO DO IBGE | VALOR (EM R$) |
+| --- | --- | --- |
+| Amapá | 160000 | 380.000,00 |
+| Bahia | 290000 | 380.000,00 |
+| Ceará | 230000 | 380.000,00 |
+| Distrito Federal | 530000 | 380.000,00 |
+| Espírito Santo | 320000 | 380.000,00 |
+| Goiás | 520000 | 380.000,00 |
+| Mato Grosso | 510000 | 380.000,00 |
+| Minas Gerais | 310000 | 380.000,00 |
+| Pará | 150000 | 380.000,00 |
+| Paraná | 410000 | 380.000,00 |
+| Pernambuco | 260000 | 380.000,00 |
+| Rio de Janeiro | 330000 | 380.000,00 |
+| Rio Grande do Norte | 240000 | 380.000,00 |
+| Rio Grande do Sul | 430000 | 380.000,00 |
+| Santa Catarina | 420000 | 380.000,00 |
+| São Paulo | 350000 | 380.000,00 |
+| Tocantins | 170000 | 380.000,00 |
+| Total |  | 6.460.000,00 |

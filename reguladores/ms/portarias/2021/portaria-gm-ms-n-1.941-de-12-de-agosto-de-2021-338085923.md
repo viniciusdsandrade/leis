@@ -47,7 +47,9 @@ Considerando a documentação apresentada pelo Município de Pirassununga (SP) n
 
 **Art. 1º** Fica habilitado como Unidade de Atenção Especializada em Doença Renal Crônica (DRC) com Hemodiálise o estabelecimento descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>353930</p></td>      <td rowspan="1" colspan="1"><p>PIRASSUNUNGA</p></td>      <td rowspan="1" colspan="1"><p>SANTA CASA DE PIRASSUNUNGA</p></td>      <td rowspan="1" colspan="1"><p>2785382</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>15.04 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | 353930 | PIRASSUNUNGA | SANTA CASA DE PIRASSUNUNGA | 2785382 | MUNICIPAL | 15.04 - UNIDADE DE ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIÁLISE |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência do recurso financeiro ao Fundo Municipal de Saúde de Pirassununga, IBGE 353930, após a apuração da produção na Base de Dados dos Sistemas de Informações do SUS, mediante processo autorizativo encaminhado pela Secretaria de Atenção Especializada à Saúde.
 

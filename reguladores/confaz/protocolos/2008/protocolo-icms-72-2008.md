@@ -31,7 +31,10 @@ baixado_em: 2026-11-23
 
 “
 
-<table><tr><td>      <p>                        <strong>         ITEM        </strong>        </p><p></p>                  </td>     <td>      <p>               <strong>         DESCRIÇÃO        </strong>                      </p><p></p>                  </td>     <td>      <p>               <strong>         NCM/SH        </strong>                      </p><p></p>                  </td>    </tr><tr><td>      <p>               34        </p><p></p>                  </td>     <td>      <p>               Partes das bombas, compressores e    turbocompressores dos itens 31, 32 e 33        </p><p></p>                  </td>     <td>      <p>               84.13.91.90        </p><p></p>                   <p>               84.14.90.10        </p><p></p>                   <p>               84.14.90.3        </p><p></p>                   <p>               8414.90.39        </p><p></p>                  </td>    </tr><tr><td>      <p>               44        </p><p></p>                  </td>     <td>      <p>               Partes reconhecíveis como    exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias        </p><p></p>                  </td>     <td>      <p>               84.31.49.2        </p><p></p>                   <p>               84.33.90.90        </p><p></p>                  </td>    </tr></table>
+| **ITEM** | **DESCRIÇÃO** | **NCM/SH** |
+| --- | --- | --- |
+| 34 | Partes das bombas, compressores e turbocompressores dos itens 31, 32 e 33 | 84.13.91.90<br>84.14.90.10<br>84.14.90.3<br>8414.90.39 |
+| 44 | Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias | 84.31.49.2<br>84.33.90.90 |
 
 ”.
 

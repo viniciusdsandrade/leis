@@ -168,15 +168,27 @@ Redação original dada aos §§ 1º e 2º, efeitos de 01.08.09 até a data prev
 
 I – quando a MVA ST original corresponder ao percentual de 38,24% (trinta e oito inteiros e vinte e quatro centésimos por cento):
 
-<table><tbody><tr><td colspan="2"> <p> MVA Ajustada cf. Alíquota interna no Estado de destino </p> </td> </tr><tr><td> <p> 12% </p> </td> <td> <p> 18% </p> </td> </tr><tr><td> <p> 38,24% </p> </td> <td> <p> 48,36% </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">MVA Ajustada cf. Alíquota interna no Estado de destino</td></tr>
+<tr><td>12%</td><td>18%</td></tr>
+<tr><td>38,24%</td><td>48,36%</td></tr>
+</table>
 
 II – quando a MVA ST original corresponder ao percentual de 41,38% (quarenta e um inteiros e trinta e oito centésimos por cento):
 
-<table><tbody><tr><td colspan="2"> <p> MVA Ajustada cf. Alíquota interna no Estado de destino </p> </td> </tr><tr><td> <p> 12% </p> </td> <td> <p> 18% </p> </td> </tr><tr><td> <p> 41,38% </p> </td> <td> <p> 51,72% </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">MVA Ajustada cf. Alíquota interna no Estado de destino</td></tr>
+<tr><td>12%</td><td>18%</td></tr>
+<tr><td>41,38%</td><td>51,72%</td></tr>
+</table>
 
 III – quando a MVA ST original corresponder ao percentual de 33% (trinta e três por cento):
 
-<table><tbody><tr><td colspan="2"> <p> MVA Ajustada cf. Alíquota interna no Estado de destino </p> </td> </tr><tr><td> <p> 12% </p> </td> <td> <p> 18% </p> </td> </tr><tr><td> <p> 33,00% </p> </td> <td> <p> 42,73% </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">MVA Ajustada cf. Alíquota interna no Estado de destino</td></tr>
+<tr><td>12%</td><td>18%</td></tr>
+<tr><td>33,00%</td><td>42,73%</td></tr>
+</table>
 
 IV – nas demais hipóteses, o remetente deverá calcular a correspondente MVA ajustada, na forma do “caput” desta cláusula.
 
@@ -240,10 +252,43 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 24/11, efeitos, em relação
 
 **Anexo Único**
 
-<table><tbody><tr><td> <p>   </p> </td> <td> <p>   </p> </td> </tr><tr><td> <p> CÓDIGO NCM </p> </td> <td> <p> DESCRIÇÃO </p> </td> </tr><tr><td> <p> 30.02 </p> </td> <td> <p> Anti-soro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica; vacinas para medicina humana; outros, exceto para medicina veterinária </p> </td> </tr><tr><td> <p> 30.03 </p> </td> <td> <p> Medicamentos, exceto para uso veterinário </p> </td> </tr><tr><td> <p> 30.04 </p> </td> <td> <p> Medicamentos, exceto para uso veterinário </p> </td> </tr><tr><td> <p> 30.05 </p> </td> <td> <p> Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários </p> </td> </tr><tr><td> <p> 3006.60 </p> </td> <td> <p> Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas </p> </td> </tr><tr><td> <p> 29.36 </p> </td> <td> <p> Provitaminas e vitaminas </p> </td> </tr><tr><td> <p> 9018.31 </p> </td> <td> <p> Seringas, mesmo com agulhas </p> </td> </tr><tr><td> <p> 9018.32.1 </p> </td> <td> <p> Agulhas para seringas </p> </td> </tr><tr><td> <p> 3926.90 ou </p> <p> 9018.90.99 </p> </td> <td> <p> Contraceptivos (dispositivos intra-uterinos - DIU) </p> </td> </tr><tr><td> <p> 4015.11.00 </p> <p> 4015.19.00 </p> </td> <td> <p> Luvas cirúrgicas e luvas de procedimento </p> </td> </tr></tbody></table>
+| CÓDIGO NCM | DESCRIÇÃO |
+| --- | --- |
+| 30.02 | Anti-soro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica; vacinas para medicina humana; outros, exceto para medicina veterinária |
+| 30.03 | Medicamentos, exceto para uso veterinário |
+| 30.04 | Medicamentos, exceto para uso veterinário |
+| 30.05 | Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários |
+| 3006.60 | Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas |
+| 29.36 | Provitaminas e vitaminas |
+| 9018.31 | Seringas, mesmo com agulhas |
+| 9018.32.1 | Agulhas para seringas |
+| 3926.90 ou<br>9018.90.99 | Contraceptivos (dispositivos intra-uterinos - DIU) |
+| 4015.11.00<br>4015.19.00 | Luvas cirúrgicas e luvas de procedimento |
 
 Redação original, efeitos a partir de 01.08.11, observadas, porém, as alterações, até a data prevista em decreto do Poder Executivo nas operações destinadas a MG, até a data prevista em decreto do Poder Executivo nas operações destinadas ao DF e dele originadas, e até 13.04.11, nas operações destinadas a SP.
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>   </p> </td> <td> <p>   </p> </td> <td colspan="3"> <p>  MVA (%) ORIGINAL  </p> </td> <td></td> </tr><tr><td> <p>  CÓDIGO NCM  </p> </td> <td> <p>  DESCRIÇÃO  </p> </td> <td> <p>  LISTA NEGATIVA  </p> </td> <td> <p>  LISTA POSITIVA  </p> </td> <td> <p>  LISTA NEUTRA  </p> </td> <td></td> </tr><tr><td> <p> 30.02 </p> </td> <td> <p> Anti-soro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica; vacinas para medicina humana; outros, exceto para medicina veterinária </p> </td> <td> <p> 33,00 </p> </td> <td> <p> 38,24 </p> </td> <td> <p> 41,38 </p> </td> <td></td> </tr><tr><td> <p> 30.03 </p> </td> <td> <p> Medicamentos, exceto para uso veterinário </p> </td> <td> <p> 33,00 </p> </td> <td> <p> 38,24 </p> </td> <td> <p> 41,38 </p> </td> <td></td> </tr><tr><td> <p> 30.04 </p> </td> <td> <p> Medicamentos, exceto para uso veterinário </p> </td> <td> <p> 33,00 </p> </td> <td> <p> 38,24 </p> </td> <td> <p> 41,38 </p> </td> <td></td> </tr><tr><td colspan="5"> <p> Nova redação dada ao item 30.05 pelo Prot. ICMS 144/09, efeitos a partir de 01.11.09. </p> </td> <td></td> </tr><tr><td> <p> 30.05 </p> </td> <td> <p> Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários </p> </td> <td> <p> 33,00 </p> </td> <td> <p> 38,24 </p> </td> <td> <p> 41,38 </p> </td> <td></td> </tr><tr><td colspan="5"> <p> Redação original, efeitos até 31.10.09. </p> </td> <td></td> </tr><tr><td> <p> 30.05 </p> </td> <td> <p> Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários </p> </td> <td colspan="3"> <p> 33,00 </p> </td> <td></td> </tr><tr><td colspan="5"> <p> Nova redação dada ao item 3006.60.00 pelo Prot. ICMS 144/09, efeitos a partir de 01.11.09. </p> </td> <td></td> </tr><tr><td> <p> 3006.60.00 </p> </td> <td> <p> Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas </p> </td> <td> <p> 33,00 </p> </td> <td> <p> 38,24 </p> </td> <td> <p> 41,38 </p> </td> <td></td> </tr><tr><td colspan="5"> <p> Redação original, efeitos até 31.10.09. </p> </td> <td></td> </tr><tr><td> <p> 3006.60 </p> </td> <td> <p> Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas </p> </td> <td> <p> 33,00 </p> </td> <td> <p> 38,24 </p> </td> <td> <p> 41,38 </p> </td> <td></td> </tr><tr><td> <p> 29.36 </p> </td> <td> <p> Provitaminas e vitaminas </p> </td> <td colspan="3"> <p> 41,38 </p> </td> <td></td> </tr><tr><td> <p> 9018.31 </p> </td> <td> <p> Seringas, mesmo com agulhas </p> </td> <td colspan="3"> <p> 41,38 </p> </td> <td></td> </tr><tr><td> <p> 9018.32.1 </p> </td> <td> <p> Agulhas para seringas </p> </td> <td colspan="3"> <p> 41,38 </p> </td> <td></td> </tr><tr><td> <p> 3926.90 ou </p> <p> 9018.90.99 </p> </td> <td> <p> Contraceptivos (dispositivos intra-uterinos - DIU) </p> </td> <td colspan="3"> <p> 41,38 </p> </td> <td></td> </tr><tr><td rowspan="4"> <p> 4015.11.00 </p> <p> 4015.19.00 </p> </td> <td rowspan="4"> <p> Luvas cirúrgicas e luvas de procedimento </p> </td> <td colspan="3" rowspan="4"> <p> 41,38 </p> </td> <td></td> </tr><tr><td></td> </tr><tr><td></td> </tr><tr><td></td> </tr></tbody></table>
+<table>
+<tr><td></td><td></td><td colspan="3">MVA (%) ORIGINAL</td><td></td></tr>
+<tr><td>CÓDIGO NCM</td><td>DESCRIÇÃO</td><td>LISTA NEGATIVA</td><td>LISTA POSITIVA</td><td>LISTA NEUTRA</td><td></td></tr>
+<tr><td>30.02</td><td>Anti-soro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica; vacinas para medicina humana; outros, exceto para medicina veterinária</td><td>33,00</td><td>38,24</td><td>41,38</td><td></td></tr>
+<tr><td>30.03</td><td>Medicamentos, exceto para uso veterinário</td><td>33,00</td><td>38,24</td><td>41,38</td><td></td></tr>
+<tr><td>30.04</td><td>Medicamentos, exceto para uso veterinário</td><td>33,00</td><td>38,24</td><td>41,38</td><td></td></tr>
+<tr><td colspan="5">Nova redação dada ao item 30.05 pelo Prot. ICMS 144/09, efeitos a partir de 01.11.09.</td><td></td></tr>
+<tr><td>30.05</td><td>Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários</td><td>33,00</td><td>38,24</td><td>41,38</td><td></td></tr>
+<tr><td colspan="5">Redação original, efeitos até 31.10.09.</td><td></td></tr>
+<tr><td>30.05</td><td>Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários</td><td colspan="3">33,00</td><td></td></tr>
+<tr><td colspan="5">Nova redação dada ao item 3006.60.00 pelo Prot. ICMS 144/09, efeitos a partir de 01.11.09.</td><td></td></tr>
+<tr><td>3006.60.00</td><td>Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas</td><td>33,00</td><td>38,24</td><td>41,38</td><td></td></tr>
+<tr><td colspan="5">Redação original, efeitos até 31.10.09.</td><td></td></tr>
+<tr><td>3006.60</td><td>Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas</td><td>33,00</td><td>38,24</td><td>41,38</td><td></td></tr>
+<tr><td>29.36</td><td>Provitaminas e vitaminas</td><td colspan="3">41,38</td><td></td></tr>
+<tr><td>9018.31</td><td>Seringas, mesmo com agulhas</td><td colspan="3">41,38</td><td></td></tr>
+<tr><td>9018.32.1</td><td>Agulhas para seringas</td><td colspan="3">41,38</td><td></td></tr>
+<tr><td>3926.90 ou<br>9018.90.99</td><td>Contraceptivos (dispositivos intra-uterinos - DIU)</td><td colspan="3">41,38</td><td></td></tr>
+<tr><td rowspan="4">4015.11.00<br>4015.19.00</td><td rowspan="4">Luvas cirúrgicas e luvas de procedimento</td><td colspan="3" rowspan="4">41,38</td><td></td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<tr><td></td></tr>
+</table>

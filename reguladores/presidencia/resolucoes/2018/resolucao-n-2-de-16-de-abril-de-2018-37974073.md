@@ -253,7 +253,13 @@ V - Para o cálculo da multa referente à infração prevista na alínea "g" do 
 
 VI - o Índice de Ajuste face à Condição Econômica do Agente observará os seguintes percentuais sobre o valor auferido indevidamente:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Faixas</p> 			</td> 			<td> 			<p><strong>Faturamento médio no Brasil no ano do ilícito</strong></p> 			</td> 			<td> 			<p>Índice de ajuste</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>x<strong>³</strong>100.000.000,00</p> 			</td> 			<td> 			<p>10%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>50.000.000,00£ x<strong>&lt;</strong>100.000.000,00</p> 			</td> 			<td> 			<p>7%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>25.000.000,00<strong>£</strong>x<strong>&lt;</strong>50.000.0000,00</p> 			</td> 			<td> 			<p>5%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>D</p> 			</td> 			<td> 			<p>10.000.000,00<strong>£</strong>x<strong>&lt;</strong>25.000.000,00</p> 			</td> 			<td> 			<p>4%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E</p> 			</td> 			<td> 			<p>x<strong>&lt;</strong>10.000.000,00</p> 			</td> 			<td> 			<p>2%</p> 			</td> 		</tr> 	</tbody> </table>
+| Faixas | **Faturamento médio no Brasil no ano do ilícito** | Índice de ajuste |
+| --- | --- | --- |
+| A | x**³**100.000.000,00 | 10% |
+| B | 50.000.000,00£ x**&lt;**100.000.000,00 | 7% |
+| C | 25.000.000,00**£**x**&lt;**50.000.0000,00 | 5% |
+| D | 10.000.000,00**£**x**&lt;**25.000.000,00 | 4% |
+| E | x**&lt;**10.000.000,00 | 2% |
 
 **§ 1º** Para fins de enquadramento do porte econômico das empresas, adotar-se-ão as normas específicas de classificação de porte econômico junto à Anvisa, consoante o Índice de Ajuste face à Condição Econômica do Agente, nos termos do inciso VI deste artigo.
 

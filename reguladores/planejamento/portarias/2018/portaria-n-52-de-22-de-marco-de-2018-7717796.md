@@ -29,4 +29,95 @@ DYOGO HENRIQUE DE OLIVEIRA
 
 ## ANEXO
 
-<table><tr><td><p>ÓRGÃO: 53000 - Ministério da Integração Nacional</p></td></tr><tr><td><p>UNIDADE: 53201 - Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2077</p></td><td><p>Agropecuária Sustentável</p></td><td><p>28.500.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>20 607</p></td><td><p>2077 5260</p></td><td><p>Implantação do Projeto Público de Irrigação Pontal com 7.811,91 ha no Estado de Pernambuco</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>28.500.000</p></td></tr><tr><td><p>20 607</p></td><td><p>2077 5260 0026</p></td><td><p>Implantação do Projeto Público de Irrigação Pontal com 7.811,91 ha no Estado de Pernambuco - No Estado de Pernambuco</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>28.500.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>28.500.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>28.500.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>28.500.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 81000 - Ministério dos Direitos Humanos</p></td></tr><tr><td><p>UNIDADE: 81101 - Ministério dos Direitos Humanos - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2064</p></td><td><p>Promoção e Defesa dos Direitos Humanos</p></td><td><p>4.929.960</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>14 422</p></td><td><p>2064 215J</p></td><td><p>Defesa dos Direitos Humanos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.929.960</p></td></tr><tr><td><p>14 422</p></td><td><p>2064 215J 0001</p></td><td><p>Defesa dos Direitos Humanos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.929.960</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>4.929.960</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>4.929.960</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>4.929.960</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 30000 - Ministério da Justiça</p></td></tr><tr><td><p>UNIDADE: 30107 - Departamento de Polícia Rodoviária Federal</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2081</p></td><td><p>Justiça, Cidadania e Segurança Pública</p></td><td><p>918.558</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>06 181</p></td><td><p>2081 2723</p></td><td><p>Policiamento Ostensivo nas Rodovias e Estradas Federais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>918.558</p></td></tr><tr><td><p>06 181</p></td><td><p>2081 2723 0001</p></td><td><p>Policiamento Ostensivo nas Rodovias e Estradas Federais - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>918.558</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>918.558</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>918.558</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>918.558</p></td></tr><tr><td><p>ÓRGÃO: 30000 - Ministério da Justiça</p></td></tr><tr><td><p>UNIDADE: 30202 - Fundação Nacional do Índio - FUNAI</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2065</p></td><td><p>Proteção e Promoção dos Direitos dos Povos Indígenas</p></td><td><p>4.011.402</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>14 423</p></td><td><p>2065 215O</p></td><td><p>Gestão Ambiental e Etnodesenvolvimento</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.011.402</p></td></tr><tr><td><p>14 423</p></td><td><p>2065 215O 0001</p></td><td><p>Gestão Ambiental e Etnodesenvolvimento - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.011.402</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>4.011.402</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>4.011.402</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>4.011.402</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52101 - Ministério da Defesa - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>7.500.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 722</p></td><td><p>2058 00P7</p></td><td><p>Transferência para o Desenvolvimento do Satélite Geoestacionário de Defesa e Comunicações - SGDC</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.500.000</p></td></tr><tr><td><p>05 722</p></td><td><p>2058 00P7 0001</p></td><td><p>Transferência para o Desenvolvimento do Satélite Geoestacionário de Defesa e Comunicações - SGDC - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.500.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>5</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>7.500.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>7.500.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>7.500.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52121 - Comando do Exército</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>9.000.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 153</p></td><td><p>2058 14T5</p></td><td><p>Implantação do Sistema Integrado de Monitoramento de Fronteiras - SISFRON</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>9.000.000</p></td></tr><tr><td><p>05 153</p></td><td><p>2058 14T5 0001</p></td><td><p>Implantação do Sistema Integrado de Monitoramento de Fronteiras - SISFRON - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>9.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>9.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>9.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>9.000.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td></tr><tr><td><p>UNIDADE: 52131 - Comando da Marinha</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO (CANCELAMENTO)</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2058</p></td><td><p>Defesa Nacional</p></td><td><p>12.000.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>05 572</p></td><td><p>2058 14T7</p></td><td><p>Tecnologia Nuclear da Marinha</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>12.000.000</p></td></tr><tr><td><p>05 572</p></td><td><p>2058 14T7 0001</p></td><td><p>Tecnologia Nuclear da Marinha - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>12.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>12.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>12.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>12.000.000</p></td></tr><tr><td></td><td></td></tr></table>
+| ÓRGÃO: 53000 - Ministério da Integração Nacional |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 53201 - Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - CODEVASF |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2077 | Agropecuária Sustentável | 28.500.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 20 607 | 2077 5260 | Implantação do Projeto Público de Irrigação Pontal com 7.811,91 ha no Estado de Pernambuco |  |  |  |  |  |  | 28.500.000 |
+| 20 607 | 2077 5260 0026 | Implantação do Projeto Público de Irrigação Pontal com 7.811,91 ha no Estado de Pernambuco - No Estado de Pernambuco |  |  |  |  |  |  | 28.500.000 |
+|  |  |  | F | 4 | 3 | 90 | 0 | 100 | 28.500.000 |
+| TOTAL - FISCAL | 28.500.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 28.500.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 81000 - Ministério dos Direitos Humanos |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 81101 - Ministério dos Direitos Humanos - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (SUPLEMENTAÇÃO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2064 | Promoção e Defesa dos Direitos Humanos | 4.929.960 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 14 422 | 2064 215J | Defesa dos Direitos Humanos |  |  |  |  |  |  | 4.929.960 |
+| 14 422 | 2064 215J 0001 | Defesa dos Direitos Humanos - Nacional |  |  |  |  |  |  | 4.929.960 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 4.929.960 |
+| TOTAL - FISCAL | 4.929.960 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 4.929.960 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 30000 - Ministério da Justiça |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 30107 - Departamento de Polícia Rodoviária Federal |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2081 | Justiça, Cidadania e Segurança Pública | 918.558 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 06 181 | 2081 2723 | Policiamento Ostensivo nas Rodovias e Estradas Federais |  |  |  |  |  |  | 918.558 |
+| 06 181 | 2081 2723 0001 | Policiamento Ostensivo nas Rodovias e Estradas Federais - Nacional |  |  |  |  |  |  | 918.558 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 918.558 |
+| TOTAL - FISCAL | 918.558 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 918.558 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 30000 - Ministério da Justiça |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 30202 - Fundação Nacional do Índio - FUNAI |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2065 | Proteção e Promoção dos Direitos dos Povos Indígenas | 4.011.402 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 14 423 | 2065 215O | Gestão Ambiental e Etnodesenvolvimento |  |  |  |  |  |  | 4.011.402 |
+| 14 423 | 2065 215O 0001 | Gestão Ambiental e Etnodesenvolvimento - Nacional |  |  |  |  |  |  | 4.011.402 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 4.011.402 |
+| TOTAL - FISCAL | 4.011.402 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 4.011.402 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52101 - Ministério da Defesa - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2058 | Defesa Nacional | 7.500.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 05 722 | 2058 00P7 | Transferência para o Desenvolvimento do Satélite Geoestacionário de Defesa e Comunicações - SGDC |  |  |  |  |  |  | 7.500.000 |
+| 05 722 | 2058 00P7 0001 | Transferência para o Desenvolvimento do Satélite Geoestacionário de Defesa e Comunicações - SGDC - Nacional |  |  |  |  |  |  | 7.500.000 |
+|  |  |  | F | 5 | 3 | 90 | 0 | 100 | 7.500.000 |
+| TOTAL - FISCAL | 7.500.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 7.500.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52121 - Comando do Exército |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2058 | Defesa Nacional | 9.000.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 05 153 | 2058 14T5 | Implantação do Sistema Integrado de Monitoramento de Fronteiras - SISFRON |  |  |  |  |  |  | 9.000.000 |
+| 05 153 | 2058 14T5 0001 | Implantação do Sistema Integrado de Monitoramento de Fronteiras - SISFRON - Nacional |  |  |  |  |  |  | 9.000.000 |
+|  |  |  | F | 4 | 3 | 90 | 0 | 100 | 9.000.000 |
+| TOTAL - FISCAL | 9.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 9.000.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 52131 - Comando da Marinha |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO (CANCELAMENTO) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2058 | Defesa Nacional | 12.000.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 05 572 | 2058 14T7 | Tecnologia Nuclear da Marinha |  |  |  |  |  |  | 12.000.000 |
+| 05 572 | 2058 14T7 0001 | Tecnologia Nuclear da Marinha - Nacional |  |  |  |  |  |  | 12.000.000 |
+|  |  |  | F | 4 | 3 | 90 | 0 | 100 | 12.000.000 |
+| TOTAL - FISCAL | 12.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 12.000.000 |  |  |  |  |  |  |  |  |

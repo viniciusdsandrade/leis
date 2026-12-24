@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69209/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69209/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69209"
-sha256_texto: "ba25c520cddc7a9f592ca9da144b12a91c1c120e5494ee6fbb9f4dfd7f7406ef"
+sha256_texto: "8ef8f2835543ed70477cc98119a9f1e3c4667be027f68b0e96647ddf9ba69760"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/SAO nº 103, de 23 de novembro de 2011
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTO ÂNGELO/RS, tendo em vista a co
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – falta de auferimento de receita bruta por nove meses consecutivos, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  		<td>  			<p>DT.  			EFEITO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>98.036.940/0001-35  			  			</p>  		</td>  		<td>  			<p>CERESER  			SA INDUSTRIA COMERCIO EXPORTAÇÃO E IMPORTAÇÃO  			  			</p>  		</td>  		<td>  			<p>11070.000917/2010-87  			  			</p>  		</td>  		<td>  			<p>01/02/2008  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 98.036.940/0001-35 | CERESER SA INDUSTRIA COMERCIO EXPORTAÇÃO E IMPORTAÇÃO | 11070.000917/2010-87 | 01/02/2008 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

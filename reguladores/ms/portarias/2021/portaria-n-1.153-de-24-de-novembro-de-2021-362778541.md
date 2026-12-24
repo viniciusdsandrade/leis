@@ -39,11 +39,27 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 15 CE 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Banco de Olhos do Ceará</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 21.332.257/0001-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 7694660</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Vicente Nogueira Braga, nº 214, Salas 303 e 30, Bairro: Fátima, Fortaleza/CE, CEP: 60.040-570.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 15 CE 05
+
+I - Denominação: Banco de Olhos do Ceará
+
+II - CNPJ: 21.332.257/0001-10
+
+III - CNES: 7694660
+
+IV - Endereço: Rua Vicente Nogueira Braga, nº 214, Salas 303 e 30, Bairro: Fátima, Fortaleza/CE, CEP: 60.040-570.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 15 SP 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Fundação Faculdade de Medicina - HCFMUSP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 56.577.059/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2078015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Avenida Dr. Eneas de Carvalho de Aguiar, nº 255, 9º andar, Bairro: Cerqueira César, São Paulo/SP, CEP: 05.403-900.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 15 SP 09
+
+I - Denominação: Fundação Faculdade de Medicina - HCFMUSP
+
+II - CNPJ: 56.577.059/0001-00
+
+III - CNES: 2078015
+
+IV - Endereço: Avenida Dr. Eneas de Carvalho de Aguiar, nº 255, 9º andar, Bairro: Cerqueira César, São Paulo/SP, CEP: 05.403-900.
 
 **Art. 2º** As renovações de autorizações concedidas por meio desta Portaria terão validade de quatro anos.
 

@@ -57,4 +57,6 @@ GETÚLIO RODNEY GOMES DE LIMA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TRECHO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>DIA</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO DA RESTRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRECHOS DE PISTA SIMPLES DAS RODOVIAS:</p><p>BR-116, BR-122, BR-222, BR-304, BR-402, BR-226, BR-230 e BR-020</p></td>      <td rowspan="1" colspan="1"><p>17/02/2023</p><p>______________</p><p>18/02/2023</p><p>______________</p><p>22/02/2023</p></td>      <td rowspan="1" colspan="1"><p>sexta-feira</p><p>____________</p><p>sábado</p><p>____________</p><p>quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>14:00 às 22:00</p><p>______________________</p><p>06:00 às 12:00</p><p>______________________</p><p>12:00 às 22:00</p></td>     </tr>    </tbody>   </table>
+| TRECHO | DATA | DIA | HORÁRIO DA RESTRIÇÃO |
+| --- | --- | --- | --- |
+| TRECHOS DE PISTA SIMPLES DAS RODOVIAS:<br>BR-116, BR-122, BR-222, BR-304, BR-402, BR-226, BR-230 e BR-020 | 17/02/2023<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>18/02/2023<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>22/02/2023 | sexta-feira<br>\_\_\_\_\_\_\_\_\_\_\_\_<br>sábado<br>\_\_\_\_\_\_\_\_\_\_\_\_<br>quarta-feira | 14:00 às 22:00<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>06:00 às 12:00<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>12:00 às 22:00 |

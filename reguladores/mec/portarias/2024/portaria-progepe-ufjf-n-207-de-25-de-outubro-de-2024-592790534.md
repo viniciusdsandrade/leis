@@ -27,7 +27,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 71: Departamento de Medicina - Processo nº 23071.930124/2024-69 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ANDRÉ LUIZ SOUZA GOMES</p></td>      <td rowspan="1" colspan="1"><p>6,43</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | ANDRÉ LUIZ SOUZA GOMES | 6,43 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

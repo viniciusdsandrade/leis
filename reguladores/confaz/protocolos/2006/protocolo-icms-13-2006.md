@@ -83,7 +83,14 @@ II - o estabelecimento destinatário da nota fiscal a que se refere o inciso ant
 
 **§ 1º** Na hipótese de não haver preço máximo ou sugerido de venda a varejo fixado nos termos do caput desta cláusula, a base de cálculo corresponderá ao montante formado pelo preço praticado pelo remetente, acrescido dos valores correspondentes a frete, seguro, impostos e outros encargos transferíveis ou cobrados do destinatário, adicionado da parcela resultante da aplicação, sobre o referido montante, de um dos percentuais indicados na tabela a seguir apresentada:
 
-<table><tbody><tr><td rowspan="3"> <p>ALÍQUOTAS DOS ESTADOS DE ORIGEM</p> </td> <td> <p>PERCENTUAL DE AGREGAÇÃO</p> </td> </tr><tr><td> <p>ALÍQUOTA INTERNA NA UF DE ORIGEM</p> </td> </tr><tr><td> <p>25%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>60%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 12%</p> </td> <td> <p>51,40%</p> </td> </tr><tr><td> <p>Alíquota interna</p> </td> <td> <p>29,04%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="3">ALÍQUOTAS DOS ESTADOS DE ORIGEM</td><td>PERCENTUAL DE AGREGAÇÃO</td></tr>
+<tr><td>ALÍQUOTA INTERNA NA UF DE ORIGEM</td></tr>
+<tr><td>25%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>60%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>51,40%</td></tr>
+<tr><td>Alíquota interna</td><td>29,04%</td></tr>
+</table>
 
 **§ 2º** As unidades da Federação que adotarem uma carga tributária diferente de 25%, para a apuração do percentual de margem de valor agregado, farão em suas legislações a necessária adequação.
 

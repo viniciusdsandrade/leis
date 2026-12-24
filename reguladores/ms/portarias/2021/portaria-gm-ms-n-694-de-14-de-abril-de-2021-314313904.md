@@ -23,7 +23,11 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso de suas atribuições legais e consideran
 
 **Art. 1º** Fica autorizada a reversão, por interesse da administração, dos servidores aposentados nos cargos efetivos de Médico, Enfermeiro e Técnico de Enfermagem, do Quadro de Pessoal deste Ministério, a serem preenchidas no exercício de 2021, no quantitativo de 75 (setenta e cinco) vagas na forma descrita abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÉDICO</p></td>      <td rowspan="1" colspan="1"><p>50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENFERMEIRO</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TÉCNICO DE ENFERMAGEM</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>    </tbody>   </table>
+| CARGO | QUANTIDADE |
+| --- | --- |
+| MÉDICO | 50 |
+| ENFERMEIRO | 20 |
+| TÉCNICO DE ENFERMAGEM | 5 |
 
 **Art. 2º** As vagas a que se refere o art. 1º somente poderão ser providas por servidores que, na data de apresentação do pedido, estejam aposentados há no máximo cinco anos.
 

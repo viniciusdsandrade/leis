@@ -49,10 +49,20 @@ AUGUSTO HELENO RIBEIRO PEREIRA
 
 CORRELAÇÃO ENTRE OS POSTOS MILITARES E AS GRATIFICAÇÕES DE EXERCÍCIOS DE CARGOS EM CONFIANÇA DEVIDA AOS SERVIDORES MILITARES VINCULADOS AO GABINETE DE SEGURANÇA INSTITUCIONAL DA PRESIDÊNCIA DA REPÚBLICA, NO ÂMBITO DA PRESIDÊNCIA DA REPÚBLICA E DA VICE-PRESIDÊNCIA DA REPÚBLICA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>POSTO</p></td>      <td rowspan="1" colspan="1"><p>GRUPOS (RMP)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capitão de Mar e Guerra e Coronel</p></td>      <td rowspan="1" colspan="1"><p>0001 (A) ou 0002 (B)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capitão de Fragata e Tenente-coronel</p></td>      <td rowspan="1" colspan="1"><p>0002 (B) ou 0003 (C)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capitão de Corveta, Major, Capitão-Tenente e Capitão</p></td>      <td rowspan="1" colspan="1"><p>0003 (C) ou 0004 (D)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capitão-Tenente, Capitão e Tenente</p></td>      <td rowspan="1" colspan="1"><p>0004 (D) ou 0005 (E)</p></td>     </tr>    </tbody>   </table>
+| POSTO | GRUPOS (RMP) |
+| --- | --- |
+| Capitão de Mar e Guerra e Coronel | 0001 (A) ou 0002 (B) |
+| Capitão de Fragata e Tenente-coronel | 0002 (B) ou 0003 (C) |
+| Capitão de Corveta, Major, Capitão-Tenente e Capitão | 0003 (C) ou 0004 (D) |
+| Capitão-Tenente, Capitão e Tenente | 0004 (D) ou 0005 (E) |
 
 ## ANEXO II
 
 CORRELAÇÃO ENTRE AS GRADUAÇÕES MILITARES E AS GRATIFICAÇÕES DE REPRESENTAÇÃO DA PRESIDÊNCIA DA REPÚBLICA, NO ÂMBITO DA PRESIDÊNCIA DA REPÚBLICA E DA VICE-PRESIDÊNCIA DA REPÚBLICA.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRADUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>GRUPOS (RMA)</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suboficial, Subtenente e 1º Sargento</p></td>      <td rowspan="1" colspan="1"><p>Supervisor</p></td>      <td rowspan="1" colspan="1"><p>V ou IV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Sargento e 2º Sargento</p></td>      <td rowspan="1" colspan="1"><p>Assistente ou Secretário</p></td>      <td rowspan="1" colspan="1"><p>IV ou III</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º Sargento e 3º Sargento</p></td>      <td rowspan="1" colspan="1"><p>Especialista</p></td>      <td rowspan="1" colspan="1"><p>III ou II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cabo e Soldado</p></td>      <td rowspan="1" colspan="1"><p>Auxiliar</p></td>      <td rowspan="1" colspan="1"><p>II ou I</p></td>     </tr>    </tbody>   </table>
+| GRADUAÇÃO | GRUPOS (RMA) | NÍVEL |
+| --- | --- | --- |
+| Suboficial, Subtenente e 1º Sargento | Supervisor | V ou IV |
+| 1º Sargento e 2º Sargento | Assistente ou Secretário | IV ou III |
+| 2º Sargento e 3º Sargento | Especialista | III ou II |
+| Cabo e Soldado | Auxiliar | II ou I |

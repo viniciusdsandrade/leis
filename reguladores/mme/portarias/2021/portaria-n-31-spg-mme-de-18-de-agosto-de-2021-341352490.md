@@ -141,4 +141,80 @@ JOSÉ MAURO FERREIRA COELHO
 
 ## ANEXO II — Adição de contratos ao escopo do projeto Parque dos Gaviões - Bacia do Parnaíba
 
-<table><tbody><tr></tr><tr><td rowspan="1" colspan="1"><p>1. Razão Social, Endereço, Telefone e CNPJ da Sociedade Titular do Projeto:</p></td></tr><tr><td rowspan="1" colspan="1"><p>ENEVA S.A.</p><p>Praia de Botafogo, nº 501, Bloco I, 4º Andar, Parte, Botafogo, CEP 22.250-040, no Município do Rio de Janeiro, Estado do Rio de Janeiro.</p><p>Telefone (21) 3721-3000</p><p>CNPJ/MF: 04.423.567/0001-21</p></td></tr><tr><td rowspan="1" colspan="1"><p>2. Relação de Pessoas Jurídicas que Integram a Sociedade Titular do Projeto, com Respectivos CNPJ e Percentuais de Participação:</p></td></tr><tr><td rowspan="1" colspan="1"><p>Eneva Fundo de Investimentos em Ação (Cambuhy) (CNPJ/MF nº 19.250.704/0001-40) - 22,89%;</p><p>BANCO BTG PACTUAL S.A. (CNPJ/MF nº 30.306.294/0001- 45) - 22,90%;</p><p>Dynamo Administração de Recursos Ltda. (CNPJ/MF: 72.116.353/0001-62).</p><p>Atmos Capital Gestão de Recursos Ltda. (CNPJ/MF: 10.957.035/0001-77).</p></td></tr><tr><td rowspan="1" colspan="1"><p>Outros (Participação acionária pulverizada sendo que, individualmente, nenhum detentor possui mais de 5% das ações da ENEVA S.A.) - 43,74%.</p><p>A Eneva não possui controladores.</p></td></tr><tr><td rowspan="1" colspan="1"><p>3. Representante(s) Legal(is) da Sociedade Titular do Projeto:</p></td></tr><tr><td rowspan="1" colspan="1"><p>PEDRO ZINNER, Diretor Presidente e Diretor de Relação Com Investidores - brasileiro, casado, economista, portador da Cédula de Identidade nº 09.370.074-8, emitida pelo IFP/RJ, inscrito no CPF/MF sob o nº 034.007.097-86. Endereço eletrônico: pedro.zinner@eneva.com.br Telefone: +55 21 3721-3000</p><p>LINO LOPES CANÇADO, Diretor, brasileiro, casado, engenheiro, portador da Cédula de</p></td></tr><tr><td rowspan="1" colspan="1"><p>Identidade nº 07.924.465-3, emitida pelo IFP/RJ, inscrito no CPF/MF sob o nº 012.321.167-00. Endereço eletrônico: lino.cancado@eneva.com.br Telefone: +55 21 3721-3000</p><p>MARCELO CAMPOS HABIBE, Diretor, brasileiro, casado, economista, portador da Cédula de Identidade nº 11.856849, emitida pela SSP/RJ, inscrito no CPF/MF sob o nº 052.949.797-21. Endereço eletrônico: marcelo.habibe@eneva.com.br Telefone: +55 21 3721-3000</p></td></tr><tr><td rowspan="1" colspan="1"><p>MARCELO CRUZ LOPES, brasileiro, casado, engenheiro elétrico, portador da cédula de identidade nº 09900441-8, emitida pelo IFP/RJ e inscrito no CPF sob o nº 045.022.147-44. Endereço eletrônico: marcelo.lopes@eneva.com.br Telefone: +55 21 3721-3000</p><p>Todos residentes e domiciliados na Cidade e Estado do Rio de Janeiro, com Escritório na Praia de Botafogo, nº 501, Bloco I, 4º Andar, Parte, Botafogo, CEP: 22.250-040.</p></td></tr><tr><td rowspan="1" colspan="1"><p>4. Denominação do Projeto:</p></td></tr><tr><td rowspan="1" colspan="1"><p>Extensão Parque dos Gaviões - Oferta Permanente</p></td></tr><tr><td rowspan="1" colspan="1"><p>5. Número e Data do Ato de Outorga de Autorização, Concessão ou Ato Administrativo Equivalente Emitido pela ANP:</p></td></tr><tr><td rowspan="1" colspan="1"><p>Contratos de Concessão:</p><p>PN-T-47_OP1 48610.222047/2019-99</p><p>PN-T-48_OP1 48610.222048/2019-33</p></td></tr><tr><td rowspan="1" colspan="1"><p>PN-T-66_OP1 48610.222049/2019-88</p><p>PN-T-67A 48610.222050/2019-11</p><p>PN-T-68_OP1 48610.222051/2019-57</p><p>PN-T-102A_OP1 48610.222046/2019-44</p></td></tr><tr><td rowspan="1" colspan="1"><p>6. Localização do Projeto (Município(s) e Unidade(s) da Federação):</p></td></tr><tr><td rowspan="1" colspan="1"><p>Buriti Bravo; Colinas; Fortuna; Governador Luiz Rocha; Graça Aranha; Jatobá; Mirador; São Domingos do Maranhão; Tuntum; Altamira do Maranhão; Brejo de Areia; Paulo Ramos; Santa Inês; Santa Luzia; Vitorino Freire; Bacabal; Bom Lugar; Lago da Pedra; Lago do Junco; Olho d'Água das Cunhãs; Pio XII; Satubinha; Esperantinópolis; Lago dos Rodrigues; Lagoa</p></td></tr><tr><td rowspan="1" colspan="1"><p>Grande do Maranhão; Marajá do Sena; Poção de Pedras; São Raimundo do Doca Bezerra; São Roberto; Bernardo do Mearim; Igarapé Grande; Joselândia; Lima Campos; Pedreiras; Santo Antônio dos Lopes; São José dos Basílios; Trizidela do Vale; Capinzal do Norte; Codó; Dom Pedro; Gonçalves Dias; Governador Archer; Peritoró.</p><p>Estado do Maranhão.</p></td></tr><tr><td rowspan="1" colspan="1"><p>7. Descrição do Projeto e Indicação dos Principais Elementos Constitutivos e Características:</p></td></tr><tr><td rowspan="1" colspan="1"><p>O projeto "Extensão Parque dos Gaviões - Oferta Permanente" objetiva uniformizar o enquadramento prioritário do portfólio da Eneva na bacia do Parnaíba.</p><p>Por meio da Portaria nº 327/2019 os contratos de concessão detidos pela Eneva localizados na bacia do Parnaíba e oriundos das Rodadas 9, 13 e 14 foram enquadrados enquanto prioritários, viabilizando a prospecção de novas reservas em região de nova fronteira e desenvolvimento da produção de jazidas já comprovadas.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Também em 2019, a Eneva foi exitosa na aquisição de seis novos contratos de concessão na bacia do Parnaíba. Devido a sua proximidade geográfica tais ativos vêm sendo avaliados de forma conjunta com o restante do portfólio. O Campo de Gavião Belo, localizado no bloco PN-T-102A, foi declarado comercial no dia 26 de fevereiro de 2021. O projeto em tela objetiva permitir o financiamento eficiente das atividades de E&amp;P onshore, garantindo a exploração de recursos naturais da União de forma célere e responsável.</p></td></tr><tr><td rowspan="1" colspan="1"><p>8. Prazo Previsto para Entrada em Operação Comercial (Data do 1º Gás):</p></td></tr><tr><td rowspan="1" colspan="1"><p>14/02/2026.</p></td></tr></tbody></table>
+1. Razão Social, Endereço, Telefone e CNPJ da Sociedade Titular do Projeto:
+
+ENEVA S.A.
+
+Praia de Botafogo, nº 501, Bloco I, 4º Andar, Parte, Botafogo, CEP 22.250-040, no Município do Rio de Janeiro, Estado do Rio de Janeiro.
+
+Telefone (21) 3721-3000
+
+CNPJ/MF: 04.423.567/0001-21
+
+2. Relação de Pessoas Jurídicas que Integram a Sociedade Titular do Projeto, com Respectivos CNPJ e Percentuais de Participação:
+
+Eneva Fundo de Investimentos em Ação (Cambuhy) (CNPJ/MF nº 19.250.704/0001-40) - 22,89%;
+
+BANCO BTG PACTUAL S.A. (CNPJ/MF nº 30.306.294/0001- 45) - 22,90%;
+
+Dynamo Administração de Recursos Ltda. (CNPJ/MF: 72.116.353/0001-62).
+
+Atmos Capital Gestão de Recursos Ltda. (CNPJ/MF: 10.957.035/0001-77).
+
+Outros (Participação acionária pulverizada sendo que, individualmente, nenhum detentor possui mais de 5% das ações da ENEVA S.A.) - 43,74%.
+
+A Eneva não possui controladores.
+
+3. Representante(s) Legal(is) da Sociedade Titular do Projeto:
+
+PEDRO ZINNER, Diretor Presidente e Diretor de Relação Com Investidores - brasileiro, casado, economista, portador da Cédula de Identidade nº 09.370.074-8, emitida pelo IFP/RJ, inscrito no CPF/MF sob o nº 034.007.097-86. Endereço eletrônico: pedro.zinner@eneva.com.br Telefone: +55 21 3721-3000
+
+LINO LOPES CANÇADO, Diretor, brasileiro, casado, engenheiro, portador da Cédula de
+
+Identidade nº 07.924.465-3, emitida pelo IFP/RJ, inscrito no CPF/MF sob o nº 012.321.167-00. Endereço eletrônico: lino.cancado@eneva.com.br Telefone: +55 21 3721-3000
+
+MARCELO CAMPOS HABIBE, Diretor, brasileiro, casado, economista, portador da Cédula de Identidade nº 11.856849, emitida pela SSP/RJ, inscrito no CPF/MF sob o nº 052.949.797-21. Endereço eletrônico: marcelo.habibe@eneva.com.br Telefone: +55 21 3721-3000
+
+MARCELO CRUZ LOPES, brasileiro, casado, engenheiro elétrico, portador da cédula de identidade nº 09900441-8, emitida pelo IFP/RJ e inscrito no CPF sob o nº 045.022.147-44. Endereço eletrônico: marcelo.lopes@eneva.com.br Telefone: +55 21 3721-3000
+
+Todos residentes e domiciliados na Cidade e Estado do Rio de Janeiro, com Escritório na Praia de Botafogo, nº 501, Bloco I, 4º Andar, Parte, Botafogo, CEP: 22.250-040.
+
+4. Denominação do Projeto:
+
+Extensão Parque dos Gaviões - Oferta Permanente
+
+5. Número e Data do Ato de Outorga de Autorização, Concessão ou Ato Administrativo Equivalente Emitido pela ANP:
+
+Contratos de Concessão:
+
+PN-T-47\_OP1 48610.222047/2019-99
+
+PN-T-48\_OP1 48610.222048/2019-33
+
+PN-T-66\_OP1 48610.222049/2019-88
+
+PN-T-67A 48610.222050/2019-11
+
+PN-T-68\_OP1 48610.222051/2019-57
+
+PN-T-102A\_OP1 48610.222046/2019-44
+
+6. Localização do Projeto (Município(s) e Unidade(s) da Federação):
+
+Buriti Bravo; Colinas; Fortuna; Governador Luiz Rocha; Graça Aranha; Jatobá; Mirador; São Domingos do Maranhão; Tuntum; Altamira do Maranhão; Brejo de Areia; Paulo Ramos; Santa Inês; Santa Luzia; Vitorino Freire; Bacabal; Bom Lugar; Lago da Pedra; Lago do Junco; Olho d'Água das Cunhãs; Pio XII; Satubinha; Esperantinópolis; Lago dos Rodrigues; Lagoa
+
+Grande do Maranhão; Marajá do Sena; Poção de Pedras; São Raimundo do Doca Bezerra; São Roberto; Bernardo do Mearim; Igarapé Grande; Joselândia; Lima Campos; Pedreiras; Santo Antônio dos Lopes; São José dos Basílios; Trizidela do Vale; Capinzal do Norte; Codó; Dom Pedro; Gonçalves Dias; Governador Archer; Peritoró.
+
+Estado do Maranhão.
+
+7. Descrição do Projeto e Indicação dos Principais Elementos Constitutivos e Características:
+
+O projeto "Extensão Parque dos Gaviões - Oferta Permanente" objetiva uniformizar o enquadramento prioritário do portfólio da Eneva na bacia do Parnaíba.
+
+Por meio da Portaria nº 327/2019 os contratos de concessão detidos pela Eneva localizados na bacia do Parnaíba e oriundos das Rodadas 9, 13 e 14 foram enquadrados enquanto prioritários, viabilizando a prospecção de novas reservas em região de nova fronteira e desenvolvimento da produção de jazidas já comprovadas.
+
+Também em 2019, a Eneva foi exitosa na aquisição de seis novos contratos de concessão na bacia do Parnaíba. Devido a sua proximidade geográfica tais ativos vêm sendo avaliados de forma conjunta com o restante do portfólio. O Campo de Gavião Belo, localizado no bloco PN-T-102A, foi declarado comercial no dia 26 de fevereiro de 2021. O projeto em tela objetiva permitir o financiamento eficiente das atividades de E&amp;P onshore, garantindo a exploração de recursos naturais da União de forma célere e responsável.
+
+8. Prazo Previsto para Entrada em Operação Comercial (Data do 1º Gás):
+
+14/02/2026.

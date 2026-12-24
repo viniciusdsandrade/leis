@@ -23,6 +23,10 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 472** – **O Secretário Executivo do ConselhoNacional de Política Fazendária** – **CONFAZ,** no uso das atribuições quelhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e emcumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     ATECNIN INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     01.784.054/0001-58    </p>   </td>   <td>    <p>     Av. São Vicente de Paulo, 638 - Bairro São    </p>    <p>     Vicente    </p>    <p>     Itajubá - MG    </p>    <p>     CEP: 37.502-082    </p>   </td>  </tr><tr><td>    <p>     HARDSTAND INFORMATICA COMERCIO DE DE SUPRIMENTOS  LTDA    </p>   </td>   <td>    <p>     08.432.018/0001-74    </p>   </td>   <td>    <p>     Av. Zumkeller, 98 – Sala 33                      - 3º Andar –    </p>    <p>     Bairro                      Mandaqui    </p>    <p>     São Paulo – SP    </p>    <p>     CEP: 02.420-000    </p>   </td>  </tr><tr><td>    <p>     ETHOS COMERCIO DE EQUIPAMENTOS E SERVIÇOS LTDA    </p>   </td>   <td>    <p>     08.778.123/0001-60    </p>   </td>   <td>    <p>     Av. Ipanema, 743- Veleiros    </p>    <p>     São Paulo - SP    </p>    <p>     CEP: 04.773-010    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| ATECNIN INFORMÁTICA LTDA | 01.784.054/0001-58 | Av. São Vicente de Paulo, 638 - Bairro São<br>Vicente<br>Itajubá - MG<br>CEP: 37.502-082 |
+| HARDSTAND INFORMATICA COMERCIO DE DE SUPRIMENTOS LTDA | 08.432.018/0001-74 | Av. Zumkeller, 98 – Sala 33 - 3º Andar –<br>Bairro Mandaqui<br>São Paulo – SP<br>CEP: 02.420-000 |
+| ETHOS COMERCIO DE EQUIPAMENTOS E SERVIÇOS LTDA | 08.778.123/0001-60 | Av. Ipanema, 743- Veleiros<br>São Paulo - SP<br>CEP: 04.773-010 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

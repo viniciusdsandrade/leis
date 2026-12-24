@@ -33,6 +33,18 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p><strong>RIO DE JANEIRO</strong></p></td></tr><tr><td><p>BECKER DO BRASIL LTDA</p><p><strong>CNPJ:</strong>04.736.999/0001-92</p><p><strong>I.E.:</strong>79.539.082</p></td></tr></table>
+**RIO DE JANEIRO**
 
-<table><tr></tr><tr><td><p><strong>SÃO PAULO</strong></p></td></tr><tr><td><p>MWR INDÚSTRIA DE FERRAMENTAS LTDA.</p><p><strong>CNPJ:</strong>58.859.430/0001-43</p><p><strong>I.E.:</strong>112.161.200.117</p></td></tr></table>
+BECKER DO BRASIL LTDA
+
+**CNPJ:**04.736.999/0001-92
+
+**I.E.:**79.539.082
+
+**SÃO PAULO**
+
+MWR INDÚSTRIA DE FERRAMENTAS LTDA.
+
+**CNPJ:**58.859.430/0001-43
+
+**I.E.:**112.161.200.117

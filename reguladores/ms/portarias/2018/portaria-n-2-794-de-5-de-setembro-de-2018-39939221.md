@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado, o número de leitos da Unidade de Tratamento Intensivo, Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 51.473</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p></p><p>CNES: 5603145</p></td><td><p>Hospital do Centro - Hospital do Rocio Ltda - Campo Largo/PR</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>45</p></td></tr></table>
+| Proposta SAIPS: 51.473 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 5603145 | Hospital do Centro - Hospital do Rocio Ltda - Campo Largo/PR |  |
+| Leito: 26.01 Adulto |  | 45 |
 
 **Art. 2º** Fica determinado que as referidas unidades poderão ser submetidas à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título X, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seus cadastramentos.
 
@@ -47,4 +50,8 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Proposta SAIPS</p></td><td><p>LEITOS NOVOS UTI TIPO II</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>PR</p></td><td><p>CAMPO LARGO</p></td><td><p>Hospital do Centro</p></td><td><p>5603145</p></td><td><p>ESTADUAL</p></td><td><p>51.473</p></td><td><p>45</p></td><td><p>R$ 6.290.380,80</p></td></tr><tr><td><p>TOTAL IMPACTO FINANCEIRO</p></td><td><p>45</p></td><td><p>R$ 6.290.380,80</p></td></tr><tr><td><p>**Leitos novos: Cálculo realizado, considerando uma taxa de ocupação de 80%, com diária de custeio no valor de R$ 478,72</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Proposta SAIPS | LEITOS NOVOS UTI TIPO II | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | CAMPO LARGO | Hospital do Centro | 5603145 | ESTADUAL | 51.473 | 45 | R$ 6.290.380,80 |
+| TOTAL IMPACTO FINANCEIRO | 45 | R$ 6.290.380,80 |  |  |  |  |  |
+| \*\*Leitos novos: Cálculo realizado, considerando uma taxa de ocupação de 80%, com diária de custeio no valor de R$ 478,72 |  |  |  |  |  |  |  |

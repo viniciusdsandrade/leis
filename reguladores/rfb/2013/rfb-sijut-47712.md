@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47712/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47712/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47712"
-sha256_texto: "a586643705671e3b72000903f39d80900a6a0974069093cdcee1782ff8b7a06e"
+sha256_texto: "c1b01b594f3dc03936a8320e31598c643678a00bac32dea27e88cb075ee05109"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/MGA nº 4, de 11 de novembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MARINGÁ/PR, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – suspensão de sua atividades relativas a seu objeto social ou não auferimento de receita bruta por nove meses consecutivos – a pessoa jurídica relacionada no quadro abaixo, conforme os fatos relatados nos processos administrativos respectivos, com efeitos a partir de 1º de dezembro de 2013.
 
-<table>   <tr>    <td>    <p> Razão    Social</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>NOWAX    DO BRASIL PETROLEO LTDA - ME </p>    </td>    <td>    <p>79.145.405/0001-78</p>    </td>    <td>    <p>10950.727.147/2013-98</p>    </td>   </tr>  </table>
+| Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| NOWAX DO BRASIL PETROLEO LTDA - ME | 79.145.405/0001-78 | 10950.727.147/2013-98 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

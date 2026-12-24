@@ -37,7 +37,9 @@ Considerando o Parecer Técnico nº 1248/2019 da Coordenação-Geral de Urgênci
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante de R$ 21.919,00 (vinte e um mil novecentos e dezenove reais), a ser disponibilizado ao Estado da Bahia e Município de Cândido Sales, em parcela única, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR R$</p><p>(PARCELA ÚNICA)</p></td></tr><tr><td><p>290670</p></td><td><p>BA</p></td><td><p>Cândido Sales</p></td><td><p>6940927</p></td><td><p>Municipal</p></td><td><p>USB</p></td><td><p>NÃO</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>R$ 21.919,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR R$<br>(PARCELA ÚNICA) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 290670 | BA | Cândido Sales | 6940927 | Municipal | USB | NÃO | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | R$ 21.919,00 |
 
 **Parágrafo único.** O recurso de que trata o caput deste art. refere-se ao valor deduzido do limite financeiro de Média e Alta Complexidade - MAC do Município de Cândido Sales (BA) na décima parcela de 2018.
 

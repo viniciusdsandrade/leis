@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53049/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53049/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53049"
-sha256_texto: "6251b4f8d7a3894345e3bec1f6c340fc2eb75ac060504c291ec72776a043c87e"
+sha256_texto: "f1b3cb814cc44beffbd12988e1906a9a07f40b91468e5edc1e76f5062daacf1f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 8, de 5 de junho de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Filipe  			da Costa Lopes</p>  		</td>  		<td>  			<p>026.651.480-48</p>  		</td>  		<td>  			<p>11050.720961/2014-79</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Filipe da Costa Lopes | 026.651.480-48 | 11050.720961/2014-79 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

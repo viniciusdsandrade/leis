@@ -29,7 +29,9 @@ PROTOCOLO
 
 “ANEXO III (ARMAZÉM GERAL NÃO ALFANDEGADO DO ESPÍRITO SANTO)
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Log Terminais e Transportes LTDA. </p> </td> <td> <p>31.199.240/0001-90</p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 11 | Log Terminais e Transportes LTDA. | 31.199.240/0001-90 |
 
 ”.
 

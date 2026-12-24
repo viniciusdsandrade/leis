@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47254/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47254/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47254"
-sha256_texto: "c65e7ef0f603b527b7b111bda86604c69bb578ac8275f9912bc44a5bde0ac055"
+sha256_texto: "3d93b86ce1e460941556b8166b7b720e45b639bbe608b3cf94a23549ae3b109c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 38, de 23 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ, no uso da atribuição que 
 
 1\. Incluir no Registro de Ajudantes de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO Nº </p>    </td>   </tr>   <tr>    <td>    <p>THIAGO GOMES RECHI </p>    </td>    <td>    <p>295.276.908-70 </p>    </td>    <td>    <p>13839.722317/2012-12 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| THIAGO GOMES RECHI | 295.276.908-70 | 13839.722317/2012-12 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

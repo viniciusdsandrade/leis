@@ -21,7 +21,9 @@ O DIRETOR DO DEPARTAMENTO DE EDUCAÇÃO AMBIENTAL E CIDADANIA DO MINISTÉRIO DO 
 
 Art 1º Autorizar a instituição Associação de Defesa da Vida e da Natureza do Vale do Rio Uruguai mencionada abaixo, a operacionalizar a função OBTV para o Convenente no Portal dos Convênios (Transferegov) no instrumento de ajuste firmado com a União, por intermédio do Ministério do Meio Ambiente e Mudança do Clima, com base em prévia análise técnica sobre a necessidade de medida e o montante financeiro envolvido:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenente (CNPJ)</p></td>      <td rowspan="1" colspan="1"><p>Nº Termo de Fomento (Transferegov)</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Valor Limite OBTV ao Convenente (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Associação de Defesa da Vida e da Natureza do Vale do Rio Uruguai (92.903.392/0001-17)</p></td>      <td rowspan="1" colspan="1"><p>941792/2023</p></td>      <td rowspan="1" colspan="1"><p>02000.006599/2023-15</p></td>      <td rowspan="1" colspan="1"><p>102.489,36</p></td>     </tr>    </tbody>   </table>
+| Convenente (CNPJ) | Nº Termo de Fomento (Transferegov) | Processo | Valor Limite OBTV ao Convenente (R$) |
+| --- | --- | --- | --- |
+| Associação de Defesa da Vida e da Natureza do Vale do Rio Uruguai (92.903.392/0001-17) | 941792/2023 | 02000.006599/2023-15 | 102.489,36 |
 
 Art 2º Esta Portaria entra em vigor na data de sua publicação.
 

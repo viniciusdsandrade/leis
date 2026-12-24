@@ -31,7 +31,10 @@ Considerando parecer favorável emitido através da Nota Técnica 365/2021 - CGA
 
 **Art. 1º** Ficam alterados, na Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do SUS, atributos de procedimentos a seguir especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGOS</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03.01.10.028-4</p></td>      <td rowspan="1" colspan="1"><p>CURATIVO SIMPLES</p></td>      <td rowspan="1" colspan="1"><p>Incluir CBO:</p><p>2234-05- Farmacêutico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02.01.02.003-3</p></td>      <td rowspan="1" colspan="1"><p>COLETA DE MATERIAL DO COLO DO UTERO PARA EXAME CITOPATOLÓGICO</p></td>      <td rowspan="1" colspan="1"><p>Incluir categoria de CBO:</p><p>2234- Farmacêuticos</p></td>     </tr>    </tbody>   </table>
+| CÓDIGOS | NOME | ALTERAÇÕES |
+| --- | --- | --- |
+| 03.01.10.028-4 | CURATIVO SIMPLES | Incluir CBO:<br>2234-05- Farmacêutico |
+| 02.01.02.003-3 | COLETA DE MATERIAL DO COLO DO UTERO PARA EXAME CITOPATOLÓGICO | Incluir categoria de CBO:<br>2234- Farmacêuticos |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Assistencial e Controle da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde (CGSI/DRAC/SAES/MS) a doação de providências necessárias para adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS - SIGTAP, o Repositório de Terminologias em Saúde - RTS e os Sistemas de Informação Ambulatoriais e Hospitalares - SIA/SUS e SIH/SUS com vistas a implantar as alterações definidas por esta Portaria.
 

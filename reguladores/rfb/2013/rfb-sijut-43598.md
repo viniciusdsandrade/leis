@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43598/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43598/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43598"
-sha256_texto: "794cf4dae07c0651899a7b643a8905f3c906368cc8ad82caa15b354648a1cd17"
+sha256_texto: "b0e5b9bdd07f25312d74f1e29c649292ff2e6644eeb03aed19c05c0c6c75d79e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 23, de 4 de julho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE VARGINHA, no uso das atribuições qu
 
 **Art. 1º** Incluída no Registro de Ajudante de Despachante Aduaneiro a(s) seguinte(s) pessoa(s):
 
-<table>   <tr>    <td>    <p>Nº    REGISTRO (CPF):</p>    </td>    <td>    <p>NOME:</p>    </td>    <td>    <p>Nº    PROCESSO:</p>    </td>   </tr>   <tr>    <td>    <p>268.688.798-22</p>    </td>    <td>    <p>MARCELLO    GIOVANI NASCIMENTO</p>    </td>    <td>    <p>10830.723629/2013-35</p>    </td>   </tr>  </table>
+| Nº REGISTRO (CPF): | NOME: | Nº PROCESSO: |
+| --- | --- | --- |
+| 268.688.798-22 | MARCELLO GIOVANI NASCIMENTO | 10830.723629/2013-35 |
 
 RICARDO DE SOUZA MARTINS
 

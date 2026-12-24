@@ -21,7 +21,13 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>Desastre</p></td><td rowspan="1" colspan="1"><p>Decreto</p></td><td rowspan="1" colspan="1"><p>Data</p></td><td rowspan="1" colspan="1"><p>Processo</p></td></tr><tr><td rowspan="1" colspan="1"><p>BA</p></td><td rowspan="1" colspan="1"><p>Anagé</p></td><td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td><td rowspan="1" colspan="1"><p>33</p></td><td rowspan="1" colspan="1"><p>22/06/2020</p></td><td rowspan="1" colspan="1"><p>59051.009330/2020-60</p></td></tr><tr><td rowspan="1" colspan="1"><p>SC</p></td><td rowspan="1" colspan="1"><p>Descanso</p></td><td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td><td rowspan="1" colspan="1"><p>2135</p></td><td rowspan="1" colspan="1"><p>11/06/2020</p></td><td rowspan="1" colspan="1"><p>59051.009474/2020-16</p></td></tr><tr><td rowspan="1" colspan="1"><p>SC</p></td><td rowspan="1" colspan="1"><p>Jardinópolis</p></td><td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td><td rowspan="1" colspan="1"><p>5.640</p></td><td rowspan="1" colspan="1"><p>22/05/2020</p></td><td rowspan="1" colspan="1"><p>59051.009443/2020-65</p></td></tr><tr><td rowspan="1" colspan="1"><p>SC</p></td><td rowspan="1" colspan="1"><p>Treviso</p></td><td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td><td rowspan="1" colspan="1"><p>308</p></td><td rowspan="1" colspan="1"><p>28/05/2020</p></td><td rowspan="1" colspan="1"><p>59051.009406/2020-57</p></td></tr><tr><td rowspan="1" colspan="1"><p>SC</p></td><td rowspan="1" colspan="1"><p>Vitor Meireles</p></td><td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td><td rowspan="1" colspan="1"><p>48</p></td><td rowspan="1" colspan="1"><p>25/05/2020</p></td><td rowspan="1" colspan="1"><p>59051.009432/2020-85</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Anagé | Estiagem - 1.4.1.1.0 | 33 | 22/06/2020 | 59051.009330/2020-60 |
+| SC | Descanso | Vendaval - 1.3.2.1.5 | 2135 | 11/06/2020 | 59051.009474/2020-16 |
+| SC | Jardinópolis | Estiagem - 1.4.1.1.0 | 5.640 | 22/05/2020 | 59051.009443/2020-65 |
+| SC | Treviso | Estiagem - 1.4.1.1.0 | 308 | 28/05/2020 | 59051.009406/2020-57 |
+| SC | Vitor Meireles | Estiagem - 1.4.1.1.0 | 48 | 25/05/2020 | 59051.009432/2020-85 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

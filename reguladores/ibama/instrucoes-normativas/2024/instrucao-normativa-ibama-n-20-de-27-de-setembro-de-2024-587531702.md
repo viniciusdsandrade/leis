@@ -635,7 +635,9 @@ Por estarem de acordo, firmam o presente em 03 (três) vias de igual teor e form
 
 Município/UF, \_\_\_\_\_ de\_\_\_\_\_\_\_\_\_\_\_\_\_ de\_\_\_\_\_\_ .
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>____________________</p><p>COMPROMITENTE</p><p>(Nome e Cargo - Ibama)</p></td>      <td rowspan="1" colspan="1"><p>____________________</p><p>COMPROMISSÁRIO</p><p>(Nome do Compromissário)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>____________________</p><p>Testemunha1:</p><p>Nome:</p><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p>____________________</p><p>Testemunha2:</p><p>Nome:</p><p>CPF:</p></td>     </tr>    </tbody>   </table>
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>COMPROMITENTE<br>(Nome e Cargo - Ibama) | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>COMPROMISSÁRIO<br>(Nome do Compromissário) |
+| --- | --- |
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Testemunha1:<br>Nome:<br>CPF: | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Testemunha2:<br>Nome:<br>CPF: |
 
 ## ANEXO IV — MODELO DE NOTIFICAÇÃO PARA APRESENTAÇÃO DE COMPROVAÇÃO DA REGULARIZAÇÃO AMBIENTAL E PROJETO AMBIENTAL
 

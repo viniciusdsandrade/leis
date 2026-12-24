@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58555/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58555/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58555"
-sha256_texto: "0fa5e27259c848f99ddc8a701965cbf765ab006b4d263cb02bd2ba5af5fa8aeb"
+sha256_texto: "8d26fa525c7a5ed0b93e06aa91e8405db6badec1e4f55dddb91c50dfb1c1ad51"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 54, de 19 de novembro de 2014
@@ -25,7 +25,9 @@ Pelo presente ATO DECLARATÓRIO EXECUTIVO, O Delegado da Receita Federal do Bras
 
 **Art. 1º.** INAPTA a inscrição no CNPJ – Cadastro Nacional da Pessoa Jurídica, por motivo de não ter sido localizada no endereço constante no CNPJ, o contribuinte abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.520.950/0001-60</p>  		</td>  		<td>  			<p>RIBEIRO  			NETO TRANSPORTE RODOVIÁRIO LTDA-EPP</p>  		</td>  		<td>  			<p>10140.722481/2014-71</p>  		</td>  	</tr>  </table>
+| CNPJ | CONTRIBUINTE | PROCESSO ADMINISTRATIVO |
+| --- | --- | --- |
+| 05.520.950/0001-60 | RIBEIRO NETO TRANSPORTE RODOVIÁRIO LTDA-EPP | 10140.722481/2014-71 |
 
 **Art. 2º.** É considerado inidôneo, não produzindo efeitos tributários em favor de terceiro interessado, o documento emitido por pessoa jurídica cuja inscrição no CNPJ tenha sido declarada inapta.
 

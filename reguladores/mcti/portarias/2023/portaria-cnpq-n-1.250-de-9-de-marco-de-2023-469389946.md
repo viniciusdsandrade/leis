@@ -23,7 +23,11 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material biológico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Robert John Paxton</p></td>      <td rowspan="1" colspan="1"><p>Britânica</p></td>      <td rowspan="1" colspan="1"><p>Institute of Biology, Martin-Luther-University Halle-Wittenberg</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Belinda Kahnt</p></td>      <td rowspan="1" colspan="1"><p>Alemã</p></td>      <td rowspan="1" colspan="1"><p>General Zoology, Institute for Biology, Martin-Luther-University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paulo Miguel Pinheiro de Sousa</p></td>      <td rowspan="1" colspan="1"><p>Portuguesa</p></td>      <td rowspan="1" colspan="1"><p>Institute of Zoology, Martin-Luther-Universität, Halle-Wittenberg, Germany</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Robert John Paxton | Britânica | Institute of Biology, Martin-Luther-University Halle-Wittenberg |
+| Belinda Kahnt | Alemã | General Zoology, Institute for Biology, Martin-Luther-University |
+| Paulo Miguel Pinheiro de Sousa | Portuguesa | Institute of Zoology, Martin-Luther-Universität, Halle-Wittenberg, Germany |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para a localidade dos municípios de Brasília, Paracatu (MG), Cristalina (GO), São Gabriel de Goiás (GO), Unaí (MG), Alto Paraíso (GO), São João da Aliança (GO), Padre Bernardo (GO), Correntina (BA) e São Desidério (BA), com autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO Nº 84687-1.
 

@@ -27,7 +27,35 @@ O PRESIDENTE DO CONSELHO NACIONAL DAS ZONAS DE PROCESSAMENTO DE EXPORTAÇÃO, no
 
 "Art. 2º Estabelecer os produtos a serem fabricados pela Companhia Siderúrgica do Pecém, de acordo com sua classificação na Nomenclatura Comum do Mercosul - NCM, conforme a seguir apresentado:
 
-<table><tr></tr><tr><td><p>Denominação</p></td><td><p>Código NCM</p></td></tr><tr><td><p>Vapor de água</p></td><td><p>2201.90.00</p></td></tr><tr><td><p>Enxofre líquido</p></td><td><p>2503.00.10</p></td></tr><tr><td><p>Agregado siderúrgico</p></td><td><p>2517.20.00</p></td></tr><tr><td><p>Escoria granulada de alto forno</p></td><td><p>2618.00.00</p></td></tr><tr><td><p>Argila siderúrgica</p></td><td><p>2619.00.00</p></td></tr><tr><td><p>Escória granulada de aciaria</p></td><td><p>2619.00.00</p></td></tr><tr><td><p>Hulha antracita não aglomerada</p></td><td><p>2701.11.00</p></td></tr><tr><td><p>Hulha em pó não aglomerada</p></td><td><p>2701.19.00</p></td></tr><tr><td><p>Coque com granulometria igual ou superior a 80 mm</p></td><td><p>2704.00.11</p></td></tr><tr><td><p>Coque com granulometria inferior a 80 mm</p></td><td><p>2704.00.12</p></td></tr><tr><td><p>Semicoque de hulha</p></td><td><p>2704.00.90</p></td></tr><tr><td><p>Alcatrão de hulha bruto</p></td><td><p>2706.00.00</p></td></tr><tr><td><p>Benzol (benzeno)</p></td><td><p>2707.10.00</p></td></tr><tr><td><p>Toluol (tolueno)</p></td><td><p>2707.20.00</p></td></tr><tr><td><p>Xilol (xileno)</p></td><td><p>2707.30.00</p></td></tr><tr><td><p>Óleo leve bruto</p></td><td><p>2707.50.00</p></td></tr><tr><td><p>Breu bruto obtido de alcatrões minerais</p></td><td><p>2708.10.00</p></td></tr><tr><td><p>Coque de breu obtido de alcatrões minerais</p></td><td><p>2708.20.00</p></td></tr><tr><td><p>Energia elétrica</p></td><td><p>2716.00.00</p></td></tr><tr><td><p>Enxofre sublimado</p></td><td><p>2802.00.00</p></td></tr><tr><td><p>Enxofre precipitado</p></td><td><p>2802.00.00</p></td></tr><tr><td><p>Enxofre coloidal</p></td><td><p>2802.00.00</p></td></tr><tr><td><p>Desperdícios e resíduos de ligas de aço</p></td><td><p>7204.29.00</p></td></tr><tr><td><p>Ferro gusa</p></td><td><p>7206.90.00</p></td></tr><tr><td><p>Placa de aço com índice de carbono menor que 0,25%</p></td><td><p>7207.12.00</p></td></tr><tr><td><p>Placa de aço com índice de carbono maior ou igual a 0,25%</p></td><td><p>7207.20.00</p></td></tr><tr><td><p>Placa de aço com ligas</p></td><td><p>7224.90.00</p></td></tr></table>
+| Denominação | Código NCM |
+| --- | --- |
+| Vapor de água | 2201.90.00 |
+| Enxofre líquido | 2503.00.10 |
+| Agregado siderúrgico | 2517.20.00 |
+| Escoria granulada de alto forno | 2618.00.00 |
+| Argila siderúrgica | 2619.00.00 |
+| Escória granulada de aciaria | 2619.00.00 |
+| Hulha antracita não aglomerada | 2701.11.00 |
+| Hulha em pó não aglomerada | 2701.19.00 |
+| Coque com granulometria igual ou superior a 80 mm | 2704.00.11 |
+| Coque com granulometria inferior a 80 mm | 2704.00.12 |
+| Semicoque de hulha | 2704.00.90 |
+| Alcatrão de hulha bruto | 2706.00.00 |
+| Benzol (benzeno) | 2707.10.00 |
+| Toluol (tolueno) | 2707.20.00 |
+| Xilol (xileno) | 2707.30.00 |
+| Óleo leve bruto | 2707.50.00 |
+| Breu bruto obtido de alcatrões minerais | 2708.10.00 |
+| Coque de breu obtido de alcatrões minerais | 2708.20.00 |
+| Energia elétrica | 2716.00.00 |
+| Enxofre sublimado | 2802.00.00 |
+| Enxofre precipitado | 2802.00.00 |
+| Enxofre coloidal | 2802.00.00 |
+| Desperdícios e resíduos de ligas de aço | 7204.29.00 |
+| Ferro gusa | 7206.90.00 |
+| Placa de aço com índice de carbono menor que 0,25% | 7207.12.00 |
+| Placa de aço com índice de carbono maior ou igual a 0,25% | 7207.20.00 |
+| Placa de aço com ligas | 7224.90.00 |
 
 **Art. 2º** Fica assegurado o regime tributário, cambial e administrativo das ZPE instituído pela Lei nº 11.508, de 20 de julho de 2007, e alterações posteriores, na forma e condições estabelecidas na Resolução CZPE nº 04, de 2011, aos produtos fabricados sob a denominação Coque com granulometria igual ou superior a 80 mm (Código NCM 2704.00.11) e Coque com granulometria inferior a 80 mm (Código NCM 2704.00.12), de 1º de julho de 2017 até a entrada em vigor da presente Resolução.
 

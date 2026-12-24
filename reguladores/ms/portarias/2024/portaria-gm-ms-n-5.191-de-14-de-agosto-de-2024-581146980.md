@@ -23,7 +23,9 @@ A MINISTRA DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica sem efeito a seguinte proposta, constante no Anexo da Portaria GM/MS nº 4.865, de 15 de julho de 2024, publicada no Diário Oficial da União nº 147, de 1º de agosto de 2024, Seção 1, página 101.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>CÓD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR EMENDA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Fortaleza</p></td>      <td rowspan="1" colspan="1"><p>FUNDO ESTADUAL DE SAUDE</p></td>      <td rowspan="1" colspan="1"><p>36000631422202400</p></td>      <td rowspan="1" colspan="1"><p>2.582.000,00</p></td>      <td rowspan="1" colspan="1"><p>50410006</p></td>      <td rowspan="1" colspan="1"><p>2.582.000,00</p></td>      <td rowspan="1" colspan="1"><p>1030251182E900001</p></td>      <td rowspan="1" colspan="1"><p>2794179</p></td>      <td rowspan="1" colspan="1"><p>2.582.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | CÓD. EMENDA | VALOR POR EMENDA (R$) | FUNCIONAL PROGRAMÁTICA | CNES | VALOR (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Fortaleza | FUNDO ESTADUAL DE SAUDE | 36000631422202400 | 2.582.000,00 | 50410006 | 2.582.000,00 | 1030251182E900001 | 2794179 | 2.582.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

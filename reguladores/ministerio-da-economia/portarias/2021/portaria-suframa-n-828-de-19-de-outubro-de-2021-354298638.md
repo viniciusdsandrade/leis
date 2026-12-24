@@ -27,7 +27,9 @@ CONSIDERANDO que foram esgotadas todas as providências para que a empresa se pr
 
 **Art. 1º** Suspender, por 90 dias, com base no § 4º do art. 27 da Resolução SUFRAMA nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos à linha do produto abaixo listado, da empresa DAIKIN AR CONDICIONADO AMAZONAS LTDA., beneficiária do incentivo previsto no art. 7º, § 4º do Decreto-Lei nº 288, de 28 de fevereiro de 1967, que se encontra inadimplente quanto aos investimentos em P&D previstos na Portaria Interministerial nº 16/2016/MDIC/MCTIC, de 8 de janeiro de 2016.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO PRODUTO /CÓDIGO SUFRAMA</p></td>      <td rowspan="1" colspan="1"><p>DOCUMENTO APROBATÓRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONDICIONADOR DE AR com mais de um corpo tipo split system e unidades de ar evaporadora e condensadora para condicionador de ar com mais de um corpo (cód. 285-6 e 285-15).</p></td>      <td rowspan="1" colspan="1"><p>Resolução nº 137/2013, de 19 de agosto de 2013.</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO DO PRODUTO /CÓDIGO SUFRAMA | DOCUMENTO APROBATÓRIO |
+| --- | --- |
+| CONDICIONADOR DE AR com mais de um corpo tipo split system e unidades de ar evaporadora e condensadora para condicionador de ar com mais de um corpo (cód. 285-6 e 285-15). | Resolução nº 137/2013, de 19 de agosto de 2013. |
 
 **Art. 2º** A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS.
 

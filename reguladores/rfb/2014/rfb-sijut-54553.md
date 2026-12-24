@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54553/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54553/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54553"
-sha256_texto: "1176883c88ce9f3e8de6536e2cf28976f91dc0e90ece17f8fb82e99b8b375e76"
+sha256_texto: "05f6d6c910a2ea8d614428da2b8ec4ca48640b98043368dbcd850a9eae804931"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 19, de 28 de julho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE-MS, no uso das atribuiç
 
 **Art. 1º.** INAPTA a inscrição no CNPJ - Cadastro Nacional da Pessoa Jurídica, por motivo de não ter sido localizada no endereço constante no CNPJ, o contribuinte abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.788.807/0001-94</p>  		</td>  		<td>  			<p>JOSÉ  			ROBERTO TEIXEIRA-ME</p>  		</td>  		<td>  			<p>10140.721092/2013-47</p>  		</td>  	</tr>  </table>
+| CNPJ | CONTRIBUINTE | PROCESSO ADMINISTRATIVO |
+| --- | --- | --- |
+| 10.788.807/0001-94 | JOSÉ ROBERTO TEIXEIRA-ME | 10140.721092/2013-47 |
 
 **Art. 2°.** É considerado inidôneo, não produzindo efeitos tributários em favor de terceiro interessado, o documento emitido por pessoa jurídica cuja inscrição no CNPJ tenha sido declarada inapta.
 

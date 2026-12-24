@@ -21,7 +21,25 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AM</p></td><td><p>Atalaia do Norte</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>009</p></td><td><p>11/04/2019</p></td><td><p>59051.006863/2019-56</p></td></tr><tr><td><p>AM</p></td><td><p>Benjamin Constant</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>121</p></td><td><p>10/04/2019</p></td><td><p>59051.006830/2019-14</p></td></tr><tr><td><p>CE</p></td><td><p>Antonina do Norte</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>008</p></td><td><p>07/05/2019</p></td><td><p>59051.006901/2019-71</p></td></tr><tr><td><p>MA</p></td><td><p>Araioses</p></td><td><p>Alagamentos - 1.2.3.0.0</p></td><td><p>007</p></td><td><p>04/04/2019</p></td><td><p>59051.006835/2019-39</p></td></tr><tr><td><p>MA</p></td><td><p>Arari</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>05</p></td><td><p>18/04/2019</p></td><td><p>59051.006746/2019-92</p></td></tr><tr><td><p>MG</p></td><td><p>Leme do Prado</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>997</p></td><td><p>05/04/2019</p></td><td><p>59051.006909/2019-37</p></td></tr><tr><td><p>MG</p></td><td><p>Virgem da Lapa</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>019</p></td><td><p>18/03/2019</p></td><td><p>59051.006817/2019-57</p></td></tr><tr><td><p>MT</p></td><td><p>Juscimeira</p></td><td><p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>496</p></td><td><p>19/04/2019</p></td><td><p>59051.006832/2019-03</p></td></tr><tr><td><p>MT</p></td><td><p>Santa Rita do Trivelato</p></td><td><p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>032</p></td><td><p>09/05/2019</p></td><td><p>59051.006905/2019-59</p></td></tr><tr><td><p>PA</p></td><td><p>Chaves</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>016</p></td><td><p>12/04/2019</p></td><td><p>59051.006845/2019-74</p></td></tr><tr><td><p>PA</p></td><td><p>Novo Repartimento</p></td><td><p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>008</p></td><td><p>17/04/2019</p></td><td><p>59051.006749/2019-26</p></td></tr><tr><td><p>PA</p></td><td><p>Óbidos</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>143</p></td><td><p>03/05/2019</p></td><td><p>59051.006897/2019-41</p></td></tr><tr><td><p>PA</p></td><td><p>Oriximiná</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>083</p></td><td><p>16/05/2019</p></td><td><p>59051.006930/2019-32</p></td></tr><tr><td><p>PA</p></td><td><p>Tomé-Açu</p></td><td><p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>12</p></td><td><p>25/04/2019</p></td><td><p>59051.006900/2019-26</p></td></tr><tr><td><p>PE</p></td><td><p>Moreilândia</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>11</p></td><td><p>16/04/2019</p></td><td><p>59051.006857/2019-07</p></td></tr><tr><td><p>RJ</p></td><td><p>Volta Redonda</p></td><td><p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>15.595</p></td><td><p>08/04/2019</p></td><td><p>59051.006849/2019-52</p></td></tr><tr><td><p>RS</p></td><td><p>Montenegro</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>7.833</p></td><td><p>27/04/2019</p></td><td><p>59051.006931/2019-87</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Atalaia do Norte | Inundações - 1.2.1.0.0 | 009 | 11/04/2019 | 59051.006863/2019-56 |
+| AM | Benjamin Constant | Inundações - 1.2.1.0.0 | 121 | 10/04/2019 | 59051.006830/2019-14 |
+| CE | Antonina do Norte | Estiagem - 1.4.1.1.0 | 008 | 07/05/2019 | 59051.006901/2019-71 |
+| MA | Araioses | Alagamentos - 1.2.3.0.0 | 007 | 04/04/2019 | 59051.006835/2019-39 |
+| MA | Arari | Inundações - 1.2.1.0.0 | 05 | 18/04/2019 | 59051.006746/2019-92 |
+| MG | Leme do Prado | Estiagem - 1.4.1.1.0 | 997 | 05/04/2019 | 59051.006909/2019-37 |
+| MG | Virgem da Lapa | Seca - 1.4.1.2.0 | 019 | 18/03/2019 | 59051.006817/2019-57 |
+| MT | Juscimeira | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 496 | 19/04/2019 | 59051.006832/2019-03 |
+| MT | Santa Rita do Trivelato | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 032 | 09/05/2019 | 59051.006905/2019-59 |
+| PA | Chaves | Inundações - 1.2.1.0.0 | 016 | 12/04/2019 | 59051.006845/2019-74 |
+| PA | Novo Repartimento | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 008 | 17/04/2019 | 59051.006749/2019-26 |
+| PA | Óbidos | Inundações - 1.2.1.0.0 | 143 | 03/05/2019 | 59051.006897/2019-41 |
+| PA | Oriximiná | Inundações - 1.2.1.0.0 | 083 | 16/05/2019 | 59051.006930/2019-32 |
+| PA | Tomé-Açu | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 12 | 25/04/2019 | 59051.006900/2019-26 |
+| PE | Moreilândia | Estiagem - 1.4.1.1.0 | 11 | 16/04/2019 | 59051.006857/2019-07 |
+| RJ | Volta Redonda | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 15.595 | 08/04/2019 | 59051.006849/2019-52 |
+| RS | Montenegro | Enxurradas - 1.2.2.0.0 | 7.833 | 27/04/2019 | 59051.006931/2019-87 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

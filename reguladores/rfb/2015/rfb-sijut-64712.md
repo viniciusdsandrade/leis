@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64712/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64712/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64712"
-sha256_texto: "6ef7a1541983d83946a4f7a8dcd43d7afc46b966c067fb724d73deb4635baf21"
+sha256_texto: "7934f711132cfe9dfade0f0a03a1df3273a74f84b3686ee28599aa00e436d3b4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 55, de 29 de maio de 2015
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro de Pessoas Físicas (CPF) abaixo identificada, com efeitos ex tunc, a partir da data de 07/05/1997, tendo em vista a constatação de fraude na inscrição, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>AUGUSTO  			SILVEIRA DE LIMA JUNIOR</p>  		</td>  		<td>  			<p>005.194.409-00</p>  		</td>  		<td>  			<p>11089.720030/2015-14</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| AUGUSTO SILVEIRA DE LIMA JUNIOR | 005.194.409-00 | 11089.720030/2015-14 |
 
 ARTHUR CEZAR ROCHA CAZELLA

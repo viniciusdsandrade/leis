@@ -25,6 +25,8 @@ baixado_em: 2026-11-28
 
 **Nº 117 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo incisoIX, do art. 5º do Regimento desse Conselho, considerando o disposto na cláusuladécima sétima do ConvênioICMS 09/09 , de 3 de abril de 2009 e atendendo ao pedido formulado pelaempresa abaixo relacionada, torna público o cancelamento da habilitação damesma para exercer a atividade de distribuição e revenda de equipamentosEmissores de Cupom Fiscal (ECF):
 
-<table><tr><td>    <p>           DENOMINAÇÃO      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           DESPACHO DE HABILITAÇÃO      </p><p></p>            </td>  </tr><tr><td>    <p>           SISTEL TELEINFORMÁTICA LTDA      </p><p></p>            </td>   <td>    <p>           03.736.433/0001-06      </p><p></p>            </td>   <td>    <p>           015/11      </p><p></p>            </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | DESPACHO DE HABILITAÇÃO |
+| --- | --- | --- |
+| SISTEL TELEINFORMÁTICA LTDA | 03.736.433/0001-06 | 015/11 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

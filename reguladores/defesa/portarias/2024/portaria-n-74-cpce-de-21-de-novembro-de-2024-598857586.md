@@ -45,7 +45,15 @@ II) IMPRATICABILIDADE TOTAL do Porto de Fortaleza (Mucuripe) ou Porto do Pecém 
 
 Quadro com parâmetros das condições ambientais de impraticabilidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Condições Ambientais</p></td>      <td rowspan="1" colspan="2"><p>Áreas Portuárias Organizadas do Ceará</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Porto de Fortaleza</p></td>      <td rowspan="1" colspan="1"><p>Porto do Pecém</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Altura Máxima das Ondas</p><p>(em área abrigada)</p></td>      <td rowspan="1" colspan="1"><p>1,25 a 1,5 metro</p></td>      <td rowspan="1" colspan="1"><p>1,25 a 1,5 metro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vento Máximo</p><p>(sustentado por no mínimo 15 min)</p></td>      <td rowspan="1" colspan="1"><p>30 nos - 15,432 m/s</p></td>      <td rowspan="1" colspan="1"><p>30 nos - 15,432 m/s</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corrente Máxima</p><p>(em área abrigada)</p></td>      <td rowspan="1" colspan="1"><p>2.0 nós</p></td>      <td rowspan="1" colspan="1"><p>2.0 nós</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Visibilidade Miníma</p><p>(no passadiço)</p><p>(do centro do Farol da Instalação Portuária a embarcação)</p></td>      <td rowspan="1" colspan="1"><p>1.000 jardas</p></td>      <td rowspan="1" colspan="1"><p>1.000 jardas</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Condições Ambientais</td><td colspan="2">Áreas Portuárias Organizadas do Ceará</td></tr>
+<tr><td></td><td>Porto de Fortaleza</td><td>Porto do Pecém</td></tr>
+<tr><td>Altura Máxima das Ondas<br>(em área abrigada)</td><td>1,25 a 1,5 metro</td><td>1,25 a 1,5 metro</td></tr>
+<tr><td>Vento Máximo<br>(sustentado por no mínimo 15 min)</td><td>30 nos - 15,432 m/s</td><td>30 nos - 15,432 m/s</td></tr>
+<tr><td>Corrente Máxima<br>(em área abrigada)</td><td>2.0 nós</td><td>2.0 nós</td></tr>
+<tr><td>Visibilidade Miníma<br>(no passadiço)<br>(do centro do Farol da Instalação Portuária a embarcação)</td><td>1.000 jardas</td><td>1.000 jardas</td></tr>
+</table>
 
 c) Parâmetros Operacionais
 

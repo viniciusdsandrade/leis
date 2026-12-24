@@ -31,7 +31,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitado o Centro Especializado em Reabilitação (CER) descrito abaixo, como serviço de reabilitação previsto na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, ANEXO VI.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>PROPOSTA SAIPS</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO DO INCENTIVO</p></td><td><p>MODALIDADE</p></td><td><p>CUSTEIO ANUAL</p></td><td><p>CUSTEIO MENSAL</p></td><td><p>CNPJ DO FUNDO DE SAÚDE</p></td></tr><tr><td><p>RS</p></td><td><p>Encantado</p></td><td><p>12257</p></td><td><p>Centro Especializado em Reabilitação - CER II</p></td><td><p>7884508</p></td><td><p>Municipal</p></td><td><p>Centro Especializado em Reabilitação tipo II (82.23)</p></td><td><p>Centro Especializado em Reabilitação (CER) - modalidade física (22.08) e Centro Especializado em Reabilitação (CER) - modalidade auditiva (22.10)</p></td><td><p>R$ 1.680.000,00</p></td><td><p>R$ 140.000,00</p></td><td><p>12.149.722/0001-91</p></td></tr></table>
+| UF | MUNICÍPIO | PROPOSTA SAIPS | ESTABELECIMENTO | CNES | GESTÃO | TIPO DO INCENTIVO | MODALIDADE | CUSTEIO ANUAL | CUSTEIO MENSAL | CNPJ DO FUNDO DE SAÚDE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Encantado | 12257 | Centro Especializado em Reabilitação - CER II | 7884508 | Municipal | Centro Especializado em Reabilitação tipo II (82.23) | Centro Especializado em Reabilitação (CER) - modalidade física (22.08) e Centro Especializado em Reabilitação (CER) - modalidade auditiva (22.10) | R$ 1.680.000,00 | R$ 140.000,00 | 12.149.722/0001-91 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 1.680.000,00 (um milhão e seiscentos e oitenta mil reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Rio Grande do Sul e Município de Encantado.
 

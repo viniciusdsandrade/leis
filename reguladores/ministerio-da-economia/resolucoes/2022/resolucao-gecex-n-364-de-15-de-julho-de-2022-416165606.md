@@ -23,7 +23,10 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Retificar o Anexo Único da Resolução Gecex nº 358, de 21 de junho de 2022, incluindo os produtos conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>TEC (%)</p></td>      <td rowspan="1" colspan="1"><p>BIT/BK</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA (%)</p></td>      <td rowspan="1" colspan="1"><p>FUNDAMENTAÇÃO ALÍQUOTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8705.10.20</p></td>      <td rowspan="1" colspan="1"><p>Com todos os eixos de rodas direcionáveis e capacidade máxima de elevação inferior a 100 t</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>BK</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8705.10.30</p></td>      <td rowspan="1" colspan="1"><p>Com capacidade máxima de elevação igual ou superior a 100 t</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>BK</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | TEC (%) | BIT/BK | ALÍQUOTA (%) | FUNDAMENTAÇÃO ALÍQUOTA |
+| --- | --- | --- | --- | --- | --- |
+| 8705.10.20 | Com todos os eixos de rodas direcionáveis e capacidade máxima de elevação inferior a 100 t | 0 | BK | 0 |  |
+| 8705.10.30 | Com capacidade máxima de elevação igual ou superior a 100 t | 0 | BK | 0 |  |
 
 MARCELO PACHECO DOS GUARANYS
 

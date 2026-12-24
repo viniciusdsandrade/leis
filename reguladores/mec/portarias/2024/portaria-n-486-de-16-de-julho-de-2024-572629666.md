@@ -21,10 +21,24 @@ O Reitor da Universidade Federal de Viçosa, no uso de suas atribuições, confe
 
 1\. extinguir as seguintes funções gratificadas, da Pró-Reitoria de Assuntos Comunitários:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomenclatura</p></td>      <td rowspan="1" colspan="1"><p>Nível</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Divisão - Assistência Estudantil</p></td>      <td rowspan="1" colspan="1"><p>FG-1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Serviço - Bolsa</p></td>      <td rowspan="1" colspan="1"><p>FG-2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção - Manutenção de Alojamentos</p></td>      <td rowspan="1" colspan="1"><p>FG-6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Encarregado - Cozinha</p></td>      <td rowspan="1" colspan="1"><p>FG-9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Encarregado - Salão de Refeições</p></td>      <td rowspan="1" colspan="1"><p>FG-9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção - Carnes</p></td>      <td rowspan="1" colspan="1"><p>FG-6</p></td>     </tr>    </tbody>   </table>
+| Nomenclatura | Nível |
+| --- | --- |
+| Chefe de Divisão - Assistência Estudantil | FG-1 |
+| Chefe de Serviço - Bolsa | FG-2 |
+| Chefe de Seção - Manutenção de Alojamentos | FG-6 |
+| Encarregado - Cozinha | FG-9 |
+| Encarregado - Salão de Refeições | FG-9 |
+| Chefe de Seção - Carnes | FG-6 |
 
 2\. criar as seguintes funções gratificadas, da Pró-Reitoria de Assuntos Comunitários:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomenclatura</p></td>      <td rowspan="1" colspan="1"><p>Sigla</p></td>      <td rowspan="1" colspan="1"><p>Nível</p></td>      <td rowspan="1" colspan="1"><p>Código Siorg</p></td>      <td rowspan="1" colspan="1"><p>Código Siape</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Divisão - Moradias Estudantis</p></td>      <td rowspan="1" colspan="1"><p>DVM</p></td>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>416590</p></td>      <td rowspan="1" colspan="1"><p>1186</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Divisão - Acompanhamento e Permanência</p></td>      <td rowspan="1" colspan="1"><p>DVA</p></td>      <td rowspan="1" colspan="1"><p>FG-2</p></td>      <td rowspan="1" colspan="1"><p>416609</p></td>      <td rowspan="1" colspan="1"><p>1185</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção de Expediente - DLZ</p></td>      <td rowspan="1" colspan="1"><p>EXP-DLZ</p></td>      <td rowspan="1" colspan="1"><p>FG-6</p></td>      <td rowspan="1" colspan="1"><p>416649</p></td>      <td rowspan="1" colspan="1"><p>1188</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Seção - Pré-preparo de carnes</p></td>      <td rowspan="1" colspan="1"><p>SC-PPC</p></td>      <td rowspan="1" colspan="1"><p>FG-6</p></td>      <td rowspan="1" colspan="1"><p>417309</p></td>      <td rowspan="1" colspan="1"><p>1189</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Setor - Salão de Refeições</p></td>      <td rowspan="1" colspan="1"><p>ST-SR</p></td>      <td rowspan="1" colspan="1"><p>FG-9</p></td>      <td rowspan="1" colspan="1"><p>417329</p></td>      <td rowspan="1" colspan="1"><p>1191</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Chefe de Setor - Cocção</p></td>      <td rowspan="1" colspan="1"><p>ST-CC</p></td>      <td rowspan="1" colspan="1"><p>FG-9</p></td>      <td rowspan="1" colspan="1"><p>417310</p></td>      <td rowspan="1" colspan="1"><p>1192</p></td>     </tr>    </tbody>   </table>
+| Nomenclatura | Sigla | Nível | Código Siorg | Código Siape |
+| --- | --- | --- | --- | --- |
+| Chefe de Divisão - Moradias Estudantis | DVM | FG-1 | 416590 | 1186 |
+| Chefe de Divisão - Acompanhamento e Permanência | DVA | FG-2 | 416609 | 1185 |
+| Chefe de Seção de Expediente - DLZ | EXP-DLZ | FG-6 | 416649 | 1188 |
+| Chefe de Seção - Pré-preparo de carnes | SC-PPC | FG-6 | 417309 | 1189 |
+| Chefe de Setor - Salão de Refeições | ST-SR | FG-9 | 417329 | 1191 |
+| Chefe de Setor - Cocção | ST-CC | FG-9 | 417310 | 1192 |
 
 DEMETRIUS DAVID DA SILVA

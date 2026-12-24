@@ -29,10 +29,16 @@ Nº de Vagas: 02 (duas), sendo uma destas, preferencialmente, reservada para can
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Marcus Vinicius Drissen Silva</p></td>      <td rowspan="1" colspan="1"><p>9,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Erika Pequeno dos Santos</p></td>      <td rowspan="1" colspan="1"><p>9,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Jailson dos Santos Silva</p></td>      <td rowspan="1" colspan="1"><p>7,08</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Marcus Vinicius Drissen Silva | 9,61 |
+| 2º | Erika Pequeno dos Santos | 9,53 |
+| 3º | Jailson dos Santos Silva | 7,08 |
 
 Lista candidatos negros:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Jailson dos Santos Silva</p></td>      <td rowspan="1" colspan="1"><p>7,08</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Jailson dos Santos Silva | 7,08 |
 
 CARLA CERDOTE DA SILVA

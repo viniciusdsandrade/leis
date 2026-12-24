@@ -61,4 +61,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE REFORMA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>DF</p></td><td><p>BRASILIA</p></td><td><p>FUNDO DE SAUDE DO DISTRITO FEDERAL</p></td><td><p>12116247000118034</p></td><td><p>37550001</p></td><td><p>84.000,00</p></td><td><p>84.000,00</p></td><td><p>10302201585350053</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>84.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | BRASILIA | FUNDO DE SAUDE DO DISTRITO FEDERAL | 12116247000118034 | 37550001 | 84.000,00 | 84.000,00 | 10302201585350053 |
+| TOTAL | 1 PROPOSTAS |  | 84.000,00 |  |  |  |  |

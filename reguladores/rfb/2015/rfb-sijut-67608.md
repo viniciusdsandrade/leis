@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67608/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67608/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67608"
-sha256_texto: "4d818e1a310c43756b24fcbd44df009835a8926ee449d1e4862c7e70f7b31d8f"
+sha256_texto: "1751d85b971b27e10754b6e670529a38329e52a61f2b776340eb64cb49b9e9e8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 21, de 4 de setembro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuições que 
 
 **Art. 1º** - Excluir do Regime Especial Unificado de Arrecadação de Tributos e Contribuições Devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), a pessoa jurídica a seguir identificada, por ficar constatada a ocorrência da situação para exclusão de ofício prevista no inciso VIII do artigo 29 da Lei Complementar nº 123/2006, uma vez que a não apresentou escrituração contábil nem o livro-caixa com todas as operações realizadas pela empresa e que permita a identificação da movimentação financeira, inclusive bancária, como se pode ver nos autos do processo administrativo nº 15983.720151/2015-23:
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME  				EMPRESARIAL:</p>  			</td>  			<td>  				<p>LOGOS  				DO BRASIL LTDA - EPP</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ:</p>  			</td>  			<td>  				<p>10.347.077/0001-96</p>  			</td>  		</tr>  	</table>
+| NOME EMPRESARIAL: | LOGOS DO BRASIL LTDA - EPP |
+| --- | --- |
+| CNPJ: | 10.347.077/0001-96 |
 
 **Art. 2º** - Os efeitos da exclusão dar-se-ão a partir de dia 01/01/2012, impedindo nova opção pelo Simples Nacional pelos 3 (três) anos-calendário subsequentes, conforme disposto § 1º do artigo 29 da Lei Complementar nº 123/2006.
 

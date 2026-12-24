@@ -33,4 +33,16 @@ ANEXO I À CIRCULAR Nº 3.957, DE 14 DE AGOSTO DE 2019ANEXO XIX À CIRCULAR Nº 
 
 Códigos relativos a formas de entrega da moeda estrangeira
 
-<table><tr><td><p>FORMA DE ENTREGA</p></td><td><p>Nº CÓDIGO</p></td><td></td></tr><tr><td><p>Carta de crédito - à vista</p></td><td><p>10</p></td><td></td></tr><tr><td><p>Carta de crédito - a prazo</p></td><td><p>15</p></td><td></td></tr><tr><td><p>Conta de depósito</p></td><td><p>20</p></td><td></td></tr><tr><td><p>Conta de depósito do exportador mantida em banco no exterior</p></td><td><p>22</p></td><td></td></tr><tr><td><p>Convênio de Pagamentos e Créditos Recíprocos (CCR)</p></td><td><p>25</p></td><td></td></tr><tr><td><p>Cheque</p></td><td><p>30</p></td><td></td></tr><tr><td><p>Em espécie e/ou cheques de viagem</p></td><td><p>50</p></td><td></td></tr><tr><td><p>Cartão pré-pago</p></td><td><p>55</p></td><td></td></tr><tr><td><p>Teletransmissão</p></td><td><p>65</p></td><td></td></tr><tr><td><p>Títulos e valores</p></td><td><p>75</p></td><td></td></tr><tr><td><p>Simbólica</p></td><td><p>90</p></td><td></td></tr></table>
+| FORMA DE ENTREGA | Nº CÓDIGO |
+| --- | --- |
+| Carta de crédito - à vista | 10 |
+| Carta de crédito - a prazo | 15 |
+| Conta de depósito | 20 |
+| Conta de depósito do exportador mantida em banco no exterior | 22 |
+| Convênio de Pagamentos e Créditos Recíprocos (CCR) | 25 |
+| Cheque | 30 |
+| Em espécie e/ou cheques de viagem | 50 |
+| Cartão pré-pago | 55 |
+| Teletransmissão | 65 |
+| Títulos e valores | 75 |
+| Simbólica | 90 |

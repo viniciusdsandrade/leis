@@ -37,4 +37,92 @@ LUANA KONZEN NUNES
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>TEM</p></td><td><p>UF</p></td><td><p>NOME</p></td><td><p>DATA DE PREENCHIMENTO</p></td><td><p>METAS ADITIVADAS</p></td></tr><tr><td><p>1</p></td><td><p>AL</p></td><td><p>Cajueiro</p></td><td><p>07/03/2019</p></td><td><p>300</p></td></tr><tr><td><p>2</p></td><td><p>AL</p></td><td><p>Igreja Nova</p></td><td><p>09/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>3</p></td><td><p>AL</p></td><td><p>Tanque d'Arca</p></td><td><p>01/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>4</p></td><td><p>BA</p></td><td><p>Conceição do Almeida</p></td><td><p>29/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>5</p></td><td><p>BA</p></td><td><p>Queimadas</p></td><td><p>21/03/2019</p></td><td><p>150</p></td></tr><tr><td><p>6</p></td><td><p>BA</p></td><td><p>Igaporã</p></td><td><p>19/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>7</p></td><td><p>BA</p></td><td><p>Nilo Peçanha</p></td><td><p>01/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>8</p></td><td><p>BA</p></td><td><p>Biritinga</p></td><td><p>22/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>9</p></td><td><p>BA</p></td><td><p>Antas</p></td><td><p>12/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>10</p></td><td><p>BA</p></td><td><p>Fátima</p></td><td><p>27/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>11</p></td><td><p>BA</p></td><td><p>Xique-Xique</p></td><td><p>12/03/2019</p></td><td><p>300</p></td></tr><tr><td><p>12</p></td><td><p>BA</p></td><td><p>Cachoeira</p></td><td><p>01/03/2019</p></td><td><p>150</p></td></tr><tr><td><p>13</p></td><td><p>BA</p></td><td><p>Itiúba</p></td><td><p>21/03/2019</p></td><td><p>150</p></td></tr><tr><td><p>14</p></td><td><p>BA</p></td><td><p>São José do Jacuípe</p></td><td><p>15/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>15</p></td><td><p>BA</p></td><td><p>Macajuba</p></td><td><p>29/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>16</p></td><td><p>BA</p></td><td><p>Ipupiara</p></td><td><p>11/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>17</p></td><td><p>BA</p></td><td><p>Barrocas</p></td><td><p>15/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>18</p></td><td><p>BA</p></td><td><p>Uauá</p></td><td><p>29/03/2019</p></td><td><p>150</p></td></tr><tr><td><p>19</p></td><td><p>CE</p></td><td><p>Ipu</p></td><td><p>18/03/2019</p></td><td><p>150</p></td></tr><tr><td><p>20</p></td><td><p>CE</p></td><td><p>Jaguaretama</p></td><td><p>18/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>21</p></td><td><p>CE</p></td><td><p>Trairi</p></td><td><p>21/03/2019</p></td><td><p>200</p></td></tr><tr><td><p>22</p></td><td><p>CE</p></td><td><p>Croatá</p></td><td><p>28/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>23</p></td><td><p>CE</p></td><td><p>Tururu</p></td><td><p>21/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>24</p></td><td><p>CE</p></td><td><p>Itapipoca</p></td><td><p>18/03/2019</p></td><td><p>500</p></td></tr><tr><td><p>25</p></td><td><p>CE</p></td><td><p>Deputado Irapuan Pinheiro</p></td><td><p>27/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>26</p></td><td><p>CE</p></td><td><p>Reriutaba</p></td><td><p>29/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>27</p></td><td><p>CE</p></td><td><p>Ererê</p></td><td><p>13/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>28</p></td><td><p>GO</p></td><td><p>Piranhas</p></td><td><p>01/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>29</p></td><td><p>MA</p></td><td><p>Bom Jardim</p></td><td><p>21/03/2019</p></td><td><p>150</p></td></tr><tr><td><p>30</p></td><td><p>MA</p></td><td><p>São Francisco do Maranhão</p></td><td><p>14/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>31</p></td><td><p>MA</p></td><td><p>Santa Filomena do Maranhão</p></td><td><p>28/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>32</p></td><td><p>MG</p></td><td><p>Mata Verde</p></td><td><p>14/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>33</p></td><td><p>MT</p></td><td><p>Poconé</p></td><td><p>07/03/2019</p></td><td><p>150</p></td></tr><tr><td><p>34</p></td><td><p>PA</p></td><td><p>São Domingos do Araguaia</p></td><td><p>01/03/2019</p></td><td><p>150</p></td></tr><tr><td><p>35</p></td><td><p>PA</p></td><td><p>Água Azul do Norte</p></td><td><p>06/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>36</p></td><td><p>PA</p></td><td><p>Tucuruí</p></td><td><p>20/03/2019</p></td><td><p>400</p></td></tr><tr><td><p>37</p></td><td><p>PA</p></td><td><p>Capitão Poço</p></td><td><p>29/03/2019</p></td><td><p>200</p></td></tr><tr><td><p>38</p></td><td><p>PA</p></td><td><p>Irituia</p></td><td><p>07/03/2019</p></td><td><p>150</p></td></tr><tr><td><p>39</p></td><td><p>PA</p></td><td><p>Vitória do Xingu</p></td><td><p>20/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>40</p></td><td><p>PA</p></td><td><p>São Caetano de Odivelas</p></td><td><p>25/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>41</p></td><td><p>PA</p></td><td><p>Porto de Moz</p></td><td><p>07/03/2019</p></td><td><p>300</p></td></tr><tr><td><p>42</p></td><td><p>PB</p></td><td><p>Malta</p></td><td><p>13/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>43</p></td><td><p>PB</p></td><td><p>Capim</p></td><td><p>01/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>44</p></td><td><p>PB</p></td><td><p>Arara</p></td><td><p>14/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>45</p></td><td><p>PB</p></td><td><p>Catingueira</p></td><td><p>07/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>46</p></td><td><p>PB</p></td><td><p>Mataraca</p></td><td><p>15/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>47</p></td><td><p>PB</p></td><td><p>São Miguel de Taipu</p></td><td><p>11/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>48</p></td><td><p>PB</p></td><td><p>Paulista</p></td><td><p>07/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>49</p></td><td><p>PB</p></td><td><p>Seridó</p></td><td><p>01/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>50</p></td><td><p>PB</p></td><td><p>Campina Grande</p></td><td><p>20/03/2019</p></td><td><p>1000</p></td></tr><tr><td><p>51</p></td><td><p>PB</p></td><td><p>Congo</p></td><td><p>13/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>52</p></td><td><p>PB</p></td><td><p>Caaporã</p></td><td><p>12/03/2019</p></td><td><p>300</p></td></tr><tr><td><p>53</p></td><td><p>PB</p></td><td><p>São João do Tigre</p></td><td><p>13/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>54</p></td><td><p>PE</p></td><td><p>Poção</p></td><td><p>20/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>55</p></td><td><p>PE</p></td><td><p>Itacuruba</p></td><td><p>13/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>56</p></td><td><p>PE</p></td><td><p>Alagoinha</p></td><td><p>22/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>57</p></td><td><p>PE</p></td><td><p>Bonito</p></td><td><p>11/03/2019</p></td><td><p>150</p></td></tr><tr><td><p>58</p></td><td><p>PE</p></td><td><p>Belém de Maria</p></td><td><p>11/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>59</p></td><td><p>PI</p></td><td><p>Pavussu</p></td><td><p>26/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>60</p></td><td><p>PI</p></td><td><p>Jerumenha</p></td><td><p>08/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>61</p></td><td><p>PI</p></td><td><p>Sebastião Barros</p></td><td><p>11/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>62</p></td><td><p>PI</p></td><td><p>Landri Sales</p></td><td><p>07/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>63</p></td><td><p>PI</p></td><td><p>Matias Olímpio</p></td><td><p>25/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>64</p></td><td><p>PI</p></td><td><p>Bonfim do Piauí</p></td><td><p>08/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>65</p></td><td><p>PI</p></td><td><p>Guadalupe</p></td><td><p>07/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>66</p></td><td><p>PI</p></td><td><p>Picos</p></td><td><p>12/03/2019</p></td><td><p>200</p></td></tr><tr><td><p>67</p></td><td><p>PI</p></td><td><p>Curralinhos</p></td><td><p>15/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>68</p></td><td><p>PI</p></td><td><p>Santa Cruz do Piauí</p></td><td><p>28/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>69</p></td><td><p>PI</p></td><td><p>Campinas do Piauí</p></td><td><p>25/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>70</p></td><td><p>PI</p></td><td><p>Bertolínia</p></td><td><p>11/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>71</p></td><td><p>PI</p></td><td><p>Paes Landim</p></td><td><p>12/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>72</p></td><td><p>PI</p></td><td><p>Castelo do Piauí</p></td><td><p>07/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>73</p></td><td><p>PI</p></td><td><p>Alvorada do Gurguéia</p></td><td><p>01/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>74</p></td><td><p>PI</p></td><td><p>Conceição do Canindé</p></td><td><p>12/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>75</p></td><td><p>PI</p></td><td><p>Coivaras</p></td><td><p>18/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>76</p></td><td><p>PI</p></td><td><p>São Francisco do Piauí</p></td><td><p>07/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>77</p></td><td><p>RN</p></td><td><p>Pureza</p></td><td><p>18/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>78</p></td><td><p>RR</p></td><td><p>Rorainópolis</p></td><td><p>18/03/2019</p></td><td><p>150</p></td></tr><tr><td><p>79</p></td><td><p>RR</p></td><td><p>Amajari</p></td><td><p>29/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>80</p></td><td><p>RR</p></td><td><p>Caroebe</p></td><td><p>03/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>81</p></td><td><p>RR</p></td><td><p>Alto Alegre</p></td><td><p>08/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>82</p></td><td><p>RR</p></td><td><p>São Luiz</p></td><td><p>15/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>83</p></td><td><p>RR</p></td><td><p>Iracema</p></td><td><p>15/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>84</p></td><td><p>SE</p></td><td><p>Nossa Senhora das Dores</p></td><td><p>25/03/2019</p></td><td><p>100</p></td></tr><tr><td><p>85</p></td><td><p>SP</p></td><td><p>Registro</p></td><td><p>06/03/2019</p></td><td><p>200</p></td></tr><tr><td><p>86</p></td><td><p>SP</p></td><td><p>Barra do Turvo</p></td><td><p>06/03/2019</p></td><td><p>50</p></td></tr><tr><td><p>87</p></td><td><p>TO</p></td><td><p>Silvanópolis</p></td><td><p>06/03/2019</p></td><td><p>50</p></td></tr></table>
+| TEM | UF | NOME | DATA DE PREENCHIMENTO | METAS ADITIVADAS |
+| --- | --- | --- | --- | --- |
+| 1 | AL | Cajueiro | 07/03/2019 | 300 |
+| 2 | AL | Igreja Nova | 09/03/2019 | 100 |
+| 3 | AL | Tanque d'Arca | 01/03/2019 | 100 |
+| 4 | BA | Conceição do Almeida | 29/03/2019 | 100 |
+| 5 | BA | Queimadas | 21/03/2019 | 150 |
+| 6 | BA | Igaporã | 19/03/2019 | 50 |
+| 7 | BA | Nilo Peçanha | 01/03/2019 | 100 |
+| 8 | BA | Biritinga | 22/03/2019 | 100 |
+| 9 | BA | Antas | 12/03/2019 | 100 |
+| 10 | BA | Fátima | 27/03/2019 | 100 |
+| 11 | BA | Xique-Xique | 12/03/2019 | 300 |
+| 12 | BA | Cachoeira | 01/03/2019 | 150 |
+| 13 | BA | Itiúba | 21/03/2019 | 150 |
+| 14 | BA | São José do Jacuípe | 15/03/2019 | 100 |
+| 15 | BA | Macajuba | 29/03/2019 | 100 |
+| 16 | BA | Ipupiara | 11/03/2019 | 100 |
+| 17 | BA | Barrocas | 15/03/2019 | 100 |
+| 18 | BA | Uauá | 29/03/2019 | 150 |
+| 19 | CE | Ipu | 18/03/2019 | 150 |
+| 20 | CE | Jaguaretama | 18/03/2019 | 100 |
+| 21 | CE | Trairi | 21/03/2019 | 200 |
+| 22 | CE | Croatá | 28/03/2019 | 100 |
+| 23 | CE | Tururu | 21/03/2019 | 100 |
+| 24 | CE | Itapipoca | 18/03/2019 | 500 |
+| 25 | CE | Deputado Irapuan Pinheiro | 27/03/2019 | 50 |
+| 26 | CE | Reriutaba | 29/03/2019 | 100 |
+| 27 | CE | Ererê | 13/03/2019 | 50 |
+| 28 | GO | Piranhas | 01/03/2019 | 50 |
+| 29 | MA | Bom Jardim | 21/03/2019 | 150 |
+| 30 | MA | São Francisco do Maranhão | 14/03/2019 | 100 |
+| 31 | MA | Santa Filomena do Maranhão | 28/03/2019 | 100 |
+| 32 | MG | Mata Verde | 14/03/2019 | 100 |
+| 33 | MT | Poconé | 07/03/2019 | 150 |
+| 34 | PA | São Domingos do Araguaia | 01/03/2019 | 150 |
+| 35 | PA | Água Azul do Norte | 06/03/2019 | 100 |
+| 36 | PA | Tucuruí | 20/03/2019 | 400 |
+| 37 | PA | Capitão Poço | 29/03/2019 | 200 |
+| 38 | PA | Irituia | 07/03/2019 | 150 |
+| 39 | PA | Vitória do Xingu | 20/03/2019 | 100 |
+| 40 | PA | São Caetano de Odivelas | 25/03/2019 | 100 |
+| 41 | PA | Porto de Moz | 07/03/2019 | 300 |
+| 42 | PB | Malta | 13/03/2019 | 50 |
+| 43 | PB | Capim | 01/03/2019 | 100 |
+| 44 | PB | Arara | 14/03/2019 | 100 |
+| 45 | PB | Catingueira | 07/03/2019 | 50 |
+| 46 | PB | Mataraca | 15/03/2019 | 100 |
+| 47 | PB | São Miguel de Taipu | 11/03/2019 | 50 |
+| 48 | PB | Paulista | 07/03/2019 | 100 |
+| 49 | PB | Seridó | 01/03/2019 | 100 |
+| 50 | PB | Campina Grande | 20/03/2019 | 1000 |
+| 51 | PB | Congo | 13/03/2019 | 50 |
+| 52 | PB | Caaporã | 12/03/2019 | 300 |
+| 53 | PB | São João do Tigre | 13/03/2019 | 50 |
+| 54 | PE | Poção | 20/03/2019 | 100 |
+| 55 | PE | Itacuruba | 13/03/2019 | 50 |
+| 56 | PE | Alagoinha | 22/03/2019 | 100 |
+| 57 | PE | Bonito | 11/03/2019 | 150 |
+| 58 | PE | Belém de Maria | 11/03/2019 | 100 |
+| 59 | PI | Pavussu | 26/03/2019 | 50 |
+| 60 | PI | Jerumenha | 08/03/2019 | 50 |
+| 61 | PI | Sebastião Barros | 11/03/2019 | 50 |
+| 62 | PI | Landri Sales | 07/03/2019 | 50 |
+| 63 | PI | Matias Olímpio | 25/03/2019 | 100 |
+| 64 | PI | Bonfim do Piauí | 08/03/2019 | 100 |
+| 65 | PI | Guadalupe | 07/03/2019 | 100 |
+| 66 | PI | Picos | 12/03/2019 | 200 |
+| 67 | PI | Curralinhos | 15/03/2019 | 50 |
+| 68 | PI | Santa Cruz do Piauí | 28/03/2019 | 50 |
+| 69 | PI | Campinas do Piauí | 25/03/2019 | 50 |
+| 70 | PI | Bertolínia | 11/03/2019 | 50 |
+| 71 | PI | Paes Landim | 12/03/2019 | 50 |
+| 72 | PI | Castelo do Piauí | 07/03/2019 | 100 |
+| 73 | PI | Alvorada do Gurguéia | 01/03/2019 | 50 |
+| 74 | PI | Conceição do Canindé | 12/03/2019 | 50 |
+| 75 | PI | Coivaras | 18/03/2019 | 50 |
+| 76 | PI | São Francisco do Piauí | 07/03/2019 | 50 |
+| 77 | RN | Pureza | 18/03/2019 | 100 |
+| 78 | RR | Rorainópolis | 18/03/2019 | 150 |
+| 79 | RR | Amajari | 29/03/2019 | 100 |
+| 80 | RR | Caroebe | 03/03/2019 | 100 |
+| 81 | RR | Alto Alegre | 08/03/2019 | 100 |
+| 82 | RR | São Luiz | 15/03/2019 | 100 |
+| 83 | RR | Iracema | 15/03/2019 | 100 |
+| 84 | SE | Nossa Senhora das Dores | 25/03/2019 | 100 |
+| 85 | SP | Registro | 06/03/2019 | 200 |
+| 86 | SP | Barra do Turvo | 06/03/2019 | 50 |
+| 87 | TO | Silvanópolis | 06/03/2019 | 50 |

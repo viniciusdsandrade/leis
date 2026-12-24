@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43933/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43933/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43933"
-sha256_texto: "a8365d5ac2b19b737074b83c60198522c2faf48c4c5899f44d2945d2e6418b66"
+sha256_texto: "14c8e5888b296bc4ae3a0ce434e14a04677b73b0e8681054a1e4a063edf7aae5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 11, de 12 de julho de 2013
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ da pessoa jurídica excluída
 
-<table>   <tr>    <td>    <p>70.040.340/0001-21</p>    </td>    <td>    <p>Editorial Técnica de    Jornalismo Ltda </p>    </td>   </tr>   <tr>    <td>    <p>35.644.665/0001-12</p>    </td>    <td>    <p>Ferreira Lima Indústria e    Comercio Ltda</p>    </td>   </tr>  </table>
+| 70.040.340/0001-21 | Editorial Técnica de Jornalismo Ltda |
+| --- | --- |
+| 35.644.665/0001-12 | Ferreira Lima Indústria e Comercio Ltda |

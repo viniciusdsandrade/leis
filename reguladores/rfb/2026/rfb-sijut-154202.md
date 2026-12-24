@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154202
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154202/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154202"
-sha256_texto: "15c482f08aeab2b6701b039a82427866a4488eaf15ba9eaff59b69596052ec33"
+sha256_texto: "5803c4c3b7f7e31d617e3998e07e38768cdf1a5df73f8ebcbebd11b87710688e"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo Cosit nº 44, de 19 de outubro de 2026
@@ -33,4 +33,22 @@ ANEXO ÚNICO
 
 Anexo Único
 
-<table>   <tr>    <td>    <p>Nome do veículo: Iveco Bus 10-190E-B</p>    <p>Capacidade de transporte: 45 (quarenta e    cinco) pessoas, incluindo o motorista</p>    <p>Tipo de ignição: por compressão (diesel)</p>    <p>Cilindrada: 4.500 cm³</p>    <p>Marca: Iveco</p>    </td>   </tr>   <tr>    <td>    <p>Versão: 10-190E-B</p>    <p>Modelo: Bus</p>    <p>Fabricante: IVG Brasil Ltda.</p>    <p>Ano/modelo: 2026/2027</p>    <p>Volume interno do habitáculo = 66.392,00 dm³</p>    </td>   </tr>  </table>
+Nome do veículo: Iveco Bus 10-190E-B
+
+Capacidade de transporte: 45 (quarenta e cinco) pessoas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindrada: 4.500 cm³
+
+Marca: Iveco
+
+Versão: 10-190E-B
+
+Modelo: Bus
+
+Fabricante: IVG Brasil Ltda.
+
+Ano/modelo: 2026/2027
+
+Volume interno do habitáculo = 66.392,00 dm³

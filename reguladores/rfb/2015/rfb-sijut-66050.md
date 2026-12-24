@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66050/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66050/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66050"
-sha256_texto: "016749c4c1652d3e55fa0479cc45928408196da453963055a9866c8fa19ffc50"
+sha256_texto: "af4a4c2371b88bebd6f4c0ae65183c0b157b61a74d10be10274785b94912a964"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCS nº 16, de 8 de julho de 2015
@@ -33,4 +33,7 @@ DANIEL OLIVEIRA RIBEIRO
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>26.189.951/0001-44</p>  		</td>  		<td>  			<p>MEGA  			BULE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>26.189.951/0001-44</p>  		</td>  		<td>  			<p>ALBA  			BLUE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 26.189.951/0001-44 | MEGA BULE | De 671ml até 1000ml | 2206.00.90 | F |
+| 26.189.951/0001-44 | ALBA BLUE | De 671ml até 1000ml | 2206.00.90 | F |

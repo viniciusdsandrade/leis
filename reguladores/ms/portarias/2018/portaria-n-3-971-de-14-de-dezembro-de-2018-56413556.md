@@ -63,4 +63,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE REFORMA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>GO</p></td><td><p>ANAPOLIS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>06169881000118014</p></td><td><p>32650011</p></td><td><p>341.320,00</p></td><td><p>341.320,00</p></td><td><p>10301201585810052</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>341.320,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | ANAPOLIS | FUNDO MUNICIPAL DE SAUDE | 06169881000118014 | 32650011 | 341.320,00 | 341.320,00 | 10301201585810052 |
+| TOTAL | 1 PROPOSTAS |  | 341.320,00 |  |  |  |  |

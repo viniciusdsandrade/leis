@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5123/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5123/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5123"
-sha256_texto: "2dc2421b197e7e19ad9b42f0dcadf61b6173236ef33c465445054444fd2c8d95"
+sha256_texto: "2cf982a338db87678f7d7c7fb3e4aadf6231a17ad03ad31ca8404441e3d4e144"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 65, de 13 de janeiro de 2009
@@ -27,6 +27,8 @@ Artigo único. A mercadoria abaixo descrita classifica-se no código da Nomencla
 
 Ditame de Classificação Mercadoria Código NCM 03/07 Quadro de instrumentos para painel de veículo automóvel, com corpo de plástico, contendo placa de circuito impresso, velocímetro, tacômetro, hodômetro total e parcial, indicadores de nível de combustível, de temperaturas do motor, de pressão de óleo e de tensão na bateria, e luzes indicadoras do estado ou funcionamento de diversos sistemas do automóvel, por exemplo, farol alto ligado, falha no sistema de freios e porta aberta. 9029.20.10
 
-<table>    <tbody>      <tr>        <td>          <p>Ditame           de Classificação</p>        </td>        <td>          <p>Mercadoria</p>        </td>        <td>          <p>Código           NCM</p>        </td>      </tr>      <tr>        <td>          <p>03/07</p>        </td>        <td>          <p>Quadro           de instrumentos para painel de veículo automóvel, com corpo de plástico,           contendo placa de circuito impresso, velocímetro, tacômetro, hodômetro           total e parcial, indicadores de nível de combustível, de temperaturas           do motor, de pressão de óleo e de tensão na bateria, e luzes           indicadoras do estado ou funcionamento de diversos sistemas do automóvel,           por exemplo, farol alto ligado, falha no sistema de freios e porta           aberta.</p>        </td>        <td>          <p>9029.20.10</p>        </td>      </tr>    </tbody>  </table>
+| Ditame de Classificação | Mercadoria | Código NCM |
+| --- | --- | --- |
+| 03/07 | Quadro de instrumentos para painel de veículo automóvel, com corpo de plástico, contendo placa de circuito impresso, velocímetro, tacômetro, hodômetro total e parcial, indicadores de nível de combustível, de temperaturas do motor, de pressão de óleo e de tensão na bateria, e luzes indicadoras do estado ou funcionamento de diversos sistemas do automóvel, por exemplo, farol alto ligado, falha no sistema de freios e porta aberta. | 9029.20.10 |
 
 OTACÍLIO DANTAS CARTAXO

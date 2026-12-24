@@ -31,8 +31,17 @@ ROGÉRIO MARINHO
 
 ## ANEXO I — CRONOGRAMA DE ATIVIDADES
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>DATA LIMITE</p></td><td><p>RESPONSÁVEL</p></td></tr><tr><td><p>Prazo para levantamento de cláusula suspensiva parcial</p></td><td><p>30.06.2020</p></td><td><p>CAIXA e Governo Estadual/Municipal</p></td></tr></table>
+| ATIVIDADE | DATA LIMITE | RESPONSÁVEL |
+| --- | --- | --- |
+| Prazo para levantamento de cláusula suspensiva parcial | 30.06.2020 | CAIXA e Governo Estadual/Municipal |
 
 ## ANEXO II — RELAÇÃO DE TERMOS DE COMPROMISSO ABRANGIDO
 
-<table><tr></tr><tr><td><p>Termo de Compromisso</p></td><td><p>UF</p></td><td><p>Proponente</p></td><td><p>Município Beneficiado</p></td><td><p>Modalidade</p></td></tr><tr><td><p>36793883</p></td><td><p>RJ</p></td><td><p>Estado</p></td><td><p>Nova Friburgo</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>36794242</p></td><td><p>RJ</p></td><td><p>Estado</p></td><td><p>Teresópolis</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>40253568</p></td><td><p>RS</p></td><td><p>Município</p></td><td><p>Eldorado do Sul</p></td><td><p>Estudos e Projetos</p></td></tr><tr><td><p>40252657</p></td><td><p>RS</p></td><td><p>Estado</p></td><td><p>Porto Alegre</p></td><td><p>Estudos e Projetos</p></td></tr><tr><td><p>40253234</p></td><td><p>RS</p></td><td><p>Município</p></td><td><p>São Leopoldo</p></td><td><p>Estudos e Projetos</p></td></tr><tr><td><p>40249252</p></td><td><p>RS</p></td><td><p>Município</p></td><td><p>Porto Alegre</p></td><td><p>Manejo de Águas Pluviais</p></td></tr></table>
+| Termo de Compromisso | UF | Proponente | Município Beneficiado | Modalidade |
+| --- | --- | --- | --- | --- |
+| 36793883 | RJ | Estado | Nova Friburgo | Manejo de Águas Pluviais |
+| 36794242 | RJ | Estado | Teresópolis | Manejo de Águas Pluviais |
+| 40253568 | RS | Município | Eldorado do Sul | Estudos e Projetos |
+| 40252657 | RS | Estado | Porto Alegre | Estudos e Projetos |
+| 40253234 | RS | Município | São Leopoldo | Estudos e Projetos |
+| 40249252 | RS | Município | Porto Alegre | Manejo de Águas Pluviais |

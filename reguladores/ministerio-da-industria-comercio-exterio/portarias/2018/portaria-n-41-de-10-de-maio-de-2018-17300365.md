@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oHabilitar provisoriamente, nos termos do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa RFS BRASIL TELECOMUNICAÇÕES LTDA, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o no44.040.707/0001-05, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO<strong>S</strong></p></td></tr><tr><td><p>Antena para ERB</p></td><td><p>SAPXVFFFFFFFTPC-K-M (S=1 ou 3;APXV fixo; F=letra de A a Z;T=03 a 26;P=até 3 letras, de A a Z;C=_43 ou vazio;K=A a Z; M=I20 ou A20)</p></td></tr></table>
+| PRODUTO | MODELO**S** |
+| --- | --- |
+| Antena para ERB | SAPXVFFFFFFFTPC-K-M (S=1 ou 3;APXV fixo; F=letra de A a Z;T=03 a 26;P=até 3 letras, de A a Z;C=\_43 ou vazio;K=A a Z; M=I20 ou A20) |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

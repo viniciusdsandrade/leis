@@ -39,7 +39,9 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 00 RS 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Paulo Roberto Reichert, cirurgião geral, CRM 14489 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 00 RS 01
+
+I - responsável técnico: Paulo Roberto Reichert, cirurgião geral, CRM 14489 - RS.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

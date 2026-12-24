@@ -21,6 +21,8 @@ O SECRETÁRIO DE COMUNICAÇÃO SOCIAL ELETRÔNICA, no uso de suas atribuições,
 
 **Art. 1º** O Anexo da Portaria MCOM nº 12.219, de 19 de fevereiro de 2024, passa a vigorar com o acréscimo de dispensa da obrigação de transmitir o Programa Oficial de Informações dos Poderes da República (A Voz do Brasil), nos dias 08, 09 e 10 de agosto de 2024, com abrangência restrita ao município de Estrela d'Oeste/SP, em decorrência da realização da Expo Estrela 2024, conforme indicado na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Evento</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Abrangência</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expo Estrela 2024</p></td>      <td rowspan="1" colspan="1"><p>08, 09 e 10/08/2024</p></td>      <td rowspan="1" colspan="1"><p>Dispensa</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>Estrela d'Oeste</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>     </tr>    </tbody>   </table>
+| Evento | Data | Modalidade | Abrangência | Município | UF |
+| --- | --- | --- | --- | --- | --- |
+| Expo Estrela 2024 | 08, 09 e 10/08/2024 | Dispensa | Municipal | Estrela d'Oeste | SP |
 
 WILSON DINIZ WELLISCH

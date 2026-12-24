@@ -32,86 +32,216 @@ Os representantes das unidades federadas signatárias doProtocolo ICMS 41/06 med
 
 1\. TERMO DESCRITIVO FUNCIONAL:
 
-<table><tr><td>    <p>     NÚMERO    </p>   </td>   <td>    <p>     DATA DA EMISSÃO    </p>   </td>   <td>    <p>     FINALIDADE (Análise Inicial ou de Revisão)    </p>   </td>   <td>    <p>     LEGISLAÇÃO APLICÁVEL    </p>   </td>   <td>    <p>     LAUDO DA ANÁLISE ESTRUTURAL (quando exigível)  (número e órgão técnico emitente)    </p>   </td>  </tr><tr><td>    <p>     012/08    </p>   </td>   <td>    <p>     17/06/2008    </p>   </td>   <td>    <p>     Análise Inicial    </p>   </td>   <td>    <p>     Convênio ICMS 85/01 com as alterações efetuadas até  o Convênio ICMS 80/07    </p>   </td>   <td>    <p>     No. 10015 TECPAR    </p>   </td>  </tr></table>
+| NÚMERO | DATA DA EMISSÃO | FINALIDADE (Análise Inicial ou de Revisão) | LEGISLAÇÃO APLICÁVEL | LAUDO DA ANÁLISE ESTRUTURAL (quando exigível) (número e órgão técnico emitente) |
+| --- | --- | --- | --- | --- |
+| 012/08 | 17/06/2008 | Análise Inicial | Convênio ICMS 85/01 com as alterações efetuadas até o Convênio ICMS 80/07 | No. 10015 TECPAR |
 
 2\. IDENTIFICAÇÃO DO EQUIPAMENTO E DO SOFTWARE BÁSICO:
 
-<table><tr><td colspan="3">    <p>     EQUIPAMENTO    </p>   </td>   <td colspan="3">    <p>     SOFTWARE BÁSICO    </p>   </td>  </tr><tr><td>    <p>     TIPO    </p>   </td>   <td>    <p>     MARCA    </p>   </td>   <td>    <p>     MODELO    </p>   </td>   <td>    <p>     VERSÃO    </p>   </td>   <td>    <p>     CHECKSUM    </p>   </td>   <td>    <p>     DISPOSITIVO    </p>   </td>  </tr><tr><td>    <p>     ECF-IF    </p>   </td>   <td>    <p>     SWEDA    </p>   </td>   <td>    <p>     IF ST2500    </p>   </td>   <td>    <p>     01.00.05    </p>   </td>   <td>    <p>     4EA6    </p>   </td>   <td>    <p>     M27C4001    </p>   </td>  </tr><tr><td colspan="6">    <p>     Autenticação do arquivo binário do Software  Básico:    </p>    <p>     MD5                      004620821e2b5fad1247c779eed1952d    </p>    <p>     SHA1                      3ea63f4b6e692f2ea1e7a0d0c8f5e5e9249f2e90    </p>   </td>  </tr><tr><td colspan="6">    <p>     O CÓDIGO NACIONAL DE IDENTIFICAÇÃO DE EQUIPAMENTO  ECF (CNIEE) PARA ESTE MODELO E VERSÃO DE SOFTWARE BÁSICO É: 38.22.01    </p>   </td>  </tr><tr><td colspan="6">    <p>     CHAVE PÚBLICA DA DLL:    </p>    <p>     </p>    <p>                           </p>    <p>                         fP+8JvPLZm52hvSOuW84SYlUX25E3h20qIwSZvY0ECWBGPIKqzEV1TiAN8/KANOYo+cYkIva2sDlKAH    </p>    <p>                        Sm/R0/e41uKh0hRb+zh0Gbm2UwCx0jSrzgl4/f8KmkFnEGTOYP06qiiEgdTP2yfKhOJq41xyxUC9uWW    </p>    <p>                                          h8wd+QwiLjj+k=      </p><p></p>             <p>                                                                     </p><p></p>             <p>                                             </p><p></p>             <p>                                                            SZY/6Q==      </p><p></p>             <p>                                                     </p>    <p>         </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>TIPO</td><td>MARCA</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>DISPOSITIVO</td></tr>
+<tr><td>ECF-IF</td><td>SWEDA</td><td>IF ST2500</td><td>01.00.05</td><td>4EA6</td><td>M27C4001</td></tr>
+<tr><td colspan="6">Autenticação do arquivo binário do Software Básico:<br>MD5 004620821e2b5fad1247c779eed1952d<br>SHA1 3ea63f4b6e692f2ea1e7a0d0c8f5e5e9249f2e90</td></tr>
+<tr><td colspan="6">O CÓDIGO NACIONAL DE IDENTIFICAÇÃO DE EQUIPAMENTO ECF (CNIEE) PARA ESTE MODELO E VERSÃO DE SOFTWARE BÁSICO É: 38.22.01</td></tr>
+<tr><td colspan="6">CHAVE PÚBLICA DA DLL:<br>fP+8JvPLZm52hvSOuW84SYlUX25E3h20qIwSZvY0ECWBGPIKqzEV1TiAN8/KANOYo+cYkIva2sDlKAH<br>Sm/R0/e41uKh0hRb+zh0Gbm2UwCx0jSrzgl4/f8KmkFnEGTOYP06qiiEgdTP2yfKhOJq41xyxUC9uWW<br>h8wd+QwiLjj+k=<br>SZY/6Q==</td></tr>
+</table>
 
 2.1. IDENTIFICAÇÃO E CODIFICAÇÃO DO NÚMERO DE FABRICAÇÃODO EQUIPAMENTO:
 
-<table><tr><td>    <p>     FORMATAÇAO GERAL:     <br>     FFMMAALLLLLLLLLLLLLL    </p>   </td>   <td>    <p>           </p><p></p>       </td>  </tr><tr><td>    <p>     FF (COD. FABRICANTE):    </p>   </td>   <td>    <p>                                                   SW    </p>   </td>  </tr><tr><td>    <p>     MM (MODELO):    </p>   </td>   <td>    <p>     06    </p>   </td>  </tr><tr><td>    <p>     AA    </p>   </td>   <td>    <p>     ANO DE FABRICAÇÃO DO EQUIPAMENTO    </p>   </td>  </tr><tr><td>    <p>     LLLLLLLLLLLLLL    </p>   </td>   <td>    <p>     Caracteres seqüenciais livres atribuídos pelo  fabricante    </p>   </td>  </tr></table>
+| FORMATAÇAO GERAL:<br>FFMMAALLLLLLLLLLLLLL |  |
+| --- | --- |
+| FF (COD. FABRICANTE): | SW |
+| MM (MODELO): | 06 |
+| AA | ANO DE FABRICAÇÃO DO EQUIPAMENTO |
+| LLLLLLLLLLLLLL | Caracteres seqüenciais livres atribuídos pelo fabricante |
 
 3\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>    <p>     RAZÃO SOCIAL    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     INSCRIÇÃO ESTADUAL     <br>     (no estado de localização)    </p>   </td>  </tr><tr><td>    <p>     SWEDA INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     53.485.215/0001-06    </p>   </td>   <td>    <p>     111.072.115.110    </p>   </td>  </tr></table>
+| RAZÃO SOCIAL | CNPJ | INSCRIÇÃO ESTADUAL<br>(no estado de localização) |
+| --- | --- | --- |
+| SWEDA INFORMÁTICA LTDA | 53.485.215/0001-06 | 111.072.115.110 |
 
 4\. OPERAÇÕES DE CANCELAMENTOS:
 
-<table><tr><td colspan="14">    <p>     CANCELAMENTOS    </p>   </td>  </tr><tr><td colspan="2">    <p>     ITEM    </p>   </td>   <td colspan="2">    <p>     CUPOM EMITIDO    </p>   </td>   <td colspan="2">    <p>     CUPOM EM EMISSÃO    </p>   </td>   <td colspan="2">    <p>     OPERAÇÃO ACRESCIMO ITEM    </p>   </td>   <td colspan="2">    <p>     OPERAÇAO DESCONTO ITEM    </p>   </td>   <td colspan="2">    <p>     OPERAÇÃO ACRESCIMO SUBTOTAL    </p>   </td>   <td colspan="2">    <p>     OPERAÇÃO DESCONTO SUBTOTAL    </p>   </td>  </tr><tr><td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>  </tr><tr><td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="14">CANCELAMENTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">CUPOM EMITIDO</td><td colspan="2">CUPOM EM EMISSÃO</td><td colspan="2">OPERAÇÃO ACRESCIMO ITEM</td><td colspan="2">OPERAÇAO DESCONTO ITEM</td><td colspan="2">OPERAÇÃO ACRESCIMO SUBTOTAL</td><td colspan="2">OPERAÇÃO DESCONTO SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+</table>
 
 5\. OPERAÇÕES DE ACRÉSCIMOS E DESCONTOS:
 
-<table><tr><td colspan="4">    <p>     ACRÉSCIMOS    </p>   </td>   <td colspan="4">    <p>     DESCONTOS    </p>   </td>  </tr><tr><td colspan="2">    <p>     ITEM    </p>   </td>   <td colspan="2">    <p>     SUBTOTAL    </p>   </td>   <td colspan="2">    <p>     ITEM    </p>   </td>   <td colspan="2">    <p>     SUBTOTAL    </p>   </td>  </tr><tr><td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>   <td>    <p>     ICMS    </p>   </td>   <td>    <p>     ISSQN    </p>   </td>  </tr><tr><td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Parametrizável    </p>   </td>   <td>    <p>     Sim    </p>   </td>   <td>    <p>     Parametrizável    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="4">ACRÉSCIMOS</td><td colspan="4">DESCONTOS</td></tr>
+<tr><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td><td colspan="2">ITEM</td><td colspan="2">SUBTOTAL</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Parametrizável</td><td>Sim</td><td>Parametrizável</td></tr>
+</table>
 
 6\. TOTALIZADORES:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     QTDE    </p>   </td>   <td>    <p>     IDENTIFICAÇÃO TEXTUAL    </p>   </td>  </tr><tr><td>    <p>     Totalizador Geral    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     “TOTALIZADOR GERAL” na Leitura X e “GT” na Leitura  da Memória Fiscal     </p>   </td>  </tr><tr><td>    <p>     Venda Bruta Diária    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     “VENDA BRUTA DIÁRIA”     </p>   </td>  </tr><tr><td>    <p>     Cancelamento de ICMS    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     "CANCELAMENTO ICMS" ou "CT" na  Leitura de Memória Fiscal     </p>   </td>  </tr><tr><td>    <p>     Cancelamento de ISSQN    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     "CANCELAMENTO ISSQN" ou "CS"  na Leitura de Mem. Fiscal     </p>   </td>  </tr><tr><td>    <p>     Desconto ICMS    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     "DESCONTO ICMS" e "DT" na  Leitura da Memória Fiscal     </p>   </td>  </tr><tr><td>    <p>     Desconto ISSQN    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     "DESCONTO ISSQN" e "DS" na  Leitura da Memória Fiscal     </p>   </td>  </tr><tr><td>    <p>     Geral de ISSQN    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     "TOTAL DE ISSQN"     </p>   </td>  </tr><tr><td>    <p>     Venda Líquida Diária    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     "VENDA LÍQUIDA"     </p>   </td>  </tr><tr><td>    <p>     Acréscimo ICMS    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>      "ACRÉSCIMO ICMS" e "AT"  na Leitura da Memória Fiscal    </p>   </td>  </tr><tr><td>    <p>     Acréscimo ISSQN    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     "ACRÉSCIMO ISSQN" e "AS" na  Leitura da Memória Fiscal     </p>   </td>  </tr><tr><td>    <p>     Isento do ICMS    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>    <p>     "I1", "I2",  "I3"     </p>   </td>  </tr><tr><td>    <p>     Substituição Trib. do ICMS    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>    <p>     "F1", "F2",  "F3"     </p>   </td>  </tr><tr><td>    <p>     Não Incidência do ICMS    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>    <p>     "N1", "N2",  "N3"     </p>   </td>  </tr><tr><td>    <p>     Tributados, programáveis  para o ICMS ou para  o ISSQN    </p>   </td>   <td>    <p>     30     <br>     (15 ICMS e     <br>     15 ISSQN)    </p>   </td>   <td>    <p>     Para o ICMS: "xxTnn,nn%", onde nn,nn é o  valor da carga tributária correspondente;     <br>     Para o ISSQN: "xxSnn,nn%", onde nn,nn é o valor da carga tributária  correspondente;    </p>   </td>  </tr><tr><td>    <p>     Meios de pagamento    </p>   </td>   <td>    <p>     20    </p>   </td>   <td>    <p>     Denominação programável     </p>   </td>  </tr><tr><td>    <p>     Comprovante Não Fiscal Não-Vinculado    </p>   </td>   <td>    <p>     30    </p>   </td>   <td>    <p>     Denominação programável    </p>   </td>  </tr><tr><td>    <p>     Relatório Gerencial    </p>   </td>   <td>    <p>     30    </p>   </td>   <td>    <p>     01-Parâmetros do ECF     <br>     Demais - denominação programável     </p>   </td>  </tr><tr><td>    <p>     Isento do ISSQN    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>    <p>     "IS1", "IS2",  "IS3"     </p>   </td>  </tr><tr><td>    <p>     Substituição Tributária do ISSQN    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>    <p>     "FS1", "FS2",  "FS3"     </p>   </td>  </tr><tr><td>    <p>     Não Incidência do ISSQN    </p>   </td>   <td>    <p>     3    </p>   </td>   <td>    <p>     "NS1", "NS2",  "NS3"     </p>   </td>  </tr><tr><td>    <p>     Cancelamento Não Fiscal    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     “CANC NÃO-FISC”     </p>   </td>  </tr><tr><td>    <p>     Acréscimo Não Fiscal    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     “ACRE NÃO-FISC”     </p>   </td>  </tr><tr><td>    <p>     Desconto Não Fiscal    </p>   </td>   <td>    <p>     1    </p>   </td>   <td>    <p>     “DESC NÃO-FISC”     </p>   </td>  </tr></table>
+| DENOMINAÇÃO | QTDE | IDENTIFICAÇÃO TEXTUAL |
+| --- | --- | --- |
+| Totalizador Geral | 1 | “TOTALIZADOR GERAL” na Leitura X e “GT” na Leitura da Memória Fiscal |
+| Venda Bruta Diária | 1 | “VENDA BRUTA DIÁRIA” |
+| Cancelamento de ICMS | 1 | "CANCELAMENTO ICMS" ou "CT" na Leitura de Memória Fiscal |
+| Cancelamento de ISSQN | 1 | "CANCELAMENTO ISSQN" ou "CS" na Leitura de Mem. Fiscal |
+| Desconto ICMS | 1 | "DESCONTO ICMS" e "DT" na Leitura da Memória Fiscal |
+| Desconto ISSQN | 1 | "DESCONTO ISSQN" e "DS" na Leitura da Memória Fiscal |
+| Geral de ISSQN | 1 | "TOTAL DE ISSQN" |
+| Venda Líquida Diária | 1 | "VENDA LÍQUIDA" |
+| Acréscimo ICMS | 1 | "ACRÉSCIMO ICMS" e "AT" na Leitura da Memória Fiscal |
+| Acréscimo ISSQN | 1 | "ACRÉSCIMO ISSQN" e "AS" na Leitura da Memória Fiscal |
+| Isento do ICMS | 3 | "I1", "I2", "I3" |
+| Substituição Trib. do ICMS | 3 | "F1", "F2", "F3" |
+| Não Incidência do ICMS | 3 | "N1", "N2", "N3" |
+| Tributados, programáveis para o ICMS ou para o ISSQN | 30<br>(15 ICMS e<br>15 ISSQN) | Para o ICMS: "xxTnn,nn%", onde nn,nn é o valor da carga tributária correspondente;<br>Para o ISSQN: "xxSnn,nn%", onde nn,nn é o valor da carga tributária correspondente; |
+| Meios de pagamento | 20 | Denominação programável |
+| Comprovante Não Fiscal Não-Vinculado | 30 | Denominação programável |
+| Relatório Gerencial | 30 | 01-Parâmetros do ECF<br>Demais - denominação programável |
+| Isento do ISSQN | 3 | "IS1", "IS2", "IS3" |
+| Substituição Tributária do ISSQN | 3 | "FS1", "FS2", "FS3" |
+| Não Incidência do ISSQN | 3 | "NS1", "NS2", "NS3" |
+| Cancelamento Não Fiscal | 1 | “CANC NÃO-FISC” |
+| Acréscimo Não Fiscal | 1 | “ACRE NÃO-FISC” |
+| Desconto Não Fiscal | 1 | “DESC NÃO-FISC” |
 
 7\. CONTADORES:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     SIGLA    </p>   </td>   <td>    <p>     IDENTIFICAÇÃO TEXTUAL    </p>   </td>  </tr><tr><td>    <p>     Contador de Reinício de Operação    </p>   </td>   <td>    <p>     CRO    </p>   </td>   <td>    <p>     “Contador de Reinício de Operação” e também “CRO”  na Leitura da Memória Fiscal     </p>   </td>  </tr><tr><td>    <p>     Contador de Reduções Z    </p>   </td>   <td>    <p>     CRZ    </p>   </td>   <td>    <p>     "Contador de Reduções Z" e também  "CRZ"     <br>     na Leitura da Memória Fiscal     </p>   </td>  </tr><tr><td>    <p>     Contador de Ordem de Operação    </p>   </td>   <td>    <p>     COO    </p>   </td>   <td>    <p>     "COO"     </p>   </td>  </tr><tr><td>    <p>     Contador Geral de Operação Não-Fiscal    </p>   </td>   <td>    <p>     GNF    </p>   </td>   <td>    <p>     "Geral de Operação Não-Fiscal" e  "GNF"     </p>   </td>  </tr><tr><td>    <p>     Contador de Cupom Fiscal    </p>   </td>   <td>    <p>     CCF    </p>   </td>   <td>    <p>     "Contador de Cupom Fiscal", "Número  do Cupom Fiscal" e "CCF"     </p>   </td>  </tr><tr><td>    <p>     Contador Geral de Relatório Gerencial    </p>   </td>   <td>    <p>     GRG    </p>   </td>   <td>    <p>     "Geral de Relatório Gerencial" e  "GRG"     </p>   </td>  </tr><tr><td>    <p>     Contador Geral de Operação Não-Fiscal Cancelada    </p>   </td>   <td>    <p>     NFC    </p>   </td>   <td>    <p>     "Geral Operação Não-Fiscal Cancelada" e  "NFC"     </p>   </td>  </tr><tr><td>    <p>     Contador de Cupom Fiscal Cancelado    </p>   </td>   <td>    <p>     CFC    </p>   </td>   <td>    <p>     "Cupom Fiscal Cancelado" e  "CFC"     </p>   </td>  </tr><tr><td>    <p>     Contadores Específicos de Operações Não-Fiscais    </p>   </td>   <td>    <p>     CON    </p>   </td>   <td>    <p>     "CON"     </p>   </td>  </tr><tr><td>    <p>     Contadores Específicos de Relatórios Gerenciais    </p>   </td>   <td>    <p>     CER    </p>   </td>   <td>    <p>     "CER"     </p>   </td>  </tr><tr><td>    <p>     Contador de Comprovante de Crédito ou Débito    </p>   </td>   <td>    <p>     CDC    </p>   </td>   <td>    <p>     "Comprovante de Crédito ou Débito" e  "CDC"     </p>   </td>  </tr><tr><td>    <p>     Contador de Fita-detalhe    </p>   </td>   <td>    <p>     CFD    </p>   </td>   <td>    <p>     "Contador de Fita Detalhe" e "CFD"     </p>   </td>  </tr></table>
+| DENOMINAÇÃO | SIGLA | IDENTIFICAÇÃO TEXTUAL |
+| --- | --- | --- |
+| Contador de Reinício de Operação | CRO | “Contador de Reinício de Operação” e também “CRO” na Leitura da Memória Fiscal |
+| Contador de Reduções Z | CRZ | "Contador de Reduções Z" e também "CRZ"<br>na Leitura da Memória Fiscal |
+| Contador de Ordem de Operação | COO | "COO" |
+| Contador Geral de Operação Não-Fiscal | GNF | "Geral de Operação Não-Fiscal" e "GNF" |
+| Contador de Cupom Fiscal | CCF | "Contador de Cupom Fiscal", "Número do Cupom Fiscal" e "CCF" |
+| Contador Geral de Relatório Gerencial | GRG | "Geral de Relatório Gerencial" e "GRG" |
+| Contador Geral de Operação Não-Fiscal Cancelada | NFC | "Geral Operação Não-Fiscal Cancelada" e "NFC" |
+| Contador de Cupom Fiscal Cancelado | CFC | "Cupom Fiscal Cancelado" e "CFC" |
+| Contadores Específicos de Operações Não-Fiscais | CON | "CON" |
+| Contadores Específicos de Relatórios Gerenciais | CER | "CER" |
+| Contador de Comprovante de Crédito ou Débito | CDC | "Comprovante de Crédito ou Débito" e "CDC" |
+| Contador de Fita-detalhe | CFD | "Contador de Fita Detalhe" e "CFD" |
 
 8\. INDICADORES:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     SIGLA    </p>   </td>   <td>    <p>     IDENTIFICAÇÃO TEXTUAL    </p>   </td>  </tr><tr><td>    <p>     Número de Ordem Seqüencial do ECF    </p>   </td>   <td>    <p>     ECF    </p>   </td>   <td>    <p>     “ECF”     </p>   </td>  </tr><tr><td>    <p>     Número de Comprovantes de Crédito ou Débito Não  Emitidos    </p>   </td>   <td>    <p>     NCN    </p>   </td>   <td>    <p>     “Comprovante Não Emitido”    </p>   </td>  </tr><tr><td>    <p>     Tempo Emitindo Documento Fiscal    </p>   </td>   <td>    <p>     -    </p>   </td>   <td>    <p>     “Tempo Emitindo Doc Fiscal:”    </p>   </td>  </tr><tr><td>    <p>     Tempo Operacional    </p>   </td>   <td>    <p>     -    </p>   </td>   <td>    <p>     “Tempo Operacional:”    </p>   </td>  </tr><tr><td>    <p>     Operador    </p>   </td>   <td>    <p>     OPR    </p>   </td>   <td>    <p>     “OPR”    </p>   </td>  </tr><tr><td>    <p>     Loja    </p>   </td>   <td>    <p>     LJ    </p>   </td>   <td>    <p>     “LJ:”    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | SIGLA | IDENTIFICAÇÃO TEXTUAL |
+| --- | --- | --- |
+| Número de Ordem Seqüencial do ECF | ECF | “ECF” |
+| Número de Comprovantes de Crédito ou Débito Não Emitidos | NCN | “Comprovante Não Emitido” |
+| Tempo Emitindo Documento Fiscal | - | “Tempo Emitindo Doc Fiscal:” |
+| Tempo Operacional | - | “Tempo Operacional:” |
+| Operador | OPR | “OPR” |
+| Loja | LJ | “LJ:” |
 
 9\. SIMBOLO INDICADOR DE ACUMULAÇÃO DE VALOR NO TOTALIZADORGERAL (GT):
 
-<table><tr><td>    <p>     SÍMBOLO    </p>   </td>   <td>    <p>          </p>   </td>   <td>    <p>     LOCAL DE IMPRESSÃO NO CUPOM FISCAL:    </p>   </td>   <td>    <p>      À direita do item.    </p>   </td>  </tr></table>
+| SÍMBOLO | LOCAL DE IMPRESSÃO NO CUPOM FISCAL: | À direita do item. |
+| --- | --- | --- |
 
 10\. CARACTERÍSTICAS DO EQUIPAMENTO CONFERIDAS PELOHARDWARE:
 
 10.1. SISTEMA DE LACRAÇÃO:
 
-<table><tr><td>    <p>     QTDE DE LACRES    </p>   </td>   <td>    <p>     LOCAL DE INSTALAÇÃO    </p>   </td>  </tr><tr><td>    <p>     EXTERNO    </p>    <p>     01    </p>   </td>   <td>    <p>     No centro da parte posterior, unindo tampa  metálica com a base do ECF, por meio de arame de lacração que transpassa  parafuso perfurado unindo os gabinetes superior e inferior.    </p>   </td>  </tr><tr><td>    <p>     INTERNO    </p>    <p>     01     </p>   </td>   <td>    <p>     Para lacração simultânea do dispositivo do  software básico e do dispositivo da memória de fita detalhe utilizando  suporte caixa-lacre instalada na PCF.    </p>   </td>  </tr></table>
+| QTDE DE LACRES | LOCAL DE INSTALAÇÃO |
+| --- | --- |
+| EXTERNO<br>01 | No centro da parte posterior, unindo tampa metálica com a base do ECF, por meio de arame de lacração que transpassa parafuso perfurado unindo os gabinetes superior e inferior. |
+| INTERNO<br>01 | Para lacração simultânea do dispositivo do software básico e do dispositivo da memória de fita detalhe utilizando suporte caixa-lacre instalada na PCF. |
 
 10.2. PLAQUETA DE IDENTIFICAÇÃO:
 
-<table><tr><td>    <p>     MATERIAL    </p>   </td>   <td>    <p>     FIXAÇÃO    </p>   </td>   <td>    <p>     LOCALIZAÇÃO    </p>   </td>  </tr><tr><td>    <p>     Alumínio    </p>   </td>   <td>    <p>     Rebitada    </p>   </td>   <td>    <p>     Lateral inferior direita do ECF    </p>   </td>  </tr></table>
+| MATERIAL | FIXAÇÃO | LOCALIZAÇÃO |
+| --- | --- | --- |
+| Alumínio | Rebitada | Lateral inferior direita do ECF |
 
 10.3. MECANISMO IMPRESSOR:
 
-<table><tr><td>    <p>     MARCA    </p>   </td>   <td>    <p>     MODELO    </p>   </td>   <td>    <p>     TIPO    </p>   </td>   <td>    <p>     COLUNAS    </p>   </td>   <td>    <p>     ALIMENTAÇÃO DE PAPEL    </p>   </td>  </tr><tr><td>    <p>     NCR    </p>   </td>   <td>    <p>     7167    </p>   </td>   <td>    <p>     TÉRMICO    </p>   </td>   <td>    <p>     56    </p>   </td>   <td>    <p>     Duas                      estações    </p>   </td>  </tr><tr><td colspan="5">    <p>     SENSOR DE PAPEL: Mecânico para fim de papel    </p>   </td>  </tr></table>
+<table>
+<tr><td>MARCA</td><td>MODELO</td><td>TIPO</td><td>COLUNAS</td><td>ALIMENTAÇÃO DE PAPEL</td></tr>
+<tr><td>NCR</td><td>7167</td><td>TÉRMICO</td><td>56</td><td>Duas estações</td></tr>
+<tr><td colspan="5">SENSOR DE PAPEL: Mecânico para fim de papel</td></tr>
+</table>
 
 10.4. MEMÓRIA FISCAL:
 
-<table><tr><td>    <p>     TIPO DE DISPOSITIVO    </p>   </td>   <td>    <p>     IDENTIFICAÇÃO    </p>   </td>   <td>    <p>     CAPACIDADE    </p>   </td>   <td>    <p>     RECEPTÁCULO ADICIONAL    </p>   </td>  </tr><tr><td>    <p>     OTP EPROM    </p>   </td>   <td>    <p>     AT27C040    </p>   </td>   <td>    <p>     512 Kbytes    </p>   </td>   <td>    <p>     Um receptáculo    </p>   </td>  </tr><tr><td colspan="4">    <p>     Observação:    </p>   </td>  </tr></table>
+<table>
+<tr><td>TIPO DE DISPOSITIVO</td><td>IDENTIFICAÇÃO</td><td>CAPACIDADE</td><td>RECEPTÁCULO ADICIONAL</td></tr>
+<tr><td>OTP EPROM</td><td>AT27C040</td><td>512 Kbytes</td><td>Um receptáculo</td></tr>
+<tr><td colspan="4">Observação:</td></tr>
+</table>
 
 10.5. MEMÓRIA DE FITA DETALHE:
 
-<table><tr><td>    <p>     TIPO DE DISPOSITIVO    </p>   </td>   <td>    <p>     IDENTIFICAÇÃO    </p>   </td>   <td>    <p>     CAPACIDADE    </p>   </td>   <td>    <p>     RECEPTÁCULO ADICIONAL    </p>   </td>   <td>    <p>     TIPO DE FIXAÇÃO    </p>   </td>  </tr><tr><td>    <p>      Nand Flash    </p>   </td>   <td>    <p>     TE28F256P30T95 *,     <br>     S29GL256N11TFI01**, S29GL512N11TFI01**    </p>   </td>   <td>    <p>      De 32 a 256 Mbytes    </p>   </td>   <td>    <p>     Não se aplica    </p>   </td>   <td>    <p>     Removível com lacre      </p>   </td>  </tr><tr><td colspan="5">    <p>     Observação: Fabricante (*) Intel e (**) Spansion    </p>   </td>  </tr></table>
+<table>
+<tr><td>TIPO DE DISPOSITIVO</td><td>IDENTIFICAÇÃO</td><td>CAPACIDADE</td><td>RECEPTÁCULO ADICIONAL</td><td>TIPO DE FIXAÇÃO</td></tr>
+<tr><td>Nand Flash</td><td>TE28F256P30T95 *,<br>S29GL256N11TFI01**, S29GL512N11TFI01**</td><td>De 32 a 256 Mbytes</td><td>Não se aplica</td><td>Removível com lacre</td></tr>
+<tr><td colspan="5">Observação: Fabricante (*) Intel e (**) Spansion</td></tr>
+</table>
 
 10.6. PORTAS:
 
 10.6.1. PLACA CONTROLADORA FISCAL:
 
-<table><tr><td>    <p>     IDENT.    </p>   </td>   <td>    <p>     LOCAL    </p>   </td>   <td>    <p>     FUNÇÃO    </p>   </td>  </tr><tr><td>    <p>     CN1    </p>   </td>   <td>    <p>     INTERNO    </p>   </td>   <td>    <p>     DETECÇÃO DE ABERTURA DO GABINETE     </p>   </td>  </tr><tr><td>    <p>     CN2    </p>   </td>   <td>    <p>     EXTERNO    </p>   </td>   <td>    <p>     COMUNICAÇÃO SERIAL (FISCO)     </p>   </td>  </tr><tr><td>    <p>     CN3    </p>   </td>   <td>    <p>     EXTERNO    </p>   </td>   <td>    <p>     COMUNICAÇÃO SERIAL COM O COMPUTADOR     </p>   </td>  </tr><tr><td>    <p>     CN4    </p>   </td>   <td>    <p>     INTERNO    </p>   </td>   <td>    <p>     CONEXÃO SERIAL COM O MECANISMO IMPRESSOR     </p>   </td>  </tr><tr><td>    <p>     CN5    </p>   </td>   <td>    <p>     EXTERNO    </p>   </td>   <td>    <p>     COMUNICAÇÃO TIPO USB COM O COMPUTADOR     </p>   </td>  </tr><tr><td>    <p>     CN7    </p>   </td>   <td>    <p>     INTERNO    </p>   </td>   <td>    <p>     CONEXÃO COM MFD    </p>   </td>  </tr><tr><td>    <p>     CN8    </p>   </td>   <td>    <p>     INTERNO    </p>   </td>   <td>    <p>     CONEXÃO COM A MF    </p>   </td>  </tr><tr><td>    <p>     CN9    </p>   </td>   <td>    <p>     EXTERNO    </p>   </td>   <td>    <p>     ACIONAMENTO DA GAVETA    </p>   </td>  </tr><tr><td>    <p>     CN10    </p>   </td>   <td>    <p>     INTERNO    </p>   </td>   <td>    <p>     CHAVE DE FORÇA    </p>   </td>  </tr><tr><td>    <p>     JP1    </p>   </td>   <td>    <p>     INTERNO    </p>   </td>   <td>    <p>     ATIVAÇÃO/DESATIVAÇÃO DE MIT    </p>   </td>  </tr></table>
+| IDENT. | LOCAL | FUNÇÃO |
+| --- | --- | --- |
+| CN1 | INTERNO | DETECÇÃO DE ABERTURA DO GABINETE |
+| CN2 | EXTERNO | COMUNICAÇÃO SERIAL (FISCO) |
+| CN3 | EXTERNO | COMUNICAÇÃO SERIAL COM O COMPUTADOR |
+| CN4 | INTERNO | CONEXÃO SERIAL COM O MECANISMO IMPRESSOR |
+| CN5 | EXTERNO | COMUNICAÇÃO TIPO USB COM O COMPUTADOR |
+| CN7 | INTERNO | CONEXÃO COM MFD |
+| CN8 | INTERNO | CONEXÃO COM A MF |
+| CN9 | EXTERNO | ACIONAMENTO DA GAVETA |
+| CN10 | INTERNO | CHAVE DE FORÇA |
+| JP1 | INTERNO | ATIVAÇÃO/DESATIVAÇÃO DE MIT |
 
 10.6.2. PORTA DE COMUNICAÇÃO:
 
-<table><tr><td>    <p>     IDENT.    </p>   </td>   <td>    <p>     TIPO    </p>   </td>   <td>    <p>     FUNÇÃO    </p>   </td>  </tr><tr><td>    <p>     FISCO    </p>   </td>   <td>    <p>     DB-9 FÊMEA    </p>   </td>   <td>    <p>     COMUNICAÇÃO SERIAL (FISCO)    </p>   </td>  </tr><tr><td>    <p>     PC    </p>   </td>   <td>    <p>     DB-9 FÊMEA    </p>   </td>   <td>    <p>     COMUNICAÇÃO SERIAL (PC)    </p>   </td>  </tr><tr><td>    <p>     PC    </p>   </td>   <td>    <p>     USB    </p>   </td>   <td>    <p>     COMUNICAÇÃO SERIAL (PC)    </p>   </td>  </tr><tr><td>    <p>     GAVETA    </p>   </td>   <td>    <p>     RJ-11    </p>   </td>   <td>    <p>     ACIONAMENTO DA GAVETA    </p>   </td>  </tr></table>
+| IDENT. | TIPO | FUNÇÃO |
+| --- | --- | --- |
+| FISCO | DB-9 FÊMEA | COMUNICAÇÃO SERIAL (FISCO) |
+| PC | DB-9 FÊMEA | COMUNICAÇÃO SERIAL (PC) |
+| PC | USB | COMUNICAÇÃO SERIAL (PC) |
+| GAVETA | RJ-11 | ACIONAMENTO DA GAVETA |
 
 11\. DISPOSIÇÕES GERAIS:
 
-<table><tr><td>    <p>     11.1 - permite a impressão de cheque;    </p>    <p>     11.2 - permite a autenticação de documentos;    </p>    <p>     11.3 - o fabricante disponibiliza o programa  aplicativo SWMFD.EXE para leitura binária da MF, MFD e Software Básico,  através da porta serial;    </p>    <p>     11.4 - Sempre que ocorrer alteração no software  básico ou no hardware do equipamento, deverá ser solicitada análise de  revisão para o equipamento, nos termos do Protocolo ICMS 41/06;    </p>   </td>  </tr></table>
+11.1 - permite a impressão de cheque;
+
+11.2 - permite a autenticação de documentos;
+
+11.3 - o fabricante disponibiliza o programa aplicativo SWMFD.EXE para leitura binária da MF, MFD e Software Básico, através da porta serial;
+
+11.4 - Sempre que ocorrer alteração no software básico ou no hardware do equipamento, deverá ser solicitada análise de revisão para o equipamento, nos termos do Protocolo ICMS 41/06;
 
 12\. REPRESENTANTES DAS UNIDADES FEDERADAS SIGNATÁRIAS DOPROTOCOLO ICMS 41/06 INTEGRANTES DA EQUIPE DE ANÁLISE FUNCIONAL:
 
-<table><tr><td colspan="2">    <p>     COORDENADOR OPERACIONAL    </p>   </td>  </tr><tr><td>    <p>     NOME: Fernanda Bortolini    </p>   </td>   <td>    <p>     UF: ES    </p>   </td>  </tr><tr><td colspan="2">    <p>     DEMAIS INTEGRANTES DA EQUIPE DE ANÁLISE    </p>   </td>  </tr><tr><td>    <p>     NOME: Sergio Dias Pinetti    </p>   </td>   <td>    <p>     UF: SC    </p>   </td>  </tr><tr><td>    <p>     NOME: Marcos Antônio Araújo do Rio    </p>   </td>   <td>    <p>     UF: RS    </p>   </td>  </tr><tr><td>    <p>     NOME: José Galvone Scarpati Jr    </p>   </td>   <td>    <p>     UF: ES    </p>   </td>  </tr><tr><td>    <p>     NOME: Fernando Antônio Gegenheimer    </p>   </td>   <td>    <p>     UF: ES    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="2">COORDENADOR OPERACIONAL</td></tr>
+<tr><td>NOME: Fernanda Bortolini</td><td>UF: ES</td></tr>
+<tr><td colspan="2">DEMAIS INTEGRANTES DA EQUIPE DE ANÁLISE</td></tr>
+<tr><td>NOME: Sergio Dias Pinetti</td><td>UF: SC</td></tr>
+<tr><td>NOME: Marcos Antônio Araújo do Rio</td><td>UF: RS</td></tr>
+<tr><td>NOME: José Galvone Scarpati Jr</td><td>UF: ES</td></tr>
+<tr><td>NOME: Fernando Antônio Gegenheimer</td><td>UF: ES</td></tr>
+</table>
 
 13\. REPRESENTANTES DO FABRICANTE NA ANÁLISE FUNCIONAL:
 
-<table><tr><td>    <p>           </p><p></p>        <p>     NOME: Julius César Bueno da Rocha    </p>    <p>     RG 23.811.288-3 - SSP/SP    </p>    <p>     CARGO OU FUNÇÃO: Programador Pleno    </p>    <p>           </p><p></p>        <p>     NOME: Patrícia de Oliveira Soares    </p>    <p>     RG 18.206.567-4 - SSP/SP    </p>    <p>     CARGO OU FUNÇÃO: Gerente de Suporte Técnico    </p>    <p>     Vila Velha, 06 de junho de 2008.    </p>   </td>  </tr></table>
+NOME: Julius César Bueno da Rocha
+
+RG 23.811.288-3 - SSP/SP
+
+CARGO OU FUNÇÃO: Programador Pleno
+
+NOME: Patrícia de Oliveira Soares
+
+RG 18.206.567-4 - SSP/SP
+
+CARGO OU FUNÇÃO: Gerente de Suporte Técnico
+
+Vila Velha, 06 de junho de 2008.
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

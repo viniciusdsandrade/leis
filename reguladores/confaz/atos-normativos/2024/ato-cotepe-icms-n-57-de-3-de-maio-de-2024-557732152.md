@@ -29,7 +29,12 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>MATO GROSSO SO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/OPERAÇÕES INTERNAS/REMESSA INTERESTADUAL PARA ARMAZENAGEM</p></td>      <td rowspan="1" colspan="1"><p>29.316.596/0002- 04</p></td>      <td rowspan="1" colspan="1"><p>28.452.997-4</p></td>      <td rowspan="1" colspan="1"><p>INPASA AGROINDUSTRIAL S/A</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">MATO GROSSO SO SUL</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>3</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/OPERAÇÕES INTERNAS/REMESSA INTERESTADUAL PARA ARMAZENAGEM</td><td>29.316.596/0002- 04</td><td>28.452.997-4</td><td>INPASA AGROINDUSTRIAL S/A</td><td>1º.06.2023</td></tr>
+</table>
 
 ".
 
@@ -39,7 +44,12 @@ CONSIDERANDO as solicitações recebidas das Secretarias de Fazenda dos Estados 
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>MATO GROSSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>Importação, Transferência e Saídas</p></td>      <td rowspan="1" colspan="1"><p>50.878.908/0003-32</p></td>      <td rowspan="1" colspan="1"><p>14.049.821-4</p></td>      <td rowspan="1" colspan="1"><p>FS COMERCIALIZAÇÃO DE ETANOL LTDA.</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">MATO GROSSO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>6</td><td>MT</td><td>EAC</td><td>Importação, Transferência e Saídas</td><td>50.878.908/0003-32</td><td>14.049.821-4</td><td>FS COMERCIALIZAÇÃO DE ETANOL LTDA.</td><td>1º.06.2023</td></tr>
+</table>
 
 ".
 

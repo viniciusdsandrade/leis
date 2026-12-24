@@ -41,6 +41,13 @@ GERALDO JOSÉ DA CAMARA FERREIRA DE MELO FILHO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Anexo I - Metas Globais para o 10º Ciclo de Avaliação de Desempenho Institucional - 01/05/2020 a 30/04/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Diretoria</p></td>      <td rowspan="1" colspan="1"><p>Meta 10º Ciclo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de famílias com novo crédito instalação da Reforma Agrária concedido</p></td>      <td rowspan="1" colspan="1"><p>Família</p></td>      <td rowspan="1" colspan="1"><p>DD</p></td>      <td rowspan="1" colspan="1"><p>21.540</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de atualizações cadastrais realizadas no SNCR</p></td>      <td rowspan="1" colspan="1"><p>Imóvel</p></td>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>474.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de documentos expedidos para Titulação, Concessão e Destinação de Imóveis Rurais em Projetos de Assentamento</p></td>      <td rowspan="1" colspan="1"><p>documento expedido</p></td>      <td rowspan="1" colspan="1"><p>DD</p></td>      <td rowspan="1" colspan="1"><p>50.242</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Anexo I - Metas Globais para o 10º Ciclo de Avaliação de Desempenho Institucional - 01/05/2020 a 30/04/2021</td></tr>
+<tr><td>Descrição</td><td>Unidade</td><td>Diretoria</td><td>Meta 10º Ciclo</td></tr>
+<tr><td>Número de famílias com novo crédito instalação da Reforma Agrária concedido</td><td>Família</td><td>DD</td><td>21.540</td></tr>
+<tr><td>Número de atualizações cadastrais realizadas no SNCR</td><td>Imóvel</td><td>DF</td><td>474.000</td></tr>
+<tr><td>Número de documentos expedidos para Titulação, Concessão e Destinação de Imóveis Rurais em Projetos de Assentamento</td><td>documento expedido</td><td>DD</td><td>50.242</td></tr>
+</table>
 
 Obs.: As Metas para os Indicadores Globais foram definidas mediante comparação entre os valores estabelecidos na proposta da LOA 2020, em relação ao limite inferior da faixa estabelecida a partir da média de execução 2016-2019, com peso 2 para 2019, que desconta no cálculo o desvio-padrão ou até 25% da média verificada, prevalecendo o que for menor.

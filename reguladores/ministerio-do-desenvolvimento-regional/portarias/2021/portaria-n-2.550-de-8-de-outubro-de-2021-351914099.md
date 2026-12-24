@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Casa Nova</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>152</p></td>      <td rowspan="1" colspan="1"><p>23/09/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.013289/2021-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Lajedinho</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>136</p></td>      <td rowspan="1" colspan="1"><p>08/09/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.013261/2021-70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Vitória da Conquista</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>21.362</p></td>      <td rowspan="1" colspan="1"><p>03/09/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.013293/2021-75</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Casa Nova | Estiagem - 1.4.1.1.0 | 152 | 23/09/2021 | 59051.013289/2021-15 |
+| BA | Lajedinho | Estiagem - 1.4.1.1.0 | 136 | 08/09/2021 | 59051.013261/2021-70 |
+| BA | Vitória da Conquista | Estiagem - 1.4.1.1.0 | 21.362 | 03/09/2021 | 59051.013293/2021-75 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -157,7 +157,26 @@ Unidade: Serviço de Apoio às Micro e Pequenas Empresas
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Especificação</p></td><td><p>Valor</p></td></tr><tr><td><p>1000.00.00</p></td><td><p>Receitas Correntes</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1200.00.00</p></td><td><p>Receitas de Contribuições</p></td><td><p></p></td></tr><tr><td><p>1210.00.00</p></td><td><p>Contribuições Sociais</p></td><td><p></p></td></tr><tr><td><p>1210.99.00</p></td><td><p>Outras Contribuições Sociais</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1300.00.00</p></td><td><p>Receita Patrimonial</p></td><td><p></p></td></tr><tr><td><p>1320.00.00</p></td><td><p>Receita de Valores Mobiliários</p></td><td><p></p></td></tr><tr><td><p>1325.00.00</p></td><td><p>Remuneração de Depósitos Bancários - Sebrae</p></td><td><p></p></td></tr><tr><td><p>1325.00.00</p></td><td><p>Remuneração de Depósitos Bancários - Convênios</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1700.00.00</p></td><td><p>Transferências Correntes</p></td><td><p></p></td></tr><tr><td><p>1720.00.00</p></td><td><p>Transferências Intergovernamentais</p></td><td><p></p></td></tr><tr><td><p>1721.00.00</p></td><td><p>Transferências da União</p></td><td><p></p></td></tr><tr><td><p>1760.00.00</p></td><td><p>Transferências de Convênios</p></td><td><p></p></td></tr><tr><td><p>1764.00.00</p></td><td><p>Transferências de Convênios de Instituições Privadas</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1990.00.00</p></td><td><p>Receitas Diversas</p></td><td><p></p></td></tr><tr><td><p>1990.99.00</p></td><td><p>Outras Receitas</p></td><td><p></p></td></tr><tr><td><p>1990.99.01</p></td><td><p>Saldos de Exercícios Anteriores - Recursos Próprios</p></td><td><p></p></td></tr><tr><td><p>1990.99.01</p></td><td><p>Saldos de Exercícios Anteriores - Transferências Intergovernamentais</p></td><td><p></p></td></tr><tr><td><p>1990.99.02</p></td><td><p>Saldos de Exercícios Anteriores - Recursos de Convênios</p></td><td><p></p></td></tr></table>
+| Código | Especificação | Valor |
+| --- | --- | --- |
+| 1000.00.00 | Receitas Correntes |  |
+| 1200.00.00 | Receitas de Contribuições |  |
+| 1210.00.00 | Contribuições Sociais |  |
+| 1210.99.00 | Outras Contribuições Sociais |  |
+| 1300.00.00 | Receita Patrimonial |  |
+| 1320.00.00 | Receita de Valores Mobiliários |  |
+| 1325.00.00 | Remuneração de Depósitos Bancários - Sebrae |  |
+| 1325.00.00 | Remuneração de Depósitos Bancários - Convênios |  |
+| 1700.00.00 | Transferências Correntes |  |
+| 1720.00.00 | Transferências Intergovernamentais |  |
+| 1721.00.00 | Transferências da União |  |
+| 1760.00.00 | Transferências de Convênios |  |
+| 1764.00.00 | Transferências de Convênios de Instituições Privadas |  |
+| 1990.00.00 | Receitas Diversas |  |
+| 1990.99.00 | Outras Receitas |  |
+| 1990.99.01 | Saldos de Exercícios Anteriores - Recursos Próprios |  |
+| 1990.99.01 | Saldos de Exercícios Anteriores - Transferências Intergovernamentais |  |
+| 1990.99.02 | Saldos de Exercícios Anteriores - Recursos de Convênios |  |
 
 2\. Detalhamento das Despesas por Programa Orçamentário
 
@@ -173,7 +192,14 @@ Subfunção: (122) - Administração Geral
 
 Programa: (2810) - Programa de Gestão e Ações Administrativas
 
-<table><tr></tr><tr><td><p>OBJETIVO GERAL</p></td></tr><tr><td><p>Propiciar infraestrutura adequada para o desenvolvimento das atividades e viabilizar a eficiência, eficácia e efetividade aos sistemas de gerenciamento interno do Sebrae.</p></td></tr><tr><td></td></tr><tr><td><p>AÇÃO</p></td><td><p>TÍTULO</p></td><td><p>OBJETIVOS ESPECÍFICOS</p></td><td><p>META</p></td><td><p>GRUPO DE NATUREZA DA DESPESA</p></td><td><p>VALOR (R$ 1,00)</p></td></tr><tr><td><p>2811</p></td><td><p>Ações administrativas e de gestão do Sebrae.</p></td><td><p>---</p></td><td><p>---</p></td><td><p>Pessoal</p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Custeio e Serviços</p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Tributos e Operações financeiras</p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Total</p></td><td><p></p></td></tr></table>
+| OBJETIVO GERAL |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Propiciar infraestrutura adequada para o desenvolvimento das atividades e viabilizar a eficiência, eficácia e efetividade aos sistemas de gerenciamento interno do Sebrae. |  |  |  |  |  |
+| AÇÃO | TÍTULO | OBJETIVOS ESPECÍFICOS | META | GRUPO DE NATUREZA DA DESPESA | VALOR (R$ 1,00) |
+| 2811 | Ações administrativas e de gestão do Sebrae. | --- | --- | Pessoal |  |
+|  |  |  |  | Custeio e Serviços |  |
+|  |  |  |  | Tributos e Operações financeiras |  |
+|  |  |  |  | Total |  |
 
 2.2. Investimentos
 
@@ -187,7 +213,13 @@ Subfunção: (122) - Administração Geral
 
 Programa: (2820) - Investimentos
 
-<table><tr></tr><tr><td><p>OBJETIVO GERAL</p></td></tr><tr><td><p>Propiciar infraestrutura adequada para o desenvolvimento das atividades e viabilizar a eficiência, eficácia e efetividade aos sistemas de gerenciamento interno do Sebrae.</p></td></tr><tr><td></td></tr><tr><td><p>AÇÃO</p></td><td><p>TÍTULO</p></td><td><p>OBJETIVOS ESPECÍFICOS</p></td><td><p>META</p></td><td><p>GRUPO DE NATUREZA DA DESPESA</p></td><td><p>VALOR (R$ 1,00)</p></td></tr><tr><td><p>2821</p></td><td><p>Investimentos</p></td><td><p>---</p></td><td><p>---</p></td><td><p>Máquinas e Equipamentos</p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Direito de Uso de<em>Software</em></p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Total</p></td><td><p></p></td></tr></table>
+| OBJETIVO GERAL |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Propiciar infraestrutura adequada para o desenvolvimento das atividades e viabilizar a eficiência, eficácia e efetividade aos sistemas de gerenciamento interno do Sebrae. |  |  |  |  |  |
+| AÇÃO | TÍTULO | OBJETIVOS ESPECÍFICOS | META | GRUPO DE NATUREZA DA DESPESA | VALOR (R$ 1,00) |
+| 2821 | Investimentos | --- | --- | Máquinas e Equipamentos |  |
+|  |  |  |  | Direito de Uso de*Software* |  |
+|  |  |  |  | Total |  |
 
 2.3. Programa de Promoção do Desenvolvimento de Micro e Pequena Empresa
 
@@ -201,9 +233,21 @@ Subfunção: (691) - Promoção Comercial
 
 Programa: (2047) - Programa de Simplificação da Vida da Empresa e do Cidadão: Bem Mais Simples
 
-<table><tr></tr><tr><td><p>OBJETIVO GERAL</p></td></tr><tr><td><p>Promover o acesso das MPEs a mercados, especialmente os de compras públicas e exportação, e no acesso à inovação, à tecnologia, à capacitação e ao crédito.</p></td></tr><tr><td><p>AÇÃO</p></td><td><p>TÍTULO</p></td><td><p>OBJETIVOS ESPECÍFICOS</p></td><td><p>INDICADORES / METAS</p></td></tr><tr><td><p>2047</p></td><td><p>Ações de Promoção do Desenvolvimento de Micro e Pequena Empresa</p></td><td><p>---</p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td><p></p></td></tr><tr><td></td><td></td><td><p>---</p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td><p></p></td></tr></table>
+| OBJETIVO GERAL |  |  |  |
+| --- | --- | --- | --- |
+| Promover o acesso das MPEs a mercados, especialmente os de compras públicas e exportação, e no acesso à inovação, à tecnologia, à capacitação e ao crédito. |  |  |  |
+| AÇÃO | TÍTULO | OBJETIVOS ESPECÍFICOS | INDICADORES / METAS |
+| 2047 | Ações de Promoção do Desenvolvimento de Micro e Pequena Empresa | --- |  |
+|  |  | --- |  |
 
-<table><tr></tr><tr><td><p>OBJETIVO GERAL</p></td></tr><tr><td><p>Promover o acesso das MPEs a mercados, especialmente os de compras públicas e exportação, e no acesso à inovação, à tecnologia, à capacitação e ao crédito.</p></td></tr><tr><td><p>AÇÃO</p></td><td><p>TÍTULO</p></td><td><p>GRUPO DE NATUREZA DA DESPESA</p></td><td><p>VALOR</p><p>(R$ 1,00)</p></td></tr><tr><td><p>2047</p></td><td><p>Ações de Promoção do Desenvolvimento de Micro e Pequena Empresa</p></td><td><p>Pessoal</p></td><td><p></p></td></tr><tr><td></td><td></td><td><p>Custeio e Serviços</p></td><td><p></p></td></tr><tr><td></td><td></td><td><p>Tributos e Operações Financeiras</p></td><td><p></p></td></tr><tr><td></td><td></td><td><p>Total</p></td><td><p></p></td></tr></table>
+| OBJETIVO GERAL |  |  |  |
+| --- | --- | --- | --- |
+| Promover o acesso das MPEs a mercados, especialmente os de compras públicas e exportação, e no acesso à inovação, à tecnologia, à capacitação e ao crédito. |  |  |  |
+| AÇÃO | TÍTULO | GRUPO DE NATUREZA DA DESPESA | VALOR<br>(R$ 1,00) |
+| 2047 | Ações de Promoção do Desenvolvimento de Micro e Pequena Empresa | Pessoal |  |
+|  |  | Custeio e Serviços |  |
+|  |  | Tributos e Operações Financeiras |  |
+|  |  | Total |  |
 
 2.4. Reservas e Provisões
 
@@ -217,7 +261,14 @@ Subfunção: (999) - Reserva de Contingência e Provisões
 
 Programa: (2840) - Reserva de Contingência e Provisões
 
-<table><tr></tr><tr><td><p>OBJETIVO GERAL</p></td></tr><tr><td><p>Garantir reserva de recursos que permita ao SEBRAE planejar ações de longo prazo, bem como a viabilidade financeira da entidade, tendo em vista as incertezas decorrentes de processos jurídicos e do cenário econômico mundial.</p></td></tr><tr><td></td></tr><tr><td><p>AÇÃO</p></td><td><p>TÍTULO</p></td><td><p>OBJETIVOS ESPECÍFICOS</p></td><td><p>META</p></td><td><p>GRUPO DE NATUREZA DA DESPESA</p></td><td><p>VALOR (R$ 1,00)</p></td></tr><tr><td><p>2841</p></td><td><p>Reserva de recursos</p></td><td><p>---</p></td><td><p>---</p></td><td><p>Reserva de Contingência</p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Provisão da Taxa de Administração</p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Reserva para Contingências Jurídicas</p></td><td><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Total</p></td><td><p></p></td></tr></table>
+| OBJETIVO GERAL |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Garantir reserva de recursos que permita ao SEBRAE planejar ações de longo prazo, bem como a viabilidade financeira da entidade, tendo em vista as incertezas decorrentes de processos jurídicos e do cenário econômico mundial. |  |  |  |  |  |
+| AÇÃO | TÍTULO | OBJETIVOS ESPECÍFICOS | META | GRUPO DE NATUREZA DA DESPESA | VALOR (R$ 1,00) |
+| 2841 | Reserva de recursos | --- | --- | Reserva de Contingência |  |
+|  |  |  |  | Provisão da Taxa de Administração |  |
+|  |  |  |  | Reserva para Contingências Jurídicas |  |
+|  |  |  |  | Total |  |
 
 3\. Síntese de Despesa por Função, Subfunção e Programa
 
@@ -227,7 +278,13 @@ Unidade: Serviço de Apoio às Micro e Pequenas Empresas
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Função</p></td><td><p>Subfunção</p></td><td><p>Programa</p></td><td><p>Valor</p></td></tr><tr><td><p>4</p></td><td><p>122</p></td><td><p>Programa: (2810) - Programa de Gestão e Ações Administrativas (PAA)</p></td><td><p></p></td></tr><tr><td><p>4</p></td><td><p>122</p></td><td><p>Programa: (2820) - Investimento</p></td><td><p></p></td></tr><tr><td><p>23</p></td><td><p>691</p></td><td><p>Programa: (2047) - Programa de Simplificação da Vida da Empresa e do Cidadão: Bem Mais Simples</p></td><td><p></p></td></tr><tr><td><p>99</p></td><td><p>999</p></td><td><p>Programa: (2840) - Reservas de Contingência e Provisões</p></td><td><p></p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td></tr></table>
+| Função | Subfunção | Programa | Valor |
+| --- | --- | --- | --- |
+| 4 | 122 | Programa: (2810) - Programa de Gestão e Ações Administrativas (PAA) |  |
+| 4 | 122 | Programa: (2820) - Investimento |  |
+| 23 | 691 | Programa: (2047) - Programa de Simplificação da Vida da Empresa e do Cidadão: Bem Mais Simples |  |
+| 99 | 999 | Programa: (2840) - Reservas de Contingência e Provisões |  |
+| TOTAL |  |  |  |
 
 4\. Grupo de Natureza de Despesa
 
@@ -237,7 +294,16 @@ Unidade: Serviço de Apoio às Micro e Pequenas Empresas
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>ID</p></td><td><p>Grupo de Despesa</p></td><td><p>Valor</p></td></tr><tr><td><p>1</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p></p></td></tr><tr><td><p>2</p></td><td><p>Juros e Encargos da Dívida</p></td><td><p></p></td></tr><tr><td><p>3</p></td><td><p>Outras Despesas Correntes</p></td><td><p></p></td></tr><tr><td><p>4</p></td><td><p>Investimentos</p></td><td><p></p></td></tr><tr><td><p>5</p></td><td><p>Inversões Financeiras</p></td><td><p></p></td></tr><tr><td><p>6</p></td><td><p>Amortização da Dívida</p></td><td><p></p></td></tr><tr><td><p>7</p></td><td><p>Reservas e Provisões</p></td><td><p></p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td></tr></table>
+| ID | Grupo de Despesa | Valor |
+| --- | --- | --- |
+| 1 | Pessoal e Encargos Sociais |  |
+| 2 | Juros e Encargos da Dívida |  |
+| 3 | Outras Despesas Correntes |  |
+| 4 | Investimentos |  |
+| 5 | Inversões Financeiras |  |
+| 6 | Amortização da Dívida |  |
+| 7 | Reservas e Provisões |  |
+| TOTAL |  |  |
 
 5\. Demonstrativo da Receita e da Despesa segundo as Categorias Econômicas
 
@@ -247,9 +313,20 @@ Unidade: Serviço de Apoio às Micro e Pequenas Empresas
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>RECEITA</p></td><td><p>DESPESA</p></td></tr><tr><td><p>Especificações</p></td><td><p>Parcial</p></td><td><p>Valor</p></td><td><p>Especificações</p></td><td><p>Parcial</p></td><td><p>Valor</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>-</p></td><td><p></p></td><td><p>Despesas Correntes</p></td><td><p>-</p></td><td><p></p></td></tr><tr><td><p>Déficit Corrente</p></td><td><p>-</p></td><td><p></p></td><td><p>Superávit Corrente</p></td><td><p>-</p></td><td><p></p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>-</p></td><td><p></p></td><td><p>Despesas de Capital</p></td><td><p>-</p></td><td><p></p></td></tr><tr><td><p>TOTAL</p></td><td><p>-</p></td><td><p></p></td><td><p>TOTAL</p></td><td><p>-</p></td><td><p></p></td></tr></table>
+| RECEITA | DESPESA |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Especificações | Parcial | Valor | Especificações | Parcial | Valor |
+| Receitas Correntes | - |  | Despesas Correntes | - |  |
+| Déficit Corrente | - |  | Superávit Corrente | - |  |
+| Receitas de Capital | - |  | Despesas de Capital | - |  |
+| TOTAL | - |  | TOTAL | - |  |
 
-<table><tr></tr><tr><td><p>RESUMO</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p></p></td><td><p>Despesas Correntes</p></td><td><p></p></td></tr><tr><td><p>Déficit Corrente</p></td><td><p></p></td><td><p>Superávit Corrente</p></td><td><p></p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p></p></td><td><p>Despesas de Capital</p></td><td><p></p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>TOTAL</p></td><td><p></p></td></tr></table>
+| RESUMO |  |
+| --- | --- |
+| Receitas Correntes | Despesas Correntes |
+| Déficit Corrente | Superávit Corrente |
+| Receitas de Capital | Despesas de Capital |
+| TOTAL | TOTAL |
 
 6\. Quadro Resumo de Receita e Despesa
 
@@ -259,7 +336,18 @@ Unidade: Serviço de Apoio às Micro e Pequenas Empresas
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>RECEITA</p></td><td><p>DESPESA</p></td></tr><tr><td><p>Especificações</p></td><td><p>Valor</p></td><td><p>Especificações</p></td><td><p>Valor</p></td></tr><tr><td><p>Receitas de Contribuição Social</p></td><td><p></p></td><td><p>Pessoal</p></td><td><p></p></td></tr><tr><td><p>Receitas de Transferências Intergovernamentais</p></td><td><p></p></td><td><p>Custeio e Serviços</p></td><td><p></p></td></tr><tr><td><p>Receitas de Aplicações Financeiras</p></td><td><p></p></td><td><p>Tributos e Operações Financeiras</p></td><td><p></p></td></tr><tr><td><p>Saldo de Exercício Anterior - Recursos Próprios</p></td><td><p></p></td><td></td><td></td></tr><tr><td><p>Saldo de Exercício Anterior - Transferências Intergovernamentais</p></td><td><p></p></td><td></td><td></td></tr><tr><td><p>Receitas de Transferências de Convênios</p></td><td><p></p></td><td><p>Investimentos</p></td><td><p></p></td></tr><tr><td><p>Receitas de Aplicações Financeiras de Convênios</p></td><td><p></p></td><td><p>Reservas e Provisões</p></td><td><p></p></td></tr><tr><td><p>Saldo de Exercício Anterior - Convênios</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>TOTAL</p></td><td><p></p></td></tr></table>
+| RECEITA | DESPESA |  |  |
+| --- | --- | --- | --- |
+| Especificações | Valor | Especificações | Valor |
+| Receitas de Contribuição Social |  | Pessoal |  |
+| Receitas de Transferências Intergovernamentais |  | Custeio e Serviços |  |
+| Receitas de Aplicações Financeiras |  | Tributos e Operações Financeiras |  |
+| Saldo de Exercício Anterior - Recursos Próprios |  |  |  |
+| Saldo de Exercício Anterior - Transferências Intergovernamentais |  |  |  |
+| Receitas de Transferências de Convênios |  | Investimentos |  |
+| Receitas de Aplicações Financeiras de Convênios |  | Reservas e Provisões |  |
+| Saldo de Exercício Anterior - Convênios |  |  |  |
+| TOTAL |  | TOTAL |  |
 
 7\. Cronograma de Desembolso Orçamentário
 
@@ -269,8 +357,40 @@ Unidade: Serviço de Apoio às Micro e Pequenas Empresas
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p></p></td><td><p>Receita Estimada</p></td><td><p>Desembolso Estimado</p></td><td><p>Saldo</p></td></tr><tr><td><p>Saldo</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Janeiro</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Fevereiro</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Março</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Abril</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Maio</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Junho</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Julho</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Agosto</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Setembro</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Outubro</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Novembro</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Dezembro</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+|  | Receita Estimada | Desembolso Estimado | Saldo |
+| --- | --- | --- | --- |
+| Saldo |  |  |  |
+| Janeiro |  |  |  |
+| Fevereiro |  |  |  |
+| Março |  |  |  |
+| Abril |  |  |  |
+| Maio |  |  |  |
+| Junho |  |  |  |
+| Julho |  |  |  |
+| Agosto |  |  |  |
+| Setembro |  |  |  |
+| Outubro |  |  |  |
+| Novembro |  |  |  |
+| Dezembro |  |  |  |
+| TOTAL |  |  |  |
 
 8\. Detalhamento da composição de despesas do Sistema Sebrae, em conformidade com o especificado no Decreto nº 99.570, de 09 de outubro de 1990.
 
-<table><tr></tr><tr><td><p>Recursos aplicados nos Estados e Distrito Federal</p></td><td><p>Valor previsto</p></td><td><p>% do valor arrecadado</p></td></tr><tr><td><p>Especificar transferências (por UF)</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Especificar Investimentos 1</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Total2</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>1 A metade dos recursos deverá ser destinada à modernização das empresas, em especial as tecnologicamente dinâmicas com preferência às localizadas em áreas de parques tecnológicos.</p><p>2Valor total deverá corresponder a 45% dos recursos arrecadados, sendo metade proporcional ao Imposto sobre Circulação de Mercadorias e Serviços (ICMS) e o restante proporcional ao número de habitantes da respectiva unidade federativa.</p></td></tr><tr><td><p>Recursos aplicados em Políticas e Diretrizes estabelecidas pelo Conselho Deliberativo do Sebrae</p></td><td><p>Valor previsto</p></td><td><p>% do valor arrecadado</p></td></tr><tr><td><p>Especificar políticas</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Especificar investimentos3</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Total4</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3 A metade dos recursos deverá ser destinada à modernização das empresas, em especial as tecnologicamente dinâmicas com preferência às localizadas em áreas de parques tecnológicos</p><p>4Valor total deverá corresponder a 45% dos recursos arrecadados</p></td></tr><tr><td><p>Recursos utilizados para despesas de custeio dos Sebraes Estaduais</p></td><td><p>Valor previsto</p></td><td><p>% do valor arrecadado</p></td></tr><tr><td><p>Pessoal, Encargos e Benefícios</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Demais Despesas Operacionais</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Serviços Profissionais e Contratados</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Encargos Diversos</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Total5</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>5 Valor total deverá corresponder a 5% dos recursos arrecadados (3% distribuídos igualmente entre os Sebrae e 2% distribuídos de acordo com a arrecadação do ICMS na respectiva unidade federativa)</p></td></tr></table>
+| Recursos aplicados nos Estados e Distrito Federal | Valor previsto | % do valor arrecadado |
+| --- | --- | --- |
+| Especificar transferências (por UF) |  |  |
+| Especificar Investimentos 1 |  |  |
+| Total2 |  |  |
+| 1 A metade dos recursos deverá ser destinada à modernização das empresas, em especial as tecnologicamente dinâmicas com preferência às localizadas em áreas de parques tecnológicos.<br>2Valor total deverá corresponder a 45% dos recursos arrecadados, sendo metade proporcional ao Imposto sobre Circulação de Mercadorias e Serviços (ICMS) e o restante proporcional ao número de habitantes da respectiva unidade federativa. |  |  |
+| Recursos aplicados em Políticas e Diretrizes estabelecidas pelo Conselho Deliberativo do Sebrae | Valor previsto | % do valor arrecadado |
+| Especificar políticas |  |  |
+| Especificar investimentos3 |  |  |
+| Total4 |  |  |
+| 3 A metade dos recursos deverá ser destinada à modernização das empresas, em especial as tecnologicamente dinâmicas com preferência às localizadas em áreas de parques tecnológicos<br>4Valor total deverá corresponder a 45% dos recursos arrecadados |  |  |
+| Recursos utilizados para despesas de custeio dos Sebraes Estaduais | Valor previsto | % do valor arrecadado |
+| Pessoal, Encargos e Benefícios |  |  |
+| Demais Despesas Operacionais |  |  |
+| Serviços Profissionais e Contratados |  |  |
+| Encargos Diversos |  |  |
+| Total5 |  |  |
+| 5 Valor total deverá corresponder a 5% dos recursos arrecadados (3% distribuídos igualmente entre os Sebrae e 2% distribuídos de acordo com a arrecadação do ICMS na respectiva unidade federativa) |  |  |

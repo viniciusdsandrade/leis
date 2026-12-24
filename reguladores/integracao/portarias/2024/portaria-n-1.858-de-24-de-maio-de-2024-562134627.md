@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Guajará</p></td>      <td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>08/03/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033490/2024-53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Parintins</p></td>      <td rowspan="1" colspan="1"><p>Liberação de produtos químicos nos sistemas de água potável - 2.2.2.1.0</p></td>      <td rowspan="1" colspan="1"><p>057</p></td>      <td rowspan="1" colspan="1"><p>15/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033849/2024-92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Maracanã</p></td>      <td rowspan="1" colspan="1"><p>Erosão Costeira/Marinha - 1.1.4.1.0</p></td>      <td rowspan="1" colspan="1"><p>034</p></td>      <td rowspan="1" colspan="1"><p>28/03/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.031647/2024-14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Muaná</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>028</p></td>      <td rowspan="1" colspan="1"><p>15/04/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033289/2024-76</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Guajará | Inundações - 1.2.1.0.0 | 36 | 08/03/2024 | 59051.033490/2024-53 |
+| AM | Parintins | Liberação de produtos químicos nos sistemas de água potável - 2.2.2.1.0 | 057 | 15/05/2024 | 59051.033849/2024-92 |
+| PA | Maracanã | Erosão Costeira/Marinha - 1.1.4.1.0 | 034 | 28/03/2024 | 59051.031647/2024-14 |
+| PA | Muaná | Chuvas Intensas - 1.3.2.1.4 | 028 | 15/04/2024 | 59051.033289/2024-76 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

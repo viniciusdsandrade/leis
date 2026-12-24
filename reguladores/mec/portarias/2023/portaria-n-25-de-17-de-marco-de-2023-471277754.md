@@ -33,4 +33,6 @@ HELENA MARIA SANTANA SAMPAIO ANDERY
 
 (RENOVAÇÃO DE RECONHECIMENTO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202014085</p></td>      <td rowspan="1" colspan="1"><p>DIREITO (Bacharelado)</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>UNIVERSIDADE FEDERAL DA PARAÍBA</p></td>      <td rowspan="1" colspan="1"><p>UNIVERSIDADE FEDERAL DA PARAÍBA</p></td>      <td rowspan="1" colspan="1"><p>Rua Barão Adauto Lúcio, 24 - Departamento de Ciências Jurídicas - Tibiri II - Santa Rita/PB</p></td>     </tr>    </tbody>   </table>
+| Nº de ordem | Registro e-MEC | Curso | Nº vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202014085 | DIREITO (Bacharelado) | 200 | UNIVERSIDADE FEDERAL DA PARAÍBA | UNIVERSIDADE FEDERAL DA PARAÍBA | Rua Barão Adauto Lúcio, 24 - Departamento de Ciências Jurídicas - Tibiri II - Santa Rita/PB |

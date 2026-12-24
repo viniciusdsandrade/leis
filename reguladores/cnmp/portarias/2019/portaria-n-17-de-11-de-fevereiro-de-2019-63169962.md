@@ -35,6 +35,19 @@ CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2019
 
 PESSOAL E ENCARGOS SOCIAIS / OUTRAS DESPESAS CORRENTES E DE CAPITAL
 
-<table><tr></tr><tr><td><p>MÊS</p></td><td><p>PESSOAL E ENCARGOS SOCIAIS</p></td><td><p>OUTRAS DESPESAS CORRENTES E CAPITAL</p></td></tr><tr><td><p>ATÉ JANEIRO</p></td><td><p>4.040.000</p></td><td><p>2.450.000</p></td></tr><tr><td><p>ATÉ FEVEREIRO</p></td><td><p>8.540.000</p></td><td><p>6.382.000</p></td></tr><tr><td><p>ATÉ MARÇO</p></td><td><p>13.040.000</p></td><td><p>10.314.000</p></td></tr><tr><td><p>ATÉ ABRIL</p></td><td><p>17.540.000</p></td><td><p>14.246.000</p></td></tr><tr><td><p>ATÉ MAIO</p></td><td><p>22.040.000</p></td><td><p>18.178.000</p></td></tr><tr><td><p>ATÉ JUNHO</p></td><td><p>28.790.000</p></td><td><p>22.110.000</p></td></tr><tr><td><p>ATÉ JULHO</p></td><td><p>33.290.000</p></td><td><p>26.042.000</p></td></tr><tr><td><p>ATÉ AGOSTO</p></td><td><p>37.790.000</p></td><td><p>29.974.000</p></td></tr><tr><td><p>ATÉ SETEMBRO</p></td><td><p>42.290.000</p></td><td><p>33.906.000</p></td></tr><tr><td><p>ATÉ OUTUBRO</p></td><td><p>46.790.000</p></td><td><p>37.838.000</p></td></tr><tr><td><p>ATÉ NOVEMBRO</p></td><td><p>51.290.000</p></td><td><p>41.770.000</p></td></tr><tr><td><p>ATÉ DEZEMBRO</p></td><td><p>52.270.445</p></td><td><p>45.703.568</p></td></tr></table>
+| MÊS | PESSOAL E ENCARGOS SOCIAIS | OUTRAS DESPESAS CORRENTES E CAPITAL |
+| --- | --- | --- |
+| ATÉ JANEIRO | 4.040.000 | 2.450.000 |
+| ATÉ FEVEREIRO | 8.540.000 | 6.382.000 |
+| ATÉ MARÇO | 13.040.000 | 10.314.000 |
+| ATÉ ABRIL | 17.540.000 | 14.246.000 |
+| ATÉ MAIO | 22.040.000 | 18.178.000 |
+| ATÉ JUNHO | 28.790.000 | 22.110.000 |
+| ATÉ JULHO | 33.290.000 | 26.042.000 |
+| ATÉ AGOSTO | 37.790.000 | 29.974.000 |
+| ATÉ SETEMBRO | 42.290.000 | 33.906.000 |
+| ATÉ OUTUBRO | 46.790.000 | 37.838.000 |
+| ATÉ NOVEMBRO | 51.290.000 | 41.770.000 |
+| ATÉ DEZEMBRO | 52.270.445 | 45.703.568 |
 
 Nota: Esta programação poderá sofrer alterações, em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores. Limitação e recomposição de limitação de empenho e/ou créditos adicionais.

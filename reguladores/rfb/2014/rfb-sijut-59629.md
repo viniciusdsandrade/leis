@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59629/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59629/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59629"
-sha256_texto: "c59959e78dcd3bbec1d90c1603d15963ee7e3e51bdca803fb097cc5879a14975"
+sha256_texto: "dd2afdfeb1b9c140246343298e0f5de36f7125d88414e9dd7e9c7312107683eb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 321, de 19 de dezembro de 2014
@@ -25,7 +25,10 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 **Artigo 1º** – Autorizar o fornecimento de 10.320 (dez mil, trezentos e vinte) selos de controle de IPI, cor amarelo, tipo Uísque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa AURORA BEBIDAS E ALIMENTOS FINOS LTDA, CNPJ 61.296.646/0001-52, para os produtos e quantidades abaixo informados:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Total  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THE  			FAMOUS GROUSE</p>  		</td>  		<td>  			<p>792  			cx com 12 garrafas de 1.000 ml</p>  		</td>  		<td>  			<p>9.504</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>THE  			MACALLAN SIENNA</p>  		</td>  		<td>  			<p>136  			cx com 6 garrafas de 700 ml</p>  		</td>  		<td>  			<p>816</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Total de Unidades |
+| --- | --- | --- |
+| THE FAMOUS GROUSE | 792 cx com 12 garrafas de 1.000 ml | 9.504 |
+| THE MACALLAN SIENNA | 136 cx com 6 garrafas de 700 ml | 816 |
 
 **Art. 2º** O presente Ato Declaratórios Executivo entra em vigor na data de sua publicação.
 

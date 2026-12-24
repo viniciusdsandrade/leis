@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63564/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63564/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63564"
-sha256_texto: "033c2ebd17515540d3275eef5aa1a88e6497fa4e47dda308f764461e51b278f4"
+sha256_texto: "acc27490cd46ba2365ba31a38c7c23c8040712840a697ca5657314850c4b390d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 333, de 28 de abril de 2015
@@ -43,4 +43,5 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>02.879.010/0001-74</p>  		</td>  		<td>  			<p>44.115.236/0001-49</p>  		</td>  		<td>  			<p>46.906.624/0001-73</p>  		</td>  	</tr>  </table>
+| 02.879.010/0001-74 | 44.115.236/0001-49 | 46.906.624/0001-73 |
+| --- | --- | --- |

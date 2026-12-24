@@ -33,11 +33,19 @@ Considerando que a autoridade máxima do órgão ou da entidade poderá, dentro 
 
 Anexo I da Portaria nº 2, de 4 de janeiro de 2017 (ATUAL)
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO- FUNÇÃO</p></td><td><p>DENOMINAÇÃO CARGO</p></td><td><p>DAS/FG/FCPE</p></td></tr><tr><td><p>DIRETORIA DE PLANEJAMENTO E ARTICULAÇÃO INSTITUCIONAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Desenvolvimento de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Coordenador- Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Coordenação-Geral de Infraestrutura Laboratorial</p></td><td><p>1</p></td><td><p>Coordenador- Geral</p></td><td><p>DAS 101.4</p></td></tr></table>
+| UNIDADE | CARGO- FUNÇÃO | DENOMINAÇÃO CARGO | DAS/FG/FCPE |
+| --- | --- | --- | --- |
+| DIRETORIA DE PLANEJAMENTO E ARTICULAÇÃO INSTITUCIONAL |  |  |  |
+| Coordenação-Geral de Desenvolvimento de Gestão de Pessoas | 1 | Coordenador- Geral | FCPE 101.4 |
+| Coordenação-Geral de Infraestrutura Laboratorial | 1 | Coordenador- Geral | DAS 101.4 |
 
 Anexo I da Portaria nº 2, de 4 de janeiro de 2017 (MODIFICADO)
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO- FUNÇÃO</p></td><td><p>DENOMINAÇÃO CARGO</p></td><td><p>DAS/FG/FCPE</p></td></tr><tr><td><p>DIRETORIA DE PLANEJAMENTO E ARTICULAÇÃO INSTITUCIONAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Desenvolvimento de Gestão de Pessoas</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>DAS 101.4</p></td></tr><tr><td><p>Coordenação-Geral de Infraestrutura Laboratorial</p></td><td><p>1</p></td><td><p>Coordenador- Geral</p></td><td><p>FCPE 101.4</p></td></tr></table>
+| UNIDADE | CARGO- FUNÇÃO | DENOMINAÇÃO CARGO | DAS/FG/FCPE |
+| --- | --- | --- | --- |
+| DIRETORIA DE PLANEJAMENTO E ARTICULAÇÃO INSTITUCIONAL |  |  |  |
+| Coordenação-Geral de Desenvolvimento de Gestão de Pessoas | 1 | Coordenador-Geral | DAS 101.4 |
+| Coordenação-Geral de Infraestrutura Laboratorial | 1 | Coordenador- Geral | FCPE 101.4 |
 
 **Art. 2º** Publicar esta Portaria no Diário Oficial da União, observando que o início da produção de seus efeitos se dará em dia 25 de julho de 2019.
 

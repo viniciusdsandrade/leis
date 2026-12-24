@@ -59,4 +59,10 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DO INCENTIVO</p></td><td><p>SEI</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>AM</p></td><td><p>130390</p></td><td><p>SÃO PAULO DE OLIVENÇA</p></td><td><p>UNIDADE HOSPITALAR DE SÃO PAULO DE OLIVENÇA</p></td><td><p>2018128</p></td><td><p>MUNICIPAL</p></td><td><p>81.04 - IAE - PI</p></td><td><p>25036.000252/2019-71</p></td><td><p>R$ 153.000,00</p></td></tr><tr><td></td><td><p>130060</p></td><td><p>BENJAMIN CONSTANT</p></td><td><p>HOSPITAL GERAL DE BENJAMIN CONSTANT DR. MELVINO DE JESUS</p></td><td><p>2016974</p></td><td><p>MUNICIPAL</p></td><td><p>81.04 - IAE - PI</p></td><td><p>25036.000641/2019-04</p></td><td><p>R$ 170.999,96</p></td></tr><tr><td></td><td><p>130380</p></td><td><p>SÃO GABRIEL DA CACHOEIRA</p></td><td><p>CAPS I PIÇASSUARA</p></td><td><p>6774539</p></td><td><p>MUNICIPAL</p></td><td><p>81.04 - IAE - PI</p></td><td><p>25035.000789/2019-41</p></td><td><p>R$ 64.535,40</p></td></tr><tr><td></td><td><p>130000</p></td><td><p>TABATINGA</p></td><td><p>HOSPITAL DE GUARNIÇÃO DE TABATING</p></td><td><p>2016125</p></td><td><p>ESTADUAL</p></td><td><p>81.04 - IAE - PI</p></td><td><p>25036.000476/2019-82</p></td><td><p>1.272.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 1.660.535,36</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | SEI | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 130390 | SÃO PAULO DE OLIVENÇA | UNIDADE HOSPITALAR DE SÃO PAULO DE OLIVENÇA | 2018128 | MUNICIPAL | 81.04 - IAE - PI | 25036.000252/2019-71 | R$ 153.000,00 |
+|  | 130060 | BENJAMIN CONSTANT | HOSPITAL GERAL DE BENJAMIN CONSTANT DR. MELVINO DE JESUS | 2016974 | MUNICIPAL | 81.04 - IAE - PI | 25036.000641/2019-04 | R$ 170.999,96 |
+|  | 130380 | SÃO GABRIEL DA CACHOEIRA | CAPS I PIÇASSUARA | 6774539 | MUNICIPAL | 81.04 - IAE - PI | 25035.000789/2019-41 | R$ 64.535,40 |
+|  | 130000 | TABATINGA | HOSPITAL DE GUARNIÇÃO DE TABATING | 2016125 | ESTADUAL | 81.04 - IAE - PI | 25036.000476/2019-82 | 1.272.000,00 |
+| TOTAL | R$ 1.660.535,36 |  |  |  |  |  |  |  |

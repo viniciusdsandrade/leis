@@ -31,7 +31,23 @@ WALDERY RODRIGUES JÚNIOR
 
 REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2019 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - ANEXO II DO DECRETO Nº 9.711, DE 15 DE FEVEREIRO DE 2019
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>20000 Presidência da República</p></td><td><p>7.633</p></td><td><p>15.266</p></td><td><p>22.899</p></td><td><p>30.532</p></td><td><p>38.165</p></td><td><p>45.800</p></td><td><p>-</p></td></tr><tr><td><p>22000 Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>24.267</p></td><td><p>48.534</p></td><td><p>72.801</p></td><td><p>97.068</p></td><td><p>121.335</p></td><td><p>145.600</p></td><td><p>-</p></td></tr><tr><td><p>25000 Ministério da Economia</p></td><td><p>133.300</p></td><td><p>266.600</p></td><td><p>399.900</p></td><td><p>533.200</p></td><td><p>666.500</p></td><td><p>799.800</p></td><td><p>-</p></td></tr><tr><td><p>26000 Ministério da Educação</p></td><td><p>264.600</p></td><td><p>529.200</p></td><td><p>793.800</p></td><td><p>1.058.400</p></td><td><p>1.323.000</p></td><td><p>1.587.600</p></td><td><p>-</p></td></tr><tr><td><p>30000 Ministério da Justiça e Segurança Pública</p></td><td><p>44.583</p></td><td><p>89.166</p></td><td><p>133.749</p></td><td><p>178.332</p></td><td><p>222.915</p></td><td><p>267.500</p></td><td><p>-</p></td></tr><tr><td><p>32000 Ministério de Minas e Energia</p></td><td><p>13.517</p></td><td><p>27.034</p></td><td><p>40.551</p></td><td><p>54.068</p></td><td><p>67.585</p></td><td><p>81.100</p></td><td><p>-</p></td></tr><tr><td><p>35000 Ministério das Relações Exteriores</p></td><td><p>19.567</p></td><td><p>39.134</p></td><td><p>58.701</p></td><td><p>78.268</p></td><td><p>97.835</p></td><td><p>117.400</p></td><td><p>-</p></td></tr><tr><td><p>37000 Controladoria-Geral da União</p></td><td><p>1.417</p></td><td><p>2.834</p></td><td><p>4.251</p></td><td><p>5.668</p></td><td><p>7.085</p></td><td><p>8.500</p></td><td><p>-</p></td></tr><tr><td><p>44000 Ministério do Meio Ambiente</p></td><td><p>9.433</p></td><td><p>18.866</p></td><td><p>28.299</p></td><td><p>37.732</p></td><td><p>47.165</p></td><td><p>56.600</p></td><td><p>-</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>67.683</p></td><td><p>135.366</p></td><td><p>203.049</p></td><td><p>270.732</p></td><td><p>338.415</p></td><td><p>406.100</p></td><td><p>-</p></td></tr><tr><td><p>54000 Ministério do Turismo</p></td><td><p>4.683</p></td><td><p>9.366</p></td><td><p>14.049</p></td><td><p>18.732</p></td><td><p>23.415</p></td><td><p>28.100</p></td><td><p>-</p></td></tr><tr><td><p>60000 Gabinete da Vice-Presidência da República</p></td><td><p>117</p></td><td><p>234</p></td><td><p>351</p></td><td><p>468</p></td><td><p>585</p></td><td><p>700</p></td><td><p>-</p></td></tr><tr><td><p>63000 Advocacia-Geral da União</p></td><td><p>5.367</p></td><td><p>10.734</p></td><td><p>16.101</p></td><td><p>21.468</p></td><td><p>26.835</p></td><td><p>32.200</p></td><td><p>-</p></td></tr><tr><td><p>Total</p></td><td><p>596.167</p></td><td><p>1.192.334</p></td><td><p>1.788.501</p></td><td><p>2.384.668</p></td><td><p>2.980.835</p></td><td><p>3.577.000</p></td><td><p>-</p></td></tr></table>
+| R$ mil |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 20000 Presidência da República | 7.633 | 15.266 | 22.899 | 30.532 | 38.165 | 45.800 | - |
+| 22000 Ministério da Agricultura, Pecuária e Abastecimento | 24.267 | 48.534 | 72.801 | 97.068 | 121.335 | 145.600 | - |
+| 25000 Ministério da Economia | 133.300 | 266.600 | 399.900 | 533.200 | 666.500 | 799.800 | - |
+| 26000 Ministério da Educação | 264.600 | 529.200 | 793.800 | 1.058.400 | 1.323.000 | 1.587.600 | - |
+| 30000 Ministério da Justiça e Segurança Pública | 44.583 | 89.166 | 133.749 | 178.332 | 222.915 | 267.500 | - |
+| 32000 Ministério de Minas e Energia | 13.517 | 27.034 | 40.551 | 54.068 | 67.585 | 81.100 | - |
+| 35000 Ministério das Relações Exteriores | 19.567 | 39.134 | 58.701 | 78.268 | 97.835 | 117.400 | - |
+| 37000 Controladoria-Geral da União | 1.417 | 2.834 | 4.251 | 5.668 | 7.085 | 8.500 | - |
+| 44000 Ministério do Meio Ambiente | 9.433 | 18.866 | 28.299 | 37.732 | 47.165 | 56.600 | - |
+| 52000 Ministério da Defesa | 67.683 | 135.366 | 203.049 | 270.732 | 338.415 | 406.100 | - |
+| 54000 Ministério do Turismo | 4.683 | 9.366 | 14.049 | 18.732 | 23.415 | 28.100 | - |
+| 60000 Gabinete da Vice-Presidência da República | 117 | 234 | 351 | 468 | 585 | 700 | - |
+| 63000 Advocacia-Geral da União | 5.367 | 10.734 | 16.101 | 21.468 | 26.835 | 32.200 | - |
+| Total | 596.167 | 1.192.334 | 1.788.501 | 2.384.668 | 2.980.835 | 3.577.000 | - |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -41,6 +57,11 @@ REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇ
 
 REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2019 E AOS RESTOS A PAGAR - PROGRAMA DE ACELERAÇÃO DO CRESCIMENTO - PAC (1) - ANEXO IV DO DECRETO Nº 9.711, DE 15 DE FEVEREIRO DE 2019
 
-<table><tr><td><p>R$ mil</p></td></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Jun</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>26000 Ministério da Educação</p></td><td><p>350</p></td><td><p>700</p></td><td><p>1.050</p></td><td><p>1.400</p></td><td><p>1.750</p></td><td><p>2.100</p></td><td><p>-</p></td></tr><tr><td><p>52000 Ministério da Defesa</p></td><td><p>53.217</p></td><td><p>106.434</p></td><td><p>159.651</p></td><td><p>212.868</p></td><td><p>266.085</p></td><td><p>319.300</p></td><td><p>-</p></td></tr><tr><td><p>Total</p></td><td><p>53.567</p></td><td><p>107.134</p></td><td><p>160.701</p></td><td><p>214.268</p></td><td><p>267.835</p></td><td><p>321.400</p></td><td><p>-</p></td></tr></table>
+| R$ mil |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Jun | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 26000 Ministério da Educação | 350 | 700 | 1.050 | 1.400 | 1.750 | 2.100 | - |
+| 52000 Ministério da Defesa | 53.217 | 106.434 | 159.651 | 212.868 | 266.085 | 319.300 | - |
+| Total | 53.567 | 107.134 | 160.701 | 214.268 | 267.835 | 321.400 | - |
 
 1\. Exclui emendas impositivas individuais (RP6) e emendas impositivas de bancada (RP7).

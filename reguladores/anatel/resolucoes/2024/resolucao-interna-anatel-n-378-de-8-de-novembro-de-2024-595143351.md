@@ -33,7 +33,10 @@ CONSIDERANDO o constante dos autos do processo nº 53500.091688/2024-30, resolve
 
 **Art. 2º** Em razão da transformação, o quantitativo final dos cargos comissionados citados no art. 1º estará distribuído conforme a tabela abaixo, de modo a alterar o total previsto no Anexo I da Portaria nº 372, de 16 de maio de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Quantidade após a</p><p>Resolução Interna nº 375/2024</p></td>      <td rowspan="1" colspan="1"><p>Quantidade proposta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CA-II</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCT-V</p></td>      <td rowspan="1" colspan="1"><p>73</p></td>      <td rowspan="1" colspan="1"><p>69</p></td>     </tr>    </tbody>   </table>
+| Código | Quantidade após a<br>Resolução Interna nº 375/2024 | Quantidade proposta |
+| --- | --- | --- |
+| CA-II | 18 | 19 |
+| CCT-V | 73 | 69 |
 
 **Art. 3º** Esta Resolução Interna entrará em vigor no dia 16 de dezembro de 2024, nos termos do art. 23 da Lei nº 9.986, de 18 de julho de 2000.
 

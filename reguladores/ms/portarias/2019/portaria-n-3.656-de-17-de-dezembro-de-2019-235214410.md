@@ -31,7 +31,10 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Saúde Men
 
 Art 1º Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - no montante anual de R$ 566.275,44 (quinhentos e sessenta e seis mil duzentos e setenta e cinco reais e quarenta e quatro centavos) a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) dos Estados e Municípios, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>VALOR CUSTEIO COMPLEMENTAÇÃO (R$ ANO)</p></td><td><p>VALOR TOTAL (R$ ANO)</p></td></tr><tr><td><p>354870</p></td><td><p>SP</p></td><td><p>SÃO BERNARDO DO CAMPO</p></td><td><p>MUNICIPAL</p></td><td><p>251.875,44</p></td><td><p>566.275,44</p></td></tr><tr><td><p>170950</p></td><td><p>TO</p></td><td><p>GURUPI</p></td><td></td><td><p>314.400,00</p></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | GESTÃO | VALOR CUSTEIO COMPLEMENTAÇÃO (R$ ANO) | VALOR TOTAL (R$ ANO) |
+| --- | --- | --- | --- | --- | --- |
+| 354870 | SP | SÃO BERNARDO DO CAMPO | MUNICIPAL | 251.875,44 | 566.275,44 |
+| 170950 | TO | GURUPI |  | 314.400,00 |  |
 
 **Parágrafo único.** Os recursos de que trata o caput referem-se ao reajuste dos valores de custeio do Centro de Atenção Psicossocial (CAPS III) do Município de São Bernardo do Campo (SP) e do CAPS AD III do Município de Gurupi (TO), conforme a Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

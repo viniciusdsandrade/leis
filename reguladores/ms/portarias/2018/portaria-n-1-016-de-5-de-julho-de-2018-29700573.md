@@ -27,7 +27,9 @@ Considerando os pareceres favoráveis dos respectivos gestores locais do SUS; re
 
 **Art. 1º** Fica habilitada a unidade de saúde a seguir no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 02 leitos, em regime de Hospital Dia:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>RJ</p><p></p></td><td><p>Niterói</p></td><td><p>6610706</p></td><td><p>27.774.561/0001-02</p><p></p></td><td><p>Clinop - Instituto de Olhos</p><p></p></td><td><p>Municipal</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| RJ | Niterói | 6610706 | 27.774.561/0001-02 | Clinop - Instituto de Olhos | Municipal |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará alteração no teto financeiro do estado e/ou município.
 

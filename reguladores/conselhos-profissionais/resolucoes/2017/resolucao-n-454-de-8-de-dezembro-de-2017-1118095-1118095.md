@@ -21,7 +21,10 @@ O PRESIDENTE DO CONSELHO FEDERAL DE BIOLOGIA - CFBio, Autarquia Federal, com per
 
 CONSELHO REGIONAL DE BIOLOGIA - 6ª Região
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td></td><td><p>DESPESAS</p></td><td></td></tr><tr><td><p>Rec. Correntes</p><p>Rec. de Cap.</p><p>Prev. Adicional</p></td><td><p>1.198.540,00</p><p>600.000,00</p><p>81.000,00</p></td><td><p>Desp. Correntes</p><p>Desp. de Cap.</p></td><td><p>1.224.540,00</p><p>655.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.879.540,00</p></td><td></td><td><p>1.879.540,00</p></td></tr></table>
+| RECEITAS |  | DESPESAS |  |
+| --- | --- | --- | --- |
+| Rec. Correntes<br>Rec. de Cap.<br>Prev. Adicional | 1.198.540,00<br>600.000,00<br>81.000,00 | Desp. Correntes<br>Desp. de Cap. | 1.224.540,00<br>655.000,00 |
+| TOTAL | 1.879.540,00 |  | 1.879.540,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

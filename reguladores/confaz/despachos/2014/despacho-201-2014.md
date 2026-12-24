@@ -27,22 +27,40 @@ baixado_em: 2026-11-28
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ANDRE PEDROZA DOS SANTOS - ME</p> </td> <td> <p>10.677.149/0001-63</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2842014, nome: EASYPDV, versão: 3.5, código MD-5: 6FE079A90CC03C7C4F176C6630723BED *PDV</p> </td> </tr><tr><td> <p>Sygmatec Informática e Sistemas Ltda</p> </td> <td> <p>04.995.899/0001-80</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2852014, nome: Sygma Pdv, versão: 4.00, código MD-5:</p> <p>C9D97A96AD03538DBD729FAA146B3A64 *SYGMA_PDV</p> </td> </tr><tr><td> <p>Pie Brasil Tecnologia e Informática LTDA</p> </td> <td> <p>04.206.418/0001-00</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2642014, nome: PINGWIN, versão: 2014.1.111, código MD-5:</p> <p>F09A6D45324FA9F2758E4C8251F1890F *PINGWIN</p> </td> </tr><tr><td> <p>Netsolution Comércio e Serviços de Produtos de Informática Ltda.</p> </td> <td> <p>00.428.996/0001-30</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2472014, nome: ERP_PAF, versão: 2.0, código MD-5:</p> <p>037066B276B061CDF003AE981954CF5B * ERP_PAF</p> </td> </tr><tr><td> <p>Pie Brasil Tecnologia e Informática LTDA</p> </td> <td> <p>04.206.418/0001-00</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2682014, nome: PINGWIN, versão: 2014.1.111, código MD-5:</p> <p>CD47236BFE1E76B48CC810A4AE58CF07 *PINGWIN</p> </td> </tr><tr><td> <p> </p> <p>Ultramax Informática Ltda</p> </td> <td> <p> </p> <p>04.756.933/0001-64</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2782014, nome:</p> <p>UltraPDV, versão: 1.1.5, código MD-5:</p> <p>AECF108FDECDE4761B9FDCAB236523C8 *ULTRAPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ANDRE PEDROZA DOS SANTOS - ME | 10.677.149/0001-63 | Laudo de Análise Funcional de PAF-ECF número: POL2842014, nome: EASYPDV, versão: 3.5, código MD-5: 6FE079A90CC03C7C4F176C6630723BED \*PDV |
+| Sygmatec Informática e Sistemas Ltda | 04.995.899/0001-80 | Laudo de Análise Funcional de PAF-ECF número: POL2852014, nome: Sygma Pdv, versão: 4.00, código MD-5:<br>C9D97A96AD03538DBD729FAA146B3A64 \*SYGMA\_PDV |
+| Pie Brasil Tecnologia e Informática LTDA | 04.206.418/0001-00 | Laudo de Análise Funcional de PAF-ECF número: POL2642014, nome: PINGWIN, versão: 2014.1.111, código MD-5:<br>F09A6D45324FA9F2758E4C8251F1890F \*PINGWIN |
+| Netsolution Comércio e Serviços de Produtos de Informática Ltda. | 00.428.996/0001-30 | Laudo de Análise Funcional de PAF-ECF número: POL2472014, nome: ERP\_PAF, versão: 2.0, código MD-5:<br>037066B276B061CDF003AE981954CF5B \* ERP\_PAF |
+| Pie Brasil Tecnologia e Informática LTDA | 04.206.418/0001-00 | Laudo de Análise Funcional de PAF-ECF número: POL2682014, nome: PINGWIN, versão: 2014.1.111, código MD-5:<br>CD47236BFE1E76B48CC810A4AE58CF07 \*PINGWIN |
+| Ultramax Informática Ltda | 04.756.933/0001-64 | Laudo de Análise Funcional de PAF-ECF número: POL2782014, nome:<br>UltraPDV, versão: 1.1.5, código MD-5:<br>AECF108FDECDE4761B9FDCAB236523C8 \*ULTRAPDV |
 
 2\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p> </p> <p>Neo Tecnologia da Informática Ltda.</p> </td> <td> <p> </p> <p> </p> <p>07.366.296/0001-08</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0922014, nome: Neo PDV, versão: 3.5.3.66, código MD-5: 7f97248ef97fa694da14e8cb8d457b57</p> </td> </tr><tr><td> <p> </p> <p> </p> <p>UYBA SOFTWARE</p> </td> <td> <p> </p> <p> </p> <p>03.343.192/0001-27</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0752014, nome: IBI - GESTOR, versão: 4.2, código MD-5: 06A26021AD134B8371EE42E0717B3D7C Uybaven</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Neo Tecnologia da Informática Ltda. | 07.366.296/0001-08 | Laudo de Análise Funcional PAF-ECF número: FVC0922014, nome: Neo PDV, versão: 3.5.3.66, código MD-5: 7f97248ef97fa694da14e8cb8d457b57 |
+| UYBA SOFTWARE | 03.343.192/0001-27 | Laudo de Análise Funcional PAF-ECF número: FVC0752014, nome: IBI - GESTOR, versão: 4.2, código MD-5: 06A26021AD134B8371EE42E0717B3D7C Uybaven |
 
 3\. Pontifícia Universidade Católica de São Paulo - PUC-SP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Visual Mix Ltda </p> </td> <td> <p>01.548.637/0001-80</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número PSP0252014, nome: VISUAL ELETRO, versão: 100.20.24, código MD-5:</p> <p>c5c46d1b1ba8fb1ea508ee3198f5e1a8</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Visual Mix Ltda | 01.548.637/0001-80 | Laudo de Análise Funcional de PAF-ECF número PSP0252014, nome: VISUAL ELETRO, versão: 100.20.24, código MD-5:<br>c5c46d1b1ba8fb1ea508ee3198f5e1a8 |
 
 4\. Universidade Potiguar – UNP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>         CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>J ALVES E OLIVEIRA LTDA.</p> </td> <td> <p>41.426.966/0001-72</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNP1262014, nome: ZECF,</p> <p>versão: 0.1.0.8, código MD-5: 6de17c6e952b1d29adb5341d9e26323f* Zecf</p> </td> </tr><tr><td> <p>SS Solução Sistemas LTDA EPP.</p> </td> <td> <p>04.528.001/0001-64</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNP1272014, nome: SS PDV PAF,</p> <p> versão: 2014.10 , código MD-5:</p> <p>546272896b89b4161720439ee71550b9* SsPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| J ALVES E OLIVEIRA LTDA. | 41.426.966/0001-72 | Laudo de Análise Funcional de PAF-ECF número: UNP1262014, nome: ZECF,<br>versão: 0.1.0.8, código MD-5: 6de17c6e952b1d29adb5341d9e26323f\* Zecf |
+| SS Solução Sistemas LTDA EPP. | 04.528.001/0001-64 | Laudo de Análise Funcional de PAF-ECF número: UNP1272014, nome: SS PDV PAF,<br>versão: 2014.10 , código MD-5:<br>546272896b89b4161720439ee71550b9\* SsPDV |
 
 6\. Universidade Vale do Rio Doce – UNIVALE – FPF
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>C R S Rocha Serviços Empresariais Me</p> </td> <td> <p>09.525.558/0001-65</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FPF0132014, nome: AFrente, versão: 4.0, código: MD-5:</p> <p>AD44E735CA136D3DFCE152ABC251D14C</p> </td> </tr><tr><td> <p>Adsoft Serviços de Informática LTDA</p> </td> <td> <p>00.284.902/0001-05</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FPF0152014, nome: SIAF, versão: 16.09, código: MD-5:</p> <p>e08c716be09ab65beead8f46346943c2</p> <p><strong>CÓDIGO DE AUTENTICAÇÃ</strong></p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| C R S Rocha Serviços Empresariais Me | 09.525.558/0001-65 | Laudo de Análise Funcional de PAF-ECF número: FPF0132014, nome: AFrente, versão: 4.0, código: MD-5:<br>AD44E735CA136D3DFCE152ABC251D14C |
+| Adsoft Serviços de Informática LTDA | 00.284.902/0001-05 | Laudo de Análise Funcional de PAF-ECF número: FPF0152014, nome: SIAF, versão: 16.09, código: MD-5:<br>e08c716be09ab65beead8f46346943c2<br>**CÓDIGO DE AUTENTICAÇÃ** |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -29,4 +29,6 @@ Diretor-Geral
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Ano</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>2023</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>2024</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>2025</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>2026</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>2027</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Meta de Segurança</strong></p></td>      <td rowspan="1" colspan="1"><p>8,62</p></td>      <td rowspan="1" colspan="1"><p>7,93</p></td>      <td rowspan="1" colspan="1"><p>7,30</p></td>      <td rowspan="1" colspan="1"><p>6,71</p></td>      <td rowspan="1" colspan="1"><p>6,18</p></td>     </tr>    </tbody>   </table>
+| **Ano** | **2023** | **2024** | **2025** | **2026** | **2027** |
+| --- | --- | --- | --- | --- | --- |
+| **Meta de Segurança** | 8,62 | 7,93 | 7,30 | 6,71 | 6,18 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45046/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45046/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45046"
-sha256_texto: "32170909f2440919d050c7fdba1684afa934bdea9dbcaa9f6678e66252404f41"
+sha256_texto: "19186ff50db79436f6e3db4dce8d8cc3ce13d2fb0b4792a40e9efb0797ff825d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 33, de 14 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Nulidade da empresa abaixo relacionada, em razão de vício no ato cadastral.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>02.800.575/0001-14</p>    </td>    <td>    <p>JOSÉ NASCIMENTO DOS SANTOS DO JARDIM NOVA ESPERANÇA</p>    </td>    <td>    <p>13531.000.403/2008-68</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 02.800.575/0001-14 | JOSÉ NASCIMENTO DOS SANTOS DO JARDIM NOVA ESPERANÇA | 13531.000.403/2008-68 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

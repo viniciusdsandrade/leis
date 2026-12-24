@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.108383/2015-89</p></td><td><p>Mayelyn Rodriguez Estenger</p></td><td><p>3101183</p></td><td><p>MG</p></td><td><p>PRADOS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.108383/2015-89 | Mayelyn Rodriguez Estenger | 3101183 | MG | PRADOS |

@@ -41,7 +41,15 @@ MEDULA ÓSSEA AUTÓLOGO: 24.01
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 23 DF 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Santa Marta LTDA - Hospital Santa Marta Taguatinga</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.610.980/0001-44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2649497</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: QSE Área Especial 01 E, nº 17, Setor E Sul, Bairro: Taguatinga Sul, Brasília/DF, CEP: 72.025-110.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 23 DF 04
+
+I - denominação: Hospital Santa Marta LTDA - Hospital Santa Marta Taguatinga
+
+II - CNPJ: 00.610.980/0001-44
+
+III - CNES: 2649497
+
+IV - endereço: QSE Área Especial 01 E, nº 17, Setor E Sul, Bairro: Taguatinga Sul, Brasília/DF, CEP: 72.025-110.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de medula óssea autólogo à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,17 @@ MEDULA ÓSSEA AUTÓLOGO: 24.01
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 DF 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rafael de Sa Vasconcelos, hematologista e hemoterapeuta, CRM 14309 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Clarissa de Miranda Fonseca, hematologista e hemoterapeuta, CRM 13785 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Flavia Zattar Piazera, hematologista e hemoterapeuta, CRM 17030 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Jorge Vaz Pinto Neto, hematologista e hemoterapeuta, CRM 9883 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Marcelo Jorge Carneiro de Freitas, hematologista e hemoterapeuta, CRM 10732 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 23 DF 05
+
+I - responsável técnico: Rafael de Sa Vasconcelos, hematologista e hemoterapeuta, CRM 14309 - DF;
+
+II - membro: Clarissa de Miranda Fonseca, hematologista e hemoterapeuta, CRM 13785 - DF;
+
+III - membro: Flavia Zattar Piazera, hematologista e hemoterapeuta, CRM 17030 - DF;
+
+IV - membro: Jorge Vaz Pinto Neto, hematologista e hemoterapeuta, CRM 9883 - DF;
+
+V - membro: Marcelo Jorge Carneiro de Freitas, hematologista e hemoterapeuta, CRM 10732 - DF.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento de saúde e equipe especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

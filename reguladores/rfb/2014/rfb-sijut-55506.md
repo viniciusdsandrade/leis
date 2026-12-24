@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55506/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55506/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55506"
-sha256_texto: "39a1dd0f2968b44c6e5a6551c5059bd40732a8f021335f9faffa0fcafa75032c"
+sha256_texto: "fad4eace844dba4b5eb6dd0f6286ff4a53fede0699c0bcc8f4256a0191aa2de1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PVO nº 23, de 26 de agosto de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO VELHO-RO, no uso da atribuiçã
 
 **Art. 1.º** Com fundamento nos §§ 4.º e 5.º do art. 810 do Regulamento Aduaneiro, fica inscrito no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, o peticionário abaixo identificado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>N.º  			DO PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CLEITON  			RIOS MOREIRA    			</p>  		</td>  		<td>  			<p>697.130.732-15</p>  		</td>  		<td>  			<p>10240.721038/2014-54</p>  		</td>  	</tr>  </table>
+| NOME | CPF | N.º DO PROCESSO |
+| --- | --- | --- |
+| CLEITON RIOS MOREIRA | 697.130.732-15 | 10240.721038/2014-54 |
 
 **Art. 2.º** O interessado relacionado no art. 1.º deverá se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudantes de Despachante Aduaneiro, por meio do Sistema CAD-ADUANA, nos termos do art. 9.º da Instrução Normativa RFB n.º 1.273, de 6 de junho de 2012, e dos arts. 1.º e 2.º do Ato Declaratório Executivo Coana n.º 16, de 8 de junho de 2012.
 

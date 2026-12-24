@@ -23,7 +23,13 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a concessão de bolsa para alunos(as) do curso de Mestrado Profissional do Programa de Pós-Graduação em Metrologia e Qualidade, mantido pelo Inmetro, matriculados(as) na Turma 2022, conforme descrito abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Aluno</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Carolina Finotti Azeredo</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bárbara de Oliveira Diniz</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eve Anne Rodrigues de Melo</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renan Diniz da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renato Antônio de Araujo Cavalcanti</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>    </tbody>   </table>
+| Nome do Aluno | Nível da Bolsa |
+| --- | --- |
+| Ana Carolina Finotti Azeredo | DCT-7A 100% |
+| Bárbara de Oliveira Diniz | DCT-7A 100% |
+| Eve Anne Rodrigues de Melo | DCT-7A 100% |
+| Renan Diniz da Silva | DCT-7A 100% |
+| Renato Antônio de Araujo Cavalcanti | DCT-7A 100% |
 
 **Art. 2º** As bolsas terão vigência inicial de até 12 (doze) meses, a contar de Maio/2022, para cumprimento do cronograma de atividades do curso, condicionada à disponibilidade orçamentária e financeira.
 

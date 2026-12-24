@@ -91,4 +91,21 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Otávio Lage de Siqueira Filho.</p></td><td><p>CPF: 229.250.406-59.</p></td></tr><tr><td><p>Representante legal: Henrique Penna de Siqueira.</p></td><td><p>CPF: 925.696.411-20.</p></td></tr><tr><td><p>Responsável técnico: Erico Couto Nascimento.</p></td><td><p>CPF: 801.606.541-49.</p></td></tr><tr><td><p>Contador: Nelson Gomes da Silva Neto.</p></td><td><p>CPF: 370.496.071-34.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>29.226.861,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>13.582.196,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>1.350.943,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>44.160.000,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>26.523.376,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>12.325.843,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>1.225.981,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>40.075.200,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de novembro de 2019 a 1º de março de 2021.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Otávio Lage de Siqueira Filho. | CPF: 229.250.406-59. |
+| Representante legal: Henrique Penna de Siqueira. | CPF: 925.696.411-20. |
+| Responsável técnico: Erico Couto Nascimento. | CPF: 801.606.541-49. |
+| Contador: Nelson Gomes da Silva Neto. | CPF: 370.496.071-34. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 29.226.861,00. |
+| Serviços | 13.582.196,00. |
+| Outros | 1.350.943,00. |
+| Total (1) | 44.160.000,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 26.523.376,00. |
+| Serviços | 12.325.843,00. |
+| Outros | 1.225.981,00. |
+| Total (2) | 40.075.200,00. |
+| Período de execução do projeto: De 1º de novembro de 2019 a 1º de março de 2021. |  |

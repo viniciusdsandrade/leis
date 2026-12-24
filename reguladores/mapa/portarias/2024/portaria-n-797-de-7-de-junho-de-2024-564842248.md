@@ -23,11 +23,18 @@ O SUPERINTENDENTE DE AGRICULTURA E PECUÁRIA NO ESTADO DE SÃO PAULO, no uso de 
 
 AVES E OVOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV - SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº do processo SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>1338-SP</p></td>      <td rowspan="1" colspan="1"><p>Denys Weberson Munhos Sanches</p></td>      <td rowspan="1" colspan="1"><p>52.621</p></td>      <td rowspan="1" colspan="1"><p>21052.007294/2024-41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>1339-SP</p></td>      <td rowspan="1" colspan="1"><p>Marina Massaccessi Lopes de Moura</p></td>      <td rowspan="1" colspan="1"><p>54.822</p></td>      <td rowspan="1" colspan="1"><p>21052.006909/2024-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>1340-SP</p></td>      <td rowspan="1" colspan="1"><p>Nathália Peroto</p></td>      <td rowspan="1" colspan="1"><p>61.700</p></td>      <td rowspan="1" colspan="1"><p>21052.006958/2024-54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>1341-SP</p></td>      <td rowspan="1" colspan="1"><p>Thaliane Silveira de Souza</p></td>      <td rowspan="1" colspan="1"><p>63.787</p></td>      <td rowspan="1" colspan="1"><p>21052.006953/2024-21</p></td>     </tr>    </tbody>   </table>
+| Ordem | Número | Médico Veterinário | CRMV - SP nº | Nº do processo SEI |
+| --- | --- | --- | --- | --- |
+| 01 | 1338-SP | Denys Weberson Munhos Sanches | 52.621 | 21052.007294/2024-41 |
+| 02 | 1339-SP | Marina Massaccessi Lopes de Moura | 54.822 | 21052.006909/2024-11 |
+| 03 | 1340-SP | Nathália Peroto | 61.700 | 21052.006958/2024-54 |
+| 04 | 1341-SP | Thaliane Silveira de Souza | 63.787 | 21052.006953/2024-21 |
 
 ANIMAIS E AVES SILVESTRES:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem</p></td>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV - SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº do processo SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>1342-SP</p></td>      <td rowspan="1" colspan="1"><p>Allan Felipe Serrano Todon Silva</p></td>      <td rowspan="1" colspan="1"><p>34.917</p></td>      <td rowspan="1" colspan="1"><p>21052.006904/ 2024-99</p></td>     </tr>    </tbody>   </table>
+| Ordem | Número | Médico Veterinário | CRMV - SP nº | Nº do processo SEI |
+| --- | --- | --- | --- | --- |
+| 01 | 1342-SP | Allan Felipe Serrano Todon Silva | 34.917 | 21052.006904/ 2024-99 |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

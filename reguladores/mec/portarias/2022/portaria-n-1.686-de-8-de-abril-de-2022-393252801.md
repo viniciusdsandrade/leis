@@ -25,4 +25,6 @@ Clarisse Cordeiro Medeiros
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EDITAL DE HOMOLOGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALIDADE</p></td>      <td rowspan="1" colspan="1"><p>PRORROGAÇÃO/VALIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edital de Homologação nº. 25 de 20/04/2021, publicado no DOU de 23/04/2021 - Processo Seletivo para Contratação de Professor Substituto do Campus Bacabal.</p></td>      <td rowspan="1" colspan="1"><p>01 ano, a partir de 23/04/2021.</p></td>      <td rowspan="1" colspan="1"><p>01 ano, a partir de 24/04/2022 a 24/04/2023.</p></td>     </tr>    </tbody>   </table>
+| EDITAL DE HOMOLOGAÇÃO | VALIDADE | PRORROGAÇÃO/VALIDADE |
+| --- | --- | --- |
+| Edital de Homologação nº. 25 de 20/04/2021, publicado no DOU de 23/04/2021 - Processo Seletivo para Contratação de Professor Substituto do Campus Bacabal. | 01 ano, a partir de 23/04/2021. | 01 ano, a partir de 24/04/2022 a 24/04/2023. |

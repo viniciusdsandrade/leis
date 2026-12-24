@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Opção</p></td><td><p>CÓD</p></td><td><p>Gestão</p></td><td><p>Valor anual</p></td></tr><tr><td><p>SC</p></td><td><p>Rio do Sul</p></td><td><p>421480</p></td><td><p>9070567</p></td><td><p>III</p></td><td><p>82.41</p></td><td><p>Municipal</p></td><td><p>R$ 1.200.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Opção | CÓD | Gestão | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Rio do Sul | 421480 | 9070567 | III | 82.41 | Municipal | R$ 1.200.000,00 |

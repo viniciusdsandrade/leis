@@ -51,4 +51,9 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>150180</p></td><td><p>PARÁ</p></td><td><p>BREVES</p></td><td><p>9189734</p></td><td><p>MUNICIPAL</p></td><td><p>1234</p></td><td><p>USB</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>204.750,00</p></td></tr><tr><td><p>150616</p></td><td><p>PARÁ</p></td><td><p>RIO MARIA</p></td><td><p>9338519</p></td><td><p>MUNICIPAL</p></td><td><p>57013</p></td><td><p>USB</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>204.750,00</p></td></tr><tr><td><p>150730</p></td><td><p>PARÁ</p></td><td><p>SÃO FELIX DO XINGU</p></td><td><p>9150846</p></td><td><p>MUNICIPAL</p></td><td><p>83314</p></td><td><p>USB</p></td><td><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td><p>204.750,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>614.250,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 150180 | PARÁ | BREVES | 9189734 | MUNICIPAL | 1234 | USB | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 204.750,00 |
+| 150616 | PARÁ | RIO MARIA | 9338519 | MUNICIPAL | 57013 | USB | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 204.750,00 |
+| 150730 | PARÁ | SÃO FELIX DO XINGU | 9150846 | MUNICIPAL | 83314 | USB | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 204.750,00 |
+| TOTAL | 614.250,00 |  |  |  |  |  |  |  |

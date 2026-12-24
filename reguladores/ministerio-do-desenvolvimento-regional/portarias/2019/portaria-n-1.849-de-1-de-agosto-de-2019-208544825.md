@@ -31,8 +31,19 @@ GUSTAVO H. RIGODANZO CANUTO
 
 ## ANEXO I — CRONOGRAMA DE ATIVIDADES
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>DATA LIMITE</p></td><td><p>RESPONSÁVEL</p></td></tr><tr><td><p>Prazo para levantamento de cláusula suspensiva parcial</p></td><td><p>30/12/2019</p></td><td><p>CAIXA e Governo Estadual/Municipal</p></td></tr></table>
+| ATIVIDADE | DATA LIMITE | RESPONSÁVEL |
+| --- | --- | --- |
+| Prazo para levantamento de cláusula suspensiva parcial | 30/12/2019 | CAIXA e Governo Estadual/Municipal |
 
 ## ANEXO II — RELAÇÃO DE TERMOS DE COMPROMISSO ABRANGIDOS
 
-<table><tr></tr><tr><td><p>TERMO DE COMPROMISSO</p></td><td><p>UF</p></td><td><p>PROPONENTE</p></td><td><p>MUNICÍPIO BENEFICIADO</p></td><td><p>MODALIDADE</p></td></tr><tr><td><p>40250166</p></td><td><p>PR</p></td><td><p>Município</p></td><td><p>Pinhais</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>44676695</p></td><td><p>PR</p></td><td><p>Estado</p></td><td><p>Fazenda Rio Grande</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>36793883</p></td><td><p>RJ</p></td><td><p>Estado</p></td><td><p>Nova Friburgo</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>36794242</p></td><td><p>RJ</p></td><td><p>Estado</p></td><td><p>Teresópolis</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>40253568</p></td><td><p>RS</p></td><td><p>Município</p></td><td><p>Eldorado do Sul</p></td><td><p>Estudos e Projetos</p></td></tr><tr><td><p>40252657</p></td><td><p>RS</p></td><td><p>Estado</p></td><td><p>Porto Alegre</p></td><td><p>Estudos e Projetos</p></td></tr><tr><td><p>40253234</p></td><td><p>RS</p></td><td><p>Município</p></td><td><p>São Leopoldo</p></td><td><p>Estudos e Projetos</p></td></tr><tr><td><p>40249252</p></td><td><p>RS</p></td><td><p>Município</p></td><td><p>Porto Alegre</p></td><td><p>Manejo de Águas Pluviais</p></td></tr></table>
+| TERMO DE COMPROMISSO | UF | PROPONENTE | MUNICÍPIO BENEFICIADO | MODALIDADE |
+| --- | --- | --- | --- | --- |
+| 40250166 | PR | Município | Pinhais | Manejo de Águas Pluviais |
+| 44676695 | PR | Estado | Fazenda Rio Grande | Manejo de Águas Pluviais |
+| 36793883 | RJ | Estado | Nova Friburgo | Manejo de Águas Pluviais |
+| 36794242 | RJ | Estado | Teresópolis | Manejo de Águas Pluviais |
+| 40253568 | RS | Município | Eldorado do Sul | Estudos e Projetos |
+| 40252657 | RS | Estado | Porto Alegre | Estudos e Projetos |
+| 40253234 | RS | Município | São Leopoldo | Estudos e Projetos |
+| 40249252 | RS | Município | Porto Alegre | Manejo de Águas Pluviais |

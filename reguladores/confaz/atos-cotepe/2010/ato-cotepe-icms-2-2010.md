@@ -25,7 +25,9 @@ Altera o Anexo Único do Ato Cotepe ICMS nº 10/08, que relaciona as empresas pr
 
 **Art. 1º** Fica acrescido do item 124, com a seguinte redação, o Anexo Único do Ato COTEPE ICMS nº 10/2008 , de 23 de abril de 2008:
 
-<table><tr><td>      <p>       Item      </p>     </td>     <td>      <p>       Empresa      </p>     </td>     <td>      <p>       Sede      </p>     </td>     <td>      <p>       Área de Atuação      </p>     </td>    </tr><tr><td>      <p>       124      </p>     </td>     <td>      <p>       PLUMIUM COMUNICAÇÃO E MARKETING      </p>     </td>     <td>      <p>       São Paulo - SP      </p>     </td>     <td>      <p>       Todo o Território Nacional      </p>      <p>       (STFC local, LDN e LDI)               </p><p></p>                  </td>    </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 124 | PLUMIUM COMUNICAÇÃO E MARKETING | São Paulo - SP | Todo o Território Nacional<br>(STFC local, LDN e LDI) |
 
 **Art. 2º** Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

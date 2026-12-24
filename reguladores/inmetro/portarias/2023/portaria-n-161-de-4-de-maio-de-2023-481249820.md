@@ -25,11 +25,19 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMET
 
 SITUAÇÃO ATUAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO- FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria de Administração e Finanças - Diraf</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Articulação Internacional - Caint</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | CARGO- FUNÇÃO | DENOMINAÇÃO CARGO | CCE/FCE |
+| --- | --- | --- | --- |
+| Diretoria de Administração e Finanças - Diraf |  |  |  |
+| Coordenação-Geral de Infraestrutura | 1 | Coordenador | CCE 1.13 |
+| Coordenação-Geral de Articulação Internacional - Caint | 1 | Coordenador | FCE 1.13 |
 
 SITUAÇÃO NOVA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO- FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretoria de Administração e Finanças - Diraf</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Articulação Internacional - Caint</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | CARGO- FUNÇÃO | DENOMINAÇÃO CARGO | CCE/FCE |
+| --- | --- | --- | --- |
+| Diretoria de Administração e Finanças - Diraf |  |  |  |
+| Coordenação-Geral de Infraestrutura | 1 | Coordenador | FCE 1.13 |
+| Coordenação-Geral de Articulação Internacional - Caint | 1 | Coordenador | CCE 1.13 |
 
 **Art. 2º** Fica revogada a Portaria nº 113, de 31 de março de 2023, publicada no D.O.U, em 04 de abril de 2023, Seção 1 - Extra.
 

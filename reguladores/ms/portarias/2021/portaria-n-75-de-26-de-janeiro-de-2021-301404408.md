@@ -29,7 +29,10 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art.1º** Ficam alterados, para os medicamentos do CEAF da Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do SUS, os atributos conforme a seguir especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGOS/NOMES</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.82.001-1 DAPAGLIFLOZINA 10 mg (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"><p>Idade mínima: de 0 mês (es) para 65 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.42.001-3 FLUDROCORTISONA 0,1 mg (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"><p>CID-10: Incluir E23.0; E23.3; E27.2; E27.3</p></td>     </tr>    </tbody>   </table>
+| CÓDIGOS/NOMES | ALTERAÇÕES |
+| --- | --- |
+| 06.04.82.001-1 DAPAGLIFLOZINA 10 mg (POR COMPRIMIDO) | Idade mínima: de 0 mês (es) para 65 anos |
+| 06.04.42.001-3 FLUDROCORTISONA 0,1 mg (POR COMPRIMIDO) | CID-10: Incluir E23.0; E23.3; E27.2; E27.3 |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde - CGSI/DRAC/SAES/MS, a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (SIGTAP) e o Repositório de Terminologias em Saúde (RTS), com vistas a implantar as alterações definidas nesta Portaria.
 

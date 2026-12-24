@@ -33,4 +33,6 @@ Inácio Bento de Morais Júnior
 
 ## ANEXO I — SELEÇÃO DE PROPOSTAS REFROTA17 - PRÓ-TRANSPORTE - SETOR PRIVADO
 
-<table><tr></tr><tr><td><p>PROPONENTE</p></td><td><p>OBJETO</p></td><td><p>AGENTE FINANCEIRO</p></td><td><p>VALOR DE FINANCIAMENTO R$</p></td><td><p>MUNICÍPIOS BENEFICIADOS</p></td><td><p>Processo SEI</p><p></p></td></tr><tr><td><p>Turb Transporte Urbano S/A</p></td><td><p>Aquisição de 22 ônibus</p></td><td><p>Banco Mercedes-Benz do Brasil S.A.</p></td><td><p>6.397.357,00</p></td><td><p>Ribeirão Preto - SP</p></td><td><p>80140.000210/2018-70</p></td></tr></table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIOS BENEFICIADOS | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Turb Transporte Urbano S/A | Aquisição de 22 ônibus | Banco Mercedes-Benz do Brasil S.A. | 6.397.357,00 | Ribeirão Preto - SP | 80140.000210/2018-70 |

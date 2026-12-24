@@ -37,4 +37,7 @@ ROGÉRIO MARINHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Protocolo</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cachoeira do Sul</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>3347.2.0606/2018</p></td>      <td rowspan="1" colspan="1"><p>Obras de Qualificação Viária do Município de Cachoeira do Sul-RS</p></td>      <td rowspan="1" colspan="1"><p>BADESUL</p></td>      <td rowspan="1" colspan="1"><p>12.465.348,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Desenvolvimento S.A.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Município | UF | Protocolo | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- |
+| Cachoeira do Sul | RS | 3347.2.0606/2018 | Obras de Qualificação Viária do Município de Cachoeira do Sul-RS | BADESUL | 12.465.348,26 |
+|  |  |  |  | Desenvolvimento S.A. |  |

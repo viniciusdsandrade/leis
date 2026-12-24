@@ -21,6 +21,11 @@ O REITOR DA UNIVERSIDADE FEDERAL DO AMAZONAS, usando das atribuições estatutá
 
 PRORROGAR por 02 (dois) anos, a validade do Concurso Público para provimento de vagas de cargos na Carreira de Magistério Superior, objeto do Edital n° 005 de 19/01/2023, publicado no DOU em 19/01/2023, na seguinte área de conhecimento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 1.902/2023</p></td>      <td rowspan="1" colspan="2"><p>Prorrogação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (inicial)</p></td>      <td rowspan="1" colspan="1"><p>Prazo de validade (final)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FAPSI</p></td>      <td rowspan="1" colspan="1"><p>Neurociências e Cognição</p></td>      <td rowspan="1" colspan="1"><p>28/09/2023 a 28/09/2025</p></td>      <td rowspan="1" colspan="1"><p>29/09/2025</p></td>      <td rowspan="1" colspan="1"><p>29/09/2027</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Unidade</td><td>Área de Conhecimento</td><td>Portaria nº 1.902/2023</td><td colspan="2">Prorrogação</td></tr>
+<tr><td></td><td></td><td></td><td>Prazo de validade (inicial)</td><td>Prazo de validade (final)</td></tr>
+<tr><td>FAPSI</td><td>Neurociências e Cognição</td><td>28/09/2023 a 28/09/2025</td><td>29/09/2025</td><td>29/09/2027</td></tr>
+</table>
 
 SYLVIO MÁRIO PUGA FERREIRA

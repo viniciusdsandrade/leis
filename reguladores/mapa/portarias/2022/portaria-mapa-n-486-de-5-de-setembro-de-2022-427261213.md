@@ -25,7 +25,14 @@ O MINISTRO DE ESTADO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO, no uso da atribu
 
 ''Tabela 2 - Limites máximos de tolerância de defeitos por categoria, expressos em percentual de bulbos na amostra.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIAS</p></td>      <td rowspan="1" colspan="5"><p>DEFEITOS GRAVES</p></td>      <td rowspan="1" colspan="1"><p>TOTAL GRAVES</p></td>      <td rowspan="1" colspan="1"><p>TOTAL LEVES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PODRIDÃO</p></td>      <td rowspan="1" colspan="1"><p>MOFADO</p></td>      <td rowspan="1" colspan="1"><p>MANCHA NEGRA</p></td>      <td rowspan="1" colspan="1"><p>TALO GROSSO</p></td>      <td rowspan="1" colspan="1"><p>BROTADO</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EXTRA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA I</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA II</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>CATEGORIAS</td><td colspan="5">DEFEITOS GRAVES</td><td>TOTAL GRAVES</td><td>TOTAL LEVES</td></tr>
+<tr><td></td><td>PODRIDÃO</td><td>MOFADO</td><td>MANCHA NEGRA</td><td>TALO GROSSO</td><td>BROTADO</td><td></td><td></td></tr>
+<tr><td>EXTRA</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td><td>5</td></tr>
+<tr><td>CATEGORIA I</td><td>1</td><td>2</td><td>3</td><td>3</td><td>3</td><td>5</td><td>10</td></tr>
+<tr><td>CATEGORIA II</td><td>2</td><td>3</td><td>5</td><td>5</td><td>5</td><td>10</td><td>15</td></tr>
+</table>
 
 '' (NR)
 

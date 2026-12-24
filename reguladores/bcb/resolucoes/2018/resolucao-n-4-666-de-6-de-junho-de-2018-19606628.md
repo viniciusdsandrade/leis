@@ -169,33 +169,76 @@ a) Culturas de Inverno
 
 I - Grãos
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Produtos</p> 			</td> 			<td> 			<p>Regiões e Estados amparados</p> 			</td> 			<td> 			<p>Unidade</p> 			</td> 			<td> 			<p>Preços de Referência (R$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Aveia - tipo 1</p> 			</td> 			<td> 			<p>Sul</p> 			</td> 			<td> </td> 			<td> 			<p>29,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canola</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>50,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cevada</p> 			</td> 			<td> 			<p>Centro-oeste, Sudeste e Sul</p> 			</td> 			<td> 			<p>60 kg</p> 			</td> 			<td> 			<p>30,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Girassol</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>42,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Triticale</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>19,85</p> 			</td> 		</tr> 	</tbody> </table>
+| Produtos | Regiões e Estados amparados | Unidade | Preços de Referência (R$/unidade) |
+| --- | --- | --- | --- |
+| Aveia - tipo 1 | Sul |  | 29,60 |
+| Canola |  |  | 50,63 |
+| Cevada | Centro-oeste, Sudeste e Sul | 60 kg | 30,29 |
+| Girassol |  |  | 42,15 |
+| Triticale |  |  | 19,85 |
 
 II - Sementes(1)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Produtos</p> 			</td> 			<td> 			<p>Regiões e Estados amparados</p> 			</td> 			<td> 			<p>Unidade</p> 			</td> 			<td> 			<p>Preços de Referência (R$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Aveia</p> 			</td> 			<td> 			<p>Sul</p> 			</td> 			<td> </td> 			<td> 			<p>0,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cevada</p> 			</td> 			<td> </td> 			<td> 			<p>kg</p> 			</td> 			<td> 			<p>0,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Girassol</p> 			</td> 			<td> 			<p>Centro-oeste, Sudeste e Sul</p> 			</td> 			<td> </td> 			<td> 			<p>0,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Triticale</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>0,57</p> 			</td> 		</tr> 	</tbody> </table>
+| Produtos | Regiões e Estados amparados | Unidade | Preços de Referência (R$/unidade) |
+| --- | --- | --- | --- |
+| Aveia | Sul |  | 0,84 |
+| Cevada |  | kg | 0,79 |
+| Girassol | Centro-oeste, Sudeste e Sul |  | 0,97 |
+| Triticale |  |  | 0,57 |
 
 (1)Genética, básica e certificada S1 e S2, de acordo com o artigo 35 do Decreto nº 5.153, de 23 de julho de 2004, que regulamentou a Lei nº 10.711, de 5 de agosto de 2003.
 
 b) Culturas Regionais
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Produtos</p> 			</td> 			<td> 			<p>Regiões e Estados amparados</p> 			</td> 			<td> 			<p>Unidade</p> 			</td> 			<td> 			<p>Preços de Referência (R$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Alho</p> 			</td> 			<td> 			<p>Sul</p> 			</td> 			<td> 			<p>kg</p> 			</td> 			<td> 			<p>4,81</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Centro-Oeste, Nordeste e Sudeste</p> 			</td> 			<td> </td> 			<td> 			<p>4,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Castanha de caju</p> 			</td> 			<td> 			<p>Nordeste e Norte</p> 			</td> 			<td> </td> 			<td> 			<p>2,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Casulo de seda - 15% seda</p> 			</td> 			<td> 			<p>PR e SP</p> 			</td> 			<td> 			<p>kg</p> 			</td> 			<td> 			<p>18,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Guaraná - tipo 1</p> 			</td> 			<td> 			<p>Centro-Oeste e Norte</p> 			</td> 			<td> </td> 			<td> 			<p>18,27</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Nordeste</p> 			</td> 			<td> </td> 			<td> 			<p>9,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Mamona (baga)</p> 			</td> 			<td> 			<p>Brasil</p> 			</td> 			<td> 			<p>60 kg</p> 			</td> 			<td> 			<p>101,11</p> 			</td> 		</tr> 	</tbody> </table>
+| Produtos | Regiões e Estados amparados | Unidade | Preços de Referência (R$/unidade) |
+| --- | --- | --- | --- |
+| Alho | Sul | kg | 4,81 |
+|  | Centro-Oeste, Nordeste e Sudeste |  | 4,23 |
+| Castanha de caju | Nordeste e Norte |  | 2,44 |
+| Casulo de seda - 15% seda | PR e SP | kg | 18,84 |
+| Guaraná - tipo 1 | Centro-Oeste e Norte |  | 18,27 |
+|  | Nordeste |  | 9,93 |
+| Mamona (baga) | Brasil | 60 kg | 101,11 |
 
 c) Culturas de Verão
 
 I - Grãos
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Produtos</p> 			</td> 			<td> 			<p>Regiões e Estados amparados</p> 			</td> 			<td> 			<p>Unidade</p> 			</td> 			<td> 			<p>Preços de Referência (R$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Amendoim</p> 			</td> 			<td> 			<p>Brasil</p> 			</td> 			<td> 			<p>25 Kg</p> 			</td> 			<td> 			<p>24,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Milho pipoca</p> 			</td> 			<td> 			<p>Centro-Oeste, Sudeste, Sul e BA-Sul</p> 			</td> 			<td> 			<p>kg</p> 			</td> 			<td> 			<p>0,53</p> 			</td> 		</tr> 	</tbody> </table>
+| Produtos | Regiões e Estados amparados | Unidade | Preços de Referência (R$/unidade) |
+| --- | --- | --- | --- |
+| Amendoim | Brasil | 25 Kg | 24,38 |
+| Milho pipoca | Centro-Oeste, Sudeste, Sul e BA-Sul | kg | 0,53 |
 
 II - Sementes(1)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Produtos</p> 			</td> 			<td> 			<p>Regiões e Estados amparados</p> 			</td> 			<td> 			<p>Unidade</p> 			</td> 			<td> 			<p>Preços de Referência (R$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Amendoim</p> 			</td> 			<td> 			<p>Brasil</p> 			</td> 			<td> 			<p>kg</p> 			</td> 			<td> 			<p>3,25</p> 			</td> 		</tr> 	</tbody> </table>
+| Produtos | Regiões e Estados amparados | Unidade | Preços de Referência (R$/unidade) |
+| --- | --- | --- | --- |
+| Amendoim | Brasil | kg | 3,25 |
 
 (1)Genética, básica e certificada S1 e S2, de acordo com o artigo 35 do Decreto nº 5.153, de 23 de julho de 2004, que regulamentou a Lei nº 10.711, de 5 de agosto de 2003.
 
 d) Demais Produtos
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Produtos</p> 			</td> 			<td> 			<p>Regiões e Estados amparados</p> 			</td> 			<td> 			<p>Unidade</p> 			</td> 			<td> 			<p>Preços de Referência (R$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Abacaxi</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>0,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acerola</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>0,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Banana</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>0,55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Goiaba</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>0,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Lã ovina</p> 			</td> 			<td> </td> 			<td> 			<p>kg</p> 			</td> 			<td> 			<p>14,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>- Ideal e Merino</p> 			</td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>- Corriedale</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>8,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>- Romney e cruzamentos</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>5,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>- Demais</p> 			</td> 			<td> 			<p>Brasil</p> 			</td> 			<td> </td> 			<td> 			<p>3,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Maçã</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>0,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Mamão</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>0,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Manga</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>1,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Maracujá</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>1,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Mel de abelha</p> 			</td> 			<td> </td> 			<td> 			<p>kg</p> 			</td> 			<td> 			<p>8,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Morango</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>3,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pêssego</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>0,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Suíno vivo</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>3,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Tomate industrial</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>0,20</p> 			</td> 		</tr> 	</tbody> </table>
+| Produtos | Regiões e Estados amparados | Unidade | Preços de Referência (R$/unidade) |
+| --- | --- | --- | --- |
+| Abacaxi |  |  | 0,65 |
+| Acerola |  |  | 0,91 |
+| Banana |  |  | 0,55 |
+| Goiaba |  |  | 0,47 |
+| Lã ovina |  | kg | 14,50 |
+| - Ideal e Merino |  |  |  |
+| - Corriedale |  |  | 8,60 |
+| - Romney e cruzamentos |  |  | 5,50 |
+| - Demais | Brasil |  | 3,50 |
+| Maçã |  |  | 0,77 |
+| Mamão |  |  | 0,37 |
+| Manga |  |  | 1,19 |
+| Maracujá |  |  | 1,18 |
+| Mel de abelha |  | kg | 8,00 |
+| Morango |  |  | 3,05 |
+| Pêssego |  |  | 0,80 |
+| Suíno vivo |  |  | 3,10 |
+| Tomate industrial |  |  | 0,20 |
 
 " (NR)
 

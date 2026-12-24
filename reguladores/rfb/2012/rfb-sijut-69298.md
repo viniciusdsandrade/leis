@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69298/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69298/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69298"
-sha256_texto: "233e96301b28ebaa31fc3292c7bec916c19956430a3ddc92f08c4033d6faf0f9"
+sha256_texto: "166564e76e2639ef4f2821edc50a877a12db76f332489ca76cd4e6f8c4d72cb4"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/REC nº 7, de 5 de janeiro de 2012
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL EM RECIFE/PE , tendo em vista a competência deleg
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II da pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de 01 de fevereiro de 2012, conforme proposta de exclusão da PGFN exarada no processo administrativo a seguir indicado.
 
-<table>  											<col>  											<col>  											<col>  											<tr>  												<td>  													<p>CNPJ  													  													</p>  												</td>  												<td>  													<p>NOME  													EMPRESARIAL   													</p>  												</td>  												<td>  													<p>PROCESSO  													  													</p>  												</td>  											</tr>  											<tr>  												<td>  													<p>12.594.040/0001-98</p>  												</td>  												<td>  													<p>KAMBOOGIE  													BRASIL LOGÍSTICA</p>  												</td>  												<td>  													<p>12883.003082/2011-04</p>  												</td>  											</tr>  										</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 12.594.040/0001-98 | KAMBOOGIE BRASIL LOGÍSTICA | 12883.003082/2011-04 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

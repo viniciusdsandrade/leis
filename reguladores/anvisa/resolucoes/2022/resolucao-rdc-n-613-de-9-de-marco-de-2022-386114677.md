@@ -59,4 +59,5 @@ a) Quantidade total de produto necessário para realização da pesquisa aprovad
 
 b) Importações realizadas anteriormente nos termos do art. 6º desta Resolução." (NR)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade da importação (Siscomex, Remessa Expressa)</p></td>      <td rowspan="1" colspan="1"><p>Nº de LI ou de HAWB</p></td>      <td rowspan="1" colspan="1"><p>Data do desembaraço da mercadoria</p></td>      <td rowspan="1" colspan="1"><p>Quantidade Importada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Modalidade da importação (Siscomex, Remessa Expressa) | Nº de LI ou de HAWB | Data do desembaraço da mercadoria | Quantidade Importada |
+| --- | --- | --- | --- |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/27135/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/27135/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "27135"
-sha256_texto: "1dbe91d5138374b5f1dcb688e99fe35526753293787657395da924ed45a7abcf"
+sha256_texto: "53670f344a876f634def3361443a2305f0a260503af8c591d0e17afe615a387b"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 368, de 27 de outubro de 2005
@@ -31,7 +31,10 @@ Valores em R$ Milhões
 
 ORIGEM META GIFA/PRÓ-LABORE ARRECADAÇÃO EFETIVA ÍNDICE REALIZAÇÃO DA META TRIBUTOS ADMINISTRADOS PELA RFB (EXCETO CONTRIBUIÇÕES PREVIDENCIÁRIAS) 230.722 241.875 104,83% CONTRIBUIÇÕES PREVIDENCIÁRIAS 72.706 75.359 103,65%
 
-<table>    <tbody><tr>    <td>    <p>ORIGEM </p>      </td>    <td>    <p>META GIFA/PRÓ-LABORE</p>      </td>    <td>     <p>ARRECADAÇÃO EFETIVA</p>      </td>    <td>    <p>ÍNDICE REALIZAÇÃO DA META</p>      </td>    </tr>   <tr>    <td>     <p>TRIBUTOS    ADMINISTRADOS PELA RFB (EXCETO CONTRIBUIÇÕES PREVIDENCIÁRIAS) </p>      </td>    <td>    <p>230.722</p>      </td>    <td>    <p>241.875</p>       </td>    <td>    <p>104,83%</p>      </td>    </tr>   <tr>    <td>    <p>CONTRIBUIÇÕES    PREVIDENCIÁRIAS </p>       </td>    <td>    <p>72.706</p>      </td>    <td>    <p>75.359</p>      </td>    <td>     <p>103,65%</p>           </td>    </tr>  </tbody></table>
+| ORIGEM | META GIFA/PRÓ-LABORE | ARRECADAÇÃO EFETIVA | ÍNDICE REALIZAÇÃO DA META |
+| --- | --- | --- | --- |
+| TRIBUTOS ADMINISTRADOS PELA RFB (EXCETO CONTRIBUIÇÕES PREVIDENCIÁRIAS) | 230.722 | 241.875 | 104,83% |
+| CONTRIBUIÇÕES PREVIDENCIÁRIAS | 72.706 | 75.359 | 103,65% |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

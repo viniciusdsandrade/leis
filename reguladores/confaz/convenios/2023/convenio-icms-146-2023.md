@@ -31,7 +31,15 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MEDICAMENTO</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Cisplatina</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>Cloridrato de Daunorrubicina</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>Cloridrato de Idarrubicina</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>Cloridrato de Irinotecano</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>Metotrexato</p> </td> </tr><tr><td> <p>81</p> </td> <td> <p>Sulfato de Vincristina</p> </td> </tr><tr><td> <p>108</p> </td> <td> <p>Cloridrato de Doxorrubicina</p> </td> </tr></tbody></table>
+| ITEM | MEDICAMENTO |
+| --- | --- |
+| 23 | Cisplatina |
+| 30 | Cloridrato de Daunorrubicina |
+| 34 | Cloridrato de Idarrubicina |
+| 35 | Cloridrato de Irinotecano |
+| 60 | Metotrexato |
+| 81 | Sulfato de Vincristina |
+| 108 | Cloridrato de Doxorrubicina |
 
 ”.
 
@@ -39,7 +47,11 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MEDICAMENTO</p> </td> </tr><tr><td> <p>170</p> </td> <td> <p>Pemetrexede dissódico hemipentaidratado</p> </td> </tr><tr><td> <p>171</p> </td> <td> <p>Pemetrexede dissódico heptaidratado</p> </td> </tr><tr><td> <p>172</p> </td> <td> <p>Docetaxel tri-hidratado</p> </td> </tr></tbody></table>
+| ITEM | MEDICAMENTO |
+| --- | --- |
+| 170 | Pemetrexede dissódico hemipentaidratado |
+| 171 | Pemetrexede dissódico heptaidratado |
+| 172 | Docetaxel tri-hidratado |
 
 ”.
 

@@ -23,7 +23,13 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam incluídos no Anexo II da Resolução nº 125, de 15 de dezembro de 2016, conforme descrições e alíquotas a seguir discriminadas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Alíquota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4011.20.90</p><p></p></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Pneumáticos novos, de borracha, dos tipos utilizados em caminhões, nas medidas 295/80 R22,5.</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 002 - Pneumáticos novos, de borracha, dos tipos utilizados em caminhões, nas medidas 275/80 R22,5.</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 003 - Pneumáticos novos, de borracha, dos tipos utilizados em caminhões, nas medidas 215/80 R17,5.</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 004 - Pneumáticos novos, de borracha, dos tipos utilizados em caminhões, nas medidas 235/80 R17,5.</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 005 - Pneumáticos novos, de borracha, dos tipos utilizados em caminhões, nas medidas 12.00 R24.</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>     </tr>    </tbody>   </table>
+| NCM | Descrição | Alíquota |
+| --- | --- | --- |
+| 4011.20.90 | Ex 001 - Pneumáticos novos, de borracha, dos tipos utilizados em caminhões, nas medidas 295/80 R22,5. | 0% |
+|  | Ex 002 - Pneumáticos novos, de borracha, dos tipos utilizados em caminhões, nas medidas 275/80 R22,5. | 0% |
+|  | Ex 003 - Pneumáticos novos, de borracha, dos tipos utilizados em caminhões, nas medidas 215/80 R17,5. | 0% |
+|  | Ex 004 - Pneumáticos novos, de borracha, dos tipos utilizados em caminhões, nas medidas 235/80 R17,5. | 0% |
+|  | Ex 005 - Pneumáticos novos, de borracha, dos tipos utilizados em caminhões, nas medidas 12.00 R24. | 0% |
 
 **Art. 2º** No Anexo I da Resolução da Câmara de Comercio Exterior nº 125, de 2016, a alíquota correspondente ao código 4011.20.90 da Nomenclatura Comum do MERCOSUL - NCM fica assinalada com o sinal gráfico "#".
 

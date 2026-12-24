@@ -27,37 +27,55 @@ Considerando o constante dos autos do processo nº 25000.054420/2024-12, resolve
 
 Unimed Extremo Oeste Catarinense Cooperativa de Trabalho Médico - ANS 340251
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antonio Marcos Weschenfelder Duarte</p></td>      <td rowspan="1" colspan="1"><p>CRM - SC 8060</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Talia Prestes Muller</p></td>      <td rowspan="1" colspan="1"><p>CRF - SC 19110</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Antonio Marcos Weschenfelder Duarte | CRM - SC 8060 |
+| Talia Prestes Muller | CRF - SC 19110 |
 
 Unimed Pato Branco Sociedade Cooperativa de Médicos - ANS 370681
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniella Guimarães Batista Morrone</p></td>      <td rowspan="1" colspan="1"><p>CRM - PR 27830</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Daniella Guimarães Batista Morrone | CRM - PR 27830 |
 
 Unimed São José dos Campos - Cooperativa de Trabalho Médico - ANS 33.187-2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mariana Moretti Cerruti</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 130898</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Mariana Moretti Cerruti | CRM - SP 130898 |
 
 Unimed de Araraquara Cooperativa de Trabalho Médico - ANS 364312
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Haroldo Aurelio Baptistini Pestana</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 49859</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Haroldo Aurelio Baptistini Pestana | CRM - SP 49859 |
 
 Unimed de Paranavaí Cooperativa de Trabalho Médico - ANS 320862
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Emilia Bezerra da Costa Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>CRM - PR 21.587</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Maria Emilia Bezerra da Costa Rodrigues | CRM - PR 21.587 |
 
 Austaclínicas Assistência Médica e Hospitalar Ltda. - ANS 32741-7
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ronaldo Gonçalves da Silva</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 139120</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Ronaldo Gonçalves da Silva | CRM - SP 139120 |
 
 2º - Descadastrar os profissionais de saúde, da atribuição de auditores da Operadora de Plano e Seguro de Saúde abaixo relacionados:
 
 Unimed Extremo Oeste Catarinense Cooperativa de Trabalho Médico - ANS 340251
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adair Schneider</p></td>      <td rowspan="1" colspan="1"><p>CRM - SC 6232</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Angélica Ullmann Piovezan</p></td>      <td rowspan="1" colspan="1"><p>CRF - SC 11.807</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| Adair Schneider | CRM - SC 6232 |
+| Angélica Ullmann Piovezan | CRF - SC 11.807 |
 
 Unimed São José dos Campos - Cooperativa de Trabalho Médico - ANS 33.187-2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>André Camargo Farinha</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 127143</p></td>     </tr>    </tbody>   </table>
+| NOME | REGISTRO |
+| --- | --- |
+| André Camargo Farinha | CRM - SP 127143 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

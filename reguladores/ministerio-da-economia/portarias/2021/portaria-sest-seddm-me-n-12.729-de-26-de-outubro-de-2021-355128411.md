@@ -29,10 +29,278 @@ RICARDO MOURA DE ARAUJO FARIA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>745.111.832</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.0.0.00.00 - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.1.0.00.00 - Geração Própria</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>34.512.492</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>10.005.147</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.00.00 - Direto</p></td>      <td rowspan="1" colspan="1"><p>10.005.147</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.9.0.00.00 - Outras Fontes</p></td>      <td rowspan="1" colspan="1"><p>24.507.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.0.00.00 - Internas</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>745.111.832</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>614.798.512</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.0.00.00 - Internas</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE: 32228 - FURNAS - Centrais Elétricas S.A.</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.0.00.00 - Internas</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>164.825.812</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.0.0.00.00 - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.1.0.00.00 - Geração Própria</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>34.512.492</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>10.005.147</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.00.00 - Direto</p></td>      <td rowspan="1" colspan="1"><p>10.005.147</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.9.0.00.00 - Outras Fontes</p></td>      <td rowspan="1" colspan="1"><p>24.507.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>164.825.812</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>34.512.492</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>3.204.807</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>3.204.807</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>3.204.807</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.00.00 - Direto</p></td>      <td rowspan="1" colspan="1"><p>3.204.807</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>3.204.807</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>3.204.807</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE: 39213 - Companhia Docas do Estado de São Paulo - CODESP</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.0.0.00.00 - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.1.0.00.00 - Geração Própria</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE: 39215 - Companhia Docas do Pará - CDP</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>1.711.883</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>1.711.883</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>1.711.883</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.00.00 - Direto</p></td>      <td rowspan="1" colspan="1"><p>1.711.883</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>1.711.883</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>1.711.883</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE: 39216 - Companhia Docas do Rio de Janeiro - CDRJ</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>5.088.457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>5.088.457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>5.088.457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.00.00 - Direto</p></td>      <td rowspan="1" colspan="1"><p>5.088.457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>5.088.457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>5.088.457</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ANEXO I</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>745.111.832</td></tr>
+<tr><td>6.1.0.0.00.00 - Recursos Próprios</td><td>130.313.320</td></tr>
+<tr><td>6.1.1.0.00.00 - Geração Própria</td><td>130.313.320</td></tr>
+<tr><td>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>34.512.492</td></tr>
+<tr><td>6.2.1.0.00.00 - Tesouro</td><td>10.005.147</td></tr>
+<tr><td>6.2.1.1.00.00 - Direto</td><td>10.005.147</td></tr>
+<tr><td>6.2.9.0.00.00 - Outras Fontes</td><td>24.507.345</td></tr>
+<tr><td>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</td><td>580.286.020</td></tr>
+<tr><td>6.3.1.0.00.00 - Internas</td><td>580.286.020</td></tr>
+<tr><td>TOTAL GERAL</td><td>745.111.832</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>130.313.320</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>614.798.512</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td>ANEXO I</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>580.286.020</td></tr>
+<tr><td>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</td><td>580.286.020</td></tr>
+<tr><td>6.3.1.0.00.00 - Internas</td><td>580.286.020</td></tr>
+<tr><td>TOTAL GERAL</td><td>580.286.020</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>580.286.020</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td>UNIDADE: 32228 - FURNAS - Centrais Elétricas S.A.</td><td></td></tr>
+<tr><td>ANEXO I</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>580.286.020</td></tr>
+<tr><td>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</td><td>580.286.020</td></tr>
+<tr><td>6.3.1.0.00.00 - Internas</td><td>580.286.020</td></tr>
+<tr><td>TOTAL GERAL</td><td>580.286.020</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>580.286.020</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 39000 - Ministério da Infraestrutura</td><td></td></tr>
+<tr><td>ANEXO I</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>164.825.812</td></tr>
+<tr><td>6.1.0.0.00.00 - Recursos Próprios</td><td>130.313.320</td></tr>
+<tr><td>6.1.1.0.00.00 - Geração Própria</td><td>130.313.320</td></tr>
+<tr><td>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>34.512.492</td></tr>
+<tr><td>6.2.1.0.00.00 - Tesouro</td><td>10.005.147</td></tr>
+<tr><td>6.2.1.1.00.00 - Direto</td><td>10.005.147</td></tr>
+<tr><td>6.2.9.0.00.00 - Outras Fontes</td><td>24.507.345</td></tr>
+<tr><td>TOTAL GERAL</td><td>164.825.812</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>130.313.320</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>34.512.492</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 39000 - Ministério da Infraestrutura</td><td></td></tr>
+<tr><td>UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA</td><td></td></tr>
+<tr><td>ANEXO I</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>3.204.807</td></tr>
+<tr><td>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>3.204.807</td></tr>
+<tr><td>6.2.1.0.00.00 - Tesouro</td><td>3.204.807</td></tr>
+<tr><td>6.2.1.1.00.00 - Direto</td><td>3.204.807</td></tr>
+<tr><td>TOTAL GERAL</td><td>3.204.807</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>3.204.807</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 39000 - Ministério da Infraestrutura</td><td></td></tr>
+<tr><td>UNIDADE: 39213 - Companhia Docas do Estado de São Paulo - CODESP</td><td></td></tr>
+<tr><td>ANEXO I</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>130.313.320</td></tr>
+<tr><td>6.1.0.0.00.00 - Recursos Próprios</td><td>130.313.320</td></tr>
+<tr><td>6.1.1.0.00.00 - Geração Própria</td><td>130.313.320</td></tr>
+<tr><td>TOTAL GERAL</td><td>130.313.320</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>130.313.320</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>0</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 39000 - Ministério da Infraestrutura</td><td></td></tr>
+<tr><td>UNIDADE: 39215 - Companhia Docas do Pará - CDP</td><td></td></tr>
+<tr><td>ANEXO I</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>1.711.883</td></tr>
+<tr><td>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>1.711.883</td></tr>
+<tr><td>6.2.1.0.00.00 - Tesouro</td><td>1.711.883</td></tr>
+<tr><td>6.2.1.1.00.00 - Direto</td><td>1.711.883</td></tr>
+<tr><td>TOTAL GERAL</td><td>1.711.883</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>1.711.883</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 39000 - Ministério da Infraestrutura</td><td></td></tr>
+<tr><td>UNIDADE: 39216 - Companhia Docas do Rio de Janeiro - CDRJ</td><td></td></tr>
+<tr><td>ANEXO I</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>5.088.457</td></tr>
+<tr><td>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>5.088.457</td></tr>
+<tr><td>6.2.1.0.00.00 - Tesouro</td><td>5.088.457</td></tr>
+<tr><td>6.2.1.1.00.00 - Direto</td><td>5.088.457</td></tr>
+<tr><td>TOTAL GERAL</td><td>5.088.457</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>5.088.457</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>24.507.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>24.507.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.9.0.00.00 - Outras Fontes</p></td>      <td rowspan="1" colspan="1"><p>24.507.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>24.507.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>24.507.345</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 39000 - Ministério da Infraestrutura</td><td></td></tr>
+<tr><td>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</td><td></td></tr>
+<tr><td>ANEXO I</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>24.507.345</td></tr>
+<tr><td>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>24.507.345</td></tr>
+<tr><td>6.2.9.0.00.00 - Outras Fontes</td><td>24.507.345</td></tr>
+<tr><td>TOTAL GERAL</td><td>24.507.345</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>24.507.345</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO II</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>745.111.832</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.0.0.00.00 - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>590.266.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.1.0.00.00 - Geração Própria</p></td>      <td rowspan="1" colspan="1"><p>590.266.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>154.845.812</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>154.845.812</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td>      <td rowspan="1" colspan="1"><p>154.845.812</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>745.111.832</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>590.266.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>154.845.812</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO II</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.0.0.00.00 - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.1.0.00.00 - Geração Própria</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 32000 - Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE: 32228 - FURNAS - Centrais Elétricas S.A.</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO II</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.0.0.00.00 - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.1.0.00.00 - Geração Própria</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>580.286.020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO II</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>164.825.812</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.0.0.00.00 - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>9.980.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.1.0.00.00 - Geração Própria</p></td>      <td rowspan="1" colspan="1"><p>9.980.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>154.845.812</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>154.845.812</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td>      <td rowspan="1" colspan="1"><p>154.845.812</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>164.825.812</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>9.980.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>154.845.812</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO II</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>3.204.807</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>3.204.807</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>3.204.807</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td>      <td rowspan="1" colspan="1"><p>3.204.807</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>3.204.807</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>3.204.807</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE: 39213 - Companhia Docas do Estado de São Paulo - CODESP</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO II</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>130.313.320</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE: 39215 - Companhia Docas do Pará - CDP</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO II</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>1.711.883</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>1.711.883</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>1.711.883</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td>      <td rowspan="1" colspan="1"><p>1.711.883</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>1.711.883</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>1.711.883</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE: 39216 - Companhia Docas do Rio de Janeiro - CDRJ</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO II</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>5.088.457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>5.088.457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>5.088.457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td>      <td rowspan="1" colspan="1"><p>5.088.457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>5.088.457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>5.088.457</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO II</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>24.507.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.0.0.00.00 - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>9.980.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.1.0.00.00 - Geração Própria</p></td>      <td rowspan="1" colspan="1"><p>9.980.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td>      <td rowspan="1" colspan="1"><p>14.527.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.0.00.00 - Tesouro</p></td>      <td rowspan="1" colspan="1"><p>14.527.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td>      <td rowspan="1" colspan="1"><p>14.527.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>24.507.345</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>9.980.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>14.527.345</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ANEXO II</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>745.111.832</td></tr>
+<tr><td>6.1.0.0.00.00 - Recursos Próprios</td><td>590.266.020</td></tr>
+<tr><td>6.1.1.0.00.00 - Geração Própria</td><td>590.266.020</td></tr>
+<tr><td>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>154.845.812</td></tr>
+<tr><td>6.2.1.0.00.00 - Tesouro</td><td>154.845.812</td></tr>
+<tr><td>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</td><td>154.845.812</td></tr>
+<tr><td>TOTAL GERAL</td><td>745.111.832</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>590.266.020</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>154.845.812</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td>ANEXO II</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>580.286.020</td></tr>
+<tr><td>6.1.0.0.00.00 - Recursos Próprios</td><td>580.286.020</td></tr>
+<tr><td>6.1.1.0.00.00 - Geração Própria</td><td>580.286.020</td></tr>
+<tr><td>TOTAL GERAL</td><td>580.286.020</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>580.286.020</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>0</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 32000 - Ministério de Minas e Energia</td><td></td></tr>
+<tr><td>UNIDADE: 32228 - FURNAS - Centrais Elétricas S.A.</td><td></td></tr>
+<tr><td>ANEXO II</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>580.286.020</td></tr>
+<tr><td>6.1.0.0.00.00 - Recursos Próprios</td><td>580.286.020</td></tr>
+<tr><td>6.1.1.0.00.00 - Geração Própria</td><td>580.286.020</td></tr>
+<tr><td>TOTAL GERAL</td><td>580.286.020</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>580.286.020</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>0</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 39000 - Ministério da Infraestrutura</td><td></td></tr>
+<tr><td>ANEXO II</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>164.825.812</td></tr>
+<tr><td>6.1.0.0.00.00 - Recursos Próprios</td><td>9.980.000</td></tr>
+<tr><td>6.1.1.0.00.00 - Geração Própria</td><td>9.980.000</td></tr>
+<tr><td>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>154.845.812</td></tr>
+<tr><td>6.2.1.0.00.00 - Tesouro</td><td>154.845.812</td></tr>
+<tr><td>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</td><td>154.845.812</td></tr>
+<tr><td>TOTAL GERAL</td><td>164.825.812</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>9.980.000</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>154.845.812</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 39000 - Ministério da Infraestrutura</td><td></td></tr>
+<tr><td>UNIDADE: 39211 - Companhia Docas do Espírito Santo - CODESA</td><td></td></tr>
+<tr><td>ANEXO II</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>3.204.807</td></tr>
+<tr><td>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>3.204.807</td></tr>
+<tr><td>6.2.1.0.00.00 - Tesouro</td><td>3.204.807</td></tr>
+<tr><td>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</td><td>3.204.807</td></tr>
+<tr><td>TOTAL GERAL</td><td>3.204.807</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>3.204.807</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 39000 - Ministério da Infraestrutura</td><td></td></tr>
+<tr><td>UNIDADE: 39213 - Companhia Docas do Estado de São Paulo - CODESP</td><td></td></tr>
+<tr><td>ANEXO II</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>130.313.320</td></tr>
+<tr><td>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>130.313.320</td></tr>
+<tr><td>6.2.1.0.00.00 - Tesouro</td><td>130.313.320</td></tr>
+<tr><td>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</td><td>130.313.320</td></tr>
+<tr><td>TOTAL GERAL</td><td>130.313.320</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>130.313.320</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 39000 - Ministério da Infraestrutura</td><td></td></tr>
+<tr><td>UNIDADE: 39215 - Companhia Docas do Pará - CDP</td><td></td></tr>
+<tr><td>ANEXO II</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>1.711.883</td></tr>
+<tr><td>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>1.711.883</td></tr>
+<tr><td>6.2.1.0.00.00 - Tesouro</td><td>1.711.883</td></tr>
+<tr><td>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</td><td>1.711.883</td></tr>
+<tr><td>TOTAL GERAL</td><td>1.711.883</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>1.711.883</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 39000 - Ministério da Infraestrutura</td><td></td></tr>
+<tr><td>UNIDADE: 39216 - Companhia Docas do Rio de Janeiro - CDRJ</td><td></td></tr>
+<tr><td>ANEXO II</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>5.088.457</td></tr>
+<tr><td>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>5.088.457</td></tr>
+<tr><td>6.2.1.0.00.00 - Tesouro</td><td>5.088.457</td></tr>
+<tr><td>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</td><td>5.088.457</td></tr>
+<tr><td>TOTAL GERAL</td><td>5.088.457</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>5.088.457</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 39000 - Ministério da Infraestrutura</td><td></td></tr>
+<tr><td>UNIDADE: 39256 - Empresa Brasileira de Infraestrutura Aeroportuária - INFRAERO</td><td></td></tr>
+<tr><td>ANEXO II</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>24.507.345</td></tr>
+<tr><td>6.1.0.0.00.00 - Recursos Próprios</td><td>9.980.000</td></tr>
+<tr><td>6.1.1.0.00.00 - Geração Própria</td><td>9.980.000</td></tr>
+<tr><td>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</td><td>14.527.345</td></tr>
+<tr><td>6.2.1.0.00.00 - Tesouro</td><td>14.527.345</td></tr>
+<tr><td>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</td><td>14.527.345</td></tr>
+<tr><td>TOTAL GERAL</td><td>24.507.345</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>9.980.000</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>14.527.345</td></tr>
+</table>

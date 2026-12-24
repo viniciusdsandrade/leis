@@ -311,4 +311,7 @@ CAIO VIEIRA DE MELLO
 
 ## ANEXO I — Índice de Localidades
 
-<table><tr></tr><tr><td><p>i=1,0</p></td><td><p>i=1,4</p></td><td><p>i=1,8</p></td><td><p>i=2,2</p></td><td><p>i=2,6</p></td><td><p>i=3,0</p></td></tr><tr><td><p>Demais localidades</p></td><td><p>Campo Grande/MS</p><p>Cuiabá/MT</p><p>Teófilo Otoni/MG</p><p>Paracatu/MG</p></td><td><p>Dourados/MS</p><p>Palmas/TO</p><p>Passo Fundo/RS</p><p>Rondonópolis/MT</p><p>Teixeira de Freitas/BA</p><p>Uruguaiana/RS</p></td><td><p>Barreiras/BA</p><p>Imperatriz/MA</p><p>Manaus/AM</p><p>Santo Ângelo/RS</p><p>Secretaria de Inspeção do Trabalho - SIT</p></td><td><p>Altamira/PA</p><p>Boa Vista/RR</p><p>Macapá/AP</p><p>Macapá/AP</p></td><td><p>Corregedoria</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Porto Velho/RO</p><p>Rio Branco/AC</p><p>Santarém/PA</p></td><td></td></tr></table>
+| i=1,0 | i=1,4 | i=1,8 | i=2,2 | i=2,6 | i=3,0 |
+| --- | --- | --- | --- | --- | --- |
+| Demais localidades | Campo Grande/MS<br>Cuiabá/MT<br>Teófilo Otoni/MG<br>Paracatu/MG | Dourados/MS<br>Palmas/TO<br>Passo Fundo/RS<br>Rondonópolis/MT<br>Teixeira de Freitas/BA<br>Uruguaiana/RS | Barreiras/BA<br>Imperatriz/MA<br>Manaus/AM<br>Santo Ângelo/RS<br>Secretaria de Inspeção do Trabalho - SIT | Altamira/PA<br>Boa Vista/RR<br>Macapá/AP<br>Macapá/AP | Corregedoria |
+|  |  |  |  | Porto Velho/RO<br>Rio Branco/AC<br>Santarém/PA |  |

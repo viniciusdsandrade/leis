@@ -37,7 +37,29 @@ ANEXO I.1
 
 Classes e subclasses dos benefícios financeiros e não financeiros
 
-<table><tr></tr><tr><td><p><strong>Tipo</strong></p></td><td><p><strong>Classe</strong></p></td><td><p><strong>Subclasse</strong></p></td></tr><tr><td><p><strong>Benefício</strong></p><p><strong>Financeiro</strong></p></td><td><p>Gastos evitados</p></td><td><p>Suspensão de pagamento não continuado indevido</p></td></tr><tr><td></td><td></td><td><p>Suspensão de pagamento continuado indevido</p></td></tr><tr><td></td><td></td><td><p>Redução nos valores licitados/contratados, mantendo a mesma quantidade e qualidade necessárias de bens e serviços.</p></td></tr><tr><td></td><td></td><td><p>Cancelamento de Licitação/Contrato com objeto desnecessário, inconsistente ou inadequado tecnicamente</p></td></tr><tr><td></td><td></td><td><p>Compatibilização do objeto contratado com as especificações ou com o projeto</p></td></tr><tr><td></td><td></td><td><p>Incremento da eficiência, eficácia ou efetividade de programa de governo</p></td></tr><tr><td></td><td></td><td><p>Eliminação de desperdícios ou redução de custos administrativos</p></td></tr><tr><td></td><td><p>Valores Recuperados</p></td><td><p>Recuperação de valores pagos indevidamente</p></td></tr><tr><td></td><td></td><td><p>Arrecadação de multa legal ou prevista em contrato</p></td></tr><tr><td></td><td></td><td><p>Elevação de receita</p></td></tr><tr><td></td><td></td><td><p>Recuperação do custo de operações de crédito subsidiado</p></td></tr><tr><td><p><strong>Benefício</strong></p><p><strong>Não Financeiro</strong></p></td><td><p>Dependendo do contexto do benefício não financeiro, a subclasse pode ser aplicada a qualquer dimensão e repercussão definidas na Instrução Normativa nº 4/2018</p></td><td><p>Medida de aperfeiçoamento da prestação de serviços públicos</p></td></tr><tr><td></td><td></td><td><p>Medida de aperfeiçoamento da transparência</p></td></tr><tr><td></td><td></td><td><p>Medida de aperfeiçoamento do controle social</p></td></tr><tr><td></td><td></td><td><p>Medida de promoção de sustentabilidade ambiental</p></td></tr><tr><td></td><td></td><td><p>Medida de aperfeiçoamento da capacidade de gerir riscos e de implementação de controles internos</p></td></tr><tr><td></td><td></td><td><p>Outra medida estruturante de aperfeiçoamento dos programas/processos</p></td></tr><tr><td></td><td></td><td><p>Condenação criminal</p></td></tr><tr><td></td><td></td><td><p>Declaração de inidoneidade</p></td></tr><tr><td></td><td></td><td><p>Demissão, cassação ou destituição</p></td></tr><tr><td></td><td></td><td><p>Outras decisões civis e medidas administrativas ou correcionais</p></td></tr></table>
+| **Tipo** | **Classe** | **Subclasse** |
+| --- | --- | --- |
+| **Benefício**<br>**Financeiro** | Gastos evitados | Suspensão de pagamento não continuado indevido |
+|  |  | Suspensão de pagamento continuado indevido |
+|  |  | Redução nos valores licitados/contratados, mantendo a mesma quantidade e qualidade necessárias de bens e serviços. |
+|  |  | Cancelamento de Licitação/Contrato com objeto desnecessário, inconsistente ou inadequado tecnicamente |
+|  |  | Compatibilização do objeto contratado com as especificações ou com o projeto |
+|  |  | Incremento da eficiência, eficácia ou efetividade de programa de governo |
+|  |  | Eliminação de desperdícios ou redução de custos administrativos |
+|  | Valores Recuperados | Recuperação de valores pagos indevidamente |
+|  |  | Arrecadação de multa legal ou prevista em contrato |
+|  |  | Elevação de receita |
+|  |  | Recuperação do custo de operações de crédito subsidiado |
+| **Benefício**<br>**Não Financeiro** | Dependendo do contexto do benefício não financeiro, a subclasse pode ser aplicada a qualquer dimensão e repercussão definidas na Instrução Normativa nº 4/2018 | Medida de aperfeiçoamento da prestação de serviços públicos |
+|  |  | Medida de aperfeiçoamento da transparência |
+|  |  | Medida de aperfeiçoamento do controle social |
+|  |  | Medida de promoção de sustentabilidade ambiental |
+|  |  | Medida de aperfeiçoamento da capacidade de gerir riscos e de implementação de controles internos |
+|  |  | Outra medida estruturante de aperfeiçoamento dos programas/processos |
+|  |  | Condenação criminal |
+|  |  | Declaração de inidoneidade |
+|  |  | Demissão, cassação ou destituição |
+|  |  | Outras decisões civis e medidas administrativas ou correcionais |
 
 ANEXO I.2
 

@@ -31,4 +31,12 @@ ANTONIO WALDEZ GOES DA SILVA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CALENDÁRIO DE REUNIÕES CONDEL/SUDAM - EXERCÍCIO 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REUNIÃO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>LOCAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>10 de fevereiro de 2023 (sexta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Videoconferência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>11 de maio de 2023 (quinta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Videoconferência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>11 de agosto de 2023 (sexta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Videoconferência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>14 de dezembro de 2023 (quinta-feira)</p></td>      <td rowspan="1" colspan="1"><p>Videoconferência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CALENDÁRIO DE REUNIÕES CONDEL/SUDAM - EXERCÍCIO 2023</td></tr>
+<tr><td>REUNIÃO</td><td>DATA</td><td>LOCAL</td></tr>
+<tr><td>25ª Reunião Ordinária</td><td>10 de fevereiro de 2023 (sexta-feira)</td><td>Videoconferência</td></tr>
+<tr><td>26ª Reunião Ordinária</td><td>11 de maio de 2023 (quinta-feira)</td><td>Videoconferência</td></tr>
+<tr><td>27ª Reunião Ordinária</td><td>11 de agosto de 2023 (sexta-feira)</td><td>Videoconferência</td></tr>
+<tr><td>28ª Reunião Ordinária</td><td>14 de dezembro de 2023 (quinta-feira)</td><td>Videoconferência</td></tr>
+</table>

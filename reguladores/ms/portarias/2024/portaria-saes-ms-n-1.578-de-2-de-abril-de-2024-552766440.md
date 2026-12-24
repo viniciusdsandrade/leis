@@ -45,7 +45,11 @@ TRANSPLANTE DE RIM: 24.08
 
 ALAGOAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 23 AL 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Wesley Torres de Araújo, cirurgião geral e vascular, CRM 6780-AL.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: José Ednis Barbosa de Oliveira, nefrologista, CRM 7275-AL.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 23 AL 02
+
+VIII - membro: Wesley Torres de Araújo, cirurgião geral e vascular, CRM 6780-AL.
+
+IX - membro: José Ednis Barbosa de Oliveira, nefrologista, CRM 7275-AL.
 
 **Art. 2°** Ficam incluídos na equipe de transplante habilitada pelo art. 8º, da Portaria SAES/MS nº 499, de 19 de junho de 2023, publicada no Diário Oficial da União nº 116, de 21 de junho de 2023, seção 1, páginas 90 a 92, os membros a seguir:
 
@@ -53,7 +57,17 @@ TRANSPLANTE DE RIM: 24.08
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 99 MG 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Wanderson Pereira de Andrade, urologista, CRM 67601-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Gilson José de Lima, cirurgião geral e urologista, CRM 40989-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Mariana Salomão Braga, nefrologista, CRM 46072 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Daniel Pinheiro Ferreira, cirurgião geral e urologista, CRM 43276-MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Vitor Augusto Alves Cobo, cirurgião geral e urologista, CRM 59674-MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 99 MG 03
+
+XI - membro: Wanderson Pereira de Andrade, urologista, CRM 67601-MG;
+
+XII - membro: Gilson José de Lima, cirurgião geral e urologista, CRM 40989-MG;
+
+XIII - membro: Mariana Salomão Braga, nefrologista, CRM 46072 - MG;
+
+XIV - membro: Daniel Pinheiro Ferreira, cirurgião geral e urologista, CRM 43276-MG;
+
+XV - membro: Vitor Augusto Alves Cobo, cirurgião geral e urologista, CRM 59674-MG.
 
 **Art. 3°** Ficam incluídos na equipe de transplante habilitada pelo art. 13, da Portaria SAES/MS nº 741, de 13 de outubro de 2022, publicada no Diário Oficial da União nº 199, de 19 de outubro de 2022, seção 1, páginas 240 a 244, os membros a seguir:
 
@@ -61,7 +75,11 @@ TRANSPLANTE DE RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 02 PR 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Cristiano Resina Inacio da Silva, cirurgião geral, CRM 37778-PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Diego Janesch, cirurgião geral, CRM 22536-PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 02 PR 14
+
+XI - membro: Cristiano Resina Inacio da Silva, cirurgião geral, CRM 37778-PR;
+
+XII - membro: Diego Janesch, cirurgião geral, CRM 22536-PR.
 
 **Art. 4°** Fica incluído na equipe de transplante habilitada pelo art. 12, da Portaria SAES/MS nº 374, de 5 de agosto de 2022, publicada no Diário Oficial da União nº 155, de 16 de agosto de 2022, seção 1, páginas 80 a 82, o membro a seguir:
 
@@ -69,7 +87,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 06 PE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Catarina Cavalcanti Callou de Lucena, oftalmologista, CRM 19230-PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 06 PE 01
+
+V - membro: Catarina Cavalcanti Callou de Lucena, oftalmologista, CRM 19230-PE.
 
 **Art. 5°** Fica incluído na equipe de transplante habilitada pelo art. 7º, da Portaria SAES/MS nº 499, de 19 de junho de 2023, publicada no Diário Oficial da União nº 116, de 21 de junho de 2023, seção 1, páginas 90 a 92, o membro a seguir:
 
@@ -77,7 +97,9 @@ RETIRADA DE ÓRGÃOS E TECIDOS: 24.20
 
 PIAUÍ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 71 17 PI 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Tarso Buaiz Pereira Martins, cirurgião geral e do aparelho digestivo, CRM 7563-PI.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 71 17 PI 02
+
+V - membro: Tarso Buaiz Pereira Martins, cirurgião geral e do aparelho digestivo, CRM 7563-PI.
 
 **Art. 6°** Fica incluído na equipe de transplante habilitada pelo art. 5º, da Portaria SAES/MS nº 563, de 12 de maio de 2021, publicada no Diário Oficial da União nº 93, de 19 de maio de 2021, seção 1, páginas 231 a 232, o membro a seguir:
 
@@ -85,7 +107,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 RS 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Bruno Botton, oftalmologista, CRM 34369-RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 21 RS 02
+
+XII - membro: Bruno Botton, oftalmologista, CRM 34369-RS.
 
 **Art. 7°** Ficam incluídos na equipe de transplante habilitada pelo art. 6º, da Portaria SAES/MS nº 800, de 25 de setembro de 2023, publicada no Diário Oficial da União nº 186, de 28 de setembro de 2023, seção 1, páginas 85 a 86, os membros a seguir:
 
@@ -93,7 +117,11 @@ TRANSPLANTE DE MUSCULOESQUELÉTICO: 24.22
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 23 RS 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Gustavo Gentilini Gervini, ortopedista e traumatologista, CRM 44548-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Rafael Duvelius Ott, ortopedista e traumatologista, CRM 15363-RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 23 RS 05
+
+VIII - membro: Gustavo Gentilini Gervini, ortopedista e traumatologista, CRM 44548-RS;
+
+IX - membro: Rafael Duvelius Ott, ortopedista e traumatologista, CRM 15363-RS.
 
 **Art. 8°** Fica incluído na equipe de transplante habilitada pelo art. 9º, da Portaria SAES/MS nº 256, de 22 de julho de 2022, publicada no Diário Oficial da União nº 142, de 28 de julho de 2022, seção 1, páginas 117 a 119, o membro a seguir:
 
@@ -101,7 +129,9 @@ TRANSPLANTE DE MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 18 SC 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Elcio André Madruga, Ortopedista e Traumatologista, CRM 5882-SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 18 SC 02
+
+VI - membro: Elcio André Madruga, Ortopedista e Traumatologista, CRM 5882-SC.
 
 **Art. 9º** Esta Portaria entra em vigor na data de sua publicação.
 

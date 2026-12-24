@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69561/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69561/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69561"
-sha256_texto: "f030080d71a63d06fbed7cee35fee64d3a1b0fbd20dfee65b896303e40910cf4"
+sha256_texto: "c81e600ab1d4271037d822166f6ccded5d0647797f701babfc0c0ace0a33647a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 219, de 16 de novembro de 2015
@@ -33,4 +33,13 @@ SÍLVIA MARIA PÁDOVA
 
 Novo segmento
 
-<table>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Termo  			de Guarda nº</p>  		</td>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF/CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>13150.000018/2015-24</p>  		</td>  		<td>  			<p>0130100/SIANA000132/2015</p>  		</td>  		<td>  			<p>Leonardo  			Pedraza Farias</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>13150.000020/2015-01</p>  		</td>  		<td>  			<p>0130100/SIANA000130/2015</p>  		</td>  		<td>  			<p>Carlos  			Ivan E  Lima</p>  		</td>  		<td>  			<p>211.112.195-91</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>13150.720251/2015-27</p>  		</td>  		<td>  			<p>0130100/SIANA000133/2015</p>  		</td>  		<td>  			<p>Jason   			Rocha Ferreira</p>  		</td>  		<td>  			<p>755.848.702-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04</p>  		</td>  		<td>  			<p>13150.720254/2015-61</p>  		</td>  		<td>  			<p>0130100/SIANA000123/2015</p>  		</td>  		<td>  			<p>Paulo  			Sergio Rigoni</p>  		</td>  		<td>  			<p>486.988.301-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05</p>  		</td>  		<td>  			<p>13150.720238/2015-78</p>  		</td>  		<td>  			<p>0130100/SIANA000128/2015</p>  		</td>  		<td>  			<p>Irapuan  			G. Vanderlei</p>  		</td>  		<td>  			<p>752.847.074-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>06</p>  		</td>  		<td>  			<p>13150.720263/2015-51</p>  		</td>  		<td>  			<p>0130100/SIANA000131/2015</p>  		</td>  		<td>  			<p>Carlos  			Ivan E. Lima</p>  		</td>  		<td>  			<p>211.212.195-91</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07</p>  		</td>  		<td>  			<p>13150.720264/2015-04</p>  		</td>  		<td>  			<p>0130100/SIANA000129/2015</p>  		</td>  		<td>  			<p>Genildo  			F. Primo</p>  		</td>  		<td>  			<p>890.602.961-68</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08</p>  		</td>  		<td>  			<p>13150.720264/2015-04</p>  		</td>  		<td>  			<p>0130100/SIANA000129/2015</p>  		</td>  		<td>  			<p>Ueliton  			Luiz de Souza</p>  		</td>  		<td>  			<p>840.398.771-04</p>  		</td>  	</tr>  </table>
+| Seq | Processo | Termo de Guarda nº | Interessado | CPF/CNPJ |
+| --- | --- | --- | --- | --- |
+| 01 | 13150.000018/2015-24 | 0130100/SIANA000132/2015 | Leonardo Pedraza Farias |  |
+| 02 | 13150.000020/2015-01 | 0130100/SIANA000130/2015 | Carlos Ivan E Lima | 211.112.195-91 |
+| 03 | 13150.720251/2015-27 | 0130100/SIANA000133/2015 | Jason Rocha Ferreira | 755.848.702-53 |
+| 04 | 13150.720254/2015-61 | 0130100/SIANA000123/2015 | Paulo Sergio Rigoni | 486.988.301-53 |
+| 05 | 13150.720238/2015-78 | 0130100/SIANA000128/2015 | Irapuan G. Vanderlei | 752.847.074-00 |
+| 06 | 13150.720263/2015-51 | 0130100/SIANA000131/2015 | Carlos Ivan E. Lima | 211.212.195-91 |
+| 07 | 13150.720264/2015-04 | 0130100/SIANA000129/2015 | Genildo F. Primo | 890.602.961-68 |
+| 08 | 13150.720264/2015-04 | 0130100/SIANA000129/2015 | Ueliton Luiz de Souza | 840.398.771-04 |

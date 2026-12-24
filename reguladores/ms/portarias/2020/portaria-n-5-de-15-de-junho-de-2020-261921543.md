@@ -29,11 +29,15 @@ Considerando o constante dos autos do processo nº 25000.077052/2020-57, resolve
 
 São Domingos Saúde Assistência Médica Ltda. - ANS nº 31.918-0
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Adriana Mancini de Castro Nardi</p></td><td><p>110.972.468-33</p></td><td><p>CRM - SP 56284</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Adriana Mancini de Castro Nardi | 110.972.468-33 | CRM - SP 56284 |
 
 Liv Linhas Inteligentes de Atenção à Vida S/A - ANS nº 379280
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>REGISTRO</p></td></tr><tr><td><p>Samuel Gois Carneiro</p></td><td><p>028.266.253-73</p></td><td><p>CRM - CE 017211</p></td></tr></table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Samuel Gois Carneiro | 028.266.253-73 | CRM - CE 017211 |
 
 **Art. 2º** - Esta portaria entra em vigor na data de sua publicação.
 

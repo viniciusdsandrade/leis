@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>315180</p></td>      <td rowspan="1" colspan="1"><p>POÇOS DE CALDAS</p></td>      <td rowspan="1" colspan="1"><p>SANTA CASA DE POÇOS DE CALDAS</p></td>      <td rowspan="1" colspan="1"><p>2129469</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>200359</p></td>      <td rowspan="1" colspan="1"><p>15.06 - ATENÇÃO ESPECIALIZADA EM DRC NOS ESTAGIOS 4 e 5 (PRÉ-DIALÍTICO)</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 315180 | POÇOS DE CALDAS | SANTA CASA DE POÇOS DE CALDAS | 2129469 | MUNICIPAL | 200359 | 15.06 - ATENÇÃO ESPECIALIZADA EM DRC NOS ESTAGIOS 4 e 5 (PRÉ-DIALÍTICO) |

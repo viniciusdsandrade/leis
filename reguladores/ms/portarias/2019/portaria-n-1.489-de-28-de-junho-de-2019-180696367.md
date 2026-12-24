@@ -47,54 +47,376 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXOS
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO I</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>120070</p></td><td><p>XAPURI</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr></table>
+|  | ANEXO I |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 120070 | XAPURI | 1 | 0 | 1 | 0 | 7 |
+| 1 | 1 | 0 | 1 | 0 | 7 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO II</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>270200</p></td><td><p>COITÉ DO NÓIA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>270290</p></td><td><p>GIRAU DO PONCIANO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>270570</p></td><td><p>OLHO D'ÁGUA DAS FLORES</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>270642</p></td><td><p>PARICONHA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>270810</p></td><td><p>SANTANA DO MUNDAÚ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>5</p></td><td><p>5</p></td><td><p>0</p></td><td><p>3</p></td><td><p>0</p></td><td><p>29</p></td></tr></table>
+|  | ANEXO II |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 270200 | COITÉ DO NÓIA | 1 | 0 | 0 | 0 | 4 |
+| 270290 | GIRAU DO PONCIANO | 1 | 0 | 0 | 0 | 6 |
+| 270570 | OLHO D'ÁGUA DAS FLORES | 1 | 0 | 1 | 0 | 7 |
+| 270642 | PARICONHA | 1 | 0 | 1 | 0 | 7 |
+| 270810 | SANTANA DO MUNDAÚ | 1 | 0 | 1 | 0 | 5 |
+| 5 | 5 | 0 | 3 | 0 | 29 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO III</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>130170</p></td><td><p>HUMAITÁ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>130406</p></td><td><p>TABATINGA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>10</p></td></tr><tr><td><p>2</p></td><td><p>2</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td><td><p>17</p></td></tr></table>
+|  | ANEXO III |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 130170 | HUMAITÁ | 1 | 0 | 1 | 0 | 7 |
+| 130406 | TABATINGA | 1 | 0 | 1 | 0 | 10 |
+| 2 | 2 | 0 | 2 | 0 | 17 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO IV</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>160030</p></td><td><p>MACAPÁ</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>160060</p></td><td><p>SANTANA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>10</p></td></tr><tr><td><p>2</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>10</p></td></tr></table>
+|  | ANEXO IV |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 160030 | MACAPÁ | 0 | 0 | 1 | 0 | 0 |
+| 160060 | SANTANA | 1 | 0 | 0 | 0 | 10 |
+| 2 | 1 | 0 | 1 | 0 | 10 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO V</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>290040</p></td><td><p>ÁGUA FRIA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>290327</p></td><td><p>BARROCAS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>290420</p></td><td><p>BOTUPORÃ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>290570</p></td><td><p>CAMAÇARI</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>23</p></td></tr><tr><td><p>290940</p></td><td><p>COTEGIPE</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>291080</p></td><td><p>FEIRA DE SANTANA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>291360</p></td><td><p>ILHÉUS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>292045</p></td><td><p>MANSIDÃO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>292180</p></td><td><p>MORTUGABA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>292205</p></td><td><p>MULUNGU DO MORRO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>292285</p></td><td><p>NOVA REDENÇÃO</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>11</p></td></tr><tr><td><p>292300</p></td><td><p>NOVA VIÇOSA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>4</p></td><td><p>0</p></td><td><p>10</p></td></tr><tr><td><p>292320</p></td><td><p>OLIVEIRA DOS BREJINHOS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>292440</p></td><td><p>PILÃO ARCADO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>292450</p></td><td><p>PINDAÍ</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>292550</p></td><td><p>PRADO</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>292595</p></td><td><p>RAFAEL JAMBEIRO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>292990</p></td><td><p>SEABRA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>293040</p></td><td><p>SERRA PRETA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>293240</p></td><td><p>UIBAÍ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>20</p></td><td><p>21</p></td><td><p>0</p></td><td><p>20</p></td><td><p>0</p></td><td><p>124</p></td></tr></table>
+|  | ANEXO V |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 290040 | ÁGUA FRIA | 1 | 0 | 1 | 0 | 8 |
+| 290327 | BARROCAS | 1 | 0 | 1 | 0 | 6 |
+| 290420 | BOTUPORÃ | 1 | 0 | 1 | 0 | 3 |
+| 290570 | CAMAÇARI | 4 | 0 | 0 | 0 | 23 |
+| 290940 | COTEGIPE | 0 | 0 | 1 | 0 | 0 |
+| 291080 | FEIRA DE SANTANA | 1 | 0 | 1 | 0 | 7 |
+| 291360 | ILHÉUS | 1 | 0 | 1 | 0 | 6 |
+| 292045 | MANSIDÃO | 1 | 0 | 0 | 0 | 4 |
+| 292180 | MORTUGABA | 1 | 0 | 1 | 0 | 6 |
+| 292205 | MULUNGU DO MORRO | 1 | 0 | 1 | 0 | 6 |
+| 292285 | NOVA REDENÇÃO | 2 | 0 | 1 | 0 | 11 |
+| 292300 | NOVA VIÇOSA | 1 | 0 | 4 | 0 | 10 |
+| 292320 | OLIVEIRA DOS BREJINHOS | 1 | 0 | 1 | 0 | 4 |
+| 292440 | PILÃO ARCADO | 1 | 0 | 1 | 0 | 8 |
+| 292450 | PINDAÍ | 0 | 0 | 1 | 0 | 0 |
+| 292550 | PRADO | 0 | 0 | 1 | 0 | 0 |
+| 292595 | RAFAEL JAMBEIRO | 1 | 0 | 1 | 0 | 3 |
+| 292990 | SEABRA | 1 | 0 | 1 | 0 | 7 |
+| 293040 | SERRA PRETA | 1 | 0 | 0 | 0 | 6 |
+| 293240 | UIBAÍ | 1 | 0 | 1 | 0 | 6 |
+| 20 | 21 | 0 | 20 | 0 | 124 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO VI</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>230015</p></td><td><p>ACARAPE</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>230090</p></td><td><p>APUIARÉS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>230470</p></td><td><p>GRANJA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>230540</p></td><td><p>ICÓ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>10</p></td></tr><tr><td><p>230630</p></td><td><p>ITAPAGÉ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>230910</p></td><td><p>MULUNGU</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>231140</p></td><td><p>QUIXERAMOBIM</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>231210</p></td><td><p>SANTANA DO CARIRI</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>231230</p></td><td><p>SÃO BENEDITO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>231360</p></td><td><p>UBAJARA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>231400</p></td><td><p>VÁRZEA ALEGRE</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>11</p></td><td><p>8</p></td><td><p>0</p></td><td><p>9</p></td><td><p>0</p></td><td><p>43</p></td></tr></table>
+|  | ANEXO VI |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 230015 | ACARAPE | 0 | 0 | 1 | 0 | 0 |
+| 230090 | APUIARÉS | 1 | 0 | 0 | 0 | 4 |
+| 230470 | GRANJA | 1 | 0 | 1 | 0 | 6 |
+| 230540 | ICÓ | 1 | 0 | 1 | 0 | 10 |
+| 230630 | ITAPAGÉ | 1 | 0 | 0 | 0 | 3 |
+| 230910 | MULUNGU | 1 | 0 | 1 | 0 | 5 |
+| 231140 | QUIXERAMOBIM | 0 | 0 | 1 | 0 | 0 |
+| 231210 | SANTANA DO CARIRI | 1 | 0 | 1 | 0 | 5 |
+| 231230 | SÃO BENEDITO | 1 | 0 | 1 | 0 | 5 |
+| 231360 | UBAJARA | 1 | 0 | 1 | 0 | 5 |
+| 231400 | VÁRZEA ALEGRE | 0 | 0 | 1 | 0 | 0 |
+| 11 | 8 | 0 | 9 | 0 | 43 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO VII</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>320115</p></td><td><p>BREJETUBA</p></td><td><p>2</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td><td><p>12</p></td></tr><tr><td><p>320120</p></td><td><p>CACHOEIRO DE ITAPEMIRIM</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>320140</p></td><td><p>CASTELO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>320150</p></td><td><p>COLATINA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>320255</p></td><td><p>IBITIRAMA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>320460</p></td><td><p>SANTA TERESA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>320500</p></td><td><p>SERRA</p></td><td><p>3</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td><td><p>15</p></td></tr><tr><td><p>320530</p></td><td><p>VITÓRIA</p></td><td><p>2</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>8</p></td><td><p>11</p></td><td><p>0</p></td><td><p>10</p></td><td><p>0</p></td><td><p>59</p></td></tr></table>
+|  | ANEXO VII |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 320115 | BREJETUBA | 2 | 0 | 2 | 0 | 12 |
+| 320120 | CACHOEIRO DE ITAPEMIRIM | 1 | 0 | 1 | 0 | 5 |
+| 320140 | CASTELO | 1 | 0 | 1 | 0 | 8 |
+| 320150 | COLATINA | 1 | 0 | 0 | 0 | 5 |
+| 320255 | IBITIRAMA | 1 | 0 | 1 | 0 | 6 |
+| 320460 | SANTA TERESA | 0 | 0 | 1 | 0 | 0 |
+| 320500 | SERRA | 3 | 0 | 2 | 0 | 15 |
+| 320530 | VITÓRIA | 2 | 0 | 2 | 0 | 8 |
+| 8 | 11 | 0 | 10 | 0 | 59 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO VIII</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>520750</p></td><td><p>ESTRELA DO NORTE</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>520840</p></td><td><p>GOIANÁPOLIS</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>521100</p></td><td><p>ITAPIRAPUÃ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>10</p></td></tr><tr><td><p>521290</p></td><td><p>MARZAGÃO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>521300</p></td><td><p>MAURILÂNDIA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>521560</p></td><td><p>PADRE BERNARDO</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>521850</p></td><td><p>QUIRINÓPOLIS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>522185</p></td><td><p>VALPARAÍSO DE GOIÁS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>8</p></td><td><p>5</p></td><td><p>0</p></td><td><p>8</p></td><td><p>0</p></td><td><p>34</p></td></tr></table>
+|  | ANEXO VIII |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 520750 | ESTRELA DO NORTE | 0 | 0 | 1 | 0 | 0 |
+| 520840 | GOIANÁPOLIS | 0 | 0 | 1 | 0 | 0 |
+| 521100 | ITAPIRAPUÃ | 1 | 0 | 1 | 0 | 10 |
+| 521290 | MARZAGÃO | 1 | 0 | 1 | 0 | 5 |
+| 521300 | MAURILÂNDIA | 1 | 0 | 1 | 0 | 7 |
+| 521560 | PADRE BERNARDO | 0 | 0 | 1 | 0 | 0 |
+| 521850 | QUIRINÓPOLIS | 1 | 0 | 1 | 0 | 6 |
+| 522185 | VALPARAÍSO DE GOIÁS | 1 | 0 | 1 | 0 | 6 |
+| 8 | 5 | 0 | 8 | 0 | 34 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO IX</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>210170</p></td><td><p>BARREIRINHAS</p></td><td><p>4</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td><td><p>24</p></td></tr><tr><td><p>210240</p></td><td><p>CAJAPIÓ</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>210250</p></td><td><p>CAJARI</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>210405</p></td><td><p>ESTREITO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>210592</p></td><td><p>LAGOA DO MATO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>210670</p></td><td><p>MIRADOR</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>210750</p></td><td><p>PAÇO DO LUMIAR</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>210990</p></td><td><p>SANTA INÊS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>211120</p></td><td><p>SÃO JOSÉ DE RIBAMAR</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>211130</p></td><td><p>SÃO LUÍS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>211176</p></td><td><p>SENADOR LA ROCQUE</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>211220</p></td><td><p>TIMON</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>211260</p></td><td><p>URBANO SANTOS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>13</p></td><td><p>11</p></td><td><p>0</p></td><td><p>12</p></td><td><p>0</p></td><td><p>73</p></td></tr></table>
+|  | ANEXO IX |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 210170 | BARREIRINHAS | 4 | 0 | 2 | 0 | 24 |
+| 210240 | CAJAPIÓ | 0 | 0 | 1 | 0 | 0 |
+| 210250 | CAJARI | 1 | 0 | 1 | 0 | 7 |
+| 210405 | ESTREITO | 1 | 0 | 1 | 0 | 4 |
+| 210592 | LAGOA DO MATO | 1 | 0 | 1 | 0 | 7 |
+| 210670 | MIRADOR | 0 | 0 | 1 | 0 | 0 |
+| 210750 | PAÇO DO LUMIAR | 0 | 0 | 1 | 0 | 0 |
+| 210990 | SANTA INÊS | 1 | 0 | 1 | 0 | 8 |
+| 211120 | SÃO JOSÉ DE RIBAMAR | 0 | 0 | 1 | 0 | 0 |
+| 211130 | SÃO LUÍS | 1 | 0 | 0 | 0 | 8 |
+| 211176 | SENADOR LA ROCQUE | 0 | 0 | 1 | 0 | 0 |
+| 211220 | TIMON | 1 | 0 | 1 | 0 | 7 |
+| 211260 | URBANO SANTOS | 1 | 0 | 0 | 0 | 8 |
+| 13 | 11 | 0 | 12 | 0 | 73 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO X</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>310400</p></td><td><p>ARAXÁ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>310450</p></td><td><p>ARINOS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>12</p></td></tr><tr><td><p>310520</p></td><td><p>BANDEIRA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>310660</p></td><td><p>BERTÓPOLIS</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>310740</p></td><td><p>BOM DESPACHO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>310790</p></td><td><p>BOM REPOUSO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>310830</p></td><td><p>BORDA DA MATA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>311790</p></td><td><p>CONGONHAL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>311830</p></td><td><p>CONSELHEIRO LAFAIETE</p></td><td><p>2</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td><td><p>13</p></td></tr><tr><td><p>312235</p></td><td><p>DIVISA ALEGRE</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>312400</p></td><td><p>ERVÁLIA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>312600</p></td><td><p>FLORESTAL</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>312700</p></td><td><p>FRONTEIRA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>312760</p></td><td><p>GOUVEIA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>6</p></td></tr><tr><td><p>312840</p></td><td><p>GUARANI</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>313510</p></td><td><p>JANAÚBA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>313545</p></td><td><p>JENIPAPO DE MINAS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>313740</p></td><td><p>LAGOA DOURADA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>313840</p></td><td><p>LEOPOLDINA</p></td><td><p>2</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td><td><p>14</p></td></tr><tr><td><p>313950</p></td><td><p>MANHUMIRIM</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>9</p></td></tr><tr><td><p>314060</p></td><td><p>MATERLÂNDIA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>314110</p></td><td><p>MATOZINHOS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>314320</p></td><td><p>MONTE SANTO DE MINAS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>314537</p></td><td><p>NOVORIZONTE</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>314690</p></td><td><p>PAPAGAIOS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>314700</p></td><td><p>PARACATU</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>314780</p></td><td><p>PASSA-VINTE</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>314960</p></td><td><p>PEQUI</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>315210</p></td><td><p>PONTE NOVA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>315460</p></td><td><p>RIBEIRÃO DAS NEVES</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>15</p></td></tr><tr><td><p>315490</p></td><td><p>RIO CASCA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>315765</p></td><td><p>SANTA HELENA DE MINAS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>316030</p></td><td><p>SANTO ANTÔNIO DO JACINTO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>316240</p></td><td><p>SÃO JOÃO DA PONTE</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>5</p></td></tr><tr><td><p>316420</p></td><td><p>SÃO ROMÃO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>316720</p></td><td><p>SETE LAGOAS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>5</p></td></tr><tr><td><p>316900</p></td><td><p>TOCANTINS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>316930</p></td><td><p>TRÊS CORAÇÕES</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>317010</p></td><td><p>UBERABA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>39</p></td><td><p>35</p></td><td><p>0</p></td><td><p>26</p></td><td><p>6</p></td><td><p>206</p></td></tr></table>
+|  | ANEXO X |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 310400 | ARAXÁ | 1 | 0 | 1 | 0 | 5 |
+| 310450 | ARINOS | 1 | 0 | 0 | 0 | 12 |
+| 310520 | BANDEIRA | 0 | 0 | 1 | 0 | 0 |
+| 310660 | BERTÓPOLIS | 0 | 0 | 1 | 0 | 0 |
+| 310740 | BOM DESPACHO | 1 | 0 | 0 | 1 | 4 |
+| 310790 | BOM REPOUSO | 1 | 0 | 0 | 0 | 5 |
+| 310830 | BORDA DA MATA | 1 | 0 | 0 | 0 | 6 |
+| 311790 | CONGONHAL | 0 | 0 | 1 | 0 | 0 |
+| 311830 | CONSELHEIRO LAFAIETE | 2 | 0 | 2 | 0 | 13 |
+| 312235 | DIVISA ALEGRE | 1 | 0 | 1 | 0 | 4 |
+| 312400 | ERVÁLIA | 1 | 0 | 1 | 0 | 6 |
+| 312600 | FLORESTAL | 1 | 0 | 0 | 0 | 6 |
+| 312700 | FRONTEIRA | 0 | 0 | 1 | 0 | 0 |
+| 312760 | GOUVEIA | 1 | 0 | 0 | 1 | 6 |
+| 312840 | GUARANI | 1 | 0 | 0 | 0 | 6 |
+| 313510 | JANAÚBA | 1 | 0 | 1 | 0 | 5 |
+| 313545 | JENIPAPO DE MINAS | 1 | 0 | 0 | 0 | 6 |
+| 313740 | LAGOA DOURADA | 1 | 0 | 1 | 0 | 6 |
+| 313840 | LEOPOLDINA | 2 | 0 | 2 | 0 | 14 |
+| 313950 | MANHUMIRIM | 1 | 0 | 0 | 1 | 9 |
+| 314060 | MATERLÂNDIA | 0 | 0 | 1 | 0 | 0 |
+| 314110 | MATOZINHOS | 1 | 0 | 0 | 0 | 4 |
+| 314320 | MONTE SANTO DE MINAS | 1 | 0 | 1 | 0 | 6 |
+| 314537 | NOVORIZONTE | 0 | 0 | 1 | 0 | 0 |
+| 314690 | PAPAGAIOS | 1 | 0 | 1 | 0 | 5 |
+| 314700 | PARACATU | 1 | 0 | 0 | 0 | 5 |
+| 314780 | PASSA-VINTE | 1 | 0 | 1 | 0 | 5 |
+| 314960 | PEQUI | 0 | 0 | 0 | 1 | 0 |
+| 315210 | PONTE NOVA | 1 | 0 | 1 | 0 | 7 |
+| 315460 | RIBEIRÃO DAS NEVES | 2 | 0 | 0 | 0 | 15 |
+| 315490 | RIO CASCA | 1 | 0 | 1 | 0 | 5 |
+| 315765 | SANTA HELENA DE MINAS | 1 | 0 | 1 | 0 | 5 |
+| 316030 | SANTO ANTÔNIO DO JACINTO | 1 | 0 | 1 | 0 | 6 |
+| 316240 | SÃO JOÃO DA PONTE | 1 | 0 | 0 | 1 | 5 |
+| 316420 | SÃO ROMÃO | 1 | 0 | 1 | 0 | 4 |
+| 316720 | SETE LAGOAS | 1 | 0 | 0 | 1 | 5 |
+| 316900 | TOCANTINS | 1 | 0 | 1 | 0 | 4 |
+| 316930 | TRÊS CORAÇÕES | 1 | 0 | 1 | 0 | 6 |
+| 317010 | UBERABA | 1 | 0 | 1 | 0 | 6 |
+| 39 | 35 | 0 | 26 | 6 | 206 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XI</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>500110</p></td><td><p>AQUIDAUANA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>500290</p></td><td><p>CASSILÂNDIA</p></td><td><p>2</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>500320</p></td><td><p>CORUMBÁ</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>500370</p></td><td><p>DOURADOS</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>500380</p></td><td><p>FÁTIMA DO SUL</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>500400</p></td><td><p>GLÓRIA DE DOURADOS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>500430</p></td><td><p>IGUATEMI</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>500790</p></td><td><p>SIDROLÂNDIA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>11</p></td></tr><tr><td><p>8</p></td><td><p>6</p></td><td><p>0</p></td><td><p>9</p></td><td><p>0</p></td><td><p>36</p></td></tr></table>
+|  | ANEXO XI |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 500110 | AQUIDAUANA | 1 | 0 | 1 | 0 | 5 |
+| 500290 | CASSILÂNDIA | 2 | 0 | 2 | 0 | 8 |
+| 500320 | CORUMBÁ | 0 | 0 | 1 | 0 | 0 |
+| 500370 | DOURADOS | 0 | 0 | 1 | 0 | 0 |
+| 500380 | FÁTIMA DO SUL | 1 | 0 | 1 | 0 | 7 |
+| 500400 | GLÓRIA DE DOURADOS | 1 | 0 | 1 | 0 | 5 |
+| 500430 | IGUATEMI | 0 | 0 | 1 | 0 | 0 |
+| 500790 | SIDROLÂNDIA | 1 | 0 | 1 | 0 | 11 |
+| 8 | 6 | 0 | 9 | 0 | 36 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XII</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>510025</p></td><td><p>ALTA FLORESTA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>510140</p></td><td><p>ARIPUANÃ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>9</p></td></tr><tr><td><p>510895</p></td><td><p>NOVA MONTE VERDE</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>9</p></td></tr><tr><td><p>510704</p></td><td><p>PRIMAVERA DO LESTE</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>4</p></td><td><p>3</p></td><td><p>0</p></td><td><p>4</p></td><td><p>0</p></td><td><p>25</p></td></tr></table>
+|  | ANEXO XII |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 510025 | ALTA FLORESTA | 0 | 0 | 1 | 0 | 0 |
+| 510140 | ARIPUANÃ | 1 | 0 | 1 | 0 | 9 |
+| 510895 | NOVA MONTE VERDE | 1 | 0 | 1 | 0 | 9 |
+| 510704 | PRIMAVERA DO LESTE | 1 | 0 | 1 | 0 | 7 |
+| 4 | 3 | 0 | 4 | 0 | 25 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XIII</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>150080</p></td><td><p>ANANINDEUA</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>16</p></td></tr><tr><td><p>150090</p></td><td><p>AUGUSTO CORRÊA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>150180</p></td><td><p>BREVES</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>150275</p></td><td><p>CONCÓRDIA DO PARÁ</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>150405</p></td><td><p>MÃE DO RIO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>150420</p></td><td><p>MARABÁ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>9</p></td></tr><tr><td><p>150550</p></td><td><p>PARAGOMINAS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>150553</p></td><td><p>PARAUAPEBAS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>150680</p></td><td><p>SANTARÉM</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>150815</p></td><td><p>URUARÁ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>10</p></td><td><p>8</p></td><td><p>0</p></td><td><p>6</p></td><td><p>0</p></td><td><p>52</p></td></tr></table>
+|  | ANEXO XIII |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 150080 | ANANINDEUA | 2 | 0 | 1 | 0 | 16 |
+| 150090 | AUGUSTO CORRÊA | 0 | 0 | 1 | 0 | 0 |
+| 150180 | BREVES | 0 | 0 | 1 | 0 | 0 |
+| 150275 | CONCÓRDIA DO PARÁ | 0 | 0 | 1 | 0 | 0 |
+| 150405 | MÃE DO RIO | 1 | 0 | 1 | 0 | 3 |
+| 150420 | MARABÁ | 1 | 0 | 0 | 0 | 9 |
+| 150550 | PARAGOMINAS | 1 | 0 | 0 | 0 | 5 |
+| 150553 | PARAUAPEBAS | 1 | 0 | 1 | 0 | 6 |
+| 150680 | SANTARÉM | 1 | 0 | 0 | 0 | 6 |
+| 150815 | URUARÁ | 1 | 0 | 0 | 0 | 7 |
+| 10 | 8 | 0 | 6 | 0 | 52 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XIV</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>250080</p></td><td><p>ARAÇAGI</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>250100</p></td><td><p>ARARUNA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>250180</p></td><td><p>BAYEUX</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>250520</p></td><td><p>CUITEGI</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>250660</p></td><td><p>IBIARA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>250700</p></td><td><p>ITAPORANGA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>250760</p></td><td><p>JUAREZ TÁVORA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>250910</p></td><td><p>MARI</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>251080</p></td><td><p>PATOS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>251600</p></td><td><p>SOLÂNEA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>9</p></td></tr><tr><td><p>251660</p></td><td><p>TAVARES</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>251670</p></td><td><p>TEIXEIRA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>12</p></td><td><p>11</p></td><td><p>0</p></td><td><p>12</p></td><td><p>0</p></td><td><p>71</p></td></tr></table>
+|  | ANEXO XIV |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 250080 | ARAÇAGI | 1 | 0 | 1 | 0 | 4 |
+| 250100 | ARARUNA | 1 | 0 | 1 | 0 | 4 |
+| 250180 | BAYEUX | 1 | 0 | 1 | 0 | 8 |
+| 250520 | CUITEGI | 1 | 0 | 1 | 0 | 8 |
+| 250660 | IBIARA | 1 | 0 | 1 | 0 | 8 |
+| 250700 | ITAPORANGA | 1 | 0 | 1 | 0 | 6 |
+| 250760 | JUAREZ TÁVORA | 1 | 0 | 1 | 0 | 5 |
+| 250910 | MARI | 1 | 0 | 1 | 0 | 8 |
+| 251080 | PATOS | 1 | 0 | 1 | 0 | 5 |
+| 251600 | SOLÂNEA | 1 | 0 | 1 | 0 | 9 |
+| 251660 | TAVARES | 0 | 0 | 1 | 0 | 0 |
+| 251670 | TEIXEIRA | 1 | 0 | 1 | 0 | 6 |
+| 12 | 11 | 0 | 12 | 0 | 71 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XV</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>260120</p></td><td><p>ARCOVERDE</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>260520</p></td><td><p>ESCADA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>260775</p></td><td><p>ITAPISSUMA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>261020</p></td><td><p>PANELAS</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>261070</p></td><td><p>PAULISTA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>261153</p></td><td><p>QUIXABA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>261220</p></td><td><p>SALGUEIRO</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>7</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td><td><p>0</p></td><td><p>6</p></td></tr></table>
+|  | ANEXO XV |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 260120 | ARCOVERDE | 0 | 0 | 1 | 0 | 0 |
+| 260520 | ESCADA | 0 | 0 | 1 | 0 | 0 |
+| 260775 | ITAPISSUMA | 1 | 0 | 1 | 0 | 6 |
+| 261020 | PANELAS | 0 | 0 | 1 | 0 | 0 |
+| 261070 | PAULISTA | 0 | 0 | 1 | 0 | 0 |
+| 261153 | QUIXABA | 0 | 0 | 1 | 0 | 0 |
+| 261220 | SALGUEIRO | 0 | 0 | 1 | 0 | 0 |
+| 7 | 1 | 0 | 7 | 0 | 6 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XVI</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>220173</p></td><td><p>BETÂNIA DO PIAUÍ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>220265</p></td><td><p>CAXINGÓ</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>220370</p></td><td><p>ESPERANTINA</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>9</p></td></tr><tr><td><p>220390</p></td><td><p>FLORIANO</p></td><td><p>3</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td><td><p>16</p></td></tr><tr><td><p>220800</p></td><td><p>PICOS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>221005</p></td><td><p>SÃO JOSÉ DO DIVINO</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>221070</p></td><td><p>SIMÕES</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>221130</p></td><td><p>VALENÇA DO PIAUÍ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>9</p></td></tr><tr><td><p>221170</p></td><td><p>WALL FERRAZ</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>9</p></td><td><p>9</p></td><td><p>0</p></td><td><p>9</p></td><td><p>1</p></td><td><p>52</p></td></tr></table>
+|  | ANEXO XVI |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 220173 | BETÂNIA DO PIAUÍ | 1 | 0 | 1 | 0 | 8 |
+| 220265 | CAXINGÓ | 0 | 0 | 0 | 1 | 0 |
+| 220370 | ESPERANTINA | 2 | 0 | 1 | 0 | 9 |
+| 220390 | FLORIANO | 3 | 0 | 2 | 0 | 16 |
+| 220800 | PICOS | 1 | 0 | 1 | 0 | 5 |
+| 221005 | SÃO JOSÉ DO DIVINO | 0 | 0 | 1 | 0 | 0 |
+| 221070 | SIMÕES | 1 | 0 | 1 | 0 | 5 |
+| 221130 | VALENÇA DO PIAUÍ | 1 | 0 | 1 | 0 | 9 |
+| 221170 | WALL FERRAZ | 0 | 0 | 1 | 0 | 0 |
+| 9 | 9 | 0 | 9 | 1 | 52 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XVII</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>410200</p></td><td><p>ASSIS CHATEAUBRIAND</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>410290</p></td><td><p>BITURUNA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>410450</p></td><td><p>CAPANEMA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>410480</p></td><td><p>CASCAVEL</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>410760</p></td><td><p>FAXINAL</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>410970</p></td><td><p>IBAITI</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>411790</p></td><td><p>PALOTINA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>411820</p></td><td><p>PARANAGUÁ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>411950</p></td><td><p>PIRAQUARA</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>412130</p></td><td><p>RANCHO ALEGRE</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>412690</p></td><td><p>TAPIRA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>11</p></td><td><p>11</p></td><td><p>0</p></td><td><p>5</p></td><td><p>0</p></td><td><p>59</p></td></tr></table>
+|  | ANEXO XVII |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 410200 | ASSIS CHATEAUBRIAND | 1 | 0 | 1 | 0 | 4 |
+| 410290 | BITURUNA | 1 | 0 | 0 | 0 | 6 |
+| 410450 | CAPANEMA | 1 | 0 | 0 | 0 | 8 |
+| 410480 | CASCAVEL | 1 | 0 | 0 | 0 | 3 |
+| 410760 | FAXINAL | 1 | 0 | 1 | 0 | 6 |
+| 410970 | IBAITI | 1 | 0 | 0 | 0 | 6 |
+| 411790 | PALOTINA | 0 | 0 | 1 | 0 | 0 |
+| 411820 | PARANAGUÁ | 1 | 0 | 0 | 0 | 3 |
+| 411950 | PIRAQUARA | 2 | 0 | 1 | 0 | 8 |
+| 412130 | RANCHO ALEGRE | 1 | 0 | 1 | 0 | 8 |
+| 412690 | TAPIRA | 1 | 0 | 0 | 0 | 7 |
+| 11 | 11 | 0 | 5 | 0 | 59 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XVIII</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>330025</p></td><td><p>ARRAIAL DO CABO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>12</p></td></tr><tr><td><p>330030</p></td><td><p>BARRA DO PIRAÍ</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>330045</p></td><td><p>BELFORD ROXO</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>330070</p></td><td><p>CABO FRIO</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>330080</p></td><td><p>CACHOEIRAS DE MACACU</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>11</p></td></tr><tr><td><p>330130</p></td><td><p>CASIMIRO DE ABREU</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>330260</p></td><td><p>MANGARATIBA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>330350</p></td><td><p>NOVA IGUAÇU</p></td><td><p>5</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>34</p></td></tr><tr><td><p>330395</p></td><td><p>PINHEIRAL</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>330550</p></td><td><p>SAQUAREMA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>330630</p></td><td><p>VOLTA REDONDA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>11</p></td><td><p>12</p></td><td><p>0</p></td><td><p>8</p></td><td><p>0</p></td><td><p>84</p></td></tr></table>
+|  | ANEXO XVIII |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 330025 | ARRAIAL DO CABO | 1 | 0 | 1 | 0 | 12 |
+| 330030 | BARRA DO PIRAÍ | 0 | 0 | 1 | 0 | 0 |
+| 330045 | BELFORD ROXO | 2 | 0 | 0 | 0 | 8 |
+| 330070 | CABO FRIO | 0 | 0 | 1 | 0 | 0 |
+| 330080 | CACHOEIRAS DE MACACU | 1 | 0 | 0 | 0 | 11 |
+| 330130 | CASIMIRO DE ABREU | 1 | 0 | 1 | 0 | 6 |
+| 330260 | MANGARATIBA | 0 | 0 | 1 | 0 | 0 |
+| 330350 | NOVA IGUAÇU | 5 | 0 | 0 | 0 | 34 |
+| 330395 | PINHEIRAL | 1 | 0 | 1 | 0 | 8 |
+| 330550 | SAQUAREMA | 0 | 0 | 1 | 0 | 0 |
+| 330630 | VOLTA REDONDA | 1 | 0 | 1 | 0 | 5 |
+| 11 | 12 | 0 | 8 | 0 | 84 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XIX</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>240270</p></td><td><p>CERRO CORÁ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>240520</p></td><td><p>JANDUÍS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>240570</p></td><td><p>JARDIM DO SERIDÓ</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>240580</p></td><td><p>JOÃO CÂMARA</p></td><td><p>2</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>240800</p></td><td><p>MOSSORÓ</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>241335</p></td><td><p>SERRA DO MEL</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>241440</p></td><td><p>TOUROS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>7</p></td><td><p>6</p></td><td><p>0</p></td><td><p>8</p></td><td><p>0</p></td><td><p>23</p></td></tr></table>
+|  | ANEXO XIX |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 240270 | CERRO CORÁ | 1 | 0 | 1 | 0 | 5 |
+| 240520 | JANDUÍS | 1 | 0 | 1 | 0 | 3 |
+| 240570 | JARDIM DO SERIDÓ | 0 | 0 | 1 | 0 | 0 |
+| 240580 | JOÃO CÂMARA | 2 | 0 | 2 | 0 | 6 |
+| 240800 | MOSSORÓ | 0 | 0 | 1 | 0 | 0 |
+| 241335 | SERRA DO MEL | 1 | 0 | 1 | 0 | 5 |
+| 241440 | TOUROS | 1 | 0 | 1 | 0 | 4 |
+| 7 | 6 | 0 | 8 | 0 | 23 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XX</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>110040</p></td><td><p>ALTO PARAÍSO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>9</p></td></tr><tr><td><p>110004</p></td><td><p>CACOAL</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>110015</p></td><td><p>OURO PRETO DO OESTE</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>110029</p></td><td><p>SANTA LUZIA D'OESTE</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>4</p></td><td><p>4</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>28</p></td></tr></table>
+|  | ANEXO XX |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 110040 | ALTO PARAÍSO | 1 | 0 | 0 | 0 | 9 |
+| 110004 | CACOAL | 1 | 0 | 1 | 0 | 5 |
+| 110015 | OURO PRETO DO OESTE | 1 | 0 | 0 | 0 | 6 |
+| 110029 | SANTA LUZIA D'OESTE | 1 | 0 | 0 | 0 | 8 |
+| 4 | 4 | 0 | 1 | 0 | 28 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XXI</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>140070</p></td><td><p>UIRAMUTÃ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr></table>
+|  | ANEXO XXI |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 140070 | UIRAMUTÃ | 1 | 0 | 1 | 0 | 7 |
+| 1 | 1 | 0 | 1 | 0 | 7 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XXII</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>430010</p></td><td><p>AGUDO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>430220</p></td><td><p>BOA VISTA DO BURICÁ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>430270</p></td><td><p>BUTIÁ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>430460</p></td><td><p>CANOAS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>430693</p></td><td><p>ENTRE-IJUÍS</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>430720</p></td><td><p>ERVAL GRANDE</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>430830</p></td><td><p>FONTOURA XAVIER</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>431180</p></td><td><p>MARAU</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>431306</p></td><td><p>NOVA HARTZ</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>431339</p></td><td><p>NOVO CABRAIS</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>431390</p></td><td><p>PANAMBI</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>431440</p></td><td><p>PELOTAS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td><p>431697</p></td><td><p>SANTA MARGARIDA DO SUL</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>432300</p></td><td><p>VIAMÃO</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td><p>14</p></td><td><p>11</p></td><td><p>0</p></td><td><p>8</p></td><td><p>0</p></td><td><p>43</p></td></tr></table>
+|  | ANEXO XXII |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 430010 | AGUDO | 1 | 0 | 0 | 0 | 4 |
+| 430220 | BOA VISTA DO BURICÁ | 1 | 0 | 0 | 0 | 5 |
+| 430270 | BUTIÁ | 1 | 0 | 0 | 0 | 5 |
+| 430460 | CANOAS | 1 | 0 | 1 | 0 | 5 |
+| 430693 | ENTRE-IJUÍS | 0 | 0 | 1 | 0 | 0 |
+| 430720 | ERVAL GRANDE | 1 | 0 | 1 | 0 | 5 |
+| 430830 | FONTOURA XAVIER | 1 | 0 | 0 | 0 | 4 |
+| 431180 | MARAU | 0 | 0 | 1 | 0 | 0 |
+| 431306 | NOVA HARTZ | 0 | 0 | 1 | 0 | 0 |
+| 431339 | NOVO CABRAIS | 0 | 0 | 1 | 0 | 0 |
+| 431390 | PANAMBI | 1 | 0 | 1 | 0 | 6 |
+| 431440 | PELOTAS | 1 | 0 | 0 | 0 | 2 |
+| 431697 | SANTA MARGARIDA DO SUL | 1 | 0 | 1 | 0 | 5 |
+| 432300 | VIAMÃO | 2 | 0 | 0 | 0 | 2 |
+| 14 | 11 | 0 | 8 | 0 | 43 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XXIII</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>420340</p></td><td><p>CAMPO BELO DO SUL</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>420435</p></td><td><p>CORDILHEIRA ALTA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>420540</p></td><td><p>FLORIANÓPOLIS</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>420600</p></td><td><p>GOVERNADOR CELSO RAMOS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>420730</p></td><td><p>IMBITUBA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>421210</p></td><td><p>PALMITOS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>421230</p></td><td><p>PAULO LOPES</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>421930</p></td><td><p>VIDEIRA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>8</p></td><td><p>8</p></td><td><p>0</p></td><td><p>6</p></td><td><p>0</p></td><td><p>35</p></td></tr></table>
+|  | ANEXO XXIII |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 420340 | CAMPO BELO DO SUL | 1 | 0 | 0 | 0 | 6 |
+| 420435 | CORDILHEIRA ALTA | 0 | 0 | 1 | 0 | 0 |
+| 420540 | FLORIANÓPOLIS | 2 | 0 | 0 | 0 | 3 |
+| 420600 | GOVERNADOR CELSO RAMOS | 1 | 0 | 1 | 0 | 5 |
+| 420730 | IMBITUBA | 1 | 0 | 1 | 0 | 7 |
+| 421210 | PALMITOS | 1 | 0 | 1 | 0 | 6 |
+| 421230 | PAULO LOPES | 1 | 0 | 1 | 0 | 5 |
+| 421930 | VIDEIRA | 1 | 0 | 1 | 0 | 3 |
+| 8 | 8 | 0 | 6 | 0 | 35 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XXIV</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>280160</p></td><td><p>CEDRO DE SÃO JOÃO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>280280</p></td><td><p>INDIAROBA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>280340</p></td><td><p>JAPOATÃ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>280480</p></td><td><p>NOSSA SENHORA DO SOCORRO</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>4</p></td><td><p>2</p></td><td><p>0</p></td><td><p>3</p></td><td><p>0</p></td><td><p>7</p></td></tr></table>
+|  | ANEXO XXIV |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 280160 | CEDRO DE SÃO JOÃO | 1 | 0 | 1 | 0 | 4 |
+| 280280 | INDIAROBA | 0 | 0 | 1 | 0 | 0 |
+| 280340 | JAPOATÃ | 1 | 0 | 0 | 0 | 3 |
+| 280480 | NOSSA SENHORA DO SOCORRO | 0 | 0 | 1 | 0 | 0 |
+| 4 | 2 | 0 | 3 | 0 | 7 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XXV</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>350270</p></td><td><p>APIAÍ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>351630</p></td><td><p>FRANCISCO MORATO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>351880</p></td><td><p>GUARULHOS</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>351900</p></td><td><p>HERCULÂNDIA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>352030</p></td><td><p>IGUAPE</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>352320</p></td><td><p>ITARARÉ</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>352510</p></td><td><p>JARDINÓPOLIS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>352560</p></td><td><p>JOÃO RAMALHO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>353150</p></td><td><p>MONTE AZUL PAULISTA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>353760</p></td><td><p>PERUÍBE</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>353870</p></td><td><p>PIRACICABA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>354323</p></td><td><p>RIBEIRÃO DOS ÍNDIOS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>354350</p></td><td><p>RIVERSUL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>354660</p></td><td><p>SANTA FÉ DO SUL</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>354870</p></td><td><p>SÃO BERNARDO DO CAMPO</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>355020</p></td><td><p>SÃO MIGUEL ARCANJO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>355030</p></td><td><p>SÃO PAULO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>355050</p></td><td><p>SÃO PEDRO DO TURVO</p></td><td><p>2</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td><td><p>10</p></td></tr><tr><td><p>355160</p></td><td><p>SERRA NEGRA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>355610</p></td><td><p>VALENTIM GENTIL</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>10</p></td></tr><tr><td><p>20</p></td><td><p>19</p></td><td><p>0</p></td><td><p>11</p></td><td><p>0</p></td><td><p>104</p></td></tr></table>
+|  | ANEXO XXV |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 350270 | APIAÍ | 1 | 0 | 1 | 0 | 5 |
+| 351630 | FRANCISCO MORATO | 1 | 0 | 0 | 0 | 7 |
+| 351880 | GUARULHOS | 0 | 0 | 1 | 0 | 0 |
+| 351900 | HERCULÂNDIA | 0 | 0 | 1 | 0 | 0 |
+| 352030 | IGUAPE | 1 | 0 | 1 | 0 | 7 |
+| 352320 | ITARARÉ | 1 | 0 | 0 | 0 | 4 |
+| 352510 | JARDINÓPOLIS | 1 | 0 | 0 | 0 | 7 |
+| 352560 | JOÃO RAMALHO | 1 | 0 | 0 | 0 | 4 |
+| 353150 | MONTE AZUL PAULISTA | 1 | 0 | 0 | 0 | 5 |
+| 353760 | PERUÍBE | 1 | 0 | 0 | 0 | 4 |
+| 353870 | PIRACICABA | 1 | 0 | 0 | 0 | 5 |
+| 354323 | RIBEIRÃO DOS ÍNDIOS | 1 | 0 | 1 | 0 | 5 |
+| 354350 | RIVERSUL | 0 | 0 | 1 | 0 | 0 |
+| 354660 | SANTA FÉ DO SUL | 1 | 0 | 0 | 0 | 8 |
+| 354870 | SÃO BERNARDO DO CAMPO | 2 | 0 | 0 | 0 | 7 |
+| 355020 | SÃO MIGUEL ARCANJO | 1 | 0 | 0 | 0 | 7 |
+| 355030 | SÃO PAULO | 1 | 0 | 1 | 0 | 5 |
+| 355050 | SÃO PEDRO DO TURVO | 2 | 0 | 2 | 0 | 10 |
+| 355160 | SERRA NEGRA | 1 | 0 | 1 | 0 | 4 |
+| 355610 | VALENTIM GENTIL | 1 | 0 | 1 | 0 | 10 |
+| 20 | 19 | 0 | 11 | 0 | 104 |  |
 
-<table><tr></tr><tr><td><p></p></td><td><p>ANEXO XXVI</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>IBGE</p></td><td><p>MUNICIPIO</p></td><td><p>ESF</p></td><td><p>ESFRB</p></td><td><p>ESB1</p></td><td><p>ESB2</p></td><td><p>ACS</p></td></tr><tr><td><p>170820</p></td><td><p>FORMOSO DO ARAGUAIA</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>172100</p></td><td><p>PALMAS</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>6</p></td></tr><tr><td><p>171830</p></td><td><p>PRAIA NORTE</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>171845</p></td><td><p>PUGMIL</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td><td><p>7</p></td></tr><tr><td><p>4</p></td><td><p>2</p></td><td><p>0</p></td><td><p>3</p></td><td><p>0</p></td><td><p>21</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>293</p></td><td><p>214</p></td><td><p>-</p></td><td><p>193</p></td><td><p>7</p></td><td><p>1.255</p></td></tr></table>
+|  | ANEXO XXVI |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| IBGE | MUNICIPIO | ESF | ESFRB | ESB1 | ESB2 | ACS |
+| 170820 | FORMOSO DO ARAGUAIA | 0 | 0 | 0 | 0 | 8 |
+| 172100 | PALMAS | 1 | 0 | 1 | 0 | 6 |
+| 171830 | PRAIA NORTE | 0 | 0 | 1 | 0 | 0 |
+| 171845 | PUGMIL | 1 | 0 | 1 | 0 | 7 |
+| 4 | 2 | 0 | 3 | 0 | 21 |  |
+| 293 | 214 | - | 193 | 7 | 1.255 |  |

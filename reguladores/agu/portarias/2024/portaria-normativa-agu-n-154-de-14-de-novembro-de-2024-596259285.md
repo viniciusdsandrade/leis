@@ -55,4 +55,11 @@ FLAVIO JOSÉ ROMAN
 
 ENQUADRAMENTO FUNCIONAL DA PESSOA DENUNCIADA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa denunciada</p></td>      <td rowspan="1" colspan="1"><p>Órgão para encaminhamento da denúncia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Advogado da União</p><p>Procurador da Fazenda Nacional</p></td>      <td rowspan="1" colspan="1"><p>Corregedoria da Advocacia-Geral da União</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procurador Federal</p></td>      <td rowspan="1" colspan="1"><p>Corregedoria da Procuradoria-Geral Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procurador do Banco Central</p></td>      <td rowspan="1" colspan="1"><p>Procuradoria-Geral do Banco Central</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Servidores administrativos e</p><p>empregados Públicos</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Processo Administrativo</p><p>Disciplinar da Secretaria-Geral de Administração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa terceirizada ou</p><p>com vínculo Temporário</p></td>      <td rowspan="1" colspan="1"><p>Empresa gestora do contrato eMinistério Público do Trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estagiários</p></td>      <td rowspan="1" colspan="1"><p>Unidade do órgão em que o</p><p>estagiário exerce suas atividades</p></td>     </tr>    </tbody>   </table>
+| Pessoa denunciada | Órgão para encaminhamento da denúncia |
+| --- | --- |
+| Advogado da União<br>Procurador da Fazenda Nacional | Corregedoria da Advocacia-Geral da União |
+| Procurador Federal | Corregedoria da Procuradoria-Geral Federal |
+| Procurador do Banco Central | Procuradoria-Geral do Banco Central |
+| Servidores administrativos e<br>empregados Públicos | Coordenação de Processo Administrativo<br>Disciplinar da Secretaria-Geral de Administração |
+| Pessoa terceirizada ou<br>com vínculo Temporário | Empresa gestora do contrato eMinistério Público do Trabalho |
+| Estagiários | Unidade do órgão em que o<br>estagiário exerce suas atividades |

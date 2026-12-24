@@ -43,7 +43,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT 3 51 12 PE 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Denominação: Centro Médico Senador José Ermírio de Moraes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 41.090.291/0001-33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 0000558</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Avenida 17 de Agosto, nº 2.388, Bairro: Monteiro, Recife/PE, CEP: 52.061-105.</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT 3 51 12 PE 05
+
+II - Denominação: Centro Médico Senador José Ermírio de Moraes
+
+III - CNPJ: 41.090.291/0001-33
+
+IV - CNES: 0000558
+
+V - Endereço: Avenida 17 de Agosto, nº 2.388, Bairro: Monteiro, Recife/PE, CEP: 52.061-105.
 
 **Art. 2°** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos.
 

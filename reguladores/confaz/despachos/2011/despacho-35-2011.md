@@ -25,30 +25,48 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Gat  Tecnologia e Desenvolvimento de Sistemas Ltda       </p><p></p>               </td>    <td>     <p>             10.753.249/0001-21       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL0622011, nome: Gat Tecnologia PDV,  versão: 1.0, código MD-5: 4921613EE3F93629C2E095EBB689D050 *PDV       </p><p></p>               </td>   </tr><tr><td>     <p>             JRetail  Sistemas Ltda. EPP       </p><p></p>               </td>    <td>     <p>             11.578.696/0001-54       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL0642011, nome: JRetail PDV, versão:  1.0.1, código MD-5: F8A0F38C175009FC6B2FFDC15ACDDF5A *jretail-pdv       </p><p></p>               </td>   </tr><tr><td>     <p>             RCA  Sistemas Ltda       </p><p></p>               </td>    <td>     <p>             09.072.237/0001-52       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL0342011, nome: RCA Trade, versão:  7, código MD-5: F096B26CAE2DC258C8ECE581E6FE1DFF *CAIXA       </p><p></p>               </td>   </tr><tr><td>     <p>             RCA  Sistemas Ltda       </p><p></p>               </td>    <td>     <p>             09.072.237/0001-52       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número POL0352011, nome: RCA FARMA, versão:  7, código MD-5: 8950DD2AA86CD38F8ED1C1656CBBCA1A *CAIXA       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Gat Tecnologia e Desenvolvimento de Sistemas Ltda | 10.753.249/0001-21 | Laudo de Análise Funcional de PAF-ECF número POL0622011, nome: Gat Tecnologia PDV, versão: 1.0, código MD-5: 4921613EE3F93629C2E095EBB689D050 \*PDV |
+| JRetail Sistemas Ltda. EPP | 11.578.696/0001-54 | Laudo de Análise Funcional de PAF-ECF número POL0642011, nome: JRetail PDV, versão: 1.0.1, código MD-5: F8A0F38C175009FC6B2FFDC15ACDDF5A \*jretail-pdv |
+| RCA Sistemas Ltda | 09.072.237/0001-52 | Laudo de Análise Funcional de PAF-ECF número POL0342011, nome: RCA Trade, versão: 7, código MD-5: F096B26CAE2DC258C8ECE581E6FE1DFF \*CAIXA |
+| RCA Sistemas Ltda | 09.072.237/0001-52 | Laudo de Análise Funcional de PAF-ECF número POL0352011, nome: RCA FARMA, versão: 7, código MD-5: 8950DD2AA86CD38F8ED1C1656CBBCA1A \*CAIXA |
 
 2\. Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Rafael  Valdemiro Theodorovicz       </p><p></p>               </td>    <td>     <p>             00.412.709/0001-02       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número TEC0052011, nome: Geven – Gerente de  Vendas, versão: 5.1.1.5, código MD-5: 6EDFCA4592707228829FC12C318EAA2F       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Rafael Valdemiro Theodorovicz | 00.412.709/0001-02 | Laudo de Análise Funcional de PAF-ECF número TEC0052011, nome: Geven – Gerente de Vendas, versão: 5.1.1.5, código MD-5: 6EDFCA4592707228829FC12C318EAA2F |
 
 3\. Instituto Filadélfia de Londrina - IFL
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Softsa  Sistemas de Informação Ltda       </p><p></p>               </td>    <td>     <p>             09.245.842/0001-88       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número IFL0082011, nome: PDV/SA, versão: 1.0,  código MD-5: F2CC3CD56991763AF3F15CF6FAEC91CB       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Softsa Sistemas de Informação Ltda | 09.245.842/0001-88 | Laudo de Análise Funcional de PAF-ECF número IFL0082011, nome: PDV/SA, versão: 1.0, código MD-5: F2CC3CD56991763AF3F15CF6FAEC91CB |
 
 4\. Universidade Católica Dom Bosco – UDB
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Softplus  Informática Ltda       </p><p></p>               </td>    <td>     <p>             93.632.370/0001-22       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número UDB0042011, nome: APCONW FOR WINDOWS,  versão: 1.7.0 , código MD-5: f37cb7136d1c7354e807e4e0908e75c4       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Softplus Informática Ltda | 93.632.370/0001-22 | Laudo de Análise Funcional de PAF-ECF número UDB0042011, nome: APCONW FOR WINDOWS, versão: 1.7.0 , código MD-5: f37cb7136d1c7354e807e4e0908e75c4 |
 
 5\. Pontifícia Universidade Católica de São Paulo – PSP
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Lógica  Certa Sistemas / Silvia Leticia Tupinamba Leite - ME       </p><p></p>               </td>    <td>     <p>             10.314.869/0001-64       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número PSP0052011, nome: MAXVENDASCAIXA,  versão: 2.1.0, código MD-5: 0fb1f4820db1b57f20e265025efaf578       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Lógica Certa Sistemas / Silvia Leticia Tupinamba Leite - ME | 10.314.869/0001-64 | Laudo de Análise Funcional de PAF-ECF número PSP0052011, nome: MAXVENDASCAIXA, versão: 2.1.0, código MD-5: 0fb1f4820db1b57f20e265025efaf578 |
 
 6\. Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             CMNet  Soluções em Informática e Agência de Viagens e Turismo S/A       </p><p></p>               </td>    <td>     <p>             08.097.717/0001-05       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número FSO0072011, nome: HOTAL DOS - PDV,  versão: 09.36.00, código MD-5: a75a76e179c22ba24df327b3d4cc7454       </p><p></p>               </td>   </tr><tr><td>     <p>             CMNet  Soluções em Informática e Agência de Viagens e Turismo S/A       </p><p></p>               </td>    <td>     <p>             08.097.717/0001-05       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número FSO0082011, nome: VISUAL HOTAL  SPECIAL-PDV, versão: 09.02.00, código MD-5: 6994c35062b43b8f0151b97d6c4a05fd       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CMNet Soluções em Informática e Agência de Viagens e Turismo S/A | 08.097.717/0001-05 | Laudo de Análise Funcional de PAF-ECF número FSO0072011, nome: HOTAL DOS - PDV, versão: 09.36.00, código MD-5: a75a76e179c22ba24df327b3d4cc7454 |
+| CMNet Soluções em Informática e Agência de Viagens e Turismo S/A | 08.097.717/0001-05 | Laudo de Análise Funcional de PAF-ECF número FSO0082011, nome: VISUAL HOTAL SPECIAL-PDV, versão: 09.02.00, código MD-5: 6994c35062b43b8f0151b97d6c4a05fd |
 
 7 . FUNDAÇÃO UNIVERSITÁRIA DO DESENVOLVIMENTO DO OESTE –UNOCHAPECÓ
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Onsis  Sistemas Ltda ME       </p><p></p>               </td>    <td>     <p>             10.793.441/0001-41       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número UNO0402011, nome: ONSIS PDV, versão:  1.1, código MD-5: F505310E6B63CE98474291F38495AB34       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Onsis Sistemas Ltda ME | 10.793.441/0001-41 | Laudo de Análise Funcional de PAF-ECF número UNO0402011, nome: ONSIS PDV, versão: 1.1, código MD-5: F505310E6B63CE98474291F38495AB34 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

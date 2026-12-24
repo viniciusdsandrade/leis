@@ -61,4 +61,10 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ENTIDADE</p> 			</td> 			<td> 			<p>Nº DA PROPOSTA</p> 			</td> 			<td> 			<p>CÓD. EMENDA</p> 			</td> 			<td> 			<p>VALOR POR PARLAMENTAR (R$)</p> 			</td> 			<td> 			<p>VALOR TOTAL DA PROPOSTA (R$)</p> 			</td> 			<td> 			<p>FUNCIONAL PROGRAMÁTICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>CAMPO GRANDE</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE CAMPO GRANDE - AL</p> 			</td> 			<td> 			<p>11169951000118001</p> 			</td> 			<td> 			<p>27260001</p> 			</td> 			<td> 			<p>663.000,00</p> 			</td> 			<td> 			<p>663.000,00</p> 			</td> 			<td> 			<p>10301201585810027</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>LAGOA DA CANOA</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE DE LAGOA DA CANOA - FMSLC</p> 			</td> 			<td> 			<p>09056075000118001</p> 			</td> 			<td> 			<p>27260001</p> 			</td> 			<td> 			<p>663.000,00</p> 			</td> 			<td> 			<p>663.000,00</p> 			</td> 			<td> 			<p>10301201585810027</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TOTAL</p> 			</td> 			<td> 			<p>2 PROPOSTAS</p> 			</td> 			<td> </td> 			<td> </td> 			<td colspan="2"> 			<p>1.326.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ENTIDADE</td><td>Nº DA PROPOSTA</td><td>CÓD. EMENDA</td><td>VALOR POR PARLAMENTAR (R$)</td><td>VALOR TOTAL DA PROPOSTA (R$)</td><td>FUNCIONAL PROGRAMÁTICA</td></tr>
+<tr><td>AL</td><td>CAMPO GRANDE</td><td>FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE CAMPO GRANDE - AL</td><td>11169951000118001</td><td>27260001</td><td>663.000,00</td><td>663.000,00</td><td>10301201585810027</td></tr>
+<tr><td>AL</td><td>LAGOA DA CANOA</td><td>FUNDO MUNICIPAL DE SAUDE DE LAGOA DA CANOA - FMSLC</td><td>09056075000118001</td><td>27260001</td><td>663.000,00</td><td>663.000,00</td><td>10301201585810027</td></tr>
+<tr><td colspan="3">TOTAL</td><td>2 PROPOSTAS</td><td></td><td></td><td colspan="2">1.326.000,00</td></tr>
+</table>

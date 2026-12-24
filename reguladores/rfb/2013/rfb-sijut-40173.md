@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40173/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40173/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40173"
-sha256_texto: "851bbca2cd7a18044d3c4238381c6d51a63b9550b5f6bd228f6d3151b8b5e316"
+sha256_texto: "972b5b9d1c02c2caa51bce64a0de85df175aa747e8c590336c6ad5934cba5bf8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 28, de 26 de fevereiro de 2013
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribui
 
 Art. Único. Baixar de Oficio, por cancelamento, as inscrições no CNPJ de número abaixo indicado, por estar o referido número cadastral CANCELADO na JUCEPE com base na Lei 8.934/1994.
 
-<table>   <tr>    <td>    <p>CNPJ BAIXADO / PROCESSO </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>09.441.627/0001-52</p>    <p>19647.008034/2007-50</p>    </td>    <td>    <p>EMPREITEIRA A &amp; R LTDA</p>    </td>   </tr>  </table>
+| CNPJ BAIXADO / PROCESSO | NOME EMPRESARIAL |
+| --- | --- |
+| 09.441.627/0001-52<br>19647.008034/2007-50 | EMPREITEIRA A &amp; R LTDA |
 
 PAULO JOSÉ ANTUNES DE LIRA

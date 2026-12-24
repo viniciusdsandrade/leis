@@ -43,9 +43,60 @@ d) financiar a regularização ambiental da propriedade rural, podendo incluir c
 
 "31 - As operações ao amparo do FEE, de produtos não integrantes da PGPM, devem observar os seguintes valores de referência a partir do ano agrícola 2020/2021:
 
-<table><tr><td><p>a) Culturas de Inverno - Safra 2020/2021</p></td></tr><tr><td><p>I - Grãos</p></td><td></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Produtos</p></td><td><p>Regiões e Estados amparados</p></td><td><p>Unidade</p></td><td><p>Tipo/Classe Básico</p></td><td><p>Preços de Referência (R$/unidade)</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td></tr><tr><td><p>Alho</p></td><td><p>Sul</p></td><td><p>kg</p></td><td><p>-</p></td><td><p>7,13</p></td></tr><tr><td></td><td><p>Centro-Oeste, Nordeste e Sudeste</p></td><td></td><td></td><td><p>6,06</p></td></tr><tr><td><p>Aveia</p></td><td><p>Sul</p></td><td><p>60 kg</p></td><td><p>1</p></td><td><p>36,30</p></td></tr><tr><td><p>Canola</p></td><td><p>Centro-Oeste, Sudeste e Sul</p></td><td></td><td><p>Único</p></td><td><p>58,43</p></td></tr><tr><td><p>Cevada</p></td><td></td><td></td><td></td><td><p>36,08</p></td></tr><tr><td><p>Girassol</p></td><td></td><td></td><td></td><td><p>57,12</p></td></tr><tr><td><p>Triticale</p></td><td></td><td></td><td></td><td><p>25,28</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>II - Sementes (1)</p></td><td></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Produtos</p></td><td><p>Regiões e Estados amparados</p></td><td><p>Unidade</p></td><td><p>Tipo/Classe Básico</p></td><td><p>Preços de Referência (R$/unidade)</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td></tr><tr><td><p>Aveia</p></td><td><p>Sul</p></td><td><p>kg</p></td><td><p>Único</p></td><td><p>1,03</p></td></tr><tr><td><p>Cevada</p></td><td><p>Centro-Oeste, Sudeste e Sul</p></td><td></td><td></td><td><p>0,94</p></td></tr><tr><td><p>Girassol</p></td><td></td><td></td><td></td><td><p>1,32</p></td></tr><tr><td><p>Triticale</p></td><td></td><td></td><td></td><td><p>0,72</p></td></tr><tr><td><p>(1) Genética, básica e certificada S1 e S2, de acordo com o artigo 35 do Decreto nº 5.153, de 23 de julho de 2004, que regulamentou a Lei nº 10.711, de 5 de agosto de 2003.</p></td></tr></table>
+| a) Culturas de Inverno - Safra 2020/2021 |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| I - Grãos |  |  |  |  |
+| Produtos | Regiões e Estados amparados | Unidade | Tipo/Classe Básico | Preços de Referência (R$/unidade) |
+| Alho | Sul | kg | - | 7,13 |
+|  | Centro-Oeste, Nordeste e Sudeste |  |  | 6,06 |
+| Aveia | Sul | 60 kg | 1 | 36,30 |
+| Canola | Centro-Oeste, Sudeste e Sul |  | Único | 58,43 |
+| Cevada |  |  |  | 36,08 |
+| Girassol |  |  |  | 57,12 |
+| Triticale |  |  |  | 25,28 |
+| II - Sementes (1) |  |  |  |  |
+| Produtos | Regiões e Estados amparados | Unidade | Tipo/Classe Básico | Preços de Referência (R$/unidade) |
+| Aveia | Sul | kg | Único | 1,03 |
+| Cevada | Centro-Oeste, Sudeste e Sul |  |  | 0,94 |
+| Girassol |  |  |  | 1,32 |
+| Triticale |  |  |  | 0,72 |
+| (1) Genética, básica e certificada S1 e S2, de acordo com o artigo 35 do Decreto nº 5.153, de 23 de julho de 2004, que regulamentou a Lei nº 10.711, de 5 de agosto de 2003. |  |  |  |  |
 
-<table><tr><td><p>b) Culturas de Verão e Regionais - Safra 2020/2021 e 2021</p></td></tr><tr><td><p>I - Grãos e gramínea</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Produtos</p></td><td><p>Regiões e Estados amparados</p></td><td><p>Unidade</p></td><td><p>Tipo/Classe Básico</p></td><td><p>Preços de Referência (R$/unidade)</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td></tr><tr><td><p>Amendoim</p></td><td><p>Brasil</p></td><td><p>25 kg</p></td><td><p>-</p></td><td><p>30,41</p></td></tr><tr><td><p>Castanha de caju</p></td><td><p>Nordeste e Norte</p></td><td><p>kg</p></td><td><p>Único</p></td><td><p>3,98</p></td></tr><tr><td><p>Casulo de seda</p></td><td><p>PR e SP</p></td><td></td><td><p>15% Seda</p></td><td><p>17,72</p></td></tr><tr><td><p>Guaraná</p></td><td><p>Centro-Oeste e Norte</p></td><td></td><td><p>1</p></td><td><p>18,35</p></td></tr><tr><td></td><td><p>Nordeste</p></td><td></td><td></td><td><p>10,70</p></td></tr><tr><td><p>Mamona (baga)</p></td><td><p>Brasil</p></td><td><p>60 kg</p></td><td><p>Único</p></td><td><p>108,21</p></td></tr><tr><td><p>Milho pipoca</p></td><td><p>Centro-Oeste, Sudeste, Sul e BA-Sul</p></td><td><p>kg</p></td><td><p>-</p></td><td><p>0,65</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p>II - Sementes<strong>(1)</strong></p></td><td></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Produtos</p></td><td><p>Regiões e Estados amparados</p></td><td><p>Unidade</p></td><td><p>Tipo/Classe Básico</p></td><td><p>Preços de Referência (R$/unidade)</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td></tr><tr><td><p>Amendoim</p></td><td><p>Brasil</p></td><td><p>kg</p></td><td><p>-</p></td><td><p>4,58</p></td></tr><tr><td><p>(1) Genética, básica e certificada S1 e S2, de acordo com o artigo 35 do Decreto nº 5.153, de 23 de julho de 2004, que regulamentou a Lei nº 10.711, de 5 de agosto de 2003.</p></td></tr><tr><td><p>c) Demais Produtos</p></td><td><p></p></td><td></td><td></td><td></td></tr><tr><td><p>Produtos</p></td><td><p>Regiões e Estados amparados</p></td><td><p>Unidade</p></td><td><p>Tipo/Classe Básico</p></td><td><p>Preços de Referência (R$/unidade)</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td></tr><tr><td><p>Abacaxi</p></td><td><p>Brasil</p></td><td><p>kg</p></td><td><p>-</p></td><td><p>0,64</p></td></tr><tr><td><p>Acerola</p></td><td></td><td></td><td></td><td><p>0,91</p></td></tr><tr><td><p>Banana</p></td><td></td><td></td><td></td><td><p>0,75</p></td></tr><tr><td><p>Goiaba</p></td><td></td><td></td><td></td><td><p>0,47</p></td></tr><tr><td><p>Lã ovina</p></td><td></td><td></td><td></td><td><p></p></td></tr><tr><td><p>- Ideal e Merino</p></td><td></td><td></td><td></td><td><p>23,00</p></td></tr><tr><td><p>- Corriedale</p></td><td></td><td></td><td></td><td><p>10,35</p></td></tr><tr><td><p>- Romney e cruzamentos</p></td><td></td><td></td><td></td><td><p>6,33</p></td></tr><tr><td><p>- Demais</p></td><td></td><td></td><td></td><td><p>4,60</p></td></tr><tr><td><p>Maçã</p></td><td></td><td></td><td></td><td><p>0,77</p></td></tr><tr><td><p>Mamão</p></td><td></td><td></td><td></td><td><p>0,37</p></td></tr><tr><td><p>Manga</p></td><td></td><td></td><td></td><td><p>1,21</p></td></tr><tr><td><p>Maracujá</p></td><td></td><td></td><td></td><td><p>1,89</p></td></tr><tr><td><p>Mel de abelha</p></td><td></td><td></td><td></td><td><p>8,50</p></td></tr><tr><td><p>Morango</p></td><td></td><td></td><td></td><td><p>3,05</p></td></tr><tr><td><p>Pêssego</p></td><td></td><td></td><td></td><td><p>0,70</p></td></tr><tr><td><p>Suíno vivo</p></td><td></td><td></td><td></td><td><p>4,15</p></td></tr><tr><td><p>Tomate industrial</p></td><td></td><td></td><td></td><td><p>0,21</p></td></tr></table>
+| b) Culturas de Verão e Regionais - Safra 2020/2021 e 2021 |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| I - Grãos e gramínea |  |  |  |  |
+| Produtos | Regiões e Estados amparados | Unidade | Tipo/Classe Básico | Preços de Referência (R$/unidade) |
+| Amendoim | Brasil | 25 kg | - | 30,41 |
+| Castanha de caju | Nordeste e Norte | kg | Único | 3,98 |
+| Casulo de seda | PR e SP |  | 15% Seda | 17,72 |
+| Guaraná | Centro-Oeste e Norte |  | 1 | 18,35 |
+|  | Nordeste |  |  | 10,70 |
+| Mamona (baga) | Brasil | 60 kg | Único | 108,21 |
+| Milho pipoca | Centro-Oeste, Sudeste, Sul e BA-Sul | kg | - | 0,65 |
+| II - Sementes**(1)** |  |  |  |  |
+| Produtos | Regiões e Estados amparados | Unidade | Tipo/Classe Básico | Preços de Referência (R$/unidade) |
+| Amendoim | Brasil | kg | - | 4,58 |
+| (1) Genética, básica e certificada S1 e S2, de acordo com o artigo 35 do Decreto nº 5.153, de 23 de julho de 2004, que regulamentou a Lei nº 10.711, de 5 de agosto de 2003. |  |  |  |  |
+| c) Demais Produtos |  |  |  |  |
+| Produtos | Regiões e Estados amparados | Unidade | Tipo/Classe Básico | Preços de Referência (R$/unidade) |
+| Abacaxi | Brasil | kg | - | 0,64 |
+| Acerola |  |  |  | 0,91 |
+| Banana |  |  |  | 0,75 |
+| Goiaba |  |  |  | 0,47 |
+| Lã ovina |  |  |  |  |
+| - Ideal e Merino |  |  |  | 23,00 |
+| - Corriedale |  |  |  | 10,35 |
+| - Romney e cruzamentos |  |  |  | 6,33 |
+| - Demais |  |  |  | 4,60 |
+| Maçã |  |  |  | 0,77 |
+| Mamão |  |  |  | 0,37 |
+| Manga |  |  |  | 1,21 |
+| Maracujá |  |  |  | 1,89 |
+| Mel de abelha |  |  |  | 8,50 |
+| Morango |  |  |  | 3,05 |
+| Pêssego |  |  |  | 0,70 |
+| Suíno vivo |  |  |  | 4,15 |
+| Tomate industrial |  |  |  | 0,21 |
 
 " (NR)
 
@@ -77,11 +128,113 @@ c) apresentação de contrato formal entre o beneficiário e a empresa de conser
 
 "18 - Preços de referência para as operações de comercialização:
 
-<table><tr><td><p>a) Aquicultura</p></td></tr><tr><td><p>Produto</p></td><td><p>Regiões e Estados amparados</p></td><td><p>Preços de Referência (R$/kg)</p></td></tr><tr><td><p>Carpa</p></td><td><p>Centro-Oeste e Norte</p></td><td><p>11,10</p></td></tr><tr><td></td><td><p>Nordeste e Sudeste</p></td><td><p>7,50</p></td></tr><tr><td></td><td><p>Sul</p></td><td><p>7,00</p></td></tr><tr><td><p>Curimatã, curimbatá</p></td><td><p>Norte, Nordeste e Sudeste</p></td><td><p>8,00</p></td></tr><tr><td><p>Lambari</p></td><td><p>Centro-Oeste e Sudeste</p></td><td><p>8,50</p></td></tr><tr><td></td><td><p>Norte e Sul</p></td><td><p>7,30</p></td></tr><tr><td><p>Matrinxã</p></td><td><p>Centro-Oeste e Sul</p></td><td><p>6,00</p></td></tr><tr><td></td><td><p>Norte, Nordeste e Sudeste</p></td><td><p>7,00</p></td></tr><tr><td><p>Pacu e patinga</p></td><td><p>Nordeste, Norte e Sul</p></td><td><p>6,50</p></td></tr><tr><td></td><td><p>Centro-Oeste e Sul</p></td><td><p>6,00</p></td></tr><tr><td><p>Pintado, cachara, cachapira e pintachara, surubim</p></td><td><p>Sudeste</p></td><td><p>8,50</p></td></tr><tr><td></td><td><p>Norte e Sul</p></td><td><p>9,00</p></td></tr><tr><td></td><td><p>Centro-Oeste e Nordeste</p></td><td><p>8,00</p></td></tr><tr><td><p>Pirapitinga</p></td><td><p>Centro-Oeste</p></td><td><p>6,00</p></td></tr><tr><td></td><td><p>Norte, Nordeste e Sudeste</p></td><td><p>6,50</p></td></tr><tr><td><p>Pirarucu</p></td><td><p>Centro-Oeste e Nordeste</p></td><td><p>12,00</p></td></tr><tr><td></td><td><p>Norte</p></td><td><p>10,70</p></td></tr><tr><td><p>Tambacu, tambatinga</p></td><td><p>Norte e Sudeste</p></td><td><p>6,50</p></td></tr><tr><td></td><td><p>Centro-Oeste, Nordeste e Sul</p></td><td><p>6,00</p></td></tr><tr><td><p>Tambaqui</p></td><td><p>Sul</p></td><td><p>6,00</p></td></tr><tr><td></td><td><p>Centro-Oeste, Nordeste, Norte e Sudeste</p></td><td><p>6,50</p></td></tr><tr><td><p>Tilápia</p></td><td><p>Norte</p></td><td><p>6,00</p></td></tr><tr><td></td><td><p>Nordeste</p></td><td><p>7,20</p></td></tr><tr><td></td><td><p>Centro-Oeste e Sudeste</p></td><td><p>5,40</p></td></tr><tr><td></td><td><p>Sul</p></td><td><p>5,00</p></td></tr><tr><td><p>Truta</p></td><td><p>Sudeste</p></td><td><p>17,30</p></td></tr><tr><td><p>Panga</p></td><td><p>Sudeste e Nordeste</p></td><td><p>5,50</p></td></tr><tr><td><p>Mexilhao (c/ casca)</p></td><td><p>Sul</p></td><td><p>5,00</p></td></tr><tr><td><p>Mexilhão (s/ casca)</p></td><td><p>Sul</p></td><td><p>17,00</p></td></tr><tr><td><p>Ostra</p></td><td><p>Sul</p></td><td><p>7,00</p></td></tr></table>
+| a) Aquicultura |  |  |
+| --- | --- | --- |
+| Produto | Regiões e Estados amparados | Preços de Referência (R$/kg) |
+| Carpa | Centro-Oeste e Norte | 11,10 |
+|  | Nordeste e Sudeste | 7,50 |
+|  | Sul | 7,00 |
+| Curimatã, curimbatá | Norte, Nordeste e Sudeste | 8,00 |
+| Lambari | Centro-Oeste e Sudeste | 8,50 |
+|  | Norte e Sul | 7,30 |
+| Matrinxã | Centro-Oeste e Sul | 6,00 |
+|  | Norte, Nordeste e Sudeste | 7,00 |
+| Pacu e patinga | Nordeste, Norte e Sul | 6,50 |
+|  | Centro-Oeste e Sul | 6,00 |
+| Pintado, cachara, cachapira e pintachara, surubim | Sudeste | 8,50 |
+|  | Norte e Sul | 9,00 |
+|  | Centro-Oeste e Nordeste | 8,00 |
+| Pirapitinga | Centro-Oeste | 6,00 |
+|  | Norte, Nordeste e Sudeste | 6,50 |
+| Pirarucu | Centro-Oeste e Nordeste | 12,00 |
+|  | Norte | 10,70 |
+| Tambacu, tambatinga | Norte e Sudeste | 6,50 |
+|  | Centro-Oeste, Nordeste e Sul | 6,00 |
+| Tambaqui | Sul | 6,00 |
+|  | Centro-Oeste, Nordeste, Norte e Sudeste | 6,50 |
+| Tilápia | Norte | 6,00 |
+|  | Nordeste | 7,20 |
+|  | Centro-Oeste e Sudeste | 5,40 |
+|  | Sul | 5,00 |
+| Truta | Sudeste | 17,30 |
+| Panga | Sudeste e Nordeste | 5,50 |
+| Mexilhao (c/ casca) | Sul | 5,00 |
+| Mexilhão (s/ casca) | Sul | 17,00 |
+| Ostra | Sul | 7,00 |
 
-<table><tr><td><p>b) Pesca Continental</p></td></tr><tr><td><p>Produto</p></td><td><p>Regiões e Estados amparados</p></td><td><p>Preços de Referência (R$/kg)</p></td></tr><tr><td><p>Corvina</p></td><td><p>Sudeste</p></td><td><p>5,50</p></td></tr><tr><td><p>Curimatã, curimbatá</p></td><td><p>Norte</p></td><td><p>4,00</p></td></tr><tr><td></td><td><p>Sudeste</p></td><td><p>3,20</p></td></tr><tr><td><p>Dourada</p></td><td><p>Norte</p></td><td><p>16,80</p></td></tr><tr><td><p>Filhote (Piraíba)</p></td><td></td><td><p>16,20</p></td></tr><tr><td><p>Jaraqui</p></td><td></td><td><p>5,00</p></td></tr><tr><td><p>Matrinxã, Pirapitinga e Sardinha comprida</p></td><td></td><td><p>7,00</p></td></tr><tr><td><p>Pacu</p></td><td></td><td><p>6,50</p></td></tr><tr><td><p>Piramutaba</p></td><td></td><td><p>3,50</p></td></tr><tr><td><p>Pirarucu</p></td><td></td><td><p>8,00</p></td></tr><tr><td><p>Surubim pintado</p></td><td></td><td><p>6,50</p></td></tr><tr><td><p>Surubim caparari</p></td><td></td><td><p>12,00</p></td></tr><tr><td><p>Tambaqui</p></td><td></td><td><p>7,00</p></td></tr><tr><td><p>Traíra</p></td><td><p>Sudeste</p></td><td><p>5,81</p></td></tr><tr><td><p>Tucunaré</p></td><td><p>Norte</p></td><td><p>5,50</p></td></tr></table>
+| b) Pesca Continental |  |  |
+| --- | --- | --- |
+| Produto | Regiões e Estados amparados | Preços de Referência (R$/kg) |
+| Corvina | Sudeste | 5,50 |
+| Curimatã, curimbatá | Norte | 4,00 |
+|  | Sudeste | 3,20 |
+| Dourada | Norte | 16,80 |
+| Filhote (Piraíba) |  | 16,20 |
+| Jaraqui |  | 5,00 |
+| Matrinxã, Pirapitinga e Sardinha comprida |  | 7,00 |
+| Pacu |  | 6,50 |
+| Piramutaba |  | 3,50 |
+| Pirarucu |  | 8,00 |
+| Surubim pintado |  | 6,50 |
+| Surubim caparari |  | 12,00 |
+| Tambaqui |  | 7,00 |
+| Traíra | Sudeste | 5,81 |
+| Tucunaré | Norte | 5,50 |
 
-<table><tr><td><p>c) Pesca Marinha</p></td></tr><tr><td><p>Produto</p></td><td><p>Regiões e Estados amparados</p></td><td><p>Preços de Referência (R$/kg)</p></td></tr><tr><td><p>Sardinha verdadeira</p></td><td><p>Brasil</p></td><td><p>4,00</p></td></tr><tr><td><p>Corvina</p></td><td></td><td><p>10,50</p></td></tr><tr><td><p>Pescada amarela</p></td><td></td><td><p>19,00</p></td></tr><tr><td><p>Tainha</p></td><td></td><td><p>8,50</p></td></tr><tr><td><p>Sardinha</p></td><td></td><td><p>6,98</p></td></tr><tr><td><p>Camarão sete barbas</p></td><td></td><td><p>27,50</p></td></tr><tr><td><p>Congro Rosa</p></td><td></td><td><p>20,00</p></td></tr><tr><td><p>Castanha</p></td><td></td><td><p>7,00</p></td></tr><tr><td><p>Cação</p></td><td></td><td><p>18,00</p></td></tr><tr><td><p>Bagre</p></td><td></td><td><p>5,00</p></td></tr><tr><td><p>Sardinha lage</p></td><td></td><td><p>3,00</p></td></tr><tr><td><p>Arraia</p></td><td></td><td><p>5,00</p></td></tr><tr><td><p>Lagosta</p></td><td></td><td><p>60,00</p></td></tr><tr><td><p>Pescada</p></td><td></td><td><p>8,00</p></td></tr><tr><td><p>Pargo</p></td><td></td><td><p>19,00</p></td></tr><tr><td><p>Abrótea</p></td><td></td><td><p>9,00</p></td></tr><tr><td><p>Peroá</p></td><td></td><td><p>8,00</p></td></tr><tr><td><p>Cavalinha</p></td><td></td><td><p>6,98</p></td></tr><tr><td><p>Cavala</p></td><td></td><td><p>11,00</p></td></tr><tr><td><p>Manjuba</p></td><td></td><td><p>9,00</p></td></tr><tr><td><p>Dourado</p></td><td></td><td><p>14,00</p></td></tr><tr><td><p>Robalo</p></td><td></td><td><p>35,00</p></td></tr><tr><td><p>Xerelete</p></td><td></td><td><p>6,00</p></td></tr><tr><td><p>Cioba</p></td><td></td><td><p>16,00</p></td></tr><tr><td><p>Linguado</p></td><td></td><td><p>35,00</p></td></tr><tr><td><p>Espada</p></td><td></td><td><p>5,50</p></td></tr><tr><td><p>Xaréu</p></td><td></td><td><p>7,00</p></td></tr><tr><td><p>Polvo</p></td><td></td><td><p>20,00</p></td></tr><tr><td><p>Bonito</p></td><td></td><td><p>3,20</p></td></tr><tr><td><p>Merluza</p></td><td></td><td><p>8,00</p></td></tr><tr><td><p>Atum</p></td><td></td><td><p>19,00</p></td></tr><tr><td><p>Lula</p></td><td></td><td><p>15,00</p></td></tr><tr><td><p>Badejo</p></td><td></td><td><p>27,00</p></td></tr><tr><td><p>Guaivira</p></td><td></td><td><p>1,80</p></td></tr><tr><td><p>Garoupa</p></td><td></td><td><p>19,00</p></td></tr><tr><td><p>Trilha</p></td><td></td><td><p>7,00</p></td></tr><tr><td><p>Batata</p></td><td></td><td><p>20,00</p></td></tr><tr><td><p>Pescada cambuçu</p></td><td></td><td><p>35,00</p></td></tr><tr><td><p>Namorado</p></td><td></td><td><p>30,00</p></td></tr><tr><td><p>Albacora</p></td><td></td><td><p>9,50</p></td></tr><tr><td><p>Cherne</p></td><td></td><td><p>35,00</p></td></tr><tr><td><p>Sarda</p></td><td></td><td><p>10,00</p></td></tr><tr><td><p>Anchova</p></td><td></td><td><p>11,99</p></td></tr><tr><td><p>Betarra</p></td><td></td><td><p>2,50</p></td></tr><tr><td><p>Dourada</p></td><td></td><td><p>14,00</p></td></tr><tr><td><p>Maria Mole</p></td><td></td><td><p>8,00</p></td></tr><tr><td><p>Pescadinha</p></td><td></td><td><p>12,00</p></td></tr><tr><td><p>Pintado</p></td><td></td><td><p>12,99</p></td></tr><tr><td><p>Sardinha boca torta</p></td><td></td><td><p>2,00</p></td></tr><tr><td><p>Traíra</p></td><td></td><td><p>11,00</p></td></tr><tr><td><p>Viola</p></td><td></td><td><p>10,00</p></td></tr></table>
+| c) Pesca Marinha |  |  |
+| --- | --- | --- |
+| Produto | Regiões e Estados amparados | Preços de Referência (R$/kg) |
+| Sardinha verdadeira | Brasil | 4,00 |
+| Corvina |  | 10,50 |
+| Pescada amarela |  | 19,00 |
+| Tainha |  | 8,50 |
+| Sardinha |  | 6,98 |
+| Camarão sete barbas |  | 27,50 |
+| Congro Rosa |  | 20,00 |
+| Castanha |  | 7,00 |
+| Cação |  | 18,00 |
+| Bagre |  | 5,00 |
+| Sardinha lage |  | 3,00 |
+| Arraia |  | 5,00 |
+| Lagosta |  | 60,00 |
+| Pescada |  | 8,00 |
+| Pargo |  | 19,00 |
+| Abrótea |  | 9,00 |
+| Peroá |  | 8,00 |
+| Cavalinha |  | 6,98 |
+| Cavala |  | 11,00 |
+| Manjuba |  | 9,00 |
+| Dourado |  | 14,00 |
+| Robalo |  | 35,00 |
+| Xerelete |  | 6,00 |
+| Cioba |  | 16,00 |
+| Linguado |  | 35,00 |
+| Espada |  | 5,50 |
+| Xaréu |  | 7,00 |
+| Polvo |  | 20,00 |
+| Bonito |  | 3,20 |
+| Merluza |  | 8,00 |
+| Atum |  | 19,00 |
+| Lula |  | 15,00 |
+| Badejo |  | 27,00 |
+| Guaivira |  | 1,80 |
+| Garoupa |  | 19,00 |
+| Trilha |  | 7,00 |
+| Batata |  | 20,00 |
+| Pescada cambuçu |  | 35,00 |
+| Namorado |  | 30,00 |
+| Albacora |  | 9,50 |
+| Cherne |  | 35,00 |
+| Sarda |  | 10,00 |
+| Anchova |  | 11,99 |
+| Betarra |  | 2,50 |
+| Dourada |  | 14,00 |
+| Maria Mole |  | 8,00 |
+| Pescadinha |  | 12,00 |
+| Pintado |  | 12,99 |
+| Sardinha boca torta |  | 2,00 |
+| Traíra |  | 11,00 |
+| Viola |  | 10,00 |
 
 " (NR)
 

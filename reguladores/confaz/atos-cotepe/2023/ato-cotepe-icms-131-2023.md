@@ -31,7 +31,13 @@ I – os itens 4 a 6 ao campo referente ao Estado do Rio Grande do Norte:
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>RIO GRANDE DO NORTE</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>RN</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO E SAÍDAS</p> </td> <td> <p>11.463.963/0001-48</p> </td> <td> <p>20.540.317-5</p> </td> <td> <p>BCI COMERCIALIZADORA LTDA.</p> </td> <td> <p>1º.06.2023</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>RN</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO E SAÍDAS</p> </td> <td> <p>31.168.247/0001-45</p> </td> <td> <p>20.498.406-8</p> </td> <td> <p>USINA ESTIVAS LTDA.</p> </td> <td> <p>1º.06.2023</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>RN</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO E SAÍDAS</p> </td> <td> <p>02.414.858/0003-90</p> </td> <td> <p>20.095.329-0</p> </td> <td> <p>VALE VERDE EMPREENDIMENTOS AGRÍCOLAS LTDA.</p> </td> <td> <p>1º.06.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>RIO GRANDE DO NORTE</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>4</td><td>RN</td><td>EAC</td><td>IMPORTAÇÃO E SAÍDAS</td><td>11.463.963/0001-48</td><td>20.540.317-5</td><td>BCI COMERCIALIZADORA LTDA.</td><td>1º.06.2023</td></tr>
+<tr><td>5</td><td>RN</td><td>EAC</td><td>IMPORTAÇÃO E SAÍDAS</td><td>31.168.247/0001-45</td><td>20.498.406-8</td><td>USINA ESTIVAS LTDA.</td><td>1º.06.2023</td></tr>
+<tr><td>6</td><td>RN</td><td>EAC</td><td>IMPORTAÇÃO E SAÍDAS</td><td>02.414.858/0003-90</td><td>20.095.329-0</td><td>VALE VERDE EMPREENDIMENTOS AGRÍCOLAS LTDA.</td><td>1º.06.2023</td></tr>
+</table>
 
 ”;
 
@@ -39,7 +45,11 @@ II – o item 196 ao campo referente ao Estado de São Paulo:
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>196</p> </td> <td> <p>SP</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</p> </td> <td> <p>42.865.864/0001-16</p> </td> <td> <p>131.650.285.113</p> </td> <td> <p>CANEX BIO COMBUSTÍVEIS LTDA</p> </td> <td> <p>1º.06.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>196</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</td><td>42.865.864/0001-16</td><td>131.650.285.113</td><td>CANEX BIO COMBUSTÍVEIS LTDA</td><td>1º.06.2023</td></tr>
+</table>
 
 ”.
 

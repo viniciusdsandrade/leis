@@ -27,7 +27,15 @@ O **Diretor da Secretaria-Executiva do Conselho Nacional de Política Fazendári
 
 “
 
-<table><tbody><tr><td> <p>UF</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>REFINARIA DE PETRÓLEO OU BASE</p> </td> </tr><tr><td rowspan="6"> <p>RN</p> </td> <td> <p>Óleo Diesel</p> </td> <td> <p>3R POTIGUAR S.A.</p> <p>CNPJ: 44.186.763/0002-25</p> <p>ROD RN 221, KM 25 S/N – GUAMARÉ/RN</p> <p>CEP: 59.598-000</p> </td> </tr><tr><td> <p>Gasolina Automotiva</p> </td> <td> <p>3R POTIGUAR S.A.</p> <p>CNPJ: 44.186.763/0002-25</p> <p>ROD RN 221, KM 25 S/N – GUAMARÉ/RN</p> <p>CEP: 59.598-000</p> </td> </tr><tr><td> <p>Gasolina de Aviação</p> </td> <td> <p>3R POTIGUAR S.A.</p> <p>CNPJ: 44.186.763/0002-25</p> <p>ROD RN 221, KM 25 S/N – GUAMARÉ/RN</p> <p>CEP: 59.598-000</p> </td> </tr><tr><td> <p>Querosene de Aviação</p> </td> <td> <p>3R POTIGUAR S.A.</p> <p>CNPJ: 44.186.763/0002-25</p> <p>ROD RN 221, KM 25 S/N – GUAMARÉ/RN</p> <p>CEP: 59.598-000</p> </td> </tr><tr><td> <p>Gás Liquefeito de Petróleo - GLP</p> </td> <td> <p>3R POTIGUAR S.A.</p> <p>CNPJ: 44.186.763/0002-25</p> <p>ROD RN 221, KM 25 S/N – GUAMARÉ/RN</p> <p>CEP: 59.598-000</p> </td> </tr><tr><td> <p>Óleo Combustível</p> </td> <td> <p>O produto não está na substituição tributária</p> </td> </tr></tbody></table>
+<table>
+<tr><td>UF</td><td>PRODUTO</td><td>REFINARIA DE PETRÓLEO OU BASE</td></tr>
+<tr><td rowspan="6">RN</td><td>Óleo Diesel</td><td>3R POTIGUAR S.A.<br>CNPJ: 44.186.763/0002-25<br>ROD RN 221, KM 25 S/N – GUAMARÉ/RN<br>CEP: 59.598-000</td></tr>
+<tr><td>Gasolina Automotiva</td><td>3R POTIGUAR S.A.<br>CNPJ: 44.186.763/0002-25<br>ROD RN 221, KM 25 S/N – GUAMARÉ/RN<br>CEP: 59.598-000</td></tr>
+<tr><td>Gasolina de Aviação</td><td>3R POTIGUAR S.A.<br>CNPJ: 44.186.763/0002-25<br>ROD RN 221, KM 25 S/N – GUAMARÉ/RN<br>CEP: 59.598-000</td></tr>
+<tr><td>Querosene de Aviação</td><td>3R POTIGUAR S.A.<br>CNPJ: 44.186.763/0002-25<br>ROD RN 221, KM 25 S/N – GUAMARÉ/RN<br>CEP: 59.598-000</td></tr>
+<tr><td>Gás Liquefeito de Petróleo - GLP</td><td>3R POTIGUAR S.A.<br>CNPJ: 44.186.763/0002-25<br>ROD RN 221, KM 25 S/N – GUAMARÉ/RN<br>CEP: 59.598-000</td></tr>
+<tr><td>Óleo Combustível</td><td>O produto não está na substituição tributária</td></tr>
+</table>
 
 ”.
 

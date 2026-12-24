@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>iBR Tecnologia Ltda - Me</p> <p>Rua Goiás, 164, Itapage</p> <p>Frederico Westphalen/RS</p> <p>CEP: 98.400-000</p> </td> <td> <p>16.966.777/0001-45</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3962022</p> <p>Nome: Ibr.PAF.ECF</p> <p>Versão: 1.0</p> <p>Código MD5: 63016C720FD3E5B72B6FE345D5A0CF0C</p> <p>Data do término da análise: 30/11/2022</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| iBR Tecnologia Ltda - Me<br>Rua Goiás, 164, Itapage<br>Frederico Westphalen/RS<br>CEP: 98.400-000 | 16.966.777/0001-45 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3962022<br>Nome: Ibr.PAF.ECF<br>Versão: 1.0<br>Código MD5: 63016C720FD3E5B72B6FE345D5A0CF0C<br>Data do término da análise: 30/11/2022 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

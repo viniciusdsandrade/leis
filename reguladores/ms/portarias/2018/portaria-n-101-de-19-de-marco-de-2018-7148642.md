@@ -27,4 +27,7 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.420332/2017-94</p></td><td><p>CARLOS RAFAEL HERNANDEZ PEREZ</p></td><td><p>1501209</p></td><td><p>PA</p></td><td><p>CACHOEIRA DO PIRIA</p></td></tr><tr><td><p>25000.420196/2017-32</p></td><td><p>MARY KARLA CARRO GARCIA</p></td><td><p>1501294</p></td><td><p>PA</p></td><td><p>CACHOEIRA DO PIRIA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.420332/2017-94 | CARLOS RAFAEL HERNANDEZ PEREZ | 1501209 | PA | CACHOEIRA DO PIRIA |
+| 25000.420196/2017-32 | MARY KARLA CARRO GARCIA | 1501294 | PA | CACHOEIRA DO PIRIA |

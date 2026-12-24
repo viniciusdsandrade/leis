@@ -25,7 +25,9 @@ Altera o Anexo Único do Ato Cotepe ICMS 13/13, , que relaciona as empresas pres
 
 **Art. 1º.** Fica alterado o item 11 do Anexo Único do Ato COTEPE ICMS 13/13, de 13 de março de 2013, que passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Empresa</p> </td> <td> <p>CNPJ DA MATRIZ</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial – Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>BRFIBRA TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>73.972.002/0001-16</p> </td> <td> <p>Porto Alegre - RS</p> </td> <td> <p>AM, AP, CE, DF, GO, MG, MS, MT, PB, PE, PR, RN, RO, RR, RS, SC, SE e SP</p> </td> </tr></tbody></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | UFs onde as empresas podem usufruir do Regime Especial – Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 11 | BRFIBRA TELECOMUNICAÇÕES LTDA | 73.972.002/0001-16 | Porto Alegre - RS | AM, AP, CE, DF, GO, MG, MS, MT, PB, PE, PR, RN, RO, RR, RS, SC, SE e SP |
 
 **Art. 2º.** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

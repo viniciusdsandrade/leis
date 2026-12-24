@@ -31,11 +31,25 @@ CONSIDERANDO o decidido pelo Plenário do CREF5/CE em Sessão Plenária Ordinár
 
 **Art. 2º** - A receita será realizada mediante a arrecadação da receita total:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01</p></td>      <td rowspan="1" colspan="1"><p>RECEITA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.699.764,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>CONTRIBUIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.303.139,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.04</p></td>      <td rowspan="1" colspan="1"><p>EXPLORAÇÃO DE SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.05</p></td>      <td rowspan="1" colspan="1"><p>FINANCEIRA</p></td>      <td rowspan="1" colspan="1"><p>R$ 560.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.07</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>R$ 29.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.02.05.001</p></td>      <td rowspan="1" colspan="1"><p>AUXÍLIO</p></td>      <td rowspan="1" colspan="1"><p>R$ 806.625,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DA RECEITA ORÇADA</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.699.764,50</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>6.2.1.1.01</td><td>RECEITA CORRENTE</td><td>R$ 6.699.764,50</td></tr>
+<tr><td>6.2.1.1.01.01</td><td>CONTRIBUIÇÕES</td><td>R$ 5.303.139,38</td></tr>
+<tr><td>6.2.1.1.01.04</td><td>EXPLORAÇÃO DE SERVIÇOS</td><td>R$ 1.000,00</td></tr>
+<tr><td>6.2.1.1.01.05</td><td>FINANCEIRA</td><td>R$ 560.000,00</td></tr>
+<tr><td>6.2.1.1.01.07</td><td>OUTRAS RECEITAS CORRENTES</td><td>R$ 29.000,00</td></tr>
+<tr><td>6.2.1.1.02.05.001</td><td>AUXÍLIO</td><td>R$ 806.625,12</td></tr>
+<tr><td colspan="2">TOTAL DA RECEITA ORÇADA</td><td>R$ 6.699.764,50</td></tr>
+</table>
 
 **Art. 3º** - A despesa será realizada com observância ao seguinte desdobramento sintético:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01</p></td>      <td rowspan="1" colspan="1"><p>DESPESA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.831.139,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02</p></td>      <td rowspan="1" colspan="1"><p>DESPESA DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 868.625,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DA DESPESA</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.699.764,50</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>6.2.2.1.01.01</td><td>DESPESA CORRENTE</td><td>R$ 5.831.139,38</td></tr>
+<tr><td>6.2.2.1.01.02</td><td>DESPESA DE CAPITAL</td><td>R$ 868.625,12</td></tr>
+<tr><td colspan="2">TOTAL DA DESPESA</td><td>R$ 6.699.764,50</td></tr>
+</table>
 
 **Art. 4º** - Para a abertura de créditos adicionais será exigido, obrigatoriamente, a indicação das fontes de recursos, ficando o Presidente autorizado a abrir créditos suplementares, até o limite de 50% (cinquenta por cento) do total deste orçamento.
 

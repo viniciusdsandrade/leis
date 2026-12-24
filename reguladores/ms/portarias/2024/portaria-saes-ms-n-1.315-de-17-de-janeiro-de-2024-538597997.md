@@ -35,4 +35,6 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código/Nome do procedimento</p></td>      <td rowspan="1" colspan="1"><p>Alterações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03.01.01.021-8 - AVALIAÇÃO CLÍNICA DE DIAGNÓSTICO DE DOENÇAS RARAS EIXO I: 3 - ERROS INATOS DE METABOLISMO</p></td>      <td rowspan="1" colspan="1"><p>Incluir os seguintes códigos da CID-10:</p><p>E840 - Fibrose cística com manifestações pulmonares</p><p>E841 - Fibrose cística com manifestações intestinais</p><p>E842 - Fibrose cística com outras manifestações</p><p>E843 - Fibrose cística não especificada</p></td>     </tr>    </tbody>   </table>
+| Código/Nome do procedimento | Alterações |
+| --- | --- |
+| 03.01.01.021-8 - AVALIAÇÃO CLÍNICA DE DIAGNÓSTICO DE DOENÇAS RARAS EIXO I: 3 - ERROS INATOS DE METABOLISMO | Incluir os seguintes códigos da CID-10:<br>E840 - Fibrose cística com manifestações pulmonares<br>E841 - Fibrose cística com manifestações intestinais<br>E842 - Fibrose cística com outras manifestações<br>E843 - Fibrose cística não especificada |

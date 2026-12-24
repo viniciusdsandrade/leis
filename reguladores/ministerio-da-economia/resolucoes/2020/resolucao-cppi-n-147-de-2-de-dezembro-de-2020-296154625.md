@@ -41,4 +41,6 @@ Secretária Especial do Programa de Parcerias de Investimentos
 
 CRONOGRAMA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Projeto</p></td>      <td rowspan="1" colspan="1"><p>Audiência Pública</p></td>      <td rowspan="1" colspan="1"><p>Deliberação Diretoria Colegiada (ANTT)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rumo Malha Sul S.A, pertencente à antiga Rede Ferroviária Federal S.A.</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre de 2021</p></td>      <td rowspan="1" colspan="1"><p>3º trimestre de 2022</p></td>     </tr>    </tbody>   </table>
+| Projeto | Audiência Pública | Deliberação Diretoria Colegiada (ANTT) |
+| --- | --- | --- |
+| Rumo Malha Sul S.A, pertencente à antiga Rede Ferroviária Federal S.A. | 3º trimestre de 2021 | 3º trimestre de 2022 |

@@ -31,7 +31,10 @@ Considerando a documentação apresentada pelo Estado do Paraná na Proposta SAI
 
 **Art. 1º** Fica alterada a habilitação do estabelecimento a seguir descrito, de Unidade de Assistência de Alta Complexidade em Oncologia - UNACON, com serviço de hematologia, para Unidade de Assistência de Alta Complexidade em Oncologia - UNACON, com serviços de radioterapia e hematologia:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ATUAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DA NOVA HABILITAÇÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>410000</p></td><td><p>PR</p></td><td><p>UMUARAMA</p></td><td><p>UOPECCAN FILIAL UMUARAMA</p></td><td><p>7845138</p></td><td><p>ESTADUAL</p></td><td><p>46953</p></td><td><p>17.08 - UNACON COM SERVIÇO DE HEMATOLOGIA</p></td><td><p>17.07 - UNACON COM SERVIÇO DE RADIOTERAPIA</p></td><td><p>1.754.476,01</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>17.08 - UNACON COM SERVIÇO DE HEMATOLOGIA</p></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO ATUAL | CÓDIGO E DESCRIÇÃO DA NOVA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 410000 | PR | UMUARAMA | UOPECCAN FILIAL UMUARAMA | 7845138 | ESTADUAL | 46953 | 17.08 - UNACON COM SERVIÇO DE HEMATOLOGIA | 17.07 - UNACON COM SERVIÇO DE RADIOTERAPIA | 1.754.476,01 |
+|  |  |  |  |  |  |  |  | 17.08 - UNACON COM SERVIÇO DE HEMATOLOGIA |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 1.754.476,01 (um milhão, setecentos e cinquenta e quatro mil e quatrocentos e setenta e seis reais e um centavo), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado do Paraná.
 

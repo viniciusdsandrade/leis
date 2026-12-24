@@ -29,4 +29,53 @@ LEONARDO DINIZ LAHUD
 
 ## ANEXO XXII — LISTA DE ENTIDADES AUTORIZADAS PELA SECEX A EMITIR CERTIFICADOS DE ORIGEM
 
-<table><tr></tr><tr><td><p>Entidade</p></td><td><p>Código da Entidade p/emissão do Certificado de Origem Digital (COD)</p></td></tr><tr><td><p>Associação Comercial de Santos (SP)</p></td><td><p>2</p></td></tr><tr><td><p>Confederação das Associações Comerciais e Empresariais do Brasil (Incluído pela Portaria SECEX nº 11, de 2012)</p></td><td><p>7</p></td></tr><tr><td><p>Federação das Associações Comerciais do Estado da Bahia</p></td><td><p>10</p></td></tr><tr><td><p>Federação das Associações Comerciais do Estado de São Paulo (Incluído pela Portaria SECEX nº 02, de 2012)</p></td><td><p>12</p></td></tr><tr><td><p>Federação das Associações Comerciais e de Serviços do Rio Grande do Sul</p></td><td><p>15</p></td></tr><tr><td><p>Federação das Associações Comerciais e Empresariais do Estado do Rio de Janeiro</p></td><td><p>18</p></td></tr><tr><td><p>Federação das Associações Comerciais e Empresariais do Estado Paraná</p></td><td><p>19</p></td></tr><tr><td><p>Federação das Associações Comerciais, Industriais e Agropastoris do Estado do Espírito Santo</p></td><td><p>24</p></td></tr><tr><td><p>Federação das Associações Comerciais, Industriais, Agropecuárias e de Serviços do Estado de Minas Gerais</p></td><td><p>27</p></td></tr><tr><td><p>Federação das Associações Empresariais de Santa Catarina</p></td><td><p>28</p></td></tr><tr><td><p>Federação das Associações Empresariais do Mato Grosso do Sul</p></td><td><p>30</p></td></tr><tr><td><p>Federação das Indústrias do Distrito Federal</p></td><td><p>31</p></td></tr><tr><td><p>Federação das Indústrias do Estado da Bahia</p></td><td><p>32</p></td></tr><tr><td><p>Federação das Indústrias do Estado da Paraíba</p></td><td><p>33</p></td></tr><tr><td><p>Federação das Indústrias do Estado de Alagoas</p></td><td><p>34</p></td></tr><tr><td><p>Federação das Indústrias do Estado de Goiás</p></td><td><p>35</p></td></tr><tr><td><p>Federação das Indústrias do Estado de Minas Gerais</p></td><td><p>36</p></td></tr><tr><td><p>Federação das Indústrias do Estado de Pernambuco</p></td><td><p>37</p></td></tr><tr><td><p>Federação das Indústrias do Estado de Rondônia</p></td><td><p>38</p></td></tr><tr><td><p>Federação das Indústrias do Estado de Roraima</p></td><td><p>39</p></td></tr><tr><td><p>Federação das Indústrias do Estado de Santa Catarina</p></td><td><p>40</p></td></tr><tr><td><p>Federação das Indústrias do Estado de São Paulo</p></td><td><p>41</p></td></tr><tr><td><p>Federação das Indústrias do Estado de Sergipe</p></td><td><p>42</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Acre</p></td><td><p>43</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Amazonas</p></td><td><p>44</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Ceará</p></td><td><p>45</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Espírito Santo</p></td><td><p>46</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Maranhão</p></td><td><p>47</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Mato Grosso</p></td><td><p>48</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Mato Grosso do Sul</p></td><td><p>49</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Pará</p></td><td><p>50</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Paraná</p></td><td><p>51</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Piauí</p></td><td><p>52</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Rio de Janeiro</p></td><td><p>53</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Rio Grande do Norte</p></td><td><p>54</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Rio Grande do Sul</p></td><td><p>55</p></td></tr><tr><td><p>Federação do Comércio de Bens e de Serviços do Estado do Rio Grande do Sul</p></td><td><p>57</p></td></tr><tr><td><p>Federação do Comércio de Bens, Serviços e Turismo do Amazonas</p></td><td><p>58</p></td></tr><tr><td><p>Federação do Comércio de Bens, Serviços e Turismo do Estado de São Paulo</p></td><td><p>61</p></td></tr><tr><td><p>Federação do Comércio de Bens, Serviços e Turismo do Estado de Minas Gerais</p></td><td><p>62</p></td></tr><tr><td><p>Federação do Comércio do Estado da Bahia</p></td><td><p>64</p></td></tr><tr><td><p>Federação do Comércio do Estado de Alagoas</p></td><td><p>66</p></td></tr><tr><td><p>Federação do Comércio do Estado de Santa Catarina (Incluído pela Portaria SECEX nº 02, de 2012)</p></td><td><p>69</p></td></tr><tr><td><p>Federação do Comércio de Bens, Serviços e Turismo do Estado do Espírito Santo (Alterado pela Portaria SECEX nº 15, de 2012)</p></td><td><p>74</p></td></tr><tr><td><p>Federação do Comércio do Estado do Pará</p></td><td><p>78</p></td></tr><tr><td><p>Federação do Comércio do Paraná</p></td><td><p>82</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Tocantins (Incluído pela Portaria SECEX nº 11, de 2012)</p></td><td><p>84</p></td></tr><tr><td><p>Associação Comercial da Bahia (Incluído pela Portaria SECEX nº 11, de 2012)</p></td><td><p>85</p></td></tr></table>
+| Entidade | Código da Entidade p/emissão do Certificado de Origem Digital (COD) |
+| --- | --- |
+| Associação Comercial de Santos (SP) | 2 |
+| Confederação das Associações Comerciais e Empresariais do Brasil (Incluído pela Portaria SECEX nº 11, de 2012) | 7 |
+| Federação das Associações Comerciais do Estado da Bahia | 10 |
+| Federação das Associações Comerciais do Estado de São Paulo (Incluído pela Portaria SECEX nº 02, de 2012) | 12 |
+| Federação das Associações Comerciais e de Serviços do Rio Grande do Sul | 15 |
+| Federação das Associações Comerciais e Empresariais do Estado do Rio de Janeiro | 18 |
+| Federação das Associações Comerciais e Empresariais do Estado Paraná | 19 |
+| Federação das Associações Comerciais, Industriais e Agropastoris do Estado do Espírito Santo | 24 |
+| Federação das Associações Comerciais, Industriais, Agropecuárias e de Serviços do Estado de Minas Gerais | 27 |
+| Federação das Associações Empresariais de Santa Catarina | 28 |
+| Federação das Associações Empresariais do Mato Grosso do Sul | 30 |
+| Federação das Indústrias do Distrito Federal | 31 |
+| Federação das Indústrias do Estado da Bahia | 32 |
+| Federação das Indústrias do Estado da Paraíba | 33 |
+| Federação das Indústrias do Estado de Alagoas | 34 |
+| Federação das Indústrias do Estado de Goiás | 35 |
+| Federação das Indústrias do Estado de Minas Gerais | 36 |
+| Federação das Indústrias do Estado de Pernambuco | 37 |
+| Federação das Indústrias do Estado de Rondônia | 38 |
+| Federação das Indústrias do Estado de Roraima | 39 |
+| Federação das Indústrias do Estado de Santa Catarina | 40 |
+| Federação das Indústrias do Estado de São Paulo | 41 |
+| Federação das Indústrias do Estado de Sergipe | 42 |
+| Federação das Indústrias do Estado do Acre | 43 |
+| Federação das Indústrias do Estado do Amazonas | 44 |
+| Federação das Indústrias do Estado do Ceará | 45 |
+| Federação das Indústrias do Estado do Espírito Santo | 46 |
+| Federação das Indústrias do Estado do Maranhão | 47 |
+| Federação das Indústrias do Estado do Mato Grosso | 48 |
+| Federação das Indústrias do Estado do Mato Grosso do Sul | 49 |
+| Federação das Indústrias do Estado do Pará | 50 |
+| Federação das Indústrias do Estado do Paraná | 51 |
+| Federação das Indústrias do Estado do Piauí | 52 |
+| Federação das Indústrias do Estado do Rio de Janeiro | 53 |
+| Federação das Indústrias do Estado do Rio Grande do Norte | 54 |
+| Federação das Indústrias do Estado do Rio Grande do Sul | 55 |
+| Federação do Comércio de Bens e de Serviços do Estado do Rio Grande do Sul | 57 |
+| Federação do Comércio de Bens, Serviços e Turismo do Amazonas | 58 |
+| Federação do Comércio de Bens, Serviços e Turismo do Estado de São Paulo | 61 |
+| Federação do Comércio de Bens, Serviços e Turismo do Estado de Minas Gerais | 62 |
+| Federação do Comércio do Estado da Bahia | 64 |
+| Federação do Comércio do Estado de Alagoas | 66 |
+| Federação do Comércio do Estado de Santa Catarina (Incluído pela Portaria SECEX nº 02, de 2012) | 69 |
+| Federação do Comércio de Bens, Serviços e Turismo do Estado do Espírito Santo (Alterado pela Portaria SECEX nº 15, de 2012) | 74 |
+| Federação do Comércio do Estado do Pará | 78 |
+| Federação do Comércio do Paraná | 82 |
+| Federação das Indústrias do Estado do Tocantins (Incluído pela Portaria SECEX nº 11, de 2012) | 84 |
+| Associação Comercial da Bahia (Incluído pela Portaria SECEX nº 11, de 2012) | 85 |

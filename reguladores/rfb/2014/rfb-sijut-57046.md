@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57046/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57046/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57046"
-sha256_texto: "912816bccedd1bbe55956c27bf8cd16adbdb4adb25159a0692a7dbb17ff0746c"
+sha256_texto: "c1e23add9aa8841311fc1fd3035010172abcc2f331a917a4edc9d83db9b38aa1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 109, de 26 de setembro de 2014
@@ -25,7 +25,19 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA EM SÃO P
 
 **Art. 1º** Cancela de ofício as Co-habilitações ao Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura - REIDI, concedidos à empresa ACCIONA WINDPOWER BRASIL - COMÉRCIO, INDÚSTRIA, ESPORTAÇÃO, IMPORTAÇÃO DE EQUIPAMENTOS PARA GERAÇÃO DE ENERGIA EÓLICA LTDA, CNPJ: 13.536.632/0001-16, por meio dos seguintes ADEs:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>nº  			ADE</p>  		</td>  		<td>  			<p>Data  			publicação DOU</p>  		</td>  		<td>  			<p>seção</p>  		</td>  		<td>  			<p>página</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>132</p>  		</td>  		<td>  			<p>05/09/2013</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>37</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>133</p>  		</td>  		<td>  			<p>05/09/2013</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>37</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>139</p>  		</td>  		<td>  			<p>08/08/2013</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>39</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>169</p>  		</td>  		<td>  			<p>30/09/2013</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>17/18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>171</p>  		</td>  		<td>  			<p>30/09/2013</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>172</p>  		</td>  		<td>  			<p>30/09/2013</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>173</p>  		</td>  		<td>  			<p>30/09/2013</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>174</p>  		</td>  		<td>  			<p>30/09/2014</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>175</p>  		</td>  		<td>  			<p>30/09/2014</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>176</p>  		</td>  		<td>  			<p>30/09/2013</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>18</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>177</p>  		</td>  		<td>  			<p>30/09/2013</p>  		</td>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>18</p>  		</td>  	</tr>  </table>
+| nº ADE | Data publicação DOU | seção | página |
+| --- | --- | --- | --- |
+| 132 | 05/09/2013 | 1 | 37 |
+| 133 | 05/09/2013 | 1 | 37 |
+| 139 | 08/08/2013 | 1 | 39 |
+| 169 | 30/09/2013 | 1 | 17/18 |
+| 171 | 30/09/2013 | 1 | 18 |
+| 172 | 30/09/2013 | 1 | 18 |
+| 173 | 30/09/2013 | 1 | 18 |
+| 174 | 30/09/2014 | 1 | 18 |
+| 175 | 30/09/2014 | 1 | 18 |
+| 176 | 30/09/2013 | 1 | 18 |
+| 177 | 30/09/2013 | 1 | 18 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de publicação.
 

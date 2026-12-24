@@ -33,7 +33,9 @@ Considerando o Parecer Técnico nº 482-SEI, de 11 de março de 2019, da Coorden
 
 **Art. 1º** Fica revogada a habilitação da Unidade de Pronto Atendimento (UPA 24h, Porte III, ampliada) do Município de São Vicente (SP), proposta nº 11899.413000/1130-01, constante no anexo da Portaria nº 1.580/GM/MS, de 1º de agosto de 2013, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Programa</p><p>UPA 24h</p></td><td><p>Categoria</p></td><td><p>Proposta</p></td><td><p>NUP-SEI</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor da</p><p>Proposta</p></td><td><p>Recursos</p><p>Repassado</p></td></tr><tr><td><p>SP</p></td><td><p>São Vicente</p></td><td><p>355100</p></td><td><p>2013 PAC2</p></td><td><p>Ampliada</p><p>Porte III</p></td><td><p> 11899.413000/1130-01 </p></td><td><p>25000.121317/2013-32</p></td><td><p>Portaria nº 1.580/GM/MS, de 1º de agosto de 2013</p></td><td><p>R$ 645.932,00</p></td><td><p>R$ 645.932,00</p></td></tr></table>
+| UF | Município | IBGE | Programa<br>UPA 24h | Categoria | Proposta | NUP-SEI | Portaria de Habilitação | Valor da<br>Proposta | Recursos<br>Repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | São Vicente | 355100 | 2013 PAC2 | Ampliada<br>Porte III | 11899.413000/1130-01 | 25000.121317/2013-32 | Portaria nº 1.580/GM/MS, de 1º de agosto de 2013 | R$ 645.932,00 | R$ 645.932,00 |
 
 **Art. 2º** A Secretaria de Atenção Especializada à Saúde adotará os procedimentos junto ao Fundo Municipal de Saúde de São Vicente (SP), para a imediata devolução dos recursos financeiros repassados, acrescidos da correção monetária prevista em lei, caso ainda não devolvidos, e a baixa nos sistemas de controle de repasse fundo a fundo do Ministério da Saúde.
 

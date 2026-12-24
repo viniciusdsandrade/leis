@@ -29,4 +29,6 @@ ERNO HARZHEIN
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.082231/2015-49</p></td><td><p>MILENE CONCEIÇÃO DE FREITAS</p></td><td><p>3101152</p></td><td><p>MG</p></td><td><p>SOBRÁLIA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.082231/2015-49 | MILENE CONCEIÇÃO DE FREITAS | 3101152 | MG | SOBRÁLIA |

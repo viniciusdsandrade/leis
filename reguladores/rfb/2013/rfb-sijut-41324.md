@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41324/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41324/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41324"
-sha256_texto: "8fafc152df725cf9556a7dd6cc8ade3524b2cc77de462f03e3111bb4dbbecc4d"
+sha256_texto: "51b8636a6387816c6964146be69e17b5e7204c9afcee4069bf42bfe8e0c86316"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 91, de 23 de abril de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso da atribuição
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>CPF Nº    REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>Nº do    Processo</p>    </td>   </tr>   <tr>    <td>    <p>011.131.320-19</p>    </td>    <td>    <p>Gustavo    Bett</p>    </td>    <td>    <p>11020.721161/2013-41</p>    </td>   </tr>  </table>
+| CPF Nº REGISTRO | NOME | Nº do Processo |
+| --- | --- | --- |
+| 011.131.320-19 | Gustavo Bett | 11020.721161/2013-41 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

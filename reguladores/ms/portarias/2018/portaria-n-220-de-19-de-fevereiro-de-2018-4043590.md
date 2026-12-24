@@ -27,13 +27,27 @@ Considerando a solicitação de alteração do SRTN da Secretaria Estadual de Sa
 
 **Art. 1º** Fica habilitado como Serviço de Referência em Triagem Neonatal - SRTN o serviço a seguir descrito:
 
-<table><tr></tr><tr><td><p>CNES:</p></td><td><p>2018756</p></td></tr><tr><td><p>Município:</p></td><td><p>Manaus</p></td></tr><tr><td><p>Nome Empresarial:</p></td><td><p>POLICLÍNICA PAM CODAJÁS</p></td></tr><tr><td><p>Razão Social:</p></td><td><p>POLICLÍNICA PAM CODAJÁS</p></td></tr><tr><td><p>CNPJ:</p></td><td><p>303.590.364/0001-67</p></td></tr><tr><td><p>Habilitação:</p></td><td><p>14.06 Centro de Referência em Triagem Neonatal/ Acompanhamento e Tratamento - Doenças Falciformes e Outras Hemoglobinopatias</p></td></tr><tr><td></td><td><p>14.07 Centro de Referência em Triagem Neonatal/Acompanhamento e Tratamento - Fibrose Cística</p></td></tr><tr><td></td><td><p>14.08 Triagem Neonatal Fase IV</p></td></tr></table>
+| CNES: | 2018756 |
+| --- | --- |
+| Município: | Manaus |
+| Nome Empresarial: | POLICLÍNICA PAM CODAJÁS |
+| Razão Social: | POLICLÍNICA PAM CODAJÁS |
+| CNPJ: | 303.590.364/0001-67 |
+| Habilitação: | 14.06 Centro de Referência em Triagem Neonatal/ Acompanhamento e Tratamento - Doenças Falciformes e Outras Hemoglobinopatias |
+|  | 14.07 Centro de Referência em Triagem Neonatal/Acompanhamento e Tratamento - Fibrose Cística |
+|  | 14.08 Triagem Neonatal Fase IV |
 
 **Parágrafo único.** Os procedimentos complementares não disponíveis no SRTN devem ser assegurados através da rede assistencial complementar, que garante atenção integral aos pacientes triados no SRTN.
 
 **Art. 2º** Fica desabilitado como Serviço de Referência em Triagem Neonatal - SRTN o serviço:
 
-<table><tr></tr><tr><td><p>CNES:</p></td><td><p>2019558</p></td></tr><tr><td><p>Município:</p></td><td><p>Manaus</p></td></tr><tr><td><p>Nome Empresarial:</p></td><td><p>Maternidade Balbina Mestrinho</p></td></tr><tr><td><p>Razão Social:</p></td><td><p>Maternidade Balbina Mestrinho</p></td></tr><tr><td><p>CNPJ:</p></td><td><p>00697295/0001-05</p></td></tr><tr><td><p>Códigos:</p></td><td><p>14.05, 14.06, 14.07 e 14.08</p></td></tr></table>
+| CNES: | 2019558 |
+| --- | --- |
+| Município: | Manaus |
+| Nome Empresarial: | Maternidade Balbina Mestrinho |
+| Razão Social: | Maternidade Balbina Mestrinho |
+| CNPJ: | 00697295/0001-05 |
+| Códigos: | 14.05, 14.06, 14.07 e 14.08 |
 
 **Art. 3º** Para esta habilitação não haverá impacto financeiro por parte do Ministério da Saúde, uma vez que a transferência de recursos para o prestador de serviços já está estabelecido, ficando sob a responsabilidade do estado a formalização da contratualização com a Policlínica Pam Codajás.
 

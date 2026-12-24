@@ -35,4 +35,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Proposta de Construção de UBS apta a redução do porte
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Proposta</p></td><td><p>Portaria de Habilitação</p></td><td><p>Porte inicialmente habilitado e Valor correspondente</p></td><td><p>Porte solicitado pelo ente federativo Valor correspondente</p></td></tr><tr><td><p>RJ</p></td><td><p>Itatiaia</p></td><td><p>10476365000117006</p></td><td><p>4.027/2017</p></td><td><p>Porte III - R$ 1.045.000,00</p></td><td><p>Porte I - R$ 750.000,00</p></td></tr></table>
+| UF | Município | Proposta | Portaria de Habilitação | Porte inicialmente habilitado e Valor correspondente | Porte solicitado pelo ente federativo Valor correspondente |
+| --- | --- | --- | --- | --- | --- |
+| RJ | Itatiaia | 10476365000117006 | 4.027/2017 | Porte III - R$ 1.045.000,00 | Porte I - R$ 750.000,00 |

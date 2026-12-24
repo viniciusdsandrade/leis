@@ -27,7 +27,15 @@ O SECRETÁRIO-EXECUTIVO, SUBSTITUTO, DO MINISTÉRIO DA INFRAESTRUTURA, no uso da
 
 **Art. 3º** O Anexo da Portaria MInfra nº 732, de 18 de março de 2020, passa a vigorar com as seguintes metas globais:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DESCRIÇÃO DA META</strong></p></td>      <td rowspan="1" colspan="1"><p>INDICADOR</p></td>      <td rowspan="1" colspan="1"><p>META PREVISTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Executar de 40 (quarenta) obras no modal rodoviário</p></td>      <td rowspan="1" colspan="1"><p>Empenho realizado</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Executar de 3 (três) obras no modal aquaviário</p></td>      <td rowspan="1" colspan="1"><p>Empenho realizado</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Executar de 10 (dez) obras no modal aeroviário</p></td>      <td rowspan="1" colspan="1"><p>Empenho realizado</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Realizar arrendamentos Portuários</p></td>      <td rowspan="1" colspan="1"><p>Total de Transferências</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conceder Rodovias</p></td>      <td rowspan="1" colspan="1"><p>Contrato Assinado</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estruturar Concessões Rodoviárias</p></td>      <td rowspan="1" colspan="1"><p>Km a Conceder</p></td>      <td rowspan="1" colspan="1"><p>1.100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Realizar Renovações Ferroviárias</p></td>      <td rowspan="1" colspan="1"><p>Km Renovados</p></td>      <td rowspan="1" colspan="1"><p>1.900</p></td>     </tr>    </tbody>   </table>
+| **DESCRIÇÃO DA META** | INDICADOR | META PREVISTA |
+| --- | --- | --- |
+| Executar de 40 (quarenta) obras no modal rodoviário | Empenho realizado | 50% |
+| Executar de 3 (três) obras no modal aquaviário | Empenho realizado | 50% |
+| Executar de 10 (dez) obras no modal aeroviário | Empenho realizado | 50% |
+| Realizar arrendamentos Portuários | Total de Transferências | 8 |
+| Conceder Rodovias | Contrato Assinado | 1 |
+| Estruturar Concessões Rodoviárias | Km a Conceder | 1.100 |
+| Realizar Renovações Ferroviárias | Km Renovados | 1.900 |
 
 **Art. 4.** Esta Portaria entra em vigor na data de sua publicação.
 

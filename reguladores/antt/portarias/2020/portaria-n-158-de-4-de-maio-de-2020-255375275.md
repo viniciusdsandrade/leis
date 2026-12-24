@@ -31,4 +31,14 @@ Rosimeire Lima de Freitas
 
 ## ANEXO I — TABELA DE EMOLUMENTOS
 
-<table><tr></tr><tr><td><p>SOLICITAÇÃO</p></td><td><p>VALOR (R$)</p></td></tr><tr><td><p>Licença Originária (empresas nacionais)</p></td><td><p>382,22</p></td></tr><tr><td><p>Autorização de Viagem Ocasional (empresas nacionais)</p></td><td><p>216,94</p></td></tr><tr><td><p>Autorização de Trânsito</p></td><td><p>51,65</p></td></tr><tr><td><p>Autorização de transporte rodoviário internacional de carga própria</p></td><td><p>216,94</p></td></tr><tr><td><p>Modificação de frota (empresas nacionais)</p></td><td><p>154,95</p></td></tr><tr><td><p>Licença Complementar (empresas estrangeiras)</p></td><td><p>382,22</p></td></tr><tr><td><p>Relação de frota (Modelo A)</p></td><td><p>51,65</p></td></tr><tr><td><p>Renovação de Licença</p></td><td><p>309,77</p></td></tr><tr><td><p>Segunda via de Licenças</p></td><td><p>196,28</p></td></tr></table>
+| SOLICITAÇÃO | VALOR (R$) |
+| --- | --- |
+| Licença Originária (empresas nacionais) | 382,22 |
+| Autorização de Viagem Ocasional (empresas nacionais) | 216,94 |
+| Autorização de Trânsito | 51,65 |
+| Autorização de transporte rodoviário internacional de carga própria | 216,94 |
+| Modificação de frota (empresas nacionais) | 154,95 |
+| Licença Complementar (empresas estrangeiras) | 382,22 |
+| Relação de frota (Modelo A) | 51,65 |
+| Renovação de Licença | 309,77 |
+| Segunda via de Licenças | 196,28 |

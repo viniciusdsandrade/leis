@@ -23,7 +23,9 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 **Art. 1º** O item 2 fica acrescido ao Anexo Único do Ato COTEPE/ICMS nº 111, de 1º de dezembro de 2022, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>OBS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>16.707.014/0001-80</p></td>      <td rowspan="1" colspan="1"><p>Confederação Nacional dos Transportadores Autônomos - CNTA</p></td>      <td rowspan="1" colspan="1"><p>----</p></td>     </tr>    </tbody>   </table>
+| Item | CNPJ | Razão Social | OBS |
+| --- | --- | --- | --- |
+| 2 | 16.707.014/0001-80 | Confederação Nacional dos Transportadores Autônomos - CNTA | ---- |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46187/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46187/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46187"
-sha256_texto: "3e4e091663fc6d6a2a6fcc2a76ce99426187fa2357b2b3d71dec196a23e6eb2b"
+sha256_texto: "7fb49993a759047ec4c01f74a9363a86bb1931e5778f43a7687c701eac8691af"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 38, de 18 de setembro de 2013
@@ -25,7 +25,11 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º** INCLUIR no Registro de Ajudante de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nº PROCESSO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>11060.723600/2013-84 </p>    </td>    <td>    <p>JESSÉ THIAGO DE CARVALHO    RODRIGUES </p>    </td>    <td>    <p>820.287.100-04 </p>    </td>   </tr>   <tr>    <td>    <p>11075.721226/2013-13 </p>    </td>    <td>    <p>JAISON MOROSO SOUZA </p>    </td>    <td>    <p>010.880.780-01 </p>    </td>   </tr>   <tr>    <td>    <p>11075.721225/2013-79 </p>    </td>    <td>    <p>EVERSON SILVEIRA DA SILVA </p>    </td>    <td>    <p>730.553.870-15 </p>    </td>   </tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11060.723600/2013-84 | JESSÉ THIAGO DE CARVALHO RODRIGUES | 820.287.100-04 |
+| 11075.721226/2013-13 | JAISON MOROSO SOUZA | 010.880.780-01 |
+| 11075.721225/2013-79 | EVERSON SILVEIRA DA SILVA | 730.553.870-15 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

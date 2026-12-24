@@ -33,7 +33,9 @@ ANEXO ÚNICO
 
 XI - OUTROS
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>     <p>      "14     </p>    </td>    <td>     <p>      2924.29.91 2925.11.00 2929.90.11 2905.43.00 2905.44.0                  0 2940.00.93 2106.90.30     </p>     <p>      2106.90.90     </p>    </td>    <td>     <p>      Edulcorantes em geral em embalagem de conteúdo igual ou    inferior a 5 litros"     </p>    </td>   </tr></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "14 | 2924.29.91 2925.11.00 2929.90.11 2905.43.00 2905.44.0 0 2940.00.93 2106.90.30<br>2106.90.90 | Edulcorantes em geral em embalagem de conteúdo igual ou inferior a 5 litros" |
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir da data prevista em Decreto do Poder Executivo.
 

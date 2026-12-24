@@ -39,4 +39,6 @@ Secretária Especial do Programa de Parcerias de Investimentos do Ministério da
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Projeto</p></td>      <td rowspan="1" colspan="1"><p>Finalização Estudos</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de Leilão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estudos para desenvolvimento do Túnel Imerso do Porto de Santos.</p></td>      <td rowspan="1" colspan="1"><p>1º tri de 2022</p></td>      <td rowspan="1" colspan="1"><p>4º tri de 2022</p></td>     </tr>    </tbody>   </table>
+| Projeto | Finalização Estudos | Estimativa de Leilão |
+| --- | --- | --- |
+| Estudos para desenvolvimento do Túnel Imerso do Porto de Santos. | 1º tri de 2022 | 4º tri de 2022 |

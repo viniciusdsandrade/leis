@@ -171,7 +171,23 @@ Republicada tendo em vista que a primeira versão foi publicada com incorreçõe
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>TERMO DE AQUIESCÊNCIA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DADOS PESSOAIS</p><p>Nome completo:</p><p>CRM:</p></td>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DADOS RESIDENCIAIS</p><p>Logradouro (Rua, Av, Al, etc):</p><p>CEP:</p><p>Celular</p></td>      <td rowspan="1" colspan="1"><p>Bairro:</p><p>Cidade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DADOS COMERCIAIS</p><p>Logradouro (Rua, Av, Al, etc):</p><p>CEP:</p><p>Celular</p></td>      <td rowspan="1" colspan="1"><p>Bairro:</p><p>Cidade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESTIONÁRIO</p><p>É médico militar?</p></td>      <td rowspan="1" colspan="1"><p>SIM ( ) NÃO ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Está ou esteve inscrito em outro CRM?</p></td>      <td rowspan="1" colspan="1"><p>SIM ( ) NÃO ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Em caso positivo, em qual CRM/Estado?</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Está cumprindo licença médica ou afastamento pelo INSS?</p></td>      <td rowspan="1" colspan="1"><p>SIM ( ) NÃO ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Se sim, informe o início e previsão de término da licença:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Está ou esteve inscrito em outro Conselho ou Ordem Profissional?</p></td>      <td rowspan="1" colspan="1"><p>SIM ( ) NÃO ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Em caso positivo, qual Conselho ou Ordem Profissional?</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>VÍNCULO TRABALHISTA - 1</p><p>Razão Social:</p><p>CNPJ:</p><p>Cargo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>VÍNCULO TRABALHISTA - 2</p><p>Razão Social:</p><p>CNPJ:</p><p>Cargo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>VÍNCULO TRABALHISTA - 3</p><p>Razão Social:</p><p>CNPJ:</p><p>Cargo:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>TERMO DE AQUIESCÊNCIA</strong></td></tr>
+<tr><td>DADOS PESSOAIS<br>Nome completo:<br>CRM:</td><td>E-mail:</td></tr>
+<tr><td>DADOS RESIDENCIAIS<br>Logradouro (Rua, Av, Al, etc):<br>CEP:<br>Celular</td><td>Bairro:<br>Cidade:</td></tr>
+<tr><td>DADOS COMERCIAIS<br>Logradouro (Rua, Av, Al, etc):<br>CEP:<br>Celular</td><td>Bairro:<br>Cidade:</td></tr>
+<tr><td>QUESTIONÁRIO<br>É médico militar?</td><td>SIM ( ) NÃO ( )</td></tr>
+<tr><td>Está ou esteve inscrito em outro CRM?</td><td>SIM ( ) NÃO ( )</td></tr>
+<tr><td>Em caso positivo, em qual CRM/Estado?</td><td></td></tr>
+<tr><td>Está cumprindo licença médica ou afastamento pelo INSS?</td><td>SIM ( ) NÃO ( )</td></tr>
+<tr><td>Se sim, informe o início e previsão de término da licença:</td><td></td></tr>
+<tr><td>Está ou esteve inscrito em outro Conselho ou Ordem Profissional?</td><td>SIM ( ) NÃO ( )</td></tr>
+<tr><td>Em caso positivo, qual Conselho ou Ordem Profissional?</td><td></td></tr>
+<tr><td colspan="2">VÍNCULO TRABALHISTA - 1<br>Razão Social:<br>CNPJ:<br>Cargo:</td></tr>
+<tr><td colspan="2">VÍNCULO TRABALHISTA - 2<br>Razão Social:<br>CNPJ:<br>Cargo:</td></tr>
+<tr><td colspan="2">VÍNCULO TRABALHISTA - 3<br>Razão Social:<br>CNPJ:<br>Cargo:</td></tr>
+</table>
 
 Estou ciente que deverei comunicar o CREMESP por email (sdr@cremesp.org.br) nos casos de licença médica ou afastamento pelo INSS e que não poderei realizar as atribuições do cargo de Delegado enquanto a licença/afastamento perdurar.
 

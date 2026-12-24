@@ -77,13 +77,28 @@ O arquivo eletrônico compõe-se dos seguintes tipos de registros:
 
 5.1 - O arquivo deverá ser composto pelos seguintes conjuntos de registros, classificados na ordem abaixo:
 
-<table><tbody><tr><td> <p>Tipo de Registro</p> </td> <td> <p>Nome do Registro</p> </td> <td> <p>Denominação dos Campos de Classificação</p> </td> <td> <p>A/D*</p> </td> </tr><tr><td> <p>S1</p> </td> <td> <p>Identificação do fabricante de ECF informante</p> </td> <td> <p>1º registro (único)</p> </td> <td> <p>------</p> </td> </tr><tr><td> <p>S2</p> </td> <td> <p>Relação dos Equipamentos ECF para os quais foram geradas Senhas de Inicialização</p> </td> <td> <p>Tipo de registro</p> <p>Código Nacional de Identificação do ECF</p> <p>Nº de Fabricação</p> </td> <td> <p>A</p> <p>A</p> <p>A</p> <p> </p> </td> </tr><tr><td> <p>S9</p> </td> <td> <p>Totalização de Registros</p> </td> <td> <p>Último registro (único)</p> </td> <td> <p>------</p> </td> </tr></tbody></table>
+| Tipo de Registro | Nome do Registro | Denominação dos Campos de Classificação | A/D\* |
+| --- | --- | --- | --- |
+| S1 | Identificação do fabricante de ECF informante | 1º registro (único) | ------ |
+| S2 | Relação dos Equipamentos ECF para os quais foram geradas Senhas de Inicialização | Tipo de registro<br>Código Nacional de Identificação do ECF<br>Nº de Fabricação | A<br>A<br>A |
+| S9 | Totalização de Registros | Último registro (único) | ------ |
 
 \* A indicação “A/D” significa ascendente/descendente
 
 5.2 - REGISTRO TIPO S1 - IDENTIFICAÇÃO DO ESTABELECIMENTO FABRICANTE DE ECF INFORMANTE:
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“S1”</p> </td> <td> <p>02</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ</p> </td> <td> <p>CNPJ da empresa informante</p> </td> <td> <p>14</p> </td> <td> <p>03</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Razão Social</p> </td> <td> <p>Razão Social da empresa informante</p> </td> <td> <p>50</p> </td> <td> <p>17</p> </td> <td> <p>66</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Endereço</p> </td> <td> <p>Endereço do estabelecimento informante</p> </td> <td> <p>50</p> </td> <td> <p>67</p> </td> <td> <p>116</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>UF</p> </td> <td> <p>Sigla da Unidade da Federação de domicílio do informante</p> </td> <td> <p>02</p> </td> <td> <p>117</p> </td> <td> <p>118</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Mês de referência</p> </td> <td> <p>Mês a que se refere as informações prestadas, no formato MM</p> </td> <td> <p>02</p> </td> <td> <p>119</p> </td> <td> <p>120</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Ano de referência</p> </td> <td> <p>Ano a que se refere as informações prestadas, no formato AAAA</p> </td> <td> <p>04</p> </td> <td> <p>121</p> </td> <td> <p>124</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Responsável pelas informações</p> </td> <td> <p>Nome da pessoa responsável pelas informações prestadas</p> </td> <td> <p>50</p> </td> <td> <p>125</p> </td> <td> <p>174</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Código de identificação da estrutura do arquivo</p> </td> <td> <p>Código de identificação da estrutura do arquivo conforme tabela abaixo</p> </td> <td> <p>01</p> </td> <td> <p>175</p> </td> <td> <p>175</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“S1”</td><td>02</td><td>01</td><td>02</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ da empresa informante</td><td>14</td><td>03</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Razão Social</td><td>Razão Social da empresa informante</td><td>50</td><td>17</td><td>66</td><td>X</td></tr>
+<tr><td>04</td><td>Endereço</td><td>Endereço do estabelecimento informante</td><td>50</td><td>67</td><td>116</td><td>X</td></tr>
+<tr><td>05</td><td>UF</td><td>Sigla da Unidade da Federação de domicílio do informante</td><td>02</td><td>117</td><td>118</td><td>X</td></tr>
+<tr><td>06</td><td>Mês de referência</td><td>Mês a que se refere as informações prestadas, no formato MM</td><td>02</td><td>119</td><td>120</td><td>N</td></tr>
+<tr><td>07</td><td>Ano de referência</td><td>Ano a que se refere as informações prestadas, no formato AAAA</td><td>04</td><td>121</td><td>124</td><td>N</td></tr>
+<tr><td>08</td><td>Responsável pelas informações</td><td>Nome da pessoa responsável pelas informações prestadas</td><td>50</td><td>125</td><td>174</td><td>X</td></tr>
+<tr><td>09</td><td>Código de identificação da estrutura do arquivo</td><td>Código de identificação da estrutura do arquivo conforme tabela abaixo</td><td>01</td><td>175</td><td>175</td><td>N</td></tr>
+</table>
 
 5.2.1 - Observações:
 
@@ -93,11 +108,26 @@ O arquivo eletrônico compõe-se dos seguintes tipos de registros:
 
 Tabela de Códigos de Identificação da Estrutura do Arquivo:
 
-<table><tbody><tr><td> <p>Código  </p><p></p>  </td> <td> <p>Descrição da Identificação da Estrutura do Arquivo  </p><p></p>  </td> </tr><tr><td> <p>1  </p><p></p>  </td> <td> <p>Estrutura conforme Anexo II deste Convênio na versão original.</p> </td> </tr><tr><td> <p>...</p> </td> <td> <p>...</p> </td> </tr></tbody></table>
+| Código | Descrição da Identificação da Estrutura do Arquivo |
+| --- | --- |
+| 1 | Estrutura conforme Anexo II deste Convênio na versão original. |
+| ... | ... |
 
 5.3 - REGISTRO TIPO S2 - RELAÇÃO DOS EQUIPAMENTOS PARA OS QUAIS FORAM GERADAS SENHAS DE INICIALIZAÇÃO:
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“S2”</p> </td> <td> <p>02</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Código Nacional de Identificação de Equipamento ECF</p> </td> <td> <p>Código de identificação do tipo, marca, modelo e versão do ECF</p> </td> <td> <p>06</p> </td> <td> <p>03</p> </td> <td> <p>08</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Número de Fabricação</p> </td> <td> <p>Número de série de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>09</p> </td> <td> <p>28</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>CNPJ do estabelecimento usuário</p> </td> <td> <p>CNPJ do estabelecimento usuário do ECF para o qual foi gerada a senha de inicialização</p> </td> <td> <p>14</p> </td> <td> <p>29</p> </td> <td> <p>42</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>IE do estabelecimento usuário</p> </td> <td> <p>Inscrição Estadual do estabelecimento usuário do ECF para o qual foi gerada a senha de inicialização</p> </td> <td> <p>15</p> </td> <td> <p>43</p> </td> <td> <p>57</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>IM do estabelecimento usuário</p> </td> <td> <p>Inscrição Municipal do estabelecimento usuário do ECF para o qual foi gerada a senha de inicialização</p> </td> <td> <p>15</p> </td> <td> <p>58</p> </td> <td> <p>72</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>CNPJ da empresa interventora</p> </td> <td> <p>CNPJ da empresa interventora para a qual a senha foi inofrmada</p> </td> <td> <p>14</p> </td> <td> <p>73</p> </td> <td> <p>86</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>IE da empresa interventora</p> </td> <td> <p>Inscrição Estadual da empresa interventora para a qual a senha foi informada</p> </td> <td> <p>15</p> </td> <td> <p>87</p> </td> <td> <p>101</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Razão Social/Nome</p> </td> <td> <p>Razão Social/Nome da empresa interventora para a qual a senha foi informada</p> </td> <td> <p>40</p> </td> <td> <p>102</p> </td> <td> <p>141</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>UF do estabelecimento usuário</p> </td> <td> <p>Unidade federada onde se localiza o estabelecimento usuário do ECF</p> </td> <td> <p>02</p> </td> <td> <p>142</p> </td> <td> <p>143</p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“S2”</td><td>02</td><td>01</td><td>02</td><td>X</td></tr>
+<tr><td>02</td><td>Código Nacional de Identificação de Equipamento ECF</td><td>Código de identificação do tipo, marca, modelo e versão do ECF</td><td>06</td><td>03</td><td>08</td><td>X</td></tr>
+<tr><td>03</td><td>Número de Fabricação</td><td>Número de série de fabricação do ECF</td><td>20</td><td>09</td><td>28</td><td>X</td></tr>
+<tr><td>04</td><td>CNPJ do estabelecimento usuário</td><td>CNPJ do estabelecimento usuário do ECF para o qual foi gerada a senha de inicialização</td><td>14</td><td>29</td><td>42</td><td>N</td></tr>
+<tr><td>05</td><td>IE do estabelecimento usuário</td><td>Inscrição Estadual do estabelecimento usuário do ECF para o qual foi gerada a senha de inicialização</td><td>15</td><td>43</td><td>57</td><td>X</td></tr>
+<tr><td>06</td><td>IM do estabelecimento usuário</td><td>Inscrição Municipal do estabelecimento usuário do ECF para o qual foi gerada a senha de inicialização</td><td>15</td><td>58</td><td>72</td><td>X</td></tr>
+<tr><td>07</td><td>CNPJ da empresa interventora</td><td>CNPJ da empresa interventora para a qual a senha foi inofrmada</td><td>14</td><td>73</td><td>86</td><td>N</td></tr>
+<tr><td>08</td><td>IE da empresa interventora</td><td>Inscrição Estadual da empresa interventora para a qual a senha foi informada</td><td>15</td><td>87</td><td>101</td><td>X</td></tr>
+<tr><td>09</td><td>Razão Social/Nome</td><td>Razão Social/Nome da empresa interventora para a qual a senha foi informada</td><td>40</td><td>102</td><td>141</td><td>X</td></tr>
+<tr><td>10</td><td>UF do estabelecimento usuário</td><td>Unidade federada onde se localiza o estabelecimento usuário do ECF</td><td>02</td><td>142</td><td>143</td><td>X</td></tr>
+</table>
 
 5.3.1 - Observações:
 
@@ -109,7 +139,13 @@ Tabela de Códigos de Identificação da Estrutura do Arquivo:
 
 5.4. REGISTRO TIPO S9 - TOTALIZAÇÃO DO ARQUIVO
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo</p> </td> <td> <p>“S9”</p> </td> <td> <p>02</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ</p> </td> <td> <p>CNPJ da empresa informante</p> </td> <td> <p>14</p> </td> <td> <p>03</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Indicador de movimento</p> </td> <td> <p>“SIM” quando houver movimento ou “NÃO” quando não houver movimento</p> </td> <td> <p>03</p> </td> <td> <p>17</p> </td> <td> <p>19</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Total de registros tipo S2</p> </td> <td> <p>Quantidade de registros tipo S2 informados no arquivo</p> </td> <td> <p>06</p> </td> <td> <p>20</p> </td> <td> <p>25</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>“S9”</td><td>02</td><td>01</td><td>02</td><td>N</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ da empresa informante</td><td>14</td><td>03</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Indicador de movimento</td><td>“SIM” quando houver movimento ou “NÃO” quando não houver movimento</td><td>03</td><td>17</td><td>19</td><td>X</td></tr>
+<tr><td>04</td><td>Total de registros tipo S2</td><td>Quantidade de registros tipo S2 informados no arquivo</td><td>06</td><td>20</td><td>25</td><td>N</td></tr>
+</table>
 
 5.4.1 - OBSERVAÇÕES:
 
@@ -175,13 +211,29 @@ O arquivo eletrônico compõe-se dos seguintes tipos de registros:
 
 5.1 - O arquivo deverá ser composto pelos seguintes conjuntos de registros, classificados na ordem abaixo:
 
-<table><tbody><tr><td> <p>Tipo de Registro</p> </td> <td> <p>Nome do Registro</p> </td> <td> <p>Denominação dos Campos de Classificação</p> </td> <td> <p>A/D*</p> </td> </tr><tr><td> <p>I1</p> </td> <td> <p>Identificação do fabricante ou interventora informante</p> </td> <td> <p>1º registro (único)</p> </td> <td> <p>------</p> </td> </tr><tr><td> <p>I2</p> </td> <td> <p>Relação dos Equipamentos ECF inicializados</p> </td> <td> <p>Tipo de registro</p> <p>Código Nacional de Identificação do ECF</p> <p>Nº de Fabricação</p> </td> <td> <p>A</p> <p>A</p> <p>A</p> </td> </tr><tr><td> <p>I9</p> </td> <td> <p>Totalização de Registros</p> </td> <td> <p>Último registro (único)</p> </td> <td> <p>------</p> </td> </tr></tbody></table>
+| Tipo de Registro | Nome do Registro | Denominação dos Campos de Classificação | A/D\* |
+| --- | --- | --- | --- |
+| I1 | Identificação do fabricante ou interventora informante | 1º registro (único) | ------ |
+| I2 | Relação dos Equipamentos ECF inicializados | Tipo de registro<br>Código Nacional de Identificação do ECF<br>Nº de Fabricação | A<br>A<br>A |
+| I9 | Totalização de Registros | Último registro (único) | ------ |
 
 \* A indicação “A/D” significa ascendente/descendente
 
 5.2 - REGISTRO TIPO I1 - IDENTIFICAÇÃO DO ESTABELECIMENTO FABRICANTE DE ECF OU EMPRESA INTERVENTORA INFORMANTE:
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“I1”</p> </td> <td> <p>02</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Tipo de informante</p> </td> <td> <p>Código do tipo de informante, conforme tabela abaixo</p> </td> <td> <p>01</p> </td> <td> <p>03</p> </td> <td> <p>03</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>CNPJ</p> </td> <td> <p>CNPJ da empresa informante</p> </td> <td> <p>14</p> </td> <td> <p>04</p> </td> <td> <p>17</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Razão Social</p> </td> <td> <p>Razão Social da empresa informante</p> </td> <td> <p>50</p> </td> <td> <p>18</p> </td> <td> <p>67</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Endereço</p> </td> <td> <p>Endereço do estabelecimento informante</p> </td> <td> <p>50</p> </td> <td> <p>68</p> </td> <td> <p>117</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>UF</p> </td> <td> <p>Sigla da Unidade da Federação de domicílio do informante</p> </td> <td> <p>02</p> </td> <td> <p>118</p> </td> <td> <p>119</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Mês de referência</p> </td> <td> <p>Mês a que se refere as informações prestadas, no formato MM</p> </td> <td> <p>02</p> </td> <td> <p>120</p> </td> <td> <p>121</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Ano de referência</p> </td> <td> <p>Ano a que se refere as informações prestadas, no formato AAAA</p> </td> <td> <p>04</p> </td> <td> <p>122</p> </td> <td> <p>125</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Responsável pelas informações</p> </td> <td> <p>Nome da pessoa responsável pelas informações prestadas</p> </td> <td> <p>50</p> </td> <td> <p>126</p> </td> <td> <p>175</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Código de identificação da estrutura do arquivo</p> </td> <td> <p>Código de identificação da estrutura do arquivo conforme tabela abaixo</p> </td> <td> <p>01</p> </td> <td> <p>176</p> </td> <td> <p>176</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“I1”</td><td>02</td><td>01</td><td>02</td><td>X</td></tr>
+<tr><td>02</td><td>Tipo de informante</td><td>Código do tipo de informante, conforme tabela abaixo</td><td>01</td><td>03</td><td>03</td><td>N</td></tr>
+<tr><td>03</td><td>CNPJ</td><td>CNPJ da empresa informante</td><td>14</td><td>04</td><td>17</td><td>N</td></tr>
+<tr><td>04</td><td>Razão Social</td><td>Razão Social da empresa informante</td><td>50</td><td>18</td><td>67</td><td>X</td></tr>
+<tr><td>05</td><td>Endereço</td><td>Endereço do estabelecimento informante</td><td>50</td><td>68</td><td>117</td><td>X</td></tr>
+<tr><td>06</td><td>UF</td><td>Sigla da Unidade da Federação de domicílio do informante</td><td>02</td><td>118</td><td>119</td><td>X</td></tr>
+<tr><td>07</td><td>Mês de referência</td><td>Mês a que se refere as informações prestadas, no formato MM</td><td>02</td><td>120</td><td>121</td><td>N</td></tr>
+<tr><td>08</td><td>Ano de referência</td><td>Ano a que se refere as informações prestadas, no formato AAAA</td><td>04</td><td>122</td><td>125</td><td>N</td></tr>
+<tr><td>09</td><td>Responsável pelas informações</td><td>Nome da pessoa responsável pelas informações prestadas</td><td>50</td><td>126</td><td>175</td><td>X</td></tr>
+<tr><td>10</td><td>Código de identificação da estrutura do arquivo</td><td>Código de identificação da estrutura do arquivo conforme tabela abaixo</td><td>01</td><td>176</td><td>176</td><td>N</td></tr>
+</table>
 
 5.2.1 - Observações:
 
@@ -191,17 +243,34 @@ O arquivo eletrônico compõe-se dos seguintes tipos de registros:
 
 Tabela de Tipos de Informante:
 
-<table><tbody><tr><td> <p>Código</p> </td> <td> <p>Tipo de Informante</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Estabelecimento Fabricante de ECF</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Empresa Interventora Credenciada</p> </td> </tr></tbody></table>
+| Código | Tipo de Informante |
+| --- | --- |
+| 1 | Estabelecimento Fabricante de ECF |
+| 2 | Empresa Interventora Credenciada |
 
 5.2.1.3 - Campo 10: Informar o código de identificação da estrutura do arquivo, conforme a tabela abaixo:
 
 Tabela de Códigos de Identificação da Estrutura do Arquivo:
 
-<table><tbody><tr><td> <p>Código  </p><p></p>  </td> <td> <p>Descrição da Identificação da Estrutura do Arquivo  </p><p></p>  </td> </tr><tr><td> <p>1</p> </td> <td> <p>Estrutura conforme Anexo V deste Convênio na versão original.</p> </td> </tr><tr><td> <p>...</p> </td> <td> <p>...</p> </td> </tr></tbody></table>
+| Código | Descrição da Identificação da Estrutura do Arquivo |
+| --- | --- |
+| 1 | Estrutura conforme Anexo V deste Convênio na versão original. |
+| ... | ... |
 
 5.3 - REGISTRO TIPO I2 - RELAÇÃO DOS EQUIPAMENTOS ECF INICIALIZADOS:
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“I2”</p> </td> <td> <p>02</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Código Nacional de Identificação de Equipamento ECF</p> </td> <td> <p>Código de identificação do tipo, marca, modelo e versão do ECF</p> </td> <td> <p>06</p> </td> <td> <p>03</p> </td> <td> <p>08</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Número de Fabricação</p> </td> <td> <p>Número de série de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>09</p> </td> <td> <p>28</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>CNPJ do estabelecimento usuário</p> </td> <td> <p>CNPJ do estabelecimento usuário do ECF para o qual foi inicializado</p> </td> <td> <p>14</p> </td> <td> <p>29</p> </td> <td> <p>42</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>IE do estabelecimento usuário</p> </td> <td> <p>Inscrição Estadual do estabelecimento usuário do ECF para o qual foi inicializado</p> </td> <td> <p>15</p> </td> <td> <p>43</p> </td> <td> <p>57</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>IM do estabelecimento usuário</p> </td> <td> <p>Inscrição Municipal do estabelecimento usuário do ECF para o qual foi inicializado</p> </td> <td> <p>15</p> </td> <td> <p>58</p> </td> <td> <p>72</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Chave Pública da Assinatura Digital de documentos emitidos</p> </td> <td> <p>Chave Pública da Assinatura Digital de documentos emitidos pelo ECF inicializado</p> </td> <td> <p>256</p> </td> <td> <p>73</p> </td> <td> <p>328</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Chave Pública da Assinatura Digital de Arquivos Eletrônicos</p> </td> <td> <p>Chave Pública da Assinatura Digital de arquivos eletrônicos gerados pelo     ECF inicializado</p> </td> <td> <p>256</p> </td> <td> <p>329</p> </td> <td> <p>584</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>UF do estabelecimento usuário</p> </td> <td> <p>Unidade federada onde se localiza o estabelecimento usuário do ECF</p> </td> <td> <p>02</p> </td> <td> <p>585</p> </td> <td> <p>586</p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“I2”</td><td>02</td><td>01</td><td>02</td><td>X</td></tr>
+<tr><td>02</td><td>Código Nacional de Identificação de Equipamento ECF</td><td>Código de identificação do tipo, marca, modelo e versão do ECF</td><td>06</td><td>03</td><td>08</td><td>X</td></tr>
+<tr><td>03</td><td>Número de Fabricação</td><td>Número de série de fabricação do ECF</td><td>20</td><td>09</td><td>28</td><td>X</td></tr>
+<tr><td>04</td><td>CNPJ do estabelecimento usuário</td><td>CNPJ do estabelecimento usuário do ECF para o qual foi inicializado</td><td>14</td><td>29</td><td>42</td><td>N</td></tr>
+<tr><td>05</td><td>IE do estabelecimento usuário</td><td>Inscrição Estadual do estabelecimento usuário do ECF para o qual foi inicializado</td><td>15</td><td>43</td><td>57</td><td>X</td></tr>
+<tr><td>06</td><td>IM do estabelecimento usuário</td><td>Inscrição Municipal do estabelecimento usuário do ECF para o qual foi inicializado</td><td>15</td><td>58</td><td>72</td><td>X</td></tr>
+<tr><td>07</td><td>Chave Pública da Assinatura Digital de documentos emitidos</td><td>Chave Pública da Assinatura Digital de documentos emitidos pelo ECF inicializado</td><td>256</td><td>73</td><td>328</td><td>X</td></tr>
+<tr><td>08</td><td>Chave Pública da Assinatura Digital de Arquivos Eletrônicos</td><td>Chave Pública da Assinatura Digital de arquivos eletrônicos gerados pelo ECF inicializado</td><td>256</td><td>329</td><td>584</td><td>X</td></tr>
+<tr><td>09</td><td>UF do estabelecimento usuário</td><td>Unidade federada onde se localiza o estabelecimento usuário do ECF</td><td>02</td><td>585</td><td>586</td><td>X</td></tr>
+</table>
 
 5.3.1 - Observações:
 
@@ -215,7 +284,13 @@ Tabela de Códigos de Identificação da Estrutura do Arquivo:
 
 5.4. REGISTRO TIPO I9 - TOTALIZAÇÃO DO ARQUIVO
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo</p> </td> <td> <p>“I9”</p> </td> <td> <p>02</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ</p> </td> <td> <p>CNPJ da empresa informante</p> </td> <td> <p>14</p> </td> <td> <p>03</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Indicador de movimento</p> </td> <td> <p>“SIM” quando houver movimento ou “NÃO” quando não houver movimento</p> </td> <td> <p>03</p> </td> <td> <p>17</p> </td> <td> <p>19</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Total de registros tipo I2</p> </td> <td> <p>Quantidade de registros tipo I2 informados no arquivo</p> </td> <td> <p>06</p> </td> <td> <p>20</p> </td> <td> <p>25</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>“I9”</td><td>02</td><td>01</td><td>02</td><td>N</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ da empresa informante</td><td>14</td><td>03</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Indicador de movimento</td><td>“SIM” quando houver movimento ou “NÃO” quando não houver movimento</td><td>03</td><td>17</td><td>19</td><td>X</td></tr>
+<tr><td>04</td><td>Total de registros tipo I2</td><td>Quantidade de registros tipo I2 informados no arquivo</td><td>06</td><td>20</td><td>25</td><td>N</td></tr>
+</table>
 
 5.4.1 - OBSERVAÇÕES:
 

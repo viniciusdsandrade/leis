@@ -27,7 +27,9 @@ Altera o Ato COTEPE/ICMS nº 48, de 4 de setembro de 2019, que dispõe sobre os 
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>GT79 - Análise dos impactos do art. 14-A da LC nº 101/2000.</p> </td> <td> <p>Troca de experiências e harmonização da implementação do art. 14-A da Lei Complementar nº 101, de 4 de maio de 2000, nas legislações estaduais.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 43 | GT79 - Análise dos impactos do art. 14-A da LC nº 101/2000. | Troca de experiências e harmonização da implementação do art. 14-A da Lei Complementar nº 101, de 4 de maio de 2000, nas legislações estaduais. |
 
 ”.
 

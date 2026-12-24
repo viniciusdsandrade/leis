@@ -84,26 +84,76 @@ Manaus, AM, 30 de setembro de 2005.
 
 ## ANEXO II
 
-<table><tr><td>     <p>             GOVERNO    DO ESTADO (UF EMITENTE) – SECRETARIA DA FAZENDA       </p><p></p>                <p>                     </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>    <td>     <p>             NÚMERO    PASSE       </p><p></p>                <p>                     </p><p></p>                <p>                    </p><p></p>               </td>   </tr></table>
+| GOVERNO DO ESTADO (UF EMITENTE) – SECRETARIA DA FAZENDA | NÚMERO PASSE |
+| --- | --- |
 
-<table><tr><td>     <p>             PASSE FISCAL    COMPLEMENTAR       </p><p></p>                <p>             PROTOCOLO ICMS                                      /05       </p><p></p>               </td>   </tr></table>
+PASSE FISCAL COMPLEMENTAR
 
-<table><tr><td colspan="4">     <p>             IDENTIFICAÇÃO DO    TRANSPORTADOR       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             Nome do    transportador (Motorista)       </p><p></p>                <p>                            </p><p></p>                      </td>    <td>     <p>             CPF       </p><p></p>                <p>                            </p><p></p>                      </td>    <td>     <p>             Prontuário CNH       </p><p></p>                <p>                            </p><p></p>                      </td>   </tr><tr><td colspan="2">     <p>             Placa Principal/UF       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Placa Secundária/UF       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             Outra Placa/UF       </p><p></p>               </td>   </tr><tr><td>     <p>             CNPJ Transportadora       </p><p></p>                <p>                            </p><p></p>                      </td>    <td colspan="3">     <p>             Razão Social da    Transportadora       </p><p></p>                <p>                            </p><p></p>                      </td>   </tr><tr><td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>   </tr></table>
+PROTOCOLO ICMS /05
 
-<table><tr><td colspan="6">     <p>             IDENTIFICAÇÃO DO    ESTADO EMITENTE       </p><p></p>               </td>   </tr><tr><td>     <p>             UF       </p><p></p>                <p>                            </p><p></p>                      </td>    <td colspan="2">     <p>             REPARTIÇÃO FISCAL    EMITENTE       </p><p></p>                <p>                            </p><p></p>                      </td>    <td colspan="2">     <p>             DATA       </p><p></p>                <p>                            </p><p></p>                      </td>    <td>     <p>             HORA       </p><p></p>                <p>                            </p><p></p>                      </td>   </tr><tr><td colspan="2">     <p>             REPARTIÇÃO FISCAL DE    SAÍDA DO ESTADO EMITENTE       </p><p></p>                <p>                            </p><p></p>                      </td>    <td colspan="2">     <p>             UF DE ORIGEM DAS    MERCADORIAS       </p><p></p>                <p>                    </p><p></p>               </td>    <td colspan="2">     <p>             UF DE DESTINO FINAL       </p><p></p>                <p>                    </p><p></p>               </td>   </tr><tr><td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>   </tr></table>
+<table>
+<tr><td colspan="4">IDENTIFICAÇÃO DO TRANSPORTADOR</td></tr>
+<tr><td colspan="2">Nome do transportador (Motorista)</td><td>CPF</td><td>Prontuário CNH</td></tr>
+<tr><td colspan="2">Placa Principal/UF</td><td>Placa Secundária/UF</td><td>Outra Placa/UF</td></tr>
+<tr><td>CNPJ Transportadora</td><td colspan="3">Razão Social da Transportadora</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table><tr><td>     <p>             DOCUMENTAÇÃO FISCAL    E MERCADORIAS       </p><p></p>               </td>   </tr><tr><td>     <p>             Nº NF                              REMETENTE                               DESTINATÁRIO       </p><p></p>                <p>             EMISSÃO                               DESCRIÇÃO DAS MERCADORIAS                              UNID.                              QUANT.                               VALOR TOTAL NF       </p><p></p>               </td>   </tr><tr><td>     <p>             OBSERVAÇÕES:       </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td colspan="6">IDENTIFICAÇÃO DO ESTADO EMITENTE</td></tr>
+<tr><td>UF</td><td colspan="2">REPARTIÇÃO FISCAL EMITENTE</td><td colspan="2">DATA</td><td>HORA</td></tr>
+<tr><td colspan="2">REPARTIÇÃO FISCAL DE SAÍDA DO ESTADO EMITENTE</td><td colspan="2">UF DE ORIGEM DAS MERCADORIAS</td><td colspan="2">UF DE DESTINO FINAL</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table><tr><td>     <p>             TERMO DE DEPÓSITO       </p><p></p>               </td>   </tr><tr><td>     <p>             Com a lavratura do presente Termo de Depósito, o    transportador e os responsáveis solidários qualificados neste Passe Fiscal    Complementar são nomeados fiéis depositários das mercadorias relacionadas    neste documento, ficando os mesmos responsáveis pela guarda das mercadorias    perante todas as Secretarias de Fazenda das Unidades Federadas do trajeto e    entrega das mesmas aos contribuintes das Unidades Federadas de destino especificadas    nas documentações fiscais, bem como pela solicitação da baixa desse termo, no    primeiro posto de entrada da Unidade federada de destino final das    mercadorias.                              </p><p></p>                <p>                     </p><p></p>                <p>             Caso não seja comprovada a entrada das    mercadorias na Unidade federada de destino final, após o prazo máximo de 36    horas, a unidade federada responsável poderá efetuar o lançamento de ofício,    nos termos da Cláusula ....... do Protocolo ICMS                                /05, ficando os fiéis depositários, qualificados neste documento,    responsáveis pelo pagamento do imposto e da multa, conforme a legislação da    respectiva Unidade federada.       </p><p></p>                <p>                     </p><p></p>                <p>                                    ______________                                       _____________________________________________                                   ___________________                                          </p><p></p>                <p>                                              Data                                                   Nome do Depositário por Extenso    (Transportador)                                                    Assinatura       </p><p></p>               </td>   </tr></table>
+DOCUMENTAÇÃO FISCAL E MERCADORIAS
 
-<table><tr><td colspan="3">     <p>             IDENTIFICAÇÃO DO    RESPONSÁVEL PELA EMISSÃO       </p><p></p>               </td>   </tr><tr><td>     <p>             NOME    DO SERVIDOR       </p><p></p>                <p>                            </p><p></p>                      </td>    <td>     <p>             MATRÍCULA               </p><p></p>                      </td>    <td>     <p>             ASSINATURA               </p><p></p>                      </td>   </tr></table>
+Nº NF REMETENTE DESTINATÁRIO
 
-<table><tr><td>     <p>             REGISTROS DE    PASSAGEM NAS UNIDADES FEDERADAS DO PERCURSO       </p><p></p>               </td>   </tr></table>
+EMISSÃO DESCRIÇÃO DAS MERCADORIAS UNID. QUANT. VALOR TOTAL NF
 
-<table><tr><td>     <p>             UF       </p><p></p>               </td>    <td>     <p>             DATA       </p><p></p>                <p>                                         /                                    /       </p><p></p>               </td>    <td>     <p>             HORA       </p><p></p>               </td>    <td>     <p>             REPARTIÇÃO    FISCAL (PF)       </p><p></p>               </td>    <td>     <p>             AUTENTICAÇÃO       </p><p></p>               </td>   </tr><tr><td colspan="3">     <p>             MATRÍCULA    DO SERVIDOR:       </p><p></p>               </td>    <td colspan="2" rowspan="2">     <p>             ASSINATURA    SOB CARIMBO       </p><p></p>               </td>   </tr><tr><td colspan="3">     <p>             NOME    DO SERVIDOR POR EXTENSO       </p><p></p>               </td>   </tr></table>
+OBSERVAÇÕES:
 
-<table><tr><td>     <p>             UF       </p><p></p>               </td>    <td>     <p>             DATA       </p><p></p>                <p>                                         /                                    /       </p><p></p>               </td>    <td>     <p>             HORA       </p><p></p>               </td>    <td>     <p>             REPARTIÇÃO    FISCAL (PF)       </p><p></p>               </td>    <td>     <p>             AUTENTICAÇÃO       </p><p></p>               </td>   </tr><tr><td colspan="3">     <p>             MATRÍCULA    DO SERVIDOR:       </p><p></p>                <p>                     </p><p></p>                <p>                    </p><p></p>               </td>    <td colspan="2" rowspan="2">     <p>             ASSINATURA    SOB CARIMBO       </p><p></p>               </td>   </tr><tr><td colspan="3">     <p>             NOME    DO SERVIDOR POR EXTENSO       </p><p></p>                <p>                    </p><p></p>               </td>   </tr></table>
+TERMO DE DEPÓSITO
 
-<table><tr><td>     <p>             UF       </p><p></p>               </td>    <td>     <p>             DATA       </p><p></p>                <p>                                         /                                                          /       </p><p></p>               </td>    <td>     <p>             HORA       </p><p></p>               </td>    <td>     <p>             REPARTIÇÃO    FISCAL (PF)       </p><p></p>               </td>    <td>     <p>             AUTENTICAÇÃO       </p><p></p>               </td>   </tr><tr><td colspan="3">     <p>             MATRÍCULA    DO SERVIDOR:       </p><p></p>               </td>    <td colspan="2" rowspan="2">     <p>             ASSINATURA    SOB CARIMBO       </p><p></p>               </td>   </tr><tr><td colspan="3">     <p>             NOME    DO SERVIDOR POR EXTENSO       </p><p></p>                <p>                    </p><p></p>               </td>   </tr></table>
+Com a lavratura do presente Termo de Depósito, o transportador e os responsáveis solidários qualificados neste Passe Fiscal Complementar são nomeados fiéis depositários das mercadorias relacionadas neste documento, ficando os mesmos responsáveis pela guarda das mercadorias perante todas as Secretarias de Fazenda das Unidades Federadas do trajeto e entrega das mesmas aos contribuintes das Unidades Federadas de destino especificadas nas documentações fiscais, bem como pela solicitação da baixa desse termo, no primeiro posto de entrada da Unidade federada de destino final das mercadorias.
 
-<table><tr><td colspan="5">     <p>             REGISTRO DE BAIXA NA    UNIDADE FEDERADA DE DESTINO DAS MERCADORIAS       </p><p></p>               </td>   </tr><tr><td colspan="5">     <p>             TERMO DE EXONERAÇÃO    DE RESPONSABILIDADE       </p><p></p>                <p>                     </p><p></p>                <p>             Pelo    presente termo, fica o transportador e demais responsáveis identificados    neste passe, exonerados das responsabilidades de fiéis depositários das    mercadorias constantes nas documentações aqui relacionadas.       </p><p></p>                <p>                     </p><p></p>                <p>                                      __________                                      _________________________________________                                 ____________________________                                     </p><p></p>                <p>                                          Data                                               Nome do Depositário por Extenso    (Transportador)                                                         Assinatura       </p><p></p>               </td>   </tr><tr><td>     <p>             REPARTIÇÃO    FISCAL       </p><p></p>                <p>                     </p><p></p>                <p>                    </p><p></p>               </td>    <td colspan="2">     <p>             DATA       </p><p></p>                <p>                                         /                                    /       </p><p></p>               </td>    <td>     <p>             HORA       </p><p></p>               </td>    <td>     <p>             AUTENTICAÇÃO       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             MATRÍCULA    DO SERVIDOR:       </p><p></p>               </td>    <td colspan="3" rowspan="2">     <p>             ASSINATURA    SOB CARIMBO       </p><p></p>               </td>   </tr><tr><td colspan="2">     <p>             NOME    DO SERVIDOR POR EXTENSO       </p><p></p>                <p>                    </p><p></p>               </td>   </tr><tr><td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>   </tr></table>
+Caso não seja comprovada a entrada das mercadorias na Unidade federada de destino final, após o prazo máximo de 36 horas, a unidade federada responsável poderá efetuar o lançamento de ofício, nos termos da Cláusula ....... do Protocolo ICMS /05, ficando os fiéis depositários, qualificados neste documento, responsáveis pelo pagamento do imposto e da multa, conforme a legislação da respectiva Unidade federada.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Data Nome do Depositário por Extenso (Transportador) Assinatura
+
+<table>
+<tr><td colspan="3">IDENTIFICAÇÃO DO RESPONSÁVEL PELA EMISSÃO</td></tr>
+<tr><td>NOME DO SERVIDOR</td><td>MATRÍCULA</td><td>ASSINATURA</td></tr>
+</table>
+
+REGISTROS DE PASSAGEM NAS UNIDADES FEDERADAS DO PERCURSO
+
+<table>
+<tr><td>UF</td><td>DATA<br>/ /</td><td>HORA</td><td>REPARTIÇÃO FISCAL (PF)</td><td>AUTENTICAÇÃO</td></tr>
+<tr><td colspan="3">MATRÍCULA DO SERVIDOR:</td><td colspan="2" rowspan="2">ASSINATURA SOB CARIMBO</td></tr>
+<tr><td colspan="3">NOME DO SERVIDOR POR EXTENSO</td></tr>
+</table>
+
+<table>
+<tr><td>UF</td><td>DATA<br>/ /</td><td>HORA</td><td>REPARTIÇÃO FISCAL (PF)</td><td>AUTENTICAÇÃO</td></tr>
+<tr><td colspan="3">MATRÍCULA DO SERVIDOR:</td><td colspan="2" rowspan="2">ASSINATURA SOB CARIMBO</td></tr>
+<tr><td colspan="3">NOME DO SERVIDOR POR EXTENSO</td></tr>
+</table>
+
+<table>
+<tr><td>UF</td><td>DATA<br>/ /</td><td>HORA</td><td>REPARTIÇÃO FISCAL (PF)</td><td>AUTENTICAÇÃO</td></tr>
+<tr><td colspan="3">MATRÍCULA DO SERVIDOR:</td><td colspan="2" rowspan="2">ASSINATURA SOB CARIMBO</td></tr>
+<tr><td colspan="3">NOME DO SERVIDOR POR EXTENSO</td></tr>
+</table>
+
+<table>
+<tr><td colspan="5">REGISTRO DE BAIXA NA UNIDADE FEDERADA DE DESTINO DAS MERCADORIAS</td></tr>
+<tr><td colspan="5">TERMO DE EXONERAÇÃO DE RESPONSABILIDADE<br>Pelo presente termo, fica o transportador e demais responsáveis identificados neste passe, exonerados das responsabilidades de fiéis depositários das mercadorias constantes nas documentações aqui relacionadas.<br>__________ _________________________________________ ____________________________<br>Data Nome do Depositário por Extenso (Transportador) Assinatura</td></tr>
+<tr><td>REPARTIÇÃO FISCAL</td><td colspan="2">DATA<br>/ /</td><td>HORA</td><td>AUTENTICAÇÃO</td></tr>
+<tr><td colspan="2">MATRÍCULA DO SERVIDOR:</td><td colspan="3" rowspan="2">ASSINATURA SOB CARIMBO</td></tr>
+<tr><td colspan="2">NOME DO SERVIDOR POR EXTENSO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

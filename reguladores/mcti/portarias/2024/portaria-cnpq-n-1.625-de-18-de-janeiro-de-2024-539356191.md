@@ -29,7 +29,14 @@ Considerando os termos do Decreto nº 98.830, de 15 de janeiro de 1990, e da Por
 
 **Art. 2º** A equipe estrangeira autorizada na Portaria CNPq nº 1.174, de 2022 passa a ter a seguinte composição:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Martin Kaltenpoth</p></td>      <td rowspan="1" colspan="1"><p>Alemã</p></td>      <td rowspan="1" colspan="1"><p>Max Planck Institute for Chemical Ecology, Jena, Alemanha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laura Victoria Flórez Patiño</p></td>      <td rowspan="1" colspan="1"><p>Colombiana</p></td>      <td rowspan="1" colspan="1"><p>Johannes Gutemberg University Mainz - Alemanha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rebekka Susanne Janke</p></td>      <td rowspan="1" colspan="1"><p>Alemã</p></td>      <td rowspan="1" colspan="1"><p>Max Planck Institute for Chemical Ecology, Jena, Alemanha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramya Ganesan</p></td>      <td rowspan="1" colspan="1"><p>Indiana</p></td>      <td rowspan="1" colspan="1"><p>Max Planck Institute for Chemical Ecology, Jena, Alemanha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alina Nick</p></td>      <td rowspan="1" colspan="1"><p>Alemã</p></td>      <td rowspan="1" colspan="1"><p>Max Planck Institute for Chemical Ecology, Jena, Alemanha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Johann Christiaan de Beer</p></td>      <td rowspan="1" colspan="1"><p>Sul-Africana</p></td>      <td rowspan="1" colspan="1"><p>Max Planck Institute for Chemical Ecology, Jena, Alemanha</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Martin Kaltenpoth | Alemã | Max Planck Institute for Chemical Ecology, Jena, Alemanha |
+| Laura Victoria Flórez Patiño | Colombiana | Johannes Gutemberg University Mainz - Alemanha |
+| Rebekka Susanne Janke | Alemã | Max Planck Institute for Chemical Ecology, Jena, Alemanha |
+| Ramya Ganesan | Indiana | Max Planck Institute for Chemical Ecology, Jena, Alemanha |
+| Alina Nick | Alemã | Max Planck Institute for Chemical Ecology, Jena, Alemanha |
+| Johann Christiaan de Beer | Sul-Africana | Max Planck Institute for Chemical Ecology, Jena, Alemanha |
 
 **Art. 3º** Esta autorização terá validade a partir da data da sua publicação até 31 de dezembro de 2025.
 

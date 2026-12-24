@@ -21,7 +21,10 @@ A Diretora do Instituto Nacional de Cardiologia do Ministério da Saúde, no uso
 
 **Art. 1º.** Tornar pública a listagem dos alunos concluintes dos cursos de pós-graduação para o prosseguimento das atividades de validação de registros acadêmicos e certificação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ALUNO</p></td>      <td rowspan="1" colspan="1"><p>CRM</p></td>      <td rowspan="1" colspan="1"><p>CURSO</p></td>      <td rowspan="1" colspan="1"><p>ANO DE CONCLUSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Joao Paulo Porto Martins</p></td>      <td rowspan="1" colspan="1"><p>79217-9</p></td>      <td rowspan="1" colspan="1"><p>Pós Graduação em Cardiologia Pediátrica e Cardiopatias Congênitas</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julia Colonese Serra</p></td>      <td rowspan="1" colspan="1"><p>87693-3</p></td>      <td rowspan="1" colspan="1"><p>Pós Graduação em Cardiologia Pediátrica e Cardiopatias Congênitas</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>    </tbody>   </table>
+| ALUNO | CRM | CURSO | ANO DE CONCLUSÃO |
+| --- | --- | --- | --- |
+| Joao Paulo Porto Martins | 79217-9 | Pós Graduação em Cardiologia Pediátrica e Cardiopatias Congênitas | 2024 |
+| Julia Colonese Serra | 87693-3 | Pós Graduação em Cardiologia Pediátrica e Cardiopatias Congênitas | 2024 |
 
 **Art.2º.** Esta Portaria entra em vigor na data de publicação.
 

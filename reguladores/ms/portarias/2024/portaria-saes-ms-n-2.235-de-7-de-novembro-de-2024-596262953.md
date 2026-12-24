@@ -39,13 +39,67 @@ RETIRADA DE ÓRGÃOS E TECIDOS: 24.20
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 72 19 SP 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação Faculdade de Medicina MEC MPAS - HC da FMUSP Hospital das Clinicas São Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 56.577.059/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2078015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dr. Ovidio Pires de Campos, nº 225, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 05.403-010.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 72 19 SP 04
+
+I - denominação: Fundação Faculdade de Medicina MEC MPAS - HC da FMUSP Hospital das Clinicas São Paulo
+
+II - CNPJ: 56.577.059/0001-00
+
+III - CNES: 2078015
+
+IV - endereço: Rua Dr. Ovidio Pires de Campos, nº 225, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 05.403-010.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de intestino delgado e multivisceral à equipe de saúde especializada a seguir identificada:
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 72 19 SP 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Luiz Augusto Carneiro D´Albuquerque, cirurgião gastroenterologista, CRM: 22761-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Andre Dong Won Lee, girurgião gastroenterologista, CRM: 59928-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Daniel Reis Waisberg, cirurgião gastroenterologista, CRM: 151664-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Flávio Henrique Ferreira Galvão, cirurgião gastroenterologista, CRM: 52808-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: João Paulo Costa dos Santos, cirurgião gastroenterologista, CRM: 171337-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Liliana Ducatti Lopes, cirurgião gastroenterologista, CRM: 122162-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Luiz Augusto Carneiro D´ Albuquerque, cirurgião gastroenterologista, CRM: 22761-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Rafael Soares Nunes Pinheiro, cirurgião gastroenterologista, CRM 120760-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Rodrigo Bronze de Martino, cirurgião gastroenterologista, CRM 90866-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Rubens Macedo Arantes Junior, cirurgião gastroenterologista, CRM 109779-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Vinícius Rocha Santos, cirurgião gastroenterologista, CRM 90884-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII- membro: Wellington Andraus, cirurgião gastroenterologista, CRM 86656-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Alberto Queiroz Farias, gastroenterologia e clínico geral, CRM 68791-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Alice Tung Wan Song, infectologista, CRM 104.964-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Edson Abdala, infectologista, CRM 61265-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Mariana Hollanda Martins Rocha, nutróloga, CRM 122644-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII- membro: Joel Avancini Rocha Filho, anestesista, CRM 51684-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVIII - membro: Luiz Marcelo Sá Malbouisson, anestesista, CRM 82675</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX- membro: Matheus Fachini Vane, anestesista, CRM 140.785-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XX - membro: Rui Carlos Detsch Junior, anestesista, CRM 235.984-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXI - membro: Ana Cristina Aoun Tannuri, cirurgião pediátrico, CRM 93.831-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXII - membro: Fabio de Barros, cirurgião pediátrico, CRM 108.250-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIII - membro: Luiz Roberto Schlaich Ricardi, cirurgião pediátrico, CRM 112.086-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 72 19 SP 06
+
+I - responsável técnico: Luiz Augusto Carneiro D´Albuquerque, cirurgião gastroenterologista, CRM: 22761-SP;
+
+II - membro: Andre Dong Won Lee, girurgião gastroenterologista, CRM: 59928-SP;
+
+III - membro: Daniel Reis Waisberg, cirurgião gastroenterologista, CRM: 151664-SP;
+
+IV - membro: Flávio Henrique Ferreira Galvão, cirurgião gastroenterologista, CRM: 52808-SP;
+
+V - membro: João Paulo Costa dos Santos, cirurgião gastroenterologista, CRM: 171337-SP;
+
+VI - membro: Liliana Ducatti Lopes, cirurgião gastroenterologista, CRM: 122162-SP;
+
+VII - membro: Luiz Augusto Carneiro D´ Albuquerque, cirurgião gastroenterologista, CRM: 22761-SP;
+
+VIII - membro: Rafael Soares Nunes Pinheiro, cirurgião gastroenterologista, CRM 120760-SP;
+
+IX - membro: Rodrigo Bronze de Martino, cirurgião gastroenterologista, CRM 90866-SP;
+
+X - membro: Rubens Macedo Arantes Junior, cirurgião gastroenterologista, CRM 109779-SP;
+
+XI - membro: Vinícius Rocha Santos, cirurgião gastroenterologista, CRM 90884-SP;
+
+XII- membro: Wellington Andraus, cirurgião gastroenterologista, CRM 86656-SP;
+
+XIII - membro: Alberto Queiroz Farias, gastroenterologia e clínico geral, CRM 68791-SP;
+
+XIV - membro: Alice Tung Wan Song, infectologista, CRM 104.964-SP;
+
+XV - membro: Edson Abdala, infectologista, CRM 61265-SP;
+
+XVI - membro: Mariana Hollanda Martins Rocha, nutróloga, CRM 122644-SP;
+
+XVII- membro: Joel Avancini Rocha Filho, anestesista, CRM 51684-SP;
+
+XVIII - membro: Luiz Marcelo Sá Malbouisson, anestesista, CRM 82675
+
+XIX- membro: Matheus Fachini Vane, anestesista, CRM 140.785-SP;
+
+XX - membro: Rui Carlos Detsch Junior, anestesista, CRM 235.984-SP;
+
+XXI - membro: Ana Cristina Aoun Tannuri, cirurgião pediátrico, CRM 93.831-SP;
+
+XXII - membro: Fabio de Barros, cirurgião pediátrico, CRM 108.250-SP;
+
+XXIII - membro: Luiz Roberto Schlaich Ricardi, cirurgião pediátrico, CRM 112.086-SP.
 
 Art. 3ºAs renovações de autorizações concedidas por meio desta Portaria - aos estabelecimentos de saúde e equipes especializadas - terão validade de 2 (dois) anos, em conformidade com o estabelecido no § 5º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

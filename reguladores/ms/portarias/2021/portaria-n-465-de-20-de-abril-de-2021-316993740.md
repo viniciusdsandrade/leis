@@ -33,13 +33,17 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitado, como Serviço de Cirurgia Vascular e Procedimentos Endovasculares Extracardíacos, o estabelecimento de saúde a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (CÓDIGO DO CNES)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (DESCRIÇÃO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTITUTO POLICLÍNICA PATO BRANCO/PATO BRANCO/PR</p></td>      <td rowspan="1" colspan="1"><p>6270980</p></td>      <td rowspan="1" colspan="1"><p>12.651.010/0001-76</p></td>      <td rowspan="1" colspan="1"><p>08.05</p><p>08.06</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO DE CIRURGIA VASCULAR E SERVIÇO DE CIRURGIA VASCULAR COM PROCEDIMENTOS ENDOVASCULARES EXTRACARDÍACOS.</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO (CÓDIGO DO CNES) | TIPO DE HABILITAÇÃO (DESCRIÇÃO) |
+| --- | --- | --- | --- | --- |
+| INSTITUTO POLICLÍNICA PATO BRANCO/PATO BRANCO/PR | 6270980 | 12.651.010/0001-76 | 08.05<br>08.06 | SERVIÇO DE CIRURGIA VASCULAR E SERVIÇO DE CIRURGIA VASCULAR COM PROCEDIMENTOS ENDOVASCULARES EXTRACARDÍACOS. |
 
 **Art. 2º** Ficam excluídos os códigos de habilitação 15.05 - Serviço de Cirurgia Vascular e 15.06 - Serviço de Cirurgia Vascular com Procedimentos Endovasculares Extracardíacos do Instituto Policlínica Pato Branco.
 
 **Art. 3º** Fica habilitado, como Unidade de Alta Complexidade Cardiovascular com Serviço de Cirurgia Vascular e Procedimentos Endovasculares Extracardíacos, o estabelecimento de saúde a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTITUTO DE SAÚDE SÃO LUCAS DE PATO BRANCO - ISSAL / PATO BRANCO/PR</p></td>      <td rowspan="1" colspan="1"><p>0017884</p></td>      <td rowspan="1" colspan="1"><p>08.092.615/0001-05</p></td>      <td rowspan="1" colspan="1"><p>08.01 08.06</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE DE ALTA COMPLEXIDADE CARDIOVASCULAR SERVIÇO DE CIRURGIA VASCULAR COM PROCEDIMENTOS ENDOVASCULARES EXTRACARDÍACOS.</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| INSTITUTO DE SAÚDE SÃO LUCAS DE PATO BRANCO - ISSAL / PATO BRANCO/PR | 0017884 | 08.092.615/0001-05 | 08.01 08.06 | UNIDADE DE ALTA COMPLEXIDADE CARDIOVASCULAR SERVIÇO DE CIRURGIA VASCULAR COM PROCEDIMENTOS ENDOVASCULARES EXTRACARDÍACOS. |
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais nos Sistemas de Informações do SUS para a competência seguinte à da sua publicação.
 

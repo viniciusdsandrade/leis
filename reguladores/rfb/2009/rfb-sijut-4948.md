@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4948/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4948/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4948"
-sha256_texto: "8e16d3267c0572e3b0ea4feb2c265910f02d7d139bfdf8cb3bb1076858c17412"
+sha256_texto: "56276999eabc486bb4062a09c0b8bafa4f47404a19a53fd6741ab666512aebf5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cofis nº 54, de 9 de dezembro de 2009
@@ -27,7 +27,16 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO SUBSTITUTO, no uso da atribuição que lhe
 
 1) Quantidade autorizada de vintenas 1.800.000 (um milhão e oitocentos mil) 2) Marca comercial Hollywood Cuba 3) Características dos produtos 3.1 - Cigarros Classificação: King Size Comprimento: 83mm Circunferência: 24.4 mm Filtro: 20mm Ponteira: 27mm 3.2 - Embalagens 20's: SC (Maço) 200's: Envoltório 4) Classe de enquadramento I 5) Preço de venda no varejo R$ 3,60 a vintena, nos Estados de MT PR e R$ 3,40 a vintena, nos demais Estados 6) Tipo de selo Produto estrangeiro 7) Cor do selo Vermelho combinado com azul
 
-<table>    <tbody>      <tr>        <td>          <p>1)           Quantidade autorizada de vintenas                     </p>          <div>          </div>        </td>        <td>          <p>1.800.000           (um milhão e oitocentos mil)                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>2)           Marca comercial                     </p>          <div>          </div>        </td>        <td>          <p>Hollywood           Cuba                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>3)           Características dos produtos                                         </p>          <div>          </div>        </td>                                <td>          <p>                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>3.1           - Cigarros                     </p>          <div>          </div>        </td>        <td>          <p>Classificação:           King Size                     </p>          <div>          </div>          <p>Comprimento:           83mm                     </p>          <div>          </div>          <p>Circunferência:           24.4 mm                     </p>          <div>          </div>          <p>Filtro:           20mm                     </p>          <div>          </div>          <p>Ponteira:           27mm                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>                    3.2           - Embalagens                     </p>          <div>          </div>        </td>        <td>          <p>20's:           SC (Maço)                     </p>          <div>          </div>          <p>200's:           Envoltório                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>                    4)           Classe de enquadramento                     </p>          <div>          </div>        </td>        <td>          <p>I                               </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>5)           Preço de venda no varejo                     </p>          <div>          </div>        </td>        <td>          <p>R$           3,60 a vintena, nos Estados de MT PR            e                     </p>          <div>          </div>          <p>R$           3,40 a vintena, nos demais Estados                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>                    6)           Tipo de selo                     </p>          <div>          </div>        </td>        <td>          <p>Produto           estrangeiro                     </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>7)           Cor do selo                     </p>          <div>          </div>        </td>        <td>          <p>Vermelho           combinado com azul                     </p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| 1) Quantidade autorizada de vintenas | 1.800.000 (um milhão e oitocentos mil) |
+| --- | --- |
+| 2) Marca comercial | Hollywood Cuba |
+| 3) Características dos produtos |  |
+| 3.1 - Cigarros | Classificação: King Size<br>Comprimento: 83mm<br>Circunferência: 24.4 mm<br>Filtro: 20mm<br>Ponteira: 27mm |
+| 3.2 - Embalagens | 20's: SC (Maço)<br>200's: Envoltório |
+| 4) Classe de enquadramento | I |
+| 5) Preço de venda no varejo | R$ 3,60 a vintena, nos Estados de MT PR e<br>R$ 3,40 a vintena, nos demais Estados |
+| 6) Tipo de selo | Produto estrangeiro |
+| 7) Cor do selo | Vermelho combinado com azul |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

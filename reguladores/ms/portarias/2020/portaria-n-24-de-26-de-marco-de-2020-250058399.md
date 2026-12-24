@@ -29,4 +29,6 @@ ERNO HARZHEIM
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.059237/2017-84</p></td><td><p>SAMUEL SILVA DA COSTA</p></td><td><p>311860</p></td><td><p>MG</p></td><td><p>Ribeirão das Neves</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.059237/2017-84 | SAMUEL SILVA DA COSTA | 311860 | MG | Ribeirão das Neves |

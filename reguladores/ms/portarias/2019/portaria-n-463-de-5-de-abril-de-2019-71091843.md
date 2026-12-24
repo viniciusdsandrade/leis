@@ -35,19 +35,51 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 13 CE 02</p></td></tr><tr><td><p>II - denominação: CEMOF OFTALASE - Centro Médico Oftalmológico</p></td></tr><tr><td><p>III - CNPJ: 03.884.399/0001-09</p></td></tr><tr><td><p>IV - CNES: 3295311</p></td></tr><tr><td><p>V - endereço: Rua Marcos Macedo, nº 1333, Bairro: Aldeota, Fortaleza/CE, CEP: 60.150-190.</p></td></tr></table>
+I - Nº do SNT: 2 11 13 CE 02
+
+II - denominação: CEMOF OFTALASE - Centro Médico Oftalmológico
+
+III - CNPJ: 03.884.399/0001-09
+
+IV - CNES: 3295311
+
+V - endereço: Rua Marcos Macedo, nº 1333, Bairro: Aldeota, Fortaleza/CE, CEP: 60.150-190.
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 2 11 17 DF 01</p></td></tr><tr><td><p>II - denominação: CBV Centro Brasileiro da Visão LTDA</p></td></tr><tr><td><p>III - CNPJ: 06.160.688/0001-53</p></td></tr><tr><td><p>IV - CNES: 3055450</p></td></tr><tr><td><p>V - endereço: SGAS QD 613 Conj A, Bloco C, Bairro: Asa Sul, Distrito Federal/DF, CEP: 70.200-730.</p></td></tr></table>
+I - Nº do SNT 2 11 17 DF 01
+
+II - denominação: CBV Centro Brasileiro da Visão LTDA
+
+III - CNPJ: 06.160.688/0001-53
+
+IV - CNES: 3055450
+
+V - endereço: SGAS QD 613 Conj A, Bloco C, Bairro: Asa Sul, Distrito Federal/DF, CEP: 70.200-730.
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 2 11 12 RJ 08</p></td></tr><tr><td><p>II - denominação: Centro de Estudos e Pesquisas Oculistas Associados - CEPOA</p></td></tr><tr><td><p>III - CNPJ: 42.161.307/0001-14</p></td></tr><tr><td><p>IV - CNES: 2270498</p></td></tr><tr><td><p>V - endereço: Rua Jornalista Orlando Dantas, nº 49, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22.231-010.</p></td></tr></table>
+I - Nº do SNT 2 11 12 RJ 08
+
+II - denominação: Centro de Estudos e Pesquisas Oculistas Associados - CEPOA
+
+III - CNPJ: 42.161.307/0001-14
+
+IV - CNES: 2270498
+
+V - endereço: Rua Jornalista Orlando Dantas, nº 49, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22.231-010.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 02 SP 85</p></td></tr><tr><td><p>II - denominação: Hospital Dia e Pronto Atendimento Unimed São José dos Campos</p></td></tr><tr><td><p>III - CNPJ: 60.214.517/0009-62</p></td></tr><tr><td><p>IV - CNES: 3199770</p></td></tr><tr><td><p>V - endereço: Rua Vilaca, nº 820, Bairro: Centro, São José dos Campos/SP, CEP: 12.210-000.</p></td></tr></table>
+I - Nº do SNT: 2 11 02 SP 85
+
+II - denominação: Hospital Dia e Pronto Atendimento Unimed São José dos Campos
+
+III - CNPJ: 60.214.517/0009-62
+
+IV - CNES: 3199770
+
+V - endereço: Rua Vilaca, nº 820, Bairro: Centro, São José dos Campos/SP, CEP: 12.210-000.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -55,7 +87,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 19 SP 05</p></td></tr><tr><td><p>II - responsável técnico: Nathalia Gonçalves Rocha, oftalmologista, CRM 151944.</p></td></tr></table>
+I - Nº do SNT: 1 11 19 SP 05
+
+II - responsável técnico: Nathalia Gonçalves Rocha, oftalmologista, CRM 151944.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -63,7 +97,19 @@ RIM: 24.08
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 15 PE 01</p></td></tr><tr><td><p>II - responsável técnico: Cassio Tamara Ribeiro, cirurgião pediátrico, CRM 15521;</p></td></tr><tr><td><p>III - membro: Paulo Sérgio Gomes Nogueira Borges, cirurgião pediátrico, CRM 11052;</p></td></tr><tr><td><p>IV - membro: Seráfico Pereira Cabral Júnior, urologista, CRM 10976;</p></td></tr><tr><td><p>V - membro: Anne Danielle Santos Soares, anestesiologista, CRM 16909;</p></td></tr><tr><td><p>VI - membro: Roberta Souza da Costa Menezes, nefrologista pediátrica, CRM 11843;</p></td></tr><tr><td><p>VII - membro: Iracy de Oliveira Araújo, nefrologista pediátrica, CRM 12014.</p></td></tr></table>
+I - Nº do SNT: 1 01 15 PE 01
+
+II - responsável técnico: Cassio Tamara Ribeiro, cirurgião pediátrico, CRM 15521;
+
+III - membro: Paulo Sérgio Gomes Nogueira Borges, cirurgião pediátrico, CRM 11052;
+
+IV - membro: Seráfico Pereira Cabral Júnior, urologista, CRM 10976;
+
+V - membro: Anne Danielle Santos Soares, anestesiologista, CRM 16909;
+
+VI - membro: Roberta Souza da Costa Menezes, nefrologista pediátrica, CRM 11843;
+
+VII - membro: Iracy de Oliveira Araújo, nefrologista pediátrica, CRM 12014.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -71,37 +117,71 @@ CÓRNEA/ESCLERA: 24.07
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 13 CE 02</p></td></tr><tr><td><p>II - responsável técnico: Marcus Emanuel Teixeira Maia, oftalmologista, CRM 6614;</p></td></tr><tr><td><p>III - membro: Francisco Nepomuceno Neto, oftalmologista, CRM 12652.</p></td></tr></table>
+I - Nº do SNT: 1 11 13 CE 02
+
+II - responsável técnico: Marcus Emanuel Teixeira Maia, oftalmologista, CRM 6614;
+
+III - membro: Francisco Nepomuceno Neto, oftalmologista, CRM 12652.
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 17 DF 02</p></td></tr><tr><td><p>II - responsável técnico: Maria Regina Catai Chalita, oftalmologista, CRM 14147;</p></td></tr><tr><td><p>III - membro: Fabiola Gaviaoli Marazoto Carvalho, oftalmologista, CRM 16451;</p></td></tr><tr><td><p>IV - membro: Adriana Cristina Gaeta de Aquino Costa, oftalmologista, CRM: 9171;</p></td></tr><tr><td><p>V - membro: Mauro Nishi, oftalmologista, CRM: 22683;</p></td></tr><tr><td><p>VI - membro: Maria Carolina Marquezan, oftalmologista, CRM: 24238.</p></td></tr></table>
+I - Nº do SNT: 1 11 17 DF 02
+
+II - responsável técnico: Maria Regina Catai Chalita, oftalmologista, CRM 14147;
+
+III - membro: Fabiola Gaviaoli Marazoto Carvalho, oftalmologista, CRM 16451;
+
+IV - membro: Adriana Cristina Gaeta de Aquino Costa, oftalmologista, CRM: 9171;
+
+V - membro: Mauro Nishi, oftalmologista, CRM: 22683;
+
+VI - membro: Maria Carolina Marquezan, oftalmologista, CRM: 24238.
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 06 MG 12</p></td></tr><tr><td><p>II - responsável técnico: Umberto Antonini Rizzuto, oftalmologista, CRM 36539.</p></td></tr></table>
+I - Nº do SNT: 1 11 06 MG 12
+
+II - responsável técnico: Umberto Antonini Rizzuto, oftalmologista, CRM 36539.
 
 MATO GROSSO DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 17 MS 02</p></td></tr><tr><td><p>II - responsável técnico: Flávia Sotolani Silva, oftalmologista, CRM 6861.</p></td></tr></table>
+I - Nº do SNT: 1 11 17 MS 02
+
+II - responsável técnico: Flávia Sotolani Silva, oftalmologista, CRM 6861.
 
 MARANHÃO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 15 MA 01</p></td></tr><tr><td><p>II - responsável técnico: Roberta Jansen de Mello Farias Guimarães, oftalmologista, CRM 3924.</p></td></tr></table>
+I - Nº do SNT: 1 11 15 MA 01
+
+II - responsável técnico: Roberta Jansen de Mello Farias Guimarães, oftalmologista, CRM 3924.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 15 SP 26</p></td></tr><tr><td><p>II - responsável técnico: Rodrigo Teixeira Santos, oftalmologista, CRM 152738;</p></td></tr><tr><td><p>III - membro: Bernardo Kaplan Moscovici, oftalmologista, CRM 120495.</p></td></tr></table>
+I - Nº do SNT: 1 11 15 SP 26
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 10 SP 14</p></td></tr><tr><td><p>II - responsável técnico: João Roberto Garcia Tardin, oftalmologista, CRM 118054.</p></td></tr></table>
+II - responsável técnico: Rodrigo Teixeira Santos, oftalmologista, CRM 152738;
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 07 SP 49</p></td></tr><tr><td><p>II - responsável técnico: Roberto Pereira Lima Junior, oftalmologista, CRM 60799.</p></td></tr></table>
+III - membro: Bernardo Kaplan Moscovici, oftalmologista, CRM 120495.
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 13 SP 15</p></td></tr><tr><td><p>II - responsável técnico: Fernanda Castro de Oliveira Dias Couto, oftalmologista, CRM 127040.</p></td></tr></table>
+I - Nº do SNT: 1 11 10 SP 14
+
+II - responsável técnico: João Roberto Garcia Tardin, oftalmologista, CRM 118054.
+
+I - Nº do SNT: 1 11 07 SP 49
+
+II - responsável técnico: Roberto Pereira Lima Junior, oftalmologista, CRM 60799.
+
+I - Nº do SNT: 1 11 13 SP 15
+
+II - responsável técnico: Fernanda Castro de Oliveira Dias Couto, oftalmologista, CRM 127040.
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 12 RJ 35</p></td></tr><tr><td><p>II - responsável técnico: Luiz Alberto Molina Mônica, oftalmologista, CRM 52257168;</p><p>III - membro: Fernando Luiz Medeiros Xavier Rodrigues, oftalmologista, CRM 52582615.</p></td></tr></table>
+I - Nº do SNT: 1 11 12 RJ 35
+
+II - responsável técnico: Luiz Alberto Molina Mônica, oftalmologista, CRM 52257168;
+
+III - membro: Fernando Luiz Medeiros Xavier Rodrigues, oftalmologista, CRM 52582615.
 
 **Art. 5°** Fica concedida renovação de autorização para realizar retirada e transplante de pele à equipe de saúde a seguir identificada:
 
@@ -109,7 +189,19 @@ PELE: 24.24
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 13 09 SP 49</p></td></tr><tr><td><p>II - responsável técnico: Jayme Adriano Farina Júnior, cirurgião plástico, CRM 68006;</p></td></tr><tr><td><p>III - membro: Luís Fernando Ungarelli, cirurgião plástico, CRM 106094;</p></td></tr><tr><td><p>IV - membro: Marcelo Félix da Silva, cirurgião plástico, CRM 86939;</p></td></tr><tr><td><p>V - membro: Carlos Eduardo Fagotti de Almeida, cirurgião plástico, CRM 79148</p></td></tr><tr><td><p>VI - membro: Cristina Marly Cunha Hetem, cirurgiã plástico, CRM 54850,</p></td></tr><tr><td><p>VII - membro: Marina Junqueira Ferreira Rosique, cirurgião plástico, CRM 112694.</p></td></tr></table>
+I - Nº do SNT: 1 13 09 SP 49
+
+II - responsável técnico: Jayme Adriano Farina Júnior, cirurgião plástico, CRM 68006;
+
+III - membro: Luís Fernando Ungarelli, cirurgião plástico, CRM 106094;
+
+IV - membro: Marcelo Félix da Silva, cirurgião plástico, CRM 86939;
+
+V - membro: Carlos Eduardo Fagotti de Almeida, cirurgião plástico, CRM 79148
+
+VI - membro: Cristina Marly Cunha Hetem, cirurgiã plástico, CRM 54850,
+
+VII - membro: Marina Junqueira Ferreira Rosique, cirurgião plástico, CRM 112694.
 
 **Art. 6º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

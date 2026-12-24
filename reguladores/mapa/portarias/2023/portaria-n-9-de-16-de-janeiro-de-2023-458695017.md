@@ -31,4 +31,13 @@ Helena Pan Rugeri
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS HABILITADOS PARA A EMISSÃO DE GUIA DE TRÂNSITO ANIMAL NO ESTADO DO RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV-RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.016609/2022-06</p></td>      <td rowspan="1" colspan="1"><p>JOSIANI CAROLINI DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>14800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.016718/2022-15</p></td>      <td rowspan="1" colspan="1"><p>MARCOS BESCHI BORGES</p></td>      <td rowspan="1" colspan="1"><p>07522</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.016931/2022-27</p></td>      <td rowspan="1" colspan="1"><p>JENIFER YASMIN AMARO WUNDER</p></td>      <td rowspan="1" colspan="1"><p>20300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.017171/2022-75</p></td>      <td rowspan="1" colspan="1"><p>DANIEL LAZZARI QUADROS</p></td>      <td rowspan="1" colspan="1"><p>08132</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.017390/2022-54</p></td>      <td rowspan="1" colspan="1"><p>MATHEUS ALEXANDRE PASINATO</p></td>      <td rowspan="1" colspan="1"><p>17076</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.018154/2022-55</p></td>      <td rowspan="1" colspan="1"><p>JÚLIA LOPES DE SOUZA NUNES</p></td>      <td rowspan="1" colspan="1"><p>20505</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.018209/2022-27</p></td>      <td rowspan="1" colspan="1"><p>JOÃO AURÉLIO NASCIMENTO TORRES</p></td>      <td rowspan="1" colspan="1"><p>03489</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21042.018415/2022-37</p></td>      <td rowspan="1" colspan="1"><p>MAILA VITÓRIA SALDANHA</p></td>      <td rowspan="1" colspan="1"><p>15536</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | NOME | CRMV-RS |
+| --- | --- | --- |
+| 21042.016609/2022-06 | JOSIANI CAROLINI DA SILVA | 14800 |
+| 21042.016718/2022-15 | MARCOS BESCHI BORGES | 07522 |
+| 21042.016931/2022-27 | JENIFER YASMIN AMARO WUNDER | 20300 |
+| 21042.017171/2022-75 | DANIEL LAZZARI QUADROS | 08132 |
+| 21042.017390/2022-54 | MATHEUS ALEXANDRE PASINATO | 17076 |
+| 21042.018154/2022-55 | JÚLIA LOPES DE SOUZA NUNES | 20505 |
+| 21042.018209/2022-27 | JOÃO AURÉLIO NASCIMENTO TORRES | 03489 |
+| 21042.018415/2022-37 | MAILA VITÓRIA SALDANHA | 15536 |

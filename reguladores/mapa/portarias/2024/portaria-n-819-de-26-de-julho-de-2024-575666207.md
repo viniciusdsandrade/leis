@@ -23,7 +23,9 @@ O SUPERINTENDENTE DE AGRICULTURA E PECUÁRIA NO ESTADO DE SÃO PAULO - SUBSTITUT
 
 EQUÍDEOS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>CRMV - SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº do processo SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>725- SP</p></td>      <td rowspan="1" colspan="1"><p>Marina Pina Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>30.112</p></td>      <td rowspan="1" colspan="1"><p>21052.003269/2024-98</p></td>     </tr>    </tbody>   </table>
+| Número | Nome | CRMV - SP nº | Nº do processo SEI |
+| --- | --- | --- | --- |
+| 725- SP | Marina Pina Ribeiro | 30.112 | 21052.003269/2024-98 |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação.
 

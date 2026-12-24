@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66380/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66380/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66380"
-sha256_texto: "5c5e846d23d7ddb6d1dcf51b01c41598d6395ece1f1c095e995b845145f33c8b"
+sha256_texto: "d07d4ac9b96dad99f80ad0b21743522bf5ce99dd9c22e1dcb953a6e25a3b5626"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CRU nº 5, de 17 de julho de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CARUARU-PE, no uso da competência de
 
 **Art. 1º** Fica concedida inscrição no Registro Especial de Bebidas Alcoólicas na qualidade de importador, nos termos da Instrução Normativa RFB n° 1.432/2013, ao estabelecimento relacionado abaixo.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>ENDEREÇO</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO  			ADMINISTRATIVO</p>  		</td>  		<td>  			<p>Nº  			DO REGSITRO ESPECIAL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>UNIÃO  			EXPORT - COMÉRCIO DE IMPORTAÇÃO E EXPORTAÇÃO  			DE ALIMENTOS LTDA</p>  		</td>  		<td>  			<p>RUA  			FERNANDO PONTES FILHO, N° 409, A, B. AGAMENOM MAGALHÃES,  			CARUARU-PE, CEP 55034-060</p>  		</td>  		<td>  			<p>17.514.752/0001-73</p>  		</td>  		<td>  			<p>10435.721636/2015-27</p>  		</td>  		<td>  			<p>04102/029</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | ENDEREÇO | CNPJ | PROCESSO ADMINISTRATIVO | Nº DO REGSITRO ESPECIAL |
+| --- | --- | --- | --- | --- |
+| UNIÃO EXPORT - COMÉRCIO DE IMPORTAÇÃO E EXPORTAÇÃO DE ALIMENTOS LTDA | RUA FERNANDO PONTES FILHO, N° 409, A, B. AGAMENOM MAGALHÃES, CARUARU-PE, CEP 55034-060 | 17.514.752/0001-73 | 10435.721636/2015-27 | 04102/029 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação.
 

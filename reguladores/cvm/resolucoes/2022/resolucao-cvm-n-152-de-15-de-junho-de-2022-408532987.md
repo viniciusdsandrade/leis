@@ -37,7 +37,16 @@ ORIENTAÇÃO TÉCNICA OCPC 07
 
 Evidenciação na Divulgação dos Relatórios Contábil-Financeiros de Propósito Geral
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÕES DA EMISSÃO DESTA ORIENTAÇÃO SOBRE A ELABORAÇÃO DAS NOTAS EXPLICATIVAS</p></td>      <td rowspan="1" colspan="1"><p>IN1 - IN7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1 - 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>3 - 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EVIDENCIAÇÃO JÁ REGULAMENTADA</p></td>      <td rowspan="1" colspan="1"><p>6 - 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Principais diretrizes gerais contidas no Pronunciamento Conceitual Básico</p></td>      <td rowspan="1" colspan="1"><p>6 - 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Principais diretrizes gerais contidas no Pronunciamento Técnico CPC 26</p></td>      <td rowspan="1" colspan="1"><p>20 - 28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Principais diretrizes gerais contidas na Lei das Sociedades por Ações</p></td>      <td rowspan="1" colspan="1"><p>29 - 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETRIZES ADICIONAIS</p></td>      <td rowspan="1" colspan="1"><p>31 - 39</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| RAZÕES DA EMISSÃO DESTA ORIENTAÇÃO SOBRE A ELABORAÇÃO DAS NOTAS EXPLICATIVAS | IN1 - IN7 |
+| OBJETIVO | 1 - 2 |
+| ALCANCE | 3 - 5 |
+| EVIDENCIAÇÃO JÁ REGULAMENTADA | 6 - 30 |
+| Principais diretrizes gerais contidas no Pronunciamento Conceitual Básico | 6 - 19 |
+| Principais diretrizes gerais contidas no Pronunciamento Técnico CPC 26 | 20 - 28 |
+| Principais diretrizes gerais contidas na Lei das Sociedades por Ações | 29 - 30 |
+| DIRETRIZES ADICIONAIS | 31 - 39 |
 
 Razões da emissão desta Orientação sobre a elaboração das notas explicativas
 

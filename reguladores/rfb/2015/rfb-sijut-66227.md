@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66227/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66227/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66227"
-sha256_texto: "f2c5abce631983aa59ee98accb4e2d3a9f26fdab7e85d4fe9e13fadf6ba6c3da"
+sha256_texto: "c6a1e5fc81b169b6587257d16f43b0ab53fd2efdd217d01e31cb7f0ebc91bf53"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 11, de 13 de julho de 2015
@@ -25,7 +25,9 @@ O Delegado da Receita Federal do Brasil em Santo Ângelo, no uso da atribuição
 
 INCLUIR no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SCHANA  			ELIAS</p>  		</td>  		<td>  			<p>002.037.400-33</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| SCHANA ELIAS | 002.037.400-33 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

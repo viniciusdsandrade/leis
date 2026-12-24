@@ -23,7 +23,12 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa SIAM Indústria de Automação e Monitoramento Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 09.405.185/0001-99, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Relé de proteção, baseado em técnica digital.</p></td><td><p>RAS.</p></td></tr><tr><td><p>Aparelho microprocessado para leitura de QR Code.</p></td><td><p>Leitor QR Code.</p></td></tr><tr><td><p>Aparelho receptor de RF para automação com tecnologia digital.</p></td><td><p>LCR USB; C003.</p></td></tr><tr><td><p>Aparelho para regulação de intensidade de iluminação elétrica microprocessado.</p></td><td><p>TRIAC.</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Relé de proteção, baseado em técnica digital. | RAS. |
+| Aparelho microprocessado para leitura de QR Code. | Leitor QR Code. |
+| Aparelho receptor de RF para automação com tecnologia digital. | LCR USB; C003. |
+| Aparelho para regulação de intensidade de iluminação elétrica microprocessado. | TRIAC. |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

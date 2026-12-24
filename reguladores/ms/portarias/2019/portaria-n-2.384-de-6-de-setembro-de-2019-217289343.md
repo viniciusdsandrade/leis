@@ -51,4 +51,9 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>210232</p></td><td><p>MA</p></td><td><p>BURITICUPU</p></td><td><p>6934242</p></td><td><p>MUNICIPAL</p></td><td><p>70.354</p></td><td><p>USA</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA</p></td><td><p>151.647,60</p></td></tr><tr><td></td><td></td><td></td><td><p>6954103</p></td><td></td><td></td><td><p>USB</p></td><td></td><td><p>137.186,40</p></td></tr><tr><td></td><td></td><td></td><td><p>6954111</p></td><td></td><td></td><td><p>USB</p></td><td></td><td><p>137.186,40</p></td></tr><tr><td><p>TOTAL</p></td><td><p>426.020,40</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 210232 | MA | BURITICUPU | 6934242 | MUNICIPAL | 70.354 | USA | 82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA | 151.647,60 |
+|  |  |  | 6954103 |  |  | USB |  | 137.186,40 |
+|  |  |  | 6954111 |  |  | USB |  | 137.186,40 |
+| TOTAL | 426.020,40 |  |  |  |  |  |  |  |

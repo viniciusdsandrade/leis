@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41396/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41396/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41396"
-sha256_texto: "281b458b8d0d2c51e55c6b67230bd7f871abdef1b6a81a8d3e0840b31d9be848"
+sha256_texto: "68732764a777ff91163f743212664f91eee6f57a92af24afd7d0747e0e12b76b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 136, de 25 de abril de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>04.179.470/0001-15</p>    </td>    <td>    <p>75.266.999/0001-14</p>    </td>    <td>    <p>86.976.875/0001-49</p>    </td>   </tr>  </table>
+| 04.179.470/0001-15 | 75.266.999/0001-14 | 86.976.875/0001-49 |
+| --- | --- | --- |

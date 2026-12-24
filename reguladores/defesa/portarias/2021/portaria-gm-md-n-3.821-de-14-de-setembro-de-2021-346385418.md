@@ -583,52 +583,103 @@ WALTER SOUZA BRAGA NETTO
 
 ## ANEXO I — CURSO DE ALTOS ESTUDOS DE POLÍTICA E ESTRATÉGIA (CAEPE)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><em>ATIVIDADES</em></p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>08OUT2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das FFAA</p></td>      <td rowspan="1" colspan="1"><p>10DEZ2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>a partir de 14JAN2022</p></td>     </tr>    </tbody>   </table>
+| *ATIVIDADES* | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | 08OUT2021 |
+| Recebimento das FFAA | 10DEZ2021 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | a partir de 14JAN2022 |
 
 ## ANEXO II — CURSO DE ALTOS ESTUDOS EM DEFESA (CAED)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>08OUT2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das FFAA</p></td>      <td rowspan="1" colspan="1"><p>13DEZ2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>a partir de 14JAN2022</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | 08OUT2021 |
+| Recebimento das FFAA | 13DEZ2021 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | a partir de 14JAN2022 |
 
 ## ANEXO III — CURSO SUPERIOR DE INTELIGÊNCIA ESTRATÉGICA (CSIE)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>10NOV2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das FFAA</p></td>      <td rowspan="1" colspan="1"><p>31JAN2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>a partir de 14FEV2022</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | 10NOV2021 |
+| Recebimento das FFAA | 31JAN2022 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | a partir de 14FEV2022 |
 
 ## ANEXO IV — CURSO DE ESTADO-MAIOR CONJUNTO (CEMC)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações militares.</p></td>      <td rowspan="1" colspan="1"><p>18DEZ2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos Militares aptos à matrícula</p></td>      <td rowspan="1" colspan="1"><p>a partir de</p><p>07FEV2022</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações militares. | 18DEZ2021 |
+| Divulgação, na página eletrônica da ESG, da relação final dos Militares aptos à matrícula | a partir de<br>07FEV2022 |
 
 ## ANEXO V — CURSO DE LOGÍSTICA E MOBILIZAÇÃO NACIONAL (CLMN)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>28ABR2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das FFAA</p></td>      <td rowspan="1" colspan="1"><p>22JUN2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>a partir de</p><p>01JUL2022</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | 28ABR2022 |
+| Recebimento das FFAA | 22JUN2022 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | a partir de<br>01JUL2022 |
 
 ## ANEXO VI — CURSO ESPECIAL DE PREPARAÇÃO PARA OFICIAIS-GENERAIS (CEPOG)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos militares.</p></td>      <td rowspan="1" colspan="1"><p>28FEV2022</p><p>30JUN2022</p><p>31OUT2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos Militares aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos militares. | 28FEV2022<br>30JUN2022<br>31OUT2022 |
+| Divulgação, na página eletrônica da ESG, da relação final dos Militares aptos à matrícula. |  |
 
 ## ANEXO VII — CURSO DE GESTÃO DE RECURSOS DE DEFESA (CGERD-SP)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>13MAIO2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das FFAA</p></td>      <td rowspan="1" colspan="1"><p>11JUL2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>a partir de 30JUL2022</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | 13MAIO2022 |
+| Recebimento das FFAA | 11JUL2022 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | a partir de 30JUL2022 |
 
 ## ANEXO VIII — CURSO DE GESTÃO DE RECURSOS DE DEFESA (CGERD-MG)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>10DEZ2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das FFAA</p></td>      <td rowspan="1" colspan="1"><p>31JAN2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>a partir de 14FEV2022</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | 10DEZ2021 |
+| Recebimento das FFAA | 31JAN2022 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | a partir de 14FEV2022 |
 
 ## ANEXO IX — CURSO DE DIREITO INTERNACIONAL DOS CONFITOS ARMADOS (CDICA)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>18NOV2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das FFAA</p></td>      <td rowspan="1" colspan="1"><p>24JAN2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>a partir de 07FEV2022</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | 18NOV2021 |
+| Recebimento das FFAA | 24JAN2022 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | a partir de 07FEV2022 |
 
 ## ANEXO X — CURSO DE ANÁLISE DE CRISES INTERNACIONAIS (CACI)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>24FEV2022</p><p>(1ª Edição)</p><p></p><p>01JUL2022</p><p>(2ª Edição)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das FFAA</p></td>      <td rowspan="1" colspan="1"><p>22ABR2022</p><p>(1ª Edição)</p><p></p><p>19AGO2022</p><p>(2ª Edição)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>a partir de 06MAI2022</p><p>(1ª Edição)</p><p></p><p>a partir de 05SET2022</p><p>(2ª Edição)</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | 24FEV2022<br>(1ª Edição)<br>01JUL2022<br>(2ª Edição) |
+| Recebimento das FFAA | 22ABR2022<br>(1ª Edição)<br>19AGO2022<br>(2ª Edição) |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | a partir de 06MAI2022<br>(1ª Edição)<br>a partir de 05SET2022<br>(2ª Edição) |
 
 ## ANEXO XI — CURSO DE DIPLOMACIA E DEFESA (CDIPLOD)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>20MAIO2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das FFAA</p></td>      <td rowspan="1" colspan="1"><p>01JUL2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>a partir de 15JUL2022</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | 20MAIO2022 |
+| Recebimento das FFAA | 01JUL2022 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | a partir de 15JUL2022 |
 
 ## ANEXO XII — CURSO DE EXTENSÃO "A DEFESA NACIONAL E O PODER LEGISLATIVO" (CDNPL)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATA-LIMITE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td>      <td rowspan="1" colspan="1"><p>03JAN2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recebimento das FFAA</p></td>      <td rowspan="1" colspan="1"><p>10MAR2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td>      <td rowspan="1" colspan="1"><p>25MAI2022</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATA-LIMITE |
+| --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | 03JAN2022 |
+| Recebimento das FFAA | 10MAR2022 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | 25MAI2022 |
 
 ## ANEXO XIII — FLUXO DE DOCUMENTOS DE RESPONSABILIDADE DA ESG E DA ACMD
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DOCUMENTOS</p></td>      <td rowspan="1" colspan="1"><p>RESPONSÁVEIS</p></td>      <td rowspan="1" colspan="1"><p>PRAZOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sugestões para os cursos/2023</p></td>      <td rowspan="1" colspan="1"><p>ACMD</p></td>      <td rowspan="1" colspan="1"><p>15ABR2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Proposta de Diretriz para 2023</p></td>      <td rowspan="1" colspan="1"><p>ESG</p></td>      <td rowspan="1" colspan="1"><p>30AGO2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Calendários e Currículos dos Cursos/2023</p></td>      <td rowspan="1" colspan="1"><p>ESG</p></td>      <td rowspan="1" colspan="1"><p>22NOV2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedidos de Cooperação de Ensino/2023</p></td>      <td rowspan="1" colspan="1"><p>ESG</p></td>      <td rowspan="1" colspan="1"><p>28OUT2022</p></td>     </tr>    </tbody>   </table>
+| DOCUMENTOS | RESPONSÁVEIS | PRAZOS |
+| --- | --- | --- |
+| Sugestões para os cursos/2023 | ACMD | 15ABR2022 |
+| Proposta de Diretriz para 2023 | ESG | 30AGO2022 |
+| Calendários e Currículos dos Cursos/2023 | ESG | 22NOV2022 |
+| Pedidos de Cooperação de Ensino/2023 | ESG | 28OUT2022 |

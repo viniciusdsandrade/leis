@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51458/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51458/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51458"
-sha256_texto: "93ea4a5deeced7e5d61cdd055dcb8e03b887ddd522776fdddbfbc1a2eea8ff94"
+sha256_texto: "efea7e2257ad13c1bbbce99f5995853cd5ac1d05a1fc4d661ea04b427a581fdd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 36, de 4 de abril de 2014
@@ -25,7 +25,16 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art.1º** - TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das entidades abaixo, conforme os artigos 22 e 39, inciso I, da Instrução Normativa RFB nº 1.183, em virtude de não terem sido localizadas em seus respectivos domicílios tributários:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO</p>    </td>    <td>    <p>INSCRIÇÃO CNPJ</p>    </td>    <td>    <p>NOME EMPRESARIAL</p>    </td>   </tr>   <tr>    <td>    <p>11707.721023/2013-43</p>    </td>    <td>    <p>33.226.531/0001-56</p>    </td>    <td>    <p>IT BAR E RESTAURANTE LTDA. - ME</p>    </td>   </tr>   <tr>    <td>    <p>18470.731376/2013-11</p>    </td>    <td>    <p>12.372.605/0001-92</p>    </td>    <td>    <p>RODRIGO AQUINO IMPÉRIO 10303986743</p>    </td>   </tr>   <tr>    <td>    <p>11707.721254/2013-57</p>    </td>    <td>    <p>05.757.351/0001-65</p>    </td>    <td>    <p>CHICO E VINI CAFÉ INTERNET LTDA. - ME</p>    </td>   </tr>   <tr>    <td>    <p>11707.721326/2013-66</p>    </td>    <td>    <p>04.755.916/0001-02</p>    </td>    <td>    <p>MICRO BOTAFOGO EDIÇÕES CULTURAIS LTDA. - EPP</p>    </td>   </tr>   <tr>    <td>    <p>10920.724171/2013-22</p>    </td>    <td>    <p>13.125.793/0001-17</p>    </td>    <td>    <p>ADEMAR FELIPE 67023770968</p>    </td>   </tr>   <tr>    <td>    <p>11707.720001/2014-47</p>    </td>    <td>    <p>33.195.983/0001-18</p>    </td>    <td>    <p>SOCIEDADE DE ENSINO ISA DE MATTOS PRATES LTDA.</p>    </td>   </tr>   <tr>    <td>    <p>11707.720071/2014-03</p>    </td>    <td>    <p>06.935.609/0001-39</p>    </td>    <td>    <p>CPM CULTURA FÍSICA LTDA.</p>    </td>   </tr>   <tr>    <td>    <p>12448.720386/2014-11</p>    </td>    <td>    <p>03.931.065/0001-49</p>    </td>    <td>    <p>INTERFLORAL    LTDA.</p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 11707.721023/2013-43 | 33.226.531/0001-56 | IT BAR E RESTAURANTE LTDA. - ME |
+| 18470.731376/2013-11 | 12.372.605/0001-92 | RODRIGO AQUINO IMPÉRIO 10303986743 |
+| 11707.721254/2013-57 | 05.757.351/0001-65 | CHICO E VINI CAFÉ INTERNET LTDA. - ME |
+| 11707.721326/2013-66 | 04.755.916/0001-02 | MICRO BOTAFOGO EDIÇÕES CULTURAIS LTDA. - EPP |
+| 10920.724171/2013-22 | 13.125.793/0001-17 | ADEMAR FELIPE 67023770968 |
+| 11707.720001/2014-47 | 33.195.983/0001-18 | SOCIEDADE DE ENSINO ISA DE MATTOS PRATES LTDA. |
+| 11707.720071/2014-03 | 06.935.609/0001-39 | CPM CULTURA FÍSICA LTDA. |
+| 12448.720386/2014-11 | 03.931.065/0001-49 | INTERFLORAL LTDA. |
 
 **Art.2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

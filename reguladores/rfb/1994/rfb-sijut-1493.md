@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1493/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1493/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1493"
-sha256_texto: "09f76af80f942598781b493e4dd1188e1e9049c458d1d2e659fdbb8c6686c84d"
+sha256_texto: "fb43f348cc2c15ebbdfeb292b4715f5946e4b22b825678f2fab5c0fb1be68472"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 30, de 2 de março de 1994
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 7, 8 e 9 de março 
 
 DIA CR$ 07/03/94 387,84 08/03/94 393,75 09/03/94 399,75
 
-<table>      <tbody>        <tr>          <td>                            DIA                     CR$             07/03/94                  387,84             08/03/94                  393,75             09/03/94                  399,75          </td>        </tr>      </tbody>    </table>
+DIA CR$ 07/03/94 387,84 08/03/94 393,75 09/03/94 399,75
 
 SÁLVIO MEDEIROS COSTA

@@ -25,7 +25,9 @@ Considerando a reunião do CDR, havida na data de 03 de dezembro de 2018,
 
 Considerando o contido na planilha abaixo,
 
-<table><tr></tr><tr><td><p>Município/UF</p></td><td><p>Projeto de</p><p>Assentamento</p></td><td><p>Valor Mínimo</p><p>PPR (R$)</p></td><td><p>Valor Aplicável Artigo 38 do Decreto 9311/18(R$)</p></td></tr><tr><td><p>Padre Bernardo/GO</p></td><td><p>Colônia</p></td><td><p>2.151,00</p></td><td><p>215,10</p></td></tr></table>
+| Município/UF | Projeto de<br>Assentamento | Valor Mínimo<br>PPR (R$) | Valor Aplicável Artigo 38 do Decreto 9311/18(R$) |
+| --- | --- | --- | --- |
+| Padre Bernardo/GO | Colônia | 2.151,00 | 215,10 |
 
 Decide, aprovar o valor conforme planilha, a qual encontra-se em consonância com o Artigo nº 38 do Decreto 9.311/2018 e Instrução Normativa 90 de 03 de abril de 2018.
 

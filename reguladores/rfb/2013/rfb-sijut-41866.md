@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41866/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41866/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41866"
-sha256_texto: "8db94928cb92e7b3d9ce6389a75937a96e2c422b08abfd1f95648d915f7dd7df"
+sha256_texto: "f2145c0fbb590f504014392b79c74b8c109c5cc5b7ce8c4a3338345c7cd7d790"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cofis nº 11, de 25 de março de 2013
@@ -25,7 +25,14 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO, no uso da atribuição que lhe confere o 
 
 **Art. 1º** Fica o estabelecimento da empresa JT International do Brasil Ltda, CNPJ 03.922.088/0001-97, autorizado a importar cigarros de acordo com as especificações descritas abaixo.
 
-<table>   <tr>    <td>    <p>1) Marca Comercial </p>    </td>    <td>    <p>Camel Blue </p>    </td>   </tr>   <tr>    <td>    <p>2) Cigarro </p>    </td>    <td>    <p>King Size 84 mm </p>    </td>   </tr>   <tr>    <td>    <p>3) Embalagem </p>    </td>    <td>    <p>Rígida (box) </p>    </td>   </tr>   <tr>    <td>    <p>4) Preço de Venda a Varejo    </p>    </td>    <td>    <p>R$ 5,75 / vintena </p>    </td>   </tr>   <tr>    <td>    <p>5) Quantidade autorizada    de vintenas </p>    </td>    <td>    <p>1.083.000 </p>    </td>   </tr>   <tr>    <td>    <p>6) Valor Unitário / Cor    dos Selos de Controle </p>    </td>    <td>    <p>R$ 0,063 / vintena - Selo    Vermelho </p>    </td>   </tr>   <tr>    <td>    <p>7) Unidade da RFB para    aquisição dos selos de controle </p>    </td>    <td>    <p>Delegacia da Receita    Federal do Brasil no Rio de Janeiro II /RJ </p>    </td>   </tr>  </table>
+| 1) Marca Comercial | Camel Blue |
+| --- | --- |
+| 2) Cigarro | King Size 84 mm |
+| 3) Embalagem | Rígida (box) |
+| 4) Preço de Venda a Varejo | R$ 5,75 / vintena |
+| 5) Quantidade autorizada de vintenas | 1.083.000 |
+| 6) Valor Unitário / Cor dos Selos de Controle | R$ 0,063 / vintena - Selo Vermelho |
+| 7) Unidade da RFB para aquisição dos selos de controle | Delegacia da Receita Federal do Brasil no Rio de Janeiro II /RJ |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

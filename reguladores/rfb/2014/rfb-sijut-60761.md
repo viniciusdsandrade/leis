@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60761/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60761/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60761"
-sha256_texto: "96eb24fd3b3dd079456144d566ac725ebda6f4bedd578bee8136ff52e05c40c2"
+sha256_texto: "1c0ad9e06ff975c903908478c6cc14a3c22dcc3527da99ce4a93aadc76001db7"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 535, de 26 de maio de 2014
@@ -25,7 +25,8 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>60.711.512/0001-98</p>  			</td>  			<td>  				<p>METALURGICA  				GEPELA LTDA</p>  			</td>  			<td>  				<p>11610.723866/2014-34</p>  			</td>  		</tr>  	</table>
+| 60.711.512/0001-98 | METALURGICA GEPELA LTDA | 11610.723866/2014-34 |
+| --- | --- | --- |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -23,7 +23,10 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE -RS, usando da c
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000, combinado com o art. 15, inciso II do Decerto nº 3.431, de 24 de abril de 2000 e art. 2, inciso II da Resolução CG/REFIS nº 09, de 12 de janeiro de 2001 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000 -, as pessoas jurídicas abaixo relacionadas no quadro abaixo, com efeitos a partir de 1º de agosto de 2019, conforme Despacho Decisório exarado no processo administrativo de nº 11080-727.506/2013-66.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CONTRIBUINTE</p></td></tr><tr><td><p>90.467.150/0001-00</p></td><td><p>H.A. COMÉRCIO DE BRINQUEDOS LTDA</p></td></tr><tr><td><p>00.102.596/0001-30</p></td><td><p>HANDLEE COMÉRCIO DE ARTIGOS ESPORTIVOS LTDA</p></td></tr></table>
+| CNPJ | CONTRIBUINTE |
+| --- | --- |
+| 90.467.150/0001-00 | H.A. COMÉRCIO DE BRINQUEDOS LTDA |
+| 00.102.596/0001-30 | HANDLEE COMÉRCIO DE ARTIGOS ESPORTIVOS LTDA |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.126643/2019-21</p></td>      <td rowspan="1" colspan="1"><p>XXX.376.962-XX</p></td>      <td rowspan="1" colspan="1"><p>LEONILSON ALVES BARBOZA</p></td>      <td rowspan="1" colspan="1"><p>1501646</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>ALTAMIRA</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- | --- |
+| 25000.126643/2019-21 | XXX.376.962-XX | LEONILSON ALVES BARBOZA | 1501646 | PA | ALTAMIRA |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.126643/2019-21</p></td>      <td rowspan="1" colspan="1"><p>XXX.376.962-XX</p></td>      <td rowspan="1" colspan="1"><p>LEONILSON ALVES BARBOZA</p></td>      <td rowspan="1" colspan="1"><p>2405641</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>BOA SAÚDE</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- | --- |
+| 25000.126643/2019-21 | XXX.376.962-XX | LEONILSON ALVES BARBOZA | 2405641 | RN | BOA SAÚDE |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

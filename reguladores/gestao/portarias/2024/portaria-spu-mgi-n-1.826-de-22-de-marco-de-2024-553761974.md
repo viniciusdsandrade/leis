@@ -21,7 +21,9 @@ O SECRETÁRIO DO PATRIMÔNIO DA UNIÃO DO MINISTÉRIO DA GESTÃO E DA INOVAÇÃO
 
 **Art. 1º** A Superintendência do Patrimônio da União em Tocantins fica autorizada a realizar os procedimentos para alienação onerosa, mediante permuta, do bem a seguir discriminado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>      <td rowspan="1" colspan="1"><p>Valor da Avaliação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Filadélfia</p></td>      <td rowspan="1" colspan="1"><p>Rua João de Abreu, Lote nº 445, Gleba Filadélfia, Fazenda Santo Antônio</p></td>      <td rowspan="1" colspan="1"><p>Terreno</p></td>      <td rowspan="1" colspan="1"><p>584,80 m²</p></td>      <td rowspan="1" colspan="1"><p>R$ 400.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Logradouro | Descrição | Área | Valor da Avaliação |
+| --- | --- | --- | --- | --- | --- |
+| TO | Filadélfia | Rua João de Abreu, Lote nº 445, Gleba Filadélfia, Fazenda Santo Antônio | Terreno | 584,80 m² | R$ 400.000,00 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

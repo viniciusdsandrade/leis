@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72974/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72974/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72974"
-sha256_texto: "2b1d20da7646e5fdb2b79ec1f8751f5a5bf4eb9943b984e40127a44d37eb21d0"
+sha256_texto: "20a0b1bd347c6725756b998b9139c9a2ea1bc49ed517f394b00c1b2b7134ad68"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 9, de 7 de abril de 2016
@@ -43,4 +43,5 @@ Relação dos CNPJ das pessoas jurídicas excluídas.
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>13.487.632/0001-73</p>  		</td>  		<td>  			<p>32.601.676/0001-27</p>  		</td>  	</tr>  </table>
+| 13.487.632/0001-73 | 32.601.676/0001-27 |
+| --- | --- |

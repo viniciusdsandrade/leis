@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65213/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65213/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65213"
-sha256_texto: "c5313cfa46990f28a9a4c54624c7d43260ee037d3ea8bd6f206d1d167837077c"
+sha256_texto: "61f4e446911e974cf6bddfc8f003c41c05d0007ad88c400a86881d5f22d7d528"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 1, de 15 de junho de 2015
@@ -27,7 +27,9 @@ A Inspetora-Chefe da Inspetoria da Receita Federal do Brasil em Curitiba/PR, nos
 
 **Artigo 2º.** Declarar ineficazes, em termos tributários, os documentos emitidos pela pessoa jurídica a partir da data informada.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>INTERESSADO</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DA INAPTIDÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ÁTILA  			PNEUS LTDA.</p>  		</td>  		<td>  			<p>10.730.338/0001-52</p>  		</td>  		<td>  			<p>15165.722800/2014-83</p>  		</td>  		<td>  			<p>01/01/2012</p>  		</td>  	</tr>  </table>
+| INTERESSADO | CNPJ | PROCESSO | DATA DA INAPTIDÃO |
+| --- | --- | --- | --- |
+| ÁTILA PNEUS LTDA. | 10.730.338/0001-52 | 15165.722800/2014-83 | 01/01/2012 |
 
 CLÁUDIA REGINA LEÃO DO N. THOMAZ
 

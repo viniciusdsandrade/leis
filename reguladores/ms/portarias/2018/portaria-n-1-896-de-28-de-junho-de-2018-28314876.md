@@ -35,7 +35,9 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir descrito, como Unidade de Assistência de Alta Complexidade em Terapia Nutricional Enteral/Parenteral:
 
-<table><tr></tr><tr><td><p>Nome fantasia/ Razão Social/Município</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>HOSPITAL VIRVI RAMOS/ASSOCIACAO CULTURAL E CIENTIFICA VIRVI RAMOS/CAXIAS DO SUL-RS</p></td><td><p>2223562</p></td><td><p>88.665.914/0001-12</p></td></tr></table>
+| Nome fantasia/ Razão Social/Município | CNES | CNPJ |
+| --- | --- | --- |
+| HOSPITAL VIRVI RAMOS/ASSOCIACAO CULTURAL E CIENTIFICA VIRVI RAMOS/CAXIAS DO SUL-RS | 2223562 | 88.665.914/0001-12 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual no montante anual de R$ 117.765,25 (cento e dezessete mil setecentos e sessenta e cinco reais e vinte e cinco centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Rio Grande do Sul e Município de Caxias do Sul.
 

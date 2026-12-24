@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58911/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58911/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58911"
-sha256_texto: "a672d71764275366503bcb95802c455228b32007a5261d405a26ab654a6816a3"
+sha256_texto: "cd5b3d0d758753a4ae4690582fdb4e9c4563dd5c41c172943adb4f4d9ec72dac"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/BHE nº 21, de 1º de dezembro de 2014
@@ -25,7 +25,9 @@ O INSPETOR - CHEFE DA RECEITA FEDERAL DO BRASIL DA INSPETORIA DA RECEITA FEDERAL
 
 **Art. 1º** - Incluídas no Registro de Ajudante de Despachante Aduaneiro a(s) seguinte(s) pessoa(s):
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF/REGISTRO</p>  		</td>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CRISTIANO  			PABLO LUCIANO DE OLIVEIRA</p>  		</td>  		<td>  			<p>016.454.096-27</p>  		</td>  		<td>  			<p>10680.724430/2014-76</p>  		</td>  	</tr>  </table>
+| NOME | CPF/REGISTRO | Nº PROCESSO |
+| --- | --- | --- |
+| CRISTIANO PABLO LUCIANO DE OLIVEIRA | 016.454.096-27 | 10680.724430/2014-76 |
 
 **Art. 2º** - O(s) interessado(s) relacionado(s) no art. 1º deverá (ão) se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudantes de Despachante Aduaneiro, por meio do Sistema CAD-ADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 06 de junho de 2012, e dos arts. 1º e 2º do Ato Declaratório Executivo Coana nº 16, de 08 de junho de 2012.
 

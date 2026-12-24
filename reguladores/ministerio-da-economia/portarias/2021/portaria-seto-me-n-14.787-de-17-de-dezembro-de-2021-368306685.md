@@ -33,7 +33,11 @@ Redução no ANEXO II DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA 
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000 Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81000 Ministério da Mulher, da Família e dos Direitos Humanos</p></td>      <td rowspan="1" colspan="1"><p>2.034</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>32.034</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Dez |
+| --- | --- |
+| 39000 Ministério da Infraestrutura | 30.000 |
+| 81000 Ministério da Mulher, da Família e dos Direitos Humanos | 2.034 |
+| Total | 32.034 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +49,9 @@ Acréscimo no ANEXO IV DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81000 Ministério da Mulher, da Família e dos Direitos Humanos</p></td>      <td rowspan="1" colspan="1"><p>372</p></td>     </tr>    </tbody>   </table>
+| Órgão | Até Dez |
+| --- | --- |
+| 81000 Ministério da Mulher, da Família e dos Direitos Humanos | 372 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -57,7 +63,9 @@ Acréscimo no ANEXO VI DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39000 Ministério da Infraestrutura</p></td>      <td rowspan="1" colspan="1"><p>30.000</p></td>     </tr>    </tbody>   </table>
+| Órgão | Até Dez |
+| --- | --- |
+| 39000 Ministério da Infraestrutura | 30.000 |
 
 1\. Exclui emendas impositivas individuais (RP6).
 
@@ -67,6 +75,8 @@ Acréscimo no ANEXO XII DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PAR
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81000 Ministério da Mulher, da Família e dos Direitos Humanos</p></td>      <td rowspan="1" colspan="1"><p>1.662</p></td>     </tr>    </tbody>   </table>
+| Órgão | Até Dez |
+| --- | --- |
+| 81000 Ministério da Mulher, da Família e dos Direitos Humanos | 1.662 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

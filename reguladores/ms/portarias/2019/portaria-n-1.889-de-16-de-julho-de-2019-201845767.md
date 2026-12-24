@@ -57,4 +57,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>Nº DE LEITOS QUALIFICADOS</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>330455</p></td><td><p>RJ</p></td><td><p>RIO DE JANEIRO</p></td><td><p>HOSPITAL MUNICIPAL PEDRO II AP 53</p></td><td><p>6995462</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO TIPO II</p></td><td><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>30</p></td><td><p>3.690.412,80</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | Nº DE LEITOS QUALIFICADOS | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330455 | RJ | RIO DE JANEIRO | HOSPITAL MUNICIPAL PEDRO II AP 53 | 6995462 | MUNICIPAL | UTI ADULTO TIPO II | 82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA | 30 | 3.690.412,80 |

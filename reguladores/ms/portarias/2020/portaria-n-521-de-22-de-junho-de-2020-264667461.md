@@ -37,9 +37,21 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital das Clinicas FAEPA Ribeirão Preto</p></td></tr><tr><td><p>II - CNPJ: 57.722.118/0001-40</p></td></tr><tr><td><p>III - CNES: 2082187</p></td></tr><tr><td><p>IV - endereço: Campus Universitário, S/N, Bairro: Monte Alegre, Ribeirão Preto/SP, CEP: 14.048-900.</p></td></tr></table>
+I - denominação: Hospital das Clinicas FAEPA Ribeirão Preto
 
-<table><tr></tr><tr><td><p>I - denominação: Fundação Dr. Amaral Carvalho - Hospital Amaral Carvalho Jaú;</p></td></tr><tr><td><p>II - CNPJ: 50.753.755/0001-35</p></td></tr><tr><td><p>III - CNES: 2083086</p></td></tr><tr><td><p>IV - Endereço: Rua Dona Silveria, nº 150, Bairro: Chac. Braz Miraglia, Jaú/SP, CEP: 17.210-080.</p></td></tr></table>
+II - CNPJ: 57.722.118/0001-40
+
+III - CNES: 2082187
+
+IV - endereço: Campus Universitário, S/N, Bairro: Monte Alegre, Ribeirão Preto/SP, CEP: 14.048-900.
+
+I - denominação: Fundação Dr. Amaral Carvalho - Hospital Amaral Carvalho Jaú;
+
+II - CNPJ: 50.753.755/0001-35
+
+III - CNES: 2083086
+
+IV - Endereço: Rua Dona Silveria, nº 150, Bairro: Chac. Braz Miraglia, Jaú/SP, CEP: 17.210-080.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica, aos estabelecimentos de saúde a seguir identificados:
 
@@ -47,11 +59,23 @@ NÍVEL D: 24.29
 
 BAHIA
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital Dom Pedro de Alcântara/Santa Casa de Misericórdia</p></td></tr><tr><td><p>II - CNPJ: 13.227.038/0001-43</p></td></tr><tr><td><p>III - CNES: 2601680</p></td></tr><tr><td><p>IV - endereço: Rua Professora Edelvira de Oliveira, n°192, Bairro: Centro, Feira de Santana/BA, CEP: 44.001-032.</p></td></tr></table>
+I - denominação: Hospital Dom Pedro de Alcântara/Santa Casa de Misericórdia
+
+II - CNPJ: 13.227.038/0001-43
+
+III - CNES: 2601680
+
+IV - endereço: Rua Professora Edelvira de Oliveira, n°192, Bairro: Centro, Feira de Santana/BA, CEP: 44.001-032.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - denominação: Instituto Dante Pazzanese de Cardiologia IDPC São Paulo</p></td></tr><tr><td><p>II - CNPJ: 53.725.560/0001-70</p></td></tr><tr><td><p>III - CNES: 2088495</p></td></tr><tr><td><p>IV - endereço: Avenida Dr. Dante Pazzanese, nº 500, Bairro: Ibirapuera, São Paulo/ SP, CEP: 04012-180.</p></td></tr></table>
+I - denominação: Instituto Dante Pazzanese de Cardiologia IDPC São Paulo
+
+II - CNPJ: 53.725.560/0001-70
+
+III - CNES: 2088495
+
+IV - endereço: Avenida Dr. Dante Pazzanese, nº 500, Bairro: Ibirapuera, São Paulo/ SP, CEP: 04012-180.
 
 **Art. 3º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

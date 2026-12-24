@@ -29,7 +29,9 @@ I - no Anexo I - item 114
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td></tr><tr><td><p>114</p></td><td><p>COOPERATIVA AGROPECUÁRIA DO VALE DO SAPUCAÍ LTDA</p></td><td><p>24.662.298/0010-54</p></td></tr></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 114 | COOPERATIVA AGROPECUÁRIA DO VALE DO SAPUCAÍ LTDA | 24.662.298/0010-54 |
 
 ";
 
@@ -39,7 +41,9 @@ II - no Anexo IV - item 6
 
 BAHIA
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td></tr><tr><td><p>6</p></td><td><p>Bryser café expORTAÇÃO E IMPORTAÇÃO LTDA</p></td><td><p>10.832.084/0002-64</p></td></tr></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 6 | Bryser café expORTAÇÃO E IMPORTAÇÃO LTDA | 10.832.084/0002-64 |
 
 ".
 

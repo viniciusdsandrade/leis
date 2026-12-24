@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51036/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51036/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51036"
-sha256_texto: "839687026a61b79ddeb0bfd4ee79c5a1f6a866dbbe580378ae8482ad36f4ffe4"
+sha256_texto: "73fc833f7df0821325d0da1a7abd420f1f2b37a68f4a25a39061c49e192b004b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 56, de 20 de março de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>Empresa:</p>  				</td>  				<td>  					<p>CNPJ  					nº:</p>  				</td>  				<td>  					<p>Processo:</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>PLANFOTO  					DISTRIBUIDORA DE MATERIAIS FOTOGRÁFICOS LTDA.</p>  				</td>  				<td>  					<p>55.823.926/0001-79</p>  				</td>  				<td>  					<p>19515.720012/2014-96</p>  				</td>  			</tr>  		</table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| PLANFOTO DISTRIBUIDORA DE MATERIAIS FOTOGRÁFICOS LTDA. | 55.823.926/0001-79 | 19515.720012/2014-96 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 5, de 22 de janeiro de 2014, publicado no DOU nº 19, de 28 de janeiro de 2014, pág. 76, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

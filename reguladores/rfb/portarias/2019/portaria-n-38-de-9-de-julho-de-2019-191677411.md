@@ -31,4 +31,6 @@ APARECIDO XAVIER DE FRANÇA
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>META</p></td><td><p>RESULTADO</p></td></tr><tr><td><p>REALIZAR AUDITORIA INTERNA</p></td><td><p>1,15</p></td><td><p>1,22</p></td></tr></table>
+| ATIVIDADE | META | RESULTADO |
+| --- | --- | --- |
+| REALIZAR AUDITORIA INTERNA | 1,15 | 1,22 |

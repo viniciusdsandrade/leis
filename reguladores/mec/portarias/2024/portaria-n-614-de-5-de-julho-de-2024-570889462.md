@@ -31,120 +31,796 @@ CLASSE "C"
 
 Cargo: 201 - Assistente de Alunos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Amara Tavares Da Costa</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Palloni Luiz Quinto De Souza</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Jéssica Oliveira Da Cunha</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>SamillyKarolyne Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>86.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Silvia Lorena Fiscina Leal</p></td>      <td rowspan="1" colspan="1"><p>86.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>André Luís Lameira Da Silva</p></td>      <td rowspan="1" colspan="1"><p>86.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Palloni Luiz Quinto De Souza</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Fabiano Gonçalves Ferreira</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Amara Tavares Da Costa</td><td>90.00</td></tr>
+<tr><td>2º</td><td>Palloni Luiz Quinto De Souza</td><td>90.00</td></tr>
+<tr><td>3º</td><td>Jéssica Oliveira Da Cunha</td><td>87.00</td></tr>
+<tr><td>4º</td><td>SamillyKarolyne Dos Santos</td><td>86.00</td></tr>
+<tr><td>5º</td><td>Silvia Lorena Fiscina Leal</td><td>86.00</td></tr>
+<tr><td>6º</td><td>André Luís Lameira Da Silva</td><td>86.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Palloni Luiz Quinto De Souza</td><td>90.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Fabiano Gonçalves Ferreira</td><td>71.00</td></tr>
+</table>
 
 CLASSE "D"
 
 Cargo: 301 - Assistente em Administração
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Bianca Dias Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>96.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Karine Nascimento Gouveia De Jesus</p></td>      <td rowspan="1" colspan="1"><p>95.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Gabrielle Menezes De Freitas Previtalli</p></td>      <td rowspan="1" colspan="1"><p>94.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Ellen Raquel Lima Santana</p></td>      <td rowspan="1" colspan="1"><p>94.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>José Rodrigues Dos Santos Neto</p></td>      <td rowspan="1" colspan="1"><p>94.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Priscila Reis Dos Santos Gonçalves</p></td>      <td rowspan="1" colspan="1"><p>94.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Gustavo Nascimento Alves</p></td>      <td rowspan="1" colspan="1"><p>93.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>John Kennedy Da Conceição De Santana</p></td>      <td rowspan="1" colspan="1"><p>93.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Nayla Andrade Do Nascimento</p></td>      <td rowspan="1" colspan="1"><p>93.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p>Everton Silva Santos</p></td>      <td rowspan="1" colspan="1"><p>93.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11º</p></td>      <td rowspan="1" colspan="1"><p>Israel Esmeraldo Freitas Da Silva</p></td>      <td rowspan="1" colspan="1"><p>93.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12º</p></td>      <td rowspan="1" colspan="1"><p>João Victor Carvalho Simões</p></td>      <td rowspan="1" colspan="1"><p>93.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13º</p></td>      <td rowspan="1" colspan="1"><p>Yves Vieira Fontes Dantas</p></td>      <td rowspan="1" colspan="1"><p>93.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14º</p></td>      <td rowspan="1" colspan="1"><p>Laianne Plácido Gonçalves</p></td>      <td rowspan="1" colspan="1"><p>92.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Gomes Galvao Da Silva</p></td>      <td rowspan="1" colspan="1"><p>92.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16º</p></td>      <td rowspan="1" colspan="1"><p>Ezaú Felipe De Menezes Costa</p></td>      <td rowspan="1" colspan="1"><p>92.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17º</p></td>      <td rowspan="1" colspan="1"><p>Elvis Evangelista Leal</p></td>      <td rowspan="1" colspan="1"><p>92.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18º</p></td>      <td rowspan="1" colspan="1"><p>Lorena Santos Santana</p></td>      <td rowspan="1" colspan="1"><p>92.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19º</p></td>      <td rowspan="1" colspan="1"><p>José Emílio De Jesus Júnior</p></td>      <td rowspan="1" colspan="1"><p>92.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20º</p></td>      <td rowspan="1" colspan="1"><p>Wesley Medeiros Santos</p></td>      <td rowspan="1" colspan="1"><p>92.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21º</p></td>      <td rowspan="1" colspan="1"><p>Jennifer Stefany De Oliveira Santos</p></td>      <td rowspan="1" colspan="1"><p>92.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22º</p></td>      <td rowspan="1" colspan="1"><p>Gabriela Andrade Oliveira</p></td>      <td rowspan="1" colspan="1"><p>92.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23º</p></td>      <td rowspan="1" colspan="1"><p>Gabriel Carvalho Oliveira</p></td>      <td rowspan="1" colspan="1"><p>92.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24º</p></td>      <td rowspan="1" colspan="1"><p>Diego Da Silva Nascimento</p></td>      <td rowspan="1" colspan="1"><p>92.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25º</p></td>      <td rowspan="1" colspan="1"><p>Larissa Duany Albuquerque Lima</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26º</p></td>      <td rowspan="1" colspan="1"><p>Christophe De Fru</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27º</p></td>      <td rowspan="1" colspan="1"><p>Larissa Amaral Santos</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28º</p></td>      <td rowspan="1" colspan="1"><p>José Luan Santana Cruz Silva</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29º</p></td>      <td rowspan="1" colspan="1"><p>Debora Conceição Santos Cruz</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30º</p></td>      <td rowspan="1" colspan="1"><p>AlaineGalvao Passos</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31º</p></td>      <td rowspan="1" colspan="1"><p>Therla Caroline De Queiroz Santana</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32º</p></td>      <td rowspan="1" colspan="1"><p>Gerimar De Souza Farias Segundo</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33º</p></td>      <td rowspan="1" colspan="1"><p>Evelan Xavier Santos Júnior</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34º</p></td>      <td rowspan="1" colspan="1"><p>Matheus Alves Silviano</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35º</p></td>      <td rowspan="1" colspan="1"><p>Natalia Ferreira Souza</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36º</p></td>      <td rowspan="1" colspan="1"><p>Evesson Da Rocha Santos</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37º</p></td>      <td rowspan="1" colspan="1"><p>Cynthia Raynna Santos De Brito</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38º</p></td>      <td rowspan="1" colspan="1"><p>Jhonnatan Do Nascimento De Jesus</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39º</p></td>      <td rowspan="1" colspan="1"><p>Anelize De Oliveira Santos</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40º</p></td>      <td rowspan="1" colspan="1"><p>Klarissa Freitas Silva Da Costa</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41º</p></td>      <td rowspan="1" colspan="1"><p>Kenny Talysson Dos Santos Hora</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42º</p></td>      <td rowspan="1" colspan="1"><p>IslaLaiane Santos De Oliveira</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43º</p></td>      <td rowspan="1" colspan="1"><p>João Victor Freitas Barros Correia</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44º</p></td>      <td rowspan="1" colspan="1"><p>Maria Edivânia Santana De Brito</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45º</p></td>      <td rowspan="1" colspan="1"><p>Ilayne Santos Nascimento</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46º</p></td>      <td rowspan="1" colspan="1"><p>Sara Isabel De Souza Leite</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47º</p></td>      <td rowspan="1" colspan="1"><p>Delmo Artur Dos Santos Junior</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48º</p></td>      <td rowspan="1" colspan="1"><p>Antônio Lucas Brandão Santos</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49º</p></td>      <td rowspan="1" colspan="1"><p>Rafael Palmyery Moura Goveia</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50º</p></td>      <td rowspan="1" colspan="1"><p>Danilo Pereira Santos</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51º</p></td>      <td rowspan="1" colspan="1"><p>Luciana Oliveira Resende</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52º</p></td>      <td rowspan="1" colspan="1"><p>Leonardo De Oliveira Teles</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53º</p></td>      <td rowspan="1" colspan="1"><p>Thuany Coelho Guerra</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54º</p></td>      <td rowspan="1" colspan="1"><p>Larissa Fonseca Santos</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Diego Da Silva Nascimento</p></td>      <td rowspan="1" colspan="1"><p>92.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Debora Conceição Santos Cruz</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Therla Caroline De Queiroz Santana</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Anelize De Oliveira Santos</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Kenny Talysson Dos Santos Hora</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Ilayne Santos Nascimento</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Sara Isabel De Souza Leite</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Liziany Cerqueira Santos</p></td>      <td rowspan="1" colspan="1"><p>88.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Jorge Levy Silva Andrade</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Oliveira Santos</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11º</p></td>      <td rowspan="1" colspan="1"><p>Victória Maria Santos Cardoso Souza</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12º</p></td>      <td rowspan="1" colspan="1"><p>Beatriz Paula Moreira Da Silva</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13º</p></td>      <td rowspan="1" colspan="1"><p>Paula Carolyne Dos Santos Bomfim</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14º</p></td>      <td rowspan="1" colspan="1"><p>Matheus Benttenmuller Siqueira De Andrade</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15º</p></td>      <td rowspan="1" colspan="1"><p>Ricardo De Jesus Santos</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Vitor Costa Oliveira</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Mário José Pereira Da Silva Soares</p></td>      <td rowspan="1" colspan="1"><p>80.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Cassio Henrique Andrade</p></td>      <td rowspan="1" colspan="1"><p>79.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Max Antonio De Oliveira</p></td>      <td rowspan="1" colspan="1"><p>79.00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Bianca Dias Dos Santos</td><td>96.00</td></tr>
+<tr><td>2º</td><td>Karine Nascimento Gouveia De Jesus</td><td>95.00</td></tr>
+<tr><td>3º</td><td>Gabrielle Menezes De Freitas Previtalli</td><td>94.00</td></tr>
+<tr><td>4º</td><td>Ellen Raquel Lima Santana</td><td>94.00</td></tr>
+<tr><td>5º</td><td>José Rodrigues Dos Santos Neto</td><td>94.00</td></tr>
+<tr><td>6º</td><td>Priscila Reis Dos Santos Gonçalves</td><td>94.00</td></tr>
+<tr><td>7º</td><td>Gustavo Nascimento Alves</td><td>93.00</td></tr>
+<tr><td>8º</td><td>John Kennedy Da Conceição De Santana</td><td>93.00</td></tr>
+<tr><td>9º</td><td>Nayla Andrade Do Nascimento</td><td>93.00</td></tr>
+<tr><td>10º</td><td>Everton Silva Santos</td><td>93.00</td></tr>
+<tr><td>11º</td><td>Israel Esmeraldo Freitas Da Silva</td><td>93.00</td></tr>
+<tr><td>12º</td><td>João Victor Carvalho Simões</td><td>93.00</td></tr>
+<tr><td>13º</td><td>Yves Vieira Fontes Dantas</td><td>93.00</td></tr>
+<tr><td>14º</td><td>Laianne Plácido Gonçalves</td><td>92.00</td></tr>
+<tr><td>15º</td><td>Lucas Gomes Galvao Da Silva</td><td>92.00</td></tr>
+<tr><td>16º</td><td>Ezaú Felipe De Menezes Costa</td><td>92.00</td></tr>
+<tr><td>17º</td><td>Elvis Evangelista Leal</td><td>92.00</td></tr>
+<tr><td>18º</td><td>Lorena Santos Santana</td><td>92.00</td></tr>
+<tr><td>19º</td><td>José Emílio De Jesus Júnior</td><td>92.00</td></tr>
+<tr><td>20º</td><td>Wesley Medeiros Santos</td><td>92.00</td></tr>
+<tr><td>21º</td><td>Jennifer Stefany De Oliveira Santos</td><td>92.00</td></tr>
+<tr><td>22º</td><td>Gabriela Andrade Oliveira</td><td>92.00</td></tr>
+<tr><td>23º</td><td>Gabriel Carvalho Oliveira</td><td>92.00</td></tr>
+<tr><td>24º</td><td>Diego Da Silva Nascimento</td><td>92.00</td></tr>
+<tr><td>25º</td><td>Larissa Duany Albuquerque Lima</td><td>91.00</td></tr>
+<tr><td>26º</td><td>Christophe De Fru</td><td>91.00</td></tr>
+<tr><td>27º</td><td>Larissa Amaral Santos</td><td>91.00</td></tr>
+<tr><td>28º</td><td>José Luan Santana Cruz Silva</td><td>91.00</td></tr>
+<tr><td>29º</td><td>Debora Conceição Santos Cruz</td><td>91.00</td></tr>
+<tr><td>30º</td><td>AlaineGalvao Passos</td><td>91.00</td></tr>
+<tr><td>31º</td><td>Therla Caroline De Queiroz Santana</td><td>91.00</td></tr>
+<tr><td>32º</td><td>Gerimar De Souza Farias Segundo</td><td>91.00</td></tr>
+<tr><td>33º</td><td>Evelan Xavier Santos Júnior</td><td>91.00</td></tr>
+<tr><td>34º</td><td>Matheus Alves Silviano</td><td>91.00</td></tr>
+<tr><td>35º</td><td>Natalia Ferreira Souza</td><td>91.00</td></tr>
+<tr><td>36º</td><td>Evesson Da Rocha Santos</td><td>91.00</td></tr>
+<tr><td>37º</td><td>Cynthia Raynna Santos De Brito</td><td>90.00</td></tr>
+<tr><td>38º</td><td>Jhonnatan Do Nascimento De Jesus</td><td>90.00</td></tr>
+<tr><td>39º</td><td>Anelize De Oliveira Santos</td><td>90.00</td></tr>
+<tr><td>40º</td><td>Klarissa Freitas Silva Da Costa</td><td>90.00</td></tr>
+<tr><td>41º</td><td>Kenny Talysson Dos Santos Hora</td><td>90.00</td></tr>
+<tr><td>42º</td><td>IslaLaiane Santos De Oliveira</td><td>90.00</td></tr>
+<tr><td>43º</td><td>João Victor Freitas Barros Correia</td><td>90.00</td></tr>
+<tr><td>44º</td><td>Maria Edivânia Santana De Brito</td><td>90.00</td></tr>
+<tr><td>45º</td><td>Ilayne Santos Nascimento</td><td>90.00</td></tr>
+<tr><td>46º</td><td>Sara Isabel De Souza Leite</td><td>90.00</td></tr>
+<tr><td>47º</td><td>Delmo Artur Dos Santos Junior</td><td>90.00</td></tr>
+<tr><td>48º</td><td>Antônio Lucas Brandão Santos</td><td>90.00</td></tr>
+<tr><td>49º</td><td>Rafael Palmyery Moura Goveia</td><td>90.00</td></tr>
+<tr><td>50º</td><td>Danilo Pereira Santos</td><td>90.00</td></tr>
+<tr><td>51º</td><td>Luciana Oliveira Resende</td><td>90.00</td></tr>
+<tr><td>52º</td><td>Leonardo De Oliveira Teles</td><td>90.00</td></tr>
+<tr><td>53º</td><td>Thuany Coelho Guerra</td><td>90.00</td></tr>
+<tr><td>54º</td><td>Larissa Fonseca Santos</td><td>90.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Diego Da Silva Nascimento</td><td>92.00</td></tr>
+<tr><td>2º</td><td>Debora Conceição Santos Cruz</td><td>91.00</td></tr>
+<tr><td>3º</td><td>Therla Caroline De Queiroz Santana</td><td>91.00</td></tr>
+<tr><td>4º</td><td>Anelize De Oliveira Santos</td><td>90.00</td></tr>
+<tr><td>5º</td><td>Kenny Talysson Dos Santos Hora</td><td>90.00</td></tr>
+<tr><td>6º</td><td>Ilayne Santos Nascimento</td><td>90.00</td></tr>
+<tr><td>7º</td><td>Sara Isabel De Souza Leite</td><td>90.00</td></tr>
+<tr><td>8º</td><td>Liziany Cerqueira Santos</td><td>88.00</td></tr>
+<tr><td>9º</td><td>Jorge Levy Silva Andrade</td><td>87.00</td></tr>
+<tr><td>10º</td><td>Daniel Oliveira Santos</td><td>87.00</td></tr>
+<tr><td>11º</td><td>Victória Maria Santos Cardoso Souza</td><td>87.00</td></tr>
+<tr><td>12º</td><td>Beatriz Paula Moreira Da Silva</td><td>87.00</td></tr>
+<tr><td>13º</td><td>Paula Carolyne Dos Santos Bomfim</td><td>87.00</td></tr>
+<tr><td>14º</td><td>Matheus Benttenmuller Siqueira De Andrade</td><td>87.00</td></tr>
+<tr><td>15º</td><td>Ricardo De Jesus Santos</td><td>87.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Vitor Costa Oliveira</td><td>82.00</td></tr>
+<tr><td>2º</td><td>Mário José Pereira Da Silva Soares</td><td>80.00</td></tr>
+<tr><td>3º</td><td>Cassio Henrique Andrade</td><td>79.00</td></tr>
+<tr><td>4º</td><td>Max Antonio De Oliveira</td><td>79.00</td></tr>
+</table>
 
 Cargo: 302 - Técnico de Laboratório / Área: Química
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Charlene Regina Santos Matos</p></td>      <td rowspan="1" colspan="1"><p>95.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Raphael Amancio De Jesus</p></td>      <td rowspan="1" colspan="1"><p>95.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Gabriella Melo Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>94.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Jeferson Alves De Alcantara</p></td>      <td rowspan="1" colspan="1"><p>92.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Victor Alberto Oliveira Pereira</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Débora Santos Silva Bezerra</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Kaiany Dina Amorim Ferreira</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Ana Karolina De Goes Pinto Aragão</p></td>      <td rowspan="1" colspan="1"><p>89.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Thales César Xavier Hilário</p></td>      <td rowspan="1" colspan="1"><p>89.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p>Laryssa Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>88.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11º</p></td>      <td rowspan="1" colspan="1"><p>Hannah Barbara Batista Barreto</p></td>      <td rowspan="1" colspan="1"><p>88.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12º</p></td>      <td rowspan="1" colspan="1"><p>Tarcisio Martins Santos</p></td>      <td rowspan="1" colspan="1"><p>86.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13º</p></td>      <td rowspan="1" colspan="1"><p>Jose Eudes Lima Santos</p></td>      <td rowspan="1" colspan="1"><p>86.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Thales César Xavier Hilário</p></td>      <td rowspan="1" colspan="1"><p>89.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Tarcisio Martins Santos</p></td>      <td rowspan="1" colspan="1"><p>86.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Wenes Ramos Da Silva</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Charlene Regina Santos Matos</td><td>95.00</td></tr>
+<tr><td>2º</td><td>Raphael Amancio De Jesus</td><td>95.00</td></tr>
+<tr><td>3º</td><td>Gabriella Melo Dos Santos</td><td>94.00</td></tr>
+<tr><td>4º</td><td>Jeferson Alves De Alcantara</td><td>92.00</td></tr>
+<tr><td>5º</td><td>Victor Alberto Oliveira Pereira</td><td>91.00</td></tr>
+<tr><td>6º</td><td>Débora Santos Silva Bezerra</td><td>91.00</td></tr>
+<tr><td>7º</td><td>Kaiany Dina Amorim Ferreira</td><td>90.00</td></tr>
+<tr><td>8º</td><td>Ana Karolina De Goes Pinto Aragão</td><td>89.00</td></tr>
+<tr><td>9º</td><td>Thales César Xavier Hilário</td><td>89.00</td></tr>
+<tr><td>10º</td><td>Laryssa Dos Santos</td><td>88.00</td></tr>
+<tr><td>11º</td><td>Hannah Barbara Batista Barreto</td><td>88.00</td></tr>
+<tr><td>12º</td><td>Tarcisio Martins Santos</td><td>86.00</td></tr>
+<tr><td>13º</td><td>Jose Eudes Lima Santos</td><td>86.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Thales César Xavier Hilário</td><td>89.00</td></tr>
+<tr><td>2º</td><td>Tarcisio Martins Santos</td><td>86.00</td></tr>
+<tr><td>3º</td><td>Wenes Ramos Da Silva</td><td>85.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 303 - Técnico de Laboratório / Área: Biologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Ana Márjory Paiva Sousa</p></td>      <td rowspan="1" colspan="1"><p>80.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Maria Emilia Santos Soares</p></td>      <td rowspan="1" colspan="1"><p>78.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Amintas Figueiredo Lira</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Sotero Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Giclécio Santos Timóteo</p></td>      <td rowspan="1" colspan="1"><p>76.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Cléverton De Oliveira Mendonça</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Laiza De Oliveira Pessoa</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Ariel De Souza Graça</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>RannaHeidy Santos Bezerra</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p>Lara Pugliesi De Matos</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Sotero Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Ariel De Souza Graça</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Ana Márjory Paiva Sousa</td><td>80.00</td></tr>
+<tr><td>2º</td><td>Maria Emilia Santos Soares</td><td>78.00</td></tr>
+<tr><td>3º</td><td>Amintas Figueiredo Lira</td><td>77.00</td></tr>
+<tr><td>4º</td><td>Daniel Sotero Dos Santos</td><td>77.00</td></tr>
+<tr><td>5º</td><td>Giclécio Santos Timóteo</td><td>76.00</td></tr>
+<tr><td>6º</td><td>Cléverton De Oliveira Mendonça</td><td>75.00</td></tr>
+<tr><td>7º</td><td>Laiza De Oliveira Pessoa</td><td>74.00</td></tr>
+<tr><td>8º</td><td>Ariel De Souza Graça</td><td>73.00</td></tr>
+<tr><td>9º</td><td>RannaHeidy Santos Bezerra</td><td>71.00</td></tr>
+<tr><td>10º</td><td>Lara Pugliesi De Matos</td><td>71.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Daniel Sotero Dos Santos</td><td>77.00</td></tr>
+<tr><td>2º</td><td>Ariel De Souza Graça</td><td>73.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 304 - Técnico em Contabilidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Milica Gomes Dos Santos Neta</p></td>      <td rowspan="1" colspan="1"><p>89.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Felipe Vieira Viana</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Ediran Rabelo De Almeida</p></td>      <td rowspan="1" colspan="1"><p>79.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Wesley Sousa Teixeira</p></td>      <td rowspan="1" colspan="1"><p>76.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Filipe Nascimento Messias</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Milica Gomes Dos Santos Neta</td><td>89.00</td></tr>
+<tr><td>2º</td><td>Felipe Vieira Viana</td><td>82.00</td></tr>
+<tr><td>3º</td><td>Ediran Rabelo De Almeida</td><td>79.00</td></tr>
+<tr><td>4º</td><td>Wesley Sousa Teixeira</td><td>76.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Filipe Nascimento Messias</td><td>75.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 305 - Técnico em Farmácia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Maraiza Alves De Oliveira</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Henrique Francisco De Almeida</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Igor Fabricio Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>78.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo Silva De Andrade</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Laranda De Carvalho Nascimento</p></td>      <td rowspan="1" colspan="1"><p>68.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Nicole Menezes Pinto</p></td>      <td rowspan="1" colspan="1"><p>68.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Igor Fabricio Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>78.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Maraiza Alves De Oliveira</td><td>91.00</td></tr>
+<tr><td>2º</td><td>Henrique Francisco De Almeida</td><td>87.00</td></tr>
+<tr><td>3º</td><td>Igor Fabricio Dos Santos</td><td>78.00</td></tr>
+<tr><td>4º</td><td>Rodrigo Silva De Andrade</td><td>73.00</td></tr>
+<tr><td>5º</td><td>Laranda De Carvalho Nascimento</td><td>68.00</td></tr>
+<tr><td>6º</td><td>Nicole Menezes Pinto</td><td>68.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Igor Fabricio Dos Santos</td><td>78.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 306 - Técnico em Radiologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Kaline Oliveira Ursulino</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Saulo Augusto Andrade Malaquias</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MichaellEnio Lima De Oliveira</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Camila Fernandes Lima</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Lenon Guedes Castro</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>José Márcio Da Silva</p></td>      <td rowspan="1" colspan="1"><p>81.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Yuri Santos Bacelar</p></td>      <td rowspan="1" colspan="1"><p>80.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Andrade Nascimento</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>William Kalil Ramos Brito</p></td>      <td rowspan="1" colspan="1"><p>76.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Kaline Oliveira Ursulino</td><td>90.00</td></tr>
+<tr><td>2º</td><td>Saulo Augusto Andrade Malaquias</td><td>85.00</td></tr>
+<tr><td>3º</td><td>MichaellEnio Lima De Oliveira</td><td>84.00</td></tr>
+<tr><td>4º</td><td>Camila Fernandes Lima</td><td>84.00</td></tr>
+<tr><td>5º</td><td>Lenon Guedes Castro</td><td>84.00</td></tr>
+<tr><td>6º</td><td>José Márcio Da Silva</td><td>81.00</td></tr>
+<tr><td>7º</td><td>Yuri Santos Bacelar</td><td>80.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Lucas Andrade Nascimento</td><td>77.00</td></tr>
+<tr><td>2º</td><td>William Kalil Ramos Brito</td><td>76.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 307 - Técnico em Tecnologia da Informação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Fábio Santos De Mendonça</p></td>      <td rowspan="1" colspan="1"><p>95.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>José Maurílio Da Silva Júnior</p></td>      <td rowspan="1" colspan="1"><p>94.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Carlos Eduardo Santana Santos</p></td>      <td rowspan="1" colspan="1"><p>94.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Lucas Renato Aragão Silva</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Tony Frankley Marques</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Jose Nilton Dos Santos Oliveira</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Uenio Oliveira De Santana</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Luiz Henrique De Souza Bressane</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Vivian Leticia Chaves De Novais</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Henrique Nogueira Dantas</p></td>      <td rowspan="1" colspan="1"><p>86.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11º</p></td>      <td rowspan="1" colspan="1"><p>Néllida Freire Viana</p></td>      <td rowspan="1" colspan="1"><p>86.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12º</p></td>      <td rowspan="1" colspan="1"><p>Valter Luiz Fonseca De Faria Junior</p></td>      <td rowspan="1" colspan="1"><p>86.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13º</p></td>      <td rowspan="1" colspan="1"><p>Carlos Eduardo Oliveira Alves</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14º</p></td>      <td rowspan="1" colspan="1"><p>Luiz Jacson Lemos De Carvalho Júnior</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15º</p></td>      <td rowspan="1" colspan="1"><p>WilamisMicael De AraujoAviz</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16º</p></td>      <td rowspan="1" colspan="1"><p>Vinícius Thadeu De Santana Cruz</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17º</p></td>      <td rowspan="1" colspan="1"><p>Cléber Da Silva Conceição</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18º</p></td>      <td rowspan="1" colspan="1"><p>Márcio Santos Carvalho</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19º</p></td>      <td rowspan="1" colspan="1"><p>Gabriel Delgado Schütz Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20º</p></td>      <td rowspan="1" colspan="1"><p>João Fernandes Santos Filho</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21º</p></td>      <td rowspan="1" colspan="1"><p>Jose Hernandes Da Conceicao Junior</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22º</p></td>      <td rowspan="1" colspan="1"><p>Anderson José Lima De Moraes</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23º</p></td>      <td rowspan="1" colspan="1"><p>Bruno Nunes Barreto</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24º</p></td>      <td rowspan="1" colspan="1"><p>Leonardo Henrique Da Rocha Araujo</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25º</p></td>      <td rowspan="1" colspan="1"><p>José Davi Correia Passos</p></td>      <td rowspan="1" colspan="1"><p>81.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Rodrigo Ferreira Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>81.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27º</p></td>      <td rowspan="1" colspan="1"><p>Alisson Martins Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>81.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28º</p></td>      <td rowspan="1" colspan="1"><p>Vinicius Nelson Lago Silva</p></td>      <td rowspan="1" colspan="1"><p>81.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29º</p></td>      <td rowspan="1" colspan="1"><p>Claudenildo Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>80.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30º</p></td>      <td rowspan="1" colspan="1"><p>José Marcos Sacramento Filho</p></td>      <td rowspan="1" colspan="1"><p>80.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31º</p></td>      <td rowspan="1" colspan="1"><p>Micael Veríssimo Guimarães Garófalo Araújo</p></td>      <td rowspan="1" colspan="1"><p>80.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32º</p></td>      <td rowspan="1" colspan="1"><p>Gabriel De Moura Soares Costa</p></td>      <td rowspan="1" colspan="1"><p>80.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33º</p></td>      <td rowspan="1" colspan="1"><p>Valfran Dos Santos Junior</p></td>      <td rowspan="1" colspan="1"><p>80.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34º</p></td>      <td rowspan="1" colspan="1"><p>Marcos José Oliveira Dos Santos Filho</p></td>      <td rowspan="1" colspan="1"><p>80.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35º</p></td>      <td rowspan="1" colspan="1"><p>Rafael Souza Santos</p></td>      <td rowspan="1" colspan="1"><p>80.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Jose Hernandes Da Conceicao Junior</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Rodrigo Ferreira Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>81.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Angelo Hamilton Santos Oliveira</p></td>      <td rowspan="1" colspan="1"><p>78.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Luis Inácio Cunha Guedes</p></td>      <td rowspan="1" colspan="1"><p>78.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Henrique Monteiro Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>76.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Jéssica Rodrigues De Jesus</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Luiz Edmundo Oliveira Junior</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Geovane Santos Rocha</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Marcos Paulo De Oliveira Nascimento</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Oliver MiyarUgarte</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Dausley Batista Prata</p></td>      <td rowspan="1" colspan="1"><p>62.00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Fábio Santos De Mendonça</td><td>95.00</td></tr>
+<tr><td>2º</td><td>José Maurílio Da Silva Júnior</td><td>94.00</td></tr>
+<tr><td>3º</td><td>Carlos Eduardo Santana Santos</td><td>94.00</td></tr>
+<tr><td>4º</td><td>Lucas Renato Aragão Silva</td><td>91.00</td></tr>
+<tr><td>5º</td><td>Tony Frankley Marques</td><td>91.00</td></tr>
+<tr><td>6º</td><td>Jose Nilton Dos Santos Oliveira</td><td>91.00</td></tr>
+<tr><td>7º</td><td>Uenio Oliveira De Santana</td><td>90.00</td></tr>
+<tr><td>8º</td><td>Luiz Henrique De Souza Bressane</td><td>87.00</td></tr>
+<tr><td>9º</td><td>Vivian Leticia Chaves De Novais</td><td>87.00</td></tr>
+<tr><td>10º</td><td>Daniel Henrique Nogueira Dantas</td><td>86.00</td></tr>
+<tr><td>11º</td><td>Néllida Freire Viana</td><td>86.00</td></tr>
+<tr><td>12º</td><td>Valter Luiz Fonseca De Faria Junior</td><td>86.00</td></tr>
+<tr><td>13º</td><td>Carlos Eduardo Oliveira Alves</td><td>85.00</td></tr>
+<tr><td>14º</td><td>Luiz Jacson Lemos De Carvalho Júnior</td><td>85.00</td></tr>
+<tr><td>15º</td><td>WilamisMicael De AraujoAviz</td><td>85.00</td></tr>
+<tr><td>16º</td><td>Vinícius Thadeu De Santana Cruz</td><td>85.00</td></tr>
+<tr><td>17º</td><td>Cléber Da Silva Conceição</td><td>84.00</td></tr>
+<tr><td>18º</td><td>Márcio Santos Carvalho</td><td>84.00</td></tr>
+<tr><td>19º</td><td>Gabriel Delgado Schütz Dos Santos</td><td>83.00</td></tr>
+<tr><td>20º</td><td>João Fernandes Santos Filho</td><td>83.00</td></tr>
+<tr><td>21º</td><td>Jose Hernandes Da Conceicao Junior</td><td>82.00</td></tr>
+<tr><td>22º</td><td>Anderson José Lima De Moraes</td><td>82.00</td></tr>
+<tr><td>23º</td><td>Bruno Nunes Barreto</td><td>82.00</td></tr>
+<tr><td>24º</td><td>Leonardo Henrique Da Rocha Araujo</td><td>82.00</td></tr>
+<tr><td>25º</td><td>José Davi Correia Passos</td><td>81.00</td></tr>
+<tr><td>26º</td><td>Daniel Rodrigo Ferreira Dos Santos</td><td>81.00</td></tr>
+<tr><td>27º</td><td>Alisson Martins Dos Santos</td><td>81.00</td></tr>
+<tr><td>28º</td><td>Vinicius Nelson Lago Silva</td><td>81.00</td></tr>
+<tr><td>29º</td><td>Claudenildo Dos Santos</td><td>80.00</td></tr>
+<tr><td>30º</td><td>José Marcos Sacramento Filho</td><td>80.00</td></tr>
+<tr><td>31º</td><td>Micael Veríssimo Guimarães Garófalo Araújo</td><td>80.00</td></tr>
+<tr><td>32º</td><td>Gabriel De Moura Soares Costa</td><td>80.00</td></tr>
+<tr><td>33º</td><td>Valfran Dos Santos Junior</td><td>80.00</td></tr>
+<tr><td>34º</td><td>Marcos José Oliveira Dos Santos Filho</td><td>80.00</td></tr>
+<tr><td>35º</td><td>Rafael Souza Santos</td><td>80.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Jose Hernandes Da Conceicao Junior</td><td>82.00</td></tr>
+<tr><td>2º</td><td>Daniel Rodrigo Ferreira Dos Santos</td><td>81.00</td></tr>
+<tr><td>3º</td><td>Angelo Hamilton Santos Oliveira</td><td>78.00</td></tr>
+<tr><td>4º</td><td>Luis Inácio Cunha Guedes</td><td>78.00</td></tr>
+<tr><td>5º</td><td>Henrique Monteiro Dos Santos</td><td>76.00</td></tr>
+<tr><td>6º</td><td>Jéssica Rodrigues De Jesus</td><td>75.00</td></tr>
+<tr><td>7º</td><td>Luiz Edmundo Oliveira Junior</td><td>74.00</td></tr>
+<tr><td>8º</td><td>Geovane Santos Rocha</td><td>74.00</td></tr>
+<tr><td>9º</td><td>Marcos Paulo De Oliveira Nascimento</td><td>74.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Oliver MiyarUgarte</td><td>75.00</td></tr>
+<tr><td>2º</td><td>Dausley Batista Prata</td><td>62.00</td></tr>
+</table>
 
 CLASSE "E"
 
 Cargo: 401 - Administrador
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Douglas Dalvan Menezes</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Ismael Azevedo Da Paixão</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Raisa Teixeira Santana</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Francisco Helder Alves Praxedes Júnior</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Davi Bovolenta</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Amanda Santos Lima Da Cunha</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Robson Castor Conceição Hora</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Carlos Gabriel EggertBoehs</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Paula Carolyne Dos Santos Bomfim</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p>AlaineGalvao Passos</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11º</p></td>      <td rowspan="1" colspan="1"><p>Jose Elizandro Oliveira Da Silva</p></td>      <td rowspan="1" colspan="1"><p>81.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12º</p></td>      <td rowspan="1" colspan="1"><p>Heribaldo Correia Barreto Filho</p></td>      <td rowspan="1" colspan="1"><p>81.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13º</p></td>      <td rowspan="1" colspan="1"><p>Geilton De Melo Costa</p></td>      <td rowspan="1" colspan="1"><p>81.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Robson Castor Conceição Hora</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Paula Carolyne Dos Santos Bomfim</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Jose Elizandro Oliveira Da Silva</p></td>      <td rowspan="1" colspan="1"><p>81.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Suelene Fernanda Pereira Serafim</p></td>      <td rowspan="1" colspan="1"><p>79.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Kerwen Nobre Da Silva Gois</p></td>      <td rowspan="1" colspan="1"><p>79.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>José Valter Sampaio Júnior</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Douglas Dalvan Menezes</td><td>85.00</td></tr>
+<tr><td>2º</td><td>Ismael Azevedo Da Paixão</td><td>85.00</td></tr>
+<tr><td>3º</td><td>Raisa Teixeira Santana</td><td>85.00</td></tr>
+<tr><td>4º</td><td>Francisco Helder Alves Praxedes Júnior</td><td>84.00</td></tr>
+<tr><td>5º</td><td>Davi Bovolenta</td><td>83.00</td></tr>
+<tr><td>6º</td><td>Amanda Santos Lima Da Cunha</td><td>83.00</td></tr>
+<tr><td>7º</td><td>Robson Castor Conceição Hora</td><td>82.00</td></tr>
+<tr><td>8º</td><td>Carlos Gabriel EggertBoehs</td><td>82.00</td></tr>
+<tr><td>9º</td><td>Paula Carolyne Dos Santos Bomfim</td><td>82.00</td></tr>
+<tr><td>10º</td><td>AlaineGalvao Passos</td><td>82.00</td></tr>
+<tr><td>11º</td><td>Jose Elizandro Oliveira Da Silva</td><td>81.00</td></tr>
+<tr><td>12º</td><td>Heribaldo Correia Barreto Filho</td><td>81.00</td></tr>
+<tr><td>13º</td><td>Geilton De Melo Costa</td><td>81.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Robson Castor Conceição Hora</td><td>82.00</td></tr>
+<tr><td>2º</td><td>Paula Carolyne Dos Santos Bomfim</td><td>82.00</td></tr>
+<tr><td>3º</td><td>Jose Elizandro Oliveira Da Silva</td><td>81.00</td></tr>
+<tr><td>4º</td><td>Suelene Fernanda Pereira Serafim</td><td>79.00</td></tr>
+<tr><td>5º</td><td>Kerwen Nobre Da Silva Gois</td><td>79.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>José Valter Sampaio Júnior</td><td>73.00</td></tr>
+</table>
 
 Cargo: 402 - Analista de Tecnologia da Informação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Ytallo Augusto Santos Lima</p></td>      <td rowspan="1" colspan="1"><p>89.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Gleiviane Matos Do Nascimento</p></td>      <td rowspan="1" colspan="1"><p>88.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Marcos Jose Oliveira Dos Santos Filho</p></td>      <td rowspan="1" colspan="1"><p>88.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Pedro Ivo Marques Lopes De Lacerda Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Yuri Aoyama Da Costa</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Carlos Augusto Ezequiel Mendonça Junior</p></td>      <td rowspan="1" colspan="1"><p>86.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Ana Letícia Alves Silveira</p></td>      <td rowspan="1" colspan="1"><p>86.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Victor Gomes De Carvalho</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Jose Nilton Dos Santos Oliveira</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p>Bruno Luiz Borges Lemos</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11º</p></td>      <td rowspan="1" colspan="1"><p>Fábio Santos De Mendonça</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Cleide Santos Rocha</p></td>      <td rowspan="1" colspan="1"><p>80.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Edeivison Da Silva Lima</p></td>      <td rowspan="1" colspan="1"><p>80.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Camila Maciel Dos Santos De Jesus</p></td>      <td rowspan="1" colspan="1"><p>79.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Uelqson Cruz Honorato</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Ytallo Augusto Santos Lima</td><td>89.00</td></tr>
+<tr><td>2º</td><td>Gleiviane Matos Do Nascimento</td><td>88.00</td></tr>
+<tr><td>3º</td><td>Marcos Jose Oliveira Dos Santos Filho</td><td>88.00</td></tr>
+<tr><td>4º</td><td>Pedro Ivo Marques Lopes De Lacerda Ribeiro</td><td>87.00</td></tr>
+<tr><td>5º</td><td>Yuri Aoyama Da Costa</td><td>87.00</td></tr>
+<tr><td>6º</td><td>Carlos Augusto Ezequiel Mendonça Junior</td><td>86.00</td></tr>
+<tr><td>7º</td><td>Ana Letícia Alves Silveira</td><td>86.00</td></tr>
+<tr><td>8º</td><td>Victor Gomes De Carvalho</td><td>85.00</td></tr>
+<tr><td>9º</td><td>Jose Nilton Dos Santos Oliveira</td><td>85.00</td></tr>
+<tr><td>10º</td><td>Bruno Luiz Borges Lemos</td><td>84.00</td></tr>
+<tr><td>11º</td><td>Fábio Santos De Mendonça</td><td>84.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Cleide Santos Rocha</td><td>80.00</td></tr>
+<tr><td>2º</td><td>Edeivison Da Silva Lima</td><td>80.00</td></tr>
+<tr><td>3º</td><td>Camila Maciel Dos Santos De Jesus</td><td>79.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Uelqson Cruz Honorato</td><td>77.00</td></tr>
+</table>
 
 Cargo: 403 - Arquivista
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Leticia Alves Da Silva</p></td>      <td rowspan="1" colspan="1"><p>80.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MarlaSheury De Melo Menezes</p></td>      <td rowspan="1" colspan="1"><p>80.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Daniele Melo Sales</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>IberleAndarde Coimbra</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Ana Larissa Santos Vasconcelos</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Diego Jose Sales De Araujo</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Andre Ribeiro Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Darlei Oliveira De Jesus</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Wellington Da Silva Gomes</p></td>      <td rowspan="1" colspan="1"><p>70.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p>Alex Junior Vitorino</p></td>      <td rowspan="1" colspan="1"><p>70.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Andre Ribeiro Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Darlei Oliveira De Jesus</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Leticia Alves Da Silva</td><td>80.00</td></tr>
+<tr><td>2º</td><td>MarlaSheury De Melo Menezes</td><td>80.00</td></tr>
+<tr><td>3º</td><td>Daniele Melo Sales</td><td>74.00</td></tr>
+<tr><td>4º</td><td>IberleAndarde Coimbra</td><td>74.00</td></tr>
+<tr><td>5º</td><td>Ana Larissa Santos Vasconcelos</td><td>73.00</td></tr>
+<tr><td>6º</td><td>Diego Jose Sales De Araujo</td><td>73.00</td></tr>
+<tr><td>7º</td><td>Andre Ribeiro Dos Santos</td><td>72.00</td></tr>
+<tr><td>8º</td><td>Darlei Oliveira De Jesus</td><td>72.00</td></tr>
+<tr><td>9º</td><td>Wellington Da Silva Gomes</td><td>70.00</td></tr>
+<tr><td>10º</td><td>Alex Junior Vitorino</td><td>70.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Andre Ribeiro Dos Santos</td><td>72.00</td></tr>
+<tr><td>2º</td><td>Darlei Oliveira De Jesus</td><td>72.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 404 - Assistente Social
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Marcia Ribeiro Silva</p></td>      <td rowspan="1" colspan="1"><p>93.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Susana Almeida Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>88.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Iamara Barreto Valenca Macedo</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Francisca Lucia Silva De Macedo</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Marivan Dos Santos Oliveira</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Maria Thamires Andrades</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Marcia Ribeiro Silva</td><td>93.00</td></tr>
+<tr><td>2º</td><td>Susana Almeida Rodrigues</td><td>88.00</td></tr>
+<tr><td>3º</td><td>Iamara Barreto Valenca Macedo</td><td>87.00</td></tr>
+<tr><td>4º</td><td>Francisca Lucia Silva De Macedo</td><td>87.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Marivan Dos Santos Oliveira</td><td>84.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Maria Thamires Andrades</td><td>74.00</td></tr>
+</table>
 
 Cargo: 405 - Bibliotecário-Documentalista
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CintyaMikaela Da Silva Araujo</p></td>      <td rowspan="1" colspan="1"><p>78.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Everton Luís Dos Santos Pereira</p></td>      <td rowspan="1" colspan="1"><p>78.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>RaíllaGlenda Medeiros</p></td>      <td rowspan="1" colspan="1"><p>78.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Juliana Bassani Evaristo</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Jacilene Fernanda Da Silva</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Marcela Bassoli</p></td>      <td rowspan="1" colspan="1"><p>76.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Danielly Marinho</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Davi Da Silva Novaes</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Kellyanne Silva Araujo De Morais</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p>Fabio Freitas Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11º</p></td>      <td rowspan="1" colspan="1"><p>Maria Letícia Cristina Alcântara Gomes</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12º</p></td>      <td rowspan="1" colspan="1"><p>Guilherme Da Hora Santos Júnior</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13º</p></td>      <td rowspan="1" colspan="1"><p>Sarah Freire Bezerra</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14º</p></td>      <td rowspan="1" colspan="1"><p>Lorena Santana De Jesus</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15º</p></td>      <td rowspan="1" colspan="1"><p>Camilla Elizabeth Rodrigues Barros</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16º</p></td>      <td rowspan="1" colspan="1"><p>Larissa Machado De Queiroz</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17º</p></td>      <td rowspan="1" colspan="1"><p>Jonas Fernandes Pereira</p></td>      <td rowspan="1" colspan="1"><p>70.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18º</p></td>      <td rowspan="1" colspan="1"><p>Danielle Barbosa Deodato</p></td>      <td rowspan="1" colspan="1"><p>70.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19º</p></td>      <td rowspan="1" colspan="1"><p>Danilo Trindade Barbosa</p></td>      <td rowspan="1" colspan="1"><p>69.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20º</p></td>      <td rowspan="1" colspan="1"><p>Pfeyffemberg De Moura Guimarães</p></td>      <td rowspan="1" colspan="1"><p>69.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21º</p></td>      <td rowspan="1" colspan="1"><p>Liliam Góes Lima</p></td>      <td rowspan="1" colspan="1"><p>69.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22º</p></td>      <td rowspan="1" colspan="1"><p>Estefanny Lima De Oliveira</p></td>      <td rowspan="1" colspan="1"><p>69.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Guilherme Da Hora Santos Júnior</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Lorena Santana De Jesus</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Larissa Machado De Queiroz</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Pfeyffemberg De Moura Guimarães</p></td>      <td rowspan="1" colspan="1"><p>69.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>CintyaMikaela Da Silva Araujo</td><td>78.00</td></tr>
+<tr><td>2º</td><td>Everton Luís Dos Santos Pereira</td><td>78.00</td></tr>
+<tr><td>3º</td><td>RaíllaGlenda Medeiros</td><td>78.00</td></tr>
+<tr><td>4º</td><td>Juliana Bassani Evaristo</td><td>77.00</td></tr>
+<tr><td>5º</td><td>Jacilene Fernanda Da Silva</td><td>77.00</td></tr>
+<tr><td>6º</td><td>Marcela Bassoli</td><td>76.00</td></tr>
+<tr><td>7º</td><td>Danielly Marinho</td><td>75.00</td></tr>
+<tr><td>8º</td><td>Davi Da Silva Novaes</td><td>75.00</td></tr>
+<tr><td>9º</td><td>Kellyanne Silva Araujo De Morais</td><td>75.00</td></tr>
+<tr><td>10º</td><td>Fabio Freitas Dos Santos</td><td>74.00</td></tr>
+<tr><td>11º</td><td>Maria Letícia Cristina Alcântara Gomes</td><td>74.00</td></tr>
+<tr><td>12º</td><td>Guilherme Da Hora Santos Júnior</td><td>73.00</td></tr>
+<tr><td>13º</td><td>Sarah Freire Bezerra</td><td>73.00</td></tr>
+<tr><td>14º</td><td>Lorena Santana De Jesus</td><td>72.00</td></tr>
+<tr><td>15º</td><td>Camilla Elizabeth Rodrigues Barros</td><td>72.00</td></tr>
+<tr><td>16º</td><td>Larissa Machado De Queiroz</td><td>71.00</td></tr>
+<tr><td>17º</td><td>Jonas Fernandes Pereira</td><td>70.00</td></tr>
+<tr><td>18º</td><td>Danielle Barbosa Deodato</td><td>70.00</td></tr>
+<tr><td>19º</td><td>Danilo Trindade Barbosa</td><td>69.00</td></tr>
+<tr><td>20º</td><td>Pfeyffemberg De Moura Guimarães</td><td>69.00</td></tr>
+<tr><td>21º</td><td>Liliam Góes Lima</td><td>69.00</td></tr>
+<tr><td>22º</td><td>Estefanny Lima De Oliveira</td><td>69.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Guilherme Da Hora Santos Júnior</td><td>73.00</td></tr>
+<tr><td>2º</td><td>Lorena Santana De Jesus</td><td>72.00</td></tr>
+<tr><td>3º</td><td>Larissa Machado De Queiroz</td><td>71.00</td></tr>
+<tr><td>4º</td><td>Pfeyffemberg De Moura Guimarães</td><td>69.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 406 - Economista
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Thaiane Lorena Nascimento Silva</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Cicero Filipe Rocha Da Silva</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Gustavo Oliveira Calado</p></td>      <td rowspan="1" colspan="1"><p>81.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Juvêncio Eloi Martins Neto</p></td>      <td rowspan="1" colspan="1"><p>81.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Iara Isis Fontes Gonzalez Castaneda</p></td>      <td rowspan="1" colspan="1"><p>66.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Thaiane Lorena Nascimento Silva</td><td>84.00</td></tr>
+<tr><td>2º</td><td>Cicero Filipe Rocha Da Silva</td><td>82.00</td></tr>
+<tr><td>3º</td><td>Gustavo Oliveira Calado</td><td>81.00</td></tr>
+<tr><td>4º</td><td>Juvêncio Eloi Martins Neto</td><td>81.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Iara Isis Fontes Gonzalez Castaneda</td><td>66.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 407 - Engenheiro Agrônomo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Moryb Jorge Lima Da Costa Sapucay</p></td>      <td rowspan="1" colspan="1"><p>94.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Idamar Da Silva Lima</p></td>      <td rowspan="1" colspan="1"><p>88.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>José Carlos Freitas De Sá Filho</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Maisa Nascimento Carvalho</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>José Carlos De Jesus Santos</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>João Alberto Ferreira Rangel</p></td>      <td rowspan="1" colspan="1"><p>76.00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Moryb Jorge Lima Da Costa Sapucay</td><td>94.00</td></tr>
+<tr><td>2º</td><td>Idamar Da Silva Lima</td><td>88.00</td></tr>
+<tr><td>3º</td><td>José Carlos Freitas De Sá Filho</td><td>85.00</td></tr>
+<tr><td>4º</td><td>Maisa Nascimento Carvalho</td><td>85.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>José Carlos De Jesus Santos</td><td>73.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>João Alberto Ferreira Rangel</td><td>76.00</td></tr>
+</table>
 
 Cargo: 408 - Engenheiro / Área: Civil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Paulo Vinicius Costa Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Rebeca Nogueira Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Taynar Mota De Jesus Arcieri</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Anderson De Jesus Lima</p></td>      <td rowspan="1" colspan="1"><p>76.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Leonardo Fellipe Prado Leite</p></td>      <td rowspan="1" colspan="1"><p>76.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Vinicius Nery Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>67.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Paulo Vinicius Costa Rodrigues</td><td>84.00</td></tr>
+<tr><td>2º</td><td>Rebeca Nogueira Dos Santos</td><td>84.00</td></tr>
+<tr><td>3º</td><td>Taynar Mota De Jesus Arcieri</td><td>77.00</td></tr>
+<tr><td>4º</td><td>Anderson De Jesus Lima</td><td>76.00</td></tr>
+<tr><td>5º</td><td>Leonardo Fellipe Prado Leite</td><td>76.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Vinicius Nery Dos Santos</td><td>67.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 409 - Engenheiro / Área: Produção
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Cassio Santos Araujo Rocha</p></td>      <td rowspan="1" colspan="1"><p>76.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>André De Medeiros Brito</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Fernando Rabelo Carvalho</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Thais Andreia Aragão Santana</p></td>      <td rowspan="1" colspan="1"><p>70.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo Silva Santos Carvalho</p></td>      <td rowspan="1" colspan="1"><p>69.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Cassio Santos Araujo Rocha</td><td>76.00</td></tr>
+<tr><td>2º</td><td>André De Medeiros Brito</td><td>75.00</td></tr>
+<tr><td>3º</td><td>Fernando Rabelo Carvalho</td><td>74.00</td></tr>
+<tr><td>4º</td><td>Thais Andreia Aragão Santana</td><td>70.00</td></tr>
+<tr><td>5º</td><td>Rodrigo Silva Santos Carvalho</td><td>69.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 410 - Farmacêutico
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo Silva De Andrade</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Marciel Rosa De Sales</p></td>      <td rowspan="1" colspan="1"><p>78.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Flávio Simas Moreira Neri</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Lysianne Adália Brandão Bezerra</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Bruno Dos Santos Lima</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Damiao Rabelo De Almeida</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Fabíolla Rocha Santos Passos</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Jeferson Da Silva Santos</p></td>      <td rowspan="1" colspan="1"><p>66.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Nicole Juriti Nazareth</p></td>      <td rowspan="1" colspan="1"><p>65.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Rodrigo Silva De Andrade</td><td>84.00</td></tr>
+<tr><td>2º</td><td>Marciel Rosa De Sales</td><td>78.00</td></tr>
+<tr><td>3º</td><td>Flávio Simas Moreira Neri</td><td>77.00</td></tr>
+<tr><td>4º</td><td>Lysianne Adália Brandão Bezerra</td><td>75.00</td></tr>
+<tr><td>5º</td><td>Bruno Dos Santos Lima</td><td>74.00</td></tr>
+<tr><td>6º</td><td>Damiao Rabelo De Almeida</td><td>72.00</td></tr>
+<tr><td>7º</td><td>Fabíolla Rocha Santos Passos</td><td>71.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Jeferson Da Silva Santos</td><td>66.00</td></tr>
+<tr><td>2º</td><td>Nicole Juriti Nazareth</td><td>65.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 411 - Fonoaudiólogo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Grasiella Pereira Ferreira</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Ana Regina Silveira Maciel</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Luana Paula De Figueiredo Correia</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Ane Keslly Batista De Jesus</p></td>      <td rowspan="1" colspan="1"><p>79.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Blenda Karen Batista Ramos</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Grasiella Pereira Ferreira</td><td>85.00</td></tr>
+<tr><td>2º</td><td>Ana Regina Silveira Maciel</td><td>84.00</td></tr>
+<tr><td>3º</td><td>Luana Paula De Figueiredo Correia</td><td>83.00</td></tr>
+<tr><td>4º</td><td>Ane Keslly Batista De Jesus</td><td>79.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Blenda Karen Batista Ramos</td><td>75.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Classificação</td><td>Classificação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 412 - Médico / Área
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Damião Reinnan Silva De Jesus</p></td>      <td rowspan="1" colspan="1"><p>94.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Swellen Caroline Amorim Aragão Silva</p></td>      <td rowspan="1" colspan="1"><p>91.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Ana Terra Fonseca Barreto</p></td>      <td rowspan="1" colspan="1"><p>88.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Arnaldo Alves Lima Junior</p></td>      <td rowspan="1" colspan="1"><p>88.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>João Rafael Lisboa Santos</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Debora Correa Lessa</p></td>      <td rowspan="1" colspan="1"><p>67.00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Damião Reinnan Silva De Jesus</td><td>94.00</td></tr>
+<tr><td>2º</td><td>Swellen Caroline Amorim Aragão Silva</td><td>91.00</td></tr>
+<tr><td>3º</td><td>Ana Terra Fonseca Barreto</td><td>88.00</td></tr>
+<tr><td>4º</td><td>Arnaldo Alves Lima Junior</td><td>88.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>João Rafael Lisboa Santos</td><td>73.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Debora Correa Lessa</td><td>67.00</td></tr>
+</table>
 
 Cargo: 413 - Médico / Área: Psiquiatria
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Saulo Batinga Cardoso</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Murilo Fernandes Rezende</p></td>      <td rowspan="1" colspan="1"><p>78.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Heloysa Fernandes Silva</p></td>      <td rowspan="1" colspan="1"><p>69.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Catarina Rocha Freitas Campos</p></td>      <td rowspan="1" colspan="1"><p>68.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Vanderlan Oliveira Batista</p></td>      <td rowspan="1" colspan="1"><p>66.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Saulo Batinga Cardoso</td><td>83.00</td></tr>
+<tr><td>2º</td><td>Murilo Fernandes Rezende</td><td>78.00</td></tr>
+<tr><td>3º</td><td>Heloysa Fernandes Silva</td><td>69.00</td></tr>
+<tr><td>4º</td><td>Catarina Rocha Freitas Campos</td><td>68.00</td></tr>
+<tr><td>5º</td><td>Vanderlan Oliveira Batista</td><td>66.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 414 - Médico Veterinário
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Paulo Rogerio Ribeiro De Carvalho</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Joao Da Cruz Filho</p></td>      <td rowspan="1" colspan="1"><p>70.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Kleyton Domingos De Melo</p></td>      <td rowspan="1" colspan="1"><p>67.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Audrey Santos Vaccari</p></td>      <td rowspan="1" colspan="1"><p>66.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Adelson Crisóstomo De Oliveira Júnior</p></td>      <td rowspan="1" colspan="1"><p>65.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Anne Caroline Rezende De Moura</p></td>      <td rowspan="1" colspan="1"><p>65.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Mariana Elisa Pereira</p></td>      <td rowspan="1" colspan="1"><p>65.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Alanna Rachel Andrade Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>63.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>José William Teles Silva</p></td>      <td rowspan="1" colspan="1"><p>61.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Paulo Rogerio Ribeiro De Carvalho</td><td>71.00</td></tr>
+<tr><td>2º</td><td>Joao Da Cruz Filho</td><td>70.00</td></tr>
+<tr><td>3º</td><td>Kleyton Domingos De Melo</td><td>67.00</td></tr>
+<tr><td>4º</td><td>Audrey Santos Vaccari</td><td>66.00</td></tr>
+<tr><td>5º</td><td>Adelson Crisóstomo De Oliveira Júnior</td><td>65.00</td></tr>
+<tr><td>6º</td><td>Anne Caroline Rezende De Moura</td><td>65.00</td></tr>
+<tr><td>7º</td><td>Mariana Elisa Pereira</td><td>65.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Alanna Rachel Andrade Dos Santos</td><td>63.00</td></tr>
+<tr><td>2º</td><td>José William Teles Silva</td><td>61.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Classificação</td><td>Classificação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 415 - Médico Veterinário / Área: Cirurgia de Pequenos Animais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Elton Brito Everton</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Luã Barbalho De Macêdo</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Barbra Gabriela Oliveira De Faria</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Vitor Mota Calegari</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Taiane Maria De Lima Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>69.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Felipe Arnaud Sampaio Alencar De Albuquerque</p></td>      <td rowspan="1" colspan="1"><p>69.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Elton Brito Everton</td><td>74.00</td></tr>
+<tr><td>2º</td><td>Luã Barbalho De Macêdo</td><td>74.00</td></tr>
+<tr><td>3º</td><td>Barbra Gabriela Oliveira De Faria</td><td>73.00</td></tr>
+<tr><td>4º</td><td>Vitor Mota Calegari</td><td>72.00</td></tr>
+<tr><td>5º</td><td>Taiane Maria De Lima Rodrigues</td><td>69.00</td></tr>
+<tr><td>6º</td><td>Felipe Arnaud Sampaio Alencar De Albuquerque</td><td>69.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Classificação</td><td>Classificação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Classificação</td><td>Classificação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 416 - Nutricionista / Habilitação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Melissa Mercadante Santana Cruz</p></td>      <td rowspan="1" colspan="1"><p>92.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Anna Karenine Farias Costa Santiago</p></td>      <td rowspan="1" colspan="1"><p>88.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Mikaeli Alves Pereira Do Couto</p></td>      <td rowspan="1" colspan="1"><p>88.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Surya Ananda Costa Escobar</p></td>      <td rowspan="1" colspan="1"><p>88.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Raísa Santos Coelho</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Gerlane Souza De Lima</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Veronica De Souza Araujo</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Gabriel César Fontes Reis</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Mariângela De Souza Ramos</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p>Barbara Costa Paulino</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11º</p></td>      <td rowspan="1" colspan="1"><p>Fernanda Oliveira Souza</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12º</p></td>      <td rowspan="1" colspan="1"><p>Letícia Cristinne Costa Da Silva</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13º</p></td>      <td rowspan="1" colspan="1"><p>RaysaManuelle Santos Rocha</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14º</p></td>      <td rowspan="1" colspan="1"><p>Nayara Lucídio Pereira Dias</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15º</p></td>      <td rowspan="1" colspan="1"><p>Tiago Marcel Santos Vila-nova</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16º</p></td>      <td rowspan="1" colspan="1"><p>Laura Santos Castro</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17º</p></td>      <td rowspan="1" colspan="1"><p>Daysiane Nascimento Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18º</p></td>      <td rowspan="1" colspan="1"><p>Diana Santos Souza</p></td>      <td rowspan="1" colspan="1"><p>82.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Raísa Santos Coelho</p></td>      <td rowspan="1" colspan="1"><p>87.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Gerlane Souza De Lima</p></td>      <td rowspan="1" colspan="1"><p>85.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Veronica De Souza Araujo</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Mariângela De Souza Ramos</p></td>      <td rowspan="1" colspan="1"><p>84.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>RaysaManuelle Santos Rocha</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Suzan Kelly Rodrigues Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>81.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Melissa Mercadante Santana Cruz</td><td>92.00</td></tr>
+<tr><td>2º</td><td>Anna Karenine Farias Costa Santiago</td><td>88.00</td></tr>
+<tr><td>3º</td><td>Mikaeli Alves Pereira Do Couto</td><td>88.00</td></tr>
+<tr><td>4º</td><td>Surya Ananda Costa Escobar</td><td>88.00</td></tr>
+<tr><td>5º</td><td>Raísa Santos Coelho</td><td>87.00</td></tr>
+<tr><td>6º</td><td>Gerlane Souza De Lima</td><td>85.00</td></tr>
+<tr><td>7º</td><td>Veronica De Souza Araujo</td><td>84.00</td></tr>
+<tr><td>8º</td><td>Gabriel César Fontes Reis</td><td>84.00</td></tr>
+<tr><td>9º</td><td>Mariângela De Souza Ramos</td><td>84.00</td></tr>
+<tr><td>10º</td><td>Barbara Costa Paulino</td><td>83.00</td></tr>
+<tr><td>11º</td><td>Fernanda Oliveira Souza</td><td>83.00</td></tr>
+<tr><td>12º</td><td>Letícia Cristinne Costa Da Silva</td><td>83.00</td></tr>
+<tr><td>13º</td><td>RaysaManuelle Santos Rocha</td><td>83.00</td></tr>
+<tr><td>14º</td><td>Nayara Lucídio Pereira Dias</td><td>83.00</td></tr>
+<tr><td>15º</td><td>Tiago Marcel Santos Vila-nova</td><td>83.00</td></tr>
+<tr><td>16º</td><td>Laura Santos Castro</td><td>82.00</td></tr>
+<tr><td>17º</td><td>Daysiane Nascimento Ribeiro</td><td>82.00</td></tr>
+<tr><td>18º</td><td>Diana Santos Souza</td><td>82.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Raísa Santos Coelho</td><td>87.00</td></tr>
+<tr><td>2º</td><td>Gerlane Souza De Lima</td><td>85.00</td></tr>
+<tr><td>3º</td><td>Veronica De Souza Araujo</td><td>84.00</td></tr>
+<tr><td>4º</td><td>Mariângela De Souza Ramos</td><td>84.00</td></tr>
+<tr><td>5º</td><td>RaysaManuelle Santos Rocha</td><td>83.00</td></tr>
+<tr><td>6º</td><td>Suzan Kelly Rodrigues Dos Santos</td><td>81.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 417 - Odontólogo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Fabíola Augusta De Gois</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Carolina De Paula Ribeiro Borges Soares</p></td>      <td rowspan="1" colspan="1"><p>67.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Larissa Silva Souza</p></td>      <td rowspan="1" colspan="1"><p>67.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Gabriela Araújo Da Costa</p></td>      <td rowspan="1" colspan="1"><p>66.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Marcos Jose Dos Santos Barbosa</p></td>      <td rowspan="1" colspan="1"><p>65.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Fabíola Augusta De Gois</td><td>71.00</td></tr>
+<tr><td>2º</td><td>Carolina De Paula Ribeiro Borges Soares</td><td>67.00</td></tr>
+<tr><td>3º</td><td>Larissa Silva Souza</td><td>67.00</td></tr>
+<tr><td>4º</td><td>Gabriela Araújo Da Costa</td><td>66.00</td></tr>
+<tr><td>5º</td><td>Marcos Jose Dos Santos Barbosa</td><td>65.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Classificação</td><td>Classificação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Classificação</td><td>Classificação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 418 - Pedagogo / Área
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Ana Cristina Machado Simões</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Ana Paula Carvalho Lima</p></td>      <td rowspan="1" colspan="1"><p>76.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Jose Maldi Santos</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Beatriz Mayara Lima Garcia</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Aline Andrade Santos</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Jean Santos Batista</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Daynara Lorena Aragão Côrtes</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Ana Paula Santos Bispo</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Severino Alves Reis</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Jully Caroline Santos Nascimento</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Ana Cristina Machado Simões</td><td>77.00</td></tr>
+<tr><td>2º</td><td>Ana Paula Carvalho Lima</td><td>76.00</td></tr>
+<tr><td>3º</td><td>Jose Maldi Santos</td><td>75.00</td></tr>
+<tr><td>4º</td><td>Beatriz Mayara Lima Garcia</td><td>74.00</td></tr>
+<tr><td>5º</td><td>Aline Andrade Santos</td><td>74.00</td></tr>
+<tr><td>6º</td><td>Jean Santos Batista</td><td>73.00</td></tr>
+<tr><td>7º</td><td>Daynara Lorena Aragão Côrtes</td><td>73.00</td></tr>
+<tr><td>8º</td><td>Ana Paula Santos Bispo</td><td>73.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Severino Alves Reis</td><td>71.00</td></tr>
+<tr><td>2º</td><td>Jully Caroline Santos Nascimento</td><td>71.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 419 - Produtor Cultural
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>José Juvino Da Silva Júnior</p></td>      <td rowspan="1" colspan="1"><p>90.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Eduardo Bruno Almeida Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>88.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Marcelo Rangel Lima</p></td>      <td rowspan="1" colspan="1"><p>86.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Daniel Monteiro Do Nascimento</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Pedro Henrique De Carvalho Costa</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Pedro Henrique De Carvalho Costa</p></td>      <td rowspan="1" colspan="1"><p>83.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>José Juvino Da Silva Júnior</td><td>90.00</td></tr>
+<tr><td>2º</td><td>Eduardo Bruno Almeida Dos Santos</td><td>88.00</td></tr>
+<tr><td>3º</td><td>Marcelo Rangel Lima</td><td>86.00</td></tr>
+<tr><td>4º</td><td>Daniel Monteiro Do Nascimento</td><td>83.00</td></tr>
+<tr><td>5º</td><td>Pedro Henrique De Carvalho Costa</td><td>83.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Pedro Henrique De Carvalho Costa</td><td>83.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Classificação</td><td>Classificação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>
 
 Cargo: 420 - Técnico em Assuntos Educacionais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Danrley De Lima Santos</p></td>      <td rowspan="1" colspan="1"><p>81.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Daniela Mota Teixeira</p></td>      <td rowspan="1" colspan="1"><p>79.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Ricardo Euler Doria De Souza</p></td>      <td rowspan="1" colspan="1"><p>78.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Mariana Gomes Ferreira</p></td>      <td rowspan="1" colspan="1"><p>78.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Cícera Dos Santos Lima Da Silva</p></td>      <td rowspan="1" colspan="1"><p>78.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Patrícia Modesto Matos</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Victor Alves Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>José Hilário Gomes De Souza</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9º</p></td>      <td rowspan="1" colspan="1"><p>Edinaldo Cavalcante Da Silva</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10º</p></td>      <td rowspan="1" colspan="1"><p>Bruno Dos Santos Silva</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11º</p></td>      <td rowspan="1" colspan="1"><p>Tamires Santos Rosa</p></td>      <td rowspan="1" colspan="1"><p>76.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12º</p></td>      <td rowspan="1" colspan="1"><p>Edilamara Peixoto De Andrade</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13º</p></td>      <td rowspan="1" colspan="1"><p>Cleilton Santos Lima</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14º</p></td>      <td rowspan="1" colspan="1"><p>Paulo Borges De Santana Junior</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15º</p></td>      <td rowspan="1" colspan="1"><p>Antonella Moura Da Silva</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16º</p></td>      <td rowspan="1" colspan="1"><p>Diego Knack</p></td>      <td rowspan="1" colspan="1"><p>74.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17º</p></td>      <td rowspan="1" colspan="1"><p>Elaine Vieira Gois</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18º</p></td>      <td rowspan="1" colspan="1"><p>Matheus Matuceli Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19º</p></td>      <td rowspan="1" colspan="1"><p>Jaqueline Dos Santos Nascimento</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20º</p></td>      <td rowspan="1" colspan="1"><p>Cicero Gomes De Souza</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21º</p></td>      <td rowspan="1" colspan="1"><p>Jonathan Garcia Silva</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22º</p></td>      <td rowspan="1" colspan="1"><p>Myllena Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23º</p></td>      <td rowspan="1" colspan="1"><p>Erica Costa Alves</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24º</p></td>      <td rowspan="1" colspan="1"><p>Bruna Rafaela Lima Santos</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25º</p></td>      <td rowspan="1" colspan="1"><p>Marivania Da Silva Feitosa</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26º</p></td>      <td rowspan="1" colspan="1"><p>Michel Martins Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27º</p></td>      <td rowspan="1" colspan="1"><p>Jhonyvan Aquino De Oliveira</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28º</p></td>      <td rowspan="1" colspan="1"><p>Juliana Santana Matos Santos</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29º</p></td>      <td rowspan="1" colspan="1"><p>Johnata Dos Santos Tavares</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30º</p></td>      <td rowspan="1" colspan="1"><p>Tiago Viana De Souza</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31º</p></td>      <td rowspan="1" colspan="1"><p>Sayonara Bessa Cidrack</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32º</p></td>      <td rowspan="1" colspan="1"><p>Izza Lidiane De Lima Barbosa Bonfim</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33º</p></td>      <td rowspan="1" colspan="1"><p>Izabela Do Nascimento Araújo (<em>sub judice</em>)</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34º</p></td>      <td rowspan="1" colspan="1"><p>Aleph Danillo Da Silva Feitosa</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35º</p></td>      <td rowspan="1" colspan="1"><p>Adriele Ribeiro Alves</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36º</p></td>      <td rowspan="1" colspan="1"><p>Erica Santos Da Exaltação</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37º</p></td>      <td rowspan="1" colspan="1"><p>Arnaldo André Matos De Assunção</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38º</p></td>      <td rowspan="1" colspan="1"><p>Micaele Costa Nascimento</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39º</p></td>      <td rowspan="1" colspan="1"><p>Heitor Gomes De Andrade</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40º</p></td>      <td rowspan="1" colspan="1"><p>Clézia Dionizio Silva</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41º</p></td>      <td rowspan="1" colspan="1"><p>ThulioThácio De Souza Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42º</p></td>      <td rowspan="1" colspan="1"><p>Cristiane Da Silva Cruz</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43º</p></td>      <td rowspan="1" colspan="1"><p>Erickson Santos De Alcantara</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Bruno Dos Santos Silva</p></td>      <td rowspan="1" colspan="1"><p>77.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Matheus Matuceli Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Myllena Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Erica Costa Alves</p></td>      <td rowspan="1" colspan="1"><p>73.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Juliana Santana Matos Santos</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º</p></td>      <td rowspan="1" colspan="1"><p>Johnata Dos Santos Tavares</p></td>      <td rowspan="1" colspan="1"><p>72.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º</p></td>      <td rowspan="1" colspan="1"><p>Cristiane Da Silva Cruz</p></td>      <td rowspan="1" colspan="1"><p>71.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8º</p></td>      <td rowspan="1" colspan="1"><p>Isabela Mayara Dos Santos</p></td>      <td rowspan="1" colspan="1"><p>70.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Daniela Dantas De Menezes Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>67.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Wendes Fernandes Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>67.00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Danrley De Lima Santos</td><td>81.00</td></tr>
+<tr><td>2º</td><td>Daniela Mota Teixeira</td><td>79.00</td></tr>
+<tr><td>3º</td><td>Ricardo Euler Doria De Souza</td><td>78.00</td></tr>
+<tr><td>4º</td><td>Mariana Gomes Ferreira</td><td>78.00</td></tr>
+<tr><td>5º</td><td>Cícera Dos Santos Lima Da Silva</td><td>78.00</td></tr>
+<tr><td>6º</td><td>Patrícia Modesto Matos</td><td>77.00</td></tr>
+<tr><td>7º</td><td>Victor Alves Dos Santos</td><td>77.00</td></tr>
+<tr><td>8º</td><td>José Hilário Gomes De Souza</td><td>77.00</td></tr>
+<tr><td>9º</td><td>Edinaldo Cavalcante Da Silva</td><td>77.00</td></tr>
+<tr><td>10º</td><td>Bruno Dos Santos Silva</td><td>77.00</td></tr>
+<tr><td>11º</td><td>Tamires Santos Rosa</td><td>76.00</td></tr>
+<tr><td>12º</td><td>Edilamara Peixoto De Andrade</td><td>75.00</td></tr>
+<tr><td>13º</td><td>Cleilton Santos Lima</td><td>75.00</td></tr>
+<tr><td>14º</td><td>Paulo Borges De Santana Junior</td><td>75.00</td></tr>
+<tr><td>15º</td><td>Antonella Moura Da Silva</td><td>74.00</td></tr>
+<tr><td>16º</td><td>Diego Knack</td><td>74.00</td></tr>
+<tr><td>17º</td><td>Elaine Vieira Gois</td><td>73.00</td></tr>
+<tr><td>18º</td><td>Matheus Matuceli Dos Santos</td><td>73.00</td></tr>
+<tr><td>19º</td><td>Jaqueline Dos Santos Nascimento</td><td>73.00</td></tr>
+<tr><td>20º</td><td>Cicero Gomes De Souza</td><td>73.00</td></tr>
+<tr><td>21º</td><td>Jonathan Garcia Silva</td><td>73.00</td></tr>
+<tr><td>22º</td><td>Myllena Dos Santos</td><td>73.00</td></tr>
+<tr><td>23º</td><td>Erica Costa Alves</td><td>73.00</td></tr>
+<tr><td>24º</td><td>Bruna Rafaela Lima Santos</td><td>72.00</td></tr>
+<tr><td>25º</td><td>Marivania Da Silva Feitosa</td><td>72.00</td></tr>
+<tr><td>26º</td><td>Michel Martins Dos Santos</td><td>72.00</td></tr>
+<tr><td>27º</td><td>Jhonyvan Aquino De Oliveira</td><td>72.00</td></tr>
+<tr><td>28º</td><td>Juliana Santana Matos Santos</td><td>72.00</td></tr>
+<tr><td>29º</td><td>Johnata Dos Santos Tavares</td><td>72.00</td></tr>
+<tr><td>30º</td><td>Tiago Viana De Souza</td><td>72.00</td></tr>
+<tr><td>31º</td><td>Sayonara Bessa Cidrack</td><td>72.00</td></tr>
+<tr><td>32º</td><td>Izza Lidiane De Lima Barbosa Bonfim</td><td>72.00</td></tr>
+<tr><td>33º</td><td>Izabela Do Nascimento Araújo (<em>sub judice</em>)</td><td>72.00</td></tr>
+<tr><td>34º</td><td>Aleph Danillo Da Silva Feitosa</td><td>71.00</td></tr>
+<tr><td>35º</td><td>Adriele Ribeiro Alves</td><td>71.00</td></tr>
+<tr><td>36º</td><td>Erica Santos Da Exaltação</td><td>71.00</td></tr>
+<tr><td>37º</td><td>Arnaldo André Matos De Assunção</td><td>71.00</td></tr>
+<tr><td>38º</td><td>Micaele Costa Nascimento</td><td>71.00</td></tr>
+<tr><td>39º</td><td>Heitor Gomes De Andrade</td><td>71.00</td></tr>
+<tr><td>40º</td><td>Clézia Dionizio Silva</td><td>71.00</td></tr>
+<tr><td>41º</td><td>ThulioThácio De Souza Dos Santos</td><td>71.00</td></tr>
+<tr><td>42º</td><td>Cristiane Da Silva Cruz</td><td>71.00</td></tr>
+<tr><td>43º</td><td>Erickson Santos De Alcantara</td><td>71.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Bruno Dos Santos Silva</td><td>77.00</td></tr>
+<tr><td>2º</td><td>Matheus Matuceli Dos Santos</td><td>73.00</td></tr>
+<tr><td>3º</td><td>Myllena Dos Santos</td><td>73.00</td></tr>
+<tr><td>4º</td><td>Erica Costa Alves</td><td>73.00</td></tr>
+<tr><td>5º</td><td>Juliana Santana Matos Santos</td><td>72.00</td></tr>
+<tr><td>6º</td><td>Johnata Dos Santos Tavares</td><td>72.00</td></tr>
+<tr><td>7º</td><td>Cristiane Da Silva Cruz</td><td>71.00</td></tr>
+<tr><td>8º</td><td>Isabela Mayara Dos Santos</td><td>70.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Daniela Dantas De Menezes Ribeiro</td><td>67.00</td></tr>
+<tr><td>2º</td><td>Wendes Fernandes Ribeiro</td><td>67.00</td></tr>
+</table>
 
 Cargo: 421 - Terapeuta Ocupacional
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Analine Da Ressurreição Santos Cantanhede Da Conceição</p></td>      <td rowspan="1" colspan="1"><p>75.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Laís Melo Andrade</p></td>      <td rowspan="1" colspan="1"><p>70.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Danillo De Menezes Araújo</p></td>      <td rowspan="1" colspan="1"><p>70.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Ana Evelyn Dos Santos Oliveira</p></td>      <td rowspan="1" colspan="1"><p>69.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS NEGROS (Lei nº 12.990/2014)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Adriana Gomes Lima</p></td>      <td rowspan="1" colspan="1"><p>67.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Não houve candidatos aprovados</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Analine Da Ressurreição Santos Cantanhede Da Conceição</td><td>75.00</td></tr>
+<tr><td>2º</td><td>Laís Melo Andrade</td><td>70.00</td></tr>
+<tr><td>3º</td><td>Danillo De Menezes Araújo</td><td>70.00</td></tr>
+<tr><td>4º</td><td>Ana Evelyn Dos Santos Oliveira</td><td>69.00</td></tr>
+<tr><td colspan="3">COTAS NEGROS (Lei nº 12.990/2014)</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Pontuação</td></tr>
+<tr><td>1º</td><td>Adriana Gomes Lima</td><td>67.00</td></tr>
+<tr><td colspan="3">COTAS PESSOAS COM DEFICIÊNCIA (Decreto nº 3.298/1999)</td></tr>
+<tr><td>Classificação</td><td>Classificação</td><td>Classificação</td></tr>
+<tr><td colspan="3">Não houve candidatos aprovados</td></tr>
+</table>

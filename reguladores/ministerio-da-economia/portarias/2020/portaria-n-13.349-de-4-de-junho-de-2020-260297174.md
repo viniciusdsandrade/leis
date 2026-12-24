@@ -21,7 +21,9 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União no Piauí a realizar os procedimentos para alienação onerosa do bem a seguir discriminado, mediante venda precedida de licitação na modalidade concorrência pública, nos termos das Leis nos 8.666, de 21 de junho de 1993, e Lei nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Logradouro</p></td><td><p>Matrícula</p></td><td><p>Cartório</p></td><td><p>Descrição</p></td><td><p>Metragem</p></td></tr><tr><td><p>PI</p></td><td><p>Parnaíba</p></td><td><p>Rua Benedito Teodoro, nº 22, Bairro São Judas Tadeu</p></td><td><p>8.340</p></td><td><p>1º Ofício de Registro de Imóveis</p></td><td><p>Terreno</p></td><td><p>375,00 m²</p></td></tr></table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Metragem |
+| --- | --- | --- | --- | --- | --- | --- |
+| PI | Parnaíba | Rua Benedito Teodoro, nº 22, Bairro São Judas Tadeu | 8.340 | 1º Ofício de Registro de Imóveis | Terreno | 375,00 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

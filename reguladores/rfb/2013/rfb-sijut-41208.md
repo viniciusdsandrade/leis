@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41208/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41208/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41208"
-sha256_texto: "07e585fcd12cab0ac5c4187dc6d812c55e9edf2b3d86fd7b8d26b7c8b811b834"
+sha256_texto: "8817ccf3d1d658f15b044d81d1960f6806c7806d12b340f8f7aa0257a26ebc12"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 53, de 18 de abril de 2013
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>80.105.471/0001-01</p>    </td>   </tr>   <tr>    <td>    <p>82.738.824/0001-28</p>    </td>   </tr>  </table>
+80.105.471/0001-01
+
+82.738.824/0001-28

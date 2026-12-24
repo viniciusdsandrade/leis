@@ -41,4 +41,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Processo SEI</p></td><td><p>UPA 24h nova</p></td><td><p>Portaria de Incentivo Financeiro de Investimento</p><p></p></td><td><p>Proposta</p></td><td><p>Valor da Proposta</p></td><td><p>Valor do incentivo do Investimento repassado</p></td></tr><tr><td><p>PB</p></td><td><p>Itabaiana</p></td><td><p>250690</p></td><td><p>25000.115224/2013-79</p></td><td><p>Porte I</p></td><td><p>nº 1.580/GM/MS, de 1/8/2013</p></td><td><p>07615.929000/1130-01</p></td><td><p>R$ 2.200.000,00</p></td><td><p>R$ 220.000,00</p></td></tr></table>
+| UF | Município | IBGE | Processo SEI | UPA 24h nova | Portaria de Incentivo Financeiro de Investimento | Proposta | Valor da Proposta | Valor do incentivo do Investimento repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | Itabaiana | 250690 | 25000.115224/2013-79 | Porte I | nº 1.580/GM/MS, de 1/8/2013 | 07615.929000/1130-01 | R$ 2.200.000,00 | R$ 220.000,00 |

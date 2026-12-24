@@ -63,4 +63,10 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>ALMADINA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE ALMADINA - BAHIA</p></td><td><p>36000235486201800</p></td><td><p>38120006</p></td><td><p>250.000,00</p></td><td><p>250.000,00</p></td><td><p>10122201545250029</p></td></tr><tr><td><p>CE</p></td><td><p>BREJO SANTO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE BREJO SANTO</p></td><td><p>36000235459201800</p></td><td><p>16530018</p></td><td><p>2.475.716,00</p></td><td><p>2.475.716,00</p></td><td><p>10122201545250023</p></td></tr><tr><td><p>RN</p></td><td><p>BODO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000235644201800</p></td><td><p>24090009</p></td><td><p>208.680,00</p></td><td><p>208.680,00</p></td><td><p>10122201545250024</p></td></tr><tr><td><p>SP</p></td><td><p>FRANCO DA ROCHA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE FRANCO DA ROCHA</p></td><td><p>36000235463201800</p></td><td><p>28200015</p></td><td><p>1.000.000,00</p></td><td><p>1.000.000,00</p></td><td><p>10122201545250035</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4 PROPOSTAS</p></td><td></td><td><p>3.934.396,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | ALMADINA | FUNDO MUNICIPAL DE SAUDE ALMADINA - BAHIA | 36000235486201800 | 38120006 | 250.000,00 | 250.000,00 | 10122201545250029 |
+| CE | BREJO SANTO | FUNDO MUNICIPAL DE SAUDE DE BREJO SANTO | 36000235459201800 | 16530018 | 2.475.716,00 | 2.475.716,00 | 10122201545250023 |
+| RN | BODO | FUNDO MUNICIPAL DE SAUDE | 36000235644201800 | 24090009 | 208.680,00 | 208.680,00 | 10122201545250024 |
+| SP | FRANCO DA ROCHA | FUNDO MUNICIPAL DE SAUDE DE FRANCO DA ROCHA | 36000235463201800 | 28200015 | 1.000.000,00 | 1.000.000,00 | 10122201545250035 |
+| TOTAL | 4 PROPOSTAS |  | 3.934.396,00 |  |  |  |  |

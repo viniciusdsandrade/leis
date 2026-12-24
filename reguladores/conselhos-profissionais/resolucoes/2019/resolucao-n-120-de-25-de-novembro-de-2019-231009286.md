@@ -23,7 +23,25 @@ A Presidente em exercício do Conselho Regional de Serviço Social - CRESS22ª R
 
 **Art. 1º** - Fixar a anuidade de pessoa física, a ser cobrada pelo Conselho Regional de Serviço Social - CRESS 22ª Região, no EXERCÍCIO DE 2020, dos/as profissionais assistentes sociais inscritos e a se inscreverem e para as pessoas jurídicas e demais taxas:
 
-<table><tr></tr><tr><td><p>EXERCICIO 2020</p></td></tr><tr><td><p>ANUIDADES</p></td></tr><tr><td><p>Anuidade de Pessoa Física: R$ 418,34 (Quatrocentos e dezoito reais e trinta e quatro centavos)</p></td></tr><tr><td><p>Anuidade de Pessoa Jurídica: R$ 602,19 (Seiscentos e dois reais e dezenove centavos)</p></td></tr><tr><td><p>TAXAS</p></td></tr><tr><td><p>Inscrição de Pessoa Física (abrangendo a expedição do Documento de Identidade Profissional): R$ 94,63 (Noventa e quatro reais e sessenta e três centavos)</p></td></tr><tr><td><p>Inscrição de Pessoa Jurídica (abrangendo a expedição do Certificado de Pessoa Física): R$ 118,30 (Cento e dezoito reais e trinta centavos)</p></td></tr><tr><td><p>Inscrição Secundária de Pessoa Física (abrangendo a expedição do Documento de Identidade Profissional): R$ 94,63 (Noventa e quatro reais e sessenta e três centavos)</p></td></tr><tr><td><p>Substituição do Documento de Identidade Profissional ou expedição de 2ª via: R$ 70,93 (Setenta reais e noventa e três centavos)</p></td></tr><tr><td><p>Substituição do Certificado de Registro de Pessoa Jurídica: R$ 47,29 (Quarenta e sete reais e vinte e nove centavos)</p></td></tr></table>
+EXERCICIO 2020
+
+ANUIDADES
+
+Anuidade de Pessoa Física: R$ 418,34 (Quatrocentos e dezoito reais e trinta e quatro centavos)
+
+Anuidade de Pessoa Jurídica: R$ 602,19 (Seiscentos e dois reais e dezenove centavos)
+
+TAXAS
+
+Inscrição de Pessoa Física (abrangendo a expedição do Documento de Identidade Profissional): R$ 94,63 (Noventa e quatro reais e sessenta e três centavos)
+
+Inscrição de Pessoa Jurídica (abrangendo a expedição do Certificado de Pessoa Física): R$ 118,30 (Cento e dezoito reais e trinta centavos)
+
+Inscrição Secundária de Pessoa Física (abrangendo a expedição do Documento de Identidade Profissional): R$ 94,63 (Noventa e quatro reais e sessenta e três centavos)
+
+Substituição do Documento de Identidade Profissional ou expedição de 2ª via: R$ 70,93 (Setenta reais e noventa e três centavos)
+
+Substituição do Certificado de Registro de Pessoa Jurídica: R$ 47,29 (Quarenta e sete reais e vinte e nove centavos)
 
 **Art. 2º** - Os prazos para pagamento da anuidade em cota única nos meses de janeiro, fevereiro, março, abril, serão os seguintes, de acordo com a deliberação do 47º Encontro Nacional CFESS/CRESS:31 (trinta e um) de janeiro de 2020 com vencimento do dia 5 ao dia 10 do mês de fevereiro;28 (vinte e oito) de fevereiro de 2020 com vencimento do dia 5 ao dia 10 do mês de março;31 (trinta e um) de março de 2020 com vencimento do dia 5 ao dia 10 do mês de abril;30 (trinta) de abril de 2020 com vencimento do dia 5 ao dia 10 do mês de maio. Parágrafo Primeiro: A anuidade de 2020que for quitada, neste mesmo exercício, em cota única nos meses de janeiro, fevereiro e março terá os seguintes descontos: Janeiro - 15% (quinze por cento); Fevereiro - 10% (dez por cento); Março - 5% (cinco por cento); Abril - valor integral, sem desconto. Parágrafo Segundo: A anuidade de 2020 poderá ser paga em até 6 (seis) parcelas, com valores iguais e sem desconto, cujas datas de vencimento serão: 1ª. Parcela - do dia 5 ao dia 10 de fevereiro de 2020; 2ª. Parcela - do dia 5 ao dia 10 de março de 2020;3ª. Parcela - do dia 5 ao dia 10 de abril de 2020; 4ª. Parcela - do dia 5 ao dia 10 de maio de 2020; 5ª. Parcela - do dia 5 ao dia 10 de junho de 2020; 6ª. Parcela - do dia 5 ao dia 10 de julho de 2020; Parágrafo Terceiro: A anuidade não paga em cota única até o quinto dia útil de maio de 2020, ou parcela não quitada nas datas de vencimento, indicadas artigo 2º, sofrerão os seguintes acréscimos: Multa de 2% (dois por cento) incidente sobre a anuidade; Juros simples de 1% (um por cento) ao mês. Parágrafo Quarto: As anuidades relativas a exercícios anteriores a 2019, não quitadas, sofrerão os mesmos acréscimos mencionados no parágrafo quarto deste artigo, inclusive em relação à incidência da multa de 2% (dois por cento). Parágrafo Quinto: A anuidade não paga em cota única e não parcelada até o 5º dia útil de junho de 2020, poderá ser parcelada em até 06 (seis) vezes, a critério do profissional interessado, sofrendo os acréscimos previstos no parágrafo 4º do presente artigo. Parágrafo Sexto: Os acréscimos referidos no parágrafo 3º do presente artigo devem ser calculados sobre o valor da anuidade, no mês em que for efetuado o pagamento.
 

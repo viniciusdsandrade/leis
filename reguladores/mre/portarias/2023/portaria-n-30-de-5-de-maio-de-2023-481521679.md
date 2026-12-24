@@ -21,7 +21,11 @@ A PRESIDENTE DA FUNDAÇÃO ALEXANDRE DE GUSMÃO - FUNAG, no exercício das atrib
 
 **Art. 1º** Tornar público o resultado da avaliação de desempenho institucional da FUNAG relativo ao período de 7 de maio de 2022 a 6 de maio de 2023, de acordo com as metas estabelecidas na Portaria nº 58, de 6 de maio de 2022, em consonância com art. 5°, § 8°, e art. 10°, § 1°, inciso VI, do Decreto n° 7.133/2010, conforme indicado abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Quantidade prevista</p></td>      <td rowspan="1" colspan="1"><p>Quantidade realizada</p></td>      <td rowspan="1" colspan="1"><p>Percentual alcançado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Realização de debates</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>59</p></td>      <td rowspan="1" colspan="1"><p>211%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edição de Obras</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>172%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>102</p></td>      <td rowspan="1" colspan="1"><p>192%</p></td>     </tr>    </tbody>   </table>
+| Indicador | Quantidade prevista | Quantidade realizada | Percentual alcançado |
+| --- | --- | --- | --- |
+| Realização de debates | 28 | 59 | 211% |
+| Edição de Obras | 25 | 43 | 172% |
+| Total | 53 | 102 | 192% |
 
 **Art. 2°** Esta portaria entrará em vigor na data de sua publicação.
 

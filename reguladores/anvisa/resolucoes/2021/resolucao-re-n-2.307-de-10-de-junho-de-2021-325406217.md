@@ -29,4 +29,6 @@ GRAZIELA COSTA ARAÚJO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código na REBLAS</p></td>      <td rowspan="1" colspan="1"><p>Nome do Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Expediente</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Alteração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>031</p></td>      <td rowspan="1" colspan="1"><p>MEDLAB Produtos Diagnósticos Ltda.</p></td>      <td rowspan="1" colspan="1"><p>3795058201</p></td>      <td rowspan="1" colspan="1"><p>Rua Otávio Teixeira Mendes Sobrinho, 35</p></td>      <td rowspan="1" colspan="1"><p>São Paulo/SP</p></td>      <td rowspan="1" colspan="1"><p>55.405.955/0001-10</p></td>      <td rowspan="1" colspan="1"><p>Alteração de escopo para as seguintes categorias: Alimentos; Produtos de higiene pessoal, cosméticos e perfumes; Produtos para saúde; Medicamentos; e Saneantes</p></td>     </tr>    </tbody>   </table>
+| Código na REBLAS | Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ | Alteração |
+| --- | --- | --- | --- | --- | --- | --- |
+| 031 | MEDLAB Produtos Diagnósticos Ltda. | 3795058201 | Rua Otávio Teixeira Mendes Sobrinho, 35 | São Paulo/SP | 55.405.955/0001-10 | Alteração de escopo para as seguintes categorias: Alimentos; Produtos de higiene pessoal, cosméticos e perfumes; Produtos para saúde; Medicamentos; e Saneantes |

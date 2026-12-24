@@ -33,7 +33,11 @@ Considerando os dados e documentos encaminhados pela Secretaria de Estado da Sa�
 
 **§ 1º** O total do recurso MAC anual do Estado do Rio Grande do Sul fica assim distribuído:
 
-<table><tr></tr><tr><td><p>Destinação</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>Fundo Estadual de Saúde</p></td><td><p>R$ 822.567.504,63</p></td></tr><tr><td><p>Fundos Municipais de Saúde</p></td><td><p>R$ 1.814.882.970,82</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 2.637.450.475,45</p></td></tr></table>
+| Destinação | Valor Anual (R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | R$ 822.567.504,63 |
+| Fundos Municipais de Saúde | R$ 1.814.882.970,82 |
+| TOTAL | R$ 2.637.450.475,45 |
 
 **§ 2º** O Estado e os Municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br.
 

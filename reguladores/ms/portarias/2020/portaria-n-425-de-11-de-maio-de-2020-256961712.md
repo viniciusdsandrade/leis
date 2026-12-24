@@ -39,7 +39,15 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 11 20 MG 05</p></td></tr><tr><td><p>I - denominação NOA Núcleo de Oftalmologia Avançada</p></td></tr><tr><td><p>II - CNPJ: 27.295.950/0001-47</p></td></tr><tr><td><p>III - CNES: 9378014</p></td></tr><tr><td><p>IV - endereço: Rua Victor Renault, nº 555, Bairro: Doutor Laerte Laende, Teofilo Otoni/MG, CEP: 39.803-151.</p></td></tr></table>
+Nº do SNT: 2 11 20 MG 05
+
+I - denominação NOA Núcleo de Oftalmologia Avançada
+
+II - CNPJ: 27.295.950/0001-47
+
+III - CNES: 9378014
+
+IV - endereço: Rua Victor Renault, nº 555, Bairro: Doutor Laerte Laende, Teofilo Otoni/MG, CEP: 39.803-151.
 
 **Art. 2°** Fica concedida autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -47,11 +55,15 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 20 MG 08</p></td></tr><tr><td><p>I - responsável técnico: Bruno Campos Madureira, oftalmologista, CRM 42822.</p></td></tr></table>
+Nº do SNT: 1 11 20 MG 08
+
+I - responsável técnico: Bruno Campos Madureira, oftalmologista, CRM 42822.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 20 SP 14</p></td></tr><tr><td><p>I - responsável técnico: César Kenji Suzuki, oftalmologista, CRM 78718.</p></td></tr></table>
+Nº do SNT: 1 11 20 SP 14
+
+I - responsável técnico: César Kenji Suzuki, oftalmologista, CRM 78718.
 
 **Art. 3°** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -63,7 +75,13 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 21 20 SP 13</p></td></tr><tr><td><p>I - responsável técnico: Vinícius Campos Molla, hematologista, CRM 158287;</p></td></tr><tr><td><p>II - membro: Maria Cristina Nunez, hematologista, CRM 151737;</p></td></tr><tr><td><p>III - membro: Pedro Henrique Arruda, hematologista, CRM 160876;</p></td></tr></table>
+Nº do SNT: 1 21 20 SP 13
+
+I - responsável técnico: Vinícius Campos Molla, hematologista, CRM 158287;
+
+II - membro: Maria Cristina Nunez, hematologista, CRM 151737;
+
+III - membro: Pedro Henrique Arruda, hematologista, CRM 160876;
 
 **Art. 4°** Fica concedida autorização para realizar retirada de órgãos e tecidos à equipe de saúde a seguir identificada:
 
@@ -71,7 +89,19 @@ RETIRADA DE ÓRGÃOS E TECIDOS: 24.20
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 71 20 RS 03</p></td></tr><tr><td><p>I - responsável técnico: Rodrigo Mariano, cirurgião geral e do aparelho digestivo, CRM 39606;</p></td></tr><tr><td><p>II - membro: Mohamad Hassen Hamaoui, cirurgião geral e do aparelho digestivo, CRM 36617;</p></td></tr><tr><td><p>III - membro: Cristine Suzana Trein, cirurgiã geral e cirurgiã pediátrica, CRM 35859;</p></td></tr><tr><td><p>IV - membro: Jane Cronst, cirurgiã do aparelho digestivo, CRM 36926;</p></td></tr><tr><td><p>V - membro: Fabian Silva Pires, cirurgião geral e urologista, CRM 19148;</p></td></tr><tr><td><p>VI - membro: Flávia Heinzsai Feier , cirurgiã geral e do aparelho digestivo, CRM 30123;</p></td></tr></table>
+Nº do SNT: 1 71 20 RS 03
+
+I - responsável técnico: Rodrigo Mariano, cirurgião geral e do aparelho digestivo, CRM 39606;
+
+II - membro: Mohamad Hassen Hamaoui, cirurgião geral e do aparelho digestivo, CRM 36617;
+
+III - membro: Cristine Suzana Trein, cirurgiã geral e cirurgiã pediátrica, CRM 35859;
+
+IV - membro: Jane Cronst, cirurgiã do aparelho digestivo, CRM 36926;
+
+V - membro: Fabian Silva Pires, cirurgião geral e urologista, CRM 19148;
+
+VI - membro: Flávia Heinzsai Feier , cirurgiã geral e do aparelho digestivo, CRM 30123;
 
 **Art. 5º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimento de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

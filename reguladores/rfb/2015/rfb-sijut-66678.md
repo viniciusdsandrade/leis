@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66678/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66678/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66678"
-sha256_texto: "aa2cb31b3389f84c57e2b8544e1a5bb7258687eec6c386197ced27186669c5cc"
+sha256_texto: "7c66ca13e618ba961bd964e3749c25d15a21df5f4304d5151cbbaf2acb657e02"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 24, de 29 de julho de 2015
@@ -39,4 +39,21 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.610.217/0001-01</p>  		</td>  		<td>  			<p>D'BOA  			ESPERANCA</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.00</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.610.217/0001-01</p>  		</td>  		<td>  			<p>D´BOA  			ESPERANCA</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.610.217/0001-01</p>  		</td>  		<td>  			<p>D´BOA  			ESPERANCA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.709.986/0001-85</p>  		</td>  		<td>  			<p>UNSER  			SCHNAPS - EXTRA PREMIUM</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.709.986/0001-85</p>  		</td>  		<td>  			<p>UNSER  			SCHNAPS - EXTRA PREMIUM</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.709.986/0001-85</p>  		</td>  		<td>  			<p>UNSER  			SCHNAPS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.709.986/0001-85</p>  		</td>  		<td>  			<p>UNSER  			SCHNAPS - EXTRA PREMIUM</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.949.307/0001-61</p>  		</td>  		<td>  			<p>DON  			GUERINO</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.949.307/0001-61</p>  		</td>  		<td>  			<p>DON  			GUERINO</p>  		</td>  		<td>  			<p>Acima  			de 2000ml</p>  		</td>  		<td>  			<p>2204.29.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.949.307/0001-61</p>  		</td>  		<td>  			<p>DON  			GUERINO</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.949.307/0001-61</p>  		</td>  		<td>  			<p>MALBEC  			DON GUERINO VINTAGE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.949.307/0001-61</p>  		</td>  		<td>  			<p>DON  			GUERINO TRAOS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.949.307/0001-61</p>  		</td>  		<td>  			<p>ALTO  			MONTE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>19.949.307/0001-61</p>  		</td>  		<td>  			<p>DON  			GUERINO SINAIS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>89.719.173/0001-78</p>  		</td>  		<td>  			<p>CACHAA  			- MARCA YAGUARA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>89.719.173/0001-78</p>  		</td>  		<td>  			<p>CACHAA  			MARCA YAGUARA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.610.217/0001-01 | D'BOA ESPERANCA | Acima de 2000ml | 2204.29.00 | E |
+| 03.610.217/0001-01 | D´BOA ESPERANCA | Acima de 1000ml | 2204.21.00 | E |
+| 03.610.217/0001-01 | D´BOA ESPERANCA | De 671ml até 1000ml | 2204.21.00 | F |
+| 08.709.986/0001-85 | UNSER SCHNAPS - EXTRA PREMIUM | De 671ml até 1000ml | 2208.40.00 | Q |
+| 08.709.986/0001-85 | UNSER SCHNAPS - EXTRA PREMIUM | Até 180ml | 2208.40.00 | G |
+| 08.709.986/0001-85 | UNSER SCHNAPS | De 671ml até 1000ml | 2208.40.00 | Q |
+| 08.709.986/0001-85 | UNSER SCHNAPS - EXTRA PREMIUM | De 181ml até 375ml | 2208.40.00 | K |
+| 19.949.307/0001-61 | DON GUERINO | Acima de 2000ml | 2204.29.00 | H |
+| 19.949.307/0001-61 | DON GUERINO | Acima de 2000ml | 2204.29.00 | H |
+| 19.949.307/0001-61 | DON GUERINO | De 181ml até 375ml | 2204.21.00 | E |
+| 19.949.307/0001-61 | MALBEC DON GUERINO VINTAGE | De 671ml até 1000ml | 2204.21.00 | J |
+| 19.949.307/0001-61 | DON GUERINO TRAOS | De 671ml até 1000ml | 2204.21.00 | J |
+| 19.949.307/0001-61 | ALTO MONTE | De 671ml até 1000ml | 2204.21.00 | J |
+| 19.949.307/0001-61 | DON GUERINO SINAIS | De 671ml até 1000ml | 2204.21.00 | H |
+| 89.719.173/0001-78 | CACHAA - MARCA YAGUARA | De 181ml até 375ml | 2208.40.00 | K |
+| 89.719.173/0001-78 | CACHAA MARCA YAGUARA | De 671ml até 1000ml | 2208.40.00 | Q |

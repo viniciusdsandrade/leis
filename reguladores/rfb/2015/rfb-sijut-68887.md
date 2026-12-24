@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68887/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68887/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68887"
-sha256_texto: "02a103646ffbce88ae72a91c31c2f9b207d700347737c58159fe8088278c76fc"
+sha256_texto: "079035f8d9dd5d3c805d82426da3e6185553ca557d035689cda3de844a9bb131"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 183, de 23 de outubro de 2015
@@ -27,7 +27,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>UNIVERSO  			EDITORA E PRODUTOS GRÁFICOS E PEDAGÓGICOS LTDA - ME</p>  		</td>  		<td>  			<p>04.536.623/0001-34</p>  		</td>  		<td>  			<p>19515.720949/2015-42</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| UNIVERSO EDITORA E PRODUTOS GRÁFICOS E PEDAGÓGICOS LTDA - ME | 04.536.623/0001-34 | 19515.720949/2015-42 |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

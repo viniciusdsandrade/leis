@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/20955/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/20955/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "20955"
-sha256_texto: "5a1b249b6449ef780a2b7f5110c7dd0467ca9cb053073792e29989988f21ee3e"
+sha256_texto: "14afbe8d41181bce4968ee31e260561fc7b069527f6c5db6b0be394c6485ab73"
 baixado_em: "2026-10-21"
 ---
 # Portaria Conjunta PGFN / RFB nº 12, de 18 de novembro de 2009
@@ -31,6 +31,7 @@ AUTORIZAÇÃO PARA RETENÇÃO E REPASSE DA QUOTA DO FUNDO DE PARTICIPAÇÃO
 
 Nome do Representante Legal Telefone: Fax: E-mail: \_\_\_\_\_\_\_\_\_,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Local. Data do Pedido \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Assinatura do Representante Legal DEFERIMENTO Defiro o pedido de retenção e repasse dos recursos do FPM para pagamento das prestações do parcelamento. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Local e Data \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Assinatura e Carimbo do Delegado/Inspetor da Receita Federal
 
-<table>   <tbody><tr>    <td>    <p>Nome do Representante    Legal</p>     <p>Telefone: Fax:</p>    <p>E-mail:</p>    <p>_________,_____________________________</p>    <p>Local. Data do Pedido</p>    <p>_______________________________________</p>    <p>Assinatura do    Representante Legal</p>     </td>    <td>    <p>DEFERIMENTO</p>    <p>Defiro o pedido de retenção e repasse dos recursos do    FPM para pagamento das prestações do parcelamento.</p>    <p>_______________________________________</p>    <p>Local e Data</p>    <p>_______________________________________</p>     <p>Assinatura e Carimbo do    Delegado/Inspetor da Receita Federal</p>    </td>    </tr>  </tbody></table>
+| Nome do Representante Legal<br>Telefone: Fax:<br>E-mail:<br>\_\_\_\_\_\_\_\_\_,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Local. Data do Pedido<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura do Representante Legal | DEFERIMENTO<br>Defiro o pedido de retenção e repasse dos recursos do FPM para pagamento das prestações do parcelamento.<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Local e Data<br>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura e Carimbo do Delegado/Inspetor da Receita Federal |
+| --- | --- |
 
 (\*) Publicado nesta data por ter sido omitido no DOU de 20-11-2009, Seção 1, págs. 68 e 69.

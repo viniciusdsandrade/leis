@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2510/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2510/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2510"
-sha256_texto: "07063ba0be5e1e109a19453414ec2f9f01ffdeee73be980fdbe1a6c44922171f"
+sha256_texto: "0e06e1b348668be74aba8cec5d5941319a115a48d4d0f892d88623d346bffc9a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 94, de 13 de julho de 1993
@@ -27,6 +27,12 @@ Declara a expressão monetária da UFIR diária para o dia 14, 15 e 16 de julho 
 
 DIA Cr$ 14/07/93 36.460,30 15/07/93 36.897,72 16/07/93 37.340,38
 
-<table>          <tbody>            <tr>              <td>                <div>                                     DIA              Cr$                </div>                <div>                                    14/07/93        36.460,30                </div>                <div>                                    15/07/93        36.897,72                </div>                <div>                                    16/07/93        37.340,38                </div>              </td>            </tr>          </tbody>        </table>
+DIA Cr$
+
+14/07/93 36.460,30
+
+15/07/93 36.897,72
+
+16/07/93 37.340,38
 
 OSIRIS DE AZEVEDO LOPES FILHO

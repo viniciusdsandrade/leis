@@ -121,7 +121,36 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — VALOR TOTAL A SER REPASSADO POR UF
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Valor Total</p></td></tr><tr><td><p>AC</p></td><td><p>R$ 450.450,00</p></td></tr><tr><td><p>AL</p></td><td><p>R$ 1.251.250,00</p></td></tr><tr><td><p>AM</p></td><td><p>R$ 1.526.525,00</p></td></tr><tr><td><p>AP</p></td><td><p>R$ 250.250,00</p></td></tr><tr><td><p>BA</p></td><td><p>R$ 4.004.000,00</p></td></tr><tr><td><p>CE</p></td><td><p>R$ 2.802.800,00</p></td></tr><tr><td><p>DF</p></td><td><p>R$ 800.800,00</p></td></tr><tr><td><p>ES</p></td><td><p>R$ 850.850,00</p></td></tr><tr><td><p>GO</p></td><td><p>R$ 1.376.375,00</p></td></tr><tr><td><p>MA</p></td><td><p>R$ 3.078.075,00</p></td></tr><tr><td><p>MG</p></td><td><p>R$ 4.004.000,00</p></td></tr><tr><td><p>MS</p></td><td><p>R$ 900.900,00</p></td></tr><tr><td><p>MT</p></td><td><p>R$ 950.950,00</p></td></tr><tr><td><p>PA</p></td><td><p>R$ 3.503.500,00</p></td></tr><tr><td><p>PB</p></td><td><p>R$ 925.925,00</p></td></tr><tr><td><p>PE</p></td><td><p>R$ 2.827.825,00</p></td></tr><tr><td><p>PI</p></td><td><p>R$ 975.975,00</p></td></tr><tr><td><p>PR</p></td><td><p>R$ 2.102.100,00</p></td></tr><tr><td><p>RJ</p></td><td><p>R$ 1.076.075,00</p></td></tr><tr><td><p>RN</p></td><td><p>R$ 875.875,00</p></td></tr><tr><td><p>RO</p></td><td><p>R$ 775.775,00</p></td></tr><tr><td><p>RR</p></td><td><p>R$ 250.250,00</p></td></tr><tr><td><p>RS</p></td><td><p>R$ 2.102.100,00</p></td></tr><tr><td><p>SC</p></td><td><p>R$ 1.476.475,00</p></td></tr><tr><td><p>SE</p></td><td><p>R$ 750.750,00</p></td></tr><tr><td><p>SP</p></td><td><p>R$ 4.004.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>R$ 375.375,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 44.269.225,00</p></td></tr></table>
+| UF | Valor Total |
+| --- | --- |
+| AC | R$ 450.450,00 |
+| AL | R$ 1.251.250,00 |
+| AM | R$ 1.526.525,00 |
+| AP | R$ 250.250,00 |
+| BA | R$ 4.004.000,00 |
+| CE | R$ 2.802.800,00 |
+| DF | R$ 800.800,00 |
+| ES | R$ 850.850,00 |
+| GO | R$ 1.376.375,00 |
+| MA | R$ 3.078.075,00 |
+| MG | R$ 4.004.000,00 |
+| MS | R$ 900.900,00 |
+| MT | R$ 950.950,00 |
+| PA | R$ 3.503.500,00 |
+| PB | R$ 925.925,00 |
+| PE | R$ 2.827.825,00 |
+| PI | R$ 975.975,00 |
+| PR | R$ 2.102.100,00 |
+| RJ | R$ 1.076.075,00 |
+| RN | R$ 875.875,00 |
+| RO | R$ 775.775,00 |
+| RR | R$ 250.250,00 |
+| RS | R$ 2.102.100,00 |
+| SC | R$ 1.476.475,00 |
+| SE | R$ 750.750,00 |
+| SP | R$ 4.004.000,00 |
+| TO | R$ 375.375,00 |
+| TOTAL | R$ 44.269.225,00 |
 
 ## ANEXO II — PARÂMETRO DE SELEÇÃO DA CÂMARA REFRIGERADA
 
@@ -131,13 +160,22 @@ O valor do incentivo por UF (Anexo I) deverá ser redistribuído de acordo com a
 
 Tabela 1 - Faixa de Variação do Volume das câmaras de investimento
 
-<table><tr></tr><tr><td><p>Volume variável de Armazenamento da Câmara Refrigerada:</p></td></tr><tr><td><p>200 à 280 L</p></td></tr><tr><td><p>300 à 350 L</p></td></tr><tr><td><p>400 à 450 L</p></td></tr></table>
+Volume variável de Armazenamento da Câmara Refrigerada:
+
+200 à 280 L
+
+300 à 350 L
+
+400 à 450 L
 
 ## ANEXO III
 
 INFORMAÇÃO A SER REPASSADA PELA CIB:
 
-<table><tr></tr><tr><td><p>UF</p></td></tr><tr><td><p>Município contemplado</p></td><td><p>Número de Câmaras Refrigeradas segundo Capacidade de Armazenamento</p></td></tr><tr><td></td><td><p>200 L</p></td><td><p>300 L</p></td><td><p>400 L</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| UF |  |  |  |
+| --- | --- | --- | --- |
+| Município contemplado | Número de Câmaras Refrigeradas segundo Capacidade de Armazenamento |  |  |
+|  | 200 L | 300 L | 400 L |
 
 ## ANEXO IV — Declaração de Recebimento do Equipamento pela Unidade Beneficiada
 

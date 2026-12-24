@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47369/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47369/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47369"
-sha256_texto: "068c9503c0893a98da53cedbfebdb003543c43e3dbb668ac0e76d9a8766e233b"
+sha256_texto: "fb8353be6a56bdde5d1ea722007ca5ffe0ac169ef01c521fa2e869872d9463aa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MNS nº 95, de 25 de outubro de 2013
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MANAUS-AM, em exercício, no uso das 
 
 Artigo único. Fica autorizado o fornecimento de 7.800 (sete mil e oitocentos) selos de controle, para produto estrangeiro a ser selado no exterior, Código TIPI 9829-14, tipo Uísque, Cor Amarela, para os produtos e quantidades abaixo identificadas, a saber:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Característica </p>    </td>    <td>    <p>Quantidade de Caixas </p>    </td>    <td>    <p>Quantidade de Unidade </p>    </td>   </tr>   <tr>    <td>    <p>CHIVAS REGAL </p>    </td>    <td>    <p>Uísque 12 anos; 12x1000ML </p>    </td>    <td>    <p>650 </p>    </td>    <td>    <p>7.800 </p>    </td>   </tr>   <tr>    <td>    <p>TOTAL </p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>-</p>    </td>    <td>    <p>7.800 </p>    </td>   </tr>  </table>
+| Marca Comercial | Característica | Quantidade de Caixas | Quantidade de Unidade |
+| --- | --- | --- | --- |
+| CHIVAS REGAL | Uísque 12 anos; 12x1000ML | 650 | 7.800 |
+| TOTAL | - | - | 7.800 |
 
 LEONARDO BARBOSA FROTA

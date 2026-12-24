@@ -33,11 +33,18 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 a) Relação de Candidatos: Ampla Concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RAPHAEL VIEIRA DA FONSECA ROCHA</p></td>      <td rowspan="1" colspan="1"><p>8,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ARTHUR BARRETTO DE ALMEIDA COSTA</p></td>      <td rowspan="1" colspan="1"><p>7,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>BRUNO FARAGE DA COSTA FELIPE</p></td>      <td rowspan="1" colspan="1"><p>7,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>RAPHAELA BORGES DAVID BINATO</p></td>      <td rowspan="1" colspan="1"><p>7,48</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | RAPHAEL VIEIRA DA FONSECA ROCHA | 8,36 |
+| 2º | ARTHUR BARRETTO DE ALMEIDA COSTA | 7,91 |
+| 3º | BRUNO FARAGE DA COSTA FELIPE | 7,63 |
+| 4º | RAPHAELA BORGES DAVID BINATO | 7,48 |
 
 b) Relação de Candidatos: Pessoa com deficiência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RAPHAELA BORGES DAVID BINATO</p></td>      <td rowspan="1" colspan="1"><p>7,48</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | RAPHAELA BORGES DAVID BINATO | 7,48 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

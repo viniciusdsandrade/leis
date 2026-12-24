@@ -23,7 +23,16 @@ REFORMULAÇÃO ORÇAMENTÁRIA SINTÉTICA EXERCÍCIO DE 2021 (EM REAIS)
 
 (disponível no portal www.crcmg.org.br)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>26.708.351,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos</p></td>      <td rowspan="1" colspan="1"><p>13.860.057,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços</p></td>      <td rowspan="1" colspan="1"><p>7.206.945,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4</p></td>      <td rowspan="1" colspan="1"><p>Financeiras</p></td>      <td rowspan="1" colspan="1"><p>307.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6</p></td>      <td rowspan="1" colspan="1"><p>Tributárias e Contributivas</p></td>      <td rowspan="1" colspan="1"><p>5.222.489,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9</p></td>      <td rowspan="1" colspan="1"><p>Outras Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p> 111.860,00 </p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>441.649,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p> 441.649,00 </p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>27.150.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1 | DESPESAS CORRENTES |  | 26.708.351,00 |
+| --- | --- | --- | --- |
+| 6.3.1.1 | Pessoal e Encargos | 13.860.057,00 |  |
+| 6.3.1.3 | Uso de Bens e Serviços | 7.206.945,00 |  |
+| 6.3.1.4 | Financeiras | 307.000,00 |  |
+| 6.3.1.6 | Tributárias e Contributivas | 5.222.489,00 |  |
+| 6.3.1.9 | Outras Despesas Correntes | 111.860,00 |  |
+| 6.3.2 | DESPESAS DE CAPITAL |  | 441.649,00 |
+| 6.3.2.1 | Investimentos | 441.649,00 |  |
+|  | TOTAL |  | 27.150.000,00 |
 
 RECURSOS UTILIZADOS:
 

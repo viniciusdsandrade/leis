@@ -35,4 +35,7 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código do Procedimento</p></td>      <td rowspan="1" colspan="1"><p>Nome do Procedimento</p></td>      <td rowspan="1" colspan="1"><p>Inclusão dos Atributos Abaixo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04.03.01.012-8</p></td>      <td rowspan="1" colspan="1"><p>Microcirurgia Cerebral Endoscópica</p></td>      <td rowspan="1" colspan="1"><p>Inclui Atributo Complementar: 006-CNRAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04.06.01.093-5</p></td>      <td rowspan="1" colspan="1"><p>Revascularização Miocárdica c/ uso de Extracorpórea (c/ 2 ou mais enxertos)</p></td>      <td rowspan="1" colspan="1"><p>Inclui Atributo Complementar: 006-CNRAC</p></td>     </tr>    </tbody>   </table>
+| Código do Procedimento | Nome do Procedimento | Inclusão dos Atributos Abaixo |
+| --- | --- | --- |
+| 04.03.01.012-8 | Microcirurgia Cerebral Endoscópica | Inclui Atributo Complementar: 006-CNRAC |
+| 04.06.01.093-5 | Revascularização Miocárdica c/ uso de Extracorpórea (c/ 2 ou mais enxertos) | Inclui Atributo Complementar: 006-CNRAC |

@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Estado de Santa Catarina na Propo
 
 **Art. 1º** Ficam habilitados leitos da Unidade de Terapia Intensiva (UTI) Adulto Tipo II, do estabelecimento de saúde a seguir descrito:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL R$ (LEITOS NOVOS)</p></td></tr><tr><td><p>SC</p></td><td><p>420000</p></td><td><p>IÇARA</p></td><td><p>FUNDAÇÃO SOCIAL HOSPITALAR DE IÇARA</p></td><td><p>2420015</p></td><td><p>ESTADUAL</p></td><td><p>115574</p></td><td><p>TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>10</p></td><td><p>10</p></td><td><p>1.397.862,40</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL R$ (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | 420000 | IÇARA | FUNDAÇÃO SOCIAL HOSPITALAR DE IÇARA | 2420015 | ESTADUAL | 115574 | TIPO II | 26.01 - UTI II ADULTO | 10 | 10 | 1.397.862,40 |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação de técnicos da Secretaria de Atenção Especializada à Saúde - SAES/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terá suspenso os efeitos de sua habilitação.
 

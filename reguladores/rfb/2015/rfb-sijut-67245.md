@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67245/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67245/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67245"
-sha256_texto: "b18d2fa7793871ca5742766814cdb62f431d8b1c24fefe9a70454bc94d09ba6d"
+sha256_texto: "f1ef3d5a5ee37d673d452c82b583268dcc5ccb8181c4f3fe6347ace14121fac4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/ATA nº 4, de 20 de agosto de 2015
@@ -43,8 +43,11 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>642.942.777-34</p>  		</td>  		<td>  			<p>804.121.908-00</p>  		</td>  	</tr>  </table>
+| 642.942.777-34 | 804.121.908-00 |
+| --- | --- |
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>49.583.404/0001-44</p>  		</td>  		<td>  			<p>56.125.131/0001-50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.778.097/0001-15</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+| 49.583.404/0001-44 | 56.125.131/0001-50 |
+| --- | --- |
+| 62.778.097/0001-15 |  |

@@ -45,4 +45,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>AMAZONIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>PE</p></td><td><p>261560</p></td><td><p>TRINDADE</p></td><td><p>9453318</p></td><td><p>MUNICIPAL</p></td><td><p>106941</p></td><td><p>OPÇÃO II</p></td><td><p>NÃO</p></td><td><p>82.67 - UPA 24H NOVA OPCAO II</p></td><td><p>R$ 630.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | AMAZONIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 261560 | TRINDADE | 9453318 | MUNICIPAL | 106941 | OPÇÃO II | NÃO | 82.67 - UPA 24H NOVA OPCAO II | R$ 630.000,00 |

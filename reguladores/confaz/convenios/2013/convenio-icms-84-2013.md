@@ -45,4 +45,43 @@ CONVÊNIO
 
 ## ANEXO
 
-<table><tbody><tr><td> <p>EQUIPAMENTO</p> </td> <td> <p>CLASSIFICAÇÃO<br> NCM</p> </td> </tr><tr><td> <p>MISTURADEIRA RÁPIDA 24 KG 220V/60HZ TRIF - NR12</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>DOSADOR/RESFRIADOR 220V/50HZ MONOF</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>CILINDRO RL4 220V/60HZ TRIF - NR12</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>MODELADORA 220V/60HZ TRIF - NR12</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>MOINHO 220V/60HZ TRIF - NR12</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>FATIADEIRA SEM DESCASCADOR E SEM EMBALADORA 220V/60HZ TRIF - NR12</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>DIVISORA MANUAL DVC 30</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>DIVISORA BOLEADORA 220V/60HZ TRIF</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>MISTURADEIRA ESPIRAL 220V/60HZ TRIF - NR12</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>BATEDEIRA 40L 220V/60HZ TRIF - NR12</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>CARRO P/ TACHO DA BATEDEIRA 40/50L</p> </td> <td> <p>8438.90.00</p> </td> </tr><tr><td> <p>LAMINADORA LCM 1200 220V/60HZ TRIF - NR12</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>CAMARA FERM. CONTROLADA P20 220V/60HZ MONOF</p> </td> <td> <p>8419.50.10</p> </td> </tr><tr><td> <p>DIVISORA MODELADORA C650 220V/60HZ TRIF - NR12</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>FORNO ROTOMAX NG 8.64 MAST GÁS 220V/60HZ TRIF - C/V</p> </td> <td> <p>8417.20.00</p> </td> </tr><tr><td> <p>FORNO ROTOMAX 1.10 MAST ELÉTRICO 220V/60HZ TRIF- C/V</p> </td> <td> <p>8514.30.11</p> </td> </tr><tr><td> <p>CARRO ROTOMAX NG 8.64 - 16 DIVISÕES</p> </td> <td> <p>8417.90.00</p> </td> </tr><tr><td> <p>CARRO ROTOMAX 1.10 - 30 DIVISÕES</p> </td> <td> <p>8514.90.00</p> </td> </tr><tr><td> <p>FORNO PETIT GÁS 220V/60HZ TRIF - C/V</p> </td> <td> <p>8417.20.00</p> </td> </tr><tr><td> <p>FORNO PETIT ELÉT. 220V/60HZ TRIF - C/V</p> </td> <td> <p>8514.30.11</p> </td> </tr><tr><td> <p>FORNO PETIT - 12 DIVISÕES</p> </td> <td> <p>8514.90.00</p> </td> </tr><tr><td> <p>FORNO PETIT - 22 DIVISÕES</p> </td> <td> <p>8417.90.00</p> </td> </tr><tr><td> <p>FORNO CICLOTÉRMICO GÁS 220V/60HZ TRIF - C/V</p> </td> <td> <p>8417.20.00</p> </td> </tr><tr><td> <p>FORNO OLIMPO A GÁS 220V/60HZ TRIF - C/V</p> </td> <td> <p>8419.81.90</p> </td> </tr><tr><td> <p>FORNO CORAL 4.0 ELET. 220V/60HZ TRIF - C/V</p> </td> <td> <p>8514.30.11</p> </td> </tr><tr><td> <p>CAVALETE INOX FORNO CORAL 4.0</p> </td> <td> <p>8514.90.00</p> </td> </tr><tr><td> <p>ESTUFA P/ FORNO CORAL 4.0 - INOX</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>FORNO VIPINHO A GÁS MONF 220V/60HZ</p> </td> <td> <p>8417.20.00</p> </td> </tr><tr><td> <p>FORNO VIPÃO ELÉT. 220V/60HZ TRIF - C/V</p> </td> <td> <p>8414.30.11</p> </td> </tr><tr><td> <p>FORNO VIPÃO EVOL ELÉT. 220V/60HZ TRIF - C/V</p> </td> <td> <p>8414.30.11</p> </td> </tr><tr><td> <p>FORNO VIPÃO UNO EVOL GÁS 220V/60HZ TRIF - C/V</p> </td> <td> <p>8417.20.00</p> </td> </tr><tr><td> <p>FORNO TURBOMAX GÁS 220V/60HZ TRIF - C/V</p> </td> <td> <p>8417.20.00</p> </td> </tr><tr><td> <p>FORNO COMB MULTI 12GNs 220V/60HZ TRIF - C/V</p> </td> <td> <p>8417.20.00</p> </td> </tr><tr><td> <p>FORNO CORAL COMB ELÉT. 220V/60HZ TRIF - C/V</p> </td> <td> <p>8419.81.90</p> </td> </tr><tr><td> <p>ESTUFA AUTOMÁTICA INOX 2.1 220V/60HZ TRIF</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>CABINE DE PINTURA 220V/60HZ TRIF</p> </td> <td> <p>8438.10.00</p> </td> </tr><tr><td> <p>FORNO MILLENIUM 2CL ELÉT. 220V/60HZ TRIF - C/V</p> </td> <td> <p>8514.30.11</p> </td> </tr><tr><td> <p>MODULO MILLENIUM CC 220V/60HZ - C/VAPOR</p> </td> <td> <p>8514.90.00</p> </td> </tr></tbody></table>
+| EQUIPAMENTO | CLASSIFICAÇÃO<br>NCM |
+| --- | --- |
+| MISTURADEIRA RÁPIDA 24 KG 220V/60HZ TRIF - NR12 | 8438.10.00 |
+| DOSADOR/RESFRIADOR 220V/50HZ MONOF | 8438.10.00 |
+| CILINDRO RL4 220V/60HZ TRIF - NR12 | 8438.10.00 |
+| MODELADORA 220V/60HZ TRIF - NR12 | 8438.10.00 |
+| MOINHO 220V/60HZ TRIF - NR12 | 8438.10.00 |
+| FATIADEIRA SEM DESCASCADOR E SEM EMBALADORA 220V/60HZ TRIF - NR12 | 8438.10.00 |
+| DIVISORA MANUAL DVC 30 | 8438.10.00 |
+| DIVISORA BOLEADORA 220V/60HZ TRIF | 8438.10.00 |
+| MISTURADEIRA ESPIRAL 220V/60HZ TRIF - NR12 | 8438.10.00 |
+| BATEDEIRA 40L 220V/60HZ TRIF - NR12 | 8438.10.00 |
+| CARRO P/ TACHO DA BATEDEIRA 40/50L | 8438.90.00 |
+| LAMINADORA LCM 1200 220V/60HZ TRIF - NR12 | 8438.10.00 |
+| CAMARA FERM. CONTROLADA P20 220V/60HZ MONOF | 8419.50.10 |
+| DIVISORA MODELADORA C650 220V/60HZ TRIF - NR12 | 8438.10.00 |
+| FORNO ROTOMAX NG 8.64 MAST GÁS 220V/60HZ TRIF - C/V | 8417.20.00 |
+| FORNO ROTOMAX 1.10 MAST ELÉTRICO 220V/60HZ TRIF- C/V | 8514.30.11 |
+| CARRO ROTOMAX NG 8.64 - 16 DIVISÕES | 8417.90.00 |
+| CARRO ROTOMAX 1.10 - 30 DIVISÕES | 8514.90.00 |
+| FORNO PETIT GÁS 220V/60HZ TRIF - C/V | 8417.20.00 |
+| FORNO PETIT ELÉT. 220V/60HZ TRIF - C/V | 8514.30.11 |
+| FORNO PETIT - 12 DIVISÕES | 8514.90.00 |
+| FORNO PETIT - 22 DIVISÕES | 8417.90.00 |
+| FORNO CICLOTÉRMICO GÁS 220V/60HZ TRIF - C/V | 8417.20.00 |
+| FORNO OLIMPO A GÁS 220V/60HZ TRIF - C/V | 8419.81.90 |
+| FORNO CORAL 4.0 ELET. 220V/60HZ TRIF - C/V | 8514.30.11 |
+| CAVALETE INOX FORNO CORAL 4.0 | 8514.90.00 |
+| ESTUFA P/ FORNO CORAL 4.0 - INOX | 8438.10.00 |
+| FORNO VIPINHO A GÁS MONF 220V/60HZ | 8417.20.00 |
+| FORNO VIPÃO ELÉT. 220V/60HZ TRIF - C/V | 8414.30.11 |
+| FORNO VIPÃO EVOL ELÉT. 220V/60HZ TRIF - C/V | 8414.30.11 |
+| FORNO VIPÃO UNO EVOL GÁS 220V/60HZ TRIF - C/V | 8417.20.00 |
+| FORNO TURBOMAX GÁS 220V/60HZ TRIF - C/V | 8417.20.00 |
+| FORNO COMB MULTI 12GNs 220V/60HZ TRIF - C/V | 8417.20.00 |
+| FORNO CORAL COMB ELÉT. 220V/60HZ TRIF - C/V | 8419.81.90 |
+| ESTUFA AUTOMÁTICA INOX 2.1 220V/60HZ TRIF | 8438.10.00 |
+| CABINE DE PINTURA 220V/60HZ TRIF | 8438.10.00 |
+| FORNO MILLENIUM 2CL ELÉT. 220V/60HZ TRIF - C/V | 8514.30.11 |
+| MODULO MILLENIUM CC 220V/60HZ - C/VAPOR | 8514.90.00 |

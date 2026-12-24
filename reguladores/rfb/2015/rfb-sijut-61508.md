@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61508/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61508/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61508"
-sha256_texto: "287df2c32dc78a06d102cfd8aa496365f33d0ce8725c3a6ec31aa20f62b1fbbb"
+sha256_texto: "170928541877c65ad1b44a5cc2b059fd6e6d82273fd4dad68d7acf2b7e396884"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CBA nº 63, de 24 de fevereiro de 2015
@@ -25,7 +25,9 @@ A Delegada da Receita Federal em Cuiabá-MT, no uso da atribuição que lhe conf
 
 **Art. 1º** Fica excluída do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional a pessoa jurídica, a seguir identificada, em virtude de infração ao disposto no art. 15 da Resolução Comitê Gestor do Simples Nacional (CGSN) nº 94, de 2011 - Excesso de Receita Bruta no ano-calendário imediatamente anterior à opção pelo Simples Nacional.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: M. G. VIDOTTI EIRELI - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			02.639.830/0001-99</p>  		</td>  	</tr>  </table>
+Nome Empresarial: M. G. VIDOTTI EIRELI - EPP
+
+CNPJ: 02.639.830/0001-99
 
 **Art. 2º** Os efeitos da exclusão dar-se-ão a partir de 1º de janeiro de 2013, conforme disposto no art. 76 da Resolução Comitê Gestor do Simples Nacional (CGSN) nº 94, de 2011.
 

@@ -25,7 +25,11 @@ O COMITÊ EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 "Art. 1º Encerrar a investigação com aplicação de direito compensatório definitivo, por um prazo de até 5 (cinco) anos, às importações brasileiras de corpos moedores em ferro fundido e/ou aço ligado ao cromo, para aplicação em moinhos, com percentual de cromo de 17,6 a 22 e diâmetro de 57 a 64 mm, percentual de cromo de 22 a 28 e diâmetro de 11 a 28 mm, e percentual de cromo de 28 a 32 e diâmetro de 22 a 35 mm, comumente classificadas no item 7325.91.00 da Nomenclatura Comum do Mercosul - NCM, originárias da Índia, a ser recolhido sob a forma de alíquota ad valorem, nos montantes abaixo especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Compensatório Definitivo (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>AIA Engineering Limited</p></td>      <td rowspan="1" colspan="1"><p>6,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Welcast Steels Ltd.</p></td>      <td rowspan="1" colspan="1"><p>6,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Demais produtores</p></td>      <td rowspan="1" colspan="1"><p>6,5</p></td>     </tr>    </tbody>   </table>
+| Origem | Produtor/Exportador | Direito Compensatório Definitivo (%) |
+| --- | --- | --- |
+| Índia | AIA Engineering Limited | 6,5 |
+| Índia | Welcast Steels Ltd. | 6,5 |
+| Índia | Demais produtores | 6,5 |
 
 " (NR)
 

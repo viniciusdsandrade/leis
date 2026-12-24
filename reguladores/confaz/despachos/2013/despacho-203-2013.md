@@ -25,6 +25,10 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 203 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 3 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>DIGITAL INFO ELETRO LTDA ME</p> </td> <td> <p>13.839.079/0001-90</p> </td> <td> <p>Rua Dr. Cisalpino Marques Gontijo, 440 - Sala</p> <p>Bairro: São José</p> <p>Bom Despacho/MG</p> <p>CEP: 35.600-000</p> </td> </tr><tr><td> <p>A G LEMOS ME</p> </td> <td> <p>12.211.750/0001-91</p> </td> <td> <p>Av. Godofredo Maciel, 2238 Sl 201</p> <p>Bairro: Maraponga</p> <p>Fortaleza/CE</p> <p>CEP: 60.710-684</p> </td> </tr><tr><td> <p>LUCAS SAMUEL PEREIRA ALVES 01223205495</p> </td> <td> <p>11.809.079/0001-12</p> </td> <td> <p>Rua Maria Pinheiro dos Santos, 144</p> <p>Bairro: Jacintinho</p> <p>Maceió/AL</p> <p>CEP: 57.041-170</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| DIGITAL INFO ELETRO LTDA ME | 13.839.079/0001-90 | Rua Dr. Cisalpino Marques Gontijo, 440 - Sala<br>Bairro: São José<br>Bom Despacho/MG<br>CEP: 35.600-000 |
+| A G LEMOS ME | 12.211.750/0001-91 | Av. Godofredo Maciel, 2238 Sl 201<br>Bairro: Maraponga<br>Fortaleza/CE<br>CEP: 60.710-684 |
+| LUCAS SAMUEL PEREIRA ALVES 01223205495 | 11.809.079/0001-12 | Rua Maria Pinheiro dos Santos, 144<br>Bairro: Jacintinho<br>Maceió/AL<br>CEP: 57.041-170 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

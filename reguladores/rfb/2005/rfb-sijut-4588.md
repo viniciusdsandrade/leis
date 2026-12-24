@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4588/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4588/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4588"
-sha256_texto: "c6a393e64abdace1c1b9db80dc1bf1d02fc130c0600b2a8a19616c06c3909078"
+sha256_texto: "28a1b8d95293a79df0e148eaf54ac50989342e86d9c5f37a2e02deee990cba5f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Corat nº 38, de 9 de maio de 2005
@@ -27,4 +27,16 @@ Artigo único. Dar publicidade ao número total de parcelamentos deferidos e res
 
 RF PARCELAMENTO DEFERIDO VALOR PARCELADO (R$) 1ª 965 14.928.001,09 2ª 587 12.257.807,81 3ª 490 3.821.501,49 4ª 868 80.719.168,65 5ª 824 4.265.289,70 6ª 971 26.452.260,05 7ª 1.560 45.962.845,79 8ª 1.772 113.841.940,55 9ª 1.050 37.241.553,73 10ª 780 20.564.947,90 TOTAL 9.867 360.055.316,76
 
-<table>    <tbody><tr>     <td>       <p>RF</p>     </td>          <td>     <p>PARCELAMENTO     DEFERIDO </p>     </td>          <td>     <p>VALOR     PARCELADO (R$) </p>       </td>         </tr>    <tr>     <td>     <p>1<del>ª</del></p>     </td>          <td>     <p>965 </p>       </td>          <td>     <p>14.928.001,09 </p>     </td>         </tr>    <tr>     <td>     <p>2<del>ª</del></p>       </td>          <td>     <p>587 </p>     </td>          <td>     <p>12.257.807,81 </p>     </td>         </tr>      <tr>     <td>     <p>3<del>ª</del></p>     </td>          <td>     <p>490 </p>     </td>            <td>     <p>3.821.501,49 </p>     </td>         </tr>    <tr>     <td>     <p>4<del>ª</del></p>       </td>          <td>     <p>868 </p>     </td>          <td>     <p>80.719.168,65 </p>     </td>         </tr>      <tr>     <td>     <p>5<del>ª</del></p>     </td>          <td>     <p>824 </p>     </td>            <td>     <p>4.265.289,70 </p>     </td>         </tr>    <tr>     <td>     <p>6<del>ª</del></p>       </td>          <td>     <p>971 </p>     </td>          <td>     <p>26.452.260,05 </p>     </td>         </tr>      <tr>     <td>     <p>7<del>ª</del></p>     </td>          <td>     <p>1.560 </p>     </td>            <td>     <p>45.962.845,79 </p>     </td>         </tr>    <tr>     <td>     <p>8<del>ª</del></p>       </td>          <td>     <p>1.772 </p>     </td>          <td>     <p>113.841.940,55 </p>     </td>         </tr>      <tr>     <td>     <p>9<del>ª</del></p>     </td>          <td>     <p>1.050 </p>     </td>            <td>     <p>37.241.553,73 </p>     </td>         </tr>    <tr>     <td>     <p>10<del>ª</del></p>       </td>          <td>     <p>780 </p>     </td>          <td>     <p>20.564.947,90 </p>     </td>         </tr>      <tr>     <td>     <p>TOTAL</p>     </td>          <td>     <p>9.867 </p>     </td>          <td>       <p>360.055.316,76 </p>     </td>         </tr>   </tbody></table>
+| RF | PARCELAMENTO DEFERIDO | VALOR PARCELADO (R$) |
+| --- | --- | --- |
+| 1~~ª~~ | 965 | 14.928.001,09 |
+| 2~~ª~~ | 587 | 12.257.807,81 |
+| 3~~ª~~ | 490 | 3.821.501,49 |
+| 4~~ª~~ | 868 | 80.719.168,65 |
+| 5~~ª~~ | 824 | 4.265.289,70 |
+| 6~~ª~~ | 971 | 26.452.260,05 |
+| 7~~ª~~ | 1.560 | 45.962.845,79 |
+| 8~~ª~~ | 1.772 | 113.841.940,55 |
+| 9~~ª~~ | 1.050 | 37.241.553,73 |
+| 10~~ª~~ | 780 | 20.564.947,90 |
+| TOTAL | 9.867 | 360.055.316,76 |

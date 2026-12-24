@@ -31,8 +31,16 @@ AYRTON GALICIANI MARTINELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>147524</p></td><td><p>Últimos Dias de Super Herói</p></td><td><p>Fundação Thiago de Moraes Gonzaga</p></td><td><p>Manutenção e temporada do espetáculo Últimos Dias de Super Herói, com 50 apresentações na cidade de Porto Alegre/RS.</p></td><td><p>50.000,00</p></td></tr><tr><td><p>121350</p></td><td><p>Concertos Paraná</p></td><td><p>Apolônia Produções Culturais S/S LTDA</p></td><td><p>14 concertos com a Orquestra de Câmara "Solistas de Londrina" entre junho e dezembro de 2012.</p></td><td><p>140.000,00</p></td></tr><tr><td><p>159551</p></td><td><p>Festival de Blues e Jazz de Tiradentes 2016</p></td><td><p>Milton Flores Furtado - ME</p></td><td><p>12 shows gratuitos, em palcos montados na Praça da Rodoviária e no Santíssimo Resort.</p></td><td><p>260.000,00</p></td></tr><tr><td><p>163587</p></td><td><p>Erwin Wurm &amp;#x2013; O Corpo é a Casa</p></td><td><p>Magnetoscopio Produções LTDA</p></td><td><p>Exposição de Artes Visuais no CCBB de São Paulo com itinerância às unidades de Belo Horizonte, Brasília e Rio de Janeiro.</p></td><td><p>4.800.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 147524 | Últimos Dias de Super Herói | Fundação Thiago de Moraes Gonzaga | Manutenção e temporada do espetáculo Últimos Dias de Super Herói, com 50 apresentações na cidade de Porto Alegre/RS. | 50.000,00 |
+| 121350 | Concertos Paraná | Apolônia Produções Culturais S/S LTDA | 14 concertos com a Orquestra de Câmara "Solistas de Londrina" entre junho e dezembro de 2012. | 140.000,00 |
+| 159551 | Festival de Blues e Jazz de Tiradentes 2016 | Milton Flores Furtado - ME | 12 shows gratuitos, em palcos montados na Praça da Rodoviária e no Santíssimo Resort. | 260.000,00 |
+| 163587 | Erwin Wurm &amp;#x2013; O Corpo é a Casa | Magnetoscopio Produções LTDA | Exposição de Artes Visuais no CCBB de São Paulo com itinerância às unidades de Belo Horizonte, Brasília e Rio de Janeiro. | 4.800.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>147301</p></td><td><p>Tocata 2014</p></td><td><p>Maria Ângela de Azevedo Bittar</p></td><td><p>Concerto musical que propicia a apresentação de orquestras, Bandas, Corais Eruditos, Pianistas e grupos de música instrumental em geral.</p></td><td><p>50.000,00</p></td></tr><tr><td><p>149607</p></td><td><p>Sociedade Polono-brasileira Tadeusz Kosciuszko</p></td><td><p>Creare Gestão Ltda. ME</p></td><td><p>Livro e exposição comemorativos que irão apresentar aspectos da casa cultural Sociedade Polono-brasileira Tadeusz Kosciuszko, com sede em Curitiba/PR.</p></td><td><p>100.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 147301 | Tocata 2014 | Maria Ângela de Azevedo Bittar | Concerto musical que propicia a apresentação de orquestras, Bandas, Corais Eruditos, Pianistas e grupos de música instrumental em geral. | 50.000,00 |
+| 149607 | Sociedade Polono-brasileira Tadeusz Kosciuszko | Creare Gestão Ltda. ME | Livro e exposição comemorativos que irão apresentar aspectos da casa cultural Sociedade Polono-brasileira Tadeusz Kosciuszko, com sede em Curitiba/PR. | 100.000,00 |

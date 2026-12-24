@@ -21,6 +21,11 @@ O REITOR DA UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO, nomeado pelo Decreto de 30
 
 **Art. 1º** Alterar a Portaria GR/UFRPE nº 687/2020, de 12/08/2020, publicada no Diário Oficial da União de 13/08/2020, Seção 1, página 59, alterada pelas Portarias GR/UFRPE nº 765/2021, de 01/09/2021, e nº 1.405/2022, de 18/11/2022, que alterou a Estrutura Organizacional da Secretaria de Tecnologias Digitais - STD, nos termos a seguir, permanecendo os demais termos inalterados, conforme Despacho nº 18826/2023-DAP-PROGEPE, de 14/04/2023, constante no processo mencionado: (Processo UFRPE nº 23082.004588/2020-51)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Onde se lê:</p></td>      <td rowspan="1" colspan="2"><p>Leia-se:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Sistemas - CSIST.DSC</p></td>      <td rowspan="1" colspan="1"><p>---</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Sistemas - CSIST.DSC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>---</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Suporte ao Usuário - CSAU.STD</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>      <td rowspan="1" colspan="1"><p>Coordenadoria de Suporte ao Usuário - CSAU.STD</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Onde se lê:</td><td colspan="2">Leia-se:</td></tr>
+<tr><td>FG-01</td><td>Coordenadoria de Sistemas - CSIST.DSC</td><td>---</td><td>Coordenadoria de Sistemas - CSIST.DSC</td></tr>
+<tr><td>---</td><td>Coordenadoria de Suporte ao Usuário - CSAU.STD</td><td>FG-01</td><td>Coordenadoria de Suporte ao Usuário - CSAU.STD</td></tr>
+</table>
 
 MARCELO BRITO CARNEIRO LEÃO

@@ -83,7 +83,40 @@ ANDRÉ LUIZ SANTA CRUZ RAMOS
 
 ## ANEXO I — CHECKLIST - REGISTRO AUTOMÁTICO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>S/N</p> 			</td> 			<td> 			<p>DOCUMENTOS OBRIGATÓRIOS PARA OS EMPRESÁRIOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Requerimento físico ou eletrônico - Capa de Processo (art. 1.151 do Código Civil e art. 33 do Decreto nº 1.800, de 30 de janeiro de 1996).</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Apresentar requerimento físico ou eletrônico devidamente preenchido e assinado.</p>  			<p>Nota: Substituível pelo realizado eletronicamente.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Anexar procuração, com poderes específicos para assinatura do requerimento e, se por instrumento particular, com firma reconhecida (art. 63 da Lei nº 8.934, de 1994).</p>  			<p>Nota: Deve ser apresentada quando o requerimento físico ou eletrônico for assinado por procurador.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instrumento de inscrição/constituição (art. 37, I, c/c art. 42, § 3º da Lei nº 8.934, de 1994).</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Apresentar o instrumento original e padronizado.</p>  			<p>Nota: A Junta Comercial, preferencialmente através do sistema informatizado por ela utilizado, fará a conferência do instrumento padrão.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Apor o visto de advogado no instrumento de constituição (art. 36 do Decreto nº 1.800, de 1996).</p>  			<p>Nota: Fica dispensado o visto de advogado no instrumento de constituição da empresa enquadrada como Microempresa - ME ou Empresa de Pequeno Porte - EPP.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Apor a assinatura(s) no instrumento e rubricar as demais folhas, quando não assinado de forma eletrônica.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Anexar cópia do documento de identidade dos administradores (art. 37, V, da Lei nº 8.934, de 1994, e art. 34, V, do Decreto nº 1.800, de 1996).</p>  			<p>Notas:</p>  			<p>- Caso a cópia não seja autenticada por cartório, a autenticação poderá ser efetuada: (i) pelo servidor, no ato da apresentação da documentação, à vista do documento original;</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>ou (ii) pelo advogado ou contador da parte interessada, mediante declaração aprovada pelo Departamento Nacional de Registro Empresarial e Integração - DREI.</p>  			<p>- A certificação digital supre a exigência de apresentação de prova de identidade nos casos exigidos pela legislação e normas do Registro Mercantil.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Emancipado:</p>  			<p>Anexar certidão do registro civil.</p>  			<p>Nota: A prova da emancipação do menor deverá ser comprovada exclusivamente mediante a apresentação da certidão do registro civil.</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Imigrante:</p>  			<p>Anexar cópia do documento de identidade do imigrante, emitido por autoridade brasileira, com a comprovação da condição de residente ou documento comprobatório de sua solicitação à autoridade competente, acompanhado de documento de viagem</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>válido (art. 1º, caput, e § 3º da Instrução Normativa DREI nº 34, de 3 de março de 2017).</p>  			<p>Notas:</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>- Caso a cópia não seja autenticada por cartório, a autenticação poderá ser efetuada: (i) pelo servidor, no ato da apresentação da documentação, à vista do documento original; ou (ii) pelo advogado ou contador da parte interessada, mediante declaração aprovada pelo DREI.</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>- A certificação digital supre a exigência de apresentação de prova de identidade nos casos exigidos pela legislação e normas do Registro Mercantil.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Estrangeiro - Pessoa física:</p>  			<p>Anexar cópia do documento de identidade (§ 2º do art. 2º da Instrução Normativa DREI nº 34, de 2017).</p>  			<p>Notas:</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>- Caso a cópia não seja autenticada por cartório, a autenticação poderá ser efetuada: (i) pelo servidor, no ato da apresentação da documentação, à vista do documento original; ou (ii) pelo advogado ou contador da parte interessada, mediante declaração aprovada pelo DREI.</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>- A certificação digital supre a exigência de apresentação de prova de identidade nos casos exigidos pela legislação e normas do Registro Mercantil.</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>- Poderá ser arquivada na Junta Comercial, desde que em processo autônomo, procuração outorgada ao seu representante no Brasil, observada a legislação que rege o respectivo tipo societário.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Estrangeiro - Pessoa Jurídica:</p>  			<p>Anexar (§ 3º do art. 2º da Instrução Normativa DREI nº 34, de 2017):</p>  			<p>- Prova da existência legal da pessoa jurídica com sede no exterior (documento emitido pelo órgão de registro do país de origem, por exemplo); e</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>- Declaração de que foi respeitada a legislação do país de origem.</p>  			<p>Nota: Poderá ser arquivada na Junta Comercial, desde que em processo autônomo, procuração outorgada ao seu representante no Brasil, observada a legislação que rege o respectivo tipo societário.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Comprovantes de pagamento (art. 37, IV, da Lei nº 8.934, de 1994).</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Anexar guia de pagamento da Junta Comercial.</p>  			<p>Nota: A prova do recolhimento do preço do serviço da Junta Comercial será anexada ao processo ou terá seus dados informados na Capa do Processo ou Requerimento Eletrônico, quando não for possível sua verificação por rotina automatizada.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Anexar guia de pagamento Federal - Documento de Arrecadação de Receita Federal - DARF.</p>  			<p>Nota: A prova do recolhimento do preço do serviço relativo ao Cadastro Nacional de Empresas - CNE será anexada ao processo ou terá seus dados informados na Capa do Processo ou Requerimento Eletrônico, quando não for possível sua verificação por rotina automatizada.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Integralização com bens de sócio casado, salvo no regime de separação absoluta (art. 35, VII, "b" da Lei nº 8.934, de 1994):</p>  			<p>Inserir cláusula padronizada com a anuência do cônjuge - Outorga uxória ou marital.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PROCESSOS EXCLUSIVAMENTE DIGITAIS (art. 1º, § 5º da Instrução Normativa DREI nº 62, de 2019)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Titular (EIRELI) ou sócio incapaz (art. 974, § 3º do Código Civil).</p>  			<p>- Apor assinatura do assistente ou representante, conforme o grau de sua incapacidade, no instrumento de constituição; e</p>  			<p>- Apresentar autorização judicial, caso o capital seja integralizado com bens imóveis do menor.</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Notas:</p>  			<p>- O incapaz não pode exercer a administração da sociedade; e</p>  			<p>- O capital social deve ser totalmente integralizado.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Titular (EIRELI) ou sócio representado:</p>  			<p>Anexar procuração, com poderes específicos e, se por instrumento particular, com firma reconhecida (art. 63 da Lei nº 8.934, de 1994).</p>  			<p>Notas:</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>- Deve ser apresentada quando o instrumento de constituição ou a declaração de desimpedimento for assinada por procurador.</p>  			<p>- Deve constar poderes para assinatura do ato, bem como estar dentro do prazo de validade.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Aprovação prévia do Banco Central do Brasil - BACEN (art. 35, VIII, da Lei nº 8.934, de 1994).</p>  			<p>Nota: Exigível quando atividade for atinente a bancos; sociedades de crédito, financiamento e investimento; sociedade de arrendamento mercantil; agências de fomento; companhias hipotecárias; sociedades corretoras de câmbio; sociedades distribuidoras de títulos e valores mobiliários; sociedades administradoras de consórcio; etc (item 1 do Anexo à IN DREI nº 14, de 5 de dezembro de 2013).</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Aprovação prévia da Superintendência de Seguros Privados - SUSEP (art. 35, VIII, da Lei nº 8.934, de 1994).</p>  			<p>Nota: Exigível quando atividade for atinente a sociedades seguradoras, de capitalização, entidades abertas de previdência complementar e sociedades resseguradoras locais (item 4 do Anexo à IN DREI nº 14, de 2013).</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Aprovação prévia da Secretaria Executiva do Conselho de Defesa Nacional (art. 35, VIII, da Lei nº 8.934, de 1994).</p>  			<p>Nota: Exigível quando se tratar de serviços em faixa de fronteira, atinentes à atividade de: radiodifusão, mineração, colonização, loteamento rural (item 6 do Anexo à IN DREI nº 14, de 2013).</p> 			</td> 		</tr> 	</tbody> </table>
+| S/N | DOCUMENTOS OBRIGATÓRIOS PARA OS EMPRESÁRIOS |
+| --- | --- |
+| Requerimento físico ou eletrônico - Capa de Processo (art. 1.151 do Código Civil e art. 33 do Decreto nº 1.800, de 30 de janeiro de 1996). |  |
+|  | Apresentar requerimento físico ou eletrônico devidamente preenchido e assinado.<br>Nota: Substituível pelo realizado eletronicamente. |
+|  | Anexar procuração, com poderes específicos para assinatura do requerimento e, se por instrumento particular, com firma reconhecida (art. 63 da Lei nº 8.934, de 1994).<br>Nota: Deve ser apresentada quando o requerimento físico ou eletrônico for assinado por procurador. |
+| Instrumento de inscrição/constituição (art. 37, I, c/c art. 42, § 3º da Lei nº 8.934, de 1994). |  |
+|  | Apresentar o instrumento original e padronizado.<br>Nota: A Junta Comercial, preferencialmente através do sistema informatizado por ela utilizado, fará a conferência do instrumento padrão. |
+|  | Apor o visto de advogado no instrumento de constituição (art. 36 do Decreto nº 1.800, de 1996).<br>Nota: Fica dispensado o visto de advogado no instrumento de constituição da empresa enquadrada como Microempresa - ME ou Empresa de Pequeno Porte - EPP. |
+|  | Apor a assinatura(s) no instrumento e rubricar as demais folhas, quando não assinado de forma eletrônica. |
+|  | Anexar cópia do documento de identidade dos administradores (art. 37, V, da Lei nº 8.934, de 1994, e art. 34, V, do Decreto nº 1.800, de 1996).<br>Notas:<br>- Caso a cópia não seja autenticada por cartório, a autenticação poderá ser efetuada: (i) pelo servidor, no ato da apresentação da documentação, à vista do documento original; |
+|  | ou (ii) pelo advogado ou contador da parte interessada, mediante declaração aprovada pelo Departamento Nacional de Registro Empresarial e Integração - DREI.<br>- A certificação digital supre a exigência de apresentação de prova de identidade nos casos exigidos pela legislação e normas do Registro Mercantil. |
+|  | Emancipado:<br>Anexar certidão do registro civil.<br>Nota: A prova da emancipação do menor deverá ser comprovada exclusivamente mediante a apresentação da certidão do registro civil. |
+|  | Imigrante:<br>Anexar cópia do documento de identidade do imigrante, emitido por autoridade brasileira, com a comprovação da condição de residente ou documento comprobatório de sua solicitação à autoridade competente, acompanhado de documento de viagem |
+|  | válido (art. 1º, caput, e § 3º da Instrução Normativa DREI nº 34, de 3 de março de 2017).<br>Notas: |
+|  | - Caso a cópia não seja autenticada por cartório, a autenticação poderá ser efetuada: (i) pelo servidor, no ato da apresentação da documentação, à vista do documento original; ou (ii) pelo advogado ou contador da parte interessada, mediante declaração aprovada pelo DREI. |
+|  | - A certificação digital supre a exigência de apresentação de prova de identidade nos casos exigidos pela legislação e normas do Registro Mercantil. |
+|  | Estrangeiro - Pessoa física:<br>Anexar cópia do documento de identidade (§ 2º do art. 2º da Instrução Normativa DREI nº 34, de 2017).<br>Notas: |
+|  | - Caso a cópia não seja autenticada por cartório, a autenticação poderá ser efetuada: (i) pelo servidor, no ato da apresentação da documentação, à vista do documento original; ou (ii) pelo advogado ou contador da parte interessada, mediante declaração aprovada pelo DREI. |
+|  | - A certificação digital supre a exigência de apresentação de prova de identidade nos casos exigidos pela legislação e normas do Registro Mercantil. |
+|  | - Poderá ser arquivada na Junta Comercial, desde que em processo autônomo, procuração outorgada ao seu representante no Brasil, observada a legislação que rege o respectivo tipo societário. |
+|  | Estrangeiro - Pessoa Jurídica:<br>Anexar (§ 3º do art. 2º da Instrução Normativa DREI nº 34, de 2017):<br>- Prova da existência legal da pessoa jurídica com sede no exterior (documento emitido pelo órgão de registro do país de origem, por exemplo); e |
+|  | - Declaração de que foi respeitada a legislação do país de origem.<br>Nota: Poderá ser arquivada na Junta Comercial, desde que em processo autônomo, procuração outorgada ao seu representante no Brasil, observada a legislação que rege o respectivo tipo societário. |
+| Comprovantes de pagamento (art. 37, IV, da Lei nº 8.934, de 1994). |  |
+|  | Anexar guia de pagamento da Junta Comercial.<br>Nota: A prova do recolhimento do preço do serviço da Junta Comercial será anexada ao processo ou terá seus dados informados na Capa do Processo ou Requerimento Eletrônico, quando não for possível sua verificação por rotina automatizada. |
+|  | Anexar guia de pagamento Federal - Documento de Arrecadação de Receita Federal - DARF.<br>Nota: A prova do recolhimento do preço do serviço relativo ao Cadastro Nacional de Empresas - CNE será anexada ao processo ou terá seus dados informados na Capa do Processo ou Requerimento Eletrônico, quando não for possível sua verificação por rotina automatizada. |
+|  | Integralização com bens de sócio casado, salvo no regime de separação absoluta (art. 35, VII, "b" da Lei nº 8.934, de 1994):<br>Inserir cláusula padronizada com a anuência do cônjuge - Outorga uxória ou marital. |
+| PROCESSOS EXCLUSIVAMENTE DIGITAIS (art. 1º, § 5º da Instrução Normativa DREI nº 62, de 2019) |  |
+|  | Titular (EIRELI) ou sócio incapaz (art. 974, § 3º do Código Civil).<br>- Apor assinatura do assistente ou representante, conforme o grau de sua incapacidade, no instrumento de constituição; e<br>- Apresentar autorização judicial, caso o capital seja integralizado com bens imóveis do menor. |
+|  | Notas:<br>- O incapaz não pode exercer a administração da sociedade; e<br>- O capital social deve ser totalmente integralizado. |
+|  | Titular (EIRELI) ou sócio representado:<br>Anexar procuração, com poderes específicos e, se por instrumento particular, com firma reconhecida (art. 63 da Lei nº 8.934, de 1994).<br>Notas: |
+|  | - Deve ser apresentada quando o instrumento de constituição ou a declaração de desimpedimento for assinada por procurador.<br>- Deve constar poderes para assinatura do ato, bem como estar dentro do prazo de validade. |
+|  | Aprovação prévia do Banco Central do Brasil - BACEN (art. 35, VIII, da Lei nº 8.934, de 1994).<br>Nota: Exigível quando atividade for atinente a bancos; sociedades de crédito, financiamento e investimento; sociedade de arrendamento mercantil; agências de fomento; companhias hipotecárias; sociedades corretoras de câmbio; sociedades distribuidoras de títulos e valores mobiliários; sociedades administradoras de consórcio; etc (item 1 do Anexo à IN DREI nº 14, de 5 de dezembro de 2013). |
+|  | Aprovação prévia da Superintendência de Seguros Privados - SUSEP (art. 35, VIII, da Lei nº 8.934, de 1994).<br>Nota: Exigível quando atividade for atinente a sociedades seguradoras, de capitalização, entidades abertas de previdência complementar e sociedades resseguradoras locais (item 4 do Anexo à IN DREI nº 14, de 2013). |
+|  | Aprovação prévia da Secretaria Executiva do Conselho de Defesa Nacional (art. 35, VIII, da Lei nº 8.934, de 1994).<br>Nota: Exigível quando se tratar de serviços em faixa de fronteira, atinentes à atividade de: radiodifusão, mineração, colonização, loteamento rural (item 6 do Anexo à IN DREI nº 14, de 2013). |
 
 S - Sim
 
@@ -269,7 +302,7 @@ Nome do Administrador
 
 (art. 36, Decreto nº 1.800/96)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Visto: ______________ (OAB/UF XXXX)</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+Visto: \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (OAB/UF XXXX)
 
 CLÁUSULAS PADRONIZADAS OPCIONAIS
 
@@ -365,13 +398,23 @@ a) Imóvel situado no \_\_\_ (Identificação: \_\_\_\_\_\_\_\_\_\_\_\_, área:\
 
 **Parágrafo único.** O capital encontra-se subscrito e integralizado pelos sócios da seguinte forma:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>SÓCIO</p> 			</td> 			<td> 			<p>Nº de Quotas</p> 			</td> 			<td> 			<p>Valor</p> 			</td> 			<td> 			<p>Percentual</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>XX %</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>XX %</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>XX %</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>100 %</p> 			</td> 		</tr> 	</tbody> </table>
+| SÓCIO | Nº de Quotas | Valor | Percentual |
+| --- | --- | --- | --- |
+| Nome | XXX | R$ XXX | XX % |
+| Nome | XXX | R$ XXX | XX % |
+| Nome | XXX | R$ XXX | XX % |
+| TOTAL | XXX | R$ XXX | 100 % |
 
 OU
 
 **Parágrafo único.** O capital encontra-se subscrito e será integralizado até \_\_\_/\_\_\_/\_\_\_, em moeda corrente do País, a partir de \_\_\_/\_\_\_/\_\_\_ sendo distribuídas conforme segue:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>SÓCIO</p> 			</td> 			<td> 			<p>Nº de Quotas</p> 			</td> 			<td> 			<p>Valor</p> 			</td> 			<td> 			<p>Percentual</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>XX %</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>XX %</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>XX %</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>100 %</p> 			</td> 		</tr> 	</tbody> </table>
+| SÓCIO | Nº de Quotas | Valor | Percentual |
+| --- | --- | --- | --- |
+| Nome | XXX | R$ XXX | XX % |
+| Nome | XXX | R$ XXX | XX % |
+| Nome | XXX | R$ XXX | XX % |
+| TOTAL | XXX | R$ XXX | 100 % |
 
 OU
 
@@ -381,13 +424,23 @@ Cláusula Quinta - O capital é de R$ \_\_\_\_\_\_\_\_\_ (valor por extenso), di
 
 **Parágrafo único.** O capital encontra-se subscrito e integralizado pelos sócios da seguinte forma:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>SÓCIO</p> 			</td> 			<td> 			<p>Nº de Quotas</p> 			</td> 			<td> 			<p>Valor</p> 			</td> 			<td> 			<p>Percentual</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>XX %</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>XX %</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>XX %</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>100 %</p> 			</td> 		</tr> 	</tbody> </table>
+| SÓCIO | Nº de Quotas | Valor | Percentual |
+| --- | --- | --- | --- |
+| Nome | XXX | R$ XXX | XX % |
+| Nome | XXX | R$ XXX | XX % |
+| Nome | XXX | R$ XXX | XX % |
+| TOTAL | XXX | R$ XXX | 100 % |
 
 OU
 
 **Parágrafo único.** O capital encontra-se subscrito e será integralizado até \_\_\_/\_\_\_/\_\_\_, em moeda corrente do País, a partir de \_\_\_/\_\_\_/\_\_\_ sendo distribuídas conforme segue:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>SÓCIO</p> 			</td> 			<td> 			<p>Nº de Quotas</p> 			</td> 			<td> 			<p>Valor</p> 			</td> 			<td> 			<p>Percentual</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>XX %</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>XX %</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>XX %</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL</p> 			</td> 			<td> 			<p>XXX</p> 			</td> 			<td> 			<p>R$ XXX</p> 			</td> 			<td> 			<p>100 %</p> 			</td> 		</tr> 	</tbody> </table>
+| SÓCIO | Nº de Quotas | Valor | Percentual |
+| --- | --- | --- | --- |
+| Nome | XXX | R$ XXX | XX % |
+| Nome | XXX | R$ XXX | XX % |
+| Nome | XXX | R$ XXX | XX % |
+| TOTAL | XXX | R$ XXX | 100 % |
 
 DA ADMINISTRAÇÃO (arts. 997, VI; 1.013; 1.015; 1.064 do CC)
 
@@ -437,7 +490,7 @@ Nome(s)
 
 (art. 36, Decreto nº 1.800/96)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Visto: ______________ (OAB/UF XXXX)</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+Visto: \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (OAB/UF XXXX)
 
 CLÁUSULAS PADRONIZADAS OPCIONAIS
 

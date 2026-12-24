@@ -51,7 +51,9 @@ P5: Etapas da implementação de organização e tratamento do acervo documental
 
 Total de etapas para a implementação de organização e tratamento do acervo documental do Ibama nas Supes e UT
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>META 2020</p></td>      <td rowspan="1" colspan="1"><p>META 2021</p></td>      <td rowspan="1" colspan="1"><p>META 2022</p></td>      <td rowspan="1" colspan="1"><p>META 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18%</p></td>      <td rowspan="1" colspan="1"><p>74%</p></td>      <td rowspan="1" colspan="1"><p>80%</p></td>      <td rowspan="1" colspan="1"><p>85%</p></td>     </tr>    </tbody>   </table>
+| META 2020 | META 2021 | META 2022 | META 2023 |
+| --- | --- | --- | --- |
+| 18% | 74% | 80% | 85% |
 
 INDICADOR 7 - EFETIVIDADE DOS INSTRUMENTOS DE FISCALIZAÇÃO
 
@@ -77,7 +79,9 @@ P3: 100 - (Número de processos extintos pela prescrição no período corrente 
 
 Média de processos extintos pela prescrição nos últimos três anos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>META 2020</p></td>      <td rowspan="1" colspan="1"><p>META 2021</p></td>      <td rowspan="1" colspan="1"><p>META 2022</p></td>      <td rowspan="1" colspan="1"><p>META 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10%</p></td>      <td rowspan="1" colspan="1"><p>25%</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>      <td rowspan="1" colspan="1"><p>60%</p></td>     </tr>    </tbody>   </table>
+| META 2020 | META 2021 | META 2022 | META 2023 |
+| --- | --- | --- | --- |
+| 10% | 25% | 40% | 60% |
 
 **Art. 2º** A presente Portaria entrará em vigor na data de sua publicação.
 

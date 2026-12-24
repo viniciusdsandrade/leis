@@ -165,4 +165,12 @@ CLARICE COSTA CALIXTO
 
 ESCALA DE INDICAÇÕES À PREMIAÇÃO POR DESEMPENHO FUNCIONAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantitativo de membros das carreiras jurídicase servidores técnico-administrativos</p></td>      <td rowspan="1" colspan="1"><p>Número de indicações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 1 a 200</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 201 a 400</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 401 a 600</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 601 a 800</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 801 a 1000</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 1001 a 3000</p></td>      <td rowspan="1" colspan="1"><p>07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 3000</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>    </tbody>   </table>
+| Quantitativo de membros das carreiras jurídicase servidores técnico-administrativos | Número de indicações |
+| --- | --- |
+| De 1 a 200 | 01 |
+| De 201 a 400 | 02 |
+| De 401 a 600 | 03 |
+| De 601 a 800 | 04 |
+| De 801 a 1000 | 05 |
+| De 1001 a 3000 | 07 |
+| Acima de 3000 | 10 |

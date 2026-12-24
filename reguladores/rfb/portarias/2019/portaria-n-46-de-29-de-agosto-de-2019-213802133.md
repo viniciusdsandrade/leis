@@ -21,7 +21,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE -RS, usando da competên
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II, do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000- as pessoas jurídicas abaixo relacionadas, com efeitos a partir de mês subseqüente à publicação deste ano, conforme Despachos Decisórios exarados nos respectivos processos administrativos.
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CONTRIBUINTE</p></td><td><p>PROCESSO</p></td></tr><tr><td><p>88.235.924/0001-18</p></td><td><p>FARMHODERM FARMÁCIA LTDA</p></td><td><p>11080-731248/2019-16</p></td></tr><tr><td><p>90.844.770/0001-03</p></td><td><p>FORTUNA RIGON MATERIAIS DE CONSTRUÇÃO LTDA</p></td><td><p>11080-731249/2019-52</p></td></tr><tr><td><p>97.296.776/0001-32</p></td><td><p>ISOSER -COMÉRCIO DE PLÁSTICOS E REPRESENTAÇÕES LTDA</p></td><td><p>11080-731250/2019-87</p></td></tr></table>
+| CNPJ | CONTRIBUINTE | PROCESSO |
+| --- | --- | --- |
+| 88.235.924/0001-18 | FARMHODERM FARMÁCIA LTDA | 11080-731248/2019-16 |
+| 90.844.770/0001-03 | FORTUNA RIGON MATERIAIS DE CONSTRUÇÃO LTDA | 11080-731249/2019-52 |
+| 97.296.776/0001-32 | ISOSER -COMÉRCIO DE PLÁSTICOS E REPRESENTAÇÕES LTDA | 11080-731250/2019-87 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

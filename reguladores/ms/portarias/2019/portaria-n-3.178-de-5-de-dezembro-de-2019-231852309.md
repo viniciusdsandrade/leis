@@ -51,4 +51,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL Nº DE LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>RS</p></td><td><p>430000</p></td><td><p>CONDOR</p></td><td><p>HOSPITAL DE CONDOR</p></td><td><p>2261111</p></td><td><p>ESTADUAL</p></td><td><p>56633</p></td><td><p>SHR</p></td><td><p>06.36 - SERVIÇOS HOSPITALARES DE REFERENCIA PARA ATENCAO AS PESSOAS COM SOFRIMENTO OU TRANSTORNO MENTAL INCLUINDO AQUELAS COM NECESSIDADES DECORRENTES DO USO DE ALCOOL E OUTRAS DROGAS</p></td><td><p>8</p></td><td><p>8</p></td><td><p>538.570,56</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL Nº DE LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 430000 | CONDOR | HOSPITAL DE CONDOR | 2261111 | ESTADUAL | 56633 | SHR | 06.36 - SERVIÇOS HOSPITALARES DE REFERENCIA PARA ATENCAO AS PESSOAS COM SOFRIMENTO OU TRANSTORNO MENTAL INCLUINDO AQUELAS COM NECESSIDADES DECORRENTES DO USO DE ALCOOL E OUTRAS DROGAS | 8 | 8 | 538.570,56 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61131/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61131/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61131"
-sha256_texto: "2a3c10f2a64e85469817bc8e610f896a130df0183b4badb53dbfb05cd8c297d5"
+sha256_texto: "3c6b68b293be758b837353f2c9bcf267c54db56dec4d3a5bc804c489c629b040"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 36, de 9 de fevereiro de 2015
@@ -41,6 +41,11 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>  		<col>  		<tr>  			<td>  				<p>RELAÇÃO DOS CNPJ das PESSOAS  				JURÍDICAS EXCLUÍDAS (DRF 07108) LOTE 66</p>  			</td>  		</tr>  	</table>
+RELAÇÃO DOS CNPJ das PESSOAS JURÍDICAS EXCLUÍDAS (DRF 07108) LOTE 66
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>0.613.192/0001-01</p>  			</td>  			<td>  				<p>L.V.C.   				SERVIÇOS EMPRESARIAIS LTDA. ME   				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>27.624.816/0001-42</p>  			</td>  			<td>  				<p>P A  ALINHAMENTOS E SILENCIOSOS LTDA.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>29.978.814/0001-87</p>  			</td>  			<td>  				<p>SUL AMÉRICA S.A.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>32.176.356/0001-77</p>  			</td>  			<td>  				<p>TETRA ENGENHARIA LTDA. - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>375.947.457-  				87</p>  			</td>  			<td>  				<p>PAULO ROGÉRIO SEVERO</p>  			</td>  		</tr>  	</table>
+| 0.613.192/0001-01 | L.V.C. SERVIÇOS EMPRESARIAIS LTDA. ME |
+| --- | --- |
+| 27.624.816/0001-42 | P A ALINHAMENTOS E SILENCIOSOS LTDA. |
+| 29.978.814/0001-87 | SUL AMÉRICA S.A. |
+| 32.176.356/0001-77 | TETRA ENGENHARIA LTDA. - ME |
+| 375.947.457- 87 | PAULO ROGÉRIO SEVERO |

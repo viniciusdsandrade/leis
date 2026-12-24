@@ -29,8 +29,17 @@ ANEXO - V
 
 a) Tabela de Cargos do grupo-Direção e Assessoramento Superiores - DAS
 
-<table><tr></tr><tr><td><p>Cargo</p></td><td><p>Vigência em DAS - Unitário</p></td></tr><tr><td></td><td><p>Até 31/12/2018</p></td><td><p>A partir 01/08/2019</p></td></tr><tr><td><p>Chefe de Gabinete da Presidência</p></td><td><p>2,10</p></td><td><p>2,10</p></td></tr><tr><td><p>Procurador Jurídico Autárquico</p></td><td><p>2,41</p></td><td><p>3,84</p></td></tr></table>
+| Cargo | Vigência em DAS - Unitário |  |
+| --- | --- | --- |
+|  | Até 31/12/2018 | A partir 01/08/2019 |
+| Chefe de Gabinete da Presidência | 2,10 | 2,10 |
+| Procurador Jurídico Autárquico | 2,41 | 3,84 |
 
 b) Tabela de gratificação de função Comissionada - Nível Superior
 
-<table><tr></tr><tr><td><p>Cargo</p></td><td><p>Vigência em DAS - Unitário</p></td></tr><tr><td></td><td><p>Até 31/12/2018</p></td><td><p>A partir 01/08/2019</p></td></tr><tr><td><p>Coord. Auxiliar de Administração.</p></td><td><p>0,46</p></td><td><p>1,00</p></td></tr><tr><td><p>Coordenador</p></td><td><p>1,00</p></td><td><p>3,84</p></td></tr><tr><td><p>Gerente de Adm., Arrecad e Fisc.</p></td><td><p>2,14</p></td><td><p>3,84</p></td></tr></table>
+| Cargo | Vigência em DAS - Unitário |  |
+| --- | --- | --- |
+|  | Até 31/12/2018 | A partir 01/08/2019 |
+| Coord. Auxiliar de Administração. | 0,46 | 1,00 |
+| Coordenador | 1,00 | 3,84 |
+| Gerente de Adm., Arrecad e Fisc. | 2,14 | 3,84 |

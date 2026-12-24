@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55596/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55596/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55596"
-sha256_texto: "3e216f092e3149d32a1709ea64ed8abb1285ac25505efcefc596d61601104ca9"
+sha256_texto: "9f11793a037baf570aac5b26623a1db69971e63636c4b94f30a4820956950fac"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 9, de 27 de agosto de 2014
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE ADJUNTO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE 
 
 **Art. 1º** Ficam inscritas no Registro de Ajudantes de Despachante Aduaneiro, com fundamento no art. 810 do Decreto nº 6.759, de 5 de fevereiro de 2009 (Regulamento Aduaneiro), alterado pelo Decreto nº 7.213, de 15 de junho de 2010, as seguintes pessoas físicas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MICHELL  			STAINIK FREIRE DA ROCHA</p>  		</td>  		<td>  			<p>101.761.319-22</p>  		</td>  		<td>  			<p>10921.720484/2014-82</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RENATO  			CESAR PEREIRA</p>  		</td>  		<td>  			<p>596.205.017-72</p>  		</td>  		<td>  			<p>10921.720485/2014-27</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| MICHELL STAINIK FREIRE DA ROCHA | 101.761.319-22 | 10921.720484/2014-82 |
+| RENATO CESAR PEREIRA | 596.205.017-72 | 10921.720485/2014-27 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro acima mencionados, deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

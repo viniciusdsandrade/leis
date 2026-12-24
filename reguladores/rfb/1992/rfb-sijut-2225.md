@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2225/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2225/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2225"
-sha256_texto: "8cfd84f71869d6b9999a5421b4380f3b2b424a1db641548b745933e78302c476"
+sha256_texto: "abc20088a65850faa8731a583c532b13ea5afbcaaccb0d52d55fdc46658e80e8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 69, de 31 de maio de 1992
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 1º e 2 de junho de
 
 DIA CR$ 01/06/93 25.126,35 02/06/93 25.431,00
 
-<table>    <tbody>      <tr>        <td>          <div>                            DIA                      CR$                01/06/93                 25.126,35                02/06/93                 25.431,00          </div>        </td>      </tr>    </tbody>  </table>
+DIA CR$ 01/06/93 25.126,35 02/06/93 25.431,00
 
 OSIRIS DE AZEVEDO LOPES FILHO

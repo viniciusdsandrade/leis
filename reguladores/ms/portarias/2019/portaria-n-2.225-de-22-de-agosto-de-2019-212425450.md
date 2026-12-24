@@ -35,4 +35,8 @@ JOÃO GABBARDO DOS REIS
 
 Relação dos Procedimentos Cirúrgicos Eletivos Contemplados pela Estratégia de expansão do acesso, referentes à cirurgia de catarata:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>040505009-7</p> 			</td> 			<td> 			<p>Facectomia com Implante de Lente Intra-Ocular</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>040505010-0</p> 			</td> 			<td> 			<p>Facectomia Sem Implante de Lente Intra-Ocular</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>040505011-9</p> 			</td> 			<td> 			<p>Facoemulsificaçao com Implante de Lente Intra-Ocular Rígida</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0405050372</p> 			</td> 			<td> 			<p>Facoemulsificacao com Implante de Lente Intra-Ocular Dobrável</p> 			</td> 		</tr> 	</tbody> </table>
+| 040505009-7 | Facectomia com Implante de Lente Intra-Ocular |
+| --- | --- |
+| 040505010-0 | Facectomia Sem Implante de Lente Intra-Ocular |
+| 040505011-9 | Facoemulsificaçao com Implante de Lente Intra-Ocular Rígida |
+| 0405050372 | Facoemulsificacao com Implante de Lente Intra-Ocular Dobrável |

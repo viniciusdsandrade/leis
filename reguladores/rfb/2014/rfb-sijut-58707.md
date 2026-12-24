@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58707/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58707/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58707"
-sha256_texto: "c362c807c0f97fcc6ed4fa926afafe8902fc7a34585815a37a3c6b233378eb0c"
+sha256_texto: "abb5430e06b887970947a12f97d807898e6b5f8631a9373d2c31d9e24c2fbf4e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBB nº 129, de 27 de novembro de 2014
@@ -25,7 +25,17 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM UBERABA (MG), no uso de suas 
 
 1\. BAIXADA de ofício, por inexistência de fato, a pessoa jurídica abaixo identificada, com base no art. 27, inciso II, e art. 29 da IN RFB nº 1.470, de 30/05/2014, publicada no Diário Oficial da União em 03/06/2014, conforme apurado no processo administrativo mencionado.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica: MIUSA MATADOURO INDUSTRIAL DE UBERABA LTDA   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			25.433.012/0001-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Endereço:  			Rua Onofre José Silva, 108</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEP:  			38031-420 – Uberaba/MG</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Efeitos  			a partir de 16/07/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo  			administrativo nº 10972-720047/2014-63</p>  		</td>  	</tr>  </table>
+Pessoa Jurídica: MIUSA MATADOURO INDUSTRIAL DE UBERABA LTDA
+
+CNPJ: 25.433.012/0001-30
+
+Endereço: Rua Onofre José Silva, 108
+
+CEP: 38031-420 – Uberaba/MG
+
+Efeitos a partir de 16/07/2014
+
+Processo administrativo nº 10972-720047/2014-63
 
 2\. O contribuinte será considerado cientificado da baixa aqui referida na data da publicação deste Ato no Diário Oficial da União.
 

@@ -53,6 +53,8 @@ III – O inciso II do **§ 2º da cláusula primeira:**
 
 **Cláusula terceira** Os itens 6 e 25 do Anexo Único do Protocolo ICMS 41, de 4 de abril de 2008, passam a vigorar com a seguinte redação:
 
-<table><tr><td>     <p>             6       </p><p></p>               </td>    <td>     <p>             Correias de    transmissão de borracha vulcanizada, de matérias têxteis, mesmo impregnadas,    revestidas ou recobertas, de plástico, ou estratificadas com plástico ou    reforçadas com metal ou com outras matérias.       </p><p></p>               </td>    <td>     <p>             4010.3       </p><p></p>                <p>             5910.0000       </p><p></p>               </td>   </tr><tr><td>     <p>             25       </p><p></p>               </td>    <td>     <p>             Dobradiças,    guarnições, ferragens e artigos semelhantes de metais comuns       </p><p></p>               </td>    <td>     <p>             8302.10.00       </p><p></p>                <p>             8302.30.00       </p><p></p>               </td>   </tr></table>
+| 6 | Correias de transmissão de borracha vulcanizada, de matérias têxteis, mesmo impregnadas, revestidas ou recobertas, de plástico, ou estratificadas com plástico ou reforçadas com metal ou com outras matérias. | 4010.3<br>5910.0000 |
+| --- | --- | --- |
+| 25 | Dobradiças, guarnições, ferragens e artigos semelhantes de metais comuns | 8302.10.00<br>8302.30.00 |
 
 **Cláusula quarta** Este protocolo entrará em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de novembro de 2008.

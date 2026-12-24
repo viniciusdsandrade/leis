@@ -31,4 +31,8 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>AUTO VIACAO VENANCIO AIRES LTDA</p></td><td><p>98.593.668/0001-94</p></td><td><p>013</p></td></tr><tr><td><p>EMPRESA PRINCESA DO IVAI LTDA</p></td><td><p>78.352.663/0001-62</p></td><td><p>023</p></td></tr><tr><td><p>TRANSPORTE TURISMO LTDA</p></td><td><p>92.772.540/0001-01</p></td><td><p>015</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| AUTO VIACAO VENANCIO AIRES LTDA | 98.593.668/0001-94 | 013 |
+| EMPRESA PRINCESA DO IVAI LTDA | 78.352.663/0001-62 | 023 |
+| TRANSPORTE TURISMO LTDA | 92.772.540/0001-01 | 015 |

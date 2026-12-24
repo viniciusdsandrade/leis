@@ -29,4 +29,6 @@ FELIPE PROENÇO DE OLIVEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE RMS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.140279/2023-99</p></td>      <td rowspan="1" colspan="1"><p>XXX.562.792-XX</p></td>      <td rowspan="1" colspan="1"><p>JESSICA ELIZA FERNANDES MARIANO</p></td>      <td rowspan="1" colspan="1"><p>1506149</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>FLORESTA DO ARAGUAIA</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 156, DE 1º DE DEZEMBRO DE 2025</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES | PORTARIA DE RMS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 25000.140279/2023-99 | XXX.562.792-XX | JESSICA ELIZA FERNANDES MARIANO | 1506149 | PA | FLORESTA DO ARAGUAIA | 04/12/2023 | PORTARIA Nº 156, DE 1º DE DEZEMBRO DE 2025 |

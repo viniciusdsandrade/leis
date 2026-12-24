@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58843/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58843/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58843"
-sha256_texto: "cea4a10b94d868de1b61344279d897f338aec8d1dd1ae66cb7459d12913a902c"
+sha256_texto: "0bfd9bb85ef097389b2b61b7f4b70e5a8ff0550e716e642d96fab58e60c19ad7"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 127, de 26 de novembro de 2014
@@ -25,7 +25,11 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em 
 
 Art. 1º- Excluir do Programa de Recuperação Fiscal – REFIS, por incidência na hipótese prevista no inciso II, do art.5º, da Lei 9.964/2000, as pessoas jurídicas relacionadas no quadro abaixo.
 
-<table>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>74.495.136/0001-56</p>  		</td>  		<td>  			<p>LAVRALDO  			&amp; ROQUE LTDA ME</p>  		</td>  		<td>  			<p>12915-000417/2014-52</p>  		</td>  		<td>  			<p>Parág.  			Único</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>59.274.589/0001-69</p>  		</td>  		<td>  			<p>NIG  			INDUSTRIA DE BRINQUEDOS LTDA</p>  		</td>  		<td>  			<p>12915.000412/2014-20</p>  		</td>  		<td>  			<p>IDEM</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>53.741.781/0001-31</p>  		</td>  		<td>  			<p>CORB  			COMERCIO DE BORRACHAS LTDA ME</p>  		</td>  		<td>  			<p>12915.000422/2014-65</p>  		</td>  		<td>  			<p>IDEM</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 74.495.136/0001-56 | LAVRALDO &amp; ROQUE LTDA ME | 12915-000417/2014-52 | Parág. Único |
+| 59.274.589/0001-69 | NIG INDUSTRIA DE BRINQUEDOS LTDA | 12915.000412/2014-20 | IDEM |
+| 53.741.781/0001-31 | CORB COMERCIO DE BORRACHAS LTDA ME | 12915.000422/2014-65 | IDEM |
 
 Parágrafo Único – As exclusões de que trata este artigo produzirá efeitos a partir do mês seguinte à ciência deste ato, de acordo com §2º, art.5º da Lei 9964/2000.
 

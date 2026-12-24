@@ -51,4 +51,10 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS EMAD II</p></td>      <td rowspan="1" colspan="1"><p>Nº DE EMAD II</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>260380</p></td>      <td rowspan="1" colspan="1"><p>CAPOEIRAS</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>162609</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>408.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>261190</p></td>      <td rowspan="1" colspan="1"><p>RIO FORMOSO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>165977</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>408.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>816.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>GESTÃO</td><td>Nº PROPOSTA SAIPS EMAD II</td><td>Nº DE EMAD II</td><td>VALOR ANUAL (R$)</td></tr>
+<tr><td>PE</td><td>260380</td><td>CAPOEIRAS</td><td>MUNICIPAL</td><td>162609</td><td>1</td><td>408.000,00</td></tr>
+<tr><td>PE</td><td>261190</td><td>RIO FORMOSO</td><td>MUNICIPAL</td><td>165977</td><td>1</td><td>408.000,00</td></tr>
+<tr><td colspan="5">TOTAL</td><td></td><td>816.000,00</td></tr>
+</table>

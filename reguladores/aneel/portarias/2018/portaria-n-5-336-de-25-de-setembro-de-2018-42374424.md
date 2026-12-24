@@ -21,7 +21,14 @@ O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA-ANEEL, no uso das atri
 
 **Art. 1º** Fixar a distribuição dos quantitativos de cargos comissionados da ANEEL, conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p>QUADRO DEMONSTRATIVO DOS CARGOS COMISSIONADOS</p></td></tr><tr><td><p>CARGO COMISSIONADO DE</p></td><td><p>CÓDIGO</p></td><td><p>QUANTITATIVO</p></td></tr><tr><td><p>DIREÇÃO</p></td><td><p>CD I</p><p>CD II</p></td><td><p>01</p><p>04</p></td></tr><tr><td><p>GERÊNCIA EXECUTIVA</p></td><td><p>CGE I</p><p>CGE II</p><p>CGE III</p><p>CGE IV</p></td><td><p>21</p><p>01</p><p>19</p><p>07</p></td></tr><tr><td><p>ASSESSORIA</p></td><td><p>CA I</p><p>CA II</p><p>CA III</p></td><td><p>14</p><p>02</p><p>18</p></td></tr><tr><td><p>ASSISTÊNCIA</p></td><td><p>CAS II</p></td><td><p>02</p></td></tr><tr><td><p>TÉCNICO</p></td><td><p>CCT V</p><p>CCT IV</p><p>CCT III</p><p>CCT II</p><p>CCT I</p></td><td><p>10</p><p>82</p><p>01</p><p>50</p><p>47</p></td></tr></table>
+| QUADRO DEMONSTRATIVO DOS CARGOS COMISSIONADOS |  |  |
+| --- | --- | --- |
+| CARGO COMISSIONADO DE | CÓDIGO | QUANTITATIVO |
+| DIREÇÃO | CD I<br>CD II | 01<br>04 |
+| GERÊNCIA EXECUTIVA | CGE I<br>CGE II<br>CGE III<br>CGE IV | 21<br>01<br>19<br>07 |
+| ASSESSORIA | CA I<br>CA II<br>CA III | 14<br>02<br>18 |
+| ASSISTÊNCIA | CAS II | 02 |
+| TÉCNICO | CCT V<br>CCT IV<br>CCT III<br>CCT II<br>CCT I | 10<br>82<br>01<br>50<br>47 |
 
 **Art. 2º** O custo total dos cargos comissionados, com as alterações, passa a ser de R$ 1.301.831,11 (um milhão, trezentos e um mil, oitocentos e trinta e um reais e onze centavos), inferior ao valor de R$ 1.318.257,26 (um milhão, trezentos e dezoito mil, duzentos e cinquenta e sete reais e vinte e seis centavos) definido pela Lei nº 9.986/2000.
 

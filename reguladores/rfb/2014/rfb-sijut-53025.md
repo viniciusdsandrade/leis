@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53025/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53025/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53025"
-sha256_texto: "30424d9567afef18fc2ae561115bb9c5fb76d71b49a2e87367ef2a4f350525fd"
+sha256_texto: "58756eb00e46c20b3a28b3d63c4240f7fc55dec6cbdef3e33fdcfbd982e67d4a"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/MGA nº 4, de 4 de junho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MARINGÁ/PR, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – inadimplência por três meses consecutivos ou seis alternados, relativamente às parcelas mensais do REFIS ou a impostos, contribuições ou exações de competência da Secretaria da Receita Federal do Brasil – as pessoas jurídicas relacionadas no quadro abaixo, conforme os fatos relatados nos processos administrativos respectivos:
 
-<table>  							<col>  							<col>  							<col>  							<tr>  								<td>  									<p>Razão  									Social</p>  								</td>  								<td>  									<p>CNPJ</p>  								</td>  								<td>  									<p>Processo</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>TETE  									MODAS COMERCIO DE COFECCOES LTDA - ME   									</p>  								</td>  								<td>  									<p>79.599.320/0001-60</p>  								</td>  								<td>  									<p>10950722983/2014-67</p>  								</td>  							</tr>  						</table>
+| Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| TETE MODAS COMERCIO DE COFECCOES LTDA - ME | 79.599.320/0001-60 | 10950722983/2014-67 |
 
 **Art. 2°** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -133,7 +133,11 @@ b) Arquivo de Fatura de Serviços de Comunicação e de Telecomunicações.
 
 3.2.1 O arquivo será identificado no formato:
 
-<table><tbody><tr><td colspan="9"> <p>Nome do Arquivo</p> </td> </tr><tr><td> <p>UU</p> </td> <td> <p>CCCCCCCCCCCCCC</p> </td> <td> <p>AA</p> </td> <td> <p>MM</p> </td> <td> <p>PP</p> </td> <td> <p>S</p> </td> <td> <p>V</p> </td> <td> <p>.</p> </td> <td> <p>TXT</p> </td> </tr><tr><td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ANO</p> </td> <td> <p>MÊS</p> </td> <td> <p>TIPO</p> </td> <td> <p>SITUAÇÃO</p> </td> <td> <p>VOLUME</p> </td> <td> <p> </p> </td> <td> <p>EXTENSÃO</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="9">Nome do Arquivo</td></tr>
+<tr><td>UU</td><td>CCCCCCCCCCCCCC</td><td>AA</td><td>MM</td><td>PP</td><td>S</td><td>V</td><td>.</td><td>TXT</td></tr>
+<tr><td>UF</td><td>CNPJ</td><td>ANO</td><td>MÊS</td><td>TIPO</td><td>SITUAÇÃO</td><td>VOLUME</td><td></td><td>EXTENSÃO</td></tr>
+</table>
 
 3.2.2 Observações
 
@@ -159,7 +163,24 @@ Nova redação dada ao subitem 3.3 pelo Conv. ICMS 31/18, efeitos a partir de 01
 
 3.3 O arquivo deverá ser composto por registros que contenham as seguintes informações, classificadas em ordem crescente de data e CPF/CNPJ:
 
-<table><tbody><tr><td> <p><strong>Nº</strong></p> </td> <td> <p><strong>CONTEÚDO</strong></p> </td> <td> <p><strong>TAM.</strong></p> </td> <td> <p><strong>DE </strong></p> </td> <td> <p><strong>ATÉ </strong></p> </td> <td> <p><strong>TIPO</strong></p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>DATA DO CARREGAMENTO DO CRÉDITO</p> </td> <td> <p>8</p> </td> <td> <p>1</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>CPF/CNPJ DO DESTINATÁRIO</p> </td> <td> <p>14</p> </td> <td> <p>9</p> </td> <td> <p>22</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>NOME/RAZÃO SOCIAL DO DESTINATÁRIO</p> </td> <td> <p>35</p> </td> <td> <p>23</p> </td> <td> <p>57</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Nº DO TERMINAL TELEFÔNICO</p> </td> <td> <p>11</p> </td> <td> <p>58</p> </td> <td> <p>68</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>VALOR TOTAL DO CARREGAMENTO DO CRÉDITO</p> </td> <td> <p>8</p> </td> <td> <p>69</p> </td> <td> <p>76</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>CNPJ DO PONTO DE VENDA</p> </td> <td> <p>14</p> </td> <td> <p>77</p> </td> <td> <p>90</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>NOME/RAZÃO SOCIAL DO PONTO DE VENDA</p> </td> <td> <p>35</p> </td> <td> <p>91</p> </td> <td> <p>125</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>CNPJ DO DISTRIBUIDOR/RESPONSÁVEL</p> </td> <td> <p>14</p> </td> <td> <p>126</p> </td> <td> <p>139</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>NOME /RAZÃO SOCIAL DO DISTRIBUIDOR/RESPONSÁVEL</p> </td> <td> <p>35</p> </td> <td> <p>140</p> </td> <td> <p>174</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>CÓDIGO DO ITEM DE ATIVAÇÃO</p> </td> <td> <p>10</p> </td> <td> <p>175</p> </td> <td> <p>184</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>DESCRIÇÃO DO ITEM DE ATIVAÇÃO</p> </td> <td> <p>30</p> </td> <td> <p>185</p> </td> <td> <p>214</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>DEDUÇÃO POR ANTECIPAÇÃO DE CRÉDITO</p> </td> <td> <p>8</p> </td> <td> <p>215</p> </td> <td> <p>222</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>DEDUÇÃO POR TAXA DE ANTECIPAÇÃO</p> </td> <td> <p>8</p> </td> <td> <p>223</p> </td> <td> <p>230</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>DEDUÇÃO MULTA POR ATRASO</p> </td> <td> <p>8</p> </td> <td> <p>231</p> </td> <td> <p>238</p> </td> <td> <p>N</p> </td> </tr><tr><td colspan="2"> <p><strong>TOTAL</strong></p> </td> <td> <p><strong>238</strong></p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td><strong>Nº</strong></td><td><strong>CONTEÚDO</strong></td><td><strong>TAM.</strong></td><td><strong>DE</strong></td><td><strong>ATÉ</strong></td><td><strong>TIPO</strong></td></tr>
+<tr><td>1</td><td>DATA DO CARREGAMENTO DO CRÉDITO</td><td>8</td><td>1</td><td>8</td><td>N</td></tr>
+<tr><td>2</td><td>CPF/CNPJ DO DESTINATÁRIO</td><td>14</td><td>9</td><td>22</td><td>N</td></tr>
+<tr><td>3</td><td>NOME/RAZÃO SOCIAL DO DESTINATÁRIO</td><td>35</td><td>23</td><td>57</td><td>X</td></tr>
+<tr><td>4</td><td>Nº DO TERMINAL TELEFÔNICO</td><td>11</td><td>58</td><td>68</td><td>N</td></tr>
+<tr><td>5</td><td>VALOR TOTAL DO CARREGAMENTO DO CRÉDITO</td><td>8</td><td>69</td><td>76</td><td>N</td></tr>
+<tr><td>6</td><td>CNPJ DO PONTO DE VENDA</td><td>14</td><td>77</td><td>90</td><td>N</td></tr>
+<tr><td>7</td><td>NOME/RAZÃO SOCIAL DO PONTO DE VENDA</td><td>35</td><td>91</td><td>125</td><td>X</td></tr>
+<tr><td>8</td><td>CNPJ DO DISTRIBUIDOR/RESPONSÁVEL</td><td>14</td><td>126</td><td>139</td><td>N</td></tr>
+<tr><td>9</td><td>NOME /RAZÃO SOCIAL DO DISTRIBUIDOR/RESPONSÁVEL</td><td>35</td><td>140</td><td>174</td><td>X</td></tr>
+<tr><td>10</td><td>CÓDIGO DO ITEM DE ATIVAÇÃO</td><td>10</td><td>175</td><td>184</td><td>X</td></tr>
+<tr><td>11</td><td>DESCRIÇÃO DO ITEM DE ATIVAÇÃO</td><td>30</td><td>185</td><td>214</td><td>X</td></tr>
+<tr><td>12</td><td>DEDUÇÃO POR ANTECIPAÇÃO DE CRÉDITO</td><td>8</td><td>215</td><td>222</td><td>N</td></tr>
+<tr><td>13</td><td>DEDUÇÃO POR TAXA DE ANTECIPAÇÃO</td><td>8</td><td>223</td><td>230</td><td>N</td></tr>
+<tr><td>14</td><td>DEDUÇÃO MULTA POR ATRASO</td><td>8</td><td>231</td><td>238</td><td>N</td></tr>
+<tr><td colspan="2"><strong>TOTAL</strong></td><td><strong>238</strong></td><td></td><td></td><td></td></tr>
+</table>
 
 Redação original, efeitos até 30.06.18.
 
@@ -275,7 +296,11 @@ Redação original, efeitos até 30.06.18.
 
 4.2.1 O arquivo será identificado no formato:
 
-<table><tbody><tr><td colspan="11"> <p>Nome do Arquivo</p> </td> </tr><tr><td> <p>UU</p> </td> <td> <p>CCCCCCCCCCCCCC</p> </td> <td> <p>AA</p> </td> <td> <p>MM</p> </td> <td> <p>MM</p> </td> <td> <p>SSS</p> </td> <td> <p>FC</p> </td> <td> <p>S</p> </td> <td> <p>V</p> </td> <td> <p>.</p> </td> <td> <p>TXT</p> </td> </tr><tr><td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ANO</p> </td> <td> <p>MÊS</p> </td> <td> <p>MODELO</p> </td> <td> <p>SÉRIE</p> </td> <td> <p>TIPO</p> </td> <td> <p>SITUAÇÃO</p> </td> <td> <p>VOLUME</p> </td> <td> <p> </p> </td> <td> <p>EXTENSÃO</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="11">Nome do Arquivo</td></tr>
+<tr><td>UU</td><td>CCCCCCCCCCCCCC</td><td>AA</td><td>MM</td><td>MM</td><td>SSS</td><td>FC</td><td>S</td><td>V</td><td>.</td><td>TXT</td></tr>
+<tr><td>UF</td><td>CNPJ</td><td>ANO</td><td>MÊS</td><td>MODELO</td><td>SÉRIE</td><td>TIPO</td><td>SITUAÇÃO</td><td>VOLUME</td><td></td><td>EXTENSÃO</td></tr>
+</table>
 
 4.2.2 Observações
 
@@ -327,7 +352,28 @@ Redação original do *caput* do subitem 4.3, efeitos até 30.11.20.
 
 4.3 O arquivo deverá ser composto por registros que contenham as seguintes informações, classificadas pelo número do documento fiscal e número de item, em ordem crescente:
 
-<table><tbody><tr><td> <p>N°</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>TAM.</p> </td> <td> <p>DE</p> </td> <td> <p>ATÉ</p> </td> <td> <p>TIPO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>CPF/CNPJ DO USUÁRIO</p> </td> <td> <p>14</p> </td> <td> <p>1</p> </td> <td> <p>14</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>UF</p> </td> <td> <p>2</p> </td> <td> <p>15</p> </td> <td> <p>16</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>NOME/RAZÃO SOCIAL DO USUÁRIO</p> </td> <td> <p>35</p> </td> <td> <p>17</p> </td> <td> <p>51</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>DATA DE EMISSÃO DA FATURA COMERCIAL</p> </td> <td> <p>8</p> </td> <td> <p>52</p> </td> <td> <p>59</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>N° OU CÓDIGO DA FATURA COMERCIAL</p> </td> <td> <p>20</p> </td> <td> <p>60</p> </td> <td> <p>79</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>N° DE ORDEM DO ITEM</p> </td> <td> <p>3</p> </td> <td> <p>80</p> </td> <td> <p>82</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>CÓDIGO DO ITEM</p> </td> <td> <p>10</p> </td> <td> <p>83</p> </td> <td> <p>92</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>DESCRIÇÃO DO ITEM</p> </td> <td> <p>40</p> </td> <td> <p>93</p> </td> <td> <p>132</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>VALOR DO ITEM</p> </td> <td> <p>11</p> </td> <td> <p>133</p> </td> <td> <p>143</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>ORIGEM DO ITEM</p> </td> <td> <p>1</p> </td> <td> <p>144</p> </td> <td> <p>144</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>CNPJ DO PARTICIPANTE</p> </td> <td> <p>14</p> </td> <td> <p>145</p> </td> <td> <p>158</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>RAZÃO DOCIAL DO PARTICIPANTE</p> </td> <td> <p>35</p> </td> <td> <p>159</p> </td> <td> <p>193</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>VALOR TOTAL DA FATURA COMERCIAL</p> </td> <td> <p>11</p> </td> <td> <p>194</p> </td> <td> <p>204</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>DATA DE EMISSÃO DA NOTA FISCAL</p> </td> <td> <p>8</p> </td> <td> <p>205</p> </td> <td> <p>212</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>MODELO DA NOTA FISCAL</p> </td> <td> <p>2</p> </td> <td> <p>213</p> </td> <td> <p>214</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>SÉRIE DA NOTA FISCAL</p> </td> <td> <p>3</p> </td> <td> <p>215</p> </td> <td> <p>217</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>N° DA NOTA FISCAL</p> </td> <td> <p>10</p> </td> <td> <p>218</p> </td> <td> <p>227</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>VALOR TOTAL DA NOTA FISCAL</p> </td> <td> <p>11</p> </td> <td> <p>228</p> </td> <td> <p>238</p> </td> <td> <p>N</p> </td> </tr><tr><td colspan="2"> <p>TOTAL</p> </td> <td> <p>238</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td>N°</td><td>CONTEÚDO</td><td>TAM.</td><td>DE</td><td>ATÉ</td><td>TIPO</td></tr>
+<tr><td>1</td><td>CPF/CNPJ DO USUÁRIO</td><td>14</td><td>1</td><td>14</td><td>N</td></tr>
+<tr><td>2</td><td>UF</td><td>2</td><td>15</td><td>16</td><td>X</td></tr>
+<tr><td>3</td><td>NOME/RAZÃO SOCIAL DO USUÁRIO</td><td>35</td><td>17</td><td>51</td><td>X</td></tr>
+<tr><td>4</td><td>DATA DE EMISSÃO DA FATURA COMERCIAL</td><td>8</td><td>52</td><td>59</td><td>N</td></tr>
+<tr><td>5</td><td>N° OU CÓDIGO DA FATURA COMERCIAL</td><td>20</td><td>60</td><td>79</td><td>X</td></tr>
+<tr><td>6</td><td>N° DE ORDEM DO ITEM</td><td>3</td><td>80</td><td>82</td><td>N</td></tr>
+<tr><td>7</td><td>CÓDIGO DO ITEM</td><td>10</td><td>83</td><td>92</td><td>X</td></tr>
+<tr><td>8</td><td>DESCRIÇÃO DO ITEM</td><td>40</td><td>93</td><td>132</td><td>X</td></tr>
+<tr><td>9</td><td>VALOR DO ITEM</td><td>11</td><td>133</td><td>143</td><td>N</td></tr>
+<tr><td>10</td><td>ORIGEM DO ITEM</td><td>1</td><td>144</td><td>144</td><td>N</td></tr>
+<tr><td>11</td><td>CNPJ DO PARTICIPANTE</td><td>14</td><td>145</td><td>158</td><td>N</td></tr>
+<tr><td>12</td><td>RAZÃO DOCIAL DO PARTICIPANTE</td><td>35</td><td>159</td><td>193</td><td>X</td></tr>
+<tr><td>13</td><td>VALOR TOTAL DA FATURA COMERCIAL</td><td>11</td><td>194</td><td>204</td><td>N</td></tr>
+<tr><td>14</td><td>DATA DE EMISSÃO DA NOTA FISCAL</td><td>8</td><td>205</td><td>212</td><td>N</td></tr>
+<tr><td>15</td><td>MODELO DA NOTA FISCAL</td><td>2</td><td>213</td><td>214</td><td>N</td></tr>
+<tr><td>16</td><td>SÉRIE DA NOTA FISCAL</td><td>3</td><td>215</td><td>217</td><td>X</td></tr>
+<tr><td>17</td><td>N° DA NOTA FISCAL</td><td>10</td><td>218</td><td>227</td><td>N</td></tr>
+<tr><td>18</td><td>VALOR TOTAL DA NOTA FISCAL</td><td>11</td><td>228</td><td>238</td><td>N</td></tr>
+<tr><td colspan="2">TOTAL</td><td>238</td><td></td><td></td><td></td></tr>
+</table>
 
 4.4 Observações
 
@@ -535,7 +581,23 @@ Redação original do subitem 4.4.18, efeitos até 30.11.20.
 
 6.1.1 Os arquivos serão gravados em mídia não regravável (CD-R ou DVD-R) e deverão ser entregues às Unidades Federadas, nos prazos e condições dispostos em legislação interna, acompanhados de duas vias, preenchidas e assinadas por representante legal, do seguinte Recibo de Entrega:
 
-<table><tbody><tr><td colspan="3"> <p>GOVERNO DO ESTADO DE XXXXXXXX</p> <p>SECRETARIA DA FAZENDA</p> <p>RECIBO DE ENTREGA DE ARQUIVO DE CONTROLE AUXILIAR - CONVÊNIO ICMS XX/2017</p> </td> </tr><tr><td colspan="3"> <p>A. EMPRESA PRESTADORA DE SERVIÇO DE COMUNICAÇÃO/TELECOMUNICAÇÃO</p> </td> </tr><tr><td colspan="3"> <p>Razão Social</p> </td> </tr><tr><td colspan="2"> <p>Inscrição Estadual</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td colspan="3"> <p>B. DADOS DO ARQUIVO</p> </td> </tr><tr><td colspan="3"> <p>Tipo de Arquivo</p> <p> </p> <p>(   ) Arquivo de carregamento de créditos em terminais pré-pagos</p> <p>(   ) Arquivo de fatura de serviços de comunicação e de telecomunicações</p> <p> </p> </td> </tr><tr><td colspan="3"> <p>Nome do Arquivo</p> </td> </tr><tr><td colspan="3"> <p>Código de Autenticação Digital do Arquivo</p> </td> </tr><tr><td colspan="3"> <p>C. RESPONSÁVEL PELAS INFORMAÇÕES</p> </td> </tr><tr><td colspan="2"> <p>Nome do Responsável pelas informações</p> </td> <td> <p>Cargo</p> </td> </tr><tr><td> <p>Telefone</p> </td> <td colspan="2"> <p>E-mail</p> </td> </tr><tr><td colspan="2"> <p>Assinatura</p> </td> <td> <p>Data</p> </td> </tr><tr><td colspan="3"> <p>D.RECEBIMENTO</p> </td> </tr><tr><td colspan="2"> <p>Local e Data</p> </td> <td> <p>Assinatura e Carimbo</p> </td> </tr><tr><td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">GOVERNO DO ESTADO DE XXXXXXXX<br>SECRETARIA DA FAZENDA<br>RECIBO DE ENTREGA DE ARQUIVO DE CONTROLE AUXILIAR - CONVÊNIO ICMS XX/2017</td></tr>
+<tr><td colspan="3">A. EMPRESA PRESTADORA DE SERVIÇO DE COMUNICAÇÃO/TELECOMUNICAÇÃO</td></tr>
+<tr><td colspan="3">Razão Social</td></tr>
+<tr><td colspan="2">Inscrição Estadual</td><td>CNPJ</td></tr>
+<tr><td colspan="3">B. DADOS DO ARQUIVO</td></tr>
+<tr><td colspan="3">Tipo de Arquivo<br>( ) Arquivo de carregamento de créditos em terminais pré-pagos<br>( ) Arquivo de fatura de serviços de comunicação e de telecomunicações</td></tr>
+<tr><td colspan="3">Nome do Arquivo</td></tr>
+<tr><td colspan="3">Código de Autenticação Digital do Arquivo</td></tr>
+<tr><td colspan="3">C. RESPONSÁVEL PELAS INFORMAÇÕES</td></tr>
+<tr><td colspan="2">Nome do Responsável pelas informações</td><td>Cargo</td></tr>
+<tr><td>Telefone</td><td colspan="2">E-mail</td></tr>
+<tr><td colspan="2">Assinatura</td><td>Data</td></tr>
+<tr><td colspan="3">D.RECEBIMENTO</td></tr>
+<tr><td colspan="2">Local e Data</td><td>Assinatura e Carimbo</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 6.2 Da entrega por transmissão eletrônica de dados
 
@@ -557,7 +619,11 @@ No Anexo Único do Convênio ICMS 201/17, de 15 de dezembro de 2017, publicado n
 
 **leia-se:** “3.2.1 O arquivo será identificado no formato:
 
-<table><tbody><tr><td colspan="9"> <p>Nome do Arquivo</p> </td> </tr><tr><td> <p>UU</p> </td> <td> <p>CCCCCCCCCCCCCC</p> </td> <td> <p>AA</p> </td> <td> <p>MM</p> </td> <td> <p>PP</p> </td> <td> <p>S</p> </td> <td> <p>V</p> </td> <td> <p>.</p> </td> <td> <p>TXT</p> </td> </tr><tr><td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ANO</p> </td> <td> <p>MÊS</p> </td> <td> <p>TIPO</p> </td> <td> <p>SITUAÇÃO</p> </td> <td> <p>VOLUME</p> </td> <td> <p> </p> </td> <td> <p>EXTENSÃO</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="9">Nome do Arquivo</td></tr>
+<tr><td>UU</td><td>CCCCCCCCCCCCCC</td><td>AA</td><td>MM</td><td>PP</td><td>S</td><td>V</td><td>.</td><td>TXT</td></tr>
+<tr><td>UF</td><td>CNPJ</td><td>ANO</td><td>MÊS</td><td>TIPO</td><td>SITUAÇÃO</td><td>VOLUME</td><td></td><td>EXTENSÃO</td></tr>
+</table>
 
 ”;
 
@@ -565,7 +631,11 @@ No Anexo Único do Convênio ICMS 201/17, de 15 de dezembro de 2017, publicado n
 
 **leia-se:** “4.2.1 O arquivo será identificado no formato:
 
-<table><tbody><tr><td colspan="11"> <p>Nome do Arquivo</p> </td> </tr><tr><td> <p>UU</p> </td> <td> <p>CCCCCCCCCCCCCC</p> </td> <td> <p>AA</p> </td> <td> <p>MM</p> </td> <td> <p>MM</p> </td> <td> <p>SSS</p> </td> <td> <p>FC</p> </td> <td> <p>S</p> </td> <td> <p>V</p> </td> <td> <p>.</p> </td> <td> <p>TXT</p> </td> </tr><tr><td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ANO</p> </td> <td> <p>MÊS</p> </td> <td> <p>MODELO</p> </td> <td> <p>SÉRIE</p> </td> <td> <p>TIPO</p> </td> <td> <p>SITUAÇÃO</p> </td> <td> <p>VOLUME</p> </td> <td> <p> </p> </td> <td> <p>EXTENSÃO</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="11">Nome do Arquivo</td></tr>
+<tr><td>UU</td><td>CCCCCCCCCCCCCC</td><td>AA</td><td>MM</td><td>MM</td><td>SSS</td><td>FC</td><td>S</td><td>V</td><td>.</td><td>TXT</td></tr>
+<tr><td>UF</td><td>CNPJ</td><td>ANO</td><td>MÊS</td><td>MODELO</td><td>SÉRIE</td><td>TIPO</td><td>SITUAÇÃO</td><td>VOLUME</td><td></td><td>EXTENSÃO</td></tr>
+</table>
 
 ”;
 
@@ -573,7 +643,28 @@ No Anexo Único do Convênio ICMS 201/17, de 15 de dezembro de 2017, publicado n
 
 **leia-se:** “4.3 O arquivo deverá ser composto por registros que contenham as seguintes informações, classificadas pelo número do documento fiscal e número de item, em ordem crescente:
 
-<table><tbody><tr><td> <p>N°</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>TAM.</p> </td> <td> <p>DE</p> </td> <td> <p>ATÉ</p> </td> <td> <p>TIPO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>CPF/CNPJ DO USUÁRIO</p> </td> <td> <p>14</p> </td> <td> <p>1</p> </td> <td> <p>14</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>UF</p> </td> <td> <p>2</p> </td> <td> <p>15</p> </td> <td> <p>16</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>NOME/RAZÃO SOCIAL DO USUÁRIO</p> </td> <td> <p>35</p> </td> <td> <p>17</p> </td> <td> <p>51</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>DATA DE EMISSÃO DA FATURA COMERCIAL</p> </td> <td> <p>8</p> </td> <td> <p>52</p> </td> <td> <p>59</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>N° OU CÓDIGO DA FATURA COMERCIAL</p> </td> <td> <p>20</p> </td> <td> <p>60</p> </td> <td> <p>79</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>N° DE ORDEM DO ITEM</p> </td> <td> <p>3</p> </td> <td> <p>80</p> </td> <td> <p>82</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>CÓDIGO DO ITEM</p> </td> <td> <p>10</p> </td> <td> <p>83</p> </td> <td> <p>92</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>DESCRIÇÃO DO ITEM</p> </td> <td> <p>40</p> </td> <td> <p>93</p> </td> <td> <p>132</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>VALOR DO ITEM</p> </td> <td> <p>11</p> </td> <td> <p>133</p> </td> <td> <p>143</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>ORIGEM DO ITEM</p> </td> <td> <p>1</p> </td> <td> <p>144</p> </td> <td> <p>144</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>CNPJ DO PARTICIPANTE</p> </td> <td> <p>14</p> </td> <td> <p>145</p> </td> <td> <p>158</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>RAZÃO DOCIAL DO PARTICIPANTE</p> </td> <td> <p>35</p> </td> <td> <p>159</p> </td> <td> <p>193</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>VALOR TOTAL DA FATURA COMERCIAL</p> </td> <td> <p>11</p> </td> <td> <p>194</p> </td> <td> <p>204</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>DATA DE EMISSÃO DA NOTA FISCAL</p> </td> <td> <p>8</p> </td> <td> <p>205</p> </td> <td> <p>212</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>MODELO DA NOTA FISCAL</p> </td> <td> <p>2</p> </td> <td> <p>213</p> </td> <td> <p>214</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>SÉRIE DA NOTA FISCAL</p> </td> <td> <p>3</p> </td> <td> <p>215</p> </td> <td> <p>217</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>N° DA NOTA FISCAL</p> </td> <td> <p>10</p> </td> <td> <p>218</p> </td> <td> <p>227</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>VALOR TOTAL DA NOTA FISCAL</p> </td> <td> <p>11</p> </td> <td> <p>228</p> </td> <td> <p>238</p> </td> <td> <p>N</p> </td> </tr><tr><td colspan="2"> <p>TOTAL</p> </td> <td> <p>238</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td>N°</td><td>CONTEÚDO</td><td>TAM.</td><td>DE</td><td>ATÉ</td><td>TIPO</td></tr>
+<tr><td>1</td><td>CPF/CNPJ DO USUÁRIO</td><td>14</td><td>1</td><td>14</td><td>N</td></tr>
+<tr><td>2</td><td>UF</td><td>2</td><td>15</td><td>16</td><td>X</td></tr>
+<tr><td>3</td><td>NOME/RAZÃO SOCIAL DO USUÁRIO</td><td>35</td><td>17</td><td>51</td><td>X</td></tr>
+<tr><td>4</td><td>DATA DE EMISSÃO DA FATURA COMERCIAL</td><td>8</td><td>52</td><td>59</td><td>N</td></tr>
+<tr><td>5</td><td>N° OU CÓDIGO DA FATURA COMERCIAL</td><td>20</td><td>60</td><td>79</td><td>X</td></tr>
+<tr><td>6</td><td>N° DE ORDEM DO ITEM</td><td>3</td><td>80</td><td>82</td><td>N</td></tr>
+<tr><td>7</td><td>CÓDIGO DO ITEM</td><td>10</td><td>83</td><td>92</td><td>X</td></tr>
+<tr><td>8</td><td>DESCRIÇÃO DO ITEM</td><td>40</td><td>93</td><td>132</td><td>X</td></tr>
+<tr><td>9</td><td>VALOR DO ITEM</td><td>11</td><td>133</td><td>143</td><td>N</td></tr>
+<tr><td>10</td><td>ORIGEM DO ITEM</td><td>1</td><td>144</td><td>144</td><td>N</td></tr>
+<tr><td>11</td><td>CNPJ DO PARTICIPANTE</td><td>14</td><td>145</td><td>158</td><td>N</td></tr>
+<tr><td>12</td><td>RAZÃO DOCIAL DO PARTICIPANTE</td><td>35</td><td>159</td><td>193</td><td>X</td></tr>
+<tr><td>13</td><td>VALOR TOTAL DA FATURA COMERCIAL</td><td>11</td><td>194</td><td>204</td><td>N</td></tr>
+<tr><td>14</td><td>DATA DE EMISSÃO DA NOTA FISCAL</td><td>8</td><td>205</td><td>212</td><td>N</td></tr>
+<tr><td>15</td><td>MODELO DA NOTA FISCAL</td><td>2</td><td>213</td><td>214</td><td>N</td></tr>
+<tr><td>16</td><td>SÉRIE DA NOTA FISCAL</td><td>3</td><td>215</td><td>217</td><td>X</td></tr>
+<tr><td>17</td><td>N° DA NOTA FISCAL</td><td>10</td><td>218</td><td>227</td><td>N</td></tr>
+<tr><td>18</td><td>VALOR TOTAL DA NOTA FISCAL</td><td>11</td><td>228</td><td>238</td><td>N</td></tr>
+<tr><td colspan="2">TOTAL</td><td>238</td><td></td><td></td><td></td></tr>
+</table>
 
 ”;
 
@@ -581,7 +672,23 @@ No Anexo Único do Convênio ICMS 201/17, de 15 de dezembro de 2017, publicado n
 
 **leia-se:** “6.1.1 Os arquivos serão gravados em mídia não regravável (CD-R ou DVD-R) e deverão ser entregues às Unidades Federadas, nos prazos e condições dispostos em legislação interna, acompanhados de duas vias, preenchidas e assinadas por representante legal, do seguinte Recibo de Entrega:
 
-<table><tbody><tr><td colspan="3"> <p>GOVERNO DO ESTADO DE XXXXXXXX</p> <p>SECRETARIA DA FAZENDA</p> <p>RECIBO DE ENTREGA DE ARQUIVO DE CONTROLE AUXILIAR - CONVÊNIO ICMS XX/2017</p> </td> </tr><tr><td colspan="3"> <p>A. EMPRESA PRESTADORA DE SERVIÇO DE COMUNICAÇÃO/TELECOMUNICAÇÃO</p> </td> </tr><tr><td colspan="3"> <p>Razão Social</p> </td> </tr><tr><td colspan="2"> <p>Inscrição Estadual</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td colspan="3"> <p>B. DADOS DO ARQUIVO</p> </td> </tr><tr><td colspan="3"> <p>Tipo de Arquivo</p> <p> </p> <p>(   ) Arquivo de carregamento de créditos em terminais pré-pagos</p> <p>(   ) Arquivo de fatura de serviços de comunicação e de telecomunicações</p> <p> </p> </td> </tr><tr><td colspan="3"> <p>Nome do Arquivo</p> </td> </tr><tr><td colspan="3"> <p>Código de Autenticação Digital do Arquivo</p> </td> </tr><tr><td colspan="3"> <p>C. RESPONSÁVEL PELAS INFORMAÇÕES</p> </td> </tr><tr><td colspan="2"> <p>Nome do Responsável pelas informações</p> </td> <td> <p>Cargo</p> </td> </tr><tr><td> <p>Telefone</p> </td> <td colspan="2"> <p>E-mail</p> </td> </tr><tr><td colspan="2"> <p>Assinatura</p> </td> <td> <p>Data</p> </td> </tr><tr><td colspan="3"> <p>D.RECEBIMENTO</p> </td> </tr><tr><td colspan="2"> <p>Local e Data</p> </td> <td> <p>Assinatura e Carimbo</p> </td> </tr><tr><td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">GOVERNO DO ESTADO DE XXXXXXXX<br>SECRETARIA DA FAZENDA<br>RECIBO DE ENTREGA DE ARQUIVO DE CONTROLE AUXILIAR - CONVÊNIO ICMS XX/2017</td></tr>
+<tr><td colspan="3">A. EMPRESA PRESTADORA DE SERVIÇO DE COMUNICAÇÃO/TELECOMUNICAÇÃO</td></tr>
+<tr><td colspan="3">Razão Social</td></tr>
+<tr><td colspan="2">Inscrição Estadual</td><td>CNPJ</td></tr>
+<tr><td colspan="3">B. DADOS DO ARQUIVO</td></tr>
+<tr><td colspan="3">Tipo de Arquivo<br>( ) Arquivo de carregamento de créditos em terminais pré-pagos<br>( ) Arquivo de fatura de serviços de comunicação e de telecomunicações</td></tr>
+<tr><td colspan="3">Nome do Arquivo</td></tr>
+<tr><td colspan="3">Código de Autenticação Digital do Arquivo</td></tr>
+<tr><td colspan="3">C. RESPONSÁVEL PELAS INFORMAÇÕES</td></tr>
+<tr><td colspan="2">Nome do Responsável pelas informações</td><td>Cargo</td></tr>
+<tr><td>Telefone</td><td colspan="2">E-mail</td></tr>
+<tr><td colspan="2">Assinatura</td><td>Data</td></tr>
+<tr><td colspan="3">D.RECEBIMENTO</td></tr>
+<tr><td colspan="2">Local e Data</td><td>Assinatura e Carimbo</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 ”.
 

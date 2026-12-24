@@ -27,18 +27,28 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PHSISTEM SUPORTE E SISTEMAS LTDA ME</p> </td> <td> <p>08.472.493/0001-74</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2882014, nome: PHSISTEM, versão: 1.0, código MD-5: F08FEA4351EFBC4E1FDA2EEF79A80FC8 *PDV_PHSISTEM</p> </td> </tr><tr><td> <p>SHX INFORMÁTICA LTDA</p> </td> <td> <p>71.827.349/0001-40</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2982014, nome: GIX, versão: 2.255, código MD-5:</p> <p>B2ED6DB74152B4D90EC540BA64F4C456 *PDV</p> </td> </tr><tr><td> <p>LASERCHIP TECNOLOGIA DA INFORMAÇÃO COMERCIO E SERVIÇOS LTDA</p> </td> <td> <p>00.963.472/0001-40</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3182014, nome: PDV LASER, versão: 3.0, código MD-5: 5F2447C9A0EC3B80F4461F2BD1EC1263 *NFCE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PHSISTEM SUPORTE E SISTEMAS LTDA ME | 08.472.493/0001-74 | Laudo de Análise Funcional de PAF-ECF número: POL2882014, nome: PHSISTEM, versão: 1.0, código MD-5: F08FEA4351EFBC4E1FDA2EEF79A80FC8 \*PDV\_PHSISTEM |
+| SHX INFORMÁTICA LTDA | 71.827.349/0001-40 | Laudo de Análise Funcional de PAF-ECF número: POL2982014, nome: GIX, versão: 2.255, código MD-5:<br>B2ED6DB74152B4D90EC540BA64F4C456 \*PDV |
+| LASERCHIP TECNOLOGIA DA INFORMAÇÃO COMERCIO E SERVIÇOS LTDA | 00.963.472/0001-40 | Laudo de Análise Funcional de PAF-ECF número: POL3182014, nome: PDV LASER, versão: 3.0, código MD-5: 5F2447C9A0EC3B80F4461F2BD1EC1263 \*NFCE |
 
 2\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SOFTIN SISTEMAS LTDA EPP</p> </td> <td> <p>02.951.171/0001-21</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0572014,  nome: SIMPS PAF-ECF, versão: 2.10h, código MD5: 6FCBF4CBE5249764DB99E4985FC89687</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOFTIN SISTEMAS LTDA EPP | 02.951.171/0001-21 | Laudo de Análise Funcional de PAF-ECF número: IFL0572014, nome: SIMPS PAF-ECF, versão: 2.10h, código MD5: 6FCBF4CBE5249764DB99E4985FC89687 |
 
 3\. Fundação Visconde de Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>RODRIGO SANTANA MACHADO 01295327465</p> </td> <td> <p>12.439.637/0001-68</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0902014, nome: ePAF, versão: 7.5.0.0, código MD-5: 87AB9125B81CFB90D12BF02C09F4F252 ePDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RODRIGO SANTANA MACHADO 01295327465 | 12.439.637/0001-68 | Laudo de Análise Funcional PAF-ECF número: FVC0902014, nome: ePAF, versão: 7.5.0.0, código MD-5: 87AB9125B81CFB90D12BF02C09F4F252 ePDV |
 
 4\. Universidade Comunitária da Região de Chapecó - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>G3 SISTEMAS DE INFORMÁTICA LTDA</p> </td> <td> <p>09.292.550/0001-04</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF</p> <p>número: UNO1802014, nome: G3PDV, versão: 02.01.001, código MD-5:  AAB779EE3E09C1A8000ADBD4CFFDE952</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| G3 SISTEMAS DE INFORMÁTICA LTDA | 09.292.550/0001-04 | Laudo de Análise Funcional de PAF-ECF<br>número: UNO1802014, nome: G3PDV, versão: 02.01.001, código MD-5: AAB779EE3E09C1A8000ADBD4CFFDE952 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

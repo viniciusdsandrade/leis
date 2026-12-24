@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68843/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68843/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68843"
-sha256_texto: "ce114bc83c46f896a7ea9b7fa7a5f48d237ef18303e4b1ff70fadb8ac2cd4e22"
+sha256_texto: "7c50a5d6a06fa87d381b1f0c0d252944420c831533150aac5b495419cee4aa95"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 30, de 26 de outubro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuições que 
 
 Art. 1~~º~~ - Excluir do Regime Especial Unificado de Arrecadação de Tributos e Contribuições Devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), a pessoa jurídica a seguir identificada, com base no inciso IX do artigo 29 da Lei Complementar n~~º~~ 123/2006, uma vez que na fiscalização referente ao ano calendário de 2012 foi constatado que durante o ano-calendário o valor das despesas pagas supera em 20% (vinte por cento) o valor de ingressos de recursos no mesmo período, conforme relatado nos autos do processo administrativo n~~º~~ 15983.720176/2015-27:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL:</p>  		</td>  		<td>  			<p>FRIGORÍFICO  			AURÉLIO LTDA - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>46.851.671/0001-67</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL: | FRIGORÍFICO AURÉLIO LTDA - EPP |
+| --- | --- |
+| CNPJ: | 46.851.671/0001-67 |
 
 Art. 2~~º~~ - Os efeitos da exclusão dar-se-ão a partir de dia 01/01/2012, impedindo nova opção pelo Simples Nacional pelos 3 (três) anos-calendário subsequentes, conforme disposto § 1~~º~~ do artigo 29 da Lei Complementar n~~º~~ 123/2006.
 

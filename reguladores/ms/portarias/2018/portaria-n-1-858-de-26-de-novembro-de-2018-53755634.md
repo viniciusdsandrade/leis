@@ -29,7 +29,9 @@ Considerando a avaliação da Coordenação Geral de Atenção Especializada do 
 
 **Art. 1º** Fica reabilitado o Hospital Nossa Senhora da Conceição, localizado em Porto Alegre/RS, como Unidade de Assistência de Alta Complexidade em Oncologia (UNACON), com Serviço de Oncologia Pediátrica e Hematologia (Código 17.08 e 17.09).
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital Nossa Senhora da Conceição - Porto Alegre/RS</p></td><td><p>2237571</p></td><td><p>UNACON com Serviço de Oncologia Pediátrica e Hematologia</p></td><td><p>92.787.118/0001-20</p></td></tr></table>
+| Estabelecimento - Município/UF | CNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Hospital Nossa Senhora da Conceição - Porto Alegre/RS | 2237571 | UNACON com Serviço de Oncologia Pediátrica e Hematologia | 92.787.118/0001-20 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

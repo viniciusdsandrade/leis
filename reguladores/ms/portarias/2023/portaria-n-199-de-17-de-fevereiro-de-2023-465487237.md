@@ -39,7 +39,9 @@ PULMÃO: 24.10
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 06 RS 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Fabiola Adelia Perin, cirurgiã geral e torácica, CRM 26258 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 06 RS 06
+
+XIII - membro: Fabiola Adelia Perin, cirurgiã geral e torácica, CRM 26258 - RS.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

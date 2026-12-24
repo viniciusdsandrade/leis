@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47346/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47346/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47346"
-sha256_texto: "70a34034cb24ac1fa2a42c00cd98806d7c02dbf7528fb081060a19ac6ae235fa"
+sha256_texto: "1a309d8f67b3a677fc2c760505011e47e97477648784ee8ed71c7893eac41005"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCS nº 25, de 22 de outubro de 2013
@@ -33,4 +33,7 @@ LUIZ GONZAGA VENTURA LEITE JÚNIOR
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>04.063.189/0001-12 </p>    </td>    <td>    <p>FAZENDA VALE DA BARONESA    (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>04.063.189/0001-12 </p>    </td>    <td>    <p>CACHAÇA IVAN (RECIPIENTE    NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 04.063.189/0001-12 | FAZENDA VALE DA BARONESA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | M |
+| 04.063.189/0001-12 | CACHAÇA IVAN (RECIPIENTE NAO-RETORNAVEL) | De 376ml até 670ml | 2208.40.00 | J |

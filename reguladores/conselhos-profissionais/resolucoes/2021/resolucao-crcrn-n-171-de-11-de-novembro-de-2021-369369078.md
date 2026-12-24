@@ -23,11 +23,40 @@ O Presidente do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE DO NORTE, no us
 
 **Art.1º.** Abrir crédito adicional especial e suplementar ao orçamento no valor de R$ 278.199,96 (duzentos e setenta e oito mil cento e noventa e nove reais e noventa e seis centavos), conforme demonstrado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RUBRICA</strong></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>186.939,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>ORGANIZAÇÕES CONTÁBEIS</p></td>      <td rowspan="1" colspan="1"><p>34.993,81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2.02.01.001</p></td>      <td rowspan="1" colspan="1"><p>PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>515,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2.02.01.002</p></td>      <td rowspan="1" colspan="1"><p>ORGANIZAÇÕES CONTÁBEIS</p></td>      <td rowspan="1" colspan="1"><p>4.649,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.03.01.001</p></td>      <td rowspan="1" colspan="1"><p>PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>22.465,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.03.01.002</p></td>      <td rowspan="1" colspan="1"><p>ORGANIZAÇÕES CONTÁBEIS</p></td>      <td rowspan="1" colspan="1"><p>1.954,21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.03.02.001</p></td>      <td rowspan="1" colspan="1"><p>PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>38,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.03.03.001</p></td>      <td rowspan="1" colspan="1"><p>PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>732,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.04.01.001</p></td>      <td rowspan="1" colspan="1"><p>PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>2.084,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.04.01.002</p></td>      <td rowspan="1" colspan="1"><p>ORGANIZAÇÕES CONTÁBEIS</p></td>      <td rowspan="1" colspan="1"><p>282,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.04.02.001</p></td>      <td rowspan="1" colspan="1"><p>PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>91,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3.05.01.004</p></td>      <td rowspan="1" colspan="1"><p>FUNDOS DE INVESTIMENTOS</p></td>      <td rowspan="1" colspan="1"><p>12.183,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>PROFISSIONAIS</p></td>      <td rowspan="1" colspan="1"><p>8.148,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9.01.02.005</p></td>      <td rowspan="1" colspan="1"><p>NÃO-REGISTRADOS PESSOAS JURÍDICAS</p></td>      <td rowspan="1" colspan="1"><p>1.820,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9.02.01.002</p></td>      <td rowspan="1" colspan="1"><p>RESTITUIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>1.219,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9.03.01.001</p></td>      <td rowspan="1" colspan="1"><p>RECEITAS NÃO-IDENTIFICADAS</p></td>      <td rowspan="1" colspan="1"><p>80,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DAS CONTAS COM EXCESSO DE ARRECADAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>278.199,96</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>RUBRICA</strong></td><td>DESCRIÇÃO</td><td>SUPLEMENTAÇÃO</td></tr>
+<tr><td>6.2.1.1.01.01.001</td><td>PROFISSIONAIS</td><td>186.939,37</td></tr>
+<tr><td>6.2.1.1.01.01.002</td><td>ORGANIZAÇÕES CONTÁBEIS</td><td>34.993,81</td></tr>
+<tr><td>6.2.1.2.02.01.001</td><td>PROFISSIONAIS</td><td>515,28</td></tr>
+<tr><td>6.2.1.2.02.01.002</td><td>ORGANIZAÇÕES CONTÁBEIS</td><td>4.649,33</td></tr>
+<tr><td>6.2.1.3.03.01.001</td><td>PROFISSIONAIS</td><td>22.465,83</td></tr>
+<tr><td>6.2.1.3.03.01.002</td><td>ORGANIZAÇÕES CONTÁBEIS</td><td>1.954,21</td></tr>
+<tr><td>6.2.1.3.03.02.001</td><td>PROFISSIONAIS</td><td>38,75</td></tr>
+<tr><td>6.2.1.3.03.03.001</td><td>PROFISSIONAIS</td><td>732,27</td></tr>
+<tr><td>6.2.1.3.04.01.001</td><td>PROFISSIONAIS</td><td>2.084,49</td></tr>
+<tr><td>6.2.1.3.04.01.002</td><td>ORGANIZAÇÕES CONTÁBEIS</td><td>282,42</td></tr>
+<tr><td>6.2.1.3.04.02.001</td><td>PROFISSIONAIS</td><td>91,72</td></tr>
+<tr><td>6.2.1.3.05.01.004</td><td>FUNDOS DE INVESTIMENTOS</td><td>12.183,93</td></tr>
+<tr><td>6.2.1.9.01.01.001</td><td>PROFISSIONAIS</td><td>8.148,37</td></tr>
+<tr><td>6.2.1.9.01.02.005</td><td>NÃO-REGISTRADOS PESSOAS JURÍDICAS</td><td>1.820,00</td></tr>
+<tr><td>6.2.1.9.02.01.002</td><td>RESTITUIÇÕES</td><td>1.219,85</td></tr>
+<tr><td>6.2.1.9.03.01.001</td><td>RECEITAS NÃO-IDENTIFICADAS</td><td>80,33</td></tr>
+<tr><td colspan="2">TOTAL DAS CONTAS COM EXCESSO DE ARRECADAÇÃO</td><td>278.199,96</td></tr>
+</table>
 
 **Art. 2º** - Os recursos para cobertura deste crédito especial e suplementar serão para as seguintes dotações com fonte de recursos proveniente de excesso de arrecadação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RUBRICA</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SUPLEMENTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.005</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>19.964,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>COTA PARTE</p></td>      <td rowspan="1" colspan="1"><p>52.959,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.05.01.002</p></td>      <td rowspan="1" colspan="1"><p>SOFTWARES</p></td>      <td rowspan="1" colspan="1"><p>3.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.001</p></td>      <td rowspan="1" colspan="1"><p>MÓVEIS E UTENSÍLIOS DE ESCRITÓRIOS</p></td>      <td rowspan="1" colspan="1"><p>27.823,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>EQUIPAMENTOS DE PROCESSAMENTO DE DADOS</p></td>      <td rowspan="1" colspan="1"><p>174.052,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>278.199,96</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>RUBRICA</td><td>DESCRIÇÃO</td><td>SUPLEMENTAÇÃO</td></tr>
+<tr><td>6.3.1.3.02.01.005</td><td>SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO</td><td>19.964,38</td></tr>
+<tr><td>6.3.1.6.01.02.001</td><td>COTA PARTE</td><td>52.959,24</td></tr>
+<tr><td>6.3.2.1.05.01.002</td><td>SOFTWARES</td><td>3.400,00</td></tr>
+<tr><td>6.3.2.1.03.01.001</td><td>MÓVEIS E UTENSÍLIOS DE ESCRITÓRIOS</td><td>27.823,92</td></tr>
+<tr><td>6.3.2.1.03.01.006</td><td>EQUIPAMENTOS DE PROCESSAMENTO DE DADOS</td><td>174.052,42</td></tr>
+<tr><td colspan="2">TOTAL SUPLEMENTAÇÃO</td><td>278.199,96</td></tr>
+</table>
 
 **Art. 3º.** Esta resolução entra em vigor na data de sua assinatura.
 

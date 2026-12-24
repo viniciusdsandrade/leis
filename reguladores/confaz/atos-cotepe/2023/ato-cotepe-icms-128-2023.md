@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda e Planejamento do
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DO TTD</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>SP</p> </td> <td> <p>09.267.863/0006-09</p> </td> <td> <p>PRISMA COMERCIAL EXPORTADORA DE OLEOQUIMICOS LTDA.</p> </td> <td> <p>12.10.2022</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>SP</p> </td> <td> <p>53.309.845/0001-20</p> </td> <td> <p>PRODUTOS ALIMENTÍCIOS ORLÂNDIA S/A COM. E IND</p> </td> <td> <p>12.10.2022</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DO TTD</td></tr>
+<tr><td>2</td><td>SP</td><td>09.267.863/0006-09</td><td>PRISMA COMERCIAL EXPORTADORA DE OLEOQUIMICOS LTDA.</td><td>12.10.2022</td></tr>
+<tr><td>3</td><td>SP</td><td>53.309.845/0001-20</td><td>PRODUTOS ALIMENTÍCIOS ORLÂNDIA S/A COM. E IND</td><td>12.10.2022</td></tr>
+</table>
 
 ”.
 

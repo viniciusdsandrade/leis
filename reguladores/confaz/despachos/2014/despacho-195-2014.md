@@ -222,7 +222,26 @@ IV – não autoriza restituição ou compensação de importância já paga.
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>DESCRIÇÃO</strong></p> </td> <td> <p><strong>NCM</strong></p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>FIO-MÁQ.DENT./NERV./SUL./REL.OBTIDO - LAMINAGEM</p> </td> <td> <p> </p> <p>72131000</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>BARRAS FERRO/AÇO,LAM.QUEN.DENT.P/LAMINAG.</p> </td> <td> <p>72142000</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>OUTS.BARRAS,FERRO/AÇO OBTIDAS,ACAB.A FRIO</p> </td> <td> <p>72155000</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p> TUBOS RÍGIDOS DE POLÍMEROS DE ETILENO</p> </td> <td> <p>39172100</p> </td> </tr><tr><td> <p>V</p> </td> <td> <p>OUTRAS OBRAS DE FERRO OU AÇO</p> </td> <td> <p>73269090</p> </td> </tr><tr><td> <p>VI</p> </td> <td> <p>OUTRAS OBRAS DE COBRE</p> </td> <td> <p>74199990</p> </td> </tr><tr><td> <p>VII</p> </td> <td> <p>TORRES E PÓRTICOS,FER.FUND./AÇO EXC.9406 </p> </td> <td> <p>73082000</p> </td> </tr><tr><td> <p>VIII</p> </td> <td> <p>OUTS.TRANÇAS,LINGAS,SEMELH.FER./AÇO Ñ ISOL.</p> </td> <td> <p>73129000</p> </td> </tr><tr><td> <p>IX</p> </td> <td> <p>OUTRAS OBRAS MOLDADAS, DE AÇO</p> </td> <td> <p>73259910</p> </td> </tr><tr><td> <p>X</p> </td> <td> <p>OUTS.TUBOS NÃO REFORÇADOS D/POLIPROPILENO</p> </td> <td> <p>39173229</p> </td> </tr><tr><td> <p>XI</p> </td> <td> <p>ISOLADORES DE VIDRO,P/USO ELÉTRICOS </p> </td> <td> <p>85461000</p> </td> </tr><tr><td> <p>XII</p> </td> <td> <p>OUTS.OBRAS D/PLÁST.E OUTS.MAT.POS. 3901/3914</p> </td> <td> <p>39173229</p> </td> </tr><tr><td> <p>XIII</p> </td> <td> <p>ISOLADORES DE VIDRO,P/USO ELÉTRICOS</p> </td> <td> <p>85461000</p> </td> </tr><tr><td> <p>XIV</p> </td> <td> <p>OUTS.OBRAS D/PLÁST.E OUTS.MAT.POS. 3901/3914</p> </td> <td> <p>39269090</p> <p> </p> </td> </tr><tr><td> <p>XV</p> </td> <td> <p>OUTRAS OBRAS DE ALUMÍNIO</p> </td> <td> <p>76169900</p> <p> </p> </td> </tr><tr><td> <p>XVI</p> </td> <td> <p>EQUIP.TERM./REP.FIB.ÓTICAS.VELOC.&gt;2,5GBITS/S.</p> </td> <td> <p>85176252</p> </td> </tr><tr><td> <p>XVII</p> </td> <td> <p>TRANSFORMADOR.DIELÉTR.LÍQ.POT.&gt;650&lt;10.000KVA</p> </td> <td> <p>85042200</p> </td> </tr><tr><td> <p>XVIII</p> </td> <td> <p>DISJUNTORES P/TENSÕES SUP.1000V,INF.A 72,5KV</p> </td> <td> <p>85352100</p> </td> </tr></tbody></table>
+| **ITEM** | **DESCRIÇÃO** | **NCM** |
+| --- | --- | --- |
+| I | FIO-MÁQ.DENT./NERV./SUL./REL.OBTIDO - LAMINAGEM | 72131000 |
+| II | BARRAS FERRO/AÇO,LAM.QUEN.DENT.P/LAMINAG. | 72142000 |
+| III | OUTS.BARRAS,FERRO/AÇO OBTIDAS,ACAB.A FRIO | 72155000 |
+| IV | TUBOS RÍGIDOS DE POLÍMEROS DE ETILENO | 39172100 |
+| V | OUTRAS OBRAS DE FERRO OU AÇO | 73269090 |
+| VI | OUTRAS OBRAS DE COBRE | 74199990 |
+| VII | TORRES E PÓRTICOS,FER.FUND./AÇO EXC.9406 | 73082000 |
+| VIII | OUTS.TRANÇAS,LINGAS,SEMELH.FER./AÇO Ñ ISOL. | 73129000 |
+| IX | OUTRAS OBRAS MOLDADAS, DE AÇO | 73259910 |
+| X | OUTS.TUBOS NÃO REFORÇADOS D/POLIPROPILENO | 39173229 |
+| XI | ISOLADORES DE VIDRO,P/USO ELÉTRICOS | 85461000 |
+| XII | OUTS.OBRAS D/PLÁST.E OUTS.MAT.POS. 3901/3914 | 39173229 |
+| XIII | ISOLADORES DE VIDRO,P/USO ELÉTRICOS | 85461000 |
+| XIV | OUTS.OBRAS D/PLÁST.E OUTS.MAT.POS. 3901/3914 | 39269090 |
+| XV | OUTRAS OBRAS DE ALUMÍNIO | 76169900 |
+| XVI | EQUIP.TERM./REP.FIB.ÓTICAS.VELOC.&gt;2,5GBITS/S. | 85176252 |
+| XVII | TRANSFORMADOR.DIELÉTR.LÍQ.POT.&gt;650&lt;10.000KVA | 85042200 |
+| XVIII | DISJUNTORES P/TENSÕES SUP.1000V,INF.A 72,5KV | 85352100 |
 
 Presidente do CONFAZ – Dyogo Henrique de Oliveira p/ Guido Mantega, Secretário da Receita Federal do Brasil - Carlos Alberto de Freitas Barreto, Acre – Flora Valladares Coelho, Alagoas - Maurício Acioli Toledo, Amapá - Jucinete Carvalho de Alencar, Amazonas – Afonso Lobo Moraes, Bahia – Manoel Vitório da Silva Filho, Ceará - João Marcos Maia, Distrito Federal – Adonias dos Reis Santiago, Espírito Santo – Maurício Cézar Duque, Goiás - José Taveira Rocha, Maranhão - Akio Valente Wakiyama, Mato Grosso – Marcel Souza de Cursi, Mato Grosso do Sul - Jáder Rieffe Julianelli Afonso, Minas Gerais - Leonardo Maurício Colombini Lima, Pará - José Barroso Tostes Neto, Paraíba – Marialvo Laureano dos Santos Filho, Paraná - Luiz Eduardo da Veiga Sebastiani, Pernambuco - Décio José Padilha da Cruz, Piauí - Mário José Lacerda de Melo, Rio de Janeiro - Sérgio Ruy Barbosa Guerra Martins, Rio Grande do Norte - José Airton da Silva, Rio Grande do Sul – Odir Alberto Pinheiro Tonollier, Rondônia - Gilvan Ramos Almeida, Roraima – Luiz Gonzaga Campos de Sousa, Santa Catarina – Antonio Marcos Gavazzoni, São Paulo - Andrea Sandro Calabi, Sergipe - Jeferson Dantas Passos, Tocantins – Marcelo Olimpio Carneiro Tavares.
 

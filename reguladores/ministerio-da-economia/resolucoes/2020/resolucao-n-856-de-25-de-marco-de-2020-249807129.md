@@ -33,4 +33,18 @@ PROGRAMAÇÃO ANUAL DA APLICAÇÃO DE DEPÓSITOS ESPECIAIS DO FAT - EXERCÍCIO D
 
 ANEXO DA RESOLUÇÃO CODEFAT Nº 856/2020
 
-<table><tr></tr><tr><td><p>PROGRAMAS E LINHAS DE CRÉDITO ESPECIAIS</p></td><td><p>VALOR (R$ milhões)</p></td></tr><tr><td></td><td><p>Alocações Autorizadas pelo CODEFAT - Resolução nº 851 de 18.03.2020</p></td><td><p>AJUSTES DA PDE</p></td><td><p></p></td></tr><tr><td></td><td></td><td><p>ACRÉSCIMO</p></td><td><p>REDUÇÃO</p></td><td><p>Nova Distribuição da PDE/2020</p></td></tr><tr><td><p>PROGRAMAS</p></td><td><p>4.970,0</p></td><td><p>30,0</p></td><td></td><td><p>5.000,0</p></td></tr><tr><td><p>FAT PNMPO</p></td><td><p>100,0</p></td><td></td><td><p>100,0</p></td><td><p></p></td></tr><tr><td><p>PROGER URBANO</p></td><td><p>3.370,0</p></td><td><p>4.000,0</p></td><td><p>2.370,0</p></td><td><p>5.000,0</p></td></tr><tr><td><p>INVESTIMENTO</p></td><td><p>2.350,0</p></td><td></td><td><p>2.350,0</p></td><td><p></p></td></tr><tr><td><p>CAPITAL DE GIRO</p></td><td><p>1.000,0</p></td><td><p>4.000,0</p></td><td></td><td><p>5.000,0</p></td></tr><tr><td><p>PROGER EXPORTAÇÃO</p></td><td><p>20,0</p></td><td></td><td><p>20,0</p></td><td><p></p></td></tr><tr><td><p>PRONAF</p></td><td><p>1.500,0</p></td><td></td><td><p>1.500,0</p></td><td><p></p></td></tr><tr><td><p>INVESTIMENTO</p></td><td><p>1.500,0</p></td><td></td><td><p>1.500,0</p></td><td><p></p></td></tr><tr><td><p>LINHAS DE CRÉDITO ESPECIAIS</p></td><td><p>30,0</p></td><td></td><td><p>30,0</p></td><td><p></p></td></tr><tr><td><p>FAT - TAXISTA</p></td><td><p>30,0</p></td><td></td><td><p>30,0</p></td><td><p></p></td></tr><tr><td><p>TOTAL</p></td><td><p>5.000,0</p></td><td></td><td></td><td><p>5.000,0</p></td></tr></table>
+| PROGRAMAS E LINHAS DE CRÉDITO ESPECIAIS | VALOR (R$ milhões) |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Alocações Autorizadas pelo CODEFAT - Resolução nº 851 de 18.03.2020 | AJUSTES DA PDE |  |  |
+|  |  | ACRÉSCIMO | REDUÇÃO | Nova Distribuição da PDE/2020 |
+| PROGRAMAS | 4.970,0 | 30,0 |  | 5.000,0 |
+| FAT PNMPO | 100,0 |  | 100,0 |  |
+| PROGER URBANO | 3.370,0 | 4.000,0 | 2.370,0 | 5.000,0 |
+| INVESTIMENTO | 2.350,0 |  | 2.350,0 |  |
+| CAPITAL DE GIRO | 1.000,0 | 4.000,0 |  | 5.000,0 |
+| PROGER EXPORTAÇÃO | 20,0 |  | 20,0 |  |
+| PRONAF | 1.500,0 |  | 1.500,0 |  |
+| INVESTIMENTO | 1.500,0 |  | 1.500,0 |  |
+| LINHAS DE CRÉDITO ESPECIAIS | 30,0 |  | 30,0 |  |
+| FAT - TAXISTA | 30,0 |  | 30,0 |  |
+| TOTAL | 5.000,0 |  |  | 5.000,0 |

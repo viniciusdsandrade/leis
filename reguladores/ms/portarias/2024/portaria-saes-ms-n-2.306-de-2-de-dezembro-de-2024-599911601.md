@@ -39,7 +39,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 20 RJ 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Alexandre Rangel Maia, oftalmologista, CRM 945501 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 20 RJ 22
+
+I - responsável técnico: Alexandre Rangel Maia, oftalmologista, CRM 945501 - RJ.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria para equipe especializada, terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5243/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5243/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5243"
-sha256_texto: "8610eb460a969ccbb8c0e2d2a9bf81712911ea401d1a41d01f70675c9edf9dea"
+sha256_texto: "da0b2980a5798181245796140b987db31d5035c6951feeaa749833094623c33e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Codac nº 74, de 8 de dezembro de 2008
@@ -39,7 +39,10 @@ I - até o último dia útil do mês subseqüente ao do evento, o Demonstrativo 
 
 Data de Apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Jurídicas 5 Dacon Mensal - Demonstrativo de Apuração de Contribuições Sociais Mensal Outubro/2008
 
-<table>   <tbody><tr>    <td>    <p>Data de Apresentação </p>      </td>    <td>    <p>Declarações, Demonstrativos e Documentos </p>      </td>     <td>    <p>Período de Apuração </p>      </td>    </tr>   <tr>    <td>    <p> </p>      </td>     <td>    <p>De    Interesse Principal das Pessoas Jurídicas </p>      </td>    <td>    <p> </p>      </td>    </tr>   <tr>     <td>    <p>5 </p>      </td>    <td>    <p>Dacon Mensal    - Demonstrativo de Apuração de Contribuições Sociais Mensal </p>      </td>    <td>    <p>Outubro/2008    </p>            </td>    </tr>  </tbody></table>
+| Data de Apresentação | Declarações, Demonstrativos e Documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Jurídicas |  |
+| 5 | Dacon Mensal - Demonstrativo de Apuração de Contribuições Sociais Mensal | Outubro/2008 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

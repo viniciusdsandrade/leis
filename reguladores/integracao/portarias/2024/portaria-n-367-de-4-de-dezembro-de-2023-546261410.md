@@ -27,8 +27,17 @@ Luis Hernani de Carvalho Junior
 
 ## Anexo I — Valor da Tarifa d água, parcela k2, para o Projeto Público de Irrigação do DNOCS - Plano Operativo de 2023/2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>K2.1 (R$/1000m3)</p></td>      <td rowspan="1" colspan="1"><p>K2.2 (R$/ha/mês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Brumado</p></td>      <td rowspan="1" colspan="1"><p>R$ 12,56</p></td>      <td rowspan="1" colspan="1"><p>R$ 20,59</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria<br>CEST-CE</td><td>Projeto de Irrigação</td><td colspan="2">Tarifa d'água K2</td></tr>
+<tr><td></td><td></td><td>K2.1 (R$/1000m3)</td><td>K2.2 (R$/ha/mês)</td></tr>
+<tr><td></td><td>Brumado</td><td>R$ 12,56</td><td>R$ 20,59</td></tr>
+</table>
 
 ## Anexo II — Previsão de Arrecadamento da Tarifa k2 do Projeto Público de Irrigação do DNOCS - Plano Operativo de 2023/2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-CE</p></td>      <td rowspan="1" colspan="1"><p>Brumado</p></td>      <td rowspan="1" colspan="1"><p>R$ 558.411,70</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.012.969,98</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.571.381,68</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="3">Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$</td></tr>
+<tr><td>CEST-CE</td><td>Brumado</td><td>R$ 558.411,70</td><td>R$ 1.012.969,98</td><td>R$ 1.571.381,68</td></tr>
+</table>

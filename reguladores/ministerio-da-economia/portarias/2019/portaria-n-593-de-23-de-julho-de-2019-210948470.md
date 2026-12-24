@@ -25,7 +25,11 @@ CONSIDERANDO esgotado o prazo estabelecido pelo art. 24, § 1º da Resolução n
 
 **Art. 1º** Suspender, por 90 dias, com base no § 2º do art. 33 do Decreto n° 6.008, de 2006, disciplinado pelo § 4º do art. 27 da Resolução SUFRAMA nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos às linhas dos produtos de informática, abaixo listados, da empresa CAL-COMP INDÚSTRIA E COMÉRCIO DE ELETRÔNICOS E INFORMÁTICA LTDA., beneficiária do incentivo previsto no art. 2° da Lei n° 8.387, de 30 de dezembro de 1991, que deixou de realizar investimentos em P&D conforme dispõe o art. 5º do Decreto n° 6.008, de 2006.
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO DO PRODUTO /</p><p>CÓDIGO SUFRAMA</p></td><td><p>DOCUMENTO APROBATÓRIO</p></td></tr><tr><td><p>Unidade Acionadora de Disco Magnético Rígido (Acima de 1Gbyte por HDA)/0323</p></td><td><p>Resolução nº 175 de 17/12/2015</p></td></tr><tr><td><p>Placa de Circuito Impresso Montada (de Uso em Informática)/0361</p></td><td><p>Resolução nº 063 de 30/04/2015</p></td></tr><tr><td><p>Microcomputador Portátil, sem Teclado Físico, com Tela Sensível ao Toque ("Touch Screen") - "Tablet PC"/1987</p></td><td><p>Resolução nº 037 de 31/01/2014</p></td></tr></table>
+| DESCRIÇÃO DO PRODUTO /<br>CÓDIGO SUFRAMA | DOCUMENTO APROBATÓRIO |
+| --- | --- |
+| Unidade Acionadora de Disco Magnético Rígido (Acima de 1Gbyte por HDA)/0323 | Resolução nº 175 de 17/12/2015 |
+| Placa de Circuito Impresso Montada (de Uso em Informática)/0361 | Resolução nº 063 de 30/04/2015 |
+| Microcomputador Portátil, sem Teclado Físico, com Tela Sensível ao Toque ("Touch Screen") - "Tablet PC"/1987 | Resolução nº 037 de 31/01/2014 |
 
 **Art. 2º** A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS, com ressarcimento previsto no art. 33 do Decreto nº 6.008, de 2006, relativo aos tributos do período de inadimplemento.
 

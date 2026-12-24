@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.092403/2023-01</p></td>      <td rowspan="1" colspan="1"><p>XXX.539.822-XX</p></td>      <td rowspan="1" colspan="1"><p>NADIR MARINHO DO AMARANTE</p></td>      <td rowspan="1" colspan="1"><p>1405617</p></td>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>BOA VISTA</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.092403/2023-01 | XXX.539.822-XX | NADIR MARINHO DO AMARANTE | 1405617 | RR | BOA VISTA | 04/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.092403/2023-01</p></td>      <td rowspan="1" colspan="1"><p>XXX.539.822-XX</p></td>      <td rowspan="1" colspan="1"><p>NADIR MARINHO DO AMARANTE</p></td>      <td rowspan="1" colspan="1"><p>3507302</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOSÉ DOS CAMPOS</p></td>      <td rowspan="1" colspan="1"><p>18/07/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.092403/2023-01 | XXX.539.822-XX | NADIR MARINHO DO AMARANTE | 3507302 | SP | SÃO JOSÉ DOS CAMPOS | 18/07/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

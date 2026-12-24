@@ -21,6 +21,8 @@ A SECRETÁRIA-GERAL DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art. 
 
 Conceder passaporte diplomático, com base no art. 6.º, § 3.º, do Decreto 5.978, de 4 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Orgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telma Regina Pavarino</p></td>      <td rowspan="1" colspan="1"><p>Coordenadora-Geral de Atendimento à Imprensa Internacional</p></td>      <td rowspan="1" colspan="1"><p>B Presidência da República anco Central do Brasil</p></td>      <td rowspan="1" colspan="1"><p>30/06/2027</p></td>     </tr>    </tbody>   </table>
+| Nome | Função | Orgão | Validade do passaporte |
+| --- | --- | --- | --- |
+| Telma Regina Pavarino | Coordenadora-Geral de Atendimento à Imprensa Internacional | B Presidência da República anco Central do Brasil | 30/06/2027 |
 
 MARIA LAURA DA ROCHA

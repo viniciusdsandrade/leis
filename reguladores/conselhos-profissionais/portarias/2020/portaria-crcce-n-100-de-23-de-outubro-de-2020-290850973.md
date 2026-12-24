@@ -21,11 +21,16 @@ O Presidente do CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ, no exercício de s
 
 **Art. 1º** - Fica aberto o crédito adicional suplementar no valor de R$ 9.600,00 (nove mil e seiscentos reais) para a seguinte dotação em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.012</p></td>      <td rowspan="1" colspan="1"><p>MAT.PARA MANUT. DE BENS IMÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>7.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.001</p></td>      <td rowspan="1" colspan="1"><p>SERV. DE ASSES. E CONSULTORIA</p></td>      <td rowspan="1" colspan="1"><p>2.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL SIUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>9.600,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.3.01.01.012 | MAT.PARA MANUT. DE BENS IMÓVEIS | 7.600,00 |
+| --- | --- | --- |
+| 6.3.1.3.02.01.001 | SERV. DE ASSES. E CONSULTORIA | 2.000,00 |
+|  | TOTAL SIUPLEMENTAÇÃO | 9.600,00 |
 
 **Art. 2º** - Os recursos para cobertura deste Crédito Suplementar serão provenientes da anulação parcial das seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.011</p></td>      <td rowspan="1" colspan="1"><p>SELEÇÃO, TREINCE ORG/APLICAÇÃO EXAMES</p></td>      <td rowspan="1" colspan="1"><p>9.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>9.600,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.3.02.01.011 | SELEÇÃO, TREINCE ORG/APLICAÇÃO EXAMES | 9.600,00 |
+| --- | --- | --- |
+|  | TOTAL ANULAÇÃO | 9.600,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

@@ -27,8 +27,16 @@ FERNANDO MARCONDES DE ARAÚJO LEÃO
 
 ## ANEXO I — VALOR DA TARIFA DÁGUA, PARCELA K2, PARA O PROJETO IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2022/2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="2"><p>Tarifa d'água K2</p><p>K2.1 (R$/1000m3) K2.2(R$/hamês)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-PI</p></td>      <td rowspan="1" colspan="1"><p>TABULEIROS Litorâneos do Piauí</p></td>      <td rowspan="1" colspan="1"><p>43,65</p></td>      <td rowspan="1" colspan="1"><p>25,21</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="2">Tarifa d'água K2<br>K2.1 (R$/1000m3) K2.2(R$/hamês)</td></tr>
+<tr><td>CEST-PI</td><td>TABULEIROS Litorâneos do Piauí</td><td>43,65</td><td>25,21</td></tr>
+</table>
 
 ## ANEXO II — PREVISÃO DE ARRECADAÇÃO DA TARIFA K2 DO PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2022/2023
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p><p>Com K2.1 (R$) Com K2.2 (R$) Total (R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-PI</p></td>      <td rowspan="1" colspan="1"><p>Tabuleiros Litorâneos do Piauí</p></td>      <td rowspan="1" colspan="1"><p>498.320,09</p></td>      <td rowspan="1" colspan="1"><p>623.131,34</p></td>      <td rowspan="1" colspan="1"><p>1.121.451,43</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="3">Arrecadação<br>Com K2.1 (R$) Com K2.2 (R$) Total (R$</td></tr>
+<tr><td>CEST-PI</td><td>Tabuleiros Litorâneos do Piauí</td><td>498.320,09</td><td>623.131,34</td><td>1.121.451,43</td></tr>
+</table>

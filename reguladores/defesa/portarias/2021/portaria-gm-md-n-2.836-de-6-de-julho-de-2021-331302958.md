@@ -115,21 +115,63 @@ WALTER SOUZA BRAGA NETTO
 
 TABELA 1 - Atividades de instrutoria em curso de formação, ou em cursos de desenvolvimento ou de treinamento.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE DESENVOLVIDA</p></td>      <td rowspan="1" colspan="4"><p>PERCENTUAIS POR HORA TRABALHADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nível Superior completo/</p><p>experiência comprovada</p></td>      <td rowspan="1" colspan="1"><p>Pós Graduação<strong><em>lato sensu</em></strong>completa</p></td>      <td rowspan="1" colspan="1"><p>Mestrado completo</p></td>      <td rowspan="1" colspan="1"><p>Doutorado completo ou Pós Dourado completo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrutoria em curso de formação das carreiras</p></td>      <td rowspan="1" colspan="1"><p>Até 0,30%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrutoria em curso de desenvolvimento e aperfeiçoamento</p></td>      <td rowspan="1" colspan="1"><p>Até 0,30%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrutoria em curso de treinamento</p></td>      <td rowspan="1" colspan="1"><p>Até 0,30%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tutoria em curso a distância</p></td>      <td rowspan="1" colspan="1"><p>Até 0,30%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrutoria em curso gerencial</p></td>      <td rowspan="1" colspan="1"><p>Até 0,30%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrutoria em curso de pós-graduação</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,60%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,70%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Orientação de monografia</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação técnica e pedagógica</p></td>      <td rowspan="1" colspan="1"><p>Até 0,25%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,35%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,45%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,55%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de material didático</p></td>      <td rowspan="1" colspan="1"><p>Até 0,30%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de material multimídia para curso a distância</p></td>      <td rowspan="1" colspan="1"><p>Até 0,25%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,35%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,45%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,55%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade de conferencista e de palestrante em eventos de capacitação</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,80%</p></td>      <td rowspan="1" colspan="1"><p>Até 1,00%</p></td>      <td rowspan="1" colspan="1"><p>Até 1,10%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ATIVIDADE DESENVOLVIDA</td><td colspan="4">PERCENTUAIS POR HORA TRABALHADA</td></tr>
+<tr><td></td><td>Nível Superior completo/<br>experiência comprovada</td><td>Pós Graduação<strong><em>lato sensu</em></strong>completa</td><td>Mestrado completo</td><td>Doutorado completo ou Pós Dourado completo</td></tr>
+<tr><td>Instrutoria em curso de formação das carreiras</td><td>Até 0,30%</td><td>Até 0,40%</td><td>Até 0,50%</td><td>Até 0,60%</td></tr>
+<tr><td>Instrutoria em curso de desenvolvimento e aperfeiçoamento</td><td>Até 0,30%</td><td>Até 0,40%</td><td>Até 0,50%</td><td>Até 0,60%</td></tr>
+<tr><td>Instrutoria em curso de treinamento</td><td>Até 0,30%</td><td>Até 0,40%</td><td>Até 0,50%</td><td>Até 0,60%</td></tr>
+<tr><td>Tutoria em curso a distância</td><td>Até 0,30%</td><td>Até 0,40%</td><td>Até 0,50%</td><td>Até 0,60%</td></tr>
+<tr><td>Instrutoria em curso gerencial</td><td>Até 0,30%</td><td>Até 0,40%</td><td>Até 0,50%</td><td>Até 0,60%</td></tr>
+<tr><td>Instrutoria em curso de pós-graduação</td><td>Até 0,40%</td><td>Até 0,50%</td><td>Até 0,60%</td><td>Até 0,70%</td></tr>
+<tr><td>Orientação de monografia</td><td>-</td><td>Até 0,40%</td><td>Até 0,50%</td><td>Até 0,60%</td></tr>
+<tr><td>Coordenação técnica e pedagógica</td><td>Até 0,25%</td><td>Até 0,35%</td><td>Até 0,45%</td><td>Até 0,55%</td></tr>
+<tr><td>Elaboração de material didático</td><td>Até 0,30%</td><td>Até 0,40%</td><td>Até 0,50%</td><td>Até 0,80%</td></tr>
+<tr><td>Elaboração de material multimídia para curso a distância</td><td>Até 0,25%</td><td>Até 0,35%</td><td>Até 0,45%</td><td>Até 0,55%</td></tr>
+<tr><td>Atividade de conferencista e de palestrante em eventos de capacitação</td><td>Até 0,50%</td><td>Até 0,80%</td><td>Até 1,00%</td><td>Até 1,10%</td></tr>
+</table>
 
 Os percentuais constantes desta Tabela incidirão sobre o maior vencimento básico da administração pública federal divulgado pelo Ministério da Economia.
 
 TABELA 2 - Atividades relativas à banca examinadora ou de comissão para exames orais, análise curricular, correção de provas discursivas ou práticas, elaboração de questão de provas ou para julgamento de recursos intentados por candidatos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE DESENVOLVIDA</p></td>      <td rowspan="1" colspan="4"><p>PERCENTUAIS POR HORA TRABALHADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nível Superior completo/</p><p>experiência comprovada</p></td>      <td rowspan="1" colspan="1"><p>Pós Graduação<strong><em>lato sensu</em></strong>completa</p></td>      <td rowspan="1" colspan="1"><p>Mestrado completo</p></td>      <td rowspan="1" colspan="1"><p>Doutorado completo ou Pós Dourado completo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Exame oral</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,45%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,55%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise curricular</p></td>      <td rowspan="1" colspan="1"><p>Até 0,15%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,20%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,25%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,30%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correção de prova discursiva</p></td>      <td rowspan="1" colspan="1"><p>Até 0,30%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,45%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,55%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elaboração de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,45%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,55%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamento de recurso</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,45%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,55%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prova prática</p></td>      <td rowspan="1" colspan="1"><p>Até 0,35%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,45%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Análise crítica de questão de prova</p></td>      <td rowspan="1" colspan="1"><p>Até 0,35%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,45%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamento de concurso de monografia</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Até 0,45%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,55%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ATIVIDADE DESENVOLVIDA</td><td colspan="4">PERCENTUAIS POR HORA TRABALHADA</td></tr>
+<tr><td></td><td>Nível Superior completo/<br>experiência comprovada</td><td>Pós Graduação<strong><em>lato sensu</em></strong>completa</td><td>Mestrado completo</td><td>Doutorado completo ou Pós Dourado completo</td></tr>
+<tr><td>Exame oral</td><td>Até 0,40%</td><td>Até 0,45%</td><td>Até 0,50%</td><td>Até 0,55%</td></tr>
+<tr><td>Análise curricular</td><td>Até 0,15%</td><td>Até 0,20%</td><td>Até 0,25%</td><td>Até 0,30%</td></tr>
+<tr><td>Correção de prova discursiva</td><td>Até 0,30%</td><td>Até 0,45%</td><td>Até 0,50%</td><td>Até 0,55%</td></tr>
+<tr><td>Elaboração de questão de prova</td><td>Até 0,40%</td><td>Até 0,45%</td><td>Até 0,50%</td><td>Até 0,55%</td></tr>
+<tr><td>Julgamento de recurso</td><td>Até 0,40%</td><td>Até 0,45%</td><td>Até 0,50%</td><td>Até 0,55%</td></tr>
+<tr><td>Prova prática</td><td>Até 0,35%</td><td>Até 0,40%</td><td>Até 0,45%</td><td>Até 0,50%</td></tr>
+<tr><td>Análise crítica de questão de prova</td><td>Até 0,35%</td><td>Até 0,40%</td><td>Até 0,45%</td><td>Até 0,50%</td></tr>
+<tr><td>Julgamento de concurso de monografia</td><td>-</td><td>-</td><td>Até 0,45%</td><td>Até 0,55%</td></tr>
+</table>
 
 TABELA 3 - Atividades de logística de preparação e de realização de curso, concurso público - planejamento, coordenação, supervisão e execução.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE DESENVOLVIDA</p></td>      <td rowspan="1" colspan="4"><p>PERCENTUAIS POR HORA TRABALHADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nível Superior completo/</p><p>experiência comprovada</p></td>      <td rowspan="1" colspan="1"><p>Pós Graduação<strong><em>lato sensu</em></strong>completa</p></td>      <td rowspan="1" colspan="1"><p>Mestrado completo</p></td>      <td rowspan="1" colspan="1"><p>Doutorado completo ou Pós Dourado completo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Planejamento</p></td>      <td rowspan="1" colspan="1"><p>Até 0,32%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,42%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,52%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,62%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação</p></td>      <td rowspan="1" colspan="1"><p>Até 0,30%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisão</p></td>      <td rowspan="1" colspan="1"><p>Até 0,20%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,30%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Execução</p></td>      <td rowspan="1" colspan="1"><p>Até 0,10%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,20%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,30%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,40%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ATIVIDADE DESENVOLVIDA</td><td colspan="4">PERCENTUAIS POR HORA TRABALHADA</td></tr>
+<tr><td></td><td>Nível Superior completo/<br>experiência comprovada</td><td>Pós Graduação<strong><em>lato sensu</em></strong>completa</td><td>Mestrado completo</td><td>Doutorado completo ou Pós Dourado completo</td></tr>
+<tr><td>Planejamento</td><td>Até 0,32%</td><td>Até 0,42%</td><td>Até 0,52%</td><td>Até 0,62%</td></tr>
+<tr><td>Coordenação</td><td>Até 0,30%</td><td>Até 0,40%</td><td>Até 0,50%</td><td>Até 0,60%</td></tr>
+<tr><td>Supervisão</td><td>Até 0,20%</td><td>Até 0,30%</td><td>Até 0,40%</td><td>Até 0,50%</td></tr>
+<tr><td>Execução</td><td>Até 0,10%</td><td>Até 0,20%</td><td>Até 0,30%</td><td>Até 0,40%</td></tr>
+</table>
 
 TABELA 4 - Atividades de aplicação, fiscalização ou supervisão de provas de concurso público.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE DESENVOLVIDA</p></td>      <td rowspan="1" colspan="2"><p>PERCENTUAIS POR HORA TRABALHADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nível Superior completo</p><p>/experiência comprovada/Pós Graduação<strong><em>lato sensu</em></strong>completa</p></td>      <td rowspan="1" colspan="1"><p>Mestrado completo/ Doutorado completo ou Pós Dourado completo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aplicação</p></td>      <td rowspan="1" colspan="1"><p>Até 0,10%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,20%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fiscalização</p></td>      <td rowspan="1" colspan="1"><p>Até 0,30%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,42%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Supervisão</p></td>      <td rowspan="1" colspan="1"><p>Até 0,38%</p></td>      <td rowspan="1" colspan="1"><p>Até 0,50%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ATIVIDADE DESENVOLVIDA</td><td colspan="2">PERCENTUAIS POR HORA TRABALHADA</td></tr>
+<tr><td></td><td>Nível Superior completo<br>/experiência comprovada/Pós Graduação<strong><em>lato sensu</em></strong>completa</td><td>Mestrado completo/ Doutorado completo ou Pós Dourado completo</td></tr>
+<tr><td>Aplicação</td><td>Até 0,10%</td><td>Até 0,20%</td></tr>
+<tr><td>Fiscalização</td><td>Até 0,30%</td><td>Até 0,42%</td></tr>
+<tr><td>Supervisão</td><td>Até 0,38%</td><td>Até 0,50%</td></tr>
+</table>
 
 ## ANEXO II — DECLARAÇÃO DE EXECUÇÃO DE ATIVIDADES DE SERVIDOR PÚBLICO FEDERAL
 
@@ -145,7 +187,20 @@ do Quadro de Pessoal do \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_, declaro ter participado, no ano em curso, das seguintes atividades relacionadas a curso, previstas no art. 76-A da Lei no8.112, de 1990, e no Decreto no6.114, de 2007:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Instrução</p></td>      <td rowspan="1" colspan="1"><p>Horas Trabalhadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL DE HORAS TRABALHADAS NO ANO EM CURSO</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Atividade</td><td>Instrução</td><td>Horas Trabalhadas</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="2">TOTAL DE HORAS TRABALHADAS NO ANO EM CURSO</td><td></td></tr>
+</table>
 
 Declaro, sob minha inteira responsabilidade, serem exatas e verdadeiras as informações aqui prestadas, sob pena de responsabilidades administrativa, civil e penal.
 
@@ -157,11 +212,36 @@ Assinatura do servidor
 
 ## ANEXO III — FORMULÁRIO DE COMPENSAÇÃO DE CARGA HORÁRIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome Completo (s/ abreviações):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Matrícula SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Lotação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso Realizado:</p></td>      <td rowspan="1" colspan="1"><p>Período:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total de horas a compensar:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Nome Completo (s/ abreviações):</td></tr>
+<tr><td colspan="2">Matrícula SIAPE:</td></tr>
+<tr><td colspan="2">Lotação:</td></tr>
+<tr><td>Curso Realizado:</td><td>Período:</td></tr>
+<tr><td colspan="2">Total de horas a compensar:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>COMPENSAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dia</p></td>      <td rowspan="1" colspan="1"><p>Período</p></td>      <td rowspan="1" colspan="1"><p>Horas compensadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL HORAS COMPENSADAS</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">COMPENSAÇÃO</td></tr>
+<tr><td>Dia</td><td>Período</td><td>Horas compensadas</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="2">TOTAL HORAS COMPENSADAS</td><td></td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Assinatura Servidor</p><p></p><p></p><p></p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>Assinatura Chefia Imediata</p><p></p><p></p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
+| Assinatura Servidor | Assinatura Chefia Imediata |
+| --- | --- |
 
 Data: \_\_\_\_ /\_\_\_\_ /\_\_\_\_
 

@@ -21,7 +21,10 @@ O DIRETOR DE INFRAESTRUTURA FERROVIÁRIA DO DEPARTAMENTO NACIONAL DE INFRAESTRUT
 
 **Art. 1º** REVOGAR AS PORTARIAS mencionadas no quadro abaixo, tendo em vista que os trabalhos da Comissão Nacional para Avaliação de Bens Móveis Não-Operacionais e da Comissão de Alienação na Modalidade de Venda dos Bens Móveis Não-Operacionais e Bens Móveis e Utensílios Inservíveis da extinta Rede Ferroviária Federal S.A. - RFFSA já foram concluídas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DA PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>DATA DE PUBLICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>LOCALIZAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>nº 552, de 15/06/2012</p></td>      <td rowspan="1" colspan="1"><p>Publicada no DOU, em 18/06/2012</p></td>      <td rowspan="1" colspan="1"><p>Seção 1, pág. 236</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>nº 459, de 21/03/2014</p></td>      <td rowspan="1" colspan="1"><p>Publicada no DOU, em 25/03/2014</p></td>      <td rowspan="1" colspan="1"><p>Seção 1, pág. 44</p></td>     </tr>    </tbody>   </table>
+|  | NÚMERO DA PORTARIA | DATA DE PUBLICAÇÃO | LOCALIZAÇÃO |
+| --- | --- | --- | --- |
+| PORTARIA | nº 552, de 15/06/2012 | Publicada no DOU, em 18/06/2012 | Seção 1, pág. 236 |
+| PORTARIA | nº 459, de 21/03/2014 | Publicada no DOU, em 25/03/2014 | Seção 1, pág. 44 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

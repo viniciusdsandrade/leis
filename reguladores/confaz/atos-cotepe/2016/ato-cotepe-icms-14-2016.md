@@ -605,7 +605,11 @@ b) a função para registro dos documentos emitidos manualmente estar disponíve
 
 1\. O PAF-ECF deve assinar digitalmente os arquivos previstos nos itens 4, 5, 14, 17 e 19 do requisito VII e os previstos nos requisitos LVIII e LIX, gerando o registro tipo EAD conforme leiaute abaixo especificado:
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p> </p> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo do registro</p> </td> <td> <p>"EAD"</p> </td> <td> <p>03</p> </td> <td> <p>01</p> </td> <td> <p>03</p> </td> <td> <p>      X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Assinatura Digital</p> </td> <td> <p>Assinatura do Hash</p> </td> <td> <p>256</p> </td> <td> <p>04</p> </td> <td> <p>259</p> </td> <td> <p> </p> <p>      X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo do registro</td><td>"EAD"</td><td>03</td><td>01</td><td>03</td><td>X</td></tr>
+<tr><td>02</td><td>Assinatura Digital</td><td>Assinatura do Hash</td><td>256</td><td>04</td><td>259</td><td>X</td></tr>
+</table>
 
 2\. O campo 02 do registro tipo EAD (Assinatura Digital) deve ser gerado mediante os seguintes procedimentos:
 
@@ -619,7 +623,11 @@ a3) a letra “C” indica os bytes restantes não usados, de preenchimento livr
 
 Bloco de dados de 128 bytes que deve ser assinado:
 
-<table><tbody><tr><td> <p>A</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>B</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> </tr><tr><td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> </tr><tr><td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> </tr><tr><td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> <td> <p>C</p> </td> </tr></tbody></table>
+| A | B | B | B | B | B | B | B | B | B | B | B | B | B | B | B | B | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C |
+| C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C |
+| C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C |
 
 b) criar uma chave privada de 1024 bits, equivalente a um número hexadecimal de 256 dígitos, de conhecimento exclusivo da empresa desenvolvedora do PAF-ECF, devendo ser utilizada a mesma chave para todos os PAF-ECF desenvolvidos pela mesma empresa.
 
@@ -2023,7 +2031,19 @@ e) Valor total líquido do Produto ou Serviço cujo valor foi acumulado no Total
 
 **REQUISITO VI**
 
-<table><tbody><tr><td colspan="3"> <p>DOCUMENTO AUXILIAR DE VENDA - “N1”</p> </td> </tr><tr><td colspan="3"> <p>NÃO É DOCUMENTO FISCAL - NÃO É VÁLIDO COMO RECIBO E COMO GARANTIA DE MERCADORIA - NÃO COMPROVA PAGAMENTO</p> </td> </tr><tr><td colspan="3"> <p>Identificação do Estabelecimento Emitente</p> </td> </tr><tr><td colspan="3"> <p>Denominação:</p> </td> </tr><tr><td> <p>Identificação do Destinatário</p> </td> <td colspan="2"> <p> </p> </td> </tr><tr><td colspan="3"> <p>Nome:</p> </td> </tr><tr><td colspan="2"> <p>Nº do Documento: “N2”</p> </td> <td> <p>Nº do Documento Fiscal:__________</p> </td> </tr><tr><td colspan="3"> <p> N3</p> </td> </tr><tr><td colspan="3"> <p>É vedada a autenticação deste documento</p> </td> </tr><tr><td colspan="2"> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">DOCUMENTO AUXILIAR DE VENDA - “N1”</td></tr>
+<tr><td colspan="3">NÃO É DOCUMENTO FISCAL - NÃO É VÁLIDO COMO RECIBO E COMO GARANTIA DE MERCADORIA - NÃO COMPROVA PAGAMENTO</td></tr>
+<tr><td colspan="3">Identificação do Estabelecimento Emitente</td></tr>
+<tr><td colspan="3">Denominação:</td></tr>
+<tr><td>Identificação do Destinatário</td><td colspan="2"></td></tr>
+<tr><td colspan="3">Nome:</td></tr>
+<tr><td colspan="2">Nº do Documento: “N2”</td><td>Nº do Documento Fiscal:__________</td></tr>
+<tr><td colspan="3">N3</td></tr>
+<tr><td colspan="3">É vedada a autenticação deste documento</td></tr>
+<tr><td colspan="2"></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 Tamanho mínimo: 210 mm x 148 mm (formato A-5) ou 240 mm x 140 mm
 
@@ -2079,7 +2099,13 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.1 - O arquivo deverá ser composto pelos seguintes conjuntos de registros, na sequência indicada e classificados em ordem ascendente de acordo com o campo de classificação abaixo:
 
-<table><tbody><tr><td> <p>Tipo de Registro </p> </td> <td> <p>Nome do Registro </p> </td> <td> <p>Denominação dos Campos de Classificação </p> </td> <td> <p>A/D* </p> </td> </tr><tr><td> <p>N1 </p> </td> <td> <p>Identificação da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>1º registro (único) </p> </td> <td> <p>------ </p> </td> </tr><tr><td> <p>N2 </p> </td> <td> <p>Identificação do PAF-ECF </p> </td> <td> <p>2º registro (único) </p> </td> <td> <p>------ </p> </td> </tr><tr><td> <p>N3 </p> </td> <td> <p>Relação dos arquivos executáveis e seus códigos de autenticação (MD5) </p> </td> <td> <p>Nome e extensão do arquivo executável </p> <p>Código de autenticação (MD5) </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>N9 </p> </td> <td> <p>Totalização de registros </p> </td> <td> <p>Penúltimo registro (único) </p> </td> <td> <p>------ </p> </td> </tr><tr><td> <p>EAD </p> </td> <td> <p>Assinatura digital </p> </td> <td> <p>Último registro (único) </p> </td> <td> <p>------ </p> </td> </tr></tbody></table>
+| Tipo de Registro | Nome do Registro | Denominação dos Campos de Classificação | A/D\* |
+| --- | --- | --- | --- |
+| N1 | Identificação da empresa desenvolvedora do PAF-ECF | 1º registro (único) | ------ |
+| N2 | Identificação do PAF-ECF | 2º registro (único) | ------ |
+| N3 | Relação dos arquivos executáveis e seus códigos de autenticação (MD5) | Nome e extensão do arquivo executável<br>Código de autenticação (MD5) | A |
+| N9 | Totalização de registros | Penúltimo registro (único) | ------ |
+| EAD | Assinatura digital | Último registro (único) | ------ |
 
 \* A indicação “A/D” significa ascendente/descendente
 
@@ -2087,7 +2113,14 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 7.1 - REGISTRO TIPO N1 - IDENTIFICAÇÃO DA EMPRESA DESENVOLVEDORA DO PAF-ECF:
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do Campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p>Formato </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo de registro </p> </td> <td> <p>“N1” </p> </td> <td> <p>02 </p> </td> <td> <p>1 </p> </td> <td> <p>2 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>CNPJ </p> </td> <td> <p>CNPJ da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>3 </p> </td> <td> <p>16 </p> </td> <td> <p>N </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Inscrição Estadual </p> </td> <td> <p>Inscrição Estadual da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>17 </p> </td> <td> <p>30 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Inscrição Municipal </p> </td> <td> <p>Inscrição Municipal da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>31 </p> </td> <td> <p>44 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>05 </p> </td> <td> <p>Razão Social </p> </td> <td> <p>Razão Social da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>50 </p> </td> <td> <p>45 </p> </td> <td> <p>94 </p> </td> <td> <p>X </p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“N1”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Inscrição Estadual</td><td>Inscrição Estadual da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Inscrição Municipal</td><td>Inscrição Municipal da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>31</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Razão Social</td><td>Razão Social da empresa desenvolvedora do PAF-ECF</td><td>50</td><td>45</td><td>94</td><td>X</td></tr>
+</table>
 
 7.1.1 - Observações:
 
@@ -2099,7 +2132,13 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 7.2 - REGISTRO TIPO N2 - IDENTIFICAÇÃO DO PAF-ECF:
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do Campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p>Formato </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo de registro </p> </td> <td> <p>“N2” </p> </td> <td> <p>02 </p> </td> <td> <p>1 </p> </td> <td> <p>2 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Laudo do PAF-ECF </p> </td> <td> <p>Número do Laudo de Análise Funcional </p> </td> <td> <p>10 </p> </td> <td> <p>3 </p> </td> <td> <p>12 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Nome do PAF-ECF </p> </td> <td> <p>Nome do aplicativo indicado no Laudo de Análise Técnica </p> </td> <td> <p>50 </p> </td> <td> <p>13 </p> </td> <td> <p>62 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Versão do PAF-ECF </p> </td> <td> <p>Versão atual do aplicativo indicado no Laudo de Análise Técnica </p> </td> <td> <p>10 </p> </td> <td> <p>63 </p> </td> <td> <p>72 </p> </td> <td> <p>X </p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“N2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>Laudo do PAF-ECF</td><td>Número do Laudo de Análise Funcional</td><td>10</td><td>3</td><td>12</td><td>X</td></tr>
+<tr><td>03</td><td>Nome do PAF-ECF</td><td>Nome do aplicativo indicado no Laudo de Análise Técnica</td><td>50</td><td>13</td><td>62</td><td>X</td></tr>
+<tr><td>04</td><td>Versão do PAF-ECF</td><td>Versão atual do aplicativo indicado no Laudo de Análise Técnica</td><td>10</td><td>63</td><td>72</td><td>X</td></tr>
+</table>
 
 7.2.1 - Observações:
 
@@ -2109,7 +2148,12 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 7.3 - REGISTRO TIPO N3 - RELAÇÃO DOS EXECUTÁVEIS E SEUS CÓDIGOS DE AUTENTICAÇÃO (MD5):
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p> </p> <p>Formato</p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo de registro </p> </td> <td> <p>“N3” </p> </td> <td> <p>02 </p> </td> <td> <p>1 </p> </td> <td> <p>2 </p> </td> <td> <p> </p> <p>X</p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Nome do arquivo </p> </td> <td> <p>Nome do arquivo executável </p> </td> <td> <p>50 </p> </td> <td> <p>3 </p> </td> <td> <p>52 </p> </td> <td> <p> </p> <p>X</p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Código de autenticação (MD-5) </p> </td> <td> <p>Código de autenticação (MD-5) </p> </td> <td> <p>32 </p> </td> <td> <p>53 </p> </td> <td> <p>84 </p> </td> <td> <p> </p> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“N3”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>Nome do arquivo</td><td>Nome do arquivo executável</td><td>50</td><td>3</td><td>52</td><td>X</td></tr>
+<tr><td>03</td><td>Código de autenticação (MD-5)</td><td>Código de autenticação (MD-5)</td><td>32</td><td>53</td><td>84</td><td>X</td></tr>
+</table>
 
 7.3.1 - Observações:
 
@@ -2121,7 +2165,13 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 7.4. REGISTRO TIPO N9 - TOTALIZAÇÃO DO ARQUIVO
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo </p> </td> <td> <p>“N9” </p> </td> <td> <p>02 </p> </td> <td> <p>01 </p> </td> <td> <p>02 </p> </td> <td> <p> </p> <p>X</p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>CNPJ/MF </p> </td> <td> <p>CNPJ da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>03 </p> </td> <td> <p>16 </p> </td> <td> <p> </p> <p>N</p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Inscrição Estadual </p> </td> <td> <p>Inscrição Estadual da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>17 </p> </td> <td> <p>30 </p> </td> <td> <p> </p> <p> </p> <p>X</p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Total de registros tipo N3 </p> </td> <td> <p>Quantidade de registros tipo N3 informados no arquivo </p> </td> <td> <p>06 </p> </td> <td> <p>31 </p> </td> <td> <p>36 </p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>“N9”</td><td>02</td><td>01</td><td>02</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ/MF</td><td>CNPJ da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>03</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Inscrição Estadual</td><td>Inscrição Estadual da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Total de registros tipo N3</td><td>Quantidade de registros tipo N3 informados no arquivo</td><td>06</td><td>31</td><td>36</td><td>N</td></tr>
+</table>
 
 7.4.1 - Observações:
 
@@ -2131,7 +2181,11 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 7.5 - REGISTRO TIPO EAD - ASSINATURA DIGITAL
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do Campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p> </p> <p>Formato</p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo do registro </p> </td> <td> <p>"EAD" </p> </td> <td> <p>03 </p> </td> <td> <p>01 </p> </td> <td> <p>03 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Assinatura Digital </p> </td> <td> <p>Assinatura do Hash </p> </td> <td> <p>256 </p> </td> <td> <p>04 </p> </td> <td> <p>259 </p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo do registro</td><td>"EAD"</td><td>03</td><td>01</td><td>03</td><td>X</td></tr>
+<tr><td>02</td><td>Assinatura Digital</td><td>Assinatura do Hash</td><td>256</td><td>04</td><td>259</td><td>X</td></tr>
+</table>
 
 7.5.1 - Observações:
 
@@ -2175,7 +2229,38 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 5.1. O arquivo deverá ser composto com os seguintes tipos de registros, conforme as funções executadas pelo PAF-ECF, na sequência indicada e classificados em ordem ascendente de acordo com o campo de classificação abaixo indicado:
 
-<table><tbody><tr><td> <p>Tipo de Registro </p> </td> <td> <p>Nome do Registro </p> </td> <td> <p>Denominação dos Campos de Classificação </p> </td> <td> <p>A/D* </p> </td> </tr><tr><td> <p>U1 </p> </td> <td> <p>Identificação do Estabelecimento Usuário do PAF-ECF </p> </td> <td> <p>1º registro (único) </p> </td> <td> <p>------ </p> </td> </tr><tr><td> <p>A2 </p> </td> <td> <p>Total Diário de Meios de Pagamento </p> </td> <td> <p>Data </p> <p>Meio de pagamento </p> <p>Código do tipo de documento </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>P2 </p> </td> <td> <p>Relação das Mercadorias e Serviços </p> </td> <td> <p>Código da Mercadoria ou Serviço </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>E2 </p> </td> <td> <p>Relação das Mercadorias em Estoque </p> </td> <td> <p>Código da Mercadoria ou Produto </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>E3 </p> </td> <td> <p>Identificação do ECF que Emitiu o Documento Base para a Atualização do Estoque </p> </td> <td> <p>Registro único </p> </td> <td> <p>------ </p> </td> </tr><tr><td> <p>D2 </p> </td> <td> <p>Relação dos DAV Emitidos </p> </td> <td> <p>Número do DAV </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>D3 </p> </td> <td> <p>Detalhe do DAV </p> </td> <td> <p>Número do DAV </p> <p>Número do Item </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>D4 </p> </td> <td> <p>Log de Alteração de Itens do DAV </p> </td> <td> <p>Número do DAV </p> <p>Data da alteração </p> <p>Hora da alteração </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>B2 </p> </td> <td> <p>Registros de Substituição da Placa Eletrônica de Gerenciamento de Bomba de Combustível </p> </td> <td> <p>Data da Substituição </p> <p>Número da Bomba </p> <p>Número do Bico </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>C2 </p> </td> <td> <p>Controle de Abastecimentos eEncerrantes </p> <p>  </p> </td> <td> <p>Número da Bomba </p> <p>Número do Bico </p> <p>Encerrante inicial </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>F2 </p> </td> <td> <p>Manifesto Fiscal de Viagem - Transporte de Passageiros </p> </td> <td> <p>CNPJ da empresa </p> <p>Código do local de emissão </p> <p>Identificação da linha </p> <p>Data de partida </p> <p>Horário de partida </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>F3 </p> </td> <td> <p>Bilhetes de Passagens do Manifesto - Transporte de Passageiros </p> </td> <td> <p>Nº de Fabricação do ECF </p> <p>CCF </p> <p>COO </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>F4 </p> </td> <td> <p>Tipo de serviço - Transporte de Passageiros </p> </td> <td> <p>Código do tipo de serviço </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>T2 </p> </td> <td> <p>Movimento Diário - Transporte de Passageiros </p> </td> <td> <p>Data do movimento </p> <p>Tipo do documento </p> <p>Série do bilhete de passagem </p> <p>ECF utilizado </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>M2 </p> </td> <td> <p>Cupom de Embarque </p> </td> <td> <p>CNPJ da empresa </p> <p>Identificação da linha </p> <p>Data da viagem </p> <p>Horário da viagem </p> <p>Nº de fabricação do ECF </p> <p>CCF </p> <p>COO </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>L2 </p> </td> <td> <p>Cupom de Embarque Gratuidade </p> </td> <td> <p>CNPJ da empresa </p> <p>Identificação da linha </p> <p>Data da viagem </p> <p>Horário da viagem </p> <p>Nº de fabricação do ECF </p> <p>GNF </p> <p>GRG </p> <p>COO </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>G2 </p> </td> <td> <p>Movimento Diário de Pedágio </p> </td> <td> <p>Data do movimento </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>H2 </p> </td> <td> <p>Identificação do Título, do Adquirente, do ECF e daCredenciadora </p> </td> <td> <p>Identificação da credenciadora do cartão </p> <p>Número de fabricação do ECF </p> <p>COO </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>S2 </p> </td> <td> <p>Mesa/Conta de Cliente </p> </td> <td> <p>Data de abertura </p> <p>Hora de abertura </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>S3 </p> </td> <td> <p>Itens da mesa/Conta de Cliente </p> </td> <td> <p>Número de fabricação </p> <p>Número do usuário </p> <p>CCO </p> <p>Número da Mesa/Conta de Cliente </p> <p>Número do item </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>R01 </p> </td> <td> <p>Identificação do ECF, do Usuário, do PAF-ECF e da Empresa Desenvolvedora </p> </td> <td> <p>Número de fabricação </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>R02 </p> </td> <td> <p>Relação de Reduções Z </p> </td> <td> <p>Número de fabricação </p> <p>Número do usuário </p> <p>CRZ </p> <p>CRO </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>R03 </p> </td> <td> <p>Detalhe da Redução Z </p> </td> <td> <p>Número de fabricação </p> <p>Número do usuário </p> <p>CRZ </p> <p>Totalizador Parcial </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>R04 </p> </td> <td> <p>Cupom Fiscal, Nota Fiscal de Venda a Consumidor ou Bilhete de Passagem </p> </td> <td> <p>Número de fabricação </p> <p>Número do usuário </p> <p>CCF, CVC ou CBP </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>R05 </p> </td> <td> <p>Detalhe do Cupom Fiscal, Nota Fiscal de Venda a Consumidor ou Bilhete de Passagem </p> </td> <td> <p>Número de fabricação </p> <p>Número do usuário </p> <p>CCF, CVC ou CBP </p> <p>Número do item </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>R06 </p> </td> <td> <p>Demais documentos emitidos pelo ECF </p> </td> <td> <p>Número de fabricação </p> <p>Número do usuário </p> <p>COO </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>R07 </p> </td> <td> <p>Detalhe do Cupom Fiscal e do Documento Não Fiscal - Meio de Pagamento </p> </td> <td> <p>Número de fabricação </p> <p>Número do usuário </p> <p>COO </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>J1</p> </td> <td> <p>Nota Fiscal emitida pelo PAF e Nota Fiscal emitida manualmente</p> </td> <td> <p>CNPJ do Emitente</p> <p>Data de Emissão</p> <p>Tipo de Documento</p> <p>Série</p> <p>Número do Documento</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>J2</p> </td> <td> <p>Detalhe de Nota Fiscal emitida pelo PAF e Nota Fiscal emitida manualmente</p> </td> <td> <p>CNPJ do Emitente</p> <p>Data de Emissão</p> <p>Tipo de Documento</p> <p>Série</p> <p>Número do Documento</p> <p>Número do Item</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>EAD </p> </td> <td> <p>Assinatura Digital </p> </td> <td> <p>Último registro (único) </p> </td> <td> <p>------ </p> </td> </tr></tbody></table>
+| Tipo de Registro | Nome do Registro | Denominação dos Campos de Classificação | A/D\* |
+| --- | --- | --- | --- |
+| U1 | Identificação do Estabelecimento Usuário do PAF-ECF | 1º registro (único) | ------ |
+| A2 | Total Diário de Meios de Pagamento | Data<br>Meio de pagamento<br>Código do tipo de documento | A |
+| P2 | Relação das Mercadorias e Serviços | Código da Mercadoria ou Serviço | A |
+| E2 | Relação das Mercadorias em Estoque | Código da Mercadoria ou Produto | A |
+| E3 | Identificação do ECF que Emitiu o Documento Base para a Atualização do Estoque | Registro único | ------ |
+| D2 | Relação dos DAV Emitidos | Número do DAV | A |
+| D3 | Detalhe do DAV | Número do DAV<br>Número do Item | A |
+| D4 | Log de Alteração de Itens do DAV | Número do DAV<br>Data da alteração<br>Hora da alteração | A |
+| B2 | Registros de Substituição da Placa Eletrônica de Gerenciamento de Bomba de Combustível | Data da Substituição<br>Número da Bomba<br>Número do Bico | A |
+| C2 | Controle de Abastecimentos eEncerrantes | Número da Bomba<br>Número do Bico<br>Encerrante inicial | A |
+| F2 | Manifesto Fiscal de Viagem - Transporte de Passageiros | CNPJ da empresa<br>Código do local de emissão<br>Identificação da linha<br>Data de partida<br>Horário de partida | A |
+| F3 | Bilhetes de Passagens do Manifesto - Transporte de Passageiros | Nº de Fabricação do ECF<br>CCF<br>COO | A |
+| F4 | Tipo de serviço - Transporte de Passageiros | Código do tipo de serviço | A |
+| T2 | Movimento Diário - Transporte de Passageiros | Data do movimento<br>Tipo do documento<br>Série do bilhete de passagem<br>ECF utilizado | A |
+| M2 | Cupom de Embarque | CNPJ da empresa<br>Identificação da linha<br>Data da viagem<br>Horário da viagem<br>Nº de fabricação do ECF<br>CCF<br>COO | A |
+| L2 | Cupom de Embarque Gratuidade | CNPJ da empresa<br>Identificação da linha<br>Data da viagem<br>Horário da viagem<br>Nº de fabricação do ECF<br>GNF<br>GRG<br>COO | A |
+| G2 | Movimento Diário de Pedágio | Data do movimento | A |
+| H2 | Identificação do Título, do Adquirente, do ECF e daCredenciadora | Identificação da credenciadora do cartão<br>Número de fabricação do ECF<br>COO | A |
+| S2 | Mesa/Conta de Cliente | Data de abertura<br>Hora de abertura | A |
+| S3 | Itens da mesa/Conta de Cliente | Número de fabricação<br>Número do usuário<br>CCO<br>Número da Mesa/Conta de Cliente<br>Número do item | A |
+| R01 | Identificação do ECF, do Usuário, do PAF-ECF e da Empresa Desenvolvedora | Número de fabricação | A |
+| R02 | Relação de Reduções Z | Número de fabricação<br>Número do usuário<br>CRZ<br>CRO | A |
+| R03 | Detalhe da Redução Z | Número de fabricação<br>Número do usuário<br>CRZ<br>Totalizador Parcial | A |
+| R04 | Cupom Fiscal, Nota Fiscal de Venda a Consumidor ou Bilhete de Passagem | Número de fabricação<br>Número do usuário<br>CCF, CVC ou CBP | A |
+| R05 | Detalhe do Cupom Fiscal, Nota Fiscal de Venda a Consumidor ou Bilhete de Passagem | Número de fabricação<br>Número do usuário<br>CCF, CVC ou CBP<br>Número do item | A |
+| R06 | Demais documentos emitidos pelo ECF | Número de fabricação<br>Número do usuário<br>COO | A |
+| R07 | Detalhe do Cupom Fiscal e do Documento Não Fiscal - Meio de Pagamento | Número de fabricação<br>Número do usuário<br>COO | A |
+| J1 | Nota Fiscal emitida pelo PAF e Nota Fiscal emitida manualmente | CNPJ do Emitente<br>Data de Emissão<br>Tipo de Documento<br>Série<br>Número do Documento | A |
+| J2 | Detalhe de Nota Fiscal emitida pelo PAF e Nota Fiscal emitida manualmente | CNPJ do Emitente<br>Data de Emissão<br>Tipo de Documento<br>Série<br>Número do Documento<br>Número do Item | A |
+| EAD | Assinatura Digital | Último registro (único) | ------ |
 
 5.1.1 - Observações:
 
@@ -2185,7 +2270,14 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.1. REGISTRO TIPO U1 - IDENTIFICAÇÃO DO ESTABELECIMENTO USUÁRIO DO PAF-ECF
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do Campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p>Formato </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo de registro </p> </td> <td> <p>“U1” </p> </td> <td> <p>02 </p> </td> <td> <p>1 </p> </td> <td> <p>2 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>CNPJ </p> </td> <td> <p>CNPJ do estabelecimento usuário do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>3 </p> </td> <td> <p>16 </p> </td> <td> <p>N </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Inscrição Estadual </p> </td> <td> <p>Inscrição Estadual do estabelecimento </p> </td> <td> <p>14 </p> </td> <td> <p>17 </p> </td> <td> <p>30 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Inscrição Municipal </p> </td> <td> <p>Inscrição Municipal do estabelecimento </p> </td> <td> <p>14 </p> </td> <td> <p>31 </p> </td> <td> <p>44 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>05 </p> </td> <td> <p>Razão Social </p> </td> <td> <p>Razão Social do estabelecimento </p> </td> <td> <p>50 </p> </td> <td> <p>45 </p> </td> <td> <p>94 </p> </td> <td> <p>X </p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“U1”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ do estabelecimento usuário do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Inscrição Estadual</td><td>Inscrição Estadual do estabelecimento</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Inscrição Municipal</td><td>Inscrição Municipal do estabelecimento</td><td>14</td><td>31</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Razão Social</td><td>Razão Social do estabelecimento</td><td>50</td><td>45</td><td>94</td><td>X</td></tr>
+</table>
 
 6.1.1. Observações:
 
@@ -2195,7 +2287,14 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.2. REGISTRO TIPO A2 - TOTAL DIÁRIO DE MEIOS DE PAGAMENTO
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do Campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p>Formato </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo de registro </p> </td> <td> <p>“A2” </p> </td> <td> <p>02 </p> </td> <td> <p>1 </p> </td> <td> <p>2 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Data </p> </td> <td> <p>Data do movimento </p> </td> <td> <p>08 </p> </td> <td> <p>3 </p> </td> <td> <p>10 </p> </td> <td> <p>D </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Meio de Pagamento </p> </td> <td> <p>Meio de pagamento registrado nos documentos emitidos (Dinheiro, Cheque, Cartão de Crédito, Cartão de Débito, etc.) </p> </td> <td> <p>25 </p> </td> <td> <p>11 </p> </td> <td> <p>35 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Código do tipo de documento </p> </td> <td> <p>Código do tipo de documento a que se refere o pagamento conforme tabela descrita no item 6.2.1.2 </p> </td> <td> <p>01 </p> </td> <td> <p>36 </p> </td> <td> <p>36 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>05 </p> </td> <td> <p>Valor </p> </td> <td> <p>Valor total, com duas casas decimais, do dia informado no campo 02 correspondente ao meio de pagamento informado no campo 03 e ao tipo de documento informado no campo 04 </p> </td> <td> <p>12 </p> </td> <td> <p>37 </p> </td> <td> <p>48 </p> </td> <td> <p>N </p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“A2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>Data</td><td>Data do movimento</td><td>08</td><td>3</td><td>10</td><td>D</td></tr>
+<tr><td>03</td><td>Meio de Pagamento</td><td>Meio de pagamento registrado nos documentos emitidos (Dinheiro, Cheque, Cartão de Crédito, Cartão de Débito, etc.)</td><td>25</td><td>11</td><td>35</td><td>X</td></tr>
+<tr><td>04</td><td>Código do tipo de documento</td><td>Código do tipo de documento a que se refere o pagamento conforme tabela descrita no item 6.2.1.2</td><td>01</td><td>36</td><td>36</td><td>X</td></tr>
+<tr><td>05</td><td>Valor</td><td>Valor total, com duas casas decimais, do dia informado no campo 02 correspondente ao meio de pagamento informado no campo 03 e ao tipo de documento informado no campo 04</td><td>12</td><td>37</td><td>48</td><td>N</td></tr>
+</table>
 
 6.2.1. Observações:
 
@@ -2203,11 +2302,27 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.2.1.2. Campo 04: Informar o código do tipo de documento conforme tabela abaixo:
 
-<table><tbody><tr><td> <p>Código </p> </td> <td> <p>Tipo de Documento </p> </td> </tr><tr><td> <p>1 </p> </td> <td> <p>Cupom Fiscal </p> </td> </tr><tr><td> <p>2 </p> </td> <td> <p>Comprovante Não Fiscal </p> </td> </tr><tr><td> <p>3 </p> </td> <td> <p>Nota Fiscal </p> </td> </tr></tbody></table>
+| Código | Tipo de Documento |
+| --- | --- |
+| 1 | Cupom Fiscal |
+| 2 | Comprovante Não Fiscal |
+| 3 | Nota Fiscal |
 
 6.3. REGISTRO TIPO P2 - RELAÇÃO DE MERCADORIAS E SERVIÇOS
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“P2”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ</p> </td> <td> <p>CNPJ do estabelecimento usuário do PAF-ECF</p> </td> <td> <p>14</p> </td> <td> <p>3</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Código</p> </td> <td> <p>Código da mercadoria ou serviço</p> </td> <td> <p>14</p> </td> <td> <p>17</p> </td> <td> <p>30</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Descrição</p> </td> <td> <p>Descrição da mercadoria ou serviço</p> </td> <td> <p>50</p> </td> <td> <p>31</p> </td> <td> <p>80</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Unidade</p> </td> <td> <p>Unidade de medida</p> </td> <td> <p>06</p> </td> <td> <p>81</p> </td> <td> <p>86</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>IAT</p> </td> <td> <p>Indicador de Arredondamento ou Truncamento, conforme item 6.3.1.3</p> </td> <td> <p>01</p> </td> <td> <p>87</p> </td> <td> <p>87</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>IPPT</p> </td> <td> <p>Indicador de Produção Própria ou de Terceiro, conforme item 6.3.1.4</p> </td> <td> <p>01</p> </td> <td> <p>88</p> </td> <td> <p>88</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Situação Tributária</p> </td> <td> <p>Código da Situação Tributaria conforme tabela constante no item 6.3.1.5</p> </td> <td> <p>01</p> </td> <td> <p>89</p> </td> <td> <p>89</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Alíquota</p> </td> <td> <p>Alíquota, conforme item 6.3.1.6</p> </td> <td> <p>04</p> </td> <td> <p>90</p> </td> <td> <p>93</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Valor unitário</p> </td> <td> <p>Valor unitário com duas casas decimais</p> </td> <td> <p>12</p> </td> <td> <p>94</p> </td> <td> <p>105</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“P2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ do estabelecimento usuário do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Código</td><td>Código da mercadoria ou serviço</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Descrição</td><td>Descrição da mercadoria ou serviço</td><td>50</td><td>31</td><td>80</td><td>X</td></tr>
+<tr><td>05</td><td>Unidade</td><td>Unidade de medida</td><td>06</td><td>81</td><td>86</td><td>X</td></tr>
+<tr><td>06</td><td>IAT</td><td>Indicador de Arredondamento ou Truncamento, conforme item 6.3.1.3</td><td>01</td><td>87</td><td>87</td><td>X</td></tr>
+<tr><td>07</td><td>IPPT</td><td>Indicador de Produção Própria ou de Terceiro, conforme item 6.3.1.4</td><td>01</td><td>88</td><td>88</td><td>X</td></tr>
+<tr><td>08</td><td>Situação Tributária</td><td>Código da Situação Tributaria conforme tabela constante no item 6.3.1.5</td><td>01</td><td>89</td><td>89</td><td>X</td></tr>
+<tr><td>09</td><td>Alíquota</td><td>Alíquota, conforme item 6.3.1.6</td><td>04</td><td>90</td><td>93</td><td>N</td></tr>
+<tr><td>10</td><td>Valor unitário</td><td>Valor unitário com duas casas decimais</td><td>12</td><td>94</td><td>105</td><td>N</td></tr>
+</table>
 
 6.3.1. Observações:
 
@@ -2221,7 +2336,13 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.3.1.5. Campo 08: Tabela de Situações Tributárias:
 
-<table><tbody><tr><td> <p>Código</p> </td> <td> <p>Situação Tributária</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>Isento</p> </td> </tr><tr><td> <p>N</p> </td> <td> <p>Não Tributado</p> </td> </tr><tr><td> <p>F</p> </td> <td> <p>Substituição Tributária</p> </td> </tr><tr><td> <p>T</p> </td> <td> <p>Tributado pelo ICMS</p> </td> </tr><tr><td> <p>S</p> </td> <td> <p>Tributado pelo ISSQN</p> </td> </tr></tbody></table>
+| Código | Situação Tributária |
+| --- | --- |
+| I | Isento |
+| N | Não Tributado |
+| F | Substituição Tributária |
+| T | Tributado pelo ICMS |
+| S | Tributado pelo ISSQN |
 
 6.3.1.6. Campo 09 - Alíquota: Informar somente no caso de Situação Tributária igual a “T” ou “S” (Tributado). Nos demais casos, preencher com zeros. Este campo deve indicar a alíquota praticada, como campo numérico com duas casas decimais. Como exemplos, alíquota de:
 
@@ -2231,11 +2352,30 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.4. REGISTRO TIPO E2 - RELAÇÃO DAS MERCADORIAS EM ESTOQUE
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do Campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p>Formato </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo de registro </p> </td> <td> <p>“E2” </p> </td> <td> <p>02 </p> </td> <td> <p>1 </p> </td> <td> <p>2 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>CNPJ </p> </td> <td> <p>CNPJ do estabelecimento usuário do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>3 </p> </td> <td> <p>16 </p> </td> <td> <p>N </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Código da mercadoria ou produto </p> </td> <td> <p>Código da mercadoria ou produto cadastrado na tabela a que se refere o requisito XIII </p> </td> <td> <p>14 </p> </td> <td> <p>17 </p> </td> <td> <p>30 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Descrição da mercadoria ou produto </p> </td> <td> <p>Descrição da mercadoria ou produto cadastrada na tabela a que se refere o requisito XIII </p> </td> <td> <p>50 </p> </td> <td> <p>31 </p> </td> <td> <p>80 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>05 </p> </td> <td> <p>Unidade </p> </td> <td> <p>Unidade de medida cadastrada na tabela a que se refere o requisito XIII </p> </td> <td> <p>06 </p> </td> <td> <p>81 </p> </td> <td> <p>86 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>06 </p> <p>  </p> </td> <td> <p>Mensuração do estoque </p> </td> <td> <p>Informação de estoque positivo (+) ou negativo (-) </p> </td> <td> <p>01 </p> </td> <td> <p>87 </p> </td> <td> <p>87 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>07 </p> </td> <td> <p>Quantidade em estoque </p> </td> <td> <p>Quantidade da mercadoria ou produto constante no estoque, com três casas decimais. </p> </td> <td> <p>09 </p> </td> <td> <p>88 </p> </td> <td> <p>96 </p> </td> <td> <p>N </p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“E2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ do estabelecimento usuário do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Código da mercadoria ou produto</td><td>Código da mercadoria ou produto cadastrado na tabela a que se refere o requisito XIII</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Descrição da mercadoria ou produto</td><td>Descrição da mercadoria ou produto cadastrada na tabela a que se refere o requisito XIII</td><td>50</td><td>31</td><td>80</td><td>X</td></tr>
+<tr><td>05</td><td>Unidade</td><td>Unidade de medida cadastrada na tabela a que se refere o requisito XIII</td><td>06</td><td>81</td><td>86</td><td>X</td></tr>
+<tr><td>06</td><td>Mensuração do estoque</td><td>Informação de estoque positivo (+) ou negativo (-)</td><td>01</td><td>87</td><td>87</td><td>X</td></tr>
+<tr><td>07</td><td>Quantidade em estoque</td><td>Quantidade da mercadoria ou produto constante no estoque, com três casas decimais.</td><td>09</td><td>88</td><td>96</td><td>N</td></tr>
+</table>
 
 6.5. REGISTRO TIPO E3 - IDENTIFICAÇÃO DO ECF QUE EMITIU O DOCUMENTO BASE PARA A ATUALIZAÇÃO DO ESTOQUE
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“E3”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número de fabricação</p> </td> <td> <p>Número de fabricação do ECF responsável pela atualização do estoque</p> </td> <td> <p>20</p> </td> <td> <p>3</p> </td> <td> <p>22</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>MF adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>23</p> </td> <td> <p>23</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Tipo de ECF</p> </td> <td> <p>Tipo de ECF</p> </td> <td> <p>07</p> </td> <td> <p>24</p> </td> <td> <p>30</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Marca do ECF</p> </td> <td> <p>Marca do ECF</p> </td> <td> <p>20</p> </td> <td> <p>31</p> </td> <td> <p>50</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>51</p> </td> <td> <p>70</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Data do estoque</p> </td> <td> <p>Data da atualização do estoque</p> </td> <td> <p>08</p> </td> <td> <p>71</p> </td> <td> <p>78</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Hora do estoque</p> </td> <td> <p>Hora da atualização do estoque</p> </td> <td> <p>06</p> </td> <td> <p>79</p> </td> <td> <p>84</p> </td> <td> <p>H</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“E3”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Número de fabricação do ECF responsável pela atualização do estoque</td><td>20</td><td>3</td><td>22</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>23</td><td>23</td><td>X</td></tr>
+<tr><td>04</td><td>Tipo de ECF</td><td>Tipo de ECF</td><td>07</td><td>24</td><td>30</td><td>X</td></tr>
+<tr><td>05</td><td>Marca do ECF</td><td>Marca do ECF</td><td>20</td><td>31</td><td>50</td><td>X</td></tr>
+<tr><td>06</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>51</td><td>70</td><td>X</td></tr>
+<tr><td>07</td><td>Data do estoque</td><td>Data da atualização do estoque</td><td>08</td><td>71</td><td>78</td><td>D</td></tr>
+<tr><td>08</td><td>Hora do estoque</td><td>Hora da atualização do estoque</td><td>06</td><td>79</td><td>84</td><td>H</td></tr>
+</table>
 
 6.5.1. Observações;
 
@@ -2245,7 +2385,25 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.6. REGISTRO TIPO D2 - RELAÇÃO DOS DAV EMITIDOS
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“D2”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ</p> </td> <td> <p>CNPJ do estabelecimento usuário do PAF-ECF</p> </td> <td> <p>14</p> </td> <td> <p>3</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Número de fabricação</p> </td> <td> <p>Nº de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>17</p> </td> <td> <p>36</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>MF adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>37</p> </td> <td> <p>37</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Tipo do ECF</p> </td> <td> <p>Tipo do ECF</p> </td> <td> <p>07</p> </td> <td> <p>38</p> </td> <td> <p>44</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Marca do ECF</p> </td> <td> <p>Marca do ECF</p> </td> <td> <p>20</p> </td> <td> <p>45</p> </td> <td> <p>64</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>65</p> </td> <td> <p>84</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>COO</p> </td> <td> <p>Contador de Ordem de Operação do documento onde o DAV foi impresso pelo ECF</p> </td> <td> <p>09</p> </td> <td> <p>85</p> </td> <td> <p>93</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Número do DAV</p> </td> <td> <p>Número do DAV emitido</p> </td> <td> <p>13</p> </td> <td> <p>94</p> </td> <td> <p>106</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Data do DAV</p> </td> <td> <p>Data de emissão do DAV</p> </td> <td> <p>08</p> </td> <td> <p>107</p> </td> <td> <p>114</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Título do DAV</p> </td> <td> <p>Título atribuído ao DAV de acordo com sua função. Ex: Orçamento, Pedido, etc.</p> </td> <td> <p>30</p> </td> <td> <p>115</p> </td> <td> <p>144</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Valor Total do DAV</p> </td> <td> <p>Valor total do DAV emitido, com duas casas decimais</p> </td> <td> <p>08</p> </td> <td> <p>145</p> </td> <td> <p>152</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>COO</p> </td> <td> <p>Contador de Ordem de Operação do documento fiscal vinculado</p> </td> <td> <p>09</p> </td> <td> <p>153</p> </td> <td> <p>161</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Número seqüencial</p> </td> <td> <p>Número sequencial do ECF emissor do documento fiscal vinculado</p> </td> <td> <p>03</p> </td> <td> <p>162</p> </td> <td> <p>164</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Nome do adquirente</p> </td> <td> <p>Nome do Cliente</p> </td> <td> <p>40</p> </td> <td> <p>165</p> </td> <td> <p>204</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>CPF/CNPJ do adquirente</p> </td> <td> <p>CPF ou CNPJ do adquirente</p> </td> <td> <p>14</p> </td> <td> <p>205</p> </td> <td> <p>218</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“D2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ do estabelecimento usuário do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>17</td><td>36</td><td>X</td></tr>
+<tr><td>04</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>37</td><td>37</td><td>X</td></tr>
+<tr><td>05</td><td>Tipo do ECF</td><td>Tipo do ECF</td><td>07</td><td>38</td><td>44</td><td>X</td></tr>
+<tr><td>06</td><td>Marca do ECF</td><td>Marca do ECF</td><td>20</td><td>45</td><td>64</td><td>X</td></tr>
+<tr><td>07</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>65</td><td>84</td><td>X</td></tr>
+<tr><td>08</td><td>COO</td><td>Contador de Ordem de Operação do documento onde o DAV foi impresso pelo ECF</td><td>09</td><td>85</td><td>93</td><td>N</td></tr>
+<tr><td>09</td><td>Número do DAV</td><td>Número do DAV emitido</td><td>13</td><td>94</td><td>106</td><td>X</td></tr>
+<tr><td>10</td><td>Data do DAV</td><td>Data de emissão do DAV</td><td>08</td><td>107</td><td>114</td><td>D</td></tr>
+<tr><td>11</td><td>Título do DAV</td><td>Título atribuído ao DAV de acordo com sua função. Ex: Orçamento, Pedido, etc.</td><td>30</td><td>115</td><td>144</td><td>X</td></tr>
+<tr><td>12</td><td>Valor Total do DAV</td><td>Valor total do DAV emitido, com duas casas decimais</td><td>08</td><td>145</td><td>152</td><td>N</td></tr>
+<tr><td>13</td><td>COO</td><td>Contador de Ordem de Operação do documento fiscal vinculado</td><td>09</td><td>153</td><td>161</td><td>N</td></tr>
+<tr><td>14</td><td>Número seqüencial</td><td>Número sequencial do ECF emissor do documento fiscal vinculado</td><td>03</td><td>162</td><td>164</td><td>N</td></tr>
+<tr><td>15</td><td>Nome do adquirente</td><td>Nome do Cliente</td><td>40</td><td>165</td><td>204</td><td>X</td></tr>
+<tr><td>16</td><td>CPF/CNPJ do adquirente</td><td>CPF ou CNPJ do adquirente</td><td>14</td><td>205</td><td>218</td><td>N</td></tr>
+</table>
 
 6.6.1. Observações:
 
@@ -2255,7 +2413,26 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.7. REGISTRO TIPO D3 - DETALHE DO DOCUMENTO AUXILIAR DE VENDA – DAV
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo</p> </td> <td> <p>"D3"</p> </td> <td> <p>02</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número do DAV</p> </td> <td> <p>Número do DAV onde está contido este item</p> </td> <td> <p>13</p> </td> <td> <p>03</p> </td> <td> <p>15</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Data de inclusão</p> </td> <td> <p>Data de inclusão do item no DAV</p> </td> <td> <p>08</p> </td> <td> <p>16</p> </td> <td> <p>23</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Número do item</p> </td> <td> <p>Número sequencial do item registrado no documento</p> </td> <td> <p>03</p> </td> <td> <p>24</p> </td> <td> <p>26</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Código do Produto ou Serviço</p> </td> <td> <p>Código do produto ou serviço registrado no documento.</p> </td> <td> <p>14</p> </td> <td> <p>27</p> </td> <td> <p>40</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Descrição</p> </td> <td> <p>Descrição do produto ou serviço constante no Cupom Fiscal</p> </td> <td> <p>100</p> </td> <td> <p>41</p> </td> <td> <p>140</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Quantidade</p> </td> <td> <p>Quantidade, sem a separação das casas decimais</p> </td> <td> <p>07</p> </td> <td> <p>141</p> </td> <td> <p>147</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Unidade</p> </td> <td> <p>Unidade de medida</p> </td> <td> <p>03</p> </td> <td> <p>148</p> </td> <td> <p>150</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Valor unitário</p> </td> <td> <p>Valor unitário do produto ou serviço, sem a separação das casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>151</p> </td> <td> <p>158</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Desconto sobre item</p> </td> <td> <p>Valor do desconto incidente sobre o valor do item, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>159</p> </td> <td> <p>166</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Acréscimo sobre item</p> </td> <td> <p>Valor do acréscimo incidente sobre o valor do item, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>167</p> </td> <td> <p>174</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Valor total líquido</p> </td> <td> <p>Valor total líquido do item, com duas casas decimais.</p> </td> <td> <p>14</p> </td> <td> <p>175</p> </td> <td> <p>188</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Situação Tributária</p> </td> <td> <p>Código da Situação Tributaria conforme tabela constante no item 6.3.1.5</p> </td> <td> <p>01</p> </td> <td> <p>189</p> </td> <td> <p>189</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Alíquota</p> </td> <td> <p>Alíquota, conforme item 6.7.1.4</p> </td> <td> <p>04</p> </td> <td> <p>190</p> </td> <td> <p>193</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Indicador de cancelamento</p> </td> <td> <p>Informar "S" ou "N", conforme tenha ocorrido ou não, a marcação do cancelamento do item no documento auxiliar de venda.</p> </td> <td> <p>01</p> </td> <td> <p>194</p> </td> <td> <p>194</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Casas decimais da quantidade</p> </td> <td> <p>Parâmetro de número de casas decimais da quantidade</p> </td> <td> <p>01</p> </td> <td> <p>195</p> </td> <td> <p>195</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Casas decimais de valor unitário</p> </td> <td> <p>Parâmetro de número de casas decimais de valor unitário</p> </td> <td> <p>01</p> </td> <td> <p>196</p> </td> <td> <p>196</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"D3"</td><td>02</td><td>01</td><td>02</td><td>X</td></tr>
+<tr><td>02</td><td>Número do DAV</td><td>Número do DAV onde está contido este item</td><td>13</td><td>03</td><td>15</td><td>X</td></tr>
+<tr><td>03</td><td>Data de inclusão</td><td>Data de inclusão do item no DAV</td><td>08</td><td>16</td><td>23</td><td>D</td></tr>
+<tr><td>04</td><td>Número do item</td><td>Número sequencial do item registrado no documento</td><td>03</td><td>24</td><td>26</td><td>N</td></tr>
+<tr><td>05</td><td>Código do Produto ou Serviço</td><td>Código do produto ou serviço registrado no documento.</td><td>14</td><td>27</td><td>40</td><td>X</td></tr>
+<tr><td>06</td><td>Descrição</td><td>Descrição do produto ou serviço constante no Cupom Fiscal</td><td>100</td><td>41</td><td>140</td><td>X</td></tr>
+<tr><td>07</td><td>Quantidade</td><td>Quantidade, sem a separação das casas decimais</td><td>07</td><td>141</td><td>147</td><td>N</td></tr>
+<tr><td>08</td><td>Unidade</td><td>Unidade de medida</td><td>03</td><td>148</td><td>150</td><td>X</td></tr>
+<tr><td>09</td><td>Valor unitário</td><td>Valor unitário do produto ou serviço, sem a separação das casas decimais.</td><td>08</td><td>151</td><td>158</td><td>N</td></tr>
+<tr><td>10</td><td>Desconto sobre item</td><td>Valor do desconto incidente sobre o valor do item, com duas casas decimais.</td><td>08</td><td>159</td><td>166</td><td>N</td></tr>
+<tr><td>11</td><td>Acréscimo sobre item</td><td>Valor do acréscimo incidente sobre o valor do item, com duas casas decimais.</td><td>08</td><td>167</td><td>174</td><td>N</td></tr>
+<tr><td>12</td><td>Valor total líquido</td><td>Valor total líquido do item, com duas casas decimais.</td><td>14</td><td>175</td><td>188</td><td>N</td></tr>
+<tr><td>13</td><td>Situação Tributária</td><td>Código da Situação Tributaria conforme tabela constante no item 6.3.1.5</td><td>01</td><td>189</td><td>189</td><td>X</td></tr>
+<tr><td>14</td><td>Alíquota</td><td>Alíquota, conforme item 6.7.1.4</td><td>04</td><td>190</td><td>193</td><td>N</td></tr>
+<tr><td>15</td><td>Indicador de cancelamento</td><td>Informar "S" ou "N", conforme tenha ocorrido ou não, a marcação do cancelamento do item no documento auxiliar de venda.</td><td>01</td><td>194</td><td>194</td><td>X</td></tr>
+<tr><td>16</td><td>Casas decimais da quantidade</td><td>Parâmetro de número de casas decimais da quantidade</td><td>01</td><td>195</td><td>195</td><td>N</td></tr>
+<tr><td>17</td><td>Casas decimais de valor unitário</td><td>Parâmetro de número de casas decimais de valor unitário</td><td>01</td><td>196</td><td>196</td><td>N</td></tr>
+</table>
 
 6.7.1. Observações:
 
@@ -2277,7 +2454,27 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.8. REGISTRO TIPO D4 - LOG DE ALTERAÇÃO DE ITENS DO DAV
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo</p> </td> <td> <p>"D4"</p> </td> <td> <p>02</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número do DAV</p> </td> <td> <p>Número do DAV onde está contido este item</p> </td> <td> <p>13</p> </td> <td> <p>03</p> </td> <td> <p>15</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Data de alteração</p> </td> <td> <p>Data de alteração (inclusão, exclusão ou alteração) do item no DAV</p> </td> <td> <p>08</p> </td> <td> <p>16</p> </td> <td> <p>23</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Hora de alteração</p> </td> <td> <p>Hora de alteração (inclusão, exclusão ou alteração) do item no DAV</p> </td> <td> <p>06</p> </td> <td> <p>24</p> </td> <td> <p>29</p> </td> <td> <p>H</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Código do Produto ou Serviço</p> </td> <td> <p>Código do produto ou serviço registrado no documento.</p> </td> <td> <p>14</p> </td> <td> <p>30</p> </td> <td> <p>43</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Descrição</p> </td> <td> <p>Descrição do produto ou serviço constante no Cupom Fiscal</p> </td> <td> <p>100</p> </td> <td> <p>44</p> </td> <td> <p>143</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Quantidade</p> </td> <td> <p>Quantidade, sem a separação das casas decimais</p> </td> <td> <p>07</p> </td> <td> <p>144</p> </td> <td> <p>150</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Unidade</p> </td> <td> <p>Unidade de medida</p> </td> <td> <p>03</p> </td> <td> <p>151</p> </td> <td> <p>153</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Valor unitário</p> </td> <td> <p>Valor unitário do produto ou serviço, sem a separação das casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>154</p> </td> <td> <p>161</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Desconto sobre item</p> </td> <td> <p>Valor do desconto incidente sobre o valor do item, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>162</p> </td> <td> <p>169</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Acréscimo sobre item</p> </td> <td> <p>Valor do acréscimo incidente sobre o valor do item, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>170</p> </td> <td> <p>177</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Valor total líquido</p> </td> <td> <p>Valor total líquido do item, com duas casas decimais.</p> </td> <td> <p>14</p> </td> <td> <p>178</p> </td> <td> <p>191</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Situação Tributária</p> </td> <td> <p>Código da Situação Tributaria conforme tabela constante no item 6.3.1.5</p> </td> <td> <p>01</p> </td> <td> <p>192</p> </td> <td> <p>192</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Alíquota</p> </td> <td> <p>Alíquota, conforme item 6.7.1.4</p> </td> <td> <p>04</p> </td> <td> <p>193</p> </td> <td> <p>196</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Indicador de cancelamento</p> </td> <td> <p>Informar "S" ou "N", conforme tenha ocorrido ou não, a marcação do cancelamento do item no documento auxiliar de venda.</p> </td> <td> <p>01</p> </td> <td> <p>197</p> </td> <td> <p>197</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Casas decimais da quantidade</p> </td> <td> <p>Parâmetro de número de casas decimais da quantidade</p> </td> <td> <p>01</p> </td> <td> <p>198</p> </td> <td> <p>198</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Casas decimais de valor unitário</p> </td> <td> <p>Parâmetro de número de casas decimais de valor unitário</p> </td> <td> <p>01</p> </td> <td> <p>199</p> </td> <td> <p>199</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Tipo de alteração</p> </td> <td> <p>“A” para alteração, “E” para exclusão e “I” para inclusão</p> </td> <td> <p>01</p> </td> <td> <p>200</p> </td> <td> <p>200</p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"D4"</td><td>02</td><td>01</td><td>02</td><td>X</td></tr>
+<tr><td>02</td><td>Número do DAV</td><td>Número do DAV onde está contido este item</td><td>13</td><td>03</td><td>15</td><td>X</td></tr>
+<tr><td>03</td><td>Data de alteração</td><td>Data de alteração (inclusão, exclusão ou alteração) do item no DAV</td><td>08</td><td>16</td><td>23</td><td>D</td></tr>
+<tr><td>04</td><td>Hora de alteração</td><td>Hora de alteração (inclusão, exclusão ou alteração) do item no DAV</td><td>06</td><td>24</td><td>29</td><td>H</td></tr>
+<tr><td>05</td><td>Código do Produto ou Serviço</td><td>Código do produto ou serviço registrado no documento.</td><td>14</td><td>30</td><td>43</td><td>X</td></tr>
+<tr><td>06</td><td>Descrição</td><td>Descrição do produto ou serviço constante no Cupom Fiscal</td><td>100</td><td>44</td><td>143</td><td>X</td></tr>
+<tr><td>07</td><td>Quantidade</td><td>Quantidade, sem a separação das casas decimais</td><td>07</td><td>144</td><td>150</td><td>N</td></tr>
+<tr><td>08</td><td>Unidade</td><td>Unidade de medida</td><td>03</td><td>151</td><td>153</td><td>X</td></tr>
+<tr><td>09</td><td>Valor unitário</td><td>Valor unitário do produto ou serviço, sem a separação das casas decimais.</td><td>08</td><td>154</td><td>161</td><td>N</td></tr>
+<tr><td>10</td><td>Desconto sobre item</td><td>Valor do desconto incidente sobre o valor do item, com duas casas decimais.</td><td>08</td><td>162</td><td>169</td><td>N</td></tr>
+<tr><td>11</td><td>Acréscimo sobre item</td><td>Valor do acréscimo incidente sobre o valor do item, com duas casas decimais.</td><td>08</td><td>170</td><td>177</td><td>N</td></tr>
+<tr><td>12</td><td>Valor total líquido</td><td>Valor total líquido do item, com duas casas decimais.</td><td>14</td><td>178</td><td>191</td><td>N</td></tr>
+<tr><td>13</td><td>Situação Tributária</td><td>Código da Situação Tributaria conforme tabela constante no item 6.3.1.5</td><td>01</td><td>192</td><td>192</td><td>X</td></tr>
+<tr><td>14</td><td>Alíquota</td><td>Alíquota, conforme item 6.7.1.4</td><td>04</td><td>193</td><td>196</td><td>N</td></tr>
+<tr><td>15</td><td>Indicador de cancelamento</td><td>Informar "S" ou "N", conforme tenha ocorrido ou não, a marcação do cancelamento do item no documento auxiliar de venda.</td><td>01</td><td>197</td><td>197</td><td>X</td></tr>
+<tr><td>16</td><td>Casas decimais da quantidade</td><td>Parâmetro de número de casas decimais da quantidade</td><td>01</td><td>198</td><td>198</td><td>N</td></tr>
+<tr><td>17</td><td>Casas decimais de valor unitário</td><td>Parâmetro de número de casas decimais de valor unitário</td><td>01</td><td>199</td><td>199</td><td>N</td></tr>
+<tr><td>18</td><td>Tipo de alteração</td><td>“A” para alteração, “E” para exclusão e “I” para inclusão</td><td>01</td><td>200</td><td>200</td><td>X</td></tr>
+</table>
 
 6.8.1. Observações:
 
@@ -2299,7 +2496,22 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.9. REGISTRO TIPO B2 - REGISTROS DE SUBSTITUIÇÃO DA PLACA ELETRÔNICA DE GERENCIAMENTO DE BOMBA DE COMBUSTÍVEL
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“B2”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ</p> </td> <td> <p>CNPJ do estabelecimento usuário do PAF-ECF</p> </td> <td> <p>14</p> </td> <td> <p>3</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Número da Bomba</p> </td> <td> <p>Número da bomba que sofreu a substituição da placa</p> </td> <td> <p>03</p> </td> <td> <p>17</p> </td> <td> <p>19</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Número do Bico</p> </td> <td> <p>Número da bico da bomba que sofreu a substituição da placa</p> </td> <td> <p>03</p> </td> <td> <p>20</p> </td> <td> <p>22</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Data da substituição</p> </td> <td> <p>Data de realização da substituição da placa, no formato aaaammdd</p> </td> <td> <p>08</p> </td> <td> <p>23</p> </td> <td> <p>30</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Hora da substituição</p> </td> <td> <p>Horário de realização da substituição da placa, no formato hhmmss</p> </td> <td> <p>06</p> </td> <td> <p>31</p> </td> <td> <p>36</p> </td> <td> <p>H</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Motivo da substituição</p> </td> <td> <p>Motivo da substituição da placa</p> </td> <td> <p>50</p> </td> <td> <p>37</p> </td> <td> <p>86</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>CNPJ da empresa que efetuou a substituição</p> </td> <td> <p>CNPJ da empresa que realizou a substituição da placa</p> </td> <td> <p>14</p> </td> <td> <p>87</p> </td> <td> <p>100</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>CPF do técnico que efetuou a substituição</p> </td> <td> <p>CPF do técnico que realizou a substituição da placa</p> </td> <td> <p>11</p> </td> <td> <p>101</p> </td> <td> <p>111</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Número dos lacres removidos da bomba para a substituição</p> </td> <td> <p>Número do (s) lacre (s) removido (s) da bomba para a realização da substituição da placa</p> </td> <td> <p>15</p> </td> <td> <p>112</p> </td> <td> <p>126</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Número dos lacres aplicados na bomba após a substituição</p> </td> <td> <p>Número do (s) lacre (s) aplicado (s) na bomba após a realização da substituição da placa</p> </td> <td> <p>15</p> </td> <td> <p>127</p> </td> <td> <p>141</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Valor do encerrante imediatamente antes da substituição</p> </td> <td> <p>Valor do encerrante imediatamente antes da substituição da placa</p> </td> <td> <p>15</p> </td> <td> <p>142</p> </td> <td> <p>156</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Valor do encerrante imediatamente após a substituição</p> </td> <td> <p>Valor do encerrante imediatamente após a substituição da placa</p> </td> <td> <p>15</p> </td> <td> <p>157</p> </td> <td> <p>171</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“B2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ do estabelecimento usuário do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Número da Bomba</td><td>Número da bomba que sofreu a substituição da placa</td><td>03</td><td>17</td><td>19</td><td>X</td></tr>
+<tr><td>04</td><td>Número do Bico</td><td>Número da bico da bomba que sofreu a substituição da placa</td><td>03</td><td>20</td><td>22</td><td>X</td></tr>
+<tr><td>05</td><td>Data da substituição</td><td>Data de realização da substituição da placa, no formato aaaammdd</td><td>08</td><td>23</td><td>30</td><td>D</td></tr>
+<tr><td>06</td><td>Hora da substituição</td><td>Horário de realização da substituição da placa, no formato hhmmss</td><td>06</td><td>31</td><td>36</td><td>H</td></tr>
+<tr><td>07</td><td>Motivo da substituição</td><td>Motivo da substituição da placa</td><td>50</td><td>37</td><td>86</td><td>X</td></tr>
+<tr><td>08</td><td>CNPJ da empresa que efetuou a substituição</td><td>CNPJ da empresa que realizou a substituição da placa</td><td>14</td><td>87</td><td>100</td><td>N</td></tr>
+<tr><td>09</td><td>CPF do técnico que efetuou a substituição</td><td>CPF do técnico que realizou a substituição da placa</td><td>11</td><td>101</td><td>111</td><td>N</td></tr>
+<tr><td>10</td><td>Número dos lacres removidos da bomba para a substituição</td><td>Número do (s) lacre (s) removido (s) da bomba para a realização da substituição da placa</td><td>15</td><td>112</td><td>126</td><td>X</td></tr>
+<tr><td>11</td><td>Número dos lacres aplicados na bomba após a substituição</td><td>Número do (s) lacre (s) aplicado (s) na bomba após a realização da substituição da placa</td><td>15</td><td>127</td><td>141</td><td>X</td></tr>
+<tr><td>12</td><td>Valor do encerrante imediatamente antes da substituição</td><td>Valor do encerrante imediatamente antes da substituição da placa</td><td>15</td><td>142</td><td>156</td><td>N</td></tr>
+<tr><td>13</td><td>Valor do encerrante imediatamente após a substituição</td><td>Valor do encerrante imediatamente após a substituição da placa</td><td>15</td><td>157</td><td>171</td><td>N</td></tr>
+</table>
 
 6.9.1. Observações:
 
@@ -2307,7 +2519,27 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.10. REGISTRO TIPO C2 - CONTROLE DE ABASTECIMENTOS E ENCERRANTES
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“C2”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ</p> </td> <td> <p>CNPJ do estabelecimento usuário do PAF-ECF</p> </td> <td> <p>14</p> </td> <td> <p>3</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>ID do abastecimento</p> </td> <td> <p>Identificador do abastecimento (chave)</p> </td> <td> <p>15</p> </td> <td> <p>17</p> </td> <td> <p>31</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Tanque</p> </td> <td> <p>Nº do Tanque onde estava armazenado o combustível abastecido</p> </td> <td> <p>03</p> </td> <td> <p>32</p> </td> <td> <p>34</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Número da Bomba</p> </td> <td> <p>Nº da Bomba abastecida pelo Tanque informado no campo 03</p> </td> <td> <p>03</p> </td> <td> <p>35</p> </td> <td> <p>37</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Número do Bico</p> </td> <td> <p>Nº do Bico de Abastecimento da Bomba informada no campo 04</p> </td> <td> <p>03</p> </td> <td> <p>38</p> </td> <td> <p>40</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Combustível</p> </td> <td> <p>Tipo do Combustível abastecido pela Bomba/Bico informados nos campos 04 e 05</p> </td> <td> <p>20</p> </td> <td> <p>41</p> </td> <td> <p>60</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Data do abastecimento</p> </td> <td> <p>Data em que foi concluído ou capturado o abastecimento, obtida do equipamento concentrador, se possível, ou do relógio do PC, no formato aaaammdd</p> </td> <td> <p>08</p> </td> <td> <p>61</p> </td> <td> <p>68</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Horário do abastecimento</p> </td> <td> <p>Hora em que foi concluído ou capturado o abastecimento, obtida do equipamento concentrador, se possível, ou do relógio do PC, no formato hhmmss</p> </td> <td> <p>06</p> </td> <td> <p>69</p> </td> <td> <p>74</p> </td> <td> <p>H</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Encerrante Inicial</p> </td> <td> <p>Valor do Encerrante capturado da bomba/bico informados nos campos 04 e 05, ao iniciar o abastecimento.</p> </td> <td> <p>15</p> </td> <td> <p>75</p> </td> <td> <p>89</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Encerrante Final</p> </td> <td> <p>Valor do Encerrante capturado da bomba/bico informados nos campos 04 e 05, ao finalizar o abastecimento.</p> </td> <td> <p>15</p> </td> <td> <p>90</p> </td> <td> <p>104</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Status do abastecimento</p> </td> <td> <p>Status atribuído ao registro do abastecimento capturado da bomba conforme descrito na alínea “a” do item 1 do Requisito XXXV</p> </td> <td> <p>10</p> </td> <td> <p>105</p> </td> <td> <p>114</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Nº de fabricação do ECF</p> </td> <td> <p>Número de fabricação do ECF que emitiu o Cupom Fiscal relativo ao respectivo abastecimento</p> </td> <td> <p>20</p> </td> <td> <p>115</p> </td> <td> <p>134</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Data</p> </td> <td> <p>Data do movimento impressa no cabeçalho do Cupom Fiscal relativo ao respectivo abastecimento, no formato aaaammdd</p> </td> <td> <p>08</p> </td> <td> <p>135</p> </td> <td> <p>142</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Hora</p> </td> <td> <p>Hora do movimento impressa no cabeçalho do Cupom Fiscal relativo ao respectivo abastecimento, no formato hhmmss</p> </td> <td> <p>06</p> </td> <td> <p>143</p> </td> <td> <p>148</p> </td> <td> <p>H</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>COO</p> </td> <td> <p>COO (Contador de Ordem de Operação) do Cupom Fiscal relativo ao respectivo abastecimento</p> </td> <td> <p>09</p> </td> <td> <p>149</p> </td> <td> <p>157</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Nº da Nota Fiscal</p> </td> <td> <p>Número da Nota Fiscal emitida manualmente ou por PED no caso previsto nas alíneas “b” e “c” do item 1 do Requisito XIX, relativa ao respectivo abastecimento</p> </td> <td> <p>06</p> </td> <td> <p>158</p> </td> <td> <p>163</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Volume Comercializado</p> </td> <td> <p>Volume de combustível registrado no Cupom Fiscal ou Nota Fiscal relativo ao respectivo abastecimento, armazenado em Banco de Dados, conforme descrito no item 2 do Requisito XXXIV. (valor com 3 casas decimais sem separação das casas decimais)</p> </td> <td> <p>10</p> </td> <td> <p>164</p> </td> <td> <p>173</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“C2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ do estabelecimento usuário do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>ID do abastecimento</td><td>Identificador do abastecimento (chave)</td><td>15</td><td>17</td><td>31</td><td>X</td></tr>
+<tr><td>04</td><td>Tanque</td><td>Nº do Tanque onde estava armazenado o combustível abastecido</td><td>03</td><td>32</td><td>34</td><td>X</td></tr>
+<tr><td>05</td><td>Número da Bomba</td><td>Nº da Bomba abastecida pelo Tanque informado no campo 03</td><td>03</td><td>35</td><td>37</td><td>X</td></tr>
+<tr><td>06</td><td>Número do Bico</td><td>Nº do Bico de Abastecimento da Bomba informada no campo 04</td><td>03</td><td>38</td><td>40</td><td>X</td></tr>
+<tr><td>07</td><td>Combustível</td><td>Tipo do Combustível abastecido pela Bomba/Bico informados nos campos 04 e 05</td><td>20</td><td>41</td><td>60</td><td>X</td></tr>
+<tr><td>08</td><td>Data do abastecimento</td><td>Data em que foi concluído ou capturado o abastecimento, obtida do equipamento concentrador, se possível, ou do relógio do PC, no formato aaaammdd</td><td>08</td><td>61</td><td>68</td><td>D</td></tr>
+<tr><td>09</td><td>Horário do abastecimento</td><td>Hora em que foi concluído ou capturado o abastecimento, obtida do equipamento concentrador, se possível, ou do relógio do PC, no formato hhmmss</td><td>06</td><td>69</td><td>74</td><td>H</td></tr>
+<tr><td>10</td><td>Encerrante Inicial</td><td>Valor do Encerrante capturado da bomba/bico informados nos campos 04 e 05, ao iniciar o abastecimento.</td><td>15</td><td>75</td><td>89</td><td>N</td></tr>
+<tr><td>11</td><td>Encerrante Final</td><td>Valor do Encerrante capturado da bomba/bico informados nos campos 04 e 05, ao finalizar o abastecimento.</td><td>15</td><td>90</td><td>104</td><td>N</td></tr>
+<tr><td>12</td><td>Status do abastecimento</td><td>Status atribuído ao registro do abastecimento capturado da bomba conforme descrito na alínea “a” do item 1 do Requisito XXXV</td><td>10</td><td>105</td><td>114</td><td>X</td></tr>
+<tr><td>13</td><td>Nº de fabricação do ECF</td><td>Número de fabricação do ECF que emitiu o Cupom Fiscal relativo ao respectivo abastecimento</td><td>20</td><td>115</td><td>134</td><td>X</td></tr>
+<tr><td>14</td><td>Data</td><td>Data do movimento impressa no cabeçalho do Cupom Fiscal relativo ao respectivo abastecimento, no formato aaaammdd</td><td>08</td><td>135</td><td>142</td><td>D</td></tr>
+<tr><td>15</td><td>Hora</td><td>Hora do movimento impressa no cabeçalho do Cupom Fiscal relativo ao respectivo abastecimento, no formato hhmmss</td><td>06</td><td>143</td><td>148</td><td>H</td></tr>
+<tr><td>16</td><td>COO</td><td>COO (Contador de Ordem de Operação) do Cupom Fiscal relativo ao respectivo abastecimento</td><td>09</td><td>149</td><td>157</td><td>N</td></tr>
+<tr><td>17</td><td>Nº da Nota Fiscal</td><td>Número da Nota Fiscal emitida manualmente ou por PED no caso previsto nas alíneas “b” e “c” do item 1 do Requisito XIX, relativa ao respectivo abastecimento</td><td>06</td><td>158</td><td>163</td><td>N</td></tr>
+<tr><td>18</td><td>Volume Comercializado</td><td>Volume de combustível registrado no Cupom Fiscal ou Nota Fiscal relativo ao respectivo abastecimento, armazenado em Banco de Dados, conforme descrito no item 2 do Requisito XXXIV. (valor com 3 casas decimais sem separação das casas decimais)</td><td>10</td><td>164</td><td>173</td><td>N</td></tr>
+</table>
 
 6.10.1. Observações:
 
@@ -2325,7 +2557,18 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.11. REGISTRO TIPO F2 - MANIFESTO FISCAL DE VIAGEM - TRANSPORTE DE PASSAGEIROS
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“F2”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ do órgão</p> </td> <td> <p>Número do CNPJ do órgão de delegação do transporte</p> </td> <td> <p>14</p> </td> <td> <p>3</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>CNPJ da empresa</p> </td> <td> <p>Número do CNPJ da empresa do serviço de transporte</p> </td> <td> <p>14</p> </td> <td> <p>17</p> </td> <td> <p>30</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Código do local de emissão</p> </td> <td> <p>Código do local de emissão do Manifesto Fiscal de Viagem, conforme descrito no item 6.11.1.3</p> </td> <td> <p>20</p> </td> <td> <p>31</p> </td> <td> <p>50</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Identificação da linha</p> </td> <td> <p>Número de identificação do registro da linha</p> </td> <td> <p>08</p> </td> <td> <p>51</p> </td> <td> <p>58</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Descrição da linha</p> </td> <td> <p>Descrição da linha, identificando o itinerário</p> </td> <td> <p>80</p> </td> <td> <p>59</p> </td> <td> <p>138</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Data de partida</p> </td> <td> <p>Data prevista de partida da viagem previsto na venda.</p> </td> <td> <p>08</p> </td> <td> <p>139</p> </td> <td> <p>146</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Horário de partida</p> </td> <td> <p>Horário previsto de partida da viagem previsto na venda.</p> </td> <td> <p>06</p> </td> <td> <p>147</p> </td> <td> <p>152</p> </td> <td> <p>H</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Código do tipo de viagem</p> </td> <td> <p>Código do tipo de viagem, conforme descrito no item 6.11.1.5</p> </td> <td> <p>02</p> </td> <td> <p>153</p> </td> <td> <p>154</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“F2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ do órgão</td><td>Número do CNPJ do órgão de delegação do transporte</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>CNPJ da empresa</td><td>Número do CNPJ da empresa do serviço de transporte</td><td>14</td><td>17</td><td>30</td><td>N</td></tr>
+<tr><td>04</td><td>Código do local de emissão</td><td>Código do local de emissão do Manifesto Fiscal de Viagem, conforme descrito no item 6.11.1.3</td><td>20</td><td>31</td><td>50</td><td>N</td></tr>
+<tr><td>05</td><td>Identificação da linha</td><td>Número de identificação do registro da linha</td><td>08</td><td>51</td><td>58</td><td>N</td></tr>
+<tr><td>06</td><td>Descrição da linha</td><td>Descrição da linha, identificando o itinerário</td><td>80</td><td>59</td><td>138</td><td>X</td></tr>
+<tr><td>07</td><td>Data de partida</td><td>Data prevista de partida da viagem previsto na venda.</td><td>08</td><td>139</td><td>146</td><td>D</td></tr>
+<tr><td>08</td><td>Horário de partida</td><td>Horário previsto de partida da viagem previsto na venda.</td><td>06</td><td>147</td><td>152</td><td>H</td></tr>
+<tr><td>09</td><td>Código do tipo de viagem</td><td>Código do tipo de viagem, conforme descrito no item 6.11.1.5</td><td>02</td><td>153</td><td>154</td><td>N</td></tr>
+</table>
 
 6.11.1. Observações:
 
@@ -2341,7 +2584,24 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.12. REGISTRO TIPO F3 - BILHETES DE PASSAGEM DO MANIFESTO - TRANSPORTE DE PASSAGEIROS
 
-<table><tbody><tr><td> <p> Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“F3”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>N⁰ de Fabricação do ECF</p> </td> <td> <p>Número de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>3</p> </td> <td> <p>22</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>MF adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>23</p> </td> <td> <p>23</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>24</p> </td> <td> <p>43</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Número do usuário</p> </td> <td> <p>Número de ordem do usuário do ECF</p> </td> <td> <p>02</p> </td> <td> <p>44</p> </td> <td> <p>45</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>CCF</p> </td> <td> <p>Número do Contador de Cupom Fiscal</p> </td> <td> <p>09</p> </td> <td> <p>46</p> </td> <td> <p>54</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>COO</p> </td> <td> <p>Contador de Ordem de Operação do Relatório Gerencial onde o Manifesto contendo os Bilhetes de Passagem - Transporte de Passageiros foi impresso pelo ECF</p> </td> <td> <p>09</p> </td> <td> <p>55</p> </td> <td> <p>63</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Código da origem</p> </td> <td> <p>Código do ponto de origem da prestação do serviço, conforme descrito no item 6.11.1.3</p> </td> <td> <p>20</p> </td> <td> <p>64</p> </td> <td> <p>83</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Código do destino</p> </td> <td> <p>Código do ponto de destino da prestação do serviço, conforme descrito no item 6.11.1.3</p> </td> <td> <p>20</p> </td> <td> <p>84</p> </td> <td> <p>103</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Valor total do documento</p> </td> <td> <p>Valor total do documento, com duas casas decimais.</p> </td> <td> <p>14</p> </td> <td> <p>104</p> </td> <td> <p>117</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Situação Tributária</p> </td> <td> <p>Código da situação tributária, conforme descrito no item 6.12.1.3</p> </td> <td> <p>01</p> </td> <td> <p>118</p> </td> <td> <p>118</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Código do tipo de serviço</p> </td> <td> <p>Código do tipo de serviço vendido, conforme descrito no item 6.12.1.4</p> </td> <td> <p>02</p> </td> <td> <p>119</p> </td> <td> <p>120</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Poltrona</p> </td> <td> <p>Número da poltrona vendida.</p> </td> <td> <p>02</p> </td> <td> <p>121</p> </td> <td> <p>122</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Documento de Início de Viagem - DIV</p> </td> <td> <p>Número do DAV que contém o respectivo DIV.</p> </td> <td> <p>13</p> </td> <td> <p>123</p> </td> <td> <p>135</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Número do CCE</p> </td> <td> <p>Valor do Contador de Cupom de Embarque (CCE)</p> </td> <td> <p>06</p> </td> <td> <p>136</p> </td> <td> <p>141</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“F3”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>N⁰ de Fabricação do ECF</td><td>Número de fabricação do ECF</td><td>20</td><td>3</td><td>22</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>23</td><td>23</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>24</td><td>43</td><td>X</td></tr>
+<tr><td>05</td><td>Número do usuário</td><td>Número de ordem do usuário do ECF</td><td>02</td><td>44</td><td>45</td><td>N</td></tr>
+<tr><td>06</td><td>CCF</td><td>Número do Contador de Cupom Fiscal</td><td>09</td><td>46</td><td>54</td><td>N</td></tr>
+<tr><td>07</td><td>COO</td><td>Contador de Ordem de Operação do Relatório Gerencial onde o Manifesto contendo os Bilhetes de Passagem - Transporte de Passageiros foi impresso pelo ECF</td><td>09</td><td>55</td><td>63</td><td>N</td></tr>
+<tr><td>08</td><td>Código da origem</td><td>Código do ponto de origem da prestação do serviço, conforme descrito no item 6.11.1.3</td><td>20</td><td>64</td><td>83</td><td>N</td></tr>
+<tr><td>09</td><td>Código do destino</td><td>Código do ponto de destino da prestação do serviço, conforme descrito no item 6.11.1.3</td><td>20</td><td>84</td><td>103</td><td>N</td></tr>
+<tr><td>10</td><td>Valor total do documento</td><td>Valor total do documento, com duas casas decimais.</td><td>14</td><td>104</td><td>117</td><td>N</td></tr>
+<tr><td>11</td><td>Situação Tributária</td><td>Código da situação tributária, conforme descrito no item 6.12.1.3</td><td>01</td><td>118</td><td>118</td><td>X</td></tr>
+<tr><td>12</td><td>Código do tipo de serviço</td><td>Código do tipo de serviço vendido, conforme descrito no item 6.12.1.4</td><td>02</td><td>119</td><td>120</td><td>N</td></tr>
+<tr><td>13</td><td>Poltrona</td><td>Número da poltrona vendida.</td><td>02</td><td>121</td><td>122</td><td>N</td></tr>
+<tr><td>14</td><td>Documento de Início de Viagem - DIV</td><td>Número do DAV que contém o respectivo DIV.</td><td>13</td><td>123</td><td>135</td><td>N</td></tr>
+<tr><td>15</td><td>Número do CCE</td><td>Valor do Contador de Cupom de Embarque (CCE)</td><td>06</td><td>136</td><td>141</td><td>N</td></tr>
+</table>
 
 6.12.1. Observações:
 
@@ -2351,15 +2611,34 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.12.1.3. Campo 11: Deverá ser preenchido com o código da situação conforme a tabela de Situações Tributárias:
 
-<table><tbody><tr><td> <p>Código </p> </td> <td> <p>Situação Tributária </p> </td> </tr><tr><td> <p>I </p> </td> <td> <p>Isento </p> </td> </tr><tr><td> <p>N </p> </td> <td> <p>Não Tributado </p> </td> </tr><tr><td> <p>F </p> </td> <td> <p>Substituição Tributária </p> </td> </tr><tr><td> <p>T </p> </td> <td> <p>Tributado pelo ICMS </p> </td> </tr><tr><td> <p>S </p> </td> <td> <p>Tributado pelo ISSQN </p> </td> </tr></tbody></table>
+| Código | Situação Tributária |
+| --- | --- |
+| I | Isento |
+| N | Não Tributado |
+| F | Substituição Tributária |
+| T | Tributado pelo ICMS |
+| S | Tributado pelo ISSQN |
 
 6.12.1.4. Campo 12: Deverá ser preenchido com o código do tipo de serviço:
 
-<table><tbody><tr><td> <p>Código </p> </td> <td> <p>Tipo de Serviço </p> </td> </tr><tr><td> <p>00 </p> </td> <td> <p>Convencional com sanitário </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Convencional sem sanitário </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Semileito </p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Leito com ar condicionado </p> </td> </tr><tr><td> <p>05 </p> </td> <td> <p>Leito sem ar condicionado </p> </td> </tr><tr><td> <p>06 </p> </td> <td> <p>Executivo </p> </td> </tr><tr><td> <p>07 </p> </td> <td> <p>Semiurbano </p> </td> </tr></tbody></table>
+| Código | Tipo de Serviço |
+| --- | --- |
+| 00 | Convencional com sanitário |
+| 02 | Convencional sem sanitário |
+| 03 | Semileito |
+| 04 | Leito com ar condicionado |
+| 05 | Leito sem ar condicionado |
+| 06 | Executivo |
+| 07 | Semiurbano |
 
 6.13. REGISTRO TIPO F4 - TIPO DE SERVIÇO - TRANSPORTE DE PASSAGEIROS
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“F4”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Código do tipo de serviço</p> </td> <td> <p>Código do tipo de serviço, conforme descrito no item 6.12.1.4</p> </td> <td> <p>02</p> </td> <td> <p>3</p> </td> <td> <p>4</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Total tipo de serviço</p> </td> <td> <p>Total de bilhetes vendidos por tipo de serviço</p> </td> <td> <p>04</p> </td> <td> <p>5</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“F4”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>Código do tipo de serviço</td><td>Código do tipo de serviço, conforme descrito no item 6.12.1.4</td><td>02</td><td>3</td><td>4</td><td>N</td></tr>
+<tr><td>03</td><td>Total tipo de serviço</td><td>Total de bilhetes vendidos por tipo de serviço</td><td>04</td><td>5</td><td>8</td><td>N</td></tr>
+</table>
 
 6.13.1. Observações:
 
@@ -2371,7 +2650,25 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.14. REGISTRO TIPO T2 - MOVIMENTO DIÁRIO - TRANSPORTE DE PASSAGEIROS
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“T2”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ</p> </td> <td> <p>CNPJ do estabelecimento usuário do PAF-ECF</p> </td> <td> <p>14</p> </td> <td> <p>3</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Data do movimento</p> </td> <td> <p>Data a que se refere o movimento informado</p> </td> <td> <p>08</p> </td> <td> <p>17</p> </td> <td> <p>24</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Tipo de documento</p> </td> <td> <p>Tipo do documento a que se refere o movimento informado, conforme item 6.14.1.3</p> </td> <td> <p>10</p> </td> <td> <p>25</p> </td> <td> <p>34</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Série do bilhete de passagem</p> </td> <td> <p>Série do bilhete de passagem, no caso deste tipo de documento</p> </td> <td> <p>02</p> </td> <td> <p>35</p> </td> <td> <p>36</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Número do bilhete inicial</p> </td> <td> <p>Nº do primeiro bilhete de passagem emitido no dia informado no campo 03, no caso deste tipo de documento</p> </td> <td> <p>06</p> </td> <td> <p>37</p> </td> <td> <p>42</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Número do bilhete final</p> </td> <td> <p>Nº do último bilhete de passagem emitido no dia informado no campo 03, no caso deste tipo de documento</p> </td> <td> <p>06</p> </td> <td> <p>43</p> </td> <td> <p>48</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>ECF utilizado</p> </td> <td> <p>Número de fabricação do ECF, no caso de documento emitido por este equipamento</p> </td> <td> <p>20</p> </td> <td> <p>49</p> </td> <td> <p>68</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>CRZ</p> </td> <td> <p>Nº do Contador de Redução Z relativo ao documento Redução Z emitido pelo ECF informado no campo 08 no dia informado no campo 03</p> </td> <td> <p>06</p> </td> <td> <p>69</p> </td> <td> <p>74</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>CFOP</p> </td> <td> <p>CFOP relativo ao movimento informado</p> </td> <td> <p>04</p> </td> <td> <p>75</p> </td> <td> <p>78</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Valor Contábil</p> </td> <td> <p>Valor contábil do movimento informado, com duas casas decimais</p> </td> <td> <p>13</p> </td> <td> <p>79</p> </td> <td> <p>91</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Base de cálculo</p> </td> <td> <p>Base de Cálculo relativa ao movimento informado, com duas casas decimais</p> </td> <td> <p>13</p> </td> <td> <p>92</p> </td> <td> <p>104</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Alíquota</p> </td> <td> <p>Alíquota do ICMS incidente sobre o movimento informado</p> </td> <td> <p>04</p> </td> <td> <p>105</p> </td> <td> <p>108</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Valor do imposto</p> </td> <td> <p>Valor do ICMS incidente sobre o movimento informado, com duas casas decimais</p> </td> <td> <p>13</p> </td> <td> <p>109</p> </td> <td> <p>121</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Valor de <br> “isentas”</p> </td> <td> <p>Valor das prestações isentas do ICMS relativas ao movimento informado, com duas casas decimais</p> </td> <td> <p>13</p> </td> <td> <p>122</p> </td> <td> <p>134</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Valor de “outras”</p> </td> <td> <p>Valor de outras situações tributárias relativas ao movimento informado, com duas casas decimais</p> </td> <td> <p>13</p> </td> <td> <p>135</p> </td> <td> <p>147</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“T2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ do estabelecimento usuário do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Data do movimento</td><td>Data a que se refere o movimento informado</td><td>08</td><td>17</td><td>24</td><td>D</td></tr>
+<tr><td>04</td><td>Tipo de documento</td><td>Tipo do documento a que se refere o movimento informado, conforme item 6.14.1.3</td><td>10</td><td>25</td><td>34</td><td>X</td></tr>
+<tr><td>05</td><td>Série do bilhete de passagem</td><td>Série do bilhete de passagem, no caso deste tipo de documento</td><td>02</td><td>35</td><td>36</td><td>X</td></tr>
+<tr><td>06</td><td>Número do bilhete inicial</td><td>Nº do primeiro bilhete de passagem emitido no dia informado no campo 03, no caso deste tipo de documento</td><td>06</td><td>37</td><td>42</td><td>N</td></tr>
+<tr><td>07</td><td>Número do bilhete final</td><td>Nº do último bilhete de passagem emitido no dia informado no campo 03, no caso deste tipo de documento</td><td>06</td><td>43</td><td>48</td><td>N</td></tr>
+<tr><td>08</td><td>ECF utilizado</td><td>Número de fabricação do ECF, no caso de documento emitido por este equipamento</td><td>20</td><td>49</td><td>68</td><td>X</td></tr>
+<tr><td>09</td><td>CRZ</td><td>Nº do Contador de Redução Z relativo ao documento Redução Z emitido pelo ECF informado no campo 08 no dia informado no campo 03</td><td>06</td><td>69</td><td>74</td><td>N</td></tr>
+<tr><td>10</td><td>CFOP</td><td>CFOP relativo ao movimento informado</td><td>04</td><td>75</td><td>78</td><td>X</td></tr>
+<tr><td>11</td><td>Valor Contábil</td><td>Valor contábil do movimento informado, com duas casas decimais</td><td>13</td><td>79</td><td>91</td><td>N</td></tr>
+<tr><td>12</td><td>Base de cálculo</td><td>Base de Cálculo relativa ao movimento informado, com duas casas decimais</td><td>13</td><td>92</td><td>104</td><td>N</td></tr>
+<tr><td>13</td><td>Alíquota</td><td>Alíquota do ICMS incidente sobre o movimento informado</td><td>04</td><td>105</td><td>108</td><td>N</td></tr>
+<tr><td>14</td><td>Valor do imposto</td><td>Valor do ICMS incidente sobre o movimento informado, com duas casas decimais</td><td>13</td><td>109</td><td>121</td><td>N</td></tr>
+<tr><td>15</td><td>Valor de<br>“isentas”</td><td>Valor das prestações isentas do ICMS relativas ao movimento informado, com duas casas decimais</td><td>13</td><td>122</td><td>134</td><td>N</td></tr>
+<tr><td>16</td><td>Valor de “outras”</td><td>Valor de outras situações tributárias relativas ao movimento informado, com duas casas decimais</td><td>13</td><td>135</td><td>147</td><td>N</td></tr>
+</table>
 
 6.14.1. Observações:
 
@@ -2393,7 +2690,47 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.15. REGISTRO TIPO M2 - CUPOM DE EMBARQUE
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“M2”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ da empresa</p> </td> <td> <p>Nº do CNPJ da matriz da empresa do serviço de transporte</p> </td> <td> <p>14</p> </td> <td> <p>3</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Inscrição Estadual</p> </td> <td> <p>IE da empresa do serviço de transporte</p> </td> <td> <p>14</p> </td> <td> <p>17</p> </td> <td> <p>30</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Inscrição Municipal</p> </td> <td> <p>IM da empresa do serviço de transporte</p> </td> <td> <p>14</p> </td> <td> <p>31</p> </td> <td> <p>44</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Número de fabricação do ECF</p> </td> <td> <p>Nº de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>45</p> </td> <td> <p>64</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>MF adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>65</p> </td> <td> <p>65</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Tipo do ECF</p> </td> <td> <p>Tipo do ECF</p> </td> <td> <p>07</p> </td> <td> <p>66</p> </td> <td> <p>72</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Marca do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>73</p> </td> <td> <p>92</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>93</p> </td> <td> <p>112</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Número do usuário</p> </td> <td> <p>Nº de ordem do usuário do ECF</p> </td> <td> <p>02</p> </td> <td> <p>113</p> </td> <td> <p>114</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>CCF</p> </td> <td> <p>Nº do Contador de Cupom Fiscal</p> </td> <td> <p>09</p> </td> <td> <p>115</p> </td> <td> <p>123</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>COO</p> </td> <td> <p>Contador de Ordem de Operação do Relatório Gerencial onde o Cupom de Embarque foi impresso pelo ECF</p> </td> <td> <p>09</p> </td> <td> <p>124</p> </td> <td> <p>132</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Data emissão</p> </td> <td> <p>Data de emissão do bilhete de passagem</p> </td> <td> <p>08</p> </td> <td> <p>133</p> </td> <td> <p>140</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Hora de emissão</p> </td> <td> <p>Hora de emissão do bilhete de passagem</p> </td> <td> <p>06</p> </td> <td> <p>141</p> </td> <td> <p>146</p> </td> <td> <p>H</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Modalidade</p> </td> <td> <p>Código da modalidade do transporte</p> </td> <td> <p>02</p> </td> <td> <p>147</p> </td> <td> <p>148</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Categoria</p> </td> <td> <p>Código da categoria do transporte</p> </td> <td> <p>02</p> </td> <td> <p>149</p> </td> <td> <p>150</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Identificação da linha</p> </td> <td> <p>Número de identificação do registro da linha</p> </td> <td> <p>08</p> </td> <td> <p>151</p> </td> <td> <p>158</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Código de origem</p> </td> <td> <p>Código do ponto de origem da prestação do serviço, conforme item 6.15.1.6</p> </td> <td> <p>20</p> </td> <td> <p>159</p> </td> <td> <p>178</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Código de destino</p> </td> <td> <p>Código do ponto de destino da prestação do serviço, conforme item 6.15.1.6</p> </td> <td> <p>20</p> </td> <td> <p>179</p> </td> <td> <p>198</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Tipo do Serviço</p> </td> <td> <p>Tipo do serviço vendido, conforme item 6.15.1.7</p> </td> <td> <p>02</p> </td> <td> <p>199</p> </td> <td> <p>200</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Data da Viagem</p> </td> <td> <p>Data prevista da viagem</p> </td> <td> <p>08</p> </td> <td> <p>201</p> </td> <td> <p>208</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Horário da viagem</p> </td> <td> <p>Hora prevista da viagem</p> </td> <td> <p>06</p> </td> <td> <p>209</p> </td> <td> <p>214</p> </td> <td> <p>H</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Tipo de Viagem</p> </td> <td> <p>Tipo de viagem</p> </td> <td> <p>02</p> </td> <td> <p>215</p> </td> <td> <p>216</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Poltrona</p> </td> <td> <p>Número da poltrona</p> </td> <td> <p>07</p> </td> <td> <p>217</p> </td> <td> <p>223</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Plataforma</p> </td> <td> <p>Plataforma de Embarque</p> </td> <td> <p>15</p> </td> <td> <p>224</p> </td> <td> <p>238</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Código do desconto</p> </td> <td> <p>Código do motivo do desconto na tarifa, conforme descrito no item 6.15.1.9</p> </td> <td> <p>02</p> </td> <td> <p>239</p> </td> <td> <p>240</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>Valor da Tarifa</p> </td> <td> <p>Valor da tarifa</p> </td> <td> <p>08</p> </td> <td> <p>241</p> </td> <td> <p>248</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>Percentual do desconto</p> </td> <td> <p>Percentual do desconto praticado sobre a tarifa, com duas casas decimais.</p> </td> <td> <p>05</p> </td> <td> <p>249</p> </td> <td> <p>253</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>Alíquota</p> </td> <td> <p>Alíquota do ICMS</p> </td> <td> <p>04</p> </td> <td> <p>254</p> </td> <td> <p>257</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>Pedágio</p> </td> <td> <p>Valor do pedágio, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>258</p> </td> <td> <p>265</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Taxa de embarque</p> </td> <td> <p>Valor da taxa de embarque, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>266</p> </td> <td> <p>273</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>Valor total</p> </td> <td> <p>Valor total, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>274</p> </td> <td> <p>281</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>Nome passageiro</p> </td> <td> <p>Nome do Passageiro</p> </td> <td> <p>50</p> </td> <td> <p>282</p> </td> <td> <p>331</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>Nº do documento de identificação</p> </td> <td> <p>Número de documento de identificação de fé pública com foto do passageiro</p> </td> <td> <p>20</p> </td> <td> <p>332</p> </td> <td> <p>351</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>Número CPF do passageiro</p> </td> <td> <p>Número CPF do passageiro.</p> </td> <td> <p>11</p> </td> <td> <p>352</p> </td> <td> <p>362</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>Nº de celular do passageiro</p> </td> <td> <p>Número de celular do passageiro.</p> </td> <td> <p>14</p> </td> <td> <p>363</p> </td> <td> <p>376</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>SAC</p> </td> <td> <p>Número do Serviço de Atendimento ao Cliente (SAC) da empresa do serviço de transporte</p> </td> <td> <p>10</p> </td> <td> <p>377</p> </td> <td> <p>386</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>Agência</p> </td> <td> <p>Razão social da agência emissora do bilhete de passagem</p> </td> <td> <p>30</p> </td> <td> <p>387</p> </td> <td> <p>416</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“M2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ da empresa</td><td>Nº do CNPJ da matriz da empresa do serviço de transporte</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Inscrição Estadual</td><td>IE da empresa do serviço de transporte</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Inscrição Municipal</td><td>IM da empresa do serviço de transporte</td><td>14</td><td>31</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número de fabricação do ECF</td><td>Nº de fabricação do ECF</td><td>20</td><td>45</td><td>64</td><td>X</td></tr>
+<tr><td>06</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>65</td><td>65</td><td>X</td></tr>
+<tr><td>07</td><td>Tipo do ECF</td><td>Tipo do ECF</td><td>07</td><td>66</td><td>72</td><td>X</td></tr>
+<tr><td>08</td><td>Marca do ECF</td><td>Modelo do ECF</td><td>20</td><td>73</td><td>92</td><td>X</td></tr>
+<tr><td>09</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>93</td><td>112</td><td>X</td></tr>
+<tr><td>10</td><td>Número do usuário</td><td>Nº de ordem do usuário do ECF</td><td>02</td><td>113</td><td>114</td><td>N</td></tr>
+<tr><td>11</td><td>CCF</td><td>Nº do Contador de Cupom Fiscal</td><td>09</td><td>115</td><td>123</td><td>N</td></tr>
+<tr><td>12</td><td>COO</td><td>Contador de Ordem de Operação do Relatório Gerencial onde o Cupom de Embarque foi impresso pelo ECF</td><td>09</td><td>124</td><td>132</td><td>N</td></tr>
+<tr><td>13</td><td>Data emissão</td><td>Data de emissão do bilhete de passagem</td><td>08</td><td>133</td><td>140</td><td>D</td></tr>
+<tr><td>14</td><td>Hora de emissão</td><td>Hora de emissão do bilhete de passagem</td><td>06</td><td>141</td><td>146</td><td>H</td></tr>
+<tr><td>15</td><td>Modalidade</td><td>Código da modalidade do transporte</td><td>02</td><td>147</td><td>148</td><td>N</td></tr>
+<tr><td>16</td><td>Categoria</td><td>Código da categoria do transporte</td><td>02</td><td>149</td><td>150</td><td>N</td></tr>
+<tr><td>17</td><td>Identificação da linha</td><td>Número de identificação do registro da linha</td><td>08</td><td>151</td><td>158</td><td>X</td></tr>
+<tr><td>18</td><td>Código de origem</td><td>Código do ponto de origem da prestação do serviço, conforme item 6.15.1.6</td><td>20</td><td>159</td><td>178</td><td>X</td></tr>
+<tr><td>19</td><td>Código de destino</td><td>Código do ponto de destino da prestação do serviço, conforme item 6.15.1.6</td><td>20</td><td>179</td><td>198</td><td>X</td></tr>
+<tr><td>20</td><td>Tipo do Serviço</td><td>Tipo do serviço vendido, conforme item 6.15.1.7</td><td>02</td><td>199</td><td>200</td><td>N</td></tr>
+<tr><td>21</td><td>Data da Viagem</td><td>Data prevista da viagem</td><td>08</td><td>201</td><td>208</td><td>D</td></tr>
+<tr><td>22</td><td>Horário da viagem</td><td>Hora prevista da viagem</td><td>06</td><td>209</td><td>214</td><td>H</td></tr>
+<tr><td>23</td><td>Tipo de Viagem</td><td>Tipo de viagem</td><td>02</td><td>215</td><td>216</td><td>N</td></tr>
+<tr><td>24</td><td>Poltrona</td><td>Número da poltrona</td><td>07</td><td>217</td><td>223</td><td>N</td></tr>
+<tr><td>25</td><td>Plataforma</td><td>Plataforma de Embarque</td><td>15</td><td>224</td><td>238</td><td>X</td></tr>
+<tr><td>26</td><td>Código do desconto</td><td>Código do motivo do desconto na tarifa, conforme descrito no item 6.15.1.9</td><td>02</td><td>239</td><td>240</td><td>N</td></tr>
+<tr><td>27</td><td>Valor da Tarifa</td><td>Valor da tarifa</td><td>08</td><td>241</td><td>248</td><td>N</td></tr>
+<tr><td>28</td><td>Percentual do desconto</td><td>Percentual do desconto praticado sobre a tarifa, com duas casas decimais.</td><td>05</td><td>249</td><td>253</td><td>N</td></tr>
+<tr><td>29</td><td>Alíquota</td><td>Alíquota do ICMS</td><td>04</td><td>254</td><td>257</td><td>N</td></tr>
+<tr><td>30</td><td>Pedágio</td><td>Valor do pedágio, com duas casas decimais.</td><td>08</td><td>258</td><td>265</td><td>N</td></tr>
+<tr><td>31</td><td>Taxa de embarque</td><td>Valor da taxa de embarque, com duas casas decimais.</td><td>08</td><td>266</td><td>273</td><td>N</td></tr>
+<tr><td>32</td><td>Valor total</td><td>Valor total, com duas casas decimais.</td><td>08</td><td>274</td><td>281</td><td>N</td></tr>
+<tr><td>33</td><td>Nome passageiro</td><td>Nome do Passageiro</td><td>50</td><td>282</td><td>331</td><td>X</td></tr>
+<tr><td>34</td><td>Nº do documento de identificação</td><td>Número de documento de identificação de fé pública com foto do passageiro</td><td>20</td><td>332</td><td>351</td><td>X</td></tr>
+<tr><td>35</td><td>Número CPF do passageiro</td><td>Número CPF do passageiro.</td><td>11</td><td>352</td><td>362</td><td>N</td></tr>
+<tr><td>36</td><td>Nº de celular do passageiro</td><td>Número de celular do passageiro.</td><td>14</td><td>363</td><td>376</td><td>N</td></tr>
+<tr><td>37</td><td>SAC</td><td>Número do Serviço de Atendimento ao Cliente (SAC) da empresa do serviço de transporte</td><td>10</td><td>377</td><td>386</td><td>X</td></tr>
+<tr><td>38</td><td>Agência</td><td>Razão social da agência emissora do bilhete de passagem</td><td>30</td><td>387</td><td>416</td><td>N</td></tr>
+</table>
 
 6.15.1. Observações:
 
@@ -2403,11 +2740,20 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.15.1.3. Campo 15: Deverá ser preenchido com o código da situação conforme a tabela de Modalidades de Transporte:
 
-<table><tbody><tr><td> <p>Código </p> </td> <td> <p>Modalidades de Transporte </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Rodoviário </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Ferroviário </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Hidroviário </p> </td> </tr></tbody></table>
+| Código | Modalidades de Transporte |
+| --- | --- |
+| 01 | Rodoviário |
+| 02 | Ferroviário |
+| 03 | Hidroviário |
 
 6.15.1.4. Campo 16: Deverá ser preenchido com o código da situação conforme a tabela de Categoria de Transporte:
 
-<table><tbody><tr><td> <p>Código </p> </td> <td> <p>Categoriade Transporte </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Internacional </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Interestadual </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Intermunicipal </p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Municipal </p> </td> </tr></tbody></table>
+| Código | Categoriade Transporte |
+| --- | --- |
+| 01 | Internacional |
+| 02 | Interestadual |
+| 03 | Intermunicipal |
+| 04 | Municipal |
 
 6.15.1.5. Campo 17: Deverá ser preenchido com o prefixo da linha estabelecido pelo órgão de delegação do serviço de transporte.
 
@@ -2415,17 +2761,70 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.15.1.7. Campo 20: Deverá ser preenchido com o código do tipo de serviço:
 
-<table><tbody><tr><td> <p>Código </p> </td> <td> <p>Tipo de Serviço </p> </td> </tr><tr><td> <p>00 </p> </td> <td> <p>Convencional com sanitário </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Convencional sem sanitário </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Semileito </p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Leito com ar condicionado </p> </td> </tr><tr><td> <p>05 </p> </td> <td> <p>Leito sem ar condicionado </p> </td> </tr><tr><td> <p>06 </p> </td> <td> <p>Executivo </p> </td> </tr><tr><td> <p>07 </p> </td> <td> <p>Semiurbano </p> </td> </tr></tbody></table>
+| Código | Tipo de Serviço |
+| --- | --- |
+| 00 | Convencional com sanitário |
+| 02 | Convencional sem sanitário |
+| 03 | Semileito |
+| 04 | Leito com ar condicionado |
+| 05 | Leito sem ar condicionado |
+| 06 | Executivo |
+| 07 | Semiurbano |
 
 6.15.1.8. Campo 23: Deverá ser preenchido com o código 00 para as viagens regulares constantes no quadro de horários cadastrado previamente no órgão de delegação do transporte. Para viagens extras, preenche-se o campo a partir do código 01, incrementando em uma unidade, para cada viagem adicional oferecida com base no prefixo correspondente.
 
 6.15.1.9. Campo 26: Deverá ser preenchido com o código do motivo do desconto na tarifa:
 
-<table><tbody><tr><td> <p>Código </p> </td> <td> <p>Motivo do desconto </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tarifa Normal - sem desconto </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Tarifa Promocional - Parágrafo 3º, art. 27 do Decreto nº 2.521/98 </p> </td> </tr><tr><td> <p>06 </p> </td> <td> <p>Bilhete de Viagem do Idoso 50% - Inciso II, art. 40 da Lei nº 10.741/03</p> </td> </tr><tr><td> <p>11 </p> </td> <td> <p>Bilhete de Viagem do Jovem 50% - Inciso II, art. 32 da Lei n° 12.852/13</p> </td> </tr></tbody></table>
+| Código | Motivo do desconto |
+| --- | --- |
+| 01 | Tarifa Normal - sem desconto |
+| 02 | Tarifa Promocional - Parágrafo 3º, art. 27 do Decreto nº 2.521/98 |
+| 06 | Bilhete de Viagem do Idoso 50% - Inciso II, art. 40 da Lei nº 10.741/03 |
+| 11 | Bilhete de Viagem do Jovem 50% - Inciso II, art. 32 da Lei n° 12.852/13 |
 
 6.16. REGISTRO TIPO L2 - CUPOM DE EMBARQUE GRATUIDADE - BILHETE DE PASSAGEM
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“L2”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ da empresa</p> </td> <td> <p>Nº do CNPJ da matriz da empresa do serviço de transporte</p> </td> <td> <p>14</p> </td> <td> <p>3</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Inscrição Estadual</p> </td> <td> <p>IE da empresa do serviço de transporte</p> </td> <td> <p>14</p> </td> <td> <p>17</p> </td> <td> <p>30</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Inscrição Municipal</p> </td> <td> <p>IM da empresa do serviço de transporte</p> </td> <td> <p>14</p> </td> <td> <p>31</p> </td> <td> <p>44</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Número de fabricação do ECF</p> </td> <td> <p>Nº de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>45</p> </td> <td> <p>64</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>MF adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>65</p> </td> <td> <p>65</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Tipo do ECF</p> </td> <td> <p>Tipo do ECF</p> </td> <td> <p>07</p> </td> <td> <p>66</p> </td> <td> <p>72</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Marca do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>73</p> </td> <td> <p>92</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>93</p> </td> <td> <p>112</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Número do usuário</p> </td> <td> <p>Nº de ordem do usuário do ECF</p> </td> <td> <p>02</p> </td> <td> <p>113</p> </td> <td> <p>114</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>COO</p> </td> <td> <p>Contador de Ordem de Operação do Relatório Gerencial onde o Cupom de Embarque Gratuidade - Bilhete de Passagem foi impresso pelo ECF</p> </td> <td> <p>09</p> </td> <td> <p>115</p> </td> <td> <p>123</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>GNF</p> </td> <td> <p>Número do Contador Geral de Operação Não Fiscal relativo ao respectivo documento</p> </td> <td> <p>06</p> </td> <td> <p>124</p> </td> <td> <p>129</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>GRG</p> </td> <td> <p>Número do Contador Geral de Relatório Gerencial relativo ao respectivo documento</p> </td> <td> <p>06</p> </td> <td> <p>130</p> </td> <td> <p>135</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Data emissão</p> </td> <td> <p>Data de emissão do bilhete de passagem</p> </td> <td> <p>08</p> </td> <td> <p>136</p> </td> <td> <p>143</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Hora de emissão</p> </td> <td> <p>Hora de emissão do bilhete de passagem</p> </td> <td> <p>06</p> </td> <td> <p>144</p> </td> <td> <p>149</p> </td> <td> <p>H</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Modalidade</p> </td> <td> <p>Código da modalidade do transporte</p> </td> <td> <p>02</p> </td> <td> <p>150</p> </td> <td> <p>151</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Categoria</p> </td> <td> <p>Código da categoria do transporte</p> </td> <td> <p>02</p> </td> <td> <p>152</p> </td> <td> <p>153</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Identificação da linha</p> </td> <td> <p>Número de identificação do registro da linha</p> </td> <td> <p>08</p> </td> <td> <p>154</p> </td> <td> <p>161</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Código de origem</p> </td> <td> <p>Código do ponto de origem da prestação do serviço, conforme item 6.16.1.6</p> </td> <td> <p>20</p> </td> <td> <p>162</p> </td> <td> <p>181</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Código de destino</p> </td> <td> <p>Código do ponto de destino da prestação do serviço, conforme item 6.16.1.6</p> </td> <td> <p>20</p> </td> <td> <p>182</p> </td> <td> <p>201</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Tipo do Serviço</p> </td> <td> <p>Tipo do serviço vendido, conforme item 6.16.1.7</p> </td> <td> <p>02</p> </td> <td> <p>202</p> </td> <td> <p>203</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Data da Viagem</p> </td> <td> <p>Data prevista da viagem</p> </td> <td> <p>08</p> </td> <td> <p>204</p> </td> <td> <p>211</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Horário da viagem</p> </td> <td> <p>Hora prevista da viagem</p> </td> <td> <p>06</p> </td> <td> <p>212</p> </td> <td> <p>217</p> </td> <td> <p>H</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Tipo de Viagem</p> </td> <td> <p>Tipo de viagem</p> </td> <td> <p>02</p> </td> <td> <p>218</p> </td> <td> <p>219</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Poltrona</p> </td> <td> <p>Número da poltrona</p> </td> <td> <p>07</p> </td> <td> <p>220</p> </td> <td> <p>226</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Plataforma</p> </td> <td> <p>Plataforma de Embarque</p> </td> <td> <p>15</p> </td> <td> <p>227</p> </td> <td> <p>241</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>Código do desconto</p> </td> <td> <p>Código do motivo do desconto na tarifa, conforme item 6.16.1.9</p> </td> <td> <p>02</p> </td> <td> <p>242</p> </td> <td> <p>243</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>COO do Cupom de Embarque do Responsável</p> </td> <td> <p>COO do Relatório Gerencial - Cupom de Embarque do responsável pela criança na viagem</p> </td> <td> <p>09</p> </td> <td> <p>244</p> </td> <td> <p>252</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>Valor da Tarifa</p> </td> <td> <p>Valor da tarifa, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>253</p> </td> <td> <p>260</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>Pedágio</p> </td> <td> <p>Valor do pedágio, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>261</p> </td> <td> <p>268</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Taxa de embarque</p> </td> <td> <p>Valor da taxa de embarque, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>269</p> </td> <td> <p>276</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>Valor total</p> </td> <td> <p>Valor total, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>277</p> </td> <td> <p>284</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>Nome passageiro</p> </td> <td> <p>Nome do Passageiro</p> </td> <td> <p>50</p> </td> <td> <p>285</p> </td> <td> <p>334</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>Nº do documento de identificação</p> </td> <td> <p>Número de documento de identificação de fé pública com foto do passageiro</p> </td> <td> <p>20</p> </td> <td> <p>335</p> </td> <td> <p>354</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>Número do CPF do passageiro</p> </td> <td> <p>Número CPF do passageiro</p> </td> <td> <p>11</p> </td> <td> <p>355</p> </td> <td> <p>365</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>N° de celular do passageiro</p> </td> <td> <p>Número de celular do passageiro</p> </td> <td> <p>14</p> </td> <td> <p>366</p> </td> <td> <p>379</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>SAC</p> </td> <td> <p>Número do Serviço de Atendimento ao Cliente (SAC) da empresa do serviço de transporte</p> </td> <td> <p>10</p> </td> <td> <p>380</p> </td> <td> <p>389</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>Agência</p> </td> <td> <p>Razão social da agência emissora do bilhete de passagem</p> </td> <td> <p>30</p> </td> <td> <p>390</p> </td> <td> <p>419</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“L2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ da empresa</td><td>Nº do CNPJ da matriz da empresa do serviço de transporte</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Inscrição Estadual</td><td>IE da empresa do serviço de transporte</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Inscrição Municipal</td><td>IM da empresa do serviço de transporte</td><td>14</td><td>31</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número de fabricação do ECF</td><td>Nº de fabricação do ECF</td><td>20</td><td>45</td><td>64</td><td>X</td></tr>
+<tr><td>06</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>65</td><td>65</td><td>X</td></tr>
+<tr><td>07</td><td>Tipo do ECF</td><td>Tipo do ECF</td><td>07</td><td>66</td><td>72</td><td>X</td></tr>
+<tr><td>08</td><td>Marca do ECF</td><td>Modelo do ECF</td><td>20</td><td>73</td><td>92</td><td>X</td></tr>
+<tr><td>09</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>93</td><td>112</td><td>X</td></tr>
+<tr><td>10</td><td>Número do usuário</td><td>Nº de ordem do usuário do ECF</td><td>02</td><td>113</td><td>114</td><td>N</td></tr>
+<tr><td>11</td><td>COO</td><td>Contador de Ordem de Operação do Relatório Gerencial onde o Cupom de Embarque Gratuidade - Bilhete de Passagem foi impresso pelo ECF</td><td>09</td><td>115</td><td>123</td><td>N</td></tr>
+<tr><td>12</td><td>GNF</td><td>Número do Contador Geral de Operação Não Fiscal relativo ao respectivo documento</td><td>06</td><td>124</td><td>129</td><td>N</td></tr>
+<tr><td>13</td><td>GRG</td><td>Número do Contador Geral de Relatório Gerencial relativo ao respectivo documento</td><td>06</td><td>130</td><td>135</td><td>N</td></tr>
+<tr><td>14</td><td>Data emissão</td><td>Data de emissão do bilhete de passagem</td><td>08</td><td>136</td><td>143</td><td>D</td></tr>
+<tr><td>15</td><td>Hora de emissão</td><td>Hora de emissão do bilhete de passagem</td><td>06</td><td>144</td><td>149</td><td>H</td></tr>
+<tr><td>16</td><td>Modalidade</td><td>Código da modalidade do transporte</td><td>02</td><td>150</td><td>151</td><td>N</td></tr>
+<tr><td>17</td><td>Categoria</td><td>Código da categoria do transporte</td><td>02</td><td>152</td><td>153</td><td>N</td></tr>
+<tr><td>18</td><td>Identificação da linha</td><td>Número de identificação do registro da linha</td><td>08</td><td>154</td><td>161</td><td>X</td></tr>
+<tr><td>19</td><td>Código de origem</td><td>Código do ponto de origem da prestação do serviço, conforme item 6.16.1.6</td><td>20</td><td>162</td><td>181</td><td>X</td></tr>
+<tr><td>20</td><td>Código de destino</td><td>Código do ponto de destino da prestação do serviço, conforme item 6.16.1.6</td><td>20</td><td>182</td><td>201</td><td>X</td></tr>
+<tr><td>21</td><td>Tipo do Serviço</td><td>Tipo do serviço vendido, conforme item 6.16.1.7</td><td>02</td><td>202</td><td>203</td><td>N</td></tr>
+<tr><td>22</td><td>Data da Viagem</td><td>Data prevista da viagem</td><td>08</td><td>204</td><td>211</td><td>D</td></tr>
+<tr><td>23</td><td>Horário da viagem</td><td>Hora prevista da viagem</td><td>06</td><td>212</td><td>217</td><td>H</td></tr>
+<tr><td>24</td><td>Tipo de Viagem</td><td>Tipo de viagem</td><td>02</td><td>218</td><td>219</td><td>N</td></tr>
+<tr><td>25</td><td>Poltrona</td><td>Número da poltrona</td><td>07</td><td>220</td><td>226</td><td>N</td></tr>
+<tr><td>26</td><td>Plataforma</td><td>Plataforma de Embarque</td><td>15</td><td>227</td><td>241</td><td>X</td></tr>
+<tr><td>27</td><td>Código do desconto</td><td>Código do motivo do desconto na tarifa, conforme item 6.16.1.9</td><td>02</td><td>242</td><td>243</td><td>N</td></tr>
+<tr><td>28</td><td>COO do Cupom de Embarque do Responsável</td><td>COO do Relatório Gerencial - Cupom de Embarque do responsável pela criança na viagem</td><td>09</td><td>244</td><td>252</td><td>N</td></tr>
+<tr><td>29</td><td>Valor da Tarifa</td><td>Valor da tarifa, com duas casas decimais.</td><td>08</td><td>253</td><td>260</td><td>N</td></tr>
+<tr><td>30</td><td>Pedágio</td><td>Valor do pedágio, com duas casas decimais.</td><td>08</td><td>261</td><td>268</td><td>N</td></tr>
+<tr><td>31</td><td>Taxa de embarque</td><td>Valor da taxa de embarque, com duas casas decimais.</td><td>08</td><td>269</td><td>276</td><td>N</td></tr>
+<tr><td>32</td><td>Valor total</td><td>Valor total, com duas casas decimais.</td><td>08</td><td>277</td><td>284</td><td>N</td></tr>
+<tr><td>33</td><td>Nome passageiro</td><td>Nome do Passageiro</td><td>50</td><td>285</td><td>334</td><td>X</td></tr>
+<tr><td>34</td><td>Nº do documento de identificação</td><td>Número de documento de identificação de fé pública com foto do passageiro</td><td>20</td><td>335</td><td>354</td><td>X</td></tr>
+<tr><td>35</td><td>Número do CPF do passageiro</td><td>Número CPF do passageiro</td><td>11</td><td>355</td><td>365</td><td>N</td></tr>
+<tr><td>36</td><td>N° de celular do passageiro</td><td>Número de celular do passageiro</td><td>14</td><td>366</td><td>379</td><td>N</td></tr>
+<tr><td>37</td><td>SAC</td><td>Número do Serviço de Atendimento ao Cliente (SAC) da empresa do serviço de transporte</td><td>10</td><td>380</td><td>389</td><td>X</td></tr>
+<tr><td>38</td><td>Agência</td><td>Razão social da agência emissora do bilhete de passagem</td><td>30</td><td>390</td><td>419</td><td>N</td></tr>
+</table>
 
 6.16.1. Observações:
 
@@ -2435,11 +2834,20 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.16.1.3. Campo 16: Deverá ser preenchido com o código da situação conforme a tabela de Modalidades de Transporte:
 
-<table><tbody><tr><td> <p>Código </p> </td> <td> <p>Modalidades de Transporte </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Rodoviário </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Ferroviário </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Hidroviário </p> </td> </tr></tbody></table>
+| Código | Modalidades de Transporte |
+| --- | --- |
+| 01 | Rodoviário |
+| 02 | Ferroviário |
+| 03 | Hidroviário |
 
 6.16.1.4. Campo 17: Deverá ser preenchido com o código da categoria conforme a tabela abaixo:
 
-<table><tbody><tr><td> <p>Código </p> </td> <td> <p>Categoria de Transporte </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Internacional </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Interestadual </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Intermunicipal </p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Municipal </p> </td> </tr></tbody></table>
+| Código | Categoria de Transporte |
+| --- | --- |
+| 01 | Internacional |
+| 02 | Interestadual |
+| 03 | Intermunicipal |
+| 04 | Municipal |
 
 6.16.1.5. Campo 18: Deverá ser preenchido com o prefixo da linha estabelecido pelo órgão de delegação do serviço de transporte.
 
@@ -2447,19 +2855,61 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.16.1.7. Campo 21: Deverá ser preenchido com o código do tipo de serviço:
 
-<table><tbody><tr><td> <p>Código </p> </td> <td> <p>Tipo de Serviço </p> </td> </tr><tr><td> <p>00 </p> </td> <td> <p>Convencional com sanitário </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Convencional sem sanitário </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Semileito </p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Leito com ar condicionado </p> </td> </tr><tr><td> <p>05 </p> </td> <td> <p>Leito sem ar condicionado </p> </td> </tr><tr><td> <p>06 </p> </td> <td> <p>Executivo </p> </td> </tr><tr><td> <p>07 </p> </td> <td> <p>Semiurbano </p> </td> </tr></tbody></table>
+| Código | Tipo de Serviço |
+| --- | --- |
+| 00 | Convencional com sanitário |
+| 02 | Convencional sem sanitário |
+| 03 | Semileito |
+| 04 | Leito com ar condicionado |
+| 05 | Leito sem ar condicionado |
+| 06 | Executivo |
+| 07 | Semiurbano |
 
 6.16.1.8. Campo 24: Deverá ser preenchido com o código 00 para as viagens regulares constantes no quadro de horários cadastrado previamente no órgão de delegação do transporte. Para viagens extras, preenche-se o campo a partir do código 01, incrementando em uma unidade, para cada viagem adicional oferecida com base no prefixo correspondente.
 
 6.16.1.9. Campo 27: Deverá ser preenchido com o código do motivo do desconto na tarifa:
 
-<table><tbody><tr><td> <p>Código </p> </td> <td> <p>Motivo do desconto </p> </td> </tr><tr><td> <p>05 </p> </td> <td> <p>Bilhete de Viagem do Idoso 100% - Inciso I, art. 40 da Lei nº 10.741/03 </p> </td> </tr><tr><td> <p>07 </p> </td> <td> <p>Autorização de Viagem - Passe Livre - Art. 1º da Lei nº 8.899/94 </p> </td> </tr><tr><td> <p>08 </p> </td> <td> <p>Passe Livre Auditores-Fiscais do Trabalho e Agentes de Higiene e Segurança do Trabalho - Art. 34 do Decreto nº 4.552/02 </p> </td> </tr><tr><td> <p>09 </p> </td> <td> <p>Gratuidade de Criança - Inciso XVII, art. 29 do Decreto nº 2.521/98 </p> </td> </tr><tr><td> <p>10 </p> </td> <td> <p>Bilhete de Viagem do Jovem 100% - Inciso I, art. 32 da Lei n° 12.852/13.</p> </td> </tr></tbody></table>
+| Código | Motivo do desconto |
+| --- | --- |
+| 05 | Bilhete de Viagem do Idoso 100% - Inciso I, art. 40 da Lei nº 10.741/03 |
+| 07 | Autorização de Viagem - Passe Livre - Art. 1º da Lei nº 8.899/94 |
+| 08 | Passe Livre Auditores-Fiscais do Trabalho e Agentes de Higiene e Segurança do Trabalho - Art. 34 do Decreto nº 4.552/02 |
+| 09 | Gratuidade de Criança - Inciso XVII, art. 29 do Decreto nº 2.521/98 |
+| 10 | Bilhete de Viagem do Jovem 100% - Inciso I, art. 32 da Lei n° 12.852/13. |
 
 6.16.1.9. Campo 28: Deverá ser preenchido com o COO do Relatório Gerencial – Cupom de Embarque refente ao responsável pela criança na viagem, quando o campo 27 for preenchido com o código 09.
 
 6.17. REGISTRO TIPO G2 - MOVIMENTO DIÁRIO DE PEDÁGIO
 
-<table><tbody><tr><td> <p> Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“G2”</p> </td> <td> <p>02</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ</p> </td> <td> <p>CNPJ do estabelecimento usuário do PAF-ECF</p> </td> <td> <p>14</p> </td> <td> <p>03</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Número de fabricação</p> </td> <td> <p>Número de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>17</p> </td> <td> <p>36</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>MF adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>37</p> </td> <td> <p>37</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Tipo do ECF</p> </td> <td> <p>Tipo do ECF</p> </td> <td> <p>07</p> </td> <td> <p>38</p> </td> <td> <p>44</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Marca do ECF</p> </td> <td> <p>Marca do ECF</p> </td> <td> <p>20</p> </td> <td> <p>45</p> </td> <td> <p>64</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>65</p> </td> <td> <p>84</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Número da cabine</p> </td> <td> <p>Número de identificação da cabine de pedágio</p> </td> <td> <p>02</p> </td> <td> <p>85</p> </td> <td> <p>86</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Data do movimento</p> </td> <td> <p>DDMMAAAA</p> </td> <td> <p>08</p> </td> <td> <p>87</p> </td> <td> <p>94</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>COO inicial</p> </td> <td> <p>Contador de Ordem de Operação do primeiro documento emitido no dia</p> </td> <td> <p>09</p> </td> <td> <p>95</p> </td> <td> <p>103</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>COO final</p> </td> <td> <p>Contador de Ordem de Operação do último documento emitido no dia</p> </td> <td> <p>09</p> </td> <td> <p>104</p> </td> <td> <p>112</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>CCF inicial</p> </td> <td> <p>Contador de Cupom Fiscal do primeiro documento emitido no dia</p> </td> <td> <p>09</p> </td> <td> <p>113</p> </td> <td> <p>121</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>CCF final</p> </td> <td> <p>Contador de Cupom Fiscal do último documento emitido no dia</p> </td> <td> <p>09</p> </td> <td> <p>122</p> </td> <td> <p>130</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Valor 2 eixos rodagem simples (automóvel, caminhonete, furgão e triciclo)</p> </td> <td> <p>Valor total do pedágio de veículos de 2 eixos com rodagem simples (automóvel, caminhonete e furgão), com duas casas decimais, registrado no ECF informado no campo 03</p> </td> <td> <p>09</p> </td> <td> <p>131</p> </td> <td> <p>139</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Valor 2 eixos rodagem simples (motocicletas e bicicletas a motor)</p> </td> <td> <p>Valor total do pedágio de veículos de 2 eixos com rodagem simples (motocicletas e bicicletas a motor), com duas casas decimais, registrado no ECF informado no campo 03</p> </td> <td> <p>09</p> </td> <td> <p>140</p> </td> <td> <p>148</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Valor 2 eixos rodagem dupla (caminhão leve, ônibus, caminhão-trator e furgão)</p> </td> <td> <p>Valor total do pedágio de veículos de 2 eixos com rodagem dupla (caminhão leve, ônibus, caminhão-trator e furgão), com duas casas decimais, registrado no ECF informado no campo 03</p> </td> <td> <p>09</p> </td> <td> <p>149</p> </td> <td> <p>157</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Valor 3 eixos rodagem simples (automóvel e caminhonete com semi-reboque)</p> </td> <td> <p>Valor total do pedágio de veículos de 3 eixos com rodagem simples (automóvel e caminhonete com semi-reboque), com duas casas decimais, registrado no ECF informado no campo 03</p> </td> <td> <p>09</p> </td> <td> <p>158</p> </td> <td> <p>166</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Valor 3 eixos rodagem dupla (caminhão, caminhão-trator, caminhão-trator  com semi-reboque e ônibus)</p> </td> <td> <p>Valor total do pedágio de veículos de 3 eixos com rodagem dupla (caminhão, caminhão-trator, caminhão-trator  com semi-reboque e ônibus), com duas casas decimais, registrado no ECF informado no campo 03</p> </td> <td> <p>09</p> </td> <td> <p>167</p> </td> <td> <p>175</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Valor 4 eixos rodagem simples (automóvel e caminhonete com reboque)</p> </td> <td> <p>Valor total do pedágio de veículos de 4 eixos com rodagem simples (automóvel e caminhonete com reboque), com duas casas decimais, registrado no ECF informado no campo 03</p> </td> <td> <p>09</p> </td> <td> <p>176</p> </td> <td> <p>184</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Valor 4 eixos rodagem dupla (caminhão com reboque e caminhão-trator  com semi-reboque)</p> </td> <td> <p>Valor total do pedágio de veículos de 4 eixos com rodagem dupla (caminhão com reboque e caminhão-trator  com semi-reboque), com duas casas decimais, registrado no ECF informado no campo 03</p> </td> <td> <p>09</p> </td> <td> <p>185</p> </td> <td> <p>193</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Valor 5 eixos rodagem dupla (caminhão com reboque e caminhão-trator  com semi-reboque)</p> </td> <td> <p>Valor total do pedágio de veículos de 5 eixos com rodagem dupla (caminhão com reboque e caminhão-trator  com semi-reboque), com duas casas decimais, registrado no ECF informado no campo 03</p> </td> <td> <p>09</p> </td> <td> <p>194</p> </td> <td> <p>202</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Valor 6 eixos rodagem dupla (caminhão com reboque e caminhão-trator  com semi-reboque)</p> </td> <td> <p>Valor total do pedágio de veículos de 6 eixos com rodagem dupla (caminhão com reboque e caminhão-trator  com semi-reboque), com duas casas decimais, registrado no ECF informado no campo 03</p> </td> <td> <p>09</p> </td> <td> <p>203</p> </td> <td> <p>211</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Valor relativo a veículos não enquadrados nos campos 14 a 22</p> </td> <td> <p>Valor total do pedágio relativo a veículos não enquadrados nos campos 14 a 22, com duas casas decimais, registrado no ECF informado no campo 03</p> </td> <td> <p>09</p> </td> <td> <p>212</p> </td> <td> <p>220</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Valor total do dia</p> </td> <td> <p>Valor total do pedágio no dia registrado no ECF informado no campo 03, com duas casas decimais</p> </td> <td> <p>10</p> </td> <td> <p>221</p> </td> <td> <p>230</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Quantidade de veículos isentos de pagamento do pedágio</p> </td> <td> <p>Quantidade de veículos isentos de pagamento do pedágio relativo à cabine e data informados nos campos 08 e 09</p> </td> <td> <p>6</p> </td> <td> <p>231</p> </td> <td> <p>236</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Localização do Posto de Pedágio</p> </td> <td> <p>Endereço do Posto de Pedágio (Nome da Rodovia, km, e Município) onde instalado o ECF informado no campo 03</p> </td> <td> <p>250</p> </td> <td> <p>237</p> </td> <td> <p>485</p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“G2”</td><td>02</td><td>01</td><td>02</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ do estabelecimento usuário do PAF-ECF</td><td>14</td><td>03</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Número de fabricação</td><td>Número de fabricação do ECF</td><td>20</td><td>17</td><td>36</td><td>X</td></tr>
+<tr><td>04</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>37</td><td>37</td><td>X</td></tr>
+<tr><td>05</td><td>Tipo do ECF</td><td>Tipo do ECF</td><td>07</td><td>38</td><td>44</td><td>X</td></tr>
+<tr><td>06</td><td>Marca do ECF</td><td>Marca do ECF</td><td>20</td><td>45</td><td>64</td><td>X</td></tr>
+<tr><td>07</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>65</td><td>84</td><td>X</td></tr>
+<tr><td>08</td><td>Número da cabine</td><td>Número de identificação da cabine de pedágio</td><td>02</td><td>85</td><td>86</td><td>N</td></tr>
+<tr><td>09</td><td>Data do movimento</td><td>DDMMAAAA</td><td>08</td><td>87</td><td>94</td><td>D</td></tr>
+<tr><td>10</td><td>COO inicial</td><td>Contador de Ordem de Operação do primeiro documento emitido no dia</td><td>09</td><td>95</td><td>103</td><td>N</td></tr>
+<tr><td>11</td><td>COO final</td><td>Contador de Ordem de Operação do último documento emitido no dia</td><td>09</td><td>104</td><td>112</td><td>N</td></tr>
+<tr><td>12</td><td>CCF inicial</td><td>Contador de Cupom Fiscal do primeiro documento emitido no dia</td><td>09</td><td>113</td><td>121</td><td>N</td></tr>
+<tr><td>13</td><td>CCF final</td><td>Contador de Cupom Fiscal do último documento emitido no dia</td><td>09</td><td>122</td><td>130</td><td>N</td></tr>
+<tr><td>14</td><td>Valor 2 eixos rodagem simples (automóvel, caminhonete, furgão e triciclo)</td><td>Valor total do pedágio de veículos de 2 eixos com rodagem simples (automóvel, caminhonete e furgão), com duas casas decimais, registrado no ECF informado no campo 03</td><td>09</td><td>131</td><td>139</td><td>N</td></tr>
+<tr><td>15</td><td>Valor 2 eixos rodagem simples (motocicletas e bicicletas a motor)</td><td>Valor total do pedágio de veículos de 2 eixos com rodagem simples (motocicletas e bicicletas a motor), com duas casas decimais, registrado no ECF informado no campo 03</td><td>09</td><td>140</td><td>148</td><td>N</td></tr>
+<tr><td>16</td><td>Valor 2 eixos rodagem dupla (caminhão leve, ônibus, caminhão-trator e furgão)</td><td>Valor total do pedágio de veículos de 2 eixos com rodagem dupla (caminhão leve, ônibus, caminhão-trator e furgão), com duas casas decimais, registrado no ECF informado no campo 03</td><td>09</td><td>149</td><td>157</td><td>N</td></tr>
+<tr><td>17</td><td>Valor 3 eixos rodagem simples (automóvel e caminhonete com semi-reboque)</td><td>Valor total do pedágio de veículos de 3 eixos com rodagem simples (automóvel e caminhonete com semi-reboque), com duas casas decimais, registrado no ECF informado no campo 03</td><td>09</td><td>158</td><td>166</td><td>N</td></tr>
+<tr><td>18</td><td>Valor 3 eixos rodagem dupla (caminhão, caminhão-trator, caminhão-trator com semi-reboque e ônibus)</td><td>Valor total do pedágio de veículos de 3 eixos com rodagem dupla (caminhão, caminhão-trator, caminhão-trator com semi-reboque e ônibus), com duas casas decimais, registrado no ECF informado no campo 03</td><td>09</td><td>167</td><td>175</td><td>N</td></tr>
+<tr><td>19</td><td>Valor 4 eixos rodagem simples (automóvel e caminhonete com reboque)</td><td>Valor total do pedágio de veículos de 4 eixos com rodagem simples (automóvel e caminhonete com reboque), com duas casas decimais, registrado no ECF informado no campo 03</td><td>09</td><td>176</td><td>184</td><td>N</td></tr>
+<tr><td>20</td><td>Valor 4 eixos rodagem dupla (caminhão com reboque e caminhão-trator com semi-reboque)</td><td>Valor total do pedágio de veículos de 4 eixos com rodagem dupla (caminhão com reboque e caminhão-trator com semi-reboque), com duas casas decimais, registrado no ECF informado no campo 03</td><td>09</td><td>185</td><td>193</td><td>N</td></tr>
+<tr><td>21</td><td>Valor 5 eixos rodagem dupla (caminhão com reboque e caminhão-trator com semi-reboque)</td><td>Valor total do pedágio de veículos de 5 eixos com rodagem dupla (caminhão com reboque e caminhão-trator com semi-reboque), com duas casas decimais, registrado no ECF informado no campo 03</td><td>09</td><td>194</td><td>202</td><td>N</td></tr>
+<tr><td>22</td><td>Valor 6 eixos rodagem dupla (caminhão com reboque e caminhão-trator com semi-reboque)</td><td>Valor total do pedágio de veículos de 6 eixos com rodagem dupla (caminhão com reboque e caminhão-trator com semi-reboque), com duas casas decimais, registrado no ECF informado no campo 03</td><td>09</td><td>203</td><td>211</td><td>N</td></tr>
+<tr><td>23</td><td>Valor relativo a veículos não enquadrados nos campos 14 a 22</td><td>Valor total do pedágio relativo a veículos não enquadrados nos campos 14 a 22, com duas casas decimais, registrado no ECF informado no campo 03</td><td>09</td><td>212</td><td>220</td><td>N</td></tr>
+<tr><td>24</td><td>Valor total do dia</td><td>Valor total do pedágio no dia registrado no ECF informado no campo 03, com duas casas decimais</td><td>10</td><td>221</td><td>230</td><td>N</td></tr>
+<tr><td>25</td><td>Quantidade de veículos isentos de pagamento do pedágio</td><td>Quantidade de veículos isentos de pagamento do pedágio relativo à cabine e data informados nos campos 08 e 09</td><td>6</td><td>231</td><td>236</td><td>N</td></tr>
+<tr><td>26</td><td>Localização do Posto de Pedágio</td><td>Endereço do Posto de Pedágio (Nome da Rodovia, km, e Município) onde instalado o ECF informado no campo 03</td><td>250</td><td>237</td><td>485</td><td>X</td></tr>
+</table>
 
 6.17.1. Observações:
 
@@ -2467,7 +2917,23 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.18 - REGISTRO TIPO H2 - IDENTIFICAÇÃO DO TÍTULO, DO ADQUIRENTE, DO ECF E DA CREDENCIADORA
 
-<table><tbody><tr><td> <p> Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“H2”</p> </td> <td> <p>02</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Identificação da credenciadora do cartão</p> </td> <td> <p>CNPJ</p> </td> <td> <p>14</p> </td> <td> <p>03</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Número de fabricação do ECF</p> </td> <td> <p>Número de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>17</p> </td> <td> <p>36</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>MF adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>37</p> </td> <td> <p>37</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Tipo de ECF</p> </td> <td> <p>Tipo de ECF</p> </td> <td> <p>07</p> </td> <td> <p>38</p> </td> <td> <p>44</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Marca do ECF</p> </td> <td> <p>Marca do ECF</p> </td> <td> <p>20</p> </td> <td> <p>45</p> </td> <td> <p>64</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>65</p> </td> <td> <p>84</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>COO</p> </td> <td> <p>Contador de Ordem de Operação do Cupom Fiscal onde o troco foi registrado</p> </td> <td> <p>09</p> </td> <td> <p>85</p> </td> <td> <p>93</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>CCF</p> </td> <td> <p>Nº do contador do respectivo documento emitido</p> </td> <td> <p>09</p> </td> <td> <p>94</p> </td> <td> <p>102</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Valor Troco</p> </td> <td> <p>Valor do troco, para o meio de pagamento cartão de crédito ou débito</p> </td> <td> <p>13</p> </td> <td> <p>103</p> </td> <td> <p>115</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Data do troco</p> </td> <td> <p>Data da emissão do Cupom Fiscal</p> </td> <td> <p>08</p> </td> <td> <p>116</p> </td> <td> <p>123</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>CPF</p> </td> <td> <p>CPF do adquirente do título de capitalização ou do doador</p> </td> <td> <p>14</p> </td> <td> <p>124</p> </td> <td> <p>137</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Título</p> </td> <td> <p>Nº do título de captalização adquirido</p> </td> <td> <p>07</p> </td> <td> <p>138</p> </td> <td> <p>144</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>CNPJ</p> </td> <td> <p>CNPJ da entidade recebedora da doação</p> </td> <td> <p>14</p> </td> <td> <p>145</p> </td> <td> <p>158</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“H2”</td><td>02</td><td>01</td><td>02</td><td>X</td></tr>
+<tr><td>02</td><td>Identificação da credenciadora do cartão</td><td>CNPJ</td><td>14</td><td>03</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Número de fabricação do ECF</td><td>Número de fabricação do ECF</td><td>20</td><td>17</td><td>36</td><td>X</td></tr>
+<tr><td>04</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>37</td><td>37</td><td>X</td></tr>
+<tr><td>05</td><td>Tipo de ECF</td><td>Tipo de ECF</td><td>07</td><td>38</td><td>44</td><td>X</td></tr>
+<tr><td>06</td><td>Marca do ECF</td><td>Marca do ECF</td><td>20</td><td>45</td><td>64</td><td>X</td></tr>
+<tr><td>07</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>65</td><td>84</td><td>X</td></tr>
+<tr><td>08</td><td>COO</td><td>Contador de Ordem de Operação do Cupom Fiscal onde o troco foi registrado</td><td>09</td><td>85</td><td>93</td><td>N</td></tr>
+<tr><td>09</td><td>CCF</td><td>Nº do contador do respectivo documento emitido</td><td>09</td><td>94</td><td>102</td><td>N</td></tr>
+<tr><td>10</td><td>Valor Troco</td><td>Valor do troco, para o meio de pagamento cartão de crédito ou débito</td><td>13</td><td>103</td><td>115</td><td>N</td></tr>
+<tr><td>11</td><td>Data do troco</td><td>Data da emissão do Cupom Fiscal</td><td>08</td><td>116</td><td>123</td><td>D</td></tr>
+<tr><td>12</td><td>CPF</td><td>CPF do adquirente do título de capitalização ou do doador</td><td>14</td><td>124</td><td>137</td><td>N</td></tr>
+<tr><td>13</td><td>Título</td><td>Nº do título de captalização adquirido</td><td>07</td><td>138</td><td>144</td><td>N</td></tr>
+<tr><td>14</td><td>CNPJ</td><td>CNPJ da entidade recebedora da doação</td><td>14</td><td>145</td><td>158</td><td>N</td></tr>
+</table>
 
 6.18.1. Observações:
 
@@ -2483,7 +2949,17 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.19. REGISTRO TIPO S2 - MESA/CONTA DE CLIENTE ABERTAS
 
-<table><tbody><tr><td> <p> Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“S2”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ</p> </td> <td> <p>CNPJ do estabelecimento usuário do PAF-ECF</p> </td> <td> <p>14</p> </td> <td> <p>3</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Data de abertura</p> </td> <td> <p>Data de abertura da Mesa ou Conta de Cliente, no formato aaaammdd</p> </td> <td> <p>08</p> </td> <td> <p>17</p> </td> <td> <p>24</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Hora de abertura</p> </td> <td> <p>Hora de abertura da Mesa ou Conta de Cliente, no formato hhmmss</p> </td> <td> <p>06</p> </td> <td> <p>25</p> </td> <td> <p>30</p> </td> <td> <p>H</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Numero da Mesa / Conta Cliente</p> </td> <td> <p>Número da mesa / Conta Cliente</p> </td> <td> <p>13</p> </td> <td> <p>31</p> </td> <td> <p>43</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Valor Total</p> </td> <td> <p>Valor total dos produtos registrados/fornecidos na Mesa ou Conta de Cliente, com duas casas decimais</p> </td> <td> <p>13</p> </td> <td> <p>44</p> </td> <td> <p>56</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>COO do Conferencia de Mesa</p> </td> <td> <p>Contador de Ordem de Operação do Relatório Gerencial de Conferencia de Mesa</p> </td> <td> <p>09</p> </td> <td> <p>57</p> </td> <td> <p>65</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Nº de fabricação do ECF (RG)</p> </td> <td> <p>Número de fabricação do ECF que emitiu o Relatório Gerencial Conferência de Mesa</p> </td> <td> <p>20</p> </td> <td> <p>66</p> </td> <td> <p>85</p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“S2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ do estabelecimento usuário do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Data de abertura</td><td>Data de abertura da Mesa ou Conta de Cliente, no formato aaaammdd</td><td>08</td><td>17</td><td>24</td><td>D</td></tr>
+<tr><td>04</td><td>Hora de abertura</td><td>Hora de abertura da Mesa ou Conta de Cliente, no formato hhmmss</td><td>06</td><td>25</td><td>30</td><td>H</td></tr>
+<tr><td>05</td><td>Numero da Mesa / Conta Cliente</td><td>Número da mesa / Conta Cliente</td><td>13</td><td>31</td><td>43</td><td>X</td></tr>
+<tr><td>06</td><td>Valor Total</td><td>Valor total dos produtos registrados/fornecidos na Mesa ou Conta de Cliente, com duas casas decimais</td><td>13</td><td>44</td><td>56</td><td>N</td></tr>
+<tr><td>07</td><td>COO do Conferencia de Mesa</td><td>Contador de Ordem de Operação do Relatório Gerencial de Conferencia de Mesa</td><td>09</td><td>57</td><td>65</td><td>X</td></tr>
+<tr><td>08</td><td>Nº de fabricação do ECF (RG)</td><td>Número de fabricação do ECF que emitiu o Relatório Gerencial Conferência de Mesa</td><td>20</td><td>66</td><td>85</td><td>X</td></tr>
+</table>
 
 6.19.1. Observações:
 
@@ -2495,7 +2971,21 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.20. REGISTRO TIPO S3 - ITENS DA MESA/CONTA DE CLIENTE ABERTAS
 
-<table><tbody><tr><td> <p> Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“S3”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ</p> </td> <td> <p>CNPJ do estabelecimento usuário do PAF-ECF</p> </td> <td> <p>14</p> </td> <td> <p>3</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Data de abertura</p> </td> <td> <p>Data de abertura da Mesa ou Conta de Cliente, no formato aaaammdd</p> </td> <td> <p>08</p> </td> <td> <p>17</p> </td> <td> <p>24</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Hora de abertura</p> </td> <td> <p>Hora de abertura da Mesa ou Conta de Cliente, no formato hhmmss</p> </td> <td> <p>06</p> </td> <td> <p>25</p> </td> <td> <p>30</p> </td> <td> <p>H</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Número da Mesa/ Conta de Cliente</p> </td> <td> <p>Número da Mesa/ Conta de Cliente</p> </td> <td> <p>13</p> </td> <td> <p>31</p> </td> <td> <p>43</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Código do Produto ou Serviço</p> </td> <td> <p>Código do produto ou serviço registrado no documento.</p> </td> <td> <p>14</p> </td> <td> <p>44</p> </td> <td> <p>57</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Descrição</p> </td> <td> <p>Descrição do produto ou serviço constante no Cupom Fiscal</p> </td> <td> <p>100</p> </td> <td> <p>58</p> </td> <td> <p>157</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Quantidade</p> </td> <td> <p>Quantidade comercializada, sem a separação das casas decimais</p> </td> <td> <p>07</p> </td> <td> <p>158</p> </td> <td> <p>164</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Unidade</p> </td> <td> <p>Unidade de medida</p> </td> <td> <p>03</p> </td> <td> <p>165</p> </td> <td> <p>167</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Valor unitário</p> </td> <td> <p>Valor unitário do produto ou serviço, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>168</p> </td> <td> <p>175</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Casas decimais da quantidade</p> </td> <td> <p>Parâmetro de número de casas decimais da quantidade</p> </td> <td> <p>01</p> </td> <td> <p>176</p> </td> <td> <p>176</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Casas decimais de valor unitário</p> </td> <td> <p>Parâmetro de número de casas decimais de valor unitário</p> </td> <td> <p>01</p> </td> <td> <p>177</p> </td> <td> <p>177</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“S3”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ do estabelecimento usuário do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Data de abertura</td><td>Data de abertura da Mesa ou Conta de Cliente, no formato aaaammdd</td><td>08</td><td>17</td><td>24</td><td>D</td></tr>
+<tr><td>04</td><td>Hora de abertura</td><td>Hora de abertura da Mesa ou Conta de Cliente, no formato hhmmss</td><td>06</td><td>25</td><td>30</td><td>H</td></tr>
+<tr><td>05</td><td>Número da Mesa/ Conta de Cliente</td><td>Número da Mesa/ Conta de Cliente</td><td>13</td><td>31</td><td>43</td><td>X</td></tr>
+<tr><td>06</td><td>Código do Produto ou Serviço</td><td>Código do produto ou serviço registrado no documento.</td><td>14</td><td>44</td><td>57</td><td>X</td></tr>
+<tr><td>07</td><td>Descrição</td><td>Descrição do produto ou serviço constante no Cupom Fiscal</td><td>100</td><td>58</td><td>157</td><td>X</td></tr>
+<tr><td>08</td><td>Quantidade</td><td>Quantidade comercializada, sem a separação das casas decimais</td><td>07</td><td>158</td><td>164</td><td>N</td></tr>
+<tr><td>09</td><td>Unidade</td><td>Unidade de medida</td><td>03</td><td>165</td><td>167</td><td>X</td></tr>
+<tr><td>10</td><td>Valor unitário</td><td>Valor unitário do produto ou serviço, com duas casas decimais.</td><td>08</td><td>168</td><td>175</td><td>N</td></tr>
+<tr><td>11</td><td>Casas decimais da quantidade</td><td>Parâmetro de número de casas decimais da quantidade</td><td>01</td><td>176</td><td>176</td><td>N</td></tr>
+<tr><td>12</td><td>Casas decimais de valor unitário</td><td>Parâmetro de número de casas decimais de valor unitário</td><td>01</td><td>177</td><td>177</td><td>N</td></tr>
+</table>
 
 6.20.1. Observações:
 
@@ -2503,7 +2993,31 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.21. REGISTRO TIPO R01 - IDENTIFICAÇÃO DO ECF, DO USUÁRIO, DO PAF-ECF E DA EMPRESA DESENVOLVEDORA
 
-<table><tbody><tr><td> <p> Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo</p> </td> <td> <p>"R01"</p> </td> <td> <p>03</p> </td> <td> <p>01</p> </td> <td> <p>03</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número de fabricação</p> </td> <td> <p>Número de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>04</p> </td> <td> <p>23</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>MF adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>24</p> </td> <td> <p>24</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Tipo de ECF</p> </td> <td> <p>Tipo de ECF</p> </td> <td> <p>07</p> </td> <td> <p>25</p> </td> <td> <p>31</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Marca do ECF</p> </td> <td> <p>Marca do ECF</p> </td> <td> <p>20</p> </td> <td> <p>32</p> </td> <td> <p>51</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>52</p> </td> <td> <p>71</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Versão do SB</p> </td> <td> <p>Versão atual do Software Básico do ECF gravada na MF</p> </td> <td> <p>10</p> </td> <td> <p>72</p> </td> <td> <p>81</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Data de instalação do SB</p> </td> <td> <p>Data de instalação da versão atual do Software Básico gravada na Memória Fiscal do ECF</p> </td> <td> <p>08</p> </td> <td> <p>82</p> </td> <td> <p>89</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Horário de instalação do SB</p> </td> <td> <p>Horário de instalação da versão atual do Software Básico gravada na Memória Fiscal do ECF</p> </td> <td> <p>06</p> </td> <td> <p>90</p> </td> <td> <p>95</p> </td> <td> <p>H</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Número Sequencial do ECF</p> </td> <td> <p>Nº de ordem sequencial do ECF no estabelecimento usuário</p> </td> <td> <p>03</p> </td> <td> <p>96</p> </td> <td> <p>98</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>CNPJ do usuário</p> </td> <td> <p>CNPJ do estabelecimento usuário do ECF</p> </td> <td> <p>14</p> </td> <td> <p>99</p> </td> <td> <p>112</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Inscrição Estadual do usuário</p> </td> <td> <p>Inscrição Estadual do estabelecimento usuário</p> </td> <td> <p>14</p> </td> <td> <p>113</p> </td> <td> <p>126</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>CNPJ da desenvolvedora</p> </td> <td> <p>CNPJ da empresa desenvolvedora do PAF-ECF</p> </td> <td> <p>14</p> </td> <td> <p>127</p> </td> <td> <p>140</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Inscrição Estadual da desenvolvedora</p> </td> <td> <p>Inscrição Estadual da empresa desenvolvedora do PAF-ECF, se houver</p> </td> <td> <p>14</p> </td> <td> <p>141</p> </td> <td> <p>154</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Inscrição Municipal da desenvolvedora</p> </td> <td> <p>Inscrição Municipal da empresa desenvolvedora do PAF-ECF, se houver</p> </td> <td> <p>14</p> </td> <td> <p>155</p> </td> <td> <p>168</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Denominação da empresa desenvolvedora</p> </td> <td> <p>Denominação da empresa desenvolvedora do PAF-ECF</p> </td> <td> <p>40</p> </td> <td> <p>169</p> </td> <td> <p>208</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Nome do PAF-ECF</p> </td> <td> <p>Nome Comercial do PAF-ECF</p> </td> <td> <p>40</p> </td> <td> <p>209</p> </td> <td> <p>248</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Versão do PAF-ECF</p> </td> <td> <p>Versão atual do PAF-ECF</p> </td> <td> <p>10</p> </td> <td> <p>249</p> </td> <td> <p>258</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Código MD-5 do PAF-ECF</p> </td> <td> <p>Código MD-5 da lista de arquivos autenticados</p> </td> <td> <p>32</p> </td> <td> <p>259</p> </td> <td> <p>290</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Data Inicial</p> </td> <td> <p>Data do início do período informado no arquivo</p> </td> <td> <p>08</p> </td> <td> <p>291</p> </td> <td> <p>298</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Data final</p> </td> <td> <p>Data do fim do período informado no arquivo</p> </td> <td> <p>08</p> </td> <td> <p>299</p> </td> <td> <p>306</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Versão da ER-PAF-ECF</p> </td> <td> <p>Versão da Especificação de Requisitos do PAF-ECF</p> </td> <td> <p>04</p> </td> <td> <p>307</p> </td> <td> <p>310</p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"R01"</td><td>03</td><td>01</td><td>03</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Número de fabricação do ECF</td><td>20</td><td>04</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Tipo de ECF</td><td>Tipo de ECF</td><td>07</td><td>25</td><td>31</td><td>X</td></tr>
+<tr><td>05</td><td>Marca do ECF</td><td>Marca do ECF</td><td>20</td><td>32</td><td>51</td><td>X</td></tr>
+<tr><td>06</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>52</td><td>71</td><td>X</td></tr>
+<tr><td>07</td><td>Versão do SB</td><td>Versão atual do Software Básico do ECF gravada na MF</td><td>10</td><td>72</td><td>81</td><td>X</td></tr>
+<tr><td>08</td><td>Data de instalação do SB</td><td>Data de instalação da versão atual do Software Básico gravada na Memória Fiscal do ECF</td><td>08</td><td>82</td><td>89</td><td>D</td></tr>
+<tr><td>09</td><td>Horário de instalação do SB</td><td>Horário de instalação da versão atual do Software Básico gravada na Memória Fiscal do ECF</td><td>06</td><td>90</td><td>95</td><td>H</td></tr>
+<tr><td>10</td><td>Número Sequencial do ECF</td><td>Nº de ordem sequencial do ECF no estabelecimento usuário</td><td>03</td><td>96</td><td>98</td><td>N</td></tr>
+<tr><td>11</td><td>CNPJ do usuário</td><td>CNPJ do estabelecimento usuário do ECF</td><td>14</td><td>99</td><td>112</td><td>N</td></tr>
+<tr><td>12</td><td>Inscrição Estadual do usuário</td><td>Inscrição Estadual do estabelecimento usuário</td><td>14</td><td>113</td><td>126</td><td>X</td></tr>
+<tr><td>13</td><td>CNPJ da desenvolvedora</td><td>CNPJ da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>127</td><td>140</td><td>N</td></tr>
+<tr><td>14</td><td>Inscrição Estadual da desenvolvedora</td><td>Inscrição Estadual da empresa desenvolvedora do PAF-ECF, se houver</td><td>14</td><td>141</td><td>154</td><td>X</td></tr>
+<tr><td>15</td><td>Inscrição Municipal da desenvolvedora</td><td>Inscrição Municipal da empresa desenvolvedora do PAF-ECF, se houver</td><td>14</td><td>155</td><td>168</td><td>X</td></tr>
+<tr><td>16</td><td>Denominação da empresa desenvolvedora</td><td>Denominação da empresa desenvolvedora do PAF-ECF</td><td>40</td><td>169</td><td>208</td><td>X</td></tr>
+<tr><td>17</td><td>Nome do PAF-ECF</td><td>Nome Comercial do PAF-ECF</td><td>40</td><td>209</td><td>248</td><td>X</td></tr>
+<tr><td>18</td><td>Versão do PAF-ECF</td><td>Versão atual do PAF-ECF</td><td>10</td><td>249</td><td>258</td><td>X</td></tr>
+<tr><td>19</td><td>Código MD-5 do PAF-ECF</td><td>Código MD-5 da lista de arquivos autenticados</td><td>32</td><td>259</td><td>290</td><td>X</td></tr>
+<tr><td>20</td><td>Data Inicial</td><td>Data do início do período informado no arquivo</td><td>08</td><td>291</td><td>298</td><td>D</td></tr>
+<tr><td>21</td><td>Data final</td><td>Data do fim do período informado no arquivo</td><td>08</td><td>299</td><td>306</td><td>D</td></tr>
+<tr><td>22</td><td>Versão da ER-PAF-ECF</td><td>Versão da Especificação de Requisitos do PAF-ECF</td><td>04</td><td>307</td><td>310</td><td>X</td></tr>
+</table>
 
 6.21.1 Observações:
 
@@ -2519,7 +3033,22 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.22. REGISTRO TIPO R02 - RELAÇÃO DE REDUÇÕES Z
 
-<table><tbody><tr><td> <p> Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo</p> </td> <td> <p>"R02"</p> </td> <td> <p>03</p> </td> <td> <p>01</p> </td> <td> <p>03</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número de fabricação</p> </td> <td> <p>Nº de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>04</p> </td> <td> <p>23</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>MF adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>24</p> </td> <td> <p>24</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>25</p> </td> <td> <p>44</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Número do usuário</p> </td> <td> <p>Nº de ordem do usuário do ECF relativo à respectiva Redução Z</p> </td> <td> <p>02</p> </td> <td> <p>45</p> </td> <td> <p>46</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>CRZ</p> </td> <td> <p>Nº do Contador de Redução Z relativo à respectiva redução</p> </td> <td> <p>06</p> </td> <td> <p>47</p> </td> <td> <p>52</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>COO</p> </td> <td> <p>Nº do Contador de Ordem de Operação relativo à respectiva Redução Z</p> </td> <td> <p>09</p> </td> <td> <p>53</p> </td> <td> <p>61</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>CRO</p> </td> <td> <p>Nº do Contador de Reinício de Operação relativo à respectiva Redução Z</p> </td> <td> <p>06</p> </td> <td> <p>62</p> </td> <td> <p>67</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Data do movimento</p> </td> <td> <p>Data das operações relativas à respectiva Redução Z</p> </td> <td> <p>08</p> </td> <td> <p>68</p> </td> <td> <p>75</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Data de emissão</p> </td> <td> <p>Data de emissão da Redução Z</p> </td> <td> <p>08</p> </td> <td> <p>76</p> </td> <td> <p>83</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Hora de emissão</p> </td> <td> <p>Hora de emissão da Redução Z</p> </td> <td> <p>06</p> </td> <td> <p>84</p> </td> <td> <p>89</p> </td> <td> <p>H</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Venda Bruta Diária</p> </td> <td> <p>Valor acumulado neste totalizador relativo à respectiva Redução Z, com duas casas decimais.</p> </td> <td> <p>14</p> </td> <td> <p>90</p> </td> <td> <p>103</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Parâmetro do ECF para incidência de desconto ISSQN</p> </td> <td> <p>Parâmetro do ECF para incidência de desconto sobre itens sujeitos ao ISSQN conforme item 7.2.1.4</p> </td> <td> <p>01</p> </td> <td> <p>104</p> </td> <td> <p>104</p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"R02"</td><td>03</td><td>01</td><td>03</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>04</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número do usuário</td><td>Nº de ordem do usuário do ECF relativo à respectiva Redução Z</td><td>02</td><td>45</td><td>46</td><td>N</td></tr>
+<tr><td>06</td><td>CRZ</td><td>Nº do Contador de Redução Z relativo à respectiva redução</td><td>06</td><td>47</td><td>52</td><td>N</td></tr>
+<tr><td>07</td><td>COO</td><td>Nº do Contador de Ordem de Operação relativo à respectiva Redução Z</td><td>09</td><td>53</td><td>61</td><td>N</td></tr>
+<tr><td>08</td><td>CRO</td><td>Nº do Contador de Reinício de Operação relativo à respectiva Redução Z</td><td>06</td><td>62</td><td>67</td><td>N</td></tr>
+<tr><td>09</td><td>Data do movimento</td><td>Data das operações relativas à respectiva Redução Z</td><td>08</td><td>68</td><td>75</td><td>D</td></tr>
+<tr><td>10</td><td>Data de emissão</td><td>Data de emissão da Redução Z</td><td>08</td><td>76</td><td>83</td><td>D</td></tr>
+<tr><td>11</td><td>Hora de emissão</td><td>Hora de emissão da Redução Z</td><td>06</td><td>84</td><td>89</td><td>H</td></tr>
+<tr><td>12</td><td>Venda Bruta Diária</td><td>Valor acumulado neste totalizador relativo à respectiva Redução Z, com duas casas decimais.</td><td>14</td><td>90</td><td>103</td><td>N</td></tr>
+<tr><td>13</td><td>Parâmetro do ECF para incidência de desconto ISSQN</td><td>Parâmetro do ECF para incidência de desconto sobre itens sujeitos ao ISSQN conforme item 7.2.1.4</td><td>01</td><td>104</td><td>104</td><td>X</td></tr>
+</table>
 
 6.22.1. Observações:
 
@@ -2533,7 +3062,17 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.23. REGISTRO TIPO R03 - DETALHE DA REDUÇÃO Z
 
-<table><tbody><tr><td> <p> Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo</p> </td> <td> <p>"R03"</p> </td> <td> <p>03</p> </td> <td> <p>01</p> </td> <td> <p>03</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número de fabricação</p> </td> <td> <p>Nº de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>04</p> </td> <td> <p>23</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>MF adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>24</p> </td> <td> <p>24</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>25</p> </td> <td> <p>44</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Número do usuário</p> </td> <td> <p>Nº de ordem do usuário do ECF</p> </td> <td> <p>02</p> </td> <td> <p>45</p> </td> <td> <p>46</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>CRZ</p> </td> <td> <p>Nº do Contador de Redução Z relativo à respectiva redução</p> </td> <td> <p>06</p> </td> <td> <p>47</p> </td> <td> <p>52</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Totalizador Parcial</p> </td> <td> <p>Código do totalizador conforme tabela abaixo</p> </td> <td> <p>07</p> </td> <td> <p>53</p> </td> <td> <p>59</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Valor acumulado</p> </td> <td> <p>Valor acumulado no totalizador, relativo à respectiva Redução Z, com duas casas decimais.</p> </td> <td> <p>13</p> </td> <td> <p>60</p> </td> <td> <p>72</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"R03"</td><td>03</td><td>01</td><td>03</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>04</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número do usuário</td><td>Nº de ordem do usuário do ECF</td><td>02</td><td>45</td><td>46</td><td>N</td></tr>
+<tr><td>06</td><td>CRZ</td><td>Nº do Contador de Redução Z relativo à respectiva redução</td><td>06</td><td>47</td><td>52</td><td>N</td></tr>
+<tr><td>07</td><td>Totalizador Parcial</td><td>Código do totalizador conforme tabela abaixo</td><td>07</td><td>53</td><td>59</td><td>X</td></tr>
+<tr><td>08</td><td>Valor acumulado</td><td>Valor acumulado no totalizador, relativo à respectiva Redução Z, com duas casas decimais.</td><td>13</td><td>60</td><td>72</td><td>N</td></tr>
+</table>
 
 6.23.1. Observações:
 
@@ -2541,11 +3080,48 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.23.1.2. Campo 07: Tabela de Códigos dos Totalizadores Parciais:
 
-<table><tbody><tr><td> <p>Código </p> </td> <td> <p>Nome do Totalizador </p> </td> <td> <p>Conteúdo do Totalizador </p> </td> </tr><tr><td> <p>xxT <em>nnnn </em></p> </td> <td> <p>Tributado ICMS </p> </td> <td> <p>Valores de operações tributadas pelo ICMS, onde “xx” representa o número seqüencial do totalizador cadastrado no ECF e “ <em>nnnn” </em>representa a alíquota efetiva do imposto com duas casas decimais. Exemplo: 01T1800 (totalizador 01 com alíquota de18,00% de ICMS) </p> </td> </tr><tr><td> <p>xxS <em>nnnn </em></p> </td> <td> <p>Tributado ISSQN </p> </td> <td> <p>Valores de operações tributadas pelo ISSQN, onde “xx” representa o número seqüencial do totalizador cadastrado no ECF e “ <em>nnnn” </em> representa a alíquota efetiva do imposto com duas casas decimais. Exemplo: 02S0500 (totalizador 02 com alíquota de 5,00% de ISSQN) </p> </td> </tr><tr><td> <p>F <em>n </em></p> </td> <td> <p>Substituição Tributária - ICMS </p> </td> <td> <p>Valores de operações sujeitas ao ICMS, tributadas por Substituição Tributária, onde “ <em>n” </em> representa o número do totalizador. </p> </td> </tr><tr><td> <p>I <em>n </em></p> </td> <td> <p>Isento - ICMS </p> </td> <td> <p>Valores de operações Isentas do ICMS, onde “ <em>n” </em> representa o número do totalizador. </p> </td> </tr><tr><td> <p>N <em>n </em></p> </td> <td> <p>Não-incidência - ICMS </p> </td> <td> <p>Valores de operações com Não Incidência do ICMS, onde “ <em>n”</em>representa o número do totalizador. </p> </td> </tr><tr><td> <p>FS <em>n </em></p> </td> <td> <p>Substituição Tributária - ISSQN </p> </td> <td> <p>Valores de operações sujeitas ao ISSQN, tributadas por Substituição Tributária, onde “ <em>n” </em> representa o número do totalizador. </p> </td> </tr><tr><td> <p>Is <em>n </em></p> </td> <td> <p>Isento - ISSQN </p> </td> <td> <p>Valores de operações Isentas do ISSQN, onde “ <em>n”</em> representa o número do totalizador. </p> </td> </tr><tr><td> <p>NS <em>n </em></p> </td> <td> <p>Não-incidência - ISSQN </p> </td> <td> <p>Valores de operações com Não Incidência do ISSQN, onde “<em>n” </em>representa o número do totalizador. </p> </td> </tr><tr><td> <p>OPNF </p> </td> <td> <p>Operações Não Fiscais </p> </td> <td> <p>Somatório dos valores acumulados nos totalizadores relativos às Operações Não Fiscais registradas no ECF. </p> </td> </tr><tr><td> <p>DT </p> </td> <td> <p>Desconto - ICMS </p> </td> <td> <p>Valores relativos a descontos incidentes sobre operações sujeitas ao ICMS </p> </td> </tr><tr><td> <p>DS </p> </td> <td> <p>Desconto - ISSQN </p> </td> <td> <p>Valores relativos a descontos incidentes sobre operações sujeitas ao ISSQN </p> </td> </tr><tr><td> <p>AT </p> </td> <td> <p>Acréscimo - ICMS </p> </td> <td> <p>Valores relativos a acréscimos incidentes sobre operações sujeitas ao ICMS </p> </td> </tr><tr><td> <p>AS </p> </td> <td> <p>Acréscimo - ISSQN </p> </td> <td> <p>Valores relativos a acréscimos incidentes sobre operações sujeitas ao ISSQN </p> </td> </tr><tr><td> <p>Can-T </p> </td> <td> <p>Cancelamento - ICMS </p> </td> <td> <p>Valores das operações sujeitas ao ICMS, canceladas. </p> </td> </tr><tr><td> <p>Can-S </p> </td> <td> <p>Cancelamento - ISSQN </p> </td> <td> <p>Valores das operações sujeitas ao ISSQN, canceladas. </p> </td> </tr></tbody></table>
+| Código | Nome do Totalizador | Conteúdo do Totalizador |
+| --- | --- | --- |
+| xxT *nnnn* | Tributado ICMS | Valores de operações tributadas pelo ICMS, onde “xx” representa o número seqüencial do totalizador cadastrado no ECF e “ *nnnn”* representa a alíquota efetiva do imposto com duas casas decimais. Exemplo: 01T1800 (totalizador 01 com alíquota de18,00% de ICMS) |
+| xxS *nnnn* | Tributado ISSQN | Valores de operações tributadas pelo ISSQN, onde “xx” representa o número seqüencial do totalizador cadastrado no ECF e “ *nnnn”* representa a alíquota efetiva do imposto com duas casas decimais. Exemplo: 02S0500 (totalizador 02 com alíquota de 5,00% de ISSQN) |
+| F *n* | Substituição Tributária - ICMS | Valores de operações sujeitas ao ICMS, tributadas por Substituição Tributária, onde “ *n”* representa o número do totalizador. |
+| I *n* | Isento - ICMS | Valores de operações Isentas do ICMS, onde “ *n”* representa o número do totalizador. |
+| N *n* | Não-incidência - ICMS | Valores de operações com Não Incidência do ICMS, onde “ *n”*representa o número do totalizador. |
+| FS *n* | Substituição Tributária - ISSQN | Valores de operações sujeitas ao ISSQN, tributadas por Substituição Tributária, onde “ *n”* representa o número do totalizador. |
+| Is *n* | Isento - ISSQN | Valores de operações Isentas do ISSQN, onde “ *n”* representa o número do totalizador. |
+| NS *n* | Não-incidência - ISSQN | Valores de operações com Não Incidência do ISSQN, onde “*n”* representa o número do totalizador. |
+| OPNF | Operações Não Fiscais | Somatório dos valores acumulados nos totalizadores relativos às Operações Não Fiscais registradas no ECF. |
+| DT | Desconto - ICMS | Valores relativos a descontos incidentes sobre operações sujeitas ao ICMS |
+| DS | Desconto - ISSQN | Valores relativos a descontos incidentes sobre operações sujeitas ao ISSQN |
+| AT | Acréscimo - ICMS | Valores relativos a acréscimos incidentes sobre operações sujeitas ao ICMS |
+| AS | Acréscimo - ISSQN | Valores relativos a acréscimos incidentes sobre operações sujeitas ao ISSQN |
+| Can-T | Cancelamento - ICMS | Valores das operações sujeitas ao ICMS, canceladas. |
+| Can-S | Cancelamento - ISSQN | Valores das operações sujeitas ao ISSQN, canceladas. |
 
 6.24. REGISTRO TIPO R04 - CUPOM FISCAL, NOTA FISCAL DE VENDA A CONSUMIDOR E BILHETE DE PASSAGEM
 
-<table><tbody><tr><td> <p> Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo</p> </td> <td> <p>"R04"</p> </td> <td> <p>03</p> </td> <td> <p>1</p> </td> <td> <p>3</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número de fabricação</p> </td> <td> <p>Nº de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>4</p> </td> <td> <p>23</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>MF adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>24</p> </td> <td> <p>24</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>25</p> </td> <td> <p>44</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Número do usuário</p> </td> <td> <p>Nº de ordem do usuário do ECF</p> </td> <td> <p>02</p> </td> <td> <p>45</p> </td> <td> <p>46</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>CCF, CVC ou CBP</p> </td> <td> <p>Nº do contador do respectivo documento emitido</p> </td> <td> <p>09</p> </td> <td> <p>47</p> </td> <td> <p>55</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>COO (Contador de Ordem de Operação)</p> </td> <td> <p>Nº do COO relativo ao respectivo documento</p> </td> <td> <p>09</p> </td> <td> <p>56</p> </td> <td> <p>64</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Data de início da emissão</p> </td> <td> <p>Data de início da emissão do documento impressa no cabeçalho do documento</p> </td> <td> <p>08</p> </td> <td> <p>65</p> </td> <td> <p>72</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Subtotal do Documento</p> </td> <td> <p>Valor total do documento, com duas casas decimais.</p> </td> <td> <p>14</p> </td> <td> <p>73</p> </td> <td> <p>86</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Desconto sobre subtotal</p> </td> <td> <p>Valor do desconto ou Percentual aplicado sobre o valor do subtotal do documento, com duas casas decimais.</p> </td> <td> <p>13</p> </td> <td> <p>87</p> </td> <td> <p>99</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Indicador do Tipo de Desconto sobre subtotal</p> </td> <td> <p>Informar “V” para valor monetário ou “P” para percentual</p> </td> <td> <p>1</p> </td> <td> <p>100</p> </td> <td> <p>100</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Acréscimo sobre subtotal</p> </td> <td> <p>Valor do acréscimo ou Percentual aplicado sobre o valor do subtotal do documento, com duas casas decimais.</p> </td> <td> <p>13</p> </td> <td> <p>101</p> </td> <td> <p>113</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Indicador do Tipo de Acréscimo sobre subtotal</p> </td> <td> <p>Informar “V” para valor monetário ou “P” para percentual</p> </td> <td> <p>1</p> </td> <td> <p>114</p> </td> <td> <p>114</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Valor Total Líquido</p> </td> <td> <p>Valor total do Cupom Fiscal após desconto/acréscimo, com duas casas decimais.</p> </td> <td> <p>14</p> </td> <td> <p>115</p> </td> <td> <p>128</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Indicador de Cancelamento</p> </td> <td> <p>Informar "S" ou "N", conforme tenha ocorrido ou não, o cancelamento do documento.</p> </td> <td> <p>01</p> </td> <td> <p>129</p> </td> <td> <p>129</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Cancelamento de Acréscimo no Subtotal</p> </td> <td> <p>Valor do cancelamento de acréscimo no subtotal</p> </td> <td> <p>13</p> </td> <td> <p>130</p> </td> <td> <p>142</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Ordem de aplicação de Desconto e Acréscimo</p> </td> <td> <p>Indicador de ordem de aplicação de desconto/acréscimo em Subtotal. ‘D’ ou ‘A’ caso tenha ocorrido primeiro desconto ou acréscimo, respectivamente</p> </td> <td> <p>01</p> </td> <td> <p>143</p> </td> <td> <p>143</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Nome do adquirente</p> </td> <td> <p>Nome do Cliente</p> </td> <td> <p>40</p> </td> <td> <p>144</p> </td> <td> <p>183</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>CPF/CNPJ do adquirente</p> </td> <td> <p>CPF ou CNPJ do adquirente</p> </td> <td> <p>14</p> </td> <td> <p>184</p> </td> <td> <p>197</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"R04"</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Nº de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número do usuário</td><td>Nº de ordem do usuário do ECF</td><td>02</td><td>45</td><td>46</td><td>N</td></tr>
+<tr><td>06</td><td>CCF, CVC ou CBP</td><td>Nº do contador do respectivo documento emitido</td><td>09</td><td>47</td><td>55</td><td>N</td></tr>
+<tr><td>07</td><td>COO (Contador de Ordem de Operação)</td><td>Nº do COO relativo ao respectivo documento</td><td>09</td><td>56</td><td>64</td><td>N</td></tr>
+<tr><td>08</td><td>Data de início da emissão</td><td>Data de início da emissão do documento impressa no cabeçalho do documento</td><td>08</td><td>65</td><td>72</td><td>D</td></tr>
+<tr><td>09</td><td>Subtotal do Documento</td><td>Valor total do documento, com duas casas decimais.</td><td>14</td><td>73</td><td>86</td><td>N</td></tr>
+<tr><td>10</td><td>Desconto sobre subtotal</td><td>Valor do desconto ou Percentual aplicado sobre o valor do subtotal do documento, com duas casas decimais.</td><td>13</td><td>87</td><td>99</td><td>N</td></tr>
+<tr><td>11</td><td>Indicador do Tipo de Desconto sobre subtotal</td><td>Informar “V” para valor monetário ou “P” para percentual</td><td>1</td><td>100</td><td>100</td><td>X</td></tr>
+<tr><td>12</td><td>Acréscimo sobre subtotal</td><td>Valor do acréscimo ou Percentual aplicado sobre o valor do subtotal do documento, com duas casas decimais.</td><td>13</td><td>101</td><td>113</td><td>N</td></tr>
+<tr><td>13</td><td>Indicador do Tipo de Acréscimo sobre subtotal</td><td>Informar “V” para valor monetário ou “P” para percentual</td><td>1</td><td>114</td><td>114</td><td>X</td></tr>
+<tr><td>14</td><td>Valor Total Líquido</td><td>Valor total do Cupom Fiscal após desconto/acréscimo, com duas casas decimais.</td><td>14</td><td>115</td><td>128</td><td>N</td></tr>
+<tr><td>15</td><td>Indicador de Cancelamento</td><td>Informar "S" ou "N", conforme tenha ocorrido ou não, o cancelamento do documento.</td><td>01</td><td>129</td><td>129</td><td>X</td></tr>
+<tr><td>16</td><td>Cancelamento de Acréscimo no Subtotal</td><td>Valor do cancelamento de acréscimo no subtotal</td><td>13</td><td>130</td><td>142</td><td>N</td></tr>
+<tr><td>17</td><td>Ordem de aplicação de Desconto e Acréscimo</td><td>Indicador de ordem de aplicação de desconto/acréscimo em Subtotal. ‘D’ ou ‘A’ caso tenha ocorrido primeiro desconto ou acréscimo, respectivamente</td><td>01</td><td>143</td><td>143</td><td>X</td></tr>
+<tr><td>18</td><td>Nome do adquirente</td><td>Nome do Cliente</td><td>40</td><td>144</td><td>183</td><td>X</td></tr>
+<tr><td>19</td><td>CPF/CNPJ do adquirente</td><td>CPF ou CNPJ do adquirente</td><td>14</td><td>184</td><td>197</td><td>N</td></tr>
+</table>
 
 6.24.1. Observações:
 
@@ -2563,7 +3139,34 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.25. REGISTRO TIPO R05 - DETALHE DO CUPOM FISCAL, DA NOTA FISCAL DE VENDA A CONSUMIDOR OU DO BILHETE DE PASSAGEM
 
-<table><tbody><tr><td> <p> Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo</p> </td> <td> <p>"R05"</p> </td> <td> <p>03</p> </td> <td> <p>01</p> </td> <td> <p>03</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número de fabricação</p> </td> <td> <p>Número de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>04</p> </td> <td> <p>23</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>MF adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>24</p> </td> <td> <p>24</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>25</p> </td> <td> <p>44</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Número do usuário</p> </td> <td> <p>Número de ordem do usuário do ECF</p> </td> <td> <p>02</p> </td> <td> <p>45</p> </td> <td> <p>46</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>COO (Contador de Ordem de Operação)</p> </td> <td> <p>Número do COO relativo ao respectivo documento</p> </td> <td> <p>09</p> </td> <td> <p>47</p> </td> <td> <p>55</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>CCF, CVC ou CBP</p> </td> <td> <p>Número do contador do respectivo documento emitido</p> </td> <td> <p>09</p> </td> <td> <p>56</p> </td> <td> <p>64</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Número do item</p> </td> <td> <p>Número do item registrado no documento</p> </td> <td> <p>03</p> </td> <td> <p>65</p> </td> <td> <p>67</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Código do Produto ou Serviço</p> </td> <td> <p>Código do produto ou serviço registrado no documento.</p> </td> <td> <p>14</p> </td> <td> <p>68</p> </td> <td> <p>81</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Descrição</p> </td> <td> <p>Descrição do produto ou serviço constante no Cupom Fiscal</p> </td> <td> <p>100</p> </td> <td> <p>82</p> </td> <td> <p>181</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Quantidade</p> </td> <td> <p>Quantidade comercializada, sem a separação das casas decimais</p> </td> <td> <p>07</p> </td> <td> <p>182</p> </td> <td> <p>188</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Unidade</p> </td> <td> <p>Unidade de medida</p> </td> <td> <p>03</p> </td> <td> <p>189</p> </td> <td> <p>191</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Valor unitário</p> </td> <td> <p>Valor unitário do produto ou serviço, sem a separação das casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>192</p> </td> <td> <p>199</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Desconto sobre item</p> </td> <td> <p>Valor do desconto incidente sobre o valor do item, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>200</p> </td> <td> <p>207</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Acréscimo sobre item</p> </td> <td> <p>Valor do acréscimo incidente sobre o valor do item, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>208</p> </td> <td> <p>215</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Valor total líquido</p> </td> <td> <p>Valor total líquido do item, com duas casas decimais.</p> </td> <td> <p>14</p> </td> <td> <p>216</p> </td> <td> <p>229</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Totalizador parcial</p> </td> <td> <p>Código do totalizador relativo ao produto ou serviço conforme tabela abaixo.</p> </td> <td> <p>07</p> </td> <td> <p>230</p> </td> <td> <p>236</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Indicador de cancelamento</p> </td> <td> <p>Informar "S" ou "N", conforme tenha ocorrido ou não, o cancelamento total do item no documento. Informar "P" quando ocorrer o cancelamento parcial do item.</p> </td> <td> <p>01</p> </td> <td> <p>237</p> </td> <td> <p>237</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Quantidade cancelada</p> </td> <td> <p>Quantidade cancelada, no caso de cancelamento parcial de item, sem a separação das casas decimais.</p> </td> <td> <p>07</p> </td> <td> <p>238</p> </td> <td> <p>244</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Valor cancelado</p> </td> <td> <p>Valor cancelado, no caso de cancelamento parcial de item.</p> </td> <td> <p>13</p> </td> <td> <p>245</p> </td> <td> <p>257</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Cancelamento de acréscimo no item</p> </td> <td> <p>Valor do cancelamento de acréscimo no item</p> </td> <td> <p>13</p> </td> <td> <p>258</p> </td> <td> <p>270</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Indicador de Arredondamento ou Truncamento (IAT)</p> </td> <td> <p>Indicador de Arredondamento ou Truncamento relativo à regra de cálculo do valor total líquido do item, sendo “T” para truncamento ou “A” para arredondamento</p> </td> <td> <p>01</p> </td> <td> <p>271</p> </td> <td> <p>271</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Indicador de Produção Própria ou de Terceiro (IPPT)</p> </td> <td> <p>Indicador de Produção Própria ou de Terceiro relativo à mercadoria, sendo “P” para mercadoria de produção própria ou “T” para mercadoria produzida por terceiros</p> </td> <td> <p>01</p> </td> <td> <p>272</p> </td> <td> <p>272</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Casas decimais da quantidade</p> </td> <td> <p>Parâmetro de número de casas decimais da quantidade</p> </td> <td> <p>01</p> </td> <td> <p>273</p> </td> <td> <p>273</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Casas decimais de valor unitário</p> </td> <td> <p>Parâmetro de número de casas decimais de valor unitário</p> </td> <td> <p>01</p> </td> <td> <p>274</p> </td> <td> <p>274</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"R05"</td><td>03</td><td>01</td><td>03</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Número de fabricação do ECF</td><td>20</td><td>04</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número do usuário</td><td>Número de ordem do usuário do ECF</td><td>02</td><td>45</td><td>46</td><td>N</td></tr>
+<tr><td>06</td><td>COO (Contador de Ordem de Operação)</td><td>Número do COO relativo ao respectivo documento</td><td>09</td><td>47</td><td>55</td><td>N</td></tr>
+<tr><td>07</td><td>CCF, CVC ou CBP</td><td>Número do contador do respectivo documento emitido</td><td>09</td><td>56</td><td>64</td><td>N</td></tr>
+<tr><td>08</td><td>Número do item</td><td>Número do item registrado no documento</td><td>03</td><td>65</td><td>67</td><td>N</td></tr>
+<tr><td>09</td><td>Código do Produto ou Serviço</td><td>Código do produto ou serviço registrado no documento.</td><td>14</td><td>68</td><td>81</td><td>X</td></tr>
+<tr><td>10</td><td>Descrição</td><td>Descrição do produto ou serviço constante no Cupom Fiscal</td><td>100</td><td>82</td><td>181</td><td>X</td></tr>
+<tr><td>11</td><td>Quantidade</td><td>Quantidade comercializada, sem a separação das casas decimais</td><td>07</td><td>182</td><td>188</td><td>N</td></tr>
+<tr><td>12</td><td>Unidade</td><td>Unidade de medida</td><td>03</td><td>189</td><td>191</td><td>X</td></tr>
+<tr><td>13</td><td>Valor unitário</td><td>Valor unitário do produto ou serviço, sem a separação das casas decimais.</td><td>08</td><td>192</td><td>199</td><td>N</td></tr>
+<tr><td>14</td><td>Desconto sobre item</td><td>Valor do desconto incidente sobre o valor do item, com duas casas decimais.</td><td>08</td><td>200</td><td>207</td><td>N</td></tr>
+<tr><td>15</td><td>Acréscimo sobre item</td><td>Valor do acréscimo incidente sobre o valor do item, com duas casas decimais.</td><td>08</td><td>208</td><td>215</td><td>N</td></tr>
+<tr><td>16</td><td>Valor total líquido</td><td>Valor total líquido do item, com duas casas decimais.</td><td>14</td><td>216</td><td>229</td><td>N</td></tr>
+<tr><td>17</td><td>Totalizador parcial</td><td>Código do totalizador relativo ao produto ou serviço conforme tabela abaixo.</td><td>07</td><td>230</td><td>236</td><td>X</td></tr>
+<tr><td>18</td><td>Indicador de cancelamento</td><td>Informar "S" ou "N", conforme tenha ocorrido ou não, o cancelamento total do item no documento. Informar "P" quando ocorrer o cancelamento parcial do item.</td><td>01</td><td>237</td><td>237</td><td>X</td></tr>
+<tr><td>19</td><td>Quantidade cancelada</td><td>Quantidade cancelada, no caso de cancelamento parcial de item, sem a separação das casas decimais.</td><td>07</td><td>238</td><td>244</td><td>N</td></tr>
+<tr><td>20</td><td>Valor cancelado</td><td>Valor cancelado, no caso de cancelamento parcial de item.</td><td>13</td><td>245</td><td>257</td><td>N</td></tr>
+<tr><td>21</td><td>Cancelamento de acréscimo no item</td><td>Valor do cancelamento de acréscimo no item</td><td>13</td><td>258</td><td>270</td><td>N</td></tr>
+<tr><td>22</td><td>Indicador de Arredondamento ou Truncamento (IAT)</td><td>Indicador de Arredondamento ou Truncamento relativo à regra de cálculo do valor total líquido do item, sendo “T” para truncamento ou “A” para arredondamento</td><td>01</td><td>271</td><td>271</td><td>X</td></tr>
+<tr><td>23</td><td>Indicador de Produção Própria ou de Terceiro (IPPT)</td><td>Indicador de Produção Própria ou de Terceiro relativo à mercadoria, sendo “P” para mercadoria de produção própria ou “T” para mercadoria produzida por terceiros</td><td>01</td><td>272</td><td>272</td><td>X</td></tr>
+<tr><td>24</td><td>Casas decimais da quantidade</td><td>Parâmetro de número de casas decimais da quantidade</td><td>01</td><td>273</td><td>273</td><td>N</td></tr>
+<tr><td>25</td><td>Casas decimais de valor unitário</td><td>Parâmetro de número de casas decimais de valor unitário</td><td>01</td><td>274</td><td>274</td><td>N</td></tr>
+</table>
 
 6.25.1. Observações:
 
@@ -2583,7 +3186,21 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.26. REGISTRO TIPO R06 - DEMAIS DOCUMENTOS EMITIDOS PELO ECF
 
-<table><tbody><tr><td> <p>  Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo</p> </td> <td> <p>“R06”</p> </td> <td> <p>03</p> </td> <td> <p>1</p> </td> <td> <p>3</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número de fabricação</p> </td> <td> <p>Número de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>4</p> </td> <td> <p>23</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>MF Adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>24</p> </td> <td> <p>24</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>25</p> </td> <td> <p>44</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Número do usuário</p> </td> <td> <p>Número de ordem do usuário do ECF</p> </td> <td> <p>02</p> </td> <td> <p>45</p> </td> <td> <p>46</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>COO</p> </td> <td> <p>Número do COO (Contador de Ordem de Operação) relativo ao respectivo documento</p> </td> <td> <p>09</p> </td> <td> <p>47</p> </td> <td> <p>55</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>GNF</p> </td> <td> <p>Número do GNF (Contador Geral de Operação Não Fiscal) relativo ao respectivo documento, quando houver</p> </td> <td> <p>06</p> </td> <td> <p>56</p> </td> <td> <p>61</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>GRG</p> </td> <td> <p>Número do GRG (Contador Geral de Relatório Gerencial) relativo ao respectivo documento (vide item 6.26.1.2)</p> </td> <td> <p>06</p> </td> <td> <p>62</p> </td> <td> <p>67</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>CDC</p> </td> <td> <p>Número do CDC (Contador de Comprovante de Crédito ou Débito) relativo ao respectivo documento (vide item 6.26.1.3)</p> </td> <td> <p>04</p> </td> <td> <p>68</p> </td> <td> <p>71</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Denominação</p> </td> <td> <p>Símbolo referente à denominação do documento fiscal, conforme tabela abaixo</p> </td> <td> <p>02</p> </td> <td> <p>72</p> </td> <td> <p>73</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Data final de emissão</p> </td> <td> <p>Data final de emissão (impressa no rodapé do documento)</p> </td> <td> <p>08</p> </td> <td> <p>74</p> </td> <td> <p>81</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Hora final de emissão</p> </td> <td> <p>Hora final de emissão (impressa no rodapé do documento)</p> </td> <td> <p>06</p> </td> <td> <p>82</p> </td> <td> <p>87</p> </td> <td> <p>H</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>“R06”</td><td>03</td><td>1</td><td>3</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Número de fabricação do ECF</td><td>20</td><td>4</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF Adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número do usuário</td><td>Número de ordem do usuário do ECF</td><td>02</td><td>45</td><td>46</td><td>N</td></tr>
+<tr><td>06</td><td>COO</td><td>Número do COO (Contador de Ordem de Operação) relativo ao respectivo documento</td><td>09</td><td>47</td><td>55</td><td>N</td></tr>
+<tr><td>07</td><td>GNF</td><td>Número do GNF (Contador Geral de Operação Não Fiscal) relativo ao respectivo documento, quando houver</td><td>06</td><td>56</td><td>61</td><td>N</td></tr>
+<tr><td>08</td><td>GRG</td><td>Número do GRG (Contador Geral de Relatório Gerencial) relativo ao respectivo documento (vide item 6.26.1.2)</td><td>06</td><td>62</td><td>67</td><td>N</td></tr>
+<tr><td>09</td><td>CDC</td><td>Número do CDC (Contador de Comprovante de Crédito ou Débito) relativo ao respectivo documento (vide item 6.26.1.3)</td><td>04</td><td>68</td><td>71</td><td>N</td></tr>
+<tr><td>10</td><td>Denominação</td><td>Símbolo referente à denominação do documento fiscal, conforme tabela abaixo</td><td>02</td><td>72</td><td>73</td><td>X</td></tr>
+<tr><td>11</td><td>Data final de emissão</td><td>Data final de emissão (impressa no rodapé do documento)</td><td>08</td><td>74</td><td>81</td><td>D</td></tr>
+<tr><td>12</td><td>Hora final de emissão</td><td>Hora final de emissão (impressa no rodapé do documento)</td><td>06</td><td>82</td><td>87</td><td>H</td></tr>
+</table>
 
 6.26.1. Observações:
 
@@ -2595,11 +3212,32 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.26.1.4. Campo 10 - Tabela de símbolos dos demais documentos emitidos pelo ECF:
 
-<table><tbody><tr><td> <p>Documento </p> </td> <td> <p>Símbolo </p> </td> </tr><tr><td> <p>Conferência de Mesa </p> </td> <td> <p>CM </p> </td> </tr><tr><td> <p>Registro de Venda </p> </td> <td> <p>RV </p> </td> </tr><tr><td> <p>Comprovante de Crédito ou Débito </p> </td> <td> <p>CC </p> </td> </tr><tr><td> <p>Comprovante Não-Fiscal </p> </td> <td> <p>CN </p> </td> </tr><tr><td> <p>Comprovante Não-Fiscal Cancelamento </p> </td> <td> <p>NC </p> </td> </tr><tr><td> <p>Relatório Gerencial </p> </td> <td> <p>RG </p> </td> </tr></tbody></table>
+| Documento | Símbolo |
+| --- | --- |
+| Conferência de Mesa | CM |
+| Registro de Venda | RV |
+| Comprovante de Crédito ou Débito | CC |
+| Comprovante Não-Fiscal | CN |
+| Comprovante Não-Fiscal Cancelamento | NC |
+| Relatório Gerencial | RG |
 
 6.27. REGISTRO TIPO R07 - DETALHE DO CUPOM FISCAL E DO DOCUMENTO NÃO FISCAL - MEIO DE PAGAMENTO
 
-<table><tbody><tr><td> <p> Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo</p> </td> <td> <p>"R07"</p> </td> <td> <p>03</p> </td> <td> <p>01</p> </td> <td> <p>03</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número de fabricação</p> </td> <td> <p>Número de fabricação do ECF</p> </td> <td> <p>20</p> </td> <td> <p>04</p> </td> <td> <p>23</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>MF adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>24</p> </td> <td> <p>24</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>25</p> </td> <td> <p>44</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Número do usuário</p> </td> <td> <p>Número de ordem do usuário do ECF</p> </td> <td> <p>02</p> </td> <td> <p>45</p> </td> <td> <p>46</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>COO</p> </td> <td> <p>Número do COO (Contador de Ordem de Operação) relativo ao respectivo Cupom Fiscal ou Comprovante Não Fiscal</p> </td> <td> <p>09</p> </td> <td> <p>47</p> </td> <td> <p>55</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>CCF</p> </td> <td> <p>Número do Contador de Cupom Fiscal relativo ao respectivo Cupom Fiscal emitido</p> </td> <td> <p>09</p> </td> <td> <p>56</p> </td> <td> <p>64</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>GNF</p> </td> <td> <p>Número do Contador Geral Não Fiscal relativo ao respectivo Comprovante Não Fiscal emitido</p> </td> <td> <p>06</p> </td> <td> <p>65</p> </td> <td> <p>70</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Meio de pagamento</p> </td> <td> <p>Descrição do totalizador parcial de meio de pagamento</p> </td> <td> <p>15</p> </td> <td> <p>71</p> </td> <td> <p>85</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Valor pago</p> </td> <td> <p>Valor do pagamento efetuado, com duas casas decimais</p> </td> <td> <p>13</p> </td> <td> <p>86</p> </td> <td> <p>98</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Indicador de estorno</p> </td> <td> <p>Informar "S" ou "N", conforme tenha ocorrido ou não, o estorno do pagamento, ou “P” para estorno parcial do pagamento</p> </td> <td> <p>01</p> </td> <td> <p>99</p> </td> <td> <p>99</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Valor estornado</p> </td> <td> <p>Valor do estorno efetuado, com duas casas decimais</p> </td> <td> <p>13</p> </td> <td> <p>100</p> </td> <td> <p>112</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"R07"</td><td>03</td><td>01</td><td>03</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Número de fabricação do ECF</td><td>20</td><td>04</td><td>23</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>24</td><td>24</td><td>X</td></tr>
+<tr><td>04</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>25</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Número do usuário</td><td>Número de ordem do usuário do ECF</td><td>02</td><td>45</td><td>46</td><td>N</td></tr>
+<tr><td>06</td><td>COO</td><td>Número do COO (Contador de Ordem de Operação) relativo ao respectivo Cupom Fiscal ou Comprovante Não Fiscal</td><td>09</td><td>47</td><td>55</td><td>N</td></tr>
+<tr><td>07</td><td>CCF</td><td>Número do Contador de Cupom Fiscal relativo ao respectivo Cupom Fiscal emitido</td><td>09</td><td>56</td><td>64</td><td>N</td></tr>
+<tr><td>08</td><td>GNF</td><td>Número do Contador Geral Não Fiscal relativo ao respectivo Comprovante Não Fiscal emitido</td><td>06</td><td>65</td><td>70</td><td>N</td></tr>
+<tr><td>09</td><td>Meio de pagamento</td><td>Descrição do totalizador parcial de meio de pagamento</td><td>15</td><td>71</td><td>85</td><td>X</td></tr>
+<tr><td>10</td><td>Valor pago</td><td>Valor do pagamento efetuado, com duas casas decimais</td><td>13</td><td>86</td><td>98</td><td>N</td></tr>
+<tr><td>11</td><td>Indicador de estorno</td><td>Informar "S" ou "N", conforme tenha ocorrido ou não, o estorno do pagamento, ou “P” para estorno parcial do pagamento</td><td>01</td><td>99</td><td>99</td><td>X</td></tr>
+<tr><td>12</td><td>Valor estornado</td><td>Valor do estorno efetuado, com duas casas decimais</td><td>13</td><td>100</td><td>112</td><td>N</td></tr>
+</table>
 
 6.27.1. Observações:
 
@@ -2607,7 +3245,27 @@ Legenda: *N1* = Titulo do documento atribuído pelo usuário conforme sua finali
 
 6.28. REGISTRO TIPO J1 - NOTA FISCAL EMITIDA PELO PAF E NOTA FISCAL EMITIDA MANUALMENTE
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo</p> </td> <td> <p>“J1”</p> </td> <td> <p>2</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ do emissor</p> </td> <td> <p>CNPJ do emissor do Documento Fiscal</p> </td> <td> <p>14</p> </td> <td> <p>03</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Data de emissão do documento fiscal</p> </td> <td> <p>Data de emissão do documento fiscal</p> </td> <td> <p>08</p> </td> <td> <p>17</p> </td> <td> <p>24</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Subtotal do Documento</p> </td> <td> <p>Valor total do documento, com duas casas decimais.</p> </td> <td> <p>14</p> </td> <td> <p>25</p> </td> <td> <p>38</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Desconto sobre subtotal</p> </td> <td> <p>Valor do desconto ou Percentual aplicado sobre o valor do subtotal do documento, com duas casas decimais.</p> </td> <td> <p>13</p> </td> <td> <p>39</p> </td> <td> <p>51</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Indicador do Tipo de Desconto sobre subtotal</p> </td> <td> <p>Informar “V” para valor monetário ou “P” para percentual</p> </td> <td> <p>1</p> </td> <td> <p>52</p> </td> <td> <p>52</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Acréscimo sobre subtotal</p> </td> <td> <p>Valor do acréscimo ou Percentual aplicado sobre o valor do subtotal do documento, com duas casas decimais.</p> </td> <td> <p>13</p> </td> <td> <p>53</p> </td> <td> <p>65</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Indicador do Tipo de Acréscimo sobre subtotal</p> </td> <td> <p>Informar “V” para valor monetário ou “P” para percentual</p> </td> <td> <p>1</p> </td> <td> <p>66</p> </td> <td> <p>66</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Valor Total Líquido</p> </td> <td> <p>Valor total do Cupom Fiscal após desconto/acréscimo, com duas casas decimais.</p> </td> <td> <p>14</p> </td> <td> <p>67</p> </td> <td> <p>80</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Indicador de Cancelamento</p> </td> <td> <p>Informar "S" ou "N", conforme tenha ocorrido ou não, o cancelamento do documento.</p> </td> <td> <p>01</p> </td> <td> <p>81</p> </td> <td> <p>81</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Cancelamento de Acréscimo no Subtotal</p> </td> <td> <p>Valor do cancelamento de acréscimo no subtotal</p> </td> <td> <p>13</p> </td> <td> <p>82</p> </td> <td> <p>94</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Ordem de aplicação de Desconto e Acréscimo</p> </td> <td> <p>Indicador de ordem de aplicação de desconto/acréscimo em Subtotal. ‘D’ ou ‘A’ caso tenha ocorrido primeiro desconto ou acréscimo, respectivamente</p> </td> <td> <p>01</p> </td> <td> <p>95</p> </td> <td> <p>95</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Nome do adquirente</p> </td> <td> <p>Nome do Cliente</p> </td> <td> <p>40</p> </td> <td> <p>96</p> </td> <td> <p>135</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>CPF/CNPJ do adquirente</p> </td> <td> <p>CPF ou CNPJ do adquirente</p> </td> <td> <p>14</p> </td> <td> <p>136</p> </td> <td> <p>149</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Número da Nota Fiscal</p> </td> <td> <p>Número da Nota Fiscal, manual ou eletrônica</p> </td> <td> <p>10</p> </td> <td> <p>150</p> </td> <td> <p>159</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Série da Nota Fiscal</p> </td> <td> <p>Série da Nota Fiscal, manual ou eletrônica</p> </td> <td> <p>3</p> </td> <td> <p>160</p> </td> <td> <p>162</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Chave de Acesso da NF-e ou NFC-e</p> </td> <td> <p>Chave de Acesso da Nota Fiscal Eletrônica</p> </td> <td> <p>44</p> </td> <td> <p>163</p> </td> <td> <p>206</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Tipo de Documento</p> </td> <td> <p>Tipo de documento emitido (Nota Fiscal manual, Nota Fiscal modelo 55 – NF-e, Nota Fiscal modelo 65 – NFC-e)</p> </td> <td> <p>1</p> </td> <td> <p>207</p> </td> <td> <p>207</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>“J1”</td><td>2</td><td>01</td><td>02</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ do emissor</td><td>CNPJ do emissor do Documento Fiscal</td><td>14</td><td>03</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Data de emissão do documento fiscal</td><td>Data de emissão do documento fiscal</td><td>08</td><td>17</td><td>24</td><td>D</td></tr>
+<tr><td>04</td><td>Subtotal do Documento</td><td>Valor total do documento, com duas casas decimais.</td><td>14</td><td>25</td><td>38</td><td>N</td></tr>
+<tr><td>05</td><td>Desconto sobre subtotal</td><td>Valor do desconto ou Percentual aplicado sobre o valor do subtotal do documento, com duas casas decimais.</td><td>13</td><td>39</td><td>51</td><td>N</td></tr>
+<tr><td>06</td><td>Indicador do Tipo de Desconto sobre subtotal</td><td>Informar “V” para valor monetário ou “P” para percentual</td><td>1</td><td>52</td><td>52</td><td>X</td></tr>
+<tr><td>07</td><td>Acréscimo sobre subtotal</td><td>Valor do acréscimo ou Percentual aplicado sobre o valor do subtotal do documento, com duas casas decimais.</td><td>13</td><td>53</td><td>65</td><td>N</td></tr>
+<tr><td>08</td><td>Indicador do Tipo de Acréscimo sobre subtotal</td><td>Informar “V” para valor monetário ou “P” para percentual</td><td>1</td><td>66</td><td>66</td><td>X</td></tr>
+<tr><td>09</td><td>Valor Total Líquido</td><td>Valor total do Cupom Fiscal após desconto/acréscimo, com duas casas decimais.</td><td>14</td><td>67</td><td>80</td><td>N</td></tr>
+<tr><td>10</td><td>Indicador de Cancelamento</td><td>Informar "S" ou "N", conforme tenha ocorrido ou não, o cancelamento do documento.</td><td>01</td><td>81</td><td>81</td><td>X</td></tr>
+<tr><td>11</td><td>Cancelamento de Acréscimo no Subtotal</td><td>Valor do cancelamento de acréscimo no subtotal</td><td>13</td><td>82</td><td>94</td><td>N</td></tr>
+<tr><td>12</td><td>Ordem de aplicação de Desconto e Acréscimo</td><td>Indicador de ordem de aplicação de desconto/acréscimo em Subtotal. ‘D’ ou ‘A’ caso tenha ocorrido primeiro desconto ou acréscimo, respectivamente</td><td>01</td><td>95</td><td>95</td><td>X</td></tr>
+<tr><td>13</td><td>Nome do adquirente</td><td>Nome do Cliente</td><td>40</td><td>96</td><td>135</td><td>X</td></tr>
+<tr><td>14</td><td>CPF/CNPJ do adquirente</td><td>CPF ou CNPJ do adquirente</td><td>14</td><td>136</td><td>149</td><td>N</td></tr>
+<tr><td>15</td><td>Número da Nota Fiscal</td><td>Número da Nota Fiscal, manual ou eletrônica</td><td>10</td><td>150</td><td>159</td><td>N</td></tr>
+<tr><td>16</td><td>Série da Nota Fiscal</td><td>Série da Nota Fiscal, manual ou eletrônica</td><td>3</td><td>160</td><td>162</td><td>X</td></tr>
+<tr><td>17</td><td>Chave de Acesso da NF-e ou NFC-e</td><td>Chave de Acesso da Nota Fiscal Eletrônica</td><td>44</td><td>163</td><td>206</td><td>N</td></tr>
+<tr><td>18</td><td>Tipo de Documento</td><td>Tipo de documento emitido (Nota Fiscal manual, Nota Fiscal modelo 55 – NF-e, Nota Fiscal modelo 65 – NFC-e)</td><td>1</td><td>207</td><td>207</td><td>N</td></tr>
+</table>
 
 6.28.1. Observações:
 
@@ -2631,7 +3289,28 @@ Código Tipo de Documento Fiscal
 
 6.29. REGISTRO TIPO J2 – DETALHES DA NOTA FISCAL EMITIDA PELO PAF E NOTA FISCAL EMITIDA MANUALMENTE
 
-<table><tbody><tr><td> <p>Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo</p> </td> <td> <p>"J2"</p> </td> <td> <p>02</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>CNPJ do emissor</p> </td> <td> <p>CNPJ do emissor do Documento Fiscal</p> </td> <td> <p>14</p> </td> <td> <p>03</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Data de emissão do documento fiscal</p> </td> <td> <p>Data de emissão do documento fiscal</p> </td> <td> <p>08</p> </td> <td> <p>17</p> </td> <td> <p>24</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Número do item</p> </td> <td> <p>Número do item registrado no documento</p> </td> <td> <p>03</p> </td> <td> <p>25</p> </td> <td> <p>27</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Código do Produto ou Serviço</p> </td> <td> <p>Código do produto ou serviço registrado no documento.</p> </td> <td> <p>14</p> </td> <td> <p>28</p> </td> <td> <p>41</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Descrição</p> </td> <td> <p>Descrição do produto ou serviço constante no Cupom Fiscal</p> </td> <td> <p>100</p> </td> <td> <p>42</p> </td> <td> <p>141</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Quantidade</p> </td> <td> <p>Quantidade comercializada, sem a separação das casas decimais</p> </td> <td> <p>07</p> </td> <td> <p>142</p> </td> <td> <p>148</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>Unidade</p> </td> <td> <p>Unidade de medida</p> </td> <td> <p>03</p> </td> <td> <p>149</p> </td> <td> <p>151</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>Valor unitário</p> </td> <td> <p>Valor unitário do produto ou serviço, sem a separação das casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>152</p> </td> <td> <p>159</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Desconto sobre item</p> </td> <td> <p>Valor do desconto incidente sobre o valor do item, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>160</p> </td> <td> <p>167</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Acréscimo sobre item</p> </td> <td> <p>Valor do acréscimo incidente sobre o valor do item, com duas casas decimais.</p> </td> <td> <p>08</p> </td> <td> <p>168</p> </td> <td> <p>175</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Valor total líquido</p> </td> <td> <p>Valor total líquido do item, com duas casas decimais.</p> </td> <td> <p>14</p> </td> <td> <p>176</p> </td> <td> <p>189</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Totalizador parcial</p> </td> <td> <p>Código do totalizador relativo ao produto ou serviço conforme tabela abaixo.</p> </td> <td> <p>07</p> </td> <td> <p>190</p> </td> <td> <p>196</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Casas decimais da quantidade</p> </td> <td> <p>Parâmetro de número de casas decimais da quantidade</p> </td> <td> <p>01</p> </td> <td> <p>197</p> </td> <td> <p>197</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Casas decimais de valor unitário</p> </td> <td> <p>Parâmetro de número de casas decimais de valor unitário</p> </td> <td> <p>01</p> </td> <td> <p>198</p> </td> <td> <p>198</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Número da Nota Fiscal</p> </td> <td> <p>Número da Nota Fiscal, manual ou eletrônica</p> </td> <td> <p>10</p> </td> <td> <p>199</p> </td> <td> <p>208</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Série da Nota Fiscal</p> </td> <td> <p>Série da Nota Fiscal, manual ou eletrônica</p> </td> <td> <p>3</p> </td> <td> <p>209</p> </td> <td> <p>211</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Chave de Acesso da NF-e ou NFC-e</p> </td> <td> <p>Chave de Acesso da Nota Fiscal Eletrônica</p> </td> <td> <p>44</p> </td> <td> <p>212</p> </td> <td> <p>255</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Tipo de Documento</p> </td> <td> <p>Tipo de documento emitido (Nota Fiscal manual, Nota Fiscal modelo 55 – NF-e, Nota Fiscal modelo 65 – NFC-e)</p> </td> <td> <p>1</p> </td> <td> <p>256</p> </td> <td> <p>256</p> </td> <td> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>"J2"</td><td>02</td><td>01</td><td>02</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ do emissor</td><td>CNPJ do emissor do Documento Fiscal</td><td>14</td><td>03</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Data de emissão do documento fiscal</td><td>Data de emissão do documento fiscal</td><td>08</td><td>17</td><td>24</td><td>D</td></tr>
+<tr><td>04</td><td>Número do item</td><td>Número do item registrado no documento</td><td>03</td><td>25</td><td>27</td><td>N</td></tr>
+<tr><td>05</td><td>Código do Produto ou Serviço</td><td>Código do produto ou serviço registrado no documento.</td><td>14</td><td>28</td><td>41</td><td>X</td></tr>
+<tr><td>06</td><td>Descrição</td><td>Descrição do produto ou serviço constante no Cupom Fiscal</td><td>100</td><td>42</td><td>141</td><td>X</td></tr>
+<tr><td>07</td><td>Quantidade</td><td>Quantidade comercializada, sem a separação das casas decimais</td><td>07</td><td>142</td><td>148</td><td>N</td></tr>
+<tr><td>08</td><td>Unidade</td><td>Unidade de medida</td><td>03</td><td>149</td><td>151</td><td>X</td></tr>
+<tr><td>09</td><td>Valor unitário</td><td>Valor unitário do produto ou serviço, sem a separação das casas decimais.</td><td>08</td><td>152</td><td>159</td><td>N</td></tr>
+<tr><td>10</td><td>Desconto sobre item</td><td>Valor do desconto incidente sobre o valor do item, com duas casas decimais.</td><td>08</td><td>160</td><td>167</td><td>N</td></tr>
+<tr><td>11</td><td>Acréscimo sobre item</td><td>Valor do acréscimo incidente sobre o valor do item, com duas casas decimais.</td><td>08</td><td>168</td><td>175</td><td>N</td></tr>
+<tr><td>12</td><td>Valor total líquido</td><td>Valor total líquido do item, com duas casas decimais.</td><td>14</td><td>176</td><td>189</td><td>N</td></tr>
+<tr><td>13</td><td>Totalizador parcial</td><td>Código do totalizador relativo ao produto ou serviço conforme tabela abaixo.</td><td>07</td><td>190</td><td>196</td><td>X</td></tr>
+<tr><td>14</td><td>Casas decimais da quantidade</td><td>Parâmetro de número de casas decimais da quantidade</td><td>01</td><td>197</td><td>197</td><td>N</td></tr>
+<tr><td>15</td><td>Casas decimais de valor unitário</td><td>Parâmetro de número de casas decimais de valor unitário</td><td>01</td><td>198</td><td>198</td><td>N</td></tr>
+<tr><td>16</td><td>Número da Nota Fiscal</td><td>Número da Nota Fiscal, manual ou eletrônica</td><td>10</td><td>199</td><td>208</td><td>N</td></tr>
+<tr><td>17</td><td>Série da Nota Fiscal</td><td>Série da Nota Fiscal, manual ou eletrônica</td><td>3</td><td>209</td><td>211</td><td>X</td></tr>
+<tr><td>18</td><td>Chave de Acesso da NF-e ou NFC-e</td><td>Chave de Acesso da Nota Fiscal Eletrônica</td><td>44</td><td>212</td><td>255</td><td>N</td></tr>
+<tr><td>19</td><td>Tipo de Documento</td><td>Tipo de documento emitido (Nota Fiscal manual, Nota Fiscal modelo 55 – NF-e, Nota Fiscal modelo 65 – NFC-e)</td><td>1</td><td>256</td><td>256</td><td>N</td></tr>
+</table>
 
 6.29.1. Observações:
 
@@ -2661,7 +3340,11 @@ Código Tipo de Documento Fiscal
 
 6.30. REGISTRO TIPO EAD - ASSINATURA DIGITAL
 
-<table><tbody><tr><td> <p> Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo do registro</p> </td> <td> <p>"EAD"</p> </td> <td> <p>03</p> </td> <td> <p>01</p> </td> <td> <p>03</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Assinatura Digital</p> </td> <td> <p>Assinatura do Hash</p> </td> <td> <p>256</p> </td> <td> <p>04</p> </td> <td> <p>259</p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo do registro</td><td>"EAD"</td><td>03</td><td>01</td><td>03</td><td>X</td></tr>
+<tr><td>02</td><td>Assinatura Digital</td><td>Assinatura do Hash</td><td>256</td><td>04</td><td>259</td><td>X</td></tr>
+</table>
 
 6.30.1. Observações:
 
@@ -2721,7 +3404,14 @@ Código Tipo de Documento Fiscal
 
 6.1 - O arquivo deverá ser composto pelos seguintes conjuntos de registros, na sequência indicada e classificados em ordem ascendente de acordo com o campo de classificação abaixo:
 
-<table><tbody><tr><td> <p>Tipo de Registro </p> </td> <td> <p>Nome do Registro </p> </td> <td> <p>Denominação dos Campos de Classificação </p> </td> <td> <p>A/D* </p> </td> </tr><tr><td> <p>V1</p> </td> <td> <p>Identificação do usuário do PAF-ECF</p> </td> <td> <p>1º registro (único)</p> </td> <td> <p>------ </p> </td> </tr><tr><td> <p>V2 </p> </td> <td> <p>Identificação da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>2º registro (único) </p> </td> <td> <p>------ </p> </td> </tr><tr><td> <p>V3 </p> </td> <td> <p>Identificação do PAF-ECF </p> </td> <td> <p>3º registro (único) </p> </td> <td> <p>------ </p> </td> </tr><tr><td> <p>V4 </p> </td> <td> <p>Relação dos equipamentos ECF autorizados a funcionar com o PAF-ECF</p> </td> <td> <p>ECF autorizados </p> </td> <td> <p>A </p> </td> </tr><tr><td> <p>V9 </p> </td> <td> <p>Totalização de registros </p> </td> <td> <p>Penúltimo registro (único) </p> </td> <td> <p>------ </p> </td> </tr><tr><td> <p>EAD </p> </td> <td> <p>Assinatura digital </p> </td> <td> <p>Último registro (único) </p> </td> <td> <p>------ </p> </td> </tr></tbody></table>
+| Tipo de Registro | Nome do Registro | Denominação dos Campos de Classificação | A/D\* |
+| --- | --- | --- | --- |
+| V1 | Identificação do usuário do PAF-ECF | 1º registro (único) | ------ |
+| V2 | Identificação da empresa desenvolvedora do PAF-ECF | 2º registro (único) | ------ |
+| V3 | Identificação do PAF-ECF | 3º registro (único) | ------ |
+| V4 | Relação dos equipamentos ECF autorizados a funcionar com o PAF-ECF | ECF autorizados | A |
+| V9 | Totalização de registros | Penúltimo registro (único) | ------ |
+| EAD | Assinatura digital | Último registro (único) | ------ |
 
 \* A indicação “A/D” significa ascendente/descendente
 
@@ -2729,7 +3419,14 @@ Código Tipo de Documento Fiscal
 
 7.1 - REGISTRO TIPO V1 - IDENTIFICAÇÃO DO USUÁRIO DO PAF-ECF:
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do Campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p>Formato </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo de registro </p> </td> <td> <p>“V1” </p> </td> <td> <p>02 </p> </td> <td> <p>1 </p> </td> <td> <p>2 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>CNPJ </p> </td> <td> <p>CNPJ do usuário do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>3 </p> </td> <td> <p>16 </p> </td> <td> <p>N </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Inscrição Estadual </p> </td> <td> <p>Inscrição Estadual do usuário do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>17 </p> </td> <td> <p>30 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Inscrição Municipal </p> </td> <td> <p>Inscrição Municipal do usuário do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>31 </p> </td> <td> <p>44 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>05 </p> </td> <td> <p>Razão Social </p> </td> <td> <p>Razão Social do usuário do PAF-ECF </p> </td> <td> <p>50 </p> </td> <td> <p>45 </p> </td> <td> <p>94 </p> </td> <td> <p>X </p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“V1”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ do usuário do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Inscrição Estadual</td><td>Inscrição Estadual do usuário do PAF-ECF</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Inscrição Municipal</td><td>Inscrição Municipal do usuário do PAF-ECF</td><td>14</td><td>31</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Razão Social</td><td>Razão Social do usuário do PAF-ECF</td><td>50</td><td>45</td><td>94</td><td>X</td></tr>
+</table>
 
 7.1.1 - Observações:
 
@@ -2741,7 +3438,14 @@ Código Tipo de Documento Fiscal
 
 7.2 - REGISTRO TIPO V2 - IDENTIFICAÇÃO DA EMPRESA DESENVOLVEDORA DO PAF-ECF:
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do Campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p>Formato </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo de registro </p> </td> <td> <p>“V2” </p> </td> <td> <p>02 </p> </td> <td> <p>1 </p> </td> <td> <p>2 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>CNPJ </p> </td> <td> <p>CNPJ da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>3 </p> </td> <td> <p>16 </p> </td> <td> <p>N </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Inscrição Estadual </p> </td> <td> <p>Inscrição Estadual da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>17 </p> </td> <td> <p>30 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Inscrição Municipal </p> </td> <td> <p>Inscrição Municipal da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>31 </p> </td> <td> <p>44 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>05 </p> </td> <td> <p>Razão Social </p> </td> <td> <p>Razão Social da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>50 </p> </td> <td> <p>45 </p> </td> <td> <p>94 </p> </td> <td> <p>X </p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“V2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Inscrição Estadual</td><td>Inscrição Estadual da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Inscrição Municipal</td><td>Inscrição Municipal da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>31</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Razão Social</td><td>Razão Social da empresa desenvolvedora do PAF-ECF</td><td>50</td><td>45</td><td>94</td><td>X</td></tr>
+</table>
 
 7.2.1 - Observações:
 
@@ -2753,7 +3457,13 @@ Código Tipo de Documento Fiscal
 
 7.3 - REGISTRO TIPO V3 - IDENTIFICAÇÃO DO PAF-ECF:
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do Campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p>Formato </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo de registro </p> </td> <td> <p>“V3” </p> </td> <td> <p>02 </p> </td> <td> <p>1 </p> </td> <td> <p>2 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Laudo do PAF-ECF </p> </td> <td> <p>Número do Laudo de Análise Funcional </p> </td> <td> <p>10 </p> </td> <td> <p>3 </p> </td> <td> <p>12 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Nome do PAF-ECF </p> </td> <td> <p>Nome do aplicativo indicado no Laudo de Análise Técnica </p> </td> <td> <p>50 </p> </td> <td> <p>13 </p> </td> <td> <p>62 </p> </td> <td> <p>X </p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Versão do PAF-ECF </p> </td> <td> <p>Versão atual do aplicativo indicado no Laudo de Análise Técnica </p> </td> <td> <p>10 </p> </td> <td> <p>63 </p> </td> <td> <p>72 </p> </td> <td> <p>X </p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“V3”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>Laudo do PAF-ECF</td><td>Número do Laudo de Análise Funcional</td><td>10</td><td>3</td><td>12</td><td>X</td></tr>
+<tr><td>03</td><td>Nome do PAF-ECF</td><td>Nome do aplicativo indicado no Laudo de Análise Técnica</td><td>50</td><td>13</td><td>62</td><td>X</td></tr>
+<tr><td>04</td><td>Versão do PAF-ECF</td><td>Versão atual do aplicativo indicado no Laudo de Análise Técnica</td><td>10</td><td>63</td><td>72</td><td>X</td></tr>
+</table>
 
 7.3.1 - Observações:
 
@@ -2763,7 +3473,14 @@ Código Tipo de Documento Fiscal
 
 7.4 - REGISTRO TIPO V4 - Relação dos equipamentos ECF autorizados a funcionar com o PAF-ECF:
 
-<table><tbody><tr><td> <p> Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“V4”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número de fabricação</p> </td> <td> <p>Número de fabricação do ECF autorizado a funcionar com o PAF-ECF</p> </td> <td> <p>20</p> </td> <td> <p>3</p> </td> <td> <p>22</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>MF adicional</p> </td> <td> <p>Letra indicativa de MF adicional</p> </td> <td> <p>01</p> </td> <td> <p>23</p> </td> <td> <p>23</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Marca do ECF</p> </td> <td> <p>Marca do ECF</p> </td> <td> <p>20</p> </td> <td> <p>24</p> </td> <td> <p>43</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>Modelo do ECF</p> </td> <td> <p>20</p> </td> <td> <p>44</p> </td> <td> <p>63</p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“V4”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>Número de fabricação</td><td>Número de fabricação do ECF autorizado a funcionar com o PAF-ECF</td><td>20</td><td>3</td><td>22</td><td>X</td></tr>
+<tr><td>03</td><td>MF adicional</td><td>Letra indicativa de MF adicional</td><td>01</td><td>23</td><td>23</td><td>X</td></tr>
+<tr><td>04</td><td>Marca do ECF</td><td>Marca do ECF</td><td>20</td><td>24</td><td>43</td><td>X</td></tr>
+<tr><td>05</td><td>Modelo do ECF</td><td>Modelo do ECF</td><td>20</td><td>44</td><td>63</td><td>X</td></tr>
+</table>
 
 7.4.1 - Observações:
 
@@ -2773,7 +3490,13 @@ Código Tipo de Documento Fiscal
 
 7.5. REGISTRO TIPO V9 - TOTALIZAÇÃO DO ARQUIVO
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo </p> </td> <td> <p>“V9” </p> </td> <td> <p>02 </p> </td> <td> <p>01 </p> </td> <td> <p>02 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>CNPJ/MF </p> </td> <td> <p>CNPJ da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>03 </p> </td> <td> <p>16 </p> </td> <td> <p> </p> <p>N</p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Inscrição Estadual </p> </td> <td> <p>Inscrição Estadual da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>17 </p> </td> <td> <p>30 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Total de registros tipo V4 </p> </td> <td> <p>Quantidade de registros tipo V4 informados no arquivo </p> </td> <td> <p>06 </p> </td> <td> <p>31 </p> </td> <td> <p>36 </p> </td> <td> <p> </p> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>“V9”</td><td>02</td><td>01</td><td>02</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ/MF</td><td>CNPJ da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>03</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Inscrição Estadual</td><td>Inscrição Estadual da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Total de registros tipo V4</td><td>Quantidade de registros tipo V4 informados no arquivo</td><td>06</td><td>31</td><td>36</td><td>N</td></tr>
+</table>
 
 7.5.1 - Observações:
 
@@ -2783,7 +3506,11 @@ Código Tipo de Documento Fiscal
 
 7.6 - REGISTRO TIPO EAD - ASSINATURA DIGITAL
 
-<table><tbody><tr><td> <p> Nº </p> </td> <td> <p>Denominação do Campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p> </p> <p>Formato</p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo do registro </p> </td> <td> <p>"EAD" </p> </td> <td> <p>03 </p> </td> <td> <p>01 </p> </td> <td> <p>03 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Assinatura Digital </p> </td> <td> <p>Assinatura do Hash </p> </td> <td> <p>256 </p> </td> <td> <p>04 </p> </td> <td> <p>259 </p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo do registro</td><td>"EAD"</td><td>03</td><td>01</td><td>03</td><td>X</td></tr>
+<tr><td>02</td><td>Assinatura Digital</td><td>Assinatura do Hash</td><td>256</td><td>04</td><td>259</td><td>X</td></tr>
+</table>
 
 7.6.1 - Observações:
 
@@ -2843,7 +3570,14 @@ Código Tipo de Documento Fiscal
 
 6.1 - O arquivo deverá ser composto pelos seguintes conjuntos de registros, na sequência indicada e classificados em ordem ascendente de acordo com o campo de classificação abaixo:
 
-<table><tbody><tr><td> <p>Tipo de Registro </p> </td> <td> <p>Nome do Registro</p> </td> <td> <p>Denominação dos Campos de Classificação </p> </td> <td> <p>A/D*</p> </td> </tr><tr><td> <p>Z1</p> </td> <td> <p>Identificação do usuário do PAF-ECF</p> </td> <td> <p>1º registro (único)</p> </td> <td> <p>------ </p> </td> </tr><tr><td> <p>Z2</p> </td> <td> <p>Identificação da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>2º registro (único) </p> </td> <td> <p>------ </p> </td> </tr><tr><td> <p>Z3</p> </td> <td> <p>Identificação do PAF-ECF </p> </td> <td> <p>3º registro (único) </p> </td> <td> <p>------ </p> </td> </tr><tr><td> <p>Z4</p> </td> <td> <p>Totalização de vendas a CPF/CNPJ</p> </td> <td> <p>Vendas a CPF/CNPJ</p> </td> <td> <p>A</p> </td> </tr><tr><td> <p>Z9</p> </td> <td> <p>Totalização de registros </p> </td> <td> <p>Penúltimo registro (único) </p> </td> <td> <p>------ </p> </td> </tr><tr><td> <p>EAD</p> </td> <td> <p>Assinatura digital </p> </td> <td> <p>Último registro (único) </p> </td> <td> <p>------ </p> </td> </tr></tbody></table>
+| Tipo de Registro | Nome do Registro | Denominação dos Campos de Classificação | A/D\* |
+| --- | --- | --- | --- |
+| Z1 | Identificação do usuário do PAF-ECF | 1º registro (único) | ------ |
+| Z2 | Identificação da empresa desenvolvedora do PAF-ECF | 2º registro (único) | ------ |
+| Z3 | Identificação do PAF-ECF | 3º registro (único) | ------ |
+| Z4 | Totalização de vendas a CPF/CNPJ | Vendas a CPF/CNPJ | A |
+| Z9 | Totalização de registros | Penúltimo registro (único) | ------ |
+| EAD | Assinatura digital | Último registro (único) | ------ |
 
 \* A indicação “A/D” significa ascendente/descendente
 
@@ -2851,7 +3585,14 @@ Código Tipo de Documento Fiscal
 
 7.1 - REGISTRO TIPO Z1 - IDENTIFICAÇÃO DO USUÁRIO DO PAF-ECF:
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do Campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p>Formato </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo de registro </p> </td> <td> <p>“Z1” </p> </td> <td> <p>02 </p> </td> <td> <p>1 </p> </td> <td> <p>2 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>CNPJ </p> </td> <td> <p>CNPJ do usuário do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>3 </p> </td> <td> <p>16 </p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Inscrição Estadual </p> </td> <td> <p>Inscrição Estadual do usuário do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>17 </p> </td> <td> <p>30 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Inscrição Municipal </p> </td> <td> <p>Inscrição Municipal do usuário do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>31 </p> </td> <td> <p>44 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05 </p> </td> <td> <p>Razão Social </p> </td> <td> <p>Razão Social do usuário do PAF-ECF </p> </td> <td> <p>50 </p> </td> <td> <p>45 </p> </td> <td> <p>94 </p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“Z1”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ do usuário do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Inscrição Estadual</td><td>Inscrição Estadual do usuário do PAF-ECF</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Inscrição Municipal</td><td>Inscrição Municipal do usuário do PAF-ECF</td><td>14</td><td>31</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Razão Social</td><td>Razão Social do usuário do PAF-ECF</td><td>50</td><td>45</td><td>94</td><td>X</td></tr>
+</table>
 
 7.1.1 - Observações:
 
@@ -2863,7 +3604,14 @@ Código Tipo de Documento Fiscal
 
 7.2 - REGISTRO TIPO Z2 - IDENTIFICAÇÃO DA EMPRESA DESENVOLVEDORA DO PAF-ECF:
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do Campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p>Formato </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo de registro </p> </td> <td> <p>“Z2” </p> </td> <td> <p>02 </p> </td> <td> <p>1 </p> </td> <td> <p>2 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>CNPJ </p> </td> <td> <p>CNPJ da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>3 </p> </td> <td> <p>16 </p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Inscrição Estadual </p> </td> <td> <p>Inscrição Estadual da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>17 </p> </td> <td> <p>30 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Inscrição Municipal </p> </td> <td> <p>Inscrição Municipal da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>31 </p> </td> <td> <p>44 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>05 </p> </td> <td> <p>Razão Social </p> </td> <td> <p>Razão Social da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>50 </p> </td> <td> <p>45 </p> </td> <td> <p>94 </p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“Z2”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ</td><td>CNPJ da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Inscrição Estadual</td><td>Inscrição Estadual da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Inscrição Municipal</td><td>Inscrição Municipal da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>31</td><td>44</td><td>X</td></tr>
+<tr><td>05</td><td>Razão Social</td><td>Razão Social da empresa desenvolvedora do PAF-ECF</td><td>50</td><td>45</td><td>94</td><td>X</td></tr>
+</table>
 
 7.2.1 - Observações:
 
@@ -2875,7 +3623,13 @@ Código Tipo de Documento Fiscal
 
 7.3 - REGISTRO TIPO Z3 - IDENTIFICAÇÃO DO PAF-ECF:
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do Campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p>Formato </p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo de registro </p> </td> <td> <p>“Z3” </p> </td> <td> <p>02 </p> </td> <td> <p>1 </p> </td> <td> <p>2 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Laudo do PAF-ECF </p> </td> <td> <p>Número do Laudo de Análise Funcional </p> </td> <td> <p>10 </p> </td> <td> <p>3 </p> </td> <td> <p>12 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Nome do PAF-ECF </p> </td> <td> <p>Nome do aplicativo indicado no Laudo de Análise Técnica </p> </td> <td> <p>50 </p> </td> <td> <p>13 </p> </td> <td> <p>62 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Versão do PAF-ECF </p> </td> <td> <p>Versão atual do aplicativo indicado no Laudo de Análise Técnica </p> </td> <td> <p>10 </p> </td> <td> <p>63 </p> </td> <td> <p>72 </p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“Z3”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>Laudo do PAF-ECF</td><td>Número do Laudo de Análise Funcional</td><td>10</td><td>3</td><td>12</td><td>X</td></tr>
+<tr><td>03</td><td>Nome do PAF-ECF</td><td>Nome do aplicativo indicado no Laudo de Análise Técnica</td><td>50</td><td>13</td><td>62</td><td>X</td></tr>
+<tr><td>04</td><td>Versão do PAF-ECF</td><td>Versão atual do aplicativo indicado no Laudo de Análise Técnica</td><td>10</td><td>63</td><td>72</td><td>X</td></tr>
+</table>
 
 7.3.1 - Observações:
 
@@ -2885,7 +3639,16 @@ Código Tipo de Documento Fiscal
 
 7.4 - REGISTRO TIPO Z4 – Totalização de vendas a CPF/CNPJ:
 
-<table><tbody><tr><td> <p> Nº</p> </td> <td> <p>Denominação do Campo</p> </td> <td> <p>Conteúdo</p> </td> <td> <p>Tamanho</p> </td> <td colspan="2"> <p>Posição</p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>Tipo de registro</p> </td> <td> <p>“Z4”</p> </td> <td> <p>02</p> </td> <td> <p>1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>Número do CPF/CNPJ</p> </td> <td> <p>Número do CPF/CNPJ identificado no campo previsto no item 2 do Requsito VIII.</p> </td> <td> <p>14</p> </td> <td> <p>3</p> </td> <td> <p>16</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>Totalização Mensal</p> </td> <td> <p>Total de vendas no mês, com duas casas decimais, ao CPF/CNPJ indicado no campo 02.</p> </td> <td> <p>14</p> </td> <td> <p>17</p> </td> <td> <p>30</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>Data Inicial das vendas ao CPF/CNPJ</p> </td> <td> <p>Primeiro dia do mês a que se refere o relatório de vendas ao CPF/CNPJ identificado no campo 02</p> </td> <td> <p>08</p> </td> <td> <p>31</p> </td> <td> <p>38</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>Data Final das vendas ao CPF/CNPJ</p> </td> <td> <p>Último dia do mês a que se refere o relatório de vendas ao CPF/CNPJ identificado no campo 02</p> </td> <td> <p>08</p> </td> <td> <p>39</p> </td> <td> <p>46</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>Data da geração do relatório</p> </td> <td> <p>Data que o relatório foi gerado pelo PAF-ECF</p> </td> <td> <p>08</p> </td> <td> <p>47</p> </td> <td> <p>54</p> </td> <td> <p>D</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>Hora da geração do relatório</p> </td> <td> <p>Hora que o relatório foi gerado pelo PAF-ECF</p> </td> <td> <p>06</p> </td> <td> <p>55</p> </td> <td> <p>60</p> </td> <td> <p>H</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo de registro</td><td>“Z4”</td><td>02</td><td>1</td><td>2</td><td>X</td></tr>
+<tr><td>02</td><td>Número do CPF/CNPJ</td><td>Número do CPF/CNPJ identificado no campo previsto no item 2 do Requsito VIII.</td><td>14</td><td>3</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Totalização Mensal</td><td>Total de vendas no mês, com duas casas decimais, ao CPF/CNPJ indicado no campo 02.</td><td>14</td><td>17</td><td>30</td><td>N</td></tr>
+<tr><td>04</td><td>Data Inicial das vendas ao CPF/CNPJ</td><td>Primeiro dia do mês a que se refere o relatório de vendas ao CPF/CNPJ identificado no campo 02</td><td>08</td><td>31</td><td>38</td><td>D</td></tr>
+<tr><td>05</td><td>Data Final das vendas ao CPF/CNPJ</td><td>Último dia do mês a que se refere o relatório de vendas ao CPF/CNPJ identificado no campo 02</td><td>08</td><td>39</td><td>46</td><td>D</td></tr>
+<tr><td>06</td><td>Data da geração do relatório</td><td>Data que o relatório foi gerado pelo PAF-ECF</td><td>08</td><td>47</td><td>54</td><td>D</td></tr>
+<tr><td>07</td><td>Hora da geração do relatório</td><td>Hora que o relatório foi gerado pelo PAF-ECF</td><td>06</td><td>55</td><td>60</td><td>H</td></tr>
+</table>
 
 7.4.1 - Observações:
 
@@ -2895,7 +3658,13 @@ Código Tipo de Documento Fiscal
 
 7.5. REGISTRO TIPO Z9 - TOTALIZAÇÃO DO ARQUIVO
 
-<table><tbody><tr><td> <p>Nº </p> </td> <td> <p>Denominação do campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p>Formato</p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo </p> </td> <td> <p>“Z9” </p> </td> <td> <p>02 </p> </td> <td> <p>01 </p> </td> <td> <p>02 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>CNPJ/MF </p> </td> <td> <p>CNPJ da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>03 </p> </td> <td> <p>16 </p> </td> <td> <p> </p> <p>N</p> </td> </tr><tr><td> <p>03 </p> </td> <td> <p>Inscrição Estadual </p> </td> <td> <p>Inscrição Estadual da empresa desenvolvedora do PAF-ECF </p> </td> <td> <p>14 </p> </td> <td> <p>17 </p> </td> <td> <p>30 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>04 </p> </td> <td> <p>Total de registros tipo Z4 </p> </td> <td> <p>Quantidade de registros tipo Z4 informados no arquivo </p> </td> <td> <p>06 </p> </td> <td> <p>31 </p> </td> <td> <p>36 </p> </td> <td> <p> </p> <p>N</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo</td><td>“Z9”</td><td>02</td><td>01</td><td>02</td><td>X</td></tr>
+<tr><td>02</td><td>CNPJ/MF</td><td>CNPJ da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>03</td><td>16</td><td>N</td></tr>
+<tr><td>03</td><td>Inscrição Estadual</td><td>Inscrição Estadual da empresa desenvolvedora do PAF-ECF</td><td>14</td><td>17</td><td>30</td><td>X</td></tr>
+<tr><td>04</td><td>Total de registros tipo Z4</td><td>Quantidade de registros tipo Z4 informados no arquivo</td><td>06</td><td>31</td><td>36</td><td>N</td></tr>
+</table>
 
 7.5.1 - Observações:
 
@@ -2905,7 +3674,11 @@ Código Tipo de Documento Fiscal
 
 7.6 - REGISTRO TIPO EAD - ASSINATURA DIGITAL
 
-<table><tbody><tr><td> <p> Nº </p> </td> <td> <p>Denominação do Campo </p> </td> <td> <p>Conteúdo </p> </td> <td> <p>Tamanho </p> </td> <td colspan="2"> <p>Posição </p> </td> <td> <p> Formato</p> </td> </tr><tr><td> <p>01 </p> </td> <td> <p>Tipo do registro </p> </td> <td> <p>"EAD" </p> </td> <td> <p>03 </p> </td> <td> <p>01 </p> </td> <td> <p>03 </p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>02 </p> </td> <td> <p>Assinatura Digital </p> </td> <td> <p>Assinatura do Hash </p> </td> <td> <p>256 </p> </td> <td> <p>04 </p> </td> <td> <p>259 </p> </td> <td> <p>X</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>01</td><td>Tipo do registro</td><td>"EAD"</td><td>03</td><td>01</td><td>03</td><td>X</td></tr>
+<tr><td>02</td><td>Assinatura Digital</td><td>Assinatura do Hash</td><td>256</td><td>04</td><td>259</td><td>X</td></tr>
+</table>
 
 7.6.1 - Observações:
 

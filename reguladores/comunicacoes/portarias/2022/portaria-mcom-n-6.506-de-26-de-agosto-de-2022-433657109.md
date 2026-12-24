@@ -23,9 +23,15 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso da atribuição que lhe confere 
 
 **Art. 2º** Os quadros societário e diretivo da cessionária, após a operação realizada, ficarão assim constituídos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>COTAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amira Negrão</p></td>      <td rowspan="1" colspan="1"><p>341</p></td>      <td rowspan="1" colspan="1"><p>1.705.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Orlando Negrão Júnior</p></td>      <td rowspan="1" colspan="1"><p>1.079</p></td>      <td rowspan="1" colspan="1"><p>5.395.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.420</p></td>      <td rowspan="1" colspan="1"><p>7.100.000,00</p></td>     </tr>    </tbody>   </table>
+| NOME | COTAS | VALOR - R$ |
+| --- | --- | --- |
+| Amira Negrão | 341 | 1.705.000,00 |
+| Orlando Negrão Júnior | 1.079 | 5.395.000,00 |
+| TOTAL | 1.420 | 7.100.000,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Orlando Negrão Júnior</p></td>      <td rowspan="1" colspan="1"><p>Administrador</p></td>     </tr>    </tbody>   </table>
+| NOME | CARGO |
+| --- | --- |
+| Orlando Negrão Júnior | Administrador |
 
 **Art. 3º** Enquanto não estiver concluído o processo de renovação da referida outorga, a execução do serviço será mantida em caráter precário.
 

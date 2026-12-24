@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52209/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52209/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52209"
-sha256_texto: "d288fb8ecf48e1b2fb48ec0f6ec792056a7f5c55414adede7fa1ad76bae094a2"
+sha256_texto: "82df1206252283feffa1c7e752a4549296efd369c590db5907b7c0d684512f17"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 3, de 6 de maio de 2014
@@ -25,7 +25,9 @@ O Auditor-Fiscal da Receita Federal do Brasil, lotado e em exercício no Serviç
 
 Assim, a partir da publicação deste Ato Declaratório Executivo, são considerados tributariamente inidôneos os documentos emitidos pela Pessoa Jurídica, abaixo identificada, face ao disposto no artigo 43 da IN RFB nº 1.183, de 19/08/2011, ficando a mesma sujeita ao disposto no artigo 44 da referida IN.
 
-<table>   <tr>    <td>    <p>INTERESSADO</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO ADMNISTRATIVO</p>    </td>   </tr>   <tr>    <td>    <p>YELLOW WOOD COMERCIO DE MADEIRA LTDA ME</p>    </td>    <td>    <p>68.194.299/0001-04</p>    </td>    <td>    <p>10830.722.308/2014-02</p>    </td>   </tr>  </table>
+| INTERESSADO | CNPJ | PROCESSO ADMNISTRATIVO |
+| --- | --- | --- |
+| YELLOW WOOD COMERCIO DE MADEIRA LTDA ME | 68.194.299/0001-04 | 10830.722.308/2014-02 |
 
 JORGE MARIA PALAMIN OLIVEIRA
 

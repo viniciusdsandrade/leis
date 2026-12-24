@@ -33,7 +33,8 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>123</p> </td> <td> <p>3002.10.29</p> </td> <td> <p>Peptídeo antitumoral Rb09</p> </td> </tr></tbody></table>
+| 123 | 3002.10.29 | Peptídeo antitumoral Rb09 |
+| --- | --- | --- |
 
 ”.
 

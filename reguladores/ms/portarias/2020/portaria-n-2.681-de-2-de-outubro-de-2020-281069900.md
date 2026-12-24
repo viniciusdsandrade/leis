@@ -47,4 +47,6 @@ EDUARDO PAZUELLO
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>Unidade</p></td><td rowspan="1" colspan="1"><p>Gestão</p></td><td rowspan="1" colspan="1"><p>Média de adolescentes</p></td><td rowspan="1" colspan="1"><p>Valor mensal por Unidade</p></td><td rowspan="1" colspan="1"><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td rowspan="1" colspan="1"><p></p><p>PR</p></td><td rowspan="1" colspan="1"><p></p><p>São José dos Pinhais</p></td><td rowspan="1" colspan="1"><p></p><p>CENSE-SJP</p></td><td rowspan="1" colspan="1"><p></p><p>Municipal</p></td><td rowspan="1" colspan="1"><p></p><p>959</p></td><td rowspan="1" colspan="1"><p></p><p>R$ 10.695,00</p></td><td rowspan="1" colspan="1"><p></p><p></p><p>R$ 10.695,00</p><p></p></td></tr></table>
+| UF | Município | Unidade | Gestão | Média de adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | São José dos Pinhais | CENSE-SJP | Municipal | 959 | R$ 10.695,00 | R$ 10.695,00 |

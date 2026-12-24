@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69765/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69765/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69765"
-sha256_texto: "f49d14063c629b8160d9238fa3230e46c323b36b52f59f647f882ae0479e3c5c"
+sha256_texto: "5fe806b3b747bf90ea231ad480f831c60a5553c61b56193974b66ffe9f78333b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 35, de 23 de novembro de 2015
@@ -27,7 +27,10 @@ Art. 1~~º~~ - Com fundamento nos §§ 4~~º~~ e 5~~º~~ do artigo 810 do Regula
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>IGOR  				MOURÃO DE OLIVEIRA</p>  			</td>  			<td>  				<p>023.004.722-01</p>  			</td>  			<td>  				<p>12266.722997/2015-13</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>FRANCISCO  				ABRAAO GOMES DE SOUSA</p>  			</td>  			<td>  				<p>953.796.572-49</p>  			</td>  			<td>  				<p>12266.723975/2014-81</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| IGOR MOURÃO DE OLIVEIRA | 023.004.722-01 | 12266.722997/2015-13 |
+| FRANCISCO ABRAAO GOMES DE SOUSA | 953.796.572-49 | 12266.723975/2014-81 |
 
 Art. 2~~º~~ - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

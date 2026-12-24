@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4370/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4370/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4370"
-sha256_texto: "2be9931f766600ae0efb649cad967dd9d01e7a300abcfc7e19014e26c3082781"
+sha256_texto: "f074776563514f3f1a7bc0352b044b243d43975ad0431292c1086ec8271fb53a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 31, de 19 de julho de 2004
@@ -31,4 +31,48 @@ ANEXO ÚNICO
 
 Nome do veículo:H1STAREX SV Versão: SV Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.607cm³ Marca: Hyundai Fabricante: Hyundai Motor Company - Coréia do Sul Ano/modelo: 2004 Nome do veículo: H1STAREX SVX Versão: SVX Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.607cm³ Marca: Hyndai Fabricante: Hyundai Motor Company - Coréia do Sul Ano/modelo: 2004 Nome do veículo: H100 GL Versão: GL Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.607cm³ Marca: Hyundai Fabricante: Hyundai Motor Company - Coréia do Sul
 
-<table>   <tbody><tr>    <td>    <p>Nome do    veículo:H1STAREX SV </p>     </td>    </tr>   <tr>    <td>    <p>Versão:    SV </p>    </td>    </tr>   <tr>     <td>    <p>Capacidade    de transporte: 12 (doze) pessoas sentadas, incluindo o motorista </p>    </td>    </tr>   <tr>    <td>    <p>Tipo de    Ignição: por compressão a diesel </p>    </td>     </tr>   <tr>    <td>    <p>Cilindradas:    2.607cm³ </p>    </td>    </tr>   <tr>    <td>     <p>Marca:    Hyundai </p>    </td>    </tr>   <tr>    <td>    <p>Fabricante:    Hyundai Motor Company - Coréia do Sul </p>    </td>    </tr>    <tr>    <td>    <p>Ano/modelo:    2004 </p>    </td>    </tr>   <tr>    <td>    <p>Nome do    veículo: H1STAREX SVX </p>     </td>    </tr>   <tr>    <td>    <p>Versão:    SVX </p>    </td>    </tr>   <tr>     <td>    <p>Capacidade    de transporte: 12 (doze) pessoas sentadas, incluindo o motorista </p>    </td>    </tr>   <tr>    <td>    <p>Tipo de    Ignição: por compressão a diesel </p>    </td>     </tr>   <tr>    <td>    <p>Cilindradas:    2.607cm³ </p>    </td>    </tr>   <tr>    <td>     <p>Marca:    Hyndai </p>    </td>    </tr>   <tr>    <td>    <p>Fabricante:    Hyundai Motor Company - Coréia do Sul </p>    </td>    </tr>    <tr>    <td>    <p>Ano/modelo:    2004 </p>    </td>    </tr>   <tr>    <td>    <p>Nome do    veículo: H100 GL </p>     </td>    </tr>   <tr>    <td>    <p>Versão:    GL </p>    </td>    </tr>   <tr>     <td>    <p>Capacidade    de transporte: 12 (doze) pessoas sentadas, incluindo o motorista </p>    </td>    </tr>   <tr>    <td>    <p>Tipo de    Ignição: por compressão a diesel </p>    </td>     </tr>   <tr>    <td>    <p>Cilindradas:    2.607cm³ </p>    </td>    </tr>   <tr>    <td>     <p>Marca:    Hyundai </p>    </td>    </tr>   <tr>    <td>    <p>Fabricante: Hyundai Motor Company - Coréia do Sul </p>    </td>    </tr>   </tbody></table>
+Nome do veículo:H1STAREX SV
+
+Versão: SV
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.607cm³
+
+Marca: Hyundai
+
+Fabricante: Hyundai Motor Company - Coréia do Sul
+
+Ano/modelo: 2004
+
+Nome do veículo: H1STAREX SVX
+
+Versão: SVX
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.607cm³
+
+Marca: Hyndai
+
+Fabricante: Hyundai Motor Company - Coréia do Sul
+
+Ano/modelo: 2004
+
+Nome do veículo: H100 GL
+
+Versão: GL
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.607cm³
+
+Marca: Hyundai
+
+Fabricante: Hyundai Motor Company - Coréia do Sul

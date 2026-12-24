@@ -25,6 +25,9 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 107 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     SWDEMAQ Assistência Técnica de Registradoras Ltda    </p>   </td>   <td>    <p>     28.834.505/0001-70    </p>    <p>           </p><p></p>       </td>   <td>    <p>     Rua, Maravilha, 533    </p>    <p>     Bangu Rio de Janeiro RJ    </p>    <p>     CEP: 21.810-100    </p>   </td>  </tr><tr><td>    <p>     TECNOCÉU INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     04.510.773/0001-79    </p>   </td>   <td>    <p>     Rua Antonio Vaz Sobrinho, 27- Centro    </p>    <p>     Bom Jesus do Galho- MG    </p>    <p>     CEP: 35340-000    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| SWDEMAQ Assistência Técnica de Registradoras Ltda | 28.834.505/0001-70 | Rua, Maravilha, 533<br>Bangu Rio de Janeiro RJ<br>CEP: 21.810-100 |
+| TECNOCÉU INFORMÁTICA LTDA | 04.510.773/0001-79 | Rua Antonio Vaz Sobrinho, 27- Centro<br>Bom Jesus do Galho- MG<br>CEP: 35340-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

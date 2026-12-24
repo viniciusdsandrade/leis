@@ -39,11 +39,17 @@ Considerando o Parecer Técnico Favorável nº 105/2018-CGSPD/DAPES/SAS/MS, emit
 
 **Art. 1º** Fica desabilitado o Centro Auditivo Proaudi e a Proaudi Clínica de Audição de Centro de Reabilitação Auditiva na Média Complexidade (código 22.04):
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>MODALIDADE</p></td></tr><tr><td><p>RS</p></td><td><p>Ijuí</p></td><td><p>Centro Auditivo Proaudi</p></td><td><p>2260557</p></td><td><p>Estadual</p></td><td><p>Centro de Reabilitação Auditiva na Média Complexidade - código 22.04</p></td></tr><tr><td><p>RS</p></td><td><p>Passo Fundo</p></td><td><p>Proaudi Clínica de Audição</p></td><td><p>6224571</p></td><td><p>Estadual</p></td><td><p>Centro de Reabilitação Auditiva na Média Complexidade - código 22.04</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | MODALIDADE |
+| --- | --- | --- | --- | --- | --- |
+| RS | Ijuí | Centro Auditivo Proaudi | 2260557 | Estadual | Centro de Reabilitação Auditiva na Média Complexidade - código 22.04 |
+| RS | Passo Fundo | Proaudi Clínica de Audição | 6224571 | Estadual | Centro de Reabilitação Auditiva na Média Complexidade - código 22.04 |
 
 **Art. 2º** Fica habilitado o Centro Auditivo Proaudi e a Proaudi Clínica de Audição em Centro de Reabilitação Auditiva na Alta Complexidade (código 22.05):
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>MODALIDADE</p></td></tr><tr><td><p>RS</p></td><td><p>Ijuí</p></td><td><p>Centro Auditivo Proaudi</p></td><td><p>2260557</p></td><td><p>Estadual</p></td><td><p>Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05</p></td></tr><tr><td><p>RS</p></td><td><p>Passo Fundo</p></td><td><p>Proaudi Clínica de Audição</p></td><td><p>6224571</p></td><td><p>Estadual</p></td><td><p>Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | MODALIDADE |
+| --- | --- | --- | --- | --- | --- |
+| RS | Ijuí | Centro Auditivo Proaudi | 2260557 | Estadual | Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05 |
+| RS | Passo Fundo | Proaudi Clínica de Audição | 6224571 | Estadual | Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05 |
 
 **Art. 3°** A habilitação não implicará em incorporação de novos recursos financeiros pelo Ministério da Saúde.
 

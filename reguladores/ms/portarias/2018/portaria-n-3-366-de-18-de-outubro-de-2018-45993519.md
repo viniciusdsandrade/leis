@@ -61,4 +61,8 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>BARREIRAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE BARREIRAS</p></td><td><p>08595187000118004</p></td><td><p>249.996,00</p></td><td><p>0000</p></td><td><p>10302201520R40001</p></td></tr><tr><td><p>BA</p></td><td><p>SENHOR DO BONFIM</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE SENHOR DO BONFIM</p></td><td><p>08546934000118010</p></td><td><p>249.960,00</p></td><td><p>0000</p></td><td><p>10302201520R40001</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td><p>499.956,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | BARREIRAS | FUNDO MUNICIPAL DE SAUDE DE BARREIRAS | 08595187000118004 | 249.996,00 | 0000 | 10302201520R40001 |
+| BA | SENHOR DO BONFIM | FUNDO MUNICIPAL DE SAUDE DE SENHOR DO BONFIM | 08546934000118010 | 249.960,00 | 0000 | 10302201520R40001 |
+| TOTAL | 2 PROPOSTAS | 499.956,00 |  |  |  |  |

@@ -29,4 +29,72 @@ NARLON GUTIERRE NOGUEIRA
 
 ## ANEXO I — ESTRUTURA A TERMO DA TAXA DE JUROS PARA O EXERCÍCIO DE 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Pontos (em anos)</p></td>      <td rowspan="1" colspan="1"><p>Taxa de Juros Parâmetro (% a.a.)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>2,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,50</p></td>      <td rowspan="1" colspan="1"><p>2,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,00</p></td>      <td rowspan="1" colspan="1"><p>3,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2,50</p></td>      <td rowspan="1" colspan="1"><p>3,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3,00</p></td>      <td rowspan="1" colspan="1"><p>3,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3,50</p></td>      <td rowspan="1" colspan="1"><p>3,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4,00</p></td>      <td rowspan="1" colspan="1"><p>4,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4,50</p></td>      <td rowspan="1" colspan="1"><p>4,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5,00</p></td>      <td rowspan="1" colspan="1"><p>4,24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5,50</p></td>      <td rowspan="1" colspan="1"><p>4,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6,00</p></td>      <td rowspan="1" colspan="1"><p>4,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6,50</p></td>      <td rowspan="1" colspan="1"><p>4,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7,00</p></td>      <td rowspan="1" colspan="1"><p>4,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7,50</p></td>      <td rowspan="1" colspan="1"><p>4,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8,00</p></td>      <td rowspan="1" colspan="1"><p>4,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8,50</p></td>      <td rowspan="1" colspan="1"><p>4,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9,00</p></td>      <td rowspan="1" colspan="1"><p>4,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9,50</p></td>      <td rowspan="1" colspan="1"><p>4,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10,00</p></td>      <td rowspan="1" colspan="1"><p>4,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10,50</p></td>      <td rowspan="1" colspan="1"><p>4,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11,00</p></td>      <td rowspan="1" colspan="1"><p>4,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11,50</p></td>      <td rowspan="1" colspan="1"><p>4,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12,00</p></td>      <td rowspan="1" colspan="1"><p>4,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12,50</p></td>      <td rowspan="1" colspan="1"><p>4,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13,00</p></td>      <td rowspan="1" colspan="1"><p>4,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13,50</p></td>      <td rowspan="1" colspan="1"><p>4,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14,00</p></td>      <td rowspan="1" colspan="1"><p>4,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14,50</p></td>      <td rowspan="1" colspan="1"><p>4,81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15,00</p></td>      <td rowspan="1" colspan="1"><p>4,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15,50</p></td>      <td rowspan="1" colspan="1"><p>4,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16,00</p></td>      <td rowspan="1" colspan="1"><p>4,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16,50</p></td>      <td rowspan="1" colspan="1"><p>4,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17,00</p></td>      <td rowspan="1" colspan="1"><p>4,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17,50</p></td>      <td rowspan="1" colspan="1"><p>4,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18,00</p></td>      <td rowspan="1" colspan="1"><p>4,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18,50</p></td>      <td rowspan="1" colspan="1"><p>4,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19,00</p></td>      <td rowspan="1" colspan="1"><p>4,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19,50</p></td>      <td rowspan="1" colspan="1"><p>4,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20,00</p></td>      <td rowspan="1" colspan="1"><p>4,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20,50</p></td>      <td rowspan="1" colspan="1"><p>4,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21,00</p></td>      <td rowspan="1" colspan="1"><p>4,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21,50</p></td>      <td rowspan="1" colspan="1"><p>4,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22,00</p></td>      <td rowspan="1" colspan="1"><p>4,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22,50</p></td>      <td rowspan="1" colspan="1"><p>4,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23,00</p></td>      <td rowspan="1" colspan="1"><p>4,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23,50</p></td>      <td rowspan="1" colspan="1"><p>4,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24,00</p></td>      <td rowspan="1" colspan="1"><p>4,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24,50</p></td>      <td rowspan="1" colspan="1"><p>4,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25,00</p></td>      <td rowspan="1" colspan="1"><p>4,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25,50</p></td>      <td rowspan="1" colspan="1"><p>4,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26,00</p></td>      <td rowspan="1" colspan="1"><p>4,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26,50</p></td>      <td rowspan="1" colspan="1"><p>4,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27,00</p></td>      <td rowspan="1" colspan="1"><p>4,98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27,50</p></td>      <td rowspan="1" colspan="1"><p>4,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28,00</p></td>      <td rowspan="1" colspan="1"><p>4,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28,50</p></td>      <td rowspan="1" colspan="1"><p>4,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29,00</p></td>      <td rowspan="1" colspan="1"><p>4,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29,50</p></td>      <td rowspan="1" colspan="1"><p>5,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30,00</p></td>      <td rowspan="1" colspan="1"><p>5,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30,50</p></td>      <td rowspan="1" colspan="1"><p>5,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31,00</p></td>      <td rowspan="1" colspan="1"><p>5,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31,50</p></td>      <td rowspan="1" colspan="1"><p>5,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32,00</p></td>      <td rowspan="1" colspan="1"><p>5,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32,50</p></td>      <td rowspan="1" colspan="1"><p>5,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33,00</p></td>      <td rowspan="1" colspan="1"><p>5,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33,50</p></td>      <td rowspan="1" colspan="1"><p>5,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34 ou mais</p></td>      <td rowspan="1" colspan="1"><p>5,04</p></td>     </tr>    </tbody>   </table>
+| Pontos (em anos) | Taxa de Juros Parâmetro (% a.a.) |
+| --- | --- |
+| 1,00 | 2,60 |
+| 1,50 | 2,90 |
+| 2,00 | 3,24 |
+| 2,50 | 3,52 |
+| 3,00 | 3,74 |
+| 3,50 | 3,91 |
+| 4,00 | 4,05 |
+| 4,50 | 4,15 |
+| 5,00 | 4,24 |
+| 5,50 | 4,31 |
+| 6,00 | 4,38 |
+| 6,50 | 4,43 |
+| 7,00 | 4,47 |
+| 7,50 | 4,51 |
+| 8,00 | 4,55 |
+| 8,50 | 4,58 |
+| 9,00 | 4,61 |
+| 9,50 | 4,64 |
+| 10,00 | 4,66 |
+| 10,50 | 4,68 |
+| 11,00 | 4,71 |
+| 11,50 | 4,72 |
+| 12,00 | 4,74 |
+| 12,50 | 4,76 |
+| 13,00 | 4,77 |
+| 13,50 | 4,79 |
+| 14,00 | 4,80 |
+| 14,50 | 4,81 |
+| 15,00 | 4,83 |
+| 15,50 | 4,84 |
+| 16,00 | 4,85 |
+| 16,50 | 4,86 |
+| 17,00 | 4,87 |
+| 17,50 | 4,88 |
+| 18,00 | 4,88 |
+| 18,50 | 4,89 |
+| 19,00 | 4,90 |
+| 19,50 | 4,91 |
+| 20,00 | 4,91 |
+| 20,50 | 4,92 |
+| 21,00 | 4,93 |
+| 21,50 | 4,93 |
+| 22,00 | 4,94 |
+| 22,50 | 4,94 |
+| 23,00 | 4,95 |
+| 23,50 | 4,95 |
+| 24,00 | 4,96 |
+| 24,50 | 4,96 |
+| 25,00 | 4,97 |
+| 25,50 | 4,97 |
+| 26,00 | 4,97 |
+| 26,50 | 4,98 |
+| 27,00 | 4,98 |
+| 27,50 | 4,99 |
+| 28,00 | 4,99 |
+| 28,50 | 4,99 |
+| 29,00 | 4,99 |
+| 29,50 | 5,00 |
+| 30,00 | 5,00 |
+| 30,50 | 5,00 |
+| 31,00 | 5,01 |
+| 31,50 | 5,01 |
+| 32,00 | 5,01 |
+| 32,50 | 5,01 |
+| 33,00 | 5,01 |
+| 33,50 | 5,02 |
+| 34 ou mais | 5,04 |

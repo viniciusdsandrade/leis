@@ -21,7 +21,9 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União no Estado do Amapá a realizar os procedimentos para alienação onerosa do bem a seguir discriminado, mediante venda precedida de licitação na modalidade concorrência pública, nos termos das Leis nos 8.666, de 21 de junho de 1993, e Lei nº 9.636, de 15 de maio de 1998, observando o disposto na 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p><strong>Município</strong></p></td><td><p><strong>Logradouro</strong></p></td><td><p><strong>Matrícula</strong></p></td><td><p><strong>Cartório</strong></p></td><td><p><strong>Descrição</strong></p></td><td><p><strong>Metragem</strong></p></td></tr><tr><td><p>AP</p></td><td><p>Amapá</p></td><td><p>Avenida Mendonça Furtado 819, Bairro Central</p></td><td><p>21.449</p></td><td><p>1º Ofício de Registro Geral de Imóveis</p></td><td><p>Terreno</p></td><td><p>480,00 m²</p></td></tr></table>
+| UF | **Município** | **Logradouro** | **Matrícula** | **Cartório** | **Descrição** | **Metragem** |
+| --- | --- | --- | --- | --- | --- | --- |
+| AP | Amapá | Avenida Mendonça Furtado 819, Bairro Central | 21.449 | 1º Ofício de Registro Geral de Imóveis | Terreno | 480,00 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

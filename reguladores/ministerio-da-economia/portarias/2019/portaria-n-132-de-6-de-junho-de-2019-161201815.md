@@ -29,10 +29,30 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 (Anexo I ao Decreto nº 9.711, de 15 de fevereiro de 2019)
 
-<table><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emenda Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>22000</p></td><td><p>Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>0</p></td><td><p>150.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>150.000</p></td></tr><tr><td><p>30000</p></td><td><p>Ministério da Justiça e Segurança Pública</p></td><td><p>0</p></td><td><p>100.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>100.000</p></td></tr><tr><td><p>36000</p></td><td><p>Ministério da Saúde</p></td><td><p>0</p></td><td><p>3.600.213</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3.600.213</p></td></tr><tr><td><p>52000</p></td><td><p>Ministério da Defesa</p></td><td><p>0</p></td><td><p>89.200</p></td><td><p>0</p></td><td><p>0</p></td><td><p>89.200</p></td></tr><tr><td><p>55000</p></td><td><p>Ministério da Cidadania</p></td><td><p>0</p></td><td><p>587.813</p></td><td><p>0</p></td><td><p>0</p></td><td><p>587.813</p></td></tr><tr><td><p>81000</p></td><td><p>Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>0</p></td><td><p>580.413</p></td><td><p>0</p></td><td><p>0</p></td><td><p>580.413</p></td></tr><tr><td></td><td><p>Reserva para Emendas Impositivas Individuais</p></td><td><p>0</p></td><td><p>2.100.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>2.100.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p><strong>TOTAL</strong></p></td><td></td><td><p>0</p></td><td><p>7.207.639</p></td><td><p>0</p></td><td><p>0</p></td><td><p>7.207.639</p></td></tr></table>
+| R$ 1,00 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+|  | PAC | Emenda Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 22000 | Ministério da Agricultura, Pecuária e Abastecimento | 0 | 150.000 | 0 | 0 | 150.000 |
+| 30000 | Ministério da Justiça e Segurança Pública | 0 | 100.000 | 0 | 0 | 100.000 |
+| 36000 | Ministério da Saúde | 0 | 3.600.213 | 0 | 0 | 3.600.213 |
+| 52000 | Ministério da Defesa | 0 | 89.200 | 0 | 0 | 89.200 |
+| 55000 | Ministério da Cidadania | 0 | 587.813 | 0 | 0 | 587.813 |
+| 81000 | Ministério da Mulher, da Família e dos Direitos Humanos | 0 | 580.413 | 0 | 0 | 580.413 |
+|  | Reserva para Emendas Impositivas Individuais | 0 | 2.100.000 | 0 | 0 | 2.100.000 |
+| **TOTAL** |  | 0 | 7.207.639 | 0 | 0 | 7.207.639 |
 
 ## ANEXO II — ACRÉSCIMO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 (Anexo I ao Decreto nº 9.711, de 15 de fevereiro de 2019)
 
-<table><tr><td><p>R$ 1,00</p></td></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>24000</p></td><td><p>Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>0</p></td><td><p>60.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>60.000</p></td></tr><tr><td><p>26000</p></td><td><p>Ministério da Educação</p></td><td><p>0</p></td><td><p>507.039</p></td><td><p>0</p></td><td><p>0</p></td><td><p>507.039</p></td></tr><tr><td><p>53000</p></td><td><p>Ministério do Desenvolvimento Regional</p></td><td><p>0</p></td><td><p>6.640.600</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6.640.600</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p><strong>TOTAL</strong></p></td><td></td><td><p>0</p></td><td><p>7.207.639</p></td><td><p>0</p></td><td><p>0</p></td><td><p>7.207.639</p></td></tr></table>
+| R$ 1,00 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 24000 | Ministério da Ciência, Tecnologia, Inovações e Comunicações | 0 | 60.000 | 0 | 0 | 60.000 |
+| 26000 | Ministério da Educação | 0 | 507.039 | 0 | 0 | 507.039 |
+| 53000 | Ministério do Desenvolvimento Regional | 0 | 6.640.600 | 0 | 0 | 6.640.600 |
+| **TOTAL** |  | 0 | 7.207.639 | 0 | 0 | 7.207.639 |

@@ -33,7 +33,9 @@ REDUÇÃO NO ANEXO II DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA 
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>122.383</p></td>      <td rowspan="1" colspan="1"><p>244.765</p></td>      <td rowspan="1" colspan="1"><p>367.148</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 25000 Ministério da Economia | - | - | 122.383 | 244.765 | 367.148 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +47,12 @@ ACRÉSCIMO NO ANEXO II DO DECRETO Nº 10.699, DE 2021 - VALORES AUTORIZADOS PARA
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26000 Ministério da Educação</p></td>      <td rowspan="1" colspan="1"><p>13.504</p></td>      <td rowspan="1" colspan="1"><p>27.007</p></td>      <td rowspan="1" colspan="1"><p>40.511</p></td>      <td rowspan="1" colspan="1"><p>54.014</p></td>      <td rowspan="1" colspan="1"><p>67.518</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>2.924</p></td>      <td rowspan="1" colspan="1"><p>5.848</p></td>      <td rowspan="1" colspan="1"><p>8.772</p></td>      <td rowspan="1" colspan="1"><p>11.696</p></td>      <td rowspan="1" colspan="1"><p>14.620</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>45.973</p></td>      <td rowspan="1" colspan="1"><p>91.947</p></td>      <td rowspan="1" colspan="1"><p>137.920</p></td>      <td rowspan="1" colspan="1"><p>183.893</p></td>      <td rowspan="1" colspan="1"><p>229.867</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>62.401</p></td>      <td rowspan="1" colspan="1"><p>124.802</p></td>      <td rowspan="1" colspan="1"><p>187.203</p></td>      <td rowspan="1" colspan="1"><p>249.604</p></td>      <td rowspan="1" colspan="1"><p>312.005</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 26000 Ministério da Educação | 13.504 | 27.007 | 40.511 | 54.014 | 67.518 |
+| 30000 Ministério da Justiça e Segurança Pública | 2.924 | 5.848 | 8.772 | 11.696 | 14.620 |
+| 52000 Ministério da Defesa | 45.973 | 91.947 | 137.920 | 183.893 | 229.867 |
+| Total | 62.401 | 124.802 | 187.203 | 249.604 | 312.005 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -57,7 +64,9 @@ ACRÉSCIMO NO ANEXO IV DO DECRETO Nº 10.699, DE 2021 - CRONOGRAMA DE PAGAMENTO 
 
 R$ mil
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32000 Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p>55.143</p></td>      <td rowspan="1" colspan="1"><p>55.143</p></td>      <td rowspan="1" colspan="1"><p>55.143</p></td>      <td rowspan="1" colspan="1"><p>55.143</p></td>      <td rowspan="1" colspan="1"><p>55.143</p></td>     </tr>    </tbody>   </table>
+| Órgãos | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 32000 Ministério de Minas e Energia | 55.143 | 55.143 | 55.143 | 55.143 | 55.143 |
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

@@ -29,6 +29,10 @@ P R O T O C O L O
 
 ANEXO ÚNICO
 
-<table><tr><td>      <p>       ITEM      </p>     </td>     <td>      <p>       CÓDIGO NCM/SH      </p>     </td>     <td>      <p>       DESCRIÇÃO      </p>     </td>    </tr><tr><td>      <p>       1      </p>     </td>     <td>      <p>       9404.10.00      </p>     </td>     <td>      <p>       Suportes para cama (somiês), inclusive “Box”      </p>     </td>    </tr><tr><td>      <p>       2      </p>     </td>     <td>      <p>       9404.2      </p>     </td>     <td>      <p>       Colchões      </p>     </td>    </tr><tr><td>      <p>       3      </p>     </td>     <td>      <p>       9404.90.00      </p>     </td>     <td>      <p>       Travesseiros e        <em>        pillow       </em>      </p>     </td>    </tr></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1 | 9404.10.00 | Suportes para cama (somiês), inclusive “Box” |
+| 2 | 9404.2 | Colchões |
+| 3 | 9404.90.00 | Travesseiros e *pillow* |
 
 **Cláusula segunda** Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subseqüente ao da publicação.

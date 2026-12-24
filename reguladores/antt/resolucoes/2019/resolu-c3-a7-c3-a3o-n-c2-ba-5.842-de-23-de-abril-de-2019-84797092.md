@@ -33,22 +33,182 @@ Diretor-Geral
 
 ## ANEXO II — TABELAS DE FRETE
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Tabela de Preços Mínimos por KM e por Eixo - Carga Geral</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>De KM</p> 			</td> 			<td> 			<p>Até KM</p> 			</td> 			<td> 			<p>Custo por Km/Eixo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>100</p> 			</td> 			<td> 			<p>R$ 2,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>101</p> 			</td> 			<td> 			<p>200</p> 			</td> 			<td> 			<p>R$ 1,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>201</p> 			</td> 			<td> 			<p>300</p> 			</td> 			<td> 			<p>R$ 1,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>301</p> 			</td> 			<td> 			<p>400</p> 			</td> 			<td> 			<p>R$ 1,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>401</p> 			</td> 			<td> 			<p>500</p> 			</td> 			<td> 			<p>R$ 1,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>501</p> 			</td> 			<td> 			<p>600</p> 			</td> 			<td> 			<p>R$ 1,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>601</p> 			</td> 			<td> 			<p>700</p> 			</td> 			<td> 			<p>R$ 1,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>701</p> 			</td> 			<td> 			<p>800</p> 			</td> 			<td> 			<p>R$ 1,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>801</p> 			</td> 			<td> 			<p>900</p> 			</td> 			<td> 			<p>R$ 1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>901</p> 			</td> 			<td> 			<p>1.000</p> 			</td> 			<td> 			<p>R$ 0,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.001</p> 			</td> 			<td> 			<p>1.100</p> 			</td> 			<td> 			<p>R$ 0,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.101</p> 			</td> 			<td> 			<p>1.200</p> 			</td> 			<td> 			<p>R$ 0,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.201</p> 			</td> 			<td> 			<p>1.300</p> 			</td> 			<td> 			<p>R$ 0,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.301</p> 			</td> 			<td> 			<p>1.400</p> 			</td> 			<td> 			<p>R$ 0,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.401</p> 			</td> 			<td> 			<p>1.500</p> 			</td> 			<td> 			<p>R$ 0,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.501</p> 			</td> 			<td> 			<p>1.600</p> 			</td> 			<td> 			<p>R$ 0,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.601</p> 			</td> 			<td> 			<p>1.700</p> 			</td> 			<td> 			<p>R$ 0,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.701</p> 			</td> 			<td> 			<p>1.800</p> 			</td> 			<td> 			<p>R$ 0,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.801</p> 			</td> 			<td> 			<p>1.900</p> 			</td> 			<td> 			<p>R$ 0,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.901</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 			<td> 			<p>R$ 0,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.001</p> 			</td> 			<td> 			<p>2.100</p> 			</td> 			<td> 			<p>R$ 0,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.101</p> 			</td> 			<td> 			<p>2.200</p> 			</td> 			<td> 			<p>R$ 0,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.201</p> 			</td> 			<td> 			<p>2.300</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.301</p> 			</td> 			<td> 			<p>2.400</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.401</p> 			</td> 			<td> 			<p>2.500</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.501</p> 			</td> 			<td> 			<p>2.600</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.601</p> 			</td> 			<td> 			<p>2.700</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.701</p> 			</td> 			<td> 			<p>2.800</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.801</p> 			</td> 			<td> 			<p>2.900</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.901</p> 			</td> 			<td> 			<p>3.000</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 	</tbody> </table>
+| Tabela de Preços Mínimos por KM e por Eixo - Carga Geral |  |  |
+| --- | --- | --- |
+| De KM | Até KM | Custo por Km/Eixo |
+| 1 | 100 | R$ 2,19 |
+| 101 | 200 | R$ 1,35 |
+| 201 | 300 | R$ 1,18 |
+| 301 | 400 | R$ 1,11 |
+| 401 | 500 | R$ 1,07 |
+| 501 | 600 | R$ 1,04 |
+| 601 | 700 | R$ 1,02 |
+| 701 | 800 | R$ 1,01 |
+| 801 | 900 | R$ 1,00 |
+| 901 | 1.000 | R$ 0,99 |
+| 1.001 | 1.100 | R$ 0,99 |
+| 1.101 | 1.200 | R$ 0,98 |
+| 1.201 | 1.300 | R$ 0,98 |
+| 1.301 | 1.400 | R$ 0,97 |
+| 1.401 | 1.500 | R$ 0,97 |
+| 1.501 | 1.600 | R$ 0,97 |
+| 1.601 | 1.700 | R$ 0,96 |
+| 1.701 | 1.800 | R$ 0,96 |
+| 1.801 | 1.900 | R$ 0,96 |
+| 1.901 | 2.000 | R$ 0,96 |
+| 2.001 | 2.100 | R$ 0,96 |
+| 2.101 | 2.200 | R$ 0,96 |
+| 2.201 | 2.300 | R$ 0,95 |
+| 2.301 | 2.400 | R$ 0,95 |
+| 2.401 | 2.500 | R$ 0,95 |
+| 2.501 | 2.600 | R$ 0,95 |
+| 2.601 | 2.700 | R$ 0,95 |
+| 2.701 | 2.800 | R$ 0,95 |
+| 2.801 | 2.900 | R$ 0,95 |
+| 2.901 | 3.000 | R$ 0,95 |
 
 Obs: Veículo utilizado como base para o cálculo com 3 (três) eixos.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Tabela de Preços Mínimos por KM e por Eixo - Carga Granel</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>De KM</p> 			</td> 			<td> 			<p>Até KM</p> 			</td> 			<td> 			<p>Custo por Km/Eixo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>100</p> 			</td> 			<td> 			<p>R$ 2,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>101</p> 			</td> 			<td> 			<p>200</p> 			</td> 			<td> 			<p>R$ 1,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>201</p> 			</td> 			<td> 			<p>300</p> 			</td> 			<td> 			<p>R$ 1,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>301</p> 			</td> 			<td> 			<p>400</p> 			</td> 			<td> 			<p>R$ 1,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>401</p> 			</td> 			<td> 			<p>500</p> 			</td> 			<td> 			<p>R$ 1,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>501</p> 			</td> 			<td> 			<p>600</p> 			</td> 			<td> 			<p>R$ 1,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>601</p> 			</td> 			<td> 			<p>700</p> 			</td> 			<td> 			<p>R$ 1,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>701</p> 			</td> 			<td> 			<p>800</p> 			</td> 			<td> 			<p>R$ 1,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>801</p> 			</td> 			<td> 			<p>900</p> 			</td> 			<td> 			<p>R$ 1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>901</p> 			</td> 			<td> 			<p>1.000</p> 			</td> 			<td> 			<p>R$ 0,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.001</p> 			</td> 			<td> 			<p>1.100</p> 			</td> 			<td> 			<p>R$ 0,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.101</p> 			</td> 			<td> 			<p>1.200</p> 			</td> 			<td> 			<p>R$ 0,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.201</p> 			</td> 			<td> 			<p>1.300</p> 			</td> 			<td> 			<p>R$ 0,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.301</p> 			</td> 			<td> 			<p>1.400</p> 			</td> 			<td> 			<p>R$ 0,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.401</p> 			</td> 			<td> 			<p>1.500</p> 			</td> 			<td> 			<p>R$ 0,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.501</p> 			</td> 			<td> 			<p>1.600</p> 			</td> 			<td> 			<p>R$ 0,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.601</p> 			</td> 			<td> 			<p>1.700</p> 			</td> 			<td> 			<p>R$ 0,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.701</p> 			</td> 			<td> 			<p>1.800</p> 			</td> 			<td> 			<p>R$ 0,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.801</p> 			</td> 			<td> 			<p>1.900</p> 			</td> 			<td> 			<p>R$ 0,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.901</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.001</p> 			</td> 			<td> 			<p>2.100</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.101</p> 			</td> 			<td> 			<p>2.200</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.201</p> 			</td> 			<td> 			<p>2.300</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.301</p> 			</td> 			<td> 			<p>2.400</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.401</p> 			</td> 			<td> 			<p>2.500</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.501</p> 			</td> 			<td> 			<p>2.600</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.601</p> 			</td> 			<td> 			<p>2.700</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.701</p> 			</td> 			<td> 			<p>2.800</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.801</p> 			</td> 			<td> 			<p>2.900</p> 			</td> 			<td> 			<p>R$ 0,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.901</p> 			</td> 			<td> 			<p>3.000</p> 			</td> 			<td> 			<p>R$ 0,94</p> 			</td> 		</tr> 	</tbody> </table>
+| Tabela de Preços Mínimos por KM e por Eixo - Carga Granel |  |  |
+| --- | --- | --- |
+| De KM | Até KM | Custo por Km/Eixo |
+| 1 | 100 | R$ 2,14 |
+| 101 | 200 | R$ 1,33 |
+| 201 | 300 | R$ 1,17 |
+| 301 | 400 | R$ 1,10 |
+| 401 | 500 | R$ 1,06 |
+| 501 | 600 | R$ 1,03 |
+| 601 | 700 | R$ 1,02 |
+| 701 | 800 | R$ 1,01 |
+| 801 | 900 | R$ 1,00 |
+| 901 | 1.000 | R$ 0,99 |
+| 1.001 | 1.100 | R$ 0,98 |
+| 1.101 | 1.200 | R$ 0,98 |
+| 1.201 | 1.300 | R$ 0,97 |
+| 1.301 | 1.400 | R$ 0,97 |
+| 1.401 | 1.500 | R$ 0,97 |
+| 1.501 | 1.600 | R$ 0,96 |
+| 1.601 | 1.700 | R$ 0,96 |
+| 1.701 | 1.800 | R$ 0,96 |
+| 1.801 | 1.900 | R$ 0,96 |
+| 1.901 | 2.000 | R$ 0,95 |
+| 2.001 | 2.100 | R$ 0,95 |
+| 2.101 | 2.200 | R$ 0,95 |
+| 2.201 | 2.300 | R$ 0,95 |
+| 2.301 | 2.400 | R$ 0,95 |
+| 2.401 | 2.500 | R$ 0,95 |
+| 2.501 | 2.600 | R$ 0,95 |
+| 2.601 | 2.700 | R$ 0,95 |
+| 2.701 | 2.800 | R$ 0,95 |
+| 2.801 | 2.900 | R$ 0,94 |
+| 2.901 | 3.000 | R$ 0,94 |
 
 Obs: Veículo utilizado como base para o cálculo com 5 (cinco) eixos.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Tabela de Preços Mínimos por KM e por Eixo - Carga Neogranel</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>De KM</p> 			</td> 			<td> 			<p>Até KM</p> 			</td> 			<td> 			<p>Custo por Km/Eixo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>100</p> 			</td> 			<td> 			<p>R$ 1,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>101</p> 			</td> 			<td> 			<p>200</p> 			</td> 			<td> 			<p>R$ 1,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>201</p> 			</td> 			<td> 			<p>300</p> 			</td> 			<td> 			<p>R$ 1,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>301</p> 			</td> 			<td> 			<p>400</p> 			</td> 			<td> 			<p>R$ 0,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>401</p> 			</td> 			<td> 			<p>500</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>501</p> 			</td> 			<td> 			<p>600</p> 			</td> 			<td> 			<p>R$ 0,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>601</p> 			</td> 			<td> 			<p>700</p> 			</td> 			<td> 			<p>R$ 0,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>701</p> 			</td> 			<td> 			<p>800</p> 			</td> 			<td> 			<p>R$ 0,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>801</p> 			</td> 			<td> 			<p>900</p> 			</td> 			<td> 			<p>R$ 0,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>901</p> 			</td> 			<td> 			<p>1.000</p> 			</td> 			<td> 			<p>R$ 0,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.001</p> 			</td> 			<td> 			<p>1.100</p> 			</td> 			<td> 			<p>R$ 0,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.101</p> 			</td> 			<td> 			<p>1.200</p> 			</td> 			<td> 			<p>R$ 0,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.201</p> 			</td> 			<td> 			<p>1.300</p> 			</td> 			<td> 			<p>R$ 0,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.301</p> 			</td> 			<td> 			<p>1.400</p> 			</td> 			<td> 			<p>R$ 0,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.401</p> 			</td> 			<td> 			<p>1.500</p> 			</td> 			<td> 			<p>R$ 0,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.501</p> 			</td> 			<td> 			<p>1.600</p> 			</td> 			<td> 			<p>R$ 0,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.601</p> 			</td> 			<td> 			<p>1.700</p> 			</td> 			<td> 			<p>R$ 0,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.701</p> 			</td> 			<td> 			<p>1.800</p> 			</td> 			<td> 			<p>R$ 0,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.801</p> 			</td> 			<td> 			<p>1.900</p> 			</td> 			<td> 			<p>R$ 0,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.901</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 			<td> 			<p>R$ 0,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.001</p> 			</td> 			<td> 			<p>2.100</p> 			</td> 			<td> 			<p>R$ 0,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.101</p> 			</td> 			<td> 			<p>2.200</p> 			</td> 			<td> 			<p>R$ 0,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.201</p> 			</td> 			<td> 			<p>2.300</p> 			</td> 			<td> 			<p>R$ 0,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.301</p> 			</td> 			<td> 			<p>2.400</p> 			</td> 			<td> 			<p>R$ 0,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.401</p> 			</td> 			<td> 			<p>2.500</p> 			</td> 			<td> 			<p>R$ 0,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.501</p> 			</td> 			<td> 			<p>2.600</p> 			</td> 			<td> 			<p>R$ 0,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.601</p> 			</td> 			<td> 			<p>2.700</p> 			</td> 			<td> 			<p>R$ 0,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.701</p> 			</td> 			<td> 			<p>2.800</p> 			</td> 			<td> 			<p>R$ 0,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.801</p> 			</td> 			<td> 			<p>2.900</p> 			</td> 			<td> 			<p>R$ 0,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.901</p> 			</td> 			<td> 			<p>3.000</p> 			</td> 			<td> 			<p>R$ 0,85</p> 			</td> 		</tr> 	</tbody> </table>
+| Tabela de Preços Mínimos por KM e por Eixo - Carga Neogranel |  |  |
+| --- | --- | --- |
+| De KM | Até KM | Custo por Km/Eixo |
+| 1 | 100 | R$ 1,95 |
+| 101 | 200 | R$ 1,21 |
+| 201 | 300 | R$ 1,06 |
+| 301 | 400 | R$ 0,99 |
+| 401 | 500 | R$ 0,95 |
+| 501 | 600 | R$ 0,93 |
+| 601 | 700 | R$ 0,92 |
+| 701 | 800 | R$ 0,90 |
+| 801 | 900 | R$ 0,90 |
+| 901 | 1.000 | R$ 0,89 |
+| 1.001 | 1.100 | R$ 0,88 |
+| 1.101 | 1.200 | R$ 0,88 |
+| 1.201 | 1.300 | R$ 0,87 |
+| 1.301 | 1.400 | R$ 0,87 |
+| 1.401 | 1.500 | R$ 0,87 |
+| 1.501 | 1.600 | R$ 0,87 |
+| 1.601 | 1.700 | R$ 0,86 |
+| 1.701 | 1.800 | R$ 0,86 |
+| 1.801 | 1.900 | R$ 0,86 |
+| 1.901 | 2.000 | R$ 0,86 |
+| 2.001 | 2.100 | R$ 0,86 |
+| 2.101 | 2.200 | R$ 0,85 |
+| 2.201 | 2.300 | R$ 0,85 |
+| 2.301 | 2.400 | R$ 0,85 |
+| 2.401 | 2.500 | R$ 0,85 |
+| 2.501 | 2.600 | R$ 0,85 |
+| 2.601 | 2.700 | R$ 0,85 |
+| 2.701 | 2.800 | R$ 0,85 |
+| 2.801 | 2.900 | R$ 0,85 |
+| 2.901 | 3.000 | R$ 0,85 |
 
 Obs: Veículo utilizado como base para o cálculo com 5 (cinco) eixos.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Tabela de Preços Mínimos por KM e por Eixo - Carga Frigorificada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>De KM</p> 			</td> 			<td> 			<p>Até KM</p> 			</td> 			<td> 			<p>Custo por Km/Eixo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>100</p> 			</td> 			<td> 			<p>R$ 1,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>101</p> 			</td> 			<td> 			<p>200</p> 			</td> 			<td> 			<p>R$ 0,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>201</p> 			</td> 			<td> 			<p>300</p> 			</td> 			<td> 			<p>R$ 0,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>301</p> 			</td> 			<td> 			<p>400</p> 			</td> 			<td> 			<p>R$ 0,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>401</p> 			</td> 			<td> 			<p>500</p> 			</td> 			<td> 			<p>R$ 0,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>501</p> 			</td> 			<td> 			<p>600</p> 			</td> 			<td> 			<p>R$ 0,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>601</p> 			</td> 			<td> 			<p>700</p> 			</td> 			<td> 			<p>R$ 0,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>701</p> 			</td> 			<td> 			<p>800</p> 			</td> 			<td> 			<p>R$ 0,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>801</p> 			</td> 			<td> 			<p>900</p> 			</td> 			<td> 			<p>R$ 0,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>901</p> 			</td> 			<td> 			<p>1.000</p> 			</td> 			<td> 			<p>R$ 0,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.001</p> 			</td> 			<td> 			<p>1.100</p> 			</td> 			<td> 			<p>R$ 0,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.101</p> 			</td> 			<td> 			<p>1.200</p> 			</td> 			<td> 			<p>R$ 0,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.201</p> 			</td> 			<td> 			<p>1.300</p> 			</td> 			<td> 			<p>R$ 0,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.301</p> 			</td> 			<td> 			<p>1.400</p> 			</td> 			<td> 			<p>R$ 0,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.401</p> 			</td> 			<td> 			<p>1.500</p> 			</td> 			<td> 			<p>R$ 0,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.501</p> 			</td> 			<td> 			<p>1.600</p> 			</td> 			<td> 			<p>R$ 0,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.601</p> 			</td> 			<td> 			<p>1.700</p> 			</td> 			<td> 			<p>R$ 0,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.701</p> 			</td> 			<td> 			<p>1.800</p> 			</td> 			<td> 			<p>R$ 0,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.801</p> 			</td> 			<td> 			<p>1.900</p> 			</td> 			<td> 			<p>R$ 0,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.901</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 			<td> 			<p>R$ 0,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.001</p> 			</td> 			<td> 			<p>2.100</p> 			</td> 			<td> 			<p>R$ 0,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.101</p> 			</td> 			<td> 			<p>2.200</p> 			</td> 			<td> 			<p>R$ 0,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.201</p> 			</td> 			<td> 			<p>2.300</p> 			</td> 			<td> 			<p>R$ 0,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.301</p> 			</td> 			<td> 			<p>2.400</p> 			</td> 			<td> 			<p>R$ 0,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.401</p> 			</td> 			<td> 			<p>2.500</p> 			</td> 			<td> 			<p>R$ 0,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.501</p> 			</td> 			<td> 			<p>2.600</p> 			</td> 			<td> 			<p>R$ 0,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.601</p> 			</td> 			<td> 			<p>2.700</p> 			</td> 			<td> 			<p>R$ 0,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.701</p> 			</td> 			<td> 			<p>2.800</p> 			</td> 			<td> 			<p>R$ 0,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.801</p> 			</td> 			<td> 			<p>2.900</p> 			</td> 			<td> 			<p>R$ 0,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.901</p> 			</td> 			<td> 			<p>3.000</p> 			</td> 			<td> 			<p>R$ 0,67</p> 			</td> 		</tr> 	</tbody> </table>
+| Tabela de Preços Mínimos por KM e por Eixo - Carga Frigorificada |  |  |
+| --- | --- | --- |
+| De KM | Até KM | Custo por Km/Eixo |
+| 1 | 100 | R$ 1,53 |
+| 101 | 200 | R$ 0,95 |
+| 201 | 300 | R$ 0,83 |
+| 301 | 400 | R$ 0,78 |
+| 401 | 500 | R$ 0,75 |
+| 501 | 600 | R$ 0,74 |
+| 601 | 700 | R$ 0,72 |
+| 701 | 800 | R$ 0,71 |
+| 801 | 900 | R$ 0,71 |
+| 901 | 1.000 | R$ 0,70 |
+| 1.001 | 1.100 | R$ 0,70 |
+| 1.101 | 1.200 | R$ 0,69 |
+| 1.201 | 1.300 | R$ 0,69 |
+| 1.301 | 1.400 | R$ 0,69 |
+| 1.401 | 1.500 | R$ 0,69 |
+| 1.501 | 1.600 | R$ 0,68 |
+| 1.601 | 1.700 | R$ 0,68 |
+| 1.701 | 1.800 | R$ 0,68 |
+| 1.801 | 1.900 | R$ 0,68 |
+| 1.901 | 2.000 | R$ 0,68 |
+| 2.001 | 2.100 | R$ 0,68 |
+| 2.101 | 2.200 | R$ 0,68 |
+| 2.201 | 2.300 | R$ 0,68 |
+| 2.301 | 2.400 | R$ 0,67 |
+| 2.401 | 2.500 | R$ 0,67 |
+| 2.501 | 2.600 | R$ 0,67 |
+| 2.601 | 2.700 | R$ 0,67 |
+| 2.701 | 2.800 | R$ 0,67 |
+| 2.801 | 2.900 | R$ 0,67 |
+| 2.901 | 3.000 | R$ 0,67 |
 
 Obs: Veículo utilizado como base para o cálculo com 6 (seis) eixos.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Tabela de Preços Mínimos por KM e por Eixo - Carga Perigosa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>De KM</p> 			</td> 			<td> 			<p>Até KM</p> 			</td> 			<td> 			<p>Custo por Km/Eixo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>100</p> 			</td> 			<td> 			<p>R$ 1,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>101</p> 			</td> 			<td> 			<p>200</p> 			</td> 			<td> 			<p>R$ 0,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>201</p> 			</td> 			<td> 			<p>300</p> 			</td> 			<td> 			<p>R$ 0,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>301</p> 			</td> 			<td> 			<p>400</p> 			</td> 			<td> 			<p>R$ 0,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>401</p> 			</td> 			<td> 			<p>500</p> 			</td> 			<td> 			<p>R$ 0,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>501</p> 			</td> 			<td> 			<p>600</p> 			</td> 			<td> 			<p>R$ 0,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>601</p> 			</td> 			<td> 			<p>700</p> 			</td> 			<td> 			<p>R$ 0,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>701</p> 			</td> 			<td> 			<p>800</p> 			</td> 			<td> 			<p>R$ 0,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>801</p> 			</td> 			<td> 			<p>900</p> 			</td> 			<td> 			<p>R$ 0,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>901</p> 			</td> 			<td> 			<p>1.000</p> 			</td> 			<td> 			<p>R$ 0,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.001</p> 			</td> 			<td> 			<p>1.100</p> 			</td> 			<td> 			<p>R$ 0,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.101</p> 			</td> 			<td> 			<p>1.200</p> 			</td> 			<td> 			<p>R$ 0,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.201</p> 			</td> 			<td> 			<p>1.300</p> 			</td> 			<td> 			<p>R$ 0,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.301</p> 			</td> 			<td> 			<p>1.400</p> 			</td> 			<td> 			<p>R$ 0,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.401</p> 			</td> 			<td> 			<p>1.500</p> 			</td> 			<td> 			<p>R$ 0,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.501</p> 			</td> 			<td> 			<p>1.600</p> 			</td> 			<td> 			<p>R$ 0,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.601</p> 			</td> 			<td> 			<p>1.700</p> 			</td> 			<td> 			<p>R$ 0,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.701</p> 			</td> 			<td> 			<p>1.800</p> 			</td> 			<td> 			<p>R$ 0,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.801</p> 			</td> 			<td> 			<p>1.900</p> 			</td> 			<td> 			<p>R$ 0,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.901</p> 			</td> 			<td> 			<p>2.000</p> 			</td> 			<td> 			<p>R$ 0,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.001</p> 			</td> 			<td> 			<p>2.100</p> 			</td> 			<td> 			<p>R$ 0,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.101</p> 			</td> 			<td> 			<p>2.200</p> 			</td> 			<td> 			<p>R$ 0,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.201</p> 			</td> 			<td> 			<p>2.300</p> 			</td> 			<td> 			<p>R$ 0,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.301</p> 			</td> 			<td> 			<p>2.400</p> 			</td> 			<td> 			<p>R$ 0,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.401</p> 			</td> 			<td> 			<p>2.500</p> 			</td> 			<td> 			<p>R$ 0,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.501</p> 			</td> 			<td> 			<p>2.600</p> 			</td> 			<td> 			<p>R$ 0,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.601</p> 			</td> 			<td> 			<p>2.700</p> 			</td> 			<td> 			<p>R$ 0,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.701</p> 			</td> 			<td> 			<p>2.800</p> 			</td> 			<td> 			<p>R$ 0,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.801</p> 			</td> 			<td> 			<p>2.900</p> 			</td> 			<td> 			<p>R$ 0,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.901</p> 			</td> 			<td> 			<p>3.000</p> 			</td> 			<td> 			<p>R$ 0,60</p> 			</td> 		</tr> 	</tbody> </table>
+| Tabela de Preços Mínimos por KM e por Eixo - Carga Perigosa |  |  |
+| --- | --- | --- |
+| De KM | Até KM | Custo por Km/Eixo |
+| 1 | 100 | R$ 1,70 |
+| 101 | 200 | R$ 0,96 |
+| 201 | 300 | R$ 0,81 |
+| 301 | 400 | R$ 0,74 |
+| 401 | 500 | R$ 0,71 |
+| 501 | 600 | R$ 0,69 |
+| 601 | 700 | R$ 0,67 |
+| 701 | 800 | R$ 0,66 |
+| 801 | 900 | R$ 0,65 |
+| 901 | 1.000 | R$ 0,64 |
+| 1.001 | 1.100 | R$ 0,64 |
+| 1.101 | 1.200 | R$ 0,63 |
+| 1.201 | 1.300 | R$ 0,63 |
+| 1.301 | 1.400 | R$ 0,63 |
+| 1.401 | 1.500 | R$ 0,62 |
+| 1.501 | 1.600 | R$ 0,62 |
+| 1.601 | 1.700 | R$ 0,62 |
+| 1.701 | 1.800 | R$ 0,62 |
+| 1.801 | 1.900 | R$ 0,61 |
+| 1.901 | 2.000 | R$ 0,61 |
+| 2.001 | 2.100 | R$ 0,61 |
+| 2.101 | 2.200 | R$ 0,61 |
+| 2.201 | 2.300 | R$ 0,61 |
+| 2.301 | 2.400 | R$ 0,61 |
+| 2.401 | 2.500 | R$ 0,61 |
+| 2.501 | 2.600 | R$ 0,61 |
+| 2.601 | 2.700 | R$ 0,61 |
+| 2.701 | 2.800 | R$ 0,60 |
+| 2.801 | 2.900 | R$ 0,60 |
+| 2.901 | 3.000 | R$ 0,60 |
 
 Obs: Veículo utilizado como base para o cálculo com 8 (oito) eixos.

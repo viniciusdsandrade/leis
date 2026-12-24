@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69131/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69131/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69131"
-sha256_texto: "5b70bac8f88e7d78937b4b08d94b54112aa6f14c75cb9f5adaa972d087114380"
+sha256_texto: "63615f4e382166b75b5d70cadabf1b60bf38a0bfe1c814f412c239347b94e495"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/BLU nº 63, de 12 de dezembro de 2011
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM BLUMENAU-SC com delegação d
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal-REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000, a empresa QUIMISA S.A inscrita no CNPJ sob o número 43.683.069/0001-70 (relacionada no quadro abaixo) incorporadora da empresa QUIMISA SA INDÚSTRIA E COMÉRCIO inscrita no CNPJ sob o número 82.984.881/0001-97, baixada por incorporação em 30 de junho de 2004, optante desde 17 de março de 2000; com efeitos a partir de 02 de janeiro de 2012, conforme os fatos relatado no processo administrativo abaixo relacionado, cuja decisão foi emitida pela unidade da Secretaria da Receita Federal do Brasil, mediante delegação de competência concedida pela Resolução CG/REFIS nº 09 de 12 de janeiro de 2001, alterada parcialmente pela Resolução C/REFIS nº 20 de 27 de setembro de 2001.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Estabelecimento</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>QUIMISA  			S.A</p>  		</td>  		<td>  			<p>43.683.069/0001-97</p>  		</td>  		<td>  			<p>13971.000594/2011-84  			  			</p>  		</td>  	</tr>  </table>
+| Estabelecimento | CNPJ | PROCESSO |
+| --- | --- | --- |
+| QUIMISA S.A | 43.683.069/0001-97 | 13971.000594/2011-84 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

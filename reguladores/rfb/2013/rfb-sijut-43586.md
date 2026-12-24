@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43586/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43586/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43586"
-sha256_texto: "cb6839ff76dd1ed15c0ec76cf609c29a1e61242a3061562786589107558080e5"
+sha256_texto: "07886cd31bc87c35d0f5cc005660e8e60a2f326074ed136771fc83ccdd67f1db"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 115, de 4 de julho de 2013
@@ -25,6 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Prorrogo por 90 dias o prazo para registro de declaração de importação relativo aos produtos constantes do Ato Declaratório Executivo nº 56, de 30 de abril de 2013, publicado no Diário Oficial da União Nº 83, do dia 2 de maio de 2013, Seção 1, página 37, a saber:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>QUANTIDADE CAIXAS </p>    </td>    <td>    <p>QUANTIDADE UNIDADES </p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO </p>    </td>   </tr>   <tr>    <td>    <p>14.592 </p>    </td>    <td>    <p>1.216 </p>    </td>    <td>    <p>Uísque J&amp;B Rare </p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40GL idade até    8 anos. </p>    </td>   </tr>   <tr>    <td>    <p>46.692 </p>    </td>    <td>    <p>7.782 </p>    </td>    <td>    <p>Uísque Black &amp; White </p>    </td>    <td>    <p>Em caixas de 6 garrafas de 1000 ml 40GL idade até 8    anos. </p>    </td>   </tr>   <tr>    <td>    <p>47.760 </p>    </td>    <td>    <p>3.980 </p>    </td>    <td>    <p>Uísque Johnnie Walker Double Black </p>    </td>    <td>    <p>Em caixas de 12 garrafas de 1000 ml 40GL idade até    12 anos. </p>    </td>   </tr>   <tr>    <td>    <p>3.264 </p>    </td>    <td>    <p>272 </p>    </td>    <td>    <p>Uísque Johnnie Walker Swing </p>    </td>    <td>    <p>Em caixas de 12 garrafas de 750 ml 40GL idade acima    de 12 anos.</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | QUANTIDADE CAIXAS | QUANTIDADE UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| 14.592 | 1.216 | Uísque J&amp;B Rare | Em caixas de 12 garrafas de 1000 ml 40GL idade até 8 anos. |
+| 46.692 | 7.782 | Uísque Black &amp; White | Em caixas de 6 garrafas de 1000 ml 40GL idade até 8 anos. |
+| 47.760 | 3.980 | Uísque Johnnie Walker Double Black | Em caixas de 12 garrafas de 1000 ml 40GL idade até 12 anos. |
+| 3.264 | 272 | Uísque Johnnie Walker Swing | Em caixas de 12 garrafas de 750 ml 40GL idade acima de 12 anos. |
 
 LUIZ AUGUSTO DE SOUZA GONÇALVES

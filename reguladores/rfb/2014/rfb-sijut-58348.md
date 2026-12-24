@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58348/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58348/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58348"
-sha256_texto: "f4721a1801034eb3c2f16e55fc16fb9a680ad9bb7219636e3543477485b938cf"
+sha256_texto: "107b37be112bbd1d6600a942f3276b4835e96384841168871eea1d3fbe4f314a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 422, de 14 de novembro de 2014
@@ -31,7 +31,10 @@ DATA INÍCIO VIGÊNCIA: 03/11/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DOMINIC  			LOUIS MICHAEL BOLONGARO</p>  		</td>  		<td>  			<p>062.996.647-89</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOHN  			ALEXANDER TORQUIL GORDON MACLEOD</p>  		</td>  		<td>  			<p>062.997.007-69</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| DOMINIC LOUIS MICHAEL BOLONGARO | 062.996.647-89 |
+| JOHN ALEXANDER TORQUIL GORDON MACLEOD | 062.997.007-69 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

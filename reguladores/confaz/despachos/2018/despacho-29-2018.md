@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>UPDI Engenharia de Sistemas Ltda</p> </td> <td> <p>08.981.887/0001-58</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0022018, nome: SOL - Sistema Operacional de Lojas, versão: 18.0, código MD5:</p> <p>795C4AC09FD4FBCFD5749C90EB1E9DB8 *SOL</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| UPDI Engenharia de Sistemas Ltda | 08.981.887/0001-58 | Laudo de Análise Funcional PAF-ECF número: POL0022018, nome: SOL - Sistema Operacional de Lojas, versão: 18.0, código MD5:<br>795C4AC09FD4FBCFD5749C90EB1E9DB8 \*SOL |
 
 2\. Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Visao Sistemas e Equip de Informatica Ltda</p> </td> <td> <p>04.581.537/0001-43</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2722018, nome: VISÃO SISTEMA, versão: 1.23.018, código MD5: F3963DC04BF483AE3FC7DFB8D50CCF9A</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Visao Sistemas e Equip de Informatica Ltda | 04.581.537/0001-43 | Laudo de Análise Funcional PAF-ECF número: UNO2722018, nome: VISÃO SISTEMA, versão: 1.23.018, código MD5: F3963DC04BF483AE3FC7DFB8D50CCF9A |
 
 BRUNO PESSANHA NEGRIS

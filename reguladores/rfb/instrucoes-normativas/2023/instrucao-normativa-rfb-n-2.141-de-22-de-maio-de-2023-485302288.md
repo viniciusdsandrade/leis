@@ -177,7 +177,13 @@ II - com deficiência, de qualquer idade, e capacitadas para o trabalho, desde q
 
 VIII - a partir do mês de maio do ano-calendário de 2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Base de Cálculo (R$)</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>      <td rowspan="1" colspan="1"><p>Parcela a Deduzir do IR (em R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 2.112,00</p></td>      <td rowspan="1" colspan="1"><p>zero</p></td>      <td rowspan="1" colspan="1"><p>zero</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 2.112,01 até 2.826,65</p></td>      <td rowspan="1" colspan="1"><p>7,5</p></td>      <td rowspan="1" colspan="1"><p>158,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 2.826,66 até 3.751,05</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>370,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 3.751,06 até 4.664,68</p></td>      <td rowspan="1" colspan="1"><p>22,5</p></td>      <td rowspan="1" colspan="1"><p>651,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 4.664,68</p></td>      <td rowspan="1" colspan="1"><p>27,5</p></td>      <td rowspan="1" colspan="1"><p>884,96</p></td>     </tr>    </tbody>   </table>
+| Base de Cálculo (R$) | Alíquota (%) | Parcela a Deduzir do IR (em R$) |
+| --- | --- | --- |
+| Até 2.112,00 | zero | zero |
+| De 2.112,01 até 2.826,65 | 7,5 | 158,40 |
+| De 2.826,66 até 3.751,05 | 15 | 370,40 |
+| De 3.751,06 até 4.664,68 | 22,5 | 651,73 |
+| Acima de 4.664,68 | 27,5 | 884,96 |
 
 " (NR)
 
@@ -189,7 +195,13 @@ VIII - a partir do mês de maio do ano-calendário de 2023:
 
 V - a partir do mês de maio do ano-calendário de 2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do PLR anual (em R$)</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>      <td rowspan="1" colspan="1"><p>Parcela a Deduzir do imposto (em R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 0,00 a 7.407,11</p></td>      <td rowspan="1" colspan="1"><p>zero</p></td>      <td rowspan="1" colspan="1"><p>zero</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 7.407,12 a 9.922,28</p></td>      <td rowspan="1" colspan="1"><p>7,5</p></td>      <td rowspan="1" colspan="1"><p>555,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 9.922,29 a 13.167,00</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>1.299,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 13.167,01 a 16.380,38</p></td>      <td rowspan="1" colspan="1"><p>22,5</p></td>      <td rowspan="1" colspan="1"><p>2.287,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 16.380,38</p></td>      <td rowspan="1" colspan="1"><p>27,5</p></td>      <td rowspan="1" colspan="1"><p>3.106,25</p></td>     </tr>    </tbody>   </table>
+| Valor do PLR anual (em R$) | Alíquota (%) | Parcela a Deduzir do imposto (em R$) |
+| --- | --- | --- |
+| De 0,00 a 7.407,11 | zero | zero |
+| De 7.407,12 a 9.922,28 | 7,5 | 555,53 |
+| De 9.922,29 a 13.167,00 | 15 | 1.299,70 |
+| De 13.167,01 a 16.380,38 | 22,5 | 2.287,23 |
+| Acima de 16.380,38 | 27,5 | 3.106,25 |
 
 " (NR)
 
@@ -201,7 +213,13 @@ V - a partir do mês de maio do ano-calendário de 2023:
 
 VII - a partir do mês de maio do ano-calendário de 2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Base de Cálculo em R$</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>      <td rowspan="1" colspan="1"><p>Parcela a Deduzir do Imposto (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até (2.112,00 x NM)</p></td>      <td rowspan="1" colspan="1"><p>zero</p></td>      <td rowspan="1" colspan="1"><p>zero</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de (2.112,00 x NM) até (2.826,65 x NM)</p></td>      <td rowspan="1" colspan="1"><p>7,5</p></td>      <td rowspan="1" colspan="1"><p>158,40000 x NM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de (2.826,66 x NM) até (3.751,05 x NM)</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>370,39875 x NM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de (3.751,06 x NM) até (4.664,68 x NM)</p></td>      <td rowspan="1" colspan="1"><p>22,5</p></td>      <td rowspan="1" colspan="1"><p>651,72750 x NM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de (4.664,68 x NM)</p></td>      <td rowspan="1" colspan="1"><p>27,5</p></td>      <td rowspan="1" colspan="1"><p>884,96150 x NM</p></td>     </tr>    </tbody>   </table>
+| Base de Cálculo em R$ | Alíquota (%) | Parcela a Deduzir do Imposto (R$) |
+| --- | --- | --- |
+| Até (2.112,00 x NM) | zero | zero |
+| Acima de (2.112,00 x NM) até (2.826,65 x NM) | 7,5 | 158,40000 x NM |
+| Acima de (2.826,66 x NM) até (3.751,05 x NM) | 15 | 370,39875 x NM |
+| Acima de (3.751,06 x NM) até (4.664,68 x NM) | 22,5 | 651,72750 x NM |
+| Acima de (4.664,68 x NM) | 27,5 | 884,96150 x NM |
 
 " (NR)
 
@@ -213,7 +231,13 @@ VII - a partir do mês de maio do ano-calendário de 2023:
 
 VII - a partir do a partir do exercício de 2024, ano-calendário de 2023:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Base de Cálculo (R$)</p></td>      <td rowspan="1" colspan="1"><p>Alíquota (%)</p></td>      <td rowspan="1" colspan="1"><p>Parcela a Deduzir do IR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 24.511,92</p></td>      <td rowspan="1" colspan="1"><p>zero</p></td>      <td rowspan="1" colspan="1"><p>zero</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 24.511,93 até 33.919,80</p></td>      <td rowspan="1" colspan="1"><p>7,5</p></td>      <td rowspan="1" colspan="1"><p>1.838,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 33.919,81 até 45.012,60</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>4.382,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 45.012,61 até 55.976,16</p></td>      <td rowspan="1" colspan="1"><p>22,5</p></td>      <td rowspan="1" colspan="1"><p>7.758,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 55.976,16</p></td>      <td rowspan="1" colspan="1"><p>27,5</p></td>      <td rowspan="1" colspan="1"><p>10.557,13</p></td>     </tr>    </tbody>   </table>
+| Base de Cálculo (R$) | Alíquota (%) | Parcela a Deduzir do IR (R$) |
+| --- | --- | --- |
+| Até 24.511,92 | zero | zero |
+| De 24.511,93 até 33.919,80 | 7,5 | 1.838,39 |
+| De 33.919,81 até 45.012,60 | 15 | 4.382,38 |
+| De 45.012,61 até 55.976,16 | 22,5 | 7.758,32 |
+| Acima de 55.976,16 | 27,5 | 10.557,13 |
 
 " (NR)
 

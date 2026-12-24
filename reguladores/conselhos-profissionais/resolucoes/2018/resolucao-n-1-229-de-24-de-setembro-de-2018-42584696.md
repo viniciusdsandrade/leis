@@ -27,19 +27,31 @@ Considerando a deliberação do Plenário do CFMV na 316ª Sessão Plenária Ord
 
 I - 1ª Reformulação do CRMV-AP:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>394.981,00</p></td><td><p>Despesa Corrente</p></td><td><p>378.981,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>372.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>388.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>766.981,00</p></td><td><p>TOTAL</p></td><td><p>766.981,00</p></td></tr></table>
+| Receita Corrente | 394.981,00 | Despesa Corrente | 378.981,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 372.000,00 | Despesa de Capital | 388.000,00 |
+| TOTAL | 766.981,00 | TOTAL | 766.981,00 |
 
 II - 2ª Reformulação do CRMV-GO:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>5.115.911,00</p></td><td><p>Despesa Corrente</p></td><td><p>4.974.910,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>595.819,00</p></td><td><p>Despesa de Capital</p></td><td><p>736.820,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>5.711.730,00</p></td><td><p>TOTAL</p></td><td><p>5.711.730,00</p></td></tr></table>
+| Receita Corrente | 5.115.911,00 | Despesa Corrente | 4.974.910,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 595.819,00 | Despesa de Capital | 736.820,00 |
+| TOTAL | 5.711.730,00 | TOTAL | 5.711.730,00 |
 
 III - 2ª Reformulação do CRMV-RO:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>1.349.000,00</p></td><td><p>Despesa Corrente</p></td><td><p>1.547.900,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>679.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>480.100,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.028.000,00</p></td><td><p>TOTAL</p></td><td><p>2.028.000,00</p></td></tr></table>
+| Receita Corrente | 1.349.000,00 | Despesa Corrente | 1.547.900,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 679.000,00 | Despesa de Capital | 480.100,00 |
+| TOTAL | 2.028.000,00 | TOTAL | 2.028.000,00 |
 
 IV - 1ª Reformulação do CRMV-SC:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>5.900.000,00</p></td><td><p>Despesa Corrente</p></td><td><p>5.745.000,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>100.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>255.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>6.000.000,00</p></td><td><p>TOTAL</p></td><td><p>6.000.000,00</p></td></tr></table>
+| Receita Corrente | 5.900.000,00 | Despesa Corrente | 5.745.000,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 100.000,00 | Despesa de Capital | 255.000,00 |
+| TOTAL | 6.000.000,00 | TOTAL | 6.000.000,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU.
 

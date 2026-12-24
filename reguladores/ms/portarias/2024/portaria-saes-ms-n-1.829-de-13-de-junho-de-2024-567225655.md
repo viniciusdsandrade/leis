@@ -41,7 +41,15 @@ TRANSPLANTE DE PELE: 24.24
 
 SERGIPE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 13 24 SE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Governador João Alves Filho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 13.128.798/0016-80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2816210</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Av. Pres. Tancredo Neves, nº 7501, Bairro Capucho, Aracaju/SE, CEP:49095-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 13 24 SE 01
+
+I - denominação: Hospital Governador João Alves Filho
+
+II - CNPJ: 13.128.798/0016-80
+
+III - CNES: 2816210
+
+IV - endereço: Av. Pres. Tancredo Neves, nº 7501, Bairro Capucho, Aracaju/SE, CEP:49095-000.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de pele à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,9 @@ TRANSPLANTE DE PELE: 24.24
 
 SERGIPE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 13 24 SE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Bruno Barreto Cintra, cirurgião plástico, CRM 3587 - SE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 13 24 SE 01
+
+I - responsável técnico: Bruno Barreto Cintra, cirurgião plástico, CRM 3587 - SE.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de 4 (quatro) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

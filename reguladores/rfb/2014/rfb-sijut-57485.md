@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57485/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57485/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57485"
-sha256_texto: "c1a3c42729f14ebc06c7d51c7ffe31342d174e0756bf1e7f9b58227a1c650206"
+sha256_texto: "33a898c78837db94e4d7793c00a4128580ee587020d2d1b9d0598dc4ab6327c3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BEL nº 49, de 16 de outubro de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BELÉM, no uso das atribuições que 
 
 **Art. 1º** Inscrito no Registro Especial UP-02101/0092, o estabelecimento abaixo indicado, que realiza operações com papel destinado à impressão de livros, jornais e periódicos, oficinas de impressão terceirizadas, atividade específica de usuário nos termos do artigo 1º, § 1º, inciso II da IN RFB Nº 976/2009, alterada pelas IN RFB nº 1.011 e 1.048/2010 e 1.153/2011, e tendo em vista o que consta do processo nº 18363.721.225/2013-72.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL:</p>  		</td>  		<td>  			<p>CULTURAL  			E EDITORIAL CEJUP LTDA – ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			Nº:</p>  		</td>  		<td>  			<p>00.  			537. 139/0002-50</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Endereço:</p>  		</td>  		<td>  			<p>Trav.  			Alenquer nº 99 B, sala 02, CEP 66.020-020, Cidade Velha,  			Belém/PA.   			</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL: | CULTURAL E EDITORIAL CEJUP LTDA – ME |
+| --- | --- |
+| CNPJ Nº: | 00. 537. 139/0002-50 |
+| Endereço: | Trav. Alenquer nº 99 B, sala 02, CEP 66.020-020, Cidade Velha, Belém/PA. |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

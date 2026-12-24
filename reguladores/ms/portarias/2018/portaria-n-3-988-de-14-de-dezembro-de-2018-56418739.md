@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Terapia Intensiva (UTI), Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>PROPOSTA</p><p>SAIPS: 37.053</p></td><td><p>HOSPITAL</p></td><td><p>Nº LEITOS</p></td></tr><tr><td><p>CNES: 2323397</p></td><td><p>Maternidade Dona Evangelina Rosa - Teresina/PI</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>10</p></td></tr></table>
+| PROPOSTA<br>SAIPS: 37.053 | HOSPITAL | Nº LEITOS |
+| --- | --- | --- |
+| CNES: 2323397 | Maternidade Dona Evangelina Rosa - Teresina/PI |  |
+| Leito: 26.01 Adulto |  | 10 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde e, no caso de descumprimento dos requisitos estabelecidos no Título X da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terá suspenso os efeitos de seu cadastramento.
 

@@ -59,7 +59,12 @@ I - parcelados até o número máximo de 12 (doze) parcelas mensais e sucessivas
 
 II - reduzidos progressivamente os encargos moratórios de acordo com o número de parcelas na seguinte proporção:
 
-<table><tr></tr><tr><td><p>Quantidade de Parcelas</p></td><td><p>Desconto Multa</p></td><td><p>Desconto Juros</p></td></tr><tr><td><p>ÚNICA</p></td><td><p>100%</p></td><td><p>100%</p></td></tr><tr><td><p>2 a 3</p></td><td><p>90%</p></td><td><p>90%</p></td></tr><tr><td><p>4 a 6</p></td><td><p>80%</p></td><td><p>80%</p></td></tr><tr><td><p>7 a 12</p></td><td><p>60%</p></td><td><p>60%</p></td></tr></table>
+| Quantidade de Parcelas | Desconto Multa | Desconto Juros |
+| --- | --- | --- |
+| ÚNICA | 100% | 100% |
+| 2 a 3 | 90% | 90% |
+| 4 a 6 | 80% | 80% |
+| 7 a 12 | 60% | 60% |
 
 **§3º** Autorizar os Conselhos Regionais de Enfermagem a concederem remissão dos créditos tributários decorrente de anuidades vencidas ou com exigibilidade suspensa aos profissionais inscritos no conselho que, ao tempo da constituição do crédito, eram portadores de doença grave prevista em Instrução Normativa da Secretaria da Receita Federal do Brasil, para fins de isenção do Imposto de Renda.
 

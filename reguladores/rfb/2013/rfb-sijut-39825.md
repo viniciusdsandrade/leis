@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39825/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39825/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39825"
-sha256_texto: "5b47dbab9b7db46450c839b3e3986ccfc73005e7221f5260cefdd837c5cd49c3"
+sha256_texto: "cf39dd8d4496ec65aaa6b4efa7d42b027b2d3a6de2f9db05bf6d7d58271f2930"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 34, de 27 de fevereiro de 2013
@@ -25,6 +25,8 @@ MARTA AQUINO DE OLIVEIRA REGO, Chefe da Seção de Programação, Avaliação e 
 
 1\. Autorizar o fornecimento de 120.000 (cento e vinte mil) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidades </p>    </td>   </tr>   <tr>    <td>    <p>WHISKY TEACHERS CLAN BLENDED</p>    </td>    <td>    <p>Caixas de 12 garrafas de    1000 ml, 40%, idade até 3 anos.</p>    </td>    <td>    <p>120000</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| WHISKY TEACHERS CLAN BLENDED | Caixas de 12 garrafas de 1000 ml, 40%, idade até 3 anos. | 120000 |
 
 MARTA AQUINO DE OLIVEIRA REGO

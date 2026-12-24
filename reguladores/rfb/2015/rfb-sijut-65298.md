@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65298/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65298/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65298"
-sha256_texto: "952001234bd26561f92c15d7f5baa1f34053b2442711adee120800a365fefbd5"
+sha256_texto: "c54d1f2edb9b58fe1bece4c5267eae78a570df9fcd2e903c330fad165ffa1450"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 60, de 18 de junho de 2015
@@ -25,6 +25,11 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso da
 
 Artigo único. Declarar a nulidade das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, tendo em vista a constatação de vício no ato de inscrição praticado perante o CNPJ, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NATALIA  			MARTINS DE OLIVEIRA 38944146934</p>  		</td>  		<td>  			<p>13.564.892/0001-03</p>  		</td>  		<td>  			<p>19985.721494/2015-46</p>  		</td>  		<td>  			<p>28/04/2011</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NEUSA  			COSTA DA SILVA 55325343904</p>  		</td>  		<td>  			<p>20.780.051/0001-90</p>  		</td>  		<td>  			<p>19985.721582/2015-48</p>  		</td>  		<td>  			<p>06/08/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARILENE  			SILVA LIMA 96331615920</p>  		</td>  		<td>  			<p>20.798.996/0001-30</p>  		</td>  		<td>  			<p>19985.721662/2015-01</p>  		</td>  		<td>  			<p>08/08/2014</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALICE  			TACASSE RIBEIRO 54161479972</p>  		</td>  		<td>  			<p>12.681.311/0001-42</p>  		</td>  		<td>  			<p>19985.721666/2015-81</p>  		</td>  		<td>  			<p>18/10/2010</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| NATALIA MARTINS DE OLIVEIRA 38944146934 | 13.564.892/0001-03 | 19985.721494/2015-46 | 28/04/2011 |
+| NEUSA COSTA DA SILVA 55325343904 | 20.780.051/0001-90 | 19985.721582/2015-48 | 06/08/2014 |
+| MARILENE SILVA LIMA 96331615920 | 20.798.996/0001-30 | 19985.721662/2015-01 | 08/08/2014 |
+| ALICE TACASSE RIBEIRO 54161479972 | 12.681.311/0001-42 | 19985.721666/2015-81 | 18/10/2010 |
 
 EDAIR RIBEIRO DA SILVA

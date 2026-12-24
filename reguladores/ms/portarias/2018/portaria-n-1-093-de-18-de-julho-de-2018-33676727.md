@@ -35,7 +35,9 @@ Considerando a avaliação da Coordenação-Geral Atenção Especializada - CGAE
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir descrito como Unidade de Atenção Especializada em Alta Complexidade em Oftalmologia - Habilitação - 0503 - Unidade de Atenção Especializada em Oftalmologia - Unidade de atenção em alta complexidade em oftalmologia:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>ESTABELECIMENTO/GESTÃO/Município/Estado</p></td></tr><tr><td><p>09.412.836/0001-78</p></td><td><p>6322433</p></td><td><p>FUNDAÇÃO BRASIL DE APOIO AO IDOSO - FUNBRASIL - Gestão municipal- Maceió-Alagoas</p></td></tr></table>
+| CNPJ | CNES | ESTABELECIMENTO/GESTÃO/Município/Estado |
+| --- | --- | --- |
+| 09.412.836/0001-78 | 6322433 | FUNDAÇÃO BRASIL DE APOIO AO IDOSO - FUNBRASIL - Gestão municipal- Maceió-Alagoas |
 
 **Art. 2º** A referida habilitação não acarretará ônus para o Ministério da Saúde.
 

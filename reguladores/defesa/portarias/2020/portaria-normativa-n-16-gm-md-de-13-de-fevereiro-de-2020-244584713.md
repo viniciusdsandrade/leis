@@ -521,40 +521,80 @@ FERNANDO AZEVEDO E SILVA
 
 ## ANEXO I — CURSO DE ANÁLISE DE CRISE INTERNACIONAL (CACI)
 
-<table><tr></tr><tr><td><p>ATIVIDADES</p></td><td><p>RESPONSABILIDADE</p></td><td><p>DATA LIMITE</p></td></tr><tr><td><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>17JAN2020</p></td></tr><tr><td><p>Recebimento das FFAA</p></td><td><p>Assistências Militares (ESG)</p></td><td><p>01FEV2020</p></td></tr><tr><td><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>13MAR2020</p></td></tr></table>
+| ATIVIDADES | RESPONSABILIDADE | DATA LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Assessoria de Seleção e Avaliação ASA (ESG) | 17JAN2020 |
+| Recebimento das FFAA | Assistências Militares (ESG) | 01FEV2020 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Assessoria de Seleção e Avaliação ASA (ESG) | 13MAR2020 |
 
 ## ANEXO II — CURSO DE ALTOS ESTUDOS EM DEFESA (CAED)
 
-<table><tr></tr><tr><td><p>ATIVIDADES</p></td><td><p>RESPONSABILIDADE</p></td><td><p>DATA LIMITE</p></td></tr><tr><td><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>06DEZ2019</p></td></tr><tr><td><p>Recebimento das FFAA</p></td><td><p>Assistências Militares (ESG)</p></td><td><p>06JAN2020</p></td></tr><tr><td><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>03FEV2020</p></td></tr></table>
+| ATIVIDADES | RESPONSABILIDADE | DATA LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Assessoria de Seleção e Avaliação ASA (ESG) | 06DEZ2019 |
+| Recebimento das FFAA | Assistências Militares (ESG) | 06JAN2020 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Assessoria de Seleção e Avaliação ASA (ESG) | 03FEV2020 |
 
 ## ANEXO III — CURSO DE ALTOS ESTUDOS DE POLÍTICA E ESTRATÉGIA (CAEPE)
 
-<table><tr></tr><tr><td><p>ATIVIDADES</p></td><td><p>RESPONSABILIDADE</p></td><td><p>DATA LIMITE</p></td></tr><tr><td><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>11NOV2019</p></td></tr><tr><td><p>Recebimento das FFAA</p></td><td><p>Assistências Militares (ESG)</p></td><td><p>06DEZ2019</p></td></tr><tr><td><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>17JAN2020</p></td></tr></table>
+| ATIVIDADES | RESPONSABILIDADE | DATA LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Assessoria de Seleção e Avaliação ASA (ESG) | 11NOV2019 |
+| Recebimento das FFAA | Assistências Militares (ESG) | 06DEZ2019 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Assessoria de Seleção e Avaliação ASA (ESG) | 17JAN2020 |
 
 ## ANEXO IV — CURSO DE DIREITO INTERNACIONAL DOS CONFLITOS ARMADOS (CDICA)
 
-<table><tr></tr><tr><td><p>ATIVIDADES</p></td><td><p>RESPONSABILIDADE</p></td><td><p>DATA LIMITE</p></td></tr><tr><td><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>01NOV2019</p></td></tr><tr><td><p>Recebimento das FFAA</p></td><td><p>Assistências Militares (ESG)</p></td><td><p>22NOV2019</p></td></tr><tr><td><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>10JAN2020</p></td></tr></table>
+| ATIVIDADES | RESPONSABILIDADE | DATA LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Assessoria de Seleção e Avaliação ASA (ESG) | 01NOV2019 |
+| Recebimento das FFAA | Assistências Militares (ESG) | 22NOV2019 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Assessoria de Seleção e Avaliação ASA (ESG) | 10JAN2020 |
 
 ## ANEXO V — CURSO DE DIPLOMACIA E DEFESA (CDIPLOD)
 
-<table><tr></tr><tr><td><p>ATIVIDADES</p></td><td><p>RESPONSABILIDADE</p></td><td><p>DATA LIMITE</p></td></tr><tr><td><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>28MAIO2020</p></td></tr><tr><td><p>Recebimento das FFAA</p></td><td><p>Assistências Militares (ESG)</p></td><td><p>20JUN2020</p></td></tr><tr><td><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>24JUL2020</p></td></tr></table>
+| ATIVIDADES | RESPONSABILIDADE | DATA LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Assessoria de Seleção e Avaliação ASA (ESG) | 28MAIO2020 |
+| Recebimento das FFAA | Assistências Militares (ESG) | 20JUN2020 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Assessoria de Seleção e Avaliação ASA (ESG) | 24JUL2020 |
 
 ## ANEXO VI — CURSO DE ESTADO-MAIOR CONJUNTO (CEMC)
 
-<table><tr></tr><tr><td><p>ATIVIDADES</p></td><td><p>RESPONSABILIDADE</p></td><td><p>DATA LIMITE</p></td></tr><tr><td><p>Recebimento das indicações dos militares.</p></td><td><p>Assistências Militares (ESG)/ASA (ESG)</p></td><td><p>02MAIO2020</p></td></tr><tr><td><p>Divulgação, na página eletrônica da ESG, da relação final dos Militares aptos à matrícula.</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>29MAIO2020</p></td></tr></table>
+| ATIVIDADES | RESPONSABILIDADE | DATA LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos militares. | Assistências Militares (ESG)/ASA (ESG) | 02MAIO2020 |
+| Divulgação, na página eletrônica da ESG, da relação final dos Militares aptos à matrícula. | Assessoria de Seleção e Avaliação ASA (ESG) | 29MAIO2020 |
 
 ## ANEXO VII — CURSO DE GESTÃO DE RECURSOS DE DEFESA (CGERD-SP)
 
-<table><tr></tr><tr><td><p>ATIVIDADES</p></td><td><p>RESPONSABILIDADE</p></td><td><p>DATA LIMITE</p></td></tr><tr><td><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>18MAIO2020</p></td></tr><tr><td><p>Recebimento das FFAA</p></td><td><p>Assistências Militares (ESG)</p></td><td><p>05JUN2020</p></td></tr><tr><td><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>13JUL2020</p></td></tr></table>
+| ATIVIDADES | RESPONSABILIDADE | DATA LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Assessoria de Seleção e Avaliação ASA (ESG) | 18MAIO2020 |
+| Recebimento das FFAA | Assistências Militares (ESG) | 05JUN2020 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Assessoria de Seleção e Avaliação ASA (ESG) | 13JUL2020 |
 
 ## ANEXO VIII — CURSO DE GESTÃO DE RECURSOS DE DEFESA (CGERD-MG)
 
-<table><tr></tr><tr><td><p>ATIVIDADES</p></td><td><p>RESPONSABILIDADE</p></td><td><p>DATA LIMITE</p></td></tr><tr><td><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>16DEZ2019</p></td></tr><tr><td><p>Recebimento das FFAA</p></td><td><p>Assistências Militares (ESG)</p></td><td><p>17JAN2020</p></td></tr><tr><td><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>28FEV2020</p></td></tr></table>
+| ATIVIDADES | RESPONSABILIDADE | DATA LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Assessoria de Seleção e Avaliação ASA (ESG) | 16DEZ2019 |
+| Recebimento das FFAA | Assistências Militares (ESG) | 17JAN2020 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Assessoria de Seleção e Avaliação ASA (ESG) | 28FEV2020 |
 
 ## ANEXO IX — CURSO SUPERIOR DE INTELIGÊNCIA ESTRATÉGICA (CSIE)
 
-<table><tr></tr><tr><td><p>ATIVIDADES</p></td><td><p>RESPONSABILIDADE</p></td><td><p>DATA LIMITE</p></td></tr><tr><td><p>Recebimento das indicações dos candidatos (civis e militares estaduais).</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>18NOV2019</p></td></tr><tr><td><p>Recebimento das FFAA</p></td><td><p>Assistências Militares (ESG)</p></td><td><p>06JAN2020</p></td></tr><tr><td><p>Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula.</p></td><td><p>Assessoria de Seleção e Avaliação ASA (ESG)</p></td><td><p>17JAN2020</p></td></tr></table>
+| ATIVIDADES | RESPONSABILIDADE | DATA LIMITE |
+| --- | --- | --- |
+| Recebimento das indicações dos candidatos (civis e militares estaduais). | Assessoria de Seleção e Avaliação ASA (ESG) | 18NOV2019 |
+| Recebimento das FFAA | Assistências Militares (ESG) | 06JAN2020 |
+| Divulgação, na página eletrônica da ESG, da relação final dos candidatos aptos à matrícula. | Assessoria de Seleção e Avaliação ASA (ESG) | 17JAN2020 |
 
 ## ANEXO X — FLUXO DE DOCUMENTOS DE RESPONSABILIDADE DA ESG E DA AC/MD
 
-<table><tr></tr><tr><td><p>DOCUMENTOS</p></td><td><p>RESPONSÁVEIS</p></td><td><p>PRAZOS</p></td></tr><tr><td><p>Sugestões para os cursos/2021</p></td><td><p>AC/MD</p></td><td><p>17ABR2020</p></td></tr><tr><td><p>Proposta de Diretriz para 2021</p></td><td><p>ESG</p></td><td><p>14AGO2020</p></td></tr><tr><td><p>Calendários e Currículos dos Cursos/2021</p></td><td><p>ESG</p></td><td><p>13NOV2020</p></td></tr><tr><td><p>Pedidos de Cooperação de Ensino/2021</p></td><td><p>ESG</p></td><td><p>16OUT2020</p></td></tr></table>
+| DOCUMENTOS | RESPONSÁVEIS | PRAZOS |
+| --- | --- | --- |
+| Sugestões para os cursos/2021 | AC/MD | 17ABR2020 |
+| Proposta de Diretriz para 2021 | ESG | 14AGO2020 |
+| Calendários e Currículos dos Cursos/2021 | ESG | 13NOV2020 |
+| Pedidos de Cooperação de Ensino/2021 | ESG | 16OUT2020 |

@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL ESTIMADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>354980</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOSÉ DO RIO PRETO</p></td>      <td rowspan="1" colspan="1"><p>AMBULATÓRIO DE DOENÇAS CRÔNICAS TRANSMISSÍVEIS</p></td>      <td rowspan="1" colspan="1"><p>2097036</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>30.02 - ATENÇÃO ESPECIALIZADA NO PROCESSO TRANSEXUALIZADOR - MODALIDADE AMBULATORIAL</p></td>      <td rowspan="1" colspan="1"><p>79.312,80</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL ESTIMADO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 354980 | SÃO JOSÉ DO RIO PRETO | AMBULATÓRIO DE DOENÇAS CRÔNICAS TRANSMISSÍVEIS | 2097036 | MUNICIPAL | 30.02 - ATENÇÃO ESPECIALIZADA NO PROCESSO TRANSEXUALIZADOR - MODALIDADE AMBULATORIAL | 79.312,80 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69810/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69810/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69810"
-sha256_texto: "320283a399bd1a1a81abf982f77bc744474dfc853945717c3b0ae874b3ac26e2"
+sha256_texto: "5f1b74abf18c55e283d72605c3e0d1ff5a9627986ccdd8e87860d2b070c0a883"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 43, de 25 de novembro de 2015
@@ -37,4 +37,7 @@ Classificação de produtos para efeito de cálculo e pagamento do IPI
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADE  				(mililitros)</p>  			</td>  			<td>  				<p>CÓDIGO  				TIPI</p>  			</td>  			<td>  				<p>ENQUADRAMENTO  				(letra)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>13.085.837/0001-22</p>  			</td>  			<td>  				<p>JAMBUCANA</p>  			</td>  			<td>  				<p>De  				671ml até 1000ml</p>  			</td>  			<td>  				<p>2208.90.00</p>  			</td>  			<td>  				<p>N</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>13.085.837/0001-22</p>  			</td>  			<td>  				<p>JAMBUCANA</p>  			</td>  			<td>  				<p>De  				376ml até 670ml</p>  			</td>  			<td>  				<p>2208.90.00</p>  			</td>  			<td>  				<p>L</p>  			</td>  		</tr>  	</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 13.085.837/0001-22 | JAMBUCANA | De 671ml até 1000ml | 2208.90.00 | N |
+| 13.085.837/0001-22 | JAMBUCANA | De 376ml até 670ml | 2208.90.00 | L |

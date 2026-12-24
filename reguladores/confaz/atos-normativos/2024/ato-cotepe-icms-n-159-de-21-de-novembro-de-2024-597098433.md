@@ -31,7 +31,11 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda do Estado de Minas Gerais
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100.</p></td>      <td rowspan="1" colspan="1"><p>FRANCA SERVICOS AUXILIARES DE AVIACAO LTDA</p><p>CNPJ: 50.307.006/0001-84</p><p>IE: 004.600.654.0045</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MINAS GERAIS</td></tr>
+<tr><td>100.</td><td>FRANCA SERVICOS AUXILIARES DE AVIACAO LTDA<br>CNPJ: 50.307.006/0001-84<br>IE: 004.600.654.0045</td></tr>
+</table>
 
 ".
 

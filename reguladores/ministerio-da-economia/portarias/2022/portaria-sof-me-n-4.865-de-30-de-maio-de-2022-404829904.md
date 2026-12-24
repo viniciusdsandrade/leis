@@ -25,23 +25,46 @@ Considerando que o aprimoramento do processo orçamentário impõe a constante r
 
 **Art. 1º** Incluir, no Anexo da Portaria SOF nº 5.118, de 4 de maio de 2021, a seguinte natureza de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.2.1.04.0.0</p></td>      <td rowspan="1" colspan="1"><p>Indenização pela Assistência Médico-hospitalar</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 1.9.2.1.04.0.0 | Indenização pela Assistência Médico-hospitalar |
 
 **Art. 2º** Modificar, no Anexo da Portaria SOF nº 5.118, de 4 de maio de 2021, a seguinte natureza de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.9.9.03.0.0</p></td>      <td rowspan="1" colspan="1"><p>Compensações Financeiras entre os Regimes de Previdência</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 1.9.9.9.03.0.0 | Compensações Financeiras entre os Regimes de Previdência |
 
 **Art. 3º** Incluir, no Anexo da Portaria SOF nº 5.118, de 4 de maio de 2021, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.3.1.08.0.0</p></td>      <td rowspan="1" colspan="1"><p>Bens, Direitos e Valores Perdidos em Favor do Poder Público em Crimes Associados ao Tráfico Ilícito de Entorpecentes ou Drogas Afins</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.3.1.99.0.0</p></td>      <td rowspan="1" colspan="1"><p>Bens, Direitos e Valores Perdidos em Favor do Poder Público por Demais Infrações ou Crimes Previstos em Legislação Especial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.2.1.12.0.0</p></td>      <td rowspan="1" colspan="1"><p>Contribuições Relativas às Atividades Rurais e Industriais Rurais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.2.1.12.1.0</p></td>      <td rowspan="1" colspan="1"><p>Contribuição Relativa às Atividades Industriais Rurais - CIDE Industrial Rural</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.2.1.12.2.0</p></td>      <td rowspan="1" colspan="1"><p>Contribuição Relativa às Atividades Rurais em Imóveis Sujeitos ao ITR - CIDE Atividade Rural</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.2.1.13.0.0</p></td>      <td rowspan="1" colspan="1"><p>Adicional à Contribuição Previdenciária sobre a Folha - CIDE Reforma Agrária</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 1.9.3.1.08.0.0 | Bens, Direitos e Valores Perdidos em Favor do Poder Público em Crimes Associados ao Tráfico Ilícito de Entorpecentes ou Drogas Afins |
+| 1.9.3.1.99.0.0 | Bens, Direitos e Valores Perdidos em Favor do Poder Público por Demais Infrações ou Crimes Previstos em Legislação Especial |
+| 1.2.2.1.12.0.0 | Contribuições Relativas às Atividades Rurais e Industriais Rurais |
+| 1.2.2.1.12.1.0 | Contribuição Relativa às Atividades Industriais Rurais - CIDE Industrial Rural |
+| 1.2.2.1.12.2.0 | Contribuição Relativa às Atividades Rurais em Imóveis Sujeitos ao ITR - CIDE Atividade Rural |
+| 1.2.2.1.13.0.0 | Adicional à Contribuição Previdenciária sobre a Folha - CIDE Reforma Agrária |
 
 **Art. 4º** Modificar, no Anexo da Portaria SOF nº 5.118, de 4 de maio de 2021, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.3.1.01.0.0</p></td>      <td rowspan="1" colspan="1"><p>Bens, Direitos e Valores Perdidos em Favor do Poder Público em Crimes Comuns</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.3.1.02.0.0</p></td>      <td rowspan="1" colspan="1"><p>Alienação de Bens e Mercadorias Apreendidos por Infrações à Legislação Aduaneira</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 1.9.3.1.01.0.0 | Bens, Direitos e Valores Perdidos em Favor do Poder Público em Crimes Comuns |
+| 1.9.3.1.02.0.0 | Alienação de Bens e Mercadorias Apreendidos por Infrações à Legislação Aduaneira |
 
 **Art. 5º** Excluir, do Anexo da Portaria SOF nº 5.118, de 4 de maio de 2021, as seguintes naturezas de receita:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.3.1.02.1.0</p></td>      <td rowspan="1" colspan="1"><p>Alienação de Bens e Mercadorias Apreendidos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.3.1.02.2.0</p></td>      <td rowspan="1" colspan="1"><p>Alienação de Bens e Mercadorias Associados ao Tráfico Ilícito de Entorpecentes e Drogas Afins</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.1.9.08.0.0</p></td>      <td rowspan="1" colspan="1"><p>Contribuição Industrial Rural</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.1.9.08.1.0</p></td>      <td rowspan="1" colspan="1"><p>Contribuição Industrial Rural</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.1.9.08.2.0</p></td>      <td rowspan="1" colspan="1"><p>Contribuição Industrial Rural - Parcelamentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.1.9.09.0.0</p></td>      <td rowspan="1" colspan="1"><p>Adicional à Contribuição Previdenciária Rural</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.1.9.09.1.0</p></td>      <td rowspan="1" colspan="1"><p>Adicional à Contribuição Previdenciária Rural</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2.1.9.09.2.0</p></td>      <td rowspan="1" colspan="1"><p>Adicional à Contribuição Previdenciária Rural - Parcelamentos</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| 1.9.3.1.02.1.0 | Alienação de Bens e Mercadorias Apreendidos |
+| 1.9.3.1.02.2.0 | Alienação de Bens e Mercadorias Associados ao Tráfico Ilícito de Entorpecentes e Drogas Afins |
+| 1.2.1.9.08.0.0 | Contribuição Industrial Rural |
+| 1.2.1.9.08.1.0 | Contribuição Industrial Rural |
+| 1.2.1.9.08.2.0 | Contribuição Industrial Rural - Parcelamentos |
+| 1.2.1.9.09.0.0 | Adicional à Contribuição Previdenciária Rural |
+| 1.2.1.9.09.1.0 | Adicional à Contribuição Previdenciária Rural |
+| 1.2.1.9.09.2.0 | Adicional à Contribuição Previdenciária Rural - Parcelamentos |
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se seus efeitos:
 

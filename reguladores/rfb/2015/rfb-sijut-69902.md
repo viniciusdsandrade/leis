@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69902/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69902/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69902"
-sha256_texto: "516c1a8f885776758029bf628f71fddf2e9f39062ef23dc600d385428a896c0d"
+sha256_texto: "0e9d6b25642881e2ed8403a4ec094290a7d994a36a2b39b9dec17f36bee76aeb"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 69, de 27 de novembro de 2015
@@ -27,13 +27,17 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>RAZÃO  				SOCIAL</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.180.590/0001-70</p>  			</td>  			<td>  				<p>LB  				TALENTOS CONSULTORIA E SERVIÇOS EM RECURSOS HUMANOS LTDA-  				ME</p>  			</td>  			<td>  				<p>10580.731917/2013-52</p>  			</td>  		</tr>  	</table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 03.180.590/0001-70 | LB TALENTOS CONSULTORIA E SERVIÇOS EM RECURSOS HUMANOS LTDA- ME | 10580.731917/2013-52 |
 
 **Art. 2º** Nulidade dos atos alteradores realizados em 23.07.2014 no CNPJ do estabelecimento abaixo, em razão de vício no ato cadastral.
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>RAZÃO  				SOCIAL</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>13.424.060/0001-83</p>  			</td>  			<td>  				<p>VALDIR  				DA SILVA VIEIRA 34916792572</p>  			</td>  			<td>  				<p>10880.724619/2015-93</p>  			</td>  		</tr>  	</table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 13.424.060/0001-83 | VALDIR DA SILVA VIEIRA 34916792572 | 10880.724619/2015-93 |
 
 **Art. 3º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

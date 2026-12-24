@@ -23,6 +23,19 @@ Divulga o preço de referência para os produtos derivados da farinha de trigo, 
 
 **O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ** , no uso de suas atribuições que lhe confere o art. 12, XIII, do Regimento da Comissão Técnica Permanente do ICMS - COTEPE/ICMS, de 12 de dezembro de 1997, e com base ao disposto no § 3º da cláusula segunda do Protocolo ICMS 50/05 , de 16 de dezembro de 2005, torne publico o preço de referência para os produtos derivados da farinha de trigo, constantes na tabela abaixo, para aplicação a partir do dia 1º de agosto de 2011:
 
-<table><tr><td colspan="2">      <p>       Produto      </p>     </td>     <td>      <p>       Preço Referência (Kg)      </p>     </td>    </tr><tr><td rowspan="4">      <p>               </p><p></p>            <p>               </p><p></p>            <p>                              Massas    Alimentícias      </p>     </td>     <td>      <p>       Granoduro      </p>     </td>     <td>      <p>       R$ 6,50      </p>     </td>    </tr><tr><td>      <p>       Comum      </p>     </td>     <td>      <p>       R$ 2,20      </p>     </td>    </tr><tr><td>      <p>       Sêmola      </p>     </td>     <td>      <p>       R$ 2,70      </p>     </td>    </tr><tr><td>      <p>       Macarrão instantâneo      </p>     </td>     <td>      <p>       R$ 5,80      </p>     </td>    </tr><tr><td rowspan="6">      <p>               </p><p></p>            <p>               </p><p></p>            <p>       Biscoitos      </p>      <p>       e      </p>      <p>       Bolachas      </p>     </td>     <td>      <p>       Cream Cracker e Água e Sal      </p>     </td>     <td>      <p>       R$ 3,30      </p>     </td>    </tr><tr><td>      <p>       Maria, Maisena, Amanteigado, Leite, Coco e    Chocalate.      </p>     </td>     <td>      <p>       R$ 4,40      </p>     </td>    </tr><tr><td>      <p>       Recheados      </p>     </td>     <td>      <p>       R$ 6,00      </p>     </td>    </tr><tr><td>      <p>       Biscoitos Waffers      </p>     </td>     <td>      <p>       R$ 7,20      </p>     </td>    </tr><tr><td>      <p>       Biscoitos e Bolachas populares      </p>     </td>     <td>      <p>       R$ 2,70      </p>     </td>    </tr><tr><td>      <p>       Com cobertura      </p>     </td>     <td>      <p>       R$ 13,00      </p>     </td>    </tr><tr><td colspan="2">      <p>       Demais biscoitos, bolachas e massas alimentícias      </p>     </td>     <td>      <p>       R$ 7,80      </p>     </td>    </tr></table>
+<table>
+<tr><td colspan="2">Produto</td><td>Preço Referência (Kg)</td></tr>
+<tr><td rowspan="4">Massas Alimentícias</td><td>Granoduro</td><td>R$ 6,50</td></tr>
+<tr><td>Comum</td><td>R$ 2,20</td></tr>
+<tr><td>Sêmola</td><td>R$ 2,70</td></tr>
+<tr><td>Macarrão instantâneo</td><td>R$ 5,80</td></tr>
+<tr><td rowspan="6">Biscoitos<br>e<br>Bolachas</td><td>Cream Cracker e Água e Sal</td><td>R$ 3,30</td></tr>
+<tr><td>Maria, Maisena, Amanteigado, Leite, Coco e Chocalate.</td><td>R$ 4,40</td></tr>
+<tr><td>Recheados</td><td>R$ 6,00</td></tr>
+<tr><td>Biscoitos Waffers</td><td>R$ 7,20</td></tr>
+<tr><td>Biscoitos e Bolachas populares</td><td>R$ 2,70</td></tr>
+<tr><td>Com cobertura</td><td>R$ 13,00</td></tr>
+<tr><td colspan="2">Demais biscoitos, bolachas e massas alimentícias</td><td>R$ 7,80</td></tr>
+</table>
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

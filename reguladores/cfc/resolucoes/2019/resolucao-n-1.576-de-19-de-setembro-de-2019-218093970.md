@@ -33,7 +33,14 @@ Considerando a análise da execução orçamentária, em que foi verificada a ne
 
 SUPLEMENTAÇÃO
 
-<table><tr></tr><tr><td><p>CONTA</p></td><td><p>DESCRIÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>6.3</p></td><td><p>EXECUÇÃO DA DESPESA</p></td><td><p>2.500.000,00</p></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>2.500.000,00</p></td></tr><tr><td><p>6.3.2.4</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>2.500.000,00</p></td></tr><tr><td><p>6.3.2.4.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>2.500.000,00</p></td></tr><tr><td><p>6.3.2.4.01.01</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>2.500.000,00</p></td></tr><tr><td><p>TOTAL DAS SUPLEMENTAÇÕES</p></td><td><p>2.500.000,00</p></td></tr></table>
+| CONTA | DESCRIÇÃO | VALOR |
+| --- | --- | --- |
+| 6.3 | EXECUÇÃO DA DESPESA | 2.500.000,00 |
+| 6.3.2 | DESPESAS DE CAPITAL | 2.500.000,00 |
+| 6.3.2.4 | TRANSFERÊNCIAS DE CAPITAL | 2.500.000,00 |
+| 6.3.2.4.01 | TRANSFERÊNCIAS DE CAPITAL | 2.500.000,00 |
+| 6.3.2.4.01.01 | TRANSFERÊNCIAS DE CAPITAL | 2.500.000,00 |
+| TOTAL DAS SUPLEMENTAÇÕES | 2.500.000,00 |  |
 
 **Art. 2º** Será utilizado como fonte de recurso o Superávit Financeiro de Exercício Anterior.
 

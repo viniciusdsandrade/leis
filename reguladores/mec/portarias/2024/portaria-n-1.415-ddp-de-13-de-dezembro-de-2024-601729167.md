@@ -29,10 +29,17 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Carlos Eduardo Millen Grosso</p></td>      <td rowspan="1" colspan="1"><p>9,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Elias Festa Paludo</p></td>      <td rowspan="1" colspan="1"><p>9,47</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Chrystian Wilson Pereira</p></td>      <td rowspan="1" colspan="1"><p>9,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Bruna Avila da Silva</p></td>      <td rowspan="1" colspan="1"><p>9,03</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Carlos Eduardo Millen Grosso | 9,48 |
+| 2º | Elias Festa Paludo | 9,47 |
+| 3º | Chrystian Wilson Pereira | 9,07 |
+| 4º | Bruna Avila da Silva | 9,03 |
 
 Lista de pessoas canndidatas negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Chrystian Wilson Pereira</p></td>      <td rowspan="1" colspan="1"><p>9,07</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Chrystian Wilson Pereira | 9,07 |
 
 GUILHERME FORTKAMP DA SILVEIRA

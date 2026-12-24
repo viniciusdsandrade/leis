@@ -122,10 +122,16 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota prevista pa
 
 **ANEXO ÚNICO**
 
-<table><tr><td>     <p>             <strong>        Item        </strong></p><p></p>                      </td>    <td>     <p>             <strong>        Código    NCM/SH        </strong></p><p></p>                      </td>    <td>     <p>             <strong>        Descrição        </strong></p><p></p>                      </td>    <td>     <p>             <strong>        MVA-ST    Original (%)        </strong></p><p></p>                      </td>   </tr><tr><td>     <p>             1       </p><p></p>               </td>    <td>     <p>             9503.00       </p><p></p>               </td>    <td>     <p>             Triciclos, patinetes, carros de pedais e outros brinquedos    semelhantes de rodas; carrinhos para bonecos, bonecos, outros brinquedos,    modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e    quebra-cabeças (“puzzles”) de qualquer tipo.       </p><p></p>               </td>    <td>     <p>             57       </p><p></p>               </td>   </tr></table>
+| **Item** | **Código NCM/SH** | **Descrição** | **MVA-ST Original (%)** |
+| --- | --- | --- | --- |
+| 1 | 9503.00 | Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos, bonecos, outros brinquedos, modelos reduzidos e modelos semelhantes para divertimento, mesmo animados, e quebra-cabeças (“puzzles”) de qualquer tipo. | 57 |
 
 Redação original, **efeitos até a data prevista em decreto do Poder Executivo.**
 
 **ANEXO ÚNICO**
 
-<table><tr><td rowspan="2">      <p>               <strong>         Código    NCM/SH         </strong></p><p></p>                          </td>     <td rowspan="2">      <p>               <strong>         Descrição         </strong></p><p></p>                          </td>     <td>     </td>    </tr><tr><td>     </td>    </tr><tr><td>      <p>               9503.00        </p><p></p>                  </td>     <td>      <p>               Triciclos, patinetes,    carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para    bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes    para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer    tipo        </p><p></p>                  </td>     <td>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2"><strong>Código NCM/SH</strong></td><td rowspan="2"><strong>Descrição</strong></td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>9503.00</td><td>Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo</td><td></td></tr>
+</table>

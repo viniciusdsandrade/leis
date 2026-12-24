@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47539/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47539/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47539"
-sha256_texto: "f8541a709f3cf67f96c27d09d16e55432c8dd5b2c837d21cf69f03b367fb2e2a"
+sha256_texto: "7ec4ccf008dd9ef369887b78381cebacedd0ca436f77ccea5530b11dc1a8ab23"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 370, de 4 de novembro de 2013
@@ -25,7 +25,9 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluídos como Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>JOELMA ABREU AZEVEDO    DELAMBERT </p>    </td>    <td>    <p>023.084.543-69 </p>    </td>    <td>    <p>10074.723078/2013-19 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| JOELMA ABREU AZEVEDO DELAMBERT | 023.084.543-69 | 10074.723078/2013-19 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

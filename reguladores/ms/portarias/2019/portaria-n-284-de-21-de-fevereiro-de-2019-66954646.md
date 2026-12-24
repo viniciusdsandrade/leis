@@ -35,7 +35,15 @@ Considerando a necessidade de monitoramento da Política Nacional de Atenção B
 
 **Art. 1º** Ficam descredenciadas as Unidades Odontológicas Móveis (UOM) dos Municípios a seguir descritos, em razão do descumprimento do prazo estabelecido na Portaria de Consolidação nº 2/GM/MS, de 28 de setembro de 2017, para cadastramento no Sistema de Cadastro Nacional de Estabelecimentos de Saúde (SCNES).
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>UOM DESCREDENCIADO</p> 			</td> 			<td> 			<p>UOM CREDENCIADO ATUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>150830</p> 			</td> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>VISEU</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>210407</p> 			</td> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>FEIRA NOVA DO MARANHÃO</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>211180</p> 			</td> 			<td> 			<p>MA</p> 			</td> 			<td> 			<p>SÍTIO NOVO</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>270430</p> 			</td> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>MACEIÓ</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>TOTAL</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>UF</td><td>MUNICÍPIO</td><td>UOM DESCREDENCIADO</td><td>UOM CREDENCIADO ATUAL</td></tr>
+<tr><td>PA</td><td>150830</td><td>PA</td><td>VISEU</td><td>1</td><td>0</td></tr>
+<tr><td>MA</td><td>210407</td><td>MA</td><td>FEIRA NOVA DO MARANHÃO</td><td>1</td><td>0</td></tr>
+<tr><td>MA</td><td>211180</td><td>MA</td><td>SÍTIO NOVO</td><td>1</td><td>0</td></tr>
+<tr><td>AL</td><td>270430</td><td>AL</td><td>MACEIÓ</td><td>1</td><td>0</td></tr>
+<tr><td colspan="4">TOTAL</td><td>4</td><td>0</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -27,4 +27,6 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>ROBIN ALEXANDER MEDINA VERDECIA</p></td><td><p>G008910F</p></td><td><p>3501857</p></td><td><p>25000.065299/2014-82</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| ROBIN ALEXANDER MEDINA VERDECIA | G008910F | 3501857 | 25000.065299/2014-82 |

@@ -21,11 +21,16 @@ O REITOR SUBSTITUTO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO
 
 I. EXTINGUIR, da Estrutura Organizacional da Diretoria de Gestão de Pessoas do Instituto Federal de Educação Ciência e Tecnologia do Amazonas - DGP/IFAM, o Departamento, conforme especificação a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOMENCLATURA</strong></p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento de Desenvolvimento de Pessoas</p></td>      <td rowspan="1" colspan="1"><p>CD-04</p></td>     </tr>    </tbody>   </table>
+| **NOMENCLATURA** | CÓDIGO |
+| --- | --- |
+| Departamento de Desenvolvimento de Pessoas | CD-04 |
 
 II. CRIAR na estrutura organizacional da Diretoria de Gestão de Pessoas do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - DGP/IFAM, os Departamentos, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p><strong>VINCULAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento de Cadastro, Pagamento e Administração de Pessoal - DCPAP</p></td>      <td rowspan="1" colspan="1"><p>DGP</p></td>      <td rowspan="1" colspan="1"><p>CD-03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento de Benefícios e Qualidade de Vida do Servidor - DBQVS</p></td>      <td rowspan="1" colspan="1"><p>DGP</p></td>      <td rowspan="1" colspan="1"><p>CD-04</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | **VINCULAÇÃO** | CÓDIGO |
+| --- | --- | --- |
+| Departamento de Cadastro, Pagamento e Administração de Pessoal - DCPAP | DGP | CD-03 |
+| Departamento de Benefícios e Qualidade de Vida do Servidor - DBQVS | DGP | CD-04 |
 
 III. Esta Portaria entra em vigor a partir da data de sua publicação.
 

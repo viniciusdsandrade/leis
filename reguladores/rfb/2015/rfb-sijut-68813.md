@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68813/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68813/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68813"
-sha256_texto: "46a188069ef6bf831ac02ca8ded1ed54fdfd602b380beafd475a29f11d0fe830"
+sha256_texto: "4264fdb0edacc1c3c2fddd08d1e8da2e88bdedc55c92f34621d1f8f71ebc6456"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LON nº 57, de 8 de outubro de 2015
@@ -27,7 +27,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM LONDRINA-PR, no uso das atrib
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nº  			processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WILLIAN  			FABRICIO ARBOLEYA LOPES</p>  		</td>  		<td>  			<p>079.361.969-60</p>  		</td>  		<td>  			<p>11633.720166/2015-19</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Nº processo |
+| --- | --- | --- |
+| WILLIAN FABRICIO ARBOLEYA LOPES | 079.361.969-60 | 11633.720166/2015-19 |
 
 **Art. 2º** Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

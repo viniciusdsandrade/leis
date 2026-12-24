@@ -27,7 +27,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 63: Departamento de Fisioterapia do Idoso, do Adulto e Materno-Infantil - Processo nº 23071.927409/2024-12 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>VICTOR REGUFE COELHO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>8,46</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | VICTOR REGUFE COELHO DA SILVA | 8,46 |
 
 2 - Edital nº 76/2024 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +37,10 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 64: Departamento de Enfermagem Básica - Processo nº 23071.926943/2024-10 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CASSIA EVANGELISTA DELGADO</p></td>      <td rowspan="1" colspan="1"><p>8,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>PATRICIA PAULA EDUARDO FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,63</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | CASSIA EVANGELISTA DELGADO | 8,35 |
+| 2º | PATRICIA PAULA EDUARDO FERREIRA | 7,63 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -27,4 +27,30 @@ Considerando a necessidade de conceder financiamento à cafeicultura, na unidade
 
 GEORGE SOARES
 
-<table><tr><td><p>ÓRGÃO: 74000 - Operações Oficiais de Crédito</p></td></tr><tr><td><p>UNIDADE: 74901 - Recursos sob Supervisão do Fundo de Defesa da Economia Cafeeira/Funcafé - MAPA</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2077</p></td><td><p>Agropecuária Sustentável</p></td><td><p>1.965.413.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>20 608</p></td><td><p>2077 0012</p></td><td><p>Financiamentos ao Agronegócio Café (Lei nº 8.427, de 1992)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.965.413.000</p></td></tr><tr><td><p>20 608</p></td><td><p>2077 0012 0001</p></td><td><p>Financiamentos ao Agronegócio Café (Lei nº 8.427, de 1992) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.965.413.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>5</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>380</p></td><td><p>1.965.413.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.965.413.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.965.413.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 74000 - Operações Oficiais de Crédito</p></td></tr><tr><td><p>UNIDADE: 74901 - Recursos sob Supervisão do Fundo de Defesa da Economia Cafeeira/Funcafé - MAPA</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2077</p></td><td><p>Agropecuária Sustentável</p></td><td><p>1.965.413.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>20 608</p></td><td><p>2077 0012</p></td><td><p>Financiamentos ao Agronegócio Café (Lei nº 8.427, de 1992)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.965.413.000</p></td></tr><tr><td><p>20 608</p></td><td><p>2077 0012 0001</p></td><td><p>Financiamentos ao Agronegócio Café (Lei nº 8.427, de 1992) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.965.413.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>5</p></td><td><p>0</p></td><td><p>90</p></td><td><p>0</p></td><td><p>180</p></td><td><p>1.965.413.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.965.413.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.965.413.000</p></td></tr></table>
+| ÓRGÃO: 74000 - Operações Oficiais de Crédito |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 74901 - Recursos sob Supervisão do Fundo de Defesa da Economia Cafeeira/Funcafé - MAPA |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2077 | Agropecuária Sustentável | 1.965.413.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 20 608 | 2077 0012 | Financiamentos ao Agronegócio Café (Lei nº 8.427, de 1992) |  |  |  |  |  |  | 1.965.413.000 |
+| 20 608 | 2077 0012 0001 | Financiamentos ao Agronegócio Café (Lei nº 8.427, de 1992) - Nacional |  |  |  |  |  |  | 1.965.413.000 |
+|  |  |  | F | 5 | 0 | 90 | 0 | 380 | 1.965.413.000 |
+| TOTAL - FISCAL | 1.965.413.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.965.413.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 74000 - Operações Oficiais de Crédito |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 74901 - Recursos sob Supervisão do Fundo de Defesa da Economia Cafeeira/Funcafé - MAPA |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2077 | Agropecuária Sustentável | 1.965.413.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 20 608 | 2077 0012 | Financiamentos ao Agronegócio Café (Lei nº 8.427, de 1992) |  |  |  |  |  |  | 1.965.413.000 |
+| 20 608 | 2077 0012 0001 | Financiamentos ao Agronegócio Café (Lei nº 8.427, de 1992) - Nacional |  |  |  |  |  |  | 1.965.413.000 |
+|  |  |  | F | 5 | 0 | 90 | 0 | 180 | 1.965.413.000 |
+| TOTAL - FISCAL | 1.965.413.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.965.413.000 |  |  |  |  |  |  |  |  |

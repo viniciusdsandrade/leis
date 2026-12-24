@@ -21,7 +21,10 @@ O Gerente de Laboratórios de Saúde Pública, no uso das atribuições que lhe 
 
 **Art. 1º** Habilitar, na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS), conforme o disposto na Resolução de Diretoria Colegiada - RDC nº 390, de 26 de maio de 2020, os laboratórios abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código na REBLAS  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Nome do Laboratório  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF  </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ  </p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>028</p></td>      <td rowspan="1" colspan="1"><p>BCQ Consultoria e Qualidade Ltda. </p><p></p></td>      <td rowspan="1" colspan="1"><p>Rua Conde Moreira Lima, 589 - Jardim Jabaquara</p></td>      <td rowspan="1" colspan="1"><p>São Paulo/SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>04.194.611/0001-79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>206</p></td>      <td rowspan="1" colspan="1"><p>Cedralab - Laboratório Técnico de Análises Químicas Cedral Ltda. </p></td>      <td rowspan="1" colspan="1"><p>Rua Hermes Marinelli, Nº 38 - Estância Paineiras </p></td>      <td rowspan="1" colspan="1"><p>Cedral/SP</p></td>      <td rowspan="1" colspan="1"><p>18.681.020/0001-30</p></td>     </tr>    </tbody>   </table>
+| Código na REBLAS | Nome do Laboratório | Endereço | Cidade/UF | CNPJ |
+| --- | --- | --- | --- | --- |
+| 028 | BCQ Consultoria e Qualidade Ltda. | Rua Conde Moreira Lima, 589 - Jardim Jabaquara | São Paulo/SP | 04.194.611/0001-79 |
+| 206 | Cedralab - Laboratório Técnico de Análises Químicas Cedral Ltda. | Rua Hermes Marinelli, Nº 38 - Estância Paineiras | Cedral/SP | 18.681.020/0001-30 |
 
 **Art. 2º** O período de vigência da habilitação será de quatro anos, a contar da data de publicação.
 
